@@ -1,0 +1,55 @@
+{
+ "book": "see-through-by-emily-tudor",
+ "chapter": "ch12",
+ "text": "notes/books/novels/see-through-by-emily-tudor/text/ch12_chapter_12.txt",
+ "facts": [
+  {
+   "fact": "挚友 Maven 难得休假一天，应 Aubrey 之约在两人常去的店里边喝咖啡边做新副业——刺绣",
+   "anchor": "She has a rare day off, so she’s working",
+   "start": 269,
+   "end": 309
+  },
+  {
+   "fact": "Aubrey 告诉 Maven 她和 Dean 交往刚满 one week，两人还没发生关系，但她信任 Dean、并不着急",
+   "anchor": "It’s been one week, Mave.",
+   "start": 1272,
+   "end": 1297
+  },
+  {
+   "fact": "Aubrey 想把下一站调查定在兄弟 Adrian 去世的童年老宅；Maven 提醒她自父母搬走后她就没回去过",
+   "anchor": "would be where Adrian died",
+   "start": 2343,
+   "end": 2369
+  },
+  {
+   "fact": "Aubrey 邀 Maven 负责摄像头并望风，Dean 去问 Cooper 愿不愿来当增援；Maven 一口答应、愿腾出日程",
+   "anchor": "man the cameras and keep a look out for us",
+   "start": 2790,
+   "end": 2832
+  },
+  {
+   "fact": "童年时 Aubrey 和兄弟 Adrian 用胶带粘了台假摄像机，夜里在自家殡仪馆那半边房子扮捉鬼",
+   "anchor": "duct taped a fake camera together",
+   "start": 3778,
+   "end": 3811
+  },
+  {
+   "fact": "Aubrey 说 Dean 讲过她订阅破 a million 时 Adrian 会为她骄傲；Adrian 是她第一个捉鬼搭档",
+   "anchor": "Dean told me when I hit a million subscribers",
+   "start": 4831,
+   "end": 4876
+  },
+  {
+   "fact": "Maven 的朋友去世才 a little over a year，比 Aubrey 上大学时失去 Adrian 更近；Maven 靠 therapy 和互助小组谈话撑住",
+   "anchor": "she lost her friend a little over a year ago",
+   "start": 6536,
+   "end": 6580
+  },
+  {
+   "fact": "Dean 发短信说已把周末腾出来捉鬼，Cooper 全力赞成还已下单买装备；他又说去健身房，让 Aubrey 先到家就自己进门",
+   "anchor": "Took the weekend off so we can go hunting",
+   "start": 7751,
+   "end": 7792
+  }
+ ]
+}

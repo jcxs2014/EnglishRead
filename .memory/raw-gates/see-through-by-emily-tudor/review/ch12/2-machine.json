@@ -1,0 +1,372 @@
+{
+  "chapter": 12,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/see-through-by-emily-tudor/ch12 love stories.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/see-through-by-emily-tudor/text/ch12_chapter_12.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "I know. I was blind, and everyone else saw it before I did. I'm the most oblivious person on the planet, because even no",
+          "ok": true,
+          "pos": 589
+        },
+        {
+          "text": "\"I'm happy for you, babe.\" She smiles. \"It's good seeing you with that glint in your eye when you're not talking about g",
+          "ok": true,
+          "pos": 761
+        }
+      ],
+      "words": 59
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "I actually meant to ask you about that.\" I take a sip of my coffee. \"I had this bizarre idea that maybe the next place D",
+          "ok": true,
+          "pos": 2109
+        },
+        {
+          "text": "\"She's silent for a few moments, her eyes wide, and I'm waiting for her to tell me it's a bad idea, but she doesn't.\"",
+          "ok": true,
+          "pos": 2270
+        },
+        {
+          "text": "\"Do you think you're ready for that? You haven't been back there since your parents moved.\"",
+          "ok": true,
+          "pos": 2382
+        }
+      ],
+      "words": 76
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "Dean thinks we'll need some reinforcements, so he's asking Cooper if he wants to come, and I figured I'd ask you if you ",
+          "ok": true,
+          "pos": 2542
+        }
+      ],
+      "words": 35
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "\"Aubrey, come feel over here, It's freezing!\" His voice is as clear as day in my memories, and I'm thankful I can still ",
+          "ok": true,
+          "pos": 4164
+        },
+        {
+          "text": "\"Wow, that's crazy.\" I remember making the noises of the thermometer as I read a fake number off our cardboard one. \"For",
+          "ok": true,
+          "pos": 4340
+        },
+        {
+          "text": "\"\"Write that down in your journal. There has to be more. Come on!\"",
+          "ok": true,
+          "pos": 4473
+        }
+      ],
+      "words": 74
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "I spot the same journal in my bookbag sitting next to my chair, and I feel emotions crawling up my throat. Dean told me ",
+          "ok": true,
+          "pos": 4537
+        }
+      ],
+      "words": 61
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "But your relationship with Adrian isn't a ghost story, despite how you may feel.\"",
+          "ok": true,
+          "pos": 5167
+        },
+        {
+          "text": "\"It's not?\"",
+          "ok": true,
+          "pos": 5247
+        },
+        {
+          "text": "\"No. It's familial. It's got love in between all of it, and I like to think all ghost stories end up as love stories at ",
+          "ok": true,
+          "pos": 5256
+        }
+      ],
+      "words": 83
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "He may be a ghost, and he may not be here anymore, but he will always live on because of what you're doing to keep his l",
+          "ok": true,
+          "pos": 5582
+        }
+      ],
+      "words": 49
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "I know,\" I sigh, hating I brought it up. Her loss is much fresher than mine. I lost Adrian when I was in college, but sh",
+          "ok": true,
+          "pos": 6167
+        },
+        {
+          "text": "\"Therapy,\" she jokes, but I know she's being serious. \"And having you and the group has helped.\"",
+          "ok": true,
+          "pos": 6453
+        }
+      ],
+      "words": 75
+    },
+    {
+      "block": "原句9",
+      "no": 9,
+      "segments": [
+        {
+          "text": "Dean: Took the weekend off so we can go hunting. Did Maven agree? Cooper is all for it",
+          "ok": true,
+          "pos": 7434
+        },
+        {
+          "text": "I think he already ordered some things.\"",
+          "ok": true,
+          "pos": 7522
+        },
+        {
+          "text": "\"Aubrey: Maven is on board! I'm so excited to finally do this.\"",
+          "ok": true,
+          "pos": 7562
+        }
+      ],
+      "words": 38
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 65,
+        "关键词": 0,
+        "为什么这样写": 66,
+        "读者视角提示": 37
+      },
+      "cjk_ratio": {
+        "中文理解": 0.81,
+        "关键词": 0.0,
+        "为什么这样写": 0.63,
+        "读者视角提示": 0.58
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 74,
+        "关键词": 0,
+        "为什么这样写": 70,
+        "读者视角提示": 36
+      },
+      "cjk_ratio": {
+        "中文理解": 0.75,
+        "关键词": 0.0,
+        "为什么这样写": 0.51,
+        "读者视角提示": 0.75
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 24,
+        "关键词": 0,
+        "为什么这样写": 86,
+        "读者视角提示": 31
+      },
+      "cjk_ratio": {
+        "中文理解": 0.55,
+        "关键词": 0.0,
+        "为什么这样写": 0.66,
+        "读者视角提示": 0.63
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 74,
+        "关键词": 0,
+        "为什么这样写": 76,
+        "读者视角提示": 52
+      },
+      "cjk_ratio": {
+        "中文理解": 0.75,
+        "关键词": 0.0,
+        "为什么这样写": 0.61,
+        "读者视角提示": 0.83
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 62,
+        "关键词": 0,
+        "为什么这样写": 70,
+        "读者视角提示": 38
+      },
+      "cjk_ratio": {
+        "中文理解": 0.72,
+        "关键词": 0.0,
+        "为什么这样写": 0.54,
+        "读者视角提示": 0.76
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 83,
+        "关键词": 0,
+        "为什么这样写": 79,
+        "读者视角提示": 51
+      },
+      "cjk_ratio": {
+        "中文理解": 0.75,
+        "关键词": 0.0,
+        "为什么这样写": 0.6,
+        "读者视角提示": 0.84
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 49,
+        "关键词": 0,
+        "为什么这样写": 79,
+        "读者视角提示": 47
+      },
+      "cjk_ratio": {
+        "中文理解": 0.88,
+        "关键词": 0.0,
+        "为什么这样写": 0.5,
+        "读者视角提示": 0.73
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 78,
+        "关键词": 0,
+        "为什么这样写": 79,
+        "读者视角提示": 41
+      },
+      "cjk_ratio": {
+        "中文理解": 0.66,
+        "关键词": 0.0,
+        "为什么这样写": 0.6,
+        "读者视角提示": 0.8
+      }
+    },
+    {
+      "block": "原句9",
+      "cjk": {
+        "中文理解": 40,
+        "关键词": 0,
+        "为什么这样写": 70,
+        "读者视角提示": 29
+      },
+      "cjk_ratio": {
+        "中文理解": 0.56,
+        "关键词": 0.0,
+        "为什么这样写": 0.52,
+        "读者视角提示": 0.49
+      }
+    }
+  ],
+  "form": {
+    "h1": "12. Chapter Twelve",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 9,
+    "block_median": 9,
+    "block_range": [
+      5,
+      12
+    ],
+    "profile": "novels",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 9,
+    "quote_long": 0,
+    "segments": 19,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 1660,
+    "block_target": [
+      3,
+      5
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 20 章中位 9、最高 12（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}
