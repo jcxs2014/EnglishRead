@@ -1,0 +1,184 @@
+{
+  "chapter": 27,
+  "verdict": "ok",
+  "quotes": [
+    {
+      "no": 1,
+      "segments": [
+        {
+          "text": "But I’m not going to the compound because of the bond. I’m going because my father killed a man under my authority and hid it from me. Today I get the truth.",
+          "ok": true,
+          "pos": 281
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "segments": [
+        {
+          "text": "“I made a decision. The same decision I’ve made four times in nearly three hundred years, when a human got too close to the truth and the risk of exposure outweighed the value of mercy. I don’t enjoy it. I never have. But the pack’s survival requires that some calculations end in subtraction.”",
+          "ok": true,
+          "pos": 3097
+        },
+        {
+          "text": "The language is clinical. The tone is flat. And the man delivering it is my father, the wolf who taught me to hunt, who held me through my first shift, who stood beside me when I took the alpha’s chair and told me he was proud.",
+          "ok": true,
+          "pos": 3394
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "segments": [
+        {
+          "text": "“Your authority in this pack is over,” I say. “You don’t attend meetings. You don’t speak to my wolves. You don’t make decisions about who lives and who dies in my territory. If you have an opinion, you bring it to me and I decide what to do with it. Father or not. You made me alpha. You don’t get to keep ruling from behind it.”",
+          "ok": true,
+          "pos": 5286
+        },
+        {
+          "text": "“Your mother would have said the same thing,” he says quietly.",
+          "ok": true,
+          "pos": 6017
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "segments": [
+        {
+          "text": "“DeSanto just resurfaced.”",
+          "ok": true,
+          "pos": 6417
+        },
+        {
+          "text": "“That’s the problem.",
+          "ok": true,
+          "pos": 6457
+        },
+        {
+          "text": "Outside the West Loop apartment building.”",
+          "ok": true,
+          "pos": 6498
+        },
+        {
+          "text": "“What did they do?” I ask, but I already know. I know because the bond, which has been transmitting Sophia’s pain for two days, just went silent.",
+          "ok": true,
+          "pos": 6857
+        },
+        {
+          "text": "“Sophia,” Lex says. “They took Sophia.”",
+          "ok": true,
+          "pos": 7123
+        },
+        {
+          "text": "“Three men, black SUV, no plates. They waited until she came out of the building alone. Katya had left twenty minutes earlier. There was a gap in coverage. They knew our schedule.”",
+          "ok": true,
+          "pos": 7480
+        },
+        {
+          "text": "“Dominic, this was planned. DeSanto has been watching us for weeks, waiting for an opportunity.”",
+          "ok": true,
+          "pos": 7672
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "segments": [
+        {
+          "text": "The separation gave DeSanto his opening. Sophia was at that apartment because she left me. She left me because of choices I made. Cause and effect.",
+          "ok": true,
+          "pos": 7771
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "segments": [
+        {
+          "text": "The howl that comes out of me is not communication. It’s a declaration. A promise.",
+          "ok": false,
+          "pos": -1
+        },
+        {
+          "text": "“Find her,” I say.",
+          "ok": true,
+          "pos": 8602
+        },
+        {
+          "text": "“Find her now. And when you find her, stay back. She’s mine.”",
+          "ok": true,
+          "pos": 8824
+        },
+        {
+          "text": "“You have thirty minutes,” I say. “After that, I start hunting blind.”",
+          "ok": true,
+          "pos": 9321
+        },
+        {
+          "text": "The old steel waits exactly where I left it.",
+          "ok": true,
+          "pos": 9984
+        },
+        {
+          "text": "Scarred. Blackened with age. Viktor wore these when the family still settled territory disputes in alleys. I wore them the last time DeSanto needed a message. Tonight his men took my mate.",
+          "ok": true,
+          "pos": 10031
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "segments": [
+        {
+          "text": "The bond is silent. The void where her heartbeat should be is the most terrifying thing I’ve ever felt, worse than any threat to the pack, worse than the federal investigation, worse than Viktor’s betrayal.",
+          "ok": true,
+          "pos": 10597
+        }
+      ]
+    },
+    {
+      "no": 8,
+      "segments": [
+        {
+          "text": "I think about the last thing she said to me.",
+          "ok": true,
+          "pos": 10935
+        },
+        {
+          "text": "I loved you.",
+          "ok": true,
+          "pos": 10982
+        },
+        {
+          "text": "Past tense. She used past tense because she was hurt and furious and she wanted the words to cut. And they did. But past tense or present tense, loved or love, the bond doesn’t care about grammar.",
+          "ok": true,
+          "pos": 10997
+        }
+      ]
+    },
+    {
+      "no": 9,
+      "segments": [
+        {
+          "text": "If DeSanto has harmed her, if he has touched her, if there is a single bruise on her skin that I didn’t put there, there will not be enough left of him to identify.",
+          "ok": true,
+          "pos": 11363
+        },
+        {
+          "text": "The wolf is quiet now. Quiet with the absolute, focused stillness of a predator who has located prey and is closing the distance.",
+          "ok": true,
+          "pos": 11530
+        },
+        {
+          "text": "She’s out there. She’s alive. The bond may be silent but it’s not broken, and a broken bond feels different from an unconscious mate. She’s alive.",
+          "ok": true,
+          "pos": 11662
+        }
+      ]
+    }
+  ],
+  "gate": {
+    "rc": 0
+  }
+}
