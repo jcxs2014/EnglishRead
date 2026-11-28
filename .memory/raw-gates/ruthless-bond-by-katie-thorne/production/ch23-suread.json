@@ -1,0 +1,49 @@
+{
+ "book": "ruthless-bond-by-katie-thorne",
+ "chapter": "ch23",
+ "text": "notes/books/novels/ruthless-bond-by-katie-thorne/text/ch23_chapter_twenty_three.txt",
+ "facts": [
+  {
+   "fact": "Sophia 将 Henderson 项目付款路径改得更合法高效，意外封死 Voronov 的洗钱通道。",
+   "anchor": "She’s essentially sealed the pipe",
+   "start": 1272,
+   "end": 1305
+  },
+  {
+   "fact": "Roman 要求 Dominic 向 Sophia 坦白狼人身份、纽带与印记，否则秘密会危及整个 pack。",
+   "anchor": "I want you to tell her the truth.",
+   "start": 2995,
+   "end": 3028
+  },
+  {
+   "fact": "联邦分析师通过房产与公司记录绘制 Voronov 家族跨代身份谱系。",
+   "anchor": "She’s building a genealogy.",
+   "start": 4899,
+   "end": 4926
+  },
+  {
+   "fact": "Dominic 决定先查清 Marco 的死因，再向 Sophia 完整坦白。",
+   "anchor": "Then I will tell Sophia everything.",
+   "start": 6866,
+   "end": 6901
+  },
+  {
+   "fact": "Sophia 说出爱，Dominic 回应自己从第一天起就属于她。",
+   "anchor": "I’ve been yours since the first day.",
+   "start": 11273,
+   "end": 11309
+  },
+  {
+   "fact": "Sophia 反向追踪交易，发现 Marco 经手的钱从未离开 Voronov 控制。",
+   "anchor": "It’s not gone.",
+   "start": 12976,
+   "end": 12990
+  },
+  {
+   "fact": "余额已查明，Dominic 宣布 Sophia 的债务与相关工作安排全部结束。",
+   "anchor": "You don’t have one.",
+   "start": 14084,
+   "end": 14103
+  }
+ ]
+}
