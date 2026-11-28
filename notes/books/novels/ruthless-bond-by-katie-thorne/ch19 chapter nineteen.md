@@ -26,19 +26,31 @@ modified: "2026-11-28"
 **为什么这样写**：“our scent”把两个个体改成共同体，“sealed through blood”给融合一个物理入口；省略号模拟 Dominic 从新气味逐层辨认出 Sophia 的变化。
 **读者视角提示**：她不只是被标记，而是在气味层面已经成为他的一部分。
 
-> **原句 3:** "What Sophia feels for me started before the bond had time to build. Her desire, her fascination, her stubborn refusal to be intimidated by what I am. Those are hers."
+> **原句 3:** "Her aging will slow. Not immediately, not visibly, but the process has already begun. … Centuries instead of decades. A lifetime that matches mine. … I gave her that. Without asking. Without explaining. … Good."
+**中文理解**：Sophia 的衰老会放慢，过程已经开始但非立即可见；她将活 decades/centuries，lifetime matches his。Dominic 明确承认自己给予这些变化，却没有先询问或解释。
+**关键词**：aging will slow / already begun / without asking / without explaining
+**为什么这样写**：`Not immediately, not visibly` 区分已发生与可观察，`Without asking. Without explaining.` 则在正当化后揭穿同意缺失；`Good` 是他的道德判断，不是原文的额外证明。
+**读者视角提示**：不可逆的爱与不可逆的生物改变，同时以不透明的方式发生。
+
+> **原句 4:** "What Sophia feels for me started before the bond had time to build. Her desire, her fascination, her stubborn refusal to be intimidated by what I am. Those are hers."
 **中文理解**：Sophia 对 Dominic 的感情在纽带还没来得及增强前就已开始。她的欲望、着迷，以及不愿被他身份吓倒的倔强，都属于她自己。
 **关键词**：started before / desire / fascination / hers
 **为什么这样写**：时间顺序被写成辩护证据，“Those are hers”则像律师圈定不可归因的部分；句子越强调自主，越反衬他随后承认的操控。
 **读者视角提示**：原始感情属于她，不代表她被放大后的体验也完全由自己决定。
 
-> **原句 4:** "But it's the conversation that’s coming. The moment when she touches the mark and asks what it means and I have to find words that bridge the gap between the wolf’s truth and the human woman’s need for agency."
-**中文理解**：但谈话迟早要来。Sophia 触碰印记、追问意义的那一刻，Dominic 必须找到语言，在狼人的真相与她对自主权的需要之间搭桥。
-**关键词**：conversation / touches the mark / bridge / agency
+> **原句 5:** "I didn’t because I wanted the mark more than I wanted the argument that would come before it. … But it's the conversation that’s coming. The moment when she touches the mark and asks what it means and I have to find words that bridge the gap between the wolf’s truth and the human woman’s need for agency."
+**中文理解**：Dominic 说自己优先想要印记，而非想先进行争论；但谈话迟早要来。Sophia 触碰印记、追问意义的那一刻，他必须找到语言，在狼人的真相与她对自主权的需要之间搭桥。
+**关键词**：wanted the mark / conversation / bridge / agency
 **为什么这样写**：“conversation”把未来冲突命名为可处理事件，“bridge”却说明两种真理之间并没有现成通道；agency 是 Sophia 的要求，也是 Dominic 一直回避的议题。
 **读者视角提示**：他担心失去她，却更担心她要求一个他从未准备给她的完整解释。
 
-> **原句 5:** "The wolf sleeps. For the first time in weeks, the wolf sleeps, and the woman in my arms holds us both without knowing it. … This must be what peace feels like."
+> **原句 6:** "The wound is still fresh, still raw, but already the edges are beginning to change. Not scabbing the way a human wound would. Smoothing. The blood has dried to a dark line and underneath it the skin is already silvering, the first stage of the transformation that will turn this bite into a permanent, delicate scar within days."
+**中文理解**：印记伤口仍新鲜、仍原始，边缘已经开始变化；不像人类那样结痂，而是平滑，血已干成暗线，下方皮肤银化，将在数天内成为永久细腻的疤痕。
+**关键词**：fresh / raw / smoothing / silvering / permanent scar
+**为什么这样写**：`Not scabbing...Smoothing.` 用人类伤口对照确认非人生理，`within days` 给转化留出可预测但未完成的时间。
+**读者视角提示**：不可逆性不只是情感纽带，也已落在身体表面与愈合方式上。
+
+> **原句 7:** "The wolf sleeps. For the first time in weeks, the wolf sleeps, and the woman in my arms holds us both without knowing it. … This must be what peace feels like."
 **中文理解**：狼睡着了。数周来第一次，狼在睡梦中，而 Sophia 在 Dominic 怀里同时承载着他与狼，自己却不知道。他想，这大概就是和平。
 **关键词**：wolf sleeps / woman in my arms / without knowing / peace
 **为什么这样写**：重复“wolf sleeps”把长期躁动写成终于停下的节律，“without knowing”则让和平建立在 Sophia 尚未知情的状态上；省略号连接身体安宁与意义命名。
