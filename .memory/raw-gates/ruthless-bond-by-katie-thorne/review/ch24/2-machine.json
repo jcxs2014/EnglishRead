@@ -1,0 +1,204 @@
+{
+  "chapter": 24,
+  "verdict": "ok",
+  "quotes": [
+    {
+      "no": 1,
+      "segments": [
+        {
+          "text": "The first entry I haven’t read is dated five weeks before his death.",
+          "ok": true,
+          "pos": 893
+        },
+        {
+          "text": "They are not human. They are something else. Something old. Something that wears human skin the way I wear a coat.",
+          "ok": true,
+          "pos": 1272
+        },
+        {
+          "text": "I’ve started to wonder about the others.",
+          "ok": true,
+          "pos": 1428
+        },
+        {
+          "text": "All of it, a cover for something that has nothing to do with money or territory or power in the human sense. The power is biological.",
+          "ok": true,
+          "pos": 1829
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "segments": [
+        {
+          "text": "He wasn’t surprised. He looked at me across the desk with those old eyes, and I understood in that moment that Viktor Voronov has been expecting this conversation. Not from me specifically. From whoever got close enough, stayed long enough, paid enough attention.",
+          "ok": true,
+          "pos": 2807
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "segments": [
+        {
+          "text": "“How much do you know, Marco?” Not what do you suspect. Not what have you heard. How much do you know. The difference matters.",
+          "ok": true,
+          "pos": 3225
+        },
+        {
+          "text": "“You’ve put us all at risk.”",
+          "ok": true,
+          "pos": 3536
+        },
+        {
+          "text": "“Loyalty and knowledge are different currencies, Marco. You can spend one. The other spends you.”",
+          "ok": true,
+          "pos": 3735
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "segments": [
+        {
+          "text": "A car sits outside my building at night. He’s not trying to be covert. He’s applying pressure, meant to make a man understand exactly how much attention he’s under.",
+          "ok": true,
+          "pos": 4041
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "segments": [
+        {
+          "text": "The tears are here now. Running down my face, dropping onto the legal pad, smearing the pencil marks. My father, sitting in this apartment, writing in a cipher he taught his little girl, hiding a notebook in his coat because he knew they were coming for him and he wanted me to have the truth.",
+          "ok": true,
+          "pos": 4971
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "segments": [
+        {
+          "text": "whatever else the Voronovs are, they never gave their trust cheaply, and once they gave it, I believed it meant something.",
+          "ok": true,
+          "pos": 6298
+        },
+        {
+          "text": "Because they’re not monsters. They’re different. They’re dangerous.",
+          "ok": true,
+          "pos": 6423
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "segments": [
+        {
+          "text": "But fifteen years of watching them has taught me that their violence is structural, not sadistic. They protect what’s theirs. They protect each other. They protect the people who work for them, the neighborhood, the businesses.",
+          "ok": true,
+          "pos": 6491
+        },
+        {
+          "text": "Viktor is the exception. Viktor protects the secret above all else. Above loyalty, above relationships, above the lives of men who have stood beside the family faithfully for a decade and a half.",
+          "ok": true,
+          "pos": 6819
+        }
+      ]
+    },
+    {
+      "no": 8,
+      "segments": [
+        {
+          "text": "I think Viktor is going to—",
+          "ok": true,
+          "pos": 7102
+        },
+        {
+          "text": "The entry ends. Mid-sentence. The last word my father wrote in the notebook is “to” followed by a dash, as though he was interrupted.",
+          "ok": true,
+          "pos": 7132
+        },
+        {
+          "text": "Ten days later, he was dead. Heart attack. Found on the kitchen floor by his neighbor who called me, and I flew to Chicago and scattered his ashes where we scattered mom’s.",
+          "ok": true,
+          "pos": 7392
+        }
+      ]
+    },
+    {
+      "no": 9,
+      "segments": [
+        {
+          "text": "Viktor killed my father.",
+          "ok": true,
+          "pos": 8503
+        },
+        {
+          "text": "Not Dominic. My father was certain of that. D.V. doesn’t know. Written in cipher by a man who spent fifteen years reading this family.",
+          "ok": true,
+          "pos": 8530
+        }
+      ]
+    },
+    {
+      "no": 10,
+      "segments": [
+        {
+          "text": "And he climbed into bed beside me every night and let me believe there was nothing he needed to tell me.",
+          "ok": true,
+          "pos": 9523
+        },
+        {
+          "text": "Maybe he doesn’t know exactly what Viktor did.",
+          "ok": true,
+          "pos": 9630
+        },
+        {
+          "text": "But he knows enough.",
+          "ok": true,
+          "pos": 9679
+        }
+      ]
+    },
+    {
+      "no": 11,
+      "segments": [
+        {
+          "text": "The bond says: go to him. The bond says: his arms are where you’re safe. The bond says: home is where he is.",
+          "ok": true,
+          "pos": 10417
+        },
+        {
+          "text": "The bond is wrong. Or the bond is right and that’s worse, because if the bond is right then the home I’ve found is built on a grave.",
+          "ok": true,
+          "pos": 10528
+        },
+        {
+          "text": "I text him three words.",
+          "ok": true,
+          "pos": 11122
+        },
+        {
+          "text": "Come home. Now.",
+          "ok": true,
+          "pos": 11148
+        }
+      ]
+    },
+    {
+      "no": 12,
+      "segments": [
+        {
+          "text": "Then I wait. In the apartment where I’ve been happy, in the space where he cooked for me and held me and whispered my name against the silver scar on my neck, I wait for the man I love to walk through the door so I can ask him about my father’s murder.",
+          "ok": true,
+          "pos": 11166
+        }
+      ]
+    }
+  ],
+  "gate": {
+    "rc": 0
+  }
+}

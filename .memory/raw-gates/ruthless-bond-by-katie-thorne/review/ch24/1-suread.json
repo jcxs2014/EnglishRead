@@ -1,0 +1,78 @@
+{
+  "chapter": "ch24",
+  "facts": [
+    {
+      "anchor": "I open the drawer.",
+      "start": 38,
+      "end": 56,
+      "fact": "Sophia 周二取毛衣时打开抽屉，开始读父亲最后几页。"
+    },
+    {
+      "anchor": "The first entry I haven’t read is dated five weeks before his death.",
+      "start": 893,
+      "end": 961,
+      "fact": "父亲在死前五周确认他们非人，死前四周怀疑边缘成员，判断权力是生物性的。"
+    },
+    {
+      "anchor": "He wasn’t surprised.",
+      "start": 2807,
+      "end": 2827,
+      "fact": "Viktor 早就在等任何靠得够近、留得够久的人来问。"
+    },
+    {
+      "anchor": "How much do you know, Marco?",
+      "start": 3226,
+      "end": 3254,
+      "fact": "Viktor 区分怀疑与知识，称忠诚和知识是不同货币，知识会消耗人。"
+    },
+    {
+      "anchor": "Viktor has been watching me.",
+      "start": 3903,
+      "end": 3931,
+      "fact": "Viktor 公开监视、跟车与楼外停车施压；Marco 因记录与女儿选择留下。"
+    },
+    {
+      "anchor": "The tears are here now.",
+      "start": 4971,
+      "end": 4994,
+      "fact": "父亲用密码写笔记并藏在外套衬里，确信 Sophia 会发现。"
+    },
+    {
+      "anchor": "Viktor is the exception.",
+      "start": 6819,
+      "end": 6843,
+      "fact": "Marco 认为 Voronov 的暴力是结构性的，Viktor 例外地把秘密置于生命之上。"
+    },
+    {
+      "anchor": "I think Viktor is going to—",
+      "start": 7102,
+      "end": 7129,
+      "fact": "笔记在 I think Viktor is going to— 中断，十天后 Marco 死于所谓心脏病。"
+    },
+    {
+      "anchor": "Viktor killed my father.",
+      "start": 8503,
+      "end": 8527,
+      "fact": "Sophia 判定 Viktor 杀了父亲，Dominic 未参与且不知情。"
+    },
+    {
+      "anchor": "And he climbed into bed beside me every night",
+      "start": 9523,
+      "end": 9568,
+      "fact": "Dominic 每晚与她同床却让她相信没有需坦白之事；他至少知道得足够多。"
+    },
+    {
+      "anchor": "The bond says: go to him.",
+      "start": 10417,
+      "end": 10442,
+      "fact": "纽带命令她回到他身边，但她指出那个家可能建在坟墓上，并发 Come home. Now."
+    },
+    {
+      "anchor": "Then I wait.",
+      "start": 11166,
+      "end": 11178,
+      "fact": "她带笔记在曾幸福的公寓等待对质。"
+    }
+  ],
+  "turning_point": "第9条：Viktor killed my father 是本章核心定性；第11–12条把结论转成对质行动。"
+}
