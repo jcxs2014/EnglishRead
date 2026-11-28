@@ -47,7 +47,7 @@ modified: "2026-11-28"
 
 **中文理解**：实际上，他们可怕得多，因为他们不长这样。在新月的黑暗里，当他们出来捕猎时，他们看上去和你我无异，和你可能遇到的任何一个无辜的人无异。而且由于他们中的绝大多数出自 Old King 家族——你以后会学到——不幸的是，他们大多数都是极美的女人。
 **关键词**：much more terrifying / the new moon / no different from you or me / extremely beautiful women
-**为什么这样写**：Lucas 的恐怖递进是反视觉的：画上的怪物越狰狞，真相越平静——"no different from you or me" 把威胁从面孔移进人群，猎手与路人不可分辨。"the new moon" 在此第一次作为狩猎时刻表出现，与序章的石化之夜接上；"extremely beautiful women" 落在句末，用 Garrett 最不信的那个属性完成最后一击。
+**为什么这样写**：Lucas 的恐怖递进是反视觉的：画上的怪物越狰狞，真相越平静——"no different from you or me" 把威胁从面孔移进人群，猎手与路人不可分辨。"the new moon" 作为狩猎时刻表的规则在此首次从猎人一侧给出，与序章的石化之夜接上；"extremely beautiful women" 落在句末，用 Garrett 最不信的那个属性完成最后一击。
 **读者视角提示**：这段同时是新月的规则说明和男主偏见的靶子——记住"与常人无异"这条规则，它会让后文每一次"无辜路人"的描写都变成悬念。
 
 > **原句 6:** "This is why you came, that small, loud voice whispered in my ear. To do something bigger with your life than working behind a desk and answering emails. … This is what I came for. Monster hunting had found its way into my life, and I was determined to heed its call."
