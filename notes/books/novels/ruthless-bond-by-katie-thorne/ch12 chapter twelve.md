@@ -26,10 +26,10 @@ modified: "2026-11-28"
 **为什么这样写**：“calm like aftershave”把暴力后的松弛写成可嗅觉识别的外在气味；厨房则是 Sophia 被排除在成人危险之外的旧位置。
 **读者视角提示**：她不是第一次接触这种平静，只是第一次在 Dominic 身上感到它吸引自己。
 
-> **原句 3:** "I’m shaking. … The weight of a truth that changes everything, that redraws the map of reality, that takes every assumption I’ve made about the world and the man I’m falling for and sets them on fire."
-**中文理解**：Sophia 在发抖。一个真相的重量改变了一切，重画现实地图，把她对世界与正在爱上的男人的所有假设全部点燃。
-**关键词**：shaking / weight / map of reality / sets them on fire
-**为什么这样写**：认知冲击被写成物理负重与地图重绘，“sets them on fire”又把理性假设变成燃烧材料；省略号模拟她从身体颤抖跳到结论重量的过程。
+> **原句 3:** "Not from fear, though fear is part of it. From the size of what I’m holding. The weight of a truth that changes everything, that redraws the map of reality, that takes every assumption I’ve made about the world and the man I’m falling for and sets them on fire."
+**中文理解**：Sophia 发抖，不只是因为恐惧，虽然恐惧也是其中一部分，而是因为她所承受之物的巨大。一个真相的重量改变了一切，重画现实地图，把她对世界与正在爱上的男人的所有假设全部点燃。
+**关键词**：fear / size / weight / map of reality
+**为什么这样写**：认知冲击被写成物理负重与地图重绘，“sets them on fire”又把理性假设变成燃烧材料；三句连续推进，从颤抖原因一路落到真相对世界观的焚烧。
 **读者视角提示**：真正击垮她的不是“有怪物”，而是她必须重新解释自己曾经相信的一切。
 
 > **原句 4:** "The entry is dated three weeks before his death. Twenty-one days between writing “God help me, I’ve been working for monsters” and dying of a heart attack that I no longer believe was a heart attack. … My father discovered what they are."
