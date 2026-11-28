@@ -15,10 +15,10 @@ modified: "2026-11-28"
 
 ## 精读
 
-> **原句 1:** "Deep in my bones, a curious sensation boiled amidst the hunger. I needed her to fulfill her promise, of course. But there was a different, more pressing emotion there as well. … Fear. … Not fear for myself. I knew what I would eventually have to do to alleviate this pain, regardless of how it made my stomach turn. No. The fear I felt wore Marella's face, and the longer she stayed missing, the more pronounced it became. I couldn't shake the gnawing idea that she needed my help. Somewhere, alone in this labyrinthine city, she was alone, and she needed me."
+> **原句 1:** "Fear. … Not fear for myself. I knew what I would eventually have to do to alleviate this pain, regardless of how it made my stomach turn. No. The fear I felt wore Marella's face, and the longer she stayed missing, the more pronounced it became. I couldn't shake the gnawing idea that she needed my help. Somewhere, alone in this labyrinthine city, she was alone, and she needed me."
 
 **中文理解**：骨头深处，一种奇怪的感觉在饥饿里翻滚。我需要她兑现承诺，这当然。但那里还有另一种更迫切的情绪。……恐惧。……不是为我自己的。我知道自己迟早得做点什么来缓解这份痛，不管它多让我反胃。不。我感到的恐惧戴着 Marella 的脸——她失踪越久，它越清晰。我甩不掉那个啃咬般的念头：她需要我的帮助。在这座迷宫般的城市某处，她孤身一人，她需要我。
-**关键词**：boiled amidst the hunger / The fear I felt wore Marella's face / the gnawing idea / she needed me
+**关键词**：The fear I felt wore Marella's face / the gnawing idea / she needed me
 **为什么这样写**：恐惧被分配了人脸（wore Marella's face）——情绪的具象化先行于事实，他的直觉在信息之前报信；"regardless of how it made my stomach turn" 顺手交代他已接受的黑暗选项（杀人取血），恐惧因此有了对照物。迷宫城市与她"独自一人"的重复（alone ×2）把孤独写成地理。
 **读者视角提示**：记住"她需要我"这个直觉——它让他的等待失去耐心、让他差点真的去杀老妇；直觉在本章驱动一切，并即将被证明方向正确。
 
