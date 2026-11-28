@@ -32,10 +32,10 @@ modified: "2026-11-28"
 **为什么这样写**：句子把未来动作写成已经逼近的现实，“permanent and irreversible”则把性行为改写为身份绑定；房间里的呼吸声让选择只差最后一步。
 **读者视角提示**：他真正恐惧的不是做爱，而是做爱会完成一个 Sophia 没有选择的契约。
 
-> **原句 4:** "I stopped. … I don’t know how. I don’t know where I found the discipline, what remaining shred of control I located in the burning wreckage of my willpower."
-**中文理解**：Dominic 停下来了。他不知道怎么做到的，也不知道从哪里找到那点纪律，在意志力的燃烧残骸里抓住最后一片控制。
-**关键词**：stopped / discipline / shred / wreckage
-**为什么这样写**：短句“I stopped”先给出结果，随后连续否定把原因写成奇迹；“burning wreckage”说明刹车不是从容，而是从废墟里抢救出的碎片。
+> **原句 4:** "I stopped. … I don’t know how. I don’t know where I found the discipline, what remaining shred of control I located in the burning wreckage of my willpower. … If I had stayed another ten seconds, I would have marked her. … The bond isn’t a tool. It’s a trap."
+**中文理解**：Dominic 停下来了，却不知从何找到纪律。如果再停十秒，他会标记 Sophia；他撤回“纽带是工具”的说法，承认它是不可协商、不等待许可的陷阱。
+**关键词**：stopped / ten seconds / marked her / isn’t a tool / trap
+**为什么这样写**：`I stopped` 与“再十秒”形成倒计时，`isn’t a tool/is a trap` 又让克制被理解为只能拖延、不能真正取消的命运。
 **读者视角提示**：他越强调自己不知道怎么停下，越说明下一次未必还能停。
 
 > **原句 5:** "She’s going to realize that none of it was random. That it's the bond, amplifying her desire through a mechanism she didn’t know existed, and every moment of intimacy between us has been built on a foundation of information she was deliberately denied."
