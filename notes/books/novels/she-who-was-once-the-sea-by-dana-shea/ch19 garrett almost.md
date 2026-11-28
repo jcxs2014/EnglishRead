@@ -67,7 +67,7 @@ modified: "2026-11-28"
 > **原句 8:** "She didn't say anything. Her fingers traced their way up my back, across my shoulders, until they twined around my hair. She pulled my head back by the scalp gently but firmly. Her eyes were sad when they met mine. "Drink." … With that, she pressed my mouth against her neck, and I gave in to my most base desires. This time, when my lips met her skin, they parted as if on instinct. My teeth found that pulse point without me having to look."
 
 **中文理解**：她什么都没说。她的手指顺着我的背向上爬，越过肩，直到缠进我的头发。她轻轻却坚定地揪着我的头皮把我的头拉回去。眼神对上时，她的眼睛是哀伤的。「喝。」……说完，她把我的嘴按上她的颈，我向自己最原始的欲望缴械。这一次，双唇碰到她的皮肤时几乎是本能地张开。我的牙齿不瞄准就找到了那个搏动点。
-**关键词**：twined around my hair / Her eyes were sad when they met mine. / "Drink." / found that pulse point without looking
+**关键词**：twined around my hair / Her eyes were sad when they met mine. / "Drink." / gave in to my most base desires
 **为什么这样写**：进食的许可由受害者签发（Drink）——主动权倒手写成一次授权仪式，哀伤的眼神是唯一的附加条款；"without me having to look" 宣告他的捕食本能完成出厂校准——身体已全盘接受新身份。.command 式的单字对白把情欲与供养压进同一个音节。
 **读者视角提示**：记住这个"Drink"——它和第 14 章他的 "Why don't you just drink from me?" 前后互为镜像：谁献身、谁开口，权力一直在两人之间对倒。
 
@@ -88,7 +88,7 @@ modified: "2026-11-28"
 > **原句 11:** "I'd seen her naked before, of course. Just once, when I'd walked away like an idiot. But this was different. This time, I couldn't see her breast. But I could feel it. I felt her skin pebble against my fingers, felt her trembling with each pass of my hand."
 
 **中文理解**：我当然见过她裸体。就一次，那次我像个傻子一样走开了。但这次不一样。这一次，我看不见她的胸，但我能感觉到。她的皮肤在我指下起了颗粒，我的手每移过一次，她都颤一次。……「Garrett。」她低唤我的名字，像被叫醒。像我的眼睛骤然睁开，看见世界所有鲜亮的、闪光的颜色。
-**关键词**：when I'd walked away like an idiot / I could feel it. / her skin pebble against my fingers / it felt like waking up
+**关键词**：when I'd walked away like an idiot / I could feel it. / her skin pebble against my fingers / I'd seen her naked before
 **为什么这样写**：触觉压倒视觉的宣言（couldn't see / could feel）——失明的瞬间反而看得最清，欲望在此完成了感官的置换；"waking up" 的比喻把情欲的音量推到形而上（世界变色）。"like an idiot" 的自我差评给上次的退场补了一刀。
 **读者视角提示**：记住"颜色"这个开关——第 1 章的死气城市、第 12 章的水色震动，至此他的世界调色史完成闭环。
 
@@ -102,7 +102,7 @@ modified: "2026-11-28"
 > **原句 13:** "She was beautiful, but I already knew that. But looking down at her in that moment, I didn't see something as simple as beauty. As her questioning eyes raised to meet mine, as her thumb brushed across the ridge of my cheekbone, something inside me lurched. … For a terrifying moment, I felt like I was falling. … When I caught myself, I jolted upright, pushing myself off of her and scrambling from the bed. I looked around the room frantically, searching for something, anything familiar, feeling like an animal caught in a trap."
 
 **中文理解**：她很美——这我早就知道。可低头看她的那一刻，我看见的不是"美"这么简单的东西。她探询的眼睛迎上来，拇指擦过我的颧骨，我体内什么东西猛地倾斜了。……有一个可怕的瞬间，我觉得自己在坠落。……惊觉之后，我猛地撑起身、把她推开、跌跌撞撞下了床。我发疯似的环顾房间，找点什么、任何熟悉的东西——像一只被夹住的动物。……我他妈在干什么？
-**关键词**：I didn't see something as simple as beauty / something inside me lurched. / I felt like I was falling. / What the fuck am I doing?
+**关键词**：I didn't see something as simple as beauty / something inside me lurched. / I felt like I was falling. / She was beautiful, but I
 **为什么这样写**：美的失效与坠落的开始同步——比"爱"更早到的症状被他诊断为事故（terrifying）；trap 的比喻把温柔写成陷阱，惊醒动作全套用逃生语法（jolted / scrambling / frantically）。粗口自问是他此刻唯一说得出口的真话。
 **读者视角提示**：记住"falling"这个诊断——他害怕的不是她而是自己的失重；后面每一步退却都要拿这条病历来读。
 
@@ -150,4 +150,4 @@ modified: "2026-11-28"
 | frantic | 发疯似的 | I looked around the room frantically, searching for something, anything familiar, feeling like an animal caught in a trap. |
 
 ## 一句话总结
-等待一小时把他逼到"杀老妇换她活"的 Yes；开门撞上伤痕累累的她——"Stone Witch knows what we're doing"；喂食在她一声 "Drink" 里启动，快感、情欲与三声名字层层加码，直到她在床上轻唤他的名字让他"坠落"——惊醒自问 "What the fuck am I doing?"，同时道歉后他承认怕的是她眼里的光（怕它 unravel 我），夺门逃进夜色。
+等待一小时把他逼到"杀老妇换她活"的 Yes；开门撞上伤痕累累的她，她供出女巫已知情；喂食在她一声 "Drink" 里启动，快感、情欲与三声名字层层加码，直到她在床上轻唤他的名字让他"坠落"——惊醒自问 "What the fuck am I doing?"，同时道歉后他承认怕的是她眼里的光（怕它 unravel 我），夺门逃进夜色。

@@ -138,7 +138,7 @@ modified: "2026-11-28"
 | mousy | 瘦小怯懦的 | Obviously brothers, they were both shorter than me, thin and mousy, with overly prominent Adam’s apples. |
 | faux-bravado | 假装出来的勇气 | "Hi," he said, voice oozing with faux-bravado. "I’m Perry. This is my brother Simon." |
 | ghastly | 恐怖可憎的 | That broken smile turned into a ghastly snarl, her teeth clenched together, like she was prepared to bite. |
-| mischievously | 调皮地 | Her green eyes danced mischievously. "You’ll have to watch me kill someone if you do, though." |
+| snarl | （野兽般的）咆哮 | That broken smile turned into a ghastly snarl, her teeth clenched together, like she was prepared to bite. |
 | sneered | 讥笑；嘲弄 | "Obviously," she sneered, but there was something hiding beneath her words. |
 | squirming | 扭动挣扎（现在分词） | I bit him before he died, reveling in the feeling of his squirming body beneath me until it twitched and slowed to nothing. |
 

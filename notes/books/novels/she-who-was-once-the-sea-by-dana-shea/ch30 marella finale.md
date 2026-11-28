@@ -25,14 +25,14 @@ modified: "2026-11-28"
 > **原句 2:** ""As for you," the witch turned her attention to Ordina. "You did what I asked. You delivered your sister and the Fratello to me. And you'll find that our bargain is fulfilled." … My breath caught, and I finally found my voice. … "Ordina," I whispered, pushing my way up. Garrett kept his hands on my shoulders, supporting me as I stood. "What have you done?" … My sister stood on the far side of the room, in front of the only exit. She glared at me through red-rimmed eyes. "I did what you should have done from the start," she snapped. "I made a bargain to free our remaining family. I've saved us.""
 
 **中文理解**：「至于你，」女巫转向 Ordina。「你要做的我做成了。你把妹妹和 Fratello 送到了我手上。你会发现我们的交易已经完成。」……我的呼吸一滞，终于找回声音。「 Ordina，」我撑起身低声说， Garrett 双手扶着我的肩。「你干了什么？」……妹妹站在房间另一头、唯一出口之前，红着眼圈瞪我。「我做了你一开始就该做的事，」她断然道。「我做了一笔交易，解放我们剩下的家人。我救了我们。你该谢我。」
-**关键词**：delivered your sister and the Fratello / "What have you done?" / what you should have done from the start / You should be thanking me."
+**关键词**：delivered your sister and the Fratello / "What have you done?" / what you should have done from the start / As for you," the witch
 **为什么这样写**：背叛的账目当场公开——Ordina 的"救我们"逻辑自洽到无懈可击（用一人换全族）；她守在出口前——既防逃也防援，战术上的兄妹情分毫未废。Marella 的 "What have you done" 是本章第一次质问，用的还是家人语法。
 **读者视角提示**：注意"你该谢我"的凌厉——Ordina 的错误不在恶意在算术：她算准了代价却算漏了变量（Marella 的心）。
 
 > **原句 3:** ""I told you I'd free you from the fountain." The Stone Witch smiled as she spoke. "I never said I'd release you from your thirst." … Ordina's mouth flew open. "We made a deal." … "And I've fulfilled my end of that deal." Her voice was tight and mocking. "Like your mother, you could work on the specificity of your requests.""
 
 **中文理解**：我清点身体，找喉咙深处那种熟悉的渴。……还在。舌头舔过牙，犬齿的锐利还在。我看向 Garrett，他几乎难以察觉地摇头——他也没变。……房间那头， Ordina 似乎得出同样的结论。……「可你还没——」「我说过我会把你们从喷泉里解放。」女巫笑着说。「我可没说会解除你们的渴。」…… Ordina 的嘴张开。「我们说好了的。」……「我方条款已履行。」她的声音又紧又嘲。「像你母亲一样，你可以学着把请求说得具体些。」
-**关键词**：searching for the familiar ache of thirst / He hadn't changed either. / never said I'd release you from your thirst / work on the specificity of your requests
+**关键词**：I told you I'd free / I told you I'd free you / never said I'd release you from your thirst / work on the specificity of your requests
 **为什么这样写**：字面兑现的三连验证（渴/牙/他）把契约的恶意做成体检报告；"specificity" 一词顺手刺向两代女人——母亲与 Marella 栽在同一个措辞坑里。女巫的笑句用客服口吻——最毒的话都是标准话术。
 **读者视角提示**：记住"specificity"这个判词——本书所有交易毁于措辞；契约精神在女巫手里是钻空的工具。
 
@@ -67,14 +67,14 @@ modified: "2026-11-28"
 > **原句 8:** "I approached him slowly. And when I was close enough, I reached out a hand to cup his cheek. Even frozen as he was, I could see the kindness in his face. I wished that I hadn't taken advantage of that kindness. I wished that I'd simply accepted my fate and left him alone. … I might no longer have eternity laid out ahead of me, but I would regret losing him until the day my bones rested on the floor of the ocean."
 
 **中文理解**：我慢慢走近他。够近了，我伸手捧住他的脸颊。即便冻着，他脸上的善良仍看得见。我多希望自己没有利用那份善良。多希望我当初就认命、离他远远的。……我面前不再铺着永恒，可失去他的悔恨会一直延续——直到我的骨头落在海底的那一天。
-**关键词**：a hand to cup his cheek / hadn't taken advantage of that kindness / no longer have eternity / until my bones rested on the ocean floor
+**关键词**：a hand to cup his cheek / hadn't taken advantage of that kindness / no longer have eternity / I approached him slowly. And
 **为什么这样写**：忏悔对着一尊雕像完成——被辜负的善良在她掌心里依然可见；"bones on the floor of the ocean" 用她物种的墓地计量悔恨的年限——凡人的余生不够用。两个 I wished 的排比是全章唯一允许她的自怜额度。
 **读者视角提示**：记住"利用善良"的自罪——她终于承认任务的犯罪性质；这份自罪是下一章（让他复活）唯一可能的心理许可证。
 
 > **原句 9:** "I shook my head. … "I swallowed heavily, then stood. Everything on my body hurt with each inch I moved. But nothing compared to the pain I felt when I looked at Garrett one last time. I stood on the tips of my toes, leaned forward, and kissed his stone lips. … "I'm sorry," I whispered, staring into his empty eyes. "I'm so, so sorry." … And then, supporting Lucas alongside my sister, I left Garrett behind and climbed the stairs towards freedom."
 
 **中文理解**：我摇头。……「求你，」她说。「父亲会等着我们。还有姐妹们。我们自由了， Marella。回家吧。」……我重重咽了下，站起。每动一寸全身都疼。但都不及我最后看 Garrett 那一眼的疼。我踮起脚、前倾、吻上他的石唇。……「对不起，」我盯着他空洞的眼睛低语。「我很、很对不起。」……然后，我与姐姐架着 Lucas，把 Garrett 留在身后，踏上了通往自由的台阶。
-**关键词**：We're free, Marella. Let's go home. / kissed his stone lips. / "I'm so, so sorry." / climbed the stairs towards freedom
+**关键词**：I shook my / kissed his stone lips. / "I'm so, so sorry." / climbed the stairs towards freedom
 **为什么这样写**：自由的门槛与失去的门厅在同一间屋里——她被邀请回家，家却没有他；吻石唇的告别沿用序章家族雕像的意象——她吻进了自己的家族传统。"towards freedom" 的台阶向光、他向影——画面把结局的悬置做成建筑结构。
 **读者视角提示**：记住这个"留他在身后"的收尾——自由到货而他没被包括在内；全书最后两章的任务就是改写这句 leaving behind。
 

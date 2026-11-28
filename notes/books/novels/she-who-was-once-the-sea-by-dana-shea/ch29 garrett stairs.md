@@ -39,7 +39,7 @@ modified: "2026-11-28"
 > **原句 4:** "It was dark, and the familiar smell of sulfur greeted me as I finally crept in behind her. Before me was a set of old stone stairs. They looked to be made of the same ancient material as the ruins beneath the library floor, and as I descended, I realized that was where we must be heading."
 
 **中文理解**： Ordina 从口袋里抽出一根长长的万能钥匙开门闪身进入，任门在身后合上。我把手插进门与门框之间，堪堪拦住它合拢，屏息数秒才跟进去。……黑暗里，熟悉的硫磺味扑面迎来。面前是一段古老的石阶——材质与图书馆玻璃地板下的废墟相同。下行的途中我意识到：我们要去的，正是那里。
-**关键词**：a long skeleton key / stop it from sealing shut / the familiar smell of sulfur / that was where we must be heading
+**关键词**：It was dark, and the / "It was dark, and the familiar / the familiar smell of sulfur / that was where we must be heading
 **为什么这样写**：骨钥匙开门的暗门设定与第 22 章"图书馆建在古隧道上"接榫——城市的地下是一整张旧网；"familiar sulfur" 的熟字让他与暗门互相认识——他比想象中更属于这里。卡门缝的手是他的第二次"身体先于决定"。
 **读者视角提示**：记住"同一种古老材质"——图书馆、废墟、石阶同源；这座城的地基从建城起就是女巫的客厅。
 
@@ -67,7 +67,7 @@ modified: "2026-11-28"
 > **原句 8:** "At first, when I didn't see Marella, something inside me relaxed. Despite everything, all I could be was grateful to know that she was somewhere far from whatever was about to transpire. … But then, I looked more closely at the pile of clothes behind Lucas. It moved, ever so slightly, like something under the pile was breathing. … That's when I noticed the thin line of blood pooling beneath the fabric, and my breath caught in my throat."
 
 **中文理解**：我环顾房间。身后 Ordina 抱臂站着，眼睛红着圈。她低头看我，像在为什么道歉。……房间那头是 Lucas。脸肿得发红，像刚挨过打；鼻梁明显断了，塌坐在一把石椅里，袍子丢在身后的一堆衣物上。他的目光越过我，看向 Ordina——而她拒绝与他对视。……起初没看到 Marella，我心里某处松了。尽管一切如此，我居然只有感激——她离这即将发生的一切很远。……然后我更仔细地看了 Lucas 身后那堆衣物。它轻轻动了一下，像堆里有什么在呼吸。……这时我才注意到布料下渗出的细细一线血——我的呼吸卡在喉咙里。
-**关键词**：her eyes rimmed red. / like she was apologizing for something. / grateful to know that she was somewhere far / a thin line of blood pooling
+**关键词**：At first, when I didn't / "At first, when I didn't see / grateful to know that she was somewhere far / a thin line of blood pooling
 **为什么这样写**：扫场的顺序即恐惧的排序（Ordina→Lucas→Marella 的缺席→衣堆的呼吸）——松气与窒息之间只隔一个细节；"refused to meet his gaze" 的三人对峙里每个人都有不说的部分。血线的出现是本卷章末最静的一记重锤。
 **读者视角提示**：记住"感激她不在"——本书的反讽引擎全靠这种放心；下一章开头就会知道衣堆里是谁。
 
@@ -96,7 +96,7 @@ modified: "2026-11-28"
 |---|---|---|
 | attendant | 服务员；馆员 | At seven, an attendant came downstairs to inform the crowd that the library would be closing soon. |
 | rugby | 橄榄球 | …she pushed her way through the crowd at the fountain like a rugby player… |
-| crumpled | 蜷缩瘫倒的 | …staring down at the man crumpled at his feet. |
+| droned | 拖着调子说 | "Finally," the Stone Witch droned. "The second Fratello has joined us." |
 
 ## 一句话总结
 闭馆的图书馆白等一无所获，出馆撞见 Ordina 直奔暗门——他跟下硫磺石阶，听声认出 Stone Witch 与受伤的 Lucas；摸刀一步即被按倒——"第二位 Fratello 到场了"；Ordina 红眼圈低头如道歉，他庆幸 Marella 不在场——随即看见 Lucas 身后衣堆微动，一线血正渗出布下。

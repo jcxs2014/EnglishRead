@@ -25,7 +25,7 @@ modified: "2026-11-28"
 > **原句 2:** "I followed her for what felt like ages, passing in and out of busy streets, winding through alleys and narrow passages. … Finally, we reached a gate. I was fairly sure we were somewhere on the north side of the city, not far from where we first met just a few nights ago. She stopped in front of the black-painted metal, clasping it in both hands and looking out at what lay beyond."
 
 **中文理解**：我们就这样走了一会儿。起初我以为她要去 Piazza Centrale——去找她的家人。可她拐进一条小巷，我跟了上去。……我跟着她走了仿佛几个世纪，穿进穿出于热闹的街道，绕过巷弄与窄道。……终于，我们到了一扇门前。我大致确定我们在城北，离几天前初遇的地方不远。她在黑漆的铁门前停下，双手扣住铁栅，望向门外的东西。
-**关键词**：towards her family / winding through alleys and narrow passages / a few nights ago / clasping it in both hands
+**关键词**：I followed her for what / winding through alleys and narrow passages / a few nights ago / clasping it in both hands
 **为什么这样写**：路线的悬念用方向排除法写（不是广场→不是家人→是别处）——她的目的地先于答案存在；"clasping it in both hands" 的双手扣栏姿势把铁门变成讲台，她要开始上课了。地点选在初遇附近——地理的回环给这段关系做了个圆形注脚。
 **读者视角提示**：记住这扇门的位置（城北、初遇附近）——她的记忆导览全程以"我们相遇的地方"为圆心画圈。
 
@@ -60,7 +60,7 @@ modified: "2026-11-28"
 > **原句 7:** "Her face collapsed into a frown. "Or," she said, chewing on her bottom lip in the frustrated way she sometimes did, "maybe it's something to do with the fact that I'm… free." She struggled to get the last word out before turning her attention back to the water. "I'm sure you've noticed that you're thirsty again," she said, quieter."
 
 **中文理解**：她回头瞥我。「你觉得我懂她任何一件事的理由？」语气平板，只带一丝难以置信。「如果说关于她我们学到了什么——大概可以猜，她只是想让我们的日子更难。」……她的脸塌成一个皱。「或者，」她咬着下唇（她有时会的那样懊恼地咬），「也许跟我是……自由的这件事有关。」最后一个词她说得很挣扎，然后把注意力放回水面。「你肯定注意到了，你又渴了，」她放轻声音说。
-**关键词**：You think I understand her reasons for anything? / make things harder on us / the fact that I'm… free / you're thirsty again
+**关键词**：Her face collapsed into a / "Her face collapsed into a frown. / the fact that I'm… free / you're thirsty again
 **为什么这样写**：两个假说并列（刁难 vs 自由的豁免）——她的推理是现场生成的，没有底稿；free 这个词出口需要挣扎——自由在她的字典里是负债词（它来了，代价跟着到）。thirsty again 的轻声播报像医生念化验单——坏消息的日常化最让人心寒。
 **读者视角提示**：记住"自由=豁免"这个假说——它与"five days"倒计时并列；她的身体正在为合同违约付利息，而她还不知道违约方是谁。
 
@@ -81,14 +81,14 @@ modified: "2026-11-28"
 > **原句 10:** ""I laughed, but she didn't join in. Instead, her face collapsed. Her eyes fell to the ground at our feet, and her shoulders slumped. … "Hey," I said as gently as I could manage. I was tempted to pull her close, but thought better of it. "Hey, hey, hey. I'm sorry. I was just teasing…" … I trailed off. She refused to look at me."
 
 **中文理解**：「我是说，」我尽量说得云淡风轻。「我总得学会打猎的吧？我们不知道破咒要多久，我不能指望你喂我喂上好几年。」……我笑了，她没有。她的脸塌了下来。眼睛落到我们脚边的地上，肩膀垮了。……「嘿，」我用尽全力温柔的口气说。很想把她拉近，想了想还是算了。「嘿，嘿，嘿。对不起，我就是开个玩笑……」……我说不下去了。她拒绝看我。
-**关键词**：trying to sound nonchalant / I was just teasing / her shoulders slumped / I was just teasing…
+**关键词**：I laughed, but she didn't / I was just teasing / her shoulders slumped / I was just teasing…
 **为什么这样写**：独立宣言的措辞全是理性（学会/不知道多久/不能指望几年）——落在她耳朵里却全是"你要学会没有我"；她的脸塌与肩垮是误读的生理证明，他连"teasing"的补丁都来不及打完。想拉又算了的克制——他的手比嘴诚实。
 **读者视角提示**：注意这次误读的化学——他说的每一句都对，她听出的每一层都错；两个没说出口的事实（他想陪她/她怕被放弃）把好心拧成伤害。
 
 > **原句 11:** "Marella glared at them. She shook off my hands and turned away from the fountain, marching towards the apartment building. I trailed after her, wondering what I'd said to elicit such an emotional response. … Thankfully, the entrance was at least somewhat private, hidden off to the side of the piazza. When we reached the door, she paused before going inside. … She turned to look at me, face partially obscured by shadows, but I could still see the bright green of her eyes as they studied me."
 
 **中文理解**：周围开始有路人注意。他们咯咯笑着指指点点，努力（失败地）保持体面。 Marella 怒视他们，甩开我的手，转身朝公寓的方向走。我跟在后面，想不通自己哪句话引来这么大的情绪反应。……幸好入口还算隐蔽，藏在广场侧面。到门口时，她在进门之前停住了。……她回头看我，脸半掩在阴影里，但我仍能看见那双绿眼睛在打量我。
-**关键词**：They giggled and pointed / She shook off my hands / wondering what I'd said / the bright green of her eyes
+**关键词**：Marella glared at them. She / She shook off my hands / wondering what I'd said / the bright green of her eyes
 **为什么这样写**：旁观者的 giggle 与指点是上一场误读的社会化放大——私人的裂缝被公共目光撑宽；"wondering what I'd said" 的迟钝是他的天真存档——他真的还不知道她在怕什么。阴影半掩的回眸：泪要来了，先由眼睛预告。
 **读者视角提示**：注意路人的作用——他们让这场误读无法悄悄收场；她的愤怒有一半是被围观逼出来的体面。
 

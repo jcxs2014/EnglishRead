@@ -18,7 +18,7 @@ modified: "2026-11-28"
 > **原句 1:** "I half expected her to leave me outside, and the thought filled me with fear. How could I go back after what I'd done? … I was supposed to be hunting monsters. Not humans. … He was a monster. … Marella's words pushed into my thoughts."
 
 **中文理解**：那句话在我脑子里一遍遍滚落，像一把零钱在壳里乱撞。……我想尖叫。……喂食结束时——那个被我杀了的人—— Marella 挽住我的手臂，带我离开尸体。我几乎站不住脚，她驾着我在街里走，回她公寓的路长得没有尽头。……我一半在等她把我丢在门外，这个念头让我满心恐惧。干了那种事，我怎么回去？……我该猎的是怪物。不是人类。……他是怪物。…… Marella 的话挤进我的思绪。
-**关键词**：rattling around like loose change / the man I'd killed / How could I go back / hunting monsters. Not humans.
+**关键词**：I half expected her to / the man I'd killed / How could I go back / hunting monsters. Not humans.
 **为什么这样写**：创伤的声音设计先于叙事（loose change 的乱撞）——重复是最诚实的脑内广播；"the man I'd killed" 的破折号自我修正把身份钉死在句中——连回避的机会都不给自己。猎物语法的崩溃（monsters→humans）是身份倒错的语法证据。
 **读者视角提示**：记住这四连句的节奏——本章结尾它还会回来一遍；他在第 19 章怕"unravel"，本章真的散开了。
 
@@ -46,14 +46,14 @@ modified: "2026-11-28"
 > **原句 5:** "Slowly, I shook my head, keeping my eyes focused on hers. … She nodded. Swallowed. Reached forward, and grabbed my hand. "Do you know how long it's been since anyone did something like that for me?" … I let her press my fingers against her chest, just beneath her collarbone. There was nothing sensual in the movement; she held my hand like a cherished object, something she wanted to protect.""
 
 **中文理解**：我缓缓摇头，眼睛锁在她的眼睛上。……她点头。咽了下。伸手上前，抓住我的手。「你知道多久没有人为我做过这种事了吗？」……我任她把我的手指按在她的胸口，锁骨正下方。动作里没有任何情欲的成分；她捧着我的手像捧一件被珍惜的东西——一件她想护住的东西。「没有人来救我，」她接着说。「姐妹们至今怪我害了母亲。我父亲——」她又咽了一下，移开视线，就一秒。「我父亲被困太久，我几乎记不清他的声音。我被独自留了几百年。」她的手指收紧。「然后出现了你。你肯在乎到出手救我。」
-**关键词**：how long it's been / held my hand like a cherished object / sisters still blame me / there was you. And you cared enough
+**关键词**：how long it's been / held my hand like a cherished object / Slowly, I shook my head / "Slowly, I shook my head, keeping
 **为什么这样写**：孤独账本的播报顺序按痛感排列（姐妹的责怪→父亲的声音→几百年的单独）——父亲那条她只能说到一半就移开眼；"cherished object" 的比喻把他的手升格成她的第一件护住而非夺来的东西。"然后出现了你"四个字是三百年账本的唯一贷方。
 **读者视角提示**：记住"被珍惜地捧着"——她抓他的手不是为了引他而是为了确认他不会走；这个动作与女巫抓腕的姿势同构、意义相反。
 
 > **原句 6:** "And I'd do it again, I realized. If it meant leaving a bloody trail behind me for miles, if it meant ripping down the city of Rossaia brick by brick until it crumbled into ruins, I'd do it—for her. Because I knew she'd never ask me to."
 
 **中文理解**：可我盯着她，明白过来她是对的。我并不知道她会没事。不知道她能避开那把刀、甩开第二个袭击者。我只看见她被困住，而那一刻我就知道：为了救她，我什么都肯做。……而且我会再做一次，我意识到。哪怕要身后拖出几英里的血迹，哪怕要把 Rossaia 一砖一砖拆成废墟——我都会做。为了她。因为我知道，她绝不会开口要求。
-**关键词**：I didn't know that she would be okay. / I would do anything to save her. / down the city of Rossaia brick by brick / Because I knew she'd never ask me to.
+**关键词**：And I'd do it again / "And I'd do it again, I / down the city of Rossaia brick by brick / Because I knew she'd never ask me to.
 **为什么这样写**：他的认输先于他的升级——承认"不知道"之后，那句"什么都肯做"反而更重；拆城的夸张是爱的量词，"她绝不会开口要求"补上动机的孤独底色——他的暴力获得了她的沉默授权。
 **读者视角提示**：记住"她不会开口"——这份默契既是浪漫也是隐患：两个人都习惯替对方做决定。
 
@@ -94,7 +94,7 @@ modified: "2026-11-28"
 |---|---|---|
 | tumbled | 翻滚跌落 | The words tumbled through my head over and over and over again, rattling around like loose change. |
 | fragility | 易碎性 | …but our lips met with promise and fragility, melding together like wax dripping from a candle. |
-| impeccably? no — 用 "steered" | 驾着；引导 | I could barely keep my feet beneath me as she steered me through the streets, and the walk back to her apartment seemed to take forever. |
+| steered | 驾着；引导 | I could barely keep my feet beneath me as she steered me through the streets, and the walk back to her apartment seemed to take forever. |
 | tangle | 缠结 | …wrapped up in a tangle of limbs and sweat. |
 
 ### ⭐ 常用

@@ -95,7 +95,7 @@ modified: "2026-11-28"
 > **原句 12:** "When I looked up, a man was standing there. A graying mass of wild hair partially covered his eyes, but his lips curved into a mischievous smile. The combination made it difficult to place his age. … His sudden appearance startled me enough that I stumbled a step backwards, and he reached out a hand to catch my wrist. … He wore the red-stitched robes of the Fratelli. Before I could pull myself away, he had steadied me, stepping closer and whispering so only we could hear. … "Hello, Marella.""
 
 **中文理解**：我转身要走，一点银光晃进眼里。……抬头，一个男人站在那儿。蓬乱的灰白头发半遮着眼睛，嘴角却翘出一个坏笑——两样加在一起，让人猜不出年龄。……他凭空出现吓了我一跳，我踉跄后退一步，他伸手抓住了我的手腕。……他穿着 Fratelli 的红边袍。我还没来得及挣脱，他已经稳住我、贴近、压低声音耳语到只有我们俩听得见。……「你好，Marella。」
-**关键词**：a flash of silver / difficult to place his age / catch my wrist / "Hello, Marella."
+**关键词**：When I looked up, a / difficult to place his age / catch my wrist / "Hello, Marella."
 **为什么这样写**：出场用银光与坏笑配型——年龄不可判读的人最像非人（与 Petra 的材质化出场互文）；抓腕的招呼方式照搬女巫的抓捕姿势——Fratelli 的问候语法与人鱼的猎语法原来同源。直呼其名的一句把第 13 章的旧情伏笔一次性兑付。
 **读者视角提示**：记住"他认识她"这个瞬间的重量—— Garrett 的隐瞒在导师这里早已失效；结盟戏的门被 Lucas 一句话推开。
 

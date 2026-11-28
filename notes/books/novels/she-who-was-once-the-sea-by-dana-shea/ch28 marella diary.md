@@ -32,7 +32,7 @@ modified: "2026-11-28"
 > **原句 3:** "And she destroyed him," he whispered. "Or, if she didn't, she had him destroyed. It's difficult to say. The last entry in the diary was him writing about his plan. He never wrote again after that. I had to look him up in the Fratelli archives to determine what had happened to him. … "What happened to him?" … "The official records indicate that he was exsanguinated. By a member of your family." … I shook my head, and he nodded. "I thought not. And so, it had to have been her.""
 
 **中文理解**：「她毁了他，」他低语。「或者不是亲手，是她让人毁的。很难说。日记的最后一条写的就是他的计划——此后再无一字。我只好去 Fratelli 档案里查他的下落。」……「他怎么了？」……「官方记录写着：他被放血而死。凶手是你家族的一名成员。」……我摇头，他点头。「我就想不是。所以，只能是她的手笔。不管怎样，他被杀了，计划从未落地。」
-**关键词**：The last entry in the diary / The official records indicate that he was exsanguinated. / By a member of your family. / his plan never came to fruition
+**关键词**：The last entry in the diary / The official records indicate that he was exsanguinated. / By a member of your family. / And she destroyed him," he
 **为什么这样写**：档案的双重书写（日记断、官史立）——女巫不仅杀人还修改结论；"By a member of your family" 的嫁祸是种族叙事的诞生现场——第 22 章的"官方记录始于诅咒后"在此给出具体案例。摇头与点头的无言对答完成定罪——两个受害者家族的默契。
 **读者视角提示**：记住这个嫁祸机制——人鱼"凶案"的第一例是伪造的；后来每一桩被归罪于她们的血案都该重新验尸。
 

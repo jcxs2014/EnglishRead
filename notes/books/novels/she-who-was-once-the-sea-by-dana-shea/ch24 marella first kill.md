@@ -10,7 +10,7 @@ modified: "2026-11-28"
 - **一句话概括**：Marella 被胃底那颗"喂 Petra 的小东西"折磨整夜，冷水浴也压不住；夜猎带上 Garrett 反而零猎物（他吓跑了猎物），分头后她钓上烟男却撞进两人设局——反杀之际 Garrett 空降拧颈杀人，她强迫他饮尸血并替他把罪名写成"你救了我"。
 - **情感弧线位置**：从自责（心跳越权=喂敌）→ 失水乡愁（泡澡到眼前发黑）→ 猎场失灵（他的在场=干扰）→ 猎杀翻车 → 强迫他完成第一次杀与第一次饮——本章把"任务、心跳、罪"三笔账合并到同一具尸体上。
 - **Tropes 兑现/反转**：兑现"英雄救美"的桥段；反转是美人本可自救（"It wasn't entirely true"），救援的叙事功能是给他一个能活下去的罪；他杀的不是怪物是嫌疑人——善人的第一课由她用谎言教授。
-- **人物弧线**：Marella 首次直视"爱=喂敌"的经济学却停不下手；她的谎言清单升级到"为你好"级别——罪名的作者权从 Petta 手里转进她手里，这比任何一次杀人更深。
+- **人物弧线**：Marella 首次直视"爱=喂敌"的经济学却停不下手；她的谎言清单升级到"为你好"级别——罪名的作者权从 Petra 手里转进她手里，这比任何一次杀人更深。
 - **叙事手法**：浴缸戏用水下窒息写失眠的替代品；猎场戏用钓鱼比喻系统（worm/hook/fish）；救场戏用"视角反差"（她的 amused vs 他的 feral）收在同一具尸体上。
 
 ## 精读
@@ -18,7 +18,7 @@ modified: "2026-11-28"
 > **原句 1:** "I was so incredibly fucked. … I tossed and turned in my bed for the rest of the night, unable to erase the feeling of his lips against mine, and unable to counteract the guilt that was eating away at my soul. … This wasn't supposed to happen. … I was supposed to make him fall in love with me. But that clearly hadn't happened, because my teeth were still pointed and my throat still stung with the need to drink blood, and no matter how many glasses of water I sucked down, it wouldn't go away."
 
 **中文理解**：我彻底完蛋了。……那晚剩下的时间我在床上翻来覆去——抹不掉他唇上压过来的感觉，也止不住啃噬灵魂的罪恶感。……这事不该发生。……我的任务是让他爱上我。可那显然没发生——我的牙还尖着，喉咙还在烧着喝血的渴，灌下多少杯水都压不下去。……还有别的什么在那儿。……胃底的那个东西，我知道它不会随水、血、复仇或暴力消失。
-**关键词**：the feeling of his lips against mine / my teeth were still pointed / water or blood or vengeance or violence / the pit of my stomach
+**关键词**：the feeling of his lips against mine / my teeth were still pointed / I was so incredibly fucked. / I was so incredibly
 **为什么这样写**：失眠清单四项并排（水/血/复仇/暴力）——她能想到的全部解药逐一报废，剩下那个没名字的只能叫 "something else"；任务的失败证明用牙和渴——身体的证词宣告心没被驯服。开场粗口的绝望为全章定调：她第一次输给自己的胃口。
 **读者视角提示**：记住"水/血/复仇/暴力"这个解药清单——它们正是她几百年来的全部工具箱；工具箱失灵的那一刻，故事换了引擎。
 
@@ -46,28 +46,28 @@ modified: "2026-11-28"
 > **原句 5:** ""Do you want to go another night without blood?" … His throat bobbed. I knew what he was feeling. I felt it too. But I was used to the sensation. Every month, I woke up with the familiar itch crawling up my neck. … But I remembered the first few nights. The pain. The unrelenting need to devour something to make it stop.""
 
 **中文理解**：「你想再熬一夜不喝血？」……他的喉结动了。我知道他在扛什么——我也在扛。只是我习惯了。每个月醒来，那种熟悉的痒都顺着脖子往上爬。……可我记得头几夜：疼，以及那种不吞点什么就不能停的、不会罢休的渴。……我尽量把声音放柔。「分开走。」他立刻张嘴要抗议，我快速接上：「不用走远。躲着点，直到我引来……合适的那种注意。」我眨眨眼。「然后你再出来救场。」
-**关键词**：another night without blood? / the familiar itch crawling up my neck / Let's split up. / Then you can come save the day."
+**关键词**：another night without blood? / the familiar itch crawling up my neck / Do you want to go / Do you want to go another
 **为什么这样写**：经验的悬差用时间计量（她的每月 vs 他的头几夜）——忍耐是资历，她亮资历是为了让方案通过；"right sort of attention" 的省略号是行话——猎物在她嘴里被分类成吸引对象。"救场"的角色分配给得慷慨——她提前把功劳许给他，好让他答应走开。
 **读者视角提示**：注意这个 wink 的舞台感——她用英雄救美的剧本换他离场；剧本很快会自己反写（他真的救了，救得太过了）。
 
 > **原句 6:** "I saw him as I walked down a long, unlit street in the University District. He was leaning against a wall, smoking a cigarette, and he openly eyed me up and down as I passed him. I let myself make quick eye contact, then diverted my gaze, staring at the ground and trying my best to look like a frightened little rabbit. … They loved it when I looked frightened."
 
 **中文理解**：大学区一条没灯的长街上我看见了他。他靠着墙抽烟，我经过时他毫不掩饰地把我上下打量。我让自己与他快速对视一眼，随即移开，盯住地面——尽力演成一只受惊的小兔子。……他们最爱我害怕的样子。……我在一条更暗的巷口停下——巷里排着垃圾桶和施工警示带。我像迷路一样四处看，皱着眉原地打转。
-**关键词**：openly eyed me up and down / a frightened little rabbit / They loved it when I looked frightened. / spinning in place
+**关键词**：openly eyed me up and down / a frightened little rabbit / They loved it when I looked frightened. / I saw him as I
 **为什么这样写**：钓术的分解动作全镜头（对视→移开→垂目→兔子）——猎手的每个表情都是道具；"They loved it when I looked frightened" 一句把猎物的心理写成配方——她的行业秘密冷得像说明书。原地打转是给猎物的导航误报。
 **读者视角提示**：记住"受惊兔子"的表演等级——她演过嫔客、演过公主，这次演猎物；她最擅长的角色恰是她最恨的位置。
 
 > **原句 7:** "Still, I let myself scream, just a little, to show my surprise. I faked a stumble backwards, letting him reach out and catch me with rough, calloused hands. … "Whoa there," he said, voice slightly muffled by the cigarette between his lips. He spoke to me in English, clearly believing me a tourist, but his voice was heavily accented. "Sorry, I didn't mean to scare you." … Didn't you though?"
 
 **中文理解**：我还是让自己尖叫了一小声，表示受惊。假装向后跌，任他用粗糙起茧的手抓住我。……「哎哟，」他说，烟夹在唇间声音发闷。他用英语跟我说话——显然把我当游客——口音很重。「抱歉，我不是故意吓你。」……可你不是故意的吗？……我把眼睛瞪到最圆，瞳孔四散乱转。「没事，」我用细声说。「谢谢。」我抬手想掰开他的手指。
-**关键词**：rough, calloused hands / Didn't you though? / pupils darting in every direction / I said in a squeak
+**关键词**：rough, calloused hands / Didn't you though? / Still, I let myself scream / "Still, I let myself scream, just
 **为什么这样写**：假摔的每个环节都标注"演"（let myself scream / faked）——猎手的台词本全程摊开给读者；内心独白 "Didn't you though?" 是冷幽默的验伤——礼貌背后的捕食意图双方都懂。游客身份是她的第一层皮，皮下的獠牙还没登场。
 **读者视角提示**：记住"演出感"——她越熟练，读者越不安：这份熟练建立在几百次真得手上。
 
 > **原句 8:** ""Sssshhhhhhh." He took a step towards me. His left hand maintained a strong grip on the top of my arm, while his right slid slowly downward. I let him walk me backwards one step, and then another, until he'd pushed me even further into the shadows. … Good boy, I thought." … Just as I began to raise my hand to grab his throat, something hooked my arms from behind, pulling them together with enough force to make me cry out in pain as it felt like my shoulders would rip from their sockets."
 
 **中文理解**：「嘘——————」他向我迈一步。左手死死扣住我的上臂，右手慢慢向下滑。我任他一步一步把我向后逼进更深的阴影。……乖，我想。……「没必要撒谎，」他柔声说，鼻尖蹭上我的脸颊。烟头的热度烤着我的脖子。「也许今晚是命运让我们相遇。」……就在我抬手要抓他喉咙的当口，有什么从背后钩住我的双臂，猛地并拢——肩膀像要脱臼，我疼得叫出声。
-**关键词**：His left hand maintained a strong grip / Good boy, I thought. / Maybe fate brought us together tonight. / something hooked my arms from behind
+**关键词**：His left hand maintained a strong grip / Good boy, I thought. / Sssshhhhhhh." He took a step / something hooked my arms from behind
 **为什么这样写**："Good boy" 的内心夸奖是驯兽师的口吻——翻车前一秒她仍在绝对优势的错觉里；fate 的调情话与烟头贴颈的热度把危险烘到最热，转折句（hooked from behind）用同样的身体词汇泼冷水。她被自己的剧本格式偷袭——猎人最不设防的是自己惯用的桥段。
 **读者视角提示**：记住"第二个男人"的出场方式——它推翻的正是她熟练度的根基（对单人剧本的依赖）；第 18 章的翻车（五 friends 涌出）在这里原样重演。
 
@@ -88,7 +88,7 @@ modified: "2026-11-28"
 > **原句 11:** "Garrett didn't answer. … After a few seconds, I paused my drinking to look up at him. … His face was nearly lost in the shadows from this angle, but he stood stock-still, staring down at the man crumpled at his feet. … I could hear his breath coming in short, terrified little gasps."
 
 **中文理解**： Garrett 没有回答。……几秒后我停下进食抬头看他。……从这个角度看他的脸几乎没进阴影，可他僵在原地，盯着脚边那个蜷着的人。他的呼吸又短又碎，吓坏了。……「 Garrett？」我迟疑着开口，慢慢把"餐"放到地上。……他仍不答。呼吸却越来越响。……「 Garrett，」我又唤，起身走向他，绕过尸体时小心翼翼。够近了，我伸手轻碰他的手臂，就在肘上。……他的眼睛终于动了。从尸体跳到我的手指上——那双眼睛……像野兽。
-**关键词**：staring down at the man crumpled at his feet / short, terrified little gasps / slowly lowering my meal to the ground / they looked…feral
+**关键词**：staring down at the man crumpled at his feet / short, terrified little gasps / Garrett didn't answer. / Garrett didn't
 **为什么这样写**：她的"meal"一词在触碰他的瞬间显出残酷的语境差——一边是餐桌词一边是创伤现场；feral 的省略号是她第一次对他感到陌生——她见过他杀人，没见过他杀人后。绕过尸体的小心 steps 是全章最温柔的走路。
 **读者视角提示**：记住"feral"——这是她对他兽性的第一次目击认证；上一章他怕 her eyes unravel him，这一章他的眼睛先散了。
 
@@ -109,7 +109,7 @@ modified: "2026-11-28"
 > **原句 14:** "I pulled his face towards mine, so that he was forced to look at me once more. His blue eyes were still wide and frightened. "I need you to drink from him now, Garrett," I said, as calmly as I could manage. … He started to shake his head, but I tightened my grip on his face. "No, Garrett, listen to me. You need to feed. If you don't, you'll just get thirstier and thirstier, until you can't control it." … He looked like he was about to cry, and I almost choked on my own words.""
 
 **中文理解**：我把他的脸扳向我，迫使他再次看我。蓝色的眼睛仍睁得极大、满是惊恐。「我现在需要你喝他的血， Garrett，」我尽量平稳地说。……他开始摇头，我把他的脸扣得更紧。「不， Garrett，听我说。你得进食。不然你会越来越渴，直到失控。」……他眼看要哭出来，我也差点被自己的话噎住。「而一旦失控，你可能会伤到别人——无辜的人，」我把最后两个字咬得很重。「你想伤到无辜的人吗？」
-**关键词**：I need you to drink from him now / thirstier and thirstier, until you can't control it / I almost choked on my own words / Do you want to hurt someone innocent?
+**关键词**：I need you to drink from him now / thirstier and thirstier, until you can't control it / I almost choked on my own words / I pulled his face towards
 **为什么这样写**：强迫喂食的台词用治疗语气包装——她的逻辑无懈可击（渴→失控→伤无辜），慈悲是这条逻辑的燃料也是它的麻醉剂；她自己被噎住的一瞬是全程唯一露出的针脚。innocent 的重读把第 14 章他的原话（innocent until proven guilty）反过来当锁。
 **读者视角提示**：记住"无辜"这个字眼在此的用法——它先救了他，也第一次让她替他做了道德决定；分工从此有了先例。
 
@@ -150,4 +150,4 @@ modified: "2026-11-28"
 | stalking | 潜行逼近（现在分词） | This was how I worked. I was a worm on a hook, and the monsters stalking the late-night streets were my fish. |
 
 ## 一句话总结
-心跳越权=喂敌的自责整夜未消（冷水浴压不住）；夜猎带上 Garrett 反而零猎物，分头后钓上烟男却撞进两人局——反杀之际他空降拧颈杀人，她以"You saved me / He was a bad man"的定制叙事稳住他，强迫他饮下尸血；brokenhearted resignation 里他照做，而她的血——不再那么甜。
+心跳越权=喂敌的自责整夜未消（冷水浴压不住）；夜猎带上 Garrett 反而零猎物，分头后钓上烟男却撞进两人局——反杀之际他空降拧颈杀人，她以"你救了我/他是个坏人"的定制叙事稳住他，强迫他饮下尸血；brokenhearted resignation 里他照做，而她的血——不再那么甜。

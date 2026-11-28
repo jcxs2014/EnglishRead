@@ -39,7 +39,7 @@ modified: "2026-11-28"
 > **原句 4:** "At first, she looked right past me. … Then, her head whipped around. Her mouth fell open. The light from the moon reflected off her face, making her look like she was shining. … Finally, her expression transformed. Her lips, which had been pulled into a tight frown, rose to form the most beautiful smile I'd ever seen."
 
 **中文理解**：我看着她慢慢从家人中抽身——任他们拥抱、说话而不带她。她的脸垮下来。抬眼环视广场，像在向石墙找答案。……起初，她径直看穿了我。……然后她的头猛地甩回。嘴张开。月光照在她脸上，整个人像在发光。……最后，她的神情变了。原本紧绷的唇升起来，成了我见过最美的笑。
-**关键词**：slowly extricate herself from her family / searching for answers in the stone walls / making her look like she was shining. / the most beautiful smile I'd ever seen.
+**关键词**：At first, she looked right / "At first, she looked right past / making her look like she was shining. / the most beautiful smile I'd ever seen.
 **为什么这样写**：重逢的视线设计成三段式（看穿→甩回→发光）——找的人和被找的人在同一广场各行其道；"shining" 的月光定妆与第 9 章 "gleaming teeth" 的仇恨照呼应——同一张脸的两种光。她在欢聚里缺席自己的庆祝——缺的那块正朝她跑来。
 **读者视角提示**：注意"向石墙找答案"——石墙本是她的监狱母题；如今她向它找的不是自由是他——意象的偿还在此完成。
 
@@ -80,7 +80,7 @@ modified: "2026-11-28"
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
 | gaggle | 一小群（嘈杂） | …and a small gaggle of women. |
-| porch | 门廊 | …evenings watching the sunset from my parents' porch… |
+| extricate | 使脱出；解脱 | …she began to slowly extricate herself from her family… |
 | purchase | 抓点；支撑点 | …arms finding purchase, hands tangling in hair… |
 
 ## 一句话总结

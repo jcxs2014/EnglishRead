@@ -25,7 +25,7 @@ modified: "2026-11-28"
 > **原句 2:** ""How could you do something like this?" … The voice came as if from nowhere, and its sudden proximity made me jump. I had to clamp my mouth down tight to keep from crying out. … "Ordina," I hissed as she finally stepped forward, blonde hair glistening in the moonlight. Her face was a mask of contempt as she glared past me to where Garrett was still sleeping in the bed, back exposed, legs tangled in a thin blanket. She turned her attention back to me with an indignant sniff. "You're lucky Father isn't alive to witness this. A Fratello, Marella? Really? I would have assumed that you had higher standards.""
 
 **中文理解**：我在房间暗角里搜寻入侵者，对自己的赤身一清二楚。脚尖碰到我们不知怎么踢落的床单，我拾起裹在身上。……「你怎么能做出这种事？」……声音像凭空出现，近得吓人一跳。我死死咬住嘴才没叫出来。……「 Ordina，」她终于踏出来时我压着声，金发在月光下亮着。她的脸是一副轻蔑的面具，目光越过我钉向床上仍睡着的 Garrett——背脊裸露、双腿缠在薄毯里。她带着愤慨的鼻音把注意力转回我。「幸运的是父亲不在了，看不见这个。一个 Fratello， Marella？真的？我还以为你的眼光会更高些。」
-**关键词**：I was very aware of my nakedness / a mask of contempt / back exposed, legs tangled / Father isn't alive to witness this
+**关键词**：How could you do something / a mask of contempt / back exposed, legs tangled / Father isn't alive to witness this
 **为什么这样写**：入侵者的开场是审判——被撞见的裸体先被定罪，尸体般的睡姿被逐项展示；"Father isn't alive" 一句把家族伤口当武器使——姐妹间连死亡都成了弹药。月光下的金发是 Ordina 的身份正字标记（Lucas 线的旧信物）。
 **读者视角提示**：注意她的攻击选择"标准"而非"背叛"——上流批判比告发更伤自尊；这符合 Ordina 的人物签名：永远用阶级语言吵架。
 

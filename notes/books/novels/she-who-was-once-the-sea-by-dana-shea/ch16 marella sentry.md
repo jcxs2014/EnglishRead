@@ -46,7 +46,7 @@ modified: "2026-11-28"
 > **原句 5:** "As had been my experience throughout my time in this city, searching for the Stone Witch proved to be an impossible and frustrating task. The lair my mother had found was burned into my memory, but I'd never be able to find it aboveground. Even if I were able to access the network of canals beneath the city, swimming through them on legs would be nearly impossible; I'd likely drown before I so much as caught a glimpse of her. … She would not be found unless she wanted to be found."
 
 **中文理解**：与我在城里数百年的经验一致，搜寻石巫女是一件不可能又令人挫败的事。母亲当年找到的巢穴烧在我的记忆里，但在地面上我永远找不到它。就算我能进入城下的运河网，用双腿在水里游也几乎不可能——没等看见她我就先淹死了。……她不想被找到，就不会被找到。
-**关键词**：burned into my memory / swimming through them on legs / unless she wanted to be found / make her want to find me
+**关键词**：burned into my memory / swimming through them on legs / unless she wanted to be found / unless she wanted to be found
 **为什么这样写**：搜捕失败的账单按能力逐项开列（记忆在、地面无门、双腿不能游）——人鱼形态的丧失被写成一连串的功能残废；"unless she wanted to be found" 把猎与被猎的关系倒转成心理战——接下来全部剧情的引擎就是这一句的反转用法。
 **读者视角提示**：记住这个战术转向——她从"找她"改为"让她来找我"，本章结尾的哨兵正是这盘棋的第一颗子：宣战就是鱼饵。
 

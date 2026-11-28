@@ -18,7 +18,7 @@ modified: "2026-11-28"
 > **原句 1:** "But joining the Fratelli had felt different. Suddenly, I was part of something bigger than myself, older than any business model I'd been trained to respect. … When I'd stumbled upon that YouTube series months ago, about an ancient order of monster hunters who would sponsor a visa to Italy, I'd thought I'd finally found my calling. … I'd be fighting for something good. … I'd be protecting innocent people. … I could leave behind a legacy."
 
 **中文理解**：我能干多久干多久，直到追逐的无意义把我吞掉——然后我发现自己厌倦、冷漠、再也推不动了。……但加入 Fratelli 感觉不一样。突然间，我属于某种比我更大、比我被训练去尊重的任何商业模式都更古老的东西。……几个月前偶然刷到那部 YouTube 系列——关于一支愿替人办意大利签证的古老猎怪组织——我以为我终于找到了天职。……我会为善而战。……我会保护无辜的人。……我会留下传承。
-**关键词**：the pointlessness of the pursuit consumed me / older than any business model / found my calling / I could leave behind a legacy.
+**关键词**：But joining the Fratelli had / older than any business model / found my calling / I could leave behind a legacy.
 **为什么这样写**：病历与药方同章陈列——三个 "I'd be" 排比是入职时的梦想清单，如今读来全成了催泪的旧广告；"older than any business model" 用商业语言抬举神秘组织，讽刺他连逃离都用 KPI 思维。legacy 一词收尾，为本章结尾的"意义改判"预置对照组。
 **读者视角提示**：记住这三行梦想——本章结尾它们会被改写；对照读才能量出 Garrett 的价值观搬了多大的家。
 
@@ -53,7 +53,7 @@ modified: "2026-11-28"
 > **原句 6:** ""She's his niece?" … "That's what he said." … "There's no way. She's way too gorgeous." … Two members of the Fratelli were standing outside my door, having an obnoxiously loud conversation about someone."
 
 **中文理解**：「是他侄女？」「他是这么说的。」「不可能吧。她也太美了。」……对话毫无逻辑。谁在说话？谁的侄女在这儿？为什么谈论她？为什么偏偏在我门口聊？……我揉着睡意慢慢坐起，嘴里像塞了棉花。……两个 Fratelli 成员就站在我门外，大声聒噪地聊着某个人。
-**关键词**：She's way too gorgeous. / The conversation was nonsensical. / Whose niece was here? / having an obnoxiously loud conversation
+**关键词**：She's way too gorgeous. / She's his niece? / She's his / having an obnoxiously loud conversation
 **为什么这样写**：八卦以三段对话直接灌进耳朵——信息的粗粝度与他的睡意同步；"nonsensical" 的四个问句是睡意大脑的推理步进器，每问一句就离真相近一寸。侄女这个词的荒谬感（Lucas 有家人吗？）正是喜剧引信。
 **读者视角提示**：注意他此刻还不知道 Lucas 早知道 Marella——八卦的荒谬在他听来是另一个女人的故事；读者手里握着答案，等他自己撞上去。
 
@@ -139,7 +139,7 @@ modified: "2026-11-28"
 |---|---|---|
 | grumbled | 咕哝抱怨 | "I didn’t," I grumbled. "Have you never seen a woman before?" |
 | glared | 怒目而视 | I glared and nodded. |
-| collided | 猛撞（过去式） | I wasn’t sure which of us moved first, but suddenly, in a flash of teeth, we collided. |
+| vacillated | 摇摆；犹豫 | With each second that passed, I vacillated between anger at Lucas for bringing her here and annoyance at myself for believing that possible. |
 
 ## 一句话总结
 晨归的病历复诊（三个 I'd be 的旧梦想清单）；不敢进门——"先翻脸的不正是我"；渴几小时回潮、梦里她的指甲刮背；被新兵八卦"Lucas 的侄女穿短红裙"惊起，冲到大厅正见 Lucas 陪她讲画（那画对她是攻击）；嫉妒让他重新掂量"不喝活人血"，无声对视 snap 对上、smirk 应答——灵魂深处他知道：她会成为那个意义的一部分。

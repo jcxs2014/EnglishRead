@@ -18,7 +18,7 @@ modified: "2026-11-28"
 > **原句 1:** "It took a level of self-control I wasn't sure I possessed to finally grit my teeth and leave the square behind entirely, and as I walked home, I felt the continuous urge to turn around and run back to the apartment. Flashes of possibility danced across the edges of my vision. I imagined running back to the apartment, beating my fists against the door until she opened for me, pulling her face towards mine, knocking over one of those stupid plants as I pushed her against the wall, and…"
 
 **中文理解**：咬紧牙关把广场整个抛在身后，需要一种我都不确定自己是否拥有的自控力；往住处走的一路，我都有股连绵的冲动想转身跑回公寓。各种可能性的碎片在我视野边缘跳舞。我想象自己跑回去、用拳头砸门直到她开门、把她的脸拽向我、推她抵墙时撞翻一盆那些蠢绿植，然后……
-**关键词**：a level of self-control / the continuous urge / Flashes of possibility / pushing her against the wall
+**关键词**：a level of self-control / the continuous urge / Flashes of possibility / knocking over one of those stupid plants
 **为什么这样写**：欲望写成 continuous urge 的物理拉力（身体想回头），幻想则用电影运镜堆动作（砸门 → 拽脸 → 撞翻绿植）——省略号在画面最热处切断，把想象权的尾灯留给读者；"self-control I wasn't sure I possessed" 的自我估价已经标出本章全部张力：他不确定自己守得住。
 **读者视角提示**：这是 Garrett 欲望线的第一次全景——记住这盆" stupid plants"，它下一块立刻变成冷水；他的欲望始终与自嘲共生。
 
@@ -60,7 +60,7 @@ modified: "2026-11-28"
 > **原句 7:** "He raised his eyebrows and cocked his head. "A bit distracted, are we?" he asked, leaning around me to open the door beside me with a key from his pocket. It was only then that I realized I'd wandered all the way back to the monastery, and I'd been standing outside for several minutes. … "No," I replied hastily, following him through the heavy door. … His only response was a derisive snort."
 
 **中文理解**：他扬起眉毛、歪了歪头。「有点心不在焉啊，我们？」他一边问，一边绕过我用口袋里的钥匙开了旁边的门。直到那一刻我才意识到，我已经一路游荡回了修道院，而且在外面站了好几分钟。……「没有，」我仓促应答，跟着他进了那扇沉重的门。……他唯一的回应是一声轻蔑的哼鼻。
-**关键词**："A bit distracted, are we?" / wandering all the way back to the monastery / standing outside for several minutes / a derisive snort
+**关键词**："A bit distracted, are we?" / a derisive snort / standing outside for several minutes / a derisive snort
 **为什么这样写**：被捕的瞬间用"失神时长"定价（站了几分钟）——他连回来的路都没走明白，欲望接管了导航；Lucas 的问句以"我们"收尾（are we?），把师徒绑成共谋单位；哼鼻一声是全文最简的审讯开场白——不追问、先记账。
 **读者视角提示**：注意 Lucas 的克制——他看见了却不在楼下戳穿（下一块的摄像头说明他懂规矩），审问被刻意留到安全屋：这个组织教人的第一课永远是闭嘴的场合。
 
