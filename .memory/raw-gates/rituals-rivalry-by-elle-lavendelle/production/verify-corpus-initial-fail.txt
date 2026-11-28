@@ -1,0 +1,13 @@
+=== 语料层验收（P0-0）: rituals-rivalry-by-elle-lavendelle ===
+text/ 件数: 49
+  [1] 件数 49 == 预期 49  OK
+  [4] 无字面转义符 / LaTeX 命令  OK
+  [2] 人物锚点双向：本篇 49 组 / 互查 2352 组（共享人物 3 个已豁免）  FAIL
+  [3] 首末句抽印已跳过（--quiet-edges）
+
+FAIL  ch20 本篇含他篇 ch04 的人物「Do I want to be」（长篇里角色跨章出现属正常；续章人物请用 --shared 豁免）
+FAIL  ch32 本篇含他篇 ch34 的人物「I’ve never been in love」（长篇里角色跨章出现属正常；续章人物请用 --shared 豁免）
+FAIL  ch12 未命中本篇人物「Aurora」
+
+=== P0-0 语料验收: FAIL（FAIL 3 / WARN 0）===
+**这一层不过，下面所有门禁的绿都是假的**（方案 §10.1）
