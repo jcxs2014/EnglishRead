@@ -57,10 +57,10 @@ modified: "2026-11-28"
 **为什么这样写**：八卦以三段对话直接灌进耳朵——信息的粗粝度与他的睡意同步；"nonsensical" 的四个问句是睡意大脑的推理步进器，每问一句就离真相近一寸。侄女这个词的荒谬感（Lucas 有家人吗？）正是喜剧引信。
 **读者视角提示**：注意他此刻还不知道 Lucas 早知道 Marella——八卦的荒谬在他听来是另一个女人的故事；读者手里握着答案，等他自己撞上去。
 
-> **原句 7:** "I stood up and stumbled towards the door, ready to tell them off. I couldn't tell how long I'd been sleeping—the shadows seemed longer inside the room, but everything still felt hot. … When I flung the door open, I was met with two startled men. I recognized them as two new recruits. They were both younger than me. I was pretty sure they'd never been out on actual patrol yet. … Their wide eyes softened into amusement when they saw it was me and not a more senior member. … "Oh, hey, Garrett," the taller one—Carson?— said. "Sorry, were you sleeping?""
+> **原句 7:** "When I flung the door open, I was met with two startled men. I recognized them as two new recruits. They were both younger than me. I was pretty sure they'd never been out on actual patrol yet. … Their wide eyes softened into amusement when they saw it was me and not a more senior member. … "Oh, hey, Garrett," the taller one—Carson?— said. "Sorry, were you sleeping?""
 
 **中文理解**：我起身跌向门口，准备训人。睡多久了我不知道——屋里的影子似乎变长了，可一切还是热的。……我猛地拉开门，撞见两个受惊的男人。认出来是两个新兵，都比我年轻。我相当确定他们还没上过真正的巡逻。……看清楚是我而不是哪位前辈时，他们瞪圆的眼睛软化成了逗趣。「哦，嘿， Garrett，」高个的那个——Carson?——说。「抱歉，吵你睡觉了？」
-**关键词**：the shadows seemed longer inside the room / never been out on actual patrol yet / softened into amusement / "Sorry, were you sleeping?"
+**关键词**：never been out on actual patrol yet / softened into amusement / "Sorry, were you sleeping?"
 **为什么这样写**：训人的气势在门开的瞬间被资历现实打回（他们眼里的 amused）——等级社会的微表情写实；影子变长与"还是热的"并置，睡了几小时成谜——时间感的错乱与他的新生理同步。Carson 的问号记忆（Carson?）连同僚名字都存不稳——他的心不在别处。
 **读者视角提示**：记住这两个"没上过巡逻"的新兵——他们是他昨天的镜像（梦想满格、经验为零）；本章末尾他们对"侄女"的兴奋与他对她的占有形成双读。
 
