@@ -54,7 +54,7 @@ modified: "2026-11-28"
 
 - **中文理解**：Aubrey 忙说这太隆重了，又没发现什么新行星，完全没必要。Dean 回了三个字：对我而言有必要。他把蛋糕推上台面放好气球，掀开盒盖——粉色的、她最爱的颜色，每朵花心里都嵌着糖珠，中间还有一行字。
 - **关键词**：a new planet / Not to me / her favorite color—pink
-- **为什么这样写**：她的谢绝是自贬式的玩笑（没发现新行星），他的回答短得像盖章："Not to me."三个词把庆祝的裁判权抢了回来——在她的价值体系里成就不算什么，在他的体系里她是全部。蛋糕的粉色与糖珠写得出奇细，因为他研究过她的每一个"最爱"：这本庆典手册他心里早就编好了。
+- **为什么这样写**：她的谢绝是自贬式的玩笑（没发现新行星），他的回答短得像盖章："Not to me."三个词把庆祝的裁判权抢了回来——在她的价值体系里成就不算什么，在他的体系里她是全部。蛋糕的粉色与糖珠写得出奇细——他连她最爱的颜色都记得：这本庆典手册他心里早就编好了。
 - **读者视角提示**：对比 ch02 妈妈的"这不是工作"——同一件事，母亲不认、他加冕；本章的全部暖意都从这组对照里长出来。
 
 > **原句 7:** "I'm so proud of you." I drop my tone so she knows I'm serious. Rather than looking at the camera, she's now looking at me behind it—just how she does when we film. … She carefully sets the cake down. "You're going to make me cry."
@@ -66,7 +66,7 @@ modified: "2026-11-28"
 
 > **原句 8:** "I know, gorgeous," slips out before I can stop it. "But, uh, I-I'm good to go for then." … "Good." She takes another bite. "So, what do you want to do tonight? Watch a movie? Or I can kick your ass at poker again. Or we could–"
 
-- **中文理解**：商定周四调查时，一句"我知道，美女"没刹住滑了出来，Dean 立刻结巴找补"我、我到时候没问题"。Aubrey 咬着蛋糕追问今晚干什么：看电影？还是再在扑克上虐你一顿？
+- **中文理解**：敲定调查日期时，一句"我知道，美女"没刹住滑了出来，Dean 立刻结巴找补"我、我到时候没问题"。Aubrey 咬着蛋糕追问今晚干什么：看电影？还是再在扑克上虐你一顿？
 - **关键词**：slips out before I can stop it / I-I'm good to go / kick your ass at poker
 - **为什么这样写**："gorgeous"的失守与"uh, I-I'm"的结巴是同一口气的两次漏电——称呼是心里话的先行官，找补是理智的追赶；而她只轻轻一句"Good"就放过了，要么没听出分量，要么替他圆了场。打牌的日常邀约立刻把气氛垫回安全区，这种"险情—日常"的交替是本章的呼吸节奏。
 - **读者视角提示**：这是 Dean 第一次当面叫出"gorgeous"——请记住这次她没接住；第一次被她听见并且读懂的那天，关系就换挡了。
