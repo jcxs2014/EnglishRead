@@ -53,7 +53,7 @@ modified: "2026-11-28"
 > **原句 6:** "I eyed the swirling water nervously, remembering what had happened when I'd taken a sip in her apartment. … She, on the other hand, was no longer bound by that particular piece of the curse, and she reached in and swirled her fingers around in the clear water. … "Why can you touch the water and I can't?" I asked, feeling an uncomfortable tickling sensation at the back of my throat. I was thirsty, but I knew it wasn't for this."
 
 **中文理解**：还没意识到已经走近，我一抬头，我们已经站在 Piazza Centrale 的喷泉旁。……我紧张地盯着打旋的水，想起在她公寓喝了一口之后的下场。……而她已不受诅咒那条条款约束，伸手探进清水，指尖在水里打圈。「为什么你能碰水我不能？」我问，喉咙后部泛起一阵不舒服的痒。我渴——但我知道渴的不是这个。
-**关键词**：eyed the swirling water nervously / no longer bound by that piece of the curse / Why can you touch the water? / I knew it wasn't for this
+**关键词**：eyed the swirling water nervously / no longer bound by that piece / Why can you touch the water? / I knew it wasn't for this
 **为什么这样写**：同一池水两种身份——她的自由与他的刑具在一臂之隔内对照；"I knew it wasn't for this" 是本章最清醒的一句：他知道自己的渴另有源头，欲望的科目划分得一丝不苟。痒的感觉与第 12 章"As if on cue"的灼痒呼应——身体规则手册持续更新。
 **读者视角提示**：注意"她搅水"的从容——条款的部分兑现让她成了例外；例外本身就是信息（为什么是她），她的疑问也是读者的疑问。
 
