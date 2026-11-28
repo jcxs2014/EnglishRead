@@ -1,0 +1,67 @@
+{
+ "book": "see-through-by-emily-tudor",
+ "chapter": "ch14",
+ "text": "notes/books/novels/see-through-by-emily-tudor/text/ch14_chapter_14.txt",
+ "facts": [
+  {
+   "fact": "简报会上 Aubrey 手抖着摆板强撑镇定；Dean 同样紧张——这栋房子的研究资料让他觉得深浅未知。",
+   "anchor": "I see Aubrey’s hand shaking as she sets up the small board",
+   "start": 33,
+   "end": 91
+  },
+  {
+   "fact": "Cooper 自报阵营：他是「无法解释之事」的坚定信者；Dean 点评两票对两票（Maven 只是来支持闺蜜）。",
+   "anchor": "I’m a big believer in things that can’t be explained",
+   "start": 596,
+   "end": 648
+  },
+  {
+   "fact": "老宅简报：先查殡仪馆入口（家族经营多年）；地下室有带冷冻柜的停尸间——妈妈管防腐、爸爸管礼仪安排，她断言那片仍有灵体徘徊。",
+   "anchor": "There’s a morgue in the basement with cold freezers",
+   "start": 1104,
+   "end": 1155
+  },
+  {
+   "fact": "她轻声承认：上次踏进这栋房子，就是见 Adrian 的最后一面。",
+   "anchor": "I haven’t been back in my house since I saw Adrian for the last time",
+   "start": 1928,
+   "end": 1996
+  },
+  {
+   "fact": "旧案回顾：一台被牢牢锁在三脚架上的重相机曾自己倒下——无风、无解释，当年还发生过几次无法解释的事。",
+   "anchor": "At one point, it tipped over. No wind",
+   "start": 3360,
+   "end": 3397
+  },
+  {
+   "fact": "Maven 的岗位：车库控制中心实时盯监控；她原想进屋，Aubrey 坚持不让她冒险。",
+   "anchor": "you’ll be stationed here, in the garage",
+   "start": 1761,
+   "end": 1800
+  },
+  {
+   "fact": "Aubrey 委托最终决定权：一旦自己陷进去失去理性，授权 Dean 把大家（把她）撤离——因为她知道自己那时不会听劝。",
+   "anchor": "I want you to have the final say",
+   "start": 5682,
+   "end": 5714
+  },
+  {
+   "fact": "Dean 预告她很固执，必要时亲自把她扛出去；她把手贴上他的脸颊说「我就指望这个」。",
+   "anchor": "I’ll carry you out of the house myself if I need to",
+   "start": 6739,
+   "end": 6790
+  },
+  {
+   "fact": "Dean 的跟随哲学：从来不是他在放行，而是一直跟着她走——支持而非阻拦，她要做他就撑到底。",
+   "anchor": "You should know I’ve never let you do anything. I always follow your lead",
+   "start": 6962,
+   "end": 7035
+  },
+  {
+   "fact": "Cooper 离场时神神秘秘只说有个「非常重要的约会」，不肯透露对象——Dean 把这事记下存疑。",
+   "anchor": "I have a very important date to get to",
+   "start": 4603,
+   "end": 4641
+  }
+ ]
+}
