@@ -1,0 +1,54 @@
+{
+  "chapter": "ch02",
+  "facts": [
+    {
+      "anchor": "I drop my keys into the ceramic bowl by the door and hear the lock catch behind me with a heavy mechanical click. Three locks in total.",
+      "start": 772,
+      "end": 907,
+      "fact": "Sophia 进屋后把钥匙放进门边的陶瓷碗，听见门锁在身后咔哒合上；父亲的公寓共有 Three locks in total（三道锁）。"
+    },
+    {
+      "anchor": "Someone went through this drawer and tried to put everything back the way they found it.",
+      "start": 2520,
+      "end": 3504,
+      "fact": "Sophia 拉出抽屉并检查衣橱和客厅，发现衣服、西装顺序、书架、地毯及地板都有被翻动或扰动后复原的痕迹。"
+    },
+    {
+      "anchor": "It takes me three hours. I almost miss it.",
+      "start": 3878,
+      "end": 5804,
+      "fact": "Sophia 差点报警，但想到父亲与黑帮的关系后收起手机，转而搜寻；找了 three hours 后，她在父亲从 November to March 穿的冬衣夹层发现一本 maybe four by six inches 的笔记本。"
+    },
+    {
+      "anchor": "Our secret language, stellina. Just for us.",
+      "start": 6313,
+      "end": 6933,
+      "fact": "Sophia 认出笔记本用的是父亲在她 eight years old 时教她的轮换替换密码；父女曾把它作为秘密语言 stellina 互留纸条，她随后坐在地板上开始阅读。"
+    },
+    {
+      "anchor": "I slide the notebook under the couch cushion before I open the door.",
+      "start": 6939,
+      "end": 8814,
+      "fact": "Two men 以 Two precise raps 敲门来访；Sophia 开门前把笔记本藏到沙发垫下，来使称 Mr. Voronov 要谈她父亲的账目。"
+    },
+    {
+      "anchor": "“Marco was a valued associate of this organization.”",
+      "start": 11849,
+      "end": 14423,
+      "fact": "Dominic Voronov 自报身份，称 Sophia 的父亲 Marco 是其组织的 valued associate；Marco 负责多组财务关系，去世时留下 significant outstanding balance，因为他监管的一批资金在转运途中没有抵达目的地。"
+    },
+    {
+      "anchor": "Until the balance is cleared.",
+      "start": 14879,
+      "end": 15665,
+      "fact": "Dominic 知道 Sophia 有 MBA in finance，提出让她进金融部门，提供高薪、公司住房并以薪水抵债，直到 balance is cleared；Sophia 估算即使薪水优厚也需工作 years。"
+    },
+    {
+      "anchor": "“When do I start?” I ask.",
+      "start": 15912,
+      "end": 17074,
+      "fact": "Sophia 问若拒绝会怎样，Dominic 以沉默暗示没有真正的拒绝余地；她承认自己想进入父亲所在的组织、查清父亲是否死于非命，于是问何时开始，Dominic 答 “Monday”。"
+    }
+  ],
+  "turning_point": "第8条：Sophia 主动问 “When do I start?”，决定接受 Dominic 的安排进入组织调查父亲之死；Dominic 答 “Monday”。"
+}

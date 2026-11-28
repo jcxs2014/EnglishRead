@@ -68,6 +68,12 @@ modified: "2026-11-28"
 **为什么这样写**：句子先承认压迫，再承认欲望，拒绝把选择写成单纯受害；“machine”把组织写成吞噬个人却提供答案的系统，精准对应她的调查目标。
 **读者视角提示**：Sophia 不是没有看见危险，而是把查清父亲生死真相置于安全之上。
 
+> **原句 10:** "Because I don’t believe it was a heart attack. … “When do I start?” I ask. … “Monday,” he says."
+**中文理解**：Sophia 不相信父亲死于心脏病，于是问 Dominic 何时开始；他几乎微笑，回答“周一”。
+**关键词**：don’t believe / When do I start / Monday
+**为什么这样写**：三个片段把怀疑、主动提问与具体答复连成决定链；“When do I start”把被迫雇佣改写成她主动进入组织，而“Monday”让选择立刻获得时间落点。
+**读者视角提示**：她不是忘记危险，而是决定用进入组织的方式查清父亲之死。
+
 ## 本章词汇
 
 ### ⭐⭐⭐ 高级
