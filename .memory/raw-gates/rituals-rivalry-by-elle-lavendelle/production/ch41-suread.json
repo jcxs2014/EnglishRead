@@ -1,0 +1,43 @@
+{
+ "book": "rituals-rivalry-by-elle-lavendelle",
+ "chapter": "ch41",
+ "text": "notes/books/novels/rituals-rivalry-by-elle-lavendelle/text/ch41_41_sterling.txt",
+ "facts": [
+  {
+   "fact": "Aurora 发短信说自己请病假。",
+   "anchor": "I called in sick.",
+   "start": 41,
+   "end": 58
+  },
+  {
+   "fact": "她说没什么严重。",
+   "anchor": "It’s nothing serious, I promise.",
+   "start": 67,
+   "end": 99
+  },
+  {
+   "fact": "Aurora 说自己有妈妈的汤和 healing potion，很快会好。",
+   "anchor": "But I’m fine. I have my mom’s famous soup and a healing potion. I’ll be better in no time.",
+   "start": 417,
+   "end": 507
+  },
+  {
+   "fact": "Sterling 感到 cottage 一直在纠缠他，今天尤其像在挑衅。",
+   "anchor": "The cottage is haunting me. It always has, but it feels especially taunting today.",
+   "start": 710,
+   "end": 792
+  },
+  {
+   "fact": "他觉得有什么东西变了。",
+   "anchor": "Something has changed.",
+   "start": 795,
+   "end": 817
+  },
+  {
+   "fact": "那晚 Sterling 久违地独自度过，没有晚安短信也没有晚安吻。",
+   "anchor": "For the first time in a while, I spend an entire evening without her. No goodnight text. No goodnight kiss.",
+   "start": 1685,
+   "end": 1792
+  }
+ ]
+}
