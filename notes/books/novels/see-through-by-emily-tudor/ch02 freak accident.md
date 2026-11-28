@@ -20,7 +20,7 @@ modified: "2026-11-28"
 - **中文理解**：妈妈说：这不是工作，Aubrey，你需要一份真正的工作。Aubrey 压低声音反驳：我有真正的工作，能付账单、能让我快乐——只是你从没想支持过我。声音里的败意每次都一样，说完"我要挂了，我在工作"就结束了通话。
 - **关键词**：a real job / pays my bills / voice defeated
 - **为什么这样写**：母女俩用的都是"real job"三个字，定义却完全不同——妈妈的版本是稳定与保障，女儿的版本是热爱与账单；同一短语的两副面孔把代际冲突压进一次用词之争。"voice defeated"和"just how it always is"说明这不是争吵而是循环：她连辩解都是流程化的，退出对话的方式是"我在工作"——用妈妈不承认的那份工作当挡箭牌。
-- **读者视角提示**：注意她挂电话的顺序——先声明自己在工作再挂断，这是用事业身份自我确认的小仪式；结合上一章 Dean 家里的坚定语气，此处人前人后的反差才成立。
+- **读者视角提示**：注意她挂电话的顺序——先声明自己在工作再挂断，这是用事业身份自我确认的小仪式；结合上一章 Dean 人前强装镇定的语气，此处人前人后的反差才成立。
 
 > **原句 2:** "My first question was if he was okay, and I didn't get the answer I had wanted. Adrian, my twin brother, had fallen down the stairs, broken his neck, and died. He shouldn't have died from his injuries, but he did. The police called it a freak accident. One in a million."
 
