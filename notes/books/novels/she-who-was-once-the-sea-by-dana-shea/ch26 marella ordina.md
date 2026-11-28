@@ -39,7 +39,7 @@ modified: "2026-11-28"
 > **原句 4:** "Ordina wrinkled her nose. "Please tell me that you don't believe the Fratello is in love with you." … I whipped my head to face her so quickly that my neck cracked. "What did you say?" … She took a step towards me, something between threat and pity in her voice as she spoke. "Marella, I know about your silly bargain. The Witch told us everything.""
 
 **中文理解**： Ordina 皱起鼻梁。「求你别告诉我，你信那个 Fratello 爱上了你。」……我猛地转头面向她，脖子都咔了一下。「你说什么？」……她朝我迈一步，声音里威胁与怜悯各半。「 Marella，你那笔蠢交易我知道。女巫全告诉我们了。」
-**关键词**：you don't believe the Fratello is in love with you. / my neck cracked. / I know about your silly bargain. / The Witch told us everything.
+**关键词**：believe the Fratello is in love / my neck cracked. / I know about your silly bargain. / The Witch told us everything.
 **为什么这样写**：信息炸弹的前摇是姐妹的鄙视——她用讥讽包装毁灭；"told us everything" 的复数 us 首次坐实（第 22 章她自嘲过这个词的空）。脖子咔的一声是身体对信息的物理应答—— shocked 写到颈椎。
 **读者视角提示**：注意"我们全知道了"意味着什么——女巫主动披露交易，目的只能是让姐妹来拆台；情报本身就是武器投放。
 
