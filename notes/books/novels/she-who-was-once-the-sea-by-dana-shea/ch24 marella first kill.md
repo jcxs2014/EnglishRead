@@ -39,7 +39,7 @@ modified: "2026-11-28"
 > **原句 4:** "But after an hour scanning the streets, hyper-aware of Garrett beside me at every turn, I hadn't drawn any of the attention I was used to. I couldn't hear footsteps tracking me down the alleys, nor could I sense eyes watching me from any of the many dark corners we passed. … "I think you're scaring away our prey," I said, frowning as we turned onto yet another near-empty street."
 
 **中文理解**：可满街扫了一小时——每个转弯都 hyper-aware 地感觉到身旁的 Garrett——我熟悉的那些注意力一个没来。听不到脚步在小巷里跟踪我，也感觉不到任何暗角里有眼睛盯着我们经过。……「我觉得你把猎物吓跑了，」我说，皱着眉拐上又一条空街。
-**关键词**：hyper-aware of Garrett beside me / none of the attention I was used to / footsteps tracking me down the alleys / you're scaring away our prey
+**关键词**：hyper-aware of Garrett beside me / any of the attention I was used to / footsteps tracking me down the alleys / you're scaring away our prey
 **为什么这样写**：猎场失灵的诊断书以数据呈交（一小时/零目击）——他的存在被写成威慑物， predator 的生态学被一个人类搅局；"hyper-aware" 的双刃（警戒他=忽略猎场）她此刻还没算明白。
 **读者视角提示**：记住这个因果——他让她安全，也让她失业；这句话的怨气里藏着她自己没认账的依赖。
 
