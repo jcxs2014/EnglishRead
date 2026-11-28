@@ -1,0 +1,55 @@
+{
+ "book": "see-through-by-emily-tudor",
+ "chapter": "ch03",
+ "text": "notes/books/novels/see-through-by-emily-tudor/text/ch03_chapter_3.txt",
+ "facts": [
+  {
+   "fact": "Dean 为舱内病人 Steve 连跑两次 MRI 扫描约 five minutes，扫完让同事 Patrick 领 Steve 出去",
+   "anchor": "back-to-back for about five minutes",
+   "start": 354,
+   "end": 389
+  },
+  {
+   "fact": "Cooper 是 Dean 的同事兼朋友，两人在门诊放射科 MRI 组周末搭班；一次喝醉互诉一切后 Cooper 知道 Dean 暗恋不回报他的挚友 Aubrey，从此常拿这事打趣他",
+   "anchor": "We went out one night, got hammered",
+   "start": 3746,
+   "end": 3781
+  },
+  {
+   "fact": "Aubrey 的频道距 one million 只差 a few hundred，Dean 一整天反复刷新她的频道，并提前订好庆祝蛋糕打算下班过街去取",
+   "anchor": "a few hundred away now",
+   "start": 878,
+   "end": 900
+  },
+  {
+   "fact": "Dean 带着气球、鲜花、香槟和 Aubrey 最爱的蛋糕上门庆祝，Aubrey 从 Dean 手臂里接过花束",
+   "anchor": "she grabs the bouquet from my arm",
+   "start": 6428,
+   "end": 6461
+  },
+  {
+   "fact": "Aubrey 让 Dean 给她和蛋糕与气球合影，Dean 接过她的手机拍下照片并夸她可爱",
+   "anchor": "Will you take a picture of me",
+   "start": 7530,
+   "end": 7559
+  },
+  {
+   "fact": "Aubrey 的哥哥已在一场事故中去世；她说哥哥正是她退学去做这份事业的原因，如今她也不与父母谈起哥哥",
+   "anchor": "the whole reason I decided to drop out",
+   "start": 10438,
+   "end": 10476
+  },
+  {
+   "fact": "Aubrey 从未告诉 Dean 她和 Shane（Dean 曾讨厌的那位男友）之间发生了什么——他某天还在她身边，次日就消失了",
+   "anchor": "One day, he was here, and the next day",
+   "start": 12268,
+   "end": 12306
+  },
+  {
+   "fact": "场地方邮件回复天气放晴即可进行，Aubrey 问 Dean Thursday 是否可行，Dean 答只要她开口哪天都行",
+   "anchor": "Does Thursday work for you?",
+   "start": 9221,
+   "end": 9248
+  }
+ ]
+}
