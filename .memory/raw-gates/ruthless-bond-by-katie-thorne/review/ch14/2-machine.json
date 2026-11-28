@@ -1,0 +1,308 @@
+{
+  "chapter": 14,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/ruthless-bond-by-katie-thorne/ch14 chapter fourteen.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/ruthless-bond-by-katie-thorne/text/ch14_chapter_fourteen.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "I call Becca on Tuesday night because I need to hear a voice that belongs to the world I used to live in",
+          "ok": true,
+          "pos": 24
+        },
+        {
+          "text": "She picks up on the third ring. I can hear music in the background, something electronic and low, and the clink of glass",
+          "ok": true,
+          "pos": 130
+        }
+      ],
+      "words": 47
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "But I can’t. Not because I think she wouldn’t believe me, though she probably wouldn’t. Because saying it out loud would",
+          "ok": true,
+          "pos": 3000
+        },
+        {
+          "text": "If I say it out loud, the arm’s length collapses",
+          "ok": true,
+          "pos": 3507
+        }
+      ],
+      "words": 42
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "Screw the debt. Just come home",
+          "ok": true,
+          "pos": 3872
+        },
+        {
+          "text": "Where is home? The studio apartment I was subletting before I came here, the one I couldn’t afford on an empty bank acco",
+          "ok": true,
+          "pos": 3970
+        },
+        {
+          "text": "“I can’t come home yet,” I say",
+          "ok": true,
+          "pos": 4493
+        }
+      ],
+      "words": 52
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "“He’s not pressuring me.” That’s almost true. He’s not pressuring me in any way I can describe to a woman sitting in a b",
+          "ok": true,
+          "pos": 5329
+        },
+        {
+          "text": "What he’s doing is worse than pressure. Pressure you can push back against",
+          "ok": true,
+          "pos": 5590
+        },
+        {
+          "text": "operates below the level where resistance is possible",
+          "ok": true,
+          "pos": 5698
+        }
+      ],
+      "words": 55
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "He pulled me toward him by the wrist. And I didn’t resist, because my body was screaming yes with a volume that drowned ",
+          "ok": true,
+          "pos": 7394
+        },
+        {
+          "text": "Was the screaming mine",
+          "ok": true,
+          "pos": 7735
+        }
+      ],
+      "words": 37
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "The first time he touched my hand, I felt it for hours. The first time he brushed my arm in the hallway, my whole body o",
+          "ok": true,
+          "pos": 9408
+        }
+      ],
+      "words": 39
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "That’s not a love story. That’s a dose-response curve",
+          "ok": true,
+          "pos": 9794
+        },
+        {
+          "text": "I stare at the two columns. The evidence is not conclusive. A good analyst would say the sample size is too small, the v",
+          "ok": true,
+          "pos": 13303
+        }
+      ],
+      "words": 48
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 50,
+        "关键词": 0,
+        "为什么这样写": 46,
+        "读者视角提示": 29
+      },
+      "cjk_ratio": {
+        "中文理解": 0.71,
+        "关键词": 0.0,
+        "为什么这样写": 0.61,
+        "读者视角提示": 0.81
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 63,
+        "关键词": 0,
+        "为什么这样写": 48,
+        "读者视角提示": 24
+      },
+      "cjk_ratio": {
+        "中文理解": 0.79,
+        "关键词": 0.0,
+        "为什么这样写": 0.89,
+        "读者视角提示": 0.92
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 60,
+        "关键词": 0,
+        "为什么这样写": 46,
+        "读者视角提示": 25
+      },
+      "cjk_ratio": {
+        "中文理解": 0.78,
+        "关键词": 0.0,
+        "为什么这样写": 0.51,
+        "读者视角提示": 0.66
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 56,
+        "关键词": 0,
+        "为什么这样写": 43,
+        "读者视角提示": 33
+      },
+      "cjk_ratio": {
+        "中文理解": 0.75,
+        "关键词": 0.0,
+        "为什么这样写": 0.61,
+        "读者视角提示": 0.92
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 55,
+        "关键词": 0,
+        "为什么这样写": 43,
+        "读者视角提示": 20
+      },
+      "cjk_ratio": {
+        "中文理解": 0.75,
+        "关键词": 0.0,
+        "为什么这样写": 0.59,
+        "读者视角提示": 0.74
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 47,
+        "关键词": 0,
+        "为什么这样写": 36,
+        "读者视角提示": 21
+      },
+      "cjk_ratio": {
+        "中文理解": 0.71,
+        "关键词": 0.0,
+        "为什么这样写": 0.64,
+        "读者视角提示": 0.91
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 54,
+        "关键词": 0,
+        "为什么这样写": 41,
+        "读者视角提示": 28
+      },
+      "cjk_ratio": {
+        "中文理解": 0.79,
+        "关键词": 0.0,
+        "为什么这样写": 0.61,
+        "读者视角提示": 0.93
+      }
+    }
+  ],
+  "form": {
+    "h1": "14. Chapter Fourteen",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 7,
+    "block_median": 7,
+    "block_range": [
+      5,
+      13
+    ],
+    "profile": "novels",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 7,
+    "quote_long": 0,
+    "segments": 15,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 2705,
+    "block_target": [
+      5,
+      8
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 30 章中位 7、最高 13（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

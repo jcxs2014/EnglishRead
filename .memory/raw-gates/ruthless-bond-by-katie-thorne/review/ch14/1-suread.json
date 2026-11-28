@@ -1,0 +1,54 @@
+{
+  "chapter": "ch14",
+  "facts": [
+    {
+      "anchor": "I call Becca on Tuesday night",
+      "start": 35,
+      "end": 64,
+      "fact": "周二晚 Sophia 给 Becca 打电话，想听旧世界声音；Becca 第三次铃声接听，背景有音乐和玻璃声，Sophia 原本的二十七岁、MBA、事业和生活路径被改变。"
+    },
+    {
+      "anchor": "my employer’s family isn’t human and also I kissed him last night",
+      "start": 998,
+      "end": 1063,
+      "fact": "Sophia 没有回复 Becca 的多数消息，因为无法说清父亲密码本、雇主家族非人、昨夜吻过 Dominic、怀疑自己失常；她只说事情忙、工作公寓还好。"
+    },
+    {
+      "anchor": "my father owed money to a business associate",
+      "start": 1836,
+      "end": 1880,
+      "fact": "Sophia 给 Becca 讲过清理后的债务故事，称父亲欠生意伙伴钱、她在还债；Becca 不细究即接受并建议找律师。"
+    },
+    {
+      "anchor": "If I say it out loud, the arm’s length collapses.",
+      "start": 3620,
+      "end": 3669,
+      "fact": "Becca 听出“but”，Sophia 无法只回答没有越界；她想告知全部，却怕说出口就消除自我疏离、暴露不可逆真相，最后称只是累。"
+    },
+    {
+      "anchor": "You know you can come home, right? Screw the debt.",
+      "start": 3967,
+      "end": 4017,
+      "fact": "Becca 转入安慰，建议 Sophia 放弃债务回家；Sophia 表面谈谈，内心认为自己不属于旧住处，最接近 home 的是与 Dominic 相处。"
+    },
+    {
+      "anchor": "“I can’t come home yet,” I say.",
+      "start": 4635,
+      "end": 4666,
+      "fact": "Sophia 拒绝回家，说需要完成已经开始的事；对 Becca 只说是父亲留下的事，现在无法解释。"
+    },
+    {
+      "anchor": "What he’s doing is worse than pressure.",
+      "start": 5799,
+      "end": 5838,
+      "fact": "Sophia 否认被压迫或利用债务索取，但承认正在发生的事比压力更糟，且在可抵抗之下操作；Becca 仍担心安全，Sophia 说 no one hurting 并保证安全。"
+    },
+    {
+      "anchor": "Was the screaming mine?",
+      "start": 7984,
+      "end": 8007,
+      "fact": "Sophia 挂电话后分析被牵引与压下理性的过程，追问身体呐喊是否出自自己，认为不普通、不减退、会增强，并考察信号/迫害者；她保留最初吸引，但怀疑后续被操纵，做两列证据并把页撕下保存，仍无法分离自身欲望。"
+    }
+  ],
+  "turning_point": "第4条：Sophia 无法向 Becca 说出真相，因为会打破 arm’s length 且自己尚未准备；第8条转为内部分析 `Was the screaming mine?`。"
+}
