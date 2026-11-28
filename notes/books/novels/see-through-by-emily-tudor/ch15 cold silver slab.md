@@ -90,7 +90,7 @@ modified: "2026-11-28"
 
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
-| old house | 老宅；旧房子 | "So, if a camera gets knocked over, I let you guys know, and you'll go check it out?" |
+| old house | 老宅；旧房子 | Maven follows me to the garage, and I find myself knowing my way around my old house as if I never stopped living here. |
 | forehead | 前额 | He leans in, his forehead touching mine. |
 | air | 空气 | I slowly walk over to the table, my lungs barely able to take anything in. |
 | catapulted | 弹射；猛地拉回 | I'm catapulted back years ago, when I used to run around this house, laughing and smiling with my brother. |
