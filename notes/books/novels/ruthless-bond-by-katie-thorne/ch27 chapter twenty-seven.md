@@ -45,7 +45,7 @@ modified: "2026-11-28"
 **读者视角提示**：他终于把 Sophia 放在 pack 之上，却是在可能失去她的瞬间才明白。
 
 > **原句 6:** "If DeSanto has harmed her, if he has touched her, if there is a single bruise on her skin that I didn’t put there, there will not be enough left of him to identify."
-**中文理解**：如果 DeSanto 伤害 Sophia、碰过她，或她皮肤上有一处不是 Dominic 留下的淤青，他就不会被剩下到足以辨认。
+**中文理解**：如果 DeSanto 伤害 Sophia、碰过她，或她皮肤上有一处不是 Dominic 留下的淤青，对方将不会剩下足以辨认的尸体或痕迹。
 **关键词**：harmed her / touched her / single bruise / identify
 **为什么这样写**：三个“if”把报复条件逐步降低到任何轻微伤害，“not enough left... to identify”则以彻底消灭威胁收尾；占有语言与暴力承诺重叠。
 **读者视角提示**：这句话暴露 Dominic 已无法区分保护与所有，也无法把报复限制在必要范围内。

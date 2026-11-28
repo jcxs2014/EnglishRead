@@ -30,7 +30,7 @@ modified: "2026-11-28"
 **中文理解**：变成狼后，复杂的一切都变简单。政治、领地争端、联邦调查、从内部吞噬他的伴侣纽带全部退去，只剩下他最纯粹的身份。
 **关键词**：wolf form / complicated / falls away / purest version
 **为什么这样写**：先给总论，再连续列举四类压力，最后落到“purest version”；狼形被写成减法，把长期占据头脑的问题一件件移除。
-**读者视角提示**：他并非在变形时失去自己，而是终于不用同时处理 alpha、儿子、爱人与逃犯的角色。
+**读者视角提示**：他并非在变形时失去自己，而是终于不用同时处理 alpha、儿子、调查对象与爱人的角色。
 
 > **原句 4:** "I hunt. Not because I need to eat, but because the hunting instinct, the chase, the pursuit, the moment of impact, is the only thing that comes close to satisfying the need that’s been building in me for weeks."
 **中文理解**：Dominic 狩猎不是因为需要进食，而是因为狩猎本能、追逐、追捕与撞击瞬间，最接近满足数周以来不断积累的需求。

@@ -53,7 +53,7 @@ modified: "2026-11-28"
 > **原句 7:** "He heard sounds from inside the property that he describes with a precision that makes the hair on my arms stand up. … Howling. Not dogs. I know what dogs sound like."
 **中文理解**：Marco 在 Voronov 的城外物业里听见声音，描述精确到让 Sophia 汗毛竖起。那是嚎叫，不是狗；她知道狗叫是什么样的。
 **关键词**：sounds / precision / Howling / Not dogs
-**为什么这样写**：先强调记录的精确，再排除最普通的解释；“Not dogs”像分析师删掉错误假设，把超常证据一步步逼向唯一剩下的类别。
+**为什么这样写**：先强调记录的精确，再排除最普通的解释；“Not dogs”像分析师删掉错误假设，把超常证据一步步逼向最接近的类别。
 **读者视角提示**：父亲不是在描述一种气氛，而是在做排除法。
 
 > **原句 8:** "The truth doesn’t kill the wanting. If anything, it sharpens it. Now I know what he is, and I want him anyway, and that want is either the most honest thing I’ve ever felt or the most engineered."

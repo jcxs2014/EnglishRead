@@ -36,7 +36,7 @@ modified: "2026-11-28"
 **中文理解**：Sophia 想继续逼问，想抓住 Katya 的肩膀，问父亲究竟遭遇什么，为什么他的笔记像发现不可能之事的人的日记。但 Katya 是她在楼里最接近朋友的人，越过她愿意给予的边界会毁掉唯一建立的联盟。
 **关键词**：push harder / grab her / impossible / alliance
 **为什么这样写**：“grab her by the shoulders”把调查焦虑写成暴力冲动，随后又用“only alliance”刹住；对真相的渴求与对孤立无援的恐惧在同一段里拉扯。
-**读者视角提示**：Sophia 不是没有攻击性，而是第一次学会为关系克制攻击性。
+**读者视角提示**：Sophia 不是没有攻击性，而是开始学会为关系克制攻击性。
 
 > **原句 5:** "“I need to understand what they are. Not to use against them. Because I’ve spent fifteen years working alongside a family I thought I knew, and I’m starting to realize I don’t know the first thing about them.”"
 **中文理解**：Marco 写道，他需要理解这些人是什么，而不是用发现对付他们；他与一个自以为熟悉的家族共事十五年，如今才发现自己对他们一无所知。

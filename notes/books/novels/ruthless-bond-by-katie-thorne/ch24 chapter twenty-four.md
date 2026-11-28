@@ -53,7 +53,7 @@ modified: "2026-11-28"
 > **原句 7:** "Then I wait. In the apartment where I’ve been happy, in the space where he cooked for me and held me and whispered my name against the silver scar on my neck, I wait for the man I love to walk through the door so I can ask him about my father’s murder."
 **中文理解**：Sophia 在自己曾经幸福的公寓里等待。在这个 Dominic 为她做饭、抱她、对着她颈上银疤低语名字的空间，她等他进门，好问起父亲的谋杀。
 **关键词**：wait / been happy / silver scar / father’s murder
-**为什么这样写**：幸福空间被改写成审讯现场，“wait”重复把被动延宕变成主动伏击；爱与质问指向同一扇门，标志关系进入不可逆阶段。
+**为什么这样写**：幸福空间被改写成对质现场，“wait”重复把被动延宕变成主动等待；爱与质问指向同一扇门，标志关系进入不可逆阶段。
 **读者视角提示**：她没有破坏这个地方，只是要求 Dominic 在同一个空间里面对他一直没有说的事。
 
 ## 本章词汇

@@ -45,7 +45,7 @@ modified: "2026-11-28"
 **读者视角提示**：“too little”是相对人类衰老速度而言；真正令人不安的不是年轻，而是技术会让这种年轻变得可比较、可记录。
 
 > **原句 6:** "Viktor doesn’t text casually. Every word from my father is calculated, placed with the precision of a chess move by a man who’s been playing the game for nearly three centuries. The fact that he knows about Sophia already, before I’ve made a single call, tells me his network inside the pack is still more active than I’d like."
-**中文理解**：Viktor 从不随意发短信。他父亲的每个字都像棋步一样精确，而他在 Dominic 尚未打任何电话之前就知道 Sophia 回来了，这说明他在 pack 内的情报网仍比 Dominic 希望的更活跃。
+**中文理解**：Viktor 从不随意发短信。Dominic 的父亲 Viktor 的每个字都像棋步一样精确，而他在 Dominic 尚未打任何电话之前就知道 Sophia 回来了，这说明他在 pack 内的情报网仍比 Dominic 希望的更活跃。
 **关键词**：calculated / precision / chess move / network
 **为什么这样写**：棋局隐喻把父子交流写成策略博弈；“before I’ve made a single call”形成明确的信息差，说明 Dominic 的行动尚未开始，Viktor 已经先行布局。
 **读者视角提示**：短信证明的不只是父亲消息灵通，而是 Dominic 仍活在一套由父亲塑造、且尚未摆脱的信息秩序里。

@@ -53,7 +53,7 @@ modified: "2026-11-28"
 > **原句 7:** "The pull I feel toward Dominic is related to what he is. Not to his appearance, not to the power dynamic, not to any of the mundane explanations I’ve been offering myself for three weeks."
 **中文理解**：Sophia 认为，她对 Dominic 的牵引与他是什么有关，而不是外貌、权力关系，或三周来她给自己的任何普通解释。
 **关键词**：pull / what he is / appearance / power dynamic
-**为什么这样写**：连续排除把调查逼到唯一剩余变量：Dominic 的非人身份；“what he is”从抽象疑问变成吸引力的直接原因，完成本章最大胆的因果跳跃。
+**为什么这样写**：连续排除把调查逼到剩余的关键变量：Dominic 的非人身份；“what he is”从抽象疑问变成吸引力的直接原因，完成本章最大胆的因果跳跃。
 **读者视角提示**：这不是她放弃理性，而是她用新的生物证据重新组织理性。
 
 ## 本章词汇

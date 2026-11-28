@@ -8,7 +8,7 @@ modified: "2026-11-28"
 ## 本章导航
 - **一句话概括**：Sophia 的三字短信把 Dominic 召回对质；他坦白狼人身份、印记与寿命改变，当面变形并承认不后悔占有她，最终尊重她离开的要求，却仍被纽带中的痛苦淹没。
 - **情感弧线位置**：预感到愤怒 → 承认怀疑 → 完整坦白 → 变形恐惧 → 触摸与承认 → 占有辩护 → 主动放手。
-- **Tropes 兑现/反转**：真相没有解除吸引，只让吸引必须接受知情与问责；“保护她”第一次以不跟随、不强迫的形式出现。
+- **Tropes 兑现/反转**：真相没有解除吸引，只让吸引必须接受知情与问责；“保护她”开始以不跟随、不强迫的形式出现。
 - **人物弧光**：Dominic 从控制叙事的人变成被审问的人；Sophia 从接受安慰的人变成要求全部事实与离开权的人。
 - **叙事手法**：三字短信、问答审问、生物学解释、变形场景、触摸转折、离开命令与过去时，把关系推进到公开破裂。
 
@@ -30,7 +30,7 @@ modified: "2026-11-28"
 **中文理解**：Sophia 的心跳在 Dominic 狼耳中清晰得像冲刺。她的恐惧气味突然而尖锐，像物理重击；狼面对伴侣恐惧时无法冷静评估，只会痛苦。
 **关键词**：heartbeat / sprint / fear / anguish
 **为什么这样写**：“devastating clarity”把感知能力写成惩罚，恐惧则让保护本能失去目标；省略号连接声音与气味两条恐惧证据。
-**读者视角提示**：他第一次因为自己的真实形态而无法保护她，因为恐惧来源正是自己。
+**读者视角提示**：他因为自己的真实形态而无法保护她，因为恐惧来源正是自己。
 
 > **原句 4:** "Her hand touches my fur. … The contact sends a shockwave through the bond. I feel it in both bodies, the wolf’s and the man’s, a surge of recognition so powerful that my legs nearly buckle."
 **中文理解**：Sophia 的手碰到狼毛。接触通过纽带形成冲击波，Dominic 在狼与人的两个身体里同时感到强烈认领，腿几乎站立不稳。
@@ -48,7 +48,7 @@ modified: "2026-11-28"
 **中文理解**：Sophia 要求立刻离开 Dominic 的公寓；如果他曾真心爱她、今晚任何一句坦白是真的，就必须让她走出门且不跟随。
 **关键词**：need to leave / Right now / meant anything / without following me
 **为什么这样写**：“Right now”把决定变成即时行动，离开条件则把爱与不控制绑定；她不是请求安慰，而是在测试他是否真能把她的选择放在纽带之上。
-**读者视角提示**：这是他第一次有机会用行动而不是语言证明爱。
+**读者视角提示**：这成为他用行动而不是语言证明爱的机会。
 
 > **原句 7:** "“I loved you,” she says. … “I loved you and you let me love you without telling me the truth. And now I don’t know if any of it was mine.”"
 **中文理解**：Sophia 说，她曾经爱 Dominic。她爱他，而他让她在不知道真相的情况下爱；如今她不知道其中有任何部分真正属于自己。

@@ -45,7 +45,7 @@ modified: "2026-11-28"
 **读者视角提示**：他越能把追踪写成工作，越说明自己知道追踪本身已经越界。
 
 > **原句 6:** "I don’t go to her. I stand in the dark and let the wind carry my scent to her. I watch her body react to the ghost of me, and I add it to the long list of ways I’m destroying the boundary between what she wants and what I’m making her want."
-**中文理解**：Dominic 没有走向 Sophia，而是站在暗处，让风把自己的气味带给她。他看着她对身体对“幽灵般的自己”起反应，并把这计入自己如何摧毁她想要什么与他让她想要什么之间边界的长清单。
+**中文理解**：Dominic 没有走向 Sophia，而是站在暗处，让风把自己的气味带给她。他看着她身体对“幽灵般的自己”起反应，并把这计入自己如何摧毁她想要什么与他让她想要什么之间边界的长清单。
 **关键词**：wind / scent / ghost / boundary
 **为什么这样写**：“ghost of me”把不在场的 Dominic 变成仍能操控感官的存在；“what she wants”与“what I’m making her want”则直接承认欲望被制造。
 **读者视角提示**：他没有碰她，却仍在干预她的身体判断；缺席也可以是一种控制。

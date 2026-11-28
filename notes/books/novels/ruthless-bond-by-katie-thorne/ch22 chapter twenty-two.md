@@ -30,7 +30,7 @@ modified: "2026-11-28"
 **中文理解**：Dominic 真的笑了，安静、真诚，胸口在 Sophia 背后震动。她转身看见他的脸展开，硬朗线条变软，平日的克制被一条死金鱼拆解。
 **关键词**：laugh / genuine / chest shaking / dismantled
 **为什么这样写**：“Now he does laugh”把前文的克制突然打破，“dismantled by a dead goldfish”用荒诞小事衡量他卸防的程度；身体震动让笑声可触。
-**读者视角提示**：让她感到胜利的不是笑话，而是他第一次在她面前不需要维持形象。
+**读者视角提示**：让她感到胜利的不是笑话，而是他在她面前不再需要维持形象。
 
 > **原句 4:** "He used to play this game with me at restaurants. He’d rearrange the salt and pepper shakers and the sugar caddy while I wasn’t looking and I’d have to identify what moved. … “He trained you.”"
 **中文理解**：Marco 常在餐厅与 Sophia 玩游戏：趁她不注意调换盐罐、胡椒罐和糖罐，让她找出什么被移动。Dominic 因此说，他训练了她。

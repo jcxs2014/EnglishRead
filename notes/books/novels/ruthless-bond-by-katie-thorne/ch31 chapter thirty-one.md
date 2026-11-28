@@ -32,23 +32,29 @@ modified: "2026-11-28"
 **为什么这样写**：拒绝直接、不附带道歉，“your problem”把责任放回 Dominic，“different problem”则肯定她自身价值不必以参与犯罪为代价。
 **读者视角提示**：她可以用合法经营支持 pack，却拒绝让支持变成道德共谋。
 
-> **原句 4:** "But she deserves the asking. She deserves a question instead of a claim. One choice that belongs entirely to her."
+> **原句 4:** "Viktor is in Montana. Exiled in everything but name, occupying the family’s property in the mountains outside Kalispell, surrounded by wilderness and silence and the diminishing circle of his own relevance."
+**中文理解**：Viktor 在蒙大拿。除名义外已被流放，占据 Kalispell 外群山中的家族房产，被荒野、寂静与日益缩小的个人影响力包围。
+**关键词**：Montana / Exiled / wilderness / relevance
+**为什么这样写**：“Exiled in everything but name”把正式夺权与实际流放并置；荒野与寂静对应政治空间的消失，“diminishing circle”则说明惩罚不仅是搬家，而是影响力不断缩小。
+**读者视角提示**：他仍拥有家族房产，却已失去让家族围绕自己运转的权力。
+
+> **原句 5:** "But she deserves the asking. She deserves a question instead of a claim. One choice that belongs entirely to her."
 **中文理解**：Dominic 认为 Sophia 值得被询问；她值得一个问题，而不是又一次占有宣言；这个选择应完全属于她。
 **关键词**：deserves the asking / question / claim / belongs entirely to her
 **为什么这样写**：三个“deserves”把求婚从浪漫仪式改成伦理修复，“question instead of a claim”直接对照他过去的行为；“entirely”则强调选择权不可被纽带替代。
 **读者视角提示**：他终于明白，想得到答案与夺取答案不是同一件事。
 
-> **原句 5:** "In the bedroom, Sophia stirs. The bond registers my distress, transmitting the spike of fear through the connection. She appears in the doorway, my shirt falling to mid-thigh, her hair messed, her eyes sleepy and alert at the same time."
+> **原句 6:** "In the bedroom, Sophia stirs. The bond registers my distress, transmitting the spike of fear through the connection. She appears in the doorway, my shirt falling to mid-thigh, her hair messed, her eyes sleepy and alert at the same time."
 **中文理解**：Sophia 在卧室醒来。纽带把 Dominic 的焦虑传给她，她在连接中感到恐惧骤升；她穿着他的衬衫出现在门口，头发凌乱，眼神既困倦又警觉。
 **关键词**：stirs / distress / spike of fear / sleepy and alert
 **为什么这样写**：三个短句从身体动作写到情绪传染，再进入共同生活空间；“sleepy and alert”并置表现她瞬间从休息切换到危机模式。
 **读者视角提示**：纽带不再只是放大欲望，也成为紧急情况下共享警报的系统。
 
-> **原句 6:** "We stand at the window together, watching the snow fall on our city, and I hold on to her and I wait for the phone to ring. … “Roman’s plane went down.”"
+> **原句 7:** "We stand at the window together, watching the snow fall on our city, and I hold on to her and I wait for the phone to ring. … “Roman’s plane went down.”"
 **中文理解**：Dominic 与 Sophia 并肩站在窗前看雪，他抱着她等待电话。最终 Lex 确认，Roman 的飞机坠毁。
 **关键词**：stand at the window / snow / wait for the phone / plane went down
 **为什么这样写**：等待把幸福场景拉成悬念，省略号跳过中间通话，让最后一句以最短形式落下；日常拥抱与空难消息形成强烈反差。
-**读者视角提示**：他们的新生活刚刚开始，家族旧风险便以 Roman 的危机重新闯入。
+**读者视角提示**：他们的新生活刚刚开始，新的危机便以 Roman 的飞机失事重新闯入。
 
 ## 本章词汇
 

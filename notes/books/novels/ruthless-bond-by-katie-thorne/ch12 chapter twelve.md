@@ -51,7 +51,7 @@ modified: "2026-11-28"
 **读者视角提示**：他握住的是脉搏，也像在读取她是否在渴望。
 
 > **原句 7:** "He kisses me like he’s been starving for three weeks and I’m the only thing that exists on his table. His mouth is hot and demanding and it opens mine without asking and his tongue finds mine and the sound I make, a helpless, broken sound that comes from somewhere below my diaphragm, disappears into his mouth."
-**中文理解**：Dominic 像饿了三个月，而 Sophia 是他桌上唯一的食物那样吻她。他的嘴灼热、强硬，未经询问就打开她的嘴；她从横膈膜下方发出的破碎声音消失在他口中。
+**中文理解**：Dominic 像饿了三周，而 Sophia 是他桌上唯一的食物那样吻她。他的嘴灼热、强硬，未经询问就打开她的嘴；她从横膈膜下方发出的破碎声音消失在他口中。
 **关键词**：starving / table / demanding / broken sound
 **为什么这样写**：餐桌比喻把亲吻写成捕食，“without asking”直接点出边界被越过；破碎声音则表现 Sophia 的语言被身体反应吞没。
 **读者视角提示**：欲望是真实的，但真实并不自动等于安全或同意。
