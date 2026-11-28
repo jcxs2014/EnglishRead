@@ -4,88 +4,52 @@
  "text": "notes/books/novels/see-through-by-emily-tudor/text/ch10_chapter_10.txt",
  "facts": [
   {
-   "fact": "Dean 复盘昨晚：她争吵时房间张力前所未有——唯一解释是她也在想着他。",
-   "anchor": "she’s been thinking about me how I’ve been thinking about her",
-   "start": 1571,
-   "end": 1632
+   "fact": "Cooper 上班就缠着 Dean 猜他心情大变的原因——猜新药、猜昨晚做爱、猜中彩票，Dean 逐一否认（他已多年没和任何人睡过）",
+   "anchor": "my change in mood is due to a new medication",
+   "start": 229,
+   "end": 273
   },
   {
-   "fact": "Dean 向 Cooper 坦白昨晚说漏了「撩了多年」；她只盯着他结巴、落荒而逃，全天没回音。",
-   "anchor": "I may have admitted I’ve been flirting with her for years last night",
-   "start": 4707,
-   "end": 4775
+   "fact": "Dean 给病人跑约 six minutes 的扫描并按要求调大音乐——这个电台是 Aubrey 最爱的电台之一，听完满脑是她的粉色头发",
+   "anchor": "this station is one of",
+   "start": 1143,
+   "end": 1165
   },
   {
-   "fact": "Dean 有个上锁的数字日记写心事，Cooper 曾趁他接诊偷看，密码事后已改。",
-   "anchor": "do I have to get into that locked note of yours again",
-   "start": 3898,
-   "end": 3951
+   "fact": "Dean 查病人体重后报对照剂剂量 Six point five，Cooper 主动替他抽好对照剂；扫描停后 Dean 把它推进病人 IV",
+   "anchor": "I check the paper for the",
+   "start": 2778,
+   "end": 2803
   },
   {
-   "fact": "Dean 自责说得太直白怕吓跑她——两人从没有一整天不联系。",
-   "anchor": "I’m worried I might have said too much and scared her off",
-   "start": 5108,
-   "end": 5165
+   "fact": "Cooper 惊得下巴掉地——Dean 坦承昨晚对 Aubrey 说出认识她以来一直在调情；Aubrey 结巴呆住后像房子着火般跑出他家，一整天没理他",
+   "anchor": "His jaw drops, his hand on his chest.",
+   "start": 4780,
+   "end": 4817
   },
   {
-   "fact": "Cooper 判定：一切已摊开、无法再装死，下次调查前两人必谈。",
-   "anchor": "This is the turning point",
-   "start": 6188,
-   "end": 6213
+   "fact": "下班后 Dean 跑了 a few miles、举铁、腿举到极限仍平静不下来；担心吓跑 Aubrey——早上发的帖子她没回，才过 a little over twelve hours，而两人从不一整天不联系",
+   "anchor": "I ran a few miles. I lifted weights",
+   "start": 7897,
+   "end": 7932
   },
   {
-   "fact": "Dean 复盘秘密的代价：为保住友情被迫说谎，如今说出来反而如释重负。",
-   "anchor": "I hated lying to her, but I had to in order to keep our friendship intact",
-   "start": 6737,
-   "end": 6810
+   "fact": "Dean 上楼发现 Aubrey 等在门外；等待时她与邻居 Ms. McGee 聊天——McGee 丈夫几年前去世、Dean 冬天替她浇花，McGee 还追 Aubrey 的视频",
+   "anchor": "Her husband passed away a few years ago",
+   "start": 9089,
+   "end": 9128
   },
   {
-   "fact": "Aubrey 头一次没刷卡进门，在多嘴邻居 Ms. McGee 家等他下班。",
-   "anchor": "I didn’t want to just barge in like I always do",
-   "start": 8855,
-   "end": 8902
+   "fact": "Aubrey 要 Dean 确认昨晚的话是否真心，Dean 承认 Of course 并替她摆正项链；她坦白怕失去他，Dean 说不愿 thirty years 后回头后悔，宁可毁掉友情也要试",
+   "anchor": "Her eyes switch to my mouth",
+   "start": 11463,
+   "end": 11490
   },
   {
-   "fact": "摊牌现场：她确认「你喜欢我？」——他答 Of course I do；这句他等了多年才说出口。",
-   "anchor": "Of course I do, Aubrey",
-   "start": 11977,
-   "end": 11999
-  },
-  {
-   "fact": "Dean 恨「朋友」一词想从词典删掉；坦承做她朋友很好，但一直有一部分想要更多。",
-   "anchor": "You have no idea how much I wish I could erase that word from the dictionary",
-   "start": 12445,
-   "end": 12521
-  },
-  {
-   "fact": "她的转变链：噩梦照顾→想起 Adrian 死后他塞满她冰箱→你比我更懂我→他承认调情→所有对话回放、玻璃天花板碎裂。",
-   "anchor": "the glass ceiling broke",
-   "start": 13752,
-   "end": 13775
-  },
-  {
-   "fact": "她怕失去他到无法存活；他答：宁可毁掉友情，也不愿三十年后追问如果当初。",
-   "anchor": "I’d rather ruin our friendship than always be left wondering what might have happened",
-   "start": 14860,
-   "end": 14945
-  },
-  {
-   "fact": "初吻落地：他紧抱她像怕她像鬼一样从指缝溜走——信与不信在吻里合流。",
-   "anchor": "I’m holding her tight, as if I’m afraid she’s going to slip right through my fingers like a ghost",
-   "start": 15885,
-   "end": 15982
-  },
-  {
-   "fact": "吻后定论：他从来都属于她，只是她到今晚才属于他。",
-   "anchor": "I’ve always been hers, even if she wasn’t mine until now",
-   "start": 16128,
-   "end": 16184
-  },
-  {
-   "fact": "她宣布不走：这次来就是为他——要的东西拿到了。",
-   "anchor": "I’m not leaving, Dean. I got what I came over here for",
-   "start": 17140,
-   "end": 17194
+   "fact": "Aubrey 两度开口求吻，Dean 愣住、要她再说一遍才信不是做梦，随后吻了暗恋多年的挚友；吻后她说不走了、来就是为了他",
+   "anchor": "As soon as she says those words, I freeze.",
+   "start": 15267,
+   "end": 15309
   }
  ]
 }
