@@ -44,6 +44,12 @@ modified: "2026-11-28"
 **为什么这样写**：黑暗让感官信息更加突出，“loaded gun”则把气味变成随时可能走火的危险；结尾的自我说服暴露他已经知道控制只是暂时策略。
 **读者视角提示**：枪被留下而不是销毁，说明 Dominic 并未真正放弃靠近 Sophia。
 
+> **原句 6:** "“Marco was keeping records. You know that. I know that. The only question is whether his daughter knows it too, and if she does, what she aims to do with them.” … “Be careful with this one, Dominic. She has his eyes.” … He hangs up before I can ask what he means by that."
+**中文理解**：Viktor 说 Marco 一直在保存记录，问题在于 Sophia 是否知情、又会怎样利用；他警告 Dominic 小心这个女孩，因为她有 Marco 的眼睛，随后在追问前挂断电话。
+**关键词**：keeping records / daughter knows / Be careful / his eyes
+**为什么这样写**：父亲的警告把 Sophia 从普通雇员重新定义为继承父亲观察力与秘密的风险；“his eyes”同时指向外貌相似与调查天赋，挂断则让警告保持未解释的威胁。
+**读者视角提示**：Viktor 比 Dominic 更早把 Sophia 与 Marco 的记录遗产直接联系起来。
+
 ## 本章词汇
 
 ### ⭐⭐⭐ 高级
