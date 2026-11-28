@@ -1,0 +1,55 @@
+{
+ "book": "rituals-rivalry-by-elle-lavendelle",
+ "chapter": "ch16",
+ "text": "notes/books/novels/rituals-rivalry-by-elle-lavendelle/text/ch16_16_aurora.txt",
+ "facts": [
+  {
+   "fact": "Aurora 与 Sterling 在后院练了整个下午，最简单的火魔法仍未成功。",
+   "anchor": "We try all afternoon. It still doesn’t light.",
+   "start": 3035,
+   "end": 3082
+  },
+  {
+   "fact": "Sterling 坦白已请 Rowan Hawthorne 作为 Aurora 仪式失败的备援。",
+   "anchor": "To be completely transparent, I found backup in case anything happens. Rowan Hawthorne.",
+   "start": 8707,
+   "end": 8794
+  },
+  {
+   "fact": "Sterling 在节庆现场识别 Aurora 的 panic attack，并用描述眼镜、毛衣等感官细节帮她 grounding。",
+   "anchor": "What do you see when you look at me?",
+   "start": 11589,
+   "end": 11625
+  },
+  {
+   "fact": "Sterling 透露自己患有广泛性焦虑障碍，靠药物、徒步等方式管理。",
+   "anchor": "I have general anxiety disorder",
+   "start": 15051,
+   "end": 15082
+  },
+  {
+   "fact": "Sterling 拒绝 Aurora 的吻，说明原因只是她正在 panic。",
+   "anchor": "that’s the only reason I’m stopping you.",
+   "start": 13354,
+   "end": 13394
+  },
+  {
+   "fact": "Sterling 告诉 Aurora，她仍然拥有魔法。",
+   "anchor": "Magic is still in you.",
+   "start": 15896,
+   "end": 15918
+  },
+  {
+   "fact": "Aurora 把与 Sterling 跳舞比作父亲刚去世时用派对释放自己的方式。",
+   "anchor": "This is what I did after I first lost my father.",
+   "start": 16403,
+   "end": 16451
+  },
+  {
+   "fact": "醉酒 Leo 在旧宅向 Aurora 承认他不想独自一人。",
+   "anchor": "I don’t want to be alone.",
+   "start": 20144,
+   "end": 20169
+  }
+ ]
+}
