@@ -1,0 +1,43 @@
+{
+ "book": "ruthless-bond-by-katie-thorne",
+ "chapter": "ch27",
+ "text": "notes/books/novels/ruthless-bond-by-katie-thorne/text/ch27_chapter_twenty_seven.txt",
+ "facts": [
+  {
+   "fact": "Dominic 到 compound 当面质问 Viktor，要求说出 Marco 死亡的真相。",
+   "anchor": "Today I get the truth.",
+   "start": 416,
+   "end": 438
+  },
+  {
+   "fact": "Viktor 承认自己杀死 Marco，并称这是近三百年里第四次为保密而清除人类。",
+   "anchor": "I made a decision.",
+   "start": 3098,
+   "end": 3116
+  },
+  {
+   "fact": "Dominic 剥夺 Viktor 在 pack 中的会议、联络与生死决策权。",
+   "anchor": "Your authority in this pack is over",
+   "start": 5287,
+   "end": 5322
+  },
+  {
+   "fact": "DeSanto 派人利用 Sophia 独处与 Katya 离开的安保空档绑架她。",
+   "anchor": "They took Sophia.",
+   "start": 7144,
+   "end": 7161
+  },
+  {
+   "fact": "Dominic 取回祖传钢制指虎，准备对绑架者进行极端报复。",
+   "anchor": "I slide the knuckles over my right hand.",
+   "start": 10222,
+   "end": 10262
+  },
+  {
+   "fact": "纽带虽静但未断，Dominic 据此判断 Sophia 只是昏迷，并誓言找到她。",
+   "anchor": "She’s alive.",
+   "start": 11679,
+   "end": 11691
+  }
+ ]
+}
