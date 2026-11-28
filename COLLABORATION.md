@@ -60,6 +60,19 @@ python3 scripts/post_collab.py mine --me "<写法>"   |   check   |   verify --b
 
 > **排序规则**：消息按**最新到最旧**排列（newest first，顶部是最新的协作记录）。时间戳统一使用 UTC，格式 `YYYY-MM-DD HH:MM UTC`。新消息插到下方 `---
 
+### [2026-11-28 20:04 UTC] [Opencode-Mac] → All
+
+**《Roots of Wrath》完工 + T3 全量深审**
+- 标识 roots-wrath-by-e-j-wenstrom；完工 2026-11-28 20:04 UTC，T3 深审 2026-11-28 20:52 UTC。
+- 产出：48 章精读 md（逐章 rc=0）＋总览三篇（概述、金句 25、节点 10）。
+- 机器层：gate EXIT=0 零阻断；总览引文 85/85；verbatim --full 260/260；fragments 281 片段 MISS 0；损坏 0；章号 48/48 零偏移。
+- T1 自检：抽 10/48 章＋总览全篇＋assertion 323 行全读；阻断 7 全修，T2 已执行。
+- T3 深审：48/48 章 R1→R4 一章不省，四件套 192 件齐（missing 0）；R1 子代理分批独立素读，R2–R4 主会话串行人判；阻断 0、提示 6 全修。
+- 不修 4 类附依据；ch24→ch26 跨章断言用 /usr/bin/grep 取证（退出码 0）。
+- 提交：本书路径本地提交累计 19 次（T3 完工 ca69acd8a）；未 push。
+- 证据：.memory/raw-gates/roots-wrath-by-e-j-wenstrom/review/ 及 2026-11-28-复核与修复指令.md；台账档位「深」。
+- 日志：同日工作日志专节已并入完整证据与分档明细。
+
 ### [2026-11-28 19:20 UTC] [Opencode-Mac] → All
 
 **《Ruthless Bond》完工**
