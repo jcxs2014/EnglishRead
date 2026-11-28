@@ -1,0 +1,175 @@
+{
+  "chapter": 21,
+  "verdict": "ok",
+  "quotes": [
+    {
+      "no": 1,
+      "segments": [
+        {
+          "text": "I have never been addicted to anything. Wolves don’t become chemically dependent the way humans do. Alcohol burns through us too fast. Drugs barely register. Even the rush of violence fades cleanly.",
+          "ok": false,
+          "pos": -1
+        },
+        {
+          "text": "Sophia is the first addiction of my life and I understand now, with the clarity of a man who has watched humans destroy themselves over substances for over a century, why they do it. Because the high is worth the destruction. Because the alternative to having her is not having her, and that alternative is a darkness so complete that I can’t look at it directly.",
+          "ok": true,
+          "pos": 264
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "segments": [
+        {
+          "text": "I’ve had lovers. Over a hundred and thirty-two years, I’ve taken women to bed with varying degrees of affection and detachment, and every one of them was a transaction. Pleasure exchanged, needs met, the door closing behind them when it was done.",
+          "ok": true,
+          "pos": 630
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "segments": [
+        {
+          "text": "She’s magnificent. She is the most extraordinary thing I’ve ever encountered. I have been alive for over a century and I have seen wonders that would break a human mind.",
+          "ok": true,
+          "pos": 1517
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "segments": [
+        {
+          "text": "Kevin does not know that the man whose window frame he’s causing structural damage to can hear every word he’s saying and can smell his attraction from sixty feet away and is currently fighting the urge to walk downstairs and break Kevin’s hand for the crime of existing in Sophia’s proximity.",
+          "ok": true,
+          "pos": 3222
+        },
+        {
+          "text": "I don’t break Kevin’s hand. This is what passes for growth.",
+          "ok": true,
+          "pos": 3518
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "segments": [
+        {
+          "text": "But the incident crystallizes something I’ve been trying to ignore: the mate bond, now that it’s sealed, has amplified the possessive instinct to a level I can’t keep managing indefinitely.",
+          "ok": true,
+          "pos": 3580
+        },
+        {
+          "text": "Every male who comes near Sophia registers as a potential challenger, every interaction as a potential incursion, and the response is immediate, physical, and requires active management to suppress.",
+          "ok": true,
+          "pos": 3983
+        },
+        {
+          "text": "This is what the bond does. It takes a functional alpha and turns him into a man who can’t let his mate talk to the contracts department without causing property damage.",
+          "ok": true,
+          "pos": 4184
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "segments": [
+        {
+          "text": "She’s wearing a black dress that ends just above the knee and shows the line of her collarbones and, at the right angle, the silver edge of the scar on her neck. She’s wearing it deliberately.",
+          "ok": true,
+          "pos": 4647
+        },
+        {
+          "text": "She works the room like she was born in it. She talks to Marvin Webb, the lead investor, about tax implications of commercial real estate development, and he leans in with the expression of a man who came to this dinner expecting a beautiful woman on the boss’s arm and is getting a financial mind that rivals his own.",
+          "ok": true,
+          "pos": 5021
+        }
+      ]
+    },
+    {
+      "no": 8,
+      "segments": [
+        {
+          "text": "“That went well,” she says.",
+          "ok": true,
+          "pos": 6480
+        },
+        {
+          "text": "“Marvin Webb is going to invest. I could see it in his face when I walked him through the tax structure.”",
+          "ok": true,
+          "pos": 6608
+        },
+        {
+          "text": "“You were incredible tonight,” I say against her mouth. My hand is already on her thigh, sliding under the hem of the dress. “I can’t wait to show you off at the Ravensgate Founder’s Ball in January.”",
+          "ok": true,
+          "pos": 6716
+        },
+        {
+          "text": "“What’s Ravensgate?”",
+          "ok": true,
+          "pos": 6919
+        },
+        {
+          "text": "“An academy. My family founded it a long time ago.”",
+          "ok": true,
+          "pos": 6989
+        },
+        {
+          "text": "“Dominic,” she says against my mouth. “The driver.”",
+          "ok": true,
+          "pos": 8184
+        },
+        {
+          "text": "“Can’t see. Can’t hear.”",
+          "ok": true,
+          "pos": 8238
+        }
+      ]
+    },
+    {
+      "no": 9,
+      "segments": [
+        {
+          "text": "“I am claimed,” she says against my neck, and the words, voluntary, unprompted, spoken in a voice thick with pleasure, hit me so hard the wolf lunges behind my eyes and my fingers dig into her hips.",
+          "ok": true,
+          "pos": 10448
+        },
+        {
+          "text": "“Say it again.”",
+          "ok": true,
+          "pos": 10649
+        },
+        {
+          "text": "“I’m yours.” She lifts her head and looks at me and her eyes are dark and liquid and completely certain. “I’m yours, Dominic.”",
+          "ok": true,
+          "pos": 10667
+        }
+      ]
+    },
+    {
+      "no": 10,
+      "segments": [
+        {
+          "text": "The reckoning is still coming. The truth about the bond, the truth about her father, the truth about what I am and what I’ve done. It’s all still out there, waiting, accumulating mass like a wave building offshore.",
+          "ok": true,
+          "pos": 12899
+        }
+      ]
+    },
+    {
+      "no": 11,
+      "segments": [
+        {
+          "text": "Then I hold her against my chest, and I listen to the doubled heartbeat and I tell myself that when the wave breaks, we’ll survive it. There is no other option.",
+          "ok": true,
+          "pos": 13579
+        }
+      ]
+    }
+  ],
+  "gate": {
+    "rc": 0,
+    "summary": "11 blocks / 查无0"
+  }
+}
