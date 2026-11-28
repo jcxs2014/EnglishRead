@@ -26,25 +26,31 @@ modified: "2026-11-28"
 **为什么这样写**：先承认“十四家”在行业里正常，再指出共用代理的异常，展示 Sophia 的专业判断不是看到复杂就怀疑，而是比较结构之间的关系。
 **读者视角提示**：洗钱的关键不是某一笔交易明显违法，而是许多合法部件被组合成无法追溯来源的整体。
 
-> **原句 3:** "But where Dominic is controlled, this man is barely contained. He walks like a fighter, shoulders forward, weight balanced, eyes tracking the room. He’s younger than Dominic, or he looks younger."
-**中文理解**：Dominic 显得克制，这个人却几乎无法约束。他像斗士一样走路，肩膀前倾，重心稳定，眼睛扫视房间；他比 Dominic 年轻，至少看起来如此。
-**关键词**：controlled / contained / fighter / tracking
-**为什么这样写**：对照句把兄弟二人的身体语言分成“控制”与“近乎失控的约束”；“fighter”不是装饰性比喻，而是预示 Roman 处理冲突的方式更直接。
-**读者视角提示**：Roman 还没开口，Sophia 已经从他的步态读到危险等级。
+> **原句 3:** "But where Dominic is controlled, this man is barely contained. He walks like a fighter, shoulders forward, weight balanced, eyes tracking the room. He’s younger than Dominic, or he looks younger. … “Roman Voronov,” Patricia says from behind me after he’s gone. Her voice is a shade too casual. “Dominic’s brother. He handles the operational side.”"
+**中文理解**：Dominic 显得克制，这个人却几乎无法约束。他像斗士一样走路，肩膀前倾，重心稳定，眼睛扫视房间；他比 Dominic 年轻，至少看起来如此。Patricia 随后说明他是 Roman Voronov、Dominic 的兄弟，负责运营事务。
+**关键词**：controlled / contained / fighter / Roman Voronov / operational side
+**为什么这样写**：对照句先把兄弟二人的身体语言分成“控制”与“近乎失控的约束”；Patricia 的补叙确认身份与职权，也让“fighter”不只是比喻，而预示 Roman 处理冲突的方式更直接。
+**读者视角提示**：Roman 还没开口，Sophia 已经从他的步态与身份读到危险等级。
 
-> **原句 4:** "“You’re the daughter of a man who was deeply involved with this family. There are people who might take an interest in that. Dominic wants to make sure those people don’t become a problem for you.”"
-**中文理解**：Katya 说，Sophia 是与这个家族深度牵连的人的女儿，可能有人对她感兴趣；Dominic 希望确保那些人不会成为她的麻烦。
-**关键词**：daughter / deeply involved / interest / problem
-**为什么这样写**：这段话把监视解释成保护，却同时承认 Sophia 因父亲身份而成为潜在目标；“problem”也暴露家族习惯用威胁而非风险来理解人际关系。
+> **原句 4:** "“Katya Voronov,” she says, not offering her hand. “I’m a cousin. Dominic asked me to show you around the neighborhood. … “I’m also not here to spy on you, if that’s what you’re thinking. Think of me as a precaution.” … “You’re the daughter of a man who was deeply involved with this family. There are people who might take an interest in that. Dominic wants to make sure those people don’t become a problem for you.”"
+**中文理解**：Katya 自称是 Dominic 的 cousin，说要带 Sophia 熟悉街区；她否认刺探，把自己称为预防措施，并解释 Sophia 因父亲与家族关系深厚，可能成为别人感兴趣的目标。
+**关键词**：Katya Voronov / cousin / precaution / deeply involved
+**为什么这样写**：亲属身份与“orienting”先建立友善表面，`precaution` 又把监视改写成保护；她随后承认 Sophia 因父亲身份成为潜在目标，使温和介绍与安保职责同时显形。
 **读者视角提示**：合理的解释不等于全部真相；Katya 的安保动作比她的语言更接近实际职责。
 
-> **原句 5:** "The first several pages are what I suspected: a ledger. Payments flowing in and out of entities I’m starting to recognize from the company files I reviewed today. My father was tracking the same financial structures I spent the morning mapping."
+> **原句 5:** "“Alexei Voronov. Most people call me Lex.” … “The youngest.” … “He was a good man, Sophia. He was so proud of you. I'm sorry for your loss.”"
+**中文理解**：Lex 自我介绍为 Alexei Voronov、三兄弟中最年轻的一个；他说 Marco 是好人，并为 Sophia 骄傲，随后为她的失去道歉。
+**关键词**：Alexei Voronov / Lex / youngest / proud of you
+**为什么这样写**：姓氏与“youngest”先确立家族身份，紧接着的个人吊唁却把抽象的 Voronov 敌人改写成有具体记忆的人；礼貌让 Sophia 第一次从家族内部得到情感确认。
+**读者视角提示**：Lex 的温柔没有解除监控，却打破了她把每个家族成员都视为同一威胁的判断。
+
+> **原句 6:** "The first several pages are what I suspected: a ledger. Payments flowing in and out of entities I’m starting to recognize from the company files I reviewed today. My father was tracking the same financial structures I spent the morning mapping."
 **中文理解**：前几页是 Sophia 预料中的账本，记录资金流入流出的实体；这些实体已开始与当天公司文件里的名字重合。父亲追踪的正是她上午绘制的同一套金融结构。
 **关键词**：ledger / payments / entities / financial structures
 **为什么这样写**：“what I suspected”先确认判断，再让公司文件与私人账本互相印证；两代人的调查在相同结构上重叠，使 Marco 的秘密从推测变成证据。
 **读者视角提示**：父亲不是被蒙在鼓里的餐馆老板，而是一直在记录自己身处的系统。
 
-> **原句 6:** "It’s a simple entry, a single sentence in my father’s precise handwriting, run through the cipher he taught his eight-year-old daughter. … Something is wrong with these people. Different."
+> **原句 7:** "It’s a simple entry, a single sentence in my father’s precise handwriting, run through the cipher he taught his eight-year-old daughter. … Something is wrong with these people. Different."
 **中文理解**：那是一行简单记录，只有一句话，以父亲精确的字迹写成，又经过他教八岁女儿学会的密码转换。内容是：这些人有问题。他们不一样。
 **关键词**：precise handwriting / cipher / something is wrong / Different
 **为什么这样写**：私密密码把可怕的判断包装成父女之间的游戏，形成温柔形式与恐怖内容的落差；省略号模拟 Sophia 从字形到语义的顿悟。

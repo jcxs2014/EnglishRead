@@ -1,0 +1,54 @@
+{
+  "chapter": "ch04",
+  "facts": [
+    {
+      "anchor": "Twelfth floor of a building in the West Loop",
+      "start": 31,
+      "end": 576,
+      "fact": "Sophia 住进对方提供的 West Loop 公寓，位于 “Twelfth floor”；她看到门外摄像头、记录进出的电子锁，以及最多只能开 “four inches” 的窗，觉得公寓美丽但像笼子。"
+    },
+    {
+      "anchor": "I spent the weekend finishing Dad’s apartment, donating what I couldn’t keep and packing the rest into a storage unit.",
+      "start": 757,
+      "end": 956,
+      "fact": "Sophia 在 “the weekend” 整理父亲 Dad 的公寓，捐出不能保留的物品，把其余打包进储物单元，并在 “this morning” 交出钥匙；父亲生活遗物的又一部分正式消失。"
+    },
+    {
+      "anchor": "Voronov Construction occupies the top four floors of the high-rise where I met Dominic.",
+      "start": 1314,
+      "end": 1831,
+      "fact": "“Monday morning”，Sophia 到 Dominic 之前见过面的高楼里的 Voronov Construction 上班；公司占 “the top four floors”，财务部在 “the thirty-eighth floor”、Dominic 办公室下一层；主管 Patricia 给她座位、登录凭据和供应商合同。"
+    },
+    {
+      "anchor": "A construction project in Pilsen has fourteen subcontractors",
+      "start": 2114,
+      "end": 3704,
+      "fact": "Sophia 在 “within twenty minutes” 内从第一份文件确认公司有合法建筑业务和真实收入，同时识别出分层洗钱；Pilsen 项目有 “fourteen subcontractors”，其中 “three” 共用注册代理，另 “Two” 在 “within a week of each other” 于特拉华州同一地址注册，付款经中间 LLC；她保持 neutral 并在脑中建图。"
+    },
+    {
+      "anchor": "Roman Voronov,” Patricia says from behind me after he’s gone.",
+      "start": 3707,
+      "end": 5959,
+      "fact": "“Around ten”，Roman Voronov 走进楼层并查看 Sophia；Patricia 后来称他是 “Dominic’s brother”、负责 operational side；Roman 没口头威胁，但 Sophia 从其目光感到被监视、自己只是被容忍。"
+    },
+    {
+      "anchor": "You’re the daughter of a man who was deeply involved with this family.",
+      "start": 5962,
+      "end": 8549,
+      "fact": "午餐时 Katya Voronov 自称 cousin，说 Dominic 派她带 Sophia 熟悉街区；她称自己是 precaution，因为 Sophia 是深度参与该家族的父亲的女儿，随后买咖啡、陪她回楼，并 “for the rest of the day” 做 bodyguard/shadow，不再回答父亲问题。"
+    },
+    {
+      "anchor": "Alexei Voronov. Most people call me Lex.",
+      "start": 8759,
+      "end": 10330,
+      "fact": "下班时 Lex 在约 “ten feet” 外自我介绍 Alexei Voronov，称自己是 “The youngest.”，三兄弟共 “Three.”；他说认识 Sophia 父亲、父亲是好人并为她骄傲；电梯到达后他让 Sophia 先上，自己留下观看。"
+    },
+    {
+      "anchor": "Something is wrong with these people. Different.",
+      "start": 10333,
+      "end": 11641,
+      "fact": "回到公寓，Sophia 解锁并取出父亲笔记本解码：前几页账本记录与公司相同的分层供应商、中间 LLC 和循环资金，后部是父亲对 Voronov 核心圈成员 “over a period of months” 的观察；密码由父亲教给 “his eight-year-old daughter”，解出的一句是 “Something is wrong with these people. Different.”，她也开始把这些人想成“不同”。"
+    }
+  ],
+  "turning_point": "第8条：Sophia 解码父亲笔记本，发现父亲不仅追踪同一套金融结构，还系统性监视 Voronov 核心圈数月，并写下 “Something is wrong with these people. Different.”；这把她对公司的怀疑推进为对家族成员“不同/异常”的确认。"
+}
