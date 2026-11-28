@@ -1,0 +1,204 @@
+{
+  "chapter": 26,
+  "verdict": "ok",
+  "quotes": [
+    {
+      "no": 1,
+      "segments": [
+        {
+          "text": "The emotional pain is a landscape of its own. But the bond itself hurts. My body registers Dominic’s absence like a phantom limb, an ache radiating from the silver scar through my chest and into my extremities.",
+          "ok": true,
+          "pos": 61
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "segments": [
+        {
+          "text": "Category one: grief. My father was murdered by a man he trusted.",
+          "ok": true,
+          "pos": 988
+        },
+        {
+          "text": "Category two: betrayal. The man I love suspected. Maybe not everything, maybe not the details, but enough. He suspected Viktor was involved and he chose not to force the answer. He chose his father, his pack, his secret over my right to know how my father died.",
+          "ok": true,
+          "pos": 1400
+        },
+        {
+          "text": "Category three: the bond. This is the category that hurts the most because it’s the one I can’t resolve with anger.",
+          "ok": true,
+          "pos": 1785
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "segments": [
+        {
+          "text": "The anger is a living thing in my chest, hot and righteous and entirely mine. No bond amplification, no biological manipulation. Just the clean, honest fury of a woman who was lied to by the man she loves.",
+          "ok": true,
+          "pos": 1963
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "segments": [
+        {
+          "text": "I lie in my cold bed and I let the pain come and I tell myself that the pain is the price of reclaiming my autonomy. If the bond hurts when we’re apart, then the hurt is evidence of the manipulation.",
+          "ok": false,
+          "pos": -1
+        },
+        {
+          "text": "Because I loved him before the mark. I wanted him before the bond. I was falling before any biological mechanism had time to build, and the feelings I carry for Dominic Voronov, the real ones, the ones that live underneath the amplification, are not products of coercion. They’re mine.",
+          "ok": true,
+          "pos": 3203
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "segments": [
+        {
+          "text": "The bond didn’t create the laughter in the bathtub. It didn’t create the risotto on the kitchen floor. It didn’t create the look in his eyes when he said I love you.",
+          "ok": true,
+          "pos": 3699
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "segments": [
+        {
+          "text": "The question isn’t whether I love him. The question is whether love is enough to bridge the gap between what he did and what I can forgive.",
+          "ok": true,
+          "pos": 4020
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "segments": [
+        {
+          "text": "“He sent you,” I say.",
+          "ok": true,
+          "pos": 4522
+        },
+        {
+          "text": "“He doesn’t know I’m here.”",
+          "ok": true,
+          "pos": 4546
+        },
+        {
+          "text": "“How is he?” I ask. I hate that I ask.",
+          "ok": true,
+          "pos": 4900
+        },
+        {
+          "text": "“Bad. He’s been in the apartment since you left. Roman says he’s not eating. Not sleeping. The pack can feel it. When the alpha is in distress, everyone feels it.”",
+          "ok": true,
+          "pos": 5054
+        },
+        {
+          "text": "“He’s not the one I’m worried about.”",
+          "ok": true,
+          "pos": 5230
+        }
+      ]
+    },
+    {
+      "no": 8,
+      "segments": [
+        {
+          "text": "The bond is an amplifier, not a generator. It takes what exists and increases the signal. If there’s nothing there, the bond produces discomfort, not attraction.",
+          "ok": true,
+          "pos": 5985
+        },
+        {
+          "text": "A wolf who tries to bond with someone who isn’t a genuine match experiences rejection at the biological level. Nausea, pain, revulsion. The bond doesn’t let you force a connection that isn’t real.",
+          "ok": true,
+          "pos": 6147
+        }
+      ]
+    },
+    {
+      "no": 9,
+      "segments": [
+        {
+          "text": "For a mated alpha whose mate is walking away from him in distress, it’s the hardest thing he’s ever done. The bond would have been screaming at him to come after you. Every instinct he has was telling him to close the distance, to calm you down.",
+          "ok": true,
+          "pos": 7198
+        }
+      ]
+    },
+    {
+      "no": 10,
+      "segments": [
+        {
+          "text": "“He let you leave.”",
+          "ok": true,
+          "pos": 7126
+        },
+        {
+          "text": "“It’s the bare minimum.”",
+          "ok": true,
+          "pos": 7148
+        },
+        {
+          "text": "“For a mated alpha whose mate is walking away from him in distress, it’s the hardest thing he’s ever done.",
+          "ok": false,
+          "pos": -1
+        },
+        {
+          "text": "He overrode all of it because you asked him to.”",
+          "ok": true,
+          "pos": 7444
+        },
+        {
+          "text": "“That’s not an excuse either. But it’s data. And I know you like data.”",
+          "ok": true,
+          "pos": 7505
+        }
+      ]
+    },
+    {
+      "no": 11,
+      "segments": [
+        {
+          "text": "My father saw them clearly. That’s what I’ve been missing.",
+          "ok": true,
+          "pos": 9024
+        },
+        {
+          "text": "He knew they were dangerous. He knew they were violent. Eventually, he knew they weren’t even human. And none of that erased the loyalty, protection, friendship, and love he’d witnessed for fifteen years.",
+          "ok": true,
+          "pos": 9085
+        },
+        {
+          "text": "He didn’t stay because he thought they were good. He stayed because people can be more than one thing.",
+          "ok": true,
+          "pos": 9292
+        },
+        {
+          "text": "So can Dominic.",
+          "ok": true,
+          "pos": 9397
+        }
+      ]
+    },
+    {
+      "no": 12,
+      "segments": [
+        {
+          "text": "I’m not ready to go back. Not yet. But the anger is cooling, degree by degree, and underneath it the love is still there, steady and patient, waiting for me to decide whether it’s enough.",
+          "ok": true,
+          "pos": 9526
+        }
+      ]
+    }
+  ],
+  "gate": {
+    "rc": 0
+  }
+}
