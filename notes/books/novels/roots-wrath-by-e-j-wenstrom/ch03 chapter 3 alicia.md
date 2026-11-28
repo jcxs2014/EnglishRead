@@ -15,25 +15,25 @@ modified: "2026-11-28"
 ## 精读
 > **原句 1:** "The dark, drafty hallways of the west wing’s academic quarters lacked the grandeur of the foyer. Alicia shuddered as she strode past cobwebs and schoolgirl memories. Even after all these years, her feet led her toward Professor Berriman’s lab without thinking, as if an external force drew her in."
 **中文理解**：西翼教学区阴暗漏风的走廊没有门厅的宏伟。艾丽西亚大步走过蛛网与学生时代的记忆时不寒而栗。这么多年过去，她的双脚仍不假思索地把她带向贝里曼教授的实验室，仿佛有某种外力在牵引。
-**关键词**：drafty hallways / grandeur / cobwebs / schoolgirl memories / without thinking
+**关键词**：dark / drafty / hallways / west
 **为什么这样写**：从空间落差写心理落差——门厅的庄严与走廊的破败，对应她在外界的成功与在此地的失重。「双脚不经思考」把创伤写成身体记忆，比直说「她放不下」更有说服力。
 **读者视角提示**：「as if an external force drew her in」不是玄学铺垫，而是她对自己失控的否认——她宁愿归因于外力，也不愿承认是自己的渴望。
 
 > **原句 2:** "The same eagerness and anxiety itching over Alicia’s skin, the feeling that Professor Berriman would burst from her office behind the desk at any moment and demand to see her latest work."
 **中文理解**：同样的热切与焦虑在她皮肤上发痒，那种贝里曼教授随时会从桌后办公室冲出来、要求看她最新作品的感觉。
-**关键词**：eagerness / anxiety / itching / burst / latest work
+**关键词**：same / eagerness / anxiety / itching
 **为什么这样写**：用「发痒」这种细小的体感来写紧张，比「紧张」本身更具生理真实感。「随时会冲出来」的错觉把过去的时间折叠进现在，让教授虽死却仍在场。
 **读者视角提示**：这一段前连用四个「The same…」，像清单一样罗列实验室的 unchanged——物没变，变的是她对物的感受，这正是创伤的核心。
 
 > **原句 3:** "“What is this, some sort of intervention? I have nothing to say to any of you.” Alicia’s cheeks flushed hot and she fought to regain her composure. The ghosts were closing in."
 **中文理解**：「这是干什么，某种干预吗？我没什么要对你们说的。」艾丽西亚双颊发烫，拼命想重新镇定下来。鬼魂们正在逼近。
-**关键词**：intervention / nothing to say / cheeks flushed / composure / ghosts
+**关键词**：some / sort / intervention / nothing
 **为什么这样写**：把四人齐齐出现在门口比作「干预」，说明她把旧友当成侵入者而非支持者。「鬼魂正在逼近」将前两章的幽灵意象收束成一句判词——过去不是回忆，是正在合围的敌人。
 **读者视角提示**：注意她说的是「你们」而不是某个人的名字——她拒绝逐一面对，因为那意味着承认每人都与她的伤口有关。
 
 > **原句 4:** "They all turned to the door in a synchronized movement, in time to witness the twist of the knob. As Sybil stepped in, the room hummed with magnified, throbbing power. The others shifted to make space, the reverberations of the magic between them as familiar as an old scar."
 **中文理解**：他们齐刷刷转向门口，正赶上门把手转动。塞比尔走进来时，房间里嗡嗡作响，充盈着被放大、搏动的力量。其他人挪开身子腾出空间，彼此间魔法的震颤熟悉得像一道旧伤疤。
-**关键词**：synchronized / magnified / throbbing power / reverberations / old scar
+**关键词**：turned / door / synchronized / movement
 **为什么这样写**：五人齐转头的「同步」动作，先于语言证明她们仍是一个整体；「旧伤疤」的比喻则把魔法羁绊同时写成连接与疼痛。力量被「放大」，暗示重聚本身就是在给旧伤口通电。
 **读者视角提示**：Sybil 是最后到的，也是 Alicia 认定「把事情做过头」的人。她的登场让房间的魔法从微弱变成「搏动」——这不是巧合，是叙事在提醒你：危险随她一起进门。
 

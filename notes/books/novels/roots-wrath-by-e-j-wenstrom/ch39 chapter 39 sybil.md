@@ -15,25 +15,25 @@ modified: "2026-11-28"
 ## 精读
 > **原句 1:** "Bone and brimstone, I cannot wait to be done with this school. With magic. To disappear."
 **中文理解**：见鬼，我等不及要离开这学校、离开魔法，彻底消失。
-**关键词**：cannot wait / done with / magic / disappear
+**关键词**：Bone / brimstone / cannot / wait
 **为什么这样写**：三连的「离开／离开／消失」把 Sybil 的目标写成层层剥离——最后连「自我」也要消失。这是她全书反复说的「disappear」，也是她与魔法关系的最极端表述。
 **读者视角提示**：NOW 线她确实「消失」了十八年——但魔法从未真正离开她，只等一通电话把她拽回。
 
 > **原句 2:** "She needs us, Sybil thought abruptly."
 **中文理解**：她需要我们——Sybil 突然这样想。
-**关键词**：needs us / abruptly / stepped away
+**关键词**：needs / Sybil / thought / abruptly
 **为什么这样写**：一个「突然」的认知翻转了权力关系——Berriman 不再是高高在上的教授，而是「需要她们」的人。看清这一点后，Sybil 后退了一步：恐惧变成了「我们其实有筹码」。
 **读者视角提示**：这也是她们敢集体说「不」的原因——但「敢说不」与「能逃脱」是两回事，这就是本章的悲剧。
 
 > **原句 3:** "“Undesired outcomes let us learn.”"
 **中文理解**：「不想要的结果让我们学习。」
-**关键词**：Undesired outcomes / learn
+**关键词**：Undesired / outcomes / learn / let
 **为什么这样写**：Berriman 把 Bea 的死抽象成「学习机会」——「undesired（不想要的）」这个温和的词抹去了血。Sybil 等人用同一个词反击：「你说的不想要的结果，是死了一个人。」
 **读者视角提示**：这是全书最典型的「语言稀释暴力」：当权者用抽象名词让暴行听起来像实验误差。
 
 > **原句 4:** "“We’ll have to get rid of them on our own.”"
 **中文理解**：「我们只能自己处理掉它们了。」
-**关键词**：get rid of / on our own
+**关键词**：them / have / get / rid
 **为什么这样写**：Everyn 的低声一句把「责任」从教授那里收回——Berriman 拒绝收杖，意味着「没人能替她们善后」。「on our own」既是决定，也是孤立无援的宣判。
 **读者视角提示**：这句几乎预判了 NOW 线的全部情节：她们将用一整章又一章「自己处理」，直到把自己处理掉。
 
@@ -58,7 +58,7 @@ modified: "2026-11-28"
 |---|---|---|
 | graduation | 毕业 | Days later, graduation was upon them |
 | disappear | 消失 | To disappear. |
-| graduate | 毕业 | ...to graduation. |
+| Sybil | 毕业 | Sybil joined the others outside Professor Berriman’s lab. |
 
 ## 一句话总结
 五人终于对 Berriman 说了「不」，却发现连「散伙」都需要处理掉那几根不该存在的魔杖——她们以为自由了，其实只是把秘密又往自己身上绑紧了一圈。

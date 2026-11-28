@@ -15,25 +15,25 @@ modified: "2026-11-28"
 ## 精读
 > **原句 1:** "Magic never came to her so thin—she could cast, but she had to reach for it the way she did in her earliest days of spellwork"
 **中文理解**：魔法从未如此稀薄——她能施法，但必须像最初学咒时那样费劲去够到它。
-**关键词**：thin / cast / reach for it / earliest days
+**关键词**：Magic / never / came / thin
 **为什么这样写**：把「远离极光」写成一种身体障碍——她的力量不是消失，而是需要「重新学习」。这正是她一生都在做的事：靠努力弥补天赋或环境。
 **读者视角提示**：这是 NOW 线的重要设定：南方低魔力——后面 ch22 的「新月计划」正是利用这一点。
 
 > **原句 2:** "But this wasn’t New Orleans proper, this was Albita Springs. Albita Springs could be any other suburb"
 **中文理解**：但这不是新奥尔良本身，这是阿尔比塔泉。阿尔比塔泉和任何郊区都没有两样。
-**关键词**：not New Orleans / suburb / winding roads / mystic
+**关键词**：this / Orleans / proper / Albita
 **为什么这样写**：用「和任何郊区一样」反复强调「普通」——对 Rachel 这是无聊，对 Sybil「正是重点」。同一处风景承载两种人生选择，这是她们分开的根源。
 **读者视角提示**：Sybil 主动选了「无魔法」的生活；Rachel 还在为这选择惊讶。两人对「正常」的定义已经岔开二十年。
 
 > **原句 3:** "Rather than the white puff Rachel anticipated, it released a sparkling purple haze."
 **中文理解**：预想中的白色粉尘没有出现，取而代之的是一团闪着光的紫色烟雾。
-**关键词**：white puff / sparkling / purple haze / potion dust
+**关键词**：Rather / than / white / puff
 **为什么这样写**：用颜色的错位（白→紫）制造危险信号；「sparkling」与金化时的闪光同词，提醒读者魔法之美总与伤害伴生。Sybil 准备充分（还有解药），符合她的规划者本色。
 **读者视角提示**：Sybil 的「面粉」其实是药水粉尘——她从不用徒手的力量，而是用准备好的道具，这一点让她不像 Isa 那样危险。
 
 > **原句 4:** "“I’m not here to kill you,” Rachel coughed out. “I came to talk about Isa.”"
 **中文理解**：「我不是来杀你的。」Rachel 咳着说。「我来谈 Isa。」
-**关键词**：not here to kill / coughed / talk about Isa
+**关键词**：kill / Rachel / coughed / came
 **为什么这样写**：把「不杀你」和「谈 Isa」并列，听起来荒谬却又极度认真——这正是她们这个团体的相处方式：先动手，再谈事。Rachel 的 cuffed（咳着说）让她显得狼狈却真诚。
 **读者视角提示**：这一句奠定了整场对话的基调：暴力是开场白，真正的议题是「我们中间有凶手」。
 
@@ -43,10 +43,10 @@ modified: "2026-11-28"
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
 | kitschy | 俗气的；媚俗的 | New Orleans seemed kitschy to Rachel, with its exaggerated stylings |
-| trinkets | 小玩意儿 | …the trinkets of witching and other magics everywhere with none of the actual magic. |
+| trinkets | 小玩意儿 | New Orleans seemed kitschy to Rachel, with its exaggerated stylings, the trinkets of witching and other magics everywhere with none of the actual magic. |
 | incantation | 咒语；吟唱 | Incantations weren’t usually good for dueling because of the time they took |
 | antidote | 解药 | She had an antidote. |
-| moseying | 闲逛；慢悠悠走 | …here you are, moseying around at home, watching— |
+| moseying | 闲逛；慢悠悠走 | Yet, here you are, moseying around at home, watching—” Rachel glanced to the TV in the next room. |
 
 ### ⭐⭐ 进阶
 | 词/短语 | 释义 | 例句 |
@@ -62,7 +62,7 @@ modified: "2026-11-28"
 |---|---|---|
 | suburb | 郊区 | Albita Springs could be any other suburb |
 | lighter | 打火机 | Rachel halted before placing her foot on the porch step, fiddling with her lighter between her fingers. |
-| vines | 藤蔓 | …the delicate stems grew into long vines, which Rachel guided to wrap around Sybil and pin her in place. |
+| vines | 藤蔓 | It took every ounce of magical will she possessed, but on her command, the delicate stems grew into long vines, which Rachel guided to wrap around Sybil and pin her in place. |
 | antidote | 解药 | The antidote’s in my pocket. |
 
 ## 一句话总结

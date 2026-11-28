@@ -15,31 +15,31 @@ modified: "2026-11-28"
 ## 精读
 > **原句 1:** "Worse, Professor Berriman started the new semester with a reset on her assigned pentams."
 **中文理解**：更糟的是，Berriman 教授新学期一开始就重排了她指定的五人团。
-**关键词**：Worse / reset / assigned pentams
+**关键词**：Worse / Professor / Berriman / started
 **为什么这样写**：一句短句把压力升级——「更糟」说明前一年的追赶已够难，如今连唯一能依靠的小组结构也被拆掉。制度性的不稳定是这所学校的常态。
 **读者视角提示**：Berriman「早该把你们拆开」的评价，说明她一直在观察并刻意干预她们的关系——这是她日后操控她们的第一步。
 
 > **原句 2:** "Fine. They didn’t have to like Isa. Isa didn’t like them either. But they sure as hell would get the work done."
 **中文理解**：很好。她们不必喜欢伊莎。伊莎也不喜欢她们。但她们他妈的绝对会把事情做完。
-**关键词**：Fine / didn’t have to like / get the work done
+**关键词**：Fine / They / like / them
 **为什么这样写**：用「功能优先」的态度回应排挤，是 Isa 的自我保护——把情感需求折叠起来，只谈产出。「get the work done」也是她后来加入 Brood 的职业信条。
 **读者视角提示**：她反复说「我不来交朋友」，可这一章结束时她会第一次意识到自己想要朋友——这句话是她后来所有否认的起点。
 
 > **原句 3:** "Hedge. As in, hedge witch? Someone who isn’t actually in witching, but picks up little scraps of magic wherever they can. A magic… junkie."
 **中文理解**：杂牌。就是野路子女巫？不算真正进入巫术世界、到处捡点魔法残渣的人。一个魔法……瘾君子。
-**关键词**：hedge witch / scraps / junkie
+**关键词**：Hedge / witch / Someone / actually
 **为什么这样写**：Sybil 用「junkie」一词把 Isa 的出身定性成成瘾行为——侮辱的杀伤力不在「野路子」而在「瘾」：它暗示她不配拥有力量，只是在偷。「魔法瘾君子」也是全书对欲望最直白的命名。
 **读者视角提示**：这个词直接点燃了决斗。语言在此不是铺垫而是武器——和 ch15 的「hedge」一样，名字就是暴力。
 
 > **原句 4:** "This uninhibited spellwork, fast and furious and reckless for once, after all the careful study and tedious practice—this was fun. They’d almost forgotten about fun."
 **中文理解**：这种无拘无束的施法——快速、凶猛、第一次如此不顾后果——在那么多谨慎学习和枯燥练习之后，真有意思。她们几乎忘了什么叫「有意思」。
-**关键词**：uninhibited / fast and furious / reckless / fun
+**关键词**：uninhibited / spellwork / fast / furious
 **为什么这样写**：用「fun」这个轻词解释暴力的快感，揭穿「刻苦学习」的表象下压抑的欲望。Isa 承认这很「fun」，等于承认她和 Alicia 是一类人——都太享受力量本身。
 **读者视角提示**：「几乎忘了 fun」是她后来追逐更危险魔法的心理入口——一旦尝过，就回不去枯燥的「正确」。
 
 > **原句 5:** "Their eyes met, and they understood—this was far from over. They had a lot of magic to cast yet. Together."
 **中文理解**：她们目光相遇，都明白了——这远未结束。她们还有很多魔法要施。一起。
-**关键词**：eyes met / far from over / a lot of magic / Together
+**关键词**：eyes / understood / over / magic
 **为什么这样写**：「Together」单独成句，把刚刚还想杀死对方的两个人重新绑回同一个未来；星伤的对称与句子的对称互相加强——她们是彼此唯一能匹配的对手与同伴。
 **读者视角提示**：这个「一起」会在四年后由遗嘱执行人强制兑现，并因为血誓而不再是选择。
 
@@ -69,7 +69,7 @@ modified: "2026-11-28"
 |---|---|---|
 | exams | 考试 | their Basic Witching Exams were a mere thirty-two weeks away |
 | pentam | 五人团 | Worse, Professor Berriman started the new semester with a reset on her assigned pentams. |
-| dueling | 决斗的 | …they’d finished an entire book on dueling hexes the night before |
+| dueling | 决斗的 | Isa had no restraint left, and they’d finished an entire book on dueling hexes the night before—spells that were quick to execute and designed to harm. |
 | bees | 蜜蜂 | “Bees!” she screeched. |
 
 ## 一句话总结

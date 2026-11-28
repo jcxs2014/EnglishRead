@@ -15,13 +15,13 @@ modified: "2026-11-28"
 ## 精读
 > **原句 1:** "The snow drifted over them in deadening silence."
 **中文理解**：雪无声地落在她们身上，沉闷得令人窒息。
-**关键词**：snow drifted / deadening silence
+**关键词**：snow / drifted / over / them
 **为什么这样写**：用「消音的雪」把世界调成静音——刚才是笑声与咒语，现在只剩雪落。这种声音的真空，比任何尖叫都更能写「出事了」。
 **读者视角提示**： Isa 甚至注意到金枝「很美」——审美的错位说明她的大脑在用「观察」逃避「感受」。
 
 > **原句 2:** "“No.” Isa was the last to speak. “We have to get rid of the body.”"
 **中文理解**：「不。」Isa 是最后开口的。「我们得处理掉尸体。」
-**关键词**：last to speak / get rid of / body
+**关键词**：last / speak / body / Isa
 **为什么这样写**：「最后一个开口」意味着她听完所有人后才作决定——这是 Isa 的领导方式：让别人先乱，自己来收场。「body（尸体）」这个词把 Bea 从「朋友」降格为「需要处理的物」。
 **读者视角提示**：从这一句起，五人团从「研究小组」变成了「共犯集团」。而 Isa 多年后仍在做同样的事——ch14 的清理现场，是这一句的延长。
 
@@ -37,7 +37,7 @@ modified: "2026-11-28"
 |---|---|---|
 | felled | 被砍倒的 | In the middle of them, the felled branch glistened in the hazy moonlight |
 | straining | 使劲的；紧绷的 | She tried again and again, her muscles straining. |
-| betrayal | 背叛 | …as if stunned at its betrayal. |
+| betrayal | 背叛 | Finally, she stumbled back and stared at her wand, as if stunned at its betrayal. |
 
 ### ⭐ 常用
 | 词/短语 | 释义 | 例句 |

@@ -15,31 +15,31 @@ modified: "2026-11-28"
 ## 精读
 > **原句 1:** "“Your little henchman is dead.” They threw the key at Sybil’s feet."
 **中文理解**：「你的小打手死了。」她把钥匙扔到 Sybil 脚边。
-**关键词**：henchman / dead / threw the key
+**关键词**：little / henchman / dead / threw
 **为什么这样写**：用「小打手」把 Rachel 降格为 Sybil 的工具——Isa 先把关系简化，才好把仇恨全部对准一个人。扔钥匙的动作是把「证据」变成「宣战」。
 **读者视角提示**：Isa 这次判断错了：Rachel 是自愿来的，Sybil 也没指使她。两个人都被对方的「剧本」困住。
 
 > **原句 2:** "“I’m—I’m pregnant,” Sybil warned. She backed into the room to maintain distance between them."
 **中文理解**：「我——我怀孕了。」Sybil 警告道。她往屋里退，以保持两人之间的距离。
-**关键词**：pregnant / backed into the room / distance
+**关键词**：pregnant / Sybil / warned / backed
 **为什么这样写**：把「怀孕」当作退敌的武器而非喜讯——Sybil 甚至要「后退保持距离」，说明她自己都知道这消息有多不可预测。防御与威慑是同一个动作。
 **读者视角提示**：Isa 的笑声不是残忍，而是认知崩塌——「Sybil 会当母亲」比「Sybil 是凶手」更难接受。这正说明 Isa 其实很了解她。
 
 > **原句 3:** "Unless… Dread settled into Isa’s bones. Sybil’s pregnancy is real."
 **中文理解**：除非……恐惧沉进 Isa 的骨头里。Sybil 怀孕是真的。
-**关键词**：Dread / bones / pregnancy is real
+**关键词**：Unless / Dread / settled / bones
 **为什么这样写**：把「恐惧」写成侵入骨骼的实体——这是 Isa 第一次对眼前的人感到物理性的怕。「is real」的重复像在强迫自己接受一个不可能的事实。
 **读者视角提示**：从这一秒起，Isa 的胜利算盘全部作废——她面对的不是一个虚弱的隐居者，而是一个力量被放大、且会失控的孕妇。
 
 > **原句 4:** "“Gold, head to toe. Real fucking poetic,” Isa pressed again."
 **中文理解**：「从头到脚的金子。真他妈有诗意。」Isa 又逼了一句。
-**关键词**：Gold / head to toe / poetic / pressed
+**关键词**：Gold / head / Real / fucking
 **为什么这样写**：Isa 用「诗意」形容 Alicia 的死状，是把恐怖转化为武器——她不断描述细节，逼 Sybil 的魔力继续累积直至反噬。「poetic」的赞美是最冷的 torture。
 **读者视角提示**：这段「描述死亡」是 Isa 的战术：她要 Sybil「失控」，因为失控的魔法会先伤到使用者自己——就像 ch22 的酒杯。
 
 > **原句 5:** "“You kept it?” Isa shuddered."
 **中文理解**：「你还留着？」Isa 打了个寒颤。
-**关键词**：kept it / shuddered
+**关键词**：kept / shuddered / You / Isa
 **为什么这样写**：一根魔杖把「隐居十八年」的谎言彻底戳穿——Sybil 不是放下魔法，只是把魔法藏进抽屉。Isa 的「寒颤」是意识到自己又一次低估了对手。
 **读者视角提示**：呼应 ch21「I still have all my old potions texts tucked away」——Sybil 从未真正舍弃，只是不敢面对。这是她最深的自我欺骗。
 

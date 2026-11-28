@@ -15,19 +15,19 @@ modified: "2026-11-28"
 ## 精读
 > **原句 1:** "The only reminder of the darkness in her past was the jagged splinter that wrapped around her heart"
 **中文理解**：唯一提醒她过去那段黑暗的，是那根锯齿状的木刺，缠在她的心脏上。
-**关键词**：reminder / jagged splinter / heart
+**关键词**：only / reminder / darkness / past
 **为什么这样写**：把「诅咒」写成物理性的心脏周边物——它没有杀死她，却一直在。Isa 的「最后一击」成功了：Sybil 活着，但被绑定。
 **读者视角提示**：木刺与 ch40 大橡树体内那根是同一意象——Isa 把「树的一部分」种进了 Sybil，就像当年树把 Bea 吞进去。
 
 > **原句 2:** "“No magic in front of other people,” she muttered into her chest."
 **中文理解**：「不在别人面前用魔法。」她低声对着自己的胸口念道。
-**关键词**：No magic / in front of other people / no exceptions
+**关键词**：magic / front / other / people
 **为什么这样写**：Sybil 把「保密」作为母职的核心教条传下去——她曾经被这条规则困住（ch20「保密是巫术界第一法则」），如今用它保护女儿。「no exceptions」的重复说明她仍活在恐惧里。
 **读者视角提示**：这也是全书主题的回环：从「魔法必须隐藏」到「魔法是家」，Sybil 花了十八年，却仍教女儿隐藏——她自己也没走出来。
 
 > **原句 3:** "I hope she’s twice as sharp as her mother, with half the hubris."
 **中文理解**：「我希望她比她母亲聪明两倍，傲慢减半。」
-**关键词**：twice as sharp / half the hubris
+**关键词**：hope / twice / sharp / mother
 **为什么这样写**：陌生女人的话看似友善，实则精准刺中 Sybil 的自我认知——「hubris（傲慢）」是她一生被指责的东西。「half the hubris」让 Sybil 的胸口木刺收紧：她听出了这不是闲聊。
 **读者视角提示**：两个声音「knew these voices」—— Sybil 认得，读者也该认出：这是被烧死的人「不可能」回来。
 
@@ -49,7 +49,7 @@ modified: "2026-11-28"
 ### ⭐ 常用
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
-| swings | 秋千 | watched her baby girl on the swings |
+| swings | 秋千 | She watched her baby girl—not such a baby anymore, about to start preschool in the fall—on the swings, sipping a coffee she’d charmed to stay perfectly warmed. |
 | ghost | 鬼魂 | Bea’s ghost, which continued to shadow her |
 | impossible | 不可能的 | what she saw in front of her was impossible. |
 

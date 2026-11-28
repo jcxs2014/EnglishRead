@@ -15,25 +15,25 @@ modified: "2026-11-28"
 ## 精读
 > **原句 1:** "From within the gilded prison of the hex, everything froze and time stopped being real."
 **中文理解**：在咒语镀金的牢笼里，一切都冻结了，时间不再是真实的。
-**关键词**：gilded prison / froze / time stopped
+**关键词**：within / gilded / prison / everything
 **为什么这样写**：把 Alicia 的金像从「死亡」重定义为「监禁」——她有意识、有时间感、有痛苦。这让她的「复活」不是奇迹，而是「越狱」。
 **读者视角提示**：gilded（镀金）与 ch09「gilded glimmer of the professor's influence」呼应——她一生追逐镀金的权力，最终被镀金的牢笼困住。
 
 > **原句 2:** "You need to read this before you start doling out wrath."
 **中文理解**：「在你开始发泄怒火之前，你得先读这个。」
-**关键词**：read this / doling out wrath
+**关键词**：need / read / start / doling
 **为什么这样写**：Isa 知道 Alicia 醒来第一件事是复仇——所以把信放在「怒火」和「行动」之间。这句话是全书最聪明的「拖延」，也是 Isa 最后一次为朋友着想。
 **读者视角提示**：Isa 的「ruthless to their last breath」体现在这里：连温柔都算计好了顺序。
 
 > **原句 3:** "We have always been stronger together."
 **中文理解**：「我们在一起总是更强。」
-**关键词**：stronger together / Berriman was right
+**关键词**：always / stronger / together / have
 **为什么这样写**：Isa 承认最恨的教授唯一说对的道理——这是全书主题的直白点题。让最「独狼」的角色说出「我们在一起更强」，比任何旁白都有力。
 **读者视角提示**：这句直接回应 ch39 五人散伙时「各自单飞」的选择——她们当时以为自由，其实是走向死亡。
 
 > **原句 4:** "this, Alicia finally understood, was the real alchemy. This was real immortality."
 **中文理解**：Alicia 终于明白，这才是真正的炼金术。这才是真正的永生。
-**关键词**：real alchemy / real immortality / connections
+**关键词**：Alicia / finally / understood / real
 **为什么这样写**：把「永生」从 Berriman 的灵药改写为「连结、和谐、日常互相加固」——全书最大的价值反转。追求了半生的「不死」，其实一直在彼此身上。
 **读者视角提示**：这也是对 ch06 校长「Honor the Self / Task / Goddess」的回应：三柱之外，还有第四柱「Honor the Bond」。
 
