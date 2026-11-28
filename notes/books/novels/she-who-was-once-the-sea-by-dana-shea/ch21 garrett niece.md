@@ -50,7 +50,7 @@ modified: "2026-11-28"
 **为什么这样写**：理智的声音（不该有下次）被行动系统的三连动作（点头/关门/上锁）覆盖——防御做满一整套，梦却直接开门放人；"before my head hit the pillow" 的秒睡是身体对白天的清算。梦的清单（发/眼/指甲）=她的三件套通缉令。
 **读者视角提示**：注意"锁门"对梦无效——他的防御只覆盖现实层；潜意识层的门禁系统本章宣告失守。
 
-> **原句 6:** ""She's his niece?" … "That's what he said." … "There's no way. She's way too gorgeous." … The conversation was nonsensical. Who was talking? Whose niece was here? Why were they talking about her? And why were they talking directly outside of my room? … Two members of the Fratelli were standing outside my door, having an obnoxiously loud conversation about someone."
+> **原句 6:** ""She's his niece?" … "That's what he said." … "There's no way. She's way too gorgeous." … Two members of the Fratelli were standing outside my door, having an obnoxiously loud conversation about someone."
 
 **中文理解**：「是他侄女？」「他是这么说的。」「不可能吧。她也太美了。」……对话毫无逻辑。谁在说话？谁的侄女在这儿？为什么谈论她？为什么偏偏在我门口聊？……我揉着睡意慢慢坐起，嘴里像塞了棉花。……两个 Fratelli 成员就站在我门外，大声聒噪地聊着某个人。
 **关键词**：She's way too gorgeous. / The conversation was nonsensical. / Whose niece was here? / having an obnoxiously loud conversation
@@ -74,7 +74,7 @@ modified: "2026-11-28"
 > **原句 9:** "They laughed as I retreated, making jokes about how I clearly needed to see for myself. … When I got to the elevator, I jammed my finger against the button over and over again, until I worried I might break it, willing the stupid machine to move faster. Once I was inside, I tapped my feet rhythmically, staring at my wild-eyed reflection in the polished metal until the doors finally slid open on the bottom floor."
 
 **中文理解**：他们在我身后笑作一团，编排着"这家伙显然得亲眼看看"。……到了电梯，我一下又一下狠戳按钮，戳到自己都怕按坏，求着这台破机器快点。进了轿厢，我踩着节奏抖脚，盯着抛光金属里那双狂乱的倒影，直到门终于在底层滑开。
-**关键词**：making jokes about how I clearly needed to see / jammed my finger against the button / wild-eyed reflection / willing the stupid machine to move faster
+**关键词**：making jokes about how / jammed my finger against the button / wild-eyed reflection / willing the stupid machine to move faster
 **为什么这样写**：新兵的笑话是全章的旁白注释（得亲眼看看）——他们的看热闹给他的失控定级；狂乱的倒影让他自己看见自己的"怪物相"——电梯金属是本章的第三面镜子（镜子系列：公寓浴室、修道院门厅、此刻）。机器的慢与心跳的快对冲出两倍焦虑。
 **读者视角提示**：记住"wild-eyed reflection"——他此刻的五官就是 Lucas 将要看见的东西；焦虑到什么程度，镜子已经先报了幕。
 
