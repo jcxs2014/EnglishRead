@@ -1,0 +1,67 @@
+{
+ "book": "see-through-by-emily-tudor",
+ "chapter": "ch12",
+ "text": "notes/books/novels/see-through-by-emily-tudor/text/ch12_chapter_12.txt",
+ "facts": [
+  {
+   "fact": "咖啡馆会面：她自认是全星球最迟钝的人，连他喜欢自己都没看出来。",
+   "anchor": "I’m the most oblivious person on the planet",
+   "start": 676,
+   "end": 719
+  },
+  {
+   "fact": "她向 Maven 说出古怪主意：下一站调查，就选 Adrian 死去的那栋房子；Maven 沉默后只问她准备好了没有。",
+   "anchor": "the next place Dean and I went would be where Adrian died",
+   "start": 2312,
+   "end": 2369
+  },
+  {
+   "fact": "团队成军：Dean 在拉 Cooper，她想请 Maven 掌机守望。",
+   "anchor": "he’s asking Cooper if he wants to come, and I figured I’d ask you if you wanted to man the cameras",
+   "start": 2707,
+   "end": 2805
+  },
+  {
+   "fact": "童年回忆：兄妹与爸爸一起看灵异节目（年纪小得离谱），父母睡后蹑手蹑脚在家夜游抓鬼。",
+   "anchor": "We loved watching those ghost hunting shows with our dad at way too young of an age",
+   "start": 3906,
+   "end": 3989
+  },
+  {
+   "fact": "Adrian 的童年原声「快过来这边，好冷！」至今清晰；她用纸板温度计配合报数 45 度，他喊记进 journal。",
+   "anchor": "Forty five degrees!",
+   "start": 4633,
+   "end": 4652
+  },
+  {
+   "fact": "journal 引出伤感：达成每个里程碑时哥哥都不在了——他是她的第一位灵异调查搭档。",
+   "anchor": "he was my very first ghost hunting partner",
+   "start": 5006,
+   "end": 5048
+  },
+  {
+   "fact": "Maven 的金句：Adrian 与她的故事不是鬼故事而是亲情故事；所有鬼故事到某个节点都会变成爱的故事。",
+   "anchor": "I like to think all ghost stories end up as love stories at a certain point",
+   "start": 5531,
+   "end": 5606
+  },
+  {
+   "fact": "Maven 续：你回去确认哥哥是否还在老宅，就是爱——想让他知道自己没有被忘记；你与他的存在紧紧相系。",
+   "anchor": "Your entire existence is tied to his",
+   "start": 5935,
+   "end": 5971
+  },
+  {
+   "fact": "Maven 的丧友比她新鲜（一年多前）；她自己也曾像鬼一样漂过了一年；Maven 靠治疗与互助小组撑住。",
+   "anchor": "A year after Adrian died, I was still floating through life like a ghost",
+   "start": 6582,
+   "end": 6654
+  },
+  {
+   "fact": "Dean 短信敲定周末调查、Cooper 已下单装备；一句 I miss my girl 收尾。",
+   "anchor": "I miss my girl",
+   "start": 8107,
+   "end": 8121
+  }
+ ]
+}
