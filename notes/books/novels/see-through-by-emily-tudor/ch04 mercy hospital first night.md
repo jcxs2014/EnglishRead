@@ -26,7 +26,7 @@ modified: "2026-11-28"
 
 - **中文理解**：业主翻新医院要大笔钱和文书，才先放行给两人调查——在此之前从没有别的灵异调查者来过，Dean 和 Aubrey 是第一批。Dean 小跑过来，头发照旧扎成一贯的发髻；她劝过他披下来，他总怕头发入镜毁了画面。
 - **关键词**：no other paranormal investigators / the very first ones / his hair in that same bun
-- **为什么这样写**："the very first ones"给本场调查加了首演的重量——空白的灵异史意味着两人将首次翻开这栋楼的故事；发髻的细节接在后面，用最日常的固执反衬场合的特殊：楼是第一次被人探索，人是每天都长一样。职业谨慎（怕入镜）与他外科式的严谨一脉相承。
+- **为什么这样写**："the very first ones"给本场调查加了首演的重量——空白的灵异史意味着两人将首次翻开这栋楼的故事；发髻的细节接在后面，用最日常的固执反衬场合的特殊：楼是第一次被人探索，人是每天都长一样。职业谨慎（怕入镜）与他技师式的严谨一脉相承。
 - **读者视角提示**："第一批"这层身份请记牢——后面任何一个灵异回应都是这栋医院的"首问首答"，价值与风险都翻倍。
 
 > **原句 3:** "Apparently, a blacklisted surgeon did an off-record surgery in one of them and killed the patient and his entire staff." … "How the hell did he manage to do that?" … "Nobody knew why, but he started acting funny in the middle of surgery. He killed his staff and the patient before himself. The papers called it a freak accident, and then they shut the hospital down."
