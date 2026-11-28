@@ -1,0 +1,169 @@
+{
+  "chapter": 23,
+  "verdict": "ok",
+  "quotes": [
+    {
+      "no": 1,
+      "segments": [
+        {
+          "text": "“She made it harder to do what we actually use those accounts for. The intermediary LLCs she consolidated? Those were the buffer layer between the clean revenue and the wash. She’s removed the buffer.",
+          "ok": true,
+          "pos": 982
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "segments": [
+        {
+          "text": "She didn’t do this on purpose. She doesn’t know the Henderson accounts are part of our laundering infrastructure. She saw an inefficient financial structure and corrected it cleanly, thoroughly, and efficiently.",
+          "ok": true,
+          "pos": 1733
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "segments": [
+        {
+          "text": "“I want you to tell her the truth.”",
+          "ok": true,
+          "pos": 2994
+        },
+        {
+          "text": "“Tell her what we are,” he says. “Tell her about the bond. Tell her about the mark. All of it, Dominic. Because right now she’s operating inside our organization with incomplete information, and incomplete information is what gets people killed.”",
+          "ok": true,
+          "pos": 3281
+        },
+        {
+          "text": "“No. It’s yours. And you’re not making it, which means it’s going to make itself, and when it does, the fallout is going to hit the entire pack, not just you and your mate.”",
+          "ok": true,
+          "pos": 3560
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "segments": [
+        {
+          "text": "Every day that passes without the truth is another day of evidence that I chose deception over trust, and when the truth finally arrives, each of those days will be a weight on the wrong side of the scale.",
+          "ok": true,
+          "pos": 4180
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "segments": [
+        {
+          "text": "“A family tree. She’s mapping which Voronov appears on which property record in which year, and she’s looking for patterns. If she goes back far enough, she’ll find the same names repeating on a cycle that doesn’t match a normal human generational timeline.”",
+          "ok": true,
+          "pos": 4947
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "segments": [
+        {
+          "text": "“I’ve been altering the digital records, but the physical archives at the county clerk’s office are harder to reach. She could pull original documents that predate our digital modifications.",
+          "ok": true,
+          "pos": 5575
+        },
+        {
+          "text": "“Weeks. Maybe a month, depending on how fast she works and whether her supervisor gives her additional resources.”",
+          "ok": true,
+          "pos": 5922
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "segments": [
+        {
+          "text": "She’ll hate that I’ve waited. I can live with that. What I won’t do is hand my mate half a truth and call it honesty.",
+          "ok": true,
+          "pos": 6922
+        }
+      ]
+    },
+    {
+      "no": 8,
+      "segments": [
+        {
+          "text": "“I love you,” she says.",
+          "ok": true,
+          "pos": 10727
+        },
+        {
+          "text": "Not because they’re surprising. Because they’re true, and she’s saying them while I’m inside her, while the bond is wide open between us, while every defense I have is down, and the truth of them reaches a place in me that no one has ever touched.",
+          "ok": true,
+          "pos": 10798
+        },
+        {
+          "text": "“I love you.” The words come out before I can stop them, raw and cracked and so honest they hurt. “I’ve been yours since the first day. I love you now, and I will love you until there’s nothing left of me.”",
+          "ok": true,
+          "pos": 11174
+        }
+      ]
+    },
+    {
+      "no": 9,
+      "segments": [
+        {
+          "text": "“Where is it?”",
+          "ok": true,
+          "pos": 13196
+        },
+        {
+          "text": "“A holding account attached to one of the intermediary companies Marco used. It looks inactive unless you follow the transaction history backward instead of forward.”",
+          "ok": true,
+          "pos": 13213
+        }
+      ]
+    },
+    {
+      "no": 10,
+      "segments": [
+        {
+          "text": "“The documentation is on your desk. The money never left Voronov control. It was just sitting somewhere nobody thought to look.”",
+          "ok": true,
+          "pos": 13820
+        },
+        {
+          "text": "“So,” she says, folding her arms, “about my debt.”",
+          "ok": true,
+          "pos": 14030
+        },
+        {
+          "text": "“You don’t have one.”",
+          "ok": true,
+          "pos": 14083
+        },
+        {
+          "text": "“The balance is accounted for,” I say. “Whatever arrangement existed because of it is over.”",
+          "ok": true,
+          "pos": 14135
+        },
+        {
+          "text": "“Without strings?”",
+          "ok": true,
+          "pos": 14409
+        },
+        {
+          "text": "“There are always strings with me.”",
+          "ok": true,
+          "pos": 14496
+        },
+        {
+          "text": "“But not financial ones.”",
+          "ok": true,
+          "pos": 14621
+        }
+      ]
+    }
+  ],
+  "gate": {
+    "rc": 0
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "chapter": "ch23",
+  "facts": [
+    {
+      "anchor": "She reorganized the payment routing",
+      "start": 41,
+      "end": 76,
+      "fact": "Sophia 把 Henderson 项目四家中间 LLC 合并为两家并改用 escrow，合法上更干净，却移除洗钱缓冲层。"
+    },
+    {
+      "anchor": "She made it harder",
+      "start": 916,
+      "end": 934,
+      "fact": "Roman 指出她的工作正摧毁组织；Dominic 承认她越优秀，隐瞒越不可持续。"
+    },
+    {
+      "anchor": "She didn’t do this on purpose",
+      "start": 1733,
+      "end": 1762,
+      "fact": "Roman 要求坦白身份、纽带和印记；信息不完整会致人死亡，决定权在 Dominic。"
+    },
+    {
+      "anchor": "I want you to tell her the truth",
+      "start": 2995,
+      "end": 3027,
+      "fact": "Dominic 知道每天拖延都成为欺骗证据。"
+    },
+    {
+      "anchor": "Every day that passes without the truth",
+      "start": 4180,
+      "end": 4219,
+      "fact": "Lex 说联邦分析师用房产记录建家族谱系，会发现名字按非人类代际周期重复。"
+    },
+    {
+      "anchor": "She’s building a genealogy",
+      "start": 4899,
+      "end": 4925,
+      "fact": "纸质县档案无法用数字修改掩盖，时间窗口只有数周或一个月。"
+    },
+    {
+      "anchor": "Weeks. Maybe a month",
+      "start": 5923,
+      "end": 5943,
+      "fact": "Dominic 决定先查清 Marco，再一次性完整告诉 Sophia。"
+    },
+    {
+      "anchor": "I will find out exactly what happened to Marco",
+      "start": 6818,
+      "end": 6864,
+      "fact": "Sophia 说 I love you，Dominic 回应 I love you 并说从第一天起属于她。"
+    },
+    {
+      "anchor": "I love you,” she says",
+      "start": 10728,
+      "end": 10749,
+      "fact": "Sophia 反向追踪发现父亲失踪资金仍在 Voronov 控制下，证据已放桌上。"
+    },
+    {
+      "anchor": "Oh. I found your money.",
+      "start": 12766,
+      "end": 12789,
+      "fact": "债务被免除、公寓与工作保留，但 Dominic 明说仍有非财务的牵连。"
+    }
+  ],
+  "turning_point": "第7条：先查清 Marco 再一次说完，是本章的坦白决定；第9–10条把财务发现转化为债务解除。"
+}
