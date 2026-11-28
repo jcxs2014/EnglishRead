@@ -1,0 +1,184 @@
+{
+  "chapter": 28,
+  "verdict": "ok",
+  "quotes": [
+    {
+      "no": 1,
+      "segments": [
+        {
+          "text": "The first thing I register is cold. Bone-deep, industrial cold, the kind that comes from concrete and metal and no insulation. The second thing I register is dark.",
+          "ok": true,
+          "pos": 137
+        },
+        {
+          "text": "The third thing I register is the zip tie around my wrists.",
+          "ok": true,
+          "pos": 432
+        },
+        {
+          "text": "I lie still. I keep my eyes half-closed.",
+          "ok": true,
+          "pos": 494
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "segments": [
+        {
+          "text": "See everything. Be afraid of nothing. The words come to me with a clarity that cuts through the pain in my head, my father’s voice in my memory, steady and calm, a man who lived among predators for fifteen years and survived by paying attention.",
+          "ok": true,
+          "pos": 535
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "segments": [
+        {
+          "text": "Then hands, fast and rough, grabbing me from behind. A cloth over my mouth, sweet and chemical, the world tilting sideways. A car door slamming. After that, nothing.",
+          "ok": true,
+          "pos": 1434
+        },
+        {
+          "text": "They drugged me. Something on the cloth, enough to knock me out but not enough to kill me. Which means they want me alive. Which means this is leverage, not an execution.",
+          "ok": true,
+          "pos": 1602
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "segments": [
+        {
+          "text": "The bond is strange. I reach for it the way I’ve learned to reach for it over the past weeks, searching for the doubled heartbeat, the warm presence in my chest that tells me Dominic is there. What I find is muffled. Distant. Like hearing music through a wall.",
+          "ok": true,
+          "pos": 2042
+        },
+        {
+          "text": "I can feel him, but faintly, a thread of connection where a cable used to be.",
+          "ok": true,
+          "pos": 2355
+        },
+        {
+          "text": "He’s alive. He’s not calm. Even through the muffled bond, the emotion I’m getting from him is fear. Terror.",
+          "ok": true,
+          "pos": 2435
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "segments": [
+        {
+          "text": "Whatever else Dominic Voronov is, whatever lies he’s told and choices he’s stolen, he is a wolf whose mate is in danger, and nothing on earth will stop him from reaching me. Not distance. Not men with guns.",
+          "ok": true,
+          "pos": 2679
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "segments": [
+        {
+          "text": "“Ms. Marchelli.”",
+          "ok": true,
+          "pos": 3846
+        },
+        {
+          "text": "“You’re going to be fine. Nobody wants to hurt you. We just need to have a conversation with your boyfriend.”",
+          "ok": true,
+          "pos": 3909
+        },
+        {
+          "text": "“Whatever he is, he’s going to want you back. And when he comes to get you, we’re going to have a discussion about territorial boundaries and compensation for damages. Your boyfriend killed one of our guys. Choked him to death in our own warehouse.”",
+          "ok": false,
+          "pos": -1
+        },
+        {
+          "text": "They are going to die. All three of them. I know this for certain.",
+          "ok": true,
+          "pos": 5000
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "segments": [
+        {
+          "text": "You should untie me and walk out of this building and drive as far from Chicago as your car will take you, and you should do it now, because you are running out of time.”",
+          "ok": true,
+          "pos": 5381
+        }
+      ]
+    },
+    {
+      "no": 8,
+      "segments": [
+        {
+          "text": "This is what Katya was trying to tell me. The volume was wrong. The feeling was right.",
+          "ok": true,
+          "pos": 7473
+        },
+        {
+          "text": "They’re still there. The love, the desire, the admiration, the trust that survived the betrayal and is waiting to be rebuilt. All of it, mine. All of it, real.",
+          "ok": true,
+          "pos": 7888
+        },
+        {
+          "text": "He lied to me. He manipulated the bond. He marked me without consent. And I love him anyway.",
+          "ok": true,
+          "pos": 8050
+        },
+        {
+          "text": "Present tense. Not past.",
+          "ok": true,
+          "pos": 8792
+        },
+        {
+          "text": "I love him.",
+          "ok": true,
+          "pos": 8819
+        }
+      ]
+    },
+    {
+      "no": 9,
+      "segments": [
+        {
+          "text": "Because he cooked for me and laughed at Mr. Whiskers and told me he was terrified of the way I look at him when I’m figuring something out. Because he let me go when I asked him to and sat alone in our apartment and didn’t follow me even though every instinct he had was screaming at him to close the distance.",
+          "ok": true,
+          "pos": 8177
+        }
+      ]
+    },
+    {
+      "no": 10,
+      "segments": [
+        {
+          "text": "Not a gradual strengthening. A flood. His heartbeat slams into my chest with a force that makes me gasp, loud and fast and furious, and I know, the way you know lightning is about to strike by the taste of metal in the air, that he’s here.",
+          "ok": true,
+          "pos": 8850
+        },
+        {
+          "text": "The man with the broken jaw stands up. The man with the scar pulls his gun. The silent one by the door takes a step backward.",
+          "ok": true,
+          "pos": 9092
+        },
+        {
+          "text": "Too late.",
+          "ok": true,
+          "pos": 9220
+        },
+        {
+          "text": "The rolling door explodes inward.",
+          "ok": true,
+          "pos": 9232
+        }
+      ]
+    }
+  ],
+  "gate": {
+    "rc": 0
+  }
+}
