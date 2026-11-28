@@ -1,0 +1,438 @@
+{
+  "chapter": 20,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/see-through-by-emily-tudor/ch20 every ghost a story.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/see-through-by-emily-tudor/text/ch20_chapter_20.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "\"I'm really glad we're doing this,\" I say to my parents as we walk through the wet grass. \"I honestly didn't think you g",
+          "ok": true,
+          "pos": 15
+        },
+        {
+          "text": "\"\"It seemed like this was important to you when you called us. Of course we want to come and see your brother with you.\"",
+          "ok": true,
+          "pos": 162
+        }
+      ],
+      "words": 55
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "They're slowly coming around, and I think Dean had a lot to do with that. He asked to talk to them alone before we left ",
+          "ok": true,
+          "pos": 885
+        }
+      ],
+      "words": 40
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "\"We try to come once a month. Usually, we bring him his favorite coffee from that small shop you two always raved about.",
+          "ok": true,
+          "pos": 1137
+        }
+      ],
+      "words": 58
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "Maybe keeping his memory alive is what will bring us closer together",
+          "ok": true,
+          "pos": 1985
+        },
+        {
+          "text": "\"After all, Adrian will forever be a story that can be told over and over again. We're responsible for writing more chap",
+          "ok": true,
+          "pos": 2055
+        },
+        {
+          "text": "\"\"I'd like that.\"",
+          "ok": true,
+          "pos": 2227
+        }
+      ],
+      "words": 48
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "\"I miss him a lot.\" Tears are steadily streaming down my face, and I can't hold them back anymore. \"I don't really know ",
+          "ok": true,
+          "pos": 4538
+        }
+      ],
+      "words": 44
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "\"Neither can I.\" My mom joins me kneeling in the dirt. \"We had this plot bought for Grandma and Grandpa. Never in a mill",
+          "ok": true,
+          "pos": 4754
+        }
+      ],
+      "words": 45
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "\"He always wanted to create our own ghost hunting company, just like those guys we used to watch on television. I told h",
+          "ok": true,
+          "pos": 5801
+        }
+      ],
+      "words": 57
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "\"But Mom, the door opened itself, and there was a really weird noise that came from inside! We had to investigate!\"",
+          "ok": true,
+          "pos": 7296
+        },
+        {
+          "text": "\"She didn't believe us, and since we both started laughing, she grounded us even worse.\"",
+          "ok": true,
+          "pos": 7410
+        },
+        {
+          "text": "\"Totally worth it, though, and we got better at hiding when we were investigating the house. We got quieter and better e",
+          "ok": true,
+          "pos": 7496
+        }
+      ],
+      "words": 78
+    },
+    {
+      "block": "原句9",
+      "no": 9,
+      "segments": [
+        {
+          "text": "\"Well, we ran a funeral parlor, sweetie,\" my mom says to me. \"Some of those souls were bound to get a little lost on the",
+          "ok": true,
+          "pos": 8302
+        }
+      ],
+      "words": 43
+    },
+    {
+      "block": "原句10",
+      "no": 10,
+      "segments": [
+        {
+          "text": "\"I'm sorry we drifted apart the last few years. I promise to be more involved in your life. I've already lost one of my ",
+          "ok": true,
+          "pos": 8865
+        }
+      ],
+      "words": 32
+    },
+    {
+      "block": "原句11",
+      "no": 11,
+      "segments": [
+        {
+          "text": "\"That was me asking you to move in with me, baby. I want to wake up to you every morning. I want your pink hair all over",
+          "ok": true,
+          "pos": 10981
+        },
+        {
+          "text": "\"Not a woman's touch.\" He presses a quick kiss to my lips before he sets me down. \"Your touch. I love you, baby.\"",
+          "ok": true,
+          "pos": 11464
+        }
+      ],
+      "words": 81
+    },
+    {
+      "block": "原句12",
+      "no": 12,
+      "segments": [
+        {
+          "text": "Life looks nothing like how I thought it would, but I'm starting to learn that's not a bad thing. Despite all the horror",
+          "ok": true,
+          "pos": 12616
+        },
+        {
+          "text": "\"I may have some ghosts in my past, and I will carry those with me throughout this next chapter. But every ghost is a st",
+          "ok": true,
+          "pos": 12856
+        }
+      ],
+      "words": 84
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 61,
+        "关键词": 0,
+        "为什么这样写": 75,
+        "读者视角提示": 35
+      },
+      "cjk_ratio": {
+        "中文理解": 0.86,
+        "关键词": 0.0,
+        "为什么这样写": 0.84,
+        "读者视角提示": 0.67
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 44,
+        "关键词": 0,
+        "为什么这样写": 53,
+        "读者视角提示": 43
+      },
+      "cjk_ratio": {
+        "中文理解": 0.8,
+        "关键词": 0.0,
+        "为什么这样写": 0.55,
+        "读者视角提示": 0.8
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 65,
+        "关键词": 0,
+        "为什么这样写": 63,
+        "读者视角提示": 43
+      },
+      "cjk_ratio": {
+        "中文理解": 0.89,
+        "关键词": 0.0,
+        "为什么这样写": 0.59,
+        "读者视角提示": 0.86
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 70,
+        "关键词": 0,
+        "为什么这样写": 67,
+        "读者视角提示": 34
+      },
+      "cjk_ratio": {
+        "中文理解": 0.81,
+        "关键词": 0.0,
+        "为什么这样写": 0.58,
+        "读者视角提示": 0.4
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 53,
+        "关键词": 0,
+        "为什么这样写": 73,
+        "读者视角提示": 31
+      },
+      "cjk_ratio": {
+        "中文理解": 0.88,
+        "关键词": 0.0,
+        "为什么这样写": 0.64,
+        "读者视角提示": 0.53
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 61,
+        "关键词": 0,
+        "为什么这样写": 70,
+        "读者视角提示": 35
+      },
+      "cjk_ratio": {
+        "中文理解": 0.8,
+        "关键词": 0.0,
+        "为什么这样写": 0.89,
+        "读者视角提示": 0.62
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 76,
+        "关键词": 0,
+        "为什么这样写": 67,
+        "读者视角提示": 38
+      },
+      "cjk_ratio": {
+        "中文理解": 0.89,
+        "关键词": 0.0,
+        "为什么这样写": 0.74,
+        "读者视角提示": 0.44
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 95,
+        "关键词": 0,
+        "为什么这样写": 80,
+        "读者视角提示": 50
+      },
+      "cjk_ratio": {
+        "中文理解": 0.81,
+        "关键词": 0.0,
+        "为什么这样写": 0.55,
+        "读者视角提示": 0.76
+      }
+    },
+    {
+      "block": "原句9",
+      "cjk": {
+        "中文理解": 59,
+        "关键词": 0,
+        "为什么这样写": 72,
+        "读者视角提示": 37
+      },
+      "cjk_ratio": {
+        "中文理解": 0.87,
+        "关键词": 0.0,
+        "为什么这样写": 0.65,
+        "读者视角提示": 0.42
+      }
+    },
+    {
+      "block": "原句10",
+      "cjk": {
+        "中文理解": 44,
+        "关键词": 0,
+        "为什么这样写": 57,
+        "读者视角提示": 27
+      },
+      "cjk_ratio": {
+        "中文理解": 0.86,
+        "关键词": 0.0,
+        "为什么这样写": 0.63,
+        "读者视角提示": 0.31
+      }
+    },
+    {
+      "block": "原句11",
+      "cjk": {
+        "中文理解": 95,
+        "关键词": 0,
+        "为什么这样写": 77,
+        "读者视角提示": 32
+      },
+      "cjk_ratio": {
+        "中文理解": 0.81,
+        "关键词": 0.0,
+        "为什么这样写": 0.57,
+        "读者视角提示": 0.48
+      }
+    },
+    {
+      "block": "原句12",
+      "cjk": {
+        "中文理解": 92,
+        "关键词": 0,
+        "为什么这样写": 63,
+        "读者视角提示": 45
+      },
+      "cjk_ratio": {
+        "中文理解": 0.89,
+        "关键词": 0.0,
+        "为什么这样写": 0.54,
+        "读者视角提示": 0.79
+      }
+    }
+  ],
+  "form": {
+    "h1": "20. Chapter Twenty",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 12,
+    "block_median": 9,
+    "block_range": [
+      5,
+      12
+    ],
+    "profile": "novels",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 12,
+    "quote_long": 0,
+    "segments": 19,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 2572,
+    "block_target": [
+      5,
+      8
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 20 章中位 9、最高 12（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}
