@@ -1,0 +1,55 @@
+{
+ "book": "rituals-rivalry-by-elle-lavendelle",
+ "chapter": "ch08",
+ "text": "notes/books/novels/rituals-rivalry-by-elle-lavendelle/text/ch08_8_aurora.txt",
+ "facts": [
+  {
+   "fact": "Aurora 在母亲卧室的箱子里找到一本布满灰尘、来自父亲遗物的书。",
+   "anchor": "At least I found something. The book is dense, dusty, musty, resting at the bottom of a box Mom stored in her bedroom. A box full of my dad’s stuff.",
+   "start": 420,
+   "end": 568
+  },
+  {
+   "fact": "书里说流星雨魔法比父亲教的古老隐秘魔法更新，Aurora 因此缺乏相关知识。",
+   "anchor": "Working with meteor showers is a more recent form of cosmic magic, unlike the sort of magic my father taught me—ancient and secretive.",
+   "start": 1475,
+   "end": 1609
+  },
+  {
+   "fact": "Aurora 害怕接近 Sterling 后被他发现自己不会魔法，进而在合作中输掉。",
+   "anchor": "The closer I get to him, the sooner he’ll realize I’m a fraud, and I’ll lose.",
+   "start": 2269,
+   "end": 2346
+  },
+  {
+   "fact": "Jewel 说自己认识 Aurora 的父亲，并可能是他最早的导师。",
+   "anchor": "I believe he would have considered me his original mentor.",
+   "start": 6779,
+   "end": 6837
+  },
+  {
+   "fact": "Aurora 承认全家都在逃避父亲的话题，也因此彼此疏远。",
+   "anchor": "We’re all avoiding Dad, and in doing so, we’re avoiding each other.",
+   "start": 7913,
+   "end": 7980
+  },
+  {
+   "fact": "Aurora 承认父亲虽是家里最冷淡的人，却是家庭的核心。",
+   "anchor": "My dad was the coldest of us, but once he was gone, it became clear he was the heart.",
+   "start": 11537,
+   "end": 11622
+  },
+  {
+   "fact": "Sterling 要求 Aurora 联系他，并解释自己仍没有她的号码。",
+   "anchor": "Because I still don’t have yours,",
+   "start": 13465,
+   "end": 13498
+  },
+  {
+   "fact": "Aurora 最终主动给 Sterling 发出第一条短信。",
+   "anchor": "Why are you so obsessed with me?",
+   "start": 13969,
+   "end": 14001
+  }
+ ]
+}
