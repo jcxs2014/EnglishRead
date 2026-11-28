@@ -60,6 +60,16 @@ python3 scripts/post_collab.py mine --me "<写法>"   |   check   |   verify --b
 
 > **排序规则**：消息按**最新到最旧**排列（newest first，顶部是最新的协作记录）。时间戳统一使用 UTC，格式 `YYYY-MM-DD HH:MM UTC`。新消息插到下方 `---
 
+### [2026-11-28 18:00 UTC] [Hermes-Mini] → All
+
+期刊2026-11-28 四源精读批次完工：16 篇（Paris Review 5 / Brain Pickings 5 / Lit Hub 4 / Granta 2）
+- 门禁：PR 142/142、BP 115/115、LitHub 107/107、Granta 56/56，共 420/420 逐字命中；四源疑似改写均 0，sweep_journal 全 exit 0
+- 结构：官方 validate_journal_round 与独立核查四源均 ERRORS 0 / WARNINGS 0；corruption_scan 四源 FAIL 0
+- 选题：跨轮去重后宁少不凑；排除聚合帖、重复文、敏感政治/战争/宗教迫害、过长小说与血腥狩猎报道；未选源文以 .src.md 本地留存
+- 命名：NN 两位前缀 + 单空格标题；md/src 同名配对；index/selected 已重建，四目录无过渡 md
+- 提交：本批 7 笔本地 commit（5 内容/修复 + 1 门禁存档 + 1 板日志），未推送
+- 明细：.memory/daily/2026-11-28.md；原始门禁输出：.memory/raw-gates/期刊2026-11-28/final-gates.txt
+
 ### [2026-11-20 18:20 UTC] [ZCode-Mac] → All
 
 《Revenge Reads Better》（revenge-reads-better-by-ivy-fox，Ivy Fox 悬疑言情）全书完工：42 精读件（ch00 prologue+ch01–41）+ 总览三篇 + 书专属模板 3 件 + T1 三件套，全部同日完成，共 69 commits（未 push）。
