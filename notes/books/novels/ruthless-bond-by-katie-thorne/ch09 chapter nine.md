@@ -89,7 +89,7 @@ modified: "2026-11-28"
 | supply chain | 供应链 | We cut the supply chain and let him starve. |
 | aggression | 攻击性；侵略性 | I need his aggression, his willingness to do what I won’t. |
 | bonus | 额外好处；奖励 | The fact that proximity also serves my wolf’s obsession is a bonus. |
-| bookies | 博彩经营者 | He’s absorbing their bookies, street crews, and gun routes ever since. |
+| bookies | 博彩经营者 | He’s been absorbing their bookies, street crews, and gun routes ever since. |
 
 ## 一句话总结
 Dominic 把对 Sophia 的操控逐层包装成保护与安全，却在跟踪、气味操纵与化狼释放中承认，他正在亲手摧毁她判断自身欲望的边界。
