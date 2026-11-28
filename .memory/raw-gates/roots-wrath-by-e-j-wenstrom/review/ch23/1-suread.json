@@ -1,0 +1,50 @@
+[
+ {
+  "fact": "Alicia 宣称最后几周的无聊会杀了她，提议做点什么",
+  "anchor": "This boredom is going to kill me, I need to do something",
+  "start": 565,
+  "end": 621
+ },
+ {
+  "fact": "Everyn 提出花月节（Flower Moon），指出就在周四",
+  "anchor": "on Thursday",
+  "start": 948,
+  "end": 959
+ },
+ {
+  "fact": "Alicia 从书中翻出题为「Charm to garner favor and success」的咒语",
+  "anchor": "Charm to garner favor and success.",
+  "start": 1858,
+  "end": 1892
+ },
+ {
+  "fact": "Rachel 反思四年巫术后自己已不再那么善良",
+  "anchor": "After four years of witching",
+  "start": 3437,
+  "end": 3465
+ },
+ {
+  "fact": "Alicia 骗 Bea 说 Martinez 教授需要更多药剂原料、她们答应帮忙",
+  "anchor": "Professor Martinez needed more potion ingredients for the moonset brews and we promised to help.",
+  "start": 8706,
+  "end": 8802
+ },
+ {
+  "fact": "Isa 收集树枝、捆成五堆环绕圆圈并点燃",
+  "anchor": "Isa finished gathering twigs, bundled them into five even piles around the circle",
+  "start": 11608,
+  "end": 11689
+ },
+ {
+  "fact": "Alicia 给每人发活老鼠作反咒，Rachel 震惊质问",
+  "anchor": "Leese! Mice?",
+  "start": 11981,
+  "end": 11993
+ },
+ {
+  "fact": "Professor Martinez 因她们溜进树林，判全组留校察看至学期末",
+  "anchor": "You are all on probation until the end of the semester.",
+  "start": 15017,
+  "end": 15072
+ }
+]

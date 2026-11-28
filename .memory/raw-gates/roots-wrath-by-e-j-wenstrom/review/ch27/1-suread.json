@@ -1,0 +1,50 @@
+[
+ {
+  "fact": "Sybil 的母亲穿 Lilith 法袍，说要直接去纽约参加祝福仪式",
+  "anchor": "I’m going straight to a blessing event in New York.",
+  "start": 497,
+  "end": 548
+ },
+ {
+  "fact": "Alicia 说想和她的女朋友独处几分钟，点明 Alicia 与 Everyn 是恋人",
+  "anchor": "Can’t a witch get a few minutes with her girlfriend after a long summer?",
+  "start": 6295,
+  "end": 6367
+ },
+ {
+  "fact": "Everyn 解释 pentam 意为五人组，要等 Isa 来了再行动",
+  "anchor": "Pentam means five of us. Come back when Isa’s here.",
+  "start": 6607,
+  "end": 6658
+ },
+ {
+  "fact": "Professor Berriman 命 Sybil 与 Rachel 找到其余成员并立刻到她的实验室报到",
+  "anchor": "Go find the others and report to my lab. Now.",
+  "start": 5373,
+  "end": 5418
+ },
+ {
+  "fact": "Professor Berriman 用匕首在 Sybil 肘部割出 X 形伤口，作为血誓标记",
+  "anchor": "The slashes formed an X in her skin under the crook of her elbow.",
+  "start": 13490,
+  "end": 13555
+ },
+ {
+  "fact": "第六年开学，Berriman 在桌上摆出五根细长的魔杖交给五人组",
+  "anchor": "five dark, needle-thin spindles were spread out on the front desk",
+  "start": 21013,
+  "end": 21078
+ },
+ {
+  "fact": "Sybil 猜出教授索取强大力量是要研究死灵术（Necromancy）",
+  "anchor": "She gasped. “Necromancy.”",
+  "start": 25439,
+  "end": 25464
+ },
+ {
+  "fact": "Isa 对 Bea 施 Silentere 咒并威胁她，Bea 当场癫痫发作倒地",
+  "anchor": "Without warning Isa shoved back the others, wand at the ready. “Silentere.”",
+  "start": 35156,
+  "end": 35231
+ }
+]

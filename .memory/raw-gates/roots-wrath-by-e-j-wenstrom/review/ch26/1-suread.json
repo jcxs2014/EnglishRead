@@ -1,0 +1,50 @@
+[
+ {
+  "fact": "Rachel 的房门钥匙牌上写着 157，Isa 站在门外观察门下闪烁的灯光与室内踱步的脚步声",
+  "anchor": "The tag on Rachel’s room key read 157.",
+  "start": 19,
+  "end": 57
+ },
+ {
+  "fact": "Isa 把钥匙扔到 Sybil 脚边，告诉她的小喽啰已经死了",
+  "anchor": "“Your little henchman is dead.”",
+  "start": 704,
+  "end": 735
+ },
+ {
+  "fact": "Sybil 警告说自己怀孕了，并后退进房间以保持两人之间的距离",
+  "anchor": "“I’m—I’m pregnant,” Sybil warned.",
+  "start": 1795,
+  "end": 1828
+ },
+ {
+  "fact": "Isa 从袖中抽出刀并向 Sybil 扑去",
+  "anchor": "they drew the knife from their sleeve and lunged at her.",
+  "start": 2976,
+  "end": 3032
+ },
+ {
+  "fact": "Isa 把刀狠狠刺入 Sybil 的大腿",
+  "anchor": "planting it firmly into Sybil’s thigh.",
+  "start": 3612,
+  "end": 3650
+ },
+ {
+  "fact": "Sybil 用一股原始魔法把刀从腿中击飞，穿过房间钉进墙里",
+  "anchor": "a primal rush of magical force flew the knife out of her leg and across the room",
+  "start": 3697,
+  "end": 3777
+ },
+ {
+  "fact": "窗户在一声巨响中碎裂，玻璃碎片洒落到地面",
+  "anchor": "The windows shattered with a loud crash",
+  "start": 8873,
+  "end": 8912
+ },
+ {
+  "fact": "Sybil 从书桌抽屉里抽出一根细长的黑魔杖",
+  "anchor": "Sybil drew a spindly black wand from the desk drawer",
+  "start": 9330,
+  "end": 9382
+ }
+]

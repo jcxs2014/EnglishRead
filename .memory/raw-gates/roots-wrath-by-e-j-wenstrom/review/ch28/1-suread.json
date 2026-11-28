@@ -1,0 +1,50 @@
+[
+ {
+  "fact": "Isa 把好不容易夺回的刀扔到地上，腾出手来施法",
+  "anchor": "They dropped it to the ground to free their hands to cast a spell",
+  "start": 512,
+  "end": 577
+ },
+ {
+  "fact": "Sybil 挥动魔杖释放出一股力量，Isa 及时跃开躲过，魔力引燃窗帘",
+  "anchor": "Sybil brandished the wand in a swish, and a burst of power thrust out from it.",
+  "start": 614,
+  "end": 692
+ },
+ {
+  "fact": "Isa 借火势反击的咒语被 Sybil 的护盾咒抵消",
+  "anchor": "their hex fizzled out against Sybil’s shielding charm",
+  "start": 927,
+  "end": 980
+ },
+ {
+  "fact": "Sybil 的咒语擦面而过，炸掉墙壁并把窗户打出一个大洞",
+  "anchor": "then blew out the wall behind them and turned the window into a gaping hole",
+  "start": 1123,
+  "end": 1198
+ },
+ {
+  "fact": "Isa 施咒把 Sybil 击退撞墙，趁其防御松开",
+  "anchor": "They cast a hex that thrust Sybil backward until she slammed into the wall with a grunt.",
+  "start": 1475,
+  "end": 1563
+ },
+ {
+  "fact": "Isa 用咒语让刀悬浮，挥臂把刀射向 Sybil",
+  "anchor": "Isa cast a charm to levitate the knife, then swung their arm toward Sybil to send it catapulting toward her.",
+  "start": 1604,
+  "end": 1712
+ },
+ {
+  "fact": "两道咒语相撞，刀的弧线反转飞回 Isa，Isa 一把抓住",
+  "anchor": "The knife thrust backward, reversing its arc back toward Isa, and they snatched it in their fist as it flew at them.",
+  "start": 1980,
+  "end": 2096
+ },
+ {
+  "fact": "Isa 还来不及反应就被扭曲的魔力浪潮吞没",
+  "anchor": "they were engulfed in the wave of distorted magic",
+  "start": 2227,
+  "end": 2276
+ }
+]

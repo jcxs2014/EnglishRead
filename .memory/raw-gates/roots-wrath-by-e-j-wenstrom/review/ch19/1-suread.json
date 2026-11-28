@@ -1,0 +1,44 @@
+[
+ {
+  "fact": "Professor Berriman 要求 Isa 用行动打动她，只说了一句「Impress me」作为试炼指令",
+  "anchor": "Impress me,” Professor Berriman said.",
+  "start": 733,
+  "end": 770
+ },
+ {
+  "fact": "Isa 抽取过多魔力导致法术失控燃烧，被抛到后墙、撞上成排课桌",
+  "anchor": "It combusted, throwing them all the way to the back wall and knocking the wind out of them.",
+  "start": 1660,
+  "end": 1751
+ },
+ {
+  "fact": "Professor Berriman 从桌边起身、念咒后径直走进火中，拍手压下火焰救下 Isa",
+  "anchor": "Professor Berriman rose from her perch on her desk and, murmuring something Isa couldn’t hear, walked straight into the fire.",
+  "start": 2404,
+  "end": 2529
+ },
+ {
+  "fact": "Professor Berriman 的咒语压平房间、扑灭火焰，Isa 再次倒地",
+  "anchor": "a force flattened the room, knocking Isa to the ground again and smothering the flames.",
+  "start": 2622,
+  "end": 2709
+ },
+ {
+  "fact": "Professor Berriman 在众人离开时低声施咒，使 Isa 永远不能向任何人透露室内发生的事",
+  "anchor": "they would not be able to speak about what happened in this room to anyone, ever.",
+  "start": 5123,
+  "end": 5204
+ },
+ {
+  "fact": "学期熬到周五——揭晓巫术归属之日，trial 结果提前张贴（原定四点才发布）",
+  "anchor": "they reached Friday—the day they learned their witching fate.",
+  "start": 5577,
+  "end": 5638
+ },
+ {
+  "fact": "Isa 在榜单顶端看到自己入选 Professor Berriman 的 pentam，且与 Alicia、Rachel、Sybil、Everyn 同列，一年半的压力瞬间释放",
+  "anchor": "Isa Bryzowski. In Professor Berriman’s pentam selections.",
+  "start": 6534,
+  "end": 6591
+ }
+]

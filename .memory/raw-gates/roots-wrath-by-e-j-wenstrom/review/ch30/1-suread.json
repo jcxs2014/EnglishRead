@@ -1,0 +1,50 @@
+[
+ {
+  "fact": "Alicia 用魔杖点桌上的笔并念 Transformare，把笔变成一只老鼠",
+  "anchor": "She tapped her wand on a pen resting on her desk. “Transformare.” The pen started to quiver, rolled in on itself, and turned into a mouse.",
+  "start": 728,
+  "end": 866
+ },
+ {
+  "fact": "Rachel 召来一阵狂风扫过教室，向教授展示她们的能力",
+  "anchor": "Rachel summoned a gust of wind that blustered through the classroom.",
+  "start": 1362,
+  "end": 1430
+ },
+ {
+  "fact": "Professor Berriman 说这就是为什么需要一个五人组，随后带她们去私密办公室",
+  "anchor": "“Well, one of you gets it. I guess that’s why it takes a pentam. Come.”",
+  "start": 2859,
+  "end": 2930
+ },
+ {
+  "fact": "Professor Berriman 向众人宣布她正在研制生命灵药",
+  "anchor": "“I am creating an elixir,” she announced to them. “An elixir of life.”",
+  "start": 3868,
+  "end": 3938
+ },
+ {
+  "fact": "Everyn 指出干预死亡是巫术的禁忌信条之一，Berriman 辩称只是在延缓死亡",
+  "anchor": "Everyn said, “Tampering with death is one of the forbidden tenets of witching.”",
+  "start": 4044,
+  "end": 4123
+ },
+ {
+  "fact": "Berriman 把项目追溯到中世纪布拉格女巫集会废墟里找到的半烧残页",
+  "anchor": "She traced them all back to the beginning, the scrap of a spell found in the ruins of a coven in Prague from the Middle Ages, half burned and lost.",
+  "start": 5780,
+  "end": 5927
+ },
+ {
+  "fact": "学期结束时她们各带一份羊皮纸副本，暑假钻研后返校逐条验证",
+  "anchor": "The semester was almost over, but each of them took a copy of the parchment with the latest spellwork to puzzle over through the summer months.",
+  "start": 6820,
+  "end": 6963
+ },
+ {
+  "fact": "Sybil 手上疼痛扩散到前臂，形成持续钝痛，夜里把她疼醒",
+  "anchor": "The pain in Sybil’s hand spread into her forearm, creating a dull, persistent ache that slowed her notes in class and woke her in the night.",
+  "start": 7185,
+  "end": 7325
+ }
+]

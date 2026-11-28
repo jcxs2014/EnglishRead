@@ -1,0 +1,50 @@
+[
+ {
+  "fact": "Isa picked up a knife from the table and slipped it up their sleeve as a precaution against visitors",
+  "anchor": "Isa picked up the knife from the table next to them and slipped it up their sleeve",
+  "start": 890,
+  "end": 972
+ },
+ {
+  "fact": "Isa crept to the door and found Rachel standing there",
+  "anchor": "Rachel stood in its frame",
+  "start": 1224,
+  "end": 1249
+ },
+ {
+  "fact": "As Rachel came in, Isa saw she carried a bag stuffed with glowing (Sybil's) potion orbs",
+  "anchor": "they saw the bag stuffed full of glowing orbs",
+  "start": 2550,
+  "end": 2595
+ },
+ {
+  "fact": "Isa noted Sybil had not practiced magic in eighteen years",
+  "anchor": "Sybil hadn’t touched magic in eighteen years",
+  "start": 3118,
+  "end": 3162
+ },
+ {
+  "fact": "Rachel threw an orb hard and fast at Isa, who swatted it away",
+  "anchor": "Rachel threw the orb, hard and fast",
+  "start": 3917,
+  "end": 3952
+ },
+ {
+  "fact": "To stop the potion spreading, Isa cut away the flesh of their own palm and pinky finger with the knife",
+  "anchor": "turned the knife on themself, slicing away the flesh of the outer side of their palm and their pinky finger",
+  "start": 4801,
+  "end": 4908
+ },
+ {
+  "fact": "Isa stabbed Rachel repeatedly in the stomach, killing her",
+  "anchor": "Isa stabbed again and again and again",
+  "start": 9013,
+  "end": 9050
+ },
+ {
+  "fact": "Isa dragged Rachel's body into the spreading puddle where the potion ate away at her skin",
+  "anchor": "they dragged Rachel’s body into the spreading puddle that ate a hole into the floor",
+  "start": 9726,
+  "end": 9809
+ }
+]

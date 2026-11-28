@@ -1,0 +1,50 @@
+[
+ {
+  "fact": "Rachel 点燃打火机并念咒 'Aperare' 炸开门闯入屋内",
+  "anchor": "Rachel flipped her lighter into position and ignited it. “Aperare.”",
+  "start": 2737,
+  "end": 2804
+ },
+ {
+  "fact": "Sybil 从厨房柜台后跳出，用 'Propelere' 咒语把 Rachel 击退撞上书架",
+  "anchor": "“Propelere.” Sybil popped up from behind the kitchen counter.",
+  "start": 3037,
+  "end": 3098
+ },
+ {
+  "fact": "Sybil 从 flour 袋里抓一把粉吹向房间，释放出发光的紫色药粉迷雾",
+  "anchor": "Sybil stuck her hand in the bag to pull out a handful, then blew the powder into the room.",
+  "start": 4007,
+  "end": 4097
+ },
+ {
+  "fact": "Rachel 施咒操纵植物，让茎长成藤蔓缠住 Sybil 将其固定住",
+  "anchor": "the delicate stems grew into long vines, which Rachel guided to wrap around Sybil and pin her in place",
+  "start": 4592,
+  "end": 4694
+ },
+ {
+  "fact": "Rachel 松开手指收回藤蔓，放了 Sybil 以换取解药",
+  "anchor": "She relaxed her twisted fingers and the vines retracted back into the plant.",
+  "start": 5381,
+  "end": 5457
+ },
+ {
+  "fact": "Sybil 把解药小瓶抛给 Rachel，Rachel 拔塞一饮而尽",
+  "anchor": "Sybil tossed her the vial. Rachel popped the cork and drained it down in a heartbeat.",
+  "start": 5613,
+  "end": 5698
+ },
+ {
+  "fact": "Rachel 指出 Isa 和 Alicia 在追悼会后同一时间驶出停车场",
+  "anchor": "Isa and Alicia pulled out of the parking lot at the same time after the memorial.",
+  "start": 6814,
+  "end": 6895
+ },
+ {
+  "fact": "Sybil 告诉 Rachel：Isa 联系过她",
+  "anchor": "Rach, Isa contacted me.",
+  "start": 6958,
+  "end": 6981
+ }
+]

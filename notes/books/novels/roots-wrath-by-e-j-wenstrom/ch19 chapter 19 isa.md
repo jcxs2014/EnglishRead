@@ -16,7 +16,7 @@ modified: "2026-11-28"
 > **原句 1:** "“Impress me,” Professor Berriman said."
 **中文理解**：「打动我。」Berriman 教授说。
 **关键词**：Impress / Professor / Berriman / said
-**为什么这样写**：两个词构成整场考试的全部题目——没有规则、没有标准，只有「让我看见」的Challenge。这种开放正是 Berriman 筛选「胆量」的手段。
+**为什么这样写**：两个词构成整场考试的全部题目——没有规则、没有标准，只有「让我看见」的挑战。这种开放正是 Berriman 筛选「胆量」的手段。
 **读者视角提示**：对比 ch18 的笔试与魔药试，这场「口试」没有可准备的内容——它考的是本能，Isa 恰好吃这一套。
 
 > **原句 2:** "It combusted, throwing them all the way to the back wall and knocking the wind out of them."
