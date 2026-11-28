@@ -18,7 +18,7 @@ modified: "2026-11-28"
 > **原句 1:** "As soon as she walks in the door to my place, my palms start sweating. I don't know why I'm so nervous. I've made Aubrey dinner hundreds of times, but this time, it's different. This time, I'm officially asking her to be my girlfriend." … "I know we already talked about what we are to each other, but I figured this was the perfect way to make it official." … "I went to the store and grabbed all the ingredients to make her favorite meal—buffalo chicken pizza with ranch smothered all over it.""
 
 - **中文理解**：她一进门他就掌心出汗——做过几百顿饭，这次不同：他要正式求她做 girlfriend。名义上谈过彼此是什么，但他要一个正式的形式办妥：食材全部备齐，她最爱的水牛城鸡肉披萨，铺满 ranch 酱。
-- **关键词**：officially asking her to be my girlfriend / I want to do it right / her favorite meal
+- **关键词**：officially asking her to be my girlfriend / make it official / her favorite meal
 - **为什么这样写**：紧张与熟练同框（"hundreds of times"vs"palms sweating"）——差别不在饭而在名分；"do it right"是他一贯的仪式感（对照 scrub cap、梦想清单），把日常餐食升格为典礼。junk food 当礼器，恰恰是他们关系的美学：不端着，但认真。
 - **读者视角提示**：注意他追求的是"形式"而非"确认"——他早已确定她的心意；这一晚是他给自己的典礼，不是给她的审判。
 

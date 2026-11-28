@@ -25,7 +25,7 @@ modified: "2026-11-28"
 > **原句 2:** ""I started doing investigations as my job, as you can see. Dean and I have gotten fairly good at it, and I started right after you died. I figured life was too short to not do what I love, and thankfully, it's working out so far. Everything I'm doing has been for you. I wanted you to know that, even though you're gone, I'm still carrying you with me. I hope you're okay with that.""
 
 - **中文理解**：她对着房间汇报：我开始做调查当作职业， Dean 和我做得不错，我是在你走后立刻开始的——人生太短，不能不做热爱的事，幸好一路算顺。我做的一切都是为了你；你虽然走了，我一直带着你——希望你不介意。
-- **关键词**：I think about you every day / started right after you died / I'm still carrying you with me
+- **关键词**：started right after you died / life was too short / I'm still carrying you with me
 - **为什么这样写**：独白用"汇报"的口吻给亡者更新近况——像写给不在场家人的年度信；"carrying you with me"把 ch12 的"存在紧紧相系"落成随身动词。事业起源再次锚定在死亡当天之后——她的频道是哀伤的转世，这句"for you"是频道的第一性原理。
 - **读者视角提示**：对照 ch05 "You murdered innocent people"的审讯语气——同一间房、同一台设备，她对哥哥用的是完全相反的温柔语法；她是如何区分"该审的"与"该告的"，本章给了答案。
 
