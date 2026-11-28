@@ -1,0 +1,55 @@
+{
+ "book": "roots-wrath-by-e-j-wenstrom",
+ "chapter": "ch05",
+ "text": "notes/books/novels/roots-wrath-by-e-j-wenstrom/text/ch05_chapter_5.txt",
+ "facts": [
+  {
+   "fact": "时间倒回十三年前：Alicia 偷拿母亲钱包里的现金离家，反复确认坐上从波士顿去缅因州的 correctly 巴士。",
+   "anchor": "After she snuck away from the house with all the cash in her mother’s purse, she’d triple checked that she boarded the right bus.",
+   "start": 95,
+   "end": 224
+  },
+  {
+   "fact": "她在破旧车站等了数小时，没有任何魔法学校的迹象，也没有任何一个看起来「有点古怪」的人来接。",
+   "anchor": "She got off at the Millinocket station. Where she waited for hours—surely, it must have been hours by now—without the faintest sign of anything to do with a school for magic.",
+   "start": 337,
+   "end": 511
+  },
+  {
+   "fact": "她开始恐慌：若魔法是假的，老妇人对母亲下的咒也是假的，母亲可能已经报警说她失踪。",
+   "anchor": "What if magic wasn’t real after all?",
+   "start": 1197,
+   "end": 1233
+  },
+  {
+   "fact": "另一辆巴士下来两个女孩：一个金发光鲜、冷淡挑剔；另一个衣发凌乱、背着旧背包、身上有酸牛奶味——她叫 Bea。",
+   "anchor": "“I’m Bea,” the girl said.",
+   "start": 3829,
+   "end": 3854
+  },
+  {
+   "fact": "Bea 说寄养家庭出事后孩子们被送回机构，她学会了保护大家、不惹麻烦；青少年很少被领养，她本想熬到成年，却突然被拆散。",
+   "anchor": "My foster parents got in trouble and all us kids went back.",
+   "start": 4344,
+   "end": 4403
+  },
+  {
+   "fact": "Alicia 从未见过不住在亲生父母身边的孩子——她出身与 Bea 截然不同，却立刻成了 Bea 第一个愿意亲近的人。",
+   "anchor": "Alicia blinked. She’d never met a real child that didn’t live with their own parents before.",
+   "start": 4749,
+   "end": 4841
+  },
+  {
+   "fact": "一辆旧面包车开来，短发女教授 Blake 跳下车喊「去学校的班车」，Alicia 这才确认魔法是真的。",
+   "anchor": "An energetic young woman with a pixie cut sprang from the driver’s side. “Shuttle to the school!” she called. “I’m Professor Blake.”",
+   "start": 5535,
+   "end": 5667
+  },
+  {
+   "fact": "约一小时后，面包车转过弯，灰石板岩城堡耸入山雾，暮色里星空密布——Alicia 认定这才像魔法之地。",
+   "anchor": "An hour or so later, the van rounded a corner, and ahead of them stretched a majestic castle of slate-gray stone",
+   "start": 5870,
+   "end": 5982
+  }
+ ]
+}
