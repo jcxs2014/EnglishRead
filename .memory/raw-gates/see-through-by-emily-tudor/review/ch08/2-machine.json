@@ -1,0 +1,458 @@
+{
+  "chapter": 8,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/see-through-by-emily-tudor/ch08 i am such an idiot.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/see-through-by-emily-tudor/text/ch08_chapter_8.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "I've officially gone insane.\"",
+          "ok": true,
+          "pos": 14
+        },
+        {
+          "text": "\"All I hear is Maven laughing her ass off, and I have no idea why she thinks it's funny I'm having years' worth of epiph",
+          "ok": true,
+          "pos": 42
+        }
+      ],
+      "words": 33
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "This isn't funny,\" I reiterate as I pace around my apartment. \"I'm having feelings. This isn't normal.\"",
+          "ok": true,
+          "pos": 911
+        },
+        {
+          "text": "\"Not normal? Babe.\" She grabs my arm and stops me. \"First of all, you've had feelings before, especially when it comes t",
+          "ok": true,
+          "pos": 1009
+        }
+      ],
+      "words": 50
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "I've only had one boyfriend since Adrian died, and we both know how that ended. I'm just worried about what might happen",
+          "ok": true,
+          "pos": 1238
+        }
+      ],
+      "words": 36
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "I don't know how you haven't seen it before now. The way his eyes sparkle when he looks at you. The way his head snaps t",
+          "ok": true,
+          "pos": 1535
+        }
+      ],
+      "words": 55
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "He fell asleep on my shoulder, and after 'baby' slipped out of his mouth, my heart rate sped up. Then, he started snorin",
+          "ok": true,
+          "pos": 2025
+        },
+        {
+          "text": "And I liked it",
+          "ok": true,
+          "pos": 2363
+        }
+      ],
+      "words": 67
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "Fine.\" I sigh heavily. \"He made me choose between him and Dean, remember? We had gone to Dean's birthday party a few day",
+          "ok": true,
+          "pos": 3352
+        }
+      ],
+      "words": 49
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "Besides, when I saw that scrub cap, I had to get it for Dean. It was a little too perfect. It's pink with ghosts all ove",
+          "ok": true,
+          "pos": 4672
+        },
+        {
+          "text": "\"Fuck",
+          "ok": true,
+          "pos": 4910
+        }
+      ],
+      "words": 52
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "Because everything near me ends up being bad. First Adrian, then Dean got hurt, and maybe you should stop hanging out wi",
+          "ok": true,
+          "pos": 5181
+        },
+        {
+          "text": "\"Don't go there.\" She squeezes my hand again. \"Adrian's death was not your fault",
+          "ok": true,
+          "pos": 5316
+        }
+      ],
+      "words": 39
+    },
+    {
+      "block": "原句9",
+      "no": 9,
+      "segments": [
+        {
+          "text": "Twenty minutes away, Mave. There were twenty minutes between me and my brother when he died.\"",
+          "ok": true,
+          "pos": 5759
+        },
+        {
+          "text": "\"Even if you were at home, what do you think you could've done?\"",
+          "ok": true,
+          "pos": 5852
+        },
+        {
+          "text": "\"I shake my head. I know she's right. Adrian died as soon as he hit the floor, but some part of me will always think tha",
+          "ok": true,
+          "pos": 5914
+        }
+      ],
+      "words": 70
+    },
+    {
+      "block": "原句10",
+      "no": 10,
+      "segments": [
+        {
+          "text": "Hello?\" My water goes from scalding to freezing as soon as I speak. \"Ah!\"",
+          "ok": true,
+          "pos": 11879
+        },
+        {
+          "text": "\"Cold.\"",
+          "ok": true,
+          "pos": 11950
+        },
+        {
+          "text": "\"Yes, cold!\" I turn the faucet back up. \"Asshole",
+          "ok": true,
+          "pos": 11956
+        }
+      ],
+      "words": 26
+    },
+    {
+      "block": "原句11",
+      "no": 11,
+      "segments": [
+        {
+          "text": "Can you tell me your name, prankster?\" I joke, hoping it will get them to keep talking",
+          "ok": true,
+          "pos": 12395
+        },
+        {
+          "text": "\"I wait a few seconds, not hearing or feeling anything unusual, before I speak again.\"",
+          "ok": true,
+          "pos": 12482
+        },
+        {
+          "text": "\"Why have you seemingly followed me home",
+          "ok": true,
+          "pos": 12567
+        }
+      ],
+      "words": 41
+    },
+    {
+      "block": "原句12",
+      "no": 12,
+      "segments": [
+        {
+          "text": "I'll make pancakes for us tomorrow morning,\" I yawn into the recorder, waiting a few seconds before I turn it off, getti",
+          "ok": true,
+          "pos": 12791
+        }
+      ],
+      "words": 32
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 40,
+        "关键词": 0,
+        "为什么这样写": 74,
+        "读者视角提示": 43
+      },
+      "cjk_ratio": {
+        "中文理解": 0.7,
+        "关键词": 0.0,
+        "为什么这样写": 0.54,
+        "读者视角提示": 0.73
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 50,
+        "关键词": 0,
+        "为什么这样写": 73,
+        "读者视角提示": 45
+      },
+      "cjk_ratio": {
+        "中文理解": 0.75,
+        "关键词": 0.0,
+        "为什么这样写": 0.62,
+        "读者视角提示": 0.73
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 47,
+        "关键词": 0,
+        "为什么这样写": 80,
+        "读者视角提示": 43
+      },
+      "cjk_ratio": {
+        "中文理解": 0.71,
+        "关键词": 0.0,
+        "为什么这样写": 0.6,
+        "读者视角提示": 0.84
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 56,
+        "关键词": 0,
+        "为什么这样写": 62,
+        "读者视角提示": 37
+      },
+      "cjk_ratio": {
+        "中文理解": 0.75,
+        "关键词": 0.0,
+        "为什么这样写": 0.53,
+        "读者视角提示": 0.79
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 51,
+        "关键词": 0,
+        "为什么这样写": 84,
+        "读者视角提示": 38
+      },
+      "cjk_ratio": {
+        "中文理解": 0.8,
+        "关键词": 0.0,
+        "为什么这样写": 0.7,
+        "读者视角提示": 0.68
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 62,
+        "关键词": 0,
+        "为什么这样写": 76,
+        "读者视角提示": 31
+      },
+      "cjk_ratio": {
+        "中文理解": 0.72,
+        "关键词": 0.0,
+        "为什么这样写": 0.54,
+        "读者视角提示": 0.56
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 52,
+        "关键词": 0,
+        "为什么这样写": 91,
+        "读者视角提示": 37
+      },
+      "cjk_ratio": {
+        "中文理解": 0.76,
+        "关键词": 0.0,
+        "为什么这样写": 0.72,
+        "读者视角提示": 0.57
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 40,
+        "关键词": 0,
+        "为什么这样写": 63,
+        "读者视角提示": 41
+      },
+      "cjk_ratio": {
+        "中文理解": 0.57,
+        "关键词": 0.0,
+        "为什么这样写": 0.58,
+        "读者视角提示": 0.76
+      }
+    },
+    {
+      "block": "原句9",
+      "cjk": {
+        "中文理解": 73,
+        "关键词": 0,
+        "为什么这样写": 62,
+        "读者视角提示": 36
+      },
+      "cjk_ratio": {
+        "中文理解": 0.73,
+        "关键词": 0.0,
+        "为什么这样写": 0.4,
+        "读者视角提示": 0.77
+      }
+    },
+    {
+      "block": "原句10",
+      "cjk": {
+        "中文理解": 43,
+        "关键词": 0,
+        "为什么这样写": 76,
+        "读者视角提示": 40
+      },
+      "cjk_ratio": {
+        "中文理解": 0.81,
+        "关键词": 0.0,
+        "为什么这样写": 0.66,
+        "读者视角提示": 0.67
+      }
+    },
+    {
+      "block": "原句11",
+      "cjk": {
+        "中文理解": 44,
+        "关键词": 0,
+        "为什么这样写": 82,
+        "读者视角提示": 43
+      },
+      "cjk_ratio": {
+        "中文理解": 0.83,
+        "关键词": 0.0,
+        "为什么这样写": 0.67,
+        "读者视角提示": 0.77
+      }
+    },
+    {
+      "block": "原句12",
+      "cjk": {
+        "中文理解": 33,
+        "关键词": 0,
+        "为什么这样写": 74,
+        "读者视角提示": 38
+      },
+      "cjk_ratio": {
+        "中文理解": 0.8,
+        "关键词": 0.0,
+        "为什么这样写": 0.67,
+        "读者视角提示": 0.64
+      }
+    }
+  ],
+  "form": {
+    "h1": "08. Chapter Eight",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 12,
+    "block_median": 9,
+    "block_range": [
+      5,
+      12
+    ],
+    "profile": "novels",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 12,
+    "quote_long": 0,
+    "segments": 23,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 2550,
+    "block_target": [
+      5,
+      8
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 20 章中位 9、最高 12（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}
