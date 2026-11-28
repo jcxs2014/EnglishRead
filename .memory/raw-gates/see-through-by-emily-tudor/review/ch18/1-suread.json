@@ -1,0 +1,55 @@
+{
+ "book": "see-through-by-emily-tudor",
+ "chapter": "ch18",
+ "text": "notes/books/novels/see-through-by-emily-tudor/text/ch18_chapter_18.txt",
+ "facts": [
+  {
+   "fact": "Aubrey 把录音机摆在面前、坐上哥哥的旧床，声明问题只问给亡兄 Adrian Spencer",
+   "anchor": "I set the recorder in front of me",
+   "start": 944,
+   "end": 977
+  },
+  {
+   "fact": "Aubrey 回放录音，听到亡兄的四条回应 Fell、Sis、Proud、Be safe，确信哥哥就在屋里",
+   "anchor": "I play it back, hearing the echo of myself",
+   "start": 2864,
+   "end": 2906
+  },
+  {
+   "fact": "听到有人尖叫后，Dean（Aubrey 的搭档兼男友）把摄像机留在床上，冲下楼帮新手 Cooper 与 Maven，把 Aubrey 独自留在楼上",
+   "anchor": "he sets the camera next to me on the bed",
+   "start": 5055,
+   "end": 5095
+  },
+  {
+   "fact": "Aubrey 听到耳语 Down，随即脚步声冲上楼梯、房门砰然关死把她独自困在屋里，门推不动",
+   "anchor": "I hear footsteps pounding up the stairs",
+   "start": 6111,
+   "end": 6150
+  },
+  {
+   "fact": "楼下 Cooper 与 Maven 否认喊过 Dean；Dean 醒悟是屋里的东西模仿两人的声音把他支下楼，好让 Aubrey 独自留下",
+   "anchor": "could have mimicked their voices",
+   "start": 7276,
+   "end": 7308
+  },
+  {
+   "fact": "房门没锁却拉不开、屋里再无回应，Cooper 惊问她二十秒内能去哪里",
+   "anchor": "Where could she have gone in twenty seconds",
+   "start": 8365,
+   "end": 8408
+  },
+  {
+   "fact": "Dean 抬腿踹开死门冲到 Aubrey 身边——她一条手臂上有三道长抓痕，呼吸浅弱但仍活着",
+   "anchor": "three long scratches down one of her arms",
+   "start": 9087,
+   "end": 9128
+  },
+  {
+   "fact": "Dean 把 Aubrey 抱上卡车车斗、用冷水浸湿的手掌敷她额头，宣布调查结束；随后旧宅玻璃碎裂起火，Cooper 报警，警笛渐近",
+   "anchor": "I set her in my truck bed",
+   "start": 9737,
+   "end": 9762
+  }
+ ]
+}

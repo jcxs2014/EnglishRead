@@ -50,33 +50,40 @@ modified: "2026-11-28"
 - **为什么这样写**：推理在两句内完成闭环——从"听到了什么"到"它要什么"到"不是他会做的"；"Her brother would never"是 Dean 给 Adrian 的品格担保，担保的代价是承认屋里有更坏的住户。他的自责（下段的"我这样的白痴"）由此生根。
 - **读者视角提示**：Dean 现在也用排除法办案了——他和她共用同一套推理；这对搭档的合流不止在爱情里，也在方法论里。
 
-> **原句 6:** ""Aubrey? Baby?" I caress her face. She has three long scratches down one of her arms, and she's still breathing, but her breaths are shallow. "Wake up for me.""
+> **原句 7:** ""Aubrey? Baby?" I caress her face. She has three long scratches down one of her arms, and she's still breathing, but her breaths are shallow. "Wake up for me.""
 
 - **中文理解**：他破门冲到她面前捧起她的脸——她一条手臂上有三道长长的抓痕，还在呼吸，但气息很浅。他唤：为我醒过来。
 - **关键词**：caress her face / three long scratches / her breaths are shallow
 - **为什么这样写**：三道抓痕第三次登场——ch05 她两道、ch06 他三道，如今她又三道；"三"的签名在两栋楼之间转了一圈，回到她身上。"breaths are shallow"与 ch06 "barely breathing"同构：他在读她的呼吸频率，像读仪器读数。
 - **读者视角提示**：这次没有眨眼就会错过的微小——是三道明晃晃的抓痕与一个昏迷的人；恶意从一毫米升级到满格。
 
-> **原句 7:** ""Takes a lot more than being dragged across a room to kill me." … ""What?" … "She giggles, coughing as she does. I hand her a fresh water bottle, since I stuck my hand in her other one. "I'll show you when we review the footage.""
+> **原句 8:** ""Takes a lot more than being dragged across a room to kill me." … ""What?" … "She giggles, coughing as she does. I hand her a fresh water bottle, since I stuck my hand in her other one. "I'll show you when we review the footage.""
 
 - **中文理解**：卡车里她一醒就开玩笑：把我拖过房间就想弄死我？还差得远呢。他愣住问她说什么——她咳着笑：回看录像的时候给你看。
 - **关键词**：being dragged across a room / She giggles / I'll show you when we review the footage
 - **为什么这样写**：劫后余生的第一句话是句玩笑——她用幽默给恐怖定价（"还差得远"=它没能杀我）；"dragged across a room"首次披露昏迷期间的遭遇：她被无形的手拖过整个房间。笑声里的咳嗽提醒读者：玩笑是真伤的止痛片。
 - **读者视角提示**："review the footage"是她给自己留的取证任务——与 Dean 交出的录像构成全案档案；下一章的素材库由此齐备。
 
-> **原句 8:** ""I want to go somewhere with a beach," she mumbles, and just as we all start to laugh, the sound of glass breaking turns all our heads back to the house. Just as I think tonight couldn't get any weirder, smoke billows from the broken windows—it looks like a fire is starting to spread through Aubrey's old house.""
+> **原句 9:** ""I want to go somewhere with a beach," she mumbles, and just as we all start to laugh, the sound of glass breaking turns all our heads back to the house. Just as I think tonight couldn't get any weirder, smoke billows from the broken windows—it looks like a fire is starting to spread through Aubrey's old house.""
 
 - **中文理解**：她嘟囔着想去有海滩的地方度假——众人刚笑起来，玻璃爆裂声让所有头转向老宅：破窗里浓烟滚滚——火，正沿着她的童年老宅蔓延。
 - **关键词**：the sound of glass breaking / smoke billows from the broken windows / fire is starting to spread
 - **为什么这样写**：度假话题刚起、玻璃就炸——老宅用一场火参加他们的"今后计划"讨论，像在回答"再也不"的誓言；"billows"把烟写成活物，房子从凶宅升级为火场。它烧掉的不只是家具：还有 all 那些她没来得及回去看的房间。
 - **读者视角提示**：对照 ch15 她的直觉（今晚也许是证明）——证明以火的形式送达：老宅自己注销了自己；全书的"房子"角色到此谢幕一半。
 
-> **原句 9:** ""This has been the weirdest investigation ever," she giggles like a maniac. … "My static cameras were still in there." … ""I'll buy you some new ones. Consider it a gift for all the shit I put you through on the job," Aubrey tells me. "I know how particular you are, so you'll come with me to pick them out." … "Thank you," I say as I hear sirens getting closer. "Never again?" … "She nods. "Never again.""
+> **原句 10:** ""This has been the weirdest investigation ever," she giggles like a maniac. … "My static cameras were still in there." … ""I'll buy you some new ones. Consider it a gift for all the shit I put you through on the job," Aubrey tells me. "I know how particular you are, so you'll come with me to pick them out." … "Thank you," I say as I hear sirens getting closer. "Never again?" … "She nods. "Never again.""
 
 - **中文理解**：她笑着宣布这是史上最诡异的一次调查；Dean 惦记还在屋里的静置相机——她说我赔你新的，算我补偿你被我折腾的职业——你那么讲究，到时候跟我一起去挑。警报声渐近，他问：再也不了？她点头：再也不了。
 - **关键词**：the weirdest investigation ever / all the shit I put you through / Never again
 - **为什么这样写**：收尾用购物补偿的日常感压住火场——两人在警报声里谈相机型号，是把创伤装回生活的旧模式；"Never again"的两次重复（问与答）是全书的阶段性和约：私与公不再混线。她的"maniac giggles"是肾上腺素的真实出口。
 - **读者视角提示**：老宅案正式收卷——但四个单词里的"Be safe"还没被回答；火是房子的结局，不是案件的结局，剩下的问题留给最后三章。
+
+> **原句 6:** "I take a deep breath, my emotions starting to overcome me before I hear a whisper." … "Down." … I barely have time to react before I hear footsteps pounding up the stairs. … "Aubrey!" Dean yells, but it's no use, because the door slams shut and corners me inside. All by myself. And the door won't budge.
+
+- **中文理解**：她深吸一口气、情绪就要涌上来时，一个耳语落下：Down（下去）。她来不及反应，脚步声已经冲上楼梯——Dean 在楼下喊她的名字，可房门砰地关死，把她独自困在里面；怎么推都推不开。
+- **关键词**：I hear a whisper / footsteps pounding up the stairs / the door won't budge
+- **为什么这样写**："Down"这个词与随后冲上楼的脚步构成指挥与应答——它是"别人"在调动 Dean；"corners me inside. All by myself."两个短句把孤立感钉死，"won't budge"宣告这扇门不再是物理问题。
+- **读者视角提示**：对照 ch06 的"Stay."——那次是留客，这次是困人；同一个屋檐下的恶意已经学会用 Dean 的着急当杠杆。
 
 ## 本章词汇
 
