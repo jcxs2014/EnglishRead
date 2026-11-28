@@ -1,0 +1,49 @@
+{
+ "book": "ruthless-bond-by-katie-thorne",
+ "chapter": "ch04",
+ "text": "notes/books/novels/ruthless-bond-by-katie-thorne/text/ch04_chapter_four.txt",
+ "facts": [
+  {
+   "fact": "Sophia 的免费公寓有摄像头、电子门锁与只能打开四英寸的窗户，是监控下的住所。",
+   "anchor": "The apartment is beautiful and it is also a cage.",
+   "start": 527,
+   "end": 576
+  },
+  {
+   "fact": "Sophia 从分包商共用注册代理、同期注册与中间 LLC 识别出合法建筑生意背后的洗钱结构。",
+   "anchor": "This is a laundering operation.",
+   "start": 3193,
+   "end": 3224
+  },
+  {
+   "fact": "Roman 走进办公室时像未被约束的斗士，Sophia 感到自己被审视而非欢迎。",
+   "anchor": "But where Dominic is controlled, this man is barely contained.",
+   "start": 4191,
+   "end": 4253
+  },
+  {
+   "fact": "Katya 以保护为名陪同 Sophia，实际承担保镖与监视职责。",
+   "anchor": "Think of me as a precaution.",
+   "start": 6956,
+   "end": 6984
+  },
+  {
+   "fact": "Lex 告诉 Sophia，Marco 是好人且以她为傲，使她短暂获得情感确认。",
+   "anchor": "He was a good man, Sophia.",
+   "start": 10020,
+   "end": 10046
+  },
+  {
+   "fact": "Sophia 发现父亲账本与公司文件指向同一套金融结构，父亲并非不知情。",
+   "anchor": "My father was tracking the same financial structures I spent the morning mapping.",
+   "start": 10694,
+   "end": 10775
+  },
+  {
+   "fact": "密码本后段记录 Voronov 核心成员的行动，Sophia 开始怀疑他们不只是危险的普通人。",
+   "anchor": "Something is wrong with these people. Different.",
+   "start": 11428,
+   "end": 11476
+  }
+ ]
+}
