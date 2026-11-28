@@ -40,7 +40,7 @@ modified: "2026-11-28"
 
 - **中文理解**：Dean 嗯了一声，看着她的笑容放大，说遗弃医院听起来就是稳赢的选题。Aubrey 说她也正看中这个，很高兴两人想到一处——她合上电脑走向沙发，抛出那句老赌注：说不定这次调查，就能把你这个不信鬼的人变成信徒。
 - **关键词**：An abandoned hospital / slam dunk / make you a believer
-- **为什么这样写**：Dean 点头点得轻巧（"Mhm"），好像只是随口附和，实则选中的正是她鼠标一直悬停的那一个——他装作不知道自己的观察力，把体贴伪装成巧合。"slam dunk"把鬼屋调查说成稳赢的球，语气越轻松，越显出他陪她玩的兴致；她随即回敬"make you a believer"，选地点的对话立刻变回两人的旧赌局：他要证据，她要他服气。
+- **为什么这样写**：Dean 点头点得轻巧（"Mhm"），随 her smile widens 的瞬间把决定权递回她手上——他附和得越顺手，越像早就等着她选这个。"slam dunk"把鬼屋调查说成稳赢的球，语气越轻松，越显出他陪她玩的兴致；她随即回敬"make you a believer"，选地点的对话立刻变回两人的旧赌局：他要证据，她要他服气。
 - **读者视角提示**：记住"believer/nonbeliever"这组词——它是全书贯穿的关系赌注；"abandoned hospital"则是下一站的主场景，本章结尾的松弛感全靠它即将被打破。
 
 > **原句 5:** "As I sit on her couch and listen to her rattle off a few places to eat, I find myself wishing this is how every night could end up. But I know that isn't in the cards for us right now—or ever."

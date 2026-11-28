@@ -1,0 +1,55 @@
+{
+ "book": "see-through-by-emily-tudor",
+ "chapter": "ch01",
+ "text": "notes/books/novels/see-through-by-emily-tudor/text/ch01_chapter_1.txt",
+ "facts": [
+  {
+   "fact": "Dean 七年前大学新生年第一次见到 Aubrey，从此暗恋她至今，两人一直是朋友",
+   "anchor": "our freshman year of college seven years ago",
+   "start": 622,
+   "end": 666
+  },
+  {
+   "fact": "Dean 当年靠夸 Aubrey 前臂的鬼魂纹身开口搭话，两人自此成为朋友",
+   "anchor": "complimented her forearm tattoo, a ghost",
+   "start": 827,
+   "end": 867
+  },
+  {
+   "fact": "Dean 把 Aubrey 不肯庆祝成绩归咎于她父母（父母不把拍鬼视频当职业，还公开泼冷水）",
+   "anchor": "I blame her parents for her unwillingness",
+   "start": 1671,
+   "end": 1712
+  },
+  {
+   "fact": "Dean 问 Aubrey 距一百万订阅还差多少，她答只差几千；Dean 仍要用工资给她买庆祝礼物",
+   "anchor": "How close are you to a million subscribers",
+   "start": 1521,
+   "end": 1563
+  },
+  {
+   "fact": "Aubrey 把电脑屏幕投到客厅电视上，列出下一步候选地点，选中宾州附近的几处",
+   "anchor": "I picked a few around Pennsylvania.",
+   "start": 2847,
+   "end": 2882
+  },
+  {
+   "fact": "Aubrey 以「校园凶杀案、学生发现尸体」为由，主张那所大学容易闹鬼",
+   "anchor": "a murder on campus where a student",
+   "start": 3297,
+   "end": 3331
+  },
+  {
+   "fact": "自称不信鬼的 Dean 一口答应当 Aubrey 的摄像师，只为借机展示拍摄技术并多陪她",
+   "anchor": "I agreed to be her cameraman",
+   "start": 4402,
+   "end": 4430
+  },
+  {
+   "fact": "Aubrey 比 Dean（six-foot-two）矮约一英尺，Dean 常故意惹恼她只为看她仰头瞪人的表情",
+   "anchor": "a foot shorter than my six-foot-two",
+   "start": 5328,
+   "end": 5363
+  }
+ ]
+}
