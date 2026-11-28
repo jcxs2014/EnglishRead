@@ -10,7 +10,7 @@ modified: "2026-11-28"
 - **一句话概括**：Aubrey 接完妈妈的施压电话在咖啡店落泪，回望双胞胎哥哥 Adrian 的离奇死亡与殡仪馆童年，风暴又逼得她把医院调查改期，转而约 Maven 过女孩之夜。
 - **情感弧线位置**：从电话里被否定的挫败，坠入哥哥之死的旧创与殡仪馆记忆，被 Dean 的旧日照顾托住，最后落回"身边这些人就够了"的稳定。
 - **Tropes 兑现/反转**：兑现"家人反对的事业型女主"套路；反转在反对的理由不是偏见而是丧子之痛——双方都在悲伤里，谁也没错。
-- **人物弧线**：Aubrey 把哥哥的死变成事业的燃料；Dean 用两年不戳破的照顾稳住她；Maven 以同样丧亲的过来人身份补上另一块支撑。
+- **人物弧线**：Aubrey 把哥哥的死变成事业的燃料；Dean 用从不戳破的照顾稳住她；Maven 以同样丧亲的过来人身份补上另一块支撑。
 - **叙事手法**：第一人称回忆插叙嵌进当下场景，长段独白与短信体对话交替；殡仪馆细节让"ghost hunting"从爱好变成有来路的执念。
 
 ## 精读
@@ -33,14 +33,14 @@ modified: "2026-11-28"
 
 - **中文理解**：当你长大的家本身就是殡仪馆，悲伤根本无处可逃。父母一直想让孩子远离这行生意，Adrian 和她却总想半夜溜进灵堂偷看。地下室里有个停尸间，父母在那里做防腐，孩子们因为化学品之类的原因从不被允许下去。
 - **关键词**：a funeral home / run away from your grief / do the embalming
-- **为什么这样写**：第一句把空间和情绪焊在一起——住家与殡仪馆同址，"run away from your grief"就成了物理上的不可能；孩子时期偷溜灵堂的调皮与如今被迫以死者家属身份走进同一空间的讽刺，全靠"would do anything to sneak in"这个过去习惯来托底。题材与人物由此咬合：她信死后世界、追灵异视频，根都在这栋房子里。
-- **读者视角提示**：留意"never allowed down there"与后文"唯一一次被允许进入"的对照——禁区的钥匙只在死亡手里递出一次，这正是她执念的形状。
+- **为什么这样写**：第一句把空间和情绪焊在一起——住家与殡仪馆同址，"run away from your grief"就成了物理上的不可能；孩子时期偷溜灵堂的调皮全靠"would do anything to sneak in"这个过去习惯来托底。题材与人物由此咬合：她信死后世界、追灵异视频，根都在这栋房子里。
+- **读者视角提示**：留意"never allowed down there"这个禁区规则——它让"家"与"禁忌"在同一个屋檐下共存，这正是她执念的形状。
 
 > **原句 4:** "I barely spoke two words the day after Adrian died when I somehow dragged myself out of my bed and opened the door, Dean on the other side, flowers and my favorite snack in his hands. I didn't even get to eat the sour gummy worms before I fell into his arms, too upset to even tell him what happened."
 
 - **中文理解**：Adrian 死后第二天，几乎说不出话的 Aubrey 不知怎么拖着自己下床开了门——Dean 站在门外，手里是花和她最爱的零食。她连酸味橡皮虫都没来得及吃，就倒进了他怀里，难过到连发生了什么都说不出口。
 - **关键词**：flowers and my favorite snack / fell into his arms / too upset to even tell him
-- **为什么这样写**：Dean 的安慰方案具体到"花加零食"，酸味橡皮虫这种琐碎细节反而证明他懂她——真正的亲密藏在他知道她零食口味这件事里。"fell into his arms"把身体反应放在语言之前：她连"哥哥死了"都讲不出，却先会倒向这个人；铺垫"两天没开口"与后文 Dean 陪她走出低谷的叙事，全从这一个拥抱起步。
+- **为什么这样写**：Dean 的安慰方案具体到"花加零食"，酸味橡皮虫这种琐碎细节反而证明他懂她——真正的亲密藏在他知道她零食口味这件事里。"fell into his arms"把身体反应放在语言之前：她连"哥哥死了"都讲不出，却先会倒向这个人；铺垫"几乎说不出话"与后文 Dean 陪她走出低谷的叙事，全从这一个拥抱起步。
 - **读者视角提示**：这一段是 Dean 七年陪伴的起点影像——他不是靠言语而是靠"在场"赢得信任；以后每次他说"对不起"和送礼物，都是同一种照顾语法的延续。
 
 > **原句 5:** "Dean isn't fond of storms. He's always hated them, so when he agreed to be my cameraman for my channel, one of his stipulations was to never do investigations during storms. I told him we never would, because not only could that mess with the audio, but we could pick up something that's not actually paranormal."
