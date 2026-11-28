@@ -103,7 +103,7 @@ modified: "2026-11-28"
 
 **中文理解**：他寸步不让她跟着。「石巫女不会把威胁当耳旁风。」……我翻了个白眼。「她要是怕我，为什么不来找我？」……「她不怕，」他用平板的拖腔回答。「但她会把无礼连本带利地讨回来。」……「她不肯跟我谈，怎么讨回来？」
 **关键词**：repay insolence thoroughly / why didn't she find me herself? / She is not afraid,
-**为什么这样写**：问答写成权力测试（她试探女巫的姿态，哨兵只念判决书）——"She can. And she will." 四个词把威胁的确定性说到顶格；翅膀展开是唯一一次"表情"，石像的情绪全靠机械动作外挂。倒计时（time is running out）从 Ordina 的警告升级成官方通牒——一周之约如今有了双头钟。
+**为什么这样写**：问答写成权力测试（她试探女巫的姿态，哨兵只念判决书）——"repay insolence thoroughly" 用财务语汇把报复写成利息结算，女巫的世界连愤怒都有账期；"She is not afraid," 的否认把求见之难归因于蔑视而非恐惧——她连对手的动机都替她定义。
 **读者视角提示**：记住"无礼必受重罚"这条新规——她的每一步大胆都开始计息；本章结尾的哨兵通牒与消失，就是利息的第一张账单。
 
 > **原句 14:** "I smirked. "Tell her I welcome the challenge." … But I wasn't sure if he heard me, as he was suddenly still and silent, just another immobile statue hidden within the city walls. … "Face me yourself, you coward," I muttered under my breath as I walked away from the sentry. Behind me, I could have sworn I heard the slight scrape of stone. And when I turned, the angel was gone."
