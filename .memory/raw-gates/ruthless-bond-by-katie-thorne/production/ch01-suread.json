@@ -1,0 +1,55 @@
+{
+ "book": "ruthless-bond-by-katie-thorne",
+ "chapter": "ch01",
+ "text": "notes/books/novels/ruthless-bond-by-katie-thorne/text/ch01_chapter_one.txt",
+ "facts": [
+  {
+   "fact": "Danny Sorvino 在会议上因 Weston Street 地产的 zoning variance 与市议员追加赎金而紧张出汗。",
+   "anchor": "Danny is the one sweating.",
+   "start": 567,
+   "end": 593
+  },
+  {
+   "fact": "Voronov 组织对外是芝加哥犯罪家族，实质上是狼人群体。",
+   "anchor": "It’s a pack.",
+   "start": 2355,
+   "end": 2367
+  },
+  {
+   "fact": "Roman 通知 Dominic：Marco 的女儿 Sophia 已回芝加哥，住在她父亲公寓。",
+   "anchor": "Marco’s daughter is back in the city.",
+   "start": 3275,
+   "end": 3312
+  },
+  {
+   "fact": "Dominic 在 Marco 死后持续留意 Sophia；她二十七岁，取得金融 MBA 已八个月，处于悲伤、失业与积蓄消耗之中。",
+   "anchor": "I’ve kept loose tabs on Sophia Marchelli since her father died.",
+   "start": 3612,
+   "end": 3675
+  },
+  {
+   "fact": "Roman 倾向消灭威胁，Dominic 倾向控制威胁；这构成兄弟间的领袖路线分歧。",
+   "anchor": "Roman sees threats and wants to eliminate them. I see threats and want to manage them.",
+   "start": 5138,
+   "end": 5224
+  },
+  {
+   "fact": "Dominic 认为芝加哥属于其狼人群体；Viktor 在 1880 年代把 Voronov 家族带到此地。",
+   "anchor": "This city belongs to my pack. It has for nearly a century and a half.",
+   "start": 6215,
+   "end": 6284
+  },
+  {
+   "fact": "Viktor 发来措辞像商量、实为召唤的短信，说明他在 pack 内的情报网仍活跃。",
+   "anchor": "I hear the Marchelli girl is back. We should talk.",
+   "start": 7843,
+   "end": 7893
+  },
+  {
+   "fact": "Dominic 最终把 Sophia 定义为需要提前处理的松散风险点。",
+   "anchor": "She’s a loose end. She’s a risk. She’s a problem I need to solve before she becomes one I can’t.",
+   "start": 8983,
+   "end": 9079
+  }
+ ]
+}
