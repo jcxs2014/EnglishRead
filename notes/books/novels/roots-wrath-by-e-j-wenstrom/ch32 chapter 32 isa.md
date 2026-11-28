@@ -64,7 +64,7 @@ modified: "2026-11-28"
 > **原句 9:** "The golden branch pinned Bea to the ground, and one of its thin, spindly fingers jabbed through her skull."
 **中文理解**：金枝把 Bea 钉在地上，其中一根细长的枝杈刺穿了她的头骨。
 **关键词**：golden / branch / pinned / ground
-**为什么这样写**：用「spindly fingers（细枝如指）」把树拟人化——像有手指在作案。「halo of red」用光环意象把血泊写成 inverted 的神圣，呼应雪月的宗教氛围。
+**为什么这样写**：用「spindly fingers（细枝如指）」把树拟人化——像有手指在作案。「halo of red」用光环意象把血泊写成倒置的神圣，呼应雪月的宗教氛围。
 **读者视角提示**：Isa 的「像卡通里的铁砧，Bea 随时会跳起来」是创伤性否认——她拒绝承认这是真的，这正是 NEXT 章她们「处理尸体」的心理起点。
 
 ## 本章词汇

@@ -58,7 +58,7 @@ modified: "2026-11-28"
 > **原句 8:** "Shimmering dust rose out of her in a cloud. What is that? Everyn lost focus on the next spell she meant to summon, dazed by the sparkling particles."
 **中文理解**：闪闪发光的尘埃从她身上腾起，聚成一团。那是什么？埃弗林失神于下一个本要召唤的咒语，被那些闪烁的颗粒弄得晕眩。
 **关键词**：Shimmering / dust / rose / cloud
-**为什么这样写**：用「漂亮」的词写最可怕的转化——尘埃是闪亮的、颗粒是 sparkling。死亡以美学的形态降临，与 Alicia 的金像构成同一套语法。
+**为什么这样写**：用「漂亮」的词写最可怕的转化——尘埃是闪亮的、颗粒在闪闪发光。死亡以美学的形态降临，与 Alicia 的金像构成同一套语法。
 **读者视角提示**：Everyn 的最后一问「那是什么？」是她少有的没能在第一时间看懂的局面——她的直觉第一次失效，因为她正在成为那个谜题。
 
 ## 本章词汇

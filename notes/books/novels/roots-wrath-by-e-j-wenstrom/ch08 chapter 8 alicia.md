@@ -14,7 +14,7 @@ modified: "2026-11-28"
 
 ## 精读
 > **原句 1:** "As Alicia stormed through the parking lot in her stilettos, she steeled herself against the lure of the dark wood’s call, forcing her focus to the hard contour of the key fob in her palm, the chill of the car door against her fingers."
-**中文理解**：艾丽西亚踩着细高跟冲过停车场，强迫自己抵抗黑暗树林的召唤，把注意力锁在掌中钥匙扣坚硬的轮廓、车门 touches 她手指的冰凉上。
+**中文理解**：艾丽西亚踩着细高跟冲过停车场，强迫自己抵抗黑暗树林的召唤，把注意力锁在掌中钥匙扣坚硬的轮廓、车门触到她手指的冰凉上。
 **关键词**：Alicia / stormed / through / parking
 **为什么这样写**：用「钥匙扣的硬、车门的冷」这种可触摸的细节对抗「召唤」这种不可见的力——她在用感官给自己下锚。这种具体的自救，比任何心理描写都更能说明她有多害怕。
 **读者视角提示**：「the dark wood’s call」不是比喻，是后文反复出现的真实魔法拉力。她越用力忽略，它越清晰。

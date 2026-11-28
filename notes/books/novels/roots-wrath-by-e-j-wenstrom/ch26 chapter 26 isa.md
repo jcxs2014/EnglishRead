@@ -34,7 +34,7 @@ modified: "2026-11-28"
 > **原句 4:** "“Gold, head to toe. Real fucking poetic,” Isa pressed again."
 **中文理解**：「从头到脚的金子。真他妈有诗意。」Isa 又逼了一句。
 **关键词**：Gold / head / Real / fucking
-**为什么这样写**：Isa 用「诗意」形容 Alicia 的死状，是把恐怖转化为武器——她不断描述细节，逼 Sybil 的魔力继续累积直至反噬。「poetic」的赞美是最冷的 torture。
+**为什么这样写**：Isa 用「诗意」形容 Alicia 的死状，是把恐怖转化为武器——她不断描述细节，逼 Sybil 的魔力继续累积直至反噬。「poetic」的赞美是最冷的折磨。
 **读者视角提示**：这段「描述死亡」是 Isa 的战术：她要 Sybil「失控」，因为失控的魔法会先伤到使用者自己——就像 ch22 的酒杯。
 
 > **原句 5:** "“You kept it?” Isa shuddered."

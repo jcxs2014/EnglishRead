@@ -17,7 +17,7 @@ modified: "2026-11-28"
 **中文理解**：艾丽西亚留下的空白最让人分心，埃弗林在家族度假和阿尔法雷塔社区泳池边懒洋洋消磨的长日里，对着速写本走神。
 **关键词**：void / Alicia / left / most
 **为什么这样写**：把「想念」写成「空白」——不在场的 Alicia 比在场的任何人都有存在感。「走马观花地过日子（going through the motions）」说明她在凡人世界已无法投入。
-**读者视角提示**：她连泳池边的夏天都过得像在等待什么。这是 later 她愿意一次次回头的情感根源。
+**读者视角提示**：她连泳池边的夏天都过得像在等待什么。这是后来她愿意一次次回头的情感根源。
 
 > **原句 2:** "Alicia reached out to help her and they grabbed the same book. Their hands touched, and they froze. Everyn stared down at their entwined fingers, and couldn’t bring herself to pull away."
 **中文理解**：艾丽西亚伸手帮忙，两人同时抓住了同一本书。手碰在一起，僵住了。埃弗林低头盯着交缠的手指，怎么也狠不下心抽开。

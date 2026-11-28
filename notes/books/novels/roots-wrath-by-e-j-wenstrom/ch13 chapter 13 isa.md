@@ -28,8 +28,8 @@ modified: "2026-11-28"
 > **原句 3:** "When Everyn’s body finally stilled, diamond hard and sparkling, Isa took the folded paper from between her clasped fingers, covered in her scrawled, untamed notes."
 **中文理解**：埃弗林的身体终于静止，像钻石一样坚硬闪亮；伊莎从她紧握的手指间取下那张折起来的纸，上面满是潦草狂放的字迹。
 **关键词**：Everyn / body / finally / stilled
-**为什么这样写**：把死亡写成「交付」——Everyn 用最后力气写下的不是遗言而是「思路」，且字迹是 untamed 的，与她艺术家的狂放一致。Isa 取走的不是遗物，是 continuation。
-**读者视角提示**：这两张纸（Alicia 没有，Everyn 有）是后续剧情的关键道具：它意味着「还有办法」，也让 Isa 无法彻底放弃。
+**为什么这样写**：把死亡写成「交付」——Everyn 用最后力气写下的不是遗言而是「思路」，且字迹是狂放的，与她艺术家的狂放一致。Isa 取走的不是遗物，是「延续」。
+**读者视角提示**：Everyn 临终写下的那张纸是后续剧情的关键道具：它意味着「还有办法」，也让 Isa 无法彻底放弃。
 
 > **原句 4:** "They waited out the rest of the night to see if Rachel or Sybil would make an appearance, too. In the meantime, they removed the signs of the night’s events, both magical and mundane."
 **中文理解**：她们等了整夜，看 Rachel 或 Sybil 是否也会露面。同时，她们清除了这一夜留下的痕迹——魔法的和世俗的。

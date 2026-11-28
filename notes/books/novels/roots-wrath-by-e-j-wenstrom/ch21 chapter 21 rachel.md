@@ -17,7 +17,7 @@ modified: "2026-11-28"
 **中文理解**：面对共同创伤，Sybil 的反应是彻底逃离魔法，Isa 则是尽可能多地囤积魔法。
 **关键词**：While / Sybil / responded / shared
 **为什么这样写**：用一对反向动词（逃离／囤积）把四人分道扬镳的原因写成创伤应对机制——这不是道德差异，而是同一事件的两种应激反应。
-**读者视角提示**：Rachel 自己是第三种：她 neither 逃离也不囤积，而是把魔法转成学术——「祝福」研究就是她的避风港。
+**读者视角提示**：Rachel 自己是第三种：她既不逃离也不囤积，而是把魔法转成学术——「祝福」研究就是她的避风港。
 
 > **原句 2:** "“Does the door seem right to you?” Rachel’s shoulders hunched as she frowned at it."
 **中文理解**：「这扇门看着对劲吗？」Rachel 皱眉看着它，肩膀缩了起来。
@@ -29,7 +29,7 @@ modified: "2026-11-28"
 **中文理解**：Rachel 在屏幕上调出 Isa 的邮件。主题栏写着：休战。
 **关键词**：screen / Rachel / pulled / email
 **为什么这样写**：用「邮件主题」这种现代、平淡的形式承载致命邀约——「Truce」一词的讽刺意味在于，发信人并不想休战。地点（Keys）与时间（新月）暴露了真实意图。
-**读者视角提示**：Rachel 自己也动心了——「如果趁他们防备low时拿下 Isa 呢？」她第一次承认自己愿意伤害老友。
+**读者视角提示**：Rachel 自己也动心了——「如果趁他们防备最弱时拿下 Isa 呢？」她第一次承认自己愿意伤害老友。
 
 > **原句 4:** "I have a lot more to fight for than myself. I’ll be up for it because I have to be up for it. I don’t have room for error. I’ve got a little one on the way."
 **中文理解**：我要为之战斗的远不止我自己。我会上场，因为我不得不上场。我没有犯错的余地。我肚子里有一个小生命。

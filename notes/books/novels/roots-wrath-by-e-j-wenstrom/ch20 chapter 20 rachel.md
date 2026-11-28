@@ -23,7 +23,7 @@ modified: "2026-11-28"
 **中文理解**：但这不是新奥尔良本身，这是阿尔比塔泉。阿尔比塔泉和任何郊区都没有两样。
 **关键词**：this / Orleans / proper / Albita
 **为什么这样写**：用「和任何郊区一样」反复强调「普通」——对 Rachel 这是无聊，对 Sybil「正是重点」。同一处风景承载两种人生选择，这是她们分开的根源。
-**读者视角提示**：Sybil 主动选了「无魔法」的生活；Rachel 还在为这选择惊讶。两人对「正常」的定义已经岔开二十年。
+**读者视角提示**：Sybil 主动选了「无魔法」的生活；Rachel 还在为这选择惊讶。两人对「正常」的定义已经岔开十八年。
 
 > **原句 3:** "Rather than the white puff Rachel anticipated, it released a sparkling purple haze."
 **中文理解**：预想中的白色粉尘没有出现，取而代之的是一团闪着光的紫色烟雾。

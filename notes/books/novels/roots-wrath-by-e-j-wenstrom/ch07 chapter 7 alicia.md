@@ -28,7 +28,7 @@ modified: "2026-11-28"
 > **原句 3:** "“You will feel as though you can do anything. You will feel as though you need to experiment with it.” Professor Berriman folded her arms and squared herself to the class, glaring darkly. “Listen to me carefully: You are not to do so. You are new to these forces, and you have no idea what you are dealing with.”"
 **中文理解**：「你会觉得自己什么都能做。你会觉得自己必须拿它做实验。」贝里曼教授抱起双臂，正对全班，阴沉沉地怒视。「仔细听好：不许这么做。你们对这些力量是新手，完全不知道自己在对付什么。」
 **关键词**：will / feel / though / anything
-**为什么这样写**：先描述诱惑再当场禁止，制造「越禁止越诱人」的心理张力；「抱臂＋怒视」的肢体语言把命令变成威胁。教授不是在 teaching，是在 containment。
+**为什么这样写**：先描述诱惑再当场禁止，制造「越禁止越诱人」的心理张力；「抱臂＋怒视」的肢体语言把命令变成威胁。教授不是在教课，是在围堵。
 **读者视角提示**：她警告的「你会觉得自己什么都能做」，正是 Alicia 后来在实验室里做的事。这条命令从一开始就注定被违反。
 
 > **原句 4:** "All through the meal, Alicia and Everyn’s arms kept finding ways to brush against each other when the professors weren’t looking, causing a spark to crackle between them."

@@ -28,7 +28,7 @@ modified: "2026-11-28"
 > **原句 3:** "Once they became Professor Berriman’s pentam, it was Bea’s concern for them that kept her close. Too close. She seemed to always be breathing down Alicia’s neck, sputtering at her with cautions"
 **中文理解**：等她们成了 Berriman 教授的五人团，是那份对大家的担忧让 Bea 留在身边。太近了。她似乎总在艾丽西亚颈后呼吸，结结巴巴地冲她抛出一句句警告。
 **关键词**：Once / became / Professor / Berriman
-**为什么这样写**：「担忧」被写成一种压迫（breathing down her neck），把关心重新定义为监视。Alicia 的叙述在这里明显偏袒自己——她是创伤的当事人，读者需要意识到这份证词有 bias。
+**为什么这样写**：「担忧」被写成一种压迫（breathing down her neck），把关心重新定义为监视。Alicia 的叙述在这里明显偏袒自己——她是创伤的当事人，读者需要意识到这份证词有偏袒。
 **读者视角提示**：「Too close」三个字单独成句，是她给自己划的界线。可她越是划界，越证明 Bea 的担忧是对的。
 
 > **原句 4:** "They were the two most powerful among the pentam—hell, among the entire class—Alicia an unstoppable force, and Isa an immovable object. Professor Berriman loved to pit them against each other and see how it would shake out."
@@ -38,7 +38,7 @@ modified: "2026-11-28"
 **读者视角提示**：这一句解释了为什么 Alicia 会和 Isa 上床——不是和解，而是两个顶级力量在互相确认对方还在。
 
 > **原句 5:** "She was lost in a labyrinth of tangled roots sprawled across Millinocket’s back campus, dressed in her old school uniform. A bloodcurdling scream flooded her ears, piercing and endless. A second voice joined in, and another, until five voices all shrieked in a terrible chorus."
-**中文理解**：她迷失在密利诺克后 campus 蔓延的纠根迷宫里，穿着她的旧校服。一声令人毛骨悚然的尖叫灌满耳朵，尖利而无休无止。第二个声音加入，又一个，直到五个声音汇成可怕的合唱。
+**中文理解**：她迷失在密利诺克后校区 蔓延的纠根迷宫里，穿着她的旧校服。一声令人毛骨悚然的尖叫灌满耳朵，尖利而无休无止。第二个声音加入，又一个，直到五个声音汇成可怕的合唱。
 **关键词**：lost / labyrinth / tangled / roots
 **为什么这样写**：把「五人团」的神话颠倒过来——她们的和声曾是魔力来源，如今成了尖叫的合唱。「旧校服」把时间钉回起点，说明这场噩梦与入学那天的承诺同源。
 **读者视角提示**：五个声音意味着梦里的「她」也在尖叫——Alicia 既是受害者，也是加害者之一。这个认知是她后来一直不肯回学校的根。
@@ -58,7 +58,7 @@ modified: "2026-11-28"
 > **原句 8:** "Light glinted from the golden sheen of her arms, which were turning metallic and slick, the way her throat felt. The gold solidified, spread over her shoulders, down her body. Her rage turned to panic."
 **中文理解**：光从她手臂的金泽上闪过——那手臂正变得金属般光滑，就像她喉咙的感觉。金色凝固了，蔓延过肩膀、向下覆满全身。她的怒火变成了恐慌。
 **关键词**：Light / glinted / golden / sheen
-**为什么这样写**：把死亡写成「材料转变」而非「生命流失」——金属化、凝固、蔓延，像一场缓慢的铸造。她的怒转panic，说明真正可怕的不再是敌人，而是自己正在变成物件。
+**为什么这样写**：把死亡写成「材料转变」而非「生命流失」——金属化、凝固、蔓延，像一场缓慢的铸造。她的怒火转为恐慌，说明真正可怕的不再是敌人，而是自己正在变成物件。
 **读者视角提示**：金色与「gilded glimmer of the professor’s influence」（第 9 章前文）形成残酷呼应：她一生追逐的镀金权力，最终把她本人镀成了金。
 
 > **原句 9:** "Alicia’s mind turned to memories of the lot of them at their best—running free through the woods under a full moon, the chilled air kissing their skin."

@@ -23,7 +23,7 @@ modified: "2026-11-28"
 **中文理解**：「麦卡伦，纯饮。」Isa 说，肩膀正对着桌子，不肯从手头的事上分神。
 **关键词**：Macallan / Neat / said / shoulders
 **为什么这样写**：在满屋草帽花衬衫的游客中，Isa 的黑衣与「纯饮苏格兰威士忌」是双重的不合时宜——她用品味和姿态维持着「我仍掌控一切」的幻觉，哪怕这里连酒都点不到。
-**读者视角提示**：「Macallan」呼应 ch08 酒馆里 Isa 说「我只有 Scotch」——她的身份和习惯二十年没变，变的是曾经和她一起喝的人已死。
+**读者视角提示**：「Macallan」呼应 ch08 酒馆里 Isa 说「我只有 Scotch」——她的身份和习惯十八年没变，变的是曾经和她一起喝的人已死。
 
 > **原句 3:** "“I brought you here,” Isa said, turning their cool, assessing gaze on Rachel, “because one of you is a murderer, and I want to know which.”"
 **中文理解**：「我把你们叫到这儿，」Isa 转向 Rachel，目光冷静而审视，「是因为你们中有一个是凶手，我要知道是谁。」

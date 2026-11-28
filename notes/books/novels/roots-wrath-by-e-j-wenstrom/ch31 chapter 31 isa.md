@@ -16,7 +16,7 @@ modified: "2026-11-28"
 > **原句 1:** "Their own spell turned against them. It was unthinkable. It was unforgiveable. It was intolerable."
 **中文理解**：是她自己的咒语反噬了她。这不可思议。不可原谅。不可容忍。
 **关键词**：spell / turned / against / them
-**为什么这样写**：三个递进的形容词像三次 indignant 的跺脚——Isa 不能接受的不只是失败，而是「被自己打败」。对以掌控为生的人，失控就是存在性危机。
+**为什么这样写**：三个递进的形容词像三次气恼的跺脚——Isa 不能接受的不只是失败，而是「被自己打败」。对以掌控为生的人，失控就是存在性危机。
 **读者视角提示**：她随后立刻补上「It was temporary」——这是她的心理自救：把「灾难」重新定义为「暂时故障」。
 
 > **原句 2:** "That was the trouble with power. The more you possessed, the more others wanted to steal a piece for themselves."

@@ -65,4 +65,4 @@ modified: "2026-11-28"
 | wheel | 方向盘 | Sybil steadied her hands against the warmth of the steering wheel. |
 
 ## 一句话总结
-Sybil 看着「冻结的 Isa」以为自己赢了，却在下车时吐了出来——她逃离魔法二十年，身体却一声大喊「回家」，而 Bea 的鬼魂一直坐在副驾等着她。
+Sybil 看着「冻结的 Isa」以为自己赢了，却在下车时吐了出来——她逃离魔法十八年，身体却一声大喊「回家」，而 Bea 的鬼魂一直坐在副驾等着她。
