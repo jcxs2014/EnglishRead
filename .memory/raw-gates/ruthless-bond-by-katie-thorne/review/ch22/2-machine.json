@@ -1,0 +1,149 @@
+{
+  "chapter": 22,
+  "verdict": "ok",
+  "quotes": [
+    {
+      "no": 1,
+      "segments": [
+        {
+          "text": "His arms are around my waist, his chin resting on the top of my head, and the doubled heartbeat in my chest is slow and synchronized and for once, for this one quiet hour, everything in the world feels exactly right.",
+          "ok": true,
+          "pos": 350
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "segments": [
+        {
+          "text": "“I had a dog when I was young,” he says. “A big gray mutt with one ear that stood up and one that folded over. I named him Ghost because he was silent.",
+          "ok": true,
+          "pos": 978
+        },
+        {
+          "text": "“He got old.” A pause. “That was the first time I understood what it meant to outlive something you love.”",
+          "ok": true,
+          "pos": 1238
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "segments": [
+        {
+          "text": "“I had a goldfish,” I say. “His name was Mr. Whiskers. He lived for three days.”",
+          "ok": true,
+          "pos": 1668
+        },
+        {
+          "text": "“He was overfed. My father kept giving him extra flakes because he felt sorry for him. Classic Marchelli overcompensation.”",
+          "ok": true,
+          "pos": 2285
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "segments": [
+        {
+          "text": "Now he does laugh. A real one, quiet and genuine, his chest shaking against my back. I twist around to look at him and his face is open, the hard lines softened, the usual composure dismantled by a dead goldfish.",
+          "ok": true,
+          "pos": 2411
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "segments": [
+        {
+          "text": "Everything had to be exactly right. The precise folds in his laundry. The alphabetized spice rack. The meticulous books.",
+          "ok": true,
+          "pos": 3776
+        },
+        {
+          "text": "He used to play this game with me at restaurants. He’d rearrange the salt and pepper shakers and the sugar caddy while I wasn’t looking and I’d have to identify what moved.",
+          "ok": true,
+          "pos": 4183
+        },
+        {
+          "text": "“He trained you.”",
+          "ok": true,
+          "pos": 4359
+        },
+        {
+          "text": "“That feels statistically unlikely.”",
+          "ok": true,
+          "pos": 4747
+        },
+        {
+          "text": "“Maybe you weren’t supposed to find me yet.”",
+          "ok": true,
+          "pos": 4815
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "segments": [
+        {
+          "text": "“Ask me another time,” he says.",
+          "ok": true,
+          "pos": 5998
+        },
+        {
+          "text": "“Will you answer?”",
+          "ok": true,
+          "pos": 6032
+        },
+        {
+          "text": "“I’ll try.”",
+          "ok": true,
+          "pos": 6053
+        },
+        {
+          "text": "It’s the most honest non-answer he’s ever given me. I accept it the way I’ve been accepting everything in this relationship: by choosing to trust that the truth will arrive when it’s ready.",
+          "ok": true,
+          "pos": 6067
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "segments": [
+        {
+          "text": "It looks exactly the same as it did a week ago. I touch it. The moment my fingers make contact, warmth pulses through the bond and I feel Dominic’s heartbeat accelerate in my chest.",
+          "ok": true,
+          "pos": 7607
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "segments": [
+        {
+          "text": "What I don’t know is what the mark means. What it did to me.",
+          "ok": true,
+          "pos": 8063
+        },
+        {
+          "text": "Whatever the mark did, however it works, the happiness I feel with Dominic is not manufactured.",
+          "ok": true,
+          "pos": 8401
+        },
+        {
+          "text": "But the bite amplified it.",
+          "ok": true,
+          "pos": 8746
+        },
+        {
+          "text": "Tomorrow, I will open the notebook. And this time, I won’t stop until I’ve read everything.",
+          "ok": true,
+          "pos": 9430
+        }
+      ]
+    }
+  ],
+  "gate": {
+    "rc": 0
+  }
+}
