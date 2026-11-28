@@ -19,7 +19,7 @@ modified: "2026-11-28"
 
 **中文理解**：我对现代人类的习俗所知不多，但就我这点见识也足够明白：一周之内让一个男人爱上我，是近乎不可能的任务。往最好了说，我只是把不可避免的结局推迟了一点。这个念头在广场边的桌旁、在我啜着卡布奇诺时反复敲着我的头。咖啡的味道和阳光的触感几乎足以让我忘掉处境的彻底无望——哪怕只稍微忘一点。毕竟几个世纪以来，这是我第一次感到阳光落在皮肤上。
 **关键词**：a borderline impossible task / delayed my own inevitable demise / sipping a cappuccino / It had been centuries
-**为什么这样写**：任务的开价先用"savvy enough"的自嘲压低她的底气——连判断"不可能"都要谦虚；"delayed my own inevitable demise" 把七天定义成缓刑而非机会，赌桌心态在第一章就摆明。真正与绝望对冲的是感官（咖啡味、阳光触感）与 "centuries" 的时间悬殊——用几百年的匮乏去抵一周的死线。
+**为什么这样写**：任务的开价先用"savvy enough"的自嘲压低她的底气——连判断"不可能"都要谦虚；"delayed my own inevitable demise" 把七天定义成缓刑而非机会，赌桌心态在本章开场就摆明。真正与绝望对冲的是感官（咖啡味、阳光触感）与 "centuries" 的时间悬殊——用几百年的匮乏去抵一周的死线。
 **读者视角提示**：记住"她基本不信这约能成"——她此后的每一步努力都是"明知必输也要拖延"的行动主义，这会决定她与 Garrett 相处的方式。
 
 > **原句 2:** "That was the first, and arguably most important, step in fulfilling the task the Stone Witch had laid out for me. Find the Fratello, and somehow, make him fall in love with me in just seven days. If I succeeded, my family, and all of our trapped people scattered through the city, would be freed from our prisons, free to walk on land without the ever-present need to feast upon humans, to touch and taste water and feel sunshine without the threat of death. Free to return to the sea, should we so choose."

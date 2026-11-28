@@ -48,7 +48,7 @@ modified: "2026-11-28"
 **中文理解**：「Lucas，」等离警察远到不会被听见，我终于开口。「不如让我送我们这位朋友回家？」…… Lucas 的目光在我和她之间来回，好在没再逼问。「行。」他退开一步，冲我扬了扬眉。「家里见。」最终，他转身离去，而我第一次单独和她留在了一起。
 **关键词**：escort our friend home / our friend / he didn't push / alone with her for the first time
 **为什么这样写**："our friend" 的称呼是谎言的第二层——他当着 Lucas 给她上了敌我之外的第三种身份；Lucas 的退让每一步都标着条件（目光来回、扬眉、"家里见"——"home" 在这里是监督术语），独处权是借来的，"thankfully" 一词泄露 Garrett 对这次放行的意外感。
-**读者视角提示**："I was left alone with her for the first time" 是双线交汇的正式计时开始——上一章的电流感（hyperaware）即将实测；Lucas 的"家里见"是悬挂的债务，下一章记得收。
+**读者视角提示**："I was left alone with her for the first time" 是双线交汇的正式计时开始——本章的电流感（hyperaware）即将实测；Lucas 的"家里见"是悬挂的债务，ch13 记得收。
 
 > **原句 6:** "But when I turned to look at her once more, I was met with a look that could only be described as pure hatred. When she spoke, her gleaming teeth sparkled in the sunlight, venom dripping from her voice. … "Ciao, Fratello.""
 

@@ -55,7 +55,7 @@ modified: "2026-11-28"
 **中文理解**：「我不记得了。」我说不清这个谎是从哪来的、为什么说得这么顺口——它已经出口、悬在空气里，我来不及掂量它是否明智。「没怎么看清她，而且头被打得挺重。」
 **关键词**："I don't remember." / where the lie came from / so easily / second-guess its prudence
 **为什么这样写**：说谎的决策过程被写成倒叙——话先出口、动机后补；"hanging in the air" 让谎言成为现场可见的实体，他睁眼看着自己背叛组织。"prudence" 这个词尤其妙：他掂量的是谎言的"审慎"而非"道德"——他的良心已经在用新身份的账本记账了。
-**读者视角提示**：这是 Garrett 的第一次主动隐瞒——记住他说谎时的从容程度（so easily）连他自己都吃惊；身体层面的记忆（绿眼睛、黑发）此刻还在，它们是下一章审问的引信。
+**读者视角提示**：这是 Garrett 的第一次主动隐瞒——记住他说谎时的从容程度（so easily）连他自己都吃惊；身体层面的记忆（绿眼睛、黑发）此刻还在，它们是 ch09 广场对质的引信。
 
 > **原句 7:** "Guilt trickled down my spine, but I couldn't bring myself to tell the truth. "I genuinely don't remember what she looked like," I whispered. "I think she had dark hair? But the rest is all a blur." … A small part of me felt less guilty, telling at least a small piece of the truth. Her hair was definitely dark. Unfortunately, many women in Rossaia had dark hair."
 

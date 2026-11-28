@@ -69,7 +69,7 @@ modified: "2026-11-28"
 **中文理解**：「我想你知道，你的控制在打滑。我想你知道，你快要失去我们了。」越走越远，闹市的喧哗渐渐消退，直到连我的低语都在石头上起了回声。「如果你现在放了我们，」我停下脚步说，「我保证我家人会平静离开。我们不会寻仇。」
 **关键词**：your hold is slipping / even my whispers created echoes / We won't seek revenge.
 **为什么这样写**：谈判的分段递进（放人换和平 / 不放换追猎）——她的开价其实是一次心理评估：女巫在乎什么，就用什么吓她；"echoes against the stone" 把空巷写成回音壁，独白有了听众席。承诺句说得越客气，谈判的筹码感越重——她把复仇的真实账本押后了。
-**读者视角提示**：注意"We won’t seek revenge"这句承诺的脆弱——它是谈判筹码不是真实承诺；她真正的复仇议程，由本章结尾的追猎宣言与下一章的行动补全。
+**读者视角提示**：注意"We won’t seek revenge"这句承诺的脆弱——它是谈判筹码不是真实承诺；她真正的复仇议程，由本章结尾的追猎宣言与 ch18 的行动补全。
 
 > **原句 9:** "Just as I was about to round the corner, a hand clamped down upon my mouth, and an arm wrapped around my torso. I tried to scream as I was hauled backwards, but only a muffled cry escaped my lips. From the street, I saw two men walking by. One of them looked up briefly, and we made eye contact. I watched as a look of surprise crossed his face. Watched as he nudged his friend and inclined his head in my direction."
 

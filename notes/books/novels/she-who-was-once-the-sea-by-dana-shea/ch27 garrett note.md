@@ -19,7 +19,7 @@ modified: "2026-11-28"
 
 **中文理解**：我短暂纠结过进屋是不是好主意。第一次侥幸过关，但迟早会有别的男人认出我变成了什么。……话又说回来，被他们了结或许也不是最坏的结局。……我真正想要的是跟 Lucas 谈谈。……我低着头在走廊里潜行，谁对上眼就报以浅笑，谁想多聊两句就含糊地说不舒服。
 **关键词**：one of the other men would recognize me / put out of my misery. / really wanted was to talk to Lucas / mumbling excuses about not feeling well
-**为什么这样写**：进门的辩论三句跑完（危险→绝望的赌气→真实目的）——"被了结"的念头把自弃写到明处；浅笑与借口是他的伪装教程第一章——上一章 Lucas 用 ruse，这一章他学会了 ruse。
+**为什么这样写**：进门的辩论三句跑完（危险→绝望的赌气→真实目的）——"被了结"的念头把自弃写到明处；浅笑与借口是他的伪装教程第一章——ch21 Lucas 用 ruse，这一章他学会了 ruse。
 **读者视角提示**：记住"想跟 Lucas 谈"这个真实目的——他的愤怒之外还留着一条求助的手；字条就是这条手的回应。
 
 > **原句 2:** "I should shower. I was sure I smelled terrible, and it was a way for me to pass the time until Lucas returned from wherever he was. … But then I thought about the last few nights. Of Marella stretching out beneath me, of her eyes taking hold of mine and her fingers wrapped up in my hair, and, despite everything, I couldn't bring myself to wash away those memories. … When he learns that you bargained with his freedom."
@@ -48,7 +48,7 @@ modified: "2026-11-28"
 **中文理解**：进屋时我没注意到——门边，像是从门与地板的缝里塞进来的，有一张折起来的小纸条。我喘着粗气弯腰，用发抖的手指拾起。还没读就认出是 Lucas 的笔迹。……想明白了。来图书馆见我。带上你的刀。……我盯着那行字看了很久，屋里只有我的呼吸声。然后我攥紧拳头，把纸条揉成一团丢在地上。
 **关键词**：Still breathing heavily, I bent / with shaking fingers. / Meet me at the library. Bring your knife. / balling the note into a crumpled mess
 **为什么这样写**：字条从门缝进场——外部世界以最物理的方式渗进他的退出计划；三行军令（想明白/图书馆/带刀）无一句问候——Lucas 的关心全部折成效率。揉皱与丢弃是他的第一次拒读——拒读本身就是读完了。
-**读者视角提示**：记住"带上你的刀"——Lucas 知道他要面对什么；这句军令将在下一章兑现它的重量。
+**读者视角提示**：记住"带上你的刀"——Lucas 知道他要面对什么；这句军令将在 ch29 兑现它的重量。
 
 > **原句 6:** "I didn't care. … I didn't. … I couldn't. … Caring about her—caring about this curse—wasn't worth what I'd already lost. And I wouldn't let her barter with more of my life. … And yet…"
 

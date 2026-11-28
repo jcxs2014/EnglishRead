@@ -55,7 +55,7 @@ modified: "2026-11-28"
 **中文理解**：我任由自己回想那几个月的官僚流程与领事馆预约——表格、邮件、电话，起因不过是我在一时兴起中填了那份出奇好找的申请表。尽管大多数人觉得 Fratelli 无非是个古老团体——说实话——与太平洋西北岸猎大脚怪的一路货，他们却显然被承认为合法组织。整个流程里我收获了不少政府雇员的嗤笑与翻白眼，但没有人质疑过我这份雇佣的有效性。
 **关键词**：the surprisingly easy-to-find application / nutcases akin to the Bigfoot hunters / a legitimate organization / no one questioned the validity
 **为什么这样写**：入行的荒诞用 bureaucratese 的口吻讲（appointments / paperwork / validity）——"surprisingly easy-to-find" 与 "on a whim" 把人生大转弯写成顺手点的外卖；Bigfoot hunters 的类比替读者完成世俗眼光预装，而"没人质疑"的反常正是第一道裂缝：怪物之城的签证一路绿灯。
-**读者视角提示**：留一个问号给自己——政府为什么放行？（下一章 Lucas 也在问同款问题）；这类"没人过问"的顺滑在怪谈里从来不是巧合。
+**读者视角提示**：留一个问号给自己——政府为什么放行？（本章稍后 Lucas 的旧事正是这个问号的回声）；这类"没人过问"的顺滑在怪谈里从来不是巧合。
 
 > **原句 7:** "He raised his eyebrows and cocked his head. "A bit distracted, are we?" he asked, leaning around me to open the door beside me with a key from his pocket. It was only then that I realized I'd wandered all the way back to the monastery, and I'd been standing outside for several minutes. … "No," I replied hastily, following him through the heavy door. … His only response was a derisive snort."
 
@@ -90,7 +90,7 @@ modified: "2026-11-28"
 **中文理解**：他点头时没有避开我的眼睛。「我见过她们中的一个，」他说得很慢，像每个词出口前都要再过一遍脑子。「几十年前的事了。我连她的名字都记不得了。我们……走得挺近。至少，短暂地。」……「别紧张，不是你那个姑娘。那位是长发金发，说实话，比我们今天见的这位看着吓人多了……不，比今天这位看着不可怕得多。」……「她不是我姑娘，」我虚弱地抗辩，但他挥手让我闭嘴。
 **关键词**："I met one of them once," / second-guessing every word / We… were close. / "She's not my girl,"
 **为什么这样写**：三十年旧事的开口速度是每词二审（second-guessing every word）——秘密的出口比第 7 章 Marella 的"made a deal"一样疼；"We… were close." 的省略号量出分寸，也量出余温。两个男人为"是不是你姑娘"的称呼拉扯（她不是我姑娘），否认越弱、关系越真——组织的黑话（your girl）在此刻成了唯一够用的词。
-**读者视角提示**："Don't worry. It wasn't your girl." —— Lucas 用一句话完成了 Garrett 还没承认的指认；记下这句，下一章 Garrett 的嘴会继续硬，腿却诚实。
+**读者视角提示**："Don't worry. It wasn't your girl." —— Lucas 用一句话完成了 Garrett 还没承认的指认；记下这句，ch15 Garrett 的嘴会继续硬，牙更诚实。
 
 > **原句 12:** ""I didn't believe her at first, but she led me around a corner to a ground-level apartment. A window was cracked, and inside, I could barely make out the form of a young child sleeping peacefully in her bed. She asked if I would have preferred that she let the pedophile live, and when I said no, she laughed again and walked away.""
 

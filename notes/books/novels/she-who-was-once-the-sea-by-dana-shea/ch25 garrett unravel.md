@@ -68,7 +68,7 @@ modified: "2026-11-28"
 
 **中文理解**：这一次，谁都没有退开。说不清是谁替我们做的选择，但我们的唇带着承诺与易碎相触，像烛泪一样滴落、相融。
 **关键词**：neither of us pulled away. / who made the choice for us / promise and fragility / like wax dripping from a candle
-**为什么这样写**：第二次吻的第一句声明是"没人退开"——与上一章她三步退开的姿势对账；wax 的比喻把吻写成缓慢融化的过程而非撞击——上次的 waves and sand 是推拉，这次是合流。fragility 与 promise 并置——新关系的材质说明。
+**为什么这样写**：第二次吻的第一句声明是"没人退开"——与 ch23 她三步退开的姿势对账；wax 的比喻把吻写成缓慢融化的过程而非撞击——上次的 waves and sand 是推拉，这次是合流。fragility 与 promise 并置——新关系的材质说明。
 **读者视角提示**：记住"谁替我们做的选择"——作者把主动权匿名化：不是征服也不是默许，是两人共同的失守。
 
 > **原句 9:** "We moved together in ripples, relentless and patient, returning again and again until we both surrendered and lay there, gasping and spent, wrapped up in a tangle of limbs and sweat."

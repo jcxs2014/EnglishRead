@@ -90,7 +90,7 @@ modified: "2026-11-28"
 **中文理解**：我轻声说出压在心头的话。我知道周围没人会注意。没人会为一个对雕像耳语的怪女人多眨一下眼。……「对不起，」我说。「我试过了。」……这不够。永远不够。可当我被锁走、再也无法告诉她们任何事的时候——我想让她们知道，我真的想成功。
 **关键词**：the strange woman whispering to the statue / "I'm sorry," I said. "I tried." / It would never be enough. / I truly wanted to succeed
 **为什么这样写**：告解的对象是石头——她把家人当活人通信，社会只看见怪女人；道歉的内容薄到只有三句，却背着全部三百年的账。"想成功"而非"会成功"的措辞诚实到心碎——她已在为失败写遗嘱，遗嘱里只有态度没有结果。
-**读者视角提示**：记住这场告解的听众——Ordina（下一章的战力被 Lucas 的旧情人故事侧写）；她对家人的每句低语都在为"如果失败"布置遗言。
+**读者视角提示**：记住这场告解的听众——Ordina（她与 Lucas 的旧情要到 ch26 才揭晓）；她对家人的每句低语都在为"如果失败"布置遗言。
 
 > **原句 12:** "When I looked up, a man was standing there. A graying mass of wild hair partially covered his eyes, but his lips curved into a mischievous smile. The combination made it difficult to place his age. … His sudden appearance startled me enough that I stumbled a step backwards, and he reached out a hand to catch my wrist. … He wore the red-stitched robes of the Fratelli. Before I could pull myself away, he had steadied me, stepping closer and whispering so only we could hear. … "Hello, Marella.""
 
