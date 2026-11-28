@@ -1,0 +1,79 @@
+{
+ "book": "see-through-by-emily-tudor",
+ "chapter": "ch06",
+ "text": "notes/books/novels/see-through-by-emily-tudor/text/ch06_chapter_6.txt",
+ "facts": [
+  {
+   "fact": "Dean 独自收拾设备时承认：他在调查中正式遇到了一件无法解释的事（她的抓痕）。",
+   "anchor": "I officially found something on one of these investigations that can’t be explained",
+   "start": 562,
+   "end": 645
+  },
+  {
+   "fact": "明明已关闭的录音机又在响；回放里出现单独一个词 Stay.——Dean 回头确认房里无人。",
+   "anchor": "I hear it muffling, as if it’s still turned on",
+   "start": 1028,
+   "end": 1074
+  },
+  {
+   "fact": "回放显示：她被划伤前有含混声；三声 Bang 之后还有一个听不清的声音。",
+   "anchor": "Three bangs come through the recorder, and right after that, I hear something",
+   "start": 2272,
+   "end": 2349
+  },
+  {
+   "fact": "Dean 再放一遍录音时突然头晕，伸手去够水时眼前一黑晕倒。",
+   "anchor": "I play it through one more time before I feel myself get a little light-headed",
+   "start": 2664,
+   "end": 2742
+  },
+  {
+   "fact": "Aubrey 只有一次如此恐慌——哥哥死时；她冲回手术房发现 Dean 躺在地上几乎没呼吸、皮肤苍白汗湿。",
+   "anchor": "He was barely breathing, his skin pale and sweaty",
+   "start": 3064,
+   "end": 3113
+  },
+  {
+   "fact": "Dean 背上也有三道抓痕，触手发烫；若他醒着，Aubrey 本想拿他最爱的超级英雄开玩笑。",
+   "anchor": "Three long lines right down his back, hot to the touch",
+   "start": 3528,
+   "end": 3582
+  },
+  {
+   "fact": "医生诊断：严重脱水、低血糖，推测是压力性昏厥；Aubrey 一句也没听进去。",
+   "anchor": "The doctors who treated him said he was severely dehydrated, his blood sugar was low",
+   "start": 3909,
+   "end": 3993
+  },
+  {
+   "fact": "journal 最旧的条目追溯到 Adrian 与她调查童年老宅的日子——他后来正是死在那栋房子里。",
+   "anchor": "Some of these entries even date back to when Adrian and I would investigate our childhood home—the one he would later die in",
+   "start": 5298,
+   "end": 5422
+  },
+  {
+   "fact": "Aubrey 的自责：她没告诉 Dean 自己带了手术刀、也没说要试新方法，结果把他害进了医院。",
+   "anchor": "I didn’t tell him I was bringing the scalpel",
+   "start": 4775,
+   "end": 4819
+  },
+  {
+   "fact": "护士说「你女朋友会陪你过夜」；Dean 不纠正反打趣：没说错啊，Girl friend——朋友，恰好是女的。",
+   "anchor": "Call me your girlfriend",
+   "start": 6663,
+   "end": 6686
+  },
+  {
+   "fact": "Aubrey 出示抓痕照片逼问；Dean 看后答：解释不了——他第一次亲口承认无法解释。",
+   "anchor": "Can you explain that?",
+   "start": 7799,
+   "end": 7820
+  },
+  {
+   "fact": "Aubrey 宣布整晚盯着他不许跑；Dean 听成情话：这对我来说简直是音乐。",
+   "anchor": "you’re not allowed out of my sight",
+   "start": 8076,
+   "end": 8110
+  }
+ ]
+}

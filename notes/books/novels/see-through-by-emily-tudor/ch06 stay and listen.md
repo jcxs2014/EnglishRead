@@ -50,6 +50,15 @@ modified: "2026-11-28"
 - **为什么这样写**：三道痕与她的两道痕并排出现——它对他们两人都下了手，且都是同一套"三"的签名；超级英雄的玩笑是 Aubrey 式的止痛剂：习惯性用幽默给恐惧垫底，但"all I cared about"立刻交出真话——玩笑是给未来的他的，急救是给现在的他的。
 - **读者视角提示**："三"的签名第三次出现（脚步、Bang、抓痕）——它对 Dean 用三道，对她只用两道，这层不对称也许不是随手写。
 
+
+
+> **原句 6:** "I don't remember driving here or coming to the room they put him in. It's a big blur, because all I can focus on is the fact that this is all my fault." … "Maybe my parents are right. Maybe this isn't what I should be doing with my life."
+
+- **中文理解**：她不记得怎么开的车、怎么进的病房——脑海里只有一团雾，和一句话：这都是我的错。她第一次冒出那个念头：也许爸妈是对的，也许这真的不是我该走的人生。
+- **关键词**：a big blur / this is all my fault / Maybe my parents are right
+- **为什么这样写**：记忆断片（blur）与自责（my fault）叠在同一句里——内疚大到挤掉了全部过程记忆；"Maybe my parents are right"以两次"Maybe"开头，是全书里她离"放弃"最近的时刻，连语气都是不肯定的。
+- **读者视角提示**：这是 Aubrey 事业线的最低点——对照 ch02 她对妈妈的那句"你会支持我吗"，动摇只维持到 Dean 醒来为止；记住这一格，后面每一次她重新出发都比这次更有分量。
+
 > **原句 7:** "I didn't tell him I was bringing the scalpel. I didn't tell him I was trying something different tonight, and look where that got us."
 
 - **中文理解**：她没告诉他带了手术刀，也没说今晚要试新打法——结果看看把两人弄到了哪一步。
@@ -77,13 +86,6 @@ modified: "2026-11-28"
 - **关键词**：three scratches on your back / show him the picture / No, I can't.
 - **为什么这样写**：证据链的最后一环由她自己补上——他不信口说，她就给实拍；"No, I can't."三个词是 Dean 的第二次"官方盖章"（第一次在收设备的走廊里），这次有照片为证。她的"It's all my fault"与他的"No, I can't"在同一张病床边交换完毕：一个认下责任，一个认下未知。
 - **读者视角提示**：本章从"Stay."开始、以"No, I can't."结束——一次是无声的命令，一次是无声的投降；这栋医院从两人这里拿走的和留下的，都记在账上了。
-
-> **原句 6:** "I don't remember driving here or coming to the room they put him in. It's a big blur, because all I can focus on is the fact that this is all my fault." … "Maybe my parents are right. Maybe this isn't what I should be doing with my life."
-
-- **中文理解**：她不记得怎么开的车、怎么进的病房——脑海里只有一团雾，和一句话：这都是我的错。她第一次冒出那个念头：也许爸妈是对的，也许这真的不是我该走的人生。
-- **关键词**：a big blur / this is all my fault / Maybe my parents are right
-- **为什么这样写**：记忆断片（blur）与自责（my fault）叠在同一句里——内疚大到挤掉了全部过程记忆；"Maybe my parents are right"以两次"Maybe"开头，是全书里她离"放弃"最近的时刻，连语气都是不肯定的。
-- **读者视角提示**：这是 Aubrey 事业线的最低点——对照 ch02 她对妈妈的那句"你会支持我吗"，动摇只维持到 Dean 醒来为止；记住这一格，后面每一次她重新出发都比这次更有分量。
 
 ## 本章词汇
 

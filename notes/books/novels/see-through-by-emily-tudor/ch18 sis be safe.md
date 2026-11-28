@@ -50,6 +50,15 @@ modified: "2026-11-28"
 - **为什么这样写**：推理在两句内完成闭环——从"听到了什么"到"它要什么"到"不是他会做的"；"Her brother would never"是 Dean 给 Adrian 的品格担保，担保的代价是承认屋里有更坏的住户。他的自责（下段的"我这样的白痴"）由此生根。
 - **读者视角提示**：Dean 现在也用排除法办案了——他和她共用同一套推理；这对搭档的合流不止在爱情里，也在方法论里。
 
+
+
+> **原句 6:** "I take a deep breath, my emotions starting to overcome me before I hear a whisper." … "Down." … I barely have time to react before I hear footsteps pounding up the stairs. … "Aubrey!" Dean yells, but it's no use, because the door slams shut and corners me inside. All by myself. And the door won't budge.
+
+- **中文理解**：她深吸一口气、情绪就要涌上来时，一个耳语落下：Down（下去）。她来不及反应，脚步声已经冲上楼梯——Dean 在楼下喊她的名字，可房门砰地关死，把她独自困在里面；怎么推都推不开。
+- **关键词**：I hear a whisper / footsteps pounding up the stairs / the door won't budge
+- **为什么这样写**："Down"这个词与随后冲上楼的脚步构成指挥与应答——它是"别人"在调动 Dean；"corners me inside. All by myself."两个短句把孤立感钉死，"won't budge"宣告这扇门不再是物理问题。
+- **读者视角提示**：对照 ch06 的"Stay."——那次是留客，这次是困人；同一个屋檐下的恶意已经学会用 Dean 的着急当杠杆。
+
 > **原句 7:** ""Aubrey? Baby?" I caress her face. She has three long scratches down one of her arms, and she's still breathing, but her breaths are shallow. "Wake up for me.""
 
 - **中文理解**：他破门冲到她面前捧起她的脸——她一条手臂上有三道长长的抓痕，还在呼吸，但气息很浅。他唤：为我醒过来。
@@ -77,13 +86,6 @@ modified: "2026-11-28"
 - **关键词**：the weirdest investigation ever / all the shit I put you through / Never again
 - **为什么这样写**：收尾用购物补偿的日常感压住火场——两人在警报声里谈相机型号，是把创伤装回生活的旧模式；"Never again"的两次重复（问与答）是全书的阶段性和约：私与公不再混线。她的"maniac giggles"是肾上腺素的真实出口。
 - **读者视角提示**：老宅案正式收卷——但四个单词里的"Be safe"还没被回答；火是房子的结局，不是案件的结局，剩下的问题留给最后三章。
-
-> **原句 6:** "I take a deep breath, my emotions starting to overcome me before I hear a whisper." … "Down." … I barely have time to react before I hear footsteps pounding up the stairs. … "Aubrey!" Dean yells, but it's no use, because the door slams shut and corners me inside. All by myself. And the door won't budge.
-
-- **中文理解**：她深吸一口气、情绪就要涌上来时，一个耳语落下：Down（下去）。她来不及反应，脚步声已经冲上楼梯——Dean 在楼下喊她的名字，可房门砰地关死，把她独自困在里面；怎么推都推不开。
-- **关键词**：I hear a whisper / footsteps pounding up the stairs / the door won't budge
-- **为什么这样写**："Down"这个词与随后冲上楼的脚步构成指挥与应答——它是"别人"在调动 Dean；"corners me inside. All by myself."两个短句把孤立感钉死，"won't budge"宣告这扇门不再是物理问题。
-- **读者视角提示**：对照 ch06 的"Stay."——那次是留客，这次是困人；同一个屋檐下的恶意已经学会用 Dean 的着急当杠杆。
 
 ## 本章词汇
 
