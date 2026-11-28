@@ -26,17 +26,17 @@ modified: "2026-11-28"
 **为什么这样写**：具体味觉先建立亲密感，“recognition”再把它升级为身份确认；狼从持续躁动突然沉默，说明接吻不是安慰，而是锁定。
 **读者视角提示**：安静不是欲望消退，而是捕食者终于抓住寻找已久的东西。
 
-> **原句 3:** "I stopped. … I don’t know how. I don’t know where I found the discipline, what remaining shred of control I located in the burning wreckage of my willpower."
-**中文理解**：Dominic 停下来了。他不知道怎么做到的，也不知道从哪里找到那点纪律，在意志力的燃烧残骸里抓住最后一片控制。
-**关键词**：stopped / discipline / shred / wreckage
-**为什么这样写**：短句“I stopped”先给出结果，随后连续否定把原因写成奇迹；“burning wreckage”说明刹车不是从容，而是从废墟里抢救出的碎片。
-**读者视角提示**：他越强调自己不知道怎么停下，越说明下一次未必还能停。
-
-> **原句 4:** "I was going to do it. In that moment, with her body arched against mine and her hands under my shirt and the sound of her breathing filling the apartment, I was going to sink my teeth into her neck and claim her and make the bond permanent and irreversible."
+> **原句 3:** "I was going to do it. In that moment, with her body arched against mine and her hands under my shirt and the sound of her breathing filling the apartment, I was going to sink my teeth into her neck and claim her and make the bond permanent and irreversible."
 **中文理解**：Dominic 当时准备继续下去。在 Sophia 的身体弓起、手伸进他衬衫、呼吸充满公寓的那一刻，他准备咬住她的脖子，占有她，让纽带永久且不可逆。
 **关键词**：going to do it / teeth / claim / irreversible
 **为什么这样写**：句子把未来动作写成已经逼近的现实，“permanent and irreversible”则把性行为改写为身份绑定；房间里的呼吸声让选择只差最后一步。
 **读者视角提示**：他真正恐惧的不是做爱，而是做爱会完成一个 Sophia 没有选择的契约。
+
+> **原句 4:** "I stopped. … I don’t know how. I don’t know where I found the discipline, what remaining shred of control I located in the burning wreckage of my willpower."
+**中文理解**：Dominic 停下来了。他不知道怎么做到的，也不知道从哪里找到那点纪律，在意志力的燃烧残骸里抓住最后一片控制。
+**关键词**：stopped / discipline / shred / wreckage
+**为什么这样写**：短句“I stopped”先给出结果，随后连续否定把原因写成奇迹；“burning wreckage”说明刹车不是从容，而是从废墟里抢救出的碎片。
+**读者视角提示**：他越强调自己不知道怎么停下，越说明下一次未必还能停。
 
 > **原句 5:** "She’s going to realize that none of it was random. That it's the bond, amplifying her desire through a mechanism she didn’t know existed, and every moment of intimacy between us has been built on a foundation of information she was deliberately denied."
 **中文理解**：Sophia 终会意识到一切都不是偶然。是纽带在放大她的欲望，通过一个她不知道存在的机制；他们之间的每次亲密都建立在她被故意剥夺的信息之上。

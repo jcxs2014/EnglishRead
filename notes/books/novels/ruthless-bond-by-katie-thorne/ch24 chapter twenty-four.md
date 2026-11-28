@@ -14,25 +14,25 @@ modified: "2026-11-28"
 
 ## 精读
 
-> **原句 1:** "The tears are here now. Running down my face, dropping onto the legal pad, smearing the pencil marks. My father, sitting in this apartment, writing in a cipher he taught his little girl, hiding a notebook in his coat because he knew they were coming for him and he wanted me to have the truth."
-**中文理解**：泪水终于落下，滴在拍纸簿上，弄脏铅笔字。Marco 当时坐在这间公寓，用教小女儿学会的密码写字，把笔记藏进外套，因为他知道他们会来找他，而他要让 Sophia 拥有真相。
-**关键词**：tears / legal pad / cipher / wanted me to have the truth
-**为什么这样写**：现实中的泪水与父亲过去的动作并置，形成两代人的跨时空重叠；“wanted me to have the truth”把藏匿从恐惧行为改成主动遗赠。
-**读者视角提示**：父亲不是没有准备，而是把最后的保护设计成女儿日后才能完成的任务。
-
-> **原句 2:** "He wasn’t surprised. He looked at me across the desk with those old eyes, and I understood in that moment that Viktor Voronov has been expecting this conversation. Not from me specifically. From whoever got close enough, stayed long enough, paid enough attention."
+> **原句 1:** "He wasn’t surprised. He looked at me across the desk with those old eyes, and I understood in that moment that Viktor Voronov has been expecting this conversation. Not from me specifically. From whoever got close enough, stayed long enough, paid enough attention."
 **中文理解**：Viktor 并不惊讶。他隔着桌子看 Marco，Marco 明白 Viktor 一直在等这场谈话；不一定等他，而是等任何靠得够近、留得够久、注意得够多的人。
 **关键词**：wasn’t surprised / expecting / close enough / paid enough attention
 **为什么这样写**：“wasn’t surprised”先拆掉突袭幻想，三个“enough”则把接近阈值写成选拔机制；Viktor 不是被动发现秘密，而是一直在等它成熟。
 **读者视角提示**：Marco 的悲剧不在于他知道得太多，而在于他知道得足够久，久到对方认为必须处理。
 
-> **原句 3:** "A car sits outside my building at night. He’s not trying to be covert. He’s applying pressure, meant to make a man understand exactly how much attention he’s under."
+> **原句 2:** "A car sits outside my building at night. He’s not trying to be covert. He’s applying pressure, meant to make a man understand exactly how much attention he’s under."
 **中文理解**：夜里有一辆车停在 Marco 楼外。Viktor 不打算隐蔽，而是在施加压力，让 Marco 清楚自己正受到多少关注。
 **关键词**：car / not covert / applying pressure / attention
 **为什么这样写**：停车位置把抽象监视变成可见物体，“not trying to be covert”说明目的不是收集情报，而是制造心理压迫；注意力因此成为惩罚。
 **读者视角提示**：Viktor 要 Marco 感到无处可藏，即使人还没有被抓住。
 
-> **原句 4:** "Whatever else the Voronovs are, they never gave their trust cheaply, and once they gave it, I believed it meant something. … Because they’re not monsters. They’re different. They’re dangerous."
+> **原句 3:** "The tears are here now. Running down my face, dropping onto the legal pad, smearing the pencil marks. My father, sitting in this apartment, writing in a cipher he taught his little girl, hiding a notebook in his coat because he knew they were coming for him and he wanted me to have the truth."
+**中文理解**：泪水终于落下，滴在拍纸簿上，弄脏铅笔字。Marco 当时坐在这间公寓，用教小女儿学会的密码写字，把笔记藏进外套，因为他知道他们会来找他，而他要让 Sophia 拥有真相。
+**关键词**：tears / legal pad / cipher / wanted me to have the truth
+**为什么这样写**：现实中的泪水与父亲过去的动作并置，形成两代人的跨时空重叠；“wanted me to have the truth”把藏匿从恐惧行为改成主动遗赠。
+**读者视角提示**：父亲不是没有准备，而是把最后的保护设计成女儿日后才能完成的任务。
+
+> **原句 4:** "whatever else the Voronovs are, they never gave their trust cheaply, and once they gave it, I believed it meant something. … Because they’re not monsters. They’re different. They’re dangerous."
 **中文理解**：Marco 说，Voronov 家族从不廉价给予信任，一旦给出，他便相信那有意义。因为他们不是怪物，而是不同且危险的存在。
 **关键词**：trust cheaply / meant something / not monsters / dangerous
 **为什么这样写**：先给信任以道德重量，再避免把家族简单写成怪物；“different”与“dangerous”并置，保留理解与戒备，省略号则连接他留下的理由与判断。

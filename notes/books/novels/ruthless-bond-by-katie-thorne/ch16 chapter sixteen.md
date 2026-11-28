@@ -20,13 +20,13 @@ modified: "2026-11-28"
 **为什么这样写**：“orbiting”与“choreography”把疏远写成需要双方配合的复杂舞蹈，“close enough... far enough”则精确描述渴望与否认的共存。
 **读者视角提示**：他们越努力表现得正常，越暴露出正常已经需要被共同表演。
 
-> **原句 2:** "“The change order on the rebar spec doesn’t match the revised engineering report,” I say. “The report calls for number eight bar at sixteen-inch spacing, but the change order your subcontractor submitted is billing for number six at twelve-inch.”"
+> **原句 2:** "“The change order on the rebar spec doesn’t match the revised engineering report,” I say. “The report calls for number eight bar at sixteen-inch spacing, but the change order your subcontractor submitted is billing for number six at twelve-inch."
 **中文理解**：Sophia 指出，钢筋规格变更单与修订工程报告不符：报告要求八号钢筋、十六英寸间距，分包商却按六号钢筋、十二英寸间距报价。
 **关键词**：change order / rebar spec / number eight / number six
 **为什么这样写**：两组精确规格并置，让欺诈不靠情绪指认，而靠可核对的技术差异；“billing for”则把错误直接落到金钱后果上。
 **读者视角提示**：她的专业不是发现“有问题”，而是指出问题发生在哪一个尺寸与金额上。
 
-> **原句 3:** "“Reconciling accounts is what you told Patricia to keep me busy with. Variance analysis is what I do when I’m actually working.” … “I’ve been doing the work that needed doing.”"
+> **原句 3:** "“Reconciling accounts is what you told Patricia to keep me busy with. Variance analysis is what I do when I’m actually working.” … “I’ve been doing the work that needed doing."
 **中文理解**：Sophia 说，Dominic 让 Patricia 用核对账户把自己喂忙；真正的差异分析才是她实际做的工作。她一直在做需要有人做的工作。
 **关键词**：Reconciling accounts / Variance analysis / work that needed doing
 **为什么这样写**：两个会计术语把“打杂”与“分析”明确分开，省略号模拟她从解释职责到直接顶撞的升级；“needed doing”把授权问题转成绩效问题。

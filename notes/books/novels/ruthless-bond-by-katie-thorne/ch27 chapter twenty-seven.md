@@ -38,17 +38,17 @@ modified: "2026-11-28"
 **为什么这样写**：四句把外部绑架归因于自己的隐瞒与放手，“Cause and effect”像审计结论般冷静，却无法减轻他的痛苦。
 **读者视角提示**：他尊重她的离开，却无法阻止别人利用这份离开伤害她。
 
-> **原句 5:** "If DeSanto has harmed her, if he has touched her, if there is a single bruise on her skin that I didn’t put there, there will not be enough left of him to identify."
-**中文理解**：如果 DeSanto 伤害 Sophia、碰过她，或她皮肤上有一处不是 Dominic 留下的淤青，他就不会被剩下到足以辨认。
-**关键词**：harmed her / touched her / single bruise / identify
-**为什么这样写**：三个“if”把报复条件逐步降低到任何轻微伤害，“not enough left... to identify”则以彻底消灭威胁收尾；占有语言与暴力承诺重叠。
-**读者视角提示**：这句话暴露 Dominic 已无法区分保护与所有，也无法把报复限制在必要范围内。
-
-> **原句 6:** "The bond is silent. The void where her heartbeat should be is the most terrifying thing I’ve ever felt, worse than any threat to the pack, worse than the federal investigation, worse than Viktor’s betrayal."
+> **原句 5:** "The bond is silent. The void where her heartbeat should be is the most terrifying thing I’ve ever felt, worse than any threat to the pack, worse than the federal investigation, worse than Viktor’s betrayal."
 **中文理解**：纽带静默。她心跳本该存在的空洞，是 Dominic 感受过最恐怖的事，比 pack 威胁、联邦调查与 Viktor 背叛都更可怕。
 **关键词**：bond is silent / void / heartbeat / most terrifying
 **为什么这样写**：三个“worse than”把组织危机逐一排到伴侣之后，“void”则把缺席写成占据整个身体的负形；恐惧不再来自声音，而来自没有声音。
 **读者视角提示**：他终于把 Sophia 放在 pack 之上，却是在可能失去她的瞬间才明白。
+
+> **原句 6:** "If DeSanto has harmed her, if he has touched her, if there is a single bruise on her skin that I didn’t put there, there will not be enough left of him to identify."
+**中文理解**：如果 DeSanto 伤害 Sophia、碰过她，或她皮肤上有一处不是 Dominic 留下的淤青，他就不会被剩下到足以辨认。
+**关键词**：harmed her / touched her / single bruise / identify
+**为什么这样写**：三个“if”把报复条件逐步降低到任何轻微伤害，“not enough left... to identify”则以彻底消灭威胁收尾；占有语言与暴力承诺重叠。
+**读者视角提示**：这句话暴露 Dominic 已无法区分保护与所有，也无法把报复限制在必要范围内。
 
 ## 本章词汇
 
