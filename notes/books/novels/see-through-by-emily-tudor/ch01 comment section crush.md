@@ -32,7 +32,7 @@ modified: "2026-11-28"
 > **原句 3:** "Few thousand." She turns around, hating when I bring up something she should feel accomplished about. I blame her parents for her unwillingness to celebrate her accomplishments. Not only have they been the opposite of supportive, but they're very vocal when it comes to Aubs celebrating any wins in the career she loves.
 
 - **中文理解**：离一百万订阅还差几千。Aubrey 一听 Dean 提起这件她本该自豪的事就转过身去，满心不情愿。Dean 把这份别扭归到她父母头上：他们不但从不支持，还总要高声泼冷水——不承认灵异调查是职业，也见不得她为热爱的事业庆祝成绩。
-- **关键词**：Few thousand / unwillingness to celebrate / ghost hunting a career
+- **关键词**：Few thousand / unwillingness to celebrate / the opposite of supportive
 - **为什么这样写**："Few thousand."两句词的轻描淡写，对上的却是百万订阅的门槛——她把自己的成绩缩到最小。"hating when I bring up"写出回避已成条件反射，而"I blame her parents"把矛头从她身上挪开：Dean 眼里的她不是矫情，是被否定出来的怯。"Aubs"这个昵称混在批评她父母的句子里，抱怨与心疼同时在场。
 - **读者视角提示**：这一段交代了 Aubrey 所有自我贬低的来路——家庭不给她庆祝的许可；后面 Dean 执意送礼物，就是在替她补上那声从未有人说的"恭喜"。
 
