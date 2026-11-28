@@ -1,0 +1,54 @@
+{
+  "chapter": "ch05",
+  "facts": [
+    {
+      "anchor": "Her first day was instructive. The reports came in throughout the afternoon, small updates from people I’ve positioned to watch her without being obvious about it. Patricia says she’s quiet, diligent, and asks precise questions.",
+      "start": 1023,
+      "end": 1251,
+      "fact": "多米尼克安排人暗中观察新分析师；帕特里夏报告，她在 first day 安静、勤勉，提问精准，相关动态在 throughout the afternoon 陆续送来。"
+    },
+    {
+      "anchor": "Gregor called me at three o’clock, his voice carefully neutral. “The new analyst flagged two vendor contracts in the Pilsen project,” he said. “She asked why the subcontractor registrations overlapped with the intermediary LLC.”",
+      "start": 1338,
+      "end": 1566,
+      "fact": "格雷戈尔在 three o’clock 致电多米尼克，报告新分析师在 Pilsen project 标出 two vendor contracts，并询问 subcontractor registrations 为何与 intermediary LLC 重叠。"
+    },
+    {
+      "anchor": "I told Gregor to note her questions and route them to me personally. Any concerns about financial structures go through the alpha’s desk, not the finance department’s.",
+      "start": 1853,
+      "end": 2020,
+      "fact": "多米尼克让格雷戈尔记录新分析师的问题并直接呈给自己，规定财务结构疑虑须经 alpha’s desk，而不是 finance department，以此把她的提问纳入自己掌控。"
+    },
+    {
+      "anchor": "“That putting a financial analyst inside our books is the single dumbest thing you’ve done in a century, and the only reason I can think of that you’d do it is that you’re thinking with something other than your brain.”",
+      "start": 2354,
+      "end": 2573,
+      "fact": "罗曼在电话中把多米尼克安排财务分析师进入账目称为 “the single dumbest thing you’ve done in a century”，并暗示他是用脑子以外的部位做决定。"
+    },
+    {
+      "anchor": "“She’s an asset,” I say. “She knows Marco’s network. She knows faces and routines. If Marco hid something, she’s our best chance of finding it before someone else does.”\n\n\n“Or she finds it first and hands it to the feds.”\n\n\n“That’s why Katya’s on her.”",
+      "start": 2883,
+      "end": 3135,
+      "fact": "多米尼克反驳罗曼，称新分析师是 asset，熟悉 Marco’s network 及面孔和日常，是查找 Marco 藏匿物的最佳人选；罗曼担心她先找到并交给 feds，多米尼克说明 Katya’s on her。"
+    },
+    {
+      "anchor": "I put the phone down and make myself sit at my desk and open the report my youngest brother, Lex, sent over this morning. Territory. The human crew that’s been encroaching on our South Side properties. They’re organized enough to be a nuisance and stupid enough to be dangerous, which is the worst combination. Smart enemies are predictable. Stupid ones get people killed.\n\n\nLex has been monitoring them for three weeks. A crew out of Cicero, running guns and low-grade narcotics through a network of corner stores. They’ve started pushing into neighborhoods we’ve controlled for decades, testing fences, seeing what gives. Two of our human associates have been approached. One was offered a partnership. One was threatened.",
+      "start": 3526,
+      "end": 4250,
+      "fact": "多米尼克最年轻的弟弟 Lex 在 this morning 送来报告：一伙人类正侵占 South Side properties。Lex 已监控 Cicero 来的一伙人 “three weeks”；他们通过 corner stores 网络运送枪支和 low-grade narcotics，并进入己方控制了 “decades” 的社区试探边界。“Two of our human associates” 被接触：“One” 获得合作提议，“One” 遭到威胁。"
+    },
+    {
+      "anchor": "Because I walked past her desk this afternoon. I didn’t plan it. My feet made the decision without consulting my brain, and I was on the thirty-eighth floor before I recognized what I was doing. I walked through the finance department on the pretense of checking a project timeline with Patricia, and I passed within three feet of her desk, and my hand brushed her arm as I went by.\n\n\nIt wasn’t an accident. My body is incapable of being near her and not reaching for her. The touch lasted less than a second. My fingers against the bare skin below her sleeve, a contact so brief that anyone watching would have seen nothing.\n\n\nShe looked up. Her lips parted. I saw the flush start at the base of her throat and climb, and I smelled the shift in her scent, the warm deepening that told me her body was responding to the contact in ways she didn’t understand and couldn’t control.\n\n\nI kept walking. I didn’t look back.",
+      "start": 7085,
+      "end": 8002,
+      "fact": "多米尼克在 this afternoon 无计划地走到 “the thirty-eighth floor”，借与 Patricia 核对 project timeline 穿过 finance department，在距她桌子 “within three feet” 时经过，手擦过她的手臂；接触持续 “less than a second”。她抬头、唇分，脖颈泛红，气味也发生变化；他继续走且没有回头。"
+    },
+    {
+      "anchor": "I leave the office at eight. In the elevator, her scent is fading but still present, a trace of where she stood this morning and this evening, a map of her movements written in the air. I breathe it in one more time before the doors open to the garage.\n\n\nThursday. Pack meeting. Territory. Business.\n\n\nI can do this. I’ve been doing this for decades. One human woman with dark eyes and her father’s secrets is not going to be the thing that breaks me.\n\n\nI get in my car and drive home and tell myself that lie all the way there.",
+      "start": 8282,
+      "end": 8810,
+      "fact": "多米尼克在 eight 离开办公室，在电梯里最后嗅到她在 this morning 和 this evening 留下的 scent，随后走到 garage。当天是 Thursday，他要参加 pack meeting 处理 territory 和 business；他上车回家，一路告诉自己 “One human woman with dark eyes and her father’s secrets” 不会击垮自己，并承认这是 lie。"
+    }
+  ],
+  "turning_point": "第7条：多米尼克走过新分析师桌旁时触碰她的手臂，并察觉她的身体会不由自主地向自己靠近；随后他把 bond 视为武器，且不确定是谁在掌握它。"
+}

@@ -32,13 +32,25 @@ modified: "2026-11-28"
 **为什么这样写**：Roman 用“single dumbest”把专业分歧升级为对 alpha 判断力的全面否定；“brain”则直接点出 Dominic 的欲望与统治身份冲突。
 **读者视角提示**：Roman 的愤怒不只是担心泄密，也是在争夺“谁更有资格定义 alpha 该做什么”的位置。
 
-> **原句 4:** "She looked up. Her lips parted. I saw the flush start at the base of her throat and climb, and I smelled the shift in her scent, the warm deepening that told me her body was responding to the contact in ways she didn’t understand and couldn’t control."
+> **原句 4:** "“She’s an asset,” I say. “She knows Marco’s network. She knows faces and routines. If Marco hid something, she’s our best chance of finding it before someone else does.” … “Or she finds it first and hands it to the feds.” … “That’s why Katya’s on her.”"
+**中文理解**：Dominic 把 Sophia 称为资产，强调她熟悉 Marco 的关系网与家族面孔；Roman 担心她先找到秘密并交给联邦，Dominic 回答 Katya 正在监视她。
+**关键词**：asset / Marco’s network / feds / Katya’s on her
+**为什么这样写**：`asset` 把人压缩成可用工具，Roman 的 `feds` 立即补上背叛风险，而 `Katya’s on her` 暴露所谓保护其实就是持续监控。
+**读者视角提示**：Sophia 越有价值，家族越有理由同时利用她、防范她和控制她。
+
+> **原句 5:** "I walked through the finance department on the pretense of checking a project timeline with Patricia, and I passed within three feet of her desk, and my hand brushed her arm as I went by. … It wasn’t an accident."
+**中文理解**：Dominic 借核对项目时间线的借口穿过财务部，在距 Sophia 的桌子三英尺时用手擦过她的手臂；他明确承认这不是意外。
+**关键词**：pretense / three feet / hand brushed / wasn’t an accident
+**为什么这样写**：工作借口与精确距离把接触包装成顺便，结尾的 `wasn’t an accident` 又亲手撕掉包装；主动越界因此不能被解释成纯偶然。
+**读者视角提示**：他的身体先于意识行动，但他仍知道自己在越界，也仍选择继续。
+
+> **原句 6:** "She looked up. Her lips parted. I saw the flush start at the base of her throat and climb, and I smelled the shift in her scent, the warm deepening that told me her body was responding to the contact in ways she didn’t understand and couldn’t control."
 **中文理解**：Sophia 抬头，双唇微张。Dominic 看见红晕从她喉底升起，也闻到她气味的变化，温暖而加深；她的身体正以她无法理解、无法控制的方式回应接触。
 **关键词**：looked up / lips parted / flush / scent
-**为什么这样写**：三个短句先定格她的反应，再让视觉与嗅觉共同确认；“didn’t understand and couldn’t control”把吸引写成发生在双方意志之外的证据。
-**读者视角提示**：这次接触不足一秒，却同时给 Dominic 带来权力快感与失控证据。
+**为什么这样写**：三个短句先定格她的反应，再让视觉与嗅觉共同确认；“didn’t understand and couldn’t control”把吸引写成 Sophia 尚未理解的身体反应，但 Dominic 的主动越界责任并不因此消失。
+**读者视角提示**：这次接触同时给 Dominic 带来权力快感与失控证据，而 Sophia 只感到身体先于意识作出回应。
 
-> **原句 5:** "One human woman with dark eyes and her father’s secrets is not going to be the thing that breaks me. … I get in my car and drive home and tell myself that lie all the way there."
+> **原句 7:** "One human woman with dark eyes and her father’s secrets is not going to be the thing that breaks me. … I get in my car and drive home and tell myself that lie all the way there."
 **中文理解**：一个有着深色眼睛和父亲秘密的人类女人，不会成为击垮 Dominic 的东西。他上车回家，一路上反复告诉自己这个谎话。
 **关键词**：human woman / dark eyes / breaks me / lie
 **为什么这样写**：前一句是自我命令，后一句却亲手命名为“lie”；省略号模拟他从办公室到车库再回家的空间转移，也暴露言语无法覆盖身体记忆。
