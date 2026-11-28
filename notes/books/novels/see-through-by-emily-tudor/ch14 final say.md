@@ -41,7 +41,7 @@ modified: "2026-11-28"
 - **中文理解**：她说我要你拥有最终决定权。问在哪方面——如果我开始陷得太深，我要你当机立断把大家撤离，把我撤离：不惜代价，好吗？在那里面一旦出事，我不可能做出理性判断；我相信你会把我们带出去。
 - **关键词**：the final say / the executive decision / pull us out
 - **为什么这样写**："final say"是 ch09 veto 权的升级版——上次是授权拦截，这次是预签撤离令；"I'm not going to be able to make rational decisions"是她给自己的清醒评估：情绪在这个房子里会压过判断。把刹车交出去，恰恰是她最勇敢的一步。
-- **读者视角提示**：对照 ch09 "这是我的频道我做主"——同一张嘴在本章交出指挥棒；成长不写在宣言里，写在权限的移交里。
+- **读者视角提示**：对照 ch09 她以"我的频道"名义推进危险计划的姿态——同一张嘴在本章交出指挥棒；成长不写在宣言里，写在权限的移交里。
 
 > **原句 5:** ""I won't." She nods. "That's why I want you to have the final say, because I'm not going to want to listen to you." … ""My girl is stubborn. I've known that for a long time." … "I'll carry you out of the house myself if I need to." … ""I'm counting on that." Her hand comes to my cheek. "Thank you for letting me do this. I know you think it's a bad idea, but it feels like something I have to do.""
 

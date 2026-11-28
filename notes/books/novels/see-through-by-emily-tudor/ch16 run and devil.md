@@ -27,14 +27,14 @@ modified: "2026-11-28"
 - **中文理解**：她说这就是他死去的地方，泪光在低光里闪动，手轻拍着地板：我想你。抱歉让我隔了这么久才回来。而后她把 journal 一路翻到第一页，盯了两秒，撕了下来。
 - **关键词**：This is where he died / I'm sorry it took me so long / rips it out
 - **为什么这样写**：对地板道歉比对哥哥道歉更疼——她歉疚的对象是空间本身：迟到的归来让房子也成了等待者；"rips it out"在安静的黑屋里一声脆响，是全卷最果断的动作——献祭开始，不给犹豫留帧。
-- **读者视角提示**：对照 ch12 "第一页是兄妹共同的第一篇"——撕下它等于把"我的"执照退还，换取"我们的"资格；这是她今晚交的头笔学费。
+- **读者视角提示**：对照本章原句 3 的记鬼之约（"Adrian and I decided we would keep track of the ghosts in it"）——撕下它等于把"我的"执照退还，换取"我们的"资格；这是她今晚交的头笔学费。
 
 > **原句 3:** "My parents got me this for Christmas one year. Adrian and I decided we would keep track of the ghosts in it. Whenever we heard something in this house, we wrote it down. This journal is the story of me and Adrian.""
 
 - **中文理解**：她解释：这是父母某年圣诞送的；Adrian 和她决定用它记鬼——这栋房子里听到什么就写下什么。这本 journal 就是她和 Adrian 的故事。
 - **关键词**：keep track of the ghosts / we wrote it down / the story of me and Adrian
 - **为什么这样写**：journal 的户口在此落定——它不是职业工具，是兄妹合同；"the story of me and Adrian"给全书道具定了性：所有后来的调查记录都是这本传记的续写。撕页的意义至此完整：把"传记的第一页"归还给"传记的主人"。
-- **读者视角提示**：对照 ch14 "第一页 will always be ours. Not just mine"——产权声明此刻兑现成撕页动作；这栋房子收到的不是礼物，是原始凭证。
+- **读者视角提示**：对照本章原句 3 的产权陈述（"This journal is the story of me and Adrian"）——产权声明此刻兑现成撕页动作；这栋房子收到的不是礼物，是原始凭证。
 
 > **原句 4:** ""So this is my brother's old room. He used to bang on the walls like crazy and drive me nuts at night, but then he always pretended it wasn't him. Typical brother stuff, as usual." … "Bang!" … ""Woah," Cooper says as he swings the camera towards the sound. I can see his hands shaking a little bit already. "Did you guys hear that?"""
 

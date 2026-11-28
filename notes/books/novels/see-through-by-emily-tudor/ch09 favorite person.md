@@ -55,7 +55,7 @@ modified: "2026-11-28"
 - **中文理解**：他重提约定：你授权过我一票否决，还记得吗？你说不会让自己置身险境——那医院里主动挑衅算什么？我管这叫危险，Aubs。你正站在悬崖边上，快把我吓死了。
 - **关键词**：permission to veto / provoking whatever was in that hospital / teetering on the edge
 - **为什么这样写**：他把两人关系搬出原始合同——veto 权、安全承诺、provoking 的旧账三件套同时呈堂；"teetering on the edge"一语双关：既是她行为上的冒险升级，也是她心理上向自毁滑落。这番话不再是搭档提醒，是家属警告。
-- **读者视角提示**：veto 约定是本章给全书立的新规则——以后每次他说"我否决"，都是这份合同的执行；而她每次说"这是我的频道"，都是对合同的修订动议。
+- **读者视角提示**：veto 约定是本章给全书立的新规则——以后每次他说"我否决"，都是这份合同的执行；而她每一次以"我的频道"名义推进危险计划，都是对合同的修订动议。
 
 > **原句 7:** "I was born three minutes before him; I was supposed to be his protector, and ever since he died, I've wondered if it was truly an accident or if something more malevolent was at play."
 

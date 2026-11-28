@@ -90,7 +90,7 @@ modified: "2026-11-28"
 - **中文理解**：他摊牌：刚那句"回家吧"其实是求同居——我想每天醒来看到你、想你的粉发落满我们的枕头、想看你在恐怖片把鬼与恶魔搞混时纠正它们。这是你想要的生活吗？她跳进他怀里；又打趣他的公寓需要"女人的手感"，他纠正：是你的手感——我爱你，baby。
 - **关键词**：asking you to move in with me / your pink hair all over our pillows / Your touch. I love you, baby.
 - **为什么这样写**：求婚级台词用三张日常清单替代戒指——枕头上的粉发、纠正恐怖片的唠叨，全是"和你过日子"的具象化；"our pillows"的 our 是本章最重的字：从"他家/她家"正式并为"家"。她的"woman's touch"被他改写成"your touch"——他连收编都拒绝平庸版本。
-- **读者视角提示**：对照 ch11 "I wish this was our home"——那个愿望在本章兑现；他的"那天问"与今天的"这问"相隔九章，问了同一个家。
+- **读者视角提示**：对照 ch07 "I wish this was our home"——那个愿望在本章兑现；他的"那天问"与今天的"这问"相隔九章，问了同一个家。
 
 > **原句 12:** "Life looks nothing like how I thought it would, but I'm starting to learn that's not a bad thing. Despite all the horror I've seen, this moment is a bright spot, one that will lead me out of the darkness whenever it decides to cover me again. … "I may have some ghosts in my past, and I will carry those with me throughout this next chapter. But every ghost is a story waiting to be heard—you just have to make sure you're listening.""
 

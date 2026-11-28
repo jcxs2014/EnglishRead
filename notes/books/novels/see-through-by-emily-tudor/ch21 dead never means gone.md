@@ -27,7 +27,7 @@ modified: "2026-11-28"
 - **中文理解**：上次调查之后两人都想明白了：不能再每几周这样耗一次——鬼会跟回家。往后她减少实地调查，把重心放到"这些地方为什么闹鬼"上；频道改成坐播播客，访谈都约上了几档。调查还在做，只是比从前少。
 - **关键词**：ghosts can follow you home / the reasons why these places can become haunted / a sit down podcast format
 - **为什么这样写**：转型以"代价核算"开场——老宅的灼伤、起火与跟回家的东西，给"少跑现场"盖了章；"why these places become haunted"把她的猎奇升级为探究，猎人与讲述者的身份就此换挡。Dean 的复述视角说明这是共识而非妥协。
-- **读者视角提示**：对照 ch19 "For a while...not forever"——本章给出休耕的具体方案；"still investigating, just less"是全书给灵异题材的退场姿势：不封麦，换台。
+- **读者视角提示**：对照 ch19 "life is full of unknowns you might never have the answer to"的休耕决定——本章给出休耕的具体方案；"still investigating, just less"是全书给灵异题材的退场姿势：不封麦，换台。
 
 > **原句 3:** "Even on the days when the storms get in the way, she'll be the one pulling me out, because that's what we do for one another. Everything I've ever believed in is because of her. She is my belief. My savior. My everything. She's pulled me out of the darkness more times than I can count, and I'm so fucking grateful I get to love her forever."
 
@@ -48,7 +48,7 @@ modified: "2026-11-28"
 - **中文理解**：她与最爱的播客之一的主播 Lex 对谈——发出邀请时根本没想到会收到回复，而 Lex 是第一个回她的人；开录前她追星附体，聊起对方的书大概把自己都尬到了。
 - **关键词**：talking with Lex / the very first person to respond / a true fangirl moment
 - **为什么这样写**：转型的第一批果实被写成粉丝圆梦记——她从"听播客的人"变成"被听的人"，身份对调只用一通邮件；"first person to respond"与哥哥"第一个搭档"形成镜像：她的职业生涯永远记得每个"第一次"。追星的失态是终章难得的松弛感。
-- **读者视角提示**：对照 ch13 "found footage horror movie"的频道旧貌——新格式的第一支视频是与作家对坐聊天；从凶宅到书房，她的镜头终于开了灯。
+- **读者视角提示**：对照 ch18 "found footage horror movie"的频道旧貌——新格式的第一支视频是与作家对坐聊天；从凶宅到书房，她的镜头终于开了灯。
 
 > **原句 6:** "There's a REM pod going off on my desk. I haven't turned that thing on since I moved into Dean's place. Hell, it hasn't even been used since our last investigation at my old house. There's no logical reason why this thing should even be lighting up as much as it is. … ""Adrian?" I say to the room, and it stops. "Is that you?"""
 
