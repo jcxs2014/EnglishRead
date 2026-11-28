@@ -1,0 +1,54 @@
+{
+  "chapter": "ch06",
+  "facts": [
+    {
+      "anchor": "I’ve been working on the notebook every night for two weeks.\n\n\nThe cipher isn’t hard, not once you know the key. My father taught it to me as a substitution game: shift each letter by a rotating count, three forward, then two back, then five forward, repeating. A child’s puzzle. But he layered it, running the substitution twice on certain pages and adding a secondary shift on dates and dollar amounts. It took me three nights to figure out the double layer, and another two to crack the date encoding.\n\n\nNow I can read it almost as fast as English, and I wish I couldn’t.",
+      "fact": "Sophia 已连续 two weeks 每晚研读父亲的笔记本；父亲教过她轮换移位密码，她花 three nights 破解双重替换层，又花 another two 破解日期编码，如今几乎能像读英文一样读它。",
+      "start": 30,
+      "end": 604
+    },
+    {
+      "anchor": "The notebook spans fourteen months. The first half is financial. My father documented money flowing through the Voronov organization like a forensic auditor, which is ironic because that’s apparently a genetic trait. He tracked payments to vendors I now recognize from the company files on my desk at work, noting amounts, dates, routing numbers, and the names of intermediary LLCs.",
+      "fact": "Sophia 的父亲记录了 fourteen months 的财务往来，追踪流向 Voronov organization 供应商的付款、日期、路由号和中间 LLC 名称；Sophia 现在能在自己工作场所的公司文件里认出这些供应商。",
+      "start": 607,
+      "end": 989
+    },
+    {
+      "anchor": "My father was watching the Voronov inner circle. Not their money. Them. Their bodies, their movements, their behaviors. He wrote about meetings that ran until midnight and then the principals vanished for hours, returning with dirt under their nails and a wildness in their eyes that he found difficult to describe. He wrote about a night when he arrived early to open the restaurant and found the back door ajar, the alley behind it marked with gouges in the asphalt that looked like claw marks. He wrote about Dominic Voronov catching a glass that fell from a shelf with a speed that didn’t track with human reflexes.\n\n\n“He moved almost before it fell,” my father wrote. “Like he knew.”",
+      "fact": "Sophia 的父亲观察 Voronov 核心圈并写入笔记：他们开会直到 midnight，之后消失 hours；他还写道 Dominic Voronov 以不合人类反射的速度接住掉落的玻璃杯，像事先就知道它会掉。",
+      "start": 1529,
+      "end": 2217
+    },
+    {
+      "anchor": "I set the notebook down and look at the ceiling of my expensive, monitored apartment and think about the man whose office is one floor above me at work.\n\n\nTen days. Ten days of working in his building, breathing his air, and I am losing a fight I didn’t know I was in.\n\n\nIt started with the hallway. The first time he walked past my desk, his hand grazed my arm, and I felt the contact in places that I should not. A flush that started in my throat and spread downward. A pulse between my legs that came out of nowhere and left me gripping the edge of my desk like it was the only thing keeping me from sliding out of my chair.\n\n\nI told myself it was adrenaline. Proximity to danger. A stress response.\n\n\nThen it happened again. And again. He kept finding reasons to be near me. Walking through the finance department, stopping to ask Patricia a question while standing close enough to my desk that I could feel the heat radiating off his body. Holding the elevator door for me with his hand inches from my waist. Handing me a coffee one morning, his fingers overlapping mine on the cup, and the contact lasted two full seconds and I thought about those two seconds for the rest of the day.",
+      "fact": "Dominic 的办公室在 Sophia 工作场所上一层；她在那里工作 Ten days，他从身旁走过时轻擦她的手臂，之后多次借故靠近。某天早上他递咖啡给她，手指在杯子上交叠 two full seconds，Sophia 当天余下时间一直想着这两秒。",
+      "start": 2220,
+      "end": 3410
+    },
+    {
+      "anchor": "“My father,” I say. “What was he like? At work, I mean. When he was with the Voronovs.”\n\n\nKatya doesn’t break stride. “Careful.”\n\n\n“Careful how?”\n\n\n“Careful like a man who understood what he was close to and respected the distance.”\n\n\n“But he stopped respecting it. Didn’t he?”\n\n\nShe looks at me. The sympathy is still there but the warning is louder now, sitting in the lines around her mouth and the steadiness of her gaze.\n\n\n“Sophia. There are questions I can’t answer. Not won’t. Can’t.”\n\n\n“Because he told you not to?”\n\n\n“Because some things aren’t mine to tell. And because the people who do tell them need to be the ones who decide when.”\n\n\nI want to push harder. I want to grab her by the shoulders and ask her what happened to my father and why his notebook reads like the diary of a man who discovered something impossible. But Katya is the closest thing I have to a friend in this building, and I can feel the edge of what she’s willing to give me, and pushing past it will cost me the only alliance I’ve built.\n\n\n“Okay,” I say.\n\n\nShe nods once. We walk back in silence.",
+      "fact": "Sophia 向 Katya 追问父亲与 Voronovs 共事时的情况；Katya 提醒她小心，并说有些问题自己不能回答。因 Katya 是 Sophia 在这栋楼里最接近朋友的人，Sophia 不愿破坏这段联盟，于是停止追问，两人沉默走回去。",
+      "start": 4353,
+      "end": 5434
+    },
+    {
+      "anchor": "That night, I decode another page of the notebook. It’s a single entry, longer than the others, written in my father’s most careful hand. The letters are small and even, each one placed with deliberation.\n\n\n“Something is wrong with these people. I’ve been watching for months and I can’t explain what I see. How they move. The way they communicate without speaking, turning toward each other in meetings like they’re hearing a frequency I can’t. The heat in them. V. runs 101.4 on an infrared thermometer I borrowed from the kitchen. That’s not a fever. That’s a baseline. Human baseline is 98.6. These people are not baseline.”",
+      "fact": "Sophia 当晚解开父亲的一页密码记录；父亲称已观察这些人 months，并用厨房借来的红外温度计测得 V. 为 101.4，对照 Human baseline 98.6，判定这些人不属于正常人类基线。",
+      "start": 5437,
+      "end": 6065
+    },
+    {
+      "anchor": "That night, I decode another page of the notebook. It’s a single entry, longer than the others, written in my father’s most careful hand. The letters are small and even, each one placed with deliberation.\n\n\n“Something is wrong with these people. I’ve been watching for months and I can’t explain what I see. How they move. The way they communicate without speaking, turning toward each other in meetings like they’re hearing a frequency I can’t. The heat in them. V. runs 101.4 on an infrared thermometer I borrowed from the kitchen. That’s not a fever. That’s a baseline. Human baseline is 98.6. These people are not baseline.”\n\n\n“I need to understand what they are. Not to use against them. Because I’ve spent fifteen years working alongside a family I thought I knew, and I’m starting to realize I don’t know the first thing about them.”",
+      "fact": "Sophia 读到父亲的另一段自述：他已与这家人共事 fifteen years，如今想理解他们究竟是什么，而不是利用他们，并意识到自己其实不了解这家人。",
+      "start": 5437,
+      "end": 6277
+    },
+    {
+      "anchor": "I need to review your father’s financial records. My office, 9 PM.\n\n\nNo name. No signature. He doesn’t need one.\n\n\nI look at the clock. 8:47.\n\n\nI change my shirt, brush my teeth, and tell myself I’m going because he’s technically my employer and this is a work meeting and the fact that I can hear my pulse pounding in my ears has nothing to do with anything except professional obligation.",
+      "fact": "Sophia 在 8:47 收到无署名短信，要她于 9 PM 到自己办公室复核父亲的财务记录；她换衬衫、刷牙并准备赴约，把理由说成对方是雇主、这是工作会议。",
+      "start": 6892,
+      "end": 7282
+    }
+  ],
+  "turning_point": "第8条：Sophia 在 8:47 收到无署名短信，被要求于 9 PM 到办公室复核父亲的财务记录，随即换衣、刷牙并准备赴约；行动由独自研读记录转向回应召见。"
+}

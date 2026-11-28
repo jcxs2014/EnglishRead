@@ -32,17 +32,41 @@ modified: "2026-11-28"
 **为什么这样写**：句子从轻微接触一路下行到明确身体反应，“should not”暴露她的道德警报；“gripping the edge”把失控写成必须抓住外物才能维持坐姿。
 **读者视角提示**：她越清楚这笔债与危险，身体越不服从理性划出的界限。
 
-> **原句 4:** "I want to push harder. I want to grab her by the shoulders and ask her what happened to my father and why his notebook reads like the diary of a man who discovered something impossible. But Katya is the closest thing I have to a friend in this building, and I can feel the edge of what she’s willing to give me, and pushing past it will cost me the only alliance I’ve built."
+> **原句 4:** "Then it happened again. And again. He kept finding reasons to be near me. … Handing me a coffee one morning, his fingers overlapping mine on the cup, and the contact lasted two full seconds and I thought about those two seconds for the rest of the day."
+**中文理解**：Dominic 一再找理由靠近 Sophia。某天早上递咖啡时，他的手指与她在杯子上交叠，接触持续整整两秒，而她在当天余下时间里一直想着这两秒。
+**关键词**：happened again / reasons / coffee / two full seconds
+**为什么这样写**：`again and again` 把一次擦碰改成持续模式，`reasons` 暴露接近并非偶然；两秒接触与整天思念的长度反差，显示身体记忆远超接触本身。
+**读者视角提示**：她可以用“肾上腺素”解释一次，却越来越难用工作关系解释反复发生的设计。
+
+> **原句 5:** "“Careful like a man who understood what he was close to and respected the distance.” … “Sophia. There are questions I can’t answer. Not won’t. Can’t.” … “Because some things aren’t mine to tell."
+**中文理解**：Katya 说 Marco 明白自己接近什么，并保持距离；她又告诉 Sophia，有些问题不是不愿回答，而是不能回答，因为真相不属于她，也不由她决定何时说出。
+**关键词**：Careful / can’t answer / aren’t mine to tell
+**为什么这样写**：`Not won’t. Can’t.` 把回避从个人意愿改成制度边界；`aren’t mine to tell` 则说明信息控制由家族权力分配，而非 Katya 一人决定。
+**读者视角提示**：Sophia 面对的不是一个拒绝帮助的朋友，而是一整套规定谁能说、何时说的保密结构。
+
+> **原句 6:** "I want to push harder. I want to grab her by the shoulders and ask her what happened to my father and why his notebook reads like the diary of a man who discovered something impossible. But Katya is the closest thing I have to a friend in this building, and I can feel the edge of what she’s willing to give me, and pushing past it will cost me the only alliance I’ve built."
 **中文理解**：Sophia 想继续逼问，想抓住 Katya 的肩膀，问父亲究竟遭遇什么，为什么他的笔记像发现不可能之事的人的日记。但 Katya 是她在楼里最接近朋友的人，越过她愿意给予的边界会毁掉唯一建立的联盟。
 **关键词**：push harder / grab her / impossible / alliance
 **为什么这样写**：“grab her by the shoulders”把调查焦虑写成暴力冲动，随后又用“only alliance”刹住；对真相的渴求与对孤立无援的恐惧在同一段里拉扯。
 **读者视角提示**：Sophia 不是没有攻击性，而是开始学会为关系克制攻击性。
 
-> **原句 5:** "“I need to understand what they are. Not to use against them. Because I’ve spent fifteen years working alongside a family I thought I knew, and I’m starting to realize I don’t know the first thing about them.”"
+> **原句 7:** "V. runs 101.4 on an infrared thermometer I borrowed from the kitchen. That’s not a fever. That’s a baseline. Human baseline is 98.6. These people are not baseline.”"
+**中文理解**：Marco 用借来的红外温度计测得 V. 的体温为 101.4；那不是发烧，而是基线。人类基线是 98.6，因此这些人不属于正常人类基线。
+**关键词**：101.4 / infrared thermometer / baseline / 98.6
+**为什么这样写**：精确数字把“异常感”变成可复测的生理证据；`not a fever` 排除最常见误解，`not baseline` 则把观察从行为异常推进到物种差异。
+**读者视角提示**：父亲不再只是记录狼人“看起来不同”，而是在用测量结果定义他们不是人类。
+
+> **原句 8:** "“I need to understand what they are. Not to use against them. Because I’ve spent fifteen years working alongside a family I thought I knew, and I’m starting to realize I don’t know the first thing about them.”"
 **中文理解**：Marco 写道，他需要理解这些人是什么，而不是用发现对付他们；他与一个自以为熟悉的家族共事十五年，如今才发现自己对他们一无所知。
 **关键词**：understand / not to use / fifteen years / first thing
 **为什么这样写**：“Not to use against them”主动排除功利动机，把父亲的调查定义为认知需求；“fifteen years”与“first thing”形成巨大反差，显示熟悉感曾长期遮蔽真相。
 **读者视角提示**：父亲追求的不是武器，而是一个能解释十五年日常经验的说法。
+
+> **原句 9:** "I need to review your father’s financial records. My office, 9 PM. … I look at the clock. 8:47. … I change my shirt, brush my teeth, and tell myself I’m going because he’s technically my employer and this is a work meeting and the fact that I can hear my pulse pounding in my ears has nothing to do with anything except professional obligation."
+**中文理解**：Sophia 在晚上 8:47 收到无署名短信，要她 9 点到 Dominic 办公室复核父亲的财务记录。她换衬衫、刷牙，把赴约解释成雇主要求的工作会议，却听见自己脉搏在耳边轰鸣。
+**关键词**：financial records / 9 PM / 8:47 / professional obligation
+**为什么这样写**：两个精确时间把临时召唤变成倒计时；换衣、刷牙是亲密赴约的准备动作，与“专业义务”的自我辩解形成反差。
+**读者视角提示**：她知道自己被召唤，却已经无法把身体紧张完全归因于工作。
 
 ## 本章词汇
 
