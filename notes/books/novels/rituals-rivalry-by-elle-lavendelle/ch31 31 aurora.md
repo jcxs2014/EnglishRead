@@ -8,9 +8,9 @@ modified: "2026-11-29"
 ## 本章导航
 
 - **一句话概括**：Aurora 和 Sterling 在家后院扫落叶，她假装接电话、被他 tackle 进叶堆；她心里承认正在爱上他，却因 everything temporary、Dad gone、magic too、害怕失去而不能说，只吻他鼻尖；母亲说他们 cute together、love worth it；在 café not-date，她告诉他 house dream 给自己的名字 `Wendy`，他惊恐、摇晃并说只是 dream，选择转回 TV `Cooper`。
-- **情感弧线位置**：从后院 closeness 与 `something` 恐惧，经过 `This is the moment / I can't`，到母亲 affirmation 与家庭过去，最后被 `Wendy` 打断。
+- **情感弧线位置**：从后院 closeness 与 `something` 恐惧，经过 `This is the moment` / `But I can’t`，到母亲 affirmation 与家庭过去，最后被 `Wendy` 打断。
 - **Tropes 兑现/反转**：family blessing + love at first sight + haunted house；反转是母亲确认她在变好，她却把开口的最佳时刻让给 nose kiss 和“That's all”。
-- **人物弧光**：她承认 `I'm starting to want it, too / barely admitted it to myself`，但仍担心失去、magic、家人与他离开；母亲的 `Love is always worth it` 没有让她立即说 `I love you`。
+- **人物弧光**：她承认 `I’m starting to want it, too` / `barely admitted it to myself`，但仍担心失去、magic、家人与他离开；母亲的 `Love is always worth it` 没有让她立即说 `I love you`。
 - **叙事手法**：第一人称现在时用 pretend phone、rake、leaves、family window、teacup、mother's hand、mirror、Even Leo、coffee、TV 与 house breeze。
 
 ## 精读

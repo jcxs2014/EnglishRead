@@ -7,8 +7,8 @@ modified: "2026-11-29"
 
 ## 本章导航
 
-- **一句话概括**：接下来几周 Sterling 与 Aurora 形成 easy rhythm，只 hook up 一次，却每晚交流、周末继续；她仍不敢告诉他自己的感受，说 `just friends` 已经没用，听见 Latra 后嫉妒并拖他进 bathroom，说 `I need you`；他亲吻她，仍说 `I need to know what we are / can’t keep doing this`，她说 `I’m yours`，最后听见 `Be my girlfriend, Aurora.`。
-- **情感弧线位置**：从轻松却不能告白，经过朋友消息 falling flat、嫉妒 Latra 和 bathroom `not supposed to be the plan`，最后成为 girlfriend。
+- **一句话概括**：接下来几周 Sterling 与 Aurora 形成 easy rhythm，只 hook up 一次，却每晚交流、周末继续；她仍不敢告诉他自己的感受，说 `just friends` 已经没用，听见 Latra 后嫉妒并拖他进 bathroom，说 `I need you`；他亲吻她，仍说 `I need to know what we are`、`I can’t keep doing this`，她说 `I’m yours`，最后听见 `Be my girlfriend, Aurora.`。
+- **情感弧线位置**：从轻松却不能告白，经过朋友消息 falling flat、嫉妒 Latra 和 bathroom `This wasn’t supposed to be the plan`，最后成为 girlfriend。
 - **Tropes 兑现/反转**：friends-with-benefits + friends-to-girlfriend + jealousy + demon rival；反转是 she pushes him away 但现在反而 run to him，he says `not quite that`，她才能说 `ask me`。
 - **人物弧光**：她开始想 `try love`、以母亲 `love is worth it` 稳住自己，但仍用 `just friends` 掩饰；最后不再问 `Is that what you've been waiting to hear`，只说 `I guess I can do that`。
 - **叙事手法**：第一人称现在时用 coworker、glasses、friend group、girl code、Latra、jewelry-less bathroom、wall、mother’s promises；本精读不复制露骨细节。
@@ -48,12 +48,12 @@ modified: "2026-11-29"
 - **中文理解**：“我需要你。”我低声说，双手贴他胸口，把他按在墙上。“拜托。”
 - **关键词**：I need you / pressing my hands against his chest / pinning him to the wall
 - **为什么这样写**：语言从 `I wanted to talk to him` 变成 `I need you`，动作升级到 wall； `Please.` 不再是 bathroom joke，而是真实请求。
-- **读者视角提示**：她说 `not supposed to be the plan / fighting...losing badly`， `same thing...run from...run to` 把恐惧和渴望并列，不把 `pinning` 写成独立同意。
+- **读者视角提示**：她说 `This wasn’t supposed to be the plan`、`fighting the urge to stake my claim—and I’m losing that fight`，把恐惧和渴望并列，不把 `pinning` 写成独立同意。
 
 > **原句 6:** "“I need to know what we are,” he says. “I can’t keep doing this.”"
 
 - **中文理解**：“我需要知道我们是什么。”他说。“我不能继续这样下去。”
-- **关键词**：I need to know what we are / can’t keep doing this
+- **关键词**：I need to know what we are / I can’t keep doing this
 - **为什么这样写**： `what we are` 不说 `girlfriend`， `can’t keep doing this` 又否定持续亲密；下一句 `I'm yours` 回答他想要的之外，还需要 `Not quite that`。
 - **读者视角提示**：她接着说 `I haven't been with anyone else since we kissed in my kitchen`，但他回答 `No. Not quite that.`，性行为排他不等于关系定义。
 
