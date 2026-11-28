@@ -1,0 +1,55 @@
+{
+ "book": "see-through-by-emily-tudor",
+ "chapter": "ch09",
+ "text": "notes/books/novels/see-through-by-emily-tudor/text/ch09_chapter_9.txt",
+ "facts": [
+  {
+   "fact": "Aubrey 强撑过宽的笑容掩饰紧张，提议两人的灵探行动再停 another week 再复出",
+   "anchor": "Aubrey is smiling so wide",
+   "start": 99,
+   "end": 124
+  },
+  {
+   "fact": "Dean 绕过岛台捧住 Aubrey 安抚，说自己只是晕眩小发作、Cooper 还让他进扫描仪复查过；Aubrey 坦承那天以为他要死了、是她叫的救护车",
+   "anchor": "I slide around the island counter",
+   "start": 1844,
+   "end": 1877
+  },
+  {
+   "fact": "Dean 把 ghost 讲成记忆与秘密、自认被童年风暴缠身（风暴吞没他后是父母找到他），Aubrey 听得落泪，心里想着哥哥 Adrian 和如影随形的父母",
+   "anchor": "A single tear falls from her eye",
+   "start": 3684,
+   "end": 3716
+  },
+  {
+   "fact": "Aubrey 支吾着提出想调查童年老宅，Dean 一眼看穿并当场否决；老宅因父母拒绝出售一直空置（Dean 误称 Grand View，她纠正为 Grand Mountain）",
+   "anchor": "His eyes practically bulge out of his head",
+   "start": 5151,
+   "end": 5193
+  },
+  {
+   "fact": "Adrian 是 Aubrey 的双胞胎弟弟，她仅早出生 three minutes、自认该是他的保护者，至今怀疑他的死不是意外而是恶灵作祟",
+   "anchor": "I was born three minutes before him",
+   "start": 8347,
+   "end": 8382
+  },
+  {
+   "fact": "Aubrey 承认几周前在医院是她故意挑衅灵体，说明仍在自责；Dean 搬出她开工时承诺不涉险、并保留否决权劝阻",
+   "anchor": "I did provoke those spirits",
+   "start": 8238,
+   "end": 8265
+  },
+  {
+   "fact": "Dean 抚着 Aubrey 下颌承认从见面起就一直在调情、还叫她 baby，求她把查老宅的想法搁置 a few days 再定",
+   "anchor": "his fingers trailing along my jaw",
+   "start": 9770,
+   "end": 9803
+  },
+  {
+   "fact": "Aubrey 告辞后心里认下 Dean Atwater 也是自己世上最爱之人；此前 Dean 说接下来 two days 都在上班、有事随时打电话",
+   "anchor": "Dean Atwater is my favorite person",
+   "start": 12040,
+   "end": 12074
+  }
+ ]
+}
