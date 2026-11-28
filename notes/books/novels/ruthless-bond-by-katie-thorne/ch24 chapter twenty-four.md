@@ -28,7 +28,7 @@ modified: "2026-11-28"
 
 > **原句 3:** "“How much do you know, Marco?” Not what do you suspect. Not what have you heard. How much do you know. The difference matters. … “You’ve put us all at risk.” … “Loyalty and knowledge are different currencies, Marco. You can spend one. The other spends you.”"
 **中文理解**：Viktor 不问 Marco 怀疑什么或听说什么，而问他知道多少；怀疑可以管理，知识是另一类东西。Marco 说出自己知道温度、速度和那个词后，Viktor 说他让所有人陷入危险，并指出忠诚与知识是不同货币：忠诚可以被花费，知识会反过来消耗人。
-**关键词**：How much do you know / suspicion / at risk / different currencies
+**关键词**：How much do you know / The difference matters / at risk / different currencies
 **为什么这样写**：追问句式把“怀疑”和“知识”划成两个危险等级；“spends you”把知识写成会消耗持有者的货币，为之后的监视与灭口提供冷酷逻辑。
 **读者视角提示**：Marco 并非因质疑被处理，而是因他掌握了可验证的知识。
 

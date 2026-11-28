@@ -1,0 +1,269 @@
+{
+  "chapter": 25,
+  "verdict": "ok",
+  "quotes": [
+    {
+      "no": 1,
+      "segments": [
+        {
+          "text": "Three words on my phone.",
+          "ok": true,
+          "pos": 39
+        },
+        {
+          "text": "Come home. Now.",
+          "ok": true,
+          "pos": 66
+        },
+        {
+          "text": "The bond has been sending me signals for the last hour, a rising tide of distress and fury that I felt building while I was in a meeting about the Henderson project.",
+          "ok": true,
+          "pos": 84
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "segments": [
+        {
+          "text": "“Viktor killed my father.”",
+          "ok": true,
+          "pos": 1257
+        },
+        {
+          "text": "“I think he did.”",
+          "ok": true,
+          "pos": 1667
+        },
+        {
+          "text": "“I’ve suspected Viktor was involved in your father’s death. I didn’t know how or why. And I didn’t have proof.”",
+          "ok": true,
+          "pos": 1726
+        },
+        {
+          "text": "“Why?”",
+          "ok": true,
+          "pos": 1912
+        },
+        {
+          "text": "“Because I knew there was a chance the answer would cost me you.”",
+          "ok": true,
+          "pos": 1921
+        },
+        {
+          "text": "“How long?”",
+          "ok": true,
+          "pos": 2007
+        },
+        {
+          "text": "“Since before I marked you.”",
+          "ok": true,
+          "pos": 2057
+        },
+        {
+          "text": "“Did you know what this would do?”",
+          "ok": true,
+          "pos": 2173
+        },
+        {
+          "text": "“Yes.”",
+          "ok": true,
+          "pos": 1867
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "segments": [
+        {
+          "text": "“Tell me. Right now. Everything. What did the bite do? Why can I feel your heartbeat? Why do I ache when you’re not near me? Why is my desire for you so overwhelming that I can’t think clearly enough to trust my own judgment? Tell me what you did to me, Dominic. No more careful answers. No more strategic truth. All of it.”",
+          "ok": true,
+          "pos": 2508
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "segments": [
+        {
+          "text": "How it connected our nervous systems, our heartbeats, our emotional states. How it altered her biology in ways she hasn’t fully discovered yet. How it was done at the peak of orgasm, when her capacity to resist or refuse was at its absolute lowest.",
+          "ok": true,
+          "pos": 3324
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "segments": [
+        {
+          "text": "Her heartbeat, which I can hear with devastating clarity in wolf form, explodes into a sprint.",
+          "ok": true,
+          "pos": 5691
+        },
+        {
+          "text": "The fear in her scent is sudden and sharp and it hits me like a physical blow, because the wolf’s response to his mate’s fear is not calm assessment. It’s anguish.",
+          "ok": true,
+          "pos": 5786
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "segments": [
+        {
+          "text": "Her hand touches my fur.",
+          "ok": true,
+          "pos": 6673
+        },
+        {
+          "text": "The contact sends a shockwave through the bond. I feel it in both bodies, the wolf’s and the man’s, a surge of recognition so powerful that my legs nearly buckle.",
+          "ok": true,
+          "pos": 6700
+        },
+        {
+          "text": "“There you are,” she whispers.",
+          "ok": true,
+          "pos": 7142
+        },
+        {
+          "text": "“Shift back,” she says. “I’m not done.”",
+          "ok": true,
+          "pos": 7741
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "segments": [
+        {
+          "text": "“Do you regret claiming me?”",
+          "ok": true,
+          "pos": 8121
+        },
+        {
+          "text": "“No.”",
+          "ok": true,
+          "pos": 1904
+        },
+        {
+          "text": "“I won’t lie to make this easier, Sophia.”",
+          "ok": true,
+          "pos": 8224
+        },
+        {
+          "text": "“You didn’t have much trouble lying before.”",
+          "ok": true,
+          "pos": 8269
+        },
+        {
+          "text": "“You don’t get to call me yours right now.”",
+          "ok": true,
+          "pos": 8509
+        },
+        {
+          "text": "“Fine.”",
+          "ok": true,
+          "pos": 8597
+        },
+        {
+          "text": "“No. I still think it.”",
+          "ok": true,
+          "pos": 8729
+        }
+      ]
+    },
+    {
+      "no": 8,
+      "segments": [
+        {
+          "text": "“If you’re asking whether I wish the mark were gone, I don’t. If you’re asking whether I would rather have never found you, never touched you, never made you mine, the answer is no.”",
+          "ok": true,
+          "pos": 8324
+        }
+      ]
+    },
+    {
+      "no": 9,
+      "segments": [
+        {
+          "text": "“I need to leave this apartment, Dominic. Right now. If you have ever meant anything you’ve said to me, if any part of what you told me tonight was true, you will let me walk out that door without following me.”",
+          "ok": true,
+          "pos": 8841
+        }
+      ]
+    },
+    {
+      "no": 10,
+      "segments": [
+        {
+          "text": "“Take the car downstairs,” I say. “The driver will take you wherever you want to go.”",
+          "ok": true,
+          "pos": 9418
+        },
+        {
+          "text": "“Since I finally understood that keeping her and caging her are not the same thing.”",
+          "ok": true,
+          "pos": 11602
+        },
+        {
+          "text": "“The wolf wants me to follow. I don’t.”",
+          "ok": false,
+          "pos": -1
+        },
+        {
+          "text": "“One choice. Hers. I can give her that.”",
+          "ok": false,
+          "pos": -1
+        }
+      ]
+    },
+    {
+      "no": 11,
+      "segments": [
+        {
+          "text": "“I loved you,” she says.",
+          "ok": true,
+          "pos": 9810
+        },
+        {
+          "text": "“I loved you and you let me love you without telling me the truth. And now I don’t know if any of it was mine.”",
+          "ok": true,
+          "pos": 9887
+        }
+      ]
+    },
+    {
+      "no": 12,
+      "segments": [
+        {
+          "text": "“She knows,” I say. “She knows everything.”",
+          "ok": true,
+          "pos": 10678
+        },
+        {
+          "text": "“About us. About the bond. About the mark. About Viktor and her father.”",
+          "ok": true,
+          "pos": 10738
+        },
+        {
+          "text": "“Good,” he says.",
+          "ok": true,
+          "pos": 11041
+        },
+        {
+          "text": "“Whatever happens next, at least it’ll be real.”",
+          "ok": false,
+          "pos": -1
+        },
+        {
+          "text": "“Since I finally understood that keeping her and caging her are not the same thing.”",
+          "ok": true,
+          "pos": 11602
+        }
+      ]
+    }
+  ],
+  "gate": {
+    "rc": 0
+  }
+}

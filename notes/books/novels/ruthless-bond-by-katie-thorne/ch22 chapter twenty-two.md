@@ -38,25 +38,25 @@ modified: "2026-11-28"
 **为什么这样写**：“Now he does laugh”把前文的克制突然打破，“dismantled by a dead goldfish”用荒诞小事衡量他卸防的程度；身体震动让笑声可触。
 **读者视角提示**：让她感到胜利的不是笑话，而是他在她面前不再需要维持形象。
 
-> **原句 4:** "Everything had to be exactly right. The precise folds in his laundry. The alphabetized spice rack. The meticulous books. … He used to play this game with me at restaurants. He’d rearrange the salt and pepper shakers and the sugar caddy while I wasn’t looking and I’d have to identify what moved. … “He trained you.” … “That feels statistically unlikely.” … “Maybe you weren’t supposed to find me yet.”"
+> **原句 5:** "Everything had to be exactly right. The precise folds in his laundry. The alphabetized spice rack. The meticulous books. … He used to play this game with me at restaurants. He’d rearrange the salt and pepper shakers and the sugar caddy while I wasn’t looking and I’d have to identify what moved. … “He trained you.” … “That feels statistically unlikely.” … “Maybe you weren’t supposed to find me yet.”"
 **中文理解**：Marco 要求一切精确：洗衣褶皱、按字母排列的香料架、细致的账簿。他还在餐厅趁 Sophia 不注意调换盐罐、胡椒罐和糖罐，让她找出变化；Dominic 说这是训练。两人从未见面，Dominic 说也许她本不该这么早找到他。
 **关键词**：meticulous books / rearrange / trained / weren’t supposed to find me
 **为什么这样写**：账簿与调料罐把调查训练和父女游戏连成同一套观察方法；“statistically unlikely”与“weren’t supposed to”则把偶然相遇改写为被安排的时序。
 **读者视角提示**：她以为父亲教的是细节，Dominic 却比她更早知道这份精确意味着训练与隐瞒。
 
-> **原句 5:** "“Ask me another time,” he says. … “Will you answer?” … “I’ll try.” … It’s the most honest non-answer he’s ever given me. I accept it the way I’ve been accepting everything in this relationship: by choosing to trust that the truth will arrive when it’s ready."
+> **原句 6:** "“Ask me another time,” he says. … “Will you answer?” … “I’ll try.” … It’s the most honest non-answer he’s ever given me. I accept it the way I’ve been accepting everything in this relationship: by choosing to trust that the truth will arrive when it’s ready."
 **中文理解**：Sophia 问他隐瞒了什么，Dominic 只说换个时间再问，并承诺“我会试试”。这是他给过最诚实的非答案；她像接受这段关系中的一切那样接受它，选择相信真相会在准备好时到来。
 **关键词**：honest non-answer / accept / trust / truth
 **为什么这样写**：“honest non-answer”同时承认诚实与回避，“when it’s ready”把真相的到来推迟到模糊未来；她接受信任，却没有获得任何新事实。
 **读者视角提示**：信任在这里不是证据，而是她主动用来容纳未知的决定。
 
-> **原句 6:** "It looks exactly the same as it did a week ago. I touch it. The moment my fingers make contact, warmth pulses through the bond and I feel Dominic’s heartbeat accelerate in my chest."
+> **原句 7:** "It looks exactly the same as it did a week ago. I touch it. The moment my fingers make contact, warmth pulses through the bond and I feel Dominic’s heartbeat accelerate in my chest."
 **中文理解**：印记看起来与一周前完全一样。Sophia 触碰它，指尖刚接触，纽带便传来一阵温暖，她感到 Dominic 的心跳在胸中加速。
 **关键词**：exactly the same / touch / warmth pulses / heartbeat accelerate
 **为什么这样写**：“exactly the same”先确认疤痕不再变化，触碰则把静止证据变成实时连接；远处心跳加速说明两人身体已共享反应。
 **读者视角提示**：她看见的是永久痕迹，感到的是仍然活跃的控制通道。
 
-> **原句 7:** "What I don’t know is what the mark means. What it did to me. … Whatever the mark did, however it works, the happiness I feel with Dominic is not manufactured. … But the bite amplified it. … Tomorrow, I will open the notebook. And this time, I won’t stop until I’ve read everything."
+> **原句 8:** "What I don’t know is what the mark means. What it did to me. … Whatever the mark did, however it works, the happiness I feel with Dominic is not manufactured. … But the bite amplified it. … Tomorrow, I will open the notebook. And this time, I won’t stop until I’ve read everything."
 **中文理解**：Sophia 确定他们属于狼族与变形者，却不知道印记意味着什么、对自己的身体做了什么。她确定与 Dominic 的快乐不是被制造的，因为咬痕之前她已经在坠落；但咬痕把同样的感情放大。她决定明天打开笔记本，这次要读完一切。
 **关键词**：what the mark means / not manufactured / amplified / open the notebook
 **为什么这样写**：确定性被拆成两段：身份已知，印记未知；“amplification”保留她先前“剂量反应”假说，末句则把长久回避转成明确行动。
