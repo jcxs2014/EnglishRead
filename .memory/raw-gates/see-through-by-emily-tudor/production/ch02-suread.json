@@ -1,0 +1,73 @@
+{
+ "book": "see-through-by-emily-tudor",
+ "chapter": "ch02",
+ "text": "notes/books/novels/see-through-by-emily-tudor/text/ch02_chapter_2.txt",
+ "facts": [
+  {
+   "fact": "妈妈在电话里否定 Aubrey 的事业：这不是工作，你需要一份真正的工作。",
+   "anchor": "It’s not a job, Aubrey. You need a real job.",
+   "start": 1101,
+   "end": 1145
+  },
+  {
+   "fact": "Aubrey 反驳自己有真正的工作——能付账单、让自己快乐，只是妈妈从不想支持她。",
+   "anchor": "I have a real job that pays my bills and makes me happy",
+   "start": 1150,
+   "end": 1205
+  },
+  {
+   "fact": "挂断电话后 Aubrey 在公共咖啡店里落泪，盯着面前的桌子。",
+   "anchor": "tears falling as I stare at the table in front of me",
+   "start": 1403,
+   "end": 1455
+  },
+  {
+   "fact": "Aubrey 的双胞胎哥哥 Adrian 摔下楼梯、摔断脖子而死；警方称之为百万分之一的离奇意外。",
+   "anchor": "Adrian, my twin brother, had fallen down the stairs, broken his neck, and died",
+   "start": 3115,
+   "end": 3193
+  },
+  {
+   "fact": "家里是殡仪馆：地下室有停尸间，父母在那里做防腐；Adrian 死后 Aubrey 才首次被允许进那个区域。",
+   "anchor": "There’s a morgue in our basement where my parents would do the embalming",
+   "start": 3890,
+   "end": 3962
+  },
+  {
+   "fact": "Adrian 死后 Aubrey 两天没怎么说话，Dean 拿着花和她最爱的零食（酸味橡皮虫）上门守着照顾她。",
+   "anchor": "Dean on the other side, flowers and my favorite snack in his hands",
+   "start": 4974,
+   "end": 5040
+  },
+  {
+   "fact": "Dean 极度厌恶风暴，答应当摄影师的条件之一是风暴天绝不调查；今晚风暴逼近宾州，医院调查取消改期。",
+   "anchor": "one of his stipulations was to never do investigations during storms",
+   "start": 5997,
+   "end": 6065
+  },
+  {
+   "fact": "Dean 一直是毫无羞耻心的调情高手，而且不只对 Aubrey——对所有人都这样，包括挚友 Cooper。",
+   "anchor": "he’s always been a shameless flirt, and not just with me",
+   "start": 8910,
+   "end": 8966
+  },
+  {
+   "fact": "前男友曾提到过某件事，Aubrey 尽量不去想它——此处是全书悬念伏笔。",
+   "anchor": "Well, except for that one thing my ex-boyfriend mentioned",
+   "start": 9267,
+   "end": 9324
+  },
+  {
+   "fact": "Maven 是 Aubrey 在 Adrian 死后参加的悲伤互助小组里认识的：同龄、都失去至亲（Maven 失去挚友）。",
+   "anchor": "Maven and I met in a grief support group I found after Adrian",
+   "start": 10853,
+   "end": 10914
+  },
+  {
+   "fact": "Aubrey 相信鬼魂与死后生命，但她绝对确信的一件事是：人无法独自撑过一切。",
+   "anchor": "I believe in a lot of things—ghosts, life after death—but the one thing I’m absolutely sure of is that you can’t do anything alone",
+   "start": 11159,
+   "end": 11289
+  }
+ ]
+}
