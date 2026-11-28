@@ -1,0 +1,54 @@
+{
+  "chapter": "ch01",
+  "facts": [
+    {
+      "anchor": "I straighten my cuffs and walk in.\n\n\nThe conference table seats twelve. Only three chairs are occupied. Gregor, my finance director, is on the left. Danny Sorvino, the human we brought in to take over most of Marco’s financial oversight, is on the right.",
+      "start": 310,
+      "end": 564,
+      "fact": "Dominic整好袖口进入会议室；会议桌有“twelve”个座位，仅“three”把椅子有人：左侧是他的财务总监Gregor，右侧是为接管Marco大部分财务监督而引入的人类Danny Sorvino。"
+    },
+    {
+      "anchor": "“Another fifty.”\n\n\nFifty thousand. For a zoning variance on a property we’re using to move money through a construction project that exists largely on paper. The alderman knows what we are. Or what we appear to be, at least. A crime family with deep pockets and short patience. He doesn’t know the rest. No one does.\n\n\nTo the rest of Chicago, we’re the Voronov organization. Russian money, old money, criminal money. The labels change depending on who’s whispering. The FBI calls us organized crime. The men who do business with us use less formal language. None of them understand that the hierarchy they’ve spent generations trying to map isn’t a criminal invention.\n\n\nIt’s a pack.\n\n\n“Pay him,” I say. “Add fifteen on top. Tell him it’s a gesture of good faith and that the next time he renegotiates mid-deal, the gesture will look different.”\n\n\nDanny nods too fast. He writes something down. His pen shakes.",
+      "start": 1684,
+      "end": 2594,
+      "fact": "Danny开口要“Another fifty”，Dominic明确这是“Fifty thousand”；Dominic命令付钱并“Add fifteen on top”，Danny迅速点头记录，握笔的手发抖。"
+    },
+    {
+      "anchor": "The meeting takes thirty-five minutes. When it’s done, Danny leaves first, almost running. Gregor follows, calm, professional. He’ll be fine. He’s been with us for eleven years and he understands the boundaries.",
+      "start": 2889,
+      "end": 3100,
+      "fact": "会议持续“thirty-five minutes”；结束后Danny先近乎跑着离开，Gregor平静专业地跟上；Gregor已与他们共事“eleven years”，清楚边界。"
+    },
+    {
+      "anchor": "Roman stays.\n\n\nHe waits until the door closes, then drops his foot to the floor and leans forward. The bored expression is gone. What’s underneath is sharper. Hungrier.\n\n\n“Marco’s daughter is back in the city.”\n\n\nI go still. I’ve had a hundred and thirty-two years to master the art of keeping my body from betraying my mind. But inside, something tightens. A thread of cold attention pulling taut.\n\n\n“When?”\n\n\n“Yesterday. She’s at his apartment. Flew in from wherever she’s been.”",
+      "start": 3103,
+      "end": 3584,
+      "fact": "Dominic的弟弟Roman等会议室门关上后留下，收起无聊表情，告诉Dominic：Marco的女儿已经回城；她“Yesterday”抵达，现在Marco的公寓。"
+    },
+    {
+      "anchor": "I know where she’s been. I’ve kept loose tabs on Sophia Marchelli since her father died. She finished her MBA eight months ago. She’s been living in a studio apartment in a city that doesn’t matter, grieving, not working, burning through savings that won’t last much longer. She’s twenty-seven and adrift and she has no idea what her father was involved in.\n\n\nAt least, I don’t think she does.",
+      "start": 3587,
+      "end": 3980,
+      "fact": "Dominic说自Sophia Marchelli的父亲去世后一直松散地留意她；她“eight months ago”完成MBA，住在一个不重要城市的studio apartment，悲伤、无业、积蓄将尽，现年“twenty-seven”，且不知道父亲卷入何事。"
+    },
+    {
+      "anchor": "“Bring her in. Politely.”\n\n\nHis eyebrow lifts a fraction. “And then?”\n\n\n“Then I talk to her. I find out what she knows, what Marco might have left behind, and whether she’s a problem.”",
+      "start": 4828,
+      "end": 5012,
+      "fact": "Dominic命令“Bring her in. Politely.”，并计划亲自询问Sophia知道什么、Marco可能留下什么、她是否会成为问题。"
+    },
+    {
+      "anchor": "“And if she’s a problem?”\n\n\nI look at my brother. He holds my gaze. This is the fault line between us. It always has been. Roman sees threats and wants to eliminate them. I see threats and want to manage them. Thirty years ago, that difference was merely philosophical. Now I feel older wolves watching every disagreement between us, measuring Roman’s teeth against my restraint and wondering which kind of alpha the next century will require.\n\n\n“Then I’ll handle it,” I say. “My way.”\n\n\nRoman’s jaw tightens. But he nods once and stands. He’ll send two of our people. Humans, not wolves. Polite, professional, unmistakably not optional. An invitation that communicates exactly what it is: you don’t have a choice, but we’re going to pretend you do.",
+      "start": 5015,
+      "end": 5764,
+      "fact": "Roman追问若Sophia是问题怎么办；Dominic表示按自己的方式处理。Roman下颌收紧但仍点头站起，将派“two”个人类，礼貌专业但不容拒绝地邀请她。"
+    },
+    {
+      "anchor": "My phone buzzes. A text from my father.\n\n\nI hear the Marchelli girl is back. We should talk.\n\n\nI stare at the message. Viktor doesn’t text casually. Every word from my father is calculated, placed with the precision of a chess move by a man who’s been playing the game for nearly three centuries. The fact that he knows about Sophia already, before I’ve made a single call, tells me his network inside the pack is still more active than I’d like.\n\n\nWe should talk. Not a suggestion. A summons, dressed up in the language of equals. My father hasn’t been my equal for a long time, but old wolves don’t surrender hierarchy easily. He handed me the alpha’s chair because his body gave him no choice. At two hundred and ninety-five, even a wolf’s vitality begins to crack. But his mind is as sharp as it ever was, and his influence with the older wolves in the pack is a current I can feel but can’t always see. The oldest among them still call him Viktor Mikhailovich when they want to remind me exactly how far back their loyalties go.\n\n\nI don’t respond to the text. Not yet. Let him wait.",
+      "start": 7801,
+      "end": 8888,
+      "fact": "Dominic收到父亲Viktor的短信：“I hear the Marchelli girl is back. We should talk.”他判断这是召唤而非建议；Viktor已玩这场游戏“nearly three centuries”，现年“two hundred and ninety-five”，Dominic暂不回复，让父亲等待。"
+    }
+  ],
+  "turning_point": "第4条：Roman告知Marco的女儿已经回城，叙事由财务会议转入Sophia带来的安全威胁。"
+}

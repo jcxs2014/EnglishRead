@@ -26,25 +26,31 @@ modified: "2026-11-28"
 **为什么这样写**：“gesture of good faith”把一笔带威胁的额外付款包装成体面姿态，而“next time”又把现在的付款变成对未来的警告；礼貌措辞与强制含义同时存在。
 **读者视角提示**：这不是简单让步。Dominic 用超出对方要求的数额夺回主动权，让贿赂成为展示权力边界的工具。
 
-> **原句 3:** "I know where she’s been. I’ve kept loose tabs on Sophia Marchelli since her father died. … She’s been living in a studio apartment in a city that doesn’t matter, grieving, not working, burning through savings that won’t last much longer."
+> **原句 3:** "“Marco’s daughter is back in the city.” … “Yesterday. She’s at his apartment. Flew in from wherever she’s been.”"
+**中文理解**：Roman 告诉 Dominic，Marco 的女儿已经回城；她昨天抵达，现在就在父亲的公寓里。
+**关键词**：daughter is back / Yesterday / his apartment
+**为什么这样写**：两段短句把新闻、时间与地点一次钉死；“Yesterday”制造紧迫感，也让叙事从金融会议骤然转向 Sophia 带来的安全风险。
+**读者视角提示**：这是本章的引发事件：威胁不再只是抽象利润，而是一个已经回到芝加哥的人。
+
+> **原句 4:** "I know where she’s been. I’ve kept loose tabs on Sophia Marchelli since her father died. … She’s been living in a studio apartment in a city that doesn’t matter, grieving, not working, burning through savings that won’t last much longer."
 **中文理解**：Dominic 知道 Sophia 去过哪里，自从她父亲去世后一直松散地留意她。她住在一个“无关紧要”的城市的一间单身公寓里，悲伤、失业，积蓄也撑不了多久。
 **关键词**：loose tabs / studio apartment / grieving / savings
 **为什么这样写**：“loose tabs”把持续监控说得很轻，随后却密集列出居住、情绪、工作与积蓄，像一份压缩档案；省略号保留了信息跳跃，也暴露 Dominic 对事实的取舍。
 **读者视角提示**：“a city that doesn’t matter”是 Dominic 的判断，不是地理事实；它说明他已经在用自己的价值尺度给 Sophia 分类。
 
-> **原句 4:** "Roman sees threats and wants to eliminate them. I see threats and want to manage them. … Now I feel older wolves watching every disagreement between us, measuring Roman’s teeth against my restraint and wondering which kind of alpha the next century will require."
-**中文理解**：Roman 看到威胁时会想消灭，Dominic 则想管理威胁。他感到年长的狼人正在观察兄弟间的每次分歧，比较 Roman 的锋芒与自己的克制，猜测下一个世纪需要哪种 alpha。
-**关键词**：eliminate / manage / older wolves / restraint
-**为什么这样写**：平行句把兄弟分歧压缩成两种统治方式；“teeth”与“restraint”又分别对应直接镇压与长期控制，使私人争论带上群体继承问题的重量。
+> **原句 5:** "“Bring her in. Politely.” … Roman sees threats and wants to eliminate them. I see threats and want to manage them. … Now I feel older wolves watching every disagreement between us, measuring Roman’s teeth against my restraint and wondering which kind of alpha the next century will require."
+**中文理解**：Dominic 命令把 Sophia“礼貌地”带进来；Roman 看到威胁时会想消灭，Dominic 则想管理威胁。他感到年长的狼人正在观察兄弟间的每次分歧，比较 Roman 的锋芒与自己的克制，猜测下一个世纪需要哪种 alpha。
+**关键词**：Bring her in / eliminate / manage / older wolves / restraint
+**为什么这样写**：“Politely”先包装强制邀请，随后平行句把兄弟分歧压缩成两种统治方式；“teeth”与“restraint”又分别对应直接镇压与长期控制，使私人争论带上群体继承问题的重量。
 **读者视角提示**：这里不是简单的善恶对照。Roman 的果断与 Dominic 的克制都源于对 pack 生存方式的不同判断。
 
-> **原句 5:** "In another five years, Dominic Voronov will have aged too little. People who met me twenty years ago will begin comparing photographs. Facial-recognition software already notices things humans overlook."
+> **原句 6:** "In another five years, Dominic Voronov will have aged too little. People who met me twenty years ago will begin comparing photographs. Facial-recognition software already notices things humans overlook."
 **中文理解**：再过五年，Dominic Voronov 会显得过于年轻；二十年前见过他的人会开始比较照片。人脸识别软件已经能注意到人类忽略的东西。
 **关键词**：aged / comparing photographs / Facial-recognition / overlook
 **为什么这样写**：时间从狼人的漫长寿命突然收窄到“another five years”，再落到照片与人脸识别，抽象的长生优势因此变成可计时的暴露风险。
 **读者视角提示**：“too little”是相对人类衰老速度而言；真正令人不安的不是年轻，而是技术会让这种年轻变得可比较、可记录。
 
-> **原句 6:** "Viktor doesn’t text casually. Every word from my father is calculated, placed with the precision of a chess move by a man who’s been playing the game for nearly three centuries. The fact that he knows about Sophia already, before I’ve made a single call, tells me his network inside the pack is still more active than I’d like."
+> **原句 7:** "Viktor doesn’t text casually. Every word from my father is calculated, placed with the precision of a chess move by a man who’s been playing the game for nearly three centuries. The fact that he knows about Sophia already, before I’ve made a single call, tells me his network inside the pack is still more active than I’d like."
 **中文理解**：Viktor 从不随意发短信。Dominic 的父亲 Viktor 的每个字都像棋步一样精确，而他在 Dominic 尚未打任何电话之前就知道 Sophia 回来了，这说明他在 pack 内的情报网仍比 Dominic 希望的更活跃。
 **关键词**：calculated / precision / chess move / network
 **为什么这样写**：棋局隐喻把父子交流写成策略博弈；“before I’ve made a single call”形成明确的信息差，说明 Dominic 的行动尚未开始，Viktor 已经先行布局。
