@@ -44,10 +44,10 @@ modified: "2026-11-28"
 **为什么这样写**：“outside/inside”与“one floor below”把两位分析师写成对称镜像，“pictures”则暗示真相不是单点泄露，而是整体轮廓逐渐显影。
 **读者视角提示**：他能用法律策略误导 Rachel，却已经把 Sophia 放进自己的家里。
 
-> **原句 6:** "Your mother made me invincible for a hundred and six years, and when she died she made me into something I’m still trying to climb out of. That’s the bargain. All of it or nothing."
-**中文理解**：Viktor 说，母亲让他无敌一百零六年；她死后，他又让他变成至今仍在努力爬出的东西。这就是交易：全有或全无。
-**关键词**：mother / invincible / climb out of / bargain
-**为什么这样写**：同一伴侣先给予无敌再造成崩溃，“invincible”与“climb out of”形成一生尺度的倒置；“bargain”把爱写成没有部分赔付的契约。
+> **原句 6:** "Since the day you brought her into the building. … Your mother made me invincible for a hundred and six years, and when she died she made me into something I’m still trying to climb out of. That’s the bargain. All of it or nothing. There is no partial bond. There is no halfway. … If she’s your mate, claim her. Stop circling. … Viktor knows what Marco discovered"
+**中文理解**：Viktor 承认自 Sophia 进楼起就知道纽带。他说母亲让他无敌一百零六年，失去她后留下的伤痕仍在；纽带没有部分赔付或折中。如果 Sophia 是伴侣，Dominic 应 claim her、停止绕圈；Viktor 也知道 Marco 发现了什么。
+**关键词**：Since the day / All of it or nothing / no partial bond / claim her
+**为什么这样写**：亲历的母亲悲剧与 Marco 的秘密共同提高代价；“no halfway”与“stop circling”把劝诫推向行动，但 Viktor 并不替 Dominic 给出全部答案。
 **读者视角提示**：Viktor 不是不懂纽带的危险，而是太懂，却仍把危险当成促使 Dominic 占有的理由。
 
 ## 本章词汇
