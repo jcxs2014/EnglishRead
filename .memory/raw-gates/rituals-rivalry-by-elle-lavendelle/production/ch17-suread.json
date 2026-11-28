@@ -1,0 +1,43 @@
+{
+ "book": "rituals-rivalry-by-elle-lavendelle",
+ "chapter": "ch17",
+ "text": "notes/books/novels/rituals-rivalry-by-elle-lavendelle/text/ch17_17_aurora.txt",
+ "facts": [
+  {
+   "fact": "节庆结束后，Leo 劝 Aurora 找份工作，不要再整天躲在旧宅。",
+   "anchor": "You really need to get a job",
+   "start": 25,
+   "end": 53
+  },
+  {
+   "fact": "节庆的吻与 panic 后，Aurora 因害怕被 Sterling 怜悯而回避他。",
+   "anchor": "I don’t want to see him.",
+   "start": 2229,
+   "end": 2253
+  },
+  {
+   "fact": "Aurora 到镇公所主动向 Jewel 申请助理工作。",
+   "anchor": "I’m here to ask for a job.",
+   "start": 3932,
+   "end": 3958
+  },
+  {
+   "fact": "Jewel 说明自己的职务是 Starbrook 人类与魔法事务负责人。",
+   "anchor": "I’m the head of human and magical relations.",
+   "start": 4320,
+   "end": 4364
+  },
+  {
+   "fact": "Jewel 接受 Aurora 的申请，并承诺发送正式 offer。",
+   "anchor": "welcome to the team, Aurora.",
+   "start": 5591,
+   "end": 5619
+  },
+  {
+   "fact": "Aurora 找到工作后，仍无法停止看 Sterling。",
+   "anchor": "Why can’t I look away?",
+   "start": 6497,
+   "end": 6519
+  }
+ ]
+}
