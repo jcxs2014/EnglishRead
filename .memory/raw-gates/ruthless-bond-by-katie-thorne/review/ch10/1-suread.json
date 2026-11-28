@@ -1,0 +1,54 @@
+{
+  "chapter": "ch10",
+  "facts": [
+    {
+      "anchor": "I stay late on a Thursday.",
+      "start": 30,
+      "end": 1005,
+      "fact": "Sophia 在 Thursday 无人要求也主动留下加班，把脑中已构思 three weeks 的表格做出来；Patricia 收好外套和包，半赞许半怀疑地点头；Katya 已在 an hour ago 离开，Sophia 第一次独自处在 thirty-eighth floor。"
+    },
+    {
+      "anchor": "Shell companies created in clusters, three or four in the same week, using the same registered agent.",
+      "start": 1008,
+      "end": 1586,
+      "fact": "Sophia 拉出此前一直在审查的 vendor files，按各 LLC 成立、付款发起和分包关系建立的时间梳理财务关系，发现 shell companies 成群出现：three or four in the same week、共用同一 registered agent，付款序列显示协同而非独立交易。"
+    },
+    {
+      "anchor": "Footsteps. Two sets, one heavy and deliberate, one lighter, hurried.",
+      "start": 1589,
+      "end": 1966,
+      "fact": "past nine，本应无人的楼层传来电梯声，Sophia 条件反射地最小化 spreadsheet；电梯门开后，她听到 Two sets 脚步，一串重而刻意、一串轻而匆忙，声音来自东侧的角落办公室。"
+    },
+    {
+      "anchor": "You told him after you sold him our schedule.",
+      "start": 3568,
+      "end": 3740,
+      "fact": "Roman 听到男子的回答后，平静指出 DeSanto doesn’t own Halsted；男子说自己已告诉他和 Voronovs，Roman 当即指认他是在卖了己方 schedule 之后才告诉对方。"
+    },
+    {
+      "anchor": "One arm. The man isn’t small. He’s got fifty, sixty pounds on me, easily",
+      "start": 4026,
+      "end": 4832,
+      "fact": "Roman 的动作快到 Sophia 无法追踪，随后单手掐住男子喉咙，把他从椅子上拎起；男子比 Sophia 重 fifty, sixty pounds，脚离地 six inches，Roman 的手臂锁直，姿态和呼吸不变。"
+    },
+    {
+      "anchor": "His eyes are gold. Glowing. A deep, burning amber that has no business being in a human face",
+      "start": 5018,
+      "end": 6184,
+      "fact": "Roman 放下男子、整理袖口，又说一句话后走向门口；Sophia 贴墙躲藏，在 no more than fifteen feet 外看见他的眼睛是 glowing gold，Roman 进入电梯离开，始终没看向她。"
+    },
+    {
+      "anchor": "I fumble the latch three times.",
+      "start": 6630,
+      "end": 7934,
+      "fact": "电梯空返后，Sophia 回桌，手抖得合电脑包时 fumble the latch three times；她穿鞋、关电脑、下楼，面对保安的 “Working late, Ms. Marchelli?” 只答 “Just finishing up.”，随后声音正常地离开。"
+    },
+    {
+      "anchor": "I'm jogging under the Kinzie bridge again when I decide. Option two.",
+      "start": 8675,
+      "end": 12537,
+      "fact": "Sophia 从 office 走 eight blocks 回家，把证据整理成 Category one 至 category four，并估出被举男子至少 a hundred and eighty pounds；在 Monroe 与 Halsted 街角、距公寓 two blocks 处，她认定对 Dominic 的吸引是 biological，随后在 Kinzie bridge 下慢跑时选择 Option two，留下继续查清 Voronovs 与 Dominic 的 full truth。"
+    }
+  ],
+  "turning_point": "第6条：Sophia 在近距离看见 Roman 的双眼呈 glowing gold，确认现场发生的事超出普通人类能力；此后她由试图保持常态转向系统整理证据，并重新评估自己与 Dominic 的联系。"
+}
