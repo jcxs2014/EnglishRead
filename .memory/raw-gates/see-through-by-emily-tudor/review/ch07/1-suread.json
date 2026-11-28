@@ -4,70 +4,52 @@
  "text": "notes/books/novels/see-through-by-emily-tudor/text/ch07_chapter_7.txt",
  "facts": [
   {
-   "fact": "Dean 的噩梦源头是童年风暴：独自躲雨、警笛与闪电中无人相助；如今公寓雷暴夜他僵在原地动弹不得。",
-   "anchor": "I’m alone, and nobody is around to help me",
-   "start": 609,
-   "end": 651
+   "fact": "Dean 发抖着从噩梦惊醒：梦里重现童年被困的风暴，闪电在数百英尺外劈下，他独自躲藏无人相助",
+   "anchor": "Lightning strikes a few hundred feet away",
+   "start": 531,
+   "end": 572
   },
   {
-   "fact": "Aubrey 捧着他的脸安抚：会过去的——医生本就交代她今晚看护他。",
-   "anchor": "It’ll pass",
-   "start": 1150,
-   "end": 1160
+   "fact": "Dean 想起此前经过：调查、抓痕、进医院——Aubrey 受伤、Dean 昏倒；医生嘱咐 Aubrey 当晚看护 Dean",
+   "anchor": "Aubrey getting hurt and me passing out",
+   "start": 1359,
+   "end": 1397
   },
   {
-   "fact": "Dean 抓着她的手臂求她别走：他要在确认她是真的。",
-   "anchor": "I’m trying to make sure you’re real",
-   "start": 1776,
-   "end": 1811
+   "fact": "Dean 公寓漆黑，闪电照亮房间时粉发的 Aubrey 出现在面前，双手捧住他的脸安抚说会过去",
+   "anchor": "two hands on my face as pink hair",
+   "start": 1029,
+   "end": 1062
   },
   {
-   "fact": "她笑着回答：我是真的，跟你一样真；Dean 觉得她的笑是宇宙间最爱的声音。",
-   "anchor": "I’m real, Dean. As real as you are",
-   "start": 1967,
-   "end": 2001
+   "fact": "Aubrey 起身要倒水，Dean 抓住她的手臂求她别走、想确认她是真实的；她说 Dean 是她 best friend",
+   "anchor": "She starts to get up, but I grab her arm",
+   "start": 1671,
+   "end": 1711
   },
   {
-   "fact": "她再次说出「最好的朋友」；Dean 觉得房间里张力浓到让他厌恶这个词。",
-   "anchor": "You’re my best friend",
-   "start": 2105,
-   "end": 2126
+   "fact": "Dean 摸头找伤，Aubrey 引导他找到摔倒磕出的头上小包；扫描无碍但医生仍给了止痛药",
+   "anchor": "her hand meeting mine as she guides me to it",
+   "start": 4011,
+   "end": 4055
   },
   {
-   "fact": "那套与发色同色的粉色毛衣短裤套装常年住在 Dean 衣柜底，供她留宿时穿。",
-   "anchor": "it lives at the bottom of my closet",
-   "start": 3145,
-   "end": 3180
+   "fact": "Aubrey 看手机提醒 Dean 四小时后必须起床，难以置信他不肯请病假",
+   "anchor": "four hours. I",
+   "start": 5783,
+   "end": 5796
   },
   {
-   "fact": "Dean 摔倒磕出小包、扫描无碍，医生仍给了止痛药；他心想：多希望这是「我们的家」。",
-   "anchor": "You have a small bump on your head from when you fell",
-   "start": 3681,
-   "end": 3734
+   "fact": "Dean 平时刻意避免触碰 Aubrey，因为自知得不到她——她不属于他，无论他多么属于她",
+   "anchor": "I avoid touching her, because I know",
+   "start": 4192,
+   "end": 4228
   },
   {
-   "fact": "Dean 平时尽量不碰她——他知道得不到她；她是别人的（不是他的），无论他多属于她。",
-   "anchor": "She’s not mine, no matter how much I’m hers",
-   "start": 4247,
-   "end": 4290
-  },
-  {
-   "fact": "她打趣是止痛药在起作用；Dean 直球回敬：不，是你对我作用不小，目光落在她微启的唇上。",
-   "anchor": "Nope. You’re doing a number on me",
-   "start": 5540,
-   "end": 5573
-  },
-  {
-   "fact": "Dean 不肯睡的理由：一旦睡着，今晚这层若有若无的东西就会结束，明天两人又回到不提此事的好友。",
-   "anchor": "Tomorrow, we’ll go back to being best friends, and the two of us won’t speak of this again",
-   "start": 5975,
-   "end": 6065
-  },
-  {
-   "fact": "她引他头靠上肩、掖好毯子道晚安；Dean 轻声回：我会试试，baby——称呼首次升级。",
-   "anchor": "I’ll try, baby",
-   "start": 7264,
-   "end": 7278
+   "fact": "大学时两人熬夜复习常在图书馆睡着、Aubrey 总枕着 Dean 的腿入睡；Adrian 去世后 Dean 照料她，靠白噪音哄她在腿上睡着",
+   "anchor": "when I took care of her after Adrian died",
+   "start": 6649,
+   "end": 6690
   }
  ]
 }
