@@ -20,31 +20,37 @@ modified: "2026-11-28"
 **为什么这样写**：“fraying”把领地写成纤维织物，三类感知渠道则说明衰退不是单一报告，而是整个身体网络都在报警；责任感让威胁直接压到 alpha 的颅底。
 **读者视角提示**：他管理的不只是几条街，而是一张会随每个狼的情绪与行动一起松动的网。
 
-> **原句 2:** "When it’s done, four men who drove up from Gary to test our borders are no longer a problem, and the house is quiet again. … Lex handles the cleanup. He’s methodical about it, precise, a wolf who understands that the aftermath is as important as the act."
+> **原句 2:** "They hit a Voronov-owned gas station on the South Side. Not a robbery. A message. … They shoot out the windows, beat the attendant, and leave their product on the counter like a business card. … Three people call 911."
+**中文理解**：Gary 的人袭击 Voronov 加油站，不是抢劫，而是留言；他们打碎车窗、殴打店员、把毒品放在柜台如同名片，三人报警。
+**关键词**：Not a robbery / A message / shoot out windows / Three people call 911
+**为什么这样写**：毒品当“名片”把暴力写成组织化挑衅；报警与受害则制造公共安全与帮派控制的双重压力。
+**读者视角提示**：攻击者不只是想伤人，也想逼出具体回应并让所有人知道。
+
+> **原句 3:** "“And then we handle it. Off the radar. No bodies for the police to find. Clean.” … When it’s done, four men who drove up from Gary to test our borders are no longer a problem, and the house is quiet again. … Lex handles the cleanup. He’s methodical about it, precise, a wolf who understands that the aftermath is as important as the act."
 **中文理解**：行动结束后，四名从 Gary 来试探边界的男人不再构成问题，房子重新安静。Lex 负责清理；他条理清晰、精确，明白事后处理与行动本身同样重要。
 **关键词**：no longer a problem / cleanup / methodical / aftermath
 **为什么这样写**：“no longer a problem”把杀戮压缩成管理术语，“house is quiet”则让暴力以日常安静收尾；Lex 的清理把行动定义成包括后果在内的完整流程。
 **读者视角提示**：真正可怕的不是 Dominic 承认杀人，而是整个家族已经把杀人后的寂静视为工作完成。
 
-> **原句 3:** "In wolf form, everything that’s complicated becomes simple. The politics, the territory disputes, the federal investigation, the mate bond that’s eating me alive from the inside, all of it falls away, and what’s left is the purest version of what I am."
+> **原句 4:** "In wolf form, everything that’s complicated becomes simple. The politics, the territory disputes, the federal investigation, the mate bond that’s eating me alive from the inside, all of it falls away, and what’s left is the purest version of what I am."
 **中文理解**：变成狼后，复杂的一切都变简单。政治、领地争端、联邦调查、从内部吞噬他的伴侣纽带全部退去，只剩下他最纯粹的身份。
 **关键词**：wolf form / complicated / falls away / purest version
 **为什么这样写**：先给总论，再连续列举四类压力，最后落到“purest version”；狼形被写成减法，把长期占据头脑的问题一件件移除。
 **读者视角提示**：他并非在变形时失去自己，而是终于不用同时处理 alpha、儿子、调查对象与爱人的角色。
 
-> **原句 4:** "I hunt. Not because I need to eat, but because the hunting instinct, the chase, the pursuit, the moment of impact, is the only thing that comes close to satisfying the need that’s been building in me for weeks."
+> **原句 5:** "I hunt. Not because I need to eat, but because the hunting instinct, the chase, the pursuit, the moment of impact, is the only thing that comes close to satisfying the need that’s been building in me for weeks."
 **中文理解**：Dominic 狩猎不是因为需要进食，而是因为狩猎本能、追逐、追捕与撞击瞬间，最接近满足数周以来不断积累的需求。
 **关键词**：hunt / chase / pursuit / moment of impact
 **为什么这样写**：句子先排除生理饥饿，再把四个动作层层推进到“impact”；捕食因此成为欲望的替代性完成，而非普通觅食。
 **读者视角提示**：他追逐鹿，却是在释放无法追 Sophia 的压力。
 
-> **原句 5:** "The silence that follows is the closest thing to peace I’ve found since Sophia walked into my life."
+> **原句 6:** "The silence that follows is the closest thing to peace I’ve found since Sophia walked into my life."
 **中文理解**：嚎叫之后的沉默，是 Dominic 自 Sophia 进入他生活以来，最接近和平的时刻。
 **关键词**：silence / closest thing / peace / Sophia
 **为什么这样写**：一句话把巨大噪声后的空白定义为疗效，“closest thing”又保留不彻底性；和平不是解决问题，只是暂时不再听见问题。
 **读者视角提示**：他越依赖狼形与森林获得平静，越说明人形关系正在成为持续压力源。
 
-> **原句 6:** "Friday. She’s coming to dinner on Friday. I’m going to cook for her, in this kitchen, in this apartment where no one has ever been invited who wasn’t pack."
+> **原句 7:** "Friday. She’s coming to dinner on Friday. I’m going to cook for her, in this kitchen, in this apartment where no one has ever been invited who wasn’t pack."
 **中文理解**：周五，Sophia 要来吃晚餐。Dominic 会在这间厨房、这间从未邀请非 pack 成员进入的公寓里为她做饭。
 **关键词**：Friday / dinner / cook / wasn’t pack
 **为什么这样写**：三次“Friday/kitchen/apartment”把日期、动作与空间逐步具体化，最后“wasn’t pack”揭示邀请的政治重量；日常家务因此变成跨越族群边界的决定。
