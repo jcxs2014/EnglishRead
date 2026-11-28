@@ -1,0 +1,422 @@
+{
+  "chapter": 11,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/see-through-by-emily-tudor/ch11 see through at last.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/see-through-by-emily-tudor/text/ch11_chapter_11.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "There are arms wrapped around me as soon as I wake up. I'm confused for only a second until I remember what happened las",
+          "ok": true,
+          "pos": 15
+        },
+        {
+          "text": "\"I kissed my best friend, and I loved every minute of it. He literally swept me off my feet when I tried to go home yest",
+          "ok": true,
+          "pos": 143
+        },
+        {
+          "text": "\"And now, I'm here, listening to his alarm go off as he grumbles into my shoulder.\"",
+          "ok": true,
+          "pos": 341
+        }
+      ],
+      "words": 83
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "Stay comfortably in my bed, baby. I like this. Hell, I've craved this.\"",
+          "ok": true,
+          "pos": 1517
+        },
+        {
+          "text": "\"\"What?\"\"",
+          "ok": true,
+          "pos": 1587
+        },
+        {
+          "text": "\"\"Getting ready while you stare at me wearing my shirt. God, Aubs, haven't you realized what we're doing right now is so",
+          "ok": true,
+          "pos": 1593
+        }
+      ],
+      "words": 86
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "I, uh, actually broke up with Shane over that scrub cap.\"",
+          "ok": true,
+          "pos": 2493
+        },
+        {
+          "text": "\"You what?\" His eyes bulge out of head. \"What do you mean?\"",
+          "ok": true,
+          "pos": 2550
+        },
+        {
+          "text": "\"He, uh",
+          "ok": true,
+          "pos": 2606
+        },
+        {
+          "text": "\" I run my hand down my face. I never thought he would find out about this, but I'm tired of keeping it a secret. \"After",
+          "ok": true,
+          "pos": 2614
+        }
+      ],
+      "words": 74
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "He asked you to choose",
+          "ok": true,
+          "pos": 2834
+        },
+        {
+          "text": "What, between him and me?\"",
+          "ok": true,
+          "pos": 2858
+        },
+        {
+          "text": "\"I nod, a sly smile spreading over his face because, obviously, Shane isn't here anymore, and he is",
+          "ok": true,
+          "pos": 2884
+        },
+        {
+          "text": "\"It was unfair, and that's why I broke up with him, but also, it didn't make me ache losing him. When I thought about lo",
+          "ok": true,
+          "pos": 2983
+        }
+      ],
+      "words": 72
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "Then I'm proud of you for knowing yourself well enough to respect your own boundaries, and I'm so grateful I can be your",
+          "ok": true,
+          "pos": 3824
+        },
+        {
+          "text": "\"Oh, you're mine? Is that how we're phrasing it?\" I giggle",
+          "ok": true,
+          "pos": 3949
+        }
+      ],
+      "words": 36
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "You're my boyfriend, Dean. My best friend. My person. You're everything all in one.\"",
+          "ok": true,
+          "pos": 4411
+        },
+        {
+          "text": "\"One of these days, I'm going to faint at you saying that to me, but not this time. Say it again.\"",
+          "ok": true,
+          "pos": 4493
+        },
+        {
+          "text": "\"I roll my eyes at him. \"You're my boyfriend. Dean Atwater is my boyfriend.\"\"",
+          "ok": true,
+          "pos": 4589
+        },
+        {
+          "text": "\"He throws his head back, his feet fluttering in front of him. \"Aubrey Spencer is my girlfriend. Officially. Now, let me",
+          "ok": true,
+          "pos": 4662
+        }
+      ],
+      "words": 78
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "This morning felt light. It felt like a new chapter, a fresh start. It felt easy, and, for the first time in a long time",
+          "ok": true,
+          "pos": 5841
+        }
+      ],
+      "words": 52
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "Somehow, you've become an even better, more thoughtful person. I didn't think that was possible.\"",
+          "ok": true,
+          "pos": 6453
+        },
+        {
+          "text": "\"Guess you've been seeing right through me, but not anymore. Not after I stopped hiding how I really felt about you. Tha",
+          "ok": true,
+          "pos": 6548
+        },
+        {
+          "text": "\"You were see-through, hiding how you truly felt, and now, you're in front of me, clear as day.\"",
+          "ok": true,
+          "pos": 6689
+        },
+        {
+          "text": "\"Like one of those ghosts we investigate.\" He smirks",
+          "ok": true,
+          "pos": 6783
+        },
+        {
+          "text": "\"You'll believe sooner or later, Dean. That, I'm sure of.\"",
+          "ok": true,
+          "pos": 6835
+        }
+      ],
+      "words": 81
+    },
+    {
+      "block": "原句9",
+      "no": 9,
+      "segments": [
+        {
+          "text": "Any time you want to fall asleep next to me, you're more than welcome to. What's mine is yours, Aubs. Just how it has al",
+          "ok": true,
+          "pos": 7181
+        },
+        {
+          "text": "\"He watches me all the way out of his complex, only getting into his car just before I turn out of sight, and I'm giddy ",
+          "ok": true,
+          "pos": 7822
+        },
+        {
+          "text": "\"It's amazing how twenty four hours can change your life.\"",
+          "ok": true,
+          "pos": 8031
+        }
+      ],
+      "words": 80
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 76,
+        "关键词": 0,
+        "为什么这样写": 64,
+        "读者视角提示": 39
+      },
+      "cjk_ratio": {
+        "中文理解": 0.9,
+        "关键词": 0.0,
+        "为什么这样写": 0.55,
+        "读者视角提示": 0.8
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 97,
+        "关键词": 0,
+        "为什么这样写": 86,
+        "读者视角提示": 36
+      },
+      "cjk_ratio": {
+        "中文理解": 0.83,
+        "关键词": 0.0,
+        "为什么这样写": 0.72,
+        "读者视角提示": 0.56
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 79,
+        "关键词": 0,
+        "为什么这样写": 91,
+        "读者视角提示": 26
+      },
+      "cjk_ratio": {
+        "中文理解": 0.79,
+        "关键词": 0.0,
+        "为什么这样写": 0.7,
+        "读者视角提示": 0.49
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 91,
+        "关键词": 0,
+        "为什么这样写": 71,
+        "读者视角提示": 38
+      },
+      "cjk_ratio": {
+        "中文理解": 0.81,
+        "关键词": 0.0,
+        "为什么这样写": 0.53,
+        "读者视角提示": 0.88
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 50,
+        "关键词": 0,
+        "为什么这样写": 80,
+        "读者视角提示": 40
+      },
+      "cjk_ratio": {
+        "中文理解": 0.83,
+        "关键词": 0.0,
+        "为什么这样写": 0.65,
+        "读者视角提示": 0.78
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 87,
+        "关键词": 0,
+        "为什么这样写": 68,
+        "读者视角提示": 26
+      },
+      "cjk_ratio": {
+        "中文理解": 0.69,
+        "关键词": 0.0,
+        "为什么这样写": 0.44,
+        "读者视角提示": 0.38
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 58,
+        "关键词": 0,
+        "为什么这样写": 68,
+        "读者视角提示": 37
+      },
+      "cjk_ratio": {
+        "中文理解": 0.81,
+        "关键词": 0.0,
+        "为什么这样写": 0.65,
+        "读者视角提示": 0.76
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 90,
+        "关键词": 0,
+        "为什么这样写": 112,
+        "读者视角提示": 46
+      },
+      "cjk_ratio": {
+        "中文理解": 0.85,
+        "关键词": 0.0,
+        "为什么这样写": 0.73,
+        "读者视角提示": 0.73
+      }
+    },
+    {
+      "block": "原句9",
+      "cjk": {
+        "中文理解": 71,
+        "关键词": 0,
+        "为什么这样写": 84,
+        "读者视角提示": 44
+      },
+      "cjk_ratio": {
+        "中文理解": 0.82,
+        "关键词": 0.0,
+        "为什么这样写": 0.56,
+        "读者视角提示": 0.88
+      }
+    }
+  ],
+  "form": {
+    "h1": "11. Chapter Eleven",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 9,
+    "block_median": 9,
+    "block_range": [
+      5,
+      12
+    ],
+    "profile": "novels",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 9,
+    "quote_long": 0,
+    "segments": 29,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 1619,
+    "block_target": [
+      3,
+      5
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 20 章中位 9、最高 12（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

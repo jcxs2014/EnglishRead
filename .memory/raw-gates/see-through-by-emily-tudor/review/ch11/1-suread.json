@@ -1,0 +1,55 @@
+{
+ "book": "see-through-by-emily-tudor",
+ "chapter": "ch11",
+ "text": "notes/books/novels/see-through-by-emily-tudor/text/ch11_chapter_11.txt",
+ "facts": [
+  {
+   "fact": "Dean 昨晚吃完晚饭、陪 Aubrey 看完她最爱的电影后，把 Aubrey 抱到床上",
+   "anchor": "He carried me to bed after we ate dinner",
+   "start": 288,
+   "end": 328
+  },
+  {
+   "fact": "Dean 上班前戴上 Aubrey 买给他的那顶手术帽",
+   "anchor": "puts on the scrub cap I bought him",
+   "start": 2284,
+   "end": 2318
+  },
+  {
+   "fact": "Aubrey 坦白自己当年因这顶手术帽与男友 Shane 分手——Shane 在 Dean 派对后逼她在他和 Dean 之间二选一",
+   "anchor": "broke up with Shane over that scrub cap",
+   "start": 2633,
+   "end": 2672
+  },
+  {
+   "fact": "Dean 坚持亲手为 Aubrey 做早餐，两人一起吃，Dean 吃时目不转睛看着她",
+   "anchor": "We eat breakfast together",
+   "start": 5795,
+   "end": 5820
+  },
+  {
+   "fact": "Dean 说 Aubrey 在过去 twelve hours 里帮他勾掉了梦想清单上的第二个梦想",
+   "anchor": "in the last twelve hours, by the way",
+   "start": 2011,
+   "end": 2047
+  },
+  {
+   "fact": "Aubrey 亲口宣布 Dean Atwater 正式成为她的男友，两人由挚友确立为恋人",
+   "anchor": "Dean Atwater is my boyfriend",
+   "start": 4865,
+   "end": 4893
+  },
+  {
+   "fact": "Dean 帮 Aubrey 收拾东西、灌满水瓶，并为她打开车门送她离开",
+   "anchor": "gathering my things for me, filling my water",
+   "start": 7260,
+   "end": 7304
+  },
+  {
+   "fact": "章末叙述感叹 twenty four hours 改变了 Aubrey 的一生",
+   "anchor": "how twenty four hours can change your life",
+   "start": 8408,
+   "end": 8450
+  }
+ ]
+}
