@@ -1,0 +1,55 @@
+{
+ "book": "see-through-by-emily-tudor",
+ "chapter": "ch13",
+ "text": "notes/books/novels/see-through-by-emily-tudor/text/ch13_chapter_13.txt",
+ "facts": [
+  {
+   "fact": "Dean 此前已给 Aubrey 做过几百次晚餐，这次准备正式求她当女朋友",
+   "anchor": "made Aubrey dinner hundreds of times",
+   "start": 142,
+   "end": 178
+  },
+  {
+   "fact": "Dean 从前是 Aubrey 的 best friend，这一晚两人正式确立男女朋友关系",
+   "anchor": "who used to be her best friend",
+   "start": 12551,
+   "end": 12581
+  },
+  {
+   "fact": "Dean 把 Aubrey 从料理台抱到床上，两人当晚发生关系",
+   "anchor": "carry her to my bed, and lose myself",
+   "start": 8232,
+   "end": 8268
+  },
+  {
+   "fact": "Aubrey 说在 Shane 之后做过检查一切正常，且在服用避孕药",
+   "anchor": "after Shane, I got tested",
+   "start": 10815,
+   "end": 10840
+  },
+  {
+   "fact": "Dean 说自己一两年前做过检查，认识 Aubrey 后没与任何人发生关系",
+   "anchor": "I got tested a year or two ago",
+   "start": 11256,
+   "end": 11286
+  },
+  {
+   "fact": "Dean 说这是童年以来第一次在暴风雨夜安睡整晚，Aubrey 当时醒着防他惊醒",
+   "anchor": "slept through the night while it stormed",
+   "start": 14159,
+   "end": 14199
+  },
+  {
+   "fact": "Dean 洗好草莓和蓝莓，用两碗希腊酸奶加燕麦为 Aubrey 做了早餐",
+   "anchor": "washing the strawberries and blueberries",
+   "start": 16770,
+   "end": 16810
+  },
+  {
+   "fact": "Aubrey 计划研究老房子及其历史，并叫上 Coop 和 Maven 定行动方案；Dean 条件是不单独进屋",
+   "anchor": "do some research on the house",
+   "start": 18054,
+   "end": 18083
+  }
+ ]
+}
