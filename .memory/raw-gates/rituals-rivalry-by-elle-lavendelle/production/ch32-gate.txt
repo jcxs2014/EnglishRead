@@ -1,0 +1,132 @@
+gate.sh 中途中止（set -u 未定义变量等），以上为中止前的输出。
+gate.sh 中途中止（set -u 未定义变量等），以上为中止前的输出。
+=== lane ===
+完整 lane（有 epub）
+
+=== ① verify_quotes（引语逐字，对 epub；--full 关闭 52 字符指纹盲区）===
+
+⚠️ 全书共 1 条短引语（<20 flat 字符）未被校验——按规则须人工 grep 兜底
+
+=== 总计 210/210 引文可核实（100%）；完全干净文件 33/33；正文章节 0 提取 0；总览 0 提取转交 0；--full 整串取证 0 ===
+
+=== ② check_vocab（词汇真实性/例句/分档）===
+词条行合计: 503
+--- FAIL (0) ---
+--- WARN (31) ---
+
+=== ③ check_entities（梗概实体一致性）===
+=== 实体一致性检测：33 个梗概段 / 0 个文件存在未知实体 ===
+
+=== ④ corruption_scan（编辑损坏，进门禁）===
+  ✅ FAIL 0 处（U+FFFD / 双句号）
+  报告 0 处（中文重复片段 / 句中插入 / 占位崩坏）——**不判红，需人工判**
+
+=== ⑤ sweep_full（引语整串 flat）===
+  ✅ 本章命中 210 ｜ ⚠️ 跨章 0 ｜ 🔶 跨标签拼接 0 ｜ ❌ 全书查无 0
+
+=== ⑥ check_short_quotes（<20 字符短引语兜底）===
+  ✅ 命中 1 ｜ ⚠️ 在别的章 0 ｜ 🔶 跨标签拼接 0 ｜ 🔧 B类语料缺 0 ｜ ❌ 全书查无 0
+  口径：正文章节按本章核；总览文件（00_*）按全书核
+
+=== ⑦ 逐章归属 check_chapter_quotes（不降级）===
+ch00 prologue.md                               ch00 prologue.md: 4/4 in ch00 text
+ch01 sterling.md                               ch01 sterling.md: 5/5 in ch01 text
+ch02 aurora.md                                 ch02 aurora.md: 6/6 in ch02 text
+ch03 3 sterling.md                             ch03 3 sterling.md: 6/6 in ch03 text
+ch04 4 aurora.md                               ch04 4 aurora.md: 4/4 in ch04 text
+ch05 5 sterling.md                             ch05 5 sterling.md: 8/8 in ch05 text
+ch06 6 aurora.md                               ch06 6 aurora.md: 6/6 in ch06 text
+ch07 7 sterling.md                             ch07 7 sterling.md: 5/5 in ch07 text
+ch08 8 aurora.md                               ch08 8 aurora.md: 6/6 in ch08 text
+ch09 9 sterling.md                             ch09 9 sterling.md: 6/6 in ch09 text
+ch10 10 aurora.md                              ch10 10 aurora.md: 8/8 in ch10 text
+ch11 11 sterling.md                            ch11 11 sterling.md: 6/6 in ch11 text
+ch12 12 auror.md                               ch12 12 auror.md: 4/4 in ch12 text
+ch13 13 sterling.md                            ch13 13 sterling.md: 8/8 in ch13 text
+ch14 14 aurora.md                              ch14 14 aurora.md: 6/6 in ch14 text
+ch15 15 sterling.md                            ch15 15 sterling.md: 6/6 in ch15 text
+ch16 16 aurora.md                              ch16 16 aurora.md: 10/10 in ch16 text
+ch17 17 aurora.md                              ch17 17 aurora.md: 4/4 in ch17 text
+ch18 18 sterling.md                            ch18 18 sterling.md: 8/8 in ch18 text
+ch19 19 aurora.md                              ch19 19 aurora.md: 6/6 in ch19 text
+ch20 20 sterling.md                            ch20 20 sterling.md: 4/4 in ch20 text
+ch21 21 aurora.md                              ch21 21 aurora.md: 6/6 in ch21 text
+ch22 22 sterling.md                            ch22 22 sterling.md: 8/8 in ch22 text
+ch23 23 aurora.md                              ch23 23 aurora.md: 5/5 in ch23 text
+ch24 24 sterling.md                            ch24 24 sterling.md: 7/7 in ch24 text
+ch25 25 aurora.md                              ch25 25 aurora.md: 8/8 in ch25 text
+ch26 26 sterling.md                            ch26 26 sterling.md: 7/7 in ch26 text
+ch27 27 aurora.md                              ch27 27 aurora.md: 6/6 in ch27 text
+ch28 28 sterling.md                            ch28 28 sterling.md: 7/7 in ch28 text（另有 1 条短引语未校验）
+ch29 29 aurora.md                              ch29 29 aurora.md: 8/8 in ch29 text
+ch30 30 sterling.md                            ch30 30 sterling.md: 7/7 in ch30 text
+ch31 31 aurora.md                              ch31 31 aurora.md: 8/8 in ch31 text
+ch32 32 aurora.md                              ch32 32 aurora.md: 7/7 in ch32 text
+（逐章归属：全部 X/X in 本章 text）
+
+=== ⑧ 块覆盖对账（每块都进 verify_quotes）===
+✅ 块覆盖对账：33 个文件，每块都进了 verify_quotes 校验
+
+=== ⑨ 导航/总结层英文核对（六道门禁盲区）===
+  ℹ️ epub 二级参考集：Rituals  Rivalry (Witches of Starbrook) (Elle Lavendelle) (z-library.sk, 1lib.sk, z-lib.sk).epub（380620 flat 字符）　—— text/ 查无而 epub 命中将判**提示型**不判红
+  ❌ ch31 31 aurora.md: 「This is the moment / I can't」本章查无（全书亦无）
+  ❌ ch31 31 aurora.md: 「I'm starting to want it, too / barely admitted it to myself」本章查无（全书亦无）
+  ❌ ch32 32 aurora.md: 「I need to know what we are / can’t keep doing this」本章查无（全书亦无）
+  ❌ ch32 32 aurora.md: 「not supposed to be the plan」本章查无（全书亦无）
+  
+  === 导航/总结层英文核对：❌ 4 ｜ ⚠️ 0 ===
+
+=== ⑩ sweep_analysis_inline（分析层行内英文）===
+=== 分析层行内英文逐字核查（rituals-rivalry-by-elle-lavendelle）===
+  ✅ 逐字 1258 ｜ ⚠️ 跨章 19 ｜ 🔶 拼接 16 ｜ 🟠 部分命中 29 ｜ 🟡 词形 0 ｜ ⚪ 术语 0 ｜ 🔧B类语料缺 0 ｜ ❌ 零命中 0 ｜ 跳过 242
+
+=== ⑪ structure.py audit（结构；子项检查是假阴性高发点，0 不等于齐）===
+  本书主流子项（自推断，不套外部模板）：中文理解、为什么这样写、关键词、读者视角提示 ｜ 引语众数 6
+  ❌ 结构缺陷 0 ｜ ⚠️ 提示 0 ｜ 🔀 映射不一致 0
+
+=== ⑫ structure.py anchor（关键词锚定）===
+  ❌ 凭空造词 0 处（词全书查无）
+  ⚠️ 松散关键词 0 处（词在全书内、只是不在本引语块——多半是中译英或章内他处）
+
+=== ⑬ 空段扫描（必备章节标题在 ≠ 内容在）===
+=== 空段扫描：0 处 ===
+
+=== ⑭ verify_overview_quotes（总览三篇引语；有 00_* 才跑）===
+⚠️ 本书体裁 profile 要求 3 篇总览，实有 0（提示型：书可能尚未写完，不判红）
+
+=== ⑮ check_overview_full（章节标签对账 + H1 语义；条件性）===
+（无总览三篇，本项不适用）
+
+=== ⑯ check_xref_chapter（分析层跨章指认；❌阻断 / ⚠️须人工读行）===
+=== 分析层跨章指认核对（rituals-rivalry-by-elle-lavendelle）===
+  参照集：text/（54 个提取件） + epub 交叉验证 ；只认「chNN 后 20 字符内、且不跨中文分句标点」的反引号片段
+  ✅ 归章正确 0 ｜ ❌ 伪造（全书查无）0 ｜ ⚠️ 移章（不在被引章）0
+
+=== ⑰ check_quote_blocks（引语块结构：前缀/编号/孤儿/泄漏）===
+=== 引语块结构对账（rituals-rivalry-by-elle-lavendelle）===
+  带前缀的 `> **原句 N:**` 行：33 个文件共 211 行
+  ✅ 前缀完整 · 编号连续无撞车 · 无孤儿分析 · 无自查泄漏（E/F）
+
+=== ⑱ structure.py keywords（块覆盖度 / 关键词锚定 / 拼接红线）===
+=== 引语块覆盖度：33 个 md，阻断型 0 处 ／ 提示型 1 处 ===
+
+=== ⑲ check_chinese_layer（中文层：分析字段必须是中文、不能是空话）===
+=== 汇总：211 个引语块 | 合格分析密度 100% | 整层夹杂率 0% | 阻断型 0 | 提示型 48 ===
+=== 结论：无阻断型 ===
+
+=== ⑳ 整书体检（bookform --all，判据与 chapter.sh 相同）===
+  整书体检 33 章（与 `chapter.sh` 同一实现；只报其他 lane 不查的维度）
+  ℹ️ 总览三篇未做（本体裁要求 3 篇，完工前必须）
+  汇总：空引号 0 章 ｜ 模板套话 0 章 ｜ 残句 0 章 ｜ 块数越界 0 章 ｜ 形态偏离 0 章 ｜ 无法判定 0 章（引语/子项/关键词/中文密度另有 lane，本项不重复计）
+
+=== ㉑ 总览轻量体检 ===
+❓ 无总览文件；体裁要求 3 篇
+
+=== ㉒ 章号对账（md ↔ text）===
+❌ 少写的章：ch33（2541 词）、ch34（3121 词）、ch35（930 词）、ch36（1747 词）、ch37（720 词）、ch38（2361 词）、ch39（1531 词）、ch40（3067 词）、ch43（1183 词）、ch44（1866 词）、ch45（1584 词）、ch46（2291 词）、ch47（1541 词）、ch48（552 词）
+  ⚠️ text/ ch41 无对应 md，但原文仅 351 词——按非正文件（致谢/前言）放过
+  ⚠️ text/ ch42 无对应 md，但原文仅 31 词——按非正文件（致谢/前言）放过
+=== 章号对账：md 33 章 ｜ text/ 49 章 ｜ 偏移 +0 ｜ 少写 14 ｜ 短件放过 2 ｜ 无原文 0 ===
+结论：❌ 有阻断（少写章节）
+══ 退出码层：1 个 lane 报阻断 → ㉒章号对账 ══
+══ 正门结论：阻断型（文本层 ❌ 5 条 ｜ 退出码层 1 个 lane）——退出码 1 ══
