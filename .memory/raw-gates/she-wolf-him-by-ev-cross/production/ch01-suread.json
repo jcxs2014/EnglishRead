@@ -1,0 +1,37 @@
+{
+ "book": "she-wolf-him-by-ev-cross",
+ "chapter": "ch01",
+ "text": "notes/books/novels/she-wolf-him-by-ev-cross/text/ch01_the_lost_sheep.txt",
+ "facts": [
+  {
+   "fact": "法语原诗开篇：钟声唤羊归栏，牧人数羊后关门。",
+   "anchor": "La cloche appelle les brebis au bercail.",
+   "start": 35,
+   "end": 75
+  },
+  {
+   "fact": "其中一只（母羊）低下头，被告知\"她就将这样活\"。",
+   "anchor": "One of them bows her head.",
+   "start": 769,
+   "end": 795
+  },
+  {
+   "fact": "夜仍会从缝隙进来，带着冷杉、石头与血的气味；祈祷与门闩都拦不住。",
+   "anchor": "Still, night enters through the cracks.",
+   "start": 837,
+   "end": 876
+  },
+  {
+   "fact": "羊毛下藏着饥饿，牙关后咬着怒气；树林不必称呼就认得它们，风把它们带向钟声之外。",
+   "anchor": "There are hungers hidden beneath wool,",
+   "start": 995,
+   "end": 1033
+  },
+  {
+   "fact": "早晨门还关着、火在低下去、钟在响，麦秆里空出一个位置，树林不肯说是什么把她带走。",
+   "anchor": "One place lies empty in the straw.",
+   "start": 1225,
+   "end": 1259
+  }
+ ]
+}
