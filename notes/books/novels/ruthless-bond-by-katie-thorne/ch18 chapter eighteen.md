@@ -50,9 +50,9 @@ modified: "2026-11-28"
 **为什么这样写**：“lock clicks shut”把抽象纽带写成可听见的机械动作，省略号模拟语言跟不上身体变化；旧症状被一次性命名并封存。
 **读者视角提示**：关系并没有在此时才开始，只是到这一刻才从牵引变成不可逆的绑定。
 
-> **原句 7:** "I don’t answer with words. I pull his mouth to mine and kiss him and I taste copper, my blood on his lips, and I don’t care."
-**中文理解**：Sophia 没有用语言回答，而是拉过 Dominic 再次吻他；她尝到铜味，那是自己在他唇上的血，而她并不在意。
-**关键词**：don’t answer / kiss / copper / don’t care
+> **原句 7:** "“Mine,” he says. … “You’re mine.” … I don’t answer with words. I pull his mouth to mine and kiss him and I taste copper, my blood on his lips, and I don’t care."
+**中文理解**：Dominic 说 Sophia 属于自己；她没有用语言回答，而是拉过 Dominic 再次吻他。她尝到铜味，那是自己在他唇上的血，而她并不在意。
+**关键词**：Mine / kiss / copper / don’t care
 **为什么这样写**：语言缺席与主动拉近并置，说明她选择用行动回应；“copper”把印记变成双方都能尝到的共同证据。
 **读者视角提示**：她接受的不只是 Dominic，也包括这次绑定在她身体上留下的痕迹。
 
