@@ -1,0 +1,50 @@
+[
+ {
+  "fact": "Isa phoned the Lilith's Brood and reported a disturbance as Left Hand",
+  "anchor": "Left Hand, reporting a disturbance,",
+  "start": 961,
+  "end": 996
+ },
+ {
+  "fact": "Isa dismissed the incident to the initiate as a witches' feud gone too far and not worth following up",
+  "anchor": "Appears to be some sort of feud between witches gone too far. Nothing worth following up on.",
+  "start": 1935,
+  "end": 2027
+ },
+ {
+  "fact": "Isa arrived in mid-afternoon at a small secluded cabin hidden by a wall of trees",
+  "anchor": "Isa arrived at their destination—a small, simple cabin tucked away from the road by a wall of trees.",
+  "start": 3137,
+  "end": 3237
+ },
+ {
+  "fact": "Isa paced three times around the cabin to undo and reset its protective charms and hexes",
+  "anchor": "Isa paced three times around the cabin, untangling the layers of protections they’d cast on it",
+  "start": 3355,
+  "end": 3449
+ },
+ {
+  "fact": "Isa realized that two of their oldest friends were dead",
+  "anchor": "Two of Isa’s oldest friends were dead.",
+  "start": 8039,
+  "end": 8077
+ },
+ {
+  "fact": "Isa concluded that one of their other two oldest friends was the murderer",
+  "anchor": "one of them did this. One of them was a murderer.",
+  "start": 8162,
+  "end": 8211
+ },
+ {
+  "fact": "Isa decided they needed to draw out Sybil and Rachel before either acted",
+  "anchor": "They needed to draw out Sybil and Rachel before one of them caught on and took action themselves.",
+  "start": 10276,
+  "end": 10373
+ },
+ {
+  "fact": "Isa planned to act at the new moon in a couple weeks when magical power would be at its lowest",
+  "anchor": "The new moon would come in a couple weeks, and power would be at its lowest.",
+  "start": 11555,
+  "end": 11631
+ }
+]

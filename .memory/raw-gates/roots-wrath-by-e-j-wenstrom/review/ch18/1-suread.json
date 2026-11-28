@@ -1,0 +1,50 @@
+[
+ {
+  "fact": "周一笔试前，Everyn 坐到 Alicia 床边，给众人分发小瓶药水。",
+  "anchor": "Drink this,” Everyn said, plopping down on the foot of Alicia’s bed. She handed around small vials.",
+  "start": 551,
+  "end": 650
+ },
+ {
+  "fact": "Alicia、Sybil 随 Isa 举瓶，三人一口喝下药水，Isa 感到一阵温暖的刺痛。",
+  "anchor": "They took it down in a single shot, and a warm, tingling flush came over Isa as it settled.",
+  "start": 1711,
+  "end": 1802
+ },
+ {
+  "fact": "Bea 接过 Alicia 递来的最后一瓶药水，毫不犹豫一口喝下。",
+  "anchor": "Bea brightened and took it. She downed it in a gulp without question.",
+  "start": 2179,
+  "end": 2248
+ },
+ {
+  "fact": "周一笔试：七点五十分（ten to eight）的警告钟响起，三年级学生带着笔和空白答题羊皮纸进入餐厅，整点开考。",
+  "anchor": "The warning bell gonged at ten to eight, and the third years filed into the dining hall with their pens and blank test parchments.",
+  "start": 2686,
+  "end": 2816
+ },
+ {
+  "fact": "周三魔药试炼中，Martinez 教授念出“Revelare”，在羊皮纸上列出三个目标：退烧、找出丢失之物、增长财富。",
+  "anchor": "Revelare.” She swished her wrist, and a list took shape on the parchment in flourished script—not of potions to complete, but goals to accomplish:",
+  "start": 9934,
+  "end": 10080
+ },
+ {
+  "fact": "Sybil 先加热坩埚，再走到材料架逐一闻嗅、品尝并分簇摆好，最后才写配比。",
+  "anchor": "Sybil started her cauldron heating, then wandered back to the shelves of ingredients.",
+  "start": 10222,
+  "end": 10307
+ },
+ {
+  "fact": "开考一小时后，房间另一端的坩埚爆炸，灰色黏液腐蚀桌面，Martinez 教授赶过去，Isa 因分心失去一小时的计量。",
+  "anchor": "An hour in, a cauldron exploded at the far end of the room.",
+  "start": 11493,
+  "end": 11552
+ },
+ {
+  "fact": "周五上午，整个四年级挤在 Berriman 教授实验室外的走廊里，排队等候被叫名参加最终试炼。",
+  "anchor": "Friday morning, the entire fourth year piled into the hall outside Professor Berriman’s lab and waited their turn.",
+  "start": 13451,
+  "end": 13565
+ }
+]

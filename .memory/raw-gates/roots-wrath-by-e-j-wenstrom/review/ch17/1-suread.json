@@ -1,0 +1,50 @@
+[
+ {
+  "fact": "Alicia invited Isa to join the pentam's trip to the woods that night to do spells from the leather-bound book",
+  "anchor": "We’re going out to the woods tonight to definitely not do any of the spells in this text.",
+  "start": 236,
+  "end": 325
+ },
+ {
+  "fact": "Alicia ordered Bea to make room and told Isa to sit beside her",
+  "anchor": "“Bea, make room.” Then she pointed to Isa. “Sit.”",
+  "start": 476,
+  "end": 525
+ },
+ {
+  "fact": "Alicia explained that after the basic witching exams professors select students for their pentams, an apprenticeship",
+  "anchor": "After we take the basic witching exams, the professors select us for their pentams. Apprenticeships.",
+  "start": 1251,
+  "end": 1351
+ },
+ {
+  "fact": "Everyn said students whom no professor chooses are out, calling it the great purge",
+  "anchor": "They call it the great purge.",
+  "start": 1586,
+  "end": 1615
+ },
+ {
+  "fact": "Alicia said students in Professor Berriman's pentam tend to go on to extraordinary things after Millinocket",
+  "anchor": "The students who get into her pentam tend to go on to extraordinary things after Millinocket,",
+  "start": 2521,
+  "end": 2614
+ },
+ {
+  "fact": "Everyn revealed Sybil's mom is the current Lilith and brought all her old pentam friends into her coven",
+  "anchor": "One is the Lilith right now,” Everyn added, nodding to Sybil. “Sybil’s mom.",
+  "start": 2687,
+  "end": 2762
+ },
+ {
+  "fact": "Rachel explained the witching exams are three trials on different days: a written test, a potions lab, and a secret one-on-one trial with Professor Berriman",
+  "anchor": "The witching exams are set up in three trials, each on a different day,",
+  "start": 3032,
+  "end": 3103
+ },
+ {
+  "fact": "Headmaster Wildes suspended Alicia and Isa for a full week; Rachel tutored them daily and it became the most valuable week of Isa's time at Millinocket",
+  "anchor": "it turned out to be the most valuable week of Isa’s time at Millinocket.",
+  "start": 4718,
+  "end": 4790
+ }
+]
