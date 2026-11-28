@@ -81,7 +81,7 @@ modified: "2026-11-28"
 > **原句 10:** "Now, I would only get a brief taste before an eternity locked away. … My eyes settled on the statue that I knew held Ordina. She was always the only one of my sisters as rebellious as me. I thought back to that last night, when I had dismissed her warnings. I wished so much now that I had brought her with me. … I wished I wasn't alone. … I was risking everything. Risking my own freedom, and my ability to free them. All for a man I would have once killed on sight."
 
 **中文理解**：如今我只尝一口，就要被锁回永恒。……目光落在 Ordina 的雕像上——姐妹里唯一一个和我一样叛逆的。我回想起最后一夜，那时我把她的警告当耳旁风。现在多希望我带了她一起。……多希望我不孤独。……我在赌上一切。赌自己的自由，赌放了她们的能力——全为一个当年见面就会杀掉的男人。
-**关键词**：a brief taste before an eternity / as rebellious as me / I wished I wasn't alone. / a man I would have once killed on sight
+**关键词**：a brief taste before an eternity / as rebellious as me / I wished I wasn't alone. / would have once killed on sight
 **为什么这样写**：赌注清单分三行列出（自己的自由/放人的能力/那个男人）——最后一句的定语（would have once killed on sight）把爱情的前史（敌意）一并入账；对 Ordina 的后悔与 "alone" 的重复是全章最软的两句——叛逆者的孤独税，缴给了同一个人。
 **读者视角提示**：记住"killed on sight"的对照——第 10 章小巷对质时她真有机会杀他；这条旧账如今读起来像另一个人的日记。
 
@@ -92,7 +92,7 @@ modified: "2026-11-28"
 **为什么这样写**：告解的对象是石头——她把家人当活人通信，社会只看见怪女人；道歉的内容薄到只有三句，却背着全部三百年的账。"想成功"而非"会成功"的措辞诚实到心碎——她已在为失败写遗嘱，遗嘱里只有态度没有结果。
 **读者视角提示**：记住这场告解的听众——Ordina（下一章的战力被 Lucas 的旧情人故事侧写）；她对家人的每句低语都在为"如果失败"布置遗言。
 
-> **原句 12:** "As I turned to leave, a flash of silver caught my eye. … When I looked up, a man was standing there. A graying mass of wild hair partially covered his eyes, but his lips curved into a mischievous smile. The combination made it difficult to place his age. … His sudden appearance startled me enough that I stumbled a step backwards, and he reached out a hand to catch my wrist. … He wore the red-stitched robes of the Fratelli. Before I could pull myself away, he had steadied me, stepping closer and whispering so only we could hear. … "Hello, Marella.""
+> **原句 12:** "When I looked up, a man was standing there. A graying mass of wild hair partially covered his eyes, but his lips curved into a mischievous smile. The combination made it difficult to place his age. … His sudden appearance startled me enough that I stumbled a step backwards, and he reached out a hand to catch my wrist. … He wore the red-stitched robes of the Fratelli. Before I could pull myself away, he had steadied me, stepping closer and whispering so only we could hear. … "Hello, Marella.""
 
 **中文理解**：我转身要走，一点银光晃进眼里。……抬头，一个男人站在那儿。蓬乱的灰白头发半遮着眼睛，嘴角却翘出一个坏笑——两样加在一起，让人猜不出年龄。……他凭空出现吓了我一跳，我踉跄后退一步，他伸手抓住了我的手腕。……他穿着 Fratelli 的红边袍。我还没来得及挣脱，他已经稳住我、贴近、压低声音耳语到只有我们俩听得见。……「你好，Marella。」
 **关键词**：a flash of silver / difficult to place his age / catch my wrist / "Hello, Marella."
