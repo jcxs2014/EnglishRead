@@ -1,0 +1,55 @@
+{
+ "book": "ruthless-bond-by-katie-thorne",
+ "chapter": "ch02",
+ "text": "notes/books/novels/ruthless-bond-by-katie-thorne/text/ch02_chapter_two.txt",
+ "facts": [
+  {
+   "fact": "Sophia 在父亲公寓看到洗净的咖啡杯，意识到父亲心脏病发当天仍完成了日常动作。",
+   "anchor": "His coffee cup is in the drying rack.",
+   "start": 1179,
+   "end": 1216
+  },
+  {
+   "fact": "Sophia 从抽屉、西装、书本与地板的细微错位判断，有人专业地搜查过公寓并试图复原。",
+   "anchor": "Someone searched this place.",
+   "start": 3612,
+   "end": 3640
+  },
+  {
+   "fact": "Sophia 在父亲冬衣内衬发现黑色 Moleskine 密码本，确认父亲用她童年学会的密码把本子留给她。",
+   "anchor": "He meant this for me.",
+   "start": 6825,
+   "end": 6846
+  },
+  {
+   "fact": "两名穿深色西装的男子在 Sophia 解密码三小时后上门，代表 Voronov 邀请她见面。",
+   "anchor": "Two men are standing in my father’s hallway when I open the door.",
+   "start": 6939,
+   "end": 7004
+  },
+  {
+   "fact": "Sophia 回忆 Viktor Voronov 曾投资父亲的餐厅，父亲因此长期对 Voronov 家族保持忠诚。",
+   "anchor": "Only that the Voronovs had given him an opportunity when he needed one and that loyalty mattered.",
+   "start": 8305,
+   "end": 8402
+  },
+  {
+   "fact": "Sophia 第一次见到 Dominic，灰色眼睛与握手热度引发她无法解释的生理吸引。",
+   "anchor": "But it’s his eyes that stop me.",
+   "start": 11502,
+   "end": 11533
+  },
+  {
+   "fact": "Dominic 声称 Marco 代表公司管理资金，死时有一笔巨额未结余额。",
+   "anchor": "But at the time of his death, there was an outstanding balance.",
+   "start": 13534,
+   "end": 13597
+  },
+  {
+   "fact": "Sophia 明知安排具有强制性，仍选择进入 Voronov 组织，以查清父亲隐藏什么以及真正死因。",
+   "anchor": "Because the truth is, this is exactly where I want to be.",
+   "start": 16575,
+   "end": 16632
+  }
+ ]
+}
