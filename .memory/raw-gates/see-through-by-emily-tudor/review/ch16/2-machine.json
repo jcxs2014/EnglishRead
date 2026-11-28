@@ -1,0 +1,439 @@
+{
+  "chapter": 16,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/see-through-by-emily-tudor/ch16 run and devil.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/see-through-by-emily-tudor/text/ch16_chapter_16.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "She stops at the spot where he died, resting her hand on the floor and closing her eyes, taking a few deep breaths as sh",
+          "ok": true,
+          "pos": 953
+        },
+        {
+          "text": "\"It's pitch black in here, besides a few candles lit around the house that Aubrey set out. She wanted to see if anything",
+          "ok": true,
+          "pos": 1209
+        }
+      ],
+      "words": 100
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "\"This is where he died.\" Her eyes fill with tears, glistening in the low light as she pats the floor. \"I missed you. I'm",
+          "ok": true,
+          "pos": 1671
+        },
+        {
+          "text": "\"But this time, she flips all the way to the beginning, stares at the first page for a second, then rips it out.\"",
+          "ok": true,
+          "pos": 1977
+        }
+      ],
+      "words": 57
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "My parents got me this for Christmas one year. Adrian and I decided we would keep track of the ghosts in it. Whenever we",
+          "ok": true,
+          "pos": 2333
+        }
+      ],
+      "words": 42
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "\"So this is my brother's old room. He used to bang on the walls like crazy and drive me nuts at night, but then he alway",
+          "ok": true,
+          "pos": 3257
+        },
+        {
+          "text": "\"Bang!\"",
+          "ok": true,
+          "pos": 3434
+        },
+        {
+          "text": "\"\"Woah,\" Cooper says as he swings the camera towards the sound. I can see his hands shaking a little bit already. \"Did y",
+          "ok": true,
+          "pos": 3440
+        }
+      ],
+      "words": 64
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "That was exactly what he used to do, except normally, after that, he—\"",
+          "ok": true,
+          "pos": 3868
+        },
+        {
+          "text": "\"Thump. Thump.\"",
+          "ok": true,
+          "pos": 3938
+        },
+        {
+          "text": "\"Would do it twice,\" Aubrey finishes her thought. \"I think it's him.\"",
+          "ok": true,
+          "pos": 3952
+        }
+      ],
+      "words": 29
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "\"Adrian, are you still here with us?\"",
+          "ok": true,
+          "pos": 5537
+        },
+        {
+          "text": "\"She's sweeping for a few seconds before a voice comes through. \"Yes.\"\"",
+          "ok": true,
+          "pos": 5573
+        },
+        {
+          "text": "\"\"Oh my,\" is all I can manage. We've only gotten a few things on the spirit box before, but nothing as point blank as th",
+          "ok": true,
+          "pos": 5640
+        }
+      ],
+      "words": 46
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "\"Is there anything you want to say?\"",
+          "ok": true,
+          "pos": 5760
+        },
+        {
+          "text": "\"There's a few beats of static before something else comes through.\"",
+          "ok": true,
+          "pos": 5795
+        },
+        {
+          "text": "\"\"Run.\"\"",
+          "ok": true,
+          "pos": 5861
+        },
+        {
+          "text": "\"Her eyebrows pinch, and my entire body goes cold, so I take the thermometer from my bag and see that the temperature he",
+          "ok": true,
+          "pos": 5866
+        },
+        {
+          "text": "\"Then, it jumps to ninety four—almost all the way up.\"",
+          "ok": true,
+          "pos": 6159
+        },
+        {
+          "text": "\"\"Big EMF spike over here.\"",
+          "ok": true,
+          "pos": 6212
+        }
+      ],
+      "words": 95
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "\"It's him.\" Her face lights up. \"Adrian, can you tell me what we used to do for fun when we were little?\"",
+          "ok": true,
+          "pos": 6237
+        },
+        {
+          "text": "\"More static sweeps, and she asks the question again.\"",
+          "ok": true,
+          "pos": 6338
+        },
+        {
+          "text": "\"\"With the wheels. Remember?\"\"",
+          "ok": true,
+          "pos": 6391
+        },
+        {
+          "text": "\"\"Roller,\" comes through first. Then, \"skate.\"\"",
+          "ok": true,
+          "pos": 6418
+        },
+        {
+          "text": "\"I know he taught her how to skateboard, so not too far off, but not totally correct either. This is weird. First, he te",
+          "ok": true,
+          "pos": 6460
+        }
+      ],
+      "words": 93
+    },
+    {
+      "block": "原句9",
+      "no": 9,
+      "segments": [
+        {
+          "text": "\"The cross necklace I always wear.\" He's still shaking. \"It felt like someone pulled on it, and then I felt someone grab",
+          "ok": true,
+          "pos": 7123
+        },
+        {
+          "text": "\"\"I'll find it.\" Just as I start looking around, I see Aubrey step out of her brother's room, checking in on us.\"",
+          "ok": true,
+          "pos": 7327
+        }
+      ],
+      "words": 64
+    },
+    {
+      "block": "原句10",
+      "no": 10,
+      "segments": [
+        {
+          "text": "\"Devil,\" comes through the box, and just as the three of us look at one another, wondering if we heard that right, somet",
+          "ok": true,
+          "pos": 7803
+        }
+      ],
+      "words": 31
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 104,
+        "关键词": 0,
+        "为什么这样写": 78,
+        "读者视角提示": 52
+      },
+      "cjk_ratio": {
+        "中文理解": 0.86,
+        "关键词": 0.0,
+        "为什么这样写": 0.62,
+        "读者视角提示": 0.85
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 59,
+        "关键词": 0,
+        "为什么这样写": 68,
+        "读者视角提示": 44
+      },
+      "cjk_ratio": {
+        "中文理解": 0.8,
+        "关键词": 0.0,
+        "为什么这样写": 0.77,
+        "读者视角提示": 0.75
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 44,
+        "关键词": 0,
+        "为什么这样写": 69,
+        "读者视角提示": 34
+      },
+      "cjk_ratio": {
+        "中文理解": 0.64,
+        "关键词": 0.0,
+        "为什么这样写": 0.62,
+        "读者视角提示": 0.47
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 62,
+        "关键词": 0,
+        "为什么这样写": 60,
+        "读者视角提示": 45
+      },
+      "cjk_ratio": {
+        "中文理解": 0.75,
+        "关键词": 0.0,
+        "为什么这样写": 0.69,
+        "读者视角提示": 0.7
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 35,
+        "关键词": 0,
+        "为什么这样写": 70,
+        "读者视角提示": 39
+      },
+      "cjk_ratio": {
+        "中文理解": 0.65,
+        "关键词": 0.0,
+        "为什么这样写": 0.65,
+        "读者视角提示": 0.74
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 49,
+        "关键词": 0,
+        "为什么这样写": 75,
+        "读者视角提示": 38
+      },
+      "cjk_ratio": {
+        "中文理解": 0.6,
+        "关键词": 0.0,
+        "为什么这样写": 0.73,
+        "读者视角提示": 0.73
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 67,
+        "关键词": 0,
+        "为什么这样写": 74,
+        "读者视角提示": 44
+      },
+      "cjk_ratio": {
+        "中文理解": 0.71,
+        "关键词": 0.0,
+        "为什么这样写": 0.6,
+        "读者视角提示": 0.63
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 84,
+        "关键词": 0,
+        "为什么这样写": 75,
+        "读者视角提示": 47
+      },
+      "cjk_ratio": {
+        "中文理解": 0.65,
+        "关键词": 0.0,
+        "为什么这样写": 0.6,
+        "读者视角提示": 0.81
+      }
+    },
+    {
+      "block": "原句9",
+      "cjk": {
+        "中文理解": 66,
+        "关键词": 0,
+        "为什么这样写": 72,
+        "读者视角提示": 35
+      },
+      "cjk_ratio": {
+        "中文理解": 0.71,
+        "关键词": 0.0,
+        "为什么这样写": 0.7,
+        "读者视角提示": 0.65
+      }
+    },
+    {
+      "block": "原句10",
+      "cjk": {
+        "中文理解": 30,
+        "关键词": 0,
+        "为什么这样写": 86,
+        "读者视角提示": 45
+      },
+      "cjk_ratio": {
+        "中文理解": 0.73,
+        "关键词": 0.0,
+        "为什么这样写": 0.74,
+        "读者视角提示": 0.71
+      }
+    }
+  ],
+  "form": {
+    "h1": "16. Chapter Sixteen",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 10,
+    "block_median": 9,
+    "block_range": [
+      5,
+      12
+    ],
+    "profile": "novels",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 10,
+    "quote_long": 0,
+    "segments": 28,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 1551,
+    "block_target": [
+      3,
+      5
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 20 章中位 9、最高 12（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}
