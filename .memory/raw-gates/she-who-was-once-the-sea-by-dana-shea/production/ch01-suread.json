@@ -1,0 +1,55 @@
+{
+ "book": "she-who-was-once-the-sea-by-dana-shea",
+ "chapter": "ch01",
+ "text": "notes/books/novels/she-who-was-once-the-sea-by-dana-shea/text/ch01_chapter_1_garrett.txt",
+ "facts": [
+  {
+   "fact": "Garrett 从图片认知的 Rossaia 是石楼与石板路的迷宫，但实际抵达时城市的死气超出预期；车站无人查票，转身就走毫无阻碍。",
+   "anchor": "I knew from pictures that Rossaia would be a built-up maze of densely populated stone buildings and cobblestone streets.",
+   "start": 30,
+   "end": 150
+  },
+  {
+   "fact": "接站人 Brother Lucas 着黑袍红边、头顶红帽，面貌刻满沟壑；人群对他警惕避让——Fratelli 在城里不是陌生人但令人不安。",
+   "anchor": "He wore a long, black robe with red trim and a red cap atop what was left of his thin, graying hair.",
+   "start": 1544,
+   "end": 1644
+  },
+  {
+   "fact": "Garrett 认真考虑跳回火车直奔亚得里亚海、把这次中年危机变成假期；两个内心声音（没人会知道 vs 我会知道）对峙后，双脚不受指令地跟了上去。",
+   "anchor": "For a moment, I debated not doing exactly that.",
+   "start": 2464,
+   "end": 2511
+  },
+  {
+   "fact": "Fratelli 修道院外观与街景无异、没有任何标识；大门锁古怪，只有 Brother Marco 掌握开门诀窍，其余人只会硬拧。",
+   "anchor": "Whatever I expected of the monastery, the Fratelli Monastery was decidedly not it.",
+   "start": 3185,
+   "end": 3267
+  },
+  {
+   "fact": "门厅是白色大理石圆厅，六扇黑门像轮辐均匀分布，门柱顶摆红玫瑰，上方挂着系列油画。",
+   "anchor": "The room was circular, and the floor was polished white marble, so shiny it could almost be used as a mirror.",
+   "start": 5035,
+   "end": 5144
+  },
+  {
+   "fact": "油画按时间讲城史：最左人鱼与人类在古运河边分食面包，越往右越黑暗——孩子尸体冲上岸、鱼人挂上鱼钩，直到最现代的一幅：Fratelli 们联手对抗长鳃尖牙怪。",
+   "anchor": "Each one depicted a different scene—the painting on the furthest left was peaceful.",
+   "start": 5489,
+   "end": 5572
+  },
+  {
+   "fact": "Lucas 揭示画家 Alfredo 年老偏颇夸张；真相更可怕：新月夜出猎的人鱼与常人无异，且多出自 Old King 家族、多数是极美的女人。",
+   "anchor": "\"In reality, they’re much more terrifying because they don’t look like this.",
+   "start": 7009,
+   "end": 7085
+  },
+  {
+   "fact": "Garrett 嘲讽\"邪恶不可能保持美丽\"，Lucas 不答只笑；电梯里 Garrett 盯着怪物发亮的眼睛胃里涌起恐惧，最终承认 monster hunting 就是他的召唤。",
+   "anchor": "\"I can’t imagine that they’d be that beautiful,\"",
+   "start": 7441,
+   "end": 7489
+  }
+ ]
+}
