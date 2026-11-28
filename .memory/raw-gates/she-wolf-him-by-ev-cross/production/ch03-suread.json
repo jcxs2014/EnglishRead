@@ -1,0 +1,61 @@
+{
+ "book": "she-wolf-him-by-ev-cross",
+ "chapter": "ch03",
+ "text": "notes/books/novels/she-wolf-him-by-ev-cross/text/ch03_2_the_stranger.txt",
+ "facts": [
+  {
+   "fact": "陌生人黄昏骑马进村，下马按着马颈打量全村——Agnès 认出那动作：和她动笔前掂量一具身体的方式一样。",
+   "anchor": "measuring us the way I take a body's measure before I start.",
+   "start": 1204,
+   "end": 1264
+  },
+  {
+   "fact": "陌生人不向神父下跪，只给一线点头；Reynaud 嘴唇抿薄——Agnès 知道顶撞 Reynaud 的人付账很慢。",
+   "anchor": "He gives the bare inch of a nod you'd hand a farmer you'd never met, and Reynaud's mouth goes thin.",
+   "start": 2024,
+   "end": 2123
+  },
+  {
+   "fact": "陌生人明言来杀 Beast：\"If it's the kind of thing that can be killed. Mostly it is.\"——把村人的死难说成一种他路过惯了的天气。",
+   "anchor": "\"I've come to kill it.\" The stranger's voice is low and carries without trying, a voice built for market squares.",
+   "start": 2310,
+   "end": 2423
+  },
+  {
+   "fact": "村人转述：Beast 在下方山谷已三个月，国王的枪手来过又走、一无所获。",
+   "anchor": "The King's own marksmen come and gone with nothing to show for it.",
+   "start": 3328,
+   "end": 3394
+  },
+  {
+   "fact": "陌生人答\"它们都是同一只，直到进了土——然后就是肉，下一个山谷有自己的\"。",
+   "anchor": "\"They're all the same one,\" the stranger says, \"until they're in the ground. Then it's meat, and the next valley has its own.\"",
+   "start": 3457,
+   "end": 3583
+  },
+  {
+   "fact": "有人低声起疑：Beast 找上村子那一周他就来杀它——\"好像他早就知道活儿在哪\"；这念头一旦松开就压不住。",
+   "anchor": "Almost like he knew where to come for the work.",
+   "start": 2854,
+   "end": 2901
+  },
+  {
+   "fact": "Reynaud 安排他住巷尾寡妇的后屋，明说\"我们把客人放在看得见的地方\"——教区老规矩，实为监视。",
+   "anchor": "We keep our guests where we can see them, here. It's an old parish custom.",
+   "start": 4832,
+   "end": 4906
+  },
+  {
+   "fact": "灰眼睛扫过人群、在她身上停了一息——Thibault 立刻过来把手臂压上她肩头，全村都看见了；陌生人看完\"她是什么（被拥有）\"便移开眼；她怒起又咽下。",
+   "anchor": "And the stranger's eyes take in the arm and the man it belongs to, then move off me, done, having seen what I am.",
+   "start": 6610,
+   "end": 6723
+  },
+  {
+   "fact": "结尾她没爬上阁楼，封了火站在父亲鼾声里——她把自己缩到村子留给这种女人的空位里过活，但今晚她塞不进那个空位。",
+   "anchor": "I've made myself small enough for the space the village leaves a woman like me. Tonight I don't fit it.",
+   "start": 8880,
+   "end": 8983
+  }
+ ]
+}
