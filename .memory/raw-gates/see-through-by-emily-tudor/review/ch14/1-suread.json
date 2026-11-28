@@ -1,0 +1,55 @@
+{
+ "book": "see-through-by-emily-tudor",
+ "chapter": "ch14",
+ "text": "notes/books/novels/see-through-by-emily-tudor/text/ch14_chapter_14.txt",
+ "facts": [
+  {
+   "fact": "Aubrey 与 Dean 向 Maven、Cooper 布置分工；Cooper 自称深信无法解释的事物，Dean 笑说如今二对二，Maven 是来给她最好的朋友助阵的",
+   "anchor": "it’s two against two",
+   "start": 691,
+   "end": 711
+  },
+  {
+   "fact": "Aubrey 宣布调查从她家的殡仪馆入口开始：家族常年经营殡仪业务，地下室有带冷冻柜的停尸间",
+   "anchor": "start at the funeral home entrance",
+   "start": 983,
+   "end": 1017
+  },
+  {
+   "fact": "Aubrey 交代父母分工：母亲负责防腐，父亲负责殡葬安排事宜",
+   "anchor": "mom handled the embalming, and my dad",
+   "start": 1211,
+   "end": 1248
+  },
+  {
+   "fact": "Aubrey 给 Cooper 派任务：跟随她和 Dean 进屋，随身再扛一台摄像机跟拍",
+   "anchor": "you’ll be carrying another camera",
+   "start": 1484,
+   "end": 1517
+  },
+  {
+   "fact": "通常在关键位置另放四台摄像机事后回看，这次交给驻守车库控制中心的 Maven 实时盯看",
+   "anchor": "have four other cameras in key locations",
+   "start": 2439,
+   "end": 2479
+  },
+  {
+   "fact": "Aubrey 低声承认：自最后一次见到 Adrian 之后，她再没回过自己的家",
+   "anchor": "been back in my house since I saw Adrian",
+   "start": 1938,
+   "end": 1978
+  },
+  {
+   "fact": "Aubrey 把最终决定权交给 Dean：屋里一旦失控，由他负责把两人（把她）撤出",
+   "anchor": "I want you to have the final say",
+   "start": 5682,
+   "end": 5714
+  },
+  {
+   "fact": "Dean 称 Aubrey 为自己的女友，请她去街角两人最爱的馆子吃晚饭，她吻了他作答",
+   "anchor": "treat my beautiful girlfriend to dinner",
+   "start": 7321,
+   "end": 7360
+  }
+ ]
+}
