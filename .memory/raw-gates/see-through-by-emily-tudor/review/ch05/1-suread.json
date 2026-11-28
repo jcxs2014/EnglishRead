@@ -1,0 +1,55 @@
+{
+ "book": "see-through-by-emily-tudor",
+ "chapter": "ch05",
+ "text": "notes/books/novels/see-through-by-emily-tudor/text/ch05_chapter_5.txt",
+ "facts": [
+  {
+   "fact": "走廊的摄像机是 Dean 架的，另一台在他们即将进入的、上次出事故的操作室里",
+   "anchor": "Dean set up to record the hallway",
+   "start": 140,
+   "end": 173
+  },
+  {
+   "fact": "Dean 扫视操作室、停在手术台方向；他的相机无法对焦、电池从满格掉到几乎没电，他当场换电池，Aubrey 解释这是鬼魂在借电求沟通",
+   "anchor": "Dean takes a sweep of the room",
+   "start": 829,
+   "end": 859
+  },
+  {
+   "fact": "Dean 把 REM pod 递给 Aubrey，她把它放到操作台上打开，喊话「亮一次就算你想谈」",
+   "anchor": "Dean hands me the REM pod",
+   "start": 1279,
+   "end": 1304
+  },
+  {
+   "fact": "迟迟无回应，Aubrey 两次挥手演示灯亮起，问它是否参与了那场灾难手术；Dean 看见屏幕上刚闪过一道怪异条纹",
+   "anchor": "I walk over to it, waving my hand",
+   "start": 2371,
+   "end": 2404
+  },
+  {
+   "fact": "Aubrey 骂它是「懦夫还是杀人犯」后，REM pod 今晚第一次亮起；她再问是不是主刀医生，灯又亮",
+   "anchor": "The pod in front of me lights up",
+   "start": 3664,
+   "end": 3696
+  },
+  {
+   "fact": "Aubrey 把手术刀放上手术床试探（Dean 问她刀是哪来的），灯再亮；她宣告对方是害死无辜者后自杀、无法安息的医生",
+   "anchor": "I place a scalpel down on the bed",
+   "start": 3931,
+   "end": 3964
+  },
+  {
+   "fact": "刷手间窗户传来 three thumps 吓到 Aubrey——紧接着又是三声 Bang! Bang! Bang!，她身边空气冻得冰冷",
+   "anchor": "Three thumps from the window",
+   "start": 4369,
+   "end": 4397
+  },
+  {
+   "fact": "Aubrey 后颈被烫出包、手臂被灼伤、灯光闪烁；Dean 抓住她完好的手臂拖她出房间，发现两道抓痕（又红又烫）与手臂脖子上的红线，她发烧几乎昏倒，被抱下楼放进卡车后斗；Dean 说她的安全是第一优先、相机之后再取",
+   "anchor": "grab my good arm, dragging me out of the room",
+   "start": 4969,
+   "end": 5014
+  }
+ ]
+}
