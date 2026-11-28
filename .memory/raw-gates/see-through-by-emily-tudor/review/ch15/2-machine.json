@@ -1,0 +1,343 @@
+{
+  "chapter": 15,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/see-through-by-emily-tudor/ch15 cold silver slab.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/see-through-by-emily-tudor/text/ch15_chapter_15.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "I don't want to open the door. I don't even know why I came. My parents always forbid me and Adrian from coming down her",
+          "ok": true,
+          "pos": 16
+        },
+        {
+          "text": "\"Now, I am one, but coming down here is making me feel like a little kid again, except this time, I don't have my other ",
+          "ok": true,
+          "pos": 175
+        },
+        {
+          "text": "\"Pain runs through my entire body as I think about what's happened.\"",
+          "ok": true,
+          "pos": 425
+        }
+      ],
+      "words": 99
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "I slowly walk over to the table, my lungs barely able to take anything in. He looks so",
+          "ok": true,
+          "pos": 1129
+        },
+        {
+          "text": "dead. Some people at the services like to say their loved ones look like they're asleep, but he doesn't look asleep—he l",
+          "ok": true,
+          "pos": 1216
+        },
+        {
+          "text": "\"He doesn't look asleep. That's the stupidest thing I've ever heard.\"",
+          "ok": true,
+          "pos": 1424
+        }
+      ],
+      "words": 67
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "\"I'm sorry I wasn't there for you.\"",
+          "ok": true,
+          "pos": 1844
+        },
+        {
+          "text": "\"He doesn't move. Doesn't respond. Obviously, I knew he wouldn't, but it still aches the same not hearing his voice.\"",
+          "ok": true,
+          "pos": 1876
+        },
+        {
+          "text": "\"\"I'll miss you as long as I've known you, Adrian. I love you.\"",
+          "ok": true,
+          "pos": 1989
+        },
+        {
+          "text": "\"\"I love you,\" I hear a whisper, turning all around to see if there's someone else in here with me. There isn't. It's ju",
+          "ok": true,
+          "pos": 2048
+        },
+        {
+          "text": "\"Or maybe that was one final message from my brother.\"",
+          "ok": true,
+          "pos": 2198
+        }
+      ],
+      "words": 85
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "\"I—\" My voice stops in my tracks because my brother is now sitting up, eyes still closed, mouth still shut. \"Adrian?\"",
+          "ok": true,
+          "pos": 2251
+        },
+        {
+          "text": "\"He says nothing. I must officially be losing it. There's no way this is actually happening. I go to head for the door, ",
+          "ok": true,
+          "pos": 2365
+        }
+      ],
+      "words": 57
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "\"Aubs? Aubrey?\" Dean's hand is waving in front of my face, his other hand grasping my shoulder as I snap out of the memo",
+          "ok": true,
+          "pos": 2535
+        },
+        {
+          "text": "\"\"Yeah, yes, I-I'm sorry. I went somewhere else for a second.\"\"",
+          "ok": true,
+          "pos": 2679
+        },
+        {
+          "text": "\"\"A second? More like a few minutes. You started shaking, Aubs. Where did you go just now?\"\"",
+          "ok": true,
+          "pos": 2738
+        },
+        {
+          "text": "\"\"A memory from after Adrian died, one I'd forgotten about.\"",
+          "ok": true,
+          "pos": 2827
+        }
+      ],
+      "words": 70
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "\"You are strong, and you are capable. No matter what happens tonight, we will be okay. I'm with you every step of the wa",
+          "ok": true,
+          "pos": 3567
+        },
+        {
+          "text": "\"\"I know.\" I grab his hand where it rests on my cheek. \"You were my strength after what happened to Adrian. Sometimes, I",
+          "ok": true,
+          "pos": 3712
+        },
+        {
+          "text": "\"He leans in, his forehead touching mine. \"You did that yourself, Aubrey. I was just lucky enough to watch you do it.\"",
+          "ok": true,
+          "pos": 3864
+        }
+      ],
+      "words": 82
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "I don't know what the night will bring, but I do have a feeling in my gut that something is going to happen, for better ",
+          "ok": true,
+          "pos": 6927
+        },
+        {
+          "text": "\"That'll never happen again, but that doesn't mean my brother is gone. Tonight might just be proof of that.\"",
+          "ok": true,
+          "pos": 7226
+        }
+      ],
+      "words": 79
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 118,
+        "关键词": 0,
+        "为什么这样写": 89,
+        "读者视角提示": 30
+      },
+      "cjk_ratio": {
+        "中文理解": 0.83,
+        "关键词": 0.0,
+        "为什么这样写": 0.74,
+        "读者视角提示": 0.47
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 82,
+        "关键词": 0,
+        "为什么这样写": 72,
+        "读者视角提示": 41
+      },
+      "cjk_ratio": {
+        "中文理解": 0.84,
+        "关键词": 0.0,
+        "为什么这样写": 0.53,
+        "读者视角提示": 0.55
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 103,
+        "关键词": 0,
+        "为什么这样写": 83,
+        "读者视角提示": 56
+      },
+      "cjk_ratio": {
+        "中文理解": 0.79,
+        "关键词": 0.0,
+        "为什么这样写": 0.63,
+        "读者视角提示": 0.9
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 61,
+        "关键词": 0,
+        "为什么这样写": 88,
+        "读者视角提示": 40
+      },
+      "cjk_ratio": {
+        "中文理解": 0.75,
+        "关键词": 0.0,
+        "为什么这样写": 0.78,
+        "读者视角提示": 0.89
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 67,
+        "关键词": 0,
+        "为什么这样写": 72,
+        "读者视角提示": 41
+      },
+      "cjk_ratio": {
+        "中文理解": 0.73,
+        "关键词": 0.0,
+        "为什么这样写": 0.59,
+        "读者视角提示": 0.79
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 87,
+        "关键词": 0,
+        "为什么这样写": 69,
+        "读者视角提示": 32
+      },
+      "cjk_ratio": {
+        "中文理解": 0.76,
+        "关键词": 0.0,
+        "为什么这样写": 0.57,
+        "读者视角提示": 0.32
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 85,
+        "关键词": 0,
+        "为什么这样写": 88,
+        "读者视角提示": 43
+      },
+      "cjk_ratio": {
+        "中文理解": 0.88,
+        "关键词": 0.0,
+        "为什么这样写": 0.75,
+        "读者视角提示": 0.86
+      }
+    }
+  ],
+  "form": {
+    "h1": "15. Chapter Fifteen",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 7,
+    "block_median": 9,
+    "block_range": [
+      5,
+      12
+    ],
+    "profile": "novels",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 7,
+    "quote_long": 0,
+    "segments": 22,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 1454,
+    "block_target": [
+      3,
+      5
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 20 章中位 9、最高 12（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

@@ -1,0 +1,55 @@
+{
+ "book": "see-through-by-emily-tudor",
+ "chapter": "ch15",
+ "text": "notes/books/novels/see-through-by-emily-tudor/text/ch15_chapter_15.txt",
+ "facts": [
+  {
+   "fact": "Aubrey 悄悄下到停尸间，看见双胞胎兄弟 Adrian 躺在冰冷的银色停尸台上",
+   "anchor": "sneaking down to the morgue",
+   "start": 371,
+   "end": 398
+  },
+  {
+   "fact": "小时候 Aubrey 和 Adrian 不顾父母禁令，常偷偷来这栋殡仪馆里四处查探，这成了她最怀念的回忆",
+   "anchor": "Adrian and I used to come down here",
+   "start": 669,
+   "end": 704
+  },
+  {
+   "fact": "Adrian 的葬礼就在明天，明天他将下葬；这是 Aubrey 在棺木前与他的最后告别",
+   "anchor": "The funeral is tomorrow",
+   "start": 1692,
+   "end": 1715
+  },
+  {
+   "fact": "回忆里 Aubrey 听到一声 I love you 的低语后，Adrian 竟坐了起来（双眼仍闭）",
+   "anchor": "my brother is now sitting up",
+   "start": 2373,
+   "end": 2401
+  },
+  {
+   "fact": "Dean 在她眼前挥手、抓住她的肩，把走神 a few minutes、浑身发抖的 Aubrey 从回忆里唤回",
+   "anchor": "hand is waving in front of my face",
+   "start": 2649,
+   "end": 2683
+  },
+  {
+   "fact": "Dean 喊 Cooper 帮忙架设摄像头，两人先进入老宅内部；Aubrey 和 Maven 留守车库盯监视屏",
+   "anchor": "Dean waves him over, and they disappear",
+   "start": 5142,
+   "end": 5181
+  },
+  {
+   "fact": "Cooper 举着咖啡杯招呼大家开始今晚的捉鬼行动，把刚抹掉眼泪的 Aubrey 逗笑",
+   "anchor": "Cooper raises a coffee cup",
+   "start": 4244,
+   "end": 4270
+  },
+  {
+   "fact": "Maven 守在车库桌前负责盯屏幕，手边放着 three coffees",
+   "anchor": "Maven sits at the desk with her three coffees",
+   "start": 7128,
+   "end": 7173
+  }
+ ]
+}
