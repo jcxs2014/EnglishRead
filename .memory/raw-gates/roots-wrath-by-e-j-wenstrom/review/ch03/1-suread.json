@@ -1,0 +1,50 @@
+[
+ {
+  "fact": "Alicia 穿过西翼走廊走进 Professor Berriman 的实验室，把包放在旧书桌上。",
+  "anchor": "her feet led her toward Professor Berriman’s lab without thinking",
+  "start": 215,
+  "end": 280
+ },
+ {
+  "fact": "执行人曾威胁：若 Alicia 不同意参会，就到她的律所办公室露面。",
+  "anchor": "She even threatened to show up at her firm’s office if Alicia didn’t agree",
+  "start": 478,
+  "end": 552
+ },
+ {
+  "fact": "Isa 先走进实验室，Alicia 质问她在这里做什么。",
+  "anchor": "Alicia’s expression soured into a grimace. “What are you doing here?”",
+  "start": 2250,
+  "end": 2319
+ },
+ {
+  "fact": "Rachel 接着溜进房间，Alicia 叫她离开。",
+  "anchor": "Alicia looked past Isa to find Rachel slipping into the room.",
+  "start": 2831,
+  "end": 2892
+ },
+ {
+  "fact": "第四个女巫 Everyn 推门进入房间。",
+  "anchor": "a fourth witch pushed into the room.",
+  "start": 3510,
+  "end": 3546
+ },
+ {
+  "fact": "Sybil 到场，Isa 称这是重聚并说她迟到了。",
+  "anchor": "“Welcome to the reunion.” Isa sighed. “You’re late.”",
+  "start": 5298,
+  "end": 5350
+ },
+ {
+  "fact": "五个女巫等待时，房间前方的时钟走到整点后两分钟。",
+  "anchor": "The clock at the front of the room ticked. Two minutes after the hour.",
+  "start": 6397,
+  "end": 6467
+ },
+ {
+  "fact": "执行人——短发、手拿公文包的矮小女人——进门挡住 Alicia 的去路。",
+  "anchor": "with short hair that flew in every direction and a briefcase in her hand.",
+  "start": 6767,
+  "end": 6840
+ }
+]

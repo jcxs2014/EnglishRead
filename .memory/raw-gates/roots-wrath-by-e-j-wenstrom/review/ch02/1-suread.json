@@ -1,0 +1,50 @@
+[
+ {
+  "fact": "Alicia deliberately took a seat at the edge of the last row, leaving herself a quick exit.",
+  "anchor": "She took a seat at the edge of the last row of the temple",
+  "start": 166,
+  "end": 223
+ },
+ {
+  "fact": "Millinocket upheld a dozen ancient rituals, one at each full moon of the calendar.",
+  "anchor": "a dozen different ancient rituals Millinocket upheld",
+  "start": 811,
+  "end": 863
+ },
+ {
+  "fact": "The insufferable witch from the foyer came up to Alicia and gestured for her to scoot.",
+  "anchor": "The same insufferable witch from the foyer stood over her",
+  "start": 1256,
+  "end": 1313
+ },
+ {
+  "fact": "Headmaster Wildes took the podium and calmed the room to silence with a pattern of finger motions.",
+  "anchor": "Headmaster Wildes took the podium, still draped in the same black lace",
+  "start": 1594,
+  "end": 1664
+ },
+ {
+  "fact": "The headmaster's incantation summoned the golden urn holding Professor Berriman's ashes to the front.",
+  "anchor": "summoning the gleaming golden urn encasing Professor Berriman",
+  "start": 2071,
+  "end": 2132
+ },
+ {
+  "fact": "Sybil's mother, the former Lilith, spoke as one of Professor Berriman's notable former pentam students.",
+  "anchor": "including Sybil’s mother, the former Lilith",
+  "start": 2776,
+  "end": 2819
+ },
+ {
+  "fact": "Alicia scanned the crowded room during the speech to confirm Sybil was nowhere to be seen.",
+  "anchor": "to be sure Sybil was nowhere to be seen",
+  "start": 3034,
+  "end": 3073
+ },
+ {
+  "fact": "The moment the ceremony ended, Alicia got to her feet and headed for the door.",
+  "anchor": "Alicia bolted to her feet and turned to the door",
+  "start": 5130,
+  "end": 5178
+ }
+]

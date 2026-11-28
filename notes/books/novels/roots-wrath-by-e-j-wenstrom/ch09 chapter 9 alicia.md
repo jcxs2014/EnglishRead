@@ -38,7 +38,7 @@ modified: "2026-11-28"
 **读者视角提示**：这一句解释了为什么 Alicia 会和 Isa 上床——不是和解，而是两个顶级力量在互相确认对方还在。
 
 > **原句 5:** "She was lost in a labyrinth of tangled roots sprawled across Millinocket’s back campus, dressed in her old school uniform. A bloodcurdling scream flooded her ears, piercing and endless. A second voice joined in, and another, until five voices all shrieked in a terrible chorus."
-**中文理解**：她迷失在密利诺克后校区 蔓延的纠根迷宫里，穿着她的旧校服。一声令人毛骨悚然的尖叫灌满耳朵，尖利而无休无止。第二个声音加入，又一个，直到五个声音汇成可怕的合唱。
+**中文理解**：她迷失在密利诺克后校区蔓延的纠根迷宫里，穿着她的旧校服。一声令人毛骨悚然的尖叫灌满耳朵，尖利而无休无止。第二个声音加入，又一个，直到五个声音汇成可怕的合唱。
 **关键词**：lost / labyrinth / tangled / roots
 **为什么这样写**：把「五人团」的神话颠倒过来——她们的和声曾是魔力来源，如今成了尖叫的合唱。「旧校服」把时间钉回起点，说明这场噩梦与入学那天的承诺同源。
 **读者视角提示**：五个声音意味着梦里的「她」也在尖叫——Alicia 既是受害者，也是加害者之一。这个认知是她后来一直不肯回学校的根。

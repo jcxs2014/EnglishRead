@@ -1,0 +1,50 @@
+[
+ {
+  "fact": "Alicia 从母亲钱包拿走全部现金偷偷离家，坐车从 Boston 一路到缅因州 Middle-of-nowhere，在 Millinocket 站下车",
+  "anchor": "she snuck away from the house with all the cash in her mother",
+  "start": 101,
+  "end": 162
+ },
+ {
+  "fact": "Alicia 在 Millinocket 车站下车，拎着行李箱在长椅上等了数小时，没人来接",
+  "anchor": "She got off at the Millinocket station.",
+  "start": 337,
+  "end": 376
+ },
+ {
+  "fact": "Bea 结巴着问 Alicia 是不是为 Millinocket School 而来",
+  "anchor": "A—are—are you—are you here for M-Millinocket School?",
+  "start": 3388,
+  "end": 3440
+ },
+ {
+  "fact": "Alicia 与 Bea 互通姓名与来处：Alicia 来自 Boston area，对方说自己是 Bea",
+  "anchor": "Alicia. Boston area. You?",
+  "start": 3800,
+  "end": 3825
+ },
+ {
+  "fact": "Bea 说寄养父母出事，所有孩子被送回去，随后他们被拆散安置",
+  "anchor": "My foster parents got in trouble and all us kids went back.",
+  "start": 4344,
+  "end": 4403
+ },
+ {
+  "fact": "Bea 谈到来一所学校待满整整七年（seven years）令她难以想象",
+  "anchor": "The idea of staying at one school for an entire seven years?",
+  "start": 4943,
+  "end": 5003
+ },
+ {
+  "fact": " Professor Blake 从面包车驾驶座跳下，喊着送学生去学校，Alicia 把行李箱塞进车后部",
+  "anchor": "An energetic young woman with a pixie cut sprang from the driver",
+  "start": 5535,
+  "end": 5599
+ },
+ {
+  "fact": "约一小时后（An hour or so later），面包车转过弯，前方出现一座 slate-gray 石砌城堡",
+  "anchor": "An hour or so later, the van rounded a corner",
+  "start": 5870,
+  "end": 5915
+ }
+]

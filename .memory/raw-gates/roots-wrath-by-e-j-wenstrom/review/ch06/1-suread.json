@@ -1,0 +1,50 @@
+[
+ {
+  "fact": "Headmaster Wildes welcomes the students to Millinocket Preparatory School and Advanced Studies for Witches and Witching Craft.",
+  "anchor": "Welcome to Millinocket Preparatory School and Advanced Studies",
+  "start": 1315,
+  "end": 1377
+ },
+ {
+  "fact": "Headmaster Wildes names the three pillars of witching etched on the walls: Honor the Self, Honor the Task, Honor the Goddess.",
+  "anchor": "Honor the Self, Honor the Task, Honor the Goddess",
+  "start": 2646,
+  "end": 2695
+ },
+ {
+  "fact": "Headmaster Wildes states that performance is assessed at the end of first and fourth year to decide whether students continue their magical education.",
+  "anchor": "At the end of first and fourth year, your performance will be assessed",
+  "start": 2909,
+  "end": 2979
+ },
+ {
+  "fact": "Professor Blake tells the students to pick a room that will be their home for the next seven years.",
+  "anchor": "This will be your home for the next seven years.",
+  "start": 4059,
+  "end": 4107
+ },
+ {
+  "fact": "Alicia confronts Summer in the dining hall over her clique's behavior and knows she has made an enemy.",
+  "anchor": "She knew she’d made an enemy, but she didn’t care.",
+  "start": 9165,
+  "end": 9215
+ },
+ {
+  "fact": "Alicia and Bea claim the forest clearing as their spot, returning to it after breakfast by the fourth day.",
+  "anchor": "By the fourth day, they returned after breakfast without discussion",
+  "start": 12744,
+  "end": 12811
+ },
+ {
+  "fact": "Everyn accepts the wildflowers Alicia offers as a peace offering and tells Alicia her name.",
+  "anchor": "She took the flowers. “I’m Everyn.",
+  "start": 14277,
+  "end": 14311
+ },
+ {
+  "fact": "Everyn weaves the wildflowers into a tiara, places it on Alicia's head, and calls her queen of the forest.",
+  "anchor": "Now you’re queen of the forest.",
+  "start": 15495,
+  "end": 15526
+ }
+]

@@ -47,7 +47,7 @@ modified: "2026-11-28"
 **中文理解**：所有魔法都必须有反制。能量、平衡什么的。咒语足够小的话你能蒙混过去，不然它就会开始反过来从你身上索取。
 **关键词**：magic / countered / Energy / balance
 **为什么这样写**：Sybil 用「some shit」这种轻蔑的口语讲出全书最硬的规则——魔法守恒，若不反制就「从你身上拿」。私人化的表达方式与普适的法则形成反差，也立刻建立她的权威。
-**读者视角提示**：「taking from you」是日后血誓与金化的理论前身。sybil 随口一句话，预告了 Alicia 的结局。
+**读者视角提示**：「taking from you」是日后血誓与金化的理论前身。Sybil 随口一句话，预告了 Alicia 的结局。
 
 > **原句 7:** "“Sybil,” the dark-haired girl said. She shoved the matches back in her pocket and took a seat. “And this is Rachel.”"
 **中文理解**：「塞比尔。」深发色女孩说。她把火柴塞回口袋，坐了下来。「这是雷切尔。」
