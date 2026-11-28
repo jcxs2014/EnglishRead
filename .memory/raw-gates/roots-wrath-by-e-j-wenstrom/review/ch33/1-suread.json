@@ -1,0 +1,50 @@
+[
+ {
+  "fact": "Sybil rushed to Bea's side after staring at Bea's body",
+  "anchor": "then rushed to Bea’s side.",
+  "start": 883,
+  "end": 909
+ },
+ {
+  "fact": "Sybil tried to lift the felled branch off Bea but the solid gold was too heavy",
+  "anchor": "She tried to lift the branch off Bea, but the solid gold was too heavy.",
+  "start": 912,
+  "end": 983
+ },
+ {
+  "fact": "Isa scoffed at Sybil's plan to get the tree off Bea, calling her Lilith",
+  "anchor": "Isa scoffed. “Lilith.”",
+  "start": 1433,
+  "end": 1455
+ },
+ {
+  "fact": "Rachel stopped Sybil by pulling back her sleeve and saying she was hurt",
+  "anchor": "Stop. Sybil? Stop, you’re hurt.",
+  "start": 1514,
+  "end": 1545
+ },
+ {
+  "fact": "Sybil had a deep gash from her palm across her forearm with blood pulsing from it",
+  "anchor": "A deep gash started at the edge of her palm and split over her forearm.",
+  "start": 1710,
+  "end": 1781
+ },
+ {
+  "fact": "Isa shook Sybil and Sybil's wand dropped from her hand into the snow",
+  "anchor": "her wand dropped from her hand and stuck in the snow",
+  "start": 2050,
+  "end": 2102
+ },
+ {
+  "fact": "Everyn knelt beside Alicia and pulled her arms back until her struggle died",
+  "anchor": "Everyn knelt beside to her and pulled Alicia’s arms back into her",
+  "start": 2287,
+  "end": 2352
+ },
+ {
+  "fact": "Isa said they had to get rid of Bea's body",
+  "anchor": "We have to get rid of the body.",
+  "start": 2504,
+  "end": 2535
+ }
+]

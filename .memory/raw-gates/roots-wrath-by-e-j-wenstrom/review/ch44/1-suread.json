@@ -1,0 +1,50 @@
+[
+ {
+  "fact": "Sybil sat on a bench in a Pennsylvania park, soaked up spring sunshine, watched her baby girl on the swings",
+  "anchor": "Sybil sat on a bench in a Pennsylvania park, soaking up the spring sunshine",
+  "start": 21,
+  "end": 96
+ },
+ {
+  "fact": "The jagged splinter around Sybil's heart was a remainder from her final battle with Isa, and Bea's ghost kept ordering her back",
+  "anchor": "a remainder from her final battle with Isa",
+  "start": 521,
+  "end": 563
+ },
+ {
+  "fact": "Sybil's daughter made a small spark of light twinkle from her finger",
+  "anchor": "a small spark of light twinkled from her finger",
+  "start": 1140,
+  "end": 1187
+ },
+ {
+  "fact": "Sybil's daughter told her mother she had shown the boy about rolly pollies",
+  "anchor": "I showed him about the rolly pollies, Mama!",
+  "start": 1556,
+  "end": 1599
+ },
+ {
+  "fact": "Sybil insisted there must be no magic in front of other people, with no exceptions",
+  "anchor": "No magic in front of other people",
+  "start": 1828,
+  "end": 1861
+ },
+ {
+  "fact": "Sybil promised to teach her daughter a potion if she was good at the park",
+  "anchor": "I’ll teach you how to make a potion that will make all the rolly pollies come to you",
+  "start": 2480,
+  "end": 2564
+ },
+ {
+  "fact": "Sybil charmed the boy to forget his new friend's little trick",
+  "anchor": "Sybil charmed the boy to forget his new friend’s little trick",
+  "start": 2858,
+  "end": 2919
+ },
+ {
+  "fact": "A second voice wished the girl were twice as sharp as her mother with half the hubris, and Sybil gasped",
+  "anchor": "I hope she’s twice as sharp as her mother, with half the hubris",
+  "start": 4019,
+  "end": 4082
+ }
+]

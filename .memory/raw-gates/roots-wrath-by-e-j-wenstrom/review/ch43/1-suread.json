@@ -1,0 +1,50 @@
+[
+ {
+  "fact": "Isa 指责 Sybil 杀了 Alicia 和 Bea",
+  "anchor": "You killed Alicia,” Isa cried. “You killed Bea.",
+  "start": 2194,
+  "end": 2241
+ },
+ {
+  "fact": "Sybil 反击说掩盖一切是 Isa 的主意",
+  "anchor": "It was your idea to cover it all up.",
+  "start": 2846,
+  "end": 2882
+ },
+ {
+  "fact": "Sybil 指责教授 Berriman 把她们逼入绝境",
+  "anchor": "Professor Berriman put us in an impossible situation.",
+  "start": 3849,
+  "end": 3902
+ },
+ {
+  "fact": "Isa 把魔杖刺入 Sybil 体内直达核心",
+  "anchor": "The wand split and wedged deep into Sybil, all the way into her core.",
+  "start": 5510,
+  "end": 5579
+ },
+ {
+  "fact": "Sybil 不再施咒，直接释放力量",
+  "anchor": "Just release.",
+  "start": 5939,
+  "end": 5952
+ },
+ {
+  "fact": "Isa 被 Sybil 释放的力量熔化消亡",
+  "anchor": "Isa was melting.",
+  "start": 6504,
+  "end": 6520
+ },
+ {
+  "fact": "Isa 临死咒语化作木刺刺穿 Sybil 胸部，留下刺但未杀她",
+  "anchor": "Before Sybil could defend herself, the thing cut through her chest.",
+  "start": 6930,
+  "end": 6997
+ },
+ {
+  "fact": "Sybil 十八年来第一次轻松呼吸，确信一切会好起来",
+  "anchor": "for the first time in eighteen years",
+  "start": 9349,
+  "end": 9385
+ }
+]

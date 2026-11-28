@@ -28,7 +28,7 @@ modified: "2026-11-28"
 > **原句 3:** "“You had one job, same as the rest of us. To do abso-fucking-lutely nothing.”"
 **中文理解**：「你和我们有一样的工作，就是他妈的——绝对——什么也别做。」
 **关键词**：same / rest / abso-fucking-lutely / nothing
-**为什么这样写**：Sybil 把「共犯守则」压缩成一句脏话——完美的表面控制，不如「什么都不做」。Alicia 的「主动」在这里成了罪名，而她自以为的表演只是把每个人 都拖下水。
+**为什么这样写**：Sybil 把「共犯守则」压缩成一句脏话——完美的表面控制，不如「什么都不做」。Alicia 的「主动」在这里成了罪名，而她自以为的表演只是把每个人都拖下水。
 **读者视角提示**：这句是全书对「最危险的不是作恶而是多嘴多事」的极致表达，也预告了 ch38 Berriman 对她的同类警告。
 
 > **原句 4:** "Alicia drew up her hands, and Summer braced for the spell, positioning her arms for a shielding charm. But instead of casting, Alicia sucker punched her in the stomach."

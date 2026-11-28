@@ -1,0 +1,50 @@
+[
+ {
+  "fact": "Alicia noted Bea had missed four days of classes and every meal, yet nobody checked on her",
+  "anchor": "she had missed four days of classes and counting",
+  "start": 387,
+  "end": 435
+ },
+ {
+  "fact": "Professor Blake went to Bea's dorm, let herself in, and found the room empty, starting rumors",
+  "anchor": "It was Professor Blake who finally went to Bea’s dorm, let herself in, and found the tidy, sparse room empty.",
+  "start": 623,
+  "end": 732
+ },
+ {
+  "fact": "The professors organized a search for Bea",
+  "anchor": "The professors organized a search.",
+  "start": 896,
+  "end": 930
+ },
+ {
+  "fact": "Alicia showered, dressed, fixed her hair and makeup, and went to Headmaster Wildes's office",
+  "anchor": "she went to Headmaster Wildes’s office.",
+  "start": 2669,
+  "end": 2708
+ },
+ {
+  "fact": "Alicia told Headmaster Wildes what really happened, claiming Bea was unhappy and wanted to return to the normal world",
+  "anchor": "I told Headmaster Wildes what really happened",
+  "start": 3638,
+  "end": 3683
+ },
+ {
+  "fact": "Headmaster Wildes insisted they would need to continue searching because Millinocket could not be seen as a place where students disappear",
+  "anchor": "We certainly will need to go on searching now.",
+  "start": 5140,
+  "end": 5186
+ },
+ {
+  "fact": "Sybil shoved Alicia into the wall, pinned her, and said her one job was to do absolutely nothing",
+  "anchor": "Sybil leaned in close and shoved Alicia into the wall.",
+  "start": 5865,
+  "end": 5919
+ },
+ {
+  "fact": "After Summer gloated at dinner, Alicia sucker punched her in the stomach and walked out",
+  "anchor": "Alicia sucker punched her in the stomach.",
+  "start": 8158,
+  "end": 8199
+ }
+]

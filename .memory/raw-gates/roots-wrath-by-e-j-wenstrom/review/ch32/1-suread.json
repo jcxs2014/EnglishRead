@@ -1,0 +1,50 @@
+[
+ {
+  "fact": "Rachel 把咒语改成五音步格律以增强威力",
+  "anchor": "I put it in pentameter to enhance its power.",
+  "start": 2427,
+  "end": 2471
+ },
+ {
+  "fact": "Professor Berriman 命令五人组当晚就施展新咒并返回汇报结果",
+  "anchor": "Perform it tonight. Report back with your results.",
+  "start": 3044,
+  "end": 3094
+ },
+ {
+  "fact": "Rachel 提议用大橡树作反咒，Alicia 把「oak」写进羊皮纸",
+  "anchor": "She scribbled “oak” in the top corner of the parchment.",
+  "start": 6380,
+  "end": 6435
+ },
+ {
+  "fact": "Sybil 从口袋拿出五小瓶防护药水，其中一瓶被魔法甩飞撞碎",
+  "anchor": "Sybil pulled five little vials from her pocket, each containing a fortification potion",
+  "start": 8654,
+  "end": 8740
+ },
+ {
+  "fact": "Isa 发现林间空地上有六个人，多出的第六人是跟来的 Bea",
+  "anchor": "There’s six of us here.",
+  "start": 10432,
+  "end": 10455
+ },
+ {
+  "fact": "Alicia 把落下的松果变成老鼠，砸到 Bea 头上取笑她",
+  "anchor": "A pinecone dropped from the trees above, transforming mid-fall into a wriggling, furry ball.",
+  "start": 14467,
+  "end": 14559
+ },
+ {
+  "fact": "Alicia 把 Bea 的脸变成尖鼠吻和胡须，声音变成吱吱声",
+  "anchor": "her face had transformed into a pointed snout with whiskers, and her voice was nothing but a squeak.",
+  "start": 18262,
+  "end": 18362
+ },
+ {
+  "fact": "Sybil 失控的魔法击中大橡树，树枝折断砸中并压住 Bea 致死",
+  "anchor": "a broad branch snapped free. It crashed down faster than a blink, faster than anyone could move. Bea squeaked, staring open-mouthed as the branch dropped and pinned her beneath it.",
+  "start": 19576,
+  "end": 19756
+ }
+]

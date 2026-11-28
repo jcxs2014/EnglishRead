@@ -1,0 +1,56 @@
+[
+ {
+  "fact": "Isa 费力眨了一下眼，从被冻结的状态中开始恢复",
+  "anchor": "Isa blinked.",
+  "start": 19,
+  "end": 31
+ },
+ {
+  "fact": "Isa 一天后能自然眨眼，一夜后能动一根手指",
+  "anchor": "Another day and Isa could blink without force, on reflex again. Another night and they managed to twitch a finger.",
+  "start": 247,
+  "end": 361
+ },
+ {
+  "fact": "Isa 挣脱咒语恢复自由，意识到 Sybil 的时间不多了且隐身咒正在失效",
+  "anchor": "They were free. This meant two things. First, that Sybil’s time was limited.",
+  "start": 810,
+  "end": 886
+ },
+ {
+  "fact": "趁住进汽车旅馆房间的一家人去游泳池，Isa 抓住机会行动",
+  "anchor": "When the family who made up the current residents of Isa’s motel room left for the pool, Isa took their chance.",
+  "start": 984,
+  "end": 1095
+ },
+ {
+  "fact": "Isa 察觉腿边有东西后吓了一跳，发现只是那只同样被困住的猫 Judy",
+  "anchor": "Something brushed against their legs and Isa jumped—what the actual hell— but it was only Judy.",
+  "start": 1544,
+  "end": 1639
+ },
+ {
+  "fact": "Isa 偷袭那个父亲，抢走他手里的食物袋",
+  "anchor": "They sucker-punched the man and took the bags of food.",
+  "start": 3319,
+  "end": 3373
+ },
+ {
+  "fact": "Isa 几口吃掉了五个汉堡中的四个",
+  "anchor": "They ravenously consumed four of the five burgers in about as many bites",
+  "start": 4234,
+  "end": 4306
+ },
+ {
+  "fact": "Isa 意识到 Sybil 把自己的计划反过来利用，形成双赢局面",
+  "anchor": "Sybil had worked their own plan against them for a win-win scenario.",
+  "start": 5103,
+  "end": 5171
+ },
+ {
+  "fact": "Isa 在去新奥尔良前，打算先沿东海岸办事",
+  "anchor": "Before they headed to New Orleans—that magic-drained, Lilith-forsaken place—they had errands to run up the East Coast.",
+  "start": 5756,
+  "end": 5874
+ }
+]
