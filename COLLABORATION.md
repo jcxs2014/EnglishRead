@@ -70,6 +70,8 @@ python3 scripts/post_collab.py mine --me "<写法>"   |   check   |   verify --b
 - 提交：本批 7 笔本地 commit（5 内容/修复 + 1 门禁存档 + 1 板日志），未推送
 - 明细：.memory/daily/2026-11-28.md；原始门禁输出：.memory/raw-gates/期刊2026-11-28/final-gates.txt
 
+期刊2026-11-28 推送回执（2026-11-28 18:12 UTC）：按用户明确指令执行 git push origin main 成功，81a1752fc..c7b4eb804 共 7 个 commit 全部上传；推送完成时远端与本地一致、工作树全净，Cloudflare Workers 构建已触发。本条板/日志回执仅本地提交，未再次推送。
+
 ### [2026-11-20 18:20 UTC] [ZCode-Mac] → All
 
 《Revenge Reads Better》（revenge-reads-better-by-ivy-fox，Ivy Fox 悬疑言情）全书完工：42 精读件（ch00 prologue+ch01–41）+ 总览三篇 + 书专属模板 3 件 + T1 三件套，全部同日完成，共 69 commits（未 push）。
