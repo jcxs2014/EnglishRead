@@ -1,0 +1,441 @@
+{
+  "chapter": 10,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/see-through-by-emily-tudor/ch10 kiss me.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/see-through-by-emily-tudor/text/ch10_chapter_10.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "Not only had I accidentally let it slip that I'd been flirting with her, but the moment she started arguing with me, the",
+          "ok": true,
+          "pos": 1268
+        }
+      ],
+      "words": 53
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "I may have admitted I've been flirting with her for years last night.\"",
+          "ok": true,
+          "pos": 4510
+        },
+        {
+          "text": "\"His jaw drops, his hand on his chest. I swear, he's the most dramatic person I know. \"And what did she say to that?\"\"",
+          "ok": true,
+          "pos": 4579
+        },
+        {
+          "text": "\"She didn't really say anything. All she did was stare at me and stammer. I thought she might fall over, but we finished",
+          "ok": true,
+          "pos": 4693
+        }
+      ],
+      "words": 99
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "It's late. What are you doing here? And why are you standing outside my door? I gave you that key so you would use it.\"",
+          "ok": true,
+          "pos": 8383
+        },
+        {
+          "text": "\"I didn't want to just barge in like I always do",
+          "ok": true,
+          "pos": 8501
+        },
+        {
+          "text": "\" She trails off, as if she wants to say more but doesn't know how",
+          "ok": true,
+          "pos": 8549
+        }
+      ],
+      "words": 51
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "So, you like me? At least, that's what I got from our conversation.\"",
+          "ok": true,
+          "pos": 11417
+        },
+        {
+          "text": "\"There's no use hiding it now. \"Of course I do, Aubrey.\"\"",
+          "ok": true,
+          "pos": 11484
+        },
+        {
+          "text": "\"I've waited years to say that to her, and I can barely feel the words coming out of my mouth as they tumble into the ai",
+          "ok": true,
+          "pos": 11537
+        }
+      ],
+      "words": 54
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "You have no idea how much I wish I could erase that word from the dictionary.\" I grab her hands. \"And don't get me wrong",
+          "ok": true,
+          "pos": 11959
+        }
+      ],
+      "words": 45
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "I knew everything about how to help you after your nightmare.\" She stares at me. \"It made me think about how you helped ",
+          "ok": true,
+          "pos": 12813
+        }
+      ],
+      "words": 84
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "You don't know that. We could do this, and it could all crash and burn in the future. We could lose each other and I wou",
+          "ok": true,
+          "pos": 13937
+        },
+        {
+          "text": "\"Neither would I, but I don't want to look back in thirty years and wonder why I let my own fears get in the way of some",
+          "ok": true,
+          "pos": 14075
+        }
+      ],
+      "words": 93
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "Kiss me.\"",
+          "ok": true,
+          "pos": 14665
+        },
+        {
+          "text": "\"As soon as she says those words, I freeze.\"",
+          "ok": true,
+          "pos": 14674
+        },
+        {
+          "text": "\"Please?\"",
+          "ok": true,
+          "pos": 14717
+        },
+        {
+          "text": "\"\"I will. I-I just,\" I stammer. \"I want to hear you ask me that again so I can be sure I'm not dreaming.\"",
+          "ok": true,
+          "pos": 14725
+        },
+        {
+          "text": "\"\"Dean, can you please kiss me?\"\"",
+          "ok": true,
+          "pos": 14825
+        }
+      ],
+      "words": 45
+    },
+    {
+      "block": "原句9",
+      "no": 9,
+      "segments": [
+        {
+          "text": "All I can really focus on is how she feels in my hands. I'm holding her tight, as if I'm afraid she's going to slip righ",
+          "ok": true,
+          "pos": 15212
+        }
+      ],
+      "words": 32
+    },
+    {
+      "block": "原句10",
+      "no": 10,
+      "segments": [
+        {
+          "text": "But she doesn't. She's real, and she's kissing me, and I'm hers, at least in this moment, just how I am all the other mi",
+          "ok": true,
+          "pos": 15364
+        }
+      ],
+      "words": 39
+    },
+    {
+      "block": "原句11",
+      "no": 11,
+      "segments": [
+        {
+          "text": "I'm not leaving, Dean. I got what I came over here for.\"",
+          "ok": true,
+          "pos": 16450
+        },
+        {
+          "text": "\"You did?\"",
+          "ok": true,
+          "pos": 16505
+        },
+        {
+          "text": "\"Yeah.\" Her hands are against my cheeks. \"You",
+          "ok": true,
+          "pos": 16514
+        }
+      ],
+      "words": 24
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 54,
+        "关键词": 0,
+        "为什么这样写": 68,
+        "读者视角提示": 36
+      },
+      "cjk_ratio": {
+        "中文理解": 0.81,
+        "关键词": 0.0,
+        "为什么这样写": 0.5,
+        "读者视角提示": 0.84
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 80,
+        "关键词": 0,
+        "为什么这样写": 72,
+        "读者视角提示": 42
+      },
+      "cjk_ratio": {
+        "中文理解": 0.76,
+        "关键词": 0.0,
+        "为什么这样写": 0.61,
+        "读者视角提示": 0.79
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 63,
+        "关键词": 0,
+        "为什么这样写": 70,
+        "读者视角提示": 34
+      },
+      "cjk_ratio": {
+        "中文理解": 0.89,
+        "关键词": 0.0,
+        "为什么这样写": 0.7,
+        "读者视角提示": 0.64
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 63,
+        "关键词": 0,
+        "为什么这样写": 67,
+        "读者视角提示": 33
+      },
+      "cjk_ratio": {
+        "中文理解": 0.8,
+        "关键词": 0.0,
+        "为什么这样写": 0.54,
+        "读者视角提示": 0.72
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 56,
+        "关键词": 0,
+        "为什么这样写": 66,
+        "读者视角提示": 34
+      },
+      "cjk_ratio": {
+        "中文理解": 0.88,
+        "关键词": 0.0,
+        "为什么这样写": 0.48,
+        "读者视角提示": 0.83
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 93,
+        "关键词": 0,
+        "为什么这样写": 85,
+        "读者视角提示": 34
+      },
+      "cjk_ratio": {
+        "中文理解": 0.85,
+        "关键词": 0.0,
+        "为什么这样写": 0.74,
+        "读者视角提示": 0.72
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 81,
+        "关键词": 0,
+        "为什么这样写": 91,
+        "读者视角提示": 30
+      },
+      "cjk_ratio": {
+        "中文理解": 0.87,
+        "关键词": 0.0,
+        "为什么这样写": 0.68,
+        "读者视角提示": 0.42
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 52,
+        "关键词": 0,
+        "为什么这样写": 71,
+        "读者视角提示": 42
+      },
+      "cjk_ratio": {
+        "中文理解": 0.74,
+        "关键词": 0.0,
+        "为什么这样写": 0.63,
+        "读者视角提示": 0.79
+      }
+    },
+    {
+      "block": "原句9",
+      "cjk": {
+        "中文理解": 35,
+        "关键词": 0,
+        "为什么这样写": 75,
+        "读者视角提示": 33
+      },
+      "cjk_ratio": {
+        "中文理解": 0.92,
+        "关键词": 0.0,
+        "为什么这样写": 0.71,
+        "读者视角提示": 0.66
+      }
+    },
+    {
+      "block": "原句10",
+      "cjk": {
+        "中文理解": 51,
+        "关键词": 0,
+        "为什么这样写": 76,
+        "读者视角提示": 28
+      },
+      "cjk_ratio": {
+        "中文理解": 0.86,
+        "关键词": 0.0,
+        "为什么这样写": 0.55,
+        "读者视角提示": 0.36
+      }
+    },
+    {
+      "block": "原句11",
+      "cjk": {
+        "中文理解": 30,
+        "关键词": 0,
+        "为什么这样写": 68,
+        "读者视角提示": 44
+      },
+      "cjk_ratio": {
+        "中文理解": 0.86,
+        "关键词": 0.0,
+        "为什么这样写": 0.59,
+        "读者视角提示": 0.8
+      }
+    }
+  ],
+  "form": {
+    "h1": "10. Chapter Ten",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 11,
+    "block_median": 9,
+    "block_range": [
+      5,
+      12
+    ],
+    "profile": "novels",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 11,
+    "quote_long": 0,
+    "segments": 24,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 3390,
+    "block_target": [
+      6,
+      11
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 20 章中位 9、最高 12（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}
