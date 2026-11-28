@@ -58,7 +58,7 @@ modified: "2026-11-28"
 
 > **原句 8:** "He saw the Voronovs clearly and stayed for fifteen years anyway. Not because they were good. Because people can be dangerous and loyal, violent and protective, wrong and still worth loving."
 **中文理解**：Marco 看清 Voronov 家族后仍留下十五年，不是因为他们好，而是因为人可以同时危险与忠诚、暴力与保护、错误却仍值得爱。
-**关键词**：saw them clearly / stayed / dangerous and loyal / worth loving
+**关键词**：saw the Voronovs clearly / stayed / dangerous and loyal / worth loving
 **为什么这样写**：句子拒绝简单善恶划分，把父亲的选择从愚蠢或盲从改写为清醒承担；“wrong and still worth loving”也为 Sophia 自己的选择提供伦理先例。
 **读者视角提示**：她不是重复父亲的命运，而是继承他“看清后仍自己决定”的方法。
 
