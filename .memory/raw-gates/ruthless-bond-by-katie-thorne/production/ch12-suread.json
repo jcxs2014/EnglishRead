@@ -1,0 +1,55 @@
+{
+ "book": "ruthless-bond-by-katie-thorne",
+ "chapter": "ch12",
+ "text": "notes/books/novels/ruthless-bond-by-katie-thorne/text/ch12_chapter_twelve.txt",
+ "facts": [
+  {
+   "fact": "Dominic 周一外表无变化，但 Sophia 感到他像吃饱的狮子，带着暴力后的满足与危险。",
+   "anchor": "He’s different on Monday.",
+   "start": 33,
+   "end": 58
+  },
+  {
+   "fact": "Sophia 从父亲客人身上学会识别暴力后的松弛与安静。",
+   "anchor": "My father’s associates would come into the restaurant sometimes wearing that calm like aftershave",
+   "start": 1856,
+   "end": 1953
+  },
+  {
+   "fact": "Sophia 解码父亲最后一段，确认 Voronov 家族不是人类。",
+   "anchor": "Not human.",
+   "start": 4779,
+   "end": 4789
+  },
+  {
+   "fact": "父亲写下“为怪物工作”后仅三周便死亡，Sophia 不再相信是心脏病。",
+   "anchor": "The entry is dated three weeks before his death.",
+   "start": 6649,
+   "end": 6697
+  },
+  {
+   "fact": "Sophia 明知应锁门等待白天，仍在夜里让 Dominic 上楼。",
+   "anchor": "I buzz him in.",
+   "start": 8439,
+   "end": 8453
+  },
+  {
+   "fact": "Dominic 主动触摸并亲吻 Sophia，她的身体在恐惧与欲望之间选择靠近。",
+   "anchor": "He kisses me.",
+   "start": 14554,
+   "end": 14567
+  },
+  {
+   "fact": "Sophia 在亲吻中看见 Dominic 金眼闪光，与 Roman 的眼睛一致。",
+   "anchor": "his eyes, when I look into them, are burning gold at the edges",
+   "start": 17114,
+   "end": 17176
+  },
+  {
+   "fact": "Dominic 离开后，Sophia 承认自己早已被纽带改变，并决定继续查清不可逆的真相。",
+   "anchor": "I’m already undone.",
+   "start": 19278,
+   "end": 19297
+  }
+ ]
+}
