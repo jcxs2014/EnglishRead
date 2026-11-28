@@ -1,0 +1,55 @@
+{
+ "book": "rituals-rivalry-by-elle-lavendelle",
+ "chapter": "ch13",
+ "text": "notes/books/novels/rituals-rivalry-by-elle-lavendelle/text/ch13_13_sterling.txt",
+ "facts": [
+  {
+   "fact": "Leo 打电话给 Sterling，说旧宅正在屋内下雨，请他过来处理。",
+   "anchor": "You can come get this house to stop raining on us",
+   "start": 1238,
+   "end": 1287
+  },
+  {
+   "fact": "Sterling 从十九岁起断续照看旧宅，却从未见过屋内真的下雨。",
+   "anchor": "I’ve been caring for the cottage, on and off, since I was nineteen years old.",
+   "start": 2916,
+   "end": 2993
+  },
+  {
+   "fact": "Sterling 到达旧宅，透过窗户看见雨水从天花板倾泻，确认不是恶作剧。",
+   "anchor": "Even through the windows, I can see rain pouring from the ceilings",
+   "start": 3547,
+   "end": 3613
+  },
+  {
+   "fact": "Aurora 在暴雨中承认 Sterling 可靠可信，而自己的家人总是不在。",
+   "anchor": "You’re reliable. I’ve never known someone like you, someone you can really trust to be there. Not even my own family, as much as I love them. They’re always gone.",
+   "start": 6039,
+   "end": 6201
+  },
+  {
+   "fact": "Sterling 向 Aurora 坦白自己害怕被遗忘、无法留下 legacy。",
+   "anchor": "About being forgotten. About not leaving a legacy, I guess. A legacy like the one your family has.",
+   "start": 8090,
+   "end": 8188
+  },
+  {
+   "fact": "Aurora 透露父亲去世后星辰不再回应，她也彻底无法使用魔法。",
+   "anchor": "The stars stopped talking to me",
+   "start": 11535,
+   "end": 11566
+  },
+  {
+   "fact": "Sterling 承诺保守 Aurora 失魔的秘密。",
+   "anchor": "And I will keep your secret.",
+   "start": 12525,
+   "end": 12553
+  },
+  {
+   "fact": "Sterling 暂不透露自己的魔法种类，Aurora 表示理解并接受彼此各有秘密。",
+   "anchor": "That’s okay. We all have our secrets.",
+   "start": 13894,
+   "end": 13931
+  }
+ ]
+}
