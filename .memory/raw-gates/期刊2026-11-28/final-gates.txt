@@ -1,0 +1,107 @@
+===== parisreview / sweep_journal / exit 0 =====
+=== lane ===
+完整 lane（有可比 src）: 5 篇
+无语料 lane（无 .src.md）: 0 篇  ← 检查没做，不是不合格
+语料残缺 lane（src 空壳/截断）: 0 篇  ← 检查没做，不是不合格
+
+=== 引语逐字（完整 lane 5 篇 / 142 块）===
+✅ 逐字命中      142
+✅ 省略号合法截断 0
+❌ 疑似改写       0
+
+⚠️ 本脚本只覆盖 `>` 引语块。**分析层行内英文、词汇例句、概览层不在口径内**——禁令 3 是本库唯一无低成本机检的缺陷类。
+
+===== parisreview / corruption_scan / exit 0 =====
+
+=== 编辑损坏扫描（2026-11-28_Saturday）===
+  FAIL 0 处（U+FFFD / 双句号）
+  报告 0 处（中文重复片段 / 句中插入 / 占位崩坏）——**不判红，需人工判**
+
+===== parisreview / validate_journal_round / exit 0 =====
+01 The Fire Hose Style of Journalism A Dirge for Salon.md: lines=521 quote_slots=27 quote_blocks=27 paragraphs=14
+02 My Whale Poem.md: lines=522 quote_slots=28 quote_blocks=28 paragraphs=21
+03 Decency and Tradition Colm Tóibín on Thomas Mann and Fatherland.md: lines=591 quote_slots=29 quote_blocks=29 paragraphs=23
+04 August Wilson Unlocked.md: lines=427 quote_slots=23 quote_blocks=23 paragraphs=5
+05 Threads of Imagery Barbara Trapido s Debut Novel Forty Years On.md: lines=578 quote_slots=29 quote_blocks=29 paragraphs=27
+ERRORS 0
+WARNINGS 0
+
+===== brainpickings / sweep_journal / exit 0 =====
+=== lane ===
+完整 lane（有可比 src）: 5 篇
+无语料 lane（无 .src.md）: 0 篇  ← 检查没做，不是不合格
+语料残缺 lane（src 空壳/截断）: 0 篇  ← 检查没做，不是不合格
+
+=== 引语逐字（完整 lane 5 篇 / 115 块）===
+✅ 逐字命中      115
+✅ 省略号合法截断 0
+❌ 疑似改写       0
+
+⚠️ 本脚本只覆盖 `>` 引语块。**分析层行内英文、词汇例句、概览层不在口径内**——禁令 3 是本库唯一无低成本机检的缺陷类。
+
+===== brainpickings / corruption_scan / exit 0 =====
+
+=== 编辑损坏扫描（2026-11-28_Saturday）===
+  FAIL 0 处（U+FFFD / 双句号）
+  报告 0 处（中文重复片段 / 句中插入 / 占位崩坏）——**不判红，需人工判**
+
+===== brainpickings / validate_journal_round / exit 0 =====
+01 The Pain in You and the God in You Carl Jung on the Relationship Between Psychological Suffering and Creativity.md: lines=418 quote_slots=21 quote_blocks=21 paragraphs=14
+02 Nobel Winning Biochemist Gerty Cori on the Single Most Important Element of a Meaningful Life.md: lines=329 quote_slots=16 quote_blocks=16 paragraphs=6
+03 Vladimir Nabokov on What Makes a Good Reader.md: lines=442 quote_slots=24 quote_blocks=24 paragraphs=8
+04 The Third Thing Poet Donald Hall on the Secret to Lasting Love.md: lines=470 quote_slots=23 quote_blocks=23 paragraphs=13
+05 Heart the Heretic The Forgotten Visionary Jane Ellen Harrison on Critical Thinking Emotional Imagination and How to Fix the World.md: lines=560 quote_slots=28 quote_blocks=28 paragraphs=16
+ERRORS 0
+WARNINGS 0
+
+===== lithub / sweep_journal / exit 0 =====
+=== lane ===
+完整 lane（有可比 src）: 4 篇
+无语料 lane（无 .src.md）: 0 篇  ← 检查没做，不是不合格
+语料残缺 lane（src 空壳/截断）: 0 篇  ← 检查没做，不是不合格
+
+=== 引语逐字（完整 lane 4 篇 / 107 块）===
+✅ 逐字命中      107
+✅ 省略号合法截断 0
+❌ 疑似改写       0
+
+⚠️ 本脚本只覆盖 `>` 引语块。**分析层行内英文、词汇例句、概览层不在口径内**——禁令 3 是本库唯一无低成本机检的缺陷类。
+
+===== lithub / corruption_scan / exit 0 =====
+
+=== 编辑损坏扫描（2026-11-28_Saturday）===
+  FAIL 0 处（U+FFFD / 双句号）
+  报告 0 处（中文重复片段 / 句中插入 / 占位崩坏）——**不判红，需人工判**
+
+===== lithub / validate_journal_round / exit 0 =====
+01 Gratitude for Gloria Steinem.md: lines=492 quote_slots=25 quote_blocks=25 paragraphs=13
+02 The Radicalization of Eugene V Debs and the Country He Radicalized in Return.md: lines=561 quote_slots=26 quote_blocks=26 paragraphs=22
+03 Finding My Way in the Wilderness with Brush and Pen.md: lines=498 quote_slots=25 quote_blocks=25 paragraphs=12
+04 Lives of Eminent Sorcerers.md: lines=588 quote_slots=30 quote_blocks=30 paragraphs=10
+ERRORS 0
+WARNINGS 0
+
+===== granta / sweep_journal / exit 0 =====
+=== lane ===
+完整 lane（有可比 src）: 2 篇
+无语料 lane（无 .src.md）: 0 篇  ← 检查没做，不是不合格
+语料残缺 lane（src 空壳/截断）: 0 篇  ← 检查没做，不是不合格
+
+=== 引语逐字（完整 lane 2 篇 / 56 块）===
+✅ 逐字命中      56
+✅ 省略号合法截断 0
+❌ 疑似改写       0
+
+⚠️ 本脚本只覆盖 `>` 引语块。**分析层行内英文、词汇例句、概览层不在口径内**——禁令 3 是本库唯一无低成本机检的缺陷类。
+
+===== granta / corruption_scan / exit 0 =====
+
+=== 编辑损坏扫描（2026-11-28_Saturday）===
+  FAIL 0 处（U+FFFD / 双句号）
+  报告 0 处（中文重复片段 / 句中插入 / 占位崩坏）——**不判红，需人工判**
+
+===== granta / validate_journal_round / exit 0 =====
+01 Americans Seen.md: lines=451 quote_slots=25 quote_blocks=25 paragraphs=6
+02 Tour of an Old City.md: lines=333 quote_slots=29 quote_blocks=29 paragraphs=4
+ERRORS 0
+WARNINGS 0
