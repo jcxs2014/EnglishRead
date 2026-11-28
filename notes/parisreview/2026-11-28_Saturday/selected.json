@@ -1,0 +1,52 @@
+[
+  {
+    "idx": 1,
+    "title": "The Fire-Hose Style of Journalism: A Dirge for Salon",
+    "url": "https://www.theparisreview.org/blog/2026/11/25/dirge-salon-fire-hose-style-of-journalism/",
+    "pub": "Wed, 25 Nov 2026 13:00:03 +0000",
+    "chars": 9128,
+    "file": "01 The Fire Hose Style of Journalism A Dirge for Salon.src.md",
+    "theme": "新闻业与数字劳动",
+    "reason": "讽刺、媒介史、第一人称回忆"
+  },
+  {
+    "idx": 2,
+    "title": "My Whale Poem",
+    "url": "https://www.theparisreview.org/blog/2026/11/24/my-whale-poem-tao-lin/",
+    "pub": "Tue, 24 Nov 2026 13:00:15 +0000",
+    "chars": 5214,
+    "file": "02 My Whale Poem.src.md",
+    "theme": "诗歌、重复与成长",
+    "reason": " poem、anaphora、记忆"
+  },
+  {
+    "idx": 3,
+    "title": "Decency and Tradition: Colm Tóibín on Thomas Mann and Fatherland",
+    "url": "https://www.theparisreview.org/blog/2026/11/20/fatherland-colm-toibin-on-thomas-mann/",
+    "pub": "Fri, 20 Nov 2026 13:00:45 +0000",
+    "chars": 14420,
+    "file": "03 Decency and Tradition Colm Tóibín on Thomas Mann and Fatherland.src.md",
+    "theme": "文学、传统与尊严",
+    "reason": "文学访谈、历史语境、伦理"
+  },
+  {
+    "idx": 4,
+    "title": "August Wilson, Unlocked",
+    "url": "https://www.theparisreview.org/blog/2026/11/16/august-wilson-unlocked/",
+    "pub": "Mon, 16 Nov 2026 17:47:01 +0000",
+    "chars": 3715,
+    "file": "04 August Wilson Unlocked.src.md",
+    "theme": "戏剧、种族与经典重读",
+    "reason": "档案重读、文化记忆"
+  },
+  {
+    "idx": 5,
+    "title": "Threads of Imagery: Barbara Trapido’s Debut Novel Forty Years On",
+    "url": "https://www.theparisreview.org/blog/2026/11/11/barbara-trapido-brother-more-famous-jack-rosa-lyster/",
+    "pub": "Wed, 11 Nov 2026 13:00:29 +0000",
+    "chars": 16032,
+    "file": "05 Threads of Imagery Barbara Trapido s Debut Novel Forty Years On.src.md",
+    "theme": "女性成长与文学序言",
+    "reason": "小说评论、互文、叙述视角"
+  }
+]

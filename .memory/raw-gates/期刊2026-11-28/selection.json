@@ -1,0 +1,42 @@
+{
+  "parisreview": {
+    "selected": 5,
+    "sources": 10,
+    "files": [
+      "01 The Fire Hose Style of Journalism A Dirge for Salon.src.md",
+      "02 My Whale Poem.src.md",
+      "03 Decency and Tradition Colm Tóibín on Thomas Mann and Fatherland.src.md",
+      "04 August Wilson Unlocked.src.md",
+      "05 Threads of Imagery Barbara Trapido s Debut Novel Forty Years On.src.md"
+    ]
+  },
+  "brainpickings": {
+    "selected": 5,
+    "sources": 10,
+    "files": [
+      "01 The Pain in You and the God in You Carl Jung on the Relationship Between Psychological Suffering and Creativity.src.md",
+      "02 Nobel Winning Biochemist Gerty Cori on the Single Most Important Element of a Meaningful Life.src.md",
+      "03 Vladimir Nabokov on What Makes a Good Reader.src.md",
+      "04 The Third Thing Poet Donald Hall on the Secret to Lasting Love.src.md",
+      "05 Heart the Heretic The Forgotten Visionary Jane Ellen Harrison on Critical Thinking Emotional Imagination and How to Fix the World.src.md"
+    ]
+  },
+  "lithub": {
+    "selected": 4,
+    "sources": 9,
+    "files": [
+      "01 Gratitude for Gloria Steinem.src.md",
+      "02 The Radicalization of Eugene V Debs and the Country He Radicalized in Return.src.md",
+      "03 Finding My Way in the Wilderness with Brush and Pen.src.md",
+      "04 Lives of Eminent Sorcerers.src.md"
+    ]
+  },
+  "granta": {
+    "selected": 2,
+    "sources": 9,
+    "files": [
+      "01 Americans Seen.src.md",
+      "02 Tour of an Old City.src.md"
+    ]
+  }
+}
