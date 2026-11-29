@@ -1,0 +1,53 @@
+{
+  "chapter": "ch24",
+  "facts": [
+    {
+      "fact": "Hamilton 说每次 PID 使用都会收到通知，他因此发现 Claire 偷用凭据进入军事档案馆。",
+      "anchor": "“I am not okay because you fucking stole my credentials and used them to break into the military archive. You thought I wouldn’t find out? I get notifications every time my PID is used.",
+      "start": 624,
+      "end": 809
+    },
+    {
+      "fact": "一小时后两人回到住处；Hamilton 在地下档案室看过影片后面露恐惧，随后沉默。",
+      "anchor": "An hour later, we arrived back at the house. Hamilton had been quiet the entire way back. When he’d watched the video, deep underground in the archives, his face had twisted in horror, and then he’d gone stoic and silent.",
+      "start": 2720,
+      "end": 2941
+    },
+    {
+      "fact": "Hamilton 认知转变：他意识到自己一生保护的事业是在服务一个为延寿而杀害子民的人，甚至认为该事业应被摧毁。",
+      "anchor": "But even beyond that, I’ve been serving a man that kills his people to extend his own life. My entire life has been protecting a cause and a place that deserves to burn to the ground.”",
+      "start": 3946,
+      "end": 4130
+    },
+    {
+      "fact": "Hamilton 决定召集自己的小队展示证据，让 Claire 休息，并承诺早晨带来消息。",
+      "anchor": "“I’m going to gather up my squad and show them the evidence. You get some rest; you’ve earned it. I’ll bring news in the morning.”",
+      "start": 5371,
+      "end": 5501
+    },
+    {
+      "fact": "为让 Julius 继续相信他站在自己一边，Hamilton 决定报告 Claire，并假装自己刚查明真相。",
+      "anchor": "“He needs to believe I’m still on side,” he insisted, folding his arms. “For that, I need to report you. I’ll act like I only just put it together.",
+      "start": 6063,
+      "end": 6210
+    },
+    {
+      "fact": "晚宴上 Julius 举杯宣布 Claire 将成为 Sire 的侍女；Claire 没有回敬祝酒。",
+      "anchor": "“We’re celebrating.” He raised his wine glass in a toast that I didn’t match. “The Sole Survivor is to become a handmaiden of the Sire.",
+      "start": 8882,
+      "end": 9017
+    },
+    {
+      "fact": "被问及 Jim J 是否仍是自己的儿子，Julius 回答“不再是了”，并称他闯了大祸。",
+      "anchor": "“Not anymore. What a mess he’s made.”",
+      "start": 18889,
+      "end": 18926
+    },
+    {
+      "fact": "Claire 检查身体时发现没有伤口，只有光滑皮肤，仿佛刀伤从未存在。",
+      "anchor": "There was no wound—only clear, smooth skin. It was as if it’d never existed.",
+      "start": 23619,
+      "end": 23695
+    }
+  ]
+}
