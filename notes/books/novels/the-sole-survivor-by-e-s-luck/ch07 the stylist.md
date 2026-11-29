@@ -15,9 +15,7 @@ modified: "2026-11-29"
 
 ## 精读
 
-> **原句 1:** ""There is video surveillance throughout the house," Hamilton said as he showed me the library. "For the Mayor's protection."
-
-"Ah, yes, I know I feel safer when my every move is recorded," I said dully."
+> **原句 1:** ""There is video surveillance throughout the house," Hamilton said as he showed me the library. "For the Mayor's protection." … "Ah, yes, I know I feel safer when my every move is recorded," I said dully."
 
 **中文理解**：Hamilton 介绍全屋监控——「为了市长的安全」；Claire 面无表情地回敬：知道自己的每个动作都被录着，我确实更有安全感呢。
 **关键词**：video surveillance / For the Mayor's protection / I said dully
@@ -66,11 +64,7 @@ modified: "2026-11-29"
 **为什么这样写**：绑架者的自我叙事与受害者的记忆正面相撞——"rescue" 与 "kidnap" 是同一动作的两套账本；"that Wastelander" 的称呼仍是体制语法：John 在他们的语言里没有名字。
 **读者视角提示**：这句话同时解释了 ch01 的拷问为何无果——连抓她的人都不知道该抓什么「真相」。
 
-> **原句 8:** "He shifted uncomfortably. "I don't know who he was. But…if it helps you to know, no one on my team reported getting a hit on him, and I sent them a message to move out once I'd found you. Those who survived didn't stick around to look for him."
-
-My heart sped up. "So, you think he's alive."
-
-"Assuming nothing else got him, yeah.""
+> **原句 8:** "He shifted uncomfortably. "I don't know who he was. But…if it helps you to know, no one on my team reported getting a hit on him, and I sent them a message to move out once I'd found you. Those who survived didn't stick around to look for him." … My heart sped up. "So, you think he's alive." … "Assuming nothing else got him, yeah.""
 
 **中文理解**：Hamilton 主动多给了一条：没有队员报告击中那个 Wastelander，他撤队时也没让人搜——「也就是说，你还活着」，Claire 心跳狂奔。
 **关键词**：reported getting a hit on him / My heart sped up / Assuming nothing else got him

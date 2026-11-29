@@ -50,20 +50,14 @@ modified: "2026-11-29"
 **为什么这样写**：告别从「人」扩散为「环境」——死亡不再是缺席，而是换一种在场；心跳与呼吸承接 John 的 every breath you take，父爱与夫爱在生理层面合流。
 **读者视角提示**：这是父女线的主题句，也是 Claire 此后每一次勇气时刻的隐形配音。
 
-> **原句 6:** ""There are others who need you now," my father reminded me with a sad smile. "Far more than this old soldier."
-
-"John," I remembered, sniffling. His face came to me as readily as my own. "You would've liked him, you know. Once you got past the hair.""
+> **原句 6:** ""There are others who need you now," my father reminded me with a sad smile. "Far more than this old soldier." … "John," I remembered, sniffling. His face came to me as readily as my own. "You would've liked him, you know. Once you got past the hair.""
 
 **中文理解**：父亲把话题推向现实：还有更多人需要你，比这个老士兵更多；她立刻想起 John——「你一定会喜欢他，先忍过那头头发」。
 **关键词**：others who need you now / Far more than this old soldier / Once you got past the hair
 **为什么这样写**：用笑话完成告别——死亡不总是庄严，也可以有一句家人间的吐槽；「hair」既是 John 的外貌标志也是她对他的亲昵记忆。
 **读者视角提示**：父亲在提醒她：别把生命耗在告别上，还有更多故事要写。
 
-> **原句 7:** ""Possibly," came his answer, his voice a mere echo. "At the end of all things."
-
-Too late, I said, "I love you."
-
-But he was gone, and all I felt was the imprint of his kiss on my cheek.""
+> **原句 7:** ""Possibly," came his answer, his voice a mere echo. "At the end of all things." … Too late, I said, "I love you." … But he was gone, and all I felt was the imprint of his kiss on my cheek.""
 
 **中文理解**：她问还能否再见——父亲只答「也许，在万事终结之时」；她迟来的「我爱你」没有得到回答，只剩颊上的吻痕。
 **关键词**：At the end of all things / Too late, I said / the imprint of his kiss

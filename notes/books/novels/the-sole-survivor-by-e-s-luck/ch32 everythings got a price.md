@@ -29,9 +29,7 @@ modified: "2026-11-29"
 **为什么这样写**：军事术语被改写成爱情公式——两个人都知道对方是自己的生存前提；「apocalypse」把私人损失提升到世界末日的尺度。
 **读者视角提示**：这句话解释了为什么他在 ch28 会说出「只能活一个，永远是你」。
 
-> **原句 3:** ""The fever's worse," Kimmy said, sounding hoarse. "I've been refreshing the cloth every half hour, but it's not doing much at this point. The infection is taking hold."
-
-As if on cue, Claire coughed, and the crackling of blood and fluid was louder than ever. It sounded like a fucking death rattle, and I hated it.""
+> **原句 3:** ""The fever's worse," Kimmy said, sounding hoarse. "I've been refreshing the cloth every half hour, but it's not doing much at this point. The infection is taking hold." … As if on cue, Claire coughed, and the crackling of blood and fluid was louder than ever. It sounded like a fucking death rattle, and I hated it.""
 
 **中文理解**：Kimmy 的守夜报告：高烧不退、物理降温无效、感染正在扎根；Claire 恰好咳起来，胸腔杂音已像临终前的喉鸣。
 **关键词**：The infection is taking hold / blood and fluid / death rattle
@@ -45,20 +43,14 @@ As if on cue, Claire coughed, and the crackling of blood and fluid was louder th
 **为什么这样写**：Kimmy 用完整医学术语回答，证明她不只是「会照顾人」；疾病的三层（塌陷→积液→感染）在两句内成型。
 **读者视角提示**：Leo 的皱眉不是 Pessimism，而是在读一套完整病历。
 
-> **原句 5:** ""Have you performed a thoracostomy before?"
-
-"No," Kimmy admitted. "I've seen it done, though."
-
-"Good," he replied. "Then you can assist when we get back to Ashburn.""
+> **原句 5:** ""Have you performed a thoracostomy before?" … "No," Kimmy admitted. "I've seen it done, though." … "Good," he replied. "Then you can assist when we get back to Ashburn.""
 
 **中文理解**：Leo 问 Kimmy 做过胸管造口没有；她只见过、没做过；他说好，回 Ashburn 后由她协助。
 **关键词**：performed a thoracostomy / I've seen it done / assist when we get back
 **为什么这样写**：坦白「没做过」没有失去资格——专业训练的价值在于见识与辅助能力；短问答把手术团队迅速拼齐。
 **读者视角提示**：Ashburn 首次作为医疗目的地出现，不是作为避难所。
 
-> **原句 6:** ""I understand fine," I shot back. "This is my wife, and I met you five seconds ago. Let Kimmy look over everything before you give Claire anything."
-
-"Leo," Asha broke in for the first time, several steps away, "you can't blame them. They don't trust my word.""
+> **原句 6:** ""I understand fine," I shot back. "This is my wife, and I met you five seconds ago. Let Kimmy look over everything before you give Claire anything." … "Leo," Asha broke in for the first time, several steps away, "you can't blame them. They don't trust my word.""
 
 **中文理解**：John 给药物安全加了一道自己的门：先让 Kimmy 检查所有东西，再给 Claire 用；Asha 也承认——他们不信我，怪不得他们。
 **关键词**：I met you five seconds ago / look over everything / They don't trust my word
@@ -67,11 +59,9 @@ As if on cue, Claire coughed, and the crackling of blood and fluid was louder th
 
 > **原句 7:** ""Shh, it's alright," I soothed, bending over the stretcher to kiss her cheek. "We're getting you help, baby. Trust me. I'll be right here, okay?"
 
-Claire sighed as I stroked her cheek and leaned into his touch."
-
-**中文理解**：Claire 被抬上担架后短暂惊醒，瞳孔涣散；John 俯身吻她的脸：我们在找帮助，信我，我会一直在你身边。她叹息着靠进他的触碰。
+**中文理解**：Claire 被抬上担架后短暂惊醒，瞳孔涣散；John 俯身吻她的脸：我们在找帮助，信我，我会一直在你身边。
 **关键词**：We're getting you help / Trust me / right here
-**为什么这样写**：他的承诺具体到一个位置（right here）——不是「我会救你」，而是「我不会离开担架」；她的 sigh 是安全感回来的微小证据。
+**为什么这样写**：他的承诺具体到一个位置（right here）——不是「我会救你」，而是「我不会离开担架」；安慰与动作同时发生。
 **读者视角提示**：每次她说「John?」都是在确认他还在不在——这已经成为她的生存反射。
 
 > **原句 8:** "Cade reached up and touched her hand surprisingly gently, and let out a long breath. "Alright, my angel. But we don't give something for nothing." He shot me a look. "If what Asha's told me is true, you know a lot about surviving in these parts. How to work the land, how to build things. We'll help your girl…if you help us.""
@@ -81,9 +71,7 @@ Claire sighed as I stroked her cheek and leaned into his touch."
 **为什么这样写**：同一个男人的两种语气（对 Asha 柔、对 John 硬）暴露 Ashburn 的关系结构；「if you help us」把医疗从慈善改写成债务。
 **读者视角提示**：这座村不是乌托邦——它只是一个更小的、用生存技能结算的 compound。
 
-> **原句 9:** ""You're putting a price on my wife's life."
-
-Cade nodded. "Everything's got a price, Wastelander. This can't be news to you.""
+> **原句 9:** ""You're putting a price on my wife's life." … Cade nodded. "Everything's got a price, Wastelander. This can't be news to you.""
 
 **中文理解**：John 的直接控诉：你在给妻子的命标价；Cade 点头承认：什么都有价，荒原人，这你不会陌生。
 **关键词**：a price on my wife's life / Everything's got a price / This can't be news to you

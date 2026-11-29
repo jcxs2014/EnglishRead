@@ -71,9 +71,7 @@ modified: "2026-11-29"
 **为什么这样写**：单独成段的格言句承担演讲的支点——她把选择权明确移交人群；weapon 的双重用法（真相/武器）是本章全部政治哲学的压缩包。
 **读者视角提示**：与 Julius 的「In war, the truth doesn't matter. Only strength does.」对读——这对命题在礼台上正面相撞。
 
-> **原句 9:** ""My final truth is this: my husband is a Wastelander. He's the strongest, bravest, most fearless person I know. In this broken world where hatred, violence, and terror thrive, he taught me that love is a radical act of resistance—perhaps the only one that really matters."
-
-I unpinned the tiara from my hair and tossed it into the crowd. "I refuse to pretend anymore; if the Sire wants a puppet, he can find someone else.""
+> **原句 9:** ""My final truth is this: my husband is a Wastelander. He's the strongest, bravest, most fearless person I know. In this broken world where hatred, violence, and terror thrive, he taught me that love is a radical act of resistance—perhaps the only one that really matters." … I unpinned the tiara from my hair and tossed it into the crowd. "I refuse to pretend anymore; if the Sire wants a puppet, he can find someone else.""
 
 **中文理解**：最后的真相亮牌：我的丈夫是荒原人——是我认识的最强、最勇、最无畏的人；在这个仇恨与恐惧横行的破碎世界里，他教会我「爱是一种激进的抵抗，也许唯一算数的那种」；摘下皇冠掷向人群——「Sire 要傀儡，另请高明。」
 **关键词**：my husband is a Wastelander / love is a radical act of resistance / if the Sire wants a puppet
@@ -83,7 +81,7 @@ I unpinned the tiara from my hair and tossed it into the crowd. "I refuse to pre
 > **原句 10:** "It must have happened very quickly, but the entire thing felt like a silent, slow motion movie. The flesh of Julius's left eye had blown away, exposing the red sinew and white bone socket beneath—an open, gaping hole. … He fell like a marionette whose strings were abruptly cut, and for a second, the silence was so deep that I felt it would freeze us all here, for eternity, stuck in this moment."
 
 **中文理解**：一声远距枪响——Julius 的左眼被轰掉，红筋白骨的空窟窿；然后整张脸像慢放的洋葱层层剥落；他像被剪断提线的木偶倒下，寂静深得仿佛要把所有人永远冻在此刻。
-**关键词**：a silent, slow motion movie / like a bloody, disgusting onion / fell like a marionette
+**关键词**：a silent, slow motion movie / white bone socket / fell like a marionette
 **为什么这样写**：狙杀用慢镜头与静默书写——暴力的恐惧感来自「看不清、听不见」；marionette 之喻接住了 ch24 「你不过是提线木偶」的话——提线的人先被剪了线。
 **读者视角提示**：John 的任务至此揭晓——ch25 的瞄准镜圆框与这一幕完成对焦。
 
@@ -101,20 +99,14 @@ I unpinned the tiara from my hair and tossed it into the crowd. "I refuse to pre
 **为什么这样写**：三段 Join the Order 的排比把屠杀做成招聘会——「families share everything」的家宴修辞喂养食人逻辑；「lesser beings」的措辞完成了对 ch18 「specimens」的继承。
 **读者视角提示**：这一段与 ch21 的录像布道同源——他的演讲永远有两个版本，一个给信徒一个给子弹。
 
-> **原句 13:** "I backed away from him, only to bump into one of the other soldiers. They stood around me in a circle, closing me in. Horrible truth dawned on me.
-
-"You're not White Rose," I said slowly, cold sweat dripping down my back.
-
-The blonde man gave me a hideous smile. "No, Vessel. We wear many faces to get what we want. The Prince is anticipating meeting you again upon his arrival at the Delta.""
+> **原句 13:** "I backed away from him, only to bump into one of the other soldiers. They stood around me in a circle, closing me in. Horrible truth dawned on me. … "You're not White Rose," I said slowly, cold sweat dripping down my back. … The blonde man gave me a hideous smile. "No, Vessel. We wear many faces to get what we want. The Prince is anticipating meeting you again upon his arrival at the Delta.""
 
 **中文理解**：七名「白玫瑰」护送她出园后围成圈——真相浮出：他们不是白玫瑰；金发队长露出狰狞笑：「不，Vessel。我们为了目的可以换任何脸。王子殿下期待着抵达 Delta 后与你重逢。」
 **关键词**：closing me in / No, Vessel / We wear many faces
 **为什么这样写**：救援队的皮被一层层撕掉——从面罩到身份到称呼；「Vessel」与「the Prince」两个暗号把 ch05 的「His Vessel」与 Holly 信里的「prince」同时引爆。
 **读者视角提示**：Holly 的密信在此完成第二次兑现——她说的王子就是 Jim J，而她（Claire）自始就是容器。
 
-> **原句 14:** ""What the fuck is happening here?" a gruff, disgruntled voice growled behind me.
-
-We all turned to see my husband at the end of the street, looking thunderous and bedraggled, with his rifle pointed at my nearest attacker.""
+> **原句 14:** ""What the fuck is happening here?" a gruff, disgruntled voice growled behind me. … We all turned to see my husband at the end of the street, looking thunderous and bedraggled, with his rifle pointed at my nearest attacker.""
 
 **中文理解**：街尾传来沙哑的咆哮：这里他妈的在搞什么——众人回头，她的丈夫立在街口，怒容满面、浑身狼狈，步枪指着离她最近的那个攻击者。
 **关键词**：a gruff, disgruntled voice / thunderous and bedraggled / rifle pointed at my nearest attacker

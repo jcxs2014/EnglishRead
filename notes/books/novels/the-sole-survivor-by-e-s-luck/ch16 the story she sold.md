@@ -36,20 +36,14 @@ modified: "2026-11-29"
 **为什么这样写**：审讯的杀招是「感谢技术空白」——他用缺镜头的几分钟钓她的编造能力；silkily 的从容说明他早看过录像，问句只是刑具。
 **读者视角提示**：读者此刻知道真答案（一个吻）——问题变成双关：她要瞒住的正是那几分钟的温柔。
 
-> **原句 4:** ""And then what?" Julius pressed softly.
-
-I took another moment to swipe at my eyes.
-
-"He…he f-forced himself on me," I replied, almost in a whisper. The words felt like bile in my throat. I hated pretending that my protective, gentle husband would ever hurt me. "I was too afraid to refuse after that, and as soon as we were out the door, he and several others grabbed me and put the bag over my head.""
+> **原句 4:** ""And then what?" Julius pressed softly. … I took another moment to swipe at my eyes. … "He…he f-forced himself on me," I replied, almost in a whisper. The words felt like bile in my throat. I hated pretending that my protective, gentle husband would ever hurt me. "I was too afraid to refuse after that, and as soon as we were out the door, he and several others grabbed me and put the bag over my head.""
 
 **中文理解**：她把谎言推向最深处：他强行占有了她——每个字都像胆汁；她恨透了让那个温柔的保护者替人背这种污名；之后她「因为恐惧不敢拒绝」，出门才被套上黑袋。
 **关键词**：f-forced himself on me / bile in my throat / too afraid to refuse
 **为什么这样写**：谎的残忍等级升至顶点——她牺牲他的名誉换他的安全；口吃（f-forced）与眼泪全是道具，真实的眼泪却为别的理由流——表演与真情在同一张脸上分不清，这正是全章的道德酸楚。
 **读者视角提示**：这一段是「她为他在撒谎」的极端形态：把丈夫污名化，是 protecting him 的最后一种语法。
 
-> **原句 5:** ""I am sorry to hear it," he said, though he didn't sound sorry. "Fortunately for you, it seems his stamina was lacking, since it was over so quickly."
-
-I wanted to vomit at that comment, but instead, I merely gave a short nod and cast my gaze down at the bedspread."
+> **原句 5:** ""I am sorry to hear it," he said, though he didn't sound sorry. "Fortunately for you, it seems his stamina was lacking, since it was over so quickly." … I wanted to vomit at that comment, but instead, I merely gave a short nod and cast my gaze down at the bedspread."
 
 **中文理解**：Julius 的「安慰」带着下流的轻佻：幸好他持久力不行，这么快就完事了；她只想吐，只能点头、垂眼看床罩。
 **关键词**：didn't sound sorry / his stamina was lacking / cast my gaze down

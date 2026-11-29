@@ -22,11 +22,7 @@ modified: "2026-11-29"
 **为什么这样写**：军事决策用商业语汇（biggest play）——起义组织也讲时间窗；「强制参加」的反讽在于：暴政的排场替起义者把目标攒齐了一片。
 **读者视角提示**：全书最大战役的倒计时从此章开始——「一周」是个可以数的日子。
 
-> **原句 2:** ""And you're sure this is the guy you want?" he asked Ayanna. "I mean, he's never done more than a basic raid."
-
-To her credit, Ayanna looked offended on my behalf. "I've seen him in action. He's the best shot we've got."
-
-"He's a Wastelander." The contempt was obvious. "Untrained, undisciplined.""
+> **原句 2:** ""And you're sure this is the guy you want?" he asked Ayanna. "I mean, he's never done more than a basic raid." … To her credit, Ayanna looked offended on my behalf. "I've seen him in action. He's the best shot we've got." … "He's a Wastelander." The contempt was obvious. "Untrained, undisciplined.""
 
 **中文理解**：Hector 当众发难：他就做过一次基础突袭，你们确定要他？Ayanna 替他抱不平：我见过他出手，他是我们最好的枪；Hector 丢下判定：荒原人——没训练、没纪律。
 **关键词**：a basic raid / the best shot we've got / Untrained, undisciplined
@@ -40,11 +36,7 @@ To her credit, Ayanna looked offended on my behalf. "I've seen him in action. He
 **为什么这样写**：清单式吹牛每项都可回溯本系列前卷——自夸有据可查；结尾的对比句（你们磨牙 vs 我干活）把「经验」与「制度」的路线之争一枪打穿。
 **读者视角提示**：注意他省略的部分——「抓过杀过 Delta 士兵」在叙述层被明说省略：自夸也讲政治。
 
-> **原句 4:** ""This is a damn-near impossible shot, Wastelander. Arrogance isn't gonna help you make it."
-
-"Not arrogance," I said with a shrug. "Confidence. Yeah, it's a tough shot, but I've done it before. Can any of you say that?"
-
-Silence. Just like I thought.""
+> **原句 4:** ""This is a damn-near impossible shot, Wastelander. Arrogance isn't gonna help you make it." … "Not arrogance," I said with a shrug. "Confidence. Yeah, it's a tough shot, but I've done it before. Can any of you say that?" … Silence. Just like I thought.""
 
 **中文理解**：Hector 定性这是近乎不可能的一枪——傲慢救不了你；他纠正：不是傲慢，是自信——这枪我打过，你们谁打过？满屋沉默，正如他预想。
 **关键词**：a damn-near impossible shot / Not arrogance…Confidence / Silence. Just like I thought.
@@ -65,9 +57,7 @@ Silence. Just like I thought.""
 **为什么这样写**：情报逻辑压倒情感逻辑——她的发言第一次像真正的军师；「too」字把对称性说破：敌人的底牌不该只有一张人知道。
 **读者视角提示**：Kimmy 的成长线在此显形——从被保护者到拍板者，只用了半本书。
 
-> **原句 7:** ""No fucking way," I snapped, shaking my head. "You don't get to put a protective cage around Kimmy when my wife is stuck inside the wolves' den, risking everything to give us this lead. Whatever's going on between you two, it doesn't give you the right."
-
-She shot me a dirty look, but I didn't care. To her credit, Kimmy cleared her throat and said, "He's right. Our priority is Claire. I'm sorry if that steps on your toes, but we're going anyway. You can help us or not.""
+> **原句 7:** ""No fucking way," I snapped, shaking my head. "You don't get to put a protective cage around Kimmy when my wife is stuck inside the wolves' den, risking everything to give us this lead. Whatever's going on between you two, it doesn't give you the right." … She shot me a dirty look, but I didn't care. To her credit, Kimmy cleared her throat and said, "He's right. Our priority is Claire. I'm sorry if that steps on your toes, but we're going anyway. You can help us or not.""
 
 **中文理解**：他回绝 Ayanna 对 Kimmy 的保护欲：我老婆在狼窝里拿命给我们送线索，你无权给我的妹妹装保护笼；Kimmy 打圆场定案：他说得对——我们的优先级是 Claire，我们照样去，你要么帮忙要么不帮。
 **关键词**：a protective cage / inside the wolves' den / You can help us or not

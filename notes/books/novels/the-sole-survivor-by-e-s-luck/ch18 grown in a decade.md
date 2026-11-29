@@ -36,11 +36,7 @@ modified: "2026-11-29"
 **为什么这样写**：敌方战术通过军人之口成文——「小处破坏」的描述恰好给本章的门禁故障一个现实出口； espionage 一词把 Order 从狂徒升格为情报机构。
 **读者视角提示**：门禁故障+PID 备用通道=她日后行动的物理可行性——这段是技术铺垫，不是闲笔。
 
-> **原句 4:** ""Its mission," he said silkily, "was the same as all companies of the time: deliver value to shareholders."
-
-"And did it?"
-
-"I should say so. Our innovations in human enhancement—both before and after the Fall—provided value far beyond simple wealth.""
+> **原句 4:** ""Its mission," he said silkily, "was the same as all companies of the time: deliver value to shareholders." … "And did it?" … "I should say so. Our innovations in human enhancement—both before and after the Fall—provided value far beyond simple wealth.""
 
 **中文理解**：Omega 的使命自述：和当年所有公司一样——为股东创造价值；而它的创新（大崩塌前后的人体增强）带来的「价值」远不止财富。
 **关键词**：deliver value to shareholders / human enhancement / far beyond simple wealth
@@ -89,15 +85,7 @@ modified: "2026-11-29"
 **为什么这样写**：信条与儿子并列出现——他的教育方式和他的世界观互为因果；"worthless" 这个形容词泄了底：连家人都只按「价值」计量， shareholders 逻辑贯穿他全部的人际关系。
 **读者视角提示**：「长子」是谁？本类型里这种抛出的亲属必有后文——先记账。
 
-> **原句 11:** "C,
-
-I've seen you onscreen with the Sire. If you've spent any time in his presence, perhaps you're aware of his similarities to a prince we both know. That prince grows in power every day, gobbling up the secrets the Delta—and all places like it—have been keeping for longer than you know.
-
-Go to The Onyx. Sit at the bar and order the Immortal's Eye.
-
-Wait for the answer you need.
-
-H"
+> **原句 11:** "C, … I've seen you onscreen with the Sire. If you've spent any time in his presence, perhaps you're aware of his similarities to a prince we both know. That prince grows in power every day, gobbling up the secrets the Delta—and all places like it—have been keeping for longer than you know. … Go to The Onyx. Sit at the bar and order the Immortal's Eye. … Wait for the answer you need. … H"
 
 **中文理解**：密信全文：署名 H——她在屏幕上见过你与 the Sire 同框；他与「我们俩都认识的一位王子」相似，那位王子日益壮大、吞噬 Delta 藏了太久的秘密；去 The Onyx 酒吧、坐吧台、点一杯 Immortal's Eye，等你需要的答案。
 **关键词**：similarities to a prince we both know / The Onyx / the Immortal's Eye

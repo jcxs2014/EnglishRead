@@ -22,27 +22,21 @@ modified: "2026-11-29"
 **为什么这样写**：命令用军语念出，格杀勿论被压缩成一个短语（on sight）——杀人流程化到连名字都不用；「收尸验身」的细节暴露体制对「名单管理」的痴迷：Ayanna 必须活捉，说明她另有价值。
 **读者视角提示**：这份口令就是本章的地图——读者该和 John 一起记下这个被点名的名字。
 
-> **原句 2:** "Another, younger-sounding man replied, hesitating, "But…they were all on our teams once, sir. Shouldn't we at least try—"
-
-"No," the first man cut in coldly. "They made their bed. Now they have to lie in it. Those orders come direct from the Sire, soldier.""
+> **原句 2:** "Another, younger-sounding man replied, hesitating, "But…they were all on our teams once, sir. Shouldn't we at least try—" … "No," the first man cut in coldly. "They made their bed. Now they have to lie in it. Those orders come direct from the Sire, soldier.""
 
 **中文理解**：年轻士兵迟疑：「可他们以前都是我们的人」——话没说完就被冷冷打断：自作自受，命令直接来自 the Sire。
 **关键词**：hesitating / They made their bed / direct from the Sire
 **为什么这样写**：让良心只存在于一句话里（shouldn't we at least try—）再被切断——体制的答案以破折号形式出现；谚语 "They made their bed" 把屠杀说成宿报，冷酷披着俗语的外衣。the Sire 的名字第二次借军令出场。
 **读者视角提示**：注意队伍里的「犹豫者」——本类型里，愿意说半句话的底层士兵通常是后面倒戈的种子。
 
-> **原句 3:** "Everything inside me went quiet. Nothing existed but me and the target. I repositioned slightly to account for the distance. Both eyes open. Deep breath. On the exhale, I squeezed the trigger.
-
-His head jerked back suddenly, and he collapsed onto the forest floor. Bullseye. The girl shot up from the ground, looking around with wide, terrified eyes."
+> **原句 3:** "Everything inside me went quiet. Nothing existed but me and the target. I repositioned slightly to account for the distance. Both eyes open. Deep breath. On the exhale, I squeezed the trigger. … His head jerked back suddenly, and he collapsed onto the forest floor. Bullseye. The girl shot up from the ground, looking around with wide, terrified eyes."
 
 **中文理解**：狙击瞬间世界清空——只剩他与目标；双眼睁开、深呼吸、呼气末扣扳机；士兵头部后仰倒地，正中红心，少女从草丛弹起又惊恐四顾。
 **关键词**：Nothing existed but me and the target / On the exhale / Bullseye
 **为什么这样写**：四个两字短句（Both eyes open. Deep breath.）把射击写成禅——暴力的音量调到最低，效果反而最大；Bullseye 独立成词，是对整段静默的一声结算。
 **读者视角提示**：这是 John 全书第一次为陌生人开枪——枪口的选择替他完成了自我陈述：他仍在做那个会出手的人。
 
-> **原句 4:** "But the woman who'd stepped forward blew out a breath, then tried again. "Whoever you are, you saved our asses. At least let us thank you properly."
-
-I had a silent argument with myself. Showing myself was a risk that normally, I wouldn't be dumb enough to take. But these people might know something that could help me. Now, they owed me a favour."
+> **原句 4:** "But the woman who'd stepped forward blew out a breath, then tried again. "Whoever you are, you saved our asses. At least let us thank you properly." … I had a silent argument with myself. Showing myself was a risk that normally, I wouldn't be dumb enough to take. But these people might know something that could help me. Now, they owed me a favour."
 
 **中文理解**：领头的女人再次开口致谢；John 内心天人交战——现身本是不该犯的傻，但这些人可能知道情报，而且现在欠他一个人情。
 **关键词**：you saved our asses / a silent argument / they owed me a favour
@@ -63,33 +57,21 @@ I had a silent argument with myself. Showing myself was a risk that normally, I 
 **为什么这样写**：承认 desperate 是招揽的一部分——示弱换同盟，比虚张声势诚实；「仓库区」一词落地，ch01–02 的爆炸声就此有了署名。
 **读者视角提示**：双线并轨的最后一块拼图——John 望远镜里的火光和 Ayanna 的战报在此对上了。
 
-> **原句 7:** ""I'm looking for someone," I said, keeping my voice level. "Someone the Delta military abducted a couple weeks ago. I believe she's inside the compound…and somehow, I need to get her out."
-
-Ayanna's brow wrinkled. "That's a tall order." She seemed to think for a moment. "But maybe we can work something out. Help each other.""
+> **原句 7:** ""I'm looking for someone," I said, keeping my voice level. "Someone the Delta military abducted a couple weeks ago. I believe she's inside the compound…and somehow, I need to get her out." … Ayanna's brow wrinkled. "That's a tall order." She seemed to think for a moment. "But maybe we can work something out. Help each other.""
 
 **中文理解**：John 交底：找两周前被 Delta 掳走的人，她应该在 compound 里，他要把她弄出来；Ayanna 皱眉——「这单很难」，但可以互相帮忙。
 **关键词**：keeping my voice level / a couple weeks ago / Help each other
 **为什么这样写**：他still隐藏姓名与全部细节——"keeping my voice level" 是谈判者的自我克制；"Help each other" 的交易语言把救援折成生意，两边的账本第一次摊开。
 **读者视角提示**：注意信息差——John 不知道 Sole Survivor，白玫瑰不知道她存在；本章的戏剧张力全在错位上。
 
-> **原句 8:** ""Yeah, I know."
-
-Kimmy paused, chewing her lip. "But it's all we've got, so…we may as well."
-
-I gave her the first smile I'd given her in what felt like forever. "As Danny would say, is it really living if you don't make a few terrible decisions? Or something.""
+> **原句 8:** ""Yeah, I know." … Kimmy paused, chewing her lip. "But it's all we've got, so…we may as well." … I gave her the first smile I'd given her in what felt like forever. "As Danny would say, is it really living if you don't make a few terrible decisions? Or something.""
 
 **中文理解**：明知是死局，Kimmy 咬唇拍板「这是我们唯一的牌」；John 给了她久违的第一个笑，用 Danny 的旧话解嘲：不做几个糟糕的决定，还算活着吗。
 **关键词**：it's all we've got / the first smile / terrible decisions
 **为什么这样写**：兄妹和解不写拥抱写决策——第一个 smile 是 ch01 冷战的正式解冻；Danny 的名字带着口语音调出场（Or something），一个只存在于引语里的故人，给两个人的过去留白。
 **读者视角提示**：Danny 是谁？本系列读者会知道，本卷读者先记名字——他是过去生活的锚点之一。
 
-> **原句 9:** "Whatever response I expected, it wasn't a long, deafening silence. Gizzi's head had popped up from her screen, and she and Ayanna were both staring at us with wide eyes. The air was suddenly thick with tension.
-
-"What?" I finally demanded. "You know where she is?"
-
-Ayanna and Gizzi exchanged a look, as though they couldn't believe what I was asking.
-
-"I'll be damned," Gizzi said with a harsh laugh. "After all this time, she's a real fucking person?""
+> **原句 9:** "Whatever response I expected, it wasn't a long, deafening silence. Gizzi's head had popped up from her screen, and she and Ayanna were both staring at us with wide eyes. The air was suddenly thick with tension. … "What?" I finally demanded. "You know where she is?" … Ayanna and Gizzi exchanged a look, as though they couldn't believe what I was asking. … "I'll be damned," Gizzi said with a harsh laugh. "After all this time, she's a real fucking person?""
 
 **中文理解**：John 说出蜜月被掳的实情后是指数级错愕的死寂；Gizzi 爆粗笑骂：搞了这么久，「她」居然是个真人？
 **关键词**：a long, deafening silence / exchanged a look / a real fucking person
@@ -103,9 +85,7 @@ Ayanna and Gizzi exchanged a look, as though they couldn't believe what I was as
 **为什么这样写**：识别靠「错位感」完成——发型、裙子、笑容逐项排除，剩下的只有脸；"some sort of miracle" 把宣传效果写成目击证词：造假的目标本来就是造神。
 **读者视角提示**：John 的「骨子里知道不是她」是本章最温柔的一笔——比任何档案都更能证明他有多懂她。
 
-> **原句 11:** "Ayanna sighed and rubbed her eyes. I was practically vibrating with frustration. We were so close to a breakthrough, I could feel it, and these two were holding out on us. Kimmy dropped a hand on my wrist and squeezed, silently begging me to hold it together.
-
-"It's not getting inside that's going to be the problem, Wastelander," Ayanna finally said, avoiding my eyes. "It's getting all of you out again in one piece.""
+> **原句 11:** "Ayanna sighed and rubbed her eyes. I was practically vibrating with frustration. We were so close to a breakthrough, I could feel it, and these two were holding out on us. Kimmy dropped a hand on my wrist and squeezed, silently begging me to hold it together. … "It's not getting inside that's going to be the problem, Wastelander," Ayanna finally said, avoiding my eyes. "It's getting all of you out again in one piece.""
 
 **中文理解**：Ayanna 揉着眼睛吐出本章压轴判断：问题不是怎么进去——是怎么让你们所有人完整地出来。
 **关键词**：practically vibrating / holding out on us / out again in one piece

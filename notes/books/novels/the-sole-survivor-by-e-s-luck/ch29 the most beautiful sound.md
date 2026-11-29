@@ -50,9 +50,7 @@ modified: "2026-11-29"
 **为什么这样写**：死亡的判据用气泡的「消失」呈现——水下世界的静默比挣扎更可怕；「satisfying pop」的冷感与她的窒息共用一秒。
 **读者视角提示**：这一段的时间刻度是秒——读者的呼吸会不自觉跟着停。
 
-> **原句 6:** ""No," I gasped out again. "No, baby. We can't have come this far. Not for nothing. No."
-
-Claire's eyes were half-open, staring at nothing, and Kimmy's voice played in my head: Brain death happens around six minutes without oxygen. Permanent damage likely after four minutes.""
+> **原句 6:** ""No," I gasped out again. "No, baby. We can't have come this far. Not for nothing. No." … Claire's eyes were half-open, staring at nothing, and Kimmy's voice played in my head: Brain death happens around six minutes without oxygen. Permanent damage likely after four minutes.""
 
 **中文理解**：她双眼半睁、目光空洞——Kimmy 的科普在脑内自动播放：缺氧六分钟脑死亡、四分钟大概率永久损伤。
 **关键词**：Not for nothing. / staring at nothing / six minutes without oxygen
@@ -66,9 +64,7 @@ Claire's eyes were half-open, staring at nothing, and Kimmy's voice played in my
 **为什么这样写**：爱的强度用「陪死」计量——誓言的暴力美学（拽回/啐眼）把 CPR 写成渡劫；hell 与 devil 的具象化让急救有了神话体积。
 **读者视角提示**：这段是全书的爱情宣言物理极限——比 ch17 的物理定律更狂，因为魔鬼都被点名了。
 
-> **原句 8:** "And then, the most beautiful sound in the world: she coughed, and water shot out of her mouth.
-
-"Thank Christ," I blew out, cupping her face in my hands. My voice came out broken. "You were gone. Fuck, baby, you were gone, and I…""
+> **原句 8:** "And then, the most beautiful sound in the world: she coughed, and water shot out of her mouth. … "Thank Christ," I blew out, cupping her face in my hands. My voice came out broken. "You were gone. Fuck, baby, you were gone, and I…""
 
 **中文理解**：世界上最美的声音：她咳了——水从嘴里喷出；他的道谢支离破碎：你刚才没了。你他妈的刚才真的没了，而我……
 **关键词**：the most beautiful sound in the world / water shot out of her mouth / You were gone.

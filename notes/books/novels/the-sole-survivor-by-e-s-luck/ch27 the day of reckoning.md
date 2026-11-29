@@ -15,9 +15,7 @@ modified: "2026-11-29"
 
 ## 精读
 
-> **原句 1:** "My eyes burned as I listened and watched her face through the scope. She was emotional, but strong and defiant. In her long black dress, she looked like a queen—beautiful and fierce and dangerous. Some part of me was furious that she'd done this without telling me, but the rest of me was prouder of her than I'd ever been.
-
-Proud and terrified. She was brave like her father, and that was going to get her killed like him, too.""
+> **原句 1:** "My eyes burned as I listened and watched her face through the scope. She was emotional, but strong and defiant. In her long black dress, she looked like a queen—beautiful and fierce and dangerous. Some part of me was furious that she'd done this without telling me, but the rest of me was prouder of her than I'd ever been. … Proud and terrified. She was brave like her father, and that was going to get her killed like him, too.""
 
 **中文理解**：他隔着瞄准镜看她演讲——长黑裙里的她像女王：美、狠、危险；一半为她没商量而恼，一半是从未有过的骄傲。骄傲且恐惧——她像她父亲一样勇敢，也会像他一样被杀掉。
 **关键词**：watched her face through the scope / beautiful and fierce and dangerous / brave like her father
@@ -31,22 +29,14 @@ Proud and terrified. She was brave like her father, and that was going to get he
 **为什么这样写**：弹道学写给不死之谜——技术参数与神话命题在同一个扳机上；「true test」把狙击升格为科学实验的终审。
 **读者视角提示**：记住「爆头」的理由——不是炫技，是不死者的死亡证明必须有即刻性。
 
-> **原句 3:** "I squeezed the trigger, and a second later, Julius's head turned into an overripe tomato, splattered across the stage.
-
-As a rule, I didn't enjoy killing. But I had to admit that watching him fall gave me a strange high, especially after watching him hit Claire. At least it meant she wasn't too close to him when I took the final shot.
-
-In the end, he died like anyone else, and I was more confused than ever. But it didn't matter. All that mattered was that Claire was free, and it was over."
+> **原句 3:** "I squeezed the trigger, and a second later, Julius's head turned into an overripe tomato, splattered across the stage. … As a rule, I didn't enjoy killing. But I had to admit that watching him fall gave me a strange high, especially after watching him hit Claire. At least it meant she wasn't too close to him when I took the final shot. … In the end, he died like anyone else, and I was more confused than ever. But it didn't matter. All that mattered was that Claire was free, and it was over."
 
 **中文理解**：扣扳机——Julius 的头成了砸在台上熟透的番茄；他破例感到一种奇怪的爽（想到他打 Claire 的样子）；但最终他像任何人一样死了——他更困惑了。不过无所谓：Claire 自由了，结束了。
 **关键词**：an overripe tomato / a strange high / he died like anyone else
 **为什么这样写**：番茄比喻把神之死降格为园艺事故——恐吓过他们的「不朽」在物理面前一文不值；「more confused than ever」是留给后文的科学悬案，先被胜利盖住。
 **读者视角提示**：他以为「it was over」——本类型里这句话的死亡率接近百分之百。
 
-> **原句 4:** "It's just like tobogganing, it's just like tobogganing, I chanted in my head.
-
-And I let go, ducking low and holding on as tight as I could to the crate cover.
-
-It was fucking nothing like tobogganing. Sparks flew from the friction between the cover and the windows as I slid down, and I kept going faster. Did I call the slope gentle before? It seemed steep as fuck now, and my heart practically pounded out of my chest."
+> **原句 4:** "It's just like tobogganing, it's just like tobogganing, I chanted in my head. … And I let go, ducking low and holding on as tight as I could to the crate cover. … It was fucking nothing like tobogganing. Sparks flew from the friction between the cover and the windows as I slid down, and I kept going faster. Did I call the slope gentle before? It seemed steep as fuck now, and my heart practically pounded out of my chest."
 
 **中文理解**：被困五层的疯招：拆窗框、踩着窗台把板条箱盖当雪橇、沿金字塔玻璃斜坡滑下——脑内循环「就当滑雪橇」；松手瞬间火花四溅、越滑越快——「跟滑雪橇他妈的一点关系都没有」。
 **关键词**：just like tobogganing / Sparks flew from the friction / steep as fuck now
@@ -60,9 +50,7 @@ It was fucking nothing like tobogganing. Sparks flew from the friction between t
 **为什么这样写**：用「情绪不合时宜」做敌我识别——快乐在战场上是破绽；她的表情变化是开跑的发令枪。
 **读者视角提示**：读者已知他们是假白玫瑰——这段是「知情者视角」的煎熬时刻：你看得见，他快一点。
 
-> **原句 6:** ""The Day of Reckoning is here!"
-
-I peeked around the corner and saw a masked man wearing a strange gold circlet. He was the one who'd spoken, and on his signal, the masked Order members swarmed around the dumpster.""
+> **原句 6:** ""The Day of Reckoning is here!" … I peeked around the corner and saw a masked man wearing a strange gold circlet. He was the one who'd spoken, and on his signal, the masked Order members swarmed around the dumpster.""
 
 **中文理解**：军卡后门倾泻出成群面具人——金圈者宣布「清算日到了！」；一声令下，Order 围住垃圾箱掩体。
 **关键词**：The Day of Reckoning / a strange gold circlet / swarmed around the dumpster
@@ -83,9 +71,7 @@ I peeked around the corner and saw a masked man wearing a strange gold circlet. 
 **为什么这样写**：捕猎者的命名术——把夫妻标签读成战利品标签；「The lovers.」两个词独立成句，是敌人替他们的爱情签收。
 **读者视角提示**：Jim J「再见到你们」的口吻印证 ch26 的预告——他对她的执念有专属名单。
 
-> **原句 9:** ""Ainsley!" a male voice called distantly, and Claire's eyes widened in response. "Ainsley, where are you?"
-
-"Hamilton," she muttered, then yelled, as loud as she could, "Here! Andrew, I'm here! Please!""
+> **原句 9:** ""Ainsley!" a male voice called distantly, and Claire's eyes widened in response. "Ainsley, where are you?" … "Hamilton," she muttered, then yelled, as loud as she could, "Here! Andrew, I'm here! Please!""
 
 **中文理解**：远处传来 Hamilton 的呼喊——她眼睛一亮，嘶喊回应：我在这里！Andrew，求你！
 **关键词**：a male voice called distantly / "Hamilton," she muttered / "Here! Andrew, I'm here! Please!"
@@ -111,7 +97,6 @@ I peeked around the corner and saw a masked man wearing a strange gold circlet. 
 | circlet | 小冠、环圈 | I peeked around the corner and saw a masked man wearing a strange gold circlet. |
 | netting | 网（材料） | what came out was thin, surprisingly strong netting coated in a thin layer of something sticky that glued it to the ground. |
 | cackle | 咯咯尖笑 | Gold Circlet Guy said with a cackle, hovering over us like a spider that’d caught a fly in his web. |
-| disgruntled | 恼火的、不悦的 | “What the fuck is happening here?” a gruff, disgruntled voice growled behind me. |
 | frantically | 发疯般地 | Ayanna said frantically in my ear. |
 
 ### ⭐ 基础

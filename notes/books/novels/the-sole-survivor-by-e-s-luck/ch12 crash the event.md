@@ -22,9 +22,7 @@ modified: "2026-11-29"
 **为什么这样写**：爱最锋利的形态是帧级观察——别人看节目，他看镜头转场的缝隙；"She needed me" 收在句子最短处：整段的复杂情绪最终压缩成一个三词句的求生欲。
 **读者视角提示**：与 Claire 线的 ch09「表演总开关」对读——同一分钟电视画面，两个视角各认领一半真相。
 
-> **原句 2:** ""Fine," I shot back, raising my hands. "I quit, then. You can find someone else to do your dirty work. I'll find some other way."
-
-I dropped my gas mask on her desk and turned to leave."
+> **原句 2:** ""Fine," I shot back, raising my hands. "I quit, then. You can find someone else to do your dirty work. I'll find some other way." … I dropped my gas mask on her desk and turned to leave."
 
 **中文理解**：他摊牌退出：找别人干你们的脏活，我走我的路——防毒面具砸在她桌上，转身就走。
 **关键词**：I quit / dirty work / dropped my gas mask
@@ -38,11 +36,7 @@ I dropped my gas mask on her desk and turned to leave."
 **为什么这样写**：救援机会由敌人的宣传需求递上门——与前文「they'll parade her around」的预判严丝合缝；"so maybe" 的商榷语气让谈判的败方仍有体面。
 **读者视角提示**：ch08 Ayanna 的预言在本章正式排期——读者的等待有日历了。
 
-> **原句 4:** ""It's fine," Kimmy said, sharper than I expected, and she spun around.
-
-I stared at her. "Kim, why are you being weird?"
-
-"I'm not." This time, it was more of a snap. "We should get ready for this afternoon. I need to restock my kit.""
+> **原句 4:** ""It's fine," Kimmy said, sharper than I expected, and she spun around. … I stared at her. "Kim, why are you being weird?" … "I'm not." This time, it was more of a snap. "We should get ready for this afternoon. I need to restock my kit.""
 
 **中文理解**：他只是想帮她松一下勒肩的步枪带，Kimmy 却反应过激、答话变冲——「你为什么这么怪？」「我没怪」——然后借整备急救包岔开。
 **关键词**：sharper than I expected / a snap / restock my kit

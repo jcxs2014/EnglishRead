@@ -9,7 +9,7 @@ modified: "2026-11-29"
 
 - **一句话概括**：战地医院的一夜——左肺塌陷（断肋刺穿）、胸管没有耗材、骑马归途是死刑；他的 CPR 自责被 Kimmy 驳回；Gizzi 关掉追踪器、Ayanna 讲出白玫瑰之名并与 Kimmy 吻别——最后一行只有五个词：If she survived this.
 - **情感弧线位置**：全书最静的一章——战斗退场，只剩病房灯下的呼吸声与「回家」的许可。
-- **Tropes 兑现/反转**：「军医宣判」写成选择题（坏与更坏）；「告别之吻」给 Kimmy-Ayanna 线一个体面的句号。
+- **Tropes 兑现/反转**：「军医宣判」写成选择题（坏与更坏）；「告别之吻」给 Kimmy 与 Ayanna 的线一个体面的句号。
 - **人物弧线**：John：自责→接受→决定带她走；Kimmy：医者极限的坦白；Ayanna：放手者（白玫瑰之名交给读者）。
 - **叙事手法**：诊断戏用医学术语造陡峭感；白玫瑰词源一段承担全书的政治命名学。
 
@@ -29,9 +29,7 @@ modified: "2026-11-29"
 **为什么这样写**：伤情用「杂音」持续在场——每口气都是一次警报；「I need to stay calm」的第二人称自我命令暴露他的失控边缘。
 **读者视角提示**：这个 rattle 从 ch29 尾一路响到本章——读者已被训练成一听就揪心。
 
-> **原句 3:** ""Wanna go home." She was drifting again.
-
-"I'll bring you home," I promised. "No matter what. For now, rest. Save your strength.""
+> **原句 3:** ""Wanna go home." She was drifting again. … "I'll bring you home," I promised. "No matter what. For now, rest. Save your strength.""
 
 **中文理解**：她昏沉间吐出三个词：想回家；他许诺：我会带你回家——无论如何。现在休息，攒力气。
 **关键词**：Wanna go home. / I'll bring you home / No matter what.
@@ -73,18 +71,14 @@ modified: "2026-11-29"
 **为什么这样写**：组织的名字在此完成词源授予——把政治纲领压缩进一种花；「my mother」的一句带过留出她的身世暗线（与 Julius 的「长子」同样被一句带过）。
 **读者视角提示**：命名即宣言——读者此刻才真正认识这面旗。
 
-> **原句 9:** "She leaned down and kissed Kimmy, softly and sweetly. "I'll miss having you with me. But you don't belong here, either. You've earned the right to go home."
-
-Kimmy's tears spilled over, and I was surprised when she threw her arms around Ayanna's neck and kissed her again, deeper and more passionately this time. I cleared my throat and looked away, trying to give them privacy in a place with none.""
+> **原句 9:** "She leaned down and kissed Kimmy, softly and sweetly. "I'll miss having you with me. But you don't belong here, either. You've earned the right to go home." … Kimmy's tears spilled over, and I was surprised when she threw her arms around Ayanna's neck and kissed her again, deeper and more passionately this time. I cleared my throat and looked away, trying to give them privacy in a place with none.""
 
 **中文理解**：Ayanna 与 Kimmy 的吻别——「我会想你在我身边的的样子。但你也不属于这里。你挣得了回家的权利」；Kimmy 泪崩、回吻更深；John 清嗓移目，在没有隐私的地方给他们挤出一块隐私。
 **关键词**：You've earned the right to go home / kissed her again, deeper and more passionately / privacy in a place with none
 **为什么这样写**：战地恋情用「挣得」定价——她的放手与 Kimmy 的眼泪完成这条副线的闭环；「a place with none」的战地实感让温柔更贵。
 **读者视角提示**：Kimmy 的爱情线在此收官——它教会读者：这本书里连告别都要自己挣。
 
-> **原句 10:** "Claire stirred a little in her sleep, and I smiled. She'd be thrilled for Kimmy.
-
-If she survived this.""
+> **原句 10:** "Claire stirred a little in her sleep, and I smiled. She'd be thrilled for Kimmy. … If she survived this.""
 
 **中文理解**： Claire 在睡梦中动了动，他笑了——她会为 Kimmy 高兴的。（顿号之后只有一行）如果她能活下来。
 **关键词**：She'd be thrilled for Kimmy. / If she survived this.

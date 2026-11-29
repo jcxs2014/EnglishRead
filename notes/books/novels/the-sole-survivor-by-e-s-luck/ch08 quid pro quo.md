@@ -29,11 +29,7 @@ modified: "2026-11-29"
 **为什么这样写**：授权条款的措辞（suspected / flexible）写出了恐怖统治的语法——罪名不需要成立，只需要方便；Ayanna 的口吻始终是汇报式的，痛感被压进 "As you can imagine" 的留白里。
 **读者视角提示**：这与 ch05 Julius 的自述是同一事件的两份供词——他说的「countermeasures」，在幸存者口中叫屠杀。
 
-> **原句 3:** ""Because," I said, "the last time I saw him, he was burning alive."
-
-Ayanna's mouth opened to form a wide O. "When was this?"
-
-"Like a month ago," Kimmy said, exchanging a look with me. "You've seen him since then?""
+> **原句 3:** ""Because," I said, "the last time I saw him, he was burning alive." … Ayanna's mouth opened to form a wide O. "When was this?" … "Like a month ago," Kimmy said, exchanging a look with me. "You've seen him since then?""
 
 **中文理解**：John 抛出核弹级情报：上次见到 Jim J，他正在被活活烧死——Ayanna 张成 O 型的嘴；一个月前，Kimmy 补刀确认：你之后还见过他？
 **关键词**：burning alive / a wide O / since then
@@ -61,11 +57,7 @@ Ayanna's mouth opened to form a wide O. "When was this?"
 **为什么这样写**：世界观命题在此升格为认识论命题——感知本身被没收；最后半句最冷：共犯不是被强迫的，是被舒适收买的。
 **读者视角提示**：这句也是对本类型「眼见为实」叙事传统的正面拆台——往后每一张「眼见」的照片都要过一遍怀疑。
 
-> **原句 7:** ""It's the only way to accomplish our goal and your goal," Ayanna cut across her. "Quid pro quo. You do something for us; we do something for you."
-
-I chewed the inside of my cheek, thinking, but I knew my answer. "So, you'll help me get Claire out?"
-
-Ayanna nodded. "You have my word. We'll find a way.""
+> **原句 7:** ""It's the only way to accomplish our goal and your goal," Ayanna cut across her. "Quid pro quo. You do something for us; we do something for you." … I chewed the inside of my cheek, thinking, but I knew my answer. "So, you'll help me get Claire out?" … Ayanna nodded. "You have my word. We'll find a way.""
 
 **中文理解**：Ayanna 打断 Kimmy 的抗议，把关系钉成交易：等价交换；John 心里早已答完——「那你会帮我救 Claire？」得到承诺：我保证，我们会找到办法。
 **关键词**：Quid pro quo / I knew my answer / You have my word
@@ -79,15 +71,7 @@ Ayanna nodded. "You have my word. We'll find a way.""
 **为什么这样写**：逃生隧道是体制的「后门自供状」——为精英留的后路成了反抗者的前门；三个数字（三条隧道）在后续剧情里是可复用的机关。
 **读者视角提示**：记住「三条」这个数——本类型的隧道从不只用一次。
 
-> **原句 9:** ""Don't die, you idiot," Kimmy said with humour, but her voice strained. "I'll never forgive you otherwise."
-
-"I'll do my best." I couldn't think of anything better to say.
-
-"And tell Claire I miss her."
-
-I smiled weakly before realizing she couldn't see it.
-
-"I will.""
+> **原句 9:** ""Don't die, you idiot," Kimmy said with humour, but her voice strained. "I'll never forgive you otherwise." … "I'll do my best." I couldn't think of anything better to say. … "And tell Claire I miss her." … I smiled weakly before realizing she couldn't see it. … "I will.""
 
 **中文理解**：告别：Kimmy 用玩笑包裹发紧的嗓音——别死啊蠢货，不然我永不原谅；还有，告诉 Claire 我想她；他微笑回应，才想起隔着面罩她看不见。
 **关键词**：Don't die, you idiot / her voice strained / couldn't see it
@@ -125,8 +109,6 @@ I smiled weakly before realizing she couldn't see it.
 | precaution | 预防措施 | But as a precaution, you should wear this. |
 | compound | 围地、营区 | They built them at the same time as the compound. |
 | bloodstream | 血液、血流 | I asked, fear flooding my bloodstream. |
-
-## 一句话总结
 
 ## 一句话总结
 

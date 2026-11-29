@@ -29,44 +29,28 @@ modified: "2026-11-29"
 **为什么这样写**：用「脱衣」的极端意象表达无限付出——与她 ch14 的「保护你」誓言同源；他的手先于语言完成安抚。
 **读者视角提示**：这句话甜，但也埋着后面的危险：他确实准备答应任何条件。
 
-> **原句 3:** ""I don't trust him," he said, crossing his arms.
-
-"If he wanted to kill me, he had much better opportunities," I pointed out. "I don't want you to collapse, darling. You're burning yourself out, and that doesn't help any of us. Please.""
+> **原句 3:** ""I don't trust him," he said, crossing his arms. … "If he wanted to kill me, he had much better opportunities," I pointed out. "I don't want you to collapse, darling. You're burning yourself out, and that doesn't help any of us. Please.""
 
 **中文理解**：John 不肯让 Leo 单独守夜；Claire 用逻辑与关心劝他：Leo 要杀你早有机会，你先倒下才是真的麻烦。
 **关键词**：I don't trust him / much better opportunities / burning yourself out
 **为什么这样写**：保护欲与过度控制第一次被温柔地质疑——她不再只是被保护的人；Please 是本章第一次由她说给 John 的请求。
 **读者视角提示**：John 的退让不是被说服，而是疲劳终于压过固执。
 
-> **原句 4:** ""This is not a good idea."
-
-"Come on," Asha pleaded. "I won't hurt her. You know I won't, Leo."
-
-"I know that," Leo said, exasperated. "But will she see it that way? Will her husband? I don't think so, and the last thing I need is Cade blowing a gasket because her husband threatened you.""
+> **原句 4:** ""This is not a good idea." … "Come on," Asha pleaded. "I won't hurt her. You know I won't, Leo." … "I know that," Leo said, exasperated. "But will she see it that way? Will her husband? I don't think so, and the last thing I need is Cade blowing a gasket because her husband threatened you.""
 
 **中文理解**：Asha 深夜求见，Leo 担心的不是她伤人，而是 Claire 不信任、John 会再次威胁医生，让 Cade 发飙。
 **关键词**：This is not a good idea / Will her husband? / blowing a gasket
 **为什么这样写**：Leo 的反对全是关系风险而非医学风险——Ashburn 的医疗也被权力结构包围；「gasket」的美式俗语让紧张里带一点荒诞。
 **读者视角提示**：Asha 想绕开的正是 John，这为后面的道歉创造了空间。
 
-> **原句 5:** ""Cade will never know," she insisted. "I just want to talk, without her man interrupting. That's it. I won't be long."
-
-I frowned. Why would Asha want to speak to me? She hadn't been to visit me at all since I arrived, possibly because John would've never allowed it.""
+> **原句 5:** ""Cade will never know," she insisted. "I just want to talk, without her man interrupting. That's it. I won't be long." … I frowned. Why would Asha want to speak to me? She hadn't been to visit me at all since I arrived, possibly because John would've never allowed it.""
 
 **中文理解**：Asha 坚持保密，只想在没有 John 打断的情况下谈一会儿；Claire 疑惑：她为什么现在才来？
 **关键词**：Cade will never know / without her man interrupting / Why would Asha want to speak to me?
 **为什么这样写**：「her man」把 John 写成一种打断力量——他既是保护者也是 Asha 无法靠近的门；疑问句为本章的动机揭露开场。
 **读者视角提示**：Claire 的疑心没有错，但她仍同意听——这是她主动选择的宽容。
 
-> **原句 6:** "I frowned. He came from the Delta…
-
-Something suddenly snapped into place. "Is Cade's surname Campbell? Was he in the military at the Delta? A captain?"
-
-Asha's lips parted in surprise. "Yeah. Why, is that important?"
-
-Oh God. Oh no.
-
-Cade had been the one Julius was describing—the soldier he'd 'made an example of.' And the settlement he'd destroyed with the virus…was it this place?""
+> **原句 6:** "I frowned. He came from the Delta… … Something suddenly snapped into place. "Is Cade's surname Campbell? Was he in the military at the Delta? A captain?" … Asha's lips parted in surprise. "Yeah. Why, is that important?" … Oh God. Oh no. … Cade had been the one Julius was describing—the soldier he'd 'made an example of.' And the settlement he'd destroyed with the virus…was it this place?""
 
 **中文理解**：Claire 把 Cade 的 Delta 出身与 ch24 Julius 的自述对上：Campbell 上尉、被病毒摧毁的渔村——眼前就是 Ashburn。
 **关键词**：surname Campbell / made an example of / destroyed with the virus…was it this place?
@@ -94,27 +78,21 @@ Cade had been the one Julius was describing—the soldier he'd 'made an example 
 **为什么这样写**：「chose」一词把责任钉死——环境解释动机，但不能取消责任；两个 cared about / felt the same 的对仗让背叛更具体。
 **读者视角提示**：她没有说「我理解但」——理解与谴责可以同时存在。
 
-> **原句 10:** ""What changed?"
-
-She considered. "I almost died. That changes your perspective on things. And I found Cade again, and he still loved me despite everything I'd done. And I still loved him, too. Here at Ashburn, I'm free in a way I never was before. We're forging our own path, and taking care of our people. Someday, I hope this becomes known as a safe place for people like me—people who've been abused and trafficked. We've already rescued a couple girls who live here now.""
+> **原句 10:** ""What changed?" … She considered. "I almost died. That changes your perspective on things. And I found Cade again, and he still loved me despite everything I'd done. And I still loved him, too. Here at Ashburn, I'm free in a way I never was before. We're forging our own path, and taking care of our people. Someday, I hope this becomes known as a safe place for people like me—people who've been abused and trafficked. We've already rescued a couple girls who live here now.""
 
 **中文理解**：Asha 的改变来自濒死、与 Cade 重逢，以及在 Ashburn 建立庇护所——她们已经救出几名受虐待与被贩卖的女孩。
 **关键词**：I almost died / free in a way I never was before / people who've been abused and trafficked
 **为什么这样写**：改变被写成从「受害者」到「保护者」的身份迁移——她不再只讲自己疼，开始讲别人怎么活；safe place 是她的赎罪项目。
 **读者视角提示**：她救的女孩也解释了 Kimmy 看到的「村中女人」并非都受害。
 
-> **原句 11:** "So, I said, "I forgive you, Asha. But understand that I'll never trust you again. We'll never be friends."
-
-She bowed her head. "I understand. Thank you." She stood to leave, but not before she reiterated, "Don't worry about Cade. I'll talk to him. You guys should head home to Summerhurst tomorrow.""
+> **原句 11:** "So, I said, "I forgive you, Asha. But understand that I'll never trust you again. We'll never be friends." … She bowed her head. "I understand. Thank you." She stood to leave, but not before she reiterated, "Don't worry about Cade. I'll talk to him. You guys should head home to Summerhurst tomorrow.""
 
 **中文理解**：Claire 给出最终边界：原谅你，但永不再信、永不做朋友；Asha 接受，并承诺劝 Cade 放行，让三人回家。
 **关键词**：I forgive you / never trust you again / head home to Summerhurst tomorrow
 **为什么这样写**：同一句话里的原谅与决绝看似矛盾，实则是成熟的和解——宽恕不等于恢复关系；「tomorrow」把叙事重新推向归途。
 **读者视角提示**：读者应记住这句边界，它比「和好如初」更真实。
 
-> **原句 12:** "I nodded, and she disappeared into the night. I lay back down in my bed and exhaled slowly. There was peace in forgiving her, and I'd begun to drift off again when I was woken by Leo's sharp, uneven breath and the sound of his sorrow.
-
-It took me a moment to realize he was weeping.""
+> **原句 12:** "I nodded, and she disappeared into the night. I lay back down in my bed and exhaled slowly. There was peace in forgiving her, and I'd begun to drift off again when I was woken by Leo's sharp, uneven breath and the sound of his sorrow. … It took me a moment to realize he was weeping.""
 
 **中文理解**：Asha 离开后，Claire 在原谅中感到平静；隔壁 Leo 的呼吸却突然破碎——她在哭。
 **关键词**：There was peace in forgiving her / sharp, uneven breath / he was weeping

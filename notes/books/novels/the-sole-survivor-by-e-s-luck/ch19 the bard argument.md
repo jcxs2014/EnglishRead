@@ -22,24 +22,14 @@ modified: "2026-11-29"
 **为什么这样写**：私人恩怨瞬间升级为存在论问题——「还有多少」的问句把 Julius 的一桩罪扩写成未知数量的罪；引号里的 experiments 用轻蔑引号，把科学词汇按进脏话的语法里。
 **读者视角提示**：他的怒是本系列读者的代理怒——前两卷的所有战斗在此获得同一个名字。
 
-> **原句 2:** ""But I was part of this," I replied uneasily. "Maybe not on purpose. But…I was."
-
-He turned my chin to look me in the eye. "You're not one of them now. You're one of us."
-
-"Yours," I said softly, and his thumb stroked my bottom lip.
-
-"Mine," he agreed, moving in to kiss me.""
+> **原句 2:** ""But I was part of this," I replied uneasily. "Maybe not on purpose. But…I was." … He turned my chin to look me in the eye. "You're not one of them now. You're one of us." … "Yours," I said softly, and his thumb stroked my bottom lip. … "Mine," he agreed, moving in to kiss me.""
 
 **中文理解**：她泛起群体愧疚：我也是其中一部分——也许并非自愿，但我是；他扳过她的下巴：你现在已经不是他们的人，你是我们的人；她软声接：「你的。」他吻下来：「我的。」
 **关键词**：Maybe not on purpose / You're one of us / Yours…Mine
 **为什么这样写**：身份危机用归属权交接解决——四个词的交换（Yours/Mine）完成了整场赦免仪式；"turned my chin" 的动作把哲学辩论压成一次对视。
 **读者视角提示**：这是全书最短的婚姻登记——她把自己从「体制的女儿」过户成「荒原的妻子」。
 
-> **原句 3:** ""You want me to," John said with a nod. "I can do that. She'll recognize me."
-
-"Yes," I replied, relieved that he seemed untroubled by the request, though I never should've doubted him. "It might be dangerous, but—"
-
-"I'll get Ayanna's help," he cut in. "It won't be a problem. I'll tell you what I find out.""
+> **原句 3:** ""You want me to," John said with a nod. "I can do that. She'll recognize me." … "Yes," I replied, relieved that he seemed untroubled by the request, though I never should've doubted him. "It might be dangerous, but—" … "I'll get Ayanna's help," he cut in. "It won't be a problem. I'll tell you what I find out.""
 
 **中文理解**：Holly 密信的赴约人当场敲定：John 代去——「她会认出我」；他甚至抢在她担心之前拉好 Ayanna 的支援、承诺回报情报。
 **关键词**：She'll recognize me / untroubled by the request / I'll tell you what I find out
@@ -60,11 +50,7 @@ He turned my chin to look me in the eye. "You're not one of them now. You're one
 **为什么这样写**：自嘲式自传一句话讲完——知识代沟用「言情小说当藏宝」量化；wryly 的苦笑让坦白变得可爱而不可怜。
 **读者视角提示**：这条笑点背后是全书的教育落差主题——两个世界的人连「常识清单」都不同。
 
-> **原句 6:** "He pressed a kiss to my temple. "Dunno. But there's always been a connection between us that felt like more than just chemistry—even our first time together. Never felt anything like it before. But even when we've had time apart or if I've had a bad day, I know when I touch you, it'll feel the same as always."
-
-"Like how?" I asked, looking up into his amber eyes, which were soft with affection.
-
-His sweet smile made my heart melt. "Like I'm home.""
+> **原句 6:** "He pressed a kiss to my temple. "Dunno. But there's always been a connection between us that felt like more than just chemistry—even our first time together. Never felt anything like it before. But even when we've had time apart or if I've had a bad day, I know when I touch you, it'll feel the same as always." … "Like how?" I asked, looking up into his amber eyes, which were soft with affection. … His sweet smile made my heart melt. "Like I'm home.""
 
 **中文理解**：她问为什么他们之间永远这么合拍；他的答案分三层：不只是化学反应、分开多久再碰都一样、以及三个字的定义——「像回到家」。
 **关键词**：more than just chemistry / it'll feel the same as always / "Like I'm home."
@@ -85,22 +71,18 @@ His sweet smile made my heart melt. "Like I'm home.""
 **为什么这样写**：把私怨扩展成公共账目——「像我一样的家庭」让她的冒险从复仇升格为代言；两个 deserve 的排比把道德重量从「我想知道」移到「他们应得」。
 **读者视角提示**：她的论证从这一块开始获胜——注意她不再谈自己。
 
-> **原句 9:** "I was soft and always had been. If I'd been a player in one of those role-playing fantasy board games a number of my students at the Cave had enjoyed, I'd definitely have been the Bard character. Often regarded as useless to the quest and perhaps even a hindrance to it, with talents that nobody quite understood the purpose of.
-
-But Bards could be wild cards, too. Because nobody expected much of us, we saw things others didn't, and we had the language and the skill to communicate hard truths."
+> **原句 9:** "I was soft and always had been. If I'd been a player in one of those role-playing fantasy board games a number of my students at the Cave had enjoyed, I'd definitely have been the Bard character. Often regarded as useless to the quest and perhaps even a hindrance to it, with talents that nobody quite understood the purpose of. … But Bards could be wild cards, too. Because nobody expected much of us, we saw things others didn't, and we had the language and the skill to communicate hard truths."
 
 **中文理解**：她用桌游给自辩护法：若在学生们玩的角色扮演游戏里选职业，她一定是吟游诗人——常被视为任务累赘、天赋没处使；但 Bard 也是 wild card：正因为没人设防，他们看得见别人看不见的、说得出别人说不出的硬真相。
 **关键词**：the Bard character / useless to the quest / wild cards
 **为什么这样写**：用学生的游戏语言完成军事定位——教师身份第一次变成作战术语库；「soft」从缺点改写成兵种特性，自我认知完成战术级重估。
 **读者视角提示**：这是 Claire 全书最重要的一次自我定义——「无用之人」的特种作战理论。
 
-> **原句 10:** ""You're right," I said after a moment, and he raised his eyebrows, surprised I'd conceded so readily. "I'm not a fighter. I'll never be one. But what you don't see is that that's why I have to be the one to do this."
+> **原句 10:** ""I'm not a fighter. I'll never be one. But what you don't see is that that's why I have to be the one to do this." … "Just listen," I pleaded, and to his credit, he quieted and looked at me expectantly. "I have a few major things that you and the White Rose will never have: access, opportunity, and the element of surprise. No one here—not even Julius—expects anything of me. They see me as a pretty face for a movement and nothing more."
 
-"Just listen," I pleaded, and to his credit, he quieted and looked at me expectantly. "I have a few major things that you and the White Rose will never have: access, opportunity, and the element of surprise. No one here—not even Julius—expects anything of me. They see me as a pretty face for a movement and nothing more."
-
-**中文理解**：她先全盘认输再翻盘：我确实不是战士、永远不会是——但正因此才必须是我去；她的三张牌：准入、机会、出其不意——这里没人（连 Julius）对她有任何期待，他们只当她是一张运动海报。
-**关键词**：conceded so readily / access, opportunity, and the element of surprise / a pretty face for a movement
-**为什么这样写**：先交枪再亮底牌——「让步」被用作说服的杠杆；三名词清单像作战简报，把「柔弱」重新计价为「隐形」。
+**中文理解**：她承认自己不是战士，却立刻翻盘：正因如此才必须由她去；她的三张牌是准入、机会与出其不意——这里没人（连 Julius）对她有任何期待，只把她当作一张运动海报。
+**关键词**：I'm not a fighter / access, opportunity, and the element of surprise / a pretty face for a movement
+**为什么这样写**：先认输再亮底牌——「不是战士」被用作说服的杠杆；三名词清单像作战简报，把「柔弱」重新计价为「隐形」。
 **读者视角提示**：这就是她整场战争的打法总纲——所有被低估的人都是这样赢的。
 
 > **原句 11:** ""I know," I said again, and I pecked his lips. "And I know it's really difficult for you to give up that control. You always want to take care of everything, and I know you'd prefer to wrap me in cotton wool and never let anything bad touch me. That's your nature. But this is the real world, where we can't control everything, and where doing what's right is rarely also what's easy.""

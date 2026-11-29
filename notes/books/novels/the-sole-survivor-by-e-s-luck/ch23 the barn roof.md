@@ -85,9 +85,7 @@ modified: "2026-11-29"
 **为什么这样写**：末世与开端的悖论装进同一口气（ended / only just started）——他的乐观不是天真，是取证后的结论；"don't you dare" 的凶巴把求生的命令下给两个人。
 **读者视角提示**：这两句话可以当全书的精神纲领——比任何战前动员都短，都重。
 
-> **原句 11:** ""What if it all goes wrong?" I whispered, barely able to utter the words. Every syllable felt like a hand around my throat, choking the life out of me. "And I never see you again?"
-
-John exhaled slowly, as if trying to regain control. "This won't be our last night together. I promise.""
+> **原句 11:** ""What if it all goes wrong?" I whispered, barely able to utter the words. Every syllable felt like a hand around my throat, choking the life out of me. "And I never see you again?" … John exhaled slowly, as if trying to regain control. "This won't be our last night together. I promise.""
 
 **中文理解**：她终于问出最怕的问题：要是全砸了？要是再也见不到你？每个字都像掐在喉咙上的手；他缓缓吐气、稳住自己：这不会是我们的最后一夜，我保证。
 **关键词**：a hand around my throat / This won't be our last night together / I promise.

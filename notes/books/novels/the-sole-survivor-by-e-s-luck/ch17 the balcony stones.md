@@ -43,9 +43,7 @@ modified: "2026-11-29"
 **为什么这样写**：oxymoron 自称（foolish, wonderful）——爱意与后怕同帧；猫与玫瑰架把浪漫写成动作片，冒险感全部落在名词上。
 **读者视角提示**：这是本类型最经典的入场式——但记住它的代价：花园摄像头只关几分钟，倒计时从现在开始。
 
-> **原句 5:** ""You brilliant, insane man," I hissed at him, even as my heart swelled with longing. "What are you doing here? It's not safe."
-
-John cocked a brow. "Is that any way to greet your husband? I told you I'd figure out how to meet you.""
+> **原句 5:** ""You brilliant, insane man," I hissed at him, even as my heart swelled with longing. "What are you doing here? It's not safe." … John cocked a brow. "Is that any way to greet your husband? I told you I'd figure out how to meet you.""
 
 **中文理解**：她压着嗓子骂他：你这个了不起的疯子——这不安全；他挑眉反问：就这么迎接你丈夫？我说过我会想办法见你。
 **关键词**：brilliant, insane man / my heart swelled with longing / I told you I'd figure out how
@@ -73,9 +71,7 @@ John cocked a brow. "Is that any way to greet your husband? I told you I'd figur
 **为什么这样写**：溺水意象两词完成——被囚的窒息感与吻的氧气感同轴；「换气」暗示这不是奢侈品而是生存必需，欲望被写成呼吸系统的一部分。
 **读者视角提示**：水意象会在本书反复回流——记住这一句的水温。
 
-> **原句 9:** ""My heart," I said quietly, stroking his chest. "You've never called me that before."
-
-"Mm," he murmured, and I looked up at him. His amber gaze was soft. "It's what you are. When we were apart…I did some bad things, trying to get you back.""
+> **原句 9:** ""My heart," I said quietly, stroking his chest. "You've never called me that before." … "Mm," he murmured, and I looked up at him. His amber gaze was soft. "It's what you are. When we were apart…I did some bad things, trying to get you back.""
 
 **中文理解**：她第一次听到他叫她「my heart」——问他，他目光放软：因为你就是；然后是转折：分开的那些日子，为了找回你，我做了些不好的事。
 **关键词**：You've never called me that before / It's what you are / some bad things

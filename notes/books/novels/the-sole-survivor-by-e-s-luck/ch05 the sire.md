@@ -43,9 +43,7 @@ modified: "2026-11-29"
 **为什么这样写**：先贬到尘埃（utterly unremarkable）再升到圣物（His Vessel）——两条评价共用同一事实「她活着」，讽刺极冷：在一个疯狂的世界里，活着本身就是异能；"harvest" 这个农事动词把人写成庄稼。
 **读者视角提示**：「容器」设定是本系列的神秘主线——记住这个词，后文所有超自然色彩都从这里发芽。
 
-> **原句 5:** "Julius gave a short nod. "I told you: I am known as the Sire. The compounds are the creation of the Omega Corporation, which I founded before the Fall."
-
-"The Omega Corporation?" I asked with a frown. Before the Fall? I studied his features again and came to only one conclusion: he must be much older than he looks."
+> **原句 5:** "Julius gave a short nod. "I told you: I am known as the Sire. The compounds are the creation of the Omega Corporation, which I founded before the Fall." … "The Omega Corporation?" I asked with a frown. Before the Fall? I studied his features again and came to only one conclusion: he must be much older than he looks."
 
 **中文理解**：体制的底牌翻开：所有 compound 都是 Omega Corporation 的产物——Julius 在「大崩塌」之前亲手创立了它；她意识到他远比看上去苍老。
 **关键词**：the Omega Corporation / founded before the Fall / much older than he looks
@@ -115,9 +113,7 @@ modified: "2026-11-29"
 **为什么这样写**：时间戳在此落锤——John 线的「两周」与她线完成对表，双线时钟合拢；"the longest anyone's ever lasted" 借 Hamilton 之口给出她的韧性评级，残忍里藏着敬意。
 **读者视角提示**：读者此刻才被允许知道确切刑期——信息迟到的设计让你先痛完再算账。
 
-> **原句 15:** "In one way, it had been easier here. I could deny the reality that awaited me on the surface. But now, that time was over; I wasn't doing any good to anyone, trapped down here on my own. If briefly giving them what they wanted kept me free, I would do it until I had a plan for my escape.
-
-"Lead the way," I said to Hamilton, swiping at my tears. "I'm ready.""
+> **原句 15:** "In one way, it had been easier here. I could deny the reality that awaited me on the surface. But now, that time was over; I wasn't doing any good to anyone, trapped down here on my own. If briefly giving them what they wanted kept me free, I would do it until I had a plan for my escape. … "Lead the way," I said to Hamilton, swiping at my tears. "I'm ready.""
 
 **中文理解**：她的战略转向：地下只会白白耗着——如果暂时给他们想要的能换来自由，那就先演着，直到攒出逃亡计划。「带路吧，」她抹着泪对 Hamilton 说，「我准备好了。」
 **关键词**：I could deny the reality / kept me free / "I'm ready."

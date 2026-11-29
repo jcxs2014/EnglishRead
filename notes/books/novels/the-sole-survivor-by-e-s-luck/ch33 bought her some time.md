@@ -36,29 +36,21 @@ modified: "2026-11-29"
 **为什么这样写**：医生把残忍拆成角色说明——他知道 John 会恨这份工作，仍必须由他做；「alright?」的询问是医疗程序里少有的人性缓冲。
 **读者视角提示**：John 的「Fuck, no」不是怕血，是怕成为她的痛源。
 
-> **原句 4:** ""You'll hear a small pop when you breach the chest cavity," Leo was saying to Kimmy.
-
-Kimmy pressed again, and sure enough, there was a popping sound that turned my stomach. She and Leo positioned and inserted the tubing through the incision, causing Claire to cry out again. Blood and fluid seeped into the tubing, and Leo directed the end of it into the bucket he'd placed on the floor.""
+> **原句 4:** ""You'll hear a small pop when you breach the chest cavity," Leo was saying to Kimmy. … Kimmy pressed again, and sure enough, there was a popping sound that turned my stomach. She and Leo positioned and inserted the tubing through the incision, causing Claire to cry out again. Blood and fluid seeped into the tubing, and Leo directed the end of it into the bucket he'd placed on the floor.""
 
 **中文理解**：Kimmy 推管进入胸腔——一声 pop 让 John 反胃；血与积液沿管流入地上的桶。
 **关键词**：breach the chest cavity / a popping sound / Blood and fluid seeped into the tubing
 **为什么这样写**：医学名词被翻译成声音与液体——读者不用懂胸膜腔，只需懂那一声与那一桶；「seeped」的缓慢让痛苦拉长。
 **读者视角提示**：桶是本章最安静的证物：她的身体正在往外排。
 
-> **原句 5:** ""Well done," Leo said to Kimmy. "Now, we suture it in place."
-
-He took over, making neat, clean stitches around Claire's wound, then packing it with bandages. She'd calmed somewhat, though she still shivered and made little whimpers that physically hurt me.""
+> **原句 5:** ""Well done," Leo said to Kimmy. "Now, we suture it in place." … He took over, making neat, clean stitches around Claire's wound, then packing it with bandages. She'd calmed somewhat, though she still shivered and made little whimpers that physically hurt me.""
 
 **中文理解**：插管完成、缝合固定——Claire 稍稍平静，仍发抖、仍发出细小的呜咽，每一下都疼在 John 身上。
 **关键词**：neat, clean stitches / calmed somewhat / little whimpers
 **为什么这样写**：「干净利落」的缝合与「仍未停止」的疼痛并置——手术结束不等于痛苦结束；physically hurt me 把旁观者的共感写成躯体症状。
 **读者视角提示**：真正的考验从这一刻才开始：等感染退下去。
 
-> **原句 6:** ""John," she mumbled, half-awake. "I'm…not getting better, am I?"
-
-I broke a little at her words. I couldn't even come up with the strength to lie.
-
-"No," I whispered, my throat tight. "I don't know why. I'm so sorry, baby.""
+> **原句 6:** ""John," she mumbled, half-awake. "I'm…not getting better, am I?" … I broke a little at her words. I couldn't even come up with the strength to lie. … "No," I whispered, my throat tight. "I don't know why. I'm so sorry, baby.""
 
 **中文理解**：高烧中的 Claire 问：我没有在好起来，对吗？John 连撒谎的力气都没有，只能承认不知道、说对不起。
 **关键词**：half-awake / strength to lie / I don't know why
@@ -72,20 +64,14 @@ I broke a little at her words. I couldn't even come up with the strength to lie.
 **为什么这样写**：医疗方案被写成赛跑——药需要时间，身体却等不了；「might」保留了不确定性，医生的冷静不是自信而是务实。
 **读者视角提示**：降温不是治愈，只是买时间——下一块引语的「bought her some time」会精确回扣。
 
-> **原句 8:** ""Where am I?" she whispered, fear lacing her voice. "What am I doing here? Who are you?"
-
-She was delirious from fever. She had no idea what the fuck was going on, or who we were. She might be hallucinating.""
+> **原句 8:** ""Where am I?" she whispered, fear lacing her voice. "What am I doing here? Who are you?" … She was delirious from fever. She had no idea what the fuck was going on, or who we were. She might be hallucinating.""
 
 **中文理解**：浴缸里的 Claire 突然问「我在哪、你是谁」——高热已让她无法辨认现实与人。
 **关键词**：fear lacing her voice / delirious from fever / Who are you?
 **为什么这样写**：三个问句把身份一层层剥掉（地点→行为→人）；她连 John 都不认得的恐惧，比伤口更让读者害怕。
 **读者视角提示**：这是本章的谷底——下一块不是奇迹药，是他的触碰。
 
-> **原句 9:** "Her glassy eyes met mine, and to my relief, she visibly calmed.
-
-"John," she said quietly, and my heart squeezed. Even through the haze of her fever, she recognized me. She knew my touch, and it soothed her.
-
-"I'm here," I said, stroking my thumb over her cheek. "You're safe. Rest, my heart.""
+> **原句 9:** "Her glassy eyes met mine, and to my relief, she visibly calmed. … "John," she said quietly, and my heart squeezed. Even through the haze of her fever, she recognized me. She knew my touch, and it soothed her. … "I'm here," I said, stroking my thumb over her cheek. "You're safe. Rest, my heart.""
 
 **中文理解**：John 把手贴在她滚烫的脸上——她安静下来，叫出他的名字；即使意识模糊，她仍认得他的触碰。
 **关键词**：she visibly calmed / Even through the haze of her fever / Rest, my heart

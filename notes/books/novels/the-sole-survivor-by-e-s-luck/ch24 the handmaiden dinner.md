@@ -29,9 +29,7 @@ modified: "2026-11-29"
 **为什么这样写**：军人的信仰破产用三段否认句完成（didn't like / didn't think / didn't think）——每一次「没想过」都是一次自查；burn to the ground 的判词出自体制内部，比任何外部控诉都重。
 **读者视角提示**：这是 Hamilton 的「觉醒时刻」坐标——策反线自此从思想工作变成武装倒计时。
 
-> **原句 3:** ""Here's what we have to do: you have to let me turn you in."
-
-Whatever I thought he was going to say, it wasn't that.""
+> **原句 3:** ""Here's what we have to do: you have to let me turn you in." … Whatever I thought he was going to say, it wasn't that.""
 
 **中文理解**：得知 Julius 召见后，Hamilton 的补救方案石破天惊：你得让我「举报你」——她完全没想到这一步。
 **关键词**：let me turn you in / it wasn't that
@@ -90,22 +88,18 @@ Whatever I thought he was going to say, it wasn't that.""
 > **原句 11:** ""This is your reminder," he said softly in my ear. "I've lived a hundred years, my dear. I won't be outmatched by a little girl I've owned since the moment she was born. Everything you have—everything you will ever have—is a gift from me.""
 
 **中文理解**：牛排刀捅入、搅动，他在耳边轻声说：这是提醒——我活了一百年，不会被一个生来就属于我的小女孩反杀；你拥有的一切、将来会有的一切，都是我的恩赐。
-**关键词**：a steak knife / I've lived a hundred years / is a gift from me
+**关键词**：This is your reminder / I've lived a hundred years / is a gift from me
 **为什么这样写**：刺杀的暴力与所有权宣言同步送达——刀刃是句读，恩赐是判词；「owned since the moment she was born」把 ch05 的「档案全知」补写成终身产权。
 **读者视角提示**：她此刻的濒死是本章最大的力学陷阱——下一块引语会把它整个掀翻。
 
-> **原句 12:** ""There's a syringe here," Hamilton said, picking it up. "Lying next to you. Did he dose you with something?"
-
-I looked down at his palm. The syringe was empty, but if I looked closely, I could see the dregs of a strange, silvery substance inside the chamber. My heart stopped.""
+> **原句 12:** ""There's a syringe here," Hamilton said, picking it up. "Lying next to you. Did he dose you with something?" … I looked down at his palm. The syringe was empty, but if I looked closely, I could see the dregs of a strange, silvery substance inside the chamber. My heart stopped.""
 
 **中文理解**：她醒来疼痛全无——伤口如初；Hamilton 手里一支空注射器，管底还剩银色残液；她的心跳停了一拍。
 **关键词**：The syringe was empty / dregs of a strange, silvery substance / My heart stopped
 **为什么这样写**：治愈以「空针」作证——伤害被代谢的证据链只剩残液；「My heart stopped」双关生理与认知：她知道自己被人下了 Immortalis。
 **读者视角提示**：谁救的她？答案在下一块引语里掉出来。
 
-> **原句 13:** "A small, rolled piece of paper dropped from my cleavage into my lap.
-
-Cold dread raised the hairs on the back of my neck when I opened it and saw the elegant, curly script that simply read, You're welcome."
+> **原句 13:** "A small, rolled piece of paper dropped from my cleavage into my lap. … Cold dread raised the hairs on the back of my neck when I opened it and saw the elegant, curly script that simply read, You're welcome."
 
 **中文理解**：一卷小纸条从她胸口滑落膝上——展开是优雅的卷体字，只有一句：不客气。
 **关键词**：dropped from my cleavage / the elegant, curly script / You're welcome.

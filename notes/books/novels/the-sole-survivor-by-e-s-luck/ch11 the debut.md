@@ -15,9 +15,7 @@ modified: "2026-11-29"
 
 ## 精读
 
-> **原句 1:** ""This corset is suffocating me," I answered in a bare whisper. "Polly laced me so tight, I feel like I'm about to faint."
-
-I suddenly had a flicker of realization: this was probably her revenge. She probably hoped I'd fall flat on my face in front of everyone.""
+> **原句 1:** ""This corset is suffocating me," I answered in a bare whisper. "Polly laced me so tight, I feel like I'm about to faint." … I suddenly had a flicker of realization: this was probably her revenge. She probably hoped I'd fall flat on my face in front of everyone.""
 
 **中文理解**：她气若游丝地告诉 Hamilton：束腰勒得她快昏了——随即闪过一个念头：这大概是 Polly 的复仇，盼她当场摔个大跟头。
 **关键词**：a bare whisper / Polly laced me so tight / her revenge
@@ -38,31 +36,21 @@ I suddenly had a flicker of realization: this was probably her revenge. She prob
 **为什么这样写**：两次开口的对比（falter / cleared his throat and started again）——哀恸的社交包装被写出来；"even after the Fall" 四个字让这面镜子扛过了世界末日：私人记忆比文明更耐磨。
 **读者视角提示**：他叫她「Claire Ainsley」——一个活人，而不是那个头衔；这是全场唯一用真名对她说话的人。
 
-> **原句 4:** "Guilt swirled in my belly, because it was no miracle. It was sheer, dumb luck, and this poor man had been taken in like the rest of them.
-
-"What's your name, sir?" I asked gently, cradling the mirror against my chest.
-
-"Henry," he replied. "I'm retired now, but I used to be assigned to oversee the entirety of the Heritage Department. I was a history professor in the Old World.""
+> **原句 4:** "Guilt swirled in my belly, because it was no miracle. It was sheer, dumb luck, and this poor man had been taken in like the rest of them. … "What's your name, sir?" I asked gently, cradling the mirror against my chest. … "Henry," he replied. "I'm retired now, but I used to be assigned to oversee the entirety of the Heritage Department. I was a history professor in the Old World.""
 
 **中文理解**：她心里发苦：奇迹个屁——纯属走运，这位可怜人也被宣传骗了；她轻声问出名字，得知他是 Heritage Department 前总管、旧世界历史教授。
 **关键词**：no miracle / sheer, dumb luck / the Heritage Department
 **为什么这样写**：她的第一反应不是感激而是负罪——「被 You survived 打动」的人越多，她的赝品罪越重；Heritage Department 的身份让赠礼多一层反讽：历史被他们掌管，而真历史（她）站在他面前装哑。
 **读者视角提示**：记住「sheer, dumb luck」——她对自己幸存的定义，此后每次被神化都与此冲突。
 
-> **原句 5:** "But where was his compassion for the White Rose Militia, who'd risen against the Sire's authoritarianism and sacrificed their lives for the possibility of freedom? Where was his compassion for his fellow citizens, who lived every day in a place that controlled their every move, from their careers to who they married? Did being complacent in the wake of Julius's reign of terror make him as bad as the people who were, even now, likely brutalizing the protestors outside?
+> **原句 5:** "But where was his compassion for the White Rose Militia, who'd risen against the Sire's authoritarianism and sacrificed their lives for the possibility of freedom? Where was his compassion for his fellow citizens, who lived every day in a place that controlled their every move, from their careers to who they married? Did being complacent in the wake of Julius's reign of terror make him as bad as the people who were, even now, likely brutalizing the protestors outside?"
 
-Would I be my father's daughter if I pretended otherwise?"
-
-Would I be my father's daughter if I pretended otherwise?"
-
-**中文理解**：她的道德清算：他对白玫瑰的牺牲有怜悯吗？对被管到职业与婚姻的同胞有怜悯吗？在 Julius 恐怖统治中安然做顺民，与在外头打人的人隔几层？——「如果我装作不在乎，我还配当父亲的女儿吗？」
-**关键词**：compassion / being complacent / my father's daughter
-**为什么这样写**：三个反问步步收紧，把「好人」与「共犯」之间的距离量到零；收在父亲身上是全章的诗眼——她全部的是非感都继承自那个她连死因都不知道的男人。
+**中文理解**：她的道德清算：他对白玫瑰的牺牲有怜悯吗？对被管到职业与婚姻的同胞有怜悯吗？在 Julius 恐怖统治中安然做顺民，与在外头殴打抗议者的人隔几层？
+**关键词**：compassion / being complacent / brutalizing the protestors
+**为什么这样写**：三个反问步步收紧，把「好人」与「共犯」之间的距离量到零；结尾把顺从者与直接施暴者放在同一架道德天平上。
 **读者视角提示**：注意这是她自 White Room 后第一次自己做的价值判断——不是求生策略，是身份确认。
 
-> **原句 6:** ""You are welcome, Sole Survivor," he replied formally. "I still believe if anyone can bring peace to the Delta, it's you."
-
-He walked away stiffly, and my conflicted heart dropped. He'd been so warm and kind, seeming excited to meet me, and I felt as though I'd crushed his spirit. But this is a lie, I reminded myself. This persona, this ball, everything—it's all a lie. And comforting him with more lies doesn't do anyone any good. The truth matters.""
+> **原句 6:** ""You are welcome, Sole Survivor," he replied formally. "I still believe if anyone can bring peace to the Delta, it's you." … He walked away stiffly, and my conflicted heart dropped. He'd been so warm and kind, seeming excited to meet me, and I felt as though I'd crushed his spirit. But this is a lie, I reminded myself. This persona, this ball, everything—it's all a lie. And comforting him with more lies doesn't do anyone any good. The truth matters.""
 
 **中文理解**：Henry 感到温度骤降，正式地改口「Sole Survivor」、僵直离开；她的心一沉——她压碎了一个好人的善意；随即自我审讯：这一切都是谎，用更多的谎安慰他没好处，真相才重要。
 **关键词**：replied formally / crushed his spirit / The truth matters

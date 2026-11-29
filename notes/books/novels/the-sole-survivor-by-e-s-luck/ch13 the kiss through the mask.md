@@ -10,7 +10,7 @@ modified: "2026-11-29"
 - **一句话概括**：演讲台变屠杀场（Order 炸顶、白玫瑰入场互射）——Claire 带着失聪的左耳与血脚印逃进书库，把书架砸向追兵，然后被一个「追杀者」堵进研讨室：撕面罩，是 John。全书重逢落点，唯一悬置是他欠下的那笔「specific favour」。
 - **情感弧线位置**：全书最高潮——生死追逐的一章以吻与恸哭收束；「For the first time since I was taken, I felt safe」。
 - **Tropes 兑现/反转**：「假追兵真丈夫」反转（kiss through the mask）；「爆炸拆散」与「爆炸重逢」对称成环。
-- **人物弧线**：Claire：梦碎→幸存→孤军→崩溃→归属；Hamilton：被她推回战场（"Stay here. Wait for me."）；John：追兵面具下现身，欠债不提细节。
+- **人物弧线**：Claire：梦碎→幸存→孤军→崩溃→归属；Hamilton：被她推回战场（"Stay here"）；John：追兵面具下现身，欠债不提细节。
 - **叙事手法**：动作章全程短句与感官缺项（失聪耳、血脚印）；重逢段换呼吸——长句、温度、心跳。
 
 ## 精读
@@ -36,16 +36,12 @@ modified: "2026-11-29"
 **为什么这样写**：误认（增援→敌军）替读者完成视角校准——救援与屠杀在同一个人群里换装；ch12 的两声哨在此兑现：计划的每个环节都在按剧本走，只是剧本比想象的多杀一层。
 **读者视角提示**：现在场上有三方——Order 在天顶、白玫瑰在门口、Delta 在血泊——她的逃生窗只在夹缝里。
 
-> **原句 4:** ""You have to," I said forcefully. "If they wipe out everyone, you won't be able to keep me alive anyway."
+> **原句 4:** ""You have to," I said forcefully. "If they wipe out everyone, you won't be able to keep me alive anyway." … His mouth opened to argue, right as another hail of bullets sailed over our heads. A split-second of indecision lingered in his brown eyes before he shook his head and stood. … "Stay here," he ordered."
 
-His mouth opened to argue, right as another hail of bullets sailed over our heads. A split-second of indecision lingered in his brown eyes before he shook his head and stood.
-
-"Stay here," he ordered. "Wait for me.""
-
-**中文理解**：她把 Hamilton 推回火线：人都死光了你也保不住我；一梭子弹掠过头顶，他眼里闪过一瞬犹豫，起身下令——待在原地等我。
-**关键词**：If they wipe out everyone / a split-second of indecision / Wait for me
-**为什么这样写**：她的说服全是逻辑没有恳求——这是她对他的真实理解：他听得进算式；"Wait for me" 的承诺与白玫瑰的人流相撞，本章的追杀就是这半句话的利息。
-**读者视角提示**：注意他没有让她「别动」而是「等」——看守的职责第一次被写成战友的托付。
+**中文理解**：她把 Hamilton 推回火线：人都死光了你也保不住我；一梭子弹掠过头顶，他眼里闪过一瞬犹豫，最终起身下令让她待在原地。
+**关键词**：If they wipe out everyone / a split-second of indecision / Stay here
+**为什么这样写**：她的说服全是逻辑没有恳求——这是她对他的真实理解：他听得进算式；"Stay here" 的命令与随后白玫瑰的追杀相撞，成为本章追杀线的起点。
+**读者视角提示**：他把保护职责压缩成一道原地命令，而追杀恰好从这道命令的缝隙里发生。
 
 > **原句 5:** "I made it into the stacks and ran between the floor-to-ceiling bookcases. The floor was divided into numbered aisles along the bookshelves. I left bloody footprints on the thinly carpeted floor, and in a split-second decision, I ran between the aisles, leaving false trails of blood before taking cover in Aisle 14, panting hard and hoping that my pursuers would give up."
 
@@ -54,9 +50,7 @@ His mouth opened to argue, right as another hail of bullets sailed over our head
 **为什么这样写**：受伤的身体反过来成为战术资源——血即诱饵；"numbered aisles" 的图书馆秩序与逃杀的混乱对撞，文明的空间被反着用。
 **读者视角提示**：ch12 里 John 记下的「stacks 可能是好藏身处」在此成真——两条线在同一地图上合流。
 
-> **原句 6:** ""Probably that she's a useless whore for the regime," another male voice answered. "Because, y'know, she is."
-
-Their voices had that same muffled quality as Hamilton's because of my injured ear, so I had trouble determining where they were. My breath was coming out in short little pants, and I was cold with terror. Unarmed, alone, and injured. I didn't stand a chance in a fight with them in this state.""
+> **原句 6:** ""Probably that she's a useless whore for the regime," another male voice answered. "Because, y'know, she is." … Their voices had that same muffled quality as Hamilton's because of my injured ear, so I had trouble determining where they were. My breath was coming out in short little pants, and I was cold with terror. Unarmed, alone, and injured. I didn't stand a chance in a fight with them in this state.""
 
 **中文理解**：追兵的对话飘过来：「大概会说她是给政权当婊子的废物——因为她就是」；失聪让声音发闷、辨不出方位——没武器、没帮手、带伤，她打不过。
 **关键词**：a useless whore for the regime / muffled quality / Unarmed, alone, and injured
@@ -70,18 +64,14 @@ Their voices had that same muffled quality as Hamilton's because of my injured e
 **为什么这样写**：先写她以为自己中弹——受害者的第一反应就是枪口对着她；"He'd been shot." 三词独立成句，悬念完成换轨：救命的一枪来自谁？
 **读者视角提示**：这个神秘枪手是本章的暗扣——记住他，答案马上从同一扇门进来。
 
-> **原句 8:** "In one smooth, lightning-quick movement, he reeled me into him, tore off his mask, and then his lips were on mine—desperate, yearning, hungry.
-
-My kneejerk reaction was a brief sputter of disgust. That gave way almost immediately to shock and disbelief. Because those lips knew mine. Because I'd kissed them a thousand times before. Because I thought I might never feel them again."
+> **原句 8:** "In one smooth, lightning-quick movement, he reeled me into him, tore off his mask, and then his lips were on mine—desperate, yearning, hungry. … My kneejerk reaction was a brief sputter of disgust. That gave way almost immediately to shock and disbelief. Because those lips knew mine. Because I'd kissed them a thousand times before. Because I thought I might never feel them again."
 
 **中文理解**：对方一把揽她入怀、扯面罩、吻下来——急切、渴望、饥饿；她的第一反应是恶心，随即惊愕：这唇认得她的——吻过一千次——她以为再也感觉不到。
 **关键词**：tore off his mask / those lips knew mine / a thousand times before
 **为什么这样写**：用触觉做身份验证——脸可以戴面具，唇不会；三个 Because 的排比是全书最猛的节奏拳：惊讶、确认、恐惧逐一被爱意碾过。
 **读者视角提示**：ch12 的巨响、ch13 的枪声，全部在这一个吻里结算——读者终于可以松开攥了一整章的拳头。
 
-> **原句 9:** ""Christ," John muttered, low and broken, and I realized he was crying too, albeit not hysterically like I was. "My love, my wife, my Claire."
-
-"I thought I'd never see you again," I blubbered against him. "I've…I…"""
+> **原句 9:** ""Christ," John muttered, low and broken, and I realized he was crying too, albeit not hysterically like I was. "My love, my wife, my Claire." … "I thought I'd never see you again," I blubbered against him. "I've…I…"""
 
 **中文理解**：John 低哑破碎地喊出「Christ——我的爱、我的妻子、我的 Claire」；她哭到说不出整句：我以为再也见不到你了。
 **关键词**：low and broken / My love, my wife, my Claire / blubbered against him

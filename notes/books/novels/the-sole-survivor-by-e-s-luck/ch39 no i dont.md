@@ -15,9 +15,7 @@ modified: "2026-11-29"
 
 ## 精读
 
-> **原句 1:** "I’d never been so overjoyed as the moment the white farmhouse and faded red door came into view. Summerhurst was in full bloom as autumn neared, and the land was lush, green, and beautiful. Tears pricked my eyes.
-
-“We made it,” John murmured by my ear. “You’re home, sweetheart. Like I promised.”"
+> **原句 1:** "I’d never been so overjoyed as the moment the white farmhouse and faded red door came into view. Summerhurst was in full bloom as autumn neared, and the land was lush, green, and beautiful. Tears pricked my eyes. … “We made it,” John murmured by my ear. “You’re home, sweetheart. Like I promised.”"
 
 **中文理解**：白农舍与褪色红门进入视野——Summerhurst 夏末葱郁；她从未如此狂喜，John 在她耳边兑现承诺：你到家了。
 **关键词**：the white farmhouse and faded red door / in full bloom / Like I promised
@@ -52,9 +50,7 @@ modified: "2026-11-29"
 **为什么这样写**：同一场灾难把两个家庭合成一个——血缘与抚养关系在此交错；「refused to leave」把父母的死从悲剧写成职业选择，也留下复杂情感。
 **读者视角提示**：John 与 Kimmy 不是普通兄妹，而是同一场瘟疫、同一对祖父母养大的同龄婴儿。
 
-> **原句 6:** "They likely knew, and they chose not to help.
-
-And Julius had used it again to kill the Wastelanders at Ashburn. If it hadn’t been a bioweapon before, it was now, and who had access to it? What other horrifying inventions or experiments might still be tucked away somewhere, in one or more of the compounds? We didn’t even know how many there were."
+> **原句 6:** "They likely knew, and they chose not to help. … And Julius had used it again to kill the Wastelanders at Ashburn. If it hadn’t been a bioweapon before, it was now, and who had access to it? What other horrifying inventions or experiments might still be tucked away somewhere, in one or more of the compounds? We didn’t even know how many there were."
 
 **中文理解**：Claire 由父母之死推回 Omega：他们很可能早知道病毒，却不施援手；Ashburn 证明它可以被再次武器化——还有多少 compound、多少实验藏着？
 **关键词**：They likely knew / If it hadn’t been a bioweapon before, it was now / how many there were
@@ -82,36 +78,24 @@ And Julius had used it again to kill the Wastelanders at Ashburn. If it hadn’t
 **为什么这样写**：亲密没有消失，但电流变了——她观察到的不是冷漠，是他把某件事锁在心里；「never…never」的重复像一扇关上的门。
 **读者视角提示**：读者应与 Claire 一起意识到：他的 PTSD 不是靠一句「我们到家了」就能治愈。
 
-> **原句 10:** "“Nature’s show, Granddad always used to say,” John murmured, and I smiled.
-
-As the lightning receded and the thunder faded into silence, I said, softly to him and the night, “I love you, Wastelander.”"
+> **原句 10:** "“Nature’s show, Granddad always used to say,” John murmured, and I smiled. … As the lightning receded and the thunder faded into silence, I said, softly to him and the night, “I love you, Wastelander.”"
 
 **中文理解**：雷雨夜，他用祖父的话给自然秀配音；她在闪电退去时轻声说「我爱你，荒原人」。
 **关键词**：Nature’s show / Granddad always used to say / I love you, Wastelander
 **为什么这样写**：家传的一句话把三代人接在一起；她的告白不要求回应，只把自己交给夜色，温柔而勇敢。
 **读者视角提示**：这句与 ch14 的「I'll be waiting for you」不同：此刻她不是等待，而是在场。
 
-> **原句 11:** "“You don’t believe it’s over, do you?”
-
-That finally made him put a finger under my chin, lifting my face to look at him.
-
-“What’s over?” he asked, frowning.
-
-I stared right into his amber eyes, which, despite his words, held recognition in them.
-
-“You know what I mean.”"
+> **原句 11:** "“You don’t believe it’s over, do you?” … That finally made him put a finger under my chin, lifting my face to look at him. … “What’s over?” he asked, frowning. … I stared right into his amber eyes, which, despite his words, held recognition in them. … “You know what I mean.”"
 
 **中文理解**：她问他是否不信这一切已经结束；他明知故问，她却从他的琥珀色眼睛里看见认同。
 **关键词**：You don’t believe it’s over / despite his words, held recognition / You know what I mean
 **为什么这样写**：反问与装傻构成一场小型审讯——她太了解他，不需要他承认；recognition 是比台词更可靠的证据。
 **读者视角提示**：全书的最后一个问题，不是「她能不能活」，而是「他们能不能真正回到从前的自己」。
 
-> **原句 12:** "His heavy sigh told me he did. It was a long time before he answered; he stroked my hair, as though distracting himself from something difficult but nonetheless inevitable. Finally, as the sky lightened with the first signs of dawn, he spoke to me in a low voice, like the words were a secret he was afraid fate itself would hear.
-
-“No, sweetheart. I don’t.""
+> **原句 12:** "His heavy sigh told me he did. It was a long time before he answered; he stroked my hair, as though distracting himself from something difficult but nonetheless inevitable. Finally, as the sky lightened with the first signs of dawn, he spoke to me in a low voice, like the words were a secret he was afraid fate itself would hear. … “No, sweetheart. I don’t.""
 
 **中文理解**：他久久不答，只拨弄她的头发；黎明初现时，他用低得像怕被命运听见的声音说：不，我不相信。
-**关键词**：a heavy sigh / first signs of dawn / No, sweetheart. I don’t.
+**关键词**：His heavy sigh / first signs of dawn / No, sweetheart. I don’t.
 **为什么这样写**：把答案推迟到黎明——黑暗里不敢说的真话，天亮了仍未改变；「No」不是绝望，是承认下一场风暴的存在。
 **读者视角提示**：第三卷在此结束，但故事没有：Omega 的未知、Jim J 的威胁、John 的创伤，全都活着。
 
@@ -145,7 +129,7 @@ I stared right into his amber eyes, which, despite his words, held recognition i
 | grandparents | 祖父母 | they arranged for my grandparents to come get me, |
 | engineer | 工程师 | Dad became an engineer; Mom was a doctor. |
 | daughter | 女儿 | Kimmy was her daughter—only a month younger than me. |
-| chin | 下巴 | he put a finger under my chin, |
+| chin | 下巴 | put a finger under my chin |
 
 ## 一句话总结
 

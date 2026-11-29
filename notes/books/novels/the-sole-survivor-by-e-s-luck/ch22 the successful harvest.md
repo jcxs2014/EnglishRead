@@ -50,9 +50,7 @@ modified: "2026-11-29"
 **为什么这样写**：ch18 埋下的 Order 黑客伏笔在此兑付成她的门——技术的裂缝由别人的战争挖好；一个对话框的道德重量（yes/no）被她一次性扛走。
 **读者视角提示**：体制的漏洞永远是别人入侵的痕迹——读者该想起 Hamilton 那句「they do shit like that」。
 
-> **原句 6:** "When I opened it, a database appeared with dozens of video files.
-
-They filmed them, I thought, dread pooling in my belly. So many of them."
+> **原句 6:** "When I opened it, a database appeared with dozens of video files. … They filmed them, I thought, dread pooling in my belly. So many of them."
 
 **中文理解**：点开 Executions 链接——几十个视频文件的数据库；他们连处决都拍了，她想，胃里沉着惧意。这么多。
 **关键词**：dozens of video files / They filmed them / So many of them
@@ -87,11 +85,7 @@ They filmed them, I thought, dread pooling in my belly. So many of them."
 **为什么这样写**：所有权修辞（my anthill）宣告暴政的法律基础——世界是他的私产，人命是虫豸；威胁从「你」滑向「你的孩子」完成本章最恶的一击。
 **读者视角提示**：父亲此刻的变脸（脊背绷直）是全章唯一的软处——他不怕死，只怕女儿。
 
-> **原句 11:** "Julius smirked. "Who says I want anything?"
-
-"Your kind always want something," my father replied. "Leave my girls alone, and you can have whatever you want."
-
-Julius paused, as if deliberating, but then said, "I want you to beg.""
+> **原句 11:** "Julius smirked. "Who says I want anything?" … "Your kind always want something," my father replied. "Leave my girls alone, and you can have whatever you want." … Julius paused, as if deliberating, but then said, "I want you to beg.""
 
 **中文理解**：父亲开出全副身家：放过我的女儿们，你要什么我都给；Julius 假装斟酌后开价——我要你求饶。
 **关键词**：Leave my girls alone / you can have whatever you want / "I want you to beg."
@@ -101,7 +95,7 @@ Julius paused, as if deliberating, but then said, "I want you to beg.""
 > **原句 12:** "I still didn't understand what they had done to him, or why they had done it. No one needed a machine like that simply to kill people. It was only when Julius stepped toward the central pillar that I noticed that the four syringes in the hollow compartment were now full of a strange, silvery liquid. It was then that I understood: they had somehow harvested that substance—whatever it was—from him."
 
 **中文理解**：她起初看不懂这台机器——杀人不需要这么复杂；直到 Julius 走向中央柱，她看见凹槽里四支注射器已灌满奇异银液——她懂了：他们从他身上「收割」了那种东西。
-**关键词**：No one needed a machine like that / four syringes / harvested that substance—from him
+**关键词**：No one needed a machine like that / four syringes / harvested that substance
 **为什么这样写**：真相靠物体自己作证（满针管）——无一句解释，全靠视觉定罪；「harvest…from him」的介词结构把人写成田地，全书的黑暗在此定桩。
 **读者视角提示**：Immortalis 的原料链从此闭环——处决库、X 档案、银色液体、精英的针剂。
 

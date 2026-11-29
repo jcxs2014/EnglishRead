@@ -22,9 +22,7 @@ modified: "2026-11-29"
 **为什么这样写**：期待与现实的落差本身就是叙事——「死亡邪教开夜店」的反差先给读者一记懵；用「镜子在震」的夸张写音量，荒原人的感官滤镜全程在线。
 **读者视角提示**：奢华是伪装的一部分——记住这个反差，地窖的反差会在后面加倍偿还。
 
-> **原句 2:** ""Good," Holly said, "because they're spiked with psychedelics. Intended to make the initiates have visions. That won't be until after the presentation, though."
-
-The memory of Claire tearfully telling me that they'd tried to initiate her once with a spiked drink came back to me, and I took a deep breath to keep myself in check.""
+> **原句 2:** ""Good," Holly said, "because they're spiked with psychedelics. Intended to make the initiates have visions. That won't be until after the presentation, though." … The memory of Claire tearfully telling me that they'd tried to initiate her once with a spiked drink came back to me, and I took a deep breath to keep myself in check.""
 
 **中文理解**：Holly 提醒：酒里下了致幻剂，专门让入会者出「异象」——不过要等宣讲之后；John 想起 Claire 哭着说过他们曾这样灌过她一次，深吸一口气压住火。
 **关键词**：spiked with psychedelics / make the initiates have visions / to keep myself in check
@@ -113,7 +111,7 @@ The memory of Claire tearfully telling me that they'd tried to initiate her once
 | dicey-looking | 看着就不靠谱的 | I worked hard not to fall flat on my face as we went down the dicey-looking stone steps. |
 | slaughtered | 屠杀 | Killed your Mayor, slaughtered innocents, and continues to crush you, with no end in sight. |
 | inevitable | 必然的 | That living forever wasn’t just possible, but the inevitable result of this fight against the Sire—Odessa’s eternal reward for her children? |
-| vanquished | 被消灭、被征服 | The unbelievers, and their Sole Survivor—must be vanquished. |
+| immortality | 永生 | But since the Cave fell, we’ve been told to focus more on Odessa’s gift of immortality for Jim J. |
 | disbelieving | 不相信的 | Kimmy shot me a disbelieving look, and I didn’t blame her. |
 
 ### ⭐ 基础

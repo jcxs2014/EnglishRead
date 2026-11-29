@@ -22,9 +22,7 @@ modified: "2026-11-29"
 **为什么这样写**：拟声（hiss / groan / slammed）先造声音，tomb 的隐喻再收尾——机械声全是「棺材钉」的音效；"As soon as…slammed shut" 的时间紧贴写出零退路。
 **读者视角提示**：tomb 这个词是本章的定调——后面所有「舒适」都要在这个底色上读。
 
-> **原句 2:** ""Close your eyes and mouth," Hamilton said, a second too late.
-
-A white cloud descended from spouts built into the ceiling, and I inhaled a mouthful of medicinal-tasting dust. I coughed, my eyes streaming."
+> **原句 2:** ""Close your eyes and mouth," Hamilton said, a second too late. … A white cloud descended from spouts built into the ceiling, and I inhaled a mouthful of medicinal-tasting dust. I coughed, my eyes streaming."
 
 **中文理解**：Hamilton 的提醒慢了半拍——白色毒雾已从天花板的喷口降下，她吸进一口药味粉尘，咳得眼泪横流。净化程序连「告知」都是敷衍的。
 **关键词**：a second too late / medicinal-tasting dust / eyes streaming
@@ -45,18 +43,14 @@ A white cloud descended from spouts built into the ceiling, and I inhaled a mout
 **为什么这样写**：按钮是体制的目录页——惩罚与档案并列出现，一个管肉体一个管记忆；"Buried, came the unconscious thought" 用无意识引语给读者递线索：这座建筑在替他们埋东西。
 **读者视角提示**：她记住了，读者也该记住——二十五层档案库是本卷长线的门牌号。
 
-> **原句 5:** ""Who's allowed access?" I asked, and when he frowned, I pasted on a fake smile. "Sorry. Former history teacher. I'm always curious about old archives."
-
-His expression cleared, thankfully. "They're restricted to high-ranking officers and officials only. The penalty for unauthorized access is death, so I'd stick to the public archives if I were you.""
+> **原句 5:** ""Who's allowed access?" I asked, and when he frowned, I pasted on a fake smile. "Sorry. Former history teacher. I'm always curious about old archives." … His expression cleared, thankfully. "They're restricted to high-ranking officers and officials only. The penalty for unauthorized access is death, so I'd stick to the public archives if I were you.""
 
 **中文理解**：她追问谁能进档案库，被皱眉盯上时立刻贴上假笑打掩护——「前历史教师，就是对旧档案好奇」；Hamilton 神色缓和后交底：仅限高官，擅闯死罪。
 **关键词**：pasted on a fake smile / Former history teacher / penalty for unauthorized access is death
 **为什么这样写**：假笑是求生技能——她在荒原学会的直问在这里必须包装成书卷气；"death" 一词挂在句尾，把好奇的代价写成死刑。教师的身份第一次作为战术道具使用。
 **读者视角提示**：她的「提问-掩饰」循环在此定型——往后每章她都这么套情报，读者可以开始期待这个节奏。
 
-> **原句 6:** ""You have an unlimited credit account," Hamilton said, and I balked, taking a step back. "Anything you may need to purchase, you can use this card."
-
-"Why?" This was becoming stranger by the second. Why kidnap me, then offer me a bottomless spending account?"
+> **原句 6:** ""You have an unlimited credit account," Hamilton said, and I balked, taking a step back. "Anything you may need to purchase, you can use this card." … "Why?" This was becoming stranger by the second. Why kidnap me, then offer me a bottomless spending account?"
 
 **中文理解**：Hamilton 交给她一张无上限信用账户卡；她连连后退，心里的疑问压不住：为什么先绑架、再给一张刷不完的卡？
 **关键词**：unlimited credit account / balked / bottomless spending account

@@ -22,9 +22,7 @@ modified: "2026-11-29"
 **为什么这样写**：三个形容词先定调，三个动作再给希望；重复的 every time 把守候写成可验证的频率。
 **读者视角提示**：这一段没有戏剧转折，却是 John 的「有用」最真实的兑现。
 
-> **原句 2:** ""Hate to break it to you, baby, but I know that you piss, just like everyone else. Besides, on the list of gross things I've seen, this doesn't even make the top fifty. It's fine."
-
-That made me feel a little better—mostly because, living on a farm, I knew he was being truthful—but I still hesitated.""
+> **原句 2:** ""Hate to break it to you, baby, but I know that you piss, just like everyone else. Besides, on the list of gross things I've seen, this doesn't even make the top fifty. It's fine." … That made me feel a little better—mostly because, living on a farm, I knew he was being truthful—but I still hesitated.""
 
 **中文理解**：她用农场长大的经验判断他说的「不恶心」是真的——这个见过更脏生活的男人，不是在敷衍她。
 **关键词**：living on a farm / I knew he was being truthful / I still hesitated
@@ -45,13 +43,7 @@ That made me feel a little better—mostly because, living on a farm, I knew he 
 **为什么这样写**：医生的许可用限制句表达——不是「可以走」，而是「只能这样走」；acceptable 把回家变成医学上的妥协。
 **读者视角提示**：归途仍漫长，但这次她可以自己走。
 
-> **原句 5:** ""What did you promise them to help me?" I asked cautiously.
-
-John sighed. "Anything they wanted."
-
-I gawked at him. "What?"
-
-"We didn't have a lot of choices," Kimmy said, rubbing her bleary eyes. Neither of them had been sleeping as much as they should while they took care of me. I appreciated it, but I worried about them. "We didn't promise anything specific. They said they want help surviving out here, but it seems like they're doing fine with their current setup, so I'm not sure why they need our help.""
+> **原句 5:** ""What did you promise them to help me?" I asked cautiously. … John sighed. "Anything they wanted." … I gawked at him. "What?" … "We didn't have a lot of choices," Kimmy said, rubbing her bleary eyes. Neither of them had been sleeping as much as they should while they took care of me. I appreciated it, but I worried about them. "We didn't promise anything specific. They said they want help surviving out here, but it seems like they're doing fine with their current setup, so I'm not sure why they need our help.""
 
 **中文理解**：Claire 终于问出她最怕的问题：你们答应了什么？John 说「他们想要的任何东西」；Kimmy 补：没有具体条款，但对方确实要「帮我们生存」。
 **关键词**：Anything they wanted / didn't promise anything specific / help surviving out here
@@ -72,9 +64,7 @@ I gawked at him. "What?"
 **为什么这样写**：救命之恩与射伤之仇被同一个人折算成「favour」——Cade 的世界没有无偿，只有账本；Regenerex 的用途从医疗升级为政治筹码。
 **读者视角提示**：Asha 的回归不是偶然，是她欠 John 一条命的另一面。
 
-> **原句 8:** ""Now, if you help us out, they'll never hear about it from me, or anyone else at Ashburn. But if you don't…" Cade shrugged. "I can't be responsible for what I'd say at the Post after a couple of beers."
-
-John's laugh was bitter and cold. "Knew that 'new leaf' stuff was bullshit the second you said it.""
+> **原句 8:** ""Now, if you help us out, they'll never hear about it from me, or anyone else at Ashburn. But if you don't…" Cade shrugged. "I can't be responsible for what I'd say at the Post after a couple of beers." … John's laugh was bitter and cold. "Knew that 'new leaf' stuff was bullshit the second you said it.""
 
 **中文理解**：Cade 的条件说完了：帮我们，Valley 的位置与舒适就还是秘密；不帮，他去 the Post 喝两杯后会说些什么，可不敢保证。
 **关键词**：never hear about it / after a couple of beers / Knew that 'new leaf' stuff was bullshit

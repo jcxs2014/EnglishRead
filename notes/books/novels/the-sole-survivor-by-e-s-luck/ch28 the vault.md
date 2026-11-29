@@ -15,9 +15,7 @@ modified: "2026-11-29"
 
 ## 精读
 
-> **原句 1:** ""He gave it to you?" I asked, unable to help myself. "What a fucking idiot."
-
-To my surprise, he laughed. "Not wrong, Wastelander. But the Sire gives no gifts; he simply forgot that we have eyes everywhere, including among his own soldiers.""
+> **原句 1:** ""He gave it to you?" I asked, unable to help myself. "What a fucking idiot." … To my surprise, he laughed. "Not wrong, Wastelander. But the Sire gives no gifts; he simply forgot that we have eyes everywhere, including among his own soldiers.""
 
 **中文理解**：他讥讽网枪来路——「他给的？什么白痴」；Alastor 大笑着纠正：Sire 从不送礼——只是忘了我们无处不有耳目，包括他的士兵里。
 **关键词**：What a fucking idiot / the Sire gives no gifts / eyes everywhere

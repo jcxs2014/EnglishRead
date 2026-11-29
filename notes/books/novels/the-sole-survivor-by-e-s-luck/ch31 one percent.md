@@ -29,9 +29,7 @@ modified: "2026-11-29"
 **为什么这样写**：环境温度与病理性寒冷形成反差——发抖成了感染的早期证据；「properly」指向家的医疗能力，也指向他失控的无力。
 **读者视角提示**：接下来的暴雨会让「properly」更遥远——天气是第三位反派。
 
-> **原句 3:** ""But being cold and wet won't do her any good," she said. "It might make matters worse."
-
-She had a point."
+> **原句 3:** ""But being cold and wet won't do her any good," she said. "It might make matters worse." … She had a point."
 
 **中文理解**：Kimmy 反对继续赶路：淋湿受冻对 Claire 没好处，可能让病情恶化；John 承认她说得对。
 **关键词**：cold and wet / make matters worse / She had a point
@@ -52,11 +50,7 @@ She had a point."
 **为什么这样写**：动作先于语言——保护已成本能；「surprised look」说明对方没料到这个病弱男人敢用肉身挡枪。
 **读者视角提示**：这句话写尽 John 的爱：不是策略，是反射。
 
-> **原句 6:** ""Dom, you asshole," a female voice called out. "You left me in the middle of nowhere in the fucking rain! You have to stop wandering—"
-
-A woman with black hair and smooth, perfect brown skin emerged from the brush. Asha.
-
-I felt like I was seeing a ghost. I could tell the feeling was mutual, because all the colour drained out of Kimmy's face. Asha looked as surprised as we felt. She stared at us, wide-eyed, for several seconds before anyone spoke.""
+> **原句 6:** ""Dom, you asshole," a female voice called out. "You left me in the middle of nowhere in the fucking rain! You have to stop wandering—" … A woman with black hair and smooth, perfect brown skin emerged from the brush. Asha. … I felt like I was seeing a ghost. I could tell the feeling was mutual, because all the colour drained out of Kimmy's face. Asha looked as surprised as we felt. She stared at us, wide-eyed, for several seconds before anyone spoke.""
 
 **中文理解**：灌木丛里骂Dom的女人现身——Asha；John 觉得像见了鬼，Kimmy 血色尽失；双方同样震惊，数秒无人说话。
 **关键词**：a female voice called out / I felt like I was seeing a ghost / before anyone spoke

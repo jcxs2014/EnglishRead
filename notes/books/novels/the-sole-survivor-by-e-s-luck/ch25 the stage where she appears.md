@@ -29,9 +29,7 @@ modified: "2026-11-29"
 **为什么这样写**：证据的物理托管写成家事——「someday」的语气把血案文件放进了家庭相册的位置；父亲的遗产从复仇工具降格为可传家的记忆。
 **读者视角提示**：这个原件在本卷结局之后仍有戏——作者显然在为续卷留锚。
 
-> **原句 3:** ""She's not my—" she began automatically.
-
-I rolled my eyes. "She's your girlfriend, Kim. It's obvious to everyone but you, apparently. Do her a favour and tell her before she heads out today. She needs to hear it.""
+> **原句 3:** ""She's not my—" she began automatically. … I rolled my eyes. "She's your girlfriend, Kim. It's obvious to everyone but you, apparently. Do her a favour and tell her before she heads out today. She needs to hear it.""
 
 **中文理解**：Kimmy 下意识地想否认，被 John 一句戳穿：她就是你女朋友——全场只有你看不出来；去把话说清楚再出发，她需要听见。
 **关键词**：She's your girlfriend, Kim / Do her a favour and tell her / She needs to hear it
@@ -41,13 +39,11 @@ I rolled my eyes. "She's your girlfriend, Kim. It's obvious to everyone but you,
 > **原句 4:** ""There's been an unexpected complication," she said in greeting, and I tensed. "The Order struck last night and managed to blockade and occupy a couple roadways. We think the Sire is trying to keep it quiet, since there's been no official announcement. Some of the military has been diverted to try to force them out, but so far, they haven't been successful.""
 
 **中文理解**：简报即坏消息：Order 昨夜袭占两条路——the Sire 封锁消息不上报（Festival 向所有 compound 直播，不能露怯）；部分军力已被调去清剿但未果。
-**关键词**：blockade and occupy a couple roadways / trying to keep it quiet / broadcast（见下文）
+**关键词**：blockade and occupy a couple roadways / trying to keep it quiet / no official announcement
 **为什么这样写**：坏消息以「unexpected complication」的冷开场交付——军情简报的克制让威胁更实；「Festival 直播」的补述把信息战维度挂进来：面子工程成为战略弱点。
 **读者视角提示**：封路=两个战场同时开工——本日的时间表从此挤满了变量。
 
-> **原句 5:** ""Not an option," I cut in immediately. "We're not leaving Claire there."
-
-Hector rolled his eyes at me, but Ayanna said, "He's right. All our efforts have been leading up to this operation. It's too important; we can't back out now. Later, we can figure out how to breach those blockades and rescue any civilians they've captured. Until then, we go ahead as planned.""
+> **原句 5:** ""Not an option," I cut in immediately. "We're not leaving Claire there." … Hector rolled his eyes at me, but Ayanna said, "He's right. All our efforts have been leading up to this operation. It's too important; we can't back out now. Later, we can figure out how to breach those blockades and rescue any civilians they've captured. Until then, we go ahead as planned.""
 
 **中文理解**：Hector 提议延期，John 一秒否决：我们不会把她留在那里；Ayanna 拍板：所有努力都压在这场行动上——不能退，封锁的事以后再说，按原计划推进。
 **关键词**：Not an option / We're not leaving Claire there / we go ahead as planned
@@ -61,17 +57,18 @@ Hector rolled his eyes at me, but Ayanna said, "He's right. All our efforts have
 **为什么这样写**：潜入路线的人力成本被写明——无名内线的一次暴露换取整个行动的入口；「not in vain」的嘱托把无名者的分量压进 John 的背包。
 **读者视角提示**：本类型里「情报员的牺牲」通常有回响——记住这张通行证是谁付的账。
 
-> **原句 7:** ""This is where we leave you," Hector said. "We'll stand at the elevator to stop anyone coming up. But there are no guarantees. When we leave, barricade the door. Do not come out for anything until you hear my signal."
+> **原句 7:** ""This is where we leave you," Hector said. "We'll stand at the elevator to stop anyone coming up. But there are no guarantees. When we leave, barricade the door. Do not come out for anything until you hear my signal." … I nodded, and when they left the room, I pushed a few heavy crates in front of the door, grunting with effort. It wasn't perfect, but it'd buy time if needed."
 
-I nodded, and when they left the room, I pushed a few heavy crates in front of the door, grunting with effort. It wasn't perfect, but it'd buy time if needed.
+**中文理解**：Hector 交代后撤守电梯、令 John 闩门不出直到信号；John 推箱堵门，用并不完美的屏障换取时间。
+**关键词**：barricade the door / until you hear my signal / buy time if needed
+**为什么这样写**：指令与执行紧贴出现，堵门动作把「等待」写成主动防御；不完美的屏障也预示后续行动不会按计划顺利进行。
+**读者视角提示**：Hector 的保证只有「没有保证」——John 从这一刻起只能靠自己。
 
-Then I got to work setting up the shot. I lifted a crate on top of a desk, right up against the window. I slid the window open and settled the rifle on top of the crate to boost it to the opening. Looking through the scope, I focused it on the festival.
+> **原句 8:** "Then I got to work setting up the shot. I lifted a crate on top of a desk, right up against the window. I slid the window open and settled the rifle on top of the crate to boost it to the opening. Looking through the scope, I focused it on the festival. … On the stage where my wife would soon appear.""
 
-On the stage where my wife would soon appear.""
-
-**中文理解**：Hector 交代后撤守电梯、令他闩门不出直到信号；John 推箱堵门、架枪开窗、把准星压向中央公园——最后一行独立成段：礼台上，他的妻子即将登场。
-**关键词**：barricade the door / until you hear my signal / where my wife would soon appear
-**为什么这样写**：四段镜头逐级收束（交代→堵门→架枪→落点），把全章的焦虑压进一个圆框；末句的独立成段是本类型最古典的 cliffhanger——目标与爱人重叠成一格。
+**中文理解**：John 架枪开窗、把准星压向中央公园；最后一行独立成段：礼台上，他的妻子即将登场。
+**关键词**：setting up the shot / Looking through the scope / where my wife would soon appear
+**为什么这样写**：三个动作逐级收束（架枪→开窗→瞄准），把全章的焦虑压进一个圆框；末句的独立成段是本类型最古典的 cliffhanger——目标与爱人重叠成一格。
 **读者视角提示**：本章到此为止不解释「他要打谁」——读者带着这一格瞄准镜进下一章，作者要的就是这口悬着的心。
 
 ## 本章词汇

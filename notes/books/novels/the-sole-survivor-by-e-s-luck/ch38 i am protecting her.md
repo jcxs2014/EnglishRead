@@ -15,9 +15,7 @@ modified: "2026-11-29"
 
 ## 精读
 
-> **原句 1:** "“You did what?” I burst out. “Why didn’t you say no? Why didn’t you come get me?”
-
-Claire held up her hands, obviously trying to calm me down, but it wasn’t working. She told me about the way Asha had taken advantage of my absence and talked to her, and I was angry. Asha hadn’t visited her once before now, and she’d only shown up now because she was trying to manipulate Claire again. It was a lot less effective with me around, and she knew it."
+> **原句 1:** "“You did what?” I burst out. “Why didn’t you say no? Why didn’t you come get me?” … Claire held up her hands, obviously trying to calm me down, but it wasn’t working. She told me about the way Asha had taken advantage of my absence and talked to her, and I was angry. Asha hadn’t visited her once before now, and she’d only shown up now because she was trying to manipulate Claire again. It was a lot less effective with me around, and she knew it."
 
 **中文理解**：John 的第一反应是背叛感：Asha 趁他不在来见 Claire，是想再次操纵她；他更生气的是 Claire 没有赶走她。
 **关键词**：taken advantage of my absence / manipulate Claire again / less effective with me around
@@ -38,29 +36,21 @@ Claire held up her hands, obviously trying to calm me down, but it wasn’t work
 **为什么这样写**：三个 tired 的排比像电量耗尽——她的诉求不是赢，而是停止消耗；swiping at her eyes 让抽象疲惫有了身体证据。
 **读者视角提示**：John 的道歉不是因为她赢了，而是因为他终于听见她的极限。
 
-> **原句 4:** "“We need to talk,” Cade announced, cutting me a look. “We’re not here for anything else. We just want to ask Claire some questions.”
-
-“What questions?” Claire asked hesitantly, resting her hand in the crook of my arm.
-
-“Leo said you know what happened to us when we left the Delta,” Cade answered, and he looked troubled. “Why everyone died. We just want to hear what you know, and the story of what happened at our compound. That’s all.”"
+> **原句 4:** "“We need to talk,” Cade announced, cutting me a look. “We’re not here for anything else. We just want to ask Claire some questions.” … “What questions?” Claire asked hesitantly, resting her hand in the crook of my arm. … “Leo said you know what happened to us when we left the Delta,” Cade answered, and he looked troubled. “Why everyone died. We just want to hear what you know, and the story of what happened at our compound. That’s all.”"
 
 **中文理解**：Cade 一行人来问责：他们想知道离开 Delta 后为什么所有人都死了，想知道旧 compound 的故事。
 **关键词**：We need to talk / Why everyone died / the story of what happened at our compound
 **为什么这样写**：Cade 的 troubled 不是敌意而是创伤——他终于从「勒索者」变回「想知道真相的幸存者」；Claire 的手抓住 John 的手臂，显示她仍在寻找保护。
 **读者视角提示**：同一个 Cade，上一章还威胁泄密，这一章却主动收回威胁来问问题。
 
-> **原句 5:** "“And the threats you made?” I asked, raising an eyebrow. “We’re just forgetting those?”
-
-“That was a mistake,” Leo interjected, giving Cade a hard look. “We have no intention of doing anything to hurt you or your community. We just want the truth after all this time.”"
+> **原句 5:** "“And the threats you made?” I asked, raising an eyebrow. “We’re just forgetting those?” … “That was a mistake,” Leo interjected, giving Cade a hard look. “We have no intention of doing anything to hurt you or your community. We just want the truth after all this time.”"
 
 **中文理解**：John 不接受威胁被轻轻翻页；Leo 当众承认那是错误，并保证不再伤害他们或 Valley。
 **关键词**：And the threats you made? / That was a mistake / no intention of doing anything to hurt you
 **为什么这样写**：问责需要先处理伤害再谈真相——Leo 的 interjected 是在替 Cade 清理道德门槛；「after all this time」说明他们已背负疑问多年。
 **读者视角提示**：道歉与保证不是信任的替代品，John 仍会设边界。
 
-> **原句 6:** "“They deserve to know the truth,” she told me, biting her lip. “Everything I did to expose Julius was because I believed that everyone did.”
-
-I sighed. “Fine.” I rounded on the others. “But we’re leaving as soon as she’s done. You won’t follow us. You won’t threaten us. You won’t do anything that makes me think twice about not killing you all when I had the chance. Got it?”"
+> **原句 6:** "“They deserve to know the truth,” she told me, biting her lip. “Everything I did to expose Julius was because I believed that everyone did.” … I sighed. “Fine.” I rounded on the others. “But we’re leaving as soon as she’s done. You won’t follow us. You won’t threaten us. You won’t do anything that makes me think twice about not killing you all when I had the chance. Got it?”"
 
 **中文理解**：Claire 选择讲真相；John 同意，但立下离开条款：不跟随、不威胁、不许让他后悔当初没杀你们。
 **关键词**：They deserve to know the truth / we’re leaving as soon as she’s done / Got it?
@@ -81,9 +71,7 @@ I sighed. “Fine.” I rounded on the others. “But we’re leaving as soon as
 **为什么这样写**：把「失败」解释为「努力不足」是 Cade 的行动哲学——他不接受不可杀，只接受还没找到方法；scoffed 写出 John 对这种自信的厌倦。
 **读者视角提示**：Cade 的推理有科学精神，也有幸存者偏差：他没见过 Jim J 复燃。
 
-> **原句 9:** "“She knows things that can help us,” Dom said flatly. He said it like he was just stating a fact, rather than condemning her to death. “She’s been on the inside of the elite circle Julius created.”
-
-Cade nodded vigorously, pissing me off even more. “This is her fight. They killed her father. They took her mother and sister. She deserves to see justice done.”"
+> **原句 9:** "“She knows things that can help us,” Dom said flatly. He said it like he was just stating a fact, rather than condemning her to death. “She’s been on the inside of the elite circle Julius created.” … Cade nodded vigorously, pissing me off even more. “This is her fight. They killed her father. They took her mother and sister. She deserves to see justice done.”"
 
 **中文理解**：Dom 把 Claire 当情报资产：她进过 Julius 的精英圈；Cade 更进一步——这是她的战斗，她理应看到正义。
 **关键词**：She knows things that can help us / inside of the elite circle / This is her fight
@@ -92,20 +80,12 @@ Cade nodded vigorously, pissing me off even more. “This is her fight. They kil
 
 > **原句 10:** "“Shut the fuck up,” I snapped. “The interview is over. Go die in whatever wars you like, but you’ll do it without us. Goodbye.”
 
-I pulled Claire to her feet and led her by her hand towards the door.
-
-“We can protect her—”
-
-“I am protecting her,” I snarled over my shoulder, and I slammed the door in their faces."
-
-**中文理解**：John 终止会议：你们要打什么战争随意，但别拉上我们；他说「我才是保护她的人」，摔门离开。
-**关键词**：The interview is over / without us / I am protecting her
-**为什么这样写**：保护从抽象名词变成一声 slam——他用最粗暴的动作完成最温柔的隔离；without us 是本章最重要的边界词。
+**中文理解**：John 终止会议：你们要打什么战争随意，但别拉上我们；谈话到此结束。
+**关键词**：The interview is over / without us / Goodbye
+**为什么这样写**：保护从抽象名词变成一句逐客令——without us 是本章最重要的边界词， goodbye 则为问责会落下句点。
 **读者视角提示**：他没有否认 Cade 的战争合法性，只否认 Claire 有义务参加。
 
-> **原句 11:** "It was a long time before she spoke, but eventually, she leaned back into me and murmured, “Thank you.”
-
-I kissed her temple and kept my worries to myself."
+> **原句 11:** "It was a long time before she spoke, but eventually, she leaned back into me and murmured, “Thank you.” … I kissed her temple and kept my worries to myself."
 
 **中文理解**：归途上她很久才说话，最后靠回他身上轻声道谢；他吻她的太阳穴，没有把担忧说出来。
 **关键词**：a long time before she spoke / leaned back into me / kept my worries to myself

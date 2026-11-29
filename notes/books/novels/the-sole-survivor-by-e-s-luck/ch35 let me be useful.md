@@ -22,20 +22,14 @@ modified: "2026-11-29"
 **为什么这样写**：光与手先于诊断出现——她恢复的第一证据不是「烧退了」，而是「他还在」；握手的松紧（loosely）写出守夜者的疲惫。
 **读者视角提示**：本章从一个睡姿开始，比从一句「她活下来了」更让人安心。
 
-> **原句 2:** ""Your fever's broken," he said in wonder. "Thank Christ."
-
-He leaned over and kissed me, deeply and desperately, like he needed me to survive. Despite the awful pain in my side, I allowed myself to get lost in his lips for a while. It'd been too long since I'd felt them like this.""
+> **原句 2:** ""Your fever's broken," he said in wonder. "Thank Christ." … He leaned over and kissed me, deeply and desperately, like he needed me to survive. Despite the awful pain in my side, I allowed myself to get lost in his lips for a while. It'd been too long since I'd felt them like this.""
 
 **中文理解**：John 几乎不敢相信烧退了——「Thank Christ」；他深吻她，像靠这个吻确认她还会呼吸。
 **关键词**：in wonder / like he needed me to survive / too long since I'd felt them
 **为什么这样写**：确认体温与确认存在合成一个吻——in wonder 的惊奇比喜悦更真；「too long」把生死离别重新换算成触觉距离。
 **读者视角提示**：这一吻不是回到从前，是两个刚从地狱回来的人第一次重新见面。
 
-> **原句 3:** ""The fever's broken, and your lung is draining nicely," Leo said brightly, as though leaking fluid and blood was something that should make me feel accomplished.
-
-"How long until I can have the tube removed?" I asked, sounding crankier than I intended. The corner of John's mouth ticked upward at my tone.
-
-"If all goes well, a couple more days—""
+> **原句 3:** ""The fever's broken, and your lung is draining nicely," Leo said brightly, as though leaking fluid and blood was something that should make me feel accomplished. … "How long until I can have the tube removed?" I asked, sounding crankier than I intended. The corner of John's mouth ticked upward at my tone. … "If all goes well, a couple more days—""
 
 **中文理解**：Leo 的临床好消息：烧退、肺排液顺利；她立刻问胸管何时拔——答案是好几天。
 **关键词**：draining nicely / sounding crankier / a couple more days
@@ -63,26 +57,14 @@ He leaned over and kissed me, deeply and desperately, like he needed me to survi
 **为什么这样写**：节奏与动作代替情话——喂食的停顿就是他的检查表；「defied reason」把爱写成无法用利害解释的行为。
 **读者视角提示**：这是全章最日常、也最珍贵的场景：没有奇迹，只有一个人肯把汤吹凉。
 
-> **原句 7:** ""I found and told the truth," I said, then added bitterly, "even if Jim J is still out there. Even if it was for nothing in the end."
-
-"Not for nothing, baby," John said kindly, lifting the spoon to my lips. "We may not know how they'll pick up the pieces…but they deserved to know anyway. And Jim J may still be out there…but it doesn't cancel out what you did. You were incredibly brave.""
+> **原句 7:** ""I found and told the truth," I said, then added bitterly, "even if Jim J is still out there. Even if it was for nothing in the end." … "Not for nothing, baby," John said kindly, lifting the spoon to my lips. "We may not know how they'll pick up the pieces…but they deserved to know anyway. And Jim J may still be out there…but it doesn't cancel out what you did. You were incredibly brave.""
 
 **中文理解**：她仍被 Jim J 在逃折磨：如果真相没有改变结局，是不是白做了？John 回答：人们有权知道，Jim J 活着不能抹掉她的勇敢。
 **关键词**：even if it was for nothing / they deserved to know anyway / doesn't cancel out what you did
 **为什么这样写**：把「意义」从结果论里拆出来—— brave 不依赖胜利来认证；汤匙送到嘴边，安慰与营养同时进行。
 **读者视角提示**：她的赎罪感在这里被第一次松动：她不需要靠摧毁 Jim J 来证明自己做过对的事。
 
-> **原句 8:** ""It didn't feel like a dream," I murmured, and my voice was raw, an open wound. "Do you think…I mean—"
-
-John paused, waiting for me to finish. I took a moment, feeling foolish as I wrung my hands in the blanket.
-
-"Do you think it was real?"
-
-He lifted another spoonful to my mouth. "Did it feel real to you?"
-
-I nodded, my throat constricting.
-
-"Then does it matter?" he asked, his amber eyes shining. "There's plenty in this world we can't explain. That doesn't mean it isn't real. It just means we don't understand it yet.""
+> **原句 8:** ""It didn't feel like a dream," I murmured, and my voice was raw, an open wound. "Do you think…I mean—" … "Do you think it was real?" … He lifted another spoonful to my mouth. "Did it feel real to you?" … I nodded, my throat constricting. … "Then does it matter?" he asked, his amber eyes shining. "There's plenty in this world we can't explain. That doesn't mean it isn't real. It just means we don't understand it yet.""
 
 **中文理解**：她问梦是否真实；John 把问题反推回来：对你而言真不真？世界有太多无法解释的事，无法解释不等于不存在。
 **关键词**：It didn't feel like a dream / Did it feel real to you? / we don't understand it yet

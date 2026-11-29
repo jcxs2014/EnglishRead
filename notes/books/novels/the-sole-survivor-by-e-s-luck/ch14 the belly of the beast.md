@@ -22,22 +22,14 @@ modified: "2026-11-29"
 **为什么这样写**：医疗意象贯穿（infirmary→bone being reset）——创伤的修复被写成骨科手术：疼，但复位；"at best tolerated" 与 "at worst tortured" 的对仗给这几周的剂量做了精确标定。
 **读者视角提示**：这是她「自我感」回归的坐标句——白房夺走的东西，此刻补回了一半。
 
-> **原句 2:** ""They can hack them here," John cut in, stroking my cheek. "They'll disable yours. Once we leave, they won't be able to see you anymore."
-
-I might really be able to go home and never think of this place again.
-
-Tears of relief welled in my eyes. "Really? Oh my God.""
+> **原句 2:** ""They can hack them here," John cut in, stroking my cheek. "They'll disable yours. Once we leave, they won't be able to see you anymore." … I might really be able to go home and never think of this place again. … Tears of relief welled in my eyes. "Really? Oh my God.""
 
 **中文理解**：追踪器可以在营里被破解关闭——离开之后，Delta 再也看不见她；「也许我真的能回家、再也不想这个地方」——解脱的泪水夺眶。
 **关键词**：disable yours / never think of this place again / Tears of relief
 **为什么这样写**：自由被具体成一个技术动作（disable）——反乌托邦世界里，自由是关掉一枚芯片；"never think of this place again" 的愿望将在本章末被她自己亲手撕碎，甜处立得越高摔得越疼。
 **读者视角提示**：记住这滴泪——本章结尾她将把这份刚到手的自由亲手交回去。
 
-> **原句 3:** ""They were dressed like us," John said, at attention now. "And I saw them firing on the Delta soldiers before they went after Claire."
-
-Ayanna shook her head in confusion. "Where are they now?"
-
-"Dead," John answered bluntly. "On the second floor of the library. They kept going after Claire. We didn't have a choice.""
+> **原句 3:** ""They were dressed like us," John said, at attention now. "And I saw them firing on the Delta soldiers before they went after Claire." … Ayanna shook her head in confusion. "Where are they now?" … "Dead," John answered bluntly. "On the second floor of the library. They kept going after Claire. We didn't have a choice.""
 
 **中文理解**：袭击者之谜升级：他们穿着白玫瑰的制服、先打 Delta 再追 Claire；Ayanna 困惑反问——人呢？「死了，在图书馆二楼。他们穷追不舍，我们别无选择。」
 **关键词**：dressed like us / shook her head in confusion / We didn't have a choice
@@ -51,9 +43,7 @@ Ayanna shook her head in confusion. "Where are they now?"
 **为什么这样写**：亲密姿态包住一次医疗暴力——protectively 与 needle 同框；「极细长针」的物理细节先于功能出现，恐惧走触觉而非解释。
 **读者视角提示**：这个拥抱的姿势将在三十分钟内被迫中断——读者可以开始计时了。
 
-> **原句 5:** ""Right now, there are two heavy artilleries outside your barricade. When I give the order, they'll fire rockets on your little squatters' paradise and crush your resistance the way it deserved to be crushed. All of you will be made examples of.
-
-"However, there is a way to earn a temporary stay of execution for your doomed cause. Return the Sole Survivor to us, and we will leave you unharmed. Resist, and we will spare no man, woman, or child. You have half an hour.""
+> **原句 5:** ""Right now, there are two heavy artilleries outside your barricade. When I give the order, they'll fire rockets on your little squatters' paradise and crush your resistance the way it deserved to be crushed. All of you will be made examples of. … "However, there is a way to earn a temporary stay of execution for your doomed cause. Return the Sole Survivor to us, and we will leave you unharmed. Resist, and we will spare no man, woman, or child. You have half an hour.""
 
 **中文理解**：Julius 的通牒：重炮已架在路障外——一声令下火箭覆盖营地、把抵抗碾成它应得的碎末、全员杀一儆百；唯一活路：交回 Sole Survivor，否则不分男女老幼，限时半小时。
 **关键词**：two heavy artilleries / a temporary stay of execution / spare no man, woman, or child
@@ -67,9 +57,7 @@ Ayanna shook her head in confusion. "Where are they now?"
 **为什么这样写**：自主权以最物理的方式夺回——她不谈判、不请示，先拔针再说；queasiness 的恶心感是身体在替她记账：这半场手术的账，现在就还。
 **读者视角提示**：这是她本章第一个「自己动手」的决定——后面还有更大的。
 
-> **原句 7:** "She rubbed her eyes. "They've never done anything like this before. They always wanted to take it back from us, and they only ever wanted to kill the White Rose leaders—me and a few others. They intended to take everyone else back, because a third of the military is not easily replaced when you don't allow Wastelanders."
-
-She paused briefly, and as dread rose inside me like bile, Kimmy said, "So, this is scorched earth for them, then.""
+> **原句 7:** "She rubbed her eyes. "They've never done anything like this before. They always wanted to take it back from us, and they only ever wanted to kill the White Rose leaders—me and a few others. They intended to take everyone else back, because a third of the military is not easily replaced when you don't allow Wastelanders." … She paused briefly, and as dread rose inside me like bile, Kimmy said, "So, this is scorched earth for them, then.""
 
 **中文理解**：Ayanna 分析敌情剧变：以前只杀首脑、其他人留用（兵源不许荒原人，三分之一军队不好换）——如今连自家补给一起炸；Kimmy 一句定性：对他们这是焦土（scorched earth）。
 **关键词**：kill the White Rose leaders / not easily replaced / scorched earth
@@ -97,11 +85,7 @@ She paused briefly, and as dread rose inside me like bile, Kimmy said, "So, this
 **为什么这样写**：被掳者的身份反转成特工的掩护——「被抢回的人设」恰好是潜回的通行证；她把 Julius 的宣传机器反过来给自己用，与 ch05 的「用他们自己造的假偶像反打」形成对偶。
 **读者视角提示**：她是全场唯一同时懂 compound 逻辑与荒原生存的人——她的价值刚刚完成定价。
 
-> **原句 11:** ""I l—" I began, but John put a finger to my lips.
-
-"Don't say you love me," he said with aching softness. "I won't be able to let you go."
-
-My heart snapped in two. He was angry with me. I heard it in his voice. I didn't want to leave him like this, but there was no other option. We were out of time."
+> **原句 11:** ""I l—" I began, but John put a finger to my lips. … "Don't say you love me," he said with aching softness. "I won't be able to let you go." … My heart snapped in two. He was angry with me. I heard it in his voice. I didn't want to leave him like this, but there was no other option. We were out of time."
 
 **中文理解**：「我爱——」被他按住嘴唇：别说你爱我，那样我放不开手；她的心断成两半——他生气了，她听得出；可没有别的选项，时间到了。
 **关键词**：a finger to my lips / Don't say you love me / We were out of time

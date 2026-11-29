@@ -29,18 +29,14 @@ modified: "2026-11-29"
 **为什么这样写**：三个动词短句（played / exercised / slept）先写人的韧劲，再逐项否定；"didn't flicker, didn't even…" 的递进否定剥掉最后一丝声音——连白噪音都是奢侈。独立短句 "To torment." 把意图钉死。
 **读者视角提示**：反派不必出场——房间的每个细节都在替它发言。读者从这里开始给 Delta 的冷酷程度定级。
 
-> **原句 3:** "This time, however, I rasped, "Yes."
-
-There was a brief pause. Then, "Very well. Major Hamilton will come to escort you to your quarters. Perhaps a house above ground, yes? A reward for your cooperation.""
+> **原句 3:** "This time, however, I rasped, "Yes." … There was a brief pause. Then, "Very well. Major Hamilton will come to escort you to your quarters. Perhaps a house above ground, yes? A reward for your cooperation.""
 
 **中文理解**：她第一次开口回答——嗓音磨哑地挤出 Yes；对讲机随即宣布 Hamilton 将护送她去「住处」，地面上的房子是「配合的奖励」。
 **关键词**：rasped / escort you to your quarters / reward for your cooperation
 **为什么这样写**：声带状态先于台词——rasped 一个词说明她太久没说过话；"Perhaps…yes?" 的商榷语气与 "A reward for your cooperation" 的赏赐语气并置，把牢房包装成可以赎回的债务。
 **读者视角提示**：「她答应了」是本章的引信——答应了什么，要到卡车里 Hamilton 的警告才揭晓。
 
-> **原句 4:** ""Waste of time," the Major said nonchalantly. "All the doors are reinforced; the glass is bulletproof. There's no point trying to get out."
-
-The feeling of being trapped closed like a cage around my chest. I crumpled at his words, but my mind still raced with thoughts of escape and of my husband."
+> **原句 4:** ""Waste of time," the Major said nonchalantly. "All the doors are reinforced; the glass is bulletproof. There's no point trying to get out." … The feeling of being trapped closed like a cage around my chest. I crumpled at his words, but my mind still raced with thoughts of escape and of my husband."
 
 **中文理解**：逃跑尝试被一句淡漠的技术清单打发——门加固、玻璃防弹、别费劲；身体在 Major 的语气里垮下来，脑子仍在逃跑与丈夫之间打转。
 **关键词**：Waste of time / bulletproof / closed like a cage
@@ -61,9 +57,7 @@ The feeling of being trapped closed like a cage around my chest. I crumpled at h
 **为什么这样写**：once-best 一个连字词完成整段悼词——友谊死在形容词里；sold me out 用商贩动词写背叛，把信任写成交易。后半句 "she had not been the friend I had known" 把恨转成困惑：她不认识的是现在这个 Asha。
 **读者视角提示**：系列读者会在这里接到前两卷的伏笔——Asha 的变化是跨书长线，本章只给断面。
 
-> **原句 7:** ""They were innocent," I hissed at him.
-
-"Wastelanders are not innocent, Ainsley," he replied with a shrug. "You ought to know that. They got too close; they paid the price.""
+> **原句 7:** ""They were innocent," I hissed at him. … "Wastelanders are not innocent, Ainsley," he replied with a shrug. "You ought to know that. They got too close; they paid the price.""
 
 **中文理解**：她嘶声抗议那对男女是无辜的；Hamilton 耸肩回敬：荒原人没有无辜可言，靠太近就要付代价——还点名要她（Ainsley）自己认清这一点。
 **关键词**：hissed / Wastelanders are not innocent / paid the price

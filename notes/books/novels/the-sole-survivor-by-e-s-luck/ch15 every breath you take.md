@@ -15,18 +15,14 @@ modified: "2026-11-29"
 
 ## 精读
 
-> **原句 1:** ""John," Kimmy's voice said behind me, hoarse and full of pity. I hated it.
-
-I was so angry that I could barely speak. It felt good to break something, so I considered Ayanna's computer keyboard next.""
+> **原句 1:** ""John," Kimmy's voice said behind me, hoarse and full of pity. I hated it. … I was so angry that I could barely speak. It felt good to break something, so I considered Ayanna's computer keyboard next.""
 
 **中文理解**：身后传来 Kimmy 哑而充满怜悯的声音——他最恨这个；他气到说不出话，摔碎东西的感觉很好，下一个候选是 Ayanna 的键盘。
 **关键词**：hoarse and full of pity / It felt good to break something / considered Ayanna's computer keyboard next
 **为什么这样写**：pity（怜悯）比辱骂更能刺伤硬汉——他把「被可怜」列为最恨，人设的自尊逻辑自洽；"considered…next" 的清单语气把暴怒写成待办事项，冷幽默压着热情绪。
 **读者视角提示**：本库读者的注意力该放在「他为什么恨怜悯」——因为它意味着有人在提醒他此刻多弱。
 
-> **原句 2:** ""You made her go," I managed to get out, pointing at Ayanna. "You made her feel like she had no choice."
-
-Ayanna's eyebrows shot up. "I didn't make her do anything. She saw our situation and she made the choice that would save us, though I doubt that was at the front of her mind. She did it for you, and if you can't see it, you're an idiot.""
+> **原句 2:** ""You made her go," I managed to get out, pointing at Ayanna. "You made her feel like she had no choice." … Ayanna's eyebrows shot up. "I didn't make her do anything. She saw our situation and she made the choice that would save us, though I doubt that was at the front of her mind. She did it for you, and if you can't see it, you're an idiot.""
 
 **中文理解**：他指着 Ayanna 定罪：是你让她走、让她觉得别无选择；Ayanna 挑眉回敬：没人强迫她——她看清局势做了救我们的选择，但那多半不在她念头最前头；她是为你做的，看不出来你就是白痴。
 **关键词**：You made her go / she made the choice that would save us / you're an idiot
@@ -40,13 +36,7 @@ Ayanna's eyebrows shot up. "I didn't make her do anything. She saw our situation
 **为什么这样写**：一句粗口完成三层功能（揭发/质问/自伤）——他愤怒的真相是「我又被瞒了一次」；rubbing my eye 的小动作把「不敢相信」挂在手上。
 **读者视角提示**：Kimmy 上一章还劝他别让情绪带偏判断——本章她自己先被感情搅进去，作者在玩公平。
 
-> **原句 4:** ""We're done," I told her. "Get out of my way."
-
-Her dark brown eyes pierced me. "You do that, and you'll never see her again."
-
-I wanted to clock her. I lowered my gaze to hers.
-
-"Read my lips," I hissed. "It's over.""
+> **原句 4:** ""We're done," I told her. "Get out of my way." … Her dark brown eyes pierced me. "You do that, and you'll never see her again." … I wanted to clock her. I lowered my gaze to hers. … "Read my lips," I hissed. "It's over.""
 
 **中文理解**：决裂三连：我们完了、让开；她的威胁——你敢走就再也见不到她；他压低目光贴上去：看着我的口型——结束了。
 **关键词**：Get out of my way / you'll never see her again / Read my lips
@@ -60,9 +50,7 @@ I wanted to clock her. I lowered my gaze to hers.
 **为什么这样写**：骂人与告白在同一口气里——"without real conviction" 自己拆自己的台；软心肠的互文（她的外露/他的内藏）让「互补」从俗套变成结构。
 **读者视角提示**：他骂她的地方恰是他娶她的理由——爱情写作里最省力的镜像法则，作者用得干净。
 
-> **原句 6:** ""I see you with her, and…and I'm so happy for you guys, but it's so hard. You two have a language all your own, a world that none of the rest of us are part of. You look at her like she's every breath you take."
-
-I rubbed my chest where it ached. "She is.""
+> **原句 6:** ""I see you with her, and…and I'm so happy for you guys, but it's so hard. You two have a language all your own, a world that none of the rest of us are part of. You look at her like she's every breath you take." … I rubbed my chest where it ached. "She is.""
 
 **中文理解**：Kimmy 的孤独告白：真为你们高兴，可你们有自己的语言、有一个外人进不去的世界——「你看她的眼神，像她是你每一次呼吸」；他揉着胸口答：她就是。
 **关键词**：a language all your own / every breath you take / "She is."
@@ -83,11 +71,7 @@ I rubbed my chest where it ached. "She is.""
 **为什么这样写**：假旗行动的动机用成本逻辑拆解——恐怖组织也要做品牌管理；"occasionally including themselves" 的冷笑话给全章的黑色氛围封顶。
 **读者视角提示**：与 ch11 的「三名平民」案对读——同一伙人、同一套把戏，本文的类型逻辑开始闭环。
 
-> **原句 9:** "She's able to hack into the live feed on their surveillance cameras. Only for short bursts, though—a few minutes at a time, before the system kicks her out. There's only one camera in the garden, which is overlooked by the master suite. The suite itself is the only place in the house unmonitored by cameras. You'd have to be fast getting in and out during Gizzi's blackout times, but…it might be doable."
-
-"How?" I asked, excitement flooding my system.
-
-She gave me a wry smile. "How do you feel about climbing?""
+> **原句 9:** "She's able to hack into the live feed on their surveillance cameras. Only for short bursts, though—a few minutes at a time, before the system kicks her out. There's only one camera in the garden, which is overlooked by the master suite. The suite itself is the only place in the house unmonitored by cameras. You'd have to be fast getting in and out during Gizzi's blackout times, but…it might be doable." … "How?" I asked, excitement flooding my system. … She gave me a wry smile. "How do you feel about climbing?""
 
 **中文理解**：行动方案：Gizzi 能短时黑入监控直播（几分钟就被踢出）；Mayor 宅只有花园一个摄像头、主卧是全屋唯一无监控区——趁黑窗快进快出，或许可行；怎么进去？——「你觉得爬墙怎么样？」
 **关键词**：short bursts / unmonitored by cameras / How do you feel about climbing?
