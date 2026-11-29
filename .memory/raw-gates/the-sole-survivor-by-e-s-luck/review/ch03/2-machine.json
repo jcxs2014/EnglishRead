@@ -1,0 +1,460 @@
+{
+  "chapter": 3,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/the-sole-survivor-by-e-s-luck/ch03 the white room.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/the-sole-survivor-by-e-s-luck/text/ch03_3_claire.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "Dim, ever-present fluorescent lights illuminated the place where time itself stood still, where silence became a scream ",
+          "ok": true,
+          "pos": 137
+        }
+      ],
+      "words": 31
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "I slept whenever I could, though the lights made it difficult, since they were never extinguished. They didn’t flicker, ",
+          "ok": true,
+          "pos": 1901
+        }
+      ],
+      "words": 43
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "This time, however, I rasped, “Yes.”",
+          "ok": true,
+          "pos": 3047
+        },
+        {
+          "text": "A reward for your cooperation.” I felt empty, like a tin can tossed aside in the wind, pulverized by a million cars into",
+          "ok": true,
+          "pos": 3216
+        }
+      ],
+      "words": 34
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "The day that I’d been stolen away from John, I’d watched the wild landscape of the Wasteland go by in fast-motion throug",
+          "ok": true,
+          "pos": 3595
+        }
+      ],
+      "words": 38
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "The feeling of being trapped closed like a cage around my chest. I crumpled at his words, but my mind still raced with t",
+          "ok": true,
+          "pos": 5125
+        }
+      ],
+      "words": 30
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "There was a pause, and I wondered briefly if he’d refuse to answer me anything",
+          "ok": true,
+          "pos": 7073
+        },
+        {
+          "text": "But he eventually said, “Major Andrew Hamilton",
+          "ok": true,
+          "pos": 7152
+        },
+        {
+          "text": "But for now, I’ve been assigned as your personal security.”",
+          "ok": true,
+          "pos": 7236
+        }
+      ],
+      "words": 34
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "After my tears subsided, a horrible, leaden numbness set in. A bottomless emptiness opened up inside me, and I could rec",
+          "ok": true,
+          "pos": 6141
+        }
+      ],
+      "words": 42
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "They’ll have less patience for it than I do, especially because they’re pulling out all the stops for you. Tell them tha",
+          "ok": true,
+          "pos": 8592
+        }
+      ],
+      "words": 33
+    },
+    {
+      "block": "原句9",
+      "no": 9,
+      "segments": [
+        {
+          "text": "Since they’d attacked the Post a month ago, we knew they were in the area, apparently drawn to it by Asha’s radio calls ",
+          "ok": true,
+          "pos": 9369
+        },
+        {
+          "text": "and to me",
+          "ok": true,
+          "pos": 9629
+        }
+      ],
+      "words": 51
+    },
+    {
+      "block": "原句10",
+      "no": 10,
+      "segments": [
+        {
+          "text": "Anger and betrayal still burned in my chest at the thought of Asha, my once-best friend. Some part of me still couldn’t ",
+          "ok": true,
+          "pos": 9640
+        }
+      ],
+      "words": 57
+    },
+    {
+      "block": "原句11",
+      "no": 11,
+      "segments": [
+        {
+          "text": "The sound of machine gun fire drowned out my words. The man and woman dropped like marionettes with their strings cut, t",
+          "ok": true,
+          "pos": 11573
+        }
+      ],
+      "words": 38
+    },
+    {
+      "block": "原句12",
+      "no": 12,
+      "segments": [
+        {
+          "text": "Hours later, the sky was dark, and the only light was from the truck’s headlights as Hamilton pulled onto an old, decrep",
+          "ok": true,
+          "pos": 8895
+        },
+        {
+          "text": "“Gangs roam these roads,” I said haltingly, glancing over at Hamilton",
+          "ok": true,
+          "pos": 10107
+        },
+        {
+          "text": "“It’s fine,” he replied dismissively",
+          "ok": true,
+          "pos": 10193
+        }
+      ],
+      "words": 41
+    },
+    {
+      "block": "原句13",
+      "no": 13,
+      "segments": [
+        {
+          "text": "“You ought to know that. They got too close; they paid the price.” Outrage and nausea burned in my chest, but nothing I ",
+          "ok": true,
+          "pos": 12296
+        }
+      ],
+      "words": 30
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 31,
+        "关键词": 0,
+        "为什么这样写": 32,
+        "读者视角提示": 38
+      },
+      "cjk_ratio": {
+        "中文理解": 0.91,
+        "关键词": 0.0,
+        "为什么这样写": 0.48,
+        "读者视角提示": 0.88
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 37,
+        "关键词": 0,
+        "为什么这样写": 31,
+        "读者视角提示": 34
+      },
+      "cjk_ratio": {
+        "中文理解": 0.88,
+        "关键词": 0.0,
+        "为什么这样写": 0.42,
+        "读者视角提示": 0.79
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 35,
+        "关键词": 0,
+        "为什么这样写": 36,
+        "读者视角提示": 26
+      },
+      "cjk_ratio": {
+        "中文理解": 0.71,
+        "关键词": 0.0,
+        "为什么这样写": 0.72,
+        "读者视角提示": 0.65
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 38,
+        "关键词": 0,
+        "为什么这样写": 42,
+        "读者视角提示": 26
+      },
+      "cjk_ratio": {
+        "中文理解": 0.73,
+        "关键词": 0.0,
+        "为什么这样写": 0.72,
+        "读者视角提示": 0.7
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 32,
+        "关键词": 0,
+        "为什么这样写": 34,
+        "读者视角提示": 40
+      },
+      "cjk_ratio": {
+        "中文理解": 0.91,
+        "关键词": 0.0,
+        "为什么这样写": 0.45,
+        "读者视角提示": 0.89
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 31,
+        "关键词": 0,
+        "为什么这样写": 41,
+        "读者视角提示": 28
+      },
+      "cjk_ratio": {
+        "中文理解": 0.65,
+        "关键词": 0.0,
+        "为什么这样写": 0.58,
+        "读者视角提示": 0.76
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 28,
+        "关键词": 0,
+        "为什么这样写": 30,
+        "读者视角提示": 31
+      },
+      "cjk_ratio": {
+        "中文理解": 0.5,
+        "关键词": 0.0,
+        "为什么这样写": 0.38,
+        "读者视角提示": 0.89
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 51,
+        "关键词": 0,
+        "为什么这样写": 44,
+        "读者视角提示": 25
+      },
+      "cjk_ratio": {
+        "中文理解": 0.74,
+        "关键词": 0.0,
+        "为什么这样写": 0.47,
+        "读者视角提示": 0.81
+      }
+    },
+    {
+      "block": "原句9",
+      "cjk": {
+        "中文理解": 31,
+        "关键词": 0,
+        "为什么这样写": 38,
+        "读者视角提示": 22
+      },
+      "cjk_ratio": {
+        "中文理解": 0.45,
+        "关键词": 0.0,
+        "为什么这样写": 0.64,
+        "读者视角提示": 0.79
+      }
+    },
+    {
+      "block": "原句10",
+      "cjk": {
+        "中文理解": 52,
+        "关键词": 0,
+        "为什么这样写": 53,
+        "读者视角提示": 30
+      },
+      "cjk_ratio": {
+        "中文理解": 0.81,
+        "关键词": 0.0,
+        "为什么这样写": 0.46,
+        "读者视角提示": 0.79
+      }
+    },
+    {
+      "block": "原句11",
+      "cjk": {
+        "中文理解": 41,
+        "关键词": 0,
+        "为什么这样写": 32,
+        "读者视角提示": 30
+      },
+      "cjk_ratio": {
+        "中文理解": 0.8,
+        "关键词": 0.0,
+        "为什么这样写": 0.51,
+        "读者视角提示": 0.81
+      }
+    },
+    {
+      "block": "原句12",
+      "cjk": {
+        "中文理解": 24,
+        "关键词": 0,
+        "为什么这样写": 30,
+        "读者视角提示": 24
+      },
+      "cjk_ratio": {
+        "中文理解": 0.45,
+        "关键词": 0.0,
+        "为什么这样写": 0.7,
+        "读者视角提示": 0.69
+      }
+    },
+    {
+      "block": "原句13",
+      "cjk": {
+        "中文理解": 35,
+        "关键词": 0,
+        "为什么这样写": 28,
+        "读者视角提示": 33
+      },
+      "cjk_ratio": {
+        "中文理解": 0.74,
+        "关键词": 0.0,
+        "为什么这样写": 0.46,
+        "读者视角提示": 0.73
+      }
+    }
+  ],
+  "form": {
+    "h1": "03. Chapter 3",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 13,
+    "block_median": 10,
+    "block_range": [
+      6,
+      15
+    ],
+    "profile": "novels",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 13,
+    "quote_long": 0,
+    "segments": 19,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 2329,
+    "block_target": [
+      4,
+      7
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 38 章中位 10、最高 15（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

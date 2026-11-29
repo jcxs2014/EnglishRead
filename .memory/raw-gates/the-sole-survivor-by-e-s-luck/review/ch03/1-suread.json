@@ -1,0 +1,53 @@
+{
+  "chapter": "ch03",
+  "facts": [
+    {
+      "fact": "Claire 在囚室里不知过了多少天，只能估计已有数日。",
+      "anchor": "I did not know how many days I had been here. Several was my best guess.",
+      "start": 1207,
+      "end": 1279
+    },
+    {
+      "fact": "Claire 通过对讲表示愿意合作，对方安排 Major Hamilton 带她去住所，并提到可能给她地面上的房子作为奖励。",
+      "anchor": "There was a brief pause. Then, “Very well. Major Hamilton will come to escort you to your quarters. Perhaps a house above ground, yes? A reward for your cooperation.”",
+      "start": 3131,
+      "end": 3297
+    },
+    {
+      "fact": "Major Andrew Hamilton 表明自己是 Delta 特种部队成员，目前担任 Claire 的私人安保。",
+      "anchor": "But he eventually said, “Major Andrew Hamilton. I’m part of the Delta special forces. But for now, I’ve been assigned as your personal security.”",
+      "start": 7272,
+      "end": 7417
+    },
+    {
+      "fact": "两周前，Claire 被从 John 身边掳走，随后乘 Hamilton 驾驶的装甲军车穿越荒原。",
+      "anchor": "The day that I’d been stolen away from John, I’d watched the wild landscape of the Wasteland go by in fast-motion through the window of an armoured military truck, wondering if I’d ever see anyone I loved again.",
+      "start": 3655,
+      "end": 3866
+    },
+    {
+      "fact": "Hamilton 拒绝继续回答，Claire 反复追问也没有得到更多信息。",
+      "anchor": "He clammed up then, and refused to answer any more questions, despite my repeated interrogations and mounting frustration.",
+      "start": 8546,
+      "end": 8668
+    },
+    {
+      "fact": "Claire 认为 Asha 一个月前为联系 Delta 发出的无线电呼叫，把 Order of Odessa 引到 Post 并暴露了她。",
+      "anchor": "Since they’d attacked the Post a month ago, we knew they were in the area, apparently drawn to it by Asha’s radio calls in her attempts to contact the Delta. While the Delta had never replied to her calls, the Order had followed her directions right to the Post…and to me.",
+      "start": 9572,
+      "end": 9844
+    },
+    {
+      "fact": "Hamilton 把车开上旧公路后，Claire 警告可能遭抢，劝他立即驶离。",
+      "anchor": "“It’s not,” I retorted. “Unless you want to be robbed, I’d pull off now.”",
+      "start": 10456,
+      "end": 10529
+    },
+    {
+      "fact": "Claire 目睹机枪打死路边一男一女；Hamilton 说系统会自动锁定 Wastelanders，自己不干预。",
+      "anchor": "Hamilton shrugged. “The system automatically targets Wastelanders once we get within a certain distance of the Delta. My job is not to interfere.”",
+      "start": 12326,
+      "end": 12472
+    }
+  ]
+}
