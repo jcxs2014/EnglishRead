@@ -64,11 +64,11 @@ modified: "2026-11-29"
 - **为什么这样写**：Jewel 把 mediumship 解释成悲伤生长出的魔法，而不是惩罚；Wendy 的“对”让她从单纯怨灵变成复杂证人。
 - **读者视角提示**：新魔法来源于爱与失去，这让它既合理又让人心疼。
 
-> **原句 8:** "It should be easy magic to keep them away. Sterling may even be able to help. After today, I doubt he wants to help me with anything. He doesn’t look at me like he loves me. He looks at me with an expression I know well, like he wants to run."
+> **原句 8:** "After today, I doubt he wants to help me with anything. He doesn’t look at me like he loves me. He looks at me with an expression I know well, like he wants to run."
 
-- **中文理解**：把它们挡在外面应该是很简单的魔法。Sterling 甚至可能帮得上忙。今天之后，我怀疑他还愿不愿意帮我任何事。他看我的眼神不像爱我。他看我的表情我很熟悉——像是想逃。
-- **关键词**：keep them away / able to help / wants to run
-- **为什么这样写**：Jewel 给出可学的解决方案，Aurora 的注意力却全落在 Sterling 脸上；能力问题瞬间变回关系问题。
+- **中文理解**：今天之后，我怀疑他还愿不愿意帮我任何事。他看我的眼神不像爱我。他看我的表情我很熟悉——像是想逃。
+- **关键词**：doubt he wants to help me / look at me like he loves me / wants to run
+- **为什么这样写**：Jewel 刚给出清理灵体、重新 grounding 的办法，Aurora 的注意力却全落在 Sterling 脸上；能力问题瞬间变回关系问题。
 - **读者视角提示**：真正悬着的是 Sterling 会不会重演当年离开 Wendy 的模式。
 
 ## 本章词汇
