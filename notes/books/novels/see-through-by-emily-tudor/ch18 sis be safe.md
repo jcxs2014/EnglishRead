@@ -36,14 +36,21 @@ modified: "2026-11-28"
 - **为什么这样写**：两个单词各自击中一人——Fell 命中案卷（他摔死的），Sis 命中关系（他叫她的方式）；"even for me"是 Dean 七年怀疑的正式投降书：他说出的不是"可能有"，而是"不可否认"。她的"heart sinks"是听见答案的代价——找到他，也找到他摔落的回声。
 - **读者视角提示**：对照 ch16 答错的 roller skate——那次验伪失败，这次验真成功；同一位哥哥，状态时好时坏，像信号不稳的电台。
 
-> **原句 4:** ""What the hell are you talking about?" Cooper stares back at me as Maven gives me the same look. They both have no idea what I'm talking about. … "You guys screamed my name from down here as if you needed my help. Why?" … ""We never did that, dude. I think these spirits are messing with your head.""
+> **原句 4:** "I take a deep breath, my emotions starting to overcome me before I hear a whisper." … "Down." … I barely have time to react before I hear footsteps pounding up the stairs. … "Aubrey!" Dean yells, but it's no use, because the door slams shut and corners me inside. All by myself. And the door won't budge.
+
+- **中文理解**：她深吸一口气、情绪就要涌上来时，一个耳语落下：Down（下去）。她来不及反应，脚步声已经冲上楼梯——Dean 在楼下喊她的名字，可房门砰地关死，把她独自困在里面；怎么推都推不开。
+- **关键词**：I hear a whisper / footsteps pounding up the stairs / the door won't budge
+- **为什么这样写**："Down"这个词与随后冲上楼的脚步构成指挥与应答——它是"别人"在调动 Dean；"corners me inside. All by myself."两个短句把孤立感钉死，"won't budge"宣告这扇门不再是物理问题。
+- **读者视角提示**：对照 ch06 的"Stay."——那次是留客，这次是困人；同一个屋檐下的恶意已经学会用 Dean 的着急当杠杆。
+
+> **原句 5:** ""What the hell are you talking about?" Cooper stares back at me as Maven gives me the same look. They both have no idea what I'm talking about. … "You guys screamed my name from down here as if you needed my help. Why?" … ""We never did that, dude. I think these spirits are messing with your head.""
 
 - **中文理解**：Dean 冲下楼质问：你们喊我名字喊得像需要帮忙——为什么？Cooper 和 Maven 面面相觑：我们从没喊过，伙计——是这些灵体在玩弄你的脑子。
 - **关键词**：screamed my name / They both have no idea / messing with your head
 - **为什么这样写**：调虎离山当场揭穿——两个"被模仿者"的否认让幻听无处遁形；"messing with your head"是全书第一次把灵异攻击的靶子从身体移到认知。它要的不是吓人，是空房间——战术目的明确。
 - **读者视角提示**：对照 ch06 的"Stay."——那时它劝留，这次它设局；它学会了他们团队的名字与喊法，模仿是比砸墙更高级的武器。
 
-> **原句 5:** ""Then what did I hear?" I wonder out loud before I realize something in here could have mimicked their voices to get me down here. To get me to leave Aubrey alone. Her brother would never do that, so it has to be something else.""
+> **原句 6:** ""Then what did I hear?" I wonder out loud before I realize something in here could have mimicked their voices to get me down here. To get me to leave Aubrey alone. Her brother would never do that, so it has to be something else.""
 
 - **中文理解**：他自我复盘：那我听到的是什么？——他随即明白：是这屋里的什么东西模仿了他们的声音，把他骗下楼、让 Aubrey 独自留下。她哥哥绝不会干这种事——所以只能是别的东西。
 - **关键词**：mimicked their voices / leave Aubrey alone / has to be something else
@@ -51,13 +58,6 @@ modified: "2026-11-28"
 - **读者视角提示**：Dean 现在也用排除法办案了——他和她共用同一套推理；这对搭档的合流不止在爱情里，也在方法论里。
 
 
-
-> **原句 6:** "I take a deep breath, my emotions starting to overcome me before I hear a whisper." … "Down." … I barely have time to react before I hear footsteps pounding up the stairs. … "Aubrey!" Dean yells, but it's no use, because the door slams shut and corners me inside. All by myself. And the door won't budge.
-
-- **中文理解**：她深吸一口气、情绪就要涌上来时，一个耳语落下：Down（下去）。她来不及反应，脚步声已经冲上楼梯——Dean 在楼下喊她的名字，可房门砰地关死，把她独自困在里面；怎么推都推不开。
-- **关键词**：I hear a whisper / footsteps pounding up the stairs / the door won't budge
-- **为什么这样写**："Down"这个词与随后冲上楼的脚步构成指挥与应答——它是"别人"在调动 Dean；"corners me inside. All by myself."两个短句把孤立感钉死，"won't budge"宣告这扇门不再是物理问题。
-- **读者视角提示**：对照 ch06 的"Stay."——那次是留客，这次是困人；同一个屋檐下的恶意已经学会用 Dean 的着急当杠杆。
 
 > **原句 7:** ""Aubrey? Baby?" I caress her face. She has three long scratches down one of her arms, and she's still breathing, but her breaths are shallow. "Wake up for me.""
 

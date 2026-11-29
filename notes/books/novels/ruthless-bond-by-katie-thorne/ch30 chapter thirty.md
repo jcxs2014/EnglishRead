@@ -74,17 +74,17 @@ modified: "2026-11-28"
 **为什么这样写**：幽默的技术化语言把超自然事实纳入她熟悉的分析体系；“With citations”把知情权变成可核查的文件责任。
 **读者视角提示**：她没有停止调查，只是把调查对象从隐瞒的男人改成透明提供的资料。
 
-> **原句 11:** "He saw the Voronovs clearly and stayed for fifteen years anyway. Not because they were good. Because people can be dangerous and loyal, violent and protective, wrong and still worth loving."
-**中文理解**：Marco 看清 Voronov 家族后仍留下十五年，不是因为他们好，而是因为人可以同时危险与忠诚、暴力与保护、错误却仍值得爱。
-**关键词**：saw the Voronovs clearly / stayed / dangerous and loyal / worth loving
-**为什么这样写**：句子拒绝简单善恶划分，把父亲的选择从愚蠢或盲从改写为清醒承担；“wrong and still worth loving”也为 Sophia 自己的选择提供伦理先例。
-**读者视角提示**：她不是重复父亲的命运，而是继承他“看清后仍自己决定”的方法。
-
-> **原句 12:** "For the first time since I came to Chicago, I’m not investigating anything. … I’m just here. In the arms of a wolf who loves me. In a city that belongs to his pack. In a life I chose with open eyes. … Dominic is more than one thing. So am I. … And this choice is mine."
+> **原句 11:** "For the first time since I came to Chicago, I’m not investigating anything. … I’m just here. In the arms of a wolf who loves me. In a city that belongs to his pack. In a life I chose with open eyes. … Dominic is more than one thing. So am I. … And this choice is mine."
 **中文理解**：Sophia 说自己来到芝加哥后第一次不再调查、解码、绘制结构或建立针对恋人的案卷；她只是在爱她的狼怀里、在他的 pack 的城市里、在自己睁眼选择的人生里。Dominic 不止一种东西，她也是，而这个选择属于她。
 **关键词**：not investigating / open eyes / more than one thing / this choice is mine
 **为什么这样写**：调查语言的消失标志冲突从侦查转为生活；“this choice is mine”以所属句收束全书，把爱与自由并置为同一决定。
 **读者视角提示**：她没有获得无风险的生活，而是获得在知情后仍由自己定义的生活。
+
+> **原句 12:** "He saw the Voronovs clearly and stayed for fifteen years anyway. Not because they were good. Because people can be dangerous and loyal, violent and protective, wrong and still worth loving."
+**中文理解**：Marco 看清 Voronov 家族后仍留下十五年，不是因为他们好，而是因为人可以同时危险与忠诚、暴力与保护、错误却仍值得爱。
+**关键词**：saw the Voronovs clearly / stayed / dangerous and loyal / worth loving
+**为什么这样写**：句子拒绝简单善恶划分，把父亲的选择从愚蠢或盲从改写为清醒承担；“wrong and still worth loving”也为 Sophia 自己的选择提供伦理先例。
+**读者视角提示**：她不是重复父亲的命运，而是继承他“看清后仍自己决定”的方法。
 
 ## 本章词汇
 

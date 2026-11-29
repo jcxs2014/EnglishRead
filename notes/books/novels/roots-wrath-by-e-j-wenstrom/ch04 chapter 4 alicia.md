@@ -19,17 +19,17 @@ modified: "2026-11-28"
 **为什么这样写**：用「慢条斯理」对「绷得过紧」，把权力关系写进节奏里——掌握信息的一方从容，等待判决的一方窒息。「packed too tightly」暗示她随时会炸。
 **读者视角提示**：指甲敲击的重复声是本章焦虑的节拍器；后面每一次爆发，都是这阵敲击积压的结果。
 
-> **原句 2:** "She said Professor Berriman is passing on all her ongoing research to us to continue. Together. What do you think, Everyn, move back into Millinocket next Sunday? Restart the pentam on Monday?"
-**中文理解**：她说贝里曼教授把她所有进行中的研究都留给我们去继续。一起。你觉得呢，埃弗林，下周日搬回密利诺克？周一就重启五人团？
-**关键词**：said / Professor / Berriman / passing
-**为什么这样写**：先抛出判决再补刀——「Together」单独成句，把最可怕的词孤立出来；接着用两个具体问句把抽象义务压成日程表，让恐惧立刻落地为可执行的时间压力。
-**读者视角提示**：Alicia 用讽刺口吻复述，但她挑的正是 Everyn 作为对象——因为 Everyn 是唯一还没反应过来的人，这一问既是嘲讽也是试探。
-
-> **原句 3:** "Alicia wasn’t the only one riled up. Rachel clutched the edges of the desk with paled knuckles. Sybil’s neck and ears flushed a ferocious red."
+> **原句 2:** "Alicia wasn’t the only one riled up. Rachel clutched the edges of the desk with paled knuckles. Sybil’s neck and ears flushed a ferocious red."
 **中文理解**：不是只有艾丽西亚被激怒了。雷切尔指节发白地抓紧桌沿。塞比尔的脖子和耳朵涨成一片吓人的红。
 **关键词**：Alicia / Rachel / only / riled
 **为什么这样写**：不写「大家都很愤怒」，而是给每个人一个专属的身体反应——手指发白、耳根通红。愤怒被拆成可观察的细节，读者自己得出结论。
 **读者视角提示**：四个人四种反应，唯独 Everyn 还没「炸」。这个缺席会在下一段被点明，并成为她后来最先想到「死亡」出口的伏笔。
+
+> **原句 3:** "She said Professor Berriman is passing on all her ongoing research to us to continue. Together. What do you think, Everyn, move back into Millinocket next Sunday? Restart the pentam on Monday?"
+**中文理解**：她说贝里曼教授把她所有进行中的研究都留给我们去继续。一起。你觉得呢，埃弗林，下周日搬回密利诺克？周一就重启五人团？
+**关键词**：said / Professor / Berriman / passing
+**为什么这样写**：先抛出判决再补刀——「Together」单独成句，把最可怕的词孤立出来；接着用两个具体问句把抽象义务压成日程表，让恐惧立刻落地为可执行的时间压力。
+**读者视角提示**：Alicia 用讽刺口吻复述，但她挑的正是 Everyn 作为对象——因为 Everyn 是唯一还没反应过来的人，这一问既是嘲讽也是试探。
 
 > **原句 4:** "The executor leaned forward, looming over them from the podium. “You understand, don’t you, that your blood binds you to that pledge as much as hers did?”"
 **中文理解**：执行人向前倾身，从讲台上居高临下地逼视她们。「你们明白的，对吧？你们的血和她的血一样，都被那个誓言绑住了。」

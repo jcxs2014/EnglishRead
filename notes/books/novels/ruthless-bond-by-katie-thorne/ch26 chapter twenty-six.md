@@ -62,17 +62,17 @@ modified: "2026-11-28"
 **为什么这样写**：电子学与生理排斥两层证据共同排除“制造感情”；“can’t force”从机制上为 Sophia 的底层感情真实性背书，却不免除隐瞒责任。
 **读者视角提示**：这套解释减轻“感情完全被制造”的恐惧，同时保留 Dominic 隐瞒与放大的责任。
 
-> **原句 9:** "For a mated alpha whose mate is walking away from him in distress, it’s the hardest thing he’s ever done. The bond would have been screaming at him to come after you. Every instinct he has was telling him to close the distance, to calm you down."
-**中文理解**：对伴侣正痛苦离开的结伴 alpha 来说，让 Sophia 走是他做过最难的事；纽带会尖叫着要他追赶，每个本能都叫他靠近、安抚。
-**关键词**：mated alpha / hardest thing / screaming / close the distance
-**为什么这样写**：先把放手定义为巨大克制，再列出来追她的全部本能压力；“screaming”与“close the distance”让不在场的 Dominic 仍像在房间里拉扯。
-**读者视角提示**：这不是他为过去开脱，而是 Sophia 必须计入的新证据：他确实做了一件违背本能的事。
-
-> **原句 10:** "“He let you leave.” … “It’s the bare minimum.” … “For a mated alpha whose mate is walking away from him in distress, it’s the hardest thing he’s ever done. … He overrode all of it because you asked him to.” … “That’s not an excuse either. But it’s data. And I know you like data.”"
+> **原句 9:** "“He let you leave.” … “It’s the bare minimum.” … “For a mated alpha whose mate is walking away from him in distress, it’s the hardest thing he’s ever done. … He overrode all of it because you asked him to.” … “That’s not an excuse either. But it’s data. And I know you like data.”"
 **中文理解**：Katya 指出 Dominic 让她离开；Sophia 说这是最低要求。Katya 说对伴侣痛苦离开的结伴 alpha 而言，override 所有本能是他做过最难的事，但这不是借口，只是她作为分析师可以计入的数据。
 **关键词**：He let you leave / bare minimum / hardest thing / it’s data
 **为什么这样写**：把“放手”同时标为最低标准与最高克制，避免互相抵消；“data”借用 Sophia 的语言，使情感证据能被理性系统接收。
 **读者视角提示**：她不必用这份数据原谅他，却不能再把他描述为完全无法克制。
+
+> **原句 10:** "For a mated alpha whose mate is walking away from him in distress, it’s the hardest thing he’s ever done. The bond would have been screaming at him to come after you. Every instinct he has was telling him to close the distance, to calm you down."
+**中文理解**：对伴侣正痛苦离开的结伴 alpha 来说，让 Sophia 走是他做过最难的事；纽带会尖叫着要他追赶，每个本能都叫他靠近、安抚。
+**关键词**：mated alpha / hardest thing / screaming / close the distance
+**为什么这样写**：先把放手定义为巨大克制，再列出来追她的全部本能压力；“screaming”与“close the distance”让不在场的 Dominic 仍像在房间里拉扯。
+**读者视角提示**：这不是他为过去开脱，而是 Sophia 必须计入的新证据：他确实做了一件违背本能的事。
 
 > **原句 11:** "My father saw them clearly. That’s what I’ve been missing. … He knew they were dangerous. He knew they were violent. Eventually, he knew they weren’t even human. And none of that erased the loyalty, protection, friendship, and love he’d witnessed for fifteen years. … He didn’t stay because he thought they were good. He stayed because people can be more than one thing. … So can Dominic."
 **中文理解**：Sophia 意识到父亲一直看得很清楚：危险、暴力、非人都没抹去他十五年见证的忠诚、保护、友谊与爱。他留下不是因为他们好，而是因为人可以同时是多种东西；Dominic 也一样。

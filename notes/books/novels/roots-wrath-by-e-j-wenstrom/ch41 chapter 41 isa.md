@@ -19,17 +19,17 @@ modified: "2026-11-28"
 **为什么这样写**：三个短句像三记耳光——Isa 从「察觉恐惧」到「认可恐惧」只用一秒。这是她全书最残忍的心理：对方的害怕，是她唯一的安慰。
 **读者视角提示**：Sybil 堆起层层防御咒，「不再试图低调」——这说明她早已知道 Isa 会来，而且怕得要命。
 
-> **原句 2:** "I only did the first one. I didn’t want to, I’m not a psycho."
-**中文理解**：「我只做了第一个。我不想那么做，我又不是疯子。」
-**关键词**：only / first / psycho / want
-**为什么这样写**：Sybil 用「第一个」把连环杀戮切割成「一次」——她承认杀 Alicia，却否认后续（其实 Rachel 与 Everyn 的死将由 Isa 与树完成）。「not a psycho」是她的自我定义：她仍有底线，只是底线画在「别人动手」的地方。
-**读者视角提示**：这是全书最精妙的推责：她把「作为」限定在第一个，把「后果」交给血誓，仿佛死亡会自己完成。
-
-> **原句 3:** "Maybe magic wasn’t ever the problem at all. Maybe the problem was the institution."
+> **原句 2:** "Maybe magic wasn’t ever the problem at all. Maybe the problem was the institution."
 **中文理解**：「也许魔法从来都不是问题。也许问题在于那个体制。」
 **关键词**：Maybe / magic / problem / ever
 **为什么这样写**：Sybil 完成了一次价值反转——她逃离魔法十八年，最后发现「魔法是家，体制才是牢」。这句话把 THEN 线所有「逃离/囤积」的对立翻了个底朝天。
 **读者视角提示**：这也意味着 Isa 的「交易（让她无魔法）」彻底失效——Sybil 现在想要魔法，而 Isa 的预案里没有这一项。
+
+> **原句 3:** "I only did the first one. I didn’t want to, I’m not a psycho."
+**中文理解**：「我只做了第一个。我不想那么做，我又不是疯子。」
+**关键词**：only / first / psycho / want
+**为什么这样写**：Sybil 用「第一个」把连环杀戮切割成「一次」——她承认杀 Alicia，却否认后续（其实 Rachel 与 Everyn 的死将由 Isa 与树完成）。「not a psycho」是她的自我定义：她仍有底线，只是底线画在「别人动手」的地方。
+**读者视角提示**：这是全书最精妙的推责：她把「作为」限定在第一个，把「后果」交给血誓，仿佛死亡会自己完成。
 
 > **原句 4:** "A blow without honor. A blow meant to kill."
 **中文理解**：一记不讲荣耀的攻击。一记意在杀人的攻击。

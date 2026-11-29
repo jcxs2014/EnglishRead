@@ -43,17 +43,17 @@ modified: "2026-11-28"
 **为什么这样写**：Alicia 把 Bea 的「好奇」扭曲成「请求参与」，再用「展示」包装报复——「too-quiet」的语气是暴风雨前的平静，比喊叫更危险。
 **读者视角提示**：这是 Bea 之死真正的起点：不是 Sybil 失手，而是 Alicia 决定「给她想要的」。
 
-> **原句 6:** "Alicia cast another spell at Bea. This time, the hat remained, but Bea’s face twisted and stretched."
-**中文理解**：Alicia 又对 Bea 施了一个咒。这一次帽子还在，但 Bea 的脸扭曲、拉长了。
-**关键词**：Alicia / cast / another / spell
-**为什么这样写**：从「玩装扮」到「改五官」是质的跨越——前面还可以辩解是玩笑，这一步是直接抹除 Bea 作为「人」的边界。「another」说明这是一连串里的下一环，没人喊停。
-**读者视角提示**：鼠脸、鼠须后来成了 Bea 鬼魂的固定形象——五人团把这个形象刻进了她的永恒。
-
-> **原句 7:** "The power buzzed through her. Something nagged at them underneath it, but they didn’t want to listen—they wanted to lean into the high of the pentam’s flow."
+> **原句 6:** "The power buzzed through her. Something nagged at them underneath it, but they didn’t want to listen—they wanted to lean into the high of the pentam’s flow."
 **中文理解**：力量在她体内嗡鸣。有什么东西在底下啃咬她们，但她们不想听——她们只想沉进五人团能量流动带来的快感里。
 **关键词**：power / buzzed / through / Something
 **为什么这样写**：Isa 的「nagged」是全书最重要的道德瞬间——她感觉到了不对，却主动选择忽略。「leap into the high」把「作恶」写成「选择不去看」。
 **读者视角提示**：这句话是 Isa 后来所有「我没做，是集体做的」的心理原型。良知出现过，但她按掉了。
+
+> **原句 7:** "Alicia cast another spell at Bea. This time, the hat remained, but Bea’s face twisted and stretched."
+**中文理解**：Alicia 又对 Bea 施了一个咒。这一次帽子还在，但 Bea 的脸扭曲、拉长了。
+**关键词**：Alicia / cast / another / spell
+**为什么这样写**：从「玩装扮」到「改五官」是质的跨越——前面还可以辩解是玩笑，这一步是直接抹除 Bea 作为「人」的边界。「another」说明这是一连串里的下一环，没人喊停。
+**读者视角提示**：鼠脸、鼠须后来成了 Bea 鬼魂的固定形象——五人团把这个形象刻进了她的永恒。
 
 > **原句 8:** "The branches still quivered. Under the weight of the dense gold, a broad branch snapped free."
 **中文理解**：树枝仍在颤动。在浓稠黄金的重量下，一根粗枝断裂了。

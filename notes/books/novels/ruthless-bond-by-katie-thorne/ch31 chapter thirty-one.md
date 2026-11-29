@@ -62,17 +62,17 @@ modified: "2026-11-28"
 **为什么这样写**：把关系的成功标准从时长改为选择，又把外部调查与日常财务并置；她的分析能力成为 pack 适应现代监控的新资源。
 **读者视角提示**：平静不是威胁消失，而是双方有了可应对威胁的新方法。
 
-> **原句 9:** "In the bedroom, Sophia stirs. The bond registers my distress, transmitting the spike of fear through the connection. She appears in the doorway, my shirt falling to mid-thigh, her hair messed, her eyes sleepy and alert at the same time."
-**中文理解**：Sophia 在卧室醒来。纽带把 Dominic 的焦虑传给她，她在连接中感到恐惧骤升；她穿着他的衬衫出现在门口，头发凌乱，眼神既困倦又警觉。
-**关键词**：stirs / distress / spike of fear / sleepy and alert
-**为什么这样写**：三个短句从身体动作写到情绪传染，再进入共同生活空间；“sleepy and alert”并置表现她瞬间从休息切换到危机模式。
-**读者视角提示**：纽带不再只是放大欲望，也成为紧急情况下共享警报的系统。
-
-> **原句 10:** "Roman flew to Montana yesterday. The jet left Midway at ten … A one night trip. … I check the time. Ten-thirty. Roman should have landed an hour ago. … I call him. Straight to voicemail. … I call the pilot. Straight to voicemail. … “The jet’s transponder went dark over Montana two hours ago.” … “Lost signal. No communication from the pilot. No emergency beacon. The weather turned severe this afternoon.” … in the space where I usually feel the pack bond’s connection to my brother, there is static. Distance. Silence."
+> **原句 9:** "Roman flew to Montana yesterday. The jet left Midway at ten … A one night trip. … I check the time. Ten-thirty. Roman should have landed an hour ago. … I call him. Straight to voicemail. … I call the pilot. Straight to voicemail. … “The jet’s transponder went dark over Montana two hours ago.” … “Lost signal. No communication from the pilot. No emergency beacon. The weather turned severe this afternoon.” … in the space where I usually feel the pack bond’s connection to my brother, there is static. Distance. Silence."
 **中文理解**：Roman 昨天飞往蒙大拿，十点离开 Midway，原定一晚往返。十点半 Dominic 发现他早该降落，电话与飞行员都进语音信箱；Lex 说飞机应答机两小时前在蒙大拿消失，失去信号、无通信、无应急信标，暴风雪来临。通常能感到兄弟 pack 纽带的地方只剩静电、距离与静默。
 **关键词**：transponder went dark / voicemail / Lost signal / static. Distance. Silence.
 **为什么这样写**：例行行程逐步被通讯空白取代，“static/distance/silence”把技术失联转译为亲属关系中的空洞。
 **读者视角提示**：家族纽带第一次以“没有信号”的方式宣告危险。
+
+> **原句 10:** "In the bedroom, Sophia stirs. The bond registers my distress, transmitting the spike of fear through the connection. She appears in the doorway, my shirt falling to mid-thigh, her hair messed, her eyes sleepy and alert at the same time."
+**中文理解**：Sophia 在卧室醒来。纽带把 Dominic 的焦虑传给她，她在连接中感到恐惧骤升；她穿着他的衬衫出现在门口，头发凌乱，眼神既困倦又警觉。
+**关键词**：stirs / distress / spike of fear / sleepy and alert
+**为什么这样写**：三个短句从身体动作写到情绪传染，再进入共同生活空间；“sleepy and alert”并置表现她瞬间从休息切换到危机模式。
+**读者视角提示**：纽带不再只是放大欲望，也成为紧急情况下共享警报的系统。
 
 > **原句 11:** "“He’ll be okay,” she says. A statement. … She crosses the room and takes my hand. We stand at the window together, watching the snow fall on our city, and I hold on to her and I wait for the phone to ring. … “Roman’s plane went down.”"
 **中文理解**：Sophia 说 Roman 会没事，用的是陈述而非安慰；她走过来握住 Dominic 的手，两人并肩看雪、等待电话。最终 Lex 确认 Roman 的飞机坠毁。

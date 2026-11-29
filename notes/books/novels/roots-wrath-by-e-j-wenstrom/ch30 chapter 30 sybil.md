@@ -19,17 +19,17 @@ modified: "2026-11-28"
 **为什么这样写**：用「微风」对「史上最强」的落差，把 Berriman 的失望包装成一句轻轻的反问——杀伤力恰恰在语气之轻。她不需要发火，失望本身就是惩罚。
 **读者视角提示**：五人的努力（变老鼠、召风）在她眼里是「玩闹」——这迫使她们从「学生」切换到「研究者」的身份。
 
-> **原句 2:** "We are not employees of the Lilith’s coven. We are researchers. Thus we follow where the research leads."
-**中文理解**：「我们不是 Lilith 教团的雇员。我们是研究员。因此，研究指向哪里，我们就走向哪里。」
-**关键词**：employees / Lilith / coven / researchers
-**为什么这样写**：用「研究」这个中性词遮蔽伦理边界——她不谈「能不能」，只谈「跟不跟」。把道德问题重命名为「职业身份」是她最常用的操纵手法。
-**读者视角提示**：这句是全书最危险的逻辑：当「研究」成为身份，任何底线都可以被说成「不够专业」。
-
-> **原句 3:** "I am creating an elixir. … An elixir of life."
+> **原句 2:** "I am creating an elixir. … An elixir of life."
 **中文理解**：「我在调制一种灵药。生命灵药。」
 **关键词**：creating / elixir / life
 **为什么这样写**：两个短句逐级放大——从「灵药」到「生命灵药」，像揭牌。Berriman 用最平淡的语气说出最禁忌的野心，越平静越显出她早已把越界当成日常。
 **读者视角提示**：这里兑现了 ch27 的「Necromancy」悬念——她不复活死人，只「延缓死亡」。但「延缓」本身就是在挑战寿限，这正是血誓招来的东西。
+
+> **原句 3:** "We are not employees of the Lilith’s coven. We are researchers. Thus we follow where the research leads."
+**中文理解**：「我们不是 Lilith 教团的雇员。我们是研究员。因此，研究指向哪里，我们就走向哪里。」
+**关键词**：employees / Lilith / coven / researchers
+**为什么这样写**：用「研究」这个中性词遮蔽伦理边界——她不谈「能不能」，只谈「跟不跟」。把道德问题重命名为「职业身份」是她最常用的操纵手法。
+**读者视角提示**：这句是全书最危险的逻辑：当「研究」成为身份，任何底线都可以被说成「不够专业」。
 
 > **原句 4:** "You’re swimming in the deep end now, and you can keep up or you can go back to cleaning the cauldrons."
 **中文理解**：「你们现在是在深水区了，要么跟得上，要么回去洗坩埚。」
