@@ -1,0 +1,55 @@
+{
+ "book": "the-sole-survivor-by-e-s-luck",
+ "chapter": "ch17",
+ "text": "notes/books/novels/the-sole-survivor-by-e-s-luck/text/ch17_17_claire.txt",
+ "facts": [
+  {
+   "fact": "两天的无线电静默——她只有夜里独处；不嗑安眠药，因为「失眠更多是因为想 John 而不是耳朵疼」。",
+   "anchor": "The only time I was even alone was at night.",
+   "start": 255,
+   "end": 299
+  },
+  {
+   "fact": "阳台玻璃被小石子敲响——「愚蠢又了不起的丈夫」翻栅栏、顺玫瑰架爬上主卧阳台。",
+   "anchor": "wrenching the door open just in time to see my foolish, wonderful husband",
+   "start": 1992,
+   "end": 2065
+  },
+  {
+   "fact": "John 首次戴表——荒原不需要精确时间；白玫瑰关掉花园摄像头几分钟供他进出，两小时后再关一次送他走。",
+   "anchor": "because exact time mattered a lot less in the Wasteland.",
+   "start": 3235,
+   "end": 3291
+  },
+  {
+   "fact": "她送他的 bluebird charm 挂在他腰带上、漆面已开始剥落——他一直带着。",
+   "anchor": "The bluebird charm I’d made for him—the paint now softly peeling—was still attached to his belt,",
+   "start": 2782,
+   "end": 2878
+  },
+  {
+   "fact": "「I’ve been drowning, all these weeks. Kissing you feels like coming up for air.」",
+   "anchor": "Kissing you feels like coming up for air.",
+   "start": 6870,
+   "end": 6911
+  },
+  {
+   "fact": "床头轻唤「my heart」——他说分开时做了bad things：抓 Delta 士兵拷问入城方法；「不骄傲……但也不后悔；找回你我可以做任何事，现在也是」。",
+   "anchor": "you took my heart with you",
+   "start": 17990,
+   "end": 18016
+  },
+  {
+   "fact": "她向他全盘托出 compound 内情（Julius/Omega/阴谋）——唯独略去白房；他的回应：「I’m scared for you. And I feel helpless.」",
+   "anchor": "I omitted nothing but my time in the White Room.",
+   "start": 18766,
+   "end": 18814
+  },
+  {
+   "fact": "临别他求她一起逃；她拒绝（风险太大、她得留下当情报眼）——「I don’t care about them. I care about you. That’s it—just you.」她的收束是星辰与磁石的比喻：必然重逢。",
+   "anchor": "a compass can’t help but point north,",
+   "start": 22168,
+   "end": 22205
+  }
+ ]
+}
