@@ -37,3 +37,5 @@
 - B5 母亲毁家时间：`just a month before she and her cult destroyed our home` 原文“text/ch07_7_claire.txt:92”。
 
 结论：**逐字 12/12 / 对应 12/12 / 形态 12/12 / 断言（阻断 8 · 提示 1 · 假红 0 · 跳过 0）**。
+
+已核实为正确

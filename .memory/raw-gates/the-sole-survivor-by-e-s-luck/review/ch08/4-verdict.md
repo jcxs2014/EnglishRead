@@ -38,3 +38,5 @@
 - B10 三条隧道：`There are three of them; this is just the one we use` 原文“text/ch08_8_john.txt:170”。
 
 结论：**逐字 12/12 / 对应 12/12 / 形态 12/12 / 断言（阻断 8 · 提示 1 · 假红 0 · 跳过 0）**。
+
+已核实为正确

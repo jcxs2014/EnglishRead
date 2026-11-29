@@ -44,3 +44,5 @@
 - B15 briefly/until 倒计时：`text/ch05_5_claire.txt:484` 原文“briefly…until I had a plan”。
 
 结论：**逐字 15/15 / 对应 15/15 / 形态 15/15 / 断言（阻断 10 · 提示 1 · 假红 0 · 跳过 0）**。
+
+已核实为正确

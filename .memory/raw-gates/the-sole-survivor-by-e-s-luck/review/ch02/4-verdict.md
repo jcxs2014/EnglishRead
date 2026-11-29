@@ -39,3 +39,5 @@
 - B11 people could stay：`text/ch02_2_john.txt:179` 原文““You gave her a reason to finally believe that people could stay.””。
 
 结论：**逐字 11/11 / 对应 11/11 / 形态 11/11 / 断言（阻断 11 · 提示 0 · 假红 0 · 跳过 0）**。
+
+已核实为正确

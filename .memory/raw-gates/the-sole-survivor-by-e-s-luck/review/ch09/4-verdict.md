@@ -39,3 +39,5 @@
 - B8 每周契约：`you will attend dinner with me every week` 原文“text/ch09_9_claire.txt:131”。
 
 结论：**逐字 13/13 / 对应 13/13 / 形态 13/13 / 断言（阻断 8 · 提示 1 · 假红 0 · 跳过 0）**。
+
+已核实为正确

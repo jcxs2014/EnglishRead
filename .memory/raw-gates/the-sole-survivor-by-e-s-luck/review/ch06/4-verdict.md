@@ -44,3 +44,5 @@
 - B15 out again in one piece：`text/ch06_6_john.txt:392` 原文“It’s getting all of you out again in one piece”。
 
 结论：**逐字 15/15 / 对应 15/15 / 形态 15/15 / 断言（阻断 10 · 提示 1 · 假红 0 · 跳过 0）**。
+
+已核实为正确

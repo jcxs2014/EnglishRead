@@ -41,3 +41,5 @@
 - B10 尺码=被研究过：`text/ch04_4_claire.txt:206` 原文“all of the clothing was in the size I’d worn at the Cave”。
 
 结论：**逐字 14/14 / 对应 14/14 / 形态 14/14 / 断言（阻断 9 · 提示 1 · 假红 0 · 跳过 0）**。
+
+已核实为正确

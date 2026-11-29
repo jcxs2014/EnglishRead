@@ -42,3 +42,5 @@
 - B8 paradise/Wasteland 对偶：`text/ch03_3_claire.txt:149` 原文“you’d trade paradise for the Wasteland”。
 
 结论：**逐字 13/13 / 对应 13/13 / 形态 13/13 / 断言（阻断 12 · 提示 0 · 假红 0 · 跳过 0）**。
+
+已核实为正确
