@@ -15,11 +15,11 @@ modified: "2026-11-29"
 
 ## 精读
 
-> **原句 1:** "A day after spotting the explosions inside the Delta, I was back in the woods, scouting the outer perimeter of the massive compound for the hundredth time. I had nothing to go on, and my frustration was starting to boil over. Again. … I’d left Kimmy back at the camp again because someone had to stay with the horses, and I couldn’t handle just sitting around."
+> **原句 1:** "A day after spotting the explosions inside the Delta, I was back in the woods, scouting the outer perimeter of the massive compound for the hundredth time. I had nothing to go on, and my frustration was starting to boil over. … I’d left Kimmy back at the camp again because someone had to stay with the horses, and I couldn’t handle just sitting around."
 
 **中文理解**：爆炸后第二天，John 第一百次侦察 Delta 外围；他一无所获，烦躁再次沸腾，只好把 Kimmy 留在营地看马。
 **关键词**：the hundredth time / nothing to go on / frustration was starting to boil over
-**为什么这样写**：精确的「第一百次」把挫败写成重复劳动；"Again" 一词则说明这不是偶然失手，而是长期被困住的日常。
+**为什么这样写**：精确的「第一百次」把挫败写成重复劳动；"again" 的反复出现说明这不是偶然失手，而是长期被困住的日常。
 **读者视角提示**：他必须用行动抵抗无力感，哪怕行动本身毫无结果。
 > **原句 2:** "Not sure how they’re getting around, but we’re to shoot them on sight, just like Wastelanders. Look out for their armbands so we can bring the corpses back for ID. If anyone spots Ayanna Taylor, she is to be taken into custody.”"
 
