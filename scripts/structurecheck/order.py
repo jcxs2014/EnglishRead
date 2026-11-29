@@ -42,10 +42,20 @@ def check(md: Path, txt: Path):
     T = flat(txt.read_text(encoding="utf-8"))
     offs = []
     for n, q, ln, _blk in quotes:
-        f = flat(q).strip().rstrip('.,;')
-        p = T.find(f)
-        if p < 0 or T.count(f) != 1:
-            return "undecidable", f, p
+        # 引语里可能带省略号（跨过被省掉的原文）。**必须在 flat() 之前切**——
+        # flat() 会把 `…` 当标点删掉，切完再拼回去整串永远查不到
+        # （2026-11-29 之前正是这样：用 `…` 的书整本块序等于没查，
+        #  ruthless-bond 281 块只判了 7 块）。
+        raw = [x for x in re.split(r"\s*(?:…|\.\.\.)\s*", q) if x.strip()]
+        frags = [flat(x).strip().rstrip('.,;') for x in raw] or [flat(q).strip().rstrip('.,;')]
+        frags = [x for x in frags if x]
+        if not frags:
+            return "undecidable", flat(q), -3
+        p = T.find(frags[0])
+        if p < 0 or T.count(frags[0]) != 1:
+            return "undecidable", frags[0], p
+        if any(T.find(x) < 0 for x in frags[1:]):
+            return "undecidable", frags[0], -2
         offs.append((n, p, ln))
     bad = []
     seq = [o[1] for o in offs]

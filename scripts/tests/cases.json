@@ -994,10 +994,10 @@
   ],
   "head": "949c79ca4790",
   "rc": 1,
-  "sha": "a20a01445389f540",
+  "sha": "1eb917ac938bd997",
   "tail": [
-   "  ❓ ch15 chapter 15 nandhini.md：引语展平后非唯一命中（pos=3988），该章不判",
    "  ❌ ch16 chapter 16 darla.md: 编号不连续：[2, 3, 4, 5]",
+   "  ❓ ch21 chapter 21 darla.md：引语展平后非唯一命中（pos=3051），该章不判",
    "  ❓ ch22 chapter 22 nandhini.md：引语展平后非唯一命中（pos=11978），该章不判"
   ]
  },
