@@ -64,7 +64,7 @@ modified: "2026-11-29"
 > **原句 9:** "Strength. Strength past any use a woman's day could ever have found for it. I close my hand and the fist that answers is a stranger's, a fist that could hold a gate shut against a bull. I've carried water since I was six years old, and I've never been less tired in my life. I'd thought a monster would feel like being lowered. This feels like being made too much for the life I was given."
 **中文理解**：力量。任何一个女人的日子都派不上用场的力量。她合上手——应答的那只拳头是陌生人的：一只能把大门顶住一头公牛的拳头。六岁起她就在挑水，而她这辈子从来没有这么不累过。她以为变成怪物会像往下沉。这感觉是：被造得超出了分给她的那一生。
 **关键词**：stranger's / too much / lowered
-**为什么这样写**：怪物的体感学（不是下坠是超载）——"a fist that could hold a gate shut against a bull"回收 ch35 "hold a gate shut"的公牛意象：她的力此刻对得上他的比喻；"the life I was given"的"给"字点破命运的分派制。
+**为什么这样写**：怪物的体感学（不是下坠是超载）——"a fist that could hold a gate shut against a bull"引语自带的公牛意象：她的力此刻对得上他的比喻；"the life I was given"的"给"字点破命运的分派制。
 **读者视角提示**："made too much for the life I was given"——她的超载=她一生被低估的补发：cage（ch31 预言）的倒转——笼子没了、兽不是逃出笼是"长出了笼外"；这句是全书女性生存主题的最终物理化。
 
 > **原句 10:** "The banns, the blessing, the life laid out for me like tools on a bench, every hand that ever held my days. Gone, all of it. I can name what took it. The naming should crush me, and underneath it, banked and alive, there's this. The cage I was born into is ash, and the burning of it was me."

@@ -29,7 +29,7 @@ modified: "2026-11-29"
 **中文理解**："Ma mie，"她现在对她说。一次，很低，在门口的祷声底下——没有活人能夺走。它毫无阻碍地出来了。这才是最糟的。守了这么多年，她以为说出口会像一堵墙塌下来。没有墙。没有它还能打开的东西、没有它还能毁掉的东西——它只是落下来，轻轻地，落在一张无法转向它的脸上，和烛光躺在一起，起着同样多的作用。
 **关键词**：Ma mie / wall / good
 **为什么这样写**：告解的反高潮（出口≠获救）——"the same amount of good"是全书最狠的零计量：词语的价值依赖接收者活着；"falls, soft"给迟到的爱留了唯一的温柔角度。
-**读者视角提示**："nothing left it can open"——她守了二十年的钥匙成了一次性的：本章之后这个词再无禁忌也无听众；它将只在她心里继续说话。
+**读者视角提示**："nothing left it can open"——她守了半生的钥匙成了一次性的：本章之后这个词再无禁忌也无听众；它将只在她心里继续说话。
 
 > **原句 4:** "By supper I'd have been forgiven more than I deserved, because that's how she forgave, the whole hand at once, nothing kept back for interest. There was time. I'd have sworn on this floor there was time. Her last words to me said different. I took them for anger and slept on them."
 **中文理解**：到晚饭，她就会被原谅——被原谅得超出她应得，因为 Margot 原谅人是这样原谅的：整只手一次给出，一点利息都不留。来得及。她可以在这块地板上发誓来得及。她最后对她说的话是另一种意思。她当它是气话，照常睡了。
