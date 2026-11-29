@@ -1,0 +1,55 @@
+{
+ "book": "the-sole-survivor-by-e-s-luck",
+ "chapter": "ch30",
+ "text": "notes/books/novels/the-sole-survivor-by-e-s-luck/text/ch30_30_john.txt",
+ "facts": [
+  {
+   "fact": "Hamilton 的残部炸开 Order 封锁赶到——Delta 与白玫瑰「多少算同一阵营了」；医院被 Order 封死，只能送白玫瑰战地医院。",
+   "anchor": "We’re more or less on the same side now,",
+   "start": 476,
+   "end": 516
+  },
+  {
+   "fact": "卡车穿行交火区（弹痕打不穿装甲车）；她每口气都有 crunching rattle——「Hurts to breathe」「Wanna go home」。",
+   "anchor": "Your left lung has collapsed,",
+   "start": 5836,
+   "end": 5865
+  },
+  {
+   "fact": "Kimmy 诊断：左肺塌陷（断肋刺穿）——胸廓积血压肺；胸管引流她只在旁辅助过一次，而 Delta 故意断供白玫瑰医疗物资、无菌环境无从谈起。",
+   "anchor": "The Delta has been starving the White Rose of medical supplies on purpose.",
+   "start": 7389,
+   "end": 7463
+  },
+  {
+   "fact": "骑马三日、Ghost 硬赶两日——但颠簸对伤肺致命；他自责 CPR 太用力，Kimmy 纠正：按压规范本会断肋，刺穿只是坏运气——不狠她早就死了。",
+   "anchor": "No, you saved her life,",
+   "start": 8752,
+   "end": 8775
+  },
+  {
+   "fact": "Gizzi 终于关掉 Claire 的追踪信标——他们再也无法被追踪。",
+   "anchor": "Gizzi had visited and finally disabled the tracking beacon on Claire’s implant.",
+   "start": 10702,
+   "end": 10781
+  },
+  {
+   "fact": "Ayanna 道别：白玫瑰之名来自她母亲——「白玫瑰=在邪恶面前保持纯洁、对压迫与暴力的抵抗」；Julius 死后大批军人倒戈（包括她的 bodyguard）。",
+   "anchor": "white roses symbolized purity in the face of evil, and resistance to oppression and violence.",
+   "start": 12666,
+   "end": 12759
+  },
+  {
+   "fact": "Kimmy 与 Ayanna 的告别吻（过密的亲密让 John 移开视线）——「你挣得了回家的权利」。",
+   "anchor": "You’ve earned the right to go home.",
+   "start": 14606,
+   "end": 14641
+  },
+  {
+   "fact": "章末：Claire 在睡梦中动了动——If she survived this.",
+   "anchor": "If she survived this.",
+   "start": 14972,
+   "end": 14993
+  }
+ ]
+}
