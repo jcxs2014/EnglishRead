@@ -73,7 +73,7 @@ My heart sped up. "So, you think he's alive."
 "Assuming nothing else got him, yeah.""
 
 **中文理解**：Hamilton 主动多给了一条：没有队员报告击中那个 Wastelander，他撤队时也没让人搜——「也就是说，你还活着」，Claire 心跳狂奔。
-**关键词**：no one on my team reported getting a hit on him / My heart sped up / Assuming nothing else got him
+**关键词**：reported getting a hit on him / My heart sped up / Assuming nothing else got him
 **为什么这样写**：善意被包装成闲笔（if it helps you to know）——他递情报的姿势仍是军人式的克制；"Assuming nothing else got him" 的收尾不撒糖：希望被说成概率，反而可信。
 **读者视角提示**：这是全书双线的心跳共振点——John 线的读者知道他还活着且正在找她，此刻两条线的灯同时亮起。
 
