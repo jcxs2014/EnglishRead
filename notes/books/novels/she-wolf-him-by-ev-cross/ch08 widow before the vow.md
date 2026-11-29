@@ -9,7 +9,7 @@ modified: "2026-11-29"
 - **一句话概括**：五人守夜、Thibault 陈尸栏边——"杀他的东西不吃"；全村把怀疑的目光替神父递给猎人，他却在未亡人的脸上读出"被放出上锁房间"的 relief；Margot 的看守温柔、神父的两指、一句"I'm alive"，构成本章的三次交代。
 - **情感弧线位置**：转折章：婚约被 Beast 取消，Agnès 由"待嫁"变为"婚前寡妇"；他与她完成第一次正眼交接——两人互认"和我一样诚实"。
 - **Tropes 兑现/反转**：兑现"未婚夫死于兽口"装置；反转寡妇叙事——她的 relief 被另一个读脸者捕获，悲悼成了必须继续表演的工种。
-- **人物弧线**：Thibault：死时无人听见（"He said stay by the fire"）；Bertrand："He was my friend, I want that written somewhere"；Reynaud：两指停肩多一拍；Margot："not to be left"；Gaspard： Naming is a lie。
+- **人物弧线**：Thibault：死时无人听见（"He said stay by the fire"）；Bertrand："I want that written somewhere"；Reynaud：两指停肩多一拍；Margot："not to be left"；Gaspard： Naming is a lie。
 - **叙事手法**：证词拼图（守夜人分段陈述）；羊群/狗的行为作无声证人；读脸者的两次"超过悲悼"的判读；题记 1752 圣热尔韦教区档案给 Beast 前科建档。
 
 ## 精读

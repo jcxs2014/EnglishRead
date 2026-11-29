@@ -15,7 +15,7 @@ modified: "2026-11-29"
 ## 精读
 > **原句 1:** "The twist of grizzled hair. The knotted thong, cut to the width of a print no wolf whelped on this earth ever set in mud. The two grey threads that would answer for half the coats in the parish, my own twice-torn one first among them. All autumn I explained them away one at a time, and one at a time they went quietly. Set out together, by one candle, they've stopped going."
 **中文理解**：那捻灰毛。那个打结的皮绳——按一枚"世上没有哪头狼的崽在泥里留过"的印宽剪的。那两根灰线——能替半个教区的外套作答，他自己那件破过两次的排第一个。整个秋天，他把它们一条一条解释掉，它们一条一条安静下去。摆到同一支烛光下——它们不走了。
-**关键词**：thong / answered / stopped going
+**关键词**：thong / candle / stopped going
 **为什么这样写**：物证的罢工（分开各自闭嘴、合并集体开口）——"explained them away one at a time"是自欺的操作史：本章他把档案一次性摆齐；"no wolf whelped"的绝对句把皮绳升为物证之王。
 **读者视角提示**："Set out together, by one candle"——真相需要的是灯光而非新证据：他缺的从来不是数据是勇气；这一桌东西就是 ch34 "first sane page"的实体版。
 

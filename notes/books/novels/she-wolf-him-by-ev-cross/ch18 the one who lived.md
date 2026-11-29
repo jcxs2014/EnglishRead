@@ -39,7 +39,7 @@ modified: "2026-11-29"
 
 > **原句 5:** "No dogs were loosed. No neighbour came till dawn. Nothing drove it off. It had him under its feet with no soul to stop it, his arm already ruined, his throat a finger's width from its jaws, and it opened him and then it left him alive. A wolf doesn't leave. A wolf finishes. Whatever stood over this man in the night decided not to, and there's no line anywhere in my trade for a Beast that decides."
 **中文理解**：没有放狗。没有邻人来。没有什么把它赶走。它把他踩在脚下，无人能拦——手臂已毁，喉咙离它的牙只差一指——它开了膛，然后留他活着。狼不离开。狼做完。夜里站在这人身上的那个东西决定不杀；他这一行当的任何一页里，都写不下"会做决定的兽"。
-**关键词**：finished / leave / decides
+**关键词**：leave / trade / decides
 **为什么这样写**：排除法先把救援选项清零，再让"决定"独立成词——本章的认识论爆破点；两个短句（doesn't leave/finishes）以行业铁律反衬例外的存在。
 **读者视角提示**："decides"是全书的词眼：会决定的兽不是兽——这条逻辑线最终通向标题（She, Wolf, Him）；他此刻离真相一纸之隔，但他用它换了一个"fever"。
 

@@ -93,7 +93,7 @@ modified: "2026-11-29"
 
 > **原句 14:** "Every door in Saint-Élie saw me take him in. Whatever they've whispered about the widow and the hunter until tonight, from tomorrow it has a hearth and a name. There's no unsaying it. And I find, checking myself over as I'd check a wound, that I don't want it unsaid."
 **中文理解**：Saint-Élie 的每一扇门都看见她收留了他。寡妇与猎人的那些耳语，到今晚为止还只是耳语——从明天起，它们有了炉火和名字。没有收回的法子。而她像验伤一样验了验自己，发现：她不想收回。
-**关键词**：doors / hearth / unsaid
+**关键词**：door / hearth / unsaid
 **为什么这样写**：名声的产权登记（炉火+名字）——耳语升级为户籍；"as I'd check a wound"用职业手法做自我检查：结论是留疤。
 **读者视角提示**："I don't want it unsaid"——她主动签收丑闻：与 ch21 "I came in the dark" 的隐身策略相反，本章她选择在灯下生活；恐吓与自由同时到货。
 

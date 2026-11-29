@@ -10,7 +10,7 @@ modified: "2026-11-29"
 - **情感弧线位置**：三角对质章：Margot 的知情从猜测升为陈述；Agnès 第一次为"不说"付出可见代价；广场上神父的阅读与猎人的拉力同时上弦。
 - **Tropes 兑现/反转**：兑现"闺蜜识破"装置；反转对质结局——不吵不散，只用针线与沉默执行缓慢的分离；题记 1643 巫审档案把"与兽交谈不惧"前置为罪名样本。
 - **人物弧线**：Margot："我不叫你停，只叫你睁眼"——全书最成熟的爱的形状；Agnès：谎言用不出去，只能在忠诚与欲望间交白券；Reynaud：从掂量升级为"找一个可怪罪的人"。
-- **叙事手法**：双珠腕戏（soap/wrist）作亲密的物理峰值；针线动作与对话节奏互为韵脚；"candle carried into another room"写脸的熄灭；红线道具收束承诺的通货膨胀。
+- **叙事手法**：双珠腕戏（soap/wrist）作亲密的物理峰值；针线动作与对话节奏互为韵脚；"when the candle's carried into another room"写脸的熄灭；红线道具收束承诺的通货膨胀。
 
 ## 精读
 > **原句 1:** "Longing, because she's the one warm place in my life, and I've spent these last weeks looking past her at a man with grey eyes and a low voice. Guilt, for the same. I've been somewhere else while she sat here mending."
@@ -93,7 +93,7 @@ modified: "2026-11-29"
 
 > **原句 14:** "I wind it loose carefully, the little curl of wool bright against my chapped fingers, and set it on the table where I'll see it at first light. The promise looks smaller there than it did when I made it. I leave it there anyway."
 **中文理解**：她小心把红线从 cuff 上解下来——小小一卷羊毛，在她皴裂的指节上显得亮——放在天一亮就看得见的桌上。诺言躺在那儿，比许下时小了。她还是把它留下了。
-**关键词**：thread / promise / smaller
+**关键词**：wool / promise / smaller
 **为什么这样写**：承诺的物理化与缩水——红线离了 Margot 的针线就只是线；"looks smaller"承认热度的冷却而不撤销承诺，是本最好的诚实。
 **读者视角提示**：红线是下一章行动的合同：它躺在桌上等着被兑现或被辜负——记住它的尺寸，后面要用它量她。
 

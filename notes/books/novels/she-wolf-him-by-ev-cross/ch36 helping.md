@@ -75,7 +75,7 @@ modified: "2026-11-29"
 
 > **原句 11:** "She never got this," I say, after a while. "A warm room, and nobody watching, and someone who—" The rest won't come. "She never got it." … "She looked at me like she could see the whole of it," he says, at last. "Every time. I minded that, and I minded it wrong." … Then, into my hair, "Whatever it is, it doesn't reach you. It'll find me in its road first, and I've been a hard man to kill since long before you knew me."
 **中文理解**："她从没得到过这个，"她过了一会儿说。"一间暖屋，没有谁看着，还有一个会——"下半句出不来。"她从没得到过。"……"她看我的样子，像能看见全部，"他终于说。"每一次。我为此在意过——而且我用错了在意的方式。"……然后，对着她的头发："不管它是什么，它够不到你。它会先在它的路上撞见我——而你认识我之前很久，我就是个难杀的人。"
-**关键词**：wool / minded / hard man
+**关键词**：minded / hard man / hair
 **为什么这样写**：遗赠的清点（Margot 没得到的三件套）——"minded it wrong"是他对她与 Margot 关系的唯一一次自省；"hard man to kill"的许诺以火药计数员的嗓音担保。
 **读者视角提示**："It'll find me in its road first"——挡刀的誓言回收 ch35 的守线逻辑：他把自己排进弹道；"hard man to kill"的黑色自嘲也是死亡预告的反码。
 

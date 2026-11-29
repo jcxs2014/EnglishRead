@@ -57,7 +57,7 @@ modified: "2026-11-29"
 
 > **原句 8:** "That the thought of her comes warmer than the thought of a tool ought to, I don't set aside as fast as I should. The steady hands that didn't falter over the worst of him. The face that gave the morning's blood nothing back, and the dark eyes that took my own measure and didn't drop, the only pair in this valley that hasn't."
 **中文理解**：想到她时那点温度超出了"工具"该有的数值，他也没有尽快搁置。那双在最坏的部分上没抖过的稳手。那张对晨间的血什么都没回给的脸，还有那双反过来掂量他、也没有垂下的黑眼睛——全谷唯一没垂下过的一双。
-**关键词**：warmer / falter / dropped
+**关键词**：warmer / falter / measure
 **为什么这样写**：资产盘点滑向感官清点——手、脸、眼，三件"未被恐惧腐蚀"的样本；"warmer than a tool ought to"用温差测量心动，与全章的读印语言同构。
 **读者视角提示**："didn't drop"对读 ch03 的"didn't look away"：她两次不垂眼，两次被他记账——这个细节成了两人的私人密码。
 

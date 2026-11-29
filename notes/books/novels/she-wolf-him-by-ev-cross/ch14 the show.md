@@ -33,7 +33,7 @@ modified: "2026-11-29"
 
 > **原句 4:** ""You've buried your own," I tell them, quieter. "Every one of you can name them. The shepherd on the high shelf. The man in the lower pastures. Your Thibault, at his watch. You don't need me to tell you what's doing it. You need me to tell you it can be ended. And I'm telling you. It can be ended.""
 **中文理解**："你们埋的是自家人，"他把声音放低。"每个人都叫得出名字：高台上的牧羊人。低牧场的那个男人。守夜时的 Thibault。你们不需要我告诉你们是什么干的。你们需要我告诉你们：它能被终结。我告诉你们——能。"
-**关键词**：buried / names / ended
+**关键词**：buried / watch / ended
 **为什么这样写**：真名实姓是骗局的抵押品——三个死者是他信用的唯一锚点；"what/that it can be ended"的话术分工：事实让给他们，希望归自己零售。
 **读者视角提示**：注意他念名单时的"quieter"——哀悼腔调是收钱的前奏；这句与 Reynaud 的"The cause is among us"竞争同一批听众。
 

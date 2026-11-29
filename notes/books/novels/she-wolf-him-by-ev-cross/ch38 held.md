@@ -91,7 +91,7 @@ modified: "2026-11-29"
 |---|---|---|
 | seigneur's post | 领主的刑柱 | The younger looks at the village, then at me, kneeling where they left me, hands dead behind me and Bertrand's rope holding me to the seigneur's post. |
 | catechism | 教理问答 | I know their grammar better than I ever knew my catechism. |
-| bore | 熊（此处指野兽般拖行） | A boy has the front corner of it, fourteen at most, the look of her about his mouth, walking his sister down past the parish with his jaw set so hard it shakes. |
+| bowshot | 一箭之地 | And a bowshot down the slope a man is being carried into the church on a gate lifted off its pins, iron he likely hammered himself. |
 
 ### ⭐⭐ 进阶
 | 词/短语 | 释义 | 例句 |
@@ -105,7 +105,7 @@ modified: "2026-11-29"
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
 | lashing cuts | 割断捆绳 | A knife goes through the lashing, and my arms come back to me from a long way off, burning at every joint. |
-| gate | 大门（抬尸的门板） | A boy has the front corner of it, fourteen at most, the look of her about his mouth, walking his sister down past the parish with his jaw set so hard it shakes. |
+| gate | 大门（抬尸的门板） | And a bowshot down the slope a man is being carried into the church on a gate lifted off its pins, iron he likely hammered himself. |
 | bar | 门闩 | I see her through her door. I hear the bar come down, and I stand a while in the daylight where the whole parish can see where I've chosen to stand. |
 
 ## 一句话总结

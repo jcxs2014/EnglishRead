@@ -33,7 +33,7 @@ modified: "2026-11-29"
 
 > **原句 4:** ""Five since the summer turned, and not one answer to any of them." There was a time I heard that counting as grief hunting for order. I stand with my basket, my face shut, and hear it plain, strand on strand, the sound a rope makes before anyone has said the word rope."
 **中文理解**："入夏以来五个，一个答案都没有。"从前她把这种数数听成"悲伤在找秩序"。现在她挎着篮子、脸关着，听得清清楚楚——一股一股的：那是一根绳子在人说出"绳子"这个词之前发出的声音。
-**关键词**：answers / strand / rope
+**关键词**：count / strand / rope
 **为什么这样写**：听觉的预兆学——数数的每个音节都成了编绳的股；"before anyone has said the word rope"承认全村都听得见、只是都不命名。
 **读者视角提示**："grief hunting for order"→"rope"——她自己的耳朵也经历过这个变调：知情改变了听力；这声音的下一步（谁被数进去）将由她当众决定。
 

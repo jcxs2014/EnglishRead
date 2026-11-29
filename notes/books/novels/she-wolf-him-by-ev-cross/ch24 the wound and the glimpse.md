@@ -75,7 +75,7 @@ modified: "2026-11-29"
 
 > **原句 11:** "Eyes ought to give a man something back, even in this light, the flat coin-shine every night beast I've ever met has paid me. These keep what they're given, and they don't flicker or shift. They rest on me. Rest. That's the word the blood-loss finds. Not the fix of a hunter measuring meat. A look with the measuring already done."
 **中文理解**：眼睛本该回给人点什么——哪怕这点光里也该有：他遇见过的每一只夜兽都付过那种平扁的币光。这一双把它收下的光扣住了，不闪、不移。它们歇在他身上。歇——失血的人找到的那个词。不是猎手给肉标价的那种盯。是一种已经量完了的眼神。
-**关键词**：coin-shine / rest / measured
+**关键词**：coin-shine / rest / measuring
 **为什么这样写**：目光的经济学（回光/扣光）与权力学（量价/量讫）双层并写——"measuring already done"宣布判决先于审判；"rest"是全书给这双眼睛唯一的动词。
 **读者视角提示**："already done"的量——它早就决定了他是什么：不是威胁不是食物而是"已知物"；这种被认知感与 Agnès 的"being seen"同源，两道目光将在他体内打结。
 

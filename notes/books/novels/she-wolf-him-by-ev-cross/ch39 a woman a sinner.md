@@ -93,7 +93,7 @@ modified: "2026-11-29"
 
 > **原句 14:** "And in a year when the Beast has walked up nearly every lane in Saint-Élie, it has not once found its way to mine. Take away the white hair and the herb-bundles, and the account they read at that gate this afternoon reads just as well over my lintel. … I am Agnès. I have done nothing wrong."
 **中文理解**：一年了——Beast 几乎走遍了 Saint-Élie 的每一条巷，唯独没有一次找到我家门。抹掉那头白发、那些草捆，今天下午他们在那道门前念的账，在我家门楣上念，一样成立。……我是 Agnès。我没有做错任何事。
-**关键词**：lanes / lintel / nothing wrong
+**关键词**：found / lintel / nothing wrong
 **为什么这样写**：审计的自我入罪（同账换门牌）——"over my lintel"把猎巫的距离拉到自家门槛；两短句的宣言是对煤说的祷告替代品。
 **读者视角提示**："it has not once found its way to mine"——她的幸免此刻从"幸运"改判为"嫌疑"：与 ch35 "the one unmarked woman"合账；她与 Pétronille 的镜像（ch39 的主题）至此闭合。
 

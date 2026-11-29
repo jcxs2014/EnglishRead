@@ -39,7 +39,7 @@ modified: "2026-11-29"
 
 > **原句 5:** ""It's the same as the Berthou shutter," somebody says. "Four to the set. Higher than a man." Bertrand the farrier studies the scores a long while. At the Berthou byre he stood on a log butt to lay his palm over marks like these. He keeps both hands at his sides now and steps back off the bottom stair, giving up ground he'd claimed."
 **中文理解**："跟 Berthou 家那扇遮板一样，"有人说。"四道一组。高过人。"蹄铁匠 Bertrand 盯着那些爪痕看了很久。在 Berthou 家牛棚，他曾站上木墩把手掌按上这样的印子。这回他双手贴在身侧，从最底下一级台阶退下去——交出他先前占过的地面。
-**关键词**：furrows / study / ground
+**关键词**：same / claimed / ground
 **为什么这样写**：全村的测量员（Bertrand）用身体撤标——从"量"到"退"的一步写尽恐惧的升级；同一扇门，两种读法（证据/神迹）都在成型。
 **读者视角提示**："giving up ground he'd claimed"是本章的微型史诗：连村里的硬汉都开始放弃与它对话的距离——丛林规则接管了测量规则。
 

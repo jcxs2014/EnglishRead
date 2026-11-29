@@ -92,7 +92,7 @@ modified: "2026-11-29"
 |---|---|---|
 | thumb-flick | 拇指快划（画十字） | Berthe waits until she believes my back is turned and crosses herself, small and quick, a thumb-flick of a blessing, the kind you'd make at a magpie or a passing bier. |
 | magpie | 喜鹊（不祥鸟） | Berthe waits until she believes my back is turned and crosses herself, small and quick, a thumb-flick of a blessing, the kind you'd make at a magpie or a passing bier. |
-| furze | 荆豆、荒坡灌丛 | The road they're taking runs past the last gardens and gives out at the furze, and there's one house at the end of it. |
+| margin | （路）边沿 | Women I've known since girlhood give me the middle of the lane, stepping up onto the frozen margin to do it, their eyes anywhere else. |
 | slates | 石板瓦 | Above us the wind works at the broken slates. |
 
 ### ⭐ 常用

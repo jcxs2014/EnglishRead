@@ -6,7 +6,7 @@ modified: "2026-11-29"
 # 26. The Confession
 
 ## 本章导航
-- **一句话概括**：伤床算术只剩一具尸体可卖——他把十五年的营生、父亲被"拷问"后吊死、"I measured them, and never once that high"的裂缝一并供出；她听完只点了一次头："那我们最好给你找一头大狼"；两人上山同搭骗局，"想相信"成了他的新大陆。
+- **一句话概括**：伤床算术只剩一具尸体可卖——他把十五年的营生、父亲被"拷问"后吊死、"I have measured them, and never once that high"的裂缝一并供出；她听完只点了一次头："那我们最好给你找一头大狼"；两人上山同搭骗局，"想相信"成了他的新大陆。
 - **情感弧线位置**：合谋成立章：供词=婚礼的等价物（"now you know what I am"）；秘密的交接让两人成为共犯——关系的根基从"被看见"升级为"同罪"。
 - **Tropes 兑现/反转**：兑现"身世揭秘"装置；反转忏悔对象——不是神父是洗尸女；题记格言（狼没有不死的）恰是他供词的扉页。
 - **人物弧线**：Gaspard：从删证到自供、从独行到"我们"；Agnès：从知情者到同谋、从被瞒者到"端着满器皿的人"；父亲案：十二岁的原点彻底曝光。
@@ -63,7 +63,7 @@ modified: "2026-11-29"
 
 > **原句 9:** "I mean to trap the biggest wolf in this country, kill it, and hang it on your church wall as the Beast, slain. It will be a lie. It will also end this, the fear, the count, the rope they're plaiting for me, all of it, the way the truth never will. And I can't set that trap one-handed, and I won't have your help under false colours. So now you know what I am."
 **中文理解**：他打算陷住这个国里最大的一头狼，杀了，作为"已诛的 Beast"挂上她的教堂墙。那会是一个谎。它也会终结这一切——恐惧、账目、他们正在为他编的绳索，全部，用真话永远做不到的方式。而且他没法单手设那个陷阱，也不会要她在假名号下的帮手。所以，如今她知道了他是什么。
-**关键词**：fraud / rope / colours
+**关键词**：lie / rope / colours
 **为什么这样写**：方案的资产负债表（谎/终结/绳索）——"the way the truth never will"承认真话的无力：诚实在这个村子是滞销品；"false colours"是雇佣的诚实条款。
 **读者视角提示**："So now you know what I am"——婚姻式的底牌亮出：他把选择权整个移交给她；本章标题 Confession 的法律效力由她的回应完成。
 
