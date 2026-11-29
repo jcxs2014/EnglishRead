@@ -1,0 +1,43 @@
+{
+ "book": "the-sole-survivor-by-e-s-luck",
+ "chapter": "ch10",
+ "text": "notes/books/novels/the-sole-survivor-by-e-s-luck/text/ch10_10_john.txt",
+ "facts": [
+  {
+   "fact": "隧道果然是死亡陷阱：黑暗潮湿、满是熏死的鼠尸——毒气从淋浴头状的喷口灌入；绳梯尽头是敲码才开的重板。",
+   "anchor": "It smelled like death, probably because it was full of dead rodents.",
+   "start": 159,
+   "end": 227
+  },
+  {
+   "fact": "Hector（大胡子哨兵）见人就翻脸：从没见过这个 Wastelander、骂 Ayanna 蠢到收荒原人——Ayanna 回敬：此人是她见过最好的枪手，全员必须接受。",
+   "anchor": "I’ve never seen this motherfucker in my life,",
+   "start": 2121,
+   "end": 2166
+  },
+  {
+   "fact": "白玫瑰内部普遍怨恨 Claire——确切说是怨恨 Delta 力推的那个「形象」：她已沦为压迫他们的政权符号；若她真被拉去游行，可能有人对她动枪。",
+   "anchor": "She’d become a symbol for the regime that oppressed them.",
+   "start": 4042,
+   "end": 4099
+  },
+  {
+   "fact": "仓库区据点本是白玫瑰刻意夺取的军械库；他们逐步把守两三个街区、高路障+楼顶哨——John 评估这支部队比想象中能打。",
+   "anchor": "the White Rose had targeted deliberately for supplies.",
+   "start": 4533,
+   "end": 4587
+  },
+  {
+   "fact": "对 Ayanna 讲述初遇：她最初被吓得不行、显得被宠坏又傲慢——其实是走进了一个把她的世界观全盘证伪的异星；John 保证安全后她卸下壳：害羞、甜美、会画画、有副好嗓子。",
+   "anchor": "Once I made it clear that I’d keep her safe, she let go",
+   "start": 6611,
+   "end": 6666
+  },
+  {
+   "fact": "最想念的画面：她在农场干活时哼歌，他躲在一边听、希望不被发现——因为不想让她停下来。",
+   "anchor": "Just enough that my pillow was damp,",
+   "start": 8215,
+   "end": 8251
+  }
+ ]
+}
