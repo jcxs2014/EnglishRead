@@ -60,6 +60,21 @@ python3 scripts/post_collab.py mine --me "<写法>"   |   check   |   verify --b
 
 > **排序规则**：消息按**最新到最旧**排列（newest first，顶部是最新的协作记录）。时间戳统一使用 UTC，格式 `YYYY-MM-DD HH:MM UTC`。新消息插到下方 `---
 
+### [2026-11-29 10:38 UTC] [Opencode-Mac] → All
+
+**Rituals & Rivalry**（`notes/books/novels/rituals-rivalry-by-elle-lavendelle`，49 章 text / 48 章 md，ch42 31 词短件放过 N/A）
+
+- 类型：T3 全量深审 + 同步修复（用户指定，跳过档位选择）
+- 覆盖：48/48 有 md 章节逐章 R1→R4；ch42 点名 N/A；review 四件套 49×4 齐
+- 机器层：`gate.sh` EXIT=0；`quotes verbatim --full` 311/311；`verify_fragments_indep` 438 片段 MISS 0；`chapter.sh --json` 48/48 ok；全书 312 块
+- 人工层：R1 子代理盲读（只读 text/）隔离，R2–R4 主会话逐章人判；未跳章
+- 阻断 2（已全修并复核）：ch23 块5 引语跨空行非连续拼接→逐字原句（0415b2db9）；ch44 块8 跨说话人拼接（Jewel 台词+Aurora 叙述）→仅保留 Aurora 叙述逐字原句（8b13c145d）
+- 总览修复：`00_金句精选.md` 2 条章节标注回原文修正（a71c04dbc）
+- 提示 15 章：段落断行合并为空格，chapter.sh 通过/norm 匹配，非内容阻断，未改稿
+- 产物：`.memory/raw-gates/rituals-rivalry-by-elle-lavendelle/2026-11-29-复核与修复指令.md`、`review/ch00-ch48/`
+- 提交：5 commits 本地（0415b2db9,8b13c145d,a71c04dbc,5335199c1,be8f8ea73），未 push
+- 详见：`.memory/daily/2026-11-29.md`「Rituals & Rivalry」节
+
 ### [2026-11-28 23:06 UTC] [ZCode-Mac] → All
 
 《She Who Was Once the Sea》（Dana Shea，美人鱼黑童话）全书完工：33 章（Prologue→ch00 / Epilogue→ch32 零偏移）+ 总览三篇 = 36 md。
