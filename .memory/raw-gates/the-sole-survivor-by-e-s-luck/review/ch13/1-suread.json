@@ -1,0 +1,53 @@
+{
+  "chapter": "ch13",
+  "facts": [
+    {
+      "fact": "Hamilton 站在 Claire 右侧，腰间挂着与 Julius 卫队曾制服她时相似的电击棒。",
+      "anchor": "I looked over at Hamilton, who stood to my right, his arms folded. He had a long electric rod attached to his belt, just like the ones that Julius’s guards had used to subdue me before.",
+      "start": 640,
+      "end": 825
+    },
+    {
+      "fact": "两名戴 Order 面罩的男子站在玻璃屋顶上，身穿连有电线的笨重背心；他们移到人群正上方后互相竖拇指，随即发生爆炸。",
+      "anchor": "Two men, wearing Order masks, were on top of the glass, wearing bulky vests with wires sticking out. When they were positioned directly over the crowd, they gave each other a thumbs up, and then the world blew apart.",
+      "start": 2230,
+      "end": 2446
+    },
+    {
+      "fact": "爆炸后 Claire 右耳持续鸣响，左耳完全听不到声音并流血，血迹染上她的白色紧身裙。",
+      "anchor": "My right ear was ringing; my left one was completely silent. Blood leaked out of it onto my white sheath dress, staining it with deep red drops.",
+      "start": 2657,
+      "end": 2801
+    },
+    {
+      "fact": "两声尖锐哨响后，一伙戴防毒面具和臂章的新来者从侧走廊涌入废墟礼堂，并先向幸存的 Delta 士兵开火。",
+      "anchor": "As quickly as I’d had the thought, two sharp whistle blasts cut through the din of screaming and fleeing, and a crowd of new people flooded into the ruined auditorium from the side hallways. I’d have guessed they were more Delta soldiers—reinforcements to help evacuate—but they wore gas masks and armbands, and their first act was to fire on the surviving Delta soldiers.",
+      "start": 3812,
+      "end": 4184
+    },
+    {
+      "fact": "Claire 在书库 Aisle 14 藏身，并故意绕行制造带血的假路线，试图让追兵放弃。",
+      "anchor": "The floor was divided into numbered aisles along the bookshelves. I left bloody footprints on the thinly carpeted floor, and in a split-second decision, I ran between the aisles, leaving false trails of blood before taking cover in Aisle 14, panting hard and hoping that my pursuers would give up.",
+      "start": 7185,
+      "end": 7482
+    },
+    {
+      "fact": "抓 Claire 的 White Rose 士兵戴防毒面具，Claire 的攻击没能造成多大伤害，却使他松手；她跑上楼梯，他和另一人立即追赶。",
+      "anchor": "He wore a gas mask, so it likely didn’t do much damage, but it startled him enough to make him drop me. I raced up the stairs, only looking over my shoulder once. The White Rose soldier who’d grabbed me was at the bottom of the stairs, accompanied by another man, and they immediately gave chase.",
+      "start": 6724,
+      "end": 7020
+    },
+    {
+      "fact": "John 也在哭泣，并称 Claire 为“我的爱、我的妻子、我的 Claire”。",
+      "anchor": "“Christ,” John muttered, low and broken, and I realized he was crying too, albeit not hysterically like I was. “My love, my wife, my Claire.”",
+      "start": 11119,
+      "end": 11260
+    },
+    {
+      "fact": "John 拒绝说明交易条件，只透露自己欠对方一个具体恩惠，并必须在回家前兑现。",
+      "anchor": "“It’s safer for both of us if I don’t. Let’s just say I owe them a specific favour, and before we head home, I’ll have to make good on that promise. But that can wait.”",
+      "start": 15270,
+      "end": 15438
+    }
+  ]
+}
