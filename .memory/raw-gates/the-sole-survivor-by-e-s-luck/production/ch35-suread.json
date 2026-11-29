@@ -1,0 +1,55 @@
+{
+ "book": "the-sole-survivor-by-e-s-luck",
+ "chapter": "ch35",
+ "text": "notes/books/novels/the-sole-survivor-by-e-s-luck/text/ch35_35_claire.txt",
+ "facts": [
+  {
+   "fact": "晨光中 Claire 醒来：烧退、手被 John 握着；他憔悴苍白、睫毛投在颊上——她第一次想反过来保护他。",
+   "anchor": "Your fever’s broken,",
+   "start": 1893,
+   "end": 1913
+  },
+  {
+   "fact": "John 确认退烧，吻她；Leo 复检后说肺排液良好，但胸管还需几天（无机械吸引只能等）。",
+   "anchor": "The fever’s broken, and your lung is draining nicely,",
+   "start": 3683,
+   "end": 3736
+  },
+  {
+   "fact": "John 与 Leo 的医者尊严冲突：他受不了对方把荒原人当 quacks——「I know how to change a dressing」。",
+   "anchor": "Without mechanical suction, it takes time.",
+   "start": 4165,
+   "end": 4207
+  },
+  {
+   "fact": "喂食冲突：Claire 痛得拿不起勺，John 的手也在抖；他坦白「Let me be useful for a change」——她交出碗。",
+   "anchor": "Let me be useful for a change.",
+   "start": 6952,
+   "end": 6982
+  },
+  {
+   "fact": "John 一勺勺喂汤：缓慢、仔细、带怒气的温柔；Claire 从尴尬到承认「I’m starving」。",
+   "anchor": "I had a dream,",
+   "start": 7802,
+   "end": 7816
+  },
+  {
+   "fact": "她讲亡父梦： grief + closure；John 说真相不是白费——「they deserved to know anyway」，Jim J 在逃不能抹掉她的勇敢。",
+   "anchor": "Not for nothing, baby,",
+   "start": 8202,
+   "end": 8224
+  },
+  {
+   "fact": "她问梦是否真实；John 的答案：你觉得真就够——世界有无法解释的事，不理解不等于不存在。",
+   "anchor": "It didn’t feel like a dream,",
+   "start": 8626,
+   "end": 8654
+  },
+  {
+   "fact": "John 的安慰：父亲活在你做的事与爱人的方式里——「you don’t have to do anything more to honour him」。",
+   "anchor": "Your father lives in you, sweetheart,",
+   "start": 9285,
+   "end": 9322
+  }
+ ]
+}
