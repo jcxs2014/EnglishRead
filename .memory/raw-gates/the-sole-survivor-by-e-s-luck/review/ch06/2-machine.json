@@ -1,0 +1,524 @@
+{
+  "chapter": 6,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/the-sole-survivor-by-e-s-luck/ch06 the white rose.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/the-sole-survivor-by-e-s-luck/text/ch06_6_john.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "A day after spotting the explosions inside the Delta, I was back in the woods, scouting the outer perimeter of the massi",
+          "ok": true,
+          "pos": 19
+        },
+        {
+          "text": "I’d left Kimmy back at the camp again because someone had to stay with the horses, and I couldn’t handle just sitting ar",
+          "ok": true,
+          "pos": 252
+        }
+      ],
+      "words": 66
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "Not sure how they’re getting around, but we’re to shoot them on sight, just like Wastelanders. Look out for their armban",
+          "ok": true,
+          "pos": 1390
+        }
+      ],
+      "words": 42
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "It was hard to see, but there was a small squad of men—maybe six or seven—on the ground, with one guy at the front addre",
+          "ok": true,
+          "pos": 1733
+        },
+        {
+          "text": "they were all on our teams once, sir",
+          "ok": true,
+          "pos": 1924
+        },
+        {
+          "text": "“No,” the first man cut in coldly",
+          "ok": true,
+          "pos": 1988
+        }
+      ],
+      "words": 48
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "Without giving it much thought, I lined him up in the crosshairs as he grabbed her by her ponytail and dragged her out o",
+          "ok": true,
+          "pos": 5103
+        },
+        {
+          "text": "Everything inside me went quiet",
+          "ok": true,
+          "pos": 5436
+        },
+        {
+          "text": "On the exhale, I squeezed the trigger",
+          "ok": true,
+          "pos": 5590
+        }
+      ],
+      "words": 40
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "They sat together on the grass, and I realized they were eating together, unaware that a bunch of soldiers were watching",
+          "ok": true,
+          "pos": 4173
+        },
+        {
+          "text": "A few seconds later, gunshots erupted, and the soldiers advanced on the group. An ambush",
+          "ok": true,
+          "pos": 4386
+        }
+      ],
+      "words": 38
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "The girl shot up from the ground, looking around with wide, terrified eyes. Thankfully, she recovered fast and dove back",
+          "ok": true,
+          "pos": 5710
+        }
+      ],
+      "words": 31
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "Two left, and the other group had gained the upper hand. Within the next couple minutes, they’d taken down the remaining",
+          "ok": true,
+          "pos": 6237
+        }
+      ],
+      "words": 54
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "Showing myself was a risk that normally, I wouldn’t be dumb enough to take. But these people might know something that c",
+          "ok": true,
+          "pos": 7229
+        }
+      ],
+      "words": 30
+    },
+    {
+      "block": "原句9",
+      "no": 9,
+      "segments": [
+        {
+          "text": "“We used to be part of the Delta military—most of us, anyway. Some are civilian recruits. When the Sire came and took ov",
+          "ok": true,
+          "pos": 9782
+        }
+      ],
+      "words": 36
+    },
+    {
+      "block": "原句10",
+      "no": 10,
+      "segments": [
+        {
+          "text": "“We’ve barricaded ourselves in the warehouse district,” she said. “We execute controlled bombings and sabotage whatever ",
+          "ok": true,
+          "pos": 10655
+        }
+      ],
+      "words": 42
+    },
+    {
+      "block": "原句11",
+      "no": 11,
+      "segments": [
+        {
+          "text": "“I’m looking for someone,” I said, keeping my voice level. “Someone the Delta military abducted a couple weeks ago. I be",
+          "ok": true,
+          "pos": 11320
+        },
+        {
+          "text": "and somehow, I need to get her out.”",
+          "ok": true,
+          "pos": 11467
+        }
+      ],
+      "words": 32
+    },
+    {
+      "block": "原句12",
+      "no": 12,
+      "segments": [
+        {
+          "text": "“Her name’s Claire,” Kimmy piped up",
+          "ok": true,
+          "pos": 17680
+        },
+        {
+          "text": "“We know they have her,” I continued, my tone darkening, “because Delta soldiers attacked us and stole her away when she",
+          "ok": true,
+          "pos": 17861
+        }
+      ],
+      "words": 37
+    },
+    {
+      "block": "原句13",
+      "no": 13,
+      "segments": [
+        {
+          "text": "Ayanna and Gizzi exchanged a look, as though they couldn’t believe what I was asking. “I’ll be damned,” Gizzi said with ",
+          "ok": true,
+          "pos": 18281
+        }
+      ],
+      "words": 33
+    },
+    {
+      "block": "原句14",
+      "no": 14,
+      "segments": [
+        {
+          "text": "Her red hair was swept up into a fancy updo that I’d never seen on her before, and she wore a long, flowing gown that I ",
+          "ok": true,
+          "pos": 19301
+        }
+      ],
+      "words": 68
+    },
+    {
+      "block": "原句15",
+      "no": 15,
+      "segments": [
+        {
+          "text": "Kimmy dropped a hand on my wrist and squeezed, silently begging me to hold it together. “It’s not getting inside that’s ",
+          "ok": true,
+          "pos": 20379
+        }
+      ],
+      "words": 43
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 34,
+        "关键词": 0,
+        "为什么这样写": 38,
+        "读者视角提示": 21
+      },
+      "cjk_ratio": {
+        "中文理解": 0.64,
+        "关键词": 0.0,
+        "为什么这样写": 0.76,
+        "读者视角提示": 0.91
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 44,
+        "关键词": 0,
+        "为什么这样写": 61,
+        "读者视角提示": 27
+      },
+      "cjk_ratio": {
+        "中文理解": 0.66,
+        "关键词": 0.0,
+        "为什么这样写": 0.7,
+        "读者视角提示": 0.79
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 41,
+        "关键词": 0,
+        "为什么这样写": 30,
+        "读者视角提示": 34
+      },
+      "cjk_ratio": {
+        "中文理解": 0.84,
+        "关键词": 0.0,
+        "为什么这样写": 0.52,
+        "读者视角提示": 0.85
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 33,
+        "关键词": 0,
+        "为什么这样写": 26,
+        "读者视角提示": 19
+      },
+      "cjk_ratio": {
+        "中文理解": 0.73,
+        "关键词": 0.0,
+        "为什么这样写": 0.45,
+        "读者视角提示": 0.61
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 42,
+        "关键词": 0,
+        "为什么这样写": 32,
+        "读者视角提示": 26
+      },
+      "cjk_ratio": {
+        "中文理解": 0.79,
+        "关键词": 0.0,
+        "为什么这样写": 0.7,
+        "读者视角提示": 0.7
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 38,
+        "关键词": 0,
+        "为什么这样写": 31,
+        "读者视角提示": 38
+      },
+      "cjk_ratio": {
+        "中文理解": 0.81,
+        "关键词": 0.0,
+        "为什么这样写": 0.78,
+        "读者视角提示": 0.83
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 38,
+        "关键词": 0,
+        "为什么这样写": 34,
+        "读者视角提示": 23
+      },
+      "cjk_ratio": {
+        "中文理解": 0.83,
+        "关键词": 0.0,
+        "为什么这样写": 0.81,
+        "读者视角提示": 0.92
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 35,
+        "关键词": 0,
+        "为什么这样写": 49,
+        "读者视角提示": 30
+      },
+      "cjk_ratio": {
+        "中文理解": 0.81,
+        "关键词": 0.0,
+        "为什么这样写": 0.69,
+        "读者视角提示": 0.81
+      }
+    },
+    {
+      "block": "原句9",
+      "cjk": {
+        "中文理解": 30,
+        "关键词": 0,
+        "为什么这样写": 34,
+        "读者视角提示": 23
+      },
+      "cjk_ratio": {
+        "中文理解": 0.57,
+        "关键词": 0.0,
+        "为什么这样写": 0.63,
+        "读者视角提示": 0.61
+      }
+    },
+    {
+      "block": "原句10",
+      "cjk": {
+        "中文理解": 38,
+        "关键词": 0,
+        "为什么这样写": 31,
+        "读者视角提示": 27
+      },
+      "cjk_ratio": {
+        "中文理解": 0.78,
+        "关键词": 0.0,
+        "为什么这样写": 0.46,
+        "读者视角提示": 0.68
+      }
+    },
+    {
+      "block": "原句11",
+      "cjk": {
+        "中文理解": 34,
+        "关键词": 0,
+        "为什么这样写": 29,
+        "读者视角提示": 29
+      },
+      "cjk_ratio": {
+        "中文理解": 0.62,
+        "关键词": 0.0,
+        "为什么这样写": 0.41,
+        "读者视角提示": 0.58
+      }
+    },
+    {
+      "block": "原句12",
+      "cjk": {
+        "中文理解": 23,
+        "关键词": 0,
+        "为什么这样写": 43,
+        "读者视角提示": 21
+      },
+      "cjk_ratio": {
+        "中文理解": 0.49,
+        "关键词": 0.0,
+        "为什么这样写": 0.91,
+        "读者视角提示": 0.68
+      }
+    },
+    {
+      "block": "原句13",
+      "cjk": {
+        "中文理解": 28,
+        "关键词": 0,
+        "为什么这样写": 33,
+        "读者视角提示": 31
+      },
+      "cjk_ratio": {
+        "中文理解": 0.51,
+        "关键词": 0.0,
+        "为什么这样写": 0.59,
+        "读者视角提示": 0.56
+      }
+    },
+    {
+      "block": "原句14",
+      "cjk": {
+        "中文理解": 41,
+        "关键词": 0,
+        "为什么这样写": 46,
+        "读者视角提示": 33
+      },
+      "cjk_ratio": {
+        "中文理解": 0.76,
+        "关键词": 0.0,
+        "为什么这样写": 0.61,
+        "读者视角提示": 0.79
+      }
+    },
+    {
+      "block": "原句15",
+      "cjk": {
+        "中文理解": 32,
+        "关键词": 0,
+        "为什么这样写": 29,
+        "读者视角提示": 28
+      },
+      "cjk_ratio": {
+        "中文理解": 0.65,
+        "关键词": 0.0,
+        "为什么这样写": 0.62,
+        "读者视角提示": 0.85
+      }
+    }
+  ],
+  "form": {
+    "h1": "06. Chapter 6",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 15,
+    "block_median": 10,
+    "block_range": [
+      6,
+      15
+    ],
+    "profile": "novels",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 15,
+    "quote_long": 0,
+    "segments": 23,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 3794,
+    "block_target": [
+      7,
+      12
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 38 章中位 10、最高 15（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}
