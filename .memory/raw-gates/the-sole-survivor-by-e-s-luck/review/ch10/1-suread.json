@@ -1,0 +1,47 @@
+{
+  "chapter": "ch10",
+  "facts": [
+    {
+      "fact": "约翰进入的隧道黑暗、潮湿、低矮且充满死鼠气味；他猜测当局曾向隧道释放毒气。",
+      "anchor": "The tunnel was every bit as shitty as I imagined: dark, damp, and so short that I had to bend down to avoid hitting my head. It smelled like death, probably because it was full of dead rodents. I could only guess that when they gassed the tunnels, the poor mice paid the price.",
+      "start": 34,
+      "end": 311
+    },
+    {
+      "fact": "阿雅娜用枪按固定节奏敲击活板门顶盖；守门的白玫瑰士兵认出她后放下枪并拉她上来。",
+      "anchor": "Sure enough, when she reached the top, Ayanna banged loudly against the cover with her gun in an obvious pattern. A few seconds later, the cover shifted, and a big, bearded White Rose soldier appeared, aiming his gun down the chute. When he saw Ayanna, though, he immediately lowered it and offered her a hand to help her up.",
+      "start": 1187,
+      "end": 1512
+    },
+    {
+      "fact": "阿雅娜向守卫强调约翰是荒原人，却是她见过最出色的射手，要求所有人立即接纳他。",
+      "anchor": "“For your information,” Ayanna shot back, “this Wastelander is the best shot I’ve ever seen in my life, bar none. He’s going to be key to future operations, so I expect you and everyone else to get on board, right fucking now.”",
+      "start": 2310,
+      "end": 2537
+    },
+    {
+      "fact": "阿雅娜没有向白玫瑰公开约翰与克莱尔的关系，因为许多成员厌恶德尔塔为克莱尔塑造的形象，并把她视作政权的象征。",
+      "anchor": "I didn’t exactly blame them. As far as they knew, I was a random guy that had no obvious stake in their cause. Ayanna hadn’t thought it was a good idea to tell everyone about my connection to Claire because many of the White Rose rebels had a lot of resentment toward her…or, more accurately, the image of her that the Delta had been pushing so hard. She’d become a symbol for the regime that oppressed them.",
+      "start": 3691,
+      "end": 4099
+    },
+    {
+      "fact": "约翰说，克莱尔起初显得娇惯傲慢；在他明确会保护她后，她才显露羞怯、温柔、有艺术天分且歌声美丽的一面。",
+      "anchor": "I shook my head. “Not important. At first, she just struck me as spoiled and arrogant. Eventually, though, I realized it was like she’d walked into an alien world where everything she’d ever been taught was fake, and she was clinging to that old world because it was all she knew. Once I made it clear that I’d keep her safe, she let go…and I saw her true self. Shy and sweet and artistic, with a beautiful singing voice. Someone with such a big heart, who desperately needed someone to love her properly, without strings attached.”",
+      "start": 6330,
+      "end": 6862
+    },
+    {
+      "fact": "失去克莱尔后，约翰在睡袋里感到孤独，觉得妻子与妹妹比以往更遥远，但仍决心次日继续行动。",
+      "anchor": "Lying in my sleeping bag more than an hour later, I felt something that’d only become familiar after losing Claire: loneliness. I’d never been lonely in my life. I’d always had Kimmy, and in the Valley, I’d always been surrounded by my people. Then, I met Claire, and I’d never been less lonely than when I was with her. I never felt like I was missing something before I met her, yet somehow, she made me feel fuller, more whole. She completed a part of me that I hadn’t even known existed.\n\n\nNothing scared the shit out of me like the thought of never seeing her again. Never touching her, holding her, feeling her lips on mine. I did my best to never think about it, but now, with my wife and my sister feeling farther away than they ever had, I let my heart break just a little. Not enough to stop me from getting up tomorrow and doing what I had to. Not enough to make me forget all the work ahead. Just enough that my pillow was damp, and it felt like nothing else mattered for a while.",
+      "start": 7311,
+      "end": 8303
+    },
+    {
+      "fact": "黎明到来后，约翰洗脸并开始第一次屋顶瞭望。",
+      "anchor": "But dawn came eventually, like it always did. I splashed some water on my face and took my first lookout shift on the rooftop.",
+      "start": 8306,
+      "end": 8432
+    }
+  ]
+}
