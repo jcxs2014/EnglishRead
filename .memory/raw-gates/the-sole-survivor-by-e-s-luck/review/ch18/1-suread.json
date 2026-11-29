@@ -1,0 +1,53 @@
+{
+  "chapter": "ch18",
+  "facts": [
+    {
+      "fact": "图书馆袭击后，除星期五外每日实行更严宵禁；居民须晚八点前入内，工作豁免除外。",
+      "anchor": "The streets were empty because since the attack on the library, a stricter curfew had been enforced on every day except Fridays. Now, all residents had to be inside before eight in the evening unless they had work-related exemptions.",
+      "start": 456,
+      "end": 689
+    },
+    {
+      "fact": "Claire 决定实施医院里与 Hamilton 有关的念头，并锁定 Pyramid 电梯里的 Military Archives，认为父亲死亡真相可能揭示这里最黑暗的秘密。",
+      "anchor": "I knew now that I had to turn the idea I’d had in the hospital with Hamilton into action. Something in me felt certain that finding the truth about my father’s death was the key to learning the worst secrets of this awful place, and there was one location that I thought might have the answers I sought: the Military Archives level I’d seen in the Pyramid’s elevator. After that, with any luck, I could find a way to go home with my husband and never think about it again.",
+      "start": 3688,
+      "end": 4160
+    },
+    {
+      "fact": "Omega 项目先筛选基因并营造条件；人工子宫中的胎儿都无法存活，于是改为植入活体宿主。",
+      "anchor": "Genes were carefully selected, and ideal conditions created. We tried initially with artificial wombs, but none of the fetuses made it to viability, so we experimented with implantation into a living host.",
+      "start": 9612,
+      "end": 9817
+    },
+    {
+      "fact": "项目目标是造出更强、更快、更敏捷且较少受复杂思考拖累的士兵，并缩短成长期；Fall 后十年内已得到理论可用的成年男女。",
+      "anchor": "“The ultimate goal was to create a better soldier—stronger, faster, more agile, and less bogged down by complex thought,” Julius said with a wistful sigh, like he was recalling an old lover with fondness. “Also, to shorten the lengthy time it takes a human being to grow up. In just a decade after the Fall, we had fully-grown men and women, theoretically ready to become the soldiers we intended.",
+      "start": 9910,
+      "end": 10307
+    },
+    {
+      "fact": "由于实验失败且无处关押，Julius 一方最终把培育出的“标本”释放到 Wasteland。",
+      "anchor": "It’s difficult to pinpoint the exact cause when there are so many factors. But ultimately, we deemed the project a failure. With no place to keep the specimens, we ultimately decided to release them into the Wasteland.",
+      "start": 10740,
+      "end": 10958
+    },
+    {
+      "fact": "Claire 认定他们制造并释放了针对 Wasteland 居民的生物武器，并从 Julius 冷酷的神情看出他毫无悔意、不把对方当人。",
+      "anchor": "They’d created a bioweapon of their own and unleashed it on the poor people left behind in the world they’d helped ruin. And the cold look in Julius’s eyes told me he regretted nothing, that he didn’t even see the Wastelanders he’d targeted as human beings.",
+      "start": 11789,
+      "end": 12046
+    },
+    {
+      "fact": "纸条指示收信人去 The Onyx，坐在吧台点 Immortal’s Eye，并等待所需答案。",
+      "anchor": "Go to The Onyx. Sit at the bar and order the Immortal’s Eye.\n\n\nWait for the answer you need.",
+      "start": 17331,
+      "end": 17423
+    },
+    {
+      "fact": "Claire 双手发抖地反复读信，并认出署名 H 只能是 Holly。",
+      "anchor": "My hands shook as I reread it, over and over. I knew the handwriting, and there was only one person H could possibly be.\n\n\nHolly.",
+      "start": 17430,
+      "end": 17559
+    }
+  ]
+}
