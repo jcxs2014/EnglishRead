@@ -1,0 +1,11 @@
+=== 素读清单：the-sole-survivor-by-e-s-luck ch05（text 30533 字符）===
+  ✅ [  3265:  3359] Julius 自称 the Sire，允许她直呼其名；他是 Omega Corporation 的创始人  ←「I am called the Sire. You, h…」
+  ✅ [  7458:  7561] Julius 展示全知档案：父母 Brandon 与 Meredith Ainsley、父亲在她十三岁时  ←「I know your parents are Bran…」
+  ✅ [  8847:  9016] Asha 的私自无线电呼叫让他们去搜她的追踪信标；山谷里她不在侦测范围，蜜月旅行让她重新入网——朋友的背  ←「But it prompted us to search…」
+  ✅ [ 16819: 16944] 「唯一的幸存者」是精心伪造的：用 crafted footage 造出 Claire Ainsley 的  ←「Using crafted footage, we cr…」
+  ✅ [ 14901: 15013] Jim J 对她的执念源于她活了下来；他相信她体内有他想收割的非凡力量——His Vessel；Orde  ←「You escaped him, and now he …」
+  ✅ [ 15684: 15773] Julius 的 Delta 铁腕：宵禁、禁止三人以上集会、市长与官员被行刑队公开处决；三分之一的军队哗  ←「The compounds are the creati…」
+  ✅ [ 19851: 19918] Julius 拿父亲之死当筹码（Major-General Ainsley 的死因），她拒绝做傀儡——「  ←「had the Mayor and his offici…」
+  ✅ [ 20204: 20284] White Room 待了约两周（「据我所知是撑得最久的」）；出来后被安置在被处决市长的旧宅——她决定先  ←「They formed a rogue militia …」
+
+已写入 .memory/raw-gates/the-sole-survivor-by-e-s-luck/production/ch05-suread.json

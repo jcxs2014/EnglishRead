@@ -1,0 +1,13 @@
+=== 素读清单：the-sole-survivor-by-e-s-luck ch33（text 15896 字符）===
+  ✅ [   405:   499] Ashburn 医务室干净得与荒废村庄格格不入——Leo 的工具、药品架与消毒环境给了 John 第一点  ←「the infirmary was scrubbed c…」
+  ✅ [  1020:  1055] 手术分工：Leo 下令除 John/Kimmy 外清场；吗啡止痛但保留意识——Kimmy 插胸管，Joh  ←「Everyone out except Kimmy an…」
+  ✅ [  1965:  2006] 开胸插管：切口、止血、clamp、胸腔 breach 的 pop、血与积液滴入桶——John 几乎呕吐但  ←「The morphine may induce part…」
+  ✅ [  3855:  3912] 术后高烧不退、抗生素加量无效；Claire 问「I’m not getting better, am I  ←「You’ll hear a small pop when…」
+  ✅ [ 12613: 12640] John 揪住 Leo 衣领威胁——医生提出物理降温：boiled water bath（不用有菌湖水）  ←「We’ve bought her some time.…」
+  ✅ [  7277:  7306] 入浴后 Claire 把水当酸、呕吐、delirious 到认不出人；John 用 outrider 训  ←「I’m…not getting better, am I…」
+  ✅ [  8545:  8571] 她认出他：「John」——即使高热迷糊，她知道他的触碰；体温降了几度——「We’ve bought he  ←「A bath might do the trick.…」
+  ✅ [ 11828: 11882] 恢复仍需 24–48 小时（或几小时）；John 不肯让旁人碰她，Kimmy 扶她回床并安置胸管桶。  ←「Even through the haze of her…」
+  ✅ [ 13023: 13063] Kimmy 与 Asha 的旧情复盘：Asha 问病情被 Kimmy 骂走；John 判断 Asha 从  ←「24 to 48 hours is the typica…」
+  ✅ [ 14382: 14410] 章末：Kimmy 去拿食物，John 握住 Claire 的手——「It was going to be  ←「She’s the reason we’re here.…」
+
+已写入 .memory/raw-gates/the-sole-survivor-by-e-s-luck/production/ch33-suread.json

@@ -1,0 +1,11 @@
+=== 素读清单：the-sole-survivor-by-e-s-luck ch13（text 16897 字符）===
+  ✅ [  1203:  1247] Hamilton 腰间新挂电击棒（两档，高档可致心脏骤停）；两人自此生隙——她 sarcastic 回敬  ←「it’s also capable of stoppin…」
+  ✅ [  2286:  2330] 演讲开始麦克风失灵——Jim J 的声音先响起；玻璃屋顶上两名戴 Order 面具的男人穿炸弹背心、互竖  ←「wearing bulky vests with wir…」
+  ✅ [  4086:  4184] 她左耳失聪出血（血染白色连衣裙），双脚被玻璃割得稀烂；主出口被尸体与残骸堵死。  ←「they wore gas masks and armb…」
+  ✅ [  4901:  4970] 白玫瑰两声哨音涌入、向残余 Delta 士兵开火；Hamilton 扑倒掩护她；她说服他回去支援——「他  ←「If they wipe out everyone, y…」
+  ✅ [  7364:  7426] 她逃进书库：血脚印做假踪、躲进 14 号书架通道；追兵嘴脏（useless whore for the   ←「leaving false trails of bloo…」
+  ✅ [  7768:  7776] 追她的男人喊「I’ll kill you!」却突然中枪倒地——另一名白玫瑰枪手朝她跑来；她误当敌人逃进无  ←「she is.”…」
+  ✅ [  9058:  9073] 撕面罩——是 John：唇吻认出彼此；「Christ…My love, my wife, my Clai  ←「He’d been shot.…」
+  ✅ [ 10505: 10553] 疑问与阴云：他与白玫瑰做了交易（隧道入城）；追杀她本不该发生——「上面下的令不许伤你」「谁的命令？」「我  ←「Because I’d kissed them a th…」
+
+已写入 .memory/raw-gates/the-sole-survivor-by-e-s-luck/production/ch13-suread.json

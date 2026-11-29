@@ -15,66 +15,66 @@ modified: "2026-11-29"
 
 ## 精读
 
-> **原句 1:** "Morning sun illuminated the cabin when I finally opened my eyes. I lay on my back in a single bed, tucked in comfortably under two layers of blankets. The chest tube poked out from under the blankets—painful, but not unbearable at the moment. My right hand was outside the covers, clasped loosely between John's palms. He sat in a chair by my bedside, his upper body hunched over the bed, sound asleep."
+> **原句 1:** "I lay on my back in a single bed, tucked in comfortably under two layers of blankets. The chest tube poked out from under the blankets—painful, but not unbearable at the moment. My right hand was outside the covers, clasped loosely between John’s palms."
 
-**中文理解**：晨光照进木屋，她醒来——胸管仍在，疼痛尚可忍受；John 坐在床边伏着睡，双手松松握着她的右手。
-**关键词**：Morning sun / painful, but not unbearable / clasped loosely between John's palms
-**为什么这样写**：光与手先于诊断出现——她恢复的第一证据不是「烧退了」，而是「他还在」；握手的松紧（loosely）写出守夜者的疲惫。
+**中文理解**：她躺在木屋的床上，胸管仍在，疼痛尚可忍受；John 的双手松松握着她的右手。
+**关键词**：painful, but not unbearable / clasped loosely between John's palms / I lay on
+**为什么这样写**：恢复的第一证据不是诊断，而是交握的手；握手的松紧（loosely）写出守夜者的疲惫，也写出她没有松开的安全感。
 **读者视角提示**：本章从一个睡姿开始，比从一句「她活下来了」更让人安心。
 
-> **原句 2:** ""Your fever's broken," he said in wonder. "Thank Christ." … He leaned over and kissed me, deeply and desperately, like he needed me to survive. Despite the awful pain in my side, I allowed myself to get lost in his lips for a while. It'd been too long since I'd felt them like this.""
+> **原句 2:** "He leaned over and kissed me, deeply and desperately, like he needed me to survive. Despite the awful pain in my side, I allowed myself to get lost in his lips for a while. It’d been too long since I’d felt them like this."
 
 **中文理解**：John 几乎不敢相信烧退了——「Thank Christ」；他深吻她，像靠这个吻确认她还会呼吸。
-**关键词**：in wonder / like he needed me to survive / too long since I'd felt them
+**关键词**：like he needed me to survive / too long since I'd felt them / too long
 **为什么这样写**：确认体温与确认存在合成一个吻——in wonder 的惊奇比喜悦更真；「too long」把生死离别重新换算成触觉距离。
 **读者视角提示**：这一吻不是回到从前，是两个刚从地狱回来的人第一次重新见面。
 
-> **原句 3:** ""The fever's broken, and your lung is draining nicely," Leo said brightly, as though leaking fluid and blood was something that should make me feel accomplished. … "How long until I can have the tube removed?" I asked, sounding crankier than I intended. The corner of John's mouth ticked upward at my tone. … "If all goes well, a couple more days—""
+> **原句 3:** "“The fever’s broken, and your lung is draining nicely,” Leo said brightly, as though leaking fluid and blood was something that should make me feel accomplished. “How long until I can have the tube removed? I asked, sounding crankier than I intended."
 
 **中文理解**：Leo 的临床好消息：烧退、肺排液顺利；她立刻问胸管何时拔——答案是好几天。
-**关键词**：draining nicely / sounding crankier / a couple more days
+**关键词**：draining nicely / sounding crankier / The fever’s broken
 **为什么这样写**：把「排出血与液体」说成 accomplished，医生的明亮语气与病人的肉身经验错位；crankier 的第一个音节标志着她正在回到自己。
 **读者视角提示**：John 嘴角那一下是本章第一缕笑意——她还能暴躁，说明她回来了。
 
-> **原句 4:** ""Afraid not," Leo replied. "Without mechanical suction, it takes time. I can keep giving you morphine until it comes out, but after that, you'll have to tough it out, unfortunately.""
+> **原句 4:** "“Afraid not,” Leo replied. “Without mechanical suction, it takes time. I can keep giving you morphine until it comes out, but after that, you’ll have to tough it out, unfortunately.”"
 
 **中文理解**：Ashburn 没有机械负压吸引，胸管只能靠时间；拔管前可继续给吗啡，之后得硬扛。
 **关键词**：Without mechanical suction / it takes time / tough it out
 **为什么这样写**：现代医学被迫降级为「等」——设备的缺席决定了痛苦的长度； unfortunately 是本章最实在的一个词。
 **读者视角提示**：「等几天」在别处是小事，在这里是每天都要重新谈判的刑罚。
 
-> **原句 5:** ""Claire," he barked, "I've just spent the last few days terrified because my wife was dying and there wasn't a single thing I could do about it. I watched a stranger cut you open in front of me and had to hold you down while you screamed. The least you can do is let me take care of you in the ways that I can. Let me be useful for a change.""
+> **原句 5:** "“Claire,” he barked, “I’ve just spent the last few days terrified because my wife was dying and there wasn’t a single thing I could do about it. I watched a stranger cut you open in front of me and had to hold you down while you screamed."
 
-**中文理解**：喂食争执中 John 爆发：他刚看着妻子濒死、被切开、在自己手里尖叫，什么也做不了——至少现在让她允许自己照料。
-**关键词**：there wasn't a single thing I could do / hold you down while you screamed / Let me be useful
-**为什么这样写**：照料被写成赎罪——他需要「有用」来抵消手术台上的无力； barking 的凶与请求的软形成张力。
+**中文理解**：喂食争执中 John 爆发：他刚看着妻子濒死、被切开、在自己手里尖叫，而自己什么也做不了。
+**关键词**：there wasn't a single thing I could do / hold you down while you screamed / Claire he barked
+**为什么这样写**：照料被写成赎罪——他需要「有用」来抵消手术台上的无力；barking 的凶与请求的软形成张力。
 **读者视角提示**：她交出碗，不是输给他的脾气，是听懂了他的怕。
 
-> **原句 6:** "I leaned back on my pillows and let him feed me in silence. He was slow and deliberate, pausing between each spoonful and watching me carefully. Though it was a little embarrassing, it was also surprisingly tender. I could never doubt that this man loved me in ways that defied reason."
+> **原句 6:** "He was slow and deliberate, pausing between each spoonful and watching me carefully. Though it was a little embarrassing, it was also surprisingly tender. I could never doubt that this man loved me in ways that defied reason."
 
 **中文理解**：他一口口喂汤，缓慢、刻意、盯着她吞咽；她觉得羞耻，却也被这份温柔打动。
 **关键词**：slow and deliberate / pausing between each spoonful / defied reason
 **为什么这样写**：节奏与动作代替情话——喂食的停顿就是他的检查表；「defied reason」把爱写成无法用利害解释的行为。
 **读者视角提示**：这是全章最日常、也最珍贵的场景：没有奇迹，只有一个人肯把汤吹凉。
 
-> **原句 7:** ""I found and told the truth," I said, then added bitterly, "even if Jim J is still out there. Even if it was for nothing in the end." … "Not for nothing, baby," John said kindly, lifting the spoon to my lips. "We may not know how they'll pick up the pieces…but they deserved to know anyway. And Jim J may still be out there…but it doesn't cancel out what you did. You were incredibly brave.""
+> **原句 7:** "“We may not know how they’ll pick up the pieces…but they deserved to know anyway. And Jim J may still be out there…but it doesn’t cancel out what you did. You were incredibly brave.”"
 
-**中文理解**：她仍被 Jim J 在逃折磨：如果真相没有改变结局，是不是白做了？John 回答：人们有权知道，Jim J 活着不能抹掉她的勇敢。
-**关键词**：even if it was for nothing / they deserved to know anyway / doesn't cancel out what you did
-**为什么这样写**：把「意义」从结果论里拆出来—— brave 不依赖胜利来认证；汤匙送到嘴边，安慰与营养同时进行。
-**读者视角提示**：她的赎罪感在这里被第一次松动：她不需要靠摧毁 Jim J 来证明自己做过对的事。
+**中文理解**：她担心即使真相公开、Jim J 仍在逃，努力也可能白费；John 回答，人们有权知道，Jim J 活着不能抹掉她的勇敢。
+**关键词**：they deserved to know anyway / doesn't cancel out what you did / incredibly brave
+**为什么这样写**：把意义从结果论里拆出来——brave 不靠胜利认证；"doesn't cancel out" 直接反驳 "for nothing"。
+**读者视角提示**：她的赎罪感在这里松动：不需要靠摧毁 Jim J 来证明自己做过对的事。
 
-> **原句 8:** ""It didn't feel like a dream," I murmured, and my voice was raw, an open wound. "Do you think…I mean—" … "Do you think it was real?" … He lifted another spoonful to my mouth. "Did it feel real to you?" … I nodded, my throat constricting. … "Then does it matter?" he asked, his amber eyes shining. "There's plenty in this world we can't explain. That doesn't mean it isn't real. It just means we don't understand it yet.""
+> **原句 8:** "I swallowed the broth, thinking of my father’s scent, his voice, the way he moved—in perfect sync with my memory of him. More vivid, even, than those old memories. “It didn’t feel like a dream,” I murmured, and my voice was raw, an open wound."
 
-**中文理解**：她问梦是否真实；John 把问题反推回来：对你而言真不真？世界有太多无法解释的事，无法解释不等于不存在。
-**关键词**：It didn't feel like a dream / Did it feel real to you? / we don't understand it yet
-**为什么这样写**：用提问代替结论——他不替超自然现象定名，只承认体验的真实；「understand it yet」的 yet 给未知留了一扇门。
+**中文理解**：她喝汤时想起父亲的气味、声音与动作，记忆比从前更鲜明；她低声说，这梦真实得像个伤口。
+**关键词**：It didn't feel like a dream / I swallowed the / swallowed the broth
+**为什么这样写**：感官记忆先于语言确认真实；"raw, an open wound" 把梦的清晰度写成会疼的伤口。
 **读者视角提示**：这是 John 的认知姿态：不嘲笑未知，也不假装全知。
 
-> **原句 9:** ""Your father lives in you, sweetheart," he murmured, touching my cheek. "Just like with my grandparents. They live every day in what we do and how we treat the people we love. And after what you did at the Delta…you don't have to do anything more to honour him. You do it just by being you.""
+> **原句 9:** "They live every day in what we do and how we treat the people we love. And after what you did at the Delta…you don’t have to do anything more to honour him. You do it just by being you.”"
 
 **中文理解**：John 把父亲从「待完成的使命」还原为「活在她身上的方式」——像他的祖父母一样，逝者活在人们如何生活、如何爱人里。
-**关键词**：Your father lives in you / how we treat the people we love / just by being you
+**关键词**：how we treat the people we love / just by being you / being you
 **为什么这样写**：哀悼从「证明自己配得上」转向「继续生活」——她不必再冒险来偿还父爱；being you 是对 Bard 天赋最温柔的确认。
 **读者视角提示**：这句话替她卸下了十五年的重担，也为结局的「家」埋下情感定义。
 
@@ -96,7 +96,7 @@ modified: "2026-11-29"
 |---|---|---|
 | hunched | 蜷伏的、弓着背的 | his upper body hunched over the bed, sound asleep. |
 | complexion | 面色、气色 | his complexion was pale and ashen. |
-| drainage | 引流 | your lung is draining nicely, |
+| dressing | 换药、包扎 | “I’ll do it,” John cut in, and when Leo looked ready to object, he growled, “I know how to change a dressing, for fuck’s sake.” |
 | disapproval | 不以为然 | John shook his head in disapproval, |
 | deliberate | 缓慢而专注的 | He was slow and deliberate, pausing between each spoonful |
 

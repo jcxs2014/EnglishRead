@@ -1,0 +1,12 @@
+=== 素读清单：the-sole-survivor-by-e-s-luck ch29（text 12801 字符）===
+  ✅ [  2232:  2323] 仪式布置：临时祭坛+浅金属浴缸+三脚架摄像机——他们要全程拍摄（呼应 Jim J 的「让所有人看着」）。  ←「The water will bleed red, an…」
+  ✅ [  2917:  2976] Alastor 的神学剧透：Prince 将到场、剜出 Vessel 的心——「水会变红，他的 Visi  ←「The Prince has been delayed …」
+  ✅ [  5235:  5288] deadline：Prince 被「街上的圣战」拖住——无线电说尽快到；Albert 打发手下守街，只剩  ←「You’re a fool. Your master w…」
+  ✅ [  7335:  7387] 她的暗号：下巴示意各打一个；撕掉胶布挑衅 Albert（「你的主人不会奖赏你……银行里的临时祭坛配得上   ←「he hadn’t punched me before—…」
+  ✅ [  6528:  6613] Percy 的「拳头」原来是刀——John 中刀后怒气加持，椅子连击至木裂绳断——「He wasn’t   ←「Alastor was holding Claire’s…」
+  ✅ [  8131:  8179] Albert 把她的头按进水里——水面不再冒泡；John 扑倒、扭颈——satisfying pop。  ←「there was a satisfying pop b…」
+  ✅ [  8861:  8915] 她无呼吸无脉搏——Kimmy 的科普在脑内响起：缺氧六分钟脑死亡、四分钟永久损伤；他顶回复位肩膀做 CP  ←「Brain death happens around s…」
+  ✅ [ 10274: 10398] 他的冥界宣言：「我就把她从地狱里拽回来，从魔鬼爪下，还要朝他眼睛啐一口」。  ←「I’d drag her back from hell …」
+  ✅ [ 10450: 10495] 世界上最美的声音：她咳出水来——复活；但她的胸腔有诡异 crackle 声——内伤他治不了；章末一声 e  ←「she coughed, and water shot …」
+
+已写入 .memory/raw-gates/the-sole-survivor-by-e-s-luck/production/ch29-suread.json

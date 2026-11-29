@@ -15,52 +15,52 @@ modified: "2026-11-29"
 
 ## 精读
 
-> **原句 1:** ""He gave it to you?" I asked, unable to help myself. "What a fucking idiot." … To my surprise, he laughed. "Not wrong, Wastelander. But the Sire gives no gifts; he simply forgot that we have eyes everywhere, including among his own soldiers.""
+> **原句 1:** "But the Sire gives no gifts; he simply forgot that we have eyes everywhere, including among his own soldiers.” “Where do you want them, Alastor? another masked man asked him."
 
-**中文理解**：他讥讽网枪来路——「他给的？什么白痴」；Alastor 大笑着纠正：Sire 从不送礼——只是忘了我们无处不有耳目，包括他的士兵里。
-**关键词**：What a fucking idiot / the Sire gives no gifts / eyes everywhere
-**为什么这样写**：敌人的情报体系用一句顺口溜交代——「eyes everywhere」解释了假旗、内线、埋伏的全部来路；John 的骂人反成了对方递话的台阶。
+**中文理解**：Alastor 讥讽网枪的来路，说 Sire 从不送礼，只是忘了 Order 在他的士兵里也布满耳目。
+**关键词**：the Sire gives no gifts / eyes everywhere / the Sire gives
+**为什么这样写**："eyes everywhere" 一句话交代假旗与内线的来路；情报优势被写成组织哲学，而不只是剧情便利。
 **读者视角提示**：这条情报网设定回收了 ch18 门禁故障、ch26 假白玫瑰——作者的棋盘在收线。
 
-> **原句 2:** ""Wait—" I started, but it was too late. The woman yanked the netting off, taking the top layer of Claire's skin with it. Her scream of pain turned my blood to ice, but it was just the beginning. Bit by bit, they tore the net off where it touched our skin, leaving our exposed arms raw and aching, along with the odd clump of hair."
+> **原句 2:** "Her scream of pain turned my blood to ice, but it was just the beginning. Bit by bit, they tore the net off where it touched our skin, leaving our exposed arms raw and aching, along with the odd clump of hair."
 
 **中文理解**：撕网像撕皮——她连皮带肉被扯下第一把，惨叫冻住他的血；一点一点剥完，两人的手臂血肉模糊，头发成撮掉落。
-**关键词**：taking the top layer of Claire's skin / turned my blood to ice / raw and aching
+**关键词**：turned my blood to ice / raw and aching / just the beginning
 **为什么这样写**：网枪的「温和捕获」在拆卸时露出獠牙——武器的 cruelty 延迟到第二段引爆；「just the beginning」的预告让本章的疼痛有了日程表。
 **读者视角提示**：这些伤口是下一章所有「他们怎么受的伤」疑问的答案底稿。
 
-> **原句 3:** ""I love you, too," she said softly. "That's why we get out together, or not at all. If I'm going to die—" I made a sound of protest that she ignored, "—then it'll be at your side.""
+> **原句 3:** "“That’s why we get out together, or not at all. If I’m going to die—” I made a sound of protest that she ignored, “—then it’ll be at your side.”"
 
 **中文理解**：她否决他的单飞方案：一起出去，或者不出去——要死也死在你身边；他的抗议被她直接略过。
 **关键词**：together, or not at all / If I'm going to die / at your side
 **为什么这样写**：婚姻的终极条款在金库里签署——「or not at all」把浪漫写成合同法；破折号里的抗议声是她唯一忽略的东西。
 **读者视角提示**：这句与 ch14 的「or we will spare no man, woman, or child」共享句法——爱与威胁共用语法，是本书的暗黑对称。
 
-> **原句 4:** ""I'm never not going to protect you," I said. "If it can only be one of us, it's always gonna be you, baby. I'll fight like hell to get us both out of here, but that's how it is. You won't change my mind on this.""
+> **原句 4:** "But everything in me rebelled at the idea anyway. “I’m never not going to protect you,” I said. “If it can only be one of us, it’s always gonna be you, baby."
 
 **中文理解**：他的回誓：我永远不会不保护你——只能活一个的话，永远是你；拼尽全力带我们一起出去，但这是底线，你改不了。
-**关键词**：never not going to protect you / it's always gonna be you / You won't change my mind
+**关键词**：never not going to protect you / it's always gonna be you / always gonna be you
 **为什么这样写**：双重否定的承诺（never not）写出死硬的温柔；「always gonna be you」的俚语腔让誓言不掉书袋。
 **读者视角提示**：两人各执一誓互不相让——本章的张力不在门外，在床一般的金库地板上。
 
-> **原句 5:** "You taught me how to be brave. That it wasn't about being fearless; it was about being terrified and doing it anyway. You taught me to survive, but you also taught me about having a life worth living. Whatever happens, I'll always be grateful. And I'll always be your girl."
+> **原句 5:** "That it wasn’t about being fearless; it was about being terrified and doing it anyway. You taught me to survive, but you also taught me about having a life worth living. Whatever happens, I’ll always be grateful."
 
 **中文理解**：她的答词：是你教会我勇敢——勇敢不是不害怕，是怕得要死还去做；你教我生存，也教我值得活的人生；无论发生什么我永远感激，永远做你的女孩。
-**关键词**：terrified and doing it anyway / a life worth living / I'll always be your girl
+**关键词**：terrified and doing it anyway / a life worth living / That it wasn’t
 **为什么这样写**：勇敢的定义被拆成两半（恐惧+行动）——她把他的教育史整理成了遗嘱腔的授勋词；「your girl」呼应 ch15 的 every breath——称谓系统的闭环。
 **读者视角提示**：把这句与 ch19 的 Bard 论对读——她对自我的两次命名（无用者→勇者）都出自他的目光。
 
-> **原句 6:** "Claire clawed at the two men dragging her across the room and went dead weight. They nearly dropped her, and in the struggle, one of their pistols fell to the floor. She threw herself toward it, her hand outstretched. For a split second, I hoped she might be able to fight back…and then one of the others stomped on her wrist with a sickening crunch."
+> **原句 6:** "Claire clawed at the two men dragging her across the room and went dead weight. They nearly dropped her, and in the struggle, one of their pistols fell to the floor. She threw herself toward it, her hand outstretched."
 
-**中文理解**：她软瘫死沉、拼命扑向掉落的手枪——希望只亮了一秒：另一人一脚踩碎她的手腕，令人牙酸的脆响。
-**关键词**：went dead weight / one of their pistols fell to the floor / a sickening crunch
-**为什么这样写**：希望被写成手枪落地的抛物线——一秒的亮与一声的碎；「crunch」这个拟声词承担了全章最重的一击。
+**中文理解**：Claire 在拖拽中软瘫下去，一把手枪落地；她扑向枪，却仍被人控制。
+**关键词**：went dead weight / one of their pistols fell to the floor / Claire clawed at
+**为什么这样写**：身体失去重量与伸手抢枪形成反差；"dead weight" 既写虚弱，也写她仍未放弃反抗。
 **读者视角提示**：她的手腕将在结局章节有下文——作者从不白写一处骨折。
 
-> **原句 7:** ""Shut up," Alastor snapped, then kicked me in the stomach. I doubled over automatically. "The Prince wants you both to suffer, and so you will. It is Odessa's divine will." He looked to the two men carrying Claire. "We'll hold him while you prepare her for the ritual. Come back when she's ready." … And I had to watch them drag my wife away as she sobbed out my name."
+> **原句 7:** "“We’ll hold him while you prepare her for the ritual. Come back when she’s ready.” And I had to watch them drag my wife away as she sobbed out my name."
 
 **中文理解**：他被踹翻在地、听完了神旨判词：「Prince 要你们俩受苦，这正是 Odessa 的神圣旨意」——他被按住，只能眼睁睁看着妻子哭喊着他的名字被拖走。
-**关键词**：It is Odessa's divine will / prepare her for the ritual / sobbed out my name
+**关键词**：prepare her for the ritual / sobbed out my name / We’ll hold him
 **为什么这样写**：神旨成为暴行的免死金牌——宗教语言为酷刑颁发执照；「sobbed out my name」作为章末句，把他的无力定格成一座碑。
 **读者视角提示**：仪式房、Vessel、Prince——三条暗线在门口交汇，下一章就是祭坛。
 

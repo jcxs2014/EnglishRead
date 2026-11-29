@@ -17,82 +17,82 @@ modified: "2026-11-29"
 
 > **原句 1:** "Along the wall were shelves with various bottles and jars of medicine, and there was a bare single bed by the back wall. Despite how derelict the rest of the village seemed, the infirmary was scrubbed clean, and it gave me hope that he actually knew what he was doing."
 
-**中文理解**：村庄其他地方破败不堪，Leo 的医务室却被擦得干干净净——药品架、金属检查台、一张单人床；这给了 John 一点专业信心。
+**中文理解**：Ashburn 的医务室有药品架与一张单人床；即使村庄破败，这里仍被擦得干净，让 John 看到一点专业希望。
 **关键词**：bottles and jars of medicine / derelict / scrubbed clean
-**为什么这样写**：环境反差是人物侧写——Leo 的专业性不靠自我介绍，靠一间房的洁净度；希望被写成「看见干净」而不是「听见保证」。
+**为什么这样写**：环境反差是人物侧写——Leo 的专业性不靠自我介绍，靠一间房的洁净度。
 **读者视角提示**：Ashburn 可以穷，但不能脏——这是他们对医疗最后的理解。
 
-> **原句 2:** ""Everyone out except Kimmy and John," Leo ordered next, nodding at Cade and Asha. "There's no room for anyone else.""
+> **原句 2:** "She shivered violently, and I wiped her brow with my hand, smoothing her hair out of her face. My chest was suddenly so tight that it hurt. “Everyone out except Kimmy and John,” Leo ordered next, nodding at Cade and Asha."
 
 **中文理解**：手术室清场——只留 Kimmy 与 John；其他人必须离开。
-**关键词**：Everyone out except / There's no room for anyone else
+**关键词**：Everyone out except / She shivered violently / shivered violently and
 **为什么这样写**：一句命令划出三个人的临时共同体——医生、护士、按住病人的人；空间限制也成了保护隐私的天然手术门。
 **读者视角提示**：Cade 与 Asha 退出后，Ashburn 的交易暂时退场，医疗成为唯一语言。
 
-> **原句 3:** ""You'll insert the tubing," he told her, then looked to me. "The morphine may induce partial sedation, but she'll still be awake, and she'll still feel some pain. John, your job will be holding her as still as you can, alright?""
+> **原句 3:** "“The morphine may induce partial sedation, but she’ll still be awake, and she’ll still feel some pain. John, your job will be holding her as still as you can, alright?”"
 
 **中文理解**：分工：Kimmy 插管，John 固定她；吗啡只能部分镇静，她仍会清醒地疼。
-**关键词**：insert the tubing / partial sedation / holding her as still as you can
+**关键词**：partial sedation / holding her as still as you can / morphine may induce
 **为什么这样写**：医生把残忍拆成角色说明——他知道 John 会恨这份工作，仍必须由他做；「alright?」的询问是医疗程序里少有的人性缓冲。
 **读者视角提示**：John 的「Fuck, no」不是怕血，是怕成为她的痛源。
 
-> **原句 4:** ""You'll hear a small pop when you breach the chest cavity," Leo was saying to Kimmy. … Kimmy pressed again, and sure enough, there was a popping sound that turned my stomach. She and Leo positioned and inserted the tubing through the incision, causing Claire to cry out again. Blood and fluid seeped into the tubing, and Leo directed the end of it into the bucket he'd placed on the floor.""
+> **原句 4:** "“You’ll hear a small pop when you breach the chest cavity,” Leo was saying to Kimmy. Kimmy pressed again, and sure enough, there was a popping sound that turned my stomach."
 
 **中文理解**：Kimmy 推管进入胸腔——一声 pop 让 John 反胃；血与积液沿管流入地上的桶。
-**关键词**：breach the chest cavity / a popping sound / Blood and fluid seeped into the tubing
+**关键词**：breach the chest cavity / a popping sound / You’ll hear a
 **为什么这样写**：医学名词被翻译成声音与液体——读者不用懂胸膜腔，只需懂那一声与那一桶；「seeped」的缓慢让痛苦拉长。
 **读者视角提示**：桶是本章最安静的证物：她的身体正在往外排。
 
-> **原句 5:** ""Well done," Leo said to Kimmy. "Now, we suture it in place." … He took over, making neat, clean stitches around Claire's wound, then packing it with bandages. She'd calmed somewhat, though she still shivered and made little whimpers that physically hurt me.""
+> **原句 5:** "He took over, making neat, clean stitches around Claire’s wound, then packing it with bandages. She’d calmed somewhat, though she still shivered and made little whimpers that physically hurt me."
 
 **中文理解**：插管完成、缝合固定——Claire 稍稍平静，仍发抖、仍发出细小的呜咽，每一下都疼在 John 身上。
 **关键词**：neat, clean stitches / calmed somewhat / little whimpers
 **为什么这样写**：「干净利落」的缝合与「仍未停止」的疼痛并置——手术结束不等于痛苦结束；physically hurt me 把旁观者的共感写成躯体症状。
 **读者视角提示**：真正的考验从这一刻才开始：等感染退下去。
 
-> **原句 6:** ""John," she mumbled, half-awake. "I'm…not getting better, am I?" … I broke a little at her words. I couldn't even come up with the strength to lie. … "No," I whispered, my throat tight. "I don't know why. I'm so sorry, baby.""
+> **原句 6:** "I’ll give her another dose now, and check back up on her soon.” But that evening, things still hadn’t improved. Claire was still burning hot, and she only stayed awake for a few minutes at a time."
 
-**中文理解**：高烧中的 Claire 问：我没有在好起来，对吗？John 连撒谎的力气都没有，只能承认不知道、说对不起。
-**关键词**：half-awake / strength to lie / I don't know why
-**为什么这样写**：诊断的失败被他亲口承认——爱与医学都到了极限；省略号模拟她的气喘，也模拟他的失语。
+**中文理解**：Leo 同意再给一剂药，但到傍晚 Claire 仍未好转：她持续高烧，每次只清醒几分钟。
+**关键词**：I’ll give her / give her another / her another dose
+**为什么这样写**：医疗动作与恶化结果同段并置；"still hadn't improved" 把希望压回时间赛跑的焦虑。
 **读者视角提示**：「I don't know why」比「你不会死」更接近真相：医生也不知道。
 
-> **原句 7:** ""The problem is the fever," he said, his mind clearly working. "We need to lower her body temp to give the antibiotics more time to kill the infection. Once they do, the fever will come down on its own, but she's running too hot right now to wait for that. A bath might do the trick.""
+> **原句 7:** "“We need to lower her body temp to give the antibiotics more time to kill the infection. Once they do, the fever will come down on its own, but she’s running too hot right now to wait for that. A bath might do the trick.”"
 
 **中文理解**：Leo 的解释：先降体温，给抗生素争取杀感染的时间；否则她烧得等不起药效。建议泡澡。
 **关键词**：give the antibiotics more time / running too hot / A bath might do the trick
 **为什么这样写**：医疗方案被写成赛跑——药需要时间，身体却等不了；「might」保留了不确定性，医生的冷静不是自信而是务实。
 **读者视角提示**：降温不是治愈，只是买时间——下一块引语的「bought her some time」会精确回扣。
 
-> **原句 8:** ""Where am I?" she whispered, fear lacing her voice. "What am I doing here? Who are you?" … She was delirious from fever. She had no idea what the fuck was going on, or who we were. She might be hallucinating.""
+> **原句 8:** "She had no idea what the fuck was going on, or who we were. She might be hallucinating. My chest was so tight I thought it might burst, but I tapped into my outrider training, knowing that freaking out would make things worse."
 
-**中文理解**：浴缸里的 Claire 突然问「我在哪、你是谁」——高热已让她无法辨认现实与人。
-**关键词**：fear lacing her voice / delirious from fever / Who are you?
-**为什么这样写**：三个问句把身份一层层剥掉（地点→行为→人）；她连 John 都不认得的恐惧，比伤口更让读者害怕。
+**中文理解**：Claire 不知道发生了什么，也可能在幻觉；John 胸口紧得几乎炸开，只能强迫自己冷静。
+**关键词**：had no idea / no idea what / fuck was going
+**为什么这样写**：她的认知崩解与他的身体压力并置；"tapped into my outrider training" 说明冷静不是天性，而是训练出来的生存工具。
 **读者视角提示**：这是本章的谷底——下一块不是奇迹药，是他的触碰。
 
-> **原句 9:** "Her glassy eyes met mine, and to my relief, she visibly calmed. … "John," she said quietly, and my heart squeezed. Even through the haze of her fever, she recognized me. She knew my touch, and it soothed her. … "I'm here," I said, stroking my thumb over her cheek. "You're safe. Rest, my heart.""
+> **原句 9:** "Her glassy eyes met mine, and to my relief, she visibly calmed. “John,” she said quietly, and my heart squeezed. Even through the haze of her fever, she recognized me."
 
 **中文理解**：John 把手贴在她滚烫的脸上——她安静下来，叫出他的名字；即使意识模糊，她仍认得他的触碰。
-**关键词**：she visibly calmed / Even through the haze of her fever / Rest, my heart
+**关键词**：she visibly calmed / Even through the haze of her fever / my heart
 **为什么这样写**：识别靠触觉完成，不靠道理——「my heart」这个称呼在此既是安抚也是身份验证；三段短句把救援缩成一次握手。
 **读者视角提示**：这是「love is a radical act of resistance」的微观版本：他的手正在抵抗身体的陌生化。
 
-> **原句 10:** ""The fever's down a couple degrees," he said. "We've bought her some time. Now, we wait for the medication to do its work.""
+> **原句 10:** "I’d meant to help them, but she was calm because she knew I was there, and I wasn’t going to take that away from her. Some time later, Leo popped a thermometer into Claire’s mouth, and gave a grim nod. “The fever’s down a couple degrees,” he said."
 
 **中文理解**：体温降了几度——不是痊愈，只是「给她买了点时间」；接下来等药物起效。
-**关键词**：down a couple degrees / bought her some time / medication to do its work
+**关键词**：down a couple degrees / I’d meant to / meant to help
 **为什么这样写**：bought time 与前一句 A bath might do the trick 的经济隐喻闭环——医疗是购买，生命是余额；「some」保留了不确定。
 **读者视角提示**：别把这几度当结局——后文还要再等一天。
 
-> **原句 11:** ""It could be as much as another day," Leo replied, and I squeezed my eyes shut. I didn't know how I would take another day of this. "But it could also be hours. 24 to 48 hours is the typical wait time, but her fever was high enough that further intervention was necessary.""
+> **原句 11:** "I didn’t know how I would take another day of this. “But it could also be hours. 24 to 48 hours is the typical wait time, but her fever was high enough that further intervention was necessary.”"
 
 **中文理解**：药物起效可能要 24–48 小时，也可能只要几小时；她已经烧到必须额外干预。
 **关键词**：another day / 24 to 48 hours / further intervention was necessary
 **为什么这样写**：范围时间（could…could）让希望与绝望同时悬置；数字是医生能给的最后刻度，John 却不知道如何再熬一天。
 **读者视角提示**：这个窗口就是本章最后的倒计时——不是死线，是等待的刑期。
 
-> **原句 12:** ""To go fuck herself," she replied, not missing a beat, and I smiled weakly. "She's the reason we're here. She doesn't get to act like she gives a damn now, especially with her new man walking around like he fucking owns the place.""
+> **原句 12:** "“To go fuck herself,” she replied, not missing a beat, and I smiled weakly. “She’s the reason we’re here. She doesn’t get to act like she gives a damn now, especially with her new man walking around like he fucking owns the place.”"
 
 **中文理解**：Kimmy 对 Asha 的态度：她问病情就被骂走——「她是这一切的起因，现在没资格装作在乎」；Cade 在村里像主人，更让她火大。
 **关键词**：the reason we're here / act like she gives a damn / owns the place

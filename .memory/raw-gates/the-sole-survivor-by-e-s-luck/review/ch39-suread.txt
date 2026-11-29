@@ -1,0 +1,13 @@
+=== 素读清单：the-sole-survivor-by-e-s-luck ch39（text 13769 字符）===
+  ✅ [    36:   132] 归家：白农舍与褪色红门进入视野，Summerhurst 夏末葱郁；John 兑现「You’re home  ←「I’d never been so overjoyed …」
+  ✅ [   291:   332] 恢复：两人肋骨/肩伤未愈，Kimmy 与 Armstrong 孩子、Danny、Jenna 承担农活；M  ←「You’re home, sweetheart. Lik…」
+  ✅ [   547:   605] 邻里照护：Isla/Noah/Ely、Jenna、Nimkii、Jameson（玉米松糕只署名 Clai  ←「Over the next couple of week…」
+  ✅ [  2711:  2741] John 开始讲父母：父亲工程师、母亲医生，旧都任职；病毒封城前父母把数月大的他与 Kimmy（其母护士  ←「They lived in the old capita…」
+  ✅ [  4217:  4269] 父母留在疫城履行职责，几周后失联；数月后祖父母收到婚戒与死讯——邮政随之崩溃。  ←「Kimmy was her daughter—only …」
+  ✅ [  5642:  5687] Claire 推断 Omega 很可能早知病毒、选择不救；若病毒起初不是生物武器，Ashburn 案也已  ←「They likely knew, and they c…」
+  ✅ [  6471:  6516] 日常修复：喂鸡、烤面包、织冬衣；与 John 在门廊喝茶、听雨，家重新变得具体。  ←「It was a less convenient lif…」
+  ✅ [  7350:  7389] Kimmy 与 Ayanna 的异地战地恋：无线电联系、不知何时能见——「How do you date  ←「How do you date in the middl…」
+  ✅ [ 12957: 12981] 创伤未消：Claire 反复梦见父亲被处决与自己进入银色 pod；John 的 affection 变   ←「I love you, Wastelander.…」
+  ✅ [ 13718: 13742] 雷雨夜她在客厅找到 John；他说「I couldn’t sleep」；她问「You don’t bel  ←「No, sweetheart. I don’t.…」
+
+已写入 .memory/raw-gates/the-sole-survivor-by-e-s-luck/production/ch39-suread.json

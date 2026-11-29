@@ -15,46 +15,46 @@ modified: "2026-11-29"
 
 ## 精读
 
-> **原句 1:** "“You did what?” I burst out. “Why didn’t you say no? Why didn’t you come get me?” … Claire held up her hands, obviously trying to calm me down, but it wasn’t working. She told me about the way Asha had taken advantage of my absence and talked to her, and I was angry. Asha hadn’t visited her once before now, and she’d only shown up now because she was trying to manipulate Claire again. It was a lot less effective with me around, and she knew it."
+> **原句 1:** "Asha hadn’t visited her once before now, and she’d only shown up now because she was trying to manipulate Claire again. It was a lot less effective with me around, and she knew it."
 
-**中文理解**：John 的第一反应是背叛感：Asha 趁他不在来见 Claire，是想再次操纵她；他更生气的是 Claire 没有赶走她。
-**关键词**：taken advantage of my absence / manipulate Claire again / less effective with me around
-**为什么这样写**：把愤怒归因于「操纵」而不是「见面」——他真正害怕的是 Claire 的心软再次被人利用；「with me around」暴露他的保护者自我。
+**中文理解**：John 愤怒于 Asha 趁他不在来见 Claire，认定她想再次操纵她；他在场时，这种操纵就没那么有效。
+**关键词**：manipulate Claire again / less effective with me around / with me around
+**为什么这样写**：把愤怒归因于「操纵」而不是「见面」——他真正害怕的是 Claire 的心软再次被人利用；"with me around" 暴露他的保护者自我。
 **读者视角提示**：他的逻辑有道理，但忽略了一点：Claire 已经成年，也有权选择听谁说话。
 
-> **原句 2:** "“I wanted to hear her out,” Claire replied, her eyes pleading with me. “She saved me when she didn’t have to. I’m not saying I trust her, but that counts for something. At least it does to me.”"
+> **原句 2:** "“I wanted to hear her out,” Claire replied, her eyes pleading with me. “She saved me when she didn’t have to. I’m not saying I trust her, but that counts for something."
 
 **中文理解**：Claire 的辩护：她救过我的命，这点不能抹掉；我不信任她，但我愿意听。
 **关键词**：hear her out / She saved me / that counts for something
 **为什么这样写**：她把信任与听取分开——不听不等于安全，听也不等于相信；pleading 的目光是在请求 John 尊重她的判断。
 **读者视角提示**：这是 ch37 原谅但不信任的继续：她没有改变边界，只是多听了一次陈述。
 
-> **原句 3:** "“I’m so tired of being angry,” Claire sighed, swiping at her eyes. “So tired of fighting. Tired of hate. I want to be done with it.”"
+> **原句 3:** "Fighting with her wouldn’t do shit, and it might even be what Asha wanted—to divide and conquer. “I’m so tired of being angry,” Claire sighed, swiping at her eyes."
 
 **中文理解**：争吵中 Claire 说出全书最疲惫的一句话：她厌倦愤怒、战斗、仇恨，想结束这一切。
-**关键词**：so tired of being angry / Tired of hate / I want to be done with it
+**关键词**：so tired of being angry / swiping at her eyes / her wouldn’t do
 **为什么这样写**：三个 tired 的排比像电量耗尽——她的诉求不是赢，而是停止消耗；swiping at her eyes 让抽象疲惫有了身体证据。
 **读者视角提示**：John 的道歉不是因为她赢了，而是因为他终于听见她的极限。
 
-> **原句 4:** "“We need to talk,” Cade announced, cutting me a look. “We’re not here for anything else. We just want to ask Claire some questions.” … “What questions?” Claire asked hesitantly, resting her hand in the crook of my arm. … “Leo said you know what happened to us when we left the Delta,” Cade answered, and he looked troubled. “Why everyone died. We just want to hear what you know, and the story of what happened at our compound. That’s all.”"
+> **原句 4:** "“Leo said you know what happened to us when we left the Delta,” Cade answered, and he looked troubled. “Why everyone died. We just want to hear what you know, and the story of what happened at our compound."
 
 **中文理解**：Cade 一行人来问责：他们想知道离开 Delta 后为什么所有人都死了，想知道旧 compound 的故事。
-**关键词**：We need to talk / Why everyone died / the story of what happened at our compound
-**为什么这样写**：Cade 的 troubled 不是敌意而是创伤——他终于从「勒索者」变回「想知道真相的幸存者」；Claire 的手抓住 John 的手臂，显示她仍在寻找保护。
-**读者视角提示**：同一个 Cade，上一章还威胁泄密，这一章却主动收回威胁来问问题。
+**关键词**：Why everyone died / the story of what happened at our compound / Leo said you
+**为什么这样写**：Cade 的 troubled 不是敌意而是创伤——他终于从「勒索者」变回「想知道真相的幸存者」。
+**读者视角提示**：同一个 Cade，上一章还威胁泄密；这一章 Leo 主动撤回威胁，众人来问问题。
 
-> **原句 5:** "“And the threats you made?” I asked, raising an eyebrow. “We’re just forgetting those?” … “That was a mistake,” Leo interjected, giving Cade a hard look. “We have no intention of doing anything to hurt you or your community. We just want the truth after all this time.”"
+> **原句 5:** "“That was a mistake,” Leo interjected, giving Cade a hard look. “We have no intention of doing anything to hurt you or your community. We just want the truth after all this time.”"
 
 **中文理解**：John 不接受威胁被轻轻翻页；Leo 当众承认那是错误，并保证不再伤害他们或 Valley。
-**关键词**：And the threats you made? / That was a mistake / no intention of doing anything to hurt you
+**关键词**：That was a mistake / no intention of doing anything to hurt you / after all this time
 **为什么这样写**：问责需要先处理伤害再谈真相——Leo 的 interjected 是在替 Cade 清理道德门槛；「after all this time」说明他们已背负疑问多年。
 **读者视角提示**：道歉与保证不是信任的替代品，John 仍会设边界。
 
-> **原句 6:** "“They deserve to know the truth,” she told me, biting her lip. “Everything I did to expose Julius was because I believed that everyone did.” … I sighed. “Fine.” I rounded on the others. “But we’re leaving as soon as she’s done. You won’t follow us. You won’t threaten us. You won’t do anything that makes me think twice about not killing you all when I had the chance. Got it?”"
+> **原句 6:** "Now more than ever, being her protector was the most important job I had. “They deserve to know the truth,” she told me, biting her lip. “Everything I did to expose Julius was because I believed that everyone did.”"
 
-**中文理解**：Claire 选择讲真相；John 同意，但立下离开条款：不跟随、不威胁、不许让他后悔当初没杀你们。
-**关键词**：They deserve to know the truth / we’re leaving as soon as she’s done / Got it?
-**为什么这样写**：她的普遍伦理与他的具体安全边界被写进同一段——「Fine」不是投降，是有条件许可；Got it? 像合同签署。
+**中文理解**：John 把保护 Claire 视为最高职责；她则坚持所有人都有权知道真相，因为她公开 Julius 时正是这么相信的。
+**关键词**：They deserve to know the truth / than ever being / ever being her
+**为什么这样写**：他的具体安全观与她的普遍伦理正面相撞；"They deserve to know" 让 Claire 再次成为主动的道德主体。
 **读者视角提示**：John 可以让她讲完，但不能让她再被拖回战场。
 
 > **原句 7:** "“We want to help them,” Leo said. “With the uphill battle they’re facing, they need every extra body they can get, and if they’re short of medics as you said, then I can be of help.”"
@@ -71,21 +71,21 @@ modified: "2026-11-29"
 **为什么这样写**：把「失败」解释为「努力不足」是 Cade 的行动哲学——他不接受不可杀，只接受还没找到方法；scoffed 写出 John 对这种自信的厌倦。
 **读者视角提示**：Cade 的推理有科学精神，也有幸存者偏差：他没见过 Jim J 复燃。
 
-> **原句 9:** "“She knows things that can help us,” Dom said flatly. He said it like he was just stating a fact, rather than condemning her to death. “She’s been on the inside of the elite circle Julius created.” … Cade nodded vigorously, pissing me off even more. “This is her fight. They killed her father. They took her mother and sister. She deserves to see justice done.”"
+> **原句 9:** "“She knows things that can help us,” Dom said flatly. He said it like he was just stating a fact, rather than condemning her to death. “She’s been on the inside of the elite circle Julius created.”"
 
 **中文理解**：Dom 把 Claire 当情报资产：她进过 Julius 的精英圈；Cade 更进一步——这是她的战斗，她理应看到正义。
-**关键词**：She knows things that can help us / inside of the elite circle / This is her fight
+**关键词**：She knows things that can help us / inside of the elite circle / She knows things
 **为什么这样写**：两句「she」把她的价值从人转成资源；Dom 的 flat 比 Cade 的 vigorous 更冷——一个陈述事实，一个急着动员。
 **读者视角提示**：John 的愤怒在这里不是过度保护，而是他看见了同样的索取如何曾经毁掉 Claire。
 
-> **原句 10:** "“Shut the fuck up,” I snapped. “The interview is over. Go die in whatever wars you like, but you’ll do it without us. Goodbye.”"
+> **原句 10:** "I pulled Claire to her feet and led her by the hand towards the door. “We can protect her—” “I am protecting her,” I snarled over my shoulder, and I slammed the door in their faces."
 
-**中文理解**：John 终止会议：你们要打什么战争随意，但别拉上我们；谈话到此结束。
-**关键词**：The interview is over / without us / Goodbye
-**为什么这样写**：保护从抽象名词变成一句逐客令——without us 是本章最重要的边界词， goodbye 则为问责会落下句点。
+**中文理解**：John 拉起 Claire，带她离开；有人喊「我们也能保护她」，他回头怒吼「我就是在保护她」，摔门结束会议。
+**关键词**：I pulled Claire / pulled Claire to / Claire to her
+**为什么这样写**：保护从抽象辩论变成逐客动作；"I am protecting her" 用现在时宣示主权，也暴露他仍把 Claire 当作需要被带走的人。
 **读者视角提示**：他没有否认 Cade 的战争合法性，只否认 Claire 有义务参加。
 
-> **原句 11:** "It was a long time before she spoke, but eventually, she leaned back into me and murmured, “Thank you.” … I kissed her temple and kept my worries to myself."
+> **原句 11:** "Without waiting, we mounted and started on the path towards home, Claire in front of me in the saddle. It was a long time before she spoke, but eventually, she leaned back into me and murmured, “Thank you.” I kissed her temple and kept my worries to myself."
 
 **中文理解**：归途上她很久才说话，最后靠回他身上轻声道谢；他吻她的太阳穴，没有把担忧说出来。
 **关键词**：a long time before she spoke / leaned back into me / kept my worries to myself

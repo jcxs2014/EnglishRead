@@ -22,18 +22,18 @@ modified: "2026-11-29"
 **为什么这样写**：拟声（hiss / groan / slammed）先造声音，tomb 的隐喻再收尾——机械声全是「棺材钉」的音效；"As soon as…slammed shut" 的时间紧贴写出零退路。
 **读者视角提示**：tomb 这个词是本章的定调——后面所有「舒适」都要在这个底色上读。
 
-> **原句 2:** ""Close your eyes and mouth," Hamilton said, a second too late. … A white cloud descended from spouts built into the ceiling, and I inhaled a mouthful of medicinal-tasting dust. I coughed, my eyes streaming."
+> **原句 2:** "“Close your eyes and mouth,” Hamilton said, a second too late. A white cloud descended from spouts built into the ceiling, and I inhaled a mouthful of medicinal-tasting dust. I coughed, my eyes streaming."
 
 **中文理解**：Hamilton 的提醒慢了半拍——白色毒雾已从天花板的喷口降下，她吸进一口药味粉尘，咳得眼泪横流。净化程序连「告知」都是敷衍的。
 **关键词**：a second too late / medicinal-tasting dust / eyes streaming
 **为什么这样写**：警告与雾同时落下，句子顺序复现事故顺序——读者来不及反应，正如她来不及闭嘴；"medicinal-tasting" 这个合成词把「消毒」与「伤害」压进一个味道。
 **读者视角提示**：Hamilton 事后的道歉与苦笑会稍后出现——作者先让你看他失职的一面，再补他人性的一面，避免看守被写成好人卡。
 
-> **原句 3:** ""The Pyramid," he replied, as if that answered everything. "It's sort of a central command centre, though it's also sometimes used as an event space. Most of the surface-level floor is offices, but the lower levels contain a variety of departments.""
+> **原句 3:** "“It’s sort of a central command centre, though it’s also sometimes used as an event space. Most of the surface-level floor is offices, but the lower levels contain a variety of departments.”"
 
-**中文理解**：问「这是什么地方」，Hamilton 给出的名字本身就是答案：The Pyramid——中央指挥中心兼活动场地，地面层是办公室，下面各层是各部门。
-**关键词**：as if that answered everything / central command centre / the lower levels
-**为什么这样写**："as if that answered everything" 的叙述吐槽先立态度——这个名字在这里不需要解释，权力自己就是说明；命令中心的「金字塔」意象把等级社会的顶点画成建筑。
+**中文理解**：Hamilton 说这里是中央指挥中心，也兼作活动场地；地面层是办公室，地下各层分布着不同部门。
+**关键词**：central command centre / the lower levels / It’s sort of
+**为什么这样写**：功能清单比名字更能解释权力——"central command centre" 先把建筑变成神经中枢，"lower levels" 再画出层级社会的地下结构。
 **读者视角提示**：ch02 里望远镜里那座「唯一高出围墙」的怪建筑在此揭晓——两条线在同一个物件上接上了。
 
 > **原句 4:** "Most of them were unremarkable, but two more caught my eye: a level labeled Disciplinary Facilities, and another called Military Archives. The archives were at the very bottom, on the twenty-fifth level. Buried, came the unconscious thought."
@@ -43,39 +43,39 @@ modified: "2026-11-29"
 **为什么这样写**：按钮是体制的目录页——惩罚与档案并列出现，一个管肉体一个管记忆；"Buried, came the unconscious thought" 用无意识引语给读者递线索：这座建筑在替他们埋东西。
 **读者视角提示**：她记住了，读者也该记住——二十五层档案库是本卷长线的门牌号。
 
-> **原句 5:** ""Who's allowed access?" I asked, and when he frowned, I pasted on a fake smile. "Sorry. Former history teacher. I'm always curious about old archives." … His expression cleared, thankfully. "They're restricted to high-ranking officers and officials only. The penalty for unauthorized access is death, so I'd stick to the public archives if I were you.""
+> **原句 5:** "His expression cleared, thankfully. “They’re restricted to high-ranking officers and officials only. The penalty for unauthorized access is death, so I’d stick to the public archives if I were you.”"
 
-**中文理解**：她追问谁能进档案库，被皱眉盯上时立刻贴上假笑打掩护——「前历史教师，就是对旧档案好奇」；Hamilton 神色缓和后交底：仅限高官，擅闯死罪。
-**关键词**：pasted on a fake smile / Former history teacher / penalty for unauthorized access is death
-**为什么这样写**：假笑是求生技能——她在荒原学会的直问在这里必须包装成书卷气；"death" 一词挂在句尾，把好奇的代价写成死刑。教师的身份第一次作为战术道具使用。
+**中文理解**：Hamilton 神色缓和后交底：档案库只向高官开放，擅闯者死；她只能退回公开档案。
+**关键词**：penalty for unauthorized access is death / His expression cleared / expression cleared thankfully
+**为什么这样写**："death" 挂在句尾，把好奇的代价写成死刑；轻描淡写的提醒比恐吓更像制度日常。
 **读者视角提示**：她的「提问-掩饰」循环在此定型——往后每章她都这么套情报，读者可以开始期待这个节奏。
 
-> **原句 6:** ""You have an unlimited credit account," Hamilton said, and I balked, taking a step back. "Anything you may need to purchase, you can use this card." … "Why?" This was becoming stranger by the second. Why kidnap me, then offer me a bottomless spending account?"
+> **原句 6:** "I had no idea what to expect of the unit I was being shown now. “You have an unlimited credit account,” Hamilton said, and I balked, taking a step back. “Anything you may need to purchase, you can use this card.”"
 
-**中文理解**：Hamilton 交给她一张无上限信用账户卡；她连连后退，心里的疑问压不住：为什么先绑架、再给一张刷不完的卡？
-**关键词**：unlimited credit account / balked / bottomless spending account
-**为什么这样写**：balked 的身体反应先于疑问句——恐惧写在脚上；"kidnap" 与 "bottomless spending account" 被塞进同一句自问，荒谬感正是作者要的：正常逻辑在这里不适用，因为她在被「收购」而不是被关押。
+**中文理解**：Hamilton 递来一张无上限信用账户卡；她连连后退，无法理解为什么先绑架、再给她刷不完的额度。
+**关键词**：unlimited credit account / balked / I had no
+**为什么这样写**：balked 的身体反应先于疑问——恐惧写在脚上；"unlimited" 与绑架并置，把控制包装成慷慨。
 **读者视角提示**：无上限账户 = 无上限价值——读者应该开始给她的「用途」估价。
 
-> **原句 7:** "Instead, my jaw nearly hit the floor. The closet was full of women's clothing—everything from casual clothes and loungewear to formal and professional wear. There were even shoes and a dressing table covered with cosmetics. But nothing could have prepared me for the realization that all of the clothing was in the size I'd worn at the Cave."
+> **原句 7:** "There were even shoes and a dressing table covered with cosmetics. But nothing could have prepared me for the realization that all of the clothing was in the size I’d worn at the Cave."
 
 **中文理解**：衣橱挂满女装——休闲、家居、正装、职业装，还有鞋和化妆品；真正让她魂飞魄散的是尺码：全是她在 the Cave 时的尺码。
-**关键词**：jaw nearly hit the floor / dressing table covered with cosmetics / the size I'd worn at the Cave
+**关键词**：dressing table covered with cosmetics / the size I'd worn at the Cave / nothing could have prepared
 **为什么这样写**：清单式铺陈（casual / loungewear / formal / professional）先造富足感，最后一句才掉刀——尺码是「被研究过」的铁证；"nothing could have prepared me" 的双重否定把恐惧推到语言极限。
 **读者视角提示**：绑架的预谋程度在这里完成量化——读者和 Claire 一起意识到：对方对她的了解远超她对他们的。
 
-> **原句 8:** "Her world was so small, so shallow, and in retrospect, I could recognize that she'd been deeply unhappy, in a quiet sort of way. … But I'd learned since then that no illusion of security could replace love, freedom, or family."
+> **原句 8:** "What troubled me most was that I didn’t think I could go back to the woman I’d been before, even if I tried pretending for the sake of self-preservation. Her world was so small, so shallow, and in retrospect, I could recognize that she’d been deeply unhappy, in a quiet sort of way."
 
 **中文理解**：她清算旧我：那个 compound 里的女人世界又小又浅，回顾起来是安静的不幸福；而她如今知道——安稳的幻觉替代不了爱、自由与家人。
-**关键词**：so small, so shallow / deeply unhappy / no illusion of security
+**关键词**：so small, so shallow / deeply unhappy / she d been deeply unhappy
 **为什么这样写**：对旧我的称呼从「我」切换成「她」（she'd been deeply unhappy）——自我清算用第三人称完成，距离感就是成长的证据；三个被并列的名词（love / freedom / family）把全书的价值序言写成了排比。
 **读者视角提示**：这一句也是整本书的「为什么」——她不肯留下的理由全在这三个词里，往后每次诱惑都要过这道闸。
 
-> **原句 9:** "I tossed and turned and missed my bed back at home. It was big, and old, and I could feel John's slightest movement during sleep, but it was ours. After a night shift as an outrider, he often got into bed cold from outside, waking me with icy kisses on the back of my neck, and when I made a squawk of outrage, he merely laughed and snuggled closer, spooning me. Fortunately, he always heated up so quickly that I didn't have much time to complain, and eventually, his warm bulk and gentle touch soothed me back to sleep."
+> **原句 9:** "After a night shift as an outrider, he often got into bed cold from outside, waking me with icy kisses on the back of my neck, and when I made a squawk of outrage, he merely laughed and snuggled closer, spooning me."
 
 **中文理解**：豪华大床反而让她想家：那张又大又旧的床才是「我们的」——夜里夜巡回来的 John 带着寒气钻进被窝，用冰凉的吻弄醒她，她抗议、他笑着搂紧，两人很快焐热睡去。
-**关键词**：missed my bed back at home / icy kisses / snuggled closer
-**为什么这样写**：本章堆了一整章的「新」，结尾只用一张旧床对冲——icy kisses 与 warm bulk 的温差就是这对夫妻的体温史；squawk of outrage（抗议的怪叫）让怀念带着笑声而不是哭腔。
+**关键词**：icy kisses / snuggled closer / squawk of outrage
+**为什么这样写**：本章堆了一整章的「新」，结尾只用一张旧床对冲——icy kisses 与 snuggled closer 的温差就是这对夫妻的体温史；squawk of outrage（抗议的怪叫）让怀念带着笑声而不是哭腔。
 **读者视角提示**：作者把最私密的记忆放在章节最末——读者带着这份体温感入夜，才能理解她明天为什么还要逃。
 
 ## 本章词汇

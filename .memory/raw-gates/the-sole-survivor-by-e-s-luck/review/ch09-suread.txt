@@ -1,0 +1,12 @@
+=== 素读清单：the-sole-survivor-by-e-s-luck ch09（text 16131 字符）===
+  ✅ [  3733:  3783] 晚宴前她定下表演策略：甜言蜜语装出被白房驯服的样子——「我只后悔没把铜像扔在你头上」；知道 John 活  ←「I’d stab him in the back at …」
+  ✅ [  4186:  4242] Julius 的驯化规则：给我的越多，奖赏越多；惩罚只因直接违令——把暴政写成 KPI。  ←「Punishment only comes with d…」
+  ✅ [  5316:  5392] 她的「道歉」奏效：Julius 坚信她已想通、甚至把白房说成不施加进一步强制力的仁慈——他要相信的谎言永  ←「I knew no more punishment wo…」
+  ✅ [  9518:  9579] 病毒起源：从未被证实；「知情者」圈内普遍接受生物武器失控说——可能是当年的竞争者或海外同行造的。  ←「someone developed a bioweapo…」
+  ✅ [ 11917: 11999] Omega Corporation 前史：硅谷生物技术公司，做人体植入芯片与扫描器；监管机构多次想关掉它  ←「It began as a biotechnology …」
+  ✅ [ 13682: 13761] compound 在病毒出现前就在建：数十亿美元投入，首批住户几乎就要入住——世界末日只是提前收房。  ←「They were nearly ready for t…」
+  ✅ [ 14016: 14062] Operation Abandon Ship：各国政府交出全部资源与主权，换取精英席位——他们更在乎自己  ←「surrender all resources and …」
+  ✅ [ 10866: 10954] 新契约：履行角色+危机期间每周陪晚餐，表现好换几个答案（Tit for tat）；父亲的事要「长期 ex  ←「you will attend dinner with …」
+  ✅ [ 15048: 15132] 收尾三连：Julius 抓腕逼近「你要的是信息，这才是更贵的价码」；宣布明晚电视晚宴=她作为 Sole   ←「But you demand information, …」
+
+已写入 .memory/raw-gates/the-sole-survivor-by-e-s-luck/production/ch09-suread.json

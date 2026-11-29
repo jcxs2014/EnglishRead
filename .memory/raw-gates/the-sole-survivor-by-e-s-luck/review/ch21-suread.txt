@@ -1,0 +1,13 @@
+=== 素读清单：the-sole-survivor-by-e-s-luck ch21（text 20547 字符）===
+  ✅ [   450:   513] The Onyx 反差开场：不是阴湿据点而是霓虹镜面夜店——感官过载到连 Kimmy 都揉眼。  ←「The Onyx was slick, with bla…」
+  ✅ [  7913:  7954] Immortal’s Eye 鸡尾酒被下迷药（致幻剂，供入会者出 visions）——John 想起 C  ←「because they’re spiked with …」
+  ✅ [  9432:  9493] 暗门机关：按特定砖块→墙内旋开土洞；尽头小室只有火把与地上巨幅金眼图腾。  ←「someone had painted the floo…」
+  ✅ [ 10570: 10627] John 对 Holly 的信任论证：她没杀过 Claire（Cave 出逃是她放的）、Red Zone  ←「Claire’s always been Holly’s…」
+  ✅ [ 14089: 14130] Jim J 录像布道：「Odessa’s children」们被拣选、如星永燃——招募话术已从财富许诺完  ←「Odessa’s eternal reward for …」
+  ✅ [ 14863: 14910] 重磅揭秘 IMMORTALIS：Omega 造的不老药、Regenerex 同源技术+增强成分；定期注射  ←「Developed with the same tech…」
+  ✅ [ 16044: 16116] Delta 深处与各 compound 都有生产设施；Order 的使命就是夺取它们、清洗「不信者」与他  ←「there are facilities that pr…」
+  ✅ [ 16594: 16664] John 的动机推理闭环：Jim J 要夺 Delta 是为扩产能；杀光其他人=药更多；追随者疯狂的原因  ←「he needed to increase the ma…」
+  ✅ [ 18523: 18567] Julius 是否也可免疫？Holly 不确定——「Jim J 用量超过他该用的量，我不知道免疫到底是不  ←「like Jim J takes more than h…」
+  ✅ [ 19337: 19363] 家庭对峙：Holly 咬死「那男人不是我父亲」；John 的判词——她只指望姐姐来收拾烂摊子因为妈妈根本  ←「That man is not my father,…」
+
+已写入 .memory/raw-gates/the-sole-survivor-by-e-s-luck/production/ch21-suread.json

@@ -1,0 +1,76 @@
+词条行合计: 585
+
+--- FAIL (0) ---
+
+--- WARN (71) ---
+  ch01 where is she.md [基础] 基础档疑含超纲词「frustration」
+  ch02 the pyramid and the fire.md [基础] 基础档疑含超纲词「emergency response」
+  ch04 buried twenty-five storeys.md [基础] 基础档疑含超纲词「decontamination zone」
+  ch04 buried twenty-five storeys.md [基础] 基础档疑含超纲词「bottomless」
+  ch04 buried twenty-five storeys.md [基础] 基础档疑含超纲词「automatic reaction」
+  ch06 the white rose.md [基础] 基础档疑含超纲词「crosshairs」
+  ch06 the white rose.md [基础] 基础档疑含超纲词「frustration」
+  ch06 the white rose.md [基础] 基础档疑含超纲词「deliberate」
+  ch07 the stylist.md [基础] 基础档疑含超纲词「surveillance」
+  ch07 the stylist.md [基础] 基础档疑含超纲词「appointment」
+  ch07 the stylist.md [基础] 基础档疑含超纲词「protection」
+  ch07 the stylist.md [基础] 基础档疑含超纲词「downstairs」
+  ch07 the stylist.md [基础] 基础档疑含超纲词「uncomfortable」
+  ch08 quid pro quo.md [基础] 基础档疑含超纲词「settlement」
+  ch08 quid pro quo.md [基础] 基础档疑含超纲词「precaution」
+  ch08 quid pro quo.md [基础] 基础档疑含超纲词「bloodstream」
+  ch09 tit for tat.md [基础] 基础档疑含超纲词「chandelier」
+  ch09 tit for tat.md [基础] 基础档疑含超纲词「megaphones」
+  ch09 tit for tat.md [基础] 基础档疑含超纲词「tablecloth」
+  ch09 tit for tat.md [基础] 基础档疑含超纲词「displeasure」
+  ch09 tit for tat.md [基础] 基础档疑含超纲词「ridiculous」
+  ch10 the first night inside.md [基础] 基础档疑含超纲词「flashlight」
+  ch10 the first night inside.md [基础] 基础档疑含超纲词「barricade」
+  ch10 the first night inside.md [基础] 基础档疑含超纲词「gymnasium」
+  ch10 the first night inside.md [基础] 基础档疑含超纲词「terrified」
+  ch11 the debut.md [基础] 基础档疑含超纲词「protestors」
+  ch11 the debut.md [基础] 基础档疑含超纲词「possession」
+  ch14 the belly of the beast.md [基础] 基础档疑含超纲词「anesthetic gel」
+  ch14 the belly of the beast.md [基础] 基础档疑含超纲词「infirmary」
+  ch16 the story she sold.md [基础] 基础档疑含超纲词「loudspeaker」
+  ch16 the story she sold.md [基础] 基础档疑含超纲词「anesthetic」
+  ch16 the story she sold.md [基础] 基础档疑含超纲词「bedspread」
+  ch17 the balcony stones.md [基础] 基础档疑含超纲词「incredulous」
+  ch17 the balcony stones.md [基础] 基础档疑含超纲词「conflicted」
+  ch17 the balcony stones.md [基础] 基础档疑含超纲词「separation」
+  ch17 the balcony stones.md [基础] 基础档疑含超纲词「vulnerable」
+  ch18 grown in a decade.md [基础] 基础档疑含超纲词「answering smile」
+  ch18 grown in a decade.md [基础] 基础档疑含超纲词「catastrophe」
+  ch19 the bard argument.md [基础] 基础档疑含超纲词「grandparents」
+  ch20 the biggest play.md [基础] 基础档疑含超纲词「protective cage」
+  ch21 immortalis.md [基础] 基础档疑含超纲词「initiation rite」
+  ch21 immortalis.md [基础] 基础档疑含超纲词「surveillance」
+  ch21 immortalis.md [基础] 基础档疑含超纲词「overwhelmed」
+  ch22 the successful harvest.md [基础] 基础档疑含超纲词「crematorium」
+  ch22 the successful harvest.md [基础] 基础档疑含超纲词「death certificate」
+  ch23 the barn roof.md [基础] 基础档疑含超纲词「suppressing」
+  ch23 the barn roof.md [基础] 基础档疑含超纲词「washcloth」
+  ch23 the barn roof.md [基础] 基础档疑含超纲词「harvesting」
+  ch24 the handmaiden dinner.md [基础] 基础档疑含超纲词「notifications」
+  ch25 the stage where she appears.md [基础] 基础档疑含超纲词「girlfriend」
+  ch25 the stage where she appears.md [基础] 基础档疑含超纲词「blueprints」
+  ch26 love is a radical act.md [基础] 基础档疑含超纲词「handpicked」
+  ch26 love is a radical act.md [基础] 基础档疑含超纲词「livestream」
+  ch26 love is a radical act.md [基础] 基础档疑含超纲词「wordlessly」
+  ch28 the vault.md [基础] 基础档疑含超纲词「scattered」
+  ch28 the vault.md [基础] 基础档疑含超纲词「overwhelmed」
+  ch29 the most beautiful sound.md [基础] 基础档疑含超纲词「tablecloth」
+  ch29 the most beautiful sound.md [基础] 基础档疑含超纲词「realization」
+  ch29 the most beautiful sound.md [基础] 基础档疑含超纲词「excitement」
+  ch30 if she survived this.md [基础] 基础档疑含超纲词「devastated」
+  ch32 everythings got a price.md [基础] 基础档疑含超纲词「flashlight」
+  ch33 bought her some time.md [基础] 基础档疑含超纲词「infirmary」
+  ch34 the end of all things.md [基础] 基础档疑含超纲词「honeymoon」
+  ch34 the end of all things.md [基础] 基础档疑含超纲词「schoolhouse」
+  ch35 let me be useful.md [基础] 基础档疑含超纲词「eyelashes」
+  ch36 the ashburn debt.md [基础] 基础档疑含超纲词「electricity」
+  ch37 i forgive you.md [基础] 基础档疑含超纲词「candlelight」
+  ch38 i am protecting her.md [基础] 基础档疑含超纲词「stability」
+  ch38 i am protecting her.md [基础] 基础档疑含超纲词「community」
+  ch39 no i dont.md [基础] 基础档疑含超纲词「neighbours」
+  ch39 no i dont.md [基础] 基础档疑含超纲词「grandparents」
