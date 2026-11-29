@@ -1,0 +1,53 @@
+{
+  "chapter": "ch02",
+  "facts": [
+    {
+      "fact": "John 离开营地后徒步一个多小时，不断从水壶喝水以防再次昏倒。",
+      "anchor": "I walked for over an hour, taking long draws from my flask to steady myself and prevent passing out.",
+      "start": 32,
+      "end": 132
+    },
+    {
+      "fact": "John 为寻找妻子 Claire 而审问 March，最终因一无所获杀死他。",
+      "anchor": "In the end, I’d killed him out of frustration more than anything. I’d gotten nowhere, and it wouldn’t be long before they tracked him to where we were.",
+      "start": 563,
+      "end": 714
+    },
+    {
+      "fact": "John 在过去一周半里多次坐在粗树枝上用望远镜观察 Delta。",
+      "anchor": "Settling on a thick branch, I got my binoculars from my pack. I’d done this countless times over the last week and a half.",
+      "start": 1789,
+      "end": 1911
+    },
+    {
+      "fact": "John 回营后告诉 Kimmy，Delta 营地沙袋墙后有两栋建筑爆炸。",
+      "anchor": "“Yeah. It was inside the compound, behind that wall. Two buildings blew up.”",
+      "start": 6693,
+      "end": 6769
+    },
+    {
+      "fact": "Kimmy 听完 John 对爆炸的描述，判断爆炸可能是有意为之。",
+      "anchor": "“Like it was done on purpose,” Kimmy finished, frowning. “I don’t know what to make of that.”",
+      "start": 7211,
+      "end": 7304
+    },
+    {
+      "fact": "Kimmy 说过去一个月她失去了 Asha 和 Claire，如今只剩 John。",
+      "anchor": "“I didn’t say that.” She blew out a harsh breath. “Look, do you think this is easy for me? In the last month, I’ve lost Asha. I’ve lost Claire.” She swallowed hard, and her eyes filled with tears. “I’ve lost everyone I was closest to—except for you, you pigheaded ass. You’re all I’ve got.”",
+      "start": 8585,
+      "end": 8875
+    },
+    {
+      "fact": "John 亲吻 Kimmy 的头顶并为忽略她的感受道歉，两人和解。",
+      "anchor": "“It’s alright,” I murmured, pecking the top of her head. “I get it. These past weeks have been hell—for both of us. I’m sorry I forgot that.”",
+      "start": 9775,
+      "end": 9916
+    },
+    {
+      "fact": "John 提起已故祖父 Granddad，并提醒 Kimmy 回想两人准备寻找 PNCs 前祖父说的话。",
+      "anchor": "“Me too,” I said at last. “But remember what Granddad said right before he died, when we told him we’d go looking for the PNCs?”",
+      "start": 10122,
+      "end": 10250
+    }
+  ]
+}

@@ -17,16 +17,16 @@ modified: "2026-11-29"
 
 > **原句 1:** "These were hardened, well-trained soldiers. In the end, I’d killed him out of frustration more than anything. I’d gotten nowhere, and it wouldn’t be long before they tracked him to where we were."
 
-**中文理解**：John 靠潜行、熟地形和突袭抓到 March，却承认杀他更多是出于泄愤；他很清楚，对方迟早会追踪到营地。
-**关键词**：frustration / tracked him / wouldn’t be long before
-**为什么这样写**：自我定罪与战术清单并置——"out of frustration" 先认罪，再冷静交代手段；被追踪的预感则把暴力后果提前写进当下。
+**中文理解**：March 是训练有素的 Delta 士兵；John 审问无果，最终更多是出于泄愤杀了他，并清楚对方迟早会追踪到营地。
+**关键词**：hardened, well-trained soldiers / out of frustration / tracked him
+**为什么这样写**：敌人的专业与 John 的失控并置——"out of frustration" 先认罪，被追踪的预感则把暴力后果提前写进当下。
 **读者视角提示**：主角的道德底线在这里首次被拆穿——读者要开始接受一个会杀无辜者的男主，后面所有暴力场景都以此为准。
 
 > **原句 2:** "The worst part was that I didn’t regret it. I’d torture a thousand innocent men if it meant getting Claire back. I didn’t know what kind of monster that made me, and I didn’t even care anymore."
 
-**中文理解**：John 试图用「我不伤无辜」安慰自己，随即自己戳破：那些士兵就是无辜者，而自己毫无悔意——只要能换回 Claire，一千个无辜者也照拷不误。他不知道这算什么怪物，也不再在乎。
-**关键词**：innocent / didn't regret it / monster
-**为什么这样写**：先立信条（I don't hurt innocents）再当句拆毁（…but the soldiers were innocent），省略号是这个转弯的铰链；"a thousand innocent men" 的夸张量词把「如果需要」推到极限，让 monster 一词从修辞变成事实陈述。结尾 "I didn't even care anymore" 把忏悔的出口也焊死。
+**中文理解**：John 承认自己毫无悔意；只要能换回 Claire，他愿意折磨一千个无辜者。他不知道自己因此成了什么怪物，也不再在乎。
+**关键词**：didn't regret it / a thousand innocent men / monster
+**为什么这样写**："a thousand innocent men" 的夸张量词把「如果需要」推到极限，让 monster 一词从修辞变成事实陈述；"I didn't even care anymore" 又把忏悔的出口焊死。
 **读者视角提示**：这是全书道德坐标的锚点句——他为爱越界且自知越界；读者此后对 John 每一次暴力的评判都要从这里出发。
 
 > **原句 3:** "The Delta was in a shallow valley, surrounded by low cliffs on its west side that dropped off into the flat, easily-walkable land that made up the Zone. The compound itself was fucking massive—easily twice the size of the Cave."
@@ -34,40 +34,58 @@ modified: "2026-11-29"
 **中文理解**：Delta 位于浅谷，西侧低崖下是 Zone 的平坦土地；compound 本身规模惊人，约有 the Cave 两倍大。
 **关键词**：massive / twice the size of the Cave / twice the size
 **为什么这样写**：用已知地标 the Cave 做尺子，一句 "twice the size" 量出压迫感；地形先于内部情报出现，把读者的注意力引向边界。
-**读者视角提示**：金字塔被写得越含糊，读者越该记住它——这类「唯一看得清的怪东西」在本类型里几乎必然是后期的钥匙。
+**读者视角提示**：compound 的规模以 the Cave 为尺子量出来，地形又先封住内部视野——读者和 John 一样，只能从边界外猜这座要塞。
 
 > **原句 4:** "If what Claire told me about the Cave still applied here, the guns were guided by artificial intelligence that detected the implants carried by the Delta soldiers. It didn’t fire on them…but it was open season on anyone else."
 
-**中文理解**：John 依 Claire 对 the Cave 的描述推断：这里的枪由人工智能引导、侦测 Delta 士兵的植入体——对「自己人」不启动，对圈外人格杀勿论；所以 Zone 边界只需立警告牌，不需要别的。
+**中文理解**：John 依 Claire 对 the Cave 的描述推断：这里的枪由人工智能引导、侦测 Delta 士兵的植入体——对「自己人」不启动，对圈外人格杀勿论。
 **关键词**：artificial intelligence / implants / open season on anyone else
-**为什么这样写**：情报以条件句开场（If what Claire told me…still applied）——推断而非事实，作者把「可能错」埋进技术设定；"open season" 这个狩猎俚语把无差别杀伤说得轻描淡写，与 "simple signs" 的简陋形成落差：防的不是人，是技术代差。
+**为什么这样写**：情报以条件句开场（If what Claire told me…still applied）——推断而非事实；"open season" 这个狩猎俚语把无差别杀伤说得轻描淡写，技术代差比血肉冲突更冷。
 **读者视角提示**：这段设定同时交代了「为什么只能远观」与「妻子的知识有价值」两件事——Claire 的见闻本身成了战略资源。
 
 > **原句 5:** "At the far end of the compound, near the weird sandbag wall, fire lit up the night. It looked like a building had exploded, though I didn’t know how. Another second later, boom!"
 
-**中文理解**：compound 深处沙袋墙附近夜空起火，一栋建筑炸开；紧接着第二声爆炸，另一栋楼也被掀翻。John 隔着远距离看不清细节，只能记录火光、巨响与方位。
+**中文理解**：compound 深处沙袋墙附近夜空起火，一栋建筑炸开；紧接着又是一声 boom。John 隔着远距离看不清细节，只能记录火光与巨响。
 **关键词**：sandbag wall / boom! / though I didn’t know how
 **为什么这样写**：先静（fire lit up）后炸（boom!），拟声词单独成拍，把声音打进读者的耳朵；"though I didn't know how" 一句坦白视角局限——他只报告所见，不越权解释，悬念被完整保留。
 **读者视角提示**：爆炸与 ch05 的洞窟、ch06 的行动同为暗线埋点——此刻读者和 John 一样只拥有「墙后出事了」这五个字的信息量。
 
-> **原句 6:** "“I’ve lost everyone I was closest to—except for you, you pigheaded ass. You’re all I’ve got.” I stared at her, guilt swirling in my gut at her tears, which now streamed down her cheeks."
+> **原句 6:** "“It might be nothing,” I answered slowly, “but it was so…precisely timed, one after the other. And when the second building blew, it was like it was…” … “Like it was done on purpose,” Kimmy finished, frowning."
 
-**中文理解**：她顶回「我没说过那样的话」，随后摊牌：一个月里失去 Asha、失去 Claire、失去所有最亲近的人——除了 John。骂他 pigheaded ass 的粗口和盈眶的眼泪同句出现。
-**关键词**：pigheaded ass / You're all I've got / everyone i was closest
-**为什么这样写**：粗口与眼泪并置（pigheaded ass 紧贴 eyes filled with tears）——愤怒是外壳，恐惧是内核；"everyone I was closest to—except for you" 用破折号把转折钉在句中，把「你是我仅剩的人」写成控诉而非情话。
+**中文理解**：John 注意到两次爆炸间隔精确，Kimmy 直接说出他的判断：这不是事故，而是有意为之。
+**关键词**：precisely timed / one after the other / done on purpose
+**为什么这样写**：John 的迟疑与 Kimmy 的补句形成接力——同样的观察由两个人拼成结论，也为后续内乱埋线。
+**读者视角提示**：爆炸从此不只是「墙后出事」，而成为 Delta 内部有人主动出手的信号。
+> **原句 7:** "“I’ve lost everyone I was closest to—except for you, you pigheaded ass. You’re all I’ve got.” I stared at her, guilt swirling in my gut at her tears, which now streamed down her cheeks."
+
+**中文理解**：Kimmy 说 John 是她最亲近的人里唯一剩下的；她骂他 pigheaded ass，却在他沉默的愧疚里把依赖暴露无遗。
+**关键词**：pigheaded ass / You're all I've got / everyone I was closest to
+**为什么这样写**："everyone I was closest to—except for you" 用破折号把转折钉在句中，把「你是我仅剩的人」写成控诉而非情话；粗口因此更像恐惧的壳。
 **读者视角提示**：这是 Kimmy 第一次露出她的账本——读者此前只看到她的责备，到这里才发现责备的人自己也被掏空了。
 
-> **原句 7:** "I’ve never seen you like this. You’re so distant, and quiet, and I can feel how deep your pain is, and it’s horrifying. I didn’t mean that we should give up on Claire."
+> **原句 8:** "I’ve never seen you like this. You’re so distant, and quiet, and I can feel how deep your pain is, and it’s horrifying. I didn’t mean that we should give up on Claire."
 
-**中文理解**：她哭诉 John 正在从自己身边溜走：沉默、疏远，痛得让她害怕；接着澄清，她不是要求放弃 Claire，只是怕再失去他。
+**中文理解**：她从未见 John 如此沉默疏离，也感到他的痛有多深；她澄清，自己不是要求放弃 Claire，只是怕再失去他。
 **关键词**：I've never seen you like this / didn't mean that we should give up / deep your pain
 **为什么这样写**：先写恐惧再写澄清，崩溃的语序不是先讲道理；"didn't mean…" 把指责扭成挽留，也让下文的军事决定带上私人代价。
 **读者视角提示**：前章 John 说「没有别的选项」，本章她给出的新选项是「别把我也弄丢」——两条线在此刻拧成同一股绳。
 
-> **原句 8:** "“Because you taught her everything you could,” Kimmy replied, and I leaned my head on top of hers. “And you loved her well. You gave her a reason to finally believe that people could stay."
+> **原句 9:** "“But remember what Granddad said right before he died, when we told him we’d go looking for the PNCs?” Kimmy gave a sad smile. “‘You two could take on the devil himself as long as you were together.’”"
 
-**中文理解**：和好之际她说出信 Claire 活着的理由：John 把能教的都教了她、好好爱过她——让她终于相信人可以留下来、她值得被争取。John 把头搁在她头顶听完这段话。
-**关键词**：taught her everything / people could stay / could Kimmy replied
+**中文理解**：John 提起祖父临终前的话；Kimmy 笑着复述：只要两人在一起，就能挑战魔鬼。
+**关键词**：Granddad / take on the devil himself / as long as you were together
+**为什么这样写**：已故长辈的话把兄妹和解升级成家族信念——"together" 既是情感安慰，也是他们继续行动的条件。
+**读者视角提示**：爷爷的遗言为下一句「Claire 还活着」提供情绪支点：先稳住彼此，才能继续相信她。
+> **原句 10:** "“Kimmy,” I sighed, pulling her into my side, my arm around her shoulders. … “I’m sorry,” she blubbered, turning her face against my shoulder. … “It’s alright,” I murmured, pecking the top of her head."
+
+**中文理解**：John 把 Kimmy 拉进怀里；她为刚才的话道歉，他则轻吻她的头顶，轻声说没关系。
+**关键词**：pulling her into my side / I’m sorry / pecking the top of her head
+**为什么这样写**：和解不靠宏大宣言，而靠拥抱、道歉与轻吻三个动作；两人的台词互相接住，关系在近距离里重新稳定。
+**读者视角提示**：这是本章第一次真正把注意力从 Claire 身上移开，落到仍活着的人身上。
+> **原句 11:** "“Because you taught her everything you could,” Kimmy replied, and I leaned my head on top of hers. “And you loved her well. You gave her a reason to finally believe that people could stay."
+
+**中文理解**：和好之际她说出信 Claire 活着的理由：John 把能教的都教了她、好好爱过她，让她终于相信人可以留下来。John 把头搁在她头顶听完这段话。
+**关键词**：taught her everything / loved her well / people could stay
 **为什么这样写**：安慰不走「她一定没事」的空头支票，改走「你给过她的东西」——把希望建筑在事实（教过的、爱过的）之上；"people could stay" 暗示 Claire 此前的设定是「人不留下」，一句话带出她的整个前史。
 **读者视角提示**：章末这句也是给读者的指南针：Claire 的过去（为什么她不信人会留下）是本系列前两卷的功课，本卷会继续还。
 
