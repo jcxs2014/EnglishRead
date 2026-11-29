@@ -1,0 +1,53 @@
+{
+  "chapter": "ch12",
+  "facts": [
+    {
+      "fact": "白玫瑰驻地的一周里，约翰协助突袭资源、狩猎供大家食物；阿雅娜多数时间在森林营地，他则每晚看电视上克莱尔参加奢华活动。",
+      "anchor": "A solid week passed. A week where I did nothing but help with raids on resources and hunt for food to feed everyone. A week where Ayanna spent most of her time back at the forest camp, frustrating me to no end. A week where I had to sit, every night, and watch as the other White Rose members gathered around a TV and gawked at my wife attending all these weird, fancy events, where she was so overly made up that I barely recognized her.",
+      "start": 34,
+      "end": 472
+    },
+    {
+      "fact": "白玫瑰成员把克莱尔的电视露面视为帮助政权；约翰却从镜头移开前的瞬间看出她恐惧、疲惫、孤独，既欣慰她还活着，又因无力而愤怒。",
+      "anchor": "They all only seemed to see what they wanted to see: that she was helping a regime they hated, one that had killed their family and friends. Ayanna still didn’t think it would help to tell them the truth, that the whole thing was fake from the beginning.\n\n\nSo, I couldn’t blame them, given how they’d been lied to, but I knew Claire. I saw all the moments that they didn’t—those split seconds before the camera panned away from her. How she looked like a deer in headlights, terrified and exhausted and unsure. Worse, she looked sad. Lonely. She had no desire to be where she was, or talk to any of these people. She needed me.\n\n\nPart of me was just glad to see proof she was alive. But the other, bigger part of me wanted to roar with outrage at how unfair this all was, and how helpless I still felt.",
+      "start": 1213,
+      "end": 2015
+    },
+    {
+      "fact": "约翰以退出相威胁并放下防毒面具准备离开；阿雅娜随后道歉，承认没有理想的营救时机，只能在首次机会冒险行动。",
+      "anchor": "“Fine,” I shot back, raising my hands. “I quit, then. You can find someone else to do your dirty work. I’ll find some other way.”\n\n\nI dropped my gas mask on her desk and turned to leave.\n\n\n“Wait,” she called at my back, sounding stressed. “I’m sorry. I shouldn’t have said all that. I really have been trying to think of the best time to rescue Claire, but the truth is that there isn’t really a ‘best’ time. I think we may just have to go for it at the first opportunity, even if it’s risky.”",
+      "start": 3058,
+      "end": 3551
+    },
+    {
+      "fact": "阿雅娜获悉克莱尔几天后将首次在公开场合与普通德尔塔民众见面；白玫瑰计划制造混乱、引开她的私人保镖，再由约翰把她带回来。",
+      "anchor": "“Just before you came in, I got intelligence that they’re holding a public event with her in a couple days. It’ll be her first time mingling with the actual people of the Delta, rather than a closed gathering of elites. We’re planning on crashing it…so maybe you can turn that into an opportunity.”\n\n\n“How, exactly?”\n\n\n“The name of the game will be to cause chaos and confusion, especially around Claire. She has a personal bodyguard, so we’ll try to draw him into the fight and away from her. Getting her out of there and back here is your job.”",
+      "start": 3594,
+      "end": 4140
+    },
+    {
+      "fact": "金米将作为医护加入行动；约翰请求派人特别掩护她，阿雅娜答应亲自与几名最可靠的人保护金米，让约翰专心营救克莱尔。",
+      "anchor": "“I’ve asked Kimmy to come along,” Ayanna said, biting her lip. She looked almost embarrassed, which confused me. “Mostly to act as a medic, though she’s told me she’s not a bad shot herself.”\n\n\n“She’s good,” I confirmed. “She can handle herself. But…don’t tell her I said this: I’d feel better if you sent people to cover her specifically while she’s working. Call it a big brother thing.”\n\n\nFor the first time that day, Ayanna smiled. “I’ll cover her personally, along with a couple of my best. You don’t need to worry. Just focus on getting Claire.”",
+      "start": 4224,
+      "end": 4775
+    },
+    {
+      "fact": "白玫瑰计划从图书馆南北紧急出口进入空置员工室，在克莱尔讲话时从两侧向军人开火而不射平民，借人群奔逃制造带走克莱尔的机会。",
+      "anchor": "Ayanna had a contact at the library that’d let us in via an emergency exit on the south and north sides of the building, into staff rooms that would be empty because the library was closed for the event. The Delta military would be formed in a circle around the crowd, keeping order and acting as security as Claire gave her speech and then talked to people one-on-one afterwards.\n\n\nWhen Claire came to the podium, the two White Rose forces were supposed to come out and fire on the military from both sides. The targets were always soldiers; the White Rose didn’t fire on civilians. The idea was that the firefight would cause chaos, force the military to engage with the White Rose, and the civilians would scatter, trying to escape. Claire, with her bodyguard busy, would probably do the same, and that small window was my chance to reach her and get her out of there before anyone was looking for her.",
+      "start": 8443,
+      "end": 9348
+    },
+    {
+      "fact": "米利夏指挥官埃弗雷特通报，秩序组织黑入了音响系统播放吉姆·J的声音，且可能不是直播；他要求众人保持位置，等待完整情况。",
+      "anchor": "This fucking guy, I fumed. My instincts told me to go out into the hall, but one of the militia commanders—a guy called Everett—appeared in the doorway.\n\n\n“He’s not physically here,” he announced to the room. “The Order’s hacked into the sound system and they’re broadcasting his voice. It may not even be live. For now, hold your positions. We don’t have the full picture of what’s going on yet.”",
+      "start": 10283,
+      "end": 10680
+    },
+    {
+      "fact": "约翰不愿继续等待，走向门口；紧接着一声巨响和巨大撞击声出现，数百人尖叫着逃命。",
+      "anchor": "So done listening to this fuckhead. I was pushing my way to the door through the crowd of militia members, determined to do something, anything, that wasn’t sitting here waiting for the Order to turn up.\n\n\nIt was when I reached the door that a colossal boom rang out, followed by an enormous crash and the screams of hundreds of people suddenly running for their lives.",
+      "start": 11100,
+      "end": 11469
+    }
+  ]
+}
