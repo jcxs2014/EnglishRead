@@ -1,0 +1,62 @@
+| chicken-runs | （释义待填） | Past the last cottages, past the chicken-runs, up to where the lane gives out into pasture. |
+| hay-store | （释义待填） | I was a coward in the hay-store. |
+| careful fingers | （释义待填） | There's no knot in it for your careful fingers. |
+| coin you're | （释义待填） | Now you've found the kind that costs, and I'm the coin you're paying it out of. |
+| days | （释义待填） | You've stood at the edge of this village all your days hungering for the far side of those trees, and you'll die in sight of this well. |
+| cage | （释义待填） | They built you a cage, and it took. |
+| anger arrives | （释义待填） | Then the anger arrives in me. |
+| bucket | （释义待填） | All of her takes it, one step back she doesn't choose, the bucket knocking her knee, water going over into the frost. |
+| breath | （释义待填） | Only her breath, white in the air between us, and the small dry tick of leaves coming down at the wood's edge. |
+| blue drains | （释义待填） | The blue drains out of the dusk while the fight wears down to the same few stones, thrown back and forth with less and less arm behind them. |
+| arms | （释义待填） | By the end we're standing a long way apart for two women within arm's reach, her arms crossed, my face shut. |
+| lane | （释义待填） | Down through the frost-stiffened grass, past the hay-store without a glance to spare for it, onto the lane. |
+| anger | （释义待填） | It has manners, my anger. |
+| permitted | （释义待填） | For it is not permitted unto her to speak, but to be under obedience. |
+| obedience | （释义待填） | For it is not permitted unto her to speak, but to be under obedience. |
+| father's | （释义待填） | Margot draws her father's water at the day's end, whatever the season, so at the day's end I go to the well and wait for her. |
+| couldn't | （释义待填） | Margot couldn't hide in an empty field. |
+| whistling | （释义待填） | Down the lane a man patches a sheep-hurdle by feel, whistling over the work, and nobody hushes him. |
+| treeline | （释义待填） | Nobody watches the treeline while the light goes. |
+| shoulders | （释义待填） | She comes up the lane with the yoke across her shoulders, sees me at the well-head, and doesn't slow. |
+| well-head | （释义待填） | She comes up the lane with the yoke across her shoulders, sees me at the well-head, and doesn't slow. |
+| wherever | （释义待填） | All the years before them, whatever she carried and wherever she was bound, Margot slowed when she saw me. |
+| anybody's | （释义待填） | There's one place we've never needed anybody's leave in. |
+| cottages | （释义待填） | Past the last cottages, past the chicken-runs, up to where the lane gives out into pasture. |
+| silences | （释义待填） | I've kept silences with Margot. |
+| threshing | （释义待填） | Two days of threshing it out. |
+| happened | （释义待填） | What happened there was true. |
+| leavings | （释义待填） | You're owed better than the leavings I handed you. |
+| threshed | （释义待填） | All of it threshed and ready, and under that level voice of hers it goes to chaff. |
+| practice | （释义待填） | I've had no practice finding out, and two days ago I wounded the surest love I had sooner than sit still inside the not-knowing. |
+| tiredness | （释义待填） | When she speaks again the anger has gone out of her voice, and what's underneath is tiredness, which frightens me more. |
+| frightens | （释义待填） | When she speaks again the anger has gone out of her voice, and what's underneath is tiredness, which frightens me more. |
+| hungering | （释义待填） | You've stood at the edge of this village all your days hungering for the far side of those trees, and you'll die in sight of this well. |
+| patience | （释义待填） | And you'll call the rot patience. |
+| flinches | （释义待填） | Margot flinches. |
+| knocking | （释义待填） | All of her takes it, one step back she doesn't choose, the bucket knocking her knee, water going over into the frost. |
+| flinching | （释义待填） | I was where the flinching stopped. |
+| finished | （释义待填） | Her face hasn't even finished changing. |
+| changing | （释义待填） | Her face hasn't even finished changing. |
+| evening's | （释义待填） | One evening's worth. |
+| reckoning | （释义待填） | It was him you were reckoning the cost against. |
+| goodness | （释义待填） | She says my goodness is the dearest lie I keep. |
+| standing | （释义待填） | By the end we're standing a long way apart for two women within arm's reach, her arms crossed, my face shut. |
+| mistaking | （释义待填） | I'd rather have my own empty hands than keep mistaking scraps for a life. |
+| sentence | （释义待填） | She watches me not finish, and nods once, taking the unfinished sentence for the honest answer she's been asking me for all along. |
+| company's | （释义待填） | It's been taught, same as the rest of me, to wait until the company's gone. |
+| expecting | （释义待填） | I stand in the cold and let it come, expecting it to rise and pass the way weather passes. |
+| swallowed | （释义待填） | Every fury I've ever swallowed went down and stayed down. |
+| answering | （释义待填） | My fingers stop answering for the cold, and the fury holds where it is, keeping every cruel word of the hour bright, hers and mine both. |
+| somewhere | （释义待填） | A man would have somewhere. |
+| forgiven | （释义待填） | A man could shout in a tavern, break a gate, walk to another parish and come home a year later, forgiven. |
+| Tomorrow | （释义待填） | Tomorrow. |
+| brothers | （释义待填） | She feeds the hens behind her father's house in the first light, before her brothers are up, the one hour of her day that's hers alone. |
+| sheep-hurdle | （释义待填） | Down the lane a man patches a sheep-hurdle by feel, whistling over the work, and nobody hushes him. |
+| not-knowing | （释义待填） | I've had no practice finding out, and two days ago I wounded the surest love I had sooner than sit still inside the not-knowing. |
+| saying-nothing | （释义待填） | Take the hand and let the saying-nothing do the work. |
+| underneath | （释义待填） | When she speaks again the anger has gone out of her voice, and what's underneath is tiredness, which frightens me more. |
+| unfinished | （释义待填） | She watches me not finish, and nods once, taking the unfinished sentence for the honest answer she's been asking me for all along. |
+| frost-stiffened | （释义待填） | Down through the frost-stiffened grass, past the hay-store without a glance to spare for it, onto the lane. |
+| tomorrow's | （释义待填） | Tonight's harm, tomorrow's mending, and between them nothing but a few hours of dark. |
+
+<!-- 候选 60 条（高级 7 / 进阶 40 / 基础 13）｜ 全部来自 ch31_30_the_fight.txt ｜ 词头与例句均为原文逐字 -->
