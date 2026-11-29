@@ -70,7 +70,7 @@ Then I got to work setting up the shot. I lifted a crate on top of a desk, right
 On the stage where my wife would soon appear.""
 
 **中文理解**：Hector 交代后撤守电梯、令他闩门不出直到信号；John 推箱堵门、架枪开窗、把准星压向中央公园——最后一行独立成段：礼台上，他的妻子即将登场。
-**关键词**：barricade the door / until you hear my signal / On the stage where my wife would soon appear
+**关键词**：barricade the door / until you hear my signal / where my wife would soon appear
 **为什么这样写**：四段镜头逐级收束（交代→堵门→架枪→落点），把全章的焦虑压进一个圆框；末句的独立成段是本类型最古典的 cliffhanger——目标与爱人重叠成一格。
 **读者视角提示**：本章到此为止不解释「他要打谁」——读者带着这一格瞄准镜进下一章，作者要的就是这口悬着的心。
 
