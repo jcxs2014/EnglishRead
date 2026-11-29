@@ -1,0 +1,67 @@
+{
+ "book": "the-sole-survivor-by-e-s-luck",
+ "chapter": "ch21",
+ "text": "notes/books/novels/the-sole-survivor-by-e-s-luck/text/ch21_21_john.txt",
+ "facts": [
+  {
+   "fact": "The Onyx 反差开场：不是阴湿据点而是霓虹镜面夜店——感官过载到连 Kimmy 都揉眼。",
+   "anchor": "The Onyx was slick, with black polished floors and countertops,",
+   "start": 450,
+   "end": 513
+  },
+  {
+   "fact": "Immortal’s Eye 鸡尾酒被下迷药（致幻剂，供入会者出 visions）——John 想起 Claire 曾被这样灌过一次；两人只假装喝。",
+   "anchor": "because they’re spiked with psychedelics.",
+   "start": 7913,
+   "end": 7954
+  },
+  {
+   "fact": "暗门机关：按特定砖块→墙内旋开土洞；尽头小室只有火把与地上巨幅金眼图腾。",
+   "anchor": "someone had painted the floor with a giant golden eye emblem.",
+   "start": 9432,
+   "end": 9493
+  },
+  {
+   "fact": "John 对 Holly 的信任论证：她没杀过 Claire（Cave 出逃是她放的）、Red Zone 也是她帮的忙——Claire 是她唯一的软肋。",
+   "anchor": "Claire’s always been Holly’s weakness—maybe her only one.",
+   "start": 10570,
+   "end": 10627
+  },
+  {
+   "fact": "Jim J 录像布道：「Odessa’s children」们被拣选、如星永燃——招募话术已从财富许诺完全转向永生。",
+   "anchor": "Odessa’s eternal reward for her children?",
+   "start": 14089,
+   "end": 14130
+  },
+  {
+   "fact": "重磅揭秘 IMMORTALIS：Omega 造的不老药、Regenerex 同源技术+增强成分；定期注射延寿、大剂量可对伤病免疫——「不老的仙丹解锁了」。",
+   "anchor": "Developed with the same technology as Regenerex",
+   "start": 14863,
+   "end": 14910
+  },
+  {
+   "fact": "Delta 深处与各 compound 都有生产设施；Order 的使命就是夺取它们、清洗「不信者」与他们的 Sole Survivor。",
+   "anchor": "there are facilities that produce this precious compound of immortality.",
+   "start": 16044,
+   "end": 16116
+  },
+  {
+   "fact": "John 的动机推理闭环：Jim J 要夺 Delta 是为扩产能；杀光其他人=药更多；追随者疯狂的原因「他们被告知会变富且不死——而这不是虚张声势」。",
+   "anchor": "he needed to increase the manufacturing capacity of this miracle drug.",
+   "start": 16594,
+   "end": 16664
+  },
+  {
+   "fact": "Julius 是否也可免疫？Holly 不确定——「Jim J 用量超过他该用的量，我不知道免疫到底是不是本来就该发生的」。",
+   "anchor": "like Jim J takes more than he’s supposed to.",
+   "start": 18523,
+   "end": 18567
+  },
+  {
+   "fact": "家庭对峙：Holly 咬死「那男人不是我父亲」；John 的判词——她只指望姐姐来收拾烂摊子因为妈妈根本不管；「如果有人让我在背叛妹妹和死之间选，我会选死」——带 Kimmy 扬长而去。",
+   "anchor": "That man is not my father,",
+   "start": 19337,
+   "end": 19363
+  }
+ ]
+}
