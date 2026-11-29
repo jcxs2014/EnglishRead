@@ -1,0 +1,53 @@
+{
+  "chapter": "ch11",
+  "facts": [
+    {
+      "fact": "尤利乌斯在金字塔宴会厅的直播晚宴上，把克莱尔包装成白玫瑰大使与希望象征，尽管她知道自己从未做这些事。",
+      "anchor": "Or at least it was for me, sitting at Julius’s table, watching as he gave a drawling speech at the podium about the fight against the Order, the disloyalty and disgrace of the White Rose Militia, and then, at last, about my efforts to act as an ambassador to them and a symbol of hope for all the people of the compounds. Of course, I’d done no such thing, but I was learning that it hardly mattered in that man’s world.\n\n\nThey’d held the dinner inside a small, lavishly decorated ballroom in the Pyramid. As promised, the entire spectacle was being broadcasted live across all the compounds via drone cameras, which hovered around the room like bizarre flying insects. I’d never seen them at the Cave before, so I figured they must be for special events. I felt ill at the thought.",
+      "start": 77,
+      "end": 859
+    },
+    {
+      "fact": "宴会上上流社会尊敬克莱尔，军方高层却怀疑她；汉密尔顿说只有他、其团队和军方高层知道真相，普通士兵只接受官方说法。",
+      "anchor": "The guests were mostly high-ranking officials and military brass. The Director of Agricultural Lab Technology, for example, or General Matheson, who oversaw the Delta’s entire defence strategy. They were all dressed to the nines, and the way they looked at me didn’t do anything to settle my stomach. The high-society types looked at me with respect—with awe, even. The military brass, however, eyed me with suspicion, because they likely knew the truth about me. They were going along with the strategy because those were their orders. Major Hamilton—who stood off to the side, as my personal bodyguard—told me that only he, his team, and the brass knew the truth about me. The rest of the rank-and-file believed whatever they were told.",
+      "start": 862,
+      "end": 1600
+    },
+    {
+      "fact": "尤利乌斯牵着克莱尔上台，数千人正在观看；提词器没能让她镇定，她因紧身胸衣和紧张几乎无法深呼吸。",
+      "anchor": "Oh God. My stomach heaved as Julius took my hand and led me to the podium, and I felt like I was suffocating. I stood at the podium and looked at the cameras with a stupid, wide-eyed stare. Thousands of people were watching me, and for a brief moment, I wasn’t sure I’d ever been more afraid. I had nothing of value to say to them. As a teacher, I’d found public speaking challenging but not impossible because I’d had actual knowledge to share, and that’d always been my strength.\n\n\nThere was a teleprompter ahead of me with words I was supposed to be reading, but I was frozen. I was terrified that I was about to be sick, live on air, and I couldn’t take a proper deep breath because I was squeezed into a corset that felt like a vise. I gave a couple silly-sounding pants, and Julius gave me a pointed stare, smiling through gritted teeth.",
+      "start": 2585,
+      "end": 3428
+    },
+    {
+      "fact": "克莱尔最终靠逐句读提词器完成演讲，获得礼貌而热烈的掌声；她认为自己完成了必须做的事。",
+      "anchor": "And somehow, I rallied and started reading the teleprompter. I couldn’t have repeated anything I said during the short speech afterward; it was all a blur. I only remembered taking one short breath at a time, focusing only on getting through the next sentence. Polite but enthusiastic applause followed, and I let out a long sigh of relief, even though I was still deeply uncomfortable.\n\n\nBut I made it, I told myself, with a touch of pride. I did what I had to do.",
+      "start": 4005,
+      "end": 4470
+    },
+    {
+      "fact": "克莱尔向汉密尔顿抱怨波莉把胸衣系得太紧；他允许她去后方洗手间脱下胸衣，并愿替她向尤利乌斯承担责任。",
+      "anchor": "“This corset is suffocating me,” I answered in a bare whisper. “Polly laced me so tight, I feel like I’m about to faint.”\n\n\nI suddenly had a flicker of realization: this was probably her revenge. She probably hoped I’d fall flat on my face in front of everyone.\n\n\nHis lips twitched. “Why didn’t you say so? There’s a private restroom at the back. Go take it off and come back.”\n\n\n“But we’re about to start,” I said, worried. “Julius won’t like it.”\n\n\n“Just be quick,” Hamilton said, shooing me. “We’ll let him blame me for giving you permission.”",
+      "start": 4699,
+      "end": 5245
+    },
+    {
+      "fact": "一位老人把家族传下来的古镜送给克莱尔，并说女儿在与秩序的一次巡逻冲突中丧生、妻子和女儿都已不在。",
+      "anchor": "He reached into the pocket of his jacket and presented a small object to me. As I took it, I realized it was a small, antique hand mirror with exquisite details and gold vermeil on the edges. No doubt it was an artifact from the Old World, and at least a couple hundred years old. Such things were incredibly rare in the compounds; we had photos and videos galore, because there’d been an active effort to digitize and preserve it before the Fall. Most historical artifacts, however, were left for the Wasteland, outside of personal collections that people brought with them.\n\n\n“My daughter,” the old man began, but his voice briefly faltered. He cleared his throat and started again. “I lost my daughter in a skirmish with the Order when she was out on patrol. This mirror was her most prized possession, because it was passed down in our family for generations, even after the Fall. I thought, with your interest in history, you might enjoy it.”",
+      "start": 8712,
+      "end": 9659
+    },
+    {
+      "fact": "克莱尔最终收起情绪，没有流泪，并以整晚对宾客使用的疏离、冷淡笑容回应老人；老人察觉变化，也变得正式而冷淡。",
+      "anchor": "So, I composed myself. I didn’t shed any tears. I straightened my back and gave him the same distant, dispassionate smile I’d given everyone all evening.\n\n\n“Thank you, Henry, for the gift,” I said politely. “You have my condolences for your loss.”\n\n\nHenry’s expression shifted, as if he knew something had changed. He observed me shrewdly, and his own demeanour became colder, more closed. The corners of his mouth turned down, and he looked disappointed.\n\n\n“You are welcome, Sole Survivor,” he replied formally. “I still believe if anyone can bring peace to the Delta, it’s you.”",
+      "start": 12164,
+      "end": 12744
+    },
+    {
+      "fact": "当晚新闻报道三名抗议者被杀、多人受伤；克莱尔认为画面中的人更像平民，并意识到自己虽非自愿仍在帮助杀害他们的政权。",
+      "anchor": "Later that night, the news came: three protestors had been killed and several others injured. The report was that they were part of the White Rose, but when they showed footage of them before the military raid, they didn’t look like militia members to me. They looked like civilians, disorganized and outnumbered, but brave enough to still resist.\n\n\nI wiped my eyes and shut off the television. Sitting up in a bed large enough for three, I was disgusted at myself. Here I was, in the Mayor’s beautiful house, insulated from everything those protestors had gone through, and helping the regime that killed them. It wasn’t my choice, but it was still the truth.",
+      "start": 13790,
+      "end": 14450
+    }
+  ]
+}
