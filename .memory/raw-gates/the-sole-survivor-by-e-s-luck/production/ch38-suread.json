@@ -1,0 +1,55 @@
+{
+ "book": "the-sole-survivor-by-e-s-luck",
+ "chapter": "ch38",
+ "text": "notes/books/novels/the-sole-survivor-by-e-s-luck/text/ch38_38_john.txt",
+ "facts": [
+  {
+   "fact": "John 得知 Asha 趁他不在来见 Claire，怒问她为何不拒绝；Claire 说「她救过我，我不信她，但这点算数」。",
+   "anchor": "You did what?",
+   "start": 35,
+   "end": 48
+  },
+  {
+   "fact": "争吵后 John 意识到自己在伤害重伤未愈的妻子；Claire 说「我厌倦愤怒、战斗与仇恨」——两人和好。",
+   "anchor": "I’m so tired of being angry,",
+   "start": 1567,
+   "end": 1595
+  },
+  {
+   "fact": "Cade/Leo/Asha/Dom 进来问责：他们要知道 Julius 如何毁掉 Cade 的旧 compound；Leo 承认威胁是错误。",
+   "anchor": "We need to talk,",
+   "start": 3402,
+   "end": 3418
+  },
+  {
+   "fact": "Claire 选择讲出全部真相——从被掳到 Delta 崩塌；Dom 问 Jim J 是否仍在，Leo 想加入白玫瑰当军医。",
+   "anchor": "They deserve to know the truth,",
+   "start": 4450,
+   "end": 4481
+  },
+  {
+   "fact": "John 与 Cade 的路线冲突：John 认为 Jim J 杀不死，Cade 认为 Julius 能死就说明有弱点；John 骂他们拿重伤 Claire 当战争资源。",
+   "anchor": "We want to help them,",
+   "start": 5929,
+   "end": 5950
+  },
+  {
+   "fact": "Dom 的冷句：她知道 elite circle 的内幕；Cade 说这是她的战斗（父亲被杀、母亲妹妹被带走）。",
+   "anchor": "There must be a reason, and I intend to find out what it is.",
+   "start": 6454,
+   "end": 6514
+  },
+  {
+   "fact": "John 终止访谈：「Go die in whatever wars you like, but you’ll do it without us」——护送 Claire 离开。",
+   "anchor": "She’s been on the inside of the elite circle Julius created.",
+   "start": 8857,
+   "end": 8917
+  },
+  {
+   "fact": "归途：Claire 在身后轻声道谢；John 吻她太阳穴，把担忧留给自己。",
+   "anchor": "The interview is over.",
+   "start": 9618,
+   "end": 9640
+  }
+ ]
+}
