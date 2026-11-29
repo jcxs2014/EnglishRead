@@ -1,0 +1,519 @@
+{
+  "chapter": 15,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/the-sole-survivor-by-e-s-luck/ch15 every breath you take.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/the-sole-survivor-by-e-s-luck/text/ch15_15_john.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "My eyes burned, and my chest ached. When I got there, there was an empty mug on her desk, and without giving it much tho",
+          "ok": true,
+          "pos": 544
+        }
+      ],
+      "words": 35
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "I was so angry that I could barely speak. It felt good to break something, so I considered Ayanna’s computer keyboard ne",
+          "ok": true,
+          "pos": 790
+        }
+      ],
+      "words": 32
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "She saw our situation and she made the choice that would save us, though I doubt that was at the front of her mind. She ",
+          "ok": true,
+          "pos": 1285
+        }
+      ],
+      "words": 38
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "“Christ, you’re fucking her,” I said, rubbing my eye. “That’s what this shit is about? So, during that week when you wer",
+          "ok": true,
+          "pos": 2458
+        }
+      ],
+      "words": 35
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "I ignored her, fixing Ayanna with a hostile glare",
+          "ok": true,
+          "pos": 3140
+        },
+        {
+          "text": "I strode to the door, where she still stood",
+          "ok": true,
+          "pos": 3242
+        },
+        {
+          "text": "When she still didn’t move, I shoved past her, leaving Kimmy sputtering behind me",
+          "ok": true,
+          "pos": 3489
+        }
+      ],
+      "words": 34
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "And then, on top of holding my wife hostage from me, you try to rope my sister in with you, to turn her against me.” Kim",
+          "ok": true,
+          "pos": 2957
+        }
+      ],
+      "words": 30
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "She’d have never been able to live with it, even if you and Kimmy escaped, and you know it. She couldn’t deliberately sa",
+          "ok": true,
+          "pos": 4273
+        }
+      ],
+      "words": 29
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "Damn you and your soft heart, Claire, I thought, but without real conviction. I loved her soft heart. It made me remembe",
+          "ok": true,
+          "pos": 4564
+        }
+      ],
+      "words": 38
+    },
+    {
+      "block": "原句9",
+      "no": 9,
+      "segments": [
+        {
+          "text": "I still think Claire made the decision she wanted to make",
+          "ok": true,
+          "pos": 5916
+        },
+        {
+          "text": "but I didn’t understand how Ayanna was holding her over your head until she said that thing at the end about never seein",
+          "ok": true,
+          "pos": 5974
+        },
+        {
+          "text": "“We’ve slept together a couple times. She acts like she might want something more",
+          "ok": true,
+          "pos": 6458
+        }
+      ],
+      "words": 50
+    },
+    {
+      "block": "原句10",
+      "no": 10,
+      "segments": [
+        {
+          "text": "You two have a language all your own, a world that none of the rest of us are part of. You look at her like she’s every ",
+          "ok": true,
+          "pos": 8032
+        }
+      ],
+      "words": 37
+    },
+    {
+      "block": "原句11",
+      "no": 11,
+      "segments": [
+        {
+          "text": "When something bad happens to her and there’s nothing you can do about it. When your whole heart is walking outside your",
+          "ok": true,
+          "pos": 8956
+        }
+      ],
+      "words": 42
+    },
+    {
+      "block": "原句12",
+      "no": 12,
+      "segments": [
+        {
+          "text": "“Whoever they are, they’re not ours. My money is on them being Order members posing as us, which is its own problem.”",
+          "ok": true,
+          "pos": 10918
+        },
+        {
+          "text": "“My best guess is that it’s because the Sire doesn’t really see us as a real threat, unlike the Order",
+          "ok": true,
+          "pos": 11119
+        }
+      ],
+      "words": 43
+    },
+    {
+      "block": "原句13",
+      "no": 13,
+      "segments": [
+        {
+          "text": "“My best guess is that it’s because the Sire doesn’t really see us as a real threat, unlike the Order. Posing as us puts",
+          "ok": true,
+          "pos": 11119
+        }
+      ],
+      "words": 49
+    },
+    {
+      "block": "原句14",
+      "no": 14,
+      "segments": [
+        {
+          "text": "“Help me find a way to meet Claire. Even just for an hour or so",
+          "ok": true,
+          "pos": 11742
+        },
+        {
+          "text": "“I can’t say that isn’t fair, given the circumstances",
+          "ok": true,
+          "pos": 11873
+        },
+        {
+          "text": "which is why I already asked Gizzi about figuring out a way to bypass their surveillance on the Mayor’s house, where Cla",
+          "ok": true,
+          "pos": 11924
+        }
+      ],
+      "words": 47
+    },
+    {
+      "block": "原句15",
+      "no": 15,
+      "segments": [
+        {
+          "text": "Only for short bursts, though—a few minutes at a time, before the system kicks her out. There’s only one camera in the g",
+          "ok": true,
+          "pos": 12164
+        }
+      ],
+      "words": 43
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 26,
+        "关键词": 0,
+        "为什么这样写": 43,
+        "读者视角提示": 20
+      },
+      "cjk_ratio": {
+        "中文理解": 0.65,
+        "关键词": 0.0,
+        "为什么这样写": 0.91,
+        "读者视角提示": 0.91
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 33,
+        "关键词": 0,
+        "为什么这样写": 31,
+        "读者视角提示": 34
+      },
+      "cjk_ratio": {
+        "中文理解": 0.72,
+        "关键词": 0.0,
+        "为什么这样写": 0.61,
+        "读者视角提示": 0.87
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 36,
+        "关键词": 0,
+        "为什么这样写": 36,
+        "读者视角提示": 24
+      },
+      "cjk_ratio": {
+        "中文理解": 0.62,
+        "关键词": 0.0,
+        "为什么这样写": 0.51,
+        "读者视角提示": 0.86
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 40,
+        "关键词": 0,
+        "为什么这样写": 43,
+        "读者视角提示": 32
+      },
+      "cjk_ratio": {
+        "中文理解": 0.73,
+        "关键词": 0.0,
+        "为什么这样写": 0.64,
+        "读者视角提示": 0.78
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 19,
+        "关键词": 0,
+        "为什么这样写": 36,
+        "读者视角提示": 25
+      },
+      "cjk_ratio": {
+        "中文理解": 0.51,
+        "关键词": 0.0,
+        "为什么这样写": 0.71,
+        "读者视角提示": 0.93
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 20,
+        "关键词": 0,
+        "为什么这样写": 40,
+        "读者视角提示": 32
+      },
+      "cjk_ratio": {
+        "中文理解": 0.61,
+        "关键词": 0.0,
+        "为什么这样写": 0.75,
+        "读者视角提示": 0.86
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 35,
+        "关键词": 0,
+        "为什么这样写": 42,
+        "读者视角提示": 27
+      },
+      "cjk_ratio": {
+        "中文理解": 0.65,
+        "关键词": 0.0,
+        "为什么这样写": 0.67,
+        "读者视角提示": 0.93
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 37,
+        "关键词": 0,
+        "为什么这样写": 42,
+        "读者视角提示": 33
+      },
+      "cjk_ratio": {
+        "中文理解": 0.71,
+        "关键词": 0.0,
+        "为什么这样写": 0.57,
+        "读者视角提示": 0.89
+      }
+    },
+    {
+      "block": "原句9",
+      "cjk": {
+        "中文理解": 24,
+        "关键词": 0,
+        "为什么这样写": 37,
+        "读者视角提示": 21
+      },
+      "cjk_ratio": {
+        "中文理解": 0.44,
+        "关键词": 0.0,
+        "为什么这样写": 0.8,
+        "读者视角提示": 0.78
+      }
+    },
+    {
+      "block": "原句10",
+      "cjk": {
+        "中文理解": 30,
+        "关键词": 0,
+        "为什么这样写": 20,
+        "读者视角提示": 25
+      },
+      "cjk_ratio": {
+        "中文理解": 0.55,
+        "关键词": 0.0,
+        "为什么这样写": 0.57,
+        "读者视角提示": 0.69
+      }
+    },
+    {
+      "block": "原句11",
+      "cjk": {
+        "中文理解": 38,
+        "关键词": 0,
+        "为什么这样写": 26,
+        "读者视角提示": 31
+      },
+      "cjk_ratio": {
+        "中文理解": 0.75,
+        "关键词": 0.0,
+        "为什么这样写": 0.43,
+        "读者视角提示": 0.89
+      }
+    },
+    {
+      "block": "原句12",
+      "cjk": {
+        "中文理解": 27,
+        "关键词": 0,
+        "为什么这样写": 30,
+        "读者视角提示": 18
+      },
+      "cjk_ratio": {
+        "中文理解": 0.66,
+        "关键词": 0.0,
+        "为什么这样写": 0.68,
+        "读者视角提示": 0.95
+      }
+    },
+    {
+      "block": "原句13",
+      "cjk": {
+        "中文理解": 67,
+        "关键词": 0,
+        "为什么这样写": 39,
+        "读者视角提示": 29
+      },
+      "cjk_ratio": {
+        "中文理解": 0.67,
+        "关键词": 0.0,
+        "为什么这样写": 0.51,
+        "读者视角提示": 0.72
+      }
+    },
+    {
+      "block": "原句14",
+      "cjk": {
+        "中文理解": 29,
+        "关键词": 0,
+        "为什么这样写": 47,
+        "读者视角提示": 17
+      },
+      "cjk_ratio": {
+        "中文理解": 0.49,
+        "关键词": 0.0,
+        "为什么这样写": 0.71,
+        "读者视角提示": 0.89
+      }
+    },
+    {
+      "block": "原句15",
+      "cjk": {
+        "中文理解": 36,
+        "关键词": 0,
+        "为什么这样写": 38,
+        "读者视角提示": 37
+      },
+      "cjk_ratio": {
+        "中文理解": 0.72,
+        "关键词": 0.0,
+        "为什么这样写": 0.69,
+        "读者视角提示": 0.88
+      }
+    }
+  ],
+  "form": {
+    "h1": "15. Chapter 15",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 15,
+    "block_median": 11,
+    "block_range": [
+      7,
+      15
+    ],
+    "profile": "novels",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 15,
+    "quote_long": 0,
+    "segments": 22,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 2406,
+    "block_target": [
+      4,
+      8
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 38 章中位 11、最高 15（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

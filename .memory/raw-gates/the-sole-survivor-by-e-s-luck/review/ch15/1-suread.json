@@ -1,0 +1,53 @@
+{
+  "chapter": "ch15",
+  "facts": [
+    {
+      "fact": "John 眼睛刺痛、胸口作痛，随后拿起桌上的空杯子砸向墙壁。",
+      "anchor": "My eyes burned, and my chest ached. When I got there, there was an empty mug on her desk, and without giving it much thought, I picked it up and smashed it against the wall.",
+      "start": 564,
+      "end": 737
+    },
+    {
+      "fact": "John 直接质问 Kimmy 是否在与 Ayanna 发生性关系，并追问她是否在回营那一周开始与 Ayanna 上床。",
+      "anchor": "“Christ, you’re fucking her,” I said, rubbing my eye. “That’s what this shit is about? So, during that week when you were back at the camp, you suddenly decided to jump into bed with her?”",
+      "start": 2548,
+      "end": 2736
+    },
+    {
+      "fact": "Ayanna 不肯让路时，John 推开她离开，把 Kimmy 留在原地。",
+      "anchor": "When she still didn’t move, I shoved past her, leaving Kimmy sputtering behind me.",
+      "start": 3641,
+      "end": 3723
+    },
+    {
+      "fact": "John 逐渐认识到，即使自己和 Kimmy 能逃脱，Claire 也无法忍受故意牺牲任何人来自救，连陌生人也不例外。",
+      "anchor": "More than pissed, a voice in my head insisted. She’d have never been able to live with it, even if you and Kimmy escaped, and you know it. She couldn’t deliberately sacrifice anyone to save herself—not even strangers.",
+      "start": 4395,
+      "end": 4612
+    },
+    {
+      "fact": "Kimmy 承认她与 Ayanna 睡过几次，Ayanna 似乎想要更深入的关系，但她自己也不确定。",
+      "anchor": "We’ve slept together a couple times. She acts like she might want something more. But I don’t know.”",
+      "start": 6721,
+      "end": 6821
+    },
+    {
+      "fact": "Ayanna 否认那些人是己方成员，并怀疑他们是 Order 成员冒充己方；她还指出这会带来新的问题。",
+      "anchor": "“No. Whoever they are, they’re not ours. My money is on them being Order members posing as us, which is its own problem.”",
+      "start": 11339,
+      "end": 11460
+    },
+    {
+      "fact": "John 提出条件：帮他找到与 Claire 见面的办法，哪怕只有一小时左右；他承诺转交任何有用的情报。",
+      "anchor": "“Help me find a way to meet Claire. Even just for an hour or so. I promise to pass on anything useful I learn.”",
+      "start": 12209,
+      "end": 12320
+    },
+    {
+      "fact": "Ayanna 说 Gizzi 能短暂侵入对方的实时监控，每次仅数分钟；花园只有一台摄像机，由主卧套房俯瞰。",
+      "anchor": "“She’s able to hack into the live feed on their surveillance cameras. Only for short bursts, though—a few minutes at a time, before the system kicks her out. There’s only one camera in the garden, which is overlooked by the master suite.",
+      "start": 12579,
+      "end": 12816
+    }
+  ]
+}
