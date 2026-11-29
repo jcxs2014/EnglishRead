@@ -1,0 +1,61 @@
+{
+ "book": "the-sole-survivor-by-e-s-luck",
+ "chapter": "ch09",
+ "text": "notes/books/novels/the-sole-survivor-by-e-s-luck/text/ch09_9_claire.txt",
+ "facts": [
+  {
+   "fact": "晚宴前她定下表演策略：甜言蜜语装出被白房驯服的样子——「我只后悔没把铜像扔在你头上」；知道 John 活着后，唯一选项就是回到他身边。",
+   "anchor": "I’d stab him in the back at the first opportunity.",
+   "start": 3733,
+   "end": 3783
+  },
+  {
+   "fact": "Julius 的驯化规则：给我的越多，奖赏越多；惩罚只因直接违令——把暴政写成 KPI。",
+   "anchor": "Punishment only comes with direct defiance of my orders.",
+   "start": 4186,
+   "end": 4242
+  },
+  {
+   "fact": "她的「道歉」奏效：Julius 坚信她已想通、甚至把白房说成不施加进一步强制力的仁慈——他要相信的谎言永远好卖。",
+   "anchor": "I knew no more punishment would be necessary once you’d come to your senses,",
+   "start": 5316,
+   "end": 5392
+  },
+  {
+   "fact": "病毒起源：从未被证实；「知情者」圈内普遍接受生物武器失控说——可能是当年的竞争者或海外同行造的。",
+   "anchor": "someone developed a bioweapon that simply got out of control.",
+   "start": 9518,
+   "end": 9579
+  },
+  {
+   "fact": "Omega Corporation 前史：硅谷生物技术公司，做人体植入芯片与扫描器；监管机构多次想关掉它，南边政府「和多数人一样讲交易」。",
+   "anchor": "It began as a biotechnology company in what was, back then, called Silicon Valley.",
+   "start": 11917,
+   "end": 11999
+  },
+  {
+   "fact": "compound 在病毒出现前就在建：数十亿美元投入，首批住户几乎就要入住——世界末日只是提前收房。",
+   "anchor": "They were nearly ready for their first residents when the virus first appeared.",
+   "start": 13682,
+   "end": 13761
+  },
+  {
+   "fact": "Operation Abandon Ship：各国政府交出全部资源与主权，换取精英席位——他们更在乎自己家活下去，而不是公民。",
+   "anchor": "surrender all resources and sovereignty to us,",
+   "start": 14016,
+   "end": 14062
+  },
+  {
+   "fact": "新契约：履行角色+危机期间每周陪晚餐，表现好换几个答案（Tit for tat）；父亲的事要「长期 exceptional good behaviour」。",
+   "anchor": "you will attend dinner with me every week for as long as this crisis at the Delta lasts.",
+   "start": 10866,
+   "end": 10954
+  },
+  {
+   "fact": "收尾三连：Julius 抓腕逼近「你要的是信息，这才是更贵的价码」；宣布明晚电视晚宴=她作为 Sole Survivor 的公开首秀；讲稿必须由他写。",
+   "anchor": "But you demand information, and in some ways, dear girl, that’s a far heftier price.",
+   "start": 15048,
+   "end": 15132
+  }
+ ]
+}
