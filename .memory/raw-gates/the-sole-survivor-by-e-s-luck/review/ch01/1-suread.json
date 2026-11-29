@@ -1,0 +1,53 @@
+{
+  "chapter": "ch01",
+  "facts": [
+    {
+      "fact": "婚礼当天，John 的妻子对他微笑，牵起他的手并亲吻他。",
+      "anchor": "When she smiled at me and took my hand and kissed me.",
+      "start": 444,
+      "end": 497
+    },
+    {
+      "fact": "John 取下俘虏的狗牌，认出对方是 Sergeant March，并再次盘问。",
+      "anchor": "“That how you want to keep playing this, Sergeant—March, is it?” I said, checking the dog tag I’d taken off him. “Fine by me. I’ve got nothing but time.”",
+      "start": 1625,
+      "end": 1778
+    },
+    {
+      "fact": "John 把烧红的刀刃按在 March 的脚底，反复向下移动刀刃继续灼烧他。",
+      "anchor": "I moved behind him and pressed the hot blade to the sole of his foot. His scream of agony was instant, and I waited a second before moving the blade lower, burning him again.",
+      "start": 2529,
+      "end": 2703
+    },
+    {
+      "fact": "John 否认 March 的说法，强调 Claire 才被掳走两周。",
+      "anchor": "“Not true,” I bit out. “She was only taken two weeks ago.”",
+      "start": 3707,
+      "end": 3765
+    },
+    {
+      "fact": "March 根据 John 的描述，说红发、高个的 Claire 是 Sole Survivor，且已被关押数月。",
+      "anchor": "“You said she’s a taller woman with red hair named Claire. That’s the Sole Survivor, and she’s been there for months. That’s what I know.”",
+      "start": 3876,
+      "end": 4014
+    },
+    {
+      "fact": "七月的一天，John 躲在树上观察一只到池塘饮水的鹿。",
+      "anchor": "It stopped at a pond below to drink, probably because the July sun was hot as fuck.",
+      "start": 4843,
+      "end": 4926
+    },
+    {
+      "fact": "John 的妹妹 Kimmy 确认他喝水后，起身接手处理鹿尸。",
+      "anchor": "Once she was satisfied that I was drinking, my sister got up and started dressing the deer carcass herself.",
+      "start": 9123,
+      "end": 9230
+    },
+    {
+      "fact": "John 起身打断 Kimmy 的责备，表示自己一直记得 Claire 牺牲的代价。",
+      "anchor": "“Enough,” I snapped, getting to my feet. “If you think I don’t feel like shit every single time I remember that fact, you’re wrong. I already said I was sorry. I have enough on my mind without you tearing me a new asshole just because I got distracted and forgot to hydrate.”",
+      "start": 10397,
+      "end": 10672
+    }
+  ]
+}

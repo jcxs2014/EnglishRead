@@ -36,32 +36,53 @@ modified: "2026-11-29"
 **为什么这样写**：逼问、热、束缚三个细节同时逼近——暴力尚未开始，环境已经替他把审讯空间压满；"fallen tree trunk" 让俘虏的无力有了具体形状。
 **读者视角提示**：开场不解释前情，读者被直接扔进审讯现场——she 是谁、为何被掳都要往后读才知道，悬念靠扣住信息维持。
 
-> **原句 4:** "“Look, buddy, I have no reason to lie to you at this point,” he said, and something in his voice rang true. “You said she’s a taller woman with red hair named Claire. That’s the Sole Survivor, and she’s been there for months."
+> **原句 4:** "I moved behind him and pressed the hot blade to the sole of his foot. His scream of agony was instant, and I waited a second before moving the blade lower, burning him again. I repeated the process until he was shaking and sobbing uncontrollably."
 
-**中文理解**：被绑的士兵抛出两条信息：被掳女人的特征与 John 描述吻合（更高、红发、名叫 Claire），以及囚方称她为 the Sole Survivor、已关押数月。叙述评注 something in his voice rang true 替读者完成判断——这次不是撒谎。
-**关键词**：rang true / the Sole Survivor / for months
-**为什么这样写**：书名从敌方口中说出——囚方给她的代号带着档案腔（That's the Sole Survivor），"for months" 三词把时间裂缝砸进叙述；再配一句 rang true 的评注，让读者和 John 一起被迫相信这条信息。
+**中文理解**：John 把烧红的刀按进 March 脚底，再向下移动反复灼烧，直到对方发抖、哭到失控。
+**关键词**：hot blade / sole of his foot / shaking and sobbing uncontrollably
+**为什么这样写**：施虐被写成可重复的工序——"waited a second" 的冷静比尖叫更冷；反复灼烧把拷问从信息交换变成纯粹的疼痛展示。
+**读者视角提示**：这一段先立住 John 的暴力现实，后文的「我不伤无辜」独白才有自我欺骗的张力。
+
+> **原句 5:** "She was only taken two weeks ago." … “Look, buddy, I have no reason to lie to you at this point,” he said, and something in his voice rang true. … “That’s the Sole Survivor, and she’s been there for months.”
+
+**中文理解**：John 坚持 Claire 两周前才被掳；被绑的士兵却称她为 the Sole Survivor，并说她已经在这里数月。两种时间线当场相撞。
+**关键词**：two weeks ago / something in his voice rang true / the Sole Survivor
+**为什么这样写**：John 的短句与士兵的长篇供词形成力量差；"for months" 把两周记忆撕开一道裂缝，书名也由此进入叙事。
 **读者视角提示**：John 坚信的时间线与此处是否相容，要等他自己开口对质才能确认——读者会先在这里卡一下，这个卡顿是作者安排的。
 
-> **原句 5:** "When they’d stolen her away from me on that beach, practically out of my arms, I’d failed at my most basic job. Now, I was useless, stuck on the outside."
+> **原句 6:** "Sitting on a high branch, I was hidden from everything…including the deer I was watching. It stopped at a pond below to drink, probably because the July sun was hot as fuck. I moved positions, sweating like a pig, trying to get a better angle on the deer."
 
-**中文理解**：前文他自评野外全能，此处掉头：she was wrong——妻子以为的 superhuman 救不了她。海滩那一幕被压进一个介词短语（practically out of my arms），失败的重量全压在 "my most basic job" 这个最朴素的表述上。
-**关键词**：practically out of my arms / most basic job / my most basic job
-**为什么这样写**：先立后破——"I wasn't superhuman" 用最短的否定句推翻妻子对他的全部想象；副词 practically 是全段的痛感来源：差一点就抓住。结尾三个贬义词连发（useless / stuck / outside）把自厌写成定位报告。
+**中文理解**：John 躲在树上观察鹿，七月酷热让他大汗淋漓；他不断换角度，却也在用打猎拖延回营地面对 Kimmy。
+**关键词**：high branch / July sun / sweating like a pig
+**为什么这样写**：狩猎场景看似悠闲，实则是回避行为；汗水与干渴提前埋下中暑的身体账单。
+**读者视角提示**：他把注意力全放在猎物上，恰恰说明自己不愿回到营地——危险先从心理漏到身体。
+
+> **原句 7:** "When they’d stolen her away from me on that beach, practically out of my arms, I’d failed at my most basic job. Now, I was useless, stuck on the outside."
+
+**中文理解**：Claire 在海滩上几乎被从他怀里夺走，他连最基本的保护都没做到；如今他自认无用，被困在 Delta 之外。
+**关键词**：practically out of my arms / most basic job / stuck on the outside
+**为什么这样写**：practically 写出「差一点就抓住」的痛感；"my most basic job" 把失败落到最朴素的职责上，useless / stuck / outside 则把自厌写成定位报告。
 **读者视角提示**：到这里读者才知道被掳的具体场景是海滩、几乎得手——本章信息挤牙膏式给出，每段补一块拼图。
 
-> **原句 6:** "“But if we don’t…you’re going to have to find a way to live without her, John.” The words stabbed me like a knife, and the pain that I’d been holding back these last two weeks was suddenly all-consuming."
+> **原句 8:** "Someone threw cool water on my face, scaring the crap out of me, and I bolted upright. Kimmy pressed her hands against my chest, preventing me from getting up. … “You fucking idiot,” she scolded, and I lay back on the grass, too tired to argue with her."
+
+**中文理解**：John 在营地倒地失去意识；Kimmy 泼水让他惊醒，又按住他不许起身，直接接管现场。
+**关键词**：cool water / preventing me from getting up / too tired to argue
+**为什么这样写**：救援先以粗暴动作出现——泼水、按压、责骂，关心被藏在命令式动词里；这也反转了 John 一贯的保护者位置。
+**读者视角提示**：身体先垮，才迫使他在下一段对话里承认自己需要被照顾。
+
+> **原句 9:** "“But if we don’t…you’re going to have to find a way to live without her, John.” The words stabbed me like a knife, and the pain that I’d been holding back these last two weeks was suddenly all-consuming."
 
 **中文理解**：Kimmy 说，如果救不回 Claire，John 必须学会没有她活下去；这句话像刀一样扎进他，两周来强压的痛瞬间吞没他。
 **关键词**：live without her / But if we / if we don’t
 **为什么这样写**：最坏的可能由别人说出口，反而绕过他的自我防御；"all-consuming" 把心理疼痛写成无法控制的洪流。
-**读者视角提示**：此前的对话全在「一定会救回」的预设里进行（"We will," I cut in 是唯一的选项），这一句把读者脚下的地板抽掉了。
+**读者视角提示**：这句把此前「一定会救回」的预设直接抽掉——读者刚看见 John 的强硬，就听见他防线崩塌的声音。
 
-> **原句 7:** "I squeezed my eyes shut and moved out of her reach. “Don’t touch me,” I said in a deathly whisper. She hesitated, and I took the opportunity to leave, to get lost in the woods once again."
+> **原句 10:** "I squeezed my eyes shut and moved out of her reach. “Don’t touch me,” I said in a deathly whisper. She hesitated, and I took the opportunity to leave, to get lost in the woods once again."
 
-**中文理解**：Kimmy 追上来想拉住他，John 闭眼躲开，用气声说出 Don't touch me，然后独自走回树林。开篇章以一次拒绝收束——他逃开的不是那只手，是手后面跟着的安慰。
+**中文理解**：John 闭眼躲开 Kimmy 的手，用气声说出 Don't touch me，随后独自走回树林。开篇章以一次拒绝收束。
 **关键词**：Don't touch me / deathly whisper / get lost in the woods
-**为什么这样写**：五个短镜头逐级降温（追—喊—躲—拒—离）；引语里没有一个情绪词，只有动作与距离（reach / touch / leave），哀恸全靠身体写。deathly 放在 whisper 上——声音低到近乎死物，比嚎哭更重。
+**为什么这样写**：三个短镜头逐级降温（躲—拒—离）；引语里没有一个情绪词，只有动作与距离（reach / touch / leave），哀恸全靠身体写。deathly 放在 whisper 上——声音低到近乎死物，比嚎哭更重。
 **读者视角提示**：结尾不给和解：他走向树林而不是帐篷。读者的担心由此从「救不救得回」扩大到「他自己会不会先垮」。
 
 ## 本章词汇
