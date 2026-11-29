@@ -31,4 +31,4 @@
 - B3 两段之间省略了 Where. Is. She?：`text/ch01_1_john.txt:29` 原文““I’m gonna ask you one more time… And this time… Where. Is. She?””。
 - B9 省略号跨 John 插话：`text/ch01_1_john.txt:236–242` 原文““But if we don’t—” / “We will” / “But if we don’t…you’re going to…””。
 
-结论：**逐字 10/10 / 对应 10/10 / 形态 10/10 / 断言 {阻断 5 · 提示 1 · 假红 0 · 跳过 0}**。
+结论：**逐字 10/10 / 对应 10/10 / 形态 10/10 / 断言（阻断 5 · 提示 1 · 假红 0 · 跳过 0）**。
