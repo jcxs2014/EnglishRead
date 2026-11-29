@@ -1,0 +1,55 @@
+{
+ "book": "the-sole-survivor-by-e-s-luck",
+ "chapter": "ch22",
+ "text": "notes/books/novels/the-sole-survivor-by-e-s-luck/text/ch22_22_claire.txt",
+ "facts": [
+  {
+   "fact": "她给 Hamilton 的热可可里下了三倍剂量安眠药（磨粉混糖）——趁他值夜守监控。",
+   "anchor": "I’d ground them down to a powder,",
+   "start": 2761,
+   "end": 2794
+  },
+  {
+   "fact": "深夜用 Hamilton 的 PID 刷进金字塔：指纹系统故障触发 override biometric verification；军事档案层需 Major 军衔方可进入。",
+   "anchor": "Override biometric verification?",
+   "start": 8059,
+   "end": 8091
+  },
+  {
+   "fact": "档案库 = 全体 compound 的中央档案：处罚文件、处决视频库（按年份/方式/罪名过滤，跨数十年、跨站点）。",
+   "anchor": "This is a central database with executions from all the compounds, not just the Delta.",
+   "start": 12257,
+   "end": 12343
+  },
+  {
+   "fact": "父亲的记录赫然在列：21.08.2084, Site 2, Ainsley——处决方式标注 X（Neil 曾在死亡证明上发现同一符号）。",
+   "anchor": "21.08.2084, Site 2, Ainsley.",
+   "start": 12688,
+   "end": 12716
+  },
+  {
+   "fact": "录像揭示罪名：叛国、煽动叛乱、窃取机密；他供出的地下网络「Starlings」已被尽数清除——「你是最后一个活着的小尾巴」。",
+   "anchor": "Starlings, I believe you call them?",
+   "start": 16531,
+   "end": 16566
+  },
+  {
+   "fact": "Julius 名场面：蚂蚁与蚁丘（你的孩子我也能碾碎）；他逼父亲求饶——「I want you to beg」；父亲求他别碰两个女儿。",
+   "anchor": "you are an ant living in my anthill.",
+   "start": 17356,
+   "end": 17392
+  },
+  {
+   "fact": "Lifeline machine 揭秘：白色实验室、银色吊舱、READY TO HARVEST——父亲死于舱内，四支注射器被银色液体灌满——「A successful harvest」：处决即收割，Immortalis 的原料是人。",
+   "anchor": "I want you to beg.",
+   "start": 18023,
+   "end": 18041
+  },
+  {
+   "fact": "父亲的手写日记扫描件也在案卷里——她全数拷贝到偷来的闪存盘；回程删掉监控，删无可删的愧疚留给黎明。",
+   "anchor": "READY TO HARVEST.",
+   "start": 20617,
+   "end": 20634
+  }
+ ]
+}
