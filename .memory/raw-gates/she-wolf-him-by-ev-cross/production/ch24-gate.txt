@@ -1,6 +1,6 @@
 单章体检：ch24  ch24 the wound and the glimpse.md
   语料：/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/she-wolf-him-by-ev-cross/text/ch24_23_the_wound_and_the_glimpse.txt
-  块数 15（本章 2310 词，建议 4–7 块；硬限 2–15｜本书 24 章中位 12、最高 15（同类书按本书分布判））
+  块数 15（本章 2310 词，建议 4–7 块；硬限 2–15｜本书 27 章中位 13、最高 15（同类书按本书分布判））
 
 【逐字】
   引语块 15，片段 15，查无 0
@@ -12,7 +12,7 @@
 【形态】
   H1 ✅：24. The Wound and the Glimpse
   导航 5 项 ✅
-  块数 15（本书中位 12，范围 5–15）
+  块数 15（本书中位 13.5，范围 5–15）
 
 【断言】
   ❓ 机器不判「谁做的/什么关系/死因/数字」——留给 R1 素读 + R3 对账。

@@ -79,11 +79,11 @@ modified: "2026-11-29"
 **为什么这样写**：选择的两次移交（她选留下/他选不取）——克制被写成进攻的反面且杀伤更大；"for some other night"给关系开出期货。
 **读者视角提示**："more than any taking would"是全书欲望的公理：她怕的不是被夺而是被尊重——这份倒错的成因就是那个没名字的旧伤。
 
-> **原句 12:** ""He's the only newcomer under God in this valley since the dying began," a man's voice says, low. "Name me another." … "He rooms at the widow's, at the edge of the lane," another says. "A man could look through that room while he's up his hill. See what a man who kills for coin keeps by his bed." … "A King's paper that might be paint, for all any of us can read of it," says a third, easy, already half decided. "He came, and the dying came with him. What kind of people would we be not to wonder.""
-**中文理解**："自死难开始，上帝之下这谷里唯一的新面孔，"一个男人的声音压得低。"再给我数一个出来。"……"他住在巷尾寡妇家。他上山的时候，谁都能进那屋看看——看看靠杀戮换钱的人床边放着什么。"……"国王的文书，我们谁读得懂？说不定是画的，"第三个说得顺口，主意已定了一半。"他来，死难跟着来。我们要是不作想，还算什么人。"
-**关键词**：newcomer / rooms / paint
-**为什么这样写**：谣言三段递进（列举/搜查/定调）——"already half decided"宣告结论先行于证据；"not to wonder"把猎巫包装成美德。
-**读者视角提示**：连接 ch10 的倒计时（"a week before this gets there"）——钟表走到头了；搜查房间的提议是行动的前奏，下一章将兑现。
+> **原句 12:** ""He's the only newcomer under God in this valley since the dying began," a man's voice says, low. "Name me another." … "He rooms at the widow's, at the edge of the lane," another says. "A man could look through that room while he's up his hill. See what a man who kills for coin keeps by his bed.""
+**中文理解**："自死难开始，上帝之下这谷里唯一的新面孔，"一个男人的声音压得低。"再给我数一个出来。"……"他住在巷尾寡妇家，"另一个说。"他上山的时候，谁都能进那屋看看——看看靠杀戮换钱的人床边放着什么。"
+**关键词**：newcomer / rooms / coin
+**为什么这样写**：谣言两段递进（列举/搜查）——低声起的头让匿名者免责；搜查提议把怀疑推进到私人空间的门槛上。
+**读者视角提示**：连接 ch10 的倒计时（"a week before this gets there"）——钟表走到头了；"看床边放什么"是搜查的前奏，隔墙的耳朵已经开始执行。
 
 > **原句 13:** "I've seen this village make a monster out of less. And the hard fairness in me rises against it, hot and sudden, because it's wrong, it's simply wrong, and I have the facts. The men who found the drover ran to fetch the hunter, and he went down into that hollow alone when not one of them would go near it."
 **中文理解**：她见过这个村子用更少的材料造出怪物。她心里那点硬气的公道猛地顶上来——因为这是错的，简单就是错的，而且她手里有事实：发现 drover 的男人们跑去找猎人，是他独自下到那片洼地——当时没一个村人肯靠近。
@@ -115,7 +115,7 @@ modified: "2026-11-29"
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
 | leagues | 里格（约 3 英里） | "Three leagues past the well," I say. "Once. There's nothing out there but more of this." |
-| mule-string | 骡队 | There's talk of putting him with a mule-string on the Saugues road come spring, if she can keep him clothed well enough for a man to take him on. |
+| flinch | 躲闪、退缩 | He saw me, understood what was there, and didn't flinch from it or try to take it. |
 | brandy | 白兰地 | In the passing his fingers cross mine, rough and warm against the cold of them, and the touch goes through me like the first swallow of brandy on an empty stomach. |
 
 ### ⭐ 常用
@@ -123,7 +123,7 @@ modified: "2026-11-29"
 |---|---|---|
 | bucket | 水桶 | He reaches for the bucket. "Let me." |
 | lip | （井）沿 | "No. He was nobody's, here. Passing through." I set the bucket on the lip of the well. |
-| hum | 低哼 | There's no hum under her breath now. |
+| grief | 悲伤 | "You don't owe a stranger the grief. You can just do the work." |
 
 ## 一句话总结
 一掌之距、一桶水、一口白兰地——真话与得体话赛跑，他猜出她未出口的树林，她给他记下"kept you alone"；隔墙的谣言把唯一的新面孔推向火刑柱，而她在火光里看清了自己的尺寸：有人让它存在过——这一次，她不再把它放下。

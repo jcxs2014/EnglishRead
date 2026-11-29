@@ -109,7 +109,7 @@ modified: "2026-11-29"
 |---|---|---|
 | herding | 赶拢、驱赶成群 | Then a second, lower on the slope. Ahead of me, a third crosses at its own pace, and the pace is the message. They've been herding me the better part of the afternoon, and they've stopped caring that I know it. |
 | hocks | （兽）后腿跗部、踝 | Four of them, five, grey and rangy, wet to the hocks, spread across the clearing's rim in a line no captain could better. |
-| fore-claws | 前爪 | A big wolf rearing against that oak might set its fore-claws at the height of my chin. |
+| muzzle | （兽）口鼻、吻部 | The knife opens a muzzle to the bone. |
 
 ### ⭐⭐ 进阶
 | 词/短语 | 释义 | 例句 |

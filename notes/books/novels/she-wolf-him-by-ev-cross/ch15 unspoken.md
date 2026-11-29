@@ -118,7 +118,7 @@ modified: "2026-11-29"
 |---|---|---|
 | mending | 缝补、补丁活 | Margot is already at the hearth when I come in, her fingers busy with mending that doesn't need the care she's giving it. |
 | broth | 肉汤 | On the board between us she has left a heel of black bread and a cup of thin broth gone lukewarm, covered with the clean half of a cloth to keep the ash off. |
-| shawl | 披肩 | Then she draws her shawl closer and goes past me toward her lane. |
+| kerchief | 头巾 | She tucks a strand of my hair back under my kerchief where it's come loose, her fingers brushing my temple, quick and certain, as she's done since we were girls. |
 
 ## 一句话总结
 她量出她的饥饿、她读出她的心——"pricing/reading"一词之差把两个男人分进两本账；"睁着眼做"与"别让我从广场听说"是 Margot 能给的全部自由与底线，她以沉默作答，Ma mie 当面关了门；红线在桌上缩水，诺言还是要兑现的。
