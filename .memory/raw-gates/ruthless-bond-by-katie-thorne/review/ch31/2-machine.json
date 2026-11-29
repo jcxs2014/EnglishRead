@@ -1,0 +1,259 @@
+{
+  "chapter": 31,
+  "verdict": "ok",
+  "quotes": [
+    {
+      "no": 1,
+      "segments": [
+        {
+          "text": "Three weeks later, my life barely resembles the one I had before Sophia.",
+          "ok": true,
+          "pos": 38
+        },
+        {
+          "text": "She moved in with boxes and organizational systems and a shelf she installed in my closet without asking and a label maker.",
+          "ok": false,
+          "pos": -1
+        },
+        {
+          "text": "A framed photo of her father on the bookshelf, next to the Italian cookbooks I’ve collected over decades.",
+          "ok": true,
+          "pos": 491
+        },
+        {
+          "text": "The penthouse, which used to be a space I inhabited without occupying, now has her fingerprints on every surface. Her books next to mine. Her coffee mug in the cabinet.",
+          "ok": true,
+          "pos": 322
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "segments": [
+        {
+          "text": "The construction company was always real and profitable, but I treated it as secondary, a vehicle to justify cash flow rather than something worth growing. Sophia looked at the books and saw what I’d missed while focusing on the shadow operations: we were underperforming. Badly.",
+          "ok": true,
+          "pos": 746
+        },
+        {
+          "text": "In three weeks, she’s renegotiated four subcontractor agreements, identified two development sites that our team had overlooked, and presented a five-year growth strategy that Gregor described as “the best financial analysis I’ve seen in twenty years of doing this work.”",
+          "ok": true,
+          "pos": 1028
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "segments": [
+        {
+          "text": "“I’ll build your legitimate business into something that doesn’t need the other side,” she told me. “But I won’t help with laundering. That’s your problem. I’m the solution to a different problem.”",
+          "ok": true,
+          "pos": 1538
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "segments": [
+        {
+          "text": "The pack is adjusting. Not all of them easily. The older wolves, the ones who remember Viktor’s rule, eye her with a wariness that has less to do with her humanity than with what she represents: change.",
+          "ok": true,
+          "pos": 1867
+        },
+        {
+          "text": "But the younger wolves like her. Katya adores her",
+          "ok": true,
+          "pos": 2285
+        },
+        {
+          "text": "And Roman, who was her harshest critic, has come around to a grudging respect that he’ll deny if asked.",
+          "ok": true,
+          "pos": 2394
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "segments": [
+        {
+          "text": "Viktor is in Montana. Exiled in everything but name, occupying the family’s property in the mountains outside Kalispell, surrounded by wilderness and silence and the diminishing circle of his own relevance.",
+          "ok": true,
+          "pos": 2500
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "segments": [
+        {
+          "text": "The problem is Viktor’s signature. His name is on the founding documents. Without it, the amendments don’t have standing. And Viktor is in Montana.",
+          "ok": true,
+          "pos": 3548
+        },
+        {
+          "text": "I mention it to Roman over coffee. “I need someone to fly up with the attorney’s paralegal. Make sure Viktor cooperates without making it dramatic.”",
+          "ok": true,
+          "pos": 4013
+        },
+        {
+          "text": "Roman sets down his mug. “I’ll go.”",
+          "ok": true,
+          "pos": 4164
+        },
+        {
+          "text": "His tone is casual. His heartbeat is steady.",
+          "ok": true,
+          "pos": 4615
+        },
+        {
+          "text": "some instinct",
+          "ok": true,
+          "pos": 4792
+        },
+        {
+          "text": "tells me there’s something underneath the casual offer that I can’t see yet.",
+          "ok": true,
+          "pos": 4931
+        },
+        {
+          "text": "I let it go. Roman’s reasons are his own.",
+          "ok": true,
+          "pos": 5010
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "segments": [
+        {
+          "text": "I take out my phone and look at the photo of the ring. White gold, single stone, elegant in its simplicity.",
+          "ok": true,
+          "pos": 5268
+        },
+        {
+          "text": "I’m going to get down on one knee. In the kitchen.",
+          "ok": true,
+          "pos": 5591
+        },
+        {
+          "text": "I’m going to hold out the ring and ask her a question that is, in the context of what we already are to each other, entirely redundant.",
+          "ok": true,
+          "pos": 5750
+        },
+        {
+          "text": "But she deserves the asking. She deserves a question instead of a claim. One choice that belongs entirely to her.",
+          "ok": true,
+          "pos": 5888
+        }
+      ]
+    },
+    {
+      "no": 8,
+      "segments": [
+        {
+          "text": "The bond doesn’t operate on calendar time. The bond operates on the only metric that matters: she’s here. She stayed. She chose.",
+          "ok": false,
+          "pos": -1
+        },
+        {
+          "text": "The federal investigation continues.",
+          "ok": true,
+          "pos": 7248
+        },
+        {
+          "text": "Sophia is helping on the defensive strategy from the legitimate side, ensuring our corporate records are clean and current",
+          "ok": true,
+          "pos": 7491
+        },
+        {
+          "text": "The pack has endured for centuries by adapting",
+          "ok": true,
+          "pos": 7842
+        },
+        {
+          "text": "But we have something we didn’t have before: a partner who looks at existential threats the way she looks at subcontractor invoices.",
+          "ok": false,
+          "pos": -1
+        }
+      ]
+    },
+    {
+      "no": 9,
+      "segments": [
+        {
+          "text": "In the bedroom, Sophia stirs. The bond registers my distress, transmitting the spike of fear through the connection. She appears in the doorway, my shirt falling to mid-thigh, her hair messed, her eyes sleepy and alert at the same time.",
+          "ok": true,
+          "pos": 10083
+        }
+      ]
+    },
+    {
+      "no": 10,
+      "segments": [
+        {
+          "text": "Roman flew to Montana yesterday. The jet left Midway at ten",
+          "ok": true,
+          "pos": 8329
+        },
+        {
+          "text": "A one night trip.",
+          "ok": true,
+          "pos": 8457
+        },
+        {
+          "text": "I check the time. Ten-thirty. Roman should have landed an hour ago.",
+          "ok": true,
+          "pos": 8621
+        },
+        {
+          "text": "I call him. Straight to voicemail.",
+          "ok": true,
+          "pos": 8903
+        },
+        {
+          "text": "I call the pilot. Straight to voicemail.",
+          "ok": true,
+          "pos": 8940
+        },
+        {
+          "text": "“The jet’s transponder went dark over Montana two hours ago.”",
+          "ok": true,
+          "pos": 9172
+        },
+        {
+          "text": "“Lost signal. No communication from the pilot. No emergency beacon. The weather turned severe this afternoon.”",
+          "ok": false,
+          "pos": -1
+        },
+        {
+          "text": "in the space where I usually feel the pack bond’s connection to my brother, there is static. Distance. Silence.",
+          "ok": true,
+          "pos": 9969
+        }
+      ]
+    },
+    {
+      "no": 11,
+      "segments": [
+        {
+          "text": "“He’ll be okay,” she says. A statement.",
+          "ok": true,
+          "pos": 10671
+        },
+        {
+          "text": "She crosses the room and takes my hand. We stand at the window together, watching the snow fall on our city, and I hold on to her and I wait for the phone to ring.",
+          "ok": true,
+          "pos": 10832
+        },
+        {
+          "text": "“Roman’s plane went down.”",
+          "ok": true,
+          "pos": 11083
+        }
+      ]
+    }
+  ],
+  "gate": {
+    "rc": 0
+  }
+}
