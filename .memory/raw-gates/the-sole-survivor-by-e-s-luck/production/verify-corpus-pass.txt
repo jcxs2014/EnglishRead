@@ -1,0 +1,126 @@
+=== 语料层验收（P0-0）: . ===
+text/ 件数: 39
+  [1] 件数 39 == 预期 39  OK
+  [4] 无字面转义符 / LaTeX 命令  OK
+  [2] 人物锚点双向：本篇 39 组 / 互查 1482 组  OK
+  [3] 首末句抽印（人工过目：抓"从句中间开始/句中间结束"的边界错位）
+    ch01 (215 句)
+      首| c44
+      末| She hesitated, and I took the opportunity to leave, to get lost in the woods once again.
+    ch02 (170 句)
+      首| c7F
+      末| She seemed to understand, though, because she threaded her fingers through mine and squeezed my 
+    ch03 (197 句)
+      首| c9M
+      末| So that was what I would do.
+    ch04 (225 句)
+      首| cCE
+      末| Tears pricked in my eyes, and I knew then that sleep wasn’t coming anytime soon.
+    ch05 (434 句)
+      首| cEX
+      末| “I’m ready.”
+    ch06 (327 句)
+      首| cM7
+      末| “It’s getting all of you out again in one piece.”
+    ch07 (190 句)
+      首| cSM
+      末| Kimmy’s rubbed off on me more than I thought.
+    ch08 (210 句)
+      首| cV9
+      末| “I will.”
+    ch09 (192 句)
+      首| cY1
+      末| Sensing that he would answer no more questions from me, I sat back in my chair, wondering just w
+    ch10 (117 句)
+      首| c10G
+      末| I splashed some water on my face and took my first lookout shift on the rooftop.
+    ch11 (191 句)
+      首| c127
+      末| I’d find my moment.
+    ch12 (175 句)
+      首| c14S
+      末| It was when I reached the door that a colossal boom rang out, followed by an enormous crash and 
+    ch13 (234 句)
+      首| c178
+      末| “Let’s get those feet taken care of.”
+    ch14 (323 句)
+      首| c1AJ
+      末| “I’ll be waiting for you,” I whispered instead, and with a last, quick peck, I departed the Whit
+    ch15 (253 句)
+      首| c1F1
+      末| “How do you feel about climbing?”
+    ch16 (244 句)
+      首| c1JB
+      末| “I understand, Major,” was all I said as we left the room, slowly mulling over the beginnings of
+    ch17 (347 句)
+      首| c1NE
+      末| Then, despite the unease that still curled in my belly, I kissed my husband goodbye and watched 
+    ch18 (247 句)
+      首| c1TE
+      末| But someone could.
+    ch19 (366 句)
+      首| c1WJ
+      末| I smiled, even knowing that the task ahead of me was the most difficult and dangerous I’d ever u
+    ch20 (165 句)
+      首| c21G
+      末| Let’s get this shit over with.”
+    ch21 (287 句)
+      首| c23U
+      末| The corner of Kimmy’s mouth turned up, amused, and we left the cellar without a backward glance.
+    ch22 (302 句)
+      首| c279
+      末| Dawn would bring further clarity, and I dreaded its arrival.
+    ch23 (275 句)
+      首| c2AU
+      末| And I was, once more, alone.
+    ch24 (413 句)
+      首| c2DY
+      末| Cold dread raised the hairs on the back of my neck when I opened it and saw the elegant, curly s
+    ch25 (168 句)
+      首| c2JF
+      末| On the stage where my wife would soon appear.
+    ch26 (350 句)
+      首| c2MM
+      末| We all turned to see my husband at the end of the street, looking thunderous and bedraggled, wit
+    ch27 (161 句)
+      首| c2SA
+      末| Someone started the engine, and then we were on our way to whatever hell was waiting for us.
+    ch28 (196 句)
+      首| c2UF
+      末| And I had to watch them drag my wife away as she sobbed out my name.
+    ch29 (199 句)
+      首| c2X6
+      末| An ear-splitting bang shook my whole world yet again.
+    ch30 (266 句)
+      首| c2ZH
+      末| If she survived this.
+    ch31 (270 句)
+      首| c336
+      末| I bent to press a kiss against my wife’s burning forehead.
+    ch32 (209 句)
+      首| c36Z
+      末| Worse, he seemed to know that, because he gave a nod of acknowledgement, then moved aside to let
+    ch33 (253 句)
+      首| c39T
+      末| It was going to be another long night; I could feel it.
+    ch34 (156 句)
+      首| c3D3
+      末| Somewhere in the silence that followed, I slipped back under the calm waves of sleep and dreamed
+    ch35 (164 句)
+      首| c3FB
+      末| It was impossible to convey how his words made me feel, so I settled for kissing him until he in
+    ch36 (140 句)
+      首| c3HR
+      末| With that, he turned and left the three of us in stunned silence.
+    ch37 (253 句)
+      首| c3KR
+      末| It took me a moment to realize he was weeping.
+    ch38 (178 句)
+      首| c3PJ
+      末| I kissed her temple and kept my worries to myself.
+    ch39 (186 句)
+      首| c3SY
+      末| END OF BOOK THREE
+
+
+=== P0-0 语料验收: PASS（FAIL 0 / WARN 0）===
