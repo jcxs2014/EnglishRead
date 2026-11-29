@@ -49,7 +49,9 @@ I suddenly had a flicker of realization: this was probably her revenge. She prob
 **为什么这样写**：她的第一反应不是感激而是负罪——「被 You survived 打动」的人越多，她的赝品罪越重；Heritage Department 的身份让赠礼多一层反讽：历史被他们掌管，而真历史（她）站在他面前装哑。
 **读者视角提示**：记住「sheer, dumb luck」——她对自己幸存的定义，此后每次被神化都与此冲突。
 
-> **原句 5:** "But where was his compassion for the White Rose Militia, who'd risen against the Sire's authoritarianism and sacrificed their lives for the possibility of freedom? Where was his compassion for his fellow citizens, who lived every day in a place that controlled their every move, from their careers to谁 they married? Did being complacent in the wake of Julius's reign of terror make him as bad as the people who were, even now, likely brutalizing the protestors outside?
+> **原句 5:** "But where was his compassion for the White Rose Militia, who'd risen against the Sire's authoritarianism and sacrificed their lives for the possibility of freedom? Where was his compassion for his fellow citizens, who lived every day in a place that controlled their every move, from their careers to who they married? Did being complacent in the wake of Julius's reign of terror make him as bad as the people who were, even now, likely brutalizing the protestors outside?
+
+Would I be my father's daughter if I pretended otherwise?"
 
 Would I be my father's daughter if I pretended otherwise?"
 
