@@ -1,0 +1,50 @@
+[
+  {
+    "fact": "Sterling holds the bookshop door open for Aurora and lets her pass as they enter.",
+    "anchor": "holds the door to the bookshop open, nodding and letting me pass.",
+    "start": 2241,
+    "end": 2306
+  },
+  {
+    "fact": "Luke, Aurora's little brother, approaches Aurora and Sterling in the bookshop.",
+    "anchor": "Luke approaches us, giving Sterling a hesitant but curious look.",
+    "start": 2871,
+    "end": 2935
+  },
+  {
+    "fact": "Aurora ruffles Luke's hair after he offers to help them at work.",
+    "anchor": "I ruffle Luke’s hair.",
+    "start": 3417,
+    "end": 3438
+  },
+  {
+    "fact": "Aurora tells Sterling she read one of the astrology books when she was five.",
+    "anchor": "Oh, I read that one when I was five.",
+    "start": 4389,
+    "end": 4425
+  },
+  {
+    "fact": "Sterling takes the book by Aurora's dad's academic nemesis, pays for it, and adds a bar of chocolate to the purchase.",
+    "anchor": "he takes the book, pays for it, and when I ask, he adds a bar of chocolate to the purchase.",
+    "start": 6300,
+    "end": 6391
+  },
+  {
+    "fact": "In the street after leaving the shop, Sterling shrugs off his jacket and wraps it around Aurora's shoulders.",
+    "anchor": "shrugs off his jacket, wrapping it around my shoulders.",
+    "start": 6676,
+    "end": 6731
+  },
+  {
+    "fact": "In the park clearing, Sterling snaps his fingers and orbs of light surround Aurora and him.",
+    "anchor": "With a snap of his fingers, orbs of light surround us—warm and lighting up the area.",
+    "start": 7981,
+    "end": 8065
+  },
+  {
+    "fact": "As they lie on the blanket stargazing, Sterling's fingers find Aurora's and weave together.",
+    "anchor": "His fingers find mine, weaving together, and my breath catches.",
+    "start": 10905,
+    "end": 10968
+  }
+]

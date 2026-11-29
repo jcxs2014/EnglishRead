@@ -1,0 +1,50 @@
+[
+  {
+    "fact": "Sterling slept on his living room couch while Aurora slept in his bed wearing his shirt.",
+    "anchor": "I also find that I like knowing Aurora is sleeping peacefully in my bed, in my shirt.",
+    "start": 886,
+    "end": 971
+  },
+  {
+    "fact": "Aurora came out of the bedroom in the late morning, and Sterling sat up on the couch and put on his glasses from the floor.",
+    "anchor": "When she ambles out of the room in the late morning, I stir easily, sitting upright and locking eyes with her.",
+    "start": 1237,
+    "end": 1347
+  },
+  {
+    "fact": "Sterling told Aurora he slept on the couch because he has no guest room and does not usually have guests.",
+    "anchor": "I don’t have a guest room. Because I don’t usually… have guests.",
+    "start": 1928,
+    "end": 1992
+  },
+  {
+    "fact": "Aurora said she was a \"Little bit\" hungover, and Sterling offered to make a hangover potion and coffee.",
+    "anchor": "“Little bit.”",
+    "start": 2283,
+    "end": 2296
+  },
+  {
+    "fact": "Sterling made a hangover elixir in a cauldron with moon water, lemon peel, fairy dust vanilla, and a hefty pinch of salt, using a family recipe his fathers taught him after his twenty-first birthday.",
+    "anchor": "A family recipe, one my fathers taught me after my twenty-first birthday.",
+    "start": 3626,
+    "end": 3699
+  },
+  {
+    "fact": "Sterling cooked breakfast for Aurora, cracking eggs into the pan, buttering two pieces of sourdough toast, and serving the food with the potion.",
+    "anchor": "I gather my eggs from the fridge—farmer’s market fresh—and cut two pieces of sourdough.",
+    "start": 3975,
+    "end": 4062
+  },
+  {
+    "fact": "Sterling reminded Aurora that she won the contest last night; Aurora called it beginner's luck and offered to share her gift cards with him.",
+    "anchor": "I didn’t forget about you winning the contest last night.",
+    "start": 6714,
+    "end": 6771
+  },
+  {
+    "fact": "Sterling told Aurora he would take her home after she ate, then went toward his room and froze in the doorway seeing her dress on his bedroom floor.",
+    "anchor": "“I’ll take you home after you eat.”",
+    "start": 6948,
+    "end": 6983
+  }
+]

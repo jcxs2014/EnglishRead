@@ -1,0 +1,50 @@
+[
+  {
+    "fact": "Farrah, Victoria, Scarlet, and Aurora have been meeting at the café for the last two weeks.",
+    "anchor": "Farrah, Victoria, Scarlet, and I have been meeting at the café for the last two weeks.",
+    "start": 101,
+    "end": 187
+  },
+  {
+    "fact": "Scarlet reveals she placed a fifty bucks bet that Aurora was hanging out with Auggie.",
+    "anchor": "I have fifty bucks on Auggie.",
+    "start": 3253,
+    "end": 3282
+  },
+  {
+    "fact": "Aurora admits to Farrah, Victoria, and Scarlet that the person she has been with is Sterling.",
+    "anchor": "It’s Sterling.",
+    "start": 3677,
+    "end": 3691
+  },
+  {
+    "fact": "Aurora tells the group Sterling is the only guy who has ever been able to make her come.",
+    "anchor": "He’s the only guy who’s ever been able to make me come.",
+    "start": 3928,
+    "end": 3983
+  },
+  {
+    "fact": "Aurora tells Sterling she already paid for the vanity at the antique shop.",
+    "anchor": "I already paid.",
+    "start": 9138,
+    "end": 9153
+  },
+  {
+    "fact": "Aurora texts Sterling asking him to bring his truck to the antique shop.",
+    "anchor": "bring your truck",
+    "start": 7364,
+    "end": 7380
+  },
+  {
+    "fact": "Sterling tells Aurora he built his cabin and that his dad is a retired contractor.",
+    "anchor": "I built my cabin. My dad’s a retired contractor.",
+    "start": 10254,
+    "end": 10302
+  },
+  {
+    "fact": "Aurora asks Sterling to stay the night, but Sterling declines and says he will not stay tonight.",
+    "anchor": "“Not tonight.”",
+    "start": 11891,
+    "end": 11905
+  }
+]

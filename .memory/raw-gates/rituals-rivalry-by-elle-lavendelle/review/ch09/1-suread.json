@@ -1,0 +1,50 @@
+[
+  {
+    "fact": "Farrah read Aurora's text over Sterling's shoulder and shared it with the rest of Sterling's family, who teased Sterling for the rest of brunch.",
+    "anchor": "Farrah, nosy Farrah, read the text over my shoulder and quickly shared it with the rest of my family, who teased me mercilessly for the rest of brunch.",
+    "start": 374,
+    "end": 525
+  },
+  {
+    "fact": "Aurora sent a follow-up text 12 hours later saying her earlier message was a joke.",
+    "anchor": "It took her a good twelve hours, but it seems like she finally became insecure.",
+    "start": 2144,
+    "end": 2223
+  },
+  {
+    "fact": "Sterling texted Aurora that he was coming over tomorrow to plan the event, and Aurora agreed.",
+    "anchor": "I’m coming over tomorrow. To plan the event. That all right with you?",
+    "start": 4776,
+    "end": 4845
+  },
+  {
+    "fact": "Sterling arrived at the Seren cottage at exactly five o’clock, freshly showered and wearing a little cologne.",
+    "anchor": "I show up at the cottage at exactly five o’clock, freshly showered and having dabbed on a little cologne.",
+    "start": 6114,
+    "end": 6219
+  },
+  {
+    "fact": "Sterling brought a package of cookies from his inner jacket pocket as a gift for Aurora.",
+    "anchor": "I clear my throat and bring the package of cookies out of my inner jacket pocket.",
+    "start": 7314,
+    "end": 7395
+  },
+  {
+    "fact": "Aurora proposed a fall rebirth/release idea tied to meteor showers, suggesting a big bonfire ritual.",
+    "anchor": "Fall is the best time for rebirth. Meteor showers are good for letting go. So… I thought we could do something like that.",
+    "start": 10868,
+    "end": 10989
+  },
+  {
+    "fact": "Aurora told Sterling, a lumberjack type, to bring the wood for the bonfire, and Sterling agreed.",
+    "anchor": "You’re a lumberjack, we’re doing a bonfire… You can bring the wood.",
+    "start": 13190,
+    "end": 13257
+  },
+  {
+    "fact": "Luke, Aurora's younger brother, entered the cottage; Aurora told Sterling he was just leaving and offered Luke the pumpkin cookies Sterling brought.",
+    "anchor": "Footsteps sound against the wooden floors, and someone enters. Luke, her younger brother.",
+    "start": 15212,
+    "end": 15301
+  }
+]

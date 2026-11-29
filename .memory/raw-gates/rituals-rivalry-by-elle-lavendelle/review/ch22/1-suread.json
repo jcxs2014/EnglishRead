@@ -1,0 +1,50 @@
+[
+  {
+    "fact": "Sterling brought Aurora a pizza and ate a slice with her at her kitchen table.",
+    "anchor": "Did I go out of my way to get her a pizza? Yes.",
+    "start": 114,
+    "end": 161
+  },
+  {
+    "fact": "Sterling told Aurora he brought an ax in case he needed to get her out.",
+    "anchor": "I thought I was going to have to use my ax.",
+    "start": 1365,
+    "end": 1408
+  },
+  {
+    "fact": "Aurora grabbed Sterling's hand to stop him from leaving after he stood up.",
+    "anchor": "her fingers slip into mine.",
+    "start": 1993,
+    "end": 2020
+  },
+  {
+    "fact": "Aurora kissed Sterling in the kitchen.",
+    "anchor": "And Aurora kisses me.",
+    "start": 4187,
+    "end": 4208
+  },
+  {
+    "fact": "Sterling asked where Aurora's brothers and mother were, and Aurora said they were gone for the whole week.",
+    "anchor": "Gone. For the whole week.",
+    "start": 4907,
+    "end": 4932
+  },
+  {
+    "fact": "Sterling asked Aurora to pretend she was his for 'Just one time. One night.' before they had sex in her bedroom.",
+    "anchor": "Just one time. One night. Will you pretend you’re mine?",
+    "start": 5171,
+    "end": 5226
+  },
+  {
+    "fact": "Aurora told Sterling that no one had ever made her come before.",
+    "anchor": "no one has ever made me come.",
+    "start": 15093,
+    "end": 15122
+  },
+  {
+    "fact": "Aurora asked Sterling to keep her company, and he stayed; they fell asleep together in the house.",
+    "anchor": "When Aurora asks me to keep her company, I do",
+    "start": 16534,
+    "end": 16579
+  }
+]

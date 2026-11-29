@@ -1,0 +1,50 @@
+[
+  {
+    "fact": "Sterling invites Aurora over for his family dinner, and Aurora accepts his invitation.",
+    "anchor": "when he asks me over, I accept.",
+    "start": 323,
+    "end": 354
+  },
+  {
+    "fact": "Farrah, Sterling's sister, greets Aurora at the dinner by wrapping her arms around Aurora's neck.",
+    "anchor": "Farrah comes bounding at me, wrapping her arms around my neck.",
+    "start": 1827,
+    "end": 1889
+  },
+  {
+    "fact": "Sterling's two fathers each hug Aurora in turn when she arrives in the kitchen.",
+    "anchor": "His fathers approach, each hugging me in turn,",
+    "start": 3104,
+    "end": 3150
+  },
+  {
+    "fact": "Sterling mixes a drink for Aurora at the makeshift bar during the dinner.",
+    "anchor": "Sterling says smoothly, mixing me a drink.",
+    "start": 3727,
+    "end": 3769
+  },
+  {
+    "fact": "Valentino, Sterling's brother, brings Victoria as his date to the family dinner.",
+    "anchor": "Val returns a few moments later with Victoria on his arm.",
+    "start": 4617,
+    "end": 4674
+  },
+  {
+    "fact": "Sterling's fathers ask Aurora about her work, how long she has been doing it, her mentorship with Jewel, her family, and the cottage.",
+    "anchor": "What do I do for work? How long have I been doing it? They ask all about my mentorship with Jewel, my family, and then about the cottage.",
+    "start": 5884,
+    "end": 6021
+  },
+  {
+    "fact": "Sterling's dad invites Aurora to come again for Yule, which Aurora notes is 'over a month away'.",
+    "anchor": "“Soon, then,” his dad says. “Maybe Yule?”",
+    "start": 7524,
+    "end": 7565
+  },
+  {
+    "fact": "At the end of the night, Aurora tells Sterling they need to talk soon, and Sterling nods miserably.",
+    "anchor": "“But I think we need to talk,” I add, my stomach sour. “Soon.”",
+    "start": 9120,
+    "end": 9182
+  }
+]

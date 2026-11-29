@@ -1,0 +1,50 @@
+[
+  {
+    "fact": "Sterling holds Jewel's office door open for Aurora, and they sit on the couch across from Jewel.",
+    "anchor": "I hold Jewel’s office door open for Aurora",
+    "start": 26,
+    "end": 68
+  },
+  {
+    "fact": "Aurora tells Jewel that she and Sterling plan to use the void energy of the meteor shower to create a releasing and renewal ceremony tied to a bonfire ritual.",
+    "anchor": "use the void energy of the meteor shower to create a sort of releasing and renewal ceremony",
+    "start": 1018,
+    "end": 1109
+  },
+  {
+    "fact": "Aurora proposes axing the charity auction and having the midnight picnic during or after the ritual.",
+    "anchor": "Why don’t we ax the auction and have the midnight picnic during or after the ritual?",
+    "start": 2438,
+    "end": 2522
+  },
+  {
+    "fact": "Sterling says he came up with the charity auction years ago, during his first year in the position.",
+    "anchor": "I was the one who came up with the auction, years ago",
+    "start": 2661,
+    "end": 2714
+  },
+  {
+    "fact": "Jewel approves Aurora's idea, saying everyone can partake in the midnight picnic and no one is left out unlike with the auction.",
+    "anchor": "everyone can partake in the midnight picnic. No one is left out, unlike with the auction.",
+    "start": 4071,
+    "end": 4160
+  },
+  {
+    "fact": "Sterling suggests donating a portion of the tickets to charity instead of the auction.",
+    "anchor": "donate a portion of the tickets to charity instead",
+    "start": 4929,
+    "end": 4979
+  },
+  {
+    "fact": "At the tavern, the bartender brings Sterling his usual beer without a word.",
+    "anchor": "The bartender brings me my usual beer without a word",
+    "start": 8842,
+    "end": 8894
+  },
+  {
+    "fact": "Farrah tells Sterling that someone asked her and a few friends about the charity auction the other night.",
+    "anchor": "asked a few friends and me about it the other night",
+    "start": 11615,
+    "end": 11666
+  }
+]

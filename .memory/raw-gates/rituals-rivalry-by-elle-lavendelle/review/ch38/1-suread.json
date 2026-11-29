@@ -1,0 +1,50 @@
+[
+  {
+    "fact": "At a restaurant table, Sterling tells Aurora that the being haunting the cottage haunts it because of him and wants revenge.",
+    "anchor": "The being who haunts the cottage haunts it because of me. Because she wants revenge.",
+    "start": 1432,
+    "end": 1516
+  },
+  {
+    "fact": "Sterling confesses to Aurora that he killed the woman who haunts the cottage.",
+    "anchor": "I killed her,” he whispers.",
+    "start": 1665,
+    "end": 1692
+  },
+  {
+    "fact": "When their server asks for drink orders, Aurora orders a beer on tap for Sterling and a tequila sunrise for herself.",
+    "anchor": "And a tequila sunrise for me. Thank you.",
+    "start": 2308,
+    "end": 2348
+  },
+  {
+    "fact": "Sterling tells Aurora he is a reaper with death magic and that he killed his first love.",
+    "anchor": "I’m a reaper. I killed my first love, and now she wants revenge.",
+    "start": 3686,
+    "end": 3750
+  },
+  {
+    "fact": "Sterling says he was nineteen years old when he killed his first love.",
+    "anchor": "Nineteen. Too old. Should have known better.",
+    "start": 3976,
+    "end": 4020
+  },
+  {
+    "fact": "After Aurora offers to drive them home, Sterling takes one anxiety pill with water from an orange bottle.",
+    "anchor": "He shakes out one white pill and takes it with water.",
+    "start": 4886,
+    "end": 4939
+  },
+  {
+    "fact": "Sterling tells Aurora that eight years after Wendy's death he tried dating a magic-less human in grad school, but she broke up with him after he told her about Wendy.",
+    "anchor": "It took me eight years to try again.",
+    "start": 8216,
+    "end": 8252
+  },
+  {
+    "fact": "That night at Sterling's house, Aurora wakes to Sterling screaming in a nightmare; when his eyes open they are white and he reaches for her asking if she is alive.",
+    "anchor": "When his eyes open, they’re white, the sky-blue irises I love so much gone.",
+    "start": 9949,
+    "end": 10024
+  }
+]

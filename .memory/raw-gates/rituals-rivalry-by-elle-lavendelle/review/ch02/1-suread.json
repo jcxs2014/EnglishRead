@@ -1,0 +1,50 @@
+[
+  {
+    "fact": "Aurora gives her mother a bottle of water and a pointed look before they start unpacking.",
+    "anchor": "I slip beside her now, giving her a bottle of water and a pointed look.",
+    "start": 1541,
+    "end": 1612
+  },
+  {
+    "fact": "Aurora's mother swallows pills that Aurora reminded her to take.",
+    "anchor": "Without looking at me, she swallows the pills and tucks the bottle under her arm.",
+    "start": 2109,
+    "end": 2190
+  },
+  {
+    "fact": "Aurora's older brother Leo runs inside the cottage ahead of her.",
+    "anchor": "My older brother, Leo, runs inside before I can follow, his heavy boots clomping against the wooden deck.",
+    "start": 2614,
+    "end": 2719
+  },
+  {
+    "fact": "Aurora says Luke is twenty-five years old and she came to Starbrook for him and their mother.",
+    "anchor": "He may be twenty-five years old now, an adult by anyone’s measure, but in my eyes, he’ll always be the kindergartener who came home crying because someone made fun of him.",
+    "start": 4064,
+    "end": 4235
+  },
+  {
+    "fact": "In the kitchen, pots and pans float out of a box while cupboards rattle around Aurora's mother.",
+    "anchor": "But the cupboards are rattling around her, pots and pants are floating out of a box she must have opened, and poor Luke has himself pressed to a wall as he watches in with wide eyes and shaky inhales.",
+    "start": 6937,
+    "end": 7137
+  },
+  {
+    "fact": "Aurora fails to cast a soundproofing spell, asks Luke to do it, and Luke soundproofs the room within thirty seconds.",
+    "anchor": "The room is soundproofed within thirty seconds.",
+    "start": 8990,
+    "end": 9037
+  },
+  {
+    "fact": "Aurora, her mother, and her brothers go to Starbrook's town hall to meet the local coven that evening.",
+    "anchor": "That evening, we get dressed in our witch’s best and prepare to meet the local coven, as any good witch would.",
+    "start": 10121,
+    "end": 10231
+  },
+  {
+    "fact": "In the town hall office, Aurora recognizes Sterling, the man from the bar from years ago, glaring at her.",
+    "anchor": "Sterling. The man from the bar, all those years ago.",
+    "start": 14815,
+    "end": 14867
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "fact": "On Monday morning, Aurora walks into the office carrying two coffees, one for herself and one for Sterling, sets Sterling's coffee on his desk, and greets him.",
+    "anchor": "When I walk into the office on Monday morning, I’m carrying two coffees. One for me, one for him. I set his down on his desk and greet him with a brilliant smile.",
+    "start": 423,
+    "end": 585
+  },
+  {
+    "fact": "After work, when most people have cleared out, Aurora and Jewel have their usual mentorship meeting with tea, tarot reading, and a little chat.",
+    "anchor": "After work, when most people have cleared out, we have our usual meeting. Tea, tarot reading, and a little chat.",
+    "start": 1490,
+    "end": 1602
+  },
+  {
+    "fact": "Jewel asks Aurora whether she would like to talk about what happened at the harvest festival after Aurora finished her second cup.",
+    "anchor": "“Would you like to talk about what happened at the harvest festival?” she asks after I’ve finished my second cup.",
+    "start": 1605,
+    "end": 1718
+  },
+  {
+    "fact": "Aurora notes that their meeting is supposed to be over in ten minutes and she does not want to unpack everything that happened at the festival.",
+    "anchor": "Our meeting is supposed to be over in ten minutes, and we don’t have time to unpack everything that happened at the festival",
+    "start": 1756,
+    "end": 1880
+  },
+  {
+    "fact": "Aurora's family is out of town for the week: her mom has an art show back in Moonglade Harbor, Luke went to support her, and Leo took an excuse to get out of Starbrook, leaving Aurora alone in Starbrook.",
+    "anchor": "My family is out of town for the week. Mom has an art show back in Moonglade Harbor. Luke went to support her, and Leo took any excuse to get out of Starbrook. I’m the only one who’s still here.",
+    "start": 4001,
+    "end": 4195
+  },
+  {
+    "fact": "Aurora orders pizza delivery; it arrives about thirty minutes later, but when she tries to open the door to pay, it does not budge.",
+    "anchor": "The delivery arrives about thirty minutes later. Finally. My stomach is growling, and I open the door, cash in hand, ready to pay them.\n\n\nBut it doesn’t budge.",
+    "start": 5296,
+    "end": 5455
+  },
+  {
+    "fact": "Aurora calls Sterling and tells him the cottage locked her inside; Sterling answers after the first ring, says he will be there in five, and Aurora asks him to make it three because she is waiting on a pizza delivery.",
+    "anchor": "Sterling answers after the first ring. “Hello?”\n\n\n“The cottage locked me inside,” I say flatly. “Any suggestions?”\n\n\nHe groans. “I’ll be there in five.”\n\n\n“Make it three. I’m waiting on a pizza delivery, and something tells me he—”",
+    "start": 7224,
+    "end": 7455
+  },
+  {
+    "fact": "Sterling does not arrive in five minutes; he shows up twenty minutes later banging on the door, the door opens itself for him, and he is holding a pizza box.",
+    "anchor": "Sterling doesn’t arrive in five minutes. He shows up twenty minutes later, banging on the door. Before I can get there, it opens itself, the wind pushing it in so easily—opening only for him.",
+    "start": 7796,
+    "end": 7987
+  }
+]

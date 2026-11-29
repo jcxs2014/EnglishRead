@@ -1,0 +1,44 @@
+[
+  {
+    "fact": "Six months later, Aurora and Sterling go to a furniture store together to buy a bed for their home.",
+    "anchor": "SIX MONTHS LATER",
+    "start": 23,
+    "end": 39
+  },
+  {
+    "fact": "Aurora sits on the edge of a large king-sized bed in the furniture store and chooses it as the one they will take.",
+    "anchor": "I sit on the edge of the large king-sized bed",
+    "start": 495,
+    "end": 540
+  },
+  {
+    "fact": "Sterling and Aurora take Aurora's chosen bed to their home.",
+    "anchor": "At the end of the shopping trip, we take my chosen bed.",
+    "start": 994,
+    "end": 1049
+  },
+  {
+    "fact": "Sterling began renovating his cabin after Aurora decided to stay in Starbrook; the renovated home now has a kitchen island, doubled kitchen size, an extra room for magical books and supplies, and a walk-in closet added by Sterling and his father.",
+    "anchor": "Sterling began working on renovations for his cabin soon after I decided to stay in Starbrook",
+    "start": 1067,
+    "end": 1160
+  },
+  {
+    "fact": "Sterling and Aurora place the new bed on a new wooden bedframe made by Sterling's father.",
+    "anchor": "place it on our new wooden bedframe—made by his delightful father.",
+    "start": 1687,
+    "end": 1753
+  },
+  {
+    "fact": "Two years later, Jewel stands at the head of the Starbrook coven and officially names Sterling and Aurora Poole-Seren as the coven's two new leaders under a full moon.",
+    "anchor": "I officially name our two new coven leaders—Sterling and Aurora Poole-Seren",
+    "start": 2350,
+    "end": 2425
+  },
+  {
+    "fact": "After Jewel names them coven leaders, the coven erupts into applause and Sterling wraps his wife Aurora in a tight hug.",
+    "anchor": "I wrap my wife in a tight hug.",
+    "start": 2466,
+    "end": 2496
+  }
+]

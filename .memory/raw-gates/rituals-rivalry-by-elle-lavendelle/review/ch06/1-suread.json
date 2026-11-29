@@ -1,0 +1,50 @@
+[
+  {
+    "fact": "Aurora approaches Dave's booth at the arts and crafts fair and inspects his wood sculptures.",
+    "anchor": "I approach his booth, inspecting the wood sculptures",
+    "start": 1116,
+    "end": 1168
+  },
+  {
+    "fact": "Aurora buys a moon-shaped wood sculpture from Dave, who tells her she is his first customer of the day.",
+    "anchor": "You’re my first customer of the day.",
+    "start": 1977,
+    "end": 2013
+  },
+  {
+    "fact": "Aurora has not seen Sterling since he visited the cottage three days ago.",
+    "anchor": "I haven’t seen him since he visited the cottage three days ago.",
+    "start": 2243,
+    "end": 2306
+  },
+  {
+    "fact": "Jewel greets Aurora and asks for Aurora's contact information, which Jewel did not get last time they spoke.",
+    "anchor": "I didn’t get a chance to collect your contact information last time we spoke.",
+    "start": 3309,
+    "end": 3386
+  },
+  {
+    "fact": "Jewel tells Aurora to meet in her office in the town hall because she has a task for Aurora and Sterling.",
+    "anchor": "My office is in the town hall. I have a task for you and Sterling.",
+    "start": 4563,
+    "end": 4629
+  },
+  {
+    "fact": "Jewel schedules the meeting with Aurora for noon.",
+    "anchor": "“Does noon work for you?”",
+    "start": 5277,
+    "end": 5302
+  },
+  {
+    "fact": "At noon in Jewel's office, Jewel serves a celebratory dessert tea of vanilla, chocolate, and cinnamon while Aurora and Sterling sit together on the sofa.",
+    "anchor": "A celebratory dessert tea—vanilla, chocolate, cinnamon.",
+    "start": 6568,
+    "end": 6623
+  },
+  {
+    "fact": "Jewel assigns Aurora and Sterling to collaborate on planning for the harvest festival, which falls on the same night as a meteor shower.",
+    "anchor": "But this year the festival falls on the same night as a meteor shower.",
+    "start": 8711,
+    "end": 8781
+  }
+]

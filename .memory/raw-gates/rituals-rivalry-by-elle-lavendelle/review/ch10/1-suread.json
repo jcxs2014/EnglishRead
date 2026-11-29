@@ -1,0 +1,44 @@
+[
+  {
+    "fact": "Jewel tells Aurora that Sterling reported she and Sterling made headway with the festival.",
+    "anchor": "Sterling told me the two of you have made some headway with the festival,",
+    "start": 237,
+    "end": 310
+  },
+  {
+    "fact": "Jewel performs a three-card tarot spread for Aurora representing past, present, and future.",
+    "anchor": "A simple three-card spread,",
+    "start": 2162,
+    "end": 2189
+  },
+  {
+    "fact": "Jewel draws three tarot cards: Nine of Pentacles, Queen of Swords, and Knight of Swords in reverse.",
+    "anchor": "Three cards go flying.",
+    "start": 2495,
+    "end": 2517
+  },
+  {
+    "fact": "Jewel draws the Five of Cups as a clarifier card when reading Aurora's future.",
+    "anchor": "The Five of Cups comes out next,",
+    "start": 3938,
+    "end": 3970
+  },
+  {
+    "fact": "Aurora arranges a family dinner; when the clock strikes six, only Luke is in the kitchen.",
+    "anchor": "When the clock strikes six, Luke is in the kitchen.",
+    "start": 7987,
+    "end": 8038
+  },
+  {
+    "fact": "Aurora reflects that her family has been quietly falling apart for three years.",
+    "anchor": "quietly falling apart for three years,",
+    "start": 12205,
+    "end": 12243
+  },
+  {
+    "fact": "Dave tells Aurora he bid on Scarlet last year and on Farrah the year before at the harvest festival auction.",
+    "anchor": "I bid on Scarlet last year, and Farrah the year before.",
+    "start": 16437,
+    "end": 16492
+  }
+]

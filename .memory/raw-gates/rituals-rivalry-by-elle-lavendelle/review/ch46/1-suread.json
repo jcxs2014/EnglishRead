@@ -1,0 +1,50 @@
+[
+  {
+    "fact": "Jewel gives Aurora a bag of items for a cleansing bath, piles books about mediumship into her arms, shares protective charms, and gives instructions on clearing her mind and gaining power over her emotions.",
+    "anchor": "She gives me a bag of items for a cleansing bath",
+    "start": 473,
+    "end": 521
+  },
+  {
+    "fact": "Sterling brings Aurora home, and Aurora sleeps it off; the next morning the cottage is eerily quiet and Aurora's mother starts packing her things.",
+    "anchor": "Sterling brings me home, I sleep it off, and the next morning",
+    "start": 742,
+    "end": 803
+  },
+  {
+    "fact": "Wendy appears in Aurora's room while Aurora is packing clothes; Aurora realizes Wendy is the first person Wendy has been able to talk to in a decade.",
+    "anchor": "the first person she’s been able to talk to in a decade",
+    "start": 2121,
+    "end": 2176
+  },
+  {
+    "fact": "Wendy asks Aurora to let her see and talk to Sterling; Aurora agrees to ask Sterling but makes no promise beyond that.",
+    "anchor": "if you could let me see him. If you could help me talk to him.",
+    "start": 2972,
+    "end": 3034
+  },
+  {
+    "fact": "Aurora performs a summoning spell for her father Orion Seren, repeating words she has already said twice, but there is no magical response.",
+    "anchor": "repeat the words I’ve already said twice",
+    "start": 5158,
+    "end": 5198
+  },
+  {
+    "fact": "Leo sits with Aurora and tells her he hired a medium a week after their father died, but Orion did not answer.",
+    "anchor": "I hired a medium a week after he kicked the bucket.",
+    "start": 6100,
+    "end": 6151
+  },
+  {
+    "fact": "Aurora tells Leo that she lost her magic when they lost their dad and that she is a medium now.",
+    "anchor": "I lost my magic when we lost Dad. And I’m a medium now.",
+    "start": 6398,
+    "end": 6453
+  },
+  {
+    "fact": "Aurora's mother suggests Aurora stay in Starbrook for Sterling, even if it means renting a tiny apartment and having Luke and Leo share a room.",
+    "anchor": "Even if that means renting a tiny apartment and doing our best.",
+    "start": 11299,
+    "end": 11362
+  }
+]

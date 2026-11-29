@@ -1,0 +1,50 @@
+[
+  {
+    "fact": "Luke returns one of their father's books to Aurora in the cottage.",
+    "anchor": "holds out a book—one of the many written by our father",
+    "start": 1170,
+    "end": 1224
+  },
+  {
+    "fact": "After Luke goes downstairs to check the fire, Aurora hears Luke cry out.",
+    "anchor": "Luke cries out.",
+    "start": 1977,
+    "end": 1992
+  },
+  {
+    "fact": "Aurora finds Luke on his knees clutching his burned hand and helps him up to the medicine cabinet.",
+    "anchor": "he’s on his knees but still upright, clutching his burned hand.",
+    "start": 2343,
+    "end": 2406
+  },
+  {
+    "fact": "Aurora opens the medicine cabinet and treats Luke's burn by grabbing the healing potion and a bandage.",
+    "anchor": "grabbing the healing potion, along with a bandage.",
+    "start": 3088,
+    "end": 3138
+  },
+  {
+    "fact": "An hour later, Aurora, Luke, Leo, and their mom huddle in the living room while the cottage rains on them.",
+    "anchor": "An hour later, we huddle in the living room, joined by Leo and our mom.",
+    "start": 3920,
+    "end": 3991
+  },
+  {
+    "fact": "Aurora gathers ritual materials from the house: mugwort from the pantry, a black candle for protection, a white candle for summoning, salt for a ring, and parchment, then writes Wendy's name in purple ink.",
+    "anchor": "mugwort from the pantry, a black candle for protection, a white one for summoning, salt for a ring, and a piece of parchment to write the words",
+    "start": 10745,
+    "end": 10888
+  },
+  {
+    "fact": "Aurora casts a summoning spell in a salt circle and calls Wendy by name to appear.",
+    "anchor": "“Wendy,” I say, forcing power into my voice.",
+    "start": 11309,
+    "end": 11353
+  },
+  {
+    "fact": "Wendy's summoned spirit tells Aurora that Sterling left her when she grew sick from his magic and did not come when she begged for him on her deathbed.",
+    "anchor": "I begged for him on my deathbed, and he didn’t come.",
+    "start": 13806,
+    "end": 13858
+  }
+]

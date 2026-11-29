@@ -1,0 +1,50 @@
+[
+  {
+    "fact": "An unknown number with a 207 area code calls Sterling in the middle of his workday.",
+    "anchor": "An unknown number calls in the middle of my workday. 207 area code",
+    "start": 26,
+    "end": 92
+  },
+  {
+    "fact": "Leo Seren calls Sterling and asks him to come to the cottage because it is raining inside the house.",
+    "anchor": "You can come get this house to stop raining on us",
+    "start": 1238,
+    "end": 1287
+  },
+  {
+    "fact": "Sterling agrees to go to the cottage, planning to spend his lunch break there.",
+    "anchor": "I suppose this is how I’ll be spending my lunch break.",
+    "start": 2487,
+    "end": 2541
+  },
+  {
+    "fact": "Sterling arrives at the cottage and finds Aurora drenched under an umbrella while rain pours from the ceilings inside.",
+    "anchor": "Even through the windows, I can see rain pouring from the ceilings",
+    "start": 3547,
+    "end": 3613
+  },
+  {
+    "fact": "Sterling and Aurora clean up the water; Sterling tells her stories about the Serens, including that her dad bested half the witches in town as a teenager.",
+    "anchor": "bested half the witches in town in a competition",
+    "start": 8581,
+    "end": 8629
+  },
+  {
+    "fact": "Sterling uses everyday magic to dry and relight the woodstove fire for Aurora.",
+    "anchor": "using a little magic to ensure the flame captures",
+    "start": 9182,
+    "end": 9231
+  },
+  {
+    "fact": "Aurora confides in Sterling that she cannot do any magic and that the stars stopped talking to her after her dad died years ago.",
+    "anchor": "It’s been years,” she says. “The stars stopped talking to me",
+    "start": 11506,
+    "end": 11566
+  },
+  {
+    "fact": "Sterling promises to keep Aurora's secret and says he will help her find her misplaced magic.",
+    "anchor": "I will keep your secret.”",
+    "start": 12529,
+    "end": 12554
+  }
+]

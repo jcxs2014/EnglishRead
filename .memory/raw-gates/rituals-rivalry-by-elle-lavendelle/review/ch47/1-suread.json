@@ -1,0 +1,50 @@
+[
+  {
+    "fact": "Jewel stands beside Sterling's desk and tells him Aurora texted her that Aurora is leaving.",
+    "anchor": "Aurora texted and told me she’s leaving.",
+    "start": 161,
+    "end": 201
+  },
+  {
+    "fact": "Jewel tells Sterling that Aurora is a medium with death magic, so Sterling's magic cannot hurt her.",
+    "anchor": "Aurora is a medium, Sterling.",
+    "start": 742,
+    "end": 771
+  },
+  {
+    "fact": "Sterling takes a sick day and spends it hiking through the woods before returning home at sunset.",
+    "anchor": "I spend my sick day hiking through the woods",
+    "start": 1489,
+    "end": 1533
+  },
+  {
+    "fact": "Sterling returns home and sees Aurora smiling at him on his porch.",
+    "anchor": "Aurora smiles at me, and my heart stops",
+    "start": 1924,
+    "end": 1963
+  },
+  {
+    "fact": "Aurora tells Sterling she loves him and wants to stay, saying she talked to her mom and they will stop running.",
+    "anchor": "I talked to Mom, and we’re all going to stop running.",
+    "start": 2793,
+    "end": 2846
+  },
+  {
+    "fact": "Aurora brings Sterling to the cottage and makes him face Wendy's ghost, whom Sterling can see.",
+    "anchor": "Aurora brings me to the cottage and makes me face it.",
+    "start": 4035,
+    "end": 4088
+  },
+  {
+    "fact": "Sterling apologizes to Wendy, admitting he was not there when she asked to see him on her deathbed.",
+    "anchor": "She asked to see me on her deathbed, and I couldn’t be there for her.",
+    "start": 5803,
+    "end": 5872
+  },
+  {
+    "fact": "After Sterling and Wendy say goodbye, Aurora wraps her arms around Wendy's ghost and Wendy disappears.",
+    "anchor": "When Aurora wraps her arms around the ghost of my past, she disappears.",
+    "start": 7506,
+    "end": 7577
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "fact": "Sterling arrives first at his fathers' garage and sorts through junk while his fathers are inside sipping tea.",
+    "anchor": "I’m the first to arrive, naturally, sorting through the abundance of junk while my fathers are still inside sipping on their tea.",
+    "start": 563,
+    "end": 692
+  },
+  {
+    "fact": "Pops takes an old baseball mitt from Sterling and tosses it into a box labeled 'for sale' with the rest of their old things.",
+    "anchor": "He tosses the item into a box with the rest of our old things, one labeled ‘for sale.’",
+    "start": 1294,
+    "end": 1380
+  },
+  {
+    "fact": "Sterling points out to Pops that Pops bought a treadmill six months ago and is already selling it.",
+    "anchor": "You just bought that six months ago, and you’re already selling it.",
+    "start": 1756,
+    "end": 1823
+  },
+  {
+    "fact": "Dad tells Sterling that the old cottage has been sold to the Seren witches, a new family in Starbrook.",
+    "anchor": "To the new family. The Seren witches. Very nice—have a long history with Starbrook, actually—but they seem to be having some issues already.",
+    "start": 3616,
+    "end": 3756
+  },
+  {
+    "fact": "Sterling drives to the cottage and bangs on the oak door once, twice, and again before Aurora opens it.",
+    "anchor": "It’s an out-of-body experience when my fist bangs against the oak door. Once. Twice. Again.",
+    "start": 5202,
+    "end": 5293
+  },
+  {
+    "fact": "The floorboard under Aurora's foot sinks and appears to melt; after she pulls her foot out, the floor rights itself.",
+    "anchor": "The floorboard under her foot sinks, and she does along with it, yelping as the wood appears to melt.",
+    "start": 5925,
+    "end": 6026
+  },
+  {
+    "fact": "Sterling tells Aurora to burn lavender before sleeping to help the house relax.",
+    "anchor": "Burn lavender before you sleep. Helps her relax.",
+    "start": 11088,
+    "end": 11136
+  },
+  {
+    "fact": "Mrs. Seren, who looks exactly like Aurora and appears about twenty years older, arrives carrying two grocery bags from Greene's.",
+    "anchor": "Mrs. Seren looks exactly like Aurora and appears to be about twenty years older than her.",
+    "start": 12110,
+    "end": 12199
+  }
+]

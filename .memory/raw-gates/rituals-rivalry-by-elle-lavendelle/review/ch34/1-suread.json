@@ -1,0 +1,50 @@
+[
+  {
+    "fact": "Aurora tells Farrah she has never been in love before while they walk through the park with hot chocolate for Aurora and coffee for Farrah.",
+    "anchor": "hot chocolate for me, coffee for her",
+    "start": 131,
+    "end": 167
+  },
+  {
+    "fact": "Farrah tells Aurora she is thinking of starting a matchmaking service and says Aurora and Sterling were her first attempt.",
+    "anchor": "You and Sterling were my first attempt.",
+    "start": 2112,
+    "end": 2151
+  },
+  {
+    "fact": "Axel and his toddler daughter Harlow walk by; Axel tells Farrah they are doing five-minute walks at a time to help Harlow's werewolf side kick in because she is all witch right now.",
+    "anchor": "Five-minute walks at a time,",
+    "start": 3629,
+    "end": 3657
+  },
+  {
+    "fact": "Sterling pulls up in his car and has been driving Aurora to and from work for days.",
+    "anchor": "He’s been driving me to and from work for days.",
+    "start": 4570,
+    "end": 4617
+  },
+  {
+    "fact": "Sterling surprises Aurora with a telescope in his backyard and says it could help her reconnect with her magic.",
+    "anchor": "I thought maybe it could help you reconnect with your magic.",
+    "start": 7630,
+    "end": 7690
+  },
+  {
+    "fact": "Aurora invites Sterling to family dinner, but Sterling refuses to visit the cottage.",
+    "anchor": "I don’t think I can visit the cottage right now, Aurora. I’m sorry.",
+    "start": 8598,
+    "end": 8665
+  },
+  {
+    "fact": "Jewel tells Aurora that the one who haunts the cottage was close to Sterling and that ghosts haunt people as well as places.",
+    "anchor": "the one who haunts that cottage was close to him.",
+    "start": 12952,
+    "end": 13001
+  },
+  {
+    "fact": "Aurora confesses to Jewel she has not used her magic in years aside from one time, and that only Sterling and now Jewel know.",
+    "anchor": "I haven’t used my magic in years—I mean, aside from one time—",
+    "start": 14119,
+    "end": 14180
+  }
+]

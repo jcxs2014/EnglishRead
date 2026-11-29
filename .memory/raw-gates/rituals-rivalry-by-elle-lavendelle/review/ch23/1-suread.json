@@ -1,0 +1,50 @@
+[
+  {
+    "fact": "At six in the morning, Aurora is already dressed with her hair styled and diffused and her makeup done while trying to leave before Sterling wakes.",
+    "anchor": "It’s six in the morning, and I’m already dressed, my hair styled and diffused, my makeup done.",
+    "start": 1163,
+    "end": 1257
+  },
+  {
+    "fact": "Sterling has been sleeping in the middle of Aurora's bed with his chest pressed to her back all night.",
+    "anchor": "Up until this moment, Sterling has been sleeping peacefully in my bed.",
+    "start": 238,
+    "end": 308
+  },
+  {
+    "fact": "A floorboard creaks loudly under Aurora's feet as she tries to leave, causing Sterling to sit upright and look wildly around the room.",
+    "anchor": "Just when I’m about to make it out alive, the floorboard creaks beneath my feet—loudly.",
+    "start": 150,
+    "end": 237
+  },
+  {
+    "fact": "Sterling asks Aurora what she is doing and tells her to come back to him.",
+    "anchor": "“What are you doing?” He squints in my direction, the words slow and groggy. “Come back to me.”",
+    "start": 1328,
+    "end": 1423
+  },
+  {
+    "fact": "Aurora tells Sterling she has to go to work and offers to go downstairs to find his glasses.",
+    "anchor": "“I have to go to work, and your glasses… I think we left them downstairs. I’ll go find them.”",
+    "start": 1648,
+    "end": 1741
+  },
+  {
+    "fact": "Sterling suggests they drive together to work, but Aurora refuses and runs out of her own house.",
+    "anchor": "My face is blazing as I run out of my own house.",
+    "start": 2224,
+    "end": 2272
+  },
+  {
+    "fact": "During her lunch break, Aurora leaves the office and runs to the café, where Farrah is behind the counter.",
+    "anchor": "So, as soon as my lunch break comes around, I shuffle out of the office and run to the café.",
+    "start": 3014,
+    "end": 3106
+  },
+  {
+    "fact": "Sterling arrives at the café and holds up Aurora's wallet after she discovers her wallet, cards, and money are missing from her purse.",
+    "anchor": "He rolls his eyes and holds up my wallet.",
+    "start": 4700,
+    "end": 4741
+  }
+]

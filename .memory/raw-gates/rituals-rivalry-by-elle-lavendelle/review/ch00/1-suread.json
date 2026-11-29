@@ -1,0 +1,50 @@
+[
+  {
+    "fact": "Aurora's phone flashes face up on the bar with texts and calls from her mom and her brother.",
+    "anchor": "My phone flashes, face up on the bar. Texts. Calls. My mom. My brother.",
+    "start": 49,
+    "end": 120
+  },
+  {
+    "fact": "Aurora waves to the bartender and asks for a refill.",
+    "anchor": "“Can I get a refill, please?”",
+    "start": 245,
+    "end": 274
+  },
+  {
+    "fact": "The bartender slides Aurora her second drink while giving her a judgmental stare.",
+    "anchor": "the bartender gives me a judgmental stare and slides me my second drink.",
+    "start": 544,
+    "end": 616
+  },
+  {
+    "fact": "Aurora recalls that though it was just three days ago, the night is a blur.",
+    "anchor": "Though it was just three days ago, it’s a blur.",
+    "start": 760,
+    "end": 807
+  },
+  {
+    "fact": "Aurora remembers that the bartender once took care of her when she got so drunk she forgot her way back to her apartment, and she woke up in his studio above the bar.",
+    "anchor": "He only took care of me once, when I was so drunk I forgot my way back to my apartment. It was a bit of a shock to wake up in his studio above the bar,",
+    "start": 855,
+    "end": 1006
+  },
+  {
+    "fact": "The stranger introduces himself as Sterling, a graduate student at the University of Maine, twenty-seven years old, and says he is going through a breakup.",
+    "anchor": "“I’m Sterling, a graduate student at the University of Maine. Twenty-seven years old. And I’m not really sure why you would want to flirt with me, considering my obvious emotional unavailability—”",
+    "start": 4594,
+    "end": 4790
+  },
+  {
+    "fact": "Aurora tugs on the front of Sterling's shirt and asks if he is in for the best rebound sex of his life.",
+    "anchor": "I tug on the front of Sterling’s shirt. “I’m about to give you the best rebound sex of your life. Are you in?”",
+    "start": 5377,
+    "end": 5487
+  },
+  {
+    "fact": "Sterling answers Aurora's proposal by saying, \"Yes. I'm in.\"",
+    "anchor": "“Yes. I’m in.”",
+    "start": 5708,
+    "end": 5722
+  }
+]

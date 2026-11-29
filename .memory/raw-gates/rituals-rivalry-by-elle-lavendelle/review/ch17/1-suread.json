@@ -1,0 +1,50 @@
+[
+  {
+    "fact": "Leo tells Aurora that she really needs to get a job.",
+    "anchor": "“You really need to get a job,” Leo says,",
+    "start": 24,
+    "end": 65
+  },
+  {
+    "fact": "After Sterling told Aurora to take some time for herself, Aurora relaxes for one day, two, and three without leaving the cottage.",
+    "anchor": "And relax, I do. For one day. Two. Three.",
+    "start": 662,
+    "end": 703
+  },
+  {
+    "fact": "Aurora and Sterling kissed and almost kissed again.",
+    "anchor": "Sterling and I kissed. We almost kissed again.",
+    "start": 1495,
+    "end": 1541
+  },
+  {
+    "fact": "After the event, Sterling sent Aurora texts asking if she was okay.",
+    "anchor": "You okay?",
+    "start": 2379,
+    "end": 2388
+  },
+  {
+    "fact": "Aurora drives to the town hall in her mom’s car to ask Jewel for a job.",
+    "anchor": "I hop in my mom’s car and drive to the town hall.",
+    "start": 2812,
+    "end": 2861
+  },
+  {
+    "fact": "Aurora barges into Jewel’s office without an appointment to ask for a job.",
+    "anchor": "barging into Jewel’s office.",
+    "start": 3412,
+    "end": 3440
+  },
+  {
+    "fact": "Jewel tells Aurora that she is the head of human and magical relations.",
+    "anchor": "“I’m the head of human and magical relations.”",
+    "start": 4319,
+    "end": 4365
+  },
+  {
+    "fact": "Aurora tells Jewel she can start on Monday.",
+    "anchor": "“I can start on Monday,” I say.",
+    "start": 5446,
+    "end": 5477
+  }
+]

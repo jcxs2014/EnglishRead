@@ -1,0 +1,50 @@
+[
+  {
+    "fact": "Sterling has seen a lot more of Aurora over the past few days; Aurora has been around the office planning the event and spends time with Sterling afterward trying to awaken her magic.",
+    "anchor": "I’ve seen a lot more of her over the past few days.",
+    "start": 78,
+    "end": 129
+  },
+  {
+    "fact": "Aurora's hands are trembling when it is time for her and Sterling to meet with Jewel.",
+    "anchor": "when it’s time for us to meet with Jewel, Aurora’s hands are trembling.",
+    "start": 289,
+    "end": 360
+  },
+  {
+    "fact": "Aurora tells Jewel that she and Sterling wrote the spell and want Jewel's opinion on it before the ritual.",
+    "anchor": "“We wrote the spell, and we wanted to get your opinion on it before the ritual.”",
+    "start": 2579,
+    "end": 2659
+  },
+  {
+    "fact": "The event is a few days away; Aurora wrote the spell on her own, in ancient Greek with a second version translated into English, and Jewel gives her approval.",
+    "anchor": "The event is a few days away, which is probably why Aurora seems so worked up.",
+    "start": 2662,
+    "end": 2740
+  },
+  {
+    "fact": "Sterling tells Aurora he already has an assistant and suggests she ask Jewel for a job as assistant; Aurora responds that working for the big boss would be a step up.",
+    "anchor": "“I already have an assistant,” I say slowly. “But Jewel doesn’t, and she hasn’t for a while. Ask her if she’s looking for one.”",
+    "start": 5868,
+    "end": 5995
+  },
+  {
+    "fact": "Sterling goes to the café and orders a black hot coffee for himself and Aurora's order: a light roast cold brew with almond cream and light ice.",
+    "anchor": "“Light roast cold brew with almond cream. Light ice.”",
+    "start": 8709,
+    "end": 8762
+  },
+  {
+    "fact": "Seth, the local barista, greets Sterling; Seth is non-magical but his marriage to a witch named Rowan Hawthorne gives him a strong tie to the community.",
+    "anchor": "Seth, the local barista, greets me when I enter the café. He’s an attractive, athletic man, and non-magical, but his marriage to a witch named Rowan Hawthorne gives him a strong tie to our community.",
+    "start": 8065,
+    "end": 8264
+  },
+  {
+    "fact": "Ryan, a hedge witch Sterling mentors in their coven, runs up to Sterling about an injured bird and says Antoni told him Sterling would be there; Sterling guides Ryan through a spell and the bluebird lifts into the sky.",
+    "anchor": "“I—I—it’s a bird. Antoni said you would be here, and I came as fast as I could, but I don’t know if we’re fast enough.”",
+    "start": 10615,
+    "end": 10734
+  }
+]

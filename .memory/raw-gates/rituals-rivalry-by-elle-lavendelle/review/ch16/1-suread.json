@@ -1,0 +1,50 @@
+[
+  {
+    "fact": "In the cottage’s backyard, Sterling coaches Aurora to light a match with a simple fire spell, but after trying all afternoon the match still does not light.",
+    "anchor": "We try all afternoon.",
+    "start": 3035,
+    "end": 3056
+  },
+  {
+    "fact": "Fifteen minutes before Aurora is supposed to go on, Sterling finds her as she worries she cannot perform small magic.",
+    "anchor": "Sterling finally finds me fifteen minutes before I’m supposed to go on.",
+    "start": 7249,
+    "end": 7320
+  },
+  {
+    "fact": "Sterling reveals he arranged backup for the ritual: Rowan Hawthorne, an astro witch who was sad to be left out of the event.",
+    "anchor": "I found backup in case anything happens. Rowan Hawthorne. She’s an astro witch, and she was a little sad to be left out of the event.",
+    "start": 8737,
+    "end": 8870
+  },
+  {
+    "fact": "When Aurora panics at the edge of the clearing, Sterling identifies that she is having a panic attack and stays with her.",
+    "anchor": "You’re having a panic attack,” he says factually.",
+    "start": 10779,
+    "end": 10828
+  },
+  {
+    "fact": "Sterling grounds Aurora during her panic attack by asking her to name what she sees when she looks at him (glasses, sweater, forearms, eyes, hair).",
+    "anchor": "What do you see when you look at me?” he asks, smiling a crooked smile despite the concern wrinkling his brow. “Can you name it? How do I look tonight?",
+    "start": 11589,
+    "end": 11740
+  },
+  {
+    "fact": "Aurora kisses Sterling, but he pulls away and explains he is stopping her because she is having a panic attack.",
+    "anchor": "My lips find his.",
+    "start": 12727,
+    "end": 12744
+  },
+  {
+    "fact": "During the meteor shower, Sterling tells Aurora she timed the ritual perfectly and that magic is still in her.",
+    "anchor": "You timed the ritual perfectly,” he whispers. “Magic is still in you.”",
+    "start": 15849,
+    "end": 15919
+  },
+  {
+    "fact": "Aurora takes her drunk older brother Leo home, helps him into the house, and makes him sleep on the couch with a blanket and pillow.",
+    "anchor": "I grunt as I hold onto Leo’s arm, helping him into the house.",
+    "start": 19519,
+    "end": 19580
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "fact": "Aurora calls out sick for the next two days and answers Sterling's texts once a day with none of her usual energy.",
+    "anchor": "Aurora calls out sick for the next two days, and she answers my texts once a day, with none of her usual energy.",
+    "start": 26,
+    "end": 138
+  },
+  {
+    "fact": "On the third day, Sterling stops texting Aurora.",
+    "anchor": "On the third day, I stop texting her, and history repeats itself.",
+    "start": 704,
+    "end": 769
+  },
+  {
+    "fact": "Sterling meets with Farrah for coffee and asks if she has spoken to Aurora lately.",
+    "anchor": "when I meet up with Farrah for coffee, I don’t waste any time before asking what’s been plaguing me for days. “Have you spoken to Aurora lately?”",
+    "start": 826,
+    "end": 971
+  },
+  {
+    "fact": "Farrah tells Sterling she spoke to Aurora literally just yesterday when she called Aurora about her outfit for a date.",
+    "anchor": "“Um, yeah. Literally just yesterday.” She shrugs and sips her coffee before setting the mug down with a clink. “I called her about my outfit for a date, and she helped.”",
+    "start": 974,
+    "end": 1143
+  },
+  {
+    "fact": "Farrah tells Sterling that Aurora is not sick at all and that Sterling upset her.",
+    "anchor": "“She isn’t sick at all. You upset her.”",
+    "start": 2798,
+    "end": 2837
+  },
+  {
+    "fact": "Sterling recalls that the day Wendy became ill was the day his magic was finally defined and he was labeled as a reaper.",
+    "anchor": "The day she became ill was the day my magic was finally defined. I was labeled as a reaper, even if I didn’t want to be.",
+    "start": 4287,
+    "end": 4407
+  },
+  {
+    "fact": "On the first snowfall of the year, Sterling marches up to the cottage and knocks on the front door, but Leo answers instead of Aurora.",
+    "anchor": "The first snowfall of the year lands on my head as I march up to the cottage and knock on the front door. But Aurora isn’t the one who answers.",
+    "start": 4743,
+    "end": 4886
+  },
+  {
+    "fact": "Mrs. Seren says she will let Sterling up, but warns him to prepare because Aurora has been going through a transformation.",
+    "anchor": "“I’ll let you up,” Mrs. Seren says, “but you need to prepare. Aurora has been going through a… transformation.”",
+    "start": 5952,
+    "end": 6063
+  }
+]

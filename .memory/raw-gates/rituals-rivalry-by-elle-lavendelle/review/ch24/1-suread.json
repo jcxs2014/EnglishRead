@@ -1,0 +1,50 @@
+[
+  {
+    "fact": "After work, Sterling does not want to return to his cabin because Aurora is haunting his thoughts.",
+    "anchor": "After work, I don’t want to go back to my cabin.",
+    "start": 328,
+    "end": 376
+  },
+  {
+    "fact": "Sterling spots Aurora at the tavern on the other side of the bar and struggles to keep his eyes off her as he orders a stout.",
+    "anchor": "When I spot her at the tavern, all the way on the other side of the bar, her presence doesn’t feel like an unwelcome invasion.",
+    "start": 569,
+    "end": 695
+  },
+  {
+    "fact": "At the tavern, Aurora is with another man, giggling at his jokes and touching his arm, which makes Sterling jealous.",
+    "anchor": "She’s giggling at his jokes. Touching his arm.",
+    "start": 859,
+    "end": 905
+  },
+  {
+    "fact": "After Aurora burns the man who was holding her elbow and flees, Sterling follows her outside and stands about a foot back (1 foot distance) to check if she is all right.",
+    "anchor": "standing about a foot back.",
+    "start": 3051,
+    "end": 3078
+  },
+  {
+    "fact": "Sterling sees a man holding Aurora's elbow at the tavern; Aurora pushes him away, lights fire at her fingertips, burns him, and the man tumbles onto the floor while security moves toward him.",
+    "anchor": "He’s holding her elbow.",
+    "start": 2633,
+    "end": 2656
+  },
+  {
+    "fact": "Sterling tells Aurora it is a long ride home and offers to drive her; she asks if he is drunk and he answers he had just one drink.",
+    "anchor": "“It’s a long ride home,” I say. “Let me drive you.”",
+    "start": 3853,
+    "end": 3904
+  },
+  {
+    "fact": "At the cottage, Aurora asks Sterling to sleep over with their clothes on because everyone is gone; Sterling immediately agrees and stays with her.",
+    "anchor": "“Do you want to sleep over? Like, with our clothes on. Just because, you know, everyone’s gone and—”",
+    "start": 4713,
+    "end": 4813
+  },
+  {
+    "fact": "Sterling tells Aurora she still has her magic because he saw her create fire tonight; Aurora says it is the first hint of magic since her dad passed, and Sterling suggests she talk to Jewel about her lost magic.",
+    "anchor": "You created fire.”",
+    "start": 6975,
+    "end": 6993
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "fact": "Sterling picks Aurora up for work every day, brings coffee to her desk, and spends all his free time with her.",
+    "anchor": "I pick her up for work every day, bring coffee to her desk, and spend all my free time with her.",
+    "start": 299,
+    "end": 395
+  },
+  {
+    "fact": "Aurora has left some of her things in Sterling's bathroom and wears his button-up shirts.",
+    "anchor": "Some of her things have made their way into my bathroom, and she wears my button-up shirts as if they’re hers.",
+    "start": 928,
+    "end": 1038
+  },
+  {
+    "fact": "On weekdays, Sterling either drives Aurora home or drives her to his cabin; some nights Aurora shows up unannounced in her mother's beaten-up car after spending time with her family.",
+    "anchor": "On the weekdays, I either drive her home or drive her here. Some nights, after spending time with her family, she shows up unannounced in her mom’s beaten-up car, and I take care of Aurora as best as I can.",
+    "start": 1252,
+    "end": 1458
+  },
+  {
+    "fact": "Most nights Aurora stays the night at Sterling's cabin, and when Sterling wakes up at midnight from nightmares, Aurora holds him.",
+    "anchor": "Most nights, she stays the night. When I wake up at midnight, haunted by a ghost that follows me all the way here, she holds me.",
+    "start": 1579,
+    "end": 1707
+  },
+  {
+    "fact": "Sterling asks Aurora to help cook by rubbing spices on the chicken and chopping potatoes; Aurora sits at the table and peels potatoes while he puts the chicken in the oven.",
+    "anchor": "She settles onto a chair at my table and peels potatoes, the hum of indie folk in the background lulling us into peace as we work on our tasks.",
+    "start": 2604,
+    "end": 2747
+  },
+  {
+    "fact": "Aurora says no one took her seriously in past relationships and they did not put her first.",
+    "anchor": "No one took me seriously. I was the good time girl, and after a while, I preferred it that way. They never made me… come first, if you know what I mean.",
+    "start": 4181,
+    "end": 4333
+  },
+  {
+    "fact": "Sterling reflects that he was single for eight years and then unceremoniously dumped, contradicting Aurora's belief that everyone wants to be with him.",
+    "anchor": "How could she hear about me being single for eight years, and then unceremoniously dumped, and believe everyone wants to be with me?",
+    "start": 4720,
+    "end": 4852
+  },
+  {
+    "fact": "When Aurora asks what Sterling loved most about Wendy, Sterling says it has been over a decade and internally recalls Wendy as his best friend who supported him at homecoming and when Val annoyed him.",
+    "anchor": "It’s been over a decade.",
+    "start": 6908,
+    "end": 6932
+  }
+]

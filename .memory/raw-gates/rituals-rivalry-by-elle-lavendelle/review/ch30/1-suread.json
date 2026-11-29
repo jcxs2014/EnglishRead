@@ -1,0 +1,50 @@
+[
+  {
+    "fact": "Jewel tells Sterling that Mark retired \"Two weeks ago.\"",
+    "anchor": "Two weeks ago.",
+    "start": 238,
+    "end": 252
+  },
+  {
+    "fact": "Jewel leads Sterling into Mark's old office, which has been prepared as Sterling's own office.",
+    "anchor": "Jewel leads me into Mark’s old office.",
+    "start": 543,
+    "end": 581
+  },
+  {
+    "fact": "Sterling sees a picture of his family on the desk in the new office.",
+    "anchor": "There’s a picture of my family on the desk in a nice wooden frame.",
+    "start": 615,
+    "end": 681
+  },
+  {
+    "fact": "Aurora tells Sterling she commissioned the desk in the office.",
+    "anchor": "I commissioned the desk,",
+    "start": 2790,
+    "end": 2814
+  },
+  {
+    "fact": "Aurora tells Sterling that Farrah provided the picture in the office.",
+    "anchor": "Farrah.",
+    "start": 2853,
+    "end": 2860
+  },
+  {
+    "fact": "Aurora locks the office door and pulls out a pair of handcuffs as a surprise for Sterling.",
+    "anchor": "The lock on the door clicks shut, and there’s a jingle of metal as she pulls out a pair of handcuffs.",
+    "start": 3806,
+    "end": 3907
+  },
+  {
+    "fact": "Sterling locks the handcuffs around Aurora's wrists behind her back.",
+    "anchor": "I lock the cuffs around her wrists",
+    "start": 4739,
+    "end": 4773
+  },
+  {
+    "fact": "Sterling tells Aurora, \"I’ll see you this weekend.\"",
+    "anchor": "I’ll see you this weekend.",
+    "start": 9305,
+    "end": 9331
+  }
+]

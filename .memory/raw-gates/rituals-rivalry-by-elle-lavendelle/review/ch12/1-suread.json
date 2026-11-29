@@ -1,0 +1,50 @@
+[
+  {
+    "fact": "Leo closes the fridge for the third time in the last three minutes while at home with Auror.",
+    "anchor": "closing the fridge for the third time in the last three minutes",
+    "start": 76,
+    "end": 139
+  },
+  {
+    "fact": "A jar of marinara sauce falls from the open fridge onto the floor, shattering and seeping onto the hardwood.",
+    "anchor": "a jar of marinara sauce falls onto the floor, shattering and seeping onto the hardwood",
+    "start": 390,
+    "end": 476
+  },
+  {
+    "fact": "Leo drops to his hands and knees and cleans up the shattered marinara sauce with a rag.",
+    "anchor": "Leo drops to his hands and knees, cleaning up the mess",
+    "start": 1014,
+    "end": 1068
+  },
+  {
+    "fact": "Auror rubs her hand against the wooden kitchen island in an attempt to soothe the cottage.",
+    "anchor": "I rub my hand against the wooden kitchen island in an attempt to soothe the house",
+    "start": 1072,
+    "end": 1153
+  },
+  {
+    "fact": "When Leo tries to sit on a stool at the kitchen island, the chair moves out of the way and he falls flat on his ass.",
+    "anchor": "the chair moves out of the way just as he sits down, and he falls flat on his ass",
+    "start": 1976,
+    "end": 2057
+  },
+  {
+    "fact": "Leo asks Auror to call Sterling (whom he calls Steven) because Sterling knows how to fix the cottage.",
+    "anchor": "I want you to call that nerd. What’s his name? Steven?”",
+    "start": 3574,
+    "end": 3629
+  },
+  {
+    "fact": "Auror passes Leo a peanut butter sandwich.",
+    "anchor": "I pass Leo his peanut butter sandwich",
+    "start": 5047,
+    "end": 5084
+  },
+  {
+    "fact": "The cottage starts pouring rain inside the house despite bright, sunny weather outside.",
+    "anchor": "the house starts pouring rain",
+    "start": 5198,
+    "end": 5227
+  }
+]

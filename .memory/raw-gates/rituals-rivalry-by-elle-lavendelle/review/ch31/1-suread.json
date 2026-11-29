@@ -1,0 +1,50 @@
+[
+  {
+    "fact": "Aurora pretends to answer a phone call and walks out to her backyard.",
+    "anchor": "I pretend to pick up my phone and walk out to my backyard",
+    "start": 33,
+    "end": 90
+  },
+  {
+    "fact": "Sterling is in Aurora's backyard raking leaves while wearing a sherpa-lined jacket.",
+    "anchor": "Sterling is here, in his cute sherpa-lined jacket, raking up the leaves.",
+    "start": 387,
+    "end": 459
+  },
+  {
+    "fact": "Sterling tackles Aurora and pins her beneath him into a pile of leaves.",
+    "anchor": "he tackles me and pins me beneath him, and I’m giggling all the way down. Right into a pile of leaves.",
+    "start": 1674,
+    "end": 1776
+  },
+  {
+    "fact": "Aurora's mother sits at the round kitchen table near the big windows overlooking the backyard, holding a teacup in her hand.",
+    "anchor": "my mom is sitting at the little round table near the big windows in the kitchen, the one with the perfect view of the backyard. She has a teacup in hand",
+    "start": 3552,
+    "end": 3704
+  },
+  {
+    "fact": "Aurora drags Sterling into the café an hour before the café is set to close.",
+    "anchor": "as I drag him into the café, an hour before they’re set to close.",
+    "start": 7009,
+    "end": 7074
+  },
+  {
+    "fact": "Sterling orders coffee for Aurora and himself, then pulls out Aurora's chair at a corner table.",
+    "anchor": "He steps forward in line and orders for us, and when we stroll to a little table in the corner, he pulls out my chair.",
+    "start": 7476,
+    "end": 7594
+  },
+  {
+    "fact": "Aurora tells Sterling the name from her dream is Wendy and asks if that might be the house's name.",
+    "anchor": "“Wendy,” I finally say. “Her name was Wendy. You don’t think… is that the house’s name?”",
+    "start": 8801,
+    "end": 8889
+  },
+  {
+    "fact": "When their drinks arrive, Sterling does not answer Aurora's question and takes his mug in shaky hands.",
+    "anchor": "Our drinks arrive then, and Sterling doesn’t answer, taking his mug in shaky hands.",
+    "start": 8928,
+    "end": 9011
+  }
+]

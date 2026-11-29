@@ -1,0 +1,50 @@
+[
+  {
+    "fact": "Aurora texts Sterling that she called in sick while Sterling waits outside the cottage to bring her to work as he does every day.",
+    "anchor": "That’s what she texts me as I wait outside the cottage to bring her to work, just like I do every day.",
+    "start": 127,
+    "end": 229
+  },
+  {
+    "fact": "Sterling offers to call in sick too so he can take care of Aurora.",
+    "anchor": "I’ll call in sick too.",
+    "start": 352,
+    "end": 374
+  },
+  {
+    "fact": "Aurora replies to Sterling that she is fine and has her mom’s famous soup and a healing potion.",
+    "anchor": "I have my mom’s famous soup and a healing potion.",
+    "start": 431,
+    "end": 480
+  },
+  {
+    "fact": "Sterling goes to work after texting Aurora that she can ask him for anything she needs.",
+    "anchor": "I go to work.",
+    "start": 614,
+    "end": 627
+  },
+  {
+    "fact": "Sterling misses meeting with Aurora and Jewel to discuss events and magic at work.",
+    "anchor": "I miss meeting with her and Jewel to discuss events and magic.",
+    "start": 938,
+    "end": 1000
+  },
+  {
+    "fact": "Sterling texts Aurora again at noon to ask if she is still feeling okay.",
+    "anchor": "I text her again at noon.",
+    "start": 1412,
+    "end": 1437
+  },
+  {
+    "fact": "Sterling texts Aurora again after work offering more soup or another potion, but she does not respond.",
+    "anchor": "She doesn’t let me know.",
+    "start": 1610,
+    "end": 1634
+  },
+  {
+    "fact": "Sterling spends the evening without Aurora, with no goodnight text or goodnight kiss.",
+    "anchor": "No goodnight text. No goodnight kiss.",
+    "start": 1755,
+    "end": 1792
+  }
+]

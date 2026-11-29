@@ -1,0 +1,50 @@
+[
+  {
+    "fact": "Sterling is late to the coven meeting and was processing festival applications, moving accepted applicants into one file and rejected applicants into another while drafting emails for both.",
+    "anchor": "I’m late to the coven meeting.",
+    "start": 25,
+    "end": 55
+  },
+  {
+    "fact": "Sterling moves accepted applicants into one file and rejected applicants into the next, drafting emails for both groups.",
+    "anchor": "moving accepted applicants into one file and rejected applicants into the next, drafting emails for both.",
+    "start": 288,
+    "end": 393
+  },
+  {
+    "fact": "Jewel is the head of the coven and leads human and magical relations in Starbrook; Sterling says Jewel is his mentor and the only witch he has known her to mentor in all his years of knowing her.",
+    "anchor": "She’s my mentor.",
+    "start": 8526,
+    "end": 8542
+  },
+  {
+    "fact": "Sterling recognizes Aurora when she enters his office; he states that after they slept together he left her behind and that this was the last time he slept with anyone.",
+    "anchor": "After we slept together, I left her behind.",
+    "start": 2154,
+    "end": 2197
+  },
+  {
+    "fact": "Sterling notes that 3 years have passed since he and Aurora spent a night together, and Aurora says \"I guess three years change someone.\"",
+    "anchor": "Three years have passed, and someone like Aurora",
+    "start": 3589,
+    "end": 3637
+  },
+  {
+    "fact": "Jewel tells Aurora she spoke with Aurora's mother and offers Aurora mentorship; when Sterling objects, Jewel says she will mentor both Sterling and Aurora, and Aurora agrees.",
+    "anchor": "“I’ll be mentoring you both.”",
+    "start": 9107,
+    "end": 9136
+  },
+  {
+    "fact": "Aurora did not come to Starbrook alone; three witches who look suspiciously like her arrived with her.",
+    "anchor": "Three witches who look suspiciously like her have arrived as well.",
+    "start": 9559,
+    "end": 9625
+  },
+  {
+    "fact": "Sterling approaches Val, asks Ryan how his senior year is going, and Ryan replies that he can take a gap year so he does not have to figure out college yet.",
+    "anchor": "Mom says I can take a gap year, so I don’t have to figure out college just yet.",
+    "start": 10694,
+    "end": 10773
+  }
+]
