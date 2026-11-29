@@ -1,0 +1,53 @@
+{
+  "chapter": "ch17",
+  "facts": [
+    {
+      "fact": "医院之后两夜，Claire 与 John 已无线电静默两天；尽管 John 承诺见面，她一度怀疑无法实现。",
+      "anchor": "Two nights later, I was sitting on the bed in the master suite, trying to watch TV and failing. It’d been two days of radio silence from John, and despite his promise to meet me, I doubted they’d be able to find a way.",
+      "start": 36,
+      "end": 254
+    },
+    {
+      "fact": "John 先翻过围栏进入后花园，再沿砖墙上的玫瑰棚爬上阳台；Claire 开门看到他翻越栏杆。",
+      "anchor": "I leapt to my feet and went to the balcony, wrenching the door open just in time to see my foolish, wonderful husband lifting himself up and over the railing, silent and quick as a cat. He’d clearly hopped the fence into the garden, then climbed up the rose-covered trellis against the brick wall of the house.",
+      "start": 1948,
+      "end": 2258
+    },
+    {
+      "fact": "White Rose 暂时关闭花园监控为 John 放行，并安排两小时后再次关闭，让他离开。",
+      "anchor": "The White Rose disabled the camera in the garden for a few minutes while I came in. They’ll do it again in two hours, when I have to leave.",
+      "start": 2995,
+      "end": 3134
+    },
+    {
+      "fact": "亲密相处不到一小时，John 看表后安抚 Claire，表示仍在允许时间内。",
+      "anchor": "“It’s okay. It’s been just under an hour. We’re fine.”",
+      "start": 15643,
+      "end": 15697
+    },
+    {
+      "fact": "John 承认为弄清如何进入而抓捕并折磨 Delta 士兵，且不愿让 Claire 知道自己的这一面。",
+      "anchor": "Captured some Delta soldiers and tortured them for info on how to get inside,” he replied, looking away. He didn’t like me knowing this side of him.",
+      "start": 17476,
+      "end": 17624
+    },
+    {
+      "fact": "Claire 唯一向 John 隐瞒的是 White Room 经历；她担心这会让他更急切地救她出去。",
+      "anchor": "He listened quietly, rubbing my back and letting me unload. I omitted nothing but my time in the White Room. That’d only upset him, make him even more desperate to extract me from this place, and that wouldn’t do either of us any good.",
+      "start": 18706,
+      "end": 18941
+    },
+    {
+      "fact": "John 劝 Claire 一起逃跑，但她认为风险太大，决定暂留，继续把所得情报告诉他并保护他和驻军。",
+      "anchor": "“It’s too much risk to you, and to everyone at the garrison,” I replied softly. “Until we have a better plan, it makes sense for me to stay and tell you what I’m learning. I have to protect you.”",
+      "start": 21208,
+      "end": 21403
+    },
+    {
+      "fact": "两人约定在阳台窗上挂白色毛巾或白色物作为求见信号，由 White Rose 的卧底从街上留意。",
+      "anchor": "“Hang one of these in the window of the balcony door,” he said. “Or anything you can find that’s white. The White Rose has people undercover in the compound. I’ll ask them to keep an eye out for it from the street.",
+      "start": 22932,
+      "end": 23146
+    }
+  ]
+}

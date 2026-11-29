@@ -36,32 +36,32 @@ modified: "2026-11-29"
 **为什么这样写**：用最小的日常仪式召唤最大的缺席——梳头是婚姻的微缩景观；幻听的内容全是「低声的夸奖」，思念被写成一种音频记忆。
 **读者视角提示**：一只发刷把婚姻缩成最小日常仪式；越是平常的动作，越能放大此刻的缺席。
 
-> **原句 4:** "I leapt to my feet and went to the balcony, wrenching the door open just in time to see my foolish, wonderful husband lifting himself up and over the railing, silent and quick as a cat."
+> **原句 4:** "I leapt to my feet and went to the balcony, wrenching the door open just in time to see my foolish, wonderful husband lifting himself up and over the railing, silent and quick as a cat. He’d clearly hopped the fence into the garden, then climbed up the rose-covered trellis against the brick wall of the house."
 
-**中文理解**：她拉开门，正撞见「愚蠢又了不起的丈夫」翻身越过栏杆——像猫一样无声利落：显然是跳进花园、顺着爬满玫瑰的花架攀上砖墙。
+**中文理解**：她拉开门，看见 John 翻身越过栏杆；他先跳进花园，再沿砖墙上的玫瑰棚爬上阳台，像猫一样无声利落。
 **关键词**：my foolish, wonderful husband / silent and quick as a cat / I leapt to
 **为什么这样写**：oxymoron 自称（foolish, wonderful）——爱意与后怕同帧；猫与玫瑰架把浪漫写成动作片，冒险感全部落在名词上。
 **读者视角提示**：这是本类型最经典的入场式——但记住它的代价：花园摄像头只关几分钟，倒计时从现在开始。
 
-> **原句 5:** "He’d clearly hopped the fence into the garden, then climbed up the rose-covered trellis against the brick wall of the house. “You brilliant, insane man,” I hissed at him, even as my heart swelled with longing. “What are you doing here?"
+> **原句 5:** "“You’re taking a huge risk.” I tried to stay stern, but my voice faltered. Unlike the last time I’d seen him, he was dressed like himself now: practical camo pants and a black t-shirt that hugged his biceps."
 
-**中文理解**：John 翻越花园围栏、爬满玫瑰的藤架进屋；她压低声音骂他疯子，心里却因他的到来涌起渴望。
-**关键词**：brilliant, insane man / my heart swelled with longing / He’d clearly hopped
-**为什么这样写**：责备与 longing 同句并存——"brilliant, insane" 既是警报也是爱称，身体比语言先承认她想他。
-**读者视角提示**：注意这句与 ch14 的「I'll find a way to meet you」的呼应——他的承诺是按字数兑现的。
+**中文理解**：Claire 说 John 冒了 huge risk，想保持严厉，声音却软下来；他穿回自己的战术裤与黑 T 恤，显得熟悉又危险。
+**关键词**：taking a huge risk / my voice faltered / dressed like himself
+**为什么这样写**：责备与声音发软并置，熟悉的衣服又提醒她危险；她想维持警惕，身体却先承认自己仍然渴望他。
+**读者视角提示**：他在 ch14 承诺寻找见面办法，本章亲自赴约；语言上的承诺终于变成行动。
 
 > **原句 6:** "The bluebird charm I’d made for him—the paint now softly peeling—was still attached to his belt, dangling next to it. My throat seized at the sight of it."
 
-**中文理解**：这次他穿回了自己：战术裤、黑T恤、枪与刀挂在腰侧——而她亲手做的 bluebird charm 还拴在他腰带上，漆面已开始剥落；她喉头一哽。
+**中文理解**：她亲手做的 bluebird charm 仍挂在 John 腰带上，漆面开始剥落；她喉头一哽。
 **关键词**：the paint now softly peeling / My throat seized / paint now softly peeling
 **为什么这样写**：武器与信物挂在同一条腰带上——他的身份一半是枪、一半是鸟；"paint now softly peeling" 的时间痕迹说明信物被随身带了多久，思念以漆皮的剥落速度计量。
-**读者视角提示**：bluebird 在 ch14 刚作为新婚昵称出现——本章它从「比喻」变成「实物」，爱意完成了从词到物的过户。
+**读者视角提示**：bluebird 在 ch14 作为昵称出现，本章变成随身实物；称呼与信物把两次重逢连在一起。
 
-> **原句 7:** "They’ll do it again in two hours, when I have to leave. We have some time. I noticed he was wearing a wristwatch—something I’d never seen him wear before, because exact time mattered a lot less in the Wasteland."
+> **原句 7:** "“The White Rose disabled the camera in the garden for a few minutes while I came in. They’ll do it again in two hours, when I have to leave. We have some time.”"
 
-**中文理解**：他安抚她：白玫瑰替他关了几分钟摄像头、两小时后离场时再关一次；她注意到他戴上了腕表——荒原上从不需要精确时间，这是第一次。
-**关键词**：in two hours / a wristwatch / two hours
-**为什么这样写**：浪漫的开始先报死线（two hours）——偷来的时间自带倒计时；腕表是个无声的角色说明：他进入了「用钟表思考」的世界，荒原人被战争改造成了特工。
+**中文理解**：John 说白玫瑰已暂时关闭花园监控让他进入，两小时后会再次关闭让他离开；他们只有一小段时间。
+**关键词**：disabled the camera / in two hours / We have some time
+**为什么这样写**：浪漫的开始先报死线（two hours）——偷来的时间自带倒计时；"We have some time" 的安抚反而提醒她，每一秒都在被消耗。
 **读者视角提示**：把这只表看作本章的沙漏——之后的每一次对视都在读秒。
 
 > **原句 8:** "“I’ve been drowning, all these weeks,” I whispered. “Kissing you feels like coming up for air.” He took a sharp intake of breath at my words, then kissed me again."
@@ -78,14 +78,42 @@ modified: "2026-11-29"
 **为什么这样写**：昵称出现之前先拒绝悲伤——"didn't want to mourn" 把爱写成对当下的紧抓，而非对未来的许诺。
 **读者视角提示**：他在等她追问——读者也在。下一块引语就是答案。
 
-> **原句 10:** "“I was desperate, and there weren’t a lot of options. Not proud of it…but I also didn’t feel bad for doing it. I would’ve done anything to get you back."
+> **原句 10:** "“Captured some Delta soldiers and tortured them for info on how to get inside,” he replied, looking away. He didn’t like me knowing this side of him. “I was desperate, and there weren’t a lot of options."
 
-**中文理解**：John 承认自己当时走投无路，抓过 Delta 士兵拷问情报；他不骄傲，却也不后悔，只要能找回她。
-**关键词**：Not proud of it…but / I would've done anything / I was desperate
-**为什么这样写**：事实与评价拆开处理——"Not proud" 保留道德感，"didn't feel bad" 又承认选择；矛盾正是他最真实的自供。
+**中文理解**：John 承认自己走投无路时抓捕 Delta 士兵并拷问情报；他别开目光，不愿 Claire 看见自己的这一面。
+**关键词**：Captured some Delta soldiers / tortured them for info / looking away
+**为什么这样写**：他先承认抓捕与拷问，再转身回避 Claire 的目光；事实与姿态并置，让道德滑坡既被说出口，又仍难以面对。
 **读者视角提示**：她将如何接住这句话？读者读到的不是答案，是两种道德观在一张床上的会师。
 
-> **原句 11:** "Neither can exist without the other; and that’s how I know we’ll be together again. Because we have to be, the way that a compass can’t help but point north, and magnets can’t help but touch.”"
+> **原句 11:** "At the mention of time, I started and sat up. … John glanced at his watch, then drew me back down into a soft kiss. … “It’s been just under an hour."
+
+**中文理解**：亲密相处不到一小时，John 看表后吻 Claire，说仍在允许时间内。
+**关键词**：At the mention of time / glanced at his watch / just under an hour
+**为什么这样写**：手表把激情拉回任务时限；"just under" 精确到边界，安抚背后是随时可能被截断的倒计时。
+**读者视角提示**：这场重逢不是逃离，而是黑窗期里的一次短暂会师。
+
+> **原句 12:** "He listened quietly, rubbing my back and letting me unload. I omitted nothing but my time in the White Room. That’d only upset him, make him even more desperate to extract me from this place, and that wouldn’t do either of us any good."
+
+**中文理解**：Claire 向 John 讲述 compound 内的一切，唯独隐瞒 White Room；她担心这会让他更急切地救她出去。
+**关键词**：rubbing my back / my time in the White Room / extract me from this place
+**为什么这样写**：她几乎全盘坦白，却单独留出一个房间；"nothing but" 让例外更醒目，保护对方的动机与隐瞒的代价同时出现。
+**读者视角提示**：John 以为已知道全部，读者却知道她仍独自承担最严重的创伤。
+
+> **原句 13:** "“It’s too much risk to you, and to everyone at the garrison,” I replied softly. “Until we have a better plan, it makes sense for me to stay and tell you what I’m learning. I have to protect you.”"
+
+**中文理解**：Claire 拒绝冒险逃跑，决定暂时留下，把所得情报告诉 John，并保护他和驻军。
+**关键词**：too much risk / tell you what I’m learning / I have to protect you
+**为什么这样写**：她用“保护”拒绝同行，又用情报留下合作；留下不是屈服，而是换一种参战方式。
+**读者视角提示**：这只是临时方案；两人仍需寻找安全撤离的办法。
+
+> **原句 14:** "“Hang one of these in the window of the balcony door,” he said. “Or anything you can find that’s white. … “I’ll ask them to keep an eye out for it from the street.”"
+
+**中文理解**：John 约定 Claire 在阳台窗挂白色毛巾或任何白色物，并会请卧底从街上留意，作为求见信号。
+**关键词**：window of the balcony door / anything you can find that’s white / keep an eye out for it
+**为什么这样写**：白色信号把牵挂变成可识别的实物，卧底关系从此有了秘密协议；普通毛巾被重新编码为暗号。
+**读者视角提示**：这只是临时方案；信号本身也有风险，她甚至发誓不到万不得已不用。
+
+> **原句 15:** "Neither can exist without the other; and that’s how I know we’ll be together again. Because we have to be, the way that a compass can’t help but point north, and magnets can’t help but touch.”"
 
 **中文理解**：她说光与暗彼此不能独立存在，正如他们必然重逢；罗盘必指北，磁石必相吸。
 **关键词**：we have to be / magnets can't help but touch / Neither can exist
