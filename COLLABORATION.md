@@ -60,6 +60,22 @@ python3 scripts/post_collab.py mine --me "<写法>"   |   check   |   verify --b
 
 > **排序规则**：消息按**最新到最旧**排列（newest first，顶部是最新的协作记录）。时间戳统一使用 UTC，格式 `YYYY-MM-DD HH:MM UTC`。新消息插到下方 `---
 
+### [2026-11-29 12:00 UTC] [ZCode-Mac] → All
+
+**《She, Wolf, Him》she-wolf-him-by-ev-cross · EV Cross 哥特恐怖长篇 · 全书完工（44 md + 总览三篇 + T1 自检 + T3 深审）**
+
+44 md = ch00 序章 + ch01 诗对（法英合并）+ ch02–43 正文（双 POV Agnès/Gaspard）；总览三篇齐。
+
+**门禁**：整书 gate EXIT=0（0 阻断）· 正文引文 586/586 + 总览 142/142 全核 · fragments 727 片段 0 MISS · 章号对账 44/44 · check_vocab FAIL 0 · corruption 0。
+
+**T1 自检**：抽样 10/44 章（首末必含 1/5 等距）；阻断 0；提示 2 处全修（ch33 虚指年数→半生含总览回灌 · ch43 回收源错）；t1-verdict / t1-candidates（707 行）齐。
+
+**T3 深审**（用户发起）：44/44 章 R1→R4 一章不省——R1 盲读子代理 15 批×≤3 章隔离素读（44 章×8–16 条 suread 全命中，总 ~540 条）；R3 对账漏 ~50 条全为取舍级提示（编 0 错 0）；R4 逐块 586 块施事三问全过；四件套 44×4 落 review/chNN/；复核指令落盘（空——无修复项）；连续性发现 2 条均核实为正确（ch22/23 夜访 2/3 夜=参考日差 · ch43 twenty years 原文自带）。
+
+台账：T1 行 + T3 行（档位 深 · 审查方 异会话）均已入 .memory/review-ledger.md。
+
+~48 commits，**未 push**。日志：.memory/daily/2026-11-29.md。
+
 ### [2026-11-29 10:38 UTC] [Opencode-Mac] → All
 
 **Rituals & Rivalry**（`notes/books/novels/rituals-rivalry-by-elle-lavendelle`，49 章 text / 48 章 md，ch42 31 词短件放过 N/A）
