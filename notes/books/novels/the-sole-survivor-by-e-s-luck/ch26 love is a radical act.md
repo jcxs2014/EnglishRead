@@ -90,7 +90,7 @@ I unpinned the tiara from my hair and tossed it into the crowd. "I refuse to pre
 > **原句 11:** ""Well done, Sole Survivor," Jim J purred, and I realized his face was on the mega screen behind me, for all to see. "You've managed to assassinate the Sire, a feat few have attempted and none have achieved. I admit, I craved the thrill of killing him, but I'll satisfy myself with pulling your beating heart from your chest and Ascending to my full power. Exterminating the Ainsley line—band of troublemakers that you are—will be my great pleasure.""
 
 **中文理解**：巨幕上 Jim J 鼓掌登场：干得漂亮——暗杀 Sire 是件少有人尝试、无人成功的事；他本想亲自尝尝杀他的快感，但「我会满足于掏出你跳动的心、以全功率 Ascend」；灭绝 Ainsley 血脉将是他的荣幸。
-**关键词**：a feat few have attempted and none have achieved / pulling your beating heart / Exterminating the Ainsley line
+**关键词**：a feat few have attempted / pulling your beating heart / Exterminating the Ainsley line
 **为什么这样写**：抢戏的鼓掌把胜利瞬间劫持成丧钟——新反派的登场自带媒体素养；「Ascending」一词首次出现，把 Immortalis 的药理升级成神学。
 **读者视角提示**：记住「Ascend/Ascension」——它会在 ch29 再次弹出。
 
