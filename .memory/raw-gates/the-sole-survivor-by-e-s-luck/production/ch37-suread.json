@@ -1,0 +1,61 @@
+{
+ "book": "the-sole-survivor-by-e-s-luck",
+ "chapter": "ch37",
+ "text": "notes/books/novels/the-sole-survivor-by-e-s-luck/text/ch37_37_claire.txt",
+ "facts": [
+  {
+   "fact": "Ashburn 的基础设施要求不现实：基本供水可做，但旧猎屋无法接水，得重建大片村庄；还得运材料、找帮手。",
+   "anchor": "We’d basically have to rebuild entire sections of the village.",
+   "start": 899,
+   "end": 961
+  },
+  {
+   "fact": "Claire 为欠债内疚，John 说「Nothing to be sorry for」——救她他愿意付出一切；两人争论 Cade 是否真在改过。",
+   "anchor": "Nothing to be sorry for. I would’ve given them anything, Claire.",
+   "start": 1347,
+   "end": 1411
+  },
+  {
+   "fact": "John 连续守床一周、睡地板，几晚起来检查；Claire 强迫他去 spare cabin 休息，由 Leo 代班。",
+   "anchor": "I don’t trust him,",
+   "start": 4321,
+   "end": 4339
+  },
+  {
+   "fact": "深夜 Asha 求见——她避开 John，只想像朋友一样谈话；Claire 同意，但要求 Leo 留在现场。",
+   "anchor": "I just want to talk, without her man interrupting.",
+   "start": 5676,
+   "end": 5726
+  },
+  {
+   "fact": "Cade 身份揭晓：Cade Campbell，前 Delta 军官/上尉——正是 ch24 Julius 自述中用病毒毁掉的渔村军官。",
+   "anchor": "Is Cade’s surname Campbell?",
+   "start": 8337,
+   "end": 8364
+  },
+  {
+   "fact": "Claire 把 Julius 的生化袭击告诉 Leo/Asha：他杀的是他们的朋友，为的是阻止军人叛逃；Leo 暴怒，Asha 沉默。",
+   "anchor": "Julius had deliberately sabotaged their efforts to build a new home for themselves,",
+   "start": 8808,
+   "end": 8891
+  },
+  {
+   "fact": "Asha 完整道歉：不要求原谅、不要求 Claire 安慰；动机是被虐待后的失控——「I wanted to be the one on top for once」。",
+   "anchor": "I’m sorry for everything.",
+   "start": 10680,
+   "end": 10705
+  },
+  {
+   "fact": "她的改变：濒死后重逢 Cade、在 Ashburn 建立庇护所，已救出几名被贩卖/虐待的女孩；Claire 选择相信道歉。",
+   "anchor": "I forgive you, Asha. But understand that I’ll never trust you again. We’ll never be friends.",
+   "start": 14452,
+   "end": 14544
+  },
+  {
+   "fact": "Claire 的边界：原谅，但永不再信、永不做朋友；Asha 承诺劝 Cade 撤回威胁，让三人回 Summerhurst；章末 Leo 在隔壁哭泣。",
+   "anchor": "It took me a moment to realize he was weeping.",
+   "start": 14980,
+   "end": 15026
+  }
+ ]
+}
