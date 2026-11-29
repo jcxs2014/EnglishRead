@@ -1,0 +1,53 @@
+{
+  "chapter": "ch23",
+  "facts": [
+    {
+      "fact": "事发次日是 Claire 的休息日；她把白毛巾挂在阳台门窗口，希望 White Rose 尽快看到求救信号。",
+      "anchor": "The next day was one of my days off, and I was grateful not to have to perform for a crowd after everything I’d witnessed the night before. I hung one of my snowy-white towels in the window of the balcony door, hoping the White Rose would see my distress signal soon.",
+      "start": 36,
+      "end": 303
+    },
+    {
+      "fact": "Hamilton 称病，安保室门关闭；Claire 担心用药过量，并由一名四十多岁、态度不悦的新士兵看守。",
+      "anchor": "Hamilton called in sick, and a distant part of me worried I’d overdosed him with the sleep medicine. The door to the security room remained shut, and I had a different soldier guarding me—a surly man in his mid-forties who looked like he’d rather be doing anything else.",
+      "start": 490,
+      "end": 760
+    },
+    {
+      "fact": "Claire 向 John 复述记得的全部细节，John 专注倾听且不打断。",
+      "anchor": "As soon as I started, the truth poured out of me, and I felt as though I was lancing a festering boil. I recounted every detail I could remember, the catharsis overwhelming in its intensity, and John listened intently, never interrupting me.",
+      "start": 3579,
+      "end": 3820
+    },
+    {
+      "fact": "Claire 判断有一个核心圈知道此事，不仅不在乎，还主动协助。",
+      "anchor": "An inner circle of people must know about this, and not only do they not care, they assist.”",
+      "start": 4372,
+      "end": 4464
+    },
+    {
+      "fact": "John 描述的入会仪式以承诺获得 Immortalis 为招募核心；Jim J 宣称这种药能带来永生与无敌。",
+      "anchor": "He described the strange scene and the key to the Order’s current recruitment process: a promise of access to Immortalis, the drug that Jim J claimed granted his immortality and invulnerability.",
+      "start": 5097,
+      "end": 5291
+    },
+    {
+      "fact": "Claire 推断被绑架的荒原人被喂给 Lifeline 机器，这样可在不牺牲 Jim J 追随者的情况下维持供给。",
+      "anchor": "“The Wastelanders they’ve kidnapped,” I managed. “They’re…they’re feeding them to the Lifeline machine. That must be how they keep up his supply without having to sacrifice any of his followers.”",
+      "start": 6121,
+      "end": 6316
+    },
+    {
+      "fact": "John 说 White Rose 计划在节庆期间发动攻击，他将在那时完成任务，然后带 Claire 回家。",
+      "anchor": "“The White Rose is planning an attack during the festival,” John continued. “That’s when I have to finish my mission for them. My plan was to get it done and then take you home.",
+      "start": 8577,
+      "end": 8754
+    },
+    {
+      "fact": "方案要求回驻地解除 Claire 的追踪器时交出 U 盘，并信任 Ayanna 用证据揭露真相。",
+      "anchor": "So, when we go back to the garrison to disable your tracker, we’ll give them the drive. I trust that Ayanna will know how to use it to expose the truth—better than we do, anyway.",
+      "start": 9417,
+      "end": 9595
+    }
+  ]
+}

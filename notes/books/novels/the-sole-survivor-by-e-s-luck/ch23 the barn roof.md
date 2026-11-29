@@ -17,16 +17,16 @@ modified: "2026-11-29"
 
 > **原句 1:** "I hung one of my snowy-white towels in the window of the balcony door, hoping the White Rose would see my distress signal soon. In the meantime, I went through the motions around the house, trying to read or watch a movie, but I couldn’t focus."
 
-**中文理解**：她在阳台门玻璃上挂出一条雪白毛巾当求援信号；白天照常起居却什么也做不进去——生命核心的那点火苗像被掐灭了。
+**中文理解**：Claire 在休息日挂出雪白毛巾作为求援信号；她照常起居，却无法集中注意力。
 **关键词**：my distress signal / went through the motions / I hung one
-**为什么这样写**：信号系统用家居用品搭建——毛巾的日常感反衬处境的非常态；"snuffed out" 的烛火意象给创伤一个物理位置：不是累，是灭。
+**为什么这样写**：信号系统用家居用品搭建——毛巾的日常感反衬处境的非常态；她无法阅读或看电影，说明注意力已被创伤占满。
 **读者视角提示**：白毛巾在接下来的战斗里会变成「信号—会合」协议的一部分——道具已就位。
 
-> **原句 2:** "The spark at the core of my being felt like it’d been snuffed out. Hamilton called in sick, and a distant part of me worried I’d overdosed him with the sleep medicine."
+> **原句 2:** "Hamilton called in sick, and a distant part of me worried I’d overdosed him with the sleep medicine. The door to the security room remained shut, and I had a different soldier guarding me—a surly man in his mid-forties who looked like he’d rather be doing anything else."
 
-**中文理解**：Hamilton 请病假，她担心自己给他下的睡眠药过量；监控室换了守卫，她却感到内心的光被掐灭。
-**关键词**：called in sick / overdosed him / The spark at
-**为什么这样写**：日常缺席承载危险后果；"spark…snuffed out" 把她的负罪感写成生理性的熄灭。
+**中文理解**：Hamilton 称病，安保室门关闭；Claire 担心用药过量，并由一名四十多岁、态度不悦的新士兵看守。
+**关键词**：called in sick / security room remained shut / a surly man in his mid-forties
+**为什么这样写**：日常缺席承载危险后果；新守卫的年龄与态度让 Claire 直接感到监视仍在，只是换了人。
 **读者视角提示**：Hamilton 会不会醒来追查？这颗雷被作者悄悄埋在「病假」两个字底下。
 
 > **原句 3:** "Everything I’d been suppressing all day hit me at once: the sounds of the strange Lifeline machine. Julius’s cold smile when my father had begged him to spare my sister and me. The horrifying silence that had descended after the ‘harvest."
@@ -43,56 +43,70 @@ modified: "2026-11-29"
 **为什么这样写**：倾诉被写成外科手术（lancing/boil）——痛在先、爽在后；「never interrupting」是本章 John 的第一项功能：先当容器。
 **读者视角提示**：这个「听」的姿势在下一章还会变本加厉——他是这个家唯一的承重墙。
 
-> **原句 5:** "An inner circle of people must know about this, and not only do they not care, they assist.” John was quiet again, but he stroked my arm idly, letting me lay my head on his chest. “I just…” I trailed off."
+> **原句 5:** "“That’s maybe the most disturbing part. There were…doctors or scientists who were involved. And soldiers. An inner circle of people must know about this, and not only do they not care, they assist.”
 
-**中文理解**：她补上最诛心的一层：不止 Julius 一个——医生、科学家、士兵都参与；一个 inner circle 必然知情，而且不仅不在乎，还主动协助。
-**关键词**：they assist / not only do they / inner circle
-**为什么这样写**：把恶从「一个怪物」扩写为「一条流水线」——体制之恶的平庸性在此定调；"not only do they not care, they assist" 的双重否定结构让冷漠与共谋并列。
-**读者视角提示**：这段是全书政治批判的题眼——恶不需要全员皆恶，只需要链上的每环都正常。
+**中文理解**：Claire 说医生、科学家与士兵都参与；核心圈知情后不仅不在乎，还主动协助。
+**关键词**：doctors or scientists / And soldiers / inner circle
+**为什么这样写**：把恶从一个怪物扩写为一条流水线；"not only do they not care, they assist" 让冷漠与共谋并列。
+**读者视角提示**：暴行不是单人失控，而是有组织、有专业分工的系统行为。
 
-> **原句 6:** "“The Wastelanders they’ve kidnapped,” I managed. “They’re…they’re feeding them to the Lifeline machine. That must be how they keep up his supply without having to sacrifice any of his followers.”"
+> **原句 6:** "He described the strange scene and the key to the Order’s current recruitment process: a promise of access to Immortalis, the drug that Jim J claimed granted his immortality and invulnerability. It didn’t seem like it should be possible, but then, I’d never have believed what happened to my father if I hadn’t seen it myself."
+
+**中文理解**：John 说 Order 以 Immortalis 作为招募核心，并宣称药能带来永生与无敌；Claire 刚见过父亲之死，因此不再轻易否定这种可能。
+**关键词**：key to the Order’s current recruitment process / access to Immortalis / immortality and invulnerability
+**为什么这样写**：情报把两场恐怖连在一起：招募承诺与处决收割使用同一药物；她越了解机制，越能判断俘虏的去向。
+**读者视角提示**：接下来她会把 Immortalis 的供给与失踪荒原人联系起来。
+
+> **原句 7:** "“The Wastelanders they’ve kidnapped,” I managed. “They’re…they’re feeding them to the Lifeline machine. That must be how they keep up his supply without having to sacrifice any of his followers.”"
 
 **中文理解**：她的推理落锤：被绑架的荒原人正被喂进 Lifeline machine——所以 Order 不必牺牲自己的信徒也有原料供应。
 **关键词**：feeding them to the Lifeline machine / keep up his supply / without having to sacrifice any of his followers
 **为什么这样写**：推理链用「喂」这个动词收口——机器的饲料是人， 信徒的命是库存；一句「supply」把种族灭绝降格为库存管理。
 **读者视角提示**：两卷以来所有失踪案在此并案——荒原的孤儿、Order 的新人、机器的口粮。
 
-> **原句 7:** "There’s no reason for us to stay any longer after that; they’ll disable your tracker, and the Delta will be too distracted by the attack to stop it this time. We can go home.”"
+> **原句 8:** "“That’s when I have to finish my mission for them. My plan was to get it done and then take you home. … There’s no reason for us to stay any longer after that; they’ll disable your tracker, and the Delta will be too distracted by the attack to stop it this time.”"
 
-**中文理解**：行动方案最终版：白玫瑰将在 Summer Festival 发动攻击——他完成使命、关掉她的追踪器、趁乱带她回家。
-**关键词**：disable your tracker / We can go home / go home
-**为什么这样写**：方案用四个动词节拍（finish→take→disable→go home）——回家的句子第一次以陈述语气出现；「too distracted to stop it」把灾难当调虎离山的道具。
+**中文理解**：John 说白玫瑰将在节庆发动攻击；他完成使命、关闭 Claire 的追踪器后，就趁乱带她回家。
+**关键词**：finish my mission / disable your tracker / too distracted by the attack
+**为什么这样写**：方案把履约、回家与关闭追踪器串成行动链；敌人的攻击反而成为掩盖撤离的窗口。
 **读者视角提示**：读者手里有了全书最后几章的作战地图——每一条都将在后续逐项兑现或失约。
 
-> **原句 8:** "My heart ached with the possibility of finally leaving this awful place, drawing a line under this horrific chapter in our lives. “I can’t go without exposing this,” I said softly, regretfully. I wished that I could."
+> **原句 9:** "“But you said it yourself, baby: you deserve peace, and part of that is getting the hell away from here. So, when we go back to the garrison to disable your tracker, we’ll give them the drive. I trust that Ayanna will know how to use it to expose the truth—better than we do, anyway.”"
+
+**中文理解**：John 提出折中：回驻地解除追踪器时交出证据 U 盘，由 Ayanna 公开真相，Claire 则先保安全回家。
+**关键词**：when we go back to the garrison / we’ll give them the drive / expose the truth
+**为什么这样写**：证据与逃亡被拆成两步；John 把“亲手揭发”改成“交给能公开的人”，以降低 Claire 的死亡风险。
+**读者视角提示**：Claire 仍放弃亲手复仇，但同意由白玫瑰使用证据。
+
+> **原句 10:** "My heart ached with the possibility of finally leaving this awful place, drawing a line under this horrific chapter in our lives. “I can’t go without exposing this,” I said softly, regretfully. I wished that I could."
 
 **中文理解**：她为终于能离开而心动，却还是承认：不把真相公开，她无法安心离开。
 **关键词**：My heart ached / heart ached with / the possibility of
 **为什么这样写**：愿望与责任同一句拉扯；"I wished that I could" 让拒绝显得不是英雄主义，而是真实的不舍。
 **读者视角提示**：她最后选择「交盘不亲手」——本句是这个折中的心理基础。
 
-> **原句 9:** "They don’t like people, John had said when I asked. Can’t blame them, really. Then he cradled me in his arms and told me that he loved me, and that no time apart could ever change what we had."
+> **原句 11:** "They don’t like people, John had said when I asked. Can’t blame them, really. Then he cradled me in his arms and told me that he loved me, and that no time apart could ever change what we had."
 
 **中文理解**：她想起 John 说狼不喜欢人，却也难怪；他在星光下搂着她，说任何分离都不会改变他们的爱。
 **关键词**：Can't blame them, really / no time apart could ever change / They don’t like
 **为什么这样写**：狼的孤僻给两个人写注脚；"no time apart" 把短暂的相拥写成对抗时间的誓言。
 **读者视角提示**：记住这个四月夜——它将在本书结尾被正式回收。
 
-> **原句 10:** "“The world fucking ended before my life even started,” he said with a bitter chuckle, “but somehow, you’re here, and the kind of love we have still exists…that’s enough to convince me to fight. Now, and always. So, don’t you dare give up on me, you understand?"
+> **原句 12:** "“The world fucking ended before my life even started,” he said with a bitter chuckle, “but somehow, you’re here, and the kind of love we have still exists…that’s enough to convince me to fight. Now, and always. So, don’t you dare give up on me, you understand?"
 
-**中文理解**：他的信念陈词：世界在我人生开始前就完了——但你在、这种爱还在，这就够我战斗，现在与永远；所以不许放弃我——我们几天后出去，我们的人生才刚开张。
+**中文理解**：John 说世界在他出生前就已结束，但 Claire 与他们的爱仍存在，这足以让他继续战斗；他要求她不许放弃。
 **关键词**：before my life even started / that's enough to convince me to fight / don’t you dare
-**为什么这样写**：末世与开端的悖论装进同一口气（ended / only just started）——他的乐观不是天真，是取证后的结论；"don't you dare" 的凶巴把求生的命令下给两个人。
+**为什么这样写**：末世与开端的悖论装进同一口气——他的乐观不是天真，而是仍相信爱值得战斗；"don't you dare" 把求生命令下给两个人。
 **读者视角提示**：这两句话可以当全书的精神纲领——比任何战前动员都短，都重。
 
-> **原句 11:** "Every syllable felt like a hand around my throat, choking the life out of me. “And I never see you again?” John exhaled slowly, as if trying to regain control."
+> **原句 13:** "Every syllable felt like a hand around my throat, choking the life out of me. “And I never see you again?” John exhaled slowly, as if trying to regain control."
 
-**中文理解**：她终于问出最怕的问题：要是全砸了？要是再也见不到你？每个字都像掐在喉咙上的手；他缓缓吐气、稳住自己：这不会是我们的最后一夜，我保证。
+**中文理解**：Claire 问如果失败、再也见不到面怎么办；每个字都像掐住喉咙，John 缓缓吐气稳住自己。
 **关键词**：a hand around my throat / Every syllable felt / syllable felt like
 **为什么这样写**：恐惧用窒息的触觉写——问句短得像气若游丝；promise 的兑现方式将在结尾章节揭晓：他赌上的不只是承诺，是命。
 **读者视角提示**：把这句 promise 记在本章账本上——全书完工时要回来对账。
 
-> **原句 12:** "“I have to go,” he said, so gently, as though afraid I might break apart at the words. I feared I would, too. “I’ll come back for you, my Claire."
+> **原句 14:** "“I have to go,” he said, so gently, as though afraid I might break apart at the words. I feared I would, too. “I’ll come back for you, my Claire.”"
 
 **中文理解**：他说我得走了——轻得像怕说碎她；她也怕自己会碎。「我会回来接你，我的 Claire。别怀疑。」
 **关键词**：so gently / afraid I might break apart / break apart
