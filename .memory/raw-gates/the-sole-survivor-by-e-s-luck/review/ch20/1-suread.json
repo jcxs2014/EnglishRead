@@ -1,0 +1,53 @@
+{
+  "chapter": "ch20",
+  "facts": [
+    {
+      "fact": "Ayanna 计划一周后在强制参加的中央公园节庆发动最大攻势。",
+      "anchor": "There’s an outdoor festival happening in a week in the central park. Attendance is mandatory, so we plan to hit them then.",
+      "start": 718,
+      "end": 840
+    },
+    {
+      "fact": "Hector 质疑 John 只做过基础突袭，John 以自己的生存经验反驳。",
+      "anchor": "“Look, buddy,” I said coldly, “I’ve been in more fights than you’ve seen in your entire life. I learned to shoot as soon as I could hold a weapon.",
+      "start": 1932,
+      "end": 2078
+    },
+    {
+      "fact": "Ayanna 计划封锁公园出口并安排 John 接收 Claire。",
+      "anchor": "“Once we secure the area, though, it won’t matter. We’ll seal off the exits to the park so nobody can go in or out, so she won’t be going anywhere.",
+      "start": 3204,
+      "end": 3351
+    },
+    {
+      "fact": "John 建议 Ayanna 私下拜访 Kimmy。",
+      "anchor": "“You could visit her, you know.”",
+      "start": 4413,
+      "end": 4445
+    },
+    {
+      "fact": "Ayanna 认为 John 和 Kimmy 去 The Onyx 的计划很危险。",
+      "anchor": "“This is a terrible plan,” she said, pacing back and forth in her office as Kimmy and I sat in her office. “You’re going to get yourselves killed.”",
+      "start": 5173,
+      "end": 5320
+    },
+    {
+      "fact": "Kimmy 坚持为了 Claire 和 Order 情报冒险，并反对 Ayanna 过度保护。",
+      "anchor": "“He’s right. Our priority is Claire. I’m sorry if that steps on your toes, but we’re going anyway. You can help us or not.”",
+      "start": 7637,
+      "end": 7760
+    },
+    {
+      "fact": "Ayanna 最终同意协助两人。",
+      "anchor": "Ayanna’s mouth thinned into a line of disapproval, but after a moment, she simply said, “Fine. Let’s get to work.”",
+      "start": 7763,
+      "end": 7877
+    },
+    {
+      "fact": "周五夜宵禁暂停，Ayanna 给两人夜店服装作伪装。",
+      "anchor": "The next night was Friday. Since the Delta’s curfew was now only suspended on Friday nights, it’d be even busier than usual at The Onyx, which would make it easier for Kimmy and I to blend into the crowd.",
+      "start": 7885,
+      "end": 8089
+    }
+  ]
+}
