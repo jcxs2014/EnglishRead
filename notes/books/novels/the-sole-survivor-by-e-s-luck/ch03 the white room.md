@@ -51,7 +51,7 @@ modified: "2026-11-29"
 
 > **原句 6:** "There was a pause, and I wondered briefly if he’d refuse to answer me anything. … But he eventually said, “Major Andrew Hamilton. … But for now, I’ve been assigned as your personal security.”"
 
-**中文理解**：Hamilton 沉默后自报姓名，并说明自己目前担任 Claire 的私人安保；这个答案出乎她的预料。
+**中文理解**：Hamilton 沉默后自报姓名，并说明自己目前担任 Claire 的私人安保。
 **关键词**：Major Andrew Hamilton / personal security / pause
 **为什么这样写**：身份不是被动揭露，而是 Hamilton 在沉默后主动给出；"personal security" 把一个控制者包装成保护者，为后续关系定下矛盾基调。
 **读者视角提示**：她需要保护，却正被扣押她的人保护——这就是 Delta 给她的第一个逻辑陷阱。

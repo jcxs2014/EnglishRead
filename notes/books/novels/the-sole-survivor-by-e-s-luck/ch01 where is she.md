@@ -52,10 +52,10 @@ modified: "2026-11-29"
 
 > **原句 6:** "Sitting on a high branch, I was hidden from everything…including the deer I was watching. It stopped at a pond below to drink, probably because the July sun was hot as fuck. I moved positions, sweating like a pig, trying to get a better angle on the deer."
 
-**中文理解**：John 躲在树上观察鹿，七月酷热让他大汗淋漓；他不断换角度，却也在用打猎拖延回营地面对 Kimmy。
+**中文理解**：John 躲在树上观察鹿，七月酷热让他大汗淋漓；他不断换角度，注意力全在猎物上。
 **关键词**：high branch / July sun / sweating like a pig
-**为什么这样写**：狩猎场景看似悠闲，实则是回避行为；汗水与干渴提前埋下中暑的身体账单。
-**读者视角提示**：他把注意力全放在猎物上，恰恰说明自己不愿回到营地——危险先从心理漏到身体。
+**为什么这样写**：狩猎场景看似悠闲，实则每一步都被热量与干渴收紧；汗水提前埋下中暑的身体账单。
+**读者视角提示**：他越专注猎物，越可能忽略自己的身体信号——危险先从心理漏到身体。
 
 > **原句 7:** "When they’d stolen her away from me on that beach, practically out of my arms, I’d failed at my most basic job. Now, I was useless, stuck on the outside."
 
