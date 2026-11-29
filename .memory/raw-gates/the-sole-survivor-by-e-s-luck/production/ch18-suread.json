@@ -1,0 +1,55 @@
+{
+ "book": "the-sole-survivor-by-e-s-luck",
+ "chapter": "ch18",
+ "text": "notes/books/novels/the-sole-survivor-by-e-s-luck/text/ch18_18_claire.txt",
+ "facts": [
+  {
+   "fact": "图书馆袭击后戒严升级：除周五外晚八前必须归家——全 compound 风声鹤唳。",
+   "anchor": "a stricter curfew had been enforced on every day except Fridays.",
+   "start": 520,
+   "end": 584
+  },
+  {
+   "fact": "父亲的梦变了：草地里他只反复低语「Find the truth」，她伸手触碰时梦醒。",
+   "anchor": "Find the truth, he’d whispered,",
+   "start": 1977,
+   "end": 2008
+  },
+  {
+   "fact": "金字塔门禁指纹失灵（官方称 temporary but persistent glitch；Hamilton 押注 Order 入侵捣乱）；他改用 PID 条码开门——她记住了这套流程。",
+   "anchor": "Biometric identification failed due to technical error.",
+   "start": 2444,
+   "end": 2499
+  },
+  {
+   "fact": "晚宴问答：Omega 的使命「deliver value to shareholders」；人体增强远不止植入体——「那是我们最不雄心勃勃的项目之一」。",
+   "anchor": "provided value far beyond simple wealth.",
+   "start": 6292,
+   "end": 6332
+  },
+  {
+   "fact": "重量级自白（上）：他们尝试「培育增强人」——人工子宫失败后改为植入活体宿主；目标：更强更快更听话的士兵、十年长成。",
+   "anchor": "we ultimately decided to release them into the Wasteland.",
+   "start": 10901,
+   "end": 10958
+  },
+  {
+   "fact": "重量级自白（下）：成品极不稳定、暴力、唯痛可控；不同血统个体互相吞食；项目判死——「没处关，就放归 Wasteland」。",
+   "anchor": "Kind people do not survive.",
+   "start": 13232,
+   "end": 13259
+  },
+  {
+   "fact": "后续设计：像农夫往谷仓放猫防鼠——让标本快速繁殖以备重启项目，结果「像兔子一样繁殖扩散」；父亲之死大概率与这套黑暗工程有关。",
+   "anchor": "I’ll tell you the same thing I told my worthless eldest son,",
+   "start": 12966,
+   "end": 13026
+  },
+  {
+   "fact": "Julius 的哲学（对「无用的长子」也说过）：apocalypse 里善良的人活不下来；另首次透露他有个儿子。",
+   "anchor": "order the Immortal’s Eye.",
+   "start": 17366,
+   "end": 17391
+  }
+ ]
+}
