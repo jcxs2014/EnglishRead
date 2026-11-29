@@ -1,0 +1,62 @@
+| binding | （释义待填） | That evening she still fed the young ones before she let me change the binding. |
+| answer | （释义待填） | And her answer. |
+| wood | （释义待填） | A fire nobody lights because warming one body alone isn't worth the wood, one chair drawn up to the table and the other pushed in square. |
+| lane | （释义待填） | His step in the lane, middle of the afternoon. |
+| firs | （释义待填） | Somewhere past the treeline, beneath the firs, the Beast that opened her is alive this evening. |
+| church smells | （释义待填） | Inside, the church smells of tallow and cold stone, and under both, faint, of every censer ever swung here, though nothing swings tonight. |
+| church | （释义待填） | They say he wouldn't come, that his cough would have filled the church. |
+| church answers | （释义待填） | The church answers him. |
+| breath | （释义待填） | And under my breath, hardly louder than the wax, "For Margot. |
+| church roof | （释义待填） | Under a church roof, with candles burning, a vow holds, witnessed or not. |
+| carcass | （释义待填） | I'll stand over it as I've stood over the ones it left me, and I'll say her name to it before the men take their due of the carcass. |
+| cheek | （释义待填） | Close enough to feel the warmth coming off her palm, close enough that the scar at the base of her thumb is a breath from my cheek. |
+| blanket | （释义待填） | I wake with my hand out in the cold above the blanket. |
+| Thibault | （释义待填） | When Thibault died, the women kept me from the washing. |
+| betrothed | （释义待填） | A betrothed is near enough a widow, they said, and a widow doesn't lay out her own dead. |
+| father's | （释义待填） | Her father's sat his own doorstep since the bell went, and won't be got in. |
+| doorstep | （释义待填） | Her father's sat his own doorstep since the bell went, and won't be got in. |
+| answering | （释义待填） | Whatever answering costs, I haven't got it today. |
+| nobody's | （释义待填） | Below the collarbones is linen's work now, mine to do and nobody's to see. |
+| wringing | （释义待填） | I keep my eyes where my cloth is and give my hands to the habit of it, wringing, smoothing, wringing again. |
+| smoothing | （释义待填） | I keep my eyes where my cloth is and give my hands to the habit of it, wringing, smoothing, wringing again. |
+| seventeen | （释义待填） | We were seventeen. |
+| fighting | （释义待填） | It lies quiet under my fingers, and I'd give a great deal to have it fighting me. |
+| lifting's | （释义待填） | Berthe comes up without being called and lifts where lifting's needed. |
+| anywhere | （释义待填） | Margot lies in her church best on a plain trestle, candles at her head and feet, and there's no work left in front of me anywhere. |
+| hay-store | （释义待填） | I've held it behind my teeth at the well, in the hay-store, across her father's table with the young ones shouting round us. |
+| shouting | （释义待填） | I've held it behind my teeth at the well, in the hay-store, across her father's table with the young ones shouting round us. |
+| murmuring | （释义待填） | Once, low, under the murmuring at the door, where nobody living can take it from us. |
+| standing | （释义待填） | That's what breaks over me standing there, slow, like cold coming through wet wool. |
+| properly | （释义待填） | I was going to find her at the chicken-run behind her father's house and say I was sorry, properly, with no excuse hung on it anywhere. |
+| different | （释义待填） | Her last words to me said different. |
+| somewhere | （释义待填） | There's none now, and what comes up out of me comes from somewhere older than manners, a sound with no dignity in it at all. |
+| kindness | （释义待填） | Berthe's doing, and a kindness past thanking. |
+| thanking | （释义待填） | Berthe's doing, and a kindness past thanking. |
+| threshold | （释义待填） | It comes over the threshold at my heel and sits down where it likes, and it likes everywhere. |
+| believed | （释义待填） | Old women say grief does that, and I've nodded along at wakes and believed none of it. |
+| prophecy | （释义待填） | It has turned out to be a prophecy. |
+| afternoon | （释义待填） | His step in the lane, middle of the afternoon. |
+| carrying | （释义待填） | Gentle, and carrying a sorrow of its own. |
+| deciding | （释义待填） | The village spent this morning deciding whose fault to make it. |
+| strength | （释义待填） | I heard enough of that with my hands still in the basin, and I haven't the strength to weigh any of it today, his share or mine. |
+| obedient | （释义待填） | Then the want goes down, small and obedient, the last part of me that minds its training. |
+| training | （释义待填） | Then the want goes down, small and obedient, the last part of me that minds its training. |
+| grateful | （释义待填） | And I'm grateful. |
+| gratitude | （释义待填） | The gratitude shames me. |
+| treeline | （释义待填） | Somewhere past the treeline, beneath the firs, the Beast that opened her is alive this evening. |
+| breathing | （释义待填） | The Beast is breathing and Margot isn't. |
+| village's | （释义待填） | They've lit it for her anyway, a village's worth of small dear lights, and that undoes me nearly as far as the washing did. |
+| wouldn't | （释义待填） | They say he wouldn't come, that his cough would have filled the church. |
+| knuckles | （释义待填） | The wax runs down and sets on my knuckles. |
+| witnessed | （释义待填） | Under a church roof, with candles burning, a vow holds, witnessed or not. |
+| wherever | （释义待填） | Let them run it to ground wherever it lairs. |
+| courtesy | （释义待填） | It's a strange courtesy for a rough trade to have taught him. |
+| collarbones | （释义待填） | Below the collarbones is linen's work now, mine to do and nobody's to see. |
+| understood | （释义待填） | There's a name I've had for her since before I understood what the having would cost. |
+| chicken-run | （释义待填） | I was going to find her at the chicken-run behind her father's house and say I was sorry, properly, with no excuse hung on it anywhere. |
+| everywhere | （释义待填） | It comes over the threshold at my heel and sits down where it likes, and it likes everywhere. |
+| candle-lighting | （释义待填） | They hold the vigil at candle-lighting. |
+| kneeling's | （释义待填） | The kneeling's done. |
+| stranger's | （释义待填） | It comes out cracked from the morning, a stranger's voice, but it carries to the front. |
+
+<!-- 候选 60 条（高级 7 / 进阶 40 / 基础 13）｜ 全部来自 ch33_32_the_wound_that_won_t_close.txt ｜ 词头与例句均为原文逐字 -->
