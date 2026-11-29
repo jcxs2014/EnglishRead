@@ -1,0 +1,65 @@
+{
+  "chapter": "ch25",
+  "facts": [
+    {
+      "fact": "听出他拖沓的脚步后，她赶在那次停顿变成倒下之前抬起门闩、打开了门。",
+      "anchor": "I have the bar up and the door open before the pause becomes a fall.",
+      "start": 776,
+      "end": 844
+    },
+    {
+      "fact": "（数字）他停在离她的门二十步的地方，靠自己的步枪支撑着身体。",
+      "anchor": "twenty paces short of my door, propped on his own rifle",
+      "start": 994,
+      "end": 1049
+    },
+    {
+      "fact": "她抢在他倒下之前钻到他完好的手臂下面，接住他的重量。",
+      "anchor": "I'm under his good arm before he can go down.",
+      "start": 1553,
+      "end": 1598
+    },
+    {
+      "fact": "佩特罗尼勒赶到巷口，把一个包好的药包塞进她空着的那只手。",
+      "anchor": "she pushes a wrapped packet into my free hand.",
+      "start": 3185,
+      "end": 3231
+    },
+    {
+      "fact": "他不肯把步枪交给她——称它为这座山上唯一信得过的东西——但仍靠在她身上走。",
+      "anchor": "\"It's the only thing on this hill I trust,\" he says, and keeps it, and leans on me anyway.",
+      "start": 3948,
+      "end": 4038
+    },
+    {
+      "fact": "她把他搀过自家门槛进屋，随后在身后放下了门闩。",
+      "anchor": "I bring him in over my own threshold and set the bar down behind us.",
+      "start": 4270,
+      "end": 4338
+    },
+    {
+      "fact": "肩部深处和前臂最重的伤要先缝合，她用上蜡的线、细小的针脚缝好，手法承自她母亲。",
+      "anchor": "I sew them shut with waxed thread, small stitches, as my mother sewed before me",
+      "start": 6296,
+      "end": 6375
+    },
+    {
+      "fact": "（关系）她给前臂绷带打完结时，他完好的那只手抬起来覆住她的两只手——只是握着，又热又抖。",
+      "anchor": "his good hand comes up and closes over both of mine.",
+      "start": 8422,
+      "end": 8474
+    },
+    {
+      "fact": "（关系）他从不道谢；他的回报是安静配合她的手、把她的手艺当作不容置疑——村里从没有男人这样回报过她。",
+      "anchor": "He holds still under my hands and lets me do the work, as though my skill were past question, and there's no man in this village who's ever paid me that.",
+      "start": 8777,
+      "end": 8930
+    },
+    {
+      "fact": "（数字）她动刀割袖子时他开口要保住大衣：这是今秋第二次。",
+      "anchor": "\"The coat,\" he says, when I take the knife to the sleeve. \"Save the coat. It's the second time this autumn.\"",
+      "start": 4659,
+      "end": 4767
+    }
+  ]
+}

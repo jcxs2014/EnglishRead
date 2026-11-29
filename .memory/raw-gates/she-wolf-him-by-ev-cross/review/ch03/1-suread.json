@@ -1,0 +1,53 @@
+{
+  "chapter": "ch03",
+  "facts": [
+    {
+      "fact": "黄昏时分，一个男人抵达圣埃利：高大、带着武器、满身路泥；他没有向神父下跪。",
+      "anchor": "A man arrived at dusk. Tall, armed, muddy from the road. He did not kneel to the priest.",
+      "start": 41,
+      "end": 129
+    },
+    {
+      "fact": "雷诺神父主动出面迎接这个陌生人——这个村里没有他不第一个插手的事。",
+      "anchor": "Father Reynaud goes out to meet him, because that's Reynaud, nothing happens in this village that he isn't the first hand on.",
+      "start": 1644,
+      "end": 1769
+    },
+    {
+      "fact": "陌生人声明来意：他是来杀死那头野兽的。",
+      "anchor": "\"I've come to kill it.\" The stranger's voice is low and carries without trying, a voice built for market squares.",
+      "start": 2310,
+      "end": 2423
+    },
+    {
+      "fact": "一名男子告诉陌生人：野兽占据下方山谷已有三个月，国王的射手来过却一无所获。（数字：Three months）",
+      "anchor": "\"Three months it's had the valleys below us,\" a man near the front says, to the stranger as much as to us. \"The King's own marksmen come and gone with nothing to show for it. Is it the same one, monsieur? The one the drovers tell of?\"",
+      "start": 3220,
+      "end": 3454
+    },
+    {
+      "fact": "雷诺安排陌生人住进巷尾寡妇出租的后屋，说本教区的老规矩是把客人放在看得见的地方。",
+      "anchor": "\"The widow at the lane's end lets her back room,\" Reynaud says, to the square as much as to him. \"She could use the coin. We keep our guests where we can see them, here. It's an old parish custom.\"",
+      "start": 4710,
+      "end": 4907
+    },
+    {
+      "fact": "蒂博穿过人群来到阿格妮丝身旁，把胳膊重重搭上她的肩；全村都看在眼里——她被当众视为\"名花有主\"。",
+      "anchor": "He comes through the crowd to my side and lays his arm across my shoulders, heavy, a lid coming down. The whole village takes note of it. There. Spoken for.",
+      "start": 6337,
+      "end": 6493
+    },
+    {
+      "fact": "雷诺隔着广场点头，再次祝福这桩婚事——两周前他就这样祝福过。（关系：雷诺祝福阿格妮丝与蒂博的婚约；数字：a fortnight）",
+      "anchor": "Reynaud's small nod from across the square says it too, blessing the match again as he blessed it a fortnight back.",
+      "start": 6494,
+      "end": 6609
+    },
+    {
+      "fact": "玛戈特全程紧挨阿格妮丝站着；蒂博收回胳膊、走开去和男人们谈死羊之后，她对蒂博、对陌生人、对阿格妮丝的脸色一概不提。（关系：玛戈特与阿格妮丝形影不离）",
+      "anchor": "Margot's been beside me the whole while, close as she always stands, and when Thibault takes his arm back at last and drifts off to talk dead sheep with the other men, she says nothing about him, or the stranger, or my face.",
+      "start": 6958,
+      "end": 7182
+    }
+  ]
+}

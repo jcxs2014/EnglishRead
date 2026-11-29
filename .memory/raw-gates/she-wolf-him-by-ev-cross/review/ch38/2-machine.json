@@ -1,0 +1,455 @@
+{
+  "chapter": 38,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/she-wolf-him-by-ev-cross/ch38 held.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/she-wolf-him-by-ev-cross/text/ch38_37_held.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "A woman's voice, up in the village. It cuts off short, as a cry does when a hand claps over it. Then it comes again, and",
+          "ok": true,
+          "pos": 529
+        },
+        {
+          "text": "Both men are on their feet. The younger looks at the village, then at me, kneeling where they left me, hands dead behind",
+          "ok": true,
+          "pos": 675
+        }
+      ],
+      "words": 94
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "A knife goes through the lashing, and my arms come back to me from a long way off, burning at every joint",
+          "ok": true,
+          "pos": 2418
+        },
+        {
+          "text": "The man with the knife looks at the ground. \"The farrier.\"",
+          "ok": true,
+          "pos": 2632
+        },
+        {
+          "text": "My coat collar sits where Bertrand set it straight last night, with the whole crowd watching him tie me for a rope and h",
+          "ok": true,
+          "pos": 2783
+        }
+      ],
+      "words": 85
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "The wounds are its wounds. I know their grammar better than I ever knew my catechism. Past hunger, past use, past any pu",
+          "ok": true,
+          "pos": 3841
+        },
+        {
+          "text": "Here is where a wiser man would stand up and preach. The proof lies in the frost with its beard gone white. But I've wat",
+          "ok": true,
+          "pos": 4626
+        }
+      ],
+      "words": 102
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "The sign gives out on the trodden clay where her lane opens, the stretch of ground I've stood over every night since I s",
+          "ok": true,
+          "pos": 5286
+        },
+        {
+          "text": "The ring of this autumn's dead is no ring at all any more. Seen from where I stand, it's a noose, laid wide and drawn in",
+          "ok": true,
+          "pos": 5797
+        }
+      ],
+      "words": 117
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "\"He was bound.\" Pascal, flat, to the square at large, a man doing sums aloud because they won't come right silently. \"Bo",
+          "ok": true,
+          "pos": 6567
+        },
+        {
+          "text": "\"Then he had help.\" A voice from the deep of the crowd, where such voices live. \"What's a knot to the Devil's man. He wh",
+          "ok": true,
+          "pos": 6717
+        }
+      ],
+      "words": 58
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "She comes through them with her shawl crossed tight, and the crowd parts for her without being asked, as it parts for he",
+          "ok": true,
+          "pos": 7350
+        }
+      ],
+      "words": 75
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "\"He was with me.\" Her voice is the one she used the first time she stood out of a crowd for me, level, carrying, with no",
+          "ok": true,
+          "pos": 7750
+        }
+      ],
+      "words": 69
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "She lets that sit. Then, quieter, which carries further, \"I'll swear it on Margot's grave. There's no oath that costs me",
+          "ok": true,
+          "pos": 8266
+        },
+        {
+          "text": "No answer comes back to her. What would it stand on. She has washed every one of this autumn's dead and buried the bette",
+          "ok": true,
+          "pos": 8422
+        }
+      ],
+      "words": 107
+    },
+    {
+      "block": "原句9",
+      "no": 9,
+      "segments": [
+        {
+          "text": "Cleared twice in one morning, then. The village scatters to its grief and its barred doors, the women gathering their ow",
+          "ok": true,
+          "pos": 8992
+        }
+      ],
+      "words": 109
+    },
+    {
+      "block": "原句10",
+      "no": 10,
+      "segments": [
+        {
+          "text": "\"I'll sleep when you're behind your bar.\" The crossroads has burned the last of the showman out of me, so the rest comes",
+          "ok": true,
+          "pos": 9618
+        }
+      ],
+      "words": 64
+    },
+    {
+      "block": "原句11",
+      "no": 11,
+      "segments": [
+        {
+          "text": "Her hand tightens on my arm, once. Her face gives the square nothing. It gives me a little more, and the little is enoug",
+          "ok": true,
+          "pos": 9932
+        }
+      ],
+      "words": 24
+    },
+    {
+      "block": "原句12",
+      "no": 12,
+      "segments": [
+        {
+          "text": "I walk her home through the waking village, past the well, past the church door where the women have begun the singing o",
+          "ok": true,
+          "pos": 10055
+        }
+      ],
+      "words": 87
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 125,
+        "关键词": 0,
+        "为什么这样写": 34,
+        "读者视角提示": 41
+      },
+      "cjk_ratio": {
+        "中文理解": 0.81,
+        "关键词": 0.0,
+        "为什么这样写": 0.39,
+        "读者视角提示": 0.51
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 106,
+        "关键词": 0,
+        "为什么这样写": 45,
+        "读者视角提示": 45
+      },
+      "cjk_ratio": {
+        "中文理解": 0.79,
+        "关键词": 0.0,
+        "为什么这样写": 0.6,
+        "读者视角提示": 0.73
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 137,
+        "关键词": 0,
+        "为什么这样写": 38,
+        "读者视角提示": 37
+      },
+      "cjk_ratio": {
+        "中文理解": 0.88,
+        "关键词": 0.0,
+        "为什么这样写": 0.36,
+        "读者视角提示": 0.35
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 136,
+        "关键词": 0,
+        "为什么这样写": 44,
+        "读者视角提示": 40
+      },
+      "cjk_ratio": {
+        "中文理解": 0.87,
+        "关键词": 0.0,
+        "为什么这样写": 0.44,
+        "读者视角提示": 0.49
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 74,
+        "关键词": 0,
+        "为什么这样写": 36,
+        "读者视角提示": 34
+      },
+      "cjk_ratio": {
+        "中文理解": 0.7,
+        "关键词": 0.0,
+        "为什么这样写": 0.42,
+        "读者视角提示": 0.41
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 98,
+        "关键词": 0,
+        "为什么这样写": 36,
+        "读者视角提示": 33
+      },
+      "cjk_ratio": {
+        "中文理解": 0.87,
+        "关键词": 0.0,
+        "为什么这样写": 0.4,
+        "读者视角提示": 0.51
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 83,
+        "关键词": 0,
+        "为什么这样写": 39,
+        "读者视角提示": 32
+      },
+      "cjk_ratio": {
+        "中文理解": 0.83,
+        "关键词": 0.0,
+        "为什么这样写": 0.49,
+        "读者视角提示": 0.45
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 148,
+        "关键词": 0,
+        "为什么这样写": 43,
+        "读者视角提示": 51
+      },
+      "cjk_ratio": {
+        "中文理解": 0.82,
+        "关键词": 0.0,
+        "为什么这样写": 0.43,
+        "读者视角提示": 0.62
+      }
+    },
+    {
+      "block": "原句9",
+      "cjk": {
+        "中文理解": 161,
+        "关键词": 0,
+        "为什么这样写": 45,
+        "读者视角提示": 36
+      },
+      "cjk_ratio": {
+        "中文理解": 0.85,
+        "关键词": 0.0,
+        "为什么这样写": 0.54,
+        "读者视角提示": 0.47
+      }
+    },
+    {
+      "block": "原句10",
+      "cjk": {
+        "中文理解": 92,
+        "关键词": 0,
+        "为什么这样写": 44,
+        "读者视角提示": 32
+      },
+      "cjk_ratio": {
+        "中文理解": 0.82,
+        "关键词": 0.0,
+        "为什么这样写": 0.53,
+        "读者视角提示": 0.42
+      }
+    },
+    {
+      "block": "原句11",
+      "cjk": {
+        "中文理解": 37,
+        "关键词": 0,
+        "为什么这样写": 33,
+        "读者视角提示": 30
+      },
+      "cjk_ratio": {
+        "中文理解": 0.79,
+        "关键词": 0.0,
+        "为什么这样写": 0.55,
+        "读者视角提示": 0.25
+      }
+    },
+    {
+      "block": "原句12",
+      "cjk": {
+        "中文理解": 110,
+        "关键词": 0,
+        "为什么这样写": 51,
+        "读者视角提示": 36
+      },
+      "cjk_ratio": {
+        "中文理解": 0.83,
+        "关键词": 0.0,
+        "为什么这样写": 0.49,
+        "读者视角提示": 0.49
+      }
+    }
+  ],
+  "form": {
+    "h1": "38. Held",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 12,
+    "block_median": 14.5,
+    "block_range": [
+      5,
+      15
+    ],
+    "profile": "novels",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 12,
+    "quote_long": 4,
+    "segments": 19,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 2067,
+    "block_target": [
+      4,
+      6
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 43 章中位 15、最高 15（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [
+      {
+        "block": "原句3",
+        "words": 102
+      },
+      {
+        "block": "原句4",
+        "words": 117
+      },
+      {
+        "block": "原句8",
+        "words": 107
+      },
+      {
+        "block": "原句9",
+        "words": 109
+      }
+    ],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

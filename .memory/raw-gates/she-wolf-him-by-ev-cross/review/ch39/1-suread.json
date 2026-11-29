@@ -1,0 +1,65 @@
+{
+  "chapter": "ch39",
+  "facts": [
+    {
+      "fact": "Perrine Vidal 直接告诉 Agnès：村里的传言说 Pétronille 多年前与兽做了交易，如今死亡频发是\"代价到期\"。",
+      "anchor": "They're saying Pétronille called it. Some bargain, struck years back, and the dying now is the price come due.",
+      "start": 1673,
+      "end": 1783
+    },
+    {
+      "fact": "人物关系：Perrine Vidal 与 Agnès 自幼一起长大（还没力气拎满桶时就合力抬半桶水），她从不绕弯子，把传言直说给她。",
+      "anchor": "It's Perrine Vidal who gives it to me straight. She and I hauled half-pails between us before either of us could carry a full one",
+      "start": 1348,
+      "end": 1477
+    },
+    {
+      "fact": "正午刚过，二十来人聚到 Pétronille 家门口，身后还有人不断赶来。（数字：Twenty souls, maybe more）",
+      "anchor": "The crowd is at her gate. Twenty souls, maybe more, and more coming up behind me.",
+      "start": 3875,
+      "end": 3956
+    },
+    {
+      "fact": "Agnès 正要开口替 Pétronille 说话时，Gaspard 抢先穿过人群，站到人群与她家大门正中间、背对老妇人，把大门、园子和老妇都护在自己身后。",
+      "anchor": "He doesn't stop until he's standing square between the crowd and her gate, his back to the old woman, and gate, garden, and woman all seem his to defend.",
+      "start": 7120,
+      "end": 7273
+    },
+    {
+      "fact": "Gaspard 提醒众人：三天前同一套指控刚用在他身上——他被绑在十字路口跪着时，野兽进村杀死了亲手打绳结的人，即 Margeride 最好的钉蹄师。（数字：Three days ago）",
+      "anchor": "Three days ago it was me.\" He turns as he says it, slow, giving each of them a share of it. \"A stranger, abroad at all hours, and the dying began when I came. That was proof enough for you. You tied me at the crossroads on the strength of it. While I knelt there bound and guarded, it came into the village and killed the very man who'd tied the knots. You have run this argument once already. It cost the best farrier in the Margeride his life.",
+      "start": 8100,
+      "end": 8545
+    },
+    {
+      "fact": "有人边走边质问\"下次它再杀人谁来负责\"，Gaspard 对其背影答\"我来\"——同他一贯一样，用铁器（枪）负责。",
+      "anchor": "I will,\" Gaspard says, to his back. \"Same as I've answered all along. With iron.\"",
+      "start": 9460,
+      "end": 9541
+    },
+    {
+      "fact": "人物关系：Pétronille 曾免费把拔出 Gaspard 臂上毒的蓍草塞给 Agnès、教她先煮布——如今全村正指控她与黑暗结盟。",
+      "anchor": "The yarrow that drew the poison out of Gaspard's arm came from under those eaves. She pressed it on me in the dark, unpaid, told me to boil the cloth first",
+      "start": 5698,
+      "end": 5853
+    },
+    {
+      "fact": "Pétronille 警告 Gaspard：\"他们会再来，下一个死人之后就来；他们已认得这条路，你不该站出来，他们会记住你\"——但仍让他带走治手腕的干愈创草（comfrey）。",
+      "anchor": "They'll come again,\" she adds, to him, or to me, or to the herbs. \"After the next one. They know the road now. You shouldn't have stood there. They'll remember it.\" A pause, the wind in the bundles. \"Take the comfrey all the same.\"",
+      "start": 10165,
+      "end": 10396
+    },
+    {
+      "fact": "人物关系：夜里在 Gaspard 房中，他唤 Agnès 的名字并承诺：哪天村子拿着绳索走向她，得先从他的命上踏过（Me first）。",
+      "anchor": "Agnès.\" He waits until I lift my head. \"Today it was the old one, the one apart. I can't say whose turn the fear takes next, and no man can promise what I promised that gate and be certain of keeping it. But if this village ever carries its rope toward you, it will have to spend me first. Before God and whatever else is listening. Me first.\"",
+      "start": 12705,
+      "end": 13048
+    },
+    {
+      "fact": "Agnès 自查处境：今年野兽几乎走遍 Saint-Élie 每条巷子，却从未踏进她家门——指控 Pétronille 的账目同样适用于她自己。",
+      "anchor": "And in a year when the Beast has walked up nearly every lane in Saint-Élie, it has not once found its way to mine.",
+      "start": 14643,
+      "end": 14757
+    }
+  ]
+}

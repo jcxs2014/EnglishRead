@@ -1,0 +1,53 @@
+{
+  "chapter": "ch05",
+  "facts": [
+    {
+      "fact": "民间传说：有陌生人问村里哪个女人不怕野兽，众人指了给死者净身的那个，他便去井边找她；传说没说他找到了什么。",
+      "anchor": "They tell of a stranger who asked which of the women did not fear the Beast. The village named the one who washed the dead, and he went to find her at the well. The tale does not say what he found there.",
+      "start": 55,
+      "end": 258
+    },
+    {
+      "fact": "她给他指了上高牧场的路：沿溪道、过旧羊栏、翻页岩；并说牧羊人出事之后，人们已不再走页岩道——那里离冷杉太近。",
+      "anchor": "\"Up the brook path, past the old fold, and out over the shale.\" I watch the bucket sink. \"They've stopped the shale, since. It runs too near the firs for comfort.\"",
+      "start": 2122,
+      "end": 2285
+    },
+    {
+      "fact": "男人们的守夜安排：主要守畜栏、天黑后守巷道，每晚五人。（数字：Five to a night）",
+      "anchor": "\"The pens, mostly, and the lanes after dark. Five to a night.\"",
+      "start": 3813,
+      "end": 3875
+    },
+    {
+      "fact": "他听她说话时把小臂搁上井石、推起袖子，露出四道又白又隆起的旧爪痕——当年爪子想开他没有开成；他发觉她看见了，也不遮掩。（数字：Four old rakes）",
+      "anchor": "While he listens he sets his forearm across the well-stone, sleeve shoved back, and I see the scars. Four old rakes, white and raised, up the inside of his arm where claws once tried to open him and didn't finish. He catches me seeing and doesn't cover them.",
+      "start": 4235,
+      "end": 4493
+    },
+    {
+      "fact": "她说装裹死者的手艺是母亲教她的；在她之前，母亲包办过半个教区的死者。（关系：母女相传；数字：half this parish）",
+      "anchor": "\"My mother.\" It comes out before the guard goes up. \"She had the laying-out of half this parish before me. She taught it me the way you teach a girl the churn.\"",
+      "start": 4727,
+      "end": 4887
+    },
+    {
+      "fact": "他叫出了\"Agnès\"这个名字，而她从未告诉过他自己的名字，也没有回头问他是从哪儿知道的。（关系：他打听过她）",
+      "anchor": "I've not told him my name. I don't turn round to ask how he came by it.",
+      "start": 6068,
+      "end": 6139
+    },
+    {
+      "fact": "玛戈特说下次上山要陪她一起去：\"我恨的是你独自在那山上，这跟恨山不是一回事。\"（关系：玛戈特对她的护持）",
+      "anchor": "\"I hate you on it alone,\" she says, \"which is not the same thing.\"",
+      "start": 7798,
+      "end": 7864
+    },
+    {
+      "fact": "蒂博隔着广场抬眼，只给她那个他专留给\"归他所有之物\"的定定一瞥，外加下巴微微一点。（关系：蒂博视她为所属物）",
+      "anchor": "He only gives me the flat settled look he reserves for what belongs to him, then that small tip of the chin.",
+      "start": 8674,
+      "end": 8782
+    }
+  ]
+}

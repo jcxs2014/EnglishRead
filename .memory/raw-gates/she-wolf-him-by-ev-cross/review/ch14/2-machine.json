@@ -1,0 +1,509 @@
+{
+  "chapter": 14,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/she-wolf-him-by-ev-cross/ch14 the show.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/she-wolf-him-by-ev-cross/text/ch14_13_the_show.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "I've killed seventeen wolves in my life and not one of them was a devil",
+          "ok": true,
+          "pos": 308
+        },
+        {
+          "text": "So tonight I sell them the other story",
+          "ok": true,
+          "pos": 849
+        }
+      ],
+      "words": 24
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "I don't raise my voice. The trick is never the loudness. The trick is to speak of the devil-wolf in the same flat, certa",
+          "ok": true,
+          "pos": 2095
+        }
+      ],
+      "words": 45
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "That's the whole of the trick in a breath, and the beauty of it is that the first half is a lie and the second half is G",
+          "ok": true,
+          "pos": 2779
+        }
+      ],
+      "words": 35
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "\"You've buried your own,\" I tell them, quieter. \"Every one of you can name them. The shepherd on the high shelf. The man",
+          "ok": true,
+          "pos": 2942
+        }
+      ],
+      "words": 60
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "She listens as she does everything, level and quiet, from somewhere a half-step back, and I have the sudden discomfort o",
+          "ok": true,
+          "pos": 4582
+        }
+      ],
+      "words": 55
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "\"For my man,\" says another, with two worn deniers. \"He's on the watch again tonight.\" I take it all, because a man who w",
+          "ok": true,
+          "pos": 5273
+        }
+      ],
+      "words": 34
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "A wager starts at the far trestle on what the carcass will weigh, sous laid down on the board in a row, the keeper holdi",
+          "ok": true,
+          "pos": 6568
+        }
+      ],
+      "words": 67
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "\"Here and there.\" I turn the cup. \"There's old Chastel and his sons, over Besseyre way. Run goats, poach what they pleas",
+          "ok": true,
+          "pos": 9070
+        }
+      ],
+      "words": 49
+    },
+    {
+      "block": "原句9",
+      "no": 9,
+      "segments": [
+        {
+          "text": "\"What does it eat,\" the same boy asks, before his mother can stop him twice",
+          "ok": true,
+          "pos": 10517
+        },
+        {
+          "text": "\"Whatever's slowest,\" I say, and let them make of that what they're already making",
+          "ok": true,
+          "pos": 10592
+        }
+      ],
+      "words": 30
+    },
+    {
+      "block": "原句10",
+      "no": 10,
+      "segments": [
+        {
+          "text": "It's a plain one, the kind a crowd forgets, dark-browed, the jaw held hard. Nothing in it asks for notice. I've given it",
+          "ok": true,
+          "pos": 11466
+        }
+      ],
+      "words": 53
+    },
+    {
+      "block": "原句11",
+      "no": 11,
+      "segments": [
+        {
+          "text": "\"Then why,\" she says",
+          "ok": true,
+          "pos": 12175
+        },
+        {
+          "text": "\"Because a true answer's no use to you.\" I keep my voice down, for her sake more than mine. \"You've buried three it took",
+          "ok": true,
+          "pos": 12195
+        }
+      ],
+      "words": 73
+    },
+    {
+      "block": "原句12",
+      "no": 12,
+      "segments": [
+        {
+          "text": "\"I'm not the rest of them,\" she says. Quiet. No heat in it. Just true",
+          "ok": true,
+          "pos": 12518
+        },
+        {
+          "text": "\"No,\" I say again, the answer out too quickly. \"You're not.\"",
+          "ok": true,
+          "pos": 12586
+        }
+      ],
+      "words": 27
+    },
+    {
+      "block": "原句13",
+      "no": 13,
+      "segments": [
+        {
+          "text": "Abroad tonight, walking its own errand in the dark I've just finished selling, while the coin its story earned me sits i",
+          "ok": true,
+          "pos": 13511
+        }
+      ],
+      "words": 51
+    },
+    {
+      "block": "原句14",
+      "no": 14,
+      "segments": [
+        {
+          "text": "I want her. Not as I've gone after the few before her, a warmth on a cold road, gone by morning. I want to be in whateve",
+          "ok": true,
+          "pos": 14438
+        }
+      ],
+      "words": 40
+    },
+    {
+      "block": "原句15",
+      "no": 15,
+      "segments": [
+        {
+          "text": "Then I put her away, because a man in my place can't afford her and a woman in hers can't afford me",
+          "ok": true,
+          "pos": 14613
+        },
+        {
+          "text": "But I don't tell myself she's none of mine. I'm done telling myself that one. I just don't yet know what to do with its ",
+          "ok": true,
+          "pos": 14772
+        }
+      ],
+      "words": 51
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 32,
+        "关键词": 0,
+        "为什么这样写": 50,
+        "读者视角提示": 41
+      },
+      "cjk_ratio": {
+        "中文理解": 0.84,
+        "关键词": 0.0,
+        "为什么这样写": 0.83,
+        "读者视角提示": 0.82
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 64,
+        "关键词": 0,
+        "为什么这样写": 40,
+        "读者视角提示": 36
+      },
+      "cjk_ratio": {
+        "中文理解": 0.89,
+        "关键词": 0.0,
+        "为什么这样写": 0.65,
+        "读者视角提示": 0.68
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 39,
+        "关键词": 0,
+        "为什么这样写": 39,
+        "读者视角提示": 37
+      },
+      "cjk_ratio": {
+        "中文理解": 0.89,
+        "关键词": 0.0,
+        "为什么这样写": 0.65,
+        "读者视角提示": 0.53
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 77,
+        "关键词": 0,
+        "为什么这样写": 42,
+        "读者视角提示": 29
+      },
+      "cjk_ratio": {
+        "中文理解": 0.76,
+        "关键词": 0.0,
+        "为什么这样写": 0.59,
+        "读者视角提示": 0.43
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 86,
+        "关键词": 0,
+        "为什么这样写": 39,
+        "读者视角提示": 34
+      },
+      "cjk_ratio": {
+        "中文理解": 0.9,
+        "关键词": 0.0,
+        "为什么这样写": 0.58,
+        "读者视角提示": 0.67
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 48,
+        "关键词": 0,
+        "为什么这样写": 47,
+        "读者视角提示": 38
+      },
+      "cjk_ratio": {
+        "中文理解": 0.79,
+        "关键词": 0.0,
+        "为什么这样写": 0.76,
+        "读者视角提示": 0.76
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 84,
+        "关键词": 0,
+        "为什么这样写": 39,
+        "读者视角提示": 36
+      },
+      "cjk_ratio": {
+        "中文理解": 0.88,
+        "关键词": 0.0,
+        "为什么这样写": 0.68,
+        "读者视角提示": 0.68
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 66,
+        "关键词": 0,
+        "为什么这样写": 45,
+        "读者视角提示": 32
+      },
+      "cjk_ratio": {
+        "中文理解": 0.69,
+        "关键词": 0.0,
+        "为什么这样写": 0.68,
+        "读者视角提示": 0.6
+      }
+    },
+    {
+      "block": "原句9",
+      "cjk": {
+        "中文理解": 41,
+        "关键词": 0,
+        "为什么这样写": 38,
+        "读者视角提示": 40
+      },
+      "cjk_ratio": {
+        "中文理解": 0.79,
+        "关键词": 0.0,
+        "为什么这样写": 0.62,
+        "读者视角提示": 0.89
+      }
+    },
+    {
+      "block": "原句10",
+      "cjk": {
+        "中文理解": 86,
+        "关键词": 0,
+        "为什么这样写": 49,
+        "读者视角提示": 33
+      },
+      "cjk_ratio": {
+        "中文理解": 0.89,
+        "关键词": 0.0,
+        "为什么这样写": 0.77,
+        "读者视角提示": 0.43
+      }
+    },
+    {
+      "block": "原句11",
+      "cjk": {
+        "中文理解": 97,
+        "关键词": 0,
+        "为什么这样写": 36,
+        "读者视角提示": 31
+      },
+      "cjk_ratio": {
+        "中文理解": 0.78,
+        "关键词": 0.0,
+        "为什么这样写": 0.53,
+        "读者视角提示": 0.53
+      }
+    },
+    {
+      "block": "原句12",
+      "cjk": {
+        "中文理解": 33,
+        "关键词": 0,
+        "为什么这样写": 44,
+        "读者视角提示": 31
+      },
+      "cjk_ratio": {
+        "中文理解": 0.66,
+        "关键词": 0.0,
+        "为什么这样写": 0.72,
+        "读者视角提示": 0.54
+      }
+    },
+    {
+      "block": "原句13",
+      "cjk": {
+        "中文理解": 82,
+        "关键词": 0,
+        "为什么这样写": 41,
+        "读者视角提示": 48
+      },
+      "cjk_ratio": {
+        "中文理解": 0.88,
+        "关键词": 0.0,
+        "为什么这样写": 0.68,
+        "读者视角提示": 0.87
+      }
+    },
+    {
+      "block": "原句14",
+      "cjk": {
+        "中文理解": 52,
+        "关键词": 0,
+        "为什么这样写": 44,
+        "读者视角提示": 30
+      },
+      "cjk_ratio": {
+        "中文理解": 0.85,
+        "关键词": 0.0,
+        "为什么这样写": 0.59,
+        "读者视角提示": 0.44
+      }
+    },
+    {
+      "block": "原句15",
+      "cjk": {
+        "中文理解": 65,
+        "关键词": 0,
+        "为什么这样写": 38,
+        "读者视角提示": 47
+      },
+      "cjk_ratio": {
+        "中文理解": 0.84,
+        "关键词": 0.0,
+        "为什么这样写": 0.41,
+        "读者视角提示": 0.85
+      }
+    }
+  ],
+  "form": {
+    "h1": "14. The Show",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 15,
+    "block_median": 14.5,
+    "block_range": [
+      5,
+      15
+    ],
+    "profile": "novels",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 15,
+    "quote_long": 0,
+    "segments": 20,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 3024,
+    "block_target": [
+      5,
+      9
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 43 章中位 14、最高 15（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

@@ -1,0 +1,579 @@
+{
+  "chapter": 21,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/she-wolf-him-by-ev-cross/ch21 chosen.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/she-wolf-him-by-ev-cross/text/ch21_20_chosen.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "I cross the village in the dark, and for once no one has sent me",
+          "ok": true,
+          "pos": 170
+        },
+        {
+          "text": "I've gone where I was put, from my father's house to the church door, from the church door toward a marriage somebody el",
+          "ok": true,
+          "pos": 321
+        }
+      ],
+      "words": 49
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "The sound carries farther than I expect. Silence answers first, the narrow pause of a man deciding whether the knock wan",
+          "ok": true,
+          "pos": 1186
+        }
+      ],
+      "words": 33
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "Surprise opens his face. Then hope",
+          "ok": true,
+          "pos": 1594
+        },
+        {
+          "text": "He wanted it to be me",
+          "ok": true,
+          "pos": 1630
+        },
+        {
+          "text": "The knowledge has no hurt in it. That's new enough to make me quiet",
+          "ok": true,
+          "pos": 1653
+        }
+      ],
+      "words": 28
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "\"There's nothing in this room for staying,\" I say",
+          "ok": true,
+          "pos": 2225
+        },
+        {
+          "text": "\"There's the widow's soup,\" he says. \"She'd be hurt.\"",
+          "ok": true,
+          "pos": 2273
+        }
+      ],
+      "words": 19
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "\"Stop looking at me like that,\" I say",
+          "ok": true,
+          "pos": 2385
+        },
+        {
+          "text": "\"Like what.\"",
+          "ok": true,
+          "pos": 2422
+        },
+        {
+          "text": "\"Like I've brought you something. I didn't come to be kind.\"",
+          "ok": true,
+          "pos": 2433
+        },
+        {
+          "text": "His mouth gives at one corner. \"That would have worried me.\"",
+          "ok": true,
+          "pos": 2490
+        }
+      ],
+      "words": 35
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "\"How's your pride,\" I ask. \"The whole village watched it take a beating this morning.\"",
+          "ok": true,
+          "pos": 2947
+        },
+        {
+          "text": "\"It'll mend,\" he says. \"I've had it beaten cheaper.\"",
+          "ok": true,
+          "pos": 3029
+        }
+      ],
+      "words": 25
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "I put my palm to his cheek. The stubble catches at my skin, and his jaw tightens under the touch. I feel the effort it c",
+          "ok": true,
+          "pos": 3106
+        },
+        {
+          "text": "His voice comes low. \"Are you sure?\"",
+          "ok": true,
+          "pos": 3289
+        },
+        {
+          "text": "\"Yes.\"",
+          "ok": true,
+          "pos": 3324
+        },
+        {
+          "text": "The word is small and mine. I rise and kiss him",
+          "ok": true,
+          "pos": 3329
+        }
+      ],
+      "words": 60
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "My shawl falls first. He catches it before it reaches the floor and drops it over the stool without breaking the kiss. T",
+          "ok": true,
+          "pos": 3865
+        }
+      ],
+      "words": 36
+    },
+    {
+      "block": "原句9",
+      "no": 9,
+      "segments": [
+        {
+          "text": "\"You watch hands,\" he says, quiet. \"Most people watch eyes.\"",
+          "ok": true,
+          "pos": 5215
+        },
+        {
+          "text": "\"Hands are the honest part of a person,\" I say. \"Eyes are for showing.\"",
+          "ok": true,
+          "pos": 5272
+        }
+      ],
+      "words": 25
+    },
+    {
+      "block": "原句10",
+      "no": 10,
+      "segments": [
+        {
+          "text": "He touches me gently behind the ear, and the tenderness of it frightens me more than his wanting does. I answer the frig",
+          "ok": true,
+          "pos": 5340
+        }
+      ],
+      "words": 28
+    },
+    {
+      "block": "原句11",
+      "no": 11,
+      "segments": [
+        {
+          "text": "\"A dangerous enemy,\" I say",
+          "ok": true,
+          "pos": 5591
+        },
+        {
+          "text": "\"It's followed me from Limousin.\"",
+          "ok": true,
+          "pos": 5617
+        },
+        {
+          "text": "\"Give it here.\" I brace the sole with my foot and push. The boot comes free hard enough to send him back on one elbow ac",
+          "ok": true,
+          "pos": 5648
+        }
+      ],
+      "words": 55
+    },
+    {
+      "block": "原句12",
+      "no": 12,
+      "segments": [
+        {
+          "text": "Fear for him lies beside my tenderness. I can't separate them. I trace the highest white rake and stop before I wake him",
+          "ok": true,
+          "pos": 10269
+        },
+        {
+          "text": "No guilt comes. I don't go searching for it",
+          "ok": true,
+          "pos": 10390
+        },
+        {
+          "text": "What frightens me is the quiet. Hunger is familiar. So is being useful. I don't know what to do in a bed where nothing i",
+          "ok": true,
+          "pos": 10434
+        }
+      ],
+      "words": 63
+    },
+    {
+      "block": "原句13",
+      "no": 13,
+      "segments": [
+        {
+          "text": "\"No.\" I draw the shawl around my shoulders. \"If we're seen, it's my name they feed on, not yours.\"",
+          "ok": true,
+          "pos": 11252
+        },
+        {
+          "text": "He studies me, then nods. No argument. No promise asked for",
+          "ok": true,
+          "pos": 11345
+        }
+      ],
+      "words": 31
+    },
+    {
+      "block": "原句14",
+      "no": 14,
+      "segments": [
+        {
+          "text": "\"You'll tell it,\" I say, half a joke. \"Somewhere down the road, in some tavern. The night.\"",
+          "ok": true,
+          "pos": 11531
+        },
+        {
+          "text": "\"Some nights I don't tell,\" he says, and I believe him",
+          "ok": true,
+          "pos": 11618
+        }
+      ],
+      "words": 29
+    },
+    {
+      "block": "原句15",
+      "no": 15,
+      "segments": [
+        {
+          "text": "Outside, dawn has hardened the lane white with frost. The black firs stand above the roofs, and the first smoke lifts fr",
+          "ok": true,
+          "pos": 11768
+        },
+        {
+          "text": "I'm past it before anyone sees me",
+          "ok": true,
+          "pos": 12004
+        }
+      ],
+      "words": 52
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 74,
+        "关键词": 0,
+        "为什么这样写": 38,
+        "读者视角提示": 38
+      },
+      "cjk_ratio": {
+        "中文理解": 0.87,
+        "关键词": 0.0,
+        "为什么这样写": 0.67,
+        "读者视角提示": 0.83
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 61,
+        "关键词": 0,
+        "为什么这样写": 41,
+        "读者视角提示": 40
+      },
+      "cjk_ratio": {
+        "中文理解": 0.87,
+        "关键词": 0.0,
+        "为什么这样写": 0.65,
+        "读者视角提示": 0.87
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 38,
+        "关键词": 0,
+        "为什么这样写": 41,
+        "读者视角提示": 25
+      },
+      "cjk_ratio": {
+        "中文理解": 0.81,
+        "关键词": 0.0,
+        "为什么这样写": 0.72,
+        "读者视角提示": 0.46
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 27,
+        "关键词": 0,
+        "为什么这样写": 47,
+        "读者视角提示": 36
+      },
+      "cjk_ratio": {
+        "中文理解": 0.71,
+        "关键词": 0.0,
+        "为什么这样写": 0.84,
+        "读者视角提示": 0.9
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 47,
+        "关键词": 0,
+        "为什么这样写": 48,
+        "读者视角提示": 30
+      },
+      "cjk_ratio": {
+        "中文理解": 0.7,
+        "关键词": 0.0,
+        "为什么这样写": 0.72,
+        "读者视角提示": 0.52
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 35,
+        "关键词": 0,
+        "为什么这样写": 43,
+        "读者视角提示": 36
+      },
+      "cjk_ratio": {
+        "中文理解": 0.69,
+        "关键词": 0.0,
+        "为什么这样写": 0.66,
+        "读者视角提示": 0.9
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 81,
+        "关键词": 0,
+        "为什么这样写": 45,
+        "读者视角提示": 36
+      },
+      "cjk_ratio": {
+        "中文理解": 0.76,
+        "关键词": 0.0,
+        "为什么这样写": 0.65,
+        "读者视角提示": 0.55
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 50,
+        "关键词": 0,
+        "为什么这样写": 39,
+        "读者视角提示": 32
+      },
+      "cjk_ratio": {
+        "中文理解": 0.85,
+        "关键词": 0.0,
+        "为什么这样写": 0.6,
+        "读者视角提示": 0.55
+      }
+    },
+    {
+      "block": "原句9",
+      "cjk": {
+        "中文理解": 32,
+        "关键词": 0,
+        "为什么这样写": 39,
+        "读者视角提示": 43
+      },
+      "cjk_ratio": {
+        "中文理解": 0.67,
+        "关键词": 0.0,
+        "为什么这样写": 0.44,
+        "读者视角提示": 0.84
+      }
+    },
+    {
+      "block": "原句10",
+      "cjk": {
+        "中文理解": 33,
+        "关键词": 0,
+        "为什么这样写": 39,
+        "读者视角提示": 33
+      },
+      "cjk_ratio": {
+        "中文理解": 0.89,
+        "关键词": 0.0,
+        "为什么这样写": 0.87,
+        "读者视角提示": 0.48
+      }
+    },
+    {
+      "block": "原句11",
+      "cjk": {
+        "中文理解": 59,
+        "关键词": 0,
+        "为什么这样写": 39,
+        "读者视角提示": 26
+      },
+      "cjk_ratio": {
+        "中文理解": 0.66,
+        "关键词": 0.0,
+        "为什么这样写": 0.65,
+        "读者视角提示": 0.47
+      }
+    },
+    {
+      "block": "原句12",
+      "cjk": {
+        "中文理解": 85,
+        "关键词": 0,
+        "为什么这样写": 31,
+        "读者视角提示": 56
+      },
+      "cjk_ratio": {
+        "中文理解": 0.84,
+        "关键词": 0.0,
+        "为什么这样写": 0.33,
+        "读者视角提示": 0.86
+      }
+    },
+    {
+      "block": "原句13",
+      "cjk": {
+        "中文理解": 42,
+        "关键词": 0,
+        "为什么这样写": 41,
+        "读者视角提示": 33
+      },
+      "cjk_ratio": {
+        "中文理解": 0.74,
+        "关键词": 0.0,
+        "为什么这样写": 0.65,
+        "读者视角提示": 0.58
+      }
+    },
+    {
+      "block": "原句14",
+      "cjk": {
+        "中文理解": 36,
+        "关键词": 0,
+        "为什么这样写": 41,
+        "读者视角提示": 40
+      },
+      "cjk_ratio": {
+        "中文理解": 0.69,
+        "关键词": 0.0,
+        "为什么这样写": 0.55,
+        "读者视角提示": 0.74
+      }
+    },
+    {
+      "block": "原句15",
+      "cjk": {
+        "中文理解": 66,
+        "关键词": 0,
+        "为什么这样写": 39,
+        "读者视角提示": 42
+      },
+      "cjk_ratio": {
+        "中文理解": 0.87,
+        "关键词": 0.0,
+        "为什么这样写": 0.42,
+        "读者视角提示": 0.59
+      }
+    }
+  ],
+  "form": {
+    "h1": "21. Chosen",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 15,
+    "block_median": 14.5,
+    "block_range": [
+      5,
+      15
+    ],
+    "profile": "novels",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 15,
+    "quote_long": 0,
+    "segments": 34,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 2349,
+    "block_target": [
+      4,
+      7
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 43 章中位 14、最高 15（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

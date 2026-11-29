@@ -1,0 +1,53 @@
+{
+  "chapter": "ch00",
+  "facts": [
+    {
+      "fact": "【数字】羊群\"a hundred head and more\"（一百多头）躺在下方冷草地上，无一出声。",
+      "anchor": "A hundred head and more lie below me on the cold grass and not one of them makes a sound.",
+      "start": 299,
+      "end": 388
+    },
+    {
+      "fact": "牧羊人（叙述者\"我\"）起身拿起牧杖，沿火光边缘慢走，搜寻黑暗中眼睛的绿光。",
+      "anchor": "I get to my feet and I walk the edge of the firelight with my crook in my hand, slow, the way my father walked it, searching for the green coin-shine of eyes in the dark below.",
+      "start": 973,
+      "end": 1149
+    },
+    {
+      "fact": "\"我\"朝黑暗走去时，老牧羊犬把全身重量压上\"我\"的小腿，把\"我\"拦在火边。",
+      "anchor": "When I move toward the dark he leans his whole weight on my shin to keep me by the fire.",
+      "start": 2248,
+      "end": 2336
+    },
+    {
+      "fact": "【关系】牧羊人临险时惦记 Jeanne 和自家待修的牲口棚门——Jeanne 是与他同一家、他最挂念的人。",
+      "anchor": "I think of Jeanne and the byre door I meant to mend at the week's end.",
+      "start": 2984,
+      "end": 3054
+    },
+    {
+      "fact": "两只牧羊犬同时挣脱，化作两道白影冲下山坡跑进黑暗（弃守羊群而逃）。",
+      "anchor": "One breath his weight is warm against my leg and the next he is gone, both of them gone, two pale shapes pouring away downhill into the black",
+      "start": 3769,
+      "end": 3910
+    },
+    {
+      "fact": "羊群从一百只喉咙里发出一声尖叫炸圈，撞破编织围栏，跟着狗冲下山。",
+      "anchor": "the flock comes apart in one scream out of a hundred throats, the woven hurdles cracking as they throw themselves against the fold, over it, downhill where the dogs have gone",
+      "start": 4098,
+      "end": 4272
+    },
+    {
+      "fact": "牧杖还没挥完就被打飞出牧羊人的手。",
+      "anchor": "The crook is struck from my grip before the swing has time to finish.",
+      "start": 4583,
+      "end": 4652
+    },
+    {
+      "fact": "一股灼热沿\"我\"前胸豁开，\"我\"的血流入黑夜——牧羊人遭那东西袭击重创。",
+      "anchor": "a heat opens all down my front that I feel before I feel any pain of it, my own blood running out of me into the night.",
+      "start": 4807,
+      "end": 4926
+    }
+  ]
+}

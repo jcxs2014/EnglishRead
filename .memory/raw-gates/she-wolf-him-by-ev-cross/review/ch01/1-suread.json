@@ -1,0 +1,53 @@
+{
+  "chapter": "ch01",
+  "facts": [
+    {
+      "fact": "钟声把羊群唤回羊圈。",
+      "anchor": "The bell calls the sheep back to the fold.",
+      "start": 677,
+      "end": 719
+    },
+    {
+      "fact": "【关系】牧羊人清点羊群后把门关上——牧羊人看管这群羊。",
+      "anchor": "The shepherd counts them, then shuts the door.",
+      "start": 721,
+      "end": 767
+    },
+    {
+      "fact": "【数字】羊群中有一只（\"One of them\"，母羊）低下了头。",
+      "anchor": "One of them bows her head.",
+      "start": 769,
+      "end": 795
+    },
+    {
+      "fact": "有人告诉她：她就要这样活下去。",
+      "anchor": "She is told this is how she will live.",
+      "start": 797,
+      "end": 835
+    },
+    {
+      "fact": "尽管如此，夜仍从缝隙里进来。",
+      "anchor": "Still, night enters through the cracks.",
+      "start": 837,
+      "end": 876
+    },
+    {
+      "fact": "羊毛底下藏着饥饿。",
+      "anchor": "There are hungers hidden beneath wool,",
+      "start": 995,
+      "end": 1033
+    },
+    {
+      "fact": "【数字】稻草里空出了一个位置（\"One place\"）——那只母羊已不在圈内。",
+      "anchor": "One place lies empty in the straw.",
+      "start": 1225,
+      "end": 1259
+    },
+    {
+      "fact": "木头不肯说出是什么把她带走。",
+      "anchor": "The wood will not say what took her.",
+      "start": 1261,
+      "end": 1297
+    }
+  ]
+}

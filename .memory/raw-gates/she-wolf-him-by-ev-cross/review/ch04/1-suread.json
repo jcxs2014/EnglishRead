@@ -1,0 +1,53 @@
+{
+  "chapter": "ch04",
+  "facts": [
+    {
+      "fact": "（让-皮埃尔·福尔农夫的证词）这个男人自称是国王的人，带着一份盖印的文书，说自己杀过狼、也杀过比狼更凶的东西。",
+      "anchor": "He called himself a King's man. He carried a paper with a seal. He said he had killed wolves before, and worse than wolves.",
+      "start": 33,
+      "end": 156
+    },
+    {
+      "fact": "黎明时分，人们在下牧场发现一具新尸——这次是个男人；上一名死者是高地上的牧羊人，死于他到来之前的三四夜。（数字：three or four nights back）",
+      "anchor": "They found him at dawn in the lower pastures, or what the dawn left of him. A man, this time. The last was a shepherd up on the high ground, three or four nights back, before I came.",
+      "start": 398,
+      "end": 580
+    },
+    {
+      "fact": "猎人当众宣布：他奉国王手令前来终结吞食村人的祸害，说话时亮出手中印信；又自述在北方、在Vivarais猎过这类东西，最后说出\"Loup-garou\"一词。",
+      "anchor": "I tell them I've come under the King's own warrant to put an end to what's been feeding on them, and I let the seal show in my hand while I say it. I tell them I've hunted its kind before, in the north, in the Vivarais, and that I can do the work. Then I give them the word. Loup-garou. I leave it there.",
+      "start": 2994,
+      "end": 3298
+    },
+    {
+      "fact": "神父当众回敬：野兽是刑具，是上帝降给罪有应得之村的；持枪的国王的人解不掉这东西，能解的只有悔改。",
+      "anchor": "\"The Beast is a scourge and an instrument,\" he says. \"God sends such things to villages that have earned them. No King's man with a gun will lift what only repentance can.\"",
+      "start": 3877,
+      "end": 4049
+    },
+    {
+      "fact": "一个女人毫不减速走到尸前，跪进浸血的草里，动手收拾尸体最惨的部分，脸上毫无波澜，就像在自家厨房揉面。",
+      "anchor": "She comes the last few steps without slowing, kneels in the blood-wet grass like it's her own kitchen floor, and sets her hands to the worst of him with no more trouble in her face than if she were kneading bread.",
+      "start": 4635,
+      "end": 4848
+    },
+    {
+      "fact": "猎人认出她就是昨晚广场上唯一没有朝他许诺的杀戮凑上去的那个女人。（关系：猎人注意到阿格妮丝）",
+      "anchor": "One woman in the square last evening didn't lean toward the killing I promised them. This is her.",
+      "start": 4894,
+      "end": 4991
+    },
+    {
+      "fact": "猎人把这个不缩手的女人记为\"有用\"——猎杀时可能用得上她。（关系：猎人→阿格妮丝）",
+      "anchor": "I may need her on the hunt. I mark her as useful.",
+      "start": 10229,
+      "end": 10278
+    },
+    {
+      "fact": "他心里其实不信有\"野兽\"，只信狼：狼值十锂外加一次握手，\"狼人\"值一百——传说永远更值钱。（数字：ten livres／a hundred）",
+      "anchor": "But a wolf is worth ten livres and a handshake. A loup-garou is worth a hundred, and your name carried into the next valley ahead of you. The legend pays. The legend always pays.",
+      "start": 7726,
+      "end": 7904
+    }
+  ]
+}

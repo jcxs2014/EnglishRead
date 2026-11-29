@@ -1,0 +1,77 @@
+{
+  "chapter": "ch10",
+  "facts": [
+    {
+      "fact": "加斯帕尔自第二场葬礼起独自在熄了火的炉边吃面包和硬奶酪，客栈女掌柜放下杯子不等它停稳就走。",
+      "anchor": "I take my bread and hard cheese at the trestle by the dead hearth, alone, as I've eaten since the second burying. The woman who runs the house set the cup down and was gone before it stopped rocking.",
+      "start": 335,
+      "end": 534
+    },
+    {
+      "fact": "神父走进冷清的公共休息室，开口对加斯帕尔点出蒂博·拉韦尔涅昨天已经下葬。",
+      "anchor": "\"They put Thibault Lavergne in the ground yesterday,\" he says.",
+      "start": 996,
+      "end": 1058
+    },
+    {
+      "fact": "加斯帕尔当面反驳神父：第一桩死亡在他翻越山谷进村之前就已入土，而且是神父亲手埋的。",
+      "anchor": "The first was in the ground before I crossed your valley. You buried him yourself. You know the day.",
+      "start": 1304,
+      "end": 1404
+    },
+    {
+      "fact": "早饭后加斯帕尔从墙上取下步枪出门，去做这个山谷里唯一还讲得通的工作。",
+      "anchor": "Then I take the rifle off the wall and go out into the morning the priest has spent, to do the one work in this valley that still makes sense.",
+      "start": 3354,
+      "end": 3496
+    },
+    {
+      "fact": "正午集市上加斯帕尔一走近，井边的男人群便噤声移开目光，一位母亲拽着孩子衣领把他拉到自己裙后。",
+      "anchor": "A knot of men by the well goes still as I come near and finds other places to put its eyes. A mother takes her child by the collar and steers it behind her skirts without once acknowledging me.",
+      "start": 3935,
+      "end": 4128
+    },
+    {
+      "fact": "铁匠贝特朗——当初在羊栏边发现蒂博·拉韦尔涅尸体的那个大个子——从锻炉门口打量经过的加斯帕尔。",
+      "anchor": "Bertrand the farrier watches me from the door of his forge as I pass, the big man who found Thibault Lavergne dead at the pens and has been quiet since, his arms soot-black to the elbow, the hammer idle in his fist.",
+      "start": 5680,
+      "end": 5895
+    },
+    {
+      "fact": "从第一个清晨起就跟着他每道山坡的那道大独狼足迹，今天没有出现在任何软地上。",
+      "anchor": "The big lone track that's dogged every slope I've cut since the first morning isn't laid anywhere in this soft ground.",
+      "start": 8349,
+      "end": 8467
+    },
+    {
+      "fact": "天黑后经过阿格涅斯家的栅门，加斯帕尔压低嗓子警告她今夜闩门：高地上有一群狼而且很近，把狗关进屋。",
+      "anchor": "\"Bar your door tonight,\" I say instead. Low, rough, a hunter's word and nothing a listening shutter could make more of. \"There's a pack on the high ground, and close. Keep the dog in, if it'll come to you.\"",
+      "start": 10697,
+      "end": 10903
+    },
+    {
+      "fact": "人物关系：加斯帕尔感到自己与阿格涅斯是广场上两个受冷落的人，原因不同却生出同病相怜之感。",
+      "anchor": "We're the two cold spots in the square, she and I, for our different reasons, and against my better sense I feel the kinship of it.",
+      "start": 6344,
+      "end": 6475
+    },
+    {
+      "fact": "人物关系：神父当面断言加斯帕尔心里没有上帝——一个没有上帝却带着枪、野兽出没时照样出门的人。",
+      "anchor": "\"In your heart, monsieur, there is no God. A man with no God and a gun, walking out when the Beast walks. The parish will make its own reading of that. I need make none.\"",
+      "start": 2247,
+      "end": 2417
+    },
+    {
+      "fact": "数字：神父指夏天过去以来已有三座坟，并称加斯帕尔是在发现第二具尸体前夜骑马进村的。",
+      "anchor": "Three graves since the summer turned, monsieur. You rode in the night before we found the second of them.",
+      "start": 1194,
+      "end": 1299
+    },
+    {
+      "fact": "数字与现场：软地印着四匹、或许五匹成年狼同行的脚印；树下还有一只被拖离吃草地、开膛吃掉的母羊。",
+      "anchor": "A stretch of soft ground under the firs printed all over with the honest spread of grown wolves, four of them running together, maybe five, the strides easy and ordinary, no two prints the same beast. And up under the trees, the kill. A ewe dragged off her grazing, opened and eaten, the ribs sprung",
+      "start": 7623,
+      "end": 7922
+    }
+  ]
+}

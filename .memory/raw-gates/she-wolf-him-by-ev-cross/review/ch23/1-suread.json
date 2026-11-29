@@ -1,0 +1,53 @@
+{
+  "chapter": "ch23",
+  "facts": [
+    {
+      "fact": "昨天她们给神父洗了身，今天轮到穿亚麻布（寿衣）。",
+      "anchor": "We washed him yesterday. Today is the linen.",
+      "start": 704,
+      "end": 748
+    },
+    {
+      "fact": "人群中有人当众骂名册见鬼去（To hell with the roster）、说名册没保住神父；安塞尔姆干着嗓子接着念、说名册就是我们所有的，但全村头一回盖过了他的声音。",
+      "anchor": "\"To hell with the roster,\" somebody says, out of the middle of them. \"The roster didn't keep the Father.\" \"The roster is what we have,\" Anselme says, dry, and goes on reading, but for the first time in all his years of lists, the village talks over him.",
+      "start": 4753,
+      "end": 5006
+    },
+    {
+      "fact": "男人们把工具带进了广场：棍棒、钩刀、撬石头用的长铁杠。",
+      "anchor": "The men have brought their tools. Staves, a billhook, the long iron bar they lever stones with.",
+      "start": 5046,
+      "end": 5141
+    },
+    {
+      "fact": "帕斯卡放开了嗓门当众开腔：神父曾在那些台阶上点名（named him，指加斯帕）。",
+      "anchor": "\"The Father stood on those steps and named him.\" Pascal's voice, and it isn't low today.",
+      "start": 5325,
+      "end": 5413
+    },
+    {
+      "fact": "阿涅斯当众开口辩护：雷纳神父指控过加斯帕，而神父自己也被照别人的死法杀死；把猎人吊死，干这事的东西天黑后仍在林子里。",
+      "anchor": "Father Reynaud accused him, and Father Reynaud is dead, killed as the others were killed. Hang your hunter, and the thing that did it is still in the woods come dark.",
+      "start": 7258,
+      "end": 7424
+    },
+    {
+      "fact": "人物关系：玛戈避开阿涅斯伸去的手，不慌不忙地转身走开、上巷子头也不回，阿涅斯对她的称呼始终没能送到。",
+      "anchor": "She turns from my reach. Unhurried, already elsewhere. She goes up the lane without once turning, and the name I keep for her stays where it has always stayed.",
+      "start": 9226,
+      "end": 9385
+    },
+    {
+      "fact": "人物关系/数字：三夜前（Three nights ago）阿涅斯摸黑去他那里、没有一个活人知道；今天整个教区都看着。",
+      "anchor": "Three nights ago I crossed the dark to him and no living soul knew. Today the parish watched.",
+      "start": 8565,
+      "end": 8658
+    },
+    {
+      "fact": "阿涅斯清楚那一夜之后可能跟来什么、到春天对一个被村里唤作寡妇、再无婚约遮掩的女人意味着什么；敲门前她就把这笔账算过了——若真来了，也来自属于她自己的那一夜，再敲一次她也愿意。",
+      "anchor": "I know what can follow a night like the one I took, and what it would mean by spring for a woman this village already calls widow, with no banns left to cover her. I'd reckoned it before my knuckles ever met the wood, and I knocked. If it comes, it will have come of the one night that was mine. I'd knock again.",
+      "start": 11162,
+      "end": 11474
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "chapter": "ch27",
+  "facts": [
+    {
+      "fact": "Gaspard 在 Agnès 家中把真相交到她手里：世上没有狼人，只有狼，外加一个男人们卖的故事；他双手摊开在膝上说出来，如释重负。",
+      "anchor": "There is no werewolf. Wolves, and a story men sell because a shapeless dying can't be borne. He said it under my own roof with his hands open on his knees, and I could hear the relief come into him as the truth went out of his keeping and into mine.",
+      "start": 1787,
+      "end": 2036
+    },
+    {
+      "fact": "关系：Gaspard 连身世秘密也一并交给 Agnès——他的父亲，以及绞死他父亲的那个伯爵。",
+      "anchor": "the rest of what he gave me, his father and the count that hanged him",
+      "start": 2074,
+      "end": 2143
+    },
+    {
+      "fact": "数字：Pascal 在井台边数死者——入夏以来已死五人，一件都没有等来答案。",
+      "anchor": "\"Five since the summer turned, and not one answer to any of them.\"",
+      "start": 2299,
+      "end": 2365
+    },
+    {
+      "fact": "关系：Margot 向 Agnès 提起\"他们说那人在你屋檐下养伤\"，Agnès 只答\"他是，在痊愈\"。",
+      "anchor": "\"They say he's mending,\" she says. \"Under your roof.\"",
+      "start": 3663,
+      "end": 3716
+    },
+    {
+      "fact": "关系：此前广场上当着全教区是 Margot 拒了 Agnès 伸出的手；这天早上换作 Agnès 先转身走开。",
+      "anchor": "In the square, before the parish, it was Margot who turned from my hand. This morning I'm the one who walks away first.",
+      "start": 4662,
+      "end": 4781
+    },
+    {
+      "fact": "正午霜化后，Agnès 背着草料、提着水桶上高山牧场——陷阱以活物为饵，必须保它活着。",
+      "anchor": "By midday the frost has given, and I go up to the high pasture with fodder across my shoulders and a pail besides, because a trap baited with a living creature has to be kept living.",
+      "start": 4937,
+      "end": 5119
+    },
+    {
+      "fact": "Gaspard 想亲自上山，一只胳膊刚套进大衣脸色就白了；Agnès 把大衣挂回挂钩，让这号要在霜里坐整夜的人再多待一天屋里。",
+      "anchor": "I put the coat back on its peg and told him a man who means to sit out whole nights in the frost can spend one more day indoors.",
+      "start": 5205,
+      "end": 5333
+    },
+    {
+      "fact": "猎期敲定：Gaspard 说\"明晚，或后晚——一头老公狼不会由着一只瘸羊哭太久\"。",
+      "anchor": "\"Tomorrow night, or the one after. An old loner doesn't leave a lame wether crying long.\"",
+      "start": 11829,
+      "end": 11918
+    }
+  ]
+}

@@ -1,0 +1,519 @@
+{
+  "chapter": 42,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/she-wolf-him-by-ev-cross/ch42 her eyes.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/she-wolf-him-by-ev-cross/text/ch42_41_her_eyes.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "The crack of the shot goes up the clearing and comes back off the hills twice, smaller each time, and the shape at the w",
+          "ok": true,
+          "pos": 200
+        },
+        {
+          "text": "I stay on the lip of the granite with the sights still on it. A downed beast gets a hundred count before a wise man stir",
+          "ok": true,
+          "pos": 430
+        }
+      ],
+      "words": 75
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "The size of it. At eighty paces I had it for a big wolf gone wrong. At forty, in the full of the moon, it has stopped be",
+          "ok": true,
+          "pos": 1863
+        }
+      ],
+      "words": 75
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "Then the flank fills. Holds. Falls, and fills again",
+          "ok": true,
+          "pos": 2210
+        },
+        {
+          "text": "And it gathers its legs beneath itself, unhurried, the blood coming off it in strings, and stands up out of its own deat",
+          "ok": true,
+          "pos": 2263
+        }
+      ],
+      "words": 40
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "My hands go to finish the load. They know this work blind. They held the knife under the rocks with a pack all round me.",
+          "ok": true,
+          "pos": 3275
+        }
+      ],
+      "words": 110
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "I don't see it cross. One instant it's ten paces out and coming, and then the sky is where the ground was, the ground ha",
+          "ok": true,
+          "pos": 4432
+        }
+      ],
+      "words": 52
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "The teeth find the arm I give them, because giving the arm is older in me than thought, the same arm the pack schooled. ",
+          "ok": true,
+          "pos": 4680
+        }
+      ],
+      "words": 69
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "This close, under the slaughter-reek I followed up the mountain, there's another smell. Woodsmoke. Tallow, and wet wool.",
+          "ok": true,
+          "pos": 5106
+        }
+      ],
+      "words": 63
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "The moon stands full on them at last. Every animal eye I've ever met by night has thrown the light back, green or gold, ",
+          "ok": true,
+          "pos": 5548
+        }
+      ],
+      "words": 41
+    },
+    {
+      "block": "原句9",
+      "no": 9,
+      "segments": [
+        {
+          "text": "I've met these eyes across a low fire while my wounds were sewn. I've met them over the heads of a whole parish, the one",
+          "ok": true,
+          "pos": 5753
+        }
+      ],
+      "words": 70
+    },
+    {
+      "block": "原句10",
+      "no": 10,
+      "segments": [
+        {
+          "text": "I know them. That's the whole of it. The print no wolf could wear. The reek with no carcass ever to answer it. Mud dried",
+          "ok": true,
+          "pos": 6089
+        },
+        {
+          "text": "I've got my sooner",
+          "ok": true,
+          "pos": 6491
+        }
+      ],
+      "words": 89
+    },
+    {
+      "block": "原句11",
+      "no": 11,
+      "segments": [
+        {
+          "text": "One animal, the whole autumn long. And under the hide of it, looking down at me with the moon in her eyes and my lead in",
+          "ok": true,
+          "pos": 6510
+        }
+      ],
+      "words": 36
+    },
+    {
+      "block": "原句12",
+      "no": 12,
+      "segments": [
+        {
+          "text": "There should be horror in me. I feel for it in the little time I have, and it isn't anywhere. What stands in its place I",
+          "ok": true,
+          "pos": 6681
+        }
+      ],
+      "words": 66
+    },
+    {
+      "block": "原句13",
+      "no": 13,
+      "segments": [
+        {
+          "text": "In a ruined byre I made her a promise, and I've kept it the only way it was ever going to be kept. It would never come n",
+          "ok": true,
+          "pos": 7002
+        },
+        {
+          "text": "My arm is still up between us, keeping what it's been trained to keep. I put it down. It's the last thing left in the ni",
+          "ok": true,
+          "pos": 7146
+        }
+      ],
+      "words": 72
+    },
+    {
+      "block": "原句14",
+      "no": 14,
+      "segments": [
+        {
+          "text": "The pain, which was everything, banks itself like a fire raked for the night, and the trade has a plain name for what th",
+          "ok": true,
+          "pos": 7374
+        }
+      ],
+      "words": 61
+    },
+    {
+      "block": "原句15",
+      "no": 15,
+      "segments": [
+        {
+          "text": "Above the two of us the cloud stands torn open, and the stars sit in the tear, hard and near",
+          "ok": true,
+          "pos": 7684
+        },
+        {
+          "text": "Her eyes hold mine. The stars go, the snow after them, the hill after that. The eyes hold",
+          "ok": true,
+          "pos": 7778
+        },
+        {
+          "text": "Then nothing does",
+          "ok": true,
+          "pos": 7869
+        }
+      ],
+      "words": 43
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 87,
+        "关键词": 0,
+        "为什么这样写": 39,
+        "读者视角提示": 32
+      },
+      "cjk_ratio": {
+        "中文理解": 0.82,
+        "关键词": 0.0,
+        "为什么这样写": 0.68,
+        "读者视角提示": 0.6
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 78,
+        "关键词": 0,
+        "为什么这样写": 36,
+        "读者视角提示": 33
+      },
+      "cjk_ratio": {
+        "中文理解": 0.82,
+        "关键词": 0.0,
+        "为什么这样写": 0.52,
+        "读者视角提示": 0.49
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 58,
+        "关键词": 0,
+        "为什么这样写": 39,
+        "读者视角提示": 38
+      },
+      "cjk_ratio": {
+        "中文理解": 0.81,
+        "关键词": 0.0,
+        "为什么这样写": 0.56,
+        "读者视角提示": 0.51
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 130,
+        "关键词": 0,
+        "为什么这样写": 42,
+        "读者视角提示": 33
+      },
+      "cjk_ratio": {
+        "中文理解": 0.87,
+        "关键词": 0.0,
+        "为什么这样写": 0.47,
+        "读者视角提示": 0.49
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 60,
+        "关键词": 0,
+        "为什么这样写": 38,
+        "读者视角提示": 32
+      },
+      "cjk_ratio": {
+        "中文理解": 0.83,
+        "关键词": 0.0,
+        "为什么这样写": 0.42,
+        "读者视角提示": 0.48
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 89,
+        "关键词": 0,
+        "为什么这样写": 42,
+        "读者视角提示": 36
+      },
+      "cjk_ratio": {
+        "中文理解": 0.86,
+        "关键词": 0.0,
+        "为什么这样写": 0.35,
+        "读者视角提示": 0.53
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 95,
+        "关键词": 0,
+        "为什么这样写": 46,
+        "读者视角提示": 36
+      },
+      "cjk_ratio": {
+        "中文理解": 0.85,
+        "关键词": 0.0,
+        "为什么这样写": 0.47,
+        "读者视角提示": 0.46
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 57,
+        "关键词": 0,
+        "为什么这样写": 31,
+        "读者视角提示": 38
+      },
+      "cjk_ratio": {
+        "中文理解": 0.86,
+        "关键词": 0.0,
+        "为什么这样写": 0.26,
+        "读者视角提示": 0.55
+      }
+    },
+    {
+      "block": "原句9",
+      "cjk": {
+        "中文理解": 92,
+        "关键词": 0,
+        "为什么这样写": 52,
+        "读者视角提示": 29
+      },
+      "cjk_ratio": {
+        "中文理解": 0.83,
+        "关键词": 0.0,
+        "为什么这样写": 0.5,
+        "读者视角提示": 0.35
+      }
+    },
+    {
+      "block": "原句10",
+      "cjk": {
+        "中文理解": 111,
+        "关键词": 0,
+        "为什么这样写": 39,
+        "读者视角提示": 37
+      },
+      "cjk_ratio": {
+        "中文理解": 0.8,
+        "关键词": 0.0,
+        "为什么这样写": 0.36,
+        "读者视角提示": 0.42
+      }
+    },
+    {
+      "block": "原句11",
+      "cjk": {
+        "中文理解": 44,
+        "关键词": 0,
+        "为什么这样写": 34,
+        "读者视角提示": 42
+      },
+      "cjk_ratio": {
+        "中文理解": 0.83,
+        "关键词": 0.0,
+        "为什么这样写": 0.35,
+        "读者视角提示": 0.58
+      }
+    },
+    {
+      "block": "原句12",
+      "cjk": {
+        "中文理解": 100,
+        "关键词": 0,
+        "为什么这样写": 48,
+        "读者视角提示": 42
+      },
+      "cjk_ratio": {
+        "中文理解": 0.79,
+        "关键词": 0.0,
+        "为什么这样写": 0.4,
+        "读者视角提示": 0.42
+      }
+    },
+    {
+      "block": "原句13",
+      "cjk": {
+        "中文理解": 102,
+        "关键词": 0,
+        "为什么这样写": 47,
+        "读者视角提示": 46
+      },
+      "cjk_ratio": {
+        "中文理解": 0.86,
+        "关键词": 0.0,
+        "为什么这样写": 0.42,
+        "读者视角提示": 0.6
+      }
+    },
+    {
+      "block": "原句14",
+      "cjk": {
+        "中文理解": 82,
+        "关键词": 0,
+        "为什么这样写": 51,
+        "读者视角提示": 24
+      },
+      "cjk_ratio": {
+        "中文理解": 0.83,
+        "关键词": 0.0,
+        "为什么这样写": 0.55,
+        "读者视角提示": 0.39
+      }
+    },
+    {
+      "block": "原句15",
+      "cjk": {
+        "中文理解": 53,
+        "关键词": 0,
+        "为什么这样写": 53,
+        "读者视角提示": 32
+      },
+      "cjk_ratio": {
+        "中文理解": 0.77,
+        "关键词": 0.0,
+        "为什么这样写": 0.57,
+        "读者视角提示": 0.3
+      }
+    }
+  ],
+  "form": {
+    "h1": "42. Her Eyes",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 15,
+    "block_median": 14.5,
+    "block_range": [
+      5,
+      15
+    ],
+    "profile": "novels",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 15,
+    "quote_long": 1,
+    "segments": 21,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 1602,
+    "block_target": [
+      3,
+      5
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 43 章中位 14、最高 15（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [
+      {
+        "block": "原句4",
+        "words": 110
+      }
+    ],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

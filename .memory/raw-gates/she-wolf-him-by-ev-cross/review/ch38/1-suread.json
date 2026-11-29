@@ -1,0 +1,83 @@
+{
+  "chapter": "ch38",
+  "facts": [
+    {
+      "fact": "天亮前村里高处传来女人的尖叫，中间像被一只手捂住而骤停，随后再度响起且不再停止（野兽袭击开始）。",
+      "anchor": "A woman's voice, up in the village. It cuts off short, as a cry does when a hand claps over it. Then it comes again, and this time it doesn't stop.",
+      "start": 551,
+      "end": 698
+    },
+    {
+      "fact": "天亮后Pascal下令“割断绳子放了他”，本人面色灰败。",
+      "anchor": "\"Cut him loose.\" Pascal. He's grey as the light.",
+      "start": 2280,
+      "end": 2328
+    },
+    {
+      "fact": "Gaspard问“是谁”时，持刀人盯着地面答出死者身份：蹄铁匠。",
+      "anchor": "The man with the knife looks at the ground. \"The farrier.\"",
+      "start": 2709,
+      "end": 2767
+    },
+    {
+      "fact": "野兽足迹沿屋后一路走到Agnès巷口的踩实黏土上便消失不见——那正是他守了整秋的地段。",
+      "anchor": "The sign gives out on the trodden clay where her lane opens, the stretch of ground I've stood over every night since I swore to it, the one piece of this parish that could have trusted me to keep it and took the keeping from me at rope's point.",
+      "start": 5409,
+      "end": 5653
+    },
+    {
+      "fact": "Agnès家的烟囱正冒着烟——她还活着；Gaspard强令自己先看完地面再让这个事实击穿自己。",
+      "anchor": "Her chimney is drawing. I make myself finish the ground before I let that fact go all the way through me.",
+      "start": 5820,
+      "end": 5925
+    },
+    {
+      "fact": "Agnès穿过人群走到他跟前，当着全体教区居民把手按在他小臂的绳痕上，就那样转身面对众人。",
+      "anchor": "She comes the whole way, puts her hand on my forearm above the rope's writing, in front of the parish entire, and turns to face them with it still there.",
+      "start": 7717,
+      "end": 7870
+    },
+    {
+      "fact": "Agnès当众作证：他们带走他的前一晚他一直陪她到近乎天亮，送她到家门口并在巷口守到炉火点亮，并愿意以Margot的坟墓起誓——没有比这更重的誓，她不拿它撒谎。",
+      "anchor": "\"He was with me.\" Her voice is the one she used the first time she stood out of a crowd for me, level, carrying, with nothing in it for the fear to catch hold of. \"The evening before you took him, till close on first light. He saw me to my own door, and stood in the cold at the head of my lane till my fire was lit. If your watcher had kept to her shutter a while longer, she'd have sworn to that too. That's where his nights have gone. To standing guard over this village's sleep while it dreamt up reasons to hang him.\" She lets that sit. Then, quieter, which carries further, \"I'll swear it on Margot's grave. There's no oath that costs me more, and I'm not spending it on a lie.\"",
+      "start": 7940,
+      "end": 8624
+    },
+    {
+      "fact": "Gaspard送她进门，听见她落下门闩，然后在大白天站在巷口，让全教区都看见他选择站在哪里。",
+      "anchor": "I see her through her door. I hear the bar come down, and I stand a while in the daylight where the whole parish can see where I've chosen to stand.",
+      "start": 10584,
+      "end": 10732
+    },
+    {
+      "fact": "人物关系/身份：Agnès为今秋每一位死者净身，村里早已把她的悲恸当作仅剩的最接近神圣之物——她的话因此压住广场。",
+      "anchor": "She has washed every one of this autumn's dead and buried the better half of her own life doing it, and the village long ago decided her grief was the nearest thing to holiness it had left.",
+      "start": 8680,
+      "end": 8869
+    },
+    {
+      "fact": "人物关系：风波平息后，Agnès用只属于他一人的低声叫他回去睡觉（两人已有私密的亲密语气）。",
+      "anchor": "\"Go and sleep,\" she says, low, only mine.",
+      "start": 9774,
+      "end": 9815
+    },
+    {
+      "fact": "数字/日期事实：本章题记标注为圣艾利教区记录，年份1766年。",
+      "anchor": "PARISH RECORD, SAINT-ÉLIE, 1766",
+      "start": 166,
+      "end": 197
+    },
+    {
+      "fact": "数字事实：今秋他已这样俯身验看五次，Bertrand（蹄铁匠）是第六次。",
+      "anchor": "Five times this autumn I've knelt over a morning like this one. Bertrand makes the sixth kneeling, and the trade carries me through it when nothing else offers.",
+      "start": 3652,
+      "end": 3812
+    },
+    {
+      "fact": "数字事实：Bertrand倒下的地方距那口井八步。",
+      "anchor": "Eight paces from where he fell stands the well he'd have walked past a thousand mornings.",
+      "start": 4191,
+      "end": 4280
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "chapter": "ch12",
+  "facts": [
+    {
+      "fact": "猎队出发列队时 Gaspard 下令进山队形：肩并肩排成一线缓行，狗在前带路、过墙之前不许松绳。",
+      "anchor": "\"We go up in a line,\" he's telling them, his voice low and even, carrying anyway, sure of where he stands. \"Shoulder to shoulder and slow, the dogs out front, and the dogs stay leashed till we're past the wall.",
+      "start": 1314,
+      "end": 1524
+    },
+    {
+      "fact": "Agnès 已为死者中的两人洗身、合眼、绑下颌，第三具被村里拦下不让她碰。",
+      "anchor": "I washed two of them, closed their eyes, bound their jaws. The third they kept from me, as they keep a widow from her own.",
+      "start": 513,
+      "end": 635
+    },
+    {
+      "fact": "Gaspard 当众点名 Agnès 加入猎线：兽口下除一人外的死者都由她料理、她比种地的人更懂这片地，并叫她\"跟我走\"。",
+      "anchor": "\"She's laid out all but one of the souls this beast has taken,\" he tells the men. \"She knows this ground better than the lot of you who farm it. Where they grazed, where they walked, where each was found.\" He gives the question back to me. \"You knew the dead. You won't lose your head when the dogs lose theirs. Walk it with me.\"",
+      "start": 3377,
+      "end": 3706
+    },
+    {
+      "fact": "Berthou 家的男人把猎枪抬上肩朝杉树开了火，Gaspard 没来得及拦住。",
+      "anchor": "The Berthou man's fowling piece jerks up to his shoulder. \"There,\" he says, and the shot cracks before Gaspard can reach him.",
+      "start": 7702,
+      "end": 7827
+    },
+    {
+      "fact": "狗受惊窜逃拖得主人歪倒，Agnès 抓住那人的外套、把他和自己一起拽进蕨丛。",
+      "anchor": "I catch the man by his coat before he falls across the other gun coming up and drag him down with me into the bracken.",
+      "start": 7983,
+      "end": 8101
+    },
+    {
+      "fact": "走火之后 Gaspard 命令全队原地不动、未经他发话任何人不得装弹。",
+      "anchor": "\"Hold where you are,\" Gaspard tells us. \"Nobody loads till I say.\"",
+      "start": 8418,
+      "end": 8484
+    },
+    {
+      "fact": "Gaspard 蹲在一具母羊尸骨上翻看多时，起身向全队高声宣布：系\"four or five\"（四五只）狼群所为、已在这片高地活动很久。",
+      "anchor": "Gaspard crouches over the bones a long while, shifts them, reads the earth I can't. When he stands he pitches it loud enough to carry down the line. \"Wolves. A pack, four or five, working this high country a good while now.\"",
+      "start": 9289,
+      "end": 9513
+    },
+    {
+      "fact": "散队时 Gaspard 命令明晨第一次灯光再集结、人人带棍或更好、Vidal 家带\"two big dogs\"（两条大狗）、先吃饱再上山。",
+      "anchor": "\"Same muster at first light,\" Gaspard tells them. \"Every man with a stave or better, and the Vidals bring their two big dogs. Eat before you come up.",
+      "start": 10359,
+      "end": 10508
+    },
+    {
+      "fact": "【关系】猎人进村出自神父 Reynaud 的引荐，他此后一直在酒馆宣扬、话传到了 Agnès 耳中。",
+      "anchor": "He named the hunter to the village. He's been saying it in the tavern since, and it's gone mouth to mouth till it reached even me",
+      "start": 2508,
+      "end": 2637
+    },
+    {
+      "fact": "【关系】猎后 Gaspard 轻握 Agnès 肘上方的手臂，压低声音只对她一人称赞\"你稳住了\"。",
+      "anchor": "his hand comes to my arm. Just above the elbow, light, a stay so brief I have no time to decide what to do with it. \"You held,\" he says, low, for me and not the square.",
+      "start": 10852,
+      "end": 11020
+    },
+    {
+      "fact": "【关系】Agnès 当场承诺明天和后天都来随猎，只要他用得上她。",
+      "anchor": "\"I'll come tomorrow,\" I tell him. \"And the day after. As long as you've a use for me.\"",
+      "start": 11308,
+      "end": 11394
+    },
+    {
+      "fact": "【关系】Thibault 是 Agnès 被许配的未婚夫、死于兽口。",
+      "anchor": "The strange girl who went up the hill after the Beast that killed the man she was promised to.",
+      "start": 11628,
+      "end": 11722
+    },
+    {
+      "fact": "【数字】教堂墙边聚起\"a dozen and more\"（一打还多）的人，带着棍棒和\"two or three\"（两三支）旧猎枪。",
+      "anchor": "They've gathered by the church wall, a dozen and more coming in off the nearer farms, the dogs milling underfoot, staves and two or three old fowling pieces among them.",
+      "start": 1015,
+      "end": 1183
+    },
+    {
+      "fact": "【日期】章首引文：1764 年上卢瓦尔（Haute-Loire）猎手纪事残篇。",
+      "anchor": "— FRAGMENT, HUNTSMAN'S CHRONICLE, HAUTE-LOIRE, 1764",
+      "start": 214,
+      "end": 265
+    }
+  ]
+}

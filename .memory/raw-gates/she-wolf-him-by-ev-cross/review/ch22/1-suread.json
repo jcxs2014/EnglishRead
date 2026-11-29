@@ -1,0 +1,53 @@
+{
+  "chapter": "ch22",
+  "facts": [
+    {
+      "fact": "破晓时分，晨钟没有响。",
+      "anchor": "First light comes and the bell doesn't ring.",
+      "start": 248,
+      "end": 292
+    },
+    {
+      "fact": "雷纳神父躺在自家教堂台阶脚下，脸朝天。",
+      "anchor": "Father Reynaud lies at the foot of his own steps with his face to the sky.",
+      "start": 1711,
+      "end": 1785
+    },
+    {
+      "fact": "数字：教堂门上的爪痕四道一组（four to the set）、开了两趟（set twice），深得能把手指没到第一节，最上一道起点高过加斯帕头顶。",
+      "anchor": "four furrows to the set, set twice, deep enough to sink a finger to the first joint. The topmost begin above the height of my head.",
+      "start": 3480,
+      "end": 3611
+    },
+    {
+      "fact": "帕斯卡（种下条田的年轻人，杀戮祸及亲族后悲恸绷紧了嘴角）低声当众对加斯帕发难：神父曾在台阶上、当着上帝与众人指控过你，如今他躺在那里——说这是巧合啊，你说啊。",
+      "anchor": "\"He accused you.\" Pascal says it, the young one who farms the lower strips, grief gone to a hard set about his mouth since the killing started on his kin. He doesn't say it loud. Low words carry farthest in a quiet like this. \"On those steps. Before God and all of us, he stood up to you. And now he's lying there. Say that's chance. Say it.",
+      "start": 4465,
+      "end": 4806
+    },
+    {
+      "fact": "加斯帕单膝跪进尸体旁的血冰里，把活儿当回答——若是他杀的，他还会跪在残骸里读它吗。",
+      "anchor": "I go down on one knee beside the body instead, in the blood ice, because the work is the only answer I own that's worth a sou. \"If I'd killed him, would I be on my knees in what's left of him, reading it?",
+      "start": 5042,
+      "end": 5246
+    },
+    {
+      "fact": "加斯帕再次停在教堂门抓痕前，从最长一道爪痕深处抠出卡在木纹里的兽毛（粗、长、根黑梢灰白，与夏末他在花岗岩上取下的一模一样），收进皮袋、谁也不告诉。",
+      "anchor": "I stop at the scores once more and work loose what's snagged deep in the longest furrow, caught where the claw split the grain. Hairs, coarse and long, dark at the root and grizzled at the tip. Twins to the one I lifted off the granite above the betrothed man's trail at summer's end, and have carried since like a debt with no name on the holder. They go into my pouch, and I tell no one.",
+      "start": 9608,
+      "end": 9997
+    },
+    {
+      "fact": "人物关系：两夜前（Two nights past）阿涅斯穿过全村黑夜来敲加斯帕的门；今天广场上二十步（twenty strides）的距离比那还远，夹在中间的每个村民都是两人付不起的过路钱。",
+      "anchor": "Two nights past she crossed the whole black village to reach my door. Today twenty strides is farther than all of it, and every villager between us is a toll neither of us can pay.",
+      "start": 13708,
+      "end": 13888
+    },
+    {
+      "fact": "数字/日期：本章引文为致门德（MENDE）副代表的报告，落款 1766 年 10 月（OCTOBER 1766，逐字）。",
+      "anchor": "REPORT TO THE SUBDELEGATE AT MENDE, OCTOBER 1766",
+      "start": 197,
+      "end": 245
+    }
+  ]
+}

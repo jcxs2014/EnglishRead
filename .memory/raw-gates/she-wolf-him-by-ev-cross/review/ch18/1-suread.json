@@ -1,0 +1,65 @@
+{
+  "chapter": "ch18",
+  "facts": [
+    {
+      "fact": "清晨，克罗泽农场派一个男孩跑了近一小时路来叫国王的猎人：农场夜里有人被野兽袭击、但还活着。",
+      "anchor": "They came for me at first light, a boy from the Crouzet farm an hour out, running the whole way.",
+      "start": 371,
+      "end": 467
+    },
+    {
+      "fact": "[数字] 猎人自述来这条山谷后已埋葬三个死者，没有一个到场时还活着，所以活人才值得他赶来。",
+      "anchor": "I've buried three since I came to this valley",
+      "start": 668,
+      "end": 713
+    },
+    {
+      "fact": "幸存雇工高烧中断续说出那东西很大、\"像人一样站起来\"。",
+      "anchor": "Big. Stood up. Stood up like a man, and I thought—",
+      "start": 1986,
+      "end": 2036
+    },
+    {
+      "fact": "猎人查伤后对伤者妻子说：他自己止住了血，自己这一行从没见过这种事，判断他能活。",
+      "anchor": "He's stopped his own bleeding, and I've never seen its like.",
+      "start": 2729,
+      "end": 2789
+    },
+    {
+      "fact": "猎人嘱咐伤者的妻弟对村民统一口径只说\"是狼\"——那是能让人安睡的答案。",
+      "anchor": "Tell them a wolf. That's the answer that keeps them sleeping.",
+      "start": 3641,
+      "end": 3702
+    },
+    {
+      "fact": "猎人在广场向村民宣布：这是狼群，他保证在大雪封山口之前除掉它。",
+      "anchor": "It's a pack, and I'll have it before the snow shuts the passes.",
+      "start": 8854,
+      "end": 8917
+    },
+    {
+      "fact": "[关系] 雷诺神父当众以祈祷为名讥刺猎人：足迹一次次在同一条林线消失，该问问什么野兽不留足迹——神父与猎人对立。",
+      "anchor": "I only wonder how many trails a King's hunter may lose at one treeline before we ask what manner of beast leaves none.",
+      "start": 10458,
+      "end": 10576
+    },
+    {
+      "fact": "[关系] 阿涅丝站在神父肩后人群尾部注视猎人；猎人对她起欲念（想起井边桶柄上她的冷手指、同行那一小时），只因神父在场而无处安放。",
+      "anchor": "She's there past his shoulder. Agnès, at the back, her shawl drawn close, watching me as she watches everything. After the well and the walk up her lane I'd half expected the sight of her to come warm. It doesn't, not here, not with the priest watching the square. What comes up instead is wanting, plain and ill-timed, the feel of her cold fingers under mine on the bucket handle, the whole quiet hour of that walk, and no place in a morning like this to put any of it.",
+      "start": 11159,
+      "end": 11629
+    },
+    {
+      "fact": "夜里猎人独自上山守猎，反被狼群无声合围；他开枪打倒一头狼，其余闻枪声退开。",
+      "anchor": "I fire. It goes down screaming. The rest break off the shot.",
+      "start": 14133,
+      "end": 14193
+    },
+    {
+      "fact": "[数字] 天亮后中枪的狼被狼群趁黑拖走，猎人心记：十里拉，就这样被拖走了。",
+      "anchor": "Ten livres, hauled away in the dark.",
+      "start": 15620,
+      "end": 15656
+    }
+  ]
+}

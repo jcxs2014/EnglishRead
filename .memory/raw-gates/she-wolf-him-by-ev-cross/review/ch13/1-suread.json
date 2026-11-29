@@ -1,0 +1,101 @@
+{
+  "chapter": "ch13",
+  "facts": [
+    {
+      "fact": "狩猎第二天早上，Gaspard 把 Agnès 排在队伍最前。",
+      "anchor": "So when he sets me at the front of the line on the second morning of the hunt, I keep my hands steady.",
+      "start": 1059,
+      "end": 1161
+    },
+    {
+      "fact": "队伍走偏时 Agnès 低声给 Gaspard 指路：沿墙左行，右边看似牧草的草皮底下是沼泽、曾吞过一只羊。",
+      "anchor": "\"Bear left along the wall,\" I tell him, when the line wavers. \"The bog's to the right, under that grass that looks like grazing. It's taken a sheep before.\"",
+      "start": 1551,
+      "end": 1707
+    },
+    {
+      "fact": "Agnès 向 Gaspard 提议去查栗树坡下、通向溪流处的旧羊圈。",
+      "anchor": "\"There's a fold under the chestnuts,\" I tell him. \"Where the slope drops to the stream. The flocks watered there in summer.",
+      "start": 2424,
+      "end": 2547
+    },
+    {
+      "fact": "Gaspard 打量她片刻便一言不发率队转向羊圈，众人跟随。",
+      "anchor": "He considers me a moment, then turns us down toward it without a word, and the men follow.",
+      "start": 2708,
+      "end": 2798
+    },
+    {
+      "fact": "【关系】队里的年轻人 Pascal 没把声音压到足够低、质问\"她怎么知道的\"，他曾在山下谷地失去一个表亲。",
+      "anchor": "\"How'd she know,\" one of them says, not quite low enough. Young Pascal, wiry and weather-raw, who farms the lower strips and lost a cousin in the valleys below",
+      "start": 3048,
+      "end": 3207
+    },
+    {
+      "fact": "Gaspard 抬头用平直的灰眼盯住 Pascal，直到那人低头去看骨头。",
+      "anchor": "Gaspard lifts his head and holds Pascal in a flat grey stare until the man studies the bones instead. Then he goes back to them.",
+      "start": 3562,
+      "end": 3690
+    },
+    {
+      "fact": "Agnès 回到父亲的家，发现他死在椅子上。",
+      "anchor": "Then I come to my father's house, and he's dead in his chair.",
+      "start": 5566,
+      "end": 5627
+    },
+    {
+      "fact": "Agnès 亲手合上父亲双眼，出门到巷里找邻居报丧、托她去请神父。",
+      "anchor": "I close his eyes the way I've closed so many, two fingers, gentle, practised. I do for my father what the village pays me to do for its strangers. I go out into the lane and find a neighbour and say the words.",
+      "start": 7092,
+      "end": 7301
+    },
+    {
+      "fact": "【数字】父亲于\"two mornings on\"（两天后）葬在母亲旁边，Reynaud 读祷文、目光\"twice\"（两次）越过墓穴落在 Agnès 身上。",
+      "anchor": "They bury him beside my mother two mornings on, in the cold, with Reynaud reading the words over him in his flat dry voice and his eyes finding me twice across the open grave.",
+      "start": 8130,
+      "end": 8305
+    },
+    {
+      "fact": "【关系】Berthe 卷起袖子主动来帮忙料理遗体，说不该让 Agnès 一个人做。",
+      "anchor": "\"I'll help you with him,\" Berthe says, her sleeves already rolled to the wrist. \"It's not right you do him alone.\"",
+      "start": 7630,
+      "end": 7744
+    },
+    {
+      "fact": "【关系】Agnès 不问自来，每晚去 Gaspard 住处外墙的长凳上陪他擦枪；他不赶她走，这就是两人全部的默契。",
+      "anchor": "I don't ask if I can. I come and sit on the bench against the wall, near enough to be company, far enough to be proper. He doesn't tell me to go, and that's the whole of the arrangement.",
+      "start": 10912,
+      "end": 11098
+    },
+    {
+      "fact": "【关系】Margot 在巷对面驻足却没有走过来，两人只隔巷互举两指致意，把要说的话留给无人偷听的夜里。",
+      "anchor": "She doesn't come over. I lift two fingers to her. She lifts hers back. We leave it there, the both of us, because the lane is full of ears and whatever needs saying can't be said in front of them.",
+      "start": 5271,
+      "end": 5467
+    },
+    {
+      "fact": "【关系】Agnès 对 Gaspard 说：她来是因为\"你问大地知道什么，从来没有人这样问过\"。",
+      "anchor": "\"Because you ask what the ground knows,\" I tell him. \"No one else ever has.\"",
+      "start": 12167,
+      "end": 12243
+    },
+    {
+      "fact": "【数字】Gaspard 自述猎了\"fifteen years\"（十五年），不该丢掉一整群狼的踪迹。",
+      "anchor": "\"I've hunted fifteen years. I don't lose a pack like this.\"",
+      "start": 11617,
+      "end": 11676
+    },
+    {
+      "fact": "【数字】一年三座坟：\"Three graves in a year\"——母亲入土已一年、然后是 Thibault、如今是父亲。",
+      "anchor": "My mother a year in the ground, then Thibault, now him. Three graves in a year",
+      "start": 8356,
+      "end": 8434
+    },
+    {
+      "fact": "【日期】章首引文：1766 年在 Mende 录下的圣埃利（Saint-Élie）无名妇人证词。",
+      "anchor": "— DEPOSITION OF A SAINT-ÉLIE WOMAN, UNNAMED, RECORDED AT MENDE, 1766",
+      "start": 264,
+      "end": 332
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "chapter": "ch29",
+  "facts": [
+    {
+      "fact": "Agnès 整夜睡足：从黄昏一直睡到大天亮，门闩落下、炉火封好，黑夜整夜没有来要求什么。",
+      "anchor": "I slept the night whole. Dusk to broad light, the bar down, the fire damped, and the dark asked nothing of me clear through.",
+      "start": 595,
+      "end": 719
+    },
+    {
+      "fact": "井台边 Gaspard 压低声音、只对她一个人说\"结束了\"；她半借半愿地回了同样的话。",
+      "anchor": "\"It's over,\" he says, low, for me.",
+      "start": 3770,
+      "end": 3804
+    },
+    {
+      "fact": "关系：Margot 一见 Agnès，先把掰开的大半块面包塞到她手里，然后才开口说话——给在前、说在后是她一贯的次序。",
+      "anchor": "The bigger half of a broken loaf is in my hand before any greeting, because that's the order Margot does things in, gives first and talks after.",
+      "start": 9433,
+      "end": 9577
+    },
+    {
+      "fact": "Gaspard 端着杯从长桌那边走过来时，Margot 的热络劲头在一词之间消失得干干净净——不是明摆着的冷淡，只剩客套。",
+      "anchor": "The quickness goes out of Margot between one word and the next. Nothing so plain as coldness.",
+      "start": 10589,
+      "end": 10682
+    },
+    {
+      "fact": "Margot 丢下一句\"我还有事要做\"，挎篮转身三步就走，最后从肩上甩回一个平淡的字（\"Good\"）。",
+      "anchor": "\"I've things to do.\" She's turned already, the basket up, three steps gone. The last of it comes back over her shoulder, one flat word.",
+      "start": 11631,
+      "end": 11766
+    },
+    {
+      "fact": "关系·数字：Agnès 与 Margot 相识二十年只吵过两次架，每次架没吵完她就知道缘由——这次却找不到裂缝在哪儿。",
+      "anchor": "Margot and I have quarrelled twice in twenty years, and both times I could have told you the cause before the quarrel finished happening.",
+      "start": 12092,
+      "end": 12229
+    },
+    {
+      "fact": "夜里 Agnès 当着他的面洗浴、不让他回避；Gaspard 用完好的那只手接过布巾替她擦背，暖意顺着脊背缓缓而下。",
+      "anchor": "He takes the cloth in his good hand. The warm of it goes down the length of my spine, slow, with more care than anyone has spent on my back since I was small",
+      "start": 14877,
+      "end": 15034
+    },
+    {
+      "fact": "关系·去向：炉边他说\"我们本可以拥有这样的日子\"，她问\"在什么之后\"，他亲口答出\"我走之后\"——他要离开。",
+      "anchor": "\"After I leave.\"",
+      "start": 16652,
+      "end": 16668
+    }
+  ]
+}

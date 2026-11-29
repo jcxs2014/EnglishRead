@@ -1,0 +1,391 @@
+{
+  "chapter": 40,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/she-wolf-him-by-ev-cross/ch40 marked.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/she-wolf-him-by-ev-cross/text/ch40_39_marked.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "Not witch. Gaspard stamped that word out at an old woman's gate yesterday, and it hasn't the nerve to come back so soon.",
+          "ok": true,
+          "pos": 1600
+        }
+      ],
+      "words": 83
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "Everyone I've buried this year, I buried closer to home than the one before. I've carried that sum half-finished for day",
+          "ok": true,
+          "pos": 2321
+        }
+      ],
+      "words": 51
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "Her hair is down in her face, and she's weeping in that high climbing way, looking for a gap in the ring. A man has her ",
+          "ok": true,
+          "pos": 3900
+        }
+      ],
+      "words": 82
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "That book is the whole village written down in one man's careful hand, every birth, marriage, and grave. Not a soul here",
+          "ok": true,
+          "pos": 5068
+        }
+      ],
+      "words": 81
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "They didn't take her. That's tomorrow's comfort. Today's truth is that for the length of ten heartbeats, men I've known ",
+          "ok": true,
+          "pos": 5946
+        },
+        {
+          "text": "One of these days shame won't be enough to stop it",
+          "ok": true,
+          "pos": 6309
+        }
+      ],
+      "words": 79
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "So we go instead to the ruined byre out past the last garden wall, half its roof down these ten years, and the winter si",
+          "ok": true,
+          "pos": 6669
+        }
+      ],
+      "words": 72
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "And the cruellest part is I can't fault their sum. Thibault. My father. Margot. Now Bertrand. All autumn they've gone fr",
+          "ok": true,
+          "pos": 7784
+        }
+      ],
+      "words": 67
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "I've turned that over more nights than I'll admit to. I've no answer for it, and I've stopped wanting one.\" He takes my ",
+          "ok": true,
+          "pos": 8352
+        }
+      ],
+      "words": 94
+    },
+    {
+      "block": "原句9",
+      "no": 9,
+      "segments": [
+        {
+          "text": "\"Then come back from it\" is all I say. \"Whatever you kill or don't. Come back. I mean it. I've buried everyone else. You",
+          "ok": true,
+          "pos": 9062
+        },
+        {
+          "text": "He doesn't answer the rest of it. I hear the not-answering for what it is, and I've no room to carry it tonight, so I le",
+          "ok": true,
+          "pos": 9260
+        }
+      ],
+      "words": 65
+    },
+    {
+      "block": "原句10",
+      "no": 10,
+      "segments": [
+        {
+          "text": "There's no roof over us but a broken one, no bed but frozen hay. The cold holds us to just this, his mouth, my hands at ",
+          "ok": true,
+          "pos": 9554
+        }
+      ],
+      "words": 87
+    },
+    {
+      "block": "原句11",
+      "no": 11,
+      "segments": [
+        {
+          "text": "There it is, plain, a fear as honest as hunger. I've washed enough of the dead to hold no illusions about what I'd look ",
+          "ok": true,
+          "pos": 10490
+        },
+        {
+          "text": "When death tires of walking beside me, it will not have far to come",
+          "ok": true,
+          "pos": 10881
+        }
+      ],
+      "words": 64
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 112,
+        "关键词": 0,
+        "为什么这样写": 30,
+        "读者视角提示": 35
+      },
+      "cjk_ratio": {
+        "中文理解": 0.79,
+        "关键词": 0.0,
+        "为什么这样写": 0.3,
+        "读者视角提示": 0.45
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 67,
+        "关键词": 0,
+        "为什么这样写": 39,
+        "读者视角提示": 33
+      },
+      "cjk_ratio": {
+        "中文理解": 0.85,
+        "关键词": 0.0,
+        "为什么这样写": 0.46,
+        "读者视角提示": 0.49
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 102,
+        "关键词": 0,
+        "为什么这样写": 46,
+        "读者视角提示": 49
+      },
+      "cjk_ratio": {
+        "中文理解": 0.86,
+        "关键词": 0.0,
+        "为什么这样写": 0.55,
+        "读者视角提示": 0.58
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 123,
+        "关键词": 0,
+        "为什么这样写": 36,
+        "读者视角提示": 38
+      },
+      "cjk_ratio": {
+        "中文理解": 0.81,
+        "关键词": 0.0,
+        "为什么这样写": 0.36,
+        "读者视角提示": 0.37
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 107,
+        "关键词": 0,
+        "为什么这样写": 42,
+        "读者视角提示": 42
+      },
+      "cjk_ratio": {
+        "中文理解": 0.79,
+        "关键词": 0.0,
+        "为什么这样写": 0.51,
+        "读者视角提示": 0.53
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 88,
+        "关键词": 0,
+        "为什么这样写": 34,
+        "读者视角提示": 29
+      },
+      "cjk_ratio": {
+        "中文理解": 0.86,
+        "关键词": 0.0,
+        "为什么这样写": 0.49,
+        "读者视角提示": 0.35
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 87,
+        "关键词": 0,
+        "为什么这样写": 41,
+        "读者视角提示": 38
+      },
+      "cjk_ratio": {
+        "中文理解": 0.67,
+        "关键词": 0.0,
+        "为什么这样写": 0.52,
+        "读者视角提示": 0.39
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 119,
+        "关键词": 0,
+        "为什么这样写": 37,
+        "读者视角提示": 25
+      },
+      "cjk_ratio": {
+        "中文理解": 0.84,
+        "关键词": 0.0,
+        "为什么这样写": 0.39,
+        "读者视角提示": 0.26
+      }
+    },
+    {
+      "block": "原句9",
+      "cjk": {
+        "中文理解": 76,
+        "关键词": 0,
+        "为什么这样写": 46,
+        "读者视角提示": 37
+      },
+      "cjk_ratio": {
+        "中文理解": 0.72,
+        "关键词": 0.0,
+        "为什么这样写": 0.59,
+        "读者视角提示": 0.44
+      }
+    },
+    {
+      "block": "原句10",
+      "cjk": {
+        "中文理解": 133,
+        "关键词": 0,
+        "为什么这样写": 43,
+        "读者视角提示": 45
+      },
+      "cjk_ratio": {
+        "中文理解": 0.86,
+        "关键词": 0.0,
+        "为什么这样写": 0.55,
+        "读者视角提示": 0.56
+      }
+    },
+    {
+      "block": "原句11",
+      "cjk": {
+        "中文理解": 89,
+        "关键词": 0,
+        "为什么这样写": 48,
+        "读者视角提示": 49
+      },
+      "cjk_ratio": {
+        "中文理解": 0.84,
+        "关键词": 0.0,
+        "为什么这样写": 0.41,
+        "读者视角提示": 0.54
+      }
+    }
+  ],
+  "form": {
+    "h1": "40. Marked",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 11,
+    "block_median": 14.5,
+    "block_range": [
+      5,
+      15
+    ],
+    "profile": "novels",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 11,
+    "quote_long": 0,
+    "segments": 14,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 2155,
+    "block_target": [
+      4,
+      7
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 43 章中位 15、最高 15（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

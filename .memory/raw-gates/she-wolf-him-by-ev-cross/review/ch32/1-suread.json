@@ -1,0 +1,53 @@
+{
+  "chapter": "ch32",
+  "facts": [
+    {
+      "fact": "丧钟第四响时加斯帕已穿好靴子，带上弹药袋和那支保持装弹的步枪（数字：第四响）",
+      "anchor": "I'm in my boots by the fourth stroke. Coat, shot-pouch, the rifle I keep loaded.",
+      "start": 647,
+      "end": 727
+    },
+    {
+      "fact": "加斯帕凭那头棕发认出死者是玛戈——\"阿涅斯的玛戈\"（关系：玛戈与阿涅斯）",
+      "anchor": "The hair gives her to me first. Brown, shot through at the crown with the last of the summer, come loose from its knot as it was always coming loose. Margot. Agnès's Margot.",
+      "start": 2229,
+      "end": 2402
+    },
+    {
+      "fact": "加斯帕验看脚印：与入夏以来的是同一个记号——四趾、宽得反常，他已放弃把它安给任何诚实的解释（数字：四趾）",
+      "anchor": "The sign is the sign it has been since summer. Four toes, too broad by half, a stride I've stopped trying to fit to anything honest",
+      "start": 4769,
+      "end": 4900
+    },
+    {
+      "fact": "帕斯卡尔当众逼问加斯帕\"你说过它死了\"\"你站在它下面发过誓\"，加斯帕沉默不答，全广场都听见",
+      "anchor": "\"You said it was dead.\" He doesn't raise it. He sets it down in front of me like the one card that ends a game, and the square goes quiet enough that everyone gets to hear me not answer. \"You stood under it and swore.\"",
+      "start": 6771,
+      "end": 6989
+    },
+    {
+      "fact": "加斯帕自认从第一周起就知道真相，却一直付自己厚酬装作不知（数字：第一周）",
+      "anchor": "A man who has known since the first week, and paid himself handsomely not to.",
+      "start": 5291,
+      "end": 5368
+    },
+    {
+      "fact": "玛戈的遗体被抬下山时，前角由一个至多十四岁的男孩把着——他抬的是自己的妹妹，牙关咬得发抖（数字：至多十四岁；关系：兄妹）",
+      "anchor": "A boy has the front corner of it, fourteen at most, the look of her about his mouth, walking his sister down past the parish with his jaw set so hard it shakes.",
+      "start": 5776,
+      "end": 5936
+    },
+    {
+      "fact": "阿涅斯出现在巷口后，加斯帕朝她迈出两步，又逼自己停住（关系：加斯帕与阿涅斯）",
+      "anchor": "I take two steps toward her. I make myself stop.",
+      "start": 8244,
+      "end": 8292
+    },
+    {
+      "fact": "加斯帕承认：他对外说留下是防雪封路、自称设了守望，其实留下是为了阿涅斯（关系：加斯帕对阿涅斯）",
+      "anchor": "I told the parish the snow was coming on the road. I told myself it was a watch I'd set. It was her.",
+      "start": 9672,
+      "end": 9772
+    }
+  ]
+}

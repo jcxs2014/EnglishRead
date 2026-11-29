@@ -1,0 +1,71 @@
+{
+  "chapter": "ch20",
+  "facts": [
+    {
+      "fact": "雷诺一反常态天一亮就站到教堂台阶下，全身黑袍外加白色法衣，摆明要让往广场去的全村人都看见他堵猎人。",
+      "anchor": "He's come out into the cold ahead of it, planted himself at the foot of the grey stone stair where the lane funnels everyone abroad into the square, dressed in his full black with the surplice over it for an audience that hasn't gathered.",
+      "start": 624,
+      "end": 862
+    },
+    {
+      "fact": "[数字] 雷诺当众清算：猎人来了之后四座坟、第五人被撕裂只剩一口气，野兽又摸到村巷百叶窗——把死数引到猎人身上。",
+      "anchor": "Four graves since you came to us, monsieur, a fifth man torn with only God's mercy holding the breath in him, and now the Beast at a shutter in the village lane, a child a plank's width from its claws.",
+      "start": 2483,
+      "end": 2684
+    },
+    {
+      "fact": "猎人当众回敬：死者死于野兽而非于他；杀到狼他才得一百里拉和名声，狼在走时他一无所得——神父的算术是反的。",
+      "anchor": "The dead are dead by the Beast, Father, not by me. I've put its kind in the ground in the north, in the Vivarais, and I'll put it in the ground here. Ask me what I profit when your wolf's hung on your wall. A hundred livres and my name. Ask me what I profit while it's walking. Nothing. Your arithmetic runs backwards.",
+      "start": 3741,
+      "end": 4059
+    },
+    {
+      "fact": "雷诺当众掏出一小袋祝圣过的铅弹（得自萨盖本堂神父、在祭坛圣体下过了一夜），要猎人拿去上膛。",
+      "anchor": "I had it of the curé at Saugues, who had it blessed at the shrine. Lead, monsieur, only lead, ball and shot, but lead that's lain a night on the altar under the Host.",
+      "start": 4293,
+      "end": 4459
+    },
+    {
+      "fact": "猎人当面拒绝装祝圣弹——这拒绝比他表现出来的更费力气。",
+      "anchor": "\"I'll not load your blessed shot,\" I tell him, level, which costs me more than he'll know.",
+      "start": 5803,
+      "end": 5893
+    },
+    {
+      "fact": "[关系] 拒绝的根由是旧伤：他见过同样的广场、同样的神父举着圣袋，公审一个他归属的人，只因那人给不出祝福能接受的回答。",
+      "anchor": "I've stood in a square like this one, before a priest like this one, watching a soft leather pouch held up just so while a man I belonged to was put to the question because he had no answer the blessing would take.",
+      "start": 5561,
+      "end": 5775
+    },
+    {
+      "fact": "[关系] 猎人点明：眼前这幕与当年他们带走他父亲的那天相同。",
+      "anchor": "The same as the day they took my father.",
+      "start": 11097,
+      "end": 11137
+    },
+    {
+      "fact": "雷诺压低声对众人补上一句\"也许我们该猎的不只是狼\"，把疑心从狼引向猎人。",
+      "anchor": "Perhaps it's not only a wolf we ought to be hunting.",
+      "start": 7267,
+      "end": 7319
+    },
+    {
+      "fact": "猎人下定决心不再慢打：粗着来、现在就来，要把反复留大印的那头亲手挂上教堂墙。",
+      "anchor": "I'll take them rough and I'll take them now, and the big one whose print I keep finding I'll hang on the church wall myself.",
+      "start": 12652,
+      "end": 12776
+    },
+    {
+      "fact": "[数字] 猎人上山找实据：两天的狼粪，混着毛发与骨渣，确凿是狼。",
+      "anchor": "Scat two days old but plain, packed with hair and bone-grit, a wolf's, past mistaking.",
+      "start": 14212,
+      "end": 14298
+    },
+    {
+      "fact": "那只\"老脚印\"再现：四趾宽印大得超过此地他生平所见的任何狼，孤零零出现一次便消失——他仍以\"狼群头狼\"说服自己。",
+      "anchor": "the broad four-toed one too large for any wolf that's walked these hills in my lifetime, set down once at the lip of the run and gone again, alone as it's always alone.",
+      "start": 14943,
+      "end": 15111
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "chapter": "ch02",
+  "facts": [
+    {
+      "fact": "天刚亮，人们把牧羊人的遗体（\"what the dawn left of him\"）抬下山，安放进教堂。",
+      "anchor": "They bring the shepherd down at first light, what the dawn left of him, and lay him in the church",
+      "start": 204,
+      "end": 301
+    },
+    {
+      "fact": "入殓（laying-out）本是\"我\"和两位老妇（其一叫 Berthe）的活，Margot 另有父亲的家要照看。",
+      "anchor": "The laying-out belongs to me and the two old ones, Berthe and the other whose name I can never hold in my head, and Margot has her father's house to mind.",
+      "start": 1004,
+      "end": 1158
+    },
+    {
+      "fact": "【关系】Margot 本不必来，却仍陪\"我\"一起来做入殓（她总是来）。",
+      "anchor": "Margot comes with me. She doesn't have to.",
+      "start": 961,
+      "end": 1003
+    },
+    {
+      "fact": "Margot 提出分工：她合死者的眼睛，\"我\"托住下巴。",
+      "anchor": "\"Give me the eyes,\" she says, soft, under the sound of the bell. \"You take the jaw.\"",
+      "start": 3375,
+      "end": 3459
+    },
+    {
+      "fact": "【关系】死者名叫 Étienne；他曾在节庆上送过年幼的 Margot 一条红丝带。",
+      "anchor": "Étienne. He gave me a ribbon once, at the fête, when I was small. A red one.",
+      "start": 3531,
+      "end": 3607
+    },
+    {
+      "fact": "【关系】死去的牧羊人留有妻子，她在教堂外恸哭。",
+      "anchor": "Outside, the shepherd's wife is keening, that high thin sound a woman makes",
+      "start": 4530,
+      "end": 4605
+    },
+    {
+      "fact": "【数字】遗孀说：\"Forty winters he had that flock\"——他看管那群羊四十年。",
+      "anchor": "\"Forty winters he had that flock,\"",
+      "start": 4691,
+      "end": 4725
+    },
+    {
+      "fact": "【关系/日期】Thibault 已与\"我\"定亲：Reynaud 两周前祝福了这桩婚事，礼拜日张贴结婚预告，产羔季后举行婚礼。",
+      "anchor": "Reynaud blessed it a fortnight past. The banns go up Sunday. After the lambing there'll be a wedding",
+      "start": 8863,
+      "end": 8963
+    }
+  ]
+}
