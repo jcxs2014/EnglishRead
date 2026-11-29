@@ -32,35 +32,59 @@ modified: "2026-11-28"
 **为什么这样写**：禁令先切断过去的操控方式，“body or my emotions”把知情权覆盖到生理与心理两层；“All of them”则拒绝选择性坦白。
 **读者视角提示**：她要的不是一句“我爱你”，而是可审计的影响清单。
 
-> **原句 4:** "“But I can choose to accept it,” I say. “I can choose, right now, to accept the mark and the bond and the man who put them there. And I’m choosing that."
+> **原句 4:** "“Viktor.” My voice tightens on the name. “I’m not ready to deal with Viktor. … But I need to know that you’ve dealt with him. That he can’t make decisions about who lives and dies in your territory without your knowledge. That what happened to my father can’t happen to anyone else.” … “It’s done. His authority is over. Completely.” … “The mark. The bite. You took that choice away from me and I can never get it back. The bond is permanent, the mark is permanent, the changes to my body are permanent. I can’t undo what you did.”"
+**中文理解**：Sophia 说自己还没准备好处理 Viktor，也许永远不会；但必须确认 Dominic 已处理他，他不能在她不知情时决定领地生死，父亲的遭遇不能重演。Dominic 回答权力已彻底终结。她又说明印记、咬痕与身体改变都永久，被夺走的选择再也无法收回。
+**关键词**：dealt with him / His authority is over / took that choice away / can’t undo
+**为什么这样写**：把父亲之死转成制度性条件而非私人复仇；“permanent”三次重复拒绝美化不可逆，为下一段主动接受建立诚实前提。
+**读者视角提示**：她先确认危险被解除、损失不可撤销，才谈自己的选择。
+
+> **原句 5:** "“But I can choose to accept it,” I say. “I can choose, right now, to accept the mark and the bond and the man who put them there. And I’m choosing that."
 **中文理解**：Sophia 说，她可以选择接受已经发生的事；她可以在此刻接受印记、纽带与留下印记的人，而她选择接受。
 **关键词**：choose to accept / right now / mark and the bond / choosing that
 **为什么这样写**：连续“choose”把不可逆改写成可选择，时间词“right now”则强调这是当下决定而非命中注定；“accept”不等于赞同过去，只等于决定如何继续。
 **读者视角提示**：她不是忘记被夺走的选择，而是用新的选择覆盖未来的空白。
 
-> **原句 5:** "I feel his jaw under my palms, the fine grain of stubble, the heat of his skin. … “I’m choosing this,” I say. “Don’t ever take that away from me again.”"
-**中文理解**：Sophia 手掌感到 Dominic 的下颌、细密胡茬与皮肤热度。她说，这是她的选择，并要他永远不要再把这份选择夺走。
+> **原句 6:** "I feel his jaw under my palms, the fine grain of stubble, the heat of his skin. … “I’m choosing this,” I say. “Don’t ever take that away from me again.” … His eyes hold mine. “Never.” … This kiss is mine. … This kiss is deliberate, controlled, paced exactly as I want it, because this time I’m the one setting the terms."
+**中文理解**：Sophia 手掌感到 Dominic 的下颌、胡茬与热度；她说这是她的选择，要求他永不再夺走，他回答“Never”。随后她主动亲吻：这次亲吻由她设定节奏，是审慎、受控、完全按她的条件进行。
 **关键词**：jaw / stubble / choosing this / take that away
 **为什么这样写**：触觉细节让选择落在真实身体上，省略号连接感受与宣言；“take that away”把未来忠诚写成对选择权的持续保护。
 **读者视角提示**：她要 Dominic 记住的不是她答应了，而是她始终保有答应与否的权力。
 
-> **原句 6:** "His eyes flare gold. His jaw clenches. Every muscle in his body goes taut with the effort of not moving, not taking, not flipping me onto my back and doing what the wolf demands."
-**中文理解**：Dominic 眼中金色闪起，下颌紧咬，每块肌肉都绷紧，努力做到不主动、不夺取、不把 Sophia 翻到身下，只服从狼原本的要求。
+> **原句 7:** "“Bedroom,” I say against his mouth. … “I was just kidnapped and rescued and I’m standing in our apartment and I want my mate to take me to bed. Is that a problem?” … “Lie down,” I tell him. … He lies down on the bed. … eyes gold and fixed on mine. … “Not yet,” I say. “My terms.” … His eyes flare gold. His jaw clenches. Every muscle in his body goes taut with the effort of not moving, not taking, not flipping me onto my back and doing what the wolf demands."
+**中文理解**：Sophia 主动要去卧室，并说刚被绑架获救后，她想让伴侣带自己上床。她让 Dominic 躺下、他平躺双手放在身侧、金色眼睛盯着她；她按住手腕说“Not yet / My terms”。他眼中金色闪起，下颌紧咬，每块肌肉都绷紧，努力不主动、不夺取、不把她翻到身下，只服从狼的要求。
 **关键词**：eyes flare gold / jaw clenches / every muscle / not taking
 **为什么这样写**：三个身体短句把自制写成可见痛苦，“not moving, not taking, not flipping”以否定清单列出他主动放弃的权力；狼的需求越强，让步越真实。
 **读者视角提示**：alpha 的克制不再只是放她走，而是在最亲密的时候也接受她设定边界。
 
-> **原句 7:** "What’s different is me. For the first time since his teeth broke my skin, I’m not experiencing the bond as something that happened to me. … I’m choosing to belong inside it."
+> **原句 8:** "“Please. Anything. Everything. Whatever you want.” … “Mine,” I say. … I sink down onto him. Slowly, inch by inch, taking him deep, and the fullness of him inside me after days of separation is so overwhelming that my head drops back and a sound tears out of me that echoes off the bedroom walls."
+**中文理解**：Dominic 说她要什么都可以；Sophia 说“Mine”，随后缓慢、一寸一寸地与他结合，数日分离后的充盈感强烈到让她仰头发声。
+**关键词**：Anything. Everything. / Mine / Slowly, inch by inch / fullness
+**为什么这样写**：她夺回曾经被 Dominic 使用的所属语言，把它转成自己的主动宣言；节奏词强调这次主导权在 Sophia，而非狼。
+**读者视角提示**：同一个词从占有命令变成自主选择，标志权力结构被改写。
+
+> **原句 9:** "What’s different is me. For the first time since his teeth broke my skin, I’m not experiencing the bond as something that happened to me. … I’m choosing to belong inside it."
 **中文理解**：改变的是 Sophia 自己。自 Dominic 咬破她皮肤以来，她第一次不再把纽带体验为发生在她身上的事；她选择身处其中。
 **关键词**：What’s different is me / happened to me / choosing to belong
 **为什么这样写**：主语从“bond”转成“me”，标志被动体验转成主动身份；“happened to me”与“choosing to belong”构成过去与未来的分界。
 **读者视角提示**：她没有摆脱纽带，而是夺回了对纽带意义的主导权。
 
-> **原句 8:** "He saw the Voronovs clearly and stayed for fifteen years anyway. Not because they were good. Because people can be dangerous and loyal, violent and protective, wrong and still worth loving."
+> **原句 10:** "“I’m going to need a complete inventory,” I murmur against his temple. “Of the wolf stuff. Documented. Organized. I want temperature ranges, healing rates, sensory capabilities, shifting parameters, and a full explanation of the bond mechanics. In writing.” … “You want a technical manual.” … “I want data. I’m a financial analyst. We don’t operate on faith.” … “With citations.”"
+**中文理解**：Sophia 要求一份完整清单：体温范围、愈合速度、感官能力、变形参数与纽带机制，而且必须书面、整理好。Dominic 说她要的是技术手册，她回答自己是金融分析师，不靠信念运作，并要求附引用。
+**关键词**：complete inventory / temperature ranges / technical manual / With citations
+**为什么这样写**：幽默的技术化语言把超自然事实纳入她熟悉的分析体系；“With citations”把知情权变成可核查的文件责任。
+**读者视角提示**：她没有停止调查，只是把调查对象从隐瞒的男人改成透明提供的资料。
+
+> **原句 11:** "He saw the Voronovs clearly and stayed for fifteen years anyway. Not because they were good. Because people can be dangerous and loyal, violent and protective, wrong and still worth loving."
 **中文理解**：Marco 看清 Voronov 家族后仍留下十五年，不是因为他们好，而是因为人可以同时危险与忠诚、暴力与保护、错误却仍值得爱。
 **关键词**：saw the Voronovs clearly / stayed / dangerous and loyal / worth loving
 **为什么这样写**：句子拒绝简单善恶划分，把父亲的选择从愚蠢或盲从改写为清醒承担；“wrong and still worth loving”也为 Sophia 自己的选择提供伦理先例。
 **读者视角提示**：她不是重复父亲的命运，而是继承他“看清后仍自己决定”的方法。
+
+> **原句 12:** "For the first time since I came to Chicago, I’m not investigating anything. … I’m just here. In the arms of a wolf who loves me. In a city that belongs to his pack. In a life I chose with open eyes. … Dominic is more than one thing. So am I. … And this choice is mine."
+**中文理解**：Sophia 说自己来到芝加哥后第一次不再调查、解码、绘制结构或建立针对恋人的案卷；她只是在爱她的狼怀里、在他的 pack 的城市里、在自己睁眼选择的人生里。Dominic 不止一种东西，她也是，而这个选择属于她。
+**关键词**：not investigating / open eyes / more than one thing / this choice is mine
+**为什么这样写**：调查语言的消失标志冲突从侦查转为生活；“this choice is mine”以所属句收束全书，把爱与自由并置为同一决定。
+**读者视角提示**：她没有获得无风险的生活，而是获得在知情后仍由自己定义的生活。
 
 ## 本章词汇
 
