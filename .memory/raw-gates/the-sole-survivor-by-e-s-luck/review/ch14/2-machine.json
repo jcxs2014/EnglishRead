@@ -1,0 +1,499 @@
+{
+  "chapter": 14,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/the-sole-survivor-by-e-s-luck/ch14 the belly of the beast.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/the-sole-survivor-by-e-s-luck/text/ch14_14_claire.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "I thought about the White Room and the electric rods and Julius",
+          "ok": true,
+          "pos": 1221
+        },
+        {
+          "text": "We weren’t out of the woods yet, and telling him now would just upset him when we both needed to be thinking about how t",
+          "ok": true,
+          "pos": 1429
+        }
+      ],
+      "words": 42
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "I’d been stuck for weeks with people who at best tolerated me, at worst tortured and imprisoned me. Being with him again",
+          "ok": true,
+          "pos": 621
+        }
+      ],
+      "words": 35
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "“What about my tracker? Aren’t they going to know—” “They can hack them here,” John cut in, stroking my cheek",
+          "ok": true,
+          "pos": 1717
+        },
+        {
+          "text": "“Once we leave, they won’t be able to see you anymore.”",
+          "ok": true,
+          "pos": 1845
+        }
+      ],
+      "words": 32
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "“They were dressed like us,” John said, at attention now. “And I saw them firing on the Delta soldiers before they went ",
+          "ok": true,
+          "pos": 5975
+        }
+      ],
+      "words": 30
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "John sat in the chair and pulled me onto his lap, with my back facing Gizzi. His arms tightened around me protectively a",
+          "ok": true,
+          "pos": 9346
+        }
+      ],
+      "words": 36
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "Kimmy looked inside my left ear with her light and declared what I already knew: my eardrum had ruptured. Thankfully, my",
+          "ok": true,
+          "pos": 2654
+        }
+      ],
+      "words": 55
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "However, there is a way to earn a temporary stay of execution for your doomed cause. Return the Sole Survivor to us, and",
+          "ok": true,
+          "pos": 12123
+        }
+      ],
+      "words": 38
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "“The Order turning up was an unexpected surprise that helped us by taking out a bunch of the Delta military before we ev",
+          "ok": true,
+          "pos": 4487
+        },
+        {
+          "text": "the civilian death toll is predicted to be high, and that’s never a good day for us.”",
+          "ok": true,
+          "pos": 4717
+        }
+      ],
+      "words": 58
+    },
+    {
+      "block": "原句9",
+      "no": 9,
+      "segments": [
+        {
+          "text": "I squirmed, managing to get a hand around the long needle. I braced myself before yanking it out. My stomach roiled with",
+          "ok": true,
+          "pos": 12805
+        }
+      ],
+      "words": 33
+    },
+    {
+      "block": "原句10",
+      "no": 10,
+      "segments": [
+        {
+          "text": "You have half an hour.” I jolted again, making a move to stand, but Gizzi put a firm hand on my shoulder to keep me seat",
+          "ok": true,
+          "pos": 12323
+        }
+      ],
+      "words": 38
+    },
+    {
+      "block": "原句11",
+      "no": 11,
+      "segments": [
+        {
+          "text": "I’m going back because I need to protect you. I’m going to knock down the house of cards that holds this place up. And w",
+          "ok": true,
+          "pos": 16599
+        }
+      ],
+      "words": 31
+    },
+    {
+      "block": "原句12",
+      "no": 12,
+      "segments": [
+        {
+          "text": "His amber eyes were misty, but he answered steadily, “I’ve never had anything but hope for you, from the moment we met.”",
+          "ok": true,
+          "pos": 17414
+        }
+      ],
+      "words": 37
+    },
+    {
+      "block": "原句13",
+      "no": 13,
+      "segments": [
+        {
+          "text": "“But I meant what I said: I want to bring down Julius. If I can convince them you kidnapped me, we can use it to our adv",
+          "ok": true,
+          "pos": 18125
+        }
+      ],
+      "words": 36
+    },
+    {
+      "block": "原句14",
+      "no": 14,
+      "segments": [
+        {
+          "text": "“I l—” I began, but John put a finger to my lips. “Don’t say you love me,” he said with aching softness. “I won’t be abl",
+          "ok": true,
+          "pos": 19898
+        }
+      ],
+      "words": 30
+    },
+    {
+      "block": "原句15",
+      "no": 15,
+      "segments": [
+        {
+          "text": "We were out of time. “I’ll be waiting for you,” I whispered instead, and with a last, quick peck, I departed the White R",
+          "ok": true,
+          "pos": 20168
+        }
+      ],
+      "words": 34
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 37,
+        "关键词": 0,
+        "为什么这样写": 41,
+        "读者视角提示": 18
+      },
+      "cjk_ratio": {
+        "中文理解": 0.69,
+        "关键词": 0.0,
+        "为什么这样写": 0.93,
+        "读者视角提示": 0.95
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 40,
+        "关键词": 0,
+        "为什么这样写": 39,
+        "读者视角提示": 26
+      },
+      "cjk_ratio": {
+        "中文理解": 0.83,
+        "关键词": 0.0,
+        "为什么这样写": 0.37,
+        "读者视角提示": 0.81
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 31,
+        "关键词": 0,
+        "为什么这样写": 45,
+        "读者视角提示": 28
+      },
+      "cjk_ratio": {
+        "中文理解": 0.63,
+        "关键词": 0.0,
+        "为什么这样写": 0.76,
+        "读者视角提示": 0.8
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 30,
+        "关键词": 0,
+        "为什么这样写": 40,
+        "读者视角提示": 27
+      },
+      "cjk_ratio": {
+        "中文理解": 0.56,
+        "关键词": 0.0,
+        "为什么这样写": 0.82,
+        "读者视角提示": 0.87
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 23,
+        "关键词": 0,
+        "为什么这样写": 39,
+        "读者视角提示": 27
+      },
+      "cjk_ratio": {
+        "中文理解": 0.49,
+        "关键词": 0.0,
+        "为什么这样写": 0.61,
+        "读者视角提示": 0.9
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 34,
+        "关键词": 0,
+        "为什么这样写": 45,
+        "读者视角提示": 15
+      },
+      "cjk_ratio": {
+        "中文理解": 0.68,
+        "关键词": 0.0,
+        "为什么这样写": 0.92,
+        "读者视角提示": 0.94
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 28,
+        "关键词": 0,
+        "为什么这样写": 45,
+        "读者视角提示": 14
+      },
+      "cjk_ratio": {
+        "中文理解": 0.55,
+        "关键词": 0.0,
+        "为什么这样写": 0.94,
+        "读者视角提示": 0.32
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 30,
+        "关键词": 0,
+        "为什么这样写": 41,
+        "读者视角提示": 16
+      },
+      "cjk_ratio": {
+        "中文理解": 0.61,
+        "关键词": 0.0,
+        "为什么这样写": 0.89,
+        "读者视角提示": 0.94
+      }
+    },
+    {
+      "block": "原句9",
+      "cjk": {
+        "中文理解": 27,
+        "关键词": 0,
+        "为什么这样写": 47,
+        "读者视角提示": 22
+      },
+      "cjk_ratio": {
+        "中文理解": 0.84,
+        "关键词": 0.0,
+        "为什么这样写": 0.72,
+        "读者视角提示": 0.81
+      }
+    },
+    {
+      "block": "原句10",
+      "cjk": {
+        "中文理解": 22,
+        "关键词": 0,
+        "为什么这样写": 40,
+        "读者视角提示": 17
+      },
+      "cjk_ratio": {
+        "中文理解": 0.51,
+        "关键词": 0.0,
+        "为什么这样写": 0.82,
+        "读者视角提示": 0.71
+      }
+    },
+    {
+      "block": "原句11",
+      "cjk": {
+        "中文理解": 42,
+        "关键词": 0,
+        "为什么这样写": 42,
+        "读者视角提示": 29
+      },
+      "cjk_ratio": {
+        "中文理解": 0.68,
+        "关键词": 0.0,
+        "为什么这样写": 0.59,
+        "读者视角提示": 0.66
+      }
+    },
+    {
+      "block": "原句12",
+      "cjk": {
+        "中文理解": 42,
+        "关键词": 0,
+        "为什么这样写": 40,
+        "读者视角提示": 33
+      },
+      "cjk_ratio": {
+        "中文理解": 0.82,
+        "关键词": 0.0,
+        "为什么这样写": 0.57,
+        "读者视角提示": 0.89
+      }
+    },
+    {
+      "block": "原句13",
+      "cjk": {
+        "中文理解": 51,
+        "关键词": 0,
+        "为什么这样写": 61,
+        "读者视角提示": 21
+      },
+      "cjk_ratio": {
+        "中文理解": 0.8,
+        "关键词": 0.0,
+        "为什么这样写": 0.76,
+        "读者视角提示": 0.66
+      }
+    },
+    {
+      "block": "原句14",
+      "cjk": {
+        "中文理解": 23,
+        "关键词": 0,
+        "为什么这样写": 30,
+        "读者视角提示": 32
+      },
+      "cjk_ratio": {
+        "中文理解": 0.66,
+        "关键词": 0.0,
+        "为什么这样写": 0.59,
+        "读者视角提示": 0.89
+      }
+    },
+    {
+      "block": "原句15",
+      "cjk": {
+        "中文理解": 33,
+        "关键词": 0,
+        "为什么这样写": 21,
+        "读者视角提示": 18
+      },
+      "cjk_ratio": {
+        "中文理解": 0.8,
+        "关键词": 0.0,
+        "为什么这样写": 0.3,
+        "读者视角提示": 0.38
+      }
+    }
+  ],
+  "form": {
+    "h1": "14. Chapter 14",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 15,
+    "block_median": 11,
+    "block_range": [
+      7,
+      15
+    ],
+    "profile": "novels",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 15,
+    "quote_long": 0,
+    "segments": 18,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 3831,
+    "block_target": [
+      7,
+      12
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 38 章中位 11、最高 15（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

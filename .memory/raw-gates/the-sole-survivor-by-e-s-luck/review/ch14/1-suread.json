@@ -1,0 +1,53 @@
+{
+  "chapter": "ch14",
+  "facts": [
+    {
+      "fact": "Claire 想到 White Room、电击棒和 Julius 带来的伤害，但因不愿让 John 苦恼、且两人还需设法回家，她暂时隐瞒。",
+      "anchor": "I thought about the White Room and the electric rods and Julius. But I saw the distress in my husband’s eyes at the thought of harm coming to me, and I knew it’d do no good in this moment to tell him about it. We weren’t out of the woods yet, and telling him now would just upset him when we both needed to be thinking about how to get home from here.",
+      "start": 1258,
+      "end": 1609
+    },
+    {
+      "fact": "John 告诉 Claire，这里的人能侵入并禁用她的追踪器，他们离开后，对方将无法再看见她。",
+      "anchor": "“They can hack them here,” John cut in, stroking my cheek. “They’ll disable yours. Once we leave, they won’t be able to see you anymore.”",
+      "start": 1816,
+      "end": 1953
+    },
+    {
+      "fact": "Kimmy 检查后确认 Claire 左耳鼓膜破裂，另一只耳完好；她说破裂的鼓膜会在几周内自行愈合，只需保持清洁、避免感染。",
+      "anchor": "Kimmy looked inside my left ear with her light and declared what I already knew: my eardrum had ruptured. Thankfully, my other ear was intact and had mostly stopped ringing. She said the ruptured eardrum would heal on its own within a few weeks; I’d just have to keep it clean and free of infection.",
+      "start": 2749,
+      "end": 3048
+    },
+    {
+      "fact": "Ayanna 说 Order 意外出现并先除掉大批 Delta 军人，使己方当天只损失两人，但平民死亡人数预计很高。",
+      "anchor": "“The Order turning up was an unexpected surprise that helped us by taking out a bunch of the Delta military before we even started shooting. Unintentional on their part, I’m sure, but it meant we only lost a couple today. That said…the civilian death toll is predicted to be high, and that’s never a good day for us.”",
+      "start": 4644,
+      "end": 4961
+    },
+    {
+      "fact": "John 向 Ayanna 说明，追兵穿着与他们相同的服装，并且在追 Claire 前先向 Delta 士兵开火。",
+      "anchor": "“They were dressed like us,” John said, at attention now. “And I saw them firing on the Delta soldiers before they went after Claire.”",
+      "start": 6180,
+      "end": 6314
+    },
+    {
+      "fact": "Claire 抓住长针并自行拔出，过程中没有疼痛，但产生了恶心想吐的感觉。",
+      "anchor": "I squirmed, managing to get a hand around the long needle. I braced myself before yanking it out. My stomach roiled with queasiness at the sensation, but there was still no pain, thankfully.",
+      "start": 13211,
+      "end": 13401
+    },
+    {
+      "fact": "最后通牒要求交回 Sole Survivor，否则将不放过任何男人、女人或孩子，期限为半小时。",
+      "anchor": "Return the Sole Survivor to us, and we will leave you unharmed. Resist, and we will spare no man, woman, or child. You have half an hour.”",
+      "start": 12588,
+      "end": 12726
+    },
+    {
+      "fact": "Claire 向 John 说明，她回去不是为了永远留下，而是为了保护他，并誓言击垮支撑那个地方的“纸牌屋”。",
+      "anchor": "“I’m not going back so that I can stay forever. I’m going back because I need to protect you. I’m going to knock down the house of cards that holds this place up.",
+      "start": 17091,
+      "end": 17253
+    }
+  ]
+}
