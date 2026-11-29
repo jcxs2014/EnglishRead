@@ -1,0 +1,55 @@
+{
+ "book": "the-sole-survivor-by-e-s-luck",
+ "chapter": "ch06",
+ "text": "notes/books/novels/the-sole-survivor-by-e-s-luck/text/ch06_6_john.txt",
+ "facts": [
+  {
+   "fact": "巡逻队口令：白玫瑰一律格杀勿论（与荒原人同），认臂膀收尸领赏；Ayanna Taylor 一经发现就地拘押——命令直接来自 the Sire。",
+   "anchor": "If anyone spots Ayanna Taylor, she is to be taken into custody.",
+   "start": 1588,
+   "end": 1651
+  },
+  {
+   "fact": "年轻士兵迟疑「他们以前都是我们的人」，被冷冷打断：They made their bed——上级冷血、底层尚有愧意，队伍心态分层。",
+   "anchor": "His head jerked back suddenly, and he collapsed onto the forest floor.",
+   "start": 5732,
+   "end": 5802
+  },
+  {
+   "fact": "John 狙击揪住少女马尾的士兵（正中头部），再毙一人，白玫瑰反败为胜——他第一次为陌生人开枪。",
+   "anchor": "I’m Ayanna Taylor,” she finally said, taking a cautious step toward me. “I’m the leader of the White Rose Militia.",
+   "start": 9034,
+   "end": 9148
+  },
+  {
+   "fact": "Ayanna Taylor 自我介绍：白玫瑰民兵领袖，主动招揽神枪手——救援变成了双向选择。",
+   "anchor": "We used to be part of the Delta military—most of us, anyway.",
+   "start": 10007,
+   "end": 10067
+  },
+  {
+   "fact": "民兵前史：多为前 Delta 军人；Sire 接管并处决异见者后脱离军方另立山头，行动目标就是推翻政权。",
+   "anchor": "We execute controlled bombings and sabotage whatever we can,",
+   "start": 10978,
+   "end": 11038
+  },
+  {
+   "fact": "白玫瑰据守仓库区，实施控制爆破与破坏——ch02 John 看到的爆炸即出自他们；Ayanna 承认自己也是走投无路。",
+   "anchor": "After all this time, she’s a real fucking person?",
+   "start": 18934,
+   "end": 18983
+  },
+  {
+   "fact": "John 交底：妻子两周前蜜月期被 Delta 掳走；Gizzi 爆粗「她是真人？」——对方一直以为 Sole Survivor 是纯虚构。",
+   "anchor": "she wore a long, flowing gown that I knew for a fact she didn’t own.",
+   "start": 19936,
+   "end": 20004
+  },
+  {
+   "fact": "指挥帐篷里放出「Claire」的宣传照：红色高盘发、飘逸长裙、讲台与如看神迹的人群——John 一眼认定照片是她本人、笑容却不是她的。",
+   "anchor": "It’s not getting inside that’s going to be the problem, Wastelander,",
+   "start": 21057,
+   "end": 21125
+  }
+ ]
+}
