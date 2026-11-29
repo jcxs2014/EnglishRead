@@ -1,0 +1,67 @@
+{
+ "book": "the-sole-survivor-by-e-s-luck",
+ "chapter": "ch31",
+ "text": "notes/books/novels/the-sole-survivor-by-e-s-luck/text/ch31_31_john.txt",
+ "facts": [
+  {
+   "fact": "黎明出城：Hamilton 在隧道口告别，承认自己当年参与掳走 Claire；他无法去医院看 Maya（Order 封路），只能祝好。",
+   "anchor": "Ayanna must’ve told Hamilton we were leaving,",
+   "start": 133,
+   "end": 178
+  },
+  {
+   "fact": "John 与 Claire 同骑 Ghost——自编绳索 harness 把她绑在胸前防坠；她大半时间昏迷，身体软得撑不住。",
+   "anchor": "I’d fashioned a harness out of rope, tied under our arms,",
+   "start": 1186,
+   "end": 1243
+  },
+  {
+   "fact": "归途慢得像步行：每颠一下都可能致命；第二天午后闪电劈开天空——必须停下检查（会拖延至一周以上）。",
+   "anchor": "At this rate, it’ll take us over a week to get home.",
+   "start": 2874,
+   "end": 2926
+  },
+  {
+   "fact": "暴雨中给她披雨衣仍冷得发抖；搭帐篷时发现她高烧、盗汗——Kimmy 判断感染已在发生。",
+   "anchor": "a big guy walk up, ten feet away, and point his rifle at us.",
+   "start": 5466,
+   "end": 5526
+  },
+  {
+   "fact": "陌生大汉 Dom 十步外用警告射击控制三人；当枪口指向 Claire，John 立刻站到她身前。",
+   "anchor": "I leapt in between, keeping my hands up and out, shielding her.",
+   "start": 6878,
+   "end": 6941
+  },
+  {
+   "fact": "Asha 从灌木丛现身——Dom 同行；她竟是当年引 Delta 掳走 Claire 的无线电始作俑者，Kimmy 当面怒斥。",
+   "anchor": "Dom, you asshole,",
+   "start": 7601,
+   "end": 7618
+  },
+  {
+   "fact": "Asha 提出带她的医生 Leo 来现场；Leo 是前 Delta 医生，带着现代医疗包，比家里自制抗生素更可能救她。",
+   "anchor": "She could very well die over the next few days. Because of you.",
+   "start": 10005,
+   "end": 10068
+  },
+  {
+   "fact": "信任危机：John 不愿把 Claire 交给 Asha；最终折中——让 Leo 到帐篷外来，先看药包，再决定是否治疗。",
+   "anchor": "He’ll be able to help.",
+   "start": 10535,
+   "end": 10557
+  },
+  {
+   "fact": "Asha 与 Dom 离开后 Claire 昏迷、高烧、呼吸浅而不均；Kimmy 承认她可能撑不到回家。",
+   "anchor": "The infection’s already setting in.",
+   "start": 9969,
+   "end": 10004
+  },
+  {
+   "fact": "John 的底线：哪怕 1% 的活命机会，哪怕陷阱、哪怕倾家荡产——「I’d do the same for you」；亲吻妻子滚烫的额头。",
+   "anchor": "If this has even a one percent chance of saving her…I’ll take it.",
+   "start": 14499,
+   "end": 14564
+  }
+ ]
+}
