@@ -1,0 +1,55 @@
+{
+ "book": "the-sole-survivor-by-e-s-luck",
+ "chapter": "ch04",
+ "text": "notes/books/novels/the-sole-survivor-by-e-s-luck/text/ch04_4_claire.txt",
+ "facts": [
+  {
+   "fact": "前门铁门在车后轰然关死——Claire 把入城写成被钉进棺材：洗手区、双层钢门、地下车库一层套一层。",
+   "anchor": "I had the uncanny feeling of being sealed into a tomb.",
+   "start": 676,
+   "end": 730
+  },
+  {
+   "fact": "净化区是数年前因士兵从荒原带回疫病而建；进出的士兵都要过毒气喷淋——Claire 没被提前警告，吸了一口药味粉尘。",
+   "anchor": "The decontamination zone was built some years ago, when we had some trouble with soldiers bringing illness back into the Delta through their contact with Wastelanders.",
+   "start": 2169,
+   "end": 2336
+  },
+  {
+   "fact": "Hamilton 顺口透露：Delta 是全省第二大 compound——在 the Cave 这属于绝密信息。",
+   "anchor": "The Delta is the second largest in the province.",
+   "start": 2120,
+   "end": 2168
+  },
+  {
+   "fact": "黑色金字塔是中央指挥中心兼活动场地；地下各层是各部门，军事档案在第二十五层——她心里蹦出「Buried（被埋葬）」。",
+   "anchor": "The archives were at the very bottom, on the twenty-fifth level.",
+   "start": 7766,
+   "end": 7830
+  },
+  {
+   "fact": "档案仅限高官查阅、擅闯死罪；Claire 前史是历史教师，她把死罪档案库当成潜在逃生资源。",
+   "anchor": "The penalty for unauthorized access is death, so I’d stick to the public archives if I were you.",
+   "start": 9055,
+   "end": 9151
+  },
+  {
+   "fact": "Hamilton 交给她无上限信用账户并说是 Sire 的命令；明早十点带她见 the Sire。",
+   "anchor": "“You have an unlimited credit account,” Hamilton said, and I balked, taking a step back.",
+   "start": 11961,
+   "end": 12049
+  },
+  {
+   "fact": "衣橱里挂满 exactly 她在 the Cave 尺码的女装——绑架是被精心策划的，对方对她的了解远超她对他们的。",
+   "anchor": "This closet had been prepared, curated for me by someone unknown.",
+   "start": 16208,
+   "end": 16273
+  },
+  {
+   "fact": "她意识到自己回不去了：旧世界的小日子在回顾里是安静的不幸福；安稳的幻觉换不来爱、自由与家人——结尾想 John 冰凉的吻与拥抱，落泪无眠。",
+   "anchor": "no illusion of security could replace love, freedom, or family.",
+   "start": 17630,
+   "end": 17693
+  }
+ ]
+}
