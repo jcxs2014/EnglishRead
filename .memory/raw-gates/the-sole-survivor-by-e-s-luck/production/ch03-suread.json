@@ -1,0 +1,55 @@
+{
+ "book": "the-sole-survivor-by-e-s-luck",
+ "chapter": "ch03",
+ "text": "notes/books/novels/the-sole-survivor-by-e-s-luck/text/ch03_3_claire.txt",
+ "facts": [
+  {
+   "fact": "Claire 被关在无窗的白屋：荧光灯永亮、隔音、深在地下，让人无法追踪时间——感官剥夺是设计出来的。",
+   "anchor": "Dim, ever-present fluorescent lights illuminated the place where time itself stood still,",
+   "start": 152,
+   "end": 241
+  },
+  {
+   "fact": "屋内一切（包括永不闪烁的灯）都为折磨而工程化；她唱歌、自语维持神志，直到嗓子干痛放弃。",
+   "anchor": "No, everything in this room was engineered to be this way. To torment.",
+   "start": 2127,
+   "end": 2197
+  },
+  {
+   "fact": "对讲机问「决定好了吗，Ainsley 小姐」，她首次开口答 Yes——奖励是地面上的住处。",
+   "anchor": "This time, however, I rasped, “Yes.”",
+   "start": 3092,
+   "end": 3128
+  },
+  {
+   "fact": "回忆：被掳当日她穿着泳衣和 John 的 T 恤在装甲车里，喉咙被 Sergeant 勒得青紫，赤脚在林中奔跑磨得血肉模糊。",
+   "anchor": "My throat was bruised and sore from where the Sergeant had strangled me.",
+   "start": 4619,
+   "end": 4691
+  },
+  {
+   "fact": "Major 自报家门：Andrew Hamilton，Delta 特种部队，当前任务是她的人身安全——她追问原因被拒。",
+   "anchor": "But he eventually said, “Major Andrew Hamilton. I’m part of the Delta special forces. But for now, I’ve been assigned as your personal security.”",
+   "start": 7272,
+   "end": 7417
+  },
+  {
+   "fact": "Hamilton 警告：上面的人对她没什么耐心，「你放着天堂不要换荒原」这种话可能让他们瞬间翻脸。",
+   "anchor": "Tell them that you’d trade paradise for the Wasteland, and they might just snap.",
+   "start": 8881,
+   "end": 8961
+  },
+  {
+   "fact": "Order of Odessa（Jim J 的信徒）一个月前袭击了 the Post——被 Asha 想联络 Delta 的无线电呼叫引来的。",
+   "anchor": "Since they’d attacked the Post a month ago, we knew they were in the area, apparently drawn to it by Asha’s radio calls in her attempts to contact the Delta.",
+   "start": 9572,
+   "end": 9729
+  },
+  {
+   "fact": "Asha 曾是她最好的朋友、撒了几个月的谎把她卖了；卡车 AI 机枪扫死两个荒原平民时，Hamilton 说「我的职责是不干预」。",
+   "anchor": "“Wastelanders are not innocent, Ainsley,” he replied with a shrug.",
+   "start": 12516,
+   "end": 12582
+  }
+ ]
+}
