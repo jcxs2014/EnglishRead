@@ -41,7 +41,7 @@ She had a point."
 > **原句 4:** "I made myself focus on the task at hand because it was all I could do. I put my entire being into constructing that goddamn tent, like it was my life's work. At least, that was the best explanation I had for why I didn't hear a big guy walk up, ten feet away, and point his rifle at us."
 
 **中文理解**：他把全部生命押进搭帐篷这件小事——这是他唯一还能控制的事；也正因太专注，没听见一个大汉走到十步外，用步枪指着他们。
-**关键词**：put my entire being into constructing that goddamn tent / why I didn't hear / point his rifle at us
+**关键词**：constructing that goddamn tent / why I didn't hear / point his rifle at us
 **为什么这样写**：专注成为失觉的原因——心理防御（做事）被写成身体漏洞；枪口的出现把「搭帐篷」这个无意义动作瞬间变成命运转折。
 **读者视角提示**：Dom 是本章第二位突然闯入者——先有枪，后有人。
 
