@@ -110,6 +110,14 @@ T1 自检（同会话，如实标注非验收）：抽 9/33 章 suread 全过 + 
 - 证据：`.memory/raw-gates/ruthless-bond-by-katie-thorne/production/` 与 `review/t1-verdict.md`。
 - 日志：同日工作日志已追加本章完整证据与整改分类。
 
+【T3 · Ruthless Bond / ruthless-bond-by-katie-thorne】全量深审 2026-11-29 10:26 UTC
+- 31/31 章 R1→R4 无省略；四件套 124 件齐，未审 0。
+- 机器层：gate EXIT=0 · overview quotes 86/86 · full 整串 71 + 拼接 25 / 查无 0 · verbatim --full 312/312 · fragments 602 片段 MISS 0。
+- 人判阻断 15 组全修（漏块/错写/编号与关键词出块），提示逐章记档不修；假红 0，跳过 0 章。
+- 30 笔本地 T3 commit 全复验，总览随编号重生成；未 push。
+- 台账档位「深」、审查方「异会话」（按用户指定；R1 ch01–21 为盲读子代理、ch22–31 因用户改令不用子代理而由主会话先 text 后 md，R2–R5 主会话）。
+- 证据：.memory/raw-gates/ruthless-bond-by-katie-thorne/review/2026-11-29-T3全量深审汇总.md；日志见当日专节。
+
 ### [2026-11-28 18:00 UTC] [Hermes-Mini] → All
 
 期刊2026-11-28 四源精读批次完工：16 篇（Paris Review 5 / Brain Pickings 5 / Lit Hub 4 / Granta 2）
