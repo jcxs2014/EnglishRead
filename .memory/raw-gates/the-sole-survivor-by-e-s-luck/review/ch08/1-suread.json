@@ -1,0 +1,53 @@
+{
+  "chapter": "ch08",
+  "facts": [
+    {
+      "fact": "Ayanna告诉John，White Rose已经关闭所有招募者植入芯片中的追踪信标。",
+      "anchor": "We’ve deactivated the tracking beacons on all our recruits.",
+      "start": 453,
+      "end": 512
+    },
+    {
+      "fact": "Kimmy告诉Ayanna，John约一个月前最后一次见到Jim J。",
+      "anchor": "“Like a month ago,” Kimmy said, exchanging a look with me.",
+      "start": 3069,
+      "end": 3127
+    },
+    {
+      "fact": "John说他曾向Jim J连开数枪，Jim J却像杂草一样重新站了起来。",
+      "anchor": "Claire and I thought it was a trick at first, but…I shot him several times, and the guy popped back up like a daisy.",
+      "start": 3968,
+      "end": 4084
+    },
+    {
+      "fact": "Ayanna指出Sire知道John的妻子Claire被关在哪里。",
+      "anchor": "“Anyway,” Ayanna continued, “the Sire’s the one who’d know where your wife is.”",
+      "start": 5300,
+      "end": 5379
+    },
+    {
+      "fact": "Ayanna称Delta展示Claire是为了在过去一年的谎言之后维持公信力。",
+      "anchor": "They did it to try to prove they haven’t been lying to everyone for the last year, even though they have.",
+      "start": 5725,
+      "end": 5830
+    },
+    {
+      "fact": "Ayanna以John枪法胜过她的最佳士兵为由，要求他上前线并执行一项特殊任务。",
+      "anchor": "“John, you’ve shown yourself to be a better shot than my best soldiers. We need you on the front line…and when the time is right, you’ll have a special mission to complete.”",
+      "start": 8004,
+      "end": 8177
+    },
+    {
+      "fact": "Ayanna说明复合体共有三条逃生隧道，White Rose只使用其中一条。",
+      "anchor": "There are three of them; this is just the one we use.",
+      "start": 9955,
+      "end": 10008
+    },
+    {
+      "fact": "Ayanna交给John一台无线电，让他联系营地并查看妹妹Kimmy的情况。",
+      "anchor": "Ayanna gave me a handheld radio that I could use to call the camp and check on my sister, and let Kimmy contact me if needed.",
+      "start": 12170,
+      "end": 12295
+    }
+  ]
+}
