@@ -43,11 +43,11 @@ modified: "2026-11-28"
 - **为什么这样写**：先用动作表达离开，再把眼镜当成可以查找的物件；省略号让她对位置的不确定与迫切分开。
 - **读者视角提示**：她没有明确说“我们分开”，而是让上班、找眼镜和拒绝同车替自己制造距离。
 
-> **原句 5:** "Did you forget something?” Sterling asks, all smiles and dimples. As if everything is normal. Because it is."
+> **原句 5:** "Did you forget something?” Sterling asks, all smiles and dimples."
 
-- **中文理解**：你忘了什么吗？Sterling 问，满脸笑，酒窝也露出来。仿佛一切照常。因为它确实照常。
-- **关键词**：Did you forget something? / all smiles and dimples / Because it is
-- **为什么这样写**：问句自然找回物件， `As if` 与 `Because it is` 前后夹击她的自我安慰；Sterling 的轻松让关系继续常态化。
+- **中文理解**：你忘了什么吗？Sterling 问，满脸笑，酒窝也露出来。
+- **关键词**：Did you forget something? / all smiles and dimples
+- **为什么这样写**：问句自然找回物件，语气轻松得像什么都没发生；酒窝和笑容把昨夜的混乱暂时压回日常表面。
 - **读者视角提示**：他找回的不止 wallet，也是把昨晚与清晨的混乱变回 Starbrook 里两人的日常。
 
 ## 本章词汇
