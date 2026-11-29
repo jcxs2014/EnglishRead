@@ -1,0 +1,293 @@
+{
+  "chapter": 3,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/she-who-was-once-the-sea-by-dana-shea/ch03 garrett dagger.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/she-who-was-once-the-sea-by-dana-shea/text/ch03_chapter_3_garrett.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "Flowing black robes with red-trimmed sleeves and collars, even in the hottest part of the summer. Shiny black shoes that",
+          "ok": true,
+          "pos": 1468
+        },
+        {
+          "text": "Just in case",
+          "ok": true,
+          "pos": 1728
+        }
+      ],
+      "words": 45
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "Then, as I watched the smug look on the man's face groping the bare breast of one of the mermaid statues, as I surveyed ",
+          "ok": true,
+          "pos": 4135
+        }
+      ],
+      "words": 56
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "And when I looked at the blank, still face of the mermaid beside him, the ancient beauty that had stood sentinel over th",
+          "ok": true,
+          "pos": 4985
+        },
+        {
+          "text": "\"Hey!\" I shouted. Unfortunately, my voice was not as steady as my anger would prefer, and my voice was lost among those ",
+          "ok": true,
+          "pos": 5204
+        }
+      ],
+      "words": 67
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "Then, casually, I moved my hands into the pockets of my black pants. Doing so necessitated pushing my robes behind my ar",
+          "ok": true,
+          "pos": 8336
+        },
+        {
+          "text": "The movement had its desired effect. The man's eyes caught on the gleaming reflection of my dagger, and his face paled. ",
+          "ok": true,
+          "pos": 8535
+        }
+      ],
+      "words": 87
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "\"I suggest you learn the history of the places you visit,\" I whispered, low enough for only him to hear. \"A threat from ",
+          "ok": true,
+          "pos": 9604
+        }
+      ],
+      "words": 59
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "\"Oh, but we can.\" I grinned. \"Now run along like a good boy, and don't let me catch you defiling this place again.\"",
+          "ok": true,
+          "pos": 9913
+        },
+        {
+          "text": "I released my grip on his arm just as he attempted to pull away from me, and the sudden absence of tension sent him topp",
+          "ok": true,
+          "pos": 10024
+        }
+      ],
+      "words": 78
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "His playful smile fell quickly, as if pulled down by fishhooks. \"Once,\" he answered solemnly. \"And it wasn't pretty. I m",
+          "ok": true,
+          "pos": 11492
+        },
+        {
+          "text": "a pleasant experience. Not everyone who faces them walks away. And I got very lucky.\"",
+          "ok": true,
+          "pos": 11697
+        }
+      ],
+      "words": 50
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 81,
+        "关键词": 0,
+        "为什么这样写": 99,
+        "读者视角提示": 41
+      },
+      "cjk_ratio": {
+        "中文理解": 0.86,
+        "关键词": 0.0,
+        "为什么这样写": 0.77,
+        "读者视角提示": 0.71
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 70,
+        "关键词": 0,
+        "为什么这样写": 88,
+        "读者视角提示": 51
+      },
+      "cjk_ratio": {
+        "中文理解": 0.82,
+        "关键词": 0.0,
+        "为什么这样写": 0.78,
+        "读者视角提示": 0.68
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 86,
+        "关键词": 0,
+        "为什么这样写": 89,
+        "读者视角提示": 38
+      },
+      "cjk_ratio": {
+        "中文理解": 0.86,
+        "关键词": 0.0,
+        "为什么这样写": 0.54,
+        "读者视角提示": 0.58
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 118,
+        "关键词": 0,
+        "为什么这样写": 87,
+        "读者视角提示": 54
+      },
+      "cjk_ratio": {
+        "中文理解": 0.84,
+        "关键词": 0.0,
+        "为什么这样写": 0.56,
+        "读者视角提示": 0.75
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 85,
+        "关键词": 0,
+        "为什么这样写": 82,
+        "读者视角提示": 44
+      },
+      "cjk_ratio": {
+        "中文理解": 0.79,
+        "关键词": 0.0,
+        "为什么这样写": 0.6,
+        "读者视角提示": 0.64
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 95,
+        "关键词": 0,
+        "为什么这样写": 100,
+        "读者视角提示": 52
+      },
+      "cjk_ratio": {
+        "中文理解": 0.86,
+        "关键词": 0.0,
+        "为什么这样写": 0.75,
+        "读者视角提示": 0.68
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 90,
+        "关键词": 0,
+        "为什么这样写": 111,
+        "读者视角提示": 50
+      },
+      "cjk_ratio": {
+        "中文理解": 0.83,
+        "关键词": 0.0,
+        "为什么这样写": 0.71,
+        "读者视角提示": 0.68
+      }
+    }
+  ],
+  "form": {
+    "h1": "03. Chapter 3 - Garrett",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 7,
+    "block_median": 9,
+    "block_range": [
+      4,
+      15
+    ],
+    "profile": "novels",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 7,
+    "quote_long": 0,
+    "segments": 12,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 2192,
+    "block_target": [
+      4,
+      7
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 32 章中位 9、最高 15（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

@@ -4,52 +4,52 @@
  "text": "notes/books/novels/she-who-was-once-the-sea-by-dana-shea/text/ch13_chapter_13_garrett.txt",
  "facts": [
   {
-   "fact": "Garrett 绕广场十数圈走不脱：每过公寓门口手就发痒想拧门把，幻想撞门吻她撞翻绿植，路人侧目当冷水。",
+   "fact": "加勒特绕中央广场走了十几圈才强制自己离开、步行回修道院，一路几次冲动想折返马雷拉的公寓。",
    "anchor": "I must have walked a dozen circles around Piazza Centrale",
    "start": 31,
    "end": 88
   },
   {
-   "fact": "他自划底线：救怪物是一回事，上床是另一回事——组织没有禁令只因没人想过这种机会会存在。",
-   "anchor": "Saving one of the monsters was one thing.",
-   "start": 1286,
-   "end": 1327
+   "fact": "加勒特回忆芝加哥往事：女友拖着行李箱含泪说不再认识他，老板给他“低于预期”的考评，他打包办公用品、独自灌红酒度日。",
+   "anchor": "I saw my ex-girlfriend, eyes filled with tears as she stood in the tiny kitchen",
+   "start": 2288,
+   "end": 2367
   },
   {
-   "fact": "用芝加哥旧伤驱欲：含泪提行李箱的前女友、写着 \"below expectations\" 的考评、纸箱红酒加 YouTube 的独居——\"我不知道怎么让自己在意任何事\"。",
-   "anchor": "I feel like I don’t know you anymore.",
-   "start": 2420,
-   "end": 2457
+   "fact": "凌晨三点的 YouTube 视频让加勒特得知意大利罗萨亚有个古老猎怪组织、并为志愿加入者担保工作签证，他随即申请，经数月官僚与领事手续加入了 Fratelli。",
+   "anchor": "an ancient group of monster hunters in Rossaia, Italy",
+   "start": 3194,
+   "end": 3247
   },
   {
-   "fact": "入行缘起：凌晨三点的视频广告——Rossaia 有古老猎怪组织，还替志愿者办工作签证；官僚流程里没人质疑这份雇佣。",
-   "anchor": "\"Did you know that there’s an ancient group of monster hunters in Rossaia, Italy?",
-   "start": 3167,
-   "end": 3248
+   "fact": "卢卡斯把加勒特推进宿舍房间质问；加勒特坦白马雷拉就是救他一命、阻止那伙人把他打死的人，还说自己觉得 Fratelli 错看了她们。",
+   "anchor": "She saved my life, Lucas",
+   "start": 6652,
+   "end": 6676
   },
   {
-   "fact": "组织身份是公开的秘密：官方叫传教机构、民众敬慢掺半——\"我们留下来替国家清理一个古老的问题，掌权者还当我们是疯子\"。",
-   "anchor": "We were left to clean up an ancient problem",
-   "start": 4782,
-   "end": 4825
+   "fact": "卢卡斯早已知晓吸血鬼被石巫诅咒饮血的秘密（这不在 Fratelli 的训练与信条里），并承认几十年前曾与一名金发女吸血鬼短暂亲密。",
+   "anchor": "cursed to drink blood by the Stone Witch",
+   "start": 7262,
+   "end": 7302
   },
   {
-   "fact": "被 Lucas 堵在宿舍房间后他决定说实话：她救了我的命——是她在那群人打死我之前拦下了他们。",
-   "anchor": "\"She saved my life, Lucas,\"",
-   "start": 6651,
-   "end": 6678
+   "fact": "约三十年前的一个夜晚，卢卡斯撞见她在后巷吸食一名男子——对方是从窗口企图拐走小女孩的罪犯；此后两人每月相会，卢卡斯还帮她寻找破除诅咒的方法。",
+   "anchor": "I found her feeding on a man in a back alley one night",
+   "start": 8073,
+   "end": 8127
   },
   {
-   "fact": "Lucas 的反转：他三十年前就与人鱼“close”过——发现她在巷中进食，她指认那人试图从窗户拐走小女孩；跟着她、帮她找破咒法，直到 Fratelli Robert 被杀他错怪她、挥刀未中，她逃走再未出现。",
-   "anchor": "\"I met one of them once,\"",
-   "start": 7545,
-   "end": 7570
+   "fact": "一名叫 Robert 的 Fratelli 成员被杀，卢卡斯不顾她“他醉酒伤人、杀他是伸张正义”的辩解而迁怒于她、挥刀袭击；她逃走后两人再未相见。",
+   "anchor": "a member of the Fratelli was killed. A man named Robert",
+   "start": 9792,
+   "end": 9847
   },
   {
-   "fact": "Basilica 图书馆古籍记载石巫女以干旱为生——非\"西方恶女巫\"式怕水，而是竭力抽干所到之城；抽运河恐怕就是她的主意；Lucas 每月重读那些书想赎罪， Garrett 问：要我帮忙吗？",
-   "anchor": "she thrives on… well, drought.",
-   "start": 11068,
-   "end": 11098
+   "fact": "卢卡斯说圣殿（Basilica）图书馆的古籍记载着石巫的弱点：她以干旱为生，排干罗萨亚运河可能正是她的主意；他每月至少重读一次以求赎罪，加勒特主动提出帮忙。",
+   "anchor": "There are books in the Basilica’s library, ancient books, that discuss the Stone Witch",
+   "start": 10868,
+   "end": 10954
   }
  ]
 }

@@ -4,51 +4,51 @@
  "text": "notes/books/novels/she-who-was-once-the-sea-by-dana-shea/text/ch22_chapter_22_marella.txt",
  "facts": [
   {
-   "fact": "Lucas 摊开引河改道前的旧地图（无窗书房）；运河地下化是渐进的——\"人工旱灾：富人有的是水，其余的城市……\"；她在喷泉里看过提桶找水的家庭；埋得越深 Petra 越强。",
-   "anchor": "It created artificial drought",
+   "fact": "卢卡斯在兄弟会总部一间无窗书房里摊开一张水道改道前的罗萨亚古地图，与玛蕾拉、加勒特一同查看。",
+   "anchor": "Lucas spread a map across a low, marble table",
+   "start": 31,
+   "end": 76
+  },
+  {
+   "fact": "玛蕾拉向加勒特解释，罗萨亚的水是被一点一点移入地下的，直到城里几乎不再有可用的运河。",
+   "anchor": "The water was moved underground slowly",
+   "start": 1197,
+   "end": 1235
+  },
+  {
+   "fact": "卢卡斯分析运河入地制造了人为旱灾：富人用水无虞，城里其余人却无水可用。",
+   "anchor": "It created artificial drought—wealthier men had all the water they needed",
    "start": 1509,
-   "end": 1538
+   "end": 1582
   },
   {
-   "fact": "Garrett 问为何留一点水——她当场悟出：不赶尽杀绝才有得争——\"是关于控制\"；他犹豫 \"Maybe / I don't know\"，最终抬头对视一笑，在黑袍与古书间显得完全敞开，随即两人同时低头。",
-   "anchor": "She left enough water for people to fight over.",
-   "start": 2689,
-   "end": 2736
+   "fact": "玛蕾拉记得罗萨亚把水埋得越多，佩特拉就变得越强。",
+   "anchor": "the stronger Petra seemed to become",
+   "start": 1799,
+   "end": 1834
   },
   {
-   "fact": "文献：诅咒后才有官方记录；恐惧变愤怒、愤怒变暴力、暴力成了唯一交流；Lucas 猜 \"conflict\"——她反驳：和平年代她也在变强，真需要冲突怎会允许和平。",
-   "anchor": "Fear had turned to anger.",
-   "start": 3857,
-   "end": 3882
+   "fact": "玛蕾拉指出佩特拉若想留住人类就不能抽干所有水，留下的水恰好够人们为之争斗。",
+   "anchor": "Not if she wanted humans to remain here",
+   "start": 2272,
+   "end": 2311
   },
   {
-   "fact": "他伸手取书擦过手臂——身体先于头脑想起他：His hands. His mouth. The weight of him；他鼻埋书里浑然不觉；她假装读书、余光全在他。",
-   "anchor": "It remembered him before my mind could stop it.",
-   "start": 4493,
-   "end": 4540
+   "fact": "玛蕾拉读到两个富有家族为水道改道权缠斗多年，把全城的商人和政客都拖成了对立两派。",
+   "anchor": "Two wealthy families had fought for years over the rights",
+   "start": 6547,
+   "end": 6604
   },
   {
-   "fact": "扫遍全页，Petra 的名字从不出现——提线木偶师从不自己的戏里登台；水权纷争的旧案里她的存在在字缝里发亮——Watching.",
-   "anchor": "Puppet masters are never featured in their own performances.",
-   "start": 5972,
-   "end": 6032
+   "fact": "加勒特与玛蕾拉不约而同断定，佩特拉真正制造的不是旱灾，而是干旱催生的绝望与需求。",
+   "anchor": "It’s not drought. It’s what it breeds. It’s the need.",
+   "start": 8545,
+   "end": 8598
   },
   {
-   "fact": "领悟脱口而出：\"她喜欢看人们为东西争\"；不是每一次斗殴、也不是权力（power 是所得非所求）——是斗争之下的什么。",
-   "anchor": "\"She likes it,\"",
-   "start": 7044,
-   "end": 7059
-  },
-  {
-   "fact": "Garrett 递来旱灾插图：瘦削、苍白、开裂空洞的脸——\"是绝望，不是旱。是它孕育的东西。是需要（need）。\"",
-   "anchor": "\"Desperation,\"",
-   "start": 8475,
-   "end": 8489
-  },
-  {
-   "fact": "谜底揭开：Petra 以复利方式以她为食——救家人的绝望、让 Garrett 爱上她的需要、以及（比她肯承认的更多）保护他不遭毒手的需要。",
-   "anchor": "feed off of me with compounding interest",
-   "start": 8946,
+   "fact": "玛蕾拉意识到佩特拉正靠她想救家人、想让加勒特爱上她、想保护他的三重渴求以复利进食，而这些安排她无法告诉两位同伴。",
+   "anchor": "Petra was smart. She’d found a way to feed off of me with compounding interest",
+   "start": 8908,
    "end": 8986
   }
  ]

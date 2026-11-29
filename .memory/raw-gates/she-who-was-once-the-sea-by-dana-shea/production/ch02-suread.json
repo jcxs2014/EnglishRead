@@ -4,52 +4,52 @@
  "text": "notes/books/novels/she-who-was-once-the-sea-by-dana-shea/text/ch02_chapter_2_marella.txt",
  "facts": [
   {
-   "fact": "石化的人鱼不被允许\"睡进石头\"，每个新月夜都得保持清醒，从 Piazza Centrale 广场中央看着世界流转；女巫从不给仁慈。",
-   "anchor": "I always wished that we’d been granted the freedom to sleep inside the stone.",
-   "start": 30,
-   "end": 107
+   "fact": "每月醒着的日日夜夜，玛瑞拉与父亲、姐姐们被固定在老城中心 Piazza Centrale 广场的喷泉里，任每天数千名游客围观拍照。",
+   "anchor": "from the center of Piazza Centrale",
+   "start": 311,
+   "end": 345
   },
   {
-   "fact": "喷泉基座上有英意双语的雕像来历铭文——Marella 断言那是谎言：把 Fratelli 写成解救城市的圣雄，把雕像说成对\"美丽和平的人鱼\"的纪念。",
-   "anchor": "There was an inscription on the base of our fountain-prison",
-   "start": 626,
-   "end": 685
+   "fact": "喷泉基座上的英意双语铭文把弗拉泰利说成从群怪手中解放城市的英雄圣士，玛瑞拉视之为谎言。",
+   "anchor": "the Fratelli as heroic holy men who liberated the city",
+   "start": 880,
+   "end": 934
   },
   {
-   "fact": "Marella 每次醒来都试图砸碎铭文，铭文总在日出时自行复原，而她也在同一时刻重新固化成石头。",
-   "anchor": "But it always pulled itself back together with the sunrise",
-   "start": 1213,
-   "end": 1271
+   "fact": "玛瑞拉每次苏醒都试图把铭文砸成碎片，但铭文总在日出时随她重新石化而自行复原。",
+   "anchor": "I tried to smash the inscription to bits",
+   "start": 1171,
+   "end": 1211
   },
   {
-   "fact": "她连疯癫都被剥夺——对永恒的雕像而言疯癫是礼物，而女巫吝于给礼物如同吝于给仁慈。",
-   "anchor": "In the face of eternity spent as nothing but a statue, lunacy would have been a gift",
-   "start": 1519,
-   "end": 1603
-  },
-  {
-   "fact": "那天下午两点前来了五个发型几乎相同的醉酒男人，其中一个矮个黑发男锁定了 Marella 裸露的胸腹，露出狼一样的笑。",
+   "fact": "按广场对面大教堂的钟，那天下午两点前，五个发型几乎相同、穿米色系毛衣和卡其短裤的男人从一家宰客游客的饺子餐馆里晃了出来。",
    "anchor": "There were five of them, all with nearly identical haircuts",
    "start": 2996,
    "end": 3055
   },
   {
-   "fact": "矮个男人当众宣布\"Hey there, beautiful\"，捧住她的脸深深一吻，朋友们欢呼拍摄；Marella 恨自己居然能感觉到那个触感。",
+   "fact": "五人中一个深色头发、脸刮得干净的矮个男人盯上玛瑞拉袒露的胸腹，朝身旁同伴耳语后径直走近。",
+   "anchor": "a short man with dark hair and a clean-shaven face",
+   "start": 3877,
+   "end": 3927
+  },
+  {
+   "fact": "该男子脱掉鞋袜爬进喷泉，当众把一个湿吻按在玛瑞拉唇上，朋友们举起手机拍摄欢呼。",
    "anchor": "planted a sloppy kiss against my lips",
    "start": 5800,
    "end": 5837
   },
   {
-   "fact": "他搂着她的腰当众揉捏她的胸，人群里多个男人加入，家长喝止却无人真正阻止；每一记掐捏她都感觉得到。",
-   "anchor": "He massaged it roughly, open-palmed and greedily",
+   "fact": "围观者无人上前阻止，他搂着她的腰、先一侧再另一侧地粗鲁揉捏她的双乳，玛瑞拉把起哄者与附和者的脸一一记下。",
+   "anchor": "He massaged it roughly, open-palmed and greedily, first one, and then the other",
    "start": 6641,
-   "end": 6689
+   "end": 6720
   },
   {
-   "fact": "章末她记下每一张脸的每颗痣与乱发，空洞地祈祷这群人明天别离开——为了复仇。",
-   "anchor": "And I prayed a hollow prayer that today was not the last day of their vacation.",
-   "start": 7485,
-   "end": 7564
+   "fact": "她空洞地祈祷今天不是这群人假期的最后一天——她需要他们明天还出现在这里。",
+   "anchor": "prayed a hollow prayer that today was not the last day of their vacation",
+   "start": 7491,
+   "end": 7563
   }
  ]
 }

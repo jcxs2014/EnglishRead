@@ -4,52 +4,52 @@
  "text": "notes/books/novels/she-who-was-once-the-sea-by-dana-shea/text/ch24_chapter_24_marella.txt",
  "facts": [
   {
-   "fact": "整夜翻身：他的唇感擦不掉、罪恶感蚀灵魂；任务失败（牙仍尖、渴仍烧，灌多少水都不退）——胃底多了个柔软危险的小东西，越压越大，而且它正在喂 Petra（越压她越强）。",
-   "anchor": "I was so incredibly fucked.",
-   "start": 31,
-   "end": 58
+   "fact": "Marella 发现自己牙齿仍是尖的、喉咙仍渴血难忍，她本要让 Garrett 爱上自己的计划并没有奏效。",
+   "anchor": "my teeth were still pointed and my throat still stung",
+   "start": 367,
+   "end": 420
   },
   {
-   "fact": "冷水浴自我放逐：憋气睁眼盯天花板，闭眼是他脸，睁眼烧在视网膜；曾能永居水中、像呼吸空气一样呼吸水、潜到压力碾碎其他感觉——那些日子没了，且越来越怀疑拿不回。",
-   "anchor": "He was everywhere, even when he was nowhere to be found.",
-   "start": 1461,
-   "end": 1517
+   "fact": "午夜过后 Garrett 再次不穿 Fratelli 制服，改穿深色牛仔裤和黑衬衫来与 Marella 会合巡夜。",
+   "anchor": "he had chosen to forego the Fratelli uniform",
+   "start": 2370,
+   "end": 2414
   },
   {
-   "fact": "中夜猎装：红裙领口再压低、扭臀——\"我是钩上的蠕虫，暗街游荡的怪物是我的鱼\"；她私下笑这个反讽。",
-   "anchor": "I was a worm on a hook",
-   "start": 3563,
-   "end": 3585
-  },
-  {
-   "fact": "一小时零猎物——\"你把猎物吓跑了\"；他皱眉：\"这话被当成缺点还是头一回听说\"；分头计划（她引 right sort of attention、他再救场）——\"Like you need it.\" / \"No. But you will.\"",
-   "anchor": "you’re scaring away our prey,",
+   "fact": "Marella 埋怨 Garrett 吓跑了猎物，提议两人分开走，让他避开视线等她引来合适的注意。",
+   "anchor": "you’re scaring away our prey",
    "start": 3972,
-   "end": 4001
+   "end": 4000
   },
   {
-   "fact": "果然快：大学区暗街钓上烟男，装受惊兔子引他入巷；慢而讲究的脚步逼近。",
-   "anchor": "They loved it when I looked frightened.",
-   "start": 5725,
-   "end": 5764
+   "fact": "单独行动后，Marella 在大学区一条无灯长街上引一名抽烟男子跟随她走进暗巷。",
+   "anchor": "a long, unlit street in the University District",
+   "start": 5429,
+   "end": 5476
   },
   {
-   "fact": "变数：第二人从背后锁臂——kick、挨拳见星、后脑反撞脱身；第一人拔刀扑来——被 Garrett 空降掐住领口拎起。",
-   "anchor": "There were two of them.",
+   "fact": "暗巷中的埋伏其实是两个人，第二名男子从身后反剪 Marella 的双臂并捂住她的嘴。",
+   "anchor": "There were two of them. How had I missed the second person?",
    "start": 8873,
-   "end": 8896
+   "end": 8932
   },
   {
-   "fact": "Garrett 拧颈一声脆响杀了第一人；她拖出第二人的颈静脉吸血\" What took you so long?\"；他呆立死尸前呼吸碎成惊恐的小口——眼睛 feral。",
-   "anchor": "\"I just killed someone,\"",
-   "start": 12296,
-   "end": 12320
+   "fact": "持刀的第一名袭击者扑向 Marella 时，被赶到的 Garrett 扭断脖子当场杀死。",
+   "anchor": "there was a loud crack as Garrett twisted, and the man fell",
+   "start": 10940,
+   "end": 10999
   },
   {
-   "fact": "半真的定心话（她本可自己脱身）：\"你救了我\"\"他比你我更像怪物\"——他 needs to think otherwise；brokenhearted resignation 后他俯身饮尸，她回到胖男人身上——血没有先前甜。",
-   "anchor": "\"You saved me,\"",
-   "start": 12694,
-   "end": 12709
+   "fact": "Marella 追上想逃跑的第二名肥胖袭击者，扯出他的颈静脉吸血，把他吸干。",
+   "anchor": "pull his jugular from his throat",
+   "start": 11189,
+   "end": 11221
+  },
+  {
+   "fact": "Marella 明知自己本可脱身，仍强调 Garrett 救了她与上百名其他女性，并逼他当场吸食死者的血以免失控。",
+   "anchor": "I need you to drink from him now, Garrett",
+   "start": 13396,
+   "end": 13437
   }
  ]
 }

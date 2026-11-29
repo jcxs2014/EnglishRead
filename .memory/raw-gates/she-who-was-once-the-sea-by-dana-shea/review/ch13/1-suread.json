@@ -1,0 +1,55 @@
+{
+ "book": "she-who-was-once-the-sea-by-dana-shea",
+ "chapter": "ch13",
+ "text": "notes/books/novels/she-who-was-once-the-sea-by-dana-shea/text/ch13_chapter_13_garrett.txt",
+ "facts": [
+  {
+   "fact": "加勒特绕中央广场走了十几圈才强制自己离开、步行回修道院，一路几次冲动想折返马雷拉的公寓。",
+   "anchor": "I must have walked a dozen circles around Piazza Centrale",
+   "start": 31,
+   "end": 88
+  },
+  {
+   "fact": "加勒特回忆芝加哥往事：女友拖着行李箱含泪说不再认识他，老板给他“低于预期”的考评，他打包办公用品、独自灌红酒度日。",
+   "anchor": "I saw my ex-girlfriend, eyes filled with tears as she stood in the tiny kitchen",
+   "start": 2288,
+   "end": 2367
+  },
+  {
+   "fact": "凌晨三点的 YouTube 视频让加勒特得知意大利罗萨亚有个古老猎怪组织、并为志愿加入者担保工作签证，他随即申请，经数月官僚与领事手续加入了 Fratelli。",
+   "anchor": "an ancient group of monster hunters in Rossaia, Italy",
+   "start": 3194,
+   "end": 3247
+  },
+  {
+   "fact": "卢卡斯把加勒特推进宿舍房间质问；加勒特坦白马雷拉就是救他一命、阻止那伙人把他打死的人，还说自己觉得 Fratelli 错看了她们。",
+   "anchor": "She saved my life, Lucas",
+   "start": 6652,
+   "end": 6676
+  },
+  {
+   "fact": "卢卡斯早已知晓吸血鬼被石巫诅咒饮血的秘密（这不在 Fratelli 的训练与信条里），并承认几十年前曾与一名金发女吸血鬼短暂亲密。",
+   "anchor": "cursed to drink blood by the Stone Witch",
+   "start": 7262,
+   "end": 7302
+  },
+  {
+   "fact": "约三十年前的一个夜晚，卢卡斯撞见她在后巷吸食一名男子——对方是从窗口企图拐走小女孩的罪犯；此后两人每月相会，卢卡斯还帮她寻找破除诅咒的方法。",
+   "anchor": "I found her feeding on a man in a back alley one night",
+   "start": 8073,
+   "end": 8127
+  },
+  {
+   "fact": "一名叫 Robert 的 Fratelli 成员被杀，卢卡斯不顾她“他醉酒伤人、杀他是伸张正义”的辩解而迁怒于她、挥刀袭击；她逃走后两人再未相见。",
+   "anchor": "a member of the Fratelli was killed. A man named Robert",
+   "start": 9792,
+   "end": 9847
+  },
+  {
+   "fact": "卢卡斯说圣殿（Basilica）图书馆的古籍记载着石巫的弱点：她以干旱为生，排干罗萨亚运河可能正是她的主意；他每月至少重读一次以求赎罪，加勒特主动提出帮忙。",
+   "anchor": "There are books in the Basilica’s library, ancient books, that discuss the Stone Witch",
+   "start": 10868,
+   "end": 10954
+  }
+ ]
+}

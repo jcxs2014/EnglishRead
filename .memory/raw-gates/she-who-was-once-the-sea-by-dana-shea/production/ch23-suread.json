@@ -4,46 +4,52 @@
  "text": "notes/books/novels/she-who-was-once-the-sea-by-dana-shea/text/ch23_chapter_23_garrett.txt",
  "facts": [
   {
-   "fact": "散场三人行：她臂擦袖\"从未真触\"——他意识到这份渴望在明着喂那个怪物（现在管着他们两个的诅咒）；想叫 Lucas 滚，Lucas 撮合式退场（\"你们随意\"），她 flat 拒酒，终于独处。",
-   "anchor": "this desperation was explicitly feeding the monster",
-   "start": 577,
-   "end": 628
+   "fact": "天黑后卢卡斯送玛蕾拉和加勒特出楼，继续维持她是他侄女的幌子，随后借口去喝酒离开，让两人终于独处。",
+   "anchor": "Lucas escorted Marella and me from the building",
+   "start": 74,
+   "end": 121
   },
   {
-   "fact": "她领他穿街到北城一扇黑铁门前——门外是一条填死的运河：她记得游客拍夜景反光、\"It was beautiful.\"；他认出这是旧旅游书里最后可见运河之一。",
-   "anchor": "\"This used to be water,\"",
-   "start": 2850,
-   "end": 2874
+   "fact": "玛蕾拉领着加勒特穿街过巷，来到城北一处黑漆铁门前，离他们几夜前初次相遇之处不远。",
+   "anchor": "we were somewhere on the north side of the city",
+   "start": 2352,
+   "end": 2399
   },
   {
-   "fact": "旧城问答：热天骤雨后的土味=旧城的味道；\"Everything was fresh and clean… people just lived.\"；她一路摸墙，石屑从指下剥落。",
-   "anchor": "\"That’s what the city used to smell like.\"",
-   "start": 4441,
-   "end": 4483
+   "fact": "玛蕾拉说这处如今堆满垃圾的弯曲水泥槽不久前还是运河，加勒特想起它是旧旅游书里罗萨亚最后几条露天运河之一。",
+   "anchor": "This used to be water",
+   "start": 2851,
+   "end": 2872
   },
   {
-   "fact": "喷泉边她搅清水他不能碰；\"为什么你能碰？\"——\"也许她只是想让我们更难\"或\"也许因为我 free\"；渴又回潮——喂一次撑一个月的规则变了。",
-   "anchor": "If we’ve learned anything about her,",
-   "start": 5732,
-   "end": 5768
+   "fact": "玛蕾拉回忆旧日罗萨亚清新宜居，她们在那儿送鱼、陪孩子玩耍，人们大体只是平静生活。",
+   "anchor": "bringing fish and playing with children",
+   "start": 4736,
+   "end": 4775
   },
   {
-   "fact": "分工提议（她猎他喝）被他 harshly 打断\"No\"；他自我辩护\"总得学狩猎、不能靠你喂几年\"——她脸塌将哭，他慌忙握手肩哄；路人围观，她甩手怒目走向公寓。",
-   "anchor": "I’ll take you hunting.",
-   "start": 11469,
+   "fact": "在中央广场喷泉边，已不再受那道诅咒束缚的玛蕾拉伸手搅动清水，加勒特却不能碰水。",
+   "anchor": "she reached in and swirled her fingers around in the clear water",
+   "start": 5341,
+   "end": 5405
+  },
+  {
+   "fact": "玛蕾拉指出刚苏醒时每月只需进食一次便可撑到下月，如今她已明显感到需要更多。",
+   "anchor": "we just needed to feed once, and we were fine until the next month",
+   "start": 6404,
+   "end": 6470
+  },
+  {
+   "fact": "玛蕾拉提议明天回公寓后她去找人吸血、加勒特可以再吸她，被加勒特断然回绝，他坚持要学着自己捕猎。",
+   "anchor": "you can drink from me again, if that’s easier",
+   "start": 7188,
+   "end": 7233
+  },
+  {
+   "fact": "玛蕾拉落泪，加勒特为她拭泪并吻了她；她随即推开他、连声道歉退回屋内，只留话约他明天在此见面、由她带他去捕猎。",
+   "anchor": "Meet me here tomorrow. I’ll take you hunting.",
+   "start": 11446,
    "end": 11491
-  },
-  {
-   "fact": "门口泪光——他要成为泪消失的原因而非根源；抬手贴脸、拇指抹泪，她闭眼轻靠；吻如浪与沙推拉滑移。",
-   "anchor": "I wanted to be the reason they disappeared",
-   "start": 9290,
-   "end": 9332
-  },
-  {
-   "fact": "她突然推开退到门上——三声 I'm sorry 摔门而去；门合上前一句：\"Meet me here tomorrow. I’ll take you hunting.\" 他举着的手停在半空，握着她的鬼影。",
-   "anchor": "\"I’m so sorry,\"",
-   "start": 11260,
-   "end": 11275
   }
  ]
 }

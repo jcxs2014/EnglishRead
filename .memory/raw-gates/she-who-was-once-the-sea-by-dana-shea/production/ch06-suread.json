@@ -4,40 +4,52 @@
  "text": "notes/books/novels/she-who-was-once-the-sea-by-dana-shea/text/ch06_chapter_6_marella.txt",
  "facts": [
   {
-   "fact": "开篇立场：本该任 Garrett 去死——Fratelli 是被血与谎言驱动的怪物；立场对调时他连犹豫都不会。",
-   "anchor": "I should have left the man to die.",
-   "start": 30,
-   "end": 64
+   "fact": "马瑞拉自述本该任那名男子死去——他是Fratelli（兄弟会）成员，被血与谎言驱动的怪物。",
+   "anchor": "He was a member of the Fratelli, a monster driven by blood and lies",
+   "start": 67,
+   "end": 134
   },
   {
-   "fact": "但他两次护她（喷泉赶人+巷中挡群殴）的笨拙希望表情，从她心底搅起一种\"烦人的怜悯\"，不假思索救了他。",
-   "anchor": "knowing that he’d protected me not once, but twice",
-   "start": 420,
+   "fact": "马瑞拉割断布赖恩（Brian）的喉咙后，其余男人如孩童般畏缩哀求，被她逐个撕开杀死。",
+   "anchor": "Once I’d slashed Brian’s throat, they’d all cowered before me like children",
+   "start": 650,
+   "end": 725
+  },
+  {
+   "fact": "那个Fratello曾两次保护马瑞拉，她因此心生怜悯、没有见死不救。",
+   "anchor": "he’d protected me not once, but twice",
+   "start": 433,
    "end": 470
   },
   {
-   "fact": "屠杀毫不费力：割开 Brian 喉咙后其余人像孩子般蜷缩求饶，她逐个抓过；墙溅满血而她气息不乱。",
-   "anchor": "Once I’d slashed Brian’s throat",
-   "start": 650,
-   "end": 681
+   "fact": "马瑞拉若不在日出前吸血，就会像父亲一样永远冻结成石头，再不会醒来。",
+   "anchor": "end up frozen in stone without waking forever, like my father",
+   "start": 1505,
+   "end": 1566
   },
   {
-   "fact": "一波干渴袭来，天边已泛日出微光——不赶紧喝就会像父亲那样永困石头。",
-   "anchor": "If I didn’t drink soon, I’d miss my chance",
-   "start": 1458,
-   "end": 1500
+   "fact": "死者们的血满是酒精与毒品味，那名Fratello的血却闻起来干净；她终究没有咬他，转而吸食死人。",
+   "anchor": "the blood from the other men reeked of alcohol and drugs, his smelled clean",
+   "start": 1706,
+   "end": 1781
   },
   {
-   "fact": "她盯着 Garrett 干净的血（别人的都是酒与药味），最终下不去口：怕被 Fratelli 发现、也不知道咬了再放活的后果——转头吸死尸。",
-   "anchor": "But I couldn’t bring myself to bite him.",
-   "start": 2049,
-   "end": 2089
+   "fact": "马瑞拉吸了足以支撑一个月的血，随后把昏迷的Fratello背往广场方向。",
+   "anchor": "enough to keep me sustained for the rest of the month",
+   "start": 2365,
+   "end": 2418
   },
   {
-   "fact": "处理完尸堆、放好 Garrett 正要跑回广场，黑暗中一只手抓住她手臂——熟悉的声音说\"别急啊，公主\"，她的血瞬间化成石头：是她（Petra）。",
-   "anchor": "\"Not so fast, Princess,\"",
-   "start": 5884,
-   "end": 5908
+   "fact": "确认已远离尸体后，马瑞拉把Fratello轻轻放在一只垃圾收集箱旁，并把他的匕首丢还到身边。",
+   "anchor": "I set him down carefully beside a trash collection bin",
+   "start": 4952,
+   "end": 5006
+  },
+  {
+   "fact": "马瑞拉正要赶在日出前逃回广场，黑暗中一只熟悉的手抓住她的上臂，那声音唤她“Princess”——来者正是“她”。",
+   "anchor": "a familiar voice hissed, and I felt my blood turn to stone",
+   "start": 5909,
+   "end": 5967
   }
  ]
 }

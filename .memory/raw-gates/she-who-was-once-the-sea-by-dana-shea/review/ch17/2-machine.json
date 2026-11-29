@@ -1,0 +1,629 @@
+{
+  "chapter": 17,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/she-who-was-once-the-sea-by-dana-shea/ch17 garrett library.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/she-who-was-once-the-sea-by-dana-shea/text/ch17_chapter_17_garrett.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "The library smelled like mold and rotten eggs. Regardless of how many windows I opened, and despite the small rotating f",
+          "ok": true,
+          "pos": 21
+        }
+      ],
+      "words": 56
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "And, by extension, me",
+          "ok": true,
+          "pos": 1182
+        },
+        {
+          "text": "I couldn’t tell Lucas what had happened to me. I kept my mouth closed as much as possible. The new teeth were less prono",
+          "ok": true,
+          "pos": 1205
+        }
+      ],
+      "words": 63
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "But I could barely admit to myself what I’d become. I couldn’t even think it",
+          "ok": true,
+          "pos": 1768
+        },
+        {
+          "text": "I was a monster",
+          "ok": true,
+          "pos": 1844
+        },
+        {
+          "text": "As the word echoed through my mind, Marella’s face appeared alongside it. Was I truly a monster if I was like her",
+          "ok": true,
+          "pos": 1861
+        },
+        {
+          "text": "Because despite what I’d been taught by the Fratelli, the truth of the matter was that Marella was not, in fact, a monst",
+          "ok": true,
+          "pos": 1975
+        }
+      ],
+      "words": 74
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "Then why was the smell of Lucas’s blood making me increasingly hungry? Each time he stepped in front of the small fan, t",
+          "ok": true,
+          "pos": 2138
+        }
+      ],
+      "words": 56
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "\"Are you okay?\" His words punched a hole in the quiet, making me jump",
+          "ok": true,
+          "pos": 2664
+        },
+        {
+          "text": "He frowned. \"Are you okay? You’re fidgeting like crazy.\"",
+          "ok": true,
+          "pos": 2739
+        },
+        {
+          "text": "I did my best to move my lips as little as possible, trying to hide my teeth. \"I’m just tired,\" I lied. \"Trying to keep ",
+          "ok": true,
+          "pos": 2793
+        }
+      ],
+      "words": 54
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "I released a breath, glad for the excuse. \"Maybe it’s time to go home? Surely the library will be closing soon.\" I could",
+          "ok": true,
+          "pos": 3115
+        },
+        {
+          "text": "Lucas nodded, slamming the book he was reading closed. \"Tomorrow’s another day.\" He smiled wanly at me, like he was repe",
+          "ok": true,
+          "pos": 3299
+        }
+      ],
+      "words": 67
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "As if on cue, my stomach rumbled loudly enough that I knew he would have heard. But I also knew that this was a hunger t",
+          "ok": true,
+          "pos": 3881
+        },
+        {
+          "text": "I winced as I answered. \"No, thanks.\" I searched for an excuse. \"I’m going to go see Marella.\"",
+          "ok": true,
+          "pos": 4048
+        },
+        {
+          "text": "It wasn’t until the words had left my mouth that I realized I hadn’t told him her name yet. His eyes widened for a momen",
+          "ok": true,
+          "pos": 4138
+        },
+        {
+          "text": "He just nodded, smiling slyly. \"As you should.\"",
+          "ok": true,
+          "pos": 4311
+        }
+      ],
+      "words": 97
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "We were silent as we climbed the stairs to exit the library. I was so focused on the information I’d read that I nearly ",
+          "ok": true,
+          "pos": 4357
+        },
+        {
+          "text": "He laughed and redirected me playfully, pulling the pocket away surreptitiously. \"Watch where you’re going.\"",
+          "ok": true,
+          "pos": 4666
+        },
+        {
+          "text": "I raised an eyebrow. Why would Lucas be stealing a book",
+          "ok": true,
+          "pos": 4772
+        }
+      ],
+      "words": 89
+    },
+    {
+      "block": "原句9",
+      "no": 9,
+      "segments": [
+        {
+          "text": "But he didn’t offer an explanation, and I didn’t push further. He’d been searching much longer than I had. Perhaps he’d ",
+          "ok": true,
+          "pos": 4829
+        },
+        {
+          "text": "As we exited the library, he nodded at me, and then we walked away in opposite directions. When I turned to look over my",
+          "ok": true,
+          "pos": 4997
+        }
+      ],
+      "words": 64
+    },
+    {
+      "block": "原句10",
+      "no": 10,
+      "segments": [
+        {
+          "text": "Marella was pacing in the living room when I walked through the door. I had rung the buzzer, but when she didn’t respond",
+          "ok": true,
+          "pos": 5171
+        },
+        {
+          "text": "\"Are you okay?\" I asked as I slipped inside",
+          "ok": true,
+          "pos": 5413
+        },
+        {
+          "text": "She shook her head. \"I’ll be fine.\"",
+          "ok": true,
+          "pos": 5456
+        },
+        {
+          "text": "But her brow was furrowed, and her hair looked as though she’d spent hours running her fingers through its strands",
+          "ok": true,
+          "pos": 5489
+        },
+        {
+          "text": "\"I think I need your help.\"",
+          "ok": true,
+          "pos": 5604
+        }
+      ],
+      "words": 92
+    },
+    {
+      "block": "原句11",
+      "no": 11,
+      "segments": [
+        {
+          "text": "Immediately, she stopped, head snapping towards me, eyes intense and so focused on my face that it nearly made me squirm",
+          "ok": true,
+          "pos": 5630
+        },
+        {
+          "text": "\"What happened?\" she demanded",
+          "ok": true,
+          "pos": 5752
+        },
+        {
+          "text": "\"Nothing,\" I answered quickly, raising my hands to try to placate her. \"I’m",
+          "ok": true,
+          "pos": 5781
+        },
+        {
+          "text": "thirsty.\"",
+          "ok": true,
+          "pos": 5854
+        },
+        {
+          "text": "It was an understatement, if I was being honest. I wasn’t just thirsty. I felt as though my throat was made of sand. I n",
+          "ok": true,
+          "pos": 5863
+        },
+        {
+          "text": "Her eyes widened slightly, but she just shrugged. \"So go get something to drink.\"",
+          "ok": true,
+          "pos": 6029
+        },
+        {
+          "text": "\"You know I can’t just do that.\"",
+          "ok": true,
+          "pos": 6109
+        }
+      ],
+      "words": 97
+    },
+    {
+      "block": "原句12",
+      "no": 12,
+      "segments": [
+        {
+          "text": "Her stare was withering. \"I can’t keep giving you my blood freely, Garrett. At some point, one of us has to go elsewhere",
+          "ok": true,
+          "pos": 6139
+        },
+        {
+          "text": "\"I can’t kill someone,\" I whispered",
+          "ok": true,
+          "pos": 6375
+        },
+        {
+          "text": "\"Okay.\" She walked towards me slowly, until we were just a few inches apart. I could smell her breath as she spoke. \"The",
+          "ok": true,
+          "pos": 6409
+        }
+      ],
+      "words": 88
+    },
+    {
+      "block": "原句13",
+      "no": 13,
+      "segments": [
+        {
+          "text": "\"Do you think you can wait an hour?\" she asked, bending over to pull on her shoes. She’d clearly raided the guest closet",
+          "ok": true,
+          "pos": 6953
+        },
+        {
+          "text": "I coughed. \"Shouldn’t I come with you?\"",
+          "ok": true,
+          "pos": 7269
+        },
+        {
+          "text": "\"Why?\"",
+          "ok": true,
+          "pos": 7306
+        },
+        {
+          "text": "I didn’t have an answer. My mouth opened and closed like a fish, but I couldn’t think of an explanation",
+          "ok": true,
+          "pos": 7311
+        }
+      ],
+      "words": 95
+    },
+    {
+      "block": "原句14",
+      "no": 14,
+      "segments": [
+        {
+          "text": "\"You’re welcome to come with me if you want,\" she said, straightening once more. I wasn’t able to move my eyes from her ",
+          "ok": true,
+          "pos": 7414
+        },
+        {
+          "text": "What little blood there was in my body emptied downward, and my face pulled into a deep frown",
+          "ok": true,
+          "pos": 7701
+        }
+      ],
+      "words": 71
+    },
+    {
+      "block": "原句15",
+      "no": 15,
+      "segments": [
+        {
+          "text": "She laughed, tossing her head back. \"I thought so.\" Then, she was reaching out towards me, her long, firm fingers brushi",
+          "ok": true,
+          "pos": 7796
+        }
+      ],
+      "words": 68
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 61,
+        "关键词": 0,
+        "为什么这样写": 78,
+        "读者视角提示": 48
+      },
+      "cjk_ratio": {
+        "中文理解": 0.85,
+        "关键词": 0.0,
+        "为什么这样写": 0.65,
+        "读者视角提示": 0.64
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 75,
+        "关键词": 0,
+        "为什么这样写": 75,
+        "读者视角提示": 36
+      },
+      "cjk_ratio": {
+        "中文理解": 0.78,
+        "关键词": 0.0,
+        "为什么这样写": 0.65,
+        "读者视角提示": 0.77
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 90,
+        "关键词": 0,
+        "为什么这样写": 79,
+        "读者视角提示": 41
+      },
+      "cjk_ratio": {
+        "中文理解": 0.69,
+        "关键词": 0.0,
+        "为什么这样写": 0.73,
+        "读者视角提示": 0.76
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 68,
+        "关键词": 0,
+        "为什么这样写": 82,
+        "读者视角提示": 46
+      },
+      "cjk_ratio": {
+        "中文理解": 0.85,
+        "关键词": 0.0,
+        "为什么这样写": 0.62,
+        "读者视角提示": 0.72
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 66,
+        "关键词": 0,
+        "为什么这样写": 70,
+        "读者视角提示": 35
+      },
+      "cjk_ratio": {
+        "中文理解": 0.73,
+        "关键词": 0.0,
+        "为什么这样写": 0.61,
+        "读者视角提示": 0.69
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 93,
+        "关键词": 0,
+        "为什么这样写": 82,
+        "读者视角提示": 39
+      },
+      "cjk_ratio": {
+        "中文理解": 0.79,
+        "关键词": 0.0,
+        "为什么这样写": 0.58,
+        "读者视角提示": 0.68
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 114,
+        "关键词": 0,
+        "为什么这样写": 81,
+        "读者视角提示": 35
+      },
+      "cjk_ratio": {
+        "中文理解": 0.75,
+        "关键词": 0.0,
+        "为什么这样写": 0.78,
+        "读者视角提示": 0.57
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 98,
+        "关键词": 0,
+        "为什么这样写": 72,
+        "读者视角提示": 47
+      },
+      "cjk_ratio": {
+        "中文理解": 0.77,
+        "关键词": 0.0,
+        "为什么这样写": 0.55,
+        "读者视角提示": 0.69
+      }
+    },
+    {
+      "block": "原句9",
+      "cjk": {
+        "中文理解": 73,
+        "关键词": 0,
+        "为什么这样写": 68,
+        "读者视角提示": 36
+      },
+      "cjk_ratio": {
+        "中文理解": 0.87,
+        "关键词": 0.0,
+        "为什么这样写": 0.61,
+        "读者视角提示": 0.77
+      }
+    },
+    {
+      "block": "原句10",
+      "cjk": {
+        "中文理解": 93,
+        "关键词": 0,
+        "为什么这样写": 78,
+        "读者视角提示": 36
+      },
+      "cjk_ratio": {
+        "中文理解": 0.75,
+        "关键词": 0.0,
+        "为什么这样写": 0.77,
+        "读者视角提示": 0.77
+      }
+    },
+    {
+      "block": "原句11",
+      "cjk": {
+        "中文理解": 116,
+        "关键词": 0,
+        "为什么这样写": 70,
+        "读者视角提示": 41
+      },
+      "cjk_ratio": {
+        "中文理解": 0.75,
+        "关键词": 0.0,
+        "为什么这样写": 0.61,
+        "读者视角提示": 0.87
+      }
+    },
+    {
+      "block": "原句12",
+      "cjk": {
+        "中文理解": 99,
+        "关键词": 0,
+        "为什么这样写": 85,
+        "读者视角提示": 33
+      },
+      "cjk_ratio": {
+        "中文理解": 0.76,
+        "关键词": 0.0,
+        "为什么这样写": 0.65,
+        "读者视角提示": 0.85
+      }
+    },
+    {
+      "block": "原句13",
+      "cjk": {
+        "中文理解": 101,
+        "关键词": 0,
+        "为什么这样写": 70,
+        "读者视角提示": 38
+      },
+      "cjk_ratio": {
+        "中文理解": 0.81,
+        "关键词": 0.0,
+        "为什么这样写": 0.61,
+        "读者视角提示": 0.84
+      }
+    },
+    {
+      "block": "原句14",
+      "cjk": {
+        "中文理解": 83,
+        "关键词": 0,
+        "为什么这样写": 69,
+        "读者视角提示": 36
+      },
+      "cjk_ratio": {
+        "中文理解": 0.85,
+        "关键词": 0.0,
+        "为什么这样写": 0.59,
+        "读者视角提示": 0.84
+      }
+    },
+    {
+      "block": "原句15",
+      "cjk": {
+        "中文理解": 85,
+        "关键词": 0,
+        "为什么这样写": 81,
+        "读者视角提示": 49
+      },
+      "cjk_ratio": {
+        "中文理解": 0.83,
+        "关键词": 0.0,
+        "为什么这样写": 0.6,
+        "读者视角提示": 0.8
+      }
+    }
+  ],
+  "form": {
+    "h1": "17. Chapter 17 - Garrett",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 15,
+    "block_median": 9,
+    "block_range": [
+      4,
+      15
+    ],
+    "profile": "novels",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 15,
+    "quote_long": 0,
+    "segments": 44,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 1604,
+    "block_target": [
+      3,
+      5
+    ],
+    "block_hint": "块数 15 偏离本书常见区间 4–14（本书 32 章中位 9、最高 15（同类书按本书分布判））"
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 32 章中位 9、最高 15（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

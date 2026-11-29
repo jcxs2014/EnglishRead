@@ -4,52 +4,52 @@
  "text": "notes/books/novels/she-who-was-once-the-sea-by-dana-shea/text/ch09_chapter_9_garrett.txt",
  "facts": [
   {
-   "fact": "Garrett 被打成半死也没换来休假：Lucas 以\"运动有助康复\"为由下午就拉他巡街，他一路疼得直喊慢。",
-   "anchor": "\"Exercise is good for healing,\"",
-   "start": 272,
-   "end": 303
+   "fact": "加勒特前一日被打得半死，卢卡斯仍不许他休假，午后还让他穿上弗拉泰利长袍、跟自己在广场周边街区巡查。",
+   "anchor": "not even being beaten half to death was enough to convince Lucas",
+   "start": 42,
+   "end": 106
   },
   {
-   "fact": "Lucas 摊牌：你手里握着我们史上最好的白天线索；他直说认为 Garrett 在撒谎，且\"找到她时你会想起来的\"。",
-   "anchor": "\"I think the woman you saw was one of them.",
-   "start": 1035,
-   "end": 1078
+   "fact": "卢卡斯坚持认为加勒特先前看到的那个女人就是要找的生物之一，还断言找到她时加勒特会认出她。",
+   "anchor": "I think the woman you saw was one of them",
+   "start": 1036,
+   "end": 1077
   },
   {
-   "fact": "广场边撞上警察抓偷窃——被两名警察夹住的就是她：黑短发、亮绿眼睛，隔半条街也认得出。",
+   "fact": "加勒特在街口认出被两名警察夹住的女人——深色短发、亮绿眼睛，正是他之前见过的那个人。",
    "anchor": "She had short, dark hair and bright green eyes",
    "start": 1950,
    "end": 1996
   },
   {
-   "fact": "内心抉择：某种低语警告他走过去人生就再不一样；他自问\"normal 不正是我来逃的东西吗\"，随即不自觉迈步。",
-   "anchor": "my life would never be the same if I were to walk towards the woman",
-   "start": 2229,
-   "end": 2296
+   "fact": "警察与店家指控她偷了一条裙子，人赃并获——红色裙布正露在她黑色背心上方、腰间鼓成一团。",
+   "anchor": "an obvious line of red fabric visible above the top of her black tank top",
+   "start": 4827,
+   "end": 4900
   },
   {
-   "fact": "他以 Fratelli 权威压警察：\"轮得到我决定\"；\"But so was I. Technically.\"——他自己也是\"技术上在办案\"；Lucas 补刀\"If my partner is interested, he’s interested\"。",
-   "anchor": "\"Isn’t that up to me to decide?\"",
-   "start": 3754,
-   "end": 3786
+   "fact": "加勒特当场谎称她是弗拉泰利的被监护人，提出替她付钱了事；他的搭档卢卡斯就在旁边，没有出声反驳。",
+   "anchor": "she is currently a ward of the Fratelli",
+   "start": 5165,
+   "end": 5204
   },
   {
-   "fact": "走私裙实物证据在她身上（黑背心上的红线头+腰间鼓包）；她几不可察地点头； Garrett 临场编造\"她是 Fratelli 的被监护人\"并付 300 欧——钱是 Lucas 掏的。",
-   "anchor": "\"she is currently a ward of the Fratelli.\"",
-   "start": 5164,
-   "end": 5206
+   "fact": "店家开价三百欧元，加勒特身上现金不够，卢卡斯掏出一把钞票替他付了账。",
+   "anchor": "Lucas was holding out a handful of bills",
+   "start": 5724,
+   "end": 5764
   },
   {
-   "fact": "他支开 Lucas：\"让我送我们这位朋友回家……请信我一次\"；第一次与她单独同行，周身电流般紧绷。",
-   "anchor": "\"I’ll meet you back at the monastery,\"",
-   "start": 6907,
-   "end": 6945
+   "fact": "加勒特让卢卡斯先回修道院，自己以送她回家为由第一次与这女人单独相处。",
+   "anchor": "I’ll meet you back at the monastery",
+   "start": 6908,
+   "end": 6943
   },
   {
-   "fact": "她回望他的眼神只有纯粹的恨意，毒液般的嗓音在阳光里亮出闪光的牙——\"Ciao, Fratello.\"",
-   "anchor": "\"Ciao, Fratello.\"",
-   "start": 7699,
-   "end": 7716
+   "fact": "分手时女人满眼恨意，对加勒特说了一句\"Ciao, Fratello\"（你好，兄弟）。",
+   "anchor": "her gleaming teeth sparkled in the sunlight, venom dripping from her voice",
+   "start": 7621,
+   "end": 7695
   }
  ]
 }

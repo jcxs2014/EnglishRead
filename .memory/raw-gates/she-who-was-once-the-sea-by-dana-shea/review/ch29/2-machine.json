@@ -1,0 +1,360 @@
+{
+  "chapter": 29,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/she-who-was-once-the-sea-by-dana-shea/ch29 garrett stairs.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/she-who-was-once-the-sea-by-dana-shea/text/ch29_chapter_29_garrett.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "At seven, an attendant came downstairs to inform the crowd that the library would be closing soon. When she saw me, she ",
+          "ok": true,
+          "pos": 1039
+        },
+        {
+          "text": "I nodded and smiled tightly, pretending once again to examine the books on the shelves until the room grew quiet and I k",
+          "ok": true,
+          "pos": 1213
+        },
+        {
+          "text": "It had been at least a few hours since I'd arrived. Perhaps Lucas had already come and gone? Perhaps I'd waited too long",
+          "ok": true,
+          "pos": 1350
+        },
+        {
+          "text": "Or maybe something is very wrong",
+          "ok": true,
+          "pos": 1514
+        }
+      ],
+      "words": 99
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "Outside, the sun was low in the sky, but still relentless. As I walked, I glanced over at the fountain in the northwest ",
+          "ok": true,
+          "pos": 1974
+        }
+      ],
+      "words": 88
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "There was no mistaking Marella's sister. Slim and muscular, with that waterfall of shining blonde hair cascading down he",
+          "ok": true,
+          "pos": 2560
+        },
+        {
+          "text": "She looked over her shoulder just once as she crossed the square, heading towards the library, and after she'd turned he",
+          "ok": true,
+          "pos": 2835
+        }
+      ],
+      "words": 85
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "It was dark, and the familiar smell of sulfur greeted me as I finally crept in behind her. Before me was a set of old st",
+          "ok": true,
+          "pos": 3753
+        }
+      ],
+      "words": 57
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "Finally, after what felt like an eternity wading through the dark, a light appeared ahead of me. I stumbled, not realizi",
+          "ok": true,
+          "pos": 4251
+        },
+        {
+          "text": "There were voices coming from around a bend in the passageway, none of which I recognized. They were speaking in what so",
+          "ok": true,
+          "pos": 4616
+        }
+      ],
+      "words": 113
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "The first speaker was a woman, but she sounded different from any other woman I'd heard in my life. Her voice tumbled li",
+          "ok": true,
+          "pos": 5074
+        },
+        {
+          "text": "I swallowed",
+          "ok": true,
+          "pos": 5310
+        },
+        {
+          "text": "When the second voice echoed through the hall, I realized with a lurch that I did recognize it. It was thick and nasally",
+          "ok": true,
+          "pos": 5323
+        },
+        {
+          "text": "And he sounded hurt",
+          "ok": true,
+          "pos": 5554
+        }
+      ],
+      "words": 95
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "I took a single step forward into the light, pulling the knife out as I did, when something hit me from behind, and I cr",
+          "ok": true,
+          "pos": 5791
+        },
+        {
+          "text": "There, I was met by a pair of bare feet. And when I let my gaze drift up the cracked skin of her legs, past her torso an",
+          "ok": true,
+          "pos": 5931
+        },
+        {
+          "text": "\"Finally,\" the Stone Witch droned. \"The second Fratello has joined us.\"",
+          "ok": true,
+          "pos": 6159
+        }
+      ],
+      "words": 88
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "At first, when I didn't see Marella, something inside me relaxed. Despite everything, all I could be was grateful to kno",
+          "ok": true,
+          "pos": 6667
+        },
+        {
+          "text": "But then, I looked more closely at the pile of clothes behind Lucas. It moved, ever so slightly, like something under th",
+          "ok": true,
+          "pos": 6853
+        },
+        {
+          "text": "That's when I noticed the thin line of blood pooling beneath the fabric, and my breath caught in my throat",
+          "ok": true,
+          "pos": 6995
+        }
+      ],
+      "words": 79
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 97,
+        "关键词": 0,
+        "为什么这样写": 76,
+        "读者视角提示": 39
+      },
+      "cjk_ratio": {
+        "中文理解": 0.72,
+        "关键词": 0.0,
+        "为什么这样写": 0.67,
+        "读者视角提示": 0.72
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 101,
+        "关键词": 0,
+        "为什么这样写": 71,
+        "读者视角提示": 39
+      },
+      "cjk_ratio": {
+        "中文理解": 0.86,
+        "关键词": 0.0,
+        "为什么这样写": 0.68,
+        "读者视角提示": 0.75
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 94,
+        "关键词": 0,
+        "为什么这样写": 67,
+        "读者视角提示": 39
+      },
+      "cjk_ratio": {
+        "中文理解": 0.82,
+        "关键词": 0.0,
+        "为什么这样写": 0.56,
+        "读者视角提示": 0.68
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 111,
+        "关键词": 0,
+        "为什么这样写": 74,
+        "读者视角提示": 35
+      },
+      "cjk_ratio": {
+        "中文理解": 0.84,
+        "关键词": 0.0,
+        "为什么这样写": 0.72,
+        "读者视角提示": 0.81
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 133,
+        "关键词": 0,
+        "为什么这样写": 71,
+        "读者视角提示": 34
+      },
+      "cjk_ratio": {
+        "中文理解": 0.86,
+        "关键词": 0.0,
+        "为什么这样写": 0.77,
+        "读者视角提示": 0.81
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 109,
+        "关键词": 0,
+        "为什么这样写": 63,
+        "读者视角提示": 36
+      },
+      "cjk_ratio": {
+        "中文理解": 0.78,
+        "关键词": 0.0,
+        "为什么这样写": 0.63,
+        "读者视角提示": 0.84
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 97,
+        "关键词": 0,
+        "为什么这样写": 69,
+        "读者视角提示": 35
+      },
+      "cjk_ratio": {
+        "中文理解": 0.77,
+        "关键词": 0.0,
+        "为什么这样写": 0.84,
+        "读者视角提示": 0.56
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 181,
+        "关键词": 0,
+        "为什么这样写": 65,
+        "读者视角提示": 34
+      },
+      "cjk_ratio": {
+        "中文理解": 0.74,
+        "关键词": 0.0,
+        "为什么这样写": 0.57,
+        "读者视角提示": 0.85
+      }
+    }
+  ],
+  "form": {
+    "h1": "29. Chapter 29 - Garrett",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 8,
+    "block_median": 9,
+    "block_range": [
+      4,
+      15
+    ],
+    "profile": "novels",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 8,
+    "quote_long": 1,
+    "segments": 20,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 1318,
+    "block_target": [
+      2,
+      4
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 32 章中位 9、最高 15（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [
+      {
+        "block": "原句5",
+        "words": 113
+      }
+    ],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

@@ -4,64 +4,52 @@
  "text": "notes/books/novels/she-who-was-once-the-sea-by-dana-shea/text/ch18_chapter_18_marella.txt",
  "facts": [
   {
-   "fact": "她抢先拦住准备搭讪独行女读者的目击者兄弟 Perry 与 Simon，化名 Elizabeth 邀聊；带他们穿街离人群耗了许久——犹豫才是这对怂人的兴奋点。",
-   "anchor": "\"I’m Elizabeth.\"",
-   "start": 1879,
-   "end": 1895
+   "fact": "马蕾拉在 Piazza Centrale 附近的拥挤街道上找到了曾旁观她被拖进巷子的那对兄弟，他们正用吸管喝 Aperol Spritz、抽着烟。",
+   "anchor": "near Piazza Centrale, sipping Aperol Spritzes from straws",
+   "start": 247,
+   "end": 304
   },
   {
-   "fact": "巷中猎杀：Perry 脆如细枝秒杀；Simon 拔刀划伤她的脸，她掐颈、咬入、吸到不动；吃饱到视野边缘发微光。",
-   "anchor": "Perry snapped like a twig.",
-   "start": 2700,
-   "end": 2726
+   "fact": "红发瘦高的男子自称 Perry，并介绍身旁的矮个男子是他的兄弟 Simon——两人是兄弟。",
+   "anchor": "I’m Perry. This is my brother Simon.",
+   "start": 1839,
+   "end": 1875
   },
   {
-   "fact": "归家路上她想象 Garrett 的新牙咬进自己喉咙的嫩肉——汗毛在冷风里立起；随即被侧面撞飞：Petra 终于现身。",
-   "anchor": "As I imagined his brand-new, sharp teeth sinking into the tender flesh at my throat",
-   "start": 3730,
-   "end": 3813
+   "fact": "马蕾拉把两兄弟引到暗巷深处，先扭断 Perry 的脖子；Simon 拔刀反抗并划伤她的脸颊，随后被她咬死。",
+   "anchor": "After I’d snapped Perry’s neck and dropped him to the floor",
+   "start": 2865,
+   "end": 2924
   },
   {
-   "fact": "\"Hello, little sea brat.\"——名字尝起来像醋；她稳住声音承认挑衅成功：\"我特意保证你会来。\"",
-   "anchor": "Her name tasted like vinegar.",
-   "start": 4700,
-   "end": 4729
+   "fact": "马蕾拉承认引来 Petra 的注意正是她的目的，这一次她终于成功了。",
+   "anchor": "I had wanted her attention. And in this, at least, I had finally succeeded",
+   "start": 4494,
+   "end": 4568
   },
   {
-   "fact": "Petra 否认被操纵——她来是因为无礼必须有后果；Marella 回敬\"诅咒整整一代人也该有后果\"，Petra 罕见睁大眼随即发笑：\"你还这么愤怒。\"",
-   "anchor": "\"I do not reveal myself based on the whims of a child,\"",
-   "start": 5225,
-   "end": 5280
+   "fact": "马蕾拉当面承认是她以威胁把 Petra 引来，并反呛「诅咒整整一代人也该有后果」。",
+   "anchor": "I threatened you. And you came.",
+   "start": 4969,
+   "end": 5000
   },
   {
-   "fact": "问答间她的护意被拆穿（听到 Garrett 被提起胸口异样）；她退一步被 Petta 注意；女巫乐了：\"我们的塞壬公主要恋爱了。\"",
-   "anchor": "\"Have you become protective of the poor man?\"",
-   "start": 6968,
-   "end": 7013
+   "fact": "Petra 提醒马蕾拉期限还剩五天，并警告她在白白浪费这些天。",
+   "anchor": "You still have five days, dear.",
+   "start": 7615,
+   "end": 7646
   },
   {
-   "fact": "她否认爱——Petra 冷笑接话\"怪物不可能爱上猎人，那样太蠢\"；随后贴脸宣布 \"You still have five days, dear\"，还夸恐惧的味道美味；钟声恰在此时敲响。",
-   "anchor": "\"A monster can’t fall in love with her hunter.",
-   "start": 7481,
-   "end": 7527
+   "fact": "Petra 点破 Garrett 是马蕾拉的 Fratello，并讥讽「怪物不能爱上她的猎人」；马蕾拉否认爱他。",
+   "anchor": "And you believe that your little Fratello friend is going to give it to you?",
+   "start": 6574,
+   "end": 6650
   },
   {
-   "fact": "动机自白：也许无聊、也许爱看你在愚蠢的绝望里挣扎；\"你们肉胎全都可以预测\"——城市是她的棋盘，我们是她的棋子。",
-   "anchor": "\"I like to watch.\"",
-   "start": 8851,
-   "end": 8869
-  },
-  {
-   "fact": "锁喉抵墙、舌尖刮过脖子后，她提出惩罚方案：抓走你的小 Fratello、让你从头再来——\"Don't. Please.\" 两个词出卖了她；女巫追问\"你不是不在乎他吗？\"",
-   "anchor": "\"I could take your little Fratello.",
-   "start": 9704,
-   "end": 9739
-  },
-  {
-   "fact": "契约更新：他可自由直到你失败；失败则你永封石中，他归她所有——\"我会让你看着我把他拿走。\"临别一句：\"Better go get him.\"",
-   "anchor": "\"The bargain isn’t so different,\"",
-   "start": 10813,
-   "end": 10846
+   "fact": "Petra 定下新约：马蕾拉赢得 Garrett 的心便赢得自由；若失败她将被永封石中，Petra 会把 Garrett 占为己有并逼她亲眼看着。",
+   "anchor": "Win his heart, win your freedom.",
+   "start": 10860,
+   "end": 10892
   }
  ]
 }

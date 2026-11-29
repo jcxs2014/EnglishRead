@@ -4,34 +4,52 @@
  "text": "notes/books/novels/she-who-was-once-the-sea-by-dana-shea/text/ch32_epilogue_marella.txt",
  "facts": [
   {
-   "fact": "尾声镜像开篇（序章 \"Once, there was the sea\"）：如今水道早已干涸——回海要坐火车；愈近海她的腿越痒、盐味早于站台到达。",
-   "anchor": "Once, we belonged to the sea.",
-   "start": 29,
-   "end": 58
+   "fact": "水道早已干涸，玛瑞拉一家只能乘火车从罗萨亚前往海岸。",
+   "anchor": "We had to take a train—a train—from Rossaia to the coast",
+   "start": 219,
+   "end": 275
   },
   {
-   "fact": "悬崖环抱的静湾：家人毫不迟疑脱衣跃浪——闪亮的尾鳍差点让她落泪；Garrett 握着她的手不许她冲刺，墨镜下颌线绷紧——他咽下没说出口的话。",
-   "anchor": "pulling clothes from their bodies as they went",
-   "start": 972,
-   "end": 1018
+   "fact": "下火车时加勒特牵着玛瑞拉的手，与她的家人一同快步走向海岸，以免惹人注意。",
+   "anchor": "Garrett held my hand as we disembarked",
+   "start": 450,
+   "end": 488
   },
   {
-   "fact": "她安抚：\"不会是永远。你说不apar多久我就回来\"——\"陆上海上没有任何力量能把我们分开\"；他额头抵着她的额头：\"I’ll always wait for you.\"",
-   "anchor": "I’ll always come for you.",
-   "start": 2008,
-   "end": 2033
+   "fact": "人类早已忘记他们一家的存在，他们也不打算提醒人类。",
+   "anchor": "The humans had long since forgotten we existed",
+   "start": 671,
+   "end": 717
   },
   {
-   "fact": "时跳：她上岸重回人间那天——他等在原地，微笑着，手里拿着那条偷来的红裙——\"ready to welcome me home.\"",
-   "anchor": "he was there, waiting with a smile and a stolen red dress",
-   "start": 2295,
+   "fact": "一家人避开挤满游客的海滩，走到一处峭壁环绕、海水拍岸的安静水湾。",
+   "anchor": "until we reached a quiet inlet surrounded by cliffs",
+   "start": 829,
+   "end": 880
+  },
+  {
+   "fact": "家人们脱去衣服跃入海浪，闪闪发亮的鱼尾让玛瑞拉几乎落泪。",
+   "anchor": "The sight of their tails, shining and bright, nearly brought me to tears",
+   "start": 1053,
+   "end": 1125
+  },
+  {
+   "fact": "加勒特苦笑说两人刚刚找到彼此、共处时间太少，但仍明白回家对她的意义。",
+   "anchor": "It feels like we just found each other",
+   "start": 1637,
+   "end": 1675
+  },
+  {
+   "fact": "玛瑞拉安慰加勒特这次归海不会是永别，她总会回到他身边。",
+   "anchor": "There’s no force on land or sea that could keep us apart",
+   "start": 2034,
+   "end": 2090
+  },
+  {
+   "fact": "后来当玛瑞拉准备好重回陆地与人类共处时，加勒特带着微笑和一条偷来的红裙等她回家。",
+   "anchor": "waiting with a smile and a stolen red dress",
+   "start": 2309,
    "end": 2352
-  },
-  {
-   "fact": "时跳的承接词：他等了。And when the day came that I was ready to once again step ashore and mingle with humans——她终于再次上岸与人类重逢。",
-   "anchor": "He did.",
-   "start": 2198,
-   "end": 2205
   }
  ]
 }

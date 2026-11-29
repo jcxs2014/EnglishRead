@@ -4,52 +4,52 @@
  "text": "notes/books/novels/she-who-was-once-the-sea-by-dana-shea/text/ch17_chapter_17_garrett.txt",
  "facts": [
   {
-   "fact": "图书馆霉味臭蛋味弥漫（地下是古隧道迷宫、游客被臭味赶走）；Garrett 全然不顾卫生，一本本翻 dusty 页找能帮 Marella 的东西——顺带帮他自己。",
-   "anchor": "The library smelled like mold and rotten eggs.",
-   "start": 31,
-   "end": 77
+   "fact": "图书馆建在用途早已被遗忘的古老隧道迷宫之上，地下室玻璃板下保存着数百年前的古石造遗迹。",
+   "anchor": "built atop an ancient labyrinth of old tunnels",
+   "start": 469,
+   "end": 515
   },
   {
-   "fact": "他向 Lucas 隐瞒转化（新牙仍比人类犬齿长）；\"我是怪物\"四个字刚落下，Marella 的脸就浮出来——她不是怪物，那我也不是。",
-   "anchor": "I was a monster.",
-   "start": 1877,
-   "end": 1893
+   "fact": "加勒特的新犬齿仍明显长于人类犬齿，他尽量少开口说话，对卢卡斯隐瞒自己被转化之事。",
+   "anchor": "they were still noticeably longer than human canines",
+   "start": 1423,
+   "end": 1475
   },
   {
-   "fact": "Lucas 的血味让他越来越饿：风扇每转到 Lucas 那侧，房间臭味就被土与铜的咸腥盖过；几小时后皮肤发痒、坐立难安、书读不进。",
-   "anchor": "the salty tang of earth and copper—the smell of life and death",
-   "start": 2352,
-   "end": 2414
+   "fact": "卢卡斯几十年来一直在暗中寻找打破诅咒的方法。",
+   "anchor": "secretly searching for a way to break the curse for decades",
+   "start": 1649,
+   "end": 1708
   },
   {
-   "fact": "Lucas 察觉他 fidgeting like crazy；七点半收工时 Lucas 苦笑\"明天又是新的一天——这话我对自己说了几十年\"。",
-   "anchor": "\"Tomorrow’s another day.\"",
-   "start": 3437,
-   "end": 3462
+   "fact": "卢卡斯的血腥味令加勒特愈发饥饿难耐，他坐立不安，谎称自己只是疲倦。",
+   "anchor": "the smell of Lucas’s blood making me increasingly hungry",
+   "start": 2193,
+   "end": 2249
   },
   {
-   "fact": "楼梯拐角 Lucas 口袋里硬重的东西撞了他胯——像一本书；Lucas 悄悄抽走口袋。\"Lucas 为什么偷书？\"他没问，猜是没准备好分享的线索。",
-   "anchor": "It felt like a book.",
-   "start": 4763,
-   "end": 4783
+   "fact": "卢卡斯看表惊觉已近七点半，两人已在图书馆待了一整天。",
+   "anchor": "It’s nearly seven thirty. We’ve been here all day.",
+   "start": 3137,
+   "end": 3187
   },
   {
-   "fact": "拒绝晚饭的借口出口才发现——他从没告诉过 Lucas 她的名字；Lucas 眼神一闪，随即狡黠地笑：\"As you should.\"",
-   "anchor": "\"I’m going to go see Marella.\"",
-   "start": 4214,
-   "end": 4244
+   "fact": "加勒特婉拒晚餐并说要去见玛瑞拉，话出口才意识到自己从未告诉过卢卡斯她的名字。",
+   "anchor": "I hadn’t told him her name yet",
+   "start": 4307,
+   "end": 4337
   },
   {
-   "fact": "公寓里 Marella 焦躁踱步、先问\"发生了什么\"；他坦白 \"I'm… thirsty\"——她挑明不能无限供血：\"我得先补满自己，空杯子倒不出东西。\"",
-   "anchor": "I can’t pour from an empty cup.",
-   "start": 6854,
-   "end": 6885
+   "fact": "下楼梯相撞时加勒特撞到卢卡斯口袋里硬重如书的物件，卢卡斯悄悄挪开口袋，加勒特怀疑他在偷书。",
+   "anchor": "Why would Lucas be stealing a book?",
+   "start": 4918,
+   "end": 4953
   },
   {
-   "fact": "她的方案：她去杀人、回来喂他；他若同行就得看她杀人——他的血闻声往下沉；她捧脸道别 \"my delicate little Fratello… I'll come back and give you whatever you need\"，暗示暧昧，他知道她知道。",
-   "anchor": "\"You’ll have to watch me kill someone if you do, though.",
-   "start": 7878,
-   "end": 7934
+   "fact": "加勒特到玛瑞拉住处求助说自己快渴死，玛瑞拉让他等一小时、自己出门杀人补足血后再回来喂他，并唤他「亲爱的小 Fratello」。",
+   "anchor": "You wait here, my delicate little Fratello",
+   "start": 8199,
+   "end": 8241
   }
  ]
 }

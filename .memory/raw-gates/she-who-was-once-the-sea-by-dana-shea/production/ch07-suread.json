@@ -4,52 +4,52 @@
  "text": "notes/books/novels/she-who-was-once-the-sea-by-dana-shea/text/ch07_chapter_7_garrett.txt",
  "facts": [
   {
-   "fact": "Garrett 全身剧痛醒来，唯一能定位他的是背下的柔软与头顶的冷空气；亮得让他怀疑天堂——但天堂不该有这么多痛苦。",
-   "anchor": "Everything hurt.",
-   "start": 30,
-   "end": 46
+   "fact": "加勒特（Garrett）在剧痛中醒来，卢卡斯修士（Brother Lucas）递来一杯水，语气近乎觉得有趣。",
+   "anchor": "Brother Lucas’s voice sounded almost amused",
+   "start": 764,
+   "end": 807
   },
   {
-   "fact": "伸向水杯的手几秒后才认出是自己的：割伤淤青、指节肿胀，像职业拳手的手；他随即记起自己已不再是上班族，前夜之事涌回。",
-   "anchor": "it looked like the hand of a prizefighter",
-   "start": 1415,
+   "fact": "加勒特发现自己的手布满割伤淤青、指节肿胀，像职业拳手的手，随即忆起前一夜的事。",
+   "anchor": "with swollen knuckles, it looked like the hand of a prizefighter",
+   "start": 1392,
    "end": 1456
   },
   {
-   "fact": "Lucas 断言：你活着，说明动手的不是\"它们\"；但 Brother Miles 找到他时他几乎没气——组织想知道是谁干的。",
-   "anchor": "whatever did this to you wasn’t one of them.",
-   "start": 2277,
-   "end": 2321
+   "fact": "卢卡斯说迈尔斯修士（Brother Miles）发现加勒特时他已濒死；他还能活着，就说明动手的不是“她们”之一。",
+   "anchor": "when Brother Miles found you, you were nearly not alive",
+   "start": 2350,
+   "end": 2405
   },
   {
-   "fact": "Garrett 供出喷泉五人组：他们当时正在骚扰一个女人，话没说完，闪回先到。",
-   "anchor": "They were harassing a woman, and—",
-   "start": 2793,
-   "end": 2826
+   "fact": "加勒特说明：袭击他的是前几天他们在喷泉边见过、当时正骚扰一名女子的那伙人，对方认出他后群起围攻。",
+   "anchor": "Do you remember those men we saw at the fountain the other day?",
+   "start": 2538,
+   "end": 2601
   },
   {
-   "fact": "闪回修正：高挑短发女人被逼到墙边，但直觉告诉他被困的不是她——是他们被困在她中间。",
-   "anchor": "They had been trapped with her.",
-   "start": 3189,
-   "end": 3220
+   "fact": "卢卡斯告知那伙人当天清晨被发现死亡，地点离加勒特被发现处约一英里；他们被放干血、碎块散落在城北一家夜店外的巷子里。",
+   "anchor": "Those men were found killed early this morning",
+   "start": 3832,
+   "end": 3878
   },
   {
-   "fact": "Lucas 带来死讯：五人清晨被发现死于约一英里外，死状是被放干血、碎块散落夜店外巷子；结论——\"是他们中的一个\"。",
-   "anchor": "It was one of them.",
-   "start": 4172,
-   "end": 4191
+   "fact": "尸块是一名清洁女工倒垃圾时撞见的，警察到场后她仍在尖叫。",
+   "anchor": "A cleaning lady had found them. She was taking out the rubbish",
+   "start": 5100,
+   "end": 5162
   },
   {
-   "fact": "Lucas 推断巷中女人可能就是人鱼，疑点是她为何留一个 Fratelli 活口； Garrett 血液发凉，把同一个问句收进心里自问。",
-   "anchor": "Because why would she leave you, an obvious member of the Fratelli, alive?",
-   "start": 5601,
-   "end": 5675
+   "fact": "卢卡斯怀疑加勒特见过的女子就是“她们”之一——她们看起来就是美丽的女人；何况加勒特是明显的Fratelli成员，她却留他活口。",
+   "anchor": "I think that the woman you saw might have been one of them",
+   "start": 5440,
+   "end": 5498
   },
   {
-   "fact": "审问下 Garrett 第一次说谎，谎话出口比思考更快；只交出\"深色头发\"的半真相，愧疚淌下脊椎却改不了口。",
-   "anchor": "\"I don’t remember.\"",
-   "start": 6260,
-   "end": 6279
+   "fact": "加勒特隐瞒绿眼与黑色短发的记忆，谎称不记得那女子的长相，只说发色深、其余一片模糊。",
+   "anchor": "I genuinely don’t remember what she looked like",
+   "start": 7009,
+   "end": 7056
   }
  ]
 }

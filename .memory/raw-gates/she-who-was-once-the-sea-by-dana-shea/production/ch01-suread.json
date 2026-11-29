@@ -4,52 +4,52 @@
  "text": "notes/books/novels/she-who-was-once-the-sea-by-dana-shea/text/ch01_chapter_1_garrett.txt",
  "facts": [
   {
-   "fact": "Garrett 从图片认知的 Rossaia 是石楼与石板路的迷宫，但实际抵达时城市的死气超出预期；车站无人查票，转身就走毫无阻碍。",
-   "anchor": "I knew from pictures that Rossaia would be a built-up maze of densely populated stone buildings and cobblestone streets.",
-   "start": 30,
-   "end": 150
+   "fact": "加勒特乘火车抵达罗萨亚中央车站，迎面而来的是尿臊与汗味和数百具挤作一团的躯体，整座城显得死气沉沉。",
+   "anchor": "When I stepped out of the train at the central station",
+   "start": 218,
+   "end": 272
   },
   {
-   "fact": "接站人 Brother Lucas 着黑袍红边、头顶红帽，面貌刻满沟壑；人群对他警惕避让——Fratelli 在城里不是陌生人但令人不安。",
-   "anchor": "He wore a long, black robe with red trim and a red cap atop what was left of his thin, graying hair.",
-   "start": 1544,
-   "end": 1644
+   "fact": "在站台上接他的是自称\"独此一人\"的卢卡修士——身穿红边黑袍、头戴红帽的弗拉泰利会士，行了个戏谑的礼并点出加勒特的名字。",
+   "anchor": "He spread his arms slightly and took a mocking bow",
+   "start": 1948,
+   "end": 1998
   },
   {
-   "fact": "Garrett 认真考虑跳回火车直奔亚得里亚海、把这次中年危机变成假期；两个内心声音（没人会知道 vs 我会知道）对峙后，双脚不受指令地跟了上去。",
-   "anchor": "For a moment, I debated not doing exactly that.",
-   "start": 2464,
-   "end": 2511
+   "fact": "加勒特一度想跳回还没开走的火车直奔亚得里亚海、赶回芝加哥，把这段早来的中年危机变成假期，但双脚还是跟着卢卡修士进了城。",
+   "anchor": "continue all the way to the Adriatic Sea",
+   "start": 2610,
+   "end": 2650
   },
   {
-   "fact": "Fratelli 修道院外观与街景无异、没有任何标识；大门锁古怪，只有 Brother Marco 掌握开门诀窍，其余人只会硬拧。",
-   "anchor": "Whatever I expected of the monastery, the Fratelli Monastery was decidedly not it.",
-   "start": 3185,
-   "end": 3267
+   "fact": "趁卢卡修士摸钥匙开门时，加勒特用手机在修道院位置落下图钉、标注为\"家\"，心里却清楚芝加哥多半再也不是家了。",
+   "anchor": "Home, I labeled it, even as my mind fought the designation",
+   "start": 3949,
+   "end": 4007
   },
   {
-   "fact": "门厅是白色大理石圆厅，六扇黑门像轮辐均匀分布，门柱顶摆红玫瑰，上方挂着系列油画。",
-   "anchor": "The room was circular, and the floor was polished white marble, so shiny it could almost be used as a mirror.",
-   "start": 5035,
-   "end": 5144
+   "fact": "修道院内部出乎意料地现代：圆形门厅铺着亮得能照人的白大理石，环形均布六扇黑门，加上身后的主门共七扇，柱顶摆着红玫瑰。",
+   "anchor": "a series of six black doors evenly spaced around the circle",
+   "start": 5189,
+   "end": 5248
   },
   {
-   "fact": "油画按时间讲城史：最左人鱼与人类在古运河边分食面包，越往右越黑暗——孩子尸体冲上岸、鱼人挂上鱼钩，直到最现代的一幅：Fratelli 们联手对抗长鳃尖牙怪。",
-   "anchor": "Each one depicted a different scene—the painting on the furthest left was peaceful.",
-   "start": 5489,
-   "end": 5572
+   "fact": "门厅的一组画从人鱼与人类在古运河边共食，一路画到孩子尸身搁岸、鱼人倒挂钩上，最后是弗拉泰利群起对阵一头灰皮、尖牙、颈侧生鳃的怪物。",
+   "anchor": "facing off against a gray-skinned, fanged monster with gills along its neck",
+   "start": 6129,
+   "end": 6204
   },
   {
-   "fact": "Lucas 揭示画家 Alfredo 年老偏颇夸张；真相更可怕：新月夜出猎的人鱼与常人无异，且多出自 Old King 家族、多数是极美的女人。",
-   "anchor": "\"In reality, they’re much more terrifying because they don’t look like this.",
-   "start": 7009,
-   "end": 7085
+   "fact": "卢卡修士解释画作出自画家阿尔弗雷多修士之手，说他晚年惯于夸张、记忆被自己的偏见扭曲，画最后一幅时至少已有十年没下过\"现场\"。",
+   "anchor": "Brother Alfredo—the artist—was a bit of an exaggerator",
+   "start": 6677,
+   "end": 6731
   },
   {
-   "fact": "Garrett 嘲讽\"邪恶不可能保持美丽\"，Lucas 不答只笑；电梯里 Garrett 盯着怪物发亮的眼睛胃里涌起恐惧，最终承认 monster hunting 就是他的召唤。",
-   "anchor": "\"I can’t imagine that they’d be that beautiful,\"",
-   "start": 7441,
-   "end": 7489
+   "fact": "卢卡修士说真怪物更可怕：新月黑夜出猎时他们与你我无异，且多数出自老国王家族、大多是不幸地极其美丽的女人。",
+   "anchor": "In the darkness of the new moon, when they emerge to hunt",
+   "start": 7086,
+   "end": 7143
   }
  ]
 }

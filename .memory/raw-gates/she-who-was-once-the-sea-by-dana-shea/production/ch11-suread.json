@@ -4,52 +4,52 @@
  "text": "notes/books/novels/she-who-was-once-the-sea-by-dana-shea/text/ch11_chapter_11_garrett.txt",
  "facts": [
   {
-   "fact": "她边走边讲家族史； Garrett 惊讶且略带羞愧地发现自己轻易就信了——毕竟他来这座城市的工作就是找到并杀死\"她这类\"。",
-   "anchor": "Marella relayed her family’s story as we walked through the streets of Rossaia.",
+   "fact": "马雷拉一路在罗赛亚街头向加勒特讲述她家族的故事，加勒特惊讶自己竟轻易相信了她。",
+   "anchor": "Marella relayed her family’s story as we walked through the streets of Rossaia",
    "start": 31,
-   "end": 110
+   "end": 109
   },
   {
-   "fact": "他的自我审判三连：也许是她的赎罪、也许是好奇、也许自己就是那只一有机会就跳船的\"不忠小黄鼠狼\"。",
-   "anchor": "I was simply a disloyal little weasel",
-   "start": 526,
-   "end": 563
+   "fact": "加勒特想到马雷拉本有机会杀死他（除掉又一个弗拉泰利成员）却没有下手。",
+   "anchor": "she’d had an opportunity to kill me",
+   "start": 321,
+   "end": 356
   },
   {
-   "fact": "她的故事把他拽进去：闪光的运河水面、村民把人鱼一个个拖上岸的钩子、母亲走向石巫女、全家被吸进广场雕像。",
-   "anchor": "I saw the glittering waters of Rossaia’s canals",
-   "start": 676,
-   "end": 723
+   "fact": "马雷拉讲到她母亲走近石女巫之后，全家被拉进中央喷泉四周的雕像。",
+   "anchor": "pulled into the statues surrounding the central fountain",
+   "start": 936,
+   "end": 992
   },
   {
-   "fact": "讲到美国男人的猥亵，她脸上一闪而过的羞耻让他胃里泛酸——共情是物理反应。",
-   "anchor": "I felt bile rising in my own stomach",
-   "start": 1150,
-   "end": 1186
+   "fact": "马雷拉描述那个美国男人把手放在她冻僵的身体上，加勒特听得胃里直冒恶心。",
+   "anchor": "She described his hands on her frozen body",
+   "start": 1102,
+   "end": 1144
   },
   {
-   "fact": "她问今晚会下雨吗；他明知不会也不忍浇灭她眼里的希望，答 \"Anything is possible\"；她拆穿 \"You don’t have to humor me\"。",
-   "anchor": "\"Anything is possible.\"",
-   "start": 2413,
-   "end": 2436
-  },
-  {
-   "fact": "雨对她是皮肤记忆：醒着时总要躲雨——聊雨几乎和淋雨一样好；他的问题藏在闲聊后：你现在怎么醒着？今晚不是新月。",
-   "anchor": "It’s been a long time since I’ve felt rain on my actual skin.",
+   "fact": "马雷拉说谈论下雨几乎和真正淋到雨一样——她太久没让雨落到真实皮肤上，醒着时总得躲雨。",
+   "anchor": "It’s been a long time since I’ve felt rain on my actual skin",
    "start": 2678,
-   "end": 2739
+   "end": 2738
   },
   {
-   "fact": "她支吾半晌吐出真相的一半：做了一笔交易——破除诅咒，为期一周，失败后果未知；母亲与石巫女做过交易，从此再没出现。",
-   "anchor": "\"I’ve… made a deal,\"",
-   "start": 3221,
-   "end": 3241
+   "fact": "加勒特追问马雷拉为何此刻醒着：不仅是大白天，今晚也不是新月。",
+   "anchor": "Not only is it daylight, but tonight isn’t the new moon",
+   "start": 2958,
+   "end": 3013
   },
   {
-   "fact": "一天之内第二次不假思索，他开口：我能怎么帮忙？",
-   "anchor": "\"How can I help?\"",
-   "start": 4025,
-   "end": 4042
+   "fact": "马雷拉承认自己为破诅咒做了交易，只有一周时间想办法；她母亲当年与石女巫做了交易后就再没回来。",
+   "anchor": "I have a week to figure out a way to break the curse",
+   "start": 3683,
+   "end": 3735
+  },
+  {
+   "fact": "加勒特当天第二次不假思索地行动，脱口提出要帮忙（How can I help?）。",
+   "anchor": "For the second time that day, I found myself acting without thinking",
+   "start": 3953,
+   "end": 4021
   }
  ]
 }

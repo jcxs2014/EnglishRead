@@ -4,52 +4,52 @@
  "text": "notes/books/novels/she-who-was-once-the-sea-by-dana-shea/text/ch04_chapter_4_marella.txt",
  "facts": [
   {
-   "fact": "月亮曾是维系人鱼的力量（仅次于水）；女巫的诅咒让他们只在月亮面容完全隐没（新月）时才能活动。",
-   "anchor": "the moon called us in like the tide",
-   "start": 48,
-   "end": 83
+   "fact": "女巫诅咒这一族只有在月亮完全消失时才能活动，每月无月之夜她们如期苏醒，全城还有其他选择留下战斗的家族的代表也一同醒来。",
+   "anchor": "Only when it was completely erased could we move again",
+   "start": 373,
+   "end": 427
   },
   {
-   "fact": "Marella 通常最先醒来：脚趾像被千百根针刺、拉筋舒展、石壳从皮肤上剥落；城里其他留守家族的代表也在同一夜复活。",
-   "anchor": "thousands of needles plunging into my skin",
-   "start": 544,
-   "end": 586
+   "fact": "玛瑞拉通常最先醒来，这次也不例外，她不等家人便循着前一天那群男人踉跄离开的路线追出去。",
+   "anchor": "following the same path I’d seen the men take as they stumbled away",
+   "start": 1627,
+   "end": 1694
   },
   {
-   "fact": "女巫对喷泉施了迷障，路人看不见每月一次的复活；偶尔小孩或狗会惊觉半瞬，随即又忘掉。",
-   "anchor": "the witch had glamoured the fountain",
-   "start": 1063,
-   "end": 1099
-  },
-  {
-   "fact": "Marella 去追前一天那五个男人，瞬间好感里只看见\"紧张但勇敢、蓝眼睛急着证明自己\"的男人，提醒自己是 Fratelli 后胃里翻腾。",
+   "fact": "玛瑞拉短暂地对前一天救她的那位 Fratelli 成员——紧张而勇敢、蓝眼睛、急于向年长同伴证明自己——心生好感，随即令她胃里发呕。",
    "anchor": "the human who came to my rescue was one of the Fratelli",
    "start": 1873,
    "end": 1928
   },
   {
-   "fact": "父亲十多年前猎女巫耗尽时间，回来时干渴疲惫，那夜没喝血，从此再没从石头里醒来；已有不止一个族人这样死去——不喂食就永不再醒。",
-   "anchor": "He didn’t drink any blood that night.",
-   "start": 4433,
-   "end": 4470
+   "fact": "姐姐奥蒂娜拦住她警告：那群男人有五个而她只有一个人，别傻去找他们。",
+   "anchor": "there are five of them, and one of you",
+   "start": 3137,
+   "end": 3175
   },
   {
-   "fact": "诅咒最痛的部分：水对复活的人鱼有毒，不能饮不能触；但生存又离不开水——唯一稳定可得的水源是 Blood。",
+   "fact": "父亲在一个无月夜外出猎巫、没喝到血就耗尽了时间，十多年来再未从石头中醒来，此前已有不止一人遭同样命运。",
+   "anchor": "He hadn’t woken from the stone in over a decade",
+   "start": 4169,
+   "end": 4216
+  },
+  {
+   "fact": "女巫诅咒使水成为毒物，她们醒着时不能喝也不能久碰，唯一稳定可得的水源是人类的血。",
    "anchor": "water had become toxic to us",
    "start": 6472,
    "end": 6500
   },
   {
-   "fact": "Marella 的猎食底线：只取\"在她在场时做过错事\"的人的血；不为道德，为让自己感觉是\"好那种怪物\"——但猎物不一定死于喂食。",
-   "anchor": "I never took blood from someone innocent.",
-   "start": 7181,
-   "end": 7222
+   "fact": "玛瑞拉谎称自己在哈佛留学，其实只是随口挑的大学；她勾搭的男子布莱恩自称刚从哈佛毕业，正与朋友们来意大利毕业旅行。",
+   "anchor": "I’d picked a random university that I’d heard Americans mention in previous encounters",
+   "start": 18444,
+   "end": 18530
   },
   {
-   "fact": "俱乐部猎到自称哈佛毕业的 Brian，把他引到暗巷、正要露出犬齿时，他的五个朋友全部从同一扇门涌出；日出渐近，她担心有人逃走报信。",
-   "anchor": "but I invited my friends to join us.",
-   "start": 22043,
-   "end": 22079
+   "fact": "玛瑞拉把布莱恩引到酒吧后巷准备动手，布莱恩请来的朋友们却全部从同一扇门涌出，而日出将至。",
+   "anchor": "Spilling from the same door we’d used were his friends.",
+   "start": 21650,
+   "end": 21705
   }
  ]
 }

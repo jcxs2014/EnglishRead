@@ -4,52 +4,52 @@
  "text": "notes/books/novels/she-who-was-once-the-sea-by-dana-shea/text/ch26_chapter_26_marella.txt",
  "facts": [
   {
-   "fact": "两个清晨后的第三夜，黎明前房间多了呼吸；她抽身裹床单——入侵者是 Ordina（月光下金发），鄙视\"父亲若活着看到——一个 Fratello？\"。",
-   "anchor": "there was someone else in the room with us",
-   "start": 336,
-   "end": 378
+   "fact": "同床共度两个早晨之后，第三个夜晚黎明前 Marella 醒来，察觉屋里还有别人。",
+   "anchor": "On the third night, I woke before dawn, and there was someone else",
+   "start": 292,
+   "end": 358
   },
   {
-   "fact": "Ordina 自己也不知道怎么醒的：在门口醒来、立刻知道要找她——不是新月却清醒；Marella 推断：女巫从不意外行事，这只能是设计——并第一次说出希望：\"She knows I'm close to fulfilling her stupid bargain.\"",
-   "anchor": "\"I woke up at the door",
-   "start": 2170,
-   "end": 2192
+   "fact": "来者是姐姐 Ordina；她斥责 Marella 与一个 Fratello 同床，还庆幸父亲没能活着看到这一幕。",
+   "anchor": "A Fratello, Marella? Really? I would have assumed that you had higher standards",
+   "start": 1448,
+   "end": 1527
   },
   {
-   "fact": "反转：女巫把交易告诉了全家；Ordina 拆穿 love and lust 的差别、\"he used you\"——Marella 说出半个真相被打断：\"You're the one Lucas—\"（Lucas 的旧情人就是 Ordina）。",
-   "anchor": "The Witch told us everything.",
-   "start": 3302,
-   "end": 3331
+   "fact": "Marella 由 Ordina 不逢新月也能醒来推断这是石之女巫的设计，并低声说女巫害怕了，因为她快完成那桩愚蠢的交易。",
+   "anchor": "The Stone Witch didn’t do anything by accident",
+   "start": 2418,
+   "end": 2464
   },
   {
-   "fact": "Ordina 的警告与暴力：Fratelli 专招 sweet and aimless、强道德感好眼缘的人；掐腕到她哭出声、要求保证不沦陷。",
-   "anchor": "\"Promise me you won’t lose yourself to him.\"",
-   "start": 5046,
-   "end": 5090
+   "fact": "Marella 脱口说 Ordina 就是 Lucas 的那位，刚开口就被 Ordina 钳住脸、攥住手腕喝止。",
+   "anchor": "she hissed, twisting around and catching my face with one hand",
+   "start": 4312,
+   "end": 4374
   },
   {
-   "fact": "Garrett 惊起护她、刀指她妹妹；Ordina 看见 elongated canines——\"What did you do?\"；僵持中 Marella 悄悄让妹妹走：\"I've got this. Trust me.\"",
-   "anchor": "he was holding the Fratelli knife",
+   "fact": "Ordina 警告 Fratelli 一族不可信，说这类组织招募的正是甜美迷茫、道德感强、眼神善良的人。",
+   "anchor": "The Fratelli are not to be trusted",
+   "start": 4754,
+   "end": 4788
+  },
+  {
+   "fact": "Marella 的哭喊惊醒 Garrett，他喝令放手，又从衣物中抽出 Fratelli 匕首指向 Ordina；Ordina 看见他的长犬齿震惊失色。",
+   "anchor": "he was holding the Fratelli knife. And it was leveled at my sister",
    "start": 6198,
-   "end": 6231
+   "end": 6264
   },
   {
-   "fact": "Ordina 临别毒针：\"当你把他的人都坑完，希望你能承受后果。他若知道你拿他的自由做交易，还会忠于你吗？\"——摔门 \"I'll see you in the piazza\"。",
-   "anchor": "you bargained with his freedom",
-   "start": 7219,
-   "end": 7249
+   "fact": "Garrett 转刀逼问 Marella 那句话是什么意思；Marella 一开口说交易就发不出声音，只能重复说自己无法告诉他。",
+   "anchor": "She said you bargained with my freedom",
+   "start": 8318,
+   "end": 8356
   },
   {
-   "fact": "崩溃：她想解释交易却发不出声（女巫的禁言）——拳砸墙尖叫；\"She said you bargained with my freedom.\" / \"I did trust you.\" / \"conspiring with your monster sisters? Using me as a bargaining chip?\"——\"I'm done.\"",
-   "anchor": "no sound escaped my throat",
-   "start": 7991,
-   "end": 8017
-  },
-  {
-   "fact": "她追他抓臂求他说不出——他甩开：\"Don't.\"随即后悔；他穿衣跟随 Ordina 的路径离开。",
-   "anchor": "\"I need to leave.\"",
-   "start": 9674,
-   "end": 9692
+   "fact": "Garrett 指责 Marella 与她的怪物姐妹合谋、拿他当交易筹码，宣布退出并让 Lucas 自己收尾，随后穿衣离开。",
+   "anchor": "Lucas can finish the job himself. I’m done.",
+   "start": 9012,
+   "end": 9055
   }
  ]
 }

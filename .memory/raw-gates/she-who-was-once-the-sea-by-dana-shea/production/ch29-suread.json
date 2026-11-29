@@ -4,43 +4,49 @@
  "text": "notes/books/novels/she-who-was-once-the-sea-by-dana-shea/text/ch29_chapter_29_garrett.txt",
  "facts": [
   {
-   "fact": "图书馆地下室等到闭馆——Lucas 不见；游客盯他的黑袍（他提醒自己：他们看的是衣服，不是\"我变成了什么\"）；馆员放 Fratelli 多留。",
-   "anchor": "just my clothes causing them to stare",
-   "start": 537,
-   "end": 574
+   "fact": "加勒特依约到图书馆地下室赴约，等了几个小时始终不见卢卡斯的身影。",
+   "anchor": "The library basement was crowded when I arrived",
+   "start": 31,
+   "end": 78
   },
   {
-   "fact": "七点闭馆疑神疑鬼——\"也许出事了\"摇头不敢想；出馆看喷泉：想象 Marella 困在那张空洞石脸里几百年看世界流过。",
-   "anchor": "Or maybe something is very wrong.",
-   "start": 1544,
-   "end": 1577
+   "fact": "晚上七点图书管理员下来宣布即将闭馆，并说菲拉泰利可以多留一会儿。",
+   "anchor": "At seven, an attendant came downstairs to inform the crowd",
+   "start": 1058,
+   "end": 1116
   },
   {
-   "fact": "白金色一闪——Ordina 橄榄球员式挤过人群直奔图书馆；他鬼使神差跟上；树丛后一扇从没见过的旧门（骨钥匙开门）——他卡住门缝跟进。",
-   "anchor": "like a rugby player",
-   "start": 2785,
-   "end": 2804
+   "fact": "加勒特决定先回菲拉泰利修道院，若卢卡斯到早上仍未回来就召集兄弟会帮忙找人。",
+   "anchor": "I decided to go back to the Fratelli Monastery",
+   "start": 1801,
+   "end": 1847
   },
   {
-   "fact": "硫磺味石阶一路向下；无法听她脚步——单轨同向；弯道处人声拉丁语；女声\"如巨石滚落、如页岩开裂\"——听声认出 Stone Witch；第二个声音 Lucas——他 sounds hurt。",
-   "anchor": "Down and down and down I went.",
-   "start": 4100,
-   "end": 4130
+   "fact": "加勒特在广场上一眼认出正挤开人群朝图书馆走去的玛丽拉的姊妹，便不假思索地跟了上去。",
+   "anchor": "There was no mistaking Marella’s sister",
+   "start": 2604,
+   "end": 2643
   },
   {
-   "fact": "摸刀迈步即被从背后撞倒——裸足、开裂的皮肤、厚实的颈——女巫 flat 开口欢迎第二位 Fratello。",
-   "anchor": "\"The second Fratello has joined us.\"",
-   "start": 6280,
-   "end": 6316
+   "fact": "奥迪娜用一根长骷髅钥匙打开图书馆侧后一扇隐蔽的旧门溜了进去，加勒特卡住门缝跟着进去。",
+   "anchor": "Ordina pulled a long skeleton key from her pocket",
+   "start": 3538,
+   "end": 3587
   },
   {
-   "fact": "Ordina 抱臂红眼圈、低头如道歉；Lucas 肿脸塌坐石椅、袍子堆在身后、目光躲开 Ordina。",
-   "anchor": "She looked down at me like she was apologizing",
-   "start": 6428,
-   "end": 6474
+   "fact": "加勒特在暗处听出通道里的人说的是拉丁语：一个女人嗓音如碎石滚落，他断定是石巫；另一个鼻音浓重、听起来受了伤的说话者正是卢卡斯。",
+   "anchor": "the speaker was definitely Lucas",
+   "start": 5595,
+   "end": 5627
   },
   {
-   "fact": "没看到 Marella 先松了口气（感激她不在场）——然后 Lucas 身后的衣堆微微起伏、一线血渗出——呼吸停住。",
+   "fact": "加勒特拔刀踏入亮处时被人从背后击倒在地，石巫随即宣称第二个菲拉泰利兄弟终于到场。",
+   "anchor": "The second Fratello has joined us",
+   "start": 6281,
+   "end": 6314
+  },
+  {
+   "fact": "加勒特没有看到玛丽拉，却发现卢卡斯身后那堆衣服微微起伏、像有什么在呼吸，布料下渗出一线血迹。",
    "anchor": "the thin line of blood pooling beneath the fabric",
    "start": 7119,
    "end": 7168

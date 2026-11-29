@@ -1,0 +1,234 @@
+{
+  "chapter": 2,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/she-who-was-once-the-sea-by-dana-shea/ch02 marella fountain.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/she-who-was-once-the-sea-by-dana-shea/text/ch02_chapter_2_marella.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "I always wished that we'd been granted the freedom to sleep inside the stone. But that would have been too much of a mer",
+          "ok": true,
+          "pos": 20
+        }
+      ],
+      "words": 72
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "There was an inscription on the base of our fountain-prison, right in front of where I stood, legs crossed and breasts e",
+          "ok": true,
+          "pos": 612
+        },
+        {
+          "text": "It was a lie, of course, one which depicted the Fratelli as heroic holy men who liberated the city from a horde of angry",
+          "ok": true,
+          "pos": 820
+        }
+      ],
+      "words": 98
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "Each time I awoke, I tried to smash the inscription to bits. But it always pulled itself back together with the sunrise,",
+          "ok": true,
+          "pos": 1134
+        }
+      ],
+      "words": 32
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "\"Hey there, beautiful,\" he shouted loudly enough to be heard around the square. As more interested (and a few annoyed) e",
+          "ok": true,
+          "pos": 5542
+        },
+        {
+          "text": "I hated that I could feel the sensation",
+          "ok": true,
+          "pos": 5829
+        }
+      ],
+      "words": 62
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "But mostly, I felt rage. Not a physical thing, but a quiet, rumbling reminder of the humiliation and indignation we were",
+          "ok": true,
+          "pos": 6989
+        },
+        {
+          "text": "He was standing beside me for most of this torturous interaction, but I still made sure to memorize his face. I memorize",
+          "ok": true,
+          "pos": 7184
+        },
+        {
+          "text": "And I prayed a hollow prayer that today was not the last day of their vacation. I needed them to be here tomorrow",
+          "ok": true,
+          "pos": 7400
+        }
+      ],
+      "words": 97
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 77,
+        "关键词": 0,
+        "为什么这样写": 83,
+        "读者视角提示": 50
+      },
+      "cjk_ratio": {
+        "中文理解": 0.75,
+        "关键词": 0.0,
+        "为什么这样写": 0.55,
+        "读者视角提示": 0.85
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 120,
+        "关键词": 0,
+        "为什么这样写": 100,
+        "读者视角提示": 56
+      },
+      "cjk_ratio": {
+        "中文理解": 0.83,
+        "关键词": 0.0,
+        "为什么这样写": 0.81,
+        "读者视角提示": 0.79
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 43,
+        "关键词": 0,
+        "为什么这样写": 97,
+        "读者视角提示": 48
+      },
+      "cjk_ratio": {
+        "中文理解": 0.91,
+        "关键词": 0.0,
+        "为什么这样写": 0.72,
+        "读者视角提示": 0.79
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 85,
+        "关键词": 0,
+        "为什么这样写": 99,
+        "读者视角提示": 52
+      },
+      "cjk_ratio": {
+        "中文理解": 0.84,
+        "关键词": 0.0,
+        "为什么这样写": 0.59,
+        "读者视角提示": 0.8
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 144,
+        "关键词": 0,
+        "为什么这样写": 106,
+        "读者视角提示": 38
+      },
+      "cjk_ratio": {
+        "中文理解": 0.89,
+        "关键词": 0.0,
+        "为什么这样写": 0.8,
+        "读者视角提示": 0.5
+      }
+    }
+  ],
+  "form": {
+    "h1": "02. Chapter 2 - Marella",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 5,
+    "block_median": 9,
+    "block_range": [
+      4,
+      15
+    ],
+    "profile": "novels",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 5,
+    "quote_long": 0,
+    "segments": 9,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 1344,
+    "block_target": [
+      2,
+      4
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 32 章中位 9、最高 15（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

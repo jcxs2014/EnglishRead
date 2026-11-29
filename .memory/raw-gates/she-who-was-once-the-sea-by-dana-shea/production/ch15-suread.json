@@ -4,52 +4,52 @@
  "text": "notes/books/novels/she-who-was-once-the-sea-by-dana-shea/text/ch15_chapter_15_garrett.txt",
  "facts": [
   {
-   "fact": "Garrett 在地板上醒来：脖子按上去像新淤青；想起昨夜的一瞬他弹坐而起，血冲头顶差点再昏——房间的扶手椅里她抱着膝，眼睛凹陷红圈，guarded desperation。",
+   "fact": "加勒特醒来发现自己躺在冰冷坚硬的地板上而非 Fratelli 发的软床垫上，全身疼痛以脖颈最重。",
    "anchor": "the surface beneath me was not the soft down of my Fratelli-issued mattress",
    "start": 371,
    "end": 446
   },
   {
-   "fact": "她声音嘶哑（像嚎了一夜）问他还好吗、倒水时手在抖；指尖相触一瞬她如被烫缩回——他渴到无暇琢磨。",
-   "anchor": "she pulled away like I’d burned her",
-   "start": 2372,
-   "end": 2407
+   "fact": "玛瑞拉给加勒特端来一杯水，他一饮而尽后水在体内如熔岩般灼烧，令他倒地惨叫。",
+   "anchor": "the water as it traced a red-hot path down my throat",
+   "start": 3092,
+   "end": 3144
   },
   {
-   "fact": "水一入喉即成熔岩：红热路径烧过喉咙胸腔落入胃，倒地撞头、弓背暴筋、惨叫声来自他自己。",
-   "anchor": "I began to burn from the inside out",
-   "start": 2712,
-   "end": 2747
+   "fact": "玛瑞拉反复呼喊加勒特的名字并硬掰开他的下巴，灌入温热黏稠、带盐与铜味的液体，灼痛随之平息。",
+   "anchor": "Garrett, I need you to open your mouth",
+   "start": 3928,
+   "end": 3966
   },
   {
-   "fact": "她念他的名字如咒语、道歉连成串；掰开他咬紧的牙灌入温热黏稠、咸铜味的东西——像药膏滑下，所过之处冷却。",
-   "anchor": "\"I’m sorry. I’m sorry.",
-   "start": 3750,
-   "end": 3772
-  },
-  {
-   "fact": "追问下她吐出真相：\"我给了你一些我的（血）\"——他肚子里的东西正在从内到外给他定罪；她只说 \"I’m so sorry.\"",
-   "anchor": "I gave you some of mine.",
+   "fact": "玛瑞拉承认前一晚吸食过量，为了救加勒特的命，她分了一些自己的血给他。",
+   "anchor": "I gave you some of mine",
    "start": 5427,
-   "end": 5451
+   "end": 5450
   },
   {
-   "fact": "镜中人几乎认不出：苍白、红眼、爆了血管、嘴边血渍——掀开唇是一对伸长的犬齿和刚进食的血迹；他咆哮 \"You’ve killed me!\"",
-   "anchor": "a pair of elongated canines",
-   "start": 6218,
+   "fact": "加勒特在镜中看见自己脸色苍白、眼睛泛红、嘴边溅有深红血渍，并长出一对变长的犬齿。",
+   "anchor": "I was greeted with a pair of elongated canines",
+   "start": 6199,
    "end": 6245
   },
   {
-   "fact": "争执升级：她反咬\"你说过知道风险、是你叫我这么做的\"；他骂\"我让你喝血没让你把我变成你们\"；她辩\"只是不想你死\"，他问\"那你为什么不少喝点\"——她低声：\"一旦开始就停不下。而且你尝起来真的很好。\"",
-   "anchor": "\"You said you knew the risks.\"",
-   "start": 6500,
-   "end": 6530
+   "fact": "加勒特怒斥玛瑞拉：他只让她喝他的血，没让她把自己变成她的同类。",
+   "anchor": "I told you to drink from me",
+   "start": 6633,
+   "end": 6660
   },
   {
-   "fact": "\"我宁可你让我死\"换来她的柔软忏悔：从没杀过不该死的人，也不想你成为第一个；他答\"那只会让我更坚定\"——露出新牙：\"我要帮你破除诅咒。\"",
-   "anchor": "I didn’t want you, of all people, to be my first.",
-   "start": 8042,
-   "end": 8091
+   "fact": "玛瑞拉辩称若照原计划狩猎只会少一个该死的坏人游荡在罗赛亚街头，她从未杀过无辜者，也不想加勒特成为她的第一个。",
+   "anchor": "one less bad person roaming the streets of Rossaia",
+   "start": 7708,
+   "end": 7758
+  },
+  {
+   "fact": "加勒特亮出新牙表明来意：他要帮助玛瑞拉打破诅咒。",
+   "anchor": "I’m to help you break the curse",
+   "start": 8385,
+   "end": 8416
   }
  ]
 }

@@ -1,0 +1,55 @@
+{
+ "book": "she-who-was-once-the-sea-by-dana-shea",
+ "chapter": "ch28",
+ "text": "notes/books/novels/she-who-was-once-the-sea-by-dana-shea/text/ch28_chapter_28_marella.txt",
+ "facts": [
+  {
+   "fact": "玛丽拉从猫眼里看到卢卡斯在门外焦躁而绝望地敲门。",
+   "anchor": "Lucas was at the door. I watched him through the peephole",
+   "start": 31,
+   "end": 88
+  },
+  {
+   "fact": "卢卡斯隔着门说，他觉得自己已经想出如何打破诅咒。",
+   "anchor": "I think I figured out how to break the curse",
+   "start": 565,
+   "end": 609
+  },
+  {
+   "fact": "玛丽拉猛地开门把卢卡斯拽进屋、抵到墙上，喝令他开口说话。",
+   "anchor": "I snapped, shoving him up against the wall",
+   "start": 824,
+   "end": 866
+  },
+  {
+   "fact": "卢卡斯感慨眼前的情形和他当年初遇玛丽拉的姊妹时基本一样。",
+   "anchor": "This is basically how your sister and I met",
+   "start": 994,
+   "end": 1037
+  },
+  {
+   "fact": "卢卡斯承认原先假设石巫靠干旱壮大是错的，干旱只是一部分，她真正以饥饿、绝望与贪婪这类渴念为食。",
+   "anchor": "the Stone Witch thrives on drought",
+   "start": 1264,
+   "end": 1298
+  },
+  {
+   "fact": "卢卡斯推断石巫造出传播永恒渴念的怪物，又造出执意消灭它们的菲拉泰利组织，用暴力、复仇与饥饿的循环喂养自己。",
+   "anchor": "she created the Fratelli, an organization desperately trying to destroy you",
+   "start": 2011,
+   "end": 2086
+  },
+  {
+   "fact": "几个世纪前一位菲拉泰利创始成员留下日记并拟定了毁灭石巫的计划，随后被害；官方记录称他被玛丽拉家族的成员放血致死，卢卡斯判断实为石巫所为。",
+   "anchor": "he was exsanguinated. By a member of your family",
+   "start": 3966,
+   "end": 4014
+  },
+  {
+   "fact": "卢卡斯还没来得及讲出原来的计划，房门就被撞飞，玛丽拉摔倒时后脑磕上冰冷的石地板，随即失去意识。",
+   "anchor": "the door to the apartment burst open, flying off its hinges",
+   "start": 4621,
+   "end": 4680
+  }
+ ]
+}

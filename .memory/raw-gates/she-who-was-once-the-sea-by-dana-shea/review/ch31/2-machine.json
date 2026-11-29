@@ -1,0 +1,336 @@
+{
+  "chapter": 31,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/she-who-was-once-the-sea-by-dana-shea/ch31 garrett reunion.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/she-who-was-once-the-sea-by-dana-shea/text/ch31_chapter_31_garrett.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "Her voice spoke my name not with tenderness, but with urgency and remorse. I couldn't remember why she was sad",
+          "ok": true,
+          "pos": 383
+        },
+        {
+          "text": "Then, slowly, the voice changed. It shifted into something deeper, less urgent and more annoyed—authoritative and mascul",
+          "ok": true,
+          "pos": 494
+        },
+        {
+          "text": "\"Ehi! Signore! Si Svegli!\" He was telling me to wake up, which made no sense, because I didn't feel like I was sleeping",
+          "ok": true,
+          "pos": 709
+        },
+        {
+          "text": "I felt like I was dead",
+          "ok": true,
+          "pos": 827
+        }
+      ],
+      "words": 69
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "They helped lift me, both of them looking like they'd rather be anywhere than dealing with what they perceived to be a d",
+          "ok": true,
+          "pos": 1788
+        },
+        {
+          "text": "\"I'm okay. Low blood sugar,\" I lied",
+          "ok": true,
+          "pos": 2020
+        },
+        {
+          "text": "I wasn't sure if they understood me, but they patted me on the shoulder and left, clearly relieved to be rid of me",
+          "ok": true,
+          "pos": 2054
+        },
+        {
+          "text": "It was late. Or very early. The sky was dark, but I couldn't hear the usual sounds of late-night revelers traveling from",
+          "ok": true,
+          "pos": 2169
+        }
+      ],
+      "words": 84
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "The sudden sensation of my blood hardening and stilling all at once left me petrified and trapped to watch as Marella an",
+          "ok": true,
+          "pos": 2514
+        },
+        {
+          "text": "And then",
+          "ok": true,
+          "pos": 2733
+        },
+        {
+          "text": "Nothing",
+          "ok": true,
+          "pos": 2743
+        },
+        {
+          "text": "And then, I woke up here",
+          "ok": true,
+          "pos": 2752
+        }
+      ],
+      "words": 51
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "At first, she looked right past me",
+          "ok": true,
+          "pos": 3901
+        },
+        {
+          "text": "Then, her head whipped around. Her mouth fell open. The light from the moon reflected off her face, making her look like",
+          "ok": true,
+          "pos": 3937
+        },
+        {
+          "text": "Finally, her expression transformed. Her lips, which had been pulled into a tight frown, rose to form the most beautiful",
+          "ok": true,
+          "pos": 4075
+        }
+      ],
+      "words": 58
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "Disregarding the stiffness and pain I still felt, I ran as fast as I could. I couldn't move quickly enough. Even as I sp",
+          "ok": true,
+          "pos": 4256
+        },
+        {
+          "text": "But then our fingers met, and we crashed into one another, arms finding purchase, hands tangling in hair, and lips press",
+          "ok": true,
+          "pos": 4472
+        },
+        {
+          "text": "\"You're alive,\" she whispered into my neck, like she still couldn't quite believe it. \"How are you alive?\"",
+          "ok": true,
+          "pos": 4639
+        }
+      ],
+      "words": 90
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "All that mattered was that we were here",
+          "ok": true,
+          "pos": 5026
+        },
+        {
+          "text": "We were alive",
+          "ok": true,
+          "pos": 5067
+        },
+        {
+          "text": "We were free",
+          "ok": true,
+          "pos": 5082
+        },
+        {
+          "text": "And we were together",
+          "ok": true,
+          "pos": 5096
+        },
+        {
+          "text": "And there, under the light of the moon, I took her face in my hand and kissed her fully, no teeth, no hunger, and no cur",
+          "ok": true,
+          "pos": 5118
+        },
+        {
+          "text": "Just the promise of a mortal lifespan",
+          "ok": true,
+          "pos": 5253
+        },
+        {
+          "text": "Together",
+          "ok": true,
+          "pos": 5108
+        }
+      ],
+      "words": 60
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 84,
+        "关键词": 0,
+        "为什么这样写": 77,
+        "读者视角提示": 29
+      },
+      "cjk_ratio": {
+        "中文理解": 0.74,
+        "关键词": 0.0,
+        "为什么这样写": 0.86,
+        "读者视角提示": 0.69
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 96,
+        "关键词": 0,
+        "为什么这样写": 73,
+        "读者视角提示": 38
+      },
+      "cjk_ratio": {
+        "中文理解": 0.8,
+        "关键词": 0.0,
+        "为什么这样写": 0.65,
+        "读者视角提示": 0.72
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 59,
+        "关键词": 0,
+        "为什么这样写": 69,
+        "读者视角提示": 38
+      },
+      "cjk_ratio": {
+        "中文理解": 0.69,
+        "关键词": 0.0,
+        "为什么这样写": 0.48,
+        "读者视角提示": 0.86
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 104,
+        "关键词": 0,
+        "为什么这样写": 77,
+        "读者视角提示": 40
+      },
+      "cjk_ratio": {
+        "中文理解": 0.82,
+        "关键词": 0.0,
+        "为什么这样写": 0.67,
+        "读者视角提示": 0.83
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 107,
+        "关键词": 0,
+        "为什么这样写": 78,
+        "读者视角提示": 31
+      },
+      "cjk_ratio": {
+        "中文理解": 0.82,
+        "关键词": 0.0,
+        "为什么这样写": 0.76,
+        "读者视角提示": 0.79
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 70,
+        "关键词": 0,
+        "为什么这样写": 68,
+        "读者视角提示": 46
+      },
+      "cjk_ratio": {
+        "中文理解": 0.74,
+        "关键词": 0.0,
+        "为什么这样写": 0.47,
+        "读者视角提示": 0.87
+      }
+    }
+  ],
+  "form": {
+    "h1": "31. Chapter 31 - Garrett",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 6,
+    "block_median": 9,
+    "block_range": [
+      4,
+      15
+    ],
+    "profile": "novels",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 6,
+    "quote_long": 0,
+    "segments": 25,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 980,
+    "block_target": [
+      2,
+      3
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 32 章中位 9、最高 15（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

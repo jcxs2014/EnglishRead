@@ -4,52 +4,52 @@
  "text": "notes/books/novels/she-who-was-once-the-sea-by-dana-shea/text/ch05_chapter_5_garrett.txt",
  "facts": [
   {
-   "fact": "Garrett 整夜巡城后疲惫欲归，情绪两头拉扯：渴望找到活干 vs 对匕首毫无信心——刺练习假人都会让他的手在破皮瞬间畏缩。",
-   "anchor": "I’d sunk it into the practice dummy plenty of times",
-   "start": 787,
-   "end": 838
+   "fact": "卢卡斯修士在首夜巡逻中途把加勒特独自留下，说自己撞上任何东西的几率是百万分之一，并称训练新人的特权就是让新人接手巡逻、自己早早歇夜。",
+   "anchor": "The chances of you running into anything are a million to one.",
+   "start": 1590,
+   "end": 1652
   },
   {
-   "fact": "Lucas 早早弃他回家：陪新人训练的\"福利\"就是新人顶班、自己在最难的夜里早睡；Garrett 独自游荡，黑袍在无人缓冲时显得格外刺眼。",
-   "anchor": "You get to have them take over patrol while you get an early night",
-   "start": 1782,
-   "end": 1848
+   "fact": "凌晨五点刚过，加勒特从手机应用得知距日出只剩一小时左右，便决定返回驻地。",
+   "anchor": "It was just after five in the morning",
+   "start": 2332,
+   "end": 2369
   },
   {
-   "fact": "凌晨五点，左巷的动静被他先解释成嗑药的夜店客；后巷太暗只能看见形状轮廓，正当他要离开时，内心的刺感让脚步慢了下来。",
-   "anchor": "Surely it was just a group of clubbers who had snuck outside",
-   "start": 3286,
-   "end": 3346
+   "fact": "加勒特在暗巷听见一群兴奋的男声和一个紧张的女声，判断巷尾被围的女子并非自愿。",
+   "anchor": "she was not a willing participant",
+   "start": 4196,
+   "end": 4229
   },
   {
-   "fact": "巷尾一个女人的声音紧张而清晰，与男人们的兴奋形成对照—— Garrett 确认她并非自愿；怒气在耳后擂鼓。",
-   "anchor": "Whatever was happening at the end of this alley, she was not a willing participant.",
-   "start": 4147,
-   "end": 4230
+   "fact": "加勒特认出带头的男声正是前一天与卢卡斯修士一起从喷泉赶走的那个男人。",
+   "anchor": "the one Brother Lucas and I had chased away from the fountain",
+   "start": 4567,
+   "end": 4628
   },
   {
-   "fact": "认出声音正是昨天被赶离喷泉的男人——\"perversion 不限于无生命物\"；他推断其余围拢者就是那群起哄的朋友。",
-   "anchor": "It was the man from the day before, the one Brother Lucas and I had chased away from the fountain.",
-   "start": 4531,
-   "end": 4629
+   "fact": "加勒特辨认出巷中共有五个男人，自觉即使有突袭和武器也无把握同时应付这么多人。",
+   "anchor": "There were five of them that I could make out",
+   "start": 5207,
+   "end": 5252
   },
   {
-   "fact": "五对一， Garrett 用 Batman 自嘲劝退自己；但那句 \"I'm not really asking, honey\" 的轻易威胁从他腹底挖出原始怒气，他拔出匕首。",
-   "anchor": "unearthed a primal sort of rage somewhere deep within my belly",
-   "start": 6017,
-   "end": 6079
+   "fact": "被围困的女子留黑色短发，在暗光下发亮，神情竟是恼怒而非惊恐。",
+   "anchor": "Her short, black hair gleamed in the low light, and she looked… annoyed.",
+   "start": 6750,
+   "end": 6822
   },
   {
-   "fact": "现身后被讥笑成\"昨天那个怪人\"，交手几合就被打倒在地；群殴拳脚交加，他看见短发黑发女人朝反方向慢慢溜走——为此自豪。",
-   "anchor": "\"It’s one of those freaks from yesterday.\"",
-   "start": 7150,
-   "end": 7192
+   "fact": "加勒特贸然现身失去突袭优势，男人们认出他是昨天那个怪人后一拥而上把他打倒围殴，其间他看到女子趁机朝相反方向溜走。",
+   "anchor": "one of those freaks from yesterday",
+   "start": 7156,
+   "end": 7190
   },
   {
-   "fact": "濒临失去意识时，他听到一声凶狠的撕裂与集体惨叫，拳脚骤停；湿热的液体溅上脸，温存地熨过眉骨，把他熨进超越感觉的地方。",
-   "anchor": "Just before the blackness completely overcame me",
-   "start": 8710,
-   "end": 8758
+   "fact": "加勒特昏迷前听到猛烈的撕裂声和成片的恐惧尖叫，某种湿热液体泼上脸庞，围殴随即停止。",
+   "anchor": "I heard a vicious ripping, followed by the collective sounds of terrified screams",
+   "start": 8760,
+   "end": 8841
   }
  ]
 }

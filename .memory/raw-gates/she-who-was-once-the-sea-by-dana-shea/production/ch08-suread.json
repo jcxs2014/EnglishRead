@@ -4,49 +4,49 @@
  "text": "notes/books/novels/she-who-was-once-the-sea-by-dana-shea/text/ch08_chapter_8_marella.txt",
  "facts": [
   {
-   "fact": "任务期限开门见山：一周之内让那个男人爱上她——她自认近乎不可能；广场边喝着几百年来第一口日光下的卡布奇诺。",
-   "anchor": "I had one week.",
-   "start": 30,
-   "end": 45
+   "fact": "马瑞拉只有一周时间让那个男人爱上她——这是石女巫交代的任务，近乎不可能；而她已几个世纪没感到阳光照在皮肤上。",
+   "anchor": "one week to make a man fall in love with me",
+   "start": 139,
+   "end": 182
   },
   {
-   "fact": "她远望广场雕像——父亲与姐妹仍冻在原处；长期独猎让她几乎忘了一些姐妹的声音，只有 Ordina 的唠叨还在脑内。",
+   "fact": "广场上人群围着的雕像里冻着马瑞拉的父亲与姐妹们；她惯于独自狩猎，与她们极少接触，已快忘掉几个姐妹的声音。",
    "anchor": "a denser group of people surrounded the statue where my father and sisters were frozen",
    "start": 667,
    "end": 753
   },
   {
-   "fact": "Petra 的任务条款：找到 Fratello、七天让他爱上她 → 全族获释、自由行走陆地、重新触碰水与阳光、可选择回到海里。",
+   "fact": "姐妹中唯有奥尔迪娜（Ordina）是例外，马瑞拉脑中回响着她的声音，责备自己闲坐，并催促“找到那个Fratello”。",
+   "anchor": "Ordina, of course, was the exception",
+   "start": 1086,
+   "end": 1122
+  },
+  {
+   "fact": "石女巫开出的条件是：找到Fratello并在七天内让他爱上马瑞拉；成功则家人与全城被困者获自由——无需再以人为食、可触水沐光、也可重返大海。",
    "anchor": "make him fall in love with me in just seven days",
    "start": 1386,
    "end": 1434
   },
   {
-   "fact": "她不信约——上一次契约就被字面兑现坑过；昨夜女巫自称\"我不是怪物\"，随即咧开与石板路同色的斑点尖牙。",
-   "anchor": "\"I’m not a monster.\"",
-   "start": 2233,
-   "end": 2253
+   "fact": "前夜日出前，马瑞拉在冻成石头与接受交易之间别无选择，握上手后女巫随风消失，只留刺耳笑声与掌心刺痛。",
+   "anchor": "leaving nothing behind but a grinding laugh and a stinging sensation",
+   "start": 2796,
+   "end": 2864
   },
   {
-   "fact": "黎明前的抉择：冻在原地像父亲那样永困，或接约买一周自由；握手后女巫随风而散，只留下磨牙般的笑声与掌心的刺痛。",
-   "anchor": "I had taken the deal, not because I believed it plausible, but because I was terrified of the alternative.",
-   "start": 2635,
-   "end": 2741
+   "fact": "马瑞拉在Piazza Centrale喝完卡布奇诺，趁店员忙于接待一群顾客溜出店门，没有付钱。",
+   "anchor": "I took the opportunity to slip away from the table without paying",
+   "start": 3302,
+   "end": 3367
   },
   {
-   "fact": "女巫配发的行头刻意土气：不合身的棕裤、细带黑背心、旧背包——路人目光证实这不是时尚选择。",
-   "anchor": "The Witch had not seen fit to give me attractive clothes this time around.",
-   "start": 4483,
-   "end": 4557
+   "fact": "女巫这次没给她像样的衣服：不合身的棕裤、细带黑紧身上衣加一只旧皮背包；她在橱窗看中一条及膝紧身红裙。",
+   "anchor": "she’d put me in ill-fitting brown trousers and a tight black top with thin straps",
+   "start": 4567,
+   "end": 4648
   },
   {
-   "fact": "商店偷裙流程：橱窗驻足→进店→被领进试衣间→褪下旧衣换上红裙→旧衣罩在外面→趁店员分心走向大门。",
-   "anchor": "Once I was ensconced in the private room, I peeled off the clothes",
-   "start": 6684,
-   "end": 6750
-  },
-  {
-   "fact": "门口一声 \"Grazie\" 让她泄气但混出了门；拐角前自认得手，身后一声喊、一只手扣住她的上臂——Shit.",
+   "fact": "马瑞拉试穿红裙后把裙子藏在外衣与背包下走出店门，刚要混入人群，身后一声喊，一只手紧紧抓住了她的上臂。",
    "anchor": "a firm hand clamped down upon my upper arm",
    "start": 9003,
    "end": 9045

@@ -4,70 +4,52 @@
  "text": "notes/books/novels/she-who-was-once-the-sea-by-dana-shea/text/ch19_chapter_19_garrett.txt",
  "facts": [
   {
-   "fact": "等待的煎熬里饥饿之外生出恐惧——怕的是她：迷城某处她独自一人、她需要我；这个念头啃咬着他。",
-   "anchor": "The fear I felt wore Marella’s face",
-   "start": 877,
-   "end": 912
+   "fact": "加雷特在公寓里焦躁地来回踱步——马蕾拉离开数小时未归，他在饥饿之外对她生出了恐惧。",
+   "anchor": "as I paced back and forth in the little apartment",
+   "start": 107,
+   "end": 156
   },
   {
-   "fact": "他盘算对楼下独居病弱老妇下手（Fratelli 常给她送菜）——泪眼中自问 \"Is Marella's life really worth more than this woman's?\"，良心的答案让他自己都吃惊：是。",
-   "anchor": "Yes.",
-   "start": 2103,
-   "end": 2107
+   "fact": "加雷特决定先猎食再找她，目标选中楼下独居的病弱老妇——Fratelli 巡查公寓时偶尔替她带杂货，他打算给她一个速死。",
+   "anchor": "She was old and sick—the Fratelli sometimes brought her groceries",
+   "start": 1530,
+   "end": 1595
   },
   {
-   "fact": "拧开门把正撞上她归来：头发歪斜、尘土与抓痕满身；他抓住她的手腕拉进门内抵上墙。",
-   "anchor": "She was there.",
-   "start": 2473,
-   "end": 2487
+   "fact": "加雷特开门正撞上归来的马蕾拉——头发凌乱、满身尘土和抓痕——他把她拉进门内逼问去向。",
+   "anchor": "Hair askew, covered in dirt and scratches, looking at me with those bright green eyes",
+   "start": 2488,
+   "end": 2573
   },
   {
-   "fact": "逼问行踪——她嘴唇费力才张开：\"石巫女。她知道我们在干什么，而且很不高兴。\"他脸上的血瞬间流干。",
-   "anchor": "\"The Stone Witch.\"",
-   "start": 3746,
-   "end": 3764
+   "fact": "马蕾拉艰难吐实：延误她的是「石女巫」（The Stone Witch），后者已经知道两人在做什么且并不高兴。",
+   "anchor": "She knows what we’re doing.",
+   "start": 3874,
+   "end": 3901
   },
   {
-   "fact": "他为伤道歉；她苦涩地提醒他该进食了；他额贴她的颈听血搏，不敢咬——她僵如当年的雕像，随后缓缓环住他的背。",
-   "anchor": "\"You need to feed,\"",
-   "start": 4503,
-   "end": 4522
+   "fact": "马蕾拉说他需要进食，主动把他的嘴按向自己的颈侧，加雷特顺从地吸血。",
+   "anchor": "she pressed my mouth against her neck, and I gave in",
+   "start": 5521,
+   "end": 5573
   },
   {
-   "fact": "\"我很抱歉你受伤，我绝不想这种事发生\"——她揪着他的头发把他的嘴按上自己的颈，一个字：喝。",
-   "anchor": "\"Drink.\"",
-   "start": 5499,
-   "end": 5507
+   "fact": "喂血演变成亲密：马蕾拉没有阻止，加雷特拉下她的衣料、解开她的肩带，两人拥吻着倒在床上。",
+   "anchor": "I pulled the fabric down entirely, so that her bare breast",
+   "start": 7060,
+   "end": 7118
   },
   {
-   "fact": "第一口就让他好无数倍；快感与餍足熔在那一点上；他髋部压上她、听见她的喘息——不像痛的喘息；肩带被慢慢拉下。",
-   "anchor": "It was ecstasy.",
-   "start": 6074,
-   "end": 6089
+   "fact": "加雷特骤然抽身惊醒——他来 Rossaia 是为寻找使命，是 Fratelli 给了他锚点和目标。",
+   "anchor": "This wasn't what I came to Rossaia to do",
+   "start": 10354,
+   "end": 10394
   },
   {
-   "fact": "她低唤他的名字像睡醒——世界忽然有了颜色；吻如濒死之渴，他回吻如她是所有问题的答案——\"Because maybe she was.\"",
-   "anchor": "\"Garrett.\"",
-   "start": 7408,
-   "end": 7418
-  },
-  {
-   "fact": "她第三次唤他，这次 soft/quiet/gentle——他抬头看她：唇肿发乱、肩带垂落；拇指擦过他的颧骨——体内什么东西倾斜，\"可怕的一瞬，我觉得自己在坠落\"。",
-   "anchor": "For a terrifying moment, I felt like I was falling.",
-   "start": 9854,
-   "end": 9905
-  },
-  {
-   "fact": "他惊醒跳下床——Fratelli 是他的锚、他的 purpose；\"难道一个漂亮女人的微笑就能毁掉这一切？我是那么不忠？\"",
-   "anchor": "What the fuck am I doing?",
-   "start": 10128,
-   "end": 10153
-  },
-  {
-   "fact": "两人同时说\"对不起\"；她拉起床单护住胸口——\"她很危险\"，但他怕的不是牙，是她眼里的那种光——怕它有能力把他完全拆散；他夺门而逃。",
-   "anchor": "I was afraid that it might have the power to completely unravel me.",
-   "start": 11369,
-   "end": 11436
+   "fact": "两人同时说出「对不起」，随后加雷特夺门而出，跑进了夜色里。",
+   "anchor": "I sprinted across the room, ripped open the door, and ran out into the night",
+   "start": 11513,
+   "end": 11589
   }
  ]
 }

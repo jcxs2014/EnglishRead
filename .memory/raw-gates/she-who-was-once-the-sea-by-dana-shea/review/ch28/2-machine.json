@@ -1,0 +1,237 @@
+{
+  "chapter": 28,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/she-who-was-once-the-sea-by-dana-shea/ch28 marella diary.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/she-who-was-once-the-sea-by-dana-shea/text/ch28_chapter_28_marella.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "Speak,\" I snapped, shoving him up against the wall. I'd had enough of these men and their self righteousness",
+          "ok": true,
+          "pos": 791
+        },
+        {
+          "text": "He looked down at my hands on his chest before shaking his head. \"This is basically how your sister and I met.\" His voic",
+          "ok": true,
+          "pos": 899
+        },
+        {
+          "text": "I loosened my grip on his cloak but didn't respond, raising my eyebrows to encourage him to continue",
+          "ok": true,
+          "pos": 1048
+        }
+      ],
+      "words": 67
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "He trailed off, and I shook him slightly. \"Continue.\"",
+          "ok": true,
+          "pos": 1587
+        },
+        {
+          "text": "\"We were right. It's hunger,\" he said, voice growing low once more. \"Desperation. Greed. She wants the city to crave wat",
+          "ok": true,
+          "pos": 1639
+        }
+      ],
+      "words": 95
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "And she destroyed him,\" he whispered. \"Or, if she didn't, she had him destroyed. It's difficult to say. The last entry i",
+          "ok": true,
+          "pos": 3535
+        },
+        {
+          "text": "\"What happened to him?\"",
+          "ok": true,
+          "pos": 3813
+        },
+        {
+          "text": "\"The official records indicate that he was exsanguinated. By a member of your family.\"",
+          "ok": true,
+          "pos": 3835
+        },
+        {
+          "text": "I shook my head, and he nodded. \"I thought not. And so, it had to have been her.\"",
+          "ok": true,
+          "pos": 3920
+        }
+      ],
+      "words": 92
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "\"She thrives on yearning,\" I finally said, finally understanding the motive behind her bargain with me. \"In any way she ",
+          "ok": true,
+          "pos": 4173
+        },
+        {
+          "text": "\"Exactly.\"",
+          "ok": true,
+          "pos": 4367
+        },
+        {
+          "text": "I exhaled a long, slow breath. \"Then tell me,\" I whispered. \"What was the original plan?\"",
+          "ok": true,
+          "pos": 4376
+        },
+        {
+          "text": "But before he could begin to explain, the door to the apartment burst open, flying off its hinges and sending us both tu",
+          "ok": true,
+          "pos": 4462
+        },
+        {
+          "text": "I felt my head crack against the cold stone floor and then I remembered nothing more",
+          "ok": true,
+          "pos": 4606
+        }
+      ],
+      "words": 97
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 80,
+        "关键词": 0,
+        "为什么这样写": 71,
+        "读者视角提示": 46
+      },
+      "cjk_ratio": {
+        "中文理解": 0.82,
+        "关键词": 0.0,
+        "为什么这样写": 0.66,
+        "读者视角提示": 0.72
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 135,
+        "关键词": 0,
+        "为什么这样写": 70,
+        "读者视角提示": 37
+      },
+      "cjk_ratio": {
+        "中文理解": 0.78,
+        "关键词": 0.0,
+        "为什么这样写": 0.64,
+        "读者视角提示": 0.71
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 116,
+        "关键词": 0,
+        "为什么这样写": 81,
+        "读者视角提示": 40
+      },
+      "cjk_ratio": {
+        "中文理解": 0.72,
+        "关键词": 0.0,
+        "为什么这样写": 0.68,
+        "读者视角提示": 0.87
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 153,
+        "关键词": 0,
+        "为什么这样写": 93,
+        "读者视角提示": 47
+      },
+      "cjk_ratio": {
+        "中文理解": 0.77,
+        "关键词": 0.0,
+        "为什么这样写": 0.75,
+        "读者视角提示": 0.78
+      }
+    }
+  ],
+  "form": {
+    "h1": "28. Chapter 28 - Marella",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 4,
+    "block_median": 9,
+    "block_range": [
+      4,
+      15
+    ],
+    "profile": "novels",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 4,
+    "quote_long": 0,
+    "segments": 14,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 875,
+    "block_target": [
+      2,
+      3
+    ],
+    "block_hint": "块数 4 偏离本书常见区间 4–14（本书 32 章中位 9、最高 15（同类书按本书分布判））"
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 32 章中位 9、最高 15（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

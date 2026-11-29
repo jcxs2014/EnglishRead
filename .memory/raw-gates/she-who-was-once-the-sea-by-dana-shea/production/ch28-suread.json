@@ -4,34 +4,52 @@
  "text": "notes/books/novels/she-who-was-once-the-sea-by-dana-shea/text/ch28_chapter_28_marella.txt",
  "facts": [
   {
-   "fact": "Lucas 猫眼外焦躁左右看、敲门 desperate——\"我想我已经想出怎么破咒\"；她拽领子进门抵墙 \"Speak\"——\"这基本上就是我和你妹妹相遇的方式\"。",
+   "fact": "玛丽拉从猫眼里看到卢卡斯在门外焦躁而绝望地敲门。",
+   "anchor": "Lucas was at the door. I watched him through the peephole",
+   "start": 31,
+   "end": 88
+  },
+  {
+   "fact": "卢卡斯隔着门说，他觉得自己已经想出如何打破诅咒。",
    "anchor": "I think I figured out how to break the curse",
    "start": 565,
    "end": 609
   },
   {
-   "fact": "研究修正：drought 只是部分——真答案是 hunger/desperation/greed；她造人鱼散播永恒的绝望（自由与进食之欲）、又造 Fratelli 猎你们——\"一个暴力、复仇与饥饿的循环，灌进她干涸的心，让她越来越强\"。",
-   "anchor": "\"We were right. It’s hunger,\"",
-   "start": 1685,
-   "end": 1714
+   "fact": "玛丽拉猛地开门把卢卡斯拽进屋、抵到墙上，喝令他开口说话。",
+   "anchor": "I snapped, shoving him up against the wall",
+   "start": 824,
+   "end": 866
   },
   {
-   "fact": "出处：几百年前 Fratelli 元老日记——他觉得猎\"被诅咒者\"而非\"下咒者\"说不通；元老曾邀女巫参会（她是合作者）；观察到她在权力斗争的房间里能量高涨、下雨时更弱——并制定了毁灭她的计划。",
-   "anchor": "He kept a diary.",
-   "start": 2731,
-   "end": 2747
+   "fact": "卢卡斯感慨眼前的情形和他当年初遇玛丽拉的姊妹时基本一样。",
+   "anchor": "This is basically how your sister and I met",
+   "start": 994,
+   "end": 1037
   },
   {
-   "fact": "元老结局：日记断在计划篇，再无后文；官方记录说他是被\"你家族的一员\"放血而死——\"I thought not. And so, it had to have been her.\"（女巫杀的或借刀）",
-   "anchor": "\"The official records indicate that he was exsanguinated.",
-   "start": 3930,
-   "end": 3987
+   "fact": "卢卡斯承认原先假设石巫靠干旱壮大是错的，干旱只是一部分，她真正以饥饿、绝望与贪婪这类渴念为食。",
+   "anchor": "the Stone Witch thrives on drought",
+   "start": 1264,
+   "end": 1298
   },
   {
-   "fact": "Marella 的总结：\"她以渴望为食——用一切手段让人觉得缺了什么\"——\"Exactly.\"；\"Then tell me. What was the original plan?\"——话音未落门被撞飞，两人摔开，她后脑磕上冷石地板，眼前一黑。",
-   "anchor": "\"She thrives on yearning,\"",
-   "start": 4278,
-   "end": 4304
+   "fact": "卢卡斯推断石巫造出传播永恒渴念的怪物，又造出执意消灭它们的菲拉泰利组织，用暴力、复仇与饥饿的循环喂养自己。",
+   "anchor": "she created the Fratelli, an organization desperately trying to destroy you",
+   "start": 2011,
+   "end": 2086
+  },
+  {
+   "fact": "几个世纪前一位菲拉泰利创始成员留下日记并拟定了毁灭石巫的计划，随后被害；官方记录称他被玛丽拉家族的成员放血致死，卢卡斯判断实为石巫所为。",
+   "anchor": "he was exsanguinated. By a member of your family",
+   "start": 3966,
+   "end": 4014
+  },
+  {
+   "fact": "卢卡斯还没来得及讲出原来的计划，房门就被撞飞，玛丽拉摔倒时后脑磕上冰冷的石地板，随即失去意识。",
+   "anchor": "the door to the apartment burst open, flying off its hinges",
+   "start": 4621,
+   "end": 4680
   }
  ]
 }

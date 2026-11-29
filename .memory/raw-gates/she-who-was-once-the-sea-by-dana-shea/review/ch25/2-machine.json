@@ -1,0 +1,382 @@
+{
+  "chapter": 25,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/she-who-was-once-the-sea-by-dana-shea/ch25 garrett unravel.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/she-who-was-once-the-sea-by-dana-shea/text/ch25_chapter_25_garrett.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "I half expected her to leave me outside, and the thought filled me with fear. How could I go back after what I'd done",
+          "ok": true,
+          "pos": 481
+        },
+        {
+          "text": "I was supposed to be hunting monsters. Not humans",
+          "ok": true,
+          "pos": 599
+        },
+        {
+          "text": "He was a monster",
+          "ok": true,
+          "pos": 650
+        },
+        {
+          "text": "Marella's words pushed into my thoughts",
+          "ok": true,
+          "pos": 668
+        }
+      ],
+      "words": 46
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "Finally, the door slammed behind us, and the knowledge that we were alone was enough for me to come unraveled",
+          "ok": true,
+          "pos": 874
+        },
+        {
+          "text": "\"I killed someone,\" I said, fisting the hair at my temples",
+          "ok": true,
+          "pos": 985
+        },
+        {
+          "text": "\"Sssshhhh.\" Marella didn't come near me, but she raised her hands like she was welcoming me to step towards her. \"Garret",
+          "ok": true,
+          "pos": 1043
+        },
+        {
+          "text": "\"He was still a person.\"",
+          "ok": true,
+          "pos": 1223
+        },
+        {
+          "text": "\"He would have hurt me.\"",
+          "ok": true,
+          "pos": 1246
+        }
+      ],
+      "words": 78
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "I couldn't stop the incredulous snort that escaped me. \"No he wouldn't have.\" I wasn't sure when the thought had crawled",
+          "ok": true,
+          "pos": 1269
+        },
+        {
+          "text": "She frowned and glanced at the floor. When she turned back to me, her eyes were soft. \"Yes,\" she said carefully, taking ",
+          "ok": true,
+          "pos": 1518
+        }
+      ],
+      "words": 78
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "Something heavy sat, thick and viscous, in my throat. I wondered if the blood I'd drunk was bad. Can blood be spoiled li",
+          "ok": true,
+          "pos": 1680
+        },
+        {
+          "text": "Marella moved just a little closer. \"You didn't know that I had it handled,\" she said, voice growing quieter as the spac",
+          "ok": true,
+          "pos": 1808
+        }
+      ],
+      "words": 82
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "Slowly, I shook my head, keeping my eyes focused on hers",
+          "ok": true,
+          "pos": 2099
+        },
+        {
+          "text": "She nodded. Swallowed. Reached forward, and grabbed my hand. \"Do you know how long it's been since anyone did something ",
+          "ok": true,
+          "pos": 2157
+        },
+        {
+          "text": "I let her press my fingers against her chest, just beneath her collarbone. There was nothing sensual in the movement; sh",
+          "ok": true,
+          "pos": 2293
+        }
+      ],
+      "words": 70
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "And I'd do it again, I realized. If it meant leaving a bloody trail behind me for miles, if it meant ripping down the ci",
+          "ok": true,
+          "pos": 3256
+        }
+      ],
+      "words": 47
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "I didn't know how it happened. But somehow, this dangerous, terrifying woman had become the single point around which my",
+          "ok": true,
+          "pos": 3489
+        },
+        {
+          "text": "I'd come to this city looking for purpose, for something to live for. And I was increasingly sure that I'd found someone",
+          "ok": true,
+          "pos": 3620
+        }
+      ],
+      "words": 46
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "This time, neither of us pulled away. It wasn't clear who made the choice for us, but our lips met with promise and frag",
+          "ok": true,
+          "pos": 3748
+        }
+      ],
+      "words": 32
+    },
+    {
+      "block": "原句9",
+      "no": 9,
+      "segments": [
+        {
+          "text": "We moved together in ripples, relentless and patient, returning again and again until we both surrendered and lay there,",
+          "ok": true,
+          "pos": 4836
+        }
+      ],
+      "words": 31
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 134,
+        "关键词": 0,
+        "为什么这样写": 69,
+        "读者视角提示": 32
+      },
+      "cjk_ratio": {
+        "中文理解": 0.74,
+        "关键词": 0.0,
+        "为什么这样写": 0.56,
+        "读者视角提示": 0.67
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 81,
+        "关键词": 0,
+        "为什么这样写": 65,
+        "读者视角提示": 28
+      },
+      "cjk_ratio": {
+        "中文理解": 0.61,
+        "关键词": 0.0,
+        "为什么这样写": 0.65,
+        "读者视角提示": 0.64
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 97,
+        "关键词": 0,
+        "为什么这样写": 73,
+        "读者视角提示": 44
+      },
+      "cjk_ratio": {
+        "中文理解": 0.76,
+        "关键词": 0.0,
+        "为什么这样写": 0.75,
+        "读者视角提示": 0.86
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 95,
+        "关键词": 0,
+        "为什么这样写": 72,
+        "读者视角提示": 34
+      },
+      "cjk_ratio": {
+        "中文理解": 0.77,
+        "关键词": 0.0,
+        "为什么这样写": 0.76,
+        "读者视角提示": 0.51
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 186,
+        "关键词": 0,
+        "为什么这样写": 89,
+        "读者视角提示": 47
+      },
+      "cjk_ratio": {
+        "中文理解": 0.82,
+        "关键词": 0.0,
+        "为什么这样写": 0.76,
+        "读者视角提示": 0.87
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 123,
+        "关键词": 0,
+        "为什么这样写": 68,
+        "读者视角提示": 31
+      },
+      "cjk_ratio": {
+        "中文理解": 0.82,
+        "关键词": 0.0,
+        "为什么这样写": 0.83,
+        "读者视角提示": 0.84
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 71,
+        "关键词": 0,
+        "为什么这样写": 46,
+        "读者视角提示": 30
+      },
+      "cjk_ratio": {
+        "中文理解": 0.88,
+        "关键词": 0.0,
+        "为什么这样写": 0.61,
+        "读者视角提示": 0.42
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 44,
+        "关键词": 0,
+        "为什么这样写": 66,
+        "读者视角提示": 36
+      },
+      "cjk_ratio": {
+        "中文理解": 0.88,
+        "关键词": 0.0,
+        "为什么这样写": 0.58,
+        "读者视角提示": 0.84
+      }
+    },
+    {
+      "block": "原句9",
+      "cjk": {
+        "中文理解": 52,
+        "关键词": 0,
+        "为什么这样写": 75,
+        "读者视角提示": 36
+      },
+      "cjk_ratio": {
+        "中文理解": 0.87,
+        "关键词": 0.0,
+        "为什么这样写": 0.62,
+        "读者视角提示": 0.86
+      }
+    }
+  ],
+  "form": {
+    "h1": "25. Chapter 25 - Garrett",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 9,
+    "block_median": 9,
+    "block_range": [
+      4,
+      15
+    ],
+    "profile": "novels",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 9,
+    "quote_long": 0,
+    "segments": 21,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 932,
+    "block_target": [
+      2,
+      3
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 32 章中位 9、最高 15（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

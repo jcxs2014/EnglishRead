@@ -1,0 +1,727 @@
+{
+  "chapter": 26,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/she-who-was-once-the-sea-by-dana-shea/ch26 marella ordina.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/she-who-was-once-the-sea-by-dana-shea/text/ch26_chapter_26_marella.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "I could have spent all the time in the world like that, locked in my little apartment with no one to interrupt and nothi",
+          "ok": true,
+          "pos": 21
+        },
+        {
+          "text": "But time is cruel",
+          "ok": true,
+          "pos": 161
+        },
+        {
+          "text": "I got to spend two mornings with him wrapped beneath the covers",
+          "ok": true,
+          "pos": 180
+        },
+        {
+          "text": "And then everything changed",
+          "ok": true,
+          "pos": 245
+        },
+        {
+          "text": "On the third night, I woke before dawn, and there was someone else in the room with us",
+          "ok": true,
+          "pos": 274
+        },
+        {
+          "text": "Of that, I was sure before I opened my eyes. An extra series of breaths rose and fell somewhere in the shadows, away fro",
+          "ok": true,
+          "pos": 362
+        }
+      ],
+      "words": 97
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "\"How could you do something like this?\"",
+          "ok": true,
+          "pos": 891
+        },
+        {
+          "text": "The voice came as if from nowhere, and its sudden proximity made me jump. I had to clamp my mouth down tight to keep fro",
+          "ok": true,
+          "pos": 929
+        },
+        {
+          "text": "\"Ordina,\" I hissed as she finally stepped forward, blonde hair glistening in the moonlight. Her face was a mask of conte",
+          "ok": true,
+          "pos": 1063
+        }
+      ],
+      "words": 111
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "My stomach filled with dread. The Stone Witch didn't do anything by accident. If Ordina was here, awake and moving beyon",
+          "ok": true,
+          "pos": 2314
+        },
+        {
+          "text": "It could only be by design",
+          "ok": true,
+          "pos": 2464
+        },
+        {
+          "text": "I glanced over my shoulder, thinking back to my night with Garrett. To the tenderness and ferocity in his touch. And jus",
+          "ok": true,
+          "pos": 2492
+        },
+        {
+          "text": "\"She's scared,\" I whispered, wonder dripping from each word. \"She knows I'm close to fulfilling her stupid bargain.\"",
+          "ok": true,
+          "pos": 2652
+        }
+      ],
+      "words": 83
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "Ordina wrinkled her nose. \"Please tell me that you don't believe the Fratello is in love with you.\"",
+          "ok": true,
+          "pos": 2894
+        },
+        {
+          "text": "I whipped my head to face her so quickly that my neck cracked. \"What did you say?\"",
+          "ok": true,
+          "pos": 2991
+        },
+        {
+          "text": "She took a step towards me, something between threat and pity in her voice as she spoke. \"Marella, I know about your sil",
+          "ok": true,
+          "pos": 3072
+        }
+      ],
+      "words": 66
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "I stepped back, shocked by the cruelty in her words. \"You don't know what you're talking about.\"",
+          "ok": true,
+          "pos": 3786
+        },
+        {
+          "text": "Her full lips drew back into a tight, cold smile. \"But I do.\" I followed her gaze across the room. She looked at Garrett",
+          "ok": true,
+          "pos": 3879
+        },
+        {
+          "text": "\"You're the one,\" I whispered, realization crashing over me in waves. \"You're the one Lucas—\"",
+          "ok": true,
+          "pos": 4075
+        },
+        {
+          "text": "\"Stop it,\" she hissed, twisting around and catching my face with one hand and gripping my wrist with the other. \"Don't s",
+          "ok": true,
+          "pos": 4163
+        }
+      ],
+      "words": 97
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "\"But he wants to help us, Ordina.\"",
+          "ok": true,
+          "pos": 4296
+        },
+        {
+          "text": "\"That man doesn't want to help anyone but himself.\" Her nails dug into the flesh around my chin",
+          "ok": true,
+          "pos": 4329
+        },
+        {
+          "text": "\"You're hurting me.\" I tried to wrench my face away from her grasp, but she held firm",
+          "ok": true,
+          "pos": 4423
+        },
+        {
+          "text": "\"I want you to listen to me.\" She pulled me closer, so our noses were almost touching. \"The Fratelli are not to be trust",
+          "ok": true,
+          "pos": 4507
+        }
+      ],
+      "words": 96
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "\"Promise me you won't lose yourself to him.\"",
+          "ok": true,
+          "pos": 4871
+        },
+        {
+          "text": "\"Ordina—\"",
+          "ok": true,
+          "pos": 4913
+        },
+        {
+          "text": "\"Promise me.\"",
+          "ok": true,
+          "pos": 4921
+        },
+        {
+          "text": "Her grip on my wrist grew tighter until I thought it might break between her fingers. This time, I couldn't stop myself ",
+          "ok": true,
+          "pos": 4933
+        },
+        {
+          "text": "It was just a small cry, no more than a whimper, but it was enough. From across the room, there came the sound of disrup",
+          "ok": true,
+          "pos": 5069
+        }
+      ],
+      "words": 89
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "\"What is this?\" he demanded, looking from my sister's hand to my pain-stricken face. He snarled, exposing his teeth. \"Le",
+          "ok": true,
+          "pos": 5331
+        },
+        {
+          "text": "Ordina stared at him boredly at first",
+          "ok": true,
+          "pos": 5457
+        },
+        {
+          "text": "Then she noticed his elongated canines, and her mouth fell open",
+          "ok": true,
+          "pos": 5496
+        },
+        {
+          "text": "\"Marella,\" she whispered, looking between him and me with unbridled shock written across her face. \"What did you do?\" Ag",
+          "ok": true,
+          "pos": 5561
+        }
+      ],
+      "words": 74
+    },
+    {
+      "block": "原句9",
+      "no": 9,
+      "segments": [
+        {
+          "text": "\"It was an accident,\" I gasped. \"Ordina, please let me go.\"",
+          "ok": true,
+          "pos": 5741
+        },
+        {
+          "text": "In a flash, Garrett darted across the room to where his clothes lay discarded on the floor. He dug through the folds unt",
+          "ok": true,
+          "pos": 5797
+        },
+        {
+          "text": "When he straightened, he was holding the Fratelli knife. And it was leveled at my sister",
+          "ok": true,
+          "pos": 5958
+        },
+        {
+          "text": "\"I said,\" he growled, low and threatening. \"Let her go.\"",
+          "ok": true,
+          "pos": 6048
+        },
+        {
+          "text": "This time, when Ordina looked between the two of us, her expression was sad, almost remorseful. She dropped my wrist, an",
+          "ok": true,
+          "pos": 6101
+        }
+      ],
+      "words": 96
+    },
+    {
+      "block": "原句10",
+      "no": 10,
+      "segments": [
+        {
+          "text": "\"Garrett,\" I whispered. \"Put it away.\"",
+          "ok": true,
+          "pos": 6335
+        },
+        {
+          "text": "His eyes cut between me and my sister, but he didn't lower the knife. \"Walk away.\" I didn't miss the tremor in his voice",
+          "ok": true,
+          "pos": 6370
+        },
+        {
+          "text": "Neither did Ordina. She smirked. \"Are you going to make me?\"",
+          "ok": true,
+          "pos": 6488
+        },
+        {
+          "text": "\"Ordina.\" I put myself between them, my back to Garrett, holding my hands up to stop my sister. \"Please. Leave.\" I glanc",
+          "ok": true,
+          "pos": 6547
+        }
+      ],
+      "words": 91
+    },
+    {
+      "block": "原句11",
+      "no": 11,
+      "segments": [
+        {
+          "text": "Her eyes narrowed. \"When you've damned everyone in your orbit, dear sister,\" she whispered, \"I hope you can live with th",
+          "ok": true,
+          "pos": 6804
+        },
+        {
+          "text": "It was my turn to gape. My mouth fell open, and I spun to face Garrett as Ordina stalked across the room towards the exi",
+          "ok": true,
+          "pos": 7027
+        },
+        {
+          "text": "\"I'll see you in the piazza,\" she snapped as she slipped outside, slamming the door behind her",
+          "ok": true,
+          "pos": 7150
+        }
+      ],
+      "words": 83
+    },
+    {
+      "block": "原句12",
+      "no": 12,
+      "segments": [
+        {
+          "text": "The sound echoed through the small apartment. In the dark, I couldn't make out Garrett's face. But he stood with his han",
+          "ok": true,
+          "pos": 7243
+        },
+        {
+          "text": "After several seconds, I couldn't take the silence anymore",
+          "ok": true,
+          "pos": 7410
+        },
+        {
+          "text": "\"Garrett—\" I took a step towards him, then flinched as he took a reflexive step back",
+          "ok": true,
+          "pos": 7469
+        },
+        {
+          "text": "He turned the knife on me. \"What was she talking about?\"",
+          "ok": true,
+          "pos": 7553
+        }
+      ],
+      "words": 70
+    },
+    {
+      "block": "原句13",
+      "no": 13,
+      "segments": [
+        {
+          "text": "I opened my mouth to answer, but as had happened each time I'd tried to speak of the bargain, no sound escaped my throat",
+          "ok": true,
+          "pos": 7608
+        },
+        {
+          "text": "\"I",
+          "ok": true,
+          "pos": 21
+        },
+        {
+          "text": "can't tell you,\" I finally managed to say, desperately trying to convey how badly I wanted to do just that. \"It's compli",
+          "ok": true,
+          "pos": 7850
+        }
+      ],
+      "words": 68
+    },
+    {
+      "block": "原句14",
+      "no": 14,
+      "segments": [
+        {
+          "text": "His blue eyes were cold as they leveled me. \"She said you bargained with my freedom.\" His voice shook. \"What does that m",
+          "ok": true,
+          "pos": 7973
+        },
+        {
+          "text": "\"I can't tell you,\" I repeated, reaching out a hand towards him. He lifted the knife. Not by much. But he kept it angled",
+          "ok": true,
+          "pos": 8095
+        },
+        {
+          "text": "\"I did.\" His voice dripped with more venom than I would have thought him capable of. But there was something there, behi",
+          "ok": true,
+          "pos": 8262
+        }
+      ],
+      "words": 126
+    },
+    {
+      "block": "原句15",
+      "no": 15,
+      "segments": [
+        {
+          "text": "\"Garrett.\" My voice broke in desperation. \"Please.\"",
+          "ok": true,
+          "pos": 8616
+        },
+        {
+          "text": "He shook his head. \"Lucas can finish the job himself. I'm done.\"",
+          "ok": true,
+          "pos": 8664
+        },
+        {
+          "text": "He didn't meet my eye as he pushed past me, following Ordina's path to the door, gathering his clothes and pulling them ",
+          "ok": true,
+          "pos": 8726
+        },
+        {
+          "text": "I tried to follow him. I ran across the room, grabbing his arm with both hands, tears streaming down my face. \"Wait, ple",
+          "ok": true,
+          "pos": 8859
+        },
+        {
+          "text": "He rounded on me, ripping his arm from my grasp. His breath came out in harsh staccato gasps as he glared at me, and I c",
+          "ok": true,
+          "pos": 9039
+        },
+        {
+          "text": "\"Don't.\" The word came out sharp, but his eyes closed almost immediately, like he regretted it. He turned away from me. ",
+          "ok": true,
+          "pos": 9210
+        }
+      ],
+      "words": 142
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 118,
+        "关键词": 0,
+        "为什么这样写": 80,
+        "读者视角提示": 39
+      },
+      "cjk_ratio": {
+        "中文理解": 0.81,
+        "关键词": 0.0,
+        "为什么这样写": 0.85,
+        "读者视角提示": 0.87
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 176,
+        "关键词": 0,
+        "为什么这样写": 71,
+        "读者视角提示": 42
+      },
+      "cjk_ratio": {
+        "中文理解": 0.74,
+        "关键词": 0.0,
+        "为什么这样写": 0.65,
+        "读者视角提示": 0.74
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 107,
+        "关键词": 0,
+        "为什么这样写": 81,
+        "读者视角提示": 32
+      },
+      "cjk_ratio": {
+        "中文理解": 0.75,
+        "关键词": 0.0,
+        "为什么这样写": 0.68,
+        "读者视角提示": 0.73
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 70,
+        "关键词": 0,
+        "为什么这样写": 60,
+        "读者视角提示": 42
+      },
+      "cjk_ratio": {
+        "中文理解": 0.62,
+        "关键词": 0.0,
+        "为什么这样写": 0.61,
+        "读者视角提示": 0.86
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 134,
+        "关键词": 0,
+        "为什么这样写": 74,
+        "读者视角提示": 35
+      },
+      "cjk_ratio": {
+        "中文理解": 0.74,
+        "关键词": 0.0,
+        "为什么这样写": 0.66,
+        "读者视角提示": 0.64
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 100,
+        "关键词": 0,
+        "为什么这样写": 83,
+        "读者视角提示": 38
+      },
+      "cjk_ratio": {
+        "中文理解": 0.68,
+        "关键词": 0.0,
+        "为什么这样写": 0.81,
+        "读者视角提示": 0.66
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 106,
+        "关键词": 0,
+        "为什么这样写": 73,
+        "读者视角提示": 49
+      },
+      "cjk_ratio": {
+        "中文理解": 0.71,
+        "关键词": 0.0,
+        "为什么这样写": 0.89,
+        "读者视角提示": 0.65
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 103,
+        "关键词": 0,
+        "为什么这样写": 70,
+        "读者视角提示": 36
+      },
+      "cjk_ratio": {
+        "中文理解": 0.72,
+        "关键词": 0.0,
+        "为什么这样写": 0.62,
+        "读者视角提示": 0.82
+      }
+    },
+    {
+      "block": "原句9",
+      "cjk": {
+        "中文理解": 109,
+        "关键词": 0,
+        "为什么这样写": 76,
+        "读者视角提示": 38
+      },
+      "cjk_ratio": {
+        "中文理解": 0.63,
+        "关键词": 0.0,
+        "为什么这样写": 0.72,
+        "读者视角提示": 0.63
+      }
+    },
+    {
+      "block": "原句10",
+      "cjk": {
+        "中文理解": 104,
+        "关键词": 0,
+        "为什么这样写": 82,
+        "读者视角提示": 34
+      },
+      "cjk_ratio": {
+        "中文理解": 0.6,
+        "关键词": 0.0,
+        "为什么这样写": 0.75,
+        "读者视角提示": 0.69
+      }
+    },
+    {
+      "block": "原句11",
+      "cjk": {
+        "中文理解": 99,
+        "关键词": 0,
+        "为什么这样写": 63,
+        "读者视角提示": 41
+      },
+      "cjk_ratio": {
+        "中文理解": 0.72,
+        "关键词": 0.0,
+        "为什么这样写": 0.62,
+        "读者视角提示": 0.69
+      }
+    },
+    {
+      "block": "原句12",
+      "cjk": {
+        "中文理解": 86,
+        "关键词": 0,
+        "为什么这样写": 70,
+        "读者视角提示": 32
+      },
+      "cjk_ratio": {
+        "中文理解": 0.74,
+        "关键词": 0.0,
+        "为什么这样写": 0.71,
+        "读者视角提示": 0.84
+      }
+    },
+    {
+      "block": "原句13",
+      "cjk": {
+        "中文理解": 79,
+        "关键词": 0,
+        "为什么这样写": 67,
+        "读者视角提示": 45
+      },
+      "cjk_ratio": {
+        "中文理解": 0.8,
+        "关键词": 0.0,
+        "为什么这样写": 0.74,
+        "读者视角提示": 0.69
+      }
+    },
+    {
+      "block": "原句14",
+      "cjk": {
+        "中文理解": 148,
+        "关键词": 0,
+        "为什么这样写": 61,
+        "读者视角提示": 37
+      },
+      "cjk_ratio": {
+        "中文理解": 0.79,
+        "关键词": 0.0,
+        "为什么这样写": 0.48,
+        "读者视角提示": 0.64
+      }
+    },
+    {
+      "block": "原句15",
+      "cjk": {
+        "中文理解": 172,
+        "关键词": 0,
+        "为什么这样写": 72,
+        "读者视角提示": 54
+      },
+      "cjk_ratio": {
+        "中文理解": 0.71,
+        "关键词": 0.0,
+        "为什么这样写": 0.58,
+        "读者视角提示": 0.81
+      }
+    }
+  ],
+  "form": {
+    "h1": "26. Chapter 26 - Marella",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 15,
+    "block_median": 9,
+    "block_range": [
+      4,
+      15
+    ],
+    "profile": "novels",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 15,
+    "quote_long": 3,
+    "segments": 61,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 1757,
+    "block_target": [
+      3,
+      5
+    ],
+    "block_hint": "块数 15 偏离本书常见区间 4–14（本书 32 章中位 9、最高 15（同类书按本书分布判））"
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 32 章中位 9、最高 15（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [
+      {
+        "block": "原句2",
+        "words": 111
+      },
+      {
+        "block": "原句14",
+        "words": 126
+      },
+      {
+        "block": "原句15",
+        "words": 142
+      }
+    ],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

@@ -1,0 +1,55 @@
+{
+ "book": "she-who-was-once-the-sea-by-dana-shea",
+ "chapter": "ch22",
+ "text": "notes/books/novels/she-who-was-once-the-sea-by-dana-shea/text/ch22_chapter_22_marella.txt",
+ "facts": [
+  {
+   "fact": "卢卡斯在兄弟会总部一间无窗书房里摊开一张水道改道前的罗萨亚古地图，与玛蕾拉、加勒特一同查看。",
+   "anchor": "Lucas spread a map across a low, marble table",
+   "start": 31,
+   "end": 76
+  },
+  {
+   "fact": "玛蕾拉向加勒特解释，罗萨亚的水是被一点一点移入地下的，直到城里几乎不再有可用的运河。",
+   "anchor": "The water was moved underground slowly",
+   "start": 1197,
+   "end": 1235
+  },
+  {
+   "fact": "卢卡斯分析运河入地制造了人为旱灾：富人用水无虞，城里其余人却无水可用。",
+   "anchor": "It created artificial drought—wealthier men had all the water they needed",
+   "start": 1509,
+   "end": 1582
+  },
+  {
+   "fact": "玛蕾拉记得罗萨亚把水埋得越多，佩特拉就变得越强。",
+   "anchor": "the stronger Petra seemed to become",
+   "start": 1799,
+   "end": 1834
+  },
+  {
+   "fact": "玛蕾拉指出佩特拉若想留住人类就不能抽干所有水，留下的水恰好够人们为之争斗。",
+   "anchor": "Not if she wanted humans to remain here",
+   "start": 2272,
+   "end": 2311
+  },
+  {
+   "fact": "玛蕾拉读到两个富有家族为水道改道权缠斗多年，把全城的商人和政客都拖成了对立两派。",
+   "anchor": "Two wealthy families had fought for years over the rights",
+   "start": 6547,
+   "end": 6604
+  },
+  {
+   "fact": "加勒特与玛蕾拉不约而同断定，佩特拉真正制造的不是旱灾，而是干旱催生的绝望与需求。",
+   "anchor": "It’s not drought. It’s what it breeds. It’s the need.",
+   "start": 8545,
+   "end": 8598
+  },
+  {
+   "fact": "玛蕾拉意识到佩特拉正靠她想救家人、想让加勒特爱上她、想保护他的三重渴求以复利进食，而这些安排她无法告诉两位同伴。",
+   "anchor": "Petra was smart. She’d found a way to feed off of me with compounding interest",
+   "start": 8908,
+   "end": 8986
+  }
+ ]
+}

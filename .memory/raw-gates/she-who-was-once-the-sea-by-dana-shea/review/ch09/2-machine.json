@@ -1,0 +1,276 @@
+{
+  "chapter": 9,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/she-who-was-once-the-sea-by-dana-shea/ch09 garrett rescue.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/she-who-was-once-the-sea-by-dana-shea/text/ch09_chapter_9_garrett.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "\"And I think you're wrong.\" He shot me a sidelong glance that suggested he actually thought I was lying but didn't say a",
+          "ok": true,
+          "pos": 867
+        }
+      ],
+      "words": 44
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "She had short, dark hair and bright green eyes that I could make out even from this distance",
+          "ok": true,
+          "pos": 1878
+        },
+        {
+          "text": "It was her",
+          "ok": true,
+          "pos": 1972
+        },
+        {
+          "text": "I stopped walking. For half a moment, I weighed the decision to intervene or continue on the path behind Lucas. Somethin",
+          "ok": true,
+          "pos": 1984
+        }
+      ],
+      "words": 91
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "But wasn't \"normal\" what I'd come here to escape? If I traded one status quo for another, was I not just wandering back ",
+          "ok": true,
+          "pos": 2456
+        },
+        {
+          "text": "In the distance, she turned in the policemen's grasp, hands gesticulating wildly, clearly trying to convey something to ",
+          "ok": true,
+          "pos": 2637
+        }
+      ],
+      "words": 85
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "\"She's wearing it,\" one of the women snapped, gesturing at the green-eyed woman's torso. Sure enough, there was an obvio",
+          "ok": true,
+          "pos": 4564
+        },
+        {
+          "text": "I raised my eyes to hers. She nodded her head, almost imperceptibly, and I sighed in exasperation",
+          "ok": true,
+          "pos": 4802
+        },
+        {
+          "text": "\"As it happens,\" I began speaking, unsure of the excuse I'd come up with until it rolled off my tongue, \"she is currentl",
+          "ok": true,
+          "pos": 4901
+        }
+      ],
+      "words": 90
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "\"Lucas,\" I finally said once we were far enough away from the police to not be overheard. \"Why don't you let me escort o",
+          "ok": true,
+          "pos": 6495
+        },
+        {
+          "text": "Lucas's eyes flashed between me and the woman, but, thankfully, he didn't push. \"Fine.\" He took a step back from us, rai",
+          "ok": true,
+          "pos": 6751
+        }
+      ],
+      "words": 81
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "But when I turned to look at her once more, I was met with a look that could only be described as pure hatred. When she ",
+          "ok": true,
+          "pos": 7252
+        },
+        {
+          "text": "\"Ciao, Fratello.\"",
+          "ok": true,
+          "pos": 7455
+        }
+      ],
+      "words": 42
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 71,
+        "关键词": 0,
+        "为什么这样写": 70,
+        "读者视角提示": 42
+      },
+      "cjk_ratio": {
+        "中文理解": 0.86,
+        "关键词": 0.0,
+        "为什么这样写": 0.63,
+        "读者视角提示": 0.76
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 119,
+        "关键词": 0,
+        "为什么这样写": 94,
+        "读者视角提示": 49
+      },
+      "cjk_ratio": {
+        "中文理解": 0.78,
+        "关键词": 0.0,
+        "为什么这样写": 0.62,
+        "读者视角提示": 0.75
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 118,
+        "关键词": 0,
+        "为什么这样写": 92,
+        "读者视角提示": 52
+      },
+      "cjk_ratio": {
+        "中文理解": 0.84,
+        "关键词": 0.0,
+        "为什么这样写": 0.82,
+        "读者视角提示": 0.73
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 100,
+        "关键词": 0,
+        "为什么这样写": 104,
+        "读者视角提示": 38
+      },
+      "cjk_ratio": {
+        "中文理解": 0.78,
+        "关键词": 0.0,
+        "为什么这样写": 0.87,
+        "读者视角提示": 0.49
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 82,
+        "关键词": 0,
+        "为什么这样写": 75,
+        "读者视角提示": 35
+      },
+      "cjk_ratio": {
+        "中文理解": 0.71,
+        "关键词": 0.0,
+        "为什么这样写": 0.56,
+        "读者视角提示": 0.35
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 53,
+        "关键词": 0,
+        "为什么这样写": 70,
+        "读者视角提示": 64
+      },
+      "cjk_ratio": {
+        "中文理解": 0.74,
+        "关键词": 0.0,
+        "为什么这样写": 0.52,
+        "读者视角提示": 0.62
+      }
+    }
+  ],
+  "form": {
+    "h1": "09. Chapter 9 - Garrett",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 6,
+    "block_median": 9,
+    "block_range": [
+      4,
+      15
+    ],
+    "profile": "novels",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 6,
+    "quote_long": 0,
+    "segments": 13,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 1394,
+    "block_target": [
+      3,
+      4
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 32 章中位 9、最高 15（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

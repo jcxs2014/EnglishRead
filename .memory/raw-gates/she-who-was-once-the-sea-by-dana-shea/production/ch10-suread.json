@@ -4,52 +4,52 @@
  "text": "notes/books/novels/she-who-was-once-the-sea-by-dana-shea/text/ch10_chapter_10_marella.txt",
  "facts": [
   {
-   "fact": "同行的沉默里她压着满腔沸腾的怒血——克制住不在人群前撕开他喉咙；女巫的挑战回响：也许最需要被说服的人是她自己。",
-   "anchor": "an exercise of extreme restraint",
-   "start": 275,
-   "end": 307
+   "fact": "马雷拉与弗拉泰罗并肩沉默同行，压着满腔怒火，一度想当众撕开他的喉咙。",
+   "anchor": "I walked in lockstep with the Fratello",
+   "start": 31,
+   "end": 69
   },
   {
-   "fact": "他突然把她领进僻静小巷、转身、手公开搭上刀柄；她贴背退到石墙，呼吸变急。",
+   "fact": "弗拉泰罗把她带进僻静小巷后突然转身面对她，手公开搭在腰间匕首上；马雷拉退靠到石墙上。",
    "anchor": "his hand resting openly on the dagger at his hip",
    "start": 1204,
    "end": 1252
   },
   {
-   "fact": "近距离的发现：他的眼神不是凶狠而是无辜——三十出头、一脸急于证明什么的少年气，金发乱蓬蓬落进蓝眼睛。",
-   "anchor": "almost childlike in his eagerness to prove something",
-   "start": 1706,
-   "end": 1758
+   "fact": "马雷拉打量对方：约三十出头、金发蓝眼，神情底下有一种天真而急切的东西。",
+   "anchor": "He must have been in his early thirties",
+   "start": 1580,
+   "end": 1619
   },
   {
-   "fact": "对质开场：\"You're one of them.\" 控诉从嘴里落下像自首；她斜笑回敬 \"One of what?\"；他承认\"牢房关不住你\"。",
-   "anchor": "The accusation fell from his mouth like a confession",
-   "start": 2018,
-   "end": 2070
+   "fact": "弗拉泰罗指控马雷拉是\"他们中的一员\"，说监狱关不住她，并称确保她不伤害人类是自己的职责。",
+   "anchor": "it’s my job to ensure you don’t harm humans",
+   "start": 2328,
+   "end": 2371
   },
   {
-   "fact": "她亮出屠杀底牌、逼近一步——他没有后退；捕食者预期落空的位置，下腹涌起一阵温暖而接纳的东西。",
-   "anchor": "I felt something warm and welcoming pool inside my lower belly.",
-   "start": 3246,
-   "end": 3309
+   "fact": "弗拉泰罗指她独自杀死了一整群男人；马雷拉笑着承认，还说那群人差点对他如法炮制。",
+   "anchor": "You killed an entire group of men on your own",
+   "start": 2500,
+   "end": 2545
   },
   {
-   "fact": "对峙的暴力悬而未决像过熟的果实；最终他长出一口气、放开刀、举手宣布\"我不会杀你\"——他离开后空气明显变冷。",
-   "anchor": "the shared promise of violence hanging between us like overripe fruit",
-   "start": 4122,
-   "end": 4191
+   "fact": "马雷拉说那群人从来不是威胁，坚持\"是我先救了你\"，还说他该感谢自己。",
+   "anchor": "They were never a threat, as I’m sure you well know",
+   "start": 3864,
+   "end": 3915
   },
   {
-   "fact": "互报名字—— Garrett 与 Marella；随后互认 \"one of them\"，他抛出终极问题：为什么救我？",
-   "anchor": "\"My name is Garrett,\"",
-   "start": 4595,
-   "end": 4616
+   "fact": "弗拉泰罗最终松开匕首、举起双手作投降状，说自己不会杀她；马雷拉回敬\"你想杀也做不到\"。",
+   "anchor": "I’m not going to kill you",
+   "start": 4293,
+   "end": 4318
   },
   {
-   "fact": "她用 \"It's a long story.\" 拖延，他回答\"我时间多得是\"——素读线在此翻开。",
-   "anchor": "\"I have plenty of time.\"",
-   "start": 5299,
-   "end": 5323
+   "fact": "两人互通姓名——他叫加勒特，她叫马雷拉；他追问她为何在巷子里救他而不杀她，她答\"说来话长\"，他说\"我有的是时间\"。",
+   "anchor": "Why didn’t you also kill me in that alley",
+   "start": 4851,
+   "end": 4892
   }
  ]
 }

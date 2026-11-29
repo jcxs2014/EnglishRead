@@ -4,58 +4,52 @@
  "text": "notes/books/novels/she-who-was-once-the-sea-by-dana-shea/text/ch20_chapter_20_marella.txt",
  "facts": [
   {
-   "fact": "公寓无痕如昨；她坐在他离开的原位反复回放：压墙、颈上的嘴、温暖的活体——然后是那道目光的骤变，\"突然闪过的恐惧\"。",
-   "anchor": "The way he’d looked at me.",
-   "start": 1036,
-   "end": 1062
+   "fact": "清晨，马蕾拉仍坐在昨晚加雷特离开时她所在的床沿，脑中反复回放他的亲吻与突然的恐惧。",
+   "anchor": "in exactly the same place he’d left me the night before",
+   "start": 731,
+   "end": 786
   },
   {
-   "fact": "\"I had five more days.\"；笨蛋的自我判决——被永久封存她能扛（家人甚至不会知道），但\"他的自由被威胁了\"这个认知让她石化到核心；女巫的回声响起：Better go get him。",
-   "anchor": "Now, his freedom was threatened.",
+   "fact": "马蕾拉还剩五天期限，而如今连加雷特的自由也受到威胁，这认知让她恐惧到骨子里。",
+   "anchor": "Now, his freedom was threatened. And that knowledge petrified me to my core",
    "start": 1505,
-   "end": 1537
+   "end": 1580
   },
   {
-   "fact": "操控男人的手艺用了几个世纪（眼神时长/挽臂位置/音量）——但 Petra 说得对：爱是另一样东西，她不会制造；Garrett 想要她却在和自己开战。",
-   "anchor": "I didn’t know how to manufacture it.",
-   "start": 2194,
-   "end": 2230
+   "fact": "马蕾拉数百年来操纵男人从不费力，却造不出爱——Garrett 明明想要她，却又在与此事交战。",
+   "anchor": "And try as I might, I didn’t know how to manufacture it",
+   "start": 2174,
+   "end": 2229
   },
   {
-   "fact": "枕头闷叫后出门——\"不是去找他\"的自我催眠；阳光吻肩，几百年来早晨第一次属于自己；黑衣金发的闪影让他头如橡皮筋弹转——只是个拿相机的女人，松一口气与失望同时涌上。",
-   "anchor": "I wasn’t going looking for him.",
-   "start": 2604,
-   "end": 2635
+   "fact": "马蕾拉把脸埋进枕头尖叫到喉咙发哑，随后穿鞋离开公寓，并告诉自己不是去找他。",
+   "anchor": "screaming into the fabric until my throat felt raw",
+   "start": 2434,
+   "end": 2484
   },
   {
-   "fact": "喷泉边细看家人：空洞的眼、平淡无表情的脸、锁死在不自然姿势里的四肢——雕像已不像姐妹，就像她的也不再像自己；瞥一眼自己当年的牢笼雕像，为那张茫然的脸发抖。",
-   "anchor": "None of the statues looked like my sisters anymore",
-   "start": 4520,
-   "end": 4570
+   "fact": "清晨广场上马蕾拉把黑衣金发的身影误认成加雷特，其实只是个拿着相机走向喷泉的女游客。",
+   "anchor": "It was just a woman in a long, black leather jacket",
+   "start": 3439,
+   "end": 3490
   },
   {
-   "fact": "诅咒的夹心：他们看得见世界流转却被禁止加入；\"如今我只尝一口，就要被锁回永恒\"。",
-   "anchor": "Now, I would only get a brief taste",
-   "start": 5012,
-   "end": 5047
+   "fact": "马蕾拉在喷泉边凝视家人的石像：石像早已不像她的姐妹们，而被石化者看得见世界却无法加入正是诅咒的要害。",
+   "anchor": "That was the crux of the curse—we watched the world move on without us",
+   "start": 4863,
+   "end": 4933
   },
   {
-   "fact": "找到 Ordina 的雕像——姐妹中唯一同样叛逆的人；后悔没带她一起；\"我多希望我不孤独。\"",
-   "anchor": "I wished I wasn’t alone.",
-   "start": 5325,
-   "end": 5349
+   "fact": "马蕾拉望向囚着 Ordina 的石像——Ordina 是姐妹中唯一与她同样叛逆的人，而被诅咒前夜她无视了 Ordina 的警告。",
+   "anchor": "My eyes settled on the statue that I knew held Ordina",
+   "start": 5082,
+   "end": 5135
   },
   {
-   "fact": "赌注清点：赌上自己的自由和放全家自由的能力，全为一个当年见面就杀的男人；对雕像低声道歉——被锁走后再无法开口，想让她们知道她真的想成功。",
-   "anchor": "\"I’m sorry,\" I said. \"I tried.\"",
-   "start": 5675,
-   "end": 5706
-  },
-  {
-   "fact": "银发乱胡的 Lucas 穿红边袍现身，抓住她的手腕耳语——他直呼其名！\"我叫 Lucas。我觉得你我目标一致。\"",
-   "anchor": "\"Hello, Marella.\"",
-   "start": 6414,
-   "end": 6431
+   "fact": "一个身穿 Fratelli 红缝长袍的灰发男子在喷泉边抓住马蕾拉的手腕，自称 Lucas，并称两人有共同目标。",
+   "anchor": "He wore the red-stitched robes of the Fratelli",
+   "start": 6257,
+   "end": 6303
   }
  ]
 }

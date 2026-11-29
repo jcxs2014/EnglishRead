@@ -1,0 +1,286 @@
+{
+  "chapter": 10,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/she-who-was-once-the-sea-by-dana-shea/ch10 marella alley.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/she-who-was-once-the-sea-by-dana-shea/text/ch10_chapter_10_marella.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "I walked in lockstep with the Fratello, neither of us speaking for a long while as I tried desperately to calm the seeth",
+          "ok": true,
+          "pos": 21
+        },
+        {
+          "text": "The Witch's challenge echoed in my mind as we wound our way through the crowds. Perhaps it was not him who would need co",
+          "ok": true,
+          "pos": 362
+        }
+      ],
+      "words": 93
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "\"You're one of them.\" The accusation fell from his mouth like a confession, like he was the one who was cursed",
+          "ok": true,
+          "pos": 1958
+        },
+        {
+          "text": "I let the corner of my mouth rise in a sly smile. \"One of what?\"",
+          "ok": true,
+          "pos": 2067
+        },
+        {
+          "text": "His answering glare almost hid the edge of fear crawling across his face. \"A jail cell wouldn't contain you.\" The words ",
+          "ok": true,
+          "pos": 2130
+        }
+      ],
+      "words": 74
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "If it weren't for me, Fratello,\" I continued, peeling my back away from the stone wall and taking a step towards him. \"Y",
+          "ok": true,
+          "pos": 2826
+        }
+      ],
+      "words": 69
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "We stood like that for a long while, the shared promise of violence hanging between us like overripe fruit",
+          "ok": true,
+          "pos": 3969
+        },
+        {
+          "text": "Finally, he let out a long exhale, releasing the knife and raising his hands as if in surrender. \"I'm not going to kill ",
+          "ok": true,
+          "pos": 4077
+        }
+      ],
+      "words": 65
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "\"My name is Garrett,\" he said, lowering his hands once more",
+          "ok": true,
+          "pos": 4457
+        },
+        {
+          "text": "\"Marella.\"",
+          "ok": true,
+          "pos": 4516
+        },
+        {
+          "text": "He nodded. \"So, I'm assuming I was right, wasn't I? You're one of them.\"",
+          "ok": true,
+          "pos": 4525
+        },
+        {
+          "text": "I stared back at him. \"And you're one of them.\"",
+          "ok": true,
+          "pos": 4593
+        },
+        {
+          "text": "\"I am,\" he answered plainly. \"So the question remains: Why didn't you also kill me in that alley? Surely the Fratelli ha",
+          "ok": true,
+          "pos": 4638
+        }
+      ],
+      "words": 73
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "\"It's a long story.\" It was a simple answer, spoken quietly and hanging in the air, met by a long stretch of silence. I ",
+          "ok": true,
+          "pos": 4946
+        },
+        {
+          "text": "\"I have plenty of time.\"",
+          "ok": true,
+          "pos": 5127
+        }
+      ],
+      "words": 42
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 109,
+        "关键词": 0,
+        "为什么这样写": 101,
+        "读者视角提示": 50
+      },
+      "cjk_ratio": {
+        "中文理解": 0.83,
+        "关键词": 0.0,
+        "为什么这样写": 0.71,
+        "读者视角提示": 0.89
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 92,
+        "关键词": 0,
+        "为什么这样写": 81,
+        "读者视角提示": 58
+      },
+      "cjk_ratio": {
+        "中文理解": 0.8,
+        "关键词": 0.0,
+        "为什么这样写": 0.58,
+        "读者视角提示": 0.75
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 104,
+        "关键词": 0,
+        "为什么这样写": 85,
+        "读者视角提示": 57
+      },
+      "cjk_ratio": {
+        "中文理解": 0.79,
+        "关键词": 0.0,
+        "为什么这样写": 0.54,
+        "读者视角提示": 0.79
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 89,
+        "关键词": 0,
+        "为什么这样写": 96,
+        "读者视角提示": 59
+      },
+      "cjk_ratio": {
+        "中文理解": 0.86,
+        "关键词": 0.0,
+        "为什么这样写": 0.61,
+        "读者视角提示": 0.79
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 97,
+        "关键词": 0,
+        "为什么这样写": 95,
+        "读者视角提示": 38
+      },
+      "cjk_ratio": {
+        "中文理解": 0.62,
+        "关键词": 0.0,
+        "为什么这样写": 0.7,
+        "读者视角提示": 0.57
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 53,
+        "关键词": 0,
+        "为什么这样写": 94,
+        "读者视角提示": 45
+      },
+      "cjk_ratio": {
+        "中文理解": 0.77,
+        "关键词": 0.0,
+        "为什么这样写": 0.65,
+        "读者视角提示": 0.67
+      }
+    }
+  ],
+  "form": {
+    "h1": "10. Chapter 10 - Marella",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 6,
+    "block_median": 9,
+    "block_range": [
+      4,
+      15
+    ],
+    "profile": "novels",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 6,
+    "quote_long": 0,
+    "segments": 15,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 974,
+    "block_target": [
+      2,
+      3
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 32 章中位 9、最高 15（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

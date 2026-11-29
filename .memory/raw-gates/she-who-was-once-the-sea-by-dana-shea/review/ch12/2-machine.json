@@ -1,0 +1,372 @@
+{
+  "chapter": 12,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/she-who-was-once-the-sea-by-dana-shea/ch12 marella water.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/she-who-was-once-the-sea-by-dana-shea/text/ch12_chapter_12_marella.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "The apartment had south-facing windows and overlooked Piazza Centrale. It was filled with green plants and light from th",
+          "ok": true,
+          "pos": 21
+        }
+      ],
+      "words": 79
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "Sunset wasn't far away, and I felt myself growing anxious at the prospect, not only because nighttime was regularly diff",
+          "ok": true,
+          "pos": 1054
+        },
+        {
+          "text": "I searched my memories. Surely there must have been a time when I'd felt love for a man. Lust I could remember with ease",
+          "ok": true,
+          "pos": 1352
+        }
+      ],
+      "words": 97
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "\"The tap water should be safe to drink,\" he said as he lifted a handle on the sink and let the clear, cool liquid run fo",
+          "ok": true,
+          "pos": 1991
+        }
+      ],
+      "words": 78
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "I let myself feel the pooling condensation on my fingertips. It felt cool and soft and",
+          "ok": true,
+          "pos": 3773
+        },
+        {
+          "text": "wet. It felt wet without feeling painful, a sensation I hadn't experienced in hundreds of years",
+          "ok": true,
+          "pos": 3861
+        },
+        {
+          "text": "With a choked sob, I brought the water to my lips so quickly that I nearly chipped my teeth on the glass. It slid down m",
+          "ok": true,
+          "pos": 3957
+        }
+      ],
+      "words": 82
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "When I drained the glass, I immediately filled it again, repeating the process as many times as I could before my stomac",
+          "ok": true,
+          "pos": 4201
+        },
+        {
+          "text": "\"What?\" I snapped, perhaps too defensively. \"I was thirsty.\"",
+          "ok": true,
+          "pos": 4506
+        },
+        {
+          "text": "\"I can see that.\" He smirked. \"And it seems like the water can't hurt you anymore.\"",
+          "ok": true,
+          "pos": 4563
+        }
+      ],
+      "words": 84
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "Would my tail appear? The prospect nearly took my breath away. If I stepped into that bathtub",
+          "ok": true,
+          "pos": 4827
+        },
+        {
+          "text": "would I finally be whole again",
+          "ok": true,
+          "pos": 4922
+        },
+        {
+          "text": "And while I knew that I had a job to do, that I should spend as much time as possible with the man in this room, all I w",
+          "ok": true,
+          "pos": 4954
+        }
+      ],
+      "words": 78
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "I cut him off with the sound of a zipper, reaching behind my back to peel open the red dress. It loosened around me in w",
+          "ok": true,
+          "pos": 6016
+        },
+        {
+          "text": "He never did",
+          "ok": true,
+          "pos": 6335
+        }
+      ],
+      "words": 71
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "There was no denying that something shifted in his expression—his throat bobbed with a deep swallow, and a muscle twitch",
+          "ok": true,
+          "pos": 6349
+        },
+        {
+          "text": "Still, I wasn't deterred. I smiled, letting the tips of my canines peek out against my lower lip, then took one step bac",
+          "ok": true,
+          "pos": 6560
+        }
+      ],
+      "words": 76
+    },
+    {
+      "block": "原句9",
+      "no": 9,
+      "segments": [
+        {
+          "text": "He cleared his throat once. Twice. And then, finally, he broke eye contact, not to look at me, but to look at a spot on ",
+          "ok": true,
+          "pos": 6763
+        },
+        {
+          "text": "I was left alone, with nothing but the sound of running water and the distant chatter of people in the square below to f",
+          "ok": true,
+          "pos": 7015
+        }
+      ],
+      "words": 80
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 91,
+        "关键词": 0,
+        "为什么这样写": 102,
+        "读者视角提示": 56
+      },
+      "cjk_ratio": {
+        "中文理解": 0.78,
+        "关键词": 0.0,
+        "为什么这样写": 0.84,
+        "读者视角提示": 0.86
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 113,
+        "关键词": 0,
+        "为什么这样写": 90,
+        "读者视角提示": 39
+      },
+      "cjk_ratio": {
+        "中文理解": 0.83,
+        "关键词": 0.0,
+        "为什么这样写": 0.65,
+        "读者视角提示": 0.66
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 92,
+        "关键词": 0,
+        "为什么这样写": 82,
+        "读者视角提示": 56
+      },
+      "cjk_ratio": {
+        "中文理解": 0.83,
+        "关键词": 0.0,
+        "为什么这样写": 0.56,
+        "读者视角提示": 0.86
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 96,
+        "关键词": 0,
+        "为什么这样写": 106,
+        "读者视角提示": 52
+      },
+      "cjk_ratio": {
+        "中文理解": 0.85,
+        "关键词": 0.0,
+        "为什么这样写": 0.65,
+        "读者视角提示": 0.81
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 93,
+        "关键词": 0,
+        "为什么这样写": 89,
+        "读者视角提示": 40
+      },
+      "cjk_ratio": {
+        "中文理解": 0.73,
+        "关键词": 0.0,
+        "为什么这样写": 0.57,
+        "读者视角提示": 0.55
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 106,
+        "关键词": 0,
+        "为什么这样写": 89,
+        "读者视角提示": 43
+      },
+      "cjk_ratio": {
+        "中文理解": 0.89,
+        "关键词": 0.0,
+        "为什么这样写": 0.79,
+        "读者视角提示": 0.58
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 79,
+        "关键词": 0,
+        "为什么这样写": 97,
+        "读者视角提示": 51
+      },
+      "cjk_ratio": {
+        "中文理解": 0.89,
+        "关键词": 0.0,
+        "为什么这样写": 0.69,
+        "读者视角提示": 0.75
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 94,
+        "关键词": 0,
+        "为什么这样写": 86,
+        "读者视角提示": 55
+      },
+      "cjk_ratio": {
+        "中文理解": 0.88,
+        "关键词": 0.0,
+        "为什么这样写": 0.66,
+        "读者视角提示": 0.87
+      }
+    },
+    {
+      "block": "原句9",
+      "cjk": {
+        "中文理解": 99,
+        "关键词": 0,
+        "为什么这样写": 106,
+        "读者视角提示": 62
+      },
+      "cjk_ratio": {
+        "中文理解": 0.87,
+        "关键词": 0.0,
+        "为什么这样写": 0.83,
+        "读者视角提示": 0.75
+      }
+    }
+  ],
+  "form": {
+    "h1": "12. Chapter 12 - Marella",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 9,
+    "block_median": 9,
+    "block_range": [
+      4,
+      15
+    ],
+    "profile": "novels",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 9,
+    "quote_long": 0,
+    "segments": 19,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 1364,
+    "block_target": [
+      2,
+      4
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 32 章中位 9、最高 15（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}
