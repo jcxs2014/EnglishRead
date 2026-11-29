@@ -36,21 +36,14 @@ modified: "2026-11-29"
 **为什么这样写**：因果链用一份冷静的事故报告语调念出——绑架被写成例行公事；"there you were" 的轻描淡写与「从此失去一切」的实际重量对撞，冷感就是恐怖本身。
 **读者视角提示**：Asha 的背叛至此完全闭环——她想要的是联系 Delta，造成的却是挚友的被掳。读者的愤怒可以落地了。
 
-> **原句 4:** "We took the story of your survival at the Cave and used it to our advantage. Using crafted footage, we created the character of Claire Ainsley—a brave woman who survived the Order's attempts on her life and was rescued by Omega forces, returned to the Omega compound, and now works with our leadership to spread the tragic, harrowing tale of her survival. … We branded her as the Sole Survivor, because she was the only one who survived the purge at the Cave, and is living proof of the compounds' resilience and determination."
-
-**中文理解**：书名在此揭开机制：他们拿她在 the Cave 幸存的真实故事做原料，用伪造影像造出「Claire Ainsley」这个角色——被 Omega 力量拯救、如今为管理层巡回演讲的英雄；品牌名就叫 the Sole Survivor——「大清洗唯一的幸存者」。
-**关键词**：crafted footage / branded her as the Sole Survivor / living proof
-**为什么这样写**：真实幸存+伪造叙事=宣传的完美配方——每个词都半真半假；"living proof" 一词道破用途：她不是人，是「活体证据」，一个为体制服务的物证。
-**读者视角提示**：书名的谜底到此全部揭晓——前四章 John 线里敌方口中的代号、ch03 的牢房、ch04 的预谋，全部在这一段完成拼图。
-
-> **原句 5:** "Julius laughed. "Truthfully? I haven't the slightest idea. As I said, you are utterly unremarkable in every respect but one: you survived when all others did not. That's what appears to have stoked Jim J's obsession with you, in addition to his relationship with your mother and his…eccentric beliefs. You escaped him, and now he believes you to have some extraordinary power that he wishes to harvest. His Vessel.""
+> **原句 4:** "Julius laughed. "Truthfully? I haven't the slightest idea. As I said, you are utterly unremarkable in every respect but one: you survived when all others did not. That's what appears to have stoked Jim J's obsession with you, in addition to his relationship with your mother and his…eccentric beliefs. You escaped him, and now he believes you to have some extraordinary power that he wishes to harvest. His Vessel.""
 
 **中文理解**：为什么 Order 盯上她？Julius 也不知道——只因为她「活了下来」；加上 Jim J 与她母亲的关系和他的狂热信仰：他认定她体内有可以收割的非凡力量，称她为 His Vessel（他的容器）。
 **关键词**：utterly unremarkable / Jim J's obsession / His Vessel
 **为什么这样写**：先贬到尘埃（utterly unremarkable）再升到圣物（His Vessel）——两条评价共用同一事实「她活着」，讽刺极冷：在一个疯狂的世界里，活着本身就是异能；"harvest" 这个农事动词把人写成庄稼。
 **读者视角提示**：「容器」设定是本系列的神秘主线——记住这个词，后文所有超自然色彩都从这里发芽。
 
-> **原句 6:** "Julius gave a short nod. "I told you: I am known as the Sire. The compounds are the creation of the Omega Corporation, which I founded before the Fall."
+> **原句 5:** "Julius gave a short nod. "I told you: I am known as the Sire. The compounds are the creation of the Omega Corporation, which I founded before the Fall."
 
 "The Omega Corporation?" I asked with a frown. Before the Fall? I studied his features again and came to only one conclusion: he must be much older than he looks."
 
@@ -59,12 +52,19 @@ modified: "2026-11-29"
 **为什么这样写**：世界观在此完成收口——所有牢笼同属一家公司，公司比末日还老；「他必须老得多」的推论不动声色地把悬念从「体制是什么」升级为「这个人是什么」。
 **读者视角提示**：末世+公司+不老创始人——本系列的科幻配比在此定型，读者该开始怀疑 Julius 的「人」的身份。
 
-> **原句 7:** "We took note of Jim J's fascination with you early on. And when the Order began to infiltrate the Delta—to convert our people to their cause—we implemented countermeasures. One of those countermeasures was to turn their own false idol against them…and thus, the Sole Survivor was born."
+> **原句 6:** "We took note of Jim J's fascination with you early on. And when the Order began to infiltrate the Delta—to convert our people to their cause—we implemented countermeasures. One of those countermeasures was to turn their own false idol against them…and thus, the Sole Survivor was born."
 
 **中文理解**：Sole Survivor 的诞生动机：Order 渗透 Delta 试图策反他们的民众，Julius 的对策之一是「用他们自己造的假偶像反打」——于是「唯一幸存者」诞生。
 **关键词**：infiltrate the Delta / countermeasures / turn their own false idol against them
 **为什么这样写**：宣传战的军事化表述——造神被写成反制措施，与造子弹同栏；"their own false idol" 完成了双重伪造的套娃：用一个假神去对抗另一个假神。
 **读者视角提示**：她此刻明白自己不是被「救回」而是被「投产」——ch03 的牢房就是产品调试车间。
+
+> **原句 7:** "We took the story of your survival at the Cave and used it to our advantage. Using crafted footage, we created the character of Claire Ainsley—a brave woman who survived the Order's attempts on her life and was rescued by Omega forces, returned to the Omega compound, and now works with our leadership to spread the tragic, harrowing tale of her survival. … We branded her as the Sole Survivor, because she was the only one who survived the purge at the Cave, and is living proof of the compounds' resilience and determination."
+
+**中文理解**：书名在此揭开机制：他们拿她在 the Cave 幸存的真实故事做原料，用伪造影像造出「Claire Ainsley」这个角色——被 Omega 力量拯救、如今为管理层巡回演讲的英雄；品牌名就叫 the Sole Survivor——「大清洗唯一的幸存者」。
+**关键词**：crafted footage / branded her as the Sole Survivor / living proof
+**为什么这样写**：真实幸存+伪造叙事=宣传的完美配方——每个词都半真半假；"living proof" 一词道破用途：她不是人，是「活体证据」，一个为体制服务的物证。
+**读者视角提示**：书名的谜底到此全部揭晓——前四章 John 线里敌方口中的代号、ch03 的牢房、ch04 的预谋，全部在这一段完成拼图。
 
 > **原句 8:** ""We planned meticulously," Julius continued, an acrimonious bite in his voice. "When we discovered the Order's ideology had infiltrated some of the Delta's leadership, I decided to step in, personally, to oversee the compound. I implemented a strict curfew, banned public and private meetings of more than three people, and had the Mayor and his officials publicly executed via firing squad.""
 
