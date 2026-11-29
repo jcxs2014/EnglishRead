@@ -1,0 +1,53 @@
+{
+  "chapter": "ch22",
+  "facts": [
+    {
+      "fact": "克莱尔在周五深夜启动计划；此前数周她观察到 Hamilton 因从不回家而长期住在主楼安保室。",
+      "anchor": "On Friday night, I waited until it was late before I put my plan into motion. Over the last few weeks, I’d carefully observed Major Hamilton’s movements while I was in the house. I knew he’d moved into the security room on the main floor full-time, because he never went home.",
+      "start": 45,
+      "end": 321
+    },
+    {
+      "fact": "克莱尔把耳部手术后剩下的安眠药磨成粉，加入热可可，并增加糖和可可掩饰异味。",
+      "anchor": "Just as steam was rising from the pan, I reached into my pocket and dumped my remaining sleeping pills into the mixture—the ones leftover from my ear surgery. I’d ground them down to a powder, and as they dissolved, I added more sugar and cocoa to mask any off-flavours.",
+      "start": 2602,
+      "end": 2872
+    },
+    {
+      "fact": "克莱尔拿走 Hamilton 的 PID，并承认给他服用了推荐剂量三倍的药。",
+      "anchor": "I picked up the PID and spared Hamilton a backward glance, regretting what I’d done. I’d given him a triple dose of what’d been recommended to me.",
+      "start": 6752,
+      "end": 6898
+    },
+    {
+      "fact": "克莱尔发现处决录像库跨越数十年，“sites”指各居住区，数据库覆盖所有居住区而非仅 Delta。",
+      "anchor": "This goes back decades, I realized with horror. And the ‘sites’ are the compounds. This is a central database with executions from all the compounds, not just the Delta.",
+      "start": 12174,
+      "end": 12343
+    },
+    {
+      "fact": "数据库列有父亲 Ainsley 的处决记录：21.08.2084、Site 2，类型标为 X；这让她想起 Neil 在父亲死亡证明上见过的 X。",
+      "anchor": "But of course, he was there. 21.08.2084, Site 2, Ainsley. The type of execution was simply labeled as X, and I suddenly recalled the strange X that Neil claimed he discovered on my father’s death certificate, along with dozens of others just like it.",
+      "start": 12659,
+      "end": 12909
+    },
+    {
+      "fact": "父亲被处决的影片已在档案保存十五年；克莱尔首次看到证据，确认父亲并非死在荒原。",
+      "anchor": "For a moment, I just stared at the screen, unable to process that they’d filmed my father’s death and preserved it here, in their archives, for fifteen years. For the first time, I was looking at proof of the ugly, agonizing truth I’d always known, deep down: he didn’t die out there in the Wasteland.",
+      "start": 12955,
+      "end": 13256
+    },
+    {
+      "fact": "克莱尔意识到 Julius 此前并不认识父亲，他第一次见到父亲是在父亲的处决现场。",
+      "anchor": "He’d met my father for the first time at his execution. He didn’t know my father and never had.",
+      "start": 15391,
+      "end": 15486
+    },
+    {
+      "fact": "克莱尔看到四个注射器充满奇异银色液体，并明白他们从父亲体内收获了这种物质。",
+      "anchor": "It was only when Julius stepped toward the central pillar that I noticed that the four syringes in the hollow compartment were now full of a strange, silvery liquid. It was then that I understood: they had somehow harvested that substance—whatever it was—from him.",
+      "start": 21791,
+      "end": 22055
+    }
+  ]
+}

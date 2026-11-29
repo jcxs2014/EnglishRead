@@ -15,12 +15,12 @@ modified: "2026-11-29"
 
 ## 精读
 
-> **原句 1:** "But then I thought of Julius, and the cannibals, and all the pain that the Omega Corporation had caused, the extent of which I still didn’t know. I thought of all the people who’d lost their loved ones, given only flimsy explanations about their deaths or disappearances."
+> **原句 1:** "On Friday night, I waited until it was late before I put my plan into motion. Over the last few weeks, I’d carefully observed Major Hamilton’s movements while I was in the house. I knew he’d moved into the security room on the main floor full-time, because he never went home."
 
-**中文理解**：她给自己找齐了动手的理由：Julius、食人者、Omega 造成的全部苦难，以及那些只收到敷衍解释的死者家属。
-**关键词**：the extent of which I still didn't know / flimsy explanations / then I thought
-**为什么这样写**：动机论证从公共苦难落到私人失去——"flimsy explanations" 把模糊的官方说法变成她必须追问真相的直接理由。
-**读者视角提示**：苦难的 extent 仍未知——本章她看到的只是冰山一角。
+**中文理解**：Claire 在周五深夜启动计划；此前数周她观察到 Hamilton 从不回家，长期住在主楼安保室。
+**关键词**：On Friday night / carefully observed / never went home
+**为什么这样写**：计划不是一时冲动，而是数周观察的产物；late 与 full-time 把两个空间连成可执行的潜入窗口。
+**读者视角提示**：她选择 Hamilton 作为目标，既因为他的权限，也因为他的孤独与善意。
 
 > **原句 2:** "Just as steam was rising from the pan, I reached into my pocket and dumped my remaining sleeping pills into the mixture—the ones leftover from my ear surgery. I’d ground them down to a powder, and as they dissolved, I added more sugar and cocoa to mask any off-flavours."
 
@@ -31,14 +31,14 @@ modified: "2026-11-29"
 
 > **原句 3:** "Warmth came into his eyes and another pang of guilt hit me, because if there was one other thing I’d observed about Hamilton since I’d been here, it was that he was deeply lonely. He’d dedicated his adult life to caring for his sister and his niece, and the only others he’d been remotely close to were his squad."
 
-**中文理解**：Hamilton 眼里泛起暖意，她因他的孤独而愧疚：他把半生献给姐姐与侄女，如今亲近的人只剩队友。
+**中文理解**：Hamilton 眼里泛起暖意；Claire 因他的孤独而愧疚：他把成年生活献给姐姐与侄女，亲近的人只剩队友。
 **关键词**：deeply lonely / caring for his sister and his niece / Warmth came into
-**为什么这样写**：称呼成为武器——"Andrew" 让防御松动，也让她的下药多一层道德重量；孤独正是她选中的突破口。
+**为什么这样写**："Warmth" 与 "deeply lonely" 并置，让她的愧疚有具体对象；她越了解他的孤独，越清楚自己正在利用什么。
 **读者视角提示**：她利用的不是他的失职，是他的寂寞——这是全书最疼的一次「攻略」。
 
 > **原句 4:** "I picked up the PID and spared Hamilton a backward glance, regretting what I’d done. I’d given him a triple dose of what’d been recommended to me. I hoped it wouldn’t do any lasting damage, but it was hard to be sure."
 
-**中文理解**：拿起 PID 时她回头看了 Hamilton 一眼——悔意上头：她下的剂量是别人建议量的三倍；希望不留后遗症，但没法保证——她只知道必须让他睡死过去。
+**中文理解**：Claire 拿走 PID，后悔给 Hamilton 服下推荐剂量三倍的药；她希望没有后遗症，却无法保证。
 **关键词**：a backward glance / a triple dose / backward glance
 **为什么这样写**：三倍剂量把「不得已」量化成危险系数——她的每个动作都带着医者之家的谨慎与罪犯的冷酷；backward glance 是良心的定格帧。
 **读者视角提示**：这一眼为她保存了「人」的资格——之后她要靠它撑过整段录像。
@@ -57,51 +57,65 @@ modified: "2026-11-29"
 **为什么这样写**：数据库的复数比任何形容词都更可怕；"They filmed them" 三个词把屠杀的常态化钉死。
 **读者视角提示**：按下播放之前，读者与她一样只有文件名——悬念被押在「21.08.2084」上。
 
-> **原句 7:** "The files themselves were labeled with the date, the location, and what seemed to be the surname of the deceased; I passed over a video titled 10.10.2091, Site 11, Mason. This goes back decades, I realized with horror. And the ‘sites’ are the compounds."
+> **原句 7:** "The files themselves were labeled with the date, the location, and what seemed to be the surname of the deceased; I passed over a video titled 10.10.2091, Site 11, Mason. … This is a central database with executions from all the compounds, not just the Delta."
 
-**中文理解**：文件按日期、地点与死者姓氏命名；她意识到这套数据库跨越数十年，而 "sites" 就是各个 compound。
-**关键词**：goes back decades / the 'sites' are the compounds / The files themselves
-**为什么这样写**：命名规则把暴行变成可检索的档案；"goes back decades" 把私人创伤升级为跨代制度。
+**中文理解**：文件按日期、地点与姓氏命名；Claire 意识到这是覆盖所有 compound 的中央处决数据库，不止 Delta。
+**关键词**：central database / all the compounds / not just the Delta
+**为什么这样写**：命名规则把暴行变成可检索的档案；"all the compounds, not just the Delta" 把私人创伤升级为跨居住区制度。
 **读者视角提示**：这意味着 Omega 的收割早于她出生——她的整个人生都住在这套系统的产出里。
 
-> **原句 8:** "The type of execution was simply labeled as X, and I suddenly recalled the strange X that Neil claimed he discovered on my father’s death certificate, along with dozens of others just like it. A symbol he could find no explanation for."
+> **原句 8:** "But of course, he was there. 21.08.2084, Site 2, Ainsley. The type of execution was simply labeled as X, and I suddenly recalled the strange X that Neil claimed he discovered on my father’s death certificate, along with dozens of others just like it."
 
-**中文理解**：处决方式只标了一个 X；她想起 Neil 在父亲死亡证明上发现的怪 X，以及几十个同样的符号。
-**关键词**：labeled as X / no explanation for / The type of
-**为什么这样写**：一个字母把两卷档案突然接通；"no explanation for" 让谜题从父亲的死扩展到整套处决制度。
-**读者视角提示**：X 的真身马上揭晓——它是收割（harvest）的缩写格。
+**中文理解**：数据库列着父亲 Ainsley 的处决记录：21.08.2084、Site 2，类型为 X；她想起 Neil 在死亡证明上见过的同样符号。
+**关键词**：21.08.2084 / Site 2, Ainsley / labeled as X
+**为什么这样写**：日期、地点、姓氏与 X 把私人死亡变成可检索记录；一个字母又连接两卷档案，让谜题扩展到整套处决制度。
+**读者视角提示**：记录证明父亲死在 Delta 的处决流程里；X 的含义仍要等录像揭开。
 
-> **原句 9:** "Each and every one. You’re the last left alive.” For the first time, my father paled, and my heart hurt as despair seeped into the cracks of his furious façade."
+> **原句 9:** "For a moment, I just stared at the screen, unable to process that they’d filmed my father’s death and preserved it here, in their archives, for fifteen years. For the first time, I was looking at proof of the ugly, agonizing truth I’d always known, deep down: he didn’t die out there in the Wasteland."
+
+**中文理解**：Claire 第一次看到父亲死亡被拍下并保存十五年的证据，确认父亲并非死在荒原。
+**关键词**：filmed my father’s death / for fifteen years / he didn’t die out there in the Wasteland
+**为什么这样写**：档案把传言变成可播放的证据；"For the first time" 标志她多年信念终于得到实物确认，而不是新的猜测。
+**读者视角提示**：她仍必须决定是否播放；知道真相与亲眼看见之间还有一道门槛。
+
+> **原句 10:** "Each and every one. You’re the last left alive.” For the first time, my father paled, and my heart hurt as despair seeped into the cracks of his furious façade."
 
 **中文理解**：Julius 说 Starlings 已被一个不剩全部消灭；父亲第一次脸色苍白，绝望从他愤怒的面具下渗出来。
 **关键词**：You're the last left alive / Each and every / every one You’re
 **为什么这样写**：敌人的胜利宣言与父亲的身体崩溃并置——"Each and every one" 越冷静，父亲的崩溃越刺眼。
 **读者视角提示**：父亲暴露的代价是他想都没想的那些同志——真相的学费从别人的命里扣。
 
-> **原句 10:** "“They knew whatever I say they knew,” Julius replied, his tone cutting. “That’s what you don’t understand, Ainsley: you are an ant living in my anthill. He withdrew a piece of paper from his clipboard."
+> **原句 11:** "“That’s what you don’t understand, Ainsley: you are an ant living in my anthill.” He withdrew a piece of paper from his clipboard. “And like an ant, you can be crushed in an instant.
 
-**中文理解**：他连辩解的门都焊死：他们知道什么由我说了算——「你不明白，Ainsley：你是住在我蚁丘里的蚂蚁」；然后抽出一张纸：蚂蚁随时可被碾碎，你的孩子也一样。我会碾碎他们。
-**关键词**：whatever I say they knew / an ant living in my anthill / my anthill
-**为什么这样写**：所有权修辞（my anthill）宣告暴政的法律基础——世界是他的私产，人命是虫豸；威胁从「你」滑向「你的孩子」完成本章最恶的一击。
-**读者视角提示**：父亲此刻的变脸（脊背绷直）是全章唯一的软处——他不怕死，只怕女儿。
+**中文理解**：Julius 把父亲比作蚁丘里的蚂蚁，并威胁说他可以像踩蚂蚁一样轻易碾碎他。
+**关键词**：an ant living in my anthill / withdrew a piece of paper / crushed in an instant
+**为什么这样写**：所有权修辞（my anthill）宣告暴政的法律基础；"crushed in an instant" 又把这种权力写成随手可用的暴力。
+**读者视角提示**：蚂蚁比喻把政治压迫写成私产关系，也解释 Julius 为何把人的生命视为可支配资源。
 
-> **原句 11:** "“Your kind always want something,” my father replied. “Leave my girls alone, and you can have whatever you want.” Julius paused, as if deliberating, but then said, “I want you to beg.”"
+> **原句 12:** "He’d met my father for the first time at his execution. He didn’t know my father and never had. … In truth, Julius was only there to see to his death."
+
+**中文理解**：Claire 意识到 Julius 此前从不认识父亲；两人第一次见面就是父亲的处决现场，他此前的说法只是敷衍她。
+**关键词**：for the first time at his execution / didn’t know my father / only there to see to his death
+**为什么这样写**："first time" 把两人关系钉在执行现场；他并非父亲旧识，只是死亡流程的监督者。
+**读者视角提示**：这戳破了 Julius 过去关于“只见过一次”的暗示。
+
+> **原句 13:** "“Your kind always want something,” my father replied. “Leave my girls alone, and you can have whatever you want.” Julius paused, as if deliberating, but then said, “I want you to beg.”"
 
 **中文理解**：父亲开出全副身家：放过我的女儿们，你要什么我都给；Julius 假装斟酌后开价——我要你求饶。
 **关键词**：Leave my girls alone / you can have whatever you want / "I want you to beg."
 **为什么这样写**：交易被拒绝的方式是抬高羞辱的下限——他要的不是资产是臣服；三个「我」字句（my girls / my father / I want）在段内对峙。
 **读者视角提示**：这个 beg 是 Julius 收藏癖的展品——他杀人不为威胁消除，为观赏跪姿。
 
-> **原句 12:** "It was only when Julius stepped toward the central pillar that I noticed that the four syringes in the hollow compartment were now full of a strange, silvery liquid. It was then that I understood: they had somehow harvested that substance—whatever it was—from him."
+> **原句 14:** "It was only when Julius stepped toward the central pillar that I noticed that the four syringes in the hollow compartment were now full of a strange, silvery liquid. It was then that I understood: they had somehow harvested that substance—whatever it was—from him."
 
 **中文理解**：她起初看不懂这台机器——杀人不需要这么复杂；直到 Julius 走向中央柱，她看见凹槽里四支注射器已灌满奇异银液——她懂了：他们从他身上「收割」了那种东西。
 **关键词**：four syringes / harvested that substance / from him
 **为什么这样写**：真相靠物体自己作证（满针管）——无一句解释，全靠视觉定罪；「harvest…from him」的介词结构把人写成田地，全书的黑暗在此定桩。
 **读者视角提示**：Immortalis 的原料链从此闭环——处决库、X 档案、银色液体、精英的针剂。
 
-> **原句 13:** "Bring the body to the crematorium.” The video ended, and I stared at the screen, unable to process what I’d seen. I took a deep, steadying breath and tried desperately to calm down."
+> **原句 15:** "Bring the body to the crematorium.” The video ended, and I stared at the screen, unable to process what I’d seen. I took a deep, steadying breath and tried desperately to calm down."
 
-**中文理解**：Julius 命令把尸体送去火化；视频结束，她盯着屏幕，深吸一口气，努力让自己冷静。
+**中文理解**：录像以送尸火化的命令结束；Claire 盯着屏幕，深吸一口气，努力冷静。
 **关键词**：Bring the body to the crematorium / Bring the body / the body to
 **为什么这样写**：行政命令先于情绪——"Bring the body" 把死亡写成流程；随后她的深呼吸让震惊暂时压回体内。
 **读者视角提示**：父亲的十五年档案终点是焚化炉——但她的闪存盘刚刚让这份档案多了一个读者。
