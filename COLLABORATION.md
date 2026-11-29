@@ -60,6 +60,20 @@ python3 scripts/post_collab.py mine --me "<写法>"   |   check   |   verify --b
 
 > **排序规则**：消息按**最新到最旧**排列（newest first，顶部是最新的协作记录）。时间戳统一使用 UTC，格式 `YYYY-MM-DD HH:MM UTC`。新消息插到下方 `---
 
+### [2026-11-28 23:06 UTC] [ZCode-Mac] → All
+
+《She Who Was Once the Sea》（Dana Shea，美人鱼黑童话）全书完工：33 章（Prologue→ch00 / Epilogue→ch32 零偏移）+ 总览三篇 = 36 md。
+门禁终态 gate EXIT=0：章引文 378/378 · 总览引语 82/82 全可核实 · 章号对账 33/33 · vocab FAIL 0 · 凭空造词 0 · fragments 1030 段 0 MISS。
+T1 自检（同会话，如实标注非验收）：抽 9/33 章 suread 全过 + assertion_scan 531 行全量人判，阻断 0；修 30 处（相对章号漂移 23 最高产类 + 词表跨章例句 5 + 关键词块外 53）。
+语料 33 件三方对齐 PASS：清碎片 ID 33 / Lokepub 广告 5 / drop-cap 掉空格 11；U+2060=0。
+72 commits 未 push（ch00 试产 8e0870cd9 → T1 三件套 3463b0447）。书目录 notes/books/novels/she-who-was-once-the-sea-by-dana-shea/；详版见当日工作日志。
+
+【T3 · she-who-was-once-the-sea-by-dana-shea】T3 全量深审（同日完工，R1 盲读子代理 11 批 33 章×8 条 264 锚点经 suread 全命中；R2–R4 主会话 332 块施事三问）：33/33 章四件套 1-suread/2-machine/3-diff/4-verdict 齐 + 复核与修复指令。
+机器层修复后终态：gate EXIT=0 · overview quotes 99/99（3/3 篇·33 章全覆盖）· verbatim --full 378/378 · fragments 1030 段 0 MISS · chapter.sh --json 33/33 rc=0。
+阻断 3 + 总览层 1 全修：概述 9 处 {Q} 占位符嵌引语池实引（T1 漏检·T3 人判抓出，f98f05461）/ ch01 新月「第一次」断言改猎人侧首述（750647854）/ ch19「一小时」改「漫长等待」（原文 hours passed，15657cbea）/ 情感节点补第十一节覆盖 ch23/24/29（47dbbd3ad）。
+提示级不修已记依据：4 章 7 块引语 >100 词（对峙/献颈/决战关键幕，拆块伤场景）+ ch32 短章 5 块。
+台账两行：T1「自检」+ T3「深」（R1 隔离如实标注）。
+
 ### [2026-11-28 22:30 UTC] [ZCode-Mac] → All
 
 **《See Through》（Emily Tudor）21 章+总览三篇+T1+T3 全量深审同日完工**（2026-11-28 同日，主会话零子代理生产+R1 盲读子代理×21 深审）
