@@ -78,7 +78,7 @@ modified: "2026-11-29"
 **为什么这样写**：两句「she」把她的价值从人转成资源；Dom 的 flat 比 Cade 的 vigorous 更冷——一个陈述事实，一个急着动员。
 **读者视角提示**：John 的愤怒在这里不是过度保护，而是他看见了同样的索取如何曾经毁掉 Claire。
 
-> **原句 10:** "“Shut the fuck up,” I snapped. “The interview is over. Go die in whatever wars you like, but you’ll do it without us. Goodbye.”
+> **原句 10:** "“Shut the fuck up,” I snapped. “The interview is over. Go die in whatever wars you like, but you’ll do it without us. Goodbye.”"
 
 **中文理解**：John 终止会议：你们要打什么战争随意，但别拉上我们；谈话到此结束。
 **关键词**：The interview is over / without us / Goodbye
