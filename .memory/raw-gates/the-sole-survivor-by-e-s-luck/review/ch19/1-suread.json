@@ -1,0 +1,53 @@
+{
+  "chapter": "ch19",
+  "facts": [
+    {
+      "fact": "John 再次到主卧与 Claire 私下会面。",
+      "anchor": "It was the next night when John finally visited again. I met him on the balcony and immediately yanked him into my room, impatient.",
+      "start": 36,
+      "end": 167
+    },
+    {
+      "fact": "Claire 告诉 John 荒原食人者来自 Omega 实验，John 对此愤怒。",
+      "anchor": "We sat on the bed and I told him everything I’d learned since his last visit. He was especially outraged about the cannibals.",
+      "start": 1152,
+      "end": 1277
+    },
+    {
+      "fact": "Claire 展示 Holly 密信，John 接受替她去 The Onyx。",
+      "anchor": "“You want me to,” John said with a nod. “I can do that. She’ll recognize me.”",
+      "start": 2133,
+      "end": 2210
+    },
+    {
+      "fact": "Claire 暂时隐瞒潜入 Military Archives 的计划。",
+      "anchor": "I knew I should tell him about my plan to get into the Military Archives. But it would be incredibly dangerous, and I knew John.",
+      "start": 2576,
+      "end": 2704
+    },
+    {
+      "fact": "Claire 最终说出计划，John 强烈反对。",
+      "anchor": "Softly, as though trying to brace him for a blow, I told him my plan. John’s reaction was instant and predictable.",
+      "start": 15869,
+      "end": 15983
+    },
+    {
+      "fact": "Claire 用 Bard 比喻说明自己不是战士，却可能带来意外优势。",
+      "anchor": "But Bards could be wild cards, too. Because nobody expected much of us, we saw things others didn’t, and we had the language and the skill to communicate hard truths.",
+      "start": 18085,
+      "end": 18251
+    },
+    {
+      "fact": "John 最终接受 Claire 的判断，并为她的勇气感到骄傲。",
+      "anchor": "He sighed heavily and lay back again, drawing me into his arms. “I should be proud to have such a brave wife at my side.”",
+      "start": 20506,
+      "end": 20627
+    },
+    {
+      "fact": "两人约定周五同时行动，并在必要时使用白色信号。",
+      "anchor": "John sobered. “Wait till Friday. That’s when I’ll have to go meet Holly, and it’ll be easier for you to blend in with people on the streets later at night.",
+      "start": 21122,
+      "end": 21277
+    }
+  ]
+}
