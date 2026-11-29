@@ -1,0 +1,53 @@
+{
+  "chapter": "ch04",
+  "facts": [
+    {
+      "fact": "Hamilton用无线电通知瞭望塔放行，并驾车带Claire穿过Delta的正门。",
+      "anchor": "Eventually, we drove up to the tall, iron doors of the front gate, where Hamilton radioed the watchtower to let us in. With a loud hiss and a groan of metal, the doors opened, and Hamilton drove us through.",
+      "start": 390,
+      "end": 596
+    },
+    {
+      "fact": "Hamilton伸手扶Claire下车，Claire拒绝他的帮助并自行跳下。",
+      "anchor": "To my surprise, he offered me his hand to help me down, which I promptly ignored, jumping down on my own.",
+      "start": 1446,
+      "end": 1551
+    },
+    {
+      "fact": "Hamilton说明Delta是该省第二大compound，去污区用于防止士兵接触Wastelanders后把疾病带回来。",
+      "anchor": "“It was a much smaller site, so less of the bells and whistles. The Delta is the second largest in the province. The decontamination zone was built some years ago, when we had some trouble with soldiers bringing illness back into the Delta through their contact with Wastelanders.”",
+      "start": 2056,
+      "end": 2337
+    },
+    {
+      "fact": "Hamilton告诉Claire从今天起她住在这里；电梯标明住宅位于地下17层和18层。",
+      "anchor": "“As of today? You do.”\n\n\nI gaped at him. The residential units were on levels seventeen and eighteen.",
+      "start": 6963,
+      "end": 7064
+    },
+    {
+      "fact": "Hamilton把Claire带到她的单元，说明厨房和浴室已备齐物品，缺其他东西可向虚拟助理订购。",
+      "anchor": "“This is your unit,” he said, nodding at the door. “The kitchen and bathroom are already stocked, so you should have everything you need. But if you need anything else, you can ask the virtual assistant and she’ll order it for delivery for you.”",
+      "start": 10312,
+      "end": 10557
+    },
+    {
+      "fact": "Hamilton说明Claire获得无限额度账户，并安排次日上午10点由他带她去见Sire。",
+      "anchor": "“You have an unlimited credit account,” Hamilton said, and I balked, taking a step back. “Anything you may need to purchase, you can use this card.”\n\n\n“Why?” This was becoming stranger by the second. Why kidnap me, then offer me a bottomless spending account?\n\n\n“Sire’s orders,” he replied with a shrug. “Well, that’s it for me. I’ll come get you in the morning to meet the Sire at his offices. Be ready at ten.”",
+      "start": 11961,
+      "end": 12373
+    },
+    {
+      "fact": "Claire发现衣橱装满女性衣物，且全部是她以前在Cave穿的尺码，判断有人事先为她准备。",
+      "anchor": "Instead, my jaw nearly hit the floor. The closet was full of women’s clothing—everything from casual clothes and loungewear to formal and professional wear. There were even shoes and a dressing table covered with cosmetics. But nothing could have prepared me for the realization that all of the clothing was in the size I’d worn at the Cave. This closet had been prepared, curated for me by someone unknown. And they knew far more about me than I did about them.",
+      "start": 15866,
+      "end": 16328
+    },
+    {
+      "fact": "Claire穿着John的白T恤坐在浴室地板上，握着婚戒回想不到一天前两人在海滩亲密相处。",
+      "anchor": "Feeling slightly light-headed, I sat on the cold floor of the bathroom, still wearing nothing but John’s white t-shirt over my swimsuit. I folded my hands in my lap, my wedding ring catching the light, and I stared at it. It didn’t seem possible that less than a day ago, I’d been with him on the beach, sunbathing and swimming and making love on the sand.",
+      "start": 13894,
+      "end": 14250
+    }
+  ]
+}
