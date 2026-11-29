@@ -1,0 +1,49 @@
+{
+ "book": "the-sole-survivor-by-e-s-luck",
+ "chapter": "ch25",
+ "text": "notes/books/novels/the-sole-survivor-by-e-s-luck/text/ch25_25_john.txt",
+ "facts": [
+  {
+   "fact": "总攻日的不安：Order 自图书馆爆炸后异常安静——他们的打法是渗透+假情报，最难预判。",
+   "anchor": "it’d been four without a word.",
+   "start": 1550,
+   "end": 1580
+  },
+  {
+   "fact": "Claire 已四天没公开露面、无线索——John 最坏的猜想是她已被秘密处置；Ayanna 不信（这种事藏不住）。",
+   "anchor": "She’d watched the video of his execution on her own;",
+   "start": 2319,
+   "end": 2371
+  },
+  {
+   "fact": "Immortalis/收割情报已向 Ayanna 交底（她自己看了处决录像）；闪存盘复制给白玫瑰、原件还给 John——里面有父亲日记与定罪视频，家里有技术员 Scott 能帮她打开。",
+   "anchor": "but it had her father’s journal entries on it as well as the damning video,",
+   "start": 2799,
+   "end": 2874
+  },
+  {
+   "fact": "Kimmy 与 Ayanna 的关系被 John 点破——催她在出发前把话说明白（别重蹈他与 Claire 早年的覆辙）。",
+   "anchor": "She’s your girlfriend, Kim.",
+   "start": 4324,
+   "end": 4351
+  },
+  {
+   "fact": "新 complication：Order 夜袭封锁两条路；Sire 封锁消息（Festival 向全 compound 直播，不许露怯）；John 拒绝延期——We’re not leaving Claire there.（Hector 首次直呼其名+ lips twitched）。",
+   "anchor": "The Order struck last night and managed to blockade and occupy a couple roadways.",
+   "start": 6047,
+   "end": 6128
+  },
+  {
+   "fact": "潜入路径：接待处有内线牺牲身份送服务通道通行证；五层储物间正对中央公园——Hector 一队守住电梯、他独自架枪。",
+   "anchor": "We’re not leaving Claire there.",
+   "start": 6951,
+   "end": 6982
+  },
+  {
+   "fact": "章末钩子：他瞄准的落点——「On the stage where my wife would soon appear.」——原来总攻日他的任务就是狙击台上的妻子（细节留待下章揭底）。",
+   "anchor": "is sacrificing his position to get you a pass to the service entrance out back.",
+   "start": 9784,
+   "end": 9863
+  }
+ ]
+}
