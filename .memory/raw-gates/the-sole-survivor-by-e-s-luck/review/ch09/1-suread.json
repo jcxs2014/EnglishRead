@@ -1,0 +1,53 @@
+{
+  "chapter": "ch09",
+  "facts": [
+    {
+      "fact": "Hamilton陪同Claire穿过铺有天鹅绒的走廊，将她带进正式餐厅。",
+      "anchor": "Hamilton escorted me down the winding hallways encrusted with velvet, showing me to the formal dining room, which until now, I had never visited.",
+      "start": 99,
+      "end": 244
+    },
+    {
+      "fact": "餐厅侍者把Claire安排在窗边一张两人桌，而不是大厅中央的长桌。",
+      "anchor": "Instead, one of the attendants seated me at a small table for two that’d been set near one of the big windows.",
+      "start": 1481,
+      "end": 1591
+    },
+    {
+      "fact": "Claire指出Julius曾折磨她两周，此刻却坐在被他杀死的市长家中保持镇定。",
+      "anchor": "It was remarkable that a man who’d tortured me for two weeks could be so coldly composed in my presence, but I supposed—given that we sat in the empty home of the Mayor he’d had killed—that such treatment must be business as usual for him.",
+      "start": 2704,
+      "end": 2943
+    },
+    {
+      "fact": "Claire向Julius道歉，称自己先前的过激反应源于压力而非理性判断。",
+      "anchor": "“I apologize. I was under a great deal of stress, and I think my kneejerk reaction was emotional rather than rational.",
+      "start": 4561,
+      "end": 4679
+    },
+    {
+      "fact": "Julius告诉Claire，她给他想要的东西越多，得到的奖励就越多。",
+      "anchor": "However, you’ll find that the more you give me what I want, the more you’ll be rewarded.",
+      "start": 4097,
+      "end": 4185
+    },
+    {
+      "fact": "Julius以自己过去的竞争者或海外对手为例，推测病毒可能是失控的生物武器。",
+      "anchor": "“One of my competitors at the time, perhaps, or our counterparts overseas.”",
+      "start": 9984,
+      "end": 10059
+    },
+    {
+      "fact": "Julius要求Claire每周与他共进晚餐并履行他创造的角色，以此换取更多答案。",
+      "anchor": "“You will fulfill the role I have created for you,” he continued, “and you will attend dinner with me every week for as long as this crisis at the Delta lasts.",
+      "start": 10795,
+      "end": 10954
+    },
+    {
+      "fact": "Julius称当天的奉承表现是Claire次晚演讲的练习。",
+      "anchor": "“All this flattery has been excellent practice for the speech you’ll be giving tomorrow evening,” Julius said as the server departed.",
+      "start": 15558,
+      "end": 15691
+    }
+  ]
+}
