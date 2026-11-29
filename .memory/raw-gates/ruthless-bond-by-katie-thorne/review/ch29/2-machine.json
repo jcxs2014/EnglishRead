@@ -1,0 +1,194 @@
+{
+  "chapter": 29,
+  "verdict": "ok",
+  "quotes": [
+    {
+      "no": 1,
+      "segments": [
+        {
+          "text": "Three men inside. One hostage. The thermal imaging from the drone Lex launched confirms what the bond already told me: she’s alive, she’s conscious, she’s sitting on the floor with her hands behind her back, and her heartbeat, which I can feel again now that whatever they drugged her with is wearing off, is fast but controlled.",
+          "ok": true,
+          "pos": 304
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "segments": [
+        {
+          "text": "“Front door. You take anyone who runs.”",
+          "ok": true,
+          "pos": 1309
+        },
+        {
+          "text": "“And DeSanto?”",
+          "ok": true,
+          "pos": 1351
+        },
+        {
+          "text": "“DeSanto isn’t here. Lex confirmed. Only three heat signatures plus Sophia.”",
+          "ok": true,
+          "pos": 1368
+        },
+        {
+          "text": "“Then these three.”",
+          "ok": true,
+          "pos": 1447
+        },
+        {
+          "text": "“Mine.” I look at my brother. “All three. Mine.”",
+          "ok": true,
+          "pos": 1469
+        },
+        {
+          "text": "“Yours,” Roman says. “I’ll be outside.”",
+          "ok": true,
+          "pos": 1950
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "segments": [
+        {
+          "text": "Roman holds my gaze. He sees what I am right now, what the wolf has become in the minutes since Sophia was taken, and what he sees doesn’t frighten him. It satisfies him.",
+          "ok": true,
+          "pos": 1520
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "segments": [
+        {
+          "text": "I walk toward the warehouse in my jeans and nothing else, and with each step the wolf comes further forward, my senses sharpening. The darkness resolves into movement, scent, and the details that matter:",
+          "ok": true,
+          "pos": 2506
+        },
+        {
+          "text": "the three bodies between me and her.",
+          "ok": true,
+          "pos": 2742
+        },
+        {
+          "text": "The rolling door is steel, bolted from the inside with a padlock and a crossbar. I grip the handle and pull. The bolt tears free from the frame with a scream of metal, and the door folds inward like aluminum foil.",
+          "ok": false,
+          "pos": -1
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "segments": [
+        {
+          "text": "The third man. The one near Sophia. He has his gun out and he’s pointing it not at me but at her, and the calculation in his eyes is clear and desperate: if he can’t fight me, he’ll use her.",
+          "ok": true,
+          "pos": 4992
+        },
+        {
+          "text": "He doesn’t understand that pointing a gun at my mate is not leverage. It’s a death sentence.",
+          "ok": true,
+          "pos": 5315
+        },
+        {
+          "text": "I pull the knuckles free.",
+          "ok": true,
+          "pos": 5660
+        },
+        {
+          "text": "The wolf comes forward. I let him. I shift.",
+          "ok": true,
+          "pos": 5751
+        },
+        {
+          "text": "Then I close my jaws around his throat and finish it.",
+          "ok": true,
+          "pos": 6838
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "segments": [
+        {
+          "text": "The impact of her body against mine nearly knocks me backward. Her arms wrap around my neck and her face presses into my shoulder and she’s holding me so tightly that I can feel her fingers digging into my back, can feel the desperation in her grip, can feel the tremors running through her body that aren’t fear but relief.",
+          "ok": true,
+          "pos": 8702
+        },
+        {
+          "text": "“You came,” she says.",
+          "ok": true,
+          "pos": 9270
+        },
+        {
+          "text": "“I will always come.”",
+          "ok": true,
+          "pos": 9361
+        },
+        {
+          "text": "“Take me home.”",
+          "ok": true,
+          "pos": 9439
+        },
+        {
+          "text": "“And I’m still angry with you.”",
+          "ok": true,
+          "pos": 9674
+        },
+        {
+          "text": "“I know.”",
+          "ok": true,
+          "pos": 9385
+        },
+        {
+          "text": "“Very angry.”",
+          "ok": true,
+          "pos": 9720
+        },
+        {
+          "text": "“I know.”",
+          "ok": true,
+          "pos": 9385
+        },
+        {
+          "text": "“But I’m not afraid of you.”",
+          "ok": true,
+          "pos": 9781
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "segments": [
+        {
+          "text": "I look at Sophia. She looks back at me. Her hand is on my chest, over the bond, over the doubled heartbeat that’s thundering between us, synchronized again, louder than it’s ever been.",
+          "ok": true,
+          "pos": 11352
+        },
+        {
+          "text": "“You were shot.”",
+          "ok": true,
+          "pos": 10043
+        },
+        {
+          "text": "“It’s healing.”",
+          "ok": true,
+          "pos": 10062
+        },
+        {
+          "text": "The wolf in my chest settles. Not with the temporary satisfaction of violence or the fragile peace of avoidance. With something deeper. Something permanent.",
+          "ok": true,
+          "pos": 11537
+        },
+        {
+          "text": "She saw all of me and ran toward me anyway. Everything else, I can handle.",
+          "ok": true,
+          "pos": 11708
+        }
+      ]
+    }
+  ],
+  "gate": {
+    "rc": 0
+  }
+}
