@@ -1,0 +1,53 @@
+{
+  "chapter": "ch05",
+  "facts": [
+    {
+      "fact": "Claire穿上蓝裙并化妆，Major Hamilton随后陪她到十层办公套间；入口和等候区有武装男子，一名金发接待员迎接她们。",
+      "anchor": "I chose a solid blue dress from the closet, only because it was my favourite colour. It reminded me of the cloak John had given me for my birthday, and I needed some of his strength to face whatever was waiting for me. Though I normally only wore minimal amounts of makeup at home, I put it on because it was expected in the compound—or at least, it had been at the Cave. After that, I waited until Major Hamilton knocked at the door and escorted me to the tenth level and into a sleek, stylish office suite. It didn’t escape my notice that there were several armed men at the entrance, and two more inside the waiting area. A blonde, middle-aged receptionist sat at the computer terminal, and she greeted us with a bland, professional smile as we approached.",
+      "start": 451,
+      "end": 1210
+    },
+    {
+      "fact": "接见Claire的男子自称Sire，并允许她称呼自己Julius。",
+      "anchor": "“Yes, I suppose you wouldn’t know,” he said with another bland smile. “I am called the Sire. You, however, may call me Julius—a liberty not many others are afforded.”",
+      "start": 3194,
+      "end": 3360
+    },
+    {
+      "fact": "Julius说Claire的父母是Brandon和Meredith Ainsley，父亲在她13岁时去世；她曾是高中教师，丈夫Neil在与她结婚数月后被Order谋杀。",
+      "anchor": "“I know everything about you,” Julius replied, with a smile that raised goosebumps on my arms. “I know your parents are Brandon and Meredith Ainsley, and that your father died when you were thirteen. I know that you were a high school teacher who lived in a cute little townhouse with a blue door, and that you and your husband—Neil, was it?—were only married a few months before his tragic murder at the hands of the Order.”",
+      "start": 7362,
+      "end": 7787
+    },
+    {
+      "fact": "Julius说Asha Agarwal的异常无线电呼叫促使Delta搜索Claire的追踪信标，最初因超出范围未找到，后来才定位到她。",
+      "anchor": "“Indeed,” Julius murmured, his steely blue eyes flashing. “I believe someone called Asha Agarwal attempted to contact us. Of course, given the rogue nature of the call, we did not respond; we couldn’t risk compromising our location. But it prompted us to search for your tracking beacon. Initially, we were unable to locate you—I suppose you must’ve been out of range—but then, one day, there you were.”",
+      "start": 8614,
+      "end": 9017
+    },
+    {
+      "fact": "Julius说Omega在Order渗透Delta后采取反制，利用Claire的生还故事和伪造影像把她包装成Sole Survivor，以巩固Omega的事业。",
+      "anchor": "He cleared his throat. “We took note of Jim J’s fascination with you early on. And when the Order began to infiltrate the Delta—to convert our people to their cause—we implemented countermeasures. One of those countermeasures was to turn their own false idol against them…and thus, the Sole Survivor was born.”\n\n\n“I’d hardly call myself their idol, false or not,” I said, perturbed. “What’s the sole survivor?”\n\n\nJulius arched an eyebrow at my tone, but eventually answered.\n\n\n“We took the story of your survival at the Cave and used it to our advantage. Using crafted footage, we created the character of Claire Ainsley—a brave woman who survived the Order’s attempts on her life and was rescued by Omega forces, returned to the Omega compound, and now works with our leadership to spread the tragic, harrowing tale of her survival. She attends regular events and speaking engagements to bolster our cause and warn of the dangers of division during this precarious time. We branded her as the Sole Survivor, because she was the only one who survived the purge at the Cave, and is living proof of the compounds’ resilience and determination.”",
+      "start": 16264,
+      "end": 17406
+    },
+    {
+      "fact": "Julius说他亲自接管Delta后实行宵禁、禁止三人以上公私集会并枪决Mayor及官员；随后三分之一Delta军队哗变，占据仓库区。",
+      "anchor": "“We planned meticulously,” Julius continued, an acrimonious bite in his voice. “When we discovered the Order’s ideology had infiltrated some of the Delta’s leadership, I decided to step in, personally, to oversee the compound. I implemented a strict curfew, banned public and private meetings of more than three people, and had the Mayor and his officials publicly executed via firing squad.”\n\n\nI stilled. Even by compound standards, his measures were brutal. As authoritarian as the Cave had been in retrospect, we’d never had a public execution in my lifetime.\n\n\n“What we didn’t plan for was that a third of the Delta’s military would revolt, throwing this place into chaos. They formed a rogue militia and garrisoned themselves in the warehouse district. They’re still there, even now.” The disdain in his voice was unmistakable.",
+      "start": 19527,
+      "end": 20359
+    },
+    {
+      "fact": "Claire用青铜像击中一名守卫的下巴，另一名守卫用电棒使她倒地瘫痪，随后守卫把她拖出办公室。",
+      "anchor": "One of the guards lunged for me, but I was ready. I swung the statue at his head and caught him in the jaw. There was an unpleasant crunching sound, and he bellowed out in pain, grabbing his face.\n\n\nInstantly, the other guards drew long metal rods from sheaths at their backs. There was a handle with several buttons, and they both depressed it. A low hum started, and instinct told me those rods were incredibly dangerous.\n\n\n“What—” I gasped out, backing away and hitting the overstuffed sofa. “I—”\n\n\nI didn’t have time to react before the guard on the left stepped forward and tapped me lightly with the rod. He didn’t swing it, or hit me with it, and in the next second, I knew why: the rod was electrified. My whole body seized up painfully, and I dropped to the floor, the bronze statue tumbling beside me. Despite trying, I couldn’t move; my muscles were paralyzed. I couldn’t even struggle when the guards scooped me up and dragged me from the room.",
+      "start": 26472,
+      "end": 27428
+    },
+    {
+      "fact": "Hamilton告诉Claire，她被关在白房间约两周，而且这是他所知有人坚持得最久的纪录。",
+      "anchor": "He shifted uncomfortably. “About two weeks, give or take. It’s the longest anyone’s ever lasted, to my knowledge.”",
+      "start": 29556,
+      "end": 29670
+    }
+  ]
+}
