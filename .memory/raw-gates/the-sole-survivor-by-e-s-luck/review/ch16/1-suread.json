@@ -1,0 +1,53 @@
+{
+  "chapter": "ch16",
+  "facts": [
+    {
+      "fact": "Claire 手术醒来后听觉恢复，左耳仍抽痛，脚伤疼痛也已减轻。",
+      "anchor": "When I awoke a couple hours later, the first thing I noticed was the restoration of my hearing. My left ear still throbbed, but was otherwise completely functional. The pain in my feet had dulled to a barely noticeable soreness.",
+      "start": 2361,
+      "end": 2589
+    },
+    {
+      "fact": "为应付 Julius 的审讯，Claire 谎称对方先将她捕获、蒙头，再带入营地囚禁，以等待决定如何联系 Julius。",
+      "anchor": "I attempted to defend myself but they captured me and threw a bag over my head. They took me to the garrison and kept me imprisoned while they decided the best way to make contact with you.",
+      "start": 4909,
+      "end": 5098
+    },
+    {
+      "fact": "Claire 为增强表演，伪称丈夫 John 曾强迫她；说出这话令她作呕，因为她知道 John 不会伤害她。",
+      "anchor": "“He…he f-forced himself on me,” I replied, almost in a whisper. The words felt like bile in my throat. I hated pretending that my protective, gentle husband would ever hurt me.",
+      "start": 6216,
+      "end": 6392
+    },
+    {
+      "fact": "Claire 判断 Julius 相信了她的说辞；Julius 的锐利目光缓和，并改变坐姿，审讯气氛随之放松。",
+      "anchor": "He believes me, I realized with a rush of relief. His sharp look had softened as much as I thought he was capable of, and he crossed his ankles, adopting a more casual stance than at the beginning of our conversation.",
+      "start": 7272,
+      "end": 7489
+    },
+    {
+      "fact": "Hamilton 的侄女 Maya 在学校被推下楼梯，头部多次受撞，造成严重脑伤并一直昏迷。",
+      "anchor": "“She has a severe brain injury from an accident. She was pushed down the stairs at school and hit her head several times on the way down. She’s been in a coma ever since.”",
+      "start": 10653,
+      "end": 10824
+    },
+    {
+      "fact": "Hamilton 此前被要求辨认姐姐的尸体，随后得知她加入 Order，并在试图炸 Maya 的学校时被抓。",
+      "anchor": "Didn’t know what happened to her until I was asked to identify her body a couple months back. She joined the Order, and got caught trying to bomb the school my niece went to.",
+      "start": 11351,
+      "end": 11525
+    },
+    {
+      "fact": "Claire 意识到 Hamilton 的服从源于私人代价：有人以停止照料 Maya 威胁他，他的军衔则让这项照护得以延续。",
+      "anchor": "They’d threatened him, at some point, when he’d questioned his orders. They’d suggested that if he wasn’t willing to play ball, then perhaps they wouldn’t be willing to care for a little girl who’d already been in a coma for a year and had only a fleeting chance of recovery anyway. I thought it possible—if not likely—that had Major Hamilton not been of the rank he was, Maya’s care would’ve been ceased long ago.",
+      "start": 14431,
+      "end": 14845
+    },
+    {
+      "fact": "Hamilton 拿出所有士兵携带、用于签到和巡逻通讯的 PID；Claire 看着它，开始想到某种用途。",
+      "anchor": "He’d retrieved his bag from the chair, along with his Personal Identification Device, which was a small handheld device that all soldiers carried. They used them to sign in and out of shifts, and for communication with one another on patrol. I stared at it, a thought occurring to me.",
+      "start": 13767,
+      "end": 14051
+    }
+  ]
+}
