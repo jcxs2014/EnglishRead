@@ -1,0 +1,59 @@
+=== 素读清单：solais-by-c-s-autumn ch22（text 12251 字符）===
+  ✅ [    29:   135] 开篇：身后的暖躯与颈侧的轻息确认昨夜不是梦  ←「The warm, solid body at my b…」
+  ✅ [   278:   372] 农场被破坏、林中嚎叫的部分像噩梦  ←「The rest of it – the damage …」
+  ✅ [   943:   978] Sterling 自述「醒来在你身边」的满足  ←「“Waking up next to you,” he …」
+  ✅ [  1451:  1534] 闹钟响起，现实涌入，把他从温暖的怀抱里拉开  ←「But then my alarm goes off a…」
+  ✅ [  2584:  2615] Sterling 询问 Caspian 是否想要更多  ←「Do you want more, sweet Casp…」
+  ✅ [  2690:  2708] Caspian 主动应允「是的，求你，更多」  ←「Yes. Please. More.…」
+  ✅ [  2953:  3013] Caspian 自陈性从未如此，以往总是草草了事  ←「Sex has never felt like this…」
+  ✅ [  4099:  4164] Caspian 轻声唤「Sir」，觉得这个词在两人之间恰如其分  ←「“Sir,” I whisper, the word f…」
+  ✅ [  5088:  5173] Caspian 的恐惧：怕自己陷得太深、他终将离开时再度孤身  ←「That I'll become too attache…」
+  ✅ [  7360:  7370] Caspian 讨厌身上残留的精液  ←「I hate it.…」
+  ✅ [  8232:  8294] Sterling 主动提出修热水器，承诺「再不让你受冻」  ←「“Today, I will fix this. You…」
+  ✅ [  8790:  8798] Sterling 判定围栏被割是蓄意破坏  ←「Sabotage…」
+  ✅ [  9805:  9823] Caspian 称 Sterling 是个「分心」，婉拒他陪同  ←「are a distraction.…」
+  ✅ [ 10021: 10039] Caspian 约 Sterling 稍后在农场见面，Sterling 答「我会在」  ←「Meet me here later…」
+  ✅ [ 11758: 11819] 面包店里的影子如静电般闪烁后彻底消失  ←「it flickers in and out like …」
+  ✅ [ 11865: 11870] Caspian 怀疑那是亡祖父 Pops 的魂魄，向沉默发问  ←「Pops?…」
+
+已写入 .memory/raw-gates/solais-by-c-s-autumn/production/ch22-suread.json
+"end": 7370
+  },
+  {
+   "fact": "Sterling 主动提出修热水器，承诺「再不让你受冻」",
+   "anchor": "“Today, I will fix this. You won’t be cold again, my Caspian.”",
+   "start": 8232,
+   "end": 8294
+  },
+  {
+   "fact": "Sterling 判定围栏被割是蓄意破坏",
+   "anchor": "Sabotage",
+   "start": 8790,
+   "end": 8798
+  },
+  {
+   "fact": "Caspian 称 Sterling 是个「分心」，婉拒他陪同",
+   "anchor": "are a distraction.",
+   "start": 9805,
+   "end": 9823
+  },
+  {
+   "fact": "Caspian 约 Sterling 稍后在农场见面，Sterling 答「我会在」",
+   "anchor": "Meet me here later",
+   "start": 10021,
+   "end": 10039
+  },
+  {
+   "fact": "面包店里的影子如静电般闪烁后彻底消失",
+   "anchor": "it flickers in and out like static and disappears completely.",
+   "start": 11758,
+   "end": 11819
+  },
+  {
+   "fact": "Caspian 怀疑那是亡祖父 Pops 的魂魄，向沉默发问",
+   "anchor": "Pops?",
+   "start": 11865,
+   "end": 11870
+  }
+ ]
+}
