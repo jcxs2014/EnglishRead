@@ -23,13 +23,13 @@
 ## 断定
 | 断言 | 证据（text:行 + 原文逐字） | 结论 | 档位 |
 |---|---|---|---|
-| F2/F3/F4 关键节点未入块 | text/ch38_38_john.txt:32 “nearly two months” / :53 “autumn harvest” / :80 “Cade, Leo, Asha, and Dom walked in” | 补 B3/B4/B5 | 阻断 |
-| B3 原引语跨自然段拼接 | text/ch38_38_john.txt:35/38 “I’m so tired of being angry” | 改取重伤与两月未睡床三句 | 阻断 |
-| B6 原引语跨自然段拼接 | text/ch38_38_john.txt:98/101 “They deserve to know the truth” | 改取 John 边界三句 | 阻断 |
-| B10 原终止询问引语仅 23 词 | text/ch38_38_john.txt:188 “The interview is over.” | 删除短块；边界由 B8 覆盖 | 阻断 |
-| B11 原回家块漏 met Kimmy，且 why 含块外 worries | text/ch38_38_john.txt:200 “We met Kimmy towards the edge of the village” | 补会合/上马/道谢三句 | 阻断 |
-| B10 中文含块外 Jim J | text/ch38_38_john.txt:140 “Julius died when you shot him” | 改为不可杀判断 | 阻断 |
-| B11 why 含块外 vigorous | text/ch38_38_john.txt:176 “Cade nodded vigorously” | 改为 Dom 的 flat 语气 | 阻断 |
+| F2/F3/F4 关键节点未入块 | text/ch38_38_john.txt:32 “nearly two months” / :53 “autumn harvest” / :80 “Cade, Leo, Asha, and Dom walked in”；原文：“Her eyes shone with tears, and I suddenly felt awful for upsetting her. She was still badly hurt, and her judgment was probably clouded by constant pain. She hadn’t slept in her own bed in nearly two months, and she’d almost died. She’d been through so much, and here I was, making it worse for her.” | 补 B3/B4/B5 | 阻断 |
+| B3 原引语跨自然段拼接 | text/ch38_38_john.txt:35/38 “I’m so tired of being angry”；原文：“All of it came down to me failing to protect her, to keep her safe. The least I could do was not give her more grief on top of everything else. However I felt about things, she needed stability and comfort right now. Fighting with her wouldn’t do shit, and it might even be what Asha wanted—to divide and conquer.” | 改取重伤与两月未睡床三句 | 阻断 |
+| B6 原引语跨自然段拼接 | text/ch38_38_john.txt:98/101 “They deserve to know the truth”；原文：“I looked at Claire. The lines around her mouth had softened, and I knew her good heart was going to win. It would always win, and it was why she needed me. I was the barrier between her and the people who’d take advantage of her need to do the right thing. Now more than ever, being her protector was the most important job I had.” | 改取 John 边界三句 | 阻断 |
+| B10 原终止询问引语仅 23 词 | text/ch38_38_john.txt:188 “The interview is over.”；原文：““Shut the fuck up,” I snapped. “The interview is over. Go die in whatever wars you like, but you’ll do it without us. Goodbye.”” | 删除短块；边界由 B8 覆盖 | 阻断 |
+| B11 原回家块漏 met Kimmy，且 why 含块外 worries | text/ch38_38_john.txt:200 “We met Kimmy towards the edge of the village”；原文：“We met Kimmy towards the edge of the village, where the horses were now ready. Without waiting, we mounted and started on the path towards home, Claire in front of me in the saddle.” | 补会合/上马/道谢三句 | 阻断 |
+| B10 中文含块外 Jim J | text/ch38_38_john.txt:140 “Julius died when you shot him”；原文：““Evidently, not hard enough,” he retorted, and I scoffed. “But you say that Julius died when you shot him. There must be a reason, and I intend to find out what it is.”” | 改为不可杀判断 | 阻断 |
+| B11 why 含块外 vigorous | text/ch38_38_john.txt:176 “Cade nodded vigorously”；原文：“Cade nodded vigorously, pissing me off even more. “This is her fight. They killed her father. They took her mother and sister. She deserves to see justice done.”” | 改为 Dom 的 flat 语气 | 阻断 |
 | F5 Cade 动员源段四句，任何三句不足 30 词 | text/ch38_38_john.txt:176 “She deserves to see justice done.” | 导航与 B11 提示保留 | 提示 |
 
 ## 已核实为正确
