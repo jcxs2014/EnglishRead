@@ -1,0 +1,54 @@
+{
+  "chapter": "ch38",
+  "facts": [
+    {
+      "id": "F1",
+      "anchor": "“I wanted to hear her out,” Claire replied, her eyes pleading with me. “She saved me when she didn’t have to. I’m not saying I trust her, but that counts for something. At least it does to me.”",
+      "start": 485,
+      "end": 678,
+      "fact": "Claire 向丈夫 John 解释：她趁 John 不在时让从前的朋友 Asha 来访，是想听她说明；Asha 毕竟救过她，尽管她并不信任 Asha。"
+    },
+    {
+      "id": "F2",
+      "anchor": "She hadn’t slept in her own bed in nearly two months, and she’d almost died.",
+      "start": 1102,
+      "end": 1178,
+      "fact": "John 想到 Claire 已近两个月没有睡自己的床且险些丧命，便停止与她争吵，转为拥抱和安慰她。"
+    },
+    {
+      "id": "F3",
+      "anchor": "We’d be back in time for the autumn harvest, and getting back to normal would be a massive relief.",
+      "start": 2125,
+      "end": 2223,
+      "fact": "Kimmy 准备妥当后，John 和 Claire 就会离开 Ashburn 回 Summerhurst；John 期望赶上秋季收获。"
+    },
+    {
+      "id": "F4",
+      "anchor": "The cabin door banged open. I turned, expecting to see Kimmy, but instead, Cade, Leo, Asha, and Dom walked in. Instantly, I was on alert. Their faces were tense and serious, and I instinctively moved in front of Claire, shielding her.",
+      "start": 3164,
+      "end": 3398,
+      "fact": "Cade、Leo、Asha、Dom 四人闯入木屋，John 立即警觉并挡在 Claire 身前保护她；他们此来是向 Claire 询问 Delta 的过去。"
+    },
+    {
+      "id": "F5",
+      "anchor": "“This is her fight. They killed her father. They took her mother and sister. She deserves to see justice done.”",
+      "start": 8971,
+      "end": 9082,
+      "fact": "Cade 主张 Claire 应参与对抗 Order 的斗争，理由是 Order 杀了她的父亲，并带走了她的母亲和妹妹。"
+    },
+    {
+      "id": "F6",
+      "anchor": "We met Kimmy towards the edge of the village, where the horses were now ready. Without waiting, we mounted and started on the path towards home, Claire in front of me in the saddle.",
+      "start": 9904,
+      "end": 10085,
+      "fact": "John 终止询问并带 Claire 离开木屋；一行在村边与 Kimmy 会合，骑上准备好的马回家，Claire 坐在 John 前面的马鞍上。"
+    },
+    {
+      "id": "F7",
+      "anchor": "It was a long time before she spoke, but eventually, she leaned back into me and murmured, “Thank you.”",
+      "start": 10088,
+      "end": 10191,
+      "fact": "回家路上沉默很久后，Claire 靠向 John 并向他道谢，感谢他终止追问并保护她。"
+    }
+  ]
+}
