@@ -153,12 +153,12 @@
       "no": 13,
       "segments": [
         {
-          "text": "Crunch. Her ribs broke under the force of my compression. I gave her another rescue breath",
+          "text": "I ripped the front of her dress open to expose her chest. I’d done CPR before, but not on someone I loved with every fib",
           "ok": true,
-          "pos": 9688
+          "pos": 8776
         }
       ],
-      "words": 16
+      "words": 32
     },
     {
       "block": "原句14",
@@ -374,16 +374,16 @@
     {
       "block": "原句13",
       "cjk": {
-        "中文理解": 23,
+        "中文理解": 27,
         "关键词": 0,
-        "为什么这样写": 27,
-        "读者视角提示": 30
+        "为什么这样写": 31,
+        "读者视角提示": 34
       },
       "cjk_ratio": {
-        "中文理解": 0.64,
+        "中文理解": 0.61,
         "关键词": 0.0,
-        "为什么这样写": 0.46,
-        "读者视角提示": 0.81
+        "为什么这样写": 0.66,
+        "读者视角提示": 0.92
       }
     },
     {

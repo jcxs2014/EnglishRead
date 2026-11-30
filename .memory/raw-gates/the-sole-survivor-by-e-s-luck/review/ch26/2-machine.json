@@ -26,12 +26,12 @@
           "pos": 2427
         },
         {
-          "text": "I hope you know what you’re doing.”",
+          "text": "He paused, then added in a hushed tone, “I hope you know what you’re doing.”",
           "ok": true,
-          "pos": 2614
+          "pos": 2574
         }
       ],
-      "words": 29
+      "words": 37
     },
     {
       "block": "原句3",
@@ -98,12 +98,12 @@
       "no": 8,
       "segments": [
         {
-          "text": "The truth is the strongest weapon you have, but it is no weapon at all if you refuse to wield it.”",
+          "text": "Or they will swallow up everything you love and they will laugh about it, because the only language they understand is v",
           "ok": true,
-          "pos": 13455
+          "pos": 13288
         }
       ],
-      "words": 21
+      "words": 48
     },
     {
       "block": "原句9",
@@ -170,12 +170,12 @@
       "no": 14,
       "segments": [
         {
-          "text": "“No, Vessel. We wear many faces to get what we want. The Prince is anticipating meeting you again upon his arrival at th",
+          "text": "I pointed my pistol at him, but he laughed in my face. There were seven of them and one of me. I’d never be able to take",
           "ok": true,
-          "pos": 26094
+          "pos": 26222
         }
       ],
-      "words": 24
+      "words": 30
     },
     {
       "block": "原句15",
@@ -299,13 +299,13 @@
     {
       "block": "原句8",
       "cjk": {
-        "中文理解": 25,
+        "中文理解": 30,
         "关键词": 0,
         "为什么这样写": 48,
         "读者视角提示": 16
       },
       "cjk_ratio": {
-        "中文理解": 0.71,
+        "中文理解": 0.75,
         "关键词": 0.0,
         "为什么这样写": 0.79,
         "读者视角提示": 0.22
@@ -389,16 +389,16 @@
     {
       "block": "原句14",
       "cjk": {
-        "中文理解": 26,
+        "中文理解": 34,
         "关键词": 0,
         "为什么这样写": 28,
         "读者视角提示": 22
       },
       "cjk_ratio": {
-        "中文理解": 0.5,
+        "中文理解": 0.79,
         "关键词": 0.0,
-        "为什么这样写": 0.56,
-        "读者视角提示": 0.51
+        "为什么这样写": 0.53,
+        "读者视角提示": 0.48
       }
     },
     {
@@ -433,9 +433,9 @@
       "读者视角提示"
     ],
     "blocks": 15,
-    "block_median": 12,
+    "block_median": 13,
     "block_range": [
-      7,
+      8,
       15
     ],
     "profile": "novels",
@@ -473,7 +473,7 @@
   "block_limit": {
     "lo": 2,
     "hi": 15,
-    "basis": "本书 38 章中位 12、最高 15（同类书按本书分布判）"
+    "basis": "本书 38 章中位 13、最高 15（同类书按本书分布判）"
   },
   "issues": {
     "struct": [],
