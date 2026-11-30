@@ -1,0 +1,61 @@
+{
+  "chapter": "ch37",
+  "facts": [
+    {
+      "id": "F1",
+      "anchor": "Cade’s demands meant that we didn’t leave the next day. Instead, Kimmy and John split all of their time between taking care of me and trying to figure out a way to pay our apparent debt.",
+      "start": 36,
+      "end": 222,
+      "fact": "因 Cade 提出债务要求，Claire 一行次日没有离开；Kimmy 与 Claire 的丈夫 John 把全部时间用于照顾 Claire，并设法偿付债务。"
+    },
+    {
+      "id": "F2",
+      "anchor": "“But I’m coming back at dawn,” he warned. “And I better find you exactly as I left you.”",
+      "start": 4840,
+      "end": 4928,
+      "fact": "Claire 说服精疲力竭的 John 当夜由 Leo 照看自己；John 最终同意，但坚持黎明回来，并要求 Claire 保持原样。"
+    },
+    {
+      "id": "F3",
+      "anchor": "“Hey,” Asha said, almost shyly—so unlike herself. “Sorry to just stop by in the middle of the night like this, but I didn’t want Madi—I mean, John to be here. I’m pretty sure he still wants my head on a pike.”",
+      "start": 6702,
+      "end": 6911,
+      "fact": "Claire 从前的朋友 Asha 深夜来访，并说不想让 John（她口误称为 Madi）在场，因为她认为 John 仍想杀她。"
+    },
+    {
+      "id": "F4",
+      "anchor": "“Is Cade’s surname Campbell? Was he in the military at the Delta? A captain?”",
+      "start": 8336,
+      "end": 8413,
+      "fact": "Claire 从 Cade 来自 Delta 联想到 Julius 曾提到的 Campbell 上尉，向 Asha 确认 Cade 的姓氏及 Delta 军衔；Asha 惊讶地承认。"
+    },
+    {
+      "id": "F5",
+      "anchor": "Leo’s head had turned at my words, and his frown told me he was listening. It was that, more than anything, that made me tell them the horrible truth. That Julius had deliberately sabotaged their efforts to build a new home for themselves, and had killed their friends using biological warfare.",
+      "start": 8652,
+      "end": 8946,
+      "fact": "确认 Cade 的身份后，Claire 向 Asha 和 Leo 揭露：Julius 曾故意破坏他们在 Ashburn 建立新家园的努力，并用生物武器杀死他们的朋友。"
+    },
+    {
+      "id": "F6",
+      "anchor": "“I’m sorry, Claire. That’s what I came to say before we got sidetracked. I’m sorry for everything. What I did to you was awful, and I’m not asking for your forgiveness or for you to make me feel better about it. I just wanted you to know that I regret it. That I’d take it back if I could.”",
+      "start": 10607,
+      "end": 10897,
+      "fact": "Asha 为背叛和伤害 Claire 道歉，表示后悔并说若能重来会撤回所作所为，同时明确说自己不请求原谅或安慰。"
+    },
+    {
+      "id": "F7",
+      "anchor": "So, I said, “I forgive you, Asha. But understand that I’ll never trust you again. We’ll never be friends.”",
+      "start": 14439,
+      "end": 14545,
+      "fact": "Claire 原谅 Asha，但明确表示永远不会再信任她，两人也不会再成为朋友。"
+    },
+    {
+      "id": "F8",
+      "anchor": "She stood to leave, but not before she reiterated, “Don’t worry about Cade. I’ll talk to him. You guys should head home to Summerhurst tomorrow.”",
+      "start": 14595,
+      "end": 14740,
+      "fact": "Asha 离开前让 Claire 不用担心 Cade，说自己会去和他谈，并劝 Claire 一行次日返回 Summerhurst。"
+    }
+  ]
+}
