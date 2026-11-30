@@ -1,0 +1,54 @@
+{
+  "chapter": "ch28",
+  "facts": [
+    {
+      "id": "F1",
+      "anchor": "We only drove for a few minutes before they opened the doors again and forced me and Claire out. We tumbled onto the ground, unable to stand up inside the net. One glance told me we were on the other side of the barricade I’d seen earlier, on the street they’d blockaded. Their territory, and we were tied up with no way of escaping.",
+      "start": 34,
+      "end": 367,
+      "fact": "Alastor的手下只开了几分钟车，就把John和Claire赶下车，弃在路障另一侧的地盘；两人被网困住，无法站立或逃脱。"
+    },
+    {
+      "id": "F2",
+      "anchor": "They took my pack, my weapons, and Claire’s pistol before Alastor and a few others marched us into a small building with a sign that said Central Bank. The others scattered, probably to return to whatever posts they had. There were still seven of them and two of us, so escape was still gonna be damn near impossible.",
+      "start": 1915,
+      "end": 2232,
+      "fact": "Alastor带人没收John的武器和背包及Claire的手枪，将两人押进Central Bank；现场仍有7名武装人员对2名俘虏，John判断逃脱几乎不可能。"
+    },
+    {
+      "id": "F3",
+      "anchor": "“Save your energy,” Claire said wearily as she stood. “If it’s like the one at the Cave, the vault is bomb-proof. Nothing will open it except the keys.”",
+      "start": 3170,
+      "end": 3322,
+      "fact": "Claire说银行金库像Cave的金库一样防炸，没有钥匙打不开。"
+    },
+    {
+      "id": "F4",
+      "anchor": "“Here’s what we’re going to do,” I said forcefully, trying to ignore the pounding of my heart. “When they open that door, I’ll go on the offence, distract them, and you run like hell, you hear me?”\n\n\n“No,” she returned, her hands tightening around handfuls of my shirt. “No way.”",
+      "start": 3952,
+      "end": 4231,
+      "fact": "John计划在守卫开门时攻击并吸引注意，让Claire独自逃跑；Claire抓住他的衬衫拒绝，表示绝不丢下他。"
+    },
+    {
+      "id": "F5",
+      "anchor": "“I love you, too,” she said softly. “That’s why we get out together, or not at all. If I’m going to die—” I made a sound of protest that she ignored, “—then it’ll be at your side.”",
+      "start": 5664,
+      "end": 5844,
+      "fact": "Claire回应John的爱，坚持两人要么一起逃出去，要么一起死，宁可死在John身边。"
+    },
+    {
+      "id": "F6",
+      "anchor": "It was less than an hour later when the heavy vault door opened again, and a bunch of goons with electric rods came in. Claire instinctively backed into a corner, as far away as she could get, and I put myself between her and them.\n\n\n“The Prince of Pain has requested that we prepare the ritual chamber for his arrival,” Alastor announced. “We’ve created one in the main area, and we’ll escort you there now, Vessel.”",
+      "start": 8225,
+      "end": 8642,
+      "fact": "不到一小时，持电棍的守卫再次打开金库；Alastor传达Prince of Pain要他们去主区仪式室的命令。"
+    },
+    {
+      "id": "F7",
+      "anchor": "“Shut up,” Alastor snapped, then kicked me in the stomach. I doubled over automatically. “The Prince wants you both to suffer, and so you will. It is Odessa’s divine will.” He looked to the two men carrying Claire. “We’ll hold him while you prepare her for the ritual. Come back when she’s ready.”\n\n\nAnd I had to watch them drag my wife away as she sobbed out my name.",
+      "start": 10990,
+      "end": 11358,
+      "fact": "Alastor踢John并宣称Prince要两人受难、这是Odessa的神意；他命手下按住John，把Claire拖走准备仪式，John眼睁睁看着妻子被带走。"
+    }
+  ]
+}
