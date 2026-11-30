@@ -1,0 +1,54 @@
+{
+  "chapter": "ch32",
+  "facts": [
+    {
+      "id": "F1",
+      "anchor": "After all, she was the woman who’d raised me and Kimmy, the only mother either of us had ever known.",
+      "start": 157,
+      "end": 257,
+      "fact": "约翰回忆祖母抚养了他和金米，是两人唯一认知中的母亲。"
+    },
+    {
+      "id": "F2",
+      "anchor": "The fever’s worse,” Kimmy said, sounding hoarse. “I’ve been refreshing the cloth every half hour, but it’s not doing much at this point. The infection is taking hold.",
+      "start": 2044,
+      "end": 2210,
+      "fact": "金米守在约翰的妻子克莱尔身边照看，每半小时更换一次冷敷布，但她的高热与感染仍在恶化。"
+    },
+    {
+      "id": "F3",
+      "anchor": "We wait till tomorrow morning,” I said, doing my best to keep my voice level. “Then we head home again—even if we’re not sure we can make it. We can’t keep waiting for a guy who may not even show.",
+      "start": 2362,
+      "end": 2558,
+      "fact": "约翰决定等到次日早晨就带克莱尔回家，即使无法确定能否撑到抵达，也不再继续等待可能不会出现的医生。"
+    },
+    {
+      "id": "F4",
+      "anchor": "Two, possibly three, broken ribs,” he muttered, then pulled out a thermometer. He popped it into Claire’s mouth, and his frown deepened as it read 103.8. “Her fever is very high.",
+      "start": 4605,
+      "end": 4783,
+      "fact": "利奥检查病人克莱尔后判断她有两根、可能三根肋骨骨折，体温达103.8度。"
+    },
+    {
+      "id": "F5",
+      "anchor": "“This is my wife, and I met you five seconds ago. Let Kimmy look over everything before you give Claire anything.",
+      "start": 6135,
+      "end": 6248,
+      "fact": "约翰要求刚认识五秒的利奥，先让金米检查全部药物和器械，再给妻子克莱尔使用。"
+    },
+    {
+      "id": "F6",
+      "anchor": "I didn’t miss the way Kimmy’s eyes lingered on it, the way her jaw tightened. I recognized the name; this was the guy that Asha had supposedly been all broken up over when she was with us, though we never got any details about it.",
+      "start": 10390,
+      "end": 10620,
+      "fact": "阿斯哈与凯德举止亲密，金米凝视后咬紧下颌；约翰意识到凯德是阿斯哈与他们在一起时仍念念不忘的人。"
+    },
+    {
+      "id": "F7",
+      "anchor": "“Fine,” I shot back. “We’ll help you with whatever you want. Kimmy, too. Just help her. Please.”",
+      "start": 11880,
+      "end": 11976,
+      "fact": "为救克莱尔，约翰接受凯德的交换条件，承诺自己和金米都会按对方要求提供帮助。"
+    }
+  ]
+}
