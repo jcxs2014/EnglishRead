@@ -1,0 +1,54 @@
+{
+  "chapter": "ch31",
+  "facts": [
+    {
+      "id": "F1",
+      "anchor": "At dawn, despite my injured shoulder, I carried Claire through the tunnel and out of the compound. Ayanna must’ve told Hamilton we were leaving, because he met us at the tunnel to say goodbye to Claire.",
+      "start": 34,
+      "end": 236,
+      "fact": "黎明，肩部受伤的约翰带克莱尔穿过隧道、离开营地；阿亚娜已告知哈密尔顿，后者到隧道为克莱尔送行。"
+    },
+    {
+      "id": "F2",
+      "anchor": "It was August, which meant the days were generally still warm. Today had been milder than usual, but not enough to cause shivering.",
+      "start": 3604,
+      "end": 3735,
+      "fact": "8月天气温和，克莱尔却仍在约翰怀里发抖。"
+    },
+    {
+      "id": "F3",
+      "anchor": "We’re just passing through because my sister-in-law is injured. She might have pneumonia. We need to get her home to take care of her.",
+      "start": 7449,
+      "end": 7583,
+      "fact": "金米向枪手说明克莱尔是她的姻亲姐妹（sister-in-law），可能患肺炎，必须回家治疗。"
+    },
+    {
+      "id": "F4",
+      "anchor": "Your friends at the Delta came back,” Kimmy said coldly, arms folded over her chest. “They heard your radio calls, and it turns out they were as interested in Claire as the Order is. They tracked her and kidnapped her while she and John were on their honeymoon. Because of you.",
+      "start": 9514,
+      "end": 9791,
+      "fact": "金米告诉阿斯哈：德尔塔的人截获她的无线电呼叫后，在克莱尔与约翰蜜月期间绑走克莱尔。"
+    },
+    {
+      "id": "F5",
+      "anchor": "She’s now suffering from broken ribs and a punctured lung,” Kimmy continued, “and I can’t operate out here. The infection’s already setting in. She could very well die over the next few days. Because of you.",
+      "start": 9861,
+      "end": 10068,
+      "fact": "金米诊断克莱尔肋骨骨折、肺穿孔，感染正在形成，且可能在数日内死亡。"
+    },
+    {
+      "id": "F6",
+      "anchor": "At least, that was the best explanation I had for why I didn’t hear a big guy walk up, ten feet away, and point his rifle at us.",
+      "start": 5398,
+      "end": 5526,
+      "fact": "约翰专心搭帐篷，没有察觉高壮男子（后确认是多米）走到十英尺外用步枪指着他们。"
+    },
+    {
+      "id": "F7",
+      "anchor": "Yeah, yeah, I know,” Asha said impatiently. “If I try anything, you’ll kill me, etcetera. We’ll be back with Leo as soon as we can.",
+      "start": 12199,
+      "end": 12330,
+      "fact": "阿斯哈与多米离开去请利奥医生，阿斯哈承诺尽快返回。"
+    }
+  ]
+}
