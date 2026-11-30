@@ -1,5 +1,5 @@
 ---
-title: ch17 Chapter 14: Ro
+title: "ch17 Chapter 14: Ro"
 genre: Contemporary Romance
 POV: Ro
 chapter_num: 17

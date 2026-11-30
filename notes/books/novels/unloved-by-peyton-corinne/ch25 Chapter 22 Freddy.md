@@ -1,5 +1,5 @@
 ---
-title: ch25 Chapter 22: Freddy
+title: "ch25 Chapter 22: Freddy"
 genre: Contemporary Romance
 POV: Freddy
 chapter_num: 25

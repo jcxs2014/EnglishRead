@@ -1,5 +1,5 @@
 ---
-title: ch18 Chapter 15: Freddy
+title: "ch18 Chapter 15: Freddy"
 genre: Contemporary Romance
 POV: Freddy
 chapter_num: 18

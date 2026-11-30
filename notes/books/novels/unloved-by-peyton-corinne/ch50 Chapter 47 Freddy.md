@@ -1,5 +1,5 @@
 ---
-title: ch50 Chapter 47: Freddy
+title: "ch50 Chapter 47: Freddy"
 genre: Contemporary Romance
 POV: Freddy
 chapter_num: 50

@@ -1,5 +1,5 @@
 ---
-title: ch12 Chapter 9: Ro
+title: "ch12 Chapter 9: Ro"
 genre: Contemporary Romance
 POV: Ro
 chapter_num: 12

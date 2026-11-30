@@ -1,5 +1,5 @@
 ---
-title: ch34 Chapter 31: Freddy
+title: "ch34 Chapter 31: Freddy"
 genre: Contemporary Romance
 POV: Freddy
 chapter_num: 34

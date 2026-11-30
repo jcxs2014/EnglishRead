@@ -1,5 +1,5 @@
 ---
-title: ch58 Chapter 55: Ro
+title: "ch58 Chapter 55: Ro"
 genre: Contemporary Romance
 POV: Ro
 chapter_num: 58

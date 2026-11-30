@@ -1,5 +1,5 @@
 ---
-title: ch65 Epilogue: Freddy
+title: "ch65 Epilogue: Freddy"
 genre: Contemporary Romance
 POV: Freddy
 chapter_num: 65

@@ -1,5 +1,5 @@
 ---
-title: ch04 Chapter 1: Ro
+title: "ch04 Chapter 1: Ro"
 genre: Contemporary Romance
 POV: Ro
 chapter_num: 4

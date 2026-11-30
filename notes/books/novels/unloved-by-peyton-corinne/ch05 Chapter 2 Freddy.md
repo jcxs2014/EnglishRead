@@ -1,5 +1,5 @@
 ---
-title: ch05 Chapter 2: Freddy
+title: "ch05 Chapter 2: Freddy"
 genre: Contemporary Romance
 POV: Freddy
 chapter_num: 5

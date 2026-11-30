@@ -1,5 +1,5 @@
 ---
-title: ch51 Chapter 48: Ro
+title: "ch51 Chapter 48: Ro"
 genre: Contemporary Romance
 POV: Ro
 chapter_num: 51

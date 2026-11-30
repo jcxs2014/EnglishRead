@@ -1,5 +1,5 @@
 ---
-title: ch28 Chapter 25: Ro
+title: "ch28 Chapter 25: Ro"
 genre: Contemporary Romance
 POV: Ro
 chapter_num: 28

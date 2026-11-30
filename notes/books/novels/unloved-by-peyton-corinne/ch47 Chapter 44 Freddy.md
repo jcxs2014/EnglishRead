@@ -1,5 +1,5 @@
 ---
-title: ch47 Chapter 44: Freddy
+title: "ch47 Chapter 44: Freddy"
 genre: Contemporary Romance
 POV: Freddy
 chapter_num: 47

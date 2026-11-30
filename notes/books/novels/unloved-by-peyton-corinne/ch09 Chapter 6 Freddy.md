@@ -1,5 +1,5 @@
 ---
-title: ch09 Chapter 6: Freddy
+title: "ch09 Chapter 6: Freddy"
 genre: Contemporary Romance
 POV: Freddy
 chapter_num: 9

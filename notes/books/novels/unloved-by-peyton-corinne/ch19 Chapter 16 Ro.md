@@ -1,5 +1,5 @@
 ---
-title: ch19 Chapter 16: Ro
+title: "ch19 Chapter 16: Ro"
 genre: Contemporary Romance
 POV: Ro
 chapter_num: 19

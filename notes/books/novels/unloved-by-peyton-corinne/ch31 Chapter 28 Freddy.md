@@ -1,5 +1,5 @@
 ---
-title: ch31 Chapter 28: Freddy
+title: "ch31 Chapter 28: Freddy"
 genre: Contemporary Romance
 POV: Freddy
 chapter_num: 31

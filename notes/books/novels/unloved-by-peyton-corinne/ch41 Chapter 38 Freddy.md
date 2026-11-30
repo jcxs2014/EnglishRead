@@ -1,5 +1,5 @@
 ---
-title: ch41 Chapter 38: Freddy
+title: "ch41 Chapter 38: Freddy"
 genre: Contemporary Romance
 POV: Freddy
 chapter_num: 41

@@ -1,5 +1,5 @@
 ---
-title: ch23 Chapter 20: Freddy
+title: "ch23 Chapter 20: Freddy"
 genre: Contemporary Romance
 POV: Freddy
 chapter_num: 23

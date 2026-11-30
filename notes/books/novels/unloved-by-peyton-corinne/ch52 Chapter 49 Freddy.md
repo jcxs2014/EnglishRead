@@ -1,5 +1,5 @@
 ---
-title: ch52 Chapter 49: Freddy
+title: "ch52 Chapter 49: Freddy"
 genre: Contemporary Romance
 POV: Freddy
 chapter_num: 52

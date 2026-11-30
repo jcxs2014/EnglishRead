@@ -1,5 +1,5 @@
 ---
-title: ch33 Chapter 30: Freddy
+title: "ch33 Chapter 30: Freddy"
 genre: Contemporary Romance
 POV: Freddy
 chapter_num: 33

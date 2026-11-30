@@ -1,5 +1,5 @@
 ---
-title: ch56 Chapter 53: Ro
+title: "ch56 Chapter 53: Ro"
 genre: Contemporary Romance
 POV: Ro
 chapter_num: 56

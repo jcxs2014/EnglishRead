@@ -1,5 +1,5 @@
 ---
-title: ch29 Chapter 26: Freddy
+title: "ch29 Chapter 26: Freddy"
 genre: Contemporary Romance
 POV: Freddy
 chapter_num: 29

@@ -1,5 +1,5 @@
 ---
-title: ch07 Chapter 4: Freddy
+title: "ch07 Chapter 4: Freddy"
 genre: Contemporary Romance
 POV: Freddy
 chapter_num: 7

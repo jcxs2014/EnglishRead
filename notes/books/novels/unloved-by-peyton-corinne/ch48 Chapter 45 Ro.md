@@ -1,5 +1,5 @@
 ---
-title: ch48 Chapter 45: Ro
+title: "ch48 Chapter 45: Ro"
 genre: Contemporary Romance
 POV: Ro
 chapter_num: 48

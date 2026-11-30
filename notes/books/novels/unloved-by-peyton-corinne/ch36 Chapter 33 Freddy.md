@@ -1,5 +1,5 @@
 ---
-title: ch36 Chapter 33: Freddy
+title: "ch36 Chapter 33: Freddy"
 genre: Contemporary Romance
 POV: Freddy
 chapter_num: 36

@@ -1,5 +1,5 @@
 ---
-title: ch20 Chapter 17: Freddy
+title: "ch20 Chapter 17: Freddy"
 genre: Contemporary Romance
 POV: Freddy
 chapter_num: 20

@@ -1,5 +1,5 @@
 ---
-title: ch54 Chapter 51: Freddy
+title: "ch54 Chapter 51: Freddy"
 genre: Contemporary Romance
 POV: Freddy
 chapter_num: 54

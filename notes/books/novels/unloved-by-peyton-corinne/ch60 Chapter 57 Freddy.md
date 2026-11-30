@@ -1,5 +1,5 @@
 ---
-title: ch60 Chapter 57: Freddy
+title: "ch60 Chapter 57: Freddy"
 genre: Contemporary Romance
 POV: Freddy
 chapter_num: 60

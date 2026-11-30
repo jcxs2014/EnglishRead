@@ -1,5 +1,5 @@
 ---
-title: ch10 Chapter 7: Ro
+title: "ch10 Chapter 7: Ro"
 genre: Contemporary Romance
 POV: Ro
 chapter_num: 10

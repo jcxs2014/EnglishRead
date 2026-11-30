@@ -1,5 +1,5 @@
 ---
-title: ch38 Chapter 35: Ro
+title: "ch38 Chapter 35: Ro"
 genre: Contemporary Romance
 POV: Ro
 chapter_num: 38

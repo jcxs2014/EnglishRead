@@ -1,5 +1,5 @@
 ---
-title: ch27 Chapter 24: Freddy
+title: "ch27 Chapter 24: Freddy"
 genre: Contemporary Romance
 POV: Freddy
 chapter_num: 27

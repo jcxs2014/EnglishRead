@@ -1,5 +1,5 @@
 ---
-title: ch08 Chapter 5: Ro
+title: "ch08 Chapter 5: Ro"
 genre: Contemporary Romance
 POV: Ro
 chapter_num: 8

@@ -1,5 +1,5 @@
 ---
-title: ch06 Chapter 3: Ro
+title: "ch06 Chapter 3: Ro"
 genre: Contemporary Romance
 POV: Ro
 chapter_num: 6

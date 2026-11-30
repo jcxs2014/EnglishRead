@@ -1,5 +1,5 @@
 ---
-title: ch22 Chapter 19: Ro
+title: "ch22 Chapter 19: Ro"
 genre: Contemporary Romance
 POV: Ro
 chapter_num: 22

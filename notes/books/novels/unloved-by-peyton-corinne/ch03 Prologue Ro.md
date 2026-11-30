@@ -1,5 +1,5 @@
 ---
-title: ch03 Prologue: Ro
+title: "ch03 Prologue: Ro"
 genre: Contemporary Romance
 POV: Ro
 chapter_num: 3 (Prologue)

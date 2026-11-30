@@ -1,5 +1,5 @@
 ---
-title: ch11 Chapter 8: Freddy
+title: "ch11 Chapter 8: Freddy"
 genre: Contemporary Romance
 POV: Freddy
 chapter_num: 11

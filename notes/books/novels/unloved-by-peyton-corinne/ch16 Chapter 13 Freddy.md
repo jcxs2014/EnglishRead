@@ -1,5 +1,5 @@
 ---
-title: ch16 Chapter 13: Freddy
+title: "ch16 Chapter 13: Freddy"
 genre: Contemporary Romance
 POV: Freddy
 chapter_num: 16

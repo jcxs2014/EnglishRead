@@ -1,5 +1,5 @@
 ---
-title: ch39 Chapter 36: Ro
+title: "ch39 Chapter 36: Ro"
 genre: Contemporary Romance
 POV: Ro
 chapter_num: 39
