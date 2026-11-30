@@ -88,7 +88,7 @@ modified: "2026-11-29"
 > **原句 11:** "I’ve never been a big drinker, but I’ve liked the numbness it’s been bringing me since the accident. The way it brings out all these emotions without forcing me to actually face them."
 
 - **中文理解**：Caspian 自述从不酗酒，但事故之后他喜欢酒带来的麻木——它让各种情绪冒出来，却不逼他真正去面对它们。
-- **关键词**：numbness / bring out all these emotions / actually face them
+- **关键词**：numbness / brings out all these emotions / actually face them
 - **为什么这样写**：把「借酒消愁」写成一种功能性依赖：酒的价值不是醉，是「情绪浮上来却不落地」的中间态。这句是全章最诚实的自白，与他对所有人的否认形成对照——他骗得了别人，骗不了自己对麻木的贪恋，人物的清醒与自欺同时显形。
 - **读者视角提示**：注意「since the accident」——麻木的起因被钉在失去 Pops 的那一刻，酒是创伤的延伸。这句话也解释了他为何在 ch04 说「我不好，我在溺水」：溺水与麻木，是同一种无法落地的状态。
 

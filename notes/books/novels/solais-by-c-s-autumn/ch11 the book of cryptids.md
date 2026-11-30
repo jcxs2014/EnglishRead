@@ -95,7 +95,7 @@ modified: "2026-11-29"
 > **原句 12:** "“Fuck off.” He turns to the younger man, who is still staring at Kiernan. “The locals are so hostile here, Lucien. When all we want to do is make life easier for them.” He turns back to me. “Wouldn’t you like an easier life, Mr Brody?” Kiernan, who has been quiet until now, steps up beside me and rests a hand firmly on my lower back. “What we want is for you to leave. And not just the bakery. The village. Hell, I’d like it if you left Scotland all together,” I retort."
 
 - **中文理解**：Caspian 只回一句「滚」；Eugene 转向一直盯着 Kiernan 的年轻人：「这里的人对咱们这么敌意，Lucien——而我们想做的只是让他们活得轻松些。」他转回来对 Caspian：「你不想要更轻松的生活吗，Brody 先生？」一直沉默的 Kiernan 站到 Caspian 身旁，手坚定地按在他后腰，替答：「我们想要的是你离开。不只是面包店，是这个村子。去他的，你要是整个离开苏格兰，我求之不得。」
-- **关键词**：Fuck off / The locals are so hostile / Wouldn’t you like an easier life / leave Scotland
+- **关键词**：Fuck off / The locals are so hostile / Wouldn’t you like an easier life / left Scotland
 - **为什么这样写**：Eugene 把「敌意」说成对方的错、把「买地」包装成「为村民谋轻松」，颠倒黑白的话术与 Caspian 一个词的硬气形成戏剧反差；而 Kiernan 的反击把逐客范围层层扩大——店、村、苏格兰，气势递增，「按后腰」的动作是两人间无声的站队信号（与 ch04、ch07 的默契一致），在 Caspian 最疲惫的时刻，让读者看到这段友谊的分量。
 - **读者视角提示**：注意 Eugene 的话术核心——「make life easier」的包装。读者能一眼看穿这与他的真实图谋相反，而 Caspian 与 Kiernan 的联手反击，是全书「小人物对抗利益集团」的第一次正面交锋，人物立场在此完全立住。
 

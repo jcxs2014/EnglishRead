@@ -67,7 +67,7 @@ modified: "2026-11-29"
 > **原句 8:** "“Understood. Nothing more.” He looks down at his open hand, and I finally reach out and place my palm in his. The moment our skin connects, it’s like an electrical current surges through me and I feel this strange thud in my chest, as though my heart is suddenly beating in two spots. His grip on me tightens, and my breathing quickens."
 
 - **中文理解**：Caspian 先划下界限——「只是每天几小时来海滩，不要在农庄和灯塔乱走」，对方应下「明白，仅此而已」。他低头看着自己张开的手，Caspian 终于伸手，把掌心放进他手里——皮肤相触的瞬间，像有电流涌过全身，胸口奇异地一震，仿佛心脏突然在两个地方同时跳动；他握紧，Caspian 的呼吸随之加快。
-- **关键词**：skin connects / electrical current surges / beating in two spots / grip tightens
+- **关键词**：skin connects / electrical current surges / beating in two spots / grip on me tightens
 - **为什么这样写**：先以限定句守住边界，再让「掌心相触」在边界之内爆发——身体的反应（电流、双心跳、呼吸加快）被写成生理事实，把抽象的「命定」落成可感的现象。这种超越理性认知的身体反应，正是全书 mate 设定的题眼，也是 Caspian 无法再单纯「当陌生人处理」的起点。
 - **读者视角提示**：注意「our skin connects」的措辞——主语是「我们的皮肤」，不是「我握住他」。接触被写成双方共同的事件，为后文双向的悸动与拉扯定调。
 

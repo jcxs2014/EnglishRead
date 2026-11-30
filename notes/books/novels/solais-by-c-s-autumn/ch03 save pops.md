@@ -33,7 +33,7 @@ modified: "2026-11-29"
 
 - **中文理解**：早晨农场的空气里就有一股气味——金属般沉重、带着怒意，像一场要掀翻脚下大地的风暴；可天是晴的，Pops 也很确定。
 - **关键词**：scent / Metallic / threatening
-- **为什么这样写**：预警先由「气味」而非天象给出，三个短词「Metallic. Heavy. Angry.」把不适层层压实，比「乌云密布」更隐秘也更真实——Caspian 敏感于气味纹理的设定在此兑现。最后两句「天是晴的、Pops 是确定的」把预警压回去，为风暴的「毫无预兆」蓄势，也立下后文「我们没料到」的反讽。
+- **为什么这样写**：预警先由「气味」而非天象给出，「Metallic and heavy. Angry.」把不适层层压实，比「乌云密布」更隐秘也更真实——Caspian 敏感于气味纹理的设定在此兑现。最后两句「天是晴的、Pops 是确定的」把预警压回去，为风暴的「毫无预兆」蓄势，也立下后文「我们没料到」的反讽。
 - **读者视角提示**：读者在这里已经拿到预警，却跟着 Caspian 一起选择不信——风暴来临时的错愕感因此更重，「没料到」不是不知道，是知道也压不住。
 
 > **原句 4:** "Twenty-seven years old and my run is done. It wasn’t a bad life. It wasn’t a particularly exciting one either. But it was mine and I really fucking liked it."

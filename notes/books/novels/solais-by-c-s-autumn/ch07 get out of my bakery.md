@@ -48,7 +48,7 @@ modified: "2026-11-29"
 - **中文理解**：Caspian 觉得像后颈上有眼睛，有气息贴着皮肤太近地掠过——像有人正盯着他。这个念头让他的手抖得更厉害，钥匙掉在了地上。
 - **关键词**：eyes on the back of my neck / ghosting / watching
 - **为什么这样写**：两个「like」句式把抽象的被注视感落成具体的感官画面——眼睛在后颈、气息贴皮肤，恐惧从「想」变成「感」。然后写「手抖、钥匙掉落」的连锁反应，把心理恐惧直接翻译成身体失控，节奏一环扣一环，没有任何喘息。
-- **读者视角提示**：注意这与 ch06 Sterling 的「feast on him from the shadows，watching him sleep」形成双 POV 呼应——Caspian 感知到的「被注视」，正是 Sterling 的注视。读者在此刻已经能拼出真相，而 Caspian 仍然只当自己是疯了。
+- **读者视角提示**：注意这与 ch06 Sterling 的「kept to the shadows. Watching, listening」形成双 POV 呼应——Caspian 感知到的「被注视」，正是 Sterling 的注视。读者在此刻已经能拼出真相，而 Caspian 仍然只当自己是疯了。
 
 > **原句 6:** "A shadow crosses in my periphery and my body freezes, my blood turning to ice as it brings back a memory of the shadows I sensed last night."
 

@@ -18,7 +18,7 @@ modified: "2026-11-29"
 > **原句 1:** "I may not have interacted much with humans over the years, but there have been times I’ve needed to fit in. So, I’ve studied them enough to understand them – their wants, their needs, their desires, and, of course, the mechanics of how they derive pleasure from each other."
 
 - **中文理解**：Sterling 自述：这些年他与人类交集不多，但为了融入，他研究过人类——他们的欲求、需要与渴望，当然还有他们彼此间获得欢愉的方式。
-- **关键词**：needed to fit in / studied them / their wants, needs, desires
+- **关键词**：needed to fit in / studied them / their wants, their needs, their desires
 - **为什么这样写**：开篇先交代 Sterling 与人类的关系底色——他是「观察者」而非「参与者」。对欢愉机制的「研究」一词，把他的执念从本能拉到认知层面：他想知道 Caspian 的一切，是因为他把对方当成需要被理解的人，而不是被占有的物件，为后文的自省与克制埋下性格伏笔。
 - **读者视角提示**：注意「derive pleasure from each other」的措辞——强调「彼此」，Sterling 想懂的是双向的关系，这为他后来「想让他看见真实的自己」的诉求做铺垫，而不是单向的占有。
 
@@ -67,7 +67,7 @@ modified: "2026-11-29"
 > **原句 8:** "On top of the dresser, there’s a photo of Caspian and a couple standing in front of a boat. A boat I recognise as the one that got destroyed in the storm. I run a clawed finger over it before turning to take in the rest of the room."
 
 - **中文理解**：梳妆台上有张照片：Caspian 与一对夫妇站在船前——那艘船，Sterling 认出，正是风暴中毁掉的那条。他用带爪的手指抚过照片，才转身打量房间的其余部分。
-- **关键词**：photo of Caspian / boat that got destroyed / clawed finger / take in the rest
+- **关键词**：photo of Caspian / the one that got destroyed / clawed finger / take in the rest
 - **为什么这样写**：在排查威胁的紧张时刻，Sterling 的注意力被一张照片牵住——抚过船的残影，是他对 Caspian 过往的共情：那条船是 Caspian 失去爷爷的现场。动作的停顿，写他在「查威胁」与「念旧人」之间的瞬间失衡，人物的温度由此显形。
 - **读者视角提示**：注意「clawed finger over it」——带爪的手指抚过照片，这个细节把兽与柔并置：他可以对威胁露出利爪，却用爪子轻柔地触碰旧日的照片，温柔与危险在同一具身体里共存。
 
@@ -109,7 +109,7 @@ modified: "2026-11-29"
 > **原句 14:** "“It’s you,” he whispers. I don’t move, frozen in place, as I wait for him to open his eyes. To scream. To react in some way. But he doesn’t. He pulls his hand to his chest, then rolls onto his side again. The room falls silent, and I slink back into the safety of the shadows."
 
 - **中文理解**：Caspian 低语：「是你。」Sterling 一动不动、僵在原地，等他睁眼、尖叫、做出任何反应——但他没有。Caspian 把手收向胸口，又翻个身侧卧。房间重归寂静，Sterling 退回阴影的安全里。
-- **关键词**：It’s you / frozen in place / open his eyes / slink back into the shadows
+- **关键词**：It’s you / frozen in place / open his eyes / slink back into the safety of the shadows
 - **为什么这样写**：「是你」是全章（乃至全书前半）最重的一句——半梦半醒的 Caspian，在无知觉中认出了守护者，没有恐惧、没有尖叫，只是低语与翻身。Sterling 的僵立与退回，把「想被看见又怕被看见」的拉扯推到顶点，又以退场收束，情感在悬停中完成。
 - **读者视角提示**：注意「是你」的分量——它不是确认，是潜意识的认出。读者与 Sterling 一起悬在「他会睁眼吗」的一刻，而 Caspian 的不睁眼，把这份悬置留成了悬念：他迟早会知道，只是不是今夜。
 
