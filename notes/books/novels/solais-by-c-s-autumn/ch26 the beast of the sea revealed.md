@@ -46,7 +46,7 @@ modified: "2026-11-30"
 > **原句 5:** "Fear engulfs me, my legs and arms trembling as my eyes dart around the room, looking for an easy escape. Though I doubt I could move faster than this beast in front of me. “I won’t hurt you, Caspian. I promise, my sweet human. You’re my mate and I -” “No!” I bark. “I’m not. This is...fuck!” “Okay,” he says, his voice soft, laced with sadness. “Will you give me a chance to explain?” He rubs his hand over his scale covered chest. “To show you who I am. No secrets. Please.”"
 
 - **中文理解**：恐惧吞噬了我，四肢发抖，目光在房间里乱扫，寻找一条容易的逃路。尽管我怀疑自己能否跑得比眼前这头野兽快。「我不会伤害你，Caspian。我保证，我甜蜜的人类。你是我的伴侣，而我——」「不！」我厉声道。「我不是。这……见鬼！」「好，」他说，声音轻柔、带着悲伤。「你能给我一个解释的机会吗？」他用手摩挲着覆满鳞片的胸口。「让你看看我是谁。没有秘密。求你。」
-- **关键词**：Fear engulfs me / looking for an easy escape / You’re my mate / No! I bark / give me a chance to explain / No secrets
+- **关键词**：Fear engulfs me / looking for an easy escape / You’re my mate / I bark / give me a chance to explain / No secrets
 - **为什么这样写**：以 Caspian「恐惧、找逃路、厉声否认伴侣」的反应，与 Sterling「轻柔、悲伤、请求解释、没有秘密」的回应，写两人在恐惧与恳求间的对峙；Sterling「没有秘密」的承诺，写他愿以坦白换取信任，人物的深情与克制在请求里显形。
 - **读者视角提示**：注意「Will you give me a chance to explain?」——Sterling 没有强行靠近或辩解，而是请求机会。这份克制写他尊重 Caspian 的恐惧，愿以坦白而非力量赢回信任，人物的深情在克制里显形。
 

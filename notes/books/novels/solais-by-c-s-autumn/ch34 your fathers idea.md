@@ -69,7 +69,7 @@ modified: "2026-11-30"
 - **为什么这样写**：以「麻袋罩头」的突袭写 Caspian 被制伏的无力；而「胃翻搅、恐惧的酸涩」的身体反应，写他并非不怕，只是选择行动，人物的勇气在此显形。
 - **读者视角提示**：注意「That buys me approximately an hour」——他精确计算着时间的量。这份冷静的计算与他此刻的恐惧形成反差，写人在极端处境下反而生出的条理，人物的坚韧在此显形。
 
-> **原句 8:** "Getting Sterling to agree to stay at the lighthouse wasn’t easy because he was hesitant to leave my side. But I made out I had to meet Kiernan earlier than usual to prepare a big order and so didn’t have time to feed the animals. That buys me approximately an hour before he’ll come looking for me.""
+> **原句 8:** "Getting Sterling to agree to stay at the lighthouse wasn’t easy because he was hesitant to leave my side. But I made out I had to meet Kiernan earlier than usual to prepare a big order and so didn’t have time to feed the animals. That buys me approximately an hour before he’ll come looking for me."
 
 - **中文理解**：要让 Sterling 同意留在灯塔并不容易，因为他不愿离开我身边。我编了个理由，说要更早去见 Kiernan 准备一大单订单、没时间喂动物。那大约能替我买到一小时，然后他就会来找我了。
 - **关键词**：hesitant to leave my side / I made out I / That buys me approximately an hour

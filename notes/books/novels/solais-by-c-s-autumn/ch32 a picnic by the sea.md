@@ -18,7 +18,7 @@ modified: "2026-11-30"
 > **原句 1:** "In the week since the shadow creature visited the bakery, two things have happened – Sterling has become ultra protective and more stalkerish than he was before I knew he was watching me and Kiernan has become a master in all things cryptid. He could write a series of encyclopaedias with the amount of knowledge he’s amassed, all with the goal of finding this elusive creature he is certain needs his help."
 
 - **中文理解**：自从影子生物来过面包店那一周以来，两件事发生了——Sterling 变得极度保护，也比他在我还不知道他盯着我之前更加爱蹲守盯梢；而 Kiernan 成了神秘生物方面的行家。以他累积的那些知识量，足以写上一整套百科全书，而这一切的目标，都是找到那个他确信需要帮助、却难以捉摸的生物。
-- **关键词**：ultra protective / more stalkerish / a master in all things cryptid / encyclopaedias / the elusive creature
+- **关键词**：ultra protective / more stalkerish / a master in all things cryptid / encyclopaedias / this elusive creature
 - **为什么这样写**：以「一周之间两件事」的对称结构，写这段时期的变化——Sterling 更紧地守护，Kiernan 更深地钻研；而 Kiernan「以找到那个需要帮助的生物为目标」的目标设定，把他从好奇的旁观者变成主线的行动者，人物的布局在此显形。
 - **读者视角提示**：注意「the elusive creature he is certain needs his help」。Kiernan 认定它需要帮助——这与影子在面包店说的「没有办法」相呼应，暗示他与其他超自然存在之间可能有某种沟通渠道，人物的能力线在此显形。
 

@@ -39,7 +39,7 @@ modified: "2026-11-30"
 > **原句 4:** "In such a short time, he’s worked his way into the very fabric of my heart. I close my eyes and let the image of him come to me. His smile. His gentle words. The way he kissed me and touched me. How he said he loves me. And then I think about the parts of him I wasn’t expecting. The tail and the claws. The sharp teeth and glowing scales. The gills on the side of his neck. I wait for the fear to hit but it doesn’t come. Instead, I am filled with longing and a need to be near him so strong it makes my knees weak. I rub at my chest, right over my heart, where it feels like an elastic band is pulling taut. I don’t understand it, but the more I focus on it, the more I hear that word in my head. Mate. Mate. Mate."
 
 - **中文理解**：在这么短的时间里，他已深入我内心的最深处。我闭上眼，让他的形象浮现。他的笑。他温柔的话语。他吻我、触碰我的方式。他说爱我的样子。然后我想到他那些我没料到的部分。尾巴与利爪。尖牙与发光的鳞。他颈侧的鳃。我等着恐惧袭来，但它没有。取而代之的，是一种强烈的思念与想要靠近他的渴望，强烈到让我膝盖发软。我揉着胸口、正对着心脏的地方，那里像有一根橡皮筋拉紧。我不明白，但越专注，就越在脑中听到那个词。Mate。Mate。Mate。
-- **关键词**：very fabric of my heart / His smile. His gentle words / the parts of him I wasn’t expecting / the fear... doesn’t come / filled with longing / Mate. Mate. Mate
+- **关键词**：very fabric of my heart / His smile. His gentle words / the parts of him I wasn’t expecting / I wait for the fear to hit but it doesn’t come / filled with longing / Mate. Mate. Mate
 - **为什么这样写**：以 Caspian「闭眼浮现 Sterling 的笑、话语、触碰、告白」的温柔回想，与「想到尾巴、利爪、尖牙、发光鳞、鳃」的异类特征，写他主动把「人」与「兽」一并接纳；「等着恐惧却没来、反而是思念」的转折，写他的爱压过了恐惧，人物的深情在此显形；「橡皮筋拉紧、Mate 回响」把生理与本能的联结写得可感。
 - **读者视角提示**：注意「I wait for the fear to hit but it doesn't come」——本章的情感枢纽。Caspian 以为会恐惧，实际却是思念。这份「不符预期」写他已爱上 Sterling 的全部——包括兽的部分，为修复奠定了情感基础。
 
@@ -88,7 +88,7 @@ modified: "2026-11-30"
 > **原句 11:** "“Well then, if you want my two cents – which isn’t worth much given my terrible track record with relationships – I think sometimes people hold things back because they think they have to. If Sterling was keeping a secret from you, maybe you need to find out why. And then you can decide if you can live with it or whether you have to end things.” The thought of not being with him makes my stomach ache worse than knowing he’s lied to me since the day we met. “So,” Kiernan, takes the egg I’ve been holding for the duration of our chat and cracks it into the dish, discarding the shell into the bin. “You’re in love with him?” I pick up an egg and add it to the mixing bowl, dipping my head as a smile tugs at my lips. “Yeah.” “And he loves you, too?” “He says he does.” “Good for you. You deserve to be loved, Cas.” A lump forms in my throat and I swallow it down, busying myself with the task at hand."
 
 - **中文理解**：「那么，如果你想听听我的拙见——鉴于我糟糕的恋爱记录，它不太值钱——我觉得有时候人们隐瞒事情，是因为他们觉得不得不这么做。如果 Sterling 对你隐瞒了秘密，也许你需要弄清为什么。然后你可以决定能否接受，或者是否必须结束。」想到不能和他在一起，比知道他从见面起就对我撒谎更让我胃痛。「那么，」Kiernan 把我全程拿着的那颗蛋敲进碗里，把蛋壳丢进垃圾桶。「你爱上他了？」我拿起一颗蛋加入搅拌碗，低头，笑意扯着嘴角。「嗯。」「他也爱你？」「他说他爱。」「真好。你值得被爱，Cas。」我的喉咙哽住，把它咽下去，忙着手里的事。
-- **关键词**：people hold things back / find out why / can you live with it / not being with him makes my stomach ache / You deserve to be loved
+- **关键词**：people hold things back / find out why / decide if you can live with it / not being with him makes my stomach ache / You deserve to be loved
 - **为什么这样写**：以 Kiernan「人们隐瞒是因为觉得不得不、先弄清为何再决定能否接受」的建议、与 Caspian「想到分开比被撒谎更胃痛」的体认，写他已用情感给出了答案——他不愿失去 Sterling；Kiernan「你值得被爱」的肯定与 Caspian「哽住」的反应，写这句击中了他内心深处的不安全感，人物的渴望在此显形。
 - **读者视角提示**：注意「not being with him makes my stomach ache worse」——Caspian 意识到失去 Sterling 比被欺骗更痛。这句写他的心已经做了选择：比起真相的刺痛，他更不能承受失去，为后文「留下陪伴」的主动做铺垫。
 

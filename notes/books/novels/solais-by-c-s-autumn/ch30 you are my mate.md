@@ -60,7 +60,7 @@ modified: "2026-11-30"
 > **原句 7:** "“Stand up and put your hands against the tree. I’m going to fuck you now, sweet mate.” “Yes, please.” He stands on wobbly legs, turning to press his palms to the bark. There’s mud on his feet, but he seems to be handling it okay. I’ll clean him up as soon as we’re done here. Maybe I’ll run him a bath, wash his hair and every inch of his body. I love the idea of wrecking him with my cock and then caring for him until he’s sleepy and relaxed and thinking only of me."
 
 - **中文理解**：「站起来，把手按在树上。我要现在干你了，甜蜜的伴侣。」「好的，求你。」他双腿发软地站起，转身把掌心压在树皮上。他脚上有泥，但他似乎还应付得来。等这里结束，我会把他洗干净。也许给他放一缸热水，洗他的头发和他身上每一寸。我喜欢这个主意：先用我的下体把他彻底毁坏，再照料他，直到他睡意朦胧、彻底放松、脑子里只想着我。
-- **关键词**：Stand up and put / I’m going to fuck you now, sweet mate / Yes, please / he seems to be handling it okay / run him a bath / wrecking him and then caring for him
+- **关键词**：Stand up and put / I’m going to fuck you now, sweet mate / Yes, please / he seems to be handling it okay / run him a bath / wrecking him with my cock and then caring for him
 - **为什么这样写**：以「命令—请求—接受」的三段对话，写这段关系里支配与情愿的同时成立；而「毁坏之后再照料、直到他只想我」的构想，把残暴与温柔缝在一起，写 Sterling 对爱人的方式本质上是占有与照顾的合体，人物的复杂性在此显形。
 - **读者视角提示**：注意「thinking only of me」——Sterling 想要的最终效果是 Caspian 满脑子只有他。这份近乎独占的渴望写他为何要「毁坏后再照料」，人物的动机在此显形。
 

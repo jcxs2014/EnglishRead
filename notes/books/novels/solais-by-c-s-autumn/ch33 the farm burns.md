@@ -83,7 +83,7 @@ modified: "2026-11-30"
 - **中文理解**：Caspian 接过警官的名片塞进裤袋，又滑回我怀里，把头靠在我胸口，全部重量倚着我。「我抱着你，」我在他耳边低声说。警官离开后，一位穿护理制服的女士走过来，笑容温柔、眼神和善。「你们有地方可住吗？」她问。Caspian 从我胸口抬起头，嘴张开要答，话却被一声抽泣噎住。「有。」我指向身后的灯塔。「我们可以住这里。」「好，」她答道，「你们确定不用我给你们检查一下吗？」我看向我的伴侣——他的目光飘向他曾经的家所在之处，皮肤苍白，带着一层灰败之色。「不用。谢谢。我带他进去。」「让他休息，替他保暖，他可能处于休克状态。」「我会的。谢谢。」
 - **关键词**：his full weight leaning against me / I’ve got you / Do you have somewhere you can stay / We can stay here / a grey pallor to it / He may be in shock
 - **为什么这样写**：以「全部重量倚着我」「我抱着你」的姿态，写 Sterling 从「阻止者」转为「支撑者」的角色转换；而护理员的两句实务交代（「休息、保暖」）写他正把伴侣当作需要照护的人，而非超人，人物的细致在此显形。
-- **读者视角提示**：注意「his gaze has drifted to the place his house once stood」——Caspian 的目光还停在已成废墟的地方。这个细节写他还没从冲击中回过神，人物的麻木状态在此显形。
+- **读者视角提示**：注意「whose gaze has drifted to the place his house once stood」——Sterling 的目光还停在已成废墟的地方。这个细节写他还没从冲击中回过神，人物的麻木状态在此显形。
 
 > **原句 11:** "With that, she leaves and I’m left holding my shivering human. “Come sweet mate, let’s go inside.” Caspian doesn’t speak as I open the door to the lighthouse and guide him in, one hand wrapped around his. It’s cold and dark inside, the space filling with a dim orange hue when I switch on the light positioned on the wall. I’m just closing the door behind us when there’s a quiet meow and a blur of movement at my feet. “Bagel!” Caspian falls to his knees and drags the cat to him, holding her to his chest. “You’re okay.” “Animals have a way of sensing danger,” I say, crouching down beside them. Tentatively, I lift a hand and reach out and pet the cat. For the first time since we met, she doesn’t hiss at me. “She probably knew to get away and find somewhere safe to wait.”"
 
