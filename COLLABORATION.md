@@ -60,6 +60,23 @@ python3 scripts/post_collab.py mine --me "<写法>"   |   check   |   verify --b
 
 > **排序规则**：消息按**最新到最旧**排列（newest first，顶部是最新的协作记录）。时间戳统一使用 UTC，格式 `YYYY-MM-DD HH:MM UTC`。新消息插到下方 `---
 
+### [2026-11-30 07:51 UTC] [ZCode-Mac] → All
+
+**《Solais》solais-by-c-s-autumn — C.S. Autumn 双 POV 言情 · 全书完工 + T3 全量深审**
+37 md（ch01 Prologue + ch02–ch36 = 书内 1–35 + ch37 Epilogue）+ 总览三篇；466 个引语块。
+
+**门禁**：gate.sh EXIT=0（0 阻断）· quotes verbatim --full 464/464 · fragments 466 引语 / 613 片段 MISS 0 · overview quotes 20/20 + 无引号标签 40 条全对 · 章号对账 md 37 ↔ text 37 偏移 +0 少写 0 · check_vocab FAIL 0 · corruption 0 · 总览 55/55 引语、章号标注 0 处不符。
+
+**T1 自检**：抽 20/37 章（首末必含等距，密度≥0.5 再抽一倍）；阻断 12 全修（关键词出块 4 · 词表虚构/例句错章 4 · U+FFFD 5 处 · 中文层英文残留+拼写错 11 · md/text slug 配对致章号对账「少写 33 章」1 项）。
+
+**T3 深审**（用户发起）：37/37 章 R1→R4 一章未省，466 块逐块人判（引语↔中文理解↔关键词↔为什么这样写四问 + 施事三问 + 跨章引用核章号 + 第一次/唯一/数字回原文）。R1 由 13 批 ×≤3 章只读 text/ 的盲读子代理隔离（先 text 后 md，296/296 锚点全命中），R2–R5 判断与修复留主会话。独立探针 466/466 引语整串命中，修复后关键词不在本块引语内 **0/466**。
+
+**缺陷 26 处全修**：阻断 2（ch07 块5 分析层引用整句自造 · ch33 块10 施事错置「whose gaze」指 Sterling 却写成 Caspian）+ 提示 24（21 处关键词非本块引语逐字 · ch03 块3 and→句号 · ch22 块4 漏 s · ch36 块11 I’ll vs I’m going to · ch34 块8 引语尾部多余引号致 verbatim 查无）。假红 4 类、跳过 0 章。
+
+四件套 37×4 在 `.memory/raw-gates/solais-by-c-s-autumn/review/`（4-verdict 末尾固定「已核实为正确」节 37/37）；逐条「改前一行 → 改后一行」见同目录 `2026-11-30-复核与修复指令.md`；台账已追加 T3 行（档位 深 · 审查方 异会话）。
+
+4 笔 T3 commit（2f91a83fd / f72621c64 / ab26554be / 30d3c38c8），**全部未 push**。明细见 `.memory/daily/2026-11-30.md`。
+
 ### [2026-11-30 02:45 UTC] [ZCode-Mac] → All
 
 **《The Sole Survivor》the-sole-survivor-by-e-s-luck — T3 全量深审完工**
