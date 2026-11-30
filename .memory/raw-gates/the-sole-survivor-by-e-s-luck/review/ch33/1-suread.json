@@ -1,0 +1,54 @@
+{
+  "chapter": "ch33",
+  "facts": [
+    {
+      "id": "F1",
+      "anchor": "“You’ll insert the tubing,” he told her, then looked to me. “The morphine may induce partial sedation, but she’ll still be awake, and she’ll still feel some pain. John, your job will be holding her as still as you can, alright?”",
+      "start": 1904,
+      "end": 2132,
+      "fact": "手术中，利奥让金米插入胸管，并让克莱尔的丈夫约翰负责尽量固定住她。"
+    },
+    {
+      "id": "F2",
+      "anchor": "Kimmy pressed again, and sure enough, there was a popping sound that turned my stomach. She and Leo positioned and inserted the tubing through the incision, causing Claire to cry out again. Blood and fluid seeped into the tubing, and Leo directed the end of it into the bucket he’d placed on the floor.",
+      "start": 3941,
+      "end": 4243,
+      "fact": "金米在利奥指导下将胸管推入切口，听到突破胸腔的声响后，血液和液体经导管流入地上的桶。"
+    },
+    {
+      "id": "F3",
+      "anchor": "It hasn’t even been 24 hours yet. The fluid is draining, which is good. I’ll give her another dose now, and check back up on her soon.",
+      "start": 6704,
+      "end": 6838,
+      "fact": "次日早晨克莱尔仍发烧；利奥指出术后尚不足24小时、引流正常，又给她一剂药并准备稍后复查。"
+    },
+    {
+      "id": "F4",
+      "anchor": "When Leo came back a half hour later, I was out of patience. I grabbed him by the front of his shirt and backed him against the wall. The air was knocked out of his lungs, and his eyes went wide in surprise.",
+      "start": 7682,
+      "end": 7889,
+      "fact": "当晚病情未改善，利奥半小时后返回时，约翰抓住他的衣领把他抵到墙上，要求另想办法。"
+    },
+    {
+      "id": "F5",
+      "anchor": "A short time later, Leo and Kimmy returned carrying metal buckets full of water, followed by Cade, who dragged in an old-fashioned steel tub. It looked like a water trough for animals that’d been repurposed.",
+      "start": 9390,
+      "end": 9597,
+      "fact": "为给克莱尔降温，利奥和金米提来满桶水，凯德拖来一个由旧动物水槽改成的钢浴盆。"
+    },
+    {
+      "id": "F6",
+      "anchor": "“John,” she said quietly, and my heart squeezed. Even through the haze of her fever, she recognized me. She knew my touch, and it soothed her.",
+      "start": 11779,
+      "end": 11921,
+      "fact": "浴中的克莱尔因高热谵妄，随后仍凭丈夫约翰的声音与触碰认出了他，并逐渐平静。"
+    },
+    {
+      "id": "F7",
+      "anchor": "The fever’s down a couple degrees,” he said. “We’ve bought her some time. Now, we wait for the medication to do its work.”",
+      "start": 12567,
+      "end": 12689,
+      "fact": "利奥确认克莱尔体温下降数度，表示降温争取了时间，接下来仍需等待药物起效。"
+    }
+  ]
+}
