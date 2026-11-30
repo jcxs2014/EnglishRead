@@ -15,12 +15,12 @@ modified: "2026-11-29"
 
 ## 精读
 
-> **原句 1:** "Recovery was slow, painful, and exhausting over the next couple days. I slept most of the time, but every time I awoke, John was there, feeding me more broth or changing my bandages or holding my hand through the pain."
+> **原句 1:** "Recovery was slow, painful, and exhausting over the next couple days. I slept most of the time, but every time I awoke, John was there, feeding me more broth or changing my bandages or holding my hand through the pain. … Because I had no appetite, I was surviving on water and more of the goose broth, which meant I had to pee often."
 
-**中文理解**：恢复期的日常清单——睡、喝汤、换药、握手；John 每次她醒来都在。
-**关键词**：slow, painful, and exhausting / every time I awoke / holding my hand through the pain
-**为什么这样写**：三个形容词先定调，三个动作再给希望；重复的 every time 把守候写成可验证的频率。
-**读者视角提示**：这一段没有戏剧转折，却是 John 的「有用」最真实的兑现。
+**中文理解**：Claire 恢复缓慢，每次醒来 John 都在喂汤、换绷带或握她的手；她没有食欲，只能靠水和鹅汤维持。
+**关键词**：slow, painful, and exhausting / every time I awoke / no appetite
+**为什么这样写**：三个形容词先定调，照护动作再给希望；"no appetite" 让日常照顾变成维持生命的基本计算。
+**读者视角提示**：她仍不喜欢使用排尿盆，John 用农场经验淡化她的羞耻。
 
 > **原句 2:** "Besides, on the list of gross things I’ve seen, this doesn’t even make the top fifty. It’s fine.” That made me feel a little better—mostly because, living on a farm, I knew he was being truthful—but I still hesitated."
 
@@ -29,42 +29,63 @@ modified: "2026-11-29"
 **为什么这样写**：以共享经验建立信任——不是甜言蜜语，是共同尺度；hesitated 保留了她的羞耻，爱没有把脆弱一键抹平。
 **读者视角提示**：John 的温柔是降噪：他不把她的脆弱戏剧化，只把它说成正常。
 
-> **原句 3:** "The chest tube removal on the fourth day after we’d arrived was horrible, even with pain medicine. I cursed at Leo and Kimmy loudly as John tried to placate me with gentle touch and soft words of comfort and encouragement."
+> **原句 3:** "The chest tube removal on the fourth day after we’d arrived was horrible, even with pain medicine. I cursed at Leo and Kimmy loudly as John tried to placate me with gentle touch and soft words of comfort and encouragement. Kimmy sutured up the wound while Leo supervised, offering occasional guidance."
 
-**中文理解**：第四天拔管——药也没用；她大骂医生护士，John 用触碰与安慰稳住她，Kimmy 缝合伤口。
-**关键词**：even with pain medicine / cursed at Leo and Kimmy / The chest tube
-**为什么这样写**：医疗的残酷被保留在动词里（cursed / placate / suture）；专业操作与情绪安抚并行，说明 healing 既是技术也是关系。
-**读者视角提示**：拔管不是结束——它把一段体内异物换成一道外部伤口。
+**中文理解**：第四天拔管，Claire 仍痛得咒骂；John 温柔安抚，Kimmy 缝合伤口，Leo 监督指导。
+**关键词**：fourth day / cursed at Leo and Kimmy / Kimmy sutured
+**为什么这样写**：医疗的残酷与情绪安抚并行；缝合与监督又说明技术操作必须由团队完成。
+**读者视角提示**：拔管把体内异物换成外部伤口，疼痛并未结束。
 
-> **原句 4:** "“If she’s on horseback, you’ll have to take it very slow. You can’t jostle her too roughly. You could reopen the wound or aggravate the internal injury to her lung."
+> **原句 4:** "“If she’s on horseback, you’ll have to take it very slow. … You could reopen the wound or aggravate the internal injury to her lung. Walking is the only acceptable pace.”"
 
-**中文理解**：Leo 同意回家，但只准步行——任何马背颠簸都可能重开伤口或加重肺伤。
-**关键词**：take it very slow / reopen the wound / If she’s on
-**为什么这样写**：医生的许可用限制句表达——不是「可以走」，而是「只能这样走」；acceptable 把回家变成医学上的妥协。
-**读者视角提示**：归途仍漫长，但这次她可以自己走。
+**中文理解**：Leo 要求骑马极慢，否则可能重开伤口或加重肺伤；只有步行速度可接受。
+**关键词**：on horseback / take it very slow / Walking is the only acceptable pace
+**为什么这样写**：医生的许可用限制句表达；"only acceptable" 把回家变成医学上的妥协。
+**读者视角提示**：John 问能否第二天带 Claire 回家，Leo 勉强同意，但附加严格限制。
 
-> **原句 5:** "“We didn’t promise anything specific. They said they want help surviving out here, but it seems like they’re doing fine with their current setup, so I’m not sure why they need our help.”"
+> **原句 5:** "“We didn’t have a lot of choices,” Kimmy said, rubbing her bleary eyes. … “We didn’t promise anything specific. They said they want help surviving out here, but it seems like they’re doing fine with their current setup, so I’m not sure why they need our help.”"
 
-**中文理解**：Kimmy 补充：他们没有许诺任何具体条款，但对方确实说要「帮我们生存」。
-**关键词**：didn't promise anything specific / help surviving out here / We didn’t promise
-**为什么这样写**：具体否认并不能消除代价——"didn't promise anything specific" 留下一条无限宽的空白，让「生存」成为可以随时追债的项。
-**读者视角提示**：Cade 下一刻就进来，证明「没有具体条款」不等于没有代价。
+**中文理解**：Claire 追问代价；Kimmy 说他们没有多少选择，也未承诺具体条款，但对方确实说要帮助他们生存。
+**关键词**：didn’t have a lot of choices / didn’t promise anything specific / help surviving out here
+**为什么这样写**：具体否认留下无限宽的空白；"surviving" 成为可以随时扩张的债务项目。
+**读者视角提示**：John 此前只说自己愿意答应任何条件；Cade 下一刻就进来催债。
 
-> **原句 6:** "“Not that it’s any of your business, but I regret everything I did during that time. Asha didn’t deserve it. I wish she’d never left me, but she was right to do it."
+> **原句 6:** "When nobody said anything, Cade went on. “Now that it looks like Claire will survive, you know that we’ve delivered on our end of the deal. It’s time for you to deliver on yours.”"
+
+**中文理解**：Cade 上门宣布 Ashburn 已履行救 Claire 的部分，要求 John 和 Kimmy 兑现交易。
+**关键词**：When nobody said anything / delivered on our end / deliver on yours
+**为什么这样写**：救命被明确写成合同履约；"now that" 把病人的存活变成债务到期的信号。
+**读者视角提示**：John 认为 Asha 至少应帮助他们，双方关系立刻紧张。
+
+> **原句 7:** "“Aren’t you the one who flew into a rage and smashed an entire room and screamed in her face? … And then she came to us, broken beyond repair, and we were stuck with her. Thanks for that.”"
+
+**中文理解**：Kimmy 控诉 Cade 曾砸房间、对 Asha 吼叫，害得 Asha 崩溃后投奔他们。
+**关键词**：smashed an entire room / broken beyond repair / Thanks for that
+**为什么这样写**：具体暴力清单让旧伤不再抽象；"Thanks for that" 用反讽切断 Cade 的防御。
+**读者视角提示**：Kimmy 还指控 Cade 几乎动手；Cade 承认后悔，并说 Asha 离开得对。
+
+> **原句 8:** "“Not that it’s any of your business, but I regret everything I did during that time. Asha didn’t deserve it. I wish she’d never left me, but she was right to do it."
 
 **中文理解**：被当面控诉家暴后，Cade 没有狡辩：他承认 Asha 不该被那样对待、她离开是对的；他说自己变了，也很幸运她回来。
 **关键词**：I regret everything / she was right to do it / it’s any of
 **为什么这样写**：这段自白没有用「但是」——他把责任与对方的选择分开；正是这份不防御，让 Claire 第一次愿意听下去。
 **读者视角提示**：他的 shame 是真的，但 shame 不自动等于改变——后文的威胁会检验这句话。
 
-> **原句 7:** "By the way, at Asha’s request, I’m not going to nail your husband to the wall for that. She said anyone would have done it in his place. But consider it another favour I’m doing for you.”"
+> **原句 9:** "“Had,” Cade corrected. “We only had the standard single shot that comes in a military doctor’s kit. Leo stockpiled as much medicine as he could before we left the Delta, but that one is harder to get your hands on, especially on short notice, even for a doctor.”"
 
-**中文理解**：Cade 以 Asha 的名义放 John 一马，却把这称作又一个人情。
-**关键词**：anyone would have done it in his place / another favour / By the way
-**为什么这样写**：救命与射伤被折算成同一笔账；"another favour" 说明 Cade 的世界没有无偿，只有不断续期的债。
-**读者视角提示**：Asha 的回归不是偶然，是她欠 John 一条命的另一面。
+**中文理解**：Cade 说 Asha 靠 Leo 与 Regenerex 活下来；他们只有军医包中标准的一剂药，Leo 也无法轻易补货。
+**关键词**：Had / standard single shot / military doctor’s kit
+**为什么这样写**："Had" 纠正时态，说明救命药已经用掉；标准单剂把稀缺性写成可计数的物资。
+**读者视角提示**：Cade 还以 Asha 请求为由不杀 John，并把这称为又一个人情。
 
-> **原句 8:** "“Now, if you help us out, they’ll never hear about it from me, or anyone else at Ashburn. But if you don’t…” Cade shrugged. “I can’t be responsible for what I’d say at the Post after a couple of beers.”"
+> **原句 10:** "“You have none of the infrastructure needed for that. The Valley had pre-existing structures from before the Fall that have been added to and replaced over time. You don’t know what you’re asking.”"
+
+**中文理解**：John 指出 Valley 的基础设施来自 Fall 之前，并经年增替；Ashburn 没有照搬水电系统所需的基础。
+**关键词**：none of the infrastructure / pre-existing structures / added to and replaced
+**为什么这样写**：抽象愿望被拆成历史与工程现实；"You don’t know" 既是技术判断，也是对傲慢的拒绝。
+**读者视角提示**：Cade 要 Valley 的自来水与电力，并威胁向 the Post 泄密。
+
+> **原句 11:** "“Now, if you help us out, they’ll never hear about it from me, or anyone else at Ashburn. But if you don’t…” Cade shrugged. “I can’t be responsible for what I’d say at the Post after a couple of beers.”"
 
 **中文理解**：Cade 的条件说完了：帮我们，Valley 的位置与舒适就还是秘密；不帮，他去 the Post 喝两杯后会说些什么，可不敢保证。
 **关键词**：never hear about it / after a couple of beers / the post

@@ -1,0 +1,61 @@
+{
+  "chapter": "ch36",
+  "facts": [
+    {
+      "id": "F1",
+      "anchor": "Recovery was slow, painful, and exhausting over the next couple days.",
+      "start": 36,
+      "end": 105,
+      "fact": "抵达后的接下来几天，Claire康复缓慢；丈夫John每次都在喂汤、换绷带或握着她的手，她因无食欲只能靠水和鹅汤维持。"
+    },
+    {
+      "id": "F2",
+      "anchor": "The chest tube removal on the fourth day after we’d arrived was horrible, even with pain medicine.",
+      "start": 1376,
+      "end": 1474,
+      "fact": "抵达第四天，Leo与Kimmy为Claire拔除胸管：Kimmy缝合伤口、Leo监督指导，John温柔安抚，Claire仍因疼痛而咒骂。"
+    },
+    {
+      "id": "F3",
+      "anchor": "“Can we bring her home tomorrow?” John asked Leo, who was monitoring me closely following the procedure.",
+      "start": 1852,
+      "end": 1956,
+      "fact": "拔管后，John询问能否第二天带妻子Claire回家；Leo只允许骑马极慢，实际只能步行，以免伤口重开或肺部内伤恶化。"
+    },
+    {
+      "id": "F4",
+      "anchor": "“We didn’t have a lot of choices,” Kimmy said, rubbing her bleary eyes.",
+      "start": 2669,
+      "end": 2740,
+      "fact": "抵达第四天，Claire追问John和Kimmy为让Asha救自己承诺了什么；John说愿答应任何条件，Kimmy则说未作具体承诺。"
+    },
+    {
+      "id": "F5",
+      "anchor": "“Now that it looks like Claire will survive, you know that we’ve delivered on our end of the deal. It’s time for you to deliver on yours.”",
+      "start": 3899,
+      "end": 4037,
+      "fact": "拔管后，Cade进入木屋，要求John和Kimmy兑现救助Claire的交易；John认为Asha至少应帮助他们，双方关系紧张。"
+    },
+    {
+      "id": "F6",
+      "anchor": "Asha didn’t deserve it. I wish she’d never left me, but she was right to do it.",
+      "start": 5058,
+      "end": 5137,
+      "fact": "Kimmy当面控诉Cade曾砸碎房间、对Asha吼叫并几乎动手，害得Asha崩溃后投奔他们；Cade承认后悔，并说Asha离开得对。"
+    },
+    {
+      "id": "F7",
+      "anchor": "We only had the standard single shot that comes in a military doctor’s kit.",
+      "start": 6393,
+      "end": 6468,
+      "fact": "Cade说明Asha靠Leo和Regenerex活下来；他们只有军医包中标准的一剂药，而且应Asha请求，他决定不杀John。"
+    },
+    {
+      "id": "F8",
+      "anchor": "“Asha said that you all have running water and electricity in that community of yours. We want that here, at Ashburn.”",
+      "start": 7247,
+      "end": 7365,
+      "fact": "会谈最后，Cade代表Ashburn向John和Kimmy索要自来水与电力；John指出Valley的基础设施来自Fall前且经年增替，Cade仍威胁向Post泄密。"
+    }
+  ]
+}
