@@ -1,0 +1,53 @@
+{
+  "chapter": "ch27",
+  "facts": [
+    {
+      "fact": "John明确表示Claire的演讲不在White Rose原定计划中。",
+      "anchor": "“I don’t know. This wasn’t our plan. What’s she saying?”",
+      "start": 772,
+      "end": 828
+    },
+    {
+      "fact": "Claire穿黑色长裙，显得像女王；John因她未经告知而愤怒，又为她无比骄傲。",
+      "anchor": "In her long black dress, she looked like a queen—beautiful and fierce and dangerous. Some part of me was furious that she’d done this without telling me, but the rest of me was prouder of her than I’d ever been.",
+      "start": 1316,
+      "end": 1527
+    },
+    {
+      "fact": "狙击的难点不只在距离，还必须一枪命中头部；一枪毙命即使对经验丰富的射手也很难。",
+      "anchor": "The difficulty of the shot wasn’t only the distance—it was also the fact that it had to be a head shot. A one-shot kill, which was hard even for experienced marksmen.",
+      "start": 2084,
+      "end": 2250
+    },
+    {
+      "fact": "Julius如普通人一样死去，John对此比以往更加困惑。",
+      "anchor": "In the end, he died like anyone else, and I was more confused than ever.",
+      "start": 2881,
+      "end": 2953
+    },
+    {
+      "fact": "John当时只担心Claire的安全，并看到她退到舞台后方、远离混乱。",
+      "anchor": "But honestly, in that moment, I didn’t even care. All I could think about was Claire’s safety in this madness. Thankfully, she retreated behind the stage, away from the chaos.",
+      "start": 3470,
+      "end": 3645
+    },
+    {
+      "fact": "John转到南门时找到Claire；她站在围栏边，被一大群戴防毒面具的士兵围住，只有一人没有戴面具。",
+      "anchor": "It was when I rounded the corner toward the southern gate that I finally spotted Claire. The street had emptied, and she was standing by the fence, surrounded by a large group of White Rose soldiers wearing their gas masks. All but one.",
+      "start": 7449,
+      "end": 7685
+    },
+    {
+      "fact": "John射向最近的人，人群散开；Claire拿到手枪并射中控制她的人。",
+      "anchor": "I shot the guy closest to me, and the group scattered. Claire got a hand around her gun and shot the man holding onto her.",
+      "start": 8363,
+      "end": 8485
+    },
+    {
+      "fact": "John和Claire的反抗没有奏效，两人被一群戴手套的人强行押上卡车。",
+      "anchor": "“Fuck you,” I spat out, but there was nothing I could do as a bunch of guys wearing gloves hauled us up and forced us into the back of the truck. We both fought, but it was useless.",
+      "start": 10461,
+      "end": 10642
+    }
+  ]
+}
