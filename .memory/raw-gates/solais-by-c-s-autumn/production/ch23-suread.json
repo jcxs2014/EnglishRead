@@ -1,0 +1,36 @@
+=== 素读清单：solais-by-c-s-autumn ch23（text 6001 字符）===
+  ✅ [    29:    55] 开篇：Kiernan 一进面包店就点破 Caspian 昨夜有艳遇  ←「“You got laid last night.”…」
+  ✅ [   263:   299] Caspian 反问否认还有意义吗，变相承认  ←「Is there any point in me den…」
+  ✅ [   947:  1015] Kiernan 表示相信鬼魂，认为鬼魂一直与我们同行  ←「“Sure. I think there are gho…」
+  ✅ [  1194:  1225] Caspian 说今天在面包店见到一个鬼魂  ←「I thought I saw one here tod…」
+  ✅ [  1732:  1772] Kiernan 说「像 Pops 来缠着你」很符合他的性格  ←「It would be just like Pops t…」
+  ✅ [  2100:  2148] Kiernan 追问昨夜是否那位「镇上新来的火辣 Daddy」  ←「Please tell me it was that h…」
+  ✅ [  3968:  4003] Caspian 自问「我什么时候变得这么大胆了」  ←「When the fuck did I become s…」
+  ✅ [  5235:  5284] Sterling 告知已修好围栏与热水器  ←「I have fixed the fences and …」
+  ✅ [  5624:  5657] Sterling 说「大多数人类只说谢谢」，语气奇特又可爱  ←「“Most humans just say thank …」
+  ✅ [  5812:  5834] Sterling 说今晚会加入 Caspian 的淋浴  ←「“And I will join you.”…」
+  ✅ [  5959:  6000] 结尾：Sterling 以「稍后见，我甜蜜的 Caspian」道别  ←「“I will see you later, my sw…」
+
+已写入 .memory/raw-gates/solais-by-c-s-autumn/production/ch23-suread.json
+   "end": 5284
+  },
+  {
+   "fact": "Sterling 说「大多数人类只说谢谢」，语气奇特又可爱",
+   "anchor": "“Most humans just say thank you.”",
+   "start": 5624,
+   "end": 5657
+  },
+  {
+   "fact": "Sterling 说今晚会加入 Caspian 的淋浴",
+   "anchor": "“And I will join you.”",
+   "start": 5812,
+   "end": 5834
+  },
+  {
+   "fact": "结尾：Sterling 以「稍后见，我甜蜜的 Caspian」道别",
+   "anchor": "“I will see you later, my sweet Caspian.”",
+   "start": 5959,
+   "end": 6000
+  }
+ ]
+}
