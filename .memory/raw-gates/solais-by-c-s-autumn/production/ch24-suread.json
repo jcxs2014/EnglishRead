@@ -1,0 +1,39 @@
+=== 素读清单：solais-by-c-s-autumn ch24（text 9162 字符）===
+  ✅ [    33:    57] 开篇：海滩漫步，Caspian 握着 Sterling 的手问信鬼  ←「Do you believe in ghosts…」
+  ✅ [   504:   551] Caspian 坦白面包店见鬼  ←「I thought I saw one in the b…」
+  ✅ [   589:   618] Sterling 追问 Caspian 为何不早说  ←「Why didn’t you tell me soone…」
+  ✅ [   786:   819] Sterling 追问那鬼魂像不像 Caspian 认识的人  ←「Did it look like someone you…」
+  ✅ [  1350:  1363] Caspian 描述所见鬼魂的样子——像一道影子  ←「Like a shadow…」
+  ✅ [  1455:  1511] Caspian 描述浴室里见过的相似物——如虫簇般闪烁  ←「Flickering like a swarm of b…」
+  ✅ [  1736:  1814] Sterling 听浴室影子时，胃下沉、变身在逼近  ←「My stomach sinks, that sensa…」
+  ✅ [  1886:  1910] Sterling 内心断定：那不是鬼魂  ←「It wasn’t a ghost he saw…」
+  ✅ [  2049:  2095] Sterling 决心明日继续搜寻怪物与男人  ←「Tomorrow I will resume my se…」
+  ✅ [  2207:  2222] Sterling 追问影子是否伤到 Caspian  ←「Did it hurt you…」
+  ✅ [  2445:  2480] Sterling 酸楚：Caspian 不信怪物，正如他不信鬼魂  ←「Like he doesn’t believe in m…」
+  ✅ [  2482:  2542] Sterling 幻如冷水：提醒他永远无法知道真相  ←「His confession is like a buc…」
+
+已写入 .memory/raw-gates/solais-by-c-s-autumn/production/ch24-suread.json
+anchor": "Tomorrow I will resume my search for them both",
+   "start": 2049,
+   "end": 2095
+  },
+  {
+   "fact": "Sterling 追问影子是否伤到 Caspian",
+   "anchor": "Did it hurt you",
+   "start": 2207,
+   "end": 2222
+  },
+  {
+   "fact": "Sterling 酸楚：Caspian 不信怪物，正如他不信鬼魂",
+   "anchor": "Like he doesn’t believe in monsters",
+   "start": 2445,
+   "end": 2480
+  },
+  {
+   "fact": "Sterling 幻如冷水：提醒他永远无法知道真相",
+   "anchor": "His confession is like a bucket of cold water thrown over me",
+   "start": 2482,
+   "end": 2542
+  }
+ ]
+}
