@@ -43,12 +43,12 @@ modified: "2026-11-29"
 **为什么这样写**：倾诉被写成外科手术（lancing/boil）——痛在先、爽在后；「never interrupting」是本章 John 的第一项功能：先当容器。
 **读者视角提示**：这个「听」的姿势在下一章还会变本加厉——他是这个家唯一的承重墙。
 
-> **原句 5:** "“That’s maybe the most disturbing part. There were…doctors or scientists who were involved. And soldiers. An inner circle of people must know about this, and not only do they not care, they assist.”
+> **原句 5:** "He reached over and tucked my hair behind my ear, his touch so gentle that it made my heart ache. His gaze was troubled and so deeply sad that I steeled myself."
 
-**中文理解**：Claire 说医生、科学家与士兵都参与；核心圈知情后不仅不在乎，还主动协助。
-**关键词**：doctors or scientists / And soldiers / inner circle
-**为什么这样写**：把恶从一个怪物扩写为一条流水线；"not only do they not care, they assist" 让冷漠与共谋并列。
-**读者视角提示**：暴行不是单人失控，而是有组织、有专业分工的系统行为。
+**中文理解**：John 轻拨 Claire 耳后的头发，动作温柔得让她心疼；他忧郁悲伤的目光又让她警觉起来。
+**关键词**：tucked my hair behind my ear / touch so gentle / deeply sad
+**为什么这样写**：温柔动作与悲伤目光并置，使安慰先抵达身体，再被现实的沉重覆盖；也为 John 接下来的揭露预留停顿。
+**读者视角提示**：Claire 刚说出医生、科学家与士兵组成的核心圈共同协助；John 的沉默说明这件事远比她想象的更广。
 
 > **原句 6:** "He described the strange scene and the key to the Order’s current recruitment process: a promise of access to Immortalis, the drug that Jim J claimed granted his immortality and invulnerability. It didn’t seem like it should be possible, but then, I’d never have believed what happened to my father if I hadn’t seen it myself."
 

@@ -29,12 +29,12 @@ modified: "2026-11-29"
 **为什么这样写**：恐惧先变成沉默，再变成冷静；返回的物理路程与他的心理路程并行，Claire 无法判断他是否已经倒戈。
 **读者视角提示**：这是 Hamilton 的「觉醒时刻」坐标——策反线自此从思想工作变成武装倒计时。
 
-> **原句 3:** "“I’m going to gather up my squad and show them the evidence. You get some rest; you’ve earned it. I’ll bring news in the morning.”"
+> **原句 3:** "“You need to get up now,” he said, and there was a note of panic in his voice that made me leap to my feet immediately. “Julius’s secretary called me a minute ago and said he wants you for a surprise dinner tonight.”"
 
-**中文理解**：Hamilton 决定召集小队展示证据，让 Claire 休息，并承诺早晨带来消息。
-**关键词**：gather up my squad / show them the evidence / bring news in the morning
-**为什么这样写**：策反从个人信念变成组织行动；他选择先扩散证据，再把进展告诉 Claire，说明保护与反抗开始并行。
-**读者视角提示**：他还需在 Julius 面前维持忠诚，因此随后设计“举报 Claire”的掩护。
+**中文理解**：Hamilton 慌张地叫醒 Claire：Julius 的秘书一分钟前来电，要她今晚参加一场意外晚宴。
+**关键词**：note of panic / a minute ago / surprise dinner tonight
+**为什么这样写**："a minute ago" 把临时命令写成突袭；"panic" 说明 Hamilton 明知有危险，却无法阻止 Claire 被召走。
+**读者视角提示**：Hamilton 此前已决定召集小队查看证据，并计划早晨汇报；这场临时晚宴打断了原定节奏。
 
 > **原句 4:** "“Here’s what we have to do: you have to let me turn you in.” … “For that, I need to report you. I’ll act like I only just put it together.”"
 
@@ -50,11 +50,11 @@ modified: "2026-11-29"
 **为什么这样写**：一句话改写传播学——证词的效力取决于证人的位置而非证据的硬度；这也为「谁来讲真相」埋下后文的惊奇解法。
 **读者视角提示**：他心中那个人选呼之欲出——读者不妨猜一下再翻页。
 
-> **原句 6:** "“We’re celebrating.” He raised his wine glass in a toast that I didn’t match. “The Sole Survivor is to become a handmaiden of the Sire.”"
+> **原句 6:** "His smile took on a much more sinister edge. … He raised his wine glass in a toast that I didn’t match. “The Sole Survivor is to become a handmaiden of the Sire.”"
 
-**中文理解**：晚宴上 Julius 举杯宣布 Claire 将成为 Sire 的侍女；Claire 没有回敬祝酒。
-**关键词**：toast that I didn’t match / handmaiden of the Sire / We’re celebrating
-**为什么这样写**：庆祝语气与她的不举杯形成温差；"handmaiden of the Sire" 先替她决定身份，再要求她接受这份任命。
+**中文理解**：Julius 露出更阴险的笑，举杯宣布 Claire 将成为 Sire 的侍女；Claire 没有回敬祝酒。
+**关键词**：much more sinister edge / toast that I didn’t match / handmaiden of the Sire
+**为什么这样写**：阴险笑容与公开任命互相强化；她的不举杯则把被迫接旨变成可见的拒绝。
 **读者视角提示**：她随后得知侍女的实际职责是生育，并拒绝这一安排。
 
 > **原句 7:** "“Handmaidens of the Sire bear my children,” he said, twirling his wine glass between his fingers, as though this were a casual conversation between friends. “I believe that extraordinary people must have many children to pass on their superior genes."
