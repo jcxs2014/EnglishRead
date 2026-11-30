@@ -31,7 +31,7 @@ modified: "2026-11-29"
 
 > **原句 3:** "Kimmy shrugged. “Ayanna says they have reports that they’re planning another attack later this month and are waiting on supplies. They don’t like to do raids here because it might blow the cover of their undercover people.”"
 
-**中文理解**：Kimmy 说 Ayanna 得到报告：Order 等待补给，计划本月晚些时候再次袭击；他们避免在此处突袭，以免暴露卧底身份。
+**中文理解**：Kimmy 说 Ayanna 得到报告：Order 等候补给，计划本月晚些时候再次袭击；他们避免在此处突袭，以免暴露卧底身份。
 **关键词**：planning another attack later this month / waiting on supplies / blow the cover
 **为什么这样写**：袭击计划被推迟到补给到位，说明 Order 并非只靠狂热，也在计算资源；"cover" 又提醒 John，敌方眼线可能就在身边。
 **读者视角提示**：这解释了近期安静，却不能保证今天不会出事。
