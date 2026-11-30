@@ -1,0 +1,46 @@
+00_概述.md: 18/18 ✅
+ch01 where is she.md: 10/10 ✅
+ch02 the pyramid and the fire.md: 11/11 ✅
+ch03 the white room.md: 13/13 ✅
+ch04 buried twenty-five storeys.md: 14/14 ✅
+ch05 the sire.md: 15/15 ✅
+ch06 the white rose.md: 15/15 ✅
+ch07 the stylist.md: 12/12 ✅
+ch08 quid pro quo.md: 12/12 ✅
+ch09 tit for tat.md: 13/13 ✅
+ch10 the first night inside.md: 9/9 ✅
+ch11 the debut.md: 15/15 ✅
+ch12 crash the event.md: 14/14 ✅
+ch13 the kiss through the mask.md: 14/14 ✅
+ch14 the belly of the beast.md: 15/15 ✅
+ch15 every breath you take.md: 15/15 ✅
+ch16 the story she sold.md: 12/12 ✅
+ch17 the balcony stones.md: 15/15 ✅
+ch18 grown in a decade.md: 14/14 ✅
+ch19 the bard argument.md: 15/15 ✅
+ch20 the biggest play.md: 11/11 ✅
+ch21 immortalis.md: 15/15 ✅
+ch22 the successful harvest.md: 15/15 ✅
+ch23 the barn roof.md: 14/14 ✅
+ch24 the handmaiden dinner.md: 15/15 ✅
+ch25 the stage where she appears.md: 12/12 ✅
+ch26 love is a radical act.md: 15/15 ✅
+ch27 the day of reckoning.md: 13/13 ✅
+ch28 the vault.md: 10/10 ✅
+ch29 the most beautiful sound.md: 15/15 ✅
+ch30 if she survived this.md: 14/14 ✅
+ch31 one percent.md: 13/13 ✅
+ch32 everythings got a price.md: 11/11 ✅
+ch33 bought her some time.md: 14/14 ✅
+ch34 the end of all things.md: 14/14 ✅
+ch35 let me be useful.md: 11/11 ✅
+ch36 the ashburn debt.md: 11/11 ✅
+ch37 i forgive you.md: 12/12 ✅
+ch38 i am protecting her.md: 12/12 ✅
+ch39 no i dont.md: 14/14 ✅
+
+○ 总览三篇 2 个文件 0 提取——**本工具不判红**（总览引语主管门禁是 verify_overview_quotes）
+    · 00_情感节点.md  → 须由 verify_overview_quotes 覆盖；若它也 0 提取则该文件引语确实无人核实
+    · 00_金句精选.md  → 须由 verify_overview_quotes 覆盖；若它也 0 提取则该文件引语确实无人核实
+
+=== 总计 532/532 引文可核实（100%）；完全干净文件 40/40；正文章节 0 提取 0；总览 0 提取转交 2；--full 整串取证 0 ===

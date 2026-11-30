@@ -1,0 +1,133 @@
+=== lane ===
+完整 lane（有 epub）
+
+=== ① verify_quotes（引语逐字，对 epub；--full 关闭 52 字符指纹盲区）===
+    · 00_情感节点.md  → 须由 verify_overview_quotes 覆盖；若它也 0 提取则该文件引语确实无人核实
+    · 00_金句精选.md  → 须由 verify_overview_quotes 覆盖；若它也 0 提取则该文件引语确实无人核实
+
+=== 总计 532/532 引文可核实（100%）；完全干净文件 40/40；正文章节 0 提取 0；总览 0 提取转交 2；--full 整串取证 0 ===
+
+=== ② check_vocab（词汇真实性/例句/分档）===
+词条行合计: 585
+--- FAIL (0) ---
+--- WARN (70) ---
+
+=== ③ check_entities（梗概实体一致性）===
+=== 实体一致性检测：39 个梗概段 / 0 个文件存在未知实体 ===
+
+=== ④ corruption_scan（编辑损坏，进门禁）===
+  ✅ FAIL 0 处（U+FFFD / 双句号）
+  报告 0 处（中文重复片段 / 句中插入 / 占位崩坏）——**不判红，需人工判**
+
+=== ⑤ sweep_full（引语整串 flat）===
+  ✅ 本章命中 445 ｜ ⚠️ 跨章 0 ｜ 🔶 跨标签拼接 69 ｜ ❌ 全书查无 0
+
+=== ⑥ check_short_quotes（<20 字符短引语兜底）===
+  verify_quotes 跳过（<20 flat 字符）的引语：0 条 —— 这些主门禁**根本没查**
+  ✅ 本书无短引语，主门禁已全覆盖。
+
+=== ⑦ 逐章归属 check_chapter_quotes（不降级）===
+ch01 where is she.md                           ch01 where is she.md: 10/10 in ch01 text
+ch02 the pyramid and the fire.md               ch02 the pyramid and the fire.md: 11/11 in ch02 text
+ch03 the white room.md                         ch03 the white room.md: 13/13 in ch03 text
+ch04 buried twenty-five storeys.md             ch04 buried twenty-five storeys.md: 14/14 in ch04 text
+ch05 the sire.md                               ch05 the sire.md: 15/15 in ch05 text
+ch06 the white rose.md                         ch06 the white rose.md: 15/15 in ch06 text
+ch07 the stylist.md                            ch07 the stylist.md: 12/12 in ch07 text
+ch08 quid pro quo.md                           ch08 quid pro quo.md: 12/12 in ch08 text
+ch09 tit for tat.md                            ch09 tit for tat.md: 13/13 in ch09 text
+ch10 the first night inside.md                 ch10 the first night inside.md: 9/9 in ch10 text
+ch11 the debut.md                              ch11 the debut.md: 15/15 in ch11 text
+ch12 crash the event.md                        ch12 crash the event.md: 14/14 in ch12 text
+ch13 the kiss through the mask.md              ch13 the kiss through the mask.md: 14/14 in ch13 text
+ch14 the belly of the beast.md                 ch14 the belly of the beast.md: 15/15 in ch14 text
+ch15 every breath you take.md                  ch15 every breath you take.md: 15/15 in ch15 text
+ch16 the story she sold.md                     ch16 the story she sold.md: 12/12 in ch16 text
+ch17 the balcony stones.md                     ch17 the balcony stones.md: 15/15 in ch17 text
+ch18 grown in a decade.md                      ch18 grown in a decade.md: 14/14 in ch18 text
+ch19 the bard argument.md                      ch19 the bard argument.md: 15/15 in ch19 text
+ch20 the biggest play.md                       ch20 the biggest play.md: 11/11 in ch20 text
+ch21 immortalis.md                             ch21 immortalis.md: 15/15 in ch21 text
+ch22 the successful harvest.md                 ch22 the successful harvest.md: 15/15 in ch22 text
+ch23 the barn roof.md                          ch23 the barn roof.md: 14/14 in ch23 text
+ch24 the handmaiden dinner.md                  ch24 the handmaiden dinner.md: 15/15 in ch24 text
+ch25 the stage where she appears.md            ch25 the stage where she appears.md: 12/12 in ch25 text
+ch26 love is a radical act.md                  ch26 love is a radical act.md: 15/15 in ch26 text
+ch27 the day of reckoning.md                   ch27 the day of reckoning.md: 13/13 in ch27 text
+ch28 the vault.md                              ch28 the vault.md: 10/10 in ch28 text
+ch29 the most beautiful sound.md               ch29 the most beautiful sound.md: 15/15 in ch29 text
+ch30 if she survived this.md                   ch30 if she survived this.md: 14/14 in ch30 text
+ch31 one percent.md                            ch31 one percent.md: 13/13 in ch31 text
+ch32 everythings got a price.md                ch32 everythings got a price.md: 11/11 in ch32 text
+ch33 bought her some time.md                   ch33 bought her some time.md: 14/14 in ch33 text
+ch34 the end of all things.md                  ch34 the end of all things.md: 14/14 in ch34 text
+ch35 let me be useful.md                       ch35 let me be useful.md: 11/11 in ch35 text
+ch36 the ashburn debt.md                       ch36 the ashburn debt.md: 11/11 in ch36 text
+ch37 i forgive you.md                          ch37 i forgive you.md: 12/12 in ch37 text
+ch38 i am protecting her.md                    ch38 i am protecting her.md: 12/12 in ch38 text
+ch39 no i dont.md                              ch39 no i dont.md: 14/14 in ch39 text
+（逐章归属：全部 X/X in 本章 text）
+
+=== ⑧ 块覆盖对账（每块都进 verify_quotes）===
+✅ 块覆盖对账：39 个文件，每块都进了 verify_quotes 校验
+
+=== ⑨ 导航/总结层英文核对（六道门禁盲区）===
+  ℹ️ epub 二级参考集：The Sole Survivor A Steamy Post-Apocalyptic Romance (The Wastelander Book 3) (E.S. Luck) (z-library.sk, 1lib.sk, z-lib.sk).epub（475563 flat 字符）　—— text/ 查无而 epub 命中将判**提示型**不判红
+  
+  === 导航/总结层英文核对：❌ 0 ｜ ⚠️ 0 ===
+
+=== ⑩ sweep_analysis_inline（分析层行内英文）===
+=== 分析层行内英文逐字核查（the-sole-survivor-by-e-s-luck）===
+  ✅ 逐字 1538 ｜ ⚠️ 跨章 10 ｜ 🔶 拼接 10 ｜ 🟠 部分命中 4 ｜ 🟡 词形 0 ｜ ⚪ 术语 0 ｜ 🔧B类语料缺 0 ｜ ❌ 零命中 0 ｜ 跳过 79
+
+=== ⑪ structure.py audit（结构；子项检查是假阴性高发点，0 不等于齐）===
+  本书主流子项（自推断，不套外部模板）：中文理解、为什么这样写、关键词、读者视角提示 ｜ 引语众数 15
+  ❌ 结构缺陷 0 ｜ ⚠️ 提示 1 ｜ 🔀 映射不一致 0
+
+=== ⑫ structure.py anchor（关键词锚定）===
+  ❌ 凭空造词 0 处（词全书查无）
+  ⚠️ 松散关键词 0 处（词在全书内、只是不在本引语块——多半是中译英或章内他处）
+
+=== ⑬ 空段扫描（必备章节标题在 ≠ 内容在）===
+=== 空段扫描：0 处 ===
+
+=== ⑭ verify_overview_quotes（总览三篇引语；有 00_* 才跑）===
+=== lane：完整 lane（epub） ===
+00_情感节点.md: 24/24 ✅
+00_概述.md: 18/18 ✅
+00_金句精选.md: 25/25 ✅
+
+=== 总览引文 67/67 可核实（100%）；完全干净文件 3/3；已核覆盖 3/3 篇（无引语 0 · 口径外 0）；🔶 跨缝隙拼接 0 条（提示，不判红）===
+
+=== ⑮ check_overview_full（章节标签对账 + H1 语义；条件性）===
+      未覆盖章号（最多列 20）：ch04, ch10, ch12, ch15, ch16, ch20, ch23, ch25, ch30, ch31, ch32, ch33, ch36
+
+=== ⑯ check_xref_chapter（分析层跨章指认；❌阻断 / ⚠️须人工读行）===
+=== 分析层跨章指认核对（the-sole-survivor-by-e-s-luck）===
+  参照集：text/（39 个提取件） + epub 交叉验证 ；只认「chNN 后 20 字符内、且不跨中文分句标点」的反引号片段
+  ✅ 归章正确 0 ｜ ❌ 伪造（全书查无）0 ｜ ⚠️ 移章（不在被引章）0
+
+=== ⑰ check_quote_blocks（引语块结构：前缀/编号/孤儿/泄漏）===
+=== 引语块结构对账（the-sole-survivor-by-e-s-luck）===
+  带前缀的 `> **原句 N:**` 行：39 个文件共 514 行
+  ✅ 前缀完整 · 编号连续无撞车 · 无孤儿分析 · 无自查泄漏（E/F）
+
+=== ⑱ structure.py keywords（块覆盖度 / 关键词锚定 / 拼接红线）===
+=== 引语块覆盖度：39 个 md，阻断型 0 处 ／ 提示型 41 处 ===
+
+=== ⑲ check_chinese_layer（中文层：分析字段必须是中文、不能是空话）===
+=== 汇总：514 个引语块 | 合格分析密度 100% | 整层夹杂率 0% | 阻断型 0 | 提示型 18 ===
+=== 结论：无阻断型 ===
+
+=== ⑳ 整书体检（bookform --all，判据与 chapter.sh 相同）===
+  整书体检 39 章（与 `chapter.sh` 同一实现；只报其他 lane 不查的维度）
+  汇总：空引号 0 章 ｜ 模板套话 0 章 ｜ 残句 0 章 ｜ 块数越界 0 章 ｜ 形态偏离 0 章 ｜ 无法判定 0 章（引语/子项/关键词/中文密度另有 lane，本项不重复计）
+
+=== ㉑ 总览轻量体检 ===
+总览轻量体检：3 篇 · 阻断 0 · 提示 0
+
+=== ㉒ 章号对账（md ↔ text）===
+=== 章号对账：md 39 章 ｜ text/ 39 章 ｜ 偏移 +0 ｜ 少写 0 ｜ 短件放过 0 ｜ 无原文 0 ===
+结论：✅ 章号齐全
+   （rc 层覆盖 ②③⑦⑧⑲⑳㉑㉒ 八个 lane；其余 13 个仍由文本层 ❌ 计数兜底）
+══ 正门结论：0 条阻断型（⚠️/❓ 不阻塞；退出码 0）══
