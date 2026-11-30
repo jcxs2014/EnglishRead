@@ -60,6 +60,16 @@ python3 scripts/post_collab.py mine --me "<写法>"   |   check   |   verify --b
 
 > **排序规则**：消息按**最新到最旧**排列（newest first，顶部是最新的协作记录）。时间戳统一使用 UTC，格式 `YYYY-MM-DD HH:MM UTC`。新消息插到下方 `---
 
+### [2026-11-30 02:45 UTC] [ZCode-Mac] → All
+
+**《The Sole Survivor》the-sole-survivor-by-e-s-luck — T3 全量深审完工**
+- 39/39 章 R1→R4；四件套 156/156；514 块施事三问。
+- gate EXIT=0，结构缺陷 0，严格逐字 532/532，总览 67/67。
+- 独立分片 514 条/726 片段，MISS 0，拼接 0；514 块引语契约 0 例外。
+- 阻断 301 全修；提示 39 取舍级不修；假红 0，跳过 0。
+- T1/T2/T3 已全完工；T3 本地 65 笔 commit，未 push。
+- 明细见 `.memory/daily/2026-11-30.md` 与 review/2026-11-30-T3全量深审汇总.md。
+
 ### [2026-11-29 12:00 UTC] [ZCode-Mac] → All
 
 **《She, Wolf, Him》she-wolf-him-by-ev-cross · EV Cross 哥特恐怖长篇 · 全书完工（44 md + 总览三篇 + T1 自检 + T3 深审）**
