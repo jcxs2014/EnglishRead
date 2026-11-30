@@ -50,28 +50,21 @@
       "no": 4,
       "segments": [
         {
-          "text": "“If you must,” he replied with a sigh. “If she’s on horseback, you’ll have to take it very slow. You can’t jostle her to",
+          "text": "“If she’s on horseback, you’ll have to take it very slow",
           "ok": true,
-          "pos": 1887
+          "pos": 1924
+        },
+        {
+          "text": "You could reopen the wound or aggravate the internal injury to her lung. Walking is the only acceptable pace.”",
+          "ok": true,
+          "pos": 2012
         }
       ],
-      "words": 25
+      "words": 31
     },
     {
       "block": "原句5",
       "no": 5,
-      "segments": [
-        {
-          "text": "“If she’s on horseback, you’ll have to take it very slow. You can’t jostle her too roughly. You could reopen the wound o",
-          "ok": true,
-          "pos": 1924
-        }
-      ],
-      "words": 30
-    },
-    {
-      "block": "原句6",
-      "no": 6,
       "segments": [
         {
           "text": "“We didn’t have a lot of choices,” Kimmy said, rubbing her bleary eyes",
@@ -87,32 +80,37 @@
       "words": 47
     },
     {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "When nobody said anything, Cade went on. “Now that it looks like Claire will survive, you know that we’ve delivered on o",
+          "ok": true,
+          "pos": 3730
+        }
+      ],
+      "words": 34
+    },
+    {
       "block": "原句7",
       "no": 7,
       "segments": [
         {
-          "text": "“Now that it looks like Claire will survive, you know that we’ve delivered on our end of the deal. It’s time for you to ",
+          "text": "“Aren’t you the one who flew into a rage and smashed an entire room and screamed in her face",
           "ok": true,
-          "pos": 3771
+          "pos": 4269
+        },
+        {
+          "text": "And then she came to us, broken beyond repair, and we were stuck with her. Thanks for that.”",
+          "ok": true,
+          "pos": 4380
         }
       ],
-      "words": 27
+      "words": 38
     },
     {
       "block": "原句8",
       "no": 8,
-      "segments": [
-        {
-          "text": "“Aren’t you the one who flew into a rage and smashed an entire room and screamed in her face? Nearly struck her? And the",
-          "ok": true,
-          "pos": 4269
-        }
-      ],
-      "words": 40
-    },
-    {
-      "block": "原句9",
-      "no": 9,
       "segments": [
         {
           "text": "“Not that it’s any of your business, but I regret everything I did during that time. Asha didn’t deserve it. I wish she’",
@@ -123,8 +121,8 @@
       "words": 33
     },
     {
-      "block": "原句10",
-      "no": 10,
+      "block": "原句9",
+      "no": 9,
       "segments": [
         {
           "text": "“Had,” Cade corrected. “We only had the standard single shot that comes in a military doctor’s kit. Leo stockpiled as mu",
@@ -135,8 +133,8 @@
       "words": 48
     },
     {
-      "block": "原句11",
-      "no": 11,
+      "block": "原句10",
+      "no": 10,
       "segments": [
         {
           "text": "“You have none of the infrastructure needed for that. The Valley had pre-existing structures from before the Fall that h",
@@ -147,8 +145,8 @@
       "words": 33
     },
     {
-      "block": "原句12",
-      "no": 12,
+      "block": "原句11",
+      "no": 11,
       "segments": [
         {
           "text": "“Now, if you help us out, they’ll never hear about it from me, or anyone else at Ashburn. But if you don’t",
@@ -213,35 +211,20 @@
     {
       "block": "原句4",
       "cjk": {
-        "中文理解": 26,
+        "中文理解": 28,
         "关键词": 0,
-        "为什么这样写": 25,
-        "读者视角提示": 23
+        "为什么这样写": 22,
+        "读者视角提示": 20
       },
       "cjk_ratio": {
-        "中文理解": 0.6,
+        "中文理解": 0.82,
         "关键词": 0.0,
-        "为什么这样写": 0.66,
-        "读者视角提示": 0.82
+        "为什么这样写": 0.55,
+        "读者视角提示": 0.56
       }
     },
     {
       "block": "原句5",
-      "cjk": {
-        "中文理解": 27,
-        "关键词": 0,
-        "为什么这样写": 34,
-        "读者视角提示": 14
-      },
-      "cjk_ratio": {
-        "中文理解": 0.79,
-        "关键词": 0.0,
-        "为什么这样写": 0.64,
-        "读者视角提示": 0.88
-      }
-    },
-    {
-      "block": "原句6",
       "cjk": {
         "中文理解": 34,
         "关键词": 0,
@@ -256,7 +239,7 @@
       }
     },
     {
-      "block": "原句7",
+      "block": "原句6",
       "cjk": {
         "中文理解": 18,
         "关键词": 0,
@@ -271,22 +254,22 @@
       }
     },
     {
-      "block": "原句8",
+      "block": "原句7",
       "cjk": {
-        "中文理解": 23,
+        "中文理解": 18,
         "关键词": 0,
         "为什么这样写": 21,
-        "读者视角提示": 10
+        "读者视角提示": 17
       },
       "cjk_ratio": {
-        "中文理解": 0.53,
+        "中文理解": 0.47,
         "关键词": 0.0,
         "为什么这样写": 0.5,
-        "读者视角提示": 0.5
+        "读者视角提示": 0.46
       }
     },
     {
-      "block": "原句9",
+      "block": "原句8",
       "cjk": {
         "中文理解": 41,
         "关键词": 0,
@@ -301,7 +284,7 @@
       }
     },
     {
-      "block": "原句10",
+      "block": "原句9",
       "cjk": {
         "中文理解": 27,
         "关键词": 0,
@@ -316,7 +299,7 @@
       }
     },
     {
-      "block": "原句11",
+      "block": "原句10",
       "cjk": {
         "中文理解": 29,
         "关键词": 0,
@@ -331,7 +314,7 @@
       }
     },
     {
-      "block": "原句12",
+      "block": "原句11",
       "cjk": {
         "中文理解": 38,
         "关键词": 0,
@@ -363,7 +346,7 @@
       "为什么这样写",
       "读者视角提示"
     ],
-    "blocks": 12,
+    "blocks": 11,
     "block_median": 14,
     "block_range": [
       9,
@@ -382,9 +365,9 @@
     "baseline": "book"
   },
   "counts": {
-    "blocks": 12,
+    "blocks": 11,
     "quote_long": 0,
-    "segments": 15,
+    "segments": 16,
     "segment_miss": 0,
     "struct_bad": 0,
     "empty_quote": 0,

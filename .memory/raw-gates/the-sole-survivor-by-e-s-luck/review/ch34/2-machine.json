@@ -45,12 +45,12 @@
       "no": 4,
       "segments": [
         {
-          "text": "“And I told them,” I said, a lump forming in my throat. “They knew what happened to you, in the end. I did what you woul",
+          "text": "He smelled like I remembered: like old books, and watercolours, and clean, pressed clothes. I shut my eyes, inhaling the",
           "ok": true,
-          "pos": 1446
+          "pos": 1108
         }
       ],
-      "words": 27
+      "words": 34
     },
     {
       "block": "原句5",
@@ -120,9 +120,14 @@
           "text": "“My love for you has never waned, Claire-bear,” he murmured, and he bent to brush his lips against my cheek. “Not in fif",
           "ok": true,
           "pos": 4987
+        },
+        {
+          "text": "Be brave, my girl—you have many more memories to make, and stories to tell.”",
+          "ok": true,
+          "pos": 5159
         }
       ],
-      "words": 46
+      "words": 41
     },
     {
       "block": "原句11",
@@ -141,12 +146,17 @@
       "no": 12,
       "segments": [
         {
-          "text": "“Please stay with me, sweetheart,” he said, and my heart ached when he broke down into sobs. “Maybe someone better than ",
+          "text": "“Please stay with me, sweetheart,” he said, and my heart ached when he broke down into sobs",
           "ok": true,
           "pos": 6089
+        },
+        {
+          "text": "“Fuck that shit. I love you too much to ever let you go.”",
+          "ok": true,
+          "pos": 6244
         }
       ],
-      "words": 43
+      "words": 31
     },
     {
       "block": "原句13",
@@ -227,16 +237,16 @@
     {
       "block": "原句4",
       "cjk": {
-        "中文理解": 29,
+        "中文理解": 31,
         "关键词": 0,
-        "为什么这样写": 36,
-        "读者视角提示": 17
+        "为什么这样写": 23,
+        "读者视角提示": 32
       },
       "cjk_ratio": {
-        "中文理解": 0.67,
+        "中文理解": 0.76,
         "关键词": 0.0,
-        "为什么这样写": 0.8,
-        "读者视角提示": 0.85
+        "为什么这样写": 0.61,
+        "读者视角提示": 0.94
       }
     },
     {
@@ -408,7 +418,7 @@
     "blocks": 14,
     "block_median": 14,
     "block_range": [
-      8,
+      9,
       15
     ],
     "profile": "novels",
@@ -426,7 +436,7 @@
   "counts": {
     "blocks": 14,
     "quote_long": 0,
-    "segments": 15,
+    "segments": 17,
     "segment_miss": 0,
     "struct_bad": 0,
     "empty_quote": 0,

@@ -25,14 +25,14 @@
 ## 断定
 | 断言 | 证据（text:行 + 原文逐字） | 结论 | 档位 |
 |---|---|---|---|
-| F2/F3 父亲现身与真相未入块 | text/ch34_34_claire.txt:29 “Although I hadn’t seen my father in fifteen years” / :47 “And I told them” | 补 B2；F3 短源段列提示 | 阻断 |
-| F4/F6 遗弃控诉与吻别未入块 | text/ch34_34_claire.txt:65 “fell on your sword and left us” / :110 “My love for you has never waned” | 补 B5/B10 | 阻断 |
-| F7/F8 哭求与酒壶未入块 | text/ch34_34_claire.txt:139 “broke down into sobs” / :190 “I’ll be back in a half hour” | 补 B12/B14 | 阻断 |
-| B4 中文/why 含块外 so much more | text/ch34_34_claire.txt:86 “and so much more.” | 扩为同段后三句 | 阻断 |
-| B8 中文/why 含块外 made love/I promise | text/ch34_34_claire.txt:151 “So many times we haven’t made love yet.” | 改取同段后三句 | 阻断 |
-| B2 why 含块外 Jim J | text/ch34_34_claire.txt:35 “the power to wake the dead remains a mystery” | 改为一般永生追求者 | 阻断 |
-| B6 why 自造 sadness 词形 | text/ch34_34_claire.txt:98 “with a sad smile” | 改为中文悲伤 | 阻断 |
-| B7 why 含块外 Possibly | text/ch34_34_claire.txt:116 “Possibly,” came his answer | 改为最不确定的答复 | 阻断 |
+| F2/F3 父亲现身与真相未入块 | text/ch34_34_claire.txt:29 “Although I hadn’t seen my father in fifteen years” / :47 “And I told them”；原文：“A tall figure with flaming red hair approached. He stood by my side, dressed in his officer uniform, and stared out over the water with me. Although I hadn’t seen my father in fifteen years, I would’ve recognized him anywhere. Somehow, I wasn’t surprised to see him. I’d been expecting it.” | 补 B2；F3 短源段列提示 | 阻断 |
+| F4/F6 遗弃控诉与吻别未入块 | text/ch34_34_claire.txt:65 “fell on your sword and left us” / :110 “My love for you has never waned”；原文：““Because you were too damn noble for your own good,” I burst out. “Except for when it came to me, and Holly, and leaving us alone with our mother. You knew what she was like, and you still went ahead with your plan and fell on your sword and left us. Left me. I needed you.”” | 补 B5/B10 | 阻断 |
+| F7/F8 哭求与酒壶未入块 | text/ch34_34_claire.txt:139 “broke down into sobs” / :190 “I’ll be back in a half hour”；原文：““Please stay with me, sweetheart,” he said, and my heart ached when he broke down into sobs. “Maybe someone better than me could tell you it’s okay to let go. Fuck that shit. I love you too much to ever let you go.”” | 补 B12/B14 | 阻断 |
+| B4 中文/why 含块外 so much more | text/ch34_34_claire.txt:86 “and so much more.”；原文：““I never got to see you like this,” he said softly. “Maybe I was wrong before. I do have one regret: that I never watched you grow into the wonderful woman you’ve become. That I never saw you achieve everything I knew you could, and that I never got to tell you that you are everything I dreamt you could be, and so much more.”” | 扩为同段后三句 | 阻断 |
+| B8 中文/why 含块外 made love/I promise | text/ch34_34_claire.txt:151 “So many times we haven’t made love yet.”；原文：““There are so many spring days you haven’t seen yet,” he continued, soft and broken. “So many mornings we haven’t spent together on the back porch at Summerhurst. So many walks in the woods we haven’t taken. So many times we haven’t made love yet. If you stay with me…I promise, I’ll make you happier than you’ve ever been.”” | 改取同段后三句 | 阻断 |
+| B2 why 含块外 Jim J | text/ch34_34_claire.txt:35 “the power to wake the dead remains a mystery”；原文：““I’m afraid so,” he replied with a good-natured chuckle. “They may have unlocked a way to live forever, but the power to wake the dead remains a mystery, even to our greatest minds.”” | 改为一般永生追求者 | 阻断 |
+| B6 why 自造 sadness 词形 | text/ch34_34_claire.txt:98 “with a sad smile”；原文：“He paused, and I heard my pulse in my ears—but somehow, I knew it was his, too. It was a song that had been written at the beginning of the world, at the beginning of life. I listened to his voice and mine, singing together the way we had when I was a girl. It went on and on, and I was so whole, so peaceful. Like I was finished, complete. Like I could stay here, forever, and never want for anything.” | 改为中文悲伤 | 阻断 |
+| B7 why 含块外 Possibly | text/ch34_34_claire.txt:116 “Possibly,” came his answer；原文：““Possibly,” came his answer, his voice a mere echo. “At the end of all things.”” | 改为最不确定的答复 | 阻断 |
 | F3 真相段三句 27 词、骄傲段两句 21 词 | text/ch34_34_claire.txt:47 “I did what you would’ve wanted.” / :53 “How proud I am of you.” | 不硬凑；B4 提示保留 | 提示 |
 
 ## 已核实为正确
