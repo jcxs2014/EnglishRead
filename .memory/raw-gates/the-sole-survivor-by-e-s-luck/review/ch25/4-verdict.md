@@ -28,7 +28,7 @@
 | B11 关键词 This is where we leave you 不在引语 | text/ch25_25_john.txt:170 “This is where we leave you,” Hector said.；原文：““This is where we leave you,” Hector said. “We’ll stand at the elevator to stop anyone coming up. But there are no guarantees. When we leave, barricade the door. Do not come out for anything until you hear my signal.”” | 扩入 Hector 指令并标跨段省略 | 阻断 |
 | B5 原引语末缺右引号 | text/ch25_25_john.txt:74 后文 “She’s your girlfriend, Kim.”；原文：“Kimmy had been spending most of her free time in Ayanna’s office, often with the door shut. They were awfully cozy anytime I saw them together, to the point that I started to avoid them because it made me miss Claire more.” | 补齐右引号 | 阻断 |
 
-| B3 “等待补给”被结构器误判为“待补”占位 | text/ch25_25_john.txt:29 “they’re planning another attack later this month and are waiting on supplies.”；/usr/bin/grep -n -F 待补 命中“等待补给” | 改为“等候补给”，事实不变 | 阻断 |
+| B3 “等待补给”被结构器误判为“待补”占位 | text/ch25_25_john.txt:29 原文：“they’re planning another attack later this month and are waiting on supplies.”；/usr/bin/grep -n -F 待补 命中“等待补给” | 改为“等候补给”，事实不变 | 阻断 |
 
 ## 已核实为正确
 - 四天：`it’d been four without a word` 原文“text/ch25_25_john.txt:35”。
