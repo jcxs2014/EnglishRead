@@ -1,0 +1,44 @@
+=== 素读清单：solais-by-c-s-autumn ch20（text 9373 字符）===
+  ✅ [    27:    75] 开篇：Caspian 满手满脸是泥，正紧抓着 Sterling、浑身颤抖  ←「There’s mud on my hands, in …」
+  ✅ [   197:   314] 他意识到自己正紧抓 Sterling、身体在他怀里颤抖、鼻尖贴着他颈侧的暖肤  ←「I’m aware that I’m clinging …」
+  ✅ [  1033:  1049] 热水器坏了，淋浴只有冷水  ←「Boiler’s broken.…」
+  ✅ [  1289:  1366] 泥在身上越久，恐慌在胸中积聚、身体不适越重  ←「Panic builds in my chest and…」
+  ✅ [  2723:  2799] Caspian 拒绝独处，脱掉裤子、请 Sterling 留下  ←「“No.” I pull off my trousers…」
+  ✅ [  3173:  3226] 他意识到这完全不同——这是 Sterling，他无可救药爱上的人  ←「This is Sterling. The man I’…」
+  ✅ [  3945:  3992] 从未有人给他洗过背  ←「I don’t think anyone has was…」
+  ✅ [  4654:  4729] 两人指尖相触时他感到胸口的双重跳动，仿佛体内有两颗心脏  ←「that double thud in my chest…」
+  ✅ [  5162:  5253] 他自述状态：疲惫、欲望、恐惧，情绪混乱无力应对  ←「I’m tired. Horny. Scared. A …」
+  ✅ [  7662:  7776] 尽管关系尚新、仍在互相了解，他全心全意相信 Sterling 不会伤害他  ←「Although this thing between …」
+  ✅ [  9152:  9252] Sterling 给出第一个选择：送他上床、开电视、陪到入睡  ←「Okay. First choice is I’ll t…」
+  ✅ [  9300:  9371] 第二个选择：触碰他想要被触碰的地方，然后送他上床  ←「I touch you where you want t…」
+
+已写入 .memory/raw-gates/solais-by-c-s-autumn/production/ch20-suread.json
+,
+   "end": 4729
+  },
+  {
+   "fact": "他自述状态：疲惫、欲望、恐惧，情绪混乱无力应对",
+   "anchor": "I’m tired. Horny. Scared. A mess of emotions I don’t have the strength to manage right now.",
+   "start": 5162,
+   "end": 5253
+  },
+  {
+   "fact": "尽管关系尚新、仍在互相了解，他全心全意相信 Sterling 不会伤害他",
+   "anchor": "Although this thing between us is new and we’re still learning about each other, I believe that with all my heart.",
+   "start": 7662,
+   "end": 7776
+  },
+  {
+   "fact": "Sterling 给出第一个选择：送他上床、开电视、陪到入睡",
+   "anchor": "Okay. First choice is I’ll tuck you up in bed, put on the TV and sit with you until you fall asleep.",
+   "start": 9152,
+   "end": 9252
+  },
+  {
+   "fact": "第二个选择：触碰他想要被触碰的地方，然后送他上床",
+   "anchor": "I touch you where you want to be touched, and then I tuck you into bed.",
+   "start": 9300,
+   "end": 9371
+  }
+ ]
+}
