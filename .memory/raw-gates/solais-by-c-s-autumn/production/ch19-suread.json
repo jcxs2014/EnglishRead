@@ -1,0 +1,35 @@
+=== 素读清单：solais-by-c-s-autumn ch19（text 13601 字符）===
+  ✅ [    28:    85] 开篇定调：触碰过 Caspian 的男人必须死——他伤害了 Sterling 的人类  ←「The man who touched Caspian …」
+  ✅ [  1899:  2028] 开发商脖颈挂着蓝沙项链，Sterling 不知其来历与用意  ←「I know he has some of that b…」
+  ✅ [  2721:  2805] 男人走到车旁取钥匙时，Sterling 出手袭击  ←「When he reaches his car, he …」
+  ✅ [  4154:  4232] 男人供认受雇来恐吓、威胁 Caspian、破坏其住处、逼其卖地  ←「He paid me to scare Caspian.…」
+  ✅ [  4794:  4901] 男人说受雇者不止他一个、酬劳丰厚，且不会停手  ←「“It’s not just me. He pays w…」
+  ✅ [  7100:  7194] 金色小山羊怕 Sterling，而它的姐妹失踪了  ←「She’s afraid of me, unlike h…」
+  ✅ [  9672:  9762] 林中现出一个人形轮廓、长着凶厉红眼睛的怪物  ←「I see it, my eyes glowing, n…」
+  ✅ [ 12375: 12447] Sterling 仰头长嚎，把 Caspian 逼得朝归家方向狂奔  ←「Lifting my chin, I howl, a t…」
+
+已写入 .memory/raw-gates/solais-by-c-s-autumn/production/ch19-suread.json
+ll.” The man’s words are slurred, blood pooling in his mouth. “He won’t stop.”",
+   "start": 4794,
+   "end": 4901
+  },
+  {
+   "fact": "金色小山羊怕 Sterling，而它的姐妹失踪了",
+   "anchor": "She’s afraid of me, unlike her sister, who I note, looking around the small space, is missing.",
+   "start": 7100,
+   "end": 7194
+  },
+  {
+   "fact": "林中现出一个人形轮廓、长着凶厉红眼睛的怪物",
+   "anchor": "I see it, my eyes glowing, narrowing in on the silhouette of a human with fierce red eyes.",
+   "start": 9672,
+   "end": 9762
+  },
+  {
+   "fact": "Sterling 仰头长嚎，把 Caspian 逼得朝归家方向狂奔",
+   "anchor": "Lifting my chin, I howl, a terrifying noise that has him racing forward.",
+   "start": 12375,
+   "end": 12447
+  }
+ ]
+}
