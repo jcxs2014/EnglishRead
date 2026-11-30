@@ -25,13 +25,13 @@
 ## 断定
 | 断言 | 证据（text:行 + 原文逐字） | 结论 | 档位 |
 |---|---|---|---|
-| F1/F2/F4 关键节点未入块 | text/ch31_31_john.txt:17 “At dawn, despite my injured shoulder” / :89 “It was August” / :224 “They tracked her and kidnapped her” | 补 B1/B4/B8 | 阻断 |
-| B2 中文含块外 shivered/properly | text/ch31_31_john.txt:38 “Still, she shivered every now and then against me” | 改取八月气温三句，收窄分析 | 阻断 |
-| B3 why 含块外 She had a point | text/ch31_31_john.txt:62 后文 “She had a point.” | 改析淋湿受冻与病情 | 阻断 |
-| B6 误写 Asha 下一章登场 | text/ch31_31_john.txt:166 “A woman with black hair and smooth, perfect brown skin emerged from the brush. Asha.” | 改为本章登场 | 阻断 |
-| B7 中文/why 含块外 Because of you | text/ch31_31_john.txt:230 末句 “Because of you.” | 引语止于数日死亡，删块外指认 | 阻断 |
-| B8 原引语跨自然段拼接 | text/ch31_31_john.txt:266/269/272 “Still, we had zero reason to trust Asha” | 改取 Asha 提案三句并标省略 | 阻断 |
-| 新增 F4/F7 块曾不足 30 词 | text/ch31_31_john.txt:224 “They heard your radio calls” / :290 “We’ll be back with Leo” | F4 补首句；F7 改取离开与疲惫三句 | 阻断 |
+| F1/F2/F4 关键节点未入块 | text/ch31_31_john.txt:17 “At dawn, despite my injured shoulder” / :89 “It was August” / :224 “They tracked her and kidnapped her”；原文：“At dawn, despite my injured shoulder, I carried Claire through the tunnel and out of the compound. Ayanna must’ve told Hamilton we were leaving, because he met us at the tunnel to say goodbye to Claire.” | 补 B1/B4/B8 | 阻断 |
+| B2 中文含块外 shivered/properly | text/ch31_31_john.txt:38 “Still, she shivered every now and then against me”；原文：“It was midsummer now, and the day was overcast. The air was hot and humid. Claire was wearing a clean Delta soldier’s uniform—the only clothes available—and shouldn’t have been cold. Still, she shivered every now and then against me, and I hated that she was here, out in the open, in the middle of fucking nowhere instead of at home, where we could take care of her properly.” | 改取八月气温三句，收窄分析 | 阻断 |
+| B3 why 含块外 She had a point | text/ch31_31_john.txt:62 后文 “She had a point.”；原文：““We can’t,” I replied, frustrated. “We’ve barely moved today. At this rate, it’ll take us over a week to get home.”” | 改析淋湿受冻与病情 | 阻断 |
+| B6 误写 Asha 下一章登场 | text/ch31_31_john.txt:166 “A woman with black hair and smooth, perfect brown skin emerged from the brush. Asha.”；原文：“text/ch31_31_john.txt:137 The second he pointed the rifle in Claire’s direction, I leapt in between, keeping my hands up and out, shielding her. The guy shot me a surprised look, but his mouth hardened into a thin line.” | 改为本章登场 | 阻断 |
+| B7 中文/why 含块外 Because of you | text/ch31_31_john.txt:230 末句 “Because of you.”；原文：““She’s now suffering from broken ribs and a punctured lung,” Kimmy continued, “and I can’t operate out here. The infection’s already setting in. She could very well die over the next few days. Because of you.”” | 引语止于数日死亡，删块外指认 | 阻断 |
+| B8 原引语跨自然段拼接 | text/ch31_31_john.txt:266/269/272 “Still, we had zero reason to trust Asha”；原文：“Kimmy hesitated, and I hated that I did, too. If they had compound medicine, that was better than anything we could give Claire. We had homemade antibiotics at the clinic, and they worked fine for most things, but…Claire was in bad shape. And at the pace we had to travel, we may not even make it in time for them to be of any use.” | 改取 Asha 提案三句并标省略 | 阻断 |
+| 新增 F4/F7 块曾不足 30 词 | text/ch31_31_john.txt:224 “They heard your radio calls” / :290 “We’ll be back with Leo”；原文：““Your friends at the Delta came back,” Kimmy said coldly, arms folded over her chest. “They heard your radio calls, and it turns out they were as interested in Claire as the Order is. They tracked her and kidnapped her while she and John were on their honeymoon. Because of you.”” | F4 补首句；F7 改取离开与疲惫三句 | 阻断 |
 | F3 源段四句且任何三句不足 30 词 | text/ch31_31_john.txt:161 “She might have pneumonia.” | 导航保留，不硬凑 | 提示 |
 | F7 尽快返回承诺未单列入块 | text/ch31_31_john.txt:290 “We’ll be back with Leo as soon as we can.” | B11 读者提示保留 | 提示 |
 

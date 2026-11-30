@@ -24,12 +24,12 @@
 ## 断定
 | 断言 | 证据（text:行 + 原文逐字） | 结论 | 档位 |
 |---|---|---|---|
-| F1/F3/F4/F6 关键节点未入块 | text/ch32_32_john.txt:17 “the only mother either of us had ever known” / :53 “We wait till tomorrow morning” / :98 “103.8” / :218 “this was the guy that Asha had supposedly been all broken up over” | 补 B1/B3/B5/B9 | 阻断 |
-| B3 原中文含块外 fever/half hour | text/ch32_32_john.txt:47 “I’ve been refreshing the cloth every half hour” | 源段仅 28 词，删除短块并列提示 | 阻断 |
-| B5 引语是无菌环境，中文却写胸管问答 | text/ch32_32_john.txt:122 “We need a sterile environment” / :125 “Have you done it before?” | 改取同段无菌环境三句 | 阻断 |
-| B6 原引语跨自然段拼接 | text/ch32_32_john.txt:137/140 “Let Kimmy look over everything” | 改取青霉素准备三句；验药列提示 | 阻断 |
-| B9 原引语拼接且中文含块外 Everything’s got a price | text/ch32_32_john.txt:236 “Everything’s got a price, Wastelander.” | 改取 Cade 旧情三句 | 阻断 |
-| B10 原引语跨自然段拼接 | text/ch32_32_john.txt:245/248 “Just help her. Please.” | 改取乞求与放行两句 | 阻断 |
+| F1/F3/F4/F6 关键节点未入块 | text/ch32_32_john.txt:17 “the only mother either of us had ever known” / :53 “We wait till tomorrow morning” / :98 “103.8” / :218 “this was the guy that Asha had supposedly been all broken up over”；原文：“When Granny died, I thought I understood what my grandfather was going through. I thought we all shared in the same grief. After all, she was the woman who’d raised me and Kimmy, the only mother either of us had ever known. Her death was a gut punch to our family and to the community who’d loved her.” | 补 B1/B3/B5/B9 | 阻断 |
+| B3 原中文含块外 fever/half hour | text/ch32_32_john.txt:47 “I’ve been refreshing the cloth every half hour”；原文：““The fever’s worse,” Kimmy said, sounding hoarse. “I’ve been refreshing the cloth every half hour, but it’s not doing much at this point. The infection is taking hold.”” | 源段仅 28 词，删除短块并列提示 | 阻断 |
+| B5 引语是无菌环境，中文却写胸管问答 | text/ch32_32_john.txt:122 “We need a sterile environment” / :125 “Have you done it before?”；原文：““Well, we can’t perform surgery out here, can we?” Leo said with a touch of impatience. “We need a sterile environment, and she’ll be hooked up to drainage for a while. I’ve prepped the infirmary back at Ashburn, so it’ll be ready when we get back.”” | 改取同段无菌环境三句 | 阻断 |
+| B6 原引语跨自然段拼接 | text/ch32_32_john.txt:137/140 “Let Kimmy look over everything”；原文：““I understand fine,” I shot back. “This is my wife, and I met you five seconds ago. Let Kimmy look over everything before you give Claire anything.”” | 改取青霉素准备三句；验药列提示 | 阻断 |
+| B9 原引语拼接且中文含块外 Everything’s got a price | text/ch32_32_john.txt:236 “Everything’s got a price, Wastelander.”；原文：“Cade nodded. “Everything’s got a price, Wastelander. This can’t be news to you.”” | 改取 Cade 旧情三句 | 阻断 |
+| B10 原引语跨自然段拼接 | text/ch32_32_john.txt:245/248 “Just help her. Please.”；原文：““Fine,” I shot back. “We’ll help you with whatever you want. Kimmy, too. Just help her. Please.”” | 改取乞求与放行两句 | 阻断 |
 | F2/F5 源段分别仅 28/27 词 | text/ch32_32_john.txt:47 “The infection is taking hold.” / :137 “Let Kimmy look over everything” | 不硬凑，导航与提示保留 | 提示 |
 | F7 whatever 承诺源段三句仅 25 词 | text/ch32_32_john.txt:245 “We’ll help you with whatever you want.” | B11 提示与导航保留 | 提示 |
 
