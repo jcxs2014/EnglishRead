@@ -1,0 +1,61 @@
+{
+  "chapter": "ch39",
+  "facts": [
+    {
+      "id": "F1",
+      "anchor": "“We made it,” John murmured by my ear. “You’re home, sweetheart. Like I promised.”",
+      "start": 251,
+      "end": 333,
+      "fact": "秋意渐近时，Claire 和 John 回到 Summerhurst；看到白色农舍与褪色红门后，John 说自己兑现了送她回家的承诺。"
+    },
+    {
+      "id": "F2",
+      "anchor": "Over the next couple of weeks, I healed slowly but surely. I was essentially still bedridden, but in stable condition. Due to my broken ribs and his healing shoulder joint, neither of us could lift anything, which left Kimmy to do a lot of the work on the farm with help from the Armstrong kids, Danny, and Jenna. Matthew, who’d been taking care of the farm while we’d been gone, had done an excellent job of maintaining the crops we’d planted, and we’d have a hearty harvest when autumn came.",
+      "start": 547,
+      "end": 1040,
+      "fact": "回家后约两周，Claire 仍基本卧床但情况稳定；因她肋骨骨折、John 肩关节康复中，两人都不能提物，Kimmy 在 Armstrong 孩子们、Danny 和 Jenna 帮助下承担农活，Matthew 则维护了他们离开期间的作物，预计秋收丰收。"
+    },
+    {
+      "id": "F3",
+      "anchor": "Throughout my recovery, John was always there. He brought me food and water, helped me walk to the bathroom, and kept me company. He comforted me when I was sore and miserable, massaging my aches and pains and telling me stories about his parents—something he’d never talked much about before, likely because they were all secondhand. He had no memory of them; he was only a few months old when they died.",
+      "start": 2302,
+      "end": 2707,
+      "fact": "Claire 的丈夫 John 在整个康复期照顾她，并讲起自己的父母；John 对父母没有记忆，因为他们在只有几个月大时便去世了。"
+    },
+    {
+      "id": "F4",
+      "anchor": "“My father grew up here at Summerhurst, but he left for school when he was eighteen. He met my mother there.”",
+      "start": 2794,
+      "end": 2903,
+      "fact": "John 说父亲在 Summerhurst 长大，十八岁离家去旧首都上学，并在那里认识了母亲。"
+    },
+    {
+      "id": "F5",
+      "anchor": "Her best friend was a nurse at the hospital, and got pregnant around the same time. Kimmy was her daughter—only a month younger than me.",
+      "start": 4133,
+      "end": 4269,
+      "fact": "John 母亲的护士好友同时怀孕，其女 Kimmy 比 John 小一个月；病毒封城前，John 的祖父母把两个孩子都接到偏远的 Summerhurst。"
+    },
+    {
+      "id": "F6",
+      "anchor": "A few weeks later, my grandparents lost contact with them. It was a couple more months before Granny got a box in the mail with their wedding rings in it, and a letter saying they’d died.",
+      "start": 4710,
+      "end": 4897,
+      "fact": "John 的父母离开数周后，祖父母与他们失去联系；又过了几个月，Granny 才收到装有双人婚戒和死亡通知信的邮件，此后邮政服务也迅速崩溃。"
+    },
+    {
+      "id": "F7",
+      "anchor": "A month after we’d returned home, we still hadn’t made love since our last time in the compound.",
+      "start": 8277,
+      "end": 8373,
+      "fact": "回家一个月后，Claire 与 John 仍未恢复亲密；John 虽继续照顾她，却回避自己的感受和需求，也不愿谈及 Delta 发生的事。"
+    },
+    {
+      "id": "F8",
+      "anchor": "“No, sweetheart. I don’t.”",
+      "start": 13717,
+      "end": 13743,
+      "fact": "雷雨夜 Claire 问 John 是否相信一切已经结束；黎明初现时，John 回答不相信，表明他认为威胁仍未解除。"
+    }
+  ]
+}
