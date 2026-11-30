@@ -1,0 +1,53 @@
+{
+  "chapter": "ch25",
+  "facts": [
+    {
+      "fact": "节庆当天，John在白玫瑰驻地的临时食堂里来回踱步，Kimmy烦躁地叫他停下来，因为她需要集中注意力。",
+      "anchor": "“Stop pacing,” Kimmy said irritably. She was sitting in the makeshift cafeteria at the White Rose garrison while I practically wore a hole in the floor, pacing around the table. “You’re gonna drive me crazy, and I need to be focused today.”",
+      "start": 246,
+      "end": 486
+    },
+    {
+      "fact": "Kimmy说Ayanna得到报告，Order正在等待补给，计划本月晚些时候再次袭击；他们避免在此处突袭，以免暴露卧底身份。",
+      "anchor": "Kimmy shrugged. “Ayanna says they have reports that they’re planning another attack later this month and are waiting on supplies. They don’t like to do raids here because it might blow the cover of their undercover people.”",
+      "start": 637,
+      "end": 860
+    },
+    {
+      "fact": "Claire已经四天没有公开露面，也没有传来消息；John无法去看她，Ayanna的线人同样没有新情报。",
+      "anchor": "Claire hadn’t been seen in public since I last visited her, and that more than anything was worrying me. It was rare for her to be out of the public eye for more than a day, and it’d been four without a word. There was no way for me to check on her, and according to Ayanna, there was no new intel from their informants.",
+      "start": 1372,
+      "end": 1692
+    },
+    {
+      "fact": "Ayanna认为救出Claire后再公开Immortalis的信息更安全，John也同意；她为White Rose复制了驱动器，并把原件还给John。",
+      "anchor": "Ayanna had been shocked and horrified like we were, but she’d said it was safer for Claire if they revealed the information after we’d rescued her. I agreed. She’d made a copy of the drive for the White Rose and returned the original to me.",
+      "start": 2519,
+      "end": 2759
+    },
+    {
+      "fact": "Order昨夜封锁并占领了若干道路；部分军方被调去强行驱逐，但尚未成功。",
+      "anchor": "“The Order struck last night and managed to blockade and occupy a couple roadways. We think the Sire is trying to keep it quiet, since there’s been no official announcement. Some of the military has been diverted to try to force them out, but so far, they haven’t been successful.”",
+      "start": 6046,
+      "end": 6327
+    },
+    {
+      "fact": "John的小队必须最先潜入并占据射击位置；其余White Rose成员参加节庆，计划在Claire演讲后冲击大门。",
+      "anchor": "As far as I was concerned, me and my team had the easiest job out of everyone, but we had to go first and get in position. The rest of the White Rose was going to the festival and planning to storm the gates after Claire’s speech.",
+      "start": 7359,
+      "end": 7589
+    },
+    {
+      "fact": "John的小队通过员工电梯抵达第五层，即最高层；这一层比第一、二层小得多。",
+      "anchor": "The service door led into a small room that contained one service elevator for staff. We got on and it took us up to the fifth and highest floor. The ceiling was steepled to a point, and this level was much smaller than the massive first and second floors, according to the blueprints I’d been shown.",
+      "start": 10222,
+      "end": 10522
+    },
+    {
+      "fact": "Hector表示要把John留在当前地点。",
+      "anchor": "“This is where we leave you,” Hector said.",
+      "start": 11046,
+      "end": 11088
+    }
+  ]
+}
