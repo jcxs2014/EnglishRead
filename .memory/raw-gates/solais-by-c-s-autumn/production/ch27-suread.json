@@ -1,0 +1,78 @@
+=== 素读清单：solais-by-c-s-autumn ch27（text 12197 字符）===
+  ✅ [    29:    57] Caspian 醒得比闹钟早，睁眼盯着天花板，彻夜未眠  ←「I woke before my alarm clock…」
+  ✅ [   406:   446] 他告诉自己不是在听 Sterling 的动静，却一直在辨认各种声响  ←「telling myself I’m not liste…」
+  ✅ [   650:   658] Caspian 摸着 Bagel 说「你知道，你知道他是什么」  ←「You knew…」
+  ✅ [  1132:  1153] Caspian 想 Pops 会知道、会帮他理解 Sterling  ←「Pops would have known…」
+  ✅ [  1535:  1559] Caspian 向空房间发问「为什么丢下我，Pops？我想你」  ←「Why’d you leave me, Pops…」
+  ✅ [  1963:  2010] Caspian 承认 Sterling 已深深嵌入他的心  ←「worked his way into the very…」
+  ✅ [  2373:  2418] 想到 Sterling 的形貌，恐惧未至，反被强烈的思念与靠近欲淹没  ←「filled with longing and a ne…」
+  ✅ [  2637:  2653] Caspian 反复在脑中听到「Mate」一词  ←「Mate. Mate. Mate…」
+  ✅ [  2979:  2999] 厨房台面上有一枝黄玫瑰，是 Sterling 留下的  ←「A single yellow rose…」
+  ✅ [  3467:  3511] Caspian 感悟：一切在变，有些东西依旧  ←「While everything changes, so…」
+  ✅ [  3960:  3985] Kiernan 用「吸尘器」玩笑调侃 Caspian 脖上的吻痕  ←「That vacuum got you again…」
+  ✅ [  4471:  4511] Caspian 拒绝与 Kiernan 谈论自己的性生活  ←「I’m not talking to you about…」
+  ✅ [  4831:  4876] Caspian 想到谁能给「爱上超自然存在」的建议——Kee  ←「I think I’m in love with a s…」
+  ✅ [  5158:  5173] Caspian 要 Kiernan 承诺回答问题时不反问  ←「Promise me, Kee…」
+  ✅ [  6544:  6582] Kiernan 问秘密是否为了保护某人  ←「Was the secret kept to prote…」
+  ✅ [  7597:  7627] Kiernan 建议先弄清 Sterling 为何隐瞒，再决定能否接受  ←「maybe you need to find out w…」
+  ✅ [  8166:  8194] Kiernan 肯定 Caspian「你值得被爱」  ←「You deserve to be loved, Cas…」
+  ✅ [  9174:  9216] Caspian 在 pantry 感到空气如裸露的电线般变化——Sterling 到了  ←「shift in the air, like a liv…」
+  ✅ [  9451:  9478] Caspian 不必看见就知道 Sterling 在场，身体先告诉了他  ←「My body has already told me…」
+  ✅ [  9483:  9496] Sterling 提醒 Caspian「你说过明天谈」  ←「It’s tomorrow…」
+  ✅ [  9895:  9923] Sterling 说等待的这几小时是他漫长一生中最长的  ←「the longest hours of my life…」
+  ✅ [ 10320: 10338] Caspian 脱口而出让 Sterling 留下，陪着他  ←「Stay here. With me…」
+  ✅ [ 10757: 10786] Caspian 感到 Sterling 的目光：饥饿、掠夺、保护  ←「Hungry. Predatory. Protectiv…」
+  ✅ [ 11146: 11174] Sterling 在忙碌结束后邀请 Caspian 去散步  ←「Walk with me now, sweetheart…」
+  ✅ [ 12107: 12128] Caspian 读出 Sterling 伸手的问意：你还信任我吗  ←「Do you still trust me…」
+  ✅ [ 12139: 12159] Caspian 读出第二问：你还想要我吗  ←「Do you still want me…」
+  ✅ [ 12170: 12194] Caspian 读出第三问：你愿意让我爱你吗  ←「Will you let me love you…」
+
+已写入 .memory/raw-gates/solais-by-c-s-autumn/production/ch27-suread.json
+",
+   "start": 9483,
+   "end": 9496
+  },
+  {
+   "fact": "Sterling 说等待的这几小时是他漫长一生中最长的",
+   "anchor": "the longest hours of my life",
+   "start": 9895,
+   "end": 9923
+  },
+  {
+   "fact": "Caspian 脱口而出让 Sterling 留下，陪着他",
+   "anchor": "Stay here. With me",
+   "start": 10320,
+   "end": 10338
+  },
+  {
+   "fact": "Caspian 感到 Sterling 的目光：饥饿、掠夺、保护",
+   "anchor": "Hungry. Predatory. Protective",
+   "start": 10757,
+   "end": 10786
+  },
+  {
+   "fact": "Sterling 在忙碌结束后邀请 Caspian 去散步",
+   "anchor": "Walk with me now, sweetheart",
+   "start": 11146,
+   "end": 11174
+  },
+  {
+   "fact": "Caspian 读出 Sterling 伸手的问意：你还信任我吗",
+   "anchor": "Do you still trust me",
+   "start": 12107,
+   "end": 12128
+  },
+  {
+   "fact": "Caspian 读出第二问：你还想要我吗",
+   "anchor": "Do you still want me",
+   "start": 12139,
+   "end": 12159
+  },
+  {
+   "fact": "Caspian 读出第三问：你愿意让我爱你吗",
+   "anchor": "Will you let me love you",
+   "start": 12170,
+   "end": 12194
+  }
+ ]
+}
