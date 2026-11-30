@@ -68,7 +68,7 @@ modified: "2026-11-29"
 
 - **中文理解**：Mrs Lawrence 开始转述：邮局的 Lottie 说几晚前看见那个新来的男人朝堤道方向走，她自己也在村店外见过——天哪，真是个英俊的男人，高大、强壮。
 - **关键词**：walking towards the causeway / braw looking man / Tall and strong
-- **为什么这样写**：借村中消息通Mrs Lawrence 之口，让 Sterling 的人形「先于正脸」登场——读者听到「高大强壮的英俊男人」，与 Sterling 的人形设定完全吻合，而 Caspian 尚未把「新男人」与「海兽」联系起来。信息经 Lottie 目击、Mrs Lawrence 再传播，这个「流言传播」机制与海兽传说的传播方式同构，暗示 Sterling 的人形已引起村庄注意，也注定会传进 Caspian 耳朵。
+- **为什么这样写**：借村中消息通劳伦斯太太之口，让 Sterling 的人形「先于正脸」登场——读者听到「高大强壮的英俊男人」，与 Sterling 的人形设定完全吻合，而 Caspian 尚未把「新男人」与「海兽」联系起来。信息经 Lottie 目击、Mrs Lawrence 再传播，这个「流言传播」机制与海兽传说的传播方式同构，暗示 Sterling 的人形已引起村庄注意，也注定会传进 Caspian 耳朵。
 - **读者视角提示**：注意信息传递的路径——读者在 Caspian 之前就确认：新来的男人就是海兽。这个「读者先于主角知道」的错位，是本章最有效的叙事装置，让读者的阅读体验从「跟着 Caspian 猜」变成「看 Caspian 何时认出」。
 
 > **原句 9:** "A unique scent wafts in with the breeze – clay-like and earthy. My skin pebbles under a wash of discomfort, because I’ve smelled that before – in the dark, in my nightmares, in places it shouldn’t be."

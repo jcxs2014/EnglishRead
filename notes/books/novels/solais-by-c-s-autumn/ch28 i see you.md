@@ -17,7 +17,7 @@ modified: "2026-11-30"
 
 > **原句 1:** "There’s a creature that lives in the depths of the sea. A half fish-rodent hybrid that lives in large groups in places humans have never been. It gnaws at its own arm when it’s separated from its pack. Drives itself to the brink of death in search of them. I could never understand that – missing something so bad it could kill you. But in the hours between walking out of Caspian’s house and seeing him again this morning, I finally understood."
 
-- **中文理解**：有种生物生活在深海深处。一种鱼鼠半 hybrids，成群结队住在人类从未到过的地方。它一旦与族群分离，就会啃咬自己的手臂。驱动自己到死亡边缘，只为找到它们。我一直无法理解那种感觉——想念某样东西想念到能杀死你的地步。但在我走出 Caspian 的家、到今晨再见到他之间的那些小时里，我终于懂了。
+- **中文理解**：有种生物生活在深海深处。一种鱼鼠各半的混种，成群结队住在人类从未到过的地方。它一旦与族群分离，就会啃咬自己的手臂。驱动自己到死亡边缘，只为找到它们。我一直无法理解那种感觉——想念某样东西想念到能杀死你的地步。但在我走出 Caspian 的家、到今晨再见到他之间的那些小时里，我终于懂了。
 - **关键词**：half fish-rodent hybrid / gnaws at its own arm / brink of death / missing something so bad it could kill you / I finally understood
 - **为什么这样写**：以「深海半鱼半鼠生物」的物种学式类比，写 Sterling 借他者的行为来描述自己的思念——分离时自噬、赴死般搜寻，把「想念到致命」写成生物本能；「我一直无法理解……但我终于懂了」的转折，写 Caspian 让他读懂了自己，人物的情感在类比中显形。
 - **读者视角提示**：注意「I could never understand that」与「I finally understood」的对照。Sterling 活了百五十年、从不懂思念的致命性，如今懂了——这份「终于」写这段关系改变了他最根本的东西，人物的深情在顿悟里显形。

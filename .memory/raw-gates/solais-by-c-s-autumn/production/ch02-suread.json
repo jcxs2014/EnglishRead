@@ -1,0 +1,49 @@
+{
+ "book": "solais-by-c-s-autumn",
+ "chapter": "ch02",
+ "text": "notes/books/novels/solais-by-c-s-autumn/text/ch02_1_sterling.txt",
+ "facts": [
+  {
+   "fact": "Sterling 在水里远远观察这个人类男孩，觉得他非常漂亮。",
+   "anchor": "That’s what this boy, this human, is.",
+   "start": 49,
+   "end": 86
+  },
+  {
+   "fact": "Sterling 渴望触碰他——感受他的唇、他脸颊上的胡茬和被海风吹乱的发间盐意。",
+   "anchor": "I want to feel his lips on mine.",
+   "start": 617,
+   "end": 649
+  },
+  {
+   "fact": "Sterling 第一次见到这个男孩就认定了他——当时男孩在灯塔下的海滩上。",
+   "anchor": "I knew he was the very first time I saw him.",
+   "start": 1776,
+   "end": 1820
+  },
+  {
+   "fact": "初见时男孩穿着不成对的袜子，脚埋在浪里，闭着眼任海风拂动头发。",
+   "anchor": "He wore a mismatched pair of socks, and his feet were buried in the surf, waves caressing his ankles.",
+   "start": 1923,
+   "end": 2024
+  },
+  {
+   "fact": "Sterling 是被灯塔的召唤引来的：数百年来，只有他能感知灯塔发出的保护信号，在危难时被引到需要他的地方。",
+   "anchor": "by the pulse of a lighthouse that only I can detect.",
+   "start": 2483,
+   "end": 2535
+  },
+  {
+   "fact": "风暴毫无预兆地袭来，Sterling 闻到邪恶的、不属于此地的气息，判断它想要的正是这个已被自己认领的人类。",
+   "anchor": "It smells like evil, like something that doesn’t belong here.",
+   "start": 1625,
+   "end": 1686
+  },
+  {
+   "fact": "Sterling 顶着恶浪潜水救人，在波涛掀翻小船的时刻，他意识到这次召唤他的或许不是灯塔，而是这个人类。",
+   "anchor": "I wonder if it wasn’t the lighthouse who called to me this time, but him.",
+   "start": 2901,
+   "end": 2974
+  }
+ ]
+}

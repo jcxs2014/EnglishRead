@@ -52,7 +52,7 @@ modified: "2026-11-29"
 
 > **原句 6:** "I gave the cat – Bagel – the last tin of tuna from the pantry and then feasted on a bottle of whiskey while I sat on the rocks beneath the lighthouse."
 
-- **中文理解**：Caspian 给猫——取名 Bagel——把 pantry 里最后一听金枪鱼，然后抱着一瓶威士忌，坐在灯塔下的礁石上独饮。
+- **中文理解**：Caspian 给猫——取名 Bagel——把储藏室里最后一听金枪鱼，然后抱着一瓶威士忌，坐在灯塔下的礁石上独饮。
 - **关键词**：Bagel / the last tin of tuna / feasted on a bottle of whiskey
 - **为什么这样写**：先给猫最后一份口粮、再给自己灌酒，这个「先他后己」的排序是 Caspian 的善良底色，也让「feasted on whiskey」的自嘲式用词更显悲凉——他把酒当盛宴，因为那是唯一的安慰。画面（灯塔下的礁石）与 ch04 结尾、ch08 的场景三次重合，灯塔与礁石已成他情绪崩溃的固定舞台。
 - **读者视角提示**：注意给猫取名 Bagel 的随意与亲昵——他连一只来历不明的猫都用心安顿，却没人安顿他；这份「照顾别人却无人照顾」的孤独，是后文他自白「从没和人真正在一起」的情感伏笔。

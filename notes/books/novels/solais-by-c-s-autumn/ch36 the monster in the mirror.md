@@ -61,7 +61,7 @@ modified: "2026-11-30"
 
 - **中文理解**：我用力吻他，舌头探进他嘴里，两人的牙齿相撞。他低吟，我的身体发热，两腿之间泛起一阵酥麻的颤动。「噢。」我的下体在我们之间胀硬，从毛里探出来。我低头看它，昂然挺立。它比从前更大、更粗更长。我想碰它，但更想 Sterling 来碰。「求你了，Sir，」我含糊地说，又凑上去吻他。他在吻里笑着，却没有把手从我的髋上移开。「现在不行，我的伴侣。你朋友在喂羊，很快就回来。」我哼了一声，退开一大步。「你本可以在把我弄得这么上头之前就告诉我。」「我可没做这种事。是你先跟我调情的，也是你现在主动来撩我。总是你，Caspian。我不过是掉进你网里的一只苍蝇。」「嗯，我想我们对这段结合的回忆有分歧。但最好永远只有我、也只有我的人，我的怪兽爱人。」
 - **关键词**：our teeth clashing / My cock grows thickly between us / Please, Sir / Not now, my mate / It is always you, Caspian / I am merely a fly in your web / my monster love
-- **为什么这样写**：以「爪齿相撞—下体弹出—索求触碰」的感官细节，写新身体带来的陌生而 intense 的欲望；而 Sterling「我只是你网里的苍蝇」的谦抑，与「总是你」的归因，把主导权彻底还给 Caspian，人物的情趣在此显形。
+- **为什么这样写**：以「爪齿相撞—下体弹出—索求触碰」的感官细节，写新身体带来的陌生而强烈的欲望；而 Sterling「我只是你网里的苍蝇」的谦抑，与「总是你」的归因，把主导权彻底还给 Caspian，人物的情趣在此显形。
 - **读者视角提示**：注意「I am merely a fly in your web」——Sterling 用「苍蝇」自比。这份自嘲写他清楚地知道：在这段关系里，被捕获的其实是他，人物的关系真相在此显形。
 
 > **原句 8:** "Sterling grins, and I flop down on the bed, my tail getting trapped awkwardly beneath me. “Urgh, this is going to take some getting used to.” My cock is still hard, and I circle the base and then stroke my hand in an upward motion, my eyelids fluttering closed. “Caspian.” My name is the sweetest warning on Sterling’s lips. “Do not test my resolve, my tempting mate. I will knot you right here for your friend to see.” I drop my hand and fall onto my back on the bed. “Absolutely not!” I wave a hand at the door. “Go stall him while I get myself under control.” Sterling stalks to the bed, his big form hovering over me. “You don’t get to come while I’m not here.” I moan, sticking out my lip in a pout, which he leans down and bites. Then he places a hand over my heart. “I love you, Caspian.” “Monster and all?” He grins. “All of you.”"

@@ -27,7 +27,7 @@ modified: "2026-11-30"
 - **中文理解**：「前几天我在面包店以为见到一个。」他的坦白让我顿住。「你为什么不早说？」他笑了。「不重要。我忘了，刚才突然想起来了。」他看着我。「你为什么皱眉？」「我没有。」我攥紧他的手。「那东西看起来像你认识的人吗？」
 - **关键词**：I thought I saw one / His admission makes me pause / Why didn’t you tell me sooner / Did it look like someone you knew
 - **为什么这样写**：以 Caspian 的坦白、Sterling 的顿住与追问、Caspian 的轻松解释，写两人对「见鬼」一事的态度落差——Caspian 觉得不重要，Sterling 却从中嗅到威胁；「那东西像你认识的人吗」的追问，把 Sterling 的警惕摆到台面，人物的警惕与 Caspian 的松弛形成对照。
-- **读者视角提示**：注意「His admission makes me pause」——Sterling 的「顿住」是关键。他立刻意识到这不是闲谈，而是与 entity 有关的信号，人物的警惕在反应里显形。
+- **读者视角提示**：注意「His admission makes me pause」——Sterling 的「顿住」是关键。他立刻意识到这不是闲谈，而是与那个「实体」有关的信号，人物的警惕在反应里显形。
 
 > **原句 3:** "“No and honestly, it was probably just a car’s headlights casting shadows on the blinds, but for the briefest moment, I thought it could have been Pops.” He chuckles under his breath. “Forget I said anything.” “Humour me,” I say. “What did it look like?” He stops walking, his eyes darting upwards as he bites his lip as if in thought. “Like a shadow.”"
 

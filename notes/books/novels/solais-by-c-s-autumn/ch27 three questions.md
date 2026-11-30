@@ -118,7 +118,7 @@ modified: "2026-11-30"
 - **中文理解**：「别以为我不知道，」我回答，绕过角落走到 Sterling 身边。他伸出手，目光却锁在我的眼睛上。与其说是别的，不如说那是一个问题。它是「你还信任我吗？」它是「你还想要我吗？」它是「你愿意让我爱你吗？」
 - **关键词**：He holds out his hand / eyes locked on mine / Do you still trust me / Do you still want me / Will you let me love you
 - **为什么这样写**：以 Sterling「伸出手、目光锁定」的动作、与 Caspian 从中读出的三个问题——「还信任我吗、还想要我吗、愿意让我爱你吗」，写 Sterling 的伸手既是邀请也是试探，把是否修复的决定权交给 Caspian；三个层层递进的问题，写 Sterling 所求从信任到欲望再到爱，人物的深情与忐忑在此收束，把未来悬在读者面前。
-- **读者视角提示**：注意三个问题的递进——「trust→want→love」。这是 Sterling 真正在问的三件事：真相暴露后，Caspian 是否还能信任、还能 desire、还能接受他的爱。悬而未决的结尾把选择的重量交给了 Caspian，也交给读者，为下一章的答复蓄势。
+- **读者视角提示**：注意三个问题的递进——「trust→want→love」。这是 Sterling 真正在问的三件事：真相暴露后，Caspian 是否还能信任、还能渴望、还能接受他的爱。悬而未决的结尾把选择的重量交给了 Caspian，也交给读者，为下一章的答复蓄势。
 
 ## 本章词汇
 

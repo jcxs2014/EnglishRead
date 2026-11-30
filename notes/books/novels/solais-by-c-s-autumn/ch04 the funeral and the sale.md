@@ -68,7 +68,7 @@ modified: "2026-11-29"
 
 - **中文理解**：Caspian 转身直面 Eugene。对方眼里闪着光，让他脊背窜起一阵寒意——就算他并不是要夺走自己的继承物，Caspian 照样会讨厌他。
 - **关键词**：glint / inheritance / dislike
-- **为什么这样写**：先写身体反应（脊背的寒意）再写理性判断，是典型的「本能先于思考」的写法——Caspian 对 Eugene 的厌恶不依赖对方的行为，一眼的「glint」就够。这句把人物的直觉与对方的可疑同时立住：厌恶有理，而对方的意图（strip me of my inheritance）也确实在下文兑现，读者两边都信。
+- **为什么这样写**：先写身体反应（脊背的寒意）再写理性判断，是典型的「本能先于思考」的写法——Caspian 对 Eugene 的厌恶不依赖对方的行为，一眼的「精光」就够。这句把人物的直觉与对方的可疑同时立住：厌恶有理，而对方的意图（strip me of my inheritance）也确实在下文兑现，读者两边都信。
 - **读者视角提示**：注意「even if...would still」的条件句——厌恶被写成无条件的，说明 Eugene 这个人本身散发着令 Caspian 不安的气场，而不只是「他要买地」这个行为让 Caspian 反感。
 
 > **原句 9:** "I storm into the cottage, rip a bottle of whiskey off the shelf, then head back outside and climb down the rocks at the base of the lighthouse, stopping only when I’m right at the edge of the earth and water is lapping at my feet, soaking into my trainers."

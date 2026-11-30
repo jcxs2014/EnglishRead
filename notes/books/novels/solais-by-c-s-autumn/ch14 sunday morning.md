@@ -66,9 +66,9 @@ modified: "2026-11-29"
 
 > **原句 8:** "Years ago, before I lived in Newbridge, my grandparents ran a highly profitable farm, with sheep, pigs, cows and chickens. They also leased out paddocks and space in their barn to locals looking for stabling for their horses. It was after Nana passed that Pops sold all the animals, and kept only these few sheep, choosing to live off his pensions, savings, and the little bit brought in from the wool and the lighthouse open days. He was happy – never as happy as he had been when my nan was alive, but still. He smiled every day. Even on the hard ones. Maybe it’s time I do the same."
 
-- **中文理解**：多年前，在他搬来新桥之前，祖父母经营着一个高产的农场——有羊、猪、牛和鸡，还把围场和谷仓租给当地养马的人。Nana 去世后，Pops 卖掉了所有动物，只留下这几只羊，靠退休金、积蓄和羊毛、灯塔开放日的微薄收入生活。他过得幸福——虽不及有 Nana 时那样，但依然——每天都笑，哪怕难熬的日子。Caspian 想到：也许，自己也该这样做了。
+- **中文理解**：多年前，在他搬来新桥之前，祖父母经营着一个高产的农场——有羊、猪、牛和鸡，还把围场和谷仓租给当地养马的人。祖母去世后，Pops 卖掉了所有动物，只留下这几只羊，靠退休金、积蓄和羊毛、灯塔开放日的微薄收入生活。他过得幸福——虽不及有 Nana 时那样，但依然——每天都笑，哪怕难熬的日子。Caspian 想到：也许，自己也该这样做了。
 - **关键词**：highly profitable farm / leased out paddocks / live off his pensions / Maybe it’s time
-- **为什么这样写**：用一段家史给「守家」立前传——祖辈的营生、Pops 在丧偶后的精简活法（只留羊、靠 pension、每天微笑），层层落到 Caspian 的表态「也许我也该这样」。祖辈的活法与 Caspian 的选择在此呼应，「守家」的分量从物质（农场）落到精神（知足与坚守）。
+- **为什么这样写**：用一段家史给「守家」立前传——祖辈的营生、Pops 在丧偶后的精简活法（只留羊、靠退休金、每天微笑），层层落到 Caspian 的表态「也许我也该这样」。祖辈的活法与 Caspian 的选择在此呼应，「守家」的分量从物质（农场）落到精神（知足与坚守）。
 - **读者视角提示**：注意「Maybe it's time I do the same」——他选择的是爷爷的活法：精简、知足、守住真正在意的。这为后文他拒绝地产商、却愿意给 Sterling 开门的选择逻辑做注脚：他守的不是物质，是「家」本身。
 
 > **原句 9:** "Singing to myself, I pick up a shovel and start mucking out the barn, removing the soiled straw and pushing it into a corner. It’s a job I hate because the dust always ends up on my skin and makes me itch, but it has to be done. “Morning,” a voice from behind me greets, and I startle, spinning around, hand tightly clutching the handle of the shovel, to find Sterling standing at the open door. His arms and legs are crossed and he’s leaning casually against the wooden frame."

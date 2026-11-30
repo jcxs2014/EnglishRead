@@ -52,7 +52,7 @@ modified: "2026-11-30"
 
 > **原句 6:** "I take my time. One measured step after the other until I’m at the top of the stairs. Narrowing my eyes down the corridor, I grin at all the closed doors. My sweet little prey wants to play, and I am all too eager. Opening the first door I come to, I peek my head inside, knowing by smell alone that he isn’t in there, but I go through the motion of checking before moving to the next room."
 
-- **中文理解**：我不急。一步、又一步，稳当地走到楼梯顶。我眯眼望向走廊，对着满屋紧闭的门露出笑。我甜蜜的小猎物想玩，而我太 eager 了。我打开遇到的第一扇门，探头进去，光凭气味就知道他不在里面，但我还是走个检查的过场，再移向下一个房间。
+- **中文理解**：我不急。一步、又一步，稳当地走到楼梯顶。我眯眼望向走廊，对着满屋紧闭的门露出笑。我甜蜜的小猎物想玩，而我太心急了。我打开遇到的第一扇门，探头进去，光凭气味就知道他不在里面，但我还是走个检查的过场，再移向下一个房间。
 - **关键词**：I take my time / One measured step after the other / My sweet little prey wants to play / all too eager / go through the motion of checking
 - **为什么这样写**：以「不急、稳步、眯眼笑、逐一检查」的捕猎姿态，写 Sterling 以耐心与气味追踪 Caspian；「甜蜜的小猎物、太 eager 了」的自陈，写他把占有欲包装成游戏的耐心，人物的兽性与克制并存，为后文的失控蓄势。
 - **读者视角提示**：注意「knowing by smell alone that he isn’t in there」——Sterling 凭气味就能判断 Caspian 不在哪个房间。这个细节写他的兽形本能（嗅觉追踪），为后文「Mate」触发时的兽性爆发做铺垫。

@@ -19,7 +19,7 @@ modified: "2026-11-29"
 
 - **中文理解**：海滩上有个男人。他站在水边，轻柔的浪花拍着他的脚踝。Caspian 走近时注意到：他穿卷到小腿的灰色工装裤、紧身绿衫，赤着脚，身后沙地上放着一双深棕色登山靴。
 - **关键词**：man on my beach / cargo trousers / barefoot / hiking boots
-- **为什么这样写**：两个短句开场，第一句像发现、第二句像定格——镜头从「有个人」推到「他站在哪、穿什么、浪到哪」，读者的注意被具体的画面收住。my beach 的属格先立下领地意识，为后面「私人领地」的驱客做铺垫。
+- **为什么这样写**：两个短句开场，第一句像发现、第二句像定格——镜头从「有个人」推到「他站在哪、穿什么、浪到哪」，读者的注意被具体的画面收住。「我的海滩」这个属格先立下领地意识，为后面「私人领地」的驱客做铺垫。
 - **读者视角提示**：注意「身后沙地上的靴子」这一细节——赤脚与靴子并存，暗示他赤脚走来、又随时能穿靴离开，行踪不定的状态被一个画面写尽，与后文「没有车、走过来的」呼应。
 
 > **原句 2:** "“What are you doing here?” I ask, my voice hard. “This is private property.” He turns slowly on the spot, his lips tipping into a smile as his eyes rake over me, his gaze intense and I get this strange thought that he’s looking at me like I’m prey and he’s an apex predator."
