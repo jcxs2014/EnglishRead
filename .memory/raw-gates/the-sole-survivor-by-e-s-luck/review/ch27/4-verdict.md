@@ -23,11 +23,11 @@
 ## 断定
 | 断言 | 证据（text:行 + 原文逐字） | 结论 | 档位 |
 |---|---|---|---|
-| B1 原引语与 R1 锚点错位且 4 句 | text/ch27_27_john.txt:20 “I had no idea what was going on, or why it was being shown.” | 改取同段连续三句；原计划事实列提示 | 阻断 |
-| B2 引语截掉女王句而 why 仍称女王像 | text/ch27_27_john.txt:35 “In her long black dress, she looked like a queen” | 删块外女王判断，保留愤怒/骄傲 | 阻断 |
-| B4 中文把 free 误写成 safety | text/ch27_27_john.txt:59 “All that mattered was that Claire was free, and it was over.” | 改为自由与以为结束 | 阻断 |
-| B10 中文/why 含被截掉的 grabbed/her hand 与 dumpster | text/ch27_27_john.txt:143 后句 “I grabbed her hand and we ducked behind an overturned dumpster” | 收窄到 she ran to me | 阻断 |
-| B12 中文含块外 Jim J will be pleased | text/ch27_27_john.txt:170 末句 “Jim J will be pleased to see both of you again.” | 删块外句，保留 The lovers | 阻断 |
+| B1 原引语与 R1 锚点错位且 4 句 | text/ch27_27_john.txt:20 “I had no idea what was going on, or why it was being shown.”；原文：“Even watching it through my scope with no sound, it was horrifying. I had no idea what was going on, or why it was being shown. My heart was pounding in my ears as Claire walked onto the stage. At the podium, she started speaking, and I jumped as Ayanna’s voice buzzed in my earpiece. She hadn’t said anything to me this entire time; I’d forgotten I had it.” | 改取同段连续三句；原计划事实列提示 | 阻断 |
+| B2 引语截掉女王句而 why 仍称女王像 | text/ch27_27_john.txt:35 “In her long black dress, she looked like a queen”；原文：“My eyes burned as I listened and watched her face through the scope. She was emotional, but strong and defiant. In her long black dress, she looked like a queen—beautiful and fierce and dangerous. Some part of me was furious that she’d done this without telling me, but the rest of me was prouder of her than I’d ever been.” | 删块外女王判断，保留愤怒/骄傲 | 阻断 |
+| B4 中文把 free 误写成 safety | text/ch27_27_john.txt:59 “All that mattered was that Claire was free, and it was over.”；原文：“In the end, he died like anyone else, and I was more confused than ever. But it didn’t matter. All that mattered was that Claire was free, and it was over.” | 改为自由与以为结束 | 阻断 |
+| B10 中文/why 含被截掉的 grabbed/her hand 与 dumpster | text/ch27_27_john.txt:143 后句 “I grabbed her hand and we ducked behind an overturned dumpster”；原文：“I shot the guy closest to me, and the group scattered. Claire got a hand around her gun and shot the man holding onto her. He fell, and she ran to me. I grabbed her hand and we ducked behind an overturned dumpster on the side of the road.” | 收窄到 she ran to me | 阻断 |
+| B12 中文含块外 Jim J will be pleased | text/ch27_27_john.txt:170 末句 “Jim J will be pleased to see both of you again.”；原文：““Would you look at this?” Gold Circlet Guy said with a cackle, hovering over us like a spider that’d caught a fly in his web. “The Sole Survivor and the Wastelander, together again. The lovers. Jim J will be pleased to see both of you again.”” | 删块外句，保留 The lovers | 阻断 |
 | F1 原计划未入最终引语 | text/ch27_27_john.txt:26 “This wasn’t our plan.” | 导航保留，列提示避免超 3 句 | 提示 |
 
 ## 已核实为正确

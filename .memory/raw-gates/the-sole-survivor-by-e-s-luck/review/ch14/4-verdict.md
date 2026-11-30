@@ -27,16 +27,16 @@
 ## 断定
 | 断言 | 证据（text:行 + 原文逐字） | 结论 | 档位 |
 |---|---|---|---|
-| F1/F3/F4 未入块 | text/ch14_14_claire.txt:35/68/104 | 补 B1/B6/B8 | 阻断 |
-| B1 理解含块外 like a sponge | text/ch14_14_claire.txt:26 首句 | 已删 | 阻断 |
-| B2 理解含块外 hack/disable | 原引语只有 Once we leave；text/ch14_14_claire.txt:41 | 已扩引语 | 阻断 |
-| B3 理解含块外 Where are they/We didn’t have a choice | text/ch14_14_claire.txt:131 后续对话 | 已收窄到制服/开火/困惑 | 阻断 |
-| B4 理解含块外接 cable | text/ch14_14_claire.txt:185 末句 | 已删 | 阻断 |
-| B5 原引语漏 half an hour | text/ch14_14_claire.txt:242 末句 | 已拆 B10 覆盖 | 阻断 |
-| B8 why 含块外 I promise you | text/ch14_14_claire.txt:329 末句 | 已改为 together again | 阻断 |
-| B9 引语缺右引号且拼接两处动作 | text/ch14_14_claire.txt:344 原文三项连续句 | 已补右引号并逐字对齐 | 阻断 |
-| B12 why 含块外蓝裙/蓝门/蓝斗篷 | 本块无证据 | 已删并改析 long winter | 阻断 |
-| B15 why 含块外对称改写 | 本块无 John 原句 | 已改为等待者位置转换 | 阻断 |
+| F1/F3/F4 未入块 | text/ch14_14_claire.txt:35/68/104；原文：“I thought about the White Room and the electric rods and Julius. But I saw the distress in my husband’s eyes at the thought of harm coming to me, and I knew it’d do no good in this moment to tell him about it. We weren’t out of the woods yet, and telling him now would just upset him when we both needed to be thinking about how to get home from here.” | 补 B1/B6/B8 | 阻断 |
+| B1 理解含块外 like a sponge | text/ch14_14_claire.txt:26 首句；原文：“Despite the pain, I soaked up his presence and his tenderness with me like a sponge. I’d been stuck for weeks with people who at best tolerated me, at worst tortured and imprisoned me. Being with him again felt like a vital bone being reset; I felt like myself once more.” | 已删 | 阻断 |
+| B2 理解含块外 hack/disable | 原引语只有 Once we leave；text/ch14_14_claire.txt:41；原文：““They can hack them here,” John cut in, stroking my cheek. “They’ll disable yours. Once we leave, they won’t be able to see you anymore.”” | 已扩引语 | 阻断 |
+| B3 理解含块外 Where are they/We didn’t have a choice | text/ch14_14_claire.txt:131 后续对话；原文：““They were dressed like us,” John said, at attention now. “And I saw them firing on the Delta soldiers before they went after Claire.”” | 已收窄到制服/开火/困惑 | 阻断 |
+| B4 理解含块外接 cable | text/ch14_14_claire.txt:185 末句；原文：“John sat in the chair and pulled me onto his lap, with my back facing Gizzi. His arms tightened around me protectively as Gizzi withdrew a long, extremely thin needle from a bag on the floor. She attached it to her handheld device with a cable.” | 已删 | 阻断 |
+| B5 原引语漏 half an hour | text/ch14_14_claire.txt:242 末句；原文：““However, there is a way to earn a temporary stay of execution for your doomed cause. Return the Sole Survivor to us, and we will leave you unharmed. Resist, and we will spare no man, woman, or child. You have half an hour.”” | 已拆 B10 覆盖 | 阻断 |
+| B8 why 含块外 I promise you | text/ch14_14_claire.txt:329 末句；原文：““Ah, my darling,” I sighed, squeezing him. “I’m not going back so that I can stay forever. I’m going back because I need to protect you. I’m going to knock down the house of cards that holds this place up. And when that happens, we’ll be together again. I promise you.”” | 已改为 together again | 阻断 |
+| B9 引语缺右引号且拼接两处动作 | text/ch14_14_claire.txt:344 原文三项连续句；原文：“His amber eyes were misty, but he answered steadily, “I’ve never had anything but hope for you, from the moment we met.” He caught my hand and kissed it. “My little bluebird, appearing after a long winter.”” | 已补右引号并逐字对齐 | 阻断 |
+| B12 why 含块外蓝裙/蓝门/蓝斗篷 | 本块无证据；原文：“text/ch14_14_claire.txt:338 His amber eyes were misty, but he answered steadily, “I’ve never had anything but hope for you, from the moment we met.” He caught my hand and kissed it. “My little bluebird, appearing after a long winter.” | 已删并改析 long winter | 阻断 |
+| B15 why 含块外对称改写 | 本块无 John 原句；原文：“text/ch14_14_claire.txt:391 We were out of time. “I’ll be waiting for you,” I whispered instead, and with a last, quick peck, I departed the White Rose camp and leapt back into the belly of the beast.” | 已改为等待者位置转换 | 阻断 |
 
 ## 已核实为正确
 - B6 几周愈合：`would heal on its own within a few weeks` 原文“text/ch14_14_claire.txt:68”。

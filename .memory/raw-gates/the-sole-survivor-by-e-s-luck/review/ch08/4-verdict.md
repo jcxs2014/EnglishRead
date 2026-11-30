@@ -24,14 +24,14 @@
 ## 断定
 | 断言 | 证据（text:行 + 原文逐字） | 结论 | 档位 |
 |---|---|---|---|
-| F4/F6/F8 未入块 | text/ch08_8_john.txt:98：“the Sire’s the one who’d know where your wife is.”；134：“you’ll have a special mission to complete.”；212：“Ayanna gave me a handheld radio” | 已补 B1/B7/B11 | 阻断 |
-| B1 why 依赖块外反问 | 原引语未含 What do you think all this stuff is for?；text/ch08_8_john.txt:20 有该问句 | 已扩入引语并收窄理解 | 阻断 |
-| B3 说话人误作 Kimmy | text/ch08_8_john.txt:68 原文 Ayanna bit her lip. “Yeah.” | 已改 Ayanna | 阻断 |
-| B4 理解/why 含块外疯狂、钉地、焚楼 | text/ch08_8_john.txt:83 有 I pinned him to the floor and set the building on fire | 已扩引语覆盖并删块外自嘲短语 | 阻断 |
-| B7 讲 Quid pro quo，引语未含 | text/ch08_8_john.txt:140：“Quid pro quo.” | 已换为 30 词 3 句连续片段 | 阻断 |
-| B9 关键词撇号损坏 | text/ch08_8_john.txt:224：“I’ll never forgive you otherwise.” | 已修 I’ll | 阻断 |
-| settlement 词条误译 | text/ch08_8_john.txt:89：“—settlement about a month ago.” 是同位补充 | 已替换为 month ago | 阻断 |
-| B4 提示把异常归入前两卷 supernatural 线 | 本块无该系列层证据 | 已改为本章直播与亲眼所见对照 | 阻断 |
+| F4/F6/F8 未入块 | text/ch08_8_john.txt:98：“the Sire’s the one who’d know where your wife is.”；134：“you’ll have a special mission to complete.”；212：“Ayanna gave me a handheld radio”；原文：““Anyway,” Ayanna continued, “the Sire’s the one who’d know where your wife is.”” | 已补 B1/B7/B11 | 阻断 |
+| B1 why 依赖块外反问 | 原引语未含 What do you think all this stuff is for?；text/ch08_8_john.txt:20 有该问句；原文：“Ayanna shook her head. “The chips inside our implants are hackable.” She gestured at all the computers in the room. “What do you think all this stuff is for? We’ve deactivated the tracking beacons on all our recruits. Sometimes, we’re also able to hack into the Delta’s media and security systems, though they do their best to keep us out.”” | 已扩入引语并收窄理解 | 阻断 |
+| B3 说话人误作 Kimmy | text/ch08_8_john.txt:68 原文 Ayanna bit her lip. “Yeah.”；原文：“Ayanna bit her lip. “Yeah. The Order hack into the media system of the Delta sometimes to interrupt broadcasts with propaganda. He’s been in their live broadcast since then, but…he looked fine.”” | 已改 Ayanna | 阻断 |
+| B4 理解/why 含块外疯狂、钉地、焚楼 | text/ch08_8_john.txt:83 有 I pinned him to the floor and set the building on fire；原文：““It’s fucking crazy, I know,” I replied wearily. “I wouldn’t believe it either if I hadn’t seen it myself. Claire and I thought it was a trick at first, but…I shot him several times, and the guy popped back up like a daisy. I pinned him to the floor and set the building on fire and saw him burning alive…and apparently, even that wasn’t enough.”” | 已扩引语覆盖并删块外自嘲短语 | 阻断 |
+| B7 讲 Quid pro quo，引语未含 | text/ch08_8_john.txt:140：“Quid pro quo.”；原文：““It’s the only way to accomplish our goal and your goal,” Ayanna cut across her. “Quid pro quo. You do something for us; we do something for you.”” | 已换为 30 词 3 句连续片段 | 阻断 |
+| B9 关键词撇号损坏 | text/ch08_8_john.txt:224：“I’ll never forgive you otherwise.”；原文：““Don’t die, you idiot,” Kimmy said with humour, but her voice strained. “I’ll never forgive you otherwise.”” | 已修 I’ll | 阻断 |
+| settlement 词条误译 | text/ch08_8_john.txt:89：“—settlement about a month ago.” 是同位补充；原文：“This was going nowhere fast. “Look, you don’t have to believe me, but consider yourself warned. The Order is a very big problem. Everything they touch turns to rubble. If the Cave wasn’t proof enough, they also attacked a ‘Wastelander’—” I made scare quotes, “—settlement about a month ago. Thankfully, they held them off, but only just.”” | 已替换为 month ago | 阻断 |
+| B4 提示把异常归入前两卷 supernatural 线 | 本块无该系列层证据；原文：“text/ch08_8_john.txt:68 He’s been in their live broadcast since then, but” | 已改为本章直播与亲眼所见对照 | 阻断 |
 
 ## 已核实为正确
 - B5 复活证词：`I shot him several times, and the guy popped back up like a daisy` 原文“text/ch08_8_john.txt:83”。

@@ -26,14 +26,14 @@
 ## 断定
 | 断言 | 证据（text:行 + 原文逐字） | 结论 | 档位 |
 |---|---|---|---|
-| F1/F3/F5/F7 未入块 | text/ch12_12_john.txt:17/59/83–89/200 对应 R1 锚点 | 已补 B1/B3/B7/B8/B13 | 阻断 |
-| F6 原只覆盖前两句，理解已写混乱/人群/保镖窗口 | text/ch12_12_john.txt:185 后两句 | 已扩 B9 并补 B10 | 阻断 |
-| B1 why 引用块外 She needed me | 原引语止于 Worse, she looked sad；text/ch12_12_john.txt:29 后文才有 She needed me | 已改析 Worse | 阻断 |
-| B3 关键词 raising my hands/find some other way 不在引语 | text/ch12_12_john.txt:59–62 有，但引语另选 | 已换块内关键词 | 阻断 |
-| B8 关键词 Call it a big brother thing 不在引语 | text/ch12_12_john.txt:86 有，引语未选 | 已换块内关键词 | 阻断 |
-| B12 中文理解含块外 Jim J 归属 | 引语只有广播内容；text/ch12_12_john.txt:206 说话标签在前句 | 已改中性广播者 | 阻断 |
-| B13 理解含块外 Everett，关键词含 hold your positions | 名字在 text/ch12_12_john.txt:197，hold 句未被引语选 | 已改指挥官并换 full picture | 阻断 |
-| B14 why 把爆炸与上一段死亡预言直接等同 | text/ch12_12_john.txt:206/212 无因果证据 | 已改为三种声音升级逃生 | 阻断 |
+| F1/F3/F5/F7 未入块 | text/ch12_12_john.txt:17/59/83–89/200 对应 R1 锚点；原文：“A solid week passed. A week where I did nothing but help with raids on resources and hunt for food to feed everyone. A week where Ayanna spent most of her time back at the forest camp, frustrating me to no end. A week where I had to sit, every night, and watch as the other White Rose members gathered around a TV and gawked at my wife attending all these weird, fancy events, where she was so overly made up that I barely recognized her.” | 已补 B1/B3/B7/B8/B13 | 阻断 |
+| F6 原只覆盖前两句，理解已写混乱/人群/保镖窗口 | text/ch12_12_john.txt:185 后两句；原文：“When Claire came to the podium, the two White Rose forces were supposed to come out and fire on the military from both sides. The targets were always soldiers; the White Rose didn’t fire on civilians. The idea was that the firefight would cause chaos, force the military to engage with the White Rose, and the civilians would scatter, trying to escape. Claire, with her bodyguard busy, would probably do the same, and that small window was my chance to reach her and get her out of there before anyone was looking for her.” | 已扩 B9 并补 B10 | 阻断 |
+| B1 why 引用块外 She needed me | 原引语止于 Worse, she looked sad；text/ch12_12_john.txt:29 后文才有 She needed me；原文：“So, I couldn’t blame them, given how they’d been lied to, but I knew Claire. I saw all the moments that they didn’t—those split seconds before the camera panned away from her. How she looked like a deer in headlights, terrified and exhausted and unsure. Worse, she looked sad. Lonely. She had no desire to be where she was, or talk to any of these people. She needed me.” | 已改析 Worse | 阻断 |
+| B3 关键词 raising my hands/find some other way 不在引语 | text/ch12_12_john.txt:59–62 有，但引语另选；原文：““Fine,” I shot back, raising my hands. “I quit, then. You can find someone else to do your dirty work. I’ll find some other way.” … I dropped my gas mask on her desk and turned to leave.” | 已换块内关键词 | 阻断 |
+| B8 关键词 Call it a big brother thing 不在引语 | text/ch12_12_john.txt:86 有，引语未选；原文：““She’s good,” I confirmed. “She can handle herself. But…don’t tell her I said this: I’d feel better if you sent people to cover her specifically while she’s working. Call it a big brother thing.”” | 已换块内关键词 | 阻断 |
+| B12 中文理解含块外 Jim J 归属 | 引语只有广播内容；text/ch12_12_john.txt:206 说话标签在前句；原文：““The time has come to choose who you serve,” Jim J’s voice said. “Us, or your false masters who keep you in chains, doomed to die as unremarkable and unremembered. Some of you will die today in service to the cause…a price that we willingly pay so the rest of you will see the light and join us. A glorious golden age awaits us all. Choose wisely.”” | 已改中性广播者 | 阻断 |
+| B13 理解含块外 Everett，关键词含 hold your positions | 名字在 text/ch12_12_john.txt:197，hold 句未被引语选；原文：“This fucking guy, I fumed. My instincts told me to go out into the hall, but one of the militia commanders—a guy called Everett—appeared in the doorway.” | 已改指挥官并换 full picture | 阻断 |
+| B14 why 把爆炸与上一段死亡预言直接等同 | text/ch12_12_john.txt:206/212 无因果证据；原文：““The time has come to choose who you serve,” Jim J’s voice said. “Us, or your false masters who keep you in chains, doomed to die as unremarkable and unremembered. Some of you will die today in service to the cause…a price that we willingly pay so the rest of you will see the light and join us. A glorious golden age awaits us all. Choose wisely.”” | 已改为三种声音升级逃生 | 阻断 |
 
 ## 已核实为正确
 - B2 镜头缝隙：`those split seconds before the camera panned away from her` 原文“text/ch12_12_john.txt:29”。

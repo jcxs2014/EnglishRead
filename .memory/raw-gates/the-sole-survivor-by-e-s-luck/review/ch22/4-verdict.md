@@ -25,13 +25,13 @@
 ## 断定
 | 断言 | 证据（text:行 + 原文逐字） | 结论 | 档位 |
 |---|---|---|---|
-| F1/F5/F6/F7 未入块 | text/ch22_22_claire.txt:20/167/170/194 | 补 B2/B8/B9/B12 | 阻断 |
-| F4 原只到 sites are compounds，漏 central database | text/ch22_22_claire.txt:161 | 已补全库覆盖 | 阻断 |
-| B4 理解含块外 out cold | text/ch22_22_claire.txt:101 末句 | 已删 | 阻断 |
-| B6 why 含块外 Hamilton they do shit like that | text/ch18_18_claire.txt:50 | 已改析对话框本身 | 阻断 |
-| B7 why 含块外 goes back decades | 原引语未选该句 | 已改引语内 all compounds | 阻断 |
-| B10 原引语拼接且中文越界讲孩子/碾碎 | text/ch22_22_claire.txt:214 后文 | 已缩为蚂蚁/抽纸/反驳三句 | 阻断 |
-| B13 原文结尾缺右引号 | text/ch22_22_claire.txt:212 | 已补齐 | 阻断 |
+| F1/F5/F6/F7 未入块 | text/ch22_22_claire.txt:20/167/170/194；原文：“On Friday night, I waited until it was late before I put my plan into motion. Over the last few weeks, I’d carefully observed Major Hamilton’s movements while I was in the house. I knew he’d moved into the security room on the main floor full-time, because he never went home. The security room had screens that showed a live feed of all the cameras, which he watched periodically, along with a small single cot that’d clearly been shoved into a corner at the last minute. Otherwise, he lived out of a large suitcase.” | 补 B2/B8/B9/B12 | 阻断 |
+| F4 原只到 sites are compounds，漏 central database | text/ch22_22_claire.txt:161；原文：“This goes back decades, I realized with horror. And the ‘sites’ are the compounds. This is a central database with executions from all the compounds, not just the Delta. That’s why there are so many.” | 已补全库覆盖 | 阻断 |
+| B4 理解含块外 out cold | text/ch22_22_claire.txt:101 末句；原文：“I picked up the PID and spared Hamilton a backward glance, regretting what I’d done. I’d given him a triple dose of what’d been recommended to me. I hoped it wouldn’t do any lasting damage, but it was hard to be sure. All I knew was that I needed him out cold.” | 已删 | 阻断 |
+| B6 why 含块外 Hamilton they do shit like that | text/ch18_18_claire.txt:50；原文：““My money’s on the Order hacking into it,” he said with a sigh. “They do shit like that. Just to disrupt things. Cause chaos and uncertainty, even in little ways. That’s the problem with them: they’re not a straightforward enemy. They hide in the shadows and use espionage most of the time instead of coming right out and attacking.”” | 已改析对话框本身 | 阻断 |
+| B7 why 含块外 goes back decades | 原引语未选该句；原文：“text/ch22_22_claire.txt:158 The files themselves were labeled with the date, the location, and what seemed to be the surname of the deceased; I passed over a video titled 10.10.2091, Site 11, Mason.” | 已改引语内 all compounds | 阻断 |
+| B10 原引语拼接且中文越界讲孩子/碾碎 | text/ch22_22_claire.txt:214 后文；原文：“text/ch22_22_claire.txt:212 Each and every one. You’re the last left alive.” For the first time, my father paled, and my heart hurt as despair seeped into the cracks of his furious façade.” | 已缩为蚂蚁/抽纸/反驳三句 | 阻断 |
+| B13 原文结尾缺右引号 | text/ch22_22_claire.txt:212；原文：“Julius smiled coldly. “Ah, yes, about that. We’ve discovered your little underground network—Starlings, I believe you call them?—and have eliminated them. Each and every one. You’re the last left alive.”” | 已补齐 | 阻断 |
 | B1 动机块删除以让出 15 块配额 | R1 核心节点优先 | R1 核心节点已覆盖，保留 15 块限额 | 提示：不修 |
 
 ## 已核实为正确

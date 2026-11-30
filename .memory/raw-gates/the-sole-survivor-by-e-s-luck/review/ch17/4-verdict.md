@@ -26,14 +26,14 @@
 ## 断定
 | 断言 | 证据（text:行 + 原文逐字） | 结论 | 档位 |
 |---|---|---|---|
-| F3/F4/F5/F6/F7/F8 未入块 | text/ch17_17_claire.txt:50/230/272/290/326/353 | 补 B7/B10–B14 | 阻断 |
-| B4/B5 原引语重复且 B4 越界讲围栏/藤架 | text/ch17_17_claire.txt:35 两句 | 已合并路线入 B4，B5 收窄 | 阻断 |
-| B6 理解含块外战术裤/黑T/枪刀 | text/ch17_17_claire.txt:44 | 已收窄到信物 | 阻断 |
-| B6 提示误称 bluebird 为新婚昵称 | text/ch14_14_claire.txt:344 为告别时昵称 | 已改两次重逢连接 | 阻断 |
-| B7 原引语跨段拼接且缺左引号 | text/ch17_17_claire.txt:50 | 已逐字对齐 | 阻断 |
-| B10 理解含块外不骄傲/不后悔 | 原引语未含；text/ch17_17_claire.txt:272 | 已收窄到承认与回避 | 阻断 |
-| B10 关键词 Not proud/I would’ve 不在引语 | text/ch17_17_claire.txt:272 | 已换块内关键词 | 阻断 |
-| B14 原合并块 5 句 | text/ch17_17_claire.txt:326/353 | 已拆 B13/B14 | 阻断 |
+| F3/F4/F5/F6/F7/F8 未入块 | text/ch17_17_claire.txt:50/230/272/290/326/353；原文：““It’s alright,” John said softly. “The White Rose disabled the camera in the garden for a few minutes while I came in. They’ll do it again in two hours, when I have to leave. We have some time.” I noticed he was wearing a wristwatch—something I’d never seen him wear before, because exact time mattered a lot less in the Wasteland.” | 补 B7/B10–B14 | 阻断 |
+| B4/B5 原引语重复且 B4 越界讲围栏/藤架 | text/ch17_17_claire.txt:35 两句；原文：“I leapt to my feet and went to the balcony, wrenching the door open just in time to see my foolish, wonderful husband lifting himself up and over the railing, silent and quick as a cat. He’d clearly hopped the fence into the garden, then climbed up the rose-covered trellis against the brick wall of the house.” | 已合并路线入 B4，B5 收窄 | 阻断 |
+| B6 理解含块外战术裤/黑T/枪刀 | text/ch17_17_claire.txt:44；原文：““You’re taking a huge risk.” I tried to stay stern, but my voice faltered. Unlike the last time I’d seen him, he was dressed like himself now: practical camo pants and a black t-shirt that hugged his biceps. He didn’t have his rifle, but his pistol and knife were holstered at his hip. The bluebird charm I’d made for him—the paint now softly peeling—was still attached to his belt, dangling next to it. My throat seized at the sight of it.” | 已收窄到信物 | 阻断 |
+| B6 提示误称 bluebird 为新婚昵称 | text/ch14_14_claire.txt:344 为告别时昵称；原文：“His amber eyes were misty, but he answered steadily, “I’ve never had anything but hope for you, from the moment we met.” He caught my hand and kissed it. “My little bluebird, appearing after a long winter.”” | 已改两次重逢连接 | 阻断 |
+| B7 原引语跨段拼接且缺左引号 | text/ch17_17_claire.txt:50；原文：““It’s alright,” John said softly. “The White Rose disabled the camera in the garden for a few minutes while I came in. They’ll do it again in two hours, when I have to leave. We have some time.” I noticed he was wearing a wristwatch—something I’d never seen him wear before, because exact time mattered a lot less in the Wasteland.” | 已逐字对齐 | 阻断 |
+| B10 理解含块外不骄傲/不后悔 | 原引语未含；text/ch17_17_claire.txt:272；原文：““Captured some Delta soldiers and tortured them for info on how to get inside,” he replied, looking away. He didn’t like me knowing this side of him. “I was desperate, and there weren’t a lot of options. Not proud of it…but I also didn’t feel bad for doing it. I would’ve done anything to get you back. Still would.”” | 已收窄到承认与回避 | 阻断 |
+| B10 关键词 Not proud/I would’ve 不在引语 | text/ch17_17_claire.txt:272；原文：““Captured some Delta soldiers and tortured them for info on how to get inside,” he replied, looking away. He didn’t like me knowing this side of him. “I was desperate, and there weren’t a lot of options. Not proud of it…but I also didn’t feel bad for doing it. I would’ve done anything to get you back. Still would.”” | 已换块内关键词 | 阻断 |
+| B14 原合并块 5 句 | text/ch17_17_claire.txt:326/353；原文：““It’s too much risk to you, and to everyone at the garrison,” I replied softly. “Until we have a better plan, it makes sense for me to stay and tell you what I’m learning. I have to protect you.”” | 已拆 B13/B14 | 阻断 |
 
 ## 已核实为正确
 - B12 omitted nothing but：`I omitted nothing but my time in the White Room` 原文“text/ch17_17_claire.txt:290”。

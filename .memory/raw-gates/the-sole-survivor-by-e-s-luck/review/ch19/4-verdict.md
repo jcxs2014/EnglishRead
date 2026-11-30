@@ -26,11 +26,11 @@
 ## 断定
 | 断言 | 证据（text:行 + 原文逐字） | 结论 | 档位 |
 |---|---|---|---|
-| F1/F3/F5/F7/F8 未入块 | text/ch19_19_claire.txt:17/77/350/422/434 | 补 B1/B5/B8/B13/B15 | 阻断 |
-| B2 提示含块外婚姻登记 | 本块无婚姻关系证据 | 已改食人战争与出身 | 阻断 |
-| B3 提示含块外体制女儿/荒原妻子 | 本块无该身份转换 | 已改战争追溯 | 阻断 |
-| B5 理解含块外 She’ll recognize me | text/ch19_19_claire.txt:77 后半 | 已收窄到答应赴约 | 阻断 |
-| B8 关键词 instant and predictable 不在引语 | text/ch19_19_claire.txt:350 | 已换块内关键词 | 阻断 |
+| F1/F3/F5/F7/F8 未入块 | text/ch19_19_claire.txt:17/77/350/422/434；原文：“It was the next night when John finally visited again. I met him on the balcony and immediately yanked him into my room, impatient. My nerves didn’t stop me from pressing myself against him and kissing him thoroughly against the wall.” | 补 B1/B5/B8/B13/B15 | 阻断 |
+| B2 提示含块外婚姻登记 | 本块无婚姻关系证据；原文：“text/ch19_19_claire.txt:41 We sat on the bed and I told him everything I’d learned since his last visit. He was especially outraged about the cannibals. “I can’t believe the reason I’ve been fighting them off for years is because of this asshole,” he spat, disgusted.” | 已改食人战争与出身 | 阻断 |
+| B3 提示含块外体制女儿/荒原妻子 | 本块无该身份转换；原文：“text/ch19_19_claire.txt:47 I’ve known people who died because of them. What other little ‘experiments’ are running around because these idiots couldn’t stop meddling in shit?” “I know,” I said with a sigh.” | 已改战争追溯 | 阻断 |
+| B5 理解含块外 She’ll recognize me | text/ch19_19_claire.txt:77 后半；原文：““You want me to,” John said with a nod. “I can do that. She’ll recognize me.”” | 已收窄到答应赴约 | 阻断 |
+| B8 关键词 instant and predictable 不在引语 | text/ch19_19_claire.txt:350；原文：“Softly, as though trying to brace him for a blow, I told him my plan. John’s reaction was instant and predictable.” | 已换块内关键词 | 阻断 |
 | B7 农场/言情小说块与 R1 核心无关且导致 16 块 | text/ch19_19_claire.txt:113 | 已删块，词汇表保留 | 提示 |
 
 ## 已核实为正确

@@ -25,13 +25,13 @@
 ## 断定
 | 断言 | 证据（text:行 + 原文逐字） | 结论 | 档位 |
 |---|---|---|---|
-| F1/F3/F6 未入块 | text/ch13_13_claire.txt:23/47/101 对应 R1 锚点 | 补 B1/B4/B7 | 阻断 |
-| B5 理解含块外面罩/臂章/开火 | 原引语只有两句中的第一句；text/ch13_13_claire.txt:62 后半 | 已扩引语 | 阻断 |
-| B6 理解含块外她说服 Hamilton | text/ch13_13_claire.txt:80 有说服句，原引语未含 | 已收窄 | 阻断 |
-| B10 理解含块外书库尽头/一排门 | text/ch13_13_claire.txt:128 前半 | 已收窄 | 阻断 |
-| B12 why 含块外 I’ve…I… | text/ch13_13_claire.txt:161 后半 | 已改析同位语与哭诉 | 阻断 |
-| B13 理解含块外梦境透明 | text/ch13_13_claire.txt:170 有 translucent/ephemeral | 已扩入引语 | 阻断 |
-| B14 理解含块外缠脚动作 | text/ch14 无关；ch13:257 有 sighed as he finished wrapping | 已删缠脚细节 | 阻断 |
+| F1/F3/F6 未入块 | text/ch13_13_claire.txt:23/47/101 对应 R1 锚点；原文：“I looked over at Hamilton, who stood to my right, his arms folded. He had a long electric rod attached to his belt, just like the ones that Julius’s guards had used to subdue me before. He’d never worn it before, and when I asked him about it, I hadn’t liked his answer.” | 补 B1/B4/B7 | 阻断 |
+| B5 理解含块外面罩/臂章/开火 | 原引语只有两句中的第一句；text/ch13_13_claire.txt:62 后半；原文：“As quickly as I’d had the thought, two sharp whistle blasts cut through the din of screaming and fleeing, and a crowd of new people flooded into the ruined auditorium from the side hallways. I’d have guessed they were more Delta soldiers—reinforcements to help evacuate—but they wore gas masks and armbands, and their first act was to fire on the surviving Delta soldiers.” | 已扩引语 | 阻断 |
+| B6 理解含块外她说服 Hamilton | text/ch13_13_claire.txt:80 有说服句，原引语未含；原文：““You have to,” I said forcefully. “If they wipe out everyone, you won’t be able to keep me alive anyway.”” | 已收窄 | 阻断 |
+| B10 理解含块外书库尽头/一排门 | text/ch13_13_claire.txt:128 前半；原文：“I fled, but he was in hot pursuit. Panic rose inside me as I reached the end of the stacks, and all that was left was a bunch of doors. My attacker was hot on my heels when a gunshot rang out. Instinctively, I winced and looked down at my body, but then the man following me crumpled to the floor. He’d been shot.” | 已收窄 | 阻断 |
+| B12 why 含块外 I’ve…I… | text/ch13_13_claire.txt:161 后半；原文：““I thought I’d never see you again,” I blubbered against him. “I’ve…I…”” | 已改析同位语与哭诉 | 阻断 |
+| B13 理解含块外梦境透明 | text/ch13_13_claire.txt:170 有 translucent/ephemeral；原文：“That only made me cry more, terrified that he would disappear the way he did in my dreams. But in dreams, he was always translucent, ephemeral, a wisp of a memory. Now, he was a solid, flesh-and-blood man, and I could feel his heart beating against my cheek, his arms enveloping me. For the first time since I was taken, I felt safe.” | 已扩入引语 | 阻断 |
+| B14 理解含块外缠脚动作 | text/ch14 无关；ch13:257 有 sighed as he finished wrapping；原文：“text/ch13_13_claire.txt:248 It’s safer for both of us if I don’t. Let’s just say I owe them a specific favour, and before we head home, I’ll have to make good on that promise. But that can wait.” | 已删缠脚细节 | 阻断 |
 
 ## 已核实为正确
 - B8 numbered aisles：`The floor was divided into numbered aisles along the bookshelves` 原文“text/ch13_13_claire.txt:104”。

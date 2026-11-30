@@ -22,11 +22,11 @@
 ## 断定
 | 断言 | 证据（text:行 + 原文逐字） | 结论 | 档位 |
 |---|---|---|---|
-| F1/F2/F6/F7 未入块 | text/ch25_25_john.txt:23 “Stop pacing,” Kimmy said irritably. | 补 B1/B3/B8/B10 | 阻断 |
-| B4 理解与关键词含引语外 safer for Claire | text/ch25_25_john.txt:44 “it was safer for Claire if they revealed the information after we’d rescued her.” | 扩入同段前三句 | 阻断 |
-| B6 why 含引语外 unexpected complication | text/ch25_25_john.txt:104 “There’s been an unexpected complication,” | 删块外分析，保留封锁事实 | 阻断 |
-| B11 关键词 This is where we leave you 不在引语 | text/ch25_25_john.txt:170 “This is where we leave you,” Hector said. | 扩入 Hector 指令并标跨段省略 | 阻断 |
-| B5 原引语末缺右引号 | text/ch25_25_john.txt:74 后文 “She’s your girlfriend, Kim.” | 补齐右引号 | 阻断 |
+| F1/F2/F6/F7 未入块 | text/ch25_25_john.txt:23 “Stop pacing,” Kimmy said irritably.；原文：““Stop pacing,” Kimmy said irritably. She was sitting in the makeshift cafeteria at the White Rose garrison while I practically wore a hole in the floor, pacing around the table. “You’re gonna drive me crazy, and I need to be focused today.”” | 补 B1/B3/B8/B10 | 阻断 |
+| B4 理解与关键词含引语外 safer for Claire | text/ch25_25_john.txt:44 “it was safer for Claire if they revealed the information after we’d rescued her.”；原文：“Ayanna had been shocked and horrified like we were, but she’d said it was safer for Claire if they revealed the information after we’d rescued her. I agreed. She’d made a copy of the drive for the White Rose and returned the original to me. I didn’t know if Claire would want it, but it had her father’s journal entries on it as well as the damning video, so I kept it safe. At home, our tech guy, Scott, would be able to open it for her. She might want to look at it someday.” | 扩入同段前三句 | 阻断 |
+| B6 why 含引语外 unexpected complication | text/ch25_25_john.txt:104 “There’s been an unexpected complication,”；原文：““There’s been an unexpected complication,” she said in greeting, and I tensed. “The Order struck last night and managed to blockade and occupy a couple roadways. We think the Sire is trying to keep it quiet, since there’s been no official announcement. Some of the military has been diverted to try to force them out, but so far, they haven’t been successful.”” | 删块外分析，保留封锁事实 | 阻断 |
+| B11 关键词 This is where we leave you 不在引语 | text/ch25_25_john.txt:170 “This is where we leave you,” Hector said.；原文：““This is where we leave you,” Hector said. “We’ll stand at the elevator to stop anyone coming up. But there are no guarantees. When we leave, barricade the door. Do not come out for anything until you hear my signal.”” | 扩入 Hector 指令并标跨段省略 | 阻断 |
+| B5 原引语末缺右引号 | text/ch25_25_john.txt:74 后文 “She’s your girlfriend, Kim.”；原文：“Kimmy had been spending most of her free time in Ayanna’s office, often with the door shut. They were awfully cozy anytime I saw them together, to the point that I started to avoid them because it made me miss Claire more.” | 补齐右引号 | 阻断 |
 
 ## 已核实为正确
 - 四天：`it’d been four without a word` 原文“text/ch25_25_john.txt:35”。

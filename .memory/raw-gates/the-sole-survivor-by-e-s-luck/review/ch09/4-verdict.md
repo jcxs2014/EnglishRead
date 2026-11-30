@@ -25,14 +25,14 @@
 ## 断定
 | 断言 | 证据（text:行 + 原文逐字） | 结论 | 档位 |
 |---|---|---|---|
-| F1/F2/F4/F6 未入块 | text/ch09_9_claire.txt:17：“Hamilton escorted me”；29：“a small table for two”；65：“I apologize.”；113：“my competitors…counterparts overseas.” | 已补 B1/B2/B7 | 阻断 |
-| B6 why 含块外 You're learning | 原引语 text/ch09_9_claire.txt:152 未含该句 | 已改为公司史与竞争者的衔接 | 阻断 |
-| B7 why 含块外 Silly girl | 原引语 text/ch09_9_claire.txt:176 未含该句 | 已改为投资/入住的时间对照 | 阻断 |
-| B8 why 含块外 swirling wine | 原引语未含该动作；text/ch09_9_claire.txt:182 有 swirling the wine in his glass | 已扩入引语 | 阻断 |
-| B5 why 引用 no further force | 原文为 didn’t allow any further force，text/ch09_9_claire.txt:71 | 已逐字改 any further force | 阻断 |
-| B6 理解含块外 Nothing was ever confirmed，why 含块外 shrugged | text/ch09_9_claire.txt:104 两句均在原引语外 | 已删块外信息，改析 know/simply | 阻断 |
-| B11 提示含块外 Operation Abandon Ship | text/ch09_9_claire.txt:182 本块无该名称 | 已改为不预支后文命名 | 阻断 |
-| B12 理解含块外起身/脸凑寸距 | text/ch09_9_claire.txt:194 仅有 hand wrapping around my wrist | 已收窄为握腕 | 阻断 |
+| F1/F2/F4/F6 未入块 | text/ch09_9_claire.txt:17：“Hamilton escorted me”；29：“a small table for two”；65：“I apologize.”；113：“my competitors…counterparts overseas.”；原文：“My first dinner with Julius was in the large formal dining room. Hamilton escorted me down the winding hallways encrusted with velvet, showing me to the formal dining room, which until now, I had never visited. The more casual dining room I’d seen was called the breakfast room, apparently, and was not suitably formal for me to dine with the Sire.” | 已补 B1/B2/B7 | 阻断 |
+| B6 why 含块外 You're learning | 原引语 text/ch09_9_claire.txt:152 未含该句；原文：““Very good. You’re learning,” Julius said with an ironic smile. “Now, you asked about my competitors. I told you I founded the Omega Corporation in the Old World. It began as a biotechnology company in what was, back then, called Silicon Valley. A place where tech companies clustered, and wealth flowed like wine.”” | 已改为公司史与竞争者的衔接 | 阻断 |
+| B7 why 含块外 Silly girl | 原引语 text/ch09_9_claire.txt:176 未含该句；原文：“He chuckled. “Silly girl, most people don’t. It took many years to build them, with billions of dollars of investment from a variety of sources. They were nearly ready for their first residents when the virus first appeared.”” | 已改为投资/入住的时间对照 | 阻断 |
+| B8 why 含块外 swirling wine | 原引语未含该动作；text/ch09_9_claire.txt:182 有 swirling the wine in his glass；原文：““No, that came out of necessity when it became clear that this was an apocalyptic event,” Julius said, swirling the wine in his glass. “We made a deal with the sitting governments: surrender all resources and sovereignty to us, and they would secure a place in one of our compounds as an elite political class with access to everything we had to offer.”” | 已扩入引语 | 阻断 |
+| B5 why 引用 no further force | 原文为 didn’t allow any further force，text/ch09_9_claire.txt:71；原文：“There was a long pause before Julius said, in a softer tone than I would’ve expected, “I had a feeling you’d come around. She just needs time to think on it, I told my staff. I knew no more punishment would be necessary once you’d come to your senses, which is why I didn’t allow any further force to be applied during your stay in the White Room.”” | 已逐字改 any further force | 阻断 |
+| B6 理解含块外 Nothing was ever confirmed，why 含块外 shrugged | text/ch09_9_claire.txt:104 两句均在原引语外；原文：“Julius shrugged. “Nothing was ever confirmed. But the world was so unstable at the time…for those of us in the know, it wasn’t terribly shocking to think that someone developed a bioweapon that simply got out of control. No weapon with such high lethality and transmissibility, once unleashed, could be contained.”” | 已删块外信息，改析 know/simply | 阻断 |
+| B11 提示含块外 Operation Abandon Ship | text/ch09_9_claire.txt:182 本块无该名称；原文：““No, that came out of necessity when it became clear that this was an apocalyptic event,” Julius said, swirling the wine in his glass. “We made a deal with the sitting governments: surrender all resources and sovereignty to us, and they would secure a place in one of our compounds as an elite political class with access to everything we had to offer.”” | 已改为不预支后文命名 | 阻断 |
+| B12 理解含块外起身/脸凑寸距 | text/ch09_9_claire.txt:194 仅有 hand wrapping around my wrist；原文：““You don’t necessarily demand riches, though I can tell you don’t mind them,” Julius said, his hand wrapping around my wrist. “But you demand information, and in some ways, dear girl, that’s a far heftier price.”” | 已收窄为握腕 | 阻断 |
 
 ## 已核实为正确
 - B12 唯一人际身体接触：`his hand wrapping around my wrist` 原文“text/ch09_9_claire.txt:194；自触 brushing my hair 不计”。

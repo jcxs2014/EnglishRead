@@ -27,15 +27,15 @@
 ## 断定
 | 断言 | 证据（text:行 + 原文逐字） | 结论 | 档位 |
 |---|---|---|---|
-| F1/F2/F3/F4/F5/F7 未入块 | text/ch11_11_claire.txt:20/26/38/53/65–77/167 对应 R1 锚点 | 已补 B1–B7/B12 | 阻断 |
-| B2 why 含块外多握几秒 | 原引语未含；text/ch11_11_claire.txt:116 有 held on for a couple extra seconds | 已扩入引语 | 阻断 |
-| B3 理解含块外赠镜/传家细节 | 原引语只到女儿死亡；text/ch11_11_claire.txt:131 有 This mirror was her most prized possession | 已扩引语 | 阻断 |
-| B4 理解含 Heritage Department 身份 | 原引语无；text/ch11_11_claire.txt:149 才出现 | 已删块外身份 | 阻断 |
-| B7 关键词 Julius won’t like it 不在引语 | text/ch11_11_claire.txt:74 有该句，原引语未选 | 已换块内关键词 | 阻断 |
-| B9 数字三名/数人受伤不在引语 | text/ch11_11_claire.txt:200 首句 | 已补入引语 | 阻断 |
-| B12 关键词 composed myself 不在引语 | 原引语从 Would I be my father’s daughter 起 | 已换块内关键词 | 阻断 |
-| B12 提示含块外 Sole Survivor | text/ch11_11_claire.txt:167 无该称呼 | 已改为礼仪面具 | 阻断 |
-| B14 why 把 I watched 写成 she watched 并虚构她也跳舞 | text/ch11_11_claire.txt:191 只有 I watched 与 they kept dancing | 已改观察位置并删跳舞断言 | 阻断 |
+| F1/F2/F3/F4/F5/F7 未入块 | text/ch11_11_claire.txt:20/26/38/53/65–77/167 对应 R1 锚点；原文：“Or at least it was for me, sitting at Julius’s table, watching as he gave a drawling speech at the podium about the fight against the Order, the disloyalty and disgrace of the White Rose Militia, and then, at last, about my efforts to act as an ambassador to them and a symbol of hope for all the people of the compounds. Of course, I’d done no such thing, but I was learning that it hardly mattered in that man’s world.” | 已补 B1–B7/B12 | 阻断 |
+| B2 why 含块外多握几秒 | 原引语未含；text/ch11_11_claire.txt:116 有 held on for a couple extra seconds；原文：““Welcome to the Delta, Claire Ainsley,” he said, his voice soft and warm. He wore a tweed jacket and a pocket watch, like he’d stepped out of a time machine. He reached for my hand, and when I shook it, he held on for a couple extra seconds, a kindly smile on his face. His palm was warm and dry, and he exuded a grandfatherly aura that I immediately felt charmed by.” | 已扩入引语 | 阻断 |
+| B3 理解含块外赠镜/传家细节 | 原引语只到女儿死亡；text/ch11_11_claire.txt:131 有 This mirror was her most prized possession；原文：““My daughter,” the old man began, but his voice briefly faltered. He cleared his throat and started again. “I lost my daughter in a skirmish with the Order when she was out on patrol. This mirror was her most prized possession, because it was passed down in our family for generations, even after the Fall. I thought, with your interest in history, you might enjoy it.”” | 已扩引语 | 阻断 |
+| B4 理解含 Heritage Department 身份 | 原引语无；text/ch11_11_claire.txt:149 才出现；原文：““Henry,” he replied. “I’m retired now, but I used to be assigned to oversee the entirety of the Heritage Department. I was a history professor in the Old World.”” | 已删块外身份 | 阻断 |
+| B7 关键词 Julius won’t like it 不在引语 | text/ch11_11_claire.txt:74 有该句，原引语未选；原文：““But we’re about to start,” I said, worried. “Julius won’t like it.”” | 已换块内关键词 | 阻断 |
+| B9 数字三名/数人受伤不在引语 | text/ch11_11_claire.txt:200 首句；原文：“Later that night, the news came: three protestors had been killed and several others injured. The report was that they were part of the White Rose, but when they showed footage of them before the military raid, they didn’t look like militia members to me. They looked like civilians, disorganized and outnumbered, but brave enough to still resist.” | 已补入引语 | 阻断 |
+| B12 关键词 composed myself 不在引语 | 原引语从 Would I be my father’s daughter 起；原文：“text/ch11_11_claire.txt:161 Would I be my father’s daughter if I pretended otherwise?” | 已换块内关键词 | 阻断 |
+| B12 提示含块外 Sole Survivor | text/ch11_11_claire.txt:167 无该称呼；原文：“So, I composed myself. I didn’t shed any tears. I straightened my back and gave him the same distant, dispassionate smile I’d given everyone all evening.” | 已改为礼仪面具 | 阻断 |
+| B14 why 把 I watched 写成 she watched 并虚构她也跳舞 | text/ch11_11_claire.txt:191 只有 I watched 与 they kept dancing；原文：“I watched the couples spinning round and round, seemingly unaware of the violence that lurked in every part of this compound. No matter what atrocities were committed in their names, they kept dancing.” | 已改观察位置并删跳舞断言 | 阻断 |
 
 ## 已核实为正确
 - B8 even after the Fall：`passed down in our family for generations, even after the Fall` 原文“text/ch11_11_claire.txt:131”。

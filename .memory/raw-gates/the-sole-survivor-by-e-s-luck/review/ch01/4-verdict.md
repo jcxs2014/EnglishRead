@@ -20,11 +20,11 @@
 ## 断定
 | 断言 | 证据（text:行 + 原文逐字） | 结论 | 档位 |
 |---|---|---|---|
-| 漏：灼烧审讯关键动作 | text/ch01_1_john.txt:65 “I moved behind him and pressed the hot blade…” | 新增 B4 | 阻断 |
-| 漏：中暑倒地与被照顾 | text/ch01_1_john.txt:176 “Someone threw cool water…” | 新增 B8 | 阻断 |
-| B5 分析指向引语外 superhuman | text/ch01_1_john.txt:146；原引语不含该句 | 分析收窄到海滩失败 | 阻断 |
-| B6 分析含引语外 avoided Kimmy | text/ch01_1_john.txt:128；原引语不含 | 删除块外判断 | 阻断 |
-| B7 分析写“追—喊”但引语只有“躲—拒—离” | text/ch01_1_john.txt:263–269 | 改为三镜头 | 阻断 |
+| 漏：灼烧审讯关键动作 | text/ch01_1_john.txt:65 “I moved behind him and pressed the hot blade…”；原文：“I moved behind him and pressed the hot blade to the sole of his foot. His scream of agony was instant, and I waited a second before moving the blade lower, burning him again. I repeated the process until he was shaking and sobbing uncontrollably.” | 新增 B4 | 阻断 |
+| 漏：中暑倒地与被照顾 | text/ch01_1_john.txt:176 “Someone threw cool water…”；原文：“Someone threw cool water on my face, scaring the crap out of me, and I bolted upright. Kimmy pressed her hands against my chest, preventing me from getting up. My knife lay in the dirt next to me; luckily, I hadn’t fallen on it.” | 新增 B8 | 阻断 |
+| B5 分析指向引语外 superhuman | text/ch01_1_john.txt:146；原引语不含该句；原文：“She was wrong, though. I wasn’t superhuman. When they’d stolen her away from me on that beach, practically out of my arms, I’d failed at my most basic job. Now, I was useless, stuck on the outside. Every second, I was aware of what could be happening to Claire, what horrible shit they might be doing to her. Every second I couldn’t get to her was a second she might be suffering. I failed to protect her, and now, I was failing even harder by not finding a way into this fucking fortress.” | 分析收窄到海滩失败 | 阻断 |
+| B6 分析含引语外 avoided Kimmy | text/ch01_1_john.txt:128；原引语不含；原文：“If I was being honest with myself, I was avoiding Kimmy. Going back to wilderness living meant hunting more often again, so I had an excuse.” | 删除块外判断 | 阻断 |
+| B7 分析写“追—喊”但引语只有“躲—拒—离” | text/ch01_1_john.txt:263–269；原文：“I squeezed my eyes shut and moved out of her reach. … “Don’t touch me,” I said in a deathly whisper. … She hesitated, and I took the opportunity to leave, to get lost in the woods once again.” | 改为三镜头 | 阻断 |
 | B6 读者提示引用块外 We will | text/ch01_1_john.txt:239 | 改为章内 contrast | 提示 |
 
 ## 已核实为正确

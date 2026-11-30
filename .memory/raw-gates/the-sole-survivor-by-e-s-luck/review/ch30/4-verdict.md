@@ -26,12 +26,12 @@
 ## 断定
 | 断言 | 证据（text:行 + 原文逐字） | 结论 | 档位 |
 |---|---|---|---|
-| F1/F2/F4/F7/F8 关键节点未入块 | text/ch30_30_john.txt:17 “they blew it up” / :32 “lift Claire onto the stretcher” / :96 “makeshift field hospital” / :217 “I just needed stitches” / :265 “then you have to go” | 补 B1/B3/B5/B10/B13 | 阻断 |
-| B7 中文含块外 sterile environment | text/ch30_30_john.txt:181 “And without a sterile environment, the risk of infection is high.” | 收窄到断供与伤员超额 | 阻断 |
-| B6 why 把病因归到 CPR，引语只到断肋 | text/ch30_30_john.txt:142 “one of your broken ribs punctured it” | 改为断肋刺肺的新危险 | 阻断 |
-| B12 why 编造 Julius 长子对照 | /usr/bin/grep -Rni -E 'Julius.*(eldest\|firstborn\|oldest)\|(eldest\|firstborn\|oldest).*Julius' text；输出空，rc=1 | 删除整项无据对照 | 阻断 |
-| B8 原对话 5 句 | text/ch30_30_john.txt:199 “That there’s no hope? That I have to sit here and watch her die?” | 改取 Kimmy 同段三句回应 | 阻断 |
-| B13 原 Ayanna 台词 5 句 | text/ch30_30_john.txt:313 “So, you should go. All of you.” | 改取 line265 三句，保留回家与 Kimmy 同行 | 阻断 |
+| F1/F2/F4/F7/F8 关键节点未入块 | text/ch30_30_john.txt:17 “they blew it up” / :32 “lift Claire onto the stretcher” / :96 “makeshift field hospital” / :217 “I just needed stitches” / :265 “then you have to go”；原文：“As it turned out, the last of Hamilton’s crew had made it to the Order’s blockade, and rather than waste time fighting their way through, they blew it up. I remembered what Claire had said about the vault being bomb-proof, and I half-carried, half-dragged her in there to shelter us.” | 补 B1/B3/B5/B10/B13 | 阻断 |
+| B7 中文含块外 sterile environment | text/ch30_30_john.txt:181 “And without a sterile environment, the risk of infection is high.”；原文：“Kimmy paced in a circle. “I don’t have the things I’d need. The Delta has been starving the White Rose of medical supplies on purpose. We don’t have much more than the basics, and now adding civilian casualties into the mix…there’s not enough to go around. And without a sterile environment, the risk of infection is high.”” | 收窄到断供与伤员超额 | 阻断 |
+| B6 why 把病因归到 CPR，引语只到断肋 | text/ch30_30_john.txt:142 “one of your broken ribs punctured it”；原文：““Your left lung has collapsed,” she said, and my stomach dropped. “There’s no entrance wound, so my guess is that one of your broken ribs punctured it. That’s why you’re having trouble breathing.”” | 改为断肋刺肺的新危险 | 阻断 |
+| B12 why 编造 Julius 长子对照 | /usr/bin/grep -Rni -E 'Julius.*(eldest\；原文：“text/ch30_30_john.txt:272 Because my mother loved them. She told me that in the Old World, white roses symbolized purity in the face of evil, and resistance to oppression and violence. I’ve never forgotten it.” | firstborn\ | oldest)\ | (eldest\ | firstborn\ | oldest).*Julius' text；输出空，rc=1 | 删除整项无据对照 | 阻断 |
+| B8 原对话 5 句 | text/ch30_30_john.txt:199 “That there’s no hope? That I have to sit here and watch her die?”；原文：““So, what then, Kim?” I demanded, temper flaring. “What are you telling me? That there’s no hope? That I have to sit here and watch her die?”” | 改取 Kimmy 同段三句回应 | 阻断 |
+| B13 原 Ayanna 台词 5 句 | text/ch30_30_john.txt:313 “So, you should go. All of you.”；原文：““It is,” Ayanna murmured, in a way that felt way too intimate for an audience. “All things are a risk. But this is her best chance. So, you should go. All of you.”” | 改取 line265 三句，保留回家与 Kimmy 同行 | 阻断 |
 | F3 医院封锁源段五句，任何三句不足 30 词 | text/ch30_30_john.txt:35 “The Order has it blocked off.” | 导航保留，不硬凑 | 提示 |
 | F6 三日/两日分属自然段，不能跨段缝合 | text/ch30_30_john.txt:190 “It’s three days on horseback.” / :193 “Ghost can make it in two” | 导航与 B8 提示保留 | 提示 |
 

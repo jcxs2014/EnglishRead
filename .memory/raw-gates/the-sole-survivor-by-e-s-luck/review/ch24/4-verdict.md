@@ -25,16 +25,16 @@
 ## 断定
 | 断言 | 证据（text:行 + 原文逐字） | 结论 | 档位 |
 |---|---|---|---|
-| F2/F4/F6/F8 未入块 | text/ch24_24_claire.txt:68/107/180/390 | 补 B2/B3/B6/B14 | 阻断 |
-| B2 原 5 句 76 词且混入后续判词 | text/ch24_24_claire.txt:68/86 | 已拆，只留返回与沉默；判词列提示 | 阻断 |
-| B3 原 4 句，删 Okay 后仅 25 词 | text/ch24_24_claire.txt:107 “I’ll bring news in the morning.” | 改取后续叫醒/晚宴两句；召集小队列提示 | 阻断 |
+| F2/F4/F6/F8 未入块 | text/ch24_24_claire.txt:68/107/180/390；原文：“An hour later, we arrived back at the house. Hamilton had been quiet the entire way back. When he’d watched the video, deep underground in the archives, his face had twisted in horror, and then he’d gone stoic and silent. I worried about his mindset, but I had no doubt that he believed me now, and that the wheels in his head were spinning.” | 补 B2/B3/B6/B14 | 阻断 |
+| B2 原 5 句 76 词且混入后续判词 | text/ch24_24_claire.txt:68/86；原文：“An hour later, we arrived back at the house. Hamilton had been quiet the entire way back. When he’d watched the video, deep underground in the archives, his face had twisted in horror, and then he’d gone stoic and silent. I worried about his mindset, but I had no doubt that he believed me now, and that the wheels in his head were spinning.” | 已拆，只留返回与沉默；判词列提示 | 阻断 |
+| B3 原 4 句，删 Okay 后仅 25 词 | text/ch24_24_claire.txt:107 “I’ll bring news in the morning.”；原文：““Okay,” he said, getting to his feet. “I’m going to gather up my squad and show them the evidence. You get some rest; you’ve earned it. I’ll bring news in the morning.”” | 改取后续叫醒/晚宴两句；召集小队列提示 | 阻断 |
 | F4 召集小队与早晨消息未单列入块 | text/ch24_24_claire.txt:107 “I’m going to gather up my squad and show them the evidence.” | B3 提示与导航保留 | 提示 |
-| B4 原 5 句 | text/ch24_24_claire.txt:124/133 | 已缩为举报与伪装 3 句 | 阻断 |
-| B6 原 4 句；删 honour 后仅 25 词 | text/ch24_24_claire.txt:180 “His smile took on a much more sinister edge.” | 改取阴险笑容/不祝酒/任命三句并标省略 | 阻断 |
-| B7 理解含块外兔子论 | text/ch24_24_claire.txt:192 后文 | 已收窄到生育/优越基因 | 阻断 |
-| B12 原 8 句 | text/ch24_24_claire.txt:303/312 | 已缩为命名错误/昵称/失望 3 句；父子问答列提示 | 阻断 |
-| B14 原 5 句 | text/ch24_24_claire.txt:390/396 | 已删 My heart stopped，保 3 句 | 阻断 |
-| B11 提示误引 breed like rabbits | 本块无该短语 | 已改为植入体等级 | 阻断 |
+| B4 原 5 句 | text/ch24_24_claire.txt:124/133；原文：“Hamilton gave a short nod. “Here’s what we have to do: you have to let me turn you in.”” | 已缩为举报与伪装 3 句 | 阻断 |
+| B6 原 4 句；删 honour 后仅 25 词 | text/ch24_24_claire.txt:180 “His smile took on a much more sinister edge.”；原文：“His smile took on a much more sinister edge. “We’re celebrating.” He raised his wine glass in a toast that I didn’t match. “The Sole Survivor is to become a handmaiden of the Sire. A great honour.”” | 改取阴险笑容/不祝酒/任命三句并标省略 | 阻断 |
+| B7 理解含块外兔子论 | text/ch24_24_claire.txt:192 后文；原文：““Handmaidens of the Sire bear my children,” he said, twirling his wine glass between his fingers, as though this were a casual conversation between friends. “I believe that extraordinary people must have many children to pass on their superior genes. Indeed, the scourge of our world is that the lowest of the low tend to be the ones who breed like rabbits. I’ve always endeavoured to save humanity from its own mediocrity; the compounds are proof of that. My children are another.”” | 已收窄到生育/优越基因 | 阻断 |
+| B12 原 8 句 | text/ch24_24_claire.txt:303/312；原文：“I’d struck a nerve, judging by the way Julius’s jaw tightened. “Did you know his name is really Julius? His mother insisted at the time. One of the few mistakes I’ve made in my life. Yet now he’s only known by that ridiculous nickname he’s given himself—a reference few will recognize in this day and age. He was always a disappointment.”” | 已缩为命名错误/昵称/失望 3 句；父子问答列提示 | 阻断 |
+| B14 原 5 句 | text/ch24_24_claire.txt:390/396；原文：“There was no wound—only clear, smooth skin. It was as if it’d never existed.” | 已删 My heart stopped，保 3 句 | 阻断 |
+| B11 提示误引 breed like rabbits | 本块无该短语；原文：“text/ch24_24_claire.txt:291 Thanks to their implants, he and his fellow soldiers were immune, but the Wastelanders were not. One by one, they died, and everything those traitors thought they were trying to build collapsed with them.” | 已改为植入体等级 | 阻断 |
 
 ## 已核实为正确
 - B6 toast：`toast that I didn’t match` 原文“text/ch24_24_claire.txt:180”。
