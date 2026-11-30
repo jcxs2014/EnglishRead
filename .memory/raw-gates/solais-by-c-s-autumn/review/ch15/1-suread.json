@@ -1,0 +1,72 @@
+{
+ "chapter": "ch15",
+ "file": "text/ch15_breakfast and blue sand.txt",
+ "pov": "第一人称，叙述者为 Sterling（可变为兽形/狼形的变身者，此章以人形出现在 Caspian 家中）",
+ "facts": [
+  {
+   "action": "Caspian 推开前门后停住、背对 Sterling，肩膀绷紧",
+   "start": 28,
+   "end": 83,
+   "quote": "Caspian pushes the front door open, but then hesitates."
+  },
+  {
+   "action": "Caspian 问 Sterling 是否以前见过，Sterling 心里一沉但选择不撒谎",
+   "start": 1350,
+   "end": 1397,
+   "quote": "My heart sinks, but I choose not to lie to him."
+  },
+  {
+   "action": "Caspian 说 Sterling 让他觉得熟悉，用的是「feel」而不是「look」",
+   "start": 1687,
+   "end": 1730,
+   "quote": "Caspian used the word ‘feel’ and not ‘look’"
+  },
+  {
+   "action": "灰猫走进厨房，见到 Sterling 后弓背、嘶叫并倒退着离开",
+   "start": 2040,
+   "end": 2096,
+   "quote": "A grey cat strolls in, her back arching when she sees me"
+  },
+  {
+   "action": "Caspian 拍了拍 Sterling 的肩膀让他坐下，说由他来做吃的",
+   "start": 3206,
+   "end": 3241,
+   "quote": "“Sit down. I’ll make us something.”"
+  },
+  {
+   "action": "两人一起做 French Toast，Caspian 让他切 croissants",
+   "start": 3563,
+   "end": 3612,
+   "quote": "“We’ll do it together. Do you like French Toast?”"
+  },
+  {
+   "action": "Caspian 请求 Sterling 不要把海狮的事告诉任何人",
+   "start": 10550,
+   "end": 10594,
+   "quote": "can you not tell anyone about the sea lions?"
+  },
+  {
+   "action": "Sterling 在海滩灯塔阴影下挖沙，挖到一片大理石纹理的蓝色沙，手臂刺痛、脑中响起声音、胸口作痛",
+   "start": 12676,
+   "end": 12712,
+   "quote": "a patch of strange marbled blue sand"
+  }
+ ],
+ "relations": [
+  "Sterling 与 Caspian 的主客/室友关系：Sterling 进门先问 \"“Is your roommate home?” I ask.\"（Caspian 说室友 \"But he will be…um…soon.\"）",
+  "Caspian 与祖父 Pops：Caspian 说祖父以前让山羊进屋 — \"Pops…uh, my grandfather used to let the goats in the house\"",
+  "Caspian 与祖父的赠礼/职业：\"My grandfather bought it for me because I’m a baker.\"",
+  "Caspian 与 Sterling 之间形成的保密承诺：\"can you not tell anyone about the sea lions?\""
+ ],
+ "numbers": [
+  "hundreds of years — \"flick through my hundreds of years of memories\"",
+  "two slices of fried pastry — \"plates up two slices of fried pastry\"",
+  "two glasses of water — \"two glasses of water\"",
+  "two chairs — \"an old rusty table and two chairs\""
+ ],
+ "turning_points": [
+  "Caspian 问「Have we met before?」，Sterling 选择不撒谎（\"My heart sinks, but I choose not to lie to him.\"），Caspian 回应说他只让自己觉得熟悉（\"Caspian used the word ‘feel’ and not ‘look’\"）。",
+  "Caspian 请求保密海狮，Sterling 答应只把发现告诉他一个人（\"I tell only you what I find\"）。",
+  "Sterling 在海滩挖到蓝砂后手臂刺痛、脑中听见声音，随后最大的海狮把沙推回他挖的坑里（\"push a mound of sand into the hole\"），他意识到 \"I’ve seen this sand before.\""
+ ]
+}

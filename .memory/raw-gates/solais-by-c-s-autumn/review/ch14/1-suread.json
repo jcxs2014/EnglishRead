@@ -1,0 +1,73 @@
+{
+ "chapter": "ch14",
+ "file": "text/ch14_sunday morning.txt",
+ "pov": "第一人称，叙述者为 Caspian（面包师、在自家农场养羊与山羊和猫的人）",
+ "facts": [
+  {
+   "action": "Caspian 醒来，梦见有东西在树林里追他",
+   "start": 143,
+   "end": 179,
+   "quote": "I had the strangest dream last night"
+  },
+  {
+   "action": "Caspian 抬手看着掌心的疤，想起那晚的事，也想起自己活了下来",
+   "start": 1043,
+   "end": 1100,
+   "quote": "My palm tingles and I lift it into the air in front of me"
+  },
+  {
+   "action": "Caspian 想起「The Beast of the Sea saved me」并笑出声，怪 Kiernan 把这念头植进他心里",
+   "start": 1214,
+   "end": 1244,
+   "quote": "The Beast of the Sea saved me."
+  },
+  {
+   "action": "Bagel 跳上床拱他，大声叫唤（Caspian 说她这样叫表示饿了）",
+   "start": 1443,
+   "end": 1497,
+   "quote": "Bagel jumps onto the bed and nudges me, meowing loudly"
+  },
+  {
+   "action": "Caspian 在心里盘点要照料的活物：二十只羊、两只羊和这只猫",
+   "start": 1654,
+   "end": 1710,
+   "quote": "there are still twenty hungry sheep, two demanding goats"
+  },
+  {
+   "action": "Sterling 出现在谷仓敞开的门口，跟他打招呼，吓了 Caspian 一跳",
+   "start": 4930,
+   "end": 4985,
+   "quote": "“Morning,” a voice from behind me greets, and I startle"
+  },
+  {
+   "action": "Caspian 拒绝帮助后，Sterling 不理会他，拿起铲子继续清理他刚才清的那块地",
+   "start": 7094,
+   "end": 7147,
+   "quote": "Sterling ignores my response and picks up the shovel."
+  },
+  {
+   "action": "Sterling 告诉 Caspian，海狮们全都躲进了沙子里避难",
+   "start": 8364,
+   "end": 8408,
+   "quote": "They burrowed into the sand to take shelter."
+  }
+ ],
+ "relations": [
+  "Caspian 与祖父 Pops：Pops 在他十九岁生日时去城里市场给他买了这件 T 恤 — \"Pops bought it for me for my nineteenth birthday\"",
+  "Caspian 的祖辈：祖父母曾经营农场，Nana 去世后 Pops 卖掉所有牲畜 — \"It was after Nana passed that Pops sold all the animals\"",
+  "Caspian 与父母：父母和开发商都认为他没有能力管好自己的生活 — \"my own parents don’t think I’m competent enough\"",
+  "Caspian 与 Sterling：Sterling 是来他农场干活的外人 — \"he’s on my farm to work, not to be hit on\""
+ ],
+ "numbers": [
+  "twenty hungry sheep — \"there are still twenty hungry sheep, two demanding goats\"",
+  "two demanding goats — \"there are still twenty hungry sheep, two demanding goats\"",
+  "twenty Shetland sheep — \"There are twenty Shetland sheep on the farm\"",
+  "nineteenth birthday — \"Pops bought it for me for my nineteenth birthday\"",
+  "six feet tall — \"He must be well over six feet tall\""
+ ],
+ "turning_points": [
+  "Caspian 醒来后觉得这次残留的感觉不让人害怕，第一次觉得「I think I may just be okay.」",
+  "Sterling 带来海狮没死的消息：\"They burrowed into the sand to take shelter.\"（Caspian 一度惊慌：\"What do you mean, gone?\"）",
+  "Sterling 说 \"“Come on. I’m going to feed you.”\"，Caspian 嘴硬说「“Absolutely not,” I lie」，随后改口允许他进屋并说 \"I’ll let you make me breakfast.\""
+ ]
+}

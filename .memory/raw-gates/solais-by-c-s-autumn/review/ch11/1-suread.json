@@ -1,0 +1,73 @@
+{
+ "chapter": "ch11",
+ "file": "text/ch11_the book of cryptids.txt",
+ "pov": "第一人称，叙述者 Caspian Brody（面包店老板、农场与灯塔主人，文中称已故祖父为 Pops）",
+ "facts": [
+  {
+   "action": "Kiernan 拿着一本被留在面包店免费小图书箱里的书走到柜台前",
+   "quote": "coming around the counter with a book in his hand",
+   "start": 57,
+   "end": 106
+  },
+  {
+   "action": "书名是 Cryptids of the Land and Sea: A Comprehensive Guide to Cryptids in the United Kingdom",
+   "quote": "Cryptids of the Land and Sea: A Comprehensive Guide",
+   "start": 295,
+   "end": 346
+  },
+  {
+   "action": "Caspian 催促 Kiernan 翻到第五十四页",
+   "quote": "“Turn to page fifty-four,” I say",
+   "start": 732,
+   "end": 764
+  },
+  {
+   "action": "第五十四页上有一幅彩色放大的插图，画的是 Caspian 梦里那只怪兽",
+   "quote": "what is most certainly the beast from my dreams",
+   "start": 921,
+   "end": 968
+  },
+  {
+   "action": "Kiernan 断定书上这只怪兽就是救过 Caspian 的那一只，并说 Pops 讲过这个故事",
+   "quote": "“That must be the one that saved you,” Kiernan says",
+   "start": 1862,
+   "end": 1913
+  },
+  {
+   "action": "Mrs. Lawrence 讲述 Lottie 在邮局看见一个陌生男人朝堤道走去",
+   "quote": "she saw him walking towards the causeway a few nights ago",
+   "start": 6298,
+   "end": 6355
+  },
+  {
+   "action": "Eugene Campbell 走到柜台前说话，手指摆弄着脖子上挂着的一个蓝色小玻璃坠子",
+   "quote": "fiddling with a tiny blue glass hanging from his neck",
+   "start": 9324,
+   "end": 9377
+  },
+  {
+   "action": "Caspian 对 Eugene 明说农场、灯塔、土地都不卖，不接受谈判",
+   "quote": "Not my farm, or my lighthouse, or my land.",
+   "start": 10533,
+   "end": 10575
+  }
+ ],
+ "relations": [
+  "Kiernan 与 Caspian：Kiernan 是 Caspian 的朋友，文中称他为「Cass」 :: moving away from my friend and the book",
+  "Pops 与 Caspian／Kiernan：Pops 曾向他们讲过这只怪兽的传说，Kiernan 认为 Pops 也会相信这故事 :: And Pops would have too.",
+  "Mrs. Lawrence 与其丈夫 Tony：她说 Tony 是她唯一在意的男人 :: “Tony is the only man for me.",
+  "Eugene Campbell 与 Lucien：Lucien 是 Eugene 带来的两名男子之一，被 Eugene 直呼其名 :: The locals are so hostile here, Lucien."
+ ],
+ "numbers": [
+  "fifty-four :: Turn to page fifty-four",
+  "October 1985 :: taken by Thomas McKinney in October 1985",
+  "late sixties :: She and her husband are in their late sixties",
+  "twenty something years ago :: moved here twenty something years ago",
+  "five-eight :: Straightening to my full five-eight height"
+ ],
+ "turning_points": [
+  "Kiernan 带来《Cryptids of the Land and Sea》，Caspian 翻到第五十四页，看到与梦中怪兽完全对应的彩色插图",
+  "Mrs. Lawrence 提到村里来了个「新手」，并说 Lottie 曾看见他走向堤道",
+  "Eugene Campbell 一行进店施压，Caspian 拒绝出售农场与灯塔，Eugene 表面应承后离开，Caspian 却觉得「太容易了」"
+ ]
+}

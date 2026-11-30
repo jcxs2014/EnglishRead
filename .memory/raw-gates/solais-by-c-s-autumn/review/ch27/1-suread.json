@@ -1,0 +1,73 @@
+{
+ "chapter": "ch27",
+ "file": "text/ch27_three questions.txt",
+ "pov": "第一人称，叙述者是 Caspian（人类，男）；Sterling 是他的 “mate”",
+ "facts": [
+  {
+   "action": "Caspian 抱着猫 Bagel 说她早就知道 Sterling 是什么",
+   "start": 649,
+   "end": 689,
+   "quote": "“You knew,” I say, rubbing her soft fur."
+  },
+  {
+   "action": "Caspian 说自己活了二十七年，一直以为怪物只是童话",
+   "start": 875,
+   "end": 931,
+   "quote": "twenty-seven years believing was nothing but a fairytale"
+  },
+  {
+   "action": "Caspian 在厨房台面上发现一朵黄玫瑰并插进长颈花瓶",
+   "start": 2948,
+   "end": 3000,
+   "quote": "a rose on the counter, though. A single yellow rose."
+  },
+  {
+   "action": "Kiernan 建议 Caspian 先弄清对方保守秘密的原因再决定去留",
+   "start": 7497,
+   "end": 7553,
+   "quote": "people hold things back because they think they have to."
+  },
+  {
+   "action": "Caspian 承认自己爱上 Sterling，低着头嘴角带笑",
+   "start": 8047,
+   "end": 8089,
+   "quote": "dipping my head as a smile tugs at my lips"
+  },
+  {
+   "action": "Caspian 在储藏室整理货架时感觉到 Sterling 靠近，身体先于眼睛作出反应",
+   "start": 9111,
+   "end": 9169,
+   "quote": "I’m reorganising the shelves in the pantry that I feel it."
+  },
+  {
+   "action": "Sterling 出现在面包房，对 Caspian 的背影说 “It’s tomorrow”",
+   "start": 9499,
+   "end": 9542,
+   "quote": "Sterling says to my back before I can speak"
+  },
+  {
+   "action": "Caspian 叫 Sterling 留下来，留在自己身边",
+   "start": 10319,
+   "end": 10340,
+   "quote": "“Stay here. With me.”"
+  }
+ ],
+ "relations": [
+  "Caspian 得知 Sterling 当日曾想救 Pops 却未能如愿：“he tried to save Pops and he couldn’t”",
+  "Caspian 与朋友 Kiernan 的默契：“My eyes meet my friend’s and he tips his chin in a subtle nod.”",
+  "Caspian 与 Bagel（猫）相伴而眠：“Next to me, Bagel stretches out, her stomach on display”",
+  "Sterling 与 Caspian 的 “mate” 之名在 Caspian 脑中反复出现：“the more I hear that word in my head. Mate. Mate. Mate.”"
+ ],
+ "numbers": [
+  "twenty-seven years —— “spent twenty-seven years believing was nothing but a fairytale”",
+  "one station —— “It only tunes into one station”",
+  "the past year —— “offer traditional afternoon teas for the past year”",
+  "three bistro tables —— “With only three bistro tables”",
+  "well past noon —— “it’s well past noon and Sterling is still here”"
+ ],
+ "turning_points": [
+  "Caspian 认清怪物为真，并向 Kiernan 承认自己爱 Sterling（回答 “Yeah.”）；Kiernan 劝他先查清对方隐瞒的理由再决定。",
+  "Sterling 按约在次日清晨出现在面包房履约 “It’s tomorrow”，Caspian 反过来留他：“Stay here. With me.”",
+  "打烊、已过中午，Sterling 邀 Caspian 散步并伸出手，章末以三个问题收束：“Do you still trust me?” / “Do you still want me?” / “Will you let me love you?”"
+ ]
+}

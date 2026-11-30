@@ -1,0 +1,73 @@
+{
+ "chapter": "ch36",
+ "file": "text/ch36_the monster in the mirror.txt",
+ "pov": "第一人称，叙述者 Caspian（被 Sterling 称为 Caspian、Cas）",
+ "facts": [
+  {
+   "action": "Sterling 走到 Caspian 身边的水边，握住他的手",
+   "start": 68,
+   "end": 122,
+   "quote": "Sterling’s eyes glow green, his hand sliding into mine"
+  },
+  {
+   "action": "Caspian 说自己是回家了（因 Sterling 在此）",
+   "start": 533,
+   "end": 583,
+   "quote": "I turn and smile at him. “You’re right. I am home."
+  },
+  {
+   "action": "Caspian 跑进海里，身体变出粗尾巴与两只巨鳍",
+   "start": 1192,
+   "end": 1243,
+   "quote": "And then I run, diving into the waves, a thick tail"
+  },
+  {
+   "action": "Caspian 睁眼醒来，发现自己躺在床上，身下是粗糙的绿毯子",
+   "start": 1472,
+   "end": 1522,
+   "quote": "I’m on a bed, a scratchy green blanket at my back."
+  },
+  {
+   "action": "Sterling 告诉 Caspian 那不是梦：Caspian 差点死掉，在沙滩上醒来后又昏过去",
+   "start": 2428,
+   "end": 2484,
+   "quote": "You nearly died. You woke up on the beach but passed out"
+  },
+  {
+   "action": "Caspian 低头看见自己不再是人类的脚，而是两只大爪（身上有橙色鳞片与尾巴）",
+   "start": 4136,
+   "end": 4188,
+   "quote": "In place of my socked human feet are two large paws."
+  },
+  {
+   "action": "Sterling 向 Caspian 道歉，承认这是救他的唯一办法",
+   "start": 4660,
+   "end": 4705,
+   "quote": "“I’m sorry. It was the only way to save you.”"
+  },
+  {
+   "action": "Caspian 得知 Kiernan 在三天之内清理了农舍废墟",
+   "start": 11739,
+   "end": 11775,
+   "quote": "“You did all of this in three days?”"
+  }
+ ],
+ "relations": [
+  "Sterling 与 Caspian 互称 mate：Not now, my mate. Your friend is feeding the goats",
+  "Sterling 把 Caspian 变成怪物以救他： “I’m sorry. It was the only way to save you.”",
+  "Kiernan 是 Caspian 的朋友：What would I do without you? You’ve always been my rock.",
+  "Kiernan 与 Lucien 亲密（Kiernan 搂住 Lucien 的腰）：Kiernan wraps his arms around his waist"
+ ],
+ "numbers": [
+  "THIRTY-FIVE —— 章节标题：THIRTY-FIVE",
+  "two-day old stubble —— 上下文：finding nothing but two-day old stubble",
+  "Three days. —— 上下文：“Three days.”",
+  "less than five bites —— 上下文：in less than five bites it’s gone",
+  "three points down one side —— 上下文：It’s thinner, with three points down one side and a tapered end."
+ ],
+ "turning_points": [
+  "Caspian 醒来后发现自己是长着橙色鳞片与尾巴的怪物：I’m a monster. A beautiful monster with glowing orange eyes and orange scales.",
+  "Sterling 承认是自己把 Caspian 变成怪物以救他性命： “I’m sorry. It was the only way to save you.”",
+  "Kiernan 透露三天内清理了农舍废墟，并当面引出一直跟踪 Caspian 的 Lucien： “You did all of this in three days?”"
+ ]
+}

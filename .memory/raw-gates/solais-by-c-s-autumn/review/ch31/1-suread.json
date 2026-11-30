@@ -1,0 +1,73 @@
+{
+ "chapter": "ch31",
+ "file": "text/ch31_the blue sand.txt",
+ "pov": "第一人称，叙述者是 Caspian（面包师、农场主）",
+ "facts": [
+  {
+   "action": "醒来后向身旁伸手找 Sterling，只摸到凉床单",
+   "start": 84,
+   "end": 144,
+   "quote": "bump against a hard, warm body, but only finding cool sheets"
+  },
+  {
+   "action": "打开谷仓围栏门，把山羊放出去",
+   "start": 1574,
+   "end": 1629,
+   "quote": "I open the gate of the paddock and usher the goats out."
+  },
+  {
+   "action": "在海滩找到蹲着把双手埋进沙堆的 Sterling，最大的那只海狮在他身旁",
+   "start": 1753,
+   "end": 1806,
+   "quote": "on his haunches, hands buried deep in a mound of sand"
+  },
+  {
+   "action": "Sterling 说触碰灰蓝色沙丘像被上千只蜜蜂蜇、头里有嗡嗡声，并说那会强制引发一次痛苦的变身",
+   "start": 2596,
+   "end": 2644,
+   "quote": "It stings, like a thousand bees breaking my skin"
+  },
+  {
+   "action": "母海狮用鼻子碰沙，白色毛皮间渗出蓝色斑块，她不痛也不变身",
+   "start": 3370,
+   "end": 3412,
+   "quote": "the matriarch touches her nose to the sand"
+  },
+  {
+   "action": "叙述者把手掌按在蓝色沙丘上，除指缝间的泥土感外没有任何异常",
+   "start": 4110,
+   "end": 4167,
+   "quote": "I press my palm to the mound, burying it beneath the sand"
+  },
+  {
+   "action": "面包店里角落悬着长翅膀的影子生物，它飞上天花板后落下，两只带爪的脚着地",
+   "start": 7400,
+   "end": 7448,
+   "quote": "flies up to the ceiling and then drops back down"
+  },
+  {
+   "action": "叙述者翻到怪类图鉴里 Sterling 的照片，随后锁门翻牌，向 Kiernan 讲出影子与 Sterling 的全部真相",
+   "start": 8785,
+   "end": 8821,
+   "quote": "By the time I’ve told him everything"
+  }
+ ],
+ "relations": [
+  "Sterling 是叙述者的恋人 —— 「My love. Because that’s what he is.」",
+  "Sterling 与叙述者之间有身体上的感应（胸腔里的两次心跳） —— 「That strange double beat in my chest is a signal」",
+  "Kiernan 是叙述者的挚友 —— 「my eyes land on my best friend」",
+  "Kiernan 认定影子生物就是 Sterling、并想帮助它 —— 「That one saved you. That it was Sterling all along.」"
+ ],
+ "numbers": [
+  "a thousand bees —— 「It stings, like a thousand bees breaking my skin」",
+  "the week since I learned the truth —— 「in the week since I learned the truth」",
+  "Sunday —— 「It’s Sunday – the bakery is closed」",
+  "two large clawed feet —— 「two large clawed feet landing with a thud」",
+  "double beat —— 「That strange double beat in my chest is a signal」"
+ ],
+ "turning_points": [
+  "Sterling 触碰灰蓝沙丘后耳朵变尖、犬齿外露，被迫痛苦变身；他与叙述者约定把此事保密。",
+  "影子生物在面包店现身、发出「No choice. I…have…no…」后消失，现场不留任何痕迹。",
+  "叙述者向 Kiernan 全盘坦白 Sterling 的身份与影子生物的事。"
+ ]
+}

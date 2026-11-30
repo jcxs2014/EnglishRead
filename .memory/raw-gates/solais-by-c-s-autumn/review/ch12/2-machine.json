@@ -1,0 +1,791 @@
+{
+ "chapter": "ch12",
+ "md": "ch12 the stranger on the beach.md",
+ "text": "text/ch12_the stranger on the beach.txt",
+ "chapter_sh_rc": 0,
+ "chapter_sh_json": {
+  "chapter": 12,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/solais-by-c-s-autumn/ch12 the stranger on the beach.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/solais-by-c-s-autumn/text/ch12_the stranger on the beach.txt",
+  "verdict": "ok",
+  "quotes": [
+   {
+    "block": "原句1",
+    "no": 1,
+    "segments": [
+     {
+      "text": "There’s a man on my beach. He’s standing on the water’s edge, gentle waves lapping at his ankles. As I get closer, I not",
+      "ok": true,
+      "pos": 15
+     }
+    ],
+    "words": 62
+   },
+   {
+    "block": "原句2",
+    "no": 2,
+    "segments": [
+     {
+      "text": "“What are you doing here?” I ask, my voice hard. “This is private property.” He turns slowly on the spot, his lips tippi",
+      "ok": true,
+      "pos": 471
+     }
+    ],
+    "words": 54
+   },
+   {
+    "block": "原句3",
+    "no": 3,
+    "segments": [
+     {
+      "text": "“I apologise for trespassing.” His voice is warm. Confident. And I’m pretty sure he’s not sorry at all. He opens his han",
+      "ok": true,
+      "pos": 801
+     }
+    ],
+    "words": 65
+   },
+   {
+    "block": "原句4",
+    "no": 4,
+    "segments": [
+     {
+      "text": "He’s incredibly good looking. At least six four, with salt and pepper hair tied in a bun, a well-kept beard and thick, c",
+      "ok": true,
+      "pos": 1120
+     }
+    ],
+    "words": 41
+   },
+   {
+    "block": "原句5",
+    "no": 5,
+    "segments": [
+     {
+      "text": "“There’s this man I’ve reached out to. Works at the university,” he’d said. “Expert in identifying rare breeds of marine",
+      "ok": true,
+      "pos": 2586
+     }
+    ],
+    "words": 41
+   },
+   {
+    "block": "原句6",
+    "no": 6,
+    "segments": [
+     {
+      "text": "Pursing my lips, I consider his question. Pops was exceptionally protective of this part of the beach and of the sea lio",
+      "ok": true,
+      "pos": 3225
+     }
+    ],
+    "words": 36
+   },
+   {
+    "block": "原句7",
+    "no": 7,
+    "segments": [
+     {
+      "text": "Nodding, I say, “Yes. Okay.” “Great.” His grin widens, his eyes doing that thing again, where they rake over me like a p",
+      "ok": true,
+      "pos": 3639
+     }
+    ],
+    "words": 40
+   },
+   {
+    "block": "原句8",
+    "no": 8,
+    "segments": [
+     {
+      "text": "“Understood. Nothing more.” He looks down at his open hand, and I finally reach out and place my palm in his. The moment",
+      "ok": true,
+      "pos": 4074
+     }
+    ],
+    "words": 62
+   },
+   {
+    "block": "原句9",
+    "no": 9,
+    "segments": [
+     {
+      "text": "“Cas",
+      "ok": true,
+      "pos": 7
+     },
+     {
+      "text": "” My voice breaks, and I cough to clear my throat, heat creeping up my neck with such intensity that I know my cheeks ar",
+      "ok": true,
+      "pos": 4493
+     }
+    ],
+    "words": 51
+   },
+   {
+    "block": "原句10",
+    "no": 10,
+    "segments": [
+     {
+      "text": "“You could say that,” Sterling replies, his eyes following mine. “You live alone up there?” He tips his chin and I immed",
+      "ok": true,
+      "pos": 5225
+     },
+     {
+      "text": "have a housemate. He’s a",
+      "ok": true,
+      "pos": 5451
+     },
+     {
+      "text": "police officer.” Jesus fuck, Caspian, could you sound less believable",
+      "ok": true,
+      "pos": 5475
+     }
+    ],
+    "words": 57
+   },
+   {
+    "block": "原句11",
+    "no": 11,
+    "segments": [
+     {
+      "text": "“Where is it you’re from?” “Here and there,” Sterling replies with a shrug. Frowning, I say, “You’re super evasive with ",
+      "ok": true,
+      "pos": 6036
+     }
+    ],
+    "words": 48
+   },
+   {
+    "block": "原句12",
+    "no": 12,
+    "segments": [
+     {
+      "text": "A few weeks ago, I wouldn’t have said I was easily intimidated and I like to think that I’m not – but the run in with Eu",
+      "ok": true,
+      "pos": 6508
+     }
+    ],
+    "words": 83
+   },
+   {
+    "block": "原句13",
+    "no": 13,
+    "segments": [
+     {
+      "text": "“Sterling?” I turn back around and find him on his haunches with a handful of sand in his palm, grains of it falling bet",
+      "ok": true,
+      "pos": 7516
+     },
+     {
+      "text": "wherever he’s from",
+      "ok": true,
+      "pos": 7998
+     }
+    ],
+    "words": 95
+   },
+   {
+    "block": "原句14",
+    "no": 14,
+    "segments": [
+     {
+      "text": "“Okay. Um",
+      "ok": true,
+      "pos": 8294
+     },
+     {
+      "text": "well, goodnight, Sterling.” “Goodnight, Caspian. Stay safe.” I narrow my eyes at his last words. Sterling grins, turns a",
+      "ok": true,
+      "pos": 8303
+     }
+    ],
+    "words": 28
+   },
+   {
+    "block": "原句15",
+    "no": 15,
+    "segments": [
+     {
+      "text": "Once inside, I lock the front door, engaging both the locks and then double checking them, too. Because of the storm. No",
+      "ok": true,
+      "pos": 9286
+     }
+    ],
+    "words": 59
+   }
+  ],
+  "blocks": [
+   {
+    "block": "原句1",
+    "cjk": {
+     "中文理解": 63,
+     "关键词": 0,
+     "为什么这样写": 77,
+     "读者视角提示": 62
+    },
+    "cjk_ratio": {
+     "中文理解": 0.81,
+     "关键词": 0.0,
+     "为什么这样写": 0.81,
+     "读者视角提示": 0.84
+    }
+   },
+   {
+    "block": "原句2",
+    "cjk": {
+     "中文理解": 75,
+     "关键词": 0,
+     "为什么这样写": 75,
+     "读者视角提示": 43
+    },
+    "cjk_ratio": {
+     "中文理解": 0.79,
+     "关键词": 0.0,
+     "为什么这样写": 0.67,
+     "读者视角提示": 0.73
+    }
+   },
+   {
+    "block": "原句3",
+    "cjk": {
+     "中文理解": 78,
+     "关键词": 0,
+     "为什么这样写": 108,
+     "读者视角提示": 60
+    },
+    "cjk_ratio": {
+     "中文理解": 0.72,
+     "关键词": 0.0,
+     "为什么这样写": 0.81,
+     "读者视角提示": 0.85
+    }
+   },
+   {
+    "block": "原句4",
+    "cjk": {
+     "中文理解": 49,
+     "关键词": 0,
+     "为什么这样写": 82,
+     "读者视角提示": 49
+    },
+    "cjk_ratio": {
+     "中文理解": 0.74,
+     "关键词": 0.0,
+     "为什么这样写": 0.81,
+     "读者视角提示": 0.73
+    }
+   },
+   {
+    "block": "原句5",
+    "cjk": {
+     "中文理解": 70,
+     "关键词": 0,
+     "为什么这样写": 76,
+     "读者视角提示": 51
+    },
+    "cjk_ratio": {
+     "中文理解": 0.74,
+     "关键词": 0.0,
+     "为什么这样写": 0.72,
+     "读者视角提示": 0.65
+    }
+   },
+   {
+    "block": "原句6",
+    "cjk": {
+     "中文理解": 46,
+     "关键词": 0,
+     "为什么这样写": 70,
+     "读者视角提示": 53
+    },
+    "cjk_ratio": {
+     "中文理解": 0.73,
+     "关键词": 0.0,
+     "为什么这样写": 0.75,
+     "读者视角提示": 0.84
+    }
+   },
+   {
+    "block": "原句7",
+    "cjk": {
+     "中文理解": 49,
+     "关键词": 0,
+     "为什么这样写": 85,
+     "读者视角提示": 52
+    },
+    "cjk_ratio": {
+     "中文理解": 0.57,
+     "关键词": 0.0,
+     "为什么这样写": 0.79,
+     "读者视角提示": 0.6
+    }
+   },
+   {
+    "block": "原句8",
+    "cjk": {
+     "中文理解": 105,
+     "关键词": 0,
+     "为什么这样写": 94,
+     "读者视角提示": 44
+    },
+    "cjk_ratio": {
+     "中文理解": 0.72,
+     "关键词": 0.0,
+     "为什么这样写": 0.76,
+     "读者视角提示": 0.62
+    }
+   },
+   {
+    "block": "原句9",
+    "cjk": {
+     "中文理解": 67,
+     "关键词": 0,
+     "为什么这样写": 82,
+     "读者视角提示": 45
+    },
+    "cjk_ratio": {
+     "中文理解": 0.67,
+     "关键词": 0.0,
+     "为什么这样写": 0.85,
+     "读者视角提示": 0.52
+    }
+   },
+   {
+    "block": "原句10",
+    "cjk": {
+     "中文理解": 77,
+     "关键词": 0,
+     "为什么这样写": 85,
+     "读者视角提示": 49
+    },
+    "cjk_ratio": {
+     "中文理解": 0.62,
+     "关键词": 0.0,
+     "为什么这样写": 0.81,
+     "读者视角提示": 0.66
+    }
+   },
+   {
+    "block": "原句11",
+    "cjk": {
+     "中文理解": 50,
+     "关键词": 0,
+     "为什么这样写": 77,
+     "读者视角提示": 58
+    },
+    "cjk_ratio": {
+     "中文理解": 0.56,
+     "关键词": 0.0,
+     "为什么这样写": 0.69,
+     "读者视角提示": 0.76
+    }
+   },
+   {
+    "block": "原句12",
+    "cjk": {
+     "中文理解": 102,
+     "关键词": 0,
+     "为什么这样写": 87,
+     "读者视角提示": 41
+    },
+    "cjk_ratio": {
+     "中文理解": 0.79,
+     "关键词": 0.0,
+     "为什么这样写": 0.71,
+     "读者视角提示": 0.51
+    }
+   },
+   {
+    "block": "原句13",
+    "cjk": {
+     "中文理解": 105,
+     "关键词": 0,
+     "为什么这样写": 81,
+     "读者视角提示": 50
+    },
+    "cjk_ratio": {
+     "中文理解": 0.65,
+     "关键词": 0.0,
+     "为什么这样写": 0.72,
+     "读者视角提示": 0.59
+    }
+   },
+   {
+    "block": "原句14",
+    "cjk": {
+     "中文理解": 39,
+     "关键词": 0,
+     "为什么这样写": 81,
+     "读者视角提示": 53
+    },
+    "cjk_ratio": {
+     "中文理解": 0.41,
+     "关键词": 0.0,
+     "为什么这样写": 0.67,
+     "读者视角提示": 0.77
+    }
+   },
+   {
+    "block": "原句15",
+    "cjk": {
+     "中文理解": 78,
+     "关键词": 0,
+     "为什么这样写": 90,
+     "读者视角提示": 69
+    },
+    "cjk_ratio": {
+     "中文理解": 0.8,
+     "关键词": 0.0,
+     "为什么这样写": 0.81,
+     "读者视角提示": 0.83
+    }
+   }
+  ],
+  "form": {
+   "h1": "12. The Stranger on the Beach",
+   "h1_shape_ok": true,
+   "nav_count": 5,
+   "nav_count_ok": true,
+   "nav_counts": [
+    5
+   ],
+   "nav_missing": [],
+   "subitems_modal": [
+    "中文理解",
+    "关键词",
+    "为什么这样写",
+    "读者视角提示"
+   ],
+   "blocks": 15,
+   "block_median": 15,
+   "block_range": [
+    4,
+    15
+   ],
+   "profile": "novels",
+   "profile_subitems": [
+    "中文理解",
+    "关键词",
+    "为什么这样写",
+    "读者视角提示"
+   ],
+   "profile_optional": [
+    "句子结构"
+   ],
+   "baseline": "book"
+  },
+  "counts": {
+   "blocks": 15,
+   "quote_long": 0,
+   "segments": 20,
+   "segment_miss": 0,
+   "struct_bad": 0,
+   "empty_quote": 0,
+   "keyword_bad": 0,
+   "cjk_low": 0,
+   "template": 0,
+   "keyword_long": 0,
+   "hole": 0,
+   "block_count": 0,
+   "words": 1832,
+   "block_target": [
+    3,
+    6
+   ],
+   "block_hint": ""
+  },
+  "block_limit": {
+   "lo": 2,
+   "hi": 15,
+   "basis": "本书 36 章中位 15、最高 15（同类书按本书分布判）"
+  },
+  "issues": {
+   "struct": [],
+   "empty_quote": [],
+   "keyword": [],
+   "cjk": [],
+   "quote_long": [],
+   "template": [],
+   "keyword_long": [],
+   "hole": [],
+   "block_count": []
+  }
+ },
+ "blocks": [
+  {
+   "n": 1,
+   "quote_len": 62,
+   "frags": [
+    {
+     "frag": "There’s a man on my beach. He’s standing on the water’s edge, gentle waves lapping at his ankles. As I get closer, I not",
+     "hit": true,
+     "span": [
+      15,
+      341
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 2,
+   "quote_len": 54,
+   "frags": [
+    {
+     "frag": "“What are you doing here?” I ask, my voice hard. “This is private property.” He turns slowly on the spot, his lips tippi",
+     "hit": true,
+     "span": [
+      480,
+      754
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 3,
+   "quote_len": 65,
+   "frags": [
+    {
+     "frag": "“I apologise for trespassing.” His voice is warm. Confident. And I’m pretty sure he’s not sorry at all. He opens his han",
+     "hit": true,
+     "span": [
+      817,
+      1144
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 4,
+   "quote_len": 41,
+   "frags": [
+    {
+     "frag": "He’s incredibly good looking. At least six four, with salt and pepper hair tied in a bun, a well-kept beard and thick, c",
+     "hit": true,
+     "span": [
+      1145,
+      1367
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 5,
+   "quote_len": 41,
+   "frags": [
+    {
+     "frag": "“There’s this man I’ve reached out to. Works at the university,” he’d said. “Expert in identifying rare breeds of marine",
+     "hit": true,
+     "span": [
+      2641,
+      2883
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 6,
+   "quote_len": 36,
+   "frags": [
+    {
+     "frag": "Pursing my lips, I consider his question. Pops was exceptionally protective of this part of the beach and of the sea lio",
+     "hit": true,
+     "span": [
+      3307,
+      3511
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 7,
+   "quote_len": 40,
+   "frags": [
+    {
+     "frag": "Nodding, I say, “Yes. Okay.” “Great.” His grin widens, his eyes doing that thing again, where they rake over me like a p",
+     "hit": true,
+     "span": [
+      3722,
+      3941
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 8,
+   "quote_len": 62,
+   "frags": [
+    {
+     "frag": "“Understood. Nothing more.” He looks down at his open hand, and I finally reach out and place my palm in his. The moment",
+     "hit": true,
+     "span": [
+      4170,
+      4506
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 9,
+   "quote_len": 51,
+   "frags": [
+    {
+     "frag": "“Cas",
+     "hit": true,
+     "span": [
+      4590,
+      4594
+     ]
+    },
+    {
+     "frag": "” My voice breaks, and I cough to clear my throat, heat creeping up my neck with such intensity that I know my cheeks ar",
+     "hit": true,
+     "span": [
+      4597,
+      4860
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 10,
+   "quote_len": 57,
+   "frags": [
+    {
+     "frag": "“You could say that,” Sterling replies, his eyes following mine. “You live alone up there?” He tips his chin and I immed",
+     "hit": true,
+     "span": [
+      5341,
+      5573
+     ]
+    },
+    {
+     "frag": "have a housemate. He’s a",
+     "hit": true,
+     "span": [
+      5576,
+      5600
+     ]
+    },
+    {
+     "frag": "police officer.” Jesus fuck, Caspian, could you sound less believable?",
+     "hit": true,
+     "span": [
+      5603,
+      5673
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 11,
+   "quote_len": 48,
+   "frags": [
+    {
+     "frag": "“Where is it you’re from?” “Here and there,” Sterling replies with a shrug. Frowning, I say, “You’re super evasive with ",
+     "hit": true,
+     "span": [
+      6177,
+      6451
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 12,
+   "quote_len": 83,
+   "frags": [
+    {
+     "frag": "A few weeks ago, I wouldn’t have said I was easily intimidated and I like to think that I’m not – but the run in with Eu",
+     "hit": true,
+     "span": [
+      6669,
+      7096
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 13,
+   "quote_len": 95,
+   "frags": [
+    {
+     "frag": "“Sterling?” I turn back around and find him on his haunches with a handful of sand in his palm, grains of it falling bet",
+     "hit": true,
+     "span": [
+      7686,
+      8179
+     ]
+    },
+    {
+     "frag": "wherever he’s from?",
+     "hit": true,
+     "span": [
+      8182,
+      8201
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 14,
+   "quote_len": 28,
+   "frags": [
+    {
+     "frag": "“Okay. Um",
+     "hit": true,
+     "span": [
+      8483,
+      8492
+     ]
+    },
+    {
+     "frag": "well, goodnight, Sterling.” “Goodnight, Caspian. Stay safe.” I narrow my eyes at his last words. Sterling grins, turns a",
+     "hit": true,
+     "span": [
+      8495,
+      8662
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 15,
+   "quote_len": 59,
+   "frags": [
+    {
+     "frag": "Once inside, I lock the front door, engaging both the locks and then double checking them, too. Because of the storm. No",
+     "hit": true,
+     "span": [
+      9498,
+      9826
+     ]
+    }
+   ],
+   "hit_all": true
+  }
+ ],
+ "block_count": 15,
+ "verbatim_miss": [],
+ "form": {
+  "h1": "12. The Stranger on the Beach",
+  "nav_items": 65,
+  "subitem_counts": 60,
+  "cjk_min": 3,
+  "cjk_max": 114
+ }
+}

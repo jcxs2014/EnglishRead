@@ -1,0 +1,73 @@
+{
+ "chapter": "ch24",
+ "file": "text/ch24_the white chalk cliffs.txt",
+ "pov": "第一人称，叙述者 Sterling（STERLING）",
+ "facts": [
+  {
+   "action": "Caspian 关掉面包房后开车带 Sterling 到村外几英里的白垩崖下海滩",
+   "start": 198,
+   "end": 246,
+   "quote": "He drove us down here after he closed the bakery"
+  },
+  {
+   "action": "Caspian 说自己前几天在面包房好像看见了一个鬼",
+   "start": 504,
+   "end": 551,
+   "quote": "I thought I saw one in the bakery the other day"
+  },
+  {
+   "action": "Sterling 说自己不久前也在自家浴室见过类似的东西，像虫群或电视雪花",
+   "start": 1398,
+   "end": 1453,
+   "quote": "I saw something similar in my bathroom not too long ago"
+  },
+  {
+   "action": "Sterling 认定那不是鬼，而是跟踪 Caspian 的同一实体，决定明天继续追查那个「怪物」和那个「人」",
+   "start": 2049,
+   "end": 2095,
+   "quote": "Tomorrow I will resume my search for them both"
+  },
+  {
+   "action": "Sterling 低声告诉 Caspian，那些海狮是超自然的",
+   "start": 4389,
+   "end": 4422,
+   "quote": "I’m certain they are supernatural"
+  },
+  {
+   "action": "Caspian 反驳说海狮只是和他与 Sterling 一样的普通生物",
+   "start": 6023,
+   "end": 6076,
+   "quote": "Those sea lions are normal creatures, like you and me"
+  },
+  {
+   "action": "Caspian 请求 Sterling 操他，称他为 Sir",
+   "start": 8057,
+   "end": 8087,
+   "quote": "Will you fuck me? Please, Sir."
+  },
+  {
+   "action": "Sterling 把 Caspian 从地上拉起并一把抱进怀里",
+   "start": 9107,
+   "end": 9160,
+   "quote": "pull him to his feet, and then scoop him into my arms"
+  }
+ ],
+ "relations": [
+  "Sterling 把 Caspian 称作「我的人类」，认为 Caspian 属于他 — \"I saved you because you are mine. My human.\"",
+  "Caspian 全名 Caspian Brody，Sterling 内心念着他的全名 — \"hold Caspian Brody like I am right now\"",
+  "Kiernan 对 Caspian 说： Pops 去世那天，是一头野兽把他从海里救了回来 — \"Kee says a beast saved me from the sea, you know?\"",
+  "Caspian 与 Kiernan 当天一起出海，遭遇风暴 — \"We were out on our boat when a storm hit.\""
+ ],
+ "numbers": [
+  "TWENTY-THREE — \"TWENTY-THREE\"",
+  "a few miles — \"a few miles outside the village\"",
+  "around fifteen thousand new species every year — \"around fifteen thousand new species every year\"",
+  "every morning — \"I’ve been back to check on them every morning\"",
+  "one day — \"they appeared out of nowhere one day?\""
+ ],
+ "turning_points": [
+  "Caspian 说出在面包房见到鬼影，Sterling 认出那是同一个跟踪 Caspian 的实体，决定次日重启追查",
+  "Sterling 坦白海狮是超自然的，Caspian 却坚持它们只是普通生物；Sterling 放弃纠正，也放弃现出真身",
+  "Caspian 开口请求「Will you fuck me? Please, Sir.」，Sterling 答应并把他抱起离开海滩"
+ ]
+}

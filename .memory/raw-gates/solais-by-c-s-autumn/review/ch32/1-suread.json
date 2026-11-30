@@ -1,0 +1,73 @@
+{
+ "chapter": "ch32",
+ "file": "text/ch32_a picnic by the sea.txt",
+ "pov": "第一人称，叙述者是 Caspian",
+ "facts": [
+  {
+   "action": "从冰箱取出葡萄、奶酪片和萨拉米，摆好野餐食物",
+   "start": 185,
+   "end": 221,
+   "quote": "the grapes, cheese slices and salami"
+  },
+  {
+   "action": "Sterling 说必须保护她，不喜欢别的生物靠近她",
+   "start": 286,
+   "end": 324,
+   "quote": "I don’t like other creatures near you."
+  },
+  {
+   "action": "Sterling 离开不到十分钟去给山羊喂零食，随即赶回",
+   "start": 3725,
+   "end": 3770,
+   "quote": "Sterling leaves me for less than ten minutes."
+  },
+  {
+   "action": "在海滩上 Sterling 脱掉衣服变身：腿变成覆毛厚爪、尾巴伸出、胸口长出发绿光的鳞片",
+   "start": 4238,
+   "end": 4283,
+   "quote": "legs transforming into thick fur-covered paws"
+  },
+  {
+   "action": "叙述者克服事故后的畏惧重新走进海里游泳",
+   "start": 4801,
+   "end": 4843,
+   "quote": "I haven’t been in there since the accident"
+  },
+  {
+   "action": "叙述者临时改变主意往岸上逃，被 Sterling 抓住脚踝、拖过水面并甩到礁石上",
+   "start": 7366,
+   "end": 7422,
+   "quote": "I’m gripped around the ankle, claws pinching at the skin"
+  },
+  {
+   "action": "事后叙述者问 Sterling 是否希望自己也变成他那样，Sterling 说想",
+   "start": 13251,
+   "end": 13284,
+   "quote": "Would you want me to be like you?"
+  },
+  {
+   "action": "章节末叙述者感到一切改变，抬头看见山上农场陷在橙色火焰里",
+   "start": 14134,
+   "end": 14179,
+   "quote": "currently shrouded in a horrible orange blaze"
+  }
+ ],
+ "relations": [
+  "Sterling 与 Caspian 是命定伴侣（fated mate） —— 「about having a fated mate is that I don’t need to know」",
+  "Sterling 承诺保护 Caspian —— 「I will not let anything harm you, human of mine.」",
+  "Kiernan 认为影子生物迷失了、能感到它的悲伤 —— 「Kee thinks it’s lost. He says he can feel its sadness.」",
+  "Caspian 接受 Sterling 做自己的守护怪物 —— 「I have my own, bigger, badder monster to protect me.」"
+ ],
+ "numbers": [
+  "two things have happened —— 「In the week since the shadow creature visited the bakery, two things have happened」",
+  "less than ten minutes —— 「Sterling leaves me for less than ten minutes.」",
+  "count to ten —— 「close my eyes and count to ten.」",
+  "three shark fins —— 「three shark fins peeking above the waterline」",
+  "weeks since I went inside —— 「It’s been weeks since I went inside」"
+ ],
+ "turning_points": [
+  "叙述者决定重新走进海水，夺回对水的喜爱。",
+  "Sterling 在礁石上说「Let me knot you. Breed you.」并与他成结，事后承认自己无法真的让他生育。",
+  "章节末空气变稠，Sterling 跳起、视线投向山上农场，农场已被橙色火焰吞没。"
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "chapter": "ch02",
+ "file": "text/ch02_pretty pretty pretty.txt",
+ "pov": "第一人称，叙述者是 Sterling（兽本身，通篇用“我”）",
+ "facts": [
+  {
+   "action": "我潜到水面下，避开男孩的视线",
+   "start": 105,
+   "end": 164,
+   "quote": "I dip below the water’s surface as he turns in my direction"
+  },
+  {
+   "action": "我等了几秒，然后浮出水面，游到船的另一侧",
+   "start": 341,
+   "end": 394,
+   "quote": "I wait a few moments, then slowly rise to the surface"
+  },
+  {
+   "action": "我用手指在水里划出路径，想象伸手去碰他",
+   "start": 529,
+   "end": 574,
+   "quote": "I cut a path through the water with my finger"
+  },
+  {
+   "action": "我又看了他一会儿，然后游回岸边",
+   "start": 950,
+   "end": 1011,
+   "quote": "I watch him for a while longer before swimming back to shore."
+  },
+  {
+   "action": "一片阴影罩到我身上，我皱眉抬头看天",
+   "start": 1352,
+   "end": 1387,
+   "quote": "A shadow falls over me, and I frown"
+  },
+  {
+   "action": "我第一次见到他就知道他该属于我",
+   "start": 1776,
+   "end": 1820,
+   "quote": "I knew he was the very first time I saw him."
+  },
+  {
+   "action": "我因为灯塔的呼唤来到这个村子",
+   "start": 2140,
+   "end": 2193,
+   "quote": "I came to this little village because this lighthouse"
+  },
+  {
+   "action": "我张开鳃、伸开鳍，冲进正在风暴中的海里",
+   "start": 2614,
+   "end": 2672,
+   "quote": "gills open, fins extended, I dive into the unwelcoming sea"
+  }
+ ],
+ "relations": [
+  "男孩与一位年长男人同行，那人咧嘴笑时男孩亮起来 — 原文: The older man he’s with grins and the boy lights up.",
+  "风暴要抢走我已经认作自己的那个人 — 原文: whatever it is, it wants the human I have claimed as my own",
+  "灯塔几百年来一直在呼唤我，我据此知道自己该在何处 — 原文: That’s how it’s been for hundreds of years",
+  "我喜欢男孩发光的样子 — 原文: I like the way he shines. Bright like a beacon."
+ ],
+ "numbers": [
+  "hundreds of years — 原文: That’s how it’s been for hundreds of years, how I’ve always known where I had to be.",
+  "the very first time — 原文: I knew he was the very first time I saw him."
+ ],
+ "turning_points": [
+  "一股不像我经历过的任何风暴的气味随风暴到来，它要抢走我认定的人 — 原文: It smells like evil, like something that doesn’t belong here.",
+  "我意识到这次呼唤我的可能不是灯塔，而是那个男孩 — 原文: I wonder if it wasn’t the lighthouse who called to me this time, but him."
+ ]
+}

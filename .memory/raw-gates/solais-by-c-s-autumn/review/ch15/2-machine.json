@@ -1,0 +1,817 @@
+{
+ "chapter": "ch15",
+ "md": "ch15 breakfast and blue sand.md",
+ "text": "text/ch15_breakfast and blue sand.txt",
+ "chapter_sh_rc": 0,
+ "chapter_sh_json": {
+  "chapter": 15,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/solais-by-c-s-autumn/ch15 breakfast and blue sand.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/solais-by-c-s-autumn/text/ch15_breakfast and blue sand.txt",
+  "verdict": "ok",
+  "quotes": [
+   {
+    "block": "原句1",
+    "no": 1,
+    "segments": [
+     {
+      "text": "Caspian pushes the front door open, but then hesitates. He has his back to me and his shoulders straighten, tensing bene",
+      "ok": true,
+      "pos": 18
+     }
+    ],
+    "words": 43
+   },
+   {
+    "block": "原句2",
+    "no": 2,
+    "segments": [
+     {
+      "text": "“Is your roommate home?” I ask. He steps inside and then turns to me, his bottom lip trapped beneath his teeth. “Um",
+      "ok": true,
+      "pos": 407
+     },
+     {
+      "text": "” He looks at the staircase leading to the upper floor. “Not right now. But he will be",
+      "ok": true,
+      "pos": 521
+     },
+     {
+      "text": "um",
+      "ok": true,
+      "pos": 273
+     },
+     {
+      "text": "soon. So don’t murder me or anything.” If I was a better man or beast, I would give him an out, but I’m not going to den",
+      "ok": true,
+      "pos": 608
+     }
+    ],
+    "words": 92
+   },
+   {
+    "block": "原句3",
+    "no": 3,
+    "segments": [
+     {
+      "text": "“Have we met before? I mean, besides that day on the beach.” My heart sinks, but I choose not to lie to him. “Do you thi",
+      "ok": true,
+      "pos": 1245
+     }
+    ],
+    "words": 85
+   },
+   {
+    "block": "原句4",
+    "no": 4,
+    "segments": [
+     {
+      "text": "“I don’t have much in the fridge. There may be a few eggs and milk. I think I have some leftover croissants, though.” Th",
+      "ok": true,
+      "pos": 2199
+     }
+    ],
+    "words": 95
+   },
+   {
+    "block": "原句5",
+    "no": 5,
+    "segments": [
+     {
+      "text": "“I want to do it,” I say, because the thought of feeding him, providing for him, has warmth blooming throughout my entir",
+      "ok": true,
+      "pos": 3144
+     },
+     {
+      "text": "” I falter. He lays a hand gently on my forearm, and my heart beats overtime, electric currents sparking under my skin. ",
+      "ok": true,
+      "pos": 3331
+     }
+    ],
+    "words": 65
+   },
+   {
+    "block": "原句6",
+    "no": 6,
+    "segments": [
+     {
+      "text": "“What does it mean?” I read the words printed across the front of his t-shirt. “Bake it ‘til you make it?” Caspian’s smi",
+      "ok": true,
+      "pos": 4363
+     }
+    ],
+    "words": 100
+   },
+   {
+    "block": "原句7",
+    "no": 7,
+    "segments": [
+     {
+      "text": "He’s pouring oil into the pan when there’s a pitter patter behind me. I know by the scent what it is before the goat rou",
+      "ok": true,
+      "pos": 5283
+     }
+    ],
+    "words": 118
+   },
+   {
+    "block": "原句8",
+    "no": 8,
+    "segments": [
+     {
+      "text": "The cat, on the other hand, with her pissy attitude, is fair game. I grin. I won’t actually hurt the little feline, beca",
+      "ok": true,
+      "pos": 5867
+     },
+     {
+      "text": "until now. And I think my affinity for this human is on a level that would probably scare him",
+      "ok": true,
+      "pos": 6063
+     }
+    ],
+    "words": 53
+   },
+   {
+    "block": "原句9",
+    "no": 9,
+    "segments": [
+     {
+      "text": "“Shit at what?” I bend my head, forcing him to look at me. “You have made a meal and are good company. And now your chee",
+      "ok": true,
+      "pos": 8416
+     }
+    ],
+    "words": 57
+   },
+   {
+    "block": "原句10",
+    "no": 10,
+    "segments": [
+     {
+      "text": "“I guess we’ll have to do this again, so I can try one.” “I’d like that. How long do you plan to be here?” he asks, reac",
+      "ok": true,
+      "pos": 9878
+     }
+    ],
+    "words": 38
+   },
+   {
+    "block": "原句11",
+    "no": 11,
+    "segments": [
+     {
+      "text": "“When you’re finished down on the beach, can you not tell anyone about the sea lions?” I raise an eyebrow, and he keeps ",
+      "ok": true,
+      "pos": 10120
+     },
+     {
+      "text": "” Caspian looks out at the sea and then at me again. “I don’t know why, but I think they’re special, and people don’t ha",
+      "ok": true,
+      "pos": 10357
+     }
+    ],
+    "words": 113
+   },
+   {
+    "block": "原句12",
+    "no": 12,
+    "segments": [
+     {
+      "text": "Down on the beach, I head straight over to the sea lions. They’re nestled together in a dugout patch of sand. The bigges",
+      "ok": true,
+      "pos": 11321
+     }
+    ],
+    "words": 97
+   },
+   {
+    "block": "原句13",
+    "no": 13,
+    "segments": [
+     {
+      "text": "It’s when my hand goes deeper, hitting a patch of strange marbled blue sand that my body tenses. A sharp sting radiates ",
+      "ok": true,
+      "pos": 12171
+     }
+    ],
+    "words": 101
+   },
+   {
+    "block": "原句14",
+    "no": 14,
+    "segments": [
+     {
+      "text": "“You know what this is,” I say. “It’s why you’re here.” I look at the sea lions. “Are you protecting the sand?” Crossing",
+      "ok": true,
+      "pos": 12683
+     }
+    ],
+    "words": 84
+   },
+   {
+    "block": "原句15",
+    "no": 15,
+    "segments": [
+     {
+      "text": "“You have something to do with this?” The pulse grows steady in my chest, like a bolt of electricity around my heart, be",
+      "ok": true,
+      "pos": 13119
+     }
+    ],
+    "words": 50
+   }
+  ],
+  "blocks": [
+   {
+    "block": "原句1",
+    "cjk": {
+     "中文理解": 47,
+     "关键词": 0,
+     "为什么这样写": 73,
+     "读者视角提示": 46
+    },
+    "cjk_ratio": {
+     "中文理解": 0.58,
+     "关键词": 0.0,
+     "为什么这样写": 0.72,
+     "读者视角提示": 0.56
+    }
+   },
+   {
+    "block": "原句2",
+    "cjk": {
+     "中文理解": 103,
+     "关键词": 0,
+     "为什么这样写": 83,
+     "读者视角提示": 54
+    },
+    "cjk_ratio": {
+     "中文理解": 0.7,
+     "关键词": 0.0,
+     "为什么这样写": 0.75,
+     "读者视角提示": 0.55
+    }
+   },
+   {
+    "block": "原句3",
+    "cjk": {
+     "中文理解": 89,
+     "关键词": 0,
+     "为什么这样写": 80,
+     "读者视角提示": 48
+    },
+    "cjk_ratio": {
+     "中文理解": 0.57,
+     "关键词": 0.0,
+     "为什么这样写": 0.68,
+     "读者视角提示": 0.69
+    }
+   },
+   {
+    "block": "原句4",
+    "cjk": {
+     "中文理解": 78,
+     "关键词": 0,
+     "为什么这样写": 83,
+     "读者视角提示": 49
+    },
+    "cjk_ratio": {
+     "中文理解": 0.73,
+     "关键词": 0.0,
+     "为什么这样写": 0.73,
+     "读者视角提示": 0.66
+    }
+   },
+   {
+    "block": "原句5",
+    "cjk": {
+     "中文理解": 88,
+     "关键词": 0,
+     "为什么这样写": 88,
+     "读者视角提示": 38
+    },
+    "cjk_ratio": {
+     "中文理解": 0.52,
+     "关键词": 0.0,
+     "为什么这样写": 0.7,
+     "读者视角提示": 0.54
+    }
+   },
+   {
+    "block": "原句6",
+    "cjk": {
+     "中文理解": 82,
+     "关键词": 0,
+     "为什么这样写": 95,
+     "读者视角提示": 38
+    },
+    "cjk_ratio": {
+     "中文理解": 0.44,
+     "关键词": 0.0,
+     "为什么这样写": 0.74,
+     "读者视角提示": 0.48
+    }
+   },
+   {
+    "block": "原句7",
+    "cjk": {
+     "中文理解": 142,
+     "关键词": 0,
+     "为什么这样写": 98,
+     "读者视角提示": 49
+    },
+    "cjk_ratio": {
+     "中文理解": 0.69,
+     "关键词": 0.0,
+     "为什么这样写": 0.69,
+     "读者视角提示": 0.51
+    }
+   },
+   {
+    "block": "原句8",
+    "cjk": {
+     "中文理解": 81,
+     "关键词": 0,
+     "为什么这样写": 117,
+     "读者视角提示": 56
+    },
+    "cjk_ratio": {
+     "中文理解": 0.69,
+     "关键词": 0.0,
+     "为什么这样写": 0.83,
+     "读者视角提示": 0.58
+    }
+   },
+   {
+    "block": "原句9",
+    "cjk": {
+     "中文理解": 67,
+     "关键词": 0,
+     "为什么这样写": 92,
+     "读者视角提示": 45
+    },
+    "cjk_ratio": {
+     "中文理解": 0.66,
+     "关键词": 0.0,
+     "为什么这样写": 0.81,
+     "读者视角提示": 0.56
+    }
+   },
+   {
+    "block": "原句10",
+    "cjk": {
+     "中文理解": 60,
+     "关键词": 0,
+     "为什么这样写": 87,
+     "读者视角提示": 68
+    },
+    "cjk_ratio": {
+     "中文理解": 0.57,
+     "关键词": 0.0,
+     "为什么这样写": 0.73,
+     "读者视角提示": 0.72
+    }
+   },
+   {
+    "block": "原句11",
+    "cjk": {
+     "中文理解": 102,
+     "关键词": 0,
+     "为什么这样写": 112,
+     "读者视角提示": 46
+    },
+    "cjk_ratio": {
+     "中文理解": 0.66,
+     "关键词": 0.0,
+     "为什么这样写": 0.67,
+     "读者视角提示": 0.52
+    }
+   },
+   {
+    "block": "原句12",
+    "cjk": {
+     "中文理解": 128,
+     "关键词": 0,
+     "为什么这样写": 87,
+     "读者视角提示": 52
+    },
+    "cjk_ratio": {
+     "中文理解": 0.72,
+     "关键词": 0.0,
+     "为什么这样写": 0.84,
+     "读者视角提示": 0.63
+    }
+   },
+   {
+    "block": "原句13",
+    "cjk": {
+     "中文理解": 131,
+     "关键词": 0,
+     "为什么这样写": 86,
+     "读者视角提示": 45
+    },
+    "cjk_ratio": {
+     "中文理解": 0.85,
+     "关键词": 0.0,
+     "为什么这样写": 0.83,
+     "读者视角提示": 0.58
+    }
+   },
+   {
+    "block": "原句14",
+    "cjk": {
+     "中文理解": 96,
+     "关键词": 0,
+     "为什么这样写": 80,
+     "读者视角提示": 50
+    },
+    "cjk_ratio": {
+     "中文理解": 0.79,
+     "关键词": 0.0,
+     "为什么这样写": 0.75,
+     "读者视角提示": 0.46
+    }
+   },
+   {
+    "block": "原句15",
+    "cjk": {
+     "中文理解": 56,
+     "关键词": 0,
+     "为什么这样写": 96,
+     "读者视角提示": 55
+    },
+    "cjk_ratio": {
+     "中文理解": 0.74,
+     "关键词": 0.0,
+     "为什么这样写": 0.83,
+     "读者视角提示": 0.61
+    }
+   }
+  ],
+  "form": {
+   "h1": "15. Breakfast and Blue Sand",
+   "h1_shape_ok": true,
+   "nav_count": 5,
+   "nav_count_ok": true,
+   "nav_counts": [
+    5
+   ],
+   "nav_missing": [],
+   "subitems_modal": [
+    "中文理解",
+    "关键词",
+    "为什么这样写",
+    "读者视角提示"
+   ],
+   "blocks": 15,
+   "block_median": 15,
+   "block_range": [
+    4,
+    15
+   ],
+   "profile": "novels",
+   "profile_subitems": [
+    "中文理解",
+    "关键词",
+    "为什么这样写",
+    "读者视角提示"
+   ],
+   "profile_optional": [
+    "句子结构"
+   ],
+   "baseline": "book"
+  },
+  "counts": {
+   "blocks": 15,
+   "quote_long": 3,
+   "segments": 21,
+   "segment_miss": 0,
+   "struct_bad": 0,
+   "empty_quote": 0,
+   "keyword_bad": 0,
+   "cjk_low": 0,
+   "template": 0,
+   "keyword_long": 0,
+   "hole": 0,
+   "block_count": 0,
+   "words": 2599,
+   "block_target": [
+    5,
+    8
+   ],
+   "block_hint": ""
+  },
+  "block_limit": {
+   "lo": 2,
+   "hi": 15,
+   "basis": "本书 36 章中位 15、最高 15（同类书按本书分布判）"
+  },
+  "issues": {
+   "struct": [],
+   "empty_quote": [],
+   "keyword": [],
+   "cjk": [],
+   "quote_long": [
+    {
+     "block": "原句7",
+     "words": 118
+    },
+    {
+     "block": "原句11",
+     "words": 113
+    },
+    {
+     "block": "原句13",
+     "words": 101
+    }
+   ],
+   "template": [],
+   "keyword_long": [],
+   "hole": [],
+   "block_count": []
+  }
+ },
+ "blocks": [
+  {
+   "n": 1,
+   "quote_len": 43,
+   "frags": [
+    {
+     "frag": "Caspian pushes the front door open, but then hesitates. He has his back to me and his shoulders straighten, tensing bene",
+     "hit": true,
+     "span": [
+      18,
+      255
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 2,
+   "quote_len": 92,
+   "frags": [
+    {
+     "frag": "“Is your roommate home?” I ask. He steps inside and then turns to me, his bottom lip trapped beneath his teeth. “Um",
+     "hit": true,
+     "span": [
+      410,
+      525
+     ]
+    },
+    {
+     "frag": "” He looks at the staircase leading to the upper floor. “Not right now. But he will be",
+     "hit": true,
+     "span": [
+      528,
+      614
+     ]
+    },
+    {
+     "frag": "um",
+     "hit": true,
+     "span": [
+      275,
+      277
+     ]
+    },
+    {
+     "frag": "soon. So don’t murder me or anything.” If I was a better man or beast, I would give him an out, but I’m not going to den",
+     "hit": true,
+     "span": [
+      622,
+      893
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 3,
+   "quote_len": 85,
+   "frags": [
+    {
+     "frag": "“Have we met before? I mean, besides that day on the beach.” My heart sinks, but I choose not to lie to him. “Do you thi",
+     "hit": true,
+     "span": [
+      1267,
+      1705
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 4,
+   "quote_len": 95,
+   "frags": [
+    {
+     "frag": "“I don’t have much in the fridge. There may be a few eggs and milk. I think I have some leftover croissants, though.” Th",
+     "hit": true,
+     "span": [
+      2248,
+      2701
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 5,
+   "quote_len": 65,
+   "frags": [
+    {
+     "frag": "“I want to do it,” I say, because the thought of feeding him, providing for him, has warmth blooming throughout my entir",
+     "hit": true,
+     "span": [
+      3206,
+      3396
+     ]
+    },
+    {
+     "frag": "” I falter. He lays a hand gently on my forearm, and my heart beats overtime, electric currents sparking under my skin. ",
+     "hit": true,
+     "span": [
+      3399,
+      3568
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 6,
+   "quote_len": 100,
+   "frags": [
+    {
+     "frag": "“What does it mean?” I read the words printed across the front of his t-shirt. “Bake it ‘til you make it?” Caspian’s smi",
+     "hit": true,
+     "span": [
+      4451,
+      4964
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 7,
+   "quote_len": 118,
+   "frags": [
+    {
+     "frag": "He’s pouring oil into the pan when there’s a pitter patter behind me. I know by the scent what it is before the goat rou",
+     "hit": true,
+     "span": [
+      5403,
+      5994
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 8,
+   "quote_len": 53,
+   "frags": [
+    {
+     "frag": "The cat, on the other hand, with her pissy attitude, is fair game. I grin. I won’t actually hurt the little feline, beca",
+     "hit": true,
+     "span": [
+      5995,
+      6192
+     ]
+    },
+    {
+     "frag": "until now. And I think my affinity for this human is on a level that would probably scare him.",
+     "hit": true,
+     "span": [
+      6195,
+      6289
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 9,
+   "quote_len": 57,
+   "frags": [
+    {
+     "frag": "“Shit at what?” I bend my head, forcing him to look at me. “You have made a meal and are good company. And now your chee",
+     "hit": true,
+     "span": [
+      8593,
+      8880
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 10,
+   "quote_len": 38,
+   "frags": [
+    {
+     "frag": "“I guess we’ll have to do this again, so I can try one.” “I’d like that. How long do you plan to be here?” he asks, reac",
+     "hit": true,
+     "span": [
+      10101,
+      10281
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 11,
+   "quote_len": 113,
+   "frags": [
+    {
+     "frag": "“When you’re finished down on the beach, can you not tell anyone about the sea lions?” I raise an eyebrow, and he keeps ",
+     "hit": true,
+     "span": [
+      10355,
+      10595
+     ]
+    },
+    {
+     "frag": "” Caspian looks out at the sea and then at me again. “I don’t know why, but I think they’re special, and people don’t ha",
+     "hit": true,
+     "span": [
+      10598,
+      10962
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 12,
+   "quote_len": 97,
+   "frags": [
+    {
+     "frag": "Down on the beach, I head straight over to the sea lions. They’re nestled together in a dugout patch of sand. The bigges",
+     "hit": true,
+     "span": [
+      11592,
+      12096
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 13,
+   "quote_len": 101,
+   "frags": [
+    {
+     "frag": "It’s when my hand goes deeper, hitting a patch of strange marbled blue sand that my body tenses. A sharp sting radiates ",
+     "hit": true,
+     "span": [
+      12452,
+      12968
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 14,
+   "quote_len": 84,
+   "frags": [
+    {
+     "frag": "“You know what this is,” I say. “It’s why you’re here.” I look at the sea lions. “Are you protecting the sand?” Crossing",
+     "hit": true,
+     "span": [
+      12969,
+      13414
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 15,
+   "quote_len": 50,
+   "frags": [
+    {
+     "frag": "“You have something to do with this?” The pulse grows steady in my chest, like a bolt of electricity around my heart, be",
+     "hit": true,
+     "span": [
+      13415,
+      13682
+     ]
+    }
+   ],
+   "hit_all": true
+  }
+ ],
+ "block_count": 15,
+ "verbatim_miss": [],
+ "form": {
+  "h1": "15. Breakfast and Blue Sand",
+  "nav_items": 65,
+  "subitem_counts": 60,
+  "cjk_min": 3,
+  "cjk_max": 146
+ }
+}

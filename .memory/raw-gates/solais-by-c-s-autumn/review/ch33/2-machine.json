@@ -1,0 +1,796 @@
+{
+ "chapter": "ch33",
+ "md": "ch33 the farm burns.md",
+ "text": "text/ch33_the farm burns.txt",
+ "chapter_sh_rc": 0,
+ "chapter_sh_json": {
+  "chapter": 33,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/solais-by-c-s-autumn/ch33 the farm burns.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/solais-by-c-s-autumn/text/ch33_the farm burns.txt",
+  "verdict": "ok",
+  "quotes": [
+   {
+    "block": "原句1",
+    "no": 1,
+    "segments": [
+     {
+      "text": "Some humans wear their emotions on their faces, worn into every crease and line, every subtle shift of their lips and mo",
+      "ok": true,
+      "pos": 20
+     }
+    ],
+    "words": 121
+   },
+   {
+    "block": "原句2",
+    "no": 2,
+    "segments": [
+     {
+      "text": "“We can’t just stand here and let it burn!” He kicks at my legs, but I don’t let go. There’s nothing we can do. Whoever ",
+      "ok": true,
+      "pos": 665
+     }
+    ],
+    "words": 105
+   },
+   {
+    "block": "原句3",
+    "no": 3,
+    "segments": [
+     {
+      "text": "Once the call is over, he drops his phone to the ground, then turns in my arms, eyes wet and pleading. “We have to save ",
+      "ok": true,
+      "pos": 1206
+     },
+     {
+      "text": "” Tears fall in gentle cascades down his cheeks. “Applesauce and Rhubarb. My sheep.” He squeezes his eyes shut and then ",
+      "ok": true,
+      "pos": 1372
+     }
+    ],
+    "words": 134
+   },
+   {
+    "block": "原句4",
+    "no": 4,
+    "segments": [
+     {
+      "text": "“That’s my home, Sterling. My animals will be scared.” He looks over his shoulder briefly before levelling me with that ",
+      "ok": true,
+      "pos": 1919
+     }
+    ],
+    "words": 91
+   },
+   {
+    "block": "原句5",
+    "no": 5,
+    "segments": [
+     {
+      "text": "I relent, my grip on him loosening. I can’t let those animals die. I can’t let him down again. I know he didn’t mean for",
+      "ok": true,
+      "pos": 2419
+     }
+    ],
+    "words": 130
+   },
+   {
+    "block": "原句6",
+    "no": 6,
+    "segments": [
+     {
+      "text": "Caspian scoops up my trousers, shirt, and shoes, and then we run up the hill, past the lighthouse, and over to the barn.",
+      "ok": true,
+      "pos": 3043
+     }
+    ],
+    "words": 114
+   },
+   {
+    "block": "原句7",
+    "no": 7,
+    "segments": [
+     {
+      "text": "Caspian is standing with his back against the barn wall, eyes locked on the inferno in front of him. We’re far enough aw",
+      "ok": true,
+      "pos": 3644
+     }
+    ],
+    "words": 136
+   },
+   {
+    "block": "原句8",
+    "no": 8,
+    "segments": [
+     {
+      "text": "As the surrounding air thickens with smoke, I lift him up and carry him further from the blaze, stopping at the entrance",
+      "ok": true,
+      "pos": 4372
+     }
+    ],
+    "words": 113
+   },
+   {
+    "block": "原句9",
+    "no": 9,
+    "segments": [
+     {
+      "text": "A man in full gear heads over to us, checking if we need any medical assistance. I shake my head, explaining that we wer",
+      "ok": true,
+      "pos": 4944
+     }
+    ],
+    "words": 134
+   },
+   {
+    "block": "原句10",
+    "no": 10,
+    "segments": [
+     {
+      "text": "Caspian takes the officer’s card, stuffing it into the pocket of his trousers, then slides back into my arms and rests h",
+      "ok": true,
+      "pos": 5666
+     }
+    ],
+    "words": 168
+   },
+   {
+    "block": "原句11",
+    "no": 11,
+    "segments": [
+     {
+      "text": "With that, she leaves and I’m left holding my shivering human. “Come sweet mate, let’s go inside.” Caspian doesn’t speak",
+      "ok": true,
+      "pos": 6503
+     }
+    ],
+    "words": 148
+   },
+   {
+    "block": "原句12",
+    "no": 12,
+    "segments": [
+     {
+      "text": "“What am I going to do, Sterling?” Caspian asks, his voice hollow, his attention on the bundle of fur in his arms. “Noth",
+      "ok": true,
+      "pos": 7263
+     }
+    ],
+    "words": 239
+   },
+   {
+    "block": "原句13",
+    "no": 13,
+    "segments": [
+     {
+      "text": "As if moving in slow motion, he leans to the side and then kicks his legs up onto the mattress, tucking his arms beneath",
+      "ok": true,
+      "pos": 8507
+     }
+    ],
+    "words": 233
+   },
+   {
+    "block": "原句14",
+    "no": 14,
+    "segments": [
+     {
+      "text": "“And here. I have owned nothing for all the years I have lived, but loving you is all I will ever need. The picture I ha",
+      "ok": true,
+      "pos": 9909
+     }
+    ],
+    "words": 106
+   },
+   {
+    "block": "原句15",
+    "no": 15,
+    "segments": [
+     {
+      "text": "“He loved this lighthouse. Taigh-solais. That’s the Scottish Gaelic word for it. He taught me that the day I first visit",
+      "ok": true,
+      "pos": 10442
+     }
+    ],
+    "words": 324
+   }
+  ],
+  "blocks": [
+   {
+    "block": "原句1",
+    "cjk": {
+     "中文理解": 162,
+     "关键词": 0,
+     "为什么这样写": 106,
+     "读者视角提示": 52
+    },
+    "cjk_ratio": {
+     "中文理解": 0.79,
+     "关键词": 0.0,
+     "为什么这样写": 0.77,
+     "读者视角提示": 0.46
+    }
+   },
+   {
+    "block": "原句2",
+    "cjk": {
+     "中文理解": 121,
+     "关键词": 0,
+     "为什么这样写": 81,
+     "读者视角提示": 35
+    },
+    "cjk_ratio": {
+     "中文理解": 0.8,
+     "关键词": 0.0,
+     "为什么这样写": 0.78,
+     "读者视角提示": 0.38
+    }
+   },
+   {
+    "block": "原句3",
+    "cjk": {
+     "中文理解": 176,
+     "关键词": 0,
+     "为什么这样写": 82,
+     "读者视角提示": 53
+    },
+    "cjk_ratio": {
+     "中文理解": 0.71,
+     "关键词": 0.0,
+     "为什么这样写": 0.81,
+     "读者视角提示": 0.51
+    }
+   },
+   {
+    "block": "原句4",
+    "cjk": {
+     "中文理解": 132,
+     "关键词": 0,
+     "为什么这样写": 81,
+     "读者视角提示": 51
+    },
+    "cjk_ratio": {
+     "中文理解": 0.78,
+     "关键词": 0.0,
+     "为什么这样写": 0.7,
+     "读者视角提示": 0.49
+    }
+   },
+   {
+    "block": "原句5",
+    "cjk": {
+     "中文理解": 184,
+     "关键词": 0,
+     "为什么这样写": 91,
+     "读者视角提示": 46
+    },
+    "cjk_ratio": {
+     "中文理解": 0.84,
+     "关键词": 0.0,
+     "为什么这样写": 0.75,
+     "读者视角提示": 0.54
+    }
+   },
+   {
+    "block": "原句6",
+    "cjk": {
+     "中文理解": 139,
+     "关键词": 0,
+     "为什么这样写": 87,
+     "读者视角提示": 45
+    },
+    "cjk_ratio": {
+     "中文理解": 0.73,
+     "关键词": 0.0,
+     "为什么这样写": 0.81,
+     "读者视角提示": 0.54
+    }
+   },
+   {
+    "block": "原句7",
+    "cjk": {
+     "中文理解": 176,
+     "关键词": 0,
+     "为什么这样写": 75,
+     "读者视角提示": 46
+    },
+    "cjk_ratio": {
+     "中文理解": 0.81,
+     "关键词": 0.0,
+     "为什么这样写": 0.83,
+     "读者视角提示": 0.38
+    }
+   },
+   {
+    "block": "原句8",
+    "cjk": {
+     "中文理解": 143,
+     "关键词": 0,
+     "为什么这样写": 81,
+     "读者视角提示": 50
+    },
+    "cjk_ratio": {
+     "中文理解": 0.9,
+     "关键词": 0.0,
+     "为什么这样写": 0.7,
+     "读者视角提示": 0.52
+    }
+   },
+   {
+    "block": "原句9",
+    "cjk": {
+     "中文理解": 160,
+     "关键词": 0,
+     "为什么这样写": 83,
+     "读者视角提示": 51
+    },
+    "cjk_ratio": {
+     "中文理解": 0.87,
+     "关键词": 0.0,
+     "为什么这样写": 0.77,
+     "读者视角提示": 0.44
+    }
+   },
+   {
+    "block": "原句10",
+    "cjk": {
+     "中文理解": 200,
+     "关键词": 0,
+     "为什么这样写": 72,
+     "读者视角提示": 41
+    },
+    "cjk_ratio": {
+     "中文理解": 0.75,
+     "关键词": 0.0,
+     "为什么这样写": 0.73,
+     "读者视角提示": 0.41
+    }
+   },
+   {
+    "block": "原句11",
+    "cjk": {
+     "中文理解": 185,
+     "关键词": 0,
+     "为什么这样写": 70,
+     "读者视角提示": 41
+    },
+    "cjk_ratio": {
+     "中文理解": 0.79,
+     "关键词": 0.0,
+     "为什么这样写": 0.75,
+     "读者视角提示": 0.39
+    }
+   },
+   {
+    "block": "原句12",
+    "cjk": {
+     "中文理解": 314,
+     "关键词": 0,
+     "为什么这样写": 92,
+     "读者视角提示": 45
+    },
+    "cjk_ratio": {
+     "中文理解": 0.76,
+     "关键词": 0.0,
+     "为什么这样写": 0.75,
+     "读者视角提示": 0.45
+    }
+   },
+   {
+    "block": "原句13",
+    "cjk": {
+     "中文理解": 302,
+     "关键词": 0,
+     "为什么这样写": 93,
+     "读者视角提示": 40
+    },
+    "cjk_ratio": {
+     "中文理解": 0.82,
+     "关键词": 0.0,
+     "为什么这样写": 0.76,
+     "读者视角提示": 0.46
+    }
+   },
+   {
+    "block": "原句14",
+    "cjk": {
+     "中文理解": 135,
+     "关键词": 0,
+     "为什么这样写": 73,
+     "读者视角提示": 50
+    },
+    "cjk_ratio": {
+     "中文理解": 0.79,
+     "关键词": 0.0,
+     "为什么这样写": 0.73,
+     "读者视角提示": 0.55
+    }
+   },
+   {
+    "block": "原句15",
+    "cjk": {
+     "中文理解": 407,
+     "关键词": 0,
+     "为什么这样写": 83,
+     "读者视角提示": 54
+    },
+    "cjk_ratio": {
+     "中文理解": 0.79,
+     "关键词": 0.0,
+     "为什么这样写": 0.69,
+     "读者视角提示": 0.47
+    }
+   }
+  ],
+  "form": {
+   "h1": "33. The Farm Burns",
+   "h1_shape_ok": true,
+   "nav_count": 5,
+   "nav_count_ok": true,
+   "nav_counts": [
+    5
+   ],
+   "nav_missing": [],
+   "subitems_modal": [
+    "中文理解",
+    "关键词",
+    "为什么这样写",
+    "读者视角提示"
+   ],
+   "blocks": 15,
+   "block_median": 15,
+   "block_range": [
+    4,
+    15
+   ],
+   "profile": "novels",
+   "profile_subitems": [
+    "中文理解",
+    "关键词",
+    "为什么这样写",
+    "读者视角提示"
+   ],
+   "profile_optional": [
+    "句子结构"
+   ],
+   "baseline": "book"
+  },
+  "counts": {
+   "blocks": 15,
+   "quote_long": 14,
+   "segments": 16,
+   "segment_miss": 0,
+   "struct_bad": 0,
+   "empty_quote": 0,
+   "keyword_bad": 0,
+   "cjk_low": 0,
+   "template": 0,
+   "keyword_long": 0,
+   "hole": 0,
+   "block_count": 0,
+   "words": 2342,
+   "block_target": [
+    4,
+    7
+   ],
+   "block_hint": ""
+  },
+  "block_limit": {
+   "lo": 2,
+   "hi": 15,
+   "basis": "本书 36 章中位 15、最高 15（同类书按本书分布判）"
+  },
+  "issues": {
+   "struct": [],
+   "empty_quote": [],
+   "keyword": [],
+   "cjk": [],
+   "quote_long": [
+    {
+     "block": "原句1",
+     "words": 121
+    },
+    {
+     "block": "原句2",
+     "words": 105
+    },
+    {
+     "block": "原句3",
+     "words": 134
+    },
+    {
+     "block": "原句5",
+     "words": 130
+    },
+    {
+     "block": "原句6",
+     "words": 114
+    },
+    {
+     "block": "原句7",
+     "words": 136
+    },
+    {
+     "block": "原句8",
+     "words": 113
+    },
+    {
+     "block": "原句9",
+     "words": 134
+    },
+    {
+     "block": "原句10",
+     "words": 168
+    },
+    {
+     "block": "原句11",
+     "words": 148
+    },
+    {
+     "block": "原句12",
+     "words": 239
+    },
+    {
+     "block": "原句13",
+     "words": 233
+    },
+    {
+     "block": "原句14",
+     "words": 106
+    },
+    {
+     "block": "原句15",
+     "words": 324
+    }
+   ],
+   "template": [],
+   "keyword_long": [],
+   "hole": [],
+   "block_count": []
+  }
+ },
+ "blocks": [
+  {
+   "n": 1,
+   "quote_len": 121,
+   "frags": [
+    {
+     "frag": "Some humans wear their emotions on their faces, worn into every crease and line, every subtle shift of their lips and mo",
+     "hit": true,
+     "span": [
+      20,
+      676
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 2,
+   "quote_len": 105,
+   "frags": [
+    {
+     "frag": "“We can’t just stand here and let it burn!” He kicks at my legs, but I don’t let go. There’s nothing we can do. Whoever ",
+     "hit": true,
+     "span": [
+      677,
+      1223
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 3,
+   "quote_len": 134,
+   "frags": [
+    {
+     "frag": "Once the call is over, he drops his phone to the ground, then turns in my arms, eyes wet and pleading. “We have to save ",
+     "hit": true,
+     "span": [
+      1224,
+      1389
+     ]
+    },
+    {
+     "frag": "” Tears fall in gentle cascades down his cheeks. “Applesauce and Rhubarb. My sheep.” He squeezes his eyes shut and then ",
+     "hit": true,
+     "span": [
+      1392,
+      1955
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 4,
+   "quote_len": 91,
+   "frags": [
+    {
+     "frag": "“That’s my home, Sterling. My animals will be scared.” He looks over his shoulder briefly before levelling me with that ",
+     "hit": true,
+     "span": [
+      1956,
+      2471
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 5,
+   "quote_len": 130,
+   "frags": [
+    {
+     "frag": "I relent, my grip on him loosening. I can’t let those animals die. I can’t let him down again. I know he didn’t mean for",
+     "hit": true,
+     "span": [
+      2472,
+      3108
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 6,
+   "quote_len": 114,
+   "frags": [
+    {
+     "frag": "Caspian scoops up my trousers, shirt, and shoes, and then we run up the hill, past the lighthouse, and over to the barn.",
+     "hit": true,
+     "span": [
+      3109,
+      3709
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 7,
+   "quote_len": 136,
+   "frags": [
+    {
+     "frag": "Caspian is standing with his back against the barn wall, eyes locked on the inferno in front of him. We’re far enough aw",
+     "hit": true,
+     "span": [
+      3710,
+      4442
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 8,
+   "quote_len": 113,
+   "frags": [
+    {
+     "frag": "As the surrounding air thickens with smoke, I lift him up and carry him further from the blaze, stopping at the entrance",
+     "hit": true,
+     "span": [
+      4443,
+      5016
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 9,
+   "quote_len": 134,
+   "frags": [
+    {
+     "frag": "A man in full gear heads over to us, checking if we need any medical assistance. I shake my head, explaining that we wer",
+     "hit": true,
+     "span": [
+      5017,
+      5744
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 10,
+   "quote_len": 168,
+   "frags": [
+    {
+     "frag": "Caspian takes the officer’s card, stuffing it into the pocket of his trousers, then slides back into my arms and rests h",
+     "hit": true,
+     "span": [
+      5745,
+      6605
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 11,
+   "quote_len": 148,
+   "frags": [
+    {
+     "frag": "With that, she leaves and I’m left holding my shivering human. “Come sweet mate, let’s go inside.” Caspian doesn’t speak",
+     "hit": true,
+     "span": [
+      6606,
+      7383
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 12,
+   "quote_len": 239,
+   "frags": [
+    {
+     "frag": "“What am I going to do, Sterling?” Caspian asks, his voice hollow, his attention on the bundle of fur in his arms. “Noth",
+     "hit": true,
+     "span": [
+      7384,
+      8651
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 13,
+   "quote_len": 233,
+   "frags": [
+    {
+     "frag": "As if moving in slow motion, he leans to the side and then kicks his legs up onto the mattress, tucking his arms beneath",
+     "hit": true,
+     "span": [
+      8652,
+      9847
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 14,
+   "quote_len": 106,
+   "frags": [
+    {
+     "frag": "“And here. I have owned nothing for all the years I have lived, but loving you is all I will ever need. The picture I ha",
+     "hit": true,
+     "span": [
+      10075,
+      10616
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 15,
+   "quote_len": 324,
+   "frags": [
+    {
+     "frag": "“He loved this lighthouse. Taigh-solais. That’s the Scottish Gaelic word for it. He taught me that the day I first visit",
+     "hit": true,
+     "span": [
+      10617,
+      12284
+     ]
+    }
+   ],
+   "hit_all": true
+  }
+ ],
+ "block_count": 15,
+ "verbatim_miss": [],
+ "form": {
+  "h1": "33. The Farm Burns",
+  "nav_items": 65,
+  "subitem_counts": 60,
+  "cjk_min": 3,
+  "cjk_max": 411
+ }
+}

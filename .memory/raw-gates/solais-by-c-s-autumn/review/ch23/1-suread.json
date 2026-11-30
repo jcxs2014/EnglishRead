@@ -1,0 +1,73 @@
+{
+ "chapter": "ch23",
+ "file": "text/ch23_the cat and the ghost.txt",
+ "pov": "第一人称，叙述者 Caspian（CAPSIAN）",
+ "facts": [
+  {
+   "action": "Kiernan 走进 Iona’s 时盯着 Caspian 脖子上那块咬痕/瘀伤看",
+   "start": 134,
+   "end": 191,
+   "quote": "narrowing in on the large bite mark-cum-bruise on my neck"
+  },
+  {
+   "action": "Caspian 问 Kiernan 是否相信有鬼",
+   "start": 881,
+   "end": 906,
+   "quote": "do you believe in ghosts?"
+  },
+  {
+   "action": "Kiernan 说他相信鬼魂一直和我们一起走，也相信恶魔、隐怪、吸血鬼等超自然存在",
+   "start": 954,
+   "end": 1014,
+   "quote": "I think there are ghosts walking around with us all the time"
+  },
+  {
+   "action": "Caspian 说那个影子可能是 Pops 来看他，但随即否认",
+   "start": 1335,
+   "end": 1381,
+   "quote": "it was Pops checking in on me, but it can’t be"
+  },
+  {
+   "action": "Sterling 出现在面包房门口（下午，午市空档）",
+   "start": 2561,
+   "end": 2608,
+   "quote": "Sterling’s smiling face appears around the door"
+  },
+  {
+   "action": "Caspian 揪住 Sterling 的衬衫把他拉近并主动吻上去",
+   "start": 3242,
+   "end": 3276,
+   "quote": "fist his shirt and pull him closer"
+  },
+  {
+   "action": "Kiernan 过来打断，说 Mrs L 想要一块今晚读书会要带走的蛋糕",
+   "start": 4306,
+   "end": 4366,
+   "quote": "but Mrs L is here, and she was wondering if you had anything"
+  },
+  {
+   "action": "Sterling 告诉 Caspian，围栏和热水炉他都已经修好了",
+   "start": 5235,
+   "end": 5283,
+   "quote": "I have fixed the fences and your hot water maker"
+  }
+ ],
+ "relations": [
+  "Kiernan 是 Caspian 的朋友兼面包房搭档 — \"my friend asks. I open my mouth and he holds up a hand\"",
+  "Sterling 是新到镇上的「Daddy」—— Kiernan 这样打趣 Caspian 脖子上的痕迹 — \"that hot new Daddy in town\"",
+  "Sterling 与 Caspian 是恋人 — \"I will see you later, my sweet Caspian.\"",
+  "Pops 是 Caspian 的祖父，Kiernan 说让 Pops 来附身正符合他 — \"It would be just like Pops to haunt you.\""
+ ],
+ "numbers": [
+  "TWENTY-TWO — \"TWENTY-TWO\"",
+  "one long finger — \"dips one long finger into the nearly empty bowl of icing\"",
+  "ten minutes — \"cake coming out of the oven in ten minutes\"",
+  "the minute — \"I forgot why I was here the minute I saw you.\"",
+  "lunch time — \"the usual lunch time lull in patrons visiting the bakery\""
+ ],
+ "turning_points": [
+  "Caspian 向 Kiernan 说出自己在面包房看见鬼影，并提到可能是 Pops；Kiernan 说自己相信鬼",
+  "Sterling 午间来到面包房，两人接吻，被 Kiernan 和来订蛋糕的 Mrs L 打断",
+  "Sterling 报告自己已修好围栏和热水炉，并说晚上要与 Caspian 一起洗澡"
+ ]
+}

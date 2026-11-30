@@ -1,0 +1,80 @@
+{
+ "chapter": "ch08",
+ "file": "text/ch08_harder to walk away.txt",
+ "pov": "第三人称，叙述者是自称 “my human” 的 cryptid Sterling（章节标题 STERLING；它被 Caspian 见到时呈现为野兽）",
+ "facts": [
+  {
+   "action": "Caspian 坐在礁石上手握威士忌瓶哭骂海浪，被叙述者形容为 mess",
+   "start": 173,
+   "end": 219,
+   "quote": "in his hand while he curses the breaking waves"
+  },
+  {
+   "action": "Caspian 的车早上打不着火，朋友开车送他去；当天晚些一个开着印有卡车图案蓝色厢式车的男人把他送回农场并把车启动",
+   "start": 409,
+   "end": 444,
+   "quote": "his car wouldn’t start this morning"
+  },
+  {
+   "action": "那个蓝厢式车司机把车送回农场并启动引擎，手势夸张，Caspian 因此皱眉",
+   "start": 681,
+   "end": 726,
+   "quote": "dropped him back at the farm later in the day"
+  },
+  {
+   "action": "Caspian 对着海喊 “Why didn’t you take me?”，又说为什么觉得自己能独自撑下去，一边摇晃酒瓶一边大喊",
+   "start": 883,
+   "end": 906,
+   "quote": "Why didn’t you take me?"
+  },
+  {
+   "action": "叙述者在灯塔背后的黑暗里蹲得更低，用带爪的手抓住藏身的岩石、脚趾抓住沙子，躲着 Caspian 的视线",
+   "start": 1200,
+   "end": 1242,
+   "quote": "the lighthouse cast in darkness at my back"
+  },
+  {
+   "action": "Caspian 站起时腿一软失去平衡向前栽进水里；叙述者迅速跳入水中下潜找到他并把他拉近",
+   "start": 4293,
+   "end": 4338,
+   "quote": "I move quickly, my heart racing as I dive in."
+  },
+  {
+   "action": "叙述者把昏迷的 Caspian 抱回床上，脱掉他的鞋、袜、T 恤和裤子，他只发出轻哼没有醒",
+   "start": 4859,
+   "end": 4921,
+   "quote": "His clothing is wet and sandy, and he stirs when I remove them"
+  },
+  {
+   "action": "叙述者舔过 Caspian 的脖子、牙齿蹭过他的锁骨，在他眼皮颤动时退回阴影中",
+   "start": 6762,
+   "end": 6802,
+   "quote": "licking a stripe up the side of his neck"
+  }
+ ],
+ "relations": [
+  "Caspian 是叙述者 Sterling 的 “my human” — 原文片段 “He’s fascinating, my human.”（start=3238, end=3265）",
+  "叙述者称 Caspian 为 “the boy” — 原文片段 “the boy yells, his eyes back on the choppy water”（start=2518, end=2566）",
+  "叙述者自称 cryptid，且从未见过同类 — 原文片段 “I’ve never met another cryptid like me”（start=6218, end=6256）",
+  "叙述者对 Caspian 有啃咬/品尝的欲望 — 原文片段 “I want to taste him.”（start=5199, end=5219）"
+ ],
+ "numbers": [
+  {
+   "number": "one large paw",
+   "quote": "Placing one large paw on either side of his hips",
+   "start": 5594,
+   "end": 5642
+  },
+  {
+   "number": "seconds later",
+   "quote": "seconds later, gentle snores pass his lips",
+   "start": 5443,
+   "end": 5485
+  }
+ ],
+ "turning_points": [
+  "Caspian 一整天都在应对坏消息（车坏、被人送回农场），情绪崩溃到礁石上借酒撒疯 — 原文片段 “his car wouldn’t start this morning”（start=409, end=444）",
+  "Caspian 哭到滑进涨潮的海水里失去平衡落水，叙述者判断时机准备跳海把他拉上来 — 原文片段 “loses his footing on the rock, and falls forward”（start=4201, end=4249）",
+  "叙述者把 Caspian 抱回床、脱掉他的湿衣、想过咬他但没有，只舔了脖子后退回黑暗 — 原文片段 “It’s easy to carry him to bed. It’s harder to walk away.”（start=4800, end=4856）"
+ ]
+}

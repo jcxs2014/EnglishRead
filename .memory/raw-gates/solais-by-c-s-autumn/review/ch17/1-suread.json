@@ -1,0 +1,72 @@
+{
+ "chapter": "ch17",
+ "file": "text/ch17_the blue egg.txt",
+ "pov": "第一人称，Caspian（叙述者 \"me\"，他人称其 Caspian / sweet Caspian）",
+ "facts": [
+  {
+   "action": "Sterling 捡到一片淡蓝色碎蛋壳并说幼崽似乎就是从它孵出来的",
+   "start": 1640,
+   "end": 1686,
+   "quote": "It would seem this little pup hatched from it."
+  },
+  {
+   "action": "两人绕过大石后看见两海狮之间的巢里有三枚淡蓝色斑点蛋",
+   "start": 2016,
+   "end": 2072,
+   "quote": "between them is a nest of three baby blue speckled eggs."
+  },
+  {
+   "action": "Caspian 说不可能，海狮是哺乳动物不下蛋",
+   "start": 1708,
+   "end": 1770,
+   "quote": "That’s impossible. Sea lions are mammals, they don’t lay eggs."
+  },
+  {
+   "action": "Caspian 要求两人不能告诉任何人",
+   "start": 2821,
+   "end": 2841,
+   "quote": "We can’t tell anyone"
+  },
+  {
+   "action": "Sterling 承诺会把这些蛋保护好",
+   "start": 2926,
+   "end": 2968,
+   "quote": "I will keep them safe, I promise, Caspian."
+  },
+  {
+   "action": "徒步时 Sterling 低头把鼻子凑到 Caspian 裸露的颈侧并吻其脉搏",
+   "start": 4412,
+   "end": 4467,
+   "quote": "He crouches down, bringing his nose to the exposed skin"
+  },
+  {
+   "action": "Caspian 告诉 Sterling 自己对身体接触很敏感，尤其排斥陌生人",
+   "start": 5441,
+   "end": 5501,
+   "quote": "I’m particular about being touched, especially by strangers."
+  },
+  {
+   "action": "Sterling 问 Caspian 为什么他的朋友想叫他 Daddy",
+   "start": 8117,
+   "end": 8160,
+   "quote": "Why does your friend want to call me Daddy?"
+  }
+ ],
+ "relations": [
+  "两人下班后常一起长距离散步 → \"We’ve been enjoying long walks after work every evening\"",
+  "Sterling 表示会照顾 Caspian → \"“I would take care of you, Caspian.”\"",
+  "Kiernan 是 Caspian 的朋友 → \"“Why does your friend want to call me Daddy?”\"",
+  "Caspian 的父母不理解他 → \"“My parents don’t understand me. It’s partly why we don’t get along.”\""
+ ],
+ "numbers": [
+  "当天是星期日 → \"since it’s Sunday, I don’t have anywhere pressing to be\"",
+  "巢中蛋的数量 → \"a nest of three baby blue speckled eggs\"",
+  "Sterling 亲吻颈侧的时长 → \"It lasts all of a second before he’s pulling back\"",
+  "Newbridge 的最高点 → \"the highest point in Newbridge – Sea Cliff\""
+ ],
+ "turning_points": [
+  "Sterling 展示海狮巢中的淡蓝色蛋，两人约定对谁都不说。",
+  "徒步中 Sterling 主动亲吻 Caspian 的颈侧，Caspian 握住他的手放回自己脖子上并说明自己对身体接触的在意。",
+  "两人在 Sea Cliff 接吻，Caspian 心中出现 \"Mate.\" 这个词。"
+ ]
+}

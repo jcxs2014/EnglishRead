@@ -1,0 +1,73 @@
+{
+ "chapter": "ch22",
+ "file": "text/ch22_the fantasy come to life.txt",
+ "pov": "第一人称，叙述者 Caspian（CAPSIAN）",
+ "facts": [
+  {
+   "action": "Caspian 在 Sterling 怀里翻身，把自己摆成两人头都在同一只枕头上的姿势，额头贴着对方额头",
+   "start": 743,
+   "end": 801,
+   "quote": "I position myself so that our heads are both on the pillow"
+  },
+  {
+   "action": "Caspian 伸手摸到手机，把响起的闹钟关掉",
+   "start": 1633,
+   "end": 1670,
+   "quote": "find my phone, then silence the alarm"
+  },
+  {
+   "action": "Caspian 决定不起床，继续和 Sterling 待在床上",
+   "start": 3230,
+   "end": 3275,
+   "quote": "The bakery can wait. Kiernan will forgive me."
+  },
+  {
+   "action": "Sterling 把 Caspian 抱进浴室，单手拧开淋浴的水",
+   "start": 8135,
+   "end": 8168,
+   "quote": "He starts the water with one hand"
+  },
+  {
+   "action": "Caspian 在农场围栏处蹲下查看，发现铁丝网被剪出多处缺口，无法放心把羊放出谷仓",
+   "start": 8411,
+   "end": 8456,
+   "quote": "The wire mesh has been cut in multiple places"
+  },
+  {
+   "action": "Sterling 沿围栏走过去，判定这是人为破坏，并收拾断裂的铁丝",
+   "start": 8789,
+   "end": 8833,
+   "quote": "“Sabotage,” Sterling says from further along"
+  },
+  {
+   "action": "Caspian 开车过堤道进村，把车停在 Iona’s 后面",
+   "start": 10370,
+   "end": 10420,
+   "quote": "pulling my car into its spot at the back of Iona’s"
+  },
+  {
+   "action": "Caspian 在面包房转身时看见一个影子短暂显出人形，随即像静电一样闪烁消失",
+   "start": 11715,
+   "end": 11750,
+   "quote": "it takes the shape of a man briefly"
+  }
+ ],
+ "relations": [
+  "Sterling 是 Caspian 的恋人/床伴（昨夜是他把 Caspian 抱回家并替他洗澡）— \"Sterling carried me home, washed me in the shower\"",
+  "Kiernan 是 Caspian 的同住室友，职业是警察 — \"what would your police officer housemate think\"",
+  "Kiernan 与 Caspian 同在 Iona’s 面包房共事（Caspian 迟到会先给他发消息）— \"I’d sent Kiernan a text earlier to say I would be late\"",
+  "Pops 是 Caspian 的祖父（Caspian 在面包房对着空气喊祖父）— \"I call out again for my grandfather\""
+ ],
+ "numbers": [
+  "TWENTY-ONE — \"TWENTY-ONE\"",
+  "one arm — \"Sterling has one arm slung over my stomach\"",
+  "once / twice / third pass — \"He does it once and then twice and on the third pass\"",
+  "all night — \"Holding you all night. We should stay like this today.\"",
+  "this morning — \"as soon as I opened it this morning\""
+ ],
+ "turning_points": [
+  "闹钟把 Caspian 从温存拉回责任，但他选择留下和 Sterling 上床不去开店 — \"The bakery can wait. Kiernan will forgive me.\"",
+  "Caspian 发现农场围栏的铁丝网被多处剪断，Sterling 判定是「破坏」而非孩子恶作剧",
+  "面包房里出现一个显出人形的影子并消失，Caspian 怀疑那可能是祖父 Pops 的灵魂"
+ ]
+}

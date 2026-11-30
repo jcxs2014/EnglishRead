@@ -1,0 +1,72 @@
+{
+ "chapter": "ch16",
+ "file": "text/ch16_the bald man.txt",
+ "pov": "第一人称，Caspian（叙述者 \"me\"，他人称其 Caspian / Mr Brody / Cass / boss）",
+ "facts": [
+  {
+   "action": "Kiernan 说今早的牛奶送货因供应商出问题被推迟到明天，并发了邮件",
+   "start": 3231,
+   "end": 3281,
+   "quote": "it got delayed until tomorrow. They sent an email."
+  },
+  {
+   "action": "Caspian 掏出钱包把信用卡交给 Kiernan，Kiernan 拿卡出门买牛奶",
+   "start": 3967,
+   "end": 4019,
+   "quote": "hand Kiernan my card. He disappears into the kitchen"
+  },
+  {
+   "action": "秃头男人对 Caspian 说他的老板总是心想事成（Caspian 被称为 Mr Brody）",
+   "start": 5359,
+   "end": 5417,
+   "quote": "“You should care, Mr Brody. He always gets what he wants.”"
+  },
+  {
+   "action": "秃头男人掐住 Caspian 的喉咙并收紧",
+   "start": 6194,
+   "end": 6239,
+   "quote": "his hand is on my throat, his grip tightening"
+  },
+  {
+   "action": "Sterling 从背后抓住秃头男人的脖子把他从 Caspian 身上扯下并推出门",
+   "start": 7856,
+   "end": 7903,
+   "quote": "Sterling grabs the back of the other man’s neck"
+  },
+  {
+   "action": "Kiernan 冲上前叫秃头男人放手并威胁报警",
+   "start": 7742,
+   "end": 7785,
+   "quote": "Kee yells and I feel the man’s grip loosen."
+  },
+  {
+   "action": "Caspian 告诉 Sterling 那人想要他的老板买下他的土地：农场、海边的灯塔",
+   "start": 14450,
+   "end": 14486,
+   "quote": "he wants me to sell his boss my land"
+  },
+  {
+   "action": "Caspian 向 Kiernan 承认自己从没和男人在一起过",
+   "start": 12515,
+   "end": 12543,
+   "quote": "I’veneverbeenwithaguybefore."
+  }
+ ],
+ "relations": [
+  "Pops（Caspian 的祖父）此前已邀请过这位来访者 → “He’s not a stranger. Pops invited him…before.”",
+  "Kiernan 是 Caspian 的好友兼雇员 → “I’m Kiernan, by the way. Best friend. Employee of the year. Skilled photographer.”",
+  "Caspian 的父亲在 Pops 葬礼上把开发商介绍给他 → “My dad introduced this developer to me at Pops’ funeral.”",
+  "Caspian 的父母至今不相信他 → “They never believed in me. Still don’t, really.”"
+ ],
+ "numbers": [
+  "两名女客点了两个司康 → \"They order two scones to go\"",
+  "Kiernan 自称当值的时长 → \"I’m the boss for the next thirty minutes.\"",
+  "Caspian 预计打烊时间 → \"before I shut around four.\"",
+  "事故后感觉最好的两天 → \"the last two days have been the best I’ve felt since the accident.\""
+ ],
+ "turning_points": [
+  "Kiernan 出门买牛奶后，秃头男人独自进店并动手掐住 Caspian 的喉咙，要求他替老板买下土地。",
+  "Sterling 赶到并把秃头男人拖出门外，场面由袭击转为 Caspian 与 Sterling 单独相处。",
+  "Caspian 对 Kiernan 承认自己从没和男人在一起过，并接受 Sterling 的邀约在打烊后一起散步。"
+ ]
+}

@@ -1,0 +1,390 @@
+{
+ "chapter": "ch03",
+ "md": "ch03 save pops.md",
+ "text": "text/ch03_save pops.txt",
+ "chapter_sh_rc": 0,
+ "chapter_sh_json": {
+  "chapter": 3,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/solais-by-c-s-autumn/ch03 save pops.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/solais-by-c-s-autumn/text/ch03_save pops.txt",
+  "verdict": "ok",
+  "quotes": [
+   {
+    "block": "原句1",
+    "no": 1,
+    "segments": [
+     {
+      "text": "“We must be thankful for the sea, lad. For she gives us life. Respect her and love her, and in return, she will do the s",
+      "ok": true,
+      "pos": 12
+     }
+    ],
+    "words": 28
+   },
+   {
+    "block": "原句2",
+    "no": 2,
+    "segments": [
+     {
+      "text": "My head spins and I kick harder, turning my chin in what I hope is the direction of the sky. The water grips me in a cho",
+      "ok": true,
+      "pos": 526
+     }
+    ],
+    "words": 43
+   },
+   {
+    "block": "原句3",
+    "no": 3,
+    "segments": [
+     {
+      "text": "There’d been a scent around the farm air this morning. Metallic and heavy. Angry. Like a storm threatening to rock the w",
+      "ok": true,
+      "pos": 982
+     }
+    ],
+    "words": 34
+   },
+   {
+    "block": "原句4",
+    "no": 4,
+    "segments": [
+     {
+      "text": "Twenty-seven years old and my run is done. It wasn’t a bad life. It wasn’t a particularly exciting one either. But it wa",
+      "ok": true,
+      "pos": 2814
+     }
+    ],
+    "words": 30
+   },
+   {
+    "block": "原句5",
+    "no": 5,
+    "segments": [
+     {
+      "text": "There’s a sudden pressure around my middle – like someone pulling me into an embrace, and when I force my eyes open for ",
+      "ok": true,
+      "pos": 4443
+     }
+    ],
+    "words": 51
+   },
+   {
+    "block": "原句6",
+    "no": 6,
+    "segments": [
+     {
+      "text": "There’s a break in the cloud that allows me a glimpse of him. He has a long eel-like tail, three shark fins on his back,",
+      "ok": true,
+      "pos": 6925
+     }
+    ],
+    "words": 40
+   },
+   {
+    "block": "原句7",
+    "no": 7,
+    "segments": [
+     {
+      "text": "“Save Pops,” I say in a croak, begging this creature to do what I can’t. If he’s real, if this is the world I woke up in",
+      "ok": true,
+      "pos": 7259
+     }
+    ],
+    "words": 36
+   }
+  ],
+  "blocks": [
+   {
+    "block": "原句1",
+    "cjk": {
+     "中文理解": 30,
+     "关键词": 0,
+     "为什么这样写": 80,
+     "读者视角提示": 44
+    },
+    "cjk_ratio": {
+     "中文理解": 0.64,
+     "关键词": 0.0,
+     "为什么这样写": 0.83,
+     "读者视角提示": 0.56
+    }
+   },
+   {
+    "block": "原句2",
+    "cjk": {
+     "中文理解": 57,
+     "关键词": 0,
+     "为什么这样写": 68,
+     "读者视角提示": 35
+    },
+    "cjk_ratio": {
+     "中文理解": 0.8,
+     "关键词": 0.0,
+     "为什么这样写": 0.76,
+     "读者视角提示": 0.43
+    }
+   },
+   {
+    "block": "原句3",
+    "cjk": {
+     "中文理解": 45,
+     "关键词": 0,
+     "为什么这样写": 90,
+     "读者视角提示": 48
+    },
+    "cjk_ratio": {
+     "中文理解": 0.8,
+     "关键词": 0.0,
+     "为什么这样写": 0.63,
+     "读者视角提示": 0.76
+    }
+   },
+   {
+    "block": "原句4",
+    "cjk": {
+     "中文理解": 42,
+     "关键词": 0,
+     "为什么这样写": 78,
+     "读者视角提示": 51
+    },
+    "cjk_ratio": {
+     "中文理解": 0.88,
+     "关键词": 0.0,
+     "为什么这样写": 0.71,
+     "读者视角提示": 0.86
+    }
+   },
+   {
+    "block": "原句5",
+    "cjk": {
+     "中文理解": 66,
+     "关键词": 0,
+     "为什么这样写": 77,
+     "读者视角提示": 48
+    },
+    "cjk_ratio": {
+     "中文理解": 0.82,
+     "关键词": 0.0,
+     "为什么这样写": 0.51,
+     "读者视角提示": 0.75
+    }
+   },
+   {
+    "block": "原句6",
+    "cjk": {
+     "中文理解": 56,
+     "关键词": 0,
+     "为什么这样写": 87,
+     "读者视角提示": 45
+    },
+    "cjk_ratio": {
+     "中文理解": 0.81,
+     "关键词": 0.0,
+     "为什么这样写": 0.83,
+     "读者视角提示": 0.69
+    }
+   },
+   {
+    "block": "原句7",
+    "cjk": {
+     "中文理解": 53,
+     "关键词": 0,
+     "为什么这样写": 82,
+     "读者视角提示": 60
+    },
+    "cjk_ratio": {
+     "中文理解": 0.75,
+     "关键词": 0.0,
+     "为什么这样写": 0.62,
+     "读者视角提示": 0.9
+    }
+   }
+  ],
+  "form": {
+   "h1": "03. Save Pops",
+   "h1_shape_ok": true,
+   "nav_count": 5,
+   "nav_count_ok": true,
+   "nav_counts": [
+    5
+   ],
+   "nav_missing": [],
+   "subitems_modal": [
+    "中文理解",
+    "关键词",
+    "为什么这样写",
+    "读者视角提示"
+   ],
+   "blocks": 7,
+   "block_median": 15,
+   "block_range": [
+    4,
+    15
+   ],
+   "profile": "novels",
+   "profile_subitems": [
+    "中文理解",
+    "关键词",
+    "为什么这样写",
+    "读者视角提示"
+   ],
+   "profile_optional": [
+    "句子结构"
+   ],
+   "baseline": "book"
+  },
+  "counts": {
+   "blocks": 7,
+   "quote_long": 0,
+   "segments": 7,
+   "segment_miss": 0,
+   "struct_bad": 0,
+   "empty_quote": 0,
+   "keyword_bad": 0,
+   "cjk_low": 0,
+   "template": 0,
+   "keyword_long": 0,
+   "hole": 0,
+   "block_count": 0,
+   "words": 1601,
+   "block_target": [
+    3,
+    5
+   ],
+   "block_hint": "块数 7 偏离本书常见区间 8–22（本书 36 章中位 15、最高 15（同类书按本书分布判））"
+  },
+  "block_limit": {
+   "lo": 2,
+   "hi": 15,
+   "basis": "本书 36 章中位 15、最高 15（同类书按本书分布判）"
+  },
+  "issues": {
+   "struct": [],
+   "empty_quote": [],
+   "keyword": [],
+   "cjk": [],
+   "quote_long": [],
+   "template": [],
+   "keyword_long": [],
+   "hole": [],
+   "block_count": []
+  }
+ },
+ "blocks": [
+  {
+   "n": 1,
+   "quote_len": 28,
+   "frags": [
+    {
+     "frag": "“We must be thankful for the sea, lad. For she gives us life. Respect her and love her, and in return, she will do the s",
+     "hit": true,
+     "span": [
+      12,
+      145
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 2,
+   "quote_len": 43,
+   "frags": [
+    {
+     "frag": "My head spins and I kick harder, turning my chin in what I hope is the direction of the sky. The water grips me in a cho",
+     "hit": true,
+     "span": [
+      530,
+      734
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 3,
+   "quote_len": 34,
+   "frags": [
+    {
+     "frag": "There’d been a scent around the farm air this morning. Metallic and heavy. Angry. Like a storm threatening to rock the w",
+     "hit": true,
+     "span": [
+      992,
+      1175
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 4,
+   "quote_len": 30,
+   "frags": [
+    {
+     "frag": "Twenty-seven years old and my run is done. It wasn’t a bad life. It wasn’t a particularly exciting one either. But it wa",
+     "hit": true,
+     "span": [
+      2848,
+      3005
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 5,
+   "quote_len": 51,
+   "frags": [
+    {
+     "frag": "There’s a sudden pressure around my middle – like someone pulling me into an embrace, and when I force my eyes open for ",
+     "hit": true,
+     "span": [
+      4494,
+      4777
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 6,
+   "quote_len": 40,
+   "frags": [
+    {
+     "frag": "There’s a break in the cloud that allows me a glimpse of him. He has a long eel-like tail, three shark fins on his back,",
+     "hit": true,
+     "span": [
+      6998,
+      7193
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 7,
+   "quote_len": 36,
+   "frags": [
+    {
+     "frag": "“Save Pops,” I say in a croak, begging this creature to do what I can’t. If he’s real, if this is the world I woke up in",
+     "hit": true,
+     "span": [
+      7337,
+      7507
+     ]
+    }
+   ],
+   "hit_all": true
+  }
+ ],
+ "block_count": 7,
+ "verbatim_miss": [],
+ "form": {
+  "h1": "03. Save Pops",
+  "nav_items": 33,
+  "subitem_counts": 28,
+  "cjk_min": 3,
+  "cjk_max": 96
+ }
+}

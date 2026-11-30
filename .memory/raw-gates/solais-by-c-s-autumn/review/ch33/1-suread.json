@@ -1,0 +1,73 @@
+{
+ "chapter": "ch33",
+ "file": "text/ch33_the farm burns.txt",
+ "pov": "第一人称，叙述者是 Sterling（怪物）",
+ "facts": [
+  {
+   "action": "Caspian 看到农场起火后拔腿要跑上山，Sterling 从腰上抱住他不放",
+   "start": 411,
+   "end": 468,
+   "quote": "I grab him around the waist before he can leave the beach"
+  },
+  {
+   "action": "Caspian 掏出手机打给紧急调度员报告火情",
+   "start": 986,
+   "end": 1037,
+   "quote": "His hand shakes as he presses numbers on the screen"
+  },
+  {
+   "action": "Caspian 坚持要救动物，Sterling 松手并让他拿起自己的衣物",
+   "start": 3010,
+   "end": 3049,
+   "quote": "I drop my arms and point to my clothing"
+  },
+  {
+   "action": "两人跑过灯塔到谷仓，Sterling 打开门把羊和山羊赶出来、赶下坡到海滩",
+   "start": 3364,
+   "end": 3424,
+   "quote": "Caspian opens the doors, and I run inside and usher them out"
+  },
+  {
+   "action": "火被扑灭后只剩灰烬和残破地基，警察说怀疑是电线故障，Sterling 不相信",
+   "start": 5613,
+   "end": 5656,
+   "quote": "they suspect it resulted from faulty wiring"
+  },
+  {
+   "action": "灯塔里 Bagel 猫现身，Sterling 伸手摸她，自认识以来她第一次没有对他嘶叫",
+   "start": 7332,
+   "end": 7387,
+   "quote": "For the first time since we met, she doesn’t hiss at me"
+  },
+  {
+   "action": "Sterling 告诉 Caspian 他还有土地，两人会重建",
+   "start": 8116,
+   "end": 8167,
+   "quote": "you still have your land, Caspian. We will rebuild."
+  },
+  {
+   "action": "Caspian 讲起 Pops 与 Taigh-solais（意为 house of light）以及 Pops 当年在此向 Nan 求婚的往事",
+   "start": 10750,
+   "end": 10803,
+   "quote": "Taigh-solais. That’s the Scottish Gaelic word for it."
+  }
+ ],
+ "relations": [
+  "Sterling 与 Caspian 是彼此的伴侣，Sterling 说除了爱 Caspian 他一无所有 —— 「loving you is all I will ever need」",
+  "Sterling 与 Bagel 猫：她自认识他起第一次没有嘶叫 —— 「For the first time since we met, she doesn’t hiss at me」",
+  "Caspian 的 Pops 当年在这座灯塔向 Caspian 的 Nan 求婚，并带她去海边野餐 —— 「He proposed to my Nan in here」",
+  "Sterling 承诺与 Caspian 一起重建、永不离开 —— 「Of course. Because you have me and I’m never leaving.」"
+ ],
+ "numbers": [
+  "Half wail, half scream —— 「Half wail, half scream as he pushes to his feet and runs」",
+  "one hand —— 「Caspian clings to me with one hand while dropping the other to his pocket」",
+  "the first time since we met —— 「For the first time since we met, she doesn’t hiss at me」",
+  "the day I first visited —— 「He taught me that the day I first visited.」",
+  "One of his stories come to life —— 「He would have loved you. One of his stories come to life.」"
+ ],
+ "turning_points": [
+  "农场被烧成灰烬与残破地基，Caspian 说「Everything I owned was in that house」。",
+  "Sterling 承诺「We will rebuild」并说自己永远不会离开，灯塔成为两人的家。",
+  "警察以电线故障结案，Sterling 不相信，认定有人蓄意纵火并要让对方付出代价。"
+ ]
+}

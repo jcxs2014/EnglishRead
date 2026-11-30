@@ -1,0 +1,91 @@
+{
+ "chapter": "ch09",
+ "file": "text/ch09_open your eyes.txt",
+ "pov": "第三人称有限视角，叙述者 Caspian（章节标题 CASPIAN；开头以梦中野兽的第一人称幻觉开篇）",
+ "facts": [
+  {
+   "action": "Caspian 在梦里被野兽抱着，野兽皮毛摩挲他的皮肤、呼吸掠过耳边、爪子掐住喉咙并划破皮肤",
+   "start": 171,
+   "end": 222,
+   "quote": "The beast is holding me, his fur caressing my skin."
+  },
+  {
+   "action": "Kiernan 推醒 Caspian，手紧握他的肩膀；Caspian 睁眼、问候一句并用手臂遮脸",
+   "start": 874,
+   "end": 910,
+   "quote": "Someone nudges me and I open my eyes"
+  },
+  {
+   "action": "Kiernan 告诉他现在是九点，Caspian 骂了一句说自己本该几小时前就在店里",
+   "start": 1890,
+   "end": 1933,
+   "quote": "I should have been at the bakery hours ago."
+  },
+  {
+   "action": "Caspian 回忆当天：车打不着火、Kiernan 送他去店里导致晚开门、房产开发商第三天连续来闹、他在客人面前吼了对方、给客人免单并躲进厨房",
+   "start": 2276,
+   "end": 2323,
+   "quote": "I ended up yelling at him in front of customers"
+  },
+  {
+   "action": "Caspian 把 pantry 里最后一罐金枪鱼给了猫 Bagel，然后坐在灯塔下的礁石上喝掉一整瓶威士忌",
+   "start": 2976,
+   "end": 3021,
+   "quote": "I gave the cat – Bagel – the last tin of tuna"
+  },
+  {
+   "action": "Caspian 脑中闪回梦境碎片：霓虹绿眼睛、灰毛、尖牙、强臂把他拉近抱到床上、嗅他的脖子、脱掉他的 sweats",
+   "start": 3680,
+   "end": 3730,
+   "quote": "Strong arms pulling me closer, carrying me to bed."
+  },
+  {
+   "action": "Caspian 在浴室镜子里看到自己头发被海水弄得黏、发红眼睛、锁骨上有一道小擦伤；随后镜中出现身后涌动的黑影，他转身查看时已消失",
+   "start": 4925,
+   "end": 4963,
+   "quote": "there’s a small graze on my collarbone"
+  },
+  {
+   "action": "Caspian 打开冰箱发现里面多了牛奶、黄油、苹果、白鱼、蔬菜和盒装麦片，但他昨晚买的东西只有一罐旧蛋黄酱和一串发蔫的葡萄",
+   "start": 8661,
+   "end": 8706,
+   "quote": "That someone put those groceries in my house."
+  }
+ ],
+ "relations": [
+  "Kiernan 是 Caspian 的 best friend — 原文片段 “find myself staring up at my best friend”（start=1030, end=1070）",
+  "Kiernan 的母亲担心 Caspian、可能借了 Kiernan 的钥匙 — 原文片段 “maybe it was my mum. She’s been worried about you lately”（start=9425, end=9481）",
+  "Pops 是 Caspian “looked up to for years” 的人、如今失去只剩他一人 — 原文片段 “the man you’ve looked up to for years”（start=6613, end=6650）"
+ ],
+ "numbers": [
+  {
+   "number": "the third day in a row",
+   "quote": "That property developer came in for the third day in a row",
+   "start": 2213,
+   "end": 2271
+  },
+  {
+   "number": "the last twenty-four hours",
+   "quote": "try to recall the last twenty-four hours",
+   "start": 2086,
+   "end": 2126
+  },
+  {
+   "number": "Nine",
+   "quote": "Kiernan checks his phone.\n\n\n“Nine.”",
+   "start": 1844,
+   "end": 1879
+  },
+  {
+   "number": "two steaming mugs of tea",
+   "quote": "there’s two steaming mugs of tea on the counter next to him",
+   "start": 7194,
+   "end": 7253
+  }
+ ],
+ "turning_points": [
+  "Caspian 从宿醉与失忆中醒来，发现自己只穿着黑色内裤、锁骨上有擦伤，梦里野兽的细节开始清晰浮现 — 原文片段 “Nothing but my black boxers.”（start=3896, end=3924）",
+  "Caspian 在浴室镜子里看到身后有一团黑影在盘旋靠近，回头后却什么都没有 — 原文片段 “but in the mirror, I can clearly see it.”（start=5234, end=5274）",
+  "Caspian 打开冰箱发现有人在他睡着时把食物放进了家里，他断言 “That someone put those groceries in my house.”，Kiernan 则推测是他母亲拿了钥匙 — 原文片段 “That someone put those groceries in my house.”（start=8661, end=8706）"
+ ]
+}

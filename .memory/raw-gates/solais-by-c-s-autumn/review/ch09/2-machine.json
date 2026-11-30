@@ -1,0 +1,739 @@
+{
+ "chapter": "ch09",
+ "md": "ch09 open your eyes.md",
+ "text": "text/ch09_open your eyes.txt",
+ "chapter_sh_rc": 0,
+ "chapter_sh_json": {
+  "chapter": 9,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/solais-by-c-s-autumn/ch09 open your eyes.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/solais-by-c-s-autumn/text/ch09_open your eyes.txt",
+  "verdict": "ok",
+  "quotes": [
+   {
+    "block": "原句1",
+    "no": 1,
+    "segments": [
+     {
+      "text": "There’s water again. Water and fur and claws and darkness. Except for those bright green eyes which glow like beacons th",
+      "ok": true,
+      "pos": 14
+     }
+    ],
+    "words": 26
+   },
+   {
+    "block": "原句2",
+    "no": 2,
+    "segments": [
+     {
+      "text": "The beast is holding me, his fur caressing my skin. His arms are strong and I know I should be scared and maybe I am, bu",
+      "ok": true,
+      "pos": 159
+     }
+    ],
+    "words": 30
+   },
+   {
+    "block": "原句3",
+    "no": 3,
+    "segments": [
+     {
+      "text": "Pop’s voice reaches me through the fog of my thoughts. Just because you don’t believe in them, doesn’t mean they’re not ",
+      "ok": true,
+      "pos": 646
+     }
+    ],
+    "words": 27
+   },
+   {
+    "block": "原句4",
+    "no": 4,
+    "segments": [
+     {
+      "text": "Rolling onto my front, I bury my head in the pillow and try to recall the last twenty-four hours",
+      "ok": true,
+      "pos": 1963
+     }
+    ],
+    "words": 19
+   },
+   {
+    "block": "原句5",
+    "no": 5,
+    "segments": [
+     {
+      "text": "That property developer came in for the third day in a row and I ended up yelling at him in front of customers",
+      "ok": true,
+      "pos": 2143
+     }
+    ],
+    "words": 23
+   },
+   {
+    "block": "原句6",
+    "no": 6,
+    "segments": [
+     {
+      "text": "I gave the cat – Bagel – the last tin of tuna from the pantry and then feasted on a bottle of whiskey while I sat on the",
+      "ok": true,
+      "pos": 2902
+     }
+    ],
+    "words": 32
+   },
+   {
+    "block": "原句7",
+    "no": 7,
+    "segments": [
+     {
+      "text": "After that, it’s all",
+      "ok": true,
+      "pos": 3128
+     },
+     {
+      "text": "blank",
+      "ok": true,
+      "pos": 3148
+     }
+    ],
+    "words": 4
+   },
+   {
+    "block": "原句8",
+    "no": 8,
+    "segments": [
+     {
+      "text": "Squeezing my eyes closed, I replay my day over again. Car. Bakery. Bills. Whiskey. Rocks. Water. Neon green eyes. Grey f",
+      "ok": true,
+      "pos": 3437
+     }
+    ],
+    "words": 40
+   },
+   {
+    "block": "原句9",
+    "no": 9,
+    "segments": [
+     {
+      "text": "“No, no, no.” I open my hand and look at the scar that stretches across my palm. It’s faded since the accident, but it’s",
+      "ok": true,
+      "pos": 3828
+     }
+    ],
+    "words": 49
+   },
+   {
+    "block": "原句10",
+    "no": 10,
+    "segments": [
+     {
+      "text": "It’s then that my eyes land on a dark shadow swarming behind me. The lights are on and it’s daylight, but in the mirror,",
+      "ok": true,
+      "pos": 4999
+     }
+    ],
+    "words": 29
+   },
+   {
+    "block": "原句11",
+    "no": 11,
+    "segments": [
+     {
+      "text": "I’ve never been a big drinker, but I’ve liked the numbness it’s been bringing me since the accident. The way it brings o",
+      "ok": true,
+      "pos": 6153
+     }
+    ],
+    "words": 33
+   },
+   {
+    "block": "原句12",
+    "no": 12,
+    "segments": [
+     {
+      "text": "“I didn’t buy this,” I say, my voice quiet, tinged with disbelief",
+      "ok": true,
+      "pos": 8002
+     }
+    ],
+    "words": 12
+   },
+   {
+    "block": "原句13",
+    "no": 13,
+    "segments": [
+     {
+      "text": "People generally don’t break in to leave things behind",
+      "ok": true,
+      "pos": 8948
+     }
+    ],
+    "words": 9
+   },
+   {
+    "block": "原句14",
+    "no": 14,
+    "segments": [
+     {
+      "text": "I’ve known since I was in high school that I’m attracted to men and women, but I’ve never actually been with a man. Fant",
+      "ok": true,
+      "pos": 10192
+     }
+    ],
+    "words": 33
+   },
+   {
+    "block": "原句15",
+    "no": 15,
+    "segments": [
+     {
+      "text": "Maybe I should sell this place. My stomach sinks. I could never do that. I would never",
+      "ok": true,
+      "pos": 10690
+     }
+    ],
+    "words": 17
+   }
+  ],
+  "blocks": [
+   {
+    "block": "原句1",
+    "cjk": {
+     "中文理解": 32,
+     "关键词": 0,
+     "为什么这样写": 91,
+     "读者视角提示": 40
+    },
+    "cjk_ratio": {
+     "中文理解": 0.8,
+     "关键词": 0.0,
+     "为什么这样写": 0.75,
+     "读者视角提示": 0.59
+    }
+   },
+   {
+    "block": "原句2",
+    "cjk": {
+     "中文理解": 39,
+     "关键词": 0,
+     "为什么这样写": 90,
+     "读者视角提示": 56
+    },
+    "cjk_ratio": {
+     "中文理解": 0.74,
+     "关键词": 0.0,
+     "为什么这样写": 0.79,
+     "读者视角提示": 0.7
+    }
+   },
+   {
+    "block": "原句3",
+    "cjk": {
+     "中文理解": 34,
+     "关键词": 0,
+     "为什么这样写": 73,
+     "读者视角提示": 52
+    },
+    "cjk_ratio": {
+     "中文理解": 0.67,
+     "关键词": 0.0,
+     "为什么这样写": 0.73,
+     "读者视角提示": 0.63
+    }
+   },
+   {
+    "block": "原句4",
+    "cjk": {
+     "中文理解": 25,
+     "关键词": 0,
+     "为什么这样写": 81,
+     "读者视角提示": 67
+    },
+    "cjk_ratio": {
+     "中文理解": 0.71,
+     "关键词": 0.0,
+     "为什么这样写": 0.74,
+     "读者视角提示": 0.86
+    }
+   },
+   {
+    "block": "原句5",
+    "cjk": {
+     "中文理解": 27,
+     "关键词": 0,
+     "为什么这样写": 91,
+     "读者视角提示": 69
+    },
+    "cjk_ratio": {
+     "中文理解": 0.73,
+     "关键词": 0.0,
+     "为什么这样写": 0.78,
+     "读者视角提示": 0.88
+    }
+   },
+   {
+    "block": "原句6",
+    "cjk": {
+     "中文理解": 36,
+     "关键词": 0,
+     "为什么这样写": 92,
+     "读者视角提示": 67
+    },
+    "cjk_ratio": {
+     "中文理解": 0.65,
+     "关键词": 0.0,
+     "为什么这样写": 0.66,
+     "读者视角提示": 0.82
+    }
+   },
+   {
+    "block": "原句7",
+    "cjk": {
+     "中文理解": 9,
+     "关键词": 0,
+     "为什么这样写": 74,
+     "读者视角提示": 73
+    },
+    "cjk_ratio": {
+     "中文理解": 0.69,
+     "关键词": 0.0,
+     "为什么这样写": 0.8,
+     "读者视角提示": 0.84
+    }
+   },
+   {
+    "block": "原句8",
+    "cjk": {
+     "中文理解": 64,
+     "关键词": 0,
+     "为什么这样写": 96,
+     "读者视角提示": 75
+    },
+    "cjk_ratio": {
+     "中文理解": 0.74,
+     "关键词": 0.0,
+     "为什么这样写": 0.73,
+     "读者视角提示": 0.85
+    }
+   },
+   {
+    "block": "原句9",
+    "cjk": {
+     "中文理解": 65,
+     "关键词": 0,
+     "为什么这样写": 77,
+     "读者视角提示": 55
+    },
+    "cjk_ratio": {
+     "中文理解": 0.76,
+     "关键词": 0.0,
+     "为什么这样写": 0.61,
+     "读者视角提示": 0.62
+    }
+   },
+   {
+    "block": "原句10",
+    "cjk": {
+     "中文理解": 36,
+     "关键词": 0,
+     "为什么这样写": 85,
+     "读者视角提示": 70
+    },
+    "cjk_ratio": {
+     "中文理解": 0.73,
+     "关键词": 0.0,
+     "为什么这样写": 0.75,
+     "读者视角提示": 0.9
+    }
+   },
+   {
+    "block": "原句11",
+    "cjk": {
+     "中文理解": 40,
+     "关键词": 0,
+     "为什么这样写": 88,
+     "读者视角提示": 58
+    },
+    "cjk_ratio": {
+     "中文理解": 0.77,
+     "关键词": 0.0,
+     "为什么这样写": 0.87,
+     "读者视角提示": 0.62
+    }
+   },
+   {
+    "block": "原句12",
+    "cjk": {
+     "中文理解": 27,
+     "关键词": 0,
+     "为什么这样写": 95,
+     "读者视角提示": 67
+    },
+    "cjk_ratio": {
+     "中文理解": 0.68,
+     "关键词": 0.0,
+     "为什么这样写": 0.85,
+     "读者视角提示": 0.83
+    }
+   },
+   {
+    "block": "原句13",
+    "cjk": {
+     "中文理解": 24,
+     "关键词": 0,
+     "为什么这样写": 92,
+     "读者视角提示": 64
+    },
+    "cjk_ratio": {
+     "中文理解": 0.69,
+     "关键词": 0.0,
+     "为什么这样写": 0.71,
+     "读者视角提示": 0.77
+    }
+   },
+   {
+    "block": "原句14",
+    "cjk": {
+     "中文理解": 43,
+     "关键词": 0,
+     "为什么这样写": 101,
+     "读者视角提示": 72
+    },
+    "cjk_ratio": {
+     "中文理解": 0.77,
+     "关键词": 0.0,
+     "为什么这样写": 0.85,
+     "读者视角提示": 0.74
+    }
+   },
+   {
+    "block": "原句15",
+    "cjk": {
+     "中文理解": 29,
+     "关键词": 0,
+     "为什么这样写": 87,
+     "读者视角提示": 83
+    },
+    "cjk_ratio": {
+     "中文理解": 0.69,
+     "关键词": 0.0,
+     "为什么这样写": 0.79,
+     "读者视角提示": 0.89
+    }
+   }
+  ],
+  "form": {
+   "h1": "09. Open Your Eyes",
+   "h1_shape_ok": true,
+   "nav_count": 5,
+   "nav_count_ok": true,
+   "nav_counts": [
+    5
+   ],
+   "nav_missing": [],
+   "subitems_modal": [
+    "中文理解",
+    "关键词",
+    "为什么这样写",
+    "读者视角提示"
+   ],
+   "blocks": 15,
+   "block_median": 15,
+   "block_range": [
+    4,
+    15
+   ],
+   "profile": "novels",
+   "profile_subitems": [
+    "中文理解",
+    "关键词",
+    "为什么这样写",
+    "读者视角提示"
+   ],
+   "profile_optional": [
+    "句子结构"
+   ],
+   "baseline": "book"
+  },
+  "counts": {
+   "blocks": 15,
+   "quote_long": 0,
+   "segments": 16,
+   "segment_miss": 0,
+   "struct_bad": 0,
+   "empty_quote": 0,
+   "keyword_bad": 0,
+   "cjk_low": 0,
+   "template": 0,
+   "keyword_long": 0,
+   "hole": 0,
+   "block_count": 0,
+   "words": 2164,
+   "block_target": [
+    4,
+    7
+   ],
+   "block_hint": ""
+  },
+  "block_limit": {
+   "lo": 2,
+   "hi": 15,
+   "basis": "本书 36 章中位 15、最高 15（同类书按本书分布判）"
+  },
+  "issues": {
+   "struct": [],
+   "empty_quote": [],
+   "keyword": [],
+   "cjk": [],
+   "quote_long": [],
+   "template": [],
+   "keyword_long": [],
+   "hole": [],
+   "block_count": []
+  }
+ },
+ "blocks": [
+  {
+   "n": 1,
+   "quote_len": 26,
+   "frags": [
+    {
+     "frag": "There’s water again. Water and fur and claws and darkness. Except for those bright green eyes which glow like beacons th",
+     "hit": true,
+     "span": [
+      14,
+      160
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 2,
+   "quote_len": 30,
+   "frags": [
+    {
+     "frag": "The beast is holding me, his fur caressing my skin. His arms are strong and I know I should be scared and maybe I am, bu",
+     "hit": true,
+     "span": [
+      161,
+      308
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 3,
+   "quote_len": 27,
+   "frags": [
+    {
+     "frag": "Pop’s voice reaches me through the fog of my thoughts. Just because you don’t believe in them, doesn’t mean they’re not ",
+     "hit": true,
+     "span": [
+      652,
+      807
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 4,
+   "quote_len": 19,
+   "frags": [
+    {
+     "frag": "Rolling onto my front, I bury my head in the pillow and try to recall the last twenty-four hours.",
+     "hit": true,
+     "span": [
+      1992,
+      2089
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 5,
+   "quote_len": 23,
+   "frags": [
+    {
+     "frag": "That property developer came in for the third day in a row and I ended up yelling at him in front of customers.",
+     "hit": true,
+     "span": [
+      2173,
+      2284
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 6,
+   "quote_len": 32,
+   "frags": [
+    {
+     "frag": "I gave the cat – Bagel – the last tin of tuna from the pantry and then feasted on a bottle of whiskey while I sat on the",
+     "hit": true,
+     "span": [
+      2934,
+      3084
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 7,
+   "quote_len": 4,
+   "frags": [
+    {
+     "frag": "After that, it’s all",
+     "hit": true,
+     "span": [
+      3160,
+      3180
+     ]
+    },
+    {
+     "frag": "blank.",
+     "hit": true,
+     "span": [
+      3183,
+      3189
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 8,
+   "quote_len": 40,
+   "frags": [
+    {
+     "frag": "Squeezing my eyes closed, I replay my day over again. Car. Bakery. Bills. Whiskey. Rocks. Water. Neon green eyes. Grey f",
+     "hit": true,
+     "span": [
+      3479,
+      3718
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 9,
+   "quote_len": 49,
+   "frags": [
+    {
+     "frag": "“No, no, no.” I open my hand and look at the scar that stretches across my palm. It’s faded since the accident, but it’s",
+     "hit": true,
+     "span": [
+      3871,
+      4118
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 10,
+   "quote_len": 29,
+   "frags": [
+    {
+     "frag": "It’s then that my eyes land on a dark shadow swarming behind me. The lights are on and it’s daylight, but in the mirror,",
+     "hit": true,
+     "span": [
+      5066,
+      5208
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 11,
+   "quote_len": 33,
+   "frags": [
+    {
+     "frag": "I’ve never been a big drinker, but I’ve liked the numbness it’s been bringing me since the accident. The way it brings o",
+     "hit": true,
+     "span": [
+      6235,
+      6418
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 12,
+   "quote_len": 12,
+   "frags": [
+    {
+     "frag": "“I didn’t buy this,” I say, my voice quiet, tinged with disbelief.",
+     "hit": true,
+     "span": [
+      8111,
+      8177
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 13,
+   "quote_len": 9,
+   "frags": [
+    {
+     "frag": "People generally don’t break in to leave things behind.",
+     "hit": true,
+     "span": [
+      9082,
+      9137
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 14,
+   "quote_len": 33,
+   "frags": [
+    {
+     "frag": "I’ve known since I was in high school that I’m attracted to men and women, but I’ve never actually been with a man. Fant",
+     "hit": true,
+     "span": [
+      10361,
+      10532
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 15,
+   "quote_len": 17,
+   "frags": [
+    {
+     "frag": "Maybe I should sell this place. My stomach sinks. I could never do that. I would never.",
+     "hit": true,
+     "span": [
+      10864,
+      10951
+     ]
+    }
+   ],
+   "hit_all": true
+  }
+ ],
+ "block_count": 15,
+ "verbatim_miss": [],
+ "form": {
+  "h1": "09. Open Your Eyes",
+  "nav_items": 65,
+  "subitem_counts": 60,
+  "cjk_min": 3,
+  "cjk_max": 107
+ }
+}

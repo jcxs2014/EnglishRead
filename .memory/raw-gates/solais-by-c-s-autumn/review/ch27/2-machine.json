@@ -1,0 +1,759 @@
+{
+ "chapter": "ch27",
+ "md": "ch27 three questions.md",
+ "text": "text/ch27_three questions.txt",
+ "chapter_sh_rc": 0,
+ "chapter_sh_json": {
+  "chapter": 27,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/solais-by-c-s-autumn/ch27 three questions.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/solais-by-c-s-autumn/text/ch27_three questions.txt",
+  "verdict": "ok",
+  "quotes": [
+   {
+    "block": "原句1",
+    "no": 1,
+    "segments": [
+     {
+      "text": "I woke before my alarm clock, but have been staring at the ceiling ever since. Shadows dance across the cracked paint, t",
+      "ok": true,
+      "pos": 19
+     }
+    ],
+    "words": 76
+   },
+   {
+    "block": "原句2",
+    "no": 2,
+    "segments": [
+     {
+      "text": "“You knew,” I say, rubbing her soft fur. “You knew what he was. It’s why you’re so fearful of him.” She purrs, the vibra",
+      "ok": true,
+      "pos": 633
+     }
+    ],
+    "words": 81
+   },
+   {
+    "block": "原句3",
+    "no": 3,
+    "segments": [
+     {
+      "text": "“I don’t know what to do, Bagel. Pops would have known.” Since the day I met Sterling, I knew deep in my gut that Pops w",
+      "ok": true,
+      "pos": 1067
+     }
+    ],
+    "words": 95
+   },
+   {
+    "block": "原句4",
+    "no": 4,
+    "segments": [
+     {
+      "text": "In such a short time, he’s worked his way into the very fabric of my heart. I close my eyes and let the image of him com",
+      "ok": true,
+      "pos": 1887
+     }
+    ],
+    "words": 152
+   },
+   {
+    "block": "原句5",
+    "no": 5,
+    "segments": [
+     {
+      "text": "There is a rose on the counter, though. A single yellow rose. I pick it up and hold it to my nose. Its fragrance is fres",
+      "ok": true,
+      "pos": 2879
+     }
+    ],
+    "words": 109
+   },
+   {
+    "block": "原句6",
+    "no": 6,
+    "segments": [
+     {
+      "text": "“Morning, boss,” he says as I take out my key and unlock. He follows me inside, switching on all the lights and the oven",
+      "ok": true,
+      "pos": 3672
+     }
+    ],
+    "words": 161
+   },
+   {
+    "block": "原句7",
+    "no": 7,
+    "segments": [
+     {
+      "text": "It occurs to me then, as I’m sprinkling flour on the counter, that if there was anyone who could offer me advice on my c",
+      "ok": true,
+      "pos": 4613
+     }
+    ],
+    "words": 97
+   },
+   {
+    "block": "原句8",
+    "no": 8,
+    "segments": [
+     {
+      "text": "When I feel as ready as I’m ever going to be, I start. “Let’s say you fell in love -” “I wish.” Kiernan grins, then cove",
+      "ok": true,
+      "pos": 5355
+     }
+    ],
+    "words": 149
+   },
+   {
+    "block": "原句9",
+    "no": 9,
+    "segments": [
+     {
+      "text": "Kiernan blows out a breath, adjusting his stance. “I know you said not to, but I’m going to need to ask some follow-up q",
+      "ok": true,
+      "pos": 6100
+     }
+    ],
+    "words": 61
+   },
+   {
+    "block": "原句10",
+    "no": 10,
+    "segments": [
+     {
+      "text": "I think over that question. I know with every bit of my heart that Sterling didn’t keep the truth hidden to hurt me. If ",
+      "ok": true,
+      "pos": 6413
+     }
+    ],
+    "words": 152
+   },
+   {
+    "block": "原句11",
+    "no": 11,
+    "segments": [
+     {
+      "text": "“Well then, if you want my two cents – which isn’t worth much given my terrible track record with relationships – I thin",
+      "ok": true,
+      "pos": 7181
+     }
+    ],
+    "words": 180
+   },
+   {
+    "block": "原句12",
+    "no": 12,
+    "segments": [
+     {
+      "text": "It’s when I’m reorganising the shelves in the pantry that I feel it. The shift in the air, like a live wire exposed. The",
+      "ok": true,
+      "pos": 8866
+     }
+    ],
+    "words": 79
+   },
+   {
+    "block": "原句13",
+    "no": 13,
+    "segments": [
+     {
+      "text": "“It’s tomorrow,” Sterling says to my back before I can speak. I turn around, my eyes drinking him in where he’s standing",
+      "ok": true,
+      "pos": 9241
+     }
+    ],
+    "words": 104
+   },
+   {
+    "block": "原句14",
+    "no": 14,
+    "segments": [
+     {
+      "text": "“I have to finish up here and then help Kiernan with the morning rush. But then we’ll talk.” Sterling nods. “Okay. I can",
+      "ok": true,
+      "pos": 9846
+     }
+    ],
+    "words": 164
+   },
+   {
+    "block": "原句15",
+    "no": 15,
+    "segments": [
+     {
+      "text": "“Don’t think I don’t know it,” I reply, rounding the corner and moving to stand next to Sterling. He holds out his hand ",
+      "ok": true,
+      "pos": 11593
+     }
+    ],
+    "words": 55
+   }
+  ],
+  "blocks": [
+   {
+    "block": "原句1",
+    "cjk": {
+     "中文理解": 104,
+     "关键词": 0,
+     "为什么这样写": 75,
+     "读者视角提示": 58
+    },
+    "cjk_ratio": {
+     "中文理解": 0.9,
+     "关键词": 0.0,
+     "为什么这样写": 0.72,
+     "读者视角提示": 0.56
+    }
+   },
+   {
+    "block": "原句2",
+    "cjk": {
+     "中文理解": 116,
+     "关键词": 0,
+     "为什么这样写": 91,
+     "读者视角提示": 47
+    },
+    "cjk_ratio": {
+     "中文理解": 0.81,
+     "关键词": 0.0,
+     "为什么这样写": 0.71,
+     "读者视角提示": 0.49
+    }
+   },
+   {
+    "block": "原句3",
+    "cjk": {
+     "中文理解": 116,
+     "关键词": 0,
+     "为什么这样写": 79,
+     "读者视角提示": 50
+    },
+    "cjk_ratio": {
+     "中文理解": 0.68,
+     "关键词": 0.0,
+     "为什么这样写": 0.63,
+     "读者视角提示": 0.48
+    }
+   },
+   {
+    "block": "原句4",
+    "cjk": {
+     "中文理解": 171,
+     "关键词": 0,
+     "为什么这样写": 101,
+     "读者视角提示": 50
+    },
+    "cjk_ratio": {
+     "中文理解": 0.81,
+     "关键词": 0.0,
+     "为什么这样写": 0.68,
+     "读者视角提示": 0.44
+    }
+   },
+   {
+    "block": "原句5",
+    "cjk": {
+     "中文理解": 148,
+     "关键词": 0,
+     "为什么这样写": 94,
+     "读者视角提示": 52
+    },
+    "cjk_ratio": {
+     "中文理解": 0.89,
+     "关键词": 0.0,
+     "为什么这样写": 0.75,
+     "读者视角提示": 0.57
+    }
+   },
+   {
+    "block": "原句6",
+    "cjk": {
+     "中文理解": 189,
+     "关键词": 0,
+     "为什么这样写": 83,
+     "读者视角提示": 52
+    },
+    "cjk_ratio": {
+     "中文理解": 0.79,
+     "关键词": 0.0,
+     "为什么这样写": 0.65,
+     "读者视角提示": 0.45
+    }
+   },
+   {
+    "block": "原句7",
+    "cjk": {
+     "中文理解": 104,
+     "关键词": 0,
+     "为什么这样写": 77,
+     "读者视角提示": 46
+    },
+    "cjk_ratio": {
+     "中文理解": 0.7,
+     "关键词": 0.0,
+     "为什么这样写": 0.61,
+     "读者视角提示": 0.43
+    }
+   },
+   {
+    "block": "原句8",
+    "cjk": {
+     "中文理解": 176,
+     "关键词": 0,
+     "为什么这样写": 87,
+     "读者视角提示": 55
+    },
+    "cjk_ratio": {
+     "中文理解": 0.76,
+     "关键词": 0.0,
+     "为什么这样写": 0.67,
+     "读者视角提示": 0.55
+    }
+   },
+   {
+    "block": "原句9",
+    "cjk": {
+     "中文理解": 74,
+     "关键词": 0,
+     "为什么这样写": 74,
+     "读者视角提示": 42
+    },
+    "cjk_ratio": {
+     "中文理解": 0.73,
+     "关键词": 0.0,
+     "为什么这样写": 0.72,
+     "读者视角提示": 0.4
+    }
+   },
+   {
+    "block": "原句10",
+    "cjk": {
+     "中文理解": 182,
+     "关键词": 0,
+     "为什么这样写": 93,
+     "读者视角提示": 53
+    },
+    "cjk_ratio": {
+     "中文理解": 0.82,
+     "关键词": 0.0,
+     "为什么这样写": 0.67,
+     "读者视角提示": 0.46
+    }
+   },
+   {
+    "block": "原句11",
+    "cjk": {
+     "中文理解": 198,
+     "关键词": 0,
+     "为什么这样写": 98,
+     "读者视角提示": 53
+    },
+    "cjk_ratio": {
+     "中文理解": 0.76,
+     "关键词": 0.0,
+     "为什么这样写": 0.65,
+     "读者视角提示": 0.45
+    }
+   },
+   {
+    "block": "原句12",
+    "cjk": {
+     "中文理解": 99,
+     "关键词": 0,
+     "为什么这样写": 88,
+     "读者视角提示": 54
+    },
+    "cjk_ratio": {
+     "中文理解": 0.9,
+     "关键词": 0.0,
+     "为什么这样写": 0.67,
+     "读者视角提示": 0.47
+    }
+   },
+   {
+    "block": "原句13",
+    "cjk": {
+     "中文理解": 128,
+     "关键词": 0,
+     "为什么这样写": 80,
+     "读者视角提示": 48
+    },
+    "cjk_ratio": {
+     "中文理解": 0.79,
+     "关键词": 0.0,
+     "为什么这样写": 0.73,
+     "读者视角提示": 0.37
+    }
+   },
+   {
+    "block": "原句14",
+    "cjk": {
+     "中文理解": 240,
+     "关键词": 0,
+     "为什么这样写": 93,
+     "读者视角提示": 46
+    },
+    "cjk_ratio": {
+     "中文理解": 0.78,
+     "关键词": 0.0,
+     "为什么这样写": 0.64,
+     "读者视角提示": 0.48
+    }
+   },
+   {
+    "block": "原句15",
+    "cjk": {
+     "中文理解": 73,
+     "关键词": 0,
+     "为什么这样写": 103,
+     "读者视角提示": 71
+    },
+    "cjk_ratio": {
+     "中文理解": 0.74,
+     "关键词": 0.0,
+     "为什么这样写": 0.65,
+     "读者视角提示": 0.59
+    }
+   }
+  ],
+  "form": {
+   "h1": "27. Three Questions",
+   "h1_shape_ok": true,
+   "nav_count": 5,
+   "nav_count_ok": true,
+   "nav_counts": [
+    5
+   ],
+   "nav_missing": [],
+   "subitems_modal": [
+    "中文理解",
+    "关键词",
+    "为什么这样写",
+    "读者视角提示"
+   ],
+   "blocks": 15,
+   "block_median": 15,
+   "block_range": [
+    4,
+    15
+   ],
+   "profile": "novels",
+   "profile_subitems": [
+    "中文理解",
+    "关键词",
+    "为什么这样写",
+    "读者视角提示"
+   ],
+   "profile_optional": [
+    "句子结构"
+   ],
+   "baseline": "book"
+  },
+  "counts": {
+   "blocks": 15,
+   "quote_long": 8,
+   "segments": 15,
+   "segment_miss": 0,
+   "struct_bad": 0,
+   "empty_quote": 0,
+   "keyword_bad": 0,
+   "cjk_low": 0,
+   "template": 0,
+   "keyword_long": 0,
+   "hole": 0,
+   "block_count": 0,
+   "words": 2313,
+   "block_target": [
+    4,
+    7
+   ],
+   "block_hint": ""
+  },
+  "block_limit": {
+   "lo": 2,
+   "hi": 15,
+   "basis": "本书 36 章中位 15、最高 15（同类书按本书分布判）"
+  },
+  "issues": {
+   "struct": [],
+   "empty_quote": [],
+   "keyword": [],
+   "cjk": [],
+   "quote_long": [
+    {
+     "block": "原句4",
+     "words": 152
+    },
+    {
+     "block": "原句5",
+     "words": 109
+    },
+    {
+     "block": "原句6",
+     "words": 161
+    },
+    {
+     "block": "原句8",
+     "words": 149
+    },
+    {
+     "block": "原句10",
+     "words": 152
+    },
+    {
+     "block": "原句11",
+     "words": 180
+    },
+    {
+     "block": "原句13",
+     "words": 104
+    },
+    {
+     "block": "原句14",
+     "words": 164
+    }
+   ],
+   "template": [],
+   "keyword_long": [],
+   "hole": [],
+   "block_count": []
+  }
+ },
+ "blocks": [
+  {
+   "n": 1,
+   "quote_len": 76,
+   "frags": [
+    {
+     "frag": "I woke before my alarm clock, but have been staring at the ceiling ever since. Shadows dance across the cracked paint, t",
+     "hit": true,
+     "span": [
+      19,
+      437
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 2,
+   "quote_len": 81,
+   "frags": [
+    {
+     "frag": "“You knew,” I say, rubbing her soft fur. “You knew what he was. It’s why you’re so fearful of him.” She purrs, the vibra",
+     "hit": true,
+     "span": [
+      635,
+      1080
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 3,
+   "quote_len": 95,
+   "frags": [
+    {
+     "frag": "“I don’t know what to do, Bagel. Pops would have known.” Since the day I met Sterling, I knew deep in my gut that Pops w",
+     "hit": true,
+     "span": [
+      1081,
+      1575
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 4,
+   "quote_len": 152,
+   "frags": [
+    {
+     "frag": "In such a short time, he’s worked his way into the very fabric of my heart. I close my eyes and let the image of him com",
+     "hit": true,
+     "span": [
+      1910,
+      2626
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 5,
+   "quote_len": 109,
+   "frags": [
+    {
+     "frag": "There is a rose on the counter, though. A single yellow rose. I pick it up and hold it to my nose. Its fragrance is fres",
+     "hit": true,
+     "span": [
+      2907,
+      3478
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 6,
+   "quote_len": 161,
+   "frags": [
+    {
+     "frag": "“Morning, boss,” he says as I take out my key and unlock. He follows me inside, switching on all the lights and the oven",
+     "hit": true,
+     "span": [
+      3702,
+      4533
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 7,
+   "quote_len": 97,
+   "frags": [
+    {
+     "frag": "It occurs to me then, as I’m sprinkling flour on the counter, that if there was anyone who could offer me advice on my c",
+     "hit": true,
+     "span": [
+      4657,
+      5185
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 8,
+   "quote_len": 149,
+   "frags": [
+    {
+     "frag": "When I feel as ready as I’m ever going to be, I start. “Let’s say you fell in love -” “I wish.” Kiernan grins, then cove",
+     "hit": true,
+     "span": [
+      5414,
+      6178
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 9,
+   "quote_len": 61,
+   "frags": [
+    {
+     "frag": "Kiernan blows out a breath, adjusting his stance. “I know you said not to, but I’m going to need to ask some follow-up q",
+     "hit": true,
+     "span": [
+      6179,
+      6502
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 10,
+   "quote_len": 152,
+   "frags": [
+    {
+     "frag": "I think over that question. I know with every bit of my heart that Sterling didn’t keep the truth hidden to hurt me. If ",
+     "hit": true,
+     "span": [
+      6503,
+      7276
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 11,
+   "quote_len": 180,
+   "frags": [
+    {
+     "frag": "“Well then, if you want my two cents – which isn’t worth much given my terrible track record with relationships – I thin",
+     "hit": true,
+     "span": [
+      7277,
+      8181
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 12,
+   "quote_len": 79,
+   "frags": [
+    {
+     "frag": "It’s when I’m reorganising the shelves in the pantry that I feel it. The shift in the air, like a live wire exposed. The",
+     "hit": true,
+     "span": [
+      8989,
+      9367
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 13,
+   "quote_len": 104,
+   "frags": [
+    {
+     "frag": "“It’s tomorrow,” Sterling says to my back before I can speak. I turn around, my eyes drinking him in where he’s standing",
+     "hit": true,
+     "span": [
+      9368,
+      9901
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 14,
+   "quote_len": 164,
+   "frags": [
+    {
+     "frag": "“I have to finish up here and then help Kiernan with the morning rush. But then we’ll talk.” Sterling nods. “Okay. I can",
+     "hit": true,
+     "span": [
+      9986,
+      10900
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 15,
+   "quote_len": 55,
+   "frags": [
+    {
+     "frag": "“Don’t think I don’t know it,” I reply, rounding the corner and moving to stand next to Sterling. He holds out his hand ",
+     "hit": true,
+     "span": [
+      11762,
+      12044
+     ]
+    }
+   ],
+   "hit_all": true
+  }
+ ],
+ "block_count": 15,
+ "verbatim_miss": [],
+ "form": {
+  "h1": "27. Three Questions",
+  "nav_items": 65,
+  "subitem_counts": 60,
+  "cjk_min": 3,
+  "cjk_max": 244
+ }
+}

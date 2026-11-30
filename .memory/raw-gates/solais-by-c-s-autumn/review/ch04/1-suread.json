@@ -1,0 +1,77 @@
+{
+ "chapter": "ch04",
+ "file": "text/ch04_the funeral and the sale.txt",
+ "pov": "第三人称限知视角，视角人物为 Caspian（章节标题 CASPIAN，章内称 Pops=祖父）；对 Kiernan、父亲均为直接引语",
+ "facts": [
+  {
+   "action": "Caspian 从噩梦中惊醒，梦里那只绿眼利爪的怪物站在他卧室门外、抓着床单",
+   "start": 221,
+   "end": 278,
+   "quote": "it was outside my bedroom door, standing on its huge paws"
+  },
+  {
+   "action": "Kiernan 在村礼堂把一杯深色酒塞进 Caspian 手里",
+   "start": 2368,
+   "end": 2428,
+   "quote": "my friend Kiernan shoves a glass of dark liquid into my hand"
+  },
+  {
+   "action": "Caspian 看见穿黑西装的男人（父亲）与镇上机械师 Louis 握手",
+   "start": 6639,
+   "end": 6684,
+   "quote": "shakes the hand of Louis, the town’s mechanic"
+  },
+  {
+   "action": "父亲把房产开发商 Eugene Campbell 介绍给 Caspian，Caspian 没握手",
+   "start": 13025,
+   "end": 13073,
+   "quote": "Eugene Campbell. It’s nice to meet you, Caspian."
+  },
+  {
+   "action": "Caspian 当众拒绝出售农场，说农场是自己的",
+   "start": 13255,
+   "end": 13313,
+   "quote": "“Absolutely not,” I say bluntly. “Newbridge Farm is mine.”"
+  },
+  {
+   "action": "Caspian 离开村礼堂，穿过碎石路走到停着的旧福特车旁",
+   "start": 15547,
+   "end": 15599,
+   "quote": "cross the gravel path to where my old Ford is parked"
+  },
+  {
+   "action": "Caspian 冲进小屋抓了一瓶威士忌，走到屋外灯塔基座的礁石边",
+   "start": 15823,
+   "end": 15880,
+   "quote": "a bottle of whiskey off the shelf, then head back outside"
+  },
+  {
+   "action": "Caspian 得知土地早已由 Pops 过户到自己名下，父亲并不知道",
+   "start": 11211,
+   "end": 11247,
+   "quote": "Pops put it all in my name years ago"
+  }
+ ],
+ "relations": [
+  "Caspian 的祖父是 Lionel Brody——",
+  "My grandfather, Lionel Brody, was a pure ray of sunshine.",
+  "Kiernan 是 Caspian 的挚友；Pops 是 Caspian 的祖父——",
+  "spending time with my grandfather and my best friend.",
+  "父亲（Dad）是 Pops 的儿子、Caspian 的父亲——",
+  "“He was my father, Caspian. Of course I would be here.”",
+  "Eugene Campbell 是父亲带来的房产开发商——",
+  "“Eugene is a property developer,” my dad adds."
+ ],
+ "numbers": [
+  "two weeks ago — “a variation of the same one I’ve been having since the accident two weeks ago.”",
+  "nine years — “It has been for the last nine years, but my grandfather and I made it work”",
+  "twenty seven — “I’m twenty seven fucking years old.”",
+  "five minutes — “Humour me for five minutes. I want you to meet someone.”",
+  "a month — “Pops hasn’t even been gone a month and you’re already trying to destroy what he built.”"
+ ],
+ "turning_points": [
+  "父亲在葬礼上现身，并带来房产开发商 Eugene Campbell 提出购买 Newbridge Farm。",
+  "Caspian 当众拒绝卖地、称农场归自己所有，与父亲争执后离场。",
+  "Caspian 独自回到农场小屋抓酒，走到灯塔基座礁石边独处。"
+ ]
+}

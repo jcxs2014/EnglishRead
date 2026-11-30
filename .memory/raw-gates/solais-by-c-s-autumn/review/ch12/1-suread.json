@@ -1,0 +1,73 @@
+{
+ "chapter": "ch12",
+ "file": "text/ch12_the stranger on the beach.txt",
+ "pov": "第一人称，叙述者 Caspian Brody（农场与灯塔主人，祖父已故）",
+ "facts": [
+  {
+   "action": "Caspian 在自家海滩上发现一个站在水边的男人",
+   "quote": "There’s a man on my beach.",
+   "start": 25,
+   "end": 51
+  },
+  {
+   "action": "那男人把一双深棕色登山靴脱在身后的沙上，自己赤脚站着",
+   "quote": "a pair of dark brown hiking boots",
+   "start": 294,
+   "end": 327
+  },
+  {
+   "action": "Caspian 走上前质问对方在做什么，并说这里是私人领地",
+   "quote": "“What are you doing here?” I ask, my voice hard.",
+   "start": 494,
+   "end": 542
+  },
+  {
+   "action": "Caspian 回忆 Pops 曾说自己已邀请一位在大学工作、极受尊敬的珍稀海洋动物专家到海滩来",
+   "quote": "I’ve invited him down to the beach",
+   "start": 2823,
+   "end": 2857
+  },
+  {
+   "action": "那男人承认自己此行正是为了研究海狮",
+   "quote": "But, yes, that’s why I’m here.",
+   "start": 3231,
+   "end": 3261
+  },
+  {
+   "action": "Caspian 允许对方到海滩，但限定每天只能下来几个小时",
+   "quote": "coming down to the beach for a few hours a day",
+   "start": 4100,
+   "end": 4146
+  },
+  {
+   "action": "两人握手时，Caspian 感到像电流涌过全身、胸口像有两个地方在跳动",
+   "quote": "it’s like an electrical current surges through me",
+   "start": 4358,
+   "end": 4407
+  },
+  {
+   "action": "男人向 Caspian 自报姓名为 Sterling Ward",
+   "quote": "“I’m Sterling, by the way. Sterling Ward.”",
+   "start": 4557,
+   "end": 4599
+  }
+ ],
+ "relations": [
+  "Sterling 与 Caspian：Sterling 自报姓名并与 Caspian 握手，双方互报姓名 :: I finally reach out and place my palm in his",
+  "Pops 与 Sterling：Pops 生前说过已邀请一位在大学工作、受尊敬的海洋动物专家到海滩来 :: “There’s this man I’ve reached out to. Works at the university,”",
+  "Caspian 与 Sterling（谎报身份）：Caspian 谎称自己有一位当警察的室友 :: “Ah, no. I um…have a housemate. He’s a…police officer.”",
+  "Caspian 与 Sterling（授权与限制）：Caspian 只准 Sterling 下海滩几小时，不得去农场与灯塔 :: coming down to the beach for a few hours a day"
+ ],
+ "numbers": [
+  "six four :: At least six four",
+  "a few hours a day :: coming down to the beach for a few hours a day",
+  "two spots :: my heart is suddenly beating in two spots",
+  "the last few nights :: the last few nights I’ve felt incredibly unsettled",
+  "one or two farms :: one or two farms"
+ ],
+ "turning_points": [
+  "Caspian 遇到陌生男子，对方称是 Pops 邀请来的海狮专家，Caspian 以祖父的信任为由准许其下海滩",
+  "握手瞬间电流感与心跳异常，Caspian 出现脸红、气短等强烈非自主反应",
+  "男子说自己没有车、是走来的，并预告风暴将至；Caspian 回家锁门并闻到熟悉的泥土腥味"
+ ]
+}

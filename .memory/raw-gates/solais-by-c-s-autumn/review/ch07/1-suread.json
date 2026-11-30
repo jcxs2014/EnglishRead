@@ -1,0 +1,98 @@
+{
+ "chapter": "ch07",
+ "file": "text/ch07_get out of my bakery.txt",
+ "pov": "第三人称有限视角，叙述者 Caspian（章节标题 CASPIAN；原文以 \"Cass\"/\"Kee\" 被称呼）",
+ "facts": [
+  {
+   "action": "Caspian 在沙发上醒来，脖子因睡姿难受，腿上蜷着一只流浪猫，他摸猫背后把猫推下腿、站起伸懒腰、穿雨靴去后门",
+   "start": 22,
+   "end": 68,
+   "quote": "I’m exhausted when I wake up a few hours later"
+  },
+  {
+   "action": "Caspian 解开谷仓门，喂 Applesauce 和它的姐妹，给羊槽添食、换水，把羊群赶进围场，猫跟着跑在羊群与山羊之间",
+   "start": 759,
+   "end": 813,
+   "quote": "I feed her and her sister, then fill the sheep troughs"
+  },
+  {
+   "action": "Caspian 到 Iona's 上班，入口上方的自动感应灯不亮，他在黑暗中与门锁较劲，感到背后有人在看，掉了钥匙、用手机手电筒照了一圈确认周围无人",
+   "start": 1796,
+   "end": 1850,
+   "quote": "The automatic light above the entrance doesn’t turn on"
+  },
+  {
+   "action": "Caspian 进了 Iona's 的厨房开灯后，破例把后门锁上并拉把手确认锁好",
+   "start": 3742,
+   "end": 3788,
+   "quote": "Though I don’t usually lock the door behind me"
+  },
+  {
+   "action": "Caspian 取出祖母的旧食谱本，选做 Scottish Snowballs，把面团分成二十个等大的球放上烤盘；正端盘走向烤箱时后门传来巨响",
+   "start": 6006,
+   "end": 6060,
+   "quote": "The mixture gets divided into twenty equal sized balls"
+  },
+  {
+   "action": "Caspian 放下烤盘打开后门，Kiernan 站在门外（乱黑发藏在帽子下，肩背双肩包，手里拿着常用的咖啡杯）",
+   "start": 6589,
+   "end": 6632,
+   "quote": "I put down the tray and open the back door."
+  },
+  {
+   "action": "Caspian 把一个糕点塞进白色纸袋，朝闯入店里的房产开发商扔过去",
+   "start": 11824,
+   "end": 11873,
+   "quote": "I grab a pastry and shove it in a white paper bag"
+  },
+  {
+   "action": "Caspian 告诉对方 Newbridge Farm、土地和灯塔都不卖，命他滚出面包店并且别再回来；对方撂下 \"You'll be sorry\" 后转身走出",
+   "start": 11929,
+   "end": 11984,
+   "quote": "Now get the fuck out of my bakery. And don’t come back."
+  }
+ ],
+ "relations": [
+  "Kiernan 是 Caspian 的 best friend —原文片段 “in a tone of voice that I rarely hear from my best friend”（start=10869, end=10926）",
+  "Kiernan 跪在 Caspian 面前亲他的太阳穴并安慰他 — 原文片段 “He kneels down in front of me and kisses my temple.”（start=12502, end=12553）",
+  "Caspian 是 Brody家族仅剩的人（海狮由 Brody 家保护，如今只归他一人） — 原文片段 “the sea lions are protected by the Brody family”（start=8716, end=8763）",
+  "Caspian 的母亲给他发邮件担心他独自在海角 — 原文片段 “a message from my mother.”（start=4747, end=4772）"
+ ],
+ "numbers": [
+  {
+   "number": "over one hundred unopened messages",
+   "quote": "I have over one hundred unopened messages",
+   "start": 4253,
+   "end": 4294
+  },
+  {
+   "number": "twenty-seven",
+   "quote": "I’m twenty-seven and left home nine years ago",
+   "start": 4965,
+   "end": 5010
+  },
+  {
+   "number": "nine years ago",
+   "quote": "I’m twenty-seven and left home nine years ago",
+   "start": 4965,
+   "end": 5010
+  },
+  {
+   "number": "the eighties",
+   "quote": "It was decommissioned back in the eighties",
+   "start": 9700,
+   "end": 9742
+  },
+  {
+   "number": "once a month",
+   "quote": "Pops continued to open it once a month",
+   "start": 9796,
+   "end": 9834
+  }
+ ],
+ "turning_points": [
+  "Iona's 门口自动灯失灵加上背后被注视的感觉，Caspian 第一次在自家店门前明确感到被跟踪并恐惧 — 原文片段 “The automatic light above the entrance doesn’t turn on”（start=1796, end=1850）",
+  "Kiernan 敲门并指出 Caspian 从不锁后门，Caspian 撒谎说是不小心锁上的 — 原文片段 “I’m good. Must have locked it accidentally.”",
+  "房产开发商在营业时段闯进店里要求与 Mr Brody 谈并再次报价，Caspian 当面拒绝并把糕点扔向他、赶他出去 — 原文片段 “I grab a pastry and shove it in a white paper bag”（start=11824, end=11873）"
+ ]
+}

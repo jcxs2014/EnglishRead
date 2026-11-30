@@ -1,0 +1,77 @@
+{
+ "chapter": "ch05",
+ "file": "text/ch05_the green light.txt",
+ "pov": "第三人称限知视角，视角人物为 Caspian（章节标题 CASPIAN）",
+ "facts": [
+  {
+   "action": "Caspian 在睡梦中质问怪兽为何没有救 Pops，随后从床上惊坐起来",
+   "start": 23,
+   "end": 67,
+   "quote": "“Why didn’t you save Pops?” I ask the beast."
+  },
+  {
+   "action": "Caspian 发现锅炉没有电，并看到主线被咬坏",
+   "start": 1272,
+   "end": 1329,
+   "quote": "That’s when I notice that the main wiring has been chewed"
+  },
+  {
+   "action": "Kiernan 告诉 Caspian，他父亲在事故前很久就在村里四处打听",
+   "start": 3409,
+   "end": 3468,
+   "quote": "he was snooping around the village long before the accident"
+  },
+  {
+   "action": "Kiernan 告诉 Caspian，Pops 几周前在银行与他父亲有过冲突",
+   "start": 3643,
+   "end": 3697,
+   "quote": "Pops had a run in with him at the bank a few weeks ago"
+  },
+  {
+   "action": "Caspian 回家发现围栏门开着、门闩卡在未锁位置，三只母羊跑了出来",
+   "start": 5667,
+   "end": 5722,
+   "quote": "the gate open, the latch stuck in the unlocked position"
+  },
+  {
+   "action": "Caspian 夜里打开祖父房间和抽屉，分拣祖父的衣物遗物",
+   "start": 6619,
+   "end": 6651,
+   "quote": "sorting through Pops’ belongings"
+  },
+  {
+   "action": "Caspian 夜里下楼遇见一只黑白色陌生猫，怀疑它是自己带回家的",
+   "start": 13408,
+   "end": 13460,
+   "quote": "It must have followed me in earlier when I came home"
+  },
+  {
+   "action": "Caspian 抱猫望向窗外，看到灯塔顶层旧卧室里有绿色光芒在闪动",
+   "start": 14970,
+   "end": 15028,
+   "quote": "There is something green glowing in the old empty bedroom."
+  }
+ ],
+ "relations": [
+  "Kiernan 是 Caspian 十三岁来此度假时结识的挚友——",
+  "Kiernan, who I’d met when I came here on holiday",
+  "祖父母彼此是伴侣与最亲密的伙伴——",
+  "best friends, partners, the loves of each other’s lives",
+  "父母让 Caspian 觉得自己「太难搞、太不一样」——",
+  "made me feel I was too difficult and too different",
+  "Caspian 的面包房沿用祖母的食谱——",
+  "mastering my grandmother’s recipes"
+ ],
+ "numbers": [
+  "five minutes — “But after five minutes, the water is still ice cold.”",
+  "Twenty minutes later — “Twenty minutes later, I’m chilled to the core, but clean”",
+  "four each morning — “I usually like to be in the bakery by four each morning”",
+  "before nine — “The first batch of scones sold out before nine”",
+  "two weeks — “I haven’t slept well in the two weeks since Pops died”"
+ ],
+ "turning_points": [
+  "Kiernan 告知 Caspian：其父亲在事故前很久就在村里打听，且 Pops 几周前在银行与其父亲起过冲突。",
+  "回家后 Caspian 发现围栏门闩卡在未锁位置、羊群跑出，房屋主线被咬坏。",
+  "夜里 Caspian 遇见陌生黑白猫，并在灯塔顶层旧卧室窗口看到绿色光芒。"
+ ]
+}

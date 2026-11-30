@@ -1,0 +1,73 @@
+{
+ "chapter": "ch19",
+ "file": "text/ch19_the man falls from the cliff.txt",
+ "pov": "第三人称限知视角，叙述者是 Sterling（可变形为兽的男性，章节署名 STERLING）",
+ "facts": [
+  {
+   "action": "Sterling 在巷子里跟踪那个秃头男人",
+   "start": 1162,
+   "end": 1217,
+   "quote": "Shifting swiftly, I follow him, keeping to the shadows."
+  },
+  {
+   "action": "Sterling 在男人掏车钥匙时动手，一手揪住头发一手掐住喉咙",
+   "start": 2808,
+   "end": 2880,
+   "quote": "One clawed hand grips his hair and the other tightens around his throat."
+  },
+  {
+   "action": "男人供出雇主付钱让他吓唬 Caspian、破坏他的产业、逼他卖地",
+   "start": 4153,
+   "end": 4233,
+   "quote": "“He paid me to scare Caspian. Threaten him. Mess up his place. Get him to sell.”"
+  },
+  {
+   "action": "男人交代破坏手段：剪断围栏、可能杀羊、砸窗户",
+   "start": 4469,
+   "end": 4538,
+   "quote": "“Cut some fences. Maybe kill a few of his sheep. Break a few windows."
+  },
+  {
+   "action": "Sterling 抓住男人喉咙并把他扔下悬崖",
+   "start": 5738,
+   "end": 5780,
+   "quote": "then throw him over the edge of the cliff."
+  },
+  {
+   "action": "Sterling 回到农场发现 paddock 围栏上的电线全被剪断",
+   "start": 6255,
+   "end": 6313,
+   "quote": "all the wires on the fencing to the paddocks have been cut"
+  },
+  {
+   "action": "Sterling 在林中看到红眼人形生物的轮廓",
+   "start": 9660,
+   "end": 9762,
+   "quote": "That’s when I see it, my eyes glowing, narrowing in on the silhouette of a human with fierce red eyes."
+  },
+  {
+   "action": "Sterling 嚎叫把朝错误方向走的 Caspian 赶出树林",
+   "start": 12375,
+   "end": 12447,
+   "quote": "Lifting my chin, I howl, a terrifying noise that has him racing forward."
+  }
+ ],
+ "relations": [
+  "Sterling 把 Caspian 称作 \"my human\"（他守护的人）：The man who touched Caspian has to die. He hurt my human.",
+  "秃头男人称雇主想要 Caspian 的土地：“The…the land. He wants the boy’s land.”",
+  "秃头男人说自己不是那人的真正老板，只是被付钱办事：“I don’t know. He’s not really my boss. I just met him. He paid me to help him.”",
+  "秃头男人说雇主不会停手：“It’s not just me. He pays well.” The man’s words are slurred, blood pooling in his mouth. “He won’t stop.”"
+ ],
+ "numbers": [
+  "one clear instruction — Let him walk out of the bakery with one clear instruction – leave Newbridge",
+  "a few cars — a quiet road with a layby where there’s enough space to park a few cars",
+  "a few of his sheep — Cut some fences. Maybe kill a few of his sheep",
+  "one swift movement — claws tearing at his flesh in one swift movement",
+  "a few feet — laying in a puddle a few feet ahead of him"
+ ],
+ "turning_points": [
+  "秃头男人承认雇主花钱雇他破坏 Caspian 的农场并逼他卖地，Sterling 遂抓住他的喉咙，把他扔下悬崖。",
+  "Sterling 回到农场后发现围栏电线被剪断、羊群被放走，说明在他与 Caspian 去面包店期间另有人动过手脚。",
+  "Sterling 在树林里看见红眼人形生物，对方说出 “He’ll stop if we get what we…” 后消失；Sterling 不能暴露自己，只能以嚎叫把 Caspian 引出树林，之后变回人形在谷仓抱住他带回家。"
+ ]
+}

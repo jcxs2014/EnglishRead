@@ -1,0 +1,71 @@
+{
+ "chapter": "ch03",
+ "file": "text/ch03_save pops.txt",
+ "pov": "第一人称，叙述者是 Caspian（男孩，称呼 Pops 为祖父）",
+ "facts": [
+  {
+   "action": "我在水下踢腿，脚撞到硬物并想借它往上蹬",
+   "start": 323,
+   "end": 386,
+   "quote": "My foot knocks on something solid and I push my toes against it"
+  },
+  {
+   "action": "我问 Pops 天气怎么样",
+   "start": 981,
+   "end": 1015,
+   "quote": "“How’s the weather looking, Pops?”"
+  },
+  {
+   "action": "Pops 说天晴、海面如镜，并提议出海",
+   "start": 1361,
+   "end": 1404,
+   "quote": "“Aye, Lad. Skies are clear. Sea like glass."
+  },
+  {
+   "action": "我浮出水面，看到 Aurora 船底朝天，喊 Pops",
+   "start": 1541,
+   "end": 1592,
+   "quote": "I open my eyes and scan the horizon. “Pops!” I yell"
+  },
+  {
+   "action": "Pops 命令我把船掉头",
+   "start": 2181,
+   "end": 2218,
+   "quote": "“Caspian. Turn the boat around. Now!”"
+  },
+  {
+   "action": "我看到 Pops 仰面浮在海上，红色雨衣像信标",
+   "start": 3560,
+   "end": 3615,
+   "quote": "Pops is floating on his back, his red raincoat a beacon"
+  },
+  {
+   "action": "水墙在我面前升起，Aurora 的碎片被冲散，我看不见祖父",
+   "start": 3682,
+   "end": 3718,
+   "quote": "A wall of water rises in front of me"
+  },
+  {
+   "action": "有东西从背后圈住我的腰，我睁眼看见两点绿光",
+   "start": 4725,
+   "end": 4760,
+   "quote": "I’m met with two glowing green orbs"
+  }
+ ],
+ "relations": [
+  "我让 Pops 查过天气并确认过 — 原文: Pops checked. I asked him. I made sure.",
+  "Pops 不在我身边的沙滩上 — 原文: Pops isn’t on the beach with me",
+  "抱着我的那只兽可能是死亡预兆 — 原文: Perhaps that’s what the beast holding me is",
+  "Pops 的话在我脑中回响 — 原文: Pops’ voice in my head makes me smile."
+ ],
+ "numbers": [
+  "Twenty-seven years old — 原文: Twenty-seven years old and my run is done.",
+  "three shark fins — 原文: He has a long eel-like tail, three shark fins on his back",
+  "five sharp claws — 原文: the hand hanging at his side ends in five sharp claws"
+ ],
+ "turning_points": [
+  "预报晴朗却突然来风暴，Aurora 被掀翻 — 原文: The storm was too sudden. Too unexpected.",
+  "水里有东西从背后抱住我并把我带到沙滩上 — 原文: There’s a sudden pressure around my middle – like someone pulling me into an embrace",
+  "我醒来后向那只兽求救，要它去救 Pops — 原文: “Save Pops,” I say in a croak, begging this creature to do what I can’t."
+ ]
+}

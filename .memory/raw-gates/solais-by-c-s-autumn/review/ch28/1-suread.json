@@ -1,0 +1,73 @@
+{
+ "chapter": "ch28",
+ "file": "text/ch28_i see you.txt",
+ "pov": "第一人称，叙述者是 Sterling（海生 cryptid，章首标题 STERLING）",
+ "facts": [
+  {
+   "action": "Sterling 从 Caspian 家出来后没有去看他，而是跳进海里游到日出才去找他",
+   "start": 666,
+   "end": 720,
+   "quote": "I didn’t go to see him. I gave him the space he wanted"
+  },
+  {
+   "action": "Caspian 问 Sterling 住在哪里",
+   "start": 1509,
+   "end": 1556,
+   "quote": "“Where do you live?” His question surprises me."
+  },
+  {
+   "action": "Sterling 承认自己一直在暗中注视 Caspian",
+   "start": 2380,
+   "end": 2440,
+   "quote": "No more lies. “I watch you. And not only when you’re aware.”"
+  },
+  {
+   "action": "Sterling 说自己不过是一个爱上人类的普通男人，是 Caspian 的 mate",
+   "start": 3146,
+   "end": 3190,
+   "quote": "hopelessly in love with his human. His mate."
+  },
+  {
+   "action": "Sterling 说自己此前并不知道自己有命定的 mate",
+   "start": 3947,
+   "end": 3985,
+   "quote": "I didn’t even know I had a fated mate."
+  },
+  {
+   "action": "Caspian 要求看 Sterling 的真面目",
+   "start": 6250,
+   "end": 6308,
+   "quote": "“Show me?” He wiggles off my lap and stands in front of me"
+  },
+  {
+   "action": "Sterling 变形，爪子伸出、耳朵变尖、鳍鳃与尾巴从皮下冒出",
+   "start": 7043,
+   "end": 7100,
+   "quote": "My claws extend, my ears sharpen into points, and my fins"
+  },
+  {
+   "action": "Caspian 看见 Sterling 的兽形后说他很美",
+   "start": 7314,
+   "end": 7372,
+   "quote": "“You’re…” he shakes his head and I brace for the rejection"
+  }
+ ],
+ "relations": [
+  "Sterling 咬过 Caspian 的脖子，留下自己牙齿的印痕 — \"the indent of my teeth in his neck\" [2825–2859]",
+  "Sterling 称 Caspian 为 “my sweet human” — “I told you last night, my sweet human. I have been selfish.” [2573–2633]",
+  "Caspian 称 Sterling 为 “my big, scary monster” — “I see you, Sterling, my big, scary monster.” [5487–5532]",
+  "Caspian 质疑两人是否为 mate — “Why are you so sure we’re mates?” [3225–3259]"
+ ],
+ "numbers": [
+  "half — \"A half fish-rodent hybrid that lives in large groups\" [88–140]",
+  "top five — \"It’s not even in the top five.\" [1605–1635]",
+  "one night — \"I saw a green glow in there one night and it was you.\" [2139–2192]",
+  "twenty — \"when I hit twenty, I stalk forward and give chase.\" [10242–10292]",
+  "TWENTY-SEVEN — \"TWENTY-SEVEN\" [4–16]"
+ ],
+ "turning_points": [
+  "Sterling 承认一直在监视 Caspian 并说明动机是出于自私的想要亲近，Caspian 选择不追究（“Okay.”）",
+  "Sterling 当面变形露出兽形，Caspian 没有拒绝而是说 “Beautiful”",
+  "Caspian 主动提出 “Chase me, Sir.”，Sterling 数到二十下心跳后开始追赶"
+ ]
+}

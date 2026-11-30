@@ -1,0 +1,600 @@
+{
+ "chapter": "ch20",
+ "md": "ch20 get the mud off.md",
+ "text": "text/ch20_get the mud off.txt",
+ "chapter_sh_rc": 0,
+ "chapter_sh_json": {
+  "chapter": 20,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/solais-by-c-s-autumn/ch20 get the mud off.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/solais-by-c-s-autumn/text/ch20_get the mud off.txt",
+  "verdict": "ok",
+  "quotes": [
+   {
+    "block": "原句1",
+    "no": 1,
+    "segments": [
+     {
+      "text": "There’s mud on my hands, in my hair, on my face. It’s all I can focus on – the way it’s making me itch, caked between my",
+      "ok": true,
+      "pos": 17
+     }
+    ],
+    "words": 59
+   },
+   {
+    "block": "原句2",
+    "no": 2,
+    "segments": [
+     {
+      "text": "“It’s not getting warm,” he says, fiddling with the taps. “Boiler’s broken.” I shiver but strip off my soiled t-shirt, a",
+      "ok": true,
+      "pos": 941
+     }
+    ],
+    "words": 44
+   },
+   {
+    "block": "原句3",
+    "no": 3,
+    "segments": [
+     {
+      "text": "I start rubbing my hands together, then scratch my arms where it’s smeared across my skin. Panic builds in my chest and ",
+      "ok": true,
+      "pos": 1156
+     }
+    ],
+    "words": 65
+   },
+   {
+    "block": "原句4",
+    "no": 4,
+    "segments": [
+     {
+      "text": "“I can wait outside.” My mind flashes back to the woods. To the howling that didn’t belong. To the cracking branches ben",
+      "ok": true,
+      "pos": 2309
+     }
+    ],
+    "words": 61
+   },
+   {
+    "block": "原句5",
+    "no": 5,
+    "segments": [
+     {
+      "text": "The air stills, neither of us breathing as I meet Sterling’s eyes. He doesn’t look anywhere but at my face, which is sud",
+      "ok": true,
+      "pos": 2703
+     }
+    ],
+    "words": 41
+   },
+   {
+    "block": "原句6",
+    "no": 6,
+    "segments": [
+     {
+      "text": "Sterling starts at the top of my spine, moving the cloth in firm, sure circular movements and I hum under my breath at j",
+      "ok": true,
+      "pos": 3673
+     }
+    ],
+    "words": 37
+   },
+   {
+    "block": "原句7",
+    "no": 7,
+    "segments": [
+     {
+      "text": "I drop my head, chin to chest and that’s when I feel the shift. Sterling’s chest hits my back – at some point, he must h",
+      "ok": true,
+      "pos": 4011
+     }
+    ],
+    "words": 45
+   },
+   {
+    "block": "原句8",
+    "no": 8,
+    "segments": [
+     {
+      "text": "“All done,” he whispers, so close his breath brushes my ear. A full body shiver races over me, but it’s not the cold. It",
+      "ok": true,
+      "pos": 4236
+     }
+    ],
+    "words": 70
+   },
+   {
+    "block": "原句9",
+    "no": 9,
+    "segments": [
+     {
+      "text": "I nod. But I don't move. I’m tired. Horny. Scared. A mess of emotions I don’t have the strength to manage right now. My ",
+      "ok": true,
+      "pos": 4979
+     }
+    ],
+    "words": 66
+   },
+   {
+    "block": "原句10",
+    "no": 10,
+    "segments": [
+     {
+      "text": "“Are you scared, Caspian?” His voice is low and raspy, sexy in a way that makes goosebumps rise over my body and when he",
+      "ok": true,
+      "pos": 6901
+     }
+    ],
+    "words": 52
+   },
+   {
+    "block": "原句11",
+    "no": 11,
+    "segments": [
+     {
+      "text": "“I won’t hurt you,” he says. “I know.” Although this thing between us is new and we’re still learning about each other, ",
+      "ok": true,
+      "pos": 7406
+     }
+    ],
+    "words": 29
+   },
+   {
+    "block": "原句12",
+    "no": 12,
+    "segments": [
+     {
+      "text": "“Okay. First choice is I’ll tuck you up in bed, put on the TV and sit with you until you fall asleep. Second choice is -",
+      "ok": true,
+      "pos": 8889
+     }
+    ],
+    "words": 47
+   }
+  ],
+  "blocks": [
+   {
+    "block": "原句1",
+    "cjk": {
+     "中文理解": 73,
+     "关键词": 0,
+     "为什么这样写": 86,
+     "读者视角提示": 61
+    },
+    "cjk_ratio": {
+     "中文理解": 0.73,
+     "关键词": 0.0,
+     "为什么这样写": 0.8,
+     "读者视角提示": 0.64
+    }
+   },
+   {
+    "block": "原句2",
+    "cjk": {
+     "中文理解": 65,
+     "关键词": 0,
+     "为什么这样写": 82,
+     "读者视角提示": 49
+    },
+    "cjk_ratio": {
+     "中文理解": 0.69,
+     "关键词": 0.0,
+     "为什么这样写": 0.79,
+     "读者视角提示": 0.52
+    }
+   },
+   {
+    "block": "原句3",
+    "cjk": {
+     "中文理解": 91,
+     "关键词": 0,
+     "为什么这样写": 79,
+     "读者视角提示": 58
+    },
+    "cjk_ratio": {
+     "中文理解": 0.64,
+     "关键词": 0.0,
+     "为什么这样写": 0.56,
+     "读者视角提示": 0.5
+    }
+   },
+   {
+    "block": "原句4",
+    "cjk": {
+     "中文理解": 96,
+     "关键词": 0,
+     "为什么这样写": 89,
+     "读者视角提示": 48
+    },
+    "cjk_ratio": {
+     "中文理解": 0.83,
+     "关键词": 0.0,
+     "为什么这样写": 0.74,
+     "读者视角提示": 0.43
+    }
+   },
+   {
+    "block": "原句5",
+    "cjk": {
+     "中文理解": 59,
+     "关键词": 0,
+     "为什么这样写": 84,
+     "读者视角提示": 58
+    },
+    "cjk_ratio": {
+     "中文理解": 0.58,
+     "关键词": 0.0,
+     "为什么这样写": 0.71,
+     "读者视角提示": 0.63
+    }
+   },
+   {
+    "block": "原句6",
+    "cjk": {
+     "中文理解": 47,
+     "关键词": 0,
+     "为什么这样写": 94,
+     "读者视角提示": 59
+    },
+    "cjk_ratio": {
+     "中文理解": 0.61,
+     "关键词": 0.0,
+     "为什么这样写": 0.87,
+     "读者视角提示": 0.48
+    }
+   },
+   {
+    "block": "原句7",
+    "cjk": {
+     "中文理解": 69,
+     "关键词": 0,
+     "为什么这样写": 75,
+     "读者视角提示": 62
+    },
+    "cjk_ratio": {
+     "中文理解": 0.7,
+     "关键词": 0.0,
+     "为什么这样写": 0.69,
+     "读者视角提示": 0.59
+    }
+   },
+   {
+    "block": "原句8",
+    "cjk": {
+     "中文理解": 89,
+     "关键词": 0,
+     "为什么这样写": 87,
+     "读者视角提示": 53
+    },
+    "cjk_ratio": {
+     "中文理解": 0.65,
+     "关键词": 0.0,
+     "为什么这样写": 0.74,
+     "读者视角提示": 0.44
+    }
+   },
+   {
+    "block": "原句9",
+    "cjk": {
+     "中文理解": 94,
+     "关键词": 0,
+     "为什么这样写": 96,
+     "读者视角提示": 62
+    },
+    "cjk_ratio": {
+     "中文理解": 0.78,
+     "关键词": 0.0,
+     "为什么这样写": 0.81,
+     "读者视角提示": 0.53
+    }
+   },
+   {
+    "block": "原句10",
+    "cjk": {
+     "中文理解": 68,
+     "关键词": 0,
+     "为什么这样写": 87,
+     "读者视角提示": 62
+    },
+    "cjk_ratio": {
+     "中文理解": 0.55,
+     "关键词": 0.0,
+     "为什么这样写": 0.69,
+     "读者视角提示": 0.73
+    }
+   },
+   {
+    "block": "原句11",
+    "cjk": {
+     "中文理解": 41,
+     "关键词": 0,
+     "为什么这样写": 92,
+     "读者视角提示": 57
+    },
+    "cjk_ratio": {
+     "中文理解": 0.62,
+     "关键词": 0.0,
+     "为什么这样写": 0.76,
+     "读者视角提示": 0.63
+    }
+   },
+   {
+    "block": "原句12",
+    "cjk": {
+     "中文理解": 58,
+     "关键词": 0,
+     "为什么这样写": 98,
+     "读者视角提示": 77
+    },
+    "cjk_ratio": {
+     "中文理解": 0.67,
+     "关键词": 0.0,
+     "为什么这样写": 0.82,
+     "读者视角提示": 0.65
+    }
+   }
+  ],
+  "form": {
+   "h1": "20. Get the Mud Off",
+   "h1_shape_ok": true,
+   "nav_count": 5,
+   "nav_count_ok": true,
+   "nav_counts": [
+    5
+   ],
+   "nav_missing": [],
+   "subitems_modal": [
+    "中文理解",
+    "关键词",
+    "为什么这样写",
+    "读者视角提示"
+   ],
+   "blocks": 12,
+   "block_median": 15,
+   "block_range": [
+    4,
+    15
+   ],
+   "profile": "novels",
+   "profile_subitems": [
+    "中文理解",
+    "关键词",
+    "为什么这样写",
+    "读者视角提示"
+   ],
+   "profile_optional": [
+    "句子结构"
+   ],
+   "baseline": "book"
+  },
+  "counts": {
+   "blocks": 12,
+   "quote_long": 0,
+   "segments": 12,
+   "segment_miss": 0,
+   "struct_bad": 0,
+   "empty_quote": 0,
+   "keyword_bad": 0,
+   "cjk_low": 0,
+   "template": 0,
+   "keyword_long": 0,
+   "hole": 0,
+   "block_count": 0,
+   "words": 1814,
+   "block_target": [
+    3,
+    6
+   ],
+   "block_hint": ""
+  },
+  "block_limit": {
+   "lo": 2,
+   "hi": 15,
+   "basis": "本书 36 章中位 15、最高 15（同类书按本书分布判）"
+  },
+  "issues": {
+   "struct": [],
+   "empty_quote": [],
+   "keyword": [],
+   "cjk": [],
+   "quote_long": [],
+   "template": [],
+   "keyword_long": [],
+   "hole": [],
+   "block_count": []
+  }
+ },
+ "blocks": [
+  {
+   "n": 1,
+   "quote_len": 59,
+   "frags": [
+    {
+     "frag": "There’s mud on my hands, in my hair, on my face. It’s all I can focus on – the way it’s making me itch, caked between my",
+     "hit": true,
+     "span": [
+      17,
+      304
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 2,
+   "quote_len": 44,
+   "frags": [
+    {
+     "frag": "“It’s not getting warm,” he says, fiddling with the taps. “Boiler’s broken.” I shiver but strip off my soiled t-shirt, a",
+     "hit": true,
+     "span": [
+      956,
+      1179
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 3,
+   "quote_len": 65,
+   "frags": [
+    {
+     "frag": "I start rubbing my hands together, then scratch my arms where it’s smeared across my skin. Panic builds in my chest and ",
+     "hit": true,
+     "span": [
+      1180,
+      1517
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 4,
+   "quote_len": 61,
+   "frags": [
+    {
+     "frag": "“I can wait outside.” My mind flashes back to the woods. To the howling that didn’t belong. To the cracking branches ben",
+     "hit": true,
+     "span": [
+      2358,
+      2682
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 5,
+   "quote_len": 41,
+   "frags": [
+    {
+     "frag": "The air stills, neither of us breathing as I meet Sterling’s eyes. He doesn’t look anywhere but at my face, which is sud",
+     "hit": true,
+     "span": [
+      2760,
+      2982
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 6,
+   "quote_len": 37,
+   "frags": [
+    {
+     "frag": "Sterling starts at the top of my spine, moving the cloth in firm, sure circular movements and I hum under my breath at j",
+     "hit": true,
+     "span": [
+      3746,
+      3936
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 7,
+   "quote_len": 45,
+   "frags": [
+    {
+     "frag": "I drop my head, chin to chest and that’s when I feel the shift. Sterling’s chest hits my back – at some point, he must h",
+     "hit": true,
+     "span": [
+      4085,
+      4312
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 8,
+   "quote_len": 70,
+   "frags": [
+    {
+     "frag": "“All done,” he whispers, so close his breath brushes my ear. A full body shiver races over me, but it’s not the cold. It",
+     "hit": true,
+     "span": [
+      4313,
+      4670
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 9,
+   "quote_len": 66,
+   "frags": [
+    {
+     "frag": "I nod. But I don't move. I’m tired. Horny. Scared. A mess of emotions I don’t have the strength to manage right now. My ",
+     "hit": true,
+     "span": [
+      5069,
+      5407
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 10,
+   "quote_len": 52,
+   "frags": [
+    {
+     "frag": "“Are you scared, Caspian?” His voice is low and raspy, sexy in a way that makes goosebumps rise over my body and when he",
+     "hit": true,
+     "span": [
+      7012,
+      7265
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 11,
+   "quote_len": 29,
+   "frags": [
+    {
+     "frag": "“I won’t hurt you,” he says. “I know.” Although this thing between us is new and we’re still learning about each other, ",
+     "hit": true,
+     "span": [
+      7527,
+      7680
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 12,
+   "quote_len": 47,
+   "frags": [
+    {
+     "frag": "“Okay. First choice is I’ll tuck you up in bed, put on the TV and sit with you until you fall asleep. Second choice is -",
+     "hit": true,
+     "span": [
+      9035,
+      9256
+     ]
+    }
+   ],
+   "hit_all": true
+  }
+ ],
+ "block_count": 12,
+ "verbatim_miss": [],
+ "form": {
+  "h1": "20. Get the Mud Off",
+  "nav_items": 53,
+  "subitem_counts": 48,
+  "cjk_min": 3,
+  "cjk_max": 104
+ }
+}

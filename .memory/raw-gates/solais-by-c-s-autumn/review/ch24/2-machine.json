@@ -1,0 +1,799 @@
+{
+ "chapter": "ch24",
+ "md": "ch24 the white chalk cliffs.md",
+ "text": "text/ch24_the white chalk cliffs.txt",
+ "chapter_sh_rc": 0,
+ "chapter_sh_json": {
+  "chapter": 24,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/solais-by-c-s-autumn/ch24 the white chalk cliffs.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/solais-by-c-s-autumn/text/ch24_the white chalk cliffs.txt",
+  "verdict": "ok",
+  "quotes": [
+   {
+    "block": "原句1",
+    "no": 1,
+    "segments": [
+     {
+      "text": "“Do you believe in ghosts?” Caspian’s hand is warm in mine as we walk along the narrow beach at the bottom on the white ",
+      "ok": true,
+      "pos": 22
+     }
+    ],
+    "words": 64
+   },
+   {
+    "block": "原句2",
+    "no": 2,
+    "segments": [
+     {
+      "text": "“I thought I saw one in the bakery the other day.” His admission makes me pause. “Why didn’t you tell me sooner?” He lau",
+      "ok": true,
+      "pos": 483
+     }
+    ],
+    "words": 60
+   },
+   {
+    "block": "原句3",
+    "no": 3,
+    "segments": [
+     {
+      "text": "“No and honestly, it was probably just a car’s headlights casting shadows on the blinds, but for the briefest moment, I ",
+      "ok": true,
+      "pos": 958
+     }
+    ],
+    "words": 64
+   },
+   {
+    "block": "原句4",
+    "no": 4,
+    "segments": [
+     {
+      "text": "He shrugs. “The funny thing is, I saw something similar in my bathroom not too long ago. Flickering like a swarm of bugs",
+      "ok": true,
+      "pos": 1300
+     }
+    ],
+    "words": 65
+   },
+   {
+    "block": "原句5",
+    "no": 5,
+    "segments": [
+     {
+      "text": "My stomach sinks, that sensation of an incoming shift threatening to take over. I take a deep breath, then blow it out, ",
+      "ok": true,
+      "pos": 1662
+     }
+    ],
+    "words": 123
+   },
+   {
+    "block": "原句6",
+    "no": 6,
+    "segments": [
+     {
+      "text": "“No. Like I said, it was nothing. Lights or my imagination. I don’t believe in ghosts.” Like he doesn’t believe in monst",
+      "ok": true,
+      "pos": 2271
+     }
+    ],
+    "words": 62
+   },
+   {
+    "block": "原句7",
+    "no": 7,
+    "segments": [
+     {
+      "text": "I take his hand and pull him towards the dune. “Come sit with me.” Sitting down, I open my legs and pat the space betwee",
+      "ok": true,
+      "pos": 2584
+     }
+    ],
+    "words": 74
+   },
+   {
+    "block": "原句8",
+    "no": 8,
+    "segments": [
+     {
+      "text": "“I know you say you don’t believe in ghosts, but what if some things outside of your understanding do exist? Like the se",
+      "ok": true,
+      "pos": 2963
+     }
+    ],
+    "words": 80
+   },
+   {
+    "block": "原句9",
+    "no": 9,
+    "segments": [
+     {
+      "text": "“What do you mean?” He leans back and turns so his cheek is on my chest. I wrap my arms around his waist, lifting his t-",
+      "ok": true,
+      "pos": 3360
+     },
+     {
+      "text": "” How do I say this? “You know they appeared out of nowhere one day?” Caspian nods. “And they are unlike any species eve",
+      "ok": true,
+      "pos": 3527
+     }
+    ],
+    "words": 92
+   },
+   {
+    "block": "原句10",
+    "no": 10,
+    "segments": [
+     {
+      "text": "“I’m certain they are supernatural,” I say, my voice a whisper, going for the honest truth. Caspian stills, his body ten",
+      "ok": true,
+      "pos": 4261
+     }
+    ],
+    "words": 104
+   },
+   {
+    "block": "原句11",
+    "no": 11,
+    "segments": [
+     {
+      "text": "I saved you because you are mine. My human. I’m real, Caspian. Real and right here. “So you think these sea lions are wh",
+      "ok": true,
+      "pos": 4781
+     }
+    ],
+    "words": 100
+   },
+   {
+    "block": "原句12",
+    "no": 12,
+    "segments": [
+     {
+      "text": "Caspian changes position so that he’s kneeling in front of me, his hands on my thighs. He leans forward and kisses me, s",
+      "ok": true,
+      "pos": 5683
+     }
+    ],
+    "words": 173
+   },
+   {
+    "block": "原句13",
+    "no": 13,
+    "segments": [
+     {
+      "text": "A blush blossoms on his cheeks. “I think,” he starts, then gives me a chaste kiss. “We go home.” Kiss. “Take a hot showe",
+      "ok": true,
+      "pos": 6569
+     }
+    ],
+    "words": 95
+   },
+   {
+    "block": "原句14",
+    "no": 14,
+    "segments": [
+     {
+      "text": "“Do you think",
+      "ok": true,
+      "pos": 7144
+     },
+     {
+      "text": "” he averts his gaze, chewing roughly on his bottom lip, the confidence he had a moment ago washed away on a breeze. Wit",
+      "ok": true,
+      "pos": 7158
+     },
+     {
+      "text": "urgh,” he groans, dropping his forehead to my chest. “I’m really bad at this.” I thread a hand into his hair and tug unt",
+      "ok": true,
+      "pos": 7549
+     }
+    ],
+    "words": 137
+   },
+   {
+    "block": "原句15",
+    "no": 15,
+    "segments": [
+     {
+      "text": "Oh. My entire body lights up, heat spreading to every part of me, blood thumping loudly in my ears. What is this human d",
+      "ok": true,
+      "pos": 7850
+     },
+     {
+      "text": "well, I have, but not with a man,” he admits. A shadow crosses his features when I don’t immediately reply and he dips h",
+      "ok": true,
+      "pos": 8136
+     }
+    ],
+    "words": 210
+   }
+  ],
+  "blocks": [
+   {
+    "block": "原句1",
+    "cjk": {
+     "中文理解": 75,
+     "关键词": 0,
+     "为什么这样写": 77,
+     "读者视角提示": 54
+    },
+    "cjk_ratio": {
+     "中文理解": 0.82,
+     "关键词": 0.0,
+     "为什么这样写": 0.88,
+     "读者视角提示": 0.61
+    }
+   },
+   {
+    "block": "原句2",
+    "cjk": {
+     "中文理解": 78,
+     "关键词": 0,
+     "为什么这样写": 74,
+     "读者视角提示": 42
+    },
+    "cjk_ratio": {
+     "中文理解": 0.76,
+     "关键词": 0.0,
+     "为什么这样写": 0.53,
+     "读者视角提示": 0.49
+    }
+   },
+   {
+    "block": "原句3",
+    "cjk": {
+     "中文理解": 79,
+     "关键词": 0,
+     "为什么这样写": 79,
+     "读者视角提示": 53
+    },
+    "cjk_ratio": {
+     "中文理解": 0.74,
+     "关键词": 0.0,
+     "为什么这样写": 0.65,
+     "读者视角提示": 0.54
+    }
+   },
+   {
+    "block": "原句4",
+    "cjk": {
+     "中文理解": 72,
+     "关键词": 0,
+     "为什么这样写": 86,
+     "读者视角提示": 41
+    },
+    "cjk_ratio": {
+     "中文理解": 0.77,
+     "关键词": 0.0,
+     "为什么这样写": 0.7,
+     "读者视角提示": 0.4
+    }
+   },
+   {
+    "block": "原句5",
+    "cjk": {
+     "中文理解": 160,
+     "关键词": 0,
+     "为什么这样写": 100,
+     "读者视角提示": 59
+    },
+    "cjk_ratio": {
+     "中文理解": 0.78,
+     "关键词": 0.0,
+     "为什么这样写": 0.72,
+     "读者视角提示": 0.54
+    }
+   },
+   {
+    "block": "原句6",
+    "cjk": {
+     "中文理解": 75,
+     "关键词": 0,
+     "为什么这样写": 96,
+     "读者视角提示": 55
+    },
+    "cjk_ratio": {
+     "中文理解": 0.77,
+     "关键词": 0.0,
+     "为什么这样写": 0.6,
+     "读者视角提示": 0.43
+    }
+   },
+   {
+    "block": "原句7",
+    "cjk": {
+     "中文理解": 94,
+     "关键词": 0,
+     "为什么这样写": 78,
+     "读者视角提示": 53
+    },
+    "cjk_ratio": {
+     "中文理解": 0.8,
+     "关键词": 0.0,
+     "为什么这样写": 0.67,
+     "读者视角提示": 0.45
+    }
+   },
+   {
+    "block": "原句8",
+    "cjk": {
+     "中文理解": 103,
+     "关键词": 0,
+     "为什么这样写": 101,
+     "读者视角提示": 69
+    },
+    "cjk_ratio": {
+     "中文理解": 0.89,
+     "关键词": 0.0,
+     "为什么这样写": 0.75,
+     "读者视角提示": 0.66
+    }
+   },
+   {
+    "block": "原句9",
+    "cjk": {
+     "中文理解": 130,
+     "关键词": 0,
+     "为什么这样写": 90,
+     "读者视角提示": 49
+    },
+    "cjk_ratio": {
+     "中文理解": 0.75,
+     "关键词": 0.0,
+     "为什么这样写": 0.62,
+     "读者视角提示": 0.43
+    }
+   },
+   {
+    "block": "原句10",
+    "cjk": {
+     "中文理解": 134,
+     "关键词": 0,
+     "为什么这样写": 96,
+     "读者视角提示": 71
+    },
+    "cjk_ratio": {
+     "中文理解": 0.74,
+     "关键词": 0.0,
+     "为什么这样写": 0.62,
+     "读者视角提示": 0.54
+    }
+   },
+   {
+    "block": "原句11",
+    "cjk": {
+     "中文理解": 133,
+     "关键词": 0,
+     "为什么这样写": 99,
+     "读者视角提示": 66
+    },
+    "cjk_ratio": {
+     "中文理解": 0.77,
+     "关键词": 0.0,
+     "为什么这样写": 0.57,
+     "读者视角提示": 0.46
+    }
+   },
+   {
+    "block": "原句12",
+    "cjk": {
+     "中文理解": 223,
+     "关键词": 0,
+     "为什么这样写": 97,
+     "读者视角提示": 59
+    },
+    "cjk_ratio": {
+     "中文理解": 0.77,
+     "关键词": 0.0,
+     "为什么这样写": 0.71,
+     "读者视角提示": 0.42
+    }
+   },
+   {
+    "block": "原句13",
+    "cjk": {
+     "中文理解": 129,
+     "关键词": 0,
+     "为什么这样写": 82,
+     "读者视角提示": 53
+    },
+    "cjk_ratio": {
+     "中文理解": 0.81,
+     "关键词": 0.0,
+     "为什么这样写": 0.68,
+     "读者视角提示": 0.49
+    }
+   },
+   {
+    "block": "原句14",
+    "cjk": {
+     "中文理解": 175,
+     "关键词": 0,
+     "为什么这样写": 85,
+     "读者视角提示": 71
+    },
+    "cjk_ratio": {
+     "中文理解": 0.74,
+     "关键词": 0.0,
+     "为什么这样写": 0.59,
+     "读者视角提示": 0.62
+    }
+   },
+   {
+    "block": "原句15",
+    "cjk": {
+     "中文理解": 267,
+     "关键词": 0,
+     "为什么这样写": 100,
+     "读者视角提示": 80
+    },
+    "cjk_ratio": {
+     "中文理解": 0.8,
+     "关键词": 0.0,
+     "为什么这样写": 0.59,
+     "读者视角提示": 0.47
+    }
+   }
+  ],
+  "form": {
+   "h1": "24. The White Chalk Cliffs",
+   "h1_shape_ok": true,
+   "nav_count": 5,
+   "nav_count_ok": true,
+   "nav_counts": [
+    5
+   ],
+   "nav_missing": [],
+   "subitems_modal": [
+    "中文理解",
+    "关键词",
+    "为什么这样写",
+    "读者视角提示"
+   ],
+   "blocks": 15,
+   "block_median": 15,
+   "block_range": [
+    4,
+    15
+   ],
+   "profile": "novels",
+   "profile_subitems": [
+    "中文理解",
+    "关键词",
+    "为什么这样写",
+    "读者视角提示"
+   ],
+   "profile_optional": [
+    "句子结构"
+   ],
+   "baseline": "book"
+  },
+  "counts": {
+   "blocks": 15,
+   "quote_long": 5,
+   "segments": 19,
+   "segment_miss": 0,
+   "struct_bad": 0,
+   "empty_quote": 0,
+   "keyword_bad": 0,
+   "cjk_low": 0,
+   "template": 0,
+   "keyword_long": 0,
+   "hole": 0,
+   "block_count": 0,
+   "words": 1731,
+   "block_target": [
+    3,
+    5
+   ],
+   "block_hint": ""
+  },
+  "block_limit": {
+   "lo": 2,
+   "hi": 15,
+   "basis": "本书 36 章中位 15、最高 15（同类书按本书分布判）"
+  },
+  "issues": {
+   "struct": [],
+   "empty_quote": [],
+   "keyword": [],
+   "cjk": [],
+   "quote_long": [
+    {
+     "block": "原句5",
+     "words": 123
+    },
+    {
+     "block": "原句10",
+     "words": 104
+    },
+    {
+     "block": "原句12",
+     "words": 173
+    },
+    {
+     "block": "原句14",
+     "words": 137
+    },
+    {
+     "block": "原句15",
+     "words": 210
+    }
+   ],
+   "template": [],
+   "keyword_long": [],
+   "hole": [],
+   "block_count": []
+  }
+ },
+ "blocks": [
+  {
+   "n": 1,
+   "quote_len": 64,
+   "frags": [
+    {
+     "frag": "“Do you believe in ghosts?” Caspian’s hand is warm in mine as we walk along the narrow beach at the bottom on the white ",
+     "hit": true,
+     "span": [
+      22,
+      356
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 2,
+   "quote_len": 60,
+   "frags": [
+    {
+     "frag": "“I thought I saw one in the bakery the other day.” His admission makes me pause. “Why didn’t you tell me sooner?” He lau",
+     "hit": true,
+     "span": [
+      489,
+      799
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 3,
+   "quote_len": 64,
+   "frags": [
+    {
+     "frag": "“No and honestly, it was probably just a car’s headlights casting shadows on the blinds, but for the briefest moment, I ",
+     "hit": true,
+     "span": [
+      983,
+      1335
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 4,
+   "quote_len": 65,
+   "frags": [
+    {
+     "frag": "He shrugs. “The funny thing is, I saw something similar in my bathroom not too long ago. Flickering like a swarm of bugs",
+     "hit": true,
+     "span": [
+      1336,
+      1703
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 5,
+   "quote_len": 123,
+   "frags": [
+    {
+     "frag": "My stomach sinks, that sensation of an incoming shift threatening to take over. I take a deep breath, then blow it out, ",
+     "hit": true,
+     "span": [
+      1704,
+      2318
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 6,
+   "quote_len": 62,
+   "frags": [
+    {
+     "frag": "“No. Like I said, it was nothing. Lights or my imagination. I don’t believe in ghosts.” Like he doesn’t believe in monst",
+     "hit": true,
+     "span": [
+      2319,
+      2636
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 7,
+   "quote_len": 74,
+   "frags": [
+    {
+     "frag": "I take his hand and pull him towards the dune. “Come sit with me.” Sitting down, I open my legs and pat the space betwee",
+     "hit": true,
+     "span": [
+      2637,
+      3017
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 8,
+   "quote_len": 80,
+   "frags": [
+    {
+     "frag": "“I know you say you don’t believe in ghosts, but what if some things outside of your understanding do exist? Like the se",
+     "hit": true,
+     "span": [
+      3018,
+      3417
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 9,
+   "quote_len": 92,
+   "frags": [
+    {
+     "frag": "“What do you mean?” He leans back and turns so his cheek is on my chest. I wrap my arms around his waist, lifting his t-",
+     "hit": true,
+     "span": [
+      3418,
+      3586
+     ]
+    },
+    {
+     "frag": "” How do I say this? “You know they appeared out of nowhere one day?” Caspian nods. “And they are unlike any species eve",
+     "hit": true,
+     "span": [
+      3589,
+      3904
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 10,
+   "quote_len": 104,
+   "frags": [
+    {
+     "frag": "“I’m certain they are supernatural,” I say, my voice a whisper, going for the honest truth. Caspian stills, his body ten",
+     "hit": true,
+     "span": [
+      4336,
+      4860
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 11,
+   "quote_len": 100,
+   "frags": [
+    {
+     "frag": "I saved you because you are mine. My human. I’m real, Caspian. Real and right here. “So you think these sea lions are wh",
+     "hit": true,
+     "span": [
+      4861,
+      5376
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 12,
+   "quote_len": 173,
+   "frags": [
+    {
+     "frag": "Caspian changes position so that he’s kneeling in front of me, his hands on my thighs. He leans forward and kisses me, s",
+     "hit": true,
+     "span": [
+      5780,
+      6678
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 13,
+   "quote_len": 95,
+   "frags": [
+    {
+     "frag": "A blush blossoms on his cheeks. “I think,” he starts, then gives me a chaste kiss. “We go home.” Kiss. “Take a hot showe",
+     "hit": true,
+     "span": [
+      6679,
+      7205
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 14,
+   "quote_len": 137,
+   "frags": [
+    {
+     "frag": "“Do you think",
+     "hit": true,
+     "span": [
+      7270,
+      7283
+     ]
+    },
+    {
+     "frag": "” he averts his gaze, chewing roughly on his bottom lip, the confidence he had a moment ago washed away on a breeze. Wit",
+     "hit": true,
+     "span": [
+      7286,
+      7681
+     ]
+    },
+    {
+     "frag": "urgh,” he groans, dropping his forehead to my chest. “I’m really bad at this.” I thread a hand into his hair and tug unt",
+     "hit": true,
+     "span": [
+      7684,
+      7994
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 15,
+   "quote_len": 210,
+   "frags": [
+    {
+     "frag": "Oh. My entire body lights up, heat spreading to every part of me, blood thumping loudly in my ears. What is this human d",
+     "hit": true,
+     "span": [
+      7995,
+      8284
+     ]
+    },
+    {
+     "frag": "well, I have, but not with a man,” he admits. A shadow crosses his features when I don’t immediately reply and he dips h",
+     "hit": true,
+     "span": [
+      8287,
+      9049
+     ]
+    }
+   ],
+   "hit_all": true
+  }
+ ],
+ "block_count": 15,
+ "verbatim_miss": [],
+ "form": {
+  "h1": "24. The White Chalk Cliffs",
+  "nav_items": 65,
+  "subitem_counts": 60,
+  "cjk_min": 3,
+  "cjk_max": 271
+ }
+}

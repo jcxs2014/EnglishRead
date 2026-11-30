@@ -1,0 +1,72 @@
+{
+ "chapter": "ch06",
+ "file": "text/ch06_the gardener.txt",
+ "pov": "第三人称限知视角，视角人物为 Sterling（章节标题 STERLING），即 Beast of the Sea；他在本章以人类形态叙述",
+ "facts": [
+  {
+   "action": "Sterling 在灯塔中层的房间里来回踱步、伸展人类形态的肢体，转变比应有的慢",
+   "start": 63,
+   "end": 91,
+   "quote": "I stretch out my human limbs"
+  },
+  {
+   "action": "Sterling 在积灰的镜子里看见自己：眼睛发绿光、犬齿尖锐",
+   "start": 809,
+   "end": 859,
+   "quote": "My eyes glow, green and bright, like precious gems"
+  },
+  {
+   "action": "Sterling 打算以人形在 Newbridge 现身，好接近 Caspian",
+   "start": 1051,
+   "end": 1090,
+   "quote": "If only so I can get closer to my human"
+  },
+  {
+   "action": "Sterling 回忆那晚把 Caspian 从水里拉上沙滩、用爪划破他的手掌；现在他把自己的爪子伸进掌心",
+   "start": 1724,
+   "end": 1778,
+   "quote": "I’d pulled him from the water and laid him on the sand"
+  },
+  {
+   "action": "Sterling 昨夜潜入屋内被发现，逃进厨房并从后门跑掉",
+   "start": 2858,
+   "end": 2905,
+   "quote": "I darted into the kitchen and out the back door"
+  },
+  {
+   "action": "Sterling 在屋里闻到一只猫的气味和另一种他认不出的气味",
+   "start": 2652,
+   "end": 2707,
+   "quote": "a feline creature and then something I didn’t recognise"
+  },
+  {
+   "action": "清晨 Sterling 看见农场天空悬着一团像蝗虫群的暗云，它朝村庄飘去",
+   "start": 3468,
+   "end": 3523,
+   "quote": "only it looks more like a swarm of locusts than a cloud"
+  },
+  {
+   "action": "Sterling 意识到自己可能不是 Newbridge Cove 唯一的超自然存在",
+   "start": 3863,
+   "end": 3916,
+   "quote": "I’m not the only supernatural being in Newbridge Cove"
+  }
+ ],
+ "relations": [
+  "Sterling 视 Caspian 为「我的人类」，整日想着他——",
+  "the boy who consumes my every waking thought",
+  "Sterling 在 Caspian 掌心留下记号，视他为己有——",
+  "a small reminder that he is mine",
+  "Sterling 一直在暗中观察 Caspian——",
+  "watching him sleep, following him around the farm"
+ ],
+ "numbers": [
+  "hundreds of years — “I’ve lived around humans for hundreds of years”",
+  "the night of the accident — “the same way I dug it into his the night of the accident”"
+ ],
+ "turning_points": [
+  "Sterling 决定以人类形态在 Newbridge 现身，主动接近 Caspian。",
+  "农场上空出现像蝗虫群的暗云，并朝村庄方向飘去。",
+  "Sterling 察觉 Newbridge Cove 可能还有别的超自然存在。"
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "chapter": "ch10",
+ "file": "text/ch10_the gardener confronts the man.txt",
+ "pov": "第一人称，叙述者 Sterling（自报职业为园丁，能变形，嗅觉听觉远超人类，以守护「my human」自居）",
+ "facts": [
+  {
+   "action": "Sterling 站在谷仓边看 Caspian 吃他事先在村里各处无人看管的地方收集来的食物",
+   "quote": "watching my human eat the food I left for him",
+   "start": 92,
+   "end": 137
+  },
+  {
+   "action": "夜里 Sterling 跟着一股陌生气味潜入 Caspian 地产边界的树林寻找，但没找到可疑之物",
+   "quote": "I followed a strange scent deep into the woods",
+   "start": 610,
+   "end": 656
+  },
+  {
+   "action": "一辆不属于 Caspian 的车停在门口，来客下车后，一个影子般的实体从他身后流出并钻入农舍门缝",
+   "quote": "a shadow-like entity flows out of the car behind him",
+   "start": 3071,
+   "end": 3123
+  },
+  {
+   "action": "Sterling 走到门廊与来客握手，自报姓名为 Sterling Ward、职业为园丁",
+   "quote": "“Sterling Ward. The gardener.”",
+   "start": 4445,
+   "end": 4475
+  },
+  {
+   "action": "来客承认自己与 Caspian 有生意往来、原本想和 Caspian 说话",
+   "quote": "“I have business with Caspian,” he admits.",
+   "start": 4977,
+   "end": 5019
+  },
+  {
+   "action": "来客要求 Sterling 带他去见 Caspian，Sterling 拒绝",
+   "quote": "I narrow my eyes. “No,” I reply firmly.",
+   "start": 6150,
+   "end": 6189
+  },
+  {
+   "action": "来客驾车退出时，那个暗色实体在他的车上方盘旋",
+   "quote": "the same dark entity from before swirls above his vehicle",
+   "start": 6425,
+   "end": 6482
+  },
+  {
+   "action": "Sterling 对暗色实体喊出「Stay away」，暗色实体停下并落到地面",
+   "quote": "“Stay away,” I yell and the dark form pauses",
+   "start": 6486,
+   "end": 6530
+  }
+ ],
+ "relations": [
+  "Sterling 与 Caspian：Sterling 把 Caspian 称作自己的「人类」，以守护并盯防对方自居 :: keep an eye on my precious human",
+  "来客与 Brody 家：来客自称是已故 Brody 先生的友人 :: “I’m a friend of the late Mr Brody,” he says",
+  "来客与暗色实体：两者一同到场，Sterling 判定「他们想从我的人类那里得到什么」 :: whatever it is, it’s here with that man",
+  "Sterling 与来客：来客要 Sterling 引路，Sterling 当面回绝 :: I narrow my eyes. “No,” I reply firmly."
+ ],
+ "numbers": [
+  "three-sixty :: a three-sixty view of the farm",
+  "two tiny goats :: a flock of Shetland sheep and two tiny goats",
+  "two steps :: takes two steps away from me"
+ ],
+ "turning_points": [
+  "陌生老年男子驾车抵达农场，并带一个影子般实体一同潜入农舍，Sterling 现身拦截",
+  "来客承认与 Caspian 有生意往来并要 Sterling 带路，Sterling 明确拒绝",
+  "Sterling 放话「Stay away」，并决定在村中现身、查明来客与其实体的目的，必要时永久了结他们"
+ ]
+}

@@ -1,0 +1,500 @@
+{
+ "chapter": "ch21",
+ "md": "ch21 i want to be the only monster.md",
+ "text": "text/ch21_i want to be the only monster.txt",
+ "chapter_sh_rc": 0,
+ "chapter_sh_json": {
+  "chapter": 21,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/solais-by-c-s-autumn/ch21 i want to be the only monster.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/solais-by-c-s-autumn/text/ch21_i want to be the only monster.txt",
+  "verdict": "ok",
+  "quotes": [
+   {
+    "block": "原句1",
+    "no": 1,
+    "segments": [
+     {
+      "text": "My human is trembling, his arousal so potent my mouth is watering. My cock sits heavily against my trousers, but I ignor",
+      "ok": true,
+      "pos": 16
+     }
+    ],
+    "words": 32
+   },
+   {
+    "block": "原句2",
+    "no": 2,
+    "segments": [
+     {
+      "text": "“Or I can leave,” I offer. I hate that I scared him in the woods earlier, hate that I turned his delicious sweet fear in",
+      "ok": true,
+      "pos": 243
+     }
+    ],
+    "words": 54
+   },
+   {
+    "block": "原句3",
+    "no": 3,
+    "segments": [
+     {
+      "text": "If he’ll let me. If not, I’ll have to be content to watch him from the darkness. My infatuation with Caspian runs too de",
+      "ok": true,
+      "pos": 517
+     }
+    ],
+    "words": 30
+   },
+   {
+    "block": "原句4",
+    "no": 4,
+    "segments": [
+     {
+      "text": "“No.” He shakes his head. “I",
+      "ok": true,
+      "pos": 668
+     },
+     {
+      "text": "” His eyes dart around the room, his next words delivered somewhere over my shoulder. “I want option two,” he says. I gr",
+      "ok": true,
+      "pos": 695
+     }
+    ],
+    "words": 53
+   },
+   {
+    "block": "原句5",
+    "no": 5,
+    "segments": [
+     {
+      "text": "I breathe deeply, not only to drink in his scent but to calm myself, too. This only works if I stay in control. If I kee",
+      "ok": true,
+      "pos": 1299
+     }
+    ],
+    "words": 36
+   },
+   {
+    "block": "原句6",
+    "no": 6,
+    "segments": [
+     {
+      "text": "“You’re going to need to use your words.” I want him to beg. To ask me for what he wants, what he needs. Because I will ",
+      "ok": true,
+      "pos": 3060
+     }
+    ],
+    "words": 31
+   },
+   {
+    "block": "原句7",
+    "no": 7,
+    "segments": [
+     {
+      "text": "I’m not expecting the title – I’ve heard humans use it in different contexts, never like this, but I like it. A lot. So ",
+      "ok": true,
+      "pos": 3314
+     }
+    ],
+    "words": 34
+   },
+   {
+    "block": "原句8",
+    "no": 8,
+    "segments": [
+     {
+      "text": "Caspian smiles, his eyes sleepy and unfocused, when he looks at me. “Hi,” he says, before he leans forward and presses h",
+      "ok": true,
+      "pos": 5898
+     }
+    ],
+    "words": 45
+   },
+   {
+    "block": "原句9",
+    "no": 9,
+    "segments": [
+     {
+      "text": "“I’m really warm.” He snuggles closer, slinging an arm over my chest. “Stay with me?” I nod. If only he knew",
+      "ok": true,
+      "pos": 6139
+     },
+     {
+      "text": "I’ll never leave him now. Not for anything",
+      "ok": true,
+      "pos": 6244
+     }
+    ],
+    "words": 29
+   }
+  ],
+  "blocks": [
+   {
+    "block": "原句1",
+    "cjk": {
+     "中文理解": 53,
+     "关键词": 0,
+     "为什么这样写": 84,
+     "读者视角提示": 50
+    },
+    "cjk_ratio": {
+     "中文理解": 0.72,
+     "关键词": 0.0,
+     "为什么这样写": 0.74,
+     "读者视角提示": 0.52
+    }
+   },
+   {
+    "block": "原句2",
+    "cjk": {
+     "中文理解": 80,
+     "关键词": 0,
+     "为什么这样写": 86,
+     "读者视角提示": 66
+    },
+    "cjk_ratio": {
+     "中文理解": 0.7,
+     "关键词": 0.0,
+     "为什么这样写": 0.79,
+     "读者视角提示": 0.55
+    }
+   },
+   {
+    "block": "原句3",
+    "cjk": {
+     "中文理解": 40,
+     "关键词": 0,
+     "为什么这样写": 80,
+     "读者视角提示": 53
+    },
+    "cjk_ratio": {
+     "中文理解": 0.67,
+     "关键词": 0.0,
+     "为什么这样写": 0.71,
+     "读者视角提示": 0.54
+    }
+   },
+   {
+    "block": "原句4",
+    "cjk": {
+     "中文理解": 74,
+     "关键词": 0,
+     "为什么这样写": 86,
+     "读者视角提示": 60
+    },
+    "cjk_ratio": {
+     "中文理解": 0.54,
+     "关键词": 0.0,
+     "为什么这样写": 0.68,
+     "读者视角提示": 0.57
+    }
+   },
+   {
+    "block": "原句5",
+    "cjk": {
+     "中文理解": 60,
+     "关键词": 0,
+     "为什么这样写": 92,
+     "读者视角提示": 64
+    },
+    "cjk_ratio": {
+     "中文理解": 0.72,
+     "关键词": 0.0,
+     "为什么这样写": 0.73,
+     "读者视角提示": 0.67
+    }
+   },
+   {
+    "block": "原句6",
+    "cjk": {
+     "中文理解": 40,
+     "关键词": 0,
+     "为什么这样写": 77,
+     "读者视角提示": 52
+    },
+    "cjk_ratio": {
+     "中文理解": 0.63,
+     "关键词": 0.0,
+     "为什么这样写": 0.73,
+     "读者视角提示": 0.46
+    }
+   },
+   {
+    "block": "原句7",
+    "cjk": {
+     "中文理解": 52,
+     "关键词": 0,
+     "为什么这样写": 96,
+     "读者视角提示": 60
+    },
+    "cjk_ratio": {
+     "中文理解": 0.7,
+     "关键词": 0.0,
+     "为什么这样写": 0.78,
+     "读者视角提示": 0.55
+    }
+   },
+   {
+    "block": "原句8",
+    "cjk": {
+     "中文理解": 64,
+     "关键词": 0,
+     "为什么这样写": 92,
+     "读者视角提示": 51
+    },
+    "cjk_ratio": {
+     "中文理解": 0.56,
+     "关键词": 0.0,
+     "为什么这样写": 0.86,
+     "读者视角提示": 0.53
+    }
+   },
+   {
+    "block": "原句9",
+    "cjk": {
+     "中文理解": 51,
+     "关键词": 0,
+     "为什么这样写": 88,
+     "读者视角提示": 61
+    },
+    "cjk_ratio": {
+     "中文理解": 0.54,
+     "关键词": 0.0,
+     "为什么这样写": 0.61,
+     "读者视角提示": 0.56
+    }
+   }
+  ],
+  "form": {
+   "h1": "21. I Want to Be the Only Monster",
+   "h1_shape_ok": true,
+   "nav_count": 5,
+   "nav_count_ok": true,
+   "nav_counts": [
+    5
+   ],
+   "nav_missing": [],
+   "subitems_modal": [
+    "中文理解",
+    "关键词",
+    "为什么这样写",
+    "读者视角提示"
+   ],
+   "blocks": 9,
+   "block_median": 15,
+   "block_range": [
+    4,
+    15
+   ],
+   "profile": "novels",
+   "profile_subitems": [
+    "中文理解",
+    "关键词",
+    "为什么这样写",
+    "读者视角提示"
+   ],
+   "profile_optional": [
+    "句子结构"
+   ],
+   "baseline": "book"
+  },
+  "counts": {
+   "blocks": 9,
+   "quote_long": 0,
+   "segments": 11,
+   "segment_miss": 0,
+   "struct_bad": 0,
+   "empty_quote": 0,
+   "keyword_bad": 0,
+   "cjk_low": 0,
+   "template": 0,
+   "keyword_long": 0,
+   "hole": 0,
+   "block_count": 0,
+   "words": 1236,
+   "block_target": [
+    2,
+    4
+   ],
+   "block_hint": ""
+  },
+  "block_limit": {
+   "lo": 2,
+   "hi": 15,
+   "basis": "本书 36 章中位 15、最高 15（同类书按本书分布判）"
+  },
+  "issues": {
+   "struct": [],
+   "empty_quote": [],
+   "keyword": [],
+   "cjk": [],
+   "quote_long": [],
+   "template": [],
+   "keyword_long": [],
+   "hole": [],
+   "block_count": []
+  }
+ },
+ "blocks": [
+  {
+   "n": 1,
+   "quote_len": 32,
+   "frags": [
+    {
+     "frag": "My human is trembling, his arousal so potent my mouth is watering. My cock sits heavily against my trousers, but I ignor",
+     "hit": true,
+     "span": [
+      16,
+      195
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 2,
+   "quote_len": 54,
+   "frags": [
+    {
+     "frag": "“Or I can leave,” I offer. I hate that I scared him in the woods earlier, hate that I turned his delicious sweet fear in",
+     "hit": true,
+     "span": [
+      245,
+      520
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 3,
+   "quote_len": 30,
+   "frags": [
+    {
+     "frag": "If he’ll let me. If not, I’ll have to be content to watch him from the darkness. My infatuation with Caspian runs too de",
+     "hit": true,
+     "span": [
+      521,
+      673
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 4,
+   "quote_len": 53,
+   "frags": [
+    {
+     "frag": "“No.” He shakes his head. “I",
+     "hit": true,
+     "span": [
+      674,
+      702
+     ]
+    },
+    {
+     "frag": "” His eyes dart around the room, his next words delivered somewhere over my shoulder. “I want option two,” he says. I gr",
+     "hit": true,
+     "span": [
+      705,
+      965
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 5,
+   "quote_len": 36,
+   "frags": [
+    {
+     "frag": "I breathe deeply, not only to drink in his scent but to calm myself, too. This only works if I stay in control. If I kee",
+     "hit": true,
+     "span": [
+      1321,
+      1484
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 6,
+   "quote_len": 31,
+   "frags": [
+    {
+     "frag": "“You’re going to need to use your words.” I want him to beg. To ask me for what he wants, what he needs. Because I will ",
+     "hit": true,
+     "span": [
+      3094,
+      3247
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 7,
+   "quote_len": 34,
+   "frags": [
+    {
+     "frag": "I’m not expecting the title – I’ve heard humans use it in different contexts, never like this, but I like it. A lot. So ",
+     "hit": true,
+     "span": [
+      3355,
+      3519
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 8,
+   "quote_len": 45,
+   "frags": [
+    {
+     "frag": "Caspian smiles, his eyes sleepy and unfocused, when he looks at me. “Hi,” he says, before he leans forward and presses h",
+     "hit": true,
+     "span": [
+      5975,
+      6217
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 9,
+   "quote_len": 29,
+   "frags": [
+    {
+     "frag": "“I’m really warm.” He snuggles closer, slinging an arm over my chest. “Stay with me?” I nod. If only he knew",
+     "hit": true,
+     "span": [
+      6218,
+      6326
+     ]
+    },
+    {
+     "frag": "I’ll never leave him now. Not for anything.",
+     "hit": true,
+     "span": [
+      6330,
+      6373
+     ]
+    }
+   ],
+   "hit_all": true
+  }
+ ],
+ "block_count": 9,
+ "verbatim_miss": [],
+ "form": {
+  "h1": "21. I Want to Be the Only Monster",
+  "nav_items": 41,
+  "subitem_counts": 36,
+  "cjk_min": 3,
+  "cjk_max": 109
+ }
+}

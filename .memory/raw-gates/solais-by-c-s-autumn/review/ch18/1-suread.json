@@ -1,0 +1,72 @@
+{
+ "chapter": "ch18",
+ "file": "text/ch18_the radio broadcast.txt",
+ "pov": "第一人称，Caspian（叙述者 \"me\"，他人称其 Caspian / sweet Caspian / boss）",
+ "facts": [
+  {
+   "action": "Caspian 醒来发现床单上有自己遗精留下的湿痕并翻身避开",
+   "start": 1451,
+   "end": 1507,
+   "quote": "Groaning, I roll away from the spot of cum on the sheets"
+  },
+  {
+   "action": "锅炉工程师因紧急情况推迟了上门维修",
+   "start": 1919,
+   "end": 1964,
+   "quote": "The boiler engineer postponed the appointment"
+  },
+  {
+   "action": "Caspian 给猫 Bagel 倒了比罐上建议量更多的食物",
+   "start": 2461,
+   "end": 2517,
+   "quote": "so I give her a larger helping than indicated on the tin"
+  },
+  {
+   "action": "Sterling 说自己在研究海狮的夜间活动，因此起得很晚",
+   "start": 3428,
+   "end": 3482,
+   "quote": "I’m studying the nocturnal activities of the sea lions"
+  },
+  {
+   "action": "Sterling 从角落取出一捆干草放进羊圈",
+   "start": 3548,
+   "end": 3603,
+   "quote": "He takes out a bunch and places it in the sheep stable."
+  },
+  {
+   "action": "Caspian 把用自家小花园香草做的新口味松饼递给 Kiernan 试吃",
+   "start": 7637,
+   "end": 7691,
+   "quote": "Something new I made with herbs from my little garden."
+  },
+  {
+   "action": "Kiernan 讲播客里一通电话：房子被姨祖母闹鬼，闹鬼者最终导致房主卖房",
+   "start": 6136,
+   "end": 6191,
+   "quote": "this guy reckons his house is haunted by his great-aunt"
+  },
+  {
+   "action": "Caspian 在播客里听到一通电话描述的大型生物：有毛、长尾、鱼鳍状但有三片",
+   "start": 9695,
+   "end": 9753,
+   "quote": "with a long tail and fins like a shark, only it had three."
+  }
+ ],
+ "relations": [
+  "Kiernan 是 Caspian 的雇员，称他 boss → \"“Morning, boss. Fuck yeah, it smells like shortbread in here today.”\"",
+  "Caspian 否认 Sterling 是男友 → \"“He’s not my boyfriend. We’re just friends.”\"",
+  "Caspian 当晚要去 Kiernan 家吃饭，是他妈妈邀请的 → \"I’m having dinner with Kiernan tonight. His mum invited me over.\"",
+  "Bagel 是 Caspian 养的猫 → \"to find Bagel already waiting next to her empty bowl\""
+ ],
+ "numbers": [
+  "Caspian 看手机的时间 → \"It’s nearly four and I’ll be getting up soon\"",
+  "自上次徒步（hike）以来经过的天数 → \"It’s been three days since that hike\"",
+  "电话里那生物的鳍数量 → \"with a long tail and fins like a shark, only it had three.\"",
+  "两人累倒的时间 → \"By three, Kiernan and I are both exhausted\""
+ ],
+ "turning_points": [
+  "Caspian 连续第三次梦见 Sterling 并带着湿痕醒来，意识到自己的欲望已经失控。",
+  "播客电话里描述的三片鳍的有毛巨兽与 Caspian 的梦境重合，他关掉播客、拒绝往下想。",
+  "傍晚 Sterling 敲开面包店玻璃门带走 Caspian，问他 \"Ready for a walk?\"。"
+ ]
+}

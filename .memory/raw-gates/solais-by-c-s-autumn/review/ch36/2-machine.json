@@ -1,0 +1,813 @@
+{
+ "chapter": "ch36",
+ "md": "ch36 the monster in the mirror.md",
+ "text": "text/ch36_the monster in the mirror.txt",
+ "chapter_sh_rc": 0,
+ "chapter_sh_json": {
+  "chapter": 36,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/solais-by-c-s-autumn/ch36 the monster in the mirror.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/solais-by-c-s-autumn/text/ch36_the monster in the mirror.txt",
+  "verdict": "ok",
+  "quotes": [
+   {
+    "block": "原句1",
+    "no": 1,
+    "segments": [
+     {
+      "text": "“What are you doing, my sweet human?” Sterling’s eyes glow green, his hand sliding into mine when he joins me at the edg",
+      "ok": true,
+      "pos": 20
+     }
+    ],
+    "words": 165
+   },
+   {
+    "block": "原句2",
+    "no": 2,
+    "segments": [
+     {
+      "text": "I look around again, the air around us growing hazy and glowing orange like the sun on a scorching summer’s day. “Sterli",
+      "ok": true,
+      "pos": 895
+     }
+    ],
+    "words": 108
+   },
+   {
+    "block": "原句3",
+    "no": 3,
+    "segments": [
+     {
+      "text": "“Caspian.” Sterling’s big hand reaches out and cups my chin, tilting my head from side to side. “You’re okay.” He rests ",
+      "ok": true,
+      "pos": 1454
+     }
+    ],
+    "words": 217
+   },
+   {
+    "block": "原句4",
+    "no": 4,
+    "segments": [
+     {
+      "text": "He won’t look at me, and that makes me uneasy. There’s no tension in my chest, our bond secure and settled, even so, I s",
+      "ok": true,
+      "pos": 2577
+     },
+     {
+      "text": "” My words trail off as I run my tongue over my teeth, the tip of it catching on a sharp edge. I wince at the bite of pa",
+      "ok": true,
+      "pos": 3137
+     }
+    ],
+    "words": 179
+   },
+   {
+    "block": "原句5",
+    "no": 5,
+    "segments": [
+     {
+      "text": "“Close your eyes,” Sterling commands, and I instantly obey. “Now picture that you’re standing with your feet in the wate",
+      "ok": true,
+      "pos": 3473
+     }
+    ],
+    "words": 165
+   },
+   {
+    "block": "原句6",
+    "no": 6,
+    "segments": [
+     {
+      "text": "There’s an old mirror resting against the wall. I rush over to it, my words catching when I see myself. I’m a monster. A",
+      "ok": true,
+      "pos": 4296
+     }
+    ],
+    "words": 167
+   },
+   {
+    "block": "原句7",
+    "no": 7,
+    "segments": [
+     {
+      "text": "I kiss him hard, sliding my tongue into his mouth, our teeth clashing. He groans and my body heats, a tingling feeling b",
+      "ok": true,
+      "pos": 5149
+     }
+    ],
+    "words": 188
+   },
+   {
+    "block": "原句8",
+    "no": 8,
+    "segments": [
+     {
+      "text": "Sterling grins, and I flop down on the bed, my tail getting trapped awkwardly beneath me. “Urgh, this is going to take s",
+      "ok": true,
+      "pos": 6087
+     }
+    ],
+    "words": 163
+   },
+   {
+    "block": "原句9",
+    "no": 9,
+    "segments": [
+     {
+      "text": "My stomach growls, and Sterling runs his hands down over my scales to my belly. “You need to eat.” “I could go for a sco",
+      "ok": true,
+      "pos": 6905
+     },
+     {
+      "text": "pleasing.” I snort at the word. “Only you would call a scone pleasing. I think that is the moment I fell in love with yo",
+      "ok": true,
+      "pos": 7236
+     }
+    ],
+    "words": 173
+   },
+   {
+    "block": "原句10",
+    "no": 10,
+    "segments": [
+     {
+      "text": "As he nears the stairs, a thought pops into my head. Something I’d wondered about when Eugene mentioned sending monsters",
+      "ok": true,
+      "pos": 7744
+     }
+    ],
+    "words": 166
+   },
+   {
+    "block": "原句11",
+    "no": 11,
+    "segments": [
+     {
+      "text": "“I’ve taken care of the bakery while you were out. The scones were passable, but Mrs L says my cake icing skills need wo",
+      "ok": true,
+      "pos": 8621
+     }
+    ],
+    "words": 392
+   },
+   {
+    "block": "原句12",
+    "no": 12,
+    "segments": [
+     {
+      "text": "Following Kiernan down the stairs, I assess my surroundings, noting how everything is so much clearer now, sounds height",
+      "ok": true,
+      "pos": 10611
+     }
+    ],
+    "words": 195
+   },
+   {
+    "block": "原句13",
+    "no": 13,
+    "segments": [
+     {
+      "text": "“Wait!” Kiernan yells and I turn my back to Sterling. There’s a blond man standing next to my friend. “This is Lucien.” ",
+      "ok": true,
+      "pos": 11669
+     }
+    ],
+    "words": 245
+   },
+   {
+    "block": "原句14",
+    "no": 14,
+    "segments": [
+     {
+      "text": "Sterling slides his hand into mine and then leads me past the barn and into the woods until we’re at a clearing close to",
+      "ok": true,
+      "pos": 12928
+     }
+    ],
+    "words": 244
+   },
+   {
+    "block": "原句15",
+    "no": 15,
+    "segments": [
+     {
+      "text": "I smile, my mouth full of food. “I guess not.” Reaching forward, I take another scone and place it on my knee. “What do ",
+      "ok": true,
+      "pos": 14202
+     }
+    ],
+    "words": 249
+   }
+  ],
+  "blocks": [
+   {
+    "block": "原句1",
+    "cjk": {
+     "中文理解": 214,
+     "关键词": 0,
+     "为什么这样写": 79,
+     "读者视角提示": 53
+    },
+    "cjk_ratio": {
+     "中文理解": 0.71,
+     "关键词": 0.0,
+     "为什么这样写": 0.76,
+     "读者视角提示": 0.6
+    }
+   },
+   {
+    "block": "原句2",
+    "cjk": {
+     "中文理解": 157,
+     "关键词": 0,
+     "为什么这样写": 79,
+     "读者视角提示": 46
+    },
+    "cjk_ratio": {
+     "中文理解": 0.79,
+     "关键词": 0.0,
+     "为什么这样写": 0.79,
+     "读者视角提示": 0.49
+    }
+   },
+   {
+    "block": "原句3",
+    "cjk": {
+     "中文理解": 283,
+     "关键词": 0,
+     "为什么这样写": 86,
+     "读者视角提示": 51
+    },
+    "cjk_ratio": {
+     "中文理解": 0.74,
+     "关键词": 0.0,
+     "为什么这样写": 0.71,
+     "读者视角提示": 0.45
+    }
+   },
+   {
+    "block": "原句4",
+    "cjk": {
+     "中文理解": 230,
+     "关键词": 0,
+     "为什么这样写": 76,
+     "读者视角提示": 51
+    },
+    "cjk_ratio": {
+     "中文理解": 0.8,
+     "关键词": 0.0,
+     "为什么这样写": 0.69,
+     "读者视角提示": 0.32
+    }
+   },
+   {
+    "block": "原句5",
+    "cjk": {
+     "中文理解": 199,
+     "关键词": 0,
+     "为什么这样写": 68,
+     "读者视角提示": 53
+    },
+    "cjk_ratio": {
+     "中文理解": 0.76,
+     "关键词": 0.0,
+     "为什么这样写": 0.72,
+     "读者视角提示": 0.36
+    }
+   },
+   {
+    "block": "原句6",
+    "cjk": {
+     "中文理解": 235,
+     "关键词": 0,
+     "为什么这样写": 72,
+     "读者视角提示": 43
+    },
+    "cjk_ratio": {
+     "中文理解": 0.82,
+     "关键词": 0.0,
+     "为什么这样写": 0.78,
+     "读者视角提示": 0.43
+    }
+   },
+   {
+    "block": "原句7",
+    "cjk": {
+     "中文理解": 245,
+     "关键词": 0,
+     "为什么这样写": 70,
+     "读者视角提示": 43
+    },
+    "cjk_ratio": {
+     "中文理解": 0.78,
+     "关键词": 0.0,
+     "为什么这样写": 0.71,
+     "读者视角提示": 0.51
+    }
+   },
+   {
+    "block": "原句8",
+    "cjk": {
+     "中文理解": 191,
+     "关键词": 0,
+     "为什么这样写": 75,
+     "读者视角提示": 53
+    },
+    "cjk_ratio": {
+     "中文理解": 0.69,
+     "关键词": 0.0,
+     "为什么这样写": 0.82,
+     "读者视角提示": 0.46
+    }
+   },
+   {
+    "block": "原句9",
+    "cjk": {
+     "中文理解": 202,
+     "关键词": 0,
+     "为什么这样写": 67,
+     "读者视角提示": 40
+    },
+    "cjk_ratio": {
+     "中文理解": 0.72,
+     "关键词": 0.0,
+     "为什么这样写": 0.86,
+     "读者视角提示": 0.44
+    }
+   },
+   {
+    "block": "原句10",
+    "cjk": {
+     "中文理解": 189,
+     "关键词": 0,
+     "为什么这样写": 67,
+     "读者视角提示": 44
+    },
+    "cjk_ratio": {
+     "中文理解": 0.7,
+     "关键词": 0.0,
+     "为什么这样写": 0.73,
+     "读者视角提示": 0.51
+    }
+   },
+   {
+    "block": "原句11",
+    "cjk": {
+     "中文理解": 482,
+     "关键词": 0,
+     "为什么这样写": 67,
+     "读者视角提示": 47
+    },
+    "cjk_ratio": {
+     "中文理解": 0.71,
+     "关键词": 0.0,
+     "为什么这样写": 0.72,
+     "读者视角提示": 0.45
+    }
+   },
+   {
+    "block": "原句12",
+    "cjk": {
+     "中文理解": 242,
+     "关键词": 0,
+     "为什么这样写": 65,
+     "读者视角提示": 41
+    },
+    "cjk_ratio": {
+     "中文理解": 0.73,
+     "关键词": 0.0,
+     "为什么这样写": 0.89,
+     "读者视角提示": 0.41
+    }
+   },
+   {
+    "block": "原句13",
+    "cjk": {
+     "中文理解": 329,
+     "关键词": 0,
+     "为什么这样写": 53,
+     "读者视角提示": 40
+    },
+    "cjk_ratio": {
+     "中文理解": 0.65,
+     "关键词": 0.0,
+     "为什么这样写": 0.75,
+     "读者视角提示": 0.44
+    }
+   },
+   {
+    "block": "原句14",
+    "cjk": {
+     "中文理解": 296,
+     "关键词": 0,
+     "为什么这样写": 70,
+     "读者视角提示": 27
+    },
+    "cjk_ratio": {
+     "中文理解": 0.73,
+     "关键词": 0.0,
+     "为什么这样写": 0.79,
+     "读者视角提示": 0.43
+    }
+   },
+   {
+    "block": "原句15",
+    "cjk": {
+     "中文理解": 325,
+     "关键词": 0,
+     "为什么这样写": 73,
+     "读者视角提示": 37
+    },
+    "cjk_ratio": {
+     "中文理解": 0.74,
+     "关键词": 0.0,
+     "为什么这样写": 0.79,
+     "读者视角提示": 0.4
+    }
+   }
+  ],
+  "form": {
+   "h1": "36. The Monster in the Mirror",
+   "h1_shape_ok": true,
+   "nav_count": 5,
+   "nav_count_ok": true,
+   "nav_counts": [
+    5
+   ],
+   "nav_missing": [],
+   "subitems_modal": [
+    "中文理解",
+    "关键词",
+    "为什么这样写",
+    "读者视角提示"
+   ],
+   "blocks": 15,
+   "block_median": 15,
+   "block_range": [
+    4,
+    15
+   ],
+   "profile": "novels",
+   "profile_subitems": [
+    "中文理解",
+    "关键词",
+    "为什么这样写",
+    "读者视角提示"
+   ],
+   "profile_optional": [
+    "句子结构"
+   ],
+   "baseline": "book"
+  },
+  "counts": {
+   "blocks": 15,
+   "quote_long": 15,
+   "segments": 17,
+   "segment_miss": 0,
+   "struct_bad": 0,
+   "empty_quote": 0,
+   "keyword_bad": 0,
+   "cjk_low": 0,
+   "template": 0,
+   "keyword_long": 0,
+   "hole": 0,
+   "block_count": 0,
+   "words": 3018,
+   "block_target": [
+    5,
+    9
+   ],
+   "block_hint": ""
+  },
+  "block_limit": {
+   "lo": 2,
+   "hi": 15,
+   "basis": "本书 36 章中位 15、最高 15（同类书按本书分布判）"
+  },
+  "issues": {
+   "struct": [],
+   "empty_quote": [],
+   "keyword": [],
+   "cjk": [],
+   "quote_long": [
+    {
+     "block": "原句1",
+     "words": 165
+    },
+    {
+     "block": "原句2",
+     "words": 108
+    },
+    {
+     "block": "原句3",
+     "words": 217
+    },
+    {
+     "block": "原句4",
+     "words": 179
+    },
+    {
+     "block": "原句5",
+     "words": 165
+    },
+    {
+     "block": "原句6",
+     "words": 167
+    },
+    {
+     "block": "原句7",
+     "words": 188
+    },
+    {
+     "block": "原句8",
+     "words": 163
+    },
+    {
+     "block": "原句9",
+     "words": 173
+    },
+    {
+     "block": "原句10",
+     "words": 166
+    },
+    {
+     "block": "原句11",
+     "words": 392
+    },
+    {
+     "block": "原句12",
+     "words": 195
+    },
+    {
+     "block": "原句13",
+     "words": 245
+    },
+    {
+     "block": "原句14",
+     "words": 244
+    },
+    {
+     "block": "原句15",
+     "words": 249
+    }
+   ],
+   "template": [],
+   "keyword_long": [],
+   "hole": [],
+   "block_count": []
+  }
+ },
+ "blocks": [
+  {
+   "n": 1,
+   "quote_len": 165,
+   "frags": [
+    {
+     "frag": "“What are you doing, my sweet human?” Sterling’s eyes glow green, his hand sliding into mine when he joins me at the edg",
+     "hit": true,
+     "span": [
+      20,
+      917
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 2,
+   "quote_len": 108,
+   "frags": [
+    {
+     "frag": "I look around again, the air around us growing hazy and glowing orange like the sun on a scorching summer’s day. “Sterli",
+     "hit": true,
+     "span": [
+      918,
+      1484
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 3,
+   "quote_len": 217,
+   "frags": [
+    {
+     "frag": "“Caspian.” Sterling’s big hand reaches out and cups my chin, tilting my head from side to side. “You’re okay.” He rests ",
+     "hit": true,
+     "span": [
+      1485,
+      2638
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 4,
+   "quote_len": 179,
+   "frags": [
+    {
+     "frag": "He won’t look at me, and that makes me uneasy. There’s no tension in my chest, our bond secure and settled, even so, I s",
+     "hit": true,
+     "span": [
+      2639,
+      3211
+     ]
+    },
+    {
+     "frag": "” My words trail off as I run my tongue over my teeth, the tip of it catching on a sharp edge. I wince at the bite of pa",
+     "hit": true,
+     "span": [
+      3214,
+      3556
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 5,
+   "quote_len": 165,
+   "frags": [
+    {
+     "frag": "“Close your eyes,” Sterling commands, and I instantly obey. “Now picture that you’re standing with your feet in the wate",
+     "hit": true,
+     "span": [
+      3557,
+      4394
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 6,
+   "quote_len": 167,
+   "frags": [
+    {
+     "frag": "There’s an old mirror resting against the wall. I rush over to it, my words catching when I see myself. I’m a monster. A",
+     "hit": true,
+     "span": [
+      4395,
+      5263
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 7,
+   "quote_len": 188,
+   "frags": [
+    {
+     "frag": "I kiss him hard, sliding my tongue into his mouth, our teeth clashing. He groans and my body heats, a tingling feeling b",
+     "hit": true,
+     "span": [
+      5264,
+      6215
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 8,
+   "quote_len": 163,
+   "frags": [
+    {
+     "frag": "Sterling grins, and I flop down on the bed, my tail getting trapped awkwardly beneath me. “Urgh, this is going to take s",
+     "hit": true,
+     "span": [
+      6216,
+      7054
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 9,
+   "quote_len": 173,
+   "frags": [
+    {
+     "frag": "My stomach growls, and Sterling runs his hands down over my scales to my belly. “You need to eat.” “I could go for a sco",
+     "hit": true,
+     "span": [
+      7055,
+      7390
+     ]
+    },
+    {
+     "frag": "pleasing.” I snort at the word. “Only you would call a scone pleasing. I think that is the moment I fell in love with yo",
+     "hit": true,
+     "span": [
+      7393,
+      7912
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 10,
+   "quote_len": 166,
+   "frags": [
+    {
+     "frag": "As he nears the stairs, a thought pops into my head. Something I’d wondered about when Eugene mentioned sending monsters",
+     "hit": true,
+     "span": [
+      7913,
+      8811
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 11,
+   "quote_len": 392,
+   "frags": [
+    {
+     "frag": "“I’ve taken care of the bakery while you were out. The scones were passable, but Mrs L says my cake icing skills need wo",
+     "hit": true,
+     "span": [
+      8812,
+      10865
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 12,
+   "quote_len": 195,
+   "frags": [
+    {
+     "frag": "Following Kiernan down the stairs, I assess my surroundings, noting how everything is so much clearer now, sounds height",
+     "hit": true,
+     "span": [
+      10866,
+      11945
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 13,
+   "quote_len": 245,
+   "frags": [
+    {
+     "frag": "“Wait!” Kiernan yells and I turn my back to Sterling. There’s a blond man standing next to my friend. “This is Lucien.” ",
+     "hit": true,
+     "span": [
+      11946,
+      13245
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 14,
+   "quote_len": 244,
+   "frags": [
+    {
+     "frag": "Sterling slides his hand into mine and then leads me past the barn and into the woods until we’re at a clearing close to",
+     "hit": true,
+     "span": [
+      13246,
+      14545
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 15,
+   "quote_len": 249,
+   "frags": [
+    {
+     "frag": "I smile, my mouth full of food. “I guess not.” Reaching forward, I take another scone and place it on my knee. “What do ",
+     "hit": true,
+     "span": [
+      14546,
+      15817
+     ]
+    }
+   ],
+   "hit_all": true
+  }
+ ],
+ "block_count": 15,
+ "verbatim_miss": [],
+ "form": {
+  "h1": "36. The Monster in the Mirror",
+  "nav_items": 65,
+  "subitem_counts": 60,
+  "cjk_min": 3,
+  "cjk_max": 486
+ }
+}

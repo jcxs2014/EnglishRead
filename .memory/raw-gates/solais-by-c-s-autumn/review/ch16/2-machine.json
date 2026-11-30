@@ -1,0 +1,769 @@
+{
+ "chapter": "ch16",
+ "md": "ch16 the bald man.md",
+ "text": "text/ch16_the bald man.txt",
+ "chapter_sh_rc": 0,
+ "chapter_sh_json": {
+  "chapter": 16,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/solais-by-c-s-autumn/ch16 the bald man.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/solais-by-c-s-autumn/text/ch16_the bald man.txt",
+  "verdict": "ok",
+  "quotes": [
+   {
+    "block": "原句1",
+    "no": 1,
+    "segments": [
+     {
+      "text": "“You flirted with him? You?” Kiernan asks, a hint of amusement in his voice. “Oh, fuck you, Kee.” He laughs and returns ",
+      "ok": true,
+      "pos": 16
+     },
+     {
+      "text": "before.”",
+      "ok": true,
+      "pos": 568
+     }
+    ],
+    "words": 105
+   },
+   {
+    "block": "原句2",
+    "no": 2,
+    "segments": [
+     {
+      "text": "“Then I cooked him breakfast. Which he didn’t eat.” “Oh God, please tell me you didn’t try poaching eggs again?” He chuc",
+      "ok": true,
+      "pos": 941
+     }
+    ],
+    "words": 54
+   },
+   {
+    "block": "原句3",
+    "no": 3,
+    "segments": [
+     {
+      "text": "I slept well last night. I had that same dream about running through the woods and waking up in my bed. The dream felt s",
+      "ok": true,
+      "pos": 1333
+     }
+    ],
+    "words": 58
+   },
+   {
+    "block": "原句4",
+    "no": 4,
+    "segments": [
+     {
+      "text": "And the encounter I had with a certain newcomer yesterday has only added to my good mood. Kiernan squeezes my shoulders ",
+      "ok": true,
+      "pos": 1628
+     }
+    ],
+    "words": 44
+   },
+   {
+    "block": "原句5",
+    "no": 5,
+    "segments": [
+     {
+      "text": "“Was there no milk with this morning’s deliveries?” I ask Kiernan as he hands a napkin to a mum with a baby on her hip. ",
+      "ok": true,
+      "pos": 2942
+     }
+    ],
+    "words": 49
+   },
+   {
+    "block": "原句6",
+    "no": 6,
+    "segments": [
+     {
+      "text": "The main bakery door opens, the blinds rattling against the glass as it does, a draft wafting in that makes the hairs on",
+      "ok": true,
+      "pos": 4180
+     }
+    ],
+    "words": 64
+   },
+   {
+    "block": "原句7",
+    "no": 7,
+    "segments": [
+     {
+      "text": "“Can I help you?” I swallow thickly, resting my hands in front of me on the counter. The man grins. “I think we can help",
+      "ok": true,
+      "pos": 4518
+     }
+    ],
+    "words": 71
+   },
+   {
+    "block": "原句8",
+    "no": 8,
+    "segments": [
+     {
+      "text": "“My boss is not happy. You’re making things very difficult for him.” He runs a hand along the glass shelf at the far end",
+      "ok": true,
+      "pos": 4876
+     }
+    ],
+    "words": 69
+   },
+   {
+    "block": "原句9",
+    "no": 9,
+    "segments": [
+     {
+      "text": "“I’ve been given a job to do and I never fail. But we can do this the easy, painless way, Caspian. Just name your price.",
+      "ok": true,
+      "pos": 5396
+     }
+    ],
+    "words": 50
+   },
+   {
+    "block": "原句10",
+    "no": 10,
+    "segments": [
+     {
+      "text": "“Wrong answer.” In the blink of an eye, his hand is on my throat, his grip tightening and a whimper falling from my lips",
+      "ok": true,
+      "pos": 5934
+     }
+    ],
+    "words": 41
+   },
+   {
+    "block": "原句11",
+    "no": 11,
+    "segments": [
+     {
+      "text": "Panic builds in my chest, threatening to overwhelm me, not just because his grip hurts, or because I’m struggling to cat",
+      "ok": true,
+      "pos": 6127
+     }
+    ],
+    "words": 64
+   },
+   {
+    "block": "原句12",
+    "no": 12,
+    "segments": [
+     {
+      "text": "Out of nowhere, there’s a loud growl, seconds before a calm, authoritative voice laced with warning says, “You shouldn’t",
+      "ok": true,
+      "pos": 6541
+     }
+    ],
+    "words": 137
+   },
+   {
+    "block": "原句13",
+    "no": 13,
+    "segments": [
+     {
+      "text": "Wordlessly and quicker than humanly possible, Sterling grabs the back of the other man’s neck and rips him off of me, dr",
+      "ok": true,
+      "pos": 7539
+     }
+    ],
+    "words": 47
+   },
+   {
+    "block": "原句14",
+    "no": 14,
+    "segments": [
+     {
+      "text": "“You didn’t need to do that earlier,” I say, sounding a little more stern than I intend. He raises a brow. “But thank yo",
+      "ok": true,
+      "pos": 13450
+     },
+     {
+      "text": "he wants me to sell his boss my land. The farm. The lighthouse, maybe. I’ve not asked specifics.” Sterling’s eyes widen.",
+      "ok": true,
+      "pos": 13907
+     }
+    ],
+    "words": 125
+   },
+   {
+    "block": "原句15",
+    "no": 15,
+    "segments": [
+     {
+      "text": "Sterling leans forward and settles one large hand on the table next to mine. He doesn’t touch me, just leaves his finger",
+      "ok": true,
+      "pos": 16441
+     }
+    ],
+    "words": 113
+   }
+  ],
+  "blocks": [
+   {
+    "block": "原句1",
+    "cjk": {
+     "中文理解": 105,
+     "关键词": 0,
+     "为什么这样写": 86,
+     "读者视角提示": 53
+    },
+    "cjk_ratio": {
+     "中文理解": 0.61,
+     "关键词": 0.0,
+     "为什么这样写": 0.62,
+     "读者视角提示": 0.65
+    }
+   },
+   {
+    "block": "原句2",
+    "cjk": {
+     "中文理解": 59,
+     "关键词": 0,
+     "为什么这样写": 87,
+     "读者视角提示": 34
+    },
+    "cjk_ratio": {
+     "中文理解": 0.61,
+     "关键词": 0.0,
+     "为什么这样写": 0.72,
+     "读者视角提示": 0.38
+    }
+   },
+   {
+    "block": "原句3",
+    "cjk": {
+     "中文理解": 54,
+     "关键词": 0,
+     "为什么这样写": 88,
+     "读者视角提示": 57
+    },
+    "cjk_ratio": {
+     "中文理解": 0.77,
+     "关键词": 0.0,
+     "为什么这样写": 0.75,
+     "读者视角提示": 0.58
+    }
+   },
+   {
+    "block": "原句4",
+    "cjk": {
+     "中文理解": 58,
+     "关键词": 0,
+     "为什么这样写": 62,
+     "读者视角提示": 35
+    },
+    "cjk_ratio": {
+     "中文理解": 0.59,
+     "关键词": 0.0,
+     "为什么这样写": 0.61,
+     "读者视角提示": 0.55
+    }
+   },
+   {
+    "block": "原句5",
+    "cjk": {
+     "中文理解": 60,
+     "关键词": 0,
+     "为什么这样写": 78,
+     "读者视角提示": 42
+    },
+    "cjk_ratio": {
+     "中文理解": 0.67,
+     "关键词": 0.0,
+     "为什么这样写": 0.71,
+     "读者视角提示": 0.58
+    }
+   },
+   {
+    "block": "原句6",
+    "cjk": {
+     "中文理解": 76,
+     "关键词": 0,
+     "为什么这样写": 75,
+     "读者视角提示": 36
+    },
+    "cjk_ratio": {
+     "中文理解": 0.8,
+     "关键词": 0.0,
+     "为什么这样写": 0.71,
+     "读者视角提示": 0.43
+    }
+   },
+   {
+    "block": "原句7",
+    "cjk": {
+     "中文理解": 91,
+     "关键词": 0,
+     "为什么这样写": 88,
+     "读者视角提示": 36
+    },
+    "cjk_ratio": {
+     "中文理解": 0.74,
+     "关键词": 0.0,
+     "为什么这样写": 0.81,
+     "读者视角提示": 0.39
+    }
+   },
+   {
+    "block": "原句8",
+    "cjk": {
+     "中文理解": 89,
+     "关键词": 0,
+     "为什么这样写": 85,
+     "读者视角提示": 34
+    },
+    "cjk_ratio": {
+     "中文理解": 0.74,
+     "关键词": 0.0,
+     "为什么这样写": 0.8,
+     "读者视角提示": 0.39
+    }
+   },
+   {
+    "block": "原句9",
+    "cjk": {
+     "中文理解": 67,
+     "关键词": 0,
+     "为什么这样写": 77,
+     "读者视角提示": 54
+    },
+    "cjk_ratio": {
+     "中文理解": 0.82,
+     "关键词": 0.0,
+     "为什么这样写": 0.78,
+     "读者视角提示": 0.66
+    }
+   },
+   {
+    "block": "原句10",
+    "cjk": {
+     "中文理解": 58,
+     "关键词": 0,
+     "为什么这样写": 76,
+     "读者视角提示": 37
+    },
+    "cjk_ratio": {
+     "中文理解": 0.63,
+     "关键词": 0.0,
+     "为什么这样写": 0.78,
+     "读者视角提示": 0.49
+    }
+   },
+   {
+    "block": "原句11",
+    "cjk": {
+     "中文理解": 69,
+     "关键词": 0,
+     "为什么这样写": 86,
+     "读者视角提示": 51
+    },
+    "cjk_ratio": {
+     "中文理解": 0.78,
+     "关键词": 0.0,
+     "为什么这样写": 0.85,
+     "读者视角提示": 0.49
+    }
+   },
+   {
+    "block": "原句12",
+    "cjk": {
+     "中文理解": 140,
+     "关键词": 0,
+     "为什么这样写": 110,
+     "读者视角提示": 50
+    },
+    "cjk_ratio": {
+     "中文理解": 0.66,
+     "关键词": 0.0,
+     "为什么这样写": 0.79,
+     "读者视角提示": 0.49
+    }
+   },
+   {
+    "block": "原句13",
+    "cjk": {
+     "中文理解": 61,
+     "关键词": 0,
+     "为什么这样写": 78,
+     "读者视角提示": 41
+    },
+    "cjk_ratio": {
+     "中文理解": 0.71,
+     "关键词": 0.0,
+     "为什么这样写": 0.74,
+     "读者视角提示": 0.51
+    }
+   },
+   {
+    "block": "原句14",
+    "cjk": {
+     "中文理解": 139,
+     "关键词": 0,
+     "为什么这样写": 92,
+     "读者视角提示": 56
+    },
+    "cjk_ratio": {
+     "中文理解": 0.62,
+     "关键词": 0.0,
+     "为什么这样写": 0.69,
+     "读者视角提示": 0.52
+    }
+   },
+   {
+    "block": "原句15",
+    "cjk": {
+     "中文理解": 139,
+     "关键词": 0,
+     "为什么这样写": 106,
+     "读者视角提示": 60
+    },
+    "cjk_ratio": {
+     "中文理解": 0.66,
+     "关键词": 0.0,
+     "为什么这样写": 0.67,
+     "读者视角提示": 0.49
+    }
+   }
+  ],
+  "form": {
+   "h1": "16. The Bald Man",
+   "h1_shape_ok": true,
+   "nav_count": 5,
+   "nav_count_ok": true,
+   "nav_counts": [
+    5
+   ],
+   "nav_missing": [],
+   "subitems_modal": [
+    "中文理解",
+    "关键词",
+    "为什么这样写",
+    "读者视角提示"
+   ],
+   "blocks": 15,
+   "block_median": 15,
+   "block_range": [
+    4,
+    15
+   ],
+   "profile": "novels",
+   "profile_subitems": [
+    "中文理解",
+    "关键词",
+    "为什么这样写",
+    "读者视角提示"
+   ],
+   "profile_optional": [
+    "句子结构"
+   ],
+   "baseline": "book"
+  },
+  "counts": {
+   "blocks": 15,
+   "quote_long": 4,
+   "segments": 17,
+   "segment_miss": 0,
+   "struct_bad": 0,
+   "empty_quote": 0,
+   "keyword_bad": 0,
+   "cjk_low": 0,
+   "template": 0,
+   "keyword_long": 0,
+   "hole": 0,
+   "block_count": 0,
+   "words": 3523,
+   "block_target": [
+    6,
+    11
+   ],
+   "block_hint": ""
+  },
+  "block_limit": {
+   "lo": 2,
+   "hi": 15,
+   "basis": "本书 36 章中位 15、最高 15（同类书按本书分布判）"
+  },
+  "issues": {
+   "struct": [],
+   "empty_quote": [],
+   "keyword": [],
+   "cjk": [],
+   "quote_long": [
+    {
+     "block": "原句1",
+     "words": 105
+    },
+    {
+     "block": "原句12",
+     "words": 137
+    },
+    {
+     "block": "原句14",
+     "words": 125
+    },
+    {
+     "block": "原句15",
+     "words": 113
+    }
+   ],
+   "template": [],
+   "keyword_long": [],
+   "hole": [],
+   "block_count": []
+  }
+ },
+ "blocks": [
+  {
+   "n": 1,
+   "quote_len": 105,
+   "frags": [
+    {
+     "frag": "“You flirted with him? You?” Kiernan asks, a hint of amusement in his voice. “Oh, fuck you, Kee.” He laughs and returns ",
+     "hit": true,
+     "span": [
+      16,
+      583
+     ]
+    },
+    {
+     "frag": "before.”",
+     "hit": true,
+     "span": [
+      586,
+      594
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 2,
+   "quote_len": 54,
+   "frags": [
+    {
+     "frag": "“Then I cooked him breakfast. Which he didn’t eat.” “Oh God, please tell me you didn’t try poaching eggs again?” He chuc",
+     "hit": true,
+     "span": [
+      964,
+      1259
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 3,
+   "quote_len": 58,
+   "frags": [
+    {
+     "frag": "I slept well last night. I had that same dream about running through the woods and waking up in my bed. The dream felt s",
+     "hit": true,
+     "span": [
+      1366,
+      1661
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 4,
+   "quote_len": 44,
+   "frags": [
+    {
+     "frag": "And the encounter I had with a certain newcomer yesterday has only added to my good mood. Kiernan squeezes my shoulders ",
+     "hit": true,
+     "span": [
+      1662,
+      1901
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 5,
+   "quote_len": 49,
+   "frags": [
+    {
+     "frag": "“Was there no milk with this morning’s deliveries?” I ask Kiernan as he hands a napkin to a mum with a baby on her hip. ",
+     "hit": true,
+     "span": [
+      2999,
+      3255
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 6,
+   "quote_len": 64,
+   "frags": [
+    {
+     "frag": "The main bakery door opens, the blinds rattling against the glass as it does, a draft wafting in that makes the hairs on",
+     "hit": true,
+     "span": [
+      4267,
+      4605
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 7,
+   "quote_len": 71,
+   "frags": [
+    {
+     "frag": "“Can I help you?” I swallow thickly, resting my hands in front of me on the counter. The man grins. “I think we can help",
+     "hit": true,
+     "span": [
+      4606,
+      4972
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 8,
+   "quote_len": 69,
+   "frags": [
+    {
+     "frag": "“My boss is not happy. You’re making things very difficult for him.” He runs a hand along the glass shelf at the far end",
+     "hit": true,
+     "span": [
+      4973,
+      5327
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 9,
+   "quote_len": 50,
+   "frags": [
+    {
+     "frag": "“I’ve been given a job to do and I never fail. But we can do this the easy, painless way, Caspian. Just name your price.",
+     "hit": true,
+     "span": [
+      5507,
+      5762
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 10,
+   "quote_len": 41,
+   "frags": [
+    {
+     "frag": "“Wrong answer.” In the blink of an eye, his hand is on my throat, his grip tightening and a whimper falling from my lips",
+     "hit": true,
+     "span": [
+      6054,
+      6249
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 11,
+   "quote_len": 64,
+   "frags": [
+    {
+     "frag": "Panic builds in my chest, threatening to overwhelm me, not just because his grip hurts, or because I’m struggling to cat",
+     "hit": true,
+     "span": [
+      6250,
+      6577
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 12,
+   "quote_len": 137,
+   "frags": [
+    {
+     "frag": "Out of nowhere, there’s a loud growl, seconds before a calm, authoritative voice laced with warning says, “You shouldn’t",
+     "hit": true,
+     "span": [
+      6668,
+      7428
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 13,
+   "quote_len": 47,
+   "frags": [
+    {
+     "frag": "Wordlessly and quicker than humanly possible, Sterling grabs the back of the other man’s neck and rips him off of me, dr",
+     "hit": true,
+     "span": [
+      7692,
+      7951
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 14,
+   "quote_len": 125,
+   "frags": [
+    {
+     "frag": "“You didn’t need to do that earlier,” I say, sounding a little more stern than I intend. He raises a brow. “But thank yo",
+     "hit": true,
+     "span": [
+      13768,
+      14237
+     ]
+    },
+    {
+     "frag": "he wants me to sell his boss my land. The farm. The lighthouse, maybe. I’ve not asked specifics.” Sterling’s eyes widen.",
+     "hit": true,
+     "span": [
+      14240,
+      14409
+     ]
+    }
+   ],
+   "hit_all": true
+  },
+  {
+   "n": 15,
+   "quote_len": 113,
+   "frags": [
+    {
+     "frag": "Sterling leans forward and settles one large hand on the table next to mine. He doesn’t touch me, just leaves his finger",
+     "hit": true,
+     "span": [
+      16839,
+      17410
+     ]
+    }
+   ],
+   "hit_all": true
+  }
+ ],
+ "block_count": 15,
+ "verbatim_miss": [],
+ "form": {
+  "h1": "16. The Bald Man",
+  "nav_items": 65,
+  "subitem_counts": 60,
+  "cjk_min": 3,
+  "cjk_max": 144
+ }
+}
