@@ -1,0 +1,29 @@
+=== 素读清单：solais-by-c-s-autumn ch21（text 6450 字符）===
+  ✅ [    26:    92] 开篇：Sterling 感知到 Caspian 的情欲强烈，强压自身反应、全神贯注于他  ←「My human is trembling, his a…」
+  ✅ [   620:   691] Sterling 自陈对 Caspian 的痴迷太深，无法真正离开  ←「My infatuation with Caspian …」
+  ✅ [   810:   827] Caspian 选定「选项二」  ←「I want option two…」
+  ✅ [   970:   983] Sterling 以命令的口吻让 Caspian 再说一次  ←「Tell me again…」
+  ✅ [  1459:  1509] Sterling 自述须克制住牙齿、利爪与结，才能维持控制  ←「If I keep my teeth and my cl…」
+  ✅ [  3241:  3288] Sterling 愿给予 Caspian 一切，只要他开口  ←「Because I will give him anyt…」
+  ✅ [  3385:  3396] Caspian 以「Sir」相称请求，Sterling 意外且格外喜欢这个称呼  ←「Please, Sir…」
+  ✅ [  6406:  6449] 结尾：Sterling 决心从此永不离开 Caspian  ←「I’ll never leave him now. No…」
+
+已写入 .memory/raw-gates/solais-by-c-s-autumn/production/ch21-suread.json
+"Because I will give him anything and everything",
+   "start": 3241,
+   "end": 3288
+  },
+  {
+   "fact": "Caspian 以「Sir」相称请求，Sterling 意外且格外喜欢这个称呼",
+   "anchor": "Please, Sir",
+   "start": 3385,
+   "end": 3396
+  },
+  {
+   "fact": "结尾：Sterling 决心从此永不离开 Caspian",
+   "anchor": "I’ll never leave him now. Not for anything.",
+   "start": 6406,
+   "end": 6449
+  }
+ ]
+}
