@@ -25,14 +25,14 @@ modified: "2026-11-30"
 > **原句 2:** "“Or I can leave,” I offer. I hate that I scared him in the woods earlier, hate that I turned his delicious sweet fear into something sharp and bitter. I want to make him happy now, make him forget all about the farm, and the shadows and every other thing playing on his mind."
 
 - **中文理解**：「或者，我可以走，」Sterling 主动提出。他恨自己在林中早前吓到了 Caspian，恨自己把他那甜美可爱的恐惧，变成了某种尖锐而苦涩的东西。他现在想让 Caspian 快乐，让他忘掉农场、忘掉那些阴影，以及所有压在他心上的其他事。
-- **关键词**：Or I can leave / turned his sweet fear / something sharp and bitter / make him forget
+- **关键词**：Or I can leave / turned his delicious sweet fear / something sharp and bitter / make him forget
 - **为什么这样写**：以「主动提出离开」写 Sterling 的体贴与退让——他把选择权先交出去，又以「恨自己吓到他」的自咎，把林中嚎叫一事的内疚摆上台面；而「让他快乐、让他忘掉」的自白，写他的目标是治愈而非占有，人物的温柔在自咎与期许里显形。
 - **读者视角提示**：注意「his delicious sweet fear」——Sterling 向来享受 Caspian 夹杂情欲的好奇式恐惧，但此刻他「恨」自己把那种甜的恐惧变成了苦涩。这个转变写他在意的是 Caspian 的感受，而非自己的本能，情感重心的转移清晰可见。
 
 > **原句 3:** "If he’ll let me. If not, I’ll have to be content to watch him from the darkness. My infatuation with Caspian runs too deep for me to actually walk away."
 
 - **中文理解**：如果他肯让 Sterling 留下。若不肯，他只能满足于从暗处远远守望。他对 Caspian 的痴迷太深，深到无法真正转身离开。
-- **关键词**：If he’ll let me / from the darkness / infatuation runs too deep / walk away
+- **关键词**：If he’ll let me / from the darkness / infatuation with Caspian runs too deep / walk away
 - **为什么这样写**：以「如果他肯——若不肯——只能暗处守望」的退阶，写 Sterling 把决定权完全交给 Caspian，自己的底线是「不离开、只换方式守望」；而「痴迷太深、无法真正离开」的直陈，把这份感情的重量与不可逆性点明，为结尾的暗誓埋下伏笔。
 - **读者视角提示**：注意「watch him from the darkness」——暗处守望是 Sterling 作为兽形守护者的常态，也是他无法完全以人形融入 Caspian 生活的隐痛。这句话写出他甘愿退到暗处，只要还能守着他。
 

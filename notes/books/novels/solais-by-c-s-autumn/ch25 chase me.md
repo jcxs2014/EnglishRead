@@ -18,7 +18,7 @@ modified: "2026-11-30"
 > **原句 1:** "I kick the door closed behind us, my lips pressing to Caspian’s as he walks backwards further into his house, his hands gripping my shirt. The drive back from the beach was torture – his arousal filling the car and my nostrils, the cheeky grin he wore every time he dropped a hand to my thigh, sliding it higher and higher before returning it to the steering wheel."
 
 - **中文理解**：我在身后踢上门，唇压上 Caspian 的，他一路倒退着往屋里走，双手抓着我的衬衫。从海滩回程是煎熬——他的情欲弥漫车厢与我的鼻腔，他每次把手探到我大腿上、越滑越高、再回到方向盘上时，都挂着那抹俏皮的笑。
-- **关键词**：lips pressing to Caspian’s / walk backwards further into his house / torture / his arousal filling the car and my nostrils
+- **关键词**：lips pressing to Caspian’s / walks backwards further into his house / torture / his arousal filling the car and my nostrils
 - **为什么这样写**：以「踢门、倒退入屋、唇贴着唇」的一连串动作，写两人进门即亲的急切；「回程是煎熬」的自陈，把 Caspian 的挑逗与 Sterling 的克制并置，人物的占有欲在「煎熬」一词里显形，为后文的捕猎追逐蓄势。
 - **读者视角提示**：注意「torture」——Sterling 把回程称为煎熬。他既渴望 Caspian，又必须克制，这份矛盾写他的占有欲不是粗暴的，而是带着忍耐的深情，人物的分寸在「煎熬」里显形。
 

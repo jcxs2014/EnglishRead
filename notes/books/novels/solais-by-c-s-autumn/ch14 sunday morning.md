@@ -116,7 +116,7 @@ modified: "2026-11-29"
 > **原句 15:** "I’ve never been great with people in general, but something about this feels different and today is a good day, so I say fuck it and step out of the door. “Absolutely not,” I lie. “I hate that idea.” I turn my back on Sterling and wave a hand over my shoulder. “But fine. Follow me if you want. And I’ll let you make me breakfast.”"
 
 - **中文理解**：Caspian 向来不擅长与人相处，但这件事感觉不同，而且今天是好日子——他索性豁出去了，迈步走出门去。嘴上却说：「绝对不行，我讨厌这主意。」他背对 Sterling，手在肩后挥了挥：「不过也行。想跟就跟着。我让你给我做早餐。」
-- **关键词**：never been great with people / feels different / say fuck it / Absolutely not, I lie
+- **关键词**：never been great with people / feels different / say fuck it / Absolutely not
 - **为什么这样写**：用「嘴上拒绝＋身体放行」的对照，收束全章——「绝对不行」与「我讨厌」是明面上的拒绝，「不过也行」与「做早餐」是实质的邀请，而「I lie」的自白，让他自己拆穿了自己。口是心非的收尾，把全章「表面拒绝、实际接纳」的弧线推到顶点。
 - **读者视角提示**：注意「I lie」的自白——他清楚自己说的是反话。这份自觉的口是心非，比任何直白的接纳都动人：他不再防御，只是习惯了用拒绝来表达接纳。
 

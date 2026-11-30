@@ -67,7 +67,7 @@ modified: "2026-11-30"
 > **原句 8:** "The words that pass his lips uncoil something fierce inside of me. With one hand and a growl that starts at the base of my stomach and vibrates through my entire chest, I grab him by the throat, claws breaking skin, then throw him over the edge of the cliff."
 
 - **中文理解**：从他唇间落下的那些话，在 Sterling 体内松开了某种凶厉之物。他单手扣住他的喉咙，一声从胃底升起、震得整个胸腔共鸣的低吼里，爪尖破开皮肉，随即把他抛下了悬崖的边缘。
-- **关键词**：uncoil something fierce / growl at the base of my stomach / claws breaking skin / throw him over the edge of the cliff
+- **关键词**：uncoil something fierce / growl that starts at the base of my stomach / claws breaking skin / throw him over the edge of the cliff
 - **为什么这样写**：以「uncoil」（松开、舒展）这一极富身体感的动词，把积压的愤怒写成一个被紧攥的卷曲之物终于释放，力量感从内部向外炸开；低吼从胃底升到胸腔的描写，让兽性的爆发有了可闻的层次，最后以「破皮—抛崖」两个动作收束，干脆、暴烈、不拖泥带水。
 - **读者视角提示**：注意「uncoil」——这个词暗示愤怒此前一直被 Sterling 强压在体内，是卷曲紧攥的状态；逼供的供词是触发释放的开关。兽形的 Sterling 与人类外表的 Sterling 在此合而为一：这声低吼，是他无论以何种形态都压不住的本性。
 

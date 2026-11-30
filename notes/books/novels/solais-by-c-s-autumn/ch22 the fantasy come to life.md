@@ -41,7 +41,7 @@ modified: "2026-11-30"
 - **中文理解**：「再留一会儿。」Sterling 吻上 Caspian 的颈，随即往下，能及之处一寸寸地咬与吻——越过锁骨、到胸口顶端、再到腋下柔软的皮肤。他用细碎刺痛的轻咬撒满 Caspian，让他的脉搏狂跳、呼吸断续。
 - **关键词**：Stay a little longer / biting and kissing / collarbone / stinging nips / pulse racing
 - **为什么这样写**：以「留久—寸寸咬吻—细碎轻咬」的动作链，写 Sterling 的贪恋与主导，而「脉搏狂跳、呼吸断续」的生理反应，写 Caspian 在挑逗下的投入；没有一句直白的描写，仅凭动作与体感，就把两人的亲密推进写得既克制又浓烈。
-- **读者视角提示**：注意「litter me with little stinging nips」——「撒满」这个动词写 Sterling 的亲近是密集而细致的，不是粗暴的占有。这份「细致」写他把 Caspian 当作需要珍重的对象，而非单纯的欲望目标。
+- **读者视角提示**：注意「litters me with little stinging nips」——「撒满」这个动词写 Sterling 的亲近是密集而细致的，不是粗暴的占有。这份「细致」写他把 Caspian 当作需要珍重的对象，而非单纯的欲望目标。
 
 > **原句 5:** "“I…have to… get…up.” Sterling shifts his lower body and I suck in a breath. His eyes darken and he pushes himself up on one elbow so that he’s looking down at me. Then he rotates his hips again and my eyelids flutter closed for the briefest moment. Leaning in, Sterling rests his lips against the shell of my ear. “Do you want more, sweet Caspian?” Say no, Cas. You need to feed the animals and open the bakery and… “Yes. Please. More.”"
 
@@ -102,7 +102,7 @@ modified: "2026-11-30"
 > **原句 13:** "He doesn’t say anything about my suggestion, but I don’t press him on it. Instead, I pat Bagel on the head, then walk over to where Sterling is piling up the broken fencing. “Leave it. I will sort it later today.” I press onto my tiptoes and kiss his cheek. “I have to go now.” He stops what he’s doing, and when he looks at me, his features are hard. Almost dangerous. But they soften when our eyes meet. “I should come with you.” I shake my head. “I’m fine. And you -” I poke his firm chest, “are a distraction. And besides, don’t you have work of your own to do?” He nods. “I guess I do.” Sterling leans down and kisses me. Sweet and chaste and so natural it feels like we have been doing it for years. “Meet me here later?” I ask once I’ve finally broken our kiss. “I’ll be here.” I kiss him a few more times before I drag myself to my car."
 
 - **中文理解**：Sterling 没有对 Caspian 的推测置评，Caspian 也不追问。他拍了拍 Bagel 的头，走到 Sterling 堆放断栏的地方。「别管了。我今天晚些会处理。」他踮脚吻了吻 Sterling 的脸颊。「我得走了。」Sterling 停下手中的活，看向他时，神情硬朗、近乎危险，但在两人目光相遇时又软了下来。「我该跟你去。」Caspian 摇头。「我没事。而你——」他戳了戳 Sterling 结实的胸口，「是个分心。再说，你不是自己也有活要干？」Sterling 点头。「大概是吧。」他俯身吻了 Caspian，甜蜜、克制，自然得像已这样做了多年。「稍后在这里见？」Caspian 终于断了这个吻后问。「我会在。」Caspian 又吻了他几次，才拖着脚步走向自己的车。
-- **关键词**：Leave it / features are hard, almost dangerous / are a distraction / Sweet and chaste / Meet me here later / I’ll be here
+- **关键词**：Leave it / features are hard / are a distraction / Sweet and chaste / Meet me here later / I’ll be here
 - **为什么这样写**：以「不追问—拍狗—留待处理—吻别—Sterling 想陪同被婉拒—克制的吻—约定再见」的分别场景，写两人从亲密转向日常的过渡；「神情硬朗近乎危险却因目光相遇而软下」的细节，写 Sterling 的兽性与柔情的并存，而「甜蜜克制、自然如多年」的吻，把亲密沉淀为日常的默契，分别的温暖与约定的笃定并存。
 - **读者视角提示**：注意「are a distraction」——Caspian 称 Sterling 是「分心」而婉拒他陪同。这句既写他对 Sterling 的在意（靠近会分心），也写他需要独自面对面包店的日常与悬疑，为后文他独自在面包店遭遇影子做铺垫。
 

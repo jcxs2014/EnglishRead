@@ -88,7 +88,7 @@ modified: "2026-11-30"
 > **原句 11:** "“Sorry to bother you, but Mrs L is here, and she was wondering if you had anything she could take to book club tonight?” Kiernan nods in Sterling’s direction. “Nice to see you again.” Sterling smiles and I note there’s a subtle pink flush on his sun-warmed cheeks. “Ah, yes. I have a pistachio, rose and vanilla cake coming out of the oven in ten minutes. I’ll need to cool and ice it first. She can collect it in an hour if she would like.” “Perfect. I’ll tell her.” Kiernan bows like he’s talking to royalty and then says, “Now please continue whatever deliciousness I walked in on.”"
 
 - **中文理解**：「抱歉打扰，但 L 太太来了，她想知道你有没有什么能带去今晚书友会的？」Kiernan 朝 Sterling 的方向一点。「又见到你了。」Sterling 微笑，我注意到他被阳光晒暖的脸颊上有一抹淡淡的绯红。「啊，有的。我有一炉开心果玫瑰香草蛋糕，十分钟后出炉，得先冷却、抹糖霜。她若愿意，一小时后来取就行。」「好极了。我去告诉她。」Kiernan 像对王室般一躬身，然后说，「请继续我刚才撞见的那点美味。」
-- **关键词**：book club / pistachio, rose and vanilla cake / subtle pink flush / bows like royalty / deliciousness
+- **关键词**：book club / pistachio, rose and vanilla cake / subtle pink flush / bows like he’s talking to royalty / deliciousness
 - **为什么这样写**：以 Kiernan 的订单打断、Sterling 的得体应答、Kiernan 的打趣收场，写三人在工作场合的日常互动；Sterling 脸颊的绯红写他被打断后的羞赧，Kiernan「请继续美味」的打趣把调情的余波轻轻托起，日常与亲密在订单的插曲里自然交织。
 - **读者视角提示**：注意「subtle pink flush on his sun-warmed cheeks」——Sterling 的绯红写他被 Caspian 的调情搅动、又被 Kiernan 撞见后的羞赧。这个细节写他在人形下的人情味，与他的兽性形成对照，人物的柔软在绯红里显形。
 

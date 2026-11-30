@@ -53,7 +53,7 @@ modified: "2026-11-30"
 > **原句 6:** "The main bakery door opens, the blinds rattling against the glass as it does, a draft wafting in that makes the hairs on the back of my neck stand up. I spin around and come face to face with a man I’ve only seen once before. Bald, with broad shoulders and thick arms. He walks slowly towards the counter, peering around the empty bakery."
 
 - **中文理解**：面包店正门被推开，百叶窗在玻璃上咔哒作响，一阵风灌进来，让 Caspian 颈后的汗毛竖起。他猛地转身，正对上一个只在葬礼上见过一次的男人——光头、宽肩、粗臂，他缓缓走向柜台，打量着空荡的店面。
-- **关键词**：blinds rattling / hairs stand up / only seen once before / walks slowly
+- **关键词**：blinds rattling / hairs on the back of my neck stand up / only seen once before / walks slowly
 - **为什么这样写**：用环境异动（百叶窗响、风、汗毛竖起）写威胁的入场——Caspian 的身体先于视线察觉异常。而「只在葬礼上见过一次」点明此人的身份（Eugene 的同伴），「缓缓行走、打量」写他的从容与压迫感，为接下来的威逼蓄势。
 - **读者视角提示**：注意「hairs on the back of my neck stand up」——与 ch11 的被注视感同构，Caspian 的直觉警报在威胁出现时精准响起，他的恐惧通道一直是对的。
 
@@ -102,7 +102,7 @@ modified: "2026-11-30"
 > **原句 13:** "Wordlessly and quicker than humanly possible, Sterling grabs the back of the other man’s neck and rips him off of me, dragging him to the door. “No need, I’ll take care of this.” He whispers something in the man’s ear before pushing him out onto the pavement."
 
 - **中文理解**：Sterling 无声地、以非人的速度抓住男人的后颈，把他从 Caspian 身上拽开、拖到门口。「不用了，这事我来处理。」他在男人耳边低语了句什么，随即把他推到门外的人行道上。
-- **关键词**：quicker than humanly possible / grabs the back of the neck / rips him off of me / whispers something
+- **关键词**：quicker than humanly possible / grabs the back of the other man’s neck / rips him off of me / whispers something
 - **为什么这样写**：用「非人速度」写 Sterling 的兽性在行动里的暴露——救人时他不再掩饰超常，动作干净利落。而「在耳边低语」的细节留白：没人知道他说了什么，这份未知让威胁者被驱离的同时蒙上阴影，也维护了 Sterling 的神秘感。
 - **读者视角提示**：注意「He whispers something in the man’s ear」——这句不解释内容，是作者的留白。读者会好奇那耳语是威胁还是警告，悬念在解围之后依然悬着。
 
