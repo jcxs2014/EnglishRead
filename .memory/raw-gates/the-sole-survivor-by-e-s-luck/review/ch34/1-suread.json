@@ -1,0 +1,61 @@
+{
+  "chapter": "ch34",
+  "facts": [
+    {
+      "id": "F1",
+      "anchor": "I stood on the beach that John had brought me to for our honeymoon, looking out over crystalline waters.",
+      "start": 80,
+      "end": 184,
+      "fact": "Claire在丈夫John带她度蜜月的海滩上，于太阳接近落山时眺望平静的湖水。"
+    },
+    {
+      "id": "F2",
+      "anchor": "Although I hadn’t seen my father in fifteen years, I would’ve recognized him anywhere.",
+      "start": 746,
+      "end": 832,
+      "fact": "Claire十五年未见的父亲穿军官服现身海滩；Claire认出他，并直白指出他已经去世。"
+    },
+    {
+      "id": "F3",
+      "anchor": "“And I told them,” I said, a lump forming in my throat. “They knew what happened to you, in the end. I did what you would’ve wanted.”",
+      "start": 1499,
+      "end": 1632,
+      "fact": "在十五年后的重逢中，Claire告诉父亲自己已把他与Omega众人的真相告知他人，父亲随后含泪称她勇敢、杰出并为她骄傲。"
+    },
+    {
+      "id": "F4",
+      "anchor": "You knew what she was like, and you still went ahead with your plan and fell on your sword and left us.",
+      "start": 2327,
+      "end": 2430,
+      "fact": "Claire指责父亲为坚持揭发Omega而牺牲自己，把女儿Claire、Holly和她们留在母亲身边，并强调自己需要父亲。"
+    },
+    {
+      "id": "F5",
+      "anchor": "I do have one regret: that I never watched you grow into the wonderful woman you’ve become.",
+      "start": 3458,
+      "end": 3549,
+      "fact": "父亲向Claire承认，他唯一遗憾的是十五年间缺席，未能看着她成长为如今的女性；Claire随后靠在他肩上痛哭。"
+    },
+    {
+      "id": "F6",
+      "anchor": "“My love for you has never waned, Claire-bear,” he murmured, and he bent to brush his lips against my cheek.",
+      "start": 5149,
+      "end": 5257,
+      "fact": "临别时，父亲亲吻Claire的脸颊，称自己对她的爱十五年来从未减弱，并嘱咐她勇敢。"
+    },
+    {
+      "id": "F7",
+      "anchor": "“Please stay with me, sweetheart,” he said, and my heart ached when he broke down into sobs.",
+      "start": 6292,
+      "end": 6384,
+      "fact": "Claire在病床醒来后，丈夫John在床边哭求她不要离开，说自己不能没有她。"
+    },
+    {
+      "id": "F8",
+      "anchor": "“Drink. I’ll be back in a half hour, and it better be empty by then.”",
+      "start": 8762,
+      "end": 8831,
+      "fact": "Kimmy检查Claire的生命体征后劝John休息，并把酒壶交给他，要求他半小时内喝完；John拒绝离开Claire。"
+    }
+  ]
+}
