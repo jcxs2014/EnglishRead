@@ -1,0 +1,61 @@
+{
+  "chapter": "ch35",
+  "facts": [
+    {
+      "id": "F1",
+      "anchor": "Morning sun illuminated the cabin when I finally opened my eyes.",
+      "start": 36,
+      "end": 100,
+      "fact": "Claire当天早晨醒来，发现丈夫John在床旁的椅子中熟睡，右手仍被他的双手松松握着。"
+    },
+    {
+      "id": "F2",
+      "anchor": "Other than the night before, I remembered only bits and pieces of the last few days.",
+      "start": 846,
+      "end": 930,
+      "fact": "Claire回忆过去几天：他们再次找到Asha并来到她住处，Leo为自己动了手术，John则在一旁照看。"
+    },
+    {
+      "id": "F3",
+      "anchor": "“Your fever’s broken,” he said in wonder. “Thank Christ.”",
+      "start": 1892,
+      "end": 1949,
+      "fact": "John检查Claire的额头后宣布她已退烧，并亲吻她；Claire虽然肋侧仍痛，仍让自己沉浸在这个吻里。"
+    },
+    {
+      "id": "F4",
+      "anchor": "He returned moments later with Leo, who took my vitals and gave me another injection of pain medicine before emptying the drainage bucket by my bed.",
+      "start": 3415,
+      "end": 3563,
+      "fact": "Claire疼痛加剧后John去叫医生；数分钟后Leo随他返回，为她量生命体征、注射止痛药并倒空引流桶，John则准备食物。"
+    },
+    {
+      "id": "F5",
+      "anchor": "I can keep giving you morphine until it comes out, but after that, you’ll have to tough it out, unfortunately.",
+      "start": 4208,
+      "end": 4318,
+      "fact": "Leo告诉Claire，若恢复顺利还要几天才能拔除胸管；拔管前可继续使用吗啡，之后则必须忍痛。"
+    },
+    {
+      "id": "F6",
+      "anchor": "“You’ve worked with my sister. Do you think she’d give someone something that made things worse? She’s good at what she does.”",
+      "start": 4567,
+      "end": 4693,
+      "fact": "John为妹妹Kimmy自制的药物辩护，认为她可靠；Claire则指出Leo救过自己一命，John仍抢着要为她换药。"
+    },
+    {
+      "id": "F7",
+      "anchor": "I watched a stranger cut you open in front of me and had to hold you down while you screamed.",
+      "start": 6786,
+      "end": 6879,
+      "fact": "过去几天里，John因目睹妻子Claire被开刀、濒死而无助，坚持亲自喂她；Claire最终把汤碗递给了他。"
+    },
+    {
+      "id": "F8",
+      "anchor": "“Your father lives in you, sweetheart,” he murmured, touching my cheek.",
+      "start": 9284,
+      "end": 9355,
+      "fact": "Claire当天问John，与父亲相见的梦是否真实；John回应说无法解释不等于不存在，并称父亲通过Claire继续活着。"
+    }
+  ]
+}
