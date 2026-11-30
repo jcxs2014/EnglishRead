@@ -1,0 +1,579 @@
+[
+ {
+  "ch": "ch03",
+  "n": 1,
+  "frag": "gives us life...do the same for you",
+  "field": "",
+  "cls": "缩写(各段在本块引语内)",
+  "segs": [
+   {
+    "seg": "gives us life",
+    "in_quote": true,
+    "in_text": true
+   },
+   {
+    "seg": "do the same for you",
+    "in_quote": true,
+    "in_text": true
+   }
+  ],
+  "quote": "“We must be thankful for the sea, lad. For she gives us life. Respect her and love her, and in return, she will do the same for you.”",
+  "line": "",
+  "text_file": "text/ch03_save pops.txt"
+ },
+ {
+  "ch": "ch03",
+  "n": 3,
+  "frag": "Metallic. Heavy. Angry.",
+  "field": "为什么这样写",
+  "cls": "疑似自造(两处都没有)",
+  "segs": [
+   {
+    "seg": "Metallic. Heavy. Angry.",
+    "in_quote": false,
+    "in_text": false
+   }
+  ],
+  "quote": "There’d been a scent around the farm air this morning. Metallic and heavy. Angry. Like a storm threatening to rock the world beneath our feet. But the sky was clear and Pops was sure.",
+  "line": "- **为什么这样写**：预警先由「气味」而非天象给出，三个短词「Metallic. Heavy. Angry.」把不适层层压实，比「乌云密布」更隐秘也更真实——Caspian 敏感于气味纹理的设定在此兑现。最后两句「天是晴的、Pops 是确定的」把预警压回去，为风暴的「毫无预兆」蓄势，也立下后文「我们没料到」的反讽。",
+  "text_file": "text/ch03_save pops.txt"
+ },
+ {
+  "ch": "ch03",
+  "n": 5,
+  "frag": "pressure...like someone pulling me into an embrace",
+  "field": "",
+  "cls": "缩写(各段在本块引语内)",
+  "segs": [
+   {
+    "seg": "pressure",
+    "in_quote": true,
+    "in_text": true
+   },
+   {
+    "seg": "like someone pulling me into an embrace",
+    "in_quote": true,
+    "in_text": true
+   }
+  ],
+  "quote": "There’s a sudden pressure around my middle – like someone pulling me into an embrace, and when I force my eyes open for the briefest moment, I’m met with two glowing green orbs. It’s then that I know I’m either unconscious and dreaming, or already in whatever ",
+  "line": "",
+  "text_file": "text/ch03_save pops.txt"
+ },
+ {
+  "ch": "ch03",
+  "n": 7,
+  "frag": "if he's real...then he has to",
+  "field": "",
+  "cls": "缩写(各段在本块引语内)",
+  "segs": [
+   {
+    "seg": "if he's real",
+    "in_quote": true,
+    "in_text": true
+   },
+   {
+    "seg": "then he has to",
+    "in_quote": true,
+    "in_text": true
+   }
+  ],
+  "quote": "“Save Pops,” I say in a croak, begging this creature to do what I can’t. If he’s real, if this is the world I woke up in this morning, then he has to save my grandfather.",
+  "line": "",
+  "text_file": "text/ch03_save pops.txt"
+ },
+ {
+  "ch": "ch04",
+  "n": 8,
+  "frag": "even if...would still",
+  "field": "读者视角提示",
+  "cls": "缩写(各段在本块引语内)",
+  "segs": [
+   {
+    "seg": "even if",
+    "in_quote": true,
+    "in_text": true
+   },
+   {
+    "seg": "would still",
+    "in_quote": true,
+    "in_text": true
+   }
+  ],
+  "quote": "Turning, I face the man directly. There’s a glint in his eyes that sends a shiver down my spine, and even if he wasn’t trying to strip me of my inheritance, I would still dislike him.",
+  "line": "- **读者视角提示**：注意「even if...would still」的条件句——厌恶被写成无条件的，说明 Eugene 这个人本身散发着令 Caspian 不安的气场，而不只是「他要买地」这个行为让 Caspian 反感。",
+  "text_file": "text/ch04_the funeral and the sale.txt"
+ },
+ {
+  "ch": "ch05",
+  "n": 8,
+  "frag": "Yet...There.",
+  "field": "",
+  "cls": "缩写(各段在本块引语内)",
+  "segs": [
+   {
+    "seg": "Yet",
+    "in_quote": true,
+    "in_text": true
+   },
+   {
+    "seg": "There.",
+    "in_quote": true,
+    "in_text": true
+   }
+  ],
+  "quote": "A floorboard on the ground level creaks, snapping me out of my thoughts. My heart jolts, a sense of unease washing over me. There is no one else in the house and yet… creeeak. There. I hear it again.",
+  "line": "",
+  "text_file": "text/ch05_the green light.txt"
+ },
+ {
+  "ch": "ch07",
+  "n": 5,
+  "frag": "feast on him from the shadows，watching him sleep",
+  "field": "读者视角提示",
+  "cls": "疑似自造(两处都没有)",
+  "segs": [
+   {
+    "seg": "feast on him from the shadows，watching him sleep",
+    "in_quote": false,
+    "in_text": false
+   }
+  ],
+  "quote": "Like eyes on the back of my neck, a breath ghosting a little too close to my skin. Like someone is watching me. The thought makes my hands shake a little harder and I drop the key.",
+  "line": "- **读者视角提示**：注意这与 ch06 Sterling 的「feast on him from the shadows，watching him sleep」形成双 POV 呼应——Caspian 感知到的「被注视」，正是 Sterling 的注视。读者在此刻已经能拼出真相，而 Caspian 仍然只当自己是疯了。",
+  "text_file": "text/ch07_get out of my bakery.txt"
+ },
+ {
+  "ch": "ch07",
+  "n": 10,
+  "frag": "I want to believe him, but I'm not sure that I do.",
+  "field": "读者视角提示",
+  "cls": "块外(仅在本章 text 内)",
+  "segs": [
+   {
+    "seg": "I want to believe him, but I'm not sure that I do.",
+    "in_quote": false,
+    "in_text": true
+   }
+  ],
+  "quote": "“It’ll be okay. Nothing is falling apart. You’ve got this, Cass.”",
+  "line": "- **读者视角提示**：注意结尾的「I want to believe him, but I’m not sure that I do.」——这是全章的落点：外部的安慰与内心的不确定并存。读者跟着他悬在半空，既担心地产商的预言成真，也担心 Caspian 独自撑不住，双线张力就此扎根。",
+  "text_file": "text/ch07_get out of my bakery.txt"
+ },
+ {
+  "ch": "ch08",
+  "n": 1,
+  "frag": "My human.",
+  "field": "读者视角提示",
+  "cls": "块外(仅在本章 text 内)",
+  "segs": [
+   {
+    "seg": "My human.",
+    "in_quote": false,
+    "in_text": true
+   }
+  ],
+  "quote": "My human is a mess.",
+  "line": "- **读者视角提示**：注意这个称呼与 ch02 的「My human.」呼应——从最初的断言，到此刻看着对方崩溃的无奈，占有从姿态变成了心疼，情感浓度在悄悄变化。",
+  "text_file": "text/ch08_harder to walk away.txt"
+ },
+ {
+  "ch": "ch08",
+  "n": 3,
+  "frag": "Why didn't you save Pops",
+  "field": "读者视角提示",
+  "cls": "疑似自造(两处都没有)",
+  "segs": [
+   {
+    "seg": "Why didn't you save Pops",
+    "in_quote": false,
+    "in_text": false
+   }
+  ],
+  "quote": "“Why didn’t you take me?” Caspian yells now, swishing the bottle in a circular motion. “Huh? Why did you spare me? I’m just going to fuck everything up. Jesus, why did I think I could do this on my own?”",
+  "line": "- **读者视角提示**：注意「Why didn't you take me」与 ch05 梦里「Why didn't you save Pops」的镜像——对海兽的质问和对大海的质问，对象在变，被留下的委屈不变，人物的创伤反复在两种对象上投射。",
+  "text_file": "text/ch08_harder to walk away.txt"
+ },
+ {
+  "ch": "ch08",
+  "n": 9,
+  "frag": "so easy / tiny taste / see what happens",
+  "field": "为什么这样写",
+  "cls": "疑似自造(两处都没有)",
+  "segs": [
+   {
+    "seg": "so easy / tiny taste / see what happens",
+    "in_quote": false,
+    "in_text": false
+   }
+  ],
+  "quote": "It would be so easy to try. To have one tiny taste and to see what happens. To see if those tales are true for me, too. But I don’t and I inwardly curse my humanity for giving me morals.",
+  "line": "- **为什么这样写**：把「克制」写成一场内心谈判——诱惑的句式连用「so easy / tiny taste / see what happens」层层降压，让冲动显得无比合理；转折的「But I don't」一锤定音，最后落点在「咒骂人性给了道德」——他把道德当作负担来抱怨，这个错位的抱怨，反而证明他守住了底线。",
+  "text_file": "text/ch08_harder to walk away.txt"
+ },
+ {
+  "ch": "ch09",
+  "n": 6,
+  "frag": "feasted on whiskey",
+  "field": "为什么这样写",
+  "cls": "疑似自造(两处都没有)",
+  "segs": [
+   {
+    "seg": "feasted on whiskey",
+    "in_quote": false,
+    "in_text": false
+   }
+  ],
+  "quote": "I gave the cat – Bagel – the last tin of tuna from the pantry and then feasted on a bottle of whiskey while I sat on the rocks beneath the lighthouse.",
+  "line": "- **为什么这样写**：先给猫最后一份口粮、再给自己灌酒，这个「先他后己」的排序是 Caspian 的善良底色，也让「feasted on whiskey」的自嘲式用词更显悲凉——他把酒当盛宴，因为那是唯一的安慰。画面（灯塔下的礁石）与 ch04 结尾、ch08 的场景三次重合，灯塔与礁石已成他情绪崩溃的固定舞台。",
+  "text_file": "text/ch09_open your eyes.txt"
+ },
+ {
+  "ch": "ch10",
+  "n": 6,
+  "frag": "eerily familiar",
+  "field": "读者视角提示",
+  "cls": "块外(仅在本章 text 内)",
+  "segs": [
+   {
+    "seg": "eerily familiar",
+    "in_quote": false,
+    "in_text": true
+   }
+  ],
+  "quote": "He’s an older man, who has a faint stench of sweat and rotting fruit clinging to his grey suit. He pushes open the gate, then returns to his car and drives through, coming to a stop outside the farmhouse. When he opens the door again, a shadow-like entity flow",
+  "line": "- **读者视角提示**：注意这个气味描写与后文「eerily familiar」的呼应——腐果般的气味让 Sterling 觉得熟悉，说明来客与某种旧识或同类有关，悬念在嗅觉细节里已经埋下。",
+  "text_file": "text/ch10_the gardener confronts the man.txt"
+ },
+ {
+  "ch": "ch11",
+  "n": 2,
+  "frag": "a touch of urgency",
+  "field": "为什么这样写",
+  "cls": "块外(仅在本章 text 内)",
+  "segs": [
+   {
+    "seg": "a touch of urgency",
+    "in_quote": false,
+    "in_text": true
+   }
+  ],
+  "quote": "My heart skips a beat when Kiernan reaches the page I requested and I’m faced with a full colour, enlarged illustration of what is most certainly the beast from my dreams. The Beast of the Sea, the title reads in a large orange scrawl. Beneath it, there are tw",
+  "line": "- **为什么这样写**：「a touch of urgency」之后的「heart skips a beat」写克制不住的生理反应——理性还在维持体面，身体已经认了。「海之兽」的标题与序章导游、Pops 的诗、Kiernan 的讲述三重呼应，至此传说的名字与 Caspian 梦中的生物正式对上；照片只留下尾巴这个局部，与 Caspian 梦中「只看清绿眼与身体部件」的感知方式一致，实物证据也保持残缺，让「海之兽」维持半真半幻的传说质感。",
+  "text_file": "text/ch11_the book of cryptids.txt"
+ },
+ {
+  "ch": "ch22",
+  "n": 4,
+  "frag": "litter me with little stinging nips",
+  "field": "读者视角提示",
+  "cls": "疑似自造(两处都没有)",
+  "segs": [
+   {
+    "seg": "litter me with little stinging nips",
+    "in_quote": false,
+    "in_text": false
+   }
+  ],
+  "quote": "“Stay a little longer.” He kisses my neck, then moves lower, biting and kissing every inch of me he can reach, over my collarbone, to the top of my chest and then to the soft skin under my arm. He litters me with little stinging nips that have my pulse racing ",
+  "line": "- **读者视角提示**：注意「litter me with little stinging nips」——「撒满」这个动词写 Sterling 的亲近是密集而细致的，不是粗暴的占有。这份「细致」写他把 Caspian 当作需要珍重的对象，而非单纯的欲望目标。",
+  "text_file": "text/ch22_the fantasy come to life.txt"
+ },
+ {
+  "ch": "ch25",
+  "n": 15,
+  "frag": "the betrayal on my mate's face",
+  "field": "读者视角提示",
+  "cls": "块外(仅在本章 text 内)",
+  "segs": [
+   {
+    "seg": "the betrayal on my mate's face",
+    "in_quote": false,
+    "in_text": true
+   }
+  ],
+  "quote": "There is no time to contemplate it before I am overwhelmed with a force so strong I have no chance of holding it back. The control I had snaps like a fraying thread and I can’t move fast enough, my body already in motion into a partial shift. The head of my co",
+  "line": "- **读者视角提示**：注意「the betrayal on my mate's face」——Sterling 闭眼不愿看 Caspian 脸上的背叛（前文 B15 末尾）。这个细节写 Sterling 的愧疚与无力，他知道自己暴露了真身、伤了 Caspian，人物的愧疚在闭眼的动作里显形，为后文的修复与坦白蓄势。",
+  "text_file": "text/ch25_chase me.txt"
+ },
+ {
+  "ch": "ch26",
+  "n": 6,
+  "frag": "My heart betrays me... screaming for him not to leave",
+  "field": "读者视角提示",
+  "cls": "缩写(各段在本块引语内)",
+  "segs": [
+   {
+    "seg": "My heart betrays me",
+    "in_quote": true,
+    "in_text": true
+   },
+   {
+    "seg": "screaming for him not to leave",
+    "in_quote": true,
+    "in_text": true
+   }
+  ],
+  "quote": "“I...I don’t know.” Suddenly, being naked makes me feel too vulnerable. Too exposed. “I want to get dressed.” I nod my head towards my chest of drawers. “Please leave.” He opens his mouth to speak, but closes it again and nods. When he turns around, I notice t",
+  "line": "- **读者视角提示**：注意「My heart betrays me... screaming for him not to leave」——Caspian 嘴上请他离开，心却在尖叫挽留。这句写他的理智与情感撕裂：恐惧让他推开，依恋却让他不舍，人物的矛盾在「背叛」一词里显形。",
+  "text_file": "text/ch26_the beast of the sea revealed.txt"
+ },
+ {
+  "ch": "ch27",
+  "n": 8,
+  "frag": "throw teaspoon",
+  "field": "为什么这样写",
+  "cls": "疑似自造(两处都没有)",
+  "segs": [
+   {
+    "seg": "throw teaspoon",
+    "in_quote": false,
+    "in_text": false
+   }
+  ],
+  "quote": "When I feel as ready as I’m ever going to be, I start. “Let’s say you fell in love -” “I wish.” Kiernan grins, then covers his mouth with the palm of his hand. “Sorry. Continue, you were telling me how you’ve fallen in love with Sterling.” His words come out m",
+  "line": "- **为什么这样写**：以 Caspian「假设你爱上一个人」的试探开场，被 Kiernan「我巴不得」的打趣打断，再到「假设你很幸福却发现对方隐瞒改变人生的秘密」的核心问题，写他用「假设」包裹自己的真实处境；「throw teaspoon」的打闹写两人的熟稔，人物的难以启齿在打趣里显形。",
+  "text_file": "text/ch27_three questions.txt"
+ },
+ {
+  "ch": "ch27",
+  "n": 15,
+  "frag": "trust→want→love",
+  "field": "读者视角提示",
+  "cls": "疑似自造(两处都没有)",
+  "segs": [
+   {
+    "seg": "trust→want→love",
+    "in_quote": false,
+    "in_text": false
+   }
+  ],
+  "quote": "“Don’t think I don’t know it,” I reply, rounding the corner and moving to stand next to Sterling. He holds out his hand but keeps his eyes locked on mine. It’s a question more than anything. It’s “Do you still trust me?” It’s “Do you still want me?” It’s “Will",
+  "line": "- **读者视角提示**：注意三个问题的递进——「trust→want→love」。这是 Sterling 真正在问的三件事：真相暴露后，Caspian 是否还能信任、还能渴望、还能接受他的爱。悬而未决的结尾把选择的重量交给了 Caspian，也交给读者，为下一章的答复蓄势。",
+  "text_file": "text/ch27_three questions.txt"
+ },
+ {
+  "ch": "ch29",
+  "n": 7,
+  "frag": "I don't dwell on why... I simply lean into it",
+  "field": "读者视角提示",
+  "cls": "缩写(各段在本块引语内)",
+  "segs": [
+   {
+    "seg": "I don't dwell on why",
+    "in_quote": true,
+    "in_text": true
+   },
+   {
+    "seg": "I simply lean into it",
+    "in_quote": true,
+    "in_text": true
+   }
+  ],
+  "quote": "The sky cracks at the same time a howl echoes off the trees – wild and chilling, freezing me to the core. It’s a sound I’ve heard before, another piece of our story falling into place. The creature – Sterling – howls again, closer this time. “Fuck, fuck, fuck,",
+  "line": "- **读者视角提示**：注意「I don't dwell on why... I simply lean into it」——Caspian 主动不去深究自己的兴奋来源，只管顺着它往前。这句写他从「追问为什么」转为「接受并投入」，人物的心态成熟在此显形。",
+  "text_file": "text/ch29_run sweetheart run.txt"
+ },
+ {
+  "ch": "ch31",
+  "n": 6,
+  "frag": "He'll stop if we get what we...",
+  "field": "读者视角提示",
+  "cls": "疑似自造(两处都没有)",
+  "segs": [
+   {
+    "seg": "He'll stop if we get what we...",
+    "in_quote": false,
+    "in_text": false
+   }
+  ],
+  "quote": "“When I touch it.” He points to a mound of grey-blue sand. “It stings, like a thousand bees breaking my skin, and I get this buzz in my head. White noise with a muffled voice hidden beneath it.” He presses his palm firmer to the ground, gritting his teeth. His",
+  "line": "- **读者视角提示**：注意「a muffled voice hidden beneath it」——蓝沙里有被掩盖的声音。这个细节在 ch19（红眼怪物「He'll stop if we get what we…」）与本章的「影子」之间埋下线索，写主线谜团的多层嵌套。",
+  "text_file": "text/ch31_the blue sand.txt"
+ },
+ {
+  "ch": "ch31",
+  "n": 15,
+  "frag": "He didn't feel dangerous. He felt... Sad. Lost.",
+  "field": "",
+  "cls": "缩写(各段在本块引语内)",
+  "segs": [
+   {
+    "seg": "He didn't feel dangerous. He felt",
+    "in_quote": true,
+    "in_text": true
+   },
+   {
+    "seg": "Sad. Lost.",
+    "in_quote": true,
+    "in_text": true
+   }
+  ],
+  "quote": "I wander over to the spot the shadow had been standing, my eyes trailing over the little lending library against the wall. The book on cryptids is sitting on the top shelf, a smudge of icing across the cover as though a child had read it while eating. Picking ",
+  "line": "",
+  "text_file": "text/ch31_the blue sand.txt"
+ },
+ {
+  "ch": "ch32",
+  "n": 1,
+  "frag": "the elusive creature he is certain needs his help",
+  "field": "读者视角提示",
+  "cls": "疑似自造(两处都没有)",
+  "segs": [
+   {
+    "seg": "the elusive creature he is certain needs his help",
+    "in_quote": false,
+    "in_text": false
+   }
+  ],
+  "quote": "In the week since the shadow creature visited the bakery, two things have happened – Sterling has become ultra protective and more stalkerish than he was before I knew he was watching me and Kiernan has become a master in all things cryptid. He could write a s",
+  "line": "- **读者视角提示**：注意「the elusive creature he is certain needs his help」。Kiernan 认定它需要帮助——这与影子在面包店说的「没有办法」相呼应，暗示他与其他超自然存在之间可能有某种沟通渠道，人物的能力线在此显形。",
+  "text_file": "text/ch32_a picnic by the sea.txt"
+ },
+ {
+  "ch": "ch32",
+  "n": 7,
+  "frag": "One day soon",
+  "field": "读者视角提示",
+  "cls": "块外(仅在本章 text 内)",
+  "segs": [
+   {
+    "seg": "One day soon",
+    "in_quote": false,
+    "in_text": true
+   }
+  ],
+  "quote": "We walk down to the beach, the sky a mix of yellows, purples and blues, clear of clouds. The sun is low on the horizon, and the air is cool in that way that says summer is coming to an end. I lay out the blanket, watching as Sterling strips off his clothing. H",
+  "line": "- **读者视角提示**：注意「the air is cool in that way that says summer is coming to an end」——这句写季节将尽。这既是氛围，也暗示某种时限感，与后文「One day soon」（很快）的转化请求形成呼应。",
+  "text_file": "text/ch32_a picnic by the sea.txt"
+ },
+ {
+  "ch": "ch33",
+  "n": 10,
+  "frag": "his gaze has drifted to the place his house once stood",
+  "field": "读者视角提示",
+  "cls": "疑似自造(两处都没有)",
+  "segs": [
+   {
+    "seg": "his gaze has drifted to the place his house once stood",
+    "in_quote": false,
+    "in_text": false
+   }
+  ],
+  "quote": "Caspian takes the officer’s card, stuffing it into the pocket of his trousers, then slides back into my arms and rests his head on my chest, his full weight leaning against me. “I’ve got you,” I whisper into his ear as the officer leaves and a lady in a parame",
+  "line": "- **读者视角提示**：注意「his gaze has drifted to the place his house once stood」——Caspian 的目光还停在已成废墟的地方。这个细节写他还没从冲击中回过神，人物的麻木状态在此显形。",
+  "text_file": "text/ch33_the farm burns.txt"
+ },
+ {
+  "ch": "ch33",
+  "n": 12,
+  "frag": "He looks at me with glossy, red eyes... \"We?\"",
+  "field": "读者视角提示",
+  "cls": "缩写(各段在本块引语内)",
+  "segs": [
+   {
+    "seg": "He looks at me with glossy, red eyes",
+    "in_quote": true,
+    "in_text": true
+   },
+   {
+    "seg": "\"We?\"",
+    "in_quote": true,
+    "in_text": true
+   }
+  ],
+  "quote": "“What am I going to do, Sterling?” Caspian asks, his voice hollow, his attention on the bundle of fur in his arms. “Nothing tonight. I’m going to take you upstairs, get you warmed up, and we’ll face it all in the morning. Together.” “I have nothing left. Every",
+  "line": "- **读者视角提示**：注意「He looks at me with glossy, red eyes… “We?”」——Caspian 重复「我们？」这两个字时的迟疑。这份不敢置信写他还没习惯有人把「我」换成「我们」，人物的转变之难在此显形。",
+  "text_file": "text/ch33_the farm burns.txt"
+ },
+ {
+  "ch": "ch34",
+  "n": 7,
+  "frag": "That buys me approximately an hour",
+  "field": "读者视角提示",
+  "cls": "块外(仅在本章 text 内)",
+  "segs": [
+   {
+    "seg": "That buys me approximately an hour",
+    "in_quote": false,
+    "in_text": true
+   }
+  ],
+  "quote": "The buzzer on the oven pings, drawing a close to the conversation, and then time passes swiftly as we mix, fold, and ice before boxing up the bakes and delivering them to Mrs Lawrence. Mistakes. They say you learn from them, but perhaps that’s only true if the",
+  "line": "- **读者视角提示**：注意「That buys me approximately an hour」——他精确计算着时间的量。这份冷静的计算与他此刻的恐惧形成反差，写人在极端处境下反而生出的条理，人物的坚韧在此显形。",
+  "text_file": "text/ch34_your fathers idea.txt"
+ },
+ {
+  "ch": "ch34",
+  "n": 8,
+  "frag": "a thick sack of sorts",
+  "field": "读者视角提示",
+  "cls": "块外(仅在本章 text 内)",
+  "segs": [
+   {
+    "seg": "a thick sack of sorts",
+    "in_quote": false,
+    "in_text": true
+   }
+  ],
+  "quote": "Getting Sterling to agree to stay at the lighthouse wasn’t easy because he was hesitant to leave my side. But I made out I had to meet Kiernan earlier than usual to prepare a big order and so didn’t have time to feed the animals. That buys me approximately an ",
+  "line": "- **读者视角提示**：注意「a thick sack of sorts」——「of sorts」这个不规整的措辞模拟了他当时视野受阻、只能凭触觉判断的状态。这份笨拙的精确写作者贴着当事人心智的现场，人物的真实在此显形。",
+  "text_file": "text/ch34_your fathers idea.txt"
+ },
+ {
+  "ch": "ch34",
+  "n": 8,
+  "frag": "of sorts",
+  "field": "读者视角提示",
+  "cls": "块外(仅在本章 text 内)",
+  "segs": [
+   {
+    "seg": "of sorts",
+    "in_quote": false,
+    "in_text": true
+   }
+  ],
+  "quote": "Getting Sterling to agree to stay at the lighthouse wasn’t easy because he was hesitant to leave my side. But I made out I had to meet Kiernan earlier than usual to prepare a big order and so didn’t have time to feed the animals. That buys me approximately an ",
+  "line": "- **读者视角提示**：注意「a thick sack of sorts」——「of sorts」这个不规整的措辞模拟了他当时视野受阻、只能凭触觉判断的状态。这份笨拙的精确写作者贴着当事人心智的现场，人物的真实在此显形。",
+  "text_file": "text/ch34_your fathers idea.txt"
+ },
+ {
+  "ch": "ch35",
+  "n": 11,
+  "frag": "A sob catches in Caspian's throat... but he swallows it down, hardening his voice",
+  "field": "读者视角提示",
+  "cls": "缩写(各段在本块引语内)",
+  "segs": [
+   {
+    "seg": "A sob catches in Caspian's throat",
+    "in_quote": true,
+    "in_text": true
+   },
+   {
+    "seg": "but he swallows it down, hardening his voice",
+    "in_quote": true,
+    "in_text": true
+   }
+  ],
+  "quote": "“Because he knew you couldn’t be trusted,” Caspian replies. “Something like that. Where I was studying these creatures to harness their power, he only wanted to protect them. And he died doing just that.” A sob catches in Caspian’s throat at the mention of his",
+  "line": "- **读者视角提示**：注意「A sob catches in Caspian's throat... but he swallows it down, hardening his voice」——他在听到父亲死因时把哭声咽了回去。这份强撑写他在 Eugene 面前绝不肯示弱的姿态，人物的骨头在此显形。",
+  "text_file": "text/ch35_i am coming for you.txt"
+ },
+ {
+  "ch": "ch36",
+  "n": 11,
+  "frag": "I'll keep looking. It's a mystery I want to solve.",
+  "field": "",
+  "cls": "疑似自造(两处都没有)",
+  "segs": [
+   {
+    "seg": "I'll keep looking. It's a mystery I want to solve.",
+    "in_quote": false,
+    "in_text": false
+   }
+  ],
+  "quote": "“I’ve taken care of the bakery while you were out. The scones were passable, but Mrs L says my cake icing skills need work.” My chest warms with affection and gratitude. “Thank you for that, Kee. What would I do without you? You’ve always been my rock. From th",
+  "line": "",
+  "text_file": "text/ch36_the monster in the mirror.txt"
+ }
+]
