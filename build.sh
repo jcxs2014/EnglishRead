@@ -8,6 +8,14 @@ npm install --legacy-peer-deps
 # 上调到 6GB（留余量给 worker 线程与系统），按 ~0.8GB/2600 篇外推可撑到约 15000 篇。
 export NODE_OPTIONS="--max-old-space-size=6144"
 
+# 前置门禁：frontmatter 一旦有 YAML 解析失败或被解析成标量，Quartz 会在解析阶段
+# 抛 fatal error 直接终止（Cloudflare 构建失败，2026-11-28 实测：
+# "bad indentation of a mapping entry" ⇒ lifeguard 的 title 含 ': ' 未加引号）。
+# 构建前先扫一遍，失败时给出可定位的文件路径，而不是让 Quartz 报一个笼统的 fatal。
+cd ..
+python3 scripts/check_frontmatter.py --dir notes
+cd site
+
 npx quartz build -d ../notes
 
 # 去掉 contentIndex.json 中的 content 字段（文章全文），避免 Cloudflare Workers 25MB 限制

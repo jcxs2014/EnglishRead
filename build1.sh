@@ -13,6 +13,12 @@ npm install --legacy-peer-deps
 # Quartz 把全部 worker 解析结果反序列化进主进程，2GB 堆必然溢出（OOM）。
 export NODE_OPTIONS="--max-old-space-size=6144"
 
+# 前置门禁：同 build.sh——frontmatter 的 YAML 解析失败会让 Quartz 抛 fatal error
+# 直接终止构建（2026-11-28 实测）。构建前先扫，失败时给出可定位的文件路径。
+cd ..
+python3 scripts/check_frontmatter.py --dir notes1
+cd site
+
 # 构建机是临时环境：临时把 baseUrl 换成归档站域名（影响 sitemap/RSS/canonical），
 # 构建结束立即还原，不污染仓库工作区（本地跑也安全）。
 cp quartz.config.yaml quartz.config.yaml.bak

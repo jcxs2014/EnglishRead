@@ -1,5 +1,5 @@
 ---
-状态：未读
+状态: 未读
 ---
 
 # My Tamagotchi Diary（精读分析）

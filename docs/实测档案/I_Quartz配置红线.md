@@ -23,3 +23,12 @@
 ### YAML 炸弹模式
 - frontmatter title 含 `: `（冒号空格）或斜杠 `/` 时需加引号，否则 Quartz 解析失败
 - 预防规则：所有 frontmatter 值含 `: ` / `,` / `?` / `"` / `'` 都应加引号
+- ⚠️ **加引号必须用直双引号 `"…"`——中文引号 `「」` `『』` `“”` 不是 YAML 引号**：
+  YAML 不认它们，`: ` 照样泄漏成嵌套映射 ⇒ `bad indentation of a mapping entry (2:18)`（2026-11-28 CF 构建失败实证）
+- ⚠️ **键值之间的冒号必须是半角 `:`——全角 `：` 会让整条 frontmatter 被解析成一个字符串标量**：
+  Quartz 随后去设 `.title` 属性 ⇒ `Cannot create property 'title' on string '状态：未读'`（同次构建的第二个失败点）
+- ⚠️ **日期字段的值同样要直双引号**：`modified: 「2026-10-24」` 能通过 YAML 解析，但 created-modified-date 插件认不出 → 构建时刷 `Warning: found invalid date`（不致命，但排序规则失效）。规范写法 `modified: "2026-10-24"`（全库 11363 处都是这个形态）
+- **前置门禁**：`bash build.sh` / `bash build1.sh` 在 `npx quartz build` 之前会跑
+  `python3 scripts/check_frontmatter.py --dir notes|notes1`（约 9 秒扫全库），
+  阻断型退出码 1 ⇒ 构建前就报出**可定位的文件路径**，而不是 Quartz 的笼统 fatal error。
+  三类判据：YAML 解析抛错 / frontmatter 解析成标量 / 日期字段用中文引号。详见 `docs/rules/工具登记.md`
