@@ -1,0 +1,78 @@
+=== 素读清单：solais-by-c-s-autumn ch26（text 17113 字符）===
+  ✅ [    30:    51] 开篇：Caspian 以为在做梦，Sterling 的怪兽形态在房间  ←「I have to be dreaming…」
+  ✅ [   677:   719] Caspian 醒来看见 Sterling 发光的绿眼，意识到他不是人  ←「Green eyes bright with a sup…」
+  ✅ [   797:   856] Caspian 顿悟：他爱上的人根本不是人  ←「this man I have fallen hopel…」
+  ✅ [   872:   899] Caspian 惊慌地问 Sterling 发生了什么  ←「Sterling, what is happening…」
+  ✅ [  1279:  1307] Sterling 道歉：从没想过要骗他  ←「I never wanted to lie to you…」
+  ✅ [  1654:  1669] Sterling 问 Caspian 是否也感受到「Mate」的共鸣  ←「You feel it too…」
+  ✅ [  1809:  1835] Caspian 请求 Sterling 离开他身上  ←「Can you get off me, please…」
+  ✅ [  2778:  2786] Caspian 认出：是你，那天救了我的是你  ←「It’s you…」
+  ✅ [  2806:  2827] Caspian 确认 Sterling 那天救了他  ←「You saved me that day…」
+  ✅ [  2851:  2856] Sterling 承认：是的，我救了你  ←「I did…」
+  ✅ [  3586:  3621] Caspian 恐惧，让 Sterling 不要靠近  ←「Please don’t. Don’t come any…」
+  ✅ [  3976:  4012] Sterling 请求给一个解释的机会  ←「Will you give me a chance to…」
+  ✅ [  4783:  4802] Sterling 让 Caspian 在厨房等他，他会听他说  ←「Wait in the kitchen…」
+  ✅ [  5173:  5209] 淋浴中 Caspian 想到 Kiernan 说得对，怪兽是真的  ←「Kiernan was right. Monsters …」
+  ✅ [  5989:  6033] Sterling 的话如歌在脑中回响，反复抓住「Mate」一词  ←「Sterling’s words play like a…」
+  ✅ [  9819:  9839] Sterling 自陈身份：朋友叫他「海之怪兽」  ←「The Beast of the Sea…」
+  ✅ [  9884:  9931] Sterling 自陈活了百五十年，多在海里  ←「I have lived for over a hund…」
+  ✅ [ 10751: 10784] Sterling 解释灯塔发出电脉冲召唤他  ←「electrical pulse lighthouses…」
+  ✅ [ 11377: 11414] Sterling 说这次来是为了救 Caspian  ←「This time, I think it was to…」
+  ✅ [ 11543: 11566] Caspian 质问：你一直在看着我  ←「You’ve been watching me…」
+  ✅ [ 12274: 12304] Caspian 愤怒质问 Sterling 到底为何道歉  ←「What exactly are you sorry f…」
+  ✅ [ 13679: 13719] Sterling 坦白那天他回去水里想救 Pops  ←「That day, I went back out in…」
+  ✅ [ 14425: 14443] Caspian 哽咽问：我们之间的一切，有没有真的  ←「Was…any…of…it…real…」
+  ✅ [ 15132: 15173] Sterling 告白：我爱你，我甜蜜的人类  ←「I love you Caspian, my sweet…」
+  ✅ [ 15489: 15510] Caspian 说想相信 Sterling，但需要空间消化  ←「I want to believe you…」
+  ✅ [ 15566: 15598] Caspian 要求空间来消化这一切  ←「I need space to process all …」
+  ✅ [ 16340: 16369] Caspian 约定明天再谈，转身离开  ←「Tomorrow. We’ll talk tomorro…」
+
+已写入 .memory/raw-gates/solais-by-c-s-autumn/production/ch26-suread.json
+u’ve been watching me",
+   "start": 11543,
+   "end": 11566
+  },
+  {
+   "fact": "Caspian 愤怒质问 Sterling 到底为何道歉",
+   "anchor": "What exactly are you sorry for",
+   "start": 12274,
+   "end": 12304
+  },
+  {
+   "fact": "Sterling 坦白那天他回去水里想救 Pops",
+   "anchor": "That day, I went back out into the water",
+   "start": 13679,
+   "end": 13719
+  },
+  {
+   "fact": "Caspian 哽咽问：我们之间的一切，有没有真的",
+   "anchor": "Was…any…of…it…real",
+   "start": 14425,
+   "end": 14443
+  },
+  {
+   "fact": "Sterling 告白：我爱你，我甜蜜的人类",
+   "anchor": "I love you Caspian, my sweet, sweet human",
+   "start": 15132,
+   "end": 15173
+  },
+  {
+   "fact": "Caspian 说想相信 Sterling，但需要空间消化",
+   "anchor": "I want to believe you",
+   "start": 15489,
+   "end": 15510
+  },
+  {
+   "fact": "Caspian 要求空间来消化这一切",
+   "anchor": "I need space to process all this",
+   "start": 15566,
+   "end": 15598
+  },
+  {
+   "fact": "Caspian 约定明天再谈，转身离开",
+   "anchor": "Tomorrow. We’ll talk tomorrow",
+   "start": 16340,
+   "end": 16369
+  }
+ ]
+}
