@@ -1,0 +1,55 @@
+{
+ "book": "taking-sides-by-rebecca-jenshak",
+ "chapter": "ch15",
+ "text": "notes/books/novels/taking-sides-by-rebecca-jenshak/text/ch15_chapter_14.txt",
+ "facts": [
+  {
+   "fact": "Whitney 在餐厅门口看到好友 Sloane 与高中乐队指挥 Doug Moorey 站在一起。",
+   "anchor": "She’s standing next to Doug Moorey, the high school band director.",
+   "start": 101,
+   "end": 167
+  },
+  {
+   "fact": "Sloane 解释 Doug 放学后来用塑封机，两人聊着聊着她就答应了晚餐。",
+   "anchor": "He stopped by after school to use the laminator",
+   "start": 1078,
+   "end": 1125
+  },
+  {
+   "fact": "Sloane 望向 Conrad 那一桌时倒吸一口气、瞪大眼睛，像见了鬼。",
+   "anchor": "her eyes widen like she’s seen a ghost",
+   "start": 1668,
+   "end": 1706
+  },
+  {
+   "fact": "Whitney 意识到自己真的很喜欢 Conrad。",
+   "anchor": "I really like him.",
+   "start": 2102,
+   "end": 2120
+  },
+  {
+   "fact": "Conrad 说父母住在华盛顿、结婚三十年，父亲是软件工程师，母亲是活动策划。",
+   "anchor": "Married for thirty years.",
+   "start": 3977,
+   "end": 4002
+  },
+  {
+   "fact": "Conrad 说自己小时候口吃，还有一堆不受欢迎的特质。",
+   "anchor": "I had a stutter",
+   "start": 4509,
+   "end": 4524
+  },
+  {
+   "fact": "Victor 来电时 Whitney 僵住，没有接，说明天再回。",
+   "anchor": "like my brother can see me through the unanswered call",
+   "start": 5722,
+   "end": 5776
+  },
+  {
+   "fact": "Whitney 觉得 Conrad 讨厌她家人会是关系升级的阻碍。",
+   "anchor": "him hating my family feels like a deal-breaker",
+   "start": 6407,
+   "end": 6453
+  }
+ ]
+}
