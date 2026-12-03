@@ -1,0 +1,49 @@
+{
+ "book": "a-strange-and-terrible-wonder-by-nichole-louise",
+ "chapter": "ch08",
+ "text": "notes/books/novels/a-strange-and-terrible-wonder-by-nichole-louise/text/ch08_chapter_seven.txt",
+ "facts": [
+  {
+   "fact": "Manteo 跟踪 Talbot 下到底舱，看见他用两个桶和一块木板搭成的桌子上堆满书、卷轴、药瓶和石头，还有一只死老鼠与笼中活鼠。",
+   "anchor": "a table fashioned from two barrels and a loose board",
+   "start": 1631,
+   "end": 1683
+  },
+  {
+   "fact": "Talbot 围着他念咒，绿光一闪，死鼠竟复活跑走；Talbot 骂了一声，Manteo 赶紧退回楼梯。",
+   "anchor": "a rat scampering away through the bilge water",
+   "start": 2460,
+   "end": 2505
+  },
+  {
+   "fact": "Eleanor 也跟了下来，追问 Manteo 看见了什么；Manteo 不肯说。",
+   "anchor": "Why did ye follow him?",
+   "start": 3109,
+   "end": 3131
+  },
+  {
+   "fact": "Eleanor 要去找父亲，要求把 Talbot 与船上的女人孩子隔开；Manteo 答应支持她的请求，但不打算报告自己看见的事。",
+   "anchor": "keep him away from the women and children",
+   "start": 4589,
+   "end": 4630
+  },
+  {
+   "fact": "在大舱里，Ananias 抢先把他与 Eleanor 的「喜讯」告诉了 White，夺走了 Eleanor 亲口告诉父亲的时刻。",
+   "anchor": "I have just told your father our joyous news",
+   "start": 6080,
+   "end": 6124
+  },
+  {
+   "fact": "Ananias 从搂腰改为抓住 Eleanor 的手腕，并对 Manteo 说他不希望妻子独自在船上走动，语气带着威胁。",
+   "anchor": "his fingers close around her wrist",
+   "start": 7269,
+   "end": 7303
+  },
+  {
+   "fact": "回到男舱后，Manteo 取出骨柄的碧玉刀别在腰带上——见过 Talbot 之后，他不再让自己手无寸铁。",
+   "anchor": "He will not be without it now after the incident with Talbot",
+   "start": 8015,
+   "end": 8075
+  }
+ ]
+}
