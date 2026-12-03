@@ -1,0 +1,49 @@
+{
+ "book": "taking-sides-by-rebecca-jenshak",
+ "chapter": "ch25",
+ "text": "notes/books/novels/taking-sides-by-rebecca-jenshak/text/ch25_chapter_24.txt",
+ "facts": [
+  {
+   "fact": "D-Low 一边套干净 T 恤一边拿“女朋友”打趣叙述者，叙述者承认 Whitney 就是女友。",
+   "anchor": "Is your girlfriend coming over?",
+   "start": 34,
+   "end": 65
+  },
+  {
+   "fact": "叙述者说 Whitney 当晚不会来，因为她的球队打客场；随后承认 JV 又输了。",
+   "anchor": "No, they had an away game.",
+   "start": 763,
+   "end": 789
+  },
+  {
+   "fact": "叙述者对着空白备忘录写了一小时，是在为周末 Coach Carson 的退休典礼准备致辞。",
+   "anchor": "I’m working on my speech for this weekend.",
+   "start": 1103,
+   "end": 1145
+  },
+  {
+   "fact": "去典礼的决定是他在休斯敦与 Whitney 谈过之后下的。",
+   "anchor": "When I was in Houston",
+   "start": 1294,
+   "end": 1315
+  },
+  {
+   "fact": "他给 Coach Carson 致辞的理由是回报教练当年的付出。",
+   "anchor": "He did a lot for me, and in return, I can do this one thing for him.",
+   "start": 1411,
+   "end": 1479
+  },
+  {
+   "fact": "这趟行程很短：周五下午到，周日一早飞回，所以他不带 Whitney 同行。",
+   "anchor": "I’ll get in Friday afternoon and fly back early Sunday.",
+   "start": 3657,
+   "end": 3712
+  },
+  {
+   "fact": "D-Low 已签职业合同却仍双修航空航天工程与数学，还把自己高中的毕业致辞空投给叙述者当备稿。",
+   "anchor": "D-Low double-majored in aerospace engineering and math.",
+   "start": 5064,
+   "end": 5119
+  }
+ ]
+}
