@@ -6,7 +6,7 @@ modified: "2026-12-03"
 # 16. Chapter 14
 
 ## 本章导航
-- **一句话概括**：Yuala 醒来见到女巫 Dleka 与他的猫 Ripper，从他们的闲聊里得知篡位者 Ehstes 烧了 Gabishwa、正以「天蛇女巫」为名派舰队北上；随后劫掠者来袭，她看着母亲与天蛇对战，在时间感崩坏中瞥见未来，最后在水里杀死一个躲藏的青年并为他合眼祈祷。
+- **一句话概括**：Yuala 醒来见到男巫 Dleka 与他的猫 Ripper，从他们的闲聊里得知篡位者 Ehstes 烧了 Gabishwa、正以「天蛇女巫」为名派舰队北上；随后劫掠者来袭，她看着母亲与天蛇对战，在时间感崩坏中瞥见未来，最后在水里杀死一个躲藏的青年并为他合眼祈祷。
 - **情感弧线位置**：从家常的早晨，到战争的全面爆发，再到第一次亲手杀人——她跨过了「救人者」与「杀人者」之间的那条线。
 - **Tropes 兑现/反转**：兑现「战争降临」与「预言性的眩晕」；反转在「英雄」——她的第一场战斗不是冲锋，是偷袭一个蜷缩的人。
 - **人物弧线**：Yuala（旁观的学徒→亲手杀人的战士）；Dleka（外来女巫）；祖父（历史的讲述者）；母亲（战场上的火焰）；Ganeesela（不在场的伤害来源）。
@@ -16,7 +16,7 @@ modified: "2026-12-03"
 
 > **原句 1:** "“Such potent ability to detect such a delicate amulet,” the witch says. “I am Dleka, born for the Fish Clan of Uikini.”"
 
-**中文理解**：女巫说：能察觉这么细微的护身符，真是敏锐的能力；我是 Dleka，生为 Uikini 鱼族之人。
+**中文理解**：Dleka 说：能察觉这么细微的护身符，真是敏锐的能力；我是 Dleka，生为 Uikini 鱼族之人。
 
 **关键词**：potent ability / delicate amulet / Fish Clan
 
@@ -30,7 +30,7 @@ modified: "2026-12-03"
 
 **关键词**：midlands are aflame / fleet north / Sorceress of Sky Serpents
 
-**为什么这样写**：用「aflame」和「a madman」两个词把远方的政治压成火与疯癫；「kill the Sorceress」把全书标题第一次变成军事目标，读者才知道这位女巫不是传说，是有人要杀的人。
+**为什么这样写**：用「aflame」和「a madman」两个词把远方的政治压成火与疯癫；「kill the Sorceress」让书名再次成为军事目标，读者才知道这位女巫不是传说，是有人要杀的人。
 
 **读者视角提示**：注意消息是从祖父和女巫的闲聊里传来的——Yuala 的世界还停在村口的八卦，战争已经带着她的名字来了。
 
@@ -48,9 +48,9 @@ modified: "2026-12-03"
 
 **中文理解**：村里传她的闲话是一回事，传话的是自己的妹妹就完全是另一回事；她从没想过 Ganeesela 会嫉妒她，嫉妒她和 Yanamat 那段再规矩不过的关系。
 
-**关键词**：my own sister / jealous / never even kissed
+**关键词**：my own sister / jealous / proper relationship
 
-**为什么这样写**：用「one thing... another thing entirely」的结构把伤害分级：外人的流言可以忍，亲人的中伤不行；「never even kissed」用一句辩解写她的委屈，越具体越显得无力。
+**为什么这样写**：用「one thing... another thing entirely」的结构把伤害分级：外人的流言可以忍，亲人的中伤不行；「proper relationship」是她对那段婚约的自我安慰，越正经越显得无力。
 
 **读者视角提示**：注意她还在替妹妹找理由——「proper relationship」是她对那段婚约的自我安慰；读者已经看见 Ganeesela 的另一面，她还不想看见。
 

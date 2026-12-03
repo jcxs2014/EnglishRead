@@ -32,7 +32,7 @@ modified: "2026-12-03"
 
 **为什么这样写**：用「always wanted」写她的执念，再用「no one will cross them」写家里的权力；「annual pleas」说明这不是一时兴起，是年复一年的争取。
 
-**读者视角提示**：她想要的力量不是为强大，是为了「自由地 wander the world」；这份渴望和母亲失去双胞胎的恐惧正面相撞。
+**读者视角提示**：她想要的力量不是为强大，是为了能自由地四处游荡；这份渴望和母亲失去双胞胎的恐惧正面相撞。
 
 > **原句 3:** "Pawi glances at me, then away. “During the chaos of the battle yesterday, he tried to kill himself.”"
 
@@ -92,7 +92,7 @@ modified: "2026-12-03"
 
 **为什么这样写**：用「four」这个数字把竞争具体化，再把 Aiku 的名字单独拎出来；「They have fought much」一句带过母子冲突，越轻描淡写越显得严重。
 
-**读者视角提示**：Aiku 报名意味着鹰族继承人要冒险；这解释了母亲为什么突然需要 Yuala 顶上祖父的位置——家里的男人都在往危险里走。
+**读者视角提示**：Aiku 报名意味着鹰族继承人要冒险；母亲为此与他争吵，家里的男人都在往危险里走。
 
 > **原句 9:** "“This is not a duty that should be left to an apprentice.”"
 
