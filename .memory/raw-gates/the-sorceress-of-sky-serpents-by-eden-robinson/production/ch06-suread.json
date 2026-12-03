@@ -1,0 +1,55 @@
+{
+ "book": "the-sorceress-of-sky-serpents-by-eden-robinson",
+ "chapter": "ch06",
+ "text": "notes/books/novels/the-sorceress-of-sky-serpents-by-eden-robinson/text/ch06_chapter_5.txt",
+ "facts": [
+  {
+   "fact": "Yuala 醒来发现母亲已走，第二好的盔甲也不见了。",
+   "anchor": "her second-best armour is missing",
+   "start": 36,
+   "end": 69
+  },
+  {
+   "fact": "她把血滴石藏进母亲房间角落，那里有 twins 送的木剑和望远镜。",
+   "anchor": "I discover a wooden sword and a spy glass",
+   "start": 1201,
+   "end": 1242
+  },
+  {
+   "fact": "小时候被其他孩子欺负时，她躲进祖父的小屋。",
+   "anchor": "I hid in Grandfather’s cabin",
+   "start": 1991,
+   "end": 2019
+  },
+  {
+   "fact": "祖父问她是不是女巫，她踩他的脚、踢他的小腿。",
+   "anchor": "I surge towards him and stomp on his foot",
+   "start": 6206,
+   "end": 6247
+  },
+  {
+   "fact": "叔叔先夸她救 Kelem 做得好，再说烧退、腿在愈合。",
+   "anchor": "It was well done with Kelem",
+   "start": 8424,
+   "end": 8451
+  },
+  {
+   "fact": "她解释洞穴虫与天民有仇，所以替族人守住通气孔。",
+   "anchor": "They hold a grudge with the sky people",
+   "start": 10926,
+   "end": 10964
+  },
+  {
+   "fact": "祖父再召一个精灵，让她说出何时感觉到。",
+   "anchor": "Tell me when you sense it.",
+   "start": 16171,
+   "end": 16197
+  },
+  {
+   "fact": "章末祖父判定她不是女巫，而是正在成长中的萨满。",
+   "anchor": "Our Yuala is a budding shaman.",
+   "start": 16631,
+   "end": 16661
+  }
+ ]
+}
