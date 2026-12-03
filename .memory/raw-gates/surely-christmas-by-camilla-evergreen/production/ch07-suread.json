@@ -1,0 +1,55 @@
+{
+ "book": "surely-christmas-by-camilla-evergreen",
+ "chapter": "ch07",
+ "text": "notes/books/novels/surely-christmas-by-camilla-evergreen/text/ch07_chapter_7.txt",
+ "facts": [
+  {
+   "fact": "凌晨三点，Wynnter 发短信给 December：他到门外了，让她出来。",
+   "anchor": "I’m outside the gate",
+   "start": 215,
+   "end": 235
+  },
+  {
+   "fact": "December 从宅子里溜出来：车道铁门有密码，供人走的木门只能从里面开，她拿石头卡住门缝。",
+   "anchor": "the wooden door for people isn’t password protected",
+   "start": 1000,
+   "end": 1051
+  },
+  {
+   "fact": "Wynnter 说自己「迷上她」了；他怕再次失去她，恨这个假恋爱计划，却愿意为了她忍。",
+   "anchor": "I think I’m obsessed with you",
+   "start": 2452,
+   "end": 2481
+  },
+  {
+   "fact": "他说想好好地、完整地爱她，想像她爱他那样爱回去，甚至想成为那个放下一切、服从对方的人。",
+   "anchor": "I want to be the one who drops everything and obeys",
+   "start": 5927,
+   "end": 5978
+  },
+  {
+   "fact": "「December」这个名字是 Wynnter 起的：他皱鼻子说 Devina 听起来装，December 更适合她。",
+   "anchor": "Devina sounded pretentious",
+   "start": 6813,
+   "end": 6839
+  },
+  {
+   "fact": "December 想干脆跟父母决裂，Wynnter 劝她给父母一次机会，把问题从「最坏会怎样」换成「最好会怎样」。",
+   "anchor": "What’s the best that could happen",
+   "start": 9154,
+   "end": 9187
+  },
+  {
+   "fact": "December 回屋时被父亲堵住，他抓住她手腕、以为她半夜见的是 Forrest，把她拖回房间锁门，说「我非常失望」。",
+   "anchor": "I’m very disappointed in you",
+   "start": 10593,
+   "end": 10621
+  },
+  {
+   "fact": "被锁在房间里，December 后悔没有当场跟 Wynnter 走。",
+   "anchor": "I should have gone with Wynnter",
+   "start": 11383,
+   "end": 11414
+  }
+ ]
+}
