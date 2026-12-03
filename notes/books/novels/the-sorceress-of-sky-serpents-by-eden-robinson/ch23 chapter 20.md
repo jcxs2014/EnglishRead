@@ -14,7 +14,7 @@ modified: "2026-12-03"
 
 ## 精读
 
-> **原句 1:** "The longhouses will be dismantled and their pieces hidden near the mountain. The older houseposts that are beginning to rot will be left in place, but everything that can be salvaged will be—especially if the raiders are set on burning all of Winter Haven."
+> **原句 1:** "The longhouses will be dismantled and their pieces hidden near the mountain. The older houseposts that are beginning to rot will be left in place, but everything that can be salvaged will be—especially if the raiders are set on burning all of Winter Haven. The housefronts will be propped up so that Winter Haven will look the same from the ocean, hollow shells mimicking the buildings."
 
 **中文理解**：长屋会被拆掉，木料藏到山边；开始腐烂的旧屋柱留在原地，能救的东西全救——尤其如果劫掠者打算把整个冬港烧掉；正面墙会撑起来，从海上看冬港还是原样，只是空壳。
 
@@ -52,7 +52,7 @@ modified: "2026-12-03"
 
 **为什么这样写**：用「double eagles」把敌人具体的旗号放进她的日常海湾；「A vision, then」用最短的判断收束，像是她自己也不愿承认。
 
-**读者视角提示**：这是全书第一次让 Yuala 看见未来的舰队；她把它归因于蘑菇残余，读者却知道那是真的——这份落差就是悲剧的引线。
+**读者视角提示**：这是 Yuala 第一次看见未来的舰队；她把它归因于蘑菇残余，读者却知道那是真的——这份落差就是悲剧的引线。
 
 > **原句 5:** "Coot takes great, pink pleasure in swimming under me and pushing the skimmer about. I spin and fly and am thrown out, and laugh as Coot bobs beside me, his great, strange eyes close to mine, his skin marbling with changing colours."
 
@@ -90,7 +90,7 @@ modified: "2026-12-03"
 
 **关键词**：leadership and grit / father / proud
 
-**为什么这样写**：用「leadership and grit」给她一个她从没听过的评价，再用「your father」把这份评价连到她失去的人；「He would be proud」是整章唯一一句无条件的肯定。
+**为什么这样写**：用「leadership and grit」给她一个她从没听过的评价，再用「your father」把这份评价连到她失去的人；「He would be proud」是整章少有的无条件肯定。
 
 **读者视角提示**：这话是木雕师转述 Shetlud 的——那个曾经不敢碰她的母亲，如今在背后这样说她；这份迟到的认可比当面的夸奖更重。
 

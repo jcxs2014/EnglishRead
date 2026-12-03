@@ -24,7 +24,17 @@ modified: "2026-12-03"
 
 **读者视角提示**：祖母的道歉不是为过去，是为现在——她把自己的命运传给了孙女；这句「本该是我」让 Yuala 的恐惧有了来处。
 
-> **原句 2:** "You must go to the hollow tree in the thicket of devil’s club, she says. Yuala, we’re running out of time."
+> **原句 2:** "Grandmother runs through the woods to the cliff. The man behind her will catch her just as she jumps, and she won’t fall through the world as she planned, but tumble to her death."
+
+**中文理解**：祖母穿过树林跑向悬崖；身后的男人会在她跳下时抓住她，她没能按计划穿过世界，而是坠崖而死。
+
+**关键词**：runs through the woods / catch her / tumble to her death
+
+**为什么这样写**：用「will catch her」的将来时写已成过去的死，鬼魂把死亡重演成注定的事；「as she planned」说明她原本想跳进另一个世界，却被拦下。
+
+**读者视角提示**：这个「身后的男人」就是追杀者；他的身份要到后面才揭晓，读者先记住这张「熟悉又陌生」的脸。
+
+> **原句 3:** "You must go to the hollow tree in the thicket of devil’s club, she says. Yuala, we’re running out of time."
 
 **中文理解**：祖母说：你必须去魔鬼棒灌木丛里的那棵空心树；Yuala，我们没时间了。
 
@@ -34,7 +44,7 @@ modified: "2026-12-03"
 
 **读者视角提示**：这是祖母唯一给出的具体指示——不是「去战斗」，是「去一个地方」；下一章的转折将从这棵树开始。
 
-> **原句 3:** "Many raiding ships race to the cove of Winter Haven. Four sky serpents fly overhead, descending on Mother’s canoe. She holds off the first two, but the others burn her and everyone with her, and she evaporates into ash before the canoe sinks."
+> **原句 4:** "Many raiding ships race to the cove of Winter Haven. Four sky serpents fly overhead, descending on Mother’s canoe. She holds off the first two, but the others burn her and everyone with her, and she evaporates into ash before the canoe sinks."
 
 **中文理解**：许多劫掠船冲向冬港的海湾；四条天蛇飞过头顶，扑向母亲的战船；她挡下前两条，其余的把她和船上所有人烧了，船还没沉她就化成了灰。
 
@@ -44,17 +54,17 @@ modified: "2026-12-03"
 
 **读者视角提示**：幻象里母亲先赢后输——她挡下两条，却被剩下的烧成灰；这份「差一点」比一开始就败更残忍。
 
-> **原句 4:** "One thousand, three hundred and forty-two souls in Winter Haven, Grandmother says. Seven hundred and eight souls in Clifftop Village. Three hundred and twenty-two souls in the village on Smaller Hat Mountain."
+> **原句 5:** "One thousand, three hundred and forty-two souls in Winter Haven, Grandmother says. Seven hundred and eight souls in Clifftop Village. Three hundred and twenty-two souls in the village on Smaller Hat Mountain. Two hundred and nine Gayouyalans left."
 
-**中文理解**：祖母报数：冬港一千三百四十二人；Clifftop 七百零八人；Smaller Hat Mountain 三百二十二人。
+**中文理解**：祖母报数：冬港一千三百四十二人；Clifftop 七百零八人；Smaller Hat Mountain 三百二十二人；Gayouyala 只剩二百零九人。
 
-**关键词**：souls / Winter Haven / Clifftop
+**关键词**：souls / Winter Haven / Gayouyalans
 
 **为什么这样写**：用精确到个位的数字写灭绝：不是「很多人会死」，是「这些人会死」；数字越具体，读者越难把它当成背景。
 
-**读者视角提示**：祖母只报了三个聚落，没有报 Gayouyala——第四个数字被她留在沉默里，读者要自己意识到那意味着什么。
+**读者视角提示**：四个数字一个比一个小：Gayouyala 只剩二百零九人；这份人口清单是她后来判断「没人能闭合裂缝」的依据。
 
-> **原句 5:** "Falling through the air, falling through the world, falling."
+> **原句 6:** "Falling through the air, falling through the world, falling."
 
 **中文理解**：从空中坠落，穿过世界坠落，坠落。
 

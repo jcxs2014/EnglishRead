@@ -102,7 +102,7 @@ modified: "2026-12-03"
 
 **为什么这样写**：用「mouse in the feast hall」称呼 Tky——他正是那个闯进大场面的小人物；条件句把整本书的因果压成两句话：船来，女巫来。
 
-**读者视角提示**：「be merciless」——这是全书对女巫最重的一次定性；读者已经认识 Yuala，知道「merciless」会落在谁身上。
+**读者视角提示**：「be merciless」——这是全书对女巫很重的一次定性；读者已经认识 Yuala，知道「merciless」会落在谁身上。
 
 > **原句 10:** "“I hate them,” the Sister whispered. “I hope she burns them all.”"
 
