@@ -22,7 +22,7 @@ modified: "2026-12-03"
 
 **为什么这样写**：用「I don’t feel any different」先写失望，再把「monster」与「gifts」放在同一句里；她怕的不是变成怪物，是白变成怪物。
 
-**读者视角提示**：手术刚做完，她就开始怀疑它有没有用——这份不确定会一直持续到最后一章；读者要和她一起等那个「礼物」出现。
+**读者视角提示**：手术刚做完，她就开始怀疑它有没有用——这份不确定会一直持续到后面；读者要和她一起等那个「礼物」出现。
 
 > **原句 2:** "“If you weren’t, Lift and her brother would be dead and you would have her spirit.”"
 

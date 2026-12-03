@@ -42,7 +42,7 @@ modified: "2026-12-03"
 
 **为什么这样写**：用「etched」把悲伤写成刻痕，用「at last gone」给怒气一个终点；没有一句「我原谅你」，但脸上的变化已经是回答。
 
-**读者视角提示**：这是全书第一次让 Kelem 以平静的样子出现——不是和解的宣言，是伤后长出的另一种人。
+**读者视角提示**：这是 Kelem 伤后第一次以平静的样子出现——不是和解的宣言，是伤后长出的另一种人。
 
 > **原句 4:** "He means, I think, that you are in a passageway to power but have not arrived. Where you will arrive is too bright to see, but it shines through the veil between our world and the Land of the Dead."
 
@@ -52,7 +52,7 @@ modified: "2026-12-03"
 
 **为什么这样写**：用「passageway」与「have not arrived」写她此刻的位置：不是强大，也不是无用，是在路上；「too bright to see」把未来写成无法直视的光。
 
-**读者视角提示**：这话是祖父说的——那个从不夸她的人，在背后用「liminal light」形容她；这份评价比当面的称赞更重。
+**读者视角提示**：这话是祖父的意思，由 Quagwis 转述——那个从不夸她的人，在背后用「liminal light」形容她；这份评价比当面的称赞更重。
 
 > **原句 5:** "“What do your heart and guts say to you?”"
 
@@ -92,7 +92,7 @@ modified: "2026-12-03"
 
 **为什么这样写**：全章收在一句自我承诺上：不是「我会成功」，是「我不会后悔」；「tried everything」把英雄主义降到一个普通人能承受的尺度。
 
-**读者视角提示**：这句话之后没有下一句——她刚把一只蜘蛛放进身体，未来全是未知；读者带着这句话进入最后一章。
+**读者视角提示**：这句话之后没有下一句——她刚把一只蜘蛛放进身体，未来全是未知；读者带着这句话进入后面的战事。
 
 ## 本章词汇
 
