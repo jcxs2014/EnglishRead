@@ -1,0 +1,55 @@
+{
+ "book": "a-strange-and-terrible-wonder-by-nichole-louise",
+ "chapter": "ch06",
+ "text": "notes/books/novels/a-strange-and-terrible-wonder-by-nichole-louise/text/ch06_chapter_five.txt",
+ "facts": [
+  {
+   "fact": "1587 年 4 月，Manteo 与 Towaye 在 Devon 的 Bideford Manor（Grenville 的庄园）河畔，启程去 Portsmouth 之前。",
+   "anchor": "Bideford Manor, Devon",
+   "start": 67,
+   "end": 88
+  },
+  {
+   "fact": "Towaye 已决定留在英格兰：离开 Portsmouth 后他将在教堂受洗，取名「Raleigh」，Grenville 说这是用表亲的名字来「表彰」他。",
+   "anchor": "given an English name... Raleigh",
+   "start": 6820,
+   "end": 6852
+  },
+  {
+   "fact": "Towaye 反问 Manteo：Kurawoten 除了旱灾和饥荒还能给他什么？若 Wanchese 聚起更多盟友，也许还有战争。",
+   "anchor": "drought and famine",
+   "start": 8251,
+   "end": 8269
+  },
+  {
+   "fact": "Manteo 追问「你留下来要付出什么代价」，Towaye 答不上来。",
+   "anchor": "At what cost, numat?",
+   "start": 8751,
+   "end": 8771
+  },
+  {
+   "fact": "船上，John White 要 Manteo 参加第一次助手会议，说他的名字签在皇家特许状上，他的声音必须被听见。",
+   "anchor": "your name is signed to the royal charter",
+   "start": 10559,
+   "end": 10599
+  },
+  {
+   "fact": "Fernandes 当众宣布：Raleigh 与 Grenville 有密令，要先在 Roanoke 停泊，寻找 Grenville 留下的人；White 头一次听说。",
+   "anchor": "drop anchor at Roanoke to search for the men left behind",
+   "start": 16368,
+   "end": 16424
+  },
+  {
+   "fact": "Fernandes 带来一个不在特许状上的蒙面人 Edward Talbot：缺一只耳朵、手上有烧伤、身上有炭灰与酸味，是 Walsingham 与 John Dee 的私人联络员。",
+   "anchor": "A missing ear",
+   "start": 20252,
+   "end": 20265
+  },
+  {
+   "fact": "Cooper 脱口而出：John Dee 是「女王的巫师」？满桌人变色，Manteo 不懂这个词。",
+   "anchor": "the queen’s sorcerer",
+   "start": 24150,
+   "end": 24170
+  }
+ ]
+}
