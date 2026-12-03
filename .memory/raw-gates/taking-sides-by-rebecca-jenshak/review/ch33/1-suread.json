@@ -1,0 +1,56 @@
+{
+  "book": "taking-sides-by-rebecca-jenshak",
+  "chapter": "ch33",
+  "source": "text/ch33_chapter_32.txt",
+  "source_len_chars": 17693,
+  "facts": [
+    {
+      "fact": "Whitney 反复联系 Victor：他手机开着，但不接电话也不回信息。",
+      "anchor": "Victor’s phone is on, but he isn’t answering my calls or texts.",
+      "start": 173,
+      "end": 236
+    },
+    {
+      "fact": "Landon 说他现在暂住 Grady 家，Grady 拿到特别许可，让他不必被送到学区外的寄养家庭。",
+      "anchor": "“Okay. I’m staying with Grady for now. He got some sort of special permission to let me live with him, so I didn’t have to go to another home out of the school district.",
+      "start": 5798,
+      "end": 5967
+    },
+    {
+      "fact": "Landon 说 Jenny 刚发现怀孕时也把奇怪的食物混着吃，这句话让 Whitney 起疑。",
+      "anchor": "“Jenny ate weird stuff together like that too when she first found out she was pregnant.”",
+      "start": 6646,
+      "end": 6735
+    },
+    {
+      "fact": "Whitney 翻日历才发现距离上次已经比以为的更久，可能忘了记录。",
+      "anchor": "It’s been longer than I thought. Maybe I had one since then and forgot to input it into my calendar.",
+      "start": 7360,
+      "end": 7460
+    },
+    {
+      "fact": "Victor 解释他恨 Conrad 并非因为 fastest skater 比赛本身，而是 Conrad 夺冠时有一大群家人朋友队友来庆祝。",
+      "anchor": "“He’s so full of himself. It’s obnoxious. When he won that competition, he had all these people there to celebrate him like he’d solved world hunger.",
+      "start": 12890,
+      "end": 13039
+    },
+    {
+      "fact": "Victor 说经纪人不确定有没有球队愿意交易他，如果休斯顿裁掉他，他可能就此结束职业生涯。",
+      "anchor": "“My agent isn’t sure there’s a trade out there for me. If Houston cuts me, I may be done.”",
+      "start": 14961,
+      "end": 15051
+    },
+    {
+      "fact": "Whitney 看验孕棒，看到两条粉线。",
+      "anchor": "I swallow around the lump in my throat and then look at the test in my hand. Two pink lines stare back at me.",
+      "start": 16412,
+      "end": 16521
+    },
+    {
+      "fact": "Victor 对 Whitney 说无论发生什么他都在，她认为这可能是他对她说过最好的话。",
+      "anchor": "“Whatever happens, I’m here.” It’s possibly the nicest thing he’s ever said to me.",
+      "start": 15450,
+      "end": 15532
+    }
+  ]
+}

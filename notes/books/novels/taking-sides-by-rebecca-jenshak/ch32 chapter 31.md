@@ -25,7 +25,7 @@ modified: "2026-12-03"
 **中文理解**：他承认自己变成了他一直指责的那种恶霸；也正因为这样，他把和 Whitney 的一切都搞砸了。
 **关键词**：became the bully / accused him of being / fucked everything up
 **为什么这样写**：这是全书男主最狠的一次自我审判：他没有把责任推给 Victor 的挑衅，而是承认自己用了同样的武器。
-**读者视角提示**：注意他把「bully」用在自己身上——这个词从第一章起一直属于 Victor；身份的对调说明他终于看见了自己行为的分量。
+**读者视角提示**：注意他把「bully」用在自己身上——这个词此前一直被他用来指责 Victor；身份的对调说明他终于看见了自己行为的分量。
 
 > **原句 3:** "“You found your person. Some people never do. Now you just have to win her back.”"
 

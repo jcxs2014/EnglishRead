@@ -1,0 +1,50 @@
+{
+  "book": "taking-sides-by-rebecca-jenshak",
+  "chapter": "ch32",
+  "source": "text/ch32_chapter_31.txt",
+  "source_len_chars": 3619,
+  "facts": [
+    {
+      "fact": "Conrad 在从卡尔加里飞往埃德蒙顿的短途航班上，这是三场客场之旅的第二场。",
+      "anchor": "We’re on a short flight from Calgary to Edmonton for our second of three road trip games.",
+      "start": 300,
+      "end": 389
+    },
+    {
+      "fact": "已经过了两天，Whitney 唯一的回复是昨天早上发来的。",
+      "anchor": "It’s been two days. The only response I’ve received from her was yesterday morning.",
+      "start": 655,
+      "end": 738
+    },
+    {
+      "fact": "Conrad 对 D-Low 说他想娶这个女孩，但可能已经把一切搞砸了。",
+      "anchor": "“You don’t get it. I want to marry this girl, and I may have just ruined everything.”",
+      "start": 1066,
+      "end": 1151
+    },
+    {
+      "fact": "Conrad 承认自己和 Victor 的那场冲突里，他变成了自己一直指责 Victor 的那种霸凌者。",
+      "anchor": "I nod, swallowing down the burn of shame for how things went down between me and Victor. I became the bully I’ve always accused him of being.",
+      "start": 1369,
+      "end": 1510
+    },
+    {
+      "fact": "D-Low 说 Conrad 找到了“那个人”，有些人一辈子都找不到，现在只需把她赢回来。",
+      "anchor": "“You found your person. Some people never do. Now you just have to win her back.”",
+      "start": 2052,
+      "end": 2133
+    },
+    {
+      "fact": "Conrad 反应过来 D-Low 说的是《辣身舞》里的 Johnny。",
+      "anchor": "“Johnny?” I ask, then it hits me. “Dirty Dancing? Really?”",
+      "start": 2457,
+      "end": 2515
+    },
+    {
+      "fact": "D-Low 说这只是回报 Conrad 一直以来的支持，并说自己以后可能需要 Conrad 当他的僚机。",
+      "anchor": "“Only returning the favor. You’ve always been there for me. Besides, I may need you to be my wingman now.”",
+      "start": 3013,
+      "end": 3119
+    }
+  ]
+}

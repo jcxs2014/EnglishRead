@@ -1,0 +1,56 @@
+{
+  "book": "taking-sides-by-rebecca-jenshak",
+  "chapter": "ch31",
+  "source": "text/ch31_chapter_30.txt",
+  "source_len_chars": 19609,
+  "facts": [
+    {
+      "fact": "在楼下聚会时，Ruby 和 Hannah 一左一右把 Whitney 夹在中间，盯着她追问 Conrad 的事。",
+      "anchor": "They have me sandwiched, sitting on either side, and they’re both staring at me intently.",
+      "start": 448,
+      "end": 537
+    },
+    {
+      "fact": "Ruby 说 Nick 认识她没多久就表白爱意，大约六周。",
+      "anchor": "“Nick told me he loved me pretty fast after knowing him,” Ruby says. “Six weeks or so.”",
+      "start": 2935,
+      "end": 3022
+    },
+    {
+      "fact": "扑克局结束后，八个人一起上楼到后露台。",
+      "anchor": "After the poker game is over, the eight of us head upstairs to the back deck.",
+      "start": 4669,
+      "end": 4746
+    },
+    {
+      "fact": "Travis 双手交叠在腰前，问 Whitney 对 Shep（Conrad）的“意图”是什么。",
+      "anchor": "He folds his hands together at his waist. “What are your intentions with Shep?”",
+      "start": 6129,
+      "end": 6208
+    },
+    {
+      "fact": "Victor 说自己被禁赛两场，周末要和总经理开会，并认定球队会交易他。",
+      "anchor": "“I’m suspended for two games, and I have a meeting with the GM at the end of the week. They’re going to trade me.”",
+      "start": 12263,
+      "end": 12377
+    },
+    {
+      "fact": "Victor 说昨天先去了球员安全部门开会，然后上车一路开过来。",
+      "anchor": "“I had my meeting with the Department of Player Safety yesterday and then I got in my car and started driving.”",
+      "start": 11851,
+      "end": 11962
+    },
+    {
+      "fact": "Conrad 反击 Victor，说这里唯一的“救济对象”是 Victor，还说他亲爹都觉得他可悲。",
+      "anchor": "“Stop calling her job a joke,” Conrad grits out. “The only charity case around here is you. She’s the only person you’ve got who believes in you. Even your own father thinks you’re pathetic.”",
+      "start": 16261,
+      "end": 16452
+    },
+    {
+      "fact": "Victor 摔门离开后，Whitney 说必须去找哥哥，因为他一夜没睡还开车。",
+      "anchor": "“I have to find my brother. He hasn’t slept all night, and he shouldn’t be driving while he’s like this.”",
+      "start": 19000,
+      "end": 19105
+    }
+  ]
+}
