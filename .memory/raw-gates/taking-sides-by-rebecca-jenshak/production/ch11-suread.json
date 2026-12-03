@@ -1,0 +1,49 @@
+{
+ "book": "taking-sides-by-rebecca-jenshak",
+ "chapter": "ch11",
+ "text": "notes/books/novels/taking-sides-by-rebecca-jenshak/text/ch11_chapter_10.txt",
+ "facts": [
+  {
+   "fact": "Shepard 仍无法接受 Victor 是 Whitney 的哥哥，怎么也想不通两人怎么会是兄妹。",
+   "anchor": "I cannot believe he’s Whitney’s brother. I did not see that coming.",
+   "start": 262,
+   "end": 329
+  },
+  {
+   "fact": "Travis 在冰上反问 Victor「你妹妹怎么样」，Shepard 和 Victor 同时僵住。",
+   "anchor": "“How’s your sister, Aven?” I freeze. So does Victor.",
+   "start": 2852,
+   "end": 2906
+  },
+  {
+   "fact": "Travis 继续挑衅，Victor 摘掉手套扑上去挥拳，Shepard 上前拉架时被肘击到嘴。",
+   "anchor": "Victor lunges for him, tossing off his gloves and taking a swing.",
+   "start": 3860,
+   "end": 3925
+  },
+  {
+   "fact": "冲突结束后，Victor 和 Shepard 各被判五分钟大罚。",
+   "anchor": "Victor’s given a five-minute major penalty and so am I.",
+   "start": 4558,
+   "end": 4613
+  },
+  {
+   "fact": "Shepard 在短信里为没发消息道歉，说自己只是不知道该说什么。",
+   "anchor": "I’m sorry I didn’t text. It should come as no surprise to you that I wasn’t sure what to say.",
+   "start": 9673,
+   "end": 9766
+  },
+  {
+   "fact": "Whitney 回短信说她没见过喜欢输球的冰球运动员，而且撇开其他不谈，他在场上很出色。",
+   "anchor": "I never met a hockey player who liked to lose. And forgetting everything else, you were impressive out there.",
+   "start": 9970,
+   "end": 10079
+  },
+  {
+   "fact": "他问「够不够让你想再见到我」，她等了三分钟后回复「我会考虑」。",
+   "anchor": "I’d consider it.",
+   "start": 10638,
+   "end": 10654
+  }
+ ]
+}
