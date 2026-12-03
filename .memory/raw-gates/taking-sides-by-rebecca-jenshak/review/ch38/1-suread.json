@@ -1,0 +1,56 @@
+{
+  "book": "taking-sides-by-rebecca-jenshak",
+  "chapter": "ch38",
+  "source": "text/ch38_chapter_37.txt",
+  "source_len_chars": 5217,
+  "facts": [
+    {
+      "fact": "Whitney 挺着肚子在客房刷漆，说自己要当坚强独立女性，并抱怨“你的孩子”把她的力气全吸走了。",
+      "anchor": "Trying to be a strong, independent woman and get this guest room set up.",
+      "start": 240,
+      "end": 312
+    },
+    {
+      "fact": "Victor 寄来的画框里是 Whitney 自己的球衣：黄底黑字 aven，比墙上她哥哥那件小、号码不同，她是 7 号。",
+      "anchor": "It’s yellow with black block letters that spell out aven, just like the one on the wall, but now that I’m paying more attention, it is smaller and the number is different.",
+      "start": 1705,
+      "end": 1876
+    },
+    {
+      "fact": "他看出她不敢看他，问是不是在邀他搬进来同住。",
+      "anchor": "There’s something in the way she won’t look at me that has me questioning the words she’s saying. “Are you asking me to move in, baby?”",
+      "start": 3452,
+      "end": 3587
+    },
+    {
+      "fact": "他说既然要结婚，早晚要住在一起。",
+      "anchor": "We’re getting married. I assumed that meant eventually we might also live together.",
+      "start": 3824,
+      "end": 3907
+    },
+    {
+      "fact": "他当场掏出手机，Whitney 一脸困惑地看着他把电话贴到耳边——他打给室友 D-Low。",
+      "anchor": "I pull out my phone. Whitney shoots me a confused look as I put it to my ear.",
+      "start": 3959,
+      "end": 4036
+    },
+    {
+      "fact": "D-Low 在电话里开玩笑，说要把他的房间改成图书室或游戏室，还会每夜哭着入睡。",
+      "anchor": "Which part? The thing about how I’m going to turn your room into a library or game room or how I’m going to cry myself to sleep every night without you?",
+      "start": 4266,
+      "end": 4418
+    },
+    {
+      "fact": "两人讨价还价：D-Low 要旅行期加每月两个周末晚上，Whitney 砍到每月一个周末晚上，理由是有了孩子要人帮忙换尿布。",
+      "anchor": "One weekend night a month. We’re having a baby. I’m going to need help with diapers and all that.",
+      "start": 4778,
+      "end": 4875
+    },
+    {
+      "fact": "他早和 D-Low 谈过谁想退租时怎么办，所以知道对方不会介意他搬走。",
+      "anchor": "Thanks, buddy,” I say. We’d already talked about what’d happen if either of us wanted out of our lease, so I knew he’d be fine with it.",
+      "start": 4921,
+      "end": 5056
+    }
+  ]
+}

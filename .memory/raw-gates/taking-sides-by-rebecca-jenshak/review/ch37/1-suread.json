@@ -1,0 +1,56 @@
+{
+  "book": "taking-sides-by-rebecca-jenshak",
+  "chapter": "ch37",
+  "source": "text/ch37_chapter_36.txt",
+  "source_len_chars": 15020,
+  "facts": [
+    {
+      "fact": "打了为期两天的锦标赛：前两场都输，最后一场赢下来，拿到第七名。",
+      "anchor": "We just got back from a two-day tournament. We lost our first two games, but ended up pulling out a win on our last game for seventh place.",
+      "start": 32,
+      "end": 171
+    },
+    {
+      "fact": "Grady 说还没找到学区内别的寄养家庭；没人愿意在学年中间把他转走，也不愿打断冰球赛季，季后赛还需要 Landon。",
+      "anchor": "Not yet, but they’re still looking. No one wants to pull him out during the middle of the school year. Or hockey season. I’m going to need him come the playoffs.",
+      "start": 1903,
+      "end": 2064
+    },
+    {
+      "fact": "她向 Grady 道歉，承认自己在把趣味训练塞进练习计划这件事上太固执，可能错了。",
+      "anchor": "I’m sorry if I was too hardheaded about trying to incorporate some fun and games into practices. I think I might have been wrong.",
+      "start": 2506,
+      "end": 2635
+    },
+    {
+      "fact": "她在隧道尽头看见 Landon、Pepper 和三名校队球员在冰上练球——他们在笑在聊，但确实在认真练。",
+      "anchor": "Landon, Pepper, and three varsity players are on one end. They’re laughing and talking, but I can tell they’re working too.",
+      "start": 3639,
+      "end": 3762
+    },
+    {
+      "fact": "Grady 让她相信自己做教练的判断，说她做得好、只会越来越好。",
+      "anchor": "Trust your judgment as a coach,” Grady says. “You’re good at it and you’ll only get better.",
+      "start": 4567,
+      "end": 4658
+    },
+    {
+      "fact": "医生建议她限制滑冰，避免摔倒危及自己和胎儿。",
+      "anchor": "The doctor recommended that I limit my skating so that I’m not putting myself at risk of falls.",
+      "start": 5072,
+      "end": 5167
+    },
+    {
+      "fact": "她让他直接开口问（Ask me），说答案绝无可能是别的、只会是 yes，自己是稳的；还想着盒子里若不是订婚戒指她就先走。",
+      "anchor": "Ask me. There’s no universe where my answer is anything but yes. I’m a sure thing, Charming.” If it isn’t an engagement ring in that box, then I might be the one to make a hasty exit.",
+      "start": 12415,
+      "end": 12598
+    },
+    {
+      "fact": "他打开戒指盒，取出那枚椭圆切割的黄钻。",
+      "anchor": "He opens the ring box and takes out the gorgeous oval-cut yellow diamond.",
+      "start": 13391,
+      "end": 13464
+    }
+  ]
+}

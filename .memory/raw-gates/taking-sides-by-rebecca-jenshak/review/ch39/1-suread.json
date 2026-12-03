@@ -1,0 +1,56 @@
+{
+  "book": "taking-sides-by-rebecca-jenshak",
+  "chapter": "ch39",
+  "source": "text/ch39_epilogue.txt",
+  "source_len_chars": 12051,
+  "facts": [
+    {
+      "fact": "今天办迎婴派对；Conrad 的妈妈今年夏天还要在华盛顿再办一场，并坚持先寄来最好看的一人份小蛋糕。",
+      "anchor": "His mom is throwing us another shower this summer in Washington, but insisted on sending the most adorable, delicious-looking individual-sized cakes.",
+      "start": 1175,
+      "end": 1324
+    },
+    {
+      "fact": "第一个到的是 Sloane，抱着一个白粉圆点包装的大方盒礼物，盒子大到她得绕过它才能笑。",
+      "anchor": "It’s Sloane on the other side. She’s holding a large, square-shaped present, wrapped in white and pink polka dots that’s so big, she has to look around it to smile at me.",
+      "start": 1327,
+      "end": 1497
+    },
+    {
+      "fact": "Sloane 承认和 Danny 是高中同学，当年暗恋过他，觉得很难堪。",
+      "anchor": "No, nothing like that. We went to high school together and I had a crush on him.” She winces. “It’s embarrassing.",
+      "start": 3736,
+      "end": 3849
+    },
+    {
+      "fact": "Jake 送了一只泰迪熊，按下中间会放出她训练时喊的“Get it deep!”，满屋大笑。",
+      "anchor": "I do, and my voice fills the air. “Get it deep!”",
+      "start": 6228,
+      "end": 6276
+    },
+    {
+      "fact": "Conrad 恭喜 Landon 被上调到校队打季后赛。",
+      "anchor": "I heard you got pulled up to varsity for the playoffs.",
+      "start": 7095,
+      "end": 7149
+    },
+    {
+      "fact": "Grady 家还在办手续，但她认为 Landon 总算找到了长久的落脚处。",
+      "anchor": "They’re still finalizing the paperwork, but I think Landon has finally found a permanent spot.",
+      "start": 7486,
+      "end": 7580
+    },
+    {
+      "fact": "她说两人用了两种避孕方式，还是怀上了。",
+      "anchor": "I hold two fingers up in the air. “We had two types of birth control, and it still happened.”",
+      "start": 9840,
+      "end": 9933
+    },
+    {
+      "fact": "Conrad 当众承认那是他人生第一次（the very first time I had sex, period），满屋安静。",
+      "anchor": "“The very first time I had sex, period,” Conrad says.",
+      "start": 10330,
+      "end": 10383
+    }
+  ]
+}
