@@ -18,7 +18,7 @@ modified: "2026-12-03"
 
 **中文理解**：木雕师干巴巴地说：你大概是世上唯一还替那些虫操心的人；大家浪费在讨论杀不杀它们上的精力太多了——对付天民和劫掠者，他们已经力不从心，能避免的冲突何必再添一场？
 
-**关键词**：only person / debate / overextended / avoid
+**关键词**：Much debate / overextended / avoid
 
 **为什么这样写**：把「救虫」从道德问题改写成资源配置问题：他的理由不是仁慈，是「overextended」；「Why should we add another conflict」用反问把战争的成本摊开。
 

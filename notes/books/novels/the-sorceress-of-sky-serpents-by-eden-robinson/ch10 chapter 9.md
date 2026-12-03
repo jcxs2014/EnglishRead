@@ -132,7 +132,7 @@ modified: "2026-12-03"
 | heirloom | 传家宝 | When I open it, I find a thick gold chain, hung with a heavy carved eagle pendant, olden-style wings raised, an heirloom. |
 | wafting | 飘荡的（气味） | Aiku follows, carrying a basket with delicious sweet smells wafting from it. |
 | singed | 烧焦的 | Whatever idiot breaks the news to her will get their hair singed. |
-| amiable | 和气的，友好的 | Aiku returns with a pot of mint tea and some honey, and comes to sit on the cushions, where we chat amiably. |
+| amiably | 和气地，友好地 | Aiku returns with a pot of mint tea and some honey, and comes to sit on the cushions, where we chat amiably. |
 
 ### ⭐ 常用
 

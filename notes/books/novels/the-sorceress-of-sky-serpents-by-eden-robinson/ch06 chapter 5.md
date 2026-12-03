@@ -88,7 +88,7 @@ modified: "2026-12-03"
 
 **中文理解**：母亲说：那她就是个女巫。祖父说：完全不是；我们的 Yuala 是个正在成长中的萨满。
 
-**关键词**：witch / Not at all / budding shaman
+**关键词**：Not at all / budding shaman
 
 **为什么这样写**：全章收在一次命名的争夺上：母亲用「女巫」这个贬义词，祖父用「budding shaman」把她重新归类；同一个能力，两种命名，决定了她在族里的位置。
 

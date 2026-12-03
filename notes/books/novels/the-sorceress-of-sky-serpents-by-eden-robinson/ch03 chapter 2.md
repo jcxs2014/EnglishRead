@@ -108,7 +108,7 @@ modified: "2026-12-03"
 
 **中文理解**：她正要入睡，清楚地听见祖母的声音；一根瘦骨嶙峋的手指抚过她的脸颊，祖母说：他们会需要你。
 
-**关键词**：grandmother’s voice / bony finger / They will need you
+**关键词**：Yuala / bony finger / They will need you
 
 **为什么这样写**：全章在安静的洞穴里收束，鬼魂只说了两句：一句呼唤，一句预言；「They will need you」没有解释「他们」是谁，也没有说需要她做什么，留白把下一章的动员令悬起来。
 
