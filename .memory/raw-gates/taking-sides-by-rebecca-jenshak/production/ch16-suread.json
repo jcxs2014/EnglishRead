@@ -1,0 +1,49 @@
+{
+ "book": "taking-sides-by-rebecca-jenshak",
+ "chapter": "ch16",
+ "text": "notes/books/novels/taking-sides-by-rebecca-jenshak/text/ch16_chapter_15.txt",
+ "facts": [
+  {
+   "fact": "Victor 抱怨新助理 Alexis 买错牛奶、把他的日历按颜色分类，还换了难闻的洗衣液。",
+   "anchor": "She bought the wrong kind of milk, she color-coded my calendar, and I hate the smell of the new laundry detergent.",
+   "start": 1888,
+   "end": 2002
+  },
+  {
+   "fact": "Whitney 明确告诉 Victor，她不会回去当他的助理，她喜欢教书和执教。",
+   "anchor": "Not as your assistant. I like teaching and coaching.",
+   "start": 2337,
+   "end": 2389
+  },
+  {
+   "fact": "Whitney 对哥哥说她想他，但她需要比替他跑腿更有意义的事。",
+   "anchor": "I miss you, but I need more to do than running your errands",
+   "start": 2739,
+   "end": 2798
+  },
+  {
+   "fact": "Grady 把训练改成「冰球训练营」式强度，认为吃不了苦的孩子不如现在退出。",
+   "anchor": "This game is hard work. If they aren’t willing to put in the effort and work through their mental blocks, then it’s better they quit now.",
+   "start": 4973,
+   "end": 5110
+  },
+  {
+   "fact": "Whitney 认为孩子们当然要努力，但更需要重新找回热爱这项运动的原因。",
+   "anchor": "They have to put in the work, of course, but they also need inspiration.",
+   "start": 6034,
+   "end": 6106
+  },
+  {
+   "fact": "训练结束后 Conrad 靠在她车边，说等不及想见她，想约她今晚一起待着。",
+   "anchor": "I couldn’t wait to see you again, and I was hoping I could convince you to hang out tonight.",
+   "start": 6924,
+   "end": 7016
+  },
+  {
+   "fact": "Whitney 笑着问他有什么打算，并叫他「Charming」。",
+   "anchor": "What’d you have in mind, Charming?",
+   "start": 7247,
+   "end": 7281
+  }
+ ]
+}
