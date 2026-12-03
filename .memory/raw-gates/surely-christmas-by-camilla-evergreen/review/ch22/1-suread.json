@@ -1,0 +1,49 @@
+{
+ "book": "surely-christmas-by-camilla-evergreen",
+ "chapter": "ch22",
+ "text": "notes/books/novels/surely-christmas-by-camilla-evergreen/text/ch22_chapter_22.txt",
+ "facts": [
+  {
+   "fact": "罗西尔先生（Mr. Rosier）当面告知女儿 December：他无权更改她的选择，理由是「这不是我们的人生」。",
+   "anchor": "“It’s not our life you’re living.”",
+   "start": 1259,
+   "end": 1293
+  },
+  {
+   "fact": "罗西尔先生对 December 宣布：他和妻子不再挡在她与她想过的生活之间，可以不给无条件支持，但永远给无条件的爱。",
+   "anchor": "we will always offer unconditional love",
+   "start": 2514,
+   "end": 2553
+  },
+  {
+   "fact": "罗西尔先生转向 Wynnter 说：一周后 Wynnter 就是他的女婿，但他仍不认可这段关系，要 Wynnter 尽力证明配得上他女儿。",
+   "anchor": "if you’re to become my son-in-law in a week",
+   "start": 2975,
+   "end": 3018
+  },
+  {
+   "fact": "December 与父母共处整整四小时后，在 Wynnter 开卡车送她回家的路上先睡着了。",
+   "anchor": "After spending four straight hours with her parents",
+   "start": 4105,
+   "end": 4156
+  },
+  {
+   "fact": "Wynnter 追述：他与 December 的一切始于十年九个月十三天前。",
+   "anchor": "ten years, nine months, and thirteen days ago",
+   "start": 5848,
+   "end": 5893
+  },
+  {
+   "fact": "Wynnter 说圣诞节当天他与 December 将正式成为夫妻，婚礼只剩等待圣诞到来。",
+   "anchor": "December and I will finally become husband and wife",
+   "start": 5768,
+   "end": 5819
+  },
+  {
+   "fact": "Wynnter 清点婚礼进度：装饰已到位、December 的礼服合身、餐食已定、蛋糕已确认、请柬已发出、回执已收到。",
+   "anchor": "The invitations are sent, and the RSVPs are in.",
+   "start": 5555,
+   "end": 5602
+  }
+ ]
+}

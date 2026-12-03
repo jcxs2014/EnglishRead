@@ -1,0 +1,49 @@
+{
+ "book": "surely-christmas-by-camilla-evergreen",
+ "chapter": "ch23",
+ "text": "notes/books/novels/surely-christmas-by-camilla-evergreen/text/ch23_epilogue.txt",
+ "facts": [
+  {
+   "fact": "Wynnter 订到了通常在当天闭馆的豪华婚礼大厅，婚礼在此举行",
+   "anchor": "the grand wedding hall Wynnter managed to book",
+   "start": 175,
+   "end": 221
+  },
+  {
+   "fact": "新娘自称与 Wynn 初见对视至今正好十年九个月零二十天",
+   "anchor": "ten years, nine months, and twenty days ago",
+   "start": 667,
+   "end": 710
+  },
+  {
+   "fact": "父亲把 December 交给 Wynnter，Wynnter 的手覆上她的手",
+   "anchor": "When he passes me off and Wynnter’s hands cover mine",
+   "start": 3124,
+   "end": 3176
+  },
+  {
+   "fact": "父亲说以她为荣时落泪，这是 December 第一次见父亲哭",
+   "anchor": "it is the first time I have ever seen my father cry",
+   "start": 2542,
+   "end": 2593
+  },
+  {
+   "fact": "主婚人以全名 Devina Jewel Rosier 与 Wynnter Gray Winslow 主持结婚誓词",
+   "anchor": "Do you, Devina Jewel Rosier, take Wynnter Gray Winslow",
+   "start": 3772,
+   "end": 3826
+  },
+  {
+   "fact": "主婚人凭佐治亚州授予的权力宣布二人成为夫妻",
+   "anchor": "By the power vested in me by the state of Georgia",
+   "start": 4007,
+   "end": 4056
+  },
+  {
+   "fact": "December 答应让 Wynnter 吻她，条件是他承诺余生长久且频繁地吻她",
+   "anchor": "promise to kiss me long and often for the rest of my life",
+   "start": 4437,
+   "end": 4494
+  }
+ ]
+}

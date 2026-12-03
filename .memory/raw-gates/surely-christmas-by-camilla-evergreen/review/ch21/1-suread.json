@@ -1,0 +1,55 @@
+{
+ "book": "surely-christmas-by-camilla-evergreen",
+ "chapter": "ch21",
+ "text": "notes/books/novels/surely-christmas-by-camilla-evergreen/text/ch21_chapter_21.txt",
+ "facts": [
+  {
+   "fact": "圣诞装饰“浓汤巡回”的最后一站是Devina与Wynnter的家，此前已依次去过Winslow夫妇家、Leeann家、August家，均无意外",
+   "anchor": "the last stop on our decoration soup hop",
+   "start": 190,
+   "end": 230
+  },
+  {
+   "fact": "Wynnter（August的哥哥）叫站在梯子上挂花环的August下来、说她不注意安全，August不情愿地自己下梯，她丈夫等她站稳才放松",
+   "anchor": "August sees herself down the ladder",
+   "start": 1246,
+   "end": 1281
+  },
+  {
+   "fact": "Devina的母亲读完女儿写给父母的信后向她道歉，说他们本想让她为“完整的人生”做准备，却让自己的信念把她限制成这样",
+   "anchor": "I’m so sorry we’ve made you feel this way.",
+   "start": 2266,
+   "end": 2308
+  },
+  {
+   "fact": "Devina的父母另给了她四页“comments and concerns”（意见与忧虑），她尚未阅读，并且害怕去读",
+   "anchor": "the four pages of comments and concerns she gave me",
+   "start": 3509,
+   "end": 3560
+  },
+  {
+   "fact": "Wynnter原打算给Devina建一座城堡，她说不要，于是他改为来年春天加建一座图书室附楼",
+   "anchor": "adding on a library annex come spring",
+   "start": 6971,
+   "end": 7008
+  },
+  {
+   "fact": "Devina的父亲在回信中不写论证自己正确的文章，而是列出她若判断错误时必须考虑的事项，问她能否承受那种后果",
+   "anchor": "outlined all the things I’ll need to consider",
+   "start": 9239,
+   "end": 9284
+  },
+  {
+   "fact": "Wynnter敲着父亲信中列出的“丈夫必备特质”要点清单，说自己欣赏用要点列表的人",
+   "anchor": "I value a guy who uses bullet points.",
+   "start": 9932,
+   "end": 9969
+  },
+  {
+   "fact": "距（婚礼）还有十天，Devina对Wynnter说“明天就进入个位数”",
+   "anchor": "Tomorrow, we’re in single digits.",
+   "start": 12502,
+   "end": 12535
+  }
+ ]
+}
