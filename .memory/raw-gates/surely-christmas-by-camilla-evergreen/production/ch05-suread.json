@@ -1,0 +1,55 @@
+{
+ "book": "surely-christmas-by-camilla-evergreen",
+ "chapter": "ch05",
+ "text": "notes/books/novels/surely-christmas-by-camilla-evergreen/text/ch05_chapter_5.txt",
+ "facts": [
+  {
+   "fact": "母亲把 December 打扮成洋娃娃，教她见 Forrest 时要笑得漂亮、举止优雅、动作缓慢轻巧。",
+   "anchor": "primping and polishing me until I feel more doll than human",
+   "start": 192,
+   "end": 251
+  },
+  {
+   "fact": "母亲让她「做自己」，却把读书、做白日梦、和「人不错但整体古怪」的朋友相处的时间排除在外。",
+   "anchor": "Be yourself when you aren’t reading",
+   "start": 753,
+   "end": 788
+  },
+  {
+   "fact": "母亲安慰她说爱情是可以选择的：「爱是一种选择，所以选一个好的。」",
+   "anchor": "Love’s a choice, so make a good one",
+   "start": 2206,
+   "end": 2241
+  },
+  {
+   "fact": "December 告诉 Forrest，母亲在她来之前警告她注意吃相，怕对方不喜欢吃得多的女人。",
+   "anchor": "be careful about how much I ate tonight",
+   "start": 8074,
+   "end": 8113
+  },
+  {
+   "fact": "Forrest 一头墨绿色头发，喉部绕着树的剪影纹身，笑起来很甜。",
+   "anchor": "A slim silhouette of trees circle his throat",
+   "start": 3989,
+   "end": 4033
+  },
+  {
+   "fact": "Forrest 一见面就坦白自己「完全爱上了别人」——Fawn Flynn。",
+   "anchor": "completely in love with someone else",
+   "start": 7256,
+   "end": 7292
+  },
+  {
+   "fact": "Forrest 提议两人假恋爱：他借机留在城里追 Fawn，December 借他挡住父母安排的其他对象。",
+   "anchor": "We fake date and scheme",
+   "start": 13746,
+   "end": 13769
+  },
+  {
+   "fact": "Forrest 说他的朋友 Emmet 黑进他在相亲网站的账号恶作剧，才误打误撞把他和 December 配到一起。",
+   "anchor": "Emmet hacked into my account",
+   "start": 12318,
+   "end": 12346
+  }
+ ]
+}
