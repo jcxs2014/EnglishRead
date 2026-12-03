@@ -1,0 +1,55 @@
+{
+ "book": "taking-sides-by-rebecca-jenshak",
+ "chapter": "ch06",
+ "text": "notes/books/novels/taking-sides-by-rebecca-jenshak/text/ch06_chapter_5.txt",
+ "facts": [
+  {
+   "fact": "叙事时间跳到四个月后，冰球赛季已经开始。",
+   "anchor": "Four months later",
+   "start": 25,
+   "end": 42
+  },
+  {
+   "fact": "球队开季九场赢下七场，两场失利各有原因（点球大战、四人肠胃炎缺阵）。",
+   "anchor": "We’ve won seven out of the nine games played so far",
+   "start": 573,
+   "end": 624
+  },
+  {
+   "fact": "叙述者把与 Whitney 的那次约会钉在自己糟糕约会清单的最末位。",
+   "anchor": "Whitney somehow cemented herself on a long list of bad dates as the absolute worst.",
+   "start": 1483,
+   "end": 1566
+  },
+  {
+   "fact": "Hannah 在酒吧里宣布又替 Shep 找到了一个对象，队友说这已是第四五次。",
+   "anchor": "“I found someone for you.”",
+   "start": 3440,
+   "end": 3466
+  },
+  {
+   "fact": "Shep 以赛季刚开始为由，当面拒绝了 Hannah 的撮合。",
+   "anchor": "“But I’m not interested in dating right now with the season just getting started and all.”",
+   "start": 4242,
+   "end": 4332
+  },
+  {
+   "fact": "Penn 说自己第二天要去看他们夏天帮过的那支高中冰球队的赛季首战。",
+   "anchor": "I thought I’d go watch the Moonshot High School hockey team play their first game.",
+   "start": 6660,
+   "end": 6742
+  },
+  {
+   "fact": "Penn 告知 Shep 二队（JV）比赛六点开始，等于给了他一个去见她的时间。",
+   "anchor": "“JV game starts at six,”",
+   "start": 8252,
+   "end": 8276
+  },
+  {
+   "fact": "D-Low 直接点破 Shep 的不自在源自那位只约会过一次、此后绝口不提的冰球教练。",
+   "anchor": "“Does your obvious discomfort have anything to do with the hot hockey coach who you went out with on one date and refused to speak about ever again?”",
+   "start": 9000,
+   "end": 9149
+  }
+ ]
+}
