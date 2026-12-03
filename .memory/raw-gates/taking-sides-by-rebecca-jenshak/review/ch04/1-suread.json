@@ -1,0 +1,56 @@
+{
+  "book": "taking-sides-by-rebecca-jenshak",
+  "chapter": "ch04",
+  "source": "text/ch04_chapter_3.txt",
+  "source_len_chars": 22320,
+  "facts": [
+    {
+      "fact": "夏令营最后一天，Conrad 环视冰场：Whitney 带较小的孩子在场地一端做传球训练，较大的孩子跟着 Grady 教练做三打三角落训练。",
+      "anchor": "She has the younger guys doing passing drills at one end while the older kids are with Coach Grady doing three-on-three corner drills.",
+      "start": 662,
+      "end": 796
+    },
+    {
+      "fact": "Penn 调侃 Conrad 整个星期都在盯着 Whitney 教练看，直接问他到底要不要约她出去。",
+      "anchor": "“Who?” Penn mocks, then chuckles as he flings a hand toward the far end of the ice toward Whitney. “The coach. You’ve been staring at her all week.”",
+      "start": 1237,
+      "end": 1385
+    },
+    {
+      "fact": "Conrad 告诉摔倒的 Pepper：自己第一场 NHL 比赛就在偶像面前把球打进了错误的球门。",
+      "anchor": "“In my first NHL game, I scored in the wrong goal in front of my hero.”",
+      "start": 7205,
+      "end": 7276
+    },
+    {
+      "fact": "Penn 把手按在 Conrad 肩上示意他别争，替两人答应了 Grady 的邀请：We’d love to。",
+      "anchor": "Instead, he places a hand on my shoulder and squeezes in a way that tells me not to argue as he says, “We’d love to.”",
+      "start": 11085,
+      "end": 11202
+    },
+    {
+      "fact": "Whitney 向 Conrad 道谢，说她看出他并不想来，但孩子们这周夏令营玩得开心，很大程度上是因为他和 August。",
+      "anchor": "“For coming today. I know you didn’t want to be here, but the kids really enjoyed camp this week in large part because of you and August.",
+      "start": 19029,
+      "end": 19166
+    },
+    {
+      "fact": "Conrad 打断她，只来得及说一句这事和孩子们无关。",
+      "anchor": "But all I get out before we’re overrun with teenage boys is, “It had nothing to do with them.”",
+      "start": 20745,
+      "end": 20839
+    },
+    {
+      "fact": "Conrad 脱口而出约她出去：Do you want to go out with me sometime?",
+      "anchor": "What I go with instead is, “Do you want to go out with me sometime?”",
+      "start": 21571,
+      "end": 21639
+    },
+    {
+      "fact": "Whitney 抓住他的前臂叫他等一下，困惑地点头答应：Yes。",
+      "anchor": "“Wait.” Her fingers wrap around my forearm. A pleasant tingle spreads from her touch. She still wears a confused expression, but she’s nodding. “Yes.”",
+      "start": 22056,
+      "end": 22206
+    }
+  ]
+}

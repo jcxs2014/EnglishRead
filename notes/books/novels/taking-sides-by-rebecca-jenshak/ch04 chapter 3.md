@@ -81,7 +81,7 @@ modified: "2026-12-03"
 **中文理解**：震惊像一盆水泼在她脸上；她眼里那些红色的小光点亮起来，下巴也松了。相比她即将给出的拒绝，更刺痛他的是自己把这件事搞砸得有多难看。
 **关键词**：doused with water / jaw goes slack / bungling this
 **为什么这样写**：她的反应被写成「被泼水」，说明这个邀约完全出乎意料；而他已经提前预演拒绝，把注意力放在自己的笨拙上——这是社交焦虑者的典型扫描方式。
-**读者视角提示**：读者此刻和她一样不知道他会约得这么突然；「the rejection I know is coming」是他的预测，不是事实——下一句就证明他预测错了。
+**读者视角提示**：她不知道他会约得这么突然，读者却已经跟着他的内心准备了好几段；「the rejection I know is coming」是他的预测，不是事实——下一句就证明他预测错了。
 
 > **原句 11:** "A pleasant tingle spreads from her touch. She still wears a confused expression, but she’s nodding. “Yes.”"
 

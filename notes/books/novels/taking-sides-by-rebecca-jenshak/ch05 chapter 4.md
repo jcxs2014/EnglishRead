@@ -81,7 +81,7 @@ modified: "2026-12-03"
 **中文理解**：也许他看了她一眼就决定对她没兴趣；她嘴上说「去他的，我很美」，但又说「我理解」。
 **关键词**：took one look at me / wasn’t really into me / I’m gorgeous
 **为什么这样写**：一句里同时有自我防卫（fuck him, I’m gorgeous）和自我否定（but I get it）——这种自相矛盾正是被冷落时的真实心理；作者不让她单纯愤怒，也不让她单纯自卑。
-**读者视角提示**：注意她把问题归因于自己的外表，而读者知道 Conrad 从第一章起就被她的外表击中——这个反差让她的自我怀疑显得更残忍。
+**读者视角提示**：注意她把问题归因于自己的外表，而读者知道 Conrad 从第二章初见起就被她的外表击中——这个反差让她的自我怀疑显得更残忍。
 
 > **原句 11:** "His phone starts vibrating on the table again and then my obnoxious ringtone starts blasting. I can’t help it, I burst out laughing. I can’t control it, which only makes me laugh harder. “Oh my god, this is the worst date ever.”"
 

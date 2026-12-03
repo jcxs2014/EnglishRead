@@ -1,0 +1,56 @@
+{
+  "book": "taking-sides-by-rebecca-jenshak",
+  "chapter": "ch06",
+  "source": "text/ch06_chapter_5.txt",
+  "source_len_chars": 10109,
+  "facts": [
+    {
+      "fact": "球队开季九场赢七场，一场输在点球大战，另一场有四名球员因肠胃炎缺阵；此时是十一月。",
+      "anchor": "We’ve won seven out of the nine games played so far with one of those losses coming down to a shoot-out and the other coinciding with four of our guys being out with a stomach virus.",
+      "start": 573,
+      "end": 755
+    },
+    {
+      "fact": "Conrad 当晚投进致胜球，是一记让球迷沸腾的压哨球。",
+      "anchor": "I made the winning shot tonight, a buzzer beater that made the fans go wild.",
+      "start": 2238,
+      "end": 2314
+    },
+    {
+      "fact": "Hannah 又要给他介绍对象，Conrad 婉拒，说赛季刚开始，现在不想约会。",
+      "anchor": "“Thank you.” I smile at Hannah. “But I’m not interested in dating right now with the season just getting started and all.”",
+      "start": 4210,
+      "end": 4332
+    },
+    {
+      "fact": "Danny（D-Low）是 Conrad 的室友，也是队友中最了解他的人。",
+      "anchor": "Out of all my teammates, Danny knows me the best. I don’t know if it’s because he’s my roommate and therefore we spend more time together or if it’s just him.",
+      "start": 2928,
+      "end": 3086
+    },
+    {
+      "fact": "Penn 告诉他 JV 比赛明晚六点开始。",
+      "anchor": "“JV game starts at six,” he says only seconds before D-Low returns.",
+      "start": 8252,
+      "end": 8319
+    },
+    {
+      "fact": "Conrad 告诉 Penn，那场约会短到他们连点餐都来不及。",
+      "anchor": "He didn’t press for details, but I told him it didn’t even last long enough for us to order food.",
+      "start": 7627,
+      "end": 7724
+    },
+    {
+      "fact": "Conrad 回想 Whitney 穿黄色连衣裙、深色头发披在肩上的样子，承认她当时真的努力过。",
+      "anchor": "God, she’d looked so gorgeous in that yellow dress with her dark hair falling over her shoulders and that wide smile aimed at me. She tried.",
+      "start": 6979,
+      "end": 7119
+    },
+    {
+      "fact": "D-Low 让 Conrad 讲讲约会出了什么问题，好帮他想办法明晚补救。",
+      "anchor": "“Sure it does. You obviously want to go to the game and see her again. So tell me about this date and what went wrong, so I can come up with a plan for you to fix it tomorrow night.”",
+      "start": 9755,
+      "end": 9937
+    }
+  ]
+}

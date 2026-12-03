@@ -1,0 +1,56 @@
+{
+  "book": "taking-sides-by-rebecca-jenshak",
+  "chapter": "ch05",
+  "source": "text/ch05_chapter_4.txt",
+  "source_len_chars": 32125,
+  "facts": [
+    {
+      "fact": "Whitney 拿到自己的教室和整年合同：教两个班 Geometry、各一节 Algebra I 和 Algebra II，还有她最喜欢的 Statistics，并执教 JV 冰球队。",
+      "anchor": "My very own classroom and a contract for an entire year to teach two classes of Geometry, one period each of Algebra I and Algebra II, and my favorite: Statistics. And of course coaching the JV hockey team.",
+      "start": 2468,
+      "end": 2674
+    },
+    {
+      "fact": "Sloane 是高中图书管理员，也是 Whitney 在教职员中唯一真正的朋友；Whitney 去年秋天以长期代课身份入职。",
+      "anchor": "She’s the high school librarian and my only real friend among the staff. I came in as a long-term sub last fall.",
+      "start": 1734,
+      "end": 1846
+    },
+    {
+      "fact": "Sloane 说自己二十三岁，穿着自己缝的裙子，布料购自她持会员卡的布料店，店主都叫得出她名字。",
+      "anchor": "I’m twenty-three and wearing a dress I sewed myself from hideous fabric I got at the fabric store where I’m a card-carrying member and the woman who owns it knows me by name.",
+      "start": 6383,
+      "end": 6557
+    },
+    {
+      "fact": "Victor 说自己不喜欢别人插手他的事，提出把 Whitney 的薪水翻倍，想让她回去。",
+      "anchor": "“I don’t like people up in my business. Besides, you and I already have a system.” His words are tight and clipped as if gritting his teeth. “I’ll double your salary.”",
+      "start": 12217,
+      "end": 12384
+    },
+    {
+      "fact": "Whitney 从 Victor 进入 NHL 起就替他打理大部分生活事务，最初是大学期间的兼职，后来一直没离开。",
+      "anchor": "I’ve been managing most aspects of his life since he joined the NHL. It started as a part-time gig while I was in college, and somehow, I just never left.",
+      "start": 13615,
+      "end": 13769
+    },
+    {
+      "fact": "Whitney 提前五分钟到 MVP，Conrad 已经站在门口等她。",
+      "anchor": "I get to MVP five minutes early, but Conrad is already waiting for me.",
+      "start": 17362,
+      "end": 17432
+    },
+    {
+      "fact": "邻桌男子为手机的事发火，Conrad 只说了一个 No，声音响亮不容争辩，对方后退了一步。",
+      "anchor": "“No.” For the first time tonight, his voice is loud and clear and leaves no room for argument. It’s only one word, but it has the guy taking a step back and a pleasant chill zipping down my spine.",
+      "start": 30416,
+      "end": 30612
+    },
+    {
+      "fact": "Whitney 离开 MVP，重新立下绝不和冰球运动员约会的规矩，认为不会有好结果。",
+      "anchor": "He nods and then I hightail it out of MVP and vow to go back to my rule of never dating hockey players. Nothing good can possibly come of it.",
+      "start": 31983,
+      "end": 32124
+    }
+  ]
+}
