@@ -1,0 +1,55 @@
+{
+ "book": "a-strange-and-terrible-wonder-by-nichole-louise",
+ "chapter": "ch16",
+ "text": "notes/books/novels/a-strange-and-terrible-wonder-by-nichole-louise/text/ch16_chapter_fifteen.txt",
+ "facts": [
+  {
+   "fact": "议会上 Talbot 公布检验结果：坑里确有部分人骨，没有瘟疫迹象，结论是「他们被熊杀死」，其余都是不必追究的细节。",
+   "anchor": "they were killed by a bear",
+   "start": 5335,
+   "end": 5361
+  },
+  {
+   "fact": "Howe 追问 Talbot 凭什么从实验得出这个结论；Talbot 拒绝向「对本行一无所知的人」解释方法。",
+   "anchor": "I will not explain my methods",
+   "start": 4686,
+   "end": 4715
+  },
+  {
+   "fact": "White 当众问 Manteo：熊能杀死十五个人吗？Manteo 说「有可能」，但他看到的爪痕太大，不可能是熊。",
+   "anchor": "too large to belong to a bear",
+   "start": 5930,
+   "end": 5959
+  },
+  {
+   "fact": "Talbot 宣布殖民者要在 Roanoke 登岸定居，说这是 John Dee 的意愿；White 抗议原计划是去切萨皮克。",
+   "anchor": "Master Dee wishes the planters to resume an English presence",
+   "start": 6804,
+   "end": 6864
+  },
+  {
+   "fact": "White 要 Fernandes 管住 Talbot，Fernandes 却退到墙边说「他不是我的人，我也指挥不了他」——他自己也是刚知道。",
+   "anchor": "He is not my man, and I do not command him",
+   "start": 7141,
+   "end": 7183
+  },
+  {
+   "fact": "Talbot 提醒 White：这些命令来自女王的顾问、也就是女王本人，违抗就是叛国。",
+   "anchor": "would be treason",
+   "start": 7514,
+   "end": 7530
+  },
+  {
+   "fact": "White 最终屈服，说他由女王宠臣 Raleigh 选定来领导这些人，必须执行他们的意志；语气里全是失败。",
+   "anchor": "I cannot disobey the queen",
+   "start": 8200,
+   "end": 8226
+  },
+  {
+   "fact": "Manteo 意识到自己短期内回不了家：英国人需要他这个「两族之间的桥」；他打算一到旧定居点就找独木舟离开。",
+   "anchor": "His life will not be his own",
+   "start": 9763,
+   "end": 9791
+  }
+ ]
+}
