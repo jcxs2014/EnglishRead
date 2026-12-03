@@ -1,0 +1,55 @@
+{
+ "book": "a-strange-and-terrible-wonder-by-nichole-louise",
+ "chapter": "ch44",
+ "text": "notes/books/novels/a-strange-and-terrible-wonder-by-nichole-louise/text/ch44_chapter_forty_three.txt",
+ "facts": [
+  {
+   "fact": "Eleanor 在营房里醒来，Manteo 抱着她、把嘴凑到她耳边说「你不能现在走……Kuwumaras」——那是「我爱你」。",
+   "anchor": "Kuwumaras",
+   "start": 398,
+   "end": 407
+  },
+  {
+   "fact": "Eleanor 问他们怎么找到她的；Manteo 指 Hector，说狗认得她的气味，他们几乎跟不上它。",
+   "anchor": "He knows your scent",
+   "start": 2297,
+   "end": 2316
+  },
+  {
+   "fact": "Manteo 说那东西跑了，也许被他们伤了，但 Talbot 死后他们没停留查看；书也在 Talbot 试图扑火时烧掉了。",
+   "anchor": "It ran off",
+   "start": 2907,
+   "end": 2917
+  },
+  {
+   "fact": "Wanchese 问那东西能不能被杀；Eleanor 说她不知道能不能杀死这种东西，但她相信它现在是血肉之躯，必须试一试。",
+   "anchor": "now flesh and blood",
+   "start": 7148,
+   "end": 7167
+  },
+  {
+   "fact": "他们清点武器：Wanchese 的刀与弓、一支短火枪、White 的手枪；Manteo 把枪递给 Eleanor，说「它是你的」。",
+   "anchor": "It is yours",
+   "start": 7633,
+   "end": 7644
+  },
+  {
+   "fact": "Wanchese 推门进来，说风刮倒了一棵树，他们已经把树干搬回来，Robert 正在生火，准备烧挖一条新独木舟。",
+   "anchor": "The wind has downed a tree",
+   "start": 5028,
+   "end": 5054
+  },
+  {
+   "fact": "Eleanor 问 Robert 是否还是他自己；Wanchese 说他很安静，但大概在预料之中。出屋后 Hector 对 Wanchese 与 Robert 低吼。",
+   "anchor": "He is quiet",
+   "start": 5281,
+   "end": 5292
+  },
+  {
+   "fact": "Eleanor 追问 Manteo 在她醒来前用母语说了什么；他解释「Kuwumaras」的意思时，她抬起嘴凑向他——门突然开了，两人跳开。",
+   "anchor": "She lifts her mouth to his",
+   "start": 4896,
+   "end": 4922
+  }
+ ]
+}
