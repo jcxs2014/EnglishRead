@@ -1,0 +1,55 @@
+{
+ "book": "a-strange-and-terrible-wonder-by-nichole-louise",
+ "chapter": "ch32",
+ "text": "notes/books/novels/a-strange-and-terrible-wonder-by-nichole-louise/text/ch32_chapter_thirty_one.txt",
+ "facts": [
+  {
+   "fact": "Manteo 在 Stafford 的小屋里醒来，Jane 告诉他 White 已经离岛三天；Eleanor 没把 Manteo 在这里、以及他说 Stafford 船员「没了」的事告诉丈夫。",
+   "anchor": "Governor White departed three days ago",
+   "start": 830,
+   "end": 868
+  },
+  {
+   "fact": "Jane 说昨晚一部分小艇残骸被冲上岸，是被找贻贝的人发现的；没有找到人，也没有尸体，残骸上有像火烧过的焦痕。",
+   "anchor": "Part of the pinnace washed ashore",
+   "start": 3042,
+   "end": 3075
+  },
+  {
+   "fact": "Manteo 请 Jane 在定居点找几个人，按他族人的方法用火把独木舟烧挖出来；Jane 担心议会起疑，他说议会早晚也要用独木舟打猎或贸易。",
+   "anchor": "burn out a canoe",
+   "start": 5101,
+   "end": 5117
+  },
+  {
+   "fact": "夜里 Manteo 溜到坟地，把 White 立在 Tesicqueo 坟上的十字架拔起来扔进树林，用母语说「原谅我，表弟」；他唯一的安慰是 Eleanor 与 Jane 让那枚 kiwasa 随葬。",
+   "anchor": "pull up the cross",
+   "start": 6798,
+   "end": 6815
+  },
+  {
+   "fact": "Manteo 从坟后树丛取回 Talbot 的皮袋时，听到树枝断裂，转身正撞上 Eleanor；两人一起回 Stafford 的小屋。",
+   "anchor": "face-to-face with Eleanor Dare",
+   "start": 7902,
+   "end": 7932
+  },
+  {
+   "fact": "他们打开 Talbot 的书：页面上是奇怪的符号，Eleanor 发现书页底部的符号似乎对应英文字母；Manteo 把袭击小艇的经过全部告诉了她。",
+   "anchor": "correspond with English letters",
+   "start": 10220,
+   "end": 10251
+  },
+  {
+   "fact": "Manteo 推测：Lyon 号平安离开，而小艇遭袭，是因为 Stafford 的船员先为搁浅争吵、打架——那东西是被争斗引来的；他说否则就只能归因于「英国人对我下的咒」。",
+   "anchor": "drawn by the fighting",
+   "start": 11299,
+   "end": 11320
+  },
+  {
+   "fact": "谈到 George Howe，Manteo 说他也许只是倒霉撞上了它；谈到 Talbot，他说 Talbot 肯定是激怒或召唤了它，但真正目的不明。",
+   "anchor": "provoked or called it",
+   "start": 11592,
+   "end": 11613
+  }
+ ]
+}
