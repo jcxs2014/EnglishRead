@@ -138,7 +138,7 @@ modified: "2026-12-03"
 
 **中文理解**：祖母说：你不是 Sister，不是先知，也不是萨满；你像我；你是女巫。
 
-**关键词**：not a Sister / like me / A sorceress
+**关键词**：aren’t a Sister / like me / A sorceress
 
 **为什么这样写**：三个否定把她的身份一层层剥掉，最后落到「A sorceress」；没有解释、没有安慰，命名本身就是判决。
 
