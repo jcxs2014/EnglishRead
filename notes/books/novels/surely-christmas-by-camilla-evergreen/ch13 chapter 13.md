@@ -6,7 +6,7 @@ modified: "2026-12-03"
 # 13. Chapter 13
 
 ## 本章导航
-- **一句话概括**：Wynnter 带 December 去 Mistlemore 的 Gingerbread Mansion 圣诞展：她在门口与 August 尖叫相拥，全家到齐，看到飘雪时他在窗边吻了她。
+- **一句话概括**：Wynnter 带 December 去 Mistlemore 的 Gingerbread Mansion 圣诞展：她在停车场与 August 尖叫相拥，全家到齐，看到飘雪时他在窗边吻了她。
 - **情感弧线位置**：全书最像「约会」的一章——没有冲突，只有节庆、家人和一场雪；它是暴风雨前的最后一段纯甜。
 - **Tropes 兑现/反转**：「圣诞约会」兑现为姜饼屋展与飘雪；「吃醋哥哥」被 One Direction 梗拆成家庭喜剧；「灰姑娘进城」反转成她从小住庄园，却第一次为姜饼屋兴奋。
 - **人物弧线**：Wynnter 第一次公开承认「我一分钟不见她就像十年」；December 第一次以「家人」身份参加她从小被排除的节庆。

@@ -6,7 +6,7 @@ modified: "2026-12-03"
 # 18. Chapter 18
 
 ## 本章导航
-- **一句话概括**：母亲真的出现在试蛋糕现场；母女第一次像成年人一样谈话——她道歉、请求重新考虑，December 拒绝，但换来母亲承诺「只要婚礼在圣诞，我们总有一个人到场」。
+- **一句话概括**：母亲真的出现在试蛋糕现场；母女第一次面对面像成年人一样谈话——她道歉、请求重新考虑，December 拒绝，但换来母亲承诺「只要婚礼在圣诞，我们总有一个人到场」。
 - **情感弧线位置**：全书母女线的第一次松动——不是和解，是停火；甜里带酸，卡在「她来了」与「她仍不接受」之间。
 - **Tropes 兑现/反转**：「恶母」反转成会道歉、会哭的母亲；「试蛋糕」兑现为三种口味与抢食喜剧；「私奔女儿」反转成她主动解释「这不是叛逆」。
 - **人物弧线**：December 第一次对母亲说完整句「我的信念和你们不同」；母亲第一次承认「我们纠过头了」，并给出可执行的承诺。
@@ -38,7 +38,7 @@ modified: "2026-12-03"
 
 **中文理解**：她皱眉解释：他其实没有什么脾气。那天是我第一次见他真的发火。大多数时候，他的情绪相当稳定。
 **关键词**：doesn’t really have a temper、first time、actually mad、fairly consistent
-**为什么这样写**：她没有否认那次发火，只把它放回比例里：第一次、唯一一次、平时稳定。作者让她用「consistent」这种近乎临床的词替爱人辩护，反而更可信。
+**为什么这样写**：她没有否认那次发火，只把它放回比例里：第一次、那天、平时稳定。作者让她用「consistent」这种近乎临床的词替爱人辩护，反而更可信。
 **读者视角提示**：注意她的诚实：她没说「他不会生气」，说的是「他只失控过一次」。这份精确是她的证词力量所在。
 
 > **原句 5:** "Her jaw locks, but she nods. “Your father and I managed to clear my afternoon. He couldn’t get away, but so long as this plan of yours to be married on Christmas persists, one of us will be here with you. For everything.”"

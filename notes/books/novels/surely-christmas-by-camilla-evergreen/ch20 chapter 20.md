@@ -24,7 +24,7 @@ modified: "2026-12-03"
 
 **中文理解**：他说：一切都危险。你可能在公路上出车祸翻下悬崖；飞机可能在我们头顶故障砸下来；深夜可能起火，在你醒来前烧掉整栋房子；闪电可能劈下来；你走出精品店时，可能正好有只母熊带着崽在市中心闲逛。生活就是危险的——但这不代表我不过它。
 **关键词**：Everything’s dangerous、malfunction、engulf、Life’s dangerous、live it
-**为什么这样写**：六个「可能」排成一份荒诞的风险清单，最后用一句「生活就是危险的」全部推翻。作者让 Wynnter 用父亲的语言（列举风险）反击父亲的世界观，逻辑上无懈可击，语气上又粗又直。
+**为什么这样写**：五个「可能」排成一份荒诞的风险清单，最后用一句「生活就是危险的」全部推翻。作者让 Wynnter 用父亲的语言（列举风险）反击父亲的世界观，逻辑上无懈可击，语气上又粗又直。
 **读者视角提示**：注意最后一句「Doesn't mean I'm not gonna live it」：这不是鲁莽，是一种选择。整本书的主题可以缩成这一句。
 
 > **原句 3:** "“I’m talking now.” Throwing my arm out toward the sidewalk, I reference the giant back pacing away. “That sweet man knows one word from him is all it would take to stop me from bothering with you ever again."
@@ -81,7 +81,7 @@ modified: "2026-12-03"
 **中文理解**：母亲说：上周我还不会相信你。她放松下来：今晚我信。
 **关键词**：Last week、wouldn’t have believed、Tonight、I do
 **为什么这样写**：一句时间对比，把整本书的母女/岳婿关系推进一格：不是「我一直相信你」，是「我改了看法」。这份迟来的信任比任何热情都真实。
-**读者视角提示**：注意她说「Tonight, I do」时没有加条件：这是母亲第一次无条件地给出一点信任。记住这一刻，结尾的婚礼会检验它。
+**读者视角提示**：注意她说「Tonight, I do」时没有加条件：这是母亲第一次明确说出信任。记住这一刻，结尾的婚礼会检验它。
 
 ## 本章词汇
 ### ⭐⭐⭐ 高级

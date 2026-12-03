@@ -38,7 +38,7 @@ modified: "2026-12-03"
 
 **中文理解**：她想要的生活，是满是自己双手做出来的东西；被一种毫不抱歉的爱包住；她的快乐要像常青树——在她觉得最像自己的那个名字的季节里。
 **关键词**：my own two hands、unapologetic love、evergreen、the name that feels the most like me
-**为什么这样写**：三个 I want 是她的人生宣言：劳动、爱、常青的快乐。evergreen 双关：既是常青树，也是她的姓 Evergreen？不——作者姓 Evergreen，这里是「常青」与书名季节的呼应，也回到 December 这个名字。
+**为什么这样写**：三个 I want 是她的人生宣言：劳动、爱、常青的快乐。evergreen 是双关：既是冬日常青的树，也指向她名字所属的季节——冬天；「最像我的那个名字」就是 December。
 **读者视角提示**：注意「unapologetic」：不是「完美」的爱，是「不必道歉」的爱。她要的从来不是无瑕，是坦然。
 
 > **原句 5:** "Nipping, he murmurs, “Gladly,” then he robs me of air as though he has been starved of it for ten years, nine months, twenty days…and counting."
