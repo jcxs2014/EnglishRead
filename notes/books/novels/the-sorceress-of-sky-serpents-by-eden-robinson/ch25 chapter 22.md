@@ -103,7 +103,7 @@ modified: "2026-12-03"
 | exultation | 狂喜，欢腾 | I would have been happy for anything, but I feel an exultation that makes me giddy. |
 | hulking | 笨重的，庞大的 | I have a confused moment where I see myself, my human eyes, my repulsive skin, and then I catch a first sight of my spirit, a hulking figure as large as two men, white as snow with black stripes and fangs that curve past its chin. |
 | stealthy | 鬼鬼祟祟的，悄无声息的 | I sense it moving around me, a stealthy circle. |
-| emphatically | 强调地，断然地 | “No,” she signs emphatically. |
+| emphatically | 强调地，断然地 | <no> she signs emphatically. |
 | seething | 翻腾的，沸腾的（情绪） | I go to Lift, the jealousy seething in me even though I hate how upset she is. |
 
 ### ⭐⭐ 进阶
