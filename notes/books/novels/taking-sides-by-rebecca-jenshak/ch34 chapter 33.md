@@ -25,7 +25,7 @@ modified: "2026-12-03"
 **中文理解**：Hannah 说，如果有人对她妹妹说那些话，她会有很强烈的反应。
 **关键词**：my sister / very strong reaction
 **为什么这样写**：她没有直接骂他，而是把场景换成「我妹妹」；一旦换成自己的家人，道理就变得不需要解释。
-**读者视角提示**：注意她说这话时是「pained」的表情——她不是在审判，而是在替 Whitney 说话；这也解释了她为什么是唯一不给他打包票的人。
+**读者视角提示**：注意她说这话时是「pained」的表情——她不是在审判，而是在替 Whitney 说话；这也解释了她为什么是少数不给他打包票的人。
 
 > **原句 3:** "Their mom left and their dad is a prick. All they’ve had is each other."
 

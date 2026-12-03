@@ -31,7 +31,7 @@ modified: "2026-12-03"
 
 **中文理解**：她说自己想生下孩子；他可以决定参与多少，甚至完全不参与。
 **关键词**：want to have it / as involved or uninvolved / as you want
-**为什么这样写**：她把自己的决定和 his 选择分开：孩子她要，但不拿孩子绑他；「uninvolved」这个词很冷静，也很残忍。
+**为什么这样写**：她把自己的决定和他的选择分开：孩子她要，但不拿孩子绑他；「uninvolved」这个词很冷静，也很残忍。
 **读者视角提示**：注意她先说自己要，再给他自由——这不是试探，而是她真的做好了独自承担的准备；正因如此，他后面的「on board」才显得珍贵。
 
 > **原句 4:** "He laughs, but I can’t tell if he’s happy or upset until his lips pull into another wide smile. “I’m on board. I’m so on board.”"

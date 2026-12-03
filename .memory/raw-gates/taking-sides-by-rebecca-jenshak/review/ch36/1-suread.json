@@ -1,0 +1,56 @@
+{
+  "book": "taking-sides-by-rebecca-jenshak",
+  "chapter": "ch36",
+  "source": "text/ch36_chapter_35.txt",
+  "source_len_chars": 9544,
+  "facts": [
+    {
+      "fact": "Galaxy 第一个滑过来拥抱康拉德，并拍了他后背两下。",
+      "anchor": "“Congratulations.” Galaxy is the first to skate over to me and pull me into a hug. He slaps me on the back twice.",
+      "start": 33,
+      "end": 146
+    },
+    {
+      "fact": "特拉维斯兴奋地自荐当保姆，还想教小 Shep 各种事。",
+      "anchor": "“I am a great babysitter. Whenever you and Whitney need some alone time, I’m your guy. I cannot wait to teach little Shep all sorts of things.",
+      "start": 794,
+      "end": 936
+    },
+    {
+      "fact": "康拉德点头，判断球队不会交易维克多；自禁赛以来联盟里的交易传闻一直很多。",
+      "anchor": "I nod. I guess that means they aren’t going to trade him. Speculation around the league has been rampant since his suspension.",
+      "start": 2724,
+      "end": 2850
+    },
+    {
+      "fact": "维克多从后裤袋掏出一张撕下的纸给康拉德，上面写着他的号码，以备惠特尼需要。",
+      "anchor": "He pulls a piece of torn paper from his back pocket and hands it to me. I unfold it as he says, “My number. In case she needs anything.”",
+      "start": 3457,
+      "end": 3593
+    },
+    {
+      "fact": "维克多告诉康拉德：惠特尼今天要告诉他们的父亲，他先来提醒可能不顺。",
+      "anchor": "“She’s telling our dad today. I’m not sure what he’ll say, but just in case it doesn’t go well, I thought you should know.”",
+      "start": 3896,
+      "end": 4019
+    },
+    {
+      "fact": "康拉德前一晚已告诉父母，他们很兴奋，已在计划来看房、找第二住所。",
+      "anchor": "We told my parents last night. They were as thrilled as I expected them to be and are already planning a visit to look at possible second home options.",
+      "start": 4022,
+      "end": 4173
+    },
+    {
+      "fact": "惠特尼说父亲的反应不算热情，但本来可能更糟；她认为父亲对她的期待太低，不太关心她的未来。",
+      "anchor": "“Eh . . . he wasn’t thrilled, but it could have gone worse. To be honest, I think his bar for me is so low that my future doesn’t really concern him.”",
+      "start": 7700,
+      "end": 7850
+    },
+    {
+      "fact": "康拉德对惠特尼说他爱她，爱她超过自己以为能爱任何人。",
+      "anchor": "“I love you. You know that, right? I love you more than I thought it was possible to love someone. And more than I think I’m capable of loving anyone else.”",
+      "start": 8517,
+      "end": 8673
+    }
+  ]
+}

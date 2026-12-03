@@ -1,0 +1,56 @@
+{
+  "book": "taking-sides-by-rebecca-jenshak",
+  "chapter": "ch34",
+  "source": "text/ch34_chapter_33.txt",
+  "source_len_chars": 10714,
+  "facts": [
+    {
+      "fact": "汉娜告诉鲁比：维克多发现惠特尼和康拉德在一起，双方大吵了一架。",
+      "anchor": "“Victor found out they were together, and they had a big blowup.”",
+      "start": 493,
+      "end": 558
+    },
+    {
+      "fact": "康拉德复述自己骂维克多的话：所有人都恨他、把他当笑话，连他的父亲都觉得他可怜。",
+      "anchor": "“I don’t remember my exact words, but I said everyone hates him and thinks he’s a joke and that even his dad, who I know is a sore spot for him, thinks he’s pathetic.”",
+      "start": 1607,
+      "end": 1774
+    },
+    {
+      "fact": "惠特尼当时说维克多在受伤，她需要确认康拉德不会每次被挑衅都降到维克多的层次，然后去找弟弟。",
+      "anchor": "“She said that he was hurting and that she needed to know I wasn’t going to stoop to his level every time he picked a fight with me. Then she went to find her brother.",
+      "start": 2471,
+      "end": 2638
+    },
+    {
+      "fact": "汉娜提醒康拉德：若有人对她妹妹说那些话，她会有很强烈的反应。",
+      "anchor": "If someone said those things to my sister, I would have a very strong reaction.",
+      "start": 4128,
+      "end": 4207
+    },
+    {
+      "fact": "康拉德说迟早会求婚，但不愿在两人关系糟糕时带着戒指上门，要等她像他一样确定。",
+      "anchor": "“Eventually, yeah, but I don’t want to show up with a ring when we’re in a bad place. I want to ask her when she’s as sure about me as I am about her.”",
+      "start": 7323,
+      "end": 7474
+    },
+    {
+      "fact": "康拉德敲惠特尼家的门，开门的是维克多，他才意识到自己没考虑过这种情况。",
+      "anchor": "when the door opens and it’s Victor on the other side, I realize I didn’t consider this.",
+      "start": 8788,
+      "end": 8876
+    },
+    {
+      "fact": "康拉德对维克多说：他爱惠特尼，若还没把事彻底搞砸，就会尽一切努力留在她的生活里。",
+      "anchor": "“I am in love with your sister. And if I haven’t already epically fucked things up, then I’m going to do everything I can to be in her life.”",
+      "start": 9760,
+      "end": 9901
+    },
+    {
+      "fact": "惠特尼出现在她的车旁，康拉德转身看到她。",
+      "anchor": "I whirl around to find Whitney standing next to her car.",
+      "start": 10183,
+      "end": 10239
+    }
+  ]
+}

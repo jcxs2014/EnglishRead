@@ -1,0 +1,56 @@
+{
+  "book": "taking-sides-by-rebecca-jenshak",
+  "chapter": "ch35",
+  "source": "text/ch35_chapter_34.txt",
+  "source_len_chars": 7435,
+  "facts": [
+    {
+      "fact": "康拉德走向惠特尼，接过她的书包。",
+      "anchor": "My stomach flips and twists as I stare at Conrad. He comes forward and takes my school bag from me.",
+      "start": 33,
+      "end": 132
+    },
+    {
+      "fact": "维克多离开去散步，临走说惠特尼需要什么就喊他，他不会走远。",
+      "anchor": "His gaze flicks to me at the last second. “If you need anything, holler. I won’t go far.”",
+      "start": 1486,
+      "end": 1575
+    },
+    {
+      "fact": "康拉德道歉：他用惠特尼私下告诉他的事去伤害维克多，也因此伤害了她。",
+      "anchor": "I used the things you told me in confidence to hurt him. And in turn, I hurt you.",
+      "start": 2362,
+      "end": 2443
+    },
+    {
+      "fact": "惠特尼重复告诉康拉德她怀孕了，并说明孩子是他的。",
+      "anchor": "“I’m pregnant,” I repeat. “And it’s yours. In case that wasn’t clear.”",
+      "start": 3602,
+      "end": 3672
+    },
+    {
+      "fact": "惠特尼说她想要这个孩子，康拉德可以决定参与多少或不参与。",
+      "anchor": "“I know this is a shock. I’ve had some time to adjust and. . . . I want to have it. And you can be as involved or uninvolved as you want.”",
+      "start": 4024,
+      "end": 4162
+    },
+    {
+      "fact": "康拉德笑着说自己完全支持。",
+      "anchor": "He laughs, but I can’t tell if he’s happy or upset until his lips pull into another wide smile. “I’m on board. I’m so on board.”",
+      "start": 4295,
+      "end": 4423
+    },
+    {
+      "fact": "护士根据末次月经推算预产期为八月十二日。",
+      "anchor": "“Okay. That puts your due date as August twelfth.” Her dimples deepen as she smiles at us.",
+      "start": 6053,
+      "end": 6143
+    },
+    {
+      "fact": "惠特尼给出受孕日期后，护士把预产期改为七月二十九日。",
+      "anchor": "“Okay, that makes your due date July twenty-nine,” the nurse says.",
+      "start": 7064,
+      "end": 7130
+    }
+  ]
+}
