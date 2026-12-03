@@ -1,0 +1,49 @@
+{
+ "book": "the-sorceress-of-sky-serpents-by-eden-robinson",
+ "chapter": "ch24",
+ "text": "notes/books/novels/the-sorceress-of-sky-serpents-by-eden-robinson/text/ch24_chapter_21.txt",
+ "facts": [
+  {
+   "fact": "祖母的鬼魂说这本该落在她身上，是「他」发现了真相。",
+   "anchor": "I’m sorry this lands on you",
+   "start": 424,
+   "end": 451
+  },
+  {
+   "fact": "幻象中祖母跳崖，被身后的男人抓住，坠崖而死。",
+   "anchor": "tumble to her death",
+   "start": 656,
+   "end": 675
+  },
+  {
+   "fact": "祖母催她去魔鬼棒灌木丛的空心树，说时间不多了。",
+   "anchor": "Go to the thicket of devil’s club",
+   "start": 2722,
+   "end": 2755
+  },
+  {
+   "fact": "幻象中母亲被天蛇烧成灰，战船沉没。",
+   "anchor": "she evaporates into ash",
+   "start": 1540,
+   "end": 1563
+  },
+  {
+   "fact": "祖母报出冬港 1342 人等各聚落的人口。",
+   "anchor": "One thousand, three hundred and forty-two souls",
+   "start": 2074,
+   "end": 2121
+  },
+  {
+   "fact": "祖母说 Atlaleedis 一倒，就没人能闭合裂缝，世界会继续疯狂。",
+   "anchor": "no one will close the rift",
+   "start": 2551,
+   "end": 2577
+  },
+  {
+   "fact": "章末她自己也坠入幻象中的坠落。",
+   "anchor": "Falling through the air",
+   "start": 3137,
+   "end": 3160
+  }
+ ]
+}
