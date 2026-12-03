@@ -1,0 +1,55 @@
+{
+ "book": "a-strange-and-terrible-wonder-by-nichole-louise",
+ "chapter": "ch02",
+ "text": "notes/books/novels/a-strange-and-terrible-wonder-by-nichole-louise/text/ch02_chapter_one.txt",
+ "facts": [
+  {
+   "fact": "故事时间与地点：1587 年 1 月，伦敦达勒姆宅（Durham House），Raleigh 的晚宴。",
+   "anchor": "January 1587",
+   "start": 52,
+   "end": 64
+  },
+  {
+   "fact": "Raleigh 当众宣布由画家 John White 出任「Raleigh 城」总督，代他领队。",
+   "anchor": "I have chosen John White as governor",
+   "start": 4615,
+   "end": 4651
+  },
+  {
+   "fact": "Raleigh 计划招募至少两百名殖民者，每人可购五百英亩股份，四月启航。",
+   "anchor": "I would have no less than two hundred planters for the colony, if it can be managed",
+   "start": 7516,
+   "end": 7599
+  },
+  {
+   "fact": "Raleigh 要 Thomas Harriot 留在英格兰完成上次远征的报告，Manteo 将成为唯一译者。",
+   "anchor": "I need ye here. Ye must complete your report of the last expedition",
+   "start": 8779,
+   "end": 8846
+  },
+  {
+   "fact": "Grenville 警告 Wanchese 已为 Pemisapan 之死聚兵，没有士兵护送，殖民者等于去送死。",
+   "anchor": "Wanchese will have gathered an army in retribution for Pemisapan’s death",
+   "start": 7722,
+   "end": 7794
+  },
+  {
+   "fact": "被 Fernandes 激为懦夫后，Grenville 当众咬碎并咽下酒杯，血染牙齿与下巴。",
+   "anchor": "he crunches the glass between his teeth",
+   "start": 12111,
+   "end": 12150
+  },
+  {
+   "fact": "Manteo 看穿自己和 Towaye 被带来赴宴，只是爵士们用来炫耀的「新世界饰品」。",
+   "anchor": "mere accessories like fine jewels and fabrics to garner attention and prestige for the Sirs",
+   "start": 4150,
+   "end": 4241
+  },
+  {
+   "fact": "Raleigh 以「Small things flourish by concord」为殖民口号，Thomas 解释 concord 即「和平」。",
+   "anchor": "Small things flourish by concord",
+   "start": 5392,
+   "end": 5424
+  }
+ ]
+}
