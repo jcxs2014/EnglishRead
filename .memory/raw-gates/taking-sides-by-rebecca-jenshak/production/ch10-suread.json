@@ -1,0 +1,43 @@
+{
+ "book": "taking-sides-by-rebecca-jenshak",
+ "chapter": "ch10",
+ "text": "notes/books/novels/taking-sides-by-rebecca-jenshak/text/ch10_chapter_9.txt",
+ "facts": [
+  {
+   "fact": "Landon 告诉 Whitney 他的笔记本电脑坏了，学校要他先赔钱才给换新的。",
+   "anchor": "My laptop is broken, and the school won’t issue me another until I pay for the damage.",
+   "start": 986,
+   "end": 1072
+  },
+  {
+   "fact": "Sloane 透露 Landon 这学年有几笔未缴费用，而且这已不是他第一次弄坏笔记本电脑。",
+   "anchor": "Landon has several unpaid fees for the year and this isn’t the first laptop he’s damaged. Or the second.",
+   "start": 2677,
+   "end": 2781
+  },
+  {
+   "fact": "Whitney 不相信一向负责的 Landon 会故意弄坏电脑。",
+   "anchor": "I can’t imagine him destroying his laptop on purpose.",
+   "start": 2952,
+   "end": 3005
+  },
+  {
+   "fact": "Whitney 在家看休斯敦对 Moonshot 的比赛，一眼认出穿 7 号球衣的 Conrad。",
+   "anchor": "Conrad is easy to spot in his number seven jersey.",
+   "start": 6382,
+   "end": 6432
+  },
+  {
+   "fact": "她回忆起 Conrad 发现 Victor 是她哥哥时脸上的厌恶。",
+   "anchor": "And the disgust when he realized Victor is my brother.",
+   "start": 6977,
+   "end": 7031
+  },
+  {
+   "fact": "Conrad 事后没有发消息，Whitney 把这当作关系结束的信号。",
+   "anchor": "And I guess the fact that he hasn’t texted tells me all I need to know.",
+   "start": 7863,
+   "end": 7934
+  }
+ ]
+}
