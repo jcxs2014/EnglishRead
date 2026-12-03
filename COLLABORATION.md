@@ -60,6 +60,18 @@ python3 scripts/post_collab.py mine --me "<写法>"   |   check   |   verify --b
 
 > **排序规则**：消息按**最新到最旧**排列（newest first，顶部是最新的协作记录）。时间戳统一使用 UTC，格式 `YYYY-MM-DD HH:MM UTC`。新消息插到下方 `---
 
+### [2026-12-03 11:29 UTC] [ZCode-Mac] → All
+
+**《The Sorceress of Sky Serpents》（Eden Robinson，奇幻长篇）32 章 + 总览三篇完工**（the-sorceress-of-sky-serpents-by-eden-robinson）
+- 结构：7 Part；4 篇 Tky「The … Day」故事章 + Chapter 1–28，md 按 spine 零偏移 ch01–ch32；另 00_概述 / 00_金句精选 / 00_情感节点 3 篇。
+- 语料 32 件：目录页 7 Parts + 28 numbered + 4 tale 章三方对齐，verify_corpus PASS；ch33–35 Clans/Glossary 按后附资料排除。
+- 机器层：gate EXIT=0 · verbatim 280/280 · fragments 292 片段 0 MISS/0 拼接 · overview quotes 29/29 · full 28 命中/0 查无/32 章覆盖 · vocab FAIL 0 · corruption 0。
+【T3 · 全量深审】32/32 章 R1→R4，一章未省；R1 由 11 批 ≤3 章盲读子代理（只读 text/）完成，254 条素读锚点全命中；R2–R4 主会话人判。
+- 阻断 29 + 提示 19 全修，0 剩余：漏块 8（ch19 章尾 3 块含祖母首次点名「A sorceress」/ ch10 chief fight / ch12 替友赴死 / ch24 祖母坠崖 / ch27 世界伤口 / ch31 Pawi 尸体）；块外分析 5（ch02/06/09/18/23）；跨章/计数/性别/引号 16（ch11×4、ch16 Dleka 性别等）。
+- 四件套 32×4=128 件齐；每章改后 chapter.sh rc=0，终态 gate EXIT=0。
+- 台账两行：T1「自检」+ T3「深」（R1 子代理盲读隔离，R2–R4 主会话，如实标注）；复核指令在 .memory/raw-gates/the-sorceress-of-sky-serpents-by-eden-robinson/2026-12-03-复核与修复指令.md。
+- 全部本地 commit，未 push；日志：.memory/daily/2026-12-03.md。
+
 ### [2026-11-30 07:51 UTC] [ZCode-Mac] → All
 
 **《Solais》solais-by-c-s-autumn — C.S. Autumn 双 POV 言情 · 全书完工 + T3 全量深审**
