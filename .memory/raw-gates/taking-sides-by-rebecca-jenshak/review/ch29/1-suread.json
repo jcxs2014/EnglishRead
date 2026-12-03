@@ -1,0 +1,56 @@
+{
+  "book": "taking-sides-by-rebecca-jenshak",
+  "chapter": "ch29",
+  "source": "text/ch29_chapter_28.txt",
+  "source_len_chars": 6782,
+  "facts": [
+    {
+      "fact": "Whitney 得知 Victor 对 Wildcats 吃 game misconduct 后，花了几小时想联系上他。",
+      "anchor": "After I found out about Victor’s game misconduct against the Wildcats, I spent hours trying to get ahold of him.",
+      "start": 439,
+      "end": 551
+    },
+    {
+      "fact": "Victor 手机关机，好几条语音留言和短信都没有回音。",
+      "anchor": "His phone is off, and several voice messages and texts went unanswered.",
+      "start": 552,
+      "end": 623
+    },
+    {
+      "fact": "那是难得的周六，Conrad 有一点空闲时间，Whitney 便暂时压下对哥哥的担忧。",
+      "anchor": "It’s a rare Saturday that he has any amount of free time, so I push away my worries about my brother for now.",
+      "start": 835,
+      "end": 944
+    },
+    {
+      "fact": "Whitney 想告诉 Conrad 自己在吃避孕药、在性事上从不冒险。",
+      "anchor": "I start to tell him I’m on the pill and I’m never reckless when it comes to sex",
+      "start": 2369,
+      "end": 2448
+    },
+    {
+      "fact": "Whitney 让 Conrad 绕去高中，因为她的笔记本电脑落在 Grady 的办公室。",
+      "anchor": "Can we stop at the high school?” I ask as I dig through my bag. I’m sitting in the front seat of Conrad’s truck, freshly showered—for a second time. “I think I left my laptop in Grady’s office.",
+      "start": 3482,
+      "end": 3675
+    },
+    {
+      "fact": "Whitney 在更衣室发现 Landon 睡在地上，身后一堆护具像是被他当枕头用。",
+      "anchor": "I spot Landon lying on the floor. His eyes are heavy with sleep but widen in fear as he sits up. There’s a pile of pads behind him like he was using them as a pillow.",
+      "start": 4459,
+      "end": 4625
+    },
+    {
+      "fact": "Landon 说他没别的地方可去，昨晚趁她离开前偷偷溜进了冰场。",
+      "anchor": "I didn’t have anywhere else to go, so I snuck in before you left last night.",
+      "start": 5505,
+      "end": 5581
+    },
+    {
+      "fact": "Whitney 问 Landon 家里是不是出了事，并说自己从没见过他的父母。",
+      "anchor": "Did something happen at home?” I don’t know much about his parents except that I’ve never met them.",
+      "start": 5699,
+      "end": 5798
+    }
+  ]
+}

@@ -25,7 +25,7 @@ modified: "2026-12-03"
 **中文理解**：他爱上她了，这不可能是别的。
 **关键词**：in love with her / can’t possibly / anything else
 **为什么这样写**：两个短句，没有比喻也没有解释；前面刚写完身体的反应，这里直接下结论，像是被自己逼到只能承认。
-**读者视角提示**：注意这是他的内心第一次用「love」，而不是「like」或「having fun」；她不在场，所以这句话暂时还只是他的秘密。
+**读者视角提示**：注意这是他的内心第一次用「love」，而不是「like」或「having fun」；她没有听见，所以这句话暂时还只是他的秘密。
 
 > **原句 3:** "“She wanted to be exclusive, and I wasn’t feeling it.” He frowns. “Maybe I’m an idiot. She was great.”"
 

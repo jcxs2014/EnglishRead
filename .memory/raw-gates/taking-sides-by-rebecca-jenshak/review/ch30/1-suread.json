@@ -1,0 +1,56 @@
+{
+  "book": "taking-sides-by-rebecca-jenshak",
+  "chapter": "ch30",
+  "source": "text/ch30_chapter_29.txt",
+  "source_len_chars": 8415,
+  "facts": [
+    {
+      "fact": "Whitney 去停车场截住 Grady，好跟他单独谈 Landon 的事。",
+      "anchor": "Whitney went outside to intercept Grady in the parking lot so she could talk to him.",
+      "start": 296,
+      "end": 380
+    },
+    {
+      "fact": "Landon 说他把 Conrad 和 D-Low 送的球杆落在住处客厅，被寄养家庭的另一个孩子 Taylor 弄坏了。",
+      "anchor": "The hockey sticks that you and D-Low sent to the team. I accidentally left mine in the living room at the house and Taylor broke it.",
+      "start": 1603,
+      "end": 1735
+    },
+    {
+      "fact": "Landon 说那根球杆是他拥有过最好的东西，这话让 Conrad 心里发痛。",
+      "anchor": "His stare is blank and hard to read, but his words continue to gut me. “It’s the nicest thing I’ve ever owned.",
+      "start": 1984,
+      "end": 2094
+    },
+    {
+      "fact": "Landon 说 Jenny 病得很重，勉强能照顾自己两个孩子，更别说其余的寄养孩子。",
+      "anchor": "Jenny’s been really sick. She can barely take care of her own two kids let alone the rest of us.",
+      "start": 3384,
+      "end": 3480
+    },
+    {
+      "fact": "早餐后 Grady 把 Landon 带回自己家，Conrad 和 Whitney 则震惊地开车回她住处。",
+      "anchor": "Breakfast ends with Grady taking Landon home with him and me and Whitney riding back to her place, shell-shocked.",
+      "start": 4539,
+      "end": 4652
+    },
+    {
+      "fact": "Conrad 抱住 Whitney，说自己很爱她这样为 Landon 着想。",
+      "anchor": "I love you for even considering doing that for him.",
+      "start": 5843,
+      "end": 5894
+    },
+    {
+      "fact": "Landon 的寄养父母与社会服务机构谈过，一致同意让他先住在 Grady 家，直到有更长期的安排。",
+      "anchor": "His foster parents talked with social services, and they all agreed that he could stay with Grady until something more permanent can be worked out.",
+      "start": 6860,
+      "end": 7007
+    },
+    {
+      "fact": "Whitney 说父亲只嘟囔 Victor 是个耻辱，不肯说有没有联系过他，于是她挂了父亲的电话。",
+      "anchor": "I did talk to my dad, but he just muttered something about Victor being an embarrassment and wouldn’t tell me if he’d talked to him. So I hung up on him.",
+      "start": 7789,
+      "end": 7942
+    }
+  ]
+}

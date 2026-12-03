@@ -1,0 +1,56 @@
+{
+  "book": "taking-sides-by-rebecca-jenshak",
+  "chapter": "ch28",
+  "source": "text/ch28_chapter_27.txt",
+  "source_len_chars": 14178,
+  "facts": [
+    {
+      "fact": "Whitney 抱着一大堆东西进 Conrad 的公寓，连声道歉说训练拖晚了，换衣服要十五分钟、最多二十分钟。",
+      "anchor": "Whitney steps into my apartment with her arms full. “Hi. Hi. I’m so sorry. Practice ran late. I need to change, but I’ll be ready in fifteen minutes. Twenty, tops.",
+      "start": 34,
+      "end": 197
+    },
+    {
+      "fact": "Conrad 说自从周日晚上从 Washington 回来后，他几乎没见到 Whitney。",
+      "anchor": "Since we got back from Washington on Sunday evening, I’ve barely seen her.",
+      "start": 375,
+      "end": 449
+    },
+    {
+      "fact": "D-Low 说他和 Erin 彻底分手了，因为 Erin 想要排他关系，而他没有那种感觉。",
+      "anchor": "She wanted to be exclusive, and I wasn’t feeling it.” He frowns.",
+      "start": 8309,
+      "end": 8373
+    },
+    {
+      "fact": "Conrad 认识 D-Low 已经两年，从没见过他真正投入哪个女孩。",
+      "anchor": "I’ve known D-Low for two years now. He’s dated a lot, but I’ve never seen him with someone who I felt like he was really into.",
+      "start": 8510,
+      "end": 8636
+    },
+    {
+      "fact": "Whitney 让两人陪她看《Dirty Dancing》，D-Low 教 Conrad 怎么领舞。",
+      "anchor": "I’m teaching you how to lead.” D-Low holds my right hand at eye level and his other rests firmly on my left shoulder blade.",
+      "start": 10415,
+      "end": 10538
+    },
+    {
+      "fact": "Trav 说传言 Houston 已经对 Aven 忍无可忍。",
+      "anchor": "And rumor has it that Houston is fed up,” Trav adds.",
+      "start": 13374,
+      "end": 13426
+    },
+    {
+      "fact": "回放里 Victor 把明尼苏达的 Kelly 撞倒，又在他倒地后 cross-check 他。",
+      "anchor": "Victor knocks down Kelly from Minnesota, then cross-checks him once he’s down on the ice.",
+      "start": 13598,
+      "end": 13687
+    },
+    {
+      "fact": "Conrad 胃里升起不祥的预感；Whitney 抬头与他对视，笑容因他脸上的表情而黯淡。",
+      "anchor": "A sense of dread fills my stomach. Whitney looks up and meets my gaze. She’s beaming, but whatever she sees on my face makes her smile dim.",
+      "start": 13923,
+      "end": 14062
+    }
+  ]
+}
