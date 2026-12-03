@@ -1,0 +1,37 @@
+{
+ "book": "the-sorceress-of-sky-serpents-by-eden-robinson",
+ "chapter": "ch32",
+ "text": "notes/books/novels/the-sorceress-of-sky-serpents-by-eden-robinson/text/ch32_the_two_hundred_and_forty_first_day_of_t.txt",
+ "facts": [
+  {
+   "fact": "Tky 帮 Walanusua 在先知塔下的尘封隧道里搬运卷轴。",
+   "anchor": "I helped Walanusua gather scrolls",
+   "start": 131,
+   "end": 164
+  },
+  {
+   "fact": "年轻 Sister 报信：只有一艘传信船从北方回来。",
+   "anchor": "a single messenger ship had returned from the north",
+   "start": 752,
+   "end": 803
+  },
+  {
+   "fact": "女巫摧毁了 Ehstes 派去杀她的舰队。",
+   "anchor": "had destroyed the fleet Ehstes had sent to kill her",
+   "start": 819,
+   "end": 870
+  },
+  {
+   "fact": "Tky 想：若 Gayouyala 先知可信，她将毫不留情。",
+   "anchor": "she will be merciless",
+   "start": 1171,
+   "end": 1192
+  },
+  {
+   "fact": "Tky 知道若 Ehstes 发现，他们和家人都将被烧死。",
+   "anchor": "cooked over the flames",
+   "start": 1600,
+   "end": 1622
+  }
+ ]
+}
