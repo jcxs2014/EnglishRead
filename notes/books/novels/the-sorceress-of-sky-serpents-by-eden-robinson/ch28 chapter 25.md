@@ -102,7 +102,7 @@ modified: "2026-12-03"
 |---|---|---|
 | liminal | 阈限的，过渡边缘的 | “That you walk in liminal light.” |
 | adamant | 坚决的，固执的 | “I’m surprised you’re here,” she says. “Your grandfather was quite adamant you’d be seeking.” |
-| formidable | 强大的，令人敬畏的 | “Your grandfather has great faith in you. He’s worried that I will stop you from seeking, but I assured him I think a Sister who is a shaman would be a formidable protection for the spiders.” |
+| formidable | 强大的，令人敬畏的 | but I assured him I think a Sister who is a shaman would be a formidable protection for the spiders. |
 | awry | 出岔子的，偏离预期的 | “I was seeking,” I say, “but my plans went awry.” |
 | etched | 刻着的，铭刻的 | His face has sorrow etched in it, but the anger is at last gone. |
 
