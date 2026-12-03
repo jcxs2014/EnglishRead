@@ -1,0 +1,37 @@
+{
+ "book": "taking-sides-by-rebecca-jenshak",
+ "chapter": "ch29",
+ "text": "notes/books/novels/taking-sides-by-rebecca-jenshak/text/ch29_chapter_28.txt",
+ "facts": [
+  {
+   "fact": "Whitney 得知 Victor 对 Wildcats 的比赛行为不端后，整夜打电话、发消息都联系不上他。",
+   "anchor": "After I found out about Victor’s game misconduct against the Wildcats, I spent hours trying to get ahold of him.",
+   "start": 439,
+   "end": 551
+  },
+  {
+   "fact": "她回学校取电脑，在更衣室发现 Landon 睡在地板上。",
+   "anchor": "I flip on the light and start toward Grady’s office, but my steps come up short when I spot Landon lying on the floor.",
+   "start": 4374,
+   "end": 4492
+  },
+  {
+   "fact": "Landon 承认自己无处可去，昨晚趁她离开前偷偷溜进球馆过夜。",
+   "anchor": "I didn’t have anywhere else to go, so I snuck in before you left last night.",
+   "start": 5505,
+   "end": 5581
+  },
+  {
+   "fact": "Whitney 意识到自己完全不知道该怎么处理一个无家可归的学生。",
+   "anchor": "I am so far out of my depth here.",
+   "start": 6082,
+   "end": 6115
+  },
+  {
+   "fact": "Landon 脸上带着她无法理解的羞愧，这让她心碎。",
+   "anchor": "He looks ashamed for reasons I can’t comprehend but it breaks my heart all the same.",
+   "start": 6687,
+   "end": 6771
+  }
+ ]
+}
