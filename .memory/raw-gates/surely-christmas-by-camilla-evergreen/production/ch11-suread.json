@@ -1,0 +1,55 @@
+{
+ "book": "surely-christmas-by-camilla-evergreen",
+ "chapter": "ch11",
+ "text": "notes/books/novels/surely-christmas-by-camilla-evergreen/text/ch11_chapter_11.txt",
+ "facts": [
+  {
+   "fact": "住了三周后 December 发现 Wynnter 不穷：他普通一份工作一天就能挣一千多美元，她看到的第二张支票彻底打破了「穷小子」印象。",
+   "anchor": "over a thousand dollars in a single day",
+   "start": 1004,
+   "end": 1043
+  },
+  {
+   "fact": "Wynnter 说一直在把她的工资攒起来，想给她开账户、报税、上保险；夸她手小、细心、精确，是难得的好工人。",
+   "anchor": "The money I’ve been setting aside as your pay",
+   "start": 2733,
+   "end": 2778
+  },
+  {
+   "fact": "他给她看自己的「可动用」账户，里面有几十万美元；他说自己「没做什么」。",
+   "anchor": "hundreds of thousands of dollars",
+   "start": 6535,
+   "end": 6567
+  },
+  {
+   "fact": "他解释收入：旅游小镇里本地人和企业都找他，一年大约做三百份普通工作，数学不难。",
+   "anchor": "an average job I do roughly three hundred times a year",
+   "start": 6694,
+   "end": 6748
+  },
+  {
+   "fact": "他原计划攒到一百万美元，再用「钱」向 December 的父母和自己证明配得上她。",
+   "anchor": "save a million dollars",
+   "start": 8903,
+   "end": 8925
+  },
+  {
+   "fact": "他自认是「Beast to your Beauty」，说至少想给她一座带图书馆的城堡。",
+   "anchor": "the Beast to your Beauty",
+   "start": 9365,
+   "end": 9389
+  },
+  {
+   "fact": "下周感恩节在他祖母 Granee 家过，全家人都会去；Alister 做了表格分配谁带什么菜。",
+   "anchor": "We usually head to Granee’s house",
+   "start": 10450,
+   "end": 10483
+  },
+  {
+   "fact": "他在表格的空白格里填了 snowballs，说「它们就是我们。去他的秋天，我们做冬日圣诞甜点」，要约她一起做。",
+   "anchor": "They’re us. Screw autumn",
+   "start": 13646,
+   "end": 13670
+  }
+ ]
+}
