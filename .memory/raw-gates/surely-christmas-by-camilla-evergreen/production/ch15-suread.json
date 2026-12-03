@@ -4,58 +4,52 @@
  "text": "notes/books/novels/surely-christmas-by-camilla-evergreen/text/ch15_chapter_15.txt",
  "facts": [
   {
-   "fact": "Wynnter 自责：他恨自己的脾气与粗粝，知道自己块头大所以一直努力小心，但砸门那晚他觉得自己在最要紧的时候失手了。",
-   "anchor": "I know I’m big, so I try to be careful",
-   "start": 4003,
-   "end": 4041
+   "fact": "温特在王宫外中央亭的结霜桌边，把一杯热巧克力和焦糖苹果漏斗蛋糕端给十二月；她给他的笑没有酒窝。",
+   "anchor": "I deliver a steaming hot chocolate",
+   "start": 483,
+   "end": 517
   },
   {
-   "fact": "December 安慰他：你被允许有一个连我都不当成缺点的小毛病，你被允许是人；跟你在一起，我也觉得自己被允许做人。",
-   "anchor": "You’re allowed to be human",
-   "start": 1709,
-   "end": 1735
+   "fact": "温特向十二月承认自己此前失控，一拳打了门，并说他不该那样发脾气。",
+   "anchor": "When I punched the door.",
+   "start": 1105,
+   "end": 1129
   },
   {
-   "fact": "他看见她母亲也是个「人」之后，决定主动去跟她的父母沟通：他块头大、嗓门也能大，也许坚持久一点能让他们听进去。",
-   "anchor": "I’m big, and I can be loud",
-   "start": 8060,
-   "end": 8086
+   "fact": "十二月对温特说，她不知道他曾寄过道歉和钱，她父母从来没提过这件事。",
+   "anchor": "you sent an apology or money",
+   "start": 1189,
+   "end": 1217
   },
   {
-   "fact": "他说父母接不接受他都不重要，他只需要他们尊重女儿是个成年人。",
-   "anchor": "respect their daughter as a full-grown adult",
-   "start": 8985,
-   "end": 9029
+   "fact": "温特的母亲把手搭在他肩上、坐到他旁边，问他“你还好吗”；当时十二月蜷在他怀里。",
+   "anchor": "Mom’s gentle voice asks",
+   "start": 4148,
+   "end": 4171
   },
   {
-   "fact": "凌晨三点她发短信叫他来；说自己睡不着、冷，而且是「只有肩膀能治的那种冷」。",
-   "anchor": "I’m the kind of cold only shoulders can cure",
-   "start": 10430,
-   "end": 10474
+   "fact": "十二月（手机备注 My Dece）给温特发短信“Come here”，他立刻出房间去敲正对面那扇门。",
+   "anchor": "My Dece: Come here.",
+   "start": 9677,
+   "end": 9696
   },
   {
-   "fact": "她告诉他：你看我时，我知道自己要什么；你是我这辈子第一个真正自己做的选择。",
-   "anchor": "You are the first real choice I have ever made",
-   "start": 20464,
-   "end": 20510
+   "fact": "十二月说当时是凌晨三点；他的手机这个点不会震动，但他还是马上过来了，因为他一直没睡。",
+   "anchor": "It’s three o’clock in the morning.",
+   "start": 20897,
+   "end": 20931
   },
   {
-   "fact": "她拒绝被当成又一个「要修好的活儿」：我不是你接的下一份工作，我是你妻子。",
-   "anchor": "I’m not another job for you to take care of. I’m your wife",
-   "start": 22084,
-   "end": 22142
-  },
-  {
-   "fact": "她宣布要开始筹备婚礼：定在圣诞节，给父母发邀请，把婚礼和所有节日计划并在一起，看他们肯为她腾出多少时间。",
-   "anchor": "I’d like it to be on Christmas",
+   "fact": "十二月说她想开始筹备婚礼，婚期定在圣诞节，并给她父母寄请柬。",
+   "anchor": "I’d like it to be on Christmas.",
    "start": 22616,
-   "end": 22646
+   "end": 22647
   },
   {
-   "fact": "章末她想着：到圣诞节前，父母总该有足够机会证明他们能让她自己做决定——书名落点。",
-   "anchor": "Surely by Christmas",
-   "start": 24638,
-   "end": 24657
+   "fact": "温特心里决定，为十二月他什么都肯做，必要时每周去做两次心理治疗。",
+   "anchor": "go to therapy twice a week if that’s what it takes",
+   "start": 2883,
+   "end": 2933
   }
  ]
 }

@@ -1,0 +1,55 @@
+{
+ "book": "surely-christmas-by-camilla-evergreen",
+ "chapter": "ch15",
+ "text": "notes/books/novels/surely-christmas-by-camilla-evergreen/text/ch15_chapter_15.txt",
+ "facts": [
+  {
+   "fact": "温特在王宫外中央亭的结霜桌边，把一杯热巧克力和焦糖苹果漏斗蛋糕端给十二月；她给他的笑没有酒窝。",
+   "anchor": "I deliver a steaming hot chocolate",
+   "start": 483,
+   "end": 517
+  },
+  {
+   "fact": "温特向十二月承认自己此前失控，一拳打了门，并说他不该那样发脾气。",
+   "anchor": "When I punched the door.",
+   "start": 1105,
+   "end": 1129
+  },
+  {
+   "fact": "十二月对温特说，她不知道他曾寄过道歉和钱，她父母从来没提过这件事。",
+   "anchor": "you sent an apology or money",
+   "start": 1189,
+   "end": 1217
+  },
+  {
+   "fact": "温特的母亲把手搭在他肩上、坐到他旁边，问他“你还好吗”；当时十二月蜷在他怀里。",
+   "anchor": "Mom’s gentle voice asks",
+   "start": 4148,
+   "end": 4171
+  },
+  {
+   "fact": "十二月（手机备注 My Dece）给温特发短信“Come here”，他立刻出房间去敲正对面那扇门。",
+   "anchor": "My Dece: Come here.",
+   "start": 9677,
+   "end": 9696
+  },
+  {
+   "fact": "十二月说当时是凌晨三点；他的手机这个点不会震动，但他还是马上过来了，因为他一直没睡。",
+   "anchor": "It’s three o’clock in the morning.",
+   "start": 20897,
+   "end": 20931
+  },
+  {
+   "fact": "十二月说她想开始筹备婚礼，婚期定在圣诞节，并给她父母寄请柬。",
+   "anchor": "I’d like it to be on Christmas.",
+   "start": 22616,
+   "end": 22647
+  },
+  {
+   "fact": "温特心里决定，为十二月他什么都肯做，必要时每周去做两次心理治疗。",
+   "anchor": "go to therapy twice a week if that’s what it takes",
+   "start": 2883,
+   "end": 2933
+  }
+ ]
+}

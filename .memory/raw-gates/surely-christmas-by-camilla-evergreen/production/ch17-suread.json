@@ -4,58 +4,52 @@
  "text": "notes/books/novels/surely-christmas-by-camilla-evergreen/text/ch17_chapter_17.txt",
  "facts": [
   {
-   "fact": "December 在 August 家挑婚纱；August 坚持她要一件真正的礼服，并说 Alister 打算付钱，当作两人的结婚礼物。",
-   "anchor": "Alister’s planning to cover it as our wedding gift to you",
+   "fact": "开篇 December 躺在地板上回想：Wynnter 曾向她父母承诺会为她杀人，她认为这是世上最性感的事。",
+   "anchor": "Wynnter’s promise to my parents that he’d kill for me",
+   "start": 263,
+   "end": 316
+  },
+  {
+   "fact": "August 驳回 December 去 Goodwill 淘二手礼服的提议，坚持她“要买一件婚纱”，并把婚纱款式显示在电脑上挑选。",
+   "anchor": "You’re getting a wedding dress.",
+   "start": 790,
+   "end": 821
+  },
+  {
+   "fact": "August 告诉 December，她的丈夫 Alister 打算出钱买下这件婚纱，作为两人送给 December 的结婚礼物。",
+   "anchor": "Alister’s planning to cover it as our wedding gift to you.",
    "start": 1160,
-   "end": 1217
+   "end": 1218
   },
   {
-   "fact": "她选中雪花蕾丝婚纱和像落雪的头纱；婚礼配色定为紫、桃与浅绿，August 称之为「优雅圣诞」。",
-   "anchor": "Purple, peach, and pale greens",
-   "start": 2935,
-   "end": 2965
+   "fact": "December 说婚礼安排“昨天”才给父母，因此不指望他们为明天的试蛋糕腾时间（试蛋糕地点距父母二十分钟车程）。",
+   "anchor": "we only gave my parents the information yesterday.",
+   "start": 3883,
+   "end": 3933
   },
   {
-   "fact": "Winslow 家族群聊里姑姨叔伯表亲纷纷回复要来：他们放下自己的圣诞计划，坐飞机或开车跨州赶来参加婚礼。",
-   "anchor": "so many people are excited",
-   "start": 3246,
-   "end": 3272
+   "fact": "Wynnter 说明天的试蛋糕和 Christmas Cookie Palooza 都四点开始，他上午先干一个短活，整个上午空着。",
+   "anchor": "That all starts at four.",
+   "start": 7648,
+   "end": 7672
   },
   {
-   "fact": "December 怀疑父母连明天试蛋糕都不会来——那地方离他们家只有二十分钟车程——更不指望他们晚上参加 Winston 家的饼干装饰。",
-   "anchor": "twenty minutes from them",
-   "start": 3536,
-   "end": 3560
+   "fact": "Wynnter 告诉 December 他明早要钻进爬行空间修一根爆裂的水管，活快但脏，不愿她跟去。",
+   "anchor": "I’m fixing a burst pipe in a crawl space.",
+   "start": 10156,
+   "end": 10197
   },
   {
-   "fact": "August 对她说：无论发生什么，你都是被爱着的；还说自己认为她做的是对的。",
-   "anchor": "you are loved",
-   "start": 4497,
-   "end": 4510
+   "fact": "Wynnter 说他认识烘焙店老板 Mr. McDaniel，靠“多层协议”订到婚礼蛋糕：付一大笔钱，并承诺若店员再次引发火灾就几天内重建半个厨房。",
+   "anchor": "I know the owner, so we came to a…multi-tiered agreement.",
+   "start": 12319,
+   "end": 12376
   },
   {
-   "fact": "Wynnter 下班后先回家洗澡再去接她，抱她回木屋做饭（米饭和鸡块）；被问工作如何，他只答「孤单」。",
-   "anchor": "“Lonely.”",
-   "start": 10087,
-   "end": 10096
-  },
-  {
-   "fact": "他们一起设想未来：孩子、婴儿监视器、PTA、公园日和学校活动；他说十八天后两人就不只是依偎了。",
-   "anchor": "in eighteen days",
+   "fact": "Wynnter 说十八天后两人就不只是依偎了（指婚礼后圆房），并描述之后要有孩子、婴儿监视器、家长会和学校活动的生活。",
+   "anchor": "in eighteen days, we’ll be doing more than snuggling",
    "start": 14325,
-   "end": 14341
-  },
-  {
-   "fact": "他说「我崇拜你。我觉得我们的生活将是我为任何人、和任何人一起造过的最好的东西」。",
-   "anchor": "the best thing I have ever built",
-   "start": 15105,
-   "end": 15137
-  },
-  {
-   "fact": "结尾：她感到未来在眼前展开，这辈子第一次觉得「这是对的」。",
-   "anchor": "it feels right",
-   "start": 15490,
-   "end": 15504
+   "end": 14377
   }
  ]
 }

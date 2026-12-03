@@ -1,0 +1,55 @@
+{
+ "book": "surely-christmas-by-camilla-evergreen",
+ "chapter": "ch17",
+ "text": "notes/books/novels/surely-christmas-by-camilla-evergreen/text/ch17_chapter_17.txt",
+ "facts": [
+  {
+   "fact": "开篇 December 躺在地板上回想：Wynnter 曾向她父母承诺会为她杀人，她认为这是世上最性感的事。",
+   "anchor": "Wynnter’s promise to my parents that he’d kill for me",
+   "start": 263,
+   "end": 316
+  },
+  {
+   "fact": "August 驳回 December 去 Goodwill 淘二手礼服的提议，坚持她“要买一件婚纱”，并把婚纱款式显示在电脑上挑选。",
+   "anchor": "You’re getting a wedding dress.",
+   "start": 790,
+   "end": 821
+  },
+  {
+   "fact": "August 告诉 December，她的丈夫 Alister 打算出钱买下这件婚纱，作为两人送给 December 的结婚礼物。",
+   "anchor": "Alister’s planning to cover it as our wedding gift to you.",
+   "start": 1160,
+   "end": 1218
+  },
+  {
+   "fact": "December 说婚礼安排“昨天”才给父母，因此不指望他们为明天的试蛋糕腾时间（试蛋糕地点距父母二十分钟车程）。",
+   "anchor": "we only gave my parents the information yesterday.",
+   "start": 3883,
+   "end": 3933
+  },
+  {
+   "fact": "Wynnter 说明天的试蛋糕和 Christmas Cookie Palooza 都四点开始，他上午先干一个短活，整个上午空着。",
+   "anchor": "That all starts at four.",
+   "start": 7648,
+   "end": 7672
+  },
+  {
+   "fact": "Wynnter 告诉 December 他明早要钻进爬行空间修一根爆裂的水管，活快但脏，不愿她跟去。",
+   "anchor": "I’m fixing a burst pipe in a crawl space.",
+   "start": 10156,
+   "end": 10197
+  },
+  {
+   "fact": "Wynnter 说他认识烘焙店老板 Mr. McDaniel，靠“多层协议”订到婚礼蛋糕：付一大笔钱，并承诺若店员再次引发火灾就几天内重建半个厨房。",
+   "anchor": "I know the owner, so we came to a…multi-tiered agreement.",
+   "start": 12319,
+   "end": 12376
+  },
+  {
+   "fact": "Wynnter 说十八天后两人就不只是依偎了（指婚礼后圆房），并描述之后要有孩子、婴儿监视器、家长会和学校活动的生活。",
+   "anchor": "in eighteen days, we’ll be doing more than snuggling",
+   "start": 14325,
+   "end": 14377
+  }
+ ]
+}

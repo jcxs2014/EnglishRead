@@ -4,64 +4,52 @@
  "text": "notes/books/novels/surely-christmas-by-camilla-evergreen/text/ch16_chapter_16.txt",
  "facts": [
   {
-   "fact": "婚礼邀请函是 December 用 Canva 做的、在 Staples 打印的；她拿着它去 Wynnter 父母家征求意见。",
-   "anchor": "on Canva and printed at Staples",
-   "start": 361,
-   "end": 392
+   "fact": "December 用 Canva 做好、当天早上在 Staples 打印了婚礼请柬，拿到 Winslow 家厨房给夫妇俩看，Mrs. Winslow 把请柬翻过来端详",
+   "anchor": "I made on Canva and printed at Staples this morning",
+   "start": 354,
+   "end": 405
   },
   {
-   "fact": "Winslow 夫妇说自己不是评判父母之道的好榜样：他们只在 Alister 娶 August 前两周才认识他，听完那个「绑人＋催眠」的计划还说「哎，好玩」，就加入了。",
-   "anchor": "We said ooh, fun and jumped on board",
-   "start": 816,
-   "end": 852
+   "fact": "Winslow 夫妇在 Alister 与 August 合法结婚前两周才第一次见他，他上门提出绑住 August 的亲戚、把夫妇俩“催眠”成吸血鬼仆从以逼婚的计划，夫妇俩觉得好玩就加入",
+   "anchor": "Alister two weeks before he legally married August",
+   "start": 528,
+   "end": 578
   },
   {
-   "fact": "Mr. Winslow 警告：她父母多半会把婚礼通知当成攻击，哪怕她一年后才结婚、措辞再尊重也没用。",
-   "anchor": "take an announcement like this as an attack",
-   "start": 1372,
-   "end": 1415
+   "fact": "December 父亲盯着她逼问真相、问她是不是怀孕了；她答“No, sir”并说“We haven't—”，被父亲连声喝断，噎住说不出话",
+   "anchor": "Tell me the truth",
+   "start": 10802,
+   "end": 10819
   },
   {
-   "fact": "Mrs. Winslow 判断她母亲处于绝望中，觉得女儿被「偷走」了，这份请柬无论如何都不会被好好接住。",
-   "anchor": "your mother’s desperate",
-   "start": 2018,
-   "end": 2041
+   "fact": "Mr. Winslow 记得 Wynnter 第一次去佛罗里达参加 Biketober，是在 December 转进他们孩子学校新生班几个月之后；Wynnter 谎称“高四倦怠”独自去了 Daytona Beach",
+   "anchor": "his first trip to Florida for Biketober",
+   "start": 4824,
+   "end": 4863
   },
   {
-   "fact": "December 对 Wynnter 父母承认：她爱他，而且怕自己的自控撑不过几周；她想要他很多年了。",
-   "anchor": "self-control won’t last more than a few weeks",
-   "start": 3893,
-   "end": 3938
+   "fact": "Wynnter 在 Daytona Beach 被一个女孩邀回房间、本打算将就时，脱口说出自己已爱上别人；他由此确认这份感情不会消失，此后没再看过别的女孩",
+   "anchor": "he blurted that he was already in love with someone else",
+   "start": 5444,
+   "end": 5500
   },
   {
-   "fact": "Mr. Winslow 讲 Wynnter 高中时去 Daytona Beach（Biketober）的事：本想随便找个女孩证明自己不是只爱 December，结果当场承认爱她，提前回家开始打工攒钱，说要给她造城堡。",
-   "anchor": "a few days to not be anywhere near education",
-   "start": 4997,
-   "end": 5041
+   "fact": "Wynnter 拿走请柬、把 December 拽到身后，说“这场谈话结束了”，随后把请柬连手掌按在父亲胸口，把他撞退几英寸",
+   "anchor": "plants his full palm and the invite against",
+   "start": 12261,
+   "end": 12304
   },
   {
-   "fact": "同上：他说自己需要钱和手艺，好在她想要的时候给她造一座城堡。",
-   "anchor": "build you a castle",
-   "start": 6363,
-   "end": 6381
+   "fact": "Wynnter 警告 December 父母：若他们来婚礼用态度破坏，就不准再出现在他们或未来孩子身边，因为他不让孩子看到母亲被外祖父母弄哭",
+   "anchor": "not be welcome around us or any future kids",
+   "start": 12588,
+   "end": 12631
   },
   {
-   "fact": "December 亲自上门送请柬；父亲开门第一句是「Devina」，随后质问「说实话，你怀孕了吧？」",
-   "anchor": "You’re pregnant, aren’t you",
-   "start": 10821,
-   "end": 10848
-  },
-  {
-   "fact": "Wynnter 把请柬按在父亲胸口，警告：若他们来婚礼捣乱，就不许再接近他们和未来的孩子。",
-   "anchor": "you will not be welcome around us",
-   "start": 12579,
-   "end": 12612
-  },
-  {
-   "fact": "父亲喊「我们只是想给她最好的，我们想要比你更好的」；Wynnter 回「如果有更好的人，证明给我看」。",
-   "anchor": "We want better than you",
-   "start": 12994,
-   "end": 13017
+   "fact": "Wynnter 把 December 抱上卡车副驾驶座，吻掉她脸上的一滴泪，替她系好安全带送她回家",
+   "anchor": "he straps me in to take me home",
+   "start": 13483,
+   "end": 13514
   }
  ]
 }

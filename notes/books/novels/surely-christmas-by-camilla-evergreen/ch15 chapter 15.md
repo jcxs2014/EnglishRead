@@ -9,7 +9,7 @@ modified: "2026-12-03"
 - **一句话概括**：冲突后的深夜长谈：Wynnter 自责到想去找她父母沟通，December 凌晨叫他来，坦白多年的幻想与「你是我第一个真正的选择」，并宣布婚礼定在圣诞节、要请父母见证她选的这个人。
 - **情感弧线位置**：全书情绪最深的一章——从自我厌恶到底气十足的选择，两人第一次把「尊重」与「渴望」放在同一张床上谈。
 - **Tropes 兑现/反转**：「只有一张床」兑现为「只有肩膀能治的冷」；「坏男人自厌」被 December 一句「你被允许是人」拆掉；「私奔」反转成「公开婚礼＋邀请父母」。
-- **人物弧线**：Wynnter 第一次想主动修复而不是用拳头；December 第一次把自己的欲望说出口，也第一次以「妻子」身份规划婚礼。
+- **人物弧线**：Wynnter 第一次想主动修复她与父母之间的裂缝，而不是用拳头；December 第一次把自己的欲望说出口，也第一次以「妻子」身份规划婚礼。
 - **叙事手法**：前半是独白（短句成段：I'm rough. / I'm gruff. / I'm big.），后半是全章最长的一段夜间对话，靠她的长篇自白推进；结尾用「Surely by Christmas」点题。
 
 ## 精读
@@ -88,7 +88,7 @@ modified: "2026-12-03"
 **中文理解**：她说：「一辈子」……不。他们早该开始用不同方式对待我，其实也就这五年的事。但五年之后，我终于准备好让他们看到事情变了。如果在这个过程中我弄坏了我们之间的什么，那就坏了吧。
 **关键词**：half a decade、treating me differently、show them、so be it
 **为什么这样写**：她纠正「一辈子」这个说法：不是父母一直如此，是他们早该改变却拖了五年。so be it 是全书最硬的四个字——她第一次接受「可能失去父母」作为代价。
-**读者视角提示**：注意她的时间感：五年，不是二十四年。她把账算得很清楚，说明这不是冲动，是结算。
+**读者视角提示**：注意她的时间感：五年，不是她口中的「一辈子」。她把账算得很清楚，说明这不是冲动，是结算。
 
 > **原句 12:** "“I have no intention of acting in a manner I might regret. My hope is that my parents will see what I want for the first time in their lives and accept it. If they don’t…is finally letting myself live without shame or cowardice anything to regret?”"
 
