@@ -59,7 +59,7 @@ modified: "2026-12-03"
 
 **中文理解**：他很好看：灰西裤、白衬衫，金发比上次见面短了些，但仍是那种让她瞬间屏息的好看。
 **关键词**：Gray dress pants / white dress shirt / knock-the-wind-out-of-me hot
-**为什么这样写**：她先用衣着细节确认他「认真对待这次约会」，再用熟悉的「knock-the-wind-out-of-me」回收第二章的初见；同一个短语第二次出现，说明她的身体反应没有减退。
+**为什么这样写**：她先用衣着细节确认他「认真对待这次约会」，「knock-the-wind-out-of-me」在这里第一次出现，却写得像旧感受：她对他的身体反应从初见起就没减退。
 **读者视角提示**：注意她观察的是「他有没有为约会用心」——衬衫西裤是证据；这让她后面的失望不只是「他不说话」，而是「他明明重视却不肯开口」。
 
 > **原句 8:** "A framed jersey catches my eye on the wall behind him. A laugh slips from my mouth. Conrad’s eyes widen slightly, and he stills. “Is something wrong?”"

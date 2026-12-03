@@ -57,4 +57,4 @@ modified: "2026-12-03"
 | collective groan | 齐声叹息 | On the next possession, Houston scores, and there’s a collective groan. |
 
 ## 一句话总结
-决胜战最后一分钟，Shepard 被 Victor 的垃圾话和暗肘拖出节奏，球队三球落败；比分定格了，对手那句「Ticktock」却刚开始在他脑子里计时。
+决胜战最后一分钟，Shepard 被 Victor 的垃圾话和球杆暗算拖出节奏，球队三球落败；比分定格了，对手那句「Ticktock」却刚开始在他脑子里计时。

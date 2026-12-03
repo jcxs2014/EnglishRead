@@ -10,7 +10,7 @@ modified: "2026-12-03"
 - **情感弧线位置**：男主从「我来解决」转向「我先认错」；朋友们的审判让他看见自己造成的伤害，而 Victor 的出现逼他当场证明能控制脾气。
 - **Tropes 兑现/反转**：兑现「兄弟团出谋划策 + 情敌门口对峙」；反转是「求婚」被主动推迟——他要的不是赢回她，而是等她真正确定。
 - **人物弧线**：Conrad 第一次公开承认「我可能不配」，也第一次在 Victor 面前只说话不动手；他的成长落在克制上。
-- **叙事手法**：室内群戏 + 门口对峙两段；朋友的话像审判，Victor 的门像考试；结尾停在第三个人的脚步声上。
+- **叙事手法**：室内群戏 + 门口对峙两段；朋友的话像审判，Victor 的门像考试；结尾停在 Whitney 出声的那一刻。
 
 ## 精读
 > **原句 1:** "“I don’t remember my exact words, but I said everyone hates him and thinks he’s a joke and that even his dad, who I know is a sore spot for him, thinks he’s pathetic.”"
