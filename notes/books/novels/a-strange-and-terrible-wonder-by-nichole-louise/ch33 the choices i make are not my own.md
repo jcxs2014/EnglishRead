@@ -52,7 +52,7 @@ modified: "2026-12-03"
 
 **为什么这样写**：四个「没有选择」排成一条链：来、留、生、取名——每一件都是她人生的大事，每一件都不是她定的。最后「The choices I make are not my own」是全书对 Eleanor 处境最平的一句话，没有哭，没有喊，只有一个陈述。
 
-**读者视角提示**：注意「to name her Virginia」：连女儿的名字都被列进「没有选择」里。这个名字是上一章她妥协的结果，现在成了她清单上的一项证据。
+**读者视角提示**：注意「to name her Virginia」：连女儿的名字都被列进「没有选择」里。这个名字是第二十四章（ch25）她妥协的结果，现在成了她清单上的一项证据。
 
 > **原句 5:** "Jane’s honey-brown eyes soften with sadness. “May there be a time ye can exercise your free will, like that of Lilith in the garden!” Her countenance turns conspiratorial."
 
@@ -90,7 +90,7 @@ modified: "2026-12-03"
 
 **关键词**：I am no fool / swallows him / A warm spray splatters
 
-**为什么这样写**：「I am no fool」是他上一章对 Eleanor 说过的同一句话——那时是拒绝出海，这次是冲进怪物。同一句自我辩护，两次都把他推向危险。「swallows him」与前面「swallows」的用法一致：黑暗是嘴。「A warm spray」不说是血，读者却知道；作者让 Eleanor 也不敢确认，这个不确定比直接写血更冷。
+**为什么这样写**：「I am no fool」是他在第十八章（ch19）对 Eleanor 说过的同一句话——那时是拒绝出海，这次是冲进怪物。同一句自我辩护，两次都把他推向危险。「swallows him」与前面「swallows」的用法一致：黑暗是嘴。「A warm spray」不说是血，读者却知道；作者让 Eleanor 也不敢确认，这个不确定比直接写血更冷。
 
 **读者视角提示**：注意「barely audible」：枪声在黑暗里小得听不见。这个细节说明人的武器在那东西面前有多无力。
 

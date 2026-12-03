@@ -70,7 +70,7 @@ modified: "2026-12-03"
 
 **关键词**：the withered and scarred hand / the twisted skin around his ear hole / no mere fire
 
-**为什么这样写**：作者让 Talbot 自己展示伤口：手、耳、疤。这三样东西是序章的物证——读者在第一章见过「手被烧、耳朵没了」的男人，现在终于看见他的脸。「no mere fire or common accident」则把「残缺」从意外提升为身份：他不是受害者，他是被选中的人。
+**为什么这样写**：作者让 Talbot 自己展示伤口：手、耳、疤。这三样东西是序章的物证——读者在序章（ch01）见过「手被烧、耳朵没了」的男人，现在终于看见他的脸。「no mere fire or common accident」则把「残缺」从意外提升为身份：他不是受害者，他是被选中的人。
 
 **读者视角提示**：注意「nods to」：他不能用手示意，只能用下巴指。这个动作说明他被绑着，也说明他连展示自己都要受限制。
 
@@ -120,7 +120,7 @@ modified: "2026-12-03"
 
 **关键词**：Burned the hand and ear / ‘twas ye / in a church
 
-**为什么这样写**：序章的那段 broadside 在这里被念出来，读者和 Eleanor 同时把「手被烧、耳朵没了」与眼前的 Talbot 对上。「‘twas ye」三个词完成了全书的第一次闭环：第一章的传说，第三十九章的囚徒。「in a church」则是她最不敢相信的部分——上帝的殿里，上帝没有保护任何人。
+**为什么这样写**：序章的那段 broadside 在这里被念出来，读者和 Eleanor 同时把「手被烧、耳朵没了」与眼前的 Talbot 对上。「‘twas ye」三个词完成了全书的第一次闭环：序章的传说，第三十八章（ch39）的囚徒。「in a church」则是她最不敢相信的部分——上帝的殿里，上帝没有保护任何人。
 
 **读者视角提示**：注意「gazes into the tumult of memory」：Talbot 没有回答，因为他回到了那一天。这个沉默比任何承认都更确凿。
 

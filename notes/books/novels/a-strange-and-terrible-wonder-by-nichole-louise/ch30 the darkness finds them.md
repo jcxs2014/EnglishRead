@@ -32,7 +32,7 @@ modified: "2026-12-03"
 
 **为什么这样写**：「lord of the fish in the sound」把「Lord of Roanoke」的荒谬一刀切开：只要头衔背后没有力量，人和鱼没有区别。「sweeps his hand」指向水面，等于把这套荣誉还给自然——这片湾不认头衔，鱼也不认。Manteo 的笑不是开心，是把羞辱转成一句笑话。
 
-**读者视角提示**：注意「gently lapping」：水是平静的，和后面「发烫的水」形成对照。这一刻他还能开玩笑，下一章就不能了。
+**读者视角提示**：注意「gently lapping」：水是平静的，和后面「发烫的水」形成对照。这一刻他还能开玩笑，后面就不能了。
 
 > **原句 3:** "Manteo shakes his head. “It makes no difference if White and Raleigh are not here to uphold it, nor would I want them to. Roanoke is not my home.”"
 
@@ -42,7 +42,7 @@ modified: "2026-12-03"
 
 **为什么这样写**：这句话把「头衔」的运作条件说透了：它需要授予者在场、持续撑腰才有效。White 一走，纸就变回纸。「nor would I want them to」更狠——他连这份「撑腰」都不想要，因为那意味着继续被绑在这片不是家的地方。
 
-**读者视角提示**：注意「not my home」的重复：上一章他对 Stafford 也说过一次。这不是台词，是他的底线。
+**读者视角提示**：注意「not my home」的重复：在第二十三章（ch24）他也说过类似的话。这不是台词，是他的底线。
 
 > **原句 4:** "And yet, Eleanor Dare seeps into his mind like a persistent leak through a thatched roof. He cannot trace its origin for certain, and he can do little to stop it save finding the source."
 

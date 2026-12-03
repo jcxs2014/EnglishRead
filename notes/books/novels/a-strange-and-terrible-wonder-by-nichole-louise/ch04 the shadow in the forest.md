@@ -92,7 +92,7 @@ modified: "2026-12-03"
 
 **为什么这样写**：「more hospitable」是殖民话语里最典型的转译：土地被说成「好客」，好像在欢迎来客，而不是已经有主人。「a symbol of a fort」提醒读者：他们看的是地图，不是地方；决定落在纸上的符号之间。「The Spanish are gone, of course」的「of course」最冷——一个帝国的退场被当作理所当然，而住在那里的 Patawomeck 人连提都没被提起。
 
-**读者视角提示**：这句与前面 Manteo 的「parceled out by markings on a map」正好接上：上一章他说地图在瓜分家园，这一章 Thomas 就在地图上指给他们看下一块。两张地图，同一双手。
+**读者视角提示**：这句与前面 Manteo 的「parceled out by markings on a map」正好接上：Chapter One（ch02）里他说地图在瓜分家园，这一章 Thomas 就在地图上指给他们看下一块。两张地图，同一双手。
 
 > **原句 9:** "If the new colony truly takes root near old Ajacán, what will that mean for Manteo? He dares to hope he can return to Kurawoten, and he and his people will say a final farewell to the English. When he takes his leave from John White’s home, he pulls the old moss green cloak from the peg and ignores Thomas’s questioning look."
 

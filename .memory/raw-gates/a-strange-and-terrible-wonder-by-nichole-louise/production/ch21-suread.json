@@ -1,0 +1,49 @@
+{
+ "book": "a-strange-and-terrible-wonder-by-nichole-louise",
+ "chapter": "ch21",
+ "text": "notes/books/novels/a-strange-and-terrible-wonder-by-nichole-louise/text/ch21_chapter_twenty.txt",
+ "facts": [
+  {
+   "fact": "Jane 告诉 Eleanor：她偷听到 Fernandes 与 Talbot 用葡萄牙语争吵——Talbot 坚持要在下葬前再检查 George Howe 的遗体，还想要守卫陪他去现场取证。",
+   "anchor": "They were conversing in Portuguese",
+   "start": 3121,
+   "end": 3155
+  },
+  {
+   "fact": "Fernandes 拒绝给 Talbot 守卫，说自己无权调人，White 也几乎不跟他说话；Talbot 随后怒气冲冲离开，此后没人再见过他。",
+   "anchor": "Talbot soon stormed out",
+   "start": 3434,
+   "end": 3457
+  },
+  {
+   "fact": "Eleanor 与 Jane 去看了 George Howe 的坟（一个粗糙的木十字架），做了简短的祈祷。",
+   "anchor": "George Howe’s grave",
+   "start": 5481,
+   "end": 5500
+  },
+  {
+   "fact": "Stafford 带人回到定居点，Manteo 落在队伍后面、低着头；Eleanor 看见他，心里一沉，既为他难过也为自己担心。",
+   "anchor": "Manteo walks at a distance behind them",
+   "start": 5968,
+   "end": 6006
+  },
+  {
+   "fact": "Ananias 在议事厅门口拦住 Eleanor 与 Jane，语气客气却带威胁，打发她们回家准备晚饭；Eleanor 再次扮演温顺妻子，事后深感羞耻。",
+   "anchor": "best ye both be off to prepare supper",
+   "start": 8070,
+   "end": 8107
+  },
+  {
+   "fact": "Jane 说她不怕 Ananias，见过更坏的男人；她至少会留到孩子出生，Eleanor 还希望她产后也留下。",
+   "anchor": "I do not fear him",
+   "start": 8881,
+   "end": 8898
+  },
+  {
+   "fact": "Eleanor 暗自比较：Jane 有智慧、聪明和手艺可以自立，而她自己除了养活她的男人们，什么都没有。",
+   "anchor": "She has only the men who keep her",
+   "start": 9536,
+   "end": 9569
+  }
+ ]
+}
