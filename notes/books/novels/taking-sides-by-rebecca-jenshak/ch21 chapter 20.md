@@ -15,7 +15,7 @@ modified: "2026-12-03"
 ## 精读
 > **原句 1:** "Grady said the boxes were big, but these are comically large. For one, they’re as tall as I am and two . . . I can barely budge them."
 
-**中文理解**：Grady 说箱子很大，但它们大得滑稽：一个跟她一样高，另一个她几乎推不动。
+**中文理解**：Grady 说箱子很大，但它们大得滑稽：首先，它们跟她一样高；其次，她几乎推不动。
 **关键词**：comically large / as tall as I am / barely budge
 **为什么这样写**：用身高和力气做尺子，比「很大」具体得多；「comically」先定调，说明这份礼物夸张到好笑，也让后面的拆箱有仪式感。
 **读者视角提示**：注意她先推箱子、再叫 Landon 帮忙——她习惯自己扛，直到扛不动才开口；这个小动作后面会重复出现在她与家人的关系里。
@@ -52,7 +52,7 @@ modified: "2026-12-03"
 
 **中文理解**：她懒得指出：自己提前一天，正是父亲说那样更方便；这不是 Victor 的错，父亲同样放了他鸽子。
 **关键词**：came a day early / worked better for him / bailing on him too
-**为什么这样写**：「don’t bother」写出她的疲惫：争辩没有意义，因为父亲不会因此出现；「bailing on him too」把怒气从哥哥转向父亲，也让她和 Victor 第一次站到同一边。
+**为什么这样写**：「don’t bother」写出她的疲惫：争辩没有意义，因为父亲不会因此出现；「bailing on him too」把怒气从哥哥转向父亲，也让她和 Victor 站到同一边。
 **读者视角提示**：这句是全章最凉的地方：她为父亲调整行程，父亲却连一句解释都没有；注意她仍替 Victor 开脱——她习惯把失望咽下去，再替别人找理由。
 
 ## 本章词汇

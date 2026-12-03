@@ -1,0 +1,56 @@
+{
+  "book": "taking-sides-by-rebecca-jenshak",
+  "chapter": "ch21",
+  "source": "text/ch21_chapter_20.txt",
+  "source_len_chars": 13105,
+  "facts": [
+    {
+      "fact": "周三放学时惠特尼已精疲力尽；她为接下来两天代她上课的老师写了详尽笔记，但仍不放心离开。",
+      "anchor": "I’m fried by the end of school on Wednesday. I have extensive notes for the teacher subbing for my classes the next two days, but I’m still anxious about leaving.",
+      "start": 28,
+      "end": 190
+    },
+    {
+      "fact": "箱子里约有二十四根全新球杆，两个箱子够 JV 和 varsity 所有孩子用。",
+      "anchor": "There must be two dozen brand-new sticks. Between two boxes that’s enough for all the kids on JV and varsity.",
+      "start": 2733,
+      "end": 2842
+    },
+    {
+      "fact": "其中有一根淡黄色球杆，颜色几乎和她缠球杆用的胶带一样，弧度和弹性也相同。",
+      "anchor": "It’s a pale yellow hue, nearly identical to the shade of tape I use to wrap my stick. And it has the same curve and flex.",
+      "start": 4465,
+      "end": 4586
+    },
+    {
+      "fact": "Grady 说也许该在赛季中途裁掉一些孩子，他担心怎么练都没用、有些孩子就是没有天分。",
+      "anchor": "“I don’t know if some of your boys are ever going to be ready,” Grady says to me as we’re nearing the end of practice. “Maybe we should cut some of them loose.”",
+      "start": 7197,
+      "end": 7357
+    },
+    {
+      "fact": "惠特尼安排的射门比赛从中线开始，三分钟内进球最多的一队获胜，但每个球员都要轮到一次。",
+      "anchor": "“That’s right. From center ice. The team that scores the most in the next three minutes wins, but every single player gets a turn.”",
+      "start": 8456,
+      "end": 8587
+    },
+    {
+      "fact": "惠特尼承诺每天只花几分钟，若到季后赛仍没差别就放弃；Grady 同意，但要求常规训练优先、剩下的时间才给她。",
+      "anchor": "“A few minutes each day. That’s all I’m asking for. And if it doesn’t make a difference by the playoffs, then I’ll drop it.”",
+      "start": 9663,
+      "end": 9787
+    },
+    {
+      "fact": "航班当地刚过中午到达；她去找 Victor 派的司机，来的却是哥哥本人，他三点前有空档。",
+      "anchor": "It’s just after noon, local time. I roll my carry-on to baggage claim and look for the driver Victor sent, but it’s my brother who’s waiting for me.",
+      "start": 10304,
+      "end": 10452
+    },
+    {
+      "fact": "Victor 说爸爸临时有事取消，把餐厅订位改到周六晚上。",
+      "anchor": "“Something came up, but he rescheduled the reservation for Saturday night.”",
+      "start": 12678,
+      "end": 12753
+    }
+  ]
+}

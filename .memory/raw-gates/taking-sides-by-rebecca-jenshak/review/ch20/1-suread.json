@@ -1,0 +1,56 @@
+{
+  "book": "taking-sides-by-rebecca-jenshak",
+  "chapter": "ch20",
+  "source": "text/ch20_chapter_19.txt",
+  "source_len_chars": 4463,
+  "facts": [
+    {
+      "fact": "扑克夜按传统在 Nick 家举行，过去是每周六；因冰球赛季和各自日程，聚会次数越来越少、间隔越来越长。",
+      "anchor": "It’s tradition to do these poker nights at Nick’s house any time we can. It used to be every Saturday night, but between hockey season and everyone’s personal schedules, our get-togethers seem to be fewer and further between.",
+      "start": 138,
+      "end": 363
+    },
+    {
+      "fact": "惠特尼在为下周的代课老师准备笔记和教案，因为她要出城、想确保课程有人接手。",
+      "anchor": "“She’s preparing notes and lesson plans for her substitute next week,” I say. “She’s going out of town and wants to make sure her classes are covered,”",
+      "start": 1451,
+      "end": 1602
+    },
+    {
+      "fact": "她要去休斯敦看爸爸和哥哥，因为很久没回家；叙述者先否认这是“家庭聚会”，随后承认有点像。",
+      "anchor": "“It isn’t a reunion,” I say quickly, then have to admit it kind of is. “She’s visiting her dad and brother because it’s been a while since she’s been home.",
+      "start": 1896,
+      "end": 2051
+    },
+    {
+      "fact": "叙述者说两人只“hang out”了几周，D-Low 摇头不认同（他说至少六周）。",
+      "anchor": "“We’ve only been hanging out for a few weeks,” I say, but D-Low shakes his head.",
+      "start": 2153,
+      "end": 2233
+    },
+    {
+      "fact": "叙述者否认自己爱上惠特尼，提醒自己两人说好保持随意，惠特尼的原话是“我们只是玩玩”。",
+      "anchor": "“I’m not in love with her,” I mutter, but fuck, am I? No. That’s . . . we agreed to keep things casual. Her exact words were, “We’re just having fun.”",
+      "start": 3352,
+      "end": 3502
+    },
+    {
+      "fact": "Galaxy 说如果惠特尼在 Moonshot High 再待几年，Aidan 可能会被她执教。",
+      "anchor": "“You know, if she stays at Moonshot High a few more years, Aidan might have her as a coach,” Galaxy says.",
+      "start": 3505,
+      "end": 3610
+    },
+    {
+      "fact": "Hannah 追问：难道要永远假装她哥哥不存在？如果两人认真起来怎么办？",
+      "anchor": "“Are you going to pretend her brother doesn’t exist forever? What if things get serious?”",
+      "start": 4038,
+      "end": 4127
+    },
+    {
+      "fact": "结尾叙述者不知道以后会怎样，但希望在她哥哥成为问题之前能多陪惠特尼。",
+      "anchor": "I don’t know what is going to happen, but I hope I get to spend a lot more time with Whitney before her brother ever becomes an issue.",
+      "start": 4328,
+      "end": 4462
+    }
+  ]
+}

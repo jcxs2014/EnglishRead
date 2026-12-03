@@ -25,7 +25,7 @@ modified: "2026-12-03"
 **中文理解**：Conrad 提议「也许可以两者兼顾：前半段按 Grady 的计划练，最后三十分钟留给好玩的」。
 **关键词**：a way to do both / first part of practice / last thirty minutes / fun
 **为什么这样写**：他不站队，而是给结构：先满足 Grady 的训练量，再切出一块她坚持的快乐；这句让 Conrad 从「不会说话的人」变成「会解决问题的人」。
-**读者视角提示**：这是全书第一次由他给出可执行的方案，而不是沉默或附和；注意「thirty minutes」——他不是空谈理念，而是把让步量化成具体时间。
+**读者视角提示**：这是他少有的、给出可执行方案而不是沉默附和的时刻；注意「thirty minutes」——他不是空谈理念，而是把让步量化成具体时间。
 
 > **原句 3:** "“In college, we used to end every practice with a warm-up game. Fox hunt, pick up sticks, circle battles, shoot-outs, sharks and minnows . . .” Danny trails off, but my brain is spinning with more ideas."
 
@@ -38,7 +38,7 @@ modified: "2026-12-03"
 
 **中文理解**：她说「听起来当年分队我会先选你，Charming」，说着靠过去，用肩膀碰了碰他。
 **关键词**：picking you for my team / Charming / bumping my shoulder
-**为什么这样写**：「Charming」第二次出现，已经从玩笑变成昵称；「picking you for my team」既是运动场上的话，也是感情上的表白——她选他。
+**为什么这样写**：「Charming」第二次作为直接称呼出现（第一次在上一章），已经从玩笑变成昵称；「picking you for my team」既是运动场上的话，也是感情上的表白——她选他。
 **读者视角提示**：注意这个动作是「肩膀碰肩膀」，不是亲吻；在朋友面前，她用最小的身体接触表达最大的偏爱。
 
 > **原句 5:** "“We’re not going to talk shit about your brother,” Conrad assures me. “Not in front of you,” Danny adds with a teasing smile."

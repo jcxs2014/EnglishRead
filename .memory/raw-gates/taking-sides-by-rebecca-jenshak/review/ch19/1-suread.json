@@ -1,0 +1,56 @@
+{
+  "book": "taking-sides-by-rebecca-jenshak",
+  "chapter": "ch19",
+  "source": "text/ch19_chapter_18.txt",
+  "source_len_chars": 10876,
+  "facts": [
+    {
+      "fact": "康拉德（Conrad）叫她“Charming”，惠特尼靠过去、用肩膀碰他。",
+      "anchor": "“Sounds like I would have been picking you for my team, Charming.” I lean into him, bumping my shoulder against his.",
+      "start": 1972,
+      "end": 2088
+    },
+    {
+      "fact": "Danny 认为“一切都有变认真的可能”，被众人注视时非常自在，和康拉德完全不同。",
+      "anchor": "“Everything has the potential to be serious.” Danny shrugs, looking perfectly at ease with the attention on him. So different than Conrad.",
+      "start": 3422,
+      "end": 3560
+    },
+    {
+      "fact": "惠特尼说自己从没谈过认真的恋爱：大学约会的男生都很糟，毕业后替 Victor 工作、生活围绕哥哥的日程转。",
+      "anchor": "I dated in college, but the guys were all sort of terrible, and then after I graduated and started working for Victor, I was busy and my life revolved around his schedule.",
+      "start": 3958,
+      "end": 4129
+    },
+    {
+      "fact": "Victor 来电：爸爸问她能不能提前一天到，因为爸爸的新女友想见她。",
+      "anchor": "“Dad’s asking about your visit. He wants to know if you can come a day earlier. His new girlfriend wants to meet you.”",
+      "start": 4734,
+      "end": 4852
+    },
+    {
+      "fact": "惠特尼确认对方是飞行员，并说爸爸通常约会时间更灵活的女性、喜欢别人在他方便时随叫随到。",
+      "anchor": "“A pilot, huh?” Dad typically dates women with a more flexible schedule. He likes people to be available when it’s convenient for him. “Have you met her?”",
+      "start": 5120,
+      "end": 5274
+    },
+    {
+      "fact": "Victor 要她周四而不是周五飞过来，语气里带着不耐。",
+      "anchor": "“So can you take a day off work to fly in Thursday instead of Friday?” My brother’s voice is laced with a hint of impatience.",
+      "start": 6686,
+      "end": 6811
+    },
+    {
+      "fact": "康拉德保证他们不会在惠特尼面前说 Victor 的坏话：“我们和他的破事跟你无关”。",
+      "anchor": "“We won’t talk about your brother. I promise. Our shit with him has nothing to do with you,” Conrad says.",
+      "start": 5839,
+      "end": 5944
+    },
+    {
+      "fact": "通话最后惠特尼答应“尽力赶到”，随即挂断。",
+      "anchor": "“Tell Dad I will do my best to be there.” Then I hang up.",
+      "start": 10818,
+      "end": 10875
+    }
+  ]
+}
