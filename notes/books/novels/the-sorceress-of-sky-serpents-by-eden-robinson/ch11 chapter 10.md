@@ -52,7 +52,7 @@ modified: "2026-12-03"
 
 **为什么这样写**：用「tackles」这个打架般的动词写拥抱，把贵族小姐的仪态全部扔掉；「tip over」让两个人一起失去平衡，喜悦因此有了重量。
 
-**读者视角提示**：前面 Ganeesela 的扑抱是欢喜的，这次与章鱼的亲近是另一种：一个是人，一个是异类。
+**读者视角提示**：这一扑是纯粹的高兴——她刚把五颗血滴石送给妹妹；身体比语言先表达了感谢。
 
 > **原句 5:** "“No one dares touch your precious worms,” Uncle says wryly, “for fear of becoming entangled in ‘Eagle Clan drama.’ ”"
 
@@ -72,7 +72,7 @@ modified: "2026-12-03"
 
 **为什么这样写**：用规则句而不是动作句写暴力：越像章程，越显得这场决斗不可动摇；「no cheating」把荣誉写成一条可以执行的死刑。
 
-**读者视角提示**：记住「全族见证」——这意味着 Lift 也会在场，看着她父亲或挑战者死；下一章的紧张从这里来。
+**读者视角提示**：记住「全族见证」——这意味着 Lift 也会在场，看着她父亲或挑战者死；这份紧张的兑现还在后面几章。
 
 > **原句 7:** "You’ll make a good scout once we tame your impulsive nature. Do you hold any other secrets? Come clean, Yuala.”"
 
@@ -82,7 +82,7 @@ modified: "2026-12-03"
 
 **为什么这样写**：「tame」把她的性子说成野兽，母亲既是认可也是驯服；「Come clean」把夸奖立刻变成审问，母女之间的交易感一点没变。
 
-**读者视角提示**：这是母亲第一次说她「有用」——但用的是一个被驯服后的未来；Yuala 马上用章鱼的秘密回应，等于拒绝被驯服。
+**读者视角提示**：这是母亲少有的说她「有用」——但用的是一个被驯服后的未来；Yuala 马上用章鱼的秘密回应，等于拒绝被驯服。
 
 > **原句 8:** "“They were curious about his whisky,” I say. “So I gave them some and they guzzled it and started brawling. They were very ill the next day.”"
 
@@ -112,7 +112,7 @@ modified: "2026-12-03"
 
 **为什么这样写**：用「the same sky」把两个女孩放在同一片夜空下，一个在庆祝春天，一个在等父亲死；「What will happen to her then?」把叙述者的无力感直接交给读者。
 
-**读者视角提示**：这一句之后 Yuala 没有再想办法——她只是看着；这份无力会在下一章变成行动。
+**读者视角提示**：这一句之后 Yuala 没有再想办法——她只是看着；这份无力会在后面变成行动。
 
 > **原句 11:** "“You shouldn’t trust anyone,” Grandfather says."
 
@@ -120,7 +120,7 @@ modified: "2026-12-03"
 
 **关键词**：trust / anyone
 
-**为什么这样写**：全章收在六个字上：不是警告某个人，是取消「信任」本身；前面她刚说「我信你的爱胜过你的脾气」，这句回答把那份信任轻轻推开。
+**为什么这样写**：全章收在一句话上：不是警告某个人，是取消「信任」本身；前面她刚说「我信你的爱胜过你的脾气」，这句回答把那份信任轻轻推开。
 
 **读者视角提示**：祖父说这话时没有看她，也没有解释——这是他自己的生存法则，还是对她的保护？读者要带着这个问号进下一章。
 

@@ -1,0 +1,55 @@
+{
+ "book": "the-sorceress-of-sky-serpents-by-eden-robinson",
+ "chapter": "ch12",
+ "text": "notes/books/novels/the-sorceress-of-sky-serpents-by-eden-robinson/text/ch12_the_first_day_of_the_thirteenth_stewards.txt",
+ "facts": [
+  {
+   "fact": "Tky（born for the Sea Wolf Clan 的笛手，曾当信使船船员一年因晕船作罢）在冬季进入燃烧的 Gabishwa（Gwalutanish 首城）：一座 gate 烧塌，天空 serpents 在上空盘旋，人群如被踢蚁丘的蚂蚁涌出。",
+   "anchor": "One of the gates had burned down",
+   "start": 291,
+   "end": 323
+  },
+  {
+   "fact": "Tky 在 guardhouse 旁见到第一只 rat cage：笼下火只剩余烬，三具尸体缠在一起、皮烧黑、嘴张着无声尖叫，其中一具是 child 大小；他心想这刑罚通常留给 murderers。",
+   "anchor": "Three corpses were tangled together inside this one",
+   "start": 2809,
+   "end": 2860
+  },
+  {
+   "fact": "Tky 在 Sea Wolf clan house 找到父亲；父亲抱住他哭说 Ehstes（Grim Ehstes，old chief 的第二十二个儿子）烧了 Great Hall 与 noble houses，声称在 cleaning the city、不再有 corruption；母亲随后从人群中出来。",
+   "anchor": "They burned the Great Hall",
+   "start": 4079,
+   "end": 4105
+  },
+  {
+   "fact": "Tky 出门寻兄弟姐妹前，把一颗 blood-drop stone 塞进母亲手里低声说 \"Bribe anyone you need to.\"；母亲惊问来处，他答 \"You don't want to know.\"，随后门被关上闩好。",
+   "anchor": "I pressed one of the blood-drop stones into Mother’s hands",
+   "start": 5752,
+   "end": 5810
+  },
+  {
+   "fact": "港口唯一守卫告诉 Tky：能航的船都走了，taverns 全烧、酒已被禁；Grim Ehstes 把 slaves 从 pits 带上来锁在城外，让天空人先吃他们再攻城，若被抓到喝酒会被烧进 rat cage。",
+   "anchor": "alcohol is now forbidden.",
+   "start": 7917,
+   "end": 7942
+  },
+  {
+   "fact": "在 Grand Hall 前广场，Tky 看见朋友 Walanusua（Seers 的 Keeper）与六位 Sisters 中的五位手腕被绑、排在哭泣的囚犯队列里，Crone 不在其中；四个囚犯被塞进刚刮净的笼子举火烧死。",
+   "anchor": "Walanusua and five of the six Sisters, wrists bound",
+   "start": 10233,
+   "end": 10284
+  },
+  {
+   "fact": "Tky 自愿替 Walanusua 进笼赴死，把 flute 塞进他手里，说这偿还他所有恩情，并请他照看自己的父母；Walanusua 一直喊 no，被 guards 割绑按住。",
+   "anchor": "I pressed my flute into his hands",
+   "start": 14568,
+   "end": 14601
+  },
+  {
+   "fact": "Ehstes 在行刑前叫停，把 Tky 带到台阶上，说 seers 显示 Sorceress of Sky Serpents 生于二十年前的这一夜；Tky 借机提议让 Walanusua 找出提及她的卷轴，Ehstes 遂命把 Keeper 与 Sisters 押回 Seers' Tower，其余囚犯全部杀掉。",
+   "anchor": "was born on this night twenty years ago",
+   "start": 15578,
+   "end": 15617
+  }
+ ]
+}

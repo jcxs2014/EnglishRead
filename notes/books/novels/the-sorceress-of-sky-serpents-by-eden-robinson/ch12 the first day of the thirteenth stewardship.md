@@ -92,9 +92,19 @@ modified: "2026-12-03"
 
 **为什么这样写**：把「恩情」说成一份具体的账单：不是抽象的好，是在他最不堪的时候唯一没有走开的人；「spat on me」让这份恩情的重量有了画面。
 
-**读者视角提示**：Tky 对 Ehstes 说的是「他救过我」，不是「他是个好人」——他知道在这个人面前，只有具体的事才管用。
+**读者视角提示**：Tky 对 Ehstes 说的是「只有他肯收留我」，不是「他是个好人」——他知道在这个人面前，只有具体的事才管用。
 
-> **原句 9:** "“The seers showed us that the Sorceress of Sky Serpents was born on this night twenty years ago,” Ehstes said as if we were chatting in the market. “And yet nothing has been done to track her down and destroy her and her magic.”"
+> **原句 9:** "“It does no good for both of us to die, and I won’t let you burn alone.”"
+
+**中文理解**：他说：两个人都死没有好处，我不会让你一个人被烧。
+
+**关键词**：does no good / both of us die / burn alone
+
+**为什么这样写**：用一句算术式的理由掩盖赴死的决定——「does no good」把牺牲说成效用，最后半句才露出真正的动机：不愿朋友独自死。
+
+**读者视角提示**：这句话之前他把长笛塞给 Walanusua——一个乐手把唯一的乐器交出去，等于把身份也交了出去。
+
+> **原句 10:** "“The seers showed us that the Sorceress of Sky Serpents was born on this night twenty years ago,” Ehstes said as if we were chatting in the market. “And yet nothing has been done to track her down and destroy her and her magic.”"
 
 **中文理解**：Ehstes 像在市场上闲聊一样说：先知显示，天蛇女巫就在二十年前的今夜出生；可至今没人去追查她、毁掉她和她的魔法。
 
@@ -104,7 +114,7 @@ modified: "2026-12-03"
 
 **读者视角提示**：二十年前的今夜，正是两条叙事线交汇的时间标记；记住这个数字，后面会有人对得上。
 
-> **原句 10:** "Why do zealots so love their cleansing fires?"
+> **原句 11:** "Why do zealots so love their cleansing fires?"
 
 **中文理解**：为什么狂信徒这么爱他们的净化之火？
 
@@ -112,9 +122,9 @@ modified: "2026-12-03"
 
 **为什么这样写**：一句反问把整章的暴行压缩成一个问题：不是「他们为什么杀人」，而是「为什么用火、为什么叫净化」；「cleansing」是 Ehstes 的词，叙述者把它原样送回去。
 
-**读者视角提示**：这是 Tky 全章唯一一次直接评论政治；他没有答案，读者也不该急着有。
+**读者视角提示**：这是 Tky 少有一次直接评论政治；他没有答案，读者也不该急着有。
 
-> **原句 11:** "“I won’t,” I said, and soon I was standing alone with the new corpses and the dying fires, my heart still hammering."
+> **原句 12:** "“I won’t,” I said, and soon I was standing alone with the new corpses and the dying fires, my heart still hammering."
 
 **中文理解**：他说「我不会」，很快他就独自站在新尸与将熄的火之间，心还在狂跳。
 
@@ -122,7 +132,7 @@ modified: "2026-12-03"
 
 **为什么这样写**：全章收在一个身体反应上：不是胜利，不是计划，是心跳；「new corpses」提醒读者，他救下的人只是少数，广场上还有刚被杀的人。
 
-**读者视角提示**：他答应 Ehstes「不离开城」——这句话既是服从，也是把自己留在了棋盘上；下一章他还会在这座城里。
+**读者视角提示**：他答应 Ehstes「不离开城」——这句话既是服从，也是把自己留在了棋盘上；这条线还没有结束。
 
 ## 本章词汇
 

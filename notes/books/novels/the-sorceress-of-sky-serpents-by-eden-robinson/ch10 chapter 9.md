@@ -74,7 +74,17 @@ modified: "2026-12-03"
 
 **读者视角提示**：注意她刚听完母亲为她威胁杀人，转头就说自己想上战船——她不知道这两件事是同一件；读者知道。
 
-> **原句 7:** "“I, Yuala, born for the Eagle Clan of Atlaleedis, daughter of Liliqwa, the Guardian of the Eagle Clan, have no interest in taking back the inheritance of Moojish of the Eagle Clan.”"
+> **原句 7:** "Their chieftainships aren’t inherited. The old chief has been challenged and they go to this certain tree and fight to the death on the first night of the full moon. The challenger thinks we’re filth and wants his people to have nothing to do with us."
+
+**中文理解**：她说森林族的酋长之位不世袭：老酋长被挑战后，双方到一棵特定的树下，在满月第一夜打到死；挑战者认为人类是污秽，想让他的人与我们断绝往来。
+
+**关键词**：chieftainships / fight to the death / full moon / filth
+
+**为什么这样写**：用三条规则把一场决斗说清：不世袭、树下、满月第一夜至死；最后一句把私人争斗升级为族群路线之争——挑战者要的是与人类彻底切割。
+
+**读者视角提示**：这段话为下一章 Lift 父亲的决斗埋下倒计时；读者已经知道 Lift 站在父亲一边，也因此知道她会在场看着。
+
+> **原句 8:** "“I, Yuala, born for the Eagle Clan of Atlaleedis, daughter of Liliqwa, the Guardian of the Eagle Clan, have no interest in taking back the inheritance of Moojish of the Eagle Clan.”"
 
 **中文理解**：她当众起身：我，Yuala，生为 Atlaleedis 鹰族之人，Liliqwa——鹰族守护者——的女儿，对收回鹰族 Moojish 的继承权没有兴趣。
 
@@ -84,7 +94,7 @@ modified: "2026-12-03"
 
 **读者视角提示**：她不是私下解释，而是当众宣布——姑母要的是面子，她就把面子当众还回去，也把自己从继承斗争里摘出来。
 
-> **原句 8:** "“I see how easy you are with Nawilh and I wonder why you can’t be that way with me. How would I need to change for you to like me? Tell me and I’ll mend my ways.”"
+> **原句 9:** "“I see how easy you are with Nawilh and I wonder why you can’t be that way with me. How would I need to change for you to like me? Tell me and I’ll mend my ways.”"
 
 **中文理解**：她说：我看你对 Nawilh 那么轻松，就想为什么你不能这样对我；我要怎么改，你才会喜欢我？告诉我，我就改。
 
@@ -94,7 +104,7 @@ modified: "2026-12-03"
 
 **读者视角提示**：这是一次直接的求爱——不是求恋人，是求母亲；注意母亲没有回答，答案是火盆里的火。
 
-> **原句 9:** "“Liliqwa doesn’t need to tell Nawilh not to chase his heart’s desire the moment he wants it, as she does you, because he doesn’t. Come. Let me comb your hair and we’ll get ready for bed.”"
+> **原句 10:** "“Liliqwa doesn’t need to tell Nawilh not to chase his heart’s desire the moment he wants it, as she does you, because he doesn’t. Come. Let me comb your hair and we’ll get ready for bed.”"
 
 **中文理解**：Jassi 说：Liliqwa 不需要叮嘱 Nawilh 别一想要什么就去追，因为她知道他不会；可你会。来，我给你梳头，我们准备睡觉。
 
@@ -102,9 +112,9 @@ modified: "2026-12-03"
 
 **为什么这样写**：前两句把母女冲突解释成性格差异，不是不爱；最后一句「comb your hair」把一场火药味的对话收回到日常照顾里。
 
-**读者视角提示**：Jassi 是这一章唯一给出解释的人；她不站队，只把两个人各是什么样说清楚——这比劝和更有用。
+**读者视角提示**：Jassi 是这一章里给出解释的人；她不站队，只把两个人各是什么样说清楚——这比劝和更有用。
 
-> **原句 10:** "I toss and turn, replaying all the stupid things I’ve said and done until the torches burn down."
+> **原句 11:** "I toss and turn, replaying all the stupid things I’ve said and done until the torches burn down."
 
 **中文理解**：她翻来覆去，反复回想自己说错做错的每一件事，直到火把烧尽。
 

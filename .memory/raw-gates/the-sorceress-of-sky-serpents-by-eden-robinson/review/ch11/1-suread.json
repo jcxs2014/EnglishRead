@@ -1,0 +1,55 @@
+{
+ "book": "the-sorceress-of-sky-serpents-by-eden-robinson",
+ "chapter": "ch11",
+ "text": "notes/books/novels/the-sorceress-of-sky-serpents-by-eden-robinson/text/ch11_chapter_10.txt",
+ "facts": [
+  {
+   "fact": "Nawilh 早晨来报告：入口 stone 整夜敞开，天空人一次也没试图进入，已退到山中，即将升空沿 invisible rivers of air 南迁，late fall 才回来。",
+   "anchor": "the entrance stone has been left open all night",
+   "start": 50,
+   "end": 97
+  },
+  {
+   "fact": "Ganeesela（Aunt Laisdel 之女）来问 Yuala 是否因婚事告吹而怨恨她当 Moojish 之名的 heir；Yuala 说不怨，并提出给她五颗 blood-drop stones（Smoyga 所给）帮办立名宴。",
+   "anchor": "I’ll give you five blood-drop stones.",
+   "start": 2778,
+   "end": 2815
+  },
+  {
+   "fact": "Uncle Senagh 宣布其他 clans 明天搬出冬穴，今晚由 Yuala 带愿意的人去认识 cave worms；若顺利，fall 搬回冬穴前可再介绍更多人，并说别指望人多、多半是 Eagle Clan。",
+   "anchor": "The other clans will move out tomorrow",
+   "start": 4260,
+   "end": 4298
+  },
+  {
+   "fact": "当晚 Uncle 带队下 sorcerers' cave：各 shamans、Raven Chief、几名 guards、Pawi、Nawilh、Idia、Ganeesela、Tlasa、Mayalha 同行，Aiku 在新 metal gates 等候开门；只出来一条 cave worm，嗅空气绕一圈，见面很快结束。",
+   "anchor": "A single cave worm emerges",
+   "start": 5839,
+   "end": 5865
+  },
+  {
+   "fact": "母亲 Liliqwa 在 sorcerers' cave 铺开旧皮革地图，问 chief fight 地点；Yuala 答在 Clifftop Village 之外、Smaller Hat Mountain 上一片 large clearing，时间为满月第一夜，母亲说赶不到。",
+   "anchor": "in a large clearing on Smaller Hat Mountain",
+   "start": 7258,
+   "end": 7301
+  },
+  {
+   "fact": "母亲问 Yuala 还有何秘密，Yuala 坦白一直在学 taygwis（近海大章鱼）的语言；她并承认曾把祖父的 whisky 给它们喝，它们喝醉打架、次日病倒。",
+   "anchor": "I’ve been trying to learn the language of the taygwis.",
+   "start": 9612,
+   "end": 9666
+  },
+  {
+   "fact": "母亲 Liliqwa 告诉 Yuala：祖父正在他的 cabin 为她腾地方，此前一直否认她的天赋，但如今认为她一旦 command a spirit 就会是强大 shaman；母亲还说当 shaman 极危险、没人愿她走这条路。",
+   "anchor": "Father’s clearing out space for you in his cabin",
+   "start": 11277,
+   "end": 11325
+  },
+  {
+   "fact": "夜里祖父回到 taygwis 海滩的 cabin，带着 homebrew 气味坐到 Yuala 身旁，问她是否真把他的 whisky 给了 taygwis；Yuala 道歉，祖父说难怪她不怕他，末了说 \"You shouldn't trust anyone.\"",
+   "anchor": "Did you really give my whisky to the taygwis?",
+   "start": 22256,
+   "end": 22301
+  }
+ ]
+}
