@@ -78,7 +78,7 @@ modified: "2026-12-03"
 
 **中文理解**：总督希望给他一个基督教葬礼，因为他是被英国人的手杀死的。他皱了皱眉。White 总督这么快就放你出来了？想必 Ananias 少爷不会同意——Tesicqueo 属于 Croatoan，属于他的族人。Manteo 不理前面那个问题。
 
-**关键词**：a Christian burial / belongs on Croatoan / not Christian
+**关键词**：a Christian burial / belongs on Croatoan / ignores the earlier question
 
 **为什么这样写**：White 用「基督教葬礼」赎罪：人是我们杀的，那就由我们来安葬——把杀与埋都握在同一双手里。Manteo 的一句话把这个逻辑拆开：遗体不属于杀他的人，属于他的族人。「belongs on Croatoan」争的不是仪式，是归属；而「Manteo ignores the earlier question」则表明他连英国人的内部政治都不再回应。
 

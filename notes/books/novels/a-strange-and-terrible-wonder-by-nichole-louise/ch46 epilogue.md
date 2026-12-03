@@ -91,7 +91,7 @@ modified: "2026-12-03"
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
 | horizon | 地平线 | But three years nearly to the day, he watches the ship appear on dawn’s horizon. |
-| toddler | 学步的幼儿 | He lifts the toddling child to his hip. |
+| toddling | 蹒跚学步的 | He lifts the toddling child to his hip. |
 | freckles | 雀斑 | At only two, he has acquired more freckles in the summer sun than his mother. |
 | temple | 太阳穴 | She leans her burn-scarred temple against his shoulder. |
 | guard | 守卫，看守 | The children content themselves with plucking shells from the sand as Hector stands guard. |

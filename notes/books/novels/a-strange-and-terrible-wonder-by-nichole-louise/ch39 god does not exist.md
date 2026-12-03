@@ -170,7 +170,7 @@ modified: "2026-12-03"
 
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
-| box | 盒子 | She taps the box’s lid. |
+| box | 盒子 | Eleanor presses her fingers to her mouth, then taps the box’s lid. |
 | key | 钥匙 | “Around my neck ye will find a key given to me by Thomas Harriot.” |
 | gate | 城门 | Robert cracks the gate once more. |
 | knife | 刀 | Wanchese reaches forward, but it is Manteo’s knife that juts out to cut the key’s cord. |
