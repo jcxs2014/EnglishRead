@@ -1,0 +1,55 @@
+{
+ "book": "a-strange-and-terrible-wonder-by-nichole-louise",
+ "chapter": "ch28",
+ "text": "notes/books/novels/a-strange-and-terrible-wonder-by-nichole-louise/text/ch28_chapter_twenty_seven.txt",
+ "facts": [
+  {
+   "fact": "搜索队找过发现血与长袍的地方，什么也没找到；英国人宣布 Edward Talbot 死亡，可能像 George Howe 一样被撕碎到无法收葬，只能象征性地埋葬他的长袍。",
+   "anchor": "proclaim Edward Talbot dead",
+   "start": 160,
+   "end": 187
+  },
+  {
+   "fact": "White 说 Harvye 的妻子昨天刚生了一个儿子；Ananias 的脸绷紧、下颌肌肉抽动——Harvye 家有了男孩。",
+   "anchor": "delivered of a son just yesterday",
+   "start": 2682,
+   "end": 2715
+  },
+  {
+   "fact": "Cooper 建议 Manteo 再回英格兰，说他在宫廷和 Raleigh 圈子里的「异域」存在能为殖民地拉来支持；Manteo 当场拒绝。",
+   "anchor": "I will not leave",
+   "start": 3546,
+   "end": 3562
+  },
+  {
+   "fact": "Ananias 提议由 White 本人回英国争取补给与移民；White 反对，说英国人会说「White 总督抛弃了他的殖民地、夹着尾巴回来了」。",
+   "anchor": "abandoned his colony",
+   "start": 4891,
+   "end": 4911
+  },
+  {
+   "fact": "White 问自己走后谁领导殖民地，Ananias 答「当然是议会」；随后 Ananias 要求 White 离场，让议会「不受总督影响地」商议。",
+   "anchor": "The council, of course",
+   "start": 6420,
+   "end": 6442
+  },
+  {
+   "fact": "次日清晨议会通知 White：众人一致认为他不适合当总督，必须回英国替「他所辜负的人民」陈情；理由包括任由 Fernandes 与 Talbot 把殖民者带到 Roanoke。",
+   "anchor": "not fit to serve as governor",
+   "start": 11952,
+   "end": 11980
+  },
+  {
+   "fact": "Cooper 说明应急记号：若被迫离开，把目的地名字刻在树或柱上；仓促逃难就刻十字，和平离开则只刻字母（去切萨皮克刻 C）。",
+   "anchor": "carve a cross next to the word",
+   "start": 14514,
+   "end": 14544
+  },
+  {
+   "fact": "Manteo 意识到 White 一走，能在他与议会之间挡着的只有 Eleanor、Jane 和 Stafford；他必须在 White 离英前找到离开 Roanoke 的办法。",
+   "anchor": "find a way off Roanoke",
+   "start": 16057,
+   "end": 16079
+  }
+ ]
+}
