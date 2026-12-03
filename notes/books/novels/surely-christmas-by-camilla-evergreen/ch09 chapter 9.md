@@ -52,7 +52,7 @@ modified: "2026-12-03"
 
 **中文理解**：他说：等你不再受伤、不再生气时还这么想，我就同意。我们可以在院子里对着月亮宣誓，让其余的都成为历史；但在先把心交给你之前，我不会在身体上把你变成「妻子」。
 **关键词**：not hurting and angry、say our vows、wife you up physically、pledged my heart
-**为什么这样写**：他先给「现在就可以结婚」的许可，再划出身体边界：顺序必须是心先于身体。这句话把浪漫（月亮下的誓言）与克制（pledged my heart first）焊在一起，也把她的冲动从「逃避」拉回「决定」。
+**为什么这样写**：他先给「现在就可以结婚」的许可，再划出身体边界：顺序必须是心先于身体。这句话把浪漫（月亮下的誓言）与克制（pledged my heart to you first）焊在一起，也把她的冲动从「逃避」拉回「决定」。
 **读者视角提示**：注意他反复强调「等你平静下来」：他要的不是她此刻的依赖，是她清醒后的同意。这是全书对「同意」写得最具体的一处。
 
 > **原句 7:** "“I’ve been sleeping on it ever since, to remove his cooties so they can’t touch you.”"

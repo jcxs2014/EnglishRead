@@ -46,7 +46,7 @@ modified: "2026-12-03"
 **中文理解**：当她抬头看进他的眼睛，平静攫住了他，他又一次在她身上迷失。他的心、灵魂和头脑都跪了下来，彻底沦陷。他无视周围一切，捧起她珍贵的脸吻她，像命都系在这一吻上——因为……也许真的是。
 **关键词**：Peace grips me、kneel、smitten、as though my life depends on it
 **为什么这样写**：三个部位（heart, soul, mind）一起 kneel，把爱写成臣服；而 as though my life depends on it 又把臣服说成求生。作者让这个吻既是投降也是呼吸，收在 Because…maybe it does 的省略号里，不给读者退路。
-**读者视角提示**：记住这个「跪」的意象：他前面说过想「drops everything and obeys」，这里他的内心先做到了。下一章开始的冲突，会考验他能不能在现实里也跪得下去。
+**读者视角提示**：记住这个「跪」的意象：他前面说过想「放下一切、服从对方」，这里他的内心先做到了。下一章开始的冲突，会考验他能不能在现实里也跪得下去。
 
 ## 本章词汇
 ### ⭐⭐⭐ 高级
@@ -71,7 +71,7 @@ modified: "2026-12-03"
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
 | board | 全面、整体（across the board） | The holidays are a prime time for purchases across the board. |
-| breath away | 令人惊叹（take one's breath away） | Wonder captures her, taking my breath away. |
+| breath away | 令人惊叹、夺走呼吸 | Wonder captures her, taking my breath away. |
 | burgundy carpet | 酒红色地毯 | Lights and trees and case after case after case of gingerbread houses larger than me line the burgundy carpet. |
 | cold blast | 一股冷风 | A cold blast of winter air hits me when she opens her door and leaps from the truck. |
 | conspiracy | 阴谋、合谋 | “I think this whole thing was a conspiracy, considering I wasn’t involved in it until August was letting me know who’d be paying for it.” |

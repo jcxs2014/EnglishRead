@@ -38,7 +38,7 @@ modified: "2026-12-03"
 
 **中文理解**：Mr. Winslow 说：他告诉我，他需要钱和手艺，好在你想要的时候给你造一座城堡。
 **关键词**：funds and the skills、build you a castle、if that’s what you wanted
-**为什么这样写**：这句把 Wynnter 从高中起的打工史一次性解释清楚：不是贪钱，是提前准备「配得上她」的资本。castle 与第十一章的「I'd build you a castle」对上，证明那不是情话，是计划。
+**为什么这样写**：这句把 Wynnter 从高中起的打工史一次性解释清楚：不是贪钱，是提前准备「配得上她」的资本。castle 与第十一章他承诺「给你造一座城堡」对上，证明那不是情话，是计划。
 **读者视角提示**：注意「if that's what you wanted」：他的努力一直以她的意愿为前提。这和他「我不配」的自卑并不矛盾——他备好城堡，但等她开口。
 
 > **原句 5:** "“You’re not marrying that boy because you’re trying to be disrespectful to your parents. You’re marrying him because you know you’ve found a man worth marrying and it’s about—” He swears. “—time.”"
