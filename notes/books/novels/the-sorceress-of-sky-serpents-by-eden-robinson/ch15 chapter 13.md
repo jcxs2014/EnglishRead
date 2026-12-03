@@ -42,7 +42,7 @@ modified: "2026-12-03"
 
 **为什么这样写**：两个动作一个结果：打、走、疼；没有一句对白，暴力把争论终止；「I rub it」写她的反应很轻，好像这一巴掌只是今天许多事里的一件。
 
-**读者视角提示**：这是全书第一次有人真的打她；姑母的体面在这一巴掌里碎了，Yuala 的笑反而让这巴掌更重。
+**读者视角提示**：这一巴掌把争论直接终止；姑母的体面在这一巴掌里碎了，Yuala 的笑反而让这巴掌更重。
 
 > **原句 4:** "When it nears me, it lifts four of its eight arms into the air, in a fan, skyward, stiff and straight: Hello. I think that is what this means. Or I come in peace, maybe."
 
@@ -112,7 +112,7 @@ modified: "2026-12-03"
 
 **为什么这样写**：用「wrongness」先给判断，再用「small errors」把它拆成细节：不是怪物，是「差一点」的人；「haphazard」让变异看起来像一次草率的施工。
 
-**读者视角提示**：他们是被蜘蛛改变的人，也是 Yuala 最亲的哥哥；这一段的温柔与不适同时存在，正是全书对「abomination」的态度。
+**读者视角提示**：他们是被蜘蛛改变的人，也是 Yuala 的双胞胎哥哥；这一段的温柔与不适同时存在，正是全书对「abomination」的态度。
 
 ## 本章词汇
 

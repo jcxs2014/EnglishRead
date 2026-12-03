@@ -32,7 +32,7 @@ modified: "2026-12-03"
 
 **为什么这样写**：三个短句都写「减少」：胃空了、人轻了、只剩下想睡；「shriveled」把饥饿写成身体的收缩，读者能感到她在被这场求索消耗。
 
-**读者视角提示**：她照镜子（水）时看见的不是自己，是一个正在消失的人；这份消耗让后面祖母的警告更重——她付出的代价已经在身上。
+**读者视角提示**：她在溪水里看着自己的骨头在皮肤下起伏；这份消耗让后面祖母的警告更重——她付出的代价已经在身上。
 
 > **原句 3:** "I beg you, Supernatural One, if I am to live, let me be more than this weak body. I beg you, Creator, let me be worthy.”"
 
