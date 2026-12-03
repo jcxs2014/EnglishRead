@@ -1,0 +1,61 @@
+{
+ "book": "a-strange-and-terrible-wonder-by-nichole-louise",
+ "chapter": "ch07",
+ "text": "notes/books/novels/a-strange-and-terrible-wonder-by-nichole-louise/text/ch07_chapter_six.txt",
+ "facts": [
+  {
+   "fact": "Jane Pierce 是 Fernandes 的同父异母姐姐、寡妇，靠草药和蜂蜜酒（metheglin）为生；她说亡夫是父亲逼她嫁的恶人，她庆幸没有为他生孩子。",
+   "anchor": "He was a vile man my father made me marry",
+   "start": 3124,
+   "end": 3165
+  },
+  {
+   "fact": "Jane 拉 Eleanor 上甲板，Eleanor 在梯子上踩到湿裙摆滑落，被 Manteo 从下面接住，他的指尖碰到她隆起的腹部，因此知道了她怀孕。",
+   "anchor": "Two hands encircle her waist",
+   "start": 8057,
+   "end": 8085
+  },
+  {
+   "fact": "甲板上 Manteo 说「你要做母亲了」，Eleanor 承认，并说两个孩子留在英格兰、由她母亲照看。",
+   "anchor": "They are in England, with my mother",
+   "start": 10881,
+   "end": 10916
+  },
+  {
+   "fact": "一个叫 Will 的年轻殖民者从他们身边经过时吐了口唾沫；Eleanor 为父亲招募的人道歉，Manteo 说他在英格兰早已习惯这种做派。",
+   "anchor": "launching a ball of spit",
+   "start": 12197,
+   "end": 12221
+  },
+  {
+   "fact": "Manteo 告诉 Eleanor：他的家乡英语叫 Croatoan、母语叫 Kurawoten，是 Roanoke 以南的一座岛；新殖民地要设在更北的地方，他的知识未必用得上。",
+   "anchor": "It is an island south of Roanoke",
+   "start": 14393,
+   "end": 14425
+  },
+  {
+   "fact": "下层通道里，一个戴兜帽的男人（Talbot）提着一只死老鼠与 Eleanor 相撞；Manteo 认出他是 Fernandes 带来的人。",
+   "anchor": "a dead rat dangling by its tail",
+   "start": 16754,
+   "end": 16785
+  },
+  {
+   "fact": "Eleanor 向 Manteo 解释「sorcerer」：John Dee 精通炼金、占星，据传能向女王显示未来、造出不合自然之物。",
+   "anchor": "to create things not... natural to this world",
+   "start": 20183,
+   "end": 20228
+  },
+  {
+   "fact": "Eleanor 问起幽灵传闻，Manteo 脱口说「我当时在场」，随即改口说自己只是目睹 Lane 攻打村子。",
+   "anchor": "I meant I was there when Lane attacked the village",
+   "start": 20917,
+   "end": 20967
+  },
+  {
+   "fact": "Manteo 说自己的意见比不上其他助手（包括 Eleanor 的丈夫）；Eleanor 由此明白他们不信任他。",
+   "anchor": "My opinion is not equal to those of the other assistants",
+   "start": 21507,
+   "end": 21563
+  }
+ ]
+}
