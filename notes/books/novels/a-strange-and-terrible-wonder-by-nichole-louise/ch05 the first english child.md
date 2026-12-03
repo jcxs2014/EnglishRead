@@ -70,7 +70,7 @@ modified: "2026-12-03"
 
 **关键词**：toll for the execution / joyous to most / like a persistent garden vine
 
-**为什么这样写**：个人的离别被放在国家处决的钟声里，时间线因此有了重量：她们启程的同一个月，另一位女王掉了脑袋。「joyous to most and solemn to others」一句把「同一口钟，两种耳朵」写尽——政治的胜利从来不是所有人的喜事。藤蔓的比喻尤其准：恩宠不是奖赏，是会攀爬、会缠住人的植物。
+**为什么这样写**：个人的离别被放在国家处决的钟声里，时间线因此有了重量：她们启程的那一年二月，另一位女王掉了脑袋。「joyous to most and solemn to others」一句把「同一口钟，两种耳朵」写尽——政治的胜利从来不是所有人的喜事。藤蔓的比喻尤其准：恩宠不是奖赏，是会攀爬、会缠住人的植物。
 
 **读者视角提示**：「persistent garden vine」既写权力的蔓延，也暗示它难以摆脱。White 家得到的总督之位，正是这株藤蔓伸过来的一枝。
 

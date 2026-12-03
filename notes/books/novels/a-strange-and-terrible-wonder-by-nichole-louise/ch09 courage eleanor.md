@@ -14,17 +14,7 @@ modified: "2026-12-03"
 
 ## 精读
 
-> **原句 1:** "“And what joy ye have brought me,” her father says, lifting his cup to toast. “I will ensure all your comforts are met, within the limits of the ship, and when we arrive, of course. I have been told Dyonis Harvye’s wife, Margaret, is also with child.” Her father says with a contemplative look. “Perhaps ye and Margaret will encourage the other women that it is safe to people our colony.”"
-
-**中文理解**：你给我带来了多大的喜悦，父亲举杯说。我会保证你的一切舒适，在船的限度之内——到了岸上当然也一样。我听说 Dyonis Harvye 的妻子 Margaret 也怀了孩子。父亲若有所思地说：也许你和 Margaret 能让别的女人相信，为我们的殖民地生养是安全的。
-
-**关键词**：what joy ye have brought me / Margaret, is also with child / safe to people our colony
-
-**为什么这样写**：父亲的「喜悦」从头到尾是殖民地的喜悦：他先许诺舒适，再报出另一个孕妇的名字，最后说出用途——两个孕妇站在一起，就是「这里安全」的活证据。「contemplative look」说明这不是顺口一提，是在算计。作者让最慈爱的角色说出最物化的话，读者因此无法把这一切归罪于某一个坏人。
-
-**读者视角提示**：注意「within the limits of the ship」——连关爱都带着条款。父亲不是不疼女儿，他疼的方式是先把她放进计划里。
-
-> **原句 2:** "“Eleanor did not want to upset ye,” Ananias cuts her off. “She wanted to keep it a surprise to lift your spirits during the voyage.” She fumes, stupefied by her husband’s sudden delivery of her news."
+> **原句 1:** "“Eleanor did not want to upset ye,” Ananias cuts her off. “She wanted to keep it a surprise to lift your spirits during the voyage.” She fumes, stupefied by her husband’s sudden delivery of her news."
 
 **中文理解**：Eleanor 不想让你担心，Ananias 打断她。她想把这件事留作惊喜，好在航程中让你振作起来。她气得冒烟，被丈夫这突如其来的「代宣布」惊得说不出话。
 
@@ -33,6 +23,16 @@ modified: "2026-12-03"
 **为什么这样写**：「cuts her off」是字面意义的切断：她刚发出一个「I—」，话就被截走。Ananias 把「偷」说成「留作惊喜」，还给她安了一个体贴的动机——他替她说话，也替她定义了她的心意。「sudden delivery of her news」里的 delivery 有双关：既是「转述」，也是「分娩」——她的消息像孩子一样被他接生走了。
 
 **读者视角提示**：注意 Eleanor 的「stupefied」：她不是没话说，是在一瞬里算清了说破的代价。她的沉默从这里开始变成一种策略。
+
+> **原句 2:** "“And what joy ye have brought me,” her father says, lifting his cup to toast. “I will ensure all your comforts are met, within the limits of the ship, and when we arrive, of course. I have been told Dyonis Harvye’s wife, Margaret, is also with child.” Her father says with a contemplative look. “Perhaps ye and Margaret will encourage the other women that it is safe to people our colony.”"
+
+**中文理解**：你给我带来了多大的喜悦，父亲举杯说。我会保证你的一切舒适，在船的限度之内——到了岸上当然也一样。我听说 Dyonis Harvye 的妻子 Margaret 也怀了孩子。父亲若有所思地说：也许你和 Margaret 能让别的女人相信，为我们的殖民地生养是安全的。
+
+**关键词**：what joy ye have brought me / Margaret, is also with child / safe to people our colony
+
+**为什么这样写**：父亲的「喜悦」从头到尾是殖民地的喜悦：他先许诺舒适，再报出另一个孕妇的名字，最后说出用途——两个孕妇站在一起，就是「这里安全」的活证据。「contemplative look」说明这不是顺口一提，是在算计。作者让最慈爱的角色说出最物化的话，读者因此无法把这一切归罪于某一个坏人。
+
+**读者视角提示**：注意「within the limits of the ship」——连关爱都带着条款。父亲不是不疼女儿，他疼的方式是先把她放进计划里。
 
 > **原句 3:** "Ananias plucks the cup from her hand and sets the unfinished wine on the table. He tugs her sore wrist. “Now, good father, I must see my wife back to our cabin. She must rest.”"
 

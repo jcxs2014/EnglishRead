@@ -60,7 +60,7 @@ modified: "2026-12-03"
 
 **关键词**：a great black dog slumbers / smoke ... from its shaggy coat / the hair along his spine
 
-**为什么这样写**：这是全书的「黑犬」第一次以完整形态出现：睡着、冒烟、像一座压着的火。作者用「banked fire」写它——火没有灭，只是被压住；这个比喻预告了它随时会复燃。Hector 的「pointed ridge」则是狗的本能：它比人先知道。
+**为什么这样写**：黑犬在这里以完整的兽形出现：睡着、冒烟、像一座压着的火。作者用「banked fire」写它——火没有灭，只是被压住；这个比喻预告了它随时会复燃。Hector 的「pointed ridge」则是狗的本能：它比人先知道。
 
 **读者视角提示**：注意「slumbers」：它在睡觉，不是在攻击。这个平静的开场让后面的爆发更突然，也说明它并不把人当回事。
 
@@ -104,17 +104,7 @@ modified: "2026-12-03"
 
 **读者视角提示**：注意「he breaks his chant」：他为了求她，连咒语都停了。这个动作说明他真的怕死，也让他的「救所有人」显得更可笑。
 
-> **原句 10:** "Where she expects to feel the chill of fear or the white heat of terror, she feels now, with shocking clarity, only pity. It is an animal. A frightened animal panting with its last breaths of wretched life."
-
-**中文理解**：她本以为会感到恐惧的寒意或恐怖的灼热，此刻却异常清晰地只感到怜悯。它是一只动物。一只受惊的动物，喘着最后几口可怜的生命。
-
-**关键词**：only pity / It is an animal / a frightened animal
-
-**为什么这样写**：这是全书对「怪物」最彻底的一次重新定义：它不是恶魔，是一只被人的野心扭曲的动物。「only pity」把 Eleanor 从战士变回一个有同情心的人；「wretched life」则把它的可怕与可怜放在同一个词里。她下不了手，不是因为软弱，是因为她看见了它本来的样子。
-
-**读者视角提示**：注意「with shocking clarity」：怜悯来得太清楚，反而让她震惊。这个措辞说明她没料到自己会心软。
-
-> **原句 11:** "Hector thrusts his great paws onto Ganislay’s chest and rolls atop him. With slathering jaws, he growls low—a vicious, chilling sound from her precious Hector, before he sinks his teeth into Ganislay’s throat."
+> **原句 10:** "Hector thrusts his great paws onto Ganislay’s chest and rolls atop him. With slathering jaws, he growls low—a vicious, chilling sound from her precious Hector, before he sinks his teeth into Ganislay’s throat."
 
 **中文理解**：Hector 把两只大爪子按上 Ganislay 的胸口，翻到它身上。它流着涎的嘴发出低吼——从她珍爱的 Hector 嘴里发出的、凶狠而令人发冷的声音——然后它把牙咬进 Ganislay 的喉咙。
 
@@ -123,6 +113,16 @@ modified: "2026-12-03"
 **为什么这样写**：这句话把「忠犬」和「杀手」放在同一只狗身上：它做的是最勇敢的事，发出的却是最可怕的声音。作者用「her precious Hector」与「vicious」并置，让读者和 Eleanor 一起意识到：这只狗也有野兽的一面。
 
 **读者视角提示**：注意「slathering jaws」：它流着涎，不是干净的英雄。这个细节让它的攻击显得真实，也让后面的死亡更疼。
+
+> **原句 11:** "Where she expects to feel the chill of fear or the white heat of terror, she feels now, with shocking clarity, only pity. It is an animal. A frightened animal panting with its last breaths of wretched life."
+
+**中文理解**：她本以为会感到恐惧的寒意或恐怖的灼热，此刻却异常清晰地只感到怜悯。它是一只动物。一只受惊的动物，喘着最后几口可怜的生命。
+
+**关键词**：only pity / It is an animal / a frightened animal
+
+**为什么这样写**：这是全书对「怪物」最彻底的一次重新定义：它不是恶魔，是一只被人的野心扭曲的动物。「only pity」把 Eleanor 从战士变回一个有同情心的人；「wretched life」则把它的可怕与可怜放在同一个词里。她下不了手，不是因为软弱，是因为她看见了它本来的样子。
+
+**读者视角提示**：注意「with shocking clarity」：怜悯来得太清楚，反而让她震惊。这个措辞说明她没料到自己会心软。
 
 > **原句 12:** "“No, no, no,” she says, choking on her grief. She crawls to Hector and folds herself over his battered body. Her tears fall onto his fur as his breathing hastens, then slows."
 

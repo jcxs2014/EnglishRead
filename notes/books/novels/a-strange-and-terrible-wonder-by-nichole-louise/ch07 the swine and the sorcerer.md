@@ -22,7 +22,7 @@ modified: "2026-12-03"
 
 **为什么这样写**：Eleanor 的道歉是出于礼数，Jane 的「swats her away」把礼数一把拍掉——她不需要同情，只需要把话说清楚。「my father made me marry」一句，把父亲的安排与 Eleanor 自己的婚事并置：两个女人的婚姻都不是自己选的。「progeny」这个冷字（而不是 children）说明她连回忆都不愿带上温度。
 
-**读者视角提示**：注意 Jane 的直率：她在两天之内就把最私密的事说给 Eleanor 听。这份爽利既是友情的基础，也说明船上的女人之间没有多少可以讲究的余地。
+**读者视角提示**：注意 Jane 的直率：她在相识不久就把最私密的事说给 Eleanor 听。这份爽利既是友情的基础，也说明船上的女人之间没有多少可以讲究的余地。
 
 > **原句 2:** "She slips down three rungs, her heart leaping into her throat. But something stops her. Two hands encircle her waist. Fingertips brush her protruding abdomen."
 
@@ -82,7 +82,7 @@ modified: "2026-12-03"
 
 **为什么这样写**：「not... natural to this world」中间的省略号是 Eleanor 的迟疑：她找不到一个不冒犯的词。「this world」把「自然」划了边界——Dee 的本事被说成越界，而越界正是全书「阴影」的定义。最后一句让两个人的恐惧对上：她抬头，他也正好在怕，读者由此知道这不是她一个人的联想。
 
-**读者视角提示**：注意这个场景的光源又是灯——和发现死老鼠时一样。这本书里，「看见」总是靠一盏摇晃的灯，而灯照到的东西往往不该被看见。
+**读者视角提示**：注意这个场景的光源是灯——第七章（ch08）发现死老鼠时，灯也同样照着不该被看见的东西。这本书里，「看见」总是靠一盏摇晃的灯，而灯照到的东西往往不该被看见。
 
 > **原句 8:** "“I was there.” She stops short as a chill courses through her body. “’Tis true?” He pales, as if about to say something, then shakes his head."
 

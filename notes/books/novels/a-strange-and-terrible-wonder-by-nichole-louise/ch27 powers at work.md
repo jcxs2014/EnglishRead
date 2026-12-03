@@ -24,7 +24,17 @@ modified: "2026-12-03"
 
 **读者视角提示**：注意「cracked door」：门是坏的，守卫只能站在裂缝旁边。这个细节说明他们能依靠的保护有多薄。
 
-> **原句 2:** "“If ye had told what ye’d seen, no doubt they would believe ye were involved in Talbot’s demise,” Jane says. Her warm brown eyes slide from Manteo to Eleanor. “Revenge for his imprisonment. For the attack upon his people. Talbot just happened to be the next Englishman he met.”"
+> **原句 2:** "“It was Talbot. He was chanting, as if calling something down, for a great force rushed through and snapped a tree. When it passed, I got closer, but Talbot was gone. Only his robe and broken staff remained. Blood.”"
+
+**中文理解**：是 Talbot。他在念咒，像在召唤什么东西下来，因为一股巨大的力量冲过，把一棵树折断了。等它过去，我靠近，Talbot 已经不在了。只剩他的长袍和断掉的手杖。血。
+
+**关键词**：as if calling something down / snapped a tree / Only his robe and broken staff remained. Blood.
+
+**为什么这样写**：这段话是目击证词，按时间顺序：念咒、力量、断树、人消失、遗物、血。最后「Blood.」单独成句，一个词，把整段话的重量砸下来。作者不解释那力量是什么，只让「calling something down」这个短语悬着——是召唤，还是被带走？Manteo 自己也不知道。
+
+**读者视角提示**：注意「as if」：他不敢确定 Talbot 是在「召唤」。这个不确定让证词更可信——他不是在编故事，是在描述自己看不懂的事。
+
+> **原句 3:** "“If ye had told what ye’d seen, no doubt they would believe ye were involved in Talbot’s demise,” Jane says. Her warm brown eyes slide from Manteo to Eleanor. “Revenge for his imprisonment. For the attack upon his people. Talbot just happened to be the next Englishman he met.”"
 
 **中文理解**：要是你把看见的说了出去，他们一定会认为你跟 Talbot 的死有关，Jane 说。她温暖的棕色眼睛从 Manteo 移到 Eleanor 身上。为了他被囚禁报仇。为了他的族人被袭击报仇。Talbot 只是他碰巧遇到的下一个英国人。
 
@@ -34,7 +44,7 @@ modified: "2026-12-03"
 
 **读者视角提示**：注意「Her warm brown eyes slide」：她的判断是看着两个人说的，不是对着空气分析。她知道这套逻辑会伤到谁。
 
-> **原句 3:** "Fernandes tries to conceal his shaking hands by moving them beneath the table. “I believe there are powers at work that ye, nor I, understand, nor could I describe them.”"
+> **原句 4:** "Fernandes tries to conceal his shaking hands by moving them beneath the table. “I believe there are powers at work that ye, nor I, understand, nor could I describe them.”"
 
 **中文理解**：Fernandes 把手移到桌子底下，想藏住发抖。我相信有些力量在运作，你我都不理解，我也描述不出来。
 
@@ -44,7 +54,7 @@ modified: "2026-12-03"
 
 **读者视角提示**：注意「ye, nor I」：他把 Jane 也放进「不理解」的范围，等于说没有人懂。这句话把一个粗人的骄傲彻底放下了。
 
-> **原句 4:** "Eleanor has never known such desperation in the pilot’s otherwise confident tone. All his bravado has fallen away. The man who sits before them now is no longer a boastful and cavalier brigand, but a scared and aging man who has plunged into waters too deep. “Stay with me until the tempest passes, do that at least. I brought ye here, and so I am responsible for ye.”"
+> **原句 5:** "Eleanor has never known such desperation in the pilot’s otherwise confident tone. All his bravado has fallen away. The man who sits before them now is no longer a boastful and cavalier brigand, but a scared and aging man who has plunged into waters too deep. “Stay with me until the tempest passes, do that at least. I brought ye here, and so I am responsible for ye.”"
 
 **中文理解**：Eleanor 从没在这个领航员一向自信的语调里听过这样的绝望。他所有的虚张声势都掉了。坐在他们面前的不再是一个吹牛、满不在乎的强盗，而是一个被吓坏的、上了年纪的男人，一头扎进了太深的水里。至少陪我待到风暴过去。是我把你带来的，我就得对你负责。
 
@@ -54,7 +64,7 @@ modified: "2026-12-03"
 
 **读者视角提示**：注意「waters too deep」：一个领航员被水淹，这是职业层面的反讽。他熟悉海，却被这片陆地上的东西吓住了。
 
-> **原句 5:** "He blinks at her, his hands flexing and unflexing from fists. He peers out the window once more, saying over his shoulder, “I do not require your father’s, nor anyone else’s bidding, to desire your safety.”"
+> **原句 6:** "He blinks at her, his hands flexing and unflexing from fists. He peers out the window once more, saying over his shoulder, “I do not require your father’s, nor anyone else’s bidding, to desire your safety.”"
 
 **中文理解**：他眨眼看她，双手一会儿攥成拳、一会儿松开。他又往窗外看了一眼，头也不回地说：我想要你平安，不需要你父亲的命令，也不需要任何人的命令。
 
@@ -63,16 +73,6 @@ modified: "2026-12-03"
 **为什么这样写**：「flexing and unflexing」写他的紧张，也写他在压住什么——可能是怒，可能是别的话。「over his shoulder」说明他不看她：这句话太重，不能对着脸说。最后「to desire your safety」把「保护」从职务行为变成个人意愿：不是 White 派他来的，是他自己要留下。
 
 **读者视角提示**：注意「desire」：不是「ensure」或「guard」，是「 desire」。这个词让这句话越过了主客的分寸，也让 Eleanor 后面的「curious feeling」有了来由。
-
-> **原句 6:** "“It was Talbot. He was chanting, as if calling something down, for a great force rushed through and snapped a tree. When it passed, I got closer, but Talbot was gone. Only his robe and broken staff remained. Blood.”"
-
-**中文理解**：是 Talbot。他在念咒，像在召唤什么东西下来，因为一股巨大的力量冲过，把一棵树折断了。等它过去，我靠近，Talbot 已经不在了。只剩他的长袍和断掉的手杖。血。
-
-**关键词**：as if calling something down / snapped a tree / Only his robe and broken staff remained. Blood.
-
-**为什么这样写**：这段话是目击证词，按时间顺序：念咒、力量、断树、人消失、遗物、血。最后「Blood.」单独成句，一个词，把整段话的重量砸下来。作者不解释那力量是什么，只让「calling something down」这个短语悬着——是召唤，还是被带走？Manteo 自己也不知道。
-
-**读者视角提示**：注意「as if」：他不敢确定 Talbot 是在「召唤」。这个不确定让证词更可信——他不是在编故事，是在描述自己看不懂的事。
 
 > **原句 7:** "“Your father and I, and Fernandes, we were all there. We all knew John Dee was sending a weapon against the Spanish in that cargo ship, but we lost touch with the vessel for some days, only to find that it had offloaded and was departing upon our arrival.”"
 

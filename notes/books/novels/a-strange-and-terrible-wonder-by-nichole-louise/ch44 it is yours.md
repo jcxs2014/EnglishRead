@@ -24,17 +24,7 @@ modified: "2026-12-03"
 
 **读者视角提示**：注意「moves his mouth to her ear」：他没有对着她的脸说，是在耳边说。这个动作让告白更像悄悄话，而不是宣言。
 
-> **原句 2:** "“What were they?” she whispers, her face close. “They sounded...” “Kuwumaras... it means...” She lifts her mouth to his. The door snaps open, and they jump apart."
-
-**中文理解**：那些话是什么？她低声问，脸凑得很近。听起来像……Kuwumaras……意思是……她抬起嘴凑向他。门啪地开了，两人跳开。
-
-**关键词**：They sounded... / it means... / the door snaps open
-
-**为什么这样写**：这段的节奏是「问—答—靠近—打断」：两次省略号把话悬在半空，第三次干脆用动作代替语言。作者不让「我爱你」说完，也不让吻落下——门声比任何审查都快。「jump apart」则写两人的反应：不是慢慢分开，是像被烫到一样弹开。
-
-**读者视角提示**：注意「her face close」：距离已经说明了答案。她问「那些话是什么」，其实是在要他再说一遍。
-
-> **原句 3:** "“It should not have been your burden to bear.” “Talbot gave me little choice. ‘Twas my own folly to fall for his trick.”"
+> **原句 2:** "“It should not have been your burden to bear.” “Talbot gave me little choice. ‘Twas my own folly to fall for his trick.”"
 
 **中文理解**：那不该由你来背。Talbot 没给我多少选择。中了他的圈套，是我自己的愚蠢。
 
@@ -44,17 +34,7 @@ modified: "2026-12-03"
 
 **读者视角提示**：注意「little choice」：她没有说「没有选择」，说「没多少选择」。这个分寸承认了 Talbot 的胁迫，也保留了她自己的那一小步。
 
-> **原句 4:** "“Can the beast be killed?” Wanchese asks Eleanor without preamble. “I do not know if it is possible to kill such a thing, but I believe it is now flesh and blood,” Eleanor says. “We must try.”"
-
-**中文理解**：那东西能杀死吗？Wanchese 开门见山地问 Eleanor。我不知道这种东西能不能被杀死，但我相信它现在是血肉之躯，Eleanor 说。我们必须试一试。
-
-**关键词**：Can the beast be killed? / now flesh and blood / We must try
-
-**为什么这样写**：Wanchese 的问题没有铺垫，说明他已经在想下一步。Eleanor 的回答有一半是知识、一半是判断：她不知道「能不能」，但她知道「现在是什么」——血肉之躯意味着可以被伤害。「We must try」三个词把不确定变成行动，也让这一章从逃生转向反攻。
-
-**读者视角提示**：注意「without preamble」：Wanchese 不寒暄，因为他知道时间不多。这个细节让他比任何人都像一个战士。
-
-> **原句 5:** "“We must leave Roanoke as soon as possible. I do not believe it can follow us to Croatoan in its beast-dog form, but that does not mean we are completely rid of it here.”"
+> **原句 3:** "“We must leave Roanoke as soon as possible. I do not believe it can follow us to Croatoan in its beast-dog form, but that does not mean we are completely rid of it here.”"
 
 **中文理解**：我们必须尽快离开 Roanoke。我不认为它能以那副巨犬的形态跟到 Croatoan，但这不代表我们在这里就完全摆脱了它。
 
@@ -63,6 +43,26 @@ modified: "2026-12-03"
 **为什么这样写**：这句话把「逃」和「没逃掉」放在一起：离开是必须的，但它还在。Manteo 用的是「I do not believe」，不是「I know」——他的判断留有余地，说明他也在怕。「beast-dog form」这个说法则把怪物固定成一个形态，暗示它还可能变成别的。
 
 **读者视角提示**：注意「here」：他没有说「摆脱了它」，说「在这里摆脱了它」。这个地点限定让「Croatoan 安全」只是一个假设。
+
+> **原句 4:** "“What were they?” she whispers, her face close. “They sounded...” “Kuwumaras... it means...” She lifts her mouth to his. The door snaps open, and they jump apart."
+
+**中文理解**：那些话是什么？她低声问，脸凑得很近。听起来像……Kuwumaras……意思是……她抬起嘴凑向他。门啪地开了，两人跳开。
+
+**关键词**：They sounded... / it means... / the door snaps open
+
+**为什么这样写**：这段的节奏是「问—答—靠近—打断」：两次省略号把话悬在半空，第三次干脆用动作代替语言。作者不让「我爱你」说完，也不让吻落下——门声比任何审查都快。「jump apart」则写两人的反应：不是慢慢分开，是像被烫到一样弹开。
+
+**读者视角提示**：注意「her face close」：距离已经说明了答案。她问「那些话是什么」，其实是在要他再说一遍。
+
+> **原句 5:** "“Can the beast be killed?” Wanchese asks Eleanor without preamble. “I do not know if it is possible to kill such a thing, but I believe it is now flesh and blood,” Eleanor says. “We must try.”"
+
+**中文理解**：那东西能杀死吗？Wanchese 开门见山地问 Eleanor。我不知道这种东西能不能被杀死，但我相信它现在是血肉之躯，Eleanor 说。我们必须试一试。
+
+**关键词**：Can the beast be killed? / now flesh and blood / We must try
+
+**为什么这样写**：Wanchese 的问题没有铺垫，说明他已经在想下一步。Eleanor 的回答有一半是知识、一半是判断：她不知道「能不能」，但她知道「现在是什么」——血肉之躯意味着可以被伤害。「We must try」三个词把不确定变成行动，也让这一章从逃生转向反攻。
+
+**读者视角提示**：注意「without preamble」：Wanchese 不寒暄，因为他知道时间不多。这个细节让他比任何人都像一个战士。
 
 ## 本章词汇
 

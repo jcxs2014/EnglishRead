@@ -54,17 +54,7 @@ modified: "2026-12-03"
 
 **读者视角提示**：注意「he drops」：经文还没念完，动作已经完成。仪式的重要不在于话，而在于那几滴水落在额头上——一个动作就把孩子收进了教会。
 
-> **原句 5:** "“In reward for your faithful service and by decree of our most holy Queen Elizabeth, and by commandment of the most esteemed Sir Walter Raleigh, I do invoke their powers by proxy to proclaim you Manteo, Lord of Roanoke and Dasamongueponke.”"
-
-**中文理解**：为酬报你忠诚的服务，依据我们最神圣的女王伊丽莎白的敕令，并遵照最受尊敬的 Walter Raleigh 爵士的命令，我以代理人的身份行使他们的权力，宣布你为 Manteo，Roanoke 与 Dasamongueponke 之主。
-
-**关键词**：by decree / by commandment / by proxy
-
-**为什么这样写**：一句话里三个「by」：敕令、命令、代理。头衔不是从这片土地上长出来的，是从伦敦的公文里复制过来的；White 只是「by proxy」——连授勋的权力都是借的。作者用这种法律语言写仪式，正好暴露了殖民地的本质：一切名分都可以在远方签发。
-
-**读者视角提示**：注意「most holy」与「most esteemed」两个最高级：越是堆砌敬意，越显得这份头衔是空的。Manteo 得到的不是土地，是一串形容词。
-
-> **原句 6:** "Shame sours his gut, for what would his people think to witness him bend the knee to an English governor? Yet his continued safety demands it if he is to return home."
+> **原句 5:** "Shame sours his gut, for what would his people think to witness him bend the knee to an English governor? Yet his continued safety demands it if he is to return home."
 
 **中文理解**：羞耻在他胃里发酸——他的族人若看见他向一个英国总督下跪，会怎么想？可要回家，他的安全又需要这一跪。
 
@@ -73,6 +63,16 @@ modified: "2026-12-03"
 **为什么这样写**：「sours his gut」把羞耻写成胃里的酸：不是想法，是身体反应。「bend the knee」是具体的动作，比「效忠」更刺眼——他跪的不是理念，是一个具体的英国人。最后半句给出理由：为了回家。这个理由成立，却让这一跪更难受，因为它把尊严换成了路费。
 
 **读者视角提示**：注意「if he is to return home」：他跪下去，是为了有一天能站起来走。这个交换是全书 Manteo 处境的缩影。
+
+> **原句 6:** "“In reward for your faithful service and by decree of our most holy Queen Elizabeth, and by commandment of the most esteemed Sir Walter Raleigh, I do invoke their powers by proxy to proclaim you Manteo, Lord of Roanoke and Dasamongueponke.”"
+
+**中文理解**：为酬报你忠诚的服务，依据我们最神圣的女王伊丽莎白的敕令，并遵照最受尊敬的 Walter Raleigh 爵士的命令，我以代理人的身份行使他们的权力，宣布你为 Manteo，Roanoke 与 Dasamongueponke 之主。
+
+**关键词**：by decree / by commandment / by proxy
+
+**为什么这样写**：一句话里三个「by」：敕令、命令、代理。头衔不是从这片土地上长出来的，是从伦敦的公文里复制过来的；White 只是「by proxy」——连授勋的权力都是借的。作者用这种法律语言写仪式，正好暴露了殖民地的本质：一切名分都可以在远方签发。
+
+**读者视角提示**：注意「most holy」与「most esteemed」两个最高级：越是堆砌敬意，越显得这份头衔是空的。Manteo 得到的不是土地，是一串形容词。
 
 > **原句 7:** "He does not want to be Lord of Roanoke, for it is not home. And he most certainly does not want to be Lord of Dasamongueponke, where there has been so much death."
 
@@ -110,7 +110,7 @@ modified: "2026-12-03"
 
 **关键词**：blood in the forest / drop his bundle / sodden robe and halved staff
 
-**为什么这样写**：庆典的最后一笔是「血」：不是酒，不是洗礼的水，是林子里的血。「almost suffocated the torches, but not before」是一个精确的时间窗——火灭之前的一瞬，证据露了出来。Talbot 的长袍和断杖从上一章回到这里，说明那不是一段插曲，是正在逼近的主线。
+**为什么这样写**：庆典的最后一笔是「血」：不是酒，不是洗礼的水，是林子里的血。「almost suffocated the torches, but not before」是一个精确的时间窗——火灭之前的一瞬，证据露了出来。Talbot 的长袍和断杖从第二十三章（ch24）回到这里，说明那不是一段插曲，是正在逼近的主线。
 
 **读者视角提示**：注意「halved staff」：断成两截的手杖，和第二十三章（ch24）林中的现场一模一样。读者比在场的人更早知道：那东西没有走，它只是换了个地方出现。
 

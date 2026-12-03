@@ -34,15 +34,15 @@ modified: "2026-12-03"
 
 **读者视角提示**：注意「at once」：她还没开口，眼睛先找到了伤。这个顺序说明她进来的目的不是送饭，是确认他怎么样。
 
-> **原句 3:** "He does not pull his hand away. “I do not need your pity, Eleanor, only your action.” “I do not pity ye. My heart grieves for ye.”"
+> **原句 3:** "He opens it carefully, then draws out a little figure carved of bone. He clasps his hands around it and whispers something, holding it to his forehead, before kissing it and placing it back into the pouch. “Please see that this kiwasa is placed with him.”"
 
-**中文理解**：他没有把手抽回去。「我不需要你的怜悯，Eleanor，我只需要你的行动。」「我不是可怜你。我是为你心痛。」
+**中文理解**：他小心地打开袋子，取出一枚骨雕的小像。他双手合拢把它包住，低声念了句什么，把它贴到额头，吻了一下，才放回袋里。「请务必把这枚 kiwasa 放在他身边。」
 
-**关键词**：does not pull his hand away / only your action / My heart grieves
+**关键词**：a little figure carved of bone / whispers something / placed with him
 
-**为什么这样写**：三个动作/三句话构成一次谈判：她把手放上去（示好），他不抽走（接受但不领情），然后划清界限——「pity」是居高临下的，「action」是平等的。Eleanor 的分辨很关键：她把「怜悯」换成「心痛」，把自己从施舍者变成同行者。这个区别让两人之后的合作成为可能。
+**为什么这样写**：四个动作写成一套完整的仪式：合掌、低语、贴额、亲吻。作者不解释 kiwasa 是什么，只让动作说话——这是他和死者之间的语言，Eleanor 只能看见，不能参与。「placed with him」是请求，也是托付：他把表弟的葬礼交到一个基督徒女人手里。
 
-**读者视角提示**：注意他叫她「Eleanor」——在这句话里，称呼从「Mistress Dare」回到了名字。这不是亲近，是要求：他要跟她谈事，不跟她讲礼。
+**读者视角提示**：注意「carefully」：他对待这枚小像比对待自己还小心。这个细节让后面的「idolatry」顾虑显得可笑——她手里捧着的是别人的信仰，不是一个物件。
 
 > **原句 4:** "“Come now, Mistress Dare,” he says, and she bristles again at the formal salutation widening the chasm between them, “surely ye knew he was only waiting to seize upon his moment.”"
 
@@ -54,27 +54,17 @@ modified: "2026-12-03"
 
 **读者视角提示**：注意「again」：这不是第一次。称呼的反复让距离变成一种节奏——每次靠近一点，他就用礼数把她推远。
 
-> **原句 5:** "He opens it carefully, then draws out a little figure carved of bone. He clasps his hands around it and whispers something, holding it to his forehead, before kissing it and placing it back into the pouch. “Please see that this kiwasa is placed with him.”"
+> **原句 5:** "He does not pull his hand away. “I do not need your pity, Eleanor, only your action.” “I do not pity ye. My heart grieves for ye.”"
 
-**中文理解**：他小心地打开袋子，取出一枚骨雕的小像。他双手合拢把它包住，低声念了句什么，把它贴到额头，吻了一下，才放回袋里。「请务必把这枚 kiwasa 放在他身边。」
+**中文理解**：他没有把手抽回去。「我不需要你的怜悯，Eleanor，我只需要你的行动。」「我不是可怜你。我是为你心痛。」
 
-**关键词**：a little figure carved of bone / whispers something / placed with him
+**关键词**：does not pull his hand away / only your action / My heart grieves
 
-**为什么这样写**：四个动作写成一套完整的仪式：合掌、低语、贴额、亲吻。作者不解释 kiwasa 是什么，只让动作说话——这是他和死者之间的语言，Eleanor 只能看见，不能参与。「placed with him」是请求，也是托付：他把表弟的葬礼交到一个基督徒女人手里。
+**为什么这样写**：三个动作/三句话构成一次谈判：她把手放上去（示好），他不抽走（接受但不领情），然后划清界限——「pity」是居高临下的，「action」是平等的。Eleanor 的分辨很关键：她把「怜悯」换成「心痛」，把自己从施舍者变成同行者。这个区别让两人之后的合作成为可能。
 
-**读者视角提示**：注意「carefully」：他对待这枚小像比对待自己还小心。这个细节让后面的「idolatry」顾虑显得可笑——她手里捧着的是别人的信仰，不是一个物件。
+**读者视角提示**：注意他叫她「Eleanor」——在这句话里，称呼从「Mistress Dare」回到了名字。这不是亲近，是要求：他要跟她谈事，不跟她讲礼。
 
-> **原句 6:** "“So ye see, I had to place Manteo there for show—to appease them, but also for his own protection.” “Could ye not let him go with Stafford on the morrow?” she asks, not bothering to cover the frustration in her voice."
-
-**中文理解**：所以你看，我只能把 Manteo 关在那里做做样子——安抚他们，也是为了保护他自己。明天不能让他跟 Stafford 一起走吗？她问，懒得再掩盖声音里的恼火。
-
-**关键词**：for show / appease them / his own protection
-
-**为什么这样写**：「for show」是 White 全部政治哲学的缩影：关押不是惩罚，是表演；表演的对象是议会，受益人是被关的人。这个解释成立，却让人更难受——一个总督要靠「做样子」来保护一个无辜的人。「Could ye not」则是 Eleanor 第一次当面质疑父亲的安排，语气里的 frustration 她不再藏。
-
-**读者视角提示**：注意「for his own protection」与「appease them」并置：同一个动作，对一边是交代，对另一边是庇护。White 把两件事说成一件，说明他已经习惯了用别人的自由做平衡。
-
-> **原句 7:** "“It does not matter what I want, nor what I wish. I cannot order any action without the approval of my council.” “Then what is the purpose of governorship?”"
+> **原句 6:** "“It does not matter what I want, nor what I wish. I cannot order any action without the approval of my council.” “Then what is the purpose of governorship?”"
 
 **中文理解**：我想要什么、我希望什么，都不重要。没有议会的批准，我无法命令任何行动。那总督这个位置是做什么用的？
 
@@ -83,6 +73,16 @@ modified: "2026-12-03"
 **为什么这样写**：White 把「总督」说成一个空壳：有头衔，无权力。Eleanor 的反问是全书对这套制度最直接的一击——如果总督不能决定，那「总督」三个字剩下什么？作者让女儿问出这个问题，比任何敌人的嘲讽都狠，因为她是他最亲近的人。
 
 **读者视角提示**：注意「what I want, nor what I wish」的重复：他连说两次「我想要」，好像在说服自己「想要」真的不重要。
+
+> **原句 7:** "“So ye see, I had to place Manteo there for show—to appease them, but also for his own protection.” “Could ye not let him go with Stafford on the morrow?” she asks, not bothering to cover the frustration in her voice."
+
+**中文理解**：所以你看，我只能把 Manteo 关在那里做做样子——安抚他们，也是为了保护他自己。明天不能让他跟 Stafford 一起走吗？她问，懒得再掩盖声音里的恼火。
+
+**关键词**：for show / appease them / his own protection
+
+**为什么这样写**：「for show」是 White 全部政治哲学的缩影：关押不是惩罚，是表演；表演的对象是议会，受益人是被关的人。这个解释成立，却让人更难受——一个总督要靠「做样子」来保护一个无辜的人。「Could ye not」则是 Eleanor 第一次当面质疑父亲的安排，语气里的 frustration 她不再藏。
+
+**读者视角提示**：注意「for his own protection」与「appease them」并置：同一个动作，对一边是交代，对另一边是庇护。White 把两件事说成一件，说明他已经习惯了用别人的自由做平衡。
 
 > **原句 8:** "Ananias’s near slaying, in the chaos of the whole ordeal, had somehow been the least of her concerns. Perhaps she is wicked—a sorry excuse for a wife, not more concerned about her husband’s well-being."
 

@@ -14,17 +14,7 @@ modified: "2026-12-03"
 
 ## 精读
 
-> **原句 1:** "At fifteen, how could she have known any better? He had been the foreman of the bricklayers installing her father’s then pride and joy, one of the first brick chimneys in London. A daughter of a middling, yet rising, father would become wife to a tradesman, and the Thames would continue to flow."
-
-**中文理解**：十五岁的她哪里懂得更多？他当时是砖匠工头，正替她父亲安装那根让他引以为傲的烟囱——伦敦最早的砖烟囱之一。一个中等人家、正在往上走的女儿嫁给一个匠人，泰晤士河照旧流淌。
-
-**关键词**：how could she have known any better / middling, yet rising / the Thames would continue to flow
-
-**为什么这样写**：三句把一桩婚姻拆成三个层次：年少的无知、阶层的错位、世界的无动于衷。「pride and joy」的烟囱既是父亲的体面，也是这段婚姻的媒人；「middling, yet rising」精确标出怀特家的位置——想往上走，却把女儿嫁给了匠人。「泰晤士河照旧流淌」是最冷的一句：对伦敦而言，一个女孩嫁错人不过是河水流过，不会留下声响。
-
-**读者视角提示**：「how could she have known any better」是多年后的回望，说话的人已经知道代价；叙述者没有责怪她，只把「十五岁」这个数字摆出来。记住这个数字，后面她每一次退让都可以放回这里看。
-
-> **原句 2:** "“Painting portraits acquaints an artist with his subjects most intimately,” her father once told her. “Subjects come to trust their portrait painters, for capturing likeness is no small feat. It is an exercise in trust.”"
+> **原句 1:** "“Painting portraits acquaints an artist with his subjects most intimately,” her father once told her. “Subjects come to trust their portrait painters, for capturing likeness is no small feat. It is an exercise in trust.”"
 
 **中文理解**：父亲曾告诉她：画肖像能让画家与对象建立起最亲密的联系——对象会信任替自己画像的人，因为捕捉一个人的形貌不是小事；那是一场关于信任的练习。
 
@@ -34,27 +24,27 @@ modified: "2026-12-03"
 
 **读者视角提示**：「It is an exercise in trust」可以当作父亲的人生信条来读，也可以当作他的自我辩护：信任在他这里是一种可练习、可操作的技艺，而不只是感情。
 
-> **原句 3:** "“Is it safe?” He blinks. She knows very well it is not, but she has asked him nonetheless to make the point. “I trust your father’s judgment, for he has been there and back with tales to tell.”"
+> **原句 2:** "At fifteen, how could she have known any better? He had been the foreman of the bricklayers installing her father’s then pride and joy, one of the first brick chimneys in London. A daughter of a middling, yet rising, father would become wife to a tradesman, and the Thames would continue to flow."
 
-**中文理解**：她问：安全吗？他眨了眨眼。她很清楚不安全，但还是问出来，就是要逼他面对这个问题。他答：我相信你父亲的判断，他去过又回来了，还有故事可讲。
+**中文理解**：十五岁的她哪里懂得更多？他当时是砖匠工头，正替她父亲安装那根让他引以为傲的烟囱——伦敦最早的砖烟囱之一。一个中等人家、正在往上走的女儿嫁给一个匠人，泰晤士河照旧流淌。
 
-**关键词**：He blinks / to make the point / your father’s judgment
+**关键词**：how could she have known any better / middling, yet rising / the Thames would continue to flow
 
-**为什么这样写**：Ananias 的「眨眼」是整段最诚实的回答——他答不上来。接着他把问题从「殖民地安不安全」偷换成「你父亲可不可信」：前者是事实问题，后者是人情问题，换掉之后他就不必回答。Eleanor 明知答案仍要问，是要让这个偷换发生在自己眼前，而不是糊里糊涂地答应。
+**为什么这样写**：三句把一桩婚姻拆成三个层次：年少的无知、阶层的错位、世界的无动于衷。「pride and joy」的烟囱既是父亲的体面，也是这段婚姻的媒人；「middling, yet rising」精确标出怀特家的位置——想往上走，却把女儿嫁给了匠人。「泰晤士河照旧流淌」是最冷的一句：对伦敦而言，一个女孩嫁错人不过是河水流过，不会留下声响。
 
-**读者视角提示**：注意她「很清楚不安全」——这不是无知者的追问，而是知情者的取证。后面她所有条件都建立在这个「不安全」的判断上。
+**读者视角提示**：「how could she have known any better」是多年后的回望，说话的人已经知道代价；叙述者没有责怪她，只把「十五岁」这个数字摆出来。记住这个数字，后面她每一次退让都可以放回这里看。
 
-> **原句 4:** "“I need my wife at my side,” he says finally. “A gentleman with five hundred acres in Virginia needs a wife by his side to show the other planters it is safe to bring their families.”"
+> **原句 3:** "“I need my wife at my side,” he says finally. “A gentleman with five hundred acres in Virginia needs a wife by his side to show the other planters it is safe to bring their families.”"
 
 **中文理解**：他终于说：我需要妻子在我身边。一个在弗吉尼亚有五百英亩地的绅士，需要妻子在身旁，好让其他殖民者相信带家眷是安全的。
 
 **关键词**：my wife at my side / show the other planters / safe to bring their families
 
-**为什么这样写**：「need」在这个句子里出现两次，第一次像情话，第二次就露了底：妻子不是伴侣，是证据——用来向别的男人证明这片土地可以安置家庭。「show」是关键动词：她的存在是一场展示。五百英亩的「绅士」身份与「妻子在侧」被写成同一件事的两面，头衔的体面建立在她的身体上。
+**为什么这样写**：「need」的两种形态（need / needs）在这个句子里各出现一次，第一次像情话，第二次就露了底：妻子不是伴侣，是证据——用来向别的男人证明这片土地可以安置家庭。「show」是关键动词：她的存在是一场展示。五百英亩的「绅士」身份与「妻子在侧」被写成同一件事的两面，头衔的体面建立在她的身体上。
 
 **读者视角提示**：这句话把前文所有「爱称」都重新定价了。读到这里再回想开头「we should go abed, dear wife」的嬉戏，会发现那套称呼一直是他们之间的游戏，而游戏此刻有了筹码。
 
-> **原句 5:** "“Of course not. They will stay with your mother.” Her breath hitches as if the air has been struck from her lungs. “Ye ask me to cut out my heart and keep living?”"
+> **原句 4:** "“Of course not. They will stay with your mother.” Her breath hitches as if the air has been struck from her lungs. “Ye ask me to cut out my heart and keep living?”"
 
 **中文理解**：当然不会。他们留在你母亲那里。她一口气堵住，像肺里的空气被人打掉。「你是要我挖出自己的心，还要照样活下去？」
 
@@ -63,6 +53,16 @@ modified: "2026-12-03"
 **为什么这样写**：Ananias 先答「当然不会」，看似体贴，下一句就把孩子从她身边拿走——「of course not」不是安慰，是通知。作者用「the air has been struck from her lungs」写生理反应，再让 Eleanor 自己把这种反应翻译成比喻：孩子是她的心，留下孩子等于活体取心。比喻不是修辞装饰，是她用来让对方听懂代价的唯一办法。
 
 **读者视角提示**：注意这句是问句，不是拒绝。她还在等一个能推翻它的回答——而 Ananias 后面给出的，全是理由，不是回答。
+
+> **原句 5:** "“Is it safe?” He blinks. She knows very well it is not, but she has asked him nonetheless to make the point. “I trust your father’s judgment, for he has been there and back with tales to tell.”"
+
+**中文理解**：她问：安全吗？他眨了眨眼。她很清楚不安全，但还是问出来，就是要逼他面对这个问题。他答：我相信你父亲的判断，他去过又回来了，还有故事可讲。
+
+**关键词**：He blinks / to make the point / your father’s judgment
+
+**为什么这样写**：Ananias 的「眨眼」是整段最诚实的回答——他答不上来。接着他把问题从「殖民地安不安全」偷换成「你父亲可不可信」：前者是事实问题，后者是人情问题，换掉之后他就不必回答。Eleanor 明知答案仍要问，是要让这个偷换发生在自己眼前，而不是糊里糊涂地答应。
+
+**读者视角提示**：注意她「很清楚不安全」——这不是无知者的追问，而是知情者的取证。后面她所有条件都建立在这个「不安全」的判断上。
 
 > **原句 6:** "She will go? She feels as if she has tumbled over her gown, and the ground has rushed to meet her before she can determine which way is up. She closes her eyes and squeezes her husband’s hands to keep from swaying; to ground herself before her own fireplace, in her own home, in London."
 

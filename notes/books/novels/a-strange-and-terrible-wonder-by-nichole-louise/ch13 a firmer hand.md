@@ -24,17 +24,7 @@ modified: "2026-12-03"
 
 **读者视角提示**：注意这是她第一次在争吵里占上风：问题简单、类比清楚、对方只能防御。她的「唠叨」其实是审判。
 
-> **原句 2:** "“Your father needs a firmer hand with The Swine.” Her father has never had a firm hand about anything. “And if he cannot act with conviction, he needs someone stronger at his side.”"
-
-**中文理解**：你父亲对那头猪太软了。她父亲这辈子对什么事都没硬过。要是他拿不出决断，就需要有个更强的人在他身边。
-
-**关键词**：a firmer hand / never had a firm hand / someone stronger at his side
-
-**为什么这样写**：Ananias 说「firmer hand」，叙述者立刻用「never had a firm hand about anything」拆台——不是反驳，是陈述，语气平得像家谱。最后一句「someone stronger at his side」没有点名，但屋里只有他一个候选人：这不是建议，是自荐。作者让野心以「为岳父好」的语法出现。
-
-**读者视角提示**：注意「at his side」——不是「替他」，是「在他旁边」。这个位置既是辅佐，也是接管；Ananias 想要的是站在总督身边的那把椅子。
-
-> **原句 3:** "Her husband believes his position as the governor’s son-in-law allows him certain privileges and rank over the others. ‘Tis a falsehood, because surely they know his previous life as a modest bricklayer."
+> **原句 2:** "Her husband believes his position as the governor’s son-in-law allows him certain privileges and rank over the others. ‘Tis a falsehood, because surely they know his previous life as a modest bricklayer."
 
 **中文理解**：她丈夫相信，作为总督的女婿，他就有资格高人一等。这是个错觉——因为别人想必知道他从前只是个不起眼的砖匠。
 
@@ -43,6 +33,16 @@ modified: "2026-12-03"
 **为什么这样写**：「believes」与「‘Tis a falsehood」一正一反，把 Ananias 的自我认知和他人认知拆开。最狠的是「modest bricklayer」：不是「匠人」这个中性词，而是「modest」——谦卑的、不起眼的。这个词既是他的出身，也是别人眼里他永远的样子；他越想往上爬，这个词越跟着他。
 
 **读者视角提示**：注意叙述者是站在 Eleanor 的角度说「别人想必知道」——这个「surely」里有她的难堪：她替丈夫清楚，也替丈夫丢脸。
+
+> **原句 3:** "“Your father needs a firmer hand with The Swine.” Her father has never had a firm hand about anything. “And if he cannot act with conviction, he needs someone stronger at his side.”"
+
+**中文理解**：你父亲对那头猪太软了。她父亲这辈子对什么事都没硬过。要是他拿不出决断，就需要有个更强的人在他身边。
+
+**关键词**：a firmer hand / never had a firm hand / someone stronger at his side
+
+**为什么这样写**：Ananias 说「firmer hand」，叙述者立刻用「never had a firm hand about anything」拆台——不是反驳，是陈述，语气平得像家谱。最后一句「someone stronger at his side」没有点名，但屋里只有他一个候选人：这不是建议，是自荐。作者让野心以「为岳父好」的语法出现。
+
+**读者视角提示**：注意「at his side」——不是「替他」，是「在他旁边」。这个位置既是辅佐，也是接管；Ananias 想要的是站在总督身边的那把椅子。
 
 > **原句 4:** "“Working closely with Walsingham and Dee, one learns things otherwise kept secret,” says an unfamiliar voice. She does not recognize the deep, yet youthful timbre at first. She realizes with a start that Talbot has spoken."
 
