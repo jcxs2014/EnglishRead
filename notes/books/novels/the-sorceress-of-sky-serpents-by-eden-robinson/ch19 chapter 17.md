@@ -112,7 +112,37 @@ modified: "2026-12-03"
 
 **为什么这样写**：全章收在一个没有完成的动作上：不挥手，但一直看；「never stops looking」比挥手更重，说明这个见证者把她的样子带走了。
 
-**读者视角提示**：他是这一章唯一看见她「收拾残骸」的人；他的注视是对她新身份的确认，也为下一章 Hinaala 的到来留了线。
+**读者视角提示**：他是这一章唯一看见她「收拾残骸」的人；他的注视是对她新身份的确认，也为后面 Hinaala 的到来留了线。
+
+> **原句 11:** "His head is covered in round black spider eyes that all blink at different times. His human eyes fly open and he shrieks, his hands flailing, his legs kicking."
+
+**中文理解**：他的头上布满会眨眼的圆形黑色蜘蛛眼；人类的眼睛睁开，他尖叫，手脚乱蹬。
+
+**关键词**：spider eyes / shrieks / flailing
+
+**为什么这样写**：用「all blink at different times」写异化，再用人类眼睛的「fly open」写他仍是一个人；两句之间没有解释，恐怖自己成立。
+
+**读者视角提示**：这是求礼的另一种失败——不是溶解，是变成 abomination；下一段母亲的刀由此而来。
+
+> **原句 12:** "She takes a knife from its scabbard and stabs herself in her jugular. She falls over her son’s body."
+
+**中文理解**：她从刀鞘里取出刀，刺进自己的颈静脉，倒在儿子身上。
+
+**关键词**：knife / jugular / falls over her son’s body
+
+**为什么这样写**：没有哭喊、没有犹豫，两个动作完成一场自杀；「falls over her son’s body」让她最后仍护着孩子。
+
+**读者视角提示**：这一刀解释了 ch20 运尸船上颈边的血迹；Yuala 后来回忆「it was so fast」，说的就是这一刻。
+
+> **原句 13:** "You aren’t a Sister, she says, or a seer or a shaman. You are like me. A sorceress."
+
+**中文理解**：祖母说：你不是 Sister，不是先知，也不是萨满；你像我；你是女巫。
+
+**关键词**：not a Sister / like me / A sorceress
+
+**为什么这样写**：三个否定把她的身份一层层剥掉，最后落到「A sorceress」；没有解释、没有安慰，命名本身就是判决。
+
+**读者视角提示**：这是全书第一次有人明确说她是女巫；下一句她本能地反问「为什么说这种邪恶的话」，说明这个词在她心里仍是罪名。
 
 ## 本章词汇
 
@@ -143,4 +173,4 @@ modified: "2026-12-03"
 
 ## 一句话总结
 
-求礼之夜，乌鸦与狼族的求礼者溶解成粉色凝胶，Yuala 替两家收拾残骸；也在这夜，Sister Quagwis 发现她能听见蜘蛛的嗡鸣，并说这是许多年没有过的天赋。
+求礼之夜，乌鸦与狼族的求礼者溶解成粉色凝胶，Thunderbird 的求礼者变成 abomination 后死去、其母自尽；Yuala 的灵魂离体，祖母的亡魂第一次对她说：你像我，你是女巫。

@@ -32,7 +32,7 @@ modified: "2026-12-03"
 
 **为什么这样写**：用「well meaning」替族人开脱，再用「not them」把决定权还给她；「against your nature」是祖父式的判断，不是命令。
 
-**读者视角提示**：他没有说「你应该去当 Sister」或「你不该去」，只把选择的重量交回给她；这是他给过她最平等的一次谈话。
+**读者视角提示**：他没有说「你应该去当 Sister」或「你不该去」，只把选择的重量交回给她；这是他给过她少有的平等一次谈话。
 
 > **原句 3:** "I can tell which body is Aasganiganu’s not just by the size but also because of the red stain around the neck. My heart quickens with the memory of her knife—it was so fast."
 
@@ -42,7 +42,7 @@ modified: "2026-12-03"
 
 **为什么这样写**：用「red stain」代替伤口，用「her knife」代替自杀这个词；「it was so fast」写她对那一幕的余悸，也写出她没能拦住的无力。
 
-**读者视角提示**：Aasganiganu 是自杀的——儿子溶解后她用自己的刀了断；Yuala 把这份记忆压在「希望她妹妹不要怪我」里。
+**读者视角提示**：Aasganiganu 颈边有刀伤——儿子溶解后，她用刀结束了自己；Yuala 把这份记忆压在「希望她妹妹不要怪我」里。
 
 > **原句 4:** "Before I lose my courage, I stride in. Before Kelem can open his mouth to send me away, I wrap my arms around him and hold him as he shoves and punches me."
 
@@ -90,7 +90,7 @@ modified: "2026-12-03"
 
 **关键词**：air cools / raise my hands / dull back of his claws
 
-**为什么这样写**：用「a sudden breath of winter」写精灵的触感，再用「dull back of his claws」写它的克制——不是抓，是碰；这一碰是整章唯一不带伤害的接触。
+**为什么这样写**：用「a sudden breath of winter」写精灵的触感，再用「dull back of his claws」写它的克制——不是抓，是碰；这一碰是这一章少有的不带伤害的接触。
 
 **读者视角提示**：她对精灵说话用「good spirit」「dutiful friend」——她把祖父的精灵当成需要安抚的家人，这正是她与众不同的地方。
 

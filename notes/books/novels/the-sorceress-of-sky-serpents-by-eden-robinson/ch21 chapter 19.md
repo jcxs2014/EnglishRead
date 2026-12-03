@@ -82,7 +82,7 @@ modified: "2026-12-03"
 
 **为什么这样写**：用「or」把两条路压成一句，没有第三条；「Those are the choices」是陈述，不是征求，母亲的现实主义在这一刻最冷也最清楚。
 
-**读者视角提示**：她说这话时没有看任何人——她不是在说服，是在替全场把结论说出来。
+**读者视角提示**：她不是在说服，是在替全场把结论说出来。
 
 > **原句 8:** "“They will not come,” Grandfather says. “Until we give up our spiders and those with their gifts, they will not defend us.”"
 
