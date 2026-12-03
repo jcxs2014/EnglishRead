@@ -1,0 +1,55 @@
+{
+ "book": "taking-sides-by-rebecca-jenshak",
+ "chapter": "ch14",
+ "text": "notes/books/novels/taking-sides-by-rebecca-jenshak/text/ch14_chapter_13.txt",
+ "facts": [
+  {
+   "fact": "训练结束后，队友们聚到康拉德和 D-Low 的公寓，继续追问惠特尼的事。",
+   "anchor": "After practice, the guys come over to D-Low’s and my apartment.",
+   "start": 30,
+   "end": 93
+  },
+  {
+   "fact": "康拉德承认一直瞒着队友，是怕他们劝他别再和惠特尼来往。",
+   "anchor": "I didn’t want you all to tell me what a bad idea it is to keep seeing her",
+   "start": 1514,
+   "end": 1587
+  },
+  {
+   "fact": "惠特尼是维克多·艾文妹妹这件事，是康拉德在她家看到挂着的球衣时撞破的。",
+   "anchor": "She has his jersey hanging in her house.",
+   "start": 1740,
+   "end": 1780
+  },
+  {
+   "fact": "飞往科罗拉多、犹他的客场途中，D-Low 指出两人其实从没正式约会过。",
+   "anchor": "Maybe I got it wrong, but it seems like you’re just hooking up.",
+   "start": 4737,
+   "end": 4800
+  },
+  {
+   "fact": "D-Low 和特拉维斯“碰巧”出现在 MVP，把这场补救约会变成了四人局。",
+   "anchor": "No way. I didn’t know you were coming here.",
+   "start": 7463,
+   "end": 7506
+  },
+  {
+   "fact": "惠特尼大学时给维克多当助理，管日程、看房子、买菜、缴账单。",
+   "anchor": "It was only a few hours to start. I did things like managing his schedule and taking care of his apartment while he was traveling, grocery shopping and making sure his bills got paid.",
+   "start": 15263,
+   "end": 15446
+  },
+  {
+   "fact": "惠特尼的母亲去世，把 Moonshot 的房子留给了她，她因此来这里教书执教。",
+   "anchor": "My mom died. She lived here in Moonshot and left me her house.",
+   "start": 15987,
+   "end": 16049
+  },
+  {
+   "fact": "惠特尼看见门口的朋友，离桌前笑着叮嘱三人别在背后骂她哥哥。",
+   "anchor": "Don’t talk shit about my brother while I’m gone.",
+   "start": 19037,
+   "end": 19085
+  }
+ ]
+}
