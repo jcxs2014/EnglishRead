@@ -18,7 +18,7 @@ modified: "2026-12-03"
 
 **中文理解**：求礼者的母亲只喝了几口茶，不肯碰饭碗；她的妹妹无精打采地吃完，然后躺到垫子上，把头枕在 Aasganiganu 的膝上。
 
-**关键词**：refuses to touch / listlessly / head in her lap
+**关键词**：refuses to touch / listlessly / lies down on her mat
 
 **为什么这样写**：用「refuses to touch」写母亲吃不下，用「listlessly」写妹妹的麻木；一个拒绝、一个勉强，两种悲伤并排，读者能看出这个家已经在等最坏的结果。
 

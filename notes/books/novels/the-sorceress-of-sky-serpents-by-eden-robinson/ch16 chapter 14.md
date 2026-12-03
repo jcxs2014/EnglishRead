@@ -14,7 +14,7 @@ modified: "2026-12-03"
 
 ## 精读
 
-> **原句 1:** "This cat is larger than a normal cat, a rusty gold with black spots, with tufts on its ears and a fluffy face. He has the look of a bobcat, but could not be one, for they aren’t tameable."
+> **原句 1:** "“Such potent ability to detect such a delicate amulet,” the witch says. “I am Dleka, born for the Fish Clan of Uikini.”"
 
 **中文理解**：女巫说：能察觉这么细微的护身符，真是敏锐的能力；我是 Dleka，生为 Uikini 鱼族之人。
 
@@ -24,7 +24,7 @@ modified: "2026-12-03"
 
 **读者视角提示**：Dleka 是女巫，不是萨满——他后面说自己没有精灵；这个区别让 Yuala 第一次见到「另一种魔法从业者」的样子。
 
-> **原句 2:** "“Such potent ability to detect such a delicate amulet,” the witch says. “I am Dleka, born for the Fish Clan of Uikini.”"
+> **原句 2:** "“The midlands are aflame again. A madman has burned much of the city of Gabishwa with their own sky serpents and now declares he’s sending a fleet north to kill the Sorceress of Sky Serpents.”"
 
 **中文理解**：祖父说：中部又烧起来了；一个疯子用他们自己的天蛇烧了 Gabishwa 大半，现在宣布要派舰队北上，杀掉天蛇女巫。
 
@@ -34,7 +34,7 @@ modified: "2026-12-03"
 
 **读者视角提示**：注意消息是从祖父和女巫的闲聊里传来的——Yuala 的世界还停在村口的八卦，战争已经带着她的名字来了。
 
-> **原句 3:** "“The midlands are aflame again. A madman has burned much of the city of Gabishwa with their own sky serpents and now declares he’s sending a fleet north to kill the Sorceress of Sky Serpents.”"
+> **原句 3:** "“Remember, child, the Double Eagle Clan had their pet sorcerers track down and kill all other sorcerers and then poisoned those pet sorcerers and murdered their children and grandchildren to kill the whole line,” Grandfather says. “No sorcerer has been born since.”"
 
 **中文理解**：祖父说：记住，孩子，双鹰族曾让他们的御用巫师追杀所有其他巫师，然后又毒死这些御用巫师、杀掉他们的子孙，把整条血脉断掉；从那以后再也没有巫师出生。
 
@@ -44,7 +44,7 @@ modified: "2026-12-03"
 
 **读者视角提示**：这段历史解释了 Ehstes 为什么能拿「女巫」当借口——在这个世界，巫师是被连根拔过的，所以一个女巫的出现本身就是政治炸弹。
 
-> **原句 4:** "“Remember, child, the Double Eagle Clan had their pet sorcerers track down and kill all other sorcerers and then poisoned those pet sorcerers and murdered their children and grandchildren to kill the whole line,” Grandfather says. “No sorcerer has been born since.”"
+> **原句 4:** "It is one thing to have the village spreading gossip about me, but another thing entirely for it to be my own sister. I never imagined she could be jealous of me and my very proper relationship with Yanamat."
 
 **中文理解**：村里传她的闲话是一回事，传话的是自己的妹妹就完全是另一回事；她从没想过 Ganeesela 会嫉妒她，嫉妒她和 Yanamat 那段再规矩不过的关系。
 
@@ -54,7 +54,7 @@ modified: "2026-12-03"
 
 **读者视角提示**：注意她还在替妹妹找理由——「proper relationship」是她对那段婚约的自我安慰；读者已经看见 Ganeesela 的另一面，她还不想看见。
 
-> **原句 5:** "It is one thing to have the village spreading gossip about me, but another thing entirely for it to be my own sister. I never imagined she could be jealous of me and my very proper relationship with Yanamat."
+> **原句 5:** "The nanaaquilla has lit the warning fires, and the guards atop the mountains have also lit their signal fires. Caretakers are leading the children and elders back to the winter caves."
 
 **中文理解**：望楼点起了警火，山上的守卫也点起了信号火；照看孩子和老人的人正把他们领回冬季洞穴。
 
@@ -64,7 +64,7 @@ modified: "2026-12-03"
 
 **读者视角提示**：注意这一段没有一句「我害怕」——灾难被写成一套熟练的程序，越熟练越让人不安。
 
-> **原句 6:** "The nanaaquilla has lit the warning fires, and the guards atop the mountains have also lit their signal fires. Caretakers are leading the children and elders back to the winter caves."
+> **原句 6:** "As she nears the first ship, the sky serpent coils above her and all its lightning gathers and falls on her. She answers with her own blood-red fire. The two streams meet and blast outward with a shriek."
 
 **中文理解**：当母亲靠近第一艘船时，天蛇在她上方盘起，所有闪电聚拢落到她身上；她用自己的血红色火焰回应；两股力量相撞，向外炸开，发出一声尖啸。
 
@@ -74,7 +74,7 @@ modified: "2026-12-03"
 
 **读者视角提示**：注意母亲站在船头，是全场最高、最显眼的目标；她的强大与危险在同一位置，这也解释了她为什么总怕 Yuala 上战场。
 
-> **原句 7:** "Two are black against the grey clouds, long and twisting, weaving through the air like eels in water. Their lightning crackles over their bodies, illuminating the clouds."
+> **原句 7:** "Time, and time, and time. The sun wheels through the sky, and then the moon, all blurring together."
 
 **中文理解**：时间，时间，又是时间；太阳滚过天空，然后是月亮，全都糊在一起。
 
@@ -84,7 +84,7 @@ modified: "2026-12-03"
 
 **读者视角提示**：注意这一段之后她看见了一座石造长屋和一场新年舞会——那是未来；读者要记住这个画面，它可能是这本书的结局。
 
-> **原句 8:** "As she nears the first ship, the sky serpent coils above her and all its lightning gathers and falls on her. She answers with her own blood-red fire. The two streams meet and blast outward with a shriek."
+> **原句 8:** "I swim towards a skiff that appears empty and find inside a young man, cowering in the bow with his eyes squeezed shut. Before he notices me, I slit his throat."
 
 **中文理解**：她游向一艘看起来空着的船，发现里面蜷着一个年轻人，眼睛紧闭；在他发现她之前，她割开了他的喉咙。
 
@@ -94,7 +94,7 @@ modified: "2026-12-03"
 
 **读者视角提示**：注意她杀的是一个躲起来的人，不是冲上来的敌人；这一刀让她从「救人的人」变成了「杀人的人」，下一段的祈祷正是她对自己的审判。
 
-> **原句 9:** "Time, and time, and time. The sun wheels through the sky, and then the moon, all blurring together."
+> **原句 9:** "I go to the man I killed and close his shocked eyes. I lean close and whisper, “Go into the Creator’s arms and find your rest.”"
 
 **中文理解**：她走到自己杀死的男人身边，合上他惊恐的眼睛；她俯身低声说：到 Creator 的怀里去吧，安息。
 

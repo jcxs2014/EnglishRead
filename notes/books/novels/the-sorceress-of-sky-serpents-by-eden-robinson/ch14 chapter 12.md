@@ -18,7 +18,7 @@ modified: "2026-12-03"
 
 **中文理解**：她先以为身边是个穿毛皮大衣的男人，结果是一头黑熊，眼睛惊恐地乱转；它从她身上踩过去逃开，一路用恼怒的吠叫和哼声向世界抱怨。
 
-**关键词**：man wearing a fur coat / black bear / panicked
+**关键词**：man wearing a fur coat / black bear / panic
 
 **为什么这样写**：先用「a man wearing a fur coat」制造一个错误的期待，再揭穿成熊——读者和她一起被吓一次；「complaining to the world」把猛兽写成受委屈的邻居，恐怖立刻变成滑稽。
 

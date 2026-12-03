@@ -48,7 +48,7 @@ modified: "2026-12-03"
 
 **中文理解**：Walanusua 说：她不肯离开先知们，所以他们把她扔出塔；昨晚天民吃了她的尸体；我看见他们带着她的头飞走。
 
-**关键词**：killed the Crone / threw her out / ate her body
+**关键词**：threw her out / ate her body / fly away with her head
 
 **为什么这样写**：用三个动作把一位老人的死讲完：拒绝离开、被扔出去、被吃掉；「I saw them fly away with her head」是最具体的一笔，读者无法回避。
 

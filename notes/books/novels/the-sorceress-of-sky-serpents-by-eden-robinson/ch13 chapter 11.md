@@ -44,7 +44,7 @@ modified: "2026-12-03"
 
 **读者视角提示**：注意她没有求「让我强大」，只求「让我不只是这具身体」——她的目标始终是摆脱「无用」，不是成为强者。
 
-> **原句 4:** "I feel eyes stuck on me. The Star Moth is here. I can’t see it and I want to see it with everything in me."
+> **原句 4:** "Grandmother’s ghost comes to me and lifts my head into her lap. Half of her skull is caved in. She holds a berry over my mouth, then grins and pops it into her own."
 
 **中文理解**：祖母的鬼魂来到她身边，把她的头抬到自己膝上；祖母的半块头骨是凹陷的；她拿一颗浆果放在 Yuala 嘴边，然后咧嘴一笑，自己吃了。
 
@@ -54,7 +54,7 @@ modified: "2026-12-03"
 
 **读者视角提示**：注意祖母的鬼魂不是来安慰她的，是来带路的；这颗被吃掉的浆果既是玩笑，也是「死人不再需要食物」的提醒。
 
-> **原句 5:** "Grandmother’s ghost comes to me and lifts my head into her lap. Half of her skull is caved in. She holds a berry over my mouth, then grins and pops it into her own."
+> **原句 5:** "He discovered what I am, Grandmother says, her voice scratchy, faint. I’m sorry, Yuala. I’m sorry it is you."
 
 **中文理解**：祖母说：他发现了我是个什么；对不起，Yuala；对不起，偏偏是你。
 
@@ -64,7 +64,7 @@ modified: "2026-12-03"
 
 **读者视角提示**：注意「I’m sorry it is you」把整章的幻觉变成一份家族诊断：祖母的能力、祖母的追杀者，如今都落到了 Yuala 身上。
 
-> **原句 6:** "He discovered what I am, Grandmother says, her voice scratchy, faint. I’m sorry, Yuala. I’m sorry it is you."
+> **原句 6:** "We dangle from his grip. He has a narrow face and large black eyes, his thin lips pulled back as if he doesn’t want to touch us. He is familiar, yet no one I know."
 
 **中文理解**：她们悬在那个男人的手里；他有一张窄脸和一双大黑眼睛，薄唇向后咧着，好像不愿意碰她们；他很眼熟，却不是她认识的任何人。
 
@@ -74,7 +74,7 @@ modified: "2026-12-03"
 
 **读者视角提示**：记住这张窄脸和大黑眼；它是祖母故事里的追杀者，也可能是 Yuala 未来要面对的人——这一章没有给名字。
 
-> **原句 7:** "We dangle from his grip. He has a narrow face and large black eyes, his thin lips pulled back as if he doesn’t want to touch us. He is familiar, yet no one I know."
+> **原句 7:** "I place its arm over me and it grumbles, annoyed to be disturbed."
 
 **中文理解**：她拉过熊的手臂盖住自己，熊不满地咕哝，被打扰了。
 
