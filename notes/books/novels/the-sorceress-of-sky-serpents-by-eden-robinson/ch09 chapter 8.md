@@ -16,7 +16,7 @@ modified: "2026-12-03"
 
 > **原句 1:** "“Much debate is being wasted on whether we should kill them or not, when really, between fighting the sky people and the raiders, we’re overextended. Why should we add another conflict if we can avoid it?”"
 
-**中文理解**：木雕师干巴巴地说：你大概是世上唯一还替那些虫操心的人；大家浪费在讨论杀不杀它们上的精力太多了——对付天民和劫掠者，他们已经力不从心，能避免的冲突何必再添一场？
+**中文理解**：木雕师说：大家浪费在讨论杀不杀那些虫上的精力太多了——对付天民和劫掠者，他们已经力不从心，能避免的冲突何必再添一场？
 
 **关键词**：Much debate / overextended / avoid
 
