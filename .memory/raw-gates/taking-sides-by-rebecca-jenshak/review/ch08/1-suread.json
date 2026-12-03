@@ -1,0 +1,56 @@
+{
+  "book": "taking-sides-by-rebecca-jenshak",
+  "chapter": "ch08",
+  "source": "text/ch08_chapter_7.txt",
+  "source_len_chars": 24457,
+  "facts": [
+    {
+      "fact": "斯隆打哈欠说她这周被折腾惨了，问周六早晨的散步是否还照旧。",
+      "anchor": "She covers a yawn. “I’d offer to buy you a drink, but this week kicked my ass. Are we still on for our Saturday morning walk?”",
+      "start": 392,
+      "end": 518
+    },
+    {
+      "fact": "这是漫长的一周：长时间训练、为赛季首场真正考验失眠，另外两个数学班还有测验。",
+      "anchor": "It was a long week. Long practices, sleepless nights worrying about our first real test of the season, and on top of that, two of my math classes had quizzes.",
+      "start": 726,
+      "end": 884
+    },
+    {
+      "fact": "惠特尼拐过走廊，看见格雷迪和两个她立刻认出的男人站在一起。",
+      "anchor": "As I round a corner, I see Grady standing in the hallway with two men I recognize instantly.",
+      "start": 1084,
+      "end": 1176
+    },
+    {
+      "fact": "格雷迪说如果男孩们早知道她们来了，会有三十个男孩抢着控球、射门，想给她留下印象。",
+      "anchor": "“I would have had thirty boys hogging the puck and taking shots hoping to impress you.”",
+      "start": 2476,
+      "end": 2563
+    },
+    {
+      "fact": "格雷迪打断提问，说该道别了，球员们要休息，准备周一晚的大赛，家人还在外面等。",
+      "anchor": "“Okay, I think it’s time to say goodbye. These guys need to rest up before their big game Monday night and your families are waiting outside.”",
+      "start": 4240,
+      "end": 4382
+    },
+    {
+      "fact": "在停车场，康拉德道歉，说自己是“史上最糟的约会对象”，笑得很勉强。",
+      "anchor": "“Being the worst date ever.” He smiles, but it looks strained.",
+      "start": 6381,
+      "end": 6443
+    },
+    {
+      "fact": "她话没说完，康拉德突然吻她，双手捧住她的脸。",
+      "anchor": "My words are cut off by his lips. He moved so quickly, I didn’t see it coming, but his mouth covers mine and his hands come up to frame my face.",
+      "start": 7703,
+      "end": 7847
+    },
+    {
+      "fact": "康拉德后来坦白“我从未有过性行为”，脸涨得通红，几乎不敢看她。",
+      "anchor": "“I’ve never had sex.” His face is flushed, and he can barely look me in the eye.",
+      "start": 23316,
+      "end": 23396
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "book": "taking-sides-by-rebecca-jenshak",
+  "chapter": "ch09",
+  "source": "text/ch09_chapter_8.txt",
+  "source_len_chars": 6884,
+  "facts": [
+    {
+      "fact": "康拉德心跳快到觉得惠特尼能听见，她再次跨坐上来时他额头冒汗、皮肤发麻。",
+      "anchor": "My heart is beating so fast, I’m certain she can hear it. Sweat beads on my forehead, and my skin tingles as Whitney straddles me again.",
+      "start": 27,
+      "end": 163
+    },
+    {
+      "fact": "惠特尼高潮时喊“Conrad!”，手指掐进他的肩膀，身体僵住。",
+      "anchor": "“Conrad!” Whitney’s fingers dig into my shoulders as she holds herself upright while her orgasm renders her motionless.",
+      "start": 2636,
+      "end": 2755
+    },
+    {
+      "fact": "事后惠特尼笑说，她不太敢相信他以前没做过这件事。",
+      "anchor": "“I’m not sure I believe that you haven’t done this before.”",
+      "start": 3238,
+      "end": 3297
+    },
+    {
+      "fact": "康拉德一边捡起地上的衬衫，一边问她为什么不跟冰球球员约会。",
+      "anchor": "“Why don’t you date hockey players?” I ask as I pick up my shirt from the floor.",
+      "start": 4444,
+      "end": 4524
+    },
+    {
+      "fact": "她解释这始于小时候：队里的男孩若把她当成潜在女友，就不会认真对待她。",
+      "anchor": "“It started when I was a kid. The boys on my team didn’t take me seriously if they thought of me as a potential girlfriend, you know?”",
+      "start": 4574,
+      "end": 4708
+    },
+    {
+      "fact": "康拉德说这周有一连串客场比赛，但若“不和冰球球员约会”的禁令结束，他想再见到她。",
+      "anchor": "“It’s okay. I should get going anyway. We have a string of away games this week.” I pull my shirt over my head. “But I’d love to see you again if the no hockey player ban is over.”",
+      "start": 4948,
+      "end": 5128
+    },
+    {
+      "fact": "他在走廊看到装裱的 Victor Aven 球衣，问她是不是 Victor Aven 的粉丝，心想怎么偏偏是他。",
+      "anchor": "“And you’re a fan of Victor Aven?” Of all the guys to like she has Victor fucking Aven’s jersey hanging in her house?",
+      "start": 5706,
+      "end": 5823
+    },
+    {
+      "fact": "她呼出一口气，说 Victor 是她哥哥。",
+      "anchor": "She lets out a breath. “He’s my brother.”",
+      "start": 6842,
+      "end": 6883
+    }
+  ]
+}

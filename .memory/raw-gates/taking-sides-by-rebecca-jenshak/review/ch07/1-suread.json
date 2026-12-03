@@ -1,0 +1,56 @@
+{
+  "book": "taking-sides-by-rebecca-jenshak",
+  "chapter": "ch07",
+  "source": "text/ch07_chapter_6.txt",
+  "source_len_chars": 6186,
+  "facts": [
+    {
+      "fact": "康拉德（叙述者）说这可能是他这辈子有过的最糟主意，紧张得觉得自己要吐了。",
+      "anchor": "Of all the terrible ideas I’ve had in my life, this one might have been the worst. I feel like I’m going to be sick.",
+      "start": 24,
+      "end": 140
+    },
+    {
+      "fact": "他们坐在看台从顶部往下数第三排、客队替补席后面的位置。",
+      "anchor": "We’re sitting three rows from the top behind the visitor’s bench.",
+      "start": 603,
+      "end": 668
+    },
+    {
+      "fact": "惠特尼站在 Moonshot 替补席后，穿黑色西装裤、白色长袖衫，以及两人第一次约会时那双紫色 Converse。",
+      "anchor": "She’s in black dress pants and a white long-sleeved shirt and the same purple Converse from our first date.",
+      "start": 965,
+      "end": 1072
+    },
+    {
+      "fact": "比赛开始后，Moonshot High 以 1 比 0 领先。",
+      "anchor": "After the game starts, it’s easier to get lost in the action and forget why I’m here. Moonshot High is leading, one to zero.",
+      "start": 1802,
+      "end": 1926
+    },
+    {
+      "fact": "D-Low 指认一位棕发、蓝裙、坐在最右侧黑帽男子旁边的女性，说自己好像在哪儿见过她。",
+      "anchor": "“Brown hair, blue dress,” he clarifies. “Far right next to the man in the black hat.”",
+      "start": 2173,
+      "end": 2258
+    },
+    {
+      "fact": "D-Low 说他二十分钟后必须离开，去见 Erin。",
+      "anchor": "“Make it quick because I need to leave in twenty minutes to meet up with Erin.”",
+      "start": 6021,
+      "end": 6100
+    },
+    {
+      "fact": "D-Low 说具体做法还模糊，但需要先让康拉德赢一次。",
+      "anchor": "“The details are fuzzy, but we need to get you a win.”",
+      "start": 4887,
+      "end": 4941
+    },
+    {
+      "fact": "康拉德担心惠特尼会觉得他出现在这里很奇怪，因为上次见面时她恨不得立刻躲开他。",
+      "anchor": "“She’s going to think it’s weird I’m here,” I say, gut swirling with unease. The last time I saw her, she couldn’t get away from me fast enough.",
+      "start": 1167,
+      "end": 1311
+    }
+  ]
+}

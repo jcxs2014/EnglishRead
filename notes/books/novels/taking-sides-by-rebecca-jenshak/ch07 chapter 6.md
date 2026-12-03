@@ -22,7 +22,7 @@ modified: "2026-12-03"
 **读者视角提示**：叙述者的名字、身份、对面是谁，这里一概没给。第一人称现在时只把你按在他旁边，让你先跟着抖腿，再慢慢从别人的嘴里拼出他的位置。
 
 > **原句 2:** "For about the millionth time since we sat down, I glance to where she stands behind the Moonshot bench. She looks great. She’s in black dress pants and a white long-sleeved shirt and the same purple Converse from our first date."
-**中文理解**：坐下之后他已经往她那边看了「第一百万次」——这个夸张数字把等待写成一再上弦。三句里两句是外貌：她看起来很棒，然后是黑西裤、白长袖，以及初次约会那双紫色 Converse。整套打扮只有鞋子带颜色，也只有鞋子带日期。
+**中文理解**：坐下之后他已经往她那边看了「第一百万次」——这个夸张数字把等待写成一再上弦。四句里三句是外貌：她看起来很棒，然后是黑西裤、白长袖，以及初次约会那双紫色 Converse。整套打扮只有鞋子带颜色，也只有鞋子带日期。
 **关键词**：millionth time / glance / She looks great / purple Converse / our first date
 **为什么这样写**：短句「She looks great.」被夹在两个长句中间，像他讲到一半自己打断自己。随后是清单式的白描，把情绪压住，最后才放出 from our first date——一双旧鞋把「她站在场边」和「我们约会过」缝在一起。最深的话藏在最不值钱的细节里，这比直接写想念更符合一个不敢开口的人。
 **读者视角提示**：他始终待在「看」的位置：坐下，往替补席那边看，一次不够，还要第一百万次。这个距离是他的安全区，而这一章要写的，正是他跨不过去的那几步。
@@ -30,7 +30,7 @@ modified: "2026-12-03"
 > **原句 3:** "She deserves an explanation, but the thought of giving her one after months of silence has acid climbing up my throat. It’s a real catch-22. Maybe she forgot me altogether."
 **中文理解**：他把开口说成「欠她一个解释」，先认这笔债，再认代价：沉默数月之后，话还没出口，酸已经涌上喉咙。「catch-22」是他给这道题起的名字——说也难，不说也难。最后那句「也许她根本忘了我」听着像退路，其实把两难又推深了一层。
 **关键词**：deserves an explanation / months of silence / acid climbing / catch-22 / forgot me
-**为什么这样写**：三个短句一路往下压：债、身体反应、给困境命名。months of silence 是全章唯一明确的时间刻度，读者由此知道这不是一次普通的尴尬，而是一段被他亲手拖长的空白。用 catch-22 这种带书面味的词也贴合他：他习惯分析，连逃避都要先给逃避找个术语。
+**为什么这样写**：三个短句一路往下压：债、身体反应、给困境命名。months of silence 是全章最明确的时间刻度（另有 D-Low 的「二十分钟后要走」），读者由此知道这不是一次普通的尴尬，而是一段被他亲手拖长的空白。用 catch-22 这种带书面味的词也贴合他：他习惯分析，连逃避都要先给逃避找个术语。
 **读者视角提示**：「也许她忘了我」后面没有接「那样更好还是更糟」，句子停在半空——他连自己盼哪一种答案都不敢定。等到后面他讲「提前三步推演」，这句就是第一个样本。
 
 > **原句 4:** "No. Well, sometimes. But it’s more like I’m three moves ahead, imagining all the ways in which future me is going to fuck it up. Let’s say I open with something simple like ‘Hello,’ then she replies ‘Hi’ back."
