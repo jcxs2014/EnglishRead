@@ -1,0 +1,55 @@
+{
+ "book": "surely-christmas-by-camilla-evergreen",
+ "chapter": "ch19",
+ "text": "notes/books/novels/surely-christmas-by-camilla-evergreen/text/ch19_chapter_19.txt",
+ "facts": [
+  {
+   "fact": "December 说服母亲留下来参加 Wynnter 父母家的饼干装饰；母亲的姓氏是 Rosier（Mrs. Rosier），今晚表现得还算和气。",
+   "anchor": "Mrs. Rosier has proven",
+   "start": 310,
+   "end": 332
+  },
+  {
+   "fact": "试吃之后 December 选了 chocolate raspberry 蛋糕；Wynnter 决定以后定期给她订这款，因为她尝第一口时的表情「拆了他的原子」。",
+   "anchor": "chocolate raspberry",
+   "start": 652,
+   "end": 671
+  },
+  {
+   "fact": "August 告诉 Wynnter：三位女性（两位母亲和 December）正在看他的婴儿照，是 Mom 促成的「正典事件」。",
+   "anchor": "Looking at your baby pictures",
+   "start": 2501,
+   "end": 2530
+  },
+  {
+   "fact": "Wynnter 心疼 December 的兴奋总撞上母亲的冷淡；August 说会好的，两人总有一天会互相理解。",
+   "anchor": "December’s joy hitting a brick wall",
+   "start": 3272,
+   "end": 3307
+  },
+  {
+   "fact": "August 难得正经：她很庆幸闺蜜爱上了一个她确信会好好待她的人。",
+   "anchor": "will treat her right",
+   "start": 3969,
+   "end": 3989
+  },
+  {
+   "fact": "母亲离开时，Wynnter 发现她车的乘客侧前灯坏了，冒着冷风当场帮她修好。",
+   "anchor": "passenger headlight’s out",
+   "start": 6882,
+   "end": 6907
+  },
+  {
+   "fact": "他在门口问她那是什么表情，她说：「只是恋爱了而已。」",
+   "anchor": "Just in love, is all",
+   "start": 7835,
+   "end": 7855
+  },
+  {
+   "fact": "她说母亲会来参加婚礼，她太高兴了；他重复「我们的婚礼，再过几周」，她接「再过几周就是圣诞节」。",
+   "anchor": "Just a few more weeks until Christmas",
+   "start": 9493,
+   "end": 9530
+  }
+ ]
+}
