@@ -112,7 +112,7 @@ modified: "2026-12-03"
 
 **为什么这样写**：两句短句把责任重新分配：他承认羞辱属于自己，也就承认了她的勇敢；这比任何道歉都更接近尊重。
 
-**读者视角提示**：注意他说「not yours but mine」——这是全书里第一个把她从「惹祸的人」里摘出来的成年男性；记住这份体面，后面他对她的判断会变。
+**读者视角提示**：注意他说「not yours but mine」——这是一个把她从「惹祸的人」里摘出来的成年男性；记住这份体面，后面他对她的判断会变。
 
 > **原句 11:** "She holds my arm until Uncle pulls me away. She watches me leave, her tight smile not quite hiding her frustration with me."
 

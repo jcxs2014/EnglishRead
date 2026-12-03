@@ -1,0 +1,55 @@
+{
+ "book": "the-sorceress-of-sky-serpents-by-eden-robinson",
+ "chapter": "ch06",
+ "text": "notes/books/novels/the-sorceress-of-sky-serpents-by-eden-robinson/text/ch06_chapter_5.txt",
+ "facts": [
+  {
+   "fact": "尤阿拉来月经（moontime），整日躺在母亲房里流血流泪",
+   "anchor": "I have my moontime.",
+   "start": 155,
+   "end": 174
+  },
+  {
+   "fact": "祖父送来鹿肉汤，并告诉尤阿拉凯莱姆情况良好",
+   "anchor": "Kelem does well.",
+   "start": 4185,
+   "end": 4201
+  },
+  {
+   "fact": "祖父追问尤阿拉如何爬上树、如何绕过守卫进入树林",
+   "anchor": "How did you get up in the tree?",
+   "start": 4893,
+   "end": 4924
+  },
+  {
+   "fact": "祖父当面问尤阿拉是不是女巫（witch）",
+   "anchor": "Are you a witch?",
+   "start": 6168,
+   "end": 6184
+  },
+  {
+   "fact": "尤阿拉冲上去踩祖父的脚，又踢他的小腿",
+   "anchor": "I surge towards him and stomp on his foot",
+   "start": 6206,
+   "end": 6247
+  },
+  {
+   "fact": "尤阿拉承认洞里的虫（worms）与天人（sky people）有仇，靠它们守卫气孔",
+   "anchor": "They hold a grudge with the sky people.",
+   "start": 10926,
+   "end": 10965
+  },
+  {
+   "fact": "祖父告诉尤阿拉：三个寻求冒险的年轻人进隧道，无一幸存",
+   "anchor": "It was three young men who sought adventure",
+   "start": 13349,
+   "end": 13392
+  },
+  {
+   "fact": "祖父判定尤阿拉不是女巫，而是“萌芽的萨满”（budding shaman）",
+   "anchor": "Our Yuala is a budding shaman.",
+   "start": 16631,
+   "end": 16661
+  }
+ ]
+}

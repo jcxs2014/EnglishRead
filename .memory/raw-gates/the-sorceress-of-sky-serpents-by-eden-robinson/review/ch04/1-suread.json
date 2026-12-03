@@ -1,0 +1,55 @@
+{
+ "book": "the-sorceress-of-sky-serpents-by-eden-robinson",
+ "chapter": "ch04",
+ "text": "notes/books/novels/the-sorceress-of-sky-serpents-by-eden-robinson/text/ch04_chapter_3.txt",
+ "facts": [
+  {
+   "fact": "凯莱姆（Kelem）高烧昏迷，他的脚淤黑如鱿鱼触手，脚踝以下每根骨头都被压碎",
+   "anchor": "every bone in it crushed to the ankle",
+   "start": 323,
+   "end": 360
+  },
+  {
+   "fact": "亚纳马特（Yanamat）请尤阿拉（Yuala）替他弟弟从额头取出一颗獠牙",
+   "anchor": "Can you remove a fang from my brother?",
+   "start": 1415,
+   "end": 1453
+  },
+  {
+   "fact": "亚纳马特已与尤阿拉的妹妹订婚，妹妹将代替尤阿拉成为 Moojish",
+   "anchor": "betrothed to my sister, who will be Moojish",
+   "start": 1291,
+   "end": 1334
+  },
+  {
+   "fact": "尤阿拉在切割室为乌西（Usi，母亲最喜爱的同龄人之一）缝合深爪伤，乌西有丈夫和两个女儿",
+   "anchor": "Usi hisses as I start to stitch",
+   "start": 4682,
+   "end": 4713
+  },
+  {
+   "fact": "叔叔塞纳（Senagh）告知尤阿拉：斯莫伊加（Smoyga）已撕毁婚约",
+   "anchor": "He’s broken the marriage contract.",
+   "start": 8367,
+   "end": 8401
+  },
+  {
+   "fact": "叔叔转述其他酋长给斯莫伊加起绰号“Sled”，因为尤阿拉骑他上战场像骑雪橇",
+   "anchor": "You rode him into battle like a sled.",
+   "start": 8495,
+   "end": 8532
+  },
+  {
+   "fact": "阿姨莱斯德尔（Laisdel）要尤阿拉去勾引酋长斯莫伊加",
+   "anchor": "You must seduce Smoyga.",
+   "start": 10305,
+   "end": 10328
+  },
+  {
+   "fact": "尤阿拉用镊子从受伤老酋长手臂取出獠牙尖，血喷到阿姨礼服的胸襟上，缝了三针",
+   "anchor": "blood spurts over the bodice of my aunt’s fine dress",
+   "start": 14206,
+   "end": 14258
+  }
+ ]
+}

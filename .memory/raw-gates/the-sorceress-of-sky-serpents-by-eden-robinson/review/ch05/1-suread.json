@@ -1,0 +1,55 @@
+{
+ "book": "the-sorceress-of-sky-serpents-by-eden-robinson",
+ "chapter": "ch05",
+ "text": "notes/books/novels/the-sorceress-of-sky-serpents-by-eden-robinson/text/ch05_chapter_4.txt",
+ "facts": [
+  {
+   "fact": "在切割室，凯莱姆的母亲谢特卢德（Shetlud）抓着他的手，父亲杜格瓦（Doogwa）压住他的肩膀",
+   "anchor": "his mother, Shetlud, hanging on to his hand",
+   "start": 533,
+   "end": 576
+  },
+  {
+   "fact": "尤阿拉揪住凯莱姆的头发，把安眠药强灌进他喉咙并捂住他的嘴",
+   "anchor": "I force the draught down his throat",
+   "start": 1310,
+   "end": 1345
+  },
+  {
+   "fact": "草药师特拉萨（Tlasa）在凯莱姆脚踝上方画下颤抖的截肢线",
+   "anchor": "She draws a trembling line above Kelem’s ankle.",
+   "start": 2065,
+   "end": 2112
+  },
+  {
+   "fact": "尤阿拉砍下凯莱姆坏死的脚，特拉萨强忍呻吟，母亲随后灼烧残肢",
+   "anchor": "I cut off the damaged foot as Tlasa chokes back her moans",
+   "start": 3902,
+   "end": 3959
+  },
+  {
+   "fact": "母亲用威士忌浇尤阿拉的伤臂，并灼烧她被天鳗咬出的穿刺伤",
+   "anchor": "begins burning my punctures",
+   "start": 5233,
+   "end": 5260
+  },
+  {
+   "fact": "尤阿拉告诉母亲自己已不再是订婚之身",
+   "anchor": "I’m not engaged anymore",
+   "start": 5567,
+   "end": 5590
+  },
+  {
+   "fact": "母亲说加内塞拉（Ganeesela）太顺从，要尤阿拉去争回位子",
+   "anchor": "Ganeesela is too biddable.",
+   "start": 5969,
+   "end": 5995
+  },
+  {
+   "fact": "母亲从斯莫伊加所赠血滴石袋中取走两颗，把袋子扔回给尤阿拉",
+   "anchor": "She pockets two and then throws the bag back to me.",
+   "start": 7033,
+   "end": 7084
+  }
+ ]
+}
