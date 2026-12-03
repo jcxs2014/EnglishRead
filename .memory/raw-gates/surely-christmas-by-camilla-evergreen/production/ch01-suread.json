@@ -1,0 +1,55 @@
+{
+ "book": "surely-christmas-by-camilla-evergreen",
+ "chapter": "ch01",
+ "text": "notes/books/novels/surely-christmas-by-camilla-evergreen/text/ch01_chapter_1.txt",
+ "facts": [
+  {
+   "fact": "December 的本名是 Devina，父母都这样叫她。",
+   "anchor": "Devina",
+   "start": 755,
+   "end": 761
+  },
+  {
+   "fact": "父母擅自把 December 登记到精英相亲网站 Eligible，说参与者都经过专业筛选。",
+   "anchor": "we’ve arranged to have you listed on a site called Eligible",
+   "start": 2060,
+   "end": 2119
+  },
+  {
+   "fact": "母亲强调这不算包办婚姻，最终仍由 December 自己选择。",
+   "anchor": "It will be your choice in the end",
+   "start": 2597,
+   "end": 2630
+  },
+  {
+   "fact": "父亲把婚姻定义为「合作关系」，说只会挑价值观达标的男人。",
+   "anchor": "Marriage is just a partnership",
+   "start": 3763,
+   "end": 3793
+  },
+  {
+   "fact": "December 在父母谈正事时走神，幻想与 Wynnter 的吻，还把他的名字拗成 wynntertime。",
+   "anchor": "wynntertime kisses",
+   "start": 1529,
+   "end": 1547
+  },
+  {
+   "fact": "母亲夸父亲「gentle」时，December 脑中浮现的 Wynnter 却是掐着她脖子、笑着问 like that, baby 的粗野形象。",
+   "anchor": "a fist around my throat",
+   "start": 4727,
+   "end": 4750
+  },
+  {
+   "fact": "她脑中排演与 Wynnter 的婚礼、初夜与慢慢相爱的过程，随即承认现实里的 Wynnter 从没这样看过她。",
+   "anchor": "A careful wedding. A timid first night. A steady falling in love.",
+   "start": 6882,
+   "end": 6947
+  },
+  {
+   "fact": "结尾她决定：若要此生拥有爱情，只能试着爱上父母认可的人——即使这会让她心碎。",
+   "anchor": "Even if it breaks my heart",
+   "start": 7245,
+   "end": 7271
+  }
+ ]
+}
