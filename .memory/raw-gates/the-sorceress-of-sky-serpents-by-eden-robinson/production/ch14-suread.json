@@ -1,0 +1,49 @@
+{
+ "book": "the-sorceress-of-sky-serpents-by-eden-robinson",
+ "chapter": "ch14",
+ "text": "notes/books/novels/the-sorceress-of-sky-serpents-by-eden-robinson/text/ch14_chapter_12.txt",
+ "facts": [
+  {
+   "fact": "Yuala 醒来发现身边睡的是黑熊，熊惊慌逃走。",
+   "anchor": "At first I think it is a man wearing a fur coat, but it is a black bear",
+   "start": 180,
+   "end": 251
+  },
+  {
+   "fact": "Tlasa 说她禁食已超过一个月，劝她停下。",
+   "anchor": "It’s been more than a month.",
+   "start": 1472,
+   "end": 1500
+  },
+  {
+   "fact": "Tlasa 向 Pawi 解释 Yuala 还在幻觉里。",
+   "anchor": "The spirit mushroom is potent. She sees things that aren’t real.",
+   "start": 2322,
+   "end": 2386
+  },
+  {
+   "fact": "Lift 浑身狼狈但活着出现在草甸上。",
+   "anchor": "looking bedraggled but alive",
+   "start": 2809,
+   "end": 2837
+  },
+  {
+   "fact": "Lift 拒绝跟她回村，退入森林爬上树消失。",
+   "anchor": "she backs into the forest",
+   "start": 3215,
+   "end": 3240
+  },
+  {
+   "fact": "祖父警告她熊的魔法强大危险。",
+   "anchor": "Their magic is potent and dangerous.",
+   "start": 7989,
+   "end": 8025
+  },
+  {
+   "fact": "章末说明祖母是被祖父最好的朋友杀害的。",
+   "anchor": "it was Grandfather’s best friend who murdered her",
+   "start": 8794,
+   "end": 8843
+  }
+ ]
+}
