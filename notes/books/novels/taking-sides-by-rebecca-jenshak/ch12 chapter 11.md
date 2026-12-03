@@ -39,7 +39,7 @@ modified: "2026-12-03"
 **中文理解**：她开始打字说「我很想去」，但想到 Victor 就停住了——他要是知道一定会炸，还会把事情闹大。
 **关键词**：I’d love to come / think about Victor / make a big deal of it
 **为什么这样写**：手指已经打出真心话，脑子里却插入哥哥的声音；「freak」「make a big deal」是她对 Victor 的预判，也是她给自己设的禁令。
-**读者视角提示**：这是她第一次为 Conrad 撒谎（说有朋友约）；注意谎言的对象不是 Conrad，而是哥哥——她的恋爱从一开始就被迫地下化。
+**读者视角提示**：她开始为 Conrad 撒谎（说有朋友约）；注意谎言的对象不是 Conrad，而是哥哥——她的恋爱从一开始就被迫地下化。
 
 > **原句 5:** "“You wear it a lot,” he says. “The dress on our first date, your water bottle . . .” He tips his head toward it next to the sink. “And your hockey stick was wrapped with yellow tape.”"
 

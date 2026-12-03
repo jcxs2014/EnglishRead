@@ -1,0 +1,56 @@
+{
+  "book": "taking-sides-by-rebecca-jenshak",
+  "chapter": "ch12",
+  "source": "text/ch12_chapter_11.txt",
+  "source_len_chars": 14783,
+  "facts": [
+    {
+      "fact": "惠特尼说自己折腾了几周都没贴好墙纸，斯隆一小时就把整间浴室贴完且效果很好。",
+      "anchor": "I’ve been struggling for weeks to get it right, and in an hour, she has the entire bathroom done and looking great.",
+      "start": 100,
+      "end": 215
+    },
+    {
+      "fact": "浴室墙纸是黑底的大朵白粉牡丹。",
+      "anchor": "It’s a peony, I think. Big white and pink peonies against a black background.",
+      "start": 488,
+      "end": 565
+    },
+    {
+      "fact": "母亲把房子留给了惠特尼和维克多两人，但维克多从一开始就明确表示不想与这房子有任何关系。",
+      "anchor": "Our mom left the house to both of us, but Victor made it clear immediately that he wanted nothing to do with it.",
+      "start": 2909,
+      "end": 3021
+    },
+    {
+      "fact": "惠特尼回说希望自己能去，但已和朋友有约。",
+      "anchor": "Wish I could, but I have plans with a friend.",
+      "start": 5713,
+      "end": 5758
+    },
+    {
+      "fact": "那场比赛康拉德进两球、一次助攻，在联盟后卫得分榜上排第一。",
+      "anchor": "He scored two goals and had an assist, which puts him at the top of the points for defenders across the league.",
+      "start": 6704,
+      "end": 6815
+    },
+    {
+      "fact": "惠特尼心想，对一个上周才第一次做爱的人而言，康拉德学得很快。",
+      "anchor": "For a guy who had never had sex until last week, he’s a fast learner.",
+      "start": 8191,
+      "end": 8260
+    },
+    {
+      "fact": "惠特尼并不介意自己差点来的第二次高潮，认为让康拉德射在裤子里是难忘的回忆。",
+      "anchor": "I’m not even mad about the second orgasm I almost had. Making Conrad come in his pants is a memory I will not soon forget.",
+      "start": 11395,
+      "end": 11517
+    },
+    {
+      "fact": "惠特尼提到哥哥最喜欢的颜色是银色，立刻意识到说错话，但康拉德已知道维克多是她哥哥，装也没用。",
+      "anchor": "My brother’s favorite color is silver . . .” As soon as I mention him, I know it’s a mistake, but Conrad already knows Victor is my brother so there’s no point in pretending.",
+      "start": 13853,
+      "end": 14027
+    }
+  ]
+}

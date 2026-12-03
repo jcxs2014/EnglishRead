@@ -1,0 +1,56 @@
+{
+  "book": "taking-sides-by-rebecca-jenshak",
+  "chapter": "ch10",
+  "source": "text/ch10_chapter_9.txt",
+  "source_len_chars": 7935,
+  "facts": [
+    {
+      "fact": "惠特尼在学生冲向门口时提醒当天结束前在线交作业，并宣布第五单元测验在下周三。",
+      "anchor": "forget to turn in your homework online before the end of the day,” I say as they rush to the door. “And our unit five test is next Wednesday",
+      "start": 233,
+      "end": 373
+    },
+    {
+      "fact": "兰登说笔记本电脑坏了，学校要他先赔偿损坏才肯再发一台。",
+      "anchor": "My laptop is broken, and the school won’t issue me another until I pay for the damage",
+      "start": 986,
+      "end": 1071
+    },
+    {
+      "fact": "斯隆透露兰登今年有多笔未缴费用，而且这不是他弄坏的第一台、也不是第二台笔记本。",
+      "anchor": "Landon has several unpaid fees for the year and this isn’t the first laptop he’s damaged. Or the second.",
+      "start": 2677,
+      "end": 2781
+    },
+    {
+      "fact": "斯隆拿出的旧笔记本只有插着电才能用，因为电池已经报废。",
+      "anchor": "I have a couple of old laptops that we no longer lend out because they’re damaged in some way. This one only works if it’s plugged in. The battery is toast.",
+      "start": 3369,
+      "end": 3525
+    },
+    {
+      "fact": "佩珀在两组侧向弹力带走之间休息时，问兰登是否要请索菲亚去返校舞会。",
+      "anchor": "Are you going to ask Sophia to the homecoming dance?” Pepper asks Landon while the two are resting between lateral band walks",
+      "start": 4362,
+      "end": 4487
+    },
+    {
+      "fact": "佩珀低声说可以借给兰登买舞会票的钱。",
+      "anchor": "Dude, I’ll lend you the money for tickets,” Pepper says quietly.",
+      "start": 4562,
+      "end": 4626
+    },
+    {
+      "fact": "惠特尼告诉兰登，温格罗夫女士借他一晚笔记本，机器放在格雷迪教练办公室的桌上。",
+      "anchor": "But before you go, I talked to Ms. Wingrove, and she’s going to lend you a laptop for the night. It’s sitting on the desk in Coach Grady’s office.",
+      "start": 4948,
+      "end": 5094
+    },
+    {
+      "fact": "惠特尼一眼就认出穿七号球衣的康拉德，觉得他在热身的球员中格外优雅敏捷。",
+      "anchor": "Conrad is easy to spot in his number seven jersey. He has a grace and agility that stands out among the other skaters warming up.",
+      "start": 6382,
+      "end": 6511
+    }
+  ]
+}

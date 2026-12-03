@@ -1,0 +1,56 @@
+{
+  "book": "taking-sides-by-rebecca-jenshak",
+  "chapter": "ch11",
+  "source": "text/ch11_chapter_10.txt",
+  "source_len_chars": 10655,
+  "facts": [
+    {
+      "fact": "康拉德无法相信维克多·艾文是惠特尼的哥哥，说自己完全没料到。",
+      "anchor": "I cannot believe he’s Whitney’s brother. I did not see that coming.",
+      "start": 262,
+      "end": 329
+    },
+    {
+      "fact": "康拉德高速插上，停得比门将预想的更远，把球劲射入球门右上角，门将来不及反应。",
+      "anchor": "I come to a stop farther away than he expects and fire the puck hard into the top right side of the net. It’s past him before he can react.",
+      "start": 1795,
+      "end": 1934
+    },
+    {
+      "fact": "维克多揶揄康拉德，说那是他生涯首球，还说他庆祝的样子让人一看便知。",
+      "anchor": "That was the first goal of your career, right?” He shrugs. “The way you were celebrating I figured it had to be.",
+      "start": 2522,
+      "end": 2634
+    },
+    {
+      "fact": "特拉维斯听见维克多的话后回嘴，问他妹妹怎么样。",
+      "anchor": "Travis is nearby and must overhear Victor because it’s him who chirps back. “How’s your sister, Aven?",
+      "start": 2776,
+      "end": 2877
+    },
+    {
+      "fact": "康拉德想起去年秋天自己、特拉维斯和汉娜在穆斯托特一家威士忌酒吧开业时遇见过维克多。",
+      "anchor": "Then I’m transported to last fall when me, Trav, and Hannah ran into Victor at a whiskey bar opening in Moonshot.",
+      "start": 3106,
+      "end": 3219
+    },
+    {
+      "fact": "裁判在两人打中之前介入分开，维克多和康拉德各被罚五分钟大罚。",
+      "anchor": "But before either of us lands a hit, the referees skate between us and push us apart. Victor’s given a five-minute major penalty and so am I.",
+      "start": 4472,
+      "end": 4613
+    },
+    {
+      "fact": "休斯敦是三连客的最后一场，之后休两天，再打一个主场才重新出发。",
+      "anchor": "Houston was the last of our three-game road trip. We have two days off, then another home game before we head out again.",
+      "start": 5696,
+      "end": 5816
+    },
+    {
+      "fact": "惠特尼发短信质疑康拉德偏偏在两人上床几天后跟她哥哥打架，觉得太巧。",
+      "anchor": "You just so happened to fight my brother days after we hooked up? That feels a little too coincidental.",
+      "start": 9089,
+      "end": 9192
+    }
+  ]
+}

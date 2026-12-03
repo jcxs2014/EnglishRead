@@ -18,7 +18,7 @@ modified: "2026-12-03"
 **中文理解**：Landon 说他的笔记本电脑坏了，学校要等他赔钱才给换新的；他换脚站着，又说可以用图书馆的电脑，但训练时间冲突……
 **关键词**：laptop is broken / pay for the damage / shifts his weight
 **为什么这样写**：一句求助里藏着三层难堪：设备坏了、家里赔不起、连图书馆的替代方案都因训练泡汤；「shifts his weight」写尽少年开口借东西时的窘迫。
-**读者视角提示**：注意他没有直接说「我家没钱」，而是用学校规定和训练时间绕出来——这种绕法说明他习惯自己扛，也为后面「电脑是别人弄坏的」埋下伏笔。
+**读者视角提示**：注意他没有直接说「我家没钱」，而是用学校规定和训练时间绕出来——这种绕法说明他习惯自己扛，也为后文寄养家庭的处境留了钩子（另一个孩子会弄坏他的东西）。
 
 > **原句 2:** "“Landon has several unpaid fees for the year and this isn’t the first laptop he’s damaged. Or the second.”"
 

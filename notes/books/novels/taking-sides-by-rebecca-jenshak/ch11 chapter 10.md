@@ -18,7 +18,7 @@ modified: "2026-12-03"
 **中文理解**：他还是无法相信 Victor 是 Whitney 的哥哥，完全没料到；她那么快乐、甜美，总在笑，而 Victor 永远板着脸，嘴里吐出的每个字都带毒。
 **关键词**：Whitney’s brother / happy and sweet / permanent scowl / vitriol
 **为什么这样写**：作者用一组极端对照把兄妹关系写成谜：她的笑 vs 他的皱眉，她的甜 vs 他的毒；「I did not see that coming」是男主的震惊，也是读者的震惊。
-**读者视角提示**：这段把「哥哥」从背景人物变成情敌式的存在：他越爱 Whitney，越无法理解她怎么会和 Victor 同源；这个矛盾会在后面反复撕扯他。
+**读者视角提示**：这段把「哥哥」从背景人物变成敌意的来源：他越爱 Whitney，越无法理解她怎么会和 Victor 同源；这个矛盾会在后面反复撕扯他。
 
 > **原句 2:** "Travis is nearby and must overhear Victor because it’s him who chirps back. “How’s your sister, Aven?”"
 
@@ -46,7 +46,7 @@ modified: "2026-12-03"
 **中文理解**：他在短信里道歉：「对不起，我没发消息。我没想好该说什么——这你应该不意外。」
 **关键词**：sorry I didn’t text / no surprise / wasn’t sure what to say
 **为什么这样写**：他把沉默的原因说成「不知道说什么」，既是实话，也是他能给出的最诚实的解释；「no surprise to you」带着自嘲，承认自己的笨拙早已被她看透。
-**读者视角提示**：这是全书第一次由他主动承认错误，而不是等她来问；短信让他避开了面对面的压力，也让他终于能把话说完整。
+**读者视角提示**：这次是他主动承认错误，而不是等她来问；短信让他避开了面对面的压力，也让他终于能把话说完整。
 
 > **原句 6:** "I never met a hockey player who liked to lose. And forgetting everything else, you were impressive out there."
 
