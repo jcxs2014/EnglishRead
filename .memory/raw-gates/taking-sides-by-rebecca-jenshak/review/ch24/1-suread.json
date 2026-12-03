@@ -1,0 +1,56 @@
+{
+  "book": "taking-sides-by-rebecca-jenshak",
+  "chapter": "ch24",
+  "source": "text/ch24_chapter_23.txt",
+  "source_len_chars": 13760,
+  "facts": [
+    {
+      "fact": "格拉迪说孩子们一进停车场就听不见她喊话了，但这座球馆大概是唯一他们不会想溜走的地方。",
+      "anchor": "“They stopped hearing you the second we pulled into the parking lot,” Grady says with a fond smile as he watches the boys ahead of us.",
+      "start": 139,
+      "end": 273
+    },
+    {
+      "fact": "他们本以为只会有便宜票、也许一顶免费帽子，康拉德却给了带无限食物的包厢和赛前见面会。",
+      "anchor": "Grady and I accepted his offer, expecting cheap tickets, maybe a free hat, then Conrad delivered a box with unlimited food and a meet and greet before the game.",
+      "start": 5654,
+      "end": 5814
+    },
+    {
+      "fact": "康拉德把球衣从她手里拿过去，仔细地套过她头顶替她穿上。",
+      "anchor": "He takes the jersey in my hand and carefully drapes it over my head.",
+      "start": 5889,
+      "end": 5957
+    },
+    {
+      "fact": "穆恩肖特的教练笑着带过玩笑，从口袋里掏出一张纸，请一名小球员替他念出来。",
+      "anchor": "Their coach laughs it off, then pulls a piece of paper from his pocket. “Can I get one of you young men to read this for me?”",
+      "start": 6915,
+      "end": 7040
+    },
+    {
+      "fact": "这场是穆恩肖特对芝加哥，两队实力相当，主队进入第二节时领先一球。",
+      "anchor": "Moonshot is playing Chicago. The teams are pretty evenly matched, but the home team is up by one going into the second period.",
+      "start": 7988,
+      "end": 8114
+    },
+    {
+      "fact": "康拉德把球带到右侧射门，球越过守门员左肩入网。",
+      "anchor": "Conrad takes the puck to the right side and fires a shot over the goalie’s left shoulder.",
+      "start": 9655,
+      "end": 9744
+    },
+    {
+      "fact": "进球后庆祝时，康拉德抬手指向球馆看台顶端——指向他们所在的包厢。",
+      "anchor": "He lifts a hand and points toward the top of the arena—toward us.",
+      "start": 10038,
+      "end": 10103
+    },
+    {
+      "fact": "康拉德当众说，只要教练答应做他女朋友，他就去弄季后赛门票。",
+      "anchor": "“Sure.” His blue eyes twinkle with trouble. “If your coach agrees to be my girlfriend, I’ll see if I can get you playoff tickets.”",
+      "start": 12658,
+      "end": 12788
+    }
+  ]
+}

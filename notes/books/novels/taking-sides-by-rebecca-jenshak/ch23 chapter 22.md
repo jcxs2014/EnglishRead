@@ -29,7 +29,7 @@ modified: "2026-12-03"
 
 > **原句 3:** "“Because I’m average, which goes against all the Aven family mottos. My dad was a great hockey player, then built a multi-million-dollar real estate company from scratch. Victor followed in his footsteps with hockey and I’m . . .”"
 
-**中文理解**：她说因为自己「平庸」，而这违背了 Aven 家所有的家训。父亲是出色的冰球手，后来白手起家建起千万美元级的房地产公司；Victor 跟着他的脚步打冰球，而她自己……
+**中文理解**：她说因为自己「平庸」，而这违背了 Aven 家所有的家训。父亲是出色的冰球手，后来白手起家建起数百万美元级的房地产公司；Victor 跟着他的脚步打冰球，而她自己……
 **关键词**：average / Aven family mottos / from scratch / followed in his footsteps / I’m . . .
 **为什么这样写**：她把家人排成一条直线：父亲、哥哥、然后是自己；最后用省略号停住，判词已经下完，主语却说不下去。
 **读者视角提示**：她先用「average」定性，再补父亲和哥哥的履历——顺序说明这不是谦虚，而是她照着家规给自己定的位置；那个没说完的「I’m . . .」是她第一次在别人面前卡住。
@@ -53,7 +53,7 @@ modified: "2026-12-03"
 **中文理解**：她问：「因为不想撞见高中那帮混蛋？」她问话的方式并不表示她因此看轻他，可他还是忍不住觉得自己又成了那个躲着霸凌者的孩子。
 **关键词**：run into the jerks / doesn’t suggest / thinks less of me / that kid hiding from the bullies
 **为什么这样写**：叙述者先替她保证「没有看轻」，紧接着承认自己仍被旧身份抓住；外面没有人审判他，里面的羞耻却还在，这种落差比直接被嘲笑更难受。
-**读者视角提示**：「jerks」是她用的词，不是他的；她替他把那帮人骂了，等于站到他这一边。而「hiding」是他在本章里唯一一次这样贬低自己。
+**读者视角提示**：「jerks」是她用的词，不是他的；她替他把那帮人骂了，等于站到他这一边。而「hiding」是他在本章里少见的自我贬低。
 
 > **原句 7:** "She turns the questions back on me, but I barely get through my elementary years when her eyes close and her breathing evens out. I reach over and turn off the bedside light and pull the covers over us."
 

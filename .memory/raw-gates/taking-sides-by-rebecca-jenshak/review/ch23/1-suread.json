@@ -1,0 +1,56 @@
+{
+  "book": "taking-sides-by-rebecca-jenshak",
+  "chapter": "ch23",
+  "source": "text/ch23_chapter_22.txt",
+  "source_len_chars": 11206,
+  "facts": [
+    {
+      "fact": "惠特尼裹着床单俯身闻床头柜花瓶里的花——确切说是向日葵。",
+      "anchor": "Whitney pulls the sheet up around her as she leans over to the nightstand and smells the vase of flowers—sunflowers to be precise.",
+      "start": 32,
+      "end": 162
+    },
+    {
+      "fact": "惠特尼弄丢了一只钻石耳钉的后托，找了十分钟也没找到，还调侃这是“A-plus sex”。",
+      "anchor": "“It’s fine. I can get another. I’m impressed though. I’ve never lost one before. You fucked me right out of my screw-back earrings. That’s some A-plus sex.”",
+      "start": 1546,
+      "end": 1702
+    },
+    {
+      "fact": "惠特尼说父母在她一岁时离婚，母亲不久就离开，父亲拿到完全监护权，他们跟着父亲生活。",
+      "anchor": "“My parents divorced when I was a year old and my mom left shortly after. My dad had full custody, and we lived with him.",
+      "start": 2767,
+      "end": 2888
+    },
+    {
+      "fact": "她说自己“普通”，父亲曾是出色的冰球手、白手起家建起数百万美元的房地产公司，维克多继承了冰球这条路。",
+      "anchor": "“Because I’m average, which goes against all the Aven family mottos. My dad was a great hockey player, then built a multi-million-dollar real estate company from scratch.",
+      "start": 3846,
+      "end": 4016
+    },
+    {
+      "fact": "康拉德说自己上学时最可能被塞进储物柜，还被人把头按进更衣室的马桶。",
+      "anchor": "I was the one most likely to be shoved in a locker. I had my head put in a locker room toilet.",
+      "start": 6430,
+      "end": 6524
+    },
+    {
+      "fact": "康拉德的旧教练要退休，下个月为他办颁奖礼，想请康拉德上台致辞。",
+      "anchor": "“Eh . . .” I lean back. “My old coach is retiring and they’re having an awards ceremony for him next month. They want me to give the speech for him.”",
+      "start": 7578,
+      "end": 7727
+    },
+    {
+      "fact": "母亲死于癌症；惠特尼约三个月前在她生日时通过电话，她一个字都没提自己病了。",
+      "anchor": "“I didn’t even know she was sick. I talked to her maybe three months earlier on her birthday and she never said anything.”",
+      "start": 10186,
+      "end": 10308
+    },
+    {
+      "fact": "结尾康拉德认定惠特尼绝不“普通”，说自己从没遇过更了不起的人。",
+      "anchor": "Whitney might believe she’s average, but I’ve never met someone more extraordinary.",
+      "start": 10916,
+      "end": 10999
+    }
+  ]
+}

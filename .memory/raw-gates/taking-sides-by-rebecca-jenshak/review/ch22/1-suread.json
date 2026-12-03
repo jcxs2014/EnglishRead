@@ -1,0 +1,56 @@
+{
+  "book": "taking-sides-by-rebecca-jenshak",
+  "chapter": "ch22",
+  "source": "text/ch22_chapter_21.txt",
+  "source_len_chars": 22320,
+  "facts": [
+    {
+      "fact": "周五早上惠特尼和贝拉短跑后回到维克多家，在厨房撞见一个陌生的金发女人。",
+      "anchor": "On Friday morning, I get back to Victor’s house after a short run with Bella.",
+      "start": 32,
+      "end": 109
+    },
+    {
+      "fact": "亚历克西斯自称是维克多的新助理，虽说不算新了——到现在快两个月。",
+      "anchor": "I’m Victor’s awkward new assistant. Well, not new; I suppose it’s been almost two months now.",
+      "start": 1371,
+      "end": 1464
+    },
+    {
+      "fact": "维克多拿起她的笔记本电脑，盯着屏幕质问她为什么在看康拉德·谢泼德的数据。",
+      "anchor": "He picks up my laptop and sneers at the screen. “Why are you looking at Conrad Shepard’s stats?”",
+      "start": 4649,
+      "end": 4745
+    },
+    {
+      "fact": "维克多说康拉德是个十足的伪君子，摆出“aw shucks”的做派让所有人上当。",
+      "anchor": "“He’s a total phony. He walks around with this ‘aw shucks’ routine and everyone falls for it. It’s annoying.”",
+      "start": 5754,
+      "end": 5863
+    },
+    {
+      "fact": "她发给康拉德问周四的短信到第三节都没回音；休斯顿以两球之差落败，维克多阴沉着脸滑下场。",
+      "anchor": "My text goes unanswered through the third period. Houston loses by two and Victor skates off the ice with a frustrated grimace.",
+      "start": 9818,
+      "end": 9945
+    },
+    {
+      "fact": "晚餐时父亲说新女友叫布伦达，临时有事来不了，让她下次再见。",
+      "anchor": "“Her name is Brenda,” he says finally. “And something came up. You’ll meet her next time.”",
+      "start": 15057,
+      "end": 15147
+    },
+    {
+      "fact": "母亲把房子留给了惠特尼和维克多，父亲当时唯一（也是仅有）的建议就是卖掉它。",
+      "anchor": "When we first found out that she’d left the house to me and Victor, that was Dad’s first, and only, suggestion: Sell the house.",
+      "start": 17310,
+      "end": 17437
+    },
+    {
+      "fact": "康拉德从外地飞到休斯顿，在酒店外问她是否有空喝一杯。",
+      "anchor": "“You flew all the way here just to have a drink with me?”",
+      "start": 21625,
+      "end": 21682
+    }
+  ]
+}
