@@ -1,0 +1,43 @@
+{
+ "book": "taking-sides-by-rebecca-jenshak",
+ "chapter": "ch34",
+ "text": "notes/books/novels/taking-sides-by-rebecca-jenshak/text/ch34_chapter_33.txt",
+ "facts": [
+  {
+   "fact": "Conrad 向朋友承认，他在争吵中说 Victor 是所有人的笑话，连他父亲都觉得他可怜。",
+   "anchor": "I said everyone hates him and thinks he’s a joke and that even his dad, who I know is a sore spot for him, thinks he’s pathetic.",
+   "start": 1645,
+   "end": 1773
+  },
+  {
+   "fact": "Hannah 说，如果有人对她妹妹说那些话，她也会有很强烈的反应。",
+   "anchor": "If someone said those things to my sister, I would have a very strong reaction.",
+   "start": 4128,
+   "end": 4207
+  },
+  {
+   "fact": "Conrad 终于理解 Whitney 和 Victor：母亲离开、父亲刻薄，兄妹只有彼此。",
+   "anchor": "Their mom left and their dad is a prick. All they’ve had is each other.",
+   "start": 6162,
+   "end": 6233
+  },
+  {
+   "fact": "Conrad 说不想在关系糟糕时拿戒指求婚，要等她像他一样确定。",
+   "anchor": "I want to ask her when she’s as sure about me as I am about her.",
+   "start": 7409,
+   "end": 7473
+  },
+  {
+   "fact": "Conrad 站在门口对 Victor 说，他爱 Whitney。",
+   "anchor": "I am in love with your sister.",
+   "start": 9761,
+   "end": 9791
+  },
+  {
+   "fact": "Victor 低声说，换作他会先揍 Conrad 再摔门。",
+   "anchor": "I would have punched you first, then slammed the door in your face.",
+   "start": 10645,
+   "end": 10712
+  }
+ ]
+}
