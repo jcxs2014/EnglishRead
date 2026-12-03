@@ -1,0 +1,56 @@
+{
+  "book": "taking-sides-by-rebecca-jenshak",
+  "chapter": "ch03",
+  "source": "text/ch03_chapter_2.txt",
+  "source_len_chars": 19854,
+  "facts": [
+    {
+      "fact": "训练营第一天只热身和做轻量训练十五分钟，一些孩子已经看起来要晕倒。",
+      "anchor": "It’s only been fifteen minutes of warm-up and light drills, and some of them already look like they’ll pass out",
+      "start": 347,
+      "end": 458
+    },
+    {
+      "fact": "Grady 去年满四十岁，Whitney 拿他的年纪开玩笑，他假装恼火。",
+      "anchor": "He turned forty last year, so my teasing hits exactly the way I expected.",
+      "start": 1781,
+      "end": 1854
+    },
+    {
+      "fact": "Grady 朝 Whitney 的方向点头介绍她时，Whitney 才把目光从 Conrad 身上移开。",
+      "anchor": "I pull my gaze away long enough to see Grady smile as he tips his head in my direction.",
+      "start": 6691,
+      "end": 6778
+    },
+    {
+      "fact": "Grady 说来宾这一整周都会来帮忙带训练营。",
+      "anchor": "“Sorry. I didn’t get a chance to fill you in,” Grady says. “They’re going to help out all week.”",
+      "start": 8724,
+      "end": 8820
+    },
+    {
+      "fact": "Whitney 在德州长大，是 Houston 球迷，说话时带出南方口音。",
+      "anchor": "“I grew up in Texas,” I say, hitting them with a bit of my Southern drawl",
+      "start": 7911,
+      "end": 7984
+    },
+    {
+      "fact": "Conrad Shepard 自报姓名；Whitney 听过这名字，多半是从她哥哥那里听来的。",
+      "anchor": "Conrad Shepard. It’s a name I’ve heard, undoubtedly from my brother.",
+      "start": 8356,
+      "end": 8424
+    },
+    {
+      "fact": "Whitney 从不跟冰球运动员约会；她哥哥是联盟罚时最多的强硬派球员。",
+      "anchor": "my brother has made a name for himself as an enforcer-style player with the most penalty minutes in the league",
+      "start": 11122,
+      "end": 11232
+    },
+    {
+      "fact": "训练结束时，Conrad 宁愿跟孩子们去做折返冲刺，也不愿继续和 Whitney 说话。",
+      "anchor": "He would rather run shuttle sprints than talk to me. That is a new low.",
+      "start": 19782,
+      "end": 19853
+    }
+  ]
+}

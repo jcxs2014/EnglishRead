@@ -1,0 +1,56 @@
+{
+  "book": "taking-sides-by-rebecca-jenshak",
+  "chapter": "ch02",
+  "source": "text/ch02_chapter_1.txt",
+  "source_len_chars": 10942,
+  "facts": [
+    {
+      "fact": "Christina 已对 Conrad 失去兴趣；她努力找话题聊了十五分钟，Conrad 只回了几句。",
+      "anchor": "she’s been trying to engage me in conversation for fifteen minutes, and I haven’t managed much more than a few words in response.",
+      "start": 332,
+      "end": 461
+    },
+    {
+      "fact": "七年级时 Conrad 当众邀请 Kara Barton 参加舞会，Kara 当面骂他“恶心，滚开，火山脸”。",
+      "anchor": "Kara looks me straight in the eyes and snarls, “Gross. Get lost, volcano face.”",
+      "start": 2429,
+      "end": 2508
+    },
+    {
+      "fact": "Christina 是朋友的朋友，是 Hannah 安排的又一次相亲，又一次失败。",
+      "anchor": "Christina is a friend of a friend. Another setup. Another failure.",
+      "start": 3142,
+      "end": 3208
+    },
+    {
+      "fact": "Travis 与 Hannah 已结婚，Ruby 与 Nick 也结婚了，D-Low 已和 Erin 交往几周。",
+      "anchor": "Travis and Hannah got married, then Ruby and Nick, and D-Low’s been dating Erin for a few weeks",
+      "start": 8340,
+      "end": 8435
+    },
+    {
+      "fact": "Conrad 的球队一路打进分区决赛，在第七场输给 Houston。",
+      "anchor": "We made it all the way to the conference finals before losing to Houston in game seven.",
+      "start": 7619,
+      "end": 7706
+    },
+    {
+      "fact": "Houston 在斯坦利杯决赛中一场未赢被横扫，近二十年没有人被横扫。",
+      "anchor": "They didn’t win a single game. No one has been swept in almost two decades.",
+      "start": 7867,
+      "end": 7942
+    },
+    {
+      "fact": "Penn 提醒 Conrad，下周在 Moonshot High 有高中冰球训练营。",
+      "anchor": "We have that high school hockey camp at Moonshot High",
+      "start": 10253,
+      "end": 10306
+    },
+    {
+      "fact": "Conrad 搓了搓下巴上 Victor 留下的、如今快消退的淤青，想着下赛季再碰他。",
+      "anchor": "I rub my chin where the bruise is only now mostly faded.",
+      "start": 7960,
+      "end": 8016
+    }
+  ]
+}

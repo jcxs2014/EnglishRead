@@ -1,0 +1,56 @@
+{
+  "book": "taking-sides-by-rebecca-jenshak",
+  "chapter": "ch01",
+  "source": "text/ch01_prologue.txt",
+  "source_len_chars": 5275,
+  "facts": [
+    {
+      "fact": "Victor Aven 滑过 Conrad Shepard 身边时嘲笑他的脸，说“抱歉你的脸，漂亮男孩”，神情得意傲慢。",
+      "anchor": "“Sorry about your face, pretty boy.” Victor smiles, smug and arrogant, as he skates by me.",
+      "start": 25,
+      "end": 115
+    },
+    {
+      "fact": "Victor 在第一节用高杆打中 Conrad 的脸，只被判四分钟双小罚；Conrad 认为那该是重大罚加驱逐出场。",
+      "anchor": "The four-minute double minor penalty he got for high-sticking me in the face during the first period should have been a major penalty and a game misconduct.",
+      "start": 234,
+      "end": 390
+    },
+    {
+      "fact": "比赛还剩不到三分钟，Conrad 一方落后两球，要翻盘需要奇迹。",
+      "anchor": "With less than three minutes to play, it isn’t impossible to come back, but we’re going to need a miracle.",
+      "start": 705,
+      "end": 811
+    },
+    {
+      "fact": "这是第七场决胜战：赢家进入总决赛，输家直接回家。",
+      "anchor": "This is it. Game seven. Winner goes on to the final round and the loser just goes home.",
+      "start": 1740,
+      "end": 1827
+    },
+    {
+      "fact": "Conrad 起杆射门时，Victor 在最后一秒用球杆尾端击中他的下巴，让他疼痛失衡。",
+      "anchor": "at the last second, Victor clips me on the chin with the butt end of his stick",
+      "start": 3579,
+      "end": 3657
+    },
+    {
+      "fact": "短暂回放后，裁判终于判给 Victor 他应得的重大罚，Victor 冷笑着滑向罚球席。",
+      "anchor": "After a short replay, the refs finally give Victor the major penalty he deserves.",
+      "start": 4186,
+      "end": 4267
+    },
+    {
+      "fact": "教练不让 Conrad 立刻回场，叫他先喘口气，因为需要他保持体力。",
+      "anchor": "“Take a breather,” he says instead. “I need you fresh.”",
+      "start": 4507,
+      "end": 4562
+    },
+    {
+      "fact": "下一回合 Houston 得分；比赛剩不到一分钟，Conrad 一方三球落后，已无法翻盘。",
+      "anchor": "With less than a minute left, there’s no way we’re coming back from a three-goal deficit.",
+      "start": 5039,
+      "end": 5128
+    }
+  ]
+}
