@@ -1,0 +1,55 @@
+{
+ "book": "a-strange-and-terrible-wonder-by-nichole-louise",
+ "chapter": "ch42",
+ "text": "notes/books/novels/a-strange-and-terrible-wonder-by-nichole-louise/text/ch42_chapter_forty_one.txt",
+ "facts": [
+  {
+   "fact": "Manteo、Wanchese、Thomas 回到烧毁的定居点；Thomas 想灌水，Wanchese 指着水槽底蠕动的幼虫说水不能喝，喝了会在那东西再来之前先病死。",
+   "anchor": "larvae wriggling at the bottom",
+   "start": 775,
+   "end": 805
+  },
+  {
+   "fact": "Manteo 在议事厅中柱上刻下「CROATOAN」，但故意不刻十字（议会约定的「被迫撤离」记号）——他不想让任何人知道殖民地覆灭的实情。",
+   "anchor": "no one must know the circumstances",
+   "start": 1841,
+   "end": 1875
+  },
+  {
+   "fact": "Wanchese 担心把危险引到 Croatoan；Manteo 用母语说他发过誓：不见那东西被毁，他绝不离开这座岛。",
+   "anchor": "I swear I will not leave this island",
+   "start": 2567,
+   "end": 2603
+  },
+  {
+   "fact": "他们在 White 埋下的箱子（刻着 JW）里找到干净的衬衣、羊毛袜和一把镶着类似 wassador 金属花纹的英国手枪；Wanchese 说「拿走」。",
+   "anchor": "an English pistol",
+   "start": 6677,
+   "end": 6694
+  },
+  {
+   "fact": "回到堡里，Jane 冲出来抓住 Manteo 的肩膀：Talbot 把 Eleanor 带走了，书和东西也都不见了；Hector 被药倒，妇孺都安全在营房。",
+   "anchor": "He’s taken them! Talbot!",
+   "start": 8047,
+   "end": 8071
+  },
+  {
+   "fact": "Manteo 决定让 Jane、Thomas、Wenefrid、Margaret 带孩子乘独木舟去 Croatoan，自己与 Wanchese 留下追踪 Eleanor；他向 Jane 保证一定会找到她。",
+   "anchor": "I will find her",
+   "start": 9476,
+   "end": 9491
+  },
+  {
+   "fact": "Manteo 教他们沿东侧沙洲南下一天，遇 Paquiwoc 或 Wokokon 都是亲族，若遇其他村子就报母亲的名字 Meeaquous。",
+   "anchor": "Remember the name Meeaquous",
+   "start": 12232,
+   "end": 12259
+  },
+  {
+   "fact": "城门开出一条缝，Hector 挤出去冲进夜色；两批人各自带着最后的表情分道，走进未知。",
+   "anchor": "races into the approaching night",
+   "start": 14390,
+   "end": 14422
+  }
+ ]
+}
