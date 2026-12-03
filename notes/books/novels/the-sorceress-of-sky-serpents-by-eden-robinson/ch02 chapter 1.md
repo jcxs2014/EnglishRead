@@ -126,13 +126,13 @@ modified: "2026-12-03"
 
 > **原句 12:** "My heart is sick. One must do what one can to find one’s place in this world. I wish so much my place included her."
 
-**中文理解**：她的心病了；人总得想办法在世界里找到自己的位置；她多希望自己的位置里有「她」；世界不会问我们愿不愿意，它自己会变。
+**中文理解**：她的心病了；人总得想办法在世界里找到自己的位置；她多希望自己的位置里有「她」。
 
-**关键词**：My heart is sick / my place / the world changes
+**关键词**：My heart is sick / my place / included her
 
-**为什么这样写**：全章收在四句短句上，前三句向内，最后一句向外；「her」始终没有名字，读者只知道 Yuala 惦记一个人，这份留白把她的秘密留到下一章。
+**为什么这样写**：全章收在三句短句上，前两句向内，最后一句落在「her」；「her」始终没有名字，读者只知道 Yuala 惦记一个人，这份留白把她的秘密留到下一章。
 
-**读者视角提示**：「the world changes whether we want it to or not」既是认命，也是预告——她已经在准备离开，只是还没说出口。
+**读者视角提示**：「my place included her」既是认命，也是预告——她已经在准备离开，只是还没说出口。
 
 ## 本章词汇
 

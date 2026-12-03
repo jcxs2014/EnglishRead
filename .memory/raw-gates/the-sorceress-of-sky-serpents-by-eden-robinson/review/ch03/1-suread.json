@@ -1,0 +1,55 @@
+{
+ "book": "the-sorceress-of-sky-serpents-by-eden-robinson",
+ "chapter": "ch03",
+ "text": "notes/books/novels/the-sorceress-of-sky-serpents-by-eden-robinson/text/ch03_chapter_2.txt",
+ "facts": [
+  {
+   "fact": "Yuala 的父亲巡逻时被 raiders 掳走并慢慢折磨致死，因为 raiders 要著名先知 Hinaala 姑母投降；母亲目睹并感受到丈夫被杀。",
+   "anchor": "wanted my aunt Hinaala, the famous seer, to surrender",
+   "start": 392,
+   "end": 445
+  },
+  {
+   "fact": "母亲与 Idia（Yuala 父亲的兄弟）在一年服丧期后成婚，依习俗由叔父照料亡兄的家人。",
+   "anchor": "after the one-year mourning period",
+   "start": 1673,
+   "end": 1707
+  },
+  {
+   "fact": "Yuala 半夜从病房溜出，撬开 sorcerers’ cave 锈蚀铁门的横杆，钻进隧道去见森林朋友。",
+   "anchor": "I remove the bar and slip into the tunnel",
+   "start": 9351,
+   "end": 9392
+  },
+  {
+   "fact": "Lift 是森林民族酋长的女儿；她母亲支持一名年轻挑战者，便命追随者咬伤 Lift。",
+   "anchor": "Her mother set them upon Lift",
+   "start": 17376,
+   "end": 17405
+  },
+  {
+   "fact": "Lift 用手语告诉 Yuala：父亲孤立无援，挑战者要在月圆时杀死她父亲。",
+   "anchor": "<father alone> Lift signs.",
+   "start": 17503,
+   "end": 17529
+  },
+  {
+   "fact": "Yuala 与 Lift 心灵相通、分担彼此的孤独与痛苦后，听见死去祖母的声音说“他们会需要你”。",
+   "anchor": "They will need you.",
+   "start": 19420,
+   "end": 19439
+  },
+  {
+   "fact": "在山上观看伐木时，Yuala 发现树冠间扑下的天鳗群，大喊警告伐木队。",
+   "anchor": "Sky eels from the north!",
+   "start": 25543,
+   "end": 25567
+  },
+  {
+   "fact": "天鳗群袭击伐木队：Yuala 用匕首扑救被叼走的 Smoyga，Kelem 的脚被滚动的 yellow cedar 压住，母亲 Liliqwa 最后以火驱杀天鳗。",
+   "anchor": "Mother directs her fire with her hands",
+   "start": 29944,
+   "end": 29982
+  }
+ ]
+}

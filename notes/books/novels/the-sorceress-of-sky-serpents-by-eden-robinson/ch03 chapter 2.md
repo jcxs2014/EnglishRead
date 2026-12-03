@@ -102,7 +102,7 @@ modified: "2026-12-03"
 
 **为什么这样写**：用「as if we were each other」写共享的深度，再补一句「amplify each other’s pain」把浪漫的相通拉回代价：连接不是安慰，是让痛更响；这段让「听不见」的缺憾第一次被填上。
 
-**读者视角提示**：这是 Yuala 全书第一次真正的心灵相通，对象却不是族人；记住「amplify」这个词，它说明这份友谊既治愈也消耗。
+**读者视角提示**：这是 Yuala 多年来第一次真正的心灵相通，对象却不是族人；记住「amplify」这个词，它说明这份友谊既治愈也消耗。
 
 > **原句 10:** "Yuala, she says. A bony finger caresses my cheek. They will need you."
 

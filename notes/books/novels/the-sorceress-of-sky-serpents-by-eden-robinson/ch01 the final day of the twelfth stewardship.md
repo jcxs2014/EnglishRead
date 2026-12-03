@@ -26,11 +26,11 @@ modified: "2026-12-03"
 
 > **原句 2:** "“Don’t come back until you learn respect, you malingering wastrel! Curse the day you were born, Tky. Curse it!”"
 
-**中文理解**：父亲在门口咒骂：在学会尊重之前不许回来，还诅咒他出生的那一天，连说两遍「诅咒它」。
+**中文理解**：父亲在门口咒骂：在学会尊重之前不许回来，先诅咒他出生的那一天，又补一句「诅咒它」。
 
 **关键词**：learn respect / malingering wastrel / Curse the day
 
-**为什么这样写**：父亲的话里没有一句解释，只有「不许回来」与两遍诅咒；「malingering wastrel」把儿子定性成装病偷懒的废物，重复的「Curse it」让怒气停在门口回响，读者由此知道这次驱逐不是一时口角。
+**为什么这样写**：父亲的话里没有一句解释，只有「不许回来」与两句诅咒；「malingering wastrel」把儿子定性成装病偷懒的废物，重复的「Curse it」让怒气停在门口回响，读者由此知道这次驱逐不是一时口角。
 
 **读者视角提示**：这句咒骂只交代父亲的判决，没交代儿子的委屈，原因要等下一段才补。先记下「学会尊重」这个条件——它会在后面 Tky 替人奔走时反复被读者想起。
 
@@ -112,7 +112,7 @@ modified: "2026-12-03"
 
 **为什么这样写**：两句短句之间没有铺垫，怀孕被当成一句防御性的声明说出来；她先否认「病」，再给出真相，顺序本身就在提防别人把她当成累赘。
 
-**读者视角提示**：Tky 只回了一个「Oh.」。这个反应既是尴尬，也是他第一次意识到这趟偷渡的风险比价钱更高：他送的不只是一个人。
+**读者视角提示**：Tky 只回了一个「Oh.」。这个反应既是尴尬，也是他这时才意识到这趟偷渡的风险比价钱更高：他送的不只是一个人。
 
 > **原句 11:** "“Get in, Tky. They’re burning the Great Hall and it has just fallen,” he said, breathlessly. “The sky serpents set it ablaze. They’re burning people.”"
 
