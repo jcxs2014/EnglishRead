@@ -1,0 +1,49 @@
+{
+ "book": "a-strange-and-terrible-wonder-by-nichole-louise",
+ "chapter": "ch10",
+ "text": "notes/books/novels/a-strange-and-terrible-wonder-by-nichole-louise/text/ch10_chapter_nine.txt",
+ "facts": [
+  {
+   "fact": "Manteo 随 Fernandes 的取水队进森林，同行有助手 George Howe 和志愿殖民者 Ellis 父子（父亲 Thomas、少年 Robert），各扛一副水桶。",
+   "anchor": "Thomas and Robert Ellis",
+   "start": 599,
+   "end": 622
+  },
+  {
+   "fact": "Manteo 打听 Talbot，Fernandes 嘲笑他是 White 的「宠物」；Manteo 踩住他的脚趾逼他继续说话。",
+   "anchor": "we all know ye are his pet",
+   "start": 3708,
+   "end": 3734
+  },
+  {
+   "fact": "Fernandes 暗示上次远征有两条船，他没乘的那条装着对西班牙人的秘密武器，由女王的特使看管。",
+   "anchor": "a new weapon against the Spanish",
+   "start": 4676,
+   "end": 4708
+  },
+  {
+   "fact": "瀑布边，Fernandes 突然把小手枪顶到 Manteo 下巴，说那件武器已经「不在了」，并承认是 Walsingham 与 Dee 命令他把 Talbot 带上船。",
+   "anchor": "A pistol is beneath his chin",
+   "start": 5851,
+   "end": 5879
+  },
+  {
+   "fact": "Manteo 揭出 Fernandes 的底：英国人把他从监狱放出、赦免他的海盗行为，条件是为他们做事。",
+   "anchor": "freed ye from prison and pardoned your acts of piracy",
+   "start": 6849,
+   "end": 6902
+  },
+  {
+   "fact": "Manteo 说他在乎，是因为英西开战会波及他的族人与 Ossomocomuck 各部；他们不想让战火烧到家门口。",
+   "anchor": "We do not want a war between the English and Spanish",
+   "start": 8491,
+   "end": 8543
+  },
+  {
+   "fact": "夜里回到海滩，Eleanor 坐在篝火对面，眼睛红肿、面无表情，Jane 像母亲一样照料她；Manteo 想道歉，最终只低头致意。",
+   "anchor": "Her face is void of emotion, save for the reddened eyes",
+   "start": 10044,
+   "end": 10099
+  }
+ ]
+}
