@@ -18,7 +18,7 @@ modified: "2026-12-03"
 **中文理解**：她告诉 Victor，她不会回去当助理；她喜欢教书和执教。她也喜欢 Moonshot，但她知道哥哥永远不会理解这一点。
 **关键词**：Not as your assistant / teaching and coaching / never understand
 **为什么这样写**：前一句是对哥哥的拒绝，后一句是对自己的确认；「never understand」没有怨恨，只有清醒——她已经接受两人对「好生活」的定义不同。
-**读者视角提示**：这是她第一次在对话里把「喜欢」说成理由，而不是用合同或责任当挡箭牌；「Moonshot」也包括 Conrad，只是她没说出口。
+**读者视角提示**：这是她在对话里把「喜欢」说成理由，而不是用合同或责任当挡箭牌；「Moonshot」也包括 Conrad，只是她没说出口。
 
 > **原句 2:** "Our styles of coaching are different, but we both want what’s best for the boys and the team. I don’t think the issue is as simple as the boys needing to work harder at practice. They have to put in the work, of course, but they also need inspiration."
 
@@ -39,7 +39,7 @@ modified: "2026-12-03"
 **中文理解**：她笑着反问：「你有什么打算，Charming？」
 **关键词**：What’d you have in mind / Charming
 **为什么这样写**：她没有直接答应，而是把问题抛回去，用昵称「Charming」把主动权变成调情；一个词就说明她已经原谅了那场糟糕的约会。
-**读者视角提示**：这是她第一次给他起昵称；称呼的变化比任何告白都更能说明关系的转向——从「那个冰球运动员」到「Charming」。
+**读者视角提示**：这是她第一次直接用「Charming」称呼他（上一章只说他像 Prince Charming）；称呼的变化比任何告白都更能说明关系的转向——从「那个冰球运动员」到「Charming」。
 
 ## 本章词汇
 ### ⭐⭐⭐ 高级

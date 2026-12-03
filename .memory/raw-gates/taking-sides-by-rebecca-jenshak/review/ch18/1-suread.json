@@ -1,0 +1,56 @@
+{
+  "book": "taking-sides-by-rebecca-jenshak",
+  "chapter": "ch18",
+  "source": "text/ch18_chapter_17.txt",
+  "source_len_chars": 12671,
+  "facts": [
+    {
+      "fact": "斯坦顿再进一球，D-Low 说太残酷了；摩尔肖特高中的家长和学生看着球队又落后一球。",
+      "anchor": "“Oof. That’s brutal,” D-Low says as Stanton scores another goal. There’s a collective groan from the crowd as parents and students at Moonshot High School watch their team fall behind by another goal.",
+      "start": 31,
+      "end": 231
+    },
+    {
+      "fact": "JV 比赛终场 6–0 落败，全场掌声稀落。",
+      "anchor": "The final buzzer sounds, and there’s lackluster applause from all around the arena as the JV game comes to an end 6–0.",
+      "start": 1618,
+      "end": 1736
+    },
+    {
+      "fact": "康拉德想不出安慰的话，正打算发“sorry”，惠特妮先发来短信。",
+      "anchor": "I’m about to type out “sorry” and hope that’s enough when she sends me a text.",
+      "start": 2392,
+      "end": 2470
+    },
+    {
+      "fact": "妈妈说卡森教练提到学校要在他离开前办仪式，表彰他和一些他带过的球员。",
+      "anchor": "he mentioned that the high school is having a ceremony before he goes, honoring him and some of the players he coached.",
+      "start": 3898,
+      "end": 4017
+    },
+    {
+      "fact": "康拉德说他不能赛季中途丢下一切去参加什么颁奖宴。",
+      "anchor": "“Mom, I can’t drop everything in the middle of the season for some award banquet.”",
+      "start": 4248,
+      "end": 4330
+    },
+    {
+      "fact": "惠特妮说抱歉没给他们更多欢呼的理由，但校队赢了。",
+      "anchor": "Thanks for coming. Sorry we didn’t give you more reasons to cheer. Varsity pulled off a win though.",
+      "start": 5867,
+      "end": 5966
+    },
+    {
+      "fact": "D-Low 问兰登是不是 11 号，并向他伸出手。",
+      "anchor": "“Number eleven?” D-Low asks, holding out a hand to the kid.",
+      "start": 8534,
+      "end": 8593
+    },
+    {
+      "fact": "康拉德提议比谁先打进三个球。",
+      "anchor": "“Should we see who can get three pucks in the net first?” I ask.",
+      "start": 9651,
+      "end": 9715
+    }
+  ]
+}

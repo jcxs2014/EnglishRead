@@ -1,0 +1,56 @@
+{
+  "book": "taking-sides-by-rebecca-jenshak",
+  "chapter": "ch16",
+  "source": "text/ch16_chapter_15.txt",
+  "source_len_chars": 7283,
+  "facts": [
+    {
+      "fact": "维克托说休斯顿昨晚输给西雅图，这是球队连续第三场失利。",
+      "anchor": "He grunts. Houston lost to Seattle last night. It’s their third loss in a row.",
+      "start": 413,
+      "end": 491
+    },
+    {
+      "fact": "马克斯韦尔·华莱士（沃利）是休斯顿的守门员，他状态挣扎，但这不是球队唯一的问题。",
+      "anchor": "Maxwell Wallace, aka Wally, is Houston’s goalie. And he is struggling, but that’s not the team’s only problem.",
+      "start": 622,
+      "end": 732
+    },
+    {
+      "fact": "维克托的新助理不是她审过的人，而是队友推荐的。",
+      "anchor": "None that you vetted. This one was a referral from a teammate.",
+      "start": 1638,
+      "end": 1700
+    },
+    {
+      "fact": "她告诉维克托她不会回去当助理，她喜欢教书和执教，也喜欢 Moonshot。",
+      "anchor": "“Not as your assistant. I like teaching and coaching.” And I like Moonshot too, but I know he’ll never understand that.",
+      "start": 2336,
+      "end": 2455
+    },
+    {
+      "fact": "她说也许能飞去看他对达拉斯的比赛；那是周六下午的比赛，下周一学校放假，所以她有长周末。",
+      "anchor": "“Maybe I could fly in for your game against Dallas.” It’s a Saturday afternoon game, and school is closed the following Monday, so I’ll have a long weekend.",
+      "start": 3364,
+      "end": 3520
+    },
+    {
+      "fact": "格雷迪改主意，要对 JV 更狠：加倍实战演练、砍掉其他内容，成败在此一举。",
+      "anchor": "We’ve been too easy on them. Especially with JV. I think we double down on our game-time drills, cut everything else. It’s time to sink or swim.",
+      "start": 4546,
+      "end": 4690
+    },
+    {
+      "fact": "JV 已经三场没赢，她知道这对球员信心打击很大。",
+      "anchor": "They’ve gone three games without a win, and I know the toll that can take on their confidence.",
+      "start": 5157,
+      "end": 5251
+    },
+    {
+      "fact": "她快走到自己的 SUV 时，发现旁边停着黑色皮卡，一个男人一条牛仔裤腿搭在另一条上靠在车边。",
+      "anchor": "I’m almost to my vehicle when I notice the black truck parked next to it. My steps slow as I take in the man leaning against the side with one jean-clad leg crossed over the other.",
+      "start": 6449,
+      "end": 6629
+    }
+  ]
+}
