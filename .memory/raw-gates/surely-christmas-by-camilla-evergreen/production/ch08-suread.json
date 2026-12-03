@@ -1,0 +1,61 @@
+{
+ "book": "surely-christmas-by-camilla-evergreen",
+ "chapter": "ch08",
+ "text": "notes/books/novels/surely-christmas-by-camilla-evergreen/text/ch08_chapter_8.txt",
+ "facts": [
+  {
+   "fact": "December 被罚禁足两周；父母不愿直接指控 Forrest，决定只要他肯等两周再见她，就把那次夜会当成「年轻人的冲动」。",
+   "anchor": "I’m grounded. For two weeks.",
+   "start": 50,
+   "end": 78
+  },
+  {
+   "fact": "禁足第六天，她不再反省而是憋着火：只要能离开，她就走，永远不回来。",
+   "anchor": "The second I can leave",
+   "start": 965,
+   "end": 987
+  },
+  {
+   "fact": "Wynnter 发短信说他很想她，并强调「你是个成年人，December」——他气的是她被当小孩罚。",
+   "anchor": "You’re a —ing adult, December",
+   "start": 1120,
+   "end": 1149
+  },
+  {
+   "fact": "她在电话里宣布：一旦能走就搬进来，计划、阴谋、时间、圣诞节统统不管了——不等原定的圣诞期限。",
+   "anchor": "Screw plans. Plots. Time. Christmas.",
+   "start": 2006,
+   "end": 2042
+  },
+  {
+   "fact": "Wynnter 回答「我家就是你的家，一直都是」，并承诺替她处理账户、建她自己的储蓄、照顾她。",
+   "anchor": "My home is yours",
+   "start": 2228,
+   "end": 2244
+  },
+  {
+   "fact": "她坦白不会做饭、不会打扫，怕成为负担，但愿意学，什么都可以做。",
+   "anchor": "I don’t want to be a burden",
+   "start": 2337,
+   "end": 2364
+  },
+  {
+   "fact": "她自陈不是塔里的公主、也不想要王子，「一直更想爱上龙」——她选的是危险而非被拯救。",
+   "anchor": "falling for the dragons",
+   "start": 3359,
+   "end": 3382
+  },
+  {
+   "fact": "母亲临出门前说会和父亲商量、也许只关她一周，但仍要 Forrest 再等一周；December 红着眼说谢谢。",
+   "anchor": "only ground you for one week",
+   "start": 5605,
+   "end": 5633
+  },
+  {
+   "fact": "父母一出门，她用发夹开锁、写告别信、把能装的都塞进车，打电话告诉 Wynnter：「我逃出来了。」",
+   "anchor": "I broke out",
+   "start": 6679,
+   "end": 6690
+  }
+ ]
+}
