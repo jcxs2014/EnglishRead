@@ -52,7 +52,7 @@ modified: "2026-12-03"
 
 **为什么这样写**：用一个具体的动作代替语言，再让叙述者猜测含义——「I think」保留了她和章鱼之间的不确定；「I come in peace」把问候写成外交辞令，庄重又好笑。
 
-**读者视角提示**：这是全书第一次有非人族主动向她「打招呼」；她的猜测里有敬畏，也有把对方当人的习惯。
+**读者视角提示**：这是她与 taygwis 之间第一次正式「打招呼」；她的猜测里有敬畏，也有把对方当人的习惯。
 
 > **原句 5:** "The great eyes stare unwaveringly at me as the rest of its boneless arms pull the taygwis along the rocks until it’s in my lap, like a large dog that still thinks it’s a pup."
 

@@ -62,7 +62,7 @@ modified: "2026-12-03"
 
 **为什么这样写**：两句话都很短，没有条件，也没有要求回应；在被他打成那样之后说出口，爱就成了一种单方面的宣告。
 
-**读者视角提示**：这是全书第一次有人对 Kelem 说「永远爱你」——不是母亲，不是父亲，是那个锯了他脚的人。
+**读者视角提示**：有人对 Kelem 说「永远爱你」——不是母亲，不是父亲，是那个锯了他脚的人。
 
 > **原句 6:** "“Get out and don’t come back,” he says. “The sight of you sickens me.”"
 
@@ -82,7 +82,7 @@ modified: "2026-12-03"
 
 **为什么这样写**：用一个完整的比喻把恨意写成画面：扔不掉、会回来、还带着诅咒；「as welcome」的反讽收尾，说明他已经能把痛苦说成俏皮话——这比咒骂更像他。
 
-**读者视角提示**：这段话是本章最漂亮的台词，也是 Kelem 第一次用他的聪明来伤人；读者会同时觉得刺骨和心碎。
+**读者视角提示**：这段话是本章最漂亮的台词，也是 Kelem 用他的聪明来伤人的一次；读者会同时觉得刺骨和心碎。
 
 > **原句 8:** "The spirit approaches and the air cools like a sudden breath of winter flowing over me. I hum and raise my hands in the air, as close to the ceiling as I can reach, and let the chill settle in my hand as the Headless Man touches me in passing with the dull back of his claws."
 

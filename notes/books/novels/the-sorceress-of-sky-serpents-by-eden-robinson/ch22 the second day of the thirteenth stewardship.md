@@ -62,7 +62,7 @@ modified: "2026-12-03"
 
 **为什么这样写**：用年龄与装备写一个普通士兵：年轻、武装、迷信；「protection charms」说明他信这些小东西，跟屋里那些 Purist 不是一类人。
 
-**读者视角提示**：Renya「mostly deaf」——他被留下是因为听不见，而不是因为忠诚；这个偶然让他成了 Tky 在塔里唯一能说话的人。
+**读者视角提示**：Renya「mostly deaf」——他被留下是因为听不见，而不是因为忠诚；这个偶然让他成了 Tky 在塔里少数能说话的守卫。
 
 > **原句 6:** "Ehstes walked in and everyone froze. I put my flute down and stood, slowly, as if he would attack if I made a sudden move."
 

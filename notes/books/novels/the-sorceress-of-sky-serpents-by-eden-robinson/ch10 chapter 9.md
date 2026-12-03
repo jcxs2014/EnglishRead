@@ -92,7 +92,7 @@ modified: "2026-12-03"
 
 **为什么这样写**：三个问句一句比一句低：先比较，再自问，最后主动提出改；「mend my ways」把母女问题变成一份可以执行的清单，悲哀在于她真的愿意照做。
 
-**读者视角提示**：这是全书最直接的一次求爱——不是求恋人，是求母亲；注意母亲没有回答，答案是火盆里的火。
+**读者视角提示**：这是一次直接的求爱——不是求恋人，是求母亲；注意母亲没有回答，答案是火盆里的火。
 
 > **原句 9:** "“Liliqwa doesn’t need to tell Nawilh not to chase his heart’s desire the moment he wants it, as she does you, because he doesn’t. Come. Let me comb your hair and we’ll get ready for bed.”"
 

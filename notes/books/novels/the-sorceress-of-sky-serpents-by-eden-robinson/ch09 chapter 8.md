@@ -72,7 +72,7 @@ modified: "2026-12-03"
 
 **为什么这样写**：三个动词按最坏的顺序排下来，最后落在母亲身上：不是 Yuala 会死，是母亲活不下去；「wouldn’t survive it」把母亲的强硬翻译成恐惧。
 
-**读者视角提示**：这是全书第一次有人替母亲说出她的怕；Yuala 一直以为母亲嫌她无用，读者要比她先听懂这句话。
+**读者视角提示**：祖父替母亲说出了她的怕；Yuala 一直以为母亲嫌她无用，读者要比她先听懂这句话。
 
 > **原句 7:** "“Oh,” Grandfather says, raising his hands only to let them hang, palms up as if in supplication. “Oh, I am the one who will have to tell her. Oh, this will go badly.”"
 
@@ -92,7 +92,7 @@ modified: "2026-12-03"
 
 **为什么这样写**：用「if」假设出另一种可能，再让现实落空：最伤人的不是怒气，是平；「won’t even look at me」把拒绝变成身体的方向。
 
-**读者视角提示**：这是 Kelem 第一次真正把她关在门外；注意他没有骂她，只是不再看她——比骂更彻底。
+**读者视角提示**：Kelem 这次把她彻底关在门外；注意他没有骂她，只是不再看她——比骂更彻底。
 
 ## 本章词汇
 

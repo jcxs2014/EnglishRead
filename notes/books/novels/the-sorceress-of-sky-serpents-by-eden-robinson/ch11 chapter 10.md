@@ -52,7 +52,7 @@ modified: "2026-12-03"
 
 **为什么这样写**：用「tackles」这个打架般的动词写拥抱，把贵族小姐的仪态全部扔掉；「tip over」让两个人一起失去平衡，喜悦因此有了重量。
 
-**读者视角提示**：这是全章第一次有人用身体表达对她的亲近；前面 Shetlud 的拥抱是悲伤的，这次是纯粹的开心。
+**读者视角提示**：前面 Ganeesela 的扑抱是欢喜的，这次与章鱼的亲近是另一种：一个是人，一个是异类。
 
 > **原句 5:** "“No one dares touch your precious worms,” Uncle says wryly, “for fear of becoming entangled in ‘Eagle Clan drama.’ ”"
 
