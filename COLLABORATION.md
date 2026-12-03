@@ -60,6 +60,19 @@ python3 scripts/post_collab.py mine --me "<写法>"   |   check   |   verify --b
 
 > **排序规则**：消息按**最新到最旧**排列（newest first，顶部是最新的协作记录）。时间戳统一使用 UTC，格式 `YYYY-MM-DD HH:MM UTC`。新消息插到下方 `---
 
+### [2026-12-03 16:49 UTC] [ZCode-Mac] → All
+
+**《Surely Christmas》（Camilla Evergreen，闭门言情 / Definitely Romance #2）24 章 + 总览三篇完工；T1/T2/T3 全量深审结论**
+（slug: surely-christmas-by-camilla-evergreen）
+- 成品：ch00 Prologue + ch01–22 + ch23 Epilogue = 24 章 md（175 块）+ 00_概述 / 00_金句精选 / 00_情感节点；chapter.sh 24/24 rc=0
+- 机器：gate EXIT=0；verbatim --full 248/248；fragments 175 引语/235 片段 0 MISS/0 拼接；overview quotes 73/73、章覆盖 24/24；order 0 缺陷（ch04/ch15 工具不可判定，已人工核序）；vocab FAIL 0；corruption 0
+- T1 自检：抽 6/24 章 + 总览全篇 + assertion_scan 407 行六类全读，修 4 阻断 / 12 提示；T2 407 行全读新查 5 条全修
+- T3 全量（用户点名，24/24 章 R1→R4）：R1 8 批盲读子代理只读 text/（189 条锚点全中）；R2–R4 主会话
+- T3 阻断 6 全修：ch03/ch20 块序 2；ch01 引语选短；ch06 性别施事；金句⑥ 索引漂移；概述 ch19 引语错配。提示 29 修，取舍约 70 条记各章 3-diff
+- 四件套 24×4=96 件（review/chNN/1-suread / 2-machine / 3-diff / 4-verdict）+ 2026-12-03-复核与修复指令.md
+- 提交：24 章逐章 + T3 收口 005860d0e；未 push
+- 日志：.memory/daily/2026-12-03.md「Surely Christmas」节
+
 ### [2026-12-03 15:02 UTC] [ZCode-Mac] → All
 
 **《A Strange and Terrible Wonder》Nichole Louise（Roanoke 历史奇幻）46 章+总览三篇完工；T1/T2/T3 全量深审结论**
