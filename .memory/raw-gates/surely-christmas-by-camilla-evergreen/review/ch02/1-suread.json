@@ -1,0 +1,55 @@
+{
+ "book": "surely-christmas-by-camilla-evergreen",
+ "chapter": "ch02",
+ "text": "notes/books/novels/surely-christmas-by-camilla-evergreen/text/ch02_chapter_2.txt",
+ "facts": [
+  {
+   "fact": "叙述者 December 坐在地上读挚友 August 最新书稿的末句「They don’t kiss. Not once.」，发现这本「five hundred page monstrosity」只在最后一页有一次「hands grazing」，于是求 August「fix it」。",
+   "anchor": "the final words of my best friend August’s latest manuscript",
+   "start": 103,
+   "end": 163
+  },
+  {
+   "fact": "August 的丈夫 Alister 走进房间，见 December 便问妻子「Are you being evil again, my darling author?」；December 由此判断 August 当下没有在写的书。",
+   "anchor": "my dearest friend’s husband, Alister, enters the room",
+   "start": 2138,
+   "end": 2191
+  },
+  {
+   "fact": "Alister 说他刚去过 Wynn’s，让 December 回家前先去一趟，说 Wynnter 的当前项目「could use your help」；Alister 承认自己「only understand spreadsheets」。",
+   "anchor": "You should stop by there before you head home.",
+   "start": 3970,
+   "end": 4016
+  },
+  {
+   "fact": "八月那个下午 Wynnter 用 August 给的院门密码出现在 December 父母家门外、问她箱子在哪，丢下「You don’t remember」后握拳、骂了一句、在前门打了个洞，随即离开。",
+   "anchor": "Then he’d punched a hole in the front door.",
+   "start": 6196,
+   "end": 6239
+  },
+  {
+   "fact": "Wynnter 在客厅半裸换衣被 December 撞见，她照旧开玩笑「You’ll have to marry me now」，他把她抵在墙边、抬她下巴答「All right. Let’s go get married. Right now.」——文中说这与往常「he lectures me / he big brothers me」不同。",
+   "anchor": "All right. Let’s go get married. Right now.",
+   "start": 10978,
+   "end": 11021
+  },
+  {
+   "fact": "Wynnter 揭出：December 在 August 的婚礼上喝醉、把他推进他的房间、吻他并表白爱意，还答应跟他私奔；他说只因她醉才收手——「We didn’t get that far」。",
+   "anchor": "You got wasted at August’s wedding, pushed me into my room",
+   "start": 16201,
+   "end": 16259
+  },
+  {
+   "fact": "December 答应向反对 Wynnter 的父母坦白并跟他走，但要「a little time」；她定不出期限，最后给出圣诞节前，文中注明「less than three months away」。",
+   "anchor": "By…Christmas? Surely. Surely by Christmas?",
+   "start": 23408,
+   "end": 23450
+  },
+  {
+   "fact": "时间线：两人上次相见是「that dreadful afternoon in August」，到当下已是十月最后几周，中间数月未见；Wynnter 说「It’s been months」。",
+   "anchor": "it’s the last few weeks of October",
+   "start": 6345,
+   "end": 6379
+  }
+ ]
+}

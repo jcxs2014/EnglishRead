@@ -69,19 +69,19 @@ modified: "2026-12-03"
 **为什么这样写**：最激烈的冲突之后，解决方案居然是「各写一份清单」——笨拙、具体、可执行。母亲对「soup hop」的迟疑（decoration…and soup…?）让气氛突然落地：她也是个在学新规矩的人。
 **读者视角提示**：注意这套方案来自 August：一个外人反而最懂怎么让这家人说话。作者用「写字」代替「谈话」，是因为这家人一开口就抢话。
 
-> **原句 9:** "When that didn’t happen, it shattered my heart, and I had nowhere for the pain to go, so I lost my grip.”"
-
-**中文理解**：他说：那件事没有发生的时候，我的心碎了，那份痛无处可去，所以我才失控。
-**关键词**：didn’t happen、shattered my heart、nowhere for the pain、lost my grip
-**为什么这样写**：这是全书对「砸门」最完整的一次解释：不是脾气，是痛没有出口。nowhere for the pain to go 把暴力翻译成悲伤的溢出，既不洗白，也不妖魔化。
-**读者视角提示**：注意他说的顺序：先心碎，再失控。这个因果顺序很重要——他不是先愤怒，是先被击垮。
-
-> **原句 10:** "“Last week, I wouldn’t have believed you.” My mother relaxes. “Tonight, I do."
+> **原句 9:** "“Last week, I wouldn’t have believed you.” My mother relaxes. “Tonight, I do."
 
 **中文理解**：母亲说：上周我还不会相信你。她放松下来：今晚我信。
 **关键词**：Last week、wouldn’t have believed、Tonight、I do
 **为什么这样写**：一句时间对比，把整本书的母女/岳婿关系推进一格：不是「我一直相信你」，是「我改了看法」。这份迟来的信任比任何热情都真实。
 **读者视角提示**：注意她说「Tonight, I do」时没有加条件：这是母亲第一次明确说出信任。记住这一刻，结尾的婚礼会检验它。
+
+> **原句 10:** "When that didn’t happen, it shattered my heart, and I had nowhere for the pain to go, so I lost my grip.”"
+
+**中文理解**：他说：那件事没有发生的时候，我的心碎了，那份痛无处可去，所以我才失控。
+**关键词**：didn’t happen、shattered my heart、nowhere for the pain、lost my grip
+**为什么这样写**：这是全书对「砸门」最完整的一次解释：不是脾气，是痛没有出口。nowhere for the pain to go 把暴力翻译成悲伤的溢出，既不洗白，也不妖魔化。
+**读者视角提示**：注意他说的顺序：先心碎，再失控。这个因果顺序很重要——他不是先愤怒，是先被击垮。
 
 ## 本章词汇
 ### ⭐⭐⭐ 高级

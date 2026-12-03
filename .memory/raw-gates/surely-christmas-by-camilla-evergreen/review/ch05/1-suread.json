@@ -1,0 +1,55 @@
+{
+ "book": "surely-christmas-by-camilla-evergreen",
+ "chapter": "ch05",
+ "text": "notes/books/novels/surely-christmas-by-camilla-evergreen/text/ch05_chapter_5.txt",
+ "facts": [
+  {
+   "fact": "母亲在Forrest上门前替Devina梳妆打扮，要求她对Forrest笑得好看、举止优雅，并说“做你自己”只适用于她不读书、不发呆、不与朋友相处的那一小部分时间。",
+   "anchor": "when you meet Forrest, you smile pretty, okay?",
+   "start": 254,
+   "end": 300
+  },
+  {
+   "fact": "Devina当面告诉Forrest，母亲在她见面前几分钟叮嘱她注意今晚吃多少，以防他不喜欢吃得多的女孩。",
+   "anchor": "be careful about how much I ate tonight",
+   "start": 8074,
+   "end": 8113
+  },
+  {
+   "fact": "Forrest在门口与Devina父亲握手后，当着她父母的面要求先和Devina单独谈三分钟，父母不悦。",
+   "anchor": "Could we talk? For just maybe three minutes?",
+   "start": 5116,
+   "end": 5160
+  },
+  {
+   "fact": "Devina的父亲同意让两人私下谈三分钟，但当面规定二人必须相隔三英尺。",
+   "anchor": "Three minutes three feet apart, understood?",
+   "start": 6477,
+   "end": 6520
+  },
+  {
+   "fact": "进了客房、隔屋相对后，Forrest先伸手与Devina握手，随即说自己已彻底爱上别人；Devina回答“Me, too”。",
+   "anchor": "I’m, like, completely in love with someone else",
+   "start": 7245,
+   "end": 7292
+  },
+  {
+   "fact": "Devina对Forrest说自己已爱Wynnter Winslow十年七个月十三天，并称她一直记着这个数。",
+   "anchor": "ten years, seven months, and thirteen days",
+   "start": 14236,
+   "end": 14278
+  },
+  {
+   "fact": "Forrest解释是朋友Emmet黑进他的账户，开玩笑拿他做配对，结果把Devina配给了他，他本是来道歉的。",
+   "anchor": "Emmet hacked into my account.",
+   "start": 12318,
+   "end": 12347
+  },
+  {
+   "fact": "Forrest提议两人假扮情侣：她给他在城里接近心上人Fawn Flynn的理由，他帮她拖到父母接受Wynnter；两人握手成交。",
+   "anchor": "We fake date and scheme",
+   "start": 13746,
+   "end": 13769
+  }
+ ]
+}

@@ -4,52 +4,52 @@
  "text": "notes/books/novels/surely-christmas-by-camilla-evergreen/text/ch01_chapter_1.txt",
  "facts": [
   {
-   "fact": "December 的本名是 Devina，父母都这样叫她。",
-   "anchor": "Devina",
-   "start": 755,
-   "end": 761
+   "fact": "本章开篇题句是「Princess for sale to a good home.」（公主待售，寻好人家），其后依次标注 December 与「Months later…」，把场景定在十二月、距题句数月之后。",
+   "anchor": "Princess for sale to a good home.",
+   "start": 26,
+   "end": 59
   },
   {
-   "fact": "父母擅自把 December 登记到精英相亲网站 Eligible，说参与者都经过专业筛选。",
+   "fact": "父亲张开双臂把母亲和 Devina 一起抱住、试图把两人抬离地面；他没抬动 Devina，仍在她头顶亲了一下，叫她 princess。",
+   "anchor": "his strong arms are scooping us both up",
+   "start": 1667,
+   "end": 1706
+  },
+  {
+   "fact": "父亲对 Devina 说，家里已擅自把她登记到一个叫 Eligible 的相亲网站上，并称参与者都经过专业筛选。",
    "anchor": "we’ve arranged to have you listed on a site called Eligible",
    "start": 2060,
    "end": 2119
   },
   {
-   "fact": "母亲强调这不算包办婚姻，最终仍由 December 自己选择。",
-   "anchor": "It will be your choice in the end",
+   "fact": "母亲捧住 Devina 的脸安抚她：这不是包办婚姻，最终由她自己选择；父亲补充说只是「Skimming the pond」，只给她留最顶尖的人选。",
+   "anchor": "It will be your choice in the end.",
    "start": 2597,
-   "end": 2630
+   "end": 2631
   },
   {
-   "fact": "父亲把婚姻定义为「合作关系」，说只会挑价值观达标的男人。",
-   "anchor": "Marriage is just a partnership",
+   "fact": "母亲说明流程：有合适的求婚者表示兴趣就通知 Devina，再安排两人见面；双方都有意后才着手安排婚礼。",
+   "anchor": "when a promising suitor takes interest",
+   "start": 3467,
+   "end": 3505
+  },
+  {
+   "fact": "父亲一边摆弄手机一边断言婚姻只是合伙关系，说只会挑符合「值得优先的价值」的男人；母亲则劝她找个像父亲那样 gentle 的男人。",
+   "anchor": "Marriage is just a partnership.",
    "start": 3763,
-   "end": 3793
+   "end": 3794
   },
   {
-   "fact": "December 在父母谈正事时走神，幻想与 Wynnter 的吻，还把他的名字拗成 wynntertime。",
-   "anchor": "wynntertime kisses",
-   "start": 1529,
-   "end": 1547
+   "fact": "在 Devina 的幻想里，Wynnter 说要一个不问问题、听话的妻子，并对她说「Fine. You’ll do, then. We’ll be married at dawn.」——她想象与他黎明成婚。",
+   "anchor": "We’ll be married at dawn.",
+   "start": 6715,
+   "end": 6740
   },
   {
-   "fact": "母亲夸父亲「gentle」时，December 脑中浮现的 Wynnter 却是掐着她脖子、笑着问 like that, baby 的粗野形象。",
-   "anchor": "a fist around my throat",
-   "start": 4727,
-   "end": 4750
-  },
-  {
-   "fact": "她脑中排演与 Wynnter 的婚礼、初夜与慢慢相爱的过程，随即承认现实里的 Wynnter 从没这样看过她。",
-   "anchor": "A careful wedding. A timid first night. A steady falling in love.",
-   "start": 6882,
-   "end": 6947
-  },
-  {
-   "fact": "结尾她决定：若要此生拥有爱情，只能试着爱上父母认可的人——即使这会让她心碎。",
-   "anchor": "Even if it breaks my heart",
-   "start": 7245,
-   "end": 7271
+   "fact": "Devina 承认现实中的 Wynnter 从未这样看过她，那些婚礼与恋爱的场景只是幻想；她于是决定去爱一个父母认可的人，哪怕心碎。",
+   "anchor": "has never, ever, looked at me like this",
+   "start": 7047,
+   "end": 7086
   }
  ]
 }

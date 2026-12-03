@@ -4,52 +4,52 @@
  "text": "notes/books/novels/surely-christmas-by-camilla-evergreen/text/ch03_chapter_3.txt",
  "facts": [
   {
-   "fact": "August 是 Wynnter 的妹妹，也是 December 的闺蜜；她在短信里嫌弃 December 迷上自己「臭烘烘的哥哥」。",
-   "anchor": "my stinky brother",
-   "start": 445,
-   "end": 462
+   "fact": "隔了两天（\"It’s been two days.\"）没有见面后，Wynnter 早上发短信叫她过去；她借口去向闺蜜讨书、没吃早饭就出门，先到镇上最爱的咖啡馆买齐他爱吃的东西带到他家门厅。",
+   "anchor": "Wynnter texted me, Come here,",
+   "start": 5116,
+   "end": 5145
   },
   {
-   "fact": "December 已经二十四岁，仍被父母当小孩管：做错事或做他们不认可的决定就会被惩罚。",
-   "anchor": "the ripe old age of twenty-four",
-   "start": 3352,
-   "end": 3383
+   "fact": "August 告诉 Dece 自己已把这段\"secret rn\"的恋情说给了 Ali；Dece 说 Ali 是共犯（accomplice）所以没关系，她只怕消息传回父母那里。",
+   "anchor": "I already told Ali.",
+   "start": 2284,
+   "end": 2303
   },
   {
-   "fact": "父母禁止她日落后出门，只有「特殊场合」才破例——比如八月那场百万富翁的婚礼。",
-   "anchor": "the rule about me not being allowed outside after sunset",
-   "start": 3620,
-   "end": 3676
+   "fact": "Wynnter 把买来的大肉桂卷拆成长条，撕下一口举到 Dece 嘴边，她接过去吃掉。",
+   "anchor": "tears a bite out of the soft pastry and holds it up",
+   "start": 5915,
+   "end": 5966
   },
   {
-   "fact": "December 要求恋情对父母保密，但 August 已经告诉了 Alister；December 说 Alister 本来就是同谋，不算违约。",
-   "anchor": "Ali was an accomplice",
-   "start": 2310,
-   "end": 2331
+   "fact": "Wynnter 把搭在沙发靠背上的手臂收下来勾住她的腰，把她抱起放到自己大腿上贴到胸口，嘴唇擦过她的额头。",
+   "anchor": "rakes me up onto his thigh",
+   "start": 7845,
+   "end": 7871
   },
   {
-   "fact": "Wynnter 说他不会趁她迷恋时做她会后悔的事，并自陈她喝醉那晚他比她克制得多。",
+   "fact": "Wynnter 说自己不会让她在痴迷状态下做会后悔的事，只会\"mildly\"克制；他又说若不是她醉时已给他\"first twenty kisses\"，他到现在都不会吻她。",
    "anchor": "I’m not gonna let you do anything you might regret",
    "start": 8644,
    "end": 8694
   },
   {
-   "fact": "被问认识多久时，December 报出十年七个月十三天——她从初遇那一刻起就在数日子，还做了剪贴簿记录时间、气温与经纬度。",
-   "anchor": "Ten years, seven months, thirteen days",
+   "fact": "Dece 先对 Wynnter 说“I love you”，说出口时觉得这些话在胸口灼烧般疼；他随后回“I love you”，她再答“I love you, too.”。",
+   "anchor": "The words hurt as they leave me",
+   "start": 9905,
+   "end": 9936
+  },
+  {
+   "fact": "去年夏天 August 婚礼当晚，父亲差点把 Dece 锁进房间，她靠说出新郎的身份地位才让他作罢；她说自己\"twenty-four\"岁仍不被当成年人对待。",
+   "anchor": "my father almost locked me in my room",
+   "start": 3446,
+   "end": 3483
+  },
+  {
+   "fact": "Dece 精确答出两人认识“十年七个月零十三天”，并说她记下了初见那一分钟的钟点、气温和天气，还在 Google Maps 上打点取经纬度做成剪贴簿。",
+   "anchor": "Ten years, seven months, thirteen days.",
    "start": 13337,
-   "end": 13375
-  },
-  {
-   "fact": "Wynnter 立下规矩：以后任何让她不安或困惑的事都要直接来找他说清楚，谈多久都要谈到达成共识。",
-   "anchor": "you come right to me, and you tell me everything",
-   "start": 13113,
-   "end": 13161
-  },
-  {
-   "fact": "Wynnter 解释送衬衫的用意：让她穿着碰过他每一寸的衣服，逼她承认这一切是真的。",
-   "anchor": "That’s why I gave you my shirt",
-   "start": 7298,
-   "end": 7328
+   "end": 13376
   }
  ]
 }

@@ -39,7 +39,7 @@ modified: "2026-12-03"
 **中文理解**：December 爱得很深，愿意为他做任何事——任何他吩咐的事。如果他让她收拾一个包、抱着包告诉父母他们的事、如果父母不答应就走进他怀里，她真的会做。只不过她做的时候也会哭。
 **关键词**：loves so deeply、anything I tell her、pack a bag、crying as she does
 **为什么这样写**：这段是 Wynnter 对自己的诱惑：他能命令她，她也一定会服从。可最后一句 crying as she does 把「服从」的代价摆出来——他能得到她的顺从，却要看着她在顺从里碎掉。作者让男主在想象里先预演一次伤害，再让他选择不做。
-**读者视角提示**：这是全书对「权力」最诚实的一段：他有能力逼她，也有自知。记住这个「他会哭」的画面，后面他每次想逼她时都会回来。
+**读者视角提示**：这是全书对「权力」最诚实的一段：他有能力逼她，也有自知。记住这个「她会哭」的画面，后面他每次想逼她时都会回来。
 
 > **原句 5:** "Then sneak out. I’ll pick you up. We’ll drive up the mountain to the clearing and stare at the stars until we fall asleep in the bed of my truck."
 

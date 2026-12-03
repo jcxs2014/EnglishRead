@@ -1,0 +1,55 @@
+{
+ "book": "surely-christmas-by-camilla-evergreen",
+ "chapter": "ch07",
+ "text": "notes/books/novels/surely-christmas-by-camilla-evergreen/text/ch07_chapter_7.txt",
+ "facts": [
+  {
+   "fact": "Wynnter 给 December 发短信，说自己在（她家）大门外，叫她出来见他。",
+   "anchor": "Come to me. I’m outside the gate.",
+   "start": 203,
+   "end": 236
+  },
+  {
+   "fact": "December 收到短信时是凌晨三点，她起初以为这是梦，不相信 Wynnter 会深夜穿城来看她。",
+   "anchor": "it’s three in the morning",
+   "start": 378,
+   "end": 403
+  },
+  {
+   "fact": "December 趁家人熟睡溜出父母宅邸，走进十月的寒夜，沿长车道从高灌木间的侧门出去。",
+   "anchor": "the chilly October evening",
+   "start": 862,
+   "end": 888
+  },
+  {
+   "fact": "Wynnter 脱下自己的外套裹住 December，把她横抱起来，后退靠在他的卡车上。",
+   "anchor": "wraps me in it, and scoops me up into his arms",
+   "start": 3925,
+   "end": 3971
+  },
+  {
+   "fact": "Wynnter 对 December 说，他讨厌「假装跟另一个男人约会、以争取时间把她俩的事告诉父母」这个计划，但仍表示尊重并支持她的决定。",
+   "anchor": "I hate this plan of fake dating some other guy",
+   "start": 2790,
+   "end": 2836
+  },
+  {
+   "fact": "Wynnter 曾说 Devina 这个名字做作、December 更适合她，于是给她取名 December；December 原以为他把她归进「妹妹」的框里（August 与 December）。",
+   "anchor": "told me Devina sounded pretentious",
+   "start": 6805,
+   "end": 6839
+  },
+  {
+   "fact": "December 回屋后被父亲堵在楼梯上；父亲抓住她的手腕、查看她的脸，逼问她半夜在外面做什么，怀疑她与 Forrest 私会。",
+   "anchor": "He grabs my wrist, inspects my face.",
+   "start": 9928,
+   "end": 9964
+  },
+  {
+   "fact": "父亲把 December 推进卧室，说他非常失望，并说早上会和母亲讨论、届时也决定 Forrest 的事，然后关上门上了锁。",
+   "anchor": "my father closes my door on me, and the lock latches",
+   "start": 11183,
+   "end": 11235
+  }
+ ]
+}

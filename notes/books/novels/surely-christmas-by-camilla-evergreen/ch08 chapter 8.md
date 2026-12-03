@@ -24,14 +24,14 @@ modified: "2026-12-03"
 
 **中文理解**：她说：我能走的那一刻就搬进来。计划、阴谋、时间、圣诞节，统统去他的。我能离开这里的那一刻，就永远、永远不回来。她闭上眼蜷起来，又补了一句：请收留我，对不起这么突然，求你。
 **关键词**：The minute I can leave、Screw plans、never ever coming back、Please take me in
-**为什么这样写**：三个短句爆掉所有既定安排（plans, plots, time, Christmas），是全书第一次由她主动撕掉时间表；可末尾立刻软下来求他收留——决绝与害怕并排，才是真实的逃跑者。
+**为什么这样写**：四个断句（Plans. Plots. Time. Christmas.）爆掉所有既定安排，是全书第一次由她主动撕掉时间表；可末尾立刻软下来求他收留——决绝与害怕并排，才是真实的逃跑者。
 **读者视角提示**：注意她取消的正是「圣诞节」这个承诺。前面她用它向 Wynnter 保证，现在她不等了——这不是背叛，是她终于把自己的处境放在了期限前面。
 
 > **原句 3:** "“I don’t want to be a burden. I don’t know how to do anything. Not cooking. Not cleaning. But if you’re patient enough to teach me, I’ll learn. I’ll do anything.”"
 
 **中文理解**：她说：我不想成为负担。我什么都不会——不会做饭，不会打扫；但只要你肯耐心教我，我就学。我什么都愿意做。
 **关键词**：a burden、don’t know how to do anything、patient enough to teach me、I’ll do anything
-**为什么这样写**：这段把她被养成的「无用」摊开：一个二十四岁的人，连基本生活技能都没有，因为从来不需要会。可她把「学」当成交换条件，等于用新的服从换新的庇护——旧习惯还没断。
+**为什么这样写**：这段把她被养成的「无用」摊开：一个成年人，连基本生活技能都没有，因为从来不需要会。可她把「学」当成交换条件，等于用新的服从换新的庇护——旧习惯还没断。
 **读者视角提示**：这句话甜里带刺：她想独立，却仍用「我什么都愿意做」来换取被接纳。下一章要看的，就是她能不能从「服从」走到「平等」。
 
 > **原句 4:** "“We’ll get those things taken care of and make sure you have a savings of your own. It’s gonna be okay, Dece. I promise. I can do more than take you in. I can take care of you.”"

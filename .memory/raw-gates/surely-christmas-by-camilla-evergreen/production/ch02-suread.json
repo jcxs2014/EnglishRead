@@ -4,52 +4,52 @@
  "text": "notes/books/novels/surely-christmas-by-camilla-evergreen/text/ch02_chapter_2.txt",
  "facts": [
   {
-   "fact": "August 是 December 的闺蜜兼畅销作家；她最新手稿五百页，直到最后一页才让两人「手碰手」，December 抱怨这本书「broken」。",
-   "anchor": "This five hundred page monstrosity barely contains eye contact",
-   "start": 1445,
-   "end": 1507
+   "fact": "叙述者 December 坐在地上读挚友 August 最新书稿的末句「They don’t kiss. Not once.」，发现这本「five hundred page monstrosity」只在最后一页有一次「hands grazing」，于是求 August「fix it」。",
+   "anchor": "the final words of my best friend August’s latest manuscript",
+   "start": 103,
+   "end": 163
   },
   {
-   "fact": "Alister 告诉 December，Wynnter 正在做某个项目，需要她去帮忙，还说他一直在念叨她。",
-   "anchor": "He could use your help with his current project",
-   "start": 4017,
-   "end": 4064
+   "fact": "August 的丈夫 Alister 走进房间，见 December 便问妻子「Are you being evil again, my darling author?」；December 由此判断 August 当下没有在写的书。",
+   "anchor": "my dearest friend’s husband, Alister, enters the room",
+   "start": 2138,
+   "end": 2191
   },
   {
-   "fact": "Wynnter 的名片写着 Wynnter Winslow / Independent Contractor / I do things；December 把名片收在包里，还幻想自己做一张「December Winslow, Wife of an Independent Contractor」。",
-   "anchor": "I do things",
-   "start": 4292,
-   "end": 4303
+   "fact": "Alister 说他刚去过 Wynn’s，让 December 回家前先去一趟，说 Wynnter 的当前项目「could use your help」；Alister 承认自己「only understand spreadsheets」。",
+   "anchor": "You should stop by there before you head home.",
+   "start": 3970,
+   "end": 4016
   },
   {
-   "fact": "几个月前 Wynnter 从 August 那里拿到门禁码，出现在 December 父母家门口问「箱子在哪」，她不记得，他打完一拳在门上打出一个洞后离开。",
-   "anchor": "Then he’d punched a hole in the front door",
+   "fact": "八月那个下午 Wynnter 用 August 给的院门密码出现在 December 父母家门外、问她箱子在哪，丢下「You don’t remember」后握拳、骂了一句、在前门打了个洞，随即离开。",
+   "anchor": "Then he’d punched a hole in the front door.",
    "start": 6196,
-   "end": 6238
+   "end": 6239
   },
   {
-   "fact": "December 推门撞见只穿内裤的 Wynnter，开玩笑说「你现在得娶我了」，他把她逼到墙边答：好，我们现在就去结婚。",
-   "anchor": "Let’s go get married. Right now",
-   "start": 10989,
-   "end": 11020
+   "fact": "Wynnter 在客厅半裸换衣被 December 撞见，她照旧开玩笑「You’ll have to marry me now」，他把她抵在墙边、抬她下巴答「All right. Let’s go get married. Right now.」——文中说这与往常「he lectures me / he big brothers me」不同。",
+   "anchor": "All right. Let’s go get married. Right now.",
+   "start": 10978,
+   "end": 11021
   },
   {
-   "fact": "浴室里 December 承认自己从没吻过任何人；Wynnter 眼中闪过怒意，把她手腕按在墙上追问「一次也没有？」，随后吻了她。",
-   "anchor": "I…haven’t kissed anyone before",
-   "start": 14143,
-   "end": 14173
+   "fact": "Wynnter 揭出：December 在 August 的婚礼上喝醉、把他推进他的房间、吻他并表白爱意，还答应跟他私奔；他说只因她醉才收手——「We didn’t get that far」。",
+   "anchor": "You got wasted at August’s wedding, pushed me into my room",
+   "start": 16201,
+   "end": 16259
   },
   {
-   "fact": "Wynnter 复原婚礼之夜：December 喝醉、把他推进房间、吻他并告白；他自认「占了你的便宜」，但强调两人没有走到最后一步。",
-   "anchor": "I took advantage of you",
-   "start": 16583,
-   "end": 16606
-  },
-  {
-   "fact": "December 承诺在圣诞节前告诉父母两人的事；Wynnter 说等多久都行，把自己的 T 恤送给她，只要求她常回来。",
-   "anchor": "By…Christmas? Surely. Surely by Christmas",
+   "fact": "December 答应向反对 Wynnter 的父母坦白并跟他走，但要「a little time」；她定不出期限，最后给出圣诞节前，文中注明「less than three months away」。",
+   "anchor": "By…Christmas? Surely. Surely by Christmas?",
    "start": 23408,
-   "end": 23449
+   "end": 23450
+  },
+  {
+   "fact": "时间线：两人上次相见是「that dreadful afternoon in August」，到当下已是十月最后几周，中间数月未见；Wynnter 说「It’s been months」。",
+   "anchor": "it’s the last few weeks of October",
+   "start": 6345,
+   "end": 6379
   }
  ]
 }

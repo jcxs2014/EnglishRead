@@ -1,0 +1,55 @@
+{
+ "book": "surely-christmas-by-camilla-evergreen",
+ "chapter": "ch08",
+ "text": "notes/books/novels/surely-christmas-by-camilla-evergreen/text/ch08_chapter_8.txt",
+ "facts": [
+  {
+   "fact": "父母把 December 禁足两周，因为他们认定不宜指控 Forrest 有越界企图，只把两人半夜私会当作年轻人冲动。",
+   "anchor": "I’m grounded. For two weeks.",
+   "start": 50,
+   "end": 78
+  },
+  {
+   "fact": "禁足第六天，December 没有悔改反而愤懑，决定一能离开就永久离开父母家。",
+   "anchor": "Six days in, though, I find myself stewing",
+   "start": 886,
+   "end": 928
+  },
+  {
+   "fact": "December 在电话中对 Wynnter 说，她一获自由就搬进他家，抛开原定计划与圣诞节。",
+   "anchor": "The minute I can leave, I’m moving in.",
+   "start": 1967,
+   "end": 2005
+  },
+  {
+   "fact": "Wynnter 答应收留 December，说他的家一直是她的家，并承诺照顾她。",
+   "anchor": "My home is yours. It always has been.",
+   "start": 2228,
+   "end": 2265
+  },
+  {
+   "fact": "December 告诉 Wynnter 自己的钱在父亲名下的账户里，取出来可能困难；Wynnter 说会帮她把事情办妥并让她有自己的储蓄。",
+   "anchor": "my accounts are in my father’s name",
+   "start": 2630,
+   "end": 2665
+  },
+  {
+   "fact": "December 对 Wynnter 说还有八天就能离开，Wynnter 复述「Eight days」并问她是否需要他来接。",
+   "anchor": "“Eight days,” I whisper.",
+   "start": 3386,
+   "end": 3410
+  },
+  {
+   "fact": "母亲隔着上锁的房门告诉 December，她会去劝父亲把禁足缩短为只一周，但 Forrest 仍须再等一周才能见她。",
+   "anchor": "only ground you for one week",
+   "start": 5605,
+   "end": 5633
+  },
+  {
+   "fact": "December 趁父母去办公室，用发夹打开房门锁、写下含糊的告别信、把能塞的都装进车，开车逃出父母家并打电话告诉 Wynnter「I broke out」。",
+   "anchor": "I broke out. I’m sorry this is so sudden.",
+   "start": 6679,
+   "end": 6720
+  }
+ ]
+}

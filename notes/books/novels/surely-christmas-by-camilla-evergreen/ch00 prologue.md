@@ -6,7 +6,7 @@ modified: "2026-12-03"
 # 00. Prologue
 
 ## 本章导航
-- **一句话概括**：August 与 Alister 那场未办成的婚礼之夜，醉酒的 December 闯进 Wynnter 的卧室告白，Wynnter 一边自认越界一边留下她，当场提出「搬来同住、成为我的妻子」。
+- **一句话概括**：August 与 Alister 那场未办成的婚礼之夜，醉酒的 December 闯进 Wynnter 的卧室告白，Wynnter 一边自认越界一边留下她，当场提出「搬来同住、成为我的妻子」，她连声答应。
 - **情感弧线位置**：全书欲望与罪恶感的天花板预告——先给结果（口红、吻痕、求婚），把「他们怎么走到这一步」留成悬念。
 - **Tropes 兑现/反转**：grumpy/sunshine 的「坏男人」trope 兑现为男方长篇自责独白；「妹妹的朋友＋年龄差」在 fourteen-year-old 一句里自我审判；「醉酒告白」反转为男方借酒意顺势求婚。
 - **人物弧线**：Wynnter 第一次完整暴露内核：渴望、克制、自厌与保护欲同源；December 只在醉态中出现，却已亮出「被管到大的乖乖女」与「什么都愿意为你做」的两面。
@@ -17,14 +17,14 @@ modified: "2026-12-03"
 
 **中文理解**：开场是 December 的一句粗口；这个词落在她蜜色的嘴唇上，显得刺耳又陌生——她自己都还不习惯这样说话。她眼神发直，盯着 Wynnter 被吻花的嘴，开始胡乱去擦他胡茬上沾到的口红。
 **关键词**：coarse word、honeyed lips、glazed eyes、sloppily wiping
-**为什么这样写**：第一句就把「吻过」的结果摊在读者眼前——口红、胡茬、被擦花的嘴角，却跳过过程，让读者从残留的痕迹倒推刚刚发生的事。unfamiliar 一词同时交代了 December 的底色：粗口不属于她，酒也不属于她。
+**为什么这样写**：第一句就把「吻过」的结果摊在读者眼前——口红、胡茬、被擦花的嘴角，却跳过过程，让读者从残留的痕迹倒推刚刚发生的事。unfamiliar 一词同时交代了 December 的底色：粗口不属于她。
 **读者视角提示**：盯住「陌生」这个形容词——它标记 December 正处在不属于她的自由状态里；整章的核心矛盾（她被允许做什么、她能成为谁）已经藏在这一个词里。
 
 > **原句 2:** "I let my mind drift back to the moment, because I was watching, because I am always watching December. Normally, it’s involuntary, but when my almost-brother-in-law’s schemes put her in the garb of a dark enchantress, the involuntary glances become rather voluntary lingers."
 
 **中文理解**：Wynnter 回忆 December 是怎么喝醉的，先交代自己的位置：他一直在看她，而且是「一直」——不是今晚偶尔，是常态。平时这份注视是不由自主的，可当 Alister 的把戏让她穿上黑色魔女的装束，不由自主就变成了心甘情愿的流连。
 **关键词**：drift back、involuntary、voluntary lingers、dark enchantress
-**为什么这样写**：involuntary 与 voluntary 是同一词根的翻转，一句话写尽 Wynnter 的自我辩解：不是我在偷看，是目光自己找上她，而今晚他索性不收回。dark enchantress 把她的醉酒装束写成角色扮演，也替后面「Siren December」的比喻铺好台阶。
+**为什么这样写**：involuntary 与 voluntary 是同一词根的翻转，一句话写尽 Wynnter 的自我辩解：不是我在偷看，是目光自己找上她，而今晚他索性不收回。dark enchantress 把她的醉酒装束写成角色扮演。
 **读者视角提示**：这是一位自我意识极强的叙述者——他一边承认自己在看，一边把责任推给「不由自主」。读他后面的每句辩解，都记得在这里打个折扣。
 
 > **原句 3:** "I shouldn’t have let her ignore the bathroom, push me into my room, or sit on my lap. I’m a big guy. There’s no way December would have gotten me anywhere without my compliance."
@@ -45,7 +45,7 @@ modified: "2026-12-03"
 
 **中文理解**：一个念头击中他：他认识这个女人时，她才十四岁，被家里保护得严严实实。他的胸口一紧，低声叫她「Dece，sweetheart」。
 **关键词**：sheltered fourteen-year-old、chest tightens、mumble
-**为什么这样写**：全章最重的一处停顿。前面的吻与求婚都被这一句年龄记忆追上：十四岁意味着他看着她长大，也意味着「妹妹的朋友」这层身份从未消失。作者只给一个生理反应（胸口发紧）和一个放低的称呼，不解释、不辩论，把年龄差的分量整个交给读者。
+**为什么这样写**：全章最重的一处停顿。前面的吻与求婚都被这一句年龄记忆追上：十四岁意味着他认识她时，她还只是个孩子。作者只给一个生理反应（胸口发紧）和一个放低的称呼，不解释、不辩论，把年龄差的分量整个交给读者。
 **读者视角提示**：这是全书伦理张力的支点——欲望、保护欲与罪恶感在同一秒出现。后面 Wynnter 反复强调「要给她选择」，都可以回到这里理解。
 
 > **原句 6:** "“Become my wife.” I lift her chin on my finger, watch a swallow move her throat. “I’ll teach you everything you dream about and more. All you have to do is prove you can tolerate me. What’d’ya say, baby? You up for it?”"

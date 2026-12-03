@@ -1,0 +1,49 @@
+{
+ "book": "surely-christmas-by-camilla-evergreen",
+ "chapter": "ch06",
+ "text": "notes/books/novels/surely-christmas-by-camilla-evergreen/text/ch06_chapter_6.txt",
+ "facts": [
+  {
+   "fact": "December 在短信里告诉 Wynnter：她要和 Forrest 假约会，好让她父母在她想清楚怎么向父母开口说 Wynnter 之前，不再带别的人来跟她见面。",
+   "anchor": "We’re going to fake date so my parents don’t",
+   "start": 2463,
+   "end": 2507
+  },
+  {
+   "fact": "December 回答 Wynnter 的提问，说两人共用的情侣名（Decenter）是 August 起的。",
+   "anchor": "August gave it to us.",
+   "start": 1029,
+   "end": 1050
+  },
+  {
+   "fact": "December 说父母在一顿很尴尬的晚餐上盘问 Forrest 各种琐事，她只能趁躲进洗手间的几分钟给 Wynnter 发消息。",
+   "anchor": "my parents grilled Forrest on all sorts of nonsense",
+   "start": 1360,
+   "end": 1411
+  },
+  {
+   "fact": "Wynnter 说 Damion 是去年搬进 Amarella 的亿万富翁，会雇他打零工，所以他觉得 December 父母把她介绍给富翁的朋友 Forrest 说得通。",
+   "anchor": "Damion’s a billionaire who moved into Amarella",
+   "start": 1648,
+   "end": 1694
+  },
+  {
+   "fact": "Wynnter 判断 Forrest 只对 Mirabelle 的朋友 Fawn 有兴趣，因此不明白 Forrest 为什么要答应这场安排。",
+   "anchor": "he’s only interested in Mirabelle’s friend, Fawn",
+   "start": 2003,
+   "end": 2051
+  },
+  {
+   "fact": "Wynnter 举例说 Alister 在计划婚礼的前一周才第一次见他父母、说要娶 August，父母只回\"如果这是她想要的，欢迎加入这个家\"。",
+   "anchor": "a week before he planned a wedding, met them",
+   "start": 3655,
+   "end": 3699
+  },
+  {
+   "fact": "Wynnter 让 December 今晚事情办完后给他发消息，他打算让她溜出来、开车接她上山的空地，在卡车后斗看星星看到睡着。",
+   "anchor": "Me: After things are settled for tonight, message me.",
+   "start": 5736,
+   "end": 5789
+  }
+ ]
+}

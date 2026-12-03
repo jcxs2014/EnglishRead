@@ -4,52 +4,46 @@
  "text": "notes/books/novels/surely-christmas-by-camilla-evergreen/text/ch06_chapter_6.txt",
  "facts": [
   {
-   "fact": "December 发短信说一切「完全没问题」，还说相亲对象是「team Decenter」；Decenter 是 August 给两人起的 CP 名。",
-   "anchor": "The guy is team Decenter",
-   "start": 98,
-   "end": 122
+   "fact": "December 在短信里告诉 Wynnter：她要和 Forrest 假约会，好让她父母在她想清楚怎么向父母开口说 Wynnter 之前，不再带别的人来跟她见面。",
+   "anchor": "We’re going to fake date so my parents don’t",
+   "start": 2463,
+   "end": 2507
   },
   {
-   "fact": "Forrest 是 Damion 的朋友；Damion 是去年搬来 Amarella 的亿万富翁，常雇 Wynnter 做零活。",
+   "fact": "December 回答 Wynnter 的提问，说两人共用的情侣名（Decenter）是 August 起的。",
+   "anchor": "August gave it to us.",
+   "start": 1029,
+   "end": 1050
+  },
+  {
+   "fact": "December 说父母在一顿很尴尬的晚餐上盘问 Forrest 各种琐事，她只能趁躲进洗手间的几分钟给 Wynnter 发消息。",
+   "anchor": "my parents grilled Forrest on all sorts of nonsense",
+   "start": 1360,
+   "end": 1411
+  },
+  {
+   "fact": "Wynnter 说 Damion 是去年搬进 Amarella 的亿万富翁，会雇他打零工，所以他觉得 December 父母把她介绍给富翁的朋友 Forrest 说得通。",
    "anchor": "Damion’s a billionaire who moved into Amarella",
    "start": 1648,
    "end": 1694
   },
   {
-   "fact": "Wynnter 知道 Forrest 只对 Mirabelle 的朋友 Fawn 有兴趣，因此想不通他为何会接受这场相亲。",
-   "anchor": "Mirabelle’s friend, Fawn",
-   "start": 2027,
+   "fact": "Wynnter 判断 Forrest 只对 Mirabelle 的朋友 Fawn 有兴趣，因此不明白 Forrest 为什么要答应这场安排。",
+   "anchor": "he’s only interested in Mirabelle’s friend, Fawn",
+   "start": 2003,
    "end": 2051
   },
   {
-   "fact": "December 解释假恋爱计划：挡住父母安排的其他对象，也让她有借口出门见 Wynnter，直到她想到怎么向父母开口。",
-   "anchor": "We’re going to fake date",
-   "start": 2463,
-   "end": 2487
+   "fact": "Wynnter 举例说 Alister 在计划婚礼的前一周才第一次见他父母、说要娶 August，父母只回\"如果这是她想要的，欢迎加入这个家\"。",
+   "anchor": "a week before he planned a wedding, met them",
+   "start": 3655,
+   "end": 3699
   },
   {
-   "fact": "Wynnter 自陈父母支持、有爱、让人安全，可以坦白任何错误与决定；他清楚 December 从来没有过这种家。",
-   "anchor": "They’re supportive and loving and safe",
-   "start": 3300,
-   "end": 3338
-  },
-  {
-   "fact": "Wynnter 承认自己现在会嫉妒、占有、没安全感，但又不忍心逼 December 为他对抗父母到哭。",
-   "anchor": "Insecure ways. Jealous ways. Possessive ways.",
-   "start": 4831,
-   "end": 4876
-  },
-  {
-   "fact": "Wynnter 约她今晚溜出来：他开车接她上山到空地看星星，在卡车后斗睡到天亮。",
-   "anchor": "stare at the stars until we fall asleep in the bed of my truck",
-   "start": 5893,
-   "end": 5955
-  },
-  {
-   "fact": "结尾他写下「so much is gonna have to be enough」——她说的「非常非常爱」暂时只能当作够用。",
-   "anchor": "so much is gonna have to be enough",
-   "start": 6029,
-   "end": 6063
+   "fact": "Wynnter 让 December 今晚事情办完后给他发消息，他打算让她溜出来、开车接她上山的空地，在卡车后斗看星星看到睡着。",
+   "anchor": "Me: After things are settled for tonight, message me.",
+   "start": 5736,
+   "end": 5789
   }
  ]
 }

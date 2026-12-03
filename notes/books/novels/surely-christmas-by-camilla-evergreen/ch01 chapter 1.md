@@ -17,7 +17,7 @@ modified: "2026-12-03"
 
 **中文理解**：父亲正在宣布「所以我们决定了」，她的注意力却飘出窗外：她像公主一样坐在窗边，看玻璃外的秋日世界；寒意渗进骨头，再一次证明这栋房子实在太大了。
 **关键词**：drifts out of my brain、princessly、autumn world、way too big
-**为什么这样写**：一句话把家庭会议的「重要」与她的「不在场」并置：父亲的宣言只剩半句，母亲的呼喊还没到，她的感官已经转向窗外。princessly 是自嘲——她被当成公主养，也被当成公主摆布；way too big 让豪宅变成冷的计量单位。
+**为什么这样写**：一句话把家庭会议的「重要」与她的「不在场」并置：父亲的宣言只剩半句，她的感官已经转向窗外。princessly 是自嘲——她被当成公主养，也被当成公主摆布；way too big 让豪宅变成冷的计量单位。
 **读者视角提示**：这不是单纯走神，而是她的生存方式：只要父母谈的是「她的人生」，她就先把自己移到别处。后面每一次她微笑答应，都可以回到这个窗边。
 
 > **原句 2:** "“It’s all right. As I was saying, we’ve arranged to have you listed on a site called Eligible. The interface allows us to outline exactly what we’re looking for in your partner, and all participants are professionally curated.”"
@@ -34,10 +34,10 @@ modified: "2026-12-03"
 **为什么这样写**：整章最锋利的一处对照：母亲用 gentle 定义好男人，女儿脑内用掐喉与狼笑定义自己想要的男人。作者把两个画面压进同一句 Gentle 的重复里，不评判谁对，只让两种「安全」正面相撞。
 **读者视角提示**：这个幻想并非无来由：它和她被管束的一生互为镜像——她渴望的危险，恰好是父母最怕的东西。读后面的冲突时，记得她一开始就把危险与被爱绑在了一起。
 
-> **原句 4:** "If I want a happily ever after or romance at all in this lifetime, I guess I might as well try to fall in love with someone my parents approve of."
+> **原句 4:** "If I want a happily ever after or romance at all in this lifetime, I guess I might as well try to fall in love with someone my parents approve of. Even if it breaks my heart."
 
-**中文理解**：她给自己算了一笔账：如果这一生还想要幸福结局、想要恋爱，那她不如去试着爱上父母认可的人。
-**关键词**：happily ever after、might as well、someone my parents approve of
+**中文理解**：她给自己算了一笔账：如果这一生还想要幸福结局、想要恋爱，那她不如去试着爱上父母认可的人——即使这会让她心碎。
+**关键词**：happily ever after、might as well、breaks my heart
 **为什么这样写**：结尾没有反抗，只有换算：把爱情折成「父母认可的人」。might as well 是全部重量所在——不是她相信这是好选择，而是她认定没有别的选择。紧接着的 Even if it breaks my heart 让这份清醒更疼：她知道代价，还是走进去。
 **读者视角提示**：记住这个交易的条件：她要的是 romance at all，不是某个具体的人。这个退而求其次的起点，会让后面 Wynnter 的出现既是诱惑也是考验。
 

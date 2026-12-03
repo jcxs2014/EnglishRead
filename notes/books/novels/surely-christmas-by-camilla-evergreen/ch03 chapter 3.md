@@ -6,7 +6,7 @@ modified: "2026-12-03"
 # 03. Chapter 3
 
 ## 本章导航
-- **一句话概括**：两天里两场对话：December 在浴室穿着 Wynnter 的衬衫和 August 短信八卦、并承认父母的掌控；随后她在 Wynnter 家沙发上被喂甜点，听他解释送衬衫的用意，并约定以后有事直说。
+- **一句话概括**：相隔两天的两场对话：December 在浴室穿着 Wynnter 的衬衫和 August 短信八卦、并承认父母的掌控；随后她在 Wynnter 家沙发上被喂甜点，听他解释送衬衫的用意，并约定以后有事直说。
 - **情感弧线位置**：甜度继续升高，但第一次把原生家庭的阴影摊开——她越幸福，越清楚这份幸福要拿父母来换。
 - **Tropes 兑现/反转**：「闺蜜变姑嫂」以 August 的 Ew 连环惨叫兑现；「喂食」从甜点升级到整条肉桂卷；「坏男孩」反转成他一再自我克制、把主动权交给她。
 - **人物弧线**：December 说出二十四岁仍被当孩子的屈辱，也第一次承认「我从未让自己抱希望」；Wynnter 把尊重落到实处：不趁她迷恋，先立沟通规矩。
@@ -38,7 +38,7 @@ modified: "2026-12-03"
 
 **中文理解**：就在这个夏天，August 婚礼那晚，父亲差点把她锁进房间；她唯一能阻止他的办法，是告诉他 August 要嫁的男人是什么身份。因为「日落后不许出门」这条规矩，遇到特殊情况是可以破例的。
 **关键词**：locked me in my room、status of the man、after sunset、extenuating circumstances
-**为什么这样写**：两个细节把控制写得具体：锁门是物理的，「日落后不许出门」是制度化的。而她自救的方式竟是搬出「百万富翁」的身份——她比谁都清楚父母真正认的是什么。apparently 一词带着她的冷笑。
+**为什么这样写**：两个细节把控制写得具体：锁门是物理的，「日落后不许出门」是制度化的。而她自救的方式竟是搬出「那个男人的身份地位」——她比谁都清楚父母真正认的是什么。apparently 一词带着她的冷笑。
 **读者视角提示**：记住这个交换：她用「对方有钱」换到出门许可。这既是她的生存技巧，也是她对父母价值观最彻底的了解——她不是不懂规则，她一直在规则里活。
 
 > **原句 5:** "Leaving my parents is hard when there’s so much good mixed in with the terrible. It’s also hard when they’ve raised me believing that all my decisions are mistakes."
@@ -62,19 +62,19 @@ modified: "2026-12-03"
 **为什么这样写**：这句话把「克制」说成一种能力而不是美德：不是他不想要，是他不肯占便宜。infatuated 是关键词——他把她此刻的狂热看成暂时状态，因此拒绝在状态里索取承诺。作者让男主自己划出同意边界，替这段关系先立住底线。
 **读者视角提示**：与序章对照：那一夜他自认「占了便宜」，这里他把界限说清楚。他的自制不是冷淡，而是他能分清「她想要」和「她醉着」。这份清醒后面会被反复考验。
 
-> **原句 8:** "When you meet a man like Wynnter, you start counting. Just in case. August isn’t wrong about me; I am a hopeless romantic. I wanted to know the exact moment I first met my husband, so I wrote down the minute and the temperature and the weather."
-
-**中文理解**：遇到 Wynnter 这样的男人，你就会开始数日子——以防万一。August 说得没错，她是个无可救药的浪漫主义者；她想知道自己第一次遇见「丈夫」的确切时刻，所以记下了分钟、气温和天气。
-**关键词**：start counting、Just in case、hopeless romantic、minute and the temperature
-**为什么这样写**：这段把「十年七个月十三天」的来源交代清楚：不是痴情的炫耀，是她从第一天就在为「万一」做准备。分钟、气温、天气这些过量细节，既是笑点，也是她安全感的替代品——她控制不了父母，就精确记录命运。
-**读者视角提示**：记住「Just in case」：她的浪漫里一直藏着防御。她数日子不是笃定会在一起，而是怕错过证据。
-
-> **原句 9:** "“Good. If anything ever happens that makes you uneasy or confused, you come right to me, and you tell me everything. And we’ll talk until whatever it is gets sorted. No matter how much time it takes…or how tired you get…or how hopeless it feels.”"
+> **原句 8:** "“Good. If anything ever happens that makes you uneasy or confused, you come right to me, and you tell me everything. And we’ll talk until whatever it is gets sorted. No matter how much time it takes…or how tired you get…or how hopeless it feels.”"
 
 **中文理解**：他说：很好。以后不管发生什么让你不安或困惑的事，你直接来找我，把一切都告诉我；我们就一直谈，直到把事情弄清楚——不管要花多久，不管你多累，不管看起来多没希望。
 **关键词**：uneasy or confused、tell me everything、gets sorted、how hopeless it feels
 **为什么这样写**：三个 No matter 排比，把承诺从「我会听你说」升级成「我不会先走」。这段话是对全书沟通主题的正面立规：他不要她猜，也不让她一个人扛。作者让最动听的情话落在「谈」而不是「爱」上。
 **读者视角提示**：这句是后面所有冲突的参照系：凡是两人出现误会，读者都该问——她有没有来找他？他有没有守约？这条规矩会被用到，也会被违反。
+
+> **原句 9:** "When you meet a man like Wynnter, you start counting. Just in case. August isn’t wrong about me; I am a hopeless romantic. I wanted to know the exact moment I first met my husband, so I wrote down the minute and the temperature and the weather."
+
+**中文理解**：遇到 Wynnter 这样的男人，你就会开始数日子——以防万一。August 说得没错，她是个无可救药的浪漫主义者；她想知道自己第一次遇见「丈夫」的确切时刻，所以记下了分钟、气温和天气。
+**关键词**：start counting、Just in case、hopeless romantic、minute and the temperature
+**为什么这样写**：这段把「十年七个月十三天」的来源交代清楚：不是痴情的炫耀，是她从第一天就在为「万一」做准备。分钟、气温、天气这些过量细节，既是笑点，也是她安全感的替代品——她控制不了父母，就精确记录命运。
+**读者视角提示**：记住「Just in case」：她的浪漫里一直藏着防御。她数日子不是笃定会在一起，而是怕错过证据。
 
 ## 本章词汇
 ### ⭐⭐⭐ 高级

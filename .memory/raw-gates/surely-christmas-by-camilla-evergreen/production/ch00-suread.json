@@ -4,52 +4,52 @@
  "text": "notes/books/novels/surely-christmas-by-camilla-evergreen/text/ch00_prologue.txt",
  "facts": [
   {
-   "fact": "序章时间定在 August 与 Alister 那场「未办成的婚礼」之夜，叙事者是 Wynnter。",
-   "anchor": "The night of August and Alister’s not-quite wedding",
+   "fact": "整段回忆发生在 August 与 Alister 的「准婚礼」当夜，叙述者是 Wynnter。",
+   "anchor": "The night of August and Alister’s not-quite wedding…",
    "start": 58,
-   "end": 109
+   "end": 110
   },
   {
-   "fact": "Wynnter 的妹妹 August 的准丈夫 Alister 在 Wynnter 家的后院包下开放酒吧，为把 August 娶到手而使手段。",
-   "anchor": "my sister’s not-quite husband booked an open bar in my backyard tonight",
+   "fact": "Alister 是 Wynnter 姐姐 August 的准丈夫；他在 Wynnter 后院包下开放式酒吧，作为设计让 August 嫁给他的手段。",
+   "anchor": "my sister’s not-quite husband booked an open bar",
    "start": 1457,
-   "end": 1528
+   "end": 1505
   },
   {
-   "fact": "December 自己跑去开放酒吧点了一排烈酒、说了句 yolo 就一口闷完，因此醉倒。",
-   "anchor": "you asked for a line of shots, said yolo, and downed them all in one go",
-   "start": 2403,
-   "end": 2474
+   "fact": "December 签完一份古怪请愿书后去吧台要了一排 shot，喊 yolo 后一口气全喝光，随即醉得站不稳。",
+   "anchor": "a line of shots, said yolo, and downed them all",
+   "start": 2417,
+   "end": 2464
   },
   {
-   "fact": "December 说她「不被允许」喝酒；Wynnter 心里清楚她不被允许拥有的一切里也包括他自己。",
-   "anchor": "I’m not allowed to have it, you know",
-   "start": 1273,
-   "end": 1309
+   "fact": "December 借口难受要 Wynnter 带她去洗手间，却绕过洗手间把他推进他的房间并坐到他的腿上。",
+   "anchor": "push me into my room, or sit on my lap",
+   "start": 4086,
+   "end": 4124
   },
   {
-   "fact": "Wynnter 自认是 December「不被允许拥有的东西」之一，点明这段关系的禁区性质。",
-   "anchor": "because I’m one of them",
-   "start": 1387,
-   "end": 1410
+   "fact": "December 说自己在 Wynnter 眼里只是「你妹妹的朋友」、一个小孩，觉得两人之间没可能。",
+   "anchor": "Your little sister’s friend",
+   "start": 5385,
+   "end": 5412
   },
   {
-   "fact": "Wynnter 想起自己认识 December 时她只是个被保护起来的十四岁少女，两人存在年龄与人生经验差距。",
-   "anchor": "I met this woman when she was a sheltered fourteen-year-old",
-   "start": 7649,
-   "end": 7708
-  },
-  {
-   "fact": "December 承认自己从未在梦里之外吻过别人，初吻与接下来的几个吻都给了 Wynnter。",
-   "anchor": "Not outside my dreams",
-   "start": 8028,
+   "fact": "December 承认除了梦里之外从没吻过任何人，并担心自己吻得很糟。",
+   "anchor": "N-no. Not outside my dreams",
+   "start": 8022,
    "end": 8049
   },
   {
-   "fact": "Wynnter 当场要求 December 搬出父母家与他同住，并要她「成为我的妻子」；她连声答应。",
-   "anchor": "Become my wife",
+   "fact": "Wynnter 要 December 嫁给他（「Become my wife」），她说「A million times yes」。",
+   "anchor": "Become my wife.” I lift her chin on my finger",
    "start": 9266,
-   "end": 9280
+   "end": 9311
+  },
+  {
+   "fact": "Wynnter 说 Alister 用过她的床，所以当晚要把自己的床垫搬进她的房间给她睡。",
+   "anchor": "I’ll put my mattress in your room",
+   "start": 10228,
+   "end": 10261
   }
  ]
 }
