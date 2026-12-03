@@ -1,0 +1,56 @@
+{
+  "book": "taking-sides-by-rebecca-jenshak",
+  "chapter": "ch26",
+  "source": "text/ch26_chapter_25.txt",
+  "source_len_chars": 13091,
+  "facts": [
+    {
+      "fact": "Whitney 告诉 Sloane，Conrad 本周末没有比赛，人在华盛顿参加高中教练的退休仪式。",
+      "anchor": "“They aren’t. He’s in Washington for a retirement ceremony for his high school coach.”",
+      "start": 1476,
+      "end": 1562
+    },
+    {
+      "fact": "Whitney 说 Conrad 高中时常被霸凌，一提起就替他重新生气。",
+      "anchor": "“He got bullied a lot,” I say, immediately feeling angry all over again on his behalf.",
+      "start": 1754,
+      "end": 1840
+    },
+    {
+      "fact": "Sloane 说自己五年一次的同学聚会快到了，说着皱起脸。",
+      "anchor": "“I have my five-year reunion coming up.” Her face scrunches up.",
+      "start": 2789,
+      "end": 2852
+    },
+    {
+      "fact": "Whitney 查航班、心算后确认能赶上今天最后一班，松了口气，知道自己必须去。",
+      "anchor": "I search for flights, and when I do the mental math and determine I can make the very last one going out today, I’m filled with such a sense of relief, I know I have to go.",
+      "start": 5278,
+      "end": 5450
+    },
+    {
+      "fact": "Whitney 向旁边笑出声的男人赔笑，随即发现他头上戴着 Moonshot Hockey 帽子，顿时脸色刷白。",
+      "anchor": "I flash the man an apologetic smile, but then I notice the Moonshot Hockey hat perched on top of his head. The blood drains from my face.",
+      "start": 6546,
+      "end": 6683
+    },
+    {
+      "fact": "Conrad 当场介绍父母 Bruce 与 Cleo，并称 Whitney 是他的女朋友。",
+      "anchor": "“Whitney, meet my parents, Bruce and Cleo. Parents, this is my girlfriend, Whitney.”",
+      "start": 7205,
+      "end": 7289
+    },
+    {
+      "fact": "Conrad 让 Whitney 从高三校队合照里把他找出来。",
+      "anchor": "“I bet you can’t pick me out of this photo.” Conrad points to a team shot of his varsity hockey team senior year.",
+      "start": 10777,
+      "end": 10890
+    },
+    {
+      "fact": "Conrad 的笑容先展开又暗下去，直说 Whitney 的哥哥 Victor 从那以后一直恨他。",
+      "anchor": "His smile stretches across his face, then dims. “Your brother has hated me ever since.”",
+      "start": 12376,
+      "end": 12463
+    }
+  ]
+}

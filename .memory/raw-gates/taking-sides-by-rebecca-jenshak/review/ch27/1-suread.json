@@ -1,0 +1,56 @@
+{
+  "book": "taking-sides-by-rebecca-jenshak",
+  "chapter": "ch27",
+  "source": "text/ch27_chapter_26.txt",
+  "source_len_chars": 13054,
+  "facts": [
+    {
+      "fact": "Conrad 换好衣服坐在床边，面前梳妆台上摆满从少年棒球联盟到高中的奖杯奖牌，他一座都没带走。",
+      "anchor": "The dresser in front of me is covered with trophies and awards from Little League to high school. I never took any of these with me.",
+      "start": 146,
+      "end": 278
+    },
+    {
+      "fact": "Whitney 穿黑色低胸紧身裙，脚上却配了紫色 Converse，Conrad 看到笑出声。",
+      "anchor": "The black dress dips low in the front and is tight against her curves. When my gaze gets to her feet, I chuckle. She’s wearing her purple Converse.",
+      "start": 718,
+      "end": 865
+    },
+    {
+      "fact": "Whitney 打开首饰盒，低声惊呼、倒吸一口气，盯着里面的钻石耳环。",
+      "anchor": "“Conrad!” Her voice is quiet, and she sucks in a sharp breath as she stares down at the diamond earrings.",
+      "start": 2007,
+      "end": 2112
+    },
+    {
+      "fact": "Conrad 说仪式十分钟后开始，得在别人以为他落跑之前进场。",
+      "anchor": "“No,” I say through a strained laugh. “But the ceremony starts in ten minutes, so I suppose we should go in before they think I’ve bailed.”",
+      "start": 4518,
+      "end": 4657
+    },
+    {
+      "fact": "Carson 教练告诉 Whitney，他带 JV 三年才升到 varsity，那段时间教了他很多。",
+      "anchor": "“I coached JV for three years before I moved up to varsity. It taught me a lot.",
+      "start": 7519,
+      "end": 7598
+    },
+    {
+      "fact": "Conrad 演讲时发现看台半腰处坐着穿比赛日西装的 D-Low、Trav、Galaxy 和 Penn。",
+      "anchor": "Halfway up the bleachers, wearing their game day suits, are D-Low, Trav, Galaxy, and Penn.",
+      "start": 10572,
+      "end": 10662
+    },
+    {
+      "fact": "Carson 教练低声说为 Conrad 骄傲、知道这不容易并感谢他，又飞快抱了他一下。",
+      "anchor": "“I’m so proud of you. I know that wasn’t easy, but I appreciate it.” He speaks quietly so only I can hear and pulls me into another quick hug.",
+      "start": 11499,
+      "end": 11641
+    },
+    {
+      "fact": "Conrad 意识到在这些现役球员眼里，自己不是当年在这所学校念书的失败者，而是职业冰球球员 Conrad Shepard。",
+      "anchor": "To them I’m not the loser who went to school here. I’m Conrad Shepard, professional hockey player.",
+      "start": 12045,
+      "end": 12143
+    }
+  ]
+}

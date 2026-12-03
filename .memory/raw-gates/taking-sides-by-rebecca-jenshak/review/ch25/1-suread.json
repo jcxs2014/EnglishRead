@@ -1,0 +1,56 @@
+{
+  "book": "taking-sides-by-rebecca-jenshak",
+  "chapter": "ch25",
+  "source": "text/ch25_chapter_24.txt",
+  "source_len_chars": 6149,
+  "facts": [
+    {
+      "fact": "D-Low 边套上干净T恤边坏笑，问 Conrad「你女朋友要过来吗」，点明 Whitney 是 Conrad 的女朋友。",
+      "anchor": "“Is your girlfriend coming over?” D-Low smirks at me as he pulls a clean T-shirt on over his head.",
+      "start": 33,
+      "end": 131
+    },
+    {
+      "fact": "D-Low 说自己就是爱听 Conrad 承认，笑得前所未有地开，说他为 Conrad 高兴、不敢相信他真的开了口，称这是件大事。",
+      "anchor": "“I do, but I love hearing it.” His smile is as wide as I’ve ever seen it. “I’m just so happy for you. I can’t believe you asked her. That’s huge.”",
+      "start": 381,
+      "end": 527
+    },
+    {
+      "fact": "Conrad 承认是在休斯敦期间、和 Whitney 谈过之后，才意识到自己很想去参加老教练 Carson 的退休仪式。",
+      "anchor": "“When I was in Houston,” I admit. “Talking with Whitney made me realize how much I want to be there for Coach Carson.",
+      "start": 1293,
+      "end": 1410
+    },
+    {
+      "fact": "Conrad 说这趟行程很短：周五下午到，周日一早飞回。",
+      "anchor": "“I’m sure they do, but it’s a quick trip.” I’ll get in Friday afternoon and fly back early Sunday.",
+      "start": 3614,
+      "end": 3712
+    },
+    {
+      "fact": "Conrad 说 Whitney 才当了他两秒的女朋友，不想让她受罪去见他父母、看他当着老同学的面昏过去，所以她不同行。",
+      "anchor": "“She’s been my girlfriend for two seconds. I think I’ll save her the torture of meeting my parents and watching me pass out in front of my old classmates.”",
+      "start": 3766,
+      "end": 3921
+    },
+    {
+      "fact": "Conrad 说永远忘不了在休斯敦看台上看到 Whitney 穿着他的球衣为他加油。",
+      "anchor": "I’m never going to forget looking up into the stands and seeing Whitney cheering me on while wearing my jersey.",
+      "start": 4541,
+      "end": 4652
+    },
+    {
+      "fact": "Conrad 说多数已签职业合同的球员会减轻大学课业、专注冰球，而 D-Low 双主修航空航天工程与数学。",
+      "anchor": "Most guys who’ve already signed a professional deal would lessen their college load and focus on hockey. D-Low double-majored in aerospace engineering and math.",
+      "start": 4959,
+      "end": 5119
+    },
+    {
+      "fact": "D-Low 把一份稿子给 Conrad 当备稿，说只要改改措辞，里面有不少可用之处。",
+      "anchor": "“Backup in case you can’t come up with anything. You’ll have to tweak the wording, but there’s some gold in there.”",
+      "start": 5246,
+      "end": 5361
+    }
+  ]
+}
