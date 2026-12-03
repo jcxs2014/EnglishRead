@@ -1,0 +1,55 @@
+{
+ "book": "the-sorceress-of-sky-serpents-by-eden-robinson",
+ "chapter": "ch09",
+ "text": "notes/books/novels/the-sorceress-of-sky-serpents-by-eden-robinson/text/ch09_chapter_8.txt",
+ "facts": [
+  {
+   "fact": "木雕师说杀不杀洞穴虫的争论浪费精力，部落已对付天民与劫掠者过度透支。",
+   "anchor": "Much debate is being wasted on whether we should kill them or not",
+   "start": 1522,
+   "end": 1587
+  },
+  {
+   "fact": "狼族初级萨满瘦弱邋遢，眼睛追着别人看不见的东西。",
+   "anchor": "He’s very thin, a dishevelled boy",
+   "start": 5091,
+   "end": 5124
+  },
+  {
+   "fact": "祖父大骂 Gitamaa 写魔法毫无资格。",
+   "anchor": "He has as much authority to write about magic as a virgin has to write about a brothel!",
+   "start": 7953,
+   "end": 8040
+  },
+  {
+   "fact": "祖父解释萨满与精灵是不断谈判的关系，可能惨烈出错。",
+   "anchor": "Shamanism is a constant negotiation",
+   "start": 10427,
+   "end": 10462
+  },
+  {
+   "fact": "祖父推测巫师本身就是魔法的源头。",
+   "anchor": "They themselves were the source of their own magic",
+   "start": 10899,
+   "end": 10949
+  },
+  {
+   "fact": "祖父说母亲怕她被抓受刑而死，若真发生母亲活不下去。",
+   "anchor": "She wouldn’t survive it.",
+   "start": 12867,
+   "end": 12891
+  },
+  {
+   "fact": "她承认和森林族一起训练过，祖父哀叹要去告诉母亲。",
+   "anchor": "Oh, I am the one who will have to tell her.",
+   "start": 14674,
+   "end": 14717
+  },
+  {
+   "fact": "章末 Kelem 冷淡地赶她走，声音平板疲惫，连看都不看她。",
+   "anchor": "it is flat and tired and he won’t even look at me",
+   "start": 16298,
+   "end": 16347
+  }
+ ]
+}
