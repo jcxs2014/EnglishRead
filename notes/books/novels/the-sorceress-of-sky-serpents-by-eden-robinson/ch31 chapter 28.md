@@ -14,7 +14,17 @@ modified: "2026-12-03"
 
 ## 精读
 
-> **原句 1:** "“Get away from Pawi, you ugly thing! You wretched thing! I should have strangled you when you were born!"
+> **原句 1:** "At last I find him. His body has been much abused and his right arm is missing."
+
+**中文理解**：她终于找到他：尸体被严重损毁，右臂不见了。
+
+**关键词**：At last I find him / right arm is missing
+
+**为什么这样写**：用「At last」收住整章的寻找，再用「right arm is missing」给出最具体的损失；没有形容词，读者自己看见。
+
+**读者视角提示**：她找到的不是活人；这一句之后才有 Jassi 的尖叫与放逐——先让她确认死亡，再让村子审判她。
+
+> **原句 2:** "Get away from Pawi, you ugly thing! You wretched thing! I should have strangled you when you were born!"
 
 **中文理解**：Jassi 尖叫道：离 Pawi 远点，你这个丑东西！你这个坏东西！你出生的时候我就该把你掐死！
 
@@ -24,7 +34,7 @@ modified: "2026-12-03"
 
 **读者视角提示**：注意 Jassi 骂的不是「你害死了他」，而是「你本来就不该活着」；这份恨已经越过事件，变成对她整个人的判决。
 
-> **原句 2:** "“Sorcerer, go from Atlaleedis and never return. You will never be welcome back."
+> **原句 3:** "Sorcerer, go from Atlaleedis and never return. You will never be welcome back."
 
 **中文理解**：Jassi 说：Sorcerer，滚出 Atlaleedis，永远别回来；你永远不会被欢迎回来。
 
@@ -34,7 +44,7 @@ modified: "2026-12-03"
 
 **读者视角提示**：注意她说的是「Sorcerer」——这正是 Ehstes 用来烧人的罪名；Yuala 救了村子，却被安上了敌人的标签。
 
-> **原句 3:** "“Thank you,” I say to him. “You saved us, though they will not see it, being angry about Pawi. You could not know.”"
+> **原句 4:** "“Thank you,” I say to him. “You saved us, though they will not see it, being angry about Pawi. You could not know.”"
 
 **中文理解**：她对 Coot 说：谢谢你；你救了我们，虽然他们不会看见这一点，因为他们正为 Pawi 愤怒；你不可能知道这些。
 
@@ -44,7 +54,7 @@ modified: "2026-12-03"
 
 **读者视角提示**：这是她被放逐后说的第一句完整的话——不是为自己辩解，是替 Coot 说话；她的善良在这一刻没有被仇恨改掉。
 
-> **原句 4:** "I paddle north, towards Gayouyala, towards Aunt Hinaala. I don’t look back. I don’t stop, driving myself until my arms ache and my shoulders ache, but not as much, not nearly as much, as my heart."
+> **原句 5:** "I paddle north, towards Gayouyala, towards Aunt Hinaala. I don’t look back. I don’t stop, driving myself until my arms ache and my shoulders ache, but not as much, not nearly as much, as my heart."
 
 **中文理解**：她一路向北划，朝 Gayouyala、朝姨妈 Hinaala 的方向；她不回头；她不停下，逼自己划到手臂酸痛、肩膀酸痛，但都没有心那么痛。
 
