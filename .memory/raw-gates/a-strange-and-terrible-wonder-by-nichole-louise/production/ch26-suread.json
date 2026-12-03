@@ -1,0 +1,55 @@
+{
+ "book": "a-strange-and-terrible-wonder-by-nichole-louise",
+ "chapter": "ch26",
+ "text": "notes/books/novels/a-strange-and-terrible-wonder-by-nichole-louise/text/ch26_chapter_twenty_five.txt",
+ "facts": [
+  {
+   "fact": "仪式当天 Manteo 被要求穿英国式服装；White 的理由是让他看起来像殖民者，好让众人更信任他。",
+   "anchor": "insisted on the English fashion",
+   "start": 254,
+   "end": 285
+  },
+  {
+   "fact": "Manteo 把 Talbot 的皮袋藏到坟地后面、用石头压住，因为怕被人发现自己持有能牵连他的东西；他想到 Ananias 最爱拿 Howe 与 Talbot 的死来指控他。",
+   "anchor": "hidden it for fear",
+   "start": 839,
+   "end": 857
+  },
+  {
+   "fact": "仪式上 White 用一只小玻璃瓶的水为孙女施洗，命名「Virginia Anne Dare」，经文里有「He will baptize you with the Holy Ghost, and with fire」。",
+   "anchor": "Virginia Anne Dare",
+   "start": 6310,
+   "end": 6328
+  },
+  {
+   "fact": "White 以女王与 Raleigh 的名义当众宣布 Manteo 为「Roanoke 与 Dasamongueponke 之主」；Manteo 照 Raleigh 受封的样子单膝跪下。",
+   "anchor": "Lord of Roanoke and Dasamongueponke",
+   "start": 10122,
+   "end": 10157
+  },
+  {
+   "fact": "Manteo 心里明白：他不想当 Roanoke 之主，因为那不是家；更不想当 Dasamongueponke 之主，那里死的人太多了。",
+   "anchor": "where there has been so much death",
+   "start": 11311,
+   "end": 11345
+  },
+  {
+   "fact": "宴席上 Eleanor 产后虚弱、仍在流血；Manteo 想送她回家却不能——White 的「保护」、众人的猜疑、Ananias 的敌意围成一座看不见的牢。",
+   "anchor": "invisible prison",
+   "start": 14484,
+   "end": 14500
+  },
+  {
+   "fact": "Hector 偷走一条鱼逗得 Eleanor 发笑，两人刚对上目光，一声尖叫穿透宴席。",
+   "anchor": "a scream pierces through the feasting",
+   "start": 15231,
+   "end": 15268
+  },
+  {
+   "fact": "一个男人抱着一团东西冲进火光，嚷着「林子里有血」；他失手掉落，Manteo 认出那是 Talbot 湿透的长袍和断成两截的手杖。",
+   "anchor": "Edward Talbot’s sodden robe and halved staff",
+   "start": 18698,
+   "end": 18742
+  }
+ ]
+}
