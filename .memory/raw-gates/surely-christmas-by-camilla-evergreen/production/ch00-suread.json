@@ -1,0 +1,55 @@
+{
+ "book": "surely-christmas-by-camilla-evergreen",
+ "chapter": "ch00",
+ "text": "notes/books/novels/surely-christmas-by-camilla-evergreen/text/ch00_prologue.txt",
+ "facts": [
+  {
+   "fact": "序章时间定在 August 与 Alister 那场「未办成的婚礼」之夜，叙事者是 Wynnter。",
+   "anchor": "The night of August and Alister’s not-quite wedding",
+   "start": 58,
+   "end": 109
+  },
+  {
+   "fact": "Wynnter 的妹妹 August 的准丈夫 Alister 在 Wynnter 家的后院包下开放酒吧，为把 August 娶到手而使手段。",
+   "anchor": "my sister’s not-quite husband booked an open bar in my backyard tonight",
+   "start": 1457,
+   "end": 1528
+  },
+  {
+   "fact": "December 自己跑去开放酒吧点了一排烈酒、说了句 yolo 就一口闷完，因此醉倒。",
+   "anchor": "you asked for a line of shots, said yolo, and downed them all in one go",
+   "start": 2403,
+   "end": 2474
+  },
+  {
+   "fact": "December 说她「不被允许」喝酒；Wynnter 心里清楚她不被允许拥有的一切里也包括他自己。",
+   "anchor": "I’m not allowed to have it, you know",
+   "start": 1273,
+   "end": 1309
+  },
+  {
+   "fact": "Wynnter 自认是 December「不被允许拥有的东西」之一，点明这段关系的禁区性质。",
+   "anchor": "because I’m one of them",
+   "start": 1387,
+   "end": 1410
+  },
+  {
+   "fact": "Wynnter 想起自己认识 December 时她只是个被保护起来的十四岁少女，两人存在年龄与人生经验差距。",
+   "anchor": "I met this woman when she was a sheltered fourteen-year-old",
+   "start": 7649,
+   "end": 7708
+  },
+  {
+   "fact": "December 承认自己从未在梦里之外吻过别人，初吻与接下来的几个吻都给了 Wynnter。",
+   "anchor": "Not outside my dreams",
+   "start": 8028,
+   "end": 8049
+  },
+  {
+   "fact": "Wynnter 当场要求 December 搬出父母家与他同住，并要她「成为我的妻子」；她连声答应。",
+   "anchor": "Become my wife",
+   "start": 9266,
+   "end": 9280
+  }
+ ]
+}
