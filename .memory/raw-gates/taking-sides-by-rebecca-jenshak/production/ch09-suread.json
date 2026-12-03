@@ -1,0 +1,49 @@
+{
+ "book": "taking-sides-by-rebecca-jenshak",
+ "chapter": "ch09",
+ "text": "notes/books/novels/taking-sides-by-rebecca-jenshak/text/ch09_chapter_8.txt",
+ "facts": [
+  {
+   "fact": "第一次与 Whitney 亲密时，Conrad 心跳快到自己都怕被她听见，紧张得冒汗。",
+   "anchor": "My heart is beating so fast, I’m certain she can hear it.",
+   "start": 27,
+   "end": 84
+  },
+  {
+   "fact": "Conrad 承认自己没什么经验，却反过来让 Whitney 放松，说他知道该怎么做。",
+   "anchor": "I may not be experienced, but I know how this works.",
+   "start": 458,
+   "end": 510
+  },
+  {
+   "fact": "事后 Whitney 笑着说不信这是他的第一次。",
+   "anchor": "I’m not sure I believe that you haven’t done this before.",
+   "start": 3239,
+   "end": 3296
+  },
+  {
+   "fact": "Whitney 解释「不约会冰球运动员」的由来：小时候队里的男孩一旦把她当潜在女友，就不再认真对待她。",
+   "anchor": "The boys on my team didn’t take me seriously if they thought of me as a potential girlfriend",
+   "start": 4604,
+   "end": 4696
+  },
+  {
+   "fact": "Conrad 临走前说，如果「禁爱冰球运动员」的规矩解除了，他很想再见到她。",
+   "anchor": "But I’d love to see you again if the no hockey player ban is over.",
+   "start": 5061,
+   "end": 5127
+  },
+  {
+   "fact": "Conrad 看到走廊里挂着的 Victor Aven 球衣，告诉 Whitney 那家伙是联盟里最不讨人喜欢的球员。",
+   "anchor": "he’s widely regarded as the most unlikable player",
+   "start": 6133,
+   "end": 6182
+  },
+  {
+   "fact": "Whitney 平静地揭晓：Victor Aven 是她的哥哥。",
+   "anchor": "He’s my brother.",
+   "start": 6866,
+   "end": 6882
+  }
+ ]
+}
