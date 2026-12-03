@@ -1,0 +1,55 @@
+{
+ "book": "the-sorceress-of-sky-serpents-by-eden-robinson",
+ "chapter": "ch01",
+ "text": "notes/books/novels/the-sorceress-of-sky-serpents-by-eden-robinson/text/ch01_the_final_day_of_the_twelfth_stewardship.txt",
+ "facts": [
+  {
+   "fact": "叙述者 Tky 自我介绍，属 Sea Wolf 氏族，故事由他讲述。",
+   "anchor": "I am Tky, born for the Sea Wolf Clan",
+   "start": 106,
+   "end": 142
+  },
+  {
+   "fact": "父亲因 Tky 拒绝娶母亲新寡的好友而把他赶出家门，并骂他无用。",
+   "anchor": "Don’t come back until you learn respect, you malingering wastrel",
+   "start": 416,
+   "end": 480
+  },
+  {
+   "fact": "大首领病重、冬至宴会取消，Tky 失去靠吹长笛付房租的收入。",
+   "anchor": "I had been counting on working the parties to pay my rent",
+   "start": 2237,
+   "end": 2294
+  },
+  {
+   "fact": "朋友 Walanusua 是先知塔的守护者，也是 Tky 唯一可求助的人。",
+   "anchor": "who was Keeper of the Seers’ Tower",
+   "start": 3303,
+   "end": 3337
+  },
+  {
+   "fact": "Walanusua 求 Tky 把妹妹 Lala 与外甥偷送出城，因为大首领的其他妻子图谋杀害她。",
+   "anchor": "The other wives plot to kill her while her husband is ill",
+   "start": 5640,
+   "end": 5697
+  },
+  {
+   "fact": "Lala 在隧道里坦白自己怀孕，所以行动迟缓、需要照顾。",
+   "anchor": "I’m pregnant",
+   "start": 17208,
+   "end": 17220
+  },
+  {
+   "fact": "出逃当夜所有天蛇烧了大首领的大礼堂，各氏族同时反叛，城内战起。",
+   "anchor": "The sky serpents set it ablaze",
+   "start": 19438,
+   "end": 19468
+  },
+  {
+   "fact": "Tky 把 Lala 一行送上小船，自己留在燃烧的城里，借口是要看住 Walanusua。",
+   "anchor": "Someone needs to keep Walanusua honest",
+   "start": 20176,
+   "end": 20214
+  }
+ ]
+}
