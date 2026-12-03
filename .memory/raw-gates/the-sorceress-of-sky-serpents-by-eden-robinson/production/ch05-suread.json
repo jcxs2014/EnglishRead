@@ -1,0 +1,49 @@
+{
+ "book": "the-sorceress-of-sky-serpents-by-eden-robinson",
+ "chapter": "ch05",
+ "text": "notes/books/novels/the-sorceress-of-sky-serpents-by-eden-robinson/text/ch05_chapter_4.txt",
+ "facts": [
+  {
+   "fact": "Kelem 在切割台上哀求不要锯脚，Tlasa 说不动手术就会死。",
+   "anchor": "No, do not let her do this! Stop! No!",
+   "start": 715,
+   "end": 752
+  },
+  {
+   "fact": "Kelem 对 Yuala 说永远不会原谅她、永远不会忘记。",
+   "anchor": "I’ll never forget this, Yuala. Do not do this. Do not cut me.",
+   "start": 1509,
+   "end": 1570
+  },
+  {
+   "fact": "Yuala 动手锯掉 Kelem 坏死的脚，母亲随后用火灼封伤口。",
+   "anchor": "So I cut. Layers of skin, then fat, give way to the bones",
+   "start": 3712,
+   "end": 3769
+  },
+  {
+   "fact": "母亲给 Yuala 灌威士忌，并把酒浇在她被天鳗咬伤的胳膊上灼烧伤口。",
+   "anchor": "Brace yourself",
+   "start": 5034,
+   "end": 5048
+  },
+  {
+   "fact": "母亲从血滴石袋里拿了两颗，叫 Yuala 别做殉道者。",
+   "anchor": "Don’t be a martyr. It’s tiresome.",
+   "start": 7086,
+   "end": 7119
+  },
+  {
+   "fact": "母亲一句近似夸奖的话让 Yuala 崩溃大哭。",
+   "anchor": "I’m glad I can’t share, because I suddenly become a weeping mess.",
+   "start": 7746,
+   "end": 7811
+  },
+  {
+   "fact": "章末 Yuala 说只要 Kelem 活着，就算他不再认她这个朋友也认了。",
+   "anchor": "even if that means he no longer wants me as a friend",
+   "start": 9186,
+   "end": 9238
+  }
+ ]
+}
