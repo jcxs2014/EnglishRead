@@ -1,0 +1,43 @@
+{
+ "book": "the-sorceress-of-sky-serpents-by-eden-robinson",
+ "chapter": "ch17",
+ "text": "notes/books/novels/the-sorceress-of-sky-serpents-by-eden-robinson/text/ch17_chapter_15.txt",
+ "facts": [
+  {
+   "fact": "战后七名伤者不治，祖父沉默守着尸体。",
+   "anchor": "Seven with battle wounds don’t survive",
+   "start": 194,
+   "end": 232
+  },
+  {
+   "fact": "祖父说她的症状像 Hinaala 的先知异象，她可能是先知而非萨满。",
+   "anchor": "a seer and not a shaman",
+   "start": 2866,
+   "end": 2889
+  },
+  {
+   "fact": "她听到自己可能是先知，第一反应是「我还能更没用吗」。",
+   "anchor": "How much more useless could I be?",
+   "start": 3013,
+   "end": 3046
+  },
+  {
+   "fact": "Coot 用触手举着劫掠者的头，像傀儡一样让它开合下巴。",
+   "anchor": "It is holding a raider’s head",
+   "start": 5401,
+   "end": 5430
+  },
+  {
+   "fact": "Weyghan 说 taygwis 太危险，应该被清剿。",
+   "anchor": "They should be culled.",
+   "start": 6014,
+   "end": 6036
+  },
+  {
+   "fact": "章末 Weyghan 说她在战斗里像个小混乱恶魔。",
+   "anchor": "a little chaos demon in that fight",
+   "start": 7516,
+   "end": 7550
+  }
+ ]
+}
