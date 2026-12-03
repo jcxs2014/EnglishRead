@@ -16,7 +16,7 @@ modified: "2026-12-03"
 > **原句 1:** "“No.” My denial doesn’t sound convincing even to my own ears."
 
 **中文理解**：她说「没有」，可这个否认连她自己都骗不过。
-**关键词**：No / denial / not convincing / my own ears
+**关键词**：No / denial / doesn’t sound convincing / my own ears
 **为什么这样写**：一个字的否认，紧接着自我拆穿；作者不让她承认，也不让她继续嘴硬，而是让「连自己都不信」成为最诚实的回答。
 **读者视角提示**：注意她说的是「my own ears」——她已经在心里听见了自己的心动，只是还没准备说给 Conrad 听。
 

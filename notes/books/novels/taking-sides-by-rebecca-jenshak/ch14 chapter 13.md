@@ -57,7 +57,7 @@ modified: "2026-12-03"
 
 > **原句 8:** "Her smile lifts but isn’t all that believable. “We didn’t have much of a relationship. My parents split when I was a baby, and I lived with my dad and brother.”"
 **中文理解**：她笑了笑，但那个笑不太可信；她说自己和母亲没什么感情，父母在她还是婴儿时就分开了，她跟着父亲和哥哥生活。
-**关键词**：not all that believable / parents split / lived with my dad
+**关键词**：isn’t all that believable / parents split / lived with my dad
 **为什么这样写**：先写笑，再写话，脸上的表情先把“我没事”拆穿；句子短、信息硬，没有一句抱怨，反而让“没什么感情”听起来更像自我说服。
 **读者视角提示**：她只交代了跟谁住，没有解释母亲后来怎样。这段留白很短，却是全章最凉的一处。
 

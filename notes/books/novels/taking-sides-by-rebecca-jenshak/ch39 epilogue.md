@@ -51,7 +51,7 @@ modified: "2026-12-03"
 > **原句 6:** "“I don’t know if I was or not, but I found her anyway.”"
 
 **中文理解**：他说不知道自己是不是在等对的人，但反正他找到了她。
-**关键词**：I don’t know / waiting / found her anyway
+**关键词**：I don’t know / I was or not / found her anyway
 **为什么这样写**：他不肯把过去浪漫化成「守身如玉」，只承认结果；「anyway」把命运说成偶然，反而更真。
 **读者视角提示**：注意这句回应的是 Ruby 的「他在等对的人」——他拒绝这个说法，却给出了更动人的版本：不是等待，是遇见。
 

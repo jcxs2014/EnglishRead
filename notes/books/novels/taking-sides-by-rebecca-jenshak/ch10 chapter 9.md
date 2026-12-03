@@ -23,7 +23,7 @@ modified: "2026-12-03"
 > **原句 2:** "“Landon has several unpaid fees for the year and this isn’t the first laptop he’s damaged. Or the second.”"
 
 **中文理解**：Sloane 说 Landon 这学年已有几笔未缴费用，而且这已不是他弄坏的第一台电脑——也不是第二台。
-**关键词**：several unpaid fees / not the first / Or the second
+**关键词**：several unpaid fees / isn’t the first laptop / Or the second
 **为什么这样写**：「Or the second」单独成句，像补上一刀：不是偶发，而是重复；这句话同时解释了学校的强硬和 Sloane 的为难。
 **读者视角提示**：读者会和 Whitney 一样困惑：一个负责的优等生为什么反复弄坏设备？这个疑问在本章没有答案，它是为后文家庭困境留的钩子。
 

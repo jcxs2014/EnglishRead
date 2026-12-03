@@ -45,7 +45,7 @@ modified: "2026-12-03"
 
 > **原句 6:** "They zoom in on the celebration, and the moment Conrad comes into view, he’s looking up into the stands. He lifts a hand and points toward the top of the arena—toward us. That makes the boys go wild all over again."
 **中文理解**：镜头推近庆祝的人群，Conrad 一出现在画面里，就抬头望向看台。他抬起手，朝场馆高处——朝他们这边——指了一下，男孩们又一次炸开。
-**关键词**：jumbotron / points / toward us
+**关键词**：zoom in on the celebration / points / toward us
 **为什么这样写**：进球在上一段已经完成，这一段写的是"被看见"：先被大屏幕捕捉，再被她所在的这一群接收。一个指向的动作把这场比赛切成两半——一半给全场观众，一半给他们。
 **读者视角提示**：她写的是"toward us"，一个复数把看台上的他们全都包了进去。手势究竟落在谁身上，作者没有替她回答，只让男孩们先沸腾。
 

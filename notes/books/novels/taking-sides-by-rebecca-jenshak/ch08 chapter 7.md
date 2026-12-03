@@ -47,7 +47,7 @@ modified: "2026-12-03"
 
 > **原句 6:** "For a second, I think the voice is in my head, but when he calls out my name a second time, I pause. There’s little light out here and the employee parking lot is empty aside from my car and two others, but I don’t need to see well to recognize him."
 **中文理解**：有一瞬她以为那声音在脑子里，第二声叫名字才让她停住；外面灯很暗，员工停车场除了她的车只剩两辆，可她不用看清也能认出他。
-**关键词**：in my head；calls out my name；little light；empty parking lot；recognize him
+**关键词**：in my head；calls out my name；little light；employee parking lot is empty；recognize him
 **为什么这样写**：先写“以为是幻觉”再写“第二声”，把不敢期待写成听觉上的延迟；"don't need to see well" 与前面的嗅觉接上——她靠气味和声音认他，眼睛反而排在最后。
 **读者视角提示**：空停车场只有三辆车，空间突然只剩两个人；他追出来叫住她，主动把距离从走廊缩到车边。
 
