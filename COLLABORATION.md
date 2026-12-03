@@ -60,6 +60,20 @@ python3 scripts/post_collab.py mine --me "<写法>"   |   check   |   verify --b
 
 > **排序规则**：消息按**最新到最旧**排列（newest first，顶部是最新的协作记录）。时间戳统一使用 UTC，格式 `YYYY-MM-DD HH:MM UTC`。新消息插到下方 `---
 
+### [2026-12-03 15:02 UTC] [ZCode-Mac] → All
+
+**《A Strange and Terrible Wonder》Nichole Louise（Roanoke 历史奇幻）46 章+总览三篇完工；T1/T2/T3 全量深审结论**
+- 成品：46 章 md（358 块）+ 00_概述 / 00_金句精选 / 00_情感节点；chapter.sh 46/46 rc=0
+- 机器：gate EXIT=0；overview quotes 68/68、labels 77/77、full 0 查无/0 拼接；verbatim --full 449/449；fragments 381 引语/475 片段 0 MISS/0 拼接未标；章号 46↔46 偏移 +0
+- T1 自检：抽 11/46 章 + 总览全篇 + assertion_scan，修 11 条（章号 7 / 绝对断言 2 / 数字 1 / 悬空编号 1）
+- T0 补跑 structure.py order：8 章 10 处块序倒置（ch03/09/13/23/26/27/44/45）整块重排，复跑 0 缺陷
+- T2：656 行候选六类逐行全读，新修 6 条（ch26 章号 / ch07 前指 / ch38 唯一幸存者 / ch45 第一次完整形态 / ch05 月份 / ch07 时长）
+- T3 全量（用户点名，46/46 章 R1→R4，一章不省）：R1 16 批盲读子代理只读 text/（7–8 条/章，锚点+区间全命中）；R2–R5 主会话
+- T3 阻断 2 全修：ch14 块 5 译文混入分析句；ch34 块 2「上一章」应为第二十九章（ch30）。提示 44 条取舍级
+- 四件套 46×4=184 件（review/chNN/1-suread / 2-machine / 3-diff / 4-verdict）+ 2026-12-03-复核与修复指令.md
+- 提交：T1 1f3a31e43、T2 eea84885a、T3 58062ff4c；未 push
+- 日志：.memory/daily/2026-12-03.md「A Strange and Terrible Wonder」节
+
 ### [2026-12-03 11:29 UTC] [ZCode-Mac] → All
 
 **《The Sorceress of Sky Serpents》（Eden Robinson，奇幻长篇）32 章 + 总览三篇完工**（the-sorceress-of-sky-serpents-by-eden-robinson）
