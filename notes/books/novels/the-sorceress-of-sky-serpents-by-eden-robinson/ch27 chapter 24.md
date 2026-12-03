@@ -24,7 +24,17 @@ modified: "2026-12-03"
 
 **读者视角提示**：祖父教 Lift 比教 Yuala 更耐心——不是偏爱，是 Lift 没有别的老师；这份温柔也让后面「偷精灵是重罪」的规矩显得更复杂。
 
-> **原句 2:** "A single tree grows in the same spot as the hole in the world, sinking its roots into the cracks. It has faces in it, human faces. It has no bark but is raw muscle, flesh."
+> **原句 2:** "“Here,” he says. “Here is a wrongness in the world, a wound that throbs.”"
+
+**中文理解**：狼族萨满蹲下，把手悬在土上，说：这里；这里有一处世界的错位，一道抽痛的伤口。
+
+**关键词**：wrongness / wound that throbs
+
+**为什么这样写**：用「wound」把抽象的裂缝写成身体伤，萨满的感知因此可触；「throbs」让它仍在活动，不是一处死掉的遗迹。
+
+**读者视角提示**：这是他们此行的目标——标记世界的洞；随后他们用红石围圈，读者要记住这个位置，它与后面祖母展示的异界是同一处。
+
+> **原句 3:** "A single tree grows in the same spot as the hole in the world, sinking its roots into the cracks. It has faces in it, human faces. It has no bark but is raw muscle, flesh."
 
 **中文理解**：一棵孤树长在「世界之洞」的同一位置，根扎进裂缝；树干里嵌着人脸，人的脸；它没有树皮，只有生的肌肉与血肉。
 
@@ -34,7 +44,7 @@ modified: "2026-12-03"
 
 **读者视角提示**：「in the same spot as the hole in the world」——两个世界在同一位置重叠；这棵树就是裂缝的另一侧，也是后面「补裂缝」的动机所在。
 
-> **原句 3:** "A tiny spider crawls up my leg and, in the painless way of dreams, opens up my abdomen and nests inside me."
+> **原句 4:** "A tiny spider crawls up my leg and, in the painless way of dreams, opens up my abdomen and nests inside me."
 
 **中文理解**：一只小蜘蛛爬上她的腿，用梦里那种不痛的方式打开她的腹部，在里面筑巢。
 
@@ -44,7 +54,7 @@ modified: "2026-12-03"
 
 **读者视角提示**：她没有反抗——这不是袭击，是献祭的开始；下一句祖母的「代价」正好接住这个画面。
 
-> **原句 4:** "You have enough potential to become a sorceress, Grandmother’s ghost says. If you are willing to pay the price."
+> **原句 5:** "You have enough potential to become a sorceress, Grandmother’s ghost says. If you are willing to pay the price."
 
 **中文理解**：祖母说：你有足够的潜力成为女巫；如果你愿意付出代价。
 

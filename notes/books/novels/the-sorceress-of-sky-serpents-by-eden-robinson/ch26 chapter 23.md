@@ -80,7 +80,7 @@ modified: "2026-12-03"
 
 **关键词**：so close / beats with yours
 
-**为什么这样写**：用「beats with yours」写一种无法共享心灵的人能给出的最深的亲密；她不能 mind-share，只能用比喻。
+**为什么这样写**：用「beats with yours」写一种无法共享心灵的人能给出的很深的亲密；她不能 mind-share，只能用比喻。
 
 **读者视角提示**：她说这话时祖父回答「Yes, yes. Enough. Stop it.」——他被感动了，却承受不了；这一家人的爱总是被笨拙地挡住。
 
@@ -90,7 +90,7 @@ modified: "2026-12-03"
 
 **关键词**：glad we can’t share / don’t know what will happen / visiting me
 
-**为什么这样写**：全章收在一个「庆幸」上：她的缺陷成了她的保护；「what will happen」把悬念留给下一章。
+**为什么这样写**：全章收在一个「庆幸」上：她的缺陷成了她的保护；「what will happen」把悬念留在后面。
 
 **读者视角提示**：她主动选择隐瞒祖母的鬼魂——从这一章起，她与祖父之间有了一个不能说的秘密。
 

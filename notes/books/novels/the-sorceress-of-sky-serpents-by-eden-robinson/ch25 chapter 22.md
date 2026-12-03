@@ -62,7 +62,7 @@ modified: "2026-12-03"
 
 **为什么这样写**：三个短句一句比一句短，最后两个字「He is hers」像一记闷棍；「locked」说明这不是选择，是认主。
 
-**读者视角提示**：前面的狂喜在这里全部落空——她等了一辈子的精灵，是朋友的；这份失望比没有精灵更疼。
+**读者视角提示**：前面的狂喜在这里全部落空——她一直想要的精灵，是朋友的；这份失望比没有精灵更疼。
 
 > **原句 6:** "Five of the six males charge across the meadow and my soul wants to lift from my body and not be here, such is the intensity of my fear. I shake, motionless like a stunned deer."
 
