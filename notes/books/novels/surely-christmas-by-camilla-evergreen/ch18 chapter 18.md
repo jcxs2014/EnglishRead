@@ -17,7 +17,7 @@ modified: "2026-12-03"
 
 **中文理解**：母亲低下头，说：我也对不起。我知道那次惩罚太重了。你不是坏女孩，Devina，你从来都不是。
 **关键词**：I’m sorry, too、punishment was harsh、not a bad girl、never have been
-**为什么这样写**：这是全书母亲第一次道歉，而且句子极短：对不起、太重、你不是坏女孩。没有辩解，没有「但是」——正因为短，才显得是真的。
+**为什么这样写**：这是全书母亲最完整的一次道歉，而且句子极短：对不起、太重、你不是坏女孩。没有辩解，没有「但是」——正因为短，才显得是真的。
 **读者视角提示**：注意她仍叫她 Devina：道歉是真的，控制也是真的。母亲的和解从来不是一刀两断，是两种东西同时存在。
 
 > **原句 2:** "“Mom, I left when I was angry, but I didn’t leave to rebel against your rules. None of this is a rebellion. I’m grateful for the care you and Dad have put into raising me. I just don’t hold the same beliefs that you both do where it concerns what I want my life to look like.”"
@@ -39,7 +39,7 @@ modified: "2026-12-03"
 **中文理解**：她皱眉解释：他其实没有什么脾气。那天是我第一次见他真的发火。大多数时候，他的情绪相当稳定。
 **关键词**：doesn’t really have a temper、first time、actually mad、fairly consistent
 **为什么这样写**：她没有否认那次发火，只把它放回比例里：第一次、那天、平时稳定。作者让她用「consistent」这种近乎临床的词替爱人辩护，反而更可信。
-**读者视角提示**：注意她的诚实：她没说「他不会生气」，说的是「他只失控过一次」。这份精确是她的证词力量所在。
+**读者视角提示**：注意她的诚实：她没说「他不会生气」，说的是他第一次发火、平时稳定。这份精确是她的证词力量所在。
 
 > **原句 5:** "Her jaw locks, but she nods. “Your father and I managed to clear my afternoon. He couldn’t get away, but so long as this plan of yours to be married on Christmas persists, one of us will be here with you. For everything.”"
 
@@ -53,7 +53,7 @@ modified: "2026-12-03"
 **中文理解**：她说：我知道。一滴止不住的眼泪滑下脸颊。我知道你爱我。我也爱你。
 **关键词**：I know、droplet、skates down、I love you, too
 **为什么这样写**：全章最安静的一句。她没有说「我原谅你」，也没有说「没关系」，只说「我知道」——承认爱，但不抹掉伤害。眼泪替她把剩下的说了。
-**读者视角提示**：注意「I know」重复：第一次是回应母亲，第二次是确认自己。她终于能同时接住「他们爱我」和「他们伤害过我」两件事。
+**读者视角提示**：注意「I know」重复：第一次是回应母亲，第二次是接住「你们爱我」。她终于能同时接住「他们爱我」和「他们伤害过我」两件事。
 
 ## 本章词汇
 ### ⭐⭐⭐ 高级

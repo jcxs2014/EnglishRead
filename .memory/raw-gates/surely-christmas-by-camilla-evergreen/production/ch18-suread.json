@@ -4,58 +4,52 @@
  "text": "notes/books/novels/surely-christmas-by-camilla-evergreen/text/ch18_chapter_18.txt",
  "facts": [
   {
-   "fact": "母亲真的来参加试蛋糕（父亲没来）；她道歉说那次惩罚过重，并第一次说：「你不是坏女孩，Devina，你从来都不是。」",
-   "anchor": "You’re not a bad girl, Devina",
-   "start": 1733,
-   "end": 1762
+   "fact": "母亲走进他们选来试婚礼蛋糕的烘焙店时，Devina 身体僵住，Wynnter 捏住她的手臂把她从恐惧中拉回，随后手掌抵住她的背，把她往前推了一步。",
+   "anchor": "Wynnter squeezes my arm, breaking me from the frozen terror",
+   "start": 80,
+   "end": 139
   },
   {
-   "fact": "母亲解释：他们担心她尝到叛逆的甜头，于是过度收紧；「我怕我们纠过头了」，并为之道歉。",
-   "anchor": "I fear we overcorrected",
-   "start": 2722,
-   "end": 2745
+   "fact": "母亲当面向 Devina 道歉，承认那次惩罚过重，并说 Devina 从来不是坏女孩。",
+   "anchor": "I knew that punishment was harsh.",
+   "start": 1699,
+   "end": 1732
   },
   {
-   "fact": "December 对母亲说：这不是叛逆，她感激父母的养育，只是对未来生活的信念不同；她从高中第一眼就爱 Wynnter，一直没说，因为知道他们不会同意。",
-   "anchor": "I’ve been in love with Wynnter from the moment",
-   "start": 3392,
-   "end": 3438
-  },
-  {
-   "fact": "母亲说「我不喜欢他的脾气」；December 辩解：他并不真有脾气，那天是她第一次见他真发火，平时情绪相当稳定。",
-   "anchor": "I don’t like his temper",
-   "start": 3881,
-   "end": 3904
-  },
-  {
-   "fact": "December 在心里算：她已经考虑了十年九个月零两天；日记本里全是她以为只是「微薄梦想」的盘算。",
-   "anchor": "Ten years, nine months, and two days",
+   "fact": "Devina 自述：从开始考虑这件事到现在，已经过去十年九个月零两天。",
+   "anchor": "Ten years, nine months, and two days of consideration",
    "start": 4367,
-   "end": 4403
+   "end": 4420
   },
   {
-   "fact": "母亲承诺：只要圣诞婚礼的计划还在，她和父亲总有一个会陪她出席所有活动。",
-   "anchor": "one of us will be here with you. For everything",
-   "start": 5025,
-   "end": 5072
+   "fact": "母亲说她和父亲腾出了这个下午，父亲脱不开身，但只要圣诞节婚礼照办，就总会有一位家长全程陪着她。",
+   "anchor": "Your father and I managed to clear my afternoon.",
+   "start": 4883,
+   "end": 4931
   },
   {
-   "fact": "母亲说「我们爱你，Devina」；December 含泪答「我知道……我也爱你」——母女第一次像成年人一样说话。",
-   "anchor": "We love you, Devina",
-   "start": 5126,
-   "end": 5145
+   "fact": "Devina 告诉母亲，Wynn 几天前就预约好了试吃，大家在等他的祖母 Leeann 到场。",
+   "anchor": "Wynn made the appointment a few days ago.",
+   "start": 5779,
+   "end": 5820
   },
   {
-   "fact": "母亲质疑这家高档蛋糕店怎么可能短时间预订；December 只答「Wynn 认识店主」。",
-   "anchor": "Wynn knows the owner",
-   "start": 6179,
-   "end": 6199
+   "fact": "Leeann 到场后，店主亲自迎接，并把他们领进后屋一张摆着纸花的长桌。",
+   "anchor": "the owner personally greets us",
+   "start": 6300,
+   "end": 6330
   },
   {
-   "fact": "试吃三种口味：snickerdoodle、strawberry cream、chocolate salted caramel；Wynnter 抢走她第一口蛋糕。",
-   "anchor": "chocolate salted caramel",
-   "start": 7671,
-   "end": 7695
+   "fact": "Wynnter 抢走 Devina 叉上那口蛋糕，August 指着哥哥喊他“选择暴力”，并拿草莓瞄准他，被 Mr. Winslow 制止。",
+   "anchor": "He’s choosing violence!",
+   "start": 8236,
+   "end": 8259
+  },
+  {
+   "fact": "Wynnter 从自己盘里舀了更大一口蛋糕递给 Devina，她笑着接受。",
+   "anchor": "Wynnter scoops a larger bite of the cake",
+   "start": 8649,
+   "end": 8689
   }
  ]
 }
