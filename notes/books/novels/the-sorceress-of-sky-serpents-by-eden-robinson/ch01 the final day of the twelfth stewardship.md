@@ -22,7 +22,7 @@ modified: "2026-12-03"
 
 **为什么这样写**：开场先报氏族再讲被逐，把身份与耻辱放进同一句；把父亲扔他出门比作从酒馆里扔出一个撒野的醉汉，既写出动作的粗暴，也暗示父子之间早已没有体面可讲，叙述者用自嘲替自己保住了最后一点尊严。
 
-**读者视角提示**：注意「born for the Sea Wolf Clan」先于名字出现——在这座城里，氏族归属比个人姓名更先定义一个人；他笑着讲被赶出门，读者要先接住这份自嘲，才听得懂他后面为什么那样在意体面。
+**读者视角提示**：注意「born for the Sea Wolf Clan」先于名字出现——在他生长的环境里，氏族归属比个人姓名更先定义一个人；他笑着讲被赶出门，读者要先接住这份自嘲，才听得懂他后面为什么那样在意体面。
 
 > **原句 2:** "“Don’t come back until you learn respect, you malingering wastrel! Curse the day you were born, Tky. Curse it!”"
 
@@ -34,17 +34,27 @@ modified: "2026-12-03"
 
 **读者视角提示**：这句咒骂只交代父亲的判决，没交代儿子的委屈，原因要等下一段才补。先记下「学会尊重」这个条件——它会在后面 Tky 替人奔走时反复被读者想起。
 
-> **原句 3:** "Because of his illness, the winter solstice parties had been cancelled while everyone piously prayed for his return to health. I had been counting on working the parties to pay my rent. What is a gathering without a flutist?"
+> **原句 3:** "Above us all, at the summit of the city, was the Great Hall. It was the home of the Chief of Chiefs, who was sick, rumoured to have been poisoned or cursed."
 
-**中文理解**：大首领病重，冬至宴会全部取消，人人只祈祷他康复；Tky 本指望在这些宴会上吹长笛挣钱交房租，如今只剩一句自问：没有长笛手的宴会还算什么宴会？
+**中文理解**：城中最高的山顶上是大礼堂，那是大首领的居所；他病了，传言是被下毒或被诅咒。
+
+**关键词**：the Great Hall / Chief of Chiefs / poisoned or cursed
+
+**为什么这样写**：先给城市地理，再给权力中心，最后才落到病况；「rumoured」一词把病因悬在半空，读者和城里人一样只能猜。一个统治者的身体成了传闻，城里的秩序也就跟着悬起来。
+
+**读者视角提示**：大礼堂与大首领在此第一次出现，读者要记住这个位置——章末的火就烧在这里；作者先把最稳固的东西摆好，后面摧毁它时才显得响。
+
+> **原句 4:** "Because of his illness, the winter solstice parties had been cancelled while everyone piously prayed for his return to health. I had been counting on working the parties to pay my rent. What is a gathering without a flutist?"
+
+**中文理解**：因为大首领的病，冬至宴会全部取消，人人只祈祷他康复；Tky 本指望在这些宴会上吹长笛挣钱交房租，如今只剩一句自问：没有长笛手的宴会算什么宴会？
 
 **关键词**：winter solstice parties / pay my rent / flutist
 
 **为什么这样写**：这一句把城里的政治危机翻译成叙述者自己的账单：大首领的病与他的房租被并置，读者的注意力从宫廷转向市井；末尾的反问带着乐手的自负，让沉重时局里透出一点轻佻的幽默。
 
-**读者视角提示**：「What is a gathering without a flutist?」是整段最轻的一句，却交代了他的谋生方式；后面他被朋友求助、被要求用演奏打掩护，都从这把手艺来。
+**读者视角提示**：「What is a gathering without a flutist?」是整段最轻的一句，却透出他的生计与自负——他相信自己在这场取消的宴会季里本该有位置。
 
-> **原句 4:** "Since the price of my father’s favour was marriage, my only hope of sanctuary was my friend, Walanusua, who was Keeper of the Seers’ Tower, a gentle soul, a soft touch."
+> **原句 5:** "Since the price of my father’s favour was marriage, my only hope of sanctuary was my friend, Walanusua, who was Keeper of the Seers’ Tower, a gentle soul, a soft touch."
 
 **中文理解**：父亲要他娶妻，他唯一的退路是朋友 Walanusua——先知塔的守护者，一个性情温和、心软好说话的人。
 
@@ -52,9 +62,9 @@ modified: "2026-12-03"
 
 **为什么这样写**：把「避难所」直接连在一个人的名字上，说明 Tky 此刻没有家可回；「gentle soul, a soft touch」先给朋友的性情定调，也为后文他被妹妹和 Tky 推着走埋下依据。
 
-**读者视角提示**：「soft touch」既是夸奖也是提醒：这个朋友好说话，意味着他身边的人容易替他做主。读者可以留意，接下来求 Tky 办事的虽是 Walanusua 本人，推动他的却是妹妹的处境。
+**读者视角提示**：「soft touch」既是夸奖也是提醒：这个朋友好说话，意味着他容易被别人推着走。读者可以留意，Tky 找上门去，未必只是叙旧。
 
-> **原句 5:** "Ushering me in, without preamble, he asked if I knew a way out of the city without using the gates, which were locked and guarded. My friend was not one to shirk the rules."
+> **原句 6:** "Ushering me in, without preamble, he asked if I knew a way out of the city without using the gates, which were locked and guarded. My friend was not one to shirk the rules."
 
 **中文理解**：Walanusua 把 Tky 让进门，没有寒暄就问：有没有办法不走城门出城——城门已经锁了，还有守卫。叙述者补一句：这位朋友不是会绕开规矩的人。
 
@@ -62,9 +72,9 @@ modified: "2026-12-03"
 
 **为什么这样写**：问题本身就把困境说全了：城门锁死、有人看守，常规的路已经断了；末句「不是会绕开规矩的人」用一句品性说明把请求的分量压出来——连守规矩的人都来问偏门，说明事情已经大到不能守规矩。
 
-**读者视角提示**：注意 Walanusua 没有先解释原因，先问出路；这个顺序告诉读者，他此时最缺的是办法，不是道理。后面他报出「四个守卫」「去 Haapalis」，都是被 Tky 一句句问出来的。
+**读者视角提示**：注意他没有先解释原因，先问出路；这个顺序告诉读者，他此时最缺的是办法，不是道理。「not one to shirk the rules」是 Tky 的判断，读者可以拿它衡量后面发生的事。
 
-> **原句 6:** "“Oh, it is for my sister and her son. The other wives plot to kill her while her husband is ill.”"
+> **原句 7:** "“Oh, it is for my sister and her son. The other wives plot to kill her while her husband is ill.”"
 
 **中文理解**：Walanusua 说明这是为了妹妹和她的儿子：丈夫病着，其他几房妻子正谋划杀死她。
 
@@ -72,27 +82,17 @@ modified: "2026-12-03"
 
 **为什么这样写**：一句话把危险说成家常：丈夫还病着，其他几房妻子已经在商量怎么杀她。前半句交代要救的人，后半句才给原因，杀意先落地，读者随即明白这不是争宠，是争命。
 
-**读者视角提示**：这句话没有提 Lala 的名字，只称「my sister」；名字要到后面才出现。读者此时和她一样只知道有人要杀她，不知道她是谁、值不值得救——这份陌生感正是 Tky 的起点。
+**读者视角提示**：这句话没有提妹妹的名字，只称「my sister」；读者和她一样只知道有人要杀她，不知道她是谁、值不值得救——这份陌生感正是 Tky 的起点。
 
-> **原句 7:** "“Assume you’re being watched. Tell her to stay here. Oh, and you better toss me out. Demand what I owe you and then slam the door.”"
+> **原句 8:** "“Assume you’re being watched. Tell her to stay here. Oh, and you better toss me out. Demand what I owe you and then slam the door.”"
 
-**中文理解**：Tky 教朋友做戏：假定有人在监视，让 Lala 留在塔里等；然后当众向他讨债、把他轰出门去。
+**中文理解**：Tky 教朋友做戏：假定有人在监视，让她留在这里等；然后当众向他讨债、把他轰出门去。
 
 **关键词**：being watched / toss me out / slam the door
 
 **为什么这样写**：三句都是命令式，没有解释，显出 Tky 在危险里反而清醒；「toss me out」把被赶出门这个被动动作改成由他导演的掩护，同一种羞辱换一个施动者，就成了计谋。
 
-**读者视角提示**：注意他先假设「有人在看」，再安排动作——这是先想最坏情况的习惯。读者可以记住这套做戏，后面在客栈里他让 Lala 留下、自己上台演奏，用的是同一种思路。
-
-> **原句 8:** "As I hurried away, I was passed by many men in heavy leather armour, their breath clouding the air as they travelled in step. Their clan crests were removed from their robes and their armour, leaving gaps where their symbols would normally be proudly displayed and making them anonymous, accountable to no one."
-
-**中文理解**：他匆匆离开时，一队穿厚重皮甲的男人与他擦身而过，呼出的白气在冷空气里散开，步伐整齐；他们袍甲上的氏族纹章被拆掉，留下空位，谁也认不出他们是谁、该向谁负责。
-
-**关键词**：heavy leather armour / clan crests / anonymous
-
-**为什么这样写**：先写队形与呼吸，再写被拆掉的纹章：读者先看见一支军队，后才知道它刻意抹去了身份。「accountable to no one」是全段最冷的一句——没有纹章不是疏忽，是让动手的人不必负责。
-
-**读者视角提示**：这队人只是从他身边过去，没有为难他；正因如此，读者会比 Tky 更早意识到，城里已经在为政变做准备，而他还在替人安排出逃。
+**读者视角提示**：注意他先假设「有人在看」，再安排动作——这是先想最坏情况的习惯；这套做戏的要义是让监视者看到一个合情理的场面，而不是起疑。
 
 > **原句 9:** "“You’ve fooled my sentimental brother into trusting you because you served together,” Lala said. “But you are a leech and a liar. I will bring exactly what I need and will have you killed if you steal anything.”"
 
@@ -102,7 +102,7 @@ modified: "2026-12-03"
 
 **为什么这样写**：Lala 的每句都冲着「信任」去：先否定他获得信任的资格（只是同袍之情），再给他定性（寄生虫、骗子），最后用威胁收尾。三句话把她对处境的理解全说出来——她认为危险来自眼前这个向导，而不是追她的刺客。
 
-**读者视角提示**：读者刚看过 Tky 怎样安排出逃，知道她的指控并不成立；但她的敌意也不是无缘无故——一个养尊处优的贵族女子，此刻只能把命交给一个陌生男人。这份不信任会让后面的合作变得好看。
+**读者视角提示**：读者刚看过 Tky 怎样安排出逃，知道她的指控并不成立；但她的敌意也不是无缘无故——她此刻只能把命交给一个陌生男人，越害怕越要先立威。
 
 > **原句 10:** "“Don’t look at me like that. I’m not ill,” she said. “I’m pregnant.”"
 
@@ -110,23 +110,23 @@ modified: "2026-12-03"
 
 **关键词**：not ill / pregnant
 
-**为什么这样写**：两句短句之间没有铺垫，怀孕被当成一句防御性的声明说出来；前面她一路挑剔、拖延、护着行李，到这里读者才明白那些举动背后有身体的原因。短句硬邦邦地落下，正合她的性子。
+**为什么这样写**：两句短句之间没有铺垫，怀孕被当成一句防御性的声明说出来；她先否认「病」，再给出真相，顺序本身就在提防别人把她当成累赘。
 
-**读者视角提示**：Tky 只回了一个「Oh.」。这个反应既是尴尬，也是他第一次意识到这趟偷渡的风险比价钱更高：他送的不只是一个人，还有她肚子里的孩子。
+**读者视角提示**：Tky 只回了一个「Oh.」。这个反应既是尴尬，也是他第一次意识到这趟偷渡的风险比价钱更高：他送的不只是一个人。
 
 > **原句 11:** "“Get in, Tky. They’re burning the Great Hall and it has just fallen,” he said, breathlessly. “The sky serpents set it ablaze. They’re burning people.”"
 
-**中文理解**：等在船边的水手催他上船：大礼堂已经被烧塌，天蛇放的火，正在烧人。
+**中文理解**：有人催他上船：大礼堂已经被烧塌，天蛇放的火，正在烧人。
 
 **关键词**：burning the Great Hall / sky serpents / burning people
 
-**为什么这样写**：消息不是通过探子或号角传来，而是由等在船边的人气喘吁吁地说出；「it has just fallen」与「They’re burning people」两个短句把灾难压成眼前正在发生的事，读者和 Tky 同时得知城里已经变天。
+**为什么这样写**：消息不是通过探子或号角传来，而是由赶来的人气喘吁吁地说出；「it has just fallen」与「They’re burning people」两个短句把灾难压成眼前正在发生的事，读者和 Tky 同时得知城里已经变天。
 
-**读者视角提示**：注意他说的是「the sky serpents」而不是某一个氏族的蛇；后文 Tky 会追问是哪几条蛇，答案会把这桩纵火从意外变成政变。
+**读者视角提示**：他说的是「the sky serpents」而不是某一条蛇——复数本身就把这场火说成了集体行动，比任何解释都更让人不安。
 
 > **原句 12:** "I coughed and waited for the wind to shift, and when it did, I beheld the handiwork of a madman—for who else would set fire to his own city? Which heir had hatched this plan that had all six sky serpents roiling above the collapsed remains of the Great Hall, their long, sinuous bodies twisting above the black smoke billowing over the burning Hill of Nobles."
 
-**中文理解**：他爬上崖顶，冬日的太阳在雾里发着闷闷的橙光；风一转，他看见一个疯子的手笔——谁会烧自己的城？六条天蛇在塌掉的大礼堂上空翻腾，黑烟漫过燃烧的贵族山。
+**中文理解**：他咳着等风转向；风一转，他看见一个疯子的手笔——谁会烧自己的城？六条天蛇在塌掉的大礼堂上空翻腾，黑烟漫过燃烧的贵族山。
 
 **关键词**：handiwork of a madman / all six sky serpents / burning Hill of Nobles
 
