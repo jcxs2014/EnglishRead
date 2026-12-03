@@ -1,0 +1,55 @@
+{
+ "book": "surely-christmas-by-camilla-evergreen",
+ "chapter": "ch12",
+ "text": "notes/books/novels/surely-christmas-by-camilla-evergreen/text/ch12_chapter_12.txt",
+ "facts": [
+  {
+   "fact": "祖母 Leeann（Granee）把 honey-do 清单塞给孙子 Wynnter，又把 December 连同一盘雪球饼干拉进客厅盘问她。",
+   "anchor": "handed Wynnter a honey-do list, then dragged me",
+   "start": 232,
+   "end": 279
+  },
+  {
+   "fact": "December 回答 Granee 的追问：她和 Wynnter 从十月底（the end of October）开始在一起；她心里承认自己是上个月离家出走的。",
+   "anchor": "“…the end of October.”",
+   "start": 622,
+   "end": 644
+  },
+  {
+   "fact": "Granee 盯着 December 直接问她和 Wynnter 什么时候结婚，December 回答“It’s a bit complicated”。",
+   "anchor": "When are you two getting married?",
+   "start": 1043,
+   "end": 1076
+  },
+  {
+   "fact": "Wynnter 转身走开时低声说 Dece 想要孩子，并说自己希望孩子能有曾祖父母（great grandparents）。",
+   "anchor": "Dece wants kids,” Wynnter mutters",
+   "start": 2323,
+   "end": 2356
+  },
+  {
+   "fact": "Wynnter 埋怨 Granee：淋浴漏水却不肯早点打电话叫他来修，总等到过节才告诉他。",
+   "anchor": "if you had a leak in your shower",
+   "start": 1306,
+   "end": 1338
+  },
+  {
+   "fact": "Leeann 告诉 Wynnter，祖父今天开她的车去上班，司机侧后轮有点瘪，并问他有没有把车胎写进清单。",
+   "anchor": "The driver’s rear seems a bit flat.",
+   "start": 1838,
+   "end": 1873
+  },
+  {
+   "fact": "Alister 一身黑衣突然出现，宣布他已把圣诞计划做成 spreadsheet 并发到了群聊。",
+   "anchor": "I’ve already drafted a spreadsheet for it",
+   "start": 8807,
+   "end": 8848
+  },
+  {
+   "fact": "母亲 Mrs. Winslow 对 Wynnter 说，她摔他的次数是摔妹妹 August 的两倍（摔 August 只有一半），并提醒他比 August 年长。",
+   "anchor": "Only half as often as I dropped you.",
+   "start": 8384,
+   "end": 8420
+  }
+ ]
+}

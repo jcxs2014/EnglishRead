@@ -4,58 +4,52 @@
  "text": "notes/books/novels/surely-christmas-by-camilla-evergreen/text/ch14_chapter_14.txt",
  "facts": [
   {
-   "fact": "姜饼屋展上，December 的母亲突然出现，喊她的本名「Devina！」——全章冲突从此开始。",
-   "anchor": "Devina!” Abject",
-   "start": 854,
-   "end": 869
+   "fact": "母亲在人群中用叙述者已弃用的本名 Devina 喊她，打断了 Wynnter 与她的亲吻，令她当场恐惧。",
+   "anchor": "“Devina!” Abject. Horror.",
+   "start": 853,
+   "end": 878
   },
   {
-   "fact": "Wynnter 挡在母女之间，自我介绍「Wynnter Winslow, Devina's fiancé」；母亲冷冷回他：「你在我前门打了个洞。」",
-   "anchor": "Devina’s fiancé",
-   "start": 1432,
-   "end": 1447
+   "fact": "Wynnter 挡在叙述者与母亲之间，把她护在身后；母亲的高跟鞋声一步步逼近。",
+   "anchor": "Wynnter plants himself between us, securing me behind him",
+   "start": 1141,
+   "end": 1198
   },
   {
-   "fact": "母亲质问：你以为爱很重要？你在我前门打洞，我怎么知道你不会哪天在我女儿身上也打一个？",
-   "anchor": "You think love is important",
-   "start": 3396,
-   "end": 3423
+   "fact": "母亲说记得 Wynnter，因为他曾在她家前门打出一个洞；Wynnter 回说他寄过一封附修理费的道歉信。",
+   "anchor": "You punched a hole in my front door.",
+   "start": 1616,
+   "end": 1652
   },
   {
-   "fact": "母亲当众宣布：我女儿绝对不会嫁给你儿子。",
-   "anchor": "My daughter absolutely is not going to marry your son",
+   "fact": "Mr. Winslow 介入，说母亲是在跟他儿子和未来的儿媳说话，所以这事与他有关。",
+   "anchor": "You’re talking to my son and future daughter-in-law",
+   "start": 2312,
+   "end": 2363
+  },
+  {
+   "fact": "母亲当面宣布她的女儿绝对不会嫁给 Winslow 家的儿子。",
+   "anchor": "My daughter absolutely is not going to marry your son.",
    "start": 3125,
-   "end": 3178
+   "end": 3179
   },
   {
-   "fact": "母亲说「Devina」是她取的：抱着新生儿时花了几个月列名单，第一次对上眼睛就选定；她喊「别想把我女儿从我身边带走」。",
-   "anchor": "I chose that name for her when I first held her in my arms",
-   "start": 5261,
-   "end": 5319
+   "fact": "母亲说第一次把女儿抱在怀里时亲自为她选了 Devina 这个名字，并花了数月列名字清单。",
+   "anchor": "I spent months making a list.",
+   "start": 5321,
+   "end": 5350
   },
   {
-   "fact": "Mrs. Winslow 回击：若不肯支持她的选择，就无权把她的选择判为错误；并以「从母亲到母亲」保证若 Wynnter 动手就剥了他的皮。",
-   "anchor": "you have no right to deem them mistakes",
-   "start": 6821,
-   "end": 6860
+   "fact": "Mrs. Winslow 以母亲对母亲的身份承诺：若 Wynnter 敢对 Devina 动手，她和丈夫会活剥了他。",
+   "anchor": "his father and I would skin him alive",
+   "start": 6507,
+   "end": 6544
   },
   {
-   "fact": "父亲叫母亲「Marissa」把她带走；她最后盯着 Mrs. Winslow 说：从母亲到母亲，我信你的话，护好我的孩子。",
-   "anchor": "Keep my baby safe",
-   "start": 8077,
-   "end": 8094
-  },
-  {
-   "fact": "December 说「我爱他」，母亲答「爱不够」；December 回：「如果你不肯听我，就让我证明给你看什么才够。」",
-   "anchor": "Love is not enough",
-   "start": 7629,
-   "end": 7647
-  },
-  {
-   "fact": "同上：她吞下酸涩，说出这句宣战式的请求。",
-   "anchor": "let me show you what is enough",
-   "start": 7787,
-   "end": 7817
+   "fact": "母亲说「从一位母亲到另一位母亲，我拿你的话当真，护好我的孩子」，随后走开，回到父亲和他们的客户身边。",
+   "anchor": "Then she walks away, rejoining my father and their client.",
+   "start": 8097,
+   "end": 8155
   }
  ]
 }

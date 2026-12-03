@@ -4,52 +4,52 @@
  "text": "notes/books/novels/surely-christmas-by-camilla-evergreen/text/ch13_chapter_13.txt",
  "facts": [
   {
-   "fact": "两人开车去 Mistlemore——一座维多利亚风格的小镇，连快餐店都装成维多利亚样式。",
-   "anchor": "a quaint nearby town decked out in Victorian-style architecture",
-   "start": 223,
-   "end": 286
+   "fact": "十二月（December）对温特（Wynnter）说，她一直想去姜饼豪宅；温特开皮卡载她沿高速前往米斯尔莫尔（Mistlemore）。",
+   "anchor": "I’ve always wanted to go to the Gingerbread Mansion.",
+   "start": 478,
+   "end": 530
   },
   {
-   "fact": "目的地是 Mistlemore Palace 举办的 Gingerbread Mansion 活动：玻璃柜里陈列精致的食物雕塑与姜饼屋，门票贵得惊人。",
-   "anchor": "Gingerbread Mansion",
-   "start": 510,
-   "end": 529
+   "fact": "温特说明：今年把参观姜饼豪宅加进全家圣诞计划的唯一原因，是奥古斯特（August）嫁给了一个百万富翁，门票很贵。",
+   "anchor": "because August married a millionaire",
+   "start": 739,
+   "end": 775
   },
   {
-   "fact": "December 说父母这个季节总忙着客户、关系与会议，节日是全方位的采购旺季与招待旺季，所以她很少被带去商务活动。",
-   "anchor": "prime time for purchases",
-   "start": 993,
-   "end": 1017
+   "fact": "阿利斯特（Alister）曾戴金色假发一个多月，为的是骗温特的妹妹奥古斯特爱上他；当晚奥古斯特允许他做回普通自己。",
+   "anchor": "wore a blond wig for over a month",
+   "start": 3070,
+   "end": 3103
   },
   {
-   "fact": "August 与 December 在马路中间相拥，像十年没见；Wynnter 觉得这很好理解，他一分钟见不到 December 就像过了十年。",
-   "anchor": "collide in a hug as though they’ve not seen each other for a decade",
-   "start": 2616,
-   "end": 2683
+   "fact": "温特请十二月留点时间给他，奥古斯特吐舌头抢白说“她先是我朋友”，十二月则把另一只手递给温特。",
+   "anchor": "She was my friend first.",
+   "start": 4465,
+   "end": 4489
   },
   {
-   "fact": "Alister 今晚不是刺客打扮——August 让他做「平常的自己」。",
-   "anchor": "letting me be my plain old self tonight",
-   "start": 2975,
-   "end": 3014
+   "fact": "温特向爸爸告状说奥古斯特又在用大词；妈妈捧着奥古斯特的脸、鼻尖相抵，说生活不是高中作文、允许她简洁。",
+   "anchor": "August’s using too many big words again",
+   "start": 5663,
+   "end": 5702
   },
   {
-   "fact": "兄妹互相打趣 One Direction：August 曾迷 Niall，Wynnter 拿这个旧梗刺她。",
-   "anchor": "You leave Niall out of this",
-   "start": 5118,
-   "end": 5145
+   "fact": "父亲提醒大家现在只等他的母亲（Granee）到；格兰尼一到、寒暄结束，十二月就拉温特进场。",
+   "anchor": "we’re just waiting on his mother now",
+   "start": 6215,
+   "end": 6251
   },
   {
-   "fact": "进门后是奢华场面：圣诞音乐、酒红地毯、紫窗帘、内院美食摊，还有一排比 Wynnter 还大的姜饼屋。",
-   "anchor": "gingerbread houses larger than me",
-   "start": 6554,
-   "end": 6587
+   "fact": "十二月几乎把温特拽进姜饼豪宅，并起哄让阿利斯特把票交给工作人员。",
+   "anchor": "she heckles Alister to provide the staff with our tickets",
+   "start": 6349,
+   "end": 6406
   },
   {
-   "fact": "结尾 December 看到窗外飘雪，Wynnter 吻她，心想自己的命也许一直就系在她身上（Maybe it always has）。",
-   "anchor": "Maybe it always has",
-   "start": 7376,
-   "end": 7395
+   "fact": "十二月在结霜窗边惊呼外面下雪（flurries）后，温特捧住她的脸吻她，心想自己的命也许就靠这一吻。",
+   "anchor": "I cup her precious face and kiss her",
+   "start": 7281,
+   "end": 7317
   }
  ]
 }

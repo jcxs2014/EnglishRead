@@ -1,0 +1,55 @@
+{
+ "book": "surely-christmas-by-camilla-evergreen",
+ "chapter": "ch11",
+ "text": "notes/books/novels/surely-christmas-by-camilla-evergreen/text/ch11_chapter_11.txt",
+ "facts": [
+  {
+   "fact": "December 已住进 Wynnter 的住所三周；她的父母每天给她发消息确认她是否安好，并要她回家看看，她接了几次电话但每次都变成她插不上话的说教。",
+   "anchor": "It has been three weeks since I’ve come to live in bliss.",
+   "start": 113,
+   "end": 170
+  },
+  {
+   "fact": "Wynnter 经常接活，单日带回家超过一千美元；December 先在厨房偶然看到第一张支票，接着又看到第二张、第三张。",
+   "anchor": "over a thousand dollars in a single day",
+   "start": 1004,
+   "end": 1043
+  },
+  {
+   "fact": "December 手里拿的那张支票超过两千美元，她冲到车库去质问正在擦工具的 Wynnter。",
+   "anchor": "I am holding over two thousand dollars",
+   "start": 2127,
+   "end": 2165
+  },
+  {
+   "fact": "Wynnter 说那张支票原打算加进几天后到期的一张 CD，所以先放在厨房台面上提醒自己；他改口说 December 需要就拿去。",
+   "anchor": "a CD that’s reaching maturity in a few days",
+   "start": 2302,
+   "end": 2345
+  },
+  {
+   "fact": "Wynnter 一直把给 December 的工钱单独留出，承认自己拖到现在还没给她开银行账户，并称她手小、干活又仔细，是他队里的好帮手。",
+   "anchor": "I’ve been setting aside as your pay",
+   "start": 2743,
+   "end": 2778
+  },
+  {
+   "fact": "Wynnter 说那张支票只算一次普通活，而他一年大约做三百次这种活，所以账户里的钱并不稀奇。",
+   "anchor": "roughly three hundred times a year",
+   "start": 6714,
+   "end": 6748
+  },
+  {
+   "fact": "December 看到 Wynnter 手机里一个账户后低声说那是数十万美元，Wynnter 答那是他的“可动用收入”，并说当初 December 搬进来后他从几个货币市场基金调了钱过来以备搬家。",
+   "anchor": "That’s hundreds of thousands of dollars.",
+   "start": 6528,
+   "end": 6568
+  },
+  {
+   "fact": "Wynnter 讲述：August 婚礼后 December 喝醉，他把她安置在自己床上；次日他有活，便发信息给 August，August 和 Alister 帮他把 December 的车弄到她家，把她安顿在沙发上。",
+   "anchor": "She and Alister helped me get your car to her place",
+   "start": 10923,
+   "end": 10974
+  }
+ ]
+}

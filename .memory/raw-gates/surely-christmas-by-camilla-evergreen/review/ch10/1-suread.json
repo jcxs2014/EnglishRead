@@ -1,0 +1,55 @@
+{
+ "book": "surely-christmas-by-camilla-evergreen",
+ "chapter": "ch10",
+ "text": "notes/books/novels/surely-christmas-by-camilla-evergreen/text/ch10_chapter_10.txt",
+ "facts": [
+  {
+   "fact": "在 Walmart 熟食区，Wynnter 替两人点了烤鸡、土豆泥、芝士通心粉和芝士条，她自己只点了鸡肉卷（Chicken wrap）",
+   "anchor": "orders a rotisserie chicken, mashed potatoes, mac and cheese",
+   "start": 1060,
+   "end": 1120
+  },
+  {
+   "fact": "她向 Wynnter 坦白：父母把她送进那所私立预科学校，她在那里被霸凌；搬进 Amarella 后近两年父母都不听她恳求，父亲最后才同意给她转学",
+   "anchor": "being bullied at the preppy private place they sent me.",
+   "start": 3835,
+   "end": 3890
+  },
+  {
+   "fact": "她的父母昨夜反复打电话给她直到放弃，母亲今早改发短信，要她回消息确认自己仍安好",
+   "anchor": "They gave up calling over and over late last night",
+   "start": 6234,
+   "end": 6284
+  },
+  {
+   "fact": "谈到孩子时，她说想要至少两个（好让孩子像 Wynnter 和 August 一样做朋友），Wynnter 说他也想要至少两个",
+   "anchor": "I’d like at least two, too.",
+   "start": 7615,
+   "end": 7642
+  },
+  {
+   "fact": "在卡车里吃东西时，Wynnter 直接问她要不要做他的妻子；她答“是”，他随即称她为自己的未婚妻（fiancée）",
+   "anchor": "Wanna be my wife?",
+   "start": 8260,
+   "end": 8277
+  },
+  {
+   "fact": "他问要不要先去买戒指，她拒绝戒指、要求改刺婚礼纹身戒指，并提议雪花图案；他建议圣诞或槲寄生叶",
+   "anchor": "Rings are inconvenient. I’d rather get tattoos.",
+   "start": 8623,
+   "end": 8670
+  },
+  {
+   "fact": "她问 Wynnter：既然反正要办手续，能不能顺便正式改掉自己的名字；她说要保留他给自己的名字和姓，即 December Winslow",
+   "anchor": "I could officially change my first name, too, right?",
+   "start": 9359,
+   "end": 9411
+  },
+  {
+   "fact": "听她说要保留他给的名字后，Wynnter 用胳膊遮住眼睛，说自己在忍泪，并说他非常爱她",
+   "anchor": "I’m trying not to cry.",
+   "start": 9660,
+   "end": 9682
+  }
+ ]
+}

@@ -4,52 +4,52 @@
  "text": "notes/books/novels/surely-christmas-by-camilla-evergreen/text/ch11_chapter_11.txt",
  "facts": [
   {
-   "fact": "住了三周后 December 发现 Wynnter 不穷：他普通一份工作一天就能挣一千多美元，她看到的第二张支票彻底打破了「穷小子」印象。",
+   "fact": "December 已住进 Wynnter 的住所三周；她的父母每天给她发消息确认她是否安好，并要她回家看看，她接了几次电话但每次都变成她插不上话的说教。",
+   "anchor": "It has been three weeks since I’ve come to live in bliss.",
+   "start": 113,
+   "end": 170
+  },
+  {
+   "fact": "Wynnter 经常接活，单日带回家超过一千美元；December 先在厨房偶然看到第一张支票，接着又看到第二张、第三张。",
    "anchor": "over a thousand dollars in a single day",
    "start": 1004,
    "end": 1043
   },
   {
-   "fact": "Wynnter 说一直在把她的工资攒起来，想给她开账户、报税、上保险；夸她手小、细心、精确，是难得的好工人。",
-   "anchor": "The money I’ve been setting aside as your pay",
-   "start": 2733,
+   "fact": "December 手里拿的那张支票超过两千美元，她冲到车库去质问正在擦工具的 Wynnter。",
+   "anchor": "I am holding over two thousand dollars",
+   "start": 2127,
+   "end": 2165
+  },
+  {
+   "fact": "Wynnter 说那张支票原打算加进几天后到期的一张 CD，所以先放在厨房台面上提醒自己；他改口说 December 需要就拿去。",
+   "anchor": "a CD that’s reaching maturity in a few days",
+   "start": 2302,
+   "end": 2345
+  },
+  {
+   "fact": "Wynnter 一直把给 December 的工钱单独留出，承认自己拖到现在还没给她开银行账户，并称她手小、干活又仔细，是他队里的好帮手。",
+   "anchor": "I’ve been setting aside as your pay",
+   "start": 2743,
    "end": 2778
   },
   {
-   "fact": "他给她看自己的「可动用」账户，里面有几十万美元；他说自己「没做什么」。",
-   "anchor": "hundreds of thousands of dollars",
-   "start": 6535,
-   "end": 6567
-  },
-  {
-   "fact": "他解释收入：旅游小镇里本地人和企业都找他，一年大约做三百份普通工作，数学不难。",
-   "anchor": "an average job I do roughly three hundred times a year",
-   "start": 6694,
+   "fact": "Wynnter 说那张支票只算一次普通活，而他一年大约做三百次这种活，所以账户里的钱并不稀奇。",
+   "anchor": "roughly three hundred times a year",
+   "start": 6714,
    "end": 6748
   },
   {
-   "fact": "他原计划攒到一百万美元，再用「钱」向 December 的父母和自己证明配得上她。",
-   "anchor": "save a million dollars",
-   "start": 8903,
-   "end": 8925
+   "fact": "December 看到 Wynnter 手机里一个账户后低声说那是数十万美元，Wynnter 答那是他的“可动用收入”，并说当初 December 搬进来后他从几个货币市场基金调了钱过来以备搬家。",
+   "anchor": "That’s hundreds of thousands of dollars.",
+   "start": 6528,
+   "end": 6568
   },
   {
-   "fact": "他自认是「Beast to your Beauty」，说至少想给她一座带图书馆的城堡。",
-   "anchor": "the Beast to your Beauty",
-   "start": 9365,
-   "end": 9389
-  },
-  {
-   "fact": "下周感恩节在他祖母 Granee 家过，全家人都会去；Alister 做了表格分配谁带什么菜。",
-   "anchor": "We usually head to Granee’s house",
-   "start": 10450,
-   "end": 10483
-  },
-  {
-   "fact": "他在表格的空白格里填了 snowballs，说「它们就是我们。去他的秋天，我们做冬日圣诞甜点」，要约她一起做。",
-   "anchor": "They’re us. Screw autumn",
-   "start": 13646,
-   "end": 13670
+   "fact": "Wynnter 讲述：August 婚礼后 December 喝醉，他把她安置在自己床上；次日他有活，便发信息给 August，August 和 Alister 帮他把 December 的车弄到她家，把她安顿在沙发上。",
+   "anchor": "She and Alister helped me get your car to her place",
+   "start": 10923,
+   "end": 10974
   }
  ]
 }

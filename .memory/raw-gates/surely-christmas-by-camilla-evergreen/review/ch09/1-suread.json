@@ -1,0 +1,55 @@
+{
+ "book": "surely-christmas-by-camilla-evergreen",
+ "chapter": "ch09",
+ "text": "notes/books/novels/surely-christmas-by-camilla-evergreen/text/ch09_chapter_9.txt",
+ "facts": [
+  {
+   "fact": "温特对十二月说，她父母把她锁在卧室里整整一周，而她「快二十五岁」（a quarter of a century），他认为这完全不正常。",
+   "anchor": "they locked you in your bedroom for a week",
+   "start": 827,
+   "end": 869
+  },
+  {
+   "fact": "十二月告诉父母自己没事、和「我爱的男人」在一起；她猜父母大概以为她跟福雷斯特（Forrest）私奔了。",
+   "anchor": "I told them I’m okay and that I’m with the man I love.",
+   "start": 174,
+   "end": 228
+  },
+  {
+   "fact": "十二月在电话里对母亲说「我不回家，妈」，随后挂断电话并把铃声关掉。",
+   "anchor": "I’m not coming home, Mom.",
+   "start": 2141,
+   "end": 2166
+  },
+  {
+   "fact": "十二月说她完全忘了阿利斯特（Alister）是百万富翁，并说「我们有有权势的朋友能保护我们」。",
+   "anchor": "I completely forgot Alister was a millionaire.",
+   "start": 1714,
+   "end": 1760
+  },
+  {
+   "fact": "温特算给她听：多养一个人每月大概只多花两百来美元（an extra couple hundred bucks a month），因为客房已备好家具。",
+   "anchor": "it’s maybe an extra couple hundred bucks a month",
+   "start": 3803,
+   "end": 3851
+  },
+  {
+   "fact": "温特承认他在奥古斯特（August）婚礼第二天调换了床垫：阿利斯特睡过她挑的那张几天，之后一直由他自己睡，为「去掉他的细菌」。",
+   "anchor": "I swapped the mattresses the day after August’s wedding.",
+   "start": 10881,
+   "end": 10937
+  },
+  {
+   "fact": "温特把早饭从八点改到七点半、八点半出门，并说要先去沃尔玛给她买干活穿的工装（还说要优先买背带裤）。",
+   "anchor": "breakfast’s at seven-thirty",
+   "start": 10264,
+   "end": 10291
+  },
+  {
+   "fact": "温特问要不要第二天早上、他第一个活之前就结婚；十二月说她想要像奥古斯特那样小而体面的婚礼，并希望父母能到场。",
+   "anchor": "Should we just get married in the morning, you think?",
+   "start": 8174,
+   "end": 8227
+  }
+ ]
+}

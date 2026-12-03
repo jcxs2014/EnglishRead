@@ -4,52 +4,52 @@
  "text": "notes/books/novels/surely-christmas-by-camilla-evergreen/text/ch12_chapter_12.txt",
  "facts": [
   {
-   "fact": "感恩节在 Wynnter 与 August 的祖母 Leeann（Granee）家过；她一见到 December 就把她连人带雪球饼干拖进客厅「审问」。",
-   "anchor": "otherwise known as Granee",
-   "start": 171,
-   "end": 196
+   "fact": "祖母 Leeann（Granee）把 honey-do 清单塞给孙子 Wynnter，又把 December 连同一盘雪球饼干拉进客厅盘问她。",
+   "anchor": "handed Wynnter a honey-do list, then dragged me",
+   "start": 232,
+   "end": 279
   },
   {
-   "fact": "被问在一起多久，December 答「十月底」；Granee 抱怨竟然没人告诉她，大呼「这是什么样的背叛」。",
-   "anchor": "the end of October",
-   "start": 624,
-   "end": 642
+   "fact": "December 回答 Granee 的追问：她和 Wynnter 从十月底（the end of October）开始在一起；她心里承认自己是上个月离家出走的。",
+   "anchor": "“…the end of October.”",
+   "start": 622,
+   "end": 644
   },
   {
-   "fact": "Granee 打趣 December：你确定要跟这种脾气坏的人在一起？海里有大约五百万条更好的鱼。",
-   "anchor": "five million better fish in the sea",
-   "start": 2282,
-   "end": 2317
+   "fact": "Granee 盯着 December 直接问她和 Wynnter 什么时候结婚，December 回答“It’s a bit complicated”。",
+   "anchor": "When are you two getting married?",
+   "start": 1043,
+   "end": 1076
   },
   {
-   "fact": "Wynnter 一边走开一边丢下一句：Dece 想要孩子，我希望他们能有曾祖父母——Granee 立刻改口追问。",
-   "anchor": "Dece wants kids",
+   "fact": "Wynnter 转身走开时低声说 Dece 想要孩子，并说自己希望孩子能有曾祖父母（great grandparents）。",
+   "anchor": "Dece wants kids,” Wynnter mutters",
    "start": 2323,
-   "end": 2338
+   "end": 2356
   },
   {
-   "fact": "祖母家淋浴漏水、祖父的车胎也瘪了，都是 Wynnter 来才发现要修；他抱怨她总等过节才说。",
-   "anchor": "a leak in your shower",
-   "start": 1317,
+   "fact": "Wynnter 埋怨 Granee：淋浴漏水却不肯早点打电话叫他来修，总等到过节才告诉他。",
+   "anchor": "if you had a leak in your shower",
+   "start": 1306,
    "end": 1338
   },
   {
-   "fact": "圣诞前的所有活动都排在晚上——这解释了 December 以前为何从没被邀请：她天黑后不许出门。",
-   "anchor": "Every last event is scheduled in the evenings",
-   "start": 5873,
-   "end": 5918
+   "fact": "Leeann 告诉 Wynnter，祖父今天开她的车去上班，司机侧后轮有点瘪，并问他有没有把车胎写进清单。",
+   "anchor": "The driver’s rear seems a bit flat.",
+   "start": 1838,
+   "end": 1873
   },
   {
-   "fact": "Alister 穿一身黑（在 August 的故事里扮杀手）突然出现，宣布已把圣诞计划表格发到群聊。",
-   "anchor": "dressed completely in black",
-   "start": 8741,
-   "end": 8768
+   "fact": "Alister 一身黑衣突然出现，宣布他已把圣诞计划做成 spreadsheet 并发到了群聊。",
+   "anchor": "I’ve already drafted a spreadsheet for it",
+   "start": 8807,
+   "end": 8848
   },
   {
-   "fact": "December 回想在父母家过节只是办活动、拓展客户关系的场合，很少有温馨；她希望父母也能看见并接受 Wynnter 家的这种温暖。",
-   "anchor": "boost connections with their clients",
-   "start": 9195,
-   "end": 9231
+   "fact": "母亲 Mrs. Winslow 对 Wynnter 说，她摔他的次数是摔妹妹 August 的两倍（摔 August 只有一半），并提醒他比 August 年长。",
+   "anchor": "Only half as often as I dropped you.",
+   "start": 8384,
+   "end": 8420
   }
  ]
 }
