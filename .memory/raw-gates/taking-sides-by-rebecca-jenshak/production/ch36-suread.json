@@ -1,0 +1,49 @@
+{
+ "book": "taking-sides-by-rebecca-jenshak",
+ "chapter": "ch36",
+ "text": "notes/books/novels/taking-sides-by-rebecca-jenshak/text/ch36_chapter_35.txt",
+ "facts": [
+  {
+   "fact": "Victor 把号码给 Conrad，说如果他对 Whitney 不好，自己会回来揍他。",
+   "anchor": "if you don’t, I’ll be back to kick your ass.",
+   "start": 3411,
+   "end": 3455
+  },
+  {
+   "fact": "Victor 递上写着号码的纸片，说万一 Whitney 需要什么可以找他。",
+   "anchor": "My number. In case she needs anything.",
+   "start": 3554,
+   "end": 3592
+  },
+  {
+   "fact": "Victor 提醒 Conrad，Whitney 今天要告诉父亲怀孕的事。",
+   "anchor": "She’s telling our dad today.",
+   "start": 3897,
+   "end": 3925
+  },
+  {
+   "fact": "Whitney 说父亲听到怀孕消息并不高兴，但也不算最糟。",
+   "anchor": "he wasn’t thrilled, but it could have gone worse.",
+   "start": 7710,
+   "end": 7759
+  },
+  {
+   "fact": "Whitney 说自己从未这样满足过。",
+   "anchor": "I feel more content than I ever have.",
+   "start": 8130,
+   "end": 8167
+  },
+  {
+   "fact": "Conrad 对 Whitney 说他爱她，超过他以为自己能爱一个人的程度。",
+   "anchor": "I love you more than I thought it was possible to love someone.",
+   "start": 8552,
+   "end": 8615
+  },
+  {
+   "fact": "章末 Whitney 用昵称回应他关于「第二课」的问题。",
+   "anchor": "One thing at a time, Charming.",
+   "start": 9512,
+   "end": 9542
+  }
+ ]
+}
