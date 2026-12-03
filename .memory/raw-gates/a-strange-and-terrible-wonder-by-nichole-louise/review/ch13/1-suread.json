@@ -1,0 +1,70 @@
+{
+ "book": "a-strange-and-terrible-wonder-by-nichole-louise",
+ "chapter": "ch13",
+ "text": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/a-strange-and-terrible-wonder-by-nichole-louise/text/ch13_chapter_twelve.txt",
+ "total_chars": 13897,
+ "facts": [
+  {
+   "fact": "埃莉诺把掰碎泡进淡啤酒里变软的硬面包递给阿纳尼亚斯，此时他脸上的肿已消退、能走回舱角。",
+   "anchor": "He sits and Eleanor hands him a bit of hard bread made somewhat soft again in a mug of thin ale.",
+   "start": 260,
+   "end": 356
+  },
+  {
+   "fact": "埃莉诺告诉阿纳尼亚斯，据父亲说离船者是 Wildye 与 Scot，费尔南德斯看见他们走了。",
+   "anchor": "“It has been determined the men were Wildye and Scot. Know ye them?”",
+   "start": 1333,
+   "end": 1401
+  },
+  {
+   "fact": "埃莉诺的父亲没听出阿纳尼亚斯话里的讥讽，只点头沉思，并要阿纳尼亚斯带上曼特奥同行。",
+   "anchor": "he simply nods and steeples his hands in thought. “Thank ye, Ananias. Take Manteo with ye?”",
+   "start": 7296,
+   "end": 7387
+  },
+  {
+   "fact": "埃莉诺望见远处灰绿色斑块，指给父亲看并问那是不是伊斯帕尼奥拉岛。",
+   "anchor": "Eleanor catches a grayish green splotch in the distance. “Father, look. Is that Hispaniola?”",
+   "start": 7879,
+   "end": 7971
+  },
+  {
+   "fact": "埃莉诺向父亲指出船似乎在与海岸平行航行，而非朝岛驶去。",
+   "anchor": "In fact, it appears they are running parallel with its shore rather than toward it.",
+   "start": 9517,
+   "end": 9600
+  },
+  {
+   "fact": "费尔南德斯转告：塔尔博特告知他，牛商阿兰森数月前已被西班牙人逮捕，故不能靠岸。",
+   "anchor": "my associate, Alanson the cattle dealer, was arrested by the Spanish some months past",
+   "start": 11855,
+   "end": 11940
+  },
+  {
+   "fact": "塔尔博特首次开口，以陌生而年轻的声音称与沃尔辛厄姆和迪共事能得知隐秘之事。",
+   "anchor": "“Working closely with Walsingham and Dee, one learns things otherwise kept secret,” says an unfamiliar voice.",
+   "start": 12120,
+   "end": 12229
+  },
+  {
+   "fact": "阿纳尼亚斯带着另外三名男子（最后一人是曼特奥）出舱准备登岸，殊不知父亲已决定不停靠。",
+   "anchor": "As if on cue, Ananias emerges from the main hatch with three other men, the last being Manteo.",
+   "start": 13246,
+   "end": 13340
+  }
+ ],
+ "relationships": [
+  "阿纳尼亚斯是总督怀特的女婿、埃莉诺的丈夫，他自恃这层身份高人一等",
+  "阿纳尼亚斯从前只是个普通的砌砖匠",
+  "埃莉诺是总督怀特之女，正怀着身孕",
+  "简·皮尔斯（Jane Pierce）医治了阿纳尼亚斯，使他消肿康复",
+  "曼特奥曾师从托马斯·哈里奥特，能辨认安全食物",
+  "费尔南德斯是领航员，与总督怀特素有争执",
+  "离船者是 Wildye 与 Scot"
+ ],
+ "numbers": [
+  "two men（两名男子在 Rosse Bay 离船）",
+  "three other men（阿纳尼亚斯带三名男子出舱）",
+  "nearly an hour ago（埃莉诺称岛屿近一小时前就在同样距离）"
+ ]
+}

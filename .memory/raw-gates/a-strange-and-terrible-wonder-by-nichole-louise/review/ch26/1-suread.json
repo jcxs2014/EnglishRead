@@ -1,0 +1,70 @@
+{
+ "book": "a-strange-and-terrible-wonder-by-nichole-louise",
+ "chapter": "ch26",
+ "text": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/a-strange-and-terrible-wonder-by-nichole-louise/text/ch26_chapter_twenty_five.txt",
+ "total_chars": 18744,
+ "facts": [
+  {
+   "fact": "White奉圣父、圣子、圣灵之名，用瓶中之水为婴儿施洗并取名Virginia Anne Dare。",
+   "anchor": "I baptize you Virginia Anne Dare in the name of the Father, and the Son, and the Holy Ghost.",
+   "start": 6296,
+   "end": 6388
+  },
+  {
+   "fact": "Manteo单膝跪地接受封号，如同当年Raleigh受女王册封。",
+   "anchor": "Manteo hesitates, then goes down upon one knee as he had seen Raleigh do the day of his knighting",
+   "start": 9352,
+   "end": 9449
+  },
+  {
+   "fact": "White宣读诏书，以女王与Raleigh之名封Manteo为Roanoke与Dasamongueponke领主。",
+   "anchor": "I do invoke their powers by proxy to proclaim you Manteo, Lord of Roanoke and Dasamongueponke.",
+   "start": 10064,
+   "end": 10158
+  },
+  {
+   "fact": "宴席上Jane提起装Virginia的篮子，动身回Dare家。",
+   "anchor": "At the end of the table, Jane lifts",
+   "start": 12770,
+   "end": 12805
+  },
+  {
+   "fact": "一声尖叫打断宴会，众人停止歌舞与进餐。",
+   "anchor": "when a scream pierces through the feasting.",
+   "start": 15226,
+   "end": 15269
+  },
+  {
+   "fact": "White发现Eleanor仍独自留在桌旁，便命Manteo看守她。",
+   "anchor": "White hesitates when he realizes Eleanor is still at the table.",
+   "start": 15754,
+   "end": 15817
+  },
+  {
+   "fact": "暴雨中Manteo牵起Eleanor的手，两人跑向住处，Eleanor捂腹忍痛。",
+   "anchor": "Manteo takes her hand, and they run into the bulk of the settlement.",
+   "start": 17198,
+   "end": 17266
+  },
+  {
+   "fact": "一名男子举着不明残骸声称林中有血，跌倒后Manteo认出Talbot的湿袍和断杖。",
+   "anchor": "but not before Manteo catches sight of Edward Talbot",
+   "start": 18659,
+   "end": 18711
+  }
+ ],
+ "relationships": [
+  "John White是总督，也是Eleanor的父亲、Virginia的外祖父",
+  "Ananias Dare是Eleanor的丈夫、White的女婿、Virginia的父亲",
+  "Manteo是Croatoan人，受封Roanoke与Dasamongueponke领主",
+  "Jane Pierce负责照料Virginia",
+  "Hector是Eleanor的獒犬"
+ ],
+ "numbers": [
+  "three years ago（White称第一艘英国船三年前抵达）",
+  "first English child（White称这是新世界海岸上第一个英国孩子）",
+  "second journey（Manteo说第二次赴英并非本意）",
+  "only days earlier（Eleanor几天前才分娩）",
+  "one knee（Manteo单膝跪地受封）"
+ ]
+}

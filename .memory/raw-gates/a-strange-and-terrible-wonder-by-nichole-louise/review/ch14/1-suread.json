@@ -1,0 +1,72 @@
+{
+ "book": "a-strange-and-terrible-wonder-by-nichole-louise",
+ "chapter": "ch14",
+ "text": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/a-strange-and-terrible-wonder-by-nichole-louise/text/ch14_chapter_thirteen.txt",
+ "total_chars": 18466,
+ "facts": [
+  {
+   "fact": "七月中旬，众人驶过库拉沃滕的沙岸进入帕穆伊克湾，约翰·怀特组建含曼特奥的搜索队，乘平底船去罗阿诺克寻找格伦维尔的人。",
+   "anchor": "By mid-July, they sail past the sands of Kurawoten and into the Pamouik Sound.",
+   "start": 62,
+   "end": 140
+  },
+  {
+   "fact": "曼特奥打算为怀特和英国人做完这最后一件事，就到莱恩旧堡找独木舟回家。",
+   "anchor": "he will find a canoe at the Lane’s old fort and return home.",
+   "start": 357,
+   "end": 417
+  },
+  {
+   "fact": "塔尔博特从挎包取出一份封缄的卷轴，递给总督怀特。",
+   "anchor": "Talbot pulls a small scroll from his satchel and hands it to the governor.",
+   "start": 4852,
+   "end": 4926
+  },
+  {
+   "fact": "因卷轴指令，搜索队改在罗阿诺克南端登陆，而非莱恩旧堡所在的北端。",
+   "anchor": "They land at the southern end of Roanoke, rather than the north where Lane’s old fort sits.",
+   "start": 8671,
+   "end": 8762
+  },
+  {
+   "fact": "阿纳尼亚斯跳进坑里用木棍继续探查，挖出层层焦黑开裂的骨头。",
+   "anchor": "He probes further to uncover the rest. Bones upon bones, charred and cracked.",
+   "start": 13246,
+   "end": 13323
+  },
+  {
+   "fact": "塔尔博特索要样本，怀特点头后，阿纳尼亚斯用巴掌大的瓶子舀取骨灰与碎骨，装到半瓶。",
+   "anchor": "Ananias scoops the palm-sized bottle into the mixture of ash and cracked bone, enough to fill the vessel halfway",
+   "start": 14175,
+   "end": 14287
+  },
+  {
+   "fact": "曼特奥追问：若众人都死了，是谁把他们烧了？怀特反问是塞科坦人还是曼特奥的族人。",
+   "anchor": "“But if they all perished, who burned them?” Manteo asks, after a time.",
+   "start": 15937,
+   "end": 16008
+  },
+  {
+   "fact": "怀特命令众人对当日所见严守秘密，不许妇女儿童知道，也不许胡乱猜测。",
+   "anchor": "“Hear ye, men, ye will employ the greatest discretion in what was found here today.",
+   "start": 16523,
+   "end": 16606
+  }
+ ],
+ "relationships": [
+  "埃莉诺·戴尔是阿纳尼亚斯之妻，身怀六甲",
+  "阿纳尼亚斯是总督怀特的女婿，也是怀特的助手",
+  "曼特奥是克罗阿托安人，任怀特的助手，数日内将返乡",
+  "塔尔博特受理查德·格伦维尔爵士指派，持有其纹章封缄的密令",
+  "爱德华·斯塔福德船长指挥这艘平底船",
+  "马丁（Martyn）是提出质疑的殖民者"
+ ],
+ "numbers": [
+  "mid-July（七月中旬抵达帕穆伊克湾）",
+  "Twenty by length and ten the other（坑长二十步、宽十步）",
+  "nigh on a year（格伦维尔把部下弃置近一年）",
+  "some ten paces away（阿纳尼亚斯坐在约十步外）",
+  "perhaps an hour（步行约一小时后闻到烧焦味）",
+  "a few days（平底船装载数日补给）"
+ ]
+}

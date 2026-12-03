@@ -1,0 +1,69 @@
+{
+ "book": "a-strange-and-terrible-wonder-by-nichole-louise",
+ "chapter": "ch36",
+ "text": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/a-strange-and-terrible-wonder-by-nichole-louise/text/ch36_chapter_thirty_five.txt",
+ "total_chars": 28389,
+ "facts": [
+  {
+   "fact": "曼蒂奥告诉埃莉诺：这怪物不是曼托阿克的造物，他相信是人——英国人——造出来的。",
+   "anchor": "“But this...whatever it is. This is not a creation of the Mantoac. I believe man has created this thing. Englishmen.”",
+   "start": 1527,
+   "end": 1644
+  },
+  {
+   "fact": "埃莉诺说出“约翰·迪，女王的术士”，与曼蒂奥同时想到塔尔博特的书。",
+   "anchor": "“John Dee. The queen’s sorcerer.”",
+   "start": 1756,
+   "end": 1789
+  },
+  {
+   "fact": "曼蒂奥把灯交给埃莉诺，搬开长凳，露出夯土地面下的暗格，取出塔尔博特的袋子。",
+   "anchor": "Manteo hands her the lantern so he can move a bench aside to reveal a compartment dug into the packed earth floor.",
+   "start": 2736,
+   "end": 2850
+  },
+  {
+   "fact": "埃莉诺从书中认出硫磺，读出其用途是驱赶鬼魂。",
+   "anchor": "“Brimstone, indeed,” she says, then reads, “used for banishing spirits.”",
+   "start": 5799,
+   "end": 5871
+  },
+  {
+   "fact": "曼蒂奥拿出自己的刀放在书上，说托马斯曾认为这刀是碧玉。",
+   "anchor": "“Perhaps it is the same. Thomas once said he believed it to be jasper.”",
+   "start": 7150,
+   "end": 7221
+  },
+  {
+   "fact": "迪奥尼斯·哈维念出最后一句神秘话语后，当场燃烧起来。",
+   "anchor": "With a final, mysterious word, Harvye erupts into flames",
+   "start": 14443,
+   "end": 14499
+  },
+  {
+   "fact": "埃莉诺照书页念出词句，那曾为人的东西随即起火，她丢下手中的硫磺。",
+   "anchor": "When the once-man bursts into flames, Eleanor drops the brimstone and sucks air between her teeth.",
+   "start": 18628,
+   "end": 18726
+  },
+  {
+   "fact": "被曼蒂奥的话激怒的威尔（“鸡脖子”）扑向曼蒂奥，众人起哄。",
+   "anchor": "The last part sends Chicken Neck into a rage, and he lunges for Manteo.",
+   "start": 24872,
+   "end": 24943
+  }
+ ],
+ "relationships": [
+  "约翰·迪是女王的术士（“The queen’s sorcerer”），塔尔博特是他派来罗阿诺克的人（“John Dee send his man to Roanoke”）",
+  "罗伯特·埃利斯是托马斯·埃利斯之子（“his son”）",
+  "埃莉诺是阿纳尼亚斯·戴尔的遗孀（“her husband”已死）",
+  "哈维太太有婴儿（“Mistress Harvye and her babe”）",
+  "阿利斯·查普曼的丈夫是搜索队中另一名已婚男子（“Alis Chapman’s husband”）",
+  "威尔讥讽曼蒂奥为“罗阿诺克的大领主”（“the great Lord of Roanoke”）"
+ ],
+ "numbers": [
+  "six and ten years（十六岁）——罗伯特·埃利斯的年龄",
+  "three paces from the gate（离门三步）——哈维停下的位置",
+  "two paces away（两步之外）——埃莉诺走到众人跟前斥责威尔时的距离"
+ ]
+}

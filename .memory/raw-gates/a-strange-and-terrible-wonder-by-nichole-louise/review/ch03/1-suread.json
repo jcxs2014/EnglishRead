@@ -1,0 +1,75 @@
+{
+ "book": "a-strange-and-terrible-wonder-by-nichole-louise",
+ "chapter": "ch03",
+ "text": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/a-strange-and-terrible-wonder-by-nichole-louise/text/ch03_chapter_two.txt",
+ "total_chars": 13296,
+ "facts": [
+  {
+   "fact": "阿纳尼亚斯在炉边坐下，手托下巴、挠着多年痘疤上的胡茬，目光盯着炉火等岳父带回消息。",
+   "anchor": "Ananias rests his chin in his hand, idly itches the stubble covering years-old pock marks.",
+   "start": 2559,
+   "end": 2649
+  },
+  {
+   "fact": "约翰·怀特深夜到访，向女儿埃莉诺与女婿宣布罗利选他为下一块殖民地的总督。",
+   "anchor": "Sir Walter Raleigh has chosen me as governor for the next colony",
+   "start": 8248,
+   "end": 8312
+  },
+  {
+   "fact": "怀特说阿纳尼亚斯已同意做他的助手之一，并将因此获得纹章。",
+   "anchor": "Ananias has agreed to be one of my assistants. He will receive heraldry",
+   "start": 9403,
+   "end": 9474
+  },
+  {
+   "fact": "阿纳尼亚斯兴奋地宣布“我们要去弗吉尼亚”，即全家同行。",
+   "anchor": "We are going to Virginia.",
+   "start": 7984,
+   "end": 8009
+  },
+  {
+   "fact": "埃莉诺拒绝带孩子同行，阿纳尼亚斯回答孩子将留在她母亲那里。",
+   "anchor": "Of course not. They will stay with your mother.",
+   "start": 10823,
+   "end": 10870
+  },
+  {
+   "fact": "阿纳尼亚斯以“我需要妻子在我身边”为由，要求埃莉诺同行，好让其他殖民者相信带家眷是安全的。",
+   "anchor": "I need my wife at my side",
+   "start": 10585,
+   "end": 10610
+  },
+  {
+   "fact": "埃莉诺提出条件：若母亲同意照看杰克与坦姆辛，她才肯去弗吉尼亚。",
+   "anchor": "If she agrees for Jack and Tamsyn to live under her care, then I will go.",
+   "start": 12692,
+   "end": 12765
+  },
+  {
+   "fact": "叙述点明杰克四岁、坦姆辛两岁，太小而无法承受横渡大西洋的旅程。",
+   "anchor": "At four and two, Jack and Tamsyn are far too young to endure the journey across the Atlantic",
+   "start": 9058,
+   "end": 9150
+  }
+ ],
+ "relationships": [
+  "约翰·怀特是埃莉诺的父亲，也是新任命的总督。",
+  "阿纳尼亚斯是埃莉诺的丈夫、怀特的女婿，并同意做怀特的助手。",
+  "杰克与坦姆辛是埃莉诺与阿纳尼亚斯的孩子，分别为四岁和两岁。",
+  "埃莉诺的母亲患风湿病，无法承受远行，被安排照看外孙。",
+  "阿纳尼亚斯的父亲自称是理查德·格伦维尔爵士的远亲。",
+  "怀特是女王宠臣罗利雇用的细密画家，罗利是他家的恩主。"
+ ],
+ "numbers": [
+  "January 1587——本章发生的月份与年份。",
+  "five hundred acres——阿纳尼亚斯所说绅士在弗吉尼亚拥有的土地数。",
+  "four years of their marriage——二人结婚已四年。",
+  "twenty-seven——阿纳尼亚斯的年龄。",
+  "At fifteen——埃莉诺出嫁时的年龄。",
+  "not three months after their first meeting——二人初次见面后不到三个月埃莉诺已有身孕。",
+  "At four and two——杰克四岁、坦姆辛两岁。",
+  "In two days hence——怀特约定两天后再议此事。",
+  "two silver cups——埃莉诺取出罗利所赠的两只银杯。"
+ ]
+}

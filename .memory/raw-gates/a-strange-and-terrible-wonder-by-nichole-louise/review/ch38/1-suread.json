@@ -1,0 +1,69 @@
+{
+ "book": "a-strange-and-terrible-wonder-by-nichole-louise",
+ "chapter": "ch38",
+ "text": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/a-strange-and-terrible-wonder-by-nichole-louise/text/ch38_chapter_thirty_seven.txt",
+ "total_chars": 14892,
+ "facts": [
+  {
+   "fact": "曼特奥带英国人在岛上找到三棵矮 rakíoc 树并砍倒，用作造独木舟的木料",
+   "anchor": "they find three short rakiock trees to harvest",
+   "start": 855,
+   "end": 901
+  },
+  {
+   "fact": "曼特奥在沼泽芦苇后认出旧友万切斯（Wanchese），万切斯正蹲着喂赫克托",
+   "anchor": "he breathes, his heart slamming against his ribs. His old friend offers a nod.",
+   "start": 5410,
+   "end": 5488
+  },
+  {
+   "fact": "万切斯告诉曼特奥：皮米萨潘被杀那天在达萨蒙格波尼克出现的东西，至今仍在追猎他们两人",
+   "anchor": "what was in Dasamongueponke the day Pemisapan was slain. That is what hunts us",
+   "start": 6762,
+   "end": 6840
+  },
+  {
+   "fact": "万切斯告诉曼特奥，他过去一年同行的队伍已被那东西杀得只剩他一人",
+   "anchor": "The band I have traveled with this last year has... I am all that remains.",
+   "start": 8337,
+   "end": 8411
+  },
+  {
+   "fact": "万切斯把绑在橡树上的俘虏示给曼特奥，此人竟是本应死去的爱德华·塔尔博特（本章转折点）",
+   "anchor": "This man is Edward Talbot.",
+   "start": 10134,
+   "end": 10160
+  },
+  {
+   "fact": "曼特奥对守塔卫兵谎称万切斯只是来避难的自己人，以掩盖其真实身份",
+   "anchor": "It is easier to tell them this than to explain the rest",
+   "start": 10290,
+   "end": 10345
+  },
+  {
+   "fact": "曼特奥把塔尔博特继续绑在树上，只留一壶水和一点鱼干给他",
+   "anchor": "They had left Talbot tied to the tree, Manteo leaving a flask of water and a bit of dried fish with him.",
+   "start": 10823,
+   "end": 10927
+  },
+  {
+   "fact": "埃莉诺喝止持锹阻拦的马尔廷，坚持收留万切斯避难",
+   "anchor": "This man seeks refuge, and I would not deny him.",
+   "start": 12578,
+   "end": 12626
+  }
+ ],
+ "relationships": [
+  "万切斯（Wanchese）是曼特奥的旧友（old friend）",
+  "曼特奥的母亲是克罗埃托安（Croatoan）的 weroance（首领）",
+  "弗吉尼亚是埃莉诺的孩子，被绑在她胸前带出营房",
+  "马尔廷（Martyn）是头缠绷带的年长男子",
+  "托马斯·埃利斯（Thomas Ellis）是瞭望塔上的守卫"
+ ],
+ "numbers": [
+  "three short rakiock trees（砍三棵矮 rakíoc 树）",
+  "Three short canoes are not enough（三条短独木舟不够用）",
+  "twice over（那东西袭击达萨蒙格波尼克两次）",
+  "this last year（万切斯过去一年同行的队伍）"
+ ]
+}

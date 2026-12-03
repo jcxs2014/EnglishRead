@@ -1,0 +1,69 @@
+{
+ "book": "a-strange-and-terrible-wonder-by-nichole-louise",
+ "chapter": "ch29",
+ "text": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/a-strange-and-terrible-wonder-by-nichole-louise/text/ch29_chapter_twenty_eight.txt",
+ "total_chars": 13775,
+ "facts": [
+  {
+   "fact": "Ananias 开完议会回家，立刻支使 Jane 离开，以便单独对 Eleanor 说话。",
+   "anchor": "Ananias bids Jane leave when he returns from the council meeting.",
+   "start": 70,
+   "end": 135
+  },
+  {
+   "fact": "Ananias 告知 Eleanor：Lyon 号将回英国补给，议会已决定由她父亲 White 执行此任务。",
+   "anchor": "It has been decided your father will conduct this mission.",
+   "start": 1961,
+   "end": 2019
+  },
+  {
+   "fact": "Eleanor 追问谁随行，Ananias 回答只他一人，并抹了抹嘴。",
+   "anchor": "He alone.” He wipes his sleeve across his mouth",
+   "start": 2216,
+   "end": 2263
+  },
+  {
+   "fact": "Eleanor 质问 Ananias 做了什么，推开桌子站起，并追问父亲走后谁来领导。",
+   "anchor": "What have ye done, Ananias?” She pushes away from the table and stands",
+   "start": 3999,
+   "end": 4069
+  },
+  {
+   "fact": "White 对 Eleanor 承认自己一直是个傻瓜，把对 Manteo 部族的袭击和此后对 Manteo 的处置视为失败。",
+   "anchor": "Desire has not made it so. I have been a fool.",
+   "start": 5879,
+   "end": 5925
+  },
+  {
+   "fact": "White 叮嘱 Eleanor：Manteo 是 Roanoke 的 Lord，议会意见不一时必须听从他，她要支持 Manteo 并让殖民者视其为盟友。",
+   "anchor": "he is Lord of Roanoke. Whether the council likes it or not, he alone outranks them",
+   "start": 8781,
+   "end": 8863
+  },
+  {
+   "fact": "送行时 Cooper 把从全殖民地收集来的一袋信件交给 White，其中含 Eleanor 写的信。",
+   "anchor": "Cooper hands over a sack of letters that have been collected from around the settlement",
+   "start": 12141,
+   "end": 12228
+  },
+  {
+   "fact": "Eleanor 看着父亲乘小船离岸，生出比晴晨更清楚的确信：她再也见不到父亲。",
+   "anchor": "a certainty clearer than the placid morning sky: she will never see her father again.",
+   "start": 13643,
+   "end": 13728
+  }
+ ],
+ "relationships": [
+  "White 是 Eleanor 的父亲；Ananias 是 Eleanor 的丈夫；Virginia 是两人的女儿。",
+  "Eleanor 在英国还有母亲以及孩子 Jack 与 Tamsyn，她要在父亲启程前给他们各写一封信。",
+  "Jane 留下照看 Virginia，并已私下向随船的兄长告别。",
+  "White 说 Eleanor 既是总督之女，又是议会议员之妻（daughter of the governor and wife to a council member）。",
+  "Hector 是 White 的狗，White 托 Eleanor 在他离开期间照看。"
+ ],
+ "numbers": [
+  "not two months after arrival — Eleanor 说父亲到任不足两月就要离开",
+  "A letter for each of them: her mother, Jack, and Tamsyn — 三封信",
+  "on the morrow — White 说若风向不变明日启程",
+  "one more matter — White 说还有一件事要交代"
+ ]
+}

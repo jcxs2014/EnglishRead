@@ -1,0 +1,70 @@
+{
+ "book": "a-strange-and-terrible-wonder-by-nichole-louise",
+ "chapter": "ch07",
+ "text": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/a-strange-and-terrible-wonder-by-nichole-louise/text/ch07_chapter_six.txt",
+ "total_chars": 21934,
+ "facts": [
+  {
+   "fact": "简·皮尔斯把一皮囊蜂蜜酒递给埃莉诺，让她喝下压住恶心。",
+   "anchor": "“Take this,” Jane Pierce says, offering a wineskin.",
+   "start": 906,
+   "end": 957
+  },
+  {
+   "fact": "简告诉埃莉诺，她父亲逼她嫁给一个卑劣的男人。",
+   "anchor": "He was a vile man my father made me marry.",
+   "start": 3124,
+   "end": 3166
+  },
+  {
+   "fact": "埃莉诺爬梯时滑下三级，曼特奥双手扶住她的腰把她托上甲板。",
+   "anchor": "She slips down three rungs, her heart leaping into her throat.",
+   "start": 7969,
+   "end": 8031
+  },
+  {
+   "fact": "曼特奥当面点破埃莉诺怀孕，说她要当母亲了。",
+   "anchor": "“You are to be a mother,” he says",
+   "start": 10603,
+   "end": 10636
+  },
+  {
+   "fact": "年轻殖民者威尔朝埃莉诺与曼特奥的方向吐了一口唾沫。",
+   "anchor": "launching a ball of spit in their general direction",
+   "start": 12197,
+   "end": 12248
+  },
+  {
+   "fact": "兜帽人从侧廊撞上埃莉诺，手里拎着一条死鼠。",
+   "anchor": "A hooded figure steps out from an adjoining passage, colliding with Eleanor.",
+   "start": 15921,
+   "end": 15997
+  },
+  {
+   "fact": "曼特奥告诉埃莉诺，此人是费尔南德斯的人爱德华·塔尔博特。",
+   "anchor": "He is Fernandes’s man... Edward Talbot.",
+   "start": 17751,
+   "end": 17790
+  },
+  {
+   "fact": "曼特奥先说“我当时在场”，随即改口说指的是莱恩袭击村庄那次。",
+   "anchor": "“I meant I was there when Lane attacked the village.”",
+   "start": 20916,
+   "end": 20969
+  }
+ ],
+ "relationships": [
+  "简·皮尔斯是西蒙·费尔南德斯的同父异母姐姐",
+  "埃莉诺是总督（约翰·怀特）的女儿",
+  "阿纳尼亚斯·戴尔是埃莉诺的丈夫",
+  "埃莉诺的另外两个孩子杰克与坦辛留在英格兰，由她母亲照看",
+  "曼特奥是官方特许状上的总督助手之一"
+ ],
+ "numbers": [
+  "A week has passed——里昂号驶离英格兰海岸已一周",
+  "born in three months——按埃莉诺自己计算，孩子三个月后出生",
+  "ten years Eleanor’s senior——简比埃莉诺大十岁",
+  "I have not felt her kick in two days——埃莉诺两天没觉到胎动",
+  "three rungs——埃莉诺从梯子上滑下三级"
+ ]
+}

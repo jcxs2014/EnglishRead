@@ -1,0 +1,70 @@
+{
+ "book": "a-strange-and-terrible-wonder-by-nichole-louise",
+ "chapter": "ch39",
+ "text": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/a-strange-and-terrible-wonder-by-nichole-louise/text/ch39_chapter_thirty_eight.txt",
+ "total_chars": 37862,
+ "facts": [
+  {
+   "fact": "曼特奥把一袋坚果交给简，教她磨碎调水成乳汁状，喂弗吉尼亚和哈维家的男孩",
+   "anchor": "Crush them as fine as ye can with your mortar and pestle.",
+   "start": 2066,
+   "end": 2123
+  },
+  {
+   "fact": "曼特奥在莱恩旧屋里告诉埃莉诺：塔尔博特还活着（本章转折点）",
+   "anchor": "“Talbot is alive.”\n\n\nShe stares at him.",
+   "start": 4317,
+   "end": 4356
+  },
+  {
+   "fact": "埃莉诺与曼特奥决定连夜出堡审问塔尔博特，由守门的罗伯特放行",
+   "anchor": "Robert will be on the gate tonight. He will let us through.",
+   "start": 5338,
+   "end": 5397
+  },
+  {
+   "fact": "塔尔博特告诉埃莉诺与曼特奥：那只银盒里装着其奉命寻找之物的一半",
+   "anchor": "What if I told ye that box contains half of what I have been tasked to find?",
+   "start": 11027,
+   "end": 11103
+  },
+  {
+   "fact": "塔尔博特自述十年前遭野兽袭击而毁容，并借 1577 年邦盖教堂事件的传单证实",
+   "anchor": "Ten years ago, I was attacked by a beast.",
+   "start": 13256,
+   "end": 13297
+  },
+  {
+   "fact": "埃莉诺打开银盒取得小书，在扉页读到 John Dee 题赠、Bartholomew Hickman 1585 年的署名",
+   "anchor": "Bartholomew Hickman — 1585",
+   "start": 25315,
+   "end": 25341
+  },
+  {
+   "fact": "塔尔博特对埃莉诺宣称上帝不存在",
+   "anchor": "“God does not exist.”",
+   "start": 32912,
+   "end": 32933
+  },
+  {
+   "fact": "塔尔博特承认计划：用此兽杀死英国女王及其顾问贵族，再带兽与知识转赴欧洲，先从西班牙下手",
+   "anchor": "Ye mean to kill the English queen with the beast.",
+   "start": 35609,
+   "end": 35658
+  }
+ ],
+ "relationships": [
+  "弗吉尼亚是埃莉诺的女儿（For Virginia）",
+  "塔尔博特与巴塞洛缪·希克曼（Bartholomew Hickman）同是约翰·迪伊（John Dee）的学生，但塔尔博特否认二人是朋友",
+  "约翰·迪伊被称作「女王术士」（the Queen’s Conjurer）",
+  "简（Jane）是治疗者，为塔尔博特治伤",
+  "塔尔博特提及埃莉诺受父亲与丈夫所害/摆布（your father? Your husband?）"
+ ],
+ "numbers": [
+  "On the 4th of August in the year of our Lord 1577（1577 年 8 月 4 日邦盖教堂黑犬事件）",
+  "Ten years ago（塔尔博特十年前遭野兽袭击）",
+  "Bartholomew Hickman — 1585（小书扉页署名与年份）",
+  "half of what I have been tasked to find（银盒装着塔尔博特奉命寻找之物的一半）",
+  "two steps back（埃莉诺惊退两步撞上曼特奥）"
+ ]
+}

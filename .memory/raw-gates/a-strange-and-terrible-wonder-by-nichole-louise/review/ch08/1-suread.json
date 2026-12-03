@@ -1,0 +1,66 @@
+{
+ "book": "a-strange-and-terrible-wonder-by-nichole-louise",
+ "chapter": "ch08",
+ "text": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/a-strange-and-terrible-wonder-by-nichole-louise/text/ch08_chapter_seven.txt",
+ "total_chars": 8077,
+ "facts": [
+  {
+   "fact": "曼特奥下到船底舱，偷看塔尔博特在两只桶搭成的桌上摆满书卷、药瓶与石头。",
+   "anchor": "Manteo grimaces and steps carefully down the narrow stairs leading to the belly of the ship.",
+   "start": 708,
+   "end": 800
+  },
+  {
+   "fact": "塔尔博特念出一个曼特奥听不懂的词，死鼠的腿随即抽动。",
+   "anchor": "he utters a word unknown to Manteo, and the rat’s legs twitch.",
+   "start": 2032,
+   "end": 2094
+  },
+  {
+   "fact": "塔尔博特用石头围住死鼠再念咒，绿光一闪后一只活鼠窜入污水逃走。",
+   "anchor": "a final emanating glow illuminates a rat scampering away through the bilge water.",
+   "start": 2425,
+   "end": 2506
+  },
+  {
+   "fact": "埃莉诺抓住曼特奥的袖子，追问他在下面看见了什么。",
+   "anchor": "“Manteo, stop,” she says, grabbing his sleeve.",
+   "start": 2805,
+   "end": 2851
+  },
+  {
+   "fact": "埃莉诺要曼特奥陪她去见父亲，求父亲把塔尔博特调离妇女儿童。",
+   "anchor": "“I wish to speak with my father,” Eleanor says. “I would like ye to accompany me.”",
+   "start": 4327,
+   "end": 4409
+  },
+  {
+   "fact": "阿纳尼亚斯抢先向总督宣布埃莉诺怀孕的消息，夺走她亲自告知的机会。",
+   "anchor": "“I have just told your father our joyous news.”",
+   "start": 6079,
+   "end": 6126
+  },
+  {
+   "fact": "阿纳尼亚斯把手臂环上埃莉诺的腰后，手指转而扣住她的手腕。",
+   "anchor": "Instead, his fingers close around her wrist.",
+   "start": 7260,
+   "end": 7304
+  },
+  {
+   "fact": "曼特奥回到单人舱后，把碧玉柄刀系到腰带上。",
+   "anchor": "He fixes the knife to his belt.",
+   "start": 7983,
+   "end": 8014
+  }
+ ],
+ "relationships": [
+  "约翰·怀特是埃莉诺的父亲，也是总督",
+  "阿纳尼亚斯·戴尔是埃莉诺的丈夫",
+  "赫克托是总督身边的獒犬",
+  "托马斯（哈里奥特）替曼特奥辨认出刀柄的石料是碧玉"
+ ],
+ "numbers": [
+  "August——阿纳尼亚斯当众说出孩子预产期在八月",
+  "Three heartbeats pass——埃莉诺敲门后过了三次心跳的工夫门才开"
+ ]
+}

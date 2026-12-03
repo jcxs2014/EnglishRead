@@ -1,0 +1,68 @@
+{
+ "book": "a-strange-and-terrible-wonder-by-nichole-louise",
+ "chapter": "ch06",
+ "text": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/a-strange-and-terrible-wonder-by-nichole-louise/text/ch06_chapter_five.txt",
+ "total_chars": 24356,
+ "facts": [
+  {
+   "fact": "曼特奥从托瓦耶空洞的祷词断定他不打算回国。",
+   "anchor": "“You do not mean to return.” He has not posed it as a question",
+   "start": 4123,
+   "end": 4185
+  },
+  {
+   "fact": "托瓦耶告诉曼特奥，离开朴次茅斯后他将在教堂受洗，并得到英文名“Raleigh”。",
+   "anchor": "After you depart Portsmouth, I will be baptized in their holy building and given an English name... Raleigh.",
+   "start": 6745,
+   "end": 6853
+  },
+  {
+   "fact": "曼特奥斥责托瓦耶天真，说他在英国人眼中不过是一只宠物。",
+   "anchor": "You are naive, numat, to think you are any more than a pet to them.",
+   "start": 7175,
+   "end": 7242
+  },
+  {
+   "fact": "托瓦耶要曼特奥转告家人：他选择留在此地寻求前程。",
+   "anchor": "Tell them I have chosen to seek my fortune here.",
+   "start": 7687,
+   "end": 7735
+  },
+  {
+   "fact": "船队驶向家乡，曼特奥身边却少了同伴托瓦耶——他即将被称为“Raleigh”。",
+   "anchor": "yet he is without his companion Towaye—Raleigh, as he will soon be called.",
+   "start": 8920,
+   "end": 8994
+  },
+  {
+   "fact": "约翰·怀特提醒曼特奥，他是州长助手之一，名字已签在皇家特许状上。",
+   "anchor": "“But ye are one of my assistants—your name is signed to the royal charter!”",
+   "start": 10526,
+   "end": 10601
+  },
+  {
+   "fact": "领航员费尔南德斯宣布，他奉罗利与格伦维尔之命在罗阿诺克停泊，搜寻留下的士兵。",
+   "anchor": "to drop anchor at Roanoke to search for the men left behind.",
+   "start": 16365,
+   "end": 16425
+  },
+  {
+   "fact": "费尔南德斯介绍爱德华·塔尔博特为女王顾问沃尔辛厄姆与约翰·迪的私人联络人，负责记录航行与殖民地初期事务。",
+   "anchor": "He is the personal liaison of the queen’s advisers, Sir Francis Walsingham and John Dee",
+   "start": 22033,
+   "end": 22120
+  }
+ ],
+ "relationships": [
+  "托瓦耶是曼特奥的同伴，曼特奥以“numat”（家人间的昵称）称他并自居兄长",
+  "阿纳尼亚斯·戴尔是约翰·怀特的女婿、埃莉诺的丈夫",
+  "赫克托是州长怀特的狗",
+  "费尔南德斯是“里昂号”的领航员（pilot）"
+ ],
+ "numbers": [
+  "April 1587 — 故事发生的年月",
+  "Bideford Manor, Devon — 出发前居留的德文郡比德福德庄园",
+  "a foot above his shoulder — 塔尔博特的手杖高出肩一英尺",
+  "a few days — 费尔南德斯称几天内便知留守士兵是否已死"
+ ]
+}

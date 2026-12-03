@@ -1,0 +1,72 @@
+{
+ "book": "a-strange-and-terrible-wonder-by-nichole-louise",
+ "chapter": "ch05",
+ "text": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/a-strange-and-terrible-wonder-by-nichole-louise/text/ch05_chapter_four.txt",
+ "total_chars": 30688,
+ "facts": [
+  {
+   "fact": "阿纳尼亚斯·戴尔把曼特奥称作“托马斯·哈里奥特的野蛮人”，约翰·怀特随即反驳说他来自弗吉尼亚。",
+   "anchor": "Ananias drops her hand and begins to warm his own over the fire. “Is that Thomas Harriot’s savage?”",
+   "start": 1612,
+   "end": 1711
+  },
+  {
+   "fact": "约翰·怀特把莱恩部下遭遇黑影的传闻斥为“道听途说”，禁止再提。",
+   "anchor": "Hearsay. And I’ll not hear another word of that ridiculous story.",
+   "start": 4278,
+   "end": 4343
+  },
+  {
+   "fact": "约翰·怀特告诉埃莉诺，他和妻子已计划好把两个孩子留下由外祖母照看。",
+   "anchor": "Your mother and I have already planned that.",
+   "start": 5945,
+   "end": 5989
+  },
+  {
+   "fact": "阿纳尼亚斯向杰克和塔姆辛宣布：妈妈、爸爸和外公要渡海去寻找新家。",
+   "anchor": "Ye see, Mama and Papa and Grandfather are going across the great big sea to find a new home.",
+   "start": 13302,
+   "end": 13394
+  },
+  {
+   "fact": "二月，伦敦的钟声为苏格兰玛丽女王被处决而鸣。",
+   "anchor": "In February, the bells of London toll for the execution of Mary, Queen of Scots.",
+   "start": 17492,
+   "end": 17572
+  },
+  {
+   "fact": "埃莉诺在码头向阿纳尼亚斯坦白自己又怀孕了。",
+   "anchor": "“Before I knew I was with child again.”",
+   "start": 21189,
+   "end": 21228
+  },
+  {
+   "fact": "阿纳尼亚斯不顾她怀孕，宣布她和孩子仍须随船同行。",
+   "anchor": "Ye and the child will make the journey, of course—",
+   "start": 22535,
+   "end": 22585
+  },
+  {
+   "fact": "当晚阿纳尼亚斯抓住埃莉诺的手臂，命令她在离岸前不得把怀孕之事告诉父亲。",
+   "anchor": "Ye will not tell your father of the babe until after we’ve left these shores",
+   "start": 25298,
+   "end": 25374
+  }
+ ],
+ "relationships": [
+  "阿纳尼亚斯·戴尔是埃莉诺的丈夫",
+  "约翰·怀特是埃莉诺的父亲",
+  "杰克（四岁）与塔姆辛（两岁）是埃莉诺与阿纳尼亚斯的孩子",
+  "托马斯因是埃莉诺的母亲、两个孩子的外祖母",
+  "贝丝是照看孩子的女仆，工钱由罗利支付",
+  "阿纳尼亚斯的叔叔答应在他夫妇出事时收养两个孩子为被监护人（wards）"
+ ],
+ "numbers": [
+  "February — 处决苏格兰玛丽女王的月份",
+  "Four-year-old — 杰克四岁",
+  "two-year-old — 塔姆辛两岁",
+  "near fifty — 殖民地已招募近五十人",
+  "two or three months — 预计海上航程两三个月",
+  "twice — 埃莉诺已两次没来月经（missed her blood twice）"
+ ]
+}

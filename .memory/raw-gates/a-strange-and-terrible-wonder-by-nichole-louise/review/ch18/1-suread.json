@@ -1,0 +1,70 @@
+{
+ "book": "a-strange-and-terrible-wonder-by-nichole-louise",
+ "chapter": "ch18",
+ "text": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/a-strange-and-terrible-wonder-by-nichole-louise/text/ch18_chapter_seventeen.txt",
+ "total_chars": 19645,
+ "facts": [
+  {
+   "fact": "曼特奥在罗阿诺克北岸找到一艘废弃独木舟，划船前往库拉沃滕",
+   "anchor": "He had been about to give up the hunt for an old canoe while searching the northern shore of Roanoke",
+   "start": 355,
+   "end": 455
+  },
+  {
+   "fact": "三名年轻男子张弓围住曼特奥，其中一人是他的表兄弟特西克奥",
+   "anchor": "two more join on either side of him with the accompaniment of pulling bowstrings.",
+   "start": 2867,
+   "end": 2948
+  },
+  {
+   "fact": "特西克奥告诉曼特奥：万切斯来报皮米萨潘被杀，并以为曼特奥也已死",
+   "anchor": "“Many days after the English attack on Dasamongueponke, Wanchese came and told us Pemisapan was slain.",
+   "start": 4233,
+   "end": 4335
+  },
+  {
+   "fact": "曼特奥告诉特西克奥，他用 kiwasa 在达萨蒙格庞克外围埋葬了皮米萨潘的遗体",
+   "anchor": "I buried the... rest of him near the outskirts of Dasamongueponke with my own kiwasa.",
+   "start": 5460,
+   "end": 5545
+  },
+  {
+   "fact": "特西克奥领曼特奥去见其母米亚奎斯——库拉沃滕的 weroance",
+   "anchor": "Tesicqueo leads him toward the largest structure where his mother, Meeaquous, the weroance of Kurawoten",
+   "start": 7066,
+   "end": 7169
+  },
+  {
+   "fact": "曼特奥告诉母亲托瓦耶随他去英国后选择留下",
+   "anchor": "Towaye was in England with me, but he... he chose to stay.",
+   "start": 10577,
+   "end": 10635
+  },
+  {
+   "fact": "曼特奥告诉母亲约翰·怀特已带家眷来罗阿诺克定居",
+   "anchor": "John White, the artist. He has brought people—families to settle and plant here.",
+   "start": 13034,
+   "end": 13114
+  },
+  {
+   "fact": "特西克奥复述万切斯的话：太阳被从天上取走",
+   "anchor": "He told me and your mother the sun was taken from the sky",
+   "start": 17800,
+   "end": 17857
+  }
+ ],
+ "relationships": [
+  "特西克奥是曼特奥的表兄弟（cousin）",
+  "米亚奎斯是曼特奥的母亲，也是库拉沃滕的 weroance",
+  "万切斯是曼特奥的旧友（his old friend Wanchese）",
+  "托瓦耶是随曼特奥去英国后选择留下的年轻人，其母仍盼他归来",
+  "皮米萨潘被万切斯报告已遭杀害"
+ ],
+ "numbers": [
+  "three and twenty years——曼特奥自述二十三岁",
+  "Forty years of wisdom——母亲米亚奎斯四十年的智慧",
+  "Seven in total——七根 kiwasa 柱",
+  "three mouthfuls——曼特奥饮下三口黑饮",
+  "three cooking fires——长屋中央的三处灶火"
+ ]
+}

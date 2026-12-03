@@ -1,0 +1,68 @@
+{
+ "book": "a-strange-and-terrible-wonder-by-nichole-louise",
+ "chapter": "ch09",
+ "text": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/a-strange-and-terrible-wonder-by-nichole-louise/text/ch09_chapter_eight.txt",
+ "total_chars": 13193,
+ "facts": [
+  {
+   "fact": "阿纳尼亚斯一边替埃莉诺回答岳父，一边把手指掐进她的手腕。",
+   "anchor": "Her husband’s fingers dig into her wrist as her father asks",
+   "start": 56,
+   "end": 115
+  },
+  {
+   "fact": "阿纳尼亚斯打断埃莉诺，谎称她本想保密好给父亲一个惊喜。",
+   "anchor": "“Eleanor did not want to upset ye,” Ananias cuts her off.",
+   "start": 193,
+   "end": 250
+  },
+  {
+   "fact": "总督告诉埃莉诺，助手会议成员迪奥尼斯的妻子玛格丽特也怀了孕。",
+   "anchor": "I have been told Dyonis Harvye’s wife, Margaret, is also with child.",
+   "start": 783,
+   "end": 851
+  },
+  {
+   "fact": "阿纳尼亚斯把埃莉诺拖回舱内，命令简·皮尔斯出去。",
+   "anchor": "“Leave us,” Ananias commands in an authoritative tone he usually reserves for the children.",
+   "start": 2708,
+   "end": 2799
+  },
+  {
+   "fact": "阿纳尼亚斯骂简是“那头猪的母狗”，并把她的蜂蜜酒扔到湿毯子上。",
+   "anchor": "I do not trust The Swine’s bitch.",
+   "start": 3894,
+   "end": 3927
+  },
+  {
+   "fact": "阿纳尼亚斯听完埃莉诺对塔尔博特的说法后，答应亲自去向她父亲谈此人。",
+   "anchor": "“Then I shall speak to your father about the man, for I, too, harbor a dark feeling about him.”",
+   "start": 6585,
+   "end": 6680
+  },
+  {
+   "fact": "六月，船队抵达多米尼加海域，费尔南德斯在圣克鲁斯岛下锚。",
+   "anchor": "In June, they arrive in the waters off Dominica.",
+   "start": 8053,
+   "end": 8101
+  },
+  {
+   "fact": "上岸后，曼特奥、费尔南德斯和另外三人进入密林寻找水源与果实。",
+   "anchor": "Manteo, Fernandes, and three others set off into the thick green forest.",
+   "start": 10277,
+   "end": 10349
+  }
+ ],
+ "relationships": [
+  "玛格丽特是助手会议成员迪奥尼斯·哈维的妻子，同样有孕在身",
+  "简·皮尔斯是费尔南德斯的姐姐",
+  "赫克托是埃莉诺父亲的獒犬",
+  "布里杰与凯奇是被阿纳尼亚斯安排看守埃莉诺的年轻人"
+ ],
+ "numbers": [
+  "In June——船队于六月抵达多米尼加海域",
+  "Two months from the birth of her child——此时距埃莉诺生产还有两个月",
+  "three others——与曼特奥、费尔南德斯一同进林的还有另外三人",
+  "a few days to resupply——费尔南德斯计划停留数日补给"
+ ]
+}

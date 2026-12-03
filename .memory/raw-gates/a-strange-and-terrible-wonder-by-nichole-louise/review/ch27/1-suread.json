@@ -1,0 +1,69 @@
+{
+ "book": "a-strange-and-terrible-wonder-by-nichole-louise",
+ "chapter": "ch27",
+ "text": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/a-strange-and-terrible-wonder-by-nichole-louise/text/ch27_chapter_twenty_six.txt",
+ "total_chars": 18091,
+ "facts": [
+  {
+   "fact": "Jane把覆盆子叶药汤塞进Eleanor手中，命令她喝下，然后去查看Virginia。",
+   "anchor": "Jane pushes a raspberry leaf brew into her hands and commands her to drink",
+   "start": 303,
+   "end": 377
+  },
+  {
+   "fact": "Manteo讲述自己在林中见Talbot念咒，一股巨力折断了树，事后只剩袍子、断杖和血。",
+   "anchor": "It was Talbot. He was chanting, as if calling something down, for a great force rushed through and snapped a tree.",
+   "start": 4963,
+   "end": 5077
+  },
+  {
+   "fact": "Manteo承认自己未把林中见闻告诉John White。",
+   "anchor": "I did not wish to speak with John White.",
+   "start": 5323,
+   "end": 5363
+  },
+  {
+   "fact": "Fernandes冲进屋，要Jane跟他去他的住处避雨，之后他打算返回Lyon号。",
+   "anchor": "I bid her go to my dwelling until the storm passes, and after that I mean to return to Lyon",
+   "start": 7926,
+   "end": 8017
+  },
+  {
+   "fact": "Eleanor同意Jane随Fernandes离开，但要她风暴过后捎信。",
+   "anchor": "Go if ye must, but please send word after the storm.",
+   "start": 10680,
+   "end": 10732
+  },
+  {
+   "fact": "Manteo承认自己拿走了Talbot的石块和书，并把它们藏在墓地旁。",
+   "anchor": "I collected the stones and the book",
+   "start": 13181,
+   "end": 13216
+  },
+  {
+   "fact": "Manteo透露John Dee借随第二支远征队而来的货船给西班牙人送“武器”，他、White和Fernandes都在场。",
+   "anchor": "We all knew John Dee was sending a weapon against the Spanish in that cargo ship",
+   "start": 16167,
+   "end": 16247
+  },
+  {
+   "fact": "Manteo把手覆在Eleanor握着门闩的手上，表示不为自己可能对Ananias做过的事求宽恕。",
+   "anchor": "His hand covers hers on the latch.",
+   "start": 17522,
+   "end": 17556
+  }
+ ],
+ "relationships": [
+  "Jane是Fernandes（Simão）的妹妹",
+  "John White是Eleanor的父亲、殖民地总督",
+  "Ananias Dare是Eleanor的丈夫",
+  "Virginia是Eleanor刚出生的女儿",
+  "Manteo是Croatoan人，暂住Stafford上尉处"
+ ],
+ "numbers": [
+  "days（Jane说Talbot已失踪数日）",
+  "second time（Manteo说第二次离岸赴英前目击Lane袭击）",
+  "second expedition（Manteo问White是否提过随第二支远征队而来的货船）",
+  "two long strides（Manteo两大步走到门口）"
+ ]
+}

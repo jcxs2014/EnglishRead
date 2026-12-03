@@ -1,0 +1,70 @@
+{
+ "book": "a-strange-and-terrible-wonder-by-nichole-louise",
+ "chapter": "ch20",
+ "text": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/a-strange-and-terrible-wonder-by-nichole-louise/text/ch20_chapter_nineteen.txt",
+ "total_chars": 15403,
+ "facts": [
+  {
+   "fact": "Manteo 回到 Kurawoten 后剃掉两侧头发、留长顶髻，用红衣主教鸟羽束起，以标明自己是 Meeaquous 之子。",
+   "anchor": "he has once again shaved the sides and kept the long top forelock, bound back by a cardinal feather",
+   "start": 259,
+   "end": 358
+  },
+  {
+   "fact": "Manteo 从 Tesicqueo 处得知：Wanchese 与 Pemisapan 的余部在英国人进攻后仅数周便回到 Dasamongueponke，还收留了 Drake 舰队带来的“摩尔人”。",
+   "anchor": "Wanchese and remaining allies of Pemisapan had returned to Dasamongueponke only a few weeks after the English attack.",
+   "start": 629,
+   "end": 746
+  },
+  {
+   "fact": "听到警报后，Manteo 跑到岸边，站到两群人中间高喊“Mahta!”，令族人放下弓，避免与 Stafford 一行开战。",
+   "anchor": "Manteo breaks the line of his people, running out between the groups. “Mahta!”",
+   "start": 3155,
+   "end": 3233
+  },
+  {
+   "fact": "Manteo 要求 Stafford 及其手下把武器留在小帆船上，否则不许再往前走。",
+   "anchor": "ye and your men must leave your weapons in the pinnace.",
+   "start": 5410,
+   "end": 5465
+  },
+  {
+   "fact": "Stafford 代 Governor White 把一件深灰丝绸长袍献给 Manteo 的母亲；Manteo 认出那本是 White 送给妻子、但尺寸太小的礼物。",
+   "anchor": "It had been a gift for his wife, but the gown had been too small for her frame.",
+   "start": 9093,
+   "end": 9172
+  },
+  {
+   "fact": "Meeaquous 让 Manteo 转告：Wanchese 曾来求 Croatoan 结盟，她宣告本岛中立；Wanchese 一行随即离去，打算找到并消灭 Grenville 的人。",
+   "anchor": "she would keep our island neutral. They left with the aim to find Grenville’s men and dispatch them.",
+   "start": 11782,
+   "end": 11882
+  },
+  {
+   "fact": "Meeaquous 告诉 Manteo：他必须回 Roanoke 做翻译、促成这次和谈，这正是他学英语的用处。",
+   "anchor": "You must return to Roanoke and translate to broker this peace.",
+   "start": 14564,
+   "end": 14626
+  },
+  {
+   "fact": "Manteo 答应随 Stafford 一行返回 Roanoke；其母安排英国人次日天亮前离开，以免撞上节庆。",
+   "anchor": "“I shall return to Roanoke with you.”",
+   "start": 15156,
+   "end": 15193
+  }
+ ],
+ "relationships": [
+  "Meeaquous 是 Manteo 的母亲，也是 Croatoan（Kurawoten）的 weroance",
+  "Tesicqueo 是 Manteo 的表兄弟（cousin），比 Manteo 小两岁",
+  "Wanchese 是 Manteo 的旧友，已与英国人敌对",
+  "Stafford 是 pinnace 的船长，受 Governor White 之命出使",
+  "Christopher Cooper 是总督的助手，随 Stafford 同行"
+ ],
+ "numbers": [
+  "two years younger（Tesicqueo 比 Manteo 小两岁）",
+  "fifty paces（Stafford 下船时与 Manteo 相距约五十步）",
+  "last autumn harvest（Wanchese 上次来访求盟的时间）",
+  "seven days’ time（White 要在 Roanoke 召开和会的期限）",
+  "first light（英国人被要求天亮即离开 Croatoan）"
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "book": "a-strange-and-terrible-wonder-by-nichole-louise",
+ "chapter": "ch46",
+ "text": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/a-strange-and-terrible-wonder-by-nichole-louise/text/ch46_epilogue.txt",
+ "total_chars": 13221,
+ "facts": [
+  {
+   "fact": "1590年8月，三年将满之际，Manteo在黎明地平线上看见一艘船（White的帆）出现，同时西边聚起夏日风暴。",
+   "anchor": "But three years nearly to the day, he watches the ship appear on dawn’s horizon.",
+   "start": 278,
+   "end": 358
+  },
+  {
+   "fact": "Manteo把身边两岁、深发榛眼、雀斑比母亲还多的男孩抱上胯，用克罗地安语“Wingapo, nuqisus”问候儿子。",
+   "anchor": "“Wingapo, nuqisus,” he greets his son.",
+   "start": 792,
+   "end": 830
+  },
+  {
+   "fact": "Eleanor用Manteo的母语对他说“我留下”，Manteo由此确信她不会离开。",
+   "anchor": "“I remain,” she says in the language of his birth.",
+   "start": 2175,
+   "end": 2225
+  },
+  {
+   "fact": "当初Manteo、Eleanor与Wanchese抵达Croatoan时立约：不去寻找英国人。",
+   "anchor": "When first he, Eleanor, and Wanchese had arrived on Croatoan, they had made a pact not to seek out the English.",
+   "start": 1593,
+   "end": 1704
+  },
+  {
+   "fact": "三年前他们离开时，把Talbot留在一具男孩的躯体内等死。",
+   "anchor": "Three years since they left Talbot, in the body of a boy, dying.",
+   "start": 1807,
+   "end": 1871
+  },
+  {
+   "fact": "历史注：Eleanor Dare确实留下两个年幼的孩子，此后再未见到他们。",
+   "anchor": "She really did leave behind two young children, who she never saw again.",
+   "start": 5973,
+   "end": 6045
+  },
+  {
+   "fact": "历史注：White因对西班牙战争与经费匮乏，三年无法返回；风暴阻碍航行，他们从未抵达Croatoan，White再未见到Eleanor。",
+   "anchor": "They never made it to Croatoan, and instead returned to England. White never saw Eleanor again.",
+   "start": 8877,
+   "end": 8972
+  },
+  {
+   "fact": "历史注：John Dee确实与Edward Kelley（又名Edward Talbot）合作进行受王室认可的通灵与水晶球实践。",
+   "anchor": "an apparent necromancer and scryer named Edward Kelley, who also went by the name of Edward Talbot.",
+   "start": 5112,
+   "end": 5211
+  }
+ ],
+ "relationships": [
+  "Manteo与Eleanor是伴侣；Eleanor以他的母语说“我留下”。",
+  "Manteo之子是两岁男孩，Virginia的弟弟；Eleanor是两人的母亲。",
+  "Eleanor Dare与Anaias是夫妻（历史注：她十五岁出嫁）。",
+  "Eleanor是Governor White的女儿，Virginia是他的外孙女。",
+  "Manteo与Wanchese、Towaye一同去过英国（Manteo去过两次）。",
+  "Manteo是英国人的关键翻译，与Governor White及Thomas Harriot关系密切。",
+  "Hector是Eleanor的獒犬，原是Raleigh送给Governor White的礼物。",
+  "John Dee是Elizabeth女王的“巫师”；Edward Kelley又名Edward Talbot。"
+ ],
+ "numbers": [
+  "August 1590——故事发生月份与年份",
+  "three years——船在将近三年后出现",
+  "two——男孩“At only two”，两岁",
+  "fifteen——Eleanor嫁给Anaias时的年龄",
+  "nineteen——渡海时Eleanor的年龄",
+  "third pregnancy——渡海时她第三次怀孕",
+  "two young children——她留下两个孩子",
+  "three years——White因战争与缺钱三年无法返回",
+  "1588——A Brief and True Report of the New Found Land of Virginia",
+  "1577——A Straunge and terrible Wunder（Abraham Fleming）",
+  "1564——The Hieroglyphic Monad（John Dee）",
+  "1584——The First Voyage to Roanoke"
+ ]
+}

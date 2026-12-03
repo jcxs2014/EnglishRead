@@ -1,0 +1,69 @@
+{
+ "book": "a-strange-and-terrible-wonder-by-nichole-louise",
+ "chapter": "ch31",
+ "text": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/a-strange-and-terrible-wonder-by-nichole-louise/text/ch31_chapter_thirty.txt",
+ "total_chars": 14791,
+ "facts": [
+  {
+   "fact": "Eleanor 向 Jane 承认自己奶水不足，把女儿 Virginia 紧抱在胸前，并询问 Harvye 夫人奶水是否充足。",
+   "anchor": "“I’ve not enough milk for her.” She presses Virginia close to her chest.",
+   "start": 1247,
+   "end": 1319
+  },
+  {
+   "fact": "Jane 从装满小瓶和药袋的木箱里取出一袋葫芦巴（fenugreek）交给 Eleanor，规定她从当天起每日喝三次药茶催奶。",
+   "anchor": "I shall put ye on a regimen of a tea three times per day, starting today.",
+   "start": 3080,
+   "end": 3153
+  },
+  {
+   "fact": "Eleanor 提议把 Virginia 交给邻居 Wenefrid Powell 照看，以免婴儿在炎热中被蝇虫叮咬，Jane 同意。",
+   "anchor": "Shall we ask Wenefrid Powell to watch Virginia?",
+   "start": 4124,
+   "end": 4171
+  },
+  {
+   "fact": "Hector 在沼泽边舔舐一个面朝下、半身浸在水中的男人，Eleanor 绕过狗的巨大身躯才发现那是人。",
+   "anchor": "She rounds his large form to reveal a man lying face down.",
+   "start": 9492,
+   "end": 9550
+  },
+  {
+   "fact": "Eleanor 把 Manteo 从水中拖上岸后，发现他赤脚的脚踝布满割伤与划痕。",
+   "anchor": "Manteo’s bare feet and ankles are slashed with scratches and cuts",
+   "start": 10499,
+   "end": 10564
+  },
+  {
+   "fact": "Manteo 在 Eleanor 膝上醒来，喝下 Jane 的水后点头告诉她：Stafford 船长及其船员“被带走、死了”。",
+   "anchor": "He nods his head against her knee. “And his crew. Gone.”",
+   "start": 11808,
+   "end": 11864
+  },
+  {
+   "fact": "Jane 以不容反驳的语气决定：只有她们两人必须立刻亲自把 Manteo 抬回定居点。",
+   "anchor": "We must take him ourselves. Now.",
+   "start": 12547,
+   "end": 12579
+  },
+  {
+   "fact": "回程半路 Eleanor 想起 Edward Talbot 的遗物仍藏在墓地后面，并断定这些死亡（如今或许还有 Stafford 一伙）都与死后的 Talbot 有关。",
+   "anchor": "she remembers Edward Talbot’s belongings still secreted behind the graveyard",
+   "start": 14434,
+   "end": 14510
+  }
+ ],
+ "relationships": [
+  "Eleanor 是婴儿 Virginia 的母亲，也是已离开 Roanoke 的总督（她父亲）的女儿。",
+  "Jane 是 Eleanor 的密友，已向她在世上唯一的亲人告别；她还有一个兄弟，做横跨欧洲与地中海的贸易。",
+  "Wenefrid Powell 是 Dare 家的红发邻居，Virginia 出生后一直疼爱她，曾赠送亚麻长袍与绣花绿外套。",
+  "Manteo 是失踪的当地人，Eleanor 对他怀有无法命名的失落感，但自认“对他没有所有权”。",
+  "Hector 是 Eleanor 的獒犬（mastiff），被她视为唯一的保护。"
+ ],
+ "numbers": [
+  "Two days（父亲离开 Roanoke 后已过两天）",
+  "three times per day（葫芦巴药茶每日三次）",
+  "on a count of three（数到三，两人合力抬起 Manteo）",
+  "Half of his body（Manteo 半身浸在水中）"
+ ]
+}

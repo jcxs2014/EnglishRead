@@ -1,0 +1,68 @@
+{
+ "book": "a-strange-and-terrible-wonder-by-nichole-louise",
+ "chapter": "ch23",
+ "text": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/a-strange-and-terrible-wonder-by-nichole-louise/text/ch23_chapter_twenty_two.txt",
+ "total_chars": 19240,
+ "facts": [
+  {
+   "fact": "克罗托安妇女拍胸自报名字阿斯科波，埃莉诺也报上自己的名字",
+   "anchor": "The Croatoan woman taps her chest and says, “Ascopo.”",
+   "start": 66,
+   "end": 119
+  },
+  {
+   "fact": "简告诉埃莉诺，西芒说曼特奥被关在旧堡内的一间牢房，有人看守",
+   "anchor": "“Yes, Simão says he is in a cell within the old fort. Under guard.”",
+   "start": 1529,
+   "end": 1596
+  },
+  {
+   "fact": "埃莉诺到旧堡牢房送炖菜，看见曼特奥太阳穴上大片紫淤",
+   "anchor": "Her eyes are at once drawn to the deep purple bruise blooming on his temple",
+   "start": 7140,
+   "end": 7215
+  },
+  {
+   "fact": "曼特奥告诉埃莉诺，死者泰西克韦奥是他的表兄弟",
+   "anchor": "“Tesicqueo. He was my cousin.”",
+   "start": 7859,
+   "end": 7889
+  },
+  {
+   "fact": "曼特奥取出骨雕基瓦萨，请埃莉诺把它放到泰西克韦奥身边",
+   "anchor": "“Please see that this kiwasa is placed with him.”",
+   "start": 8734,
+   "end": 8783
+  },
+  {
+   "fact": "曼特奥当面告诉埃莉诺：她丈夫杀了他的表兄弟，他则试图取她丈夫性命",
+   "anchor": "Twas your husband who slew my cousin, and I in turn tried to take your husband’s life.",
+   "start": 10368,
+   "end": 10454
+  },
+  {
+   "fact": "怀特向埃莉诺承认，关押曼特奥只是做给议事会看，实为保护他",
+   "anchor": "“So ye see, I had to place Manteo there for show—to appease them, but also for his own protection.”",
+   "start": 15366,
+   "end": 15465
+  },
+  {
+   "fact": "怀特答应在斯塔福德把克罗托安人送回之后释放曼特奥",
+   "anchor": "I will free Manteo after Captain Stafford has taken his people back to Croatoan.",
+   "start": 17305,
+   "end": 17385
+  }
+ ],
+ "relationships": [
+  "阿纳尼亚斯·戴尔是埃莉诺的丈夫",
+  "怀特是埃莉诺的父亲、阿纳尼亚斯的岳父",
+  "泰西克韦奥是曼特奥的表兄弟（cousin）",
+  "阿斯科波是带着婴儿的克罗托安妇女，由简用蜂蜜包扎伤口",
+  "简·皮尔斯是殖民地妇女，替埃莉诺打听消息并劝她勿近尸体"
+ ],
+ "numbers": [
+  "about twenty（议事厅里约有二十名惶惑的克罗托安人）",
+  "the year since Lane and his soldiers left（旧堡自莱恩及其士兵离开一年来一直失修）",
+  "a few weeks（怀特问埃莉诺孩子是否几周内就要出生）"
+ ]
+}

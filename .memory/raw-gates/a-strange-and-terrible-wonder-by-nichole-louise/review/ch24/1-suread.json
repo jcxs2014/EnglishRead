@@ -1,0 +1,68 @@
+{
+ "book": "a-strange-and-terrible-wonder-by-nichole-louise",
+ "chapter": "ch24",
+ "text": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/a-strange-and-terrible-wonder-by-nichole-louise/text/ch24_chapter_twenty_three.txt",
+ "total_chars": 13495,
+ "facts": [
+  {
+   "fact": "第二夜过半，布里杰与凯奇打开牢门放曼特奥离开",
+   "anchor": "Midway through the second night, Bridger and Cage unlock the cell door and tell him to go.",
+   "start": 70,
+   "end": 160
+  },
+  {
+   "fact": "怀特告诉曼特奥，沃尔特·罗利爵士下令授予他一个头衔",
+   "anchor": "Sir Walter has given the order for ye to be given a title.",
+   "start": 2544,
+   "end": 2602
+  },
+  {
+   "fact": "曼特奥拒绝头衔，宣布自己效忠英国人的日子到此为止",
+   "anchor": "“My time at serving ye and the English is done.”",
+   "start": 3027,
+   "end": 3075
+  },
+  {
+   "fact": "曼特奥在林中看见塔尔博特念咒，随后一棵大橡树轰然倒下",
+   "anchor": "A great oak tree is falling somewhere near Talbot.",
+   "start": 6883,
+   "end": 6933
+  },
+  {
+   "fact": "曼特奥走近火堆，只见斗篷、断杖与黑血，塔尔博特人已不见",
+   "anchor": "The flickering light catches a spray of black blood on nearby leaves, but Talbot is gone.",
+   "start": 7893,
+   "end": 7982
+  },
+  {
+   "fact": "曼特奥把塔尔博特的石头和书塞进他的皮袋带走",
+   "anchor": "He stuffs the book within the bag as well.",
+   "start": 9029,
+   "end": 9071
+  },
+  {
+   "fact": "斯塔福德返航后拒绝送曼特奥去克罗托安，称受严令不得送他",
+   "anchor": "I am under strict orders to not convey ye there.",
+   "start": 11153,
+   "end": 11201
+  },
+  {
+   "fact": "斯塔福德说怀特以基督徒葬礼安葬泰西克韦奥，并答应带曼特奥去墓前",
+   "anchor": "It was the governor’s wish to give him a Christian burial since he was slain by English hands.",
+   "start": 12651,
+   "end": 12745
+  }
+ ],
+ "relationships": [
+  "泰西克韦奥是曼特奥的亲人（kin），本应葬回克罗托安",
+  "埃莉诺是赫克托的主人（your Mistress Eleanor），曼特奥把狗遣回她身边",
+  "怀特是总督，斯塔福德是船长",
+  "曼特奥曾与托马斯一起学过一点拉丁文"
+ ],
+ "numbers": [
+  "Midway through the second night（第二夜过半时曼特奥获释）",
+  "about twenty paces（绿光源头在曼特奥前方约二十步）",
+  "a room half the size of my vessel（斯塔福德说自己的住处只有他船只一半大）",
+  "nearly a head taller than Manteo（斯塔福德比曼特奥高近一个头）"
+ ]
+}

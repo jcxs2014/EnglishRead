@@ -1,0 +1,69 @@
+{
+ "book": "a-strange-and-terrible-wonder-by-nichole-louise",
+ "chapter": "ch04",
+ "text": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/a-strange-and-terrible-wonder-by-nichole-louise/text/ch04_chapter_three.txt",
+ "total_chars": 18108,
+ "facts": [
+  {
+   "fact": "曼特奥决定回国后把英国人欲建立永久殖民地的消息告诉母亲——库拉沃滕的维罗安斯。",
+   "anchor": "He will bring news to his mother, the weroance of Kurawoten",
+   "start": 1142,
+   "end": 1201
+  },
+  {
+   "fact": "埃莉诺·戴尔向曼特奥伸出手并自报姓名，说自己是约翰·怀特之女。",
+   "anchor": "“John White.” She extends a delicate hand. “I am Eleanor Dare.”",
+   "start": 3412,
+   "end": 3475
+  },
+  {
+   "fact": "曼特奥从埃莉诺手中取回自己的斗篷，披到她肩上。",
+   "anchor": "He takes his cloak from her hands and wraps it around her shoulders.",
+   "start": 7249,
+   "end": 7317
+  },
+  {
+   "fact": "托马斯·哈里奥特在书房要求曼特奥把那天记得的一切再讲一遍。",
+   "anchor": "“Tell me again what ye remember, all of it.”",
+   "start": 11251,
+   "end": 11295
+  },
+  {
+   "fact": "曼特奥划独木舟先到大陆的达萨蒙格蓬克，与佩米萨潘和万奇斯交涉。",
+   "anchor": "I had taken a canoe and gone ahead to Dasamongueponke on the mainland to treat with Pemisapan and Wanchese.",
+   "start": 11862,
+   "end": 11969
+  },
+  {
+   "fact": "曼特奥在讲述中称，一道锯齿状黑影横扫村庄，摧毁所经之处的一切人和物。",
+   "anchor": "A jagged shadow shifting across the village and destroying everything and everyone in its path.",
+   "start": 13250,
+   "end": 13345
+  },
+  {
+   "fact": "曼特奥回到堡垒，发现莱恩手下把维罗安斯的头插在长矛上。",
+   "anchor": "When I returned to the fort, I found that Lane and his men had put the weroance’s head on a pike.",
+   "start": 14514,
+   "end": 14611
+  },
+  {
+   "fact": "托马斯·哈里奥特告诉曼特奥，他已建议怀特州长把殖民地设在罗阿诺克以北五十到一百英里处。",
+   "anchor": "I have suggested to Governor White that he settle fifty to one hundred miles north of Roanoke",
+   "start": 15981,
+   "end": 16074
+  }
+ ],
+ "relationships": [
+  "埃莉诺·戴尔是约翰·怀特之女（她自报“John White... I am Eleanor Dare”）",
+  "托马斯因是约翰·怀特的妻子",
+  "曼特奥的母亲是库拉沃滕的维罗安斯（weroance）",
+  "托瓦耶是曼特奥的旅伴，也来自他的家乡",
+  "托马斯·哈里奥特是曼特奥的资助人（benefactor）"
+ ],
+ "numbers": [
+  "ten paces by twelve — 后院庭院约十步乘十二步",
+  "twenty-three years — 曼特奥时年二十三岁",
+  "Almost six months — 曼特奥抵英已近六个月",
+  "fifty to one hundred miles — 托马斯建议殖民地设于罗阿诺克以北五十到一百英里"
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "book": "a-strange-and-terrible-wonder-by-nichole-louise",
+ "chapter": "ch16",
+ "text": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/a-strange-and-terrible-wonder-by-nichole-louise/text/ch16_chapter_fifteen.txt",
+ "total_chars": 9912,
+ "facts": [
+  {
+   "fact": "塔尔博特向议事会报告：从罗阿诺克坑中取出的样本有一部分确是人骨",
+   "anchor": "I have determined part of material discovered was indeed human bone.",
+   "start": 4276,
+   "end": 4344
+  },
+  {
+   "fact": "塔尔博特命令殖民者改在罗阿诺克下船，而不是继续按原计划北上",
+   "anchor": "“Ye’ll deboard the colonists on Roanoke,” Talbot says.",
+   "start": 6520,
+   "end": 6574
+  },
+  {
+   "fact": "塔尔博特宣称迪伊大师希望定居者恢复英国在罗阿诺克的存在",
+   "anchor": "Master Dee wishes the planters to resume an English presence on Roanoke.",
+   "start": 6804,
+   "end": 6876
+  },
+  {
+   "fact": "费尔南德斯当众否认自己是塔尔博特的主人、也不指挥他",
+   "anchor": "“He is not my man, and I do not command him,” Fernandes says",
+   "start": 7140,
+   "end": 7200
+  },
+  {
+   "fact": "塔尔博特以女王顾问及女王本人的命令压怀特，称违抗即叛国",
+   "anchor": "these orders come from the queen’s advisers, and by extension from the queen herself",
+   "start": 7390,
+   "end": 7474
+  },
+  {
+   "fact": "怀特承认自己不能违抗女王，只能执行命令",
+   "anchor": "“I cannot disobey the queen,” White admits.",
+   "start": 8199,
+   "end": 8242
+  },
+  {
+   "fact": "怀特命令次日把补给装上小艇，前往旧定居点和堡垒",
+   "anchor": "Tomorrow we will load the pinnace with supplies and make for the old settlement and fort.",
+   "start": 8955,
+   "end": 9044
+  },
+  {
+   "fact": "曼特奥打算一到定居点就找一艘旧独木舟返回家乡",
+   "anchor": "As soon as they arrive at the settlement, he will find an old canoe and return home.",
+   "start": 9827,
+   "end": 9911
+  }
+ ],
+ "relationships": [
+  "埃莉诺是怀特总督的女儿——怀特命人把狗送到“我女儿”处",
+  "阿纳尼亚斯·戴尔在本章被怀特称为“Master Dare”",
+  "费尔南德斯是领航员（pilot），但否认受塔尔博特指挥"
+ ],
+ "numbers": [
+  "fifteen men——怀特问曼特奥熊是否能杀死十五名失踪者"
+ ]
+}

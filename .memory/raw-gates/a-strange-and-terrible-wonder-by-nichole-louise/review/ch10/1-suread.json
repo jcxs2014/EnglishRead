@@ -1,0 +1,68 @@
+{
+ "book": "a-strange-and-terrible-wonder-by-nichole-louise",
+ "chapter": "ch10",
+ "text": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/a-strange-and-terrible-wonder-by-nichole-louise/text/ch10_chapter_nine.txt",
+ "total_chars": 10892,
+ "facts": [
+  {
+   "fact": "费尔南德斯用一把略弯的刀砍开密林，水珠从断叶上溅到曼特奥的脸和胸口。",
+   "anchor": "He uses a slightly curved blade to cut through the dense foliage.",
+   "start": 196,
+   "end": 261
+  },
+  {
+   "fact": "总督助手乔治·豪和志愿殖民者父子托马斯·埃利斯、罗伯特·埃利斯跟在曼特奥身后，肩上扛着挂桶的杆子。",
+   "anchor": "Behind him walks George Howe, one of the governor’s assistants, and two volunteer colonists.",
+   "start": 476,
+   "end": 568
+  },
+  {
+   "fact": "少年罗伯特·埃利斯欢呼着脱光衣服，跳进水潭，其余男人随后也下水。",
+   "anchor": "The younger Ellis gives a whooping cry of excitement as he strips off his remaining clothes",
+   "start": 2410,
+   "end": 2501
+  },
+  {
+   "fact": "曼特奥踩住费尔南德斯露出的脚趾逼问塔尔博特的意图，费尔南德斯随即把一柄手枪顶到他下巴下。",
+   "anchor": "A pistol is beneath his chin before Manteo can make his next move.",
+   "start": 5851,
+   "end": 5917
+  },
+  {
+   "fact": "费尔南德斯告诉曼特奥，自己只是奉沃尔辛厄姆和迪之命把塔尔博特带来，并不清楚其目的。",
+   "anchor": "I cannot speak to Talbot’s aim, only that I was commanded by Walsingham and Dee to bring him.",
+   "start": 6584,
+   "end": 6677
+  },
+  {
+   "fact": "曼特奥上前把自己的石壶换给托马斯·埃利斯，并接过这位老人的扁担挑水。",
+   "anchor": "Manteo strides ahead, exchanges his stone jug with Thomas, then takes the yoke from the older man.",
+   "start": 8728,
+   "end": 8826
+  },
+  {
+   "fact": "曼特奥在火堆旁只向埃莉诺·戴尔低头致意、没有开口，因为周围殖民者的目光都不信任他。",
+   "anchor": "Instead, he bows his head in greeting and she does the same.",
+   "start": 10719,
+   "end": 10779
+  },
+  {
+   "fact": "简·皮尔斯（费尔南德斯的妹妹）像母亲一样照料怀孕的埃莉诺·戴尔。",
+   "anchor": "Jane Pierce, Fernandes’s sister, dotes upon her like a mother.",
+   "start": 10186,
+   "end": 10248
+  }
+ ],
+ "relationships": [
+  "简·皮尔斯是费尔南德斯的妹妹",
+  "托马斯·埃利斯与罗伯特·埃利斯是父子",
+  "埃莉诺·戴尔的丈夫是阿纳尼亚斯·戴尔",
+  "曼特奥自称是总督的助手"
+ ],
+ "numbers": [
+  "Two ships — 上次远征有两艘船前往罗阿诺克",
+  "two voyages — 曼特奥已与费尔南德斯同行两趟航行",
+  "ten paces — 瀑布下汇成的水潭约十步宽",
+  "January — 一月在达勒姆宅邸的晚宴（曼特奥偷听到费尔南德斯获赦）"
+ ]
+}

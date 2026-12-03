@@ -1,0 +1,76 @@
+{
+ "book": "a-strange-and-terrible-wonder-by-nichole-louise",
+ "chapter": "ch02",
+ "text": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/a-strange-and-terrible-wonder-by-nichole-louise/text/ch02_chapter_one.txt",
+ "total_chars": 13008,
+ "facts": [
+  {
+   "fact": "1587年1月，克罗阿托安人曼特奥坐在沃尔特·罗利爵士宅邸中一间只靠烛火与炉火照明的房间里赴宴。",
+   "anchor": "Manteo of Croatoan sits in a room lit only by candles and hearth fire.",
+   "start": 90,
+   "end": 160
+  },
+  {
+   "fact": "罗利在宴席上宣布选定约翰·怀特为总督。",
+   "anchor": "I have chosen John White as governor",
+   "start": 4615,
+   "end": 4651
+  },
+  {
+   "fact": "罗利宣布殖民者可用五百英亩土地换购公司股份。",
+   "anchor": "Planters can purchase a share in the company in exchange for five hundred acres of land",
+   "start": 6964,
+   "end": 7051
+  },
+  {
+   "fact": "罗利宣称要招募不少于两百名殖民者前往殖民地。",
+   "anchor": "I would have no less than two hundred planters for the colony, if it can be managed",
+   "start": 7516,
+   "end": 7599
+  },
+  {
+   "fact": "罗利命令托马斯·哈里奥特留在英格兰，完成上次远征的报告，不随船出发。",
+   "anchor": "I need ye here. Ye must complete your report of the last expedition",
+   "start": 8779,
+   "end": 8846
+  },
+  {
+   "fact": "叙述交代：葡萄牙领航员费尔南德斯已三次运送曼特奥等人横渡大洋。",
+   "anchor": "the Portuguese pilot who thrice conveyed Manteo and the others across the great ocean",
+   "start": 2546,
+   "end": 2631
+  },
+  {
+   "fact": "格伦维尔咬碎玻璃杯并咽下，血染红牙齿、顺下巴流下。",
+   "anchor": "Grenville bites into the glass. Manteo’s stomach turns.",
+   "start": 11968,
+   "end": 12023
+  },
+  {
+   "fact": "曼特奥低声告诉托瓦耶他们即将回家（三个月后动身）。",
+   "anchor": "“We are going home.” He keeps his voice low.",
+   "start": 9823,
+   "end": 9867
+  }
+ ],
+ "relationships": [
+  "约翰·怀特被罗利任命为“罗利城”总督，将代替罗利领队。",
+  "托马斯·哈里奥特是曼特奥的翻译与同桌友人，被罗利强令留下。",
+  "托瓦耶坐在曼特奥左手边，是与他同来的克罗阿托安少年。",
+  "理查德·格伦维尔爵士是罗利的表亲（罗利称其为“my lord cousin”）。",
+  "拉尔夫·莱恩是杀害皮米萨潘的凶手；皮米萨潘是奥索莫科马克（英国人称为弗吉尼亚）的塞科坦人首领。",
+  "万奇斯是已故皮米萨潘的盟友、曼特奥的老友，三年前与曼特奥同船返英，回国八个月后失踪。",
+  "西蒙·费尔南德斯是葡萄牙领航员，三次载曼特奥渡海，并将再次担任怀特的领航员。",
+  "格伦维尔曾因一只据称被偷的杯子而纵火焚毁阿夸斯科格村。"
+ ],
+ "numbers": [
+  "January 1587——宴会发生的月份与年份。",
+  "five hundred acres——殖民者购股可得的土地数。",
+  "two hundred planters——罗利要求招募的殖民者下限。",
+  "April——罗利所称船只最迟出发的月份。",
+  "Three months——格伦维尔所说准备时间；曼特奥对托瓦耶说“Three moons”。",
+  "three years——曼特奥在英国已三年；万奇斯与他三年前同船返英。",
+  "eight months later——万奇斯回国八个月后失踪。",
+  "thrice——费尔南德斯运送曼特奥渡海的次数。"
+ ]
+}

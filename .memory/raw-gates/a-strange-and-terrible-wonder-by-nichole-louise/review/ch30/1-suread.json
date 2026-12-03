@@ -1,0 +1,67 @@
+{
+ "book": "a-strange-and-terrible-wonder-by-nichole-louise",
+ "chapter": "ch30",
+ "text": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/a-strange-and-terrible-wonder-by-nichole-louise/text/ch30_chapter_twenty_nine.txt",
+ "total_chars": 14584,
+ "facts": [
+  {
+   "fact": "Manteo 跳上 Stafford 的小艇，请求 Stafford 和船员把他送回 Croatoan。",
+   "anchor": "I mean to ask ye and your men to now convey me back to Croatoan.",
+   "start": 1316,
+   "end": 1380
+  },
+  {
+   "fact": "Manteo 拒绝依赖 White 与 Raleigh 的头衔，对 Stafford 说 Roanoke 不是他的家。",
+   "anchor": "nor would I want them to. Roanoke is not my home.",
+   "start": 2622,
+   "end": 2671
+  },
+  {
+   "fact": "Manteo 断定 White 一走 Ananias 就会报复，因为他确实曾试图杀死 Ananias。",
+   "anchor": "Manteo did, in fact, try to kill him.",
+   "start": 2914,
+   "end": 2951
+  },
+  {
+   "fact": "Manteo 以母亲这位 weroance 起誓，向疑惧的船员保证上岸后不会遭袭。",
+   "anchor": "I swear upon my mother the weroance.",
+   "start": 4632,
+   "end": 4668
+  },
+  {
+   "fact": "Stafford 暴怒之下把一名水手从船边拽起、扔进水里。",
+   "anchor": "yanks the man from over the edge of the ship and casts him into the water",
+   "start": 11313,
+   "end": 11386
+  },
+  {
+   "fact": "Gibbes 从水里向 Manteo 伸手时已没有手，只剩烧灼过的断腕。",
+   "anchor": "there is no hand to catch. Only a cauterized stub.",
+   "start": 13330,
+   "end": 13380
+  },
+  {
+   "fact": "一声震耳巨响后，黑色形体把小艇断成两截。",
+   "anchor": "With one deafening crack, the pinnace is severed in two.",
+   "start": 13614,
+   "end": 13670
+  },
+  {
+   "fact": "翻涌的黑暗把剩余船员一个接一个吞没。",
+   "anchor": "one by one, the roiling darkness engulfs them.",
+   "start": 13878,
+   "end": 13924
+  }
+ ],
+ "relationships": [
+  "Stafford 称 Manteo 为 Lord Manteo，是唯一真心如此称呼他的人。",
+  "Manteo 的母亲是 weroance（部族首领），他以其名义起誓。",
+  "Ananias Dare 是 Manteo 曾试图杀害的人，White 一走他便无所顾忌。",
+  "Gibbes 是 Stafford 船上年轻水手，先质疑 Manteo 是否会引部族袭击。"
+ ],
+ "numbers": [
+  "about twenty paces from shore — Manteo 估计小艇搁浅处离岸约二十步",
+  "A year has come to this. — 一年时间竟落到这般境地",
+  "one last request — Manteo 对 Stafford 说这是他最后一个请求"
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "book": "a-strange-and-terrible-wonder-by-nichole-louise",
+ "chapter": "ch19",
+ "text": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/a-strange-and-terrible-wonder-by-nichole-louise/text/ch19_chapter_eighteen.txt",
+ "total_chars": 17516,
+ "facts": [
+  {
+   "fact": "房屋修好后，Eleanor 的父亲把一间漏雨、窗框朽坏、满是虫子的房子交给 Eleanor 和 Ananias 居住。",
+   "anchor": "her father had given her and Ananias a home complete with a leaky roof, rotting window frames",
+   "start": 180,
+   "end": 273
+  },
+  {
+   "fact": "Ananias 逼问 Eleanor：Manteo 为何护送她，Jane Pierce 不是被托付照看她的人吗。",
+   "anchor": "Why did Manteo escort ye, good wife? Was not Jane Pierce entrusted with ye?",
+   "start": 2893,
+   "end": 2968
+  },
+  {
+   "fact": "Ananias 说要去问 Jane 有无办法让这孩子提前出生，以抢先成为新大陆第一个英国出生的孩子。",
+   "anchor": "I should perhaps ask Jane if there is anything that can be done to hasten the child’s birth.",
+   "start": 4761,
+   "end": 4853
+  },
+  {
+   "fact": "Jane 深夜叫醒 Eleanor、给她套上外袍，告诉她 George Howe 已经死了。",
+   "anchor": "Moonlight catches the amber in Jane’s eye when she meets Eleanor’s gaze. “He’s dead.”",
+   "start": 7687,
+   "end": 7772
+  },
+  {
+   "fact": "Jane 转述其兄的话：George Howe 当天下午独自、未带武器出去捉蟹，议事散后众人才发现他失踪，搜索队找到他时已无法救回。",
+   "anchor": "he heard George Howe went out this afternoon to hunt crabs. Alone and unarmed.",
+   "start": 9681,
+   "end": 9759
+  },
+  {
+   "fact": "Eleanor 的父亲在议事厅向殖民者宣布：不撤入堡垒，要在此和平生活，并把和平延伸给 Secotans 及 Ossomocomuck 其他部落。",
+   "anchor": "We will live here in peace and extend that peace to the Secotans and the other tribes of Ossomocomuck",
+   "start": 13702,
+   "end": 13803
+  },
+  {
+   "fact": "父亲命 Stafford 去 Croatoan 传话，请 Manteo 之母 Meeaquous 通知 Secota、Aquascogoc、Pomiok、Dasamongueponke 的 weroance 七日后到 Roanoke 议和。",
+   "anchor": "to send word to the weroances of Secota, Aquascogoc, Pomiok, and Dasamongueponke",
+   "start": 16045,
+   "end": 16125
+  },
+  {
+   "fact": "Ananias 拒绝随 Stafford 出海，称自己不是傻子、不会落得 George Howe 那样的下场，也不愿错过儿子出生。",
+   "anchor": "I am no fool. I will not end up like George Howe.",
+   "start": 17363,
+   "end": 17412
+  }
+ ],
+ "relationships": [
+  "Eleanor 的父亲即总督 Governor White（文中 her father 与 Governor White 同指一人）",
+  "Ananias 是 Eleanor 的丈夫",
+  "Jane Pierce 受 White 夫妇供养、并非契约仆（Jane is not indentured to us）",
+  "Manteo 的母亲是 Croatoan 的 weroance Meeaquous",
+  "Bridger 与 Cage 是 Eleanor 从前的看守，现为议事厅门口守卫",
+  "Manteo 的旧友 Wanchese 曾与首领 Pemisapan 结盟、与英国人作战"
+ ],
+ "numbers": [
+  "fifth time（父亲第五次在屋里踱步）",
+  "ten by five paces（夫妻卧室的尺寸）",
+  "two or three weeks（Jane 估计距生产还有的时间）",
+  "two nights ago（Dyonis Harvye 之妻出现假临产）",
+  "seven days’ time（各村落首领到 Roanoke 议和的期限）",
+  "two days’ time（Stafford 必须返回 Roanoke 的期限）",
+  "first light（小帆船预定出发时间）"
+ ]
+}

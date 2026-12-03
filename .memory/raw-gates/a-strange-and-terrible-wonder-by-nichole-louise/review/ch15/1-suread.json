@@ -1,0 +1,70 @@
+{
+ "book": "a-strange-and-terrible-wonder-by-nichole-louise",
+ "chapter": "ch15",
+ "text": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/a-strange-and-terrible-wonder-by-nichole-louise/text/ch15_chapter_fourteen.txt",
+ "total_chars": 17083,
+ "facts": [
+  {
+   "fact": "埃莉诺与赫克托在拉开的帆布下等候，暴雨中平底船回到大船旁。",
+   "anchor": "Eleanor waits beneath a section of stretched canvas with Hector.",
+   "start": 62,
+   "end": 126
+  },
+  {
+   "fact": "父亲跪到埃莉诺身边，隔着雨告诉她搜索队只找到了“遗骸”。",
+   "anchor": "he begins, then kneels at her side as if the rain cannot censor his words from the others. “Remains.”",
+   "start": 2373,
+   "end": 2474
+  },
+  {
+   "fact": "阿纳尼亚斯替埃莉诺剥下湿衣、把她抱上床，并自责当初自私地把她和孩子带进险境。",
+   "anchor": "“I was selfish to bring ye—ye and the child here, into such danger.”",
+   "start": 6388,
+   "end": 6456
+  },
+  {
+   "fact": "阿纳尼亚斯对埃莉诺说她会为他生个健康的儿子，那将是这片荒野上出生的第一个英国孩子。",
+   "anchor": "“Ye’ve such vigor, and ye shall give me a healthy son. The first English child born in these wild lands.”",
+   "start": 7139,
+   "end": 7244
+  },
+  {
+   "fact": "埃莉诺来到厨房找曼特奥，厨子萨姆醉卧角落，大姜猫在桌上舔爪。",
+   "anchor": "The galley is empty save Sam the cook slumbering in the corner, and the large ginger cat.",
+   "start": 9920,
+   "end": 10009
+  },
+  {
+   "fact": "曼特奥向埃莉诺描述坑边的深爪痕，比熊或他所知的任何生物都大。",
+   "anchor": "Deep claw marks, larger than a bear or any creature of which he possesses knowledge.",
+   "start": 12131,
+   "end": 12215
+  },
+  {
+   "fact": "曼特奥承认自己在上次远征中见过某种东西，随即摇头不肯再说。",
+   "anchor": "“I saw something on the last expedition, but it’s...” He shakes his head.",
+   "start": 13427,
+   "end": 13500
+  },
+  {
+   "fact": "曼特奥答应埃莉诺：先让议会开完，他会把会上所言如实相告，并帮她一起查明塔尔博特的目的。",
+   "anchor": "“First, let the council meeting come to pass. I will give ye the truth of what is spoken there.",
+   "start": 16880,
+   "end": 16975
+  }
+ ],
+ "relationships": [
+  "埃莉诺是阿纳尼亚斯·戴尔之妻、总督怀特之女，正怀孕",
+  "曼特奥是克罗阿托安人，数日内将返回克罗阿托安",
+  "萨姆（Sam）是船上的厨子，姜猫“琼斯爵士”由他饲养",
+  "简·皮尔斯（Jane Pierce）被提及为埃莉诺可能去找的人",
+  "塔尔博特是进行实验、查验遗骸之人"
+ ],
+ "numbers": [
+  "hours later（埃莉诺数小时后醒来）",
+  "months since they’ve lain unclothed together（夫妻数月未裸身同卧）",
+  "weeks ago（数周前本要去见父亲谈塔尔博特）",
+  "two cups of fresh water（曼特奥倒了两杯清水）",
+  "a matter of days（曼特奥称数日内即回乡）"
+ ]
+}

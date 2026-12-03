@@ -1,0 +1,67 @@
+{
+ "book": "a-strange-and-terrible-wonder-by-nichole-louise",
+ "chapter": "ch34",
+ "text": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/a-strange-and-terrible-wonder-by-nichole-louise/text/ch34_chapter_thirty_three.txt",
+ "total_chars": 13610,
+ "facts": [
+  {
+   "fact": "曼蒂奥把塔尔博特的袋子倒在地上，里面的石头滚了出来。",
+   "anchor": "He dumps Talbot’s bag onto the ground and the stones tumble out.",
+   "start": 406,
+   "end": 470
+  },
+  {
+   "fact": "曼蒂奥把黄色石头踢到门缝下抵住，黑烟随即消散。",
+   "anchor": "The rapid reaction is all the assurance he needs to kick the rock against the door, wedging it beneath the crack.",
+   "start": 1202,
+   "end": 1315
+  },
+  {
+   "fact": "简从长凳下钻出来，弯腰伸手帮埃莉诺抱起孩子。",
+   "anchor": "Jane emerges from beneath the bench. She bends, then offers her hand to help Eleanor with her child.",
+   "start": 3841,
+   "end": 3941
+  },
+  {
+   "fact": "曼蒂奥检查埃莉诺身上有无伤口，发现她脸和脖子上的血不是她自己的。",
+   "anchor": "“Are ye hurt?” He scans her body for wounds, but soon finds the blood splattered on her face and neck is not her own.",
+   "start": 4585,
+   "end": 4702
+  },
+  {
+   "fact": "埃莉诺答应由她去把众人召集到旧堡垒，并布置守卫、清点武器。",
+   "anchor": "I will gather the people into the old fort. We shall post guards and take stock of our weapons",
+   "start": 8427,
+   "end": 8521
+  },
+  {
+   "fact": "埃莉诺向曼蒂奥讲述：一名男子开枪打中她丈夫，库珀又开枪打了另一人，她丈夫则把刀捅进一个男人。",
+   "anchor": "A man shot my husband. Cooper shot another. My husband drove a knife into a man",
+   "start": 9926,
+   "end": 10005
+  },
+  {
+   "fact": "曼蒂奥想起旧堡垒里有约阿希姆·甘斯与托马斯做炼金和冶金实验的工坊废墟。",
+   "anchor": "In the old fort lie the ruins of Joachim Gans’ alchemy and metallurgy workshop.",
+   "start": 11265,
+   "end": 11344
+  },
+  {
+   "fact": "曼蒂奥把黄石交给埃莉诺，要她为自己和弗吉尼亚留着。",
+   "anchor": "“Keep it,” he says, “for yourself, and for Virginia.”",
+   "start": 13556,
+   "end": 13609
+  }
+ ],
+ "relationships": [
+  "埃莉诺是总督的女儿（“the governor’s daughter”）",
+  "阿纳尼亚斯是埃莉诺的丈夫（“her husband”）",
+  "弗吉尼亚是埃莉诺的孩子（“her child”）",
+  "埃莉诺戏称曼蒂奥为“罗阿诺克之主”（“the Lord of Roanoke”）",
+  "阿纳尼亚斯生前不喜欢也不信任曼蒂奥（“Ananias did not like nor trust him”）"
+ ],
+ "numbers": [
+  "five paces away（五步之外）——斯塔福德船长舢板的另一半从天砸落的位置",
+  "half of Captain Stafford’s pinnace（斯塔福德船长舢板的另一半）——坠落在曼蒂奥五步外"
+ ]
+}

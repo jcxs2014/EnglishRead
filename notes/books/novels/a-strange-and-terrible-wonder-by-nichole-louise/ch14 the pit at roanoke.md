@@ -56,7 +56,7 @@ modified: "2026-12-03"
 
 > **原句 5:** "They break the copse of trees into a clearing. Half-burnt tree stumps scatter the ground blanketed in charred pine needles. A large pit yawns in the center of the clearing. A few charred boards rest over the pit, but most appear to have been pulled or burned away."
 
-**中文理解**：他们穿过树丛，走进一片空地。半烧焦的树桩散落一地，地面铺满烧黑的松针。空地中央张着一个大坑。「Yawns」写出它像一张打开的嘴。几块烧焦的木板搭在坑上，但大多像是被拉开或烧掉了。
+**中文理解**：他们穿过树丛，走进一片空地。半烧焦的树桩散落一地，地面铺满烧黑的松针。空地中央张着一个大坑。几块烧焦的木板搭在坑上，但大多像是被拉开或烧掉了。
 
 **关键词**：Half-burnt tree stumps / A large pit yawns / pulled or burned away
 

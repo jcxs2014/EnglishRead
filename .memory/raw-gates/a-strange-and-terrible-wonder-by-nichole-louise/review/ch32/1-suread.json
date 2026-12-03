@@ -1,0 +1,68 @@
+{
+ "book": "a-strange-and-terrible-wonder-by-nichole-louise",
+ "chapter": "ch32",
+ "text": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/a-strange-and-terrible-wonder-by-nichole-louise/text/ch32_chapter_thirty_one.txt",
+ "total_chars": 11660,
+ "facts": [
+  {
+   "fact": "Jane 用蜂蜜水把 Manteo 喂醒，并告诉他 White 总督三天前已经离开。",
+   "anchor": "“Governor White departed three days ago.”",
+   "start": 829,
+   "end": 870
+  },
+  {
+   "fact": "Jane 向 Manteo 保证：Eleanor 没把他在此藏身、也没把他关于 Stafford 船长一伙的话告诉丈夫。",
+   "anchor": "She has not told her husband ye’re here, nor what ye said about Captain Stafford and his crew.",
+   "start": 994,
+   "end": 1088
+  },
+  {
+   "fact": "Jane 告知 Manteo：一部分船体昨晚被一群采贻贝的人发现冲上岸，但没有找到任何人或遗骸。",
+   "anchor": "Part of the pinnace washed ashore yesterday evening. A group of men foraging for mussels found it.",
+   "start": 3042,
+   "end": 3140
+  },
+  {
+   "fact": "Manteo 请求 Jane 在定居点找人，按他族人的方式烧制一艘独木舟。",
+   "anchor": "Will ye ask around the settlement to employ men to burn out a canoe in the fashion of my people?",
+   "start": 5050,
+   "end": 5146
+  },
+  {
+   "fact": "夜里 Manteo 潜入墓地，用脚蹬地拔起被人重新立在他表亲坟上的十字架，再次把它扔进树林。",
+   "anchor": "Manteo braces his feet into the earth to pull up the cross",
+   "start": 6757,
+   "end": 6815
+  },
+  {
+   "fact": "Manteo 在树后转身，与前来取物的 Eleanor Dare 面对面相遇，随后从石堆中取出 Talbot 的皮袋。",
+   "anchor": "turning to come face-to-face with Eleanor Dare",
+   "start": 7886,
+   "end": 7932
+  },
+  {
+   "fact": "在 Stafford 的小屋里，Eleanor 端详石头后指出书页上的符号似乎与英文字母对应，但不敢确定。",
+   "anchor": "These symbols seem to correspond with English letters",
+   "start": 10198,
+   "end": 10251
+  },
+  {
+   "fact": "Manteo 向 Eleanor 和盘托出船毁人亡的全部细节，并推断是船员为船只搁浅（因他而起）争吵，才引来了那东西。",
+   "anchor": "“The men had gotten into a squabble over the pinnace running aground. Over me.”",
+   "start": 11005,
+   "end": 11084
+  }
+ ],
+ "relationships": [
+  "Manteo 的表亲（cousin）葬在 Roanoke 墓地，坟上十字架曾被他拔掉、又被人重新立起。",
+  "Eleanor 是 Ananias 的妻子（Jane 说“她丈夫在家”），她与 Manteo 共享关于 Talbot 的秘密。",
+  "Manteo 是 Croatoan 岛的人，Stafford 船长原本正用 pinnace 送他回 Croatoan。",
+  "Jane 是 Eleanor 的朋友兼同谋，替她照看婴儿 Virginia。"
+ ],
+ "numbers": [
+  "three days ago（White 总督三天前离开）",
+  "some fifty miles or more（Croatoan 在 sound 以南约五十英里或更远）",
+  "yesterday evening（部分船体昨晚被冲上岸）",
+  "Three Christian crosses（墓地立着三个基督徒十字架）"
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "book": "a-strange-and-terrible-wonder-by-nichole-louise",
+ "chapter": "ch11",
+ "text": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/a-strange-and-terrible-wonder-by-nichole-louise/text/ch11_chapter_ten.txt",
+ "total_chars": 11649,
+ "facts": [
+  {
+   "fact": "埃莉诺在海滩醒来，发现丈夫阿纳尼亚斯和父亲都不见踪影。",
+   "anchor": "Her husband and father are nowhere in sight.",
+   "start": 672,
+   "end": 716
+  },
+  {
+   "fact": "费尔南德斯告诉埃莉诺，他已派一名熟悉该岛的水手随侦察队同行。",
+   "anchor": "I sent one of my sailors who knows the island with them.",
+   "start": 2308,
+   "end": 2364
+  },
+  {
+   "fact": "玛格丽特·哈维呼救后，费尔南德斯、曼特奥、布里杰和凯奇应声奔向海滩，简带着药袋跟去。",
+   "anchor": "Fernandes, Manteo, Bridger, and Cage take off at her instruction.",
+   "start": 3862,
+   "end": 3927
+  },
+  {
+   "fact": "侦察队把阿纳尼亚斯和另一名男子架回海滩，二人脸红肿、眼睛只剩细缝、嘴唇脱皮。",
+   "anchor": "Their faces are swollen and red, their eyes mere slits, and their lips peeling.",
+   "start": 5211,
+   "end": 5290
+  },
+  {
+   "fact": "简把蜂蜜涂满阿纳尼亚斯的脸和手，命他张开肿起的嘴唇、伸出舌头。",
+   "anchor": "She slathers Ananias’s face and hands with honey, commands him to open his puckered lips",
+   "start": 10346,
+   "end": 10434
+  },
+  {
+   "fact": "怀特当面骂费尔南德斯是骗子，称“猪猡”在岛上是否有土著一事上撒了谎。",
+   "anchor": "“He did,” he says, huffing with exertion, “but The Swine is a liar.”",
+   "start": 8263,
+   "end": 8331
+  },
+  {
+   "fact": "怀特向埃莉诺说明，他们因土著武士带着武器出动而整夜躲在山洞里。",
+   "anchor": "We hid in a cave overnight, for their warriors were out with their weapons.",
+   "start": 8642,
+   "end": 8717
+  },
+  {
+   "fact": "埃莉诺认定阿纳尼亚斯喝死水是蠢行，对丈夫的行为感到愤怒与羞耻。",
+   "anchor": "Fernandes is right, Ananias was a fool for drinking from a standing pool.",
+   "start": 9159,
+   "end": 9232
+  }
+ ],
+ "relationships": [
+  "阿纳尼亚斯是埃莉诺的丈夫",
+  "怀特是埃莉诺的父亲",
+  "简·皮尔斯是费尔南德斯的妹妹（“her brother”）",
+  "哈维先生与哈维太太是夫妻"
+ ],
+ "numbers": [
+  "three days — 费尔南德斯称只给侦察队三天期限",
+  "five feet — 埃莉诺在约五英尺外才看清伤者面容",
+  "two more days’ provisioning — 费尔南德斯称伤员将多耗两天补给",
+  "Two more days — 费尔南德斯坚持再留两天"
+ ]
+}

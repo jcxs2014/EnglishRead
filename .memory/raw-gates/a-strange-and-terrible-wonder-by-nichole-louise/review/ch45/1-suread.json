@@ -1,0 +1,71 @@
+{
+ "book": "a-strange-and-terrible-wonder-by-nichole-louise",
+ "chapter": "ch45",
+ "text": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/a-strange-and-terrible-wonder-by-nichole-louise/text/ch45_chapter_forty_four.txt",
+ "total_chars": 35444,
+ "facts": [
+  {
+   "fact": "他们把剩余的英国硬币和能找到的金属全部熔掉，为 petronel 和手枪铸弹丸。",
+   "anchor": "They melt any remaining English coins",
+   "start": 66,
+   "end": 103
+  },
+  {
+   "fact": "曼蒂奥以栅栏墙上的斧痕为靶，教埃莉诺如何架枪瞄准、如何扣发她父亲的手枪。",
+   "anchor": "See that notch in the wood there?” He points to an axe mark",
+   "start": 2243,
+   "end": 2302
+  },
+  {
+   "fact": "暴风雨之夜，曼蒂奥在黑暗里吻了埃莉诺，她由此明白 Kuwumaras 的含义。",
+   "anchor": "His mouth finds hers in the dark, and she knows the meaning of his word. Kuwumaras.",
+   "start": 7492,
+   "end": 7575
+  },
+  {
+   "fact": "瓦切斯拉满弓，向睡在岸边的黑狗射出燧石箭头的箭，岸边随即陷入混战。",
+   "anchor": "Wanchese’s bowstring stretches",
+   "start": 10713,
+   "end": 10743
+  },
+  {
+   "fact": "埃莉诺用「我希望我的小玛丽平安」试探，确认罗伯特的身体里已经是塔尔博特。",
+   "anchor": "I hope my little Mary is safe",
+   "start": 12099,
+   "end": 12128
+  },
+  {
+   "fact": "埃莉诺朝罗伯特开枪，子弹只打中他的肩膀，他踉跄后退。",
+   "anchor": "The bullet catches his shoulder",
+   "start": 29389,
+   "end": 29420
+  },
+  {
+   "fact": "赫克托咬住 Ganislay 的喉咙，被它半断的腿蹬开、撞到树上，坠地而死。",
+   "anchor": "Hector is thrown off and collides with a tree. He falls, lifeless.",
+   "start": 29888,
+   "end": 29954
+  },
+  {
+   "fact": "黑雾从 Ganislay 的尸体被吸入赫克托的眼、口、鼻，赫克托的胸口重新起伏，复活过来。",
+   "anchor": "Hector’s chest rises and falls.",
+   "start": 34464,
+   "end": 34495
+  }
+ ],
+ "relationships": [
+  "弗吉尼亚是埃莉诺的女儿（曼蒂奥说「when he sees ye safe with Virginia」）",
+  "玛丽是埃莉诺的女儿（她称「my little Mary」）",
+  "塔姆辛与杰克是埃莉诺留在英国的孩子（「Her little Tamsyn and Jack」）",
+  "约翰·怀特是埃莉诺的父亲（「her father’s pistol」）",
+  "赫克托是埃莉诺的狗（结尾「Her dog.」）",
+  "罗伯特·埃利斯是某位父亲之子（她思忖「What shall I tell his father」）",
+  "塔尔博特占据了罗伯特·埃利斯十六岁的身体"
+ ],
+ "numbers": [
+  "beyond his sixteen years — 罗伯特年仅十六岁",
+  "ten paces from the sand — 他们距沙滩十步时曼蒂奥被掀倒",
+  "three still intact — 野兽断去一爪后尚有三条完好的腿",
+  "two packs that are not his — 罗伯特翻弄两个不属于他的背包"
+ ]
+}

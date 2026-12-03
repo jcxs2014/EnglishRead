@@ -1,0 +1,73 @@
+{
+ "book": "a-strange-and-terrible-wonder-by-nichole-louise",
+ "chapter": "ch41",
+ "text": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/a-strange-and-terrible-wonder-by-nichole-louise/text/ch41_chapter_forty.txt",
+ "total_chars": 24269,
+ "facts": [
+  {
+   "fact": "Eleanor 逼近 Talbot，指责他本可出手，却让人夺走了他们的救命船。",
+   "anchor": "“Ye could have done something. They have taken our salvation!”",
+   "start": 563,
+   "end": 625
+  },
+  {
+   "fact": "Eleanor 从脏污的胸衣里取出硫磺块；Talbot 伸手来抢，她缩手收回。",
+   "anchor": "Eleanor considers, then reaches into her dirtied bodice to draw out the hunk of brimstone.",
+   "start": 1185,
+   "end": 1275
+  },
+  {
+   "fact": "Talbot 告诉 Eleanor：黑曜石他从未带出英国，Dee 不肯把自己的给他。",
+   "anchor": "“That is a stone I never left England with. Dee would not part with his.”",
+   "start": 1466,
+   "end": 1539
+  },
+  {
+   "fact": "Eleanor 当众告知幸存者：Edward Talbot 为女王顾问 John Dee 效力，是被派来为他们除兽的。",
+   "anchor": "“As some of ye may or may not know, Edward Talbot works for the queen’s adviser John Dee.",
+   "start": 9916,
+   "end": 10005
+  },
+  {
+   "fact": "Eleanor 把女儿 Virginia 托付给 Jane，Jane 最终给出承诺带她去 Croatoan。",
+   "anchor": "“All right. Ye’ve my word.” She considers for a moment.",
+   "start": 16841,
+   "end": 16896
+  },
+  {
+   "fact": "Talbot 从书上撕下写有兽名的一角纸页，交给 Eleanor 保管。",
+   "anchor": "He tears the edge of the page away, bringing with it the secret name.",
+   "start": 20985,
+   "end": 21054
+  },
+  {
+   "fact": "Talbot 向 Eleanor 确认交易条件：先把兽束缚回原形，再由他们毁灭它。",
+   "anchor": "Ye will bind it to its original form first, then we will destroy it?”",
+   "start": 21303,
+   "end": 21372
+  },
+  {
+   "fact": "Eleanor 依 Talbot 之言拔塞去闻瓶中物（不是薄荷，而是又涩又甜），Hector 把瓶子拱落摔碎，她随即四肢沉重、中毒倒地。",
+   "anchor": "She pulls the cork and sniffs—not mint, but something both astringent and sweet.",
+   "start": 23664,
+   "end": 23744
+  }
+ ],
+ "relationships": [
+  "Jane（Mistress Pierce）是 Eleanor 的挚友兼医者，Eleanor 说「我信任你如姐妹」，并托她做 Virginia 的监护人",
+  "Virginia 是 Eleanor 的女儿，由 Wenefrid 抱着",
+  "Talbot 是女王顾问 John Dee 的代理人，被囚在 Lane 的小屋里",
+  "Robert 是 Thomas Ellis 的儿子，奉命把 Talbot 的脚绑在椅子上",
+  "Margaret Harvye 是婴儿 Dyonis 的母亲",
+  "Dee 是女王顾问，靠 scrying 得到兽名，且不肯把黑曜石给 Talbot",
+  "Harriot、Gans、Hickman 在 Dee 之后补写仪式文字",
+  "Hector 是守在牢门前的獒犬"
+ ],
+ "numbers": [
+  "two books —— 地板上摊着两本书",
+  "some five paces —— 出屋约五步，Jane 挽住她的手臂",
+  "three long strides —— Hector 三步跨到她身边",
+  "two little glass bottles —— 皮革袋里装着两只小玻璃瓶",
+  "two thumb-sized bottles —— 她取出两只拇指大小的瓶子"
+ ]
+}

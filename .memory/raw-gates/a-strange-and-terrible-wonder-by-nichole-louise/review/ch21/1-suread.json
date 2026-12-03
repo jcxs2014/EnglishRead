@@ -1,0 +1,59 @@
+{
+ "book": "a-strange-and-terrible-wonder-by-nichole-louise",
+ "chapter": "ch21",
+ "text": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/a-strange-and-terrible-wonder-by-nichole-louise/text/ch21_chapter_twenty.txt",
+ "total_chars": 9571,
+ "facts": [
+  {
+   "fact": "Jane 告诉 Eleanor：Talbot 要求在下葬前再次查验 George Howe 的遗体，其兄 Simão 多次声明 Talbot 无权推迟葬礼。",
+   "anchor": "Talbot was demanding to examine George—the... ah... remains further before burial.",
+   "start": 2657,
+   "end": 2739
+  },
+  {
+   "fact": "Jane 说 Talbot 与其兄是用葡萄牙语争吵，因此殖民地里的英国人听不懂内容。",
+   "anchor": "They were conversing in Portuguese.",
+   "start": 3121,
+   "end": 3156
+  },
+  {
+   "fact": "Talbot 要 Simão 陪他去案发地点或给他派守卫，被拒后愤然离去；Jane 此后在定居点再没见过他。",
+   "anchor": "but Talbot soon stormed out.",
+   "start": 3430,
+   "end": 3458
+  },
+  {
+   "fact": "Eleanor 与 Jane 在 George Howe 坟前祷告后，看见 Stafford 一行从海岸回来，Manteo 低头弓肩走在队伍后方。",
+   "anchor": "Manteo walks at a distance behind them, shoulders hunched and head bent.",
+   "start": 5968,
+   "end": 6040
+  },
+  {
+   "fact": "Ananias 在议事厅门前拦住 Eleanor 和 Jane，以“该准备晚饭了”为名把两人打发回家。",
+   "anchor": "best ye both be off to prepare supper.",
+   "start": 8070,
+   "end": 8108
+  },
+  {
+   "fact": "Jane 对 Eleanor 说不怕 Ananias，因为她应付过远比它坏的男人，并打算留到孩子出生。",
+   "anchor": "I do not fear him, for I have dealt with far worse men",
+   "start": 8881,
+   "end": 8935
+  },
+  {
+   "fact": "Eleanor 暗自承认：Jane 有智慧与技艺可自立，而她自己只有养着她的那些男人。",
+   "anchor": "She has only the men who keep her.",
+   "start": 9536,
+   "end": 9570
+  }
+ ],
+ "relationships": [
+  "Jane 的兄长是领航员 Simão Fernandes（Jane 被称为 Mistress Pierce）",
+  "Talbot 是 Fernandes 的人（“Talbot is his man, or perhaps the other way round”）",
+  "Ananias 是 Eleanor 的丈夫，Jane 称她 Mistress Dare",
+  "Eleanor 是总督（governor）的女儿"
+ ],
+ "numbers": [
+  "ten paces（Eleanor 与 Jane 距议事厅门口十步时被 Ananias 拦住）"
+ ]
+}

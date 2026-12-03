@@ -1,0 +1,67 @@
+{
+ "book": "a-strange-and-terrible-wonder-by-nichole-louise",
+ "chapter": "ch12",
+ "text": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/a-strange-and-terrible-wonder-by-nichole-louise/text/ch12_chapter_eleven.txt",
+ "total_chars": 16334,
+ "facts": [
+  {
+   "fact": "怀特以船长身份命令费尔南德斯把“里昂号”驶入蚊湾。",
+   "anchor": "As captain of this ship, I order ye to take us into Mosquito Bay.",
+   "start": 1562,
+   "end": 1627
+  },
+  {
+   "fact": "费尔南德斯在争吵后突然让步，声称愿满足总督的愿望。",
+   "anchor": "I shall give Governor White what he desires.",
+   "start": 2997,
+   "end": 3041
+  },
+  {
+   "fact": "拉扎罗进来报告船已抵达罗斯湾，怀特惊得打翻酒杯，才知费尔南德斯违令改航。",
+   "anchor": "“At Rosse Bay, Master Governor, sir,” Lázaro stumbles over his honorifics.",
+   "start": 4832,
+   "end": 4906
+  },
+  {
+   "fact": "费尔南德斯当众宣称怀特只是他们的总督，而“里昂号”是他的船。",
+   "anchor": "“He is your governor, not mine,” Fernandes says, “But the Lyon is my ship.”",
+   "start": 6494,
+   "end": 6569
+  },
+  {
+   "fact": "曼特奥回答豪的追问，说怀特曾与托马斯·哈里奥特一同制图，但主业是绘制奥索莫库姆的生活图景。",
+   "anchor": "He made maps with Thomas Harriot, but his main vocation was his artistic renderings",
+   "start": 7822,
+   "end": 7905
+  },
+  {
+   "fact": "怀特告诉曼特奥，两名男子在罗斯湾下船且不打算回来，并命曼特奥与库珀清点船上所有人。",
+   "anchor": "Two men deboarded at Rosse Bay and do not mean to return.",
+   "start": 10676,
+   "end": 10733
+  },
+  {
+   "fact": "曼特奥向怀特提出，上次远征那批受保护货物（对付西班牙人的武器）可能与塔尔博特有关。",
+   "anchor": "I believe there may be a connection between that cargo and Talbot.",
+   "start": 14709,
+   "end": 14775
+  },
+  {
+   "fact": "怀特怀疑费尔南德斯为西班牙当间谍、塔尔博特是其同伙，而曼特奥认为这说法牵强。",
+   "anchor": "Is it so unbelievable for him to spy for the Spanish, and Talbot with him",
+   "start": 15218,
+   "end": 15291
+  }
+ ],
+ "relationships": [
+  "阿纳尼亚斯是怀特的女婿（“his father-in-law’s directive”）",
+  "埃莉诺是怀特的女儿（“my daughter”）",
+  "曼特奥是总督的助手、议事会成员",
+  "库珀与豪同为议事会助手"
+ ],
+ "numbers": [
+  "the third time — 怀特第三次在会议上提出蚊湾",
+  "Two men — 两名男子在罗斯湾下船且不打算返回",
+  "two — 两艘船（上次远征的货船与主船，见前章）"
+ ]
+}

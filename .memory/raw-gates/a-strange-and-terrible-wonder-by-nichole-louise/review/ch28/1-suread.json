@@ -1,0 +1,69 @@
+{
+ "book": "a-strange-and-terrible-wonder-by-nichole-louise",
+ "chapter": "ch28",
+ "text": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/a-strange-and-terrible-wonder-by-nichole-louise/text/ch28_chapter_twenty_seven.txt",
+ "total_chars": 16116,
+ "facts": [
+  {
+   "fact": "英国搜索队搜过发现血迹与袍子的区域后，宣布 Edward Talbot 死亡，并把他的袍子象征性下葬。",
+   "anchor": "the English proclaim Edward Talbot dead. Perhaps torn asunder like George Howe",
+   "start": 148,
+   "end": 226
+  },
+  {
+   "fact": "Ananias Dare 在议会上反问：为何不请总督 White 本人回英国履行补给与招募移民的职责。",
+   "anchor": "Could ye not travel back to England to fulfill these duties?",
+   "start": 3840,
+   "end": 3900
+  },
+  {
+   "fact": "White 反问 Ananias，是否要他把女儿和外孙女丢给命运。",
+   "anchor": "Ye would have me leave my daughter and granddaughter to the fates?",
+   "start": 5720,
+   "end": 5786
+  },
+  {
+   "fact": "Ananias 宣称 Eleanor 与 Virginia 不会被丢给命运，而将由他作为丈夫和父亲照管。",
+   "anchor": "They will not be left to the fates. They will be in my care, naturally, as husband and father.",
+   "start": 6018,
+   "end": 6112
+  },
+  {
+   "fact": "议会决定只让 White 一人回英国筹办补给、招募更多移民，Cooper 不再随行。",
+   "anchor": "We have decided that only ye must travel back to England for reprovisioning and gathering of more planters.",
+   "start": 10632,
+   "end": 10739
+  },
+  {
+   "fact": "Cooper 代表议会一致意见，当面告诉 White 他不适合担任总督，须回英国为他们眼中被其辜负的殖民者申诉。",
+   "anchor": "We are of one voice when we say ye are not fit to serve as governor.",
+   "start": 11913,
+   "end": 11981
+  },
+  {
+   "fact": "议会与 White 约定：撤离时在树或柱上刻目的地名，仓促因灾撤离则加刻十字，前往 Chesapeake 则刻字母 C。",
+   "anchor": "we will carve a C into a tree or post. A cross if we have left in distress",
+   "start": 14813,
+   "end": 14887
+  },
+  {
+   "fact": "White 接过写好的羊皮纸，接受议会派给他的任务，并承诺把过错弥补过来。",
+   "anchor": "I shall accept the mission ye’ve given me, though I am loath to leave the settlement and my family.",
+   "start": 15038,
+   "end": 15137
+  }
+ ],
+ "relationships": [
+  "White 是 Eleanor 的父亲、Virginia 的外祖父（本章 White 说 my daughter and granddaughter）。",
+  "Ananias Dare 是 White 的女婿（his son-in-law），也是 Eleanor 的丈夫。",
+  "Harvye 的妻子昨日刚生下儿子，Harvye 向议会确认我们有儿子。",
+  "Manteo 被 Sir Walter Raleigh 授为 Roanoke 的 Lord，名义上高于议会。",
+  "Cooper 与 Harvye 是议会助手（assistants），Ananias 也是议员。"
+ ],
+ "numbers": [
+  "another two months — White 说不愿与 Fernandes 同船被困两个月",
+  "just yesterday — Harvye 的妻子昨日产子",
+  "C — 前往 Chesapeake 时在树上刻的字母",
+  "the following evening — Manteo 在次日晚间进入议事厅"
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "book": "a-strange-and-terrible-wonder-by-nichole-louise",
+ "chapter": "ch42",
+ "text": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/a-strange-and-terrible-wonder-by-nichole-louise/text/ch42_chapter_forty_one.txt",
+ "total_chars": 14531,
+ "facts": [
+  {
+   "fact": "Wanchese 阻止 Thomas 从积满孑孓的雨水槽灌水囊，说喝了下场是在兽现身之前先病死。",
+   "anchor": "“Ye’ll sicken and die before the beast shows itself again.”",
+   "start": 846,
+   "end": 905
+  },
+  {
+   "fact": "Manteo 在议事厅残存的中央柱上刻下 CROATOAN，故意不刻表示「被迫撤离」的十字。",
+   "anchor": "When he brings the knife away, the word “CROATOAN” remains.",
+   "start": 2081,
+   "end": 2140
+  },
+  {
+   "fact": "Manteo 用母语向 Wanchese 发誓：不见兽被毁灭，他绝不离开此岛。",
+   "anchor": "“I swear I will not leave this island until I see the beast destroyed.”",
+   "start": 2566,
+   "end": 2637
+  },
+  {
+   "fact": "Thomas 与 Manteo 扒开烧焦的残骸，找出一条只差修整就能浮起来的小独木舟。",
+   "anchor": "With renewed purpose, he helps Manteo cast the splintered wood aside to reveal a small canoe.",
+   "start": 3798,
+   "end": 3891
+  },
+  {
+   "fact": "他们挖出刻有 JW 的箱子（John White 出发前埋下），Thomas 取出干净衬衣与羊毛袜。",
+   "anchor": "They excavate enough dirt to unveil initials carved into the wood: JW.",
+   "start": 5804,
+   "end": 5874
+  },
+  {
+   "fact": "Jane 抓住 Manteo 的肩膀哭喊：Talbot 把 Eleanor 和书都带走了。",
+   "anchor": "“He’s taken them! Talbot!”",
+   "start": 8046,
+   "end": 8072
+  },
+  {
+   "fact": "Manteo 打发 Jane、Thomas、Wenefrid、Margaret 带孩子乘独木舟去 Croatoan，嘱咐他们报出他母亲、Croatoan 首领 Meeaquous 的名字。",
+   "anchor": "“Remember the name Meeaquous. She is my mother and the weroance of Croatoan.",
+   "start": 12231,
+   "end": 12307
+  },
+  {
+   "fact": "Hector 从门缝挤出去，循着 Eleanor 的气味冲进夜色，Manteo 与 Wanchese 随即准备追赶。",
+   "anchor": "Hector squeezes his body through and races into the approaching night.",
+   "start": 14353,
+   "end": 14423
+  }
+ ],
+ "relationships": [
+  "Meeaquous 是 Manteo 的母亲，也是 Croatoan 的 weroance（首领）",
+  "Thomas Ellis 是 Robert 的父亲；Robert 失踪后 Thomas 留下找儿子",
+  "Jane 已许诺做 Virginia 的监护人",
+  "Margaret Harvye 是婴儿 Dyonis 的母亲",
+  "Wenefrid 一路抱着 Virginia",
+  "Paquiwoc 与 Wokokon 两村与 Manteo 的族人同族（kin）",
+  "John White 是 Eleanor 的父亲、前总督，他出发前把刻有 JW 的箱子埋在地下",
+  "Wanchese 是 Manteo 的同伴，两人以誓言相系（「This I also swear」）"
+ ],
+ "numbers": [
+  "three waterskins —— Thomas 取出三只水囊准备装水",
+  "one hundred years —— Hector 像睡了一百年才醒来",
+  "A day’s rowing south —— 向南划一天可到 Croatoan",
+  "two oars —— Wenefrid 取来两只桨"
+ ]
+}

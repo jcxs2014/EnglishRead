@@ -1,0 +1,68 @@
+{
+ "book": "a-strange-and-terrible-wonder-by-nichole-louise",
+ "chapter": "ch22",
+ "text": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/a-strange-and-terrible-wonder-by-nichole-louise/text/ch22_chapter_twenty_one.txt",
+ "total_chars": 19110,
+ "facts": [
+  {
+   "fact": "阿纳尼亚斯·戴尔在议事会上拍桌高喊必须为乔治·豪复仇",
+   "anchor": "“George Howe must be avenged!” Ananias slams his fist on the table.",
+   "start": 2167,
+   "end": 2234
+  },
+  {
+   "fact": "费尔南德斯在议事会上断言豪不是被塞科坦人或任何原住民所杀",
+   "anchor": "Howe was not killed by Secotans or any other native of this land",
+   "start": 3675,
+   "end": 3739
+  },
+  {
+   "fact": "库珀提议派一队武装人员前往达萨蒙格庞克先发制人",
+   "anchor": "to send a contingent of armed men to Dasamongueponke",
+   "start": 8136,
+   "end": 8188
+  },
+  {
+   "fact": "议事会以压倒性多数赞成票通过开战",
+   "anchor": "The overwhelming resounding of ayes across the table",
+   "start": 8883,
+   "end": 8935
+  },
+  {
+   "fact": "怀特命令曼特奥随军同行，要他抓住外交机会",
+   "anchor": "“Manteo, ye will accompany them.” White pleads, grabbing his arm.",
+   "start": 10133,
+   "end": 10198
+  },
+  {
+   "fact": "曼特奥进入达萨蒙格庞克后发现遭袭者全是克罗托安人，意识到铸成大错",
+   "anchor": "When he steps into the remains of Dasamongueponke, he realizes they have all made a terrible mistake.",
+   "start": 15173,
+   "end": 15274
+  },
+  {
+   "fact": "阿纳尼亚斯·戴尔开枪打死曼特奥的表兄弟泰西克韦奥，并称对方先要杀他",
+   "anchor": "“He would have killed me had I not fired first.”",
+   "start": 18273,
+   "end": 18321
+  },
+  {
+   "fact": "曼特奥以碧玉刀抵住阿纳尼亚斯喉咙，正要下手时被人击中头部昏倒",
+   "anchor": "He is about to drive the blade into his soft flesh when something hard strikes the side of his head.",
+   "start": 18923,
+   "end": 19023
+  }
+ ],
+ "relationships": [
+  "阿纳尼亚斯·戴尔是怀特总督的女婿（father-in-law）",
+  "泰西克韦奥是曼特奥的表兄弟（cousin）",
+  "曼特奥的母亲是克罗托安人的维罗安斯，可派信使",
+  "万切斯曾是曼特奥的朋友，如今与殖民地为敌"
+ ],
+ "numbers": [
+  "Eight days（曼特奥随怀特返回罗阿诺克后已过八天，其他维罗安斯仍无音讯）",
+  "one man（怀特说只损失一人，反对就此开战）",
+  "a year before（曼特奥重回一年前莱恩袭击之地，旧忆重现）",
+  "Twice over（曼特奥两次本能地不愿随军前往大陆）"
+ ]
+}

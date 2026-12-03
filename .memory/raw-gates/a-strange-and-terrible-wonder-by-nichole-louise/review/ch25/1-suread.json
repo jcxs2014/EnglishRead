@@ -1,0 +1,72 @@
+{
+ "book": "a-strange-and-terrible-wonder-by-nichole-louise",
+ "chapter": "ch25",
+ "text": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/a-strange-and-terrible-wonder-by-nichole-louise/text/ch25_chapter_twenty_four.txt",
+ "total_chars": 16378,
+ "facts": [
+  {
+   "fact": "深夜Eleanor发现床褥被羊水浸湿，推醒Jane并告知自己羊水渗出缓慢。",
+   "anchor": "The bedclothes are damp around her bottom, and at first Eleanor believes she has wet herself.",
+   "start": 68,
+   "end": 161
+  },
+  {
+   "fact": "Ananias逼近Jane，脸距她仅几英寸，威胁若不催产就把她和她弟弟赶到荒野。",
+   "anchor": "or I will make certain ye and ye’r swine of a brother are left in the wilderness",
+   "start": 6121,
+   "end": 6201
+  },
+  {
+   "fact": "Ananias抓住Jane的肩膀，把她推向门口并赶出屋外。",
+   "anchor": "shoulders and shoves her toward the door",
+   "start": 6488,
+   "end": 6528
+  },
+  {
+   "fact": "Ananias跪在Eleanor脚边，声称要帮她，并要确保儿子成为弗吉尼亚第一个出生的英国孩子。",
+   "anchor": "and I am going to ensure that my son is the first English child born in Virginia.",
+   "start": 7665,
+   "end": 7746
+  },
+  {
+   "fact": "Ananias不顾Eleanor反抗，强行进入她体内，令她无法呼吸。",
+   "anchor": "The shock of him entering her chokes off her words and breath.",
+   "start": 8075,
+   "end": 8137
+  },
+  {
+   "fact": "Eleanor的身体开始宫缩，分娩随之启动。",
+   "anchor": "She lies still as her body begins to quiver and ripple with a contraction.",
+   "start": 9904,
+   "end": 9978
+  },
+  {
+   "fact": "8月18日清晨Eleanor产下女婴，Jane把浑身胎脂的婴儿放到她胸前。",
+   "anchor": "In the dewy, humid dawn of the 18th of August, a small pink girl emerges",
+   "start": 10565,
+   "end": 10637
+  },
+  {
+   "fact": "Ananias不顾Eleanor想以祖母之名取名Anne，坚持叫女儿Virginia；Eleanor让步为Virginia Anne。",
+   "anchor": "Then she shall be baptized Virginia Anne Dare, first English child of the New World.",
+   "start": 16042,
+   "end": 16126
+  }
+ ],
+ "relationships": [
+  "Ananias Dare是Eleanor的丈夫",
+  "Jane是替Eleanor接生的女子",
+  "John White（文中作her father）是Eleanor的父亲",
+  "Anne是Eleanor的祖母（取名由来）",
+  "John（小名Jack）是Eleanor与Ananias的长子",
+  "Virginia是Eleanor与Ananias刚出生的女儿",
+  "Hector是家中的獒犬"
+ ],
+ "numbers": [
+  "18th of August（8月18日清晨女婴出生）",
+  "fifteen（Eleanor十五岁怀孕，促成婚事）",
+  "first two（前两胎羊水突然涌出，此次不同）",
+  "One hour（Jane被赶出门前承诺一小时）",
+  "first English child（Ananias称儿子将是弗吉尼亚第一个英国孩子）"
+ ]
+}
