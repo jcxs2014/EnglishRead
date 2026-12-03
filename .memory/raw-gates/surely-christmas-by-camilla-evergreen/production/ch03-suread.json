@@ -1,0 +1,55 @@
+{
+ "book": "surely-christmas-by-camilla-evergreen",
+ "chapter": "ch03",
+ "text": "notes/books/novels/surely-christmas-by-camilla-evergreen/text/ch03_chapter_3.txt",
+ "facts": [
+  {
+   "fact": "August 是 Wynnter 的妹妹，也是 December 的闺蜜；她在短信里嫌弃 December 迷上自己「臭烘烘的哥哥」。",
+   "anchor": "my stinky brother",
+   "start": 445,
+   "end": 462
+  },
+  {
+   "fact": "December 已经二十四岁，仍被父母当小孩管：做错事或做他们不认可的决定就会被惩罚。",
+   "anchor": "the ripe old age of twenty-four",
+   "start": 3352,
+   "end": 3383
+  },
+  {
+   "fact": "父母禁止她日落后出门，只有「特殊场合」才破例——比如八月那场百万富翁的婚礼。",
+   "anchor": "the rule about me not being allowed outside after sunset",
+   "start": 3620,
+   "end": 3676
+  },
+  {
+   "fact": "December 要求恋情对父母保密，但 August 已经告诉了 Alister；December 说 Alister 本来就是同谋，不算违约。",
+   "anchor": "Ali was an accomplice",
+   "start": 2310,
+   "end": 2331
+  },
+  {
+   "fact": "Wynnter 说他不会趁她迷恋时做她会后悔的事，并自陈她喝醉那晚他比她克制得多。",
+   "anchor": "I’m not gonna let you do anything you might regret",
+   "start": 8644,
+   "end": 8694
+  },
+  {
+   "fact": "被问认识多久时，December 报出十年七个月十三天——她从初遇那一刻起就在数日子，还做了剪贴簿记录时间、气温与经纬度。",
+   "anchor": "Ten years, seven months, thirteen days",
+   "start": 13337,
+   "end": 13375
+  },
+  {
+   "fact": "Wynnter 立下规矩：以后任何让她不安或困惑的事都要直接来找他说清楚，谈多久都要谈到达成共识。",
+   "anchor": "you come right to me, and you tell me everything",
+   "start": 13113,
+   "end": 13161
+  },
+  {
+   "fact": "Wynnter 解释送衬衫的用意：让她穿着碰过他每一寸的衣服，逼她承认这一切是真的。",
+   "anchor": "That’s why I gave you my shirt",
+   "start": 7298,
+   "end": 7328
+  }
+ ]
+}
