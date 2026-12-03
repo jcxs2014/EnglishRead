@@ -50,7 +50,7 @@ modified: "2026-12-03"
 **读者视角提示**：夸奖停在“喜欢听不同看法”这一句，通篇没有贬低别人来抬高他——自嘲的分寸就在这里。
 
 > **原句 7:** "“I started working as his assistant when I was in college,” she says with a nod. “It was only a few hours to start. I did things like managing his schedule and taking care of his apartment while he was traveling, grocery shopping and making sure his bills got paid.”"
-**中文理解**：惠特尼点头承认，自己大学时就开始给哥哥当助理；起初只是每周几小时：排日程、在他出门比赛时照看公寓、买菜、确认账单付掉。
+**中文理解**：惠特尼点头承认，自己大学时就开始给哥哥当助理；起初只做几小时：排日程、在他出门比赛时照看公寓、买菜、确认账单付掉。
 **关键词**：working as his assistant / managing his schedule / bills got paid
 **为什么这样写**：不写“我们感情很好”，而是把亲密拆成一串琐事。清单越日常，越能看出她曾经把生活围着哥哥转；“only a few hours to start”又暗示这份差事后来远不止几小时。
 **读者视角提示**：这是对“你们兄妹很亲吗”的回答。她答得越细，越像在替这段关系找一个说得过去的形状。
@@ -64,7 +64,7 @@ modified: "2026-12-03"
 > **原句 9:** "I look toward the restaurant door where a woman with brown hair, a shade or two lighter than Whitney’s, stands next to a tall guy. The woman looks uncomfortable, hands clasped in front of her as she stares at the ground."
 **中文理解**：他顺着惠特尼离开的方向看向门口：一个棕发女人站在高个男人旁边，发色比惠特尼浅一两度；她双手在身前交握，眼睛盯着地面，整个人显得很不自在。
 **关键词**：a shade or two lighter / hands clasped / stares at the ground
-**为什么这样写**：整章几乎全靠对话推进，最后忽然收成一段纯视觉：不写她是谁，只写发色的接近和姿态的退缩。信息给到“像惠特尼的亲属”为止，剩下的交给读者自己不安。
+**为什么这样写**：整章几乎全靠对话推进，最后忽然收成一段纯视觉：不写她是谁，只写发色的接近和姿态的退缩。信息给到“像与惠特尼相像的人”为止，剩下的交给读者自己不安。
 **读者视角提示**：惠特尼刚刚还笑着说“别在背后说我哥坏话”，转身就遇见一个不肯抬头的人——这个顺序本身就是悬念。
 
 ## 本章词汇

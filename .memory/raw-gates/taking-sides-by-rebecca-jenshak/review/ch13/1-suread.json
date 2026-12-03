@@ -1,0 +1,56 @@
+{
+  "book": "taking-sides-by-rebecca-jenshak",
+  "chapter": "ch13",
+  "source": "text/ch13_chapter_12.txt",
+  "source_len_chars": 14603,
+  "facts": [
+    {
+      "fact": "惠特尼发短信告诉康拉德：校队（Varsity）赢了，但预备队（JV）输了，她们正坐巴士回学校。",
+      "anchor": "Varsity won, but JV lost. We’re on the bus back to the school now.",
+      "start": 432,
+      "end": 498
+    },
+    {
+      "fact": "过去一周两人的时间一直凑不到一起见面，但几乎每天都聊天。",
+      "anchor": "Over the past week, our schedules haven’t lined up to see each other, but nearly every day we’ve chatted.",
+      "start": 3496,
+      "end": 3601
+    },
+    {
+      "fact": "D-Low 说她们拿到了明晚的演唱会票，并邀请他和康拉德一起去。",
+      "anchor": "“They’ve got concert tickets for tomorrow night, and they invited us to join.”",
+      "start": 1812,
+      "end": 1890
+    },
+    {
+      "fact": "惠特尼说她讨厌 St. Louis，所以总是盼着他们输。",
+      "anchor": "Oh yeah. I hate St. Louis so I’m always rooting against them.",
+      "start": 2862,
+      "end": 2923
+    },
+    {
+      "fact": "第二天早上康拉德发去自己早饮的照片：他把咖啡换成了她最爱的茶。",
+      "anchor": "The next morning, I send Whitney a picture of my morning drink order. I switched it up this morning and got her favorite tea instead of my coffee.",
+      "start": 5350,
+      "end": 5496
+    },
+    {
+      "fact": "Penn 为两次 push 康拉德去约她而道歉，说他真以为两人之间有火花。",
+      "anchor": "“I’m sorry I pushed you to ask her out. Twice.” He winces. “I really thought there was something there.”",
+      "start": 7311,
+      "end": 7415
+    },
+    {
+      "fact": "康拉德告诉队友两人相处得很好、其实见了两次，而且几乎一直在聊天。",
+      "anchor": "“Whitney and I had a great time. Twice, actually, and we’ve been talking pretty much nonstop.”",
+      "start": 8551,
+      "end": 8645
+    },
+    {
+      "fact": "康拉德一直没跟队友提惠特尼，因为他享受没人对此有意见的这段时间——尤其是她是 Victor 妹妹这一点。",
+      "anchor": "I haven’t said anything to my teammates about Whitney because I was enjoying this time where no one else had an opinion on any of it—but especially the part where she’s Victor’s sister.",
+      "start": 8252,
+      "end": 8437
+    }
+  ]
+}

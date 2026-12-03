@@ -1,0 +1,56 @@
+{
+  "book": "taking-sides-by-rebecca-jenshak",
+  "chapter": "ch14",
+  "source": "text/ch14_chapter_13.txt",
+  "source_len_chars": 19087,
+  "facts": [
+    {
+      "fact": "康拉德说 Victor 从新秀赛季全明星赛最快滑行技巧赛输给他之后就一直跟他过不去。",
+      "anchor": "He’s had it out for me ever since I beat him in the fastest skater skill test at the All-Star game my rookie season.",
+      "start": 671,
+      "end": 787
+    },
+    {
+      "fact": "惠特尼家里挂着 Victor 的球衣，康拉德看到后还评论了它。",
+      "anchor": "“She has his jersey hanging in her house. I saw it and commented on it.”",
+      "start": 1739,
+      "end": 1811
+    },
+    {
+      "fact": "本赛季他们只会再和 Houston 交手一次，除非季后赛再碰上。",
+      "anchor": "We only play Houston once more this season, unless we face them in the playoffs again.",
+      "start": 2570,
+      "end": 2656
+    },
+    {
+      "fact": "球队先飞 Colorado，再去 Utah，打两场客场比赛。",
+      "anchor": "We’re headed to Colorado and then to Utah for two away games.",
+      "start": 3223,
+      "end": 3284
+    },
+    {
+      "fact": "已经快两周没能再见面，但两人一直保持短信联系。",
+      "anchor": "It’s been almost two weeks, and while our schedules have made it impossible to hang out again, we’ve continued texting.",
+      "start": 4035,
+      "end": 4154
+    },
+    {
+      "fact": "惠特尼说她们训练到六点结束、之后没有安排，问康拉德要不要过来。",
+      "anchor": "We have practice until six, but not after that. Do you want to come over?",
+      "start": 5707,
+      "end": 5780
+    },
+    {
+      "fact": "D-Low 和 Travis 出现在 MVP 的约会现场，D-Low 嘴上说不知道康拉德会来这里，嘴角却越咧越高。",
+      "anchor": "“No way. I didn’t know you were coming here.” D-Low’s grin inches higher.",
+      "start": 7462,
+      "end": 7535
+    },
+    {
+      "fact": "惠特尼的母亲去世了；她生前住在 Moonshot，把房子留给了惠特尼。",
+      "anchor": "My mom died. She lived here in Moonshot and left me her house.",
+      "start": 15987,
+      "end": 16049
+    }
+  ]
+}

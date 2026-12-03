@@ -1,0 +1,56 @@
+{
+  "book": "taking-sides-by-rebecca-jenshak",
+  "chapter": "ch15",
+  "source": "text/ch15_chapter_14.txt",
+  "source_len_chars": 8639,
+  "facts": [
+    {
+      "fact": "惠特尼在餐厅门口找到朋友 Sloane，她正站在高中乐队指挥 Doug Moorey 旁边。",
+      "anchor": "She’s standing next to Doug Moorey, the high school band director.",
+      "start": 101,
+      "end": 167
+    },
+    {
+      "fact": "Sloane 解释：Doug 放学后来借用塑封机，两人聊起来，回过神来她已经答应了晚餐。",
+      "anchor": "He stopped by after school to use the laminator and we got to talking, and the next thing I knew I was agreeing to dinner.",
+      "start": 1078,
+      "end": 1200
+    },
+    {
+      "fact": "Sloane 朝他们的桌子看过去时倒吸一口气、眼睛瞪大，像见了鬼。",
+      "anchor": "she sucks in a breath, and her eyes widen like she’s seen a ghost.",
+      "start": 1641,
+      "end": 1707
+    },
+    {
+      "fact": "康拉德的父母在 Washington，结婚三十年；父亲是软件工程师，母亲是活动策划。",
+      "anchor": "“They’re in Washington. Married for thirty years. Dad is a software engineer, and my mom is an event planner.”",
+      "start": 3953,
+      "end": 4063
+    },
+    {
+      "fact": "康拉德说自己有过口吃，还有一堆“一点也不酷”的特质让他不太受欢迎，然后初中来了。",
+      "anchor": "I had a stutter and about a million other really uncool traits that didn’t make me very popular. Then middle school happened.",
+      "start": 4509,
+      "end": 4634
+    },
+    {
+      "fact": "Victor 来电，惠特尼按掉不接，说只是她哥哥，明天再回电。",
+      "anchor": "“No.” I silence it and shake my head. “It’s just . . . my brother. I’ll call him back tomorrow.”",
+      "start": 5822,
+      "end": 5918
+    },
+    {
+      "fact": "康拉德的目光瞟向墙上挂着的 Victor 球衣。",
+      "anchor": "Conrad’s gaze darts to the wall where Victor’s jersey hangs.",
+      "start": 5921,
+      "end": 5981
+    },
+    {
+      "fact": "康拉德并不信服“没什么好谈的”；惠特尼自己也不确定，但她还没准备让这段关系结束。",
+      "anchor": "He doesn’t look convinced. I’m not sure I am either, but I’m not ready for this to end yet.",
+      "start": 6266,
+      "end": 6357
+    }
+  ]
+}
