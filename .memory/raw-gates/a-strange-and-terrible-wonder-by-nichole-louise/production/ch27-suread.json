@@ -1,0 +1,55 @@
+{
+ "book": "a-strange-and-terrible-wonder-by-nichole-louise",
+ "chapter": "ch27",
+ "text": "notes/books/novels/a-strange-and-terrible-wonder-by-nichole-louise/text/ch27_chapter_twenty_six.txt",
+ "facts": [
+  {
+   "fact": "暴雨夜，Manteo 守在 Eleanor 家门边，Jane 照料 Virginia；Ananias 还在议会那边没回来。",
+   "anchor": "like a sentinel",
+   "start": 239,
+   "end": 254
+  },
+  {
+   "fact": "Manteo 把 Talbot 的事告诉 Jane 后，Jane 判断：若他去向 White 报告，别人会认定他因被囚禁、族人被袭而杀死 Talbot 报复。",
+   "anchor": "Revenge for his imprisonment",
+   "start": 6008,
+   "end": 6036
+  },
+  {
+   "fact": "Fernandes 冒雨闯进来，神色惊慌，说这地方有他和 Jane 都不理解的「力量」在运作，劝 Jane 跟他去住处、风暴后他要回 Lyon 号。",
+   "anchor": "powers at work",
+   "start": 9926,
+   "end": 9940
+  },
+  {
+   "fact": "Manteo 承认他拿走了 Talbot 的石头和书，藏在坟地旁；他说若 White 知道他拿了这些东西，很容易推断他杀了 Talbot 和 George Howe。",
+   "anchor": "By the graveyard",
+   "start": 13547,
+   "end": 13563
+  },
+  {
+   "fact": "Manteo 向 Eleanor 解释：Dasamongueponke 那天不只是人对人；有一种黑暗把英国人和 Secotan 人一起吞掉，树皮烧焦的样子和他发现 Talbot 时一样。",
+   "anchor": "Shadows that swallowed men whole",
+   "start": 14819,
+   "end": 14851
+  },
+  {
+   "fact": "Manteo 透露：John Dee 通过上次远征的一艘货船送了一件对付西班牙人的武器；船在他们到达前已卸货离开，White 与 Fernandes 都只知道一部分。",
+   "anchor": "a weapon against the Spanish",
+   "start": 16200,
+   "end": 16228
+  },
+  {
+   "fact": "Eleanor 说必须研究 Talbot 的遗物，这是唯一合乎逻辑的选择；她请 Manteo 在 Ananias 回来前离开。",
+   "anchor": "We must study Talbot’s belongings",
+   "start": 17011,
+   "end": 17044
+  },
+  {
+   "fact": "门口告别时 Manteo 说他不为可能对 Ananias 做的事求原谅、也不后悔，只为让她受惊而道歉；Eleanor 低声说「没有受惊」，并为父亲的不义道歉。",
+   "anchor": "There was no distress",
+   "start": 17744,
+   "end": 17765
+  }
+ ]
+}
