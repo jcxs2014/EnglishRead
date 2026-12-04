@@ -1,0 +1,55 @@
+{
+ "book": "we-the-missing-by-arwyn-sherman",
+ "chapter": "ch02",
+ "text": "notes/books/mystery-thriller/we-the-missing-by-arwyn-sherman/text/ch02_two.txt",
+ "facts": [
+  {
+   "fact": "Dani 在回家的公交车上把手机号给了 Caroline，还开玩笑说两人是「公交搭子」。",
+   "anchor": "Dani gives her his number on the bus ride home",
+   "start": 26,
+   "end": 72
+  },
+  {
+   "fact": "巷子里多了一个陌生男人，长发带银丝，衣服沾满街上的污垢。",
+   "anchor": "His hair is long, silver-lined",
+   "start": 1408,
+   "end": 1438
+  },
+  {
+   "fact": "男人向 Caroline 要「angel tar」，她答没听过。",
+   "anchor": "Heard of angel tar?",
+   "start": 3497,
+   "end": 3516
+  },
+  {
+   "fact": "男人伸手碰到她的手腕，她挣脱后沿金属楼梯逃上楼。",
+   "anchor": "When his fingers graze her wrist",
+   "start": 4243,
+   "end": 4275
+  },
+  {
+   "fact": "她进门时 Maria 坐在沙发上贴塑料假指甲，Andrea 在厨房调饮料。",
+   "anchor": "sticking plastic veneer nails onto her fingertips",
+   "start": 5223,
+   "end": 5272
+  },
+  {
+   "fact": "Andrea 说最后一次见到 Shaina 是在 Spring Street 的毒窟。",
+   "anchor": "in some crack house on Spring Street",
+   "start": 10057,
+   "end": 10093
+  },
+  {
+   "fact": "Maria 下楼把巷子里的男人骂走，不许他靠近女儿。",
+   "anchor": "You stay the fuck away from my daughter",
+   "start": 11270,
+   "end": 11309
+  },
+  {
+   "fact": "想到要向陌生人打听，Caroline 惊恐发作，整晚没能出门。",
+   "anchor": "she can’t breathe",
+   "start": 13283,
+   "end": 13300
+  }
+ ]
+}
