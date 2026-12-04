@@ -1,0 +1,49 @@
+{
+ "book": "we-the-missing-by-arwyn-sherman",
+ "chapter": "ch16",
+ "text": "notes/books/mystery-thriller/we-the-missing-by-arwyn-sherman/text/ch16_sixteen.txt",
+ "facts": [
+  {
+   "fact": "Dani 说服 Caroline 在 commune 住五天：Maria 被 Lysander 送到一个很像 Shaina 住处的地方，Caroline 也需要休息。",
+   "anchor": "Dani convinced Caroline to stay for five days.",
+   "start": 34,
+   "end": 80
+  },
+  {
+   "fact": "Caroline 回公寓，一个陌生男人（长得像 Roger）说 Maria 不在、她也不能住这里；他把她的手从门框上拨开，说这不再是她的地方。",
+   "anchor": "“No, you don’t.” The man plucks her fingers off the threshold of the door",
+   "start": 2261,
+   "end": 2334
+  },
+  {
+   "fact": "两人争吵时，Dani 用通灵能力读了 Maria 的脑子，说出最伤人的一句：她根本不想你。",
+   "anchor": "“She doesn’t think about you at all.”",
+   "start": 6296,
+   "end": 6333
+  },
+  {
+   "fact": "Dani 道歉，改口说 Maria 已经尽力爱她，只是能给的太少，而且那是 Maria 的错、不是她的。",
+   "anchor": "Your mother loves you as much as she can.",
+   "start": 7411,
+   "end": 7452
+  },
+  {
+   "fact": "他贴着 Caroline 的耳朵第一次说「我爱你」，并承诺永远不会抛弃她；她随后也说了爱他。",
+   "anchor": "“I love you though.”",
+   "start": 7686,
+   "end": 7706
+  },
+  {
+   "fact": "在贴满线索的海报板前，Dani 说 angel tar 不可能出现在人类市场，因为天使律法会从身体上阻止恶魔与堕落者违规。",
+   "anchor": "“It’s impossible for angel tar to be in a human market.”",
+   "start": 10427,
+   "end": 10483
+  },
+  {
+   "fact": "Requiem 拿着新笔记本电脑出现，说人类把想法放到网上给所有人看，他整天都在读别人的「想法」。",
+   "anchor": "I’ve been reading other people’s thoughts all day.",
+   "start": 14770,
+   "end": 14820
+  }
+ ]
+}
