@@ -7,7 +7,7 @@ modified: "2026-12-04"
 
 ## 本章导航
 
-**一句话概括**：晚餐桌上，Charlotte 背出一封三年前写给 Mrs. Carstairs 的信，署名 Alain de Lacey——信里揭穿 Sherlock Holmes 并不存在，真正的侦探是 Charlotte Holmes，并威胁要毁掉 Mrs. Watson 的体面。Charlotte 认出信的打字机与 Lord Bancroft 当年所用相同；Stephen 推断信是按 Bancroft 的意思打的。Charlotte 承认没有反制 Mrs. Carstairs 的手段，只备好了南唐斯别墅与蜂箱作退路。
+**一句话概括**：晚餐桌上，Charlotte 背出一封三年前在 Justina 宅中发现、写给 Mrs. Carstairs 的信，署名 Alain de Lacey——信里揭穿 Sherlock Holmes 并不存在，真正的侦探是 Charlotte Holmes，并威胁要毁掉 Mrs. Watson 的体面。Charlotte 认出信的打字机与 Lord Bancroft 当年所用相同；Stephen 推断信是按 Bancroft 的意思打的。Charlotte 承认没有反制 Mrs. Carstairs 的手段，只备好了南唐斯别墅与蜂箱作退路。
 
 **情感弧线位置**：从晚餐的紧绷转入更深的恐惧。Livia 先因 "Moriarty" 这个名字头皮发麻，再因 Charlotte 承认"没有反制手段"而失重；Charlotte 越是平静地谈最坏打算，读者越能感到危险已经逼近。章末两人没有关窗，是全书少见的柔软收束。
 
