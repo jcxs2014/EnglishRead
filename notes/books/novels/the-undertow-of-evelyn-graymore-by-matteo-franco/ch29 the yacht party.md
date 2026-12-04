@@ -65,7 +65,7 @@ modified: "2026-12-04"
 
 **读者视角提示**：这一声会让 Layne 来。她的情绪越强，他越能感应到——这也是他们「相连」的代价。
 
-> **原句 6:** "“You’re breaking, little drowned one…” Layne’s voice cut through the murky darkness like a knife."
+> **原句 6:** "Layne’s voice cut through the murky darkness like a knife. “You’re breaking, little drowned one…”"
 
 **中文理解**：「你要碎了，小溺死者……」Layne 的声音像刀一样切开浑浊的黑暗。
 
