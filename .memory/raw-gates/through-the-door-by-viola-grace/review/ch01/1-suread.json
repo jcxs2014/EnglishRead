@@ -1,0 +1,56 @@
+{
+ "book": "through-the-door-by-viola-grace",
+ "chapter": "ch01",
+ "text": "notes/books/novels/through-the-door-by-viola-grace/text/ch01_chapter_1.txt",
+ "facts": [
+  {
+   "fact": "在 Education Station 走廊上两名男性近距离对峙并互殴；Aya 冲出人群广播「平静」，拳打与斩击减速，两人停手喘息。",
+   "anchor": "She bolted from the group and started broadcasting calm. The punches and slashes slowed",
+   "start": 433,
+   "end": 520
+  },
+  {
+   "fact": "卫兵认定她该去受 psychic training；她先追问家人与村庄能否不被拆散，随后接受紧急语言植入、谈定训练与薪酬，签名按血印，姓名落为 Amaya Merryweather。",
+   "anchor": "She signed, left a blood mark, and a small silver device was used to record her frequency. Amaya Merryweather was going for psychic training.",
+   "start": 1755,
+   "end": 1896
+  },
+  {
+   "fact": "三年后她已成 soother；orc 客户 Varu-Mel 不喜欢她说话，她只轻按太阳穴抽走性挫败，十分钟清完。",
+   "anchor": "She touched his temples lightly and pulled the sexual frustration away. It took ten minutes to clear him",
+   "start": 2471,
+   "end": 2575
+  },
+  {
+   "fact": "她靠门开合向站内 array 发求救，无人理会；配给食物吸收不了，持续掉体重，自估约剩两个月就会器官衰竭。",
+   "anchor": "She guessed she had about two months to go before organ failure killed her.",
+   "start": 3232,
+   "end": 3307
+  },
+  {
+   "fact": "新来的 Zowoth 客户允许她说话，说自己将被派到一名 Terran 女性船长的 Orex 船上当船员；那名船长曾是首领的 consort，因自毁容貌不再受 women's quarters 限制。",
+   "anchor": "I am being assigned to a vessel captained by a Terran.",
+   "start": 4632,
+   "end": 4686
+  },
+  {
+   "fact": "门无 chime 自开，一名男子伸手接她；她跟着走过站区，站上所有人被冻结如雕像。",
+   "anchor": "The people on the station were frozen. Motionless.",
+   "start": 6452,
+   "end": 6502
+  },
+  {
+   "fact": "Devran 自报是 prototypes 之一；Aten 两年前已付清她全部 bond，站方因她太擅长工作而瞒着不放人；她自述三年掉超过 65% 体重。",
+   "anchor": "Aten paid all of your bonds two years ago. You are too good at your job. They wanted to keep you.",
+   "start": 7071,
+   "end": 7168
+  },
+  {
+   "fact": "上船后她一侧肺塌陷，被 Devran 抱去医疗；扫描显示除消化系统外器官都已 spongy，Devran 向 Ra 要来仅对她有效的 repair unit 补丁。",
+   "anchor": "One of your lungs has collapsed.",
+   "start": 10005,
+   "end": 10037
+  }
+ ],
+ "source": "T3 R1 盲读子代理（只读 text/，未开 md）"
+}
