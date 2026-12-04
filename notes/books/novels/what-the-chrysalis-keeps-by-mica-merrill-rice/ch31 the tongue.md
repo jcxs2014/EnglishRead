@@ -6,7 +6,7 @@ modified: "2026-12-04"
 # 31. Chapter 31
 
 ## 本章导航
-- **一句话概括**：Fiona 与 Tatum、Annabelle 在血屋里用牙刷擦了几天，Sasha 与 Aleksei 每晚验收都不满意。Fiona 独自处理两具尸体、申请焚化炉任务，还因提议用塑料包裹而重新赢得 Aleksei 的夸奖。Annabelle 终于爆发，当众骂 Sasha；Sasha 揪着她的头发把她拖进地窖铐上墙，把钳子塞给 Fiona——「夹住她的舌头，等我信号」。这一章结束时，Annabelle 被送去「看医生」。
+- **一句话概括**：Fiona 与 Tatum、Annabelle 在血屋里用牙刷擦了几天，Sasha 与 Aleksei 每晚验收都不满意。Fiona 独自处理两具尸体、接手焚化炉任务，还因提议用塑料包裹而重新赢得 Aleksei 的夸奖。Annabelle 终于爆发，当众骂 Sasha；Sasha 揪着她的头发把她拖进地窖铐上墙，把钳子塞给 Fiona——「夹住她的舌头，等我信号」。这一章结束时，Annabelle 被送去「看医生」。
 - **情感弧线位置**：共谋章：Fiona 为了活命亲手参与对同伴的残害，这是她全书最黑的一次选择。
 - **Tropes 兑现/反转**：清理现场 trope 收尾（尸体、焚化炉）；反转是「机会」——她本可以趁独处逃跑，却选择回来继续演。
 - **人物弧线**：Fiona：从「almost regret」的自我安慰，到拿着钳子站在 Annabelle 面前；她清楚「My life is not worth the price of Annabelle's」，并接受了这个不等式。
@@ -45,7 +45,7 @@ modified: "2026-12-04"
 
 **中文理解**：「去你妈的！」Annabelle 在房间另一头喊。……「我不管了。我宁愿死，也不想再在这个鬼房间里困一夜。我们照你说的做了！这房间干净得很，你知道的！」
 **关键词**：Fuck you / I would rather die / trapped in this Godforsaken room / This room is spotless
-**为什么这样写**：Annabelle 的爆发是全书第一次有人正面顶撞 Sasha，而且理由完全站得住：她们确实做完了。她的「宁愿死」不是姿态，是判决——这句话为后面的酷刑提供了口实，也让她成为三人中第一个被彻底处理的人。
+**为什么这样写**：Annabelle 的爆发是全书少见的正面顶撞 Sasha，而且理由完全站得住：她们确实做完了。她的「宁愿死」不是姿态，是判决——这句话为后面的酷刑提供了口实，也让她成为三人中第一个被彻底处理的人。
 **读者视角提示**：记住「I would rather die」：Sasha 最擅长的事，就是把别人说的话变成现实。
 
 > **原句 6:** "Sasha handcuffs Annabelle to the chains on the wall. Annabelle screams, not for mercy, but to kill. … “You hold them. Grab her tongue and wait for my signal. Tatum, stand over there,” she points to her left side. “I’ll need you to wrap it up once I get it out.”"

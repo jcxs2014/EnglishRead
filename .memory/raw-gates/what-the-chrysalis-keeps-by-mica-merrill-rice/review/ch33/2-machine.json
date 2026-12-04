@@ -1,0 +1,271 @@
+{
+  "chapter": 33,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/what-the-chrysalis-keeps-by-mica-merrill-rice/ch33 the trip that wasnt.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/what-the-chrysalis-keeps-by-mica-merrill-rice/text/ch33_chapter_33.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "“Why didn’t you help her?” I expected Tatum to step in. To be the one to stand up for Annabelle. After all, they were to",
+          "ok": true,
+          "pos": 16
+        },
+        {
+          "text": "“For the same reason you didn’t.”",
+          "ok": true,
+          "pos": 241
+        }
+      ],
+      "words": 36
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "Her words cut hard. I am taken aback. Not in disappointment, but with recognition. She isn’t the weak addict I thought s",
+          "ok": true,
+          "pos": 272
+        }
+      ],
+      "words": 34
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "“I did what I had to do to survive. She’s alive, isn’t she?”",
+          "ok": true,
+          "pos": 510
+        },
+        {
+          "text": "“Alive?” Tatum huffs. “I’d rather be dead than be sentenced to silence.”",
+          "ok": true,
+          "pos": 567
+        }
+      ],
+      "words": 26
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "I walk to the closet and thumb through for the perfect gown. I settle on a strapless blue dress, Aleksei’s favorite colo",
+          "ok": true,
+          "pos": 1074
+        },
+        {
+          "text": "“You look lovely, Fiona.” He kisses the back of my hand, and I know my outfit choice is perfect. “But you didn’t need to",
+          "ok": true,
+          "pos": 1565
+        }
+      ],
+      "words": 49
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "“Sasha is better suited for this trip.” He puts my hand down gently. “You need more time to heal. Perhaps in the future ",
+          "ok": true,
+          "pos": 1840
+        },
+        {
+          "text": "He steps aside as Sasha joins him, hanging on his arm and planting a kiss on his cheek",
+          "ok": true,
+          "pos": 1984
+        }
+      ],
+      "words": 47
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "“Please, Aleksei!” I slam my hands against the wooden door. “You promised!”",
+          "ok": true,
+          "pos": 2590
+        },
+        {
+          "text": "Of course he lied",
+          "ok": true,
+          "pos": 2679
+        },
+        {
+          "text": "For the second time, I close my eyes and trust in someone who cannot not be trusted",
+          "ok": true,
+          "pos": 2796
+        }
+      ],
+      "words": 35
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 38,
+        "关键词": 0,
+        "为什么这样写": 53,
+        "读者视角提示": 21
+      },
+      "cjk_ratio": {
+        "中文理解": 0.59,
+        "关键词": 0.0,
+        "为什么这样写": 0.75,
+        "读者视角提示": 0.36
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 48,
+        "关键词": 0,
+        "为什么这样写": 57,
+        "读者视角提示": 25
+      },
+      "cjk_ratio": {
+        "中文理解": 0.74,
+        "关键词": 0.0,
+        "为什么这样写": 0.7,
+        "读者视角提示": 0.52
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 35,
+        "关键词": 0,
+        "为什么这样写": 59,
+        "读者视角提示": 20
+      },
+      "cjk_ratio": {
+        "中文理解": 0.64,
+        "关键词": 0.0,
+        "为什么这样写": 0.55,
+        "读者视角提示": 0.45
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 61,
+        "关键词": 0,
+        "为什么这样写": 77,
+        "读者视角提示": 20
+      },
+      "cjk_ratio": {
+        "中文理解": 0.69,
+        "关键词": 0.0,
+        "为什么这样写": 0.74,
+        "读者视角提示": 0.87
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 56,
+        "关键词": 0,
+        "为什么这样写": 47,
+        "读者视角提示": 14
+      },
+      "cjk_ratio": {
+        "中文理解": 0.7,
+        "关键词": 0.0,
+        "为什么这样写": 0.47,
+        "读者视角提示": 0.33
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 45,
+        "关键词": 0,
+        "为什么这样写": 76,
+        "读者视角提示": 23
+      },
+      "cjk_ratio": {
+        "中文理解": 0.68,
+        "关键词": 0.0,
+        "为什么这样写": 0.56,
+        "读者视角提示": 0.56
+      }
+    }
+  ],
+  "form": {
+    "h1": "33. Chapter 33",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 6,
+    "block_median": 6,
+    "block_range": [
+      4,
+      9
+    ],
+    "profile": "novels",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 6,
+    "quote_long": 0,
+    "segments": 12,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 578,
+    "block_target": [
+      2,
+      2
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 48 章中位 7、最高 9（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}
