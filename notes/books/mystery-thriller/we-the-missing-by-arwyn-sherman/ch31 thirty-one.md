@@ -57,7 +57,7 @@ modified: "2026-12-04"
 
 > **原句 8:** "“I’m memorizing you.” She pulls her thumb down the side of his face. “So I can always find you, even in the dark.”"
 **中文理解**：她说自己在记住他。她用拇指沿着他的脸侧往下描：这样就算在黑暗里，她也总能找到他。
-**关键词**：memorizing you, pulls her thumb, side of her face, always find you, even in the dark
+**关键词**：memorizing you, pulls her thumb, side of his face, always find you, even in the dark
 **为什么这样写**：这句话把爱写成一种导航：她记他的脸，是为了在黑暗里找到他。作者用「even in the dark」同时指向字面和隐喻——她已经在黑暗里，而他是她唯一能认出的轮廓；这也让「find you」与她寻找失踪者的主线重叠。
 **读者视角提示**：记住「memorizing you」这个动作；它既是亲密，也是她为最坏情况做的准备。
 

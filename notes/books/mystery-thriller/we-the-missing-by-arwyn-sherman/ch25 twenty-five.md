@@ -15,7 +15,7 @@ modified: "2026-12-04"
 ## 精读
 > **原句 1:** "She’s been stuck for months since landing at Damien’s and it’s like she’s treading quicksand. There hasn’t been any new information and she’s done nothing but be anxious and hope that she hears news about Maria and then drink because she’s anxious."
 **中文理解**：住进 Damien 家几个月，她一直卡着，像在流沙里原地踩水。没有任何新消息，她除了焦虑、盼着听到 Maria 的消息、再因为焦虑而喝酒，什么也没做。
-**关键词**：stuck for months, treading quicksand, no new information, anxious, hope, drink
+**关键词**：stuck for months, treading quicksand, any new information, anxious, hope, drink
 **为什么这样写**：作者用「treading quicksand」写停滞：越挣扎越下沉。接着三个动作排成循环——焦虑、盼望、喝酒——没有出口，也没有进展。这一句把「调查线暂停」写成了生活状态，而不是情节漏洞。
 **读者视角提示**：她的停滞不是懒，是无力；这段状态会解释她后面为什么愿意冒险直接问 Damien。
 
