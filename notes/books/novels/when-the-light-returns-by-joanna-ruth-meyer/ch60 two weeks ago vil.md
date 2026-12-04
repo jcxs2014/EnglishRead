@@ -6,7 +6,7 @@ modified: "2026-12-04"
 # 60. Two Weeks Ago: Vil
 
 ## 本章导航
-- **一句话概括**：两周前，Vil 站在舰队上看着第一波 Skaandan Fire 击中 Iljaria 的魔法屏障；几秒的恐惧之后，屏障碎成雨，他举拳欢呼；Aelia 说「强大的 Iljaria 就这样倒下了」，他听见她没说出口的那句「我父亲就这样倒下了」；舰队驶过缺口，他握着她的手，对着太阳微笑。
+- **一句话概括**：两周前，Vil 站在舰队上看着第一波 Skaandan Fire 击中 Iljaria 的魔法屏障；几秒的恐惧之后，屏障碎成雨，他举拳欢呼；Aelia 说「强大的 Iljaria 就这样倒下了」，他听见她没说出口的那句「她父亲就这样倒下了」；舰队驶过缺口，他握着她的手，对着太阳微笑。
 - **情感弧线位置**：Vil 线第四格，也是他的「高光格」：恐惧（武器会不会失灵）→ 狂喜（屏障碎了）→ 共谋（她没说出口的话）→ 得意（神站在我们这边）。全章他站在人生最高点，而读者知道这是悬崖边。
 - **Tropes 兑现/反转**：兑现「秘密武器奏效」「入侵成功」；反转在「他以为这是胜利，其实是给别人开路」。
 - **人物弧线**：Vil：从忐忑的赌徒，到欢呼的胜利者；Aelia：从公主，到说出「我父亲倒下了」的共谋者；Junius（在场）：戴金盔的皇帝，一句话不说。
@@ -29,7 +29,7 @@ modified: "2026-12-04"
 
 > **原句 3:** "“Thus mighty Iljaria falls,” she says quietly. I hear what she doesn’t say: Thus my father falls. The ship cuts through the water, the rest of the fleet coming behind like the long tail of a kite."
 
-**中文理解**：「强大的 Iljaria 就这样倒下了，」她轻声说。他听见了她没说出口的那句：我父亲就这样倒下了。船破水前行，其余舰队跟在后面，像风筝的长尾。
+**中文理解**：「强大的 Iljaria 就这样倒下了，」她轻声说。他听见了她没说出口的那句：她父亲就这样倒下了。船破水前行，其余舰队跟在后面，像风筝的长尾。
 **关键词**：Thus mighty Iljaria falls / what she doesn't say / Thus my father falls / the long tail of a kite
 **为什么这样写**：这一块用一句「没说出口」写共谋：她说的是国家，想的是父亲。作者让「风筝的长尾」这个比喻出现，因为这支舰队在她眼里不是军队，是一件快要脱手的东西。而「驶过缺口」这个动作，是入侵完成的标志。
 **读者视角提示**：记住「她没说出口的」：这一章之后，他们要开始对付她父亲。
