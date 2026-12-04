@@ -17,14 +17,14 @@ modified: "2026-12-04"
 
 **中文理解**：Aleksei 停下脚步，背对着她；他的拳头一开一合。「去医务室，把伤养好，然后我们谈一谈。」……谈。她喉咙里堵起一块。「我……对不起，Aleksei。」
 **关键词**：his back to me / His fists open and close / then we will talk / I’m sorry
-**为什么这样写**：三个身体信号写尽他的情绪：背对她（不愿看）、拳头开合（在压火）、「we will talk」（把惩罚延后）。她的道歉来得极快，说明她已经学会了这套关系里的第一反应——先认错，再谈条件。
+**为什么这样写**：几个信号写尽他的情绪：背对她（不愿看）、拳头开合（在压火）、「we will talk」（把惩罚延后）。她的道歉来得极快，说明她已经学会了这套关系里的第一反应——先认错，再谈条件。
 **读者视角提示**：记住「we will talk」：这句话后面确实兑现了，而且不是她期待的形式。
 
 > **原句 2:** "“In this business, I meet many women. Most of them are boring. Too young. Too lazy. Too… plain.” He brings my hand to his lips. “But once in a great while, I meet a woman who challenges me. Right now, that is you.” He drops my hand. “And I do not like challenges.”"
 
 **中文理解**：他说，在这一行他见过很多女人，大多无聊、太年轻、太懒、太……普通；他把她的手举到唇边——但极偶尔，他会遇到一个能挑战他的女人，现在就是她。他放下她的手：而他不喜欢挑战。
 **关键词**：Most of them are boring / Too… plain / a woman who challenges me / I do not like challenges
-**为什么这样写**：这段是全书对 Aleksei 最完整的自白：他用「无聊、年轻、懒、普通」四个词给女人分级，再把「挑战」当成一种稀有的商品。吻手与甩手之间只隔一句，温柔与威胁共用同一个动作——他要的不是她，是「驯服她」这件事。
+**为什么这样写**：这段是对 Aleksei 一次完整的自白：他用「无聊、年轻、懒、普通」四个词给女人分级，再把「挑战」当成一种稀有的商品。吻手与甩手之间只隔一句，温柔与威胁共用同一个动作——他要的不是她，是「驯服她」这件事。
 **读者视角提示**：记住「I do not like challenges」：这句话既是警告，也是他对她产生兴趣的原因。
 
 > **原句 3:** "“The infection on your back is significant, but it will heal. You will have scars, though that is the least of your worries.” … “I would be more concerned with why they decided to keep you alive.”"

@@ -31,7 +31,7 @@ modified: "2026-12-04"
 
 **中文理解**：Sasha 说：你以为他把你带进来时做了什么？你以为他把我留在地下室了？……这里处理尸体、在事情上头条之前把故事抹干净的人是我；他不敢伤我。……「我撒谎了吗？」她掀起衣服露出后背，「看见新伤了吗？」
 **关键词**：disposes of the bodies / cleans up the stories / He wouldn’t dare hurt me / See any new marks
-**为什么这样写**：Sasha 的权力来源在这段被说清：她不是打手，是清道夫——处理尸体、抹平叙事。这也解释了她为什么能活得比谁都久。「See any new marks?」是最有效的一次反证：Aleksei 在 Fiona 面前抽的那两鞭，可能只是演给她看的。
+**为什么这样写**：Sasha 的权力来源在这段被说清：她不是打手，是清道夫——处理尸体、抹平叙事。这也解释了她为什么能活得比大多数人都久。「See any new marks?」是最有效的一次反证：Aleksei 在 Fiona 面前抽的那两鞭，可能只是演给她看的。
 **读者视角提示**：记住「cleans up the stories」：Sasha 的真正本事是控制故事，这和本书「谁有资格讲述」的主题直接相接。
 
 > **原句 4:** "The floor is covered in rust-colored blood. Handprints streak across the tile. The smell of decay blankets the putrid air. … “The three of you will clean up every inch, every stitch of fabric, and every tile in this room. … Make sure you leave the sheets for last,” Sasha adds with a nasty wink."
@@ -45,7 +45,7 @@ modified: "2026-12-04"
 
 **中文理解**：Tatum 抓住她的肩膀：这个世界本来就不是为容忍我们这样的女人造的，Fiona，你还不明白吗？我们他妈全是杀人犯！所有人！我们没钱、没人情可欠、没门路。……你只要照规矩做就行了！
 **关键词**：wasn’t built to tolerate women like us / We are fucking murderers / No money. No favors. No connections / follow the fucking rules
-**为什么这样写**：Tatum 的这段是全书对「出路」最现实的一次盘算：没有钱、没有人情、没有关系，留在 Swallowtail 至少能活。她不是被打服了，是算清了——这比任何恐惧都难反驳。
+**为什么这样写**：Tatum 的这段是对「出路」很现实的一次盘算：没有钱、没有人情、没有关系，留在 Swallowtail 至少能活。她不是被打服了，是算清了——这比任何恐惧都难反驳。
 **读者视角提示**：记住「No money. No favors. No connections」：这三样正是 Fiona 后面要一样样去拿的东西。
 
 > **原句 6:** "“Trust me on this,” I assure her “I have him in my back pocket. He’s going to collect on a debt in a few days and I'm going with him. I’ll convince him to let you both come, too.” … “Sasha is the one who has the control inside these gates. If we do what she says, then we get to stay.”"

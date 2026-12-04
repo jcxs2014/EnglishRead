@@ -52,7 +52,7 @@ modified: "2026-12-04"
 
 **中文理解**：Hunter 说：这是折射仪，用来测 Brix 糖度；举到阳光下，像看万花筒一样往里看。……但这是很久以来她第一次学新东西——一种不涉及杀人或伤人的东西。那感觉好极了。
 **关键词**：a refractor tool / the Brix number / like it’s a kaleidoscope / doesn’t involve killing or hurting someone / It feels amazing
-**为什么这样写**：Brix 这段是全章唯一明亮的部分：技术、阳光、耐心讲解。「doesn't involve killing or hurting someone」把她的职业创伤轻轻带出——她的全部技能都和暴力有关，所以「学一门干净的技艺」对她是一种奢侈。「It feels amazing」这句简单到近乎天真，正好说明她平时过的是什么日子。
+**为什么这样写**：Brix 这段是全章少有的明亮部分：技术、阳光、耐心讲解。「doesn't involve killing or hurting someone」把她的职业创伤轻轻带出——她的全部技能都和暴力有关，所以「学一门干净的技艺」对她是一种奢侈。「It feels amazing」这句简单到近乎天真，正好说明她平时过的是什么日子。
 **读者视角提示**：记住这种「干净的学习」：它是她后面判断「值得留下」的唯一正面理由。
 
 > **原句 7:** "“Don’t get too close to Hunter, do you hear me?” … “He’s the help, an outsider. Nothing we say or do here at Swallowtail belongs to outside ears.” … “Be careful who you trust, Red, I would hate to be right. He will devour you, chew you up, and spit you out.”"

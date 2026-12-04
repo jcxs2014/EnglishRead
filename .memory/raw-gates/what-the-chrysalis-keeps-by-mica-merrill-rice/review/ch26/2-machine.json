@@ -1,0 +1,328 @@
+{
+  "chapter": 26,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/what-the-chrysalis-keeps-by-mica-merrill-rice/ch26 brix and the warning.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/what-the-chrysalis-keeps-by-mica-merrill-rice/text/ch26_chapter_26.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "Each shelf is clearly labeled with names. My name tag has been stuck over the top of a few old ones, the edges peeking o",
+          "ok": true,
+          "pos": 1286
+        },
+        {
+          "text": "I hear Sevrin stir in her bed and quickly smooth out the corner of tape wondering how many others have been in this room",
+          "ok": true,
+          "pos": 1463
+        }
+      ],
+      "words": 52
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "“If you want any chance of fitting in here, you’re gonna have to loosen up a little bit and join the fun.”",
+          "ok": true,
+          "pos": 2363
+        },
+        {
+          "text": "“I don’t need to be loose to have fun.”",
+          "ok": true,
+          "pos": 2467
+        },
+        {
+          "text": "No amount of peer pressure from a group of careless ladies is going to change that. I owe that much to Taryn",
+          "ok": true,
+          "pos": 2660
+        }
+      ],
+      "words": 55
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "“There is also the potential that one of you could be awarded a room at the estate house with me. As you know, this is m",
+          "ok": true,
+          "pos": 5700
+        },
+        {
+          "text": "If the prize for obedience is a room next to Sasha, I’ll pass. I’d rather die an outsider than live in that house",
+          "ok": true,
+          "pos": 5873
+        }
+      ],
+      "words": 60
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "“Not one of you better try for that position in the main house,” Sevrin says, cutting through the silence. “That spot is",
+          "ok": true,
+          "pos": 6373
+        },
+        {
+          "text": "“Oh, don’t get your thong in a bunch. We all know your head is so far up Sasha’s ass that you can’t see straight anymore",
+          "ok": true,
+          "pos": 6706
+        }
+      ],
+      "words": 49
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "“Clients equal money.”",
+          "ok": true,
+          "pos": 8491
+        },
+        {
+          "text": "“Just because it looks like money, doesn’t mean it is money.”",
+          "ok": true,
+          "pos": 8547
+        },
+        {
+          "text": "“You’re saying she’s broke?”",
+          "ok": true,
+          "pos": 8606
+        },
+        {
+          "text": "“It means you do as you’re told when the clients arrive. What they want, we will give them.”",
+          "ok": true,
+          "pos": 9241
+        },
+        {
+          "text": "“Like a fucking brothel? I didn’t sign up for this shit.”",
+          "ok": true,
+          "pos": 9369
+        }
+      ],
+      "words": 51
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "“This is a refractor tool that determines the Brix number. Hold it up to the sun and look inside like it’s a kaleidoscop",
+          "ok": true,
+          "pos": 11012
+        },
+        {
+          "text": "But for the first time in a while, I am learning something new—something that doesn’t involve killing or hurting someone",
+          "ok": true,
+          "pos": 12753
+        }
+      ],
+      "words": 47
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "“Don’t get too close to Hunter, do you hear me?”",
+          "ok": true,
+          "pos": 13448
+        },
+        {
+          "text": "“He’s the help, an outsider. Nothing we say or do here at Swallowtail belongs to outside ears.”",
+          "ok": true,
+          "pos": 13620
+        },
+        {
+          "text": "“Be careful who you trust, Red, I would hate to be right. He will devour you, chew you up, and spit you out.”",
+          "ok": true,
+          "pos": 14277
+        }
+      ],
+      "words": 52
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 67,
+        "关键词": 0,
+        "为什么这样写": 73,
+        "读者视角提示": 18
+      },
+      "cjk_ratio": {
+        "中文理解": 0.81,
+        "关键词": 0.0,
+        "为什么这样写": 0.63,
+        "读者视角提示": 0.75
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 61,
+        "关键词": 0,
+        "为什么这样写": 61,
+        "读者视角提示": 13
+      },
+      "cjk_ratio": {
+        "中文理解": 0.72,
+        "关键词": 0.0,
+        "为什么这样写": 0.63,
+        "读者视角提示": 0.35
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 76,
+        "关键词": 0,
+        "为什么这样写": 52,
+        "读者视角提示": 24
+      },
+      "cjk_ratio": {
+        "中文理解": 0.78,
+        "关键词": 0.0,
+        "为什么这样写": 0.54,
+        "读者视角提示": 0.49
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 53,
+        "关键词": 0,
+        "为什么这样写": 62,
+        "读者视角提示": 21
+      },
+      "cjk_ratio": {
+        "中文理解": 0.65,
+        "关键词": 0.0,
+        "为什么这样写": 0.7,
+        "读者视角提示": 0.62
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 61,
+        "关键词": 0,
+        "为什么这样写": 59,
+        "读者视角提示": 17
+      },
+      "cjk_ratio": {
+        "中文理解": 0.69,
+        "关键词": 0.0,
+        "为什么这样写": 0.54,
+        "读者视角提示": 0.42
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 60,
+        "关键词": 0,
+        "为什么这样写": 83,
+        "读者视角提示": 27
+      },
+      "cjk_ratio": {
+        "中文理解": 0.74,
+        "关键词": 0.0,
+        "为什么这样写": 0.54,
+        "读者视角提示": 0.82
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 61,
+        "关键词": 0,
+        "为什么这样写": 67,
+        "读者视角提示": 28
+      },
+      "cjk_ratio": {
+        "中文理解": 0.59,
+        "关键词": 0.0,
+        "为什么这样写": 0.48,
+        "读者视角提示": 0.46
+      }
+    }
+  ],
+  "form": {
+    "h1": "26. Chapter 26",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 7,
+    "block_median": 6,
+    "block_range": [
+      4,
+      9
+    ],
+    "profile": "novels",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 7,
+    "quote_long": 0,
+    "segments": 19,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 2752,
+    "block_target": [
+      5,
+      9
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 48 章中位 6、最高 9（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}
