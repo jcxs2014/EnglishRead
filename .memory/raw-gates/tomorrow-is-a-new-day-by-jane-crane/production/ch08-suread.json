@@ -1,0 +1,55 @@
+{
+ "book": "tomorrow-is-a-new-day-by-jane-crane",
+ "chapter": "ch08",
+ "text": "notes/books/novels/tomorrow-is-a-new-day-by-jane-crane/text/ch08_chapter_8.txt",
+ "facts": [
+  {
+   "fact": "Grace 望着阿尔伯特纪念堂，说她正在想维多利亚有多爱阿尔伯特，被那样爱着是什么感觉。",
+   "anchor": "I was thinking about how it must feel to be loved like that",
+   "start": 844,
+   "end": 903
+  },
+  {
+   "fact": "Hope 问起孩子的事，Grace 喉头一堵，眼泪落在两人之间的木桌上。",
+   "anchor": "Hope saw the tear just as it splashed onto the damp wooden table",
+   "start": 2008,
+   "end": 2072
+  },
+  {
+   "fact": "Grace 承认 David 不想要孩子，这是她落泪的直接原因。",
+   "anchor": "David doesn’t want children.",
+   "start": 3275,
+   "end": 3303
+  },
+  {
+   "fact": "Grace 说即使想象有孩子的未来，画面里也看不见 David。",
+   "anchor": "I can’t see David in it",
+   "start": 4714,
+   "end": 4737
+  },
+  {
+   "fact": "Hope 把 Grace 的动摇归因于 Faith 每次冒险回来都带回一堆故事，让姐姐开始怀疑自己的人生。",
+   "anchor": "She comes home full of stories, and you start to question your life",
+   "start": 5302,
+   "end": 5369
+  },
+  {
+   "fact": "Grace 想象与 David 的未来：变成一个只看房产节目、把食品柜罐头按字母排列的无聊老人，panic 到胸口发疼。",
+   "anchor": "content to watch property shows and alphabetise the tins in the pantry",
+   "start": 7007,
+   "end": 7077
+  },
+  {
+   "fact": "Hope 担心 Faith 会「扑上来把 Rob 抢回去」，想让 Grace 帮她拿主意要不要去跟 Faith 说清楚。",
+   "anchor": "I don’t want her to think she can just swoop in and take him back",
+   "start": 7777,
+   "end": 7842
+  },
+  {
+   "fact": "Grace 形容 Oliver 更像慈爱的叔叔而不是老板，见他之前意外地紧张。",
+   "anchor": "like a benevolent uncle",
+   "start": 11713,
+   "end": 11736
+  }
+ ]
+}
