@@ -1,0 +1,55 @@
+{
+ "book": "tomorrow-is-a-new-day-by-jane-crane",
+ "chapter": "ch10",
+ "text": "notes/books/novels/tomorrow-is-a-new-day-by-jane-crane/text/ch10_chapter_10.txt",
+ "facts": [
+  {
+   "fact": "Oliver 到 Grace 办公室，宣布要把公司的日常管理交给一位最看重的员工。",
+   "anchor": "the day-to-day running of everything is a job I’m going to be handing over to one of my most valued employees.",
+   "start": 3136,
+   "end": 3246
+  },
+  {
+   "fact": "Oliver 当众宣布 Grace 是新任 Head of Floral Design，全场起立鼓掌，只有 Gregg 坐着不动。",
+   "anchor": "All except Gregg.",
+   "start": 5979,
+   "end": 5996
+  },
+  {
+   "fact": "Oliver 说 Grace 是他最接近女儿的人，不会把生意交给别人。",
+   "anchor": "You’re the closest thing I’ve got to a daughter, Grace.",
+   "start": 6595,
+   "end": 6650
+  },
+  {
+   "fact": "Oliver 透露他和 Thomas 多年来看伴侣心理咨询师，每隔几个月去做一次「关系体检」。",
+   "anchor": "Every few months we go in for a relationship check-up.",
+   "start": 10824,
+   "end": 10878
+  },
+  {
+   "fact": "Grace 对 Oliver 承认：她和 David 之间有什么不对，说不清哪里、也不知道什么时候开始。",
+   "anchor": "Something isn’t right between us.",
+   "start": 13267,
+   "end": 13300
+  },
+  {
+   "fact": "Grace 说她真正的问题不是怕 David 出轨，而是发现自己居然不在乎，只觉得被当傻子会有点恼火。",
+   "anchor": "It’s the fact that I don’t seem to care.",
+   "start": 14325,
+   "end": 14365
+  },
+  {
+   "fact": "Grace 爆发：Windsor 的房子、灰色橱柜、大理石台面像停尸房，她想要 clutter，想把茶壶放回厨房。",
+   "anchor": "The place looks like a mortuary.",
+   "start": 15281,
+   "end": 15313
+  },
+  {
+   "fact": "Grace 决定先不跟 David 谈，今晚先去修补两个妹妹的关系。",
+   "anchor": "Tonight, I am endeavouring to try and rebuild my sisters’ fractured relationship.",
+   "start": 16356,
+   "end": 16437
+  }
+ ]
+}
