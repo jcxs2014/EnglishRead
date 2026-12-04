@@ -14,7 +14,6 @@ modified: "2026-12-04"
 - **叙事手法**：第三人称限知在 Aya 与 Devran 之间切换；「门」是枢纽（她隔门发信号，他推门进来）；医疗段用短句与数字推进，情绪全靠动作侧写。
 
 ## 精读
-
 > **原句 1:** "Aya was walking the hall of the Education Station when her life went to hell. She could feel a building pressure in her mind, and she needed to relieve it. Looking left and right, she saw two males, one bristling with spikes, and they were glaring at each other at close range."
 
 **中文理解**：开篇一句把「走廊」和「人生完蛋」并置：Aya 在教育站走廊上感到脑中压力越积越高，左右一看，两个雄性正近距离对峙，其中一个浑身是刺。她还没出手，读者先被告知她体内有一件必须释放的东西。
@@ -57,26 +56,26 @@ modified: "2026-12-04"
 **为什么这样写**："Sleeping her way through the stars" 把星际航行写成反讽：她确实身在太空，却只见过墙。合同（contract）第二次出现，每一次都用来量她失去了什么。求救被写成日常动作（sent the messages），没有戏剧化，反而显出这件事她已经重复了很久。
 **读者视角提示**：读者知道信号总有一天会被收到，但叙述不给时间表；"no one would listen" 把希望压到最低，下一段 Devran 推门进来才有分量。
 
-> **原句 7:** "I have lost over sixty-five percent of my body weight over the last three years, and no amount of rations has been able to put the weight back.”"
+> **原句 7:** "The people on the station were frozen. Motionless. She held tight to him, knowing without speaking that if she let go, she would join the statues."
+
+**中文理解**：站上所有人被冻结，一动不动；她紧抓着他，不用说话也知道，一旦松手自己就会变成那些雕像之一。
+**关键词**：frozen / Motionless / join the statues
+**为什么这样写**：越狱被写成一次「静止」：没有警报、没有追兵，只有整座站被按下暂停。"join the statues" 把恐惧具体化——自由与变成摆设只隔着一次松手。
+**读者视角提示**：读者会意识到他的力量级别远超「接应者」；这也是全书第一次让她把命交给一个陌生人。
+
+> **原句 8:** "I have lost over sixty-five percent of my body weight over the last three years, and no amount of rations has been able to put the weight back.”"
 
 **中文理解**：面对追问，她给出精确数字：三年掉了超过 65% 的体重，无论吃多少配给都补不回来。她不是在诉苦，是在报一份自己算过的病情。
 **关键词**：sixty-five percent / body weight / rations
 **为什么这样写**：数字由当事人平静说出，比任何形容都重；"no amount of rations" 把问题从「吃得少」改写成「吸收不了」，一句话解释了她为什么在有人供饭的地方走向死亡。
 **读者视角提示**：她说得像在念别人的化验单——读者刚见她获救，就听见她在报一份病情——获救的欣慰立刻被打折。
 
-> **原句 8:** "He was the prototype Hmrain. The designers had to make others to keep the rules of their universe.”"
+> **原句 9:** "He was the prototype Hmrain. The designers had to make others to keep the rules of their universe.”"
 
 **中文理解**：Devran 说明 Ra 才是 Hmrain 的原型，设计者必须再造出其他人，才能维持他们那套宇宙的规则。他把自己说成一件产品的型号。
 **关键词**：prototype Hmrain / designers / rules of their universe
 **为什么这样写**：身份揭露不靠气势，靠一句技术性更正；"the rules of their universe" 把神祇般的角色降格为被设计出来的零件，也让「造物」与「规则」成为全书的世界观关键词。他叙述自己的语气越平，内容的荒诞越明显。
 **读者视角提示**：读者刚接受他「神」的一面，这里又被提醒他是被造出来的——力量有边界，边界由设计者划定。等他后来自称时间之主时，这一句会回来加重含义。
-
-> **原句 9:** "The people on the station were frozen. Motionless. She held tight to him, knowing without speaking that if she let go, she would join the statues."
-
-**中文理解**：站上所有人被冻结，一动不动；她紧抓着他，不用说话也知道，一旦松手自己就会变成那些雕像之一。
-**关键词**：frozen / Motionless / join the statues
-**为什么这样写**：越狱被写成一次「静止」：没有警报、没有追兵，只有整座站被按下暂停。"join the statues" 把恐惧具体化——自由与变成摆设只隔着一次松手。
-**读者视角提示**：读者会意识到他的力量级别远超「接应者」；这也是全书第一次让她把命交给一个陌生人。
 
 > **原句 10:** "Her eyes were smiling. He could barely hear the words she whispered inside the mask, but he understood. “I got out.”"
 
