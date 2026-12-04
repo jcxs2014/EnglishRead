@@ -1,0 +1,61 @@
+{
+ "book": "what-the-chrysalis-keeps-by-mica-merrill-rice",
+ "chapter": "ch17",
+ "text": "notes/books/novels/what-the-chrysalis-keeps-by-mica-merrill-rice/text/ch17_chapter_17.txt",
+ "facts": [
+  {
+   "fact": "Fiona 醒来发现自己被金属手铐锁在床垫后的锚点上，赤裸但被清洗过",
+   "anchor": "I’m now in metal handcuffs.",
+   "start": 281,
+   "end": 308
+  },
+  {
+   "fact": "她的双臂被拉高，像动物一样锁在床垫后的锚点上",
+   "anchor": "chained to the anchor behind the mattress",
+   "start": 336,
+   "end": 377
+  },
+  {
+   "fact": "Tatum 被锁在墙边，用空洞的眼睛看着她",
+   "anchor": "Tatum is staring at me with empty eyes.",
+   "start": 860,
+   "end": 899
+  },
+  {
+   "fact": "侵犯发生时她把意识抽离，回到旧卧室",
+   "anchor": "My mind floats away.",
+   "start": 1991,
+   "end": 2011
+  },
+  {
+   "fact": "她回想七岁那年 Isaac 第一次来找她，要她保守「小秘密」、做他的「朋友」",
+   "anchor": "The first night Isaac came to me",
+   "start": 2056,
+   "end": 2088
+  },
+  {
+   "fact": "她用身体换来礼物、关注与离开恐慌室的自由",
+   "anchor": "That was the price I paid for my freedom.",
+   "start": 2818,
+   "end": 2859
+  },
+  {
+   "fact": "Aleksei 要她叫他的名字，她平板地叫了一声，不再多给",
+   "anchor": "Say my name. Say Aleksei.",
+   "start": 3263,
+   "end": 3288
+  },
+  {
+   "fact": "她假装求饶，要求把 Tatum 和 Annabelle 一起带出去",
+   "anchor": "Please let me bring my sisters with me.",
+   "start": 4162,
+   "end": 4201
+  },
+  {
+   "fact": "她只有一个清晰的念头：自己绝不会活着离开这里",
+   "anchor": "I’m never leaving here alive.",
+   "start": 4991,
+   "end": 5020
+  }
+ ]
+}
