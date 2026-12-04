@@ -17,7 +17,7 @@ modified: "2026-12-04"
 
 **中文理解**：她发短信问 Brody 今晚能不能来接；Brody 问几点；她答八点、会准备好；她追问「她是谁」，Brody 回：新来的女孩，几天前自己送上门来；拳场里新面孔能赚大钱，让她准备好。
 **关键词**：can u pick me up tonight / Who is she / new girl / Big money for a new girl
-**为什么这样写**：整段用短信体，标点全无、句子极短，信息一条条砸下来，像排班表。最后一句「Just fell in my lap」把人写成天上掉下来的货——Brody 的语气里没有「她」，只有价码。「Who is she」是 Imogen 唯一一次追问，得到的回答却是「能赚多少钱」。
+**为什么这样写**：整段用短信体，标点极少、句子极短，信息一条条砸下来，像排班表。最后一句「Just fell in my lap」把人写成天上掉下来的货——Brody 的语气里没有「她」，只有价码。「Who is she」是 Imogen 唯一一次追问，得到的回答却是「能赚多少钱」。
 **读者视角提示**：记住这个「新女孩」——本章她还没露面，但她是下一场风暴的名字。
 
 > **原句 2:** "Aside from Brody paying me five hundred dollars for my first few fights, I only ever earn a hundred in the ring, and that’s only if I win. Brody makes five thousand, win or lose."
