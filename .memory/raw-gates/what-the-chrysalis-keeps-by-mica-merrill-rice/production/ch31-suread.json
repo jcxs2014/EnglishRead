@@ -1,0 +1,55 @@
+{
+ "book": "what-the-chrysalis-keeps-by-mica-merrill-rice",
+ "chapter": "ch31",
+ "text": "notes/books/novels/what-the-chrysalis-keeps-by-mica-merrill-rice/text/ch31_chapter_31.txt",
+ "facts": [
+  {
+   "fact": "她们用牙刷清理了几天，牙刷对付不了这么多血",
+   "anchor": "Toothbrushes are no match for this amount of blood",
+   "start": 218,
+   "end": 268
+  },
+  {
+   "fact": "Fiona 独自处理 Mr. Gray 与 Kitty 的尸体",
+   "anchor": "I have the unfortunate task of disposing of the bodies.",
+   "start": 318,
+   "end": 373
+  },
+  {
+   "fact": "她建议用塑料和胶带把尸体包紧防腐",
+   "anchor": "wrapping them tightly with plastic and tape",
+   "start": 1125,
+   "end": 1168
+  },
+  {
+   "fact": "Aleksei 夸她「我的 Fiona」，她确认自己仍把他攥在手里",
+   "anchor": "my Fiona",
+   "start": 1231,
+   "end": 1239
+  },
+  {
+   "fact": "地窖外有焚化炉，这次由她独自操作",
+   "anchor": "an incinerator",
+   "start": 1491,
+   "end": 1505
+  },
+  {
+   "fact": "Annabelle 当众骂 Sasha",
+   "anchor": "Fuck you!",
+   "start": 3108,
+   "end": 3117
+  },
+  {
+   "fact": "Sasha 命令 Fiona 拿钳子夹住 Annabelle 的舌头",
+   "anchor": "You hold them. Grab her tongue",
+   "start": 5618,
+   "end": 5648
+  },
+  {
+   "fact": "Sasha 拿出刀，让 Fiona 通知医生有病人要来",
+   "anchor": "let Dr. Finter know a patient is coming",
+   "start": 6367,
+   "end": 6406
+  }
+ ]
+}
