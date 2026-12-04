@@ -4,58 +4,52 @@
  "text": "notes/books/novels/what-the-chrysalis-keeps-by-mica-merrill-rice/text/ch11_chapter_11.txt",
  "facts": [
   {
-   "fact": "她在空心树洞里过夜，天亮后从树洞出来，肋骨一动就痛",
-   "anchor": "a hollowed tree trunk",
-   "start": 247,
+   "fact": "她在掏空的树洞里过了一夜，天亮才爬出来，肋骨一动就疼",
+   "anchor": "I emerge from the base of a hollowed tree trunk",
+   "start": 221,
    "end": 268
   },
   {
-   "fact": "存着 Taryn 仅剩照片的手机还在 Mabel 家",
-   "anchor": "the cell phone with the only pictures I have left of Taryn",
-   "start": 838,
-   "end": 896
+   "fact": "Marcus 在 Mabel 屋外抓头发踱步，反复说自己没做，随后往老教堂跑",
+   "anchor": "Marcus is pacing outside, ripping at his hair",
+   "start": 2731,
+   "end": 2776
   },
   {
-   "fact": "她想过像父亲那样结束一切，但有种说不出的东西推着她往前走",
-   "anchor": "Part of me wishes I could end it all, like my dad.",
-   "start": 2016,
-   "end": 2066
-  },
-  {
-   "fact": "Marcus 在屋外抓头发、拍额头，反复念「不是我做的，他们会来找我」",
-   "anchor": "I didn’t do it.",
-   "start": 2895,
-   "end": 2910
-  },
-  {
-   "fact": "Mabel 瘫在椅子上死去，牙齿带血、舌头外伸，手臂上插着针",
-   "anchor": "A needle protrudes from her arm.",
-   "start": 4055,
+   "fact": "她发现 Mabel 歪在椅子上已死：眼睛像玻璃珠，手臂上插着一根针",
+   "anchor": "Her eyes are a pair of dull, glass stones. A needle protrudes from her arm.",
+   "start": 4012,
    "end": 4087
   },
   {
-   "fact": "针头是紫色针座而不是橙色，她认出这是 Tony 的",
-   "anchor": "A stranger wearing a purple hub",
+   "fact": "针的接口是紫色而不是橙色，她认出这是 Tony 的东西",
+   "anchor": "A stranger wearing a purple hub, instead of orange.",
    "start": 4812,
-   "end": 4843
+   "end": 4863
   },
   {
-   "fact": "白色 Mustang 上的女人喊她的名字 Red，她惊觉对方知道她是谁",
-   "anchor": "Get in, Red!",
-   "start": 7424,
-   "end": 7436
+   "fact": "Tony 追来，她肘击破窗爬进一栋空屋，从另一侧跑出去",
+   "anchor": "My elbow plows through the center of the pane.",
+   "start": 5608,
+   "end": 5654
   },
   {
-   "fact": "那女人把枪塞进她手里，朝 Tony 眉心开了一枪， Tony 倒地不动",
+   "fact": "一辆白色野马停下，女人喊她「上车，Red」，她惊觉对方知道自己的名字",
+   "anchor": "My head snaps to the car. How does she know my name?",
+   "start": 7440,
+   "end": 7492
+  },
+  {
+   "fact": "黑发女人开车正面撞倒 Tony，Tony 倒在地上不动",
+   "anchor": "The car meets Tony’s body without hesitation.",
+   "start": 9348,
+   "end": 9393
+  },
+  {
+   "fact": "枪响后 Tony 眉心留下一个弹孔，枪握在她手里",
    "anchor": "A single bullet hole marks the space between Tony’s eyebrows.",
    "start": 10282,
    "end": 10343
-  },
-  {
-   "fact": "她问去哪，女人只回「你会知道的」",
-   "anchor": "You’ll see...",
-   "start": 11116,
-   "end": 11129
   }
  ]
 }

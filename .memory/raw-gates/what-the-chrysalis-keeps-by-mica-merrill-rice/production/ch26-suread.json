@@ -4,70 +4,52 @@
  "text": "notes/books/novels/what-the-chrysalis-keeps-by-mica-merrill-rice/text/ch26_chapter_26.txt",
  "facts": [
   {
-   "fact": "药柜架子上贴着名字标签，她的名字盖在几张旧标签上",
-   "anchor": "My name tag has been stuck over the top of a few old ones",
-   "start": 1346,
-   "end": 1403
+   "fact": "Imogen 早上七点醒来，Sevrin 睡在隔壁床上",
+   "anchor": "It’s 7 a.m., enough time to get ready in peace.",
+   "start": 373,
+   "end": 420
   },
   {
-   "fact": "Sevrin 劝她放松、加入大家的玩乐",
-   "anchor": "loosen up a little bit and join the fun",
-   "start": 2481,
-   "end": 2520
-  },
-  {
-   "fact": "她拒绝吸毒，因为向 Taryn 发过誓",
-   "anchor": "I owe that much to Taryn.",
-   "start": 2806,
-   "end": 2831
-  },
-  {
-   "fact": "Sevrin 说自己在这里两年，是待得最久的",
-   "anchor": "It’s been two years now",
+   "fact": "Sevrin 说自己在此已两年，是在任最久的女人",
+   "anchor": "It’s been two years now, the longest standing.",
    "start": 3741,
-   "end": 3764
+   "end": 3787
   },
   {
-   "fact": "Sasha 宣布可能有人会被授予庄园主楼的一间房作为奖励",
-   "anchor": "awarded a room at the estate house",
-   "start": 5899,
-   "end": 5933
+   "fact": "Sasha 说有人可能获赐与她同住主屋的房间",
+   "anchor": "one of you could be awarded a room at the estate house with me",
+   "start": 5879,
+   "end": 5941
   },
   {
-   "fact": "Raven 劝架时说「Swallowtail 会听见」",
-   "anchor": "Swallowtail listens",
-   "start": 7306,
-   "end": 7325
+   "fact": "Sevrin 宣称主屋名额归她，Hazel 出言嘲讽，两人对峙",
+   "anchor": "Sasha isn’t my type. I like my bodies warm",
+   "start": 7087,
+   "end": 7129
   },
   {
-   "fact": "Tatum 说客户就等于钱",
-   "anchor": "Clients equal money.",
-   "start": 8738,
-   "end": 8758
+   "fact": "Tatum 说 clients 等于钱，并暗示 Sasha 其实没钱",
+   "anchor": "Just because it looks like money, doesn’t mean it is money.",
+   "start": 8802,
+   "end": 8861
   },
   {
-   "fact": "Tatum 说看起来有钱不等于真有钱，暗示 Sasha 其实没钱",
-   "anchor": "doesn’t mean it is money",
-   "start": 8836,
-   "end": 8860
+   "fact": "Tatum 说 clients 一到就照吩咐做、要什么给什么；Imogen 斥之为妓院",
+   "anchor": "What they want, we will give them.",
+   "start": 9590,
+   "end": 9624
   },
   {
-   "fact": "Tatum 说她对 Red 另有安排",
-   "anchor": "I have other plans for you",
-   "start": 9848,
-   "end": 9874
-  },
-  {
-   "fact": "Hunter 教她用折射仪测 Brix，红葡萄需要 23–25 度",
-   "anchor": "between twenty-three and twenty-five degrees",
-   "start": 12257,
+   "fact": "Hunter 用折射仪教她测 Brix，Cabernet Franc 要 23–25 度",
+   "anchor": "we need that number to be somewhere between twenty-three and twenty-five degrees",
+   "start": 12221,
    "end": 12301
   },
   {
-   "fact": "Sasha 警告她别靠近 Hunter，说他终会吞了她",
-   "anchor": "He will devour you, chew you up, and spit you out.",
-   "start": 14801,
-   "end": 14851
+   "fact": "Sasha 把她拉走，警告她别接近 Hunter、称他是外人",
+   "anchor": "Don’t get too close to Hunter, do you hear me?",
+   "start": 13872,
+   "end": 13918
   }
  ]
 }

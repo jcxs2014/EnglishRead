@@ -4,64 +4,52 @@
  "text": "notes/books/novels/what-the-chrysalis-keeps-by-mica-merrill-rice/text/ch38_chapter_38.txt",
  "facts": [
   {
-   "fact": "她盯着窗外的雨，知道自己再也不会见到 Hazel",
+   "fact": "暴雨夜她在房里来回摇晃，认定再也见不到 Hazel",
    "anchor": "I’ll never see Hazel again.",
    "start": 338,
    "end": 365
   },
   {
-   "fact": "Sevrin 上药后说她和她们不一样，永远也不会一样",
-   "anchor": "You aren’t like us and you never will be.",
-   "start": 1349,
-   "end": 1390
+   "fact": "Sevrin 背部被割出深口子，Raven 在浴室清洗敷纱布",
+   "anchor": "The gashes on her back are deep. Raven gently cleans the wounds",
+   "start": 729,
+   "end": 792
   },
   {
-   "fact": "Sevrin 抱怨 Sasha 没有惩罚 Imogen",
-   "anchor": "She shoulda been punished.",
-   "start": 1686,
-   "end": 1712
-  },
-  {
-   "fact": "Raven 说像她们这样的女人不属于门外",
-   "anchor": "women like us don’t belong outside those gates",
-   "start": 2216,
-   "end": 2262
-  },
-  {
-   "fact": "Raven 说身上的伤是留下来的代价",
-   "anchor": "That’s the price we pay to stay here.",
-   "start": 2308,
-   "end": 2345
-  },
-  {
-   "fact": "Sevrin 警告她从今以后睡觉要睁一只眼",
-   "anchor": "Better sleep with one eye open",
+   "fact": "Sevrin 对她说从她来就看出她是麻烦，并威胁睡觉睁一只眼",
+   "anchor": "Better sleep with one eye open from now on.",
    "start": 2466,
-   "end": 2496
+   "end": 2509
   },
   {
-   "fact": "Sasha 让她们对外说 Hazel 自己决定离开",
-   "anchor": "she has decided to leave Swallowtail",
-   "start": 4590,
+   "fact": "Raven 劝 Sevrin 去厨房，说 Mackenzie 备了酒和 party favors",
+   "anchor": "Mackenzie is waiting in the kitchen with drinks and party favors",
+   "start": 2605,
+   "end": 2669
+  },
+  {
+   "fact": "次日 Sasha 说要去 Finger Lakes 与新酒庄客户谈生意",
+   "anchor": "I’m headed to the Finger Lakes to make a deal with a new winery customer today",
+   "start": 4108,
+   "end": 4186
+  },
+  {
+   "fact": "Sasha 命令统一口径：有人问 Hazel 就说她自己决定离开",
+   "anchor": "let them know that she has decided to leave Swallowtail",
+   "start": 4571,
    "end": 4626
   },
   {
-   "fact": "Hunter 说树林里有间只有他知道的小屋",
-   "anchor": "a cabin in the woods that I used to go to",
-   "start": 6749,
-   "end": 6790
-  },
-  {
-   "fact": "她对 Hunter 说跟她在一起不安全，她来道别",
-   "anchor": "You’re not safe with me, Hunter.",
+   "fact": "她到葡萄园找到 Hunter，说在一起不安全、她是来道别",
+   "anchor": "You’re not safe with me, Hunter. I came to say goodbye.",
    "start": 5891,
-   "end": 5923
+   "end": 5946
   },
   {
-   "fact": "Hunter 反复问她是否信任他，她答「Yes」",
-   "anchor": "Do you trust me?",
-   "start": 6464,
-   "end": 6480
+   "fact": "Hunter 说林中有间只有他知道的小屋，带她进树林",
+   "anchor": "there is a cabin in the woods that I used to go to. Only I know it exists",
+   "start": 6740,
+   "end": 6813
   }
  ]
 }

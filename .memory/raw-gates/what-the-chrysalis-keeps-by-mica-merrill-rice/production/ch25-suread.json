@@ -4,46 +4,52 @@
  "text": "notes/books/novels/what-the-chrysalis-keeps-by-mica-merrill-rice/text/ch25_chapter_25.txt",
  "facts": [
   {
-   "fact": "Aleksei 说要带她去医务室治伤，之后再谈",
-   "anchor": "To the infirmary where you will heal",
+   "fact": "Aleksei 把她带到医务室，说治好伤之后再谈",
+   "anchor": "To the infirmary where you will heal, then we will talk.",
    "start": 123,
-   "end": 159
+   "end": 179
   },
   {
-   "fact": "Aleksei 说偶尔遇到能挑战他的女人，现在就是她，而他不喜欢挑战",
-   "anchor": "I do not like challenges.",
-   "start": 599,
-   "end": 624
+   "fact": "Aleksei 说大多数女人乏味，而她正是眼下挑战他的女人，他不喜欢挑战",
+   "anchor": "And I do not like challenges",
+   "start": 595,
+   "end": 623
   },
   {
-   "fact": "Dr. Finter 说她更该担心的是他们为什么决定让她活着",
-   "anchor": "why they decided to keep you alive",
-   "start": 1736,
-   "end": 1770
+   "fact": "Dr. Finter 检查后说背部感染严重但会愈合、会留疤",
+   "anchor": "The infection on your back is significant, but it will heal.",
+   "start": 1552,
+   "end": 1612
   },
   {
-   "fact": "她在医务室待了两周，被注射药物、昏昏沉沉",
+   "fact": "Dr. Finter 说更该担心的是他们为什么决定让她活下来",
+   "anchor": "I would be more concerned with why they decided to keep you alive.",
+   "start": 1705,
+   "end": 1771
+  },
+  {
+   "fact": "她被注射药物、神志昏沉地在医务室过了两周",
    "anchor": "I spend the next two weeks in the infirmary",
    "start": 2345,
    "end": 2388
   },
   {
-   "fact": "她请求不要再用药，Aleksei 命令医生停掉止痛药",
-   "anchor": "No more pain meds",
-   "start": 2934,
-   "end": 2951
+   "fact": "Aleksei 告诉她再过一晚就放她出来",
+   "anchor": "One more night and you’ll be released.",
+   "start": 2772,
+   "end": 2810
   },
   {
-   "fact": "她问 Aleksei 是否还会带她一起出门",
-   "anchor": "Will you still take me with you?",
-   "start": 3173,
-   "end": 3205
+   "fact": "她求他别再用药，Aleksei 命医生停掉止痛药",
+   "anchor": "Do as the lady says. No more pain meds.",
+   "start": 2913,
+   "end": 2952
   },
   {
-   "fact": "Aleksei 只叫她休息，别担心明天",
-   "anchor": "Do not worry about tomorrow",
-   "start": 3227,
-   "end": 3254
+   "fact": "她问他是否还会带她同行，他只叫她休息、别担心明天",
+   "anchor": "Rest now, Fiona. Do not worry about tomorrow.",
+   "start": 3210,
+   "end": 3255
   }
  ]
 }

@@ -4,55 +4,49 @@
  "text": "notes/books/novels/what-the-chrysalis-keeps-by-mica-merrill-rice/text/ch05_chapter_5.txt",
  "facts": [
   {
-   "fact": "她一路跑到超市，靠呼吸、脚步与松针苔藓的气味找回清醒",
-   "anchor": "the smell of pine and moss",
-   "start": 204,
-   "end": 230
+   "fact": "Imogen 跑到超市，在洗手间用冷水泼脸、梳头刷牙，遮掩汗味",
+   "anchor": "I cup my hands under the faucet and submerge my face in water",
+   "start": 1993,
+   "end": 2054
   },
   {
-   "fact": "她在货架后取出藏好的洗漱包（剃刀、刷子、牙刷、牙膏）",
-   "anchor": "retrieve a small bag I have hidden",
-   "start": 895,
-   "end": 929
+   "fact": "她从肥皂后面取出藏好的小包，内有剃刀、刷子、牙刷和牙膏",
+   "anchor": "to retrieve a small bag I have hidden—complete with a razor, brush",
+   "start": 892,
+   "end": 958
   },
   {
-   "fact": "她把货架上的几件东西塞进胸衣带走",
-   "anchor": "shoved them in my bra",
-   "start": 1406,
-   "end": 1427
+   "fact": "她买了饼干、罐装奶酪、面包、水和午餐肉，并说杀人和偷东西不是一回事",
+   "anchor": "Killing a man is one thing, but I’m no thief.",
+   "start": 3959,
+   "end": 4004
   },
   {
-   "fact": "镜中的自己几乎认不出来，眼下发灰、嘴唇开裂",
-   "anchor": "almost unrecognizable from the woman I remember",
-   "start": 2195,
-   "end": 2242
-  },
-  {
-   "fact": "母亲生她时难产而死，她认定这是自己的错",
-   "anchor": "I was the reason my mother died giving birth to me.",
+   "fact": "她认为母亲生她时难产而死是自己的错，父亲因此酗酒",
+   "anchor": "I was the reason my mother died giving birth to me",
    "start": 2624,
-   "end": 2675
+   "end": 2674
   },
   {
-   "fact": "父亲吊死在客厅横梁上的画面始终没离开她",
-   "anchor": "the image of him hanging from the rafters",
-   "start": 2890,
-   "end": 2931
+   "fact": "她十三岁那年看见父亲吊死在客厅房梁上，当时 Taryn 刚满十六岁",
+   "anchor": "I was thirteen. Taryn had just turned sixteen.",
+   "start": 3376,
+   "end": 3422
   },
   {
-   "fact": "Taryn 是她的整个世界，而她把它全扔了",
-   "anchor": "She is my whole world, and I threw it all away.",
-   "start": 3509,
-   "end": 3556
+   "fact": "Taryn 让两姐妹免于被送进寄养系统，也教她如何在雷达下生活",
+   "anchor": "She kept us out of foster care.",
+   "start": 3423,
+   "end": 3454
   },
   {
-   "fact": "收银员 Wanda 说丈夫 Arnold 死后她只剩力气守着这家店",
-   "anchor": "My days of backpacking the world are long gone",
-   "start": 4550,
-   "end": 4596
+   "fact": "收银员 Wanda 说丈夫 Arnold 死后她只剩力气在这里上班",
+   "anchor": "Since my Arnold died, I only have the energy to work here.",
+   "start": 4656,
+   "end": 4714
   },
   {
-   "fact": "门铃响、门开又关，却没有人进来，她手臂汗毛竖起",
+   "fact": "超市门铃响起、闷风扑面，但门口并没有人",
    "anchor": "The door closes, though no one is there.",
    "start": 4947,
    "end": 4987

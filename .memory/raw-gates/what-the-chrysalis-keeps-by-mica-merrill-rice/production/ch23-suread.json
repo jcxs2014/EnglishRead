@@ -4,58 +4,46 @@
  "text": "notes/books/novels/what-the-chrysalis-keeps-by-mica-merrill-rice/text/ch23_chapter_23.txt",
  "facts": [
   {
-   "fact": "地窖里时间无法计量，她被锁在墙边像过了一辈子",
-   "anchor": "Time is immeasurable in the cellar.",
-   "start": 22,
-   "end": 57
+   "fact": "Fiona 被锁地窖墙边、伤口感染；Annabelle 每天送一小盘食物和水",
+   "anchor": "Annabelle is allowed to deliver a small plate of food",
+   "start": 491,
+   "end": 544
   },
   {
-   "fact": "蟑螂和蜘蛛是她唯一的同伴，爬在她沾血的裸体上",
-   "anchor": "The roaches and spiders are my only company",
-   "start": 214,
-   "end": 257
+   "fact": "Tatum 从未来看她，因毒瘾缠身无力挣脱",
+   "anchor": "Tatum never comes. Her addiction to the drugs has a firm grip",
+   "start": 999,
+   "end": 1060
   },
   {
-   "fact": "Annabelle 送饭时悄悄告诉她实情，几天后带着满脸伤下来，从此不再出声",
-   "anchor": "She hasn’t said another word since.",
-   "start": 903,
-   "end": 938
-  },
-  {
-   "fact": "Sasha 用 Kitty 用过的九尾鞭抽她",
-   "anchor": "the same cat o’nine tails that Kitty used on me",
-   "start": 1410,
+   "fact": "Sasha 用 Kitty 用过的九尾鞭抽她，要慢慢折磨",
+   "anchor": "She uses the same cat o’nine tails that Kitty used on me",
+   "start": 1401,
    "end": 1457
   },
   {
-   "fact": "她假装自己不在场，只是一个透过镜头观看的旁观者",
-   "anchor": "a spectator watching this through the lens of a camera",
-   "start": 2166,
-   "end": 2220
+   "fact": "Aleksei 进地窖斥责 Sasha 擅自折磨",
+   "anchor": "I told you to put her in solitude, not torture her.",
+   "start": 2683,
+   "end": 2734
   },
   {
-   "fact": "Aleksei 进来看到她的惨状，质问 Sasha 干了什么",
-   "anchor": "What the hell have you done?",
-   "start": 2515,
-   "end": 2543
+   "fact": "Aleksei 下令解开她的镣铐，宣布她在此的时间结束",
+   "anchor": "Unlock her cuffs. Her time here is done.",
+   "start": 3050,
+   "end": 3090
   },
   {
-   "fact": "Sasha 说她活该受罪，花掉几十万、毁了名声，Aleksei 该谢她",
-   "anchor": "You should be thanking me.",
-   "start": 2652,
-   "end": 2678
+   "fact": "Aleksei 把 Sasha 锁到她原来的墙位，亲手抽第一鞭",
+   "anchor": "Aleksei chains her, then delivers the first of her punishment",
+   "start": 3779,
+   "end": 3840
   },
   {
-   "fact": "Aleksei 命令 Sasha 站到墙角，把她铐起来抽鞭子",
-   "anchor": "You have defied me.",
-   "start": 3586,
-   "end": 3605
-  },
-  {
-   "fact": "他给 Fiona 披上西装外套带她出去，她在阳光下觉得这一刻属于自己",
-   "anchor": "this moment belongs to me",
-   "start": 4888,
-   "end": 4913
+   "fact": "Aleksei 给 Fiona 披上外套带她离开，把 Sasha 锁在地窖",
+   "anchor": "Aleksei locks the door behind us, leaving Sasha screaming his name",
+   "start": 4529,
+   "end": 4595
   }
  ]
 }

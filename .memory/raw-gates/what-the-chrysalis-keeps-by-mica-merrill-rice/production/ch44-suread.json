@@ -4,52 +4,52 @@
  "text": "notes/books/novels/what-the-chrysalis-keeps-by-mica-merrill-rice/text/ch44_chapter_44.txt",
  "facts": [
   {
-   "fact": "她被吊在铁链上，肩膀像着火，手腕磨破",
-   "anchor": "My shoulders are on fire",
-   "start": 22,
-   "end": 46
+   "fact": "Annabelle 带钥匙到地窖救她，手抖着挑钥匙",
+   "anchor": "She holds a set of keys to the light, her hands shaking",
+   "start": 802,
+   "end": 857
   },
   {
-   "fact": "灯亮，Annabelle 拿着钥匙来救她",
-   "anchor": "The switch clicks on and I see Annabelle coming for me.",
-   "start": 640,
-   "end": 695
+   "fact": "第一把失败，第二把打开锁扣，她双臂被放下",
+   "anchor": "She inserts a second key. This time it clicks, and the clamp releases.",
+   "start": 1030,
+   "end": 1100
   },
   {
-   "fact": "Annabelle 在纸上写：Raven 和 Mackenzie 不见了，快跑",
-   "anchor": "Raven and Mackenzie are missing.",
+   "fact": "Annabelle 在便签上写：Raven 与 Mackenzie 失踪，让她快逃",
+   "anchor": "Raven and Mackenzie are missing. Get out. Run. Please.",
    "start": 1286,
-   "end": 1318
+   "end": 1340
   },
   {
-   "fact": "她答应 Annabelle 会回来接她",
-   "anchor": "I’ll come back for you, I promise.",
-   "start": 1615,
-   "end": 1649
+   "fact": "Annabelle 不肯跟走，她吻她脸颊后独自离开，满心悔恨",
+   "anchor": "I kiss her cheek and leave her there. Regret engulfs me.",
+   "start": 1651,
+   "end": 1707
   },
   {
-   "fact": "她在树林里发现被绑在树干上的 Raven 和 Mackenzie 的尸体",
-   "anchor": "Raven and Mackenzie.",
-   "start": 2865,
-   "end": 2885
+   "fact": "她在林中约三十步外看见一具人体被反绑在树干上",
+   "anchor": "The curve of a human body juts out from behind a tree",
+   "start": 2581,
+   "end": 2634
   },
   {
-   "fact": "Raven 喉咙被割开，血还在流",
-   "anchor": "throat slit from ear to ear",
-   "start": 2928,
-   "end": 2955
+   "fact": "Raven 裸身被绑，喉咙从耳到耳割开，血还在流",
+   "anchor": "her throat slit from ear to ear, blood still oozing down her neck",
+   "start": 2924,
+   "end": 2989
   },
   {
-   "fact": "Mackenzie 从胸骨到骨盆被剖开",
+   "fact": "Mackenzie 从胸骨到骨盆被剥皮，金发黏在肌腱与血里",
    "anchor": "Her skin is flayed open from sternum to pelvis",
    "start": 3021,
    "end": 3067
   },
   {
-   "fact": "她尖叫时后脑挨了一下，倒进黑暗",
-   "anchor": "The crack of bone at the back of my skull",
+   "fact": "她尖叫，后脑挨一击，倒地失去意识",
+   "anchor": "The crack of bone at the back of my skull echoes through the forest.",
    "start": 3186,
-   "end": 3227
+   "end": 3254
   }
  ]
 }

@@ -4,58 +4,58 @@
  "text": "notes/books/novels/what-the-chrysalis-keeps-by-mica-merrill-rice/text/ch21_chapter_21.txt",
  "facts": [
   {
-   "fact": "房间按客户要求布置：酒红色墙、黑瓷砖、天鹅绒沙发与黑丝床单",
-   "anchor": "The walls are painted Cabernet red",
+   "fact": "客户房间墙漆成酒红色、地面是黑瓷砖，与她们住处不同",
+   "anchor": "The walls are painted Cabernet red, the floors a sleek black tile.",
    "start": 22,
-   "end": 56
+   "end": 88
   },
   {
-   "fact": "Kitty 从吊带袜里抽出镶金小刀抵住她脖子这样问",
-   "anchor": "Have you ever fucked someone at knife point?",
-   "start": 757,
-   "end": 801
+   "fact": "Kitty 从腿上黑色吊袜带抽出一把金饰小匕首抵住她脖子",
+   "anchor": "a small dagger with an ornate gold trim from the black garter belt",
+   "start": 525,
+   "end": 591
   },
   {
-   "fact": "她被鞭打后瘫软，向宇宙中任何沉默的存在乞求停下来",
-   "anchor": "I go limp.",
-   "start": 2286,
-   "end": 2296
+   "fact": "Mr. Gray 把皮革束衣塞给她，刀仍抵着喉咙",
+   "anchor": "shoving the leather outfit into my hands, knife still trained on my throat",
+   "start": 940,
+   "end": 1014
   },
   {
-   "fact": "没有任何东西回应她的乞求",
-   "anchor": "Nothing responds.",
-   "start": 2374,
-   "end": 2391
+   "fact": "Mr. Gray 反复用鞭子抽打她的背",
+   "anchor": "Mr. Gray lashes down on me, over and over.",
+   "start": 1695,
+   "end": 1737
   },
   {
-   "fact": "Kitty 喊「趁她虚弱杀了她」，这句话反而点燃了她",
-   "anchor": "Kill her while she’s weak!",
-   "start": 2678,
+   "fact": "Kitty 把她的头按进床垫，警告反抗就杀了她",
+   "anchor": "Don’t try to resist this, or we will kill you.",
+   "start": 2011,
+   "end": 2057
+  },
+  {
+   "fact": "Kitty 喊出让 Gray 趁她虚弱杀了她，促使她反击",
+   "anchor": "Now baby! Kill her while she’s weak!",
+   "start": 2668,
    "end": 2704
   },
   {
-   "fact": "她睁眼，心想自己绝不是虚弱的",
-   "anchor": "I am anything but weak.",
-   "start": 2779,
-   "end": 2802
+   "fact": "她夺刀捅进 Kitty 腹部，看着她倒下",
+   "anchor": "I drive the knife through her stomach and watch her collapse.",
+   "start": 3215,
+   "end": 3276
   },
   {
-   "fact": "她夺枪后命令 Mr. Gray 跪下",
-   "anchor": "On your knees.",
-   "start": 3631,
-   "end": 3645
+   "fact": "她踢中 Gray 裆部夺枪，第一枪打在锁骨下方",
+   "anchor": "The shot lands just below his clavicle",
+   "start": 3995,
+   "end": 4033
   },
   {
-   "fact": "她扣下扳机，第一枪打中他锁骨下方，第二枪止住尖叫",
-   "anchor": "And I pull.",
-   "start": 3943,
-   "end": 3954
-  },
-  {
-   "fact": "Sasha 把她的头撞向墙，疼痛全部回来",
-   "anchor": "All pain returns.",
-   "start": 4959,
-   "end": 4976
+   "fact": "Sasha 把她的头砸向墙，这是她失去意识前看到的最后画面",
+   "anchor": "Sasha’s face is the last thing I see before she smashes my head",
+   "start": 4878,
+   "end": 4941
   }
  ]
 }

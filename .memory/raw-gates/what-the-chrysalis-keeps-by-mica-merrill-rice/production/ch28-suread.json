@@ -4,58 +4,46 @@
  "text": "notes/books/novels/what-the-chrysalis-keeps-by-mica-merrill-rice/text/ch28_chapter_28.txt",
  "facts": [
   {
-   "fact": "与 Sasha 争执后她无处可去，唯一能依靠的是 Hunter",
-   "anchor": "My only saving grace is Hunter.",
-   "start": 361,
-   "end": 392
+   "fact": "Imogen 与 Sasha 吵完架后不愿见人，一个人回房",
+   "anchor": "After the heated conversation with Sasha, I’m in no mood for company",
+   "start": 22,
+   "end": 90
   },
   {
-   "fact": "Mackenzie 说除 Annabelle 和 Tatum 外没人能进 Sasha 的温室 Sanctuary",
-   "anchor": "no one is allowed in the Sanctuary",
+   "fact": "Mackenzie 告诉她除 Annabelle 与 Tatum 外谁都不准进 Sanctuary",
+   "anchor": "no one is allowed in the Sanctuary except for Annabelle and Tatum",
    "start": 942,
-   "end": 976
+   "end": 1007
   },
   {
-   "fact": "她躲在玫瑰丛里被 Hunter 发现，他笑着叫她 creeper",
-   "anchor": "what’s up, creeper?",
-   "start": 1961,
-   "end": 1980
+   "fact": "Hunter 在玫瑰丛里发现躲藏的她，伸手拉她起来，带她去葡萄园",
+   "anchor": "Hunter asks with a laugh. He extends a hand to me",
+   "start": 1982,
+   "end": 2031
   },
   {
-   "fact": "Hunter 说 O'Neill 夫妇本打算把 Swallowtail 捐给当地保护协会",
-   "anchor": "donate Swallowtail to the local preservation society",
-   "start": 3951,
+   "fact": "Hunter 讲 O’Neill 夫妇原打算把 Swallowtail 捐给保护协会",
+   "anchor": "their plan was to donate Swallowtail to the local preservation society",
+   "start": 3933,
    "end": 4003
   },
   {
-   "fact": "Alice 死后律师出现，说 Sasha 是合法继承人，镇上人都摸不着头脑",
-   "anchor": "a lawyer showed up to tell Sasha she was the rightful owner",
-   "start": 4034,
-   "end": 4093
+   "fact": "Hunter 自述来自曼哈顿中城，妹妹 Peyton 在纽约做资深律师",
+   "anchor": "Hunter was originally from Midtown Manhattan",
+   "start": 6328,
+   "end": 6372
   },
   {
-   "fact": "Hunter 说夫妇俩都是退休教授，Sasha 跟他们待的时间最长",
-   "anchor": "both former professors",
-   "start": 4321,
-   "end": 4343
-  },
-  {
-   "fact": "她想起 Mabel 的爱，觉得非血缘的家庭之爱与血缘一样深",
-   "anchor": "Found family love is as profound as blood family.",
-   "start": 4559,
-   "end": 4608
-  },
-  {
-   "fact": "她看见 Sevrin 也从树林里出来整理衣服，才知 Sevrin 也和 Jayden 有染",
+   "fact": "她看见 Jayden 出树林，随后 Sevrin 出来整理衣服，才知两人有染",
    "anchor": "Sevrin emerges tucking in her shirt",
    "start": 7127,
    "end": 7162
   },
   {
-   "fact": "她意识到 Sevrin 的秘密是她在 Swallowtail 争位置的第一个筹码",
-   "anchor": "I’ve just earned my first player’s chip.",
-   "start": 8280,
-   "end": 8320
+   "fact": "她决定隐瞒，并打算拿这个秘密换自己的一席之地",
+   "anchor": "I need a spot at the table to play the game at Swallowtail",
+   "start": 8052,
+   "end": 8110
   }
  ]
 }

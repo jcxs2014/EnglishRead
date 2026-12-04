@@ -4,52 +4,46 @@
  "text": "notes/books/novels/what-the-chrysalis-keeps-by-mica-merrill-rice/text/ch15_chapter_15.txt",
  "facts": [
   {
-   "fact": "冷水泼醒她，她的头被从水槽里提起来",
-   "anchor": "Cold water splashes my face and neck waking me with a jolt.",
-   "start": 22,
-   "end": 81
+   "fact": "Sasha 把她的头按进水槽溺水，随后揪发拖开、堵嘴、用扎带绑手",
+   "anchor": "a gag is tightly pulled over my mouth",
+   "start": 505,
+   "end": 542
   },
   {
-   "fact": "Aleksei 让 Sasha 住手，把她和其他人放在一起，客人马上到",
-   "anchor": "The guests will be here any minute",
-   "start": 230,
-   "end": 264
-  },
-  {
-   "fact": "他们清点车里的钱，只有四十三美元被她们花掉",
+   "fact": "Aleksei 说钱基本都在，只少了她们花掉的四十三美元",
    "anchor": "All but the forty-three dollars they squandered away.",
    "start": 844,
    "end": 897
   },
   {
-   "fact": "Aleksei 说其余的钱可以让她们接客抵债",
-   "anchor": "The rest can be worked off with clients.",
-   "start": 924,
-   "end": 964
+   "fact": "Aleksei 说客人马上到，两人离开；她看见 Tatum 不动、Annabelle 醒着但空洞",
+   "anchor": "The guests will be here any minute",
+   "start": 230,
+   "end": 264
   },
   {
-   "fact": "地下室水泥地上有金属钩、脏床垫、破镜子和监狱式马桶",
-   "anchor": "Large metal hooks line the walls",
-   "start": 1796,
-   "end": 1828
+   "fact": "Sasha 带三支针剂回来，警告她们偷东西前先弄清对象",
+   "anchor": "understand your target before it understands you",
+   "start": 3496,
+   "end": 3544
   },
   {
-   "fact": "Sasha 拿三支针进来，教训她们偷东西前要先看清目标",
-   "anchor": "Next time the three of you decide to steal, understand your target",
-   "start": 3452,
-   "end": 3518
-  },
-  {
-   "fact": "Fiona 挣断手腕扎带，扑向 Sasha、踹她腹部",
-   "anchor": "The plastic restraint snaps",
+   "fact": "扎带断了，她扑倒 Sasha、一脚踹在她腹部",
+   "anchor": "The plastic restraint snaps, just above a whisper.",
    "start": 4210,
-   "end": 4237
+   "end": 4260
   },
   {
-   "fact": "Aleksei 用枪指着她，她后脑挨了一下、磕断一颗牙",
-   "anchor": "A gun is trained on me",
-   "start": 5077,
-   "end": 5099
+   "fact": "Aleksei 从背后砸中她的头，她磕掉一颗牙、被枪口对准",
+   "anchor": "My face hits the concrete first, the crunch of a tooth giving way",
+   "start": 4968,
+   "end": 5033
+  },
+  {
+   "fact": "Sasha 把针扎进她皮肤，意识逐渐模糊",
+   "anchor": "feeling the sting of the needle through my skin",
+   "start": 5454,
+   "end": 5501
   }
  ]
 }

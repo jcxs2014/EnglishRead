@@ -4,10 +4,16 @@
  "text": "notes/books/novels/what-the-chrysalis-keeps-by-mica-merrill-rice/text/ch36_chapter_36.txt",
  "facts": [
   {
-   "fact": "Fiona 等 Aleksei 回来，出现的却是浑身是血的 Sasha",
-   "anchor": "Sasha emerges from behind the door",
+   "fact": "Fiona 被关在房间里，头埋在双手里，Tatum 与 Annabelle 陪着",
+   "anchor": "I’m sitting by the door, my head in my hands",
+   "start": 22,
+   "end": 66
+  },
+  {
+   "fact": "Sasha 满身是血地出现在门口",
+   "anchor": "Sasha emerges from behind the door. And she is covered in blood.",
    "start": 728,
-   "end": 762
+   "end": 792
   },
   {
    "fact": "Sasha 说 Aleksei 短期内不会回来",
@@ -16,40 +22,34 @@
    "end": 952
   },
   {
-   "fact": "Sasha 说她对 Aleksei 什么都没做，是他自找的",
-   "anchor": "He did it to himself.",
-   "start": 1031,
+   "fact": "Sasha 称自己没动 Aleksei，是他自找的",
+   "anchor": "I did nothing to him. He did it to himself.",
+   "start": 1009,
    "end": 1052
   },
   {
-   "fact": "Sasha 掐住她脖子，说她现在归她杀",
-   "anchor": "Now you’re mine to kill.",
-   "start": 1552,
-   "end": 1576
+   "fact": "Sasha 掐住她脖子，沿走廊把她拖进 Aleksei 的房间",
+   "anchor": "Her hands clasp tighter and she pulls me down the hall to Aleksei’s room.",
+   "start": 1612,
+   "end": 1685
   },
   {
-   "fact": "Sasha 自曝是她把 Aleksei 带进来、包装成主人的",
-   "anchor": "I brought Aleksei in, dressed him up",
-   "start": 2382,
-   "end": 2418
+   "fact": "Sasha 说 Aleksei 是她找来、包装成主子，好让男客户以为自己在掌控",
+   "anchor": "dressed him up, and let him play the master to these fools",
+   "start": 2404,
+   "end": 2462
   },
   {
-   "fact": "Sasha 说男人以为自己在掌控时最容易做生意，从不注意角落里听着的女人",
-   "anchor": "the woman who stands in the corner listening",
-   "start": 2615,
-   "end": 2659
+   "fact": "Sasha 说这里的一切从来都属于她",
+   "anchor": "Everything here belongs to me. It always did and always will.",
+   "start": 2120,
+   "end": 2181
   },
   {
-   "fact": "Sasha 说世界早以为她死了，没人会来找她",
-   "anchor": "The world already thinks you’re dead.",
+   "fact": "Sasha 说外界已认为她死了、没人会来找她",
+   "anchor": "The world already thinks you’re dead. No one will come for you.",
    "start": 3134,
-   "end": 3171
-  },
-  {
-   "fact": "她被锁在 Aleksei 房里，心想自己总是来迟一步",
-   "anchor": "I am always too late.",
-   "start": 3555,
-   "end": 3576
+   "end": 3197
   }
  ]
 }

@@ -4,61 +4,49 @@
  "text": "notes/books/novels/what-the-chrysalis-keeps-by-mica-merrill-rice/text/ch07_chapter_7.txt",
  "facts": [
   {
-   "fact": "Imogen 用一次性手机短信问 Brody 今晚能否来接她，定在八点",
-   "anchor": "can u pick me up tonight?",
-   "start": 217,
-   "end": 242
+   "fact": "Imogen 用一次性手机约 Brody 今晚八点来接她",
+   "anchor": "Me: 8. I’ll be ready.",
+   "start": 272,
+   "end": 293
   },
   {
-   "fact": "Brody 回说有个新来的女孩，新面孔在拳场能赚大钱",
+   "fact": "Brody 说新来的女孩几天前刚到手，新人在拳场能赚大钱",
    "anchor": "new girl. Just fell in my lap a few days ago.",
    "start": 350,
    "end": 395
   },
   {
-   "fact": "她前几场拿五百美元，之后只有赢才拿一百；Brody 无论输赢都拿五千",
+   "fact": "她每场只赚 100 美元且只有赢才有；Brody 不论输赢拿 5000",
    "anchor": "Brody makes five thousand, win or lose.",
    "start": 1032,
    "end": 1071
   },
   {
-   "fact": "仓库白天堆建材，夜里变成赌博、斗鸡、喝酒与打拳的窝点，只接受邀请",
+   "fact": "她至今攒下 300 美元",
+   "anchor": "I’ve managed to stash away three hundred dollars.",
+   "start": 1346,
+   "end": 1395
+  },
+  {
+   "fact": "仓库夜里变成赌博、斗鸡、饮酒与拳赛场所",
    "anchor": "a den of gambling, Sabong, drinks, and the fight club",
    "start": 1264,
    "end": 1317
   },
   {
-   "fact": "她已经存下三百美元",
-   "anchor": "So far, I’ve managed to stash away three hundred dollars.",
-   "start": 1338,
-   "end": 1395
+   "fact": "Mabel 让她出门前准备好 nightcap，她说快没了、今晚得补",
+   "anchor": "Can you set me up with my nightcap before you go",
+   "start": 3104,
+   "end": 3152
   },
   {
-   "fact": "她把杂货放进泡沫箱，防止老鼠和其他生物偷吃",
-   "anchor": "a Styrofoam cooler to protect them from mice",
-   "start": 1835,
-   "end": 1879
+   "fact": "Mabel 说镇上的人都在等死，只有 Imogen 还有机会离开",
+   "anchor": "We're all we got, and all we want to do is die.",
+   "start": 3579,
+   "end": 3626
   },
   {
-   "fact": "Mabel 说这个镇子的人都在等死",
-   "anchor": "That’s what everyone in this town is waiting for.",
-   "start": 3463,
-   "end": 3512
-  },
-  {
-   "fact": "Mabel 说她还有机会过正常生活，别跟大家一样烂在这里",
-   "anchor": "You’ve got a shot in this life.",
-   "start": 3726,
-   "end": 3757
-  },
-  {
-   "fact": "Imogen 想：自己是个罪犯，知道自己能做什么，这不配正常生活",
-   "anchor": "I don't deserve any sense of normalcy",
-   "start": 4152,
-   "end": 4189
-  },
-  {
-   "fact": "她让 Mabel 等她回来再吸下一口，心里知道她不会等",
+   "fact": "她让 Mabel 答应等她回来再吸，但知道 Mabel 不会等",
    "anchor": "But I know that she won’t.",
    "start": 4820,
    "end": 4846

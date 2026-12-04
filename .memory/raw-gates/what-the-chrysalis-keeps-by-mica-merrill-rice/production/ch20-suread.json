@@ -4,52 +4,52 @@
  "text": "notes/books/novels/what-the-chrysalis-keeps-by-mica-merrill-rice/text/ch20_chapter_20.txt",
  "facts": [
   {
-   "fact": "她觉得走进一群陌生人比在擂台上和女人对打更难",
-   "anchor": "Fighting women in a ring is easier",
-   "start": 95,
-   "end": 129
+   "fact": "Tatum 带 Imogen 走向客房，这是她上班第一天",
+   "anchor": "Tatum leads the way toward the guest house.",
+   "start": 206,
+   "end": 249
   },
   {
-   "fact": "Tatum 说她天天挨打，她忍着怒火没有纠正：自己只输过一次",
-   "anchor": "I did not get the shit beat out of me every day.",
-   "start": 464,
-   "end": 512
-  },
-  {
-   "fact": "Tatum 告诉她室友是 Sevrin，三十分钟后到门厅集合",
+   "fact": "Tatum 告知她的室友是 Sevrin",
    "anchor": "Sevrin. I’ll let you get cleaned up",
    "start": 2172,
    "end": 2207
   },
   {
-   "fact": "Sasha 要求所有人每天早上八点整在门厅集合",
-   "anchor": "Sasha expects everyone to meet in the foyer at 8:00 a.m. sharp",
+   "fact": "Sasha 要求所有人每天上午八点整在门厅集合",
+   "anchor": "Sasha expects everyone to meet in the foyer at 8:00 a.m. sharp each morning.",
    "start": 1973,
-   "end": 2035
+   "end": 2049
   },
   {
-   "fact": "她想起 Taryn 总是迟到，唯一准时的那晚是回来发现她和他在一起",
-   "anchor": "the night she came back to find me with him",
-   "start": 3378,
-   "end": 3421
+   "fact": "Tatum 警告她 Swallowtail 每个女人都必须准时",
+   "anchor": "Sasha expects every woman in Swallowtail to be on time.",
+   "start": 2716,
+   "end": 2771
   },
   {
-   "fact": "她给 Taryn 发短信问：你会原谅我离开你吗",
-   "anchor": "will you forgive me for leaving you?",
-   "start": 3706,
-   "end": 3742
+   "fact": "Imogen 承认是 Tatum 把她从 Claiborne 弄出来的",
+   "anchor": "she did get me out of Claiborne",
+   "start": 574,
+   "end": 605
   },
   {
-   "fact": "她最后发了一句「我爱你」，仍然收到错误提示",
-   "anchor": "i love you.",
-   "start": 4184,
-   "end": 4195
+   "fact": "她从胸罩里取出藏着的手机给 Taryn 发短信，每条都发送失败",
+   "anchor": "I pull out the cell phone I’ve been hiding in my bra",
+   "start": 3594,
+   "end": 3646
   },
   {
-   "fact": "结尾她提醒自己不要迟到",
-   "anchor": "Don’t be late.",
-   "start": 2701,
-   "end": 2715
+   "fact": "她告诉 Taryn 这地方是酒庄，名字叫 Swallowtail",
+   "anchor": "it’s a fucking winery! can u believe that?",
+   "start": 3928,
+   "end": 3970
+  },
+  {
+   "fact": "她发完最后一条后把手机藏进床箱网布里，只剩二十分钟准备",
+   "anchor": "hide the phone in the netting of the box spring",
+   "start": 4257,
+   "end": 4304
   }
  ]
 }

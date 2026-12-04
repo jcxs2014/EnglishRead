@@ -4,43 +4,49 @@
  "text": "notes/books/novels/what-the-chrysalis-keeps-by-mica-merrill-rice/text/ch06_chapter_6.txt",
  "facts": [
   {
-   "fact": "抢车后 Tatum 冲 Fiona 喊「我们本可能没命」，Fiona 嘲笑她小题大做",
-   "anchor": "We could have been killed!",
-   "start": 325,
-   "end": 351
+   "fact": "Fiona 把车开进药店停车场，要买给 Annabelle 包扎腿的用品和衣服",
+   "anchor": "We need to get Annabelle supplies to wrap her leg and some clothes.",
+   "start": 162,
+   "end": 229
   },
   {
-   "fact": "Fiona 把车上找到的钱塞给 Tatum，让她买吃的、五分钟后收银台会合",
-   "anchor": "You get us something to eat",
-   "start": 1104,
-   "end": 1131
+   "fact": "Tatum 指责她们差点送命，Fiona 嘲笑她并保证会找到出路",
+   "anchor": "You need to trust me on this. We are going to find something.",
+   "start": 460,
+   "end": 521
   },
   {
-   "fact": "她幻想开车把 Tatum 碾在车身下，给她一个快速、痛苦、终结的教训",
-   "anchor": "I fantasize pummeling her with the car",
-   "start": 1524,
-   "end": 1562
+   "fact": "Fiona 把车里找到的钱塞进 Tatum 口袋，命令她买吃的、五分钟后收银台会合",
+   "anchor": "shoving the money we found in the car into her pocket",
+   "start": 1160,
+   "end": 1213
   },
   {
-   "fact": "她在药房买一次性手机、地图和棒棒糖",
-   "anchor": "prepaid phones in the green box",
-   "start": 2457,
-   "end": 2488
+   "fact": "Fiona 拿了绷带、医用胶带和酒精，还挑了能看的夏装和廉价沙滩巾",
+   "anchor": "I find bandages, medical tape, rubbing alcohol",
+   "start": 1826,
+   "end": 1872
   },
   {
-   "fact": "看见车还在、Annabelle 可能死在後座时她松了口气，又承认失望",
-   "anchor": "the possibility that Annabelle might be dead in the backseat",
-   "start": 3169,
-   "end": 3229
+   "fact": "Fiona 要店员拿绿色盒子里的预付费手机，又加了地图和棒棒糖",
+   "anchor": "Give me one of those prepaid phones in the green box.",
+   "start": 2436,
+   "end": 2489
   },
   {
-   "fact": "检查后她判断 Annabelle 腿上的伤口虽吓人却是皮外伤",
-   "anchor": "Her wound seems to be superficial",
+   "fact": "Fiona 把一张五十美元钞票扔给收银员后冲出店门",
+   "anchor": "I toss a fifty-dollar bill at the cashier",
+   "start": 3297,
+   "end": 3338
+  },
+  {
+   "fact": "Annabelle 的伤口虽裂得吓人，但看起来只是皮外伤",
+   "anchor": "Her wound seems to be superficial, despite the grotesque gash.",
    "start": 3564,
-   "end": 3597
+   "end": 3626
   },
   {
-   "fact": "她的计划是一小时内到海岸，过夜后早上再出发",
+   "fact": "Fiona 说一小时内就能到海边，并让 Tatum 装好一次性手机",
    "anchor": "We’ll be at the coast within the hour.",
    "start": 4069,
    "end": 4107

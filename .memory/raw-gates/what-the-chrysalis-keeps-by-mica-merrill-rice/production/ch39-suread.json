@@ -4,58 +4,52 @@
  "text": "notes/books/novels/what-the-chrysalis-keeps-by-mica-merrill-rice/text/ch39_chapter_39.txt",
  "facts": [
   {
-   "fact": "Hunter 带她到溪边一间小屋，从门框顶部取钥匙",
-   "anchor": "a cabin by a stream",
-   "start": 565,
-   "end": 584
+   "fact": "两人到溪边小屋，窗框是薄荷色，Hunter 从门框顶摸钥匙",
+   "anchor": "The mint-colored window frames are covered in crusted rain drops and dirt.",
+   "start": 619,
+   "end": 693
   },
   {
-   "fact": "她在门口闪回那晚的声音：需要人陪吗",
-   "anchor": "Would you like some company?",
-   "start": 888,
-   "end": 916
+   "fact": "进门时她僵住，闪回音乐轰响、碎玻璃、满手是血",
+   "anchor": "Music thumps. Shards of glass on the floor. Blood covers my hands.",
+   "start": 918,
+   "end": 984
   },
   {
-   "fact": "她告诉 Hunter 自己的真名不是 Red",
-   "anchor": "My name isn’t Red.",
-   "start": 2357,
-   "end": 2375
-  },
-  {
-   "fact": "她说出真名 Imogen，承认来 Swallowtail 是为了躲藏",
-   "anchor": "It’s…Imogen.",
+   "fact": "她坦白真名 Imogen，受邀来 Swallowtail 实为找地方躲藏",
+   "anchor": "It’s…Imogen. I came to Swallowtail on an invitation",
    "start": 2488,
-   "end": 2500
+   "end": 2539
   },
   {
-   "fact": "她低声承认自己杀了一个人",
-   "anchor": "I killed a man.",
+   "fact": "她说 Hazel 失踪、Sasha 会殴打不服从的女人",
+   "anchor": "And Sasha? She beats these women if they don’t obey.",
+   "start": 2701,
+   "end": 2753
+  },
+  {
+   "fact": "她两次说出「I killed a man」，第一次声音极低",
+   "anchor": "I killed a man.” My voice is barely a whisper.",
    "start": 3532,
-   "end": 3547
+   "end": 3578
   },
   {
-   "fact": "她说那是故意的，不是意外",
-   "anchor": "I did it on purpose.",
-   "start": 4793,
-   "end": 4813
+   "fact": "她说遇到 Tatum 时自己在地下拳场工作",
+   "anchor": "When I met Tatum, I was working at an underground fight club.",
+   "start": 4578,
+   "end": 4639
   },
   {
-   "fact": "Hunter 提出让当律师的姐姐帮她",
-   "anchor": "She’s a lawyer, remember?",
-   "start": 5482,
-   "end": 5507
+   "fact": "她拒绝报警，因为她是故意杀人、当时醉酒吸毒但清醒",
+   "anchor": "Because I did it on purpose. I was drunk, I was high",
+   "start": 4785,
+   "end": 4837
   },
   {
-   "fact": "她答应帮忙救那些女人，条件是她跑时别追",
+   "fact": "她答应帮忙救人，条件是 Hunter 见她跑时不要追",
    "anchor": "When you see me run, don’t chase after me.",
    "start": 6118,
    "end": 6160
-  },
-  {
-   "fact": "她纠正说只有一条命有危险——他的",
-   "anchor": "Yours.",
-   "start": 6366,
-   "end": 6372
   }
  ]
 }

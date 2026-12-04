@@ -4,64 +4,52 @@
  "text": "notes/books/novels/what-the-chrysalis-keeps-by-mica-merrill-rice/text/ch29_chapter_29.txt",
  "facts": [
   {
-   "fact": "Sevrin 反唇相讥：至少我没杀人",
-   "anchor": "At least I didn’t murder someone.",
-   "start": 1132,
-   "end": 1165
+   "fact": "Sevrin 回房后，她当面戳穿白天树林里的事，并威胁要告诉 Hazel",
+   "anchor": "I saw you coming out of the woods today. I heard you fucking Jayden.",
+   "start": 798,
+   "end": 866
   },
   {
-   "fact": "她发现 Sevrin 翻过她的东西，偷了藏在床垫里的手机",
-   "anchor": "She went through my things!",
-   "start": 2147,
-   "end": 2174
+   "fact": "Sevrin 反击说她杀过一个男人，还说自己不会为别的女人杀人",
+   "anchor": "You. The man you murdered.",
+   "start": 1259,
+   "end": 1285
   },
   {
-   "fact": "Sevrin 把手机还给她，说会替她保密",
-   "anchor": "your secret is safe with me",
-   "start": 2437,
-   "end": 2464
+   "fact": "Sevrin 承认翻过她的东西，从衬衫口袋掏出她的手机",
+   "anchor": "she says, pulling it out of her shirt pocket",
+   "start": 2354,
+   "end": 2398
   },
   {
-   "fact": "她威胁 Sevrin 再碰她的东西就杀了她",
+   "fact": "她夺回手机，警告 Sevrin 再碰她东西就杀了她",
    "anchor": "Or I’ll kill you, too.",
    "start": 2679,
    "end": 2701
   },
   {
-   "fact": "Sevrin 说白天守规矩，晚上就做我们中的一个",
+   "fact": "Sevrin 给出规矩：白天守规矩，晚上跟她们混成一体",
    "anchor": "By day you follow the rules. By night, you become one of us.",
    "start": 3425,
    "end": 3485
   },
   {
-   "fact": "她给 Taryn 发短信说自己融不进去",
-   "anchor": "i don’t fit in here.",
-   "start": 4140,
-   "end": 4160
+   "fact": "Hazel 把台灯翻过来露出暗格，里面塞着一袋白色粉末",
+   "anchor": "turning it over to reveal a hidden compartment",
+   "start": 5492,
+   "end": 5538
   },
   {
-   "fact": "Hazel 说 Jayden 答应有一天要娶她",
-   "anchor": "He said he’s gonna marry me one day!",
-   "start": 6404,
-   "end": 6440
+   "fact": "Hazel 宣布 Jayden 说将来要娶她",
+   "anchor": "gonna marry me one day",
+   "start": 6417,
+   "end": 6439
   },
   {
-   "fact": "Sevrin 当众说男人在床上说的话全是放屁",
-   "anchor": "he’s full of shit",
-   "start": 7498,
-   "end": 7515
-  },
-  {
-   "fact": "她吸了可卡因、喝了苦艾酒，跟着喊「姐妹一辈子」",
-   "anchor": "Sisters for life!",
-   "start": 10066,
-   "end": 10083
-  },
-  {
-   "fact": "她第一次让愧疚飞走，哪怕只有片刻",
-   "anchor": "I allow my guilt to fly away",
-   "start": 10370,
-   "end": 10398
+   "fact": "她闭眼吸下可卡因，又喝掉苦艾酒，跟着喊「Sisters for life」",
+   "anchor": "I close my eyes and inhale.",
+   "start": 9320,
+   "end": 9347
   }
  ]
 }

@@ -4,52 +4,52 @@
  "text": "notes/books/novels/what-the-chrysalis-keeps-by-mica-merrill-rice/text/ch43_chapter_43.txt",
  "facts": [
   {
-   "fact": "Fiona 叫醒两人：要么跟我走，要么留下等死",
-   "anchor": "You either come with me, or you stay here and die.",
-   "start": 601,
-   "end": 651
+   "fact": "叙述者打开旧房间门锁，Annabelle 与 Tatum 从床上惊醒",
+   "anchor": "I unlock the door, flip the switch, and find Annabelle and Tatum",
+   "start": 155,
+   "end": 219
   },
   {
-   "fact": "Tatum 问其他人怎么办，她答「没有别人了」",
+   "fact": "Tatum 问其他女人怎么办，叙述者回答「没有其他人」",
    "anchor": "There are no others.",
    "start": 1284,
    "end": 1304
   },
   {
-   "fact": "她看着 Monarch Society 烧成灰",
-   "anchor": "Monarch Society",
-   "start": 1878,
-   "end": 1893
+   "fact": "叙述者把火伸进汽油，火立刻烧起并窜过厨房与走廊",
+   "anchor": "I lower the flame down into the gasoline. The fire immediately takes hold",
+   "start": 1308,
+   "end": 1381
   },
   {
-   "fact": "他们在加油站抢了一个男人的本田轿车",
-   "anchor": "a Honda sedan",
-   "start": 3370,
-   "end": 3383
+   "fact": "车驶出大门时，身后的 Monarch Society（丑闻与奖杯）在燃烧",
+   "anchor": "We drive past them, as Monarch Society—the scandals, the trophies",
+   "start": 1855,
+   "end": 1920
   },
   {
-   "fact": "收音机里正在播 Alice 与 Flynn O’Neill 谈 Swallowtail 酒庄",
-   "anchor": "Swallowtail Winery",
-   "start": 4078,
-   "end": 4096
+   "fact": "在加油站，她从手套箱拿走一把枪、一瓶威士忌和一些现金",
+   "anchor": "In the glove box I find a gun, a flask of whiskey, and some cash.",
+   "start": 3191,
+   "end": 3256
   },
   {
-   "fact": "广播说 Swallowtail 在 Route 9W、Claiborne 以北",
-   "anchor": "just north of Claiborne",
-   "start": 4478,
-   "end": 4501
+   "fact": "男子一踏进店，三人就扑向他的 Honda，Tatum 挂挡驶离",
+   "anchor": "The second he sets foot inside; we descend upon the Honda.",
+   "start": 3657,
+   "end": 3715
   },
   {
-   "fact": "她告诉 Tatum「Fiona 死了」",
-   "anchor": "Fiona is dead.",
-   "start": 4919,
-   "end": 4933
+   "fact": "广播中 Alice 与 Flynn 介绍 Swallowtail 位于 9W、Claiborne 以北",
+   "anchor": "off of Route 9W, just north of Claiborne in beautiful Hudson Valley",
+   "start": 4461,
+   "end": 4528
   },
   {
-   "fact": "结尾她举起 Sasha 的银护套，宣告「我是 Sasha」",
-   "anchor": "I am Sasha.",
-   "start": 5585,
-   "end": 5596
+   "fact": "她对 Tatum 说「Fiona 已死」，不再用这个名字",
+   "anchor": "I said, Fiona is dead.",
+   "start": 4971,
+   "end": 4993
   }
  ]
 }

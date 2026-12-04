@@ -4,64 +4,52 @@
  "text": "notes/books/novels/what-the-chrysalis-keeps-by-mica-merrill-rice/text/ch45_chapter_45.txt",
  "facts": [
   {
-   "fact": "她醒来发现自己和 Annabelle 被绑着，Sasha 也被吊在横梁下",
-   "anchor": "Sasha’s silhouette is chained from the rafters.",
-   "start": 324,
-   "end": 371
+   "fact": "Imogen 醒来嘴被塞住，手指与 Annabelle 的手绑在一起",
+   "anchor": "My fingers are intertwined with hands that are not mine, clammy and hot.",
+   "start": 209,
+   "end": 281
   },
   {
-   "fact": "她握紧 Annabelle 的手，确认她还活着",
-   "anchor": "I gently squeeze Annabelle’s hand",
-   "start": 568,
-   "end": 601
+   "fact": "Sasha 被铁链吊在房梁上，身体抽动、链子作响",
+   "anchor": "Her body twitches and rattles at the chains.",
+   "start": 372,
+   "end": 416
   },
   {
-   "fact": "罩袍女人摘下兜帽，露出一张威尼斯面具",
-   "anchor": "a Venetian mask",
-   "start": 1328,
-   "end": 1343
-  },
-  {
-   "fact": "她认出这是 Tony 带去拳场的那个女人",
-   "anchor": "The woman that Tony brought to the fight club",
+   "fact": "兜帽女人摘下兜帽露出威尼斯面具，是 Tony 带去搏击俱乐部的女人",
+   "anchor": "The woman that Tony brought to the fight club the night I lost.",
    "start": 1347,
-   "end": 1392
+   "end": 1410
   },
   {
-   "fact": "女人一刀刺进 Tatum 的喉咙底部",
-   "anchor": "She plunges a knife through the bottom of Tatum’s throat.",
-   "start": 2361,
-   "end": 2418
+   "fact": "女人把刀刺进 Tatum 喉底并推得更深",
+   "anchor": "Tatum tosses her arms up, and the woman pushes it deeper.",
+   "start": 2421,
+   "end": 2478
   },
   {
-   "fact": "女人对 Sasha 说：得了，Fiona",
-   "anchor": "Oh come now, Fiona.",
-   "start": 3141,
-   "end": 3160
+   "fact": "女人对 Sasha 说「你只看到你想看到的，Fiona」，揭示她就是 Fiona",
+   "anchor": "You only see what you want to see, Fiona.",
+   "start": 3729,
+   "end": 3770
   },
   {
-   "fact": "女人说她曾试图烧死自己，而自己总是快她一步",
+   "fact": "女人说她曾被 Fiona 试图烧死，却总比 Fiona 快一步",
    "anchor": "You tried to burn me to the ground.",
    "start": 3360,
    "end": 3395
   },
   {
-   "fact": "女人说真相一直住在她的屋檐下",
-   "anchor": "The truth has been living under your roof.",
-   "start": 3794,
-   "end": 3836
+   "fact": "她脑中闪回音乐、碎玻璃、手上的血与注视的眼睛",
+   "anchor": "Music plays. Glass shattered. Blood on my hands. And the eyes, they watch me.",
+   "start": 3964,
+   "end": 4041
   },
   {
-   "fact": "女人丢下一句「处理掉这个」，记忆随之闪回",
-   "anchor": "Take care of this.",
-   "start": 4101,
-   "end": 4119
-  },
-  {
-   "fact": "结尾她回到那一夜，看见了「她」",
-   "anchor": "And I see her.",
-   "start": 4281,
-   "end": 4295
+   "fact": "被遗忘的记忆涌回那晚门被拉开的一刻",
+   "anchor": "My mind is a deluge of forgotten memories, taking me back to that night.",
+   "start": 4170,
+   "end": 4242
   }
  ]
 }
