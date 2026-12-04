@@ -1,0 +1,295 @@
+{
+ "chapter": 37,
+ "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/when-the-light-returns-by-joanna-ruth-meyer/ch37 chapter twenty one ballast.md",
+ "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/when-the-light-returns-by-joanna-ruth-meyer/text/ch37_chapter_twenty_one_ballast.txt",
+ "verdict": "ok",
+ "quotes": [
+  {
+   "block": "原句1",
+   "no": 1,
+   "segments": [
+    {
+     "text": "There is blood on the floor of the queen’s parlor, more blood on the strange glass chair that sits against a curved wind",
+     "ok": true,
+     "pos": 93
+    }
+   ],
+   "words": 33
+  },
+  {
+   "block": "原句2",
+   "no": 2,
+   "segments": [
+    {
+     "text": "“Has it not happened for you yet?” says Valrún. “Tiresome. At some point, when you find yourself unoccupied, do report t",
+     "ok": true,
+     "pos": 596
+    }
+   ],
+   "words": 26
+  },
+  {
+   "block": "原句3",
+   "no": 3,
+   "segments": [
+    {
+     "text": "I find myself lifted in my jar into the queen’s view. She takes the jar from Adriel, and at once unscrews the lid fully ",
+     "ok": true,
+     "pos": 1034
+    }
+   ],
+   "words": 46
+  },
+  {
+   "block": "原句4",
+   "no": 4,
+   "segments": [
+    {
+     "text": "“I want an army,” I tell her frankly, “to drive the Aeronans out of my country.” “It isn’t your country anymore,” says V",
+     "ok": true,
+     "pos": 2759
+    }
+   ],
+   "words": 30
+  },
+  {
+   "block": "原句5",
+   "no": 5,
+   "segments": [
+    {
+     "text": "“Tenebris,” I tell her, “and the labyrinth that runs beneath the mountains. Have you ever seen the cities that our peopl",
+     "ok": true,
+     "pos": 3121
+    }
+   ],
+   "words": 32
+  },
+  {
+   "block": "原句6",
+   "no": 6,
+   "segments": [
+    {
+     "text": "“Not if they have found a way to nullify it.” Valrún jerks up from her chair, which causes Brandr to startle backward. S",
+     "ok": true,
+     "pos": 3906
+    }
+   ],
+   "words": 44
+  },
+  {
+   "block": "原句7",
+   "no": 7,
+   "segments": [
+    {
+     "text": "There is no way out of this glass prison—it has no door, and neither walls nor window will break, no matter what I hurl ",
+     "ok": true,
+     "pos": 5423
+    }
+   ],
+   "words": 34
+  },
+  {
+   "block": "原句8",
+   "no": 8,
+   "segments": [
+    {
+     "text": "I sink onto the bed and tilt my head back against the wall—gently, because of where I whacked it before. It’s then I fin",
+     "ok": true,
+     "pos": 5595
+    }
+   ],
+   "words": 42
+  }
+ ],
+ "blocks": [
+  {
+   "block": "原句1",
+   "cjk": {
+    "中文理解": 47,
+    "关键词": 0,
+    "为什么这样写": 86,
+    "读者视角提示": 24
+   },
+   "cjk_ratio": {
+    "中文理解": 0.92,
+    "关键词": 0.0,
+    "为什么这样写": 0.77,
+    "读者视角提示": 0.92
+   }
+  },
+  {
+   "block": "原句2",
+   "cjk": {
+    "中文理解": 31,
+    "关键词": 0,
+    "为什么这样写": 65,
+    "读者视角提示": 22
+   },
+   "cjk_ratio": {
+    "中文理解": 0.67,
+    "关键词": 0.0,
+    "为什么这样写": 0.83,
+    "读者视角提示": 0.81
+   }
+  },
+  {
+   "block": "原句3",
+   "cjk": {
+    "中文理解": 60,
+    "关键词": 0,
+    "为什么这样写": 76,
+    "读者视角提示": 19
+   },
+   "cjk_ratio": {
+    "中文理解": 0.73,
+    "关键词": 0.0,
+    "为什么这样写": 0.79,
+    "读者视角提示": 0.83
+   }
+  },
+  {
+   "block": "原句4",
+   "cjk": {
+    "中文理解": 45,
+    "关键词": 0,
+    "为什么这样写": 86,
+    "读者视角提示": 25
+   },
+   "cjk_ratio": {
+    "中文理解": 0.62,
+    "关键词": 0.0,
+    "为什么这样写": 0.91,
+    "读者视角提示": 0.74
+   }
+  },
+  {
+   "block": "原句5",
+   "cjk": {
+    "中文理解": 42,
+    "关键词": 0,
+    "为什么这样写": 76,
+    "读者视角提示": 22
+   },
+   "cjk_ratio": {
+    "中文理解": 0.7,
+    "关键词": 0.0,
+    "为什么这样写": 0.86,
+    "读者视角提示": 0.85
+   }
+  },
+  {
+   "block": "原句6",
+   "cjk": {
+    "中文理解": 50,
+    "关键词": 0,
+    "为什么这样写": 74,
+    "读者视角提示": 16
+   },
+   "cjk_ratio": {
+    "中文理解": 0.71,
+    "关键词": 0.0,
+    "为什么这样写": 0.83,
+    "读者视角提示": 0.8
+   }
+  },
+  {
+   "block": "原句7",
+   "cjk": {
+    "中文理解": 41,
+    "关键词": 0,
+    "为什么这样写": 61,
+    "读者视角提示": 31
+   },
+   "cjk_ratio": {
+    "中文理解": 0.89,
+    "关键词": 0.0,
+    "为什么这样写": 0.81,
+    "读者视角提示": 0.76
+   }
+  },
+  {
+   "block": "原句8",
+   "cjk": {
+    "中文理解": 51,
+    "关键词": 0,
+    "为什么这样写": 95,
+    "读者视角提示": 17
+   },
+   "cjk_ratio": {
+    "中文理解": 0.73,
+    "关键词": 0.0,
+    "为什么这样写": 0.89,
+    "读者视角提示": 0.68
+   }
+  }
+ ],
+ "form": {
+  "h1": "37. Chapter Twenty-One: Ballast",
+  "h1_shape_ok": true,
+  "nav_count": 5,
+  "nav_count_ok": true,
+  "nav_counts": [
+   5
+  ],
+  "nav_missing": [],
+  "subitems_modal": [
+   "中文理解",
+   "关键词",
+   "为什么这样写",
+   "读者视角提示"
+  ],
+  "blocks": 8,
+  "block_median": 7.0,
+  "block_range": [
+   3,
+   13
+  ],
+  "profile": "novels",
+  "profile_subitems": [
+   "中文理解",
+   "关键词",
+   "为什么这样写",
+   "读者视角提示"
+  ],
+  "profile_optional": [
+   "句子结构"
+  ],
+  "baseline": "book"
+ },
+ "counts": {
+  "blocks": 8,
+  "quote_long": 0,
+  "segments": 8,
+  "segment_miss": 0,
+  "struct_bad": 0,
+  "empty_quote": 0,
+  "keyword_bad": 0,
+  "cjk_low": 0,
+  "template": 0,
+  "keyword_long": 0,
+  "hole": 0,
+  "block_count": 0,
+  "words": 1092,
+  "block_target": [
+   2,
+   3
+  ],
+  "block_hint": ""
+ },
+ "block_limit": {
+  "lo": 2,
+  "hi": 15,
+  "basis": "本书 81 章中位 7、最高 13（同类书按本书分布判）"
+ },
+ "issues": {
+  "struct": [],
+  "empty_quote": [],
+  "keyword": [],
+  "cjk": [],
+  "quote_long": [],
+  "template": [],
+  "keyword_long": [],
+  "hole": [],
+  "block_count": []
+ }
+}

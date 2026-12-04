@@ -1,0 +1,50 @@
+{
+ "book": "when-the-light-returns-by-joanna-ruth-meyer",
+ "chapter": "ch11",
+ "text": "notes/books/novels/when-the-light-returns-by-joanna-ruth-meyer/text/ch11_four_months_ago_saga.txt",
+ "r1_mode": "production pre-md suread (authored from text before md); trimmed to <=8",
+ "facts": [
+  {
+   "fact": "四个月前，Saga 回到 Staltoria City 时正下雨；她本想看阳光下的望楼和金矛尖，眼前的城却阴沉、旗帜像送葬者一样低垂。",
+   "anchor": "It’s raining when we reach Staltoria City.",
+   "start": 90,
+   "end": 132
+  },
+  {
+   "fact": "她把大部分军队留在 Tenebris 给 Vil，只带两打士兵回 Skaanda，其中包括 Pala 与 Leifur。",
+   "anchor": "I took only two dozen soldiers back with me, among them Pala and Leifur.",
+   "start": 599,
+   "end": 671
+  },
+  {
+   "fact": "想到 Brynja 她仍介于受伤与失落之间：她以为 Brynja 是最好的朋友，可 Brynja 骗了她三年，没告诉她真实身份。",
+   "anchor": "she lied to me about who she was for three years",
+   "start": 1153,
+   "end": 1201
+  },
+  {
+   "fact": "她离开 Staltoria 已经九个月——同行的是 Pala、Leifur、Vil、Indridi 和 Brynja。",
+   "anchor": "it’s been nine months since I left Staltoria with Pala and Leifur and Vil and Indridi",
+   "start": 1473,
+   "end": 1558
+  },
+  {
+   "fact": "城里几乎走到一半，她才注意到每家门前挂的灰旗、窗台上被雨打成糊的灰烬——灰色是死亡女神的颜色。",
+   "anchor": "the gray banners draped in every doorway, the ashes smeared on windowsills turned to paste in the rain",
+   "start": 1761,
+   "end": 1863
+  },
+  {
+   "fact": "迎接她的是父母的首席顾问 Elíndis：年近六十、身板笔直如矛杆，从头到脚一身灰，脸上蒙着灰纱。",
+   "anchor": "She’s dressed all in gray, from her robes to her shoes to the veil draped over her face.",
+   "start": 4026,
+   "end": 4114
+  },
+  {
+   "fact": "Elíndis 跪下向她行礼，告诉她：她的父母死了，她现在是 Skaanda 的女王。",
+   "anchor": "my parents are dead and I am queen of Skaanda",
+   "start": 4514,
+   "end": 4559
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "book": "when-the-light-returns-by-joanna-ruth-meyer",
+ "chapter": "ch02",
+ "text": "notes/books/novels/when-the-light-returns-by-joanna-ruth-meyer/text/ch02_chapter_one_ballast.txt",
+ "r1_mode": "production pre-md suread (authored from text before md); trimmed to <=8",
+ "facts": [
+  {
+   "fact": "开篇：Ballast 被一只手唤醒，醒来瞬间仍陷在恐惧里，左眼像被白光刺穿般剧痛；随后他想起父亲已经不在了，痛与恐惧只是回声。",
+   "anchor": "a white, blinding agony spearing through my left eye",
+   "start": 219,
+   "end": 271
+  },
+  {
+   "fact": "Brynja 睡在他床上，白发凌乱、肩上有疤和雀斑；她说「你替我值了这一班」（轮到他做噩梦），并把手放进他掌心。",
+   "anchor": "“You took my turn,” she says lightly.",
+   "start": 865,
+   "end": 902
+  },
+  {
+   "fact": "他的左眼已经没了；Brynja 吻他眼窝上方的眉骨，说「你安全了，Bal」。",
+   "anchor": "She kisses my brow, the ridge just above the eye that is no longer there.",
+   "start": 1374,
+   "end": 1447
+  },
+  {
+   "fact": "Finnur 自任他的管家：十六岁、额上戴 Iljaria 式多彩棱镜宝石、手臂开始纹身，且拒绝称他 Your Majesty。",
+   "anchor": "Finnur appointed himself my steward when I became king of Daeros.",
+   "start": 4130,
+   "end": 4195
+  },
+  {
+   "fact": "Aerona 皇帝 Junius 在大厅当众给最后通牒：交出水王冠、协助和平移交，就允许他活；否则开战、战败后以父亲战争罪之名公开处死。",
+   "anchor": "Relinquish your crown and aid in a peaceful transition of power, upon which I will allow you to live.",
+   "start": 10097,
+   "end": 10198
+  },
+  {
+   "fact": "他本要说出拒绝的话，却被 Brynja 的心灵魔法改口，当众接受「仁慈」并交出水王冠。",
+   "anchor": "She’s been in my mind, twisting my words from planned defiance to pathetic consent.",
+   "start": 12565,
+   "end": 12648
+  },
+  {
+   "fact": "Brynja 的旧身份是伪装：她不是被父亲强掳的 Skaanda 女子，而是自愿前来的 Iljaria 间谍；她曾把 Daeros 的控制权交给哥哥 Prism Master。",
+   "anchor": "not Brynja from Skaanda, whom my father had held captive against her will, but Brynja from Iljaria, a spy for her people, there of her own accord",
+   "start": 14568,
+   "end": 14713
+  },
+  {
+   "fact": "章末：他帮她把被封住的魔法找回来，却从没想过她会把魔法用在他身上。",
+   "anchor": "Despite everything, I never really thought she would use it on me.",
+   "start": 14942,
+   "end": 15008
+  }
+ ]
+}

@@ -1,0 +1,403 @@
+{
+ "chapter": 72,
+ "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/when-the-light-returns-by-joanna-ruth-meyer/ch72 chapter forty brynja.md",
+ "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/when-the-light-returns-by-joanna-ruth-meyer/text/ch72_chapter_forty_brynja.txt",
+ "verdict": "ok",
+ "quotes": [
+  {
+   "block": "原句1",
+   "no": 1,
+   "segments": [
+    {
+     "text": "I am thrown back to three years ago, battling cave demons in the dark. Only now the demons are made of fire and earth an",
+     "ok": true,
+     "pos": 88
+    }
+   ],
+   "words": 52
+  },
+  {
+   "block": "原句2",
+   "no": 2,
+   "segments": [
+    {
+     "text": "But I do not like him in this form. I try to speak to him, to reach into his mind, but I read only darkness there, want ",
+     "ok": true,
+     "pos": 644
+    }
+   ],
+   "words": 31
+  },
+  {
+   "block": "原句3",
+   "no": 3,
+   "segments": [
+    {
+     "text": "I catch hold of the White magic in her mind, and I pull it free, sending it swiftly into the White Lady, who waits on th",
+     "ok": true,
+     "pos": 1131
+    }
+   ],
+   "words": 54
+  },
+  {
+   "block": "原句4",
+   "no": 4,
+   "segments": [
+    {
+     "text": "I wrench both of us into his mind. I am standing on a rock ledge jutting out over miles and miles of undulating green fo",
+     "ok": true,
+     "pos": 2740
+    }
+   ],
+   "words": 75
+  },
+  {
+   "block": "原句5",
+   "no": 5,
+   "segments": [
+    {
+     "text": "“I don’t know how to save you,” he says. “I don’t know how to stop her.” “We’re saving each other,” I reply. “We’ll stop",
+     "ok": true,
+     "pos": 3285
+    }
+   ],
+   "words": 66
+  },
+  {
+   "block": "原句6",
+   "no": 6,
+   "segments": [
+    {
+     "text": "He does turn aside then, lifting his free hand to trace the curve of my cheek. “I’ve missed you, little schemer. And I l",
+     "ok": true,
+     "pos": 3592
+    }
+   ],
+   "words": 46
+  },
+  {
+   "block": "原句7",
+   "no": 7,
+   "segments": [
+    {
+     "text": "He crushes me against him and kisses me, his magic, his longing, lighting a fire in my veins. With an effort, I wrench t",
+     "ok": true,
+     "pos": 4056
+    }
+   ],
+   "words": 45
+  },
+  {
+   "block": "原句8",
+   "no": 8,
+   "segments": [
+    {
+     "text": "I move through the ruined garden and up to the crumbled remains of an archway that looks out into a whorling void. I can",
+     "ok": true,
+     "pos": 5870
+    }
+   ],
+   "words": 51
+  },
+  {
+   "block": "原句9",
+   "no": 9,
+   "segments": [
+    {
+     "text": "“A thief,” she says. “You stole the Bronze Lord’s power. You dared to make yourself the Bronze Lady. Dared to imagine yo",
+     "ok": true,
+     "pos": 6506
+    }
+   ],
+   "words": 46
+  },
+  {
+   "block": "原句10",
+   "no": 10,
+   "segments": [
+    {
+     "text": "“You have the power of one god; I have the power of eleven.” “Four,” I remind her. “You have the power of four.” “Even s",
+     "ok": true,
+     "pos": 6769
+    }
+   ],
+   "words": 49
+  },
+  {
+   "block": "原句11",
+   "no": 11,
+   "segments": [
+    {
+     "text": "I reach into the heart of her; I tug the cord of Red magic free and let it go. I reach again, with both hands, and grab ",
+     "ok": true,
+     "pos": 7277
+    }
+   ],
+   "words": 43
+  },
+  {
+   "block": "原句12",
+   "no": 12,
+   "segments": [
+    {
+     "text": "She bares her teeth at me. “Little fool,” she says, “there is nothing that can defeat the dark.” Her words are steeped i",
+     "ok": true,
+     "pos": 8127
+    }
+   ],
+   "words": 58
+  }
+ ],
+ "blocks": [
+  {
+   "block": "原句1",
+   "cjk": {
+    "中文理解": 57,
+    "关键词": 0,
+    "为什么这样写": 66,
+    "读者视角提示": 18
+   },
+   "cjk_ratio": {
+    "中文理解": 0.66,
+    "关键词": 0.0,
+    "为什么这样写": 0.72,
+    "读者视角提示": 0.72
+   }
+  },
+  {
+   "block": "原句2",
+   "cjk": {
+    "中文理解": 37,
+    "关键词": 0,
+    "为什么这样写": 73,
+    "读者视角提示": 23
+   },
+   "cjk_ratio": {
+    "中文理解": 0.88,
+    "关键词": 0.0,
+    "为什么这样写": 0.84,
+    "读者视角提示": 0.85
+   }
+  },
+  {
+   "block": "原句3",
+   "cjk": {
+    "中文理解": 55,
+    "关键词": 0,
+    "为什么这样写": 66,
+    "读者视角提示": 22
+   },
+   "cjk_ratio": {
+    "中文理解": 0.59,
+    "关键词": 0.0,
+    "为什么这样写": 0.86,
+    "读者视角提示": 0.61
+   }
+  },
+  {
+   "block": "原句4",
+   "cjk": {
+    "中文理解": 100,
+    "关键词": 0,
+    "为什么这样写": 92,
+    "读者视角提示": 22
+   },
+   "cjk_ratio": {
+    "中文理解": 0.83,
+    "关键词": 0.0,
+    "为什么这样写": 0.87,
+    "读者视角提示": 0.81
+   }
+  },
+  {
+   "block": "原句5",
+   "cjk": {
+    "中文理解": 86,
+    "关键词": 0,
+    "为什么这样写": 75,
+    "读者视角提示": 23
+   },
+   "cjk_ratio": {
+    "中文理解": 0.7,
+    "关键词": 0.0,
+    "为什么这样写": 0.86,
+    "读者视角提示": 0.82
+   }
+  },
+  {
+   "block": "原句6",
+   "cjk": {
+    "中文理解": 58,
+    "关键词": 0,
+    "为什么这样写": 97,
+    "读者视角提示": 20
+   },
+   "cjk_ratio": {
+    "中文理解": 0.75,
+    "关键词": 0.0,
+    "为什么这样写": 0.86,
+    "读者视角提示": 0.83
+   }
+  },
+  {
+   "block": "原句7",
+   "cjk": {
+    "中文理解": 68,
+    "关键词": 0,
+    "为什么这样写": 68,
+    "读者视角提示": 26
+   },
+   "cjk_ratio": {
+    "中文理解": 0.83,
+    "关键词": 0.0,
+    "为什么这样写": 0.83,
+    "读者视角提示": 0.84
+   }
+  },
+  {
+   "block": "原句8",
+   "cjk": {
+    "中文理解": 76,
+    "关键词": 0,
+    "为什么这样写": 66,
+    "读者视角提示": 14
+   },
+   "cjk_ratio": {
+    "中文理解": 0.84,
+    "关键词": 0.0,
+    "为什么这样写": 0.77,
+    "读者视角提示": 0.78
+   }
+  },
+  {
+   "block": "原句9",
+   "cjk": {
+    "中文理解": 54,
+    "关键词": 0,
+    "为什么这样写": 67,
+    "读者视角提示": 23
+   },
+   "cjk_ratio": {
+    "中文理解": 0.61,
+    "关键词": 0.0,
+    "为什么这样写": 0.83,
+    "读者视角提示": 0.88
+   }
+  },
+  {
+   "block": "原句10",
+   "cjk": {
+    "中文理解": 62,
+    "关键词": 0,
+    "为什么这样写": 67,
+    "读者视角提示": 19
+   },
+   "cjk_ratio": {
+    "中文理解": 0.74,
+    "关键词": 0.0,
+    "为什么这样写": 0.87,
+    "读者视角提示": 0.79
+   }
+  },
+  {
+   "block": "原句11",
+   "cjk": {
+    "中文理解": 41,
+    "关键词": 0,
+    "为什么这样写": 75,
+    "读者视角提示": 14
+   },
+   "cjk_ratio": {
+    "中文理解": 0.67,
+    "关键词": 0.0,
+    "为什么这样写": 0.77,
+    "读者视角提示": 0.78
+   }
+  },
+  {
+   "block": "原句12",
+   "cjk": {
+    "中文理解": 68,
+    "关键词": 0,
+    "为什么这样写": 69,
+    "读者视角提示": 21
+   },
+   "cjk_ratio": {
+    "中文理解": 0.74,
+    "关键词": 0.0,
+    "为什么这样写": 0.83,
+    "读者视角提示": 0.91
+   }
+  }
+ ],
+ "form": {
+  "h1": "72. Chapter Forty: Brynja",
+  "h1_shape_ok": true,
+  "nav_count": 5,
+  "nav_count_ok": true,
+  "nav_counts": [
+   5
+  ],
+  "nav_missing": [],
+  "subitems_modal": [
+   "中文理解",
+   "关键词",
+   "为什么这样写",
+   "读者视角提示"
+  ],
+  "blocks": 12,
+  "block_median": 7.0,
+  "block_range": [
+   3,
+   13
+  ],
+  "profile": "novels",
+  "profile_subitems": [
+   "中文理解",
+   "关键词",
+   "为什么这样写",
+   "读者视角提示"
+  ],
+  "profile_optional": [
+   "句子结构"
+  ],
+  "baseline": "book"
+ },
+ "counts": {
+  "blocks": 12,
+  "quote_long": 0,
+  "segments": 12,
+  "segment_miss": 0,
+  "struct_bad": 0,
+  "empty_quote": 0,
+  "keyword_bad": 0,
+  "cjk_low": 0,
+  "template": 0,
+  "keyword_long": 0,
+  "hole": 0,
+  "block_count": 0,
+  "words": 1651,
+  "block_target": [
+   3,
+   5
+  ],
+  "block_hint": "块数 12 偏离本书常见区间 4–10（本书 81 章中位 7、最高 13（同类书按本书分布判））"
+ },
+ "block_limit": {
+  "lo": 2,
+  "hi": 15,
+  "basis": "本书 81 章中位 7、最高 13（同类书按本书分布判）"
+ },
+ "issues": {
+  "struct": [],
+  "empty_quote": [],
+  "keyword": [],
+  "cjk": [],
+  "quote_long": [],
+  "template": [],
+  "keyword_long": [],
+  "hole": [],
+  "block_count": []
+ }
+}

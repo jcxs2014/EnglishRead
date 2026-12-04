@@ -1,0 +1,50 @@
+{
+ "book": "when-the-light-returns-by-joanna-ruth-meyer",
+ "chapter": "ch10",
+ "text": "notes/books/novels/when-the-light-returns-by-joanna-ruth-meyer/text/ch10_thirteen_years_ago_brynja.txt",
+ "r1_mode": "production pre-md suread (authored from text before md); trimmed to <=8",
+ "facts": [
+  {
+   "fact": "十三年前：年幼的 Brynja 站在姐姐 Lilja 的工坊门外犹豫，一手捧着花、一手握着一颗发亮的绿石。",
+   "anchor": "I hesitate outside of the door to my sister Lilja’s workshop",
+   "start": 102,
+   "end": 162
+  },
+  {
+   "fact": "绿石是她从海洞里捡的，被潮水磨得光滑明亮；花是山坡上野生的百合——和姐姐的名字一样。",
+   "anchor": "I found the stone in a sea cave, washed smooth and bright by the tide.",
+   "start": 379,
+   "end": 449
+  },
+  {
+   "fact": "她不敢进去，就用魔法把花和石头送进门，让它们飘到姐姐的工作台上。",
+   "anchor": "So I do it with my mind instead. I nudge open the door, unfold my hands, and send the lilies and the green stone to float inside",
+   "start": 744,
+   "end": 872
+  },
+  {
+   "fact": "Lilja 皱着眉责备她：你知道我讨厌你这样说话（用心灵传话）；张开嘴，用它——First Ones 给你嘴是有原因的。",
+   "anchor": "“You know I hate it when you talk like that. Open your mouth and use it, Brynja. The First Ones gave it to you for a reason.”",
+   "start": 1279,
+   "end": 1404
+  },
+  {
+   "fact": "Lilja 叹气：你的礼物冲进来，把我做了一周的机器撞散了；Brynja 立刻哭着道歉。",
+   "anchor": "“Your presents came barreling in and knocked apart the machine I’ve been building all week.”",
+   "start": 1445,
+   "end": 1537
+  },
+  {
+   "fact": "Lilja 软下来替她别好卷发：父母在王宫侍奉女王、Brandr 病后一直埋首书堆、我在工坊——你是厌倦了独自一人，对不对？",
+   "anchor": "you’re tired of being alone. Is that it?",
+   "start": 1968,
+   "end": 2008
+  },
+  {
+   "fact": "结尾：她在偶像般的姐姐身边帮忙修机器，这一刻她觉得快乐、觉得完整。",
+   "anchor": "I work beside the sister I idolize, and in this moment I feel happy. I feel whole.",
+   "start": 2305,
+   "end": 2387
+  }
+ ]
+}

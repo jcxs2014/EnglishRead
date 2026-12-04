@@ -1,0 +1,44 @@
+{
+ "book": "when-the-light-returns-by-joanna-ruth-meyer",
+ "chapter": "ch60",
+ "text": "notes/books/novels/when-the-light-returns-by-joanna-ruth-meyer/text/ch60_two_weeks_ago_vil.txt",
+ "r1_mode": "production pre-md suread (authored from text before md); trimmed to <=8",
+ "facts": [
+  {
+   "fact": "两周前：太阳升起时，第一波 Skaandan Fire 射向海面上闪光的魔法屏障。",
+   "anchor": "the first wave of Skaandan Fire is launched against the magical barrier",
+   "start": 98,
+   "end": 169
+  },
+  {
+   "fact": "有几秒他被突如其来的恐惧攫住：万一武器不管用，他所有的计划与承诺都成空话，他就辜负了 Aelia 与自己。",
+   "anchor": "For a few moments I’m gripped by sudden terror that the Skaandan Fire won’t work",
+   "start": 204,
+   "end": 284
+  },
+  {
+   "fact": "罐子撞上魔法盾炸开橙光，整面屏障碎成片，碎片像雨落在水面；他发出一声胜利的喊叫，把拳头举向空中。",
+   "anchor": "the whole thing fractures to pieces. The shards fall like rain on the water.",
+   "start": 482,
+   "end": 558
+  },
+  {
+   "fact": "Junius 与 Aelia 分站他两侧、戴金盔；Aelia 抓着她的手臂轻声说：强大的 Iljaria 就这样倒下了。",
+   "anchor": "“Thus mighty Iljaria falls,” she says quietly.",
+   "start": 860,
+   "end": 906
+  },
+  {
+   "fact": "他听见她没说出口的那句：我父亲就这样倒下了。",
+   "anchor": "I hear what she doesn’t say: Thus my father falls.",
+   "start": 909,
+   "end": 959
+  },
+  {
+   "fact": "如今挡在他与王冠之间、挡在 Aelia 与自由之间的东西已经不多了；他抓住她的手握紧，觉得神站在他们这边，对着太阳微笑。",
+   "anchor": "There is little, now, that stands between me and a crown.",
+   "start": 1121,
+   "end": 1178
+  }
+ ]
+}

@@ -1,0 +1,295 @@
+{
+ "chapter": 24,
+ "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/when-the-light-returns-by-joanna-ruth-meyer/ch24 chapter thirteen ballast.md",
+ "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/when-the-light-returns-by-joanna-ruth-meyer/text/ch24_chapter_thirteen_ballast.txt",
+ "verdict": "ok",
+ "quotes": [
+  {
+   "block": "原句1",
+   "no": 1,
+   "segments": [
+    {
+     "text": "I really don’t want to send the cat back to the palace with a message for Finnur. I’ve named him Hjarta, and he slept on",
+     "ok": true,
+     "pos": 93
+    }
+   ],
+   "words": 42
+  },
+  {
+   "block": "原句2",
+   "no": 2,
+   "segments": [
+    {
+     "text": "She slips into the lavatory to change out of her sleeping shift and comes back wearing a white gown I’ve never seen befo",
+     "ok": true,
+     "pos": 343
+    }
+   ],
+   "words": 47
+  },
+  {
+   "block": "原句3",
+   "no": 3,
+   "segments": [
+    {
+     "text": "She puts her hands on either side of my face, her eyes going hard as she traces the curve of my empty socket. You are go",
+     "ok": true,
+     "pos": 1324
+    }
+   ],
+   "words": 40
+  },
+  {
+   "block": "原句4",
+   "no": 4,
+   "segments": [
+    {
+     "text": "Past the door of the Skepna Conservatory is a forest. Yes, a forest. Birds twitter from the tops of trees, rabbits scamp",
+     "ok": true,
+     "pos": 2151
+    }
+   ],
+   "words": 37
+  },
+  {
+   "block": "原句5",
+   "no": 5,
+   "segments": [
+    {
+     "text": "Memory wrenches me backward, my father scraping the blue tattoos off my arm with a knife, trying to cut all traces of my",
+     "ok": true,
+     "pos": 3625
+    }
+   ],
+   "words": 60
+  },
+  {
+   "block": "原句6",
+   "no": 6,
+   "segments": [
+    {
+     "text": "The instructor calls us up one by one to make a fish jump out of the river. She’s furious with me when I make seven of t",
+     "ok": true,
+     "pos": 7894
+    }
+   ],
+   "words": 44
+  },
+  {
+   "block": "原句7",
+   "no": 7,
+   "segments": [
+    {
+     "text": "It’s not merely because she is beautiful—though she is—but her presence is somehow larger, more real than other people’s",
+     "ok": true,
+     "pos": 10258
+    }
+   ],
+   "words": 34
+  },
+  {
+   "block": "原句8",
+   "no": 8,
+   "segments": [
+    {
+     "text": "Her gown is blue, and I know that’s what I saw among the trees. Her feet are bare. She wears no gem on her brow. There’s",
+     "ok": true,
+     "pos": 10562
+    }
+   ],
+   "words": 37
+  }
+ ],
+ "blocks": [
+  {
+   "block": "原句1",
+   "cjk": {
+    "中文理解": 49,
+    "关键词": 0,
+    "为什么这样写": 81,
+    "读者视角提示": 27
+   },
+   "cjk_ratio": {
+    "中文理解": 0.74,
+    "关键词": 0.0,
+    "为什么这样写": 0.83,
+    "读者视角提示": 0.71
+   }
+  },
+  {
+   "block": "原句2",
+   "cjk": {
+    "中文理解": 51,
+    "关键词": 0,
+    "为什么这样写": 80,
+    "读者视角提示": 30
+   },
+   "cjk_ratio": {
+    "中文理解": 0.91,
+    "关键词": 0.0,
+    "为什么这样写": 0.71,
+    "读者视角提示": 0.88
+   }
+  },
+  {
+   "block": "原句3",
+   "cjk": {
+    "中文理解": 47,
+    "关键词": 0,
+    "为什么这样写": 100,
+    "读者视角提示": 31
+   },
+   "cjk_ratio": {
+    "中文理解": 0.8,
+    "关键词": 0.0,
+    "为什么这样写": 0.85,
+    "读者视角提示": 0.86
+   }
+  },
+  {
+   "block": "原句4",
+   "cjk": {
+    "中文理解": 44,
+    "关键词": 0,
+    "为什么这样写": 76,
+    "读者视角提示": 30
+   },
+   "cjk_ratio": {
+    "中文理解": 0.65,
+    "关键词": 0.0,
+    "为什么这样写": 0.8,
+    "读者视角提示": 0.81
+   }
+  },
+  {
+   "block": "原句5",
+   "cjk": {
+    "中文理解": 79,
+    "关键词": 0,
+    "为什么这样写": 110,
+    "读者视角提示": 31
+   },
+   "cjk_ratio": {
+    "中文理解": 0.85,
+    "关键词": 0.0,
+    "为什么这样写": 0.86,
+    "读者视角提示": 0.86
+   }
+  },
+  {
+   "block": "原句6",
+   "cjk": {
+    "中文理解": 57,
+    "关键词": 0,
+    "为什么这样写": 76,
+    "读者视角提示": 28
+   },
+   "cjk_ratio": {
+    "中文理解": 0.89,
+    "关键词": 0.0,
+    "为什么这样写": 0.8,
+    "读者视角提示": 0.8
+   }
+  },
+  {
+   "block": "原句7",
+   "cjk": {
+    "中文理解": 50,
+    "关键词": 0,
+    "为什么这样写": 73,
+    "读者视角提示": 34
+   },
+   "cjk_ratio": {
+    "中文理解": 0.85,
+    "关键词": 0.0,
+    "为什么这样写": 0.76,
+    "读者视角提示": 0.89
+   }
+  },
+  {
+   "block": "原句8",
+   "cjk": {
+    "中文理解": 50,
+    "关键词": 0,
+    "为什么这样写": 85,
+    "读者视角提示": 29
+   },
+   "cjk_ratio": {
+    "中文理解": 0.71,
+    "关键词": 0.0,
+    "为什么这样写": 0.75,
+    "读者视角提示": 0.81
+   }
+  }
+ ],
+ "form": {
+  "h1": "24. Chapter Thirteen: Ballast",
+  "h1_shape_ok": true,
+  "nav_count": 5,
+  "nav_count_ok": true,
+  "nav_counts": [
+   5
+  ],
+  "nav_missing": [],
+  "subitems_modal": [
+   "中文理解",
+   "关键词",
+   "为什么这样写",
+   "读者视角提示"
+  ],
+  "blocks": 8,
+  "block_median": 7.0,
+  "block_range": [
+   3,
+   13
+  ],
+  "profile": "novels",
+  "profile_subitems": [
+   "中文理解",
+   "关键词",
+   "为什么这样写",
+   "读者视角提示"
+  ],
+  "profile_optional": [
+   "句子结构"
+  ],
+  "baseline": "book"
+ },
+ "counts": {
+  "blocks": 8,
+  "quote_long": 0,
+  "segments": 8,
+  "segment_miss": 0,
+  "struct_bad": 0,
+  "empty_quote": 0,
+  "keyword_bad": 0,
+  "cjk_low": 0,
+  "template": 0,
+  "keyword_long": 0,
+  "hole": 0,
+  "block_count": 0,
+  "words": 2048,
+  "block_target": [
+   4,
+   6
+  ],
+  "block_hint": ""
+ },
+ "block_limit": {
+  "lo": 2,
+  "hi": 15,
+  "basis": "本书 81 章中位 7、最高 13（同类书按本书分布判）"
+ },
+ "issues": {
+  "struct": [],
+  "empty_quote": [],
+  "keyword": [],
+  "cjk": [],
+  "quote_long": [],
+  "template": [],
+  "keyword_long": [],
+  "hole": [],
+  "block_count": []
+ }
+}

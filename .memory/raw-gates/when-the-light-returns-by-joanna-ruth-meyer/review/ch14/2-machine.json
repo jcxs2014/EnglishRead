@@ -1,0 +1,349 @@
+{
+ "chapter": 14,
+ "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/when-the-light-returns-by-joanna-ruth-meyer/ch14 chapter eight brynja.md",
+ "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/when-the-light-returns-by-joanna-ruth-meyer/text/ch14_chapter_eight_brynja.txt",
+ "verdict": "ok",
+ "quotes": [
+  {
+   "block": "原句1",
+   "no": 1,
+   "segments": [
+    {
+     "text": "Jóvin unlocks the door and shoves me into the chamber beyond: a narrow room illuminated poorly with a single light globe",
+     "ok": true,
+     "pos": 1236
+    }
+   ],
+   "words": 56
+  },
+  {
+   "block": "原句2",
+   "no": 2,
+   "segments": [
+    {
+     "text": "I didn’t come all this way just to be locked in another cage. In the iron one, in Tenebris, I could see through the bars",
+     "ok": true,
+     "pos": 1555
+    }
+   ],
+   "words": 43
+  },
+  {
+   "block": "原句3",
+   "no": 3,
+   "segments": [
+    {
+     "text": "“The queen won’t leave you to die,” he says nonchalantly. He walks the short length of the room before settling on the g",
+     "ok": true,
+     "pos": 2230
+    }
+   ],
+   "words": 49
+  },
+  {
+   "block": "原句4",
+   "no": 4,
+   "segments": [
+    {
+     "text": "“You’re really powerful. Everyone knows that, even the Prism Master, though it took him a while to admit it was you who ",
+     "ok": true,
+     "pos": 2834
+    }
+   ],
+   "words": 34
+  },
+  {
+   "block": "原句5",
+   "no": 5,
+   "segments": [
+    {
+     "text": "“Do you know about Brandr?” I say at last, my voice hoarse. Her mouth goes grim. “That his true patron is the Ghost Lord",
+     "ok": true,
+     "pos": 9255
+    }
+   ],
+   "words": 32
+  },
+  {
+   "block": "原句6",
+   "no": 6,
+   "segments": [
+    {
+     "text": "“I cannot go against him,” she tells me quietly. “I cannot go against Valrún.” “Why?” I say to the table. I expect her t",
+     "ok": true,
+     "pos": 9479
+    }
+   ],
+   "words": 41
+  },
+  {
+   "block": "原句7",
+   "no": 7,
+   "segments": [
+    {
+     "text": "“When Hinrik died, I felt adrift. First Lilja, then you”—she looks away—“then my husband. Brandr would have killed me, t",
+     "ok": true,
+     "pos": 9979
+    }
+   ],
+   "words": 29
+  },
+  {
+   "block": "原句8",
+   "no": 8,
+   "segments": [
+    {
+     "text": "My mother rises from her chair, shuttering her thoughts from me, but not before I accidentally read the loudest ones: Sh",
+     "ok": true,
+     "pos": 12603
+    }
+   ],
+   "words": 46
+  },
+  {
+   "block": "原句9",
+   "no": 9,
+   "segments": [
+    {
+     "text": "“Oh, Brynja”—she sighs, stepping forward and locking the iron collar around my neck again—“the sooner you accept that Il",
+     "ok": true,
+     "pos": 13719
+    }
+   ],
+   "words": 32
+  },
+  {
+   "block": "原句10",
+   "no": 10,
+   "segments": [
+    {
+     "text": "“I’m sorry, Brynja,” she says. And then she leaves the glass prison, using her magic to pass through the wall. At least ",
+     "ok": true,
+     "pos": 14009
+    }
+   ],
+   "words": 57
+  }
+ ],
+ "blocks": [
+  {
+   "block": "原句1",
+   "cjk": {
+    "中文理解": 73,
+    "关键词": 0,
+    "为什么这样写": 84,
+    "读者视角提示": 38
+   },
+   "cjk_ratio": {
+    "中文理解": 0.78,
+    "关键词": 0.0,
+    "为什么这样写": 0.85,
+    "读者视角提示": 0.73
+   }
+  },
+  {
+   "block": "原句2",
+   "cjk": {
+    "中文理解": 62,
+    "关键词": 0,
+    "为什么这样写": 90,
+    "读者视角提示": 29
+   },
+   "cjk_ratio": {
+    "中文理解": 0.79,
+    "关键词": 0.0,
+    "为什么这样写": 0.83,
+    "读者视角提示": 0.81
+   }
+  },
+  {
+   "block": "原句3",
+   "cjk": {
+    "中文理解": 60,
+    "关键词": 0,
+    "为什么这样写": 71,
+    "读者视角提示": 32
+   },
+   "cjk_ratio": {
+    "中文理解": 0.8,
+    "关键词": 0.0,
+    "为什么这样写": 0.7,
+    "读者视角提示": 0.8
+   }
+  },
+  {
+   "block": "原句4",
+   "cjk": {
+    "中文理解": 40,
+    "关键词": 0,
+    "为什么这样写": 87,
+    "读者视角提示": 20
+   },
+   "cjk_ratio": {
+    "中文理解": 0.53,
+    "关键词": 0.0,
+    "为什么这样写": 0.82,
+    "读者视角提示": 0.69
+   }
+  },
+  {
+   "block": "原句5",
+   "cjk": {
+    "中文理解": 39,
+    "关键词": 0,
+    "为什么这样写": 83,
+    "读者视角提示": 28
+   },
+   "cjk_ratio": {
+    "中文理解": 0.59,
+    "关键词": 0.0,
+    "为什么这样写": 0.76,
+    "读者视角提示": 0.76
+   }
+  },
+  {
+   "block": "原句6",
+   "cjk": {
+    "中文理解": 51,
+    "关键词": 0,
+    "为什么这样写": 107,
+    "读者视角提示": 33
+   },
+   "cjk_ratio": {
+    "中文理解": 0.64,
+    "关键词": 0.0,
+    "为什么这样写": 0.88,
+    "读者视角提示": 0.75
+   }
+  },
+  {
+   "block": "原句7",
+   "cjk": {
+    "中文理解": 42,
+    "关键词": 0,
+    "为什么这样写": 95,
+    "读者视角提示": 33
+   },
+   "cjk_ratio": {
+    "中文理解": 0.58,
+    "关键词": 0.0,
+    "为什么这样写": 0.86,
+    "读者视角提示": 0.69
+   }
+  },
+  {
+   "block": "原句8",
+   "cjk": {
+    "中文理解": 65,
+    "关键词": 0,
+    "为什么这样写": 86,
+    "读者视角提示": 30
+   },
+   "cjk_ratio": {
+    "中文理解": 0.9,
+    "关键词": 0.0,
+    "为什么这样写": 0.8,
+    "读者视角提示": 0.83
+   }
+  },
+  {
+   "block": "原句9",
+   "cjk": {
+    "中文理解": 38,
+    "关键词": 0,
+    "为什么这样写": 101,
+    "读者视角提示": 34
+   },
+   "cjk_ratio": {
+    "中文理解": 0.49,
+    "关键词": 0.0,
+    "为什么这样写": 0.83,
+    "读者视角提示": 0.87
+   }
+  },
+  {
+   "block": "原句10",
+   "cjk": {
+    "中文理解": 70,
+    "关键词": 0,
+    "为什么这样写": 94,
+    "读者视角提示": 37
+   },
+   "cjk_ratio": {
+    "中文理解": 0.8,
+    "关键词": 0.0,
+    "为什么这样写": 0.82,
+    "读者视角提示": 0.84
+   }
+  }
+ ],
+ "form": {
+  "h1": "14. Chapter Eight: Brynja",
+  "h1_shape_ok": true,
+  "nav_count": 5,
+  "nav_count_ok": true,
+  "nav_counts": [
+   5
+  ],
+  "nav_missing": [],
+  "subitems_modal": [
+   "中文理解",
+   "关键词",
+   "为什么这样写",
+   "读者视角提示"
+  ],
+  "blocks": 10,
+  "block_median": 7.0,
+  "block_range": [
+   3,
+   13
+  ],
+  "profile": "novels",
+  "profile_subitems": [
+   "中文理解",
+   "关键词",
+   "为什么这样写",
+   "读者视角提示"
+  ],
+  "profile_optional": [
+   "句子结构"
+  ],
+  "baseline": "book"
+ },
+ "counts": {
+  "blocks": 10,
+  "quote_long": 0,
+  "segments": 10,
+  "segment_miss": 0,
+  "struct_bad": 0,
+  "empty_quote": 0,
+  "keyword_bad": 0,
+  "cjk_low": 0,
+  "template": 0,
+  "keyword_long": 0,
+  "hole": 0,
+  "block_count": 0,
+  "words": 2764,
+  "block_target": [
+   5,
+   9
+  ],
+  "block_hint": ""
+ },
+ "block_limit": {
+  "lo": 2,
+  "hi": 15,
+  "basis": "本书 81 章中位 7、最高 13（同类书按本书分布判）"
+ },
+ "issues": {
+  "struct": [],
+  "empty_quote": [],
+  "keyword": [],
+  "cjk": [],
+  "quote_long": [],
+  "template": [],
+  "keyword_long": [],
+  "hole": [],
+  "block_count": []
+ }
+}

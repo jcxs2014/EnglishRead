@@ -1,0 +1,295 @@
+{
+ "chapter": 39,
+ "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/when-the-light-returns-by-joanna-ruth-meyer/ch39 two days ago saga.md",
+ "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/when-the-light-returns-by-joanna-ruth-meyer/text/ch39_two_days_ago_saga.txt",
+ "verdict": "ok",
+ "quotes": [
+  {
+   "block": "原句1",
+   "no": 1,
+   "segments": [
+    {
+     "text": "It’s strange, being alone with Leifur. Largely because it’s not really strange at all. I am easy in his company, I feel ",
+     "ok": true,
+     "pos": 72
+    }
+   ],
+   "words": 44
+  },
+  {
+   "block": "原句2",
+   "no": 2,
+   "segments": [
+    {
+     "text": "“Ever since I could remember, I wanted to be in the royal guard,” he says. “My father was, you know. He served your fath",
+     "ok": true,
+     "pos": 1442
+    }
+   ],
+   "words": 34
+  },
+  {
+   "block": "原句3",
+   "no": 3,
+   "segments": [
+    {
+     "text": "“It was only after she died,” Leifur goes on, “that my father brought me to Staltoria City, and asked your father to gra",
+     "ok": true,
+     "pos": 2381
+    }
+   ],
+   "words": 32
+  },
+  {
+   "block": "原句4",
+   "no": 4,
+   "segments": [
+    {
+     "text": "“We were friends,” he says. “We were close in the two years we all thought you were dead.” His voice wavers on that last",
+     "ok": true,
+     "pos": 3123
+    }
+   ],
+   "words": 33
+  },
+  {
+   "block": "原句5",
+   "no": 5,
+   "segments": [
+    {
+     "text": "He takes a breath. “No. She shouldn’t have. But—but I can’t help but thank the gods I didn’t have to carry out your brot",
+     "ok": true,
+     "pos": 3436
+    }
+   ],
+   "words": 39
+  },
+  {
+   "block": "原句6",
+   "no": 6,
+   "segments": [
+    {
+     "text": "“Saga,” he says. “I think only of you. Your bravery and your wit. Your fierce desire to do the right thing. Your passion",
+     "ok": true,
+     "pos": 3857
+    }
+   ],
+   "words": 35
+  },
+  {
+   "block": "原句7",
+   "no": 7,
+   "segments": [
+    {
+     "text": "“I love you, Saga.” His voice is rough and low. “Body and soul. Life and death. I love you. And I will stand beside you,",
+     "ok": true,
+     "pos": 5928
+    }
+   ],
+   "words": 34
+  },
+  {
+   "block": "原句8",
+   "no": 8,
+   "segments": [
+    {
+     "text": "This coach will bear you safely through the Galdur Skjöld and to Regla City, as you asked. Wait for me before you come t",
+     "ok": true,
+     "pos": 7857
+    }
+   ],
+   "words": 36
+  }
+ ],
+ "blocks": [
+  {
+   "block": "原句1",
+   "cjk": {
+    "中文理解": 58,
+    "关键词": 0,
+    "为什么这样写": 75,
+    "读者视角提示": 22
+   },
+   "cjk_ratio": {
+    "中文理解": 0.66,
+    "关键词": 0.0,
+    "为什么这样写": 0.8,
+    "读者视角提示": 0.81
+   }
+  },
+  {
+   "block": "原句2",
+   "cjk": {
+    "中文理解": 45,
+    "关键词": 0,
+    "为什么这样写": 84,
+    "读者视角提示": 27
+   },
+   "cjk_ratio": {
+    "中文理解": 0.79,
+    "关键词": 0.0,
+    "为什么这样写": 0.81,
+    "读者视角提示": 0.79
+   }
+  },
+  {
+   "block": "原句3",
+   "cjk": {
+    "中文理解": 30,
+    "关键词": 0,
+    "为什么这样写": 78,
+    "读者视角提示": 23
+   },
+   "cjk_ratio": {
+    "中文理解": 0.52,
+    "关键词": 0.0,
+    "为什么这样写": 0.78,
+    "读者视角提示": 0.79
+   }
+  },
+  {
+   "block": "原句4",
+   "cjk": {
+    "中文理解": 48,
+    "关键词": 0,
+    "为什么这样写": 74,
+    "读者视角提示": 23
+   },
+   "cjk_ratio": {
+    "中文理解": 0.8,
+    "关键词": 0.0,
+    "为什么这样写": 0.74,
+    "读者视角提示": 0.82
+   }
+  },
+  {
+   "block": "原句5",
+   "cjk": {
+    "中文理解": 47,
+    "关键词": 0,
+    "为什么这样写": 85,
+    "读者视角提示": 16
+   },
+   "cjk_ratio": {
+    "中文理解": 0.78,
+    "关键词": 0.0,
+    "为什么这样写": 0.77,
+    "读者视角提示": 0.67
+   }
+  },
+  {
+   "block": "原句6",
+   "cjk": {
+    "中文理解": 47,
+    "关键词": 0,
+    "为什么这样写": 88,
+    "读者视角提示": 21
+   },
+   "cjk_ratio": {
+    "中文理解": 0.67,
+    "关键词": 0.0,
+    "为什么这样写": 0.87,
+    "读者视角提示": 0.81
+   }
+  },
+  {
+   "block": "原句7",
+   "cjk": {
+    "中文理解": 42,
+    "关键词": 0,
+    "为什么这样写": 80,
+    "读者视角提示": 21
+   },
+   "cjk_ratio": {
+    "中文理解": 0.72,
+    "关键词": 0.0,
+    "为什么这样写": 0.75,
+    "读者视角提示": 0.88
+   }
+  },
+  {
+   "block": "原句8",
+   "cjk": {
+    "中文理解": 37,
+    "关键词": 0,
+    "为什么这样写": 78,
+    "读者视角提示": 24
+   },
+   "cjk_ratio": {
+    "中文理解": 0.57,
+    "关键词": 0.0,
+    "为什么这样写": 0.67,
+    "读者视角提示": 0.83
+   }
+  }
+ ],
+ "form": {
+  "h1": "39. Two Days Ago: Saga",
+  "h1_shape_ok": true,
+  "nav_count": 5,
+  "nav_count_ok": true,
+  "nav_counts": [
+   5
+  ],
+  "nav_missing": [],
+  "subitems_modal": [
+   "中文理解",
+   "关键词",
+   "为什么这样写",
+   "读者视角提示"
+  ],
+  "blocks": 8,
+  "block_median": 7.0,
+  "block_range": [
+   3,
+   13
+  ],
+  "profile": "novels",
+  "profile_subitems": [
+   "中文理解",
+   "关键词",
+   "为什么这样写",
+   "读者视角提示"
+  ],
+  "profile_optional": [
+   "句子结构"
+  ],
+  "baseline": "book"
+ },
+ "counts": {
+  "blocks": 8,
+  "quote_long": 0,
+  "segments": 8,
+  "segment_miss": 0,
+  "struct_bad": 0,
+  "empty_quote": 0,
+  "keyword_bad": 0,
+  "cjk_low": 0,
+  "template": 0,
+  "keyword_long": 0,
+  "hole": 0,
+  "block_count": 0,
+  "words": 1560,
+  "block_target": [
+   3,
+   5
+  ],
+  "block_hint": ""
+ },
+ "block_limit": {
+  "lo": 2,
+  "hi": 15,
+  "basis": "本书 81 章中位 7、最高 13（同类书按本书分布判）"
+ },
+ "issues": {
+  "struct": [],
+  "empty_quote": [],
+  "keyword": [],
+  "cjk": [],
+  "quote_long": [],
+  "template": [],
+  "keyword_long": [],
+  "hole": [],
+  "block_count": []
+ }
+}

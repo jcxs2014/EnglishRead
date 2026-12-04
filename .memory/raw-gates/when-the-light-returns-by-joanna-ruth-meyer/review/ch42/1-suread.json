@@ -1,0 +1,50 @@
+{
+ "book": "when-the-light-returns-by-joanna-ruth-meyer",
+ "chapter": "ch42",
+ "text": "notes/books/novels/when-the-light-returns-by-joanna-ruth-meyer/text/ch42_one_day_ago_valr_n_2.txt",
+ "r1_mode": "production pre-md suread (authored from text before md); trimmed to <=8",
+ "facts": [
+  {
+   "fact": "Valrún 想：当初把妹妹丢在 Daeros 时就该确认她死了；后悔是苦的，仁慈也是；没杀掉的鬼魂会回来找你。",
+   "anchor": "I should have made sure my sister was dead before I abandoned her in Daeros.",
+   "start": 93,
+   "end": 169
+  },
+  {
+   "fact": "Ísold 走进客厅，第一句话就是：放了我儿子。这不是女王预想的开场。",
+   "anchor": "“Release my son,” she demands",
+   "start": 613,
+   "end": 642
+  },
+  {
+   "fact": "Ísold 说她来讨回自己的继承权，还有她儿子的；女王转身，毒花在 Malen 的无害花园里绽开。",
+   "anchor": "“I am here to claim my birthright, and my son’s.”",
+   "start": 1408,
+   "end": 1457
+  },
+  {
+   "fact": "Ísold 说女王从未被困在恶王的网里、被他的力量缠住，无论怎么挣都挣不开。",
+   "anchor": "You have never been caught in the web of a wicked king",
+   "start": 2182,
+   "end": 2236
+  },
+  {
+   "fact": "Ísold 亮出证据：她比 Valrún 早出生十二分钟，是姐姐。",
+   "anchor": "“I am the older,” she goes on. “By twelve minutes.”",
+   "start": 3899,
+   "end": 3950
+  },
+  {
+   "fact": "Ísold 说女王当年操纵前任 Prism Lord（或某个有时间魔法的情人）改写了关于她的记忆，等于抹掉她的存在；但她走访了未被时间魔法触及的旧人，还有人记得、甚至有出生证明。",
+   "anchor": "you manipulated the previous Prism Lord, or perhaps a lover in possession of time magic, to . . . alter memory of me",
+   "start": 3296,
+   "end": 3412
+  },
+  {
+   "fact": "女王心里盘算：只需纵容妹妹三周；等她成为永恒女王，就杀了她——早就该这么做。",
+   "anchor": "When I am Queen Eternal, I will slay her, as I should have done long ago",
+   "start": 4295,
+   "end": 4367
+  }
+ ]
+}

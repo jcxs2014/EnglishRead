@@ -1,0 +1,322 @@
+{
+ "chapter": 6,
+ "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/when-the-light-returns-by-joanna-ruth-meyer/ch06 chapter four brynja.md",
+ "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/when-the-light-returns-by-joanna-ruth-meyer/text/ch06_chapter_four_brynja.txt",
+ "verdict": "ok",
+ "quotes": [
+  {
+   "block": "原句1",
+   "no": 1,
+   "segments": [
+    {
+     "text": "There are four Skapari waiting for us at the dock in Strönd City. It’s been three days since the watchtower, the ship de",
+     "ok": true,
+     "pos": 76
+    }
+   ],
+   "words": 54
+  },
+  {
+   "block": "原句2",
+   "no": 2,
+   "segments": [
+    {
+     "text": "“Brynja Eldingar,” says the young Skapari woman, “you are hereby charged with high treason, assault against the Prism Ma",
+     "ok": true,
+     "pos": 2609
+    }
+   ],
+   "words": 42
+  },
+  {
+   "block": "原句3",
+   "no": 3,
+   "segments": [
+    {
+     "text": "I tell the dock to shift for me and it does, but not fast enough. The Skapari comes with it and locks a cold iron collar",
+     "ok": true,
+     "pos": 3320
+    }
+   ],
+   "words": 43
+  },
+  {
+   "block": "原句4",
+   "no": 4,
+   "segments": [
+    {
+     "text": "I claw at the collar with both hands, but I can’t find the latch. Panic overwhelms me. The breath chokes out of my lungs",
+     "ok": true,
+     "pos": 3529
+    }
+   ],
+   "words": 48
+  },
+  {
+   "block": "原句5",
+   "no": 5,
+   "segments": [
+    {
+     "text": "“You wished to be brought before Valrún,” Dagfinna says, not meeting my eyes. “And so you shall. But until the charges l",
+     "ok": true,
+     "pos": 5311
+    }
+   ],
+   "words": 36
+  },
+  {
+   "block": "原句6",
+   "no": 6,
+   "segments": [
+    {
+     "text": "She jerks her face to mine then, eyes flashing. “I am shocked you have the audacity to show your face here. You let Indr",
+     "ok": true,
+     "pos": 9011
+    }
+   ],
+   "words": 34
+  },
+  {
+   "block": "原句7",
+   "no": 7,
+   "segments": [
+    {
+     "text": "He lounges in the seat, stretching out his legs. “Why not? You let the Daerosian king touch you.” He considers. “Both of",
+     "ok": true,
+     "pos": 10662
+    }
+   ],
+   "words": 27
+  },
+  {
+   "block": "原句8",
+   "no": 8,
+   "segments": [
+    {
+     "text": "“It wasn’t me,” I protest. “It was the Prism Lady and the Blue Lady, the Ghost and Bronze Lords. I was just there.” “Whe",
+     "ok": true,
+     "pos": 12249
+    }
+   ],
+   "words": 42
+  },
+  {
+   "block": "原句9",
+   "no": 9,
+   "segments": [
+    {
+     "text": "I hoped that all the glorious and noble things I always believed about Iljaria were still true. I hoped that I was not o",
+     "ok": true,
+     "pos": 15487
+    }
+   ],
+   "words": 52
+  }
+ ],
+ "blocks": [
+  {
+   "block": "原句1",
+   "cjk": {
+    "中文理解": 62,
+    "关键词": 0,
+    "为什么这样写": 94,
+    "读者视角提示": 28
+   },
+   "cjk_ratio": {
+    "中文理解": 0.67,
+    "关键词": 0.0,
+    "为什么这样写": 0.87,
+    "读者视角提示": 0.85
+   }
+  },
+  {
+   "block": "原句2",
+   "cjk": {
+    "中文理解": 42,
+    "关键词": 0,
+    "为什么这样写": 105,
+    "读者视角提示": 33
+   },
+   "cjk_ratio": {
+    "中文理解": 0.39,
+    "关键词": 0.0,
+    "为什么这样写": 0.88,
+    "读者视角提示": 0.87
+   }
+  },
+  {
+   "block": "原句3",
+   "cjk": {
+    "中文理解": 53,
+    "关键词": 0,
+    "为什么这样写": 100,
+    "读者视角提示": 33
+   },
+   "cjk_ratio": {
+    "中文理解": 0.78,
+    "关键词": 0.0,
+    "为什么这样写": 0.85,
+    "读者视角提示": 0.87
+   }
+  },
+  {
+   "block": "原句4",
+   "cjk": {
+    "中文理解": 63,
+    "关键词": 0,
+    "为什么这样写": 91,
+    "读者视角提示": 25
+   },
+   "cjk_ratio": {
+    "中文理解": 0.82,
+    "关键词": 0.0,
+    "为什么这样写": 0.82,
+    "读者视角提示": 0.89
+   }
+  },
+  {
+   "block": "原句5",
+   "cjk": {
+    "中文理解": 32,
+    "关键词": 0,
+    "为什么这样写": 84,
+    "读者视角提示": 22
+   },
+   "cjk_ratio": {
+    "中文理解": 0.59,
+    "关键词": 0.0,
+    "为什么这样写": 0.79,
+    "读者视角提示": 0.81
+   }
+  },
+  {
+   "block": "原句6",
+   "cjk": {
+    "中文理解": 37,
+    "关键词": 0,
+    "为什么这样写": 97,
+    "读者视角提示": 28
+   },
+   "cjk_ratio": {
+    "中文理解": 0.67,
+    "关键词": 0.0,
+    "为什么这样写": 0.76,
+    "读者视角提示": 0.67
+   }
+  },
+  {
+   "block": "原句7",
+   "cjk": {
+    "中文理解": 32,
+    "关键词": 0,
+    "为什么这样写": 111,
+    "读者视角提示": 35
+   },
+   "cjk_ratio": {
+    "中文理解": 0.65,
+    "关键词": 0.0,
+    "为什么这样写": 0.79,
+    "读者视角提示": 0.62
+   }
+  },
+  {
+   "block": "原句8",
+   "cjk": {
+    "中文理解": 41,
+    "关键词": 0,
+    "为什么这样写": 94,
+    "读者视角提示": 30
+   },
+   "cjk_ratio": {
+    "中文理解": 0.36,
+    "关键词": 0.0,
+    "为什么这样写": 0.78,
+    "读者视角提示": 0.81
+   }
+  },
+  {
+   "block": "原句9",
+   "cjk": {
+    "中文理解": 68,
+    "关键词": 0,
+    "为什么这样写": 104,
+    "读者视角提示": 37
+   },
+   "cjk_ratio": {
+    "中文理解": 0.76,
+    "关键词": 0.0,
+    "为什么这样写": 0.85,
+    "读者视角提示": 0.84
+   }
+  }
+ ],
+ "form": {
+  "h1": "06. Chapter Four: Brynja",
+  "h1_shape_ok": true,
+  "nav_count": 5,
+  "nav_count_ok": true,
+  "nav_counts": [
+   5
+  ],
+  "nav_missing": [],
+  "subitems_modal": [
+   "中文理解",
+   "关键词",
+   "为什么这样写",
+   "读者视角提示"
+  ],
+  "blocks": 9,
+  "block_median": 7.0,
+  "block_range": [
+   3,
+   13
+  ],
+  "profile": "novels",
+  "profile_subitems": [
+   "中文理解",
+   "关键词",
+   "为什么这样写",
+   "读者视角提示"
+  ],
+  "profile_optional": [
+   "句子结构"
+  ],
+  "baseline": "book"
+ },
+ "counts": {
+  "blocks": 9,
+  "quote_long": 0,
+  "segments": 9,
+  "segment_miss": 0,
+  "struct_bad": 0,
+  "empty_quote": 0,
+  "keyword_bad": 0,
+  "cjk_low": 0,
+  "template": 0,
+  "keyword_long": 0,
+  "hole": 0,
+  "block_count": 0,
+  "words": 2987,
+  "block_target": [
+   5,
+   9
+  ],
+  "block_hint": ""
+ },
+ "block_limit": {
+  "lo": 2,
+  "hi": 15,
+  "basis": "本书 81 章中位 7、最高 13（同类书按本书分布判）"
+ },
+ "issues": {
+  "struct": [],
+  "empty_quote": [],
+  "keyword": [],
+  "cjk": [],
+  "quote_long": [],
+  "template": [],
+  "keyword_long": [],
+  "hole": [],
+  "block_count": []
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "book": "when-the-light-returns-by-joanna-ruth-meyer",
+ "chapter": "ch38",
+ "text": "notes/books/novels/when-the-light-returns-by-joanna-ruth-meyer/text/ch38_chapter_twenty_two_brynja.txt",
+ "r1_mode": "production pre-md suread (authored from text before md); trimmed to <=8",
+ "facts": [
+  {
+   "fact": "她在女宿床上醒来，右手紧攥 Green Lady 给她的李子核；Malen 坐在旁边用小织机织草。",
+   "anchor": "I wake with the plum stone from the Green Lady clutched tight in my right hand.",
+   "start": 100,
+   "end": 179
+  },
+  {
+   "fact": "Malen 说出她服从女王的理由：她有个妹妹 Aris，主神是 Ghost Lord。",
+   "anchor": "“I have a sister,” she says quietly. “Aris.",
+   "start": 3219,
+   "end": 3262
+  },
+  {
+   "fact": "Malen 说 Draugur（Ghost 魔法使用者）被铁链锁在 Ghost Sector 的地下监狱，终生不得见光，家人很少获准探视。",
+   "anchor": "Draugur are bound in iron and kept in an underground prison in the Ghost Sector.",
+   "start": 3717,
+   "end": 3797
+  },
+  {
+   "fact": "女王要 Brynja 立刻召唤 Prism Lady；她拒绝说不能像唤狗一样唤神，女王说：你去做，否则我杀了他——不是 Finnur，是 Ballast。",
+   "anchor": "“You will do it, or I will kill him.”",
+   "start": 6819,
+   "end": 6856
+  },
+  {
+   "fact": "Prism Lady 解释众神自愿受缚一段时间：他们干预人类已久，警告过同族却不被听，所以愿意向愚蠢的女王低头——但不是永远。",
+   "anchor": "We submit ourselves to be bound, for a time.",
+   "start": 11867,
+   "end": 11911
+  },
+  {
+   "fact": "Brynja 与 Finnur 用 Prism 与 Bronze 魔法织出铁颈圈，Prism Lady 允许自己被锁；Finnur 一边施法一边哭，不敢看她。",
+   "anchor": "Finnur weeps as he works his power.",
+   "start": 12541,
+   "end": 12576
+  },
+  {
+   "fact": "女王接连逼她召唤 Black Lord、Red Lord、Gray Lady，最后轮到她母亲的主神 Brown Lady；母亲全程不看她。",
+   "anchor": "“Call the Brown Lady,” Valrún commands.",
+   "start": 17847,
+   "end": 17886
+  },
+  {
+   "fact": "章末她想：必须有人阻止 Valrún，也许这就是她在这里的原因；即使太多太重，她也要试。",
+   "anchor": "But damn the earth and everything in it, I am going to try.",
+   "start": 22458,
+   "end": 22517
+  }
+ ]
+}

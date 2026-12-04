@@ -1,0 +1,268 @@
+{
+ "chapter": 12,
+ "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/when-the-light-returns-by-joanna-ruth-meyer/ch12 chapter seven ballast.md",
+ "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/when-the-light-returns-by-joanna-ruth-meyer/text/ch12_chapter_seven_ballast.txt",
+ "verdict": "ok",
+ "quotes": [
+  {
+   "block": "原句1",
+   "no": 1,
+   "segments": [
+    {
+     "text": "My mother is expecting me. I approach the tiny room I secured for her above a bakery in Garran City, and the door opens ",
+     "ok": true,
+     "pos": 77
+    }
+   ],
+   "words": 57
+  },
+  {
+   "block": "原句2",
+   "no": 2,
+   "segments": [
+    {
+     "text": "“I’ve asked the rats and weevils in Daeros—as many as I could reach, anyway—to stay out of your cellar and your flour sa",
+     "ok": true,
+     "pos": 1610
+    }
+   ],
+   "words": 34
+  },
+  {
+   "block": "原句3",
+   "no": 3,
+   "segments": [
+    {
+     "text": "“All will be well.” She closes her eyes and tilts her face to the sun. She spreads her arms wide. A guttural noise comes",
+     "ok": true,
+     "pos": 5217
+    }
+   ],
+   "words": 40
+  },
+  {
+   "block": "原句4",
+   "no": 4,
+   "segments": [
+    {
+     "text": "My father thought he severed her access to her song magic when he cut out her tongue. He was wrong. I have seen her use ",
+     "ok": true,
+     "pos": 5426
+    }
+   ],
+   "words": 40
+  },
+  {
+   "block": "原句5",
+   "no": 5,
+   "segments": [
+    {
+     "text": "It’s because she is free, for the first time since my father caught her and put her in a cage. Free, and at long, long l",
+     "ok": true,
+     "pos": 5743
+    }
+   ],
+   "words": 28
+  },
+  {
+   "block": "原句6",
+   "no": 6,
+   "segments": [
+    {
+     "text": "She is too far away, and I can’t speak into her mind as easily as she can speak into mine, but I try anyway: Brynja. Be ",
+     "ok": true,
+     "pos": 9514
+    }
+   ],
+   "words": 31
+  },
+  {
+   "block": "原句7",
+   "no": 7,
+   "segments": [
+    {
+     "text": "“To breach the Galdur Skjöld?” she asks. I nod. “To breach the Galdur Skjöld.” She smiles, her eyes sharp. I’m ready",
+     "ok": true,
+     "pos": 10086
+    }
+   ],
+   "words": 21
+  }
+ ],
+ "blocks": [
+  {
+   "block": "原句1",
+   "cjk": {
+    "中文理解": 69,
+    "关键词": 0,
+    "为什么这样写": 116,
+    "读者视角提示": 31
+   },
+   "cjk_ratio": {
+    "中文理解": 0.79,
+    "关键词": 0.0,
+    "为什么这样写": 0.85,
+    "读者视角提示": 0.86
+   }
+  },
+  {
+   "block": "原句2",
+   "cjk": {
+    "中文理解": 43,
+    "关键词": 0,
+    "为什么这样写": 83,
+    "读者视角提示": 27
+   },
+   "cjk_ratio": {
+    "中文理解": 0.58,
+    "关键词": 0.0,
+    "为什么这样写": 0.86,
+    "读者视角提示": 0.84
+   }
+  },
+  {
+   "block": "原句3",
+   "cjk": {
+    "中文理解": 50,
+    "关键词": 0,
+    "为什么这样写": 99,
+    "读者视角提示": 35
+   },
+   "cjk_ratio": {
+    "中文理解": 0.85,
+    "关键词": 0.0,
+    "为什么这样写": 0.85,
+    "读者视角提示": 0.83
+   }
+  },
+  {
+   "block": "原句4",
+   "cjk": {
+    "中文理解": 52,
+    "关键词": 0,
+    "为什么这样写": 114,
+    "读者视角提示": 31
+   },
+   "cjk_ratio": {
+    "中文理解": 0.91,
+    "关键词": 0.0,
+    "为什么这样写": 0.84,
+    "读者视角提示": 0.89
+   }
+  },
+  {
+   "block": "原句5",
+   "cjk": {
+    "中文理解": 39,
+    "关键词": 0,
+    "为什么这样写": 89,
+    "读者视角提示": 31
+   },
+   "cjk_ratio": {
+    "中文理解": 0.85,
+    "关键词": 0.0,
+    "为什么这样写": 0.77,
+    "读者视角提示": 0.86
+   }
+  },
+  {
+   "block": "原句6",
+   "cjk": {
+    "中文理解": 38,
+    "关键词": 0,
+    "为什么这样写": 69,
+    "读者视角提示": 35
+   },
+   "cjk_ratio": {
+    "中文理解": 0.73,
+    "关键词": 0.0,
+    "为什么这样写": 0.58,
+    "读者视角提示": 0.64
+   }
+  },
+  {
+   "block": "原句7",
+   "cjk": {
+    "中文理解": 23,
+    "关键词": 0,
+    "为什么这样写": 95,
+    "读者视角提示": 35
+   },
+   "cjk_ratio": {
+    "中文理解": 0.38,
+    "关键词": 0.0,
+    "为什么这样写": 0.87,
+    "读者视角提示": 0.83
+   }
+  }
+ ],
+ "form": {
+  "h1": "12. Chapter Seven: Ballast",
+  "h1_shape_ok": true,
+  "nav_count": 5,
+  "nav_count_ok": true,
+  "nav_counts": [
+   5
+  ],
+  "nav_missing": [],
+  "subitems_modal": [
+   "中文理解",
+   "关键词",
+   "为什么这样写",
+   "读者视角提示"
+  ],
+  "blocks": 7,
+  "block_median": 7.0,
+  "block_range": [
+   3,
+   13
+  ],
+  "profile": "novels",
+  "profile_subitems": [
+   "中文理解",
+   "关键词",
+   "为什么这样写",
+   "读者视角提示"
+  ],
+  "profile_optional": [
+   "句子结构"
+  ],
+  "baseline": "book"
+ },
+ "counts": {
+  "blocks": 7,
+  "quote_long": 0,
+  "segments": 7,
+  "segment_miss": 0,
+  "struct_bad": 0,
+  "empty_quote": 0,
+  "keyword_bad": 0,
+  "cjk_low": 0,
+  "template": 0,
+  "keyword_long": 0,
+  "hole": 0,
+  "block_count": 0,
+  "words": 1979,
+  "block_target": [
+   4,
+   6
+  ],
+  "block_hint": ""
+ },
+ "block_limit": {
+  "lo": 2,
+  "hi": 15,
+  "basis": "本书 81 章中位 7、最高 13（同类书按本书分布判）"
+ },
+ "issues": {
+  "struct": [],
+  "empty_quote": [],
+  "keyword": [],
+  "cjk": [],
+  "quote_long": [],
+  "template": [],
+  "keyword_long": [],
+  "hole": [],
+  "block_count": []
+ }
+}

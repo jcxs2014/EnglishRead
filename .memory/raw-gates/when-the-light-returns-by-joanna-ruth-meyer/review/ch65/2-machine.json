@@ -1,0 +1,241 @@
+{
+ "chapter": 65,
+ "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/when-the-light-returns-by-joanna-ruth-meyer/ch65 chapter thirty seven brynja.md",
+ "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/when-the-light-returns-by-joanna-ruth-meyer/text/ch65_chapter_thirty_seven_brynja.txt",
+ "verdict": "ok",
+ "quotes": [
+  {
+   "block": "原句1",
+   "no": 1,
+   "segments": [
+    {
+     "text": "He staggers back into his chair, once more wearing his ruined form: sightless eyes and hewn-off nose, stumps of ears and",
+     "ok": true,
+     "pos": 346
+    }
+   ],
+   "words": 47
+  },
+  {
+   "block": "原句2",
+   "no": 2,
+   "segments": [
+    {
+     "text": "I do not want it back. It is a relief to be rid of it. I am free now, daughter. Free to find peace. Free to rest",
+     "ok": true,
+     "pos": 772
+    }
+   ],
+   "words": 27
+  },
+  {
+   "block": "原句3",
+   "no": 3,
+   "segments": [
+    {
+     "text": "You did not rob me, says the shell of the Bronze Lord. I gave it to you freely. This is my sacrifice. My act of love. Go",
+     "ok": true,
+     "pos": 986
+    }
+   ],
+   "words": 34
+  },
+  {
+   "block": "原句4",
+   "no": 4,
+   "segments": [
+    {
+     "text": "A metal band weighs heavy on my finger. I begin to pull it off, meaning to drop it into the nothingness and continue on ",
+     "ok": true,
+     "pos": 2305
+    }
+   ],
+   "words": 67
+  },
+  {
+   "block": "原句5",
+   "no": 5,
+   "segments": [
+    {
+     "text": "It is a heartbeat, half a breath, half a thought. That is all the time it takes for Jóvin to form nine blades out of gli",
+     "ok": true,
+     "pos": 4355
+    }
+   ],
+   "words": 52
+  },
+  {
+   "block": "原句6",
+   "no": 6,
+   "segments": [
+    {
+     "text": "A feral cry rips out of me, and I am at Ballast’s side in another heartbeat, catching him before he hits the stone. But ",
+     "ok": true,
+     "pos": 4675
+    }
+   ],
+   "words": 69
+  }
+ ],
+ "blocks": [
+  {
+   "block": "原句1",
+   "cjk": {
+    "中文理解": 67,
+    "关键词": 0,
+    "为什么这样写": 73,
+    "读者视角提示": 25
+   },
+   "cjk_ratio": {
+    "中文理解": 0.87,
+    "关键词": 0.0,
+    "为什么这样写": 0.83,
+    "读者视角提示": 0.83
+   }
+  },
+  {
+   "block": "原句2",
+   "cjk": {
+    "中文理解": 35,
+    "关键词": 0,
+    "为什么这样写": 68,
+    "读者视角提示": 27
+   },
+   "cjk_ratio": {
+    "中文理解": 0.85,
+    "关键词": 0.0,
+    "为什么这样写": 0.85,
+    "读者视角提示": 0.9
+   }
+  },
+  {
+   "block": "原句3",
+   "cjk": {
+    "中文理解": 39,
+    "关键词": 0,
+    "为什么这样写": 65,
+    "读者视角提示": 23
+   },
+   "cjk_ratio": {
+    "中文理解": 0.7,
+    "关键词": 0.0,
+    "为什么这样写": 0.84,
+    "读者视角提示": 0.82
+   }
+  },
+  {
+   "block": "原句4",
+   "cjk": {
+    "中文理解": 91,
+    "关键词": 0,
+    "为什么这样写": 75,
+    "读者视角提示": 24
+   },
+   "cjk_ratio": {
+    "中文理解": 0.89,
+    "关键词": 0.0,
+    "为什么这样写": 0.89,
+    "读者视角提示": 0.83
+   }
+  },
+  {
+   "block": "原句5",
+   "cjk": {
+    "中文理解": 65,
+    "关键词": 0,
+    "为什么这样写": 75,
+    "读者视角提示": 14
+   },
+   "cjk_ratio": {
+    "中文理解": 0.71,
+    "关键词": 0.0,
+    "为什么这样写": 0.84,
+    "读者视角提示": 0.78
+   }
+  },
+  {
+   "block": "原句6",
+   "cjk": {
+    "中文理解": 96,
+    "关键词": 0,
+    "为什么这样写": 66,
+    "读者视角提示": 22
+   },
+   "cjk_ratio": {
+    "中文理解": 0.83,
+    "关键词": 0.0,
+    "为什么这样写": 0.77,
+    "读者视角提示": 0.81
+   }
+  }
+ ],
+ "form": {
+  "h1": "65. Chapter Thirty-Seven: Brynja",
+  "h1_shape_ok": true,
+  "nav_count": 5,
+  "nav_count_ok": true,
+  "nav_counts": [
+   5
+  ],
+  "nav_missing": [],
+  "subitems_modal": [
+   "中文理解",
+   "关键词",
+   "为什么这样写",
+   "读者视角提示"
+  ],
+  "blocks": 6,
+  "block_median": 7.0,
+  "block_range": [
+   3,
+   13
+  ],
+  "profile": "novels",
+  "profile_subitems": [
+   "中文理解",
+   "关键词",
+   "为什么这样写",
+   "读者视角提示"
+  ],
+  "profile_optional": [
+   "句子结构"
+  ],
+  "baseline": "book"
+ },
+ "counts": {
+  "blocks": 6,
+  "quote_long": 0,
+  "segments": 6,
+  "segment_miss": 0,
+  "struct_bad": 0,
+  "empty_quote": 0,
+  "keyword_bad": 0,
+  "cjk_low": 0,
+  "template": 0,
+  "keyword_long": 0,
+  "hole": 0,
+  "block_count": 0,
+  "words": 994,
+  "block_target": [
+   2,
+   3
+  ],
+  "block_hint": ""
+ },
+ "block_limit": {
+  "lo": 2,
+  "hi": 15,
+  "basis": "本书 81 章中位 7、最高 13（同类书按本书分布判）"
+ },
+ "issues": {
+  "struct": [],
+  "empty_quote": [],
+  "keyword": [],
+  "cjk": [],
+  "quote_long": [],
+  "template": [],
+  "keyword_long": [],
+  "hole": [],
+  "block_count": []
+ }
+}

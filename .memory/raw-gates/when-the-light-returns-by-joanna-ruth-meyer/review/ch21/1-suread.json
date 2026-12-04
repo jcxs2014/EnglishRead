@@ -1,0 +1,56 @@
+{
+ "book": "when-the-light-returns-by-joanna-ruth-meyer",
+ "chapter": "ch21",
+ "text": "notes/books/novels/when-the-light-returns-by-joanna-ruth-meyer/text/ch21_ten_months_ago_ballast.txt",
+ "r1_mode": "production pre-md suread (authored from text before md); trimmed to <=8",
+ "facts": [
+  {
+   "fact": "十个月前，Ballast 每夜重温父亲剜眼的恐怖：灼裂的痛、世界忽然黑掉一半、被自己的狂叫撕裂身体。",
+   "anchor": "Waking is agony. Sleeping is worse.",
+   "start": 82,
+   "end": 117
+  },
+  {
+   "fact": "父亲傍晚闯进他房间，一手抓住他的脸，一手把绷带从空眼窝上撕下来；他攥紧拳头告诉自己别动。",
+   "anchor": "ripping the bandage off my empty eye socket with the other",
+   "start": 759,
+   "end": 817
+  },
+  {
+   "fact": "父亲不顾他还没好，命令他当晚赴宴接待 Aerona 使节；他说「父亲，我还不够好」，父亲回「你够好了，别自怜」。",
+   "anchor": "You will come to dinner tonight and court the Aeronan ambassadors.",
+   "start": 1159,
+   "end": 1225
+  },
+  {
+   "fact": "父亲问他回来时发的誓还算不算数，他狠狠地说：我忠于你，父亲，永远。",
+   "anchor": "“I am loyal to you, Father. Always.”",
+   "start": 1448,
+   "end": 1484
+  },
+  {
+   "fact": "医师给他一盒丝质眼罩与各色缎带；他恨它们，但更恨那空着的红肿眼窝，于是系上一只尽量遮住。",
+   "anchor": "a box of silk patches, with ribbons in various colors to secure them with",
+   "start": 1902,
+   "end": 1975
+  },
+  {
+   "fact": "他喝了医师配的止痛药；父亲又进门说「来吧，Ballast」，像叫一条猎犬——他像猎犬一样服从。",
+   "anchor": "“Come, Ballast,” he says, as if I am a hound. Like a hound, I obey him.",
+   "start": 2204,
+   "end": 2277
+  },
+  {
+   "fact": "进餐厅时，父亲座位左边坐着一位穿紫衣、短黑卷发缀金丝的女人——一个不该出现在这里的女人。",
+   "anchor": "A woman sits to the left of my father’s chair, dressed in violet, strands of gold adorning her short, dark curls.",
+   "start": 2673,
+   "end": 2786
+  },
+  {
+   "fact": "她震惊地盯着他，他也盯着她；他为让她看见自己这副样子而羞耻——那是 Brynja。",
+   "anchor": "It’s Brynja.",
+   "start": 2984,
+   "end": 2996
+  }
+ ]
+}

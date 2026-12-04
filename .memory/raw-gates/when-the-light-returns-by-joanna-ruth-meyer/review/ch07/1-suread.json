@@ -1,0 +1,56 @@
+{
+ "book": "when-the-light-returns-by-joanna-ruth-meyer",
+ "chapter": "ch07",
+ "text": "notes/books/novels/when-the-light-returns-by-joanna-ruth-meyer/text/ch07_chapter_five_ballast.txt",
+ "r1_mode": "production pre-md suread (authored from text before md); trimmed to <=8",
+ "facts": [
+  {
+   "fact": "开篇：Ballast 坐在（他永远当作父亲的）议事厅里，咬紧牙关不让自己叫出来；Vil 与 Aelia 带着各自顾问 Rafn、Talan 坐在对面。",
+   "anchor": "I sit in my father’s council chamber—I will always think of it as his, not mine—and clamp my jaw shut to keep from screaming.",
+   "start": 81,
+   "end": 206
+  },
+  {
+   "fact": "他当面反对强征 Daeros 士兵下矿：要么编入 Skaandan-Aeronan 军队，要么发一两年抚恤金遣散；也别放弃 Phaedrus 的温室——那养着几百人。",
+   "anchor": "“The Daerosian soldiers will not thank you for forcing them to work in the mines,” I say frankly.",
+   "start": 718,
+   "end": 815
+  },
+  {
+   "fact": "Vil 冷冷说 Daeros 不再是国家、只是 Aerona 的一个省；他回一句「所以你也还不是国王」。",
+   "anchor": "“Daeros is not a country anymore,” says Vil coldly. “It’s a province of Aerona.”",
+   "start": 1466,
+   "end": 1546
+  },
+  {
+   "fact": "回闪最后一次见父亲：他在山心，Brynja 的刀刺进心口，血顺着喉咙往下流；他像个突然输掉自以为懂规则的游戏的孩子。",
+   "anchor": "red running down his throat from the prick of Brynja’s knife",
+   "start": 6247,
+   "end": 6307
+  },
+  {
+   "fact": "他让猫头鹰把他带进冰川谷找父亲的骨头——不是哀悼，只是想确认他真的死了。",
+   "anchor": "I don’t know why I want to find his bones. Not to mourn him, certainly. Perhaps just to assure myself that he is truly dead.",
+   "start": 7063,
+   "end": 7187
+  },
+  {
+   "fact": "他扯下自己那枚蓝宝石戒指（与 Brynja 成对的那只）扔进黑暗，下一瞬又 frantic 地趴在地上找，直到在冰缝里摸到。",
+   "anchor": "I curse and rip the ring off, hurling it into the dark.",
+   "start": 8941,
+   "end": 8996
+  },
+  {
+   "fact": "Junius 明确赶他走：今早启程回 Aerona，把 Vilhjalmur 留下做实权副王，连 Aelia 也保不了他多久。",
+   "anchor": "“But you can’t stay here, Ballast. I am embarking for Aerona this morning—I have been gone too long—and I am leaving Vilhjalmur in charge, viceroy in truth as well as name.",
+   "start": 13071,
+   "end": 13243
+  },
+  {
+   "fact": "章末：他背上早就收拾好的行囊，从侧门离开 Tenebris，没有回头。",
+   "anchor": "I leave Tenebris through a side door.",
+   "start": 14199,
+   "end": 14236
+  }
+ ]
+}

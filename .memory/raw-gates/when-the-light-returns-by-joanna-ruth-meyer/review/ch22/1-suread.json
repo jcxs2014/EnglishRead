@@ -1,0 +1,56 @@
+{
+ "book": "when-the-light-returns-by-joanna-ruth-meyer",
+ "chapter": "ch22",
+ "text": "notes/books/novels/when-the-light-returns-by-joanna-ruth-meyer/text/ch22_chapter_twelve_brynja.txt",
+ "r1_mode": "production pre-md suread (authored from text before md); trimmed to <=8",
+ "facts": [
+  {
+   "fact": "女 Skapari 共住一间宿舍，没有单独卧室；Dagfinna 用 Red 魔法变出火球替她照路，却不跟她说话、不看她。",
+   "anchor": "the dormitory that all the female Skapari share",
+   "start": 491,
+   "end": 538
+  },
+  {
+   "fact": "早餐桌上八人，分别代表 Bronze、Prism、Violet、Black、Red、Green、Gray、Yellow；Valrún 只差 White、Blue、Ghost、Brown 就能凑满十二。",
+   "anchor": "There are eight of us here, representing Bronze, Prism, Violet, Black, Red, Green, Gray, and Yellow magic.",
+   "start": 1943,
+   "end": 2049
+  },
+  {
+   "fact": "早餐时 Skapari 彼此随意用魔法：Malen 为 Dagfinna 的蛋和香肠种出罗勒，Dagfinna 替 Adriel 加热咖啡。",
+   "anchor": "Malen grows some basil for Dagfinna’s eggs and sausages.",
+   "start": 2484,
+   "end": 2540
+  },
+  {
+   "fact": "Osa（Gray 魔法）只动用一次力量，对盘边一只苍蝇眨了下眼，它就死在桌上；Malen 惊叫着用 Green 魔法把它复活。",
+   "anchor": "It falls dead to the table. Malen gasps in horror, resurrects the tiny creature with her Green magic",
+   "start": 3200,
+   "end": 3302
+  },
+  {
+   "fact": "Adriel 承认五年前是他背叛并困住了 Violet Lord——因为 Valrún 让他这么做。",
+   "anchor": "“I betrayed him.” “Why?” His eyes go shiny with moisture. “Because Valrún asked me to.”",
+   "start": 7109,
+   "end": 7200
+  },
+  {
+   "fact": "Finnur 警告：这间浴室也不安全，Adriel 在每个房间都放了记忆装置，他们说的每句话都会被上报给 Valrún。",
+   "anchor": "Adriel has memory devices in every one of these rooms.",
+   "start": 8081,
+   "end": 8135
+  },
+  {
+   "fact": "Finnur 用 Prism 魔法从空中抽出一枚闪光碎片，做成能自行取下铁颈圈的「钥匙」，塞进她掌心。",
+   "anchor": "He presses it into my palm.",
+   "start": 9392,
+   "end": 9419
+  },
+  {
+   "fact": "章末她追问 Ballast 的消息，Finnur 点头用手指语说：他在城里。她用钥匙取下颈圈，离开 Daeros 后第一次睡得安稳，并梦见他。",
+   "anchor": "He’s in the city.",
+   "start": 10062,
+   "end": 10079
+  }
+ ]
+}

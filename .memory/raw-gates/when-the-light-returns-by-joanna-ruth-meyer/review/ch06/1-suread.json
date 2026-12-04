@@ -1,0 +1,56 @@
+{
+ "book": "when-the-light-returns-by-joanna-ruth-meyer",
+ "chapter": "ch06",
+ "text": "notes/books/novels/when-the-light-returns-by-joanna-ruth-meyer/text/ch06_chapter_four_brynja.txt",
+ "r1_mode": "production pre-md suread (authored from text before md); trimmed to <=8",
+ "facts": [
+  {
+   "fact": "到 Strönd City 码头时，四名 Skapari 已在雨中等着；船因逆风与暴雨延误，从望塔起已走了三天。",
+   "anchor": "There are four Skapari waiting for us at the dock in Strönd City.",
+   "start": 84,
+   "end": 149
+  },
+  {
+   "fact": "年轻的 Skapari 女子 Salin 当众宣读对她的指控：叛国、袭击 Prism Master、非法使用 Bronze 魔法、煽动战争、阻止对 Daeros 与 Skaanda 的「正义清洗」、干涉一位 First One 的命运。",
+   "anchor": "you are hereby charged with high treason, assault against the Prism Master, illicit use of Bronze magic, warmongering",
+   "start": 2724,
+   "end": 2841
+  },
+  {
+   "fact": "她想让码头为她移位逃走，但不够快；Skapari 给她扣上冰冷的铁颈圈，铁烧灼皮肤，她抓不到锁扣。",
+   "anchor": "locks a cold iron collar around my neck",
+   "start": 3504,
+   "end": 3543
+  },
+  {
+   "fact": "铁颈圈封住了她的魔法：她感觉不到自己的力量，听不到 Finnur 的心灵传话。",
+   "anchor": "I can’t feel my magic.",
+   "start": 3814,
+   "end": 3836
+  },
+  {
+   "fact": "Dagfinna 终于看她，说「你还有脸来这里。你让 Indridi 死了」；她只能低声说「我救不了她」。",
+   "anchor": "“I am shocked you have the audacity to show your face here. You let Indridi die.”",
+   "start": 9294,
+   "end": 9375
+  },
+  {
+   "fact": "同车的 Jóvin Reynir 自称曾是女王最强的 Stjarna（受训的 Yellow 魔法使用者），如今已经不是。",
+   "anchor": "“I am Her Majesty’s most powerful Stjarna,” says Jóvin coolly. “Or I was.”",
+   "start": 11700,
+   "end": 11774
+  },
+  {
+   "fact": "Salin 解释：把 Yellow Lord 绑进太阳时，Yellow（光）魔法也一起被绑走了——整支光魔法从此消失。",
+   "anchor": "“When you bound the Yellow Lord into the sun,” Salin repeats, ignoring me, “Yellow magic—light magic—was bound with him.”",
+   "start": 12707,
+   "end": 12828
+  },
+  {
+   "fact": "Adriel 透露：十二名 Skapari 花了两个月才把 Brandr 的魔法还给他，他的力量此后不如从前。",
+   "anchor": "It took a dozen Skapari two months to restore your brother’s magic to him, and his power hasn’t been quite as strong since then.",
+   "start": 15129,
+   "end": 15257
+  }
+ ]
+}

@@ -1,0 +1,268 @@
+{
+ "chapter": 51,
+ "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/when-the-light-returns-by-joanna-ruth-meyer/ch51 four months ago ballast.md",
+ "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/when-the-light-returns-by-joanna-ruth-meyer/text/ch51_four_months_ago_ballast.txt",
+ "verdict": "ok",
+ "quotes": [
+  {
+   "block": "原句1",
+   "no": 1,
+   "segments": [
+    {
+     "text": "“He’s even more deeply embroiled with the Aeronans than we thought. He has no intention of signing the treaty with Daero",
+     "ok": true,
+     "pos": 1305
+    }
+   ],
+   "words": 27
+  },
+  {
+   "block": "原句2",
+   "no": 2,
+   "segments": [
+    {
+     "text": "“Vil has invented weapons he’s calling Skaandan Fire,” she says, “clay canisters filled with gunpowder and shards of iro",
+     "ok": true,
+     "pos": 2259
+    }
+   ],
+   "words": 42
+  },
+  {
+   "block": "原句3",
+   "no": 3,
+   "segments": [
+    {
+     "text": "“That isn’t Vil’s design,” I say to the desk. “It’s my father’s.”",
+     "ok": true,
+     "pos": 2588
+    }
+   ],
+   "words": 12
+  },
+  {
+   "block": "原句4",
+   "no": 4,
+   "segments": [
+    {
+     "text": "He tested them on me once. Not the full might of the explosive canister, but he commanded me to control a wild fox and t",
+     "ok": true,
+     "pos": 3117
+    }
+   ],
+   "words": 52
+  },
+  {
+   "block": "原句5",
+   "no": 5,
+   "segments": [
+    {
+     "text": "“The worst of it is, the emperor has stopped prevaricating. He’s coming to Tenebris with ten thousand soldiers at his ba",
+     "ok": true,
+     "pos": 4146
+    }
+   ],
+   "words": 25
+  },
+  {
+   "block": "原句6",
+   "no": 6,
+   "segments": [
+    {
+     "text": "“We are going to do three things,” she says softly against my heart. “We’re going to buy time for Daeros and not shed a ",
+     "ok": true,
+     "pos": 9214
+    }
+   ],
+   "words": 60
+  },
+  {
+   "block": "原句7",
+   "no": 7,
+   "segments": [
+    {
+     "text": "She shivers, though the room is warm. “I know,” she says. “But facing the emperor in battle now would be gambling with y",
+     "ok": true,
+     "pos": 10523
+    }
+   ],
+   "words": 30
+  }
+ ],
+ "blocks": [
+  {
+   "block": "原句1",
+   "cjk": {
+    "中文理解": 26,
+    "关键词": 0,
+    "为什么这样写": 71,
+    "读者视角提示": 15
+   },
+   "cjk_ratio": {
+    "中文理解": 0.51,
+    "关键词": 0.0,
+    "为什么这样写": 0.77,
+    "读者视角提示": 0.75
+   }
+  },
+  {
+   "block": "原句2",
+   "cjk": {
+    "中文理解": 53,
+    "关键词": 0,
+    "为什么这样写": 69,
+    "读者视角提示": 30
+   },
+   "cjk_ratio": {
+    "中文理解": 0.61,
+    "关键词": 0.0,
+    "为什么这样写": 0.78,
+    "读者视角提示": 0.86
+   }
+  },
+  {
+   "block": "原句3",
+   "cjk": {
+    "中文理解": 17,
+    "关键词": 0,
+    "为什么这样写": 75,
+    "读者视角提示": 25
+   },
+   "cjk_ratio": {
+    "中文理解": 0.63,
+    "关键词": 0.0,
+    "为什么这样写": 0.84,
+    "读者视角提示": 0.83
+   }
+  },
+  {
+   "block": "原句4",
+   "cjk": {
+    "中文理解": 68,
+    "关键词": 0,
+    "为什么这样写": 90,
+    "读者视角提示": 33
+   },
+   "cjk_ratio": {
+    "中文理解": 0.89,
+    "关键词": 0.0,
+    "为什么这样写": 0.88,
+    "读者视角提示": 0.94
+   }
+  },
+  {
+   "block": "原句5",
+   "cjk": {
+    "中文理解": 29,
+    "关键词": 0,
+    "为什么这样写": 68,
+    "读者视角提示": 22
+   },
+   "cjk_ratio": {
+    "中文理解": 0.55,
+    "关键词": 0.0,
+    "为什么这样写": 0.8,
+    "读者视角提示": 0.81
+   }
+  },
+  {
+   "block": "原句6",
+   "cjk": {
+    "中文理解": 51,
+    "关键词": 0,
+    "为什么这样写": 69,
+    "读者视角提示": 24
+   },
+   "cjk_ratio": {
+    "中文理解": 0.66,
+    "关键词": 0.0,
+    "为什么这样写": 0.85,
+    "读者视角提示": 0.83
+   }
+  },
+  {
+   "block": "原句7",
+   "cjk": {
+    "中文理解": 41,
+    "关键词": 0,
+    "为什么这样写": 70,
+    "读者视角提示": 26
+   },
+   "cjk_ratio": {
+    "中文理解": 0.72,
+    "关键词": 0.0,
+    "为什么这样写": 0.78,
+    "读者视角提示": 0.84
+   }
+  }
+ ],
+ "form": {
+  "h1": "51. Four Months Ago: Ballast",
+  "h1_shape_ok": true,
+  "nav_count": 5,
+  "nav_count_ok": true,
+  "nav_counts": [
+   5
+  ],
+  "nav_missing": [],
+  "subitems_modal": [
+   "中文理解",
+   "关键词",
+   "为什么这样写",
+   "读者视角提示"
+  ],
+  "blocks": 7,
+  "block_median": 7.0,
+  "block_range": [
+   3,
+   13
+  ],
+  "profile": "novels",
+  "profile_subitems": [
+   "中文理解",
+   "关键词",
+   "为什么这样写",
+   "读者视角提示"
+  ],
+  "profile_optional": [
+   "句子结构"
+  ],
+  "baseline": "book"
+ },
+ "counts": {
+  "blocks": 7,
+  "quote_long": 0,
+  "segments": 7,
+  "segment_miss": 0,
+  "struct_bad": 0,
+  "empty_quote": 0,
+  "keyword_bad": 0,
+  "cjk_low": 0,
+  "template": 0,
+  "keyword_long": 0,
+  "hole": 0,
+  "block_count": 0,
+  "words": 2369,
+  "block_target": [
+   4,
+   7
+  ],
+  "block_hint": ""
+ },
+ "block_limit": {
+  "lo": 2,
+  "hi": 15,
+  "basis": "本书 81 章中位 7、最高 13（同类书按本书分布判）"
+ },
+ "issues": {
+  "struct": [],
+  "empty_quote": [],
+  "keyword": [],
+  "cjk": [],
+  "quote_long": [],
+  "template": [],
+  "keyword_long": [],
+  "hole": [],
+  "block_count": []
+ }
+}

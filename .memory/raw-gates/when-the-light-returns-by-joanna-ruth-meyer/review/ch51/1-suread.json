@@ -1,0 +1,56 @@
+{
+ "book": "when-the-light-returns-by-joanna-ruth-meyer",
+ "chapter": "ch51",
+ "text": "notes/books/novels/when-the-light-returns-by-joanna-ruth-meyer/text/ch51_four_months_ago_ballast.txt",
+ "r1_mode": "production pre-md suread (authored from text before md); trimmed to <=8",
+ "facts": [
+  {
+   "fact": "四个月前 Brynja 带来消息：Vil 与 Aeronan 的勾连比他们想的更深，他既不打算跟 Daeros 签约，也不打算回 Skaanda。",
+   "anchor": "“He’s even more deeply embroiled with the Aeronans than we thought.",
+   "start": 1336,
+   "end": 1403
+  },
+  {
+   "fact": "她说 Vil 发明了 Skaandan Fire：装火药与铁片的陶罐，用投石机砸魔法屏障或在野战中对付 Iljaria，一撞就炸，专门中和魔法。",
+   "anchor": "“Vil has invented weapons he’s calling Skaandan Fire,”",
+   "start": 2315,
+   "end": 2369
+  },
+  {
+   "fact": "Ballast 忽然恶心得厉害：那不是 Vil 的设计，是他父亲的——父亲是发明家，一直想征服 Iljaria。",
+   "anchor": "“That isn’t Vil’s design,” I say to the desk. “It’s my father’s.”",
+   "start": 2657,
+   "end": 2722
+  },
+  {
+   "fact": "他允许她读那段记忆：父亲曾在他身上试验——命令他控制一只野狐，再朝他扔一把铁片；铁烫伤他、野狐扑上来时，父亲笑了；他手臂上还有疤。",
+   "anchor": "He tested them on me once.",
+   "start": 3216,
+   "end": 3242
+  },
+  {
+   "fact": "最糟的是皇帝不再拖延：他要带一万名士兵来 Tenebris，一两周内就到。",
+   "anchor": "He’s coming to Tenebris with ten thousand soldiers at his back.",
+   "start": 4332,
+   "end": 4395
+  },
+  {
+   "fact": "她说时间到了，她必须现在去 Iljaria；靠家族关系加上 Skaandan Fire 的消息，应该能说服女王。",
+   "anchor": "I need to go to Iljaria, and I need to go now.",
+   "start": 4529,
+   "end": 4575
+  },
+  {
+   "fact": "她提出三步：为 Daeros 争时间且不流血；让 Vil 与皇帝都以为他不是威胁；让敌人自己把她送去 Iljaria。",
+   "anchor": "“We are going to do three things,”",
+   "start": 9570,
+   "end": 9604
+  },
+  {
+   "fact": "他说不想拿国家和她冒险；她发抖着说：现在开战才是拿你冒险，我不会失去你，我不允许。",
+   "anchor": "I won’t lose you, Bal. I refuse.",
+   "start": 11050,
+   "end": 11082
+  }
+ ]
+}

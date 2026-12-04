@@ -1,0 +1,56 @@
+{
+ "book": "when-the-light-returns-by-joanna-ruth-meyer",
+ "chapter": "ch61",
+ "text": "notes/books/novels/when-the-light-returns-by-joanna-ruth-meyer/text/ch61_chapter_thirty_four_ballast.txt",
+ "r1_mode": "production pre-md suread (authored from text before md); trimmed to <=8",
+ "facts": [
+  {
+   "fact": "Ballast 在玻璃塔里独自过了十七天：没人来看他，食物偶尔出现在桌上，他饿得狼吞虎咽；他睡得很浅，渴望梦见 Brynja，却一次也没梦到。",
+   "anchor": "Seventeen days pass in agonizing solitude.",
+   "start": 101,
+   "end": 143
+  },
+  {
+   "fact": "他在牢房里踱步、翻书、练习变形；两次变成披甲犀牛撞墙，玻璃不破，只落得头疼。",
+   "anchor": "Twice I transform into an armored rhinoceros and charge the wall",
+   "start": 589,
+   "end": 653
+  },
+  {
+   "fact": "今天是冬天前最后一天；往年这天只剩一小时阳光，然后进入 Soul’s Rest 的长夜，如今正午的光仍很强。",
+   "anchor": "Today is the last day before winter.",
+   "start": 760,
+   "end": 796
+  },
+  {
+   "fact": "Finnur 带着蓝羽袍进来，脖子上有新鲜的烙痕，说明他刚戴过铁颈圈。",
+   "anchor": "raw blisters around his throat evidencing a recently worn iron collar",
+   "start": 1167,
+   "end": 1236
+  },
+  {
+   "fact": "Finnur 说他本可以早点阻止她，现在太迟：女王今天就要举行仪式。",
+   "anchor": "She will perform the ritual today.",
+   "start": 1840,
+   "end": 1874
+  },
+  {
+   "fact": "他说那是让黑暗回来、毁灭世界的仪式；他向她时间深处看过，只看到黑暗。",
+   "anchor": "All I saw was darkness.",
+   "start": 2112,
+   "end": 2135
+  },
+  {
+   "fact": "Saga 与 Leifur 昨天还在牢里，如今被锁在城北墙上，「迎接」Aeronan 军队；他母亲也戴着颈圈，与其他 Skapari 一同被召去仪式。",
+   "anchor": "Valrún chained them up on the north wall of the city.",
+   "start": 2714,
+   "end": 2767
+  },
+  {
+   "fact": "章末：他徒劳地向 Brynja 伸手，心里反复恳求：不管你在哪里、被什么耽误——请快一点，请回到我身边。",
+   "anchor": "Please come back to me.",
+   "start": 4429,
+   "end": 4452
+  }
+ ]
+}

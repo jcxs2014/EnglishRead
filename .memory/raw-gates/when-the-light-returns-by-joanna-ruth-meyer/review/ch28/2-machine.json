@@ -1,0 +1,214 @@
+{
+ "chapter": 28,
+ "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/when-the-light-returns-by-joanna-ruth-meyer/ch28 eight months ago ballast.md",
+ "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/when-the-light-returns-by-joanna-ruth-meyer/text/ch28_eight_months_ago_ballast.txt",
+ "verdict": "ok",
+ "quotes": [
+  {
+   "block": "原句1",
+   "no": 1,
+   "segments": [
+    {
+     "text": "He’s been playing at courting her, a twisted game conceived to torment me. But I’m certain Brynja is playing a game of h",
+     "ok": true,
+     "pos": 750
+    }
+   ],
+   "words": 51
+  },
+  {
+   "block": "原句2",
+   "no": 2,
+   "segments": [
+    {
+     "text": "My father grins, triumphant, and slides a possessive arm around her waist. “At last you see sense.” Suddenly there is a ",
+     "ok": true,
+     "pos": 2266
+    }
+   ],
+   "words": 38
+  },
+  {
+   "block": "原句3",
+   "no": 3,
+   "segments": [
+    {
+     "text": "As Brynja drags my father away from the wall, her blade still biting into his neck, and brings him not to Vil, but to Br",
+     "ok": true,
+     "pos": 2638
+    }
+   ],
+   "words": 49
+  },
+  {
+   "block": "原句4",
+   "no": 4,
+   "segments": [
+    {
+     "text": "I think of colorful cards spread out on my bed, the games of War we played together, my suspicion that I only ever won w",
+     "ok": true,
+     "pos": 3342
+    }
+   ],
+   "words": 51
+  },
+  {
+   "block": "原句5",
+   "no": 5,
+   "segments": [
+    {
+     "text": "I look at her here, in the heart of the mountain, and I’m wildly angry. But I don’t know if I’m angry at her betrayal an",
+     "ok": true,
+     "pos": 3587
+    }
+   ],
+   "words": 41
+  }
+ ],
+ "blocks": [
+  {
+   "block": "原句1",
+   "cjk": {
+    "中文理解": 80,
+    "关键词": 0,
+    "为什么这样写": 83,
+    "读者视角提示": 26
+   },
+   "cjk_ratio": {
+    "中文理解": 0.83,
+    "关键词": 0.0,
+    "为什么这样写": 0.69,
+    "读者视角提示": 0.84
+   }
+  },
+  {
+   "block": "原句2",
+   "cjk": {
+    "中文理解": 59,
+    "关键词": 0,
+    "为什么这样写": 110,
+    "读者视角提示": 36
+   },
+   "cjk_ratio": {
+    "中文理解": 0.81,
+    "关键词": 0.0,
+    "为什么这样写": 0.87,
+    "读者视角提示": 0.88
+   }
+  },
+  {
+   "block": "原句3",
+   "cjk": {
+    "中文理解": 51,
+    "关键词": 0,
+    "为什么这样写": 97,
+    "读者视角提示": 20
+   },
+   "cjk_ratio": {
+    "中文理解": 0.57,
+    "关键词": 0.0,
+    "为什么这样写": 0.72,
+    "读者视角提示": 0.67
+   }
+  },
+  {
+   "block": "原句4",
+   "cjk": {
+    "中文理解": 69,
+    "关键词": 0,
+    "为什么这样写": 94,
+    "读者视角提示": 18
+   },
+   "cjk_ratio": {
+    "中文理解": 0.87,
+    "关键词": 0.0,
+    "为什么这样写": 0.86,
+    "读者视角提示": 0.72
+   }
+  },
+  {
+   "block": "原句5",
+   "cjk": {
+    "中文理解": 47,
+    "关键词": 0,
+    "为什么这样写": 90,
+    "读者视角提示": 32
+   },
+   "cjk_ratio": {
+    "中文理解": 0.92,
+    "关键词": 0.0,
+    "为什么这样写": 0.87,
+    "读者视角提示": 0.94
+   }
+  }
+ ],
+ "form": {
+  "h1": "28. Eight Months Ago: Ballast",
+  "h1_shape_ok": true,
+  "nav_count": 5,
+  "nav_count_ok": true,
+  "nav_counts": [
+   5
+  ],
+  "nav_missing": [],
+  "subitems_modal": [
+   "中文理解",
+   "关键词",
+   "为什么这样写",
+   "读者视角提示"
+  ],
+  "blocks": 5,
+  "block_median": 7.0,
+  "block_range": [
+   3,
+   13
+  ],
+  "profile": "novels",
+  "profile_subitems": [
+   "中文理解",
+   "关键词",
+   "为什么这样写",
+   "读者视角提示"
+  ],
+  "profile_optional": [
+   "句子结构"
+  ],
+  "baseline": "book"
+ },
+ "counts": {
+  "blocks": 5,
+  "quote_long": 0,
+  "segments": 5,
+  "segment_miss": 0,
+  "struct_bad": 0,
+  "empty_quote": 0,
+  "keyword_bad": 0,
+  "cjk_low": 0,
+  "template": 0,
+  "keyword_long": 0,
+  "hole": 0,
+  "block_count": 0,
+  "words": 718,
+  "block_target": [
+   2,
+   2
+  ],
+  "block_hint": ""
+ },
+ "block_limit": {
+  "lo": 2,
+  "hi": 15,
+  "basis": "本书 81 章中位 7、最高 13（同类书按本书分布判）"
+ },
+ "issues": {
+  "struct": [],
+  "empty_quote": [],
+  "keyword": [],
+  "cjk": [],
+  "quote_long": [],
+  "template": [],
+  "keyword_long": [],
+  "hole": [],
+  "block_count": []
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "book": "when-the-light-returns-by-joanna-ruth-meyer",
+ "chapter": "ch08",
+ "text": "notes/books/novels/when-the-light-returns-by-joanna-ruth-meyer/text/ch08_eleven_years_ago_ballast.txt",
+ "r1_mode": "production pre-md suread (authored from text before md); trimmed to <=8",
+ "facts": [
+  {
+   "fact": "十一年前：父亲又从 Skaanda 带回两名新的 Collection 受害者——一个羽管键琴师，一个杂技演员。",
+   "anchor": "My father has acquired two new victims for his Collection.",
+   "start": 83,
+   "end": 141
+  },
+  {
+   "fact": "父亲不在时兄弟们扮国王：逼孩子们表演，他拒绝就被关进空笼、从栅栏外拿剑戳；他左侧留下一道深长的划伤，兄弟见血才吓跑。",
+   "anchor": "They made the children perform, and when I refused, they locked me in an empty cage and poked swords through the bars",
+   "start": 331,
+   "end": 448
+  },
+  {
+   "fact": "那个杂技演员被关在从天花板吊下来的笼子里，像鹦鹉一样；他起初只能偶尔瞥见她。",
+   "anchor": "an acrobat, whom he keeps in a cage that dangles from the ceiling as if she’s a parrot",
+   "start": 752,
+   "end": 838
+  },
+  {
+   "fact": "她在他头顶表演：在比手掌还细的钢丝上翻筋斗、抓绸带飞跳，每一跳都稳稳落地、每个动作都精准完成。",
+   "anchor": "She lands every jump, executes every skill with precision.",
+   "start": 1275,
+   "end": 1333
+  },
+  {
+   "fact": "她看起来像那个几乎震塌山的 Iljaria 女孩；可她是 Skaandan，没有白发、没有魔法。",
+   "anchor": "She looks like the Iljaria girl who almost brought down the mountain.",
+   "start": 1639,
+   "end": 1708
+  },
+  {
+   "fact": "她的眼睛凶而深，脸上有相似的雀斑；这让他想起 Lilja 摔在雪地上的尸体、唇上冻住的尖叫。",
+   "anchor": "the memory of Lilja’s body, broken on the snow, a scream frozen on her lips",
+   "start": 1958,
+   "end": 2033
+  },
+  {
+   "fact": "章末：父亲让他控制两只专为他活捉来的野生白狼；他忘掉一切，只剩下自己酸涩的恐惧味。",
+   "anchor": "my father bids me control the pair of wild white wolves he had hunted alive just for me",
+   "start": 2088,
+   "end": 2175
+  }
+ ]
+}

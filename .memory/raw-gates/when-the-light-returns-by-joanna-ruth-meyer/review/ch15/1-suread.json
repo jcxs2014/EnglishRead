@@ -1,0 +1,56 @@
+{
+ "book": "when-the-light-returns-by-joanna-ruth-meyer",
+ "chapter": "ch15",
+ "text": "notes/books/novels/when-the-light-returns-by-joanna-ruth-meyer/text/ch15_two_hours_ago_valr_n.txt",
+ "r1_mode": "production pre-md suread (authored from text before md); trimmed to <=8",
+ "facts": [
+  {
+   "fact": "两小时前：Valrún 洗澡未完就被 Skapari 拽出来，怒气让指尖长出带矛尖刺的藤蔓；她本想撕碎她们，但血会弄脏洗澡水、还得找替补，只好作罢。",
+   "anchor": "I am enraged when my Skapari pull me from the bath before I am quite finished, and vines with spear-sharp thorns sprout from my fingers.",
+   "start": 95,
+   "end": 231
+  },
+  {
+   "fact": "年轻的 Malen 用绿魔法替她抚平脸上每一处瑕疵、把力量织进每根头发；Malen 的 Green 魔法远强于她——这是她选她当 Skapari 的原因，也是她厌恶她的原因。",
+   "anchor": "Malen wields Green magic far stronger than mine.",
+   "start": 624,
+   "end": 672
+  },
+  {
+   "fact": "Brandr 在走廊把手臂环上她的腰、手往不合礼数的地方滑；她允许，因为他让她觉得有趣，更因为她需要他的 Ghost Lord 之力。",
+   "anchor": "because I need his Ghost Lord power",
+   "start": 2559,
+   "end": 2594
+  },
+  {
+   "fact": "Osa 报告：有个男孩在城门闹出大动静，守卫想用铁颈圈抓他但抓不住；他有很强的 Prism 魔法。",
+   "anchor": "He has Prism magic,” Osa tells me.",
+   "start": 1292,
+   "end": 1326
+  },
+  {
+   "fact": "她问 Finnur 年龄，他说十六岁；她心跳漏一拍，又问姓氏，他说没有姓。",
+   "anchor": "“How old are you?” I ask him sharply. “Sixteen,” he says.",
+   "start": 3961,
+   "end": 4020
+  },
+  {
+   "fact": "Finnur 说自己是被发现的婴儿，装在一只玻璃船里，冲上白海海岸。",
+   "anchor": "“Because I was found as a baby,” he tells me, “in a glass boat that washed up on the shore of the White Sea.”",
+   "start": 4134,
+   "end": 4243
+  },
+  {
+   "fact": "她驳回了 Brandr 的反对：Prism Master 之职高于女王 Skapari，所以他不是 Skapari，她还有空缺要补到十二位；她让 Brandr 给 Finnur 安排房间并训练他。",
+   "anchor": "I have that place yet to fill, to reach my twelve.",
+   "start": 5101,
+   "end": 5151
+  },
+  {
+   "fact": "Brandr 问她为什么，她拒绝解释，直接下令；随后她叫来服侍王冠最久的三名 Skapari，一个问题一个问题地问，直到逼出她要的答案。",
+   "anchor": "“No,” I say, “you may not. Obey me at once. That is an order.”",
+   "start": 5279,
+   "end": 5341
+  }
+ ]
+}

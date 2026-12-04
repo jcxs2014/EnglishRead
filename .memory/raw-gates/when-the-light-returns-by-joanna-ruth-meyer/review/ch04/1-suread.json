@@ -1,0 +1,56 @@
+{
+ "book": "when-the-light-returns-by-joanna-ruth-meyer",
+ "chapter": "ch04",
+ "text": "notes/books/novels/when-the-light-returns-by-joanna-ruth-meyer/text/ch04_chapter_three_ballast.txt",
+ "r1_mode": "production pre-md suread (authored from text before md); trimmed to <=8",
+ "facts": [
+  {
+   "fact": "开篇：Ballast 在大厅玻璃墙前签字让国，笔画流畅；他看着自己的签名，想到自己牺牲那么多才当上国王，却只当了半年。",
+   "anchor": "It takes a single moment to sign away my country.",
+   "start": 82,
+   "end": 131
+  },
+  {
+   "fact": "Vil 抢过笔在我签名下面签字；随后 Junius 正式任命 Vil 为 Daeros 副王，另一轮文件要总督们签字（不再需要他签）。",
+   "anchor": "Junius formally names him viceroy of Daeros",
+   "start": 2042,
+   "end": 2085
+  },
+  {
+   "fact": "签字间隙他被角落里一只蜘蛛分神：能感到它腿尖抵着地板、身体的微热，甚至能看见它复眼里的世界。",
+   "anchor": "I can feel the points of its legs against the floor and the slight heat of its body, can see its many-eyed view of the world.",
+   "start": 743,
+   "end": 868
+  },
+  {
+   "fact": "总督 Lady Eudocia（Bone City）直言「你是个傻瓜」；他承认「最大的傻瓜」，心里还留着 Brynja 魔法在脑中的油腻感。",
+   "anchor": "“You’re a fool,” she tells me frankly.",
+   "start": 4580,
+   "end": 4618
+  },
+  {
+   "fact": "总督 Lord Seleukos 对他说：你父亲唯一的好处是基本不管我们；说完看到他的脸色又道歉。",
+   "anchor": "He shakes his head. “The good thing about your father was that he mostly left us alone.”",
+   "start": 3774,
+   "end": 3862
+  },
+  {
+   "fact": "肉铺父子担心南边牧场的肠虫毁草，儿子又提起要征兵的传言；父亲纠正：不是 Daeros 征兵，是 Aeronan 征兵。",
+   "anchor": "“Not a Daerosian draft,” says the butcher. “An Aeronan one.”",
+   "start": 10576,
+   "end": 10636
+  },
+  {
+   "fact": "回闪：交答案前夜两人大吵——Brynja 求他接受 Junius 的条件、避免一场她认为 Daeros 毫无胜算的战争；他说宁愿做自由的国王死，也不做向 Junius 低头的懦夫。",
+   "anchor": "She begged me to accept Junius’s demand to relinquish my crown and in so doing prevent a war that, in her mind, Daeros had no hope of winning.",
+   "start": 21313,
+   "end": 21455
+  },
+  {
+   "fact": "章末：母亲用手指语说「你不是唯一藏秘密的人。但我准备好告诉你我的了。」",
+   "anchor": "You are not the only one keeping secrets, she says with her fingers. But I am ready to tell you mine.",
+   "start": 25806,
+   "end": 25907
+  }
+ ]
+}

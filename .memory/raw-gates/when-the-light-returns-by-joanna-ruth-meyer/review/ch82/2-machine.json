@@ -1,0 +1,376 @@
+{
+ "chapter": 82,
+ "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/when-the-light-returns-by-joanna-ruth-meyer/ch82 epilogue three years later.md",
+ "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/when-the-light-returns-by-joanna-ruth-meyer/text/ch82_epilogue_three_years_later_ballast.txt",
+ "verdict": "ok",
+ "quotes": [
+  {
+   "block": "原句1",
+   "no": 1,
+   "segments": [
+    {
+     "text": "The glaciers in the Sea of Bones are all but melted. The frozen ground has metamorphosed into a wetland bog. There are f",
+     "ok": true,
+     "pos": 96
+    }
+   ],
+   "words": 74
+  },
+  {
+   "block": "原句2",
+   "no": 2,
+   "segments": [
+    {
+     "text": "The king of Iljaria himself found and read all the bones, slipping back in time to garner their names and their stories.",
+     "ok": true,
+     "pos": 492
+    }
+   ],
+   "words": 94
+  },
+  {
+   "block": "原句3",
+   "no": 3,
+   "segments": [
+    {
+     "text": "But here, now, Brynja and Saga and Leifur and Finnur and I utter eulogies over these precious souls. We fold cool earth ",
+     "ok": true,
+     "pos": 980
+    }
+   ],
+   "words": 46
+  },
+  {
+   "block": "原句4",
+   "no": 4,
+   "segments": [
+    {
+     "text": "Leifur holds Saga tight against him; Hilf’s bones are here, with all the rest, and I know that part of her will always m",
+     "ok": true,
+     "pos": 1220
+    }
+   ],
+   "words": 56
+  },
+  {
+   "block": "原句5",
+   "no": 5,
+   "segments": [
+    {
+     "text": "Saga and Leifur’s daughter, a squirrelly little nearly three-year-old named Ásta, waits with her nurse back in Tenebris,",
+     "ok": true,
+     "pos": 1499
+    }
+   ],
+   "words": 80
+  },
+  {
+   "block": "原句6",
+   "no": 6,
+   "segments": [
+    {
+     "text": "“Your mother sends her regrets that she couldn’t be here,” says Finnur to me then. I nod, tamping down my flash of hurt.",
+     "ok": true,
+     "pos": 2514
+    }
+   ],
+   "words": 70
+  },
+  {
+   "block": "原句7",
+   "no": 7,
+   "segments": [
+    {
+     "text": "“I think she will come,” Finnur says. “In time.” We lapse into another little silence, and then Leifur says, “What do yo",
+     "ok": true,
+     "pos": 3045
+    }
+   ],
+   "words": 69
+  },
+  {
+   "block": "原句8",
+   "no": 8,
+   "segments": [
+    {
+     "text": "For some moments Brynja and I stand together in the Sea, where it feels as if everything ended, and where everything beg",
+     "ok": true,
+     "pos": 3841
+    }
+   ],
+   "words": 94
+  },
+  {
+   "block": "原句9",
+   "no": 9,
+   "segments": [
+    {
+     "text": "She looks lighter with the medallion gone. Freer. It has been weighing on her, year by year. We thought the Green Lady’s",
+     "ok": true,
+     "pos": 4415
+    }
+   ],
+   "words": 79
+  },
+  {
+   "block": "原句10",
+   "no": 10,
+   "segments": [
+    {
+     "text": "“Are you content here with me, so far from your home and everything you always wanted?” She smiles at the echo of the qu",
+     "ok": true,
+     "pos": 4869
+    }
+   ],
+   "words": 93
+  },
+  {
+   "block": "原句11",
+   "no": 11,
+   "segments": [
+    {
+     "text": "Joy blazes hot inside me. “In the light, Brynja,” I whisper. She wraps her hands around my face. She pulls my mouth to h",
+     "ok": true,
+     "pos": 5326
+    }
+   ],
+   "words": 70
+  }
+ ],
+ "blocks": [
+  {
+   "block": "原句1",
+   "cjk": {
+    "中文理解": 90,
+    "关键词": 0,
+    "为什么这样写": 82,
+    "读者视角提示": 16
+   },
+   "cjk_ratio": {
+    "中文理解": 0.87,
+    "关键词": 0.0,
+    "为什么这样写": 0.83,
+    "读者视角提示": 0.89
+   }
+  },
+  {
+   "block": "原句2",
+   "cjk": {
+    "中文理解": 121,
+    "关键词": 0,
+    "为什么这样写": 88,
+    "读者视角提示": 29
+   },
+   "cjk_ratio": {
+    "中文理解": 0.85,
+    "关键词": 0.0,
+    "为什么这样写": 0.82,
+    "读者视角提示": 0.85
+   }
+  },
+  {
+   "block": "原句3",
+   "cjk": {
+    "中文理解": 53,
+    "关键词": 0,
+    "为什么这样写": 66,
+    "读者视角提示": 22
+   },
+   "cjk_ratio": {
+    "中文理解": 0.62,
+    "关键词": 0.0,
+    "为什么这样写": 0.79,
+    "读者视角提示": 0.88
+   }
+  },
+  {
+   "block": "原句4",
+   "cjk": {
+    "中文理解": 70,
+    "关键词": 0,
+    "为什么这样写": 90,
+    "读者视角提示": 14
+   },
+   "cjk_ratio": {
+    "中文理解": 0.76,
+    "关键词": 0.0,
+    "为什么这样写": 0.81,
+    "读者视角提示": 0.88
+   }
+  },
+  {
+   "block": "原句5",
+   "cjk": {
+    "中文理解": 101,
+    "关键词": 0,
+    "为什么这样写": 94,
+    "读者视角提示": 21
+   },
+   "cjk_ratio": {
+    "中文理解": 0.66,
+    "关键词": 0.0,
+    "为什么这样写": 0.83,
+    "读者视角提示": 0.88
+   }
+  },
+  {
+   "block": "原句6",
+   "cjk": {
+    "中文理解": 91,
+    "关键词": 0,
+    "为什么这样写": 83,
+    "读者视角提示": 25
+   },
+   "cjk_ratio": {
+    "中文理解": 0.73,
+    "关键词": 0.0,
+    "为什么这样写": 0.8,
+    "读者视角提示": 0.66
+   }
+  },
+  {
+   "block": "原句7",
+   "cjk": {
+    "中文理解": 87,
+    "关键词": 0,
+    "为什么这样写": 89,
+    "读者视角提示": 18
+   },
+   "cjk_ratio": {
+    "中文理解": 0.58,
+    "关键词": 0.0,
+    "为什么这样写": 0.86,
+    "读者视角提示": 0.69
+   }
+  },
+  {
+   "block": "原句8",
+   "cjk": {
+    "中文理解": 113,
+    "关键词": 0,
+    "为什么这样写": 96,
+    "读者视角提示": 17
+   },
+   "cjk_ratio": {
+    "中文理解": 0.72,
+    "关键词": 0.0,
+    "为什么这样写": 0.85,
+    "读者视角提示": 0.89
+   }
+  },
+  {
+   "block": "原句9",
+   "cjk": {
+    "中文理解": 104,
+    "关键词": 0,
+    "为什么这样写": 78,
+    "读者视角提示": 22
+   },
+   "cjk_ratio": {
+    "中文理解": 0.76,
+    "关键词": 0.0,
+    "为什么这样写": 0.82,
+    "读者视角提示": 0.81
+   }
+  },
+  {
+   "block": "原句10",
+   "cjk": {
+    "中文理解": 123,
+    "关键词": 0,
+    "为什么这样写": 96,
+    "读者视角提示": 20
+   },
+   "cjk_ratio": {
+    "中文理解": 0.76,
+    "关键词": 0.0,
+    "为什么这样写": 0.81,
+    "读者视角提示": 0.83
+   }
+  },
+  {
+   "block": "原句11",
+   "cjk": {
+    "中文理解": 92,
+    "关键词": 0,
+    "为什么这样写": 86,
+    "读者视角提示": 24
+   },
+   "cjk_ratio": {
+    "中文理解": 0.75,
+    "关键词": 0.0,
+    "为什么这样写": 0.84,
+    "读者视角提示": 0.89
+   }
+  }
+ ],
+ "form": {
+  "h1": "82. Epilogue: Three Years Later",
+  "h1_shape_ok": true,
+  "nav_count": 5,
+  "nav_count_ok": true,
+  "nav_counts": [
+   5
+  ],
+  "nav_missing": [],
+  "subitems_modal": [
+   "中文理解",
+   "关键词",
+   "为什么这样写",
+   "读者视角提示"
+  ],
+  "blocks": 11,
+  "block_median": 7.0,
+  "block_range": [
+   3,
+   13
+  ],
+  "profile": "novels",
+  "profile_subitems": [
+   "中文理解",
+   "关键词",
+   "为什么这样写",
+   "读者视角提示"
+  ],
+  "profile_optional": [
+   "句子结构"
+  ],
+  "baseline": "book"
+ },
+ "counts": {
+  "blocks": 11,
+  "quote_long": 0,
+  "segments": 11,
+  "segment_miss": 0,
+  "struct_bad": 0,
+  "empty_quote": 0,
+  "keyword_bad": 0,
+  "cjk_low": 0,
+  "template": 0,
+  "keyword_long": 0,
+  "hole": 0,
+  "block_count": 0,
+  "words": 1082,
+  "block_target": [
+   2,
+   3
+  ],
+  "block_hint": "块数 11 偏离本书常见区间 4–10（本书 81 章中位 7、最高 13（同类书按本书分布判））"
+ },
+ "block_limit": {
+  "lo": 2,
+  "hi": 15,
+  "basis": "本书 81 章中位 7、最高 13（同类书按本书分布判）"
+ },
+ "issues": {
+  "struct": [],
+  "empty_quote": [],
+  "keyword": [],
+  "cjk": [],
+  "quote_long": [],
+  "template": [],
+  "keyword_long": [],
+  "hole": [],
+  "block_count": []
+ }
+}

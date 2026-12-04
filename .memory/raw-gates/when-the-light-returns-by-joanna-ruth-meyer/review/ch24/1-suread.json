@@ -1,0 +1,56 @@
+{
+ "book": "when-the-light-returns-by-joanna-ruth-meyer",
+ "chapter": "ch24",
+ "text": "notes/books/novels/when-the-light-returns-by-joanna-ruth-meyer/text/ch24_chapter_thirteen_ballast.txt",
+ "r1_mode": "production pre-md suread (authored from text before md); trimmed to <=8",
+ "facts": [
+  {
+   "fact": "他给那只独眼姜猫取名 Hjarta，它整夜睡在他身上；他舍不得把它派回宫送信，但母亲坚持。",
+   "anchor": "I’ve named him Hjarta, and he slept on top of me all night",
+   "start": 183,
+   "end": 241
+  },
+  {
+   "fact": "母亲换上他从没见过的白袍，用白皮胸甲束腰、额上扣一颗白宝石，戴头饰把白色卷发束起。",
+   "anchor": "She cinches it at the waist with a white leather breastplate and fastens a white gem on her brow.",
+   "start": 508,
+   "end": 605
+  },
+  {
+   "fact": "Skepna Conservatory 的门后是一片森林：鸟鸣、兔子乱窜，灌木里还有豹子张望；光线带诡异的红调。",
+   "anchor": "Past the door of the Skepna Conservatory is a forest.",
+   "start": 2230,
+   "end": 2283
+  },
+  {
+   "fact": "报名时他照母亲编的谎说：家族来自南方海岸，现在才送他来 Regla City 上学。",
+   "anchor": "My family is from the southern coast",
+   "start": 3359,
+   "end": 3395
+  },
+  {
+   "fact": "被问及血统时他闪回：父亲用刀把蓝色纹身从他手臂上刮掉，想切掉他身上的 Iljaria 血脉；他不停尖叫。",
+   "anchor": "my father scraping the blue tattoos off my arm with a knife",
+   "start": 3785,
+   "end": 3844
+  },
+  {
+   "fact": "他被分进的初级班只有六个学生，没有一个超过十岁；他是全班唯一的成年人。",
+   "anchor": "Not a one of them is over the age of ten.",
+   "start": 5320,
+   "end": 5361
+  },
+  {
+   "fact": "森林深处的石屋前，开门的是个高个女人：深肤浅眼、白发编着蓝绿紫丝带、蓝袍赤脚、额上不戴宝石、肩上蹲着一只刺猬。",
+   "anchor": "She wears no gem on her brow.",
+   "start": 10933,
+   "end": 10962
+  },
+  {
+   "fact": "她直接叫出他的名字，笑着请他进屋。",
+   "anchor": "“Ballast,” she says, smiling. “Come in.”",
+   "start": 11001,
+   "end": 11041
+  }
+ ]
+}

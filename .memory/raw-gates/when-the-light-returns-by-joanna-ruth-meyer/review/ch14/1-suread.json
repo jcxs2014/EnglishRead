@@ -1,0 +1,56 @@
+{
+ "book": "when-the-light-returns-by-joanna-ruth-meyer",
+ "chapter": "ch14",
+ "text": "notes/books/novels/when-the-light-returns-by-joanna-ruth-meyer/text/ch14_chapter_eight_brynja.txt",
+ "r1_mode": "production pre-md suread (authored from text before md); trimmed to <=8",
+ "facts": [
+  {
+   "fact": "她被关进尖塔顶的玻璃房间：极窄，只有一颗光球照明（其中 Yellow 魔法只剩零星），玻璃墙不透明，影子很重。",
+   "anchor": "a narrow room illuminated poorly with a single light globe, mere sparks of its Yellow magic left",
+   "start": 1322,
+   "end": 1418
+  },
+  {
+   "fact": "Jóvin 把门关得整座尖塔都在震，钥匙一拧，门的轮廓完全消失、折进光滑的玻璃墙里。",
+   "anchor": "the outline of the door vanishes entirely, folding into the smooth glass of the wall",
+   "start": 2001,
+   "end": 2085
+  },
+  {
+   "fact": "Adriel 用时间魔法进来（他在他们走楼梯时就已进入房间）；手指间跳着紫色火花。",
+   "anchor": "He rolls his eyes in exasperation and wiggles his fingers. Violet sparks dance between them.",
+   "start": 2567,
+   "end": 2659
+  },
+  {
+   "fact": "Adriel 告诉她：女王不会让她死，因为她对女王有用；否则早杀了她。",
+   "anchor": "“She needs you for something,” he adds. “Or she would have killed you.",
+   "start": 2444,
+   "end": 2514
+  },
+  {
+   "fact": "母亲早知道 Brandr 的真正主神是 Ghost Lord、也知道他弑父。",
+   "anchor": "That his true patron is the Ghost Lord? That he murdered your father? Yes. I know.",
+   "start": 9604,
+   "end": 9686
+  },
+  {
+   "fact": "她问母亲为什么不能反抗 Brandr 与 Valrún；母亲没有讲和平主义的套话，只说：因为我害怕。",
+   "anchor": "“Because I’m afraid.”",
+   "start": 9972,
+   "end": 9993
+  },
+  {
+   "fact": "母亲承认：派她去 Tenebris 时，她就没打算让她回来。",
+   "anchor": "“You planned for me to not come back.”",
+   "start": 11151,
+   "end": 11189
+  },
+  {
+   "fact": "母亲起身时他无意读到最响的心声：她不是自愿来的，是奉命来从她这里套出这些信息；她正好落进陷阱。",
+   "anchor": "She did not come here of her own accord; she was sent to garner this exact information from me",
+   "start": 13164,
+   "end": 13258
+  }
+ ]
+}

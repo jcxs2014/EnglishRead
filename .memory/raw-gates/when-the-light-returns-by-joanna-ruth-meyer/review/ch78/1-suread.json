@@ -1,0 +1,56 @@
+{
+ "book": "when-the-light-returns-by-joanna-ruth-meyer",
+ "chapter": "ch78",
+ "text": "notes/books/novels/when-the-light-returns-by-joanna-ruth-meyer/text/ch78_chapter_forty_five_ballast.txt",
+ "r1_mode": "production pre-md suread (authored from text before md); trimmed to <=8",
+ "facts": [
+  {
+   "fact": "早餐时 Saga 追问 Brynja 说了什么；Ballast 只说她要去找 Bronze Lord 还力量，隐瞒了「Bronze Lord 已死」和「如果我能回来」。",
+   "anchor": "She said she was going to find the Bronze Lord",
+   "start": 747,
+   "end": 793
+  },
+  {
+   "fact": "母亲问他是否认为 Brynja 不会回来，他说「我需要她回来」，母亲指出这不是她问的问题。",
+   "anchor": "I need her to",
+   "start": 2233,
+   "end": 2246
+  },
+  {
+   "fact": "母亲为没能阻止父亲虐待他而道歉，Ballast 说父亲的残忍是他自己的，他从未怪过她。",
+   "anchor": "I have never blamed you, not even once",
+   "start": 2973,
+   "end": 3011
+  },
+  {
+   "fact": "他说身体的疤可以抹去，更深的伤不能；他拒绝去 Vaxandi 换一只新眼睛。",
+   "anchor": "I will not be going to the Vaxandi for a new eye",
+   "start": 3487,
+   "end": 3535
+  },
+  {
+   "fact": "母亲说她不跟他回 Tenebris，那里悲伤太多；她要留在 Iljaria 做 Finnur 的顾问。",
+   "anchor": "I can’t go back to Tenebris",
+   "start": 3771,
+   "end": 3798
+  },
+  {
+   "fact": "回到 Tenebris 时，Zopyros 率军拦路，说他不受欢迎、要将他流放。",
+   "anchor": "You are not welcome here",
+   "start": 10849,
+   "end": 10873
+  },
+  {
+   "fact": "十四岁的同父异母妹妹 Rhode 扮成士兵，早已按他的吩咐买通将领；她对三个哥哥说「你们忘了我」。",
+   "anchor": "You forgot about me",
+   "start": 13274,
+   "end": 13293
+  },
+  {
+   "fact": "回到王宫，他发现处处都没有她；他第一次真正允许自己考虑：Brynja 也许永远不会回来了。",
+   "anchor": "Brynja is never coming back",
+   "start": 14651,
+   "end": 14678
+  }
+ ]
+}

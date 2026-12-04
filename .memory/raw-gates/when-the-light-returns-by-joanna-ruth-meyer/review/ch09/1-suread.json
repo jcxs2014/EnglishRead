@@ -1,0 +1,56 @@
+{
+ "book": "when-the-light-returns-by-joanna-ruth-meyer",
+ "chapter": "ch09",
+ "text": "notes/books/novels/when-the-light-returns-by-joanna-ruth-meyer/text/ch09_chapter_six_brynja.txt",
+ "r1_mode": "production pre-md suread (authored from text before md); trimmed to <=8",
+ "facts": [
+  {
+   "fact": "马车停在宫殿外：石钢高塔、玻璃尖顶如刀刃刺天；四十尺高的棱镜玻璃墙环绕宫殿，只能从十二道门进入。",
+   "anchor": "a massive stone-and-steel tower crowned with spires of glass that pierce the sky like blades",
+   "start": 435,
+   "end": 527
+  },
+  {
+   "fact": "醒来时铁颈圈冰冷、勒得她喘不过气；身体沉得厉害，只想继续睡。",
+   "anchor": "The iron collar is cold and stifling at my throat.",
+   "start": 138,
+   "end": 188
+  },
+  {
+   "fact": "庭院的奇幻景象让她闪回：她曾在 Tenebris 大厅顶端的铁笼里，看十岁的 Ballast 被 Kallias 逼着操控一群毒蛇。",
+   "anchor": "I blink and I am in an iron cage at the peak of the great hall in Tenebris, looking down at ten-year-old Ballast",
+   "start": 4185,
+   "end": 4297
+  },
+  {
+   "fact": "Valrún 的外貌：深色皮肤在阳光下发亮、无袖叶绿长裙、白发垂肩、手臂纹着绿色漩涡，额上不是宝石而是一顶沉甸甸的祖母绿王冠。",
+   "anchor": "Valrún’s smooth dark skin gleams in the falling sunlight.",
+   "start": 8026,
+   "end": 8083
+  },
+  {
+   "fact": "Valrún 一边拨弄膝上的藤蔓（花随她手指开放）一边说：你背叛了国家，我很惊讶你敢回来。",
+   "anchor": "“You have betrayed your country. I am astonished you dared to return.”",
+   "start": 9531,
+   "end": 9601
+  },
+  {
+   "fact": "她开始交报告：十一年前她被派去 Tenebris 当间谍，扮成杂技演员，监视被绑在山心的 Yellow Lord；八年后听到挖掘计划，当晚逃出报信。",
+   "anchor": "Eleven years ago, I was sent as a spy to Tenebris.",
+   "start": 11833,
+   "end": 11883
+  },
+  {
+   "fact": "她咬牙指出：Brandr 谋杀了父亲、偷走他的力量，他受的不是 Prism Lady 而是 Ghost Lord 的祝福；而 Valrún 早就知道。",
+   "anchor": "“Brandr isn’t blessed by the Prism Lady but the Ghost Lord.”",
+   "start": 16094,
+   "end": 16154
+  },
+  {
+   "fact": "Brandr 宣判：她不该活，但他这位 Prism Master 会「仁慈」——把她绑进尖塔，也许日后有用，没用就让她在牢里耗尽余年。",
+   "anchor": "Bind her in the spire.",
+   "start": 16777,
+   "end": 16799
+  }
+ ]
+}

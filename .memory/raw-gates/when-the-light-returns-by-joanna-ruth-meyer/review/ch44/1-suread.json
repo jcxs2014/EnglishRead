@@ -1,0 +1,50 @@
+{
+ "book": "when-the-light-returns-by-joanna-ruth-meyer",
+ "chapter": "ch44",
+ "text": "notes/books/novels/when-the-light-returns-by-joanna-ruth-meyer/text/ch44_now_vil.txt",
+ "r1_mode": "production pre-md suread (authored from text before md); trimmed to <=8",
+ "facts": [
+  {
+   "fact": "皇帝的舰队从 Oram City 码头解缆出发：共一百三十艘，像一群白天鹅破浪东进；Vil 站在最前一艘上，血液在歌唱。",
+   "anchor": "There are a hundred and thirty of them, and they glide east through the waves like a flock of white swans.",
+   "start": 184,
+   "end": 290
+  },
+  {
+   "fact": "战舰已装满成千上万罐 Skaandan Fire，准备把 Iljaria 打跪下；铁矿及时开采与制造，他视为神站在他这边的标志。",
+   "anchor": "Now they’re loaded with thousands of canisters of Skaandan Fire",
+   "start": 753,
+   "end": 816
+  },
+  {
+   "fact": "他打算按「配不配」重新分配力量：从配不上的人手里拿走，交给配得上的人；还想抢在 Junius 之前找到夺取魔法的办法。",
+   "anchor": "take power from those who don’t deserve it, and give it to those who do",
+   "start": 1570,
+   "end": 1641
+  },
+  {
+   "fact": "Junius 笑着威胁：如果武器不管用、征服 Iljaria 失败，他就把一罐塞进 Vil 的胸腔点燃——「至少对你会有用」。",
+   "anchor": "I will shove a canister into your chest cavity and light it on fire.",
+   "start": 2608,
+   "end": 2676
+  },
+  {
+   "fact": "Junius 笑时，Vil 忽然被他和 Kallias 的相似惊到：两人都以别人的痛苦为乐。",
+   "anchor": "his similarity to Kallias; both men seemed to take great pleasure in the pain of others.",
+   "start": 2939,
+   "end": 3027
+  },
+  {
+   "fact": "Junius 要 Aelia 进舱倒酒；她以「在外面没那么难受、风让胃好受些」为由拒绝，父亲的 grip 收紧。",
+   "anchor": "but I feel less ill out here. The wind eases my stomach.",
+   "start": 3245,
+   "end": 3301
+  },
+  {
+   "fact": "甲板上只剩两人时，Vil 轻声说：我们很快就能摆脱他了；她的呼吸一滞，船继续向前。",
+   "anchor": "We will be rid of him soon",
+   "start": 3956,
+   "end": 3982
+  }
+ ]
+}

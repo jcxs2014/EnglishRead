@@ -1,0 +1,430 @@
+{
+ "chapter": 38,
+ "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/when-the-light-returns-by-joanna-ruth-meyer/ch38 chapter twenty two brynja.md",
+ "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/when-the-light-returns-by-joanna-ruth-meyer/text/ch38_chapter_twenty_two_brynja.txt",
+ "verdict": "ok",
+ "quotes": [
+  {
+   "block": "原句1",
+   "no": 1,
+   "segments": [
+    {
+     "text": "I wake with the plum stone from the Green Lady clutched tight in my right hand. Malen is sitting beside me, weaving long",
+     "ok": true,
+     "pos": 92
+    }
+   ],
+   "words": 36
+  },
+  {
+   "block": "原句2",
+   "no": 2,
+   "segments": [
+    {
+     "text": "“What is wrong or right,” she says, “except what we make of it? Who are you to decide who does or does not deserve power",
+     "ok": true,
+     "pos": 2350
+    }
+   ],
+   "words": 37
+  },
+  {
+   "block": "原句3",
+   "no": 3,
+   "segments": [
+    {
+     "text": "“And because you serve Valrún, you’re allowed to visit her.” “Yes.” Malen’s fingers work faster and faster on the loom. ",
+     "ok": true,
+     "pos": 4146
+    }
+   ],
+   "words": 45
+  },
+  {
+   "block": "原句4",
+   "no": 4,
+   "segments": [
+    {
+     "text": "Malen shrugs, closing in on herself again. “If there was even the slightest chance that you could save Lilja, wouldn’t y",
+     "ok": true,
+     "pos": 4468
+    }
+   ],
+   "words": 38
+  },
+  {
+   "block": "原句5",
+   "no": 5,
+   "segments": [
+    {
+     "text": "“You will do it, or I will kill him.” My eyes flick to Finnur. “Not him,” Valrún scoffs. It feels like the earth shakes ",
+     "ok": true,
+     "pos": 6519
+    }
+   ],
+   "words": 39
+  },
+  {
+   "block": "原句6",
+   "no": 6,
+   "segments": [
+    {
+     "text": "“And you, son of mine. You have come at last.” “My Lady,” says Finnur, his voice cracking. He falls to his knees before ",
+     "ok": true,
+     "pos": 10357
+    }
+   ],
+   "words": 35
+  },
+  {
+   "block": "原句7",
+   "no": 7,
+   "segments": [
+    {
+     "text": "“We have watched over humanity,” she says. “We have shaped them to our wills. For good. And for ill. I have told my kins",
+     "ok": true,
+     "pos": 11127
+    }
+   ],
+   "words": 36
+  },
+  {
+   "block": "原句8",
+   "no": 8,
+   "segments": [
+    {
+     "text": "She allows herself to be bound with an iron collar that Finnur and I weave with powerful Prism and Bronze magic. Finnur ",
+     "ok": true,
+     "pos": 11928
+    }
+   ],
+   "words": 40
+  },
+  {
+   "block": "原句9",
+   "no": 9,
+   "segments": [
+    {
+     "text": "I think of Ballast in the spire, and I take Salin by the hand, slip into her mind. I read her quickly: She is young and ",
+     "ok": true,
+     "pos": 12807
+    }
+   ],
+   "words": 37
+  },
+  {
+   "block": "原句10",
+   "no": 10,
+   "segments": [
+    {
+     "text": "We come to a grave freshly dug into the ice, and here the Gray Lady kneels, bowing her head. There is a weariness in her",
+     "ok": true,
+     "pos": 16157
+    }
+   ],
+   "words": 37
+  },
+  {
+   "block": "原句11",
+   "no": 11,
+   "segments": [
+    {
+     "text": "“My Lady, what are you making?” I ask as my mother and I draw near. “I am making a jar,” says the Brown Lady, the wheel ",
+     "ok": true,
+     "pos": 18322
+    }
+   ],
+   "words": 33
+  },
+  {
+   "block": "原句12",
+   "no": 12,
+   "segments": [
+    {
+     "text": "I am not arrogant enough to believe that I am unaffected by the draw of power. Wielding my magic makes my blood sing; be",
+     "ok": true,
+     "pos": 20922
+    }
+   ],
+   "words": 53
+  },
+  {
+   "block": "原句13",
+   "no": 13,
+   "segments": [
+    {
+     "text": "It’s too much for me alone, too much even for me and Ballast and Finnur. But damn the earth and everything in it, I am g",
+     "ok": true,
+     "pos": 21658
+    }
+   ],
+   "words": 28
+  }
+ ],
+ "blocks": [
+  {
+   "block": "原句1",
+   "cjk": {
+    "中文理解": 40,
+    "关键词": 0,
+    "为什么这样写": 81,
+    "读者视角提示": 24
+   },
+   "cjk_ratio": {
+    "中文理解": 0.69,
+    "关键词": 0.0,
+    "为什么这样写": 0.79,
+    "读者视角提示": 0.89
+   }
+  },
+  {
+   "block": "原句2",
+   "cjk": {
+    "中文理解": 53,
+    "关键词": 0,
+    "为什么这样写": 100,
+    "读者视角提示": 19
+   },
+   "cjk_ratio": {
+    "中文理解": 0.82,
+    "关键词": 0.0,
+    "为什么这样写": 0.8,
+    "读者视角提示": 0.63
+   }
+  },
+  {
+   "block": "原句3",
+   "cjk": {
+    "中文理解": 68,
+    "关键词": 0,
+    "为什么这样写": 86,
+    "读者视角提示": 27
+   },
+   "cjk_ratio": {
+    "中文理解": 0.65,
+    "关键词": 0.0,
+    "为什么这样写": 0.84,
+    "读者视角提示": 0.79
+   }
+  },
+  {
+   "block": "原句4",
+   "cjk": {
+    "中文理解": 51,
+    "关键词": 0,
+    "为什么这样写": 78,
+    "读者视角提示": 20
+   },
+   "cjk_ratio": {
+    "中文理解": 0.73,
+    "关键词": 0.0,
+    "为什么这样写": 0.71,
+    "读者视角提示": 0.8
+   }
+  },
+  {
+   "block": "原句5",
+   "cjk": {
+    "中文理解": 48,
+    "关键词": 0,
+    "为什么这样写": 85,
+    "读者视角提示": 24
+   },
+   "cjk_ratio": {
+    "中文理解": 0.56,
+    "关键词": 0.0,
+    "为什么这样写": 0.78,
+    "读者视角提示": 0.83
+   }
+  },
+  {
+   "block": "原句6",
+   "cjk": {
+    "中文理解": 37,
+    "关键词": 0,
+    "为什么这样写": 86,
+    "读者视角提示": 32
+   },
+   "cjk_ratio": {
+    "中文理解": 0.63,
+    "关键词": 0.0,
+    "为什么这样写": 0.8,
+    "读者视角提示": 0.73
+   }
+  },
+  {
+   "block": "原句7",
+   "cjk": {
+    "中文理解": 53,
+    "关键词": 0,
+    "为什么这样写": 77,
+    "读者视角提示": 22
+   },
+   "cjk_ratio": {
+    "中文理解": 0.82,
+    "关键词": 0.0,
+    "为什么这样写": 0.82,
+    "读者视角提示": 0.81
+   }
+  },
+  {
+   "block": "原句8",
+   "cjk": {
+    "中文理解": 50,
+    "关键词": 0,
+    "为什么这样写": 84,
+    "读者视角提示": 21
+   },
+   "cjk_ratio": {
+    "中文理解": 0.57,
+    "关键词": 0.0,
+    "为什么这样写": 0.79,
+    "读者视角提示": 0.84
+   }
+  },
+  {
+   "block": "原句9",
+   "cjk": {
+    "中文理解": 37,
+    "关键词": 0,
+    "为什么这样写": 84,
+    "读者视角提示": 25
+   },
+   "cjk_ratio": {
+    "中文理解": 0.54,
+    "关键词": 0.0,
+    "为什么这样写": 0.81,
+    "读者视角提示": 0.64
+   }
+  },
+  {
+   "block": "原句10",
+   "cjk": {
+    "中文理解": 49,
+    "关键词": 0,
+    "为什么这样写": 86,
+    "读者视角提示": 22
+   },
+   "cjk_ratio": {
+    "中文理解": 0.71,
+    "关键词": 0.0,
+    "为什么这样写": 0.79,
+    "读者视角提示": 0.85
+   }
+  },
+  {
+   "block": "原句11",
+   "cjk": {
+    "中文理解": 35,
+    "关键词": 0,
+    "为什么这样写": 86,
+    "读者视角提示": 22
+   },
+   "cjk_ratio": {
+    "中文理解": 0.59,
+    "关键词": 0.0,
+    "为什么这样写": 0.74,
+    "读者视角提示": 0.81
+   }
+  },
+  {
+   "block": "原句12",
+   "cjk": {
+    "中文理解": 59,
+    "关键词": 0,
+    "为什么这样写": 82,
+    "读者视角提示": 35
+   },
+   "cjk_ratio": {
+    "中文理解": 0.91,
+    "关键词": 0.0,
+    "为什么这样写": 0.85,
+    "读者视角提示": 0.88
+   }
+  },
+  {
+   "block": "原句13",
+   "cjk": {
+    "中文理解": 40,
+    "关键词": 0,
+    "为什么这样写": 76,
+    "读者视角提示": 28
+   },
+   "cjk_ratio": {
+    "中文理解": 0.69,
+    "关键词": 0.0,
+    "为什么这样写": 0.85,
+    "读者视角提示": 0.88
+   }
+  }
+ ],
+ "form": {
+  "h1": "38. Chapter Twenty-Two: Brynja",
+  "h1_shape_ok": true,
+  "nav_count": 5,
+  "nav_count_ok": true,
+  "nav_counts": [
+   5
+  ],
+  "nav_missing": [],
+  "subitems_modal": [
+   "中文理解",
+   "关键词",
+   "为什么这样写",
+   "读者视角提示"
+  ],
+  "blocks": 13,
+  "block_median": 7.0,
+  "block_range": [
+   3,
+   13
+  ],
+  "profile": "novels",
+  "profile_subitems": [
+   "中文理解",
+   "关键词",
+   "为什么这样写",
+   "读者视角提示"
+  ],
+  "profile_optional": [
+   "句子结构"
+  ],
+  "baseline": "book"
+ },
+ "counts": {
+  "blocks": 13,
+  "quote_long": 0,
+  "segments": 13,
+  "segment_miss": 0,
+  "struct_bad": 0,
+  "empty_quote": 0,
+  "keyword_bad": 0,
+  "cjk_low": 0,
+  "template": 0,
+  "keyword_long": 0,
+  "hole": 0,
+  "block_count": 0,
+  "words": 4242,
+  "block_target": [
+   8,
+   13
+  ],
+  "block_hint": "块数 13 偏离本书常见区间 4–10（本书 81 章中位 7、最高 13（同类书按本书分布判））"
+ },
+ "block_limit": {
+  "lo": 2,
+  "hi": 15,
+  "basis": "本书 81 章中位 7、最高 13（同类书按本书分布判）"
+ },
+ "issues": {
+  "struct": [],
+  "empty_quote": [],
+  "keyword": [],
+  "cjk": [],
+  "quote_long": [],
+  "template": [],
+  "keyword_long": [],
+  "hole": [],
+  "block_count": []
+ }
+}

@@ -1,0 +1,268 @@
+{
+ "chapter": 20,
+ "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/when-the-light-returns-by-joanna-ruth-meyer/ch20 chapter eleven ballast.md",
+ "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/when-the-light-returns-by-joanna-ruth-meyer/text/ch20_chapter_eleven_ballast.txt",
+ "verdict": "ok",
+ "quotes": [
+  {
+   "block": "原句1",
+   "no": 1,
+   "segments": [
+    {
+     "text": "I am wrenched back into my proper body with a song. I lie gasping on the grass, staring up at spinning stars, music ring",
+     "ok": true,
+     "pos": 96
+    }
+   ],
+   "words": 33
+  },
+  {
+   "block": "原句2",
+   "no": 2,
+   "segments": [
+    {
+     "text": "She’s angry, fighting tears, and her fingers flash in my sight line. You stupid, stupid boy. You could have lost yoursel",
+     "ok": true,
+     "pos": 946
+    }
+   ],
+   "words": 40
+  },
+  {
+   "block": "原句3",
+   "no": 3,
+   "segments": [
+    {
+     "text": "She slaps me hard across the face, and I suck in a breath and stare at her. Then she’s weeping like her heart is broken.",
+     "ok": true,
+     "pos": 1254
+    }
+   ],
+   "words": 40
+  },
+  {
+   "block": "原句4",
+   "no": 4,
+   "segments": [
+    {
+     "text": "My heart jolts as she pulls something from her pocket and lays it in my hand: my ring, the etched metal and polished blu",
+     "ok": true,
+     "pos": 2185
+    }
+   ],
+   "words": 38
+  },
+  {
+   "block": "原句5",
+   "no": 5,
+   "segments": [
+    {
+     "text": "A cat winds around my ankles when we are halfway between the White Sector and the Blue, where my mother has determined w",
+     "ok": true,
+     "pos": 6463
+    }
+   ],
+   "words": 64
+  },
+  {
+   "block": "原句6",
+   "no": 6,
+   "segments": [
+    {
+     "text": "“It’s where you would have gone,” she says, if . . . She doesn’t finish her thought. If we could have escaped my father ",
+     "ok": true,
+     "pos": 8137
+    }
+   ],
+   "words": 41
+  },
+  {
+   "block": "原句7",
+   "no": 7,
+   "segments": [
+    {
+     "text": "Her hand on my arm makes me look at her again. Patience, Ballast, she says. All in good time. I just wish I believed her",
+     "ok": true,
+     "pos": 10987
+    }
+   ],
+   "words": 25
+  }
+ ],
+ "blocks": [
+  {
+   "block": "原句1",
+   "cjk": {
+    "中文理解": 44,
+    "关键词": 0,
+    "为什么这样写": 96,
+    "读者视角提示": 34
+   },
+   "cjk_ratio": {
+    "中文理解": 0.88,
+    "关键词": 0.0,
+    "为什么这样写": 0.85,
+    "读者视角提示": 0.85
+   }
+  },
+  {
+   "block": "原句2",
+   "cjk": {
+    "中文理解": 58,
+    "关键词": 0,
+    "为什么这样写": 85,
+    "读者视角提示": 37
+   },
+   "cjk_ratio": {
+    "中文理解": 0.85,
+    "关键词": 0.0,
+    "为什么这样写": 0.82,
+    "读者视角提示": 0.66
+   }
+  },
+  {
+   "block": "原句3",
+   "cjk": {
+    "中文理解": 54,
+    "关键词": 0,
+    "为什么这样写": 97,
+    "读者视角提示": 36
+   },
+   "cjk_ratio": {
+    "中文理解": 0.89,
+    "关键词": 0.0,
+    "为什么这样写": 0.87,
+    "读者视角提示": 0.88
+   }
+  },
+  {
+   "block": "原句4",
+   "cjk": {
+    "中文理解": 50,
+    "关键词": 0,
+    "为什么这样写": 106,
+    "读者视角提示": 35
+   },
+   "cjk_ratio": {
+    "中文理解": 0.64,
+    "关键词": 0.0,
+    "为什么这样写": 0.81,
+    "读者视角提示": 0.8
+   }
+  },
+  {
+   "block": "原句5",
+   "cjk": {
+    "中文理解": 80,
+    "关键词": 0,
+    "为什么这样写": 89,
+    "读者视角提示": 27
+   },
+   "cjk_ratio": {
+    "中文理解": 0.71,
+    "关键词": 0.0,
+    "为什么这样写": 0.71,
+    "读者视角提示": 0.87
+   }
+  },
+  {
+   "block": "原句6",
+   "cjk": {
+    "中文理解": 59,
+    "关键词": 0,
+    "为什么这样写": 87,
+    "读者视角提示": 35
+   },
+   "cjk_ratio": {
+    "中文理解": 0.82,
+    "关键词": 0.0,
+    "为什么这样写": 0.68,
+    "读者视角提示": 0.85
+   }
+  },
+  {
+   "block": "原句7",
+   "cjk": {
+    "中文理解": 39,
+    "关键词": 0,
+    "为什么这样写": 90,
+    "读者视角提示": 41
+   },
+   "cjk_ratio": {
+    "中文理解": 0.74,
+    "关键词": 0.0,
+    "为什么这样写": 0.85,
+    "读者视角提示": 0.85
+   }
+  }
+ ],
+ "form": {
+  "h1": "20. Chapter Eleven: Ballast",
+  "h1_shape_ok": true,
+  "nav_count": 5,
+  "nav_count_ok": true,
+  "nav_counts": [
+   5
+  ],
+  "nav_missing": [],
+  "subitems_modal": [
+   "中文理解",
+   "关键词",
+   "为什么这样写",
+   "读者视角提示"
+  ],
+  "blocks": 7,
+  "block_median": 7.0,
+  "block_range": [
+   3,
+   13
+  ],
+  "profile": "novels",
+  "profile_subitems": [
+   "中文理解",
+   "关键词",
+   "为什么这样写",
+   "读者视角提示"
+  ],
+  "profile_optional": [
+   "句子结构"
+  ],
+  "baseline": "book"
+ },
+ "counts": {
+  "blocks": 7,
+  "quote_long": 0,
+  "segments": 7,
+  "segment_miss": 0,
+  "struct_bad": 0,
+  "empty_quote": 0,
+  "keyword_bad": 0,
+  "cjk_low": 0,
+  "template": 0,
+  "keyword_long": 0,
+  "hole": 0,
+  "block_count": 0,
+  "words": 2116,
+  "block_target": [
+   4,
+   7
+  ],
+  "block_hint": ""
+ },
+ "block_limit": {
+  "lo": 2,
+  "hi": 15,
+  "basis": "本书 81 章中位 7、最高 13（同类书按本书分布判）"
+ },
+ "issues": {
+  "struct": [],
+  "empty_quote": [],
+  "keyword": [],
+  "cjk": [],
+  "quote_long": [],
+  "template": [],
+  "keyword_long": [],
+  "hole": [],
+  "block_count": []
+ }
+}

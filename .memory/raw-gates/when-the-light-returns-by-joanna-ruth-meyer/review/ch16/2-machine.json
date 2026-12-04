@@ -1,0 +1,241 @@
+{
+ "chapter": 16,
+ "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/when-the-light-returns-by-joanna-ruth-meyer/ch16 chapter nine ballast.md",
+ "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/when-the-light-returns-by-joanna-ruth-meyer/text/ch16_chapter_nine_ballast.txt",
+ "verdict": "ok",
+ "quotes": [
+  {
+   "block": "原句1",
+   "no": 1,
+   "segments": [
+    {
+     "text": "The Galdur Skjöld shimmers in the starlight, far larger than I expected, larger even than I can properly comprehend. I h",
+     "ok": true,
+     "pos": 138
+    }
+   ],
+   "words": 60
+  },
+  {
+   "block": "原句2",
+   "no": 2,
+   "segments": [
+    {
+     "text": "The barrier stretches up what appears to be infinitely into the night sky, and I can sense it extends similarly far unde",
+     "ok": true,
+     "pos": 443
+    }
+   ],
+   "words": 34
+  },
+  {
+   "block": "原句3",
+   "no": 3,
+   "segments": [
+    {
+     "text": "I will call all the bits of White magic that live in this piece of the wall; I will ask them to join together and make a",
+     "ok": true,
+     "pos": 1367
+    }
+   ],
+   "words": 43
+  },
+  {
+   "block": "原句4",
+   "no": 4,
+   "segments": [
+    {
+     "text": "Something pulses in my mind, not words, like Brynja could send me, not even images or emotions like how I communicate wi",
+     "ok": true,
+     "pos": 2787
+    }
+   ],
+   "words": 36
+  },
+  {
+   "block": "原句5",
+   "no": 5,
+   "segments": [
+    {
+     "text": "I ponder the animals I have sent across the border multiple times. They work no magic to cross; they are not allowed thr",
+     "ok": true,
+     "pos": 3214
+    }
+   ],
+   "words": 48
+  },
+  {
+   "block": "原句6",
+   "no": 6,
+   "segments": [
+    {
+     "text": "I realize several things at once: Even as a starling, I have only one eye; I see still half a world. I should have given",
+     "ok": true,
+     "pos": 6299
+    }
+   ],
+   "words": 49
+  }
+ ],
+ "blocks": [
+  {
+   "block": "原句1",
+   "cjk": {
+    "中文理解": 67,
+    "关键词": 0,
+    "为什么这样写": 114,
+    "读者视角提示": 32
+   },
+   "cjk_ratio": {
+    "中文理解": 0.78,
+    "关键词": 0.0,
+    "为什么这样写": 0.88,
+    "读者视角提示": 0.86
+   }
+  },
+  {
+   "block": "原句2",
+   "cjk": {
+    "中文理解": 32,
+    "关键词": 0,
+    "为什么这样写": 106,
+    "读者视角提示": 23
+   },
+   "cjk_ratio": {
+    "中文理解": 0.84,
+    "关键词": 0.0,
+    "为什么这样写": 0.83,
+    "读者视角提示": 0.74
+   }
+  },
+  {
+   "block": "原句3",
+   "cjk": {
+    "中文理解": 54,
+    "关键词": 0,
+    "为什么这样写": 92,
+    "读者视角提示": 30
+   },
+   "cjk_ratio": {
+    "中文理解": 0.79,
+    "关键词": 0.0,
+    "为什么这样写": 0.74,
+    "读者视角提示": 0.83
+   }
+  },
+  {
+   "block": "原句4",
+   "cjk": {
+    "中文理解": 55,
+    "关键词": 0,
+    "为什么这样写": 100,
+    "读者视角提示": 34
+   },
+   "cjk_ratio": {
+    "中文理解": 0.8,
+    "关键词": 0.0,
+    "为什么这样写": 0.85,
+    "读者视角提示": 0.92
+   }
+  },
+  {
+   "block": "原句5",
+   "cjk": {
+    "中文理解": 63,
+    "关键词": 0,
+    "为什么这样写": 111,
+    "读者视角提示": 32
+   },
+   "cjk_ratio": {
+    "中文理解": 0.7,
+    "关键词": 0.0,
+    "为什么这样写": 0.86,
+    "读者视角提示": 0.7
+   }
+  },
+  {
+   "block": "原句6",
+   "cjk": {
+    "中文理解": 78,
+    "关键词": 0,
+    "为什么这样写": 102,
+    "读者视角提示": 30
+   },
+   "cjk_ratio": {
+    "中文理解": 0.92,
+    "关键词": 0.0,
+    "为什么这样写": 0.85,
+    "读者视角提示": 0.81
+   }
+  }
+ ],
+ "form": {
+  "h1": "16. Chapter Nine: Ballast",
+  "h1_shape_ok": true,
+  "nav_count": 5,
+  "nav_count_ok": true,
+  "nav_counts": [
+   5
+  ],
+  "nav_missing": [],
+  "subitems_modal": [
+   "中文理解",
+   "关键词",
+   "为什么这样写",
+   "读者视角提示"
+  ],
+  "blocks": 6,
+  "block_median": 7.0,
+  "block_range": [
+   3,
+   13
+  ],
+  "profile": "novels",
+  "profile_subitems": [
+   "中文理解",
+   "关键词",
+   "为什么这样写",
+   "读者视角提示"
+  ],
+  "profile_optional": [
+   "句子结构"
+  ],
+  "baseline": "book"
+ },
+ "counts": {
+  "blocks": 6,
+  "quote_long": 0,
+  "segments": 6,
+  "segment_miss": 0,
+  "struct_bad": 0,
+  "empty_quote": 0,
+  "keyword_bad": 0,
+  "cjk_low": 0,
+  "template": 0,
+  "keyword_long": 0,
+  "hole": 0,
+  "block_count": 0,
+  "words": 1251,
+  "block_target": [
+   2,
+   4
+  ],
+  "block_hint": ""
+ },
+ "block_limit": {
+  "lo": 2,
+  "hi": 15,
+  "basis": "本书 81 章中位 7、最高 13（同类书按本书分布判）"
+ },
+ "issues": {
+  "struct": [],
+  "empty_quote": [],
+  "keyword": [],
+  "cjk": [],
+  "quote_long": [],
+  "template": [],
+  "keyword_long": [],
+  "hole": [],
+  "block_count": []
+ }
+}

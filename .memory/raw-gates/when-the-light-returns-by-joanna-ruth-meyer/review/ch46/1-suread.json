@@ -1,0 +1,56 @@
+{
+ "book": "when-the-light-returns-by-joanna-ruth-meyer",
+ "chapter": "ch46",
+ "text": "notes/books/novels/when-the-light-returns-by-joanna-ruth-meyer/text/ch46_chapter_twenty_six_ballast.txt",
+ "r1_mode": "production pre-md suread (authored from text before md); trimmed to <=8",
+ "facts": [
+  {
+   "fact": "母亲的声音把 Ballast 从地板上唤醒：他不知怎么就睡着了，双手又痛又流血，整个人被掏空。",
+   "anchor": "my hands aching and bloodied, all of me wrung out",
+   "start": 210,
+   "end": 259
+  },
+  {
+   "fact": "母亲说今晚有晚宴和一场「展示」，女王给他送了衣服；她猜是要展示力量、震慑 Skaanda 的女王。",
+   "anchor": "There is to be dinner and a demonstration.",
+   "start": 674,
+   "end": 716
+  },
+  {
+   "fact": "他打断母亲：Saga 在这里？母亲确认，并说 Iljaria 才是权力所在，人人都想分一块。",
+   "anchor": "“Saga’s here?”",
+   "start": 837,
+   "end": 851
+  },
+  {
+   "fact": "母亲要他答应别为 Brynja 做「蠢事」：让 Brynja 管自己的事，他管自己的。",
+   "anchor": "let Brynja look to her own affairs",
+   "start": 1622,
+   "end": 1656
+  },
+  {
+   "fact": "他顶回母亲对 Brynja 的指责：Brynja 从没要求他做或成为他不是的东西，不像他见过的其他所有人。",
+   "anchor": "Brynja has never asked me to do or to be something I am not",
+   "start": 4035,
+   "end": 4094
+  },
+  {
+   "fact": "母亲承认：她早该带他离开 Tenebris，可她太害怕——怕他父亲，也怕她妹妹；她习惯了被操纵、被利用。",
+   "anchor": "I was too afraid. Of your father.",
+   "start": 4369,
+   "end": 4402
+  },
+  {
+   "fact": "他问她想要什么，她说：自由、价值、被夺走的人生；他抓住她双臂说「你都有了」。",
+   "anchor": "Freedom,” she says. “Worth. The life that was taken from me.",
+   "start": 5027,
+   "end": 5087
+  },
+  {
+   "fact": "结尾：母亲命令他去穿衣服，并要他发誓不做蠢事；他挣开她去准备，但没有许诺。",
+   "anchor": "But I make no promise.",
+   "start": 6696,
+   "end": 6718
+  }
+ ]
+}

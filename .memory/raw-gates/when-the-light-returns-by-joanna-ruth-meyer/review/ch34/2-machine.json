@@ -1,0 +1,241 @@
+{
+ "chapter": 34,
+ "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/when-the-light-returns-by-joanna-ruth-meyer/ch34 now saga.md",
+ "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/when-the-light-returns-by-joanna-ruth-meyer/text/ch34_now_saga.txt",
+ "verdict": "ok",
+ "quotes": [
+  {
+   "block": "原句1",
+   "no": 1,
+   "segments": [
+    {
+     "text": "Tenebris looms near, a shadow of dark, jagged rock against the sun. It’s strange to see it bare of ice and snow, but the",
+     "ok": true,
+     "pos": 60
+    }
+   ],
+   "words": 37
+  },
+  {
+   "block": "原句2",
+   "no": 2,
+   "segments": [
+    {
+     "text": "In the end, I got my way, and only Leifur and Pala accompanied me the long miles between my home and the site of my grea",
+     "ok": true,
+     "pos": 1451
+    }
+   ],
+   "words": 42
+  },
+  {
+   "block": "原句3",
+   "no": 3,
+   "segments": [
+    {
+     "text": "There are plants and potted trees—none of them orange trees, like the one that stood outside of my glass cage when I was",
+     "ok": true,
+     "pos": 7062
+    }
+   ],
+   "words": 61
+  },
+  {
+   "block": "原句4",
+   "no": 4,
+   "segments": [
+    {
+     "text": "Vil turns at our approach. His face is hard, not the slightest spark of affection or warmth in his eyes. My chest swirls",
+     "ok": true,
+     "pos": 8149
+    }
+   ],
+   "words": 31
+  },
+  {
+   "block": "原句5",
+   "no": 5,
+   "segments": [
+    {
+     "text": "“You are unfit to be queen,” he spits. “You abandoned your country, leaving it leaderless and aimless, and came here to ",
+     "ok": true,
+     "pos": 16237
+    }
+   ],
+   "words": 31
+  },
+  {
+   "block": "原句6",
+   "no": 6,
+   "segments": [
+    {
+     "text": "Then I stalk from the great hall with Leifur and Pala at my heels. But I don’t go home. I go to find the one person in T",
+     "ok": true,
+     "pos": 17101
+    }
+   ],
+   "words": 34
+  }
+ ],
+ "blocks": [
+  {
+   "block": "原句1",
+   "cjk": {
+    "中文理解": 54,
+    "关键词": 0,
+    "为什么这样写": 71,
+    "读者视角提示": 21
+   },
+   "cjk_ratio": {
+    "中文理解": 0.78,
+    "关键词": 0.0,
+    "为什么这样写": 0.79,
+    "读者视角提示": 0.64
+   }
+  },
+  {
+   "block": "原句2",
+   "cjk": {
+    "中文理解": 45,
+    "关键词": 0,
+    "为什么这样写": 89,
+    "读者视角提示": 27
+   },
+   "cjk_ratio": {
+    "中文理解": 0.65,
+    "关键词": 0.0,
+    "为什么这样写": 0.87,
+    "读者视角提示": 0.9
+   }
+  },
+  {
+   "block": "原句3",
+   "cjk": {
+    "中文理解": 70,
+    "关键词": 0,
+    "为什么这样写": 105,
+    "读者视角提示": 21
+   },
+   "cjk_ratio": {
+    "中文理解": 0.79,
+    "关键词": 0.0,
+    "为什么这样写": 0.83,
+    "读者视角提示": 0.81
+   }
+  },
+  {
+   "block": "原句4",
+   "cjk": {
+    "中文理解": 40,
+    "关键词": 0,
+    "为什么这样写": 68,
+    "读者视角提示": 27
+   },
+   "cjk_ratio": {
+    "中文理解": 0.85,
+    "关键词": 0.0,
+    "为什么这样写": 0.84,
+    "读者视角提示": 0.79
+   }
+  },
+  {
+   "block": "原句5",
+   "cjk": {
+    "中文理解": 38,
+    "关键词": 0,
+    "为什么这样写": 88,
+    "读者视角提示": 34
+   },
+   "cjk_ratio": {
+    "中文理解": 0.69,
+    "关键词": 0.0,
+    "为什么这样写": 0.86,
+    "读者视角提示": 0.92
+   }
+  },
+  {
+   "block": "原句6",
+   "cjk": {
+    "中文理解": 33,
+    "关键词": 0,
+    "为什么这样写": 82,
+    "读者视角提示": 17
+   },
+   "cjk_ratio": {
+    "中文理解": 0.6,
+    "关键词": 0.0,
+    "为什么这样写": 0.85,
+    "读者视角提示": 0.57
+   }
+  }
+ ],
+ "form": {
+  "h1": "34. Now: Saga",
+  "h1_shape_ok": true,
+  "nav_count": 5,
+  "nav_count_ok": true,
+  "nav_counts": [
+   5
+  ],
+  "nav_missing": [],
+  "subitems_modal": [
+   "中文理解",
+   "关键词",
+   "为什么这样写",
+   "读者视角提示"
+  ],
+  "blocks": 6,
+  "block_median": 7.0,
+  "block_range": [
+   3,
+   13
+  ],
+  "profile": "novels",
+  "profile_subitems": [
+   "中文理解",
+   "关键词",
+   "为什么这样写",
+   "读者视角提示"
+  ],
+  "profile_optional": [
+   "句子结构"
+  ],
+  "baseline": "book"
+ },
+ "counts": {
+  "blocks": 6,
+  "quote_long": 0,
+  "segments": 6,
+  "segment_miss": 0,
+  "struct_bad": 0,
+  "empty_quote": 0,
+  "keyword_bad": 0,
+  "cjk_low": 0,
+  "template": 0,
+  "keyword_long": 0,
+  "hole": 0,
+  "block_count": 0,
+  "words": 3276,
+  "block_target": [
+   6,
+   10
+  ],
+  "block_hint": ""
+ },
+ "block_limit": {
+  "lo": 2,
+  "hi": 15,
+  "basis": "本书 81 章中位 7、最高 13（同类书按本书分布判）"
+ },
+ "issues": {
+  "struct": [],
+  "empty_quote": [],
+  "keyword": [],
+  "cjk": [],
+  "quote_long": [],
+  "template": [],
+  "keyword_long": [],
+  "hole": [],
+  "block_count": []
+ }
+}

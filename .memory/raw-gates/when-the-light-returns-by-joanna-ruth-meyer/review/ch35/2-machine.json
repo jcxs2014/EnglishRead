@@ -1,0 +1,322 @@
+{
+ "chapter": 35,
+ "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/when-the-light-returns-by-joanna-ruth-meyer/ch35 chapter twenty brynja.md",
+ "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/when-the-light-returns-by-joanna-ruth-meyer/text/ch35_chapter_twenty_brynja.txt",
+ "verdict": "ok",
+ "quotes": [
+  {
+   "block": "原句1",
+   "no": 1,
+   "segments": [
+    {
+     "text": "I am eating lunch in the Skapari dining hall when Valrún summons me. Only Jóvin is here with me, the rest of the Skapari",
+     "ok": true,
+     "pos": 88
+    }
+   ],
+   "words": 36
+  },
+  {
+   "block": "原句2",
+   "no": 2,
+   "segments": [
+    {
+     "text": "I open my eyes at Malen’s gasp. Valrún has thrust a vine through her heart, and a poison flower blooms from her chest. B",
+     "ok": true,
+     "pos": 2091
+    }
+   ],
+   "words": 28
+  },
+  {
+   "block": "原句3",
+   "no": 3,
+   "segments": [
+    {
+     "text": "“I am not as powerless as you may think me,” Valrún goes on, flicking some invisible speck of dust off the arm of her ch",
+     "ok": true,
+     "pos": 2237
+    }
+   ],
+   "words": 60
+  },
+  {
+   "block": "原句4",
+   "no": 4,
+   "segments": [
+    {
+     "text": "“Heal Malen,” I snap at Valrún, “and I will tell you where the Green Lady is.” Valrún frowns where she sits, examining h",
+     "ok": true,
+     "pos": 4032
+    }
+   ],
+   "words": 42
+  },
+  {
+   "block": "原句5",
+   "no": 5,
+   "segments": [
+    {
+     "text": "The Green Lady plucks two of them from the tree, which now towers over her, stately and mature. She turns toward me and ",
+     "ok": true,
+     "pos": 6366
+    }
+   ],
+   "words": 37
+  },
+  {
+   "block": "原句6",
+   "no": 6,
+   "segments": [
+    {
+     "text": "“Your sister will come,” I say quietly, “if you do not.” I wonder if all the stories are true, if love and enmity both a",
+     "ok": true,
+     "pos": 7857
+    }
+   ],
+   "words": 39
+  },
+  {
+   "block": "原句7",
+   "no": 7,
+   "segments": [
+    {
+     "text": "Valrún watches from her chair, which is covered in a tangle of vines and poison flowers. An iron collar rests gingerly o",
+     "ok": true,
+     "pos": 8633
+    }
+   ],
+   "words": 41
+  },
+  {
+   "block": "原句8",
+   "no": 8,
+   "segments": [
+    {
+     "text": "She kneels beside Malen as she knelt beside the plum tree. She puts one hand on Malen’s heart and the other on Malen’s s",
+     "ok": true,
+     "pos": 8931
+    }
+   ],
+   "words": 62
+  },
+  {
+   "block": "原句9",
+   "no": 9,
+   "segments": [
+    {
+     "text": "My head is going fuzzy. My vision blears. I realize distantly that I am bleeding out. The Gray Lady will come for my sou",
+     "ok": true,
+     "pos": 9985
+    }
+   ],
+   "words": 25
+  }
+ ],
+ "blocks": [
+  {
+   "block": "原句1",
+   "cjk": {
+    "中文理解": 37,
+    "关键词": 0,
+    "为什么这样写": 64,
+    "读者视角提示": 20
+   },
+   "cjk_ratio": {
+    "中文理解": 0.55,
+    "关键词": 0.0,
+    "为什么这样写": 0.86,
+    "读者视角提示": 0.69
+   }
+  },
+  {
+   "block": "原句2",
+   "cjk": {
+    "中文理解": 39,
+    "关键词": 0,
+    "为什么这样写": 76,
+    "读者视角提示": 29
+   },
+   "cjk_ratio": {
+    "中文理解": 0.72,
+    "关键词": 0.0,
+    "为什么这样写": 0.85,
+    "读者视角提示": 0.63
+   }
+  },
+  {
+   "block": "原句3",
+   "cjk": {
+    "中文理解": 80,
+    "关键词": 0,
+    "为什么这样写": 72,
+    "读者视角提示": 31
+   },
+   "cjk_ratio": {
+    "中文理解": 0.72,
+    "关键词": 0.0,
+    "为什么这样写": 0.89,
+    "读者视角提示": 0.84
+   }
+  },
+  {
+   "block": "原句4",
+   "cjk": {
+    "中文理解": 58,
+    "关键词": 0,
+    "为什么这样写": 75,
+    "读者视角提示": 30
+   },
+   "cjk_ratio": {
+    "中文理解": 0.61,
+    "关键词": 0.0,
+    "为什么这样写": 0.81,
+    "读者视角提示": 0.83
+   }
+  },
+  {
+   "block": "原句5",
+   "cjk": {
+    "中文理解": 39,
+    "关键词": 0,
+    "为什么这样写": 70,
+    "读者视角提示": 18
+   },
+   "cjk_ratio": {
+    "中文理解": 0.55,
+    "关键词": 0.0,
+    "为什么这样写": 0.75,
+    "读者视角提示": 0.9
+   }
+  },
+  {
+   "block": "原句6",
+   "cjk": {
+    "中文理解": 47,
+    "关键词": 0,
+    "为什么这样写": 80,
+    "读者视角提示": 27
+   },
+   "cjk_ratio": {
+    "中文理解": 0.61,
+    "关键词": 0.0,
+    "为什么这样写": 0.68,
+    "读者视角提示": 0.84
+   }
+  },
+  {
+   "block": "原句7",
+   "cjk": {
+    "中文理解": 48,
+    "关键词": 0,
+    "为什么这样写": 79,
+    "读者视角提示": 20
+   },
+   "cjk_ratio": {
+    "中文理解": 0.69,
+    "关键词": 0.0,
+    "为什么这样写": 0.77,
+    "读者视角提示": 0.57
+   }
+  },
+  {
+   "block": "原句8",
+   "cjk": {
+    "中文理解": 77,
+    "关键词": 0,
+    "为什么这样写": 95,
+    "读者视角提示": 19
+   },
+   "cjk_ratio": {
+    "中文理解": 0.75,
+    "关键词": 0.0,
+    "为什么这样写": 0.88,
+    "读者视角提示": 0.79
+   }
+  },
+  {
+   "block": "原句9",
+   "cjk": {
+    "中文理解": 34,
+    "关键词": 0,
+    "为什么这样写": 69,
+    "读者视角提示": 27
+   },
+   "cjk_ratio": {
+    "中文理解": 0.74,
+    "关键词": 0.0,
+    "为什么这样写": 0.7,
+    "读者视角提示": 0.9
+   }
+  }
+ ],
+ "form": {
+  "h1": "35. Chapter Twenty: Brynja",
+  "h1_shape_ok": true,
+  "nav_count": 5,
+  "nav_count_ok": true,
+  "nav_counts": [
+   5
+  ],
+  "nav_missing": [],
+  "subitems_modal": [
+   "中文理解",
+   "关键词",
+   "为什么这样写",
+   "读者视角提示"
+  ],
+  "blocks": 9,
+  "block_median": 7.0,
+  "block_range": [
+   3,
+   13
+  ],
+  "profile": "novels",
+  "profile_subitems": [
+   "中文理解",
+   "关键词",
+   "为什么这样写",
+   "读者视角提示"
+  ],
+  "profile_optional": [
+   "句子结构"
+  ],
+  "baseline": "book"
+ },
+ "counts": {
+  "blocks": 9,
+  "quote_long": 0,
+  "segments": 9,
+  "segment_miss": 0,
+  "struct_bad": 0,
+  "empty_quote": 0,
+  "keyword_bad": 0,
+  "cjk_low": 0,
+  "template": 0,
+  "keyword_long": 0,
+  "hole": 0,
+  "block_count": 0,
+  "words": 2060,
+  "block_target": [
+   4,
+   6
+  ],
+  "block_hint": ""
+ },
+ "block_limit": {
+  "lo": 2,
+  "hi": 15,
+  "basis": "本书 81 章中位 7、最高 13（同类书按本书分布判）"
+ },
+ "issues": {
+  "struct": [],
+  "empty_quote": [],
+  "keyword": [],
+  "cjk": [],
+  "quote_long": [],
+  "template": [],
+  "keyword_long": [],
+  "hole": [],
+  "block_count": []
+ }
+}

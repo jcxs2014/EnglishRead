@@ -1,0 +1,430 @@
+{
+ "chapter": 62,
+ "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/when-the-light-returns-by-joanna-ruth-meyer/ch62 chapter thirty five ballast.md",
+ "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/when-the-light-returns-by-joanna-ruth-meyer/text/ch62_chapter_thirty_five_ballast.txt",
+ "verdict": "ok",
+ "quotes": [
+  {
+   "block": "原句1",
+   "no": 1,
+   "segments": [
+    {
+     "text": "Ten Skapari, all in a row, dressed in the colors of their magic: Blue and White, Brown and Violet, Red and Black, Green ",
+     "ok": true,
+     "pos": 133
+    }
+   ],
+   "words": 48
+  },
+  {
+   "block": "原句2",
+   "no": 2,
+   "segments": [
+    {
+     "text": "This is a sacred place. Some histories say it is where the world itself began, others that the First Ones awoke here, an",
+     "ok": true,
+     "pos": 603
+    }
+   ],
+   "words": 35
+  },
+  {
+   "block": "原句3",
+   "no": 3,
+   "segments": [
+    {
+     "text": "I glance around the circle to see the other Skapari are likewise fixed in place. My mother’s face gleams with tears, and",
+     "ok": true,
+     "pos": 2868
+    }
+   ],
+   "words": 58
+  },
+  {
+   "block": "原句4",
+   "no": 4,
+   "segments": [
+    {
+     "text": "“Faithful Skapari,” she says, her voice ringing clear, “today we call the First Ones to heel. Today we loose the Yellow ",
+     "ok": true,
+     "pos": 3278
+    }
+   ],
+   "words": 37
+  },
+  {
+   "block": "原句5",
+   "no": 5,
+   "segments": [
+    {
+     "text": "“That is where you are wrong, Finnur,” returns Valrún in a tone of fond indulgence. She turns to her Prism Master. “Bran",
+     "ok": true,
+     "pos": 4805
+    }
+   ],
+   "words": 45
+  },
+  {
+   "block": "原句6",
+   "no": 6,
+   "segments": [
+    {
+     "text": "The iron collar around my neck unlatches, falling to the stone, making sparks fly up. But though I feel the rush of my p",
+     "ok": true,
+     "pos": 5960
+    }
+   ],
+   "words": 40
+  },
+  {
+   "block": "原句7",
+   "no": 7,
+   "segments": [
+    {
+     "text": "“My Skapari!” Valrún shouts. “You are the most powerful wielders in all of Iljaria. I chose you and called you, knowing ",
+     "ok": true,
+     "pos": 6705
+    }
+   ],
+   "words": 46
+  },
+  {
+   "block": "原句8",
+   "no": 8,
+   "segments": [
+    {
+     "text": "“I am sorry, son of mine,” she says, quiet amid the roaring world. “I did not want this for you.” And I realize that thi",
+     "ok": true,
+     "pos": 10665
+    }
+   ],
+   "words": 43
+  },
+  {
+   "block": "原句9",
+   "no": 9,
+   "segments": [
+    {
+     "text": "All at once the full force of her magic rushes into me. I stagger under the weight of it, the blinding, white-hot pain. ",
+     "ok": true,
+     "pos": 10870
+    }
+   ],
+   "words": 31
+  },
+  {
+   "block": "原句10",
+   "no": 10,
+   "segments": [
+    {
+     "text": "Yet as I am filled, the Blue Lady is emptied. I watch in horror as the life drains out of her, more and more, until ther",
+     "ok": true,
+     "pos": 11344
+    }
+   ],
+   "words": 38
+  },
+  {
+   "block": "原句11",
+   "no": 11,
+   "segments": [
+    {
+     "text": "Through the storm I see the sun, falling like a comet from the sky. It turns the rain to steam. It collects lightning li",
+     "ok": true,
+     "pos": 13187
+    }
+   ],
+   "words": 29
+  },
+  {
+   "block": "原句12",
+   "no": 12,
+   "segments": [
+    {
+     "text": "Jóvin’s mouth twists into an unholy smile as he draws the Yellow Lord’s magic into him. He takes, takes, takes, and unli",
+     "ok": true,
+     "pos": 14858
+    }
+   ],
+   "words": 31
+  },
+  {
+   "block": "原句13",
+   "no": 13,
+   "segments": [
+    {
+     "text": "For a heartbeat his eyes catch on my single one. There is the sudden feeling like a knife slashed across my throat, the ",
+     "ok": true,
+     "pos": 16208
+    }
+   ],
+   "words": 30
+  }
+ ],
+ "blocks": [
+  {
+   "block": "原句1",
+   "cjk": {
+    "中文理解": 51,
+    "关键词": 0,
+    "为什么这样写": 86,
+    "读者视角提示": 23
+   },
+   "cjk_ratio": {
+    "中文理解": 0.57,
+    "关键词": 0.0,
+    "为什么这样写": 0.77,
+    "读者视角提示": 0.82
+   }
+  },
+  {
+   "block": "原句2",
+   "cjk": {
+    "中文理解": 44,
+    "关键词": 0,
+    "为什么这样写": 73,
+    "读者视角提示": 21
+   },
+   "cjk_ratio": {
+    "中文理解": 0.77,
+    "关键词": 0.0,
+    "为什么这样写": 0.85,
+    "读者视角提示": 0.84
+   }
+  },
+  {
+   "block": "原句3",
+   "cjk": {
+    "中文理解": 65,
+    "关键词": 0,
+    "为什么这样写": 53,
+    "读者视角提示": 22
+   },
+   "cjk_ratio": {
+    "中文理解": 0.66,
+    "关键词": 0.0,
+    "为什么这样写": 0.83,
+    "读者视角提示": 0.81
+   }
+  },
+  {
+   "block": "原句4",
+   "cjk": {
+    "中文理解": 36,
+    "关键词": 0,
+    "为什么这样写": 74,
+    "读者视角提示": 24
+   },
+   "cjk_ratio": {
+    "中文理解": 0.49,
+    "关键词": 0.0,
+    "为什么这样写": 0.78,
+    "读者视角提示": 0.86
+   }
+  },
+  {
+   "block": "原句5",
+   "cjk": {
+    "中文理解": 56,
+    "关键词": 0,
+    "为什么这样写": 82,
+    "读者视角提示": 17
+   },
+   "cjk_ratio": {
+    "中文理解": 0.56,
+    "关键词": 0.0,
+    "为什么这样写": 0.85,
+    "读者视角提示": 0.63
+   }
+  },
+  {
+   "block": "原句6",
+   "cjk": {
+    "中文理解": 50,
+    "关键词": 0,
+    "为什么这样写": 75,
+    "读者视角提示": 18
+   },
+   "cjk_ratio": {
+    "中文理解": 0.86,
+    "关键词": 0.0,
+    "为什么这样写": 0.77,
+    "读者视角提示": 0.78
+   }
+  },
+  {
+   "block": "原句7",
+   "cjk": {
+    "中文理解": 63,
+    "关键词": 0,
+    "为什么这样写": 72,
+    "读者视角提示": 23
+   },
+   "cjk_ratio": {
+    "中文理解": 0.62,
+    "关键词": 0.0,
+    "为什么这样写": 0.85,
+    "读者视角提示": 0.85
+   }
+  },
+  {
+   "block": "原句8",
+   "cjk": {
+    "中文理解": 56,
+    "关键词": 0,
+    "为什么这样写": 69,
+    "读者视角提示": 16
+   },
+   "cjk_ratio": {
+    "中文理解": 0.73,
+    "关键词": 0.0,
+    "为什么这样写": 0.86,
+    "读者视角提示": 0.8
+   }
+  },
+  {
+   "block": "原句9",
+   "cjk": {
+    "中文理解": 45,
+    "关键词": 0,
+    "为什么这样写": 62,
+    "读者视角提示": 14
+   },
+   "cjk_ratio": {
+    "中文理解": 0.88,
+    "关键词": 0.0,
+    "为什么这样写": 0.85,
+    "读者视角提示": 0.74
+   }
+  },
+  {
+   "block": "原句10",
+   "cjk": {
+    "中文理解": 50,
+    "关键词": 0,
+    "为什么这样写": 78,
+    "读者视角提示": 23
+   },
+   "cjk_ratio": {
+    "中文理解": 0.78,
+    "关键词": 0.0,
+    "为什么这样写": 0.82,
+    "读者视角提示": 0.82
+   }
+  },
+  {
+   "block": "原句11",
+   "cjk": {
+    "中文理解": 40,
+    "关键词": 0,
+    "为什么这样写": 70,
+    "读者视角提示": 25
+   },
+   "cjk_ratio": {
+    "中文理解": 0.91,
+    "关键词": 0.0,
+    "为什么这样写": 0.88,
+    "读者视角提示": 0.6
+   }
+  },
+  {
+   "block": "原句12",
+   "cjk": {
+    "中文理解": 43,
+    "关键词": 0,
+    "为什么这样写": 69,
+    "读者视角提示": 16
+   },
+   "cjk_ratio": {
+    "中文理解": 0.58,
+    "关键词": 0.0,
+    "为什么这样写": 0.73,
+    "读者视角提示": 0.62
+   }
+  },
+  {
+   "block": "原句13",
+   "cjk": {
+    "中文理解": 39,
+    "关键词": 0,
+    "为什么这样写": 77,
+    "读者视角提示": 17
+   },
+   "cjk_ratio": {
+    "中文理解": 0.78,
+    "关键词": 0.0,
+    "为什么这样写": 0.77,
+    "读者视角提示": 0.89
+   }
+  }
+ ],
+ "form": {
+  "h1": "62. Chapter Thirty-Five: Ballast",
+  "h1_shape_ok": true,
+  "nav_count": 5,
+  "nav_count_ok": true,
+  "nav_counts": [
+   5
+  ],
+  "nav_missing": [],
+  "subitems_modal": [
+   "中文理解",
+   "关键词",
+   "为什么这样写",
+   "读者视角提示"
+  ],
+  "blocks": 13,
+  "block_median": 7.0,
+  "block_range": [
+   3,
+   13
+  ],
+  "profile": "novels",
+  "profile_subitems": [
+   "中文理解",
+   "关键词",
+   "为什么这样写",
+   "读者视角提示"
+  ],
+  "profile_optional": [
+   "句子结构"
+  ],
+  "baseline": "book"
+ },
+ "counts": {
+  "blocks": 13,
+  "quote_long": 0,
+  "segments": 13,
+  "segment_miss": 0,
+  "struct_bad": 0,
+  "empty_quote": 0,
+  "keyword_bad": 0,
+  "cjk_low": 0,
+  "template": 0,
+  "keyword_long": 0,
+  "hole": 0,
+  "block_count": 0,
+  "words": 3144,
+  "block_target": [
+   6,
+   10
+  ],
+  "block_hint": "块数 13 偏离本书常见区间 4–10（本书 81 章中位 7、最高 13（同类书按本书分布判））"
+ },
+ "block_limit": {
+  "lo": 2,
+  "hi": 15,
+  "basis": "本书 81 章中位 7、最高 13（同类书按本书分布判）"
+ },
+ "issues": {
+  "struct": [],
+  "empty_quote": [],
+  "keyword": [],
+  "cjk": [],
+  "quote_long": [],
+  "template": [],
+  "keyword_long": [],
+  "hole": [],
+  "block_count": []
+ }
+}

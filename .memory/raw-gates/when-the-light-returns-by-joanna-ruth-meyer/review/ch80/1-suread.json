@@ -1,0 +1,56 @@
+{
+ "book": "when-the-light-returns-by-joanna-ruth-meyer",
+ "chapter": "ch80",
+ "text": "notes/books/novels/when-the-light-returns-by-joanna-ruth-meyer/text/ch80_before_brynja.txt",
+ "r1_mode": "production pre-md suread (authored from text before md); trimmed to <=8",
+ "facts": [
+  {
+   "fact": "Bronze Lord 的居所沉入海中，Brynja 独自哭泣，他的魔法正从内部吞噬她。",
+   "anchor": "The Bronze Lord’s house falls into the sea",
+   "start": 63,
+   "end": 105
+  },
+  {
+   "fact": "她想回到世界、扑进丈夫怀里，但以现在的状态回不去。",
+   "anchor": "I want to go back",
+   "start": 239,
+   "end": 256
+  },
+  {
+   "fact": "她看到眼前只有一条路，却因它会让她永远离开 Ballast 而退缩；她不愿失去他。",
+   "anchor": "it would keep me from Ballast for all of time",
+   "start": 528,
+   "end": 573
+  },
+  {
+   "fact": "她到 Prism Lady 那里跪下恳求拿走魔法；Prism Lady 说只要她成为 Bronze Lady，魔法就不再灼烧她。",
+   "anchor": "Become the Bronze Lady",
+   "start": 1418,
+   "end": 1440
+  },
+  {
+   "fact": "她想起 Kallias、Brandr、Valrún 和父亲，又看见自己若没去 Daeros 会变成的样子，说「那不是我，也永远不会是」。",
+   "anchor": "that isn’t what I am",
+   "start": 2597,
+   "end": 2617
+  },
+  {
+   "fact": "Prism Lady 告诉她：她天生的魔法与 Bronze Lord 给她的魔法没有区别，他的力量被抽走时，她自己的也会一起消失；她仍说「是」。",
+   "anchor": "There is no difference",
+   "start": 4108,
+   "end": 4130
+  },
+  {
+   "fact": "Brown Lady 用熔岩铸造圆牌挂在她脖子上，说等她做完该做的事回来，就把它封上。",
+   "anchor": "The Brown Lady crafts the medallion",
+   "start": 3061,
+   "end": 3096
+  },
+  {
+   "fact": "最后 Brown Lady 用铁封住圆牌、开一道门把她送回世界；她看见 Ballast 坐在骨海边，太阳正在升起。",
+   "anchor": "The sun is rising",
+   "start": 4828,
+   "end": 4845
+  }
+ ]
+}

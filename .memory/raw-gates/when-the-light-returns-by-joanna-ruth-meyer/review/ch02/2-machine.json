@@ -1,0 +1,322 @@
+{
+ "chapter": 2,
+ "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/when-the-light-returns-by-joanna-ruth-meyer/ch02 chapter one ballast.md",
+ "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/when-the-light-returns-by-joanna-ruth-meyer/text/ch02_chapter_one_ballast.txt",
+ "verdict": "ok",
+ "quotes": [
+  {
+   "block": "原句1",
+   "no": 1,
+   "segments": [
+    {
+     "text": "I wake to a hand, gentle and cool on my cheek, and for a moment I’m locked in my terror, a scream caught on my lips, a w",
+     "ok": true,
+     "pos": 90
+    }
+   ],
+   "words": 56
+  },
+  {
+   "block": "原句2",
+   "no": 2,
+   "segments": [
+    {
+     "text": "She sits close to me in my bed, her curly white hair mussed from sleeping, her loose shift slipped down to reveal one sc",
+     "ok": true,
+     "pos": 686
+    }
+   ],
+   "words": 47
+  },
+  {
+   "block": "原句3",
+   "no": 3,
+   "segments": [
+    {
+     "text": "Despite the changes I made to this room practically the instant I became king, just being here makes my heart pound, my ",
+     "ok": true,
+     "pos": 4645
+    }
+   ],
+   "words": 40
+  },
+  {
+   "block": "原句4",
+   "no": 4,
+   "segments": [
+    {
+     "text": "Junius Valens Aelius Cloelius Naeus, emperor of Aerona, stands with his retinue at the back of the room, his form silhou",
+     "ok": true,
+     "pos": 6202
+    }
+   ],
+   "words": 44
+  },
+  {
+   "block": "原句5",
+   "no": 5,
+   "segments": [
+    {
+     "text": "“Because I am merciful, I offer you a choice: Relinquish your crown and aid in a peaceful transition of power, upon whic",
+     "ok": true,
+     "pos": 9852
+    }
+   ],
+   "words": 46
+  },
+  {
+   "block": "原句6",
+   "no": 6,
+   "segments": [
+    {
+     "text": "“I will never . . .” The words, for a moment, slip away from me. My tongue feels heavy, slow, the air strangely charged ",
+     "ok": true,
+     "pos": 11046
+    }
+   ],
+   "words": 45
+  },
+  {
+   "block": "原句7",
+   "no": 7,
+   "segments": [
+    {
+     "text": "I will never forget your mercy, Your Imperial Majesty, and in the presence of all gathered here, I humbly accept it. I, ",
+     "ok": true,
+     "pos": 11277
+    }
+   ],
+   "words": 57
+  },
+  {
+   "block": "原句8",
+   "no": 8,
+   "segments": [
+    {
+     "text": "She stares at me: Brynja Eldingar, only living daughter of the late Prism Master, bronze gem flashing from her forehead.",
+     "ok": true,
+     "pos": 12031
+    }
+   ],
+   "words": 48
+  },
+  {
+   "block": "原句9",
+   "no": 9,
+   "segments": [
+    {
+     "text": "Her power astounded me, her magic fiercer and stronger than I ever could have guessed. But I didn’t fear it. Despite eve",
+     "ok": true,
+     "pos": 14514
+    }
+   ],
+   "words": 32
+  }
+ ],
+ "blocks": [
+  {
+   "block": "原句1",
+   "cjk": {
+    "中文理解": 71,
+    "关键词": 0,
+    "为什么这样写": 103,
+    "读者视角提示": 41
+   },
+   "cjk_ratio": {
+    "中文理解": 0.88,
+    "关键词": 0.0,
+    "为什么这样写": 0.82,
+    "读者视角提示": 0.85
+   }
+  },
+  {
+   "block": "原句2",
+   "cjk": {
+    "中文理解": 65,
+    "关键词": 0,
+    "为什么这样写": 142,
+    "读者视角提示": 33
+   },
+   "cjk_ratio": {
+    "中文理解": 0.86,
+    "关键词": 0.0,
+    "为什么这样写": 0.88,
+    "读者视角提示": 0.87
+   }
+  },
+  {
+   "block": "原句3",
+   "cjk": {
+    "中文理解": 57,
+    "关键词": 0,
+    "为什么这样写": 98,
+    "读者视角提示": 46
+   },
+   "cjk_ratio": {
+    "中文理解": 0.9,
+    "关键词": 0.0,
+    "为什么这样写": 0.84,
+    "读者视角提示": 0.84
+   }
+  },
+  {
+   "block": "原句4",
+   "cjk": {
+    "中文理解": 55,
+    "关键词": 0,
+    "为什么这样写": 105,
+    "读者视角提示": 38
+   },
+   "cjk_ratio": {
+    "中文理解": 0.74,
+    "关键词": 0.0,
+    "为什么这样写": 0.83,
+    "读者视角提示": 0.86
+   }
+  },
+  {
+   "block": "原句5",
+   "cjk": {
+    "中文理解": 52,
+    "关键词": 0,
+    "为什么这样写": 116,
+    "读者视角提示": 40
+   },
+   "cjk_ratio": {
+    "中文理解": 0.78,
+    "关键词": 0.0,
+    "为什么这样写": 0.77,
+    "读者视角提示": 0.74
+   }
+  },
+  {
+   "block": "原句6",
+   "cjk": {
+    "中文理解": 64,
+    "关键词": 0,
+    "为什么这样写": 135,
+    "读者视角提示": 27
+   },
+   "cjk_ratio": {
+    "中文理解": 0.84,
+    "关键词": 0.0,
+    "为什么这样写": 0.77,
+    "读者视角提示": 0.9
+   }
+  },
+  {
+   "block": "原句7",
+   "cjk": {
+    "中文理解": 60,
+    "关键词": 0,
+    "为什么这样写": 131,
+    "读者视角提示": 38
+   },
+   "cjk_ratio": {
+    "中文理解": 0.65,
+    "关键词": 0.0,
+    "为什么这样写": 0.66,
+    "读者视角提示": 0.63
+   }
+  },
+  {
+   "block": "原句8",
+   "cjk": {
+    "中文理解": 58,
+    "关键词": 0,
+    "为什么这样写": 104,
+    "读者视角提示": 35
+   },
+   "cjk_ratio": {
+    "中文理解": 0.64,
+    "关键词": 0.0,
+    "为什么这样写": 0.84,
+    "读者视角提示": 0.83
+   }
+  },
+  {
+   "block": "原句9",
+   "cjk": {
+    "中文理解": 51,
+    "关键词": 0,
+    "为什么这样写": 116,
+    "读者视角提示": 40
+   },
+   "cjk_ratio": {
+    "中文理解": 0.89,
+    "关键词": 0.0,
+    "为什么这样写": 0.77,
+    "读者视角提示": 0.89
+   }
+  }
+ ],
+ "form": {
+  "h1": "02. Chapter One: Ballast",
+  "h1_shape_ok": true,
+  "nav_count": 5,
+  "nav_count_ok": true,
+  "nav_counts": [
+   5
+  ],
+  "nav_missing": [],
+  "subitems_modal": [
+   "中文理解",
+   "关键词",
+   "为什么这样写",
+   "读者视角提示"
+  ],
+  "blocks": 9,
+  "block_median": 7.0,
+  "block_range": [
+   3,
+   13
+  ],
+  "profile": "novels",
+  "profile_subitems": [
+   "中文理解",
+   "关键词",
+   "为什么这样写",
+   "读者视角提示"
+  ],
+  "profile_optional": [
+   "句子结构"
+  ],
+  "baseline": "book"
+ },
+ "counts": {
+  "blocks": 9,
+  "quote_long": 0,
+  "segments": 9,
+  "segment_miss": 0,
+  "struct_bad": 0,
+  "empty_quote": 0,
+  "keyword_bad": 0,
+  "cjk_low": 0,
+  "template": 0,
+  "keyword_long": 0,
+  "hole": 0,
+  "block_count": 0,
+  "words": 2764,
+  "block_target": [
+   5,
+   9
+  ],
+  "block_hint": ""
+ },
+ "block_limit": {
+  "lo": 2,
+  "hi": 15,
+  "basis": "本书 81 章中位 7、最高 13（同类书按本书分布判）"
+ },
+ "issues": {
+  "struct": [],
+  "empty_quote": [],
+  "keyword": [],
+  "cjk": [],
+  "quote_long": [],
+  "template": [],
+  "keyword_long": [],
+  "hole": [],
+  "block_count": []
+ }
+}
