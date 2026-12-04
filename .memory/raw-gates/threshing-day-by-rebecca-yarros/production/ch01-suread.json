@@ -1,0 +1,61 @@
+{
+ "book": "threshing-day-by-rebecca-yarros",
+ "chapter": "ch01",
+ "text": "notes/books/novels/threshing-day-by-rebecca-yarros/text/ch01_trial_by_fire_threshing_advice_for_drago.txt",
+ "facts": [
+  {
+   "fact": "每年十月一日，年满二十岁的 Basgiath 骑兵 quadrant 一年级生走进森林，希望被 Empyrean 的龙选中结契；这场仪式叫 Threshing。",
+   "anchor": "Come the first of October, no matter the weather, day of the week, or physical condition of the cadets, so long as they have reached the age of twenty, the first-years of Basgiath War College’s Riders Quadrant walk into the forest in hopes of being chosen as a bonded rider by a dragon of the Empyrean.",
+   "start": 155,
+   "end": 457
+  },
+  {
+   "fact": "没有龙，人类无法获得编织 Navarre 守护 ward 的魔法。",
+   "anchor": "Without dragons, humankind has no access to magic with which to weave the wards that protect Navarre.",
+   "start": 1806,
+   "end": 1907
+  },
+  {
+   "fact": "没有骑手，龙就没有 ward 保护孵化地。",
+   "anchor": "Without riders, the dragons have no wards to safeguard their hatching grounds.",
+   "start": 1908,
+   "end": 1986
+  },
+  {
+   "fact": "这套安排对双方都有利，但作者提醒永远别忘了龙把人类看作\"可牺牲品\"。",
+   "anchor": "While this arrangement benefits both species, never forget that dragons find humans rather…expendable.",
+   "start": 1987,
+   "end": 2089
+  },
+  {
+   "fact": "Dragonkind 教授须在开学头两个月内投射出当年所有愿意结契的龙的准确形象，供学员在 Threshing 前研习。",
+   "anchor": "It is your duty within the first two months of classes to project an accurate depiction of every dragon willing to bond that year so the cadets can study before Threshing.",
+   "start": 2637,
+   "end": 2808
+  },
+  {
+   "fact": "与未结契的龙说话会以\"被火烧死\"结束任期，所以拿不准时宁可直接问学员龙的名字。",
+   "anchor": "When in doubt, it is prudent to ask a cadet for the name of their dragon, as speaking to any dragon to whom you are not bonded will end your tenure early due to death by fire.",
+   "start": 3456,
+   "end": 3631
+  },
+  {
+   "fact": "任何情况下都不得进入 Vale 的孵化地。",
+   "anchor": "Never, under any circumstances, enter the hatching grounds of the Vale.",
+   "start": 3632,
+   "end": 3703
+  },
+  {
+   "fact": "作者强调学员要独自进入 Threshing Valley。",
+   "anchor": "Stress the importance of cadets entering the Threshing Valley on their own.",
+   "start": 4974,
+   "end": 5049
+  },
+  {
+   "fact": "结尾：Threshing 是 Basgiath 学员一生中最危险的一天。",
+   "anchor": "Threshing is the most dangerous day of any Basgiath cadet’s life.",
+   "start": 6867,
+   "end": 6932
+  }
+ ]
+}

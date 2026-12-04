@@ -34,13 +34,13 @@ modified: "2026-12-04"
 **中文理解**：他说「我知道你在这儿」，目光扫过树线；当他在树影里找到那双回望的金色眼睛时，肋骨后的疼痛消失了。他叫出「Molvic」，蓝龙冲进空地，阳光在蓝宝石色的鳞片上发亮，它龇着牙低吼。
 **关键词**：I know you’re here / ache evaporates / golden eyes / sapphire-blue scales
 **为什么这样写**：先写「痛消失」，再写龙出现——身体比眼睛更早确认对方。Molvic 的登场用颜色与牙齿同时写美和危险，Aaric 的「回家」感因此带着威胁。
-**读者视角提示**：Molvic 是 Blue Clubtail，三十九岁，从未结契。他在山谷里游荡多年，等的就是 Aaric——后面他会亲口说。
+**读者视角提示**：Molvic 是 Blue Clubtail，三十九岁，从未结契。他在山谷里游荡多年，等的就是 Aaric——这一点后面由 Aaric 当面对他说出。
 **句子结构**：三句按「喊话—寻找—现身」推进，第二句用 ache evaporates 把生理反应放在视觉之前。
 
 > **原句 4:** "“I was drawn to the strength of your bloodline once before and found myself sorely disappointed,” he says, his voice low and coarse. Alic. It has to be. My ribs tighten. “I am not my brother.” I inch forward."
 
 **中文理解**：Molvic 用低沉粗粝的声音说：他曾被 Aaric 的血脉之力吸引过一次，结果大失所望。Aaric 立刻明白——是 Alic，一定是他。他的肋骨收紧，嘴上说「我不是我哥哥」，向前挪了一步。
-**关键词**：drawn to your bloodline / sorely disappointed / Alic / I am not my brother
+**关键词**：drawn to the strength of your bloodline / sorely disappointed / Alic / I am not my brother
 **为什么这样写**：龙的第一句话就把 Aaric 与 Alic 放在同一个血脉里审判。Aaric 的反应只有四个短句：认出、确认、身体收紧、否认——节奏快得像条件反射。
 **读者视角提示**：Molvic 曾被 Alic 吸引，说明 Alic 本可以是骑手，但他的人品让龙失望。Aaric 要争取的不是「比哥哥强」，而是「不是哥哥」。
 **句子结构**：引语—三个短判断—动作，句长从长到短；最后一句用 I inch forward 把否认变成行动。

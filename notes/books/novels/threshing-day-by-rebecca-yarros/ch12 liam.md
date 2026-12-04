@@ -58,7 +58,7 @@ modified: "2026-12-04"
 **中文理解**：他跨过 parapet 后与家里的通信就断了，但他一直在写信、把信存起来，等妹妹 Sloane 明年来了再交给她，让她知道自己没有被忘记。
 **关键词**：communications severed / writing and stashing / letters / hasn’t been forgotten
 **为什么这样写**：一封信把 Liam 的温柔写透：他不能联系妹妹，就先写好未来的信。这个动作比「我很想她」有力得多，也解释了他为什么在 Threshing 当天还能安静刻木头。
-**读者视角提示**：Sloane 是下一章之后的 POV 人物。Liam 对她的保护欲与 Garrick 对 Sloane 的感情会形成两条不同的线。
+**读者视角提示**：Sloane 是下一章的 POV 人物。Liam 对她的保护欲与 Garrick 对 Sloane 的感情会形成两条不同的线。
 **句子结构**：第一句用 but 转折，第二句用 writing and stashing away 两个动作把等待变成准备，最后用 so she knows 点明目的。
 
 > **原句 7:** "They know everything—the best and worst of you—before they deign to speak to you. So if you don’t have manners, they already know and accept that about you."

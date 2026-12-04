@@ -7,7 +7,7 @@ modified: "2026-12-04"
 
 ## 本章导航
 - **一句话概括**：marked ones 的领头人 Xaden 带九个叛乱者子女进谷，遭王子 Alic 挟持 Garrick；他反杀 Alic 一伙，被蓝龙 Sgaeyl 选中，并撞见自己家族更深的身世疑点
-- **情感弧线位置**：第三个 POV 章节，时间线推进到 631 AU；从 Sorrengail 家的孩子切到「叛乱者之子」，把上一章那份学院规则翻到政治与复仇的一面
+- **情感弧线位置**：第三个 POV 章节，时间线推进到 631 AU；从 Sorrengail 家的孩子切到「叛乱者之子」，把 ch01 那份学院规则翻到政治与复仇的一面
 - **Tropes 兑现/反转**：兑现「被压迫者逆袭」与「宿命之龙」；反转在 Sgaeyl 的选择理由——她要的不是无辜者，而是一个敢承认「我杀人是因为我能」的人
 - **人物弧线**：Xaden 从「把一切当责任」走到向龙承认自己的黑暗；他不再用「为了 107 人」包装杀 Alic 的动机，而是承认机会与快感
 - **叙事手法**：第一人称冷硬内心加手语对白制造密闭感；暴力场面用短句连击，龙的审问用长句，节奏一紧一慢
@@ -18,7 +18,7 @@ modified: "2026-12-04"
 **中文理解**：Xaden 看着涌进森林的一年级生，冷冷地想：这些 Navarrian 不必担心龙看穿他们最深的秘密、念头和让他们冷汗惊醒的记忆；他们是自愿来的，没有一个人是因为父母领导了 apostasy——Tyrrish 语里对这场叛乱的称呼——才被扔进骑兵 quadrant。
 **关键词**：deepest, darkest secrets / volunteered / apostasy / Tyrrish
 **为什么这样写**：开篇不写自己的危险，先写「别人有选择」——把普通学员的自愿与被押送来的 marked ones 并排，Xaden 的怨恨就有了具体形状。apostasy 与 Tyrrish 两个词顺手把政治背景塞进独白。
-**读者视角提示**：注意「a dragon seeing their secrets」——这句话提前说明龙能读心，也为结尾 Sgaeyl 说「I have seen your soul」埋线。
+**读者视角提示**：注意「a dragon seeing their deepest, darkest secrets」——这句话提前说明龙能读心，也为结尾 Sgaeyl 说「I have seen your soul」埋线。
 **句子结构**：第一句用 probably 的揣测语气拉开距离，第二、三句用 They’re all here because... / None of them has been... 的正反并列，把「自愿」与「被扔进来」钉成对照。
 
 > **原句 2:** "We’re the ones with something to hide, the ones whose parents led a just rebellion for the greater good, only to lose, the ones every other cadet in this hellscape of a college wants dead. And as Fen Riorson’s son, I have the job of seeing that we all get out of here alive."
@@ -49,7 +49,7 @@ modified: "2026-12-04"
 
 **中文理解**：Xaden 刚说「可能是你的龙」，回头一看却猛地停住：一把镶着宝石的匕首正架在 Garrick 苍白的喉咙上，他的胃一下缩紧。
 **关键词**：Could be your dragon / stop dead / bejeweled dagger / best friend’s pale throat
-**为什么这样写**：先用「你的龙」给出希望，再用一个回头把希望掐断；句子从放松的玩笑直接跌进暴力。bejeweled 这个词点出持刀者的身份——不是普通学员，是王子。
+**为什么这样写**：先用「你的龙」给出希望，再用一个回头把希望掐断；句子从放松的玩笑直接跌进暴力。bejeweled 这个词先给持刀者一个「不是普通学员」的暗示，真正身份要等后面才揭晓。
 **读者视角提示**：持刀者是 Alic Tauri Baran，Navarre 王子。这个身份决定了 Xaden 不能随便动手，也决定了后面所有的忍耐与算计。
 **句子结构**：第一句是轻松的猜测，第二句用 stop dead in my tracks 急刹，第三句用 My stomach clenches as... 把生理反应与视觉发现同时写出。
 
@@ -74,7 +74,7 @@ modified: "2026-12-04"
 **中文理解**：Alic 一边用匕首刮过 Garrick 的脖子，一边说：让这条龙看看你怎么迎接王室；跪下，把我靴子上的泥擦干净，免得我骑上她时弄脏她的鳞片。
 **关键词**：greet royalty / scrapes the dagger / On your knees / clean the mud
 **为什么这样写**：Alic 的恶意不只是伤人，是表演：他要在一个可能选他的龙面前，把 Garrick 变成跪着的道具。擦靴这个动作把「阶级」写成可见的羞辱。
-**读者视角提示**：这段越过分，后面的反杀越解气；但也要注意 Xaden 的克制——他让 Garrick 照做，是为了等 Masen 赶到，不是放弃。
+**读者视角提示**：这段越过分，后面的反杀越解气；但也要注意 Xaden 的克制——他让 Garrick 照做，是在拖时间等机会，Masen 随后赶到，局面才翻过来。
 **句子结构**：引语中间插入刮刀动作，让威胁有触感；第二句用祈使句连发（On your knees and clean...），命令的节奏本身就是羞辱。
 
 > **原句 9:** "“Draw your sword.” I unclip the button at my throat, and my cloak falls to the ground as I stalk forward. Anticipation sings in my veins."
@@ -114,7 +114,7 @@ modified: "2026-12-04"
 **中文理解**：Sgaeyl 说：我看见了你的灵魂——每一个纠缠的记忆、每一个卑劣的念头、每一个恶意的复仇欲望；我知道你所有的缺陷，却仍看见你可能成为的一切。我全看见了。
 **关键词**：seen your soul / haunted memory / malevolent desire / potential / I see it all
 **为什么这样写**：这是全章的情感高潮：Xaden 一直隐藏的部分被一条龙全部看见，而她既不厌恶也不退缩。四个 every/I see 的重复让「被看穿」从威胁变成一种接纳。
-**读者视角提示**：注意「and yet」——Sgaeyl 的选择不是因为他纯洁，而是因为她把缺陷和潜力一起接受了。这与他前面「Loving anyone makes you vulnerable」的防御正好相反。
+**读者视角提示**：注意「and yet」——Sgaeyl 的选择不是因为他纯洁，而是因为她把缺陷和潜力一起接受了。这与他前面说的「爱让人脆弱」的防御正好相反。
 **句子结构**：第一句是总起，第二句用三个 every 短语列举黑暗，第三句用 and yet 转折到潜力，最后一句用最短的 I see it all 收束，像法官落槌。
 
 > **原句 14:** "“If I live through it?” I let the monster slip its leash a fraction of an inch. “I’d love nothing more than to burn this place to the fucking ground.”"

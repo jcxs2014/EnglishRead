@@ -21,21 +21,21 @@ modified: "2026-12-04"
 **读者视角提示**：她的怒气不是空泛的青春期脾气，后面会具体到母亲、姐姐、父亲与朋友的名字。先记住这个声音，再看它什么时候裂开。
 **句子结构**：第一句是长状语加主句，第二句用 I sincerely hope...because... 把「希望有人来」和「想杀人」扣成因果，语气像在许愿。
 
-> **原句 2:** "Something flutters down in front of me, and I whip my hand out to catch a deep-magenta leaf with five points. “Look at that. It’s your favorite color, Mom.” I hold it out so she can see it from wherever she’s watching. My mom and sister may have been executed in Calldyr, but they never feel far from me."
-
-**中文理解**：一片深洋红色的五角叶飘到面前，她伸手接住，说「看，这是你最喜欢的颜色，妈妈」，还把叶子举起来，让不知在何处看着她的母亲能看见。母亲和姐姐虽然在 Calldyr 被处决，却从不让她觉得遥远。
-**关键词**：deep-magenta leaf / favorite color / executed in Calldyr / never feel far
-**为什么这样写**：上一段还在喊打喊杀，这一段突然对一片叶子说话。暴力与柔软之间没有过渡，正是 Imogen 的写法：她用愤怒盖住悲伤，但一片叶子就能把盖子掀开。
-**读者视角提示**：这片叶子与 Hardincourt 的秋树相连，后面她 grounding 时也会回到那里的门厅。家、母亲、树，是她的稳定装置。
-**句子结构**：动作—引语—动作—陈述，四个短段；最后一句用 may have been executed...but 的让步结构，把死亡与陪伴放在同一句里。
-
-> **原句 3:** "Especially since I went to bed after Presentation with a shimmering new relic of an Orange Daggertail winding around my left hip, a fact I’m keeping to myself. It’s a claiming mark, the place where magic enters our body once channeled from our dragon, but surely there’s a way to reject it if she turns out to be the giant pain in the ass I think she might be."
+> **原句 2:** "Especially since I went to bed after Presentation with a shimmering new relic of an Orange Daggertail winding around my left hip, a fact I’m keeping to myself. It’s a claiming mark, the place where magic enters our body once channeled from our dragon, but surely there’s a way to reject it if she turns out to be the giant pain in the ass I think she might be."
 
 **中文理解**：尤其是 Presentation 之后，她带着左髋上一条闪着微光的橙色 Daggertail 新 relic 上床睡觉——这件事她谁也没告诉。那是 claiming mark，是魔法从龙流进身体的入口；但如果那条龙真像她想的那样是个大麻烦，总该有办法拒绝它吧。
 **关键词**：shimmering new relic / Orange Daggertail / claiming mark / reject it
 **为什么这样写**：把「结契」写成一件可以退货的事，既好笑又暴露她的防御：她连龙都想拒绝，因为接受意味着再失去一个人。claiming mark 的解释也顺手补了世界观。
 **读者视角提示**：这条龙「本应已经死了」，而且 Imogen 五岁时就见过她。relic 不是普通的结契标记，而是她与 Glane 旧关系的物证。
-**句子结构**：第一句用 Especially since 承接上文的「有事瞒着」，第二句用 but surely 把恐惧转成一个带条件的假设。
+**句子结构**：第一句用 Especially since 把新 relic 这件事接在前文的自我封闭之后，第二句用 but surely 把恐惧转成一个带条件的假设。
+
+> **原句 3:** "Something flutters down in front of me, and I whip my hand out to catch a deep-magenta leaf with five points. “Look at that. It’s your favorite color, Mom.” I hold it out so she can see it from wherever she’s watching. My mom and sister may have been executed in Calldyr, but they never feel far from me."
+
+**中文理解**：一片深洋红色的五角叶飘到面前，她伸手接住，说「看，这是你最喜欢的颜色，妈妈」，还把叶子举起来，让不知在何处看着她的母亲能看见。母亲和姐姐虽然在 Calldyr 被处决，却从不让她觉得遥远。
+**关键词**：deep-magenta leaf / favorite color / executed in Calldyr / never feel far
+**为什么这样写**：开篇还在喊打喊杀，这一段突然对一片叶子说话。暴力与柔软之间没有过渡，正是 Imogen 的写法：她用愤怒盖住悲伤，但一片叶子就能把盖子掀开。
+**读者视角提示**：这片叶子与 Hardincourt 的秋树相连，后面她 grounding 时也会回到那里的门厅。家、母亲、树，是她的稳定装置。
+**句子结构**：动作—引语—动作—陈述，四个短段；最后一句用 may have been executed...but 的让步结构，把死亡与陪伴放在同一句里。
 
 > **原句 4:** "Everyone who gets close to me winds up dead. Dad. Mom. My sister, Katrina. Elyse—the only friend I made that first year being fostered at Ivyndelle. It doesn’t matter how mad I am at him, I’ll be damned if Garrick winds up on that list."
 

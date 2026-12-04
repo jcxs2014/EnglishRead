@@ -6,7 +6,7 @@ modified: "2026-12-04"
 # 09. Rhiannon
 
 ## 本章导航
-- **一句话概括**：Rhiannon 兴奋地独自进谷，中途救下被橙龙熔伤脸的 Visia，并顶住橙龙的威胁；绿龙 Feirge 救场后认她为主，她用 Violet 的办法爬上龙背
+- **一句话概括**：Rhiannon 兴奋地独自进谷，中途守着被橙龙熔伤脸的 Visia，并顶住橙龙的威胁；绿龙 Feirge 救场后认她为主，她用 Violet 的办法爬上龙背
 - **情感弧线位置**：633 AU，Navarrian 学员里最乐观的一员；她的章节把「Threshing 是双向选择」写成一次主动的奔赴——不是等龙来，而是循着胸口的召唤去找
 - **Tropes 兑现/反转**：兑现「乐观主角与命中注定的绿龙」；反转在 Feirge 的性格——她不是温柔的导师，而是一个会讽刺、会敲爪子催人的严厉老师
 - **人物弧线**：Rhiannon 从「想和所有朋友一起」到独自站到 Visia 面前；她第一次把「保护具体的人」放在「遵守 Threshing 流程」之前
@@ -48,7 +48,7 @@ modified: "2026-12-04"
 > **原句 5:** "“She’s vulnerable.” My breath becomes choppy and the tugging sensation in my chest tries to pull me to the left, but I hold my ground."
 
 **中文理解**：她说「她现在很脆弱」。她的呼吸变得断续，胸口的牵引感想把她拉向左边，但她站住不动。
-**关键词**：vulnerable / choppy breath / tugging sensation / hold my ground
+**关键词**：vulnerable / breath becomes choppy / tugging sensation / hold my ground
 **为什么这样写**：龙在召唤她往左走，Visia 却倒在右边。她选择站住，是本章的道德支点：不是听从命运，而是先保护眼前的人。
 **读者视角提示**：这是她与 Feirge 结契的前置考试。Feirge 后来明确说，选她正是因为她在一个朋友危险时没有退缩。
 **句子结构**：第一句只有两个词，像给自己下的命令；第二句用两个身体反应（呼吸、牵引）制造拉扯，最后用 but I hold my ground 收住。
@@ -66,7 +66,7 @@ modified: "2026-12-04"
 **中文理解**：绿龙纠正她：你是我的。Rhiannon 反问：这跟我说的有区别吗？她又走近一步，近到伸手就能碰到龙鼻；龙说：不一样。
 **关键词**：You’re mine / Isn’t that what I said / arm’s reach / not the same
 **为什么这样写**：一句「你是我的」把主客颠倒：不是她选了龙，是龙选了她。Rhiannon 的追问显得可爱又大胆，也让她在龙面前不卑不亢。
-**读者视角提示**：这个「not the same」很重要：结契不是占有，而是归属的双向确认。后面 Feirge 说「I will choose you every day」时，这个差别会更清楚。
+**读者视角提示**：这个「not the same」很重要：结契不是占有，而是归属的双向确认。
 **句子结构**：三句对白一来一往，中间插入「又走近一步」的动作，最后一句只有四个词，把龙的坚持说得不容辩驳。
 
 > **原句 8:** "“You coagulate quickly, Rhiannon. What an excellent sign. I am Feirge.”"
@@ -83,7 +83,7 @@ modified: "2026-12-04"
 **关键词**：reference guide / upon waking / blatant admonishment
 **为什么这样写**：刚结契，龙先挑她的错：没做功课。这个反差很好笑，也说明 Feirge 不会因为结契就宠她，反而会一直考她。
 **读者视角提示**：Rhiannon 的回应是「I meant to, but I needed to make sure my squadmates ate」——她把照顾队友放在查资料之前，这正是 Feirge 欣赏她的原因，尽管龙嘴上不承认。
-**句子结构**：第一句用虚拟条件句（would have known had you sought）把责备说得客气而准确，第二句用短评点破语气。
+**句子结构**：第一句用虚拟条件句（You would have known that had you sought the reference guide upon waking）把责备说得客气而准确，第二句用短评点破语气。
 
 ## 本章词汇
 ### ⭐⭐⭐ 高级

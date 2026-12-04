@@ -34,7 +34,7 @@ modified: "2026-12-04"
 **中文理解**：父亲直视着他说：你永远不会让我失望，Brennan；你的正直、同情心和机智让你成为一个品格出众的人，任何父母都会为你骄傲。
 **关键词**：never disappoint me / integrity / compassion / wit / exceptional character
 **为什么这样写**：这句话正好接住上一块里「家族失望」的恐惧。父亲没有谈成败、没有谈龙，只列了三个与骑手成绩无关的品质——他要否定的不是儿子的能力，而是「用结果衡量人」这套家族逻辑。
-**读者视角提示**：这段话是 Brennan 全天唯一一次被允许「不坚强」。留意他随后问妹妹、问母亲，情绪从这里开始松动。
+**读者视角提示**：这段话是 Brennan 全天少有的一次被允许「不坚强」。留意他随后问妹妹、问母亲，情绪从这里开始松动。
 **句子结构**：父亲的话被「He shakes his head」的动作切成两半，前半句是结论，后半句是理由；三个名词并列（integrity, compassion, wit）让夸奖具体而不空泛。
 
 > **原句 4:** "“Just remember that Zihnal doesn’t favor just those who need luck but those who accept his gifts without hesitation.” Dad rotates a black bead on the bracelet he wears on his left wrist, then pulls it off and hands it to me. “A dragon is surely the greatest gift a god can give, but I want you to have this.”"

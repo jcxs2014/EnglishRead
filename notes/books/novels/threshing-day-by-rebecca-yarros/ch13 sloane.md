@@ -74,13 +74,13 @@ modified: "2026-12-04"
 **中文理解**：她被从侧面撞得双脚离地，整个人飞出去；一双手臂箍住她，热浪从旁边冲过、灼痛她裸露的皮肤，但她求的那种剧痛没有到来。
 **关键词**：hit in the side / feet leave the ground / arms band around / agony doesn’t arrive
 **为什么这样写**：她求死，结果被救；「the agony I sought doesn’t arrive」把她的愿望与现实的错位写得又准又疼。救她的人不是龙，是她最恨的 Dain。
-**读者视角提示**：Dain 这一扑违反 Codex——二年级只能观察、不能干预。他后面说要去自首，这不是小事。
+**读者视角提示**：Dain 这一扑违反 Codex——二、三年级只能观察、不能干预。他后面说要去自首，这不是小事。
 **句子结构**：第一句用 so...that 写冲击力，第二句用 as 从句把热浪与手臂并置，最后用 but 转折否定她期待的痛苦。
 
 > **原句 9:** "“What the fuck are you doing, Mairi?” His voice booms, vibrating through my own ribs. Reality comes crashing back in with the speed of an arrow, and I recoil, but there’s no give in the arms that hold me suspended over the forest floor."
 
 **中文理解**：Dain 吼她到底在干什么，声音震得她肋骨发麻。现实像箭一样飞回来，她想退，可抱着她的手臂没有半点松动，她整个人还悬在森林地面上方。
-**关键词**：What the fuck / vibrating through my ribs / reality comes crashing back / no give
+**关键词**：What the fuck / vibrating through my own ribs / reality comes crashing back / no give
 **为什么这样写**：Dain 的怒吼把她从求死的恍惚里拽回身体：声音、肋骨、悬空、挣不开的手。现实回归的写法是物理的，不是心理的。
 **读者视角提示**：她最恨的人救了她，还把她抱在怀里——这个姿势让她的愤怒无处安放，也为后面的爆发蓄力。
 **句子结构**：第一句是怒吼，第二句用 with the speed of an arrow 写清醒，最后用 but there’s no give 把逃脱感掐断。

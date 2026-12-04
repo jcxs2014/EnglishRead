@@ -26,7 +26,7 @@ modified: "2026-12-04"
 **中文理解**：Brennan 在留给她的书里把这一段写得轻描淡写，可她这个「完美的哥哥」和她对「容易」的定义根本不一样；要不是她这么爱他，他那种做什么都毫不费力的优雅会把她气死。
 **关键词**：perfect older brother / different definitions / effortless grace / annoy
 **为什么这样写**：用一句抱怨交代兄妹关系：她承认哥哥优秀，也承认自己会被这份优秀刺痛。爱和不服气放在同一句里，比单纯写「她很崇拜哥哥」真实得多。
-**读者视角提示**：这是全章的家庭坐标。后面她担心 Brennan、提 Violet、提母亲，都从这句「different definitions of easy」延伸出来——她一直在用家人的标准量自己。
+**读者视角提示**：这是全章的家庭坐标。后面她担心 Brennan、提 Violet、提母亲，都从这句「different definitions of “easy”」延伸出来——她一直在用家人的标准量自己。
 **句子结构**：第一句用 but 把哥哥的「简单」和她的「不简单」对照；第二句用 If I didn’t love him so much 的虚拟条件，把嫉妒包装成亲密的玩笑。
 
 > **原句 3:** "“Not since the blue,” I answer back to my favorite squadmate in a much lower, dragon-friendly tone. We’re already risking their anger by staying together for the past hour, but I wasn’t going to force Cowan out on his own when he’d asked me to stay by his side. We’ve already lost four first-years out of our squad, and I refuse to let Cowan be the fifth."

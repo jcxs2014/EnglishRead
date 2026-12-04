@@ -1,0 +1,139 @@
+{
+ "book": "threshing-day-by-rebecca-yarros",
+ "chapter": "ch08",
+ "text": "notes/books/novels/threshing-day-by-rebecca-yarros/text/ch08_imogen.txt",
+ "facts": [
+  {
+   "fact": "Imogen 进谷时心情极差，想杀几个 Navarrian；她说 Bodhi 的动员毫无帮助。",
+   "anchor": "Leaves crunch under my boots as I walk into the forest, having been dismissed after Bodhi’s less-than-rousing motivational speech that did nothing to improve my perpetually foul disposition. I sincerely hope some Navarrian asshole tries to exact revenge on me out here, because I’m in the mood to kill some people.",
+   "start": 220,
+   "end": 534
+  },
+  {
+   "fact": "她恨这个王国，但不能恨 Riorson，因为他为救他们做了唯一能做的选择。",
+   "anchor": "I flinch. I can’t say that about Riorson. He made the only choice he could to save our lives after Navarre took those of our parents.",
+   "start": 667,
+   "end": 800
+  },
+  {
+   "fact": "她的母亲与姐姐 Katrina 在 Calldyr 被处决，但她觉得她们从未远离。",
+   "anchor": "My mom and sister may have been executed in Calldyr, but they never feel far from me.",
+   "start": 3368,
+   "end": 3453
+  },
+  {
+   "fact": "Presentation 后她左髋出现一条橙色 Daggertail 的 relic（claiming mark），她瞒着所有人。",
+   "anchor": "Especially since I went to bed after Presentation with a shimmering new relic of an Orange Daggertail winding around my left hip, a fact I’m keeping to myself.",
+   "start": 1552,
+   "end": 1711
+  },
+  {
+   "fact": "那条 Orange Daggertail 本应已经死了。",
+   "anchor": "An Orange Daggertail that should be dead.",
+   "start": 1236,
+   "end": 1277
+  },
+  {
+   "fact": "Garrick 承认求 Riorson 把自己分配到她的队里，只为有借口跟她说话。",
+   "anchor": "He’s involved Riorson? Fucking great. That’s not embarrassing or anything.",
+   "start": 9166,
+   "end": 9240
+  },
+  {
+   "fact": "她质问 Garrick 临行前没来告别。",
+   "anchor": "“You’re the one who didn’t bother to say goodbye.”",
+   "start": 13611,
+   "end": 13661
+  },
+  {
+   "fact": "Garrick 说 Parapet 前那几个月他无法去 Ivyndelle 见她。",
+   "anchor": "“I couldn’t get to Ivyndelle those last months before Parapet.” His shoulders fall.",
+   "start": 13929,
+   "end": 14012
+  },
+  {
+   "fact": "Garrick 解释：养父母是保皇派，不准 marked ones 聚集，所以无法带他去见她。",
+   "anchor": "“Your foster family were loyalists, and they started to quietly accuse the Duke of Lewellen of being disloyal to Navarre when he’s the one who represents Tyrrendor in the Senarium. They wouldn’t allow him to bring me with him for a quarterly well-being check. They said marked ones shouldn’t congregate.”",
+   "start": 14296,
+   "end": 14600
+  },
+  {
+   "fact": "Imogen 说自己是第三代 legacy rider，所以懂得 grounding。",
+   "anchor": "“Because unlike the vast majority of marked ones, I’m a third-generation legacy rider.”",
+   "start": 18214,
+   "end": 18301
+  },
+  {
+   "fact": "Glane 开始 channeling，Imogen 痛到跪地，必须 grounding。",
+   "anchor": "I have to ground.",
+   "start": 17244,
+   "end": 17261
+  },
+  {
+   "fact": "Garrick 想扶她，她喊别碰，怕他也会着火。",
+   "anchor": "“Imogen?” Garrick crouches beside me. “Don’t touch me!” He’ll catch fire as surely as I am.",
+   "start": 16225,
+   "end": 16318
+  },
+  {
+   "fact": "她闭眼想象 Hardincourt 童年家中的门厅，把涌入的力量关在门外。",
+   "anchor": "I close my eyes and focus on the foyer of my childhood home at Hardincourt.",
+   "start": 17263,
+   "end": 17338
+  },
+  {
+   "fact": "她与好友 Quinn 会合，Quinn 背着一把 labrys 斧。",
+   "anchor": "“Gen! You made it!” Quinn drops from the branch, her labrys axe strapped to her back.",
+   "start": 19429,
+   "end": 19514
+  },
+  {
+   "fact": "Glane 朝 Quinn 喷火，Imogen 扑倒 Quinn 躲到树后。",
+   "anchor": "“Navarrian!” she bellows, and that’s the only warning before she peels her lips off her teeth and hisses out a narrow stream of fire between her fangs, aimed straight at Quinn.",
+   "start": 20258,
+   "end": 20434
+  },
+  {
+   "fact": "Imogen 对 Glane 喊 Quinn 是她唯一的朋友。",
+   "anchor": "“She is my best friend. My only friend!”",
+   "start": 21082,
+   "end": 21122
+  },
+  {
+   "fact": "Imogen 威胁 Glane：她明知 forbidden 仍与自己结契，Kaori 会知道。",
+   "anchor": "“You bonded me, even knowing it’s forbidden. Kaori will know.”",
+   "start": 21830,
+   "end": 21892
+  },
+  {
+   "fact": "Glane 自称只有二十岁，暗示 Imogen 记错了。",
+   "anchor": "“I am only twenty.” Steam billows from her nostrils. “Perhaps you remember incorrectly.”",
+   "start": 21692,
+   "end": 21780
+  },
+  {
+   "fact": "Imogen 揭穿 Glane 的 kill count 是零。",
+   "anchor": "“Is zero, Glane.” I arch an eyebrow at her.",
+   "start": 22292,
+   "end": 22335
+  },
+  {
+   "fact": "结尾 Imogen 警告 Glane 自己打算战死。",
+   "anchor": "“I should warn you, I have every intention of dying in combat.”",
+   "start": 23429,
+   "end": 23492
+  },
+  {
+   "fact": "Glane 回答她也打算战死，说她们在这点上相配。",
+   "anchor": "“As do I.” Glane takes three steps and launches us skyward with great beats of her translucent wings. “In that, we are matched.”",
+   "start": 23495,
+   "end": 23623
+  },
+  {
+   "fact": "结尾 Imogen 告诉母亲与 Katrina 自己做到了，并让她们转告祖母「我拿下了她的龙」。",
+   "anchor": "“I made it,” I tell Katrina and Mom. “Just like you said I would.” A smile curves my mouth. “Tell Grandma I took her dragon.”",
+   "start": 23891,
+   "end": 24016
+  }
+ ]
+}

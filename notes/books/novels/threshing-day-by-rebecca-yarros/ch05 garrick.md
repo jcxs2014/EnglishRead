@@ -50,7 +50,7 @@ modified: "2026-12-04"
 **中文理解**：那名被橙龙追赶的女生一边朝他们跑来，一边回头喊「别管我」，又喊「杀了他们！他们是分离主义的狗！」——Garrick 隐约认出她平时就爱嘲弄 Bryn。想帮她的本能瞬间蒸发。
 **关键词**：Not me / separatist dogs / taunt Bryn / instinct to help evaporates
 **为什么这样写**：这段把「救不救」写成道德陷阱：她先拒绝帮助，再把救命的人叫成狗。Garrick 的善意不是被龙吓退的，是被这句话取消的——比暴力更冷。
-**读者视角提示**：这名女生随后被橙龙烧死。她的死没有让 Garrick 内疚，因为她的最后一句话已经先切断了同情；这也是本章对「Navarrians vs marked ones」的一次小型审判。
+**读者视角提示**：这名女生随后被橙龙烧死。她的死没有让 Garrick 内疚，因为她的最后一句话已经先切断了同情；这也是本章对 Navarrian 与 marked ones 的一次小型审判。
 **句子结构**：两句喊话中间插入身份辨认，最后用 Any instinct to help evaporates instantly 一句收束，evaporates 这个动词把情绪写成物理现象。
 
 > **原句 6:** "“Want to run now?” I ask Masen. He shakes his head, lets go of my arm, and starts to walk toward the orange as the steam fades from his glasses. “She’s mine.”"
@@ -82,7 +82,7 @@ modified: "2026-12-04"
 **中文理解**：半小时后他们落在 flight field，他的心飞起来。他也许是最后一个到的，但他们十个人全都结契了，十个人都是骑手了。去你的，Navarre。
 **关键词**：heart soars / the last to arrive / all ten / riders / Fuck you, Navarre
 **为什么这样写**：结尾把私人喜悦与政治挑衅叠在一起：先数「十」，再骂 Navarre。粗口不是失态，是宣告——被送来送死的十个孩子，一个不少地活着回来了。
-**读者视角提示**：这句回收了开篇的自责：他没有丢下 Xaden，十个人也都活了下来。下一章 Dain 的视角会从 Navarrian 一侧看同一件事，读者可以把两边的账对起来。
+**读者视角提示**：这句回收了开篇的自责：他没有丢下 Xaden，十个人也都活了下来。下一章 Dain 的视角会从 Navarrian 一侧写另一年的 Threshing——不是同一天，而是同一场仪式的另一面。
 **句子结构**：前三句一句比一句短，数字 all ten 重复两次；最后一句突然转向第二人称呼骂，把压抑一整章的怒气放出来。
 
 ## 本章词汇

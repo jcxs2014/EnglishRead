@@ -17,7 +17,7 @@ modified: "2026-12-04"
 
 **中文理解**：Imogen 把 Bodhi 的战前动员总结成三句：提防那些记仇的小气学员，找到你的龙，别死——大概就这些。她吹开一缕粉色短发，看他的眼神分明在说：这番动员并不怎么鼓舞人。
 **关键词**：petty cadets / Find your dragons / Don’t die / wasn’t all that motivating
-**为什么这样写**：让 Imogen 用吐槽替读者说出「这leadership不太行」，同时把三条生存要点压缩成一句冷幽默。Bodhi 的自我怀疑因此不用自己宣布，读者已经先笑了。
+**为什么这样写**：让 Imogen 用吐槽替读者说出「这领导力不太行」，同时把三条生存要点压缩成一句冷幽默。Bodhi 的自我怀疑因此不用自己宣布，读者已经先笑了。
 **读者视角提示**：Imogen 的粉发与毒舌是她的标记。她不是不尊重 Bodhi，而是用讽刺表达亲近；后面她也会在 POV 章里出现。
 **句子结构**：三句祈使句加一句评价，节奏像清单；最后一句用 a look that says... 把表情转成第二层台词。
 
@@ -90,7 +90,7 @@ modified: "2026-12-04"
 **中文理解**：一个轻而柔和的男声切进他脑中：我知道 agency 对你意味着什么，也知道它被夺走了什么；同时，一种像「家」的感觉咔哒一声落位。那个声音说：我会永远给你选择。
 **关键词**：agency / taken from you / like home / always give you a choice
 **为什么这样写**：Cuir 的第一句话不是夸他勇敢，而是承认他被剥夺的东西。龙用「choice」回应他刚才的愤怒，结契因此不是收编，而是归还。
-**读者视角提示**：agency 这个词在奇幻小说里很少这么直接出现，作者让它从龙嘴里说出来，等于把本章主题明写。记住「always」——Cuir 后面也补了「但我不会总是尊重或接受你的选择」。
+**读者视角提示**：作者让 agency 从龙嘴里说出来，等于把本章主题明写。记住「always」——Cuir 后面也补了「但我不会总是尊重或接受你的选择」。
 **句子结构**：第一句是两个并列的 what 从句，第二句用声音与「家」的感觉并置，第三句只有六个词，像承诺的落款。
 
 > **原句 11:** "“Because you seek power to end harm, instead of the means for victory.” He tucks his forelegs underneath him, and I’m left dangling hundreds of feet above the ground. “And that is a unique quality among riders.”"
@@ -98,7 +98,7 @@ modified: "2026-12-04"
 **中文理解**：Cuir 说：因为你寻求的是终止伤害的力量，而不是取胜的手段。他收起前腿，Bodhi 被吊在数百英尺的高空；龙又补一句：这在骑手中是一种罕见的品质。
 **关键词**：power to end harm / means for victory / dangling / unique quality
 **为什么这样写**：这句话把 Bodhi 与 Xaden 区分开：Xaden 要赢，Bodhi 要止伤。龙在把他吊在半空时说这话，既是解释，也是考试——你现在的处境就是「力量」与「伤害」的现场。
-**读者视角提示**：这句也解释了 Cuir 为什么等了一年才结契：他在等一个不以胜利为第一目标的人。Bodhi 的「软弱」在这里被重新定义成长处。
+**读者视角提示**：这句也解释了 Cuir 为什么等到今年才结契：他在等一个不以胜利为第一目标的人。Bodhi 的「软弱」在这里被重新定义成长处。
 **句子结构**：第一句用 instead of 把两种动机对照，第二句用动作制造危险，第三句用短句下评语，像面试官打完分。
 
 > **原句 12:** "Aren’t those the same things? I swallow the swelling knot of emotion in my throat. “I’ll choose you over everyone.” It’s a promise I don’t take lightly. “Durrans don’t break their word.”"
