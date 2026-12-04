@@ -1,0 +1,61 @@
+{
+ "book": "what-remains-of-the-sun-by-maria-r-dawn",
+ "chapter": "ch07",
+ "text": "notes/books/novels/what-remains-of-the-sun-by-maria-r-dawn/text/ch07_7_chapter_seven.txt",
+ "facts": [
+  {
+   "fact": "Draven 在洞中试过冻死、饿死、割腕，身体都被 Serpent 治好；新伤不留疤",
+   "anchor": "his body refused to succumb to hypothermia",
+   "start": 396,
+   "end": 438
+  },
+  {
+   "fact": "一点光就唤醒 Serpent；他能感到影子要自行移动、想把它们收进匣子",
+   "anchor": "Draven’s eyes latched onto the fire’s shadows dancing across the floor",
+   "start": 831,
+   "end": 901
+  },
+  {
+   "fact": "昏沉中看见死前的 Caine：紫斑手臂攥着一团正在熄灭的绿光",
+   "anchor": "Twisted steel plunged deep into his flesh and then out",
+   "start": 2280,
+   "end": 2334
+  },
+  {
+   "fact": "他击碎计数器前看到「距阀门开启 136,389 天」＝291 年",
+   "anchor": "136,389.00 day(s) since valve release.",
+   "start": 8680,
+   "end": 8718
+  },
+  {
+   "fact": "他检查自己瘦削的身体、剪掉长发，镜面反光里「看不见」Valen 的影子",
+   "anchor": "He pulled up his pant leg, noticing first how skinny and pale the limb looked.",
+   "start": 9597,
+   "end": 9675
+  },
+  {
+   "fact": "守柜人 Croll 出现：Alokya 已不存在，忠于 Asura 者被迁往别处重建（即今天的 Reave）",
+   "anchor": "the city that belonged to the Asura family is no more",
+   "start": 13326,
+   "end": 13379
+  },
+  {
+   "fact": "Croll 交代：Brialis 约一百五十年前出生，三十年前 Valen 病倒后即位",
+   "anchor": "“Only Brialis,” Croll said.",
+   "start": 17336,
+   "end": 17363
+  },
+  {
+   "fact": "Valen 对外宣称 Draven 被 Wraith 腐蚀而获永生，让人膜拜他",
+   "anchor": "He convinced an entire city I am worthy of worship?",
+   "start": 13715,
+   "end": 13766
+  },
+  {
+   "fact": "Draven 决定去 Failen，遣走 Croll，随后没入自己的影子",
+   "anchor": "Draven vanished in his own shadow.",
+   "start": 20473,
+   "end": 20507
+  }
+ ]
+}
