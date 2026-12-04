@@ -73,7 +73,7 @@ modified: "2026-12-04"
 > **原句 9:** "Their fingers touched briefly, but she put the strange butterfly feeling in her stomach down to hunger pains."
 
 **中文理解**：他们的手指短暂相碰，她却把胃里那阵奇怪的蝴蝶感归咎于饿——她没吃早饭，她自己解释。
-**关键词**：fingers touched briefly / butterfly feeling / hunger pains / skipped breakfast
+**关键词**：fingers touched briefly / butterfly feeling / hunger pains
 **为什么这样写**：全章最典型的言情笔法：身体先反应，脑子立刻找替代解释。"briefly" 说明接触短到可以否认；"she reasoned" 是自我说服的标记。叙述站在她这边，却让读者看见她在骗自己。
 **读者视角提示**：读者会笑她嘴硬；这条线后面每一次靠近，都要跟这句「我只是饿了」算账。
 

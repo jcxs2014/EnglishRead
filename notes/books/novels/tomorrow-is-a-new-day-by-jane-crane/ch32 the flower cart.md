@@ -71,8 +71,8 @@ modified: "2026-12-04"
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
 | surveying | 打量、审视 | Debbie and Grace stood in the yard, proudly surveying their handiwork. |
-| poached | 挖走（员工）、挖角 | He’d poached one of the other traders’ customers, which hadn’t gone down well. |
 | intentions | 意图、（求婚）打算 | Where is the lovely Matthew then? I want grill him about his intentions. |
+| hectic | 忙乱的、紧张忙碌的 | ‘Well, it’s been hectic, but good. Great actually.’ |
 
 ### ⭐ 常用
 
@@ -80,7 +80,7 @@ modified: "2026-12-04"
 |---|---|---|
 | bonkers | 疯了的、古怪的 | ‘You know, when you suggested this, I thought you were bonkers but it’s amazing.’ |
 | mascara | 睫毛膏 | ‘Now stop it, I’m gonna ruin my mascara if you keep on.’ |
-| hectic | 忙乱的、紧张忙碌的 | ‘Well, it’s been hectic, but good. Great actually.’ |
+| nudge | 用肘轻推 | She nudged her sister and pointed. |
 
 ## 一句话总结
 六个月后，The Flower Cart 在旧酒馆的后院开张：Debbie 给了院子，Faith 从巴厘岛赶回来，David 来求复合被一句「我要未来」挡回去，Matthew 用一张她笑着插花的照片和一句「我想我爱上你了」，让 Grace 终于说出「我回家了」。

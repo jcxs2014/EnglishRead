@@ -31,7 +31,7 @@ modified: "2026-12-04"
 > **原句 3:** "All she could think to say to them was ‘I’m so sorry,’ and then she promptly burst into tears."
 
 **中文理解**：她见到她们，只说得出「对不起」，然后立刻哭了出来。
-**关键词**：I’m so sorry / burst into tears / too much
+**关键词**：I’m so sorry / promptly burst into tears
 **为什么这样写**：全章最有力的一个动作：不是解释，是道歉。她欠的不是某一件具体的事，是十几年的缺席；"burst into tears" 说明这句道歉连她自己都没准备好。
 **读者视角提示**：读者会明白她一直知道自己欠着什么；这份愧疚比任何指责都重。
 

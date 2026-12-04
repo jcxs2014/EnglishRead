@@ -73,7 +73,7 @@ modified: "2026-12-04"
 > **原句 9:** "‘He said, “I’m laughing because now everything is new again.” Where someone else would have seen a disaster and given up, Arif decided to look at the positives."
 
 **中文理解**：Faith 讲 Arif：船烧了，他却大笑，说「现在一切又都是新的了」；别人会把它当灾难放弃，他选择看正面。
-**关键词**：everything is new again / look at the positives / start all over again
+**关键词**：everything is new again / look at the positives
 **为什么这样写**：这个寓言在小说里是「外来」的，但它正好接住 Grace 的处境：她刚把生活全部推翻。故事的力量来自荒诞——一个人看着自己的船沉了还能笑，这不是乐观，是一种选择。
 **读者视角提示**：读者会想起书名：明天是新的一天。这句话在这里第一次不是安慰，而是操作方法。
 
