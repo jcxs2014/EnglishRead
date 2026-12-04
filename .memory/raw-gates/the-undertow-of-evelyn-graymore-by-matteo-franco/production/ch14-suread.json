@@ -1,0 +1,73 @@
+{
+ "book": "the-undertow-of-evelyn-graymore-by-matteo-franco",
+ "chapter": "ch14",
+ "text": "notes/books/novels/the-undertow-of-evelyn-graymore-by-matteo-franco/text/ch14_13_ethan.txt",
+ "facts": [
+  {
+   "fact": "周一早上办公室异常安静，像葬礼；同事窃窃私语。",
+   "anchor": "Willows Realty Co. was heavy and quiet when Ethan entered the building.",
+   "start": 27,
+   "end": 98
+  },
+  {
+   "fact": "Joyce 告诉他 Jake 死了。",
+   "anchor": "Jake was found dead. Dead, honey.",
+   "start": 1243,
+   "end": 1276
+  },
+  {
+   "fact": "新闻标题：Jake McKinney 死亡，心脏不见，尸体冲上 Elliott Bay 岸。",
+   "anchor": "Jake McKinney found dead. Heart missing. Washed up on Elliott Bay shore.",
+   "start": 1941,
+   "end": 2013
+  },
+  {
+   "fact": "尸体没有撕裂伤痕，心脏就这样消失。",
+   "anchor": "Well, his body wasn't torn up or anything.",
+   "start": 2731,
+   "end": 2773
+  },
+  {
+   "fact": "警方监控显示 Jake 在酒吧遇到一名女子并跟她离开。",
+   "anchor": "Apparently, Jake met a woman there and left with her.",
+   "start": 5703,
+   "end": 5756
+  },
+  {
+   "fact": "当晚监控全部损坏，像是设备故障。",
+   "anchor": "All the footage was corrupted. Some kind of malfunction",
+   "start": 6009,
+   "end": 6064
+  },
+  {
+   "fact": "警方说镜头里像进了水或湿气。",
+   "anchor": "They said it looked like water or moisture or something like that had gotten inside the camera lens.",
+   "start": 6106,
+   "end": 6206
+  },
+  {
+   "fact": "Preston 要 Joyce 清空 Jake 最近几周的收件箱与已发送邮件。",
+   "anchor": "I need his inbox and sent folders wiped from the last few weeks.",
+   "start": 9412,
+   "end": 9476
+  },
+  {
+   "fact": "Preston 当面提醒 Ethan 的保密协议（NDA）。",
+   "anchor": "I trust that I don't need to remind you of your NDA, Ward?",
+   "start": 10110,
+   "end": 10168
+  },
+  {
+   "fact": "Joyce 说 Willows 家拥有这座城，从没见他们出过事。",
+   "anchor": "The Willows own this town.",
+   "start": 11538,
+   "end": 11564
+  },
+  {
+   "fact": "Ethan 的生存准则：别兴风作浪，拿钱回家。",
+   "anchor": "Don’t make waves. Get your paycheck, and go home.",
+   "start": 11881,
+   "end": 11930
+  }
+ ]
+}
