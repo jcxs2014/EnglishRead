@@ -121,8 +121,8 @@ modified: "2026-12-04"
 | kept his head down | 低头做事，不惹事 | Now, he did what he did best: kept his head down and didn't ask questions. |
 | next of kin | 最近亲属 | “Property acquisition. Owner died, no next of kin, blah, blah, blah. Standard seizure paperwork.” |
 | grunt work | 枯燥的苦差事 | Rounding the corner, Ethan moved through the maze of cubicles and glass-walled offices, bracing himself for whatever pile of grunt work awaited him. |
-| get off my plate | 从我手上清掉（把事办完） | Let’s get this shit done and off my plate. |
-| no desire to | 没有意愿（去做） | Ethan’s throat tightened. He’d been here an entire year and had never actually spoken to Preston, nor had any desire to. |
+| off my plate | 从我手上清掉（把事办完） | Let’s get this shit done and off my plate. |
+| hushed | 压低声音的 | Preston was constantly skulking around Jake, and Ethan had lost count of the many hushed conversations, drunken afternoons, and mornings he’d seen between the two of them during his time here. |
 
 ## 一句话总结
 
