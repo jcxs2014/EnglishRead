@@ -1,0 +1,67 @@
+{
+ "book": "the-vanished-sister-by-sherry-thomas",
+ "chapter": "ch05",
+ "text": "notes/books/mystery-thriller/the-vanished-sister-by-sherry-thomas/text/ch05_chapter_four.txt",
+ "facts": [
+  {
+   "fact": "Livia 陪 Mrs. Newell 乘 High Burrow 派来的马车前往宅邸。",
+   "anchor": "A carriage dispatched from High Burrow picked them up",
+   "start": 1216,
+   "end": 1269
+  },
+  {
+   "fact": "High Burrow 建于 1561 年，现为哥特式大宅。",
+   "anchor": "High Burrow was built in 1561",
+   "start": 2020,
+   "end": 2049
+  },
+  {
+   "fact": "Reginald Carstairs 是 Everett Carstairs 与前妻所生的继承人。",
+   "anchor": "his son from his first marriage",
+   "start": 5550,
+   "end": 5581
+  },
+  {
+   "fact": "Mrs. Wellesley（Rebecca）是 Justina 初婚的女儿，丈夫十个月前去世。",
+   "anchor": "ended with her husband’s death ten months ago",
+   "start": 9076,
+   "end": 9121
+  },
+  {
+   "fact": "Livia 在图书室听见 Rebecca 对 Reginald 说“她毁了我的人生与尊严，我不会放过她”。",
+   "anchor": "She destroyed my life. She destroyed my dignity.",
+   "start": 10649,
+   "end": 10697
+  },
+  {
+   "fact": "Livia 又听见第三个人进图书室撬锁，连开三个抽屉。",
+   "anchor": "picking a lock",
+   "start": 11101,
+   "end": 11115
+  },
+  {
+   "fact": "Livia 在楼梯平台遇见 Reginald 的妻子 Emaline，觉得她不是生病而是不快乐。",
+   "anchor": "She did not look unwell to me, but unhappy.",
+   "start": 12271,
+   "end": 12314
+  },
+  {
+   "fact": "Livia 清晨看见 Mrs. Carstairs 五点多从崖上走回宅子。",
+   "anchor": "quarter past five seems remarkably early",
+   "start": 13148,
+   "end": 13188
+  },
+  {
+   "fact": "Carstairs 家族一个世纪内两次获授专利状（可晋爵）又两次拒绝。",
+   "anchor": "twice been offered a letter of patent",
+   "start": 7909,
+   "end": 7946
+  },
+  {
+   "fact": "Charles Carstairs 是 Philana Newell 的未婚夫，Newell 一家对 Carstairs 家十分倾倒。",
+   "anchor": "young Philana Newell’s fiancé",
+   "start": 9148,
+   "end": 9177
+  }
+ ]
+}
