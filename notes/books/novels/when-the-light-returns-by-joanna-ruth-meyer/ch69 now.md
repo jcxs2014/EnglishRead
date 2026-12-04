@@ -36,7 +36,7 @@ modified: "2026-12-05"
 
 > **原句 4:** "“Brandr Eldingar,” says the Prism Lady, “you have been tried, and you have been found wanting. Ill you wielded the power given you at your birth, ill you wielded the power you stole. Ill you chose to aid the cruel desires of the queen who even now seeks to rend the world to pieces.”"
 
-**中文理解**：「Brandr Eldingar，」Prism Lady 说，「你已被审判，被判为不合格。你生来被赋予的力量，你用得极恶；你偷来的力量，你也用得极恶。你选择去帮那个至今还想把世界撕碎的 queen 的残酷欲望。」
+**中文理解**：「Brandr Eldingar，」Prism Lady 说，「你已被审判，被判为不合格。你生来被赋予的力量，你用得极恶；你偷来的力量，你也用得极恶。你选择去帮那个至今还想把世界撕碎的女王的残酷欲望。」
 **关键词**：you have been tried / found wanting / Ill you wielded / the power you stole / aid the cruel desires / rend the world to pieces
 **为什么这样写**：这一块用三段「ill you wielded」排比判处：生来的、偷来的、帮凶的。作者让「found wanting」这个称重术语出现，因为神的审判不是道德说教，是称量——他不够重。而「撕碎世界」这句，把 Brandr 的罪和女王绑在一起。
 **读者视角提示**：记住「不合格」：这句判决会在他最痛的地方落刀。
