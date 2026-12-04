@@ -1,0 +1,55 @@
+{
+ "book": "tomorrow-is-a-new-day-by-jane-crane",
+ "chapter": "ch30",
+ "text": "notes/books/novels/tomorrow-is-a-new-day-by-jane-crane/text/ch30_chapter_30.txt",
+ "facts": [
+  {
+   "fact": "葬礼后 Grace 在 Matthew 的工作室吃中餐，两人坐在地板上，周围全是空盒子和油纸袋。",
+   "anchor": "surrounded by empty containers",
+   "start": 391,
+   "end": 421
+  },
+  {
+   "fact": "Grace 说 Hope 讲过：死后别让人难过太久，把她扔进坑里，然后去喝一大杯、吃顿好的。",
+   "anchor": "Chuck me in a hole in the ground",
+   "start": 819,
+   "end": 851
+  },
+  {
+   "fact": "Grace 对 Matthew 说，Hope 的死像一记惊醒，她此前一直在梦游般地过日子。",
+   "anchor": "sleepwalking through my life",
+   "start": 2673,
+   "end": 2701
+  },
+  {
+   "fact": "Grace 临走时在工作室门口告诉 Matthew：她没醉，而且已经没有男朋友了。",
+   "anchor": "I’m not drunk and I no longer have a boyfriend",
+   "start": 4370,
+   "end": 4416
+  },
+  {
+   "fact": "家庭会议上 Maggie 宣布：还清债务后卖掉房子，搬去小一点的地方。",
+   "anchor": "we’re going to sell the house",
+   "start": 10492,
+   "end": 10521
+  },
+  {
+   "fact": "Tommy 对 Grace 说，她可以自己开店当老板，他真的相信。",
+   "anchor": "You can do it on your own. I truly believe that.",
+   "start": 9442,
+   "end": 9490
+  },
+  {
+   "fact": "Tommy 向 Grace 道歉，说自己当不了年度父亲，但他爱她。",
+   "anchor": "I know I can’t claim to be father of the year",
+   "start": 9826,
+   "end": 9871
+  },
+  {
+   "fact": "Faith 告诉 Grace，她订了次日中午的机票回巴厘岛，早上七点出租车来接。",
+   "anchor": "I’m booked on a flight at lunchtime.",
+   "start": 12225,
+   "end": 12261
+  }
+ ]
+}
