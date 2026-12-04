@@ -1,0 +1,55 @@
+{
+ "book": "tomorrow-is-a-new-day-by-jane-crane",
+ "chapter": "ch26",
+ "text": "notes/books/novels/tomorrow-is-a-new-day-by-jane-crane/text/ch26_chapter_26.txt",
+ "facts": [
+  {
+   "fact": "Grace 在 David 公司窗外看见金发同事伸手碰了一下他的手，随即转回电脑。",
+   "anchor": "briefly let it touch his",
+   "start": 1059,
+   "end": 1083
+  },
+  {
+   "fact": "David 解释车出问题、所以没回家，Grace 追问这为什么需要过夜包和换洗衣物。",
+   "anchor": "Had a bit of car trouble.",
+   "start": 3679,
+   "end": 3704
+  },
+  {
+   "fact": "Grace 说他们早已不是在一起生活，只是「一起存在着」，问题在 Hope 死前就存在。",
+   "anchor": "just existing together",
+   "start": 4432,
+   "end": 4454
+  },
+  {
+   "fact": "David 承认他确实「想过」和那个金发同事发生什么，这句话让 Grace 确认了一切。",
+   "anchor": "Yes, I think I did.",
+   "start": 5776,
+   "end": 5795
+  },
+  {
+   "fact": "Grace 说自己没有出轨，只是过去在将就一个她以为自己想要的生活。",
+   "anchor": "I was settling for something I thought I wanted",
+   "start": 6194,
+   "end": 6241
+  },
+  {
+   "fact": "分手平静收场，David 问能不能去参加 Hope 的葬礼，Grace 说会发详情给他。",
+   "anchor": "Can I still come to Hope’s funeral?",
+   "start": 7409,
+   "end": 7444
+  },
+  {
+   "fact": "Maggie 听说 Grace 要搬回来，立刻要去买东西，说给她换新床单、新毛巾。",
+   "anchor": "I might get her some new bed linen",
+   "start": 8155,
+   "end": 8189
+  },
+  {
+   "fact": "Maggie 抱着两个女儿说，Hope 会希望她们在一起、互相扶持。",
+   "anchor": "Hope would have wanted us to be together.",
+   "start": 9464,
+   "end": 9505
+  }
+ ]
+}
