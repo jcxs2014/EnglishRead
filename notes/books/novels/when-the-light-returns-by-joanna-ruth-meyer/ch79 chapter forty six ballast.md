@@ -15,7 +15,7 @@ modified: "2026-12-05"
 ## 精读
 > **原句 1:** "I watch the first sunrise of the year in the place I saw the last one: on the edge of the Sea of Bones. But unlike last year, I am alone. Leviathan’s heart, I miss her. The work of ruling Daeros, of undoing all the harm Vil and the emperor wrought here—and my father before them—keeps me busy enough. It is good work, steady and sure. I like doing it. I am bringing my country to life again. But I miss her."
 
-**中文理解**：他在去年看日落的地方看新年的第一次日出：骨海的边缘。可不像去年，这次他独自一人。Leviathan 的心啊，他想她。治理 Daeros、撤销 Vil 与皇帝——还有他父亲之前——在这里造成的所有伤害，让他足够忙碌。这是好工作，稳定而确实。他喜欢做。他正在让自己的国家重新活过来。可他想她。
+**中文理解**：他在去年看最后一次日出的地方看新年的第一次日出：骨海的边缘。可不像去年，这次他独自一人。Leviathan 的心啊，他想她。治理 Daeros、撤销 Vil 与皇帝——还有他父亲之前——在这里造成的所有伤害，让他足够忙碌。这是好工作，稳定而确实。他喜欢做。他正在让自己的国家重新活过来。可他想她。
 **关键词**：the first sunrise of the year / the edge of the Sea of Bones / I am alone / I miss her / undoing all the harm / bringing my country to life / But I miss her
 **为什么这样写**：开篇用「同一个地方、不同的一年」写时间：日出没变，身边的人没了。作者让「我想她」在段首段尾各出现一次，中间夹着一整段政绩——因为他必须让自己忙，才能不一直想。而「让国家重新活过来」这句，和他自己的心正好相反。
 **读者视角提示**：记住这个对称：这一章结尾，同一个地方会多一个人。
