@@ -1,0 +1,55 @@
+{
+ "book": "tomorrow-is-a-new-day-by-jane-crane",
+ "chapter": "ch25",
+ "text": "notes/books/novels/tomorrow-is-a-new-day-by-jane-crane/text/ch25_chapter_25.txt",
+ "facts": [
+  {
+   "fact": "Grace 独自去看 Hope 的遗体，指尖下的皮肤光滑冰冷，像花岗岩。",
+   "anchor": "smooth and cold, like granite",
+   "start": 136,
+   "end": 165
+  },
+  {
+   "fact": "Hope 的红卷发被重新摆过，盖住开颅手术剃掉的那块头皮。",
+   "anchor": "cover the shaved patch on her scalp",
+   "start": 3235,
+   "end": 3270
+  },
+  {
+   "fact": "Grace 在妹妹遗体前说，她觉得自己要离开 David，但还不确定。",
+   "anchor": "I think I’m going to leave David.",
+   "start": 1653,
+   "end": 1686
+  },
+  {
+   "fact": "Grace 回温莎发现 David 的西装、周末旅行袋、牙刷和须后水都不见了。",
+   "anchor": "the overnight bag that he usually took",
+   "start": 6654,
+   "end": 6692
+  },
+  {
+   "fact": "David 走后把 Grace 的花留到干枯，水里一滴不剩，她抱着花瓶下楼。",
+   "anchor": "He’d left her flowers to die.",
+   "start": 7245,
+   "end": 7274
+  },
+  {
+   "fact": "Grace 意识到这栋房子里除了那张旧松木桌，没有一样东西是她真正参与选择的。",
+   "anchor": "nothing in this house that she could claim",
+   "start": 7900,
+   "end": 7942
+  },
+  {
+   "fact": "Oliver 说他早就知道 Grace 一回家就不会再回来，还和 Thomas 打了赌。",
+   "anchor": "I knew that as soon as you went home, I’d lose you forever.",
+   "start": 16087,
+   "end": 16146
+  },
+  {
+   "fact": "Oliver 评价 David 善良但不够，Grace 需要的是能匹配她热情的人。",
+   "anchor": "Kind and good are fine, but you were always going to need more than that.",
+   "start": 18400,
+   "end": 18473
+  }
+ ]
+}
