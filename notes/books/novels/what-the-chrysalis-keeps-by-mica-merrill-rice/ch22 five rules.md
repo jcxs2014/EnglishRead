@@ -45,7 +45,7 @@ modified: "2026-12-04"
 
 **中文理解**：Mackenzie 报上名字，说出第一条：照吩咐做。Raven 说第二条：忠诚高于一切。Hazel 说第三条：我们的秘密埋在这道门后。Sevrin 说：我叫 Sevrin，力量即美，软弱即死。
 **关键词**：do as you’re told / loyalty above all / secrets stay buried / Strength is beauty. Weakness is death
-**为什么这样写**：五条规则四个人说，像接力宣誓。前三条是组织纪律（服从、忠诚、保密），第四条换了语法——「Strength is beauty. Weakness is death」是审美判断加死刑判决，说话的人也因此最像 Sasha。规则的排列本身就是这座房子的等级表。
+**为什么这样写**：前四条规则四个人说，像接力宣誓。前三条是组织纪律（服从、忠诚、保密），第四条换了语法——「Strength is beauty. Weakness is death」是审美判断加死刑判决，说话的人也因此最像 Sasha。规则的排列本身就是这座房子的等级表。
 **读者视角提示**：记住第四条：Sevrin 的这句话会决定她与 Imogen 的关系。
 
 > **原句 6:** "“The last rule, and the most important: Swallowtail is forever.” The rule rolls off Sasha’s tongue, final and inflexible. … “Red, you have heard the rules. Do you agree to them?” … “Yes, ma’am.” … My response transports me back to grade school. To the small, terrified little girl who knew nothing."
@@ -59,8 +59,8 @@ modified: "2026-12-04"
 
 **中文理解**：她拉上门时说：欢迎来到 Swallowtail。……门锁上，留下她一个人——一只羊，落在一群母狼中间。……欢迎来到 Swallowtail。
 **关键词**：Welcome to Swallowtail / The door locks / a sheep among a pack of she-wolves
-**为什么这样写**：同一句「Welcome to Swallowtail」在本章出现三次：Annabelle 写在纸上、Sasha 说出口、章末又重复一次。三次的语义完全不同：善意、规训、判决。「sheep among a pack of she-wolves」把「姐妹会」翻译成捕食结构，也为下一章她的处境定调。
-**读者视角提示**：记住这三次「Welcome」：同一个句子在不同人嘴里，是这本书最爱的把戏。
+**为什么这样写**：同一句「Welcome to Swallowtail」在本章出现两次：Sasha 说出口、章末叙述又重复一次（Annabelle 写在纸上是上一章）。两次的语义不同：规训与判决。「sheep among a pack of she-wolves」把「姐妹会」翻译成捕食结构，也为下一章她的处境定调。
+**读者视角提示**：记住这句「Welcome」：同一个句子在不同人嘴里，是这本书最爱的把戏。
 
 ## 本章词汇
 ### ⭐⭐⭐ 高级

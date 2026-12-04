@@ -45,7 +45,7 @@ modified: "2026-12-04"
 
 **中文理解**：他看清她的状况，眼睛睁大，从口袋里掏出手帕捂住鼻子。……「Sasha！」他吼，「你到底干了什么？」……Sasha 答：她活该受苦，Aleksei；她害你损失了几十万，你的名声差点毁了，你该谢我。
 **关键词**：shields his nose / What the hell have you done / She deserves to suffer / You should be thanking me
-**为什么这样写**：Aleksei 的第一个动作是捂鼻子——他不是心疼她，是嫌臭；这个细节把他后面的「拯救」提前定义了。Sasha 的辩护也全是账目（几十万、名声），两个人从头到尾都在谈钱，只有 Fiona 在谈疼。
+**为什么这样写**：Aleksei 的第一个动作是捂鼻子——他不是心疼她，是嫌臭；这个细节把他后面的「拯救」提前定义了。Sasha 的辩护全是账目（几十万、名声），Aleksei 在意的是体面——只有 Fiona 在疼。
 **读者视角提示**：记住「handkerchief」：Aleksei 的体面比她的命重要，这一点后面不会变。
 
 > **原句 6:** "“You have defied me. You know the consequences.” … With an eerie calm, Sasha replaces my post by the wall. Her eyes laser in on me as Aleksei chains her, then delivers the first of her punishment with a precise blow of the whip."

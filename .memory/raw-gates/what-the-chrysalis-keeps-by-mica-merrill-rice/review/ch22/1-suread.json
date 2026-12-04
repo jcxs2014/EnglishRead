@@ -1,0 +1,49 @@
+{
+ "book": "what-the-chrysalis-keeps-by-mica-merrill-rice",
+ "chapter": "ch22",
+ "text": "notes/books/novels/what-the-chrysalis-keeps-by-mica-merrill-rice/text/ch22_chapter_22.txt",
+ "facts": [
+  {
+   "fact": "Imogen 换上黑裙与运动鞋，只有四分钟赶回门厅集合",
+   "anchor": "I have precisely four minutes to get back to the foyer",
+   "start": 1216,
+   "end": 1270
+  },
+  {
+   "fact": "Sasha 当众把她介绍给四名被「救回」的女人，改称她 Red",
+   "anchor": "Ladies, I’d like to introduce you to our newest rescue",
+   "start": 2369,
+   "end": 2423
+  },
+  {
+   "fact": "Sasha 宣布 Swallowtail 只有五条规矩",
+   "anchor": "There are only five rules at Swallowtail, and we live or die by them.",
+   "start": 3762,
+   "end": 3831
+  },
+  {
+   "fact": "四名女人依次报出名字与规矩：Mackenzie 第一条服从",
+   "anchor": "My name is Mackenzie. The first rule is do as you’re told.",
+   "start": 3997,
+   "end": 4055
+  },
+  {
+   "fact": "Sevrin 报出第四条规矩：力量即美，软弱即死",
+   "anchor": "Strength is beauty. Weakness is death.",
+   "start": 4519,
+   "end": 4557
+  },
+  {
+   "fact": "Imogen 当众答「是，女士」，Sasha 宣布试用期一个月",
+   "anchor": "Probation lasts for one month. Then I will decide if you have what it takes.",
+   "start": 5355,
+   "end": 5431
+  },
+  {
+   "fact": "Sasha 规定次日早上八点集合，随后离开并锁门",
+   "anchor": "We will see you all in the morning. 8:00 a.m. sharp.",
+   "start": 5734,
+   "end": 5786
+  }
+ ]
+}

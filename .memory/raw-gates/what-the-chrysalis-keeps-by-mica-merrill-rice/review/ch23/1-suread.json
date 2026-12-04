@@ -1,0 +1,49 @@
+{
+ "book": "what-the-chrysalis-keeps-by-mica-merrill-rice",
+ "chapter": "ch23",
+ "text": "notes/books/novels/what-the-chrysalis-keeps-by-mica-merrill-rice/text/ch23_chapter_23.txt",
+ "facts": [
+  {
+   "fact": "Fiona 被锁地窖墙边、伤口感染；Annabelle 每天送一小盘食物和水",
+   "anchor": "Annabelle is allowed to deliver a small plate of food",
+   "start": 491,
+   "end": 544
+  },
+  {
+   "fact": "Tatum 从未来看她，因毒瘾缠身无力挣脱",
+   "anchor": "Tatum never comes. Her addiction to the drugs has a firm grip",
+   "start": 999,
+   "end": 1060
+  },
+  {
+   "fact": "Sasha 用 Kitty 用过的九尾鞭抽她，要慢慢折磨",
+   "anchor": "She uses the same cat o’nine tails that Kitty used on me",
+   "start": 1401,
+   "end": 1457
+  },
+  {
+   "fact": "Aleksei 进地窖斥责 Sasha 擅自折磨",
+   "anchor": "I told you to put her in solitude, not torture her.",
+   "start": 2683,
+   "end": 2734
+  },
+  {
+   "fact": "Aleksei 下令解开她的镣铐，宣布她在此的时间结束",
+   "anchor": "Unlock her cuffs. Her time here is done.",
+   "start": 3050,
+   "end": 3090
+  },
+  {
+   "fact": "Aleksei 把 Sasha 锁到她原来的墙位，亲手抽第一鞭",
+   "anchor": "Aleksei chains her, then delivers the first of her punishment",
+   "start": 3779,
+   "end": 3840
+  },
+  {
+   "fact": "Aleksei 给 Fiona 披上外套带她离开，把 Sasha 锁在地窖",
+   "anchor": "Aleksei locks the door behind us, leaving Sasha screaming his name",
+   "start": 4529,
+   "end": 4595
+  }
+ ]
+}
