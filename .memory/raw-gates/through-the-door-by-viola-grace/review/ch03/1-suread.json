@@ -1,0 +1,56 @@
+{
+ "book": "through-the-door-by-viola-grace",
+ "chapter": "ch03",
+ "text": "notes/books/novels/through-the-door-by-viola-grace/text/ch03_chapter_3.txt",
+ "facts": [
+  {
+   "fact": "她在大房间醒来，承认恐惧、让心跳慢下来而不压住它，随后洗澡并强迫自己保持镇定。",
+   "anchor": "Waking in the huge room was strange. She gasped and looked around, seeing warm white walls instead of the soothing grey-blue that she had lived in.",
+   "start": 15,
+   "end": 162
+  },
+  {
+   "fact": "她在走廊被一名灰肤红冠船员拦下问路，对方指出她走对方向但错过升降机，陪她上两层、指路五百米。",
+   "anchor": "Come with me. You were headed in the right direction, but you missed the lift.",
+   "start": 1819,
+   "end": 1897
+  },
+  {
+   "fact": "她向 Brieto 交代被关在五米见方、无出口的房间四年，身份是 Soother（不做爱、不交谈），每月只有一次体检确认她活着。",
+   "anchor": "I was confined in a room, five metres by five metres. No exit. For four years. It was only that size because smaller rooms upset the clients.",
+   "start": 2421,
+   "end": 2562
+  },
+  {
+   "fact": "她端饭想坐普通小桌，被人以「您坐的是老爷的桌子」请回主桌，当场发火说刚摆脱四年被人规定该在哪，几乎把盘子砸过去。",
+   "anchor": "I just got away from four years of being told where to be. You nearly wore this plate. Now, please, let me eat.",
+   "start": 4948,
+   "end": 5059
+  },
+  {
+   "fact": "Devran 得知船长 Maythuan 忘了派向导，命其用她听不懂的 Yakanel 语全船广播寻人，只要定位、不许惊扰。",
+   "anchor": "I want you to put out a call in the ship to locate Mistress Aya. Speak in Yakanel so she doesn’t understand it.",
+   "start": 6738,
+   "end": 6849
+  },
+  {
+   "fact": "一名园丁回报她正在氧气农场哭泣，Devran 当即离席赶去，虽未奔跑但自觉紧迫。",
+   "anchor": "one gardener finally called in to say she was in the oxygen farm, and she was weeping",
+   "start": 7379,
+   "end": 7464
+  },
+  {
+   "fact": "他找到她后牵手扶起、陪走更近的路，途中提出契约，称能提供相当保护，她要求再想一天。",
+   "anchor": "Would you like a contract? It will offer you considerable protection.",
+   "start": 10116,
+   "end": 10185
+  },
+  {
+   "fact": "吃完加餐后她反问「你有没有家」「想不想有一个」；他答应带她去看自小行星撞击后再没见过的星星，她一口气喝完水茶起身。",
+   "anchor": "Finish your water and tea, and we will go see the stars.",
+   "start": 15761,
+   "end": 15817
+  }
+ ],
+ "source": "T3 R1 盲读子代理（只读 text/，未开 md）"
+}
