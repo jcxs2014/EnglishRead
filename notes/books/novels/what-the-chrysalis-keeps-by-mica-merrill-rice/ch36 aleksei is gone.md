@@ -31,7 +31,7 @@ modified: "2026-12-04"
 
 **中文理解**：「Aleksei 是我带进来的，我给他穿上西装，让他对这些蠢货扮演主人；我让他相信自己握着牌。男人以为自己在掌控时，生意做得有多顺，真是不可思议——他们从不注意角落里站着的那个女人在听。」
 **关键词**：I brought Aleksei in / dressed him up / play the master / never taking note of the woman / in the corner listening
-**为什么这样写**：这段是全书最完整的一次权力自白：她的位置不是台前，是角落。她把「被忽视」变成武器——男人谈生意时不防女人，所以她听得见一切。「dressed him up」这个动词很轻蔑：Aleksei 在她眼里只是一套衣服。
+**为什么这样写**：这段是全书一次完整的权力自白：她的位置不是台前，是角落。她把「被忽视」变成武器——男人谈生意时不防女人，所以她听得见一切。「dressed him up」这个动词很轻蔑：Aleksei 在她眼里只是一套衣服。
 **读者视角提示**：记住「the woman in the corner」：这是 Sasha 的自画像，也是她衡量其他女人的标准。
 
 > **原句 4:** "“These men only care about sex and money. Any one of them would be glad to take Aleksei’s place. All I need to do is find another puppet.” … “The world already thinks you’re dead. No one will come for you.”"
