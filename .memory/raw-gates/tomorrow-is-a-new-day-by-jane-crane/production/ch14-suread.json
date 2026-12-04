@@ -1,0 +1,55 @@
+{
+ "book": "tomorrow-is-a-new-day-by-jane-crane",
+ "chapter": "ch14",
+ "text": "notes/books/novels/tomorrow-is-a-new-day-by-jane-crane/text/ch14_chapter_14.txt",
+ "facts": [
+  {
+   "fact": "Rob 说医院不告诉他任何消息，因为他不是 Hope 的直系亲属，「只是男朋友」。",
+   "anchor": "I’m not Hope’s next of kin. I’m just the boyfriend.",
+   "start": 2548,
+   "end": 2599
+  },
+  {
+   "fact": "医生宣布 Hope 脑损伤过重，他们尽力抢救仍没能救回来。",
+   "anchor": "we couldn’t save her",
+   "start": 3851,
+   "end": 3871
+  },
+  {
+   "fact": "Grace 看见父母和 Rob 都在哭，自己却哭不出来，四肢像灌了铅。",
+   "anchor": "She felt numb, her arms and legs were like dead weights.",
+   "start": 4982,
+   "end": 5038
+  },
+  {
+   "fact": "医院花园中央有一棵没有叶子的树，Grace 走近才发现是青铜做的，摸上去竟是温的。",
+   "anchor": "the tree was made of bronze",
+   "start": 6280,
+   "end": 6307
+  },
+  {
+   "fact": "树干上的牌子写着「The Memory Tree」，每片青铜叶上刻着一个被纪念者的名字和日期。",
+   "anchor": "The Memory Tree",
+   "start": 7029,
+   "end": 7044
+  },
+  {
+   "fact": "Grace 的手机突然收到 Hope 出事前留的最后一条语音，她不敢听。",
+   "anchor": "You have one new voicemail message",
+   "start": 9070,
+   "end": 9104
+  },
+  {
+   "fact": "Faith 承认当年她并没有和 Rob 上床，她那时才十七岁，Rob 快二十一。",
+   "anchor": "Faith hadn’t slept with Rob, not then at least.",
+   "start": 11167,
+   "end": 11214
+  },
+  {
+   "fact": "Faith 在树下说：Hope 留在这里的只有她怎么死的，不是她怎么活的，活的那部分她们会带走。",
+   "anchor": "The only part of Hope that’s here is how she died, not how she lived.",
+   "start": 13821,
+   "end": 13890
+  }
+ ]
+}
