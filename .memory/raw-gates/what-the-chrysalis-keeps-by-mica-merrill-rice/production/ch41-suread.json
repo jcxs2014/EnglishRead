@@ -1,0 +1,43 @@
+{
+ "book": "what-the-chrysalis-keeps-by-mica-merrill-rice",
+ "chapter": "ch41",
+ "text": "notes/books/novels/what-the-chrysalis-keeps-by-mica-merrill-rice/text/ch41_chapter_41.txt",
+ "facts": [
+  {
+   "fact": "她回屋警告所有人：你们有危险，我们必须离开",
+   "anchor": "You’re in danger here.",
+   "start": 718,
+   "end": 740
+  },
+  {
+   "fact": "Raven 反唇相讥：说这话的是那个碰巧没挨打的人",
+   "anchor": "Says the girl who conveniently didn’t get beat.",
+   "start": 763,
+   "end": 810
+  },
+  {
+   "fact": "Mackenzie 说这里唯一的危险就是她",
+   "anchor": "The only danger here is you.",
+   "start": 828,
+   "end": 856
+  },
+  {
+   "fact": "Sevrin 说这栋房子由她管，她是 Sasha 下一任 protégé",
+   "anchor": "I lead this house",
+   "start": 1469,
+   "end": 1486
+  },
+  {
+   "fact": "她把手伸进地板缝，越过手机，取出自己的逃生工具",
+   "anchor": "I reach for escape.",
+   "start": 2209,
+   "end": 2228
+  },
+  {
+   "fact": "结尾她想：五分钟就够了",
+   "anchor": "Five minutes.",
+   "start": 2231,
+   "end": 2244
+  }
+ ]
+}
