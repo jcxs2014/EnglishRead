@@ -6,7 +6,7 @@ modified: "2026-12-04"
 # 21. Twenty-One
 
 ## 本章导航
-- **一句话概括**：Caroline 在 Damien 家醒来，拒绝他的挽留，让他把自己送回公园；Dani 在那里提出分手，把她的东西装袋还给她，理由是家人认为她离开能让 Requiem 好转。她骂他懦夫，跑去母亲公寓却无人应门，母亲的号码也已停机；走投无路时她用对方付费电话打给 Damien，他醉着步行来接，把她带回自己家。她吻了他，他说可以当她的 rebound，把她安置睡下。
+- **一句话概括**：Caroline 在 Damien 家醒来，拒绝他陪她等到有人来接的提议，让他把自己送回公园；Dani 在那里提出分手，把她的东西装袋还给她，理由是家人认为她离开能让 Requiem 好转。她骂他懦夫，跑去母亲公寓却无人应门，母亲的号码也已停机；走投无路时她用对方付费电话打给 Damien，他醉着步行来接，把她带回自己家。她吻了他，他说可以当她的 rebound，把她安置睡下。
 - **情感弧线位置**：紧接第一部浴室袭击之后的第一个白天。她从「被收留的惊魂未定」跌到「被伴侣当街抛弃」，再从母亲公寓的空门走到主动拨出那通电话；夜里她第一次在别人床上睡着，却是以「不确定这个人是否存在」收尾。
 - **线索结构**：耳下两枚「棺材」状淤痕（Requiem 的拇指）→ 车里的圣米迦勒挂饰 → Dani 转述的家族理由「她不在，Requiem 会好转」→ 母亲被酒吧赶走、号码停机 → 打牌的四个人「像穿着人皮的戏服」→ Damien 把这一夜命名为「rebound」。
 - **人物弧线**：Caroline 从「等别人安排去处」变成「自己决定打给谁」；Dani 从保护者退成家族决定的传话人；Damien 从威胁变成唯一接住她的人，但他给这份接住标了价——「rebound」。
@@ -17,7 +17,7 @@ modified: "2026-12-04"
 **中文理解**：Caroline 醒来时，Damien 正坐在松绿色的地毯上，一枚金属壳打火机在他指节间翻来翻去，早晨的阳光把它照得像远处的灯塔。他的眼睛一直盯着自己的手，打火机在指间跳，那种激光般的专注把脸部的棱角一一勾出来。
 **关键词**：pine green carpet, metal cased lighter, far-off lighthouse, laser focus, angles in his face
 **为什么这样写**：打火机是本章的第一件道具，也是他的节拍器：他不叫醒她，只让它在指节上一圈圈走过。作者把它比作「远处的灯塔」，给船指路，却隔着距离；光落在脸上，勾出棱角，读者先见到一个能把自己完全收住的人。这份控制感越清楚，后面那句反常的邀请才越有分量。
-**读者视角提示**：记住这枚打火机。它在车里、在操场、在门口还会出现，每次出现都对应他决定要不要靠近。
+**读者视角提示**：记住这枚打火机。它在车里、在操场还会出现，每次出现都对应他决定要不要靠近。
 
 > **原句 2:** "“Or, hear me out. Instead of me dropping you off on some random fucking corner we could hang out until someone can come get you.”"
 **中文理解**：「或者，听我说完。与其把你丢在随便哪个该死的街角，不如我们待着，等有人能来接你。」
@@ -32,7 +32,7 @@ modified: "2026-12-04"
 **读者视角提示**：她的判断建立在旧印象上，而这一章剩下的部分都在改写它；注意她每一次「他是不是另有目的」的自我盘问。
 
 > **原句 4:** "In the bathroom mirror, she examines her neck, her fingers tracing the vestiges of last night’s violence under the dim yellow light. Two tiny coffins on either side, right below her ears, so small and slight compared to how it felt with his thumbs pressing into her."
-**中文理解**：在浴室镜子里，她检查自己的脖子，手指在昏黄的灯光下描过昨夜暴力留下的残痕。耳下两侧各有一个极小的「棺材」，那么小、那么不起眼，和当时他的拇指压在她身上的感觉完全不成比例。
+**中文理解**：在浴室镜子里，她检查自己的脖子，手指在昏黄的灯光下描过昨夜暴力留下的残痕。耳下两侧各有一个极小的「棺材」，那么小、那么轻微，和当时他的拇指压在她身上的感觉完全不成比例。
 **关键词**：bathroom mirror, vestiges of last night’s violence, dim yellow light, two tiny coffins, thumbs pressing into her
 **为什么这样写**：「two tiny coffins」把淤痕写成两口合上的小棺材：尺寸极小，含义极重。作者特意让伤「看起来」很轻，再把它与记忆里的力道并排——身体的证据会褪色，恐惧不会。这也是本章第一次让昨夜那双手以痕迹的形式留在场上的地方。
 **读者视角提示**：这两口「小棺材」之后会被人看见，也会被误认成另一个人的手笔；形状在这里先被记下，误会才有地方生长。
@@ -47,7 +47,7 @@ modified: "2026-12-04"
 **中文理解**：「可是。你。在。这里。」Caroline 挤出这句破碎的话。Dani 正在抛弃她——那个她以为永远不会离开的人，正把她存在过的每一件证据随手丢在她脚边的人行道上。
 **关键词**：Caroline chokes out, Dani is abandoning her, the one person she thought would never leave, every evidence of her existence
 **为什么这样写**：作者用句号切碎她的台词，让每个词单独落地，读者读到的是喘不上气的节奏。接着叙述替她说出真相：不是「分手」，是「抛弃」；被丢下的也不是几件衣服，而是「她存在过的证据」。一只袋子等于她全部的生活，这个换算让伤害有了体积。
-**读者视角提示**：Dani 全程没有替自己解释；他的沉默和那只袋子，比任何一句台词都更像判决。
+**读者视角提示**：Dani 没有追上来辩解；那只袋子和他的沉默，比任何一句台词都更像判决。
 
 > **原句 7:** "The sidewalk stretches in front her, long and skinny like a snake unfurling to bask in the summer sun as her feet pound against it. The duffel bag hits against her thigh with every step, a hammer pounding at the jagged crack in her heart. A mocking beat, a furthering schism with each tapping reminder."
 **中文理解**：人行道在她面前伸展，又长又细，像一条摊开晒太阳的蛇，她的脚一下下砸在上面。行李袋每走一步就撞她的大腿，像锤子敲在她心口那道裂口上；每一下都是嘲弄的节拍，把裂缝再敲开一点。
@@ -71,7 +71,7 @@ modified: "2026-12-04"
 **中文理解**：Damien 说得有道理。Caroline 感到一种与整夜悲惨不同的热——对 Dani 的一闪怒火，和 Requiem 那晚同样的怒火。她想要他为她争一争，再努力一点。
 **关键词**：Damien has a point, something hot and different, a flash of anger at Dani, the night of Requiem, fight for her, try harder
 **为什么这样写**：作者把愤怒写成可以选择的燃料：它比冰冷的悲伤好用，所以她抓住它。这一句也交代了 Damien 在这章里的功能——他不哄她，只替她把 Dani 的失职说出口，让她获准生气。愤怒在这里是止痛药，不是答案；「try harder」则把她的委屈翻译成一个具体的要求。
-**读者视角提示**：她抓住的是「他为什么不争」这个问题。这个问题会在她回到 Dani 面前时变成那两个字。
+**读者视角提示**：她抓住的是「他为什么不争」这个问题；这个问题不会当场解决，会跟着她一路回到 Dani 面前。
 
 > **原句 11:** "He burrows into her neck, hitting a spot that sends lightning through her body. He is so close to her. No one except Dani’s ever been this close, this pressed up and tight."
 **中文理解**：他把脸埋进她的颈窝，碰到一个让她全身过电的地方。他离她那么近。除了 Dani，从来没有人这样近地贴着她。
@@ -83,7 +83,7 @@ modified: "2026-12-04"
 **中文理解**：Damien 关上门，有那么一瞬她不确定他是否存在过，也许只是她为了不那么孤单而编出来的记忆。这个念头跟着她进入睡眠，她缩在茧里，睡得没有重量。
 **关键词**：closes the door, isn’t sure he existed, a memory she crafted, less alone, snug in her cocoon, slumbering without weight
 **为什么这样写**：结尾把「他是否存在」与「她是否被爱」并成一个问题。作者用「cocoon」收束：被毯子裹住是被保护的形状，也是尚未孵化的形状；「without weight」既是醉后的轻，也是她此刻在这座城市里没有分量的感觉。整章从一枚打火机的光开始，到一个人是否真实存在结束，收在同一个不确定上。
-**读者视角提示**：这一夜以「不确定他是否存在」结束，而读者刚刚看着他关上门离开；这份不确定正是下一章她醒来时的起点。
+**读者视角提示**：这一夜以「不确定他是否存在」结束，而读者刚刚看着他关上门离开；这份不确定落在她身上，比任何承诺都更贴近她此刻的处境。
 
 ## 本章词汇
 ### ⭐⭐⭐ 高级

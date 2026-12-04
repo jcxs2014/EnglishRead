@@ -28,27 +28,27 @@
 | 18 | ch18 | Eighteen | 1005 | ✅ 4 块 rc=0 | 45770ceb3 |
 | 19 | ch19 | Nineteen | 3802 | ✅ 6 块 rc=0 | 25cf0bba1 |
 | 20 | ch20 | Twenty | 3131 | ✅ 6 块 rc=0 | 69bc5723e |
-| 21 | ch21 | Twenty-One | 4345 | | |
-| 22 | ch22 | Twenty-Two | 1971 | | |
-| 23 | ch23 | Twenty-Three | 2536 | | |
-| 24 | ch24 | Twenty-Four | 2234 | | |
-| 25 | ch25 | Twenty-Five | 1812 | | |
-| 26 | ch26 | Twenty-Six | 1124 | | |
-| 27 | ch27 | Twenty-Seven | 914 | | |
-| 28 | ch28 | Twenty-Eight | 1651 | | |
-| 29 | ch29 | Twenty-Nine | 3784 | | |
-| 30 | ch30 | Thirty | 961 | | |
-| 31 | ch31 | Thirty-One | 4417 | | |
-| 32 | ch32 | Thirty-Two | 2257 | | |
-| 33 | ch33 | Thirty-Three | 3813 | | |
-| 34 | ch34 | Thirty-Four | 1940 | | |
-| 35 | ch35 | Thirty-Five | 4064 | | |
-| 36 | ch36 | Thirty-Six | 3702 | | |
-| 37 | ch37 | Thirty-Seven | 2012 | | |
-| 38 | ch38 | Thirty-Eight | 2420 | | |
-| 39 | ch39 | Thirty-Nine | 2704 | | |
-| 40 | ch40 | Forty | 2705 | | |
-| 41 | ch41 | Forty-One | 2223 | | |
-| 42 | ch42 | Forty-Two | 1843 | | |
-| — | — | 总览三篇 00_概述 / 00_金句精选 / 00_情感节点 | | | |
-| — | — | T1 自检（t1-verdict.md / t1-candidates.txt / 台账一行） | | | |
+| 21 | ch21 | Twenty-One | 4345 | ✅ 12 块 | bb3b1fa46 |
+| 22 | ch22 | Twenty-Two | 1971 | ✅ 6 块 | f3d3620de |
+| 23 | ch23 | Twenty-Three | 2536 | ✅ 8 块 | 18cbe2a60 |
+| 24 | ch24 | Twenty-Four | 2234 | ✅ 6 块 | 3eafcb8ff |
+| 25 | ch25 | Twenty-Five | 1812 | ✅ 5 块 | 9a7ae4516 |
+| 26 | ch26 | Twenty-Six | 1124 | ✅ 3 块 | 6b781d258 |
+| 27 | ch27 | Twenty-Seven | 914 | ✅ 3 块 | 1db5aaac9 |
+| 28 | ch28 | Twenty-Eight | 1651 | ✅ 4 块 | 542f3c5e3 |
+| 29 | ch29 | Twenty-Nine | 3784 | ✅ 6 块 | 3eafcb8ff |
+| 30 | ch30 | Thirty | 961 | ✅ 3 块 | e746d6cf6 |
+| 31 | ch31 | Thirty-One | 4417 | ✅ 8 块 | 9a7ae4516 |
+| 32 | ch32 | Thirty-Two | 2257 | ✅ 6 块 | bfb89ed55 |
+| 33 | ch33 | Thirty-Three | 3813 | ✅ 7 块 | 3eafcb8ff |
+| 34 | ch34 | Thirty-Four | 1940 | ✅ 5 块 | a284cf25d |
+| 35 | ch35 | Thirty-Five | 4064 | ✅ 12 块 | de4dfa6ac |
+| 36 | ch36 | Thirty-Six | 3702 | ✅ 11 块 | 775c964d3 |
+| 37 | ch37 | Thirty-Seven | 2012 | ✅ 6 块 | 3ee9efc1b |
+| 38 | ch38 | Thirty-Eight | 2420 | ✅ 6 块 | d06851ca2 |
+| 39 | ch39 | Thirty-Nine | 2704 | ✅ 6 块 | 0ccdf3166 |
+| 40 | ch40 | Forty | 2705 | ✅ 6 块 | 2181c6871 |
+| 41 | ch41 | Forty-One | 2223 | ✅ 7 块 | 3a5d40158 |
+| 42 | ch42 | Forty-Two | 1843 | ✅ 6 块 | c8c73ce13 |
+| — | — | 总览三篇 00_概述 / 00_金句精选 / 00_情感节点 | | ✅ 3 篇 gate 0 | 3eafcb8ff |
+| — | — | T1 自检（t1-verdict.md / t1-candidates.txt / 台账一行） | | ✅ 阻断 0（抽 10 章） | 见 review/ |
