@@ -123,7 +123,7 @@ modified: "2026-12-04"
 
 **关键词**：`adored`（爱慕、崇拜）、`a single day`（一天也没有）、`devoted`（钟情、献身于）、`dear Cousin Maggie`（亲爱的 Maggie 表亲）
 
-**为什么这样写**：`never ... a single day` 与 `only ever` 是一组绝对词，把一段婚姻判成零。`adored` 比 "loved" 更重，指带崇拜的爱；`devoted` 则带忠诚意味——他把这两种感情都给了别人。最后 `dear Cousin Maggie` 的称呼最刺人：用亲戚的称谓说情人，体面与私情被压在同一口气里。
+**为什么这样写**：`never ... a single day` 与 `only ever` 是一组绝对词，把一段婚姻判成零。`adored` 比 "loved" 更重，指带崇拜的爱；`devoted` 则带忠诚意味——他从未"爱慕"过她，只把"钟情"给了别人。最后 `dear Cousin Maggie` 的称呼最刺人：用亲戚的称谓说情人，体面与私情被压在同一口气里。
 
 **读者视角提示**：这句话推翻了所有人对这门婚事的想象。它不是"丈夫出轨"，而是"婚姻从头到尾没有爱情"——这比出轨更让人无从发作。
 
