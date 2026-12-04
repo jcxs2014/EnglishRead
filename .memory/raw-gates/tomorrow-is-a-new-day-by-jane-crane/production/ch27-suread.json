@@ -1,0 +1,55 @@
+{
+ "book": "tomorrow-is-a-new-day-by-jane-crane",
+ "chapter": "ch27",
+ "text": "notes/books/novels/tomorrow-is-a-new-day-by-jane-crane/text/ch27_chapter_27.txt",
+ "facts": [
+  {
+   "fact": "Grace 把一张餐桌绑在车顶，运到 The Little Star 后院寄存。",
+   "anchor": "a dining table strapped to the roof of her car",
+   "start": 412,
+   "end": 458
+  },
+  {
+   "fact": "Debbie 在楼上客厅给她准备了惊喜聚会，一屋子多年没见的旧女友。",
+   "anchor": "Everyone wanted to see you.",
+   "start": 2752,
+   "end": 2779
+  },
+  {
+   "fact": "Grace 多年拒绝旧友的婚礼、生日甚至洗礼邀请，后来人家就不再邀请她了。",
+   "anchor": "turned down every invitation",
+   "start": 3268,
+   "end": 3296
+  },
+  {
+   "fact": "Grace 见到旧友，只说得出「对不起」，随即哭出来。",
+   "anchor": "‘I’m so sorry,’",
+   "start": 4476,
+   "end": 4491
+  },
+  {
+   "fact": "Grace 说自己今天离开男友：她爱过他，只是不够爱。",
+   "anchor": "Just not enough.",
+   "start": 11860,
+   "end": 11876
+  },
+  {
+   "fact": "Donna 在博彩店兼职，说 Grace 的父亲最近开始常去下注。",
+   "anchor": "a bit of a regular",
+   "start": 12928,
+   "end": 12946
+  },
+  {
+   "fact": "Debbie 说传闻议会打算关掉花市，把地皮卖给开发商盖公寓。",
+   "anchor": "closing the market down",
+   "start": 13789,
+   "end": 13812
+  },
+  {
+   "fact": "Grace 听到父亲赌博、市集可能关闭，抱头哭问自己到底做了什么。",
+   "anchor": "What have I done?",
+   "start": 14241,
+   "end": 14258
+  }
+ ]
+}
