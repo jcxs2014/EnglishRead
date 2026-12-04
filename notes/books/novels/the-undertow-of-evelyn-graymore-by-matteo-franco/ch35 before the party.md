@@ -110,7 +110,7 @@ modified: "2026-12-04"
 |---|---|---|
 | second thoughts | 犹豫，改变主意 | Having second thoughts, my queen? |
 | worth it | 值得 | For myself. For Dad. Even for Ethan…otherwise, none of this was worth it. |
-| on my side | 站在我这边 | Trust hadn’t come easily with Layne, and rightfully so. |
+| voice of reason | 理智之声 | “Just think of me as your own little voice of reason.” |
 | get on with the show | 开始吧，继续演出 | Now, let’s get on with the show, shall we? |
 
 ## 一句话总结

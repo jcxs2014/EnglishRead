@@ -134,7 +134,7 @@ modified: "2026-12-04"
 | manifestation | 显现，表现 | All of it is the curse’s manifestation. |
 | fathom | 揣测，理解 | I’ve existed in this darkness for longer than you could fathom. |
 | ravenous | 极度的，贪婪的 | His mouth claimed me with a ravenous hunger that stole my breath, devouring me whole. |
-| undulated | 起伏波动 | Instead of the mocking theatrics I’d come to expect, I was met with a tenderness I’d never seen from him. |
+| gruff | 粗哑的，生硬的 | “I’ve existed in this darkness for longer than you could fathom.” His voice was low and gruff. |
 
 ### ⭐⭐ 进阶
 | 词/短语 | 释义 | 例句 |
