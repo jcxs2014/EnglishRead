@@ -1,0 +1,49 @@
+{
+ "book": "tomorrow-is-a-new-day-by-jane-crane",
+ "chapter": "ch16",
+ "text": "notes/books/novels/tomorrow-is-a-new-day-by-jane-crane/text/ch16_chapter_16.txt",
+ "facts": [
+  {
+   "fact": "Hope 死后第二天早上，Grace 被厨房的焦味弄醒，父亲正在把吐司烤成炭。",
+   "anchor": "cremating bread",
+   "start": 569,
+   "end": 584
+  },
+  {
+   "fact": "Tommy 说他整夜听见 Maggie 躲在房间里哭，却不知道该怎么办。",
+   "anchor": "I heard her crying all night.",
+   "start": 1425,
+   "end": 1454
+  },
+  {
+   "fact": "Grace 告诉 Faith 她要回温莎取衣服、去公司处理事情，然后回来住几天，帮忙安排葬礼。",
+   "anchor": "sort the funeral arrangements",
+   "start": 3295,
+   "end": 3324
+  },
+  {
+   "fact": "火车上 Grace 梦见 Hope 一次次站起走开，她伸手去拉，Hope 回头一笑就消失。",
+   "anchor": "Hope would turn and smile and then vanish",
+   "start": 4278,
+   "end": 4319
+  },
+  {
+   "fact": "警察说肇事司机是女性，现场酒精检测和血检都没有酒精，也没有毒品。",
+   "anchor": "no alcohol was present",
+   "start": 7338,
+   "end": 7360
+  },
+  {
+   "fact": "警察说司机被控危险驾驶致死，最可能的结果是缓刑加禁驾，而不是长期监禁。",
+   "anchor": "a suspended sentence and a driving ban",
+   "start": 7810,
+   "end": 7848
+  },
+  {
+   "fact": "母亲 Maggie 终于崩溃，抱住 Faith，求她不要离开。",
+   "anchor": "‘Don’t leave me,’ she whispered.",
+   "start": 11919,
+   "end": 11951
+  }
+ ]
+}
