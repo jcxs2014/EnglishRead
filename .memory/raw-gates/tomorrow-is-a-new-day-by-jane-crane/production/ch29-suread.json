@@ -1,0 +1,55 @@
+{
+ "book": "tomorrow-is-a-new-day-by-jane-crane",
+ "chapter": "ch29",
+ "text": "notes/books/novels/tomorrow-is-a-new-day-by-jane-crane/text/ch29_chapter_29.txt",
+ "facts": [
+  {
+   "fact": "灵车到了，Tommy 把亲手做的绣球花牌放进车里，又俯身摸了摸棺材。",
+   "anchor": "Tommy slid the flowers inside, before leaning in to touch the coffin",
+   "start": 1012,
+   "end": 1080
+  },
+  {
+   "fact": "Grace 在酒吧后巷告诉 Faith，她十六岁那年就是在这里听见父亲和陌生女人在一起。",
+   "anchor": "I caught Dad having sex with some random woman, right here in this alleyway.",
+   "start": 26013,
+   "end": 26089
+  },
+  {
+   "fact": "Matthew 在墓园告诉 Grace，他的双胞胎兄弟 Luke 死于摩托车事故，父亲给他们俩买了二十一岁的生日摩托。",
+   "anchor": "Motorbike accident.",
+   "start": 11457,
+   "end": 11476
+  },
+  {
+   "fact": "Matthew 握着 Grace 的手说，会好起来的，他保证。",
+   "anchor": "It gets easier, Grace. I promise.",
+   "start": 12089,
+   "end": 12122
+  },
+  {
+   "fact": "Tommy 在守灵酒馆向 Grace 道歉，说那是一个愚蠢的错误，他再没犯过。",
+   "anchor": "I made a stupid mistake. One that I never made again.",
+   "start": 21658,
+   "end": 21711
+  },
+  {
+   "fact": "Rob 在酒吧后巷强吻 Faith，Grace 冲出来喝止。",
+   "anchor": "Get your fucking hands off my sister.",
+   "start": 24874,
+   "end": 24911
+  },
+  {
+   "fact": "Rob 在葬礼上说要和 Hope 生孩子，Grace 告诉 Faith 那是假的，Hope 讨厌小孩。",
+   "anchor": "Hope hated kids. I don’t know what she told Rob.",
+   "start": 7376,
+   "end": 7424
+  },
+  {
+   "fact": "Matthew 承认想吻 Grace，但说她喝多了、而且还有男友，他从小被教要有规矩。",
+   "anchor": "I want to kiss you, Grace, very much. But you’re a little the worse for wine and you have a boyfriend.",
+   "start": 35179,
+   "end": 35281
+  }
+ ]
+}
