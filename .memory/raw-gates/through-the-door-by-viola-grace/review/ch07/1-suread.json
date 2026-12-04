@@ -1,0 +1,56 @@
+{
+ "book": "through-the-door-by-viola-grace",
+ "chapter": "ch07",
+ "text": "notes/books/novels/through-the-door-by-viola-grace/text/ch07_chapter_7.txt",
+ "facts": [
+  {
+   "fact": "判决后一周，Aya 独自乘大气梭去 Siloven，用化妆盖住额头印记；Devran 未获准落地，Kazi 与 Tiffany 稍后另乘梭到，签证五天。",
+   "anchor": "A week after judgment was rendered, Aya was on an atmospheric shuttle with makeup covering Devran’s mark on her forehead.",
+   "start": 15,
+   "end": 136
+  },
+  {
+   "fact": "Aya 在酒馆擦掉化妆、向 Hazor 的母亲 Yvari 展示印记；Yvari 与伴侣离席去找 Hmrain Vecchin，再去找 the ancient。",
+   "anchor": "Yvari and her mate said they would be right back, and they left the pub to seek out the Hmrain Vecchin and then the ancient.",
+   "start": 3613,
+   "end": 3737
+  },
+  {
+   "fact": "Aya 从满身疤痕、耳后同款伤疤与宽袍认出登台歌手是高级安全信使，判断她此行是从 Kazi 那里取东西。",
+   "anchor": "The robe. She’s a high-security courier. She’s here to get something from Kazi.",
+   "start": 7920,
+   "end": 7999
+  },
+  {
+   "fact": "Matilda 讲述伤疤来源：人类门卫 Celia 提前十分钟关闭她所在的避难所，她在 seaborn wave 中被五名雄性围攻抓伤，八名军医才救回；她向 Kazi 求来判决与赔偿。",
+   "anchor": "Another human. Celia. She flunked out of peacekeeper training, but she was a gate guard. She got penalized in the extreme.",
+   "start": 13513,
+   "end": 13635
+  },
+  {
+   "fact": "Aya 告诉 Matilda 自己被囚禁四年、出来才几周；此前被困在一个认为她「有利可图」的空间站，Devran 助她逃脱。",
+   "anchor": "Yes. Four years. I have been out for a few weeks.",
+   "start": 10019,
+   "end": 10068
+  },
+  {
+   "fact": "Cloudy 已怀孕；宴会上一位 Terran gatherer 递给她一枚 transfer crystal 吊坠，说可在需要时从伴侣身上取生命转给她。",
+   "anchor": "A gift for the growing mother. It will take some life from your mate and transfer it to you when you need it.",
+   "start": 19278,
+   "end": 19387
+  },
+  {
+   "fact": "回到船上，Aya 把两颗镶蓝宝石（她的生辰石、标在她出生地点）的小地球挂坠送给有耳洞的 Devran。",
+   "anchor": "So because you have your ears pierced, I got you some jewellery with charms denoting my world.",
+   "start": 22429,
+   "end": 22523
+  },
+  {
+   "fact": "医疗舱里 Devran 的血经管子流入 Aya 手臂，两人握手相连；她身体先热后冷、心智与他相接，看见世界起源与文明兴衰，他称她 assistant、她称他 boss。",
+   "anchor": "Devran reached out and held her hand as his blood moved through the tube and into her arm.",
+   "start": 24401,
+   "end": 24491
+  }
+ ],
+ "source": "T3 R1 盲读子代理（只读 text/，未开 md）"
+}
