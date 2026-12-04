@@ -1,0 +1,63 @@
+{
+ "book": "the-undertow-of-evelyn-graymore-by-matteo-franco",
+ "chapter": "ch04",
+ "text": "notes/books/novels/the-undertow-of-evelyn-graymore-by-matteo-franco/text/ch04_3_evelyn.txt",
+ "facts": [
+  {
+   "fact": "收银结束后 Evelyn 锁上后门，把 CLOSED 牌子翻过来，当天最后一位顾客已经离开，雨停日落。",
+   "anchor": "Itwisted the deadbolt and flipped the CLOSED sign over as the last customer left for the day. The rain had finally subsided, and the sun began to set behind the cloudy haze.",
+   "start": 15,
+   "end": 188,
+   "ok": true
+  },
+  {
+   "fact": "她边清点收银机边听真实犯罪播客，节目讲一名失踪女子被绑上石头沉入哈德逊河，只找到一半尸体，她关掉了播客。",
+   "anchor": "The podcast began explaining how the missing woman was bound, weighted by rocks, and thrown into the Hudson River, and I cringed at the detail that only half her body was found.",
+   "start": 493,
+   "end": 670,
+   "ok": true
+  },
+  {
+   "fact": "Preston Willows 站在巷子出口，喝醉了，晃着朝她走来；她心想他是不是从早上起就没停过喝酒。",
+   "anchor": "My stomach dropped as I spun around, the hose still running in my hand. Preston Willows stood at the alley’s exit, his gaze fixed on me. He stumbled toward me, his body shrouded by darkness, but I’d recognize his massive silhouette anywhere.",
+   "start": 1597,
+   "end": 1838,
+   "ok": true
+  },
+  {
+   "fact": "Preston 抓住她的手臂往自己身上拽，她痛得尖叫让他立刻放手。",
+   "anchor": "Preston growled, “Wait, Evie.” Waves of pain shot through my arm as he grabbed me, pulling me toward him. Blood hammered in my ears as I screamed, “Preston, let go, now!”",
+   "start": 3352,
+   "end": 3522,
+   "ok": true
+  },
+  {
+   "fact": "Preston 说他们家买下了这栋楼的共同所有权，替她们父女垫了六个月的逾期房租，一个电话就能停止宽限、把两人赶到大街上。",
+   "anchor": "We bought co-ownership of the fucking building, Evie! Hello!” he screamed. “Your Dad couldn't afford shit, so we saved your sorry asses for the last six months. One phone call and we'll stop letting your overdue rent slide.” His lips ghosted my ear as he pressed me against the wall, and my skin crawled. “I’ve been protecting you, because I care about you…told them to hold off.” He caressed my cheek. “Said I had a…vested interest,” he said with a calculated smile.",
+   "start": 4537,
+   "end": 5004,
+   "ok": true
+  },
+  {
+   "fact": "她抬膝踢他，没踢中裆部而是踢在他身侧，像踢在石墙上，他的手臂纹丝不动。",
+   "anchor": "I brought my knee up, aiming for his groin, but instead it landed squarely against his side. It felt like I had kicked a stone wall, and his arms remained locked in place against me, despite the blow.",
+   "start": 6812,
+   "end": 7012,
+   "ok": true
+  },
+  {
+   "fact": "Preston 弯腰抓她时，她用力咬他的前臂，嘴里满是金属味，他的钳制只松了一瞬。",
+   "anchor": "Preston reached down to grab me, and I saw my chance. Mustering up the remaining strength within me, I bit down hard on his forearm. The taste of metal flooded my mouth as he stifled a scream. His grip loosened, but only for a moment.",
+   "start": 7793,
+   "end": 8027,
+   "ok": true
+  },
+  {
+   "fact": "Preston 的拳头打在她脸侧。",
+   "anchor": "his fist collided with the side of my face.",
+   "start": 8155,
+   "end": 8198,
+   "ok": true
+  }
+ ]
+}

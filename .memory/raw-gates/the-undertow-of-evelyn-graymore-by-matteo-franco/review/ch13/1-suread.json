@@ -1,0 +1,63 @@
+{
+ "book": "the-undertow-of-evelyn-graymore-by-matteo-franco",
+ "chapter": "ch13",
+ "text": "notes/books/novels/the-undertow-of-evelyn-graymore-by-matteo-franco/text/ch13_12_evelyn.txt",
+ "facts": [
+  {
+   "fact": "莱恩的声音在深水中响起，伊芙琳身体本能地僵住、猛地转身，搅得气泡四散。",
+   "anchor": "Layne’s familiar voice crept its way through the dark murk, coiling itself around me. My body went rigid almost by instinct, whirling around and leaving bubbles scattering.",
+   "start": 16,
+   "end": 188,
+   "ok": true
+  },
+  {
+   "fact": "伊芙琳自述自莱恩施行那道诅咒后已数周未见他、未与他说话；莱恩则说他把她的身份设成公主，所以他能看见她做的一切。",
+   "anchor": "His voice was unmistakable, despite not having seen or spoken to him for weeks since he’d enacted the curse.",
+   "start": 191,
+   "end": 299,
+   "ok": true
+  },
+  {
+   "fact": "伊芙琳抱怨那个混蛋差点说出普雷斯顿在哪，而那是她一个月来拿到的最好线索。",
+   "anchor": "“That bastard almost told me where Preston was. It’s been a month, and that was the best lead I’d gotten, which isn't saying much.”",
+   "start": 3251,
+   "end": 3382,
+   "ok": true
+  },
+  {
+   "fact": "莱恩斥她逼得太狠：他早说过诅咒有极限和规则，她挨饿越久魔法越弱，越界则魅惑、金色歌声全部失效。",
+   "anchor": "“And you almost died for it. What good would it do you then? The longer you starve yourself, the weaker your magic becomes. Push it too far, and everything breaks down.”",
+   "start": 4610,
+   "end": 4779,
+   "ok": true
+  },
+  {
+   "fact": "伊芙琳问莱恩要什么作回报，莱恩说他还不知道，但他喜欢让她欠着他的人情。",
+   "anchor": "“Oh, I don't know yet!” His smile was serpentine. “But I do love having you in my debt. It makes things much more fun.”",
+   "start": 7641,
+   "end": 7760,
+   "ok": true
+  },
+  {
+   "fact": "告别前莱恩把手平贴在她心口上方，教她闭眼向内看：那里又冷又暗说明魔力将尽、饥饿将至，她要把微弱的金色余烬吹旺，饥饿感随之减轻但未消失。",
+   "anchor": "“I want you to quiet your mind and feel inside yourself. Right here.” He tapped my chest, his fingers gentle and soft. “Do you see how it feels cold? Dark? That means your magic is running low, and therefore hunger is not far behind.”",
+   "start": 10701,
+   "end": 10935,
+   "ok": true
+  },
+  {
+   "fact": "莱恩抓住她的手腕说不想她出事，「尤其我们都这么接近了」，接近的是把普雷斯顿那颗烂心脏交到她手里、为她父亲讨回公道。",
+   "anchor": "“Of course. You need to rest. Recover. But when hunger calls you again…” He paused, catching my wrist before I could swim away, his grip firm yet gentle.",
+   "start": 13394,
+   "end": 13547,
+   "ok": true
+  },
+  {
+   "fact": "结尾伊芙琳意识到她杀掉了自己与普雷斯顿之间唯一的联系、切断了所有可能的线索，然后挣脱手腕向更深处潜去。",
+   "anchor": "I’d killed my only connection to Preston, severing any possible lead.",
+   "start": 14534,
+   "end": 14603,
+   "ok": true
+  }
+ ]
+}

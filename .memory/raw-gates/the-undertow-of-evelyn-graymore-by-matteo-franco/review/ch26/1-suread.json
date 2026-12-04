@@ -1,0 +1,63 @@
+{
+ "book": "the-undertow-of-evelyn-graymore-by-matteo-franco",
+ "chapter": "ch26",
+ "text": "notes/books/novels/the-undertow-of-evelyn-graymore-by-matteo-franco/text/ch26_25_ethan.txt",
+ "facts": [
+  {
+   "fact": "乔伊斯问伊桑是不是没事，伊桑谎称是自家的猫闹腾害他没睡好，心里还向猫道了句歉（Teddy）。",
+   "anchor": "Ethan smiled reassuringly. “I’m fine, Joyce. Really. I just had a rough night. My cat was being annoying and kept me up, that's all.”",
+   "start": 1318,
+   "end": 1451,
+   "ok": true
+  },
+  {
+   "fact": "乔伊斯压低声音问伊桑是不是在吸毒，伊桑否认，说自己只是累，并承诺今天一定把那份合同做完。",
+   "anchor": "“I’m not on drugs. I’m tired…that’s all.” He took a breath and smiled. “But you’re right. I'm distracted. Sorry about that. I’ll be sure to get it done today.”",
+   "start": 1888,
+   "end": 2047,
+   "ok": true
+  },
+  {
+   "fact": "乔伊斯指出伊桑已经盯着那份合同看了大约30分钟，让他去喝点咖啡。",
+   "anchor": "Well, you’ve been starin’ at that contract for like the last 30 minutes, so I was jus’ makin’ sure.",
+   "start": 1536,
+   "end": 1635,
+   "ok": true
+  },
+  {
+   "fact": "普雷斯顿上午9:30就口齿含糊地进办公室，伊桑在心里怀疑他喝了酒；这是他几周内第二次下楼来，频率高得反常。",
+   "anchor": "He nodded at each of them, slightly slurring his words. “Got a minute?”",
+   "start": 4001,
+   "end": 4072,
+   "ok": true
+  },
+  {
+   "fact": "普雷斯顿上一次来他们办公室，是让他们删掉杰克的邮件。",
+   "anchor": "The last time Preston came down was to ask them to delete Jake's emails. That had been weird enough.",
+   "start": 3142,
+   "end": 3242,
+   "ok": true
+  },
+  {
+   "fact": "普雷斯顿亲自邀请乔伊斯和伊桑参加下周六公司的年度游艇派对，并说这通常只请高管和高净值客户，为两人破了例。",
+   "anchor": "Which is why I wanted you both to join the company's annual yacht party next Saturday.",
+   "start": 6103,
+   "end": 6189,
+   "ok": true
+  },
+  {
+   "fact": "派对当天在Bell Harbor Marina集合，坐船去他在Mercer Island的住处，他说自己有私人码头。",
+   "anchor": "The party’s next Saturday, we’ll meet at the Bell Harbor Marina and take the boat out to my place on Mercer Island. I’ve got my own dock.”",
+   "start": 7851,
+   "end": 7989,
+   "ok": true
+  },
+  {
+   "fact": "伊桑当场要求带一个伴（plus-one），普雷斯顿不假思索地答应，还说乔伊斯也可以带；伊桑心里断定这只是让他们闭嘴的手段。",
+   "anchor": "Preston didn't even blink, waving his hand dismissively. “Sure, Ward. The more the merrier. You too, Joyce.”",
+   "start": 8655,
+   "end": 8763,
+   "ok": true
+  }
+ ]
+}

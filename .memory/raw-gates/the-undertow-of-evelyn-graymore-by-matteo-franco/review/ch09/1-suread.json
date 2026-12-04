@@ -1,0 +1,63 @@
+{
+ "book": "the-undertow-of-evelyn-graymore-by-matteo-franco",
+ "chapter": "ch09",
+ "text": "notes/books/novels/the-undertow-of-evelyn-graymore-by-matteo-franco/text/ch09_8_ethan.txt",
+ "facts": [
+  {
+   "fact": "Ethan Ward 顶着雨冲进 Willows Realty Co. 大门，金棕色头发被雨贴在额头，浑身湿透。",
+   "anchor": "Ethan Ward stumbled through the doors of Willows Realty Co., his sandy-blonde hair plastered to his forehead",
+   "start": 15,
+   "end": 123,
+   "ok": true
+  },
+  {
+   "fact": "收发室主管 Joyce 已在这岗位干了十五年，因此几乎知道公司里每个人的私事。",
+   "anchor": "Joyce had been the office manager for the last fifteen years, which was impressive in its own sense",
+   "start": 2207,
+   "end": 2306,
+   "ok": true
+  },
+  {
+   "fact": "Joyce 爆料：财务部的 Lani 与市场部的 Jeremy 在三楼锁坏了的复印室被撞见亲热。",
+   "anchor": "Lani from Finance? Caught making out with Jeremy from Marketing.",
+   "start": 2952,
+   "end": 3016,
+   "ok": true
+  },
+  {
+   "fact": "Ethan 坐下时桌上已堆满房产合同与合规文件。",
+   "anchor": "Ethan settled into his chair, grimacing at the stacks of property contracts and compliance documents that were plastered across his desk.",
+   "start": 2589,
+   "end": 2726,
+   "ok": true
+  },
+  {
+   "fact": "Jake 把一摞文件摔到 Ethan 桌上，限他当天办完，说是产权收购、业主已死、无近亲的标准查封文件。",
+   "anchor": "Property acquisition. Owner died, no next of kin, blah, blah, blah. Standard seizure paperwork.",
+   "start": 6711,
+   "end": 6806,
+   "ok": true
+  },
+  {
+   "fact": "文件是 Graymore Fish Market，地址 1528 Pike Place，Seattle，WA；Ethan 翻到照片，看见水边角落小店与手绘招牌。",
+   "anchor": "He smiled as he looked at the small corner shop on the waterfront.",
+   "start": 8101,
+   "end": 8167,
+   "ok": true
+  },
+  {
+   "fact": "Preston Willows 走出 Jake 办公室，俯身逼 Ethan 当天办完 Graymore 的事，不许拖到明天；他脸红冒汗，身上是昂贵古龙水加酒味。",
+   "anchor": "his face red and coated with a sheen of sweat across his forehead. Ethan caught a whiff of expensive cologne and alcohol.",
+   "start": 12015,
+   "end": 12136,
+   "ok": true
+  },
+  {
+   "fact": "Ethan 的原则是离一切红旗越远越好，他把 Jake 与 Preston 称作一支游行队伍。",
+   "anchor": "Ethan always stayed as far away as possible from anything that had red flags, and those two were a goddamn parade.",
+   "start": 11393,
+   "end": 11507,
+   "ok": true
+  }
+ ]
+}

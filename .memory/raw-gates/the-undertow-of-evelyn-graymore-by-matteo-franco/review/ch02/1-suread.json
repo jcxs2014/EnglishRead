@@ -1,0 +1,63 @@
+{
+ "book": "the-undertow-of-evelyn-graymore-by-matteo-franco",
+ "chapter": "ch02",
+ "text": "notes/books/novels/the-undertow-of-evelyn-graymore-by-matteo-franco/text/ch02_1_evelyn.txt",
+ "facts": [
+  {
+   "fact": "主角每天凌晨4:45起床，高中毕业六年来作息未变。",
+   "anchor": "Waking up at 4:45 AM wasn't ideal, but the schedule had remained the same since I graduated high school six years ago.",
+   "start": 786,
+   "end": 904,
+   "ok": true
+  },
+  {
+   "fact": "Graymore鱼市位于Pike Place附近、紧挨Elliott Bay，已在此经营三代。",
+   "anchor": "The Graymore Fish Market had occupied the same spot near Pike Place, skirting along Elliott Bay, for three generations.",
+   "start": 1120,
+   "end": 1239,
+   "ok": true
+  },
+  {
+   "fact": "店门口褪色的手绘招牌是母亲做的，主角视之为提醒自己珍惜现有的东西。",
+   "anchor": "The hand-painted sign Mom had made and hung outside the shop had faded quite a bit since then, but it was one of my favorite things about this place—a reminder to appreciate what I had.",
+   "start": 1413,
+   "end": 1598,
+   "ok": true
+  },
+  {
+   "fact": "账单一叠盖着红色Overdue戳记，主角翻看后更加焦虑。",
+   "anchor": "A flurry of bills with Overdue stamped in red screamed back at me as I flipped through the pile, which only gave me more anxiety.",
+   "start": 4641,
+   "end": 4770,
+   "ok": true
+  },
+  {
+   "fact": "父亲Henry Graymore手抖得握不住钥匙，钥匙落地，被主角劝回办公室休息。",
+   "anchor": "He tried to steady them as he hovered over the lock before they eventually fell from his grasp, clattering on the floor.",
+   "start": 3712,
+   "end": 3832,
+   "ok": true
+  },
+  {
+   "fact": "Preston Willows带着一帮跟班清早就醉醺醺地闯进店里。",
+   "anchor": "Preston and his goon squad stumbled through the door, their drunken state apparent despite the early hour.",
+   "start": 6273,
+   "end": 6379,
+   "ok": true
+  },
+  {
+   "fact": "Preston的父亲拥有South Lake Union近一半地产，母亲在2000年代初卖掉一家制药公司。",
+   "anchor": "His father owned like half the real estate in South Lake Union, and his mother had sold a pharmaceutical company in the early 2000’s.",
+   "start": 8294,
+   "end": 8427,
+   "ok": true
+  },
+  {
+   "fact": "过去几年Preston把主角当成私人目标，每周至少到店两次重复同一套收买式提议。",
+   "anchor": "Unfortunately, I had become his personal project over the last few years, stopping by the shop at least twice a week with the same entitled offer spewing from his mouth—assuming everyone had a price.",
+   "start": 8760,
+   "end": 8959,
+   "ok": true
+  }
+ ]
+}

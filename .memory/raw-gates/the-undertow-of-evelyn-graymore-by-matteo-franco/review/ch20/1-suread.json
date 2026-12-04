@@ -1,0 +1,63 @@
+{
+ "book": "the-undertow-of-evelyn-graymore-by-matteo-franco",
+ "chapter": "ch20",
+ "text": "notes/books/novels/the-undertow-of-evelyn-graymore-by-matteo-franco/text/ch20_19_ethan.txt",
+ "facts": [
+  {
+   "fact": "下午 4:30，Ethan 反复看办公室的钟，告诉自己只剩三十分钟就能离开。",
+   "anchor": "He looked back at the clock again. 4:30 PM. Only thirty more minutes, and he could get out of here.",
+   "start": 239,
+   "end": 338,
+   "ok": true
+  },
+  {
+   "fact": "Ethan 猛地回身、差点从椅子上摔下来，Joyce 手按在他肩上、皱着眉盯着他。",
+   "anchor": "He jolted back, spinning around and nearly falling out of his chair.\n\n\nJoyce had her hand on his shoulder, staring at him with her brows furrowed.",
+   "start": 2498,
+   "end": 2644,
+   "ok": true
+  },
+  {
+   "fact": "Joyce 说 Ethan 脸上是「我丈夫 Johnny 遇见我时」的那种神情，并断言 Ethan 已经完了（You're a goner）。",
+   "anchor": "Joyce tsked as she leaned back in her chair. “The look my Johnny had when he met me.” She grinned. “You’re a goner, honey.",
+   "start": 3618,
+   "end": 3740,
+   "ok": true
+  },
+  {
+   "fact": "钟走到 4:58 PM，Ethan 认为差不多了，抓起包往门口走。",
+   "anchor": "His gaze returned to the clock. 4:58 PM. Close enough, he thought. Ethan grabbed his bag and headed for the door.",
+   "start": 4818,
+   "end": 4931,
+   "ok": true
+  },
+  {
+   "fact": "在那晚去过 The Gray Gull 之后，Ethan 一年来第一次写下东西，只有几行，但写得很顺。",
+   "anchor": "His gaze fell to the notebook that sat open on his writing desk. After that night at The Gray Gull, he'd written something for the first time in a year. It wasn't much, just a few lines, but it had come so easily. Like whatever wall he’d built up finally cracked a little.",
+   "start": 7403,
+   "end": 7675,
+   "ok": true
+  },
+  {
+   "fact": "5:32 PM Ethan 看手机时间，给自己排了流程：洗澡、换衣、6:30 前出门。",
+   "anchor": "Ethan pushed himself up from the couch and glanced at the time on his phone. 5:32 PM.\n\n\nOkay. Shower. Clothes. Leave by 6:30. I got this.",
+   "start": 7944,
+   "end": 8081,
+   "ok": true
+  },
+  {
+   "fact": "Ethan 一手白衬衫一手黑 Henley 犹豫，最后选了白衬衫，把黑 Henley 丢进地上越堆越高的衣服堆。",
+   "anchor": "Pulling a white button-down from his closet, he considered it in one hand and the black Henley he held in his other. White always made his green eyes pop, or so he’d been told.\n\n\nThat was like one time, dude. Calm down.\n\n\nTeddy jumped up onto his bed, settling herself into a spiraled loaf of black fluff next to his pillow, staring back at him with what almost appeared to be entertainment.\n\n\nEthan held up the black Henley. “Maybe this one instead?” She stared back blankly, slowly yawning. “Super helpful,” he said, tossing it onto the floor into the ever-growing pile. “White shirt it is.",
+   "start": 9043,
+   "end": 9635,
+   "ok": true
+  },
+  {
+   "fact": "Ethan 转过街角到 Pike Place，看见 Evie 站在 Public Market 招牌下、靠着砖墙，红色霓虹照着她。",
+   "anchor": "But, as soon as he turned the corner onto Pike Place, he got his answer. Evie stood under the Public Market sign, bathed in its red neon glow.",
+   "start": 11357,
+   "end": 11499,
+   "ok": true
+  }
+ ]
+}

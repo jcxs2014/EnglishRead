@@ -1,0 +1,63 @@
+{
+ "book": "the-undertow-of-evelyn-graymore-by-matteo-franco",
+ "chapter": "ch32",
+ "text": "notes/books/novels/the-undertow-of-evelyn-graymore-by-matteo-franco/text/ch32_31_evelyn.txt",
+ "facts": [
+  {
+   "fact": "Layne 在水下以阴影聚成人形出现，双手轻放在 Evelyn 肩上，并说他不必看见也知道她此刻的痛苦。",
+   "anchor": "Swirling around me, his shadows coalesced into solid form as his hands rested gently on my shoulders.",
+   "start": 335,
+   "end": 436,
+   "ok": true
+  },
+  {
+   "fact": "Evelyn 告诉 Layne，她的幻形今晚在 Ethan 触碰她时崩解，Ethan 看到了某种东西，这种情况以前从未发生。",
+   "anchor": "It broke tonight. When Ethan touched me, it all fell apart, and he saw something.",
+   "start": 5638,
+   "end": 5719,
+   "ok": true
+  },
+  {
+   "fact": "Evelyn 说派对在两天后，而她目前完全不知道该怎样完成这次行动。",
+   "anchor": "time to focus on what's next then. The party is in two days, and as of now",
+   "start": 4841,
+   "end": 4915,
+   "ok": true
+  },
+  {
+   "fact": "Layne 让 Evelyn 想着「Preston Willows 会邀请来参加这种场合的人」，以此为模板塑形。",
+   "anchor": "Picture the kind of person Preston Willows would invite to something like this",
+   "start": 6899,
+   "end": 6977,
+   "ok": true
+  },
+  {
+   "fact": "Evelyn 练习把变形停在腰部，让下半身保持原样不变。",
+   "anchor": "I practiced stopping the transformation at my waist, keeping the lower half unchanged.",
+   "start": 8983,
+   "end": 9069,
+   "ok": true
+  },
+  {
+   "fact": "Layne 说只要进食得法，幻形能维持四到五小时，之后便会开始减弱。",
+   "anchor": "If you feed well? Four to five hours, but then it will start to weaken.",
+   "start": 14945,
+   "end": 15016,
+   "ok": true
+  },
+  {
+   "fact": "Layne 说 Evelyn 吞噬的黑暗不仅让他能感知她，也治愈了他自己，所以他背上的伤疤变淡了。",
+   "anchor": "The darkness you consume not only lets me see and feel things from you, but it heals me as well.",
+   "start": 14014,
+   "end": 14110,
+   "ok": true
+  },
+  {
+   "fact": "结尾叙述：两天后 Evelyn 将在 Preston 的游艇上再见到 Ethan Ward，两个男人都不知道其中藏着怪物。",
+   "anchor": "In two days, I would see him again—standing together on Preston's yacht, both men unaware",
+   "start": 15585,
+   "end": 15674,
+   "ok": true
+  }
+ ]
+}

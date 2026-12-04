@@ -1,0 +1,63 @@
+{
+ "book": "the-undertow-of-evelyn-graymore-by-matteo-franco",
+ "chapter": "ch14",
+ "text": "notes/books/novels/the-undertow-of-evelyn-graymore-by-matteo-franco/text/ch14_13_ethan.txt",
+ "facts": [
+  {
+   "fact": "乔伊丝告诉伊桑，杰克被发现死了，她重复了“死了”这个词。",
+   "anchor": "Joyce’s face paled, and she rolled her chair closer, her voice a shaky whisper. “Jake was found dead. Dead, honey.”",
+   "start": 1162,
+   "end": 1277,
+   "ok": true
+  },
+  {
+   "fact": "电视新闻播出杰克的照片，写着他死亡、心脏不见了、尸体被冲上埃利奥特湾岸边。",
+   "anchor": "Jake McKinney found dead. Heart missing. Washed up on Elliott Bay shore.",
+   "start": 1941,
+   "end": 2013,
+   "ok": true
+  },
+  {
+   "fact": "乔伊丝转述丈夫约翰尼从警局朋友处听来的话：尸体没有被撕扯，心脏就是单纯不见了。",
+   "anchor": "“Well, his body wasn't torn up or anything. His heart was literally just…gone.”",
+   "start": 2730,
+   "end": 2809,
+   "ok": true
+  },
+  {
+   "fact": "迈克尔说他们那晚和杰克喝了一杯就把他留在酒吧，没看到事发经过。",
+   "anchor": "“But we didn't see anything that happened. We had one drink with him and left him at the bar,”",
+   "start": 5168,
+   "end": 5262,
+   "ok": true
+  },
+  {
+   "fact": "保罗说警察查了监控，杰克在酒吧遇到一个女人并跟她离开，那是最后一次有人见到他。",
+   "anchor": "Apparently, Jake met a woman there and left with her. That’s the last time anyone saw him.",
+   "start": 5703,
+   "end": 5793,
+   "ok": true
+  },
+  {
+   "fact": "迈克尔说当晚全部监控录像都损坏了，是某种故障。",
+   "anchor": "All the footage was corrupted. Some kind of malfunction,” Michael said.",
+   "start": 6009,
+   "end": 6080,
+   "ok": true
+  },
+  {
+   "fact": "普雷斯顿要乔伊丝立刻给他杰克邮箱的完整凭证，并清空近几周的收件箱和已发送邮件。",
+   "anchor": "“Now. I need his inbox and sent folders wiped from the last few weeks.”",
+   "start": 9406,
+   "end": 9477,
+   "ok": true
+  },
+  {
+   "fact": "乔伊丝对伊桑说威洛家族拥有这个镇子，她待了很久从没见过他们倒霉。",
+   "anchor": "“The Willows own this town. I been here a long time and I ain’t ever seen anything bad happen to them.”",
+   "start": 11537,
+   "end": 11640,
+   "ok": true
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "book": "the-undertow-of-evelyn-graymore-by-matteo-franco",
+ "chapter": "ch41",
+ "text": "notes/books/novels/the-undertow-of-evelyn-graymore-by-matteo-franco/text/ch41_40_evelyn.txt",
+ "facts": [
+  {
+   "fact": "伊芙琳双手抓住莱恩的脸，逼他直视自己，追问“你到底做了什么”，并称他欺骗、利用了她。",
+   "anchor": "My hand trembled as I gripped Layne’s face, forcing his gaze to meet mine.",
+   "start": 249,
+   "end": 323,
+   "ok": true
+  },
+  {
+   "fact": "伊森冲上前抓住莱恩的肩膀把他往后推，逼问莱恩对伊芙琳做了什么。",
+   "anchor": "Ethan lurched forward, grabbing Layne by the shoulders and shoving him back.",
+   "start": 1282,
+   "end": 1358,
+   "ok": true
+  },
+  {
+   "fact": "莱恩放出黑影，把伊森撞到路灯柱上，灯随之熄灭。",
+   "anchor": "Shadows surged around him like smoke, slamming into Ethan and knocking him back against the lamp post, the light flickering out.",
+   "start": 1514,
+   "end": 1642,
+   "ok": true
+  },
+  {
+   "fact": "带着钩子的巨链从海湾四面窜出，缠住伊芙琳的手腕。",
+   "anchor": "Massive chains dripping with shadows burst from the Bay on all sides.",
+   "start": 2859,
+   "end": 2928,
+   "ok": true
+  },
+  {
+   "fact": "伊森扑下去抓住伊芙琳的手，另一只手死死抱住码头木桩。",
+   "anchor": "He gripped it tightly, his other hand desperately holding onto the dock’s post.",
+   "start": 4266,
+   "end": 4345,
+   "ok": true
+  },
+  {
+   "fact": "伊森的脚被先前断裂的一块木板卡住，两人在边缘前停住，没有被拖下水。",
+   "anchor": "His foot had caught onto one of the broken boards from earlier.",
+   "start": 5150,
+   "end": 5213,
+   "ok": true
+  },
+  {
+   "fact": "伊芙琳吻了伊森后，水从伊森的口鼻涌出，把他从体内淹溺，他倒地抽搐。",
+   "anchor": "Water poured from Ethan’s mouth and nose, drowning him from the inside.",
+   "start": 7710,
+   "end": 7781,
+   "ok": true
+  },
+  {
+   "fact": "伊芙琳被拽入水下后不断下坠，幻象中先出现西雅图天际线与西雅图大摩天轮。",
+   "anchor": "The shadowy water warped around me into the familiar Seattle skyline, the Seattle Great Wheel next to me.",
+   "start": 8704,
+   "end": 8809,
+   "ok": true
+  }
+ ]
+}

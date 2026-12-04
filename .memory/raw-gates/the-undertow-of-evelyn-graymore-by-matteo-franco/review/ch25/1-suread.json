@@ -1,0 +1,56 @@
+{
+ "book": "the-undertow-of-evelyn-graymore-by-matteo-franco",
+ "chapter": "ch25",
+ "text": "notes/books/novels/the-undertow-of-evelyn-graymore-by-matteo-franco/text/ch25_24_ethan.txt",
+ "facts": [
+  {
+   "fact": "伊森从噩梦中惊醒，抓过手机看时间是凌晨 3:20。",
+   "anchor": "Another nightmare, he thought, grabbing his phone and checking the time. 3:20 AM.",
+   "start": 314,
+   "end": 395,
+   "ok": true
+  },
+  {
+   "fact": "猫泰迪坐在床尾盯着他，随后喵叫并用爪子扒他的脚。",
+   "anchor": "He sat up as Teddy meowed and pawed at his feet.",
+   "start": 571,
+   "end": 619,
+   "ok": true
+  },
+  {
+   "fact": "他脱掉被汗浸湿的衣服，换上一条干的内裤。",
+   "anchor": "He stood and stripped off his damp clothes, replacing them with a pair of dry boxer briefs.",
+   "start": 989,
+   "end": 1080,
+   "ok": true
+  },
+  {
+   "fact": "他把手指按在镜面上，确认玻璃是硬的实体后才松一口气。",
+   "anchor": "Slowly bringing his hand to the mirror, he pressed his finger against the glass.",
+   "start": 1770,
+   "end": 1850,
+   "ok": true
+  },
+  {
+   "fact": "梦里水压碎他的肺，伊薇的手掐着他的喉咙。",
+   "anchor": "It had just felt so real. The weight of the water crushing his lungs, and Evie’s hand around his throat.",
+   "start": 2006,
+   "end": 2110,
+   "ok": true
+  },
+  {
+   "fact": "他回想和伊薇在派克市场的愉快相处，以及两人因各自的父亲而产生的共鸣。",
+   "anchor": "The great time they’d had at Pike Place Market, and the way they’d been able to connect about their dads.",
+   "start": 2515,
+   "end": 2620,
+   "ok": true
+  },
+  {
+   "fact": "床头钟显示 3:42，他几小时后还得起床上班。",
+   "anchor": "The clock on his nightstand glared back at him. 3:42 AM. He had to be up for work in a few hours",
+   "start": 3233,
+   "end": 3329,
+   "ok": true
+  }
+ ]
+}

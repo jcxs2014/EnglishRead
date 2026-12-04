@@ -1,0 +1,63 @@
+{
+ "book": "the-undertow-of-evelyn-graymore-by-matteo-franco",
+ "chapter": "ch01",
+ "text": "notes/books/novels/the-undertow-of-evelyn-graymore-by-matteo-franco/text/ch01_prologue.txt",
+ "facts": [
+  {
+   "fact": "她一个月前被杀，如今已成为被黑暗与饥饿驱使的存在。",
+   "anchor": "It had been one month since I’d been killed, but already the routine had etched itself into every hollow and hidden space of my heart and body.",
+   "start": 253,
+   "end": 396,
+   "ok": true
+  },
+  {
+   "fact": "她曾以猎杀像自己凶手那样侵害女性的男人为满足，但这份满足随时间变淡，且他们中没有一个是“他”。",
+   "anchor": "Any fulfillment I’d felt from those first few kills—from the men who preyed on women, just like my murderer—dulled with time.",
+   "start": 608,
+   "end": 733,
+   "ok": true
+  },
+  {
+   "fact": "她只有吞下对方仍在跳动的心脏时，燃烧的怒火才会平息。",
+   "anchor": "My burning rage quieted only when their beating heart lay nestled in my hands, its rot siphoning into me.",
+   "start": 500,
+   "end": 605,
+   "ok": true
+  },
+  {
+   "fact": "她从未知水域升起后，覆身的虹彩鳞片褪去，恢复成发光的人类皮肤。",
+   "anchor": "The iridescent scales that covered my body slowly shimmered and faded, leaving behind the luminous glow of soft skin.",
+   "start": 1031,
+   "end": 1148,
+   "ok": true
+  },
+  {
+   "fact": "她仰望头顶酒吧透出的霓虹窗，今夜被引向新的猎场“The Undertow”夜店。",
+   "anchor": "Tonight, I felt the pull to a new hunting ground: The Undertow nightclub.",
+   "start": 1402,
+   "end": 1475,
+   "ok": true
+  },
+  {
+   "fact": "诅咒让她能看见人心中的黑暗与其中卑劣的记忆，因此没有任何场所或人真正被排除在外。",
+   "anchor": "The curse had given me the ability to see the darkness coiled in their hearts and the vile memories that lived within it.",
+   "start": 1621,
+   "end": 1742,
+   "ok": true
+  },
+  {
+   "fact": "她踏水行至软沙与嘎吱作响的木阶，木阶通往酒吧后侧。",
+   "anchor": "I stepped onto the soft sand and up onto the creaky wooden steps that led up toward the back of the bar.",
+   "start": 2152,
+   "end": 2256,
+   "ok": true
+  },
+  {
+   "fact": "她深吸一口空气尝到城市的黑暗，推开门走入其中，准备再次为复仇与力量的代价偿付。",
+   "anchor": "Pulling the door open, I stepped inside, ready to pay my debts for the cost of vengeance and power once again.",
+   "start": 3026,
+   "end": 3136,
+   "ok": true
+  }
+ ]
+}

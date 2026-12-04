@@ -1,0 +1,63 @@
+{
+ "book": "the-undertow-of-evelyn-graymore-by-matteo-franco",
+ "chapter": "ch16",
+ "text": "notes/books/novels/the-undertow-of-evelyn-graymore-by-matteo-franco/text/ch16_15_ethan.txt",
+ "facts": [
+  {
+   "fact": "母亲发短信说想他、让他有空回电话并说爱他，他决定推到明天再打。",
+   "anchor": "A text from Mom: Thinking of you, sweetie. Call me when you get a chance. Love you.",
+   "start": 2194,
+   "end": 2277,
+   "ok": true
+  },
+  {
+   "fact": "他怕周一被Joyce念叨，又想起看到Jake空办公室时的胃下沉感，于是还是出了门。",
+   "anchor": "He could already hear Joyce pestering him about it on Monday. Plus, he remembered the pit in his stomach when he’d looked at Jake’s empty office.",
+   "start": 2530,
+   "end": 2675,
+   "ok": true
+  },
+  {
+   "fact": "Ethan前一晚在网上查了很久，最后选定的酒吧叫The Gray Gull，在水边小巷里、Pier 57对面。",
+   "anchor": "The Gray Gull was tucked down an alley near the waterfront, across from Pier 57. He'd spent an embarrassing amount of time online last night",
+   "start": 3425,
+   "end": 3565,
+   "ok": true
+  },
+  {
+   "fact": "他上一次进酒吧是父亲葬礼之后，那晚他喝到烂醉，第二天早上妹妹发现他睡在自家公寓楼顶。",
+   "anchor": "The last time he'd been to a bar was after his Dad's funeral. He'd drowned himself in whatever was put in front of him that night. His sister found him the next morning, asleep on the rooftop of their condo.",
+   "start": 7666,
+   "end": 7873,
+   "ok": true
+  },
+  {
+   "fact": "在吧台他脱口点了威士忌（父亲常喝的酒），却答不上来neat还是要冰，只好说on the rocks、随便推荐。",
+   "anchor": "“Uh... whiskey?” he asked. The words left his mouth before he could stop them, and his throat tightened a little.",
+   "start": 8043,
+   "end": 8156,
+   "ok": true
+  },
+  {
+   "fact": "他走过去向独自坐在窗边的女人开口，报出全名Ethan Ward，并说自己刚从吧台那边过来、只想打个招呼。",
+   "anchor": "“H-Hi, I'm Ethan. Ethan Ward,” he stammered, pointing awkwardly toward the bar, trying not to stumble over his words.",
+   "start": 14070,
+   "end": 14187,
+   "ok": true
+  },
+  {
+   "fact": "女人先说出“Evel—”随即改口自称Evie，并主动伸手让他握手。",
+   "anchor": "“I'm... Evel—” She paused, something flickering behind her eyes. “Evie. I'm Evie.”",
+   "start": 15731,
+   "end": 15813,
+   "ok": true
+  },
+  {
+   "fact": "他胸口压了一整年、从纽约带来的那股紧绷，在认识Evie后松开了一点点。",
+   "anchor": "The tightness in his chest he’d been carrying for the past year—the weight that had followed him from New York—loosened, just a tiny bit.",
+   "start": 16104,
+   "end": 16241,
+   "ok": true
+  }
+ ]
+}

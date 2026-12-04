@@ -1,0 +1,63 @@
+{
+ "book": "the-undertow-of-evelyn-graymore-by-matteo-franco",
+ "chapter": "ch03",
+ "text": "notes/books/novels/the-undertow-of-evelyn-graymore-by-matteo-franco/text/ch03_2_evelyn.txt",
+ "facts": [
+  {
+   "fact": "Evelyn 跟 Preston 交锋后，借口去码头上的店铺取货，请爸爸看前台；她多年与店主交好，用自家鱼打折换进货便宜，这桩私下交易一直瞒着爸爸。",
+   "anchor": "Against my better judgment, I asked Dad to watch the front register while I went to pick up some supplies from one of the shops down the pier.",
+   "start": 92,
+   "end": 234,
+   "ok": true
+  },
+  {
+   "fact": "爸爸 Henry Graymore 缩在柜台后跟老主顾 Mrs. Thompson 讨价还价，她开的餐馆离他们店有两个街区。",
+   "anchor": "Dad stood hunched over behind the counter, haggling with one of our regulars, Mrs. Thompson. She owned a restaurant two blocks over from ours.",
+   "start": 1197,
+   "end": 1339,
+   "ok": true
+  },
+  {
+   "fact": "Evelyn 笑着眨眼，替 Mrs. Thompson 给了惯常折扣，已经包好两条刚处理干净的鲑鱼。",
+   "anchor": "I smiled and winked at her, already packaging up two freshly cleaned salmon.",
+   "start": 1619,
+   "end": 1695,
+   "ok": true
+  },
+  {
+   "fact": "爸爸问起 Willow 先生的儿子是否来过、是否还在骚扰她，Evelyn 说没事，并拒绝让爸爸去找 Preston 或其父亲谈，理由是 Preston 付三倍市价买鱼、他们需要这笔钱。",
+   "anchor": "I can handle Preston Willows. Besides, he pays like three times the market price for fish that he probably just throws away. We need the money.",
+   "start": 3416,
+   "end": 3559,
+   "ok": true
+  },
+  {
+   "fact": "Evelyn 抓起柜台上的刀举到脸旁，像奇幻小说里的骑士那样挥刀劈向想象中的敌人，并说没人敢惹 Evelyn Graymore。",
+   "anchor": "Grabbing one of the knives on the counter, I held it to my face, wielding it like a knight in some fantasy book.",
+   "start": 4191,
+   "end": 4303,
+   "ok": true
+  },
+  {
+   "fact": "午后西雅图下雨，无家可归的老兵 Eddie 缩在店门口雨棚下避雨；妈妈生前总想给他住处，他都礼貌拒绝。",
+   "anchor": "Mom had always tried to offer him a place to stay, but he always politely declined.",
+   "start": 5289,
+   "end": 5372,
+   "ok": true
+  },
+  {
+   "fact": "Evelyn 去后厨拿了一杯普通咖啡，又加上自己早上带的午餐三明治，一起端出去给 Eddie。",
+   "anchor": "I went to the back kitchen and grabbed him a cup of coffee—nothing fancy, just the regular stuff, but it would at least keep him warm.",
+   "start": 5607,
+   "end": 5741,
+   "ok": true
+  },
+  {
+   "fact": "Evelyn 循着咳嗽声进洗手间，看见爸爸弯腰对着水槽、手里拿着沾血的布；他拒不就医，说没医生就没有诊断、太贵。",
+   "anchor": "Following the sound to the bathroom, I found him bent over the sink with a bloodied rag in his hand.",
+   "start": 6273,
+   "end": 6373,
+   "ok": true
+  }
+ ]
+}

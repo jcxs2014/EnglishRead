@@ -1,0 +1,63 @@
+{
+ "book": "the-undertow-of-evelyn-graymore-by-matteo-franco",
+ "chapter": "ch15",
+ "text": "notes/books/novels/the-undertow-of-evelyn-graymore-by-matteo-franco/text/ch15_14_ethan.txt",
+ "facts": [
+  {
+   "fact": "facilities 人员在周二前清空了 Jake 的办公室，搬走成箱文件、私人物品，连他桌上那张励志海报也一并运走。",
+   "anchor": "Someone came and cleared out Jake’s office by Tuesday. Ethan watched as the facilities people carried out boxes of files, personal items",
+   "start": 61,
+   "end": 197,
+   "ok": true
+  },
+  {
+   "fact": "西雅图警局警监（Preston 称他 Danny）向 Ethan 和 Joyce 问了例行问题：周五晚在哪、Jake 是什么样的人、最近有无异常。",
+   "anchor": "He asked Ethan and Joyce some routine questions like where he had been that Friday night, what Jake was like, and if he’d noticed him acting unusually lately.",
+   "start": 856,
+   "end": 1014,
+   "ok": true
+  },
+  {
+   "fact": "Ethan 把「CEO 的儿子要我们删 Jake 的邮件」这句话咽了回去，对警监说「没有，我想不出什么」。",
+   "anchor": "Well, the CEO’s son asked us to wipe Jake’s emails. He seemed more worried about that than his dead friend.",
+   "start": 1186,
+   "end": 1293,
+   "ok": true
+  },
+  {
+   "fact": "轮到 Joyce 时她给出同样回答，面无表情；叙述说她靠十五年的职场生存训练顶住了这一刻。",
+   "anchor": "Joyce gave the same answer when it was her turn. Ethan watched her, searching for a crack, but she was stone-faced. Fifteen years of corporate survival",
+   "start": 1374,
+   "end": 1525,
+   "ok": true
+  },
+  {
+   "fact": "Preston 打断警监的提问，转而提起 Chief Javez 说新法医实验室已启用，警监回称他家捐款让实验室成为 game-changer。",
+   "anchor": "“Oh, hey, before I forget,” Preston cut in, snapping his fingers like he’d just remembered something. “The new forensics lab. Chief Javez told my Dad it’s finally up and running.",
+   "start": 3765,
+   "end": 3943,
+   "ok": true
+  },
+  {
+   "fact": "警监离开后 Preston 逼问 Ethan 对警察说了什么，Ethan 答「实话，我那晚在家，什么都不知道」，Preston 说 Good 并要他保持这个说法。",
+   "anchor": "“The truth. That I was home that night. That I didn’t know anything.”",
+   "start": 5668,
+   "end": 5737,
+   "ok": true
+  },
+  {
+   "fact": "周五 Ethan 盯着同一张表格二十分钟，Joyce 劝他走出舒适区去酒吧跟人说话，并说「我们明天都可能死掉」。",
+   "anchor": "Ethan shook his head and blinked, realizing he’d been staring at the same spreadsheet for the last twenty minutes.",
+   "start": 6698,
+   "end": 6812,
+   "ok": true
+  },
+  {
+   "fact": "Ethan 意识到自己在西雅图整一年从未涉足社交场合，决定「明天晚上」出门，先做一晚一杯酒、跟人打个招呼。",
+   "anchor": "He’d been here an entire year and not once had he ventured out into some kind of social setting.",
+   "start": 8657,
+   "end": 8753,
+   "ok": true
+  }
+ ]
+}

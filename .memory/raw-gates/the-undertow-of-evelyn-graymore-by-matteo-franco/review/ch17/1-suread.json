@@ -1,0 +1,63 @@
+{
+ "book": "the-undertow-of-evelyn-graymore-by-matteo-franco",
+ "chapter": "ch17",
+ "text": "notes/books/novels/the-undertow-of-evelyn-graymore-by-matteo-franco/text/ch17_16_evelyn.txt",
+ "facts": [
+  {
+   "fact": "伊芙琳在 The Gray Gull 酒吧后排落座等目标上门，一名男子主动走过来自我介绍叫 Ethan Ward，紧张得咽了口口水。",
+   "anchor": "“H-Hi, I’m Ethan. Ethan Ward,” the man stammered, swallowing hard and smiling at me.",
+   "start": 3290,
+   "end": 3374,
+   "ok": true
+  },
+  {
+   "fact": "她用魔法探进他心口，本以为会看到熟悉的黑暗光泽，结果什么都没找到——没有腐坏、没有暴怒，只有未被苦毒污染的孤独。",
+   "anchor": "Instead, I found nothing. No rot, no rage. Just a steady, gentle ache.",
+   "start": 4034,
+   "end": 4104,
+   "ok": true
+  },
+  {
+   "fact": "两人握手时她再次搜寻黑暗，却只看到一片闪动的光，她把它比作自己在水底仰望阳光照在湿沙上的样子。",
+   "anchor": "The strangest part of all was what I’d seen as our hands touched. I searched for the familiar sheen of darkness, but instead I found only a shimmering light.",
+   "start": 6049,
+   "end": 6206,
+   "ok": true
+  },
+  {
+   "fact": "她险些报出真名「Evel–」又及时收住，改口自称 Evie，理由是原本只对打算杀掉的人才无所谓真名，而她当时并不打算杀他。",
+   "anchor": "“I’m…Evel–” I caught my words before they came out. Giving my real name wasn't an issue when I planned on killing them, but I had no intention of doing that, at least I thought. “Evie. I’m Evie.”",
+   "start": 6424,
+   "end": 6619,
+   "ok": true
+  },
+  {
+   "fact": "她用带魔力的嗓音命令他说出今晚真正的来意，他如实回答：他向自己和一位同事承诺要走出舒适区。",
+   "anchor": "“I made a promise to myself and a co-worker that I would get out of my comfort zone.”",
+   "start": 11483,
+   "end": 11568,
+   "ok": true
+  },
+  {
+   "fact": "他说自己在市中心的 Willows Realty Co. 当 paralegal（律师助理），这句话让她浑身一震，因为 Willows 正是 Preston 的公司。",
+   "anchor": "“Oh, it’s really boring...I work at Willows Realty Co. downtown as a paralegal.”",
+   "start": 14615,
+   "end": 14695,
+   "ok": true
+  },
+  {
+   "fact": "他又说自己的老板 Jake McKinney 刚被人发现死在岸边（尸体被冲上岸），她脑中闪回那晚在 The Undertow 一手抓着 Jake 的尸体、一手抓着他的心脏。",
+   "anchor": "“My boss, Jake McKinney, was just found dead out on the shore. He washed up with his—”",
+   "start": 15518,
+   "end": 15604,
+   "ok": true
+  },
+  {
+   "fact": "胸口那股黑暗的牵引逼她立刻离开，她临走前约他周一晚上 7 点在 Pike Place 见面，并丢下一句「别迟到」。",
+   "anchor": "“Pike Place,” I said quickly. “Monday night. 7 o’clock.”",
+   "start": 18248,
+   "end": 18304,
+   "ok": true
+  }
+ ]
+}

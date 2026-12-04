@@ -1,0 +1,63 @@
+{
+ "book": "the-undertow-of-evelyn-graymore-by-matteo-franco",
+ "chapter": "ch07",
+ "text": "notes/books/novels/the-undertow-of-evelyn-graymore-by-matteo-franco/text/ch07_6_evelyn.txt",
+ "facts": [
+  {
+   "fact": "蕾伊恩·默罗斯自报姓名，说两人已立约，条件是伊芙琳要「力量与复仇」，他在水下现身在伊芙琳面前。",
+   "anchor": "My name is Layne Murrows, and we made a deal, remember? You wanted power and vengeance,",
+   "start": 4899,
+   "end": 4986,
+   "ok": true
+  },
+  {
+   "fact": "那个环绕四周的声音命令伊芙琳必须以他人心中的黑暗为食。",
+   "anchor": "You must feed on the darkness within those whose hearts have already been hollowed out by its rot.",
+   "start": 9810,
+   "end": 9908,
+   "ok": true
+  },
+  {
+   "fact": "蕾伊恩挥手造出一面由影子与气泡构成的镜子，镜中显出的正是害死伊芙琳的普雷斯顿·威洛斯。",
+   "anchor": "The mirror showed the very man who had done this to me—Preston Willows.",
+   "start": 10105,
+   "end": 10176,
+   "ok": true
+  },
+  {
+   "fact": "蕾伊恩变身后以极快速度把爪手插入召唤出来的男人胸口，像刀切纸一样掏出心脏。",
+   "anchor": "He moved with impossible speed, plunging his clawed hand into the conjured man’s chest, like a knife slicing through paper.",
+   "start": 14138,
+   "end": 14261,
+   "ok": true
+  },
+  {
+   "fact": "蕾伊恩立下诅咒条款：伊芙琳爱上的任何人类都会被标记为死，诅咒会慢慢杀死对方。",
+   "anchor": "Any human you fall in love with will be marked for death, and the curse will slowly kill them.",
+   "start": 19708,
+   "end": 19802,
+   "ok": true
+  },
+  {
+   "fact": "蕾伊恩说伊芙琳只要浮上水面，魅惑术会处理余下的事，她会以从前的模样（甚至更好）出现。",
+   "anchor": "Well, the glamour will take care of the rest, let’s just say that. You will appear as you did before,",
+   "start": 18119,
+   "end": 18220,
+   "ok": true
+  },
+  {
+   "fact": "蕾伊恩说明：黑暗之心是她赖以生存的能量，没有它她会枯萎死去且这次无法复活；嗓音里的金色歌声能扭曲他人意志、供她驱使。",
+   "anchor": "Their darkness is what fuels you. Without it, you’ll wither and die, and this time, there’s no coming back.",
+   "start": 16917,
+   "end": 17024,
+   "ok": true
+  },
+  {
+   "fact": "章末，伊芙琳抬头望向低垂的月亮，下定决心不让普雷斯顿逃脱，要亲手把他的心脏握在手里。",
+   "anchor": "Preston was still out there, and I wouldn't stop until I held his beating heart firm in my hands,",
+   "start": 21438,
+   "end": 21535,
+   "ok": true
+  }
+ ]
+}

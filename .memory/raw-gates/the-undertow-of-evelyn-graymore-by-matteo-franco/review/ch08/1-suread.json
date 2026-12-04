@@ -1,0 +1,63 @@
+{
+ "book": "the-undertow-of-evelyn-graymore-by-matteo-franco",
+ "chapter": "ch08",
+ "text": "notes/books/novels/the-undertow-of-evelyn-graymore-by-matteo-franco/text/ch08_7_evelyn.txt",
+ "facts": [
+  {
+   "fact": "Evelyn 在水下失踪已超过一周后浮出水面，此时身体显出鱼尾，爬上岸后鱼尾裂开变回双腿，魔法又给她变出黑色合身夹克、深色长裤和兜帽，手爪与鳞片也变回普通皮肤。",
+   "anchor": "It had been well over a week since I vanished, and even the air smelled different now",
+   "start": 153,
+   "end": 238,
+   "ok": true
+  },
+  {
+   "fact": "她走到父亲店铺前，发现窗户被胶合板钉死、招牌被扔在地上，门上钉着「FOR SALE BY WILLOWS REALTY CO.」的白色售屋牌。",
+   "anchor": "was nailed to the front door:\n\n\nFOR SALE BY WILLOWS REALTY CO.",
+   "start": 5604,
+   "end": 5666,
+   "ok": true
+  },
+  {
+   "fact": "睡在店门外的流浪汉 Eddie 告诉她：Graymore 先生在他女儿失踪后不久就去世了，店也立刻被关掉了。",
+   "anchor": "Oh…I’m sorry to tell you, but Mr. Graymore passed away, right after his daughter went missin’. They shut the place down immediately.",
+   "start": 8166,
+   "end": 8298,
+   "ok": true
+  },
+  {
+   "fact": "Evelyn 用「金色歌声」控制 Eddie，Eddie 机械地供出：Graymore 先生是在女儿失踪后的第二天夜里倒下的，Mrs. Thompson 发现后叫了救护车，但他没救回来。",
+   "anchor": "“Mr. Graymore collapsed the night after his daughter went missing. Mrs. Thompson found him and called the ambulance. He didn’t make it…”",
+   "start": 11305,
+   "end": 11441,
+   "ok": true
+  },
+  {
+   "fact": "Eddie 继续供出：他们已把 Henry Graymore 葬在 Ridgecrest 与他妻子一起，并在旁边给他女儿放了一口空棺材。",
+   "anchor": "Eddie continued, “They already buried him. Out on Ridgecrest with his wife. Put an empty casket for his daughter right next to his.”",
+   "start": 11657,
+   "end": 11789,
+   "ok": true
+  },
+  {
+   "fact": "Evelyn 命令 Eddie「别再说了！忘掉我们谈过这些」，Eddie 眼中的金色雾气散去，醒来后只含糊觉得她面熟，想不起刚才发生了什么。",
+   "anchor": "I gripped my chest. I couldn’t hear anymore.\n\n\n“No more! Forget we talked about this.”",
+   "start": 12012,
+   "end": 12098,
+   "ok": true
+  },
+  {
+   "fact": "Eddie 认出她并叫出「Miss Evelyn」，这句话像海湾冷水一样把她从饥饿中打醒，她放弃吸取他的黑暗，转身冲下码头跳进 Sound 的水里。",
+   "anchor": "The name hit me like the cold water of the Bay, ripping me out of the hunger’s drunken grasp.",
+   "start": 15217,
+   "end": 15310,
+   "ok": true
+  },
+  {
+   "fact": "她认定是 Preston Willows 杀了她、毁了她父亲，决心复仇，但在那之前必须先填饱饥饿，而且要找一个真正该死的人。",
+   "anchor": "Preston Willows had done this to me. He’d killed me, and for that, I was determined to get my revenge.",
+   "start": 18131,
+   "end": 18233,
+   "ok": true
+  }
+ ]
+}

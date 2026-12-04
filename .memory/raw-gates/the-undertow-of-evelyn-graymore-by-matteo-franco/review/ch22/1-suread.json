@@ -1,0 +1,63 @@
+{
+ "book": "the-undertow-of-evelyn-graymore-by-matteo-franco",
+ "chapter": "ch22",
+ "text": "notes/books/novels/the-undertow-of-evelyn-graymore-by-matteo-franco/text/ch22_21_evelyn.txt",
+ "facts": [
+  {
+   "fact": "Ethan 带 Evelyn 穿过 Post Alley 的 Gum Wall（口香糖墙），说要去海湾最佳观景点就得从那里过。",
+   "anchor": "“Well, unfortunately, we have to pass through it to get to the best view of the Bay,” he laughed",
+   "start": 544,
+   "end": 640,
+   "ok": true
+  },
+  {
+   "fact": "在人散尽的观景栏杆旁，Evelyn 用魔法命令 Ethan 交代他所知道的 Preston Willows 的一切。",
+   "anchor": "“I need you to tell me what you know about Preston Willows.”",
+   "start": 2556,
+   "end": 2616,
+   "ok": true
+  },
+  {
+   "fact": "被魔法控制的 Ethan 说 Preston 冷酷、是个混蛋，把人不当人，家族生意靠碾碎竞争者起家，不顺他的意就毁掉你。",
+   "anchor": "“He's...cold. A total asshole. Treats people like they're disposable and beneath him. His family built their business on crushing competition.",
+   "start": 2976,
+   "end": 3118,
+   "ok": true
+  },
+  {
+   "fact": "Willows 家族碾垮了他们家的店，并在她的身体还没沉到海底之前就把地产卖掉了。",
+   "anchor": "The Willows had crushed our shop and sold off the property before my body had even hit the bottom of the ocean.",
+   "start": 3269,
+   "end": 3380,
+   "ok": true
+  },
+  {
+   "fact": "Ethan 不知道 Preston 上班之外还去哪里，只答“我不知道，抱歉让你失望”。",
+   "anchor": "“I don’t...I don’t know. I’m sorry to disappoint you.”",
+   "start": 3639,
+   "end": 3693,
+   "ok": true
+  },
+  {
+   "fact": "Evelyn 握栏杆握到指节发白，主动解除了对 Ethan 的金色歌声控制；Ethan 揉太阳穴后茫然问自己刚才在说什么，她撒谎说他只是在讲今天上班很久。",
+   "anchor": "Gripping the railing until my knuckles went white, I released the golden song’s hold that entangled Ethan’s mind.",
+   "start": 4186,
+   "end": 4299,
+   "ok": true
+  },
+  {
+   "fact": "Ethan 问能不能再见到她，她答 yes，并约定 Wednesday 同一时间在码头（docks）见面。",
+   "anchor": "“I’ll meet you down by the docks on Wednesday. Same time,” I said, slowly walking away",
+   "start": 6788,
+   "end": 6874,
+   "ok": true
+  },
+  {
+   "fact": "她走到码头最暗处下水，幻象褪去、鱼尾出现；她承认自己开始对 Ethan Ward 有感情，并认为这是对他最危险的事。",
+   "anchor": "I was starting to have feelings for Ethan Ward, and that was the most dangerous thing I could possibly do to him.",
+   "start": 7912,
+   "end": 8025,
+   "ok": true
+  }
+ ]
+}

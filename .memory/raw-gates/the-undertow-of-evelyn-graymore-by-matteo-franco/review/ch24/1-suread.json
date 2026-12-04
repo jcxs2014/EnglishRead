@@ -1,0 +1,63 @@
+{
+ "book": "the-undertow-of-evelyn-graymore-by-matteo-franco",
+ "chapter": "ch24",
+ "text": "notes/books/novels/the-undertow-of-evelyn-graymore-by-matteo-franco/text/ch24_23_ethan.txt",
+ "facts": [
+  {
+   "fact": "Ethan 在浴室照镜子时发现水龙头的水不往下滴而是往天花板浮升，他意识到哪里不对。",
+   "anchor": "The water dripping from the faucet wasn’t falling down, but up, floating towards the ceiling as if gravity itself had been reversed.",
+   "start": 869,
+   "end": 1001,
+   "ok": true
+  },
+  {
+   "fact": "他低头看见深色水从浴室门底下缓缓渗出，像有意志一样自行移动。",
+   "anchor": "He looked down at the floor, noticing the slowly creeping puddle of dark water coming from beneath the bathroom door. It moved deliberately, as if it had a mind of its own.",
+   "start": 1095,
+   "end": 1267,
+   "ok": true
+  },
+  {
+   "fact": "几秒内水铺满浴室地板，冰得他光脚发凉；他抓住门把手猛拉却打不开，猫 Teddy 在门外抓门狂叫，他喉头被惊慌攫住。",
+   "anchor": "Spreading faster, the water covered the entire bathroom floor within seconds. Its touch was cold against his bare feet. Ethan grabbed the doorknob and pulled hard, but no matter how hard he tried, it wouldn't open.\n\n\nHe yanked on it again.\n\n\nNothing.\n\n\nTeddy scratched and meowed frantically from behind the door, and panic gripped Ethan by the throat.",
+   "start": 1299,
+   "end": 1651,
+   "ok": true
+  },
+  {
+   "fact": "浴缸下水口冒出气泡，水以不可能的速度注满缸并溢出缸沿，与已经漫到脚踝的水汇合。",
+   "anchor": "A gurgling sound spewed behind him, and he whirled around, facing the bathtub. Terror spread across his face as water bubbled up from the drain, filling the tub at an impossible rate. The dark water spilled over the rim, joining with the climbing flood that was biting at his ankles.",
+   "start": 1654,
+   "end": 1937,
+   "ok": true
+  },
+  {
+   "fact": "水从洗脸盆喷涌而出，与已经齐腰深的水混在一起；他用肩膀撞门，但水的重量把门封死，撞力被削弱。",
+   "anchor": "An eruption of black water spilled from the sink, pouring over the white porcelain rim, marrying itself with the now waist-deep water.",
+   "start": 2059,
+   "end": 2193,
+   "ok": true
+  },
+  {
+   "fact": "他滑倒在湿瓷砖上，扶住盆沿抬头看镜子：镜中不是他惊慌的脸，而是 Evie，正盯着他看。",
+   "anchor": "Instead of his panicked face, Evie stared back at him.",
+   "start": 2805,
+   "end": 2859,
+   "ok": true
+  },
+  {
+   "fact": "镜中的 Evie 眼神他认不出，原本记得的美丽蓝色不见了，换成熔金般的炽金色，深色头发像悬在水下一样在她脸周缓缓飘动。",
+   "anchor": "The beautiful blue he remembered was gone, now a blazing gold, like molten metal.",
+   "start": 3041,
+   "end": 3122,
+   "ok": true
+  },
+  {
+   "fact": "水到胸口时他终于挣脱封住声音的束缚大喊 Help，水一碰到脖子，Evie 的手就穿过镜面掐住他喉咙，冰冷却力气极大，压住他的气管。",
+   "anchor": "As soon as the water touched his neck, Evie’s hand reached through the mirror, passing through as if it were made of water. Her fingers wrapped around his throat, ice-cold and impossibly strong. Ethan’s eyes were wide with terror as he tried wrenching her hand from his throat, but her grip was too tight, compressing his airway.",
+   "start": 4133,
+   "end": 4462,
+   "ok": true
+  }
+ ]
+}

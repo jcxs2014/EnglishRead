@@ -1,0 +1,63 @@
+{
+ "book": "the-undertow-of-evelyn-graymore-by-matteo-franco",
+ "chapter": "ch27",
+ "text": "notes/books/novels/the-undertow-of-evelyn-graymore-by-matteo-franco/text/ch27_26_evelyn.txt",
+ "facts": [
+  {
+   "fact": "距上次在 Pike Place 见 Ethan 已过去两周（two weeks），她告诉自己那晚已拿到需要的东西：确认他为 Willows 工作、以及与 Preston 的关联。",
+   "anchor": "Two weeks had passed since I saw Ethan at Pike Place. That’s where it should have stopped.",
+   "start": 2700,
+   "end": 2790,
+   "ok": true
+  },
+  {
+   "fact": "父亲生前总开玩笑说 Miners Landing 建的时候他就在了，她笑是因为那地方 1890's 才翻修。",
+   "anchor": "Dad had always joked that he was so old he’d been around when it was first built, which always made me laugh because it was refurbished in the 1890’s.",
+   "start": 4961,
+   "end": 5111,
+   "ok": true
+  },
+  {
+   "fact": "Ethan 问她住哪，她撒谎说住在 Fremont 靠水的地方，心里祈祷他别再追问。",
+   "anchor": "“Close to the water, near Fremont,” I replied, praying he’d roll with it.",
+   "start": 10693,
+   "end": 10766,
+   "ok": true
+  },
+  {
+   "fact": "Ethan 自述除了同事几乎没朋友：Joyce 像工作上的妈妈，工作之外只有 Teddy。",
+   "anchor": "I don’t…I don't really have a lot of friends, besides the people I work with. Joyce is kind of the Mom at work, but outside of that, it's really just me and Teddy.",
+   "start": 16094,
+   "end": 16257,
+   "ok": true
+  },
+  {
+   "fact": "她对 Ethan 说失去唯一的朋友，父亲曾是她最好的朋友，声音发抖。",
+   "anchor": "“I lost my only friend...” My voice lightly shook. “My Dad…he was my best friend. I get it, you know?”",
+   "start": 16617,
+   "end": 16719,
+   "ok": true
+  },
+  {
+   "fact": "她问工作，Ethan 说自从老板死后一切变得很怪、仍是公司那套破事；她心里点出那老板是 Jake McKinney。",
+   "anchor": "Honestly, it’s been…weird. Ever since my boss died, it's mostly the same corporate bullshit…",
+   "start": 15265,
+   "end": 15357,
+   "ok": true
+  },
+  {
+   "fact": "在摩天轮 gondola 里 Ethan 说 really like you，她低声回「I like you too, Ethan」。",
+   "anchor": "Leaning closer, my breath caught as the whispered words left my lips. “I like you too, Ethan.”",
+   "start": 24150,
+   "end": 24244,
+   "ok": true
+  },
+  {
+   "fact": "Ethan 问「Can I kiss you?」她答 yes，两人接吻；睁眼时她看到的不是绿色眼睛而是诅咒的金色雾，她随即意识到他死了、是她杀的。",
+   "anchor": "instead of being met with the beautiful emerald I’d grown to love, Ethan stared back in terror, the familiar golden haze of the curse reflected back at me.",
+   "start": 25570,
+   "end": 25725,
+   "ok": true
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "book": "the-undertow-of-evelyn-graymore-by-matteo-franco",
+ "chapter": "ch23",
+ "text": "notes/books/novels/the-undertow-of-evelyn-graymore-by-matteo-franco/text/ch23_22_evelyn.txt",
+ "facts": [
+  {
+   "fact": "Evelyn 潜在沉树旁回想与 Ethan 的约会，睁眼吐气时在气泡倒影里看见成百上千个 Ethan Ward 的脸，抬手用爪把它们打散。",
+   "anchor": "I opened my eyes and sighed, sending a flurry of bubbles streaming from my lips. For a fleeting moment, I thought I saw his face smiling back at me within their delicate reflection—hundreds of tiny, beautiful Ethan Ward’s rising to the surface.",
+   "start": 811,
+   "end": 1055,
+   "ok": true
+  },
+  {
+   "fact": "Evelyn 承认听 Ethan 讲他自己的失去时被震住，因为她也一直在压着丧父之痛，觉得自己终于被人听见。",
+   "anchor": "Hearing Ethan speak about his own loss had shaken me. I’d heard the pain in his voice, knew what it felt like to fight to hold it together.",
+   "start": 1643,
+   "end": 1782,
+   "ok": true
+  },
+  {
+   "fact": "Evelyn 自责：她用 golden song 夺走 Ethan 的意志与自主，等同于 Preston 当年夺走她自己的选择权。",
+   "anchor": "I’d stolen his will and autonomy, just like how Preston had stolen my own choice.",
+   "start": 3310,
+   "end": 3391,
+   "ok": true
+  },
+  {
+   "fact": "Layne 现身，直接承认他看见了 Evelyn 今晚在 Market 和那个男孩的约见。",
+   "anchor": "If you’re wondering if I saw your little outing with the boy in the Market, then yes, I did.",
+   "start": 8236,
+   "end": 8328,
+   "ok": true
+  },
+  {
+   "fact": "Layne 向 Evelyn 道歉，为 Preston 对她和她父亲所做的事，并说 Preston Willows 是藏在财富与特权后面的怪物。",
+   "anchor": "“I’m sorry for what Preston did to you, and for what he did to your father.”",
+   "start": 10398,
+   "end": 10474,
+   "ok": true
+  },
+  {
+   "fact": "Layne 说他已经把比过去一个多世纪里告诉任何人的都多的话告诉了 Evelyn，令她意识到他已独自待了很久。",
+   "anchor": "Now, now, let’s not be greedy. I’ve told you more than I’ve told anyone in over a century.",
+   "start": 14305,
+   "end": 14395,
+   "ok": true
+  },
+  {
+   "fact": "Layne 用拇指描她的下颌线，低声说 Evelyn 让他害怕；两人距离缩到嘴唇几乎相触，Evelyn 最后说 must go 并游走。",
+   "anchor": "Layne’s thumb traced my jawline. “You terrify me, Evelyn Graymore.” His voice was just a whisper.",
+   "start": 16785,
+   "end": 16882,
+   "ok": true
+  },
+  {
+   "fact": "结尾 Evelyn 对比两人：Ethan 想要的是她从前那个女孩，Layne 明知她是怪物却仍要她。",
+   "anchor": "Ethan saw who I used to be and wanted that girl. But Layne saw the monster I was now, and wanted me despite it all.",
+   "start": 19128,
+   "end": 19243,
+   "ok": true
+  }
+ ]
+}

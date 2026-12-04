@@ -1,0 +1,63 @@
+{
+ "book": "the-undertow-of-evelyn-graymore-by-matteo-franco",
+ "chapter": "ch10",
+ "text": "notes/books/novels/the-undertow-of-evelyn-graymore-by-matteo-franco/text/ch10_9_ethan.txt",
+ "facts": [
+  {
+   "fact": "整个下午 Ethan 都在给薪水是他十倍的律师们登记计费工时，他刻意不去细看那些金额。",
+   "anchor": "mindlessly sifted through paperwork and logged billable hours for lawyers who made ten times his salary",
+   "start": 61,
+   "end": 164,
+   "ok": true
+  },
+  {
+   "fact": "周五别人都早走，Ethan 偏要留到最后一秒：因为 Jake 还在，他要亲眼看到 Jake 把文件从他手上拿走，免得日后被 Jake 赖账。",
+   "anchor": "Plus, Jake was still here, and he wanted to make sure he physically saw him take the file from him.",
+   "start": 582,
+   "end": 681,
+   "ok": true
+  },
+  {
+   "fact": "Ethan 把 Graymore 文件递给 Jake，Jake 一把抢过去、逐页扫读，只丢下一句“Good. Let’s hope so”。",
+   "anchor": "Jake snatched it from his hands, his eyes methodically scanning through the pages.",
+   "start": 1169,
+   "end": 1251,
+   "ok": true
+  },
+  {
+   "fact": "Jake 不容分说地命令 Michael 和 Paul 去 Edgewater 喝酒、最后到 The Undertow 收尾；Michael 说妻子独自带孩子、这次没保姆，Paul 也说同样情况，Jake 一句“Fuck that”驳回。",
+   "anchor": "“Drinks at Edgewater, then end the night at The Undertow, boys?” It hadn’t been a question.",
+   "start": 1628,
+   "end": 1719,
+   "ok": true
+  },
+  {
+   "fact": "Joyce 对 Ethan 说：你来了这里一年，我从没听你提过一个朋友或一次约会。",
+   "anchor": "You’ve been here a year, and I don’t think I’ve heard ya’ mention once about a friend or a date. Nothin’.",
+   "start": 3284,
+   "end": 3389,
+   "ok": true
+  },
+  {
+   "fact": "Ethan 的目光跳到钟上：下午 5:00，他终于收工。",
+   "anchor": "Ethan’s gaze jumped to the clock, 5:00 PM.",
+   "start": 5162,
+   "end": 5204,
+   "ok": true
+  },
+  {
+   "fact": "他住在 Capitol Hill 的 3B；黑猫 Teddy 是他搬来一周后半夜挠窗台时被他放进屋的。",
+   "anchor": "A week after he’d moved here is when he’d found her, scratching at the windowsill in the middle of the night.",
+   "start": 9341,
+   "end": 9450,
+   "ok": true
+  },
+  {
+   "fact": "手机弹出“Mom Missed Call”，这已经是第二次，他没回，因为不想被追问心理状况。",
+   "anchor": "Mom Missed Call, the notification read. That was twice now.",
+   "start": 12256,
+   "end": 12315,
+   "ok": true
+  }
+ ]
+}

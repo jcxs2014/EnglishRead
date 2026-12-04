@@ -1,0 +1,63 @@
+{
+ "book": "the-undertow-of-evelyn-graymore-by-matteo-franco",
+ "chapter": "ch11",
+ "text": "notes/books/novels/the-undertow-of-evelyn-graymore-by-matteo-franco/text/ch11_10_evelyn.txt",
+ "facts": [
+  {
+   "fact": "Evelyn 从与 Layne 的交易中复活才过去几周，这是她第一次出现在如此公共的场所（夜店）。",
+   "anchor": "Only a few weeks had passed since I’d been brought back to life from the deal with Layne, but this was the first time I’d been somewhere this public.",
+   "start": 115,
+   "end": 264,
+   "ok": true
+  },
+  {
+   "fact": "Eddie 告知她：Graymore 先生在她女儿失踪约一周后去世。",
+   "anchor": "Oh…I’m sorry to tell you, but Mr. Graymore passed away, about a week after his daughter went missin’.",
+   "start": 4736,
+   "end": 4837,
+   "ok": true
+  },
+  {
+   "fact": "她的外貌已变：原本的棕色短发消失，换成垂在肩上的黑色长发。",
+   "anchor": "My short brown hair was gone, replaced with long flowing locks, black as night, spilling over my shoulders.",
+   "start": 1535,
+   "end": 1642,
+   "ok": true
+  },
+  {
+   "fact": "搭讪男子自称 Jake McKinney，在 Willows Realty 的 Corporate Law 部门工作（后称自己管法务部）。",
+   "anchor": "“Never met someone with that name before. I’m Jake McKinney. I work at Willows Realty in Corporate Law.”",
+   "start": 9119,
+   "end": 9223,
+   "ok": true
+  },
+  {
+   "fact": "Willows Realty 是 Preston 家族的公司，且在他父亲遗体未冷前就在门上贴了 FOR SALE 牌子。",
+   "anchor": "The same company that had slapped a FOR SALE sign on the door before Dad’s body had even gone cold.",
+   "start": 9620,
+   "end": 9719,
+   "ok": true
+  },
+  {
+   "fact": "Jake 举杯致意时婚戒在灯下反光，他没有摘掉婚戒。",
+   "anchor": "He raised a glass towards me, his wedding ring catching in the light. He hadn't even bothered with taking it off.",
+   "start": 7192,
+   "end": 7305,
+   "ok": true
+  },
+  {
+   "fact": "Jake 说 Willows 是西雅图最大的，Willows 家族拥有几乎所有滨水开发项目。",
+   "anchor": "“Yeah, the biggest one in Seattle. The Willows own almost all of the waterfront developments.”",
+   "start": 15508,
+   "end": 15602,
+   "ok": true
+  },
+  {
+   "fact": "Evelyn 替他向酒保点了两杯伏特加 shot 加一杯水。",
+   "anchor": "“Two shots of vodka and water, please,” I said, smiling.",
+   "start": 14286,
+   "end": 14342,
+   "ok": true
+  }
+ ]
+}

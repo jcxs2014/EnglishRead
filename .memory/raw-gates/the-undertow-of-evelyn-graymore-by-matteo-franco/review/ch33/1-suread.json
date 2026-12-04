@@ -1,0 +1,63 @@
+{
+ "book": "the-undertow-of-evelyn-graymore-by-matteo-franco",
+ "chapter": "ch33",
+ "text": "notes/books/novels/the-undertow-of-evelyn-graymore-by-matteo-franco/text/ch33_32_ethan.txt",
+ "facts": [
+  {
+   "fact": "Ethan 生平第一次打电话请病假，并说「从前的 Ethan」已死在 West Point 的海滩上。",
+   "anchor": "He’d called in sick for the first time ever. The old Ethan would have dragged himself in regardless, head down, pushing through.",
+   "start": 243,
+   "end": 371,
+   "ok": true
+  },
+  {
+   "fact": "桌上手机弹出提醒：Willows Yacht Party · Bell Harbor Marina · Tomorrow；他原本完全忘了这件事。",
+   "anchor": "Willows Yacht Party - Bell Harbor Marina - Tomorrow",
+   "start": 6218,
+   "end": 6269,
+   "ok": true
+  },
+  {
+   "fact": "他回想 Evie 的原话，其中一句是骂他「写没人会读的诗的可怜失败者」。",
+   "anchor": "You’re just a pathetic loser who writes poetry nobody will ever read.",
+   "start": 2225,
+   "end": 2294,
+   "ok": true
+  },
+  {
+   "fact": "翻到空白页后，他在纸顶写下 Ferris wheel 并划了两道下划线，作为要理清的第一件事。",
+   "anchor": "Ferris wheel, he scrawled at the top, underlining it twice.",
+   "start": 11364,
+   "end": 11423,
+   "ok": true
+  },
+  {
+   "fact": "他算过自己到西雅图才一年，但知道海面那样翻搅必须靠强风，而昨夜既无风暴也无风。",
+   "anchor": "He’d only been in Seattle for a year, but it didn't take a scientist or a local native to know that the ocean didn't writhe like that without the aid of powerful winds.",
+   "start": 14218,
+   "end": 14386,
+   "ok": true
+  },
+  {
+   "fact": "他打开手机浏览器搜「Mermaid, Seattle」，结果只有高价夜店和生日派对表演者的链接。",
+   "anchor": "Ethan brought up the search browser on his phone and paused, chewing his cheek before he typed: Mermaid, Seattle.",
+   "start": 16354,
+   "end": 16467,
+   "ok": true
+  },
+  {
+   "fact": "他记起两人的地点串：初遇在临 Elliott Bay 的 The Gray Gull，之后是 Pike Place Market、码头上的摩天轮、以及昨夜的海灯塔。",
+   "anchor": "Ethan had first met Evie that night at The Gray Gull, right on the water, overlooking Elliott Bay.",
+   "start": 15075,
+   "end": 15173,
+   "ok": true
+  },
+  {
+   "fact": "出门前他下定决心：不管 Evie 在隐瞒或在逃避什么，他都要查清并帮她。",
+   "anchor": "One thing was for sure, though—whatever Evie was hiding, whatever she was running from—he was going to find and help her.",
+   "start": 18581,
+   "end": 18702,
+   "ok": true
+  }
+ ]
+}

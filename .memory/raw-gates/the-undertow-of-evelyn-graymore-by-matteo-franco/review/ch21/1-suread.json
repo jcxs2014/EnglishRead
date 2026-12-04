@@ -1,0 +1,63 @@
+{
+ "book": "the-undertow-of-evelyn-graymore-by-matteo-franco",
+ "chapter": "ch21",
+ "text": "notes/books/novels/the-undertow-of-evelyn-graymore-by-matteo-franco/text/ch21_20_evelyn.txt",
+ "facts": [
+  {
+   "fact": "伊芙琳此前在码头吸食了一名正在给船上焦油封缝的蓝领工人的黑暗，他的记忆里有众多女性的性骚扰投诉和一个被他一提高嗓门就畏缩的妻子。",
+   "anchor": "The Blue-collar worker had been tending to his boat, a welcome change from the usual corporate assholes I’d been hunting lately.",
+   "start": 852,
+   "end": 980,
+   "ok": true
+  },
+  {
+   "fact": "伊森一路跑到派克市场赴约，原计划要冷静从容，结果提早到达并且气喘吁吁。",
+   "anchor": "So, my original plan was to be calm, cool, and casual, but then I told myself I am neither of those things.” He shrugged his shoulders and smiled. “So now I’m here early and out of breath.",
+   "start": 3378,
+   "end": 3566,
+   "ok": true
+  },
+  {
+   "fact": "伊森说自己只在西雅图住了一年，还没怎么探索过，他来自纽约，父亲因癌症去世后他才搬来。",
+   "anchor": "I’ve only been in Seattle for a year, and haven't really explored much.",
+   "start": 6341,
+   "end": 6412,
+   "ok": true
+  },
+  {
+   "fact": "伊森在房地产法律领域只做律师助理（paralegal）类的工作，CEO 的儿子普雷斯顿偶尔会叫他办事，他承认普雷斯顿有点混蛋。",
+   "anchor": "sometimes the CEO’s son, Preston, will ask me to do something. I guess my uh, drunken ramblings were correct, because he is a bit of a dick, honestly.",
+   "start": 13051,
+   "end": 13201,
+   "ok": true
+  },
+  {
+   "fact": "伊芙琳谎称伊森喝醉时提过威洛家的事，伊森相信了这个谎并假装回忆起来。",
+   "anchor": "“Uh, yeah, you mentioned it briefly. You were, uh, kind of…drunk.” I lied, my jaw clenched.",
+   "start": 12679,
+   "end": 12770,
+   "ok": true
+  },
+  {
+   "fact": "伊芙琳第一次向别人（也向自己）承认自己父亲是最近才去世的。",
+   "anchor": "“I also lost my Dad…pretty recently, actually.” The words spilled out.",
+   "start": 7276,
+   "end": 7346,
+   "ok": true
+  },
+  {
+   "fact": "在派克广场魔法店门口，伊森往投币算命机里塞了硬币，机器吐出写着“你的路穿过黑水，胜利与失去手挽手同行”的签。",
+   "anchor": "“Come on, it’ll be fun!” Ethan shoved the coins into the machine, standing back as it whirred to life.",
+   "start": 15199,
+   "end": 15301,
+   "ok": true
+  },
+  {
+   "fact": "伊芙琳抢过签文撕碎抛向空中，笑说是胡扯，催伊森回楼上；伊森回头看了算命机一眼，像听见了什么。",
+   "anchor": "Grabbing the fortune from his hand, I tore it up and threw the scraps into the air, forcing a playful smile.",
+   "start": 16234,
+   "end": 16342,
+   "ok": true
+  }
+ ]
+}
