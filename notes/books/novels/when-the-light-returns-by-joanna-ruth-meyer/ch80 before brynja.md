@@ -50,7 +50,7 @@ modified: "2026-12-05"
 
 > **原句 6:** "I think of Ballast helping me find my magic again, trusting me with everything that he was. I blink and see a vision of myself as I might have been if my father had never sent me to Daeros: cold and exultant, eager to take the gift the Prism Lady offers me, hungry to order the world according to my whims, and my whims alone. But that isn’t what I am. And it never will be. “Are you certain?” asks the Prism Lady again. I tremble before her, hope hot in my heart. “Yes.”"
 
-**中文理解**：她想起 Ballast 帮她重新找到魔法，把整个自己交给她信任。她一眨眼，看见一个可能的自己——如果父亲从没把她送去 Daeros：冷漠而狂喜，急于接受 Prism Lady 的礼物，渴望按自己的心意安排世界，只按自己的心意。可那不是她。也永远不会是。「你确定吗？」Prism Lady 又问。她在他面前发抖，心里烧着希望。「是。」
+**中文理解**：她想起 Ballast 帮她重新找到魔法，把整个自己交给她信任。她一眨眼，看见一个可能的自己——如果父亲从没把她送去 Daeros：冷漠而狂喜，急于接受 Prism Lady 的礼物，渴望按自己的心意安排世界，只按自己的心意。可那不是她。也永远不会是。「你确定吗？」Prism Lady 又问。她在她面前发抖，心里烧着希望。「是。」
 **关键词**：helping me find my magic / trusting me with everything / a vision of myself / cold and exultant / order the world according to my whims / that isn’t what I am / hope hot in my heart / Yes
 **为什么这样写**：这一块用「另一个自己」写选择：她看见的不是诱惑，是一个差一点成为的人。作者让「只按自己的心意」这句重复，因为那正是 Valrún 和 Kallias 的病。而「心里烧着希望」这个说法，把「说不」写成了热的东西——拒绝也可以是渴望。
 **读者视角提示**：记住那个冷漠的自己：她刚刚把她留在了花园里。
