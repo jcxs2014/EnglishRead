@@ -25,7 +25,7 @@ modified: "2026-12-04"
 
 **中文理解**：姐妹俩走到 Sans Souci 露台的边缘。"证明给我看，"Mrs. Watson 说，目光盯着远处 High Burrow 的雉堞屋顶，"证明你真的想让我们去你家。"
 
-**关键词**：`edge of the terrace`（露台边缘）、`Prove it`（证明给我看）、`crenellated roofline`（雉堞状屋顶轮廓）
+**关键词**：`terrace`（露台）、`Prove it`（证明给我看）、`crenellated roofline`（雉堞状屋顶轮廓）
 
 **为什么这样写**：地点选在"露台边缘"，两人站在界内与界外的分界线上说话，姿态本身就是谈判。`Prove it` 短得像挑衅，后面却补了一句完整解释——她要的不是口头保证，而是可验证的行动。远处 `crenellated` 的屋顶像城堡，提醒读者 High Burrow 不是普通的邻居宅子，而是一个有城墙、有规矩的地方。
 

@@ -168,7 +168,7 @@ modified: "2026-12-04"
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
 | **beg off** | 婉言推辞、告假 | “I’ll also beg off,” said Reginald Carstairs abruptly. |
-| **disgorge** | （车辆）吐出、卸下（乘客） | another vehicle disgorging its passengers. |
+| **disgorging** | （车辆）吐出、卸下（乘客） | another vehicle disgorging its passengers. |
 | **hackles** | 怒气、警觉（raise someone’s hackles 激怒某人） | enough to raise Mrs. Watson’s brows—and hackles. |
 | **unkempt** | 不修边幅的、邋遢的 | the old and unmindful only came across as varying degrees of unkempt. |
 | **steel oneself** | 硬起心肠、做好准备 | Mrs. Watson pressed her lips together, steeling herself. |

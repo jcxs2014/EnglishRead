@@ -61,7 +61,7 @@ modified: "2026-12-04"
 
 **中文理解**：帆船已驶过大小 Hangman 崖，横过一片僻静海滩前的水域。在俯瞰海滩的悬崖边缘，站着一个穿白裙的纤细身影；裙摆在风里翻动，绿色腰带的长端蜿蜒飘起。
 
-**关键词**：`conical outcrops`（锥形岩崖）、`secluded beach`（僻静海滩）、`precipice`（悬崖边缘）、`sinuously`（蜿蜒地）
+**关键词**：`Great and Little Hangman`（大小 Hangman 崖）、`secluded beach`（僻静海滩）、`precipice`（悬崖边缘）、`sinuously`（蜿蜒地）
 
 **为什么这样写**：先写崖，再写人，人的位置被放在"边缘"上——`precipice` 不只是地形，也是这章关系的写照。白裙与绿腰带在整片褐色海崖上异常醒目，作者却偏不写脸，只让望远镜挡住它。读者和船上的人一样，只能看见一个姿态。
 
