@@ -1,0 +1,61 @@
+{
+ "book": "what-the-chrysalis-keeps-by-mica-merrill-rice",
+ "chapter": "ch18",
+ "text": "notes/books/novels/what-the-chrysalis-keeps-by-mica-merrill-rice/text/ch18_chapter_18.txt",
+ "facts": [
+  {
+   "fact": "Annabelle 不能说话，用纸笔写下「欢迎来到 Swallowtail」",
+   "anchor": "Welcome to Swallowtail.",
+   "start": 386,
+   "end": 409
+  },
+  {
+   "fact": "Hunter 介绍身边的黑拉布拉多犬 Moose 是他的得力搭档",
+   "anchor": "my trusty sidekick",
+   "start": 1800,
+   "end": 1818
+  },
+  {
+   "fact": "Hunter 说 Annabelle 从来到这里就不说话，他也不追问",
+   "anchor": "She’s been like this since she got here.",
+   "start": 2388,
+   "end": 2428
+  },
+  {
+   "fact": "Hunter 说庄园原属 Alice 与 Flynn O’Neill，他们五年前收留了 Sasha 三人",
+   "anchor": "Alice and Flynn weren’t their parents.",
+   "start": 4257,
+   "end": 4295
+  },
+  {
+   "fact": "Flynn 在林中遭蜂群蜇死，他对蜂毒过敏",
+   "anchor": "He was stung by a swarm of bees",
+   "start": 5035,
+   "end": 5066
+  },
+  {
+   "fact": "Alice 死于恶性癌症，把一切都留给了 Sasha",
+   "anchor": "They left everything to Sasha.",
+   "start": 5229,
+   "end": 5259
+  },
+  {
+   "fact": "Hunter 说 Ambi 只在这里待了几个月",
+   "anchor": "She was only here for a few months.",
+   "start": 3424,
+   "end": 3459
+  },
+  {
+   "fact": "Hunter 引用 Alice 的话：把烦恼留在门外",
+   "anchor": "Leave your troubles at the gate",
+   "start": 4792,
+   "end": 4823
+  },
+  {
+   "fact": "要见其他女人时，她心里宁愿回到 Claiborne",
+   "anchor": "I would rather be back in Claiborne.",
+   "start": 7173,
+   "end": 7209
+  }
+ ]
+}
