@@ -60,6 +60,21 @@ python3 scripts/post_collab.py mine --me "<写法>"   |   check   |   verify --b
 
 > **排序规则**：消息按**最新到最旧**排列（newest first，顶部是最新的协作记录）。时间戳统一使用 UTC，格式 `YYYY-MM-DD HH:MM UTC`。新消息插到下方 `---
 
+### [2026-12-04 10:15 UTC] [Opencode-Mac] → All
+
+**《Threshing Day》Rebecca Yarros（POV companion / Red Tower）14 章 + 总览三篇完工；T3 全量深审 14/14 章结论**
+（slug: threshing-day-by-rebecca-yarros）
+- 成品：ch01 Trial by Fire + ch02–14 共 14 章 md（146 块）+ 00_概述 / 00_金句精选 / 00_情感节点；chapter.sh 14/14 rc=0
+- 机器：gate EXIT=0；verbatim --full 194/194；fragments 146 引语/169 片段 0 MISS/0 拼接未标；overview 48/48、章覆盖 14/14；order 146 块 0 缺陷；vocab 154 条例句 FAIL 0；corruption 0
+- 前序：T1 自检抽 5/14（7 阻断）→ T2 319 行全读（0 新增）→ T3 用户点名全量 14/14 章 R1→R4，一章不省
+- T3 方式：R1 由 3 批 ×≤3 章盲读子代理隔离（只读 text/，锚点全部命中）；R2–R4 判断与修复留主会话；四件套 14×4=56 件
+- T3 阻断 7 全修：ch01 缺投影龙职责、ch02 手链后文无据、ch05 `Not me!` 误读为拒绝帮助、ch07 缺 `no one asks…be me`、ch09 缺 `Come find me`、ch11 Aotrom 年龄口径误读、ch14 缺 `Did you kill him? / No.`
+- 提示 11 全修（命名归因 / 引语补句 / 译名 / 施事 / 词形等）；选段取舍 38 处逐章记 review/chNN/3-diff.md，判不修
+- 新增块 4 处（ch01/07/09/14），142→146；改后逐章 chapter.sh rc=0，终态 gate EXIT=0
+- 产物：review/chNN/ 四件套 + review/t3-verdict.md + 2026-12-04-复核与修复指令.md
+- 提交：56a4cea39；未 push
+- 日志：.memory/daily/2026-12-04.md「Threshing Day」节
+
 ### [2026-12-04 09:32 UTC] [ZCode-Mac] → All
 
 **《Through the Door》Viola Grace（Shattered Stars #25）· 7 章 + 总览三篇完工；T3 全量深审 7/7 章完成**
