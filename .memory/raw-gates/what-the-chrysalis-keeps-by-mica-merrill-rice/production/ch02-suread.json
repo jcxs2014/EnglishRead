@@ -1,0 +1,55 @@
+{
+ "book": "what-the-chrysalis-keeps-by-mica-merrill-rice",
+ "chapter": "ch02",
+ "text": "notes/books/novels/what-the-chrysalis-keeps-by-mica-merrill-rice/text/ch02_chapter_2.txt",
+ "facts": [
+  {
+   "fact": "Imogen 在地板上的床垫醒来，Mabel 睡在走廊另一头的房间",
+   "anchor": "the mattress that lives on the floor",
+   "start": 90,
+   "end": 126
+  },
+  {
+   "fact": "她的房间墙皮剥落、地板翘起，唯一一扇窗的玻璃有个棒球大的洞",
+   "anchor": "the baseball-sized hole in one of the glass panes",
+   "start": 548,
+   "end": 597
+  },
+  {
+   "fact": "她替 Mabel 注射毒品，这是她换取住处的条件",
+   "anchor": "This was the deal I made to live here.",
+   "start": 1127,
+   "end": 1165
+  },
+  {
+   "fact": "她从橱柜拿出快克，在借来的勺子上加热液化",
+   "anchor": "pull the vial of crack from the cupboard",
+   "start": 1352,
+   "end": 1392
+  },
+  {
+   "fact": "针头扎进静脉、推完药液后，Mabel 眼珠翻白瘫进塑料椅",
+   "anchor": "Her eyes roll back into her head",
+   "start": 3357,
+   "end": 3389
+  },
+  {
+   "fact": "Claiborne 被叫作鬼镇，实际住着无家可归的毒品与酒精成瘾者",
+   "anchor": "This town is home to the unhoused drug and alcohol addicts.",
+   "start": 4184,
+   "end": 4243
+  },
+  {
+   "fact": "她承认杀了人、再有机会还会做，真正的悔恨是那样离开妹妹",
+   "anchor": "the regret I carry isn’t about him, it’s leaving my sister the way I did.",
+   "start": 4476,
+   "end": 4549
+  },
+  {
+   "fact": "她走到森林入口不回头——自从尸体被发现后没人会跟她进去",
+   "anchor": "Not since they found the body.",
+   "start": 5009,
+   "end": 5039
+  }
+ ]
+}
