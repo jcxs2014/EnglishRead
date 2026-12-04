@@ -1,0 +1,56 @@
+{
+ "book": "through-the-door-by-viola-grace",
+ "chapter": "ch06",
+ "text": "notes/books/novels/through-the-door-by-viola-grace/text/ch06_chapter_6.txt",
+ "facts": [
+  {
+   "fact": "Devran 提出让她当助手五天后，Aya 来到离开地球后的第一个集市，Devran 随行。",
+   "anchor": "Five days after he mentioned becoming his assistant, she was looking around her first marketplace since leaving Earth. Devran was with her",
+   "start": 13,
+   "end": 151
+  },
+  {
+   "fact": "一名女子在集市向 Devran 行礼并欢迎他到 Nassis，Devran 回称她为 Kazi 的化身 Tiffany。",
+   "anchor": "Tiffany, avatar of Kazi, thank you for the welcome.",
+   "start": 1454,
+   "end": 1505
+  },
+  {
+   "fact": "Tiffany 说申诉需用法定姓名；Aya 报出本名 Amaya，说明日常称 Aya。",
+   "anchor": "Amaya. But I answer to Aya.",
+   "start": 2758,
+   "end": 2785
+  },
+  {
+   "fact": "Tiffany 解释自己眼白时是 Kazi 借她的眼睛在看，机制如屏幕共享，她仍能看见。",
+   "anchor": "Yes, it is just like screen sharing. He sees, and he watches.",
+   "start": 2938,
+   "end": 2999
+  },
+  {
+   "fact": "Kazi 把 Aya 缺乏通讯或终端、被禁闭、四年无休列为酷刑。",
+   "anchor": "Her lack of communication or a terminal were classified under torture, as were the confinement and lack of days off over four years.",
+   "start": 16804,
+   "end": 16936
+  },
+  {
+   "fact": "Kazi 判 station 交出未来 30 年总收入的 60% 作为赔偿。",
+   "anchor": "Sixty percent of the station’s gross income over the next thirty years.",
+   "start": 18134,
+   "end": 18205
+  },
+  {
+   "fact": "Devran 报称另有 2 名 Terran 成为 soother，分处两个 peacekeeper 训练中心。",
+   "anchor": "Two more Terrans became soothers and are in two peacekeeper training centres on different worlds.",
+   "start": 18620,
+   "end": 18717
+  },
+  {
+   "fact": "Devran 定在 Siloven 行程结束后开始改造 Aya；她要先以接近人类的状态过一阵。",
+   "anchor": "After Siloven. She wants to be mostly human for a while. After she finishes there, we will start the change.",
+   "start": 20189,
+   "end": 20297
+  }
+ ],
+ "source": "T3 R1 盲读子代理（只读 text/，未开 md）"
+}
