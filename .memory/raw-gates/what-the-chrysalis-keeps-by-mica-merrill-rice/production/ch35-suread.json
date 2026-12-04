@@ -1,0 +1,61 @@
+{
+ "book": "what-the-chrysalis-keeps-by-mica-merrill-rice",
+ "chapter": "ch35",
+ "text": "notes/books/novels/what-the-chrysalis-keeps-by-mica-merrill-rice/text/ch35_chapter_35.txt",
+ "facts": [
+  {
+   "fact": "她在 Hazel 的房间醒来，不记得自己怎么进来的",
+   "anchor": "a room I don’t remember entering",
+   "start": 159,
+   "end": 191
+  },
+  {
+   "fact": "队列里 Hazel 的位置空着",
+   "anchor": "An empty space is open where Hazel should be.",
+   "start": 1638,
+   "end": 1683
+  },
+  {
+   "fact": "Sasha 追问昨夜发生了什么、Hazel 在哪",
+   "anchor": "Where is Hazel?",
+   "start": 2301,
+   "end": 2316
+  },
+  {
+   "fact": "她们被带到 Sanctuary 后面的石屋地窖",
+   "anchor": "a stone building just past the Sanctuary",
+   "start": 5486,
+   "end": 5526
+  },
+  {
+   "fact": "地窖里横梁两端各垂着一条铁链",
+   "anchor": "a set of chains suspended on either end",
+   "start": 5697,
+   "end": 5736
+  },
+  {
+   "fact": "Sasha 递给她一个黑盒子，盒里是一条黑皮带",
+   "anchor": "Have you never seen a gift before?",
+   "start": 6323,
+   "end": 6357
+  },
+  {
+   "fact": "Sasha 让 Sevrin 背诵第一条规则",
+   "anchor": "Sevrin, please state the first rule.",
+   "start": 9247,
+   "end": 9283
+  },
+  {
+   "fact": "Sasha 每念一条规则就抽一鞭，血透出 Sevrin 的白衬衫",
+   "anchor": "Strips of blood seep through Sevrin’s white shirt.",
+   "start": 10111,
+   "end": 10161
+  },
+  {
+   "fact": "Tatum 离开时在她耳边说「不用谢」",
+   "anchor": "You’re welcome",
+   "start": 10552,
+   "end": 10566
+  }
+ ]
+}
