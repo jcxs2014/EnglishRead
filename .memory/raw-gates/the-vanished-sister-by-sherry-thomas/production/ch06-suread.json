@@ -1,0 +1,67 @@
+{
+ "book": "the-vanished-sister-by-sherry-thomas",
+ "chapter": "ch06",
+ "text": "notes/books/mystery-thriller/the-vanished-sister-by-sherry-thomas/text/ch06_chapter_five.txt",
+ "facts": [
+  {
+   "fact": "早餐时 Mr. Carstairs 宣布 Mrs. Albright 即将到访。",
+   "anchor": "I’ve just received word from Mrs. Albright",
+   "start": 2296,
+   "end": 2338
+  },
+  {
+   "fact": "听到 Mrs. Albright 的名字，Mrs. Carstairs 的神情变了，夫妻间的气氛沉下来。",
+   "anchor": "the tension between the two acquired a darker undertone",
+   "start": 2472,
+   "end": 2527
+  },
+  {
+   "fact": "Mrs. Albright 是已故的第一位 Mrs. Carstairs 的表亲，旅居海外多年，经 Mr. Carstairs 建议在附近租屋。",
+   "anchor": "cousin to the late Mrs. Carstairs",
+   "start": 2807,
+   "end": 2840
+  },
+  {
+   "fact": "Reginald 以照顾不适的 Emaline 为由留下，目光却追随离席的 Rebecca。",
+   "anchor": "his gaze followed her out of the conservatory",
+   "start": 3721,
+   "end": 3766
+  },
+  {
+   "fact": "姐妹俩的祖父只是副牧师，住在牧师宅；他死后姐妹俩将成孤儿。",
+   "anchor": "only the curate",
+   "start": 4269,
+   "end": 4284
+  },
+  {
+   "fact": "Justina 宣布周一离开，去 Spalding 做贵妇人的伴侍。",
+   "anchor": "a position as a lady’s companion in Spalding",
+   "start": 7727,
+   "end": 7771
+  },
+  {
+   "fact": "Justina 计划三十岁前攒钱开一间供年轻女子住的寄宿舍，并邀 Joanna 合伙。",
+   "anchor": "open a lodging house for young women",
+   "start": 8276,
+   "end": 8312
+  },
+  {
+   "fact": "Justina 警告：Joanna 一旦当演员，她们就不再是姐妹。",
+   "anchor": "we’ll no longer be sisters",
+   "start": 10516,
+   "end": 10542
+  },
+  {
+   "fact": "Justina 撤回在母亲临终前许下的照顾妹妹的承诺，说 Joanna 从此得靠自己。",
+   "anchor": "today I retract my promise",
+   "start": 17320,
+   "end": 17346
+  },
+  {
+   "fact": "Justina 对 Joanna 说：这栋宅子里没有人是安全的。",
+   "anchor": "Nobody is safe in this house",
+   "start": 18468,
+   "end": 18496
+  }
+ ]
+}
