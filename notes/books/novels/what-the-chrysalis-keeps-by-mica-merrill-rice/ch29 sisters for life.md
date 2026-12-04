@@ -52,7 +52,7 @@ modified: "2026-12-04"
 
 **中文理解**：「他说有一天要娶我！啊啊啊！」……「如果一个男人还插在你身体里的时候在你耳边说想娶你，我告诉你，他满嘴放屁。他大概对每个人都这么说。」
 **关键词**：gonna marry me / while he’s still inside you / he’s full of shit / says that to everyone
-**为什么这样写**：Hazel 的婚约幻想与 Sevrin 的拆穿是全章最残忍的对照：一个把交易当爱情，一个把真相当刀子。Sevrin 说这话时自己刚和同一个男人睡过，所以她的「劝告」既是真的，也是自保——她要 Hazel 别当真，好让自己不必内疚。
+**为什么这样写**：Hazel 的婚约幻想与 Sevrin 的拆穿是全章极残忍的对照：一个把交易当爱情，一个把真相当刀子。Sevrin 说这话时自己刚和同一个男人睡过，所以她的「劝告」既是真的，也是自保——她要 Hazel 别当真，好让自己不必内疚。
 **读者视角提示**：记住「full of shit」：这句话的说话人自己也在这个谎言里，后面会反噬。
 
 > **原句 7:** "Mackenzie hands the straw to me and I take it with tentative fingers. … I close my eyes and inhale. … “Welcome, sister,” Sevrin says. … “Sisters for life!” … And for the first time since I left Taryn, I allow my guilt to fly away. Even if only for a moment."

@@ -1,0 +1,328 @@
+{
+  "chapter": 29,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/what-the-chrysalis-keeps-by-mica-merrill-rice/ch29 sisters for life.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/what-the-chrysalis-keeps-by-mica-merrill-rice/text/ch29_chapter_29.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "“I saw you coming out of the woods today. I heard you fucking Jayden.” I get up from the bed. “What would Hazel do if sh",
+          "ok": true,
+          "pos": 760
+        },
+        {
+          "text": "She stalks off toward the bathroom and mutters, “At least I didn’t murder someone.”",
+          "ok": true,
+          "pos": 1027
+        }
+      ],
+      "words": 43
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "My pulse quickens and nostrils flare as the truth smacks me in the face. She went through my things",
+          "ok": true,
+          "pos": 1981
+        },
+        {
+          "text": "“Where is my goddamn phone?”",
+          "ok": true,
+          "pos": 2211
+        },
+        {
+          "text": "“Calm down,” she says, pulling it out of her shirt pocket. “I’ve got it right here. I told you, your secret is safe with",
+          "ok": true,
+          "pos": 2238
+        }
+      ],
+      "words": 51
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "“Or what?”",
+          "ok": true,
+          "pos": 2548
+        },
+        {
+          "text": "“Or I’ll kill you, too.”",
+          "ok": true,
+          "pos": 2557
+        },
+        {
+          "text": "“By day you follow the rules. By night, you become one of us.” She smacks my ass on her way out",
+          "ok": true,
+          "pos": 3274
+        }
+      ],
+      "words": 30
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "Me: i don’t fit in here",
+          "ok": true,
+          "pos": 3971
+        },
+        {
+          "text": "Me: everyone parties and i made a promise to myself that i wouldn’t do that again after i saw you. i’m sorry for fucking",
+          "ok": true,
+          "pos": 4050
+        }
+      ],
+      "words": 52
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "I inhale and exhale sharply as I open the door to meet the ladies in the living room, knowing there is no turning back",
+          "ok": true,
+          "pos": 4535
+        },
+        {
+          "text": "“You said I wouldn’t make it here if I didn’t, right? I guess I’m choosing my sisters,” I say, fingers crossed behind my",
+          "ok": true,
+          "pos": 4904
+        }
+      ],
+      "words": 49
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "“He said he’s gonna marry me one day! Eeeek!”",
+          "ok": true,
+          "pos": 6157
+        },
+        {
+          "text": "“If a man whispers in your ear that he wants to marry you while he’s still inside you, I can tell you, he’s full of shit",
+          "ok": true,
+          "pos": 7116
+        }
+      ],
+      "words": 42
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "Mackenzie hands the straw to me and I take it with tentative fingers",
+          "ok": true,
+          "pos": 8827
+        },
+        {
+          "text": "I close my eyes and inhale",
+          "ok": true,
+          "pos": 8978
+        },
+        {
+          "text": "“Welcome, sister,” Sevrin says",
+          "ok": true,
+          "pos": 9610
+        },
+        {
+          "text": "“Sisters for life!”",
+          "ok": true,
+          "pos": 9700
+        },
+        {
+          "text": "And for the first time since I left Taryn, I allow my guilt to fly away. Even if only for a moment",
+          "ok": true,
+          "pos": 9954
+        }
+      ],
+      "words": 52
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 50,
+        "关键词": 0,
+        "为什么这样写": 62,
+        "读者视角提示": 24
+      },
+      "cjk_ratio": {
+        "中文理解": 0.61,
+        "关键词": 0.0,
+        "为什么这样写": 0.79,
+        "读者视角提示": 0.39
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 53,
+        "关键词": 0,
+        "为什么这样写": 58,
+        "读者视角提示": 22
+      },
+      "cjk_ratio": {
+        "中文理解": 0.62,
+        "关键词": 0.0,
+        "为什么这样写": 0.63,
+        "读者视角提示": 0.88
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 39,
+        "关键词": 0,
+        "为什么这样写": 77,
+        "读者视角提示": 25
+      },
+      "cjk_ratio": {
+        "中文理解": 0.58,
+        "关键词": 0.0,
+        "为什么这样写": 0.65,
+        "读者视角提示": 0.46
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 61,
+        "关键词": 0,
+        "为什么这样写": 79,
+        "读者视角提示": 17
+      },
+      "cjk_ratio": {
+        "中文理解": 0.85,
+        "关键词": 0.0,
+        "为什么这样写": 0.63,
+        "读者视角提示": 0.38
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 58,
+        "关键词": 0,
+        "为什么这样写": 68,
+        "读者视角提示": 18
+      },
+      "cjk_ratio": {
+        "中文理解": 0.83,
+        "关键词": 0.0,
+        "为什么这样写": 0.88,
+        "读者视角提示": 0.39
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 55,
+        "关键词": 0,
+        "为什么这样写": 76,
+        "读者视角提示": 23
+      },
+      "cjk_ratio": {
+        "中文理解": 0.82,
+        "关键词": 0.0,
+        "为什么这样写": 0.7,
+        "读者视角提示": 0.61
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 58,
+        "关键词": 0,
+        "为什么这样写": 78,
+        "读者视角提示": 26
+      },
+      "cjk_ratio": {
+        "中文理解": 0.57,
+        "关键词": 0.0,
+        "为什么这样写": 0.76,
+        "读者视角提示": 0.72
+      }
+    }
+  ],
+  "form": {
+    "h1": "29. Chapter 29",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 7,
+    "block_median": 6,
+    "block_range": [
+      4,
+      9
+    ],
+    "profile": "novels",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 7,
+    "quote_long": 0,
+    "segments": 19,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 1957,
+    "block_target": [
+      4,
+      6
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 48 章中位 6、最高 9（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

@@ -17,7 +17,7 @@ modified: "2026-12-04"
 
 **中文理解**：跟 Sasha 那场激烈的谈话之后，她没心情跟任何人相处，只想回房间找点安宁。……她不能永远留在这里，可现在又没有别处可去；挫败感钳住她。她唯一的救星是 Hunter。
 **关键词**：seek solace / anywhere else to go / Defeat clamps down / only saving grace
-**为什么这样写**：开篇三句把处境说尽：不想留、无处去、被挫败压住。「clamps down」这个动词有机械感，像夹具，说明她的困境不是情绪，是结构。最后把 Hunter 抬成「唯一的救星」，也为她后面冒险去温室提供了动机。
+**为什么这样写**：开篇几句把处境说尽：不想留、无处去、被挫败压住。「clamps down」这个动词有机械感，像夹具，说明她的困境不是情绪，是结构。最后把 Hunter 抬成「唯一的救星」，也为她后面冒险去温室提供了动机。
 **读者视角提示**：记住「only saving grace」：她在这座庄园里唯一不带算计的关系，就是和 Hunter 的。
 
 > **原句 2:** "When everyone disperses for the day, I take a different path out to the Sanctuary—this is what they call the greenhouse where Sasha spends most her time. If I’m going to stay here, even for a little while, I need to smooth out the atmosphere between us."
@@ -45,7 +45,7 @@ modified: "2026-12-04"
 
 **中文理解**：她想起 Mabel，想起她给自己的爱。非血缘的家庭之爱与血缘之爱一样深；如果 Mabel 名下有哪怕一毛钱，她确信她也会给自己——至少她愿意这么相信。这比她的亲生父亲强多了。
 **关键词**：Found family love / as profound as blood family / a dime to her name / more than I can say for my own father
-**为什么这样写**：这段是全书对「家」最温柔的一次定义，也解释了 Imogen 为什么会在 Swallowtail 动摇：她不是被规矩说服，是被「有人愿意把最后一点东西给你」这件事打动。末句对亲生父亲的比较很轻，却把她全部的家庭创伤压进去。
+**为什么这样写**：这段是全书对「家」极温柔的一次定义，也解释了 Imogen 为什么会在 Swallowtail 动摇：她不是被规矩说服，是被「有人愿意把最后一点东西给你」这件事打动。末句对亲生父亲的比较很轻，却把她全部的家庭创伤压进去。
 **读者视角提示**：记住「a dime」：这份「愿意给」的标准，会成为她判断 Swallowtail 里谁是真心的尺子。
 
 > **原句 6:** "A few moments later, Sevrin emerges tucking in her shirt. … Sevrin?! … If Hazel found out that Sevrin was fucking Jayden, she would be furious."

@@ -31,7 +31,7 @@ modified: "2026-12-04"
 
 **中文理解**：「如果你弱到无法在这里生存，你在这里绽放的旅程就会结束。」……让她不安的不是这句话的内容，而是她说得如此轻松——仿佛死亡是 Swallowtail 流程的一部分，被接受、被合理化。
 **关键词**：too weak to survive / your journey to blossom / the ease with which she said it / Accepted. Justified
-**为什么这样写**：「blossom」是 Sasha 的招牌词，把死亡包在园艺比喻里；「your journey will come to an end」听起来像毕业，实际是处决。三个单词句「Accepted. Justified.」像判词的三下盖章，节奏就是本章最冷的地方。
+**为什么这样写**：「blossom」是 Sasha 的招牌词，把死亡包在园艺比喻里；「your journey will come to an end」听起来像毕业，实际是处决。两个单词句「Accepted. Justified.」像判词的两下盖章，节奏就是本章最冷的地方。
 **读者视角提示**：记住「blossom」：这个词后面每一次出现，都带着这条死亡注解。
 
 > **原句 4:** "“You have a long way to go before you reach that level. One night of partying does not mean you get to be part of our circle.” She walks away without another word, leaving me there bewildered."
