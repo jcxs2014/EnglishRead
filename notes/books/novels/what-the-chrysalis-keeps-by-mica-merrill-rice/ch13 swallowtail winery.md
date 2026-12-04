@@ -52,7 +52,7 @@ modified: "2026-12-04"
 
 **中文理解**：Sasha 说：这一个跟其他不一样，你确定要她？Tatum 答：我发现她时，她手臂上还挂着一支针；她缺了牙。Imogen 会意地露出一个没牙的笑——多亏昨晚那场拳。
 **关键词**：doesn’t look like the others / a needle dangling / missing teeth / a toothless smile
-**为什么这样写**：三个人当场完成一次交易：Sasha 质疑货品，Tatum 列出「卖点」（针、缺牙），Imogen 配合展示。她的伤被当成入场券，这是全书最屈辱的一幕，却写得像面试。「On cue」三个字尤其冷：她连笑都开始听指令。
+**为什么这样写**：三个人当场完成一次交易：Sasha 质疑货品，Tatum 列出「卖点」（针、缺牙），Imogen 配合展示。她的伤被当成入场券，这是全书最屈辱的一幕，却写得像面试。「On cue」两个词尤其冷：她连笑都开始听指令。
 **读者视角提示**：记住「missing teeth」这个谎——它一半是真的；真假混着说，是 Tatum 教她的第一课。
 
 > **原句 7:** "“Red, is it? Fine. I am Sasha. I run Swallowtail. Tatum may have mentioned this is invite only. The women here work to earn their permanent place. They seek guidance. They strive to be refined women. Women that will help make this a well-respected and lucrative establishment. To be here is an honor and a privilege.” … My pet."

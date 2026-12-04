@@ -52,7 +52,7 @@ modified: "2026-12-04"
 
 **中文理解**：片刻之后，Sevrin 从树林里出来，正在把衬衫塞回裤腰。……Sevrin？！……要是 Hazel 知道 Sevrin 跟 Jayden 搞在一起，她会气疯。
 **关键词**：Sevrin emerges / tucking in her shirt / Sevrin?! / Hazel found out
-**为什么这样写**：转折只用三个字：「Sevrin?!」——问号与感叹号一起用，说明她的震惊和不祥预感同时到。前一段刚看见 Hazel 与 Jayden，这一段换成 Sevrin，读者和她一起完成推理：这不是偷情，是共享同一个男人。
+**为什么这样写**：转折只用一个词：「Sevrin?!」——问号与感叹号一起用，说明她的震惊和不祥预感同时到。前一段刚看见 Hazel 与 Jayden，这一段换成 Sevrin，读者和她一起完成推理：这不是偷情，是共享同一个男人。
 **读者视角提示**：记住这个先后顺序：Hazel 先出来，Sevrin 后出来，说明 Sevrin 知道 Hazel 的事。
 
 > **原句 7:** "I need a spot at the table to play the game at Swallowtail. And whatever is happening between Sevrin and Jayden, may be the very thing I need to claim my position here. I have nothing to lose. … Two can play the bitch game. And I’ve just earned my first player’s chip."

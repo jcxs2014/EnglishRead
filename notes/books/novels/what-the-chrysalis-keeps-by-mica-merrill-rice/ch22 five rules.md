@@ -38,7 +38,7 @@ modified: "2026-12-04"
 
 **中文理解**：Sasha 宣布：女士们，我要向你们介绍我们最新的获救者。……获救？她咬紧牙关：我从未要求被拯救。
 **关键词**：our newest rescue / I clench my jaw / I never asked to be saved
-**为什么这样写**：Sasha 用「rescue」定义她，等于把绑架说成恩典；Imogen 的反驳只有九个词，却说清了全部立场。「clench my jaw」是她在不能开口时的标准反应——身体替她说话。
+**为什么这样写**：Sasha 用「rescue」定义她，等于把绑架说成恩典；Imogen 的反驳只有六个词，却说清了全部立场。「clench my jaw」是她在不能开口时的标准反应——身体替她说话。
 **读者视角提示**：记住「rescue」这个词：全书都在检验谁有资格说自己在救人。
 
 > **原句 5:** "“My name is Mackenzie. The first rule is do as you’re told.” … “I am Raven, and the second rule is loyalty above all.” … “I’m Hazel. The third rule is that our secrets stay buried behind these gates.” … “Sevrin is my name. Strength is beauty. Weakness is death.”"

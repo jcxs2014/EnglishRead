@@ -17,7 +17,7 @@ modified: "2026-12-04"
 
 **中文理解**：一段尴尬的沉默守在她和 Annabelle 之间。跟一个不说话的女人能说什么？她本来就不擅长任何对话，这次也一样——从小处开始。……Annabelle 把记事本递给她，等着。上面写着：「欢迎来到 Swallowtail。」
 **关键词**：An awkward silence / a woman who doesn’t speak / completely inept / Welcome to Swallowtail
-**为什么这样写**：Imogen 的社交焦虑被写成一句自嘲（inept at conversations of any kind），这在一个能徒手打死人的角色身上很少见。Annabelle 的回应只有四个字，却是全章唯一不带算计的欢迎——用笔写出来的礼貌，比 Sasha 的任何话都更有人味。
+**为什么这样写**：Imogen 的社交焦虑被写成一句自嘲（inept at conversations of any kind），这在一个能徒手打死人的角色身上很少见。Annabelle 的回应只有三个词，却是全章唯一不带算计的欢迎——用笔写出来的礼貌，比 Sasha 的任何话都更有人味。
 **读者视角提示**：记住「Welcome to Swallowtail」：这是全章唯一的好意，也是唯一没有附加条件的一句。
 
 > **原句 2:** "At the second to last row, a man is crouched, pruning the foliage. The black lab next to him trots over to me and Annabelle, tail wagging in friendly acceptance. … “This here is Moose, my trusty sidekick.”"
@@ -52,7 +52,7 @@ modified: "2026-12-04"
 
 **中文理解**：Flynn 在树林里被一群蜜蜂蜇了，他对蜂毒过敏；那之后 Alice 很依赖这些女孩，后来查出恶性癌症，两年前去世，把一切都留给了 Sasha。
 **关键词**：stung by a swarm of bees / was allergic / leaned on the girls / left everything to Sasha
-**为什么这样写**：两个死亡、一份遗产、三个受益人，用不到四十个字说完。信息越平常，读者的警觉越高：蜂蜇是意外，癌症是病，可两件事都恰好让三个女人更靠近产业，最后「everything」归了 Sasha。作者不评价，只让事实排队。
+**为什么这样写**：两个死亡、一份遗产、三个受益人，用四十四个词说完。信息越平常，读者的警觉越高：蜂蜇是意外，癌症是病，可两件事都恰好让三个女人更靠近产业，最后「everything」归了 Sasha。作者不评价，只让事实排队。
 **读者视角提示**：记住「everything」：这份遗产是 Swallowtail 的合法外壳，也是所有罪的起点。
 
 > **原句 7:** "A restless energy swirls in the air as I head toward the house with Tatum. Panic begins to tap at my heart knowing it’s time to meet the women who I will be living with and, despite everything, I would rather be back in Claiborne."

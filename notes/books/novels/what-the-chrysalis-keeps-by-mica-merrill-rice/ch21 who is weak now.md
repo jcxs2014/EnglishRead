@@ -38,7 +38,7 @@ modified: "2026-12-04"
 
 **中文理解**：怒火取代了疼痛；她拍开 Kitty 的手，把手伸向那把刀，在床上扭身。Mr. Gray 的眼睛因困惑睁大。……Kitty 扑过来，她把刀捅进她的腹部，看着她倒下。
 **关键词**：Rage replaces pain / swat Kitty’s hand away / Mr. Gray’s eyes are wide / drive the knife through her stomach
-**为什么这样写**：四个动作干净利落：拍开、伸手、扭身、捅。没有一句犹豫，也没有一句道德判断——在 Fiona 的叙述里，暴力是算术，不是伦理。「Rage replaces pain」这五个词说明她的转换机制：疼痛被她直接兑换成攻击性。
+**为什么这样写**：四个动作干净利落：拍开、伸手、扭身、捅。没有一句犹豫，也没有一句道德判断——在 Fiona 的叙述里，暴力是算术，不是伦理。「Rage replaces pain」这三个词说明她的转换机制：疼痛被她直接兑换成攻击性。
 **读者视角提示**：记住她的反应速度：受伤越重，出手越准，这是她在拳台与童年里练出来的。
 
 > **原句 5:** "“On your knees.” My voice is steady. He looks at me dumbfounded and trembling. “I said, get on your goddamn knees.” … And I pull. … The power of the gun rattles my body. The shot lands just below his clavicle, knocking him backward. I squeeze the trigger again, the second bullet silencing his scream."

@@ -10,7 +10,7 @@ modified: "2026-12-04"
 - **情感弧线位置**：落地章：三个幸存者和一条狗走出森林；创伤没有消失，但不再被独自藏着。
 - **Tropes 兑现/反转**：走出地牢 trope 兑现；反转是「获救」的方向——她进门时以为要收尸，结果是对方还活着。
 - **人物弧线**：Imogen：从「我不会把任何东西留在身后」的执念，到承认有些东西必须留下；她的成长不是伤口愈合，而是学会带着伤口说话。
-- **叙事手法**：全章极短，几乎全用环境动作推进（门闩、雾、雨）；情绪高点放在「We made it」四个词；结尾以书的题眼收束，把「chrysalis」第一次完整解释。
+- **叙事手法**：全章极短，几乎全用环境动作推进（门闩、雾、雨）；情绪高点放在「We made it」三个词；结尾以书的题眼收束，把「chrysalis」第一次完整解释。
 
 ## 精读
 > **原句 1:** "Annabelle and I crash into each other, hugging tightly. I pull back and we stare at one another. A somber silence casts a pall around us. … Annabelle shuts the cellar door, driving the bolt home one last time."
@@ -38,7 +38,7 @@ modified: "2026-12-04"
 
 **中文理解**：「你们做到了。」……「我们做到了。」这些话拉扯着她的灵魂，抬起长久束缚它的镣铐。自那一夜以来第一次，Taryn 的存在在她心里涨满——她在这里，和她在一起。也许她一直都在。
 **关键词**：You made it / We made it / lifting the shackles / Taryn’s presence swells / Maybe she always was
-**为什么这样写**：四个词的对话是全章的情绪顶点：他把功劳给她，她把功劳分给所有人（「We」）。「lifting the shackles」把自由写成解除刑具；Taryn 的「presence」不是鬼魂，是记忆终于可以不带恐惧地出现。
+**为什么这样写**：六个词的对话是全章的情绪顶点：他把功劳给她，她把功劳分给所有人（「We」）。「lifting the shackles」把自由写成解除刑具；Taryn 的「presence」不是鬼魂，是记忆终于可以不带恐惧地出现。
 **读者视角提示**：记住「Maybe she always was」：这句话回答了她全书反复问的「Why did you come back」——姐姐一直都在。
 
 > **原句 5:** "In this moment, I finally understand. … Survival isn’t disappearing into silence and keeping the hardest parts hidden. Survival is learning to release the truth and adapt to whatever that truth may bring. … The pieces that are left behind—the words left unspoken, the memories, the parts that can never be undone—that is what the chrysalis keeps."
@@ -46,7 +46,7 @@ modified: "2026-12-04"
 **中文理解**：在这一刻，她终于明白了。……生存不是隐入沉默、把最难的部分藏起来；生存是学会释放真相，并适应真相带来的一切。……留下的那些碎片——未说出口的话、记忆、永远无法撤销的部分——那才是蛹所保存的东西。
 **关键词**：Survival isn’t disappearing into silence / release the truth / The pieces that are left behind / what the chrysalis keeps
 **为什么这样写**：结尾把书名解开：「chrysalis」不是伪装的外壳，是保存碎片的地方——那些说不出口的话、记忆、无法撤销的事。她对「生存」的重新定义，正好推翻了她从第一章起奉行的两条守则（don't tell / run like hell）。这是全书唯一一次她主动修改自己的规则。
-**读者视角提示**：记住「release the truth」：这四个词是她十五年后的生活方式，也是尾声的伏笔。
+**读者视角提示**：记住「release the truth」：这三个词是她五年后的生活方式，也是尾声的伏笔。
 
 ## 本章词汇
 ### ⭐⭐⭐ 高级

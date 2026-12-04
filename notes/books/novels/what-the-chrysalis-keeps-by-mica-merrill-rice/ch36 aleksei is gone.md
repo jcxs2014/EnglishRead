@@ -17,7 +17,7 @@ modified: "2026-12-04"
 
 **中文理解**：她坐在门边，双手抱头，面前只有大把时间；在这间屋子里，每一分钟都比上一分钟更长。Tatum 和 Annabelle 已经不再问她好不好了——只要她还在这里，她就不会好。
 **关键词**：nothing but time / drags longer than the last / stopped asking / I won’t be
-**为什么这样写**：开篇写等待：不是焦虑，是时间被拉长。「nothing but time」四个词就够；「stopped asking if I was okay」说明连同伴都放弃了安慰。最后一句「I won't be」用省略句收尾，既指「不会好」，也指「不会留在这里」。
+**为什么这样写**：开篇写等待：不是焦虑，是时间被拉长。「nothing but time」三个词就够；「stopped asking if I was okay」说明连同伴都放弃了安慰。最后一句「I won't be」用省略句收尾，既指「不会好」，也指「不会留在这里」。
 **读者视角提示**：记住「nothing but time」：这一章她唯一拥有的东西，最后也被夺走。
 
 > **原句 2:** "Sasha emerges from behind the door. And she is covered in blood. … “He won’t be back any time soon.” Her voice is steady. … “I did nothing to him. He did it to himself.”"

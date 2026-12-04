@@ -52,14 +52,14 @@ modified: "2026-12-04"
 
 **中文理解**：「处理掉这个。」……灯光闪烁，背后有风，拼命跑。
 **关键词**：Take care of this / Lights flash / Air at my back / Run like hell
-**为什么这样写**：这句话与那一夜的「Take care of this」完全重合——同一个女人、同一句指令，跨越十五年再次响起。三个短句（灯、风、跑）是创伤闪回的典型结构：没有画面，只有身体记忆。
+**为什么这样写**：这句话与那一夜的「Take care of this」完全重合——同一个女人、同一句指令，跨越十年再次响起。三个短句（灯、风、跑）是创伤闪回的典型结构：没有画面，只有身体记忆。
 **读者视角提示**：记住「Take care of this」：它是那把钥匙，一句话打开两个夜晚。
 
 > **原句 7:** "My mind is a deluge of forgotten memories, taking me back to that night. To the moment the door ripped open. … And I see her."
 
 **中文理解**：她的脑子被遗忘的记忆淹没，把她带回那一夜——带回门被撞开的那一刻。……然后她看见了她。
 **关键词**：a deluge of forgotten memories / back to that night / the door ripped open / And I see her
-**为什么这样写**：结尾用「门被撞开」这个动作收束：那一夜 Taryn 推门进来救她，这个画面她记了十五年。最后一句「And I see her」只有四个词，却把全书最大的情感债一次还清——她终于看清了姐姐的脸。
+**为什么这样写**：结尾用「门被撞开」这个动作收束：那一夜 Taryn 推门进来救她，这个画面她记了十年。最后一句「And I see her」只有四个词，却把全书最大的情感债一次还清——她终于看清了姐姐的脸。
 **读者视角提示**：记住「the door ripped open」：下一章从这句话开始，把整夜补完。
 
 ## 本章词汇

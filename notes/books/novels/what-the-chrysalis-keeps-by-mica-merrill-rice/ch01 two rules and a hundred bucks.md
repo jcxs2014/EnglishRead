@@ -45,7 +45,7 @@ modified: "2026-12-04"
 
 **中文理解**：她把自己从这身装束里、从这个擂台上抽离出去，回到那一夜——最后一次见到他的那晚；她的手握住那把冰冷细长的刀，一个流畅的动作就捅进了他的脖子；他向后倒在地上。
 **关键词**：remove myself from this outfit / The last night I saw him / cold and slender / ram it into his neck
-**为什么这样写**：打斗与凶案共用同一套计时、交替出现，说明对她而言暴力只有一件事：台上每一拳都在重演那一刀。刀的形容只给两个词「cold and slender」，不堆形容词，因为记忆留下的只有触感；「In one fluid motion」写的正是练熟了的肌肉记忆——那一刀不是失控，是熟练。
+**为什么这样写**：打斗与凶案共用同一套计时、交替出现，说明对她而言暴力只有一件事：台上每一拳都在重演那一刀。刀的形容只给三个词「cold and slender」，不堆形容词，因为记忆留下的只有触感；「In one fluid motion」写的正是练熟了的肌肉记忆——那一刀不是失控，是熟练。
 **读者视角提示**：注意「他」始终没有名字。这一章刻意不给死者姓名，等到后面才补上——名字是本书分配罪责的方式。
 
 > **原句 6:** "My opponent is unconscious, laying in the fetal position next to my foot. Her eyes are closed, breath ragged. Brody declares me the winner. … She is alive. He is still dead."
