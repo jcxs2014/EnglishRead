@@ -1,0 +1,49 @@
+{
+ "book": "we-the-missing-by-arwyn-sherman",
+ "chapter": "ch07",
+ "text": "notes/books/mystery-thriller/we-the-missing-by-arwyn-sherman/text/ch07_seven.txt",
+ "facts": [
+  {
+   "fact": "派对次日清晨，Caroline 坐在屋顶喝保温瓶里发甜走气的橙汁，宿醉让光刺眼，她宁愿待在高处也不回狭小的公寓。",
+   "anchor": "The next morning Caroline sits on her roof and sips from a thermos of sugary, flat orange juice",
+   "start": 30,
+   "end": 125
+  },
+  {
+   "fact": "Dani 带着蔓越莓汁来找她，为昨晚丢下她道歉；聊到半途他低头问能不能吻她，她抢在他说完前答「可以」。",
+   "anchor": "“Caroline, can I kiss you?”",
+   "start": 2724,
+   "end": 2751
+  },
+  {
+   "fact": "吻后 Dani 告辞时被通风口绊倒、向后跌出屋顶边缘；一道光从他两侧张开，她看清那是翅膀，随即又消失。",
+   "anchor": "A flash of light spreads luminescence flanking to either side of him.",
+   "start": 4778,
+   "end": 4847
+  },
+  {
+   "fact": "他解释自己不是 Nephilim：Nephilim 是堕落天使与人类所生，Nephilim 再与凡人一代代繁衍，才有他这样的后代。",
+   "anchor": "Nephilim are what happens when fallen angels and humans reproduce.",
+   "start": 5668,
+   "end": 5734
+  },
+  {
+   "fact": "他懊恼地承认自己犯了族里唯一的大法：不可以在会被看见的公共场合飞行。",
+   "anchor": "which is to not fly in public where people can see",
+   "start": 6209,
+   "end": 6259
+  },
+  {
+   "fact": "她把落下的羽毛捡起来，他说送给她，并开玩笑说鸟类学家会认定这是一根白鹭羽毛。",
+   "anchor": "“Keep it. An ornithologist will say it’s an egret feather.”",
+   "start": 8288,
+   "end": 8347
+  },
+  {
+   "fact": "她把「超自然的非天使确实存在」和「母亲后悔生我」「父亲还在某处」一起收进心里那个装无法理解之事的盒子。",
+   "anchor": "She takes this new information and shelves it with everything else that she can’t fully comprehend",
+   "start": 9499,
+   "end": 9597
+  }
+ ]
+}
