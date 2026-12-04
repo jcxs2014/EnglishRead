@@ -1,0 +1,54 @@
+# 任务表 · We, The Missing (Arwyn Sherman)
+
+- 体裁 mystery-thriller 长篇 · 42 章（One–Forty-Two，Part I 1–20 / Part II 21–42）· 总览三篇
+- 批次节奏：长篇约 1 章/批；每章 `chapter.sh` rc=0 立即提交，再开下一章；每批前 `gate.sh`
+- 语料：`text/` 42 件，`verify_corpus.py` PASS（--expect 42，epub toc.xhtml One–Forty-Two 三方对齐）
+- 形态：H1 `# NN. One/Two/…`；导航 5 项（一句话概括 / 情感弧线位置 / 线索结构 / 人物弧线 / 叙事手法）；4 子项
+- 主线：Caroline 追查城市失踪者（母亲 Maria）→ 遇 Dani（天使/坠落者）→ 被 Damien 带走
+
+| 批 | 章 | 标题 | 词数 | 状态 | commit |
+|---|---|---|---|---|---|
+| 1 | ch01 | One | 1389 | | |
+| 2 | ch02 | Two | 2428 | | |
+| 3 | ch03 | Three | 1000 | | |
+| 4 | ch04 | Four | 1660 | | |
+| 5 | ch05 | Five | 3429 | | |
+| 6 | ch06 | Six | 3317 | | |
+| 7 | ch07 | Seven | 1780 | | |
+| 8 | ch08 | Eight | 1281 | | |
+| 9 | ch09 | Nine | 2957 | | |
+| 10 | ch10 | Ten | 2888 | | |
+| 11 | ch11 | Eleven | 1869 | | |
+| 12 | ch12 | Twelve | 7112 | | |
+| 13 | ch13 | Thirteen | 2155 | | |
+| 14 | ch14 | Fourteen | 1413 | | |
+| 15 | ch15 | Fifteen | 2431 | | |
+| 16 | ch16 | Sixteen | 2820 | | |
+| 17 | ch17 | Seventeen | 1386 | | |
+| 18 | ch18 | Eighteen | 1005 | | |
+| 19 | ch19 | Nineteen | 3802 | | |
+| 20 | ch20 | Twenty | 3131 | | |
+| 21 | ch21 | Twenty-One | 4345 | | |
+| 22 | ch22 | Twenty-Two | 1971 | | |
+| 23 | ch23 | Twenty-Three | 2536 | | |
+| 24 | ch24 | Twenty-Four | 2234 | | |
+| 25 | ch25 | Twenty-Five | 1812 | | |
+| 26 | ch26 | Twenty-Six | 1124 | | |
+| 27 | ch27 | Twenty-Seven | 914 | | |
+| 28 | ch28 | Twenty-Eight | 1651 | | |
+| 29 | ch29 | Twenty-Nine | 3784 | | |
+| 30 | ch30 | Thirty | 961 | | |
+| 31 | ch31 | Thirty-One | 4417 | | |
+| 32 | ch32 | Thirty-Two | 2257 | | |
+| 33 | ch33 | Thirty-Three | 3813 | | |
+| 34 | ch34 | Thirty-Four | 1940 | | |
+| 35 | ch35 | Thirty-Five | 4064 | | |
+| 36 | ch36 | Thirty-Six | 3702 | | |
+| 37 | ch37 | Thirty-Seven | 2012 | | |
+| 38 | ch38 | Thirty-Eight | 2420 | | |
+| 39 | ch39 | Thirty-Nine | 2704 | | |
+| 40 | ch40 | Forty | 2705 | | |
+| 41 | ch41 | Forty-One | 2223 | | |
+| 42 | ch42 | Forty-Two | 1843 | | |
+| — | — | 总览三篇 00_概述 / 00_金句精选 / 00_情感节点 | | | |
+| — | — | T1 自检（t1-verdict.md / t1-candidates.txt / 台账一行） | | | |

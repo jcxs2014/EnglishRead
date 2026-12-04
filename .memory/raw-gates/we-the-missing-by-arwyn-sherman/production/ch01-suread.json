@@ -1,0 +1,49 @@
+{
+ "book": "we-the-missing-by-arwyn-sherman",
+ "chapter": "ch01",
+ "text": "notes/books/mystery-thriller/we-the-missing-by-arwyn-sherman/text/ch01_one.txt",
+ "facts": [
+  {
+   "fact": "开篇立起两种「离开」：一种是 Maria 的朋友们那样死在救护车后座；另一种是这座城市新出现的失踪——人被城市吞掉、无处可寻。",
+   "anchor": "There are two ways Caroline’s mother could leave her.",
+   "start": 26,
+   "end": 79
+  },
+  {
+   "fact": "车站墙上新贴的失踪海报是 Shaina Tooley：26 岁、棕发、5 英尺 5 英寸、120 磅，最后见于中央车站、穿牛仔靴；Caroline 认出她是母亲客厅里的常客，并把信息抄进笔记本。",
+   "anchor": "She writes Shaina Tooley, 26, brown hair, 5‘ 5“, 120 lbs, last seen wearing: cowboy boots at central station.",
+   "start": 1788,
+   "end": 1897
+  },
+  {
+   "fact": "公交车上 Caroline 掏出一把彩色荧光笔，按年龄段给失踪者名单分色，把名字变成数据，好让自己不去想母亲的朋友正一个个上墙。",
+   "anchor": "While the bus rumbles past the familiar landscape toward her school, Caroline pulls out a clutch of highlighters",
+   "start": 2752,
+   "end": 2864
+  },
+  {
+   "fact": "时间线：半年前 Caroline 先察觉失踪率高得可怕，四个月后其他人才注意到；她开始收集名字，因为「没有别人在做」。",
+   "anchor": "But six months ago, Caroline noticed people were going missing at a terrifying rate.",
+   "start": 3953,
+   "end": 4037
+  },
+  {
+   "fact": "警方口径：成年人失踪可以不管；青少年则走一遍文书、很快按「离家出走」结案——解释了她为何要自己建档案。",
+   "anchor": "According to police, adults are allowed to disappear.",
+   "start": 4513,
+   "end": 4566
+  },
+  {
+   "fact": "公交车上与她同龄的男孩在储物柜前自我介绍为 Dani，并说喜欢她柜门上那张美人鱼照片。",
+   "anchor": "“I’m Dani.”",
+   "start": 6695,
+   "end": 6706
+  },
+  {
+   "fact": "她柜门唯一的装饰是从咖啡店垃圾桶捡来的艺术杂志内页：一个长着水蓝色鱼尾的男人在水里张开双臂，像在飞。",
+   "anchor": "A man with an aqua blue tail floats, his arms outstretched like he is flying in the water",
+   "start": 5780,
+   "end": 5869
+  }
+ ]
+}
