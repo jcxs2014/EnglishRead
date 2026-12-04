@@ -36,7 +36,7 @@ modified: "2026-12-05"
 
 > **原句 4:** "“Faithful Skapari,” she says, her voice ringing clear, “today we call the First Ones to heel. Today we loose the Yellow Lord from his prison in the sun and bring back the great darkness of Soul’s Rest.”"
 
-**中文理解**：「忠实的 Skapari，」她说，声音清亮，「今天我们众神叫回来。今天我们放出困在太阳里的 Yellow Lord，带回 Soul’s Rest 的大黑暗。」
+**中文理解**：「忠实的 Skapari，」她说，声音清亮，「今天我们召众神回来。今天我们放出困在太阳里的 Yellow Lord，带回 Soul’s Rest 的大黑暗。」
 **关键词**：Faithful Skapari / call the First Ones to heel / loose the Yellow Lord / his prison in the sun / bring back the great darkness
 **为什么这样写**：这一块用「叫回来」写她的口气：像叫狗。作者让「to heel」这个训犬用语出现，因为在她眼里，神也是可以召回的东西。而「带回大黑暗」这句她说得理直气壮，因为她已经把黑暗包装成「被夺走的东西」。
 **读者视角提示**：把这一块和「女王只会种毒花」对上：她连末日都要说成归还。
@@ -99,7 +99,7 @@ modified: "2026-12-05"
 
 > **原句 13:** "For a heartbeat his eyes catch on my single one. There is the sudden feeling like a knife slashed across my throat, the hot, awful rush of blood. And then—"
 
-**中文理解**：有那么一拍，他的目光落在他的独眼上。然后他感到像有一把刀割过喉咙，热血可怕地涌出来。然后——
+**中文理解**：有那么一拍，Jóvin 的目光落在他的独眼上。然后他感到像有一把刀割过喉咙，热血可怕地涌出来。然后——
 **关键词**：his eyes catch on my single one / like a knife slashed across my throat / the hot, awful rush of blood / And then
 **为什么这样写**：结尾用一个破折号切断：不写结果，只写到「血流出来」。作者让最后一拍是「对视」，因为 Jóvin 要杀他之前先看了他一眼——这一眼里有恨，也有某种确认。而「然后——」把读者悬在半空，正是全书最狠的一次收束。
 **读者视角提示**：记住这个破折号：这场死亡会在后文接上。
