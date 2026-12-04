@@ -1,0 +1,55 @@
+{
+ "book": "when-the-light-returns-by-joanna-ruth-meyer",
+ "chapter": "ch36",
+ "text": "notes/books/novels/when-the-light-returns-by-joanna-ruth-meyer/text/ch36_now_saga.txt",
+ "facts": [
+  {
+   "fact": "Saga 在上层露台找到 Aelia：她站在石栏杆边眺望 Garran City，穿无袖黄裙，右腕半环金镯用细金链连到肩上的袖箍，像在模仿太阳。",
+   "anchor": "I find Aelia on an upper terrace, standing at the stone railing and looking out over Garran City.",
+   "start": 68,
+   "end": 165
+  },
+  {
+   "fact": "她承认今年冬天会有光要谢谢 Brynja；她允许自己承认想念她，尽管还不知道怎么原谅——她惊讶地发现自己想原谅。",
+   "anchor": "admit that I miss her, even if I don’t know yet quite how to forgive her",
+   "start": 635,
+   "end": 707
+  },
+  {
+   "fact": "Aelia 说自己一辈子活在父亲拇指底下：母亲生她时死了，她没有兄弟姐妹，只有父亲留下的一堆私生子。",
+   "anchor": "I have been under my father’s thumb for the entirety of my life",
+   "start": 2500,
+   "end": 2563
+  },
+  {
+   "fact": "Aelia 说父亲想征服 Iljaria 不只是扩张，更想夺取 Iljaria 的魔法；若他能让自己永生，他就真的不需要她了。",
+   "anchor": "If he could make himself immortal, he truly would have no need of me.",
+   "start": 3295,
+   "end": 3364
+  },
+  {
+   "fact": "Aelia 说出 Vil 的武器「Skaandan Fire」：装满铁片的陶罐，投向 Iljaria 的魔法屏障和 Iljaria 人，铁会中和魔法。",
+   "anchor": "It’s clay jars packed with shards of iron.",
+   "start": 5792,
+   "end": 5834
+  },
+  {
+   "fact": "Aelia 说父亲冬天就会动手，而且不是陆路进军，是从海上发起第一波进攻。",
+   "anchor": "By winter,” says Aelia. “And he will not march. He will sail. The first assault will be by sea.",
+   "start": 8452,
+   "end": 8547
+  },
+  {
+   "fact": "Pala 的隼脚上绑着一卷空纸；Leifur 猜：也许这不是给你的信，而是让你能把信送出去的办法。",
+   "anchor": "Perhaps it is not a message meant for you, but a way for you to send one to them.",
+   "start": 9827,
+   "end": 9908
+  },
+  {
+   "fact": "章末她把印章戒指交给 Pala，让她回 Skaanda 让 Hildar 备战；自己和 Leifur 往东去追那只隼。",
+   "anchor": "Return to Skaanda. Tell Hildar to ready our soldiers for war.",
+   "start": 10298,
+   "end": 10359
+  }
+ ]
+}
