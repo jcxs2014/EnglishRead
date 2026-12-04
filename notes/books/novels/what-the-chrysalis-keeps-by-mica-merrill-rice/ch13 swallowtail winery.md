@@ -31,21 +31,21 @@ modified: "2026-12-04"
 
 **中文理解**：Mustang 停在一道铁门前，藤蔓爬上门尖与拱顶，引向锻铁字：Swallowtail 酒庄。……终端上的灯转绿，铁门以一种缓慢的、向内拥抱的姿态打开；车低鸣着驶入，门在身后合上，封住了她的新命运。
 **关键词**：an iron gate / Swallowtail Winery / a slow, inward embrace / sealing my new fate
-**为什么这样写**：这是全书最有仪式感的一次入场：藤蔓、锻铁字、人脸识别——古老庄园与前卫安保并置，说明这里既旧又新。「inward embrace」把开门写成拥抱，紧接着「sealing my new fate」把拥抱写成封口：欢迎与囚禁是同一个动作。
+**为什么这样写**：这是一场很有仪式感的入场：藤蔓、锻铁字、人脸识别——古老庄园与前卫安保并置，说明这里既旧又新。「inward embrace」把开门写成拥抱，紧接着「sealing my new fate」把拥抱写成封口：欢迎与囚禁是同一个动作。
 **读者视角提示**：记住「sealing」这个词：门一旦合上，她的退路就不再由她自己掌握。
 
 > **原句 4:** "The driveway winds through a never-ending forest, eventually conceding to a picturesque view—fields full of grapevines and rolling hills, an ornate glass greenhouse with vines that seem to touch the ceiling, a shed or some kind of covered shelter made entirely of stone. … On the porch of the cabin, two women sit still on rocking chairs, their eyes trained on the car. Too far to hear them whispering, too close to feel comfortable in my own skin."
 
 **中文理解**：车道穿过望不到头的森林，最后让出一幅画一样的景致——满坡葡萄藤与起伏丘陵、一座藤蔓几乎触到顶的华丽玻璃温室、一间完全用石头搭起的棚屋。……木屋门廊上，两个女人坐在摇椅里一动不动，眼睛盯着车；远得听不见她们的低语，近得让她浑身不自在。
 **关键词**：a picturesque view / fields full of grapevines / two women sit still / their eyes trained on the car
-**为什么这样写**：景物写得越美，监视感越强：葡萄园、温室、石屋是明信片，摇椅上的两个女人是哨兵。「Too far… too close…」这对句把空间感变成心理感——她第一次意识到，美可以是布景，也可以是围墙。
+**为什么这样写**：景物写得越美，监视感越强：葡萄园、温室、石屋是明信片，摇椅上的两个女人是哨兵。「Too far… too close…」这对句把空间感变成心理感——她意识到，美可以是布景，也可以是围墙。
 **读者视角提示**：记住摇椅上的两个女人：她们是 Swallowtail 现有秩序的样本。
 
 > **原句 5:** "The door opens and a tall woman emerges. Long, sleek black hair. A cashmere long-sleeved blouse, slacks, and matching heels a deep black that contrast against her ivory skin. Her features are hard but beautiful. Steel blue eyes bore into mine. … My head lowers, cheeks flush, and I catch the bright reflection of an ornate silver thumb guard she bears on her left hand. Sharp and unyielding."
 
 **中文理解**：门开了，一个高个子女人走出来：乌黑顺滑的长发、羊绒长袖衫、长裤、同色高跟，深黑衬着她象牙白的皮肤；五官冷硬而美，钢蓝色的眼睛直直钉进她眼里。……她低下头、脸颊发烫，瞥见对方左手上一枚华丽的银制拇指护套的反光——锋利、不妥协。
 **关键词**：a tall woman / Steel blue eyes / an ornate silver thumb guard / Sharp and unyielding
-**为什么这样写**：Sasha 的出场全用材质写：羊绒、象牙、银、钢蓝——每一样都贵，每一样都硬。「bore into mine」用的是钻头式的动词；那枚拇指护套是全身唯一的武器，也是她的签名：优雅地伤人。
+**为什么这样写**：Sasha 的出场全用材质写：羊绒、象牙、银、钢蓝——每一样都贵，每一样都硬。「bore into mine」用的是钻头式的动词；那枚拇指护套是全身唯一的凶器暗示，也是她的签名：优雅地伤人。
 **读者视角提示**：记住「steel blue eyes」——这个颜色在本书里属于 Scarface，也属于 Sasha；后面若有人戴着面具，先想想这双眼睛。
 
 > **原句 6:** "“This one doesn’t look like the others. Are you sure about her?” … “I found her with a needle dangling in her arm. She is missing teeth.” … On cue, I smile a toothless smile, thanks to last night’s fight."
@@ -66,7 +66,7 @@ modified: "2026-12-04"
 
 **中文理解**：阴湿发霉的空气灌进肺里，与主楼的气味形成残酷的对照。……她站在房间中央，手里拿着过氧化氢瓶子；她不必问自己怎么落到这一步，她清楚得很。她掰开白色瓶盖，把液体挤进嘴里，那东西一路下去，又苦又不祥。……她的身体瘫倒在行军床上，终于哭了出来。
 **关键词**：Dank, moldy air / a cruel contrast / I don’t ask myself how I got here / bitter and foreboding / finally, I sob
-**为什么这样写**：结尾把「净化」落到实处：不是冥想，不是祈祷，是喝下过氧化氢让自己吐。霉味与主楼的香气对照，说明这栋房子里有两套空气。「finally, I sob」是全书第一次让她哭——不是获救的哭，是终于有四面墙可以哭。
+**为什么这样写**：结尾把「净化」落到实处：不是冥想，不是祈祷，是喝下过氧化氢让自己吐。霉味与主楼的香气对照，说明这栋房子里有两套空气。「finally, I sob」是她进 Swallowtail 后第一次哭——不是获救的哭，是终于有四面墙可以哭。
 **读者视角提示**：记住这瓶过氧化氢：她为了演好一个角色，真的开始伤害自己，这条线后面还会继续。
 
 ## 本章词汇

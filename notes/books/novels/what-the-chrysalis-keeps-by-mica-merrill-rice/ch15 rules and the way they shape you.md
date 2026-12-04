@@ -45,7 +45,7 @@ modified: "2026-12-04"
 
 **中文理解**：塑料扎带断了，声音只比耳语大一点；她转过身，Fiona 的手掌却僵住，像还被绑在膝上。Sasha 跪在 Tatum 面前，拉起她的手臂找静脉……就是现在。她把双臂猛地推进 Sasha 的胸口，对方仰面倒在水泥地上。
 **关键词**：The plastic restraint snaps / just above a whisper / my palms freeze / This is my moment
-**为什么这样写**：这段的张力全在「差一点」：扎带断了，她却先装死；等到 Sasha 跪下去给 Tatum 找静脉——那个动作让 Sasha 的手离开武器、视线离开她——她才出手。这不是勇气，是算计；「just above a whisper」说明她连呼吸都控制过。
+**为什么这样写**：这段的张力全在「差一点」：扎带断了，她却先装死；等到 Sasha 跪下去给 Tatum 找静脉——那个动作让 Sasha 的手离开针管、视线离开她——她才出手。这不是勇气，是算计；「just above a whisper」说明她连呼吸都控制过。
 **读者视角提示**：记住她选择出手的时机：不是在Sasha 站着时，而是在她弯腰时——Fiona 永远是机会主义者。
 
 > **原句 6:** "Behind me, a voice is screaming, though I’m only vaguely aware of who it’s coming from. My eyes do not leave hers. My muscles tighten, my foot ready to swing again, when I feel an object blast into the back of my head. … I close my eyes, feeling the sting of the needle through my skin. My mind becomes hazy, my body tingles and my muscles let go of all that I have left inside me."

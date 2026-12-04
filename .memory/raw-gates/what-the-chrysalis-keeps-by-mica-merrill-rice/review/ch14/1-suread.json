@@ -1,0 +1,49 @@
+{
+ "book": "what-the-chrysalis-keeps-by-mica-merrill-rice",
+ "chapter": "ch14",
+ "text": "notes/books/novels/what-the-chrysalis-keeps-by-mica-merrill-rice/text/ch14_chapter_14.txt",
+ "facts": [
+  {
+   "fact": "Fiona 把车开到海滩停车场，打算天亮前把 Mercedes 沉进海里",
+   "anchor": "and dump the Mercedes in the ocean",
+   "start": 489,
+   "end": 523
+  },
+  {
+   "fact": "Tatum 反对留在海滩，提醒刚持刀劫持一对男女、抢了车",
+   "anchor": "we’ve just held a couple at knife point and stolen their car",
+   "start": 1269,
+   "end": 1329
+  },
+  {
+   "fact": "Fiona 进淋浴间，发现一间隔间门下露出鞋尖",
+   "anchor": "The tip of someone’s shoes pokes out from underneath.",
+   "start": 2809,
+   "end": 2862
+  },
+  {
+   "fact": "她想起母亲曾把她锁进安全屋，告诉自己母亲已死、Isaac 在坐牢",
+   "anchor": "she’s dead, he’s in prison and neither of them can lock the door on me",
+   "start": 5018,
+   "end": 5088
+  },
+  {
+   "fact": "Sasha 在淋浴间伏击她，掐住脖子、把头撞向门",
+   "anchor": "Her hands throttle around my neck; her lips form a predatory grin.",
+   "start": 5767,
+   "end": 5833
+  },
+  {
+   "fact": "Aleksei 在门外喊其他人已抓到、要 Sasha 走",
+   "anchor": "Sasha, I have the others. We need to go.",
+   "start": 5625,
+   "end": 5665
+  },
+  {
+   "fact": "Sasha 松手，Fiona 瘫倒在冰冷瓷砖上",
+   "anchor": "She releases me, and I tumble to the floor, bones smacking cold tile.",
+   "start": 6647,
+   "end": 6716
+  }
+ ]
+}

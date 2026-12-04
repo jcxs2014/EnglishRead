@@ -1,0 +1,55 @@
+{
+ "book": "what-the-chrysalis-keeps-by-mica-merrill-rice",
+ "chapter": "ch13",
+ "text": "notes/books/novels/what-the-chrysalis-keeps-by-mica-merrill-rice/text/ch13_chapter_13.txt",
+ "facts": [
+  {
+   "fact": "Tatum 编造身份：说在常走路线旁发现她昏倒、酒味重、手臂挂着空注射器",
+   "anchor": "You reeked of booze and had an empty syringe still dangling from your arm.",
+   "start": 1286,
+   "end": 1360
+  },
+  {
+   "fact": "Imogen 心里承认 Tony 不是她杀的第一个人",
+   "anchor": "He’s not my first.",
+   "start": 739,
+   "end": 757
+  },
+  {
+   "fact": "Mustang 停在铁门前，门上铸着 Swallowtail Winery；终端扫描 Tatum 的脸才开门",
+   "anchor": "The screen on the terminal scans her face",
+   "start": 3487,
+   "end": 3528
+  },
+  {
+   "fact": "Sasha 自报掌管 Swallowtail，并称这里只接受受邀者",
+   "anchor": "Red, is it? Fine. I am Sasha. I run Swallowtail.",
+   "start": 9865,
+   "end": 9913
+  },
+  {
+   "fact": "Sasha 命 Tatum 把她带去禁闭室清洗、戒毒，宣布她处于察看期",
+   "anchor": "take her to the holding room",
+   "start": 10202,
+   "end": 10230
+  },
+  {
+   "fact": "Tatum 把她关进顶层阁楼，让她待几天假装戒毒",
+   "anchor": "You will need to stay here for a few days.",
+   "start": 12101,
+   "end": 12143
+  },
+  {
+   "fact": "Tatum 递给她一瓶过氧化氢，让她只喝几口装出戒毒",
+   "anchor": "Drink this, but only a few sips.",
+   "start": 12618,
+   "end": 12650
+  },
+  {
+   "fact": "她喝下过氧化氢，倒在行军床上哭了出来",
+   "anchor": "I squeeze the liquid into my mouth.",
+   "start": 13255,
+   "end": 13290
+  }
+ ]
+}
