@@ -1,0 +1,61 @@
+{
+ "book": "tomorrow-is-a-new-day-by-jane-crane",
+ "chapter": "ch15",
+ "text": "notes/books/novels/tomorrow-is-a-new-day-by-jane-crane/text/ch15_chapter_15.txt",
+ "facts": [
+  {
+   "fact": "出租车司机说 Grace 的父亲当年替他母亲做葬礼花，知道他缺钱就没收费，所以今晚不收车费。",
+   "anchor": "He knew I was struggling a bit back then for money, so he never let me pay him.",
+   "start": 1843,
+   "end": 1922
+  },
+  {
+   "fact": "父母家的前院是 Maggie 的骄傲，草坪修得一丝不乱，连雏菊都不许有。",
+   "anchor": "The front garden had always been her mum’s pride and joy",
+   "start": 2474,
+   "end": 2530
+  },
+  {
+   "fact": "前门的绣球原本是粉色，Maggie 嫌「太俗」，特意改良土壤酸碱度让花变色。",
+   "anchor": "a shade that her mum had deemed ‘too common’",
+   "start": 3811,
+   "end": 3855
+  },
+  {
+   "fact": "Faith 说父亲不想让人知道自己病了，她搬回来才瞒不住；Grace 之前完全不知情。",
+   "anchor": "Dad didn’t really want anyone to know",
+   "start": 7262,
+   "end": 7299
+  },
+  {
+   "fact": "Faith 说父亲大约半年前确诊 2 型糖尿病，还伴有心绞痛。",
+   "anchor": "About six months ago.",
+   "start": 7038,
+   "end": 7059
+  },
+  {
+   "fact": "Grace 承认她们从没想过 Faith 会愿意参加姐妹的spa日，一直以为她更喜欢跟朋友在一起。",
+   "anchor": "We never thought you’d want to come, Faith.",
+   "start": 8665,
+   "end": 8708
+  },
+  {
+   "fact": "厨房水槽边，Grace 主动抱住 Faith，Faith 愣住，Grace 没有松手。",
+   "anchor": "Faith froze for a second, unsure of what to do next, but Grace held on.",
+   "start": 10684,
+   "end": 10755
+  },
+  {
+   "fact": "Grace 回忆 David 在恋爱初期求过婚，她拒绝得非常干脆，他再没提过。",
+   "anchor": "David had proposed to her once",
+   "start": 13894,
+   "end": 13924
+  },
+  {
+   "fact": "Grace 独自看 Hope 的照片，能清楚听见她的笑声，害怕有一天会忘记。",
+   "anchor": "She could hear Hope’s laugh so clearly",
+   "start": 15879,
+   "end": 15917
+  }
+ ]
+}
