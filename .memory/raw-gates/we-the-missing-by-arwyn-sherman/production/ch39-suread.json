@@ -1,0 +1,43 @@
+{
+ "book": "we-the-missing-by-arwyn-sherman",
+ "chapter": "ch39",
+ "text": "notes/books/mystery-thriller/we-the-missing-by-arwyn-sherman/text/ch39_thirty_nine.txt",
+ "facts": [
+  {
+   "fact": "Dimitri 把一把带血的牙齿撒在牌桌上，说这是「问话」的结果；Caroline 胃里翻涌。",
+   "anchor": "they are bloody teeth",
+   "start": 1927,
+   "end": 1948
+  },
+  {
+   "fact": "Damien 被打时用 Celestrium 补完句子；Caroline 明白他原本不知道 angel tar 会把人变成怪物。",
+   "anchor": "Not that it turns people",
+   "start": 3141,
+   "end": 3165
+  },
+  {
+   "fact": "Dimitri 凑到她耳边说「顺便恭喜你怀孕」，让她意识到他一直知道。",
+   "anchor": "“Congrats on the baby by the way.”",
+   "start": 8786,
+   "end": 8820
+  },
+  {
+   "fact": "Dimitri 说儿子是他的延伸、是工具，还是最喜欢的工具；这个孩子也会成为工具，若她听话，她也可以是。",
+   "anchor": "he is still just a tool.",
+   "start": 10176,
+   "end": 10200
+  },
+  {
+   "fact": "Jack 递给她一根 Damien 的羽毛：不是红色，而是 Aligned 的棱镜白。",
+   "anchor": "It’s the same prismatic white of the Aligned.",
+   "start": 14159,
+   "end": 14204
+  },
+  {
+   "fact": "结尾她意识到自己安全，只因为她将成为 Dimitri 用孩子把怪物带进这个世界的原因。",
+   "anchor": "She’s safe. But only because she’s going to be the reason this world ends.",
+   "start": 15389,
+   "end": 15463
+  }
+ ]
+}
