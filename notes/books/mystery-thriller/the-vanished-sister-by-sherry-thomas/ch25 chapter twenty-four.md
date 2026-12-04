@@ -113,7 +113,7 @@ modified: "2026-12-04"
 
 **为什么这样写**：这是 Justina 转述她与 Reverend Robinson 的最后一晚。`asked him no questions` 是她的自述：她选择不问。`helped him feed those letters into the grate` 把烧信写成一个共同动作，`They were so many. So many.` 的重复是整段的寒意所在——信多到烧不完，说明秘密也多到藏不住。
 
-**读者视角提示**：这段是 Justina 唯一一次"示弱"：她承认自己知道那些信的存在。她烧掉的是 Osmond 写给情人的信，也是她自己丈夫的秘密。
+**读者视角提示**：这段是 Justina 少有的"示弱"：她承认自己知道那些信的存在。她烧掉的是 Osmond 写给情人的信，也是她自己丈夫的秘密。
 
 ---
 
