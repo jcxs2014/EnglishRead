@@ -47,7 +47,7 @@ modified: "2026-12-04"
 
 > **原句 4:** "But instead of pushing Layne away, a raging torrent of water propelled itself towards him, nearly colliding with his chiseled chest. However, it was met with a plume of shadowy murk as he faded out of view, effortlessly dodging the onslaught of aquatic magic."
 
-**中文理解**：可推出去的并不是 Layne，而是一道狂暴的水流直冲他胸口，几乎撞上他轮廓分明的胸膛。但它撞上的是一团阴影般的黑雾——他轻轻松松地隐去，躲开了这场水之魔法。
+**中文理解**：她想把他推开，可冲出去的却是一道狂暴的水流，直扑他胸口，几乎撞上他轮廓分明的胸膛。但它撞上的是一团阴影般的黑雾——他轻轻松松地隐去，躲开了这场水之魔法。
 
 **关键词**：a raging torrent of water / propelled itself / chiseled chest / effortlessly dodging
 
@@ -83,7 +83,7 @@ modified: "2026-12-04"
 
 **为什么这样写**：示范比解释有效。作者让他先变成怪物、再掏出心，动作只用了两句，速度被写成「impossible」。like a knife slicing through paper 这个比喻把暴力降格成日常动作——对他而言，掏心就是这么简单。
 
-**读者视角提示**：他示范的对象是 Preston 的跟班，不是 Preston 本人。这个选择很讲究：先让她对「帮凶」下手，把第一次杀戮的心理门槛降到最低。
+**读者视角提示**：他示范的对象是一个被召唤出来的替身，不是 Preston 本人。这个选择很讲究：先让她看一次「标准流程」，把第一次杀戮的心理门槛降到最低。
 
 > **原句 8:** "The swirling inky darkness responded to my touch, and I could have sworn I heard a melodic hymn buzzing from within it. The darkness around the heart grew, funneling from it in thick, smoky tendrils of shadow threaded with golden light."
 

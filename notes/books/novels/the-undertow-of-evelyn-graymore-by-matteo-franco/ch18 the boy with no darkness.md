@@ -55,17 +55,7 @@ modified: "2026-12-04"
 
 **读者视角提示**：她说「a weapon now」——now 这个词承认了从前不是。这句话本身就在提醒她失去了什么。
 
-> **原句 5:** "“Darling, I made you.” He paused and drifted towards me, caressing his hand across my cheek. “We are connected, and I can sense every heart of darkness you consume. Within that darkness, I see echoes of what you see.”"
-
-**中文理解**：「亲爱的，是我造了你。」他停了一下，飘过来，手抚过她的脸颊。「我们相连，我能感知你吞下的每一颗黑暗之心。在那些黑暗里，我看见你所见的回声。」
-
-**关键词**：I made you / We are connected / every heart of darkness you consume / echoes of what you see
-
-**为什么这样写**：这是全书对「债主」关系最直白的一次定义：不是合作，是制造与连接。I made you 三个词把所有平等对话的可能性取消；而「看见你所见的回声」意味着她最私密的时刻也可能被他观看——这为下一段的「记忆球」提供了规则依据。
-
-**读者视角提示**：注意她说「Are you fucking watching me?」——她的恐惧不是被看见杀人，是被看见心动。
-
-> **原句 6:** "Layne studied it quietly, playing with the shadows that emitted from the orb. “A boy with no darkness…how curious, no?”"
+> **原句 5:** "Layne studied it quietly, playing with the shadows that emitted from the orb. “A boy with no darkness…how curious, no?”"
 
 **中文理解**：Layne 安静地端详着它，拨弄球体散出的阴影。「一个没有黑暗的男孩……多奇怪啊，不是吗？」
 
@@ -74,6 +64,16 @@ modified: "2026-12-04"
 **为什么这样写**：注意他的用词是「curious」，不是「impossible」——他并不惊讶，只是觉得有趣。这暗示他早就知道世上有「无黑暗之人」，只是没告诉她。作者用一个形容词埋下了下一层谎言。
 
 **读者视角提示**：如果「每个人心里都有黑暗」是规则，那么 Ethan 就是例外；而 Layne 对这个例外的态度是「有趣」，不是「不可能」。他知道的比他说的多。
+
+> **原句 6:** "“Darling, I made you.” He paused and drifted towards me, caressing his hand across my cheek. “We are connected, and I can sense every heart of darkness you consume. Within that darkness, I see echoes of what you see.”"
+
+**中文理解**：「亲爱的，是我造了你。」他停了一下，飘过来，手抚过她的脸颊。「我们相连，我能感知你吞下的每一颗黑暗之心。在那些黑暗里，我看见你所见的回声。」
+
+**关键词**：I made you / We are connected / every heart of darkness you consume / echoes of what you see
+
+**为什么这样写**：这是全书对「债主」关系最直白的一次定义：不是合作，是制造与连接。I made you 三个词把所有平等对话的可能性取消；而「看见你所见的回声」意味着她最私密的时刻也可能被他观看——这为下一段的「记忆球」提供了规则依据。
+
+**读者视角提示**：注意她说「Are you fucking watching me?」——她的恐惧不是被看见杀人，是被看见心动。
 
 > **原句 7:** "“Tell me, though, Evelyn, if you’re just using him, then why did I feel your heart race like it did when he touched your hand…”"
 

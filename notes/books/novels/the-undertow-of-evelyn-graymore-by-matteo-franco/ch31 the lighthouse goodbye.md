@@ -15,17 +15,7 @@ modified: "2026-12-04"
 
 ## 精读
 
-> **原句 1:** "Every lighthouse has its own heartbeat, he'd said. This one's steady and reliable. Just like us, Evie."
-
-**中文理解**：每座灯塔都有自己的心跳，父亲说过。这一座稳定、可靠。「就像我们，Evie。」
-
-**关键词**：its own heartbeat / steady and reliable / Just like us
-
-**为什么这样写**：父亲的声音在全章最开头出现，给这座灯塔定了一个「可靠」的含义；而这一章她要在这里做最不可靠的事——撒谎、伤人、逃走。作者让记忆里的父亲替她作证：她曾经属于「稳定可靠」的那一边。
-
-**读者视角提示**：记住「Just like us」。这一章之后，「我们」只剩她一个人。
-
-> **原句 2:** "Sometimes, the light you assumed to be your rescue was actually just the lure. I turned away and paced the length of the building, rehearsing the conversation in my mind."
+> **原句 1:** "Sometimes, the light you assumed to be your rescue was actually just the lure. I turned away and paced the length of the building, rehearsing the conversation in my mind."
 
 **中文理解**：有时候，你以为能救你的那道光，其实只是诱饵。她转过身，沿着建筑来回踱步，在心里排练要说的话。
 
@@ -34,6 +24,16 @@ modified: "2026-12-04"
 **为什么这样写**：这句话是全书对「siren」这个身份最完整的自述：她就是那道光。作者让她在等爱人的时候想通这一点，残忍地合适——她要用「诱饵」的方式把唯一不该被诱的人赶走。
 
 **读者视角提示**：注意她「排练」。这场分手不是情绪失控，是预谋；越预谋，越说明她在乎。
+
+> **原句 2:** "Every lighthouse has its own heartbeat, he'd said. This one's steady and reliable. Just like us, Evie."
+
+**中文理解**：每座灯塔都有自己的心跳，父亲说过。这一座稳定、可靠。「就像我们，Evie。」
+
+**关键词**：its own heartbeat / steady and reliable / Just like us
+
+**为什么这样写**：父亲的声音在全章最开头出现，给这座灯塔定了一个「可靠」的含义；而这一章她要在这里做最不可靠的事——撒谎、伤人、逃走。作者让记忆里的父亲替她作证：她曾经属于「稳定可靠」的那一边。
+
+**读者视角提示**：记住「Just like us」。这一章之后，「我们」只剩她一个人。
 
 > **原句 3:** "“I can't see you anymore,” I blurted out, forcing myself to look him in the eye as I wrenched the words from my mouth. “At all.”"
 

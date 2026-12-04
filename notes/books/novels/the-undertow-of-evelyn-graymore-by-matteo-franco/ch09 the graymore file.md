@@ -65,17 +65,7 @@ modified: "2026-12-04"
 
 **读者视角提示**：他清楚地知道会发生什么，还是继续做。这一点比 Jake 的粗暴更值得记住：毁掉一间店的不只是 Preston，还有一连串「a shame」之后照常盖章的人。
 
-> **原句 6:** "Ethan’s eyes caught on an ugly scab that split Preston's lower lip, and he fought back a grimace as he nodded. “Understood,” he said, his jaw clenched."
-
-**中文理解**：Ethan 的目光落在 Preston 下唇那道裂开的难看血痂上，他忍着没皱眉，点了点头。「明白。」他咬着牙说。
-
-**关键词**：an ugly scab / split Preston's lower lip / fought back a grimace / his jaw clenched
-
-**为什么这样写**：这是全书最漂亮的一处「读者知道、人物不知道」：那道伤是 Evelyn 咬的。作者只用「ugly scab」四个音节，就让两个 POV 在同一间办公室里擦身而过，而当事人毫无察觉。Ethan 的 grimace 与 jaw clenched 说明他本能地厌恶，却仍然说 Understood。
-
-**读者视角提示**：这道血痂是 Evelyn 存在过的唯一物证。她把牙印留在了仇人脸上，而这个世界把它当成一条邋遢的伤口。
-
-> **原句 7:** "“E-Ethan Ward,” he stammered, foot bouncing rapidly underneath his desk. “I’ve been here for⁠—” “Great,” Preston said, his gravely voice cutting him off. “You’re working on the Graymore property, right?”"
+> **原句 6:** "“E-Ethan Ward,” he stammered, foot bouncing rapidly underneath his desk. “I’ve been here for⁠—” “Great,” Preston said, his gravely voice cutting him off. “You’re working on the Graymore property, right?”"
 
 **中文理解**：「E-Ethan Ward，」他结巴着，脚在桌下抖个不停，「我在这儿已经——」「很好，」Preston 用沙哑的声音打断他，「你在办 Graymore 那处房产，对吧？」
 
@@ -84,6 +74,16 @@ modified: "2026-12-04"
 **为什么这样写**：这场对话只用了两句：Ethan 结巴着报出全名与资历，Preston 不等他说完就打断，直接问那份文件。打断比任何命令都更能说明谁在掌控时间——Ethan 的一年工龄，在对方嘴里连一个句号都换不到。
 
 **读者视角提示**：注意 Preston 根本不关心他叫 Ethan：名字只是用来确认「办文件的那个人」。被这样点名，后来却成了 Ethan 进入故事的入口。
+
+> **原句 7:** "Ethan’s eyes caught on an ugly scab that split Preston's lower lip, and he fought back a grimace as he nodded. “Understood,” he said, his jaw clenched."
+
+**中文理解**：Ethan 的目光落在 Preston 下唇那道裂开的难看血痂上，他忍着没皱眉，点了点头。「明白。」他咬着牙说。
+
+**关键词**：an ugly scab / split Preston's lower lip / fought back a grimace / his jaw clenched
+
+**为什么这样写**：这是全书最漂亮的一处「读者知道、人物不知道」：那道伤是 Evelyn 咬的。作者只用「ugly scab」四个音节，就让两个 POV 在同一间办公室里擦身而过，而当事人毫无察觉。Ethan 的 grimace 与 jaw clenched 说明他本能地厌恶，却仍然说 Understood。
+
+**读者视角提示**：这道血痂是 Evelyn 存在过的唯一物证。她把牙印留在了仇人脸上，而这个世界把它当成一条邋遢的伤口。
 
 > **原句 8:** "Someone had loved this place once, he thought. But if he’d learned anything about working here, it was not to question things and do your job quietly."
 

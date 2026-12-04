@@ -45,17 +45,7 @@ modified: "2026-12-04"
 
 **读者视角提示**：注意他没反驳。这一句之后，他所有「我喜欢一个人」的说法都变成了自我说服。
 
-> **原句 4:** "Ethan smiled as he thought about showing his parents his drafts when he was younger. His Dad had always been his biggest supporter and the first one he’d ran to, anxious to show off what he’d written."
-
-**中文理解**：他笑着想起小时候把稿子拿给父母看。父亲一直是他最大的支持者，也是他第一个跑去炫耀的人。
-
-**关键词**：showing his parents his drafts / his biggest supporter / the first one he’d ran to / show off
-
-**为什么这样写**：全章唯一一段明亮的记忆，只有两句，全是动作：跑、展示、炫耀。父亲在这个家里代表「被看见」，而母亲在后面那句「focus on other areas」里代表别的（原文紧接着写母亲让他把精力放在运动上）。作者用一次对照，解释了 Ethan 为什么把写作和父亲绑在一起。
-
-**读者视角提示**：这也解释了为什么父亲死后他写不下去——写作曾经是父子之间的通道，通道断了，字也就不再像自己的。
-
-> **原句 5:** "This scrawny, black cat with green eyes that seemed to glow in the dark, perched on his three-story windowsill as if it were the most normal thing in the world. Which had made no sense at all to him, given there was no fire escape, but he’d been way too tired to question it."
+> **原句 4:** "This scrawny, black cat with green eyes that seemed to glow in the dark, perched on his three-story windowsill as if it were the most normal thing in the world. Which had made no sense at all to him, given there was no fire escape, but he’d been way too tired to question it."
 
 **中文理解**：这只瘦小的黑猫，绿眼睛在黑暗里像会发光，蹲在他三楼的窗台上，好像这是世界上最正常的事。这在他看来完全说不通——那里根本没有防火梯——但他太累了，懒得追问。
 
@@ -64,6 +54,16 @@ modified: "2026-12-04"
 **为什么这样写**：一只猫不可能爬上三楼的窗台，作者偏偏让 Ethan「懒得追问」。这个细节在写实小说里是漏洞，在这本书里是伏笔：Teddy 的绿眼睛、黑毛、来路不明，与 Evelyn 的 siren 形态（黑鳞、冰蓝眼）构成一组耐人寻味的对照。作者用「太累」把超自然轻轻放过去。
 
 **读者视角提示**：记住「没有防火梯」。这本书里，没有解释的怪事通常都不是巧合。
+
+> **原句 5:** "Ethan smiled as he thought about showing his parents his drafts when he was younger. His Dad had always been his biggest supporter and the first one he’d ran to, anxious to show off what he’d written."
+
+**中文理解**：他笑着想起小时候把稿子拿给父母看。父亲一直是他最大的支持者，也是他第一个跑去炫耀的人。
+
+**关键词**：showing his parents his drafts / his biggest supporter / the first one he’d ran to / show off
+
+**为什么这样写**：全章唯一一段明亮的记忆，只有两句，全是动作：跑、展示、炫耀。父亲在这个家里代表「被看见」，而母亲在后面那句「focus on other areas」里代表别的（原文紧接着写母亲让他把精力放在运动上）。作者用一次对照，解释了 Ethan 为什么把写作和父亲绑在一起。
+
+**读者视角提示**：这也解释了为什么父亲死后他写不下去——写作曾经是父子之间的通道，通道断了，字也就不再像自己的。
 
 > **原句 6:** "Maybe Joyce was right. Maybe he was just scared. Walls weren’t always bad. Sometimes walls were better, safer, and much less terrifying than getting close to someone just to lose them."
 
@@ -116,4 +116,4 @@ modified: "2026-12-04"
 
 ## 一句话总结
 
-周五夜里，Ethan 把 Graymore 文件交出去，看着 Jake 一伙人去了 The Undertow；Joyce 临走前点破他一年没有朋友、没有约会，说「你值得比这些更多」。他回到 Capitol Hill 的公寓，陪黑猫 Teddy 吃冷冻意面，想起父亲死后自己再没写作，看着母亲的未接来电不接，用「墙」说服自己孤独更安全。最后他说：也许有一天，但不是今晚——今晚他只是累了。
+周五夜里，Ethan 把 Graymore 文件交出去，看着 Jake 一伙人去了 The Undertow；Joyce 临走前点破他一年没有朋友、没有约会，说「你值得比这些更多」。他回到 Capitol Hill 的公寓，给 Teddy 开了一罐金枪鱼、自己热了冷冻意面，想起父亲死后自己再没写作，看着母亲的未接来电不接，用「墙」说服自己孤独更安全。最后他说：也许有一天，但不是今晚——今晚他只是累了。
