@@ -1,0 +1,55 @@
+{
+ "book": "the-vanished-sister-by-sherry-thomas",
+ "chapter": "ch20",
+ "text": "notes/books/mystery-thriller/the-vanished-sister-by-sherry-thomas/text/ch20_chapter_nineteen.txt",
+ "facts": [
+  {
+   "fact": "Charlotte 在 Ilfracombe 认尸时注意到 Broadfield 靴沿有黏土、袖口有干枯石楠花屑。",
+   "anchor": "smears of clay",
+   "start": 740,
+   "end": 754
+  },
+  {
+   "fact": "MacDonald 回电：一名符合 Broadfield 外貌的男子 8 月 6–9 日以“Whitby”之名住在 Combe Martin 的 Red Schooner。",
+   "anchor": "Red Schooner",
+   "start": 2470,
+   "end": 2482
+  },
+  {
+   "fact": "Broadfield 说他在伯明翰一场严格有监护人的舞会上认识 Emaline；她因照顾父母、守丧而耽误婚期。",
+   "anchor": "strictly chaperoned dance",
+   "start": 8638,
+   "end": 8663
+  },
+  {
+   "fact": "Broadfield 说 Emaline 最终选择了 Reginald；婚后两个月他写信给她，此后一直通信。",
+   "anchor": "She chose him.",
+   "start": 10889,
+   "end": 10903
+  },
+  {
+   "fact": "Broadfield 坚称母亲不知道 Emaline 的事；若知道，她会叫他回 Boxton，而不是赶去 Devon。",
+   "anchor": "Mother would have written me",
+   "start": 12053,
+   "end": 12081
+  },
+  {
+   "fact": "Broadfield 自问：母亲是否因为听说他在海岸、怕他犯大错，才赶去寻找他，结果遭遇不测。",
+   "anchor": "because of me",
+   "start": 12820,
+   "end": 12833
+  },
+  {
+   "fact": "Charlotte 的新理论把 Birmingham（Emaline 与 Broadfield 相识之地）与 Broadfield 的住址连起来。",
+   "anchor": "Birmingham where Emaline Carstairs had met",
+   "start": 5421,
+   "end": 5463
+  },
+  {
+   "fact": "Mrs. Watson 虽然不认识生前的 Whitehill，却很喜欢她；若她儿子涉案，她会觉得受到人身伤害。",
+   "anchor": "she liked Mrs. Whitehill",
+   "start": 3001,
+   "end": 3025
+  }
+ ]
+}
