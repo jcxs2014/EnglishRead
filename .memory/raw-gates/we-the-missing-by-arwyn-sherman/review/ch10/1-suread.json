@@ -1,0 +1,64 @@
+{
+  "chapter": "ch10",
+  "facts": [
+    {
+      "fact": "Maria 找不到鸡蛋，一边骂一边扫落台面上的盘子，盘子在地上摔碎。",
+      "quote": "Maria swipes at the counter and knocks a plate onto the ground.",
+      "start": 1878,
+      "end": 1941
+    },
+    {
+      "fact": "Maria 抓起碎瓷片用力砸向 Roger，他不得不低头躲开。",
+      "quote": "Maria grabs a piece of the plate and throws it at Roger, with enough force that he has to duck.",
+      "start": 3465,
+      "end": 3560
+    },
+    {
+      "fact": "Caroline 趁两人对吵溜出家门，用付费电话打给 Dani；Dani 让她过来帮忙切肥皂。",
+      "quote": "All I’m doing is cutting soap. Come over and help me.",
+      "start": 5108,
+      "end": 5161
+    },
+    {
+      "fact": "在公交站，同校的 Tenysha（Ten）主动自我介绍，并问 Caroline 是不是 Dani 的朋友。",
+      "quote": "Tenysha, Ten for short. We have English together. You’re friends with Dani, right?",
+      "start": 6377,
+      "end": 6459
+    },
+    {
+      "fact": "Ten 告诉 Caroline，Andre 已经失踪，之前行为失控、砸了玻璃门，还染上一种“更好的海洛因”。",
+      "quote": "Apparently, he had been getting into heavy drugs or some shit. There’s like this new thing, apparently. Heroin, but better?",
+      "start": 7659,
+      "end": 7782
+    },
+    {
+      "fact": "Dani 向 Caroline 解释：天使生来是 Aligned，若违背上帝就会变成 Unaligned，翅膀由亮色变为暗红。",
+      "quote": "you’re born Aligned but can turn Unaligned, and the only way to tell is that their wings go from the light catching color",
+      "start": 10916,
+      "end": 11037
+    },
+    {
+      "fact": "Dani 的表哥 Requiem 闯进房间，贴着 Caroline 身后走动，说“我更喜欢深色头发”。",
+      "quote": "This is Caroline. She’s a human. Caroline, meet my cousin, Requiem.",
+      "start": 14920,
+      "end": 14987
+    },
+    {
+      "fact": "两人回到 Caroline 家，屋里只剩烟灰缸里新摁的烟头，早晨的碎瓷已被清理干净，母亲不见踪影。",
+      "quote": "There is nothing but new cigarettes pressed into the glass ashtray. The shards of the morning cleaned up as if they never existed.",
+      "start": 16405,
+      "end": 16535
+    }
+  ],
+  "relations": [
+    "Maria 是 Caroline 的母亲，Roger 是 Maria 的男友。",
+    "Dani 是天使（Aligned），Requiem 是 Dani 的表哥。",
+    "Tenysha（Ten）是 Caroline 的同校同学，也是 Dani 的熟人。",
+    "Andre 是 Ten 提到的新失踪者。"
+  ],
+  "numbers": [
+    "a few weeks ago",
+    "three weeks ago",
+    "a million bars"
+  ]
+}

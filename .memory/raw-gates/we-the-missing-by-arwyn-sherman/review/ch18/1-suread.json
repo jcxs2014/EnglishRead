@@ -1,0 +1,63 @@
+{
+  "chapter": "ch18",
+  "facts": [
+    {
+      "fact": "丹妮匆匆出门不肯说去哪，卡罗琳独自等到深夜。",
+      "quote": "I just have to do something, don’t worry.",
+      "start": 719,
+      "end": 760
+    },
+    {
+      "fact": "丹妮深夜回来，捂着侧腹的手全是血。",
+      "quote": "His hand, pressed against his side, is covered in it.",
+      "start": 1795,
+      "end": 1848
+    },
+    {
+      "fact": "丹妮让卡罗琳去找亚什，指明是走廊那头门上有十字绣的房间。",
+      "quote": "What room?”\n\n“Down hall…one with cross stitch on door.",
+      "start": 2197,
+      "end": 2251
+    },
+    {
+      "fact": "卡罗琳带人赶回时丹妮已被移走，房里只剩一滩血。",
+      "quote": "By the time she forces herself back to the room Dani is gone",
+      "start": 3022,
+      "end": 3082
+    },
+    {
+      "fact": "亚什说丹妮被刺伤但已处理好，休息就能恢复。",
+      "quote": "Dani was stabbed but everything is fine now and he should recover with rest",
+      "start": 3417,
+      "end": 3492
+    },
+    {
+      "fact": "丹妮说查到了交易方式：每月一次，自由代理人向一个人类大批交货，再由他分发。",
+      "quote": "Once a month, the free agent does one large exchange to the human who then distributes it",
+      "start": 3931,
+      "end": 4020
+    },
+    {
+      "fact": "丹妮说线索指向卡莱奥——不在登记册上的自由代理人，靠跟堕落天使混换海洛因。",
+      "quote": "His name is Kaleo. He wasn’t on the registry list but is a free agent who hangs out with turned angels to get heroin.",
+      "start": 4459,
+      "end": 4576
+    },
+    {
+      "fact": "刺伤丹妮的人让他代向莱桑德问好，丹妮不明白对方怎么知道那是他父亲。",
+      "quote": "He told me to say ‘hi’ to Lysander for him.",
+      "start": 4838,
+      "end": 4881
+    }
+  ],
+  "relations": [
+    "亚什是能治伤的家族成员",
+    "塞拉夫随亚什一起去救人",
+    "卡莱奥是未登记的自由代理人",
+    "莱桑德是丹妮的父亲",
+    "刺伤丹妮的人认识莱桑德"
+  ],
+  "numbers": [
+    "Once a month"
+  ]
+}

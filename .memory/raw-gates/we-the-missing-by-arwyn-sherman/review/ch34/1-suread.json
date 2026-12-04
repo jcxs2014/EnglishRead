@@ -1,0 +1,68 @@
+{
+  "chapter": "ch34",
+  "facts": [
+    {
+      "fact": "Caroline 在投币电话亭打给诊所要求堕胎，报出姓名后被前台告知即使当天接诊也已孕期太晚。",
+      "quote": "I’m sorry, Caroline, even if we got you in today, you’re too far along.",
+      "start": 547,
+      "end": 618
+    },
+    {
+      "fact": "她在街头崩溃跪地，Damien 找到她，把她抱上车送回家，再抱进自己的卧室。",
+      "quote": "Damien scoops her up and gently puts her in his car.",
+      "start": 2145,
+      "end": 2197
+    },
+    {
+      "fact": "Jack 进屋坐到床边，向 Damien 低声交代一串像指令的话，Damien 随即离开。",
+      "quote": "soon Jack sits with a slight bounce on the bed, looking at Damien as he rattles off something that sounds like instructions",
+      "start": 3182,
+      "end": 3305
+    },
+    {
+      "fact": "Dimitri 在厨房告诉 Caroline，Damien 认为她疯了，并把 Damien 的不稳定归因于他体内 Nephilim 血统太多。",
+      "quote": "He has too much God in him. It’s the curse of all those earthbound with too much Nephilim blood.",
+      "start": 5132,
+      "end": 5228
+    },
+    {
+      "fact": "Dimitri 追问 Lysander 的近况，问他是否还恨自己的儿子，并说自己一直指望 Lysander 投向他这边。",
+      "quote": "Tell me, how is Lysander doing? Does he still hate his son?",
+      "start": 6356,
+      "end": 6415
+    },
+    {
+      "fact": "Damien 告诉 Caroline，Dimitri 当初第一件事就是把他捅到不能动，但他没死，Dimitri 发现他有用。",
+      "quote": "The first thing Dimitri did was stab me until I couldn’t move.",
+      "start": 7662,
+      "end": 7724
+    },
+    {
+      "fact": "Damien 说他们离开过几年、住在佛罗里达，十三岁回来时装作第一次来这里。",
+      "quote": "We left for a few years, lived in Florida. Then came back when I was thirteen like it was our first time.",
+      "start": 8638,
+      "end": 8743
+    },
+    {
+      "fact": "Damien 邀她当晚去码头下喝酒，Caroline 以身体不舒服拒绝，仍被他拉向窗口。",
+      "quote": "You want to drink under the wharf tonight?",
+      "start": 10339,
+      "end": 10381
+    }
+  ],
+  "relations": [
+    "Caroline 是 Damien 的女友，住在他家他的房间里",
+    "Damien 是 Lysander 的亲生儿子，幼时被 Dimitri 从 Aligned 区带走",
+    "Dimitri 把 Damien 当儿子养，但 Damien 拒绝承认这层关系、只准她直呼其名",
+    "Damien 的母亲是 Lysander 的恋人，在以为儿子死后跳楼自杀",
+    "Dani 与 Caroline 有旧交，Dimitri 称他是她“另一个 Elioud 恋人”",
+    "Jack 是 Damien 的同伴，会直接给他下指令",
+    "Caroline 怀了 Damien 的孩子，尚未当面告诉他"
+  ],
+  "numbers": [
+    "the past week",
+    "thirteen",
+    "a few years",
+    "two of them"
+  ]
+}

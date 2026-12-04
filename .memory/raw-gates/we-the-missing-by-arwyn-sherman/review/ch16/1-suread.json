@@ -1,0 +1,64 @@
+{
+  "chapter": "ch16",
+  "facts": [
+    {
+      "fact": "丹妮说服卡罗琳在公寓住五天，理由是玛丽亚不在家、她需要休息。",
+      "quote": "Dani convinced Caroline to stay for five days.",
+      "start": 34,
+      "end": 80
+    },
+    {
+      "fact": "一个留红胡子的男人开门，声称玛丽亚让他住在这里，并否认卡罗琳住这儿。",
+      "quote": "Maria said I could stay here while she lays low somewhere else.",
+      "start": 2413,
+      "end": 2476
+    },
+    {
+      "fact": "卡罗琳说自己是玛丽亚的女儿，男人把她的手指从门框上掰开赶她走。",
+      "quote": "The man plucks her fingers off the threshold of the door",
+      "start": 2278,
+      "end": 2334
+    },
+    {
+      "fact": "丹妮骂卡罗琳对无用的母亲执念太深。",
+      "quote": "I don’t get your obsession with your useless mother.",
+      "start": 5814,
+      "end": 5866
+    },
+    {
+      "fact": "丹妮第一次说我爱你并承诺永不抛弃她，卡罗琳答应留下。",
+      "quote": "I love you though.” He whispers into her so his words unfold",
+      "start": 7687,
+      "end": 7747
+    },
+    {
+      "fact": "丹妮在墙上贴海报板查案，断定天使焦油不可能出现在人类市场。",
+      "quote": "It’s impossible for angel tar to be in a human market.",
+      "start": 10428,
+      "end": 10482
+    },
+    {
+      "fact": "丹妮捶墙发火，抱怨身为 Precept 的父亲只信高中那条线索、不肯听他的。",
+      "quote": "He has it stuck in his head that it’s coming from the high school off one tip",
+      "start": 12435,
+      "end": 12512
+    },
+    {
+      "fact": "雷奎姆拿着新笔记本上网读陌生人的想法，让卡罗琳发毛。",
+      "quote": "I’ve been reading other people’s thoughts all day.",
+      "start": 14770,
+      "end": 14820
+    }
+  ],
+  "relations": [
+    "玛丽亚是卡罗琳的母亲",
+    "丹妮是卡罗琳的恋人",
+    "莱桑德是丹妮的父亲",
+    "雷奎姆是丹妮的表亲，其母是丹妮的姑姨",
+    "罗杰此前砸开过卡罗琳家的门"
+  ],
+  "numbers": [
+    "five days",
+    "one tip"
+  ]
+}

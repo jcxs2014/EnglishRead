@@ -1,0 +1,66 @@
+{
+  "chapter": "ch33",
+  "facts": [
+    {
+      "fact": "屋顶吃外卖时 Caroline 觉得 lo mein 味道过强、spring roll 反而好吃，Damien 说她口味整个变了。",
+      "quote": "Who swapped out your taste buds and what did they do to Caroline’s?",
+      "start": 2022,
+      "end": 2089
+    },
+    {
+      "fact": "Caroline 想起 Maria 说过怀她时口味像被人换过，随即恐慌：恶心、嗜睡、月经久未至。",
+      "quote": "Maria had told her when she was pregnant with Caroline it was like someone traded her food preferences with someone else.",
+      "start": 2240,
+      "end": 2361
+    },
+    {
+      "fact": "她找借口去买薯片，在药店偷了验孕棒，在厕所等两分钟，结果显示阳性。",
+      "quote": "The + is a slamming door, shattering the premature flood of relief.",
+      "start": 5635,
+      "end": 5702
+    },
+    {
+      "fact": "她已怀孕十三周；诊所医生说必须在周末前、截止线之前预约堕胎，而明天是最后一天。",
+      "quote": "Thirteen weeks of nausea and exhaustion she wrote off as common sickness.",
+      "start": 6875,
+      "end": 6948
+    },
+    {
+      "fact": "Caroline 夜里出走，在巷子里被 Ten 找到；Ten 说 Damien 打电话告诉她 Caroline 失踪、他已找遍她常去的地方。",
+      "quote": "Someone yells her name and she perks up, the voice twisted in her ears so it could be Maria. Instead, it’s Ten.",
+      "start": 11316,
+      "end": 11427
+    },
+    {
+      "fact": "在 24 小时 diner，Caroline 把怀孕写在餐巾纸上给 Ten 看；Ten 提出帮她打电话预约，Caroline 却崩溃，因为她的身体拒绝这个选择。",
+      "quote": "Do you need help doing that? I can call them for you.",
+      "start": 15668,
+      "end": 15721
+    },
+    {
+      "fact": "Ten 再次提出可以随时收留她；Damien 赶到 diner 把她接走，在车里说「你要是死了我会想你」。",
+      "quote": "You can always stay with me. I know I keep saying that. But if anything happens, you should come stay with me.",
+      "start": 17635,
+      "end": 17745
+    },
+    {
+      "fact": "Caroline 问 Damien 如果她怀孕他会怎样，他说会帮她堕胎，还说她「没那么笨」；她低声否认，决定留下孩子。",
+      "quote": "And I would help you get an abortion. That’s the right answer, right?",
+      "start": 20970,
+      "end": 21039
+    }
+  ],
+  "relations": [
+    "Ten 是 Caroline 的朋友，愿收留她",
+    "Maria 是 Caroline 的母亲，十五岁生下她",
+    "Damien 是 Caroline 的男友，也是她腹中孩子的父亲"
+  ],
+  "numbers": [
+    "Thirteen weeks",
+    "fourteen weeks",
+    "fifteen",
+    "five-dollar bill",
+    "24-hour diner",
+    "one hundred twenty Mississippi"
+  ]
+}

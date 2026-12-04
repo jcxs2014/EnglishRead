@@ -1,0 +1,70 @@
+{
+  "chapter": "ch13",
+  "facts": [
+    {
+      "fact": "Dani 把 Caroline 带去保龄球馆和一群朋友聚会，因为这群人是唯一可能通向 angel tar 的线索。",
+      "quote": "this group is the only lead he’s found that might get him to angel tar",
+      "start": 472,
+      "end": 542
+    },
+    {
+      "fact": "Ten 借口试睫毛膏，把正在恐慌发作的 Caroline 拉进洗手间，说知道她需要离开人群喘口气。",
+      "quote": "It’s Ten who breaks her out of the rolling stone of her panic and pulls her into the bathroom before Caroline can respond.",
+      "start": 3006,
+      "end": 3128
+    },
+    {
+      "fact": "Ten 转述警方的推测：Andre 吸毒过量，他的朋友在掩盖，把尸体藏了起来。",
+      "quote": "he overdosed and his friends are covering it up and making a story up that sounds feasible, but they hid the body somewhere",
+      "start": 4151,
+      "end": 4274
+    },
+    {
+      "fact": "Ten 说 Andre 的朋友声称一只野狗带走了他，但动物园的动物都有登记，所以她在撒谎这件事上站警方。",
+      "quote": "Andre apparently took off with it. The police looked into the zoo, and theirs are accounted for, so the friends are lying.",
+      "start": 4511,
+      "end": 4633
+    },
+    {
+      "fact": "Ten 提议为失踪者办一场集会，并要求 Caroline 帮忙，Caroline 答应了。",
+      "quote": "We should do a rally,” Ten declares. “If they don’t think people matter, they should at least know we think they do.",
+      "start": 5812,
+      "end": 5928
+    },
+    {
+      "fact": "公交站上 Caroline 问进展，Dani 说有人已经在接近货源，但还没人查出从哪里拿，只能等。",
+      "quote": "One of them is circling it, but no one’s found out where to get it, so it’s a waiting game.",
+      "start": 8291,
+      "end": 8382
+    },
+    {
+      "fact": "Caroline 转述野狗的说法，Dani 嘴上说那只是嗑嗨了，身体却僵住、明显吞咽，像从中听出了更多。",
+      "quote": "Though he is dismissive, Dani’s body stiffens as if he’s gleaned more from her words than she spoke.",
+      "start": 8741,
+      "end": 8841
+    },
+    {
+      "fact": "Caroline 在公交站长椅上捡到一张小报，上面印着模糊的巨大身影和“目击怪物”的标题，她由此想到天使既然存在，怪物也存在。",
+      "quote": "Angels exist in her world. That means so do monsters.",
+      "start": 11101,
+      "end": 11154
+    }
+  ],
+  "relations": [
+    "Caroline 是 Maria 的女儿，Maria 有毒瘾并在用 angel tar 的世界里失踪风险中。",
+    "Dani 是 Caroline 的男友，正在寻找 angel tar 的来源，其父掌握本地情报。",
+    "Ten 是 Dani 朋友圈里的人，主动接近 Caroline 并成为她的朋友。",
+    "Ten 的母亲与警长有交情，消息经由朋友链传到 Ten。",
+    "Andre 是失踪男孩，据传在失踪前吸毒并跟“很坏的人”混在一起。",
+    "Adrianna 是 Caroline 日记中与 Andre 并列的另一个可能用过 angel tar 的人。",
+    "Damien 出现在公交沿线，与流浪猫亲近，Caroline 对他既厌恶又警惕。"
+  ],
+  "numbers": [
+    "the eighties",
+    "the third time",
+    "glinting quarter",
+    "sixteen",
+    "Seventeen next month",
+    "two thumbs up"
+  ]
+}

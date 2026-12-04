@@ -1,0 +1,64 @@
+{
+  "chapter": "ch30",
+  "facts": [
+    {
+      "fact": "Damien 出去抽烟时，Caroline 在日记里写下：他是天使，受“旧法”约束，所以不可能在卖 angel tar。",
+      "quote": "Damien turned angel, so not dealing AT because he physically can’t since he’s “bound by old laws",
+      "start": 138,
+      "end": 234
+    },
+    {
+      "fact": "她在日记里记下：所谓的恶魔不是恶魔，只是来自 The Dark 的怪物。",
+      "quote": "Demons aren’t demons but just monsters from The Dark.",
+      "start": 379,
+      "end": 432
+    },
+    {
+      "fact": "Damien 说 Aligned 与 Unaligned 跟上帝无关，这个名字是误称。",
+      "quote": "Being Aligned or Unaligned has nothing to do with God. The name is a misnomer.",
+      "start": 2177,
+      "end": 2255
+    },
+    {
+      "fact": "他给出堕落判据：明知不对仍顺从私欲去做。",
+      "quote": "When you give in to your own selfish desires. When you know something is wrong but you do it anyway.",
+      "start": 2451,
+      "end": 2551
+    },
+    {
+      "fact": "他以 Lysander 为例：那人侵害十四岁少年却仍自认无过错，所以没有堕落。",
+      "quote": "How do you think Lysander manages being an abusive child predator and not going Unaligned?",
+      "start": 2677,
+      "end": 2767
+    },
+    {
+      "fact": "Caroline 由此推断：自由特工只要有自认正当的理由，就能继续卖 angel tar。",
+      "quote": "a reason for selling angel tar, one they felt was justified, or if they genuinely convinced themselves they weren’t wrong, they would be able to keep doing it.",
+      "start": 3106,
+      "end": 3265
+    },
+    {
+      "fact": "Damien 说 Aligned 被绑在辖区，离开就会焦虑，许多自由特工靠毒品缓解。",
+      "quote": "Aligned are bound to the districts. They can’t leave without suffering from anxiety and a sense of wrongness.",
+      "start": 4795,
+      "end": 4904
+    },
+    {
+      "fact": "她问他做了什么才堕落，他只说“非常蠢的事”，把烟一口抽到滤嘴。",
+      "quote": "Damien burns the cigarette down to its filter in one drag.",
+      "start": 5417,
+      "end": 5475
+    }
+  ],
+  "relations": [
+    "Damien 是已堕落的 Elioud，父亲是 Dimitri；他认为上帝不在此地。",
+    "Lysander 是仍保持 Aligned 的侵害者，以自认无过错维持身份。",
+    "Dani 曾向 Caroline 解释天使堕落的说法，但 Damien 的说法与之不同。",
+    "自由特工（free agents）指不住辖区、也不属于任何一方的天使。"
+  ],
+  "numbers": [
+    "a few minutes later",
+    "fourteen-year-old",
+    "a long time"
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "chapter": "ch36",
+  "facts": [
+    {
+      "fact": "Kaleo 事件后 Damien 一直往外推她，Caroline 始终没找到机会告诉他两人要当父母。",
+      "quote": "His absence has not provided a great opportunity for her to tell him about their impending parenthood.",
+      "start": 534,
+      "end": 636
+    },
+    {
+      "fact": "她发现 Oracle 给的塔罗牌背面金色字迹其实是坐标，和地图边缘的经纬数字写法相同。",
+      "quote": "Except now it doesn’t look as foreign. It looks exactly like the numbers she was about to write down.",
+      "start": 2917,
+      "end": 3018
+    },
+    {
+      "fact": "她按坐标查到城外一片没有地址的荒地，坐公交到终点站后又步行数小时。",
+      "quote": "There’s a thick chain on the door, brand new and glinting in the fading sun like the flash of a coin in beach sand.",
+      "start": 7282,
+      "end": 7397
+    },
+    {
+      "fact": "她从没上锁的窗户翻进仓库，看见成排桌子、电子秤和一袋袋 angel tar。",
+      "quote": "She’s in the warehouse Dani has been searching for. The hub of everything she’s been attempting to unravel.",
+      "start": 8671,
+      "end": 8778
+    },
+    {
+      "fact": "Damien 和 Jeremy 在仓库里；Damien 把她从桌下拖出来、举枪又认出她，对 Jeremy 谎称她只是跟着来的疯人类女孩。",
+      "quote": "Just some human girl. She followed me here. She’s fucking crazy.",
+      "start": 11569,
+      "end": 11633
+    },
+    {
+      "fact": "Jeremy 说“她这种状况”不该这么晚在外，暗示他知道她怀孕，Damien 却一脸茫然。",
+      "quote": "Better get your girl home.” Jeremy claps Damien on the shoulder. “Little late for someone in her condition.",
+      "start": 13012,
+      "end": 13119
+    },
+    {
+      "fact": "在公路边停车后，Damien 说 Dimitri 正想卖 angel tar、已经和垄断方争了几个月。",
+      "quote": "Dimitri is trying to sell angel tar and has been fighting that monopoly for months.",
+      "start": 19123,
+      "end": 19206
+    },
+    {
+      "fact": "回家后 Damien 把 Caroline 按在白墙前、用台灯照她的脸，拍下她的照片。",
+      "quote": "Damien positions her by the white wall of his room and flicks on the desk lamp, pulling it closer so it shines into Caroline’s face.",
+      "start": 19771,
+      "end": 19903
+    }
+  ],
+  "relations": [
+    "Jeremy 是仓库一方的毒贩管理者，认识 Damien，并看出 Caroline 怀孕",
+    "Damien 替 Dimitri 做事，正在为 Dimitri 争夺 angel tar 生意",
+    "Dani 一直在找 angel tar 的仓库",
+    "Oracle 给 Caroline 的塔罗牌上写着仓库坐标",
+    "Caroline 怀 Damien 的孩子，但一直没告诉他"
+  ],
+  "numbers": [
+    "two distinct classes",
+    "a centimeter",
+    "for months",
+    "a few hours"
+  ]
+}

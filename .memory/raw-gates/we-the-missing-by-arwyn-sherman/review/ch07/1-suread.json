@@ -1,0 +1,64 @@
+{
+  "chapter": "ch07",
+  "facts": [
+    {
+      "fact": "卡罗琳宿醉后坐在屋顶喝橙汁，丹尼拎着蔓越莓汁上来，两人换了饮料。",
+      "quote": "A thump makes her turn to see Dani holding a bottle of cranberry juice.",
+      "start": 537,
+      "end": 608
+    },
+    {
+      "fact": "丹尼为前一晚把她一个人丢下、自己喝醉而道歉。",
+      "quote": "Look, I am really sorry for last night. I shouldn’t have abandoned you and gotten totally wasted.",
+      "start": 1746,
+      "end": 1843
+    },
+    {
+      "fact": "丹尼说明他家不是“公社”，而是一群散居亲戚做肥皂、离网生活。",
+      "quote": "It’s a bunch of loose family members who make soap and live off the grid.",
+      "start": 2286,
+      "end": 2359
+    },
+    {
+      "fact": "丹尼问她能不能吻她，她答应，两人第一次接吻。",
+      "quote": "Dani takes off his sunglasses and leans towards Caroline. The kiss is gentle and hesitant.",
+      "start": 2993,
+      "end": 3083
+    },
+    {
+      "fact": "丹尼告辞时被屋顶通风口绊倒、向后翻出屋顶边缘，背后张开翅膀而没有坠落。",
+      "quote": "A flash of light spreads luminescence flanking to either side of him. Another few pounding steps and she realizes they’re wings.",
+      "start": 4778,
+      "end": 4906
+    },
+    {
+      "fact": "丹尼承认自己违了“不得在有人看见的公共场合飞行”这条大法。",
+      "quote": "breaking the one really big law we have which is to not fly in public where people can see.",
+      "start": 6169,
+      "end": 6260
+    },
+    {
+      "fact": "丹尼说自己是 Nephilim 与凡人的后代 Eliouds，且从未见过上帝，很久没人见过。",
+      "quote": "Not—“ Dani stammers and forces out a smile. “Not for a long time. No.",
+      "start": 7953,
+      "end": 8022
+    },
+    {
+      "fact": "丹尼把掉落的羽毛送给她，说鸟类学家会把它认成白鹭毛。",
+      "quote": "Keep it. An ornithologist will say it’s an egret feather.",
+      "start": 8289,
+      "end": 8346
+    }
+  ],
+  "relations": [
+    "丹尼是卡罗琳的暧昧对象，本章成为她的初吻对象",
+    "丹尼自称 Eliouds（堕落天使与凡人所生 Nephilim 再与凡人繁衍的后代），不是纯天使",
+    "丹尼的父亲管他很严（“tight leash”），且会因他当众展翅而发火",
+    "玛丽亚是卡罗琳的母亲；卡罗琳不知道父亲是谁",
+    "丹尼住在由松散亲属组成、做肥皂并离网生活的“公社”式家庭"
+  ],
+  "numbers": [
+    "eons ago night（母亲做 mimosa 的那晚）",
+    "the one really big law（唯一一条大法）"
+  ]
+}

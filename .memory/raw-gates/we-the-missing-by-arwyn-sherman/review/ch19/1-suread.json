@@ -1,0 +1,67 @@
+{
+  "chapter": "ch19",
+  "facts": [
+    {
+      "fact": "Caroline 错过常坐的那班公交，在校门口等车时 Damien 出现，提出载她一程。",
+      "quote": "Damien appears out of the ether, the sun shining behind him so he is nothing but voice and shadow.",
+      "start": 1131,
+      "end": 1229
+    },
+    {
+      "fact": "Damien 用随身带的 Sharpie 在 Caroline 前臂内侧写下自己的电话号码。",
+      "quote": "Damien takes her arm into his hand, writes his number in small, exact print below the crook of her elbow.",
+      "start": 5169,
+      "end": 5274
+    },
+    {
+      "fact": "Caroline 告诉 Dani 明天是为失踪者办的守夜活动，Dani 坚持两人都去。",
+      "quote": "“The vigil is tomorrow. For the missing people.”",
+      "start": 6521,
+      "end": 6569
+    },
+    {
+      "fact": "晚餐备菜时 Requiem 并非当班却被 Rhea 劝走，他把刀砸在砧板上离开。",
+      "quote": "Requiem slams the knife onto the cutting board.",
+      "start": 8165,
+      "end": 8212
+    },
+    {
+      "fact": "守夜现场 Dani 告诉 Caroline 来了很多幻形恶魔，但没有 Kaleo。",
+      "quote": "“No. But a lot of glamoured demons. Which is weird.”",
+      "start": 13966,
+      "end": 14018
+    },
+    {
+      "fact": "Requiem 在 Dani 房门口抓住 Caroline 并舔她的脸，Dani 把他甩到墙上。",
+      "quote": "At the last moment she turns her head and he laps up her cheek like a beached whale.",
+      "start": 17035,
+      "end": 17119
+    },
+    {
+      "fact": "Dani 告诉 Caroline，家里认为 Requiem 正在“转化”。",
+      "quote": "“We think Requiem is turning. No one knows what to do about it.”",
+      "start": 20104,
+      "end": 20168
+    },
+    {
+      "fact": "Dani 答应第二天带 Caroline 去 boardwalk。",
+      "quote": "“I’m taking you to the boardwalk tomorrow,” he says.",
+      "start": 20898,
+      "end": 20950
+    }
+  ],
+  "relations": [
+    "Dani 是 Caroline 的男朋友，Caroline 住在他家（district 的大宅）。",
+    "Requiem 与 Dani 同住一所房子，是家中年轻男性成员，对 Caroline 有占有欲。",
+    "Rhea 主持宅内家务与晚餐轮值。",
+    "Ten 是 Caroline 的朋友，负责守夜活动的许可与宣传。",
+    "Damien 是 Caroline 认识的外部人物，给她留下电话号码。",
+    "Maria 是 Caroline 的母亲，Caroline 一直担心她。"
+  ],
+  "numbers": [
+    "three days",
+    "tomorrow",
+    "two knocks",
+    "hundreds of candles"
+  ]
+}

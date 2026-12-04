@@ -1,0 +1,68 @@
+{
+  "chapter": "ch35",
+  "facts": [
+    {
+      "fact": "一个陌生男人推门进了 Damien 的房间，Caroline 认出他就是一直找不到的 Kaleo。",
+      "quote": "This is the elusive Kaleo. Caroline reminds herself to take even breaths as she shakes his hand",
+      "start": 1605,
+      "end": 1700
+    },
+    {
+      "fact": "Kaleo 谎称约在自家见 Damien，Caroline 跟他出门前把 Yaesh 送的刀塞进法兰绒上衣口袋。",
+      "quote": "When Kaleo turns, she grabs the knife Yaesh gave her and slips it into the front pocket of her cotton flannel.",
+      "start": 3553,
+      "end": 3663
+    },
+    {
+      "fact": "Kaleo 说自己不替 Dimitri 做事，他的老板不把他当消耗品，也不像 Sidorovens 那样不停抢地盘。",
+      "quote": "My boss doesn’t view me as expendable and isn’t constantly pushing for more territory, unlike the fucking Sidorovens.",
+      "start": 4897,
+      "end": 5014
+    },
+    {
+      "fact": "Caroline 说出自己怀孕，Kaleo 当场判断她在撒谎，说她的谎话太差。",
+      "quote": "You don’t want me. I’m pregnant.” She has never said the words aloud",
+      "start": 7071,
+      "end": 7139
+    },
+    {
+      "fact": "车停在 Kaleo 家外，她趁他解安全带时抽出刀捅进他肚子，又抢过杯座里的手机捅第二刀。",
+      "quote": "As Kaleo unbuckles his seatbelt she liberates the knife from its hiding place, carving through the air before plunging it into his gut.",
+      "start": 8220,
+      "end": 8355
+    },
+    {
+      "fact": "她砸窗躲进卫生间，用 Kaleo 的手机翻到 Damien 的号码拨过去求救。",
+      "quote": "The keypad of his phone turns red as she taps through his contacts, finding Damien’s number",
+      "start": 10464,
+      "end": 10555
+    },
+    {
+      "fact": "Kaleo 举枪，Damien 赶到并连开数枪打中他胸口，Caroline 的肘部被子弹擦伤。",
+      "quote": "six spots of red bloom in Kaleo’s chest, and Damien has the gun and she’s on the ground where he’s shoved her",
+      "start": 14362,
+      "end": 14471
+    },
+    {
+      "fact": "回程后她翻 Damien 的手机，发现标着 M A R I A 的号码，拨通后听到母亲的语音问候。",
+      "quote": "Caroline sees a name she doesn’t expect and it makes her almost drop the phone. M A R I A.",
+      "start": 22092,
+      "end": 22182
+    }
+  ],
+  "relations": [
+    "Kaleo 是为另一个老板做事的自由人，不隶属 Dimitri，且与 Damien 互相厌恶",
+    "Dimitri 一族被称作 Sidorovens，Damien 是其成员",
+    "Maria 是 Caroline 的母亲，Shaina 是 Maria 的朋友",
+    "Yaesh 给过 Caroline 一把折叠刀",
+    "Dani 是 Caroline 的旧搭档，她事后用 Damien 的手机打电话告知 Kaleo 的死讯",
+    "Ten 是 Caroline 与 Damien 共同认识的人"
+  ],
+  "numbers": [
+    "nine",
+    "half an hour has gone by",
+    "thirty minutes",
+    "six spots of red",
+    "two rings"
+  ]
+}

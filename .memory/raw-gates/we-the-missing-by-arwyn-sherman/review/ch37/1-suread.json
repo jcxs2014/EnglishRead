@@ -1,0 +1,65 @@
+{
+  "chapter": "ch37",
+  "facts": [
+    {
+      "fact": "Damien 坚持让 Caroline 当天去学校，不顾她无法在开学两个月后重新注册的顾虑。",
+      "quote": "Damien had insisted she go to school today and wouldn’t listen to her reasoning that she couldn’t just show up two months into the new school year",
+      "start": 174,
+      "end": 320
+    },
+    {
+      "fact": "Dani 在走廊把 Caroline 拉进储物柜之间的凹处，双臂交叉、脚抵住她的脚不让她走。",
+      "quote": "Dani crosses his arms and places his foot against hers as if he’s a door stopper and she’s an unruly door.",
+      "start": 878,
+      "end": 984
+    },
+    {
+      "fact": "Dani 告诉 Caroline，Kaleo 并非自由代理人，因为大量天使焦油刚涌入市场。",
+      "quote": "Kaleo was not the free agent because a fuck load of angel tar just dumped into the market.",
+      "start": 1433,
+      "end": 1523
+    },
+    {
+      "fact": "Caroline 用 Dani 给的 Sharpie 把仓库坐标写在他手臂上，并隐瞒 Damien 当时也在场。",
+      "quote": "Using a Sharpie Dani provides her, she writes the coordinates on his arm. She doesn’t tell him that Damien was there",
+      "start": 1896,
+      "end": 2012
+    },
+    {
+      "fact": "Caroline 离开学校，跑到校外付费电话反复打给 Damien，无人接听。",
+      "quote": "She leaves before Dani can respond, running to the payphone outside of the school. She calls Damien again and again but he doesn’t pick up.",
+      "start": 3814,
+      "end": 3953
+    },
+    {
+      "fact": "Ten 谎称家里有急事离校，在公园长椅上找到膝盖新撕裂的 Caroline，把她带回家并提出收留她。",
+      "quote": "had feigned a family emergency and instead retrieved Caroline. She found her collapsed on a park bench putting pressure on her freshly re-torn knee and took her home.",
+      "start": 4555,
+      "end": 4721
+    },
+    {
+      "fact": "夜里 Damien 到 Ten 家砸门搜人，Caroline 躲进食品储藏间；他掰断 Ten 的翻盖手机。",
+      "quote": "Damien has her phone, bending it back so the screen snaps off the hinge, falling to the ground in two pieces.",
+      "start": 11056,
+      "end": 11165
+    },
+    {
+      "fact": "Damien 把 Caroline 抱出门外，她咬他肩胛，他松手将她摔在水泥地上，肘部旧伤复发。",
+      "quote": "she bites his shoulder blade, her teeth shifting against the cotton of his shirt. He curses and drops her.",
+      "start": 9685,
+      "end": 9791
+    }
+  ],
+  "relations": [
+    "Damien 是 Caroline 的男朋友（他对 Ten 称 Caroline 为 my fucking girlfriend）",
+    "Dimitri 是 Damien 的父亲（Damien 说 wait until my father finds you）",
+    "Ten 是 Caroline 的同校同学，在 Advanced Algebra 课上看到她在公园",
+    "Dani 向 Caroline 提供派系与天使焦油的情报，并称自己的父亲 fucking insane",
+    "Caroline 的母亲已数月未出现，她独自生活、怕被报给 CPS"
+  ],
+  "numbers": [
+    "two months into the new school year",
+    "only having dropped out a few months prior",
+    "my parents are in Boston right now but they said you could when I asked months ago"
+  ]
+}

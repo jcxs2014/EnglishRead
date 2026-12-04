@@ -1,0 +1,65 @@
+{
+ "chapter": "ch41",
+ "facts": [
+  {
+   "fact": "Caroline 翻窗回来，发现 Damien 正在桌边准备注射，分装袋已空。",
+   "quote": "Damien sits at his desk when Caroline slips back through the window. He’s preparing a needle, the portioned baggie empty and cast aside.",
+   "start": 38,
+   "end": 174
+  },
+  {
+   "fact": "Damien 翻出了 Caroline 的日记并已读完。",
+   "quote": "She notices the bent, gray cover of her journal on his desk and her lungs clamp around the oxygen in her chest.",
+   "start": 634,
+   "end": 745
+  },
+  {
+   "fact": "Damien 赶她走，说再也不想见到她。",
+   "quote": "I never want to see you again. Get out of my fucking house.",
+   "start": 1509,
+   "end": 1568
+  },
+  {
+   "fact": "Damien 说明 Kaleo 生父是人类、母系 Nephilim 血统不足，生理上只是人类。",
+   "quote": "His father was human, and his mother’s bloodline didn’t have enough Nephilim in it to give him any Elioud traits.",
+   "start": 1305,
+   "end": 1418
+  },
+  {
+   "fact": "Damien 追问她拿走的地图，她承认用地图找到了仓库。",
+   "quote": "The ones you took. That I used to track my routes before I memorized them.",
+   "start": 1982,
+   "end": 2056
+  },
+  {
+   "fact": "Damien 抓住她双腕把她拖出门外，摔上门。",
+   "quote": "Damien grabs both her wrists and maneuvers her backwards, past the offending journal, through the threshold of his door and depositing her into the hallway.",
+   "start": 3051,
+   "end": 3207
+  },
+  {
+   "fact": "客厅里的怪物因“她不再受他保护”而围住她，堵住门口。",
+   "quote": "Caroline realizes how badly she’s fucked everything when the creature with a flat, thick tail slides its way to block her path",
+   "start": 4933,
+   "end": 5059
+  },
+  {
+   "fact": "猴子状怪物撕开她的手腕，slug 打断她的肋骨和腿，她失去意识前听见 Damien 叫她。",
+   "quote": "The flesh of her wrist parts under black claws, bursting like a crimson geyser as her hand flops useless",
+   "start": 7922,
+   "end": 8026
+  }
+ ],
+ "relations": [
+  "Damien 是 Caroline 的恋人，刚发现她接近他的真实目的",
+  "Caroline 最初为追查 angel tar 而接近 Damien",
+  "Kaleo 生理上是人类，文化上属 Elioud 一方",
+  "Damien 家客厅的嵌合体怪物受 Damien 约束，保护 Caroline",
+  "Dani 属 Aligned，Damien 让她“去告诉 Dani 一切”"
+ ],
+ "numbers": [
+  "five minutes",
+  "four minutes",
+  "three minutes"
+ ]
+}

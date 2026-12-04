@@ -1,0 +1,68 @@
+{
+ "chapter": "ch24",
+ "facts": [
+  {
+   "fact": "学期最后几周卡罗琳都没露面，学校的逃课通知只会打到早已停机的号码。",
+   "quote": "The final weeks of school had come and gone without Caroline present.",
+   "start": 42,
+   "end": 111
+  },
+  {
+   "fact": "达米安说 Kaleo 替他父亲做事，他宁愿余生都不必再跟 Kaleo 通话。",
+   "quote": "I talk to him on the phone because he works for my dad.",
+   "start": 1164,
+   "end": 1219
+  },
+  {
+   "fact": "车载电台说 I-95 多个出口因“一群野狗”引发的车祸封闭，卡罗琳立刻想到 Andre 失踪时也是野狗的说法。",
+   "quote": "I-95 is shut down at multiple exits due to a crash caused by a pack of wild dogs",
+   "start": 2822,
+   "end": 2902
+  },
+  {
+   "fact": "电台节目讨论媒体如何挑选值得报道的失踪者，卡罗琳直接关掉收音机，并记下要查野狗相关的新闻。",
+   "quote": "another case of the media deciding what type of missing person is worth their attention",
+   "start": 3673,
+   "end": 3760
+  },
+  {
+   "fact": "在码头，达米安把卡罗琳拦腰扛上肩、扔进海里，两人在水里拥吻。",
+   "quote": "Damien scoops her around the knees and hauls her over his shoulder.",
+   "start": 5649,
+   "end": 5716
+  },
+  {
+   "fact": "达米安说母亲在他八岁那年出意外从楼上坠落去世，那是十一年前的事。",
+   "quote": "She died. There was an accident when I was eight. She fell off a building.",
+   "start": 7765,
+   "end": 7839
+  },
+  {
+   "fact": "达米安承认给 Maria 供货，但说她只用 AT 时他并没卖；Roger 过量之后她才被吓住。",
+   "quote": "I didn’t when she was only doing AT. But she got spooked after Roger overdosed.",
+   "start": 8822,
+   "end": 8901
+  },
+  {
+   "fact": "达米安描述 AT：效力持续更久，代价是像死了几分钟。",
+   "quote": "It lasts longer. Only downside is it’s like you’re dead for a few minutes.",
+   "start": 11218,
+   "end": 11292
+  }
+ ],
+ "relations": [
+  "Damien 的母亲在他八岁时坠楼身亡，他由父亲（Dimitri 传话的那位）管着干活。",
+  "Damien 给 Caroline 的母亲 Maria 供药；Maria 只用 AT 时他并没有卖。",
+  "Kaleo 替 Damien 的父亲做事，Damien 极不愿与他来往。",
+  "Caroline 不知道生父是谁，认为 Maria 知道却不肯说。",
+  "Ten 的集会引发了媒体对失踪者的持续报道。",
+  "Andre 的朋友曾告诉警方，他失踪时现场有野狗。"
+ ],
+ "numbers": [
+  "Only two more",
+  "I-95",
+  "when I was eight",
+  "eleven years ago",
+  "a few minutes"
+ ]
+}

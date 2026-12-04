@@ -1,0 +1,69 @@
+{
+  "chapter": "ch01",
+  "facts": [
+    {
+      "fact": "Caroline 在公交站的贴海报墙前停下，逐张核对失踪者名单，看有没有新名字。",
+      "quote": "Caroline steps back and looks at the expanse of posters that bloom across the wall by the bus stop.",
+      "start": 540,
+      "end": 639
+    },
+    {
+      "fact": "墙上多了一张新海报：Shaina Tooley 失踪；Caroline 认得她是母亲的朋友，把年龄、外貌、最后穿着抄进本子。",
+      "quote": "She writes Shaina Tooley, 26, brown hair, 5‘ 5“, 120 lbs, last seen wearing: cowboy boots at central station.",
+      "start": 1788,
+      "end": 1897
+    },
+    {
+      "fact": "公交车上一个同龄男孩上车，两人对视，她立刻移开眼，慌忙把日记和荧光笔塞回背包。",
+      "quote": "She hurriedly throws her journal and pens back into her backpack, sticking the corner of her thumb into her mouth",
+      "start": 3741,
+      "end": 3854
+    },
+    {
+      "fact": "到校后 Dani 站到她敞开的储物柜旁搭话，问她柜门是不是开着。",
+      "quote": "“Is that an open locker?” The boy from the bus stands above her.",
+      "start": 5912,
+      "end": 5976
+    },
+    {
+      "fact": "Dani 自我介绍叫 Dani，Caroline 努力微笑、报上名字，不确定是否还要说别的。",
+      "quote": "Caroline tries to smile and offers her name. Wonders if she is supposed to say anything else.",
+      "start": 6708,
+      "end": 6801
+    },
+    {
+      "fact": "Dani 说喜欢她柜里那张美人鱼照片，想去看整个展览，还夸作者有才华；她只回了一句“It’s nice”。",
+      "quote": "“I like that photo,” Dani gestures towards the merman in her locker. “I want to see the whole exhibit. He’s really talented.”",
+      "start": 6911,
+      "end": 7036
+    },
+    {
+      "fact": "她起身太快碰掉上方失踪海报，用手按住、重新贴好胶带后逃去上课。",
+      "quote": "She slaps her hand over it to interrupt it breaking completely off.",
+      "start": 7669,
+      "end": 7736
+    },
+    {
+      "fact": "她因为没人记录失踪者，才开始自己收集名字；警方认为成年人有权消失。",
+      "quote": "She started collecting names upon realizing no one else was.",
+      "start": 4452,
+      "end": 4512
+    }
+  ],
+  "relations": [
+    "Caroline 是 Maria 的女儿，独自记录失踪者名单",
+    "Shaina Tooley 是 Maria 的朋友，26 岁，常出现在 Maria 家客厅",
+    "Dani 是与 Caroline 同乘公交、同校的男生",
+    "Caroline 的父亲不在场，她照镜子猜自己像父亲",
+    "Caroline 是 sophomore（高二/十年级），储物柜分到最差的一个"
+  ],
+  "numbers": [
+    "26",
+    "5‘ 5“",
+    "120 lbs",
+    "six months ago",
+    "Four months later",
+    "last half year",
+    "sophomore"
+  ]
+}

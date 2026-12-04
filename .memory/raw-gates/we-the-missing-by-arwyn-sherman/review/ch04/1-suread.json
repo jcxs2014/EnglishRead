@@ -1,0 +1,65 @@
+{
+  "chapter": "ch04",
+  "facts": [
+    {
+      "fact": "Caroline 在学习课时查了清醒屋（sober-living house）的资料，找到 Shaina 的住处并登门。",
+      "quote": "Having looked up sober-living houses during study hall and found where Shaina lives",
+      "start": 28,
+      "end": 111
+    },
+    {
+      "fact": "她预先写好要问 Shaina 室友的五个问题，站在门口低头看这份清单。",
+      "quote": "She looks down at the questions she’s written to ask Shaina’s roommates.",
+      "start": 584,
+      "end": 656
+    },
+    {
+      "fact": "开门女子让她进屋，并指着沙发上的男子说那是 Shaina 的男友（Alec）。",
+      "quote": "She tentatively steps inside as the woman says, “That’s her boyfriend.”",
+      "start": 3269,
+      "end": 3340
+    },
+    {
+      "fact": "毛衣女孩怪 Alec 不该贴寻人海报，说现在所有人都打电话来烦他们。",
+      "quote": "Alec shouldn’t have put up those stupid posters. Everyone’s calling us now.",
+      "start": 3708,
+      "end": 3783
+    },
+    {
+      "fact": "毛衣女孩说 Shaina 走的那晚两人吵得很凶，但她自己也没跟 Shaina 联系过。",
+      "quote": "But they fought hard the night she dipped and he knows that.",
+      "start": 4140,
+      "end": 4200
+    },
+    {
+      "fact": "Jane 自称 Jane，说以前去过 Caroline 家几次，那时她还更小。",
+      "quote": "I’m Jane. I’ve been to your place a few times. You were a bit younger, though.",
+      "start": 4958,
+      "end": 5036
+    },
+    {
+      "fact": "Caroline 回答自己十五岁；她比母亲当年生她时还大一岁，因此不愿谈母亲的年龄。",
+      "quote": "Fifteen,” Caroline says quietly. She doesn’t like talking about her mother’s age",
+      "start": 5210,
+      "end": 5290
+    },
+    {
+      "fact": "她离开时在走道上撞上一个同龄男孩；男孩抓住她手臂，问她是否想过有人愿意失踪，并翻看她沾墨的手。",
+      "quote": "Have you considered some people like being lost?",
+      "start": 7918,
+      "end": 7966
+    }
+  ],
+  "relations": [
+    "Alec 是 Shaina 的男友（同住那栋 sober-living 房）",
+    "Jane 是 Caroline 母亲 Maria 的旧识，去过 Caroline 家",
+    "那位未具名的“毛衣女孩”是 Alec/Shaina 圈子里的住户，认识 Maria",
+    "Caroline 是 Maria 的女儿，15 岁；Maria 15 岁生下她",
+    "门口出现的陌生男孩（本章未点名）后来在派对再遇，Caroline 疑其为 Damien"
+  ],
+  "numbers": [
+    "Fifteen",
+    "twelve",
+    "a year older than her mother was when she had her"
+  ]
+}

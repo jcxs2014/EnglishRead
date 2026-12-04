@@ -1,0 +1,65 @@
+{
+  "chapter": "ch31",
+  "facts": [
+    {
+      "fact": "Caroline 借跑腿名义离开 Damien 家，到影院附近的付费电话打给 Dani，提出「自由代理人悖论」：转变不是上帝旨意，而是人打破自己的道德准则。",
+      "quote": "When someone turns, it’s not God’s will. It’s when they break their own moral code.",
+      "start": 957,
+      "end": 1040
+    },
+    {
+      "fact": "Dani 反驳这是 Unaligned 的托词，并解释 Old Laws 是早于 Nephilim 的魔法，恶魔与堕落天使无法违反；其余是 New Law，有法庭与 lockup，关的多是 halfling。",
+      "quote": "The Old Laws are a type of magic that happened way before even Nephilim existed. Demons can’t break Old Laws.",
+      "start": 2753,
+      "end": 2862
+    },
+    {
+      "fact": "Dani 追问她是否跟 Damien 上床，并断言 Damien 不会真正信任她、她很快会死；Caroline 挂断电话，忘了问魔法的事。",
+      "quote": "You’re going to fail. Damien will never trust you enough to let you in.",
+      "start": 3951,
+      "end": 4022
+    },
+    {
+      "fact": "Caroline 回到 Damien 家，Damien 已从她走远路打公共电话推断出她联系的是 Dani，当面点破她「在付费电话旁当婊子」。",
+      "quote": "Knew it. Figured there was only one person you’d walk all the way to a payphone for instead of asking for mine.",
+      "start": 5004,
+      "end": 5115
+    },
+    {
+      "fact": "Damien 掐住她下巴命她有问题只许问他，随后把她赶出家门；Caroline 走到第一个路口开始哭，认定自己不会回 Damien 家。",
+      "quote": "I think you should leave. I don’t really want to be around you.",
+      "start": 6012,
+      "end": 6075
+    },
+    {
+      "fact": "Caroline 被一家 PSYCHIC 招牌吸引进店，店里的 Oracle 让她抽塔罗，抽出 The Devil，并说这张牌是问她如何把自己变成囚徒。",
+      "quote": "She places it face up and Caroline sees a demonic figure with horns rise above two humans in chains at its feet.",
+      "start": 10028,
+      "end": 10140
+    },
+    {
+      "fact": "Oracle 用生肉喂一只狗与狮拼成的怪物，Caroline 凭夹克与高中校徽认出那是 Tracey。",
+      "quote": "Caroline recognizes the jacket as the same one Tracey wore the day she tromped across Damien’s yard and demanded he sell her drugs.",
+      "start": 13589,
+      "end": 13720
+    },
+    {
+      "fact": "Yaesh 穿黑衣、背剑在 Damien 家街区拦住她，抓住她手腕要她「摆脱它」并保证做到；Caroline 咬他的手挣脱跑回 Damien 家，Damien 随后解释 Oracle 是被魔法腐化的人类。",
+      "quote": "Yaesh seizes her wrist, quick like a striking snake, and yanks her toward him.",
+      "start": 18443,
+      "end": 18521
+    }
+  ],
+  "relations": [
+    "Dani 是 Caroline 的前男友，属 Aligned 天使一方",
+    "Damien 是 Caroline 的男友，属 Unaligned 的 Elioud",
+    "Dimitri 是 Damien 的父亲",
+    "Yaesh 是与 Caroline 同区的 Elioud，属 Aligned 一方、当晚在猎杀恶魔",
+    "Oracle 自称曾是人类、被魔法腐化",
+    "Tracey 是 Damien 的旧顾客，已变成怪物、被 Oracle 收留"
+  ],
+  "numbers": [
+    "over four thousand years’ worth of texts",
+    "a millennium or two"
+  ]
+}

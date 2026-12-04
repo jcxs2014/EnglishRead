@@ -1,0 +1,67 @@
+{
+ "chapter": "ch23",
+ "facts": [
+  {
+   "fact": "达米安这一周来第一次把她单独留下，她趁机回到 Shaina 家找 Alec 打听。",
+   "quote": "Damien had left her alone for the first time in the week since she’d been staying with him",
+   "start": 252,
+   "end": 342
+  },
+  {
+   "fact": "Alec 说 Shaina 曾有个工作机会，但对方非常可疑，要带她去另一个城市。",
+   "quote": "She had this job opportunity, but the guy was shady as hell.",
+   "start": 2325,
+   "end": 2385
+  },
+  {
+   "fact": "Alec 把 Maria 说 Roger 变成鸟的话当疯话转述，随即意识到自己在对 Maria 的女儿说话而道歉。",
+   "quote": "Maria was saying some fucking insane shit about him turning into a bird.",
+   "start": 1369,
+   "end": 1441
+  },
+  {
+   "fact": "Alec 断言达米安并不卖 AT（angel tar），但承认他自己用得够多、早该去卖。",
+   "quote": "He doesn’t deal AT.” Alec looks at her like this is known and she has exposed her as an interloper.",
+   "start": 3469,
+   "end": 3568
+  },
+  {
+   "fact": "Alec 说 Maria 有了新工作、在某处赚很多钱，自从 Jimmy 之后他就没再跟进她的事。",
+   "quote": "Somewhere she’s making a ton of money. I stopped keeping track after Jimmy.",
+   "start": 4833,
+   "end": 4908
+  },
+  {
+   "fact": "达米安发现她不在、追问她去了哪；他知道她在撒谎，只是把火压了下去。",
+   "quote": "He knows she’s lying. A stark second where the tension makes her jaw crack before he straightens.",
+   "start": 6208,
+   "end": 6305
+  },
+  {
+   "fact": "达米安的亲人 Dimitri 当面讥讽她是“最新的战利品”，说达米安通常很快就厌倦。",
+   "quote": "Funny, they normally don’t last this long. He usually gets bored.",
+   "start": 8550,
+   "end": 8615
+  },
+  {
+   "fact": "Tracey 把达米安叫走一阵，他回来后换了长袖衬衫并瘫坐；卡罗琳掀开他袖子，看到藏起来的针眼。",
+   "quote": "She holds the cigarette in her teeth and pulls up his sleeve to show the needle mark he hid.",
+   "start": 13665,
+   "end": 13757
+  }
+ ],
+ "relations": [
+  "Alec 是 Shaina 的男朋友，也是 Caroline 打听 Shaina 下落的对象。",
+  "Kaleo 是 Alec 口中带 Shaina 去另一个城市的可疑中间人（Alec 记成 “Calixto”）。",
+  "Jane 认为 Shaina 出走是为了离开 Alec（Alec 转述）。",
+  "Dimitri 是 Damien 的亲人，代 Damien 的父亲传话。",
+  "Tracey 是纠缠 Damien 的女孩，来时还带着一个沉默的女伴。",
+  "Maria 是 Caroline 的母亲，也是 Alec 认识、会谈论的人。"
+ ],
+ "numbers": [
+  "first time in the week",
+  "another city",
+  "a ton of money",
+  "after Jimmy"
+ ]
+}

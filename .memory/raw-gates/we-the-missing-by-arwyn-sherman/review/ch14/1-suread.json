@@ -1,0 +1,69 @@
+{
+  "chapter": "ch14",
+  "facts": [
+    {
+      "fact": "Caroline 在 NAMUS 上查到大量无名死者和失踪者，两个数字都超出她的预期。",
+      "quote": "The first thing she learns on NAMUS is that there are a lot of unidentified dead people.",
+      "start": 36,
+      "end": 124
+    },
+    {
+      "fact": "她和 Dani 这几周定了一套归档法：日记里写名字加编号，编号对应一张索引卡。",
+      "quote": "In her journal, she writes the name and a number, which corresponds to an index card.",
+      "start": 614,
+      "end": 699
+    },
+    {
+      "fact": "她翻查后发现母亲的朋友出现在失踪名单上的数量比自己原先以为的多。",
+      "quote": "There are more of her mother’s friends than she initially thought",
+      "start": 818,
+      "end": 883
+    },
+    {
+      "fact": "图书馆外 Damien 再次出现，问她有没有新线索，并说有些人并不想被找到。",
+      "quote": "Remember, some people don’t want to be found.",
+      "start": 2031,
+      "end": 2076
+    },
+    {
+      "fact": "Damien 主动提出开车送她，还嘲讽她的外套破旧，Caroline 拒绝，说自己坐公交没关系。",
+      "quote": "I’m fine taking the bus. I don’t mind it.",
+      "start": 2698,
+      "end": 2739
+    },
+    {
+      "fact": "Damien 直接问她父母里哪一个是瘾君子，Caroline 后退抓住包带，喊他别烦她，跑去赶上公交。",
+      "quote": "So, which one of your parents is the junkie?",
+      "start": 3472,
+      "end": 3516
+    },
+    {
+      "fact": "Dani 和母亲 Rhea 在壁炉边做填字游戏，Rhea 让 Caroline 帮忙答一道 1986 年首演的歌剧。",
+      "quote": "What’s a popular opera that came out in 1986?",
+      "start": 4528,
+      "end": 4573
+    },
+    {
+      "fact": "Seraph 守在 Dani 房门口拦住 Caroline，警告她绝不能和 Dani 生孩子，并要她对所有人保密，连 Dani 也不能说。",
+      "quote": "You can’t have a baby with Dani. Ever. Even when you two are adults.",
+      "start": 6824,
+      "end": 6892
+    }
+  ],
+  "relations": [
+    "Damien 是反复接近 Caroline 的陌生人，他知道她母亲是瘾君子。",
+    "Rhea 是 Dani 的母亲，与 Dani 一起做填字游戏，对 Caroline 友善。",
+    "Seraph 是天使一方成员，瞒着议会（council）向 Caroline 发出警告。",
+    "Yaesh 是天使一方成员，曾告诫 Seraph 不要干涉。",
+    "Dani 与 Rhea 同住（壁炉、客厅），Caroline 常去他家。",
+    "Ten 是唯一知道 Caroline 与 Dani 亲密关系的人。"
+  ],
+  "numbers": [
+    "1986",
+    "fifteen years on you",
+    "Fourteen down",
+    "a few months",
+    "the last five minutes",
+    "two ‘p’s"
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "chapter": "ch15",
+  "facts": [
+    {
+      "fact": "因为母亲没交暖气费，Caroline 在冷而黑的房间里被“婴儿哭声”惊醒，随后发现那是母亲在客厅尖叫。",
+      "quote": "Her mother forgot to pay the heating bill, so her bed is cold and her room dark when Caroline wakes to a baby crying.",
+      "start": 34,
+      "end": 151
+    },
+    {
+      "fact": "客厅里站着的不是 Roger，而是一只鹰头、带 Roger 纹身、蛇身羊腿的怪物。",
+      "quote": "A vaguely human neck that has Roger’s tattoo, mocking now that he’s become an actual avian, melting into a serpentine body and goat legs.",
+      "start": 1705,
+      "end": 1842
+    },
+    {
+      "fact": "怪物朝她们扑来时 Maria 用身体护住女儿，随后怪物撞碎窗户飞了出去。",
+      "quote": "The window behind them explodes as the grotesque body flies through it.",
+      "start": 2907,
+      "end": 2978
+    },
+    {
+      "fact": "Caroline 打电话给 Dani，Dani 打断她的笑，告诫她不要报警，并说要带家人过来。",
+      "quote": "No, you’re not crazy, but don’t call the police about this.",
+      "start": 4739,
+      "end": 4798
+    },
+    {
+      "fact": "Lysander 到场后蹲在怪物待过的角落，从踢脚线上擦下黑色残留物去闻。",
+      "quote": "Lysander surveys the scene with cold calculation, crouches by the corner the creature was in, and wipes a black residue off the baseboard.",
+      "start": 6161,
+      "end": 6299
+    },
+    {
+      "fact": "Caroline 不肯离开母亲，但最终明白今晚必然跟 Dani 一家走，就像母亲的消失一样无法阻止。",
+      "quote": "She knows she’s going to end tonight walking out with Dani and his family.",
+      "start": 8955,
+      "end": 9029
+    },
+    {
+      "fact": "她仓促收拾衣物和课本，五分钟后出门，到了街区才想起忘了牙刷。",
+      "quote": "When they get to the district, Caroline realizes she forgot her toothbrush.",
+      "start": 10827,
+      "end": 10902
+    },
+    {
+      "fact": "次日 Dani 在温室告诉她：angel tar 会把人变成恶魔，有人利用成瘾者制造恶魔，好让地狱之门变大。",
+      "quote": "That angel tar turns humans into demons, and whoever got it into that market is exploiting people with drug addictions to raise the number of demons here.",
+      "start": 12436,
+      "end": 12590
+    }
+  ],
+  "relations": [
+    "Roger 是 Maria 的男友，变成怪物后撞窗逃走。",
+    "Maria 是 Caroline 的母亲，用身体护住女儿，事后由 Yaesh 安排去处。",
+    "Lysander 是 Dani 的父亲、本区（district）的领袖，负责现场勘查与审问 Maria。",
+    "Yaesh 与 Rhea 同属天使一方，Rhea 负责劝 Caroline 离开家。",
+    "Caroline 最终住进 Dani 家的街区，母亲被留下另作安置。"
+  ],
+  "numbers": [
+    "two rings",
+    "less than five minutes",
+    "weeks prior",
+    "A single, brown feather"
+  ]
+}

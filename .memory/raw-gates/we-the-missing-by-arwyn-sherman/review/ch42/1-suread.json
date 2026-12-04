@@ -1,0 +1,68 @@
+{
+ "chapter": "ch42",
+ "facts": [
+  {
+   "fact": "Yaesh 告诉她右耳听不见，但医生们认为她会康复。",
+   "quote": "You can’t hear out of your right ear,” he explains, words suddenly clear. “They’re optimistic you’ll heal though.",
+   "start": 1503,
+   "end": 1616
+  },
+  {
+   "fact": "Yaesh 说她已昏迷近两个月，为不让人类察觉而缓慢治疗。",
+   "quote": "We had to work slowly with how damaged your body was, and to keep humans from noticing. You’ve been here for close to two months.",
+   "start": 2198,
+   "end": 2327
+  },
+  {
+   "fact": "孩子因伤势被迫提前剖出，存活不久后死亡。",
+   "quote": "They had to deliver him to stabilize you, and it was too early.",
+   "start": 2540,
+   "end": 2603
+  },
+  {
+   "fact": "Yaesh 说以为她救不活，已把孩子埋葬。",
+   "quote": "We didn’t think you were going to make it, so we buried him.",
+   "start": 3157,
+   "end": 3217
+  },
+  {
+   "fact": "Damien 被收押候审，孩子由他取名 Lief。",
+   "quote": "We took him into custody. He’s awaiting his trial.",
+   "start": 3604,
+   "end": 3654
+  },
+  {
+   "fact": "床头留下 Damien 常年佩戴的黑色绳结项链和一张短笺。",
+   "quote": "Caroline plucks it up and something heavy drops out of its folds. The necklace Damien always wore",
+   "start": 7414,
+   "end": 7511
+  },
+  {
+   "fact": "Yaesh 担心 Dimitri 报复杀她，安排送她去 upstate 的安全屋。",
+   "quote": "I’m worried he is going to retaliate by getting you killed.",
+   "start": 6533,
+   "end": 6592
+  },
+  {
+   "fact": "赴安全屋途中，Caroline 把从 Maria 那里偷来的塑料钻石扔出车外。",
+   "quote": "She finds the plastic diamond she stole from Maria in her backpack and lets it drop outside",
+   "start": 9951,
+   "end": 10042
+  }
+ ],
+ "relations": [
+  "Yaesh 是 Elioud 医生，曾想杀 Caroline，现负责她的治疗与保护",
+  "Lief 是 Caroline 与 Damien 的孩子，出生即死，由 Damien 命名",
+  "Damien 被 district 收押，候审",
+  "Maria 是 Caroline 的母亲，只来探望过一次",
+  "Dimitri 在逃，Yaesh 担心他杀 Caroline 报复",
+  "Lysander 为掩盖 district 失职而让 Dani 当替罪羊"
+ ],
+ "numbers": [
+  "close to two months",
+  "20, maybe 21, weeks",
+  "every day around this time",
+  "Once",
+  "a few hours"
+ ]
+}

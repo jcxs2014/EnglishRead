@@ -14,7 +14,7 @@ modified: "2026-12-04"
 
 ## 精读
 > **原句 1:** "There are two ways Caroline’s mother could leave her. There is the way a lot of Maria’s friends left: in the backs of ambulances with stiff fingers and lifeless eyes."
-**中文理解**：开篇就把 Caroline 母亲的「离开」拆成两种可能：一种是 Maria 的朋友们走惯的那条路，被抬进救护车后座，手指僵直、眼睛失去光；另一种留到下一句才展开，是这座城市新长出来的消失。死亡被写成她熟悉的街景，而不是意外。
+**中文理解**：开篇就把 Caroline 母亲的「离开」拆成两种可能，但先只给读者看第一种：Maria 的朋友们走惯的那条路，被抬进救护车后座，手指僵直、眼睛失去光。另一种在本段之后才展开；死亡先被写成她熟悉的街景，而不是意外。
 **关键词**：two ways, leave her, backs of ambulances, stiff fingers, lifeless eyes
 **为什么这样写**：作者不先抛失踪案，而是把「母亲可能怎么离开」放在第一句，等于给全书按下倒计时：无论走哪条路，Caroline 都在等母亲不见。救护车里僵直的手指与无光的眼睛属于尸体细节，用它们写 Maria 的朋友，说明这种场面早已是女孩日常的一部分，读者的紧张感从第一行就被固定住。
 **读者视角提示**：记住「两种方式」这个分岔，后面每当有人消失，都可以拿它对照：是死了，还是被城市带走。

@@ -1,0 +1,64 @@
+{
+  "chapter": "ch38",
+  "facts": [
+    {
+      "fact": "Damien 为躲开路上的回收桶猛打方向盘，车失控翻覆，最后被一棵树挡停。",
+      "quote": "A stray recycling bin appears in the road and Damien overcorrects, wrenching the steering wheel too hard to the side and sending the car off kilter.",
+      "start": 555,
+      "end": 703
+    },
+    {
+      "fact": "Caroline 额头流血，肘部与撕裂的膝盖使不上力，仍从破窗爬出车外。",
+      "quote": "She tries to pull herself up through the window but her elbow gives out each time, her ripped knee unable to hold her weight.",
+      "start": 1914,
+      "end": 2039
+    },
+    {
+      "fact": "Damien 解释送她去学校是因为人多时 Dimitri 不会动手，但她离开后却没被杀，他因此不安。",
+      "quote": "I sent you to school because I knew Dimitri wouldn’t try anything with that many humans around.",
+      "start": 5381,
+      "end": 5476
+    },
+    {
+      "fact": "Damien 承认两人的相遇不是意外：他动用职权、得罪很多人，才把被众怪物垂涎的 Caroline 弄到手。",
+      "quote": "I pulled rank and pissed a lot of people off to get you. And that stupid nothing of a dog almost ate you anyway",
+      "start": 6810,
+      "end": 6921
+    },
+    {
+      "fact": "Damien 拿出两张假身份证：Caroline 的照片配 Ruby Staerling 的名字与十八岁的生日，他自己是 Phoenix Rollens。",
+      "quote": "Ruby Staerling. Damien’s has the name Phoenix Rollens.",
+      "start": 7978,
+      "end": 8032
+    },
+    {
+      "fact": "Damien 原计划去旧金山投靠祖母、办护照远走，但车已撞毁，计划作废。",
+      "quote": "We were going to San Francisco. My grandmother is there. She would help us. Get our passports and go somewhere very far away.",
+      "start": 8818,
+      "end": 8943
+    },
+    {
+      "fact": "Damien 承认真名是 Lief，Damien 是父亲把他带走后取的名字。",
+      "quote": "“My original name isn’t Damien,” he confesses. “That’s what my dad named me after he took me. My actual name is Lief.”",
+      "start": 9708,
+      "end": 9826
+    },
+    {
+      "fact": "Caroline 由 Johno 的短信与仓库一事推断：Damien 就是 Dani 猜测存在的那个被控制的自由代理人，Johno 是他的前男友。",
+      "quote": "the only thing that makes sense is that Damien is the captive free agent.",
+      "start": 13035,
+      "end": 13108
+    }
+  ],
+  "relations": [
+    "Damien 是 Caroline 的男朋友，也是 Dimitri 的儿子",
+    "Johno 是 Damien 的前男友，Damien 会为保他而替 Dimitri 办事",
+    "Damien 的祖母住在旧金山，原计划由她协助办护照",
+    "Ruby Staerling 与 Phoenix Rollens 是两人准备的假身份",
+    "Dani 曾推测存在一个被控制的自由代理人，却查不到是谁"
+  ],
+  "numbers": [
+    "a date of birth that sets her at eighteen instead of seventeen",
+    "two thin plastic cards"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "chapter": "ch25",
+  "facts": [
+    {
+      "fact": "Caroline 在 Damien 家滞留数月毫无新线索，只能靠喝酒缓解焦虑",
+      "quote": "She’s been stuck for months since landing at Damien’s and it’s like she’s treading quicksand.",
+      "start": 289,
+      "end": 382
+    },
+    {
+      "fact": "Damien 醉得站不住，仍拉 Caroline 一起在床边画画",
+      "quote": "“Come on.” He tugs her hand. “Let’s draw together and calm you down.”",
+      "start": 841,
+      "end": 910
+    },
+    {
+      "fact": "Caroline 追问 Maria 下落，Damien 断言没人能带走她",
+      "quote": "“If someone tried to take Maria she’d annoy them so badly they’d return her.”",
+      "start": 1825,
+      "end": 1902
+    },
+    {
+      "fact": "Caroline 注意到 Damien 认定失踪者是被绑架，与 Ten 的连环杀手猜测不同",
+      "quote": "It’s not lost on her that Damien assumes the missing are from kidnappings.",
+      "start": 2065,
+      "end": 2139
+    },
+    {
+      "fact": "Dimitri 用俄语叫走 Damien，Damien 回来时满脸是血，说头被按进桌子",
+      "quote": "“He put my head through the fucking table.”",
+      "start": 5586,
+      "end": 5629
+    },
+    {
+      "fact": "Damien 拒绝去医院，只让 Caroline 去壁橱后面拿急救包",
+      "quote": "“There’s a first-aid kit in the back of my closet.”",
+      "start": 5936,
+      "end": 5987
+    },
+    {
+      "fact": "Caroline 僵住，心里催自己动，身体却不听使唤",
+      "quote": "A frantic pleading in her mind to move, to let go, do something, but her body doesn’t respond",
+      "start": 6985,
+      "end": 7078
+    },
+    {
+      "fact": "次日 Damien 改口说是父亲打了他，Caroline 记得的却是桌子",
+      "quote": "“My dad punched me. It’s not a huge deal.”",
+      "start": 9978,
+      "end": 10020
+    }
+  ],
+  "relations": [
+    "Damien 是 Caroline 的男友兼收留者，Caroline 住在他房间",
+    "Dimitri 是 Damien 的父亲（Damien 次日称“我爸爸打了我”）",
+    "Maria 是 Caroline 的母亲，已失踪数月",
+    "Shaina 是此前失踪的女子，Damien 常待在她留下的房子里",
+    "Ten 认为失踪案是城市不愿承认的连环杀手所为"
+  ],
+  "numbers": [
+    "months（数月）",
+    "twenty questions（二十问游戏）"
+  ]
+}

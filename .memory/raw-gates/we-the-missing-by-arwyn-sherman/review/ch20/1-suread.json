@@ -1,0 +1,66 @@
+{
+  "chapter": "ch20",
+  "facts": [
+    {
+      "fact": "Dani 在 boardwalk 为 Caroline 赢了一只大号独角兽玩偶，她给它取名 Marty。",
+      "quote": "Dani wins her a stuffed unicorn she names Marty.",
+      "start": 1448,
+      "end": 1496
+    },
+    {
+      "fact": "Requiem 反锁浴室门，把 Caroline 压在地上并掐住她脖子。",
+      "quote": "When the door opens behind her she expects Dani but instead turns into Requiem, who is locking the door behind himself",
+      "start": 2407,
+      "end": 2525
+    },
+    {
+      "fact": "Dani 撞开浴室门，把 Requiem 从 Caroline 身上拉开。",
+      "quote": "Air rushes into her lungs as Requiem is lifted off her.",
+      "start": 5249,
+      "end": 5304
+    },
+    {
+      "fact": "Rhea 说当晚不处理，称没有全部事实就不能仓促决定。",
+      "quote": "“We don’t have all the facts. We can’t make rash decisions.”",
+      "start": 7802,
+      "end": 7862
+    },
+    {
+      "fact": "Seraph 把 Requiem 带回自己房间看管一夜。",
+      "quote": "“We’ll keep Requiem.” Seraph emerges from the crowd. “He won’t leave our room tonight.”",
+      "start": 8164,
+      "end": 8251
+    },
+    {
+      "fact": "Yaesh 检查 Caroline 的伤，临走把一把折叠刀塞进她手心。",
+      "quote": "He takes her other hand and presses something into her palm, before leaving. She opens her fingers to reveal a folding knife.",
+      "start": 8820,
+      "end": 8945
+    },
+    {
+      "fact": "Caroline 把书包清空、收拾衣物，深夜离开 Dani 家。",
+      "quote": "She takes her backpack and dumps out her school items, packs like an automaton",
+      "start": 9509,
+      "end": 9587
+    },
+    {
+      "fact": "Damien 在街上拦住被怪物追赶的 Caroline，带她回自己家过夜。",
+      "quote": "“I’m going to take you to my house,” he says finally, and Caroline tenses.",
+      "start": 14423,
+      "end": 14497
+    }
+  ],
+  "relations": [
+    "Rhea 是 Dani 的母亲；Requiem 的母亲是 Dani 的姨妈。",
+    "Seraph 把 Requiem 带回自己房间看管。",
+    "Yaesh 是家中能处理伤势的人，也是唯一主动检查 Caroline 的人。",
+    "Damien 在 Caroline 离家后收留她过夜。",
+    "Maria 是 Caroline 的母亲，Caroline 离家后首先想去找她。"
+  ],
+  "numbers": [
+    "tomorrow",
+    "two men in plain tank tops",
+    "hundreds of streets",
+    "less than an hour"
+  ]
+}

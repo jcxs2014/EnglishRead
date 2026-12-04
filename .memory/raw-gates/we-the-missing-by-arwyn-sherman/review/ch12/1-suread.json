@@ -1,0 +1,68 @@
+{
+  "chapter": "ch12",
+  "facts": [
+    {
+      "fact": "Caroline 在日记里发现早期失踪者 Adrianna Hawthorck 的备注：她失踪前从海洛因转用“angel tar”。",
+      "quote": "Adrianna Hawthorck, a nineteen-year-old who was one of the first to vanish and made Caroline notice the rest.",
+      "start": 6003,
+      "end": 6112
+    },
+    {
+      "fact": "她想起巷子里那个男人曾喊过“天使行走在我们中间、用幻术藏起血淋淋的翅膀”，如今这话像是字面意思。",
+      "quote": "Do you know that angels walk among us? That they wear human faces and hide their disgusting, bloody wings with illusion and magic?",
+      "start": 7364,
+      "end": 7494
+    },
+    {
+      "fact": "Caroline 回家撞见 Maria 与 Roger 并肩坐着，桌上有一小袋粉末和打火机，Roger 手里攥着针管。",
+      "quote": "Maria sitting knee to knee with Roger, her arm extended like a sacrificial offering. A small bag of powder on the coffee table resting against a lighter.",
+      "start": 9325,
+      "end": 9478
+    },
+    {
+      "fact": "她转身跑进雪里，到 Dani 家门外质问“angel tar”是什么，指责他一直在装傻。",
+      "quote": "Don’t play dumb. It’s all over your face. And in the name angel tar. Like how fucking obvious can you be?",
+      "start": 13094,
+      "end": 13199
+    },
+    {
+      "fact": "Dani 承认自己入学就是为了追查 angel tar，这种药本不该出现在人类市场。",
+      "quote": "That’s why I enrolled in your school. Angel tar…isn’t meant for humans.",
+      "start": 16173,
+      "end": 16244
+    },
+    {
+      "fact": "Dani 承认最初觉得她的情报可能有用，但坚称约她出去是因为真的喜欢她。",
+      "quote": "I took you on a date because I like you.",
+      "start": 17367,
+      "end": 17407
+    },
+    {
+      "fact": "晚宴上，先见 Seraph 突然流鼻血倒地，被 Yaesh 抱走，临走前惊恐地盯着 Caroline。",
+      "quote": "Her hand flies up to her face, and when she pulls it away there’s a fat slug of blood, more dripping from her nose.",
+      "start": 23890,
+      "end": 24005
+    },
+    {
+      "fact": "Dani 承认自己是轻度灵能者，能感知情绪；Caroline 让他读心，他读出她八岁时母亲给人做 CPR 的记忆。",
+      "quote": "Your mom was doing CPR on someone, but they were super dead.",
+      "start": 37480,
+      "end": 37540
+    }
+  ],
+  "relations": [
+    "Maria 是 Caroline 的母亲，正与 Roger 一起注射毒品。",
+    "Rhea 是 Dani 的母亲，Lysander 是 Dani 的父亲兼守卫（guard）。",
+    "Seraph 是先见（seer），Yaesh 是她的伴侣。",
+    "Adrianna Hawthorck 是最早失踪的人之一，失踪前使用 angel tar。"
+  ],
+  "numbers": [
+    "nineteen-year-old",
+    "four months",
+    "two years",
+    "twelve or thirteen",
+    "eight",
+    "fifty people",
+    "three weeks"
+  ]
+}

@@ -6,7 +6,7 @@ modified: "2026-12-04"
 # 16. Sixteen
 
 ## 本章导航
-- **一句话概括**：Caroline 回公寓取东西，被一个陌生男人挡在门外，被告知 Maria 已经搬走、这里不再属于她；她回到 commune 与 Dani 争吵，Dani 读出 Maria 的心思并说出「她根本不想你」，随后道歉、告白；两人在海报板前推演 angel tar 的来路，Dani 因父亲的施压砸墙，Requiem 又带着新电脑出现。
+- **一句话概括**：Caroline 回公寓取东西，被一个陌生男人挡在门外，被告知 Maria 已经搬走、这里不再属于她；她回到 commune 与 Dani 争吵，Dani 读出 Maria 的心思并说出「她脑子里根本没有你」，随后道歉、告白；两人在海报板前推演 angel tar 的来路，Dani 因父亲的施压砸墙，Requiem 又带着新电脑出现。
 - **情感弧线位置**：从「回家」的期待跌到被驱逐，再被最亲近的人一句话击穿，最后用「我爱你」勉强缝合；后半章把情绪转成调查的焦躁。
 - **线索结构**：Maria 被送走、公寓被陌生人占据 → Dani 读心得到的情报 → angel tar 的「自由代理人」假设 → Lysander 的 Precept 身份与压力。
 - **人物弧线**：Caroline 第一次承认自己早就在照顾自己；Dani 暴露出会伤人的一面，也第一次说爱；Requiem 的窥视欲升级。
@@ -20,7 +20,7 @@ modified: "2026-12-04"
 **读者视角提示**：这个男人的长相与 Roger 相似，Caroline 自己都分不清；这个含糊后面可能还有用。
 
 > **原句 2:** "Caroline crosses her arms tightly and refuses to move, her breath ragged as she considers this. Part of her does but she’s scared he’ll confirm the dark, loping fear that runs in the back of her mind. Before she can open her mouth and tell him no, he speaks anyway. “She doesn’t think about you at all.”"
-**中文理解**：Caroline 紧紧抱住手臂，拒绝移动，呼吸粗重地想着这件事。她有一部分想知道，却又怕他证实那个一直在她脑后的、黑暗而奔跑的恐惧。她还没开口说「不要」，他已经先说了：她根本不想你。
+**中文理解**：Caroline 紧紧抱住手臂，拒绝移动，呼吸粗重地想着这件事。她有一部分想知道，却又怕他证实那个一直在她脑后的、黑暗而奔跑的恐惧。她还没开口说「不要」，他已经先说了：她脑子里根本没有你。
 **关键词**：crosses her arms, refuses to move, breath ragged, dark, loping fear, tell him no, doesn’t think about you
 **为什么这样写**：作者先写她的身体在拒绝，再写她的好奇心在背叛她；「dark, loping fear」把恐惧写成一个会跑的东西，一直在她脑后追。Dani 抢在她拒绝之前开口，说明他读到的不是她的话，而是她不敢承认的部分。
 **读者视角提示**：这句话是全书对母女关系最狠的一刀；记住它是 Dani 读心所得，不是 Maria 亲口说的。
@@ -78,4 +78,4 @@ modified: "2026-12-04"
 | impossible | 不可能的 | “It’s impossible for angel tar to be in a human market.” |
 
 ## 一句话总结
-Caroline 回公寓被陌生人挡在门外，得知 Maria 已经搬走；她回到 Dani 身边争吵，被他读出「母亲根本不想你」，又被他用「我爱你」拉回；两人在海报板前推演 angel tar 如何流入人间，Dani 因父亲的压力砸墙，Requiem 则带着新电脑和她看不懂的窥视欲出现。
+Caroline 回公寓被陌生人挡在门外，得知 Maria 已经搬走；她回到 Dani 身边争吵，被他读出「母亲脑子里根本没有你」，又被他用「我爱你」拉回；两人在海报板前推演 angel tar 如何流入人间，Dani 因父亲的压力砸墙，Requiem 则带着新电脑和她看不懂的窥视欲出现。

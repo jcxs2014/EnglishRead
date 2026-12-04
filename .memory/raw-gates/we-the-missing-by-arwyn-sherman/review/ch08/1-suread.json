@@ -1,0 +1,63 @@
+{
+  "chapter": "ch08",
+  "facts": [
+    {
+      "fact": "卡罗琳把羽毛塞进外套袖子带回家，考虑只告诉母亲“丹尼吻了我”、隐去长翅膀的部分。",
+      "quote": "Caroline slips the feather into the sleeve of her jacket to protect it on her walk home.",
+      "start": 30,
+      "end": 118
+    },
+    {
+      "fact": "她推门进屋，看见母亲玛丽亚和一个男人坐在沙发上。",
+      "quote": "Caroline pushes open the door to Maria on the couch with a man.",
+      "start": 697,
+      "end": 760
+    },
+    {
+      "fact": "那男人罗杰说她长得像玛丽亚的妹妹，玛丽亚骂他混蛋。",
+      "quote": "Maria, are you sure this is your kid? She looks like your sister.",
+      "start": 1411,
+      "end": 1476
+    },
+    {
+      "fact": "卡罗琳躲回房间，在灰色日记里写下天使／Nephilim／Eliouds 的血统关系。",
+      "quote": "Dani is an angel. Literally. Called Eliouds?? But he doesn’t like that name.",
+      "start": 2217,
+      "end": 2293
+    },
+    {
+      "fact": "次日早晨罗杰昏睡在沙发上，桌上有小袋、塑料小伞、打火机和烧黑的勺子；她顺手把小伞盖收进口袋。",
+      "quote": "On the table is a small baggie and a plastic trinket shaped like a tiny umbrella.",
+      "start": 3089,
+      "end": 3170
+    },
+    {
+      "fact": "公交车上丹尼说，他找失踪者不是出于关心，而是因为害怕。",
+      "quote": "I’m not looking for missing people because I care. It’s because I’m scared.",
+      "start": 5115,
+      "end": 5190
+    },
+    {
+      "fact": "卡罗琳哭着说出她发现的唯一规律：失踪者都像她母亲一样活在边缘圈子。",
+      "quote": "the only pattern she’s found is that everyone who went missing lived on the fringes like her mother",
+      "start": 6116,
+      "end": 6215
+    },
+    {
+      "fact": "丹尼一路沉默地抱着她，到校门口替她擦泪，牵她走去上课。",
+      "quote": "Dani says nothing else, just holds her until the bus lurches in front of their school.",
+      "start": 6520,
+      "end": 6606
+    }
+  ],
+  "relations": [
+    "罗杰是玛丽亚新交的男人，玛丽亚当女儿面与他调情",
+    "玛丽亚是卡罗琳的母亲，被卡罗琳视为随时可能消失的人",
+    "卡罗琳认识一个叫 Shaina 的人，其手臂上有针孔痕迹（暗示吸毒）",
+    "丹尼是卡罗琳信任并倚靠的对象，也是她隐瞒心事时唯一在场的人"
+  ],
+  "numbers": [
+    "Two glasses of whiskey（咖啡桌上两杯威士忌）",
+    "the front pocket of her backpack（背包前袋）"
+  ]
+}

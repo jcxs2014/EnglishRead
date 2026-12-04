@@ -17,7 +17,7 @@ modified: "2026-12-04"
 **中文理解**：她专心画画，好不去看地板上的血迹。Damien 已经用双氧水擦掉了大部分，两个人默默不提他流了多少血；但仍留着一层褪色的暗红，在蓬松的蓝绿色地毯上发褐。
 **关键词**：blood stains, peroxided, silently, refused to acknowledge, faded crimson sheen, shaggy teal
 **为什么这样写**：血迹没被完全擦掉，正如那晚的暴力没被真正处理；「silently」说明两人用沉默合谋遗忘。作者用颜色写残留：crimson 褪成 brown，暴力变成一块地毯上的旧印子，日常因此显得更不安。
-**读者视角提示**：这块血迹是上一章暴力的物证；它不会被真正清理，后面还会被想起。
+**读者视角提示**：这块血迹是第 25 章 Dimitri 暴力的物证；它不会被真正清理，后面还会被想起。
 
 > **原句 2:** "“You’re here a lot longer than other humans Damien brings.” Caroline swallows thickly. Dani never spoke about Damien being anything supernatural, but Jack said other humans like he, himself, is not one."
 **中文理解**：Jack 说，她比 Damien 带回来的其他「人类」待得久多了。Caroline 艰难地咽了一下。Dani 从没说过 Damien 是超自然的存在，但 Jack 说「其他人类」的语气，等于把自己排除在人类之外。

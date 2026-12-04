@@ -40,7 +40,7 @@ modified: "2026-12-04"
 > **原句 5:** "“Where did you find this one?” It’s the boy from Shaina’s house, haughty and too rough for the carefree energy of the dancing kitchen. His olive shirt makes the green in his eyes flash like broken glass, his knotted necklace casual against his chest."
 **中文理解**：他问 Dani「你从哪儿找来这个的」。说话的是 Shaina 家门口那个男孩，神情倨傲，和厨房里轻快的舞曲格格不入。橄榄色衬衫把他眼里的绿色衬得像碎玻璃，胸前那条打结的项链随随便便地挂着。
 **关键词**：Where did you find this one, boy from Shaina’s house, haughty, too rough, broken glass, knotted necklace
-**为什么这样写**：作者不直接写 Caroline 认出他，而是先用一句把人当物件的问话（this one）让读者不舒服，再补出身份。绿眼睛被比作碎玻璃，和厨房的「carefree energy」硬碰硬；项链是上一章的旧记号，读者靠它完成认人，Caroline 却只能站在旁边听别人谈论她。
+**为什么这样写**：作者不直接写 Caroline 认出他，而是先用一句把人当物件的问话（this one）让读者不舒服，再补出身份。绿眼睛被比作碎玻璃，和厨房的「carefree energy」硬碰硬；项链是第四章的旧记号，读者靠它完成认人，Caroline 却只能站在旁边听别人谈论她。
 **读者视角提示**：「this one」这种说法把他对人的态度写尽了；记住这条打结项链，它是跨章认人的锚。
 
 > **原句 6:** "“Dani, you had one job.” “That I’m doing.” “Funny, I didn’t realize getting absolutely shitfaced was part of it.” An exasperated groan from Dani, who then plunks his face into his hands. Caroline doesn’t know what job Lysander is referring to, and why Dani thinks going to a party was part of it."

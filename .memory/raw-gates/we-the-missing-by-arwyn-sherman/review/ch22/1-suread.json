@@ -1,0 +1,67 @@
+{
+ "chapter": "ch22",
+ "facts": [
+  {
+   "fact": "达米安开车带卡罗琳沿高速出城，兑现“带她去个漂亮地方”的承诺。",
+   "quote": "She curls in the front seat and watches the city buildings turn to trees as they fly down the highway.",
+   "start": 176,
+   "end": 278
+  },
+  {
+   "fact": "卡罗琳趁被他单独留在房间时翻查，发现他把毒品和一大盒钢笔放在同一个书桌抽屉里。",
+   "quote": "discovered he keeps his drugs in the same drawer of his desk as an extensive pen collection",
+   "start": 642,
+   "end": 733
+  },
+  {
+   "fact": "车里电话响起，达米安接着就用卡罗琳听不懂、可能是俄语的语言说话。",
+   "quote": "then seamlessly transitions into a language Caroline doesn’t understand but might be Russian",
+   "start": 1653,
+   "end": 1745
+  },
+  {
+   "fact": "达米安说他父亲经营建筑公司，他有时得替父亲往工地送东西。",
+   "quote": "My dad runs this construction company. Sometimes I have to take things to job sites for him.",
+   "start": 2184,
+   "end": 2276
+  },
+  {
+   "fact": "卡罗琳当面点破他在卖毒品，他承认这确实也算他父亲的生意。",
+   "quote": "It is my dad’s business though. A cute family affair.",
+   "start": 2964,
+   "end": 3017
+  },
+  {
+   "fact": "卡罗琳意识到达米安本人就是线索：Shaina 若真像 Roger 一样失踪，很可能是他把 angel tar 卖给了她。",
+   "quote": "If Shaina truly disappeared like Roger, then Damien likely was the one who sold her the angel tar.",
+   "start": 3652,
+   "end": 3750
+  },
+  {
+   "fact": "达米安被追问后报出电话那头是 Kaleo，卡罗琳立刻认出这是 Dani 查到的那个自由经纪人。",
+   "quote": "Kaleo. The free agent Dani found out about. Caroline’s heart kicks up a beat.",
+   "start": 7032,
+   "end": 7109
+  },
+  {
+   "fact": "达米安邀她“跟我待在一起”，她答应下来，只为顺着他摸到 angel tar 的源头。",
+   "quote": "She would just have to stick around long enough to figure it out.",
+   "start": 9725,
+   "end": 9790
+  }
+ ],
+ "relations": [
+  "Damien 是 Caroline 的恋人兼唯一可接近的毒品渠道，她把他当成追踪 angel tar 的线索。",
+  "Damien 替父亲（经营建筑公司）跑腿，卖毒品也是父亲生意的一部分。",
+  "Caroline 的母亲是 Maria；Caroline 已经离家、不再与 Maria 同住。",
+  "Shaina 是与 Roger 一样的失踪者，Damien 很可能是向她供货的人。",
+  "Kaleo 是 Dani 查到的“自由经纪人”，也是达米安电话那头的人。",
+  "Dani 是 Caroline 的旧情人，曾告诉她“要知道 angel tar 来源就得靠这些孩子”。"
+ ],
+ "numbers": [
+  "the past two days",
+  "In a few hours",
+  "First language.",
+  "A hundred percent into it?"
+ ]
+}

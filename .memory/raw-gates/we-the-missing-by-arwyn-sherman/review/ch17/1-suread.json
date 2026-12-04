@@ -1,0 +1,62 @@
+{
+  "chapter": "ch17",
+  "facts": [
+    {
+      "fact": "十开车带卡罗琳和丹妮一路向北，去参加寻找失踪男子的志愿搜索队。",
+      "quote": "Ten drives them up the highway, more north than Caroline has ever been.",
+      "start": 38,
+      "end": 109
+    },
+    {
+      "fact": "十说警方认定失踪者有药瘾、正在放纵，就不再找了。",
+      "quote": "They found out he sometimes struggles with addiction so they’re convinced he’s on a bender",
+      "start": 1560,
+      "end": 1650
+    },
+    {
+      "fact": "失踪者的儿子说他即使吸毒也总在夜里回家；车在登山口被发现，警犬没有收获。",
+      "quote": "His son says he always comes home at night, even when he’s using.",
+      "start": 1821,
+      "end": 1886
+    },
+    {
+      "fact": "退休猎场管理员讲解网格搜索法，各组领一块区域细查树林。",
+      "quote": "Groups are given a section of the grid to carefully comb through.",
+      "start": 3792,
+      "end": 3857
+    },
+    {
+      "fact": "丹妮私下告诉卡罗琳，这案子跟其他人失踪无关，是在浪费时间。",
+      "quote": "I don’t think this has anything to do with why everyone else is going missing",
+      "start": 3860,
+      "end": 3937
+    },
+    {
+      "fact": "林中传来尖叫、众人奔去时，丹妮抓住卡罗琳的手臂阻止她跟过去。",
+      "quote": "Dani’s hand on her arm snaps her out of the impulse.",
+      "start": 5983,
+      "end": 6035
+    },
+    {
+      "fact": "回程十追问有没有人知道失踪者带枪，并质疑警方根本没做笔录。",
+      "quote": "Did anyone know he had a gun?” Ten finally asks.",
+      "start": 6301,
+      "end": 6349
+    },
+    {
+      "fact": "卡萝琳意识到儿子早知他们在找的是父亲的尸体。",
+      "quote": "He’d known they were searching for his father’s corpse before anyone else.",
+      "start": 7323,
+      "end": 7397
+    }
+  ],
+  "relations": [
+    "十是卡罗琳与丹妮的朋友、此行的司机",
+    "失踪男子是那位紧张不安的年轻人的父亲",
+    "丹妮是 Elioud（非人类）",
+    "卡罗琳是丹妮的恋人"
+  ],
+  "numbers": [
+    "two lanes"
+  ]
+}

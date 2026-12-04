@@ -1,0 +1,65 @@
+{
+  "chapter": "ch39",
+  "facts": [
+    {
+      "fact": "两人回家时 Dimitri 已等在客厅，把 Damien 藏的毒品袋摆到赌桌上让他看着。",
+      "quote": "Dimitri deposits the bag where the monsters normally place their bets on the table, a prize he makes sure is still in Damien’s view.",
+      "start": 1249,
+      "end": 1381
+    },
+    {
+      "fact": "Dimitri 抓住 Damien 的手借力把他的脸砸向桌面，Damien 用 Celestrium 说完“会把人变成怪物”。",
+      "quote": "He catches Damien’s hand and uses the momentum to bring Damien’s face into the table, bursting it open like an overripe pomegranate.",
+      "start": 2902,
+      "end": 3034
+    },
+    {
+      "fact": "Dimitri 说早已知道假身份证的事，也知道 Johno 六个月前就离开了这个国家。",
+      "quote": "I knew Johno left the country six months ago. But you just found out. Now you think you’re free.",
+      "start": 4908,
+      "end": 5004
+    },
+    {
+      "fact": "Damien 叫 Caroline 从他卧室窗户逃，Jack 立刻把她抓回并按倒在地。",
+      "quote": "“Caroline, the window in my bedroom,” he says quickly, desperately. “Run.”",
+      "start": 5717,
+      "end": 5791
+    },
+    {
+      "fact": "Dimitri 把 Damien 的手腕压断，从他口袋取走两张假身份证，再补一脚把他踢到不动。",
+      "quote": "Dimitri squeezes until there’s a loud crack followed by a meek noise of pain from Damien.",
+      "start": 7914,
+      "end": 8003
+    },
+    {
+      "fact": "Dimitri 在 Caroline 耳边恭喜她怀孕，并说 Damien 蠢到没发现。",
+      "quote": "“Congrats on the baby by the way.” His warm breath chills her neck.",
+      "start": 8786,
+      "end": 8853
+    },
+    {
+      "fact": "Jack 告诉她，是 Jeremy 的朋友在她闯入仓库会议时闻出了怀孕，消息由 Jeremy 传给 Dimitri。",
+      "quote": "That was all Jeremy. His friend figured it out when you crashed their warehouse meeting.",
+      "start": 11426,
+      "end": 11514
+    },
+    {
+      "fact": "Jack 把一根带血的白色羽毛交给 Caroline，证明 Damien 的翅膀属于 Aligned 的白色而非 Dimitri 的红色。",
+      "quote": "But it is, irrefutably, white. Not red like Dimitri’s or Requiem’s or any of the other Eliouds",
+      "start": 14028,
+      "end": 14122
+    }
+  ],
+  "relations": [
+    "Dimitri 是 Damien 的父亲，把儿子称为“最喜欢的工具”",
+    "Jack 是 Dimitri 的手下，半人类（halfling），对 Caroline 表示偏袒",
+    "Jeremy 是 Damien 一方的人，其朋友在仓库会议嗅出 Caroline 怀孕并上报 Dimitri",
+    "Caroline 怀的是 Damien 的孩子，Dimitri 要留下孩子作为长期控制 Damien 的筹码",
+    "Damien 的翅膀是 Aligned 的白色，与 Dimitri、Requiem 等 Elioud 的红色不同"
+  ],
+  "numbers": [
+    "I knew Johno left the country six months ago",
+    "a taunt he holds between two fingers",
+    "Dimitri pins Damien under one large knee"
+  ]
+}

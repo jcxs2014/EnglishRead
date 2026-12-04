@@ -1,0 +1,67 @@
+{
+  "chapter": "ch11",
+  "facts": [
+    {
+      "fact": "Caroline 沿街记录新增失踪海报，始终放不下 Dani 出现的时间与失踪潮重合这件事。",
+      "quote": "She hasn’t forgotten the timing of Dani appearing around the same time the missing posters threaten to overwhelm every telephone pole.",
+      "start": 518,
+      "end": 652
+    },
+    {
+      "fact": "两人计划把全城海报再核对一遍，确认 Caroline 没有漏掉任何一张。",
+      "quote": "They plan to comb through the city and double check all the posters, to make sure she hasn’t missed one.",
+      "start": 1098,
+      "end": 1202
+    },
+    {
+      "fact": "Caroline 当面问 Dani 为何介入此事，Dani 保证时间重合只是巧合，Caroline 嘴上说“我知道”，心里并不相信。",
+      "quote": "And I know the timing is weird but I promise you it’s just a coincidence.",
+      "start": 2616,
+      "end": 2689
+    },
+    {
+      "fact": "在餐厅，Dani 讲家事：他出生前父亲离开母亲，去追另一个刚逃出虐待关系的女人。",
+      "quote": "So, my parents almost split up a while ago. Or, my dad left my mom for someone else. Before I was born.",
+      "start": 5374,
+      "end": 5477
+    },
+    {
+      "fact": "那个女人的前夫破门而入，带走她的孩子，事后把沾血的衣物送回门口。",
+      "quote": "the woman’s ex breaks into the house—which, for the record, is completely unheard of before or since—and takes their kid.",
+      "start": 7189,
+      "end": 7310
+    },
+    {
+      "fact": "那个女人最终跳窗自杀，而且必须先剪掉自己的翅膀才能做到。",
+      "quote": "She ended up killing herself by jumping out of the window into the garden.",
+      "start": 7710,
+      "end": 7784
+    },
+    {
+      "fact": "Dani 说父亲因此恨他，把两个他所在乎之人的死都归咎于他。",
+      "quote": "So! That is the story of why my dad hates me and blames me for the deaths of the only two people he cared about in his life.",
+      "start": 8543,
+      "end": 8667
+    },
+    {
+      "fact": "回家路上，公交站出现新海报：Maria 的朋友 Andrea Yadeer 失踪；Caroline 对 Dani 只说“勉强认识”。",
+      "quote": "There’s a new poster at the bus stop, a woman with dark curls smiling with a margarita glass.",
+      "start": 9939,
+      "end": 10032
+    }
+  ],
+  "relations": [
+    "Dani 是天使（Aligned），父亲恨他，认为他该为两条人命负责。",
+    "Dani 的父亲曾离开母亲，追求一个带着幼儿、刚逃离家暴的女人。",
+    "那个女人的前夫带走并杀害了她的孩子，女人随后剪翅跳窗自杀。",
+    "Andrea Yadeer 是 Maria 的朋友，成为新的失踪者。",
+    "Caroline 与 Dani 处于暧昧/约会关系，她仍隐瞒母亲的状况。"
+  ],
+  "numbers": [
+    "six months",
+    "barely fourteen-year-old mother",
+    "eighteen",
+    "two eyes",
+    "only two people"
+  ]
+}

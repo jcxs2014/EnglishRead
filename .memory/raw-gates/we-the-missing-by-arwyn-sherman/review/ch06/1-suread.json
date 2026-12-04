@@ -1,0 +1,64 @@
+{
+  "chapter": "ch06",
+  "facts": [
+    {
+      "fact": "Dani 留纸条邀她当女伴去家庭派对，她分不清是约会还是朋友聚会。",
+      "quote": "He had said wanna be my date and she doesn’t know if he means a date date",
+      "start": 186,
+      "end": 259
+    },
+    {
+      "fact": "派对上 Dani 给她调了一杯酒，随即说有事要走开，留她一个人在人群里。",
+      "quote": "There’s something I have to do. I’ll be back soon, I promise.",
+      "start": 2710,
+      "end": 2771
+    },
+    {
+      "fact": "一个住在这栋房子的女孩把她从人群拉到门廊，递烟，并警告她 Damien Sidoroven 一出现就没好事。",
+      "quote": "Damien Sidoroven is the tall, pretty, incredibly sketchy human and nothing good ever comes of him showing up places",
+      "start": 6551,
+      "end": 6666
+    },
+    {
+      "fact": "她回屋找 Dani，听见他和人谈到“delicate operation”，两人一见她就闭嘴。",
+      "quote": "The words delicate operation reach her ears before they notice her arrival and the conversation flattens",
+      "start": 10344,
+      "end": 10448
+    },
+    {
+      "fact": "和 Dani 说话的是 Shaina 家见过的那个男孩；他问她是不是染了头发，说她跟上次见到 Dani 带的女孩不一样。",
+      "quote": "Did she dye her hair? She looks different than the one I saw you with last time.",
+      "start": 11288,
+      "end": 11368
+    },
+    {
+      "fact": "Dani 带她回自己家（他说住着上百人、是公社）；两人弄茶时被他父亲 Lysander 撞见，父亲说要开车送她回家。",
+      "quote": "Dani, turn the kettle off. I’ll drive your…friend home.",
+      "start": 16451,
+      "end": 16506
+    },
+    {
+      "fact": "车上 Lysander 说“Dani，你只有一件任务”，Dani 辩称自己在做；Caroline 不明白指的是什么任务。",
+      "quote": "Caroline doesn’t know what job Lysander is referring to, and why Dani thinks going to a party was part of it",
+      "start": 17695,
+      "end": 17803
+    },
+    {
+      "fact": "回家后母亲睡在沙发上；Caroline 亲她额头，低声说“我一定会找到你”。",
+      "quote": "I will always find you,” Caroline mumbles to her mother’s still form",
+      "start": 18445,
+      "end": 18513
+    }
+  ],
+  "relations": [
+    "Dani 是 Lysander 的儿子；Lysander 是 Dani 的父亲",
+    "Damien Sidoroven 是派对上出现、被门廊女孩称为声名狼藉的人，也是 Shaina 住处门口那个男孩（Caroline 推测）",
+    "门廊女孩住在那栋派对房子里，厌恶这些派对",
+    "Caroline 是 Maria 的女儿；Dani 被父亲指派了某个“任务”"
+  ],
+  "numbers": [
+    "a million people",
+    "one hundred percent",
+    "one job"
+  ]
+}

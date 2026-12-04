@@ -1,0 +1,72 @@
+{
+ "chapter": "ch40",
+ "facts": [
+  {
+   "fact": "Caroline 在 Damien 房间用两片木条给他固定受伤的手腕。",
+   "quote": "Caroline stabilizes his wrist with flat wooden sticks, placing one on either side, bandaging it tight but not so tight he loses circulation.",
+   "start": 48,
+   "end": 188
+  },
+  {
+   "fact": "Damien 醒来时发烧出汗、蜷在地上，且他并没有服用 angel tar。",
+   "quote": "His cheeks shine with sweat, a flush plum of someone ill. He never got angel tar.",
+   "start": 1794,
+   "end": 1875
+  },
+  {
+   "fact": "Damien 告诉 Caroline 昨晚仓库被人突袭，Dimitri 去处理此事。",
+   "quote": "Some shit went down at the warehouse last night. It got raided or something and he has to deal with it.",
+   "start": 2767,
+   "end": 2870
+  },
+  {
+   "fact": "Caroline 意识到正是自己前一天把仓库位置交给了 Dani。",
+   "quote": "The one she handed Dani the location of the day prior.",
+   "start": 2888,
+   "end": 2942
+  },
+  {
+   "fact": "Damien 把淡绿色液体吐到地上，呕吐物积在两人之间。",
+   "quote": "Damien vomits, pale green liquid surging onto the floor. It pools between them, the carpet eagerly slurping it up.",
+   "start": 4363,
+   "end": 4477
+  },
+  {
+   "fact": "Caroline 摸到腹部，确认自己已怀孕八周。",
+   "quote": "For eight weeks their baby has been a concept, sometimes to think about and easy to tuck away when the idea held less appeal.",
+   "start": 5235,
+   "end": 5360
+  },
+  {
+   "fact": "Caroline 走到马路边数到三迈步试图让车撞自己，最终司机变道躲开。",
+   "quote": "She takes a trembling breath and forces herself to step onto the road.",
+   "start": 9292,
+   "end": 9362
+  },
+  {
+   "fact": "Oracle 要她把 Damien 送回 district，并警告她别去他的故乡。",
+   "quote": "Get your angel where he belongs. To the district. He doesn’t think they can, but if he goes willingly, they will help him.",
+   "start": 13974,
+   "end": 14096
+  }
+ ],
+ "relations": [
+  "Caroline 与 Damien 是恋人，Caroline 怀着他的孩子",
+  "Dimitri 是 Damien 的上线，用 angel tar 与其软肋控制他",
+  "Dani 属 Aligned，从 Caroline 处拿到仓库位置",
+  "Oracle 是给 Caroline 占卜的预言者，早先劝她堕胎",
+  "Yaesh 是 Elioud 医生，其妻子是只看得见单一时间线的 seer",
+  "Maria 是 Caroline 的母亲"
+ ],
+ "numbers": [
+  "eight weeks",
+  "five months",
+  "last forty-eight hours",
+  "Two of Swords",
+  "Ten of Swords",
+  "The Chariot",
+  "The High Priestess",
+  "The Tower",
+  "San Francisco"
+ ]
+}

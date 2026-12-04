@@ -1,0 +1,67 @@
+{
+  "chapter": "ch02",
+  "facts": [
+    {
+      "fact": "放学公交上 Dani 把电话号码给她，开玩笑说两人是“bus buddies”。",
+      "quote": "Dani gives her his number on the bus ride home, with a joke about them being bus buddies.",
+      "start": 26,
+      "end": 115
+    },
+    {
+      "fact": "她回到公寓楼下小巷，一个满身污垢的银发男人靠在铁楼梯边，挡住她去路。",
+      "quote": "But now there’s a man, bobbing and too close to the stairs for her to easily pass.",
+      "start": 1187,
+      "end": 1269
+    },
+    {
+      "fact": "男人先问她有没有听说过“angel tar”，随即暴怒喊叫天使化成人形、用魔法偷走人。",
+      "quote": "Do you know that angels walk among us? That they wear human faces and hide their disgusting, bloody wings with illusion and magic?",
+      "start": 3862,
+      "end": 3992
+    },
+    {
+      "fact": "他扑上来抓住她手腕，她才挣脱，跌撞上楼，钥匙掉在门口。",
+      "quote": "When his fingers graze her wrist, as desperate as Adam reaching for God, the tethers binding her snap and she moves.",
+      "start": 4243,
+      "end": 4359
+    },
+    {
+      "fact": "Caroline 说 Shaina 失踪了，Maria 挥手说两人常吵架、她大概跑了。",
+      "quote": "They probably fought and she ran off. They fight all the time.",
+      "start": 9374,
+      "end": 9436
+    },
+    {
+      "fact": "Andrea 说最后一次见 Shaina 是在 Spring Street 一间戒毒过渡公寓旁的绿色房子，疑似毒窟。",
+      "quote": "Last I saw her she was in some crack house on Spring Street. The big green one by the sober living apartment.",
+      "start": 10034,
+      "end": 10143
+    },
+    {
+      "fact": "Maria 下楼当面威胁那个男人，随后上 Jimmy 的车离开。",
+      "quote": "“You stay the fuck away from my daughter, you hear? No, I do not give a fuck what you are looking for",
+      "start": 11269,
+      "end": 11370
+    },
+    {
+      "fact": "Caroline 把“spring st 绿色大房子、戒毒公寓旁”记进本子，打算去 Shaina 住处查看，却因要跟陌生人说话而恐慌发作，整晚没出门。",
+      "quote": "Finds Shaina and scribbles spring st large green house by sober living apartments.",
+      "start": 11837,
+      "end": 11919
+    }
+  ],
+  "relations": [
+    "Maria 是 Caroline 的母亲，在餐厅打工，男友是 Jimmy",
+    "Andrea 是 Maria 的朋友，从小给 Caroline 当保姆，会给她倒果汁",
+    "Shaina 是 Maria 的朋友，有男友，两人常吵架",
+    "Dani 给了 Caroline 电话号码，是她第一个拿到的号码",
+    "巷中流浪男人向 Caroline 索要 angel tar"
+  ],
+  "numbers": [
+    "Spring Street",
+    "second-floor",
+    "an hour",
+    "late fall",
+    "all three of them"
+  ]
+}

@@ -17,7 +17,7 @@ modified: "2026-12-04"
 **中文理解**：在 Damien 的房间里，Caroline 用两根扁木棍夹住他的手腕，两边各一根，缠得够紧但不至于让血流不通。骨头咔嗒作响、血、以及「她正在把他重新拼起来」的认知，让她吞下一阵恶心。
 **关键词**：stabilizes his wrist, flat wooden sticks, bandaging, loses circulation, bones click, recognition, pressing him back together
 **为什么这样写**：急救被写得像木工：夹板、缠带、松紧。作者用「recognition」把动作变成认知：她不是护士，她是在把一个被打碎的人拼回去，而这个人是伤害过她的人。恶心来自血，也来自这层认识。
-**读者视角提示**：她替他处理伤口的能力，来自长期照顾母亲的经验；记住这双手，它既能救人，也能握刀。
+**读者视角提示**：她处理伤口的动作很熟练，夹板、缠带、松紧都准确；这份熟练从哪来，文本没有明说，但记住这双手——它既能救人，也能握刀。
 
 > **原句 2:** "There is a way to solve this problem. A solution she doesn’t want to acknowledge but there, nonetheless. The original person Damien sold drugs to keep safe was out of Dimitri’s reach. That just left her and eventually their child."
 **中文理解**：有一个办法能解决这个问题。一个她不愿承认、却确实存在的解法。Damien 最初卖毒品是为了保护一个人，而那个人已经不在 Dimitri 的掌控里；剩下的只有她，以及最终他们的孩子。
@@ -41,7 +41,7 @@ modified: "2026-12-04"
 **中文理解**：Oracle 说：把你的天使送回他该在的地方——district。他自己觉得做不到，但只要他自愿回去，他们会帮他。
 **关键词**：your angel, where he belongs, the district, doesn’t think they can, goes willingly, they will help him
 **为什么这样写**：建议的核心是「willingly」：不是被抓回去，是自己走回去。作者用「your angel」这个所有格，既亲昵又像在交还一件东西；「where he belongs」则把归属问题重新摆上台面。
-**读者视角提示**：让 Damien 自愿回去，是下一章的核心任务；这也意味着她必须对他说真话。
+**读者视角提示**：让 Damien 自愿回去，是接下来的核心任务；这也意味着她必须对他说真话。
 
 > **原句 6:** "The Oracle catches her wrist. She jumps at the sudden, rough, grip. “Do not go to his homeland. That will be the end for us all.” San Francisco. Caroline nods."
 **中文理解**：Oracle 抓住她的手腕，她被这突然而粗鲁的力道吓了一跳。「不要他的故乡。那会是所有人的终结。」San Francisco。Caroline 点头。

@@ -1,0 +1,64 @@
+{
+  "chapter": "ch09",
+  "facts": [
+    {
+      "fact": "卡罗琳去警察局，要求调一份关于失踪人口的报案记录。",
+      "quote": "I need a copy of a police report.",
+      "start": 1888,
+      "end": 1921
+    },
+    {
+      "fact": "接待警员把她带进后间，名片显示他叫 BURKE，让她称他 Timothy，并登记她的姓名与出生日期。",
+      "quote": "It’s more private here,” the officer explains as he plops down in the chair facing the door. A metal name tag proclaims BURKE.",
+      "start": 3422,
+      "end": 3548
+    },
+    {
+      "fact": "伯克说警方不把这些失踪案当作一个整体来查，并说失踪者多有吸毒问题、“这在预料之中”。",
+      "quote": "a lot of the missing people have drug addiction issues and that’s kind of expected for that group of people.",
+      "start": 5758,
+      "end": 5866
+    },
+    {
+      "fact": "卡罗琳走出警局才放声哭，觉得自己愚蠢，在楼梯间先把脸收拾好再上楼。",
+      "quote": "Without an audience she cries freely. She is stupid, so incredibly stupid and her chest is on fire as she barrels toward home.",
+      "start": 6200,
+      "end": 6326
+    },
+    {
+      "fact": "回家后罗杰把手放到她大腿上拍了一下，她浑身发抖；玛丽亚则因罗杰与 Tahlea 的事与他争吵，并把她拉进战局。",
+      "quote": "his hand finding Caroline’s thigh and giving it a soft pat that sends violent tremors up her body",
+      "start": 9026,
+      "end": 9123
+    },
+    {
+      "fact": "她跑上屋顶尖叫，掏出日记从中间往外撕页，又试着撕封面没撕动，最后把日记扔出去。",
+      "quote": "She snatches the offending journal and rips pages from the middle outward",
+      "start": 11653,
+      "end": 11726
+    },
+    {
+      "fact": "丹尼先去了她家没找到人，才上屋顶找到她，并邀她去木板栈道。",
+      "quote": "I went by your apartment, but you weren’t there so I decided to check here.",
+      "start": 12820,
+      "end": 12895
+    },
+    {
+      "fact": "回到她房间，丹尼用胶水把撕碎的日记一页页粘回，并说喜欢她——即使她毁东西、像要从楼顶跳下去。",
+      "quote": "I like you,” he says into the silence, “Even when you destroy things and look like you’re about to jettison yourself off the edge of a building.",
+      "start": 16213,
+      "end": 16357
+    }
+  ],
+  "relations": [
+    "Timothy Burke 是警察局的年轻警员，负责接待卡罗琳的询问",
+    "罗杰是玛丽亚的男友，对卡罗琳有越界的肢体接触，并与一个叫 Tahlea 的女人有牵扯",
+    "玛丽亚是卡罗琳的母亲，吵架时把女儿当缓冲与裁判",
+    "丹尼是卡罗琳喜欢的人，两人在本章互表心意"
+  ],
+  "numbers": [
+    "under forty（罗杰说“你以为四十岁以下都长一样”）",
+    "One party（卡罗琳只去过“一次派对”）",
+    "two at a time（她两级一跨上楼）"
+  ]
+}

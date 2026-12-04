@@ -1,0 +1,65 @@
+{
+  "chapter": "ch21",
+  "facts": [
+    {
+      "fact": "早上 Damien 给 Caroline 端来咖啡，并提议陪她等到有人来接，而不是把她丢在公园。",
+      "quote": "“Or, hear me out. Instead of me dropping you off on some random fucking corner we could hang out until someone can come get you.”",
+      "start": 2705,
+      "end": 2834
+    },
+    {
+      "fact": "Caroline 在镜中看到脖子两侧各有一个小小的淤痕。",
+      "quote": "Two tiny coffins on either side, right below her ears",
+      "start": 3937,
+      "end": 3990
+    },
+    {
+      "fact": "Damien 开车把 Caroline 送到公园旁的公用电话，随后离开。",
+      "quote": "He doesn’t speak again until they pull up at the payphone by the park.",
+      "start": 5993,
+      "end": 6063
+    },
+    {
+      "fact": "Dani 在电话亭旁提出分手，把装她物品的行李袋放在地上。",
+      "quote": "“We have to break up. Here’s your stuff.”",
+      "start": 8406,
+      "end": 8447
+    },
+    {
+      "fact": "Caroline 到母亲公寓砸蓝门呼喊，始终无人应答。",
+      "quote": "She bangs on the blue door then calls out for her mother and emphasizes it with another bang.",
+      "start": 10731,
+      "end": 10824
+    },
+    {
+      "fact": "Caroline 打母亲的号码，只听到该号码已停机的录音。",
+      "quote": "Instead of a ring, or her mother’s voice, a singing tone greets her. Sorry this number is out of service. Goodbye!",
+      "start": 12023,
+      "end": 12137
+    },
+    {
+      "fact": "Caroline 用对方付费电话打给 Damien，他醉着走到电话亭接她。",
+      "quote": "“Caroline, are you making a collect call from a payphone? Are we in the fucking nineties or what?”",
+      "start": 14808,
+      "end": 14906
+    },
+    {
+      "fact": "在操场喝酒抽烟后，Damien 吻了 Caroline，自称可以做她的“过渡”，并把她抱上床。",
+      "quote": "“It’s okay,” Damien whispers in her ear. When she looks at him with crinkled brows he continues, “I can be your rebound. It’s fine.”",
+      "start": 22826,
+      "end": 22958
+    }
+  ],
+  "relations": [
+    "Dani 因家族要求与 Caroline 分手，把她的物品装袋归还。",
+    "Damien 收留 Caroline、陪她喝酒，并吻了她。",
+    "Maria 是 Caroline 的母亲，电话停机、住处无人。",
+    "Yaesh 被 Caroline 当作医生（她说他看过、说没事）。"
+  ],
+  "numbers": [
+    "Two tiny coffins",
+    "the fucking nineties",
+    "months",
+    "four men"
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "chapter": "ch27",
+  "facts": [
+    {
+      "fact": "Damien 用双氧水清掉了地板上的大部分血迹，仍留淡红痕",
+      "quote": "Damien had peroxided most of it up, silently as they both refused to acknowledge how much he lost",
+      "start": 122,
+      "end": 219
+    },
+    {
+      "fact": "Jack 在门口自我介绍，说自己住在这栋房子的对门",
+      "quote": "“I’m Jack,” he says. “I live here. Across the hall.”",
+      "start": 509,
+      "end": 561
+    },
+    {
+      "fact": "Jack 说 Caroline 比 Damien 带来的其他“人类”待得都久",
+      "quote": "“You’re here a lot longer than other humans Damien brings.”",
+      "start": 1148,
+      "end": 1207
+    },
+    {
+      "fact": "Jack 说 Amelia 是 Dimitri 雇来照顾幼年 Damien 的人",
+      "quote": "“Yes. Amelia. She took care of Damien when he was little because Dimitri doesn’t have a paternal bone in his body.",
+      "start": 1876,
+      "end": 1990
+    },
+    {
+      "fact": "Jack 端来 Amelia 常给 Damien 做的热巧克力",
+      "quote": "“She used to make him hot chocolate. It was his favorite.",
+      "start": 2332,
+      "end": 2389
+    },
+    {
+      "fact": "Jack 暗示 Damien 曾养过一个“宠物”，还有人为此记恨",
+      "quote": "“You never struck me as the type to have a pet. Was she worth it? Some of them are still mad about that.”",
+      "start": 3810,
+      "end": 3915
+    },
+    {
+      "fact": "Damien 说 Jack 基本把他养大，人疯但比 Dimitri 会当家长",
+      "quote": "“Jack is completely insane. I love the guy because he basically raised me, but he’s crazy.”",
+      "start": 4083,
+      "end": 4174
+    },
+    {
+      "fact": "Damien 把 Caroline 扛上肩带去见朋友",
+      "quote": "Damien tickles Caroline, throwing her over his shoulder and her screams of protest turn to giggles of joy.",
+      "start": 4690,
+      "end": 4796
+    }
+  ],
+  "relations": [
+    "Jack 是 Dimitri 的租客，住对门，自认基本把 Damien 养大",
+    "Amelia 是 Dimitri 雇来照顾幼年 Damien 的保姆，已不在",
+    "Damien 是 Dimitri 的儿子，长期替 Dimitri 做事",
+    "Caroline 被 Jack 视为 Damien 带来的“人类”中待得最久的一个"
+  ],
+  "numbers": [
+    "one or two packets（一两包）",
+    "three（三包）"
+  ]
+}

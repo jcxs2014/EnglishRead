@@ -1,0 +1,65 @@
+{
+  "chapter": "ch29",
+  "facts": [
+    {
+      "fact": "Damien 在酒店门口教她：想进不属于你的地方，就要表现得理所当然。",
+      "quote": "The trick to getting into places you don’t belong is to act like it’s the most natural thing in the world for you to be there.",
+      "start": 641,
+      "end": 767
+    },
+    {
+      "fact": "Dani 突然出现在屋顶，Damien 离开 Caroline 绕着他打转，像猫玩新玩具。",
+      "quote": "Damien walks away from Caroline to circle Dani like a cat with a new plaything.",
+      "start": 4493,
+      "end": 4572
+    },
+    {
+      "fact": "Caroline 由 Damien 熟悉 Dani 的世界推断出：他只有一种可能知道这些——他自己也在其中。",
+      "quote": "Damien knows about Dani. There’s only one way he could know.",
+      "start": 4659,
+      "end": 4719
+    },
+    {
+      "fact": "Damien 承认自己也是天使，纠正说法为 Elioud。",
+      "quote": "You’re an angel too.”\n\n“Caroline, don’t be embarrassing. The word is Elioud.",
+      "start": 4953,
+      "end": 5029
+    },
+    {
+      "fact": "Dani 违规施法：他一边说不该用魔法，一边把手放在她脸侧替她开眼界。",
+      "quote": "I’m not supposed to do magic,” he says, placing his hands on either side of her face",
+      "start": 7380,
+      "end": 7464
+    },
+    {
+      "fact": "Dani 施法后自身发光，警告她 Requiem 已堕落、很可能在找她。",
+      "quote": "He’s glowing too, a placid luminescence like his wings.\n\n“Requiem’s turned. He’s probably looking for you.",
+      "start": 8101,
+      "end": 8207
+    },
+    {
+      "fact": "回家后 Requiem 已在厨房，Damien 以非人速度掐住他并威胁挖眼割舌。",
+      "quote": "Damien grabs him with inhuman speed, one hand across his throat before he can react, the other over his mouth",
+      "start": 17324,
+      "end": 17433
+    },
+    {
+      "fact": "Damien 追出去教训 Requiem，回来时指关节沾血，说没杀他。",
+      "quote": "Caroline looks at his hand and sees his knuckles darkened with blood.",
+      "start": 19059,
+      "end": 19128
+    }
+  ],
+  "relations": [
+    "Damien 是 Elioud（天使），且已 Unaligned，父亲 Dimitri 地位重要。",
+    "Dani 是 Aligned 天使，Caroline 的前男友；他的姑姑曾被 Requiem 袭击。",
+    "Requiem 已转为 Unaligned，曾在浴室掐过 Caroline，现在找她。",
+    "Jack 是 Damien 家中打牌的怪物之一，戴礼帽、满口尖牙。",
+    "Dani 违规替 Caroline 施法，使她此后能看穿怪物的伪装。"
+  ],
+  "numbers": [
+    "half the fun of going up",
+    "dead in a month",
+    "five seconds"
+  ]
+}

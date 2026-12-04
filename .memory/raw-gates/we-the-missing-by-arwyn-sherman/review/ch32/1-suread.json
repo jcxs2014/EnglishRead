@@ -1,0 +1,63 @@
+{
+  "chapter": "ch32",
+  "facts": [
+    {
+      "fact": "Jack 礼貌敲门来通知 Damien 去开会，议题是地盘；他嫌 Damien 衬衫皱、裤子磨边、头发乱，Damien 换衣梳头后出门。",
+      "quote": "There’s a meeting,” Jack says with a lilt that could be an accent but could be what someone with four rows of teeth sounds like.",
+      "start": 1446,
+      "end": 1574
+    },
+    {
+      "fact": "Jack 留下警告 Caroline：她安全是因为 Sidorovens 把她当财产，太放肆就会被丢掉。",
+      "quote": "You’re safe because the Sidorovens have decided you’re their property.",
+      "start": 3394,
+      "end": 3464
+    },
+    {
+      "fact": "Jack 讲前女友 Amelia——她曾受雇照顾年幼的 Damien——因打电话给 CPS 举报虐童，被 Dimitri 弄去喂狗。",
+      "quote": "But Dimitri didn’t like that at all, and before it could go any further, she got eaten by the dogs.",
+      "start": 4405,
+      "end": 4504
+    },
+    {
+      "fact": "Jack 承认自己故意把杯子留在桌上惹 Dimitri 生气，Dimitri 总以为是 Damien，害 Damien 挨打。",
+      "quote": "So much so I leave mugs on the table because it pisses him off.",
+      "start": 5989,
+      "end": 6052
+    },
+    {
+      "fact": "Damien 开完会回来，解释「houses」其实是各怪物族群的头目互相谈判地盘与从属，他只在 Dimitri 要求下参与贩毒。",
+      "quote": "My dad bosses other Unaligned, and there are other groups of different types of monsters that have someone that bosses them",
+      "start": 7500,
+      "end": 7623
+    },
+    {
+      "fact": "Caroline 决定把记满情报的日记本放背包、出门必带，因为 Damien 已看过、突然消失会起疑。",
+      "quote": "She decides to keep it in her backpack and never leave the house without it.",
+      "start": 9347,
+      "end": 9423
+    },
+    {
+      "fact": "两人进客厅看见桌上是一具被切成条的前人类女尸；Dimitri 从断腕上取下金链手链，亲手戴到 Caroline 手上。",
+      "quote": "Dimitri goes to the detached arm and unlinks the golden chain from the pale wrist on the table.",
+      "start": 11570,
+      "end": 11665
+    },
+    {
+      "fact": "Caroline 当场强忍呕吐；Damien 把她带出门，只说到了车上再洗，没有说可以摘下来。",
+      "quote": "We’ll clean it when we get to the car.",
+      "start": 12753,
+      "end": 12791
+    }
+  ],
+  "relations": [
+    "Jack 是 Dimitri 手下的 halfling（四排牙），常替 Dimitri 跑腿",
+    "Amelia 是 Jack 的前女友，曾受雇照顾年幼的 Damien",
+    "Dimitri 是 Damien 的父亲、Sidoroven 家族的头目",
+    "Damien 在 Dimitri 的指示下做本区毒品交易"
+  ],
+  "numbers": [
+    "two hours",
+    "four rows of teeth"
+  ]
+}

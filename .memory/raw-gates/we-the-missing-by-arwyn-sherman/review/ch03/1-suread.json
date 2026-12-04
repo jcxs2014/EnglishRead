@@ -1,0 +1,61 @@
+{
+  "chapter": "ch03",
+  "facts": [
+    {
+      "fact": "Dani 上车后主动坐到他旁边，说既然认识了就不该分开坐。",
+      "quote": "“It’s silly to sit apart now that we know one another,” Dani says after getting on the bus.",
+      "start": 30,
+      "end": 121
+    },
+    {
+      "fact": "Dani 说自己一直在城里长大、在家上学，家里孩子多，要帮家里的生意。",
+      "quote": "I have a huge family, so it wasn’t lonely. They needed help with the business",
+      "start": 1027,
+      "end": 1104
+    },
+    {
+      "fact": "他说家里做纯天然素皂，并提出可以带她去看怎么做。",
+      "quote": "I’m kidding. I can show you sometime. We must live near each other if we’re on the same bus.",
+      "start": 1528,
+      "end": 1620
+    },
+    {
+      "fact": "Dani 问她的本子是什么，她犹豫后把记录失踪者的本子递给他。",
+      "quote": "“I doubt it’s silly. Can I see?” Dani asks and, even though there’s a slight trill that he’s interested, her hand shakes",
+      "start": 2033,
+      "end": 2153
+    },
+    {
+      "fact": "Dani 翻看本子，说她记录得很周全（thorough），问她要拿这些做什么。",
+      "quote": "Instead, he opens the pages, turning through the myriad colors and notes etched in her small handwriting.",
+      "start": 2535,
+      "end": 2640
+    },
+    {
+      "fact": "他把本子还她，说这是重要的第一步，需要搭档就打电话给他。",
+      "quote": "“That’s an important first step.” Dani returns the journal with a crisp, theatrical flip. “If you need a partner in crime, you have my number.”",
+      "start": 3289,
+      "end": 3432
+    },
+    {
+      "fact": "到校后 Dani 从后门下车，在校门口被一群男生围着、打闹着一起进去，没等她。",
+      "quote": "She watches as Dani is flanked by a group of boys as he reaches the main entrance of the school.",
+      "start": 4712,
+      "end": 4808
+    },
+    {
+      "fact": "Caroline 下车时才发现自己把马克笔握断了，黑墨混着雨滴淌到地上。",
+      "quote": "When she gets off the bus, she’s gripped her marker so tightly it’s broken, black ink leaking through her fingers",
+      "start": 5361,
+      "end": 5474
+    }
+  ],
+  "relations": [
+    "Dani 是 Caroline 的公交同伴与同校生，之前在家上学，家里做手工皂生意",
+    "Caroline 把 Dani 当作可能的搭档，想让他陪自己去问 Shaina 的男友",
+    "Caroline 在学校被同学冷落，从不被邀参加聚会、分组总被最后选"
+  ],
+  "numbers": [
+    "没有出现阿拉伯数字或具体日期（全章）"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "chapter": "ch05",
+  "facts": [
+    {
+      "fact": "Dani 跟踪 Caroline 到校外两街区处的楼梯午餐点，解释自己想请她一起坐，并为侵入她的空间道歉。",
+      "quote": "I saw you and was coming over to ask if you wanted to sit together",
+      "start": 958,
+      "end": 1024
+    },
+    {
+      "fact": "Caroline 告诉 Dani 母亲的朋友这周失踪了，Dani 说愿意帮她。",
+      "quote": "My mother’s friend went missing this week.” Caroline needs him to understand it’s still important",
+      "start": 2810,
+      "end": 2907
+    },
+    {
+      "fact": "Dani 提议干脆不回学校，带她去皮包球机厅打空气曲棍球。",
+      "quote": "He presents the air hockey like it’s an art piece he’s immensely proud of",
+      "start": 5374,
+      "end": 5447
+    },
+    {
+      "fact": "Dani 提醒她：也可能是有人让 Shaina 消失，而那个人现在知道她在找 Shaina。",
+      "quote": "But what if someone made her disappear? And now they know you’re looking for her.",
+      "start": 6051,
+      "end": 6132
+    },
+    {
+      "fact": "Caroline 约 Dani 当晚来，两人定在晚上 8 点的公交站碰面。",
+      "quote": "Dani shoots the puck into Caroline’s goal before she can blink. “How does 8 PM sound?”",
+      "start": 6732,
+      "end": 6818
+    },
+    {
+      "fact": "她带 Dani 爬上她常去的屋顶，两人交换星座知识直到午夜。",
+      "quote": "They trade constellation facts until the deep chill of midnight sets upon them",
+      "start": 15017,
+      "end": 15095
+    },
+    {
+      "fact": "末班车走后，一个牵大狗的男人要她陪着走一段；她谎称母亲在等她，抽身跑回家。",
+      "quote": "My mom is waiting for me.” It’s not true at all, but she doesn’t want the man to know",
+      "start": 17393,
+      "end": 17478
+    },
+    {
+      "fact": "到家发现 Maria 不在；Caroline 倒掉烟灰缸里的烟蒂、叠好毯子，准备第二天早上查看是否有新烟头。",
+      "quote": "Caroline dumps the cigarettes in the glass ashtray on the coffee table into the trash",
+      "start": 18761,
+      "end": 18846
+    }
+  ],
+  "relations": [
+    "Dani 是同校男生，主动接近 Caroline，自称喜欢“故事”",
+    "Caroline 是 Maria 的女儿；Maria 常与男友 Jimmy 在夜店待到深夜",
+    "Shaina 是 Maria 的朋友，本周失踪",
+    "牵狗男子是街上的陌生中年人，Caroline 拒绝与其同行"
+  ],
+  "numbers": [
+    "two blocks away from school",
+    "8 PM",
+    "ten till 8 PM",
+    "midnight"
+  ]
+}

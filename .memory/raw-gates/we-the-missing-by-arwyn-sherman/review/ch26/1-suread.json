@@ -1,0 +1,65 @@
+{
+  "chapter": "ch26",
+  "facts": [
+    {
+      "fact": "Caroline 在车里等，Damien 独自进 Shaina 的旧宅且从不让她跟进去",
+      "quote": "Damien spends the most time at this house and never lets her in.",
+      "start": 289,
+      "end": 353
+    },
+    {
+      "fact": "Caroline 看见 Maria 朝车走来，第一反应以为自己中暑出现幻觉",
+      "quote": "When she sees Maria, her first instinct is that she must be hallucinating.",
+      "start": 560,
+      "end": 634
+    },
+    {
+      "fact": "Maria 追打 Damien，喊他可以要任何人但不可以要她女儿",
+      "quote": "“You can have anyone!” she screams as he attempts to disentangle himself from the hurricane. “Just not her. Not her.”",
+      "start": 1639,
+      "end": 1756
+    },
+    {
+      "fact": "Caroline 拉开两人并抱住母亲，发现 Maria 瘦得骨头硌人",
+      "quote": "Maria has lost weight, her bones rattling under Caroline’s grasp like a bundle of kindling.",
+      "start": 2613,
+      "end": 2704
+    },
+    {
+      "fact": "Maria 说 Damien 是坏消息，要 Caroline 搬到别处去",
+      "quote": "“Damien is really bad news baby, please. You have to go somewhere else.”",
+      "start": 3088,
+      "end": 3160
+    },
+    {
+      "fact": "Caroline 请求跟母亲同住，Maria 以 Jimmy 家只有一居室为由拒绝",
+      "quote": "“I’m living at Jimmy’s. It’s a one bedroom…” Maria trails off.",
+      "start": 3617,
+      "end": 3679
+    },
+    {
+      "fact": "Damien 承认吵架时把 Caroline 的事全抖给了 Maria",
+      "quote": "“I maybe dumped everything on your mom when we were arguing.”",
+      "start": 4884,
+      "end": 4945
+    },
+    {
+      "fact": "Damien 说 Alec 故意告诉 Maria，并乐于看她崩溃",
+      "quote": "“He did it on purpose. Asshole was positively delighted when Maria flipped the fuck out.”",
+      "start": 5534,
+      "end": 5623
+    }
+  ],
+  "relations": [
+    "Maria 是 Caroline 的母亲，现住在 Jimmy 家",
+    "Damien 是 Caroline 的男友，Shaina 失踪后占用她的房子",
+    "Dani 是 Caroline 的前男友，住大房子，Maria 觉得他“人不错”",
+    "Alec 向 Damien 打听 Caroline，并把她的下落透露给 Maria",
+    "Jimmy 是 Maria 现在同住的男人"
+  ],
+  "numbers": [
+    "one bedroom（一居室）",
+    "months（数月未见）",
+    "almost a year ago（将近一年前）"
+  ]
+}
