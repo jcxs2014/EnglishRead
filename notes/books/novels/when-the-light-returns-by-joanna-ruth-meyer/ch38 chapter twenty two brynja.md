@@ -127,7 +127,7 @@ modified: "2026-12-04"
 | loom | 织机 | Malen is sitting beside me, weaving long blades of grass together with a small loom that rests on her knees. |
 | tapestry | 织锦，挂毯 | She weaves with a flash of pale fingers, and her tapestry grows quickly, nearly long enough now to reach the floor. |
 | bunk | 铺位 | I go, collapsing on my bunk in the women’s dormitory, but though I am weary, body and soul, sleep will not find me. |
-| collar | 颈圈 | Then she locks the iron back around my neck and orders me out of the room. |
+| collar | 颈圈 | She allows herself to be bound with an iron collar that Finnur and I weave with powerful Prism and Bronze magic. |
 
 ## 一句话总结
 她先听 Malen 说出为妹妹卖命的理由，再被女王用 Ballast 的命逼着去请神；她与 Finnur 在神殿认下 Prism Lady 的母亲身份，又亲手织出颈圈把她锁走，接着一位接一位地把神送进地底——最后她戴着颈圈躺在铺上，骂了一句，说自己要试。
