@@ -1,0 +1,355 @@
+{
+  "chapter": 46,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/what-the-chrysalis-keeps-by-mica-merrill-rice/ch46 the night i killed him.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/what-the-chrysalis-keeps-by-mica-merrill-rice/text/ch46_chapter_46.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "“Taryn, come on, just one more? Jonathan wants us to stay.”",
+          "ok": true,
+          "pos": 17
+        },
+        {
+          "text": "“No, Imogen. We need to go. You don’t come back to a party at some weird dude’s house after he buys you a bunch of drink",
+          "ok": true,
+          "pos": 75
+        }
+      ],
+      "words": 48
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "She will never understand. I’m the one that found dad hanging from the rafters. Not her",
+          "ok": true,
+          "pos": 1298
+        },
+        {
+          "text": "I lean down and snuff the cocaine. My eyes close and I roll my head back, oblivious to the world surrounding me",
+          "ok": true,
+          "pos": 1386
+        }
+      ],
+      "words": 39
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "“Are you having fun?” A man from behind me whispers in a low voice that seems to come from inside his chest",
+          "ok": true,
+          "pos": 1602
+        },
+        {
+          "text": "“My name is Aleksei. And who do I have the pleasure of escorting this evening?”",
+          "ok": true,
+          "pos": 2673
+        }
+      ],
+      "words": 38
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "“These devices are such a distraction, don’t you think?” Aleksei says",
+          "ok": true,
+          "pos": 5424
+        },
+        {
+          "text": "Across the room, a door to the other wing of the house opens and a woman emerges. Long black dress, sleek black hair, po",
+          "ok": true,
+          "pos": 5971
+        },
+        {
+          "text": "“She isn’t going to work,” she says to Aleksei",
+          "ok": true,
+          "pos": 6238
+        }
+      ],
+      "words": 59
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "“Do as you’re told and she won’t get hurt.”",
+          "ok": true,
+          "pos": 9543
+        },
+        {
+          "text": "“Okay, I’ll go with you. Just please, don’t hurt her,” I beg",
+          "ok": true,
+          "pos": 9583
+        },
+        {
+          "text": "The only thing that matters is Taryn’s life. Over my shoulder, I mouth ‘I love you’ to her, not knowing what will become",
+          "ok": true,
+          "pos": 10010
+        }
+      ],
+      "words": 50
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "The only thing that matters is Taryn’s life",
+          "ok": true,
+          "pos": 10010
+        },
+        {
+          "text": "The pistol goes off—a single bullet cuts through the air and strikes Taryn between the eyes",
+          "ok": true,
+          "pos": 10425
+        },
+        {
+          "text": "Her body crumples to the floor smashing the spilled wine and broken glass",
+          "ok": true,
+          "pos": 10518
+        }
+      ],
+      "words": 39
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "Rage takes hold. I wrench free of Aleksei’s grip and race towards the desk. I grab the letter opener and, before he trie",
+          "ok": true,
+          "pos": 10723
+        },
+        {
+          "text": "I straddle his waist, holding him in place as I stab him over and over again until his body lies still",
+          "ok": true,
+          "pos": 11288
+        }
+      ],
+      "words": 62
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "“No!” Sasha screams",
+          "ok": true,
+          "pos": 11495
+        },
+        {
+          "text": "Sirens blare in the distance, inching closer and closer until the room is flashing",
+          "ok": true,
+          "pos": 11514
+        },
+        {
+          "text": "I flee out the back door and disappear into the crowd of chaos. Into the forest, into the darkness, never looking back",
+          "ok": true,
+          "pos": 11598
+        }
+      ],
+      "words": 41
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 58,
+        "关键词": 0,
+        "为什么这样写": 64,
+        "读者视角提示": 21
+      },
+      "cjk_ratio": {
+        "中文理解": 0.63,
+        "关键词": 0.0,
+        "为什么这样写": 0.63,
+        "读者视角提示": 0.72
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 46,
+        "关键词": 0,
+        "为什么这样写": 74,
+        "读者视角提示": 29
+      },
+      "cjk_ratio": {
+        "中文理解": 0.84,
+        "关键词": 0.0,
+        "为什么这样写": 0.81,
+        "读者视角提示": 0.64
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 40,
+        "关键词": 0,
+        "为什么这样写": 66,
+        "读者视角提示": 26
+      },
+      "cjk_ratio": {
+        "中文理解": 0.69,
+        "关键词": 0.0,
+        "为什么这样写": 0.69,
+        "读者视角提示": 0.47
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 70,
+        "关键词": 0,
+        "为什么这样写": 70,
+        "读者视角提示": 36
+      },
+      "cjk_ratio": {
+        "中文理解": 0.67,
+        "关键词": 0.0,
+        "为什么这样写": 0.61,
+        "读者视角提示": 0.56
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 58,
+        "关键词": 0,
+        "为什么这样写": 58,
+        "读者视角提示": 24
+      },
+      "cjk_ratio": {
+        "中文理解": 0.71,
+        "关键词": 0.0,
+        "为什么这样写": 0.62,
+        "读者视角提示": 0.83
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 41,
+        "关键词": 0,
+        "为什么这样写": 67,
+        "读者视角提示": 26
+      },
+      "cjk_ratio": {
+        "中文理解": 0.66,
+        "关键词": 0.0,
+        "为什么这样写": 0.84,
+        "读者视角提示": 0.52
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 65,
+        "关键词": 0,
+        "为什么这样写": 61,
+        "读者视角提示": 26
+      },
+      "cjk_ratio": {
+        "中文理解": 0.77,
+        "关键词": 0.0,
+        "为什么这样写": 0.66,
+        "读者视角提示": 0.54
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 46,
+        "关键词": 0,
+        "为什么这样写": 71,
+        "读者视角提示": 22
+      },
+      "cjk_ratio": {
+        "中文理解": 0.69,
+        "关键词": 0.0,
+        "为什么这样写": 0.61,
+        "读者视角提示": 0.51
+      }
+    }
+  ],
+  "form": {
+    "h1": "46. Chapter 46",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 8,
+    "block_median": 6,
+    "block_range": [
+      4,
+      9
+    ],
+    "profile": "novels",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 8,
+    "quote_long": 0,
+    "segments": 20,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 2275,
+    "block_target": [
+      4,
+      7
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 48 章中位 6、最高 9（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

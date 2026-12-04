@@ -52,7 +52,7 @@ modified: "2026-12-04"
 
 **中文理解**：唯一重要的是 Taryn 的命。……枪响了——一颗子弹穿过空气，打中 Taryn 眉间。……她的身体倒在地上，压碎了洒出的酒和玻璃。
 **关键词**：a single bullet / between the eyes / crumples to the floor / spilled wine and broken glass
-**为什么这样写**：枪响只用一句，没有任何铺垫——这是全书最突然的死亡。Taryn 倒地时压碎的酒与玻璃，是几分钟前她自己打翻的那杯；这个细节让死亡与她的醉酒直接相连，罪感因此具体。
+**为什么这样写**：枪响只用一句，没有任何铺垫——这是全书极突然的死亡。Taryn 倒地时压碎的酒与玻璃，是几分钟前她自己打翻的那杯；这个细节让死亡与她的醉酒直接相连，罪感因此具体。
 **读者视角提示**：记住「between the eyes」：第五章「父亲的悬梁」、这一章的「眉心」，两处死亡都落在她眼前。
 
 > **原句 7:** "Rage takes hold. I wrench free of Aleksei’s grip and race towards the desk. I grab the letter opener and, before he tries to grab me again, plunge it into his neck, putting the weight of my body into it. … I straddle his waist, holding him in place as I stab him over and over again until his body lies still."
@@ -66,7 +66,7 @@ modified: "2026-12-04"
 
 **中文理解**：「不！」Sasha 尖叫。……远处警笛响起，越来越近，直到房间被闪光照亮。……她从后门逃走，消失进混乱的人群：进森林，进黑暗，再没回头。
 **关键词**：Sasha screams / Sirens blare / into the crowd of chaos / never looking back
-**为什么这样写**：结尾三句把逃跑写成一条单行道：后门、人群、森林、黑暗。Sasha 的「No!」不是因为爱 Aleksei，是因为她的计划被打断——这个解释要到后面才成立，此刻读者只听见一声尖叫。「never looking back」是她此后所有行为的总结。
+**为什么这样写**：结尾两句把逃跑写成一条单行道：后门、人群、森林、黑暗。Sasha 的「No!」不是因为爱 Aleksei，是因为她的计划被打断——这个解释要到后面才成立，此刻读者只听见一声尖叫。「never looking back」是她此后所有行为的总结。
 **读者视角提示**：记住「never looking back」：这句话是她的生存方式，也是她所有错误的来源。
 
 ## 本章词汇

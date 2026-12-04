@@ -59,7 +59,7 @@ modified: "2026-12-04"
 
 **中文理解**：「求你，放我下来。」Fiona 哀求。……她犹豫了一瞬：她值得活吗？我们两个谁值得？……「我可以帮你，但有一个条件，」她说，知道自己终于握住了全部权力，「你现在就放 Annabelle 走，不许问；而且你不能再伤害任何人。」
 **关键词**：Does she deserve to live / I hold all the power / let Annabelle go / no more harm
-**为什么这样写**：这是全书最重要的一次道德选择：她有权力杀，也有权力不杀，她选择了带条件的仁慈——条件不是为自己，是为 Annabelle。那句「Do either of us?」说明她把自己的命也放上了同一个天平。
+**为什么这样写**：这是全书一次重要的道德选择：她有权力杀，也有权力不杀，她选择了带条件的仁慈——条件不是为自己，是为 Annabelle。那句「Do either of us?」说明她把自己的命也放上了同一个天平。
 **读者视角提示**：记住这个条件：它马上就会被背叛，但提出条件的这个动作本身，定义了她和 Fiona 的区别。
 
 > **原句 8:** "The instant she’s free, she swings the chain around my neck and yanks it back. … Then everything stills. … In her place is Annabelle, knife in hand, avenging the life that was taken from her. … Annabelle is alive. I am alive. They are all dead."

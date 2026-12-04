@@ -1,0 +1,350 @@
+{
+  "chapter": 47,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/what-the-chrysalis-keeps-by-mica-merrill-rice/ch47 the last rule.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/what-the-chrysalis-keeps-by-mica-merrill-rice/text/ch47_chapter_47.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "Take care of this. Those words slice through time to meet me here on the cold stone",
+          "ok": true,
+          "pos": 16
+        },
+        {
+          "text": "“This is why you can never be me.” Sasha removes the silver thumb from Fiona’s hand and places it over her own. “The mos",
+          "ok": true,
+          "pos": 128
+        }
+      ],
+      "words": 59
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "Sasha takes Fiona’s hand in hers. With a swift motion, she snaps the joint of her thumb, the bones cracking in successio",
+          "ok": true,
+          "pos": 561
+        },
+        {
+          "text": "The rope loosens at my wrists and I slip through",
+          "ok": true,
+          "pos": 786
+        }
+      ],
+      "words": 41
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "Sasha’s body swings, her black hair wild, her eyes untamed. She thrusts her palms into my chest, sending me flying, my b",
+          "ok": true,
+          "pos": 958
+        }
+      ],
+      "words": 38
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "I spring up and launch toward her, delivering a fist through her jaw. Her head springs back. Knuckles slam into my gut. ",
+          "ok": true,
+          "pos": 1184
+        }
+      ],
+      "words": 32
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "“You see, Fiona? She’s weak. Nothing more than vile trash, discarded and forgotten. Just like you.”",
+          "ok": true,
+          "pos": 1432
+        },
+        {
+          "text": "“Just like Red’s sister.”",
+          "ok": true,
+          "pos": 1750
+        },
+        {
+          "text": "“Her name is Taryn, you psychotic bitch!”",
+          "ok": true,
+          "pos": 1778
+        },
+        {
+          "text": "My hands clamp around her throat",
+          "ok": true,
+          "pos": 1899
+        }
+      ],
+      "words": 36
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "I crush the remaining traces of life from her lungs, taking everything she took from me",
+          "ok": true,
+          "pos": 2058
+        },
+        {
+          "text": "Her body falls unceremoniously to the floor. I step over it like a piece of trash, to meet Annabelle on the floor, hidin",
+          "ok": true,
+          "pos": 2147
+        }
+      ],
+      "words": 44
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "“Please, help me down,” Fiona begs",
+          "ok": true,
+          "pos": 2447
+        },
+        {
+          "text": "I hesitate for a moment. Does she deserve to live? Do either of us",
+          "ok": true,
+          "pos": 2678
+        },
+        {
+          "text": "“I will help you on one condition,” I say, knowing I hold all the power at last. “You’ll let Annabelle go, right now, wi",
+          "ok": true,
+          "pos": 2746
+        }
+      ],
+      "words": 56
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "The instant she’s free, she swings the chain around my neck and yanks it back",
+          "ok": true,
+          "pos": 3044
+        },
+        {
+          "text": "Then everything stills",
+          "ok": true,
+          "pos": 3222
+        },
+        {
+          "text": "In her place is Annabelle, knife in hand, avenging the life that was taken from her",
+          "ok": true,
+          "pos": 3359
+        },
+        {
+          "text": "Annabelle is alive. I am alive. They are all dead",
+          "ok": true,
+          "pos": 3539
+        }
+      ],
+      "words": 47
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 79,
+        "关键词": 0,
+        "为什么这样写": 81,
+        "读者视角提示": 31
+      },
+      "cjk_ratio": {
+        "中文理解": 0.75,
+        "关键词": 0.0,
+        "为什么这样写": 0.61,
+        "读者视角提示": 0.48
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 53,
+        "关键词": 0,
+        "为什么这样写": 64,
+        "读者视角提示": 25
+      },
+      "cjk_ratio": {
+        "中文理解": 0.69,
+        "关键词": 0.0,
+        "为什么这样写": 0.79,
+        "读者视角提示": 0.47
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 53,
+        "关键词": 0,
+        "为什么这样写": 72,
+        "读者视角提示": 19
+      },
+      "cjk_ratio": {
+        "中文理解": 0.74,
+        "关键词": 0.0,
+        "为什么这样写": 0.65,
+        "读者视角提示": 0.46
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 46,
+        "关键词": 0,
+        "为什么这样写": 70,
+        "读者视角提示": 24
+      },
+      "cjk_ratio": {
+        "中文理解": 0.81,
+        "关键词": 0.0,
+        "为什么这样写": 0.85,
+        "读者视角提示": 0.86
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 49,
+        "关键词": 0,
+        "为什么这样写": 61,
+        "读者视角提示": 34
+      },
+      "cjk_ratio": {
+        "中文理解": 0.58,
+        "关键词": 0.0,
+        "为什么这样写": 0.52,
+        "读者视角提示": 0.62
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 58,
+        "关键词": 0,
+        "为什么这样写": 68,
+        "读者视角提示": 18
+      },
+      "cjk_ratio": {
+        "中文理解": 0.67,
+        "关键词": 0.0,
+        "为什么这样写": 0.77,
+        "读者视角提示": 0.4
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 72,
+        "关键词": 0,
+        "为什么这样写": 63,
+        "读者视角提示": 34
+      },
+      "cjk_ratio": {
+        "中文理解": 0.66,
+        "关键词": 0.0,
+        "为什么这样写": 0.66,
+        "读者视角提示": 0.79
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 58,
+        "关键词": 0,
+        "为什么这样写": 75,
+        "读者视角提示": 24
+      },
+      "cjk_ratio": {
+        "中文理解": 0.6,
+        "关键词": 0.0,
+        "为什么这样写": 0.72,
+        "读者视角提示": 0.48
+      }
+    }
+  ],
+  "form": {
+    "h1": "47. Chapter 47",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 8,
+    "block_median": 6,
+    "block_range": [
+      4,
+      9
+    ],
+    "profile": "novels",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 8,
+    "quote_long": 0,
+    "segments": 19,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 672,
+    "block_target": [
+      2,
+      2
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 48 章中位 6、最高 9（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}
