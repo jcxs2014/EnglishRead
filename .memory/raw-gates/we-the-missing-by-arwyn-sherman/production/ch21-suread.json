@@ -1,0 +1,55 @@
+{
+ "book": "we-the-missing-by-arwyn-sherman",
+ "chapter": "ch21",
+ "text": "notes/books/mystery-thriller/we-the-missing-by-arwyn-sherman/text/ch21_twenty_one.txt",
+ "facts": [
+  {
+   "fact": "Caroline 在 Damien 的房间里醒来：他坐在地毯上把一枚金属打火机在指节间翻来翻去；她喉咙像整夜尖叫过一样疼，吞咽时那股刺痛让她想起 Requiem。",
+   "anchor": "Damien is sitting on the pine green carpet when Caroline wakes",
+   "start": 40,
+   "end": 102
+  },
+  {
+   "fact": "Damien 问她今天要去哪、要不要送回 Dani 那里，她说不能回去；把能去的地方想了一遍后，她仍选择回公园，让他把自己送到那儿。",
+   "anchor": "You can drop me off at the park.",
+   "start": 2313,
+   "end": 2345
+  },
+  {
+   "fact": "她在浴室镜子里检查脖子，耳下两侧各有一个极小的「棺材」状淤痕；伤看起来很小，和昨夜被拇指压住时的感觉完全不成比例。",
+   "anchor": "Two tiny coffins on either side, right below her ears",
+   "start": 3937,
+   "end": 3990
+  },
+  {
+   "fact": "他车里后视镜上挂着一个挂饰，Caroline 抓住它凑近看，认出那是天使长米迦勒。",
+   "anchor": "recognizes the Archangel Michael",
+   "start": 5353,
+   "end": 5385
+  },
+  {
+   "fact": "在公园，Dani 把装着她东西的袋子放到她脚边说「We have to break up」，理由是家人认为她不在 Requiem 会好转；她骂他懦夫，抢过袋子跑掉。",
+   "anchor": "Dani is abandoning her.",
+   "start": 8898,
+   "end": 8921
+  },
+  {
+   "fact": "她跑到母亲公寓砸门，屋里只有沉默；用投币电话打母亲的号码，听到「此号码已停机」的录音；酒吧的人告诉她 Maria 前一晚被赶走、不会再来。",
+   "anchor": "Sorry this number is out of service.",
+   "start": 12092,
+   "end": 12128
+  },
+  {
+   "fact": "她身上没有零钱，用对方付费电话打给 Damien；他喝醉了，嘲笑她像活在九十年代，随后走路来公园接她。",
+   "anchor": "are you making a collect call from a payphone",
+   "start": 14819,
+   "end": 14864
+  },
+  {
+   "fact": "回到他家后她吻了他；他说可以当她的 rebound，把她安置到床上盖好毯子，说她会睡着、但自己会回来。",
+   "anchor": "I can be your rebound",
+   "start": 22924,
+   "end": 22945
+  }
+ ]
+}
