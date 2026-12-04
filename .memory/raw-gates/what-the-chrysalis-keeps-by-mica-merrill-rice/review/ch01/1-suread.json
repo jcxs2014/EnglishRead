@@ -1,0 +1,55 @@
+{
+ "book": "what-the-chrysalis-keeps-by-mica-merrill-rice",
+ "chapter": "ch01",
+ "text": "notes/books/novels/what-the-chrysalis-keeps-by-mica-merrill-rice/text/ch01_chapter_1.txt",
+ "facts": [
+  {
+   "fact": "她化名 Red 在陌生人家门口落脚，穿红背心和红运动裤，名字是 Mabel 取的",
+   "anchor": "in nothing but a red tube top and matching sweatpants",
+   "start": 1089,
+   "end": 1142
+  },
+  {
+   "fact": "她在森林里满身是血醒来，此后每晚打拳都默念两条规则：不告诉任何人、拼命跑",
+   "anchor": "since waking in the forest covered in blood",
+   "start": 261,
+   "end": 304
+  },
+  {
+   "fact": "她在地下拳场打拳，赢一场拿 100 美元，输了什么都没有",
+   "anchor": "I get a hundred bucks if I win. Nothing if I lose.",
+   "start": 2031,
+   "end": 2081
+  },
+  {
+   "fact": "Brody 是她的经纪人，要抽成，赛前拍她屁股把她推进人群",
+   "anchor": "Brody slaps my ass and nudges me into the center of the crowd.",
+   "start": 3202,
+   "end": 3264
+  },
+  {
+   "fact": "她回忆那一夜：一刀捅进他的脖子",
+   "anchor": "In one fluid motion, I ram it into his neck.",
+   "start": 5091,
+   "end": 5135
+  },
+  {
+   "fact": "她举刀反复刺入他的身体，直到他咽下最后一口气",
+   "anchor": "Until his last breath is swallowed back down to the hell he came from.",
+   "start": 6069,
+   "end": 6139
+  },
+  {
+   "fact": "观众把她当成墨西哥人、拉丁人、波多黎各人，她不解释自己是海地裔美国人",
+   "anchor": "I don’t bother to tell them I’m Haitian-American",
+   "start": 4230,
+   "end": 4278
+  },
+  {
+   "fact": "五分钟内她把对手打得失去意识，对手活着，他仍然死了",
+   "anchor": "She is alive. He is still dead.",
+   "start": 6824,
+   "end": 6855
+  }
+ ]
+}

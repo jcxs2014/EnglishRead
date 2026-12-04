@@ -1,0 +1,55 @@
+{
+ "book": "what-the-chrysalis-keeps-by-mica-merrill-rice",
+ "chapter": "ch03",
+ "text": "notes/books/novels/what-the-chrysalis-keeps-by-mica-merrill-rice/text/ch03_chapter_3.txt",
+ "facts": [
+  {
+   "fact": "林中女尸是外地人、手臂布满针眼、衣着崭新，没人报警也没人打听",
+   "anchor": "No one bothered to call the police.",
+   "start": 859,
+   "end": 894
+  },
+  {
+   "fact": "她在河边浅埋这女人，用树叶泥土树枝盖住，并给她取名 Zoe",
+   "anchor": "Her name is Zoe; that’s the name I chose for her.",
+   "start": 1456,
+   "end": 1505
+  },
+  {
+   "fact": "雨水冲走部分坟土，Zoe 的一只手从土里伸出来",
+   "anchor": "one of her hands protrudes from underneath, as if reaching for me",
+   "start": 4424,
+   "end": 4489
+  },
+  {
+   "fact": "她一年前到镇上，此前已见过另一具尸体，是意外过量",
+   "anchor": "I have seen at least one other since I arrived a year ago",
+   "start": 388,
+   "end": 445
+  },
+  {
+   "fact": "她杀他那晚丢下妹妹 Taryn 独自逃走",
+   "anchor": "I left my sister the night I killed him",
+   "start": 2008,
+   "end": 2047
+  },
+  {
+   "fact": "她与 Taryn 相差三岁，照片里两人像双胞胎",
+   "anchor": "despite the three-year difference, we practically look like twins",
+   "start": 2681,
+   "end": 2746
+  },
+  {
+   "fact": "她给 Taryn 发短信说自己已经 28 岁，短信发不出去",
+   "anchor": "can’t believe i’m 28 already.",
+   "start": 3706,
+   "end": 3735
+  },
+  {
+   "fact": "Tony 开红色 Chevy 在树林边堵住她，说能给她更多钱并带她离开",
+   "anchor": "I can make you rich and take you away from this town.",
+   "start": 6269,
+   "end": 6322
+  }
+ ]
+}

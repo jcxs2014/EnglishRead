@@ -43,9 +43,9 @@ modified: "2026-12-04"
 
 > **原句 5:** "Spending time with her lessens the guilt over Taryn. I left my sister the night I killed him, left her in that room and ran as far away as I could. Her only sister, the one she loved and practically raised."
 
-**中文理解**：陪着她能减轻她对 Taryn 的愧疚。她杀了他那晚丢下妹妹，把她留在那个房间里，自己逃得越远越好——她是 Taryn 唯一的姐姐，是 Taryn 爱着、几乎是亲手带大她的人。
+**中文理解**：陪着她能减轻她对 Taryn 的愧疚。她杀了他那晚丢下妹妹，把她留在那个房间里，自己逃得越远越好——Taryn 是她唯一的姐姐，是爱着她、几乎把她亲手带大的人。
 **关键词**：lessens the guilt over Taryn / left her in that room / ran as far away as I could / the one she loved and practically raised
-**为什么这样写**：把一个陌生死者的坟当成赎罪室：陪 Zoe 的时间越长，对 Taryn 的愧疚就越轻——这个逻辑本身是病态的，但叙述者说得平静。「left her in that room」重复了一次「left」，动词的回声让遗弃变成事实；最后一句把姐妹关系交代清楚（唯一的姐姐、几乎由她带大），愧疚的分量由此可称。
+**为什么这样写**：把一个陌生死者的坟当成赎罪室：陪 Zoe 的时间越长，对 Taryn 的愧疚就越轻——这个逻辑本身是病态的，但叙述者说得平静。「left her in that room」重复了一次「left」，动词的回声让遗弃变成事实；最后一句把姐妹关系交代清楚——Taryn 是她唯一的姐姐，是爱着她、几乎把她带大的人，愧疚的分量由此可称。
 **读者视角提示**：记住「that room」——那晚的房间里除了妹妹还有什么，是全书要慢慢揭开的核心。
 
 > **原句 6:** "I send her text messages. Messages that will never go anywhere though I hope that somehow, she still receives. … Me: i miss you, Taryn. i know if you were here, you’d wish me a happy birthday. can’t believe i’m 28 already."

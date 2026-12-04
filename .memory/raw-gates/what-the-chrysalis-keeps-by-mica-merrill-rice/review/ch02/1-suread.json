@@ -1,0 +1,55 @@
+{
+ "book": "what-the-chrysalis-keeps-by-mica-merrill-rice",
+ "chapter": "ch02",
+ "text": "notes/books/novels/what-the-chrysalis-keeps-by-mica-merrill-rice/text/ch02_chapter_2.txt",
+ "facts": [
+  {
+   "fact": "她在地板床垫上醒来，Mabel 睡在走廊另一头",
+   "anchor": "my body awakens on the mattress that lives on the floor",
+   "start": 71,
+   "end": 126
+  },
+  {
+   "fact": "给 Mabel 注射毒品是她住进这间屋子的交换条件",
+   "anchor": "This was the deal I made to live here.",
+   "start": 1127,
+   "end": 1165
+  },
+  {
+   "fact": "她从橱柜取出快克，放在借来的勺子上加热",
+   "anchor": "I head into the kitchen and pull the vial of crack from the cupboard",
+   "start": 1324,
+   "end": 1392
+  },
+  {
+   "fact": "她把针头刺进 Mabel 手臂静脉推完，Mabel 眼睛翻白瘫进塑料椅",
+   "anchor": "The tip of the needle breaks through her skin, entering the vein.",
+   "start": 3191,
+   "end": 3256
+  },
+  {
+   "fact": "时值九月，纽约天气异常炎热，白天难以待在户外",
+   "anchor": "For September, the weather has been unseasonably hot in New York",
+   "start": 1950,
+   "end": 2014
+  },
+  {
+   "fact": "小镇 Claiborne 被称作鬼镇，住的是无家可归的吸毒酗酒者",
+   "anchor": "They call Claiborne a ghost town",
+   "start": 4113,
+   "end": 4145
+  },
+  {
+   "fact": "她承认杀了人、有机会还会再杀，唯一后悔的是丢下妹妹",
+   "anchor": "I killed a man and if given the chance to do it again, I would.",
+   "start": 4347,
+   "end": 4410
+  },
+  {
+   "fact": "她走到森林入口不回头，因为尸体被发现后没人敢进去",
+   "anchor": "Not since they found the body.",
+   "start": 5009,
+   "end": 5039
+  }
+ ]
+}

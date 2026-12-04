@@ -38,7 +38,7 @@ modified: "2026-12-04"
 
 **中文理解**：人们管 Claiborne 叫鬼镇，但这里不止有鬼；这座镇子是无家可归的毒品与酒精成瘾者的家——也是像我这样的怪物的家。
 **关键词**：a ghost town / more than ghosts / the unhoused / monsters like me
-**为什么这样写**：先借外人的说法（They call）立起「鬼镇」，立刻用 but 推翻：鬼是死的，这里的人还活着。接着把自己放进名单的最后一位——不是「我也住这儿」，而是「monsters like me」，用类别代替个体，等于给自己判了物种。独立成段的三词句是全章的重音。
+**为什么这样写**：先借外人的说法（They call）立起「鬼镇」，立刻用 but 推翻：鬼是死的，这里的人还活着。接着把自己放进名单的最后一位——不是「我也住这儿」，而是「monsters like me」，用类别代替个体，等于给自己判了物种。独立成段的四词句是全章的重音。
 **读者视角提示**：「monsters」是 Imogen 对自己的固定称呼，注意她什么时候改口。
 
 > **原句 5:** "I killed a man and if given the chance to do it again, I would. What does this say about me? Am I a monster? Maybe I am, because the regret I carry isn’t about him, it’s leaving my sister the way I did."
