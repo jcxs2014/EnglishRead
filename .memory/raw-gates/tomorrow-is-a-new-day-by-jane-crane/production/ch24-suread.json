@@ -1,0 +1,55 @@
+{
+ "book": "tomorrow-is-a-new-day-by-jane-crane",
+ "chapter": "ch24",
+ "text": "notes/books/novels/tomorrow-is-a-new-day-by-jane-crane/text/ch24_chapter_24.txt",
+ "facts": [
+  {
+   "fact": "Grace 夜里想从市场后门进摊，试钥匙打不开，误敲了 Matthew 工作室的门。",
+   "anchor": "I didn’t realise it was your studio.",
+   "start": 1369,
+   "end": 1405
+  },
+  {
+   "fact": "Matthew 举着像棒球棍的东西开门，嘴上说自己没被吓到。",
+   "anchor": "brandishing what looked like a baseball bat",
+   "start": 1046,
+   "end": 1089
+  },
+  {
+   "fact": "Grace 看 Matthew 拍的废弃医院、废弃工厂照片，说这些照片很美，要买下两张。",
+   "anchor": "These are beautiful",
+   "start": 5020,
+   "end": 5039
+  },
+  {
+   "fact": "Grace 强调买照片不是可怜他，是真心喜欢。",
+   "anchor": "I’m not buying them to make you feel better.",
+   "start": 6658,
+   "end": 6702
+  },
+  {
+   "fact": "Matthew 离婚只分到一张沙发，却替前妻的新婚礼拍了照，Grace 难以置信。",
+   "anchor": "You were the photographer at your ex-wife’s wedding?",
+   "start": 8703,
+   "end": 8755
+  },
+  {
+   "fact": "Matthew 对 Grace 说：没有人能让别人产生某种感觉，那终究是你自己的事。",
+   "anchor": "No one can make you feel anything.",
+   "start": 17777,
+   "end": 17811
+  },
+  {
+   "fact": "Grace 坦白自己有男友、同居，但情况复杂，不确定会怎样。",
+   "anchor": "I have a boyfriend. We live together.",
+   "start": 9746,
+   "end": 9783
+  },
+  {
+   "fact": "两人近到鼻尖对鼻尖，Grace 觉得空气里像暴风雨前一样带电，随后逃出工作室。",
+   "anchor": "like the air before a storm",
+   "start": 18581,
+   "end": 18608
+  }
+ ]
+}
