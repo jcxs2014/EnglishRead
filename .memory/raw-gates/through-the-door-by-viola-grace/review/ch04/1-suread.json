@@ -1,0 +1,62 @@
+{
+ "book": "through-the-door-by-viola-grace",
+ "chapter": "ch04",
+ "text": "notes/books/novels/through-the-door-by-viola-grace/text/ch04_chapter_4.txt",
+ "facts": [
+  {
+   "fact": "Devran 带 Aya 乘升降梯上到观景穹顶，护罩收回，她第一次看见太空与群星。",
+   "anchor": "Devran walked with her to the clear dome, and he stood beside her as she looked at space for the first time.",
+   "start": 832,
+   "end": 940
+  },
+  {
+   "fact": "Devran 搂着她指向头顶，告诉她母星方向，并给出航程：他的船约两个月，普通船约六个月。",
+   "anchor": "In my ship, it is about two months’ travel without slipping through dimensional spaces. In a standard vessel, about six months.",
+   "start": 1196,
+   "end": 1323
+  },
+  {
+   "fact": "观星六小时后护罩自动合拢，Devran 以辐射摄入够多为由结束观星，要求她按作息进食。",
+   "anchor": "You have been stargazing for six hours. Your body needs to remain on a schedule.",
+   "start": 3232,
+   "end": 3312
+  },
+  {
+   "fact": "Aya 说自己几年没被人碰过、很想念；Devran 抱住她并说自己「很恼火」，她反问「你恼火就抱人？」",
+   "anchor": "I haven’t really been touched by anyone in a few years. I have missed it.",
+   "start": 3794,
+   "end": 3867
+  },
+  {
+   "fact": "Devran 已让人把她的衣橱搬进他的舱室，并在观星期间新装一张桌子。",
+   "anchor": "I had the crew move your wardrobe to my quarters.",
+   "start": 6062,
+   "end": 6111
+  },
+  {
+   "fact": "Devran 承认自己吸食船员能量模式与星辰之歌维生，把船员随船年限定为最少三十年、常见八十年，暗示延寿效应。",
+   "anchor": "Prolonged contact with me has certain effects, and to minimize them, I only allow my crew to remain with me for a minimum of thirty years. Eighty is common.",
+   "start": 4547,
+   "end": 4703
+  },
+  {
+   "fact": "Devran 在追问下承认：他造访的世界把他当作「时间之神」崇拜，漂移的雾气随他而来。",
+   "anchor": "They worship me as the god of time.",
+   "start": 8625,
+   "end": 8660
+  },
+  {
+   "fact": "Aya 通过 Ra 的频道接通 Harwin（Ra 的伴侣、Aten 女王），自述本名 Amaya Merryweather，曾是 soother，被关在十五乘十五的无窗房间四年。",
+   "anchor": "I was a soother and, apparently, good at it, so I was confined in a windowless room on a space station.",
+   "start": 13536,
+   "end": 13639
+  },
+  {
+   "fact": "Aya 告诉 Harwin：进修复舱前两小时才接待完客人，修复舱里待了两个月，现在是她醒来的第二天，并说明要去 Kazi 讨回公道。",
+   "anchor": "Two hours before Devran came to get me. Apparently, I had to spend two months in the repair unit.",
+   "start": 16467,
+   "end": 16564
+  }
+ ],
+ "source": "T3 R1 盲读子代理（只读 text/，未开 md）"
+}
