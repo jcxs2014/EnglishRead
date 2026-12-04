@@ -1,0 +1,55 @@
+{
+ "book": "tomorrow-is-a-new-day-by-jane-crane",
+ "chapter": "ch17",
+ "text": "notes/books/novels/tomorrow-is-a-new-day-by-jane-crane/text/ch17_chapter_17.txt",
+ "facts": [
+  {
+   "fact": "David 解释没留在医院的原因：他觉得自己不属于那里，也不知道怎么面对 Grace 的家人。",
+   "anchor": "I just didn’t feel like I belonged there",
+   "start": 522,
+   "end": 562
+  },
+  {
+   "fact": "Grace 丧妹当天，David 只顾把她摆好的洗碗机重新整理，让她怒到冲门外尖叫。",
+   "anchor": "he was rearranging the contents of the dishwasher",
+   "start": 3219,
+   "end": 3268
+  },
+  {
+   "fact": "Oliver 劝 Grace：Hope 不只是「怎么死的」，要记住她「怎么活的」。",
+   "anchor": "She’s more than just how she died.",
+   "start": 6695,
+   "end": 6729
+  },
+  {
+   "fact": "Oliver 讲自己与父亲吵架多年，但从不彼此逃开，问题都当面谈清。",
+   "anchor": "we never ran away from each other",
+   "start": 9719,
+   "end": 9752
+  },
+  {
+   "fact": "Oliver 劝 Grace 去找父亲把话说开，别再把事情拖着。",
+   "anchor": "You should talk to your dad, properly.",
+   "start": 7347,
+   "end": 7385
+  },
+  {
+   "fact": "Grace 回到父母家，Maggie 抓住她的脸问：你把 Hope 带来了吗？",
+   "anchor": "Did you bring Hope?",
+   "start": 12222,
+   "end": 12241
+  },
+  {
+   "fact": "Grace 在车里算了一下，发现自己已经将近一年没有正式回家看望父母。",
+   "anchor": "added up to almost twelve months",
+   "start": 11317,
+   "end": 11349
+  },
+  {
+   "fact": "Grace 说要去市场找父亲，Faith 说不如先去 The Little Star 看看。",
+   "anchor": "You might want to try The Little Star first.",
+   "start": 15636,
+   "end": 15680
+  }
+ ]
+}
