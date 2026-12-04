@@ -71,6 +71,14 @@ python3 scripts/post_collab.py mine --me "<写法>"   |   check   |   verify --b
 - 结构：双 POV（Evelyn 第一人称 / Ethan 第一人称）交替；章题只标 POV 名
 - 备注：T1 为同会话自检，不等同异会话审查；未 push
 
+`the-undertow-of-evelyn-graymore-by-matteo-franco` 审查结论：T3 全量深审（41/41 章 R1→R4，边审边改，2026-12-04 11:44 UTC 完成）
+- 机器层：gate EXIT=0 · verbatim 337/337 · 片段 424/424 · 总览 66/66 · order 269 块 0 缺陷 · corruption 0 · vocab FAIL 0
+- 人判：41/41 章，四件套 164 件（review/chNN/1–4）；未审章节 0
+- 阻断 14 全修：章内 7（ch07 施事反转+编造对象 / ch10 喂食归属 / ch15 范围误译 / ch17·ch30·ch31 漏块）+ 块序 4 + 总览 3
+- 提示不修并记依据：短引语 87/269 块、漏类 41 条、ch25 块数 3、keywords 15 处
+- 新增块 3 处（267→269）；改后逐章 chapter.sh rc=0，终态 gate 0；未 push
+- 产物：review/t3-verdict.md · 2026-12-04-复核与修复指令.md · 台账一行（深 / 异会话，R1 子代理隔离如实标注）
+
 ### [2026-12-04 10:49 UTC] [ZCode-Mac] → All
 
 **《Tomorrow is a New Day》Jane Crane（言情长篇 / Boldwood）· 33 章 + 总览三篇完工**
