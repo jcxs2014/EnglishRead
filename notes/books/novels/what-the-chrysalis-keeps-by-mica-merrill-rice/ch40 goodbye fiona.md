@@ -52,7 +52,7 @@ modified: "2026-12-04"
 
 **中文理解**：她找到打火机、按下打火石；地板上的汽油在火光里发亮，金色的火舌落进燃料，轰然点燃。火海冲过房间，绕过 Sasha 的身体。……旧的我最软弱的部分——那个靠别人替自己打算的 Fiona、我交给别人的所有信任——我把它们和 Sasha 一起烧掉。然后我走进我应得的权力。……再见，Fiona。
 **关键词**：slam the strike plate / An inferno races / The weakest parts of my old self / burn alongside Sasha / the power that I am owed / Goodbye, Fiona
-**为什么这样写**：结尾是全书的仪式中心：火不只烧 Sasha，也烧「旧的自己」——她把自己的一部分当作祭品。最后一句「Goodbye, Fiona」是对自己说的，说明她要在火后成为另一个人。这个告别既像解脱，也像预告：她要变成的那个东西，可能更危险。
+**为什么这样写**：结尾是全书的一次仪式：火不只烧 Sasha，也烧「旧的自己」——她把自己的一部分当作祭品。最后一句「Goodbye, Fiona」是对自己说的，说明她要在火后成为另一个人。这个告别既像解脱，也像预告：她要变成的那个东西，可能更危险。
 **读者视角提示**：记住「the power that I am owed」：她认为权力是欠她的，这个信念会决定她最后的选择。
 
 ## 本章词汇

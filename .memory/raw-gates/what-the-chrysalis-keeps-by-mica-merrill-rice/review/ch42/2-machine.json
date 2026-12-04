@@ -1,0 +1,281 @@
+{
+  "chapter": 42,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/what-the-chrysalis-keeps-by-mica-merrill-rice/ch42 the blood on my hands.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/what-the-chrysalis-keeps-by-mica-merrill-rice/text/ch42_chapter_42.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "I wake up and let the world come into focus. The ground is cold, but my body is warm and wet. My eyes open wider",
+          "ok": true,
+          "pos": 16
+        },
+        {
+          "text": "This blood is not my own",
+          "ok": true,
+          "pos": 411
+        }
+      ],
+      "words": 32
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "From the open door, I see Sasha standing next to Sevrin’s bed. Her sheets are soaked crimson. Her head is on the pillow,",
+          "ok": true,
+          "pos": 760
+        },
+        {
+          "text": "Sevrin has been beheaded",
+          "ok": true,
+          "pos": 1553
+        }
+      ],
+      "words": 32
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "“Loyalty has been challenged. The rules have been broken by a traitor.”",
+          "ok": true,
+          "pos": 2151
+        },
+        {
+          "text": "“I don’t think, Red, I know. Everything inside these gates was peaceful until you arrived.”",
+          "ok": true,
+          "pos": 2288
+        },
+        {
+          "text": "“Then how come you were the one standing over her when I came in? You and no one else?”",
+          "ok": true,
+          "pos": 2377
+        },
+        {
+          "text": "She lets out a single, incredulous laugh",
+          "ok": true,
+          "pos": 2463
+        }
+      ],
+      "words": 56
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "“Get this pathetic waste of a woman out of my sight, Tatum. Take her to the cellar. I will deal with her later.”",
+          "ok": true,
+          "pos": 2737
+        },
+        {
+          "text": "“Raven and Mackenzie, wait outside for Hunter. It’s time I show Red what it truly means to challenge my authority.”",
+          "ok": true,
+          "pos": 2952
+        }
+      ],
+      "words": 44
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "I look to the woods where I know Hunter is waiting for me to bring the others. I pray that he thinks I have already gone",
+          "ok": true,
+          "pos": 3384
+        },
+        {
+          "text": "Don’t come for me, Hunter",
+          "ok": true,
+          "pos": 3506
+        }
+      ],
+      "words": 32
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "She puts her hands on either side of my cheek. “It’s almost time, I promise. She’ll be here soon and this will all be ov",
+          "ok": true,
+          "pos": 4377
+        },
+        {
+          "text": "She spins on her heels, shutting off the lights on her way out. The cellar door slams shut. And I am left in total darkn",
+          "ok": true,
+          "pos": 4498
+        }
+      ],
+      "words": 51
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 34,
+        "关键词": 0,
+        "为什么这样写": 60,
+        "读者视角提示": 20
+      },
+      "cjk_ratio": {
+        "中文理解": 0.81,
+        "关键词": 0.0,
+        "为什么这样写": 0.66,
+        "读者视角提示": 0.61
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 40,
+        "关键词": 0,
+        "为什么这样写": 73,
+        "读者视角提示": 19
+      },
+      "cjk_ratio": {
+        "中文理解": 0.62,
+        "关键词": 0.0,
+        "为什么这样写": 0.65,
+        "读者视角提示": 0.5
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 69,
+        "关键词": 0,
+        "为什么这样写": 76,
+        "读者视角提示": 20
+      },
+      "cjk_ratio": {
+        "中文理解": 0.73,
+        "关键词": 0.0,
+        "为什么这样写": 0.58,
+        "读者视角提示": 0.43
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 49,
+        "关键词": 0,
+        "为什么这样写": 50,
+        "读者视角提示": 17
+      },
+      "cjk_ratio": {
+        "中文理解": 0.54,
+        "关键词": 0.0,
+        "为什么这样写": 0.55,
+        "读者视角提示": 0.42
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 34,
+        "关键词": 0,
+        "为什么这样写": 54,
+        "读者视角提示": 22
+      },
+      "cjk_ratio": {
+        "中文理解": 0.63,
+        "关键词": 0.0,
+        "为什么这样写": 0.71,
+        "读者视角提示": 0.88
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 50,
+        "关键词": 0,
+        "为什么这样写": 63,
+        "读者视角提示": 22
+      },
+      "cjk_ratio": {
+        "中文理解": 0.72,
+        "关键词": 0.0,
+        "为什么这样写": 0.62,
+        "读者视角提示": 0.48
+      }
+    }
+  ],
+  "form": {
+    "h1": "42. Chapter 42",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 6,
+    "block_median": 6,
+    "block_range": [
+      4,
+      9
+    ],
+    "profile": "novels",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 6,
+    "quote_long": 0,
+    "segments": 14,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 879,
+    "block_target": [
+      2,
+      3
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 48 章中位 7、最高 9（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

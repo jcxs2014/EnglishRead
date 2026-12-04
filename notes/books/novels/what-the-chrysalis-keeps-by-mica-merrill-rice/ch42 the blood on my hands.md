@@ -45,7 +45,7 @@ modified: "2026-12-04"
 
 **中文理解**：她望向树林——她知道 Hunter 在那儿等她带其他人过去。她祈祷他以为她已经走了。……别来找我，Hunter。
 **关键词**：Hunter is waiting / I pray that he thinks / Don’t come for me
-**为什么这样写**：这句祈祷是全章唯一温柔的地方，也是最绝望的地方：她被困在铁链上，唯一的愿望是让对方别来救她。「Don't come for me」四个词，把她的爱写成了拒绝。
+**为什么这样写**：这句祈祷是全章少见的温柔之处，也是最绝望的地方：她被困在铁链上，唯一的愿望是让对方别来救她。「Don't come for me」四个词，把她的爱写成了拒绝。
 **读者视角提示**：记住这句祈祷：它会不会被听见，决定后面几章的走向。
 
 > **原句 6:** "She puts her hands on either side of my cheek. “It’s almost time, I promise. She’ll be here soon and this will all be over.” … She spins on her heels, shutting off the lights on her way out. The cellar door slams shut. And I am left in total darkness."

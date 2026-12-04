@@ -17,7 +17,7 @@ modified: "2026-12-04"
 
 **中文理解**：「听着，我有话要说，我要你们每个人都听见：你们在这里有危险，我们必须离开。」……「说这话的，是那个碰巧没挨打的人。」Raven 厉声回敬。……「这里唯一的危险就是你。」Mackenzie 和沙发上的两人击掌。
 **关键词**：You’re in danger here / conveniently didn’t get beat / The only danger here is you / high fives
-**为什么这样写**：她的警告用的是最直白的句子（有危险、必须走），换来的却是三句更响的话。Raven 的「conveniently」最伤人：在她们眼里，她没挨打是特权，不是运气。Mackenzie 击掌那一下，说明这不是争论，是集体排挤的仪式。
+**为什么这样写**：她的警告用的是很直白的句子（有危险、必须走），换来的却是三句更响的话。Raven 的「conveniently」最伤人：在她们眼里，她没挨打是特权，不是运气。Mackenzie 击掌那一下，说明这不是争论，是集体排挤的仪式。
 **读者视角提示**：记住「conveniently」：她们把她的幸存解读成共谋，这个误读会一直跟着她。
 
 > **原句 2:** "Sevrin shoots up from the couch, reaching me in two strides. “Like hell you didn’t.” … “If you stay here, you’re going to die.” … Raven stands up and Mackenzie follows her lead to join Sevrin. I’m surrounded, as if I’m back inside the ring. Only this time, the odds are not in my favor."
@@ -45,7 +45,7 @@ modified: "2026-12-04"
 
 **中文理解**：在衣柜里，她找到那块地板；手掠过手机光滑的屏幕，伸向她的「逃生」。……五分钟。……只需要五分钟。
 **关键词**：find the floorboard / Grazing past the smooth screen / I reach for escape / Five minutes
-**为什么这样写**：结尾两个细节把她的计划藏起来：地板下除了手机还有别的东西，她越过手机去拿它。这个动作说明「逃生」不是回忆，是工具。「Five minutes」与第一章的拳赛倒计时呼应——她最熟悉的单位就是五分钟。
+**为什么这样写**：结尾两个细节把她的计划藏起来：地板下除了手机还藏着东西，她越过手机去拿它。这个动作说明「逃生」不是回忆，是工具。「Five minutes」与第一章的拳赛倒计时呼应——她最熟悉的单位就是五分钟。
 **读者视角提示**：记住「escape」这个东西：下一章会打开它，也决定她能不能走出去。
 
 ## 本章词汇
