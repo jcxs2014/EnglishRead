@@ -52,7 +52,7 @@ modified: "2026-12-04"
 
 **中文理解**：但在她心底，她发现他像她一样，是他祖父那盘棋里的棋子；Lily 明知自己在局中，却尽可能久地不动自己那枚子，可 Reatian 帝国的触手不只侵入 Eizreth，也再一次侵入她的脑子；这个男孩像她在蒙尘镜子里的一张倒影。
 **关键词**：a player in the game his grandfather started / moving her piece on the board / invading not only Eizreth / her reflection in a clouded mirror
-**为什么这样写**：作者把两人写成镜像：同在棋盘上，同是别人的棋子。"clouded mirror" 与第一章的 "cracked glass" 是同一组意象——她看自己从来都看不清楚。
+**为什么这样写**：作者把两人写成镜像：同在棋盘上，同是别人的棋子。"clouded mirror" 与第二章的 "cracked glass" 是同一组意象——她看自己从来都看不清楚。
 **读者视角提示**：记住「镜子」。第二章她照的是裂镜，这一章她遇到的是镜中的另一个人。
 
 > **原句 7:** "“I’ve been trying to find a way out, but I don’t know where to go. The gates are guarded, and I can’t climb down the mountain by myself. Can you help me?”"

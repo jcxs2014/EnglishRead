@@ -67,7 +67,7 @@ modified: "2026-12-04"
 **中文理解**：「我想过（用他），」她放下那副装出来的姿态，「但我不信他。我觉得他当替罪羊比什么都合适。」
 **关键词**：I thought about it / don’t trust him / a better scapegoat / than anything
 **为什么这样写**：作者让她在「杀」与「用」之间选了第三种：既不原谅，也不处决，而是把他变成计划的一部分。这个决定冷酷得恰到好处——她已经学会用敌人。
-**读者视角提示**：记住「替罪羊」。她第一次把一个人当工具用，而且用得很顺手。
+**读者视角提示**：记住「替罪羊」。这是她第一次把活人算进计划里当零件用，而且算得很顺手。
 
 > **原句 9:** "“The Wraith has deemed your life valuable enough to live another day. However, I am not so willing to let you wander away without some kind of guarantee.”"
 

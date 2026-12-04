@@ -67,7 +67,7 @@ modified: "2026-12-04"
 **中文理解**：Reina 的戒指。Lily 说不出话；她几乎无法忍受去看它，可她还是逼自己看了。
 **关键词**：Reina’s ring / couldn’t speak / barely stand to look / forced herself
 **为什么这样写**：作者用三个短句写哀悼：认物、失语、逼视。没有回忆，没有哭喊，只有一枚被转动的旧戒指。
-**读者视角提示**：记住这枚戒指。它从第二章就戴着，到这里才摘下来。
+**读者视角提示**：记住这枚戒指。它从第一章就戴着，到这里才摘下来。
 
 > **原句 9:** "As long as that mark exists on your hand, I will not hurt the people you care about.”"
 
