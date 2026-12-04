@@ -1,0 +1,55 @@
+{
+ "book": "tomorrow-is-a-new-day-by-jane-crane",
+ "chapter": "ch06",
+ "text": "notes/books/novels/tomorrow-is-a-new-day-by-jane-crane/text/ch06_chapter_6.txt",
+ "facts": [
+  {
+   "fact": "颁奖晚宴上 Grace 的胸罩钢圈移位，扎着她的腋下，比坐在 David 的地产经纪朋友中间更难受一点。",
+   "anchor": "The underwire in Grace’s bra had managed to work its way up and out",
+   "start": 52,
+   "end": 119
+  },
+  {
+   "fact": "David 指责 Grace 自私，不肯来现场支持他领奖，尽管她刚升职、还在收拾 Gregg 留下的烂摊子。",
+   "anchor": "I can’t believe you could be so selfish as to not to want to come and support me tonight",
+   "start": 1720,
+   "end": 1808
+  },
+  {
+   "fact": "Grace 注意到 David 说的是「有个人在场」，不是「要她在场」——他要的是观众。",
+   "anchor": "Grace noted he said ‘someone’, not her specifically.",
+   "start": 1986,
+   "end": 2038
+  },
+  {
+   "fact": "Grace 在吧台看见 David 和一个高个、白金色直发的女人 Felicity 说笑，那女人把手放在他手臂上。",
+   "anchor": "She was tall and had poker-straight white-blonde hair",
+   "start": 3547,
+   "end": 3600
+  },
+  {
+   "fact": "Grace 总结 David 从不发火，因为他用沉默、闷气和冷处理就能达到同样效果。",
+   "anchor": "There was no need, not when dogged silence, persistent sulking and emotional withdrawal could have the same effect.",
+   "start": 7075,
+   "end": 7190
+  },
+  {
+   "fact": "David 没拿到最佳分店奖，肩膀微微一沉，随后恢复，跟着全场鼓掌。",
+   "anchor": "David’s shoulders slumped ever so slightly and then he recovered himself.",
+   "start": 10709,
+   "end": 10782
+  },
+  {
+   "fact": "在衣帽间外的门厅，摄影师 Matthew 穿黑西装黑衬衫、没打领带，坐到坐在地上的 Grace 旁边。",
+   "anchor": "He was dressed in a black suit and black shirt with no tie and his collar was unbuttoned.",
+   "start": 12730,
+   "end": 12819
+  },
+  {
+   "fact": "回程出租车里 David 因 Matthew 吃醋，Grace 觉得两人之间的风向那晚悄悄变了。",
+   "anchor": "like something had changed between them that night, like the wind had shifted",
+   "start": 16801,
+   "end": 16878
+  }
+ ]
+}
