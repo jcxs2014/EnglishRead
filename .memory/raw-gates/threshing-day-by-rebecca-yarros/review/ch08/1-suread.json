@@ -1,0 +1,65 @@
+{
+ "book": "threshing-day-by-rebecca-yarros",
+ "chapter": "ch08",
+ "text": "notes/books/novels/threshing-day-by-rebecca-yarros/text/ch08_imogen.txt",
+ "facts": [
+  {
+   "fact": "伊莫金被博迪的动员讲话解散后，独自走进森林，边走边想杀人。",
+   "anchor": "Leaves crunch under my boots as I walk into the forest, having been dismissed after Bodhi’s less-than-rousing motivational speech that did nothing to improve my perpetually foul disposition.",
+   "start": 220,
+   "end": 410,
+   "ok": true
+  },
+  {
+   "fact": "加里克·塔维斯背着两把剑从树后走出，站到路中央挡住伊莫金，问她这树是否让她想起哈丁库尔。",
+   "anchor": "“Remind you of the trees at Hardincourt?”\n\n\nMy head snaps up as Garrick Tavis, two swords strapped to his back, steps out from behind a tree and plants his gigantic feet in the middle of the path.",
+   "start": 3829,
+   "end": 4025,
+   "ok": true
+  },
+  {
+   "fact": "加里克承认自己求里尔森把他派到伊莫金身边，只为有借口跟她说话。",
+   "anchor": "“I call this begging Riorson—”\n\n\nI step right, and he’s already there.\n\n\n“—to assign me to you so I have an excuse to talk to you.”",
+   "start": 9032,
+   "end": 9163,
+   "ok": true
+  },
+  {
+   "fact": "伊莫金自述她曾发誓两年内不对加里克说一个字，结果刚破了七十八天的沉默。",
+   "anchor": "Fuck. I swore to myself I wasn’t going to say a single word to him for the two years we’d have to cohabitate in this place, and I’ve just blown seventy-eight days of restraint.",
+   "start": 5060,
+   "end": 5236,
+   "ok": true
+  },
+  {
+   "fact": "格莱恩在伊莫金尚未飞行时就开始向她输送能量，伊莫金痛得跪地，随后以哈丁库尔宅邸门厅为意象完成接地。",
+   "anchor": "“She’s channeling,” I manage to say between sharp, heaving breaths, my fingernails cutting into my palms.\n\n\n“Not possible.” Garrick shakes his head, putting his face right in front of mine. At least he’ll be the last thing I see. “You haven’t flown yet.”\n\n\n“She is!” I scream, becoming just another bellowing voice in a forest full of death.\n\n\n“Breathe,” he orders in a booming voice I’ve only heard him use on his squad. “It’s going to pass, I promise, but you have to breathe.”\n\n\nI focus on his eyes and pull in one scorching breath after another, trying to remember what Mom and Katrina told me about this.\n\n\nGround.\n\n\n“I have to ground.” I close my eyes and focus on the foyer of my childhood home at Hardincourt. The paintings on the wall. The flight jackets hanging by the door. The sun-bleached hardwood floor. I picture it all so vividly in my mind that I can almost smell bread baking in the kitchen. Then I turn toward the front door, where orange, smelted power flows into my sanctuary, and mentally kick the thing closed.",
+   "start": 16621,
+   "end": 17654,
+   "ok": true
+  },
+  {
+   "fact": "格莱恩朝奎因喷出一股火，伊莫金扑过去把奎因一起拖到巨树树干后。",
+   "anchor": "“Navarrian!” she bellows, and that’s the only warning before she peels her lips off her teeth and hisses out a narrow stream of fire between her fangs, aimed straight at Quinn.\n\n\nMy stomach drops straight out of my body.\n\n\n“No!” I lunge for Quinn and hurl us both behind the massive tree trunk.",
+   "start": 20258,
+   "end": 20552,
+   "ok": true
+  },
+  {
+   "fact": "伊莫金警告格莱恩若碰奎因就揭穿她的真实身份，并说自己在五岁时就由祖母引见认识这条龙，格莱恩却坚称自己只有二十岁、是伊莫金记错了。",
+   "anchor": "“And so help me Dunne, if you touch one hair on her head, I’ll tell everyone who you really are.”\n\n\nShe lifts her orange head and narrows her eyes. “I am Glane.”\n\n\nI snort. “You think I don’t remember you? It’s hard to forget the first dragon your grandmother introduced you to, even if you were five.”\n\n\n“I am only twenty.” Steam billows from her nostrils. “Perhaps you remember incorrectly.”",
+   "start": 21387,
+   "end": 21780,
+   "ok": true
+  },
+  {
+   "fact": "伊莫金告诉格莱恩自己打算战死，格莱恩回答她也一样，随后迈出三步载着伊莫金升空。",
+   "anchor": "“I should warn you, I have every intention of dying in combat.”\n\n\n“As do I.” Glane takes three steps and launches us skyward with great beats of her translucent wings.",
+   "start": 23429,
+   "end": 23596,
+   "ok": true
+  }
+ ],
+ "all_ok": true,
+ "bad": 0
+}

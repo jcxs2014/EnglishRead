@@ -1,0 +1,230 @@
+{
+  "chapter": 1,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/threshing-day-by-rebecca-yarros/ch01 trial by fire.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/threshing-day-by-rebecca-yarros/text/ch01_trial_by_fire_threshing_advice_for_drago.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "Come the first of October, no matter the weather, day of the week, or physical condition of the cadets, so long as they ",
+          "ok": true,
+          "pos": 141
+        }
+      ],
+      "words": 62
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "Without dragons, humankind has no access to magic with which to weave the wards that protect Navarre. Without riders, th",
+          "ok": true,
+          "pos": 1783
+        },
+        {
+          "text": "expendable",
+          "ok": true,
+          "pos": 2055
+        }
+      ],
+      "words": 42
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "It is your duty within the first two months of classes to project an accurate depiction of every dragon willing to bond ",
+          "ok": true,
+          "pos": 2610
+        }
+      ],
+      "words": 75
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "When in doubt, it is prudent to ask a cadet for the name of their dragon, as speaking to any dragon to whom you are not ",
+          "ok": true,
+          "pos": 3429
+        }
+      ],
+      "words": 48
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "Threshing is the most dangerous day of any Basgiath cadet’s life. I implore you to prepare your students to the best of ",
+          "ok": true,
+          "pos": 6810
+        }
+      ],
+      "words": 41
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 64,
+        "关键词": 0,
+        "为什么这样写": 77,
+        "读者视角提示": 42,
+        "句子结构": 45
+      },
+      "cjk_ratio": {
+        "中文理解": 0.62,
+        "关键词": 0.0,
+        "为什么这样写": 0.9,
+        "读者视角提示": 0.7,
+        "句子结构": 0.54
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 69,
+        "关键词": 0,
+        "为什么这样写": 50,
+        "读者视角提示": 44,
+        "句子结构": 31
+      },
+      "cjk_ratio": {
+        "中文理解": 0.73,
+        "关键词": 0.0,
+        "为什么这样写": 0.61,
+        "读者视角提示": 0.86,
+        "句子结构": 0.53
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 52,
+        "关键词": 0,
+        "为什么这样写": 65,
+        "读者视角提示": 40,
+        "句子结构": 25
+      },
+      "cjk_ratio": {
+        "中文理解": 0.55,
+        "关键词": 0.0,
+        "为什么这样写": 0.78,
+        "读者视角提示": 0.75,
+        "句子结构": 0.44
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 65,
+        "关键词": 0,
+        "为什么这样写": 53,
+        "读者视角提示": 37,
+        "句子结构": 36
+      },
+      "cjk_ratio": {
+        "中文理解": 0.82,
+        "关键词": 0.0,
+        "为什么这样写": 0.69,
+        "读者视角提示": 0.62,
+        "句子结构": 0.52
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 49,
+        "关键词": 0,
+        "为什么这样写": 69,
+        "读者视角提示": 45,
+        "句子结构": 41
+      },
+      "cjk_ratio": {
+        "中文理解": 0.57,
+        "关键词": 0.0,
+        "为什么这样写": 0.83,
+        "读者视角提示": 0.87,
+        "句子结构": 0.66
+      }
+    }
+  ],
+  "form": {
+    "h1": "01. Trial by Fire: Threshing Advice for Dragonkind Professors",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示",
+      "句子结构"
+    ],
+    "blocks": 5,
+    "block_median": 10.0,
+    "block_range": [
+      5,
+      15
+    ],
+    "profile": "novels",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 5,
+    "quote_long": 0,
+    "segments": 6,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 1164,
+    "block_target": [
+      2,
+      4
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 13 章中位 10、最高 15（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

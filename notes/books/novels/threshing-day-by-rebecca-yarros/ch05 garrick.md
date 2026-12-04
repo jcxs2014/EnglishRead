@@ -47,9 +47,9 @@ modified: "2026-12-04"
 
 > **原句 5:** "“Not me!” the cadet shouts over her shoulder, her arms pumping as she sprints in our direction. I vaguely recognize her as one of the squadmates who like to taunt Bryn. “Kill them! They’re the separatist dogs!” Any instinct to help evaporates instantly."
 
-**中文理解**：那名被橙龙追赶的女生一边朝他们跑来，一边回头喊「别管我」，又喊「杀了他们！他们是分离主义的狗！」——Garrick 隐约认出她平时就爱嘲弄 Bryn。想帮她的本能瞬间蒸发。
+**中文理解**：那名被橙龙追赶的女生一边朝他们跑来，一边回头喊「不是我！」——她不是在求救，而是在向龙表明自己和 marked ones 不是一伙；接着她喊「杀了他们！他们是分离主义的狗！」Garrick 隐约认出她平时就爱嘲弄 Bryn，想帮她的本能瞬间蒸发。
 **关键词**：Not me / separatist dogs / taunt Bryn / instinct to help evaporates
-**为什么这样写**：这段把「救不救」写成道德陷阱：她先拒绝帮助，再把救命的人叫成狗。Garrick 的善意不是被龙吓退的，是被这句话取消的——比暴力更冷。
+**为什么这样写**：这段把「救不救」写成道德陷阱：她不是拒绝帮助，而是把救命的人推给龙，用「不是我」划清界线。Garrick 的善意不是被龙吓退的，是被这句话取消的——比暴力更冷。
 **读者视角提示**：这名女生随后被橙龙烧死。她的死没有让 Garrick 内疚，因为她的最后一句话已经先切断了同情；这也是本章对 Navarrian 与 marked ones 的一次小型审判。
 **句子结构**：两句喊话中间插入身份辨认，最后用 Any instinct to help evaporates instantly 一句收束，evaporates 这个动词把情绪写成物理现象。
 

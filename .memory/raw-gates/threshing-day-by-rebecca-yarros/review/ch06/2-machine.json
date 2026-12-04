@@ -1,0 +1,375 @@
+{
+  "chapter": 6,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/threshing-day-by-rebecca-yarros/ch06 dain.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/threshing-day-by-rebecca-yarros/text/ch06_dain.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "Kaori takes a long look at us, and I have a sinking feeling that he’s trying to memorize our faces so he can project the",
+          "ok": true,
+          "pos": 240
+        }
+      ],
+      "words": 28
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "“We’re supposed to go in by ourselves.” I ignore the impulse to give in to the fear that has me in a choke hold. It woul",
+          "ok": true,
+          "pos": 976
+        }
+      ],
+      "words": 49
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "“Yeah, well, his dad killed my best friend’s older brother during that pointless rebellion, so trust me, the feeling’s m",
+          "ok": true,
+          "pos": 1796
+        }
+      ],
+      "words": 36
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "“I can’t tell you because it’s classified, but you can’t trust them. Not any of them, but especially not Riorson.”",
+          "ok": true,
+          "pos": 8273
+        }
+      ],
+      "words": 20
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "“Now imagine he has the opportunity to exact his revenge on Violet.” Dad’s face crumples. “I love her like a daughter, b",
+          "ok": true,
+          "pos": 9797
+        },
+        {
+          "text": "They’d break her into a thousand pieces.”",
+          "ok": true,
+          "pos": 10019
+        }
+      ],
+      "words": 49
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "So fine, I’ll keep an eye out to see if the kids with rebellion relics are breaking the Codex. It’s the least I can do f",
+          "ok": true,
+          "pos": 13101
+        }
+      ],
+      "words": 42
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "I reach out, and leather skims over my hands, but I get a grip on the back bottom of her uniform top, and her belt slams",
+          "ok": true,
+          "pos": 14918
+        }
+      ],
+      "words": 37
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "“Whatever will you choose, Dain Aetos?” A snarling, masculine voice barrels through my head, emphasizing the Ss. “Choose",
+          "ok": true,
+          "pos": 17488
+        }
+      ],
+      "words": 31
+    },
+    {
+      "block": "原句9",
+      "no": 9,
+      "segments": [
+        {
+          "text": "I should go right—to the green. He has to be the one speaking. That’s what logic dictates. That’s what Dad wants. But th",
+          "ok": true,
+          "pos": 17822
+        }
+      ],
+      "words": 48
+    },
+    {
+      "block": "原句10",
+      "no": 10,
+      "segments": [
+        {
+          "text": "“Then what truly holds your allegiance?” He straightens, and the world evens out. “You.” My heartbeat steadies",
+          "ok": true,
+          "pos": 20391
+        }
+      ],
+      "words": 17
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 41,
+        "关键词": 0,
+        "为什么这样写": 58,
+        "读者视角提示": 42,
+        "句子结构": 32
+      },
+      "cjk_ratio": {
+        "中文理解": 0.76,
+        "关键词": 0.0,
+        "为什么这样写": 0.72,
+        "读者视角提示": 0.81,
+        "句子结构": 0.64
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 65,
+        "关键词": 0,
+        "为什么这样写": 49,
+        "读者视角提示": 27,
+        "句子结构": 32
+      },
+      "cjk_ratio": {
+        "中文理解": 0.8,
+        "关键词": 0.0,
+        "为什么这样写": 0.71,
+        "读者视角提示": 0.55,
+        "句子结构": 0.59
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 52,
+        "关键词": 0,
+        "为什么这样写": 44,
+        "读者视角提示": 38,
+        "句子结构": 33
+      },
+      "cjk_ratio": {
+        "中文理解": 0.6,
+        "关键词": 0.0,
+        "为什么这样写": 0.56,
+        "读者视角提示": 0.49,
+        "句子结构": 0.58
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 30,
+        "关键词": 0,
+        "为什么这样写": 61,
+        "读者视角提示": 46,
+        "句子结构": 39
+      },
+      "cjk_ratio": {
+        "中文理解": 0.7,
+        "关键词": 0.0,
+        "为什么这样写": 0.73,
+        "读者视角提示": 0.58,
+        "句子结构": 0.89
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 66,
+        "关键词": 0,
+        "为什么这样写": 46,
+        "读者视角提示": 43,
+        "句子结构": 30
+      },
+      "cjk_ratio": {
+        "中文理解": 0.73,
+        "关键词": 0.0,
+        "为什么这样写": 0.73,
+        "读者视角提示": 0.57,
+        "句子结构": 0.48
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 48,
+        "关键词": 0,
+        "为什么这样写": 51,
+        "读者视角提示": 43,
+        "句子结构": 34
+      },
+      "cjk_ratio": {
+        "中文理解": 0.61,
+        "关键词": 0.0,
+        "为什么这样写": 0.54,
+        "读者视角提示": 0.69,
+        "句子结构": 0.52
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 45,
+        "关键词": 0,
+        "为什么这样写": 48,
+        "读者视角提示": 34,
+        "句子结构": 20
+      },
+      "cjk_ratio": {
+        "中文理解": 0.9,
+        "关键词": 0.0,
+        "为什么这样写": 0.79,
+        "读者视角提示": 0.39,
+        "句子结构": 0.48
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 45,
+        "关键词": 0,
+        "为什么这样写": 45,
+        "读者视角提示": 37,
+        "句子结构": 29
+      },
+      "cjk_ratio": {
+        "中文理解": 0.74,
+        "关键词": 0.0,
+        "为什么这样写": 0.63,
+        "读者视角提示": 0.74,
+        "句子结构": 0.78
+      }
+    },
+    {
+      "block": "原句9",
+      "cjk": {
+        "中文理解": 62,
+        "关键词": 0,
+        "为什么这样写": 43,
+        "读者视角提示": 37,
+        "句子结构": 36
+      },
+      "cjk_ratio": {
+        "中文理解": 0.82,
+        "关键词": 0.0,
+        "为什么这样写": 0.68,
+        "读者视角提示": 0.58,
+        "句子结构": 0.73
+      }
+    },
+    {
+      "block": "原句10",
+      "cjk": {
+        "中文理解": 31,
+        "关键词": 0,
+        "为什么这样写": 53,
+        "读者视角提示": 33,
+        "句子结构": 35
+      },
+      "cjk_ratio": {
+        "中文理解": 0.66,
+        "关键词": 0.0,
+        "为什么这样写": 0.76,
+        "读者视角提示": 0.32,
+        "句子结构": 0.59
+      }
+    }
+  ],
+  "form": {
+    "h1": "06. Dain",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示",
+      "句子结构"
+    ],
+    "blocks": 10,
+    "block_median": 10.0,
+    "block_range": [
+      5,
+      15
+    ],
+    "profile": "novels",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 10,
+    "quote_long": 0,
+    "segments": 11,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 3950,
+    "block_target": [
+      7,
+      12
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 13 章中位 10、最高 15（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

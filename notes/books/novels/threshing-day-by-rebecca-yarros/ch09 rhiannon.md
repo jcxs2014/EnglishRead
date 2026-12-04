@@ -31,13 +31,21 @@ modified: "2026-12-04"
 
 > **原句 3:** "My heart twinges. Raegan should be having her first baby around winter solstice, and I can’t even receive a letter to hear how she’s doing until I complete my first year."
 
-**中文理解**：她的心抽了一下：Raegan 应该在冬至前后生第一个孩子，而她直到读完一年级才能收到信、知道姐姐过得怎么样。
+**中文理解**：她的心抽了一下：Raegan 应该在冬至前后生第一个孩子，而她直到读完一年级才能收到信、知道双胞胎姐妹过得怎么样。
 **关键词**：heart twinges / Raegan / first baby / winter solstice / receive a letter
-**为什么这样写**：在满章的高能里插入一个很小的私人牵挂：姐姐要生孩子了，她却连信都收不到。这个细节让 Rhiannon 的乐观有了根——她有想回去的人。
+**为什么这样写**：在满章的高能里插入一个很小的私人牵挂：双胞胎姐妹要生孩子了，她却连信都收不到。这个细节让 Rhiannon 的乐观有了根——她有想回去的人。
 **读者视角提示**：Raegan 是她的双胞胎姐妹。后面 Feirge 说她「像 Raegan 一样直白」，就是把龙与家人放在同一个亲密层级。
-**句子结构**：第一句短，第二句用 and 把「姐姐要生」与「我收不到信」并置，时间感（winter solstice / until I complete my first year）拉出距离。
+**句子结构**：第一句短，第二句用 and 把「姐妹要生」与「我收不到信」并置，时间感（winter solstice / until I complete my first year）拉出距离。
 
-> **原句 4:** "The entire right side of her face is red and blistered, and a strip of skin from her uniform collar to her scalp is just that…melted."
+> **原句 4:** “Come find me.” “I’m trying,” I whisper to the breeze. Someone screams from my left, and my stomach pitches.
+
+**中文理解**：一个声音只说「来找我」，她低声答「我在找」；左方随即传来一声惨叫，她的胃一沉。
+**关键词**：Come find me / I’m trying / screams from my left / stomach pitches
+**为什么这样写**：龙的第一句话不是命令她做什么，而是叫她来；她的回答把这场试炼变成一次回应。紧接着的惨叫提醒读者：这不是私人约会，周围有人正在死。
+**读者视角提示**：这句召唤在章末由 Feirge 兑现——她找到的正是那条在 Presentation 上记得的玉绿龙。
+**句子结构**：引语—低语—动作三拍，句子从两词拉到长句，声音先于画面。
+
+> **原句 5:** "The entire right side of her face is red and blistered, and a strip of skin from her uniform collar to her scalp is just that…melted."
 
 **中文理解**：Visia 右半边脸又红又起泡，从制服领口到头皮的一条皮肤就那样……熔化了。
 **关键词**：right side of her face / blistered / uniform collar / melted
@@ -45,7 +53,7 @@ modified: "2026-12-04"
 **读者视角提示**：这是本章第一次直面 Threshing 的代价。Rhiannon 的兴奋在这里被现实撞了一下，但她没有转身走开，而是跪下抓住 Visia 的手。
 **句子结构**：一句长描写用 and 分成两截，第二截用 just that…melted 的破碎句法模拟说不下去的感觉。
 
-> **原句 5:** "“She’s vulnerable.” My breath becomes choppy and the tugging sensation in my chest tries to pull me to the left, but I hold my ground."
+> **原句 6:** "“She’s vulnerable.” My breath becomes choppy and the tugging sensation in my chest tries to pull me to the left, but I hold my ground."
 
 **中文理解**：她说「她现在很脆弱」。她的呼吸变得断续，胸口的牵引感想把她拉向左边，但她站住不动。
 **关键词**：vulnerable / breath becomes choppy / tugging sensation / hold my ground
@@ -53,7 +61,7 @@ modified: "2026-12-04"
 **读者视角提示**：这是她与 Feirge 结契的前置考试。Feirge 后来明确说，选她正是因为她在一个朋友危险时没有退缩。
 **句子结构**：第一句只有两个词，像给自己下的命令；第二句用两个身体反应（呼吸、牵引）制造拉扯，最后用 but I hold my ground 收住。
 
-> **原句 6:** "Before I can so much as blink, the dozen razor-sharp tips of a daggertail rest against the orange’s exposed throat. A jade-green daggertail."
+> **原句 7:** "Before I can so much as blink, the dozen razor-sharp tips of a daggertail rest against the orange’s exposed throat. A jade-green daggertail."
 
 **中文理解**：她还没来得及眨眼，一条 daggertail 的十几根锋利尾刺已经抵在橙龙暴露的喉咙上。一条玉绿色的 daggertail。
 **关键词**：before I can blink / razor-sharp tips / exposed throat / jade-green
@@ -61,7 +69,7 @@ modified: "2026-12-04"
 **读者视角提示**：这条绿龙就是她早上记得的那条，也是她在 Presentation 上见过、没有烧 Violet 的那条。她的「Come find me」终于有了实体。
 **句子结构**：第一句用 before I can so much as blink 把速度写到极限，第二句只有四个词，像镜头突然对焦。
 
-> **原句 7:** "“You’re mine,” the green corrects me. “Isn’t that what I said?” I take another step, putting me within an arm’s reach of the green’s snout. “It is not the same.”"
+> **原句 8:** "“You’re mine,” the green corrects me. “Isn’t that what I said?” I take another step, putting me within an arm’s reach of the green’s snout. “It is not the same.”"
 
 **中文理解**：绿龙纠正她：你是我的。Rhiannon 反问：这跟我说的有区别吗？她又走近一步，近到伸手就能碰到龙鼻；龙说：不一样。
 **关键词**：You’re mine / Isn’t that what I said / arm’s reach / not the same
@@ -69,7 +77,7 @@ modified: "2026-12-04"
 **读者视角提示**：这个「not the same」很重要：结契不是占有，而是归属的双向确认。
 **句子结构**：三句对白一来一往，中间插入「又走近一步」的动作，最后一句只有四个词，把龙的坚持说得不容辩驳。
 
-> **原句 8:** "“You coagulate quickly, Rhiannon. What an excellent sign. I am Feirge.”"
+> **原句 9:** "“You coagulate quickly, Rhiannon. What an excellent sign. I am Feirge.”"
 
 **中文理解**：Feirge 说：你凝血很快，Rhiannon，这是个好迹象；我是 Feirge。
 **关键词**：coagulate quickly / excellent sign / I am Feirge
@@ -77,7 +85,7 @@ modified: "2026-12-04"
 **读者视角提示**：Feirge 是 Green Daggertail，八十七岁，有过三位骑手。她的「教师」性格会在后面用敲爪子和讽刺反复出现。
 **句子结构**：三句短句，第一句给观察，第二句给评价，第三句报名；节奏像医生写完病历后抬头自我介绍。
 
-> **原句 9:** "“You would have known that had you sought the reference guide upon waking.” It’s a blatant admonishment."
+> **原句 10:** "“You would have known that had you sought the reference guide upon waking.” It’s a blatant admonishment."
 
 **中文理解**：Feirge 说：你早上醒来要是先查了 reference guide，就会知道我是谁。这是一句毫不掩饰的责备。
 **关键词**：reference guide / upon waking / blatant admonishment

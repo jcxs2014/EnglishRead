@@ -1,0 +1,457 @@
+{
+  "chapter": 7,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/threshing-day-by-rebecca-yarros/ch07 bodhi.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/threshing-day-by-rebecca-yarros/text/ch07_bodhi.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "“Watch your backs for petty cadets bearing grudges. Find your dragons. Don’t die. Pretty sure that sums it up.” Imogen C",
+          "ok": true,
+          "pos": 604
+        }
+      ],
+      "words": 48
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "No one asked you to be.” He shoots me a look, then grasps my shoulders and turns me, stopping us in the middle of the fo",
+          "ok": true,
+          "pos": 3679
+        }
+      ],
+      "words": 51
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "“You are exceptional, and worth a thousand of me. You are calm when I’m unreasonable and steady when I’m volatile. You i",
+          "ok": true,
+          "pos": 4354
+        }
+      ],
+      "words": 40
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "“It’s bad enough to have one Riorson in charge, but his doppelgänger is coming up through Fourth Wing right underneath h",
+          "ok": true,
+          "pos": 6933
+        }
+      ],
+      "words": 44
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "The dragon curls its tongue, and fire erupts from its mouth, streaming out in a flow that reminds me of lava. The cadets",
+          "ok": true,
+          "pos": 9012
+        }
+      ],
+      "words": 49
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "“Sgaeyl.” He pushes off the tree and strides right past me. “Come on, Cuir is waiting for you.” “Cuir?” I repeat like a ",
+          "ok": true,
+          "pos": 9656
+        }
+      ],
+      "words": 40
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "My chest draws tight. “Are you saying the choices are already made for us?” Gods, is everything about my life decided by",
+          "ok": true,
+          "pos": 11069
+        }
+      ],
+      "words": 25
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "“All I do is worry about you,” I blurt. “You think I don’t see what this place is turning you into? I barely recognized ",
+          "ok": true,
+          "pos": 13216
+        }
+      ],
+      "words": 40
+    },
+    {
+      "block": "原句9",
+      "no": 9,
+      "segments": [
+        {
+          "text": "“But you will. Because you didn’t warn those cadets, either. Not that I give a shit, but I’m bound by Codex not to inter",
+          "ok": true,
+          "pos": 14231
+        }
+      ],
+      "words": 32
+    },
+    {
+      "block": "原句10",
+      "no": 10,
+      "segments": [
+        {
+          "text": "Fuck it. I’m done having my choices made for me. I may not be a Riorson by name, but I am by blood, and I can handle a b",
+          "ok": true,
+          "pos": 15391
+        }
+      ],
+      "words": 47
+    },
+    {
+      "block": "原句11",
+      "no": 11,
+      "segments": [
+        {
+          "text": "“I know what agency means to you, what has been taken from you.” A light, mellow male voice cuts into me, and a feeling ",
+          "ok": true,
+          "pos": 17072
+        }
+      ],
+      "words": 36
+    },
+    {
+      "block": "原句12",
+      "no": 12,
+      "segments": [
+        {
+          "text": "“Because you seek power to end harm, instead of the means for victory.” He tucks his forelegs underneath him, and I’m le",
+          "ok": true,
+          "pos": 18479
+        }
+      ],
+      "words": 37
+    },
+    {
+      "block": "原句13",
+      "no": 13,
+      "segments": [
+        {
+          "text": "“I will choose you every day until your death or your demise,” Cuir says. Aren’t those the same things? I swallow the sw",
+          "ok": true,
+          "pos": 20603
+        }
+      ],
+      "words": 46
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 63,
+        "关键词": 0,
+        "为什么这样写": 53,
+        "读者视角提示": 36,
+        "句子结构": 30
+      },
+      "cjk_ratio": {
+        "中文理解": 0.76,
+        "关键词": 0.0,
+        "为什么这样写": 0.76,
+        "读者视角提示": 0.67,
+        "句子结构": 0.61
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 34,
+        "关键词": 0,
+        "为什么这样写": 48,
+        "读者视角提示": 48,
+        "句子结构": 42
+      },
+      "cjk_ratio": {
+        "中文理解": 0.69,
+        "关键词": 0.0,
+        "为什么这样写": 0.63,
+        "读者视角提示": 0.56,
+        "句子结构": 0.48
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 67,
+        "关键词": 0,
+        "为什么这样写": 51,
+        "读者视角提示": 42,
+        "句子结构": 42
+      },
+      "cjk_ratio": {
+        "中文理解": 0.8,
+        "关键词": 0.0,
+        "为什么这样写": 0.72,
+        "读者视角提示": 0.65,
+        "句子结构": 0.76
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 52,
+        "关键词": 0,
+        "为什么这样写": 39,
+        "读者视角提示": 34,
+        "句子结构": 46
+      },
+      "cjk_ratio": {
+        "中文理解": 0.58,
+        "关键词": 0.0,
+        "为什么这样写": 0.53,
+        "读者视角提示": 0.53,
+        "句子结构": 0.92
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 56,
+        "关键词": 0,
+        "为什么这样写": 45,
+        "读者视角提示": 31,
+        "句子结构": 39
+      },
+      "cjk_ratio": {
+        "中文理解": 0.89,
+        "关键词": 0.0,
+        "为什么这样写": 0.76,
+        "读者视角提示": 0.47,
+        "句子结构": 0.75
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 54,
+        "关键词": 0,
+        "为什么这样写": 49,
+        "读者视角提示": 26,
+        "句子结构": 31
+      },
+      "cjk_ratio": {
+        "中文理解": 0.49,
+        "关键词": 0.0,
+        "为什么这样写": 0.69,
+        "读者视角提示": 0.43,
+        "句子结构": 0.56
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 37,
+        "关键词": 0,
+        "为什么这样写": 42,
+        "读者视角提示": 22,
+        "句子结构": 32
+      },
+      "cjk_ratio": {
+        "中文理解": 0.79,
+        "关键词": 0.0,
+        "为什么这样写": 0.69,
+        "读者视角提示": 0.39,
+        "句子结构": 0.82
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 56,
+        "关键词": 0,
+        "为什么这样写": 46,
+        "读者视角提示": 42,
+        "句子结构": 34
+      },
+      "cjk_ratio": {
+        "中文理解": 0.84,
+        "关键词": 0.0,
+        "为什么这样写": 0.74,
+        "读者视角提示": 0.72,
+        "句子结构": 0.57
+      }
+    },
+    {
+      "block": "原句9",
+      "cjk": {
+        "中文理解": 50,
+        "关键词": 0,
+        "为什么这样写": 42,
+        "读者视角提示": 46,
+        "句子结构": 32
+      },
+      "cjk_ratio": {
+        "中文理解": 0.68,
+        "关键词": 0.0,
+        "为什么这样写": 0.67,
+        "读者视角提示": 0.68,
+        "句子结构": 0.6
+      }
+    },
+    {
+      "block": "原句10",
+      "cjk": {
+        "中文理解": 57,
+        "关键词": 0,
+        "为什么这样写": 44,
+        "读者视角提示": 38,
+        "句子结构": 30
+      },
+      "cjk_ratio": {
+        "中文理解": 0.72,
+        "关键词": 0.0,
+        "为什么这样写": 0.58,
+        "读者视角提示": 0.47,
+        "句子结构": 0.77
+      }
+    },
+    {
+      "block": "原句11",
+      "cjk": {
+        "中文理解": 62,
+        "关键词": 0,
+        "为什么这样写": 44,
+        "读者视角提示": 41,
+        "句子结构": 38
+      },
+      "cjk_ratio": {
+        "中文理解": 0.81,
+        "关键词": 0.0,
+        "为什么这样写": 0.72,
+        "读者视角提示": 0.62,
+        "句子结构": 0.79
+      }
+    },
+    {
+      "block": "原句12",
+      "cjk": {
+        "中文理解": 56,
+        "关键词": 0,
+        "为什么这样写": 49,
+        "读者视角提示": 46,
+        "句子结构": 37
+      },
+      "cjk_ratio": {
+        "中文理解": 0.78,
+        "关键词": 0.0,
+        "为什么这样写": 0.6,
+        "读者视角提示": 0.77,
+        "句子结构": 0.74
+      }
+    },
+    {
+      "block": "原句13",
+      "cjk": {
+        "中文理解": 55,
+        "关键词": 0,
+        "为什么这样写": 54,
+        "读者视角提示": 30,
+        "句子结构": 37
+      },
+      "cjk_ratio": {
+        "中文理解": 0.73,
+        "关键词": 0.0,
+        "为什么这样写": 0.82,
+        "读者视角提示": 0.46,
+        "句子结构": 0.67
+      }
+    }
+  ],
+  "form": {
+    "h1": "07. Bodhi",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示",
+      "句子结构"
+    ],
+    "blocks": 13,
+    "block_median": 10.0,
+    "block_range": [
+      5,
+      15
+    ],
+    "profile": "novels",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 13,
+    "quote_long": 0,
+    "segments": 13,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 4018,
+    "block_target": [
+      7,
+      13
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 13 章中位 10、最高 15（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

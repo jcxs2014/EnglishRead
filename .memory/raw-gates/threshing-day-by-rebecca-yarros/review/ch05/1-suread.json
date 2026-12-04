@@ -1,0 +1,65 @@
+{
+ "book": "threshing-day-by-rebecca-yarros",
+ "chapter": "ch05",
+ "text": "notes/books/novels/threshing-day-by-rebecca-yarros/text/ch05_garrick.txt",
+ "facts": [
+  {
+   "fact": "加里克把最好的朋友泽登留在战场上独自面对一头蓝短剑尾龙，自己随马森向南穿过松林。",
+   "anchor": "Pretty damn sure I just left my best friend to die in that field back there",
+   "start": 220,
+   "end": 295,
+   "ok": true
+  },
+  {
+   "fact": "加里克想起父亲随芬·里尔森出征阿瑞蒂亚战役前对他说的话：他必须活下去，因为提伦多需要他。",
+   "anchor": "You are my pride, Garrick, my heart. But he is Tyrrendor’s. He must live.",
+   "start": 935,
+   "end": 1008,
+   "ok": true
+  },
+  {
+   "fact": "加里克问索莱尔怎么样了，马森回答她骑着一头棕短尾龙飞走了，并第三次擦他的眼镜。",
+   "anchor": "“Flew off on a Brown Clubtail,” he answers, cleaning his glasses for the third time since Sgaeyl steamed us.",
+   "start": 4607,
+   "end": 4715,
+   "ok": true
+  },
+  {
+   "fact": "一头橙短尾龙冲向一名一年级学员时，马森抓住加里克的前臂低声说“我们留下”。",
+   "anchor": "“No,” he whispers as an Orange Clubtail comes skidding around a tree, its claws leaving deep trenches in the forest floor as it turns to face us. “We stay.”",
+   "start": 7067,
+   "end": 7223,
+   "ok": true
+  },
+  {
+   "fact": "那名学员边跑边喊“杀了他们！他们是分离主义走狗！”。",
+   "anchor": "“Kill them! They’re the separatist dogs!”",
+   "start": 7471,
+   "end": 7512,
+   "ok": true
+  },
+  {
+   "fact": "橙短尾龙张开巨口喷火，把那名学员烧成灰烬。",
+   "anchor": "fire spews from its mouth, incinerating the cadet",
+   "start": 8178,
+   "end": 8227,
+   "ok": true
+  },
+  {
+   "fact": "马森松开加里克的手臂，朝那头橙短尾龙走去，并说“她是我的”，随后回头大笑说会在飞行场见他。",
+   "anchor": "“She’s mine.”",
+   "start": 8537,
+   "end": 8550,
+   "ok": true
+  },
+  {
+   "fact": "加里克攀上那头带着蝎尾的大龙，认出它是克拉德，随后他们飞上天空，半小时后降落在飞行场。",
+   "anchor": "I muscle my way up, thankful for all the rock-climbing lessons Lewellen forced on me, and make it over his shoulder.",
+   "start": 12200,
+   "end": 12316,
+   "ok": true
+  }
+ ],
+ "all_ok": true,
+ "bad": 0
+}

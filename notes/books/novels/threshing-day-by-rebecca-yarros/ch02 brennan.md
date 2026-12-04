@@ -42,7 +42,7 @@ modified: "2026-12-04"
 **中文理解**：父亲提醒他：Zihnal 眷顾的不只是需要运气的人，还有那些不犹豫就接下神赐的人。说着，他转动左腕黑珠手链上的珠子，把它摘下来递给 Brennan——龙当然是神能给的最大礼物，但这串手链他也想现在就给。
 **关键词**：Zihnal / without hesitation / black bead / greatest gift
 **为什么这样写**：这段把「运气」从被动等待改写成主动接受：手链是父亲先递出的「礼物」，也是后面 Brennan 敢跳下树枝的心理预演——先接住，再谈配不配。
-**读者视角提示**：黑珠手链在后面还会出现，它是父亲留下的实体记忆；「without hesitation」四个字会在本章结尾变成 Brennan 起跳的动作。
+**读者视角提示**：黑珠手链是父亲留下的实体记忆；「without hesitation」四个字会在本章结尾变成 Brennan 起跳的动作。
 **句子结构**：引语—动作—引语的三段式，让一句神学式的道理落在具体的小物件上；最后一句用 but 把「最大的礼物」与「这串手链」并置，轻重自明。
 
 > **原句 5:** "I close my eyes and listen to my pounding heart, hoping it will tug me in the direction of the dragon I’m meant to bond, but there’s nothing. No tug. No pull."
@@ -69,7 +69,7 @@ modified: "2026-12-04"
 **读者视角提示**：这里的「game」会在后文被龙定义成「一切皆游戏，只要你够聪明看得见棋盘」；Brennan 的战术脑正是它选他的理由。
 **句子结构**：两句对话一攻一守，第二句用 already mentally calculating 把外部对白转进内心运算，语速随思维加快。
 
-> **原句 8:** "“There is no longer an I,” he corrects me as he levels out and my ass settles into the seat. “There is only us.” I bend my knees, then lock the toes of my boots between his scales just like Kaori taught us, securing my seat."
+> **原句 8:** "“I win!” I yell into the wind as it rips the moisture from my eyes. “There is no longer an I,” he corrects me as he levels out and my ass settles into the seat. “There is only us.” I bend my knees, then lock the toes of my boots between his scales just like Kaori taught us, securing my seat."
 
 **中文理解**：Brennan 刚喊出「我赢了」，龙就纠正他：不再有「我」，只有「我们」；他一边说一边改平飞行，让 Brennan 的屁股落进座位。Brennan 弯膝、把靴尖卡进鳞片之间，照 Kaori 教的那样固定住自己。
 **关键词**：no longer an I / only us / lock the toes / securing my seat

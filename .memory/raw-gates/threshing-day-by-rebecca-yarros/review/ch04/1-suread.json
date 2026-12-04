@@ -1,0 +1,65 @@
+{
+ "book": "threshing-day-by-rebecca-yarros",
+ "chapter": "ch04",
+ "text": "notes/books/novels/threshing-day-by-rebecca-yarros/text/ch04_xaden.txt",
+ "facts": [
+  {
+   "fact": "Xaden 下令每人武器不离手、两两结伴（不按 Kaori 说的单独行动），并约定当晚在「那棵树」会合。",
+   "anchor": "“Keep a weapon drawn at all times.” I reach over my shoulder and draw one of the two swords I keep sheathed at my back just like Garrick. Every person palms their weapon of choice. “Forget what Kaori said about going in alone and stick to pairs, like we talked about. Remember, we have just as many threats on two legs as we do four. Don’t hesitate to defend yourselves, and give no mercy, for you will get none. We’ll meet at the tree tonight.”",
+   "start": 6270,
+   "end": 6715,
+   "ok": true
+  },
+  {
+   "fact": "Xaden 对同伴讲话：他们是首批进入 quadrant 的十人，之后还有九十七人，他想到表弟 Bodhi 明年、养兄弟 Liam 后年入学。",
+   "anchor": "“You will all live,” I order, raising my voice, and their spines straighten. Excellent. They’re as good as dead if they walk in there already defeated. “You will live for our parents, for our siblings, for one another. We are the first ten to enter this quadrant, but there are ninety-seven still to follow, and we will show them that we can not only survive this place but thrive in it.” Bodhi will be here next year, and Liam the year after that. The thought of my cousin and foster brother enduring this turns my stomach. “We have a mission, and we will accomplish it. We will not be on tomorrow’s death roll. I fucking forbid it. Do you understand?” I meet their gazes one by one, and slowly, they all nod, even Howell.",
+   "start": 7876,
+   "end": 8599,
+   "ok": true
+  },
+  {
+   "fact": "Xaden 提到自己还有约八个月就要与一个他受不了的人订婚。",
+   "anchor": "“That I have about eight months until I’m betrothed to someone I can’t stand?” A rabbit catches my attention, but I quickly move on.",
+   "start": 9802,
+   "end": 9934,
+   "ok": true
+  },
+  {
+   "fact": "Xaden 回头看见一把镶宝匕首抵在挚友 Garrick 苍白的喉咙上。",
+   "anchor": "“Could be your dragon.” I glance back at Garrick and stop dead in my tracks. My stomach clenches as I spot the bejeweled dagger held to my best friend’s pale throat.",
+   "start": 12458,
+   "end": 12623,
+   "ok": true
+  },
+  {
+   "fact": "Xaden 左手接住 Garrick 递来的剑柄，反手割伤 Alic 的前臂并打落其匕首。",
+   "anchor": "I throw my left hand down, palm splayed open. Garrick shoves the pommel of his sword into my hand, then whips his away. The second steel touches my skin, I grip and spin to the left. I jerk the sword up in a backhand motion, cutting into Alic’s forearm and knocking the dagger out of his hand.",
+   "start": 23903,
+   "end": 24196,
+   "ok": true
+  },
+  {
+   "fact": "Xaden 双剑合拢割开 Alic 的喉咙，Alic 倒地死去。",
+   "anchor": "My blades converge at his neck, giving him one second to meet my eyes, to realize what’s about to happen to him. I draw my arms back and slice his neck clean open. He drops his sword and falls to his knees, clutching his throat as blood spills over his hands, coloring the snow beneath him scarlet.",
+   "start": 26582,
+   "end": 26880,
+   "ok": true
+  },
+  {
+   "fact": "Sgaeyl 喷火把 Eian、Lorne、Alic 三具尸体烧成灰烬。",
+   "anchor": "Fire surges from Sgaeyl’s mouth as she swivels her head in a snakelike motion over Eian’s, Lorne’s, and Alic’s bodies. The scents of sulfur and ash singe my lungs, and my face starts to throb. The bodies disappear into the molten stream, and when it ceases, they are nothing but burned scorch marks. Even their blades cease to exist.",
+   "start": 29393,
+   "end": 29726,
+   "ok": true
+  },
+  {
+   "fact": "Xaden 对 Sgaeyl 说：她是与 Tairn 配对的龙，而 Tairn 因 Xaden 父亲的叛乱失去了上一任骑手。",
+   "anchor": "It’s nearly impossible to keep from flinching. “You are a dragon of the Empyrean, mated to Tairn, the second-largest dragon on the Continent. It’s common knowledge that he lost his last rider because of my father’s rebellion, so I’m not sure how he’d feel about…me.”",
+   "start": 33609,
+   "end": 33875,
+   "ok": true
+  }
+ ],
+ "all_ok": true,
+ "bad": 0
+}

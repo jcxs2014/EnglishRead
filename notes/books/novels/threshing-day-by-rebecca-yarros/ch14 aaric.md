@@ -45,7 +45,15 @@ modified: "2026-12-04"
 **读者视角提示**：Molvic 曾被 Alic 吸引，说明 Alic 本可以是骑手，但他的人品让龙失望。Aaric 要争取的不是「比哥哥强」，而是「不是哥哥」。
 **句子结构**：引语—三个短判断—动作，句长从长到短；最后一句用 I inch forward 把否认变成行动。
 
-> **原句 5:** "“Yes.” I move forward. “I was neither heir nor spare, and therefore overlooked by my father for what turned out to be my own benefit. My mother taught me that power, when given without restriction, leads to a corrosion of morals from which there is no recovery. That will not be my fate. I intend to earn my power. I will earn you.”"
+> **原句 5:** “That is why I still allow you to breathe, Camlaen Aaric Baran.” He darts his head forward and bathes me in steam. “It’s Aaric,” I correct him. “Did you kill him?” Another step puts us barely ten feet apart. “No.” He growls again but keeps his teeth closed.
+
+**中文理解**：Molvic 用他的真名压他：「这就是我还让你呼吸的原因，Camlaen Aaric Baran。」Aaric 先纠正「叫我 Aaric」，再问「是你杀了他吗」；龙答「不是」，又低吼一声，却没有张嘴。
+**关键词**：Camlaen Aaric Baran / It’s Aaric / Did you kill him / No / teeth closed
+**为什么这样写**：这段把「我不是我哥哥」从口号变成审讯：Aaric 先夺回命名权，再问最痛的问题。Molvic 的「No」是本章第一次给他确定的信息，也让他暂时放下复仇。
+**读者视角提示**：Aaric 没有追问「那是谁杀的」——他忍住，因为「我们有一辈子谈这个」。这份克制让他后面的「tear this kingdom apart」更像选择，而不是冲动。
+**句子结构**：引语—动作—引语—动作—引语—动作，六个短拍；「No」单独成句，低吼与闭嘴的动作把威胁收回。
+
+> **原句 6:** "“Yes.” I move forward. “I was neither heir nor spare, and therefore overlooked by my father for what turned out to be my own benefit. My mother taught me that power, when given without restriction, leads to a corrosion of morals from which there is no recovery. That will not be my fate. I intend to earn my power. I will earn you.”"
 
 **中文理解**：Aaric 说「是」，向前走：他既不是继承人也不是备胎，因此被父亲忽视——结果反而对他有好处。母亲教他，权力若不受限制，会导致道德腐蚀，无法恢复；那不会是他的命运。他要挣得力量，也要挣得 Molvic。
 **关键词**：neither heir nor spare / overlooked / corrosion of morals / earn my power / earn you
@@ -53,7 +61,7 @@ modified: "2026-12-04"
 **读者视角提示**：Aaric 的母亲已死，但她的教导是本章的思想核心。他后面说「my mother and all her good intentions are dead」，不是否定她，而是承认善意不够。
 **句子结构**：六个句子层层推进：身世—后果—母训—结论—目标—对龙的具体承诺，最后用 I will earn you 把抽象政治落到眼前。
 
-> **原句 6:** "“My mother and all her good intentions are dead. If you bond me, I will fly for the name on my uniform, not the one I was given at birth. I will fly for your kind, but not the Empyrean that has enabled this travesty. Kill me now for sedition or bond me. Your choice. Mine is already made.”"
+> **原句 7:** "“My mother and all her good intentions are dead. If you bond me, I will fly for the name on my uniform, not the one I was given at birth. I will fly for your kind, but not the Empyrean that has enabled this travesty. Kill me now for sedition or bond me. Your choice. Mine is already made.”"
 
 **中文理解**：他说：母亲和她所有的善意都死了。如果 Molvic 与他结契，他将为制服上的名字而飞，不为出生时被赐予的姓氏；他会为龙类而飞，但不为纵容这场闹剧的 Empyrean。现在可以以叛国罪杀他，或者与他结契——选择权在龙，他自己的选择已经做完。
 **关键词**：good intentions are dead / name on my uniform / not the Empyrean / sedition / Mine is already made
@@ -61,7 +69,7 @@ modified: "2026-12-04"
 **读者视角提示**：他说「不为 Empyrean」——这是对龙族最高权威的冒犯。Molvic 若接受，等于承认龙族内部也有分歧。
 **句子结构**：短句开头，中间用两个 I will fly for...but not... 的排比划清立场，最后用 Kill me or bond me. Your choice. Mine is already made. 的三连短句收束。
 
-> **原句 7:** "“And I will promise you, I will die before I stand on the side of complicity.” I take a steadying breath. “You must know: I intend to tear this kingdom apart.” His eye flares. “I accept your terms, Aaric Graycastle.” No one in my family even knows I’m missing yet. But I’m coming for them all."
+> **原句 8:** "“And I will promise you, I will die before I stand on the side of complicity.” I take a steadying breath. “You must know: I intend to tear this kingdom apart.” His eye flares. “I accept your terms, Aaric Graycastle.” No one in my family even knows I’m missing yet. But I’m coming for them all."
 
 **中文理解**：Aaric 承诺：他宁可死，也不会站在同谋那一边；他吸了一口气，说 Molvic 必须知道——他打算把这个王国撕开。Molvic 的眼睛亮了，说「我接受你的条件，Aaric Graycastle」。Aaric 想：家里还没人知道他失踪，但他会来找他们所有人。
 **关键词**：complicity / tear this kingdom apart / I accept your terms / coming for them all

@@ -1,0 +1,65 @@
+{
+ "book": "threshing-day-by-rebecca-yarros",
+ "chapter": "ch07",
+ "text": "notes/books/novels/threshing-day-by-rebecca-yarros/text/ch07_bodhi.txt",
+ "facts": [
+  {
+   "fact": "卷首《龙族汇编》记载：Cuir 是绿剑尾龙（Green Swordtail），雄性，出自 Uaineloidsig 血统，估龄 59 岁，记录在册的骑手只有 1 人。",
+   "anchor": "Cuir—Green Swordtail\n\n\n(Male) Descended from the Uaineloidsig Line\n\n\nEstimated Age: 59\n\n\nRecorded Riders: 1",
+   "start": 26,
+   "end": 133,
+   "ok": true
+  },
+  {
+   "fact": "进森林前，Bodhi 在森林边缘对三名带反抗标记的学员做最后叮嘱，命令他们走西侧，并约定当晚碰头。",
+   "anchor": "“Stick to the west,” I remind them. “We’ll meet up tonight.”",
+   "start": 2936,
+   "end": 2996,
+   "ok": true
+  },
+  {
+   "fact": "Bodhi 瞥见 Aetos 上校正看着他们四人，立刻宣布解散，中止这场违规聚会。",
+   "anchor": "“Good—” I spare a glance over his shoulder at where Colonel Aetos is talking to his son, and my heart rate skyrockets when I catch the colonel watching us. “We need to break this up. Now.”",
+   "start": 2547,
+   "end": 2735,
+   "ok": true
+  },
+  {
+   "fact": "堂兄 Xaden 借影子无声地出现在 Bodhi 身旁，并对他说：没有人要求、期待或希望他变成 Xaden。",
+   "anchor": "“Bodhi, no one asks, expects, or wants you to be me.”",
+   "start": 4002,
+   "end": 4055,
+   "ok": true
+  },
+  {
+   "fact": "四名第一翼学员辱骂带标记者时，一头红蝎尾龙先一爪把一人砸进地里，再喷火烧死其余人，四人当场全部死亡。",
+   "anchor": "The dragon curls its tongue, and fire erupts from its mouth, streaming out in a flow that reminds me of lava. The cadets don’t even have time to scream before they’re cremated. Smoke drifts from the vicinity of where they stood as the dragon huffs once, then turns west.\n\n\nJust like that, four cadets are dead.",
+   "start": 9321,
+   "end": 9631,
+   "ok": true
+  },
+  {
+   "fact": "Xaden 转述 Sgaeyl 的话：绿剑尾龙 Cuir 正在南边的田野里等 Bodhi。",
+   "anchor": "“Yes,” he says as I catch up. “Sgaeyl says Cuir is waiting for you in a field to the south.”",
+   "start": 10233,
+   "end": 10325,
+   "ok": true
+  },
+  {
+   "fact": "Xaden 说他不想去见婚约对象 Cat，能少和她相处就少相处。",
+   "anchor": "“Are you going to see Cat? Is that where you have to be?”\n\n\n“Fuck no.” He grimaces. “I spend as little time with her as possible.",
+   "start": 12537,
+   "end": 12666,
+   "ok": true
+  },
+  {
+   "fact": "Bodhi 冲向一头不在 Kaori 名单上的蓝龙，被 Cuir 的绿爪抓上天；在“爬上来结契或坠落”的选择前，他喊出“I’ll climb!”并爬上龙爪。",
+   "anchor": "“I’ll climb!” I shove up on his talon, and he loosens it just enough for me to heave myself onto the top of his claw.",
+   "start": 18439,
+   "end": 18556,
+   "ok": true
+  }
+ ],
+ "all_ok": true,
+ "bad": 0
+}

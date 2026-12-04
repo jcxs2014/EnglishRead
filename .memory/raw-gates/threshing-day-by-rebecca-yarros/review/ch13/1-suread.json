@@ -1,0 +1,65 @@
+{
+ "book": "threshing-day-by-rebecca-yarros",
+ "chapter": "ch13",
+ "text": "notes/books/novels/threshing-day-by-rebecca-yarros/text/ch13_sloane.txt",
+ "facts": [
+  {
+   "fact": "文件开头记载：634 AU，雌性 Red Daggertail Thoirt 估计 62 岁，记录在册的骑手为 1 名。",
+   "anchor": "634 AU\n\n\nThoirt—Red Daggertail\n\n\n(Female) Descended from the Wybjorian Line\n\n\nEstimated Age: 62\n\n\nRecorded Riders: 1",
+   "start": 17,
+   "end": 133,
+   "ok": true
+  },
+  {
+   "fact": "Imogen 告诉 Sloane，她要找的是名为 Thoirt 的雌性 Red Daggertail。",
+   "anchor": "“No.” Imogen shakes her head. “I came out to tell you that you’re looking for a female Red Daggertail named Thoirt.”",
+   "start": 9942,
+   "end": 10058,
+   "ok": true
+  },
+  {
+   "fact": "Imogen 把 Liam 死时随身携带的小木雕龙像交给 Sloane，说一直替她留着。",
+   "anchor": "“He was carrying it when he died,” she says softly. “I kept it for you. For this moment.",
+   "start": 11539,
+   "end": 11627,
+   "ok": true
+  },
+  {
+   "fact": "Sloane 根据太阳位置估算，只剩两小时 Kaori 就会把未缔结的学员收走并让他们留级一年。",
+   "anchor": "Gauging from the position of the sun, because gods know I didn’t think to bring a pocket watch, I only have another two hours before Kaori scoops up all of us who haven’t bonded and sets us back a year.",
+   "start": 15371,
+   "end": 15573,
+   "ok": true
+  },
+  {
+   "fact": "Sloane 站定不动，一只 Green Morningstartail 从她上方跨过，爪子在身后几英尺处落地。",
+   "anchor": "It steps right over me, its talons striking the ground no more than a few feet behind where I stand.",
+   "start": 14761,
+   "end": 14861,
+   "ok": true
+  },
+  {
+   "fact": "Dain Aetos 从侧面把 Sloane 撞飞，使她避开 Orange Swordtail 喷出的火焰。",
+   "anchor": "I’m hit in the side so hard, my feet leave the ground and I’m sent careening through the air.",
+   "start": 17333,
+   "end": 17426,
+   "ok": true
+  },
+  {
+   "fact": "Sloane 踢中 Dain 的小腿，指责是他导致他们被派往 Athebyne、害死 Liam。",
+   "anchor": "“It’s your fault they were sent to Athebyne!” Screw my hands; I still have feet. I kick out at him, and he grunts when I make contact with his shin.",
+   "start": 19871,
+   "end": 20019,
+   "ok": true
+  },
+  {
+   "fact": "Thoirt 落地，自称是 Deigh 的妹妹，并说像 Deigh 选择 Liam 一样，她选择 Sloane Mairi。",
+   "anchor": "“I am, and just as he chose Liam, I choose you, Sloane Mairi.”",
+   "start": 24811,
+   "end": 24873,
+   "ok": true
+  }
+ ],
+ "all_ok": true,
+ "bad": 0
+}

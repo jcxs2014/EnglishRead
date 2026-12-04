@@ -15,7 +15,7 @@ modified: "2026-12-04"
 ## 精读
 > **原句 1:** "Basically, I’ve been awaiting my death for the last three months, ever since Bodhi’s letter arrived with Garrick, telling me that my older brother had been killed. He wrote it carefully, knowing any mail between the marked ones is read and sometimes redacted, but I’d read through the lines. I know what happened to him, that Violet Sorrengail and Dain Aetos got him killed."
 
-**中文理解**：Sloane 说，过去三个月她一直在等死——从 Bodhi 随 Garrick 带来的那封信开始，信里告诉她哥哥被杀。Bodhi 写得很小心，因为 marked ones 之间的邮件会被检查、删改，但她读懂了字里行间：她知道是 Violet Sorrengail 和 Dain Aetos 害死了 Liam。
+**中文理解**：Sloane 说，过去三个月她一直在等死——从 Bodhi 托 Garrick 带来的那封信开始，信里告诉她哥哥被杀。Bodhi 写得很小心，因为 marked ones 之间的邮件会被检查、删改，但她读懂了字里行间：她知道是 Violet Sorrengail 和 Dain Aetos 害死了 Liam。
 **关键词**：awaiting my death / Bodhi’s letter / read through the lines / got him killed
 **为什么这样写**：开篇就把「等死」说成日常，语气平得像在报天气。她没有哭，而是把仇恨精确地分配给两个名字——这份冷静比嚎啕更可怕。
 **读者视角提示**：她认定的凶手未必是全部真相。读者已经读过 Violet 与 Dain 的章节，知道事情更复杂；这个信息差是本章冲突的根源。

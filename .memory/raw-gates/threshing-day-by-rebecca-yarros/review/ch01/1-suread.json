@@ -1,0 +1,65 @@
+{
+ "book": "threshing-day-by-rebecca-yarros",
+ "chapter": "ch01",
+ "text": "notes/books/novels/threshing-day-by-rebecca-yarros/text/ch01_trial_by_fire_threshing_advice_for_drago.txt",
+ "facts": [
+  {
+   "fact": "已退役的龙族教授 Thadeus Palme 上校写道：每年十月一日，Basgiath 战争学院骑手象限年满二十岁的一年级学员进入森林，期望被 Empyrean 的龙选中并缔结骑手之约。",
+   "anchor": "Come the first of October, no matter the weather, day of the week, or physical condition of the cadets, so long as they have reached the age of twenty, the first-years of Basgiath War College’s Riders Quadrant walk into the forest in hopes of being chosen as a bonded rider by a dragon of the Empyrean.",
+   "start": 155,
+   "end": 457,
+   "ok": true
+  },
+  {
+   "fact": "他要求龙族教授在开学头两个月内投放每一头当年愿意缔结骑手之约的龙的准确形象，供学员在 Threshing 之前研习。",
+   "anchor": "It is your duty within the first two months of classes to project an accurate depiction of every dragon willing to bond that year so the cadets can study before Threshing.",
+   "start": 2637,
+   "end": 2808,
+   "ok": true
+  },
+  {
+   "fact": "他警告：向任何你未与其缔结骑手之约的龙开口说话会以被火烧死结束任期，并禁止教授以任何理由进入 Vale 的孵化地。",
+   "anchor": "When in doubt, it is prudent to ask a cadet for the name of their dragon, as speaking to any dragon to whom you are not bonded will end your tenure early due to death by fire. Never, under any circumstances, enter the hatching grounds of the Vale.",
+   "start": 3456,
+   "end": 3703,
+   "ok": true
+  },
+  {
+   "fact": "他说明：在 Presentation 上被抓到端详龙的学员，被烧成灰的可能性远高于被龙选中。",
+   "anchor": "In fact, any cadet caught examining a dragon during Presentation is far more likely to be incinerated than bonded.",
+   "start": 4078,
+   "end": 4192,
+   "ok": true
+  },
+  {
+   "fact": "他要求教授强调学员必须独自进入 Threshing 山谷，因为龙偏爱敢于独行的勇气，并多次把大多数学员结成的队伍烧成灰烬来证实这一点。",
+   "anchor": "Stress the importance of cadets entering the Threshing Valley on their own. Though squad loyalty can be comforting at this stage of education, statistics show that dragons prefer the courage of those willing to walk alone. They have substantiated this repeatedly by reducing most cadet groupings to ashes.",
+   "start": 4974,
+   "end": 5279,
+   "ok": true
+  },
+  {
+   "fact": "他指出：被认为必能缔约的学员常死于林中（龙火或学员之间的私怨），或在入夜后被收回、留级重读，寄望来年再被选中。",
+   "anchor": "Those we’re sure will emerge from the valley as bonded riders often perish among the trees—whether by dragon fire or cadet grievance—or are retrieved at nightfall and set back to repeat in hopes they will be selected the following year.",
+   "start": 5657,
+   "end": 5893,
+   "ok": true
+  },
+  {
+   "fact": "他要求教授若被迫在学员与龙之间选边，必须证明对 Empyrean 的忠诚，否则骑手将失去观察龙族的特权。",
+   "anchor": "Should you find yourself in the awkward position of taking sides between a cadet and a dragon, it is imperative you prove your loyalty to the Empyrean or we will lose the privilege of observing it.",
+   "start": 6058,
+   "end": 6255,
+   "ok": true
+  },
+  {
+   "fact": "他在退休后回想自己的 Threshing，后悔当年遵守该事件的惯常保密、没有趁记忆清晰时记录亲历，并建议收集幸存者愿意讲述的经历。",
+   "anchor": "In my retirement years, I have thought back fondly on my own Threshing. As my memory has become less reliable in the last decade, I find myself wishing I had ignored the customary secrecy that shrouds the event and recorded my own experience while it was still fresh in my mind.",
+   "start": 6372,
+   "end": 6650,
+   "ok": true
+  }
+ ],
+ "all_ok": true,
+ "bad": 0
+}

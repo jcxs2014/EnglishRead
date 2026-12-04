@@ -1,0 +1,65 @@
+{
+ "book": "threshing-day-by-rebecca-yarros",
+ "chapter": "ch11",
+ "text": "notes/books/novels/threshing-day-by-rebecca-yarros/text/ch11_ridoc.txt",
+ "facts": [
+  {
+   "fact": "在 633 AU 的 Threshing 日，里多克（Ridoc）走进 Threshing Valley，嘴里满是臭味。",
+   "anchor": "My mouth tastes like shit as I make my way through the Threshing Valley.",
+   "start": 215,
+   "end": 287,
+   "ok": true
+  },
+  {
+   "fact": "一只巨大的棕色龙爪伸进溪水，在爪间形成水潭。",
+   "anchor": "A giant brown claw flexes in the stream, forming an instant pool as water gushes around curved talons.",
+   "start": 3116,
+   "end": 3218,
+   "ok": true
+  },
+  {
+   "fact": "水猛地泼到里多克脸上和头发上，他跳起来面对泼水者。",
+   "anchor": "Movement catches my eye a second before water splashes all over me, smacking into the side of my face and dousing my hair before dripping down my cheek.",
+   "start": 2829,
+   "end": 2981,
+   "ok": true
+  },
+  {
+   "fact": "里多克摇头后退，拒绝这条龙：“不是你。不行。”",
+   "anchor": "“Oh, no.” I shake my head and take a giant step back from the edge of the creek, water sliding beneath the collar of my uniform. “Not you. Nope.” Any dragon but this one.",
+   "start": 3906,
+   "end": 4076,
+   "ok": true
+  },
+  {
+   "fact": "里多克引用 Kaori 发给他们的卡片，说这条龙只有二十岁，龙回他“你也一样”。",
+   "anchor": "“—but I read over the cards Kaori gave us,” I try to explain, my palms out. “And you’re only twenty.”\n\n\nHe pauses and tilts his head a dozen feet above me, and I have no choice but to crane my neck to look up at him. “So are you.”",
+   "start": 4993,
+   "end": 5223,
+   "ok": true
+  },
+  {
+   "fact": "龙低下头嗅里多克，然后宣告“不管合不合适，你是我的骑手”。",
+   "anchor": "“Responsible or not, you are my rider.” He lowers his head and inhales, lifting my hair.",
+   "start": 5708,
+   "end": 5796,
+   "ok": true
+  },
+  {
+   "fact": "龙纠正自己的名字为 Aotrom，并转身向西走去。",
+   "anchor": "“Aotrom,” he corrects, giving the first o in his name its own syllable while softening the sound of the second as he saunters to the west, his wings tucked against his body.",
+   "start": 8462,
+   "end": 8635,
+   "ok": true
+  },
+  {
+   "fact": "里多克的皮带断裂，他被弹进树枝。",
+   "anchor": "The belt snaps and falls from my hands as I’m catapulted into the branches.",
+   "start": 16298,
+   "end": 16373,
+   "ok": true
+  }
+ ],
+ "all_ok": true,
+ "bad": 0
+}

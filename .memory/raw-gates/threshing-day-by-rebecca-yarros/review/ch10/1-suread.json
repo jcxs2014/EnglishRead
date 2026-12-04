@@ -1,0 +1,65 @@
+{
+ "book": "threshing-day-by-rebecca-yarros",
+ "chapter": "ch10",
+ "text": "notes/books/novels/threshing-day-by-rebecca-yarros/text/ch10_sawyer.txt",
+ "facts": [
+  {
+   "fact": "同班同学 Trina 从灌木丛中伸手抓住 Sawyer 的手臂，Sawyer 甩开她、后跳并拔剑。",
+   "anchor": "“What the—” I fling the hand off my arm and jump backward before drawing my sword.",
+   "start": 4042,
+   "end": 4124,
+   "ok": true
+  },
+  {
+   "fact": "Trina 说她已在灌木丛里躲了大约一小时，因为一条棕色龙经过、她知道那不是她的龙，就躲了起来。",
+   "anchor": "“Maybe an hour?” She wrinkles her nose. “A brown stalked by, and I knew it wasn’t mine, so I took cover.”",
+   "start": 5122,
+   "end": 5227,
+   "ok": true
+  },
+  {
+   "fact": "Trina 说离天黑至少还有六小时，提议两人一起进入森林深处寻找龙。",
+   "anchor": "“Well, we still have at least six hours until nightfall to turn that around,” she says with an optimism I envy, her eyes lighting up. “I’m thinking we head into the forest together.”",
+   "start": 6011,
+   "end": 6193,
+   "ok": true
+  },
+  {
+   "fact": "一条绿龙落在离两人十几英尺处，Sawyer 伸手挡在 Trina 身前，叫她垂下眼睛，自己却盯着绿龙不放。",
+   "anchor": "“There were more dragons willing to bond last year, but pretty much.” I throw my arm out in front of her when a set of green claws lands a dozen feet away from us, talons flexing in the soil.",
+   "start": 8224,
+   "end": 8415,
+   "ok": true
+  },
+  {
+   "fact": "Trina 认出橙色龙是她的，握拳抬头穿过空地走向那条 Orange Clubtail（Bregh）。",
+   "anchor": "Well, holy shit. She’s talking to the orange, which means she’s been chosen. A smile tugs at my mouth as Trina strides across the field, her fists clenched and head held high as she approaches the Orange Clubtail.",
+   "start": 12388,
+   "end": 12601,
+   "ok": true
+  },
+  {
+   "fact": "Trina 从 Bregh 背上坠落，消失在空地外的树林里，随后传来一声闷响。",
+   "anchor": "I watch in horror, completely helpless, as she disappears in the trees beyond the edge of the clearing. A sickening thud follows soon after.",
+   "start": 23196,
+   "end": 23336,
+   "ok": true
+  },
+  {
+   "fact": "Sawyer 认出眼前这条红龙是 Sliseag，红剑尾龙，约 73 岁，有过 2 位记录在册的骑手，最近一位在前年去世。",
+   "anchor": "Sliseag. Red Swordtail. Approximate age of seventy-three. Two recorded riders, the most recent of whom died the year before last.",
+   "start": 13399,
+   "end": 13528,
+   "ok": true
+  },
+  {
+   "fact": "Sawyer Henrick 对 Sliseag 说“我选择你”，随后跑动跃上龙背，成为它的骑手。",
+   "anchor": "“I choose you,” I say to Sliseag before mounting with a run.",
+   "start": 25089,
+   "end": 25149,
+   "ok": true
+  }
+ ],
+ "all_ok": true,
+ "bad": 0
+}

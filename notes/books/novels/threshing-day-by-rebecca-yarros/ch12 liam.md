@@ -15,7 +15,7 @@ modified: "2026-12-04"
 ## 精读
 > **原句 1:** "Wood curls at the edge of my father’s penknife, then falls to the forest floor as I finish the pull stroke along what will become the future figurine’s left horn. I didn’t quite nail the pattern from Kaori’s cards on either of my last two attempts, so I’ll leave them rough for now."
 
-**中文理解**：父亲的削笔刀下卷起木屑，落进森林的地面；他刚拉完一刀，刻的是未来木雕的左角。前两次他都没能完全照 Kaori 卡片上的花纹刻准，所以这次先留着粗坯。
+**中文理解**：父亲的小折刀下卷起木屑，落进森林的地面；他刚拉完一刀，刻的是未来木雕的左角。前两次他都没能完全照 Kaori 卡片上的花纹刻准，所以这次先留着粗坯。
 **关键词**：father’s penknife / figurine’s left horn / Kaori’s cards / rough for now
 **为什么这样写**：开篇不写恐惧，写雕刻：刀、木屑、未完成的角。这个动作把 Liam 的耐心与准备写出来，也让「等待龙」有了具体的事可做。
 **读者视角提示**：他雕的就是 Deigh——未来的红 Daggertail。木雕在章末会与真龙对照：他先用手认识龙，再用眼睛确认。

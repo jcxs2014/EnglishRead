@@ -79,7 +79,7 @@ modified: "2026-12-04"
 
 > **原句 9:** "“Yes, I’m angry. I had one of the best times on the Gauntlet my first year. I walked at the front of my squad for Presentation, and it meant nothing. I listened to every piece of advice Kaori gave last Threshing. I memorized every card, studied every breed, and even had the audacity to stand in front of a snarling green, only to have it swat me away with its not-so-gentle scorpiontail when I refused to back down.”"
 
-**中文理解**：他承认自己愤怒：第一年 Gauntlet 他成绩最好，Presentation 走在队伍最前面，却什么也没换来；他听了 Kaori 的每条建议，背下每张卡片、研究每个品种，甚至胆敢站到一条咆哮的绿龙面前——结果只因为在它面前不肯退，被那条龙的蝎尾不客气地拍飞。
+**中文理解**：他承认自己愤怒：第一年 Gauntlet 他跑出最好的成绩之一，Presentation 走在队伍最前面，却什么也没换来；他听了 Kaori 的每条建议，背下每张卡片、研究每个品种，甚至胆敢站到一条咆哮的绿龙面前——结果只因为在它面前不肯退，被那条龙的蝎尾不客气地拍飞。
 **关键词**：I’m angry / one of the best times / meant nothing / memorized every card / swat me away
 **为什么这样写**：这段是 Sawyer 的完整控诉：他做对了一切，仍然失败。排比句越堆越高，最后用「swat me away」的轻蔑动作把所有努力打成一巴掌，羞辱感因此具体。
 **读者视角提示**：这段话也解释了 repeat 的制度残酷：努力与结果之间没有必然关系，龙的选择不按成绩单来。Sliseag 接下来要反驳的正是「你不够格」这个结论。
@@ -139,7 +139,7 @@ modified: "2026-12-04"
 |---|---|---|
 | off-limits | 不许触碰的、免谈的 | You’ve been pretty clear since Parapet about that subject being off-limits. |
 | death wish | 求死欲、自毁倾向 | “I don’t have a death wish.” |
-| get a grip | 控制住自己、稳住情绪 | I turn toward the forest, blowing out a frustrated sigh and fighting to get a grip on my emotions. |
+| get a grip | 控制住自己、稳住情绪 | fighting to get a grip on my emotions |
 
 ## 一句话总结
 Sawyer 以为 repeat 是自己不够格，Sliseag 却告诉他「我只是当时没准备好」；在失去 Trina 的当天，他第一次主动说出「我选你」，也第一次相信自己本来就属于龙背。

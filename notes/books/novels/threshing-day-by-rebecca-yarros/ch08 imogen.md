@@ -66,7 +66,7 @@ modified: "2026-12-04"
 **中文理解**：她说「我必须 grounding」，闭上眼，把注意力放到 Hardincourt 童年家的门厅：墙上的画、门边挂着的飞行夹克、被太阳晒褪色的硬木地板。
 **关键词**：ground / foyer / Hardincourt / flight jackets / sun-bleached floor
 **为什么这样写**：grounding 这个技术动作被写成一次回家：不是抽象冥想，而是三个具体物件。越日常的细节，越能把她从火里拉回来。
-**读者视角提示**：这三个物件后面会再出现——她要把涌进来的橙色力量关在门外，用的就是这间门厅。家既是伤口，也是避难所。
+**读者视角提示**：这间门厅后面会再出现——她要把涌进来的橙色力量关在门外，用的就是这间门厅。家既是伤口，也是避难所。
 **句子结构**：一句命令，一句动作，后面三个名词短语独立成句，像镜头逐个扫过房间；句长越来越短，呼吸也跟着慢下来。
 
 > **原句 8:** "Once I’m about ten feet away, I catch sight of Quinn hanging from the lowest branch, her blue-streaked blond curls blowing in the breeze, and my shoulders immediately sag with relief. I never wanted to care about my bubbly little year-mate, but she has a way of wearing down even the most surly person. That being me."

@@ -71,7 +71,7 @@ modified: "2026-12-04"
 
 > **原句 8:** "“Whatever will you choose, Dain Aetos?” A snarling, masculine voice barrels through my head, emphasizing the Ss. “Choose wrong, and I’ll discover how long it takes to burn you to ash.”"
 
-**中文理解**：一个嘶哑、带重音的男性声音撞进他脑子：Dain Aetos，你到底会选什么？选错的话，他就来看看把他烧成灰需要多久。
+**中文理解**：一个嘶哑、把 S 音拖得很重的男性声音撞进他脑子：Dain Aetos，你到底会选什么？选错的话，他就来看看把他烧成灰需要多久。
 **关键词**：Whatever will you choose / snarling / emphasizing the Ss / burn you to ash
 **为什么这样写**：龙不报名、不说方位，只把「选择」丢回给他，并用死亡倒计时施压。emphasizing the Ss 这个细节让声音有了具体的口音，读者能「听见」它。
 **读者视角提示**：这条红龙是 Cath。注意他的问题不是「你够不够强」，而是「你会选什么」——整章的核心从武力变成选择。

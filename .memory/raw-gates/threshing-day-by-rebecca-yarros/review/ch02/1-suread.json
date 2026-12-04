@@ -1,0 +1,65 @@
+{
+ "book": "threshing-day-by-rebecca-yarros",
+ "chapter": "ch02",
+ "text": "notes/books/novels/threshing-day-by-rebecca-yarros/text/ch02_brennan.txt",
+ "facts": [
+  {
+   "fact": "第一学年学员四散进入 Threshing Valley 时，Flynn Ennis 邀请 Brennan 同行，但 Brennan 拒绝，独自留下。",
+   "anchor": "“You sure you don’t want to come with us?” Flynn Ennis asks as first-years scatter into Threshing Valley.",
+   "start": 717,
+   "end": 822,
+   "ok": true
+  },
+  {
+   "fact": "Brennan 的父亲出现在树后，把他拉进一个拥抱；此时父亲已经被认出是军衔为 major 的抄写员。",
+   "anchor": "“Dad?” There’s barely time to pick my jaw up off the ground before he pulls me into a hug",
+   "start": 2952,
+   "end": 3041,
+   "ok": true
+  },
+  {
+   "fact": "父亲说他在八月回来了，因此错过了 Conscription Day，但特意赶来在 Threshing 前见儿子一面。",
+   "anchor": "“I returned in August.” His brow knits.",
+   "start": 4144,
+   "end": 4183,
+   "ok": true
+  },
+  {
+   "fact": "父亲从左手腕上褪下那颗黑珠手链，把它交给 Brennan。",
+   "anchor": "then pulls it off and hands it to me.",
+   "start": 8762,
+   "end": 8799,
+   "ok": true
+  },
+  {
+   "fact": "与父亲分别后，Brennan 一根树枝接一根树枝地爬上那棵高树，以便取得观察全谷的制高点。",
+   "anchor": "Branch by branch, I scale the tree as quietly as possible",
+   "start": 11036,
+   "end": 11093,
+   "ok": true
+  },
+  {
+   "fact": "一头橙色龙把嘴伸进树冠，用沙哑的男声直接对 Brennan 说话，问他是不是鸟。",
+   "anchor": "“Only birds belong in the tops of trees.” A raspy, masculine voice fills my head.",
+   "start": 13567,
+   "end": 13648,
+   "ok": true
+  },
+  {
+   "fact": "Brennan 从树枝上跳出去，撞上巨龙鼻孔之间的位置，抓住鳞片与鼻孔边缘往上爬。",
+   "anchor": "I slam into the space between his nostrils",
+   "start": 18226,
+   "end": 18268,
+   "ok": true
+  },
+  {
+   "fact": "龙自报名字为 Marbh，随即螺旋俯冲，Brennan 稳住座位，最终在飞行场降落并取得黑色皮甲。",
+   "anchor": "Then the damned dragon dives into a spiral.",
+   "start": 21404,
+   "end": 21447,
+   "ok": true
+  }
+ ],
+ "all_ok": true,
+ "bad": 0
+}

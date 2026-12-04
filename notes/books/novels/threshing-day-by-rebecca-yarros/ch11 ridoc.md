@@ -34,7 +34,7 @@ modified: "2026-12-04"
 **中文理解**：这就是 Presentation 上站在那条小金龙头边的 Brown Swordtail；它看着他的样子，像在等他下一步做什么，像在……测试他。
 **关键词**：Brown Swordtail / small golden dragon / looking at me / testing me
 **为什么这样写**：龙没有立刻开口，而是「看」。这个「测试」的眼神把结契变成一场面试，也解释了 Ridoc 后面为什么一直想表现得好笑、聪明、不可怕。
-**读者视角提示**：这条棕龙是 Aotrom，Compendium 记二十一岁、正文对话里作二十岁（原书两处口径不一），从未结契。它站在小金龙头边这个细节，让它的出场显得不那么威风。
+**读者视角提示**：这条棕龙是 Aotrom，Compendium 记二十一岁、从未结契；Ridoc 说它「才二十岁」，龙用「你也一样」把年龄反问回去——它比他大一岁，两人都还是刚成年。
 **句子结构**：一句长句用 and 连接辨认与观察，最后用 like it’s…testing me 的停顿把不安说出来。
 
 > **原句 4:** "“And you’re only twenty.” He pauses and tilts his head a dozen feet above me, and I have no choice but to crane my neck to look up at him. “So are you.”"

@@ -1,0 +1,65 @@
+{
+ "book": "threshing-day-by-rebecca-yarros",
+ "chapter": "ch14",
+ "text": "notes/books/novels/threshing-day-by-rebecca-yarros/text/ch14_aaric.txt",
+ "facts": [
+  {
+   "fact": "Aaric 以假名进入 quadrant，以向父亲隐瞒自己的位置，并称自己是王室血脉中第一个这样做的学员。",
+   "anchor": "Since I’m already the first cadet of royal blood to enter the quadrant under a fake name to hide his location from his father, I’m content with breaking precedent.",
+   "start": 506,
+   "end": 669,
+   "ok": true
+  },
+  {
+   "fact": "三年前，他的哥哥 Alic 死在这片森林里，龙族没有给出任何答案或解释。",
+   "anchor": "We were given no answers, no explanation when my brother died here three years ago. Dragons don’t answer to the inquiries of kings.",
+   "start": 1208,
+   "end": 1339,
+   "ok": true
+  },
+  {
+   "fact": "Kaori 一说 Blue Clubtail 已进入山谷，Aaric 胸口就开始出现无法压制的疼痛，越靠近森林南缘越剧烈。",
+   "anchor": "The moment Kaori said the Blue Clubtail had entered the valley, an irrefutable ache started to pang in my chest.",
+   "start": 2354,
+   "end": 2466,
+   "ok": true
+  },
+  {
+   "fact": "Molvic 冲进空地，蓝宝石色鳞片在阳光下闪光，龇牙低吼。",
+   "anchor": "He surges into the clearing, sun glistening on his sapphire-blue scales, baring his teeth with a low growl.",
+   "start": 2871,
+   "end": 2978,
+   "ok": true
+  },
+  {
+   "fact": "Molvic 喷火时，Aaric 向右冲刺、跃过一根腐朽的木头翻滚，回头看见刚才站的地方草在冒烟。",
+   "anchor": "I sprint toward the right, then dive over a decayed log and roll as heat envelops my spine. When I look back, the grass is smoking where I stood.",
+   "start": 3771,
+   "end": 3916,
+   "ok": true
+  },
+  {
+   "fact": "Molvic 说他曾被他血统的力量吸引过一次，结果大失所望（暗指 Alic）。",
+   "anchor": "“I was drawn to the strength of your bloodline once before and found myself sorely disappointed,” he says, his voice low and coarse.",
+   "start": 4292,
+   "end": 4424,
+   "ok": true
+  },
+  {
+   "fact": "Aaric 纠正自己的名字是 Aaric，并只距十英尺问 Molvic 是否杀了 Alic；Molvic 回答“No.”，再次低吼但没张嘴。",
+   "anchor": "“It’s Aaric,” I correct him. “Did you kill him?” Another step puts us barely ten feet apart.",
+   "start": 4624,
+   "end": 4716,
+   "ok": true
+  },
+  {
+   "fact": "Molvic 眼中闪光，接受了 Aaric 的条件，称他为 Aaric Graycastle。",
+   "anchor": "His eye flares. “I accept your terms, Aaric Graycastle.”",
+   "start": 7472,
+   "end": 7528,
+   "ok": true
+  }
+ ],
+ "all_ok": true,
+ "bad": 0
+}

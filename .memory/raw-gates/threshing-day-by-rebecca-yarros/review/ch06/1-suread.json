@@ -1,0 +1,65 @@
+{
+ "book": "threshing-day-by-rebecca-yarros",
+ "chapter": "ch06",
+ "text": "notes/books/novels/threshing-day-by-rebecca-yarros/text/ch06_dain.txt",
+ "facts": [
+  {
+   "fact": "告别时，考瑞教授最后看了全体学员一眼，点点头，然后向右走去，消失在通往山谷的树林里。",
+   "anchor": "Then he nods to himself and walks off toward the right, vanishing among the trees that lead up the hill from the bowl-shaped valley that will entomb some of us.",
+   "start": 410,
+   "end": 570,
+   "ok": true
+  },
+  {
+   "fact": "父亲喊“Cadet Aetos”，戴恩先脱口叫“Dad”，被父亲挑眉一问后立刻改口称“Sir”。",
+   "anchor": "“Dad?” He quirks an eyebrow.",
+   "start": 4052,
+   "end": 4080,
+   "ok": true
+  },
+  {
+   "fact": "父亲看见四个带叛乱印记的一年级学员聚在林边说话，涨红了脖子，指出《行为准则》今年改了，他们不能三人以上聚集。",
+   "anchor": "Color rises to the top of his neck as he glares in their direction. “They know the Code of Conduct changed this year and they can’t gather in groups of three, let alone four.”",
+   "start": 7003,
+   "end": 7178,
+   "ok": true
+  },
+  {
+   "fact": "父亲要戴恩替他盯着那些带叛乱印记的学员，一旦违反法典就报告给他，并拍着戴恩的肩膀像哄小孩一样要他答应。",
+   "anchor": "“Tell me if they break the Codex.” He smooths his hands over my shoulders, then pats me like I’m a child. “You can do that for me, right?”",
+   "start": 9056,
+   "end": 9194,
+   "ok": true
+  },
+  {
+   "fact": "考瑞说今年愿意结契的龙有一百三十七条，比去年少得多，而学员人数远多于龙。",
+   "anchor": "According to Kaori, there are one hundred and thirty-seven willing to bond this year, which is far less than last year.",
+   "start": 11668,
+   "end": 11787,
+   "ok": true
+  },
+  {
+   "fact": "父亲劝戴恩去接近绿龙而不是红龙，并说自己已经请 Foirn 替他在龙穴里向其他龙说情。",
+   "anchor": "You should approach a green. They’ll respect your honorable nature and your dedication to Navarre. And I asked Foirn to speak to the others in his den on your behalf.",
+   "start": 12354,
+   "end": 12520,
+   "ok": true
+  },
+  {
+   "fact": "二年级学员乔尔·塔迪塔从树上坠落，戴恩伸手抓住她制服后摆和腰带，硬撑住没松手，把她拉住。",
+   "anchor": "I reach out, and leather skims over my hands, but I get a grip on the back bottom of her uniform top, and her belt slams into my hands. Then I hold on with all I have.",
+   "start": 15436,
+   "end": 15603,
+   "ok": true
+  },
+  {
+   "fact": "红龙与绿龙同时从树下经过时，戴恩违背父亲希望他选绿龙的意愿，纵身向左跳到红龙 Cath 背上。",
+   "anchor": "Dunne be with me. I leap left.",
+   "start": 18646,
+   "end": 18676,
+   "ok": true
+  }
+ ],
+ "all_ok": true,
+ "bad": 0
+}

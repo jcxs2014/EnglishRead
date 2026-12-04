@@ -1,0 +1,433 @@
+{
+  "chapter": 8,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/threshing-day-by-rebecca-yarros/ch08 imogen.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/threshing-day-by-rebecca-yarros/text/ch08_imogen.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "Leaves crunch under my boots as I walk into the forest, having been dismissed after Bodhi’s less-than-rousing motivation",
+          "ok": true,
+          "pos": 193
+        }
+      ],
+      "words": 51
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "Especially since I went to bed after Presentation with a shimmering new relic of an Orange Daggertail winding around my ",
+          "ok": true,
+          "pos": 1495
+        }
+      ],
+      "words": 69
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "Something flutters down in front of me, and I whip my hand out to catch a deep-magenta leaf with five points. “Look at t",
+          "ok": true,
+          "pos": 3041
+        }
+      ],
+      "words": 59
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "Everyone who gets close to me winds up dead. Dad. Mom. My sister, Katrina. Elyse—the only friend I made that first year ",
+          "ok": true,
+          "pos": 4129
+        }
+      ],
+      "words": 45
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "“And sure, he’s seven years younger than you are, but at least you had someone. Maybe we weren’t friends, but you were t",
+          "ok": true,
+          "pos": 14441
+        },
+        {
+          "text": "left.”",
+          "ok": true,
+          "pos": 8732
+        }
+      ],
+      "words": 34
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "The first ripple of boiling energy hits, and I fall to my knees, gasping for air. Then it overpowers me again and again ",
+          "ok": true,
+          "pos": 15249
+        }
+      ],
+      "words": 56
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "“I have to ground.” I close my eyes and focus on the foyer of my childhood home at Hardincourt. The paintings on the wal",
+          "ok": true,
+          "pos": 16643
+        }
+      ],
+      "words": 35
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "Once I’m about ten feet away, I catch sight of Quinn hanging from the lowest branch, her blue-streaked blond curls blowi",
+          "ok": true,
+          "pos": 18238
+        }
+      ],
+      "words": 57
+    },
+    {
+      "block": "原句9",
+      "no": 9,
+      "segments": [
+        {
+          "text": "“Navarrian!” she bellows, and that’s the only warning before she peels her lips off her teeth and hisses out a narrow st",
+          "ok": true,
+          "pos": 19549
+        }
+      ],
+      "words": 53
+    },
+    {
+      "block": "原句10",
+      "no": 10,
+      "segments": [
+        {
+          "text": "“She is my best friend. My only friend!” “Her kind killed your mother. Your sister.”",
+          "ok": true,
+          "pos": 20346
+        }
+      ],
+      "words": 15
+    },
+    {
+      "block": "原句11",
+      "no": 11,
+      "segments": [
+        {
+          "text": "“You think I don’t remember you? It’s hard to forget the first dragon your grandmother introduced you to, even if you we",
+          "ok": true,
+          "pos": 20805
+        }
+      ],
+      "words": 36
+    },
+    {
+      "block": "原句12",
+      "no": 12,
+      "segments": [
+        {
+          "text": "“I should warn you, I have every intention of dying in combat.” “As do I.” Glane takes three steps and launches us skywa",
+          "ok": true,
+          "pos": 22575
+        }
+      ],
+      "words": 35
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 51,
+        "关键词": 0,
+        "为什么这样写": 48,
+        "读者视角提示": 48,
+        "句子结构": 34
+      },
+      "cjk_ratio": {
+        "中文理解": 0.66,
+        "关键词": 0.0,
+        "为什么这样写": 0.58,
+        "读者视角提示": 0.89,
+        "句子结构": 0.5
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 75,
+        "关键词": 0,
+        "为什么这样写": 54,
+        "读者视角提示": 37,
+        "句子结构": 37
+      },
+      "cjk_ratio": {
+        "中文理解": 0.61,
+        "关键词": 0.0,
+        "为什么这样写": 0.74,
+        "读者视角提示": 0.63,
+        "句子结构": 0.54
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 74,
+        "关键词": 0,
+        "为什么这样写": 56,
+        "读者视角提示": 34,
+        "句子结构": 34
+      },
+      "cjk_ratio": {
+        "中文理解": 0.8,
+        "关键词": 0.0,
+        "为什么这样写": 0.82,
+        "读者视角提示": 0.57,
+        "句子结构": 0.52
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 55,
+        "关键词": 0,
+        "为什么这样写": 51,
+        "读者视角提示": 35,
+        "句子结构": 33
+      },
+      "cjk_ratio": {
+        "中文理解": 0.6,
+        "关键词": 0.0,
+        "为什么这样写": 0.88,
+        "读者视角提示": 0.59,
+        "句子结构": 0.66
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 50,
+        "关键词": 0,
+        "为什么这样写": 44,
+        "读者视角提示": 31,
+        "句子结构": 34
+      },
+      "cjk_ratio": {
+        "中文理解": 0.67,
+        "关键词": 0.0,
+        "为什么这样写": 0.76,
+        "读者视角提示": 0.46,
+        "句子结构": 0.65
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 66,
+        "关键词": 0,
+        "为什么这样写": 41,
+        "读者视角提示": 39,
+        "句子结构": 36
+      },
+      "cjk_ratio": {
+        "中文理解": 0.89,
+        "关键词": 0.0,
+        "为什么这样写": 0.87,
+        "读者视角提示": 0.64,
+        "句子结构": 0.39
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 44,
+        "关键词": 0,
+        "为什么这样写": 43,
+        "读者视角提示": 43,
+        "句子结构": 43
+      },
+      "cjk_ratio": {
+        "中文理解": 0.61,
+        "关键词": 0.0,
+        "为什么这样写": 0.75,
+        "读者视角提示": 0.88,
+        "句子结构": 0.88
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 75,
+        "关键词": 0,
+        "为什么这样写": 44,
+        "读者视角提示": 31,
+        "句子结构": 32
+      },
+      "cjk_ratio": {
+        "中文理解": 0.81,
+        "关键词": 0.0,
+        "为什么这样写": 0.64,
+        "读者视角提示": 0.55,
+        "句子结构": 0.6
+      }
+    },
+    {
+      "block": "原句9",
+      "cjk": {
+        "中文理解": 54,
+        "关键词": 0,
+        "为什么这样写": 42,
+        "读者视角提示": 29,
+        "句子结构": 34
+      },
+      "cjk_ratio": {
+        "中文理解": 0.55,
+        "关键词": 0.0,
+        "为什么这样写": 0.61,
+        "读者视角提示": 0.32,
+        "句子结构": 0.47
+      }
+    },
+    {
+      "block": "原句10",
+      "cjk": {
+        "中文理解": 33,
+        "关键词": 0,
+        "为什么这样写": 38,
+        "读者视角提示": 45,
+        "句子结构": 33
+      },
+      "cjk_ratio": {
+        "中文理解": 0.6,
+        "关键词": 0.0,
+        "为什么这样写": 0.51,
+        "读者视角提示": 0.58,
+        "句子结构": 0.89
+      }
+    },
+    {
+      "block": "原句11",
+      "cjk": {
+        "中文理解": 47,
+        "关键词": 0,
+        "为什么这样写": 44,
+        "读者视角提示": 30,
+        "句子结构": 38
+      },
+      "cjk_ratio": {
+        "中文理解": 0.72,
+        "关键词": 0.0,
+        "为什么这样写": 0.6,
+        "读者视角提示": 0.36,
+        "句子结构": 0.63
+      }
+    },
+    {
+      "block": "原句12",
+      "cjk": {
+        "中文理解": 42,
+        "关键词": 0,
+        "为什么这样写": 52,
+        "读者视角提示": 24,
+        "句子结构": 31
+      },
+      "cjk_ratio": {
+        "中文理解": 0.63,
+        "关键词": 0.0,
+        "为什么这样写": 0.75,
+        "读者视角提示": 0.3,
+        "句子结构": 0.62
+      }
+    }
+  ],
+  "form": {
+    "h1": "08. Imogen",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示",
+      "句子结构"
+    ],
+    "blocks": 12,
+    "block_median": 10.0,
+    "block_range": [
+      5,
+      15
+    ],
+    "profile": "novels",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 12,
+    "quote_long": 0,
+    "segments": 13,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 4396,
+    "block_target": [
+      8,
+      14
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 13 章中位 10、最高 15（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

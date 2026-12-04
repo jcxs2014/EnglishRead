@@ -1,0 +1,65 @@
+{
+ "book": "threshing-day-by-rebecca-yarros",
+ "chapter": "ch09",
+ "text": "notes/books/novels/threshing-day-by-rebecca-yarros/text/ch09_rhiannon.txt",
+ "facts": [
+  {
+   "fact": "渡劫日当天，学员四散进入森林：Tara 和 Trina 看着还行，Ridoc 在分开前把早饭吐了，Violet 比平时更苍白，Sawyer 陷在自己思绪里。",
+   "anchor": "Both Tara and Trina seemed all right, but Ridoc hurled his breakfast before we split up",
+   "start": 648,
+   "end": 735,
+   "ok": true
+  },
+  {
+   "fact": "Rhiannon 听到一个清亮的女声喊「来找我」，她知道那是 Kaori 说过的召唤，便循声往北走。",
+   "anchor": "“Come find me.” The voice is feminine and clear as a bell, though it falls short of being called sweet.",
+   "start": 1402,
+   "end": 1505,
+   "ok": true
+  },
+  {
+   "fact": "她的双胞胎姐妹 Raegan 大约在冬至前后生第一个孩子，而 Rhiannon 在完成第一年学业前收不到信、无法得知她的情况。",
+   "anchor": "Raegan should be having her first baby around winter solstice",
+   "start": 2119,
+   "end": 2180,
+   "ok": true
+  },
+  {
+   "fact": "Rhiannon 在空地发现 Tara 小队的一个女孩 Visia 被橙色匕首尾龙烧融了半边脸，跪下去握住她的手。",
+   "anchor": "“Visia?” I drop to my knees beside her and grab ahold of her hand.",
+   "start": 6055,
+   "end": 6121,
+   "ok": true
+  },
+  {
+   "fact": "二年级生 Eya 抬手，溪水向上流起，把着火的树浇灭。",
+   "anchor": "Her arm rises, and water flows upward from the stream, dousing the trees with a hissing sound.",
+   "start": 7081,
+   "end": 7175,
+   "ok": true
+  },
+  {
+   "fact": "橙色龙扑向 Rhiannon 时，一条玉绿色匕首尾龙把十几根尾刺抵在它喉咙上，逼它退回林中。",
+   "anchor": "Before I can so much as blink, the dozen razor-sharp tips of a daggertail rest against the orange’s exposed throat.",
+   "start": 9336,
+   "end": 9451,
+   "ok": true
+  },
+  {
+   "fact": "玉绿龙自报名字 Feirge，并说 Rhiannon 凝血很快，是个好迹象。",
+   "anchor": "“You coagulate quickly, Rhiannon. What an excellent sign. I am Feirge.”",
+   "start": 10518,
+   "end": 10589,
+   "ok": true
+  },
+  {
+   "fact": "Rhiannon 把手指插进 Feirge 鳞片间的缝隙借力攀上龙背；飞行落地前她只吐了一次。",
+   "anchor": "I jab my hand into the small opening between Feirge’s scales and use the leverage to haul myself up.",
+   "start": 14689,
+   "end": 14789,
+   "ok": true
+  }
+ ],
+ "all_ok": true,
+ "bad": 0
+}

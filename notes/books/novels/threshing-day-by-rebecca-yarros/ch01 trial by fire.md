@@ -15,7 +15,7 @@ modified: "2026-12-04"
 ## 精读
 > **原句 1:** "Come the first of October, no matter the weather, day of the week, or physical condition of the cadets, so long as they have reached the age of twenty, the first-years of Basgiath War College’s Riders Quadrant walk into the forest in hopes of being chosen as a bonded rider by a dragon of the Empyrean. We call this monumental event Threshing."
 
-**中文理解**：十月一日，不论天气、星期几或学员身体状况，只要年满二十岁，Basgiath 战争学院骑兵 quadrant 的一年级生就走进森林，盼望被 Empyrean 的一条龙选为结契骑手；作者把这场仪式命名为 Threshing。
+**中文理解**：十月一日，不论天气、星期几或学员身体状况，只要年满二十岁，Basgiath 战争学院骑兵 quadrant 的一年级生就走进森林，盼望被 Empyrean 的一条龙选为结契骑手；人们把这场仪式命名为 Threshing。
 **关键词**：first of October / age of twenty / Riders Quadrant / bonded rider / Threshing
 **为什么这样写**：开篇用一条几乎像规章的日期句把奇幻设定钉进日历：天气、星期、身体都不构成例外，唯一门槛是二十岁——残酷因此显得平常。直到最后一句才给事件命名，读者与新生同时被领进这个术语。
 **读者视角提示**：记住「年满二十」和「自己走进森林」两条——后面每个人物的选择都在这两条框里发生；Threshing 不是考试，是双向挑选。
@@ -29,7 +29,15 @@ modified: "2026-12-04"
 **读者视角提示**：这是全书世界观的底线：骑手与龙是合作者，不是朋友。后面任何「龙护主」的温情场面，都要放回这句话下面读。
 **句子结构**：两组 Without 平行句建立交换关系，While 从句先承认互利，再让 never forget 把重心压到「龙怎么看人」上。
 
-> **原句 3:** "When in doubt, it is prudent to ask a cadet for the name of their dragon, as speaking to any dragon to whom you are not bonded will end your tenure early due to death by fire. Never, under any circumstances, enter the hatching grounds of the Vale."
+> **原句 3:** "It is your duty within the first two months of classes to project an accurate depiction of every dragon willing to bond that year so the cadets can study before Threshing. You will have two reference points for this knowledge during your apprenticeship year under the retiring professor. The first is The Compendium of Dragonkind—our only visual reference guide to the active dragons of the Empyrean—which you will be responsible for updating during your tenure."
+
+**中文理解**：教授的另一项职责：开学头两个月内，把当年所有愿意结契的龙准确投影出来，供学员在 Threshing 前研习；学徒年有两个参考点，第一个是《The Compendium of Dragonkind》。
+**关键词**：project an accurate depiction / two reference points / The Compendium of Dragonkind / updating
+**为什么这样写**：这段把「龙类学教授」从旁观者变成课程设计者：他们不是站在场边看，而是提前把龙的形象变成教材。Compendium 的「唯一视觉参考」也解释了为什么记录与更新是一种权力。
+**读者视角提示**：这段与 ch06 开头 Kaori 记住学员面孔的投影形成对照：同一个能力，用在龙身上是教学，用在人身上就是悼念。
+**句子结构**：两句都是 duty / you will 的行政指令句，第二句用 two reference points 把职责拆成可执行的两项。
+
+> **原句 4:** "When in doubt, it is prudent to ask a cadet for the name of their dragon, as speaking to any dragon to whom you are not bonded will end your tenure early due to death by fire. Never, under any circumstances, enter the hatching grounds of the Vale."
 
 **中文理解**：教授给出实用禁令：拿不准龙的名字时，宁可去问学员——因为对一条未与你结契的龙开口，就等于用「被火烧死」提前结束任期；至于 Vale 的孵化地，任何情况下都不许进。
 **关键词**：prudent / not bonded / death by fire / hatching grounds / Vale
@@ -37,7 +45,7 @@ modified: "2026-12-04"
 **读者视角提示**：这段把「知识」与「活命」直接挂钩——在 Basgiath，问错对象不是失礼，是致命。Vale 这个地名要记住，它是龙的禁区。
 **句子结构**：前句是「建议 + 原因」的复合句，后句用 Never, under any circumstances 倒装开头的绝对禁令，语气从商量一步跨到不容申辩。
 
-> **原句 4:** "Threshing is the most dangerous day of any Basgiath cadet’s life. I implore you to prepare your students to the best of your ability, but always remember that once they enter the Threshing Valley, only the opinions of the dragons matter."
+> **原句 5:** "Threshing is the most dangerous day of any Basgiath cadet’s life. I implore you to prepare your students to the best of your ability, but always remember that once they enter the Threshing Valley, only the opinions of the dragons matter."
 
 **中文理解**：收束时作者把话说到最狠：Threshing 是 Basgiath 学员一生中最危险的一天；教授能做的只是尽力准备，因为学员一旦踏进 Threshing Valley，能拍板的只有龙。
 **关键词**：most dangerous day / prepare / Threshing Valley / opinions of the dragons

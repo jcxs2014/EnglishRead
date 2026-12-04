@@ -1,0 +1,65 @@
+{
+ "book": "threshing-day-by-rebecca-yarros",
+ "chapter": "ch03",
+ "text": "notes/books/novels/threshing-day-by-rebecca-yarros/text/ch03_mira.txt",
+ "facts": [
+  {
+   "fact": "米拉（Mira Sorrengail）爬上她能找到的最高一棵树，站在最高枝上向四周张望，寻找在 Presentation 上见过的绿龙。",
+   "anchor": "staring out from the highest branch of the tallest tree I could find",
+   "start": 673,
+   "end": 741,
+   "ok": true
+  },
+  {
+   "fact": "米拉所属小队已经损失四名一年级生，她不肯让队友科万·扎纳（Cowan Zana）成为第五个。",
+   "anchor": "We’ve already lost four first-years out of our squad, and I refuse to let Cowan be the fifth.",
+   "start": 3556,
+   "end": 3649,
+   "ok": true
+  },
+  {
+   "fact": "科万背上弓，追着那头红蝎尾龙（Red Scorpiontail）跑进树林。",
+   "anchor": "His bow bounces against his spine as he takes off into the woods, chasing after the dragon.",
+   "start": 7672,
+   "end": 7763,
+   "ok": true
+  },
+  {
+   "fact": "绿龙泰内（Teine）在二十英尺外出现，双翼收拢以穿过树林。",
+   "anchor": "the giant green appears twenty feet away, his wings folded in to fit through the forest",
+   "start": 8456,
+   "end": 8543,
+   "ok": true
+  },
+  {
+   "fact": "泰内开口说米拉把恐惧藏得很好，米拉立刻回嘴反驳。",
+   "anchor": "“You hide your fear well.” His voice is deep, commanding, and my heart stutters.",
+   "start": 11482,
+   "end": 11562,
+   "ok": true
+  },
+  {
+   "fact": "泰内用单只爪尖按在米拉左大腿中央，划开她的皮肉。",
+   "anchor": "He reaches forward with a single talon, then lowers it to the center of my left thigh.",
+   "start": 13250,
+   "end": 13336,
+   "ok": true
+  },
+  {
+   "fact": "泰内宣布接受米拉为他的第一任骑手，但声明若她在前往飞行场的路上倒下，他不会哀悼就会另选第二人。",
+   "anchor": "“I will accept you as my first rider, but should you fall on our way to the flight field, I will not mourn before choosing a second.”",
+   "start": 15909,
+   "end": 16042,
+   "ok": true
+  },
+  {
+   "fact": "米拉把泰内的全名报给名册管理员，正式成为他的选中者。",
+   "anchor": "I give Teine’s full name to the roll-keeper, officially becoming his chosen.",
+   "start": 19969,
+   "end": 20045,
+   "ok": true
+  }
+ ],
+ "all_ok": true,
+ "bad": 0
+}

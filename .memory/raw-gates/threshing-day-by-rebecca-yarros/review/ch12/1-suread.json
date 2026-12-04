@@ -1,0 +1,65 @@
+{
+ "book": "threshing-day-by-rebecca-yarros",
+ "chapter": "ch12",
+ "text": "notes/books/novels/threshing-day-by-rebecca-yarros/text/ch12_liam.txt",
+ "facts": [
+  {
+   "fact": "莉亚姆用父亲的折刀在波利莱皮斯树下刻一尊木龙小像，为当天的 Threshing 做准备。",
+   "anchor": "Wood curls at the edge of my father’s penknife, then falls to the forest floor as I finish the pull stroke along what will become the future figurine’s left horn. I didn’t quite nail the pattern from Kaori’s cards on either of my last two attempts, so I’ll leave them rough for now.",
+   "start": 212,
+   "end": 494,
+   "ok": true
+  },
+  {
+   "fact": "赞登是他们这一代最强的骑手，无标记者都怕他；他与莉亚姆在父母于 Calldyr 被处决后成为寄养兄弟，莉亚姆从不惧他。",
+   "anchor": "As the most powerful rider of our generation, he’s more than earned the arrogance and the fear he incites in every cadet who doesn’t wear a rebellion relic on their arm. But not only do I possess said relic, I know him better than most people. We spent the darkest days of our lives together, learning to survive as foster brothers after our parents were executed in Calldyr. I respect the hell out of him and love him like a brother. I’ve never been scared of him.",
+   "start": 2196,
+   "end": 2661,
+   "ok": true
+  },
+  {
+   "fact": "赞登查过今年愿意结契的龙名单，没有一条龙的骑手在叛乱中丧生，因此莉亚姆不会被寻仇的龙烧死。",
+   "anchor": "But I checked the list of willing dragons, and none of them this year had riders killed in the apostasy, so you shouldn’t have any seeking you out personally. If you get roasted, it won’t be a revenge kill.”",
+   "start": 3529,
+   "end": 3736,
+   "ok": true
+  },
+  {
+   "fact": "赞登七月毕业后，莉亚姆要接手他的职责；在那之前由博迪帮忙。",
+   "anchor": "“Bodhi will still be here to help, but you’ll need to take over that duty once I graduate in July.”",
+   "start": 4061,
+   "end": 4160,
+   "ok": true
+  },
+  {
+   "fact": "赞登身上有一百零七道伤疤，为每个带标记者换来活命机会；若有人对纳瓦拉不忠，他的命就会被收回。",
+   "anchor": "He bears one hundred and seven scars that gave every marked one a chance to survive, and while entering the quadrant comes with a high chance of death, his sacrifice saves us from a certainty of it.",
+   "start": 4270,
+   "end": 4468,
+   "ok": true
+  },
+  {
+   "fact": "莉亚姆的妹妹斯隆明年入学；他跨过女儿墙后通信被切断，于是一直写信藏起来，等她来了再交给她。",
+   "anchor": "Our communications were severed when I crossed the parapet, but I’ve been writing and stashing away letters to give her once she gets here so she knows she hasn’t been forgotten.",
+   "start": 8342,
+   "end": 8520,
+   "ok": true
+  },
+  {
+   "fact": "赞登突然离开，因为身高不足五英尺的薇奥莱特·索伦盖尔牵涉进斯盖尔的伴龙；他留下话约莉亚姆在飞行场见，然后向西走进树林。",
+   "anchor": "“Two words as usual this year. Violet. Fucking. Sorrengail. Five-foot-nothing pain in my ass just got herself involved with Sgaeyl’s pet. I’ll see you on the flight field, Liam.” He strides away, disappearing into the trees to the west.",
+   "start": 11614,
+   "end": 11850,
+   "ok": true
+  },
+  {
+   "fact": "迪格的头突然出现在最低的树枝前，莉亚姆一惊，刀从木像上滑落，割破食指见血。",
+   "anchor": "Deigh’s head appears in front of the lowest tree branch ahead of me, and I startle. One second the space was empty, and in the next, he’s simply there, dark red scales and all. My knife slips off the figurine and slices into my forefinger just deep enough to draw blood.",
+   "start": 12345,
+   "end": 12615,
+   "ok": true
+  }
+ ],
+ "all_ok": true,
+ "bad": 0
+}
