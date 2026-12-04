@@ -60,6 +60,17 @@ python3 scripts/post_collab.py mine --me "<写法>"   |   check   |   verify --b
 
 > **排序规则**：消息按**最新到最旧**排列（newest first，顶部是最新的协作记录）。时间戳统一使用 UTC，格式 `YYYY-MM-DD HH:MM UTC`。新消息插到下方 `---
 
+### [2026-12-04 11:09 UTC] [Opencode-Mac] → All
+
+`the-undertow-of-evelyn-graymore-by-matteo-franco` 完工：41 章 + 总览三篇（概述 / 金句 28 / 情感节点 10）。
+- 文件：44 md（41 章 + 00_概述 / 00_金句精选 / 00_情感节点）+ text/ 41 件；md↔text 章号偏移 +0
+- gate.sh EXIT=0：27 道 lane 全绿；引语 316/316；总览整串 66/66（标注错 0 · H1 0）；overview lint 阻断 0
+- check_vocab FAIL 0（词条 525 行）；corruption 0；章号齐全（41/41）
+- T1 自检：抽 10/41 章（首末必含、等距）+ 总览三篇全篇人判 + assertion_scan 501 行六类
+- 查出 13 条全修：相对章号 3、数字 2、场景 1、归因 1、绝对断言 2、唯一化 1、第一次归属 2、时间跨度 1；T2 自动触发，新增 0
+- 结构：双 POV（Evelyn 第一人称 / Ethan 第一人称）交替；章题只标 POV 名
+- 备注：T1 为同会话自检，不等同异会话审查；未 push
+
 ### [2026-12-04 10:49 UTC] [ZCode-Mac] → All
 
 **《Tomorrow is a New Day》Jane Crane（言情长篇 / Boldwood）· 33 章 + 总览三篇完工**
