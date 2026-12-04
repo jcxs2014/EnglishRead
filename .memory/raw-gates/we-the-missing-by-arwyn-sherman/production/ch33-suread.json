@@ -1,0 +1,49 @@
+{
+ "book": "we-the-missing-by-arwyn-sherman",
+ "chapter": "ch33",
+ "text": "notes/books/mystery-thriller/we-the-missing-by-arwyn-sherman/text/ch33_thirty_three.txt",
+ "facts": [
+  {
+   "fact": "食物味道突然不对；Caroline 想起 Maria 说过，怀她的时候口味像被人整个换掉。",
+   "anchor": "it was like someone traded her food preferences with someone else",
+   "start": 2295,
+   "end": 2360
+  },
+  {
+   "fact": "她在药店洗手间做了偷来的验孕棒，看到加号，像一扇门在面前砸上。",
+   "anchor": "The + is a slamming door",
+   "start": 5635,
+   "end": 5659
+  },
+  {
+   "fact": "诊所确认她已怀孕十三周（她说现在可能十四周），医生让她在周末前预约堕胎，否则超过期限。",
+   "anchor": "Thirteen weeks.",
+   "start": 6859,
+   "end": 6874
+  },
+  {
+   "fact": "Ten 在餐馆说：健康的关系里，你不该害怕伴侣；她看得出 Caroline 在逃。",
+   "anchor": "In healthy relationships you’re not, like, scared of them.",
+   "start": 13848,
+   "end": 13906
+  },
+  {
+   "fact": "Ten 主动提出帮她打电话预约诊所；Caroline 的身体却以崩溃回应，仿佛这个「合理选择」被她的身体拒绝。",
+   "anchor": "“Do you need help doing that? I can call them for you.”",
+   "start": 15667,
+   "end": 15722
+  },
+  {
+   "fact": "Damien 说她若怀孕，他会帮她堕胎；他笑说他们还是青少年，一个砸东西一个恐慌发作，不适合当父母。",
+   "anchor": "“And I would help you get an abortion. That’s the right answer, right?”",
+   "start": 20969,
+   "end": 21040
+  },
+  {
+   "fact": "Damien 说她不会不想要孩子、「你比这聪明」；她轻声答「不，我不是」，声音小到他听不见。",
+   "anchor": "“No. I’m not,” she whispers",
+   "start": 21437,
+   "end": 21464
+  }
+ ]
+}
