@@ -76,19 +76,19 @@ modified: "2026-12-04"
 **为什么这样写**：作者让失控只用一个动作表现：地变土，她后退。没有描写愤怒，愤怒已经写在地上。
 **读者视角提示**：记住这片焦土。这是她第一次无心造成破坏。
 
-> **原句 10:** "It was an ethae, an entity more legendary than even Valen’s First Incarnation. She didn’t know much, but from what she remembered, ethae were beings only the aura-blessed could see."
-
-**中文理解**：那是一只 ethae——比 Valen 的第一位化身还要传奇的存在；她知道的不多，只记得 ethae 只有被 aura 祝福过的人才能看见。
-**关键词**：an ethae / more legendary / only the aura-blessed / could see
-**为什么这样写**：作者用一个名词给整章收口：她一直以为的「幻觉」，其实是一个只有她能看见的物种。恐惧被翻译成身份。
-**读者视角提示**：记住「只有被祝福的人能看见」。她不是疯了，她是被选中的那种眼睛。
-
-> **原句 11:** "An ethae harvesting energy from a briar, the caption underneath read. Before the Guardian’s Corruption in 1407, it was common for farmers to leave offerings to these beings in exchange for a healthy spread of Ettan’s influence."
+> **原句 10:** "An ethae harvesting energy from a briar, the caption underneath read. Before the Guardian’s Corruption in 1407, it was common for farmers to leave offerings to these beings in exchange for a healthy spread of Ettan’s influence."
 
 **中文理解**：图下注释写着：「一只 ethae 正在从荆棘上采收能量。」在 1407 年 Guardian 被腐蚀之前，农夫们常向这些存在献上供品，换取 Ettan 的祝福均匀地铺开。
 **关键词**：harvesting energy / the Guardian’s Corruption in 1407 / leave offerings / a healthy spread
 **为什么这样写**：作者用一条注释把整本书的时间线钉死：1407 年，Guardian 被腐蚀。此前它们与人是互惠的，此后人类只剩恐惧。
 **读者视角提示**：记住「1407」。这是全书唯一给出的明确年份锚点。
+
+> **原句 11:** "It was an ethae, an entity more legendary than even Valen’s First Incarnation. She didn’t know much, but from what she remembered, ethae were beings only the aura-blessed could see."
+
+**中文理解**：那是一只 ethae——比 Valen 的第一位化身还要传奇的存在；她知道的不多，只记得 ethae 只有被 aura 祝福过的人才能看见。
+**关键词**：an ethae / more legendary / only the aura-blessed / could see
+**为什么这样写**：作者用一个名词给整章收口：她一直以为的「幻觉」，其实是一个只有她能看见的物种。恐惧被翻译成身份。
+**读者视角提示**：记住「只有被祝福的人能看见」。她不是疯了，她是被选中的那种眼睛。
 
 > **原句 12:** "“You flatter me, Master Atwood,” she crooned, delicately scooping up the book and placing the glass back in front of him. She slid down from her perch and made her way into the house, clutching her prize close to her chest."
 

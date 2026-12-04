@@ -27,19 +27,19 @@ modified: "2026-12-04"
 **为什么这样写**：作者让父亲用「示范」完成教育：先把神迹给你看，再把它捏碎给你看。最后那句把屠杀说成维修。
 **读者视角提示**：记住「不会再次发生」。这句话是全书最冷的教诲。
 
-> **原句 3:** "It was a wonder she’d yet to freeze to death, draped in a tattered white robe made with a thin cloth. Covered with a hood, she kept her head low and hidden. Matted silver hair poured over her shoulder."
-
-**中文理解**：她还没冻死简直是奇迹：身上只有一件薄布做的破烂白袍，兜帽盖着，头低低地藏着；打结的银发从肩上泻下来。
-**关键词**：freeze to death / a tattered white robe / kept her head low / Matted silver hair
-**为什么这样写**：作者用「还没冻死」写她已经被关了很久：连死亡都慢了一步。银发与破袍让她在被审之前就先成了一个符号。
-**读者视角提示**：记住「银发」。这是 Ashin 的标记，也是她被挑中的理由。
-
-> **原句 4:** "Draven coolly turned toward him. “It is not his purpose. It is mine.”"
+> **原句 3:** "Draven coolly turned toward him. “It is not his purpose. It is mine.”"
 
 **中文理解**：Draven 平静地转向他：「那不是他的差事，是我的。」
 **关键词**：coolly turned / not his purpose / It is mine
 **为什么这样写**：作者让他用「职责」抢下杀人的活：不是想杀，是不想让弟弟杀。这份保护以最残酷的形式完成。
 **读者视角提示**：记住「是我的」。他护人的方式，是替人背罪。
+
+> **原句 4:** "It was a wonder she’d yet to freeze to death, draped in a tattered white robe made with a thin cloth. Covered with a hood, she kept her head low and hidden. Matted silver hair poured over her shoulder."
+
+**中文理解**：她还没冻死简直是奇迹：身上只有一件薄布做的破烂白袍，兜帽盖着，头低低地藏着；打结的银发从肩上泻下来。
+**关键词**：freeze to death / a tattered white robe / kept her head low / Matted silver hair
+**为什么这样写**：作者用「还没冻死」写她已经被关了很久：连死亡都慢了一步。银发与破袍让她在被审之前就先成了一个符号。
+**读者视角提示**：记住「银发」。这是 Ashin 的标记，也是她被挑中的理由。
 
 > **原句 5:** "He pushed, slowly and softly, finding a pulse in the slick hollow of her neck. The Guardian thrummed in his palm…"
 

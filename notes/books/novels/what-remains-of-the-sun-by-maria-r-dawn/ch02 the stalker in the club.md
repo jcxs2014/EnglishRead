@@ -20,19 +20,19 @@ modified: "2026-12-04"
 **为什么这样写**：作者把照镜写成辨认祖先的仪式：她看的不是自己的脸，是「该长成什么样」的样本。"convinced herself was an illusion" 先替读者立好她的自我欺骗——她明明看得见 Wraith，却坚持那只是错觉。
 **读者视角提示**：记住 "cracked glass"：镜子一开始就是裂的，她对自己的判断也带着这道缝。
 
-> **原句 2:** "Keara on the other hand sounded like a force, restrained only by the limits of her body. Defying traditional Ashin customs, she had pushed her power beyond what was allowed—no different from those she had fought against. When the Hazevale’s conquest for immortality sought new territory, she left her homeland of Ashbourne to fight against them when the other major kingdoms would not."
-
-**中文理解**：而 Keara 听上去像一股力量，只被身体的限度约束着；她违逆 Ashin 的传统，把力量推到被允许的界限之外——这点与她对抗的人并无不同；当 Hazevale 追求不死的征伐寻找新领土时，她离开故乡 Ashbourne 去迎战，而其他大国都不肯。
-**关键词**：sounded like a force / pushed her power beyond what was allowed / left her homeland / the other major kingdoms would not
-**为什么这样写**：作者给 Keara 的评价是双面的：既是唯一肯出战的英雄，也是越界者（"no different from those she had fought against"）。这一笔提前埋下全书对「力量该不该越界」的追问，也让 Lily 的自抑有了反面参照。
-**读者视角提示**：记住这个双面评价。Keara 不是纯然榜样，她的越界与敌人的越界被作者放进同一句。
-
-> **原句 3:** "By twenty years old, most vessels had already come into their power. Not Lily. That required pride in her heritage and the willingness to flaunt herself across Eizreth like royalty—something she had neither the pride nor the desire for."
+> **原句 2:** "By twenty years old, most vessels had already come into their power. Not Lily. That required pride in her heritage and the willingness to flaunt herself across Eizreth like royalty—something she had neither the pride nor the desire for."
 
 **中文理解**：大多数容器到二十岁就已取得自己的力量；Lily 没有。那需要以血统为傲，还要愿意像皇室一样在整个 Eizreth 炫耀自己——这两样她都没有。
 **关键词**：come into their power / Not Lily / flaunt herself / neither the pride nor the desire
 **为什么这样写**：作者用同龄人的进度当标尺，"Not Lily" 三个词把差距压成一句判决，再拆出理由：取力量不是技术问题，是态度问题——要骄傲、要展示。于是「不取力量」成了她对自己的宣言。
 **读者视角提示**：记住「二十岁」这道线：同龄人都已就位，只有她停在原地；这不是无能，是拒绝。
+
+> **原句 3:** "Keara on the other hand sounded like a force, restrained only by the limits of her body. Defying traditional Ashin customs, she had pushed her power beyond what was allowed—no different from those she had fought against. When the Hazevale’s conquest for immortality sought new territory, she left her homeland of Ashbourne to fight against them when the other major kingdoms would not."
+
+**中文理解**：而 Keara 听上去像一股力量，只被身体的限度约束着；她违逆 Ashin 的传统，把力量推到被允许的界限之外——这点与她对抗的人并无不同；当 Hazevale 追求不死的征伐寻找新领土时，她离开故乡 Ashbourne 去迎战，而其他大国都不肯。
+**关键词**：sounded like a force / pushed her power beyond what was allowed / left her homeland / the other major kingdoms would not
+**为什么这样写**：作者给 Keara 的评价是双面的：既是唯一肯出战的英雄，也是越界者（"no different from those she had fought against"）。这一笔提前埋下全书对「力量该不该越界」的追问，也让 Lily 的自抑有了反面参照。
+**读者视角提示**：记住这个双面评价。Keara 不是纯然榜样，她的越界与敌人的越界被作者放进同一句。
 
 > **原句 4:** "Her pale skin might have been excused by a lack of sun, but her ash-gray hair absolutely marked her as an Ashbourne descendant long before she ever stepped on this side of the continent."
 

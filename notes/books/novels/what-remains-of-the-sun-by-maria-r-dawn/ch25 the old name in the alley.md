@@ -48,26 +48,26 @@ modified: "2026-12-04"
 **为什么这样写**：作者让攻击从「受害者自己的影子」里长出来：不是外来的惩罚，是他自己带的东西。这个意象把暴力写成因果。
 **读者视角提示**：记住「他自己的影子」。这是全书对「报应」最字面的写法。
 
-> **原句 6:** "“She’s the one who blew a chunk out of your Stalker.” Several emotions snapped to the surface of Lilith’s aura—joy, sadness, anxiety—before it settled on an angered blight that leeched into her voice."
+> **原句 6:** "“I thought about it,” she said, abandoning her pretentious attitude, “but I don’t trust him. I think he’ll make a better scapegoat than anything.”"
+
+**中文理解**：「我想过（用他），」她放下那副装出来的姿态，「但我不信他。我觉得他当替罪羊比什么都合适。」
+**关键词**：I thought about it / don’t trust him / a better scapegoat / than anything
+**为什么这样写**：作者让她在「杀」与「用」之间选了第三种：既不原谅，也不处决，而是把他变成计划的一部分。这个决定冷酷得恰到好处——她已经学会用敌人。
+**读者视角提示**：记住「替罪羊」。这是她第一次把活人算进计划里当零件用，而且算得很顺手。
+
+> **原句 7:** "“She’s the one who blew a chunk out of your Stalker.” Several emotions snapped to the surface of Lilith’s aura—joy, sadness, anxiety—before it settled on an angered blight that leeched into her voice."
 
 **中文理解**：「把你的 Stalker 打掉一块的人，就是她。」几种情绪同时涌上 Lily 的 aura——喜悦、悲伤、焦虑——最后落成一片愤怒的枯斑，渗进她的声音里。
 **关键词**：blew a chunk out of your Stalker / joy, sadness, anxiety / an angered blight / leeched into her voice
 **为什么这样写**：作者用一个「三色同现」的瞬间写复杂：她不知道该高兴（Reina 活着）、该难过（Reina 涉险）还是该愤怒（没人告诉她）。情绪的排序，就是她的立场还没定。
 **读者视角提示**：记住「打掉一块」。那两枪的来历，到这一章才对上人。
 
-> **原句 7:** "“I loved her.” Lilith’s aura erupted like fire. “She loved you. She loved you so badly your betrayal destroyed her until there was nothing left."
+> **原句 8:** "“I loved her.” Lilith’s aura erupted like fire. “She loved you. She loved you so badly your betrayal destroyed her until there was nothing left."
 
 **中文理解**：「我爱过她。」Lily 的 aura 像火一样炸开：「她爱你。她爱你爱到你的背叛把她毁掉，什么都没剩下。」
 **关键词**：I loved her / erupted like fire / loved you so badly / nothing left
 **为什么这样写**：作者把两个人的「爱」摆在一起，让它们互相作证又互相否定：他说的是过去式，她说的是被她见证过的强度。争论的其实是谁更有资格说这个词。
 **读者视角提示**：记住这两句的时态差。一个用过去式，一个用「直到什么都没剩下」。
-
-> **原句 8:** "“I thought about it,” she said, abandoning her pretentious attitude, “but I don’t trust him. I think he’ll make a better scapegoat than anything.”"
-
-**中文理解**：「我想过（用他），」她放下那副装出来的姿态，「但我不信他。我觉得他当替罪羊比什么都合适。」
-**关键词**：I thought about it / don’t trust him / a better scapegoat / than anything
-**为什么这样写**：作者让她在「杀」与「用」之间选了第三种：既不原谅，也不处决，而是把他变成计划的一部分。这个决定冷酷得恰到好处——她已经学会用敌人。
-**读者视角提示**：记住「替罪羊」。这是她第一次把活人算进计划里当零件用，而且算得很顺手。
 
 > **原句 9:** "“The Wraith has deemed your life valuable enough to live another day. However, I am not so willing to let you wander away without some kind of guarantee.”"
 
