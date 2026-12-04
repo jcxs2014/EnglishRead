@@ -1,0 +1,61 @@
+{
+ "book": "when-the-light-returns-by-joanna-ruth-meyer",
+ "chapter": "ch18",
+ "text": "notes/books/novels/when-the-light-returns-by-joanna-ruth-meyer/text/ch18_chapter_ten_brynja.txt",
+ "facts": [
+  {
+   "fact": "四天来她被关在母亲改造过的玻璃牢房里：房间扩大、能望见城、留下六本书和一套 Lords and Ladies 棋。",
+   "anchor": "my mother left me with the expanded prison, the view out over the city, the six books and the Lords and Ladies game set",
+   "start": 162,
+   "end": 281
+  },
+  {
+   "fact": "每天数次，桌上会自动出现食物，说明她没被完全遗忘，但没人来看她。",
+   "anchor": "Several times a day, food appears on the table she made for me",
+   "start": 285,
+   "end": 347
+  },
+  {
+   "fact": "六本书里有一本像是父亲的日记，很薄，用魔法写成，没魔法的人读不懂。",
+   "anchor": "what appears to be one of my father’s journals, a slim book that is written with magic",
+   "start": 776,
+   "end": 862
+  },
+  {
+   "fact": "Finnur 四天后出现：他一直在讨好 Valrún，并已住进 Skapari 的宫殿侧翼。",
+   "anchor": "I have been ingratiating myself to Valrún",
+   "start": 2315,
+   "end": 2356
+  },
+  {
+   "fact": "Finnur 说女王私下宴请他，反复问他有没有见过 Prism Lady、知不知道她在哪、听没听过 Prism Stone。",
+   "anchor": "She asked me a lot of questions, like if I had ever met the Prism Lady, and if I knew where the Prism Lady was",
+   "start": 3368,
+   "end": 3478
+  },
+  {
+   "fact": "她读的《First Ones 史》提出：若有办法驾驭一位 First One，就能吸走其全部魔法，而这很可能会杀死这位 First One。",
+   "anchor": "it would most likely kill the First One subjected to it",
+   "start": 6134,
+   "end": 6189
+  },
+  {
+   "fact": "她追问 Brandr 的管家 Drengur 与书记 Gróa 下落，Brandr 承认自己靠杀 Iljaria 吸取魔法才补回力量。",
+   "anchor": "They’re dead, then. Drengur and Gróa are dead. You killed them for their magic",
+   "start": 9427,
+   "end": 9505
+  },
+  {
+   "fact": "女王让她感应 Violet Lord，她发现他被铁链锁在宫殿地底深处，痛不欲生。",
+   "anchor": "He’s bound in iron below the palace",
+   "start": 17058,
+   "end": 17093
+  },
+  {
+   "fact": "女王问她是否愿意效忠，她被重新扣上铁颈圈后回答：看来我没有选择。",
+   "anchor": "It seems I do not have a choice.",
+   "start": 18309,
+   "end": 18341
+  }
+ ]
+}
