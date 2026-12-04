@@ -23,7 +23,7 @@ modified: "2026-12-04"
 > **原句 2:** "“I’m sure it’s better than getting the shit beat out of you on a daily basis.” … A wave of fury swells inside my chest. I did not get the shit beat out of me every day. I lost one time. … I’ll let her have this round."
 
 **中文理解**：Tatum 说：这总比天天被人打得半死强吧。……一股怒火在她胸口涨起来：她并不是天天挨打，她只输过一次。……这一回合就让给她。
-**关键词**：better than getting beaten / I lost one time / I’ll let her have this round
+**关键词**：beat out of you / I lost one time / I’ll let her have this round
 **为什么这样写**：这段写的是尊严的细账：Tatum 一句轻慢的话踩到她的职业自尊，她立刻在心里纠正「只输过一次」。「I'll let her have this round」用拳击术语结束内心争执——她把社交也当成比赛，只是这次选择弃权。
 **读者视角提示**：记住「this round」：她与人相处始终带着比赛的计分方式。
 

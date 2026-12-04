@@ -41,12 +41,26 @@ modified: "2026-12-04"
 **为什么这样写**：全书最大的反转只用了一个名字：冒充 Sasha 的人原来是 Fiona。Imogen 的「Fiona?」是全章的读者替身——她终于知道自己一直被谁骗。「I already did」指那场火，也指她伪造的死亡；「one step ahead」说明这场猎杀从第一天就开始了。
 **读者视角提示**：记住「Fiona?」这个问号：它把前四十四章的「Sasha」全部改写。
 
-> **原句 5:** "“Remember what I said? You only see what you want to see, Fiona. That’s why you failed. The truth has been living under your roof. You fed it. Clothed it. And yet, it turned against you.” … “Take care of this.” … Music plays. Glass shattered. Blood on my hands. And the eyes, they watch me. … And I see her."
+> **原句 5:** "“Remember what I said? You only see what you want to see, Fiona. That’s why you failed. The truth has been living under your roof. You fed it. Clothed it. And yet, it turned against you.”"
 
-**中文理解**：「记得我说过的吗？你只看见你想看的东西，Fiona，这就是你失败的原因。真相一直住在你的屋檐下——你喂它、给它穿衣，可它还是反咬了你。」……「处理掉这个。」……音乐响起，玻璃碎了，她满手是血，那些眼睛盯着她。……然后她看见了她。
-**关键词**：You only see what you want to see / The truth has been living under your roof / Take care of this / And I see her
-**为什么这样写**：「真相住在你的屋檐下」是对 Fiona 最精准的判词：她把 Imogen 招进来，等于把证人请回家。结尾用碎片闪回（音乐、玻璃、血、眼睛）把她推回那一夜，最后一句「And I see her」——她终于看见了当晚推门进来的人。这个「her」是全书最后一块拼图。
-**读者视角提示**：记住「And I see her」：下一章会告诉我们她看见了谁。
+**中文理解**：「记得我说过的吗？你只看见你想看的东西，Fiona，这就是你失败的原因。真相一直住在你的屋檐下——你喂它、给它穿衣，可它还是反咬了你。」
+**关键词**：You only see what you want to see / That’s why you failed / the truth has been living under your roof / it turned against you
+**为什么这样写**：这句话是全书对 Fiona 的终审：她的失败不是因为不够狠，是因为只肯看自己想看的。她把 Imogen 招进庄园、给她吃住，等于把证人请回家——「你喂它、给它穿衣」这两句把收养写成饲养，也把背叛写成必然。
+**读者视角提示**：记住「living under your roof」：这句话同时指向 Imogen 和 Annabelle——两个她以为已经被驯服的人。
+
+> **原句 6:** "“Take care of this.” … Lights flash. Air at my back. Run like hell."
+
+**中文理解**：「处理掉这个。」……灯光闪烁，背后有风，拼命跑。
+**关键词**：Take care of this / Lights flash / Air at my back / Run like hell
+**为什么这样写**：这句话与那一夜的「Take care of this」完全重合——同一个女人、同一句指令，跨越十五年再次响起。三个短句（灯、风、跑）是创伤闪回的典型结构：没有画面，只有身体记忆。
+**读者视角提示**：记住「Take care of this」：它是那把钥匙，一句话打开两个夜晚。
+
+> **原句 7:** "My mind is a deluge of forgotten memories, taking me back to that night. To the moment the door ripped open. … And I see her."
+
+**中文理解**：她的脑子被遗忘的记忆淹没，把她带回那一夜——带回门被撞开的那一刻。……然后她看见了她。
+**关键词**：a deluge of forgotten memories / back to that night / the door ripped open / And I see her
+**为什么这样写**：结尾用「门被撞开」这个动作收束：那一夜 Taryn 推门进来救她，这个画面她记了十五年。最后一句「And I see her」只有四个词，却把全书最大的情感债一次还清——她终于看清了姐姐的脸。
+**读者视角提示**：记住「the door ripped open」：下一章从这句话开始，把整夜补完。
 
 ## 本章词汇
 ### ⭐⭐⭐ 高级

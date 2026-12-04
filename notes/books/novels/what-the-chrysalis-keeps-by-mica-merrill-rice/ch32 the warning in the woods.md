@@ -16,7 +16,7 @@ modified: "2026-12-04"
 > **原句 1:** "The end of the workday is the hardest. I say goodbye to Hunter and Moose and take a slow walk back to the house. Tomorrow morning cannot come soon enough. … One mistake and this will all come to an end."
 
 **中文理解**：一天里最难熬的是收工。她跟 Hunter 和 Moose 道别，慢慢走回主屋；明天早上来得再快都不够。……只要犯一个错，这一切就完了。
-**关键词**：The end of the workday / cannot come soon enough / every word and every moment / One mistake
+**关键词**：The end of the workday / cannot come soon enough / One mistake / workday is the hardest
 **为什么这样写**：开篇两句写反差：白天是安全的（狗、葡萄园），收工回屋才是难熬的。她把「明天早上」当成终点线，说明她在这里是逐日熬，不是逐周过。最后一句「One mistake」把她全章的警觉定调。
 **读者视角提示**：记住「one mistake」：这一章她马上要犯的不是错，是心软。
 

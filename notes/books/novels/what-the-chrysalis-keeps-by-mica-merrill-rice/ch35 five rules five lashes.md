@@ -51,7 +51,7 @@ modified: "2026-12-04"
 > **原句 6:** "“Sevrin, please state the first rule.” … “Do as you’re told.” … “Do as you’re told!” she shouts through sobs. … Sasha uncoils the strap. She pauses for a moment, turns back to us, and flashes a smile before sending the first strike down upon Sevrin’s back. … Strips of blood seep through Sevrin’s white shirt."
 
 **中文理解**：「Sevrin，请说出第一条规则。」……「照吩咐做。」……「照吩咐做！」她哭着喊出来。……Sasha 展开皮带，停了一下，回头冲她们笑了笑，然后抽下第一鞭。……一道道血从 Sevrin 的白衬衫里渗出来。
-**关键词**：state the first rule / Do as you’re told / flinches / Strips of blood / white shirt
+**关键词**：state the first rule / Do as you’re told / uncoils the strap / Strips of blood / white shirt
 **为什么这样写**：规则背诵与鞭打同步，是全书最直白的制度隐喻：每说出一条规矩，就换来一道伤。Sasha 抽鞭前「回头冲我们笑了笑」——她要的不是惩罚 Sevrin，是让所有人看着。「white shirt」与血的反差把画面钉死。
 **读者视角提示**：记住「Do as you're told」：这条规则从第一具身体上被念出来，又被另一具身体用血记住。
 
