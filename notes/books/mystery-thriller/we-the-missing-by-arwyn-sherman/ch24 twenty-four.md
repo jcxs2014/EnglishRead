@@ -25,17 +25,17 @@ modified: "2026-12-04"
 **为什么这样写**：一句电台播报把两个失踪案接上：Andre 的「野狗」不是孤例，而是全城共享的否认模板。作者用「mouth goes sour」写生理反应，再用一句冷静的判断解释群体心理——不是他们撒谎，是大脑承受不了。
 **读者视角提示**：「野狗」是本书对恶魔的民间称呼；以后每次看到这个词，都要翻译成「他们看见了什么」。
 
-> **原句 3:** "“She has a photo of you on the fridge. I used to make excuses to meet her there hoping I’d run into you. It took a while before I realized you didn’t live there anymore.”"
-**中文理解**：Damien 说 Maria 冰箱上贴着她的照片；他以前常找借口去那里，希望能碰上她；过了很久他才意识到她已经不住那儿了。
-**关键词**：photo of you on the fridge, make excuses, hoping I’d run into you, didn’t live there anymore
-**为什么这样写**：这句话同时暴露两件事：Maria 还在以母亲的方式保存她，Damien 早就在找她。作者用「took a while before I realized」轻轻带过他的失落，也说明 Caroline 的离开在外人眼里并不明显——她消失得几乎无声。
-**读者视角提示**：冰箱上的照片是 Maria 爱她的证据；记住这个细节，后面母女线会用上。
-
-> **原句 4:** "“She died. There was an accident when I was eight. She fell off a building.” “I’m sorry.” “It was eleven years ago. You learn to live with it.”"
+> **原句 3:** "“She died. There was an accident when I was eight. She fell off a building.” “I’m sorry.” “It was eleven years ago. You learn to live with it.”"
 **中文理解**：Damien 说母亲死了，在他八岁那年出了意外，她从一栋楼上摔下来。她说抱歉。他说那是十一年前的事了，人总会学着与之共处。
 **关键词**：She died, an accident, when I was eight, fell off a building, eleven years ago, learn to live with it
 **为什么这样写**：死亡被讲得极简：三句短句，没有细节，没有情绪词。作者让 Damien 用「you learn to live with it」收尾，既像成熟，也像把伤口封起来；「fell off a building」与后文天使/翅膀的设定放在一起，读者会忍不住怀疑这不是普通意外。
 **读者视角提示**：八岁、坠楼、十一年前——这三个数字要记住；它们与天使的世界可能有关。
+
+> **原句 4:** "“She has a photo of you on the fridge. I used to make excuses to meet her there hoping I’d run into you. It took a while before I realized you didn’t live there anymore.”"
+**中文理解**：Damien 说 Maria 冰箱上贴着她的照片；他以前常找借口去那里，希望能碰上她；过了很久他才意识到她已经不住那儿了。
+**关键词**：photo of you on the fridge, make excuses, hoping I’d run into you, didn’t live there anymore
+**为什么这样写**：这句话同时暴露两件事：Maria 还在以母亲的方式保存她，Damien 早就在找她。作者用「took a while before I realized」轻轻带过他的失落，也说明 Caroline 的离开在外人眼里并不明显——她消失得几乎无声。
+**读者视角提示**：冰箱上的照片是 Maria 爱她的证据；记住这个细节，后面母女线会用上。
 
 > **原句 5:** "“It lasts longer. Only downside is it’s like you’re dead for a few minutes. But when you come to you feel fuzzy and nice.”"
 **中文理解**：Damien 说 angel tar 的效果持续更久，唯一的坏处是会有几分钟像死了一样；但醒来时会觉得软软的、很舒服。

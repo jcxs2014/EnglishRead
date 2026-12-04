@@ -31,17 +31,17 @@ modified: "2026-12-04"
 **为什么这样写**：全章唯一有用的信息被塞在点烟动作之后。打火机先落桌、发出声音，把沉默填满，那句话才出来，读者和她一样被这半句拽住。「dipped」是口语的「走掉」，不是「失踪」，这个词本身带着女孩的判断：Shaina 是自己走的。「he knows that」把矛头指向那个被认定知情的人，也提醒读者这是旁人的转述。
 **读者视角提示**：这是本章唯一能写进时间线的线索：Shaina 离开当晚与「他」激烈争吵。记住它是二手说法：女孩讲的是那晚的争吵，不是 Shaina 现在的下落。
 
-> **原句 4:** "“You wouldn’t understand,” he says, catching her hand that’s still stained black with ink and taking a brief unimpressed look before dropping it. “You strike me as someone who would want to be found.”"
-**中文理解**：他说「你不会懂」，顺手抓住她还沾着黑墨的手，扫了一眼，不以为然地丢开，又说：你给我的感觉，是那种会想被找到的人。
-**关键词**：wouldn’t understand / stained black with ink / unimpressed / dropping it / want to be found
-**为什么这样写**：他先碰她的手，再评价她。沾墨的手指暴露了她一直在写，他看了一眼，不以为然地丢开，什么都没问。「You wouldn’t understand」把她划到外面；「want to be found」又把她翻了个面：她满城找失踪的人，他说她才是那个等着被找到的人。两句都不带威胁词，动作却全在他手里。
-**读者视角提示**：这个男孩没有名字，只留下一句判断。把「想被找到」记住：她在找别人，也在等别人来找她，这两种找法会在后面打架。
-
-> **原句 5:** "Caroline nods, murmurs a goodbye and turns away, teeth grinding that she got absolutely no good information from this exchange. Her fingernails bear into the slate journal cover as she bubbles with anger for not figuring out how to fit her questions into a conversation."
+> **原句 4:** "Caroline nods, murmurs a goodbye and turns away, teeth grinding that she got absolutely no good information from this exchange. Her fingernails bear into the slate journal cover as she bubbles with anger for not figuring out how to fit her questions into a conversation."
 **中文理解**：她点头、低声告别、转身，牙关咬紧——这一趟什么有用的都没问到。指甲掐进石板色的本子封面，她气自己没本事把准备好的问题塞进一场对话里。
 **关键词**：murmurs a goodbye / teeth grinding / no good information / fingernails / slate journal cover / fit her questions
 **为什么这样写**：失败被写成两个动作：咬牙和掐本子。她气的是「没把问题塞进对话」，不是「没得到答案」——问题本身没错，错在她不会聊。笔记本在这里从工具变成出气对象：她靠它记录世界，此刻只能掐它的封面。本章的调查线就收在这样一个空手而归的动作上。
 **读者视角提示**：记住「fit her questions into a conversation」这个说法：她的难处是会查不会问。后面她每次开口，都可以拿这句量一量。
+
+> **原句 5:** "“You wouldn’t understand,” he says, catching her hand that’s still stained black with ink and taking a brief unimpressed look before dropping it. “You strike me as someone who would want to be found.”"
+**中文理解**：他说「你不会懂」，顺手抓住她还沾着黑墨的手，扫了一眼，不以为然地丢开，又说：你给我的感觉，是那种会想被找到的人。
+**关键词**：wouldn’t understand / stained black with ink / unimpressed / dropping it / want to be found
+**为什么这样写**：他先碰她的手，再评价她。沾墨的手指暴露了她一直在写，他看了一眼，不以为然地丢开，什么都没问。「You wouldn’t understand」把她划到外面；「want to be found」又把她翻了个面：她满城找失踪的人，他说她才是那个等着被找到的人。两句都不带威胁词，动作却全在他手里。
+**读者视角提示**：这个男孩没有名字，只留下一句判断。把「想被找到」记住：她在找别人，也在等别人来找她，这两种找法会在后面打架。
 
 ## 本章词汇
 ### ⭐⭐⭐ 高级

@@ -31,17 +31,17 @@ modified: "2026-12-04"
 **为什么这样写**：最恐怖的地方在于动作被写成「soft」和「pat」：轻、随意、像长辈的安抚，而她的身体反应是 violent tremors。叙述者用「death and violation」给这个触碰定性，不留给读者误读的余地。Roger 同时把她母亲的情绪说成「a moment」，一句话里完成了对两个人的轻视。
 **读者视角提示**：这只手和这句「death and violation」是本章的界线：从此 Roger 不只是讨厌，而是危险。
 
-> **原句 4:** "It’s not that she wants to die, but getting close to it soothes her. If she can control one thing, it is that she can or cannot exist."
-**中文理解**：她并不是想死，只是靠近死亡能让她平静。如果说有一件事她还控制得了，那就是她可以选择存在，也可以选择不存在。
-**关键词**：not that she wants to die, getting close to it, soothes her, control one thing, can or cannot exist
-**为什么这样写**：作者先把「想死」否掉，再把「靠近边缘」解释成一种自我安抚：不是求死，是求一点主导权。这句话把她的行为从「危险」翻译成「她唯一还能做的决定」，读者因此既害怕又理解；「can or cannot exist」的并列，把生死写成一道她随时可以改的选项。
-**读者视角提示**：这句是理解她全书的钥匙：她反复靠近危险，不一定是在寻死，而是在确认自己还能选择。
-
-> **原句 5:** "She hates the journal. Hates herself for being a marker of a time bomb no one else cares about. She snatches the offending journal and rips pages from the middle outward, then attempts to tear apart the cover but only bends it."
+> **原句 4:** "She hates the journal. Hates herself for being a marker of a time bomb no one else cares about. She snatches the offending journal and rips pages from the middle outward, then attempts to tear apart the cover but only bends it."
 **中文理解**：她恨那本日记，也恨自己——恨自己像一枚没人关心的定时炸弹上的标记。她抓起那本碍眼的本子，从中间往外撕页，又想把封面撕开，却只把它掰弯。
 **关键词**：hates the journal, hates herself, marker of a time bomb, rips pages, only bends it
 **为什么这样写**：她把对自己的恨转嫁到日记上，因为日记就是她的记录、她的证据、她「一直在做点什么」的假象。撕页从中间往外，是破坏秩序的动作；封面撕不开、只能掰弯，则说明她连毁掉自己的能力都有限。这个失败的破坏动作，比彻底撕碎更让人难受。
 **读者视角提示**：日记后来会被粘好，但折痕还在；记住这个「撕不彻底」的细节，它对应她对自己的态度。
+
+> **原句 5:** "It’s not that she wants to die, but getting close to it soothes her. If she can control one thing, it is that she can or cannot exist."
+**中文理解**：她并不是想死，只是靠近死亡能让她平静。如果说有一件事她还控制得了，那就是她可以选择存在，也可以选择不存在。
+**关键词**：not that she wants to die, getting close to it, soothes her, control one thing, can or cannot exist
+**为什么这样写**：作者先把「想死」否掉，再把「靠近边缘」解释成一种自我安抚：不是求死，是求一点主导权。这句话把她的行为从「危险」翻译成「她唯一还能做的决定」，读者因此既害怕又理解；「can or cannot exist」的并列，把生死写成一道她随时可以改的选项。
+**读者视角提示**：这句是理解她全书的钥匙：她反复靠近危险，不一定是在寻死，而是在确认自己还能选择。
 
 > **原句 6:** "“I like you,” he says into the silence, “Even when you destroy things and look like you’re about to jettison yourself off the edge of a building.” Caroline shakes so badly the edges she’s holding go askew."
 **中文理解**：他在沉默里说喜欢她，即使她毁东西、看起来像是要从楼顶把自己扔下去。她抖得厉害，手里捏着的纸边都歪了。
