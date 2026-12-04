@@ -1,0 +1,55 @@
+{
+ "book": "tomorrow-is-a-new-day-by-jane-crane",
+ "chapter": "ch02",
+ "text": "notes/books/novels/tomorrow-is-a-new-day-by-jane-crane/text/ch02_chapter_2.txt",
+ "facts": [
+  {
+   "fact": "Faith 两年前拖着行李离开家，想去找一种有意义的生活，如今却回到父母家的厨房发呆。",
+   "anchor": "When she’d packed up her suitcase and left in search of what she’d hoped would be a meaningful life",
+   "start": 203,
+   "end": 302
+  },
+  {
+   "fact": "母亲 Maggie 一手拿花铲、一手抱着盆栽灌木从后门进来，邀 Faith 去花园帮忙。",
+   "anchor": "trowel in one hand, her face almost completely obscured by the potted shrub",
+   "start": 746,
+   "end": 821
+  },
+  {
+   "fact": "Faith 怕跟母亲在花园待久，因为她从小藏不住秘密，母亲一个眼神就能让她全招。",
+   "anchor": "Faith had never been able to keep a secret from her",
+   "start": 1849,
+   "end": 1900
+  },
+  {
+   "fact": "父亲拒绝给 Faith 工钱，理由是她白住、白吃，母亲还替她洗衣服。",
+   "anchor": "Yer living in my house, rent-free.",
+   "start": 2525,
+   "end": 2559
+  },
+  {
+   "fact": "祖父母在几个月内相继去世，给三姐妹每人留下两千英镑。",
+   "anchor": "left her and her sisters two thousand pounds each",
+   "start": 6021,
+   "end": 6070
+  },
+  {
+   "fact": "Faith 两周多前从巴厘岛回来，带回一包脏衣服和一个空账户。",
+   "anchor": "with a rucksack full of dirty laundry and an empty bank account",
+   "start": 5499,
+   "end": 5562
+  },
+  {
+   "fact": "Faith 一直把 Rob 当作万一失败时的后备计划，后来 Hope 和他在一起，这个计划落空。",
+   "anchor": "Faith had always thought that Rob would be her back-up plan",
+   "start": 6834,
+   "end": 6893
+  },
+  {
+   "fact": "Faith 眼中 Hope 是成功的零售经理，有车、有自己的公寓和男友，是唯一找到热情所在的姐妹。",
+   "anchor": "Hope was a successful retail manager, with a nice car, her own flat and a boyfriend.",
+   "start": 6466,
+   "end": 6550
+  }
+ ]
+}
