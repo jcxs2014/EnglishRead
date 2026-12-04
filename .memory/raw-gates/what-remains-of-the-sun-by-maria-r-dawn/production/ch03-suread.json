@@ -1,0 +1,55 @@
+{
+ "book": "what-remains-of-the-sun-by-maria-r-dawn",
+ "chapter": "ch03",
+ "text": "notes/books/novels/what-remains-of-the-sun-by-maria-r-dawn/text/ch03_3_chapter_three.txt",
+ "facts": [
+  {
+   "fact": "Draven 反复梦见夺取 Serpent 的那夜：Alokya 女王 Leona Asura 倒在雪中",
+   "anchor": "The golden glow of Leona Asura’s life dimmed when she collapsed in the snow",
+   "start": 180,
+   "end": 255
+  },
+  {
+   "fact": "Leona 的幻象让他看见 Caine，他松手放回她的命，并对 Valen 谎称幻象里是父亲",
+   "anchor": "“You,” Draven lied. “I saw you in her place.",
+   "start": 7852,
+   "end": 7896
+  },
+  {
+   "fact": "Valen 把 Serpent 递给 Draven 吞下，称他是第一个承受多位 Flare 之力的人",
+   "anchor": "“First to welcome the power of more than one Flare.”",
+   "start": 10856,
+   "end": 10908
+  },
+  {
+   "fact": "记忆中断，Draven 在 Coffers 中醒来，扯掉喉中导管、震碎灯罩",
+   "anchor": "His body lurched forward, slapping wet and heavy against a freezing surface.",
+   "start": 12722,
+   "end": 12798
+  },
+  {
+   "fact": "Kyer Toman 告知他：是父亲 Valen 把他放进 Coffers 的",
+   "anchor": "“You were put in the Coffers by your father.”",
+   "start": 17196,
+   "end": 17241
+  },
+  {
+   "fact": "Kyer 先说他杀了 Caine，随后纠正：是 Caine 杀了他",
+   "anchor": "“Caine killed you.”",
+   "start": 20066,
+   "end": 20085
+  },
+  {
+   "fact": "临终记忆：Caine 面无表情地把长柄刀捅进他左胸，他无力拔刀",
+   "anchor": "he met Caine’s blank face.",
+   "start": 21186,
+   "end": 21212
+  },
+  {
+   "fact": "体内 Serpent 把他救活，绿色野火般的力量太猛太快",
+   "anchor": "Then it ignited in a virid wildfire.",
+   "start": 21649,
+   "end": 21685
+  }
+ ]
+}
