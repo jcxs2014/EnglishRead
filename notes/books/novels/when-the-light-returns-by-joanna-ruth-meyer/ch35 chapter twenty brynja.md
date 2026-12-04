@@ -55,19 +55,19 @@ modified: "2026-12-04"
 **为什么这样写**：这一块把「请神」变成「威胁神」：她用姐妹关系做筹码。作者让 Green Lady 与 Gray Lady 成为姐妹，因为在这个世界里，生与死本来就是一家的两件事。而 Brynja 这句「你姐姐会来」是全书最像她哥哥的一句话——她也学会了拿关系做交易。
 **读者视角提示**：注意「你姐姐」：她自己也有一个哥哥，而她刚刚用同样的方式伤过他。
 
-> **原句 7:** "She kneels beside Malen as she knelt beside the plum tree. She puts one hand on Malen’s heart and the other on Malen’s shoulder and speaks words of life and growth and healing. The poison flower in Malen’s chest drops its petals. The vine retreats. The blood soaking her breastplate and her gown turns to apple peels that fall to the floor."
-
-**中文理解**：她在 Malen 身边跪下，像在梅子树边跪下那样。她把一只手放在 Malen 的心口，另一只放在肩上，说出生命、生长与疗愈的话。Malen 胸口的毒花落下花瓣，藤蔓退回去，浸透她胸甲与长裙的血变成了苹果皮，掉到地上。
-**关键词**：kneels beside Malen / as she knelt beside the plum tree / words of life and growth / drops its petals / the vine retreats / turns to apple peels
-**为什么这样写**：这一块的疗愈写得像园艺：花瓣落、藤退、血变苹果皮。作者用「苹果皮」这个意象把血替换成可以扔掉的东西，说明这位神的力量是把死亡改写成收成。而「像在梅子树边跪下那样」这句回指，把两个场景缝在一起：她救人和种树是同一个动作。
-**读者视角提示**：记住「苹果皮」：血没有消失，是被换成了别的东西。
-
-> **原句 8:** "Valrún watches from her chair, which is covered in a tangle of vines and poison flowers. An iron collar rests gingerly on her knees, and cupped in her hands is the Prism Stone. Fear and pain and horror twist inside me."
+> **原句 7:** "Valrún watches from her chair, which is covered in a tangle of vines and poison flowers. An iron collar rests gingerly on her knees, and cupped in her hands is the Prism Stone. Fear and pain and horror twist inside me."
 
 **中文理解**：Valrún 坐在椅子上看着，椅子已被藤蔓和毒花缠满。一只铁颈圈轻轻搁在她膝上，她手里捧着 Prism Stone。恐惧、疼痛与惊骇在她体内纠缠。
 **关键词**：Valrún watches from her chair / a tangle of vines and poison flowers / an iron collar / cupped in her hands is the Prism Stone / Fear and pain and horror
 **为什么这样写**：这一块把「猎人的准备」摆出来：椅子上有藤、有花、有颈圈、有石头——女王早就算好了这一步。作者让 Brynja 在此刻才看见，说明她一直被蒙在鼓里；而「恐惧、疼痛、惊骇」三个词并列，是她身体里同时发生的三件事。
 **读者视角提示**：注意「Prism Stone」：上一章她不看它，这一章它成了绑神的工具。
+
+> **原句 8:** "She kneels beside Malen as she knelt beside the plum tree. She puts one hand on Malen’s heart and the other on Malen’s shoulder and speaks words of life and growth and healing. The poison flower in Malen’s chest drops its petals. The vine retreats. The blood soaking her breastplate and her gown turns to apple peels that fall to the floor."
+
+**中文理解**：她在 Malen 身边跪下，像在李树边跪下那样。她把一只手放在 Malen 的心口，另一只放在肩上，说出生命、生长与疗愈的话。Malen 胸口的毒花落下花瓣，藤蔓退回去，浸透她胸甲与长裙的血变成了苹果皮，掉到地上。
+**关键词**：kneels beside Malen / as she knelt beside the plum tree / words of life and growth / drops its petals / the vine retreats / turns to apple peels
+**为什么这样写**：这一块的疗愈写得像园艺：花瓣落、藤退、血变苹果皮。作者用「苹果皮」这个意象把血替换成可以扔掉的东西，说明这位神的力量是把死亡改写成收成。而「像在李树边跪下那样」这句回指，把两个场景缝在一起：她救人和种树是同一个动作。
+**读者视角提示**：记住「苹果皮」：血没有消失，是被换成了别的东西。
 
 > **原句 9:** "My head is going fuzzy. My vision blears. I realize distantly that I am bleeding out. The Gray Lady will come for my soul soon."
 
