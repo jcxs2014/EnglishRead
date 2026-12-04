@@ -53,7 +53,7 @@ modified: "2026-12-04"
 > **原句 6:** "Aya blinked. “Oh, I understand the problem. How would you get around if you can’t see the colours? They aren’t on a spectrum that is visible to me.”"
 
 **中文理解**：她指出问题：舰内路标用的颜色对她的眼睛不可见；她不要人牵着走，直接要求换一套她能认的地标。
-**关键词**：visible to me / landmarks / new plan
+**关键词**：can’t see the colours / visible to me / get around
 **为什么这样写**：把「外星飞船」的陌生感落到一个具体障碍上——不是文化，是视觉光谱。她没有抱怨，只指出系统缺陷；Nemsara 承认自己没想到，这个承认让「照顾」变成了合作。
 **读者视角提示**：读者会喜欢这一幕：她的适应不是被动接受安排，而是让对方改系统。这是她在新环境里第一次立规矩。
 

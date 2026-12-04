@@ -74,7 +74,7 @@ modified: "2026-12-04"
 > **原句 9:** "Kazi patted her and held her against him. “Easy, Tiffany. Their own laws sentenced them. It wasn’t acceptable to them either.”"
 
 **中文理解**：Kazi 按住她、把她抱回怀里，说站方已经被他们自己的法律判过，那套结果连他们自己也不接受。
-**关键词**：Easy, Tiffany / their own laws / not acceptable to them either
+**关键词**：Easy, Tiffany / their own laws / wasn’t acceptable to them either
 **为什么这样写**：最高判官反过来劝住复仇者，说明「正义」在这个宇宙有边界；"their own laws" 让惩罚显得更狠——不是外来神罚，是他们自己的规矩。
 **读者视角提示**：读者会意外：最该暴怒的神却最冷静。这让 Kazi 不止是一个功能性的判官。
 

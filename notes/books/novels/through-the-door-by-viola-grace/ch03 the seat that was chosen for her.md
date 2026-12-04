@@ -64,14 +64,12 @@ modified: "2026-12-04"
 **为什么这样写**：先用 "I have one now" 把事实说定，再谈契约——顺序很重要：不是契约换来伴侣身份，而是先认下身份再给保障。问句 "Would you like" 把决定权递回她手里，正好接住上一场「别替我规定坐哪里」的爆发。
 **读者视角提示**：读者会警惕「契约」这个词——她上一份契约换来了四年囚禁。她自己也要求再想一天，这份警惕被写进了情节。
 
-> **原句 8:** "Finish your water and tea, and we will go see the stars.” Devran nodded.
+> **原句 8:** "“Finish your water and tea, and we will go see the stars.” Devran nodded."
 
-Aya looked at him, and he was serious, so she started chugging."
-
-**中文理解**：他让她把水与茶喝完，然后带她去看星星；她确认他是认真的，立刻大口灌完。
-**关键词**：see the stars / he was serious / started chugging
-**为什么这样写**：全章最重的愿望被放在最后，用一个滑稽的动作收尾——"started chugging" 把庄重的时刻拉回地面，也写出她的迫不及待。看星是她从末日以来唯一没被满足的事，前面所有规矩与眼泪都为这一句让路。
-**读者视角提示**：读者知道下一章会兑现这个愿望；这句的作用不是悬念，而是把「她被当作人对待」这件事落成一个具体的晚上。
+**中文理解**：他让她先把水和茶喝完，然后带她去看星星；说完点头，事情就这么定了。
+**关键词**：Finish your water and tea / see the stars / Devran nodded
+**为什么这样写**：全章最重的愿望被写成一句日常吩咐——先照顾身体，再给星空，顺序就是他的照顾方式；"Devran nodded" 三个词结束对话，不留讨论余地，也不容她推辞。
+**读者视角提示**：读者知道下一章会兑现这个愿望；这句的作用是允诺而不是悬念，节奏因此轻快。
 
 ## 本章词汇
 
