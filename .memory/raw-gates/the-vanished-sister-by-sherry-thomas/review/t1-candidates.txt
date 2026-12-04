@@ -1,0 +1,651 @@
+
+=== ①相对章号：37 行 ===
+00_情感节点.md:11 这个称呼在全书最后一章被 Penelope 还了回来；开篇的失去，成了结尾的和解。
+00_金句精选.md:281 **呼应关系**：与 ch22 的"half siblings"惊呼、ch29 的衬裙自白、ch31 的身世真相一起，构成最后一章的因果链。
+ch03 chapter two.md:14 **线索结构**：①七件钻石首饰——"诚意"贵得反常；②Penelope 与 Ash 的私下调查——家中早有人知道 Justina；③匿名信与打字机——Justina 近年仍在背后出手；④Charlotte 的"还没说完"——下一章的信息入
+ch03 chapter two.md:128 **读者视角提示**：这句话把本章的揭秘变成"上半场"。读下一章时，先问：她还没说的那部分，会不会改变 Joanna 对邀请的决定？
+ch06 chapter five.md:14 **线索结构**：①Mrs. Albright 的身份与 Mr. Carstairs 的殷勤——夫妻间的裂缝第一次露出来；②Rebecca 与 Reginald 的眼神与离席——另一条暗线；③祖父的牧师宅与"孤儿"处境——解释了 Justi
+ch07 chapter six.md:68 **读者视角提示**：四条花边与上一章的"第三个抽屉"接上了。记住"四"这个数字，下一块 Charlotte 会数出更关键的"二十三"。
+ch07 chapter six.md:164 **读者视角提示**：这句告别的分寸感，正是 Justina 的写法：她把最软的话放在最硬的安排后面。记住她说"不送"，下一章她是否出现，本身就是信息。
+ch08 chapter seven.md:56 **读者视角提示**：这段是本章的温柔处，也是伏笔：当一个人只剩"曾经"，另一个人就会拼命抓住那些地点和物件。下一章若有人回到这些地方，多半是在找那个人。
+ch08 chapter seven.md:116 **读者视角提示**：注意她第一反应是找 Ash 和 Charlotte，而不是自己冲下去。这个顺序说明她仍相信"他们能处理"，也为下一章的调查埋下起点。
+ch10 chapter nine.md:12 **情感弧线位置**：从恐惧转向抉择。前半章是线索的堆叠与猜疑，后半章是 Mrs. Watson 在"知道"与"不知道"之间做出选择。章末火车站的重逢把 Everett 推回舞台中央，也把"他是不是凶手"变成下一章的问题。
+ch10 chapter nine.md:152 **读者视角提示**：Charlotte 说"希望您准备好"，说明她心里已有某种判断。下一章开始，读者要留意她每一个"早就知道"的细节。
+ch14 chapter thirteen.md:18 **叙事手法**：本章把"认尸"写成一场身体反应戏：晕厥、冷汗、喝茶加酒。随后用管家、女仆两条证词补出 Mrs. Whitehill 的失踪经过与 Justina 的婚姻日常。结尾电报只用一句，把上一章的悬案转成下一章的行动。
+ch14 chapter thirteen.md:114 **为什么这样写**：全章以一句喊话收尾，句子短、感叹号重，把前面缓慢的认尸与问讯一下提速。`Taunton` 正是那张车票的目的地；`saw Mrs. Carstairs` 则把"她可能还活着"从猜测变成证词。作者不写 Charlotte
+ch14 chapter thirteen.md:116 **读者视角提示**：Taunton 这条线终于有了人证。下一章要问的是：那个人看见的，到底是 Justina，还是另一个穿得像她的人？
+ch15 chapter fourteen.md:102 **为什么这样写**：`de facto mistress` 是第一章用过的词，此刻由 Everett 口中说出，带着一种冷静的指认。`applied for a tour` 说明 Justina 是匿名去的，不是以亲戚身份。`younge
+ch15 chapter fourteen.md:152 **读者视角提示**：这句"首班车"是全章的落点：Mrs. Watson 想停下，Charlotte 却带她上路。下一章的场景会从 High Burrow 换到 Shropshire。
+ch16 chapter fifteen.md:42 **为什么这样写**：`not that ... but rather that` 是精确的归因：她没有变，是处境变了。`thrown out to sea` 接着上一章的航海意象，把一个情绪状态写成失舵漂流。`her sister's a
+ch17 chapter sixteen.md:140 **读者视角提示**：Miss Osmond 的这个猜测，很可能就是下一章调查的方向。注意她用的是"请求"，而不是"秘密"：她知道有件事被托付，但不知道内容。
+ch19 chapter eighteen.md:140 **读者视角提示**：Chester Broadfield 重新成为嫌疑对象。下一章要看的，是他那几天到底在哪里。
+ch20 chapter nineteen.md:128 **读者视角提示**：这句停在自责上，不给答案。下一章要查的，是"原因"与"凶手"之间的距离。
+ch20 chapter nineteen.md:166 黏土与石楠把 Broadfield 放到 Devon，Red Schooner 的化名把他钉在日期上；他承认与 Emaline 的旧情与通信，却坚称母亲不知情——最后他自问"如果都是我的错呢"，把凶手与起因分开，也把悬念留到下一章。
+ch21 chapter twenty.md:140 **读者视角提示**：这段是 Emaline 的证词核心：Chester 期待的是"挨骂"，不是"继承"。下一章会用别的方式检验这句话。
+ch22 chapter twenty-one.md:140 **读者视角提示**：这是全书最大的身世炸弹：Rebecca 与 Reginald 若是同父异母，他们的感情、婚姻与家族关系全部要重算。下一章必须解释这句话是谁说的、依据是什么。
+ch24 chapter twenty-three.md:68 **读者视角提示**：这句话是本章的推理枢纽。下一章若有人提到某位医生，这条线就会接上。
+ch24 chapter twenty-three.md:128 **读者视角提示**：这条街的距离是本章最重要的物证。Eddington 与 Broadfield 的关系，下一章必须解释。
+ch24 chapter twenty-three.md:164 **读者视角提示**：邮局这条线会带来下一章的关键信息。Arbuthnot 去取信，等于替读者打开另一封信。
+ch25 chapter twenty-four.md:14 **线索结构**：①Whitehill 的预防措施——她知道自己可能被杀；②Mrs. Osmond 的忏悔——Justina 的旧罪；③阿托品与"红如甜菜、干如骨头、盲如蝙蝠、热如野兔"——中毒症状；④Whitehill 的三周期限——杀人
+ch25 chapter twenty-four.md:140 **读者视角提示**：这封信念完，Justina 的动机就成立了。但注意：Whitehill 的 P.S. 又让"杀她"变得不划算——这是下一章要解的矛盾。
+ch25 chapter twenty-four.md:152 **读者视角提示**：这句 P.S. 是理解整个案子的钥匙：如果 Whitehill 死了，真相会自动曝光，Justina 杀她反而会毁掉自己和孩子。那么，谁还有动机杀 Whitehill？下一章要回答的正是这个问题。
+ch26 chapter twenty-five.md:176 **读者视角提示**：这句是本章对 Everett 的最终判断：他可能是共谋，但不留证据。下一章要看他如何面对警方。
+ch27 chapter twenty-six.md:30 **为什么这样写**：`At least` 是先给自己一点安慰：监视还没暴露。`didn't appear to suspect` 是判断，`or he wouldn't have returned` 是推论——回到同一家旅馆，说明他不知道
+ch27 chapter twenty-six.md:56 **读者视角提示**：这个假设很关键：如果 Everett 早就知道妻子杀过人，他的"爱"就可能是恐惧。下一章他的行为会检验这一点。
+ch27 chapter twenty-six.md:114 **为什么这样写**：全章最后一句只有九个词，没有动词的修饰，没有情绪，像一份验尸记录。`dead from a bullet to the temple` 把一个人的结局压缩成一条信息。前面所有的铺垫、监视、推理，都在这一句前停下。作者不
+ch27 chapter twenty-six.md:116 **读者视角提示**：太阳穴中弹最常见于自杀，但也可能是近距离他杀。下一章必须回答：枪是谁的、室内有没有挣扎、Everett 在哪里。
+ch28 chapter twenty-seven.md:128 **读者视角提示**：Everett 说"几小时前还活着"，这句话可以被两个方向使用：证明他最后见到她，或证明她在他离开后才死。下一章要查的，是这几小时里发生了什么。
+ch29 chapter twenty-eight.md:92 **读者视角提示**：这段解释了为什么警方不能逮捕 Everett：不是不知道，而是无法证明。下一章的关键就是"如何让证据成立"。
+ch29 chapter twenty-eight.md:128 **读者视角提示**：Everett 没有被捕，但也没有自由。下一章他可能会利用这个空隙做些什么。
+
+=== ②绝对断言：67 行 ===
+00_情感节点.md:7 1866 年，Joanna 在摇篮边看着女儿 Penelope。她即将住进公爵的庄园，代价是孩子不能同住；姐姐 Justina 带来一个"体面"的方案——把 Penelope 说成表兄的遗孤。Joanna 接受了，因为她没有别的选择。全章最
+00_情感节点.md:15 1890 年，Justina 到 Sans Souci 登门。她道歉、送礼、邀请，临走时承认妹妹"做得很好，证明我错了"。这是全章唯一一次正面评价，也是最像结案陈词的一句。
+00_情感节点.md:23 High Burrow 的深夜，姐妹俩在花园里谈 Justina 的婚姻。Justina 承认丈夫从未爱过自己，却在告别前说出全章最软的一句话。同一章早些时候，Mr. Carstairs 的一首歌把 Mrs. Watson 带回四十年前的牧
+00_情感节点.md:99 开篇她最后一次说"Mamma is coming"，结尾 Penelope 叫她"Mamma"。全书用三十二章，把一个被体面夺走的称呼还了回来。
+00_概述.md:5 1866 年，还是年轻情妇的 Joanna Redmayne 在摇篮边看着女儿 Penelope，泪流满面。公爵即将把她接进 Eastleigh Park，代价是孩子不能同住；她的姐姐 Justina 忽然来访，带来一个"体面"的方案：把 
+00_概述.md:19 **二、姐妹：选择的人生与无法切断的过去。** Joanna 与 Justina 一个登台、一个嫁人，走了两条相反的路，却始终被少女时代的同一座花园绑在一起。Justina 的"我多爱你，Jo"与 Joanna 的"最后一次说 Mamma"
+00_金句精选.md:21 **上下文**：Justina 走后，Joanna 在窗边回想这场对话，第一次怀疑威胁的主意出自姐姐本人。
+00_金句精选.md:31 **上下文**：1890 年，Justina 到 Sans Souci 登门，第一次为当年的威胁道歉。
+00_金句精选.md:83 **上下文**：花园夜谈，Justina 在承认丈夫从未爱过自己之后，对妹妹说出这句话。
+00_金句精选.md:165 **上下文**：Everett 透露 Justina 曾匿名参观 Eastleigh Park，却从未告诉妹妹。
+ch01 prologue.md:10 **一句话概括**：1866 年，做了公爵情妇的 Joanna 即将住进 Eastleigh Park，代价是把私生女 Penelope 寄养在几英里外；十四年未见的姐姐 Justina 忽然来访，带来丈夫的条件——把 Penelope 说
+ch01 prologue.md:110 **中文理解**："来了！"她允许自己最后一次这样说。"我的宝贝，Mamma 来了。"
+ch01 prologue.md:112 **关键词**：`permitted herself`（允许自己）、`for the very last time`（最后一次）、`Mamma`（妈妈）
+ch01 prologue.md:116 **读者视角提示**：注意叙述者没有写 Joanna 是否哭。这一块只有动作和称呼，读者若想补上她的表情，只能自己从"最后一次"里读出来。
+ch01 prologue.md:154 1866 年，Joanna 为了住进公爵的庄园，接受了把亲生女儿 Penelope 说成表兄遗孤的安排；姐姐 Justina 的来访既带来礼物，也带来一句提醒——母女俩的安稳全系于公爵的相信，而她最后一次自称 Mamma，是在把女儿让给另一
+ch02 chapter one.md:14 **线索结构**：①High Burrow 与 Carstairs 家；②Philana Newell 与 Carstairs 小儿子的订婚；③Justina 的道歉与邀请；④"从未被自己的孩子叫过母亲"这一旧伤；⑤Justina 临走时的
+ch02 chapter one.md:128 **读者视角提示**：这句 `Brava` 要留到后面再读。它是全章唯一一次正面评价，也是最像结案陈词的一句。
+ch04 chapter three.md:16 **人物弧线**：Charlotte 第一次在众人面前露出"怕说出口"的神情，也第一次承认手段用尽；Livia 从旁听者变成最急切的追问者；Lord Ingram 在谈到兄长时仍保持冷静，只在提到 Bancroft 低估女人时露出判断；Mr
+ch04 chapter three.md:102 **为什么这样写**：Charlotte 的回答没有一点缓冲：先重复问题的严重性，再给出"没有"。`neutralize` 是军事词，说明她把这当成一场对抗；`privy to a scandal of equal magnitude` 则
+ch04 chapter three.md:128 **读者视角提示**：这是全书第一次让 Charlotte 的"计算"停下来。记住这个停顿，它比任何告白都更能说明两人的关系。
+ch05 chapter four.md:16 **人物弧线**：Livia 从旁观者变成情报员：她开始用写信的方式替 Charlotte 记录每个人的破绽。Rebecca 第一次露出伤口；Emaline 第一次显出婚姻的阴影；Mrs. Carstairs 的完美形象则因凌晨的行踪出现第
+ch05 chapter four.md:54 **为什么这样写**：`regal` 与 `overbearing` 之间的分寸，是 Justina 最厉害的地方：她有威仪，却不压人，所以更难防。`if I were ignorant` 是假设句，等于承认那封信是她唯一的抗体。`ding
+ch06 chapter five.md:16 **人物弧线**：Justina 的形象被过去补全：她曾真心计划与妹妹合伙开寄宿舍，也曾真心被拒绝所伤。Joanna 则第一次承认，姐姐的狠话其实救过她——她后来对钱财的谨慎，来自那些话。
+ch06 chapter five.md:68 **读者视角提示**：这段解释了 Justina 的执念。一个连花园都不属于自己的女孩，长大后会把"体面"当成唯一能抓住的房产。
+ch06 chapter five.md:104 **读者视角提示**：这段话让后面的拒绝变得沉重。Joanna 拒绝的不只是工作，是姐姐递过来的、唯一一条两个人一起走的路。
+ch07 chapter six.md:10 **一句话概括**：Lord Ingram 在 High Burrow 收到 Gables 挖出的"罗马修容套件"，又在门外听见 Reginald 与 Emaline 的争吵。Livia 与他在图书室第三只抽屉里找到四条刺绣花边；Charl
+ch07 chapter six.md:14 **线索结构**：①罗马修容套件与刺绣花边——二十三图案的字母密码；②Mr. Carstairs 对 Mrs. Albright 的公开殷勤——是旧情还是对妻子的警告；③Reginald、Emaline、Rebecca 的三角——Emali
+ch07 chapter six.md:66 **为什么这样写**：`made quick work of the locks` 把撬锁写得像日常手艺，说明两人不是第一次。前两只抽屉的"空"很重要：它们证明这里没有文件，也把读者的注意力引向第三只。`tiny one on an occ
+ch07 chapter six.md:202 Lord Ingram 与 Livia 在 High Burrow 找到带二十三个图案的刺绣密码，Charlotte 认出那是去掉 z/x/q 的字母表；而 Mrs. Watson 在花园夜谈里听到姐姐最坦白的话——丈夫从未爱过她，她只爱过
+ch09 chapter eight.md:74 **中文理解**：她曾是个心不在焉的孩子，从不细看家里人。而且她是妹妹。她从未给 Justina 洗澡或穿衣。
+ch11 chapter ten.md:14 **线索结构**：①溺水与死前骨折——死因与坠落方式；②死后伤与海水——尸体在水中漂了很久；③发际线与耳洞——Everett 的辨认依据；④十五年前的离家——Justina 有"出走"前科；⑤Mrs. Albright 的挡箭牌说——婚姻里
+ch11 chapter ten.md:56 **读者视角提示**：把这条时间线记牢。后面每个人说"我最后一次见到她"时，都要拿它来对。
+ch11 chapter ten.md:86 **中文理解**："我有，虽然可能不在 High Burrow。但 Mrs. Carstairs 额头的形状，她的女仆应该很容易替您核实，警探。还有，这个女人没有耳洞。我们婚后我每年至少给妻子买一次新耳环，她总是立刻就戴上。"
+ch12 chapter eleven.md:62 **中文理解**：我不想让妻子意识到，在我们婚姻的所有年月里，我从未真正在意过别人。所以我写信给 Mrs. Albright，安排她住在 High Burrow 附近，然后邀请她参加我们的聚会，等等。
+ch12 chapter eleven.md:136 **关键词**：`glanced`（看了一眼）、`beckoned`（招手示意）、`whispered`（低声说）、`never answered`（从未回答）
+ch13 chapter twelve.md:104 **读者视角提示**：注意这是第二次用"发际线"否掉尸体身份。第一次是 Everett，第二次是女仆。两个独立证人给出同一结论，可信度就不同了。
+ch14 chapter thirteen.md:32 **读者视角提示**：这是全书第一次确认死者的真实身份。记住 Mrs. Whitehill 这个名字，她的死与 Justina 的失踪从此绑在一起。
+ch14 chapter thirteen.md:74 **中文理解**：她能告诉调查者的、也许唯一有价值的事是：虽然 Mrs. Carstairs 有些衣物不见了，但她带到 High Burrow 的旅行提包全都还在——这让 Dawkins 纳闷，那些衣服是怎么被带走的。
+ch14 chapter thirteen.md:86 **中文理解**：他们在伦敦每天一起散步，在乡下一天两次。我见过一些先生，在人前对妻子百般体贴，回家就变得不耐烦、爱发脾气。Mr. Carstairs 不是这样。他对她说话总是轻声细语、恭恭敬敬，总是考虑她的意见。
+ch14 chapter thirteen.md:154 尸体被确认为 Mrs. Whitehill——她带着一封"十日内未归便转交儿子"的密封信来到 Devon，信却在七天后失踪；Dawkins 的证词补出 Justina 失踪衣物与留存提包的矛盾，也留下她温柔注视婚纱的一幕；而 Taunton
+ch15 chapter fourteen.md:16 **人物弧线**：Mrs. Watson 第一次主动选择"不再追"，也第一次承认自己需要一份新的"职业"来填补姐姐留下的空洞；Charlotte 从"受托查案"变成"主动查另一案"；Everett 从冷静的丈夫变成烧裙子的男人，露出暴力的一
+ch15 chapter fourteen.md:80 **读者视角提示**：这段是 Mrs. Watson 的第一次"侦探式"推理。她不是在替姐姐辩护，而是在指出：Justina 想让别人知道她是自己走的。
+ch16 chapter fifteen.md:26 **中文理解**：和 Mrs. Watson 相处久了，很难不深深欣赏她的温暖、慷慨与好脾气。让 Treadles 印象很深的是：她其实是个习惯性担忧的人，可私下的忧虑从未明显压住她的精神。
+ch17 chapter sixteen.md:26 **中文理解**：她一定是忘了自己是谁：一个无可救药地共情、无穷无尽地好奇的人，总是对别人的生活感兴趣，尤其是当其中有一丝盛大恋情的影子时。
+ch17 chapter sixteen.md:68 **读者视角提示**：空白信封说明对方熟悉房间的摆设。能从容替换镇纸的人，多半不是第一次进这间屋子。
+ch17 chapter sixteen.md:138 **为什么这样写**：`You—` 的停顿是意识突然接通的声音；`my goodness` 是她自己都被这个念头吓到。`might have made` 用虚拟语气，说明她并不确定母亲提过什么，只知道那是一件"托付"。这句问话把两条线——W
+ch18 chapter seventeen.md:10 **一句话概括**：Lord Ingram 在 Eastleigh Park 陪孩子，Carlisle 问他是否会有继母；随后他拜访老特工 Mr. Gregory，得知 Gregory 参加过 Ludlow 的基督教妇女大会，并在石桥边遇到
+ch18 chapter seventeen.md:14 **线索结构**：①Carlisle 的"继母"问题——Lord Ingram 与 Charlotte 的关系；②Gregory 在 Ludlow 遇到 Whitehill——"私奔"假设有了具体对象；③旅行标签与阿尔卑斯——Whitehi
+ch18 chapter seventeen.md:178 Gregory 在 Ludlow 遇到一位酷似 Whitehill 的女士，她问起旅行标签、向往阿尔卑斯，却从未提到 Devon；这条线索让"私奔"假设更具体，也让她的转向更蹊跷。另一边，Livia 与 Stephen 查"Tobias H
+ch20 chapter nineteen.md:90 **为什么这样写**：四个 `better-` 排比，把 Reginald 的优势列成一份清单，语气越快越显得自卑。`foolishly thought` 是事后的自我审判；`loved Emaline more` 是他唯一能拿出的筹码，却
+ch22 chapter twenty-one.md:26 **中文理解**：他只能希望，Emaline Carstairs 与 Chester Broadfield 若能渡过眼前的难关，会永远记得此刻他们多么信任、多么看重彼此，而不要退回那些第一次让他们失去对方的习惯与脾性。
+ch25 chapter twenty-four.md:86 **中文理解**：我最后一次从病房门口看见 Reverend Robinson 时，所有窗帘都拉着挡光，可我仍能看见他脸涨得通红——红如甜菜——我当时以为那是高烧所致——热如野兔。
+ch25 chapter twenty-four.md:116 **读者视角提示**：这段是 Justina 唯一一次"示弱"：她承认自己知道那些信的存在。她烧掉的是 Osmond 写给情人的信，也是她自己丈夫的秘密。
+ch26 chapter twenty-five.md:10 **一句话概括**：Rebecca 写信给 Aunt Watson：Reggie 告诉她，母亲说她是 Everett 的亲生女儿，因此两人是同父异母兄妹；Everett 却发誓自己初婚从未不忠，Rebecca 是婚生子女，两人毫无血缘。Mr
+ch26 chapter twenty-five.md:54 **为什么这样写**：`halfway to the Devon coast` 让时间过去很久，`before I realized` 说明她是事后才发现自己在念。`repeating incessantly` 是创伤后的失神：话不是她说出
+ch26 chapter twenty-five.md:62 **中文理解**："我不知道你母亲为什么对 Reggie 说那种话。我可以告诉你——我以性命发誓——我在第一段婚姻里从未不忠。亲爱的 Rebecca，你是你父母神圣婚姻的产物，不是一段龌龊私情的结果。"
+ch26 chapter twenty-five.md:78 **为什么这样写**：`had no wise interpretation` 先承认自己无法解释，`for some reason, she believed` 再给出一个直觉判断。`cleanly and adroitly` 与 `to
+ch27 chapter twenty-six.md:92 **读者视角提示**：这条裙子是 Justina 的最后一次"出场"。记住它的颜色，后面确认身份时会用到。
+ch30 chapter twenty-nine.md:10 **一句话概括**：去 Warthorpe House 的火车上，Charlotte 一边看《泰晤士报》等 Justina 的回信，一边想着案子结束后的散步。到了 Warthorpe，工人们拆开 Justina 亲手砌的砖墙与铁门，地牢却是
+ch31 chapter thirty.md:16 **人物弧线**：Everett 从"嫌疑人"变成"坦白的操控者"，但他只遗憾、不悔改；Mrs. Watson 从恨他变成厌他，也第一次承认姐姐的罪；Justina 在死后被重新理解：她杀人、撒谎，也保护了儿子。
+ch31 chapter thirty.md:56 **读者视角提示**：相册是 Everett 唯一一次不以操控为目的的举动。它是否可信，要看他后面说了什么。
+ch31 chapter thirty.md:68 **读者视角提示**：Justina 的爱一直存在，只是被体面与恐惧压住了。这张小像是她留给妹妹的唯一证据。
+ch31 chapter thirty.md:138 **为什么这样写**：`I almost forgot` 是一个可怕的坦白：改变两个人一生的要求，他差点忘了。`I can no longer remember why` 说明当年的残忍只是顺手，不是深思。`Justina did not 
+ch32 chapter thirty-one.md:78 **为什么这样写**：`maybe they'd struck a bargain` 是 Rebecca 的怀疑：医生的诊断可能是配合。`broken heart` 是一个体面的死因，`atropine drops` 却戳破它。`he ch
+ch32 chapter thirty-one.md:80 **读者视角提示**：Everett 的死是他最后一次操控：用与受害者相同的死法，把自己写成悲剧的一部分。
+ch32 chapter thirty-one.md:90 **为什么这样写**：`fitting, but scarcely a just one` 是全书对 Everett 之死的判词：死法相称，正义缺席。`full and sumptuous` 写他一生的享受，`only the loss o
+ch32 chapter thirty-one.md:122 **中文理解**："我这一辈子都觉得自己有点不对劲，"他告诉她。"我想现在我终于知道为什么了。而且我觉得，第一次，我可以对自己说：也许这不全是我一个人的错。很多是我的——太多了——但不是全部。"
+
+=== ③年龄数字：220 行 ===
+00_情感节点.md:3 > 按时间线排列的 10 个情感节点，覆盖 1866 年序章与 1890 年主线。引语均取自章节精读中已过门禁的原文。
+00_情感节点.md:29 爱是真的，无能也是真的；这一夜之后，姐妹再没有第二次这样的谈话。
+00_情感节点.md:79 前一句是 Reggie 的自白，后一句是 Chester Broadfield 早先的自责：两个年轻人都曾被怀疑是凶手，最后发现自己是"起因"而不是"凶手"。全书的悲剧感正来自这种责任错位。
+00_情感节点.md:89 他的死让故事收束，却没有带来正义；三条人命在他的账本上只是"附带成本"。
+00_概述.md:7 二十多年后，1890 年 8 月，Joanna 已是 Mrs. Watson——陆军军医的遗孀，与 Charlotte Holmes（化名 Sherlock Holmes 的合伙人）在北德文郡度假。帆船经过 High Burrow 时，崖上
+00_概述.md:9 Charlotte 查出另一条线：三年前有人以"Alain de Lacey"之名写信给 Justina，揭穿 Sherlock Holmes 其实是 Charlotte Holmes，并威胁要毁掉 Mrs. Watson 的体面。写信的机
+00_概述.md:25 **Mrs. Watson（Joanna Redmayne）**：从 1866 年被迫放弃母亲身份的情妇，到 1890 年能开枪拦人的调查者，再到最后向女儿坦白、听见一声"Mamma"的母亲。她一生都在用体面换安全，最后发现真正让她安稳的，
+00_概述.md:37 **Rebecca Wellesley 与 Reginald Carstairs**：两个被身世谎言困住的人。Rebecca 的骄傲、Reggie 的沉默，都是同一个谎言的产物；他们最终没有成为恋人，却各自学会了承担。
+00_概述.md:41 全书 32 章：ch01 为 1866 年序章，ch02–ch32 为 1890 年的主线。叙事在 Mrs. Watson、Livia、Lord Ingram、Charlotte 之间切换；中段以 Livia 的书信与 Charlotte 
+00_金句精选.md:3 > 全书 32 章的引语精选，共 30 条。每条标明章号，引语均为章节精读中已过门禁的原文。
+00_金句精选.md:11 **上下文**：1866 年，Justina 到访，转达丈夫 Everett 的条件：Joanna 必须把私生女说成表兄的遗孤。
+00_金句精选.md:71 **中文理解**：一曲终了，Mrs. Watson 才惊觉：她刚才没有在想 Justina、Miss Charlotte，也没想任何与 High Burrow 之行目的有关的事。她回到了将近四十年前祖父牧师宅的客厅，想起自己在小键琴上弹出同
+00_金句精选.md:155 **上下文**：女仆 Dawkins 回忆 Justina 在衣帽间温柔注视第二件婚纱。
+00_金句精选.md:177 **为什么重要**：这句话替一个五十七岁的女人争回了恋爱的资格，也让她的死不只是命案，而是被剥夺的第二次机会。
+00_金句精选.md:219 **呼应关系**：与 ch22 Rebecca 的"我把他当兄弟"、ch30 Reggie 的自白一起，把三个人的婚姻悲剧扣在一起。
+00_金句精选.md:261 **呼应关系**：与 ch26 还原的"推尸上缆车"、ch30 Warthorpe 的空地牢形成两条"处理尸体"的平行线。
+ch01 prologue.md:14 **线索结构**：三条线在这里埋下。第一是名分：公爵尚未签字的 settlement、两个长子逼出的"不婚承诺"，构成 Joanna 的全部筹码与软肋。第二是 Justina 的来访：她提出 Cousin Gordon 遗孤的方案，又替丈夫
+ch01 prologue.md:42 **为什么这样写**：一句话把两条人生并排摆出：舞台梦没有实现，另一种"职业"却成功了。`enviable` 像一面镜子——在旁人眼里这是艳羡，叙述者却不替 Joanna 判断值不值。`de facto` 尤其冷：头衔没有，实权先到。`sp
+ch01 prologue.md:50 **中文理解**：可这个机会和所有机会一样带着代价：Penelope 不会在那里。她将和保姆住在几英里外的小屋，Joanna 一天能见孩子一小时就算走运。
+ch01 prologue.md:52 **关键词**：`came with a cost`（附带代价）、`lodge`（寄住）、`several miles away`（几英里外）、`be lucky if`（能……就算幸运）
+ch01 prologue.md:54 **为什么这样写**：`as all opportunities did` 是一句人生总结，说得太平静，反而显出 Joanna 早已习惯用亲情换生活。`several miles away` 与 `an hour a day` 都是可以量化
+ch01 prologue.md:56 **读者视角提示**：记住"一小时"这个数字。本章后面 Joanna 对名分的执念，根子就在这里：她已经在用时间换安稳，若连"母亲"这个身份也失去，代价就再没有地方可以收回。
+ch01 prologue.md:66 **为什么这样写**：这段把决裂写成一次"冷静的执法"。`not ... hysterics` 先排除情绪，让下一句的 `cool` 更硬；`eminently respectable` 里的 `eminently` 既是程度副词，也是立场
+ch02 chapter one.md:10 **一句话概括**：1890 年 8 月，Mrs. Watson（Joanna）与 Charlotte、Olivia、Lord Ingram、Marbleton 及女儿 Penelope 在北德文郡海岸度假；她发现崖上拿望远镜窥视的女人是十
+ch02 chapter one.md:38 **中文理解**：这就像过去三年的生活：自从 Miss Charlotte 智胜 Moriarty 之后，负责"Sherlock Holmes 咨询侦探"业务的两个女人过上了大致顺风顺水的日子。
+ch02 chapter one.md:42 **为什么这样写**：把生活的平稳比作航行，是这一章最坦白的预告——`smooth sailing` 四个字同时说了现在和将来：海面越平，读者越知道后面有风。`operations` 是生意词，提醒读者 Sherlock Holmes 不是
+ch02 chapter one.md:44 **读者视角提示**：注意"三年"这个时长。它说明平静已经维持得够久，久到足以让所有人放松警惕。
+ch02 chapter one.md:166 1890 年的北德文郡海面上，Mrs. Watson 与亲友享受着三年来的平静，却在崖上发现姐姐 Justina 的窥视；Justina 登门为当年的威胁道歉，同时以"表兄 Gordon 之女"的名义邀请 Joanna 与 Penelope
+ch03 chapter two.md:10 **一句话概括**：Charlotte 让 Mrs. Watson 向 Justina 索要"诚意的凭证"，Justina 随即送来一套七件钻石首饰。更衣时 Penelope 坦白：她与 Lord Ingram 多年前就查到家谱，知道 Mr
+ch03 chapter two.md:18 **叙事手法**：两场室内戏——更衣室的母女对话与晚餐桌的揭秘——把大量信息放进对白。叙述只负责 Joanna 的身体反应（握紧发刷、推远酒杯），让读者的判断始终跟着她的情绪走。
+ch03 chapter two.md:74 **中文理解**：Justina 的"诚意证明"在晚饭前不久送到：一整套七件钻石首饰——一条三层项链，大得像胸甲，两只手镯、一枚胸针、一对耳环，还有一顶配得上王族公主的冠冕。
+ch03 chapter two.md:98 **中文理解**：可在两次出行之间，我独自在伦敦，就是那段时间，我——或者说 Sherlock Holmes——收到了一封匿名信。信里告诉 Sherlock Holmes：18 Upper Baker Street 的房东是一名前女演员，并
+ch03 chapter two.md:166 Justina 用一套七件钻石首饰证明"诚意"，Penelope 则坦白自己与 Lord Ingram 早已知道这位姨母的存在；晚餐桌上 Charlotte 揭出匿名信与打字机，证明 Justina 近年仍在暗中诋毁 Mrs. Watson
+ch04 chapter three.md:10 **一句话概括**：晚餐桌上，Charlotte 背出一封三年前写给 Mrs. Carstairs 的信，署名 Alain de Lacey——信里揭穿 Sherlock Holmes 并不存在，真正的侦探是 Charlotte Holme
+ch04 chapter three.md:14 **线索结构**：①匿名信与打字机——与 Bancroft 的旧机器同源；②Bancroft 已死、打字女人已死——线索断了，但动机留下；③Mrs. Carstairs 三年按兵不动、如今送钻石——她要的东西比钻石值钱；④Charlotte
+ch04 chapter three.md:26 **中文理解**：那么，亲爱的夫人，您也许想知道：Sherlock Holmes 并不存在；充当他的神谕与全权使者的"妹妹"，正是 Sir Henry Holmes 的女儿 Charlotte Holmes——一年前因与有妇之夫的不端且毫无
+ch04 chapter three.md:50 **中文理解**："我认出了打出这封信的打字机，"Charlotte 说，"它和三年前我们收到的 Lord Bancroft 那些便条所用的是同一台。"
+ch04 chapter three.md:54 **为什么这样写**：`recognized` 说明 Charlotte 对物证有记忆——她不是凭推理，而是凭亲眼见过的机器。`the same one` 把两起相隔三年的事件钉在一起：写信的人换了署名，机器没有换。这个发现把"Mrs. C
+ch04 chapter three.md:56 **读者视角提示**：记住"三年前"和"同一台机器"。后面所有人对动机的推断，都建立在这个物证上。
+ch04 chapter three.md:74 **中文理解**：三年前他低估了 Holmes，这一次他也可能低估了 Mrs. Carstairs。他推断：既然两姐妹疏远，Mrs. Carstairs 会乐于看 Mrs. Watson 身败名裂。但即便 Mrs. Carstairs 有过
+ch04 chapter three.md:78 **为什么这样写**：`underestimated` 重复两次，把 Bancroft 的失败归到一个性格缺陷上：他总把女人算得比实际简单。`go up in flames` 是极重的比喻，说明在 Bancroft 的算盘里，Joanna 
+ch04 chapter three.md:90 **为什么这样写**：`shrugged` 先给了一个无所谓的动作，接着却是全章最锋利的一句判断。`a fistful of diamonds` 把七件套首饰降格成"一把"——不是不贵，而是相对于她真正想要的东西不够贵。这句话把读者的注意力
+ch04 chapter three.md:110 **中文理解**："而且那栋别墅附带很多蜂箱——我们可以卖自己产的蜂蜜。'Granny Holmes 的蜜蜂花蜜'这个名字你觉得如何？我有足够的钱一次买下它，我们三个——你、我、Bernadine——就永远有屋顶遮头。"
+ch04 chapter three.md:114 **为什么这样写**：在讨论身败名裂之后，Charlotte 突然谈蜂蜜品牌，语气像在安排一次乡间退休。`Granny Holmes’s Apian Nectar` 这个商标名既滑稽又心酸——她把"Holmes"这个姓氏从侦探招牌改成蜂蜜牌
+ch04 chapter three.md:126 **为什么这样写**：全章最后一句话只有六个词，却把前面所有的紧张按了下去。前面 Lord Ingram 问"要不要现在关窗"，她答"要"，读者以为这只是一个生活细节；"failed" 才揭出两人都忘了。窗口在整章里一直是边界——望得见 H
+ch04 chapter three.md:166 Charlotte 当众背出三年前那封揭穿 Sherlock Holmes 身份、威胁 Mrs. Watson 体面的信，并认出它与 Lord Bancroft 的旧便条同机打出；在承认没有反制 Mrs. Carstairs 的手段后，她已
+ch05 chapter four.md:10 **一句话概括**：Livia 陪 Mrs. Newell 住进 High Burrow，替 Mrs. Watson 充当"道德支援"。她见识了 Carstairs 一家的排场与人物：和气的老 Carstairs、心不在焉的继承人 Regi
+ch05 chapter four.md:14 **线索结构**：①Rebecca 的恨意——"她毁了我的人生与尊严"指的是谁；②第三名撬锁者——连开三个抽屉，在找什么；③Emaline 的"不快乐"与"空虚的眼神"；④Mrs. Carstairs 天亮前从崖上回来——她在见谁、做什么。
+ch05 chapter four.md:62 **中文理解**：Mrs. Wellesley 是 Mrs. Carstairs 初婚所生的女儿，不如母亲美，却自有引人之处：她很高，在别的女士面前显得突兀，可她带着一种我羡慕的笃定承受这份身高。不过她的神情既阴郁又有些生硬。Mrs. Ne
+ch05 chapter four.md:68 **读者视角提示**：记住"十个月"。一个刚丧夫的女人，住在母亲的大宅里，对"她毁了我的人生"这句话会有多重，后面自有分晓。
+ch05 chapter four.md:74 **中文理解**：隔开阅读角与图书室其余部分的书架背板挡住了视线，可那两个人互相称对方为 Rebecca 和 Reggie——Mrs. Wellesley 与 Reginald Carstairs。Mrs. Wellesley 越来越激动。
+ch05 chapter four.md:92 **读者视角提示**：这个人和 Rebecca 姐弟不是一伙：他们刚走，此人才来。记住"三个抽屉"这个数字，它说明对方在按顺序确认某样东西。
+ch05 chapter four.md:154 Livia 住进 High Burrow，替 Mrs. Watson 观察 Carstairs 一家：她被宅子的气派与主人的礼遇打动，也在图书室听见 Rebecca 的恨意、撞见第三名撬锁者，又在清晨看见 Mrs. Carstairs 五点
+ch06 chapter five.md:12 **情感弧线位置**：两条线交叉——High Burrow 里的暗流（Mrs. Albright 的到来）与 Joanna 记忆里的旧伤（姐妹决裂）。前者的紧张靠眼神和语气传达，后者的痛靠一整段少女时代的对话重演。章末两线并到一句警告上。
+ch06 chapter five.md:30 **为什么这样写**：`gaze held` 是两个动作之间的停顿，也是全段的重心：他们没有说话，却比周围所有人更像一对。`veiled intensity` 把感情写成被遮住的光——不是没有，而是不能明说。紧接着用儿子与未婚妻的"没有"来
+ch06 chapter five.md:86 **中文理解**：Justina 继续说：第一年只给我四十镑，若留下来，之后每年五十镑。雇主供吃住，我还能挑她不要的衣服。五年下来，加上圣诞赏钱之类，我能攒下两百五十镑。
+ch06 chapter five.md:98 **中文理解**：Jo，如果你也找到类似的职位，我们每年就能存下一百镑。到我三十岁，我们就能开一间供年轻女子住的寄宿舍。到那时，我们就是自己的主人。
+ch06 chapter five.md:102 **为什么这样写**：`we` 出现了三次，这是全段最动人的地方：Justina 把妹妹算进了自己的未来，连"三十岁"这种人生节点都替两个人一起定了。`lodging house` 不是一个浪漫的梦想，而是一门能让她不再寄人篱下的生意。`o
+ch06 chapter five.md:114 **为什么这样写**：`we’ll no longer be sisters` 是判决，后面三句是执行细则：不探望、不接待、不通信，一层层把关系切干净。`impeccably` 比她从前说的 `eminently` 更绝对——不是"很体面"
+ch07 chapter six.md:12 **情感弧线位置**：调查线与情感线交叉最深的一章。前半章是密码、抽屉、偷听与野餐，后半章转入花园夜谈——从"姐姐是敌人"一路走到"姐姐也是一个不被爱的人"。章末的告别把两人几十年的距离压缩成一句"thank you for still g
+ch07 chapter six.md:42 **为什么这样写**：三个 `I wish` 排比，一句比一句更伤：第一句是日常的失望，第二句是承认自己曾把婚姻当成神迹，第三句把丈夫的求婚还原成"满足父母条件"。`a sign from above` 与 `requirements` 并
+ch07 chapter six.md:62 **中文理解**：Lord Ingram 很快撬开了锁。两只书桌抽屉里只有空白信纸、新笔尖之类。第三只抽屉在一条小边几上，很小，我们在里面找到四条刺绣花边。
+ch07 chapter six.md:74 **中文理解**："四条缎带，每条的花样都不同，"她过了一会儿说，"每个花样里有二十三个小图案，按完全相同的顺序重复三次。你想的是不是我想的，Ash？"
+ch07 chapter six.md:80 **读者视角提示**：二十三这个数字是本章的钥匙。英文有二十六个字母，去掉三个不常用的，正好二十三。
+ch07 chapter six.md:86 **中文理解**："不过我在想，每个花样里的二十三个图案，会不会代表字母表——减去 z、x、q 之后的字母表。"
+ch07 chapter six.md:90 **为什么这样写**：这句话把上一块的数字谜底揭开：二十三个图案对应二十三个字母。`say` 让语气显得随意，仿佛是顺口一猜，其实是一个精确的排除法——z、x、q 是英文里最少用的三个字母。Charlotte 与 Ingram 几乎同时想到
+ch07 chapter six.md:92 **读者视角提示**：记住这套密码的规则。后面若再出现刺绣、图案、二十三个一组的东西，它可能不是装饰，而是信。
+ch07 chapter six.md:110 **中文理解**：一曲终了，Mrs. Watson 才惊觉：她刚才没有在想 Justina、Miss Charlotte，也没想任何与 High Burrow 之行目的有关的事。她回到了将近四十年前祖父牧师宅的客厅，想起自己在小键琴上弹出同
+ch07 chapter six.md:114 **为什么这样写**：`startled to realize` 写出"忘记目的"的瞬间——她被一首歌带走了。`spinet` 是旧式乐器，`parlor` 是旧宅的房间，两个词把时间推回四十年前。`belting out` 有不顾一切的劲
+ch08 chapter seven.md:38 **中文理解**：这位亲爱的男人想了一分钟才回答。"我不怀念他后来变成的那个腐败又怨毒的人，但偶尔会惋惜他曾经是的那个人。或者至少，是我曾经相信的那个人。"
+ch08 chapter seven.md:50 **中文理解**：也许有时候，维系两个人的就只是他们曾经对彼此意味着什么。她想到 Justina，就总会想起祖父的花园、牧师宅的餐厅；正如 Lord Ingram 永远无法把 Lord Bancroft 与童年那套带给他欢乐的模型铁路分开，
+ch08 chapter seven.md:54 **为什么这样写**：`Maybe` 开头是一句试探性的总结，随后用两个人的记忆作证：Joanna 的记忆是花园与餐厅，Ingram 的记忆是模型铁路与绘画课。`could never separate` 说明这些画面已经和那个人绑死，恨也
+ch08 chapter seven.md:62 **中文理解**：她确信，Mrs. Carstairs 一年三百六十五天都能把每件事做得精致漂亮，连汗都不会出，更别说晕倒。她多半是因为丈夫陪 Mrs. Albright 回家了才躺到床上——谁知道那两人到了相对私密的地方会做出什么。
+ch08 chapter seven.md:78 **为什么这样写**：`infrared light` 是个很现代的比喻，放在维多利亚背景里显得突兀，却正好说明这是 Livia 作为小说家的想象，不是证据。`her storyteller's soul running away with
+ch08 chapter seven.md:80 **读者视角提示**：这段话要当"Livia 的脑内小剧场"读，不是事实。但它提醒读者：Rebecca 的丈夫死了十个月，这条线不会白给。
+ch09 chapter eight.md:18 **叙事手法**：感官层层加码——先写脚与丝袜，再写手背的咬痕，最后才写脸；每一步都先给局部，再让读者自己拼。Charlotte 的检查与警长的问话构成程序线，Mrs. Watson 的生理反应构成情绪线，两条线交替推进。
+ch09 chapter eight.md:30 **为什么这样写**：`That had to be it` 是自我说服的开头，`had to be` 重复两次，说明她越想越不肯接受眼前。`undertow` 把睡眠写成海：表面平静，底下有把人往下拖的力量。`treacherous` 更
+ch10 chapter nine.md:18 **叙事手法**：三场戏——海边询问（信息密集）、Sans Souci 晚餐（心理交锋）、Ilfracombe 车站（人物登场）。每场都以对话推进，叙述只在 Mrs. Watson 的身体感受上停留（心跳、酒味、听力）。
+ch10 chapter nine.md:26 **中文理解**：可那封信已经是一天多以前的了，而 Livia 没有忘记 1886 年 12 月那个寒冷的早晨。前一晚他们还在梦想一起去 Andalusia；可太阳再次升起时，他就从她的生活里消失了。只因为 Moriarty 的一条消息。
+ch10 chapter nine.md:30 **为什么这样写**：`more than a day old` 是理性的计算，`had not forgotten` 是情感的账本，一句里同时有侦探和恋人。`dreamed of traveling to Andalusia` 写得越具体
+ch10 chapter nine.md:102 **为什么这样写**：`I did not want my sister to be dead` 先把最直白的话说出来，没有任何修饰。`all for` 是口语，带着一股突然的袒护；`something better` 与 `somethi
+ch10 chapter nine.md:114 **为什么这样写**：三个 `What if` 一句比一句可怕：先是她早有准备，再是告别是认真的，最后是她安排了自己的"意外"。`midnight stroll` 这个说法很轻，正好反衬 `unfortunate accident` 的重。
+ch10 chapter nine.md:116 **读者视角提示**：这三个假设中只要有一个成立，Justina 的"逃走"就不是简单的离家。记住它们，后面验尸与时间线会逐条对照。
+ch11 chapter ten.md:10 **一句话概括**：验尸官 Merriweather 确认死者死于溺亡，身上的割伤与啃食痕迹都是死后造成的；肺部是海水，且死亡时间可能早于 Justina 失踪。Everett Carstairs 在警局坚称死者不是妻子：发际线不对，死者也
+ch11 chapter ten.md:50 **中文理解**：尸体昨天早晨被发现，而三天前的 Justina Carstairs 还活得好好的。那天正是 Mrs. Watson、Lord Ingram 与 Mrs. Albright 抵达 High Burrow 的日子。
+ch11 chapter ten.md:54 **为什么这样写**：`very much alive and well` 是对"死亡时间"最直接的反驳：三天前她还活着。`That would have been the day` 把时间锚到另一个事件上——读者由此得到一条清晰的时间线：
+ch11 chapter ten.md:74 **中文理解**：死者的命运很不幸，我也很难仔细看她。但她的额头形状不对——我是说发际线的形状。我和妻子隔着餐桌坐过几千次。我认得她的发际线——里面那个女人没有同样平直的发际线，也没有同样高贵的额头。
+ch11 chapter ten.md:76 **关键词**：`forehead`（额头）、`hairline`（发际线）、`noble`（高贵的）、`thousands of times`（几千次）
+ch11 chapter ten.md:114 **为什么这样写**：`did not fall into her lap` 否掉"靠丈夫"的解释，`fought for` 把 Justina 写成主动的斗士。`won all the praise` 连续两个"赢得"类动词，语气越来越肯
+ch11 chapter ten.md:122 **中文理解**：大约十五年前，有过一次，她离开 Noble House，没给任何人留话。那是一月，家里没有客人。我告诉孩子们和资深仆人们，她去看她妹妹了——
+ch11 chapter ten.md:128 **读者视角提示**：这句谎话很重要：十五年前他替妻子编的借口，正是"去看她妹妹"。如今姐妹关系成了案情核心，这个旧借口就有了新的重量。
+ch11 chapter ten.md:190 验尸报告确认溺亡与生前骨折，却无法排除死者是 Justina；Everett 以发际线与耳洞为由坚称死者不是妻子，并坦白十五年前的旧出走与"用 Mrs. Albright 当挡箭牌"的婚姻算计——最后一句"因为我爱她"，把案情变成了夫妻之间
+ch12 chapter eleven.md:78 **为什么这样写**：两个 `thrilled` 一句比一句强，把"妻子嫉妒"当成一场成功的实验。`locked herself in` 在他听来是胜利的信号；`wasn't anywhere in the house` 更让他确信她赌气出
+ch12 chapter eleven.md:92 **读者视角提示**：Cordelia 的自我怀疑与 Justina 的处境形成对照：两个女人都带着"财产/身份"进入婚姻，也都被丈夫用某种方式衡量。
+ch12 chapter eleven.md:104 **读者视角提示**：这段是本章最具体的现场证词。记住"图书室窗户"和"女人惊叫"两个要素，后面所有时间线都要与它对表。
+ch12 chapter eleven.md:138 **为什么这样写**：`glanced` 与 `beckoned` 是两个很小的动作，却把审讯的权力关系翻了过来：名义上警探主导，实际关键提示来自旁听的 Charlotte。`whispered in his ear` 说明这句话不能公开说
+ch13 chapter twelve.md:78 **为什么这样写**：`would have made ... weep with joy` 先把 bracelet 的价值抬到普通人的尺度，`But he was not wrong` 再把它放回 Justina 的尺度。同一件东西，在两
+ch13 chapter twelve.md:86 **中文理解**："我也想看尸体，警探。Dawkins 只跟了我母亲两年，可我做她的女儿做了一辈子。"
+ch13 chapter twelve.md:88 **关键词**：`see the body`（看尸体）、`only in the past two years`（只有过去两年）、`my entire life`（一辈子）
+ch13 chapter twelve.md:90 **为什么这样写**：`too` 说明她不是被要求来的，而是主动要求。`only in the past two years` 与 `my entire life` 形成对比：女仆的资格是两年，女儿的资格是一生。这句话既是亲情的声明，也是辨
+ch13 chapter twelve.md:122 **中文理解**：Charlie 比我们小五岁，可 Reggie 和我同岁。我们小时候形影不离，今天他仍是我最亲密的朋友。我为什么不能跟他说说心里的事？
+ch13 chapter twelve.md:126 **为什么这样写**：`Charlie is five years younger` 是在划定关系图：三个人里，她和 Reggie 才是同龄的一对。`constant companions` 与 `dearest friend` 把这段继兄
+ch13 chapter twelve.md:128 **读者视角提示**：这段解释了 Reginald 对 Rebecca 的注视，也解释了 Emaline 的痛苦。三个人从小一起长大，婚姻却把其中两个绑成了夫妻。
+ch14 chapter thirteen.md:10 **一句话概括**：一名来自 Shropshire 的年轻人 Chester Broadfield 前来认尸，凭母亲右肘内侧三颗呈等边三角形排列的红痣，确认死者是 Mrs. Whitehill。她生前留下密封信，嘱咐管家若十日内未归便转交儿
+ch14 chapter thirteen.md:28 **关键词**：`trio`（三个一组）、`moles`（痣）、`inside of her right elbow`（右肘内侧）、`equilateral triangle`（等边三角形）
+ch14 chapter thirteen.md:50 **中文理解**：更不寻常的是，她出发前在床头柜上留了一封密封的信，并嘱咐管家 Mrs. Hawthorn：若她十天内没有回来，就把信转交给 Mr. Broadfield。
+ch14 chapter thirteen.md:62 **中文理解**：七天过去了。第二天早晨，Mrs. Hawthorn 进 Mrs. Whitehill 的卧室打扫时，发现那封密封信不见了。这可吓坏了这位尽责的管家——女主人不在的日子里，她每天都给房间通风。
+ch14 chapter thirteen.md:64 **关键词**：`seven days passed`（七天过去）、`dust`（除尘）、`sealed note was gone`（密封信不见了）、`aired out`（通风）
+ch14 chapter thirteen.md:66 **为什么这样写**：`Seven days passed` 先把时间推到"十天"期限之内，制造紧迫感。`dust` 是个日常动作，却正好撞见异常。`aired out the room daily` 是管家的尽责证明，也排除"房间久无人进
+ch14 chapter thirteen.md:68 **读者视角提示**：信在七天后消失，而 Mrs. Whitehill 的十天期限未到。拿走信的人知道期限，也知道信的存在。
+ch14 chapter thirteen.md:90 **为什么这样写**：`every day ... twice a day` 是频率，也是证据：这不是做给外人看的偶尔殷勤。`solicitous ... but at home ... impatient and petulant` 把常
+ch15 chapter fourteen.md:18 **叙事手法**：本章由三段场景拼成——海港闲谈（Livia 线）、High Burrow 通报（Mrs. Watson 线）、Sans Souci 夜晚（Charlotte 线）。每段都以对话推进，最后用"首班车"把三条线收在同一行动上。
+ch15 chapter fourteen.md:44 **读者视角提示**：雨前、月光、往高地走——三个要素组成一条时间线。后面若有人说"那晚一直在房里"，这条线就能拆穿他。
+ch15 chapter fourteen.md:50 **中文理解**：运气真好，她们在车站外遇到一个六十多岁、卖姜啤酒的男人。一位美貌女士曾托他去买一张去伦敦的车票，给的小费多到他拿去赌了四十八小时，摊位差点被一个卖鸟蛤的新人抢走。
+ch15 chapter fourteen.md:74 **中文理解**：Justina 两次让别人替她买票——表面上看，这些是躲藏的动作。可我觉得，如果她亲自走到售票窗口买票，反而不会那么容易被记住。许多售票员几乎不抬头。
+ch15 chapter fourteen.md:114 **为什么这样写**：`lies of omission` 是很精确的伦理判断：Justina 没有说假话，只是没说。`Could she still` 重复两次，把怀疑指向两个层次：她说的话、她说的爱。最后直接引用那句告白，让读者也一起动
+ch15 chapter fourteen.md:150 **为什么这样写**：`Very good, ma'am` 是仆从式的应答，Charlotte 常用它来表示"我听见了，也答应了"。`settled a warm hand over` 是一个极轻的动作，却比任何安慰都实在。最后 `firs
+ch16 chapter fifteen.md:10 **一句话概括**：Treadles 与 Mrs. Watson、Miss Holmes 来到 Shropshire 的 Boxton-on-Mure，拜访 Mrs. Whitehill 的管家 Mrs. Hawthorn。管家纠正了 Br
+ch16 chapter fifteen.md:50 **中文理解**：她有一双大而微凸的眼睛、一个长鼻子、两片宽而薄的嘴唇。可她比这些描述所暗示的要迷人得多。画家捕捉到一丝笑意和她眼里的光，仿佛她随时会从画布上走下来，和每位客人热情握手。
+ch16 chapter fifteen.md:78 **为什么这样写**：`slight correction` 说得客气，内容却把儿子的全部证词降了级。`does—did not` 的时态修正很细：她先说"现在不了解"，又改成"过去也不了解"，等于说母子疏远不是一天两天。`I'm afra
+ch16 chapter fifteen.md:86 **中文理解**：八年前 Mr. Whitehill 去世后，Mrs. Whitehill 和我每年至少出门度假两次。她离家在外时非常自在。可 Mr. Broadfield 当年的大旅行却过得很艰难。
+ch16 chapter fifteen.md:88 **关键词**：`passed away`（去世）、`at least twice a year`（每年至少两次）、`at ease`（自在）、`grand tour`（欧陆大旅行）
+ch16 chapter fifteen.md:116 **读者视角提示**：管家在替主人争取"仍有恋爱资格"的体面。这句话让 Mrs. Whitehill 的死不只是命案，也是一个女人被剥夺的第二次机会。
+ch17 chapter sixteen.md:74 **中文理解**：可她走后的第二天，我进来给房间通风时，发现一只红漆盒子不见了。我擦过它很多次。盒子上雕着贝壳和花，大约有我两只手合起来那么大，八英寸深。
+ch17 chapter sixteen.md:86 **中文理解**：他想起来了：回程时，在离 Boxton 一英里的地方，他遇到一个骑马离开的人。他觉得奇怪吗？他确实觉得奇怪，可说实话，在乡下总能遇到很多怪人。
+ch17 chapter sixteen.md:98 **中文理解**："那晚我头痛，喝了一小杯鸦片酊助眠。"她呻吟了一声。"第二天我醒得很晚，还恶心得厉害——这就是我几乎不碰它的原因。我一夜什么也没听见。"
+ch17 chapter sixteen.md:110 **中文理解**："是的，Mrs. Whitehill 在我母亲去世前两天来过，"Miss Osmond 小声回答。"可我不知道母亲为什么请她来。那天我也不舒服，待在房里，没有见到她。"
+ch18 chapter seventeen.md:12 **情感弧线位置**：这一章把"私人生活"与"案情"并置：Lord Ingram 与孩子的对话是温柔的，与 Gregory 的谈话却把 Whitehill 的死亡推向更深的谜；Livia 与 Stephen 的约会甜而轻，结尾却撞上 Reb
+ch18 chapter seventeen.md:18 **叙事手法**：双线并行——Eastleigh Park 的乡间线与伦敦的都市线。前者用对话与回忆，后者用行动与偶遇。两条线在"Sherlock Holmes"这个名字上交汇：一边是 Lord Ingram 替 Holmes 打听，一边是
+ch18 chapter seventeen.md:26 **中文理解**：三年前，Holmes 租下这座小屋作为藏身之处，几个月不露面——她从那里成功伏击了前来进行一年一度复活节探访的他。
+ch18 chapter seventeen.md:28 **关键词**：`lodge`（小屋、猎屋）、`hiding place`（藏身之处）、`ambushed`（伏击）、`annual`（一年一度的）
+ch18 chapter seventeen.md:38 **中文理解**：离婚后那阵子，Lord Ingram 一直以为儿子会问这个问题；可三年过去，这个问题真的来了，还是让他一惊。"我想不会——至少近期不会。"
+ch18 chapter seventeen.md:42 **为什么这样写**：`had expected ... but now ... startled him` 是时间的反讽：他准备好的答案，在三年后才被问起，反而失去了准备。`in the wake of his divorce` 说明孩子
+ch18 chapter seventeen.md:50 **中文理解**：两个男人对视了一眼。Mr. Gregory 是个男女通吃的传奇浪子，如今混在一群敬畏上帝的女士中间，被当作晚年的结婚对象来打量——这其中的讽刺与好笑，怎么形容都不为过。
+ch18 chapter seventeen.md:62 **中文理解**：可她确实符合你给的外貌描述，虽然我会把她的年龄说得更接近四十八岁，而不是五十七岁。她说她住得离 Ludlow 只有十五英里。这听起来对吗？
+ch18 chapter seventeen.md:64 **关键词**：`physical description`（外貌描述）、`closer to`（更接近）、`fifteen miles`（十五英里）、`sound about correct`（听起来差不多吧）
+ch18 chapter seventeen.md:66 **为什么这样写**：`did meet` 的 `did` 是强调：虽然年龄对不上，外貌却对得上。`closer to forty-eight` 是一个重要的偏差——Whitehill 五十七岁，但看起来年轻得多，说明她保养得好，也说明 G
+ch18 chapter seventeen.md:110 **中文理解**：他们相识于第一张公园长椅，在他被 Moriarty 囚禁后又在第二张长椅上重逢。那次野餐则发生在她今年春天访问 Delos 的最后一天，只有他们两个人，和整片被反复盗掘的古典文明山坡。
+ch18 chapter seventeen.md:114 **为什么这样写**：三张照片对应三段关系史：相识、重逢、共处。`reunited ... after his imprisonment` 把最黑暗的一段压进一个从句，轻描淡写。`much plundered classical civil
+ch19 chapter eighteen.md:30 **为什么这样写**：四个名字一字排开，先把家族结构交代清楚。`always been close` 说明 Charlotte 与 Olivia 是一对，`looked after Bernadine` 则把第三个人放进来。`with ki
+ch19 chapter eighteen.md:42 **为什么这样写**：`instructive` 是 Charlotte 的评价方式：她不评判对错，只看这个人能教什么。`Livia cared so much` 与 `My mother, too` 把两个亲人放进同一类，`Henriet
+ch19 chapter eighteen.md:50 **中文理解**：她什么也没说——Amadea 从来不是爱吐露心事的人——可她确实很突然地改了我的计划。她周二晚上到 Ludlow，本打算住到周六、大会结束后的第二天，四晚都住我家。可住到一半，她告诉我她改主意了，要提前一天回家。
+ch19 chapter eighteen.md:66 **为什么这样写**：三个词构成一条情绪曲线：`distracted` → `tense, even fretful` → `anticipatory`。`even` 表示递进：不只是紧张，还烦躁。`anticipatory` 是全段的落点
+ch19 chapter eighteen.md:68 **读者视角提示**：把这条情绪曲线与管家的证词对上：管家也说她出发前"紧张又兴奋"。两个独立证人用了同一组词，可信度很高。
+ch20 chapter nineteen.md:32 **读者视角提示**：这是本章的破案起点。记住"黏土"与"石楠"两个词，它们是 Charlotte 把 Broadfield 放进 Devon 的钥匙。
+ch20 chapter nineteen.md:66 **为什么这样写**：`Allow me to assure you, miss` 是旧式绅士的措辞，先把"体面"摆在前面。`strictly chaperoned` 是在替 Emaline 的清誉作证——他宁可自己显得拘谨，也不让她被议论
+ch20 chapter nineteen.md:98 **中文理解**：她选择了他。那是一次可怕的打击。可她婚后两个月，我写信给她，因为我真的相信我们永远是彼此生命的一部分——哪怕我现在只是个远方的朋友。
+ch20 chapter nineteen.md:102 **为什么这样写**：`She chose him` 三个词，短得像判决。`terrible blow` 是他少有的直白情绪。`But` 之后立刻转折：他不能娶她，却不肯退出她的生活。`part of each other's lives`
+ch20 chapter nineteen.md:126 **为什么这样写**：全章最后一句只有七个词，却把前面所有的辩解都推翻了。`after all` 说明他一直在抵抗这个念头，最后还是没挡住。`my fault` 不是法律上的认罪，而是道德上的自责——他不知道自己是否杀了母亲，但他知道自己可
+ch21 chapter twenty.md:32 **读者视角提示**：这间客厅是全书最重要的舞台之一。注意它的"男性化"只是布景，真正的主人是两个女人。
+ch21 chapter twenty.md:110 **中文理解**："三个晚上。可我们只是说话，甚至没谈我的困境。"Emaline Carstairs 紧绷的表情柔和了一点。"我已经忘了被人全神贯注对待是什么感觉，忘了不必在别人心里排遥远的第二是什么滋味。"
+ch21 chapter twenty.md:112 **关键词**：`predicament`（困境）、`undivided attention`（全神贯注）、`distant second place`（遥远的第二位）、`esteem`（尊重、看重）
+ch22 chapter twenty-one.md:14 **线索结构**：①刺绣——High Burrow 无人做针线，花纹缎带的来源成谜；②Cromer→Combe Martin——Treadles 的口误传播理论；③珠宝与情妇——Rebecca 的私人委托；④15 年前的失踪——Justin
+ch22 chapter twenty-one.md:16 **人物弧线**：Rebecca 从"黑衣寡妇"变成"有账要算的女人"，她的恨意有了具体对象；Lord Ingram 在她面前放下戒备，两个婚姻失败者短暂地彼此理解；Livia 从送信人变成关键见证者。
+ch22 chapter twenty-one.md:18 **叙事手法**：三场戏——卧室偷听、客厅会面、门外偷听——全部以"听"为核心。Lord Ingram 在卧室听 Emaline，Livia 在马车外听 Rebecca，读者则通过他们的耳朵拼出真相。章末的惊呼是全书最典型的 cliffha
+ch22 chapter twenty-one.md:32 **读者视角提示**：这段是 Lord Ingram 的投射。他自己失去过婚姻，所以特别清楚"习惯"比"意外"更能拆散两个人。
+ch22 chapter twenty-one.md:54 **为什么这样写**：`a shove ... a stumble ... the next thing he knew` 三个短句把一场死亡写成几秒钟的意外。`shove` 有故意，`stumble` 又像失手，两个词之间的模糊正是这段推
+ch22 chapter twenty-one.md:86 **中文理解**：每年结婚纪念日他都给我买珠宝——当然，用的是我的钱。他挑，我付账。我戴过一两次之后，他据说是把它们放进银行的保险箱。
+ch22 chapter twenty-one.md:98 **中文理解**："如果我下得了手开枪打她，几年前就干了。"
+ch22 chapter twenty-one.md:100 **关键词**：`had it in me`（有那个胆量/狠劲）、`shoot`（开枪）、`years ago`（几年前）
+ch22 chapter twenty-one.md:114 **为什么这样写**：`both ... and` 把两种痛苦叠在一起：监狱是没有自由，战场是没有安全。`barely escaped` 说明她不是离婚，而是逃生；`with my sanity intact` 则承认差一点就疯了。这句与 
+ch22 chapter twenty-one.md:138 **为什么这样写**：三句话一句比一句短，一句比一句否认：先问定义，再否定事实，最后否定父亲的身份。`Papa` 是亲昵的称呼，`actual father` 却是法律/血缘的词，两个词放在一起，正好说明她一直以为的"父亲"可能不是生父。这
+ch23 chapter twenty-two.md:50 **中文理解**：直到十四十五年前，他开始向 Lady Vardon 献殷勤。Lady Vardon 心花怒放，完全藏不住对这段暧昧的兴奋。可同样突然地，她移居百慕大，Mr. Carstairs 又变回无可指摘的丈夫——转变快得连目睹这场公
+ch23 chapter twenty-two.md:54 **为什么这样写**：`until ... that is` 是一个补充说明，把"完美丈夫"的时间线切开一个口子。`all aflutter` 写 Lady Vardon 的失态，`unimpeachable` 写 Carstairs 的迅
+ch23 chapter twenty-two.md:56 **读者视角提示**：这段与"十五年前 Justina 离家一周"的时间重合。Carstairs 的旧情不是凶案，但它是理解这对夫妻的钥匙。
+ch23 chapter twenty-two.md:74 **中文理解**：我不知道那会是她的最后几年——我确信我们还有时间。时间足够我找到一个好妻子，做我们之间的桥梁。时间足够让我不只把她当母亲，而是把她当成一个人人都爱的女人。
+ch23 chapter twenty-two.md:76 **关键词**：`convinced`（确信）、`liaison`（联络人、桥梁）、`beloved`（被爱的）、`final years`（最后几年）
+ch23 chapter twenty-two.md:78 **为什么这样写**：`I had no idea` 与 `I was convinced` 是一组自我谴责：他不是没时间，而是以为有时间。`Time enough` 重复两次，每一次都在列一个未完成的计划：找妻子、重新认识母亲。`not 
+ch23 chapter twenty-two.md:122 **中文理解**：五年前的 Mrs. Whitehill 告诉儿子：他和世人都以为是他父亲的 Reverend Broadfield，其实并不是他的生父。婚后几年，Reverend Broadfield 遭遇了一次不幸的损伤。他知道妻子多么
+ch23 chapter twenty-two.md:128 **读者视角提示**：这封信解释了 Broadfield 的身世，也解释了 Whitehill 为何对儿子心存愧疚。它与 Rebecca 的身世形成对照：两个家庭都在"父亲"这个词上藏了秘密。
+ch24 chapter twenty-three.md:10 **一句话概括**：Arbuthnot 把 Whitehill 的提包送到旅店，Treadles 答应对信中私事保密。众人读信后，Charlotte 提出新方向：查当年为 Reverend Broadfield 诊治的医生，因为 White
+ch24 chapter twenty-three.md:14 **线索结构**：①Reverend Broadfield 的医生——Whitehill 密信的可能指向；②老先生 Eddington——与 Broadfield 同区，且案发时在桥边；③红漆盒暗格——Whitehill 藏得最深的不是情书
+ch24 chapter twenty-three.md:56 **读者视角提示**：这位医生是本章的新目标。若 Whitehill 在信里让儿子去找他，偷信者也可能去找他——两条线会在医生那里交汇。
+ch24 chapter twenty-three.md:74 **中文理解**：我们攒了二十三年才买下这个地方，当时它破败不堪。为了把旅店修得结实漂亮，我们差点累断了腰。活儿永远干不完。可它仍然是我们的梦想成真。
+ch24 chapter twenty-three.md:78 **为什么这样写**：`twenty-three years` 是一个具体到年的数字，说明这不是一时冲动。`dilapidated heap` 与 `dream come true` 是同一件事的两面：破房子是梦想的原料。`nearly r
+ch24 chapter twenty-three.md:110 **中文理解**：十一点过一点。我记得清楚，因为我告诉他午餐会供应什么，他说听起来都很好吃——可之后我就没再见到他，直到第二天早上十点左右，他来还钥匙。
+ch24 chapter twenty-three.md:122 **中文理解**：Treadles 看了 Charlotte 与 Mrs. Watson 一眼，把地图铺在桌上，指出东北角远处的 Chamberlain Street，然后手指滑过两条街，点了点。"这里是 Equerry Street，住着
+ch24 chapter twenty-three.md:126 **为什么这样写**：`With a look at` 先建立三个人的默契，`laid the map down` 把推理变成可见的动作。`two streets over` 是关键距离：不是同一个地址，但近到可以步行。`resides` 
+ch24 chapter twenty-three.md:150 **为什么这样写**：`hadn't read a great deal` 先降低预期，`but` 再给出三重评价：不适、心跳、好笑。三个形容词互相矛盾，却正好写出读私密情书的真实反应——既尴尬，又被文字的力量击中。`feat of ima
+ch24 chapter twenty-three.md:162 **为什么这样写**：`yet another favor` 承认他们已经欠了人情，`first thing tomorrow morning` 则给出紧迫感。两个问句都很客气，却把行动定死：明天一早，邮局。Charlotte 不解释原因，
+ch24 chapter twenty-three.md:202 Arbuthnot 交出 Whitehill 的提包，信中没有线索，却让 Charlotte 盯上了 Reverend Broadfield 的医生；旅店女主人补出"老先生 Eddington"与 Broadfield 只隔两条街，暗格里 
+ch25 chapter twenty-four.md:78 **为什么这样写**：`Thank goodness ... thank goodness` 重复两次，语气像是松了一口气，可读者越读越冷：如果 Justina 当时在场救了丈夫，那后来丈夫的死又怎么解释？`threw away the c
+ch25 chapter twenty-four.md:102 **为什么这样写**：三个问句都是虚拟语气，每一句都在惩罚自己。`had I been a more dutiful cousin` 是条件，`approached his bed` 是她没做的动作。`dilated pupils` 与 `
+ch26 chapter twenty-five.md:86 **中文理解**：Mrs. Albright 租的宅子在 Lynton 镇西半英里处，坐落在悬崖的肩部。小小的锻铁门刚够马车通过。门顶上用镀金字母写着"Villa Inglese"，下面写着 1870——建成年份。
+ch26 chapter twenty-five.md:98 **中文理解**：这不是一次温和的坠落：人会轻易摔断几根骨头。但也不会直接滑进三百英尺下的海里，因为灌木丛会让身体滚不过一两圈。
+ch26 chapter twenty-five.md:134 **中文理解**：因为没有仆人，她去配膳房端茶，离开的时间比我预想的多了一两分钟。可她一定是对这宅子不熟——而且这些年来她一直被人伺候，什么都得自己动手。
+ch26 chapter twenty-five.md:140 **读者视角提示**：这一两分钟就是移尸的时间。Mrs. Albright 的体谅正好替 Justina 遮住了破绽。
+ch26 chapter twenty-five.md:150 **为什么这样写**：`might not have even seen` 是一个重要的假设：Justina 不是精心设计的，而是临时找地方。`dragging` 写出体力活，`temporarily invisible` 写出她的目的：不
+ch27 chapter twenty-six.md:12 **情感弧线位置**：全书最冷的一章。前半章是监视与搜查的程序，后半章是尸体发现。没有哀悼、没有解释，只有一具刚死不久的女人和两个男人。
+ch27 chapter twenty-six.md:42 **为什么这样写**：两个问句，一个比一个冷。`the husband she poisoned` 直接把 Justina 定为凶手；`acceptable sacrifice` 则把谋杀说成一种代价核算。`the life she was
+ch27 chapter twenty-six.md:78 **为什么这样写**：五个短句，一句一个动作，节奏越来越快。`knocked` 重复两次，`Still nothing` 单独成句，`Reflexively` 说明他自己也没想到会去转把手。最后 `The door opened` 是最轻的
+ch28 chapter twenty-seven.md:38 **中文理解**：这不可能。Carstairs 家——我在这个家里工作了近二十年。他们是正派的雇主。从不占仆人便宜，从不虐待我们，甚至从没对任何人说过一句刻薄话！
+ch28 chapter twenty-seven.md:42 **为什么这样写**：`nearly twenty years` 是 Gables 的资历，也是他相信主人的理由。`upstanding employers` 是他的判断，后面三个 `never` 是证据：不占便宜、不虐待、不说刻薄话。这段
+ch28 chapter twenty-seven.md:54 **为什么这样写**：`without an unkind word` 直接反驳 Gables 的证词：没有刻薄话，不等于没有恶意。`whispered soothing endearments` 把谋杀写成照顾，`calmly hande
+ch28 chapter twenty-seven.md:102 **为什么这样写**：`hurtled ... yanked ... slapped` 三个动词一气呵成，没有停顿。`so hard the sound reverberated from the painted ceiling` 把力气写
+ch28 chapter twenty-seven.md:114 **为什么这样写**：三个问句一句比一句急，且全部指向"你们"：谁告诉你们的、你们做了什么、她现在在哪。`What did you do to her` 是最反常的一句——他先怀疑对方伤害了妻子，而不是先问"她怎么了"。这既可能是悲恸中的错
+ch28 chapter twenty-seven.md:124 **关键词**：`gripped`（攥紧）、`swallowing`（吞没）、`perfectly alive`（活得好好的）、`only hours ago`（就在几小时前）
+ch29 chapter twenty-eight.md:10 **一句话概括**：火车上，Mrs. Watson 打开 Charlotte 破译的笔记本：婚纱衬裙上的密码是 Justina 的自白——她在 Everett 的怂恿下杀死了他的第一任妻子 Cordelia；十五年后，Everett 又把 
+ch29 chapter twenty-eight.md:50 **中文理解**：我们结婚十五年后，有一天他问我是否还愿意为他杀人。然后他开始公开而明显地追求 Lady Vardon。这样过了一阵，他告诉我，他已经让 Lady Vardon 失去行动能力，把她锁在 Warthorpe House 的地牢
+ch30 chapter twenty-nine.md:18 **叙事手法**：本章由两条线组成：Charlotte 的旅途内心戏与 Warthorpe 的现场。地牢的拆解是物理动作，Reggie 的自白是心理动作。最后一段把镜头交给 Reggie，让他用自己的话讲完那几秒钟。
+ch30 chapter twenty-nine.md:38 **中文理解**：她看不出这堵砖墙是一个彻头彻尾的新手砌的。这是一种几百年后仍会矗立的坚固工程，而宅子的其他部分早已坍塌。
+ch30 chapter twenty-nine.md:54 **为什么这样写**：这句话只有十四个词，却把整本书的主题压进去：为幸福杀人，最后得到的是什么？`this` 指那堵墙、那个空地牢、那段被操控的婚姻。作者不回答，只让问题悬着。
+ch30 chapter twenty-nine.md:78 **为什么这样写**：`Hollow-eyed, hollow-cheeked` 是两个并列的复合词，像验尸报告里的描述，却用在活人身上。`hadn't eaten in days` 解释外形，`barely able to remain 
+ch30 chapter twenty-nine.md:104 **读者视角提示**：Rebecca 的自责与 Reggie 的自责互相叠加。两个人都觉得是自己的错，这比互相指责更让人难受。
+ch31 chapter thirty.md:32 **读者视角提示**：法律上的"意外"与读者知道的"因果"是两回事。这一章要处理的，就是这种错位。
+ch31 chapter thirty.md:54 **为什么这样写**：`sat silently` 先写出两个敌对者之间的空白，`brought out an album` 则是一个和解的姿态。`I cannot be sure` 是 Everitt 少见的谦卑——他不确定这份礼物是否被
+ch31 chapter thirty.md:62 **中文理解**：亲爱的 Jo，这是我为你生日画的。可后来我决定，每五年或十年给你画一幅肖像，等我们成了老太太，就把它们全都给你。很宏大的计划，不是吗？等着吧。
+ch31 chapter thirty.md:64 **关键词**：`portrait`（肖像）、`every five or ten years`（每五年或十年）、`old women`（老太太）、`Wait for it`（等着吧）
+ch31 chapter thirty.md:80 **读者视角提示**：这张照片是姐妹关系的缩影：一个在劳动，一个在旁观，而劳动的那个人在替两个人留下记忆。
+ch31 chapter thirty.md:86 **中文理解**：Nesbitt 先生的遗嘱规定：他独女继承的财产只能传给她所生的男性后代，否则就回归 Nesbitt 家族，由他的两位男系表亲及其后代分割——换句话说，给他父系血缘的亲属。
+ch31 chapter thirty.md:102 **为什么这样写**：`his wife gave birth to a daughter` 与 `his partner in future crime, a son` 是对称句，却把两个女人放在完全不同的位置：一个是妻子，一个是同谋。`
+ch31 chapter thirty.md:104 **读者视角提示**：这段是全书身世之谜的答案：Reggie 是 Justina 的亲儿子，Rebecca 是 Cordelia 的女儿。两个人的一生都建立在这次调换之上。
+ch31 chapter thirty.md:140 **读者视角提示**：这句道歉把全书的起点接回终点：开篇 Justina 带来的"私生外甥女"要求，原来出自 Everett。Mrs. Watson 与 Justina 几十年的裂痕，始作俑者竟是这个道歉的人。
+ch31 chapter thirty.md:178 Justina 之死被定为意外，Everett 全身而退；他送来相册，也揭出最后的真相：为保住 Nesbitt 遗产，他与 Justina 调换了两个婴儿，Reggie 与 Rebecca 的人生从此错位；Justina 撒谎阻止他们结婚，
+ch32 chapter thirty-one.md:42 **为什么这样写**：`How well he'd known` 是事后才看懂的赞叹：他的每一步都是算计。`Had he really forgotten` 与 `Or had he planned` 是两个选项，Mrs. Watson 无
+ch32 chapter thirty-one.md:66 **为什么这样写**：`entailed` 是一个法律术语，接着用 `restricted ... sold, divided, or wasted` 三个动词解释它的作用：产业不能动。`single heir` 与 `oldest son
+ch32 chapter thirty-one.md:114 **为什么这样写**：`Perhaps not by blood` 先承认事实，`But` 再给出另一种可能。`forge` 是打铁的词，说明关系需要用力气建；`by love, by care, by devotion and trust
+ch32 chapter thirty-one.md:146 **中文理解**：过去一年里，我每次见你都把它带在身上，万一我鼓起勇气求婚呢。
+ch32 chapter thirty-one.md:150 **为什么这样写**：`Every time I saw you` 说明这不是一时冲动，而是一年的准备。`carried it on me` 是一个具体动作：戒指一直在他口袋里。`in case I got up the courage` 
+ch32 chapter thirty-one.md:152 **读者视角提示**：Stephen 的戒指与 Livia 的笔记本是一对：一个准备了物质，一个准备了文字。两个人的勇敢终于在同一页上相遇。
+
+=== ⑥场景方位：16 行 ===
+ch10 chapter nine.md:10 **一句话概括**：女尸的身份悬而未决，Livia 又为失踪的 Stephen 担心。警探 MacDonald 接手案件，带来关键物证：Justina 房中留下的字条"对不起，但你再也见不到我了"，以及火车站卖糖果的女人记得她买了当天早晨第
+ch10 chapter nine.md:86 **中文理解**：其中一个人——卖火柴和水果糖的女人——认出了她。她说照片上的女士几天前来过，买了水果糖，还多给了她六便士，让她进站替自己买一张票。那女人清楚记得，票是当天的——正是 Carstairs 家的男人们涌到火车站打听消息的那一天
+ch16 chapter fifteen.md:98 **中文理解**：回头想起来，事情好像很明显。有好几天她都心不在焉，但是那种高兴的心不在焉，如果您明白我的意思，警探。她会望着窗外，自顾自地微笑。
+ch16 chapter fifteen.md:102 **为什么这样写**：`When I looked back` 说明这是事后判断，不是当时的确信。`distracted, but in a happy manner` 把"走神"分成两种：忧心的走神与恋爱的走神。`smiled to he
+ch17 chapter sixteen.md:10 **一句话概括**：Mrs. Watson 不由自主地被 Mrs. Whitehill 的故事吸引。Charlotte 解释"Cherchez l'homme"的依据——她自己见过母亲为有魅力的男人不顾一切。调查发现：Whitehill 的
+ch21 chapter twenty.md:14 **线索结构**：①靴尖的泥——她昨夜见过 Chester；②"母亲是最大障碍"——动机的另一半；③Reginald 爱 Rebecca——婚姻破裂的根；④巧克力——压垮婚姻的最后一根稻草；⑤三夜图书室——与"爬窗人"的目击对上；⑥Just
+ch21 chapter twenty.md:128 **读者视角提示**：这个时间点很关键：Justina 失踪当天，Emaline 与 Chester 在一起。两人的不在场证明互相咬合，也互相依赖。
+ch21 chapter twenty.md:178 Emaline 在 Charlotte 的施压下坦白：丈夫爱的是 Rebecca，一盒巧克力让她死心；她请 Chester 到 Combe Martin，三夜图书室相会，Justina 失踪当天两人越界——但她坚称 Chester 不知道母
+ch22 chapter twenty-one.md:10 **一句话概括**：Charlotte 向 Emaline 打听 High Burrow 有没有人会刺绣，得到的答案是没有——宅里的针线活全来自商店或古董。Treadles 仍怀疑 Broadfield：也许"Cromer"在口耳相传中变成
+ch22 chapter twenty-one.md:62 **中文理解**：单看五官，Mrs. Wellesley 也许并不比 Emaline Carstairs 美多少——后者按任何标准都算好看。可她抵达 Upper Baker Street 时，吸引了每个行人的目光：看她从马车里下来，像在看一
+ch23 chapter twenty-two.md:44 **读者视角提示**：这句话解释了 Rebecca 在马车里的惊呼，也解释了 Reginald 为什么从不提婚事——他不是不爱，而是不能。
+ch24 chapter twenty-three.md:114 **为什么这样写**：`I remember because` 给出记忆的锚点：午餐菜单。`everything sounded delicious` 是一句客套，`but then I didn't see him` 却把这句客套变成时间
+ch27 chapter twenty-six.md:18 **叙事手法**：本章用双线并行——Lord Ingram 的跟踪与 Treadles 的搜查，最后在别墅门口汇合。叙述节奏从慢（监视、等待、搜索房间）到快（敲门、上楼、发现尸体），最后一句单独成段，像一记闷棍。
+ch28 chapter twenty-seven.md:26 **中文理解**：这里的英式花园变成了规整的法式花园。和 High Burrow 一样，门口立着巨大的棋子造型灌木，像哨兵。可在壁灯的摇曳光里，它们显得阴森而充满威胁。
+ch32 chapter thirty-one.md:26 **中文理解**：一场雷雨压了过来。闪电在脏抹布似的天空上闪。街对面，一长串黑伞从 Regent's Park 里流出来。
+ch32 chapter thirty-one.md:50 **中文理解**：经过一番老派的警务调查，MacDonald 警探查明：Cordelia Carstairs 的表亲 Maggie Simpson，早在 Cordelia 初次进入社交界之前就死了。如今被称为 Mrs. Albright 的
+
+=== ⑤方向施受：54 行 ===
+00_情感节点.md:59 Whitehill 不是圣人：她用死亡做交易，还把它说成仁慈。她的死因此无法让人简单同情。
+00_金句精选.md:127 **为什么重要**：这段话把婚姻写成一场心理战：他要的不是爱，是"不被完全拥有"的安全感。
+ch01 prologue.md:32 **读者视角提示**：留意这只摇篮的"旧"。本章之后，凡是出现家族旧物、旧称呼的地方，都可以把它当作同一类东西来读：它们标记的不是温情，而是一个人事先被安排好的位置。
+ch01 prologue.md:78 **为什么这样写**：前半段三句身份铺陈都是往上走的——头衔、血统、未来的公爵；随后一个问句突然转向"归属"。`simple` 是这段话的重心：Joanna 放弃的恰恰是最朴素的东西，如今她怀疑女儿连这个都拿不到。`hereditary` 
+ch02 chapter one.md:54 **为什么这样写**：这段把回忆写成两种价值打架：理智上她同意姐姐，情感上她怀念那种挥霍。`diluted` 是自我拆穿——她明知香水是劣货，仍记得那份快乐。`Salome` 用得准：既指美貌与诱惑，也带危险意味，为后文"姐姐是黑森林"的比
+ch02 chapter one.md:74 **中文理解**：在 Justina 这场重要社交活动的前夕，Mrs. Watson 却带着成年的女儿、在朋友簇拥下从 High Burrow 前轻快驶过。Justina 会把它当作纯粹的巧合，还是会推断出一场针对她的全面叛乱？
+ch03 chapter two.md:78 **为什么这样写**：`parure` 是法语借词，专指成套的贵重首饰，一个词就把礼物的规格定了。`the size of a breastplate` 把项链写成护甲——既是夸张的尺寸，也暗示这份"诚意"带着武装意味。`worthy of
+ch04 chapter three.md:42 **为什么这样写**：`breathtaking cheek` 表面是佩服，实为定罪：把骗局说成"才华"，再用"但是"翻回威胁。`foisting` 有强行推销的意味，正好对应 Charlotte 把虚构人物"卖"给公众的生意。最后落在 M
+ch05 chapter four.md:102 **为什么这样写**：`not ... unwell, but unhappy` 是最简洁的诊断：家里人说她"身体不适"，Livia 一眼看出是心病。`empty-eyed look` 把抑郁写成可见的空洞，`corners of her 
+ch06 chapter five.md:78 **为什么这样写**：`sighed` 先定了调：不是愤怒，是看穿后的疲惫。`reel in` 是钓鱼词，把 Joanna 的计划说成捕猎；`a succession of` 更狠，直接把"嫁个有钱人"降格成"被一批人轮流供养"。`only
+ch06 chapter five.md:116 **读者视角提示**：注意她说的是"我"必须体面，不是"你"不体面。她把责任揽到自己这边，也把绝情说成一种职业需要。
+ch07 chapter six.md:102 **为什么这样写**：`crossed my mind` 把猜测说得轻，内容却很重：如果成立，Mr. Carstairs 对 Mrs. Albright 的殷勤就不是旧情复燃，而是一场公开的示威。`association` 是委婉词，指 J
+ch07 chapter six.md:150 **为什么这样写**：`paused` 后面跟着两种解释，第二种才是真的：她不是没话，而是不敢信自己会说。`pass her lips` 把说话写成一道关口，说明这句话在她心里压了很多年。`How I love you` 是直接告白，后半句
+ch08 chapter seven.md:66 **为什么这样写**：`exquisitely execute` 把家务写成一场表演，`without breaking into a sweat` 又加一层：她连累都不该累。正因如此，"疲劳"这个借口在 Livia 眼里一眼假。`who 
+ch08 chapter seven.md:102 **为什么这样写**：句子先否掉"假发"这个更容易接受的解释，再一件件确认：颜色、厚度、连着头皮。`coiling obediently` 与 `drifted unbound` 是同一个人的两种状态——生前头发"听话地盘好"，此刻"散开不
+ch09 chapter eight.md:54 **为什么这样写**：`before Mrs. Watson even comprehended` 写出身体先于理解的反应：胃先懂了，脑子还没懂。`the softest parts will have been picked clean`
+ch10 chapter nine.md:138 **为什么这样写**：`I cannot experience the future` 是一句很朴素的哲学：人只能活在现在，所以"未来可能更痛"不能成为现在不追问的理由。`my ignorance has become intolerabl
+ch11 chapter ten.md:90 **为什么这样写**：Everett 不靠自己的记忆下结论，而是给出可核实的路径：问女仆。`pierced ears` 是比发际线更硬的证据——耳洞不会因为泡海水而长回去。`at least once a year` 与 `promptly
+ch11 chapter ten.md:138 **为什么这样写**：`surrender` 把婚姻写成一场战争，`could have` 与 `must not` 划出他愿意给和不愿给的边界：手、姓氏、宅子都可以给，心要留一手。`decoy` 是狩猎词，说明 Mrs. Albright
+ch11 chapter ten.md:150 **为什么这样写**：`of course` 把爱说成理所当然，`enough that` 把爱的程度量化成"更好的选择都不想要了"。最后 `Why else?` 是一个反问，既像坦白，也像不耐烦——他不理解为什么还需要解释。整段没有一句甜
+ch12 chapter eleven.md:44 **读者视角提示**：注意 `accommodate` 这个词。它把婚姻写成一项需要完成的任务，而不是感情的自然流动。
+ch12 chapter eleven.md:177 Everett 把婚姻说成一场自尊的攻防：他要被爱本人，妻子只能"迁就"，Mrs. Albright 是他制造的假情敌；而 Mrs. Albright 的证词把半夜爬窗人与反锁的图书室摆上台面——Charlotte 只提醒警探一句"她没回答
+ch13 chapter twelve.md:114 **为什么这样写**：`wastrel` 与 `squandered` 把婚姻写成一场财务灾难，`live off my dowry` 更狠：她养着丈夫，也间接养着丈夫的情妇。`temerity` 说明情妇不仅占了便宜，还敢嘲笑她。最后 `
+ch16 chapter fifteen.md:30 **为什么这样写**：`without arriving at a deep appreciation` 是双重否定的说法，等于说"谁都会喜欢她"。`habitual worrier` 与 `never dampened her spiri
+ch17 chapter sixteen.md:42 **为什么这样写**：`my own mother` 让这句推理有了私人来源——不是理论，是家史。`throw caution to the wind` 是习语，配上 `bobbling` 的羽毛，画面有点滑稽，也冲淡了判断的锋利。`did
+ch18 chapter seventeen.md:30 **为什么这样写**：`hired the lodge as her hiding place` 把一段浪漫往事写成军事行动：她是躲藏者，也是伏击者。`stayed out of view for months` 说明她的耐心，`ambus
+ch18 chapter seventeen.md:90 **为什么这样写**：`felled` 用得像伐木，把"爱上"写成一次重击。`turn around` 是关键动作：她本来在 Ludlow，之后却往相反方向走。`South West Coast` 是 Devon 一带，也是她死亡的地方。整
+ch19 chapter eighteen.md:18 **叙事手法**：本章以旅行为骨架：火车、旅馆、桥、村庄。每一处地点都带来一份证词，又都推翻一个假设。Mrs. Watson 的内心独白穿插在访谈之间，把"查案"写成一次不断校正记忆的旅行。
+ch19 chapter eighteen.md:90 **为什么这样写**：`on the surface` 先承认证据指向"不是他们"，`but if anything` 立刻翻转：表面越像排除，她越觉得可能是。`careened about ... bagatelle machine` 把
+ch20 chapter nineteen.md:114 **为什么这样写**：`in her opinion` 是关键限定：他不认为自己有错，只是母亲会那样认为。`grave error` 是母亲会用的词，带着道德重量。`searching for me` 把母亲写成主动寻找的人，也把她的死与他
+ch21 chapter twenty.md:42 **为什么这样写**：`mud spots at the toes` 是 Charlotte 的观察，`rain stopped overnight` 是时间条件，`not be unreasonable to suppose` 是推理的措
+ch21 chapter twenty.md:66 **为什么这样写**：`not ... but ...` 的结构把矛头从 Emaline 的婚姻状态转向 Mrs. Whitehill：只要母亲在，Broadfield 就得不到幸福。`with every fiber of her bei
+ch22 chapter twenty-one.md:66 **为什么这样写**：`not, perhaps, that much more beautiful` 先做客观比较，`Yet` 再翻到主观效果：她的美不在五官，在气场。`pulled the attention of every pede
+ch22 chapter twenty-one.md:90 **为什么这样写**：`with my funds, of course` 的插入语是整段的刀：礼物是她的钱买的，连"被赠予"的错觉都不成立。`He picked them out, I paid the invoices` 两句对仗，把婚
+ch23 chapter twenty-two.md:126 **为什么这样写**：`whom he and the world believed to be his father` 先把"世人以为"摆出来，再用 `had in fact not sired him` 推翻。`unfortunate 
+ch24 chapter twenty-three.md:42 **为什么这样写**：`not having been chosen` 把失恋写成一次落选：不是不被爱，而是没被选。`no words from strangers` 说明安慰的无效，`however kindly meant` 又替安慰者
+ch25 chapter twenty-four.md:54 **为什么这样写**：`stomach clenched as tight as a white-knuckled fist` 把恐惧写成身体反应：胃先于脑子知道要出事。`Surely ... hadn't been` 是否定疑问，说明她已
+ch25 chapter twenty-four.md:104 **读者视角提示**：这段把"没看见"写成一种罪。注意 Osmond 的自责与 Mrs. Watson 对 Justina 的自责是同一结构：都觉得自己本可以做得更多。
+ch25 chapter twenty-four.md:114 **为什么这样写**：这是 Justina 转述她与 Reverend Robinson 的最后一晚。`asked him no questions` 是她的自述：她选择不问。`helped him feed those letters i
+ch25 chapter twenty-four.md:126 **为什么这样写**：`implored me to make public` 说明 Osmond 的遗愿是公开，`But a scandal serves no one so much as the owners of newspaper
+ch25 chapter twenty-four.md:128 **读者视角提示**：Whitehill 不是圣人：她用死亡做交易，还把它说成仁慈。这也是为什么她后来的死让人难以简单同情。
+ch25 chapter twenty-four.md:138 **为什么这样写**：`three weeks` 是一个精确的期限，`necessary arrangements` 是委婉语，`obituary` 才是真正的词：她要的是 Justina 的死讯。`I shall have no choi
+ch26 chapter twenty-five.md:30 **为什么这样写**：`much too forward` 先道歉，`minimally acquainted` 又承认关系疏远——这两句是礼数。`But` 之后才是真话：她没人可问。`you're family, for better o
+ch26 chapter twenty-five.md:66 **为什么这样写**：`I have no idea why` 先把妻子的动机推开，`swear it on my life` 再把自己押上去。`sanctified union` 与 `tawdry affair` 是一组道德对照：一个是
+ch26 chapter twenty-five.md:114 **为什么这样写**：`one sharp corner` 是一个极小的位置，`a shred of fabric` 是极小的物证。`beginning to fade` 说明它挂在那里有一段时间了，`hopes died as she r
+ch26 chapter twenty-five.md:152 **读者视角提示**：这段把谋杀从"冷静的计划"改写成"临时的慌乱"。Justina 不是职业杀手，她是一个被逼到墙角的女人。
+ch27 chapter twenty-six.md:54 **为什么这样写**：`murderous aspect` 把谋杀说成妻子性格的一部分，而不是一次事件。`When had he learned` 是时间问题：他是在婚前还是婚后知道的？`prove her love` 把夫妻间的情话重新解
+ch28 chapter twenty-seven.md:30 **为什么这样写**：`gave way to` 写空间的转换，`formal French` 写秩序的升级：Noble House 比 High Burrow 更讲究，也更冷。`like sentries` 把装饰写成守卫，`shadow
+ch29 chapter twenty-eight.md:54 **为什么这样写**：`Fifteen years after` 是一个精确的时间跨度，说明这段婚姻里一直埋着测试。`asked if I would still kill for him` 把爱写成忠诚测验，`public and obv
+ch29 chapter twenty-eight.md:66 **为什么这样写**：`pounded ... with the trowel` 是一个荒诞的画面：她用砌墙的工具敲门，工具本身就是任务。`resolute silence` 把沉默写成一种回答，`kept thinking that I 
+ch30 chapter twenty-nine.md:42 **为什么这样写**：`could not tell` 是专业判断：看不出新手痕迹。`solid construction` 与 `fallen in on itself` 形成对比：Justina 砌的墙比整栋房子更持久。`hundred
+ch32 chapter thirty-one.md:30 **为什么这样写**：`rolled in` 写出天气的逼近，`dirty-rag sky` 是一个不体面的比喻——天空像一块用脏的抹布。`stream of dark umbrellas` 把公园里出来的人写成一串黑伞，像送葬，也像逃难。
+ch32 chapter thirty-one.md:162 **为什么这样写**：`But I didn't feel terrible` 是对 Mrs. Watson 担忧的直接回答。`Suddenly I wasn't an orphan anymore` 把"知道真相"写成一次身份的恢复：她不
+ch32 chapter thirty-one.md:174 **为什么这样写**：`No, no need` 是拒绝香槟，`This is enough` 则把"足够"说了两遍——不是客套，是确认。`breathing in the scent of her daughter's hair` 是一个
+
+=== ④亲属身份：243 行 ===
+00_情感节点.md:39 她还没来得及确认身份，身体已经先认出了姐姐。
+00_情感节点.md:43 Mrs. Watson 请 Charlotte 查明姐姐失踪的真相。Charlotte 在接案前先警告她：完整的真相可能夺走她自我安慰的能力。Mrs. Watson 的回答是：在当下，无知已经无法忍受。
+00_情感节点.md:73 Warthorpe 的地牢被拆开，里面空无一人。Reggie 与 Rebecca 从产业小屋出现，形容枯槁。Reggie 承认：他拿着 Rebecca 的袖珍手枪想吓唬母亲，朝旁边开了一枪，子弹反弹，杀死了 Justina。
+00_情感节点.md:83 Everett 以阿托品自尽，死法与他的受害者相同。他至死都在为自己辩护：他要确认妻子爱他，因为"连恶人也需要被爱"。叙述者的判词却是：死法相称，正义缺席。
+00_情感节点.md:93 Mrs. Watson 去巴黎，向 Penelope 坦白母女关系。她以为这会是一场风暴，却发现女儿早已知道——Lord Ingram 多年前就说漏了嘴。Penelope 没有责怪，只觉得自己幸运。全书最后，Mrs. Watson 闻着女儿
+00_概述.md:11 聚会期间，Whitehill 太太——一个与 Justina 年纪相仿、来德文郡度假的教会妇女——死在崖下。尸体被误认为 Justina；Carstairs 家的孩子们与女仆先后以耳洞、发际线否定了身份。随后尸体被认作 Whitehill 
+00_概述.md:13 Justina 最终死在 St. John's Wood 的一栋秘密别墅里，太阳穴中弹。凶手不是 Everett，而是她的继子 Reginald：他拿着 Rebecca 的袖珍手枪想吓唬她，子弹反弹，击中了她。Everett 被证明是这一切
+00_概述.md:17 **一、体面与代价。** 全书每一次"体面"的交易都标着价：Joanna 用女儿换庄园，Justina 用婚姻换地位，Whitehill 用三周期限换"体面了结"，Everett 用谋杀换遗产。体面在这里不是道德，而是一种可计算、可转让、也
+00_概述.md:21 **三、秘密、操控与爱。** Everett 把爱当成测试，把妻子当成同谋，把情妇当成挡箭牌；Justina 把秘密绣进婚纱，把谎言当成保护儿子的盾。书里没有纯粹的爱，也没有纯粹的恶：每个人都以"为你好"或"为爱"为名，做了不可原谅的事。
+00_概述.md:27 **Justina Carstairs（née Redmayne）**：从"完美姐姐"到"杀人者"，再到"为保护儿子而撒谎的母亲"。她的自白里既有对 Everett 的服从，也有自己的野心；她至死都在替别人安排，却没能替自己活一次。
+00_概述.md:31 **Livia Holmes**：从写小说、爱打听的妹妹，成长为能独自住进敌营、在笔记本上向 Stephen 求婚的女人。她怕承诺，最后自己先开口。
+00_概述.md:33 **Penelope（Miss Redmayne）**：从"被保护的女儿"到"早就知道母亲是谁、却选择配合秘密"的年轻医生。她的体谅比任何控诉都更有力量。
+00_金句精选.md:9 **中文理解**：他让我提醒你：你的幸福与安稳——以及 Penelope 的——都建立在一个不牢靠的基础上：那个男人相信你是他孩子的母亲。
+00_金句精选.md:29 **中文理解**：她放下茶，双手交叠放在膝上，说："Joanna，我想向你道歉。我仍然不认为给 Miss Redmayne 一层更体面的伪装有什么错，但我不该拿你在已故公爵眼中的信誉说事——那是不应该的，尤其我和我丈夫本来也不打算真的那么做
+00_金句精选.md:45 **为什么重要**：伤害她的不是姐姐的恶意，而是姐姐偶尔流露的善意——这比恨更难处理。
+00_金句精选.md:99 **呼应关系**：与 ch09 Charles 的"不可能是母亲"、ch14 女仆以发际线否认证词形成一条"辨认"线。
+00_金句精选.md:103 **中文理解**："不幸确实如此。可不管布单下的人是谁，她都不可能是我的母亲。"Charles Carstairs 闭了一下布满血丝的眼睛。"我母亲已经去了不知何处。"
+00_金句精选.md:115 **上下文**：Mrs. Watson 请 Charlotte 查明姐姐失踪的真相，Charlotte 在接案前先说出代价。
+00_金句精选.md:143 **中文理解**：我丈夫是个败家子，挥霍掉自己的遗产，我们只能靠我的嫁妆过活。所以实际上是我在养他的情妇。可她竟敢当面嘲笑我。我完全可以让她年老时破产、孤独。
+00_金句精选.md:173 **中文理解**：女人的心不会随年龄枯萎。有些人因为有些男人不可信而对男人失望。可 Mrs. Whitehill 不同——她的每一任丈夫都宠爱她，她也喜欢结婚。
+00_金句精选.md:185 **上下文**：Mrs. Osmond 的女儿回忆母亲临终前为什么只请 Whitehill 来。
+00_金句精选.md:205 **上下文**：Chester Broadfield 承认自己在 Combe Martin，并开始怀疑母亲的死与自己有关。
+00_金句精选.md:207 **为什么重要**：这个假设把"凶手"与"起因"分开：他没有杀母亲，但他可能是她来德文郡的原因。
+00_金句精选.md:213 **中文理解**："后来 Mrs. Wellesley 回家了。"她的眼神暗下来。她也许早已放弃这段婚姻，可那种毁灭性的打击留下了很深的痕迹。"她回来后没几天，我就明白了：我丈夫晚婚，不是因为他找不到人，而是因为他花了那么久才终于放弃 Mr
+00_金句精选.md:217 **为什么重要**：这句话解释了 Emaline 为什么转向 Chester：不是报复，而是她终于确认自己在丈夫心里排第二。
+00_金句精选.md:229 **呼应关系**：与 ch23 的密封信（Chester 的生父真相）、ch31 的婴儿调换一起，构成"父亲"这个词的三重谎言。
+00_金句精选.md:233 **中文理解**："我不知道她为什么以为我不知道，"Broadfield 突然喊出来。"天哪，我长得跟他一模一样，尤其年轻的时候，我怎么可能不知道。我从不敢带朋友回家，怕他们问为什么我长得不像父亲，而像继父。每次站在他旁边，我都觉得难堪。"
+00_金句精选.md:235 **上下文**：读完母亲留下的密封信，Broadfield 承认自己早就知道生父是谁。
+00_金句精选.md:297 **中文理解**：可我并不觉得难受。突然之间，我不再是个孤儿了；天哪，一个女孩要有多幸运，才能有你这样的母亲。
+00_金句精选.md:307 **中文理解**："不，不用了，我的爱。这就够了。这一直都够了，"Mrs. Watson 说，呼吸着女儿头发的味道。石炭酸。多么幸福。
+00_金句精选.md:313 **呼应关系**：与 ch01 最后一句"Mamma is coming"首尾呼应：开篇失去的称呼，在结尾被女儿还了回来。
+ch01 prologue.md:12 **情感弧线位置**：全书开篇，情绪从"被祝福的安稳"一路降到"连母亲的身份都要交出"。喜悦只在最初几段存在，随后每一次对话都在削掉一点：先是住处，再是名分，最后是称呼。到章末，Joanna 没有崩溃，只是接受了——这种平静比哭更冷。
+ch01 prologue.md:16 **人物弧线**：Joanna 从"被保护的情妇"走到"必须做交易的母亲"：她起初还有挑剔茶具、换新衣的余裕，听完条件后只剩接受。Justina 则从"体面的姐姐"显出另一面：她全程冷静，礼物、问候、道歉都恰到好处，却把最狠的话留给妹妹自己
+ch01 prologue.md:38 **中文理解**：她没有成为最伟大的音乐剧演员，却走上了另一条令人艳羡的路——做一名 demi-mondaine（受权贵供养的交际花）。如今，Wycliffe 公爵——她的保护人、Penelope 的父亲——即将让她成为 Eastleigh
+ch01 prologue.md:62 **中文理解**：得知妹妹要去舞台上碰运气时，Justina 没有大吵大闹；她只是冷冷地警告：既然她本人打算保住体面，她们就不再是一家人。
+ch01 prologue.md:68 **读者视角提示**：Justina 的"体面"不是抽象词，本章后面她会用丈夫、婚姻和孩子的名声来兑现它。读她的每句话，都可以问一句：这在她那套体面账本里值多少。
+ch01 prologue.md:74 **中文理解**：她的父亲拥有全国最显赫的世袭头衔之一，她的同父异母兄长们出身高贵，长子将来还会成为公爵。可 Penelope 该属于哪里？她还能得到 Joanna 当年决定登台时放弃的那种朴素的体面吗？
+ch01 prologue.md:86 **中文理解**："他让我提醒你：你的幸福与安稳——以及 Penelope 的——都建立在一个不牢靠的基础上：那个男人相信你是他孩子的母亲。"
+ch01 prologue.md:92 **读者视角提示**：注意说话人是替丈夫转达。Justina 用"他让我提醒你"把责任推给丈夫，可下一块 Joanna 会追问：这真是男人的主意吗？
+ch01 prologue.md:102 **为什么这样写**：先给丈夫一个体面的解释——他可能真的介意私生侄女；随即用一个问句把解释推开。`direction` 是侦探式的词：不看谁说了什么，看刀口朝哪儿。`fragile nature of female credibility
+ch01 prologue.md:104 **读者视角提示**：这是全书第一个"侦探式"的瞬间：Joanna 不靠证据，靠对姐姐的了解完成推断。记住这个句式——先给合理解释，再问一句"可是"。
+ch02 chapter one.md:16 **人物弧线**：Joanna 从"度假中的母亲"变回"随时会被姐姐审判的妹妹"；Justina 从崖上的窥视者走到客厅，展示了她一贯的精确——道歉、邀请、称赞，每一步都算好分寸。
+ch02 chapter one.md:18 **叙事手法**：第三人称贴 Joanna，大量感官细节（气味、风、食物）与内心插话交替；Justina 出场前后，叙述从风景转向估价（体形、面容、衣着），读者跟着 Joanna 的眼睛重新丈量姐姐。
+ch02 chapter one.md:78 **为什么这样写**：`blithely` 与 `insurrection` 放进同一句，落差既是笑点也是痛点：Joanna 自认只是偶然经过，却担心姐姐会读成挑衅。`wholesale` 把一件小事放大成政治事件，恰好说明两姐妹的关系从来
+ch02 chapter one.md:86 **中文理解**：她放下茶，双手交叠放在膝上，说："Joanna，我想向你道歉。我仍然不认为给 Miss Redmayne 一层更体面的伪装有什么错，但我不该拿你在已故公爵眼中的信誉说事——那是不应该的，尤其我和我丈夫本来也不打算真的那么做
+ch02 chapter one.md:98 **中文理解**：Justina 嘴角弯起一个可爱的笑，却莫名显得紧绷、焦躁。"我儿子最近订婚了。我们请了女方一家到 High Burrow。我希望你和 Miss Redmayne 也来。我的孩子们早该见见他们的姨母，我的外甥女也该见见表亲
+ch02 chapter one.md:110 **中文理解**："Miss Redmayne 名义上是我们的表兄 Gordon 的女儿，完全有资格出席。就连你自己，也通过婚姻获得了足够的体面，可以参加偶尔的家庭聚会。"
+ch02 chapter one.md:116 **读者视角提示**：注意"通过婚姻"这四个字。Joanna 的体面不是自己挣的，是丈夫的身份带来的；这也解释了她为何对名分如此敏感。
+ch02 chapter one.md:126 **为什么这样写**：先把身体反应写到"毛骨悚然"，再让那个可能的拥抱落空——姐姐给的是一句喝彩，不是亲情。`Brava` 是剧场用语，正好对应 Joanna 当年的舞台梦：姐姐用她最熟悉的语言表扬她，也提醒她这一切仍像一场演出。全章以称赞
+ch03 chapter two.md:12 **情感弧线位置**：旧伤被女儿的秘密和姐姐的钻石同时撬开。Joanna 先因 Penelope 的坦白而震动，又因"最坏的不是坏事，而是那些短暂的快乐"而动摇；钻石把动摇推向怀疑，匿名信则把怀疑推向愤怒。章末她已决定拒绝邀请，Charlo
+ch03 chapter two.md:16 **人物弧线**：Joanna 先是被姐姐的礼物压住，再被女儿的体贴托住，最后被真相推回防御姿态；Penelope 从"被保护的孩子"变成"早就知道却选择沉默的共谋者"；Charlotte 全程冷静，先索证据，再摊证据，始终比 Joanna
+ch03 chapter two.md:50 **中文理解**：Penelope 走近，手指沿着梳妆台斜切的边缘划过。"Ash 说他知道你以前在林肯郡住的村子叫什么，可以帮我查些事情。几周后他告诉我：你的外祖父是当地的副牧师，你有一个姐姐，现在是 Noble House 的 Mrs. 
+ch03 chapter two.md:54 **为什么这样写**：手指沿桌边划过，是紧张时找事情做的小动作；她把调查过程讲得像一次普通的家谱功课，反而更显出这件事被瞒了多久。`local curate` 与 `Noble House` 并置，把两姐妹的出身与婚姻落差压进一句：同一個副
+ch03 chapter two.md:66 **为什么这样写**：这句话把情绪的逻辑翻了个面：伤害她的不是姐姐的恶意，而是姐姐偶尔流露的善意。`the worst—the worst` 的重复是犹豫，也是承认；`bursts` 说明快乐短促、来不及留存。作者由此写出一种更复杂的关系—
+ch03 chapter two.md:68 **读者视角提示**：这句是理解 Joanna 全章矛盾的关键。她一边准备拒绝邀请，一边为"被姐姐称赞"而动摇，两种情绪并不矛盾。
+ch06 chapter five.md:10 **一句话概括**：High Burrow 的早餐桌上，Mr. Carstairs 宣布 Mrs. Albright（他已故前妻的表亲）即将来访，Mrs. Carstairs 的神情随之变暗。另一边，Mrs. Watson 与 Lord I
+ch06 chapter five.md:26 **中文理解**：Mrs. Carstairs 微微转身，抬头看向丈夫。两人的目光停住了——那种含蓄而强烈的东西，在他们儿子与 Philana Newell 的互动里完全看不到。Livia 很吃惊：前一晚她怎么没注意到？
+ch06 chapter five.md:50 **中文理解**：Mrs. Carstairs 对 Newell 一家微笑，神情里有种尖锐而闪亮的东西。"Mrs. Albright 是已故 Mrs. Carstairs 的表亲。她与丈夫在海外住了许多年。Mr. Albright 去世后，
+ch06 chapter five.md:54 **为什么这样写**：`sharp and glittery` 是表情的矛盾的写法：笑得漂亮，却带锋刃。她介绍 Mrs. Albright 时把关系说得清清楚楚——"已故 Mrs. Carstairs 的表亲"，等于提醒所有人：这是前一位女
+ch06 chapter five.md:56 **读者视角提示**：把"已故"和"丈夫的建议"连起来读。新来的客人不是普通的客，她带着前一位女主人的影子。
+ch06 chapter five.md:126 **为什么这样写**：`abandon virtue for profit` 把 Joanna 的选择定成交易：不是追求梦想，是卖德行换钱。`retract` 是法律词，说明她连母亲的临终承诺都能按条款撤销。最狠的是最后那句 `you're
+ch06 chapter five.md:138 **为什么这样写**：`underestimated` 是承认：她当年看错了妹妹，也看轻了她。`innate cunning` 表面是夸奖，实际是重新定位——Joanna 不是需要她保护的傻姑娘，而是能在险处活下来的人。最后一句把整章的暗流
+ch07 chapter six.md:16 **人物弧线**：Justina 从"完美的女主人"变成"被丈夫忽视的妻子"；她在妹妹面前卸下一层盔甲，却仍保持距离。Mrs. Watson 从调查者变回妹妹：她想要一个拥抱，得到的是一句"回去睡吧"。Livia 则开始担心自己会心软。
+ch07 chapter six.md:38 **中文理解**：我但愿你是那种会听妻子说话的男人。我但愿我没有把你到伯明翰的那次出现当成上天的指示。我还但愿我听进了你那位情敌的话——他说他只爱我，而你娶谁都行，只要满足你父母对儿媳的要求。
+ch07 chapter six.md:50 **中文理解**：你明白我为什么担心了吧，Charlotte？我们亲爱的 Mrs. Watson 不太会记仇。她在 Mrs. Carstairs 身边待得越久，就越会把对方看成姐姐，而不是敌人。
+ch07 chapter six.md:52 **关键词**：`hold a grudge`（记仇）、`adversary`（对手、敌人）、`sister`（姐姐、姐妹）
+ch07 chapter six.md:54 **为什么这样写**：`doesn't hold a grudge very well` 说得像抱怨，其实是心疼：Joanna 的软心肠是她最容易被伤的地方。`adversary` 与 `sister` 放在同一句的两端，说明 Livia 
+ch07 chapter six.md:56 **读者视角提示**：这句是 Livia 的预警，也是本章情感线的预告。后面花园夜谈，正是"越看越像姐姐"的现场。
+ch07 chapter six.md:98 **中文理解**：我想到一种可能：丈夫知道 Justina Carstairs 与 Moriarty 有牵连，而这就是他提醒她的方式——让她明白自己可能失去什么。
+ch07 chapter six.md:104 **读者视角提示**：这个推测与 Livia 的"他更在意妻子"互为表里。两人看到的是同一场戏的两面：一个看到殷勤，一个看到警告。
+ch07 chapter six.md:122 **中文理解**：我丈夫一生中没有一天爱慕过我。他自始至终只钟情于 Mrs. Albright——亲爱的 Maggie 表亲。
+ch07 chapter six.md:124 **关键词**：`adored`（爱慕、崇拜）、`a single day`（一天也没有）、`devoted`（钟情、献身于）、`dear Cousin Maggie`（亲爱的 Maggie 表亲）
+ch07 chapter six.md:128 **读者视角提示**：这句话推翻了所有人对这门婚事的想象。它不是"丈夫出轨"，而是"婚姻从头到尾没有爱情"——这比出轨更让人无从发作。
+ch07 chapter six.md:134 **中文理解**：光只是反射，这不要紧。甚至他知道那只是反射，也不要紧。男人从远古起就被月光迷醉，我丈夫不过是又一个男人。
+ch07 chapter six.md:138 **为什么这样写**：`It doesn't matter ... It doesn't even matter` 两层递进，把"知情"也排除掉：即使知道是幻象，男人仍会被幻象迷住。`intoxicated` 是醉酒词，说明这种迷恋不讲理性
+ch08 chapter seven.md:12 **情感弧线位置**：从离别的余温直坠到失踪的惊恐。前半章仍是"姐姐到底想做什么"的困惑，后半章变成"姐姐还在不在"的恐惧。章末的水面景象把全书推进悬疑的正题。
+ch08 chapter seven.md:16 **人物弧线**：Mrs. Watson 从"被姐姐告别"的失落转为"可能失去姐姐"的恐慌；Livia 从旁观者变成阴谋的想象者（她开始怀疑 Rebecca 杀夫）；Olivia 从被保护者变成传信人。
+ch08 chapter seven.md:44 **读者视角提示**：把"曾经相信的那个人"记住。本章后面 Mrs. Watson 面对 Justina 的失踪，真正害怕的可能不是失去姐姐，而是失去那个她以为还存在的姐姐。
+ch08 chapter seven.md:74 **中文理解**：也许还有别的东西，像红外光一样，肉眼看不见，却慢慢烧毁它所触及的一切。是复仇，Livia 想，她那一颗小说家的心已经跑野了。也许她丈夫不是自然死亡。也许她推了他一把，让他早点上路。
+ch09 chapter eight.md:10 **一句话概括**：崖下捞起一具女尸。Mrs. Watson 从"这一定是梦"到被迫面对现实：尸体面容被岩石与甲壳类毁坏，衣物与头发都指向 Justina。Charlotte 以 Sherrinford Holmes 的身份检查尸体，警长 
+ch09 chapter eight.md:14 **线索结构**：①尸体的身份——头发、身高、体形、肤色都像 Justina，但脸已无法辨认；②缺失的脚趾与被啃食的软组织——死亡方式与水中时间；③Charlotte 的沉默与果断——她似乎已看出什么；④Charles 的"母亲去了不知何处
+ch09 chapter eight.md:78 **为什么这样写**：这段是自责，也是身份的局限：妹妹没有照顾姐姐的机会，所以她说不出姐姐身上有什么标记。`head elsewhere` 与 `did not pay close attention` 是两代人对同一个事实的承认——她从小
+ch09 chapter eight.md:80 **读者视角提示**：这段解释了为什么认尸要靠"身高、体形、肤色"这种远距离特征。亲妹妹反而说不出最私密的身体标记，这个讽刺后面还会回响。
+ch09 chapter eight.md:102 **为什么这样写**：认尸前先写她自己的仪容：没戴帽子、头发散了、白发被阳光照出来。`harshly` 既是阳光，也是这一刻的残忍——她要在众人面前承认自己老了，也要承认死者可能是姐姐。`croaked` 说明她的嗓子已经不听使唤。最后她只
+ch09 chapter eight.md:110 **中文理解**："不幸确实如此。可不管布单下的人是谁，她都不可能是我的母亲。"Charles Carstairs 闭了一下布满血丝的眼睛。"我母亲已经去了不知何处。"
+ch09 chapter eight.md:116 **读者视角提示**：Charles 的否认太完整、太及时，反而值得记一笔。一个人若真不知道母亲下落，通常会说"我不知道"，而不是"她去了不知何处"。
+ch09 chapter eight.md:154 崖下捞起的女尸面容尽毁、衣物与头发却像 Justina；Mrs. Watson 在众人面前承认"有几分相似"，Charlotte 沉默而果断地检查，而赶来的 Charles 一口咬定死者不可能是他母亲——"我母亲已经去了不知何处"。
+ch10 chapter nine.md:42 **为什么这样写**：`rubbing Mrs. Watson on the back` 先写照顾，再写提问，说明 Penelope 是在安慰母亲的同时忍不住想到案情。`murmured` 让这句话显得不该被大声说出口——它太像一种可怕的假
+ch10 chapter nine.md:98 **中文理解**：我不希望姐姐死。如果她当够了 Noble House 的女主人，我完全支持她逃向更好的生活。哪怕只是逃向不一样的生活。
+ch10 chapter nine.md:104 **读者视角提示**：这段话解释了 Mrs. Watson 为什么宁可相信 Justina 是逃走了。她不是天真，而是愿意给姐姐一个更好的结局。
+ch11 chapter ten.md:16 **人物弧线**：Everett 从"悲痛丈夫"变成"冷静的辨认者"，再变成"承认算计妻子的男人"；Charlotte 从旁听者变成观察者，她在心里给每个警察打分。Justina 虽不在场，却通过丈夫的描述变成一个"不愿被完全拥有"的女人。
+ch11 chapter ten.md:78 **为什么这样写**：`I found it difficult to study her` 先示弱，`But` 之后却给出极细的观察：发际线。`thousands of times` 把日常的共餐变成证据——亲密关系的价值不在誓言，而在这
+ch11 chapter ten.md:92 **读者视角提示**：注意他把"女仆"推到前台。一个急着证明妻子活着的人，会主动提供可验证的证人——这既像清白，也像算计。
+ch11 chapter ten.md:98 **中文理解**：我不能接受，警探。我已经说过，死者的身体特征不是我妻子的。就算那女人的头被砸得完全认不出来，你也无法让我相信她是我妻子。
+ch11 chapter ten.md:104 **读者视角提示**：这份笃定太强，强到值得怀疑。一个真正爱妻子的人，面对相似尸体时通常会怕自己认错，而不是把话说死。
+ch11 chapter ten.md:116 **读者视角提示**：这段夸赞是 Everett 论证"她不会死"的核心。留意他夸的是"争来的尊荣"，而不是"她的温柔"——他理解的妻子，是一个不肯认输的人。
+ch11 chapter ten.md:124 **关键词**：`with no word`（一句话也没留）、`January`（一月）、`senior servants`（资深仆人）、`gone to see her sister`（去看她妹妹）
+ch11 chapter ten.md:126 **为什么这样写**：`with no word to anyone` 与本案的字条形成对照：上一次连字条都没有。`It was January; we had no guests` 是在排除外部因素——没有客人，没有社交压力，说明那次离开
+ch11 chapter ten.md:140 **读者视角提示**：这段话解释了 Justina 为什么会相信丈夫爱着别人。她不是疑心重，而是被一个精于算计的丈夫有意引导到这个结论上。
+ch12 chapter eleven.md:10 **一句话概括**：Everett Carstairs 继续自述：他要的是"被爱他本人"，而 Justina 的爱只是对他虚荣心的安抚；Mrs. Albright 是他安排来激起妻子嫉妒的棋子。Charlotte 问出钻石 parure 的
+ch12 chapter eleven.md:14 **线索结构**：①"被爱本人"的要求——Everett 的动机自述；②Mrs. Albright 的挡箭牌身份——她是否真的无辜；③钻石 parure 与"let bygones be bygones"——Justina 主动接近妹妹的目
+ch12 chapter eleven.md:16 **人物弧线**：Everett 从"深情的鳏夫"变成"承认算计妻子的男人"，但叙述仍给他留了一线真诚；Mrs. Albright 从"被利用的亲戚"变成"知情却回避的证人"；Charlotte 则从旁听者变成审讯的隐形主导者。
+ch12 chapter eleven.md:26 **中文理解**：他的告白与 Mr. Carstairs 的告白不能类比。Lord Ingram 承认对 Charlotte 有深情，等于给 Fowler 总督察多递弹药。Mr. Carstairs 却相反：只要能让 MacDonald 警
+ch12 chapter eleven.md:42 **为什么这样写**：`for myself` 与 `belongs to me` 是整段的核心对立：他要的是人，不是财产。`zealous rule-breaking` 是 Charlotte 的判断——在上流婚姻的潜规则里，要求"被爱本
+ch12 chapter eleven.md:54 **为什么这样写**：`fundamentally incapable` 是一句极重的判词——不是不愿，而是不能。`for the sake of my dignity` 暴露了真正的动机：他要保护的不是婚姻，而是自尊。`a corner 
+ch12 chapter eleven.md:56 **读者视角提示**：这句话解释了 Justina 为何相信丈夫另有所爱。她不是多疑，而是被一个需要尊严的男人引导着去相信。
+ch12 chapter eleven.md:80 **读者视角提示**：注意他兴奋的对象不是妻子本人，而是"实验成功"。这份自得后面会变成嫌疑。
+ch13 chapter twelve.md:74 **中文理解**：他看不上眼的那只金丝手镯，足以让许多穷人家的妻子喜极而泣。可他也没说错：对习惯了更好东西的 Justina Carstairs 来说，它只是个小饰物。
+ch13 chapter twelve.md:80 **读者视角提示**：注意 Everett 送礼的时机：妻子失踪后，他才去买礼物。这只手镯是补送给谁的，值得留意。
+ch13 chapter twelve.md:92 **读者视角提示**：Rebecca 主动认尸，说明她不怕看。这份勇气后面会变成另一种东西：她对母亲生死的确信，可能来自她知道的某件事。
+ch13 chapter twelve.md:110 **中文理解**：我丈夫是个败家子，挥霍掉自己的遗产，我们只能靠我的嫁妆过活。所以实际上是我在养他的情妇。可她竟敢当面嘲笑我。我完全可以让她年老时破产、孤独。
+ch14 chapter thirteen.md:14 **线索结构**：①三颗红痣——尸体身份确定；②Mrs. Whitehill 的密封信——她预感到危险；③信被盗——有人不想让儿子看到内容；④旅行提包与失踪衣物——Justina 若离开，为何留下箱子；⑤Taunton 的目击——她还活着吗
+ch14 chapter thirteen.md:30 **为什么这样写**：`She—she` 的结巴说明他还没从晕厥里缓过来；可一说到母亲的身体特征，句子立刻变得精确：位置、数量、形状。`perfect equilateral triangle` 是母亲对儿子说过的话，带着家常的趣味，也让这
+ch14 chapter thirteen.md:38 **中文理解**：MacDonald 警探检查了那女人的手臂，懊悔与宽慰在他脸上轮流闪过。然后他回头看向 Mr. Broadfield。"节哀，先生。恐怕您找到的是您的母亲。"
+ch14 chapter thirteen.md:102 **为什么这样写**：`tenderly` 与前面"reserved"的 Justina 形成反差：她对人不轻易流露，对物却放下了防备。`not in front of Mr. Carstairs but in front of somet
+ch14 chapter thirteen.md:104 **读者视角提示**：这段是 Justina 全章最柔软的一笔。它不证明她爱丈夫，也不证明她不爱，只证明她对那段承诺仍有感情。
+ch15 chapter fourteen.md:10 **一句话概括**：Mrs. Stanmore Newell 透露，失踪当夜凌晨她看见一个男人从 High Burrow 往高地走去。Mrs. Watson 在 Taunton 找到卖姜啤酒的老人：一位酷似她的女士曾付钱让他代买去伦敦的车票
+ch15 chapter fourteen.md:12 **情感弧线位置**：从"姐姐还活着"的欣喜，滑向"她连离开都算得这么细"的寒意，再落到"我该不该继续追"的疲惫。章末的巧克力与首班车，把收束与出发放在同一夜里。
+ch15 chapter fourteen.md:14 **线索结构**：①凌晨的男人——是仆人、农夫，还是同谋；②Taunton 的目击——Justina 还活着，且故意留痕；③烧裙子——Everett 的愤怒与失控；④Eastleigh Park 的旧访——Justina 一直在暗中看着妹妹
+ch15 chapter fourteen.md:92 **读者视角提示**：烧衣服是 Everett 全章最失控的一刻。一个能这样处理妻子物品的人，说他"深爱妻子"就需要更多证据。
+ch15 chapter fourteen.md:98 **中文理解**：显然是的——就在你做那里"实际上的女主人"那些年。庄园对公众开放，她申请了参观。她说她看见宅子里最小的儿子在俯瞰人工湖的露台上画画。
+ch15 chapter fourteen.md:100 **关键词**：`de facto mistress`（实际上的女主人）、`applied for a tour`（申请参观）、`youngest son`（最小的儿子）、`man-made lake`（人工湖）
+ch15 chapter fourteen.md:104 **读者视角提示**：Justina 一直在暗中看着妹妹，这一点比任何对话都更能说明她的感情。记住"露台"与"人工湖"，它们是姐妹之间未被说出的联系。
+ch15 chapter fourteen.md:122 **中文理解**："我求 Mr. Holmes 出手，是因为我需要知道姐姐出了什么事，"Mrs. Watson 慢慢地说，声音沙哑。"可现在看起来，她是因为非常私人的理由离开的，而且活得好好的——至少活得还算好……"
+ch15 chapter fourteen.md:126 **为什么这样写**：`begged` 说明她当初的急切，`needed to know` 说明她要的不是破案，是安心。`private reasons` 是给姐姐留的体面，也是给自己留的退路。最后 `alive and well enou
+ch15 chapter fourteen.md:190 Taunton 的目击证明 Justina 活着，而且刻意让人看见她"独自离开"；Everett 烧裙子的气味暴露了他的怒气；Mrs. Watson 决定不再追查姐姐，Charlotte 却把调查转向 Mrs. Whitehill 之死——
+ch16 chapter fifteen.md:14 **线索结构**：①管家纠正 Broadfield——母子关系疏远，儿子的证词不可靠；②独自出门——不带管家的反常；③出发前的兴奋——恋爱的迹象；④Ludlow 的妇女大会——可能的邂逅场合；⑤"Cherchez l'homme"——Cha
+ch16 chapter fifteen.md:38 **中文理解**：所以不是她的生活乐趣减少了，而是她被姐姐的举动抛到了海上。
+ch16 chapter fifteen.md:74 **中文理解**：我可能需要稍微纠正一下，警探。Mr. Broadfield，您看，恐怕他——并不太了解自己的母亲。
+ch16 chapter fifteen.md:76 **关键词**：`correction`（纠正）、`I’m afraid`（恐怕）、`does—did not`（现在时改过去时的迟疑）、`know his mother very well`（很了解母亲）
+ch16 chapter fifteen.md:80 **读者视角提示**：这句话把 Broadfield 从"孝子"变成"局外人"。后面所有关于 Mrs. Whitehill 的判断，都要以管家的话为主，而不是儿子的。
+ch16 chapter fifteen.md:90 **为什么这样写**：`at least twice a year` 是一个被隐瞒的生活事实：儿子以为母亲足不出户，实际她一直在旅行。`felt very much at ease being away from home` 说明她不是被迫
+ch16 chapter fifteen.md:92 **读者视角提示**：这段解释了为什么儿子会相信"母亲很少旅行"。不是他撒谎，而是他被母亲有意蒙在鼓里。
+ch16 chapter fifteen.md:110 **中文理解**：女人的心不会随年龄枯萎。有些人因为有些男人不可信而对男人失望。可 Mrs. Whitehill 不同——她的每一任丈夫都宠爱她，她也喜欢结婚。
+ch16 chapter fifteen.md:166 管家 Hawthorn 纠正了儿子的说法：Mrs. Whitehill 一直独自旅行，只是瞒着儿子；这次真正反常的是她没带管家、出发前兴奋得像个恋爱中的女人——她在 Ludlow 的妇女大会后变得心不在焉，而 Charlotte 的办案方向
+ch17 chapter sixteen.md:14 **线索结构**：①空白信封与红漆盒——偷信者要的不是钱；②梯子与窗——入侵路线；③午夜骑马人——独立目击；④鸦片酊——管家为何没听见；⑤律师的密封信——死者想对儿子说的话；⑥Mrs. Osmond 的"托付"——Whitehill 之死可
+ch17 chapter sixteen.md:16 **人物弧线**：Mrs. Watson 承认自己"爱管闲事"的本性未变；Charlotte 显出她判断人心的方式——从自己母亲的经历出发；管家 Hawthorn 从尽责变成自责，她的"不窥私"成了调查的障碍。
+ch17 chapter sixteen.md:18 **叙事手法**：本章是标准的调查章：现场（房间、窗户、花园）—文件（账目、遗嘱）—人证（邻居、医生、女儿）。每一段都给出一件实物或一句证词，再用下一个问题把它推进。Mrs. Watson 的内心独白穿插其中，避免章节变成纯粹的笔录。
+ch17 chapter sixteen.md:32 **读者视角提示**：这句话解释了 Mrs. Watson 为什么会在别人的案子里格外投入。她自己的爱情与姐姐的故事，都在这份"爱看浪漫"里。
+ch17 chapter sixteen.md:38 **中文理解**："我见过我自己的母亲，在遇到一个极有魅力的男人时，把谨慎抛到九霄云外，"Miss Holmes 回答，帽子上卷曲的鸵鸟羽毛一晃一晃。"而她还没有 Mrs. Whitehill 做寡妇时享有的自由。"
+ch17 chapter sixteen.md:44 **读者视角提示**：Charlotte 的判断总带着对自家人的观察。记住她母亲的这段"前科"，后面若涉及家庭，可能还有回声。
+ch17 chapter sixteen.md:50 **中文理解**：确实。那个看上去悲痛欲绝的儿子，也可能把母亲推下海，然后回家装作一切正常，直到惊慌的 Mrs. Hawthorn 告诉他出了岔子。
+ch17 chapter sixteen.md:56 **读者视角提示**：这段是 Mrs. Watson 的脑内推演，不是证据。但它提醒读者：儿子的悲伤也可能是表演。
+ch17 chapter sixteen.md:116 **读者视角提示**：Miss Osmond 没见到 Whitehill，所以她的证词只能证明"来过"，不能证明"谈了什么"。真正的答案在母亲那一句遗言里。
+ch17 chapter sixteen.md:126 **为什么这样写**：`silent for a long time` 说明这句话不好说，甚至需要对女儿隐瞒。`entrust` 是关键动词：不是"告诉"，而是"托付"——带着责任与秘密。`certain people ... not ot
+ch17 chapter sixteen.md:134 **中文理解**：你——天哪，你们来这里，是因为你们认为 Mrs. Whitehill 的死与我母亲可能提出的请求有关？
+ch18 chapter seventeen.md:16 **人物弧线**：Lord Ingram 从"父亲"变成"调查者"，他对孩子的耐心与对案件的警觉并存；Gregory 从"传奇浪子"变成"意外的证人"；Livia 从"羞愧的告密者"变成"被托付的中间人"；Rebecca 从敌意变成主动求助
+ch18 chapter seventeen.md:126 **为什么这样写**：`all she has` 与 `all she is` 只差一个动词，却从"财产"滑到"身份"：Noble House 不只是她住的房子，是她成为谁的理由。`wherever she may be` 暗示母亲可能还活
+ch18 chapter seventeen.md:128 **读者视角提示**：Rebecca 对母亲的评价里没有温情，只有结构性的判断。她比任何人都清楚 Justina 的价值建立在什么上。
+ch19 chapter eighteen.md:28 **关键词**：`Holmes girls`（Holmes 家的女儿们）、`close`（亲密）、`take care of`（照料）、`with kid gloves`（小心翼翼地）
+ch19 chapter eighteen.md:38 **中文理解**：我觉得她很值得研究。Livia 太在意别人怎么想。我母亲也是。Henrietta 完全相反——她只取悦自己。结果她成了我们当中过得最好的。
+ch19 chapter eighteen.md:98 **中文理解**：妻子又高又瘦，丈夫又矮又圆；两人本来就平淡得像吐司，再戴上那副厚得滑稽的眼镜，更是毫无特征。
+ch19 chapter eighteen.md:110 **中文理解**："她没说，我们也没追问，"丈夫带着歉意说，"因为我们在路上遇到旅伴时，也不能过多透露自己的身份。"
+ch19 chapter eighteen.md:134 **中文理解**："我们都是优雅理论的建造者，不是吗？"Miss Charlotte 用细伞的尖端指向村绿地南边。"我看见邮局开门了。我提议，警探，我们电报 MacDonald，请他查一查那位悲痛的儿子 Chester Broadfield
+ch19 chapter eighteen.md:136 **关键词**：`builders`（建造者）、`elegant theories`（优雅的理论）、`whereabouts`（行踪）、`grieving son`（悲痛的儿子）
+ch20 chapter nineteen.md:10 **一句话概括**：Charlotte 说明怀疑 Chester Broadfield 的依据：认尸时他靴沿有黏土、袖口有石楠花屑，衣物没清理，像从伯明翰匆匆往返。MacDonald 回电证实：一名酷似 Broadfield 的男子 8 月
+ch20 chapter nineteen.md:14 **线索结构**：①黏土与石楠——把 Broadfield 放到 Devon；②Red Schooner 的 Whitby——化名与日期；③Emaline——他与 Carstairs 家的私人联系；④母亲是否知情——决定她为何去海岸；⑤"b
+ch20 chapter nineteen.md:16 **人物弧线**：Broadfield 从"悲痛的儿子"变成"笨拙的恋人"，再变成"自责的嫌疑人"；Charlotte 显出她的审讯方式——不威逼，只给对方一个体面的叙述空间；Mrs. Watson 从旁观者变成想替年轻人补课的人。
+ch20 chapter nineteen.md:26 **中文理解**：不过，我在 Ilfracombe 有机会近距离观察他：他来认母亲尸体时，我看见他靴子边缘有黏土的痕迹，裤脚——甚至袖口——上有细小的、干枯的淡紫色花屑。
+ch20 chapter nineteen.md:62 **中文理解**：请允许我向您保证，小姐，我们是在伯明翰一场有严格监护的舞会上认识的。我去那里，是因为我答应母亲要找个妻子；Emaline 去，是因为她照顾父母、又退隐社交圈为他们守丧，婚事一拖再拖。
+ch20 chapter nineteen.md:104 **读者视角提示**：这段是"通信"的来源。一个已婚女人与旧情人保持书信，在任何年代都足够让丈夫或母亲紧张。
+ch21 chapter twenty.md:10 **一句话概括**：Emaline Carstairs 应约来到 18 Upper Baker Street。Charlotte 先以"Broadfield 的沉默会被陪审团视为有罪"施压，再指出他娶 Emaline 的最大障碍是母亲会拼死
+ch21 chapter twenty.md:16 **人物弧线**：Emaline 从"苍白的嫌疑人妻子"变成"有具体委屈的女人"；Charlotte 从冷面审讯者显出一点体谅（递酒、递饼干）；Mrs. Watson 虽不在场，却通过 Charlotte 的转述继续影响读者对"婚姻"的判断
+ch21 chapter twenty.md:50 **中文理解**：在法官或陪审团眼里，他的沉默可能显得更致命。我相信你和你丈夫都已经后悔这段婚姻了吧？
+ch21 chapter twenty.md:62 **中文理解**：那样的话，横在 Broadfield 与他拼命想要的幸福之间的最大障碍，就不是你目前的已婚身份，而是他的母亲——她多半会拼尽全力反对他娶你，甚至不惜与他断绝关系。
+ch21 chapter twenty.md:68 **读者视角提示**：这句话是本章的动机核心。若母亲死了，障碍就消失；Charlotte 正是要 Emaline 自己听见这层意思。
+ch21 chapter twenty.md:78 **为什么这样写**：`turned out to be` 是幻灭的句式：她以为的深沉，其实是冷淡。`reserve but a mask` 把丈夫的沉默拆成伪装，`distraction` 则指出他心里有别人。`great as it w
+ch21 chapter twenty.md:80 **读者视角提示**：这段写出 Emaline 的隐忍，也写出她的误判：她以为时间能解决，其实丈夫的心从一开始就不在。
+ch21 chapter twenty.md:86 **中文理解**："后来 Mrs. Wellesley 回家了。"她的眼神暗下来。她也许早已放弃这段婚姻，可那种毁灭性的打击留下了很深的痕迹。"她回来后没几天，我就明白了：我丈夫晚婚，不是因为他找不到人，而是因为他花了那么久才终于放弃 Mr
+ch21 chapter twenty.md:90 **为什么这样写**：`Her eyes dimmed` 是身体先于语言的痛。`written off her marriage` 说明她已抽身，`devastation left a deep mark` 又说抽身不等于不痛。`not b
+ch21 chapter twenty.md:92 **读者视角提示**：这段解释了 Emaline 为什么转向 Chester：不是报复，而是她终于确认自己在丈夫心里排第二。
+ch21 chapter twenty.md:102 **为什么这样写**：`For once, I was wrong` 先制造一个惊喜的假象，`But` 立刻翻成更深的失望。`far worse than if he'd forgotten` 是这段的核心：忘记是疏忽，买错是"听见了却没记
+ch21 chapter twenty.md:116 **读者视角提示**：这段与巧克力那段互为因果：丈夫让她排第二，Chester 让她排第一。她的选择因此不只是爱情，也是自尊。
+ch21 chapter twenty.md:134 **中文理解**：这也许算不上最有力的辩护，但我真的相信 Chester 不知道 Mrs. Whitehill 就在这一带，也不知道她死了。他预想的是母亲可怕的质问和即将到来的贫困，不是自由或财富。
+ch22 chapter twenty-one.md:12 **情感弧线位置**：调查线在"针线"与"珠宝"之间打转，情感线却在 Rebecca 的自述里达到高潮。她的婚姻、她与 Reginald 的关系、她对母亲的复杂感情，全在这一章摊开；章末的"half siblings"把整个家族关系掀翻。
+ch22 chapter twenty-one.md:38 **中文理解**：这未必是一场预谋的犯罪。Mr. Gregory 也许并没有向 Mrs. Whitehill 提起 Cromer 这个名字。可谁说得准，他的妹妹 Miss Gregory 没有向旅店的其他客人提过呢？
+ch22 chapter twenty-one.md:92 **读者视角提示**：这段让 Rebecca 的恨意有了具体形状：她不是恨丈夫不爱她，而是恨他拿她的钱养别人。
+ch23 chapter twenty-two.md:10 **一句话概括**：Whitehill 的葬礼上，Mrs. Watson 仍在消化 Justina 的密信——"Acknowledge with notice in Times"，后附 Playfair 密码。Rebecca 那句"half
+ch23 chapter twenty-two.md:16 **人物弧线**：Broadfield 从"嫌疑人"变成"被身世击中的儿子"；Mrs. Watson 从追查者变成旁观者，眼看另一个家庭被秘密撕开；Charlotte 始终冷静，却在"Mrs. Whitehill 的谨慎"里看见了她自己的影
+ch23 chapter twenty-two.md:38 **中文理解**：Rebecca Wellesley 是不是问过 Reginald Carstairs：当年为什么不提娶她的事——然后被告知，她其实是 Everett Carstairs 的亲生女儿，因此是他的同父异母妹妹？
+ch23 chapter twenty-two.md:40 **关键词**：`raised the matter`（提出这件事）、`natural daughter`（亲生女儿、非婚生女）、`half sister`（同父异母的妹妹）
+ch23 chapter twenty-two.md:116 **读者视角提示**：这句话推翻"为私奔清理证据"的解释。Whitehill 的谨慎有更早的来源，可能与那封给儿子的密信有关。
+ch23 chapter twenty-two.md:134 **中文理解**："我不知道她为什么以为我不知道，"Broadfield 突然喊出来。"天哪，我长得跟他一模一样，尤其年轻的时候，我怎么可能不知道。我从不敢带朋友回家，怕他们问为什么我长得不像父亲，而像继父。每次站在他旁边，我都觉得难堪。"
+ch23 chapter twenty-two.md:178 Whitehill 的葬礼把她的多重恋情与身世秘密一起翻出：Justina 用 Playfair 密码传信，Rebecca 是 Everett 的亲生女儿，Arbuthnot 交出装满情书的红漆盒，而密封信揭出 Chester 的生父是 R
+ch24 chapter twenty-three.md:44 **读者视角提示**：这段写的是 Arbuthnot，也是 Mrs. Watson 自己：她一生都在处理"没被选中"的感觉，只是她的对象是姐姐。
+ch24 chapter twenty-three.md:62 **中文理解**：还是因为您认为，Miss Charlotte，那个从 Mrs. Whitehill 家偷走信的人，会像 Whitehill 指示儿子去做的那样，去拜访那位医生的诊所？
+ch24 chapter twenty-three.md:66 **为什么这样写**：`Or is it because you think` 是 Treadles 对 Charlotte 的读心，也是替读者把逻辑说全。`whoever took the letter` 把偷信者当成一个可追踪的人，`a
+ch24 chapter twenty-three.md:90 **为什么这样写**：`sticking her head out of the door` 是一个极具体的画面：不是拥抱，不是和解，只是日常的差遣。`quit her woolgathering` 是姐姐式的口气，`nag ... in 
+ch25 chapter twenty-four.md:10 **一句话概括**：Arbuthnot 从邮局取回 Whitehill 的信：若她遭遇不测，就把暗格里的信与密封信封交给警方。密封信里是 Mrs. Osmond 的忏悔书——她怀疑 Justina（当年的 Mrs. Robinson）用阿托
+ch25 chapter twenty-four.md:12 **情感弧线位置**：全书最重的一章。Mrs. Watson 从"姐姐可能被冤枉"一路读到"姐姐可能杀人"，再到"姐姐有动机杀 Whitehill"。Charlotte 先前的警告——"完整的真相可能夺走你自我安慰的能力"——在这里应验。
+ch25 chapter twenty-four.md:16 **人物弧线**：Justina 从"体面的姐姐"变成"可能的凶手"，但她杀死 Whitehill 的动机又被 P.S. 削弱；Mrs. Watson 从"想相信姐姐"变成"必须面对真相"；Charlotte 的冷静在这一章几乎成了残忍。
+ch26 chapter twenty-five.md:12 **情感弧线位置**：从 Rebecca 的身世震荡转到 Whitehill 命案的还原。前半章是一个家庭被一句谎言撕裂；后半章是一桩谋杀被一件织物钉死。Mrs. Watson 一边替 Rebecca 难过，一边不得不承认姐姐杀了人。
+ch26 chapter twenty-five.md:14 **线索结构**：①Rebecca 与 Reggie 的血缘——母亲的一句谎言；②Everett 的誓言——他是否可信；③Villa Inglese 的缆车——运输尸体的工具；④绿色织锦碎片——Whitehill 到过这里的物证；⑤Mrs.
+ch26 chapter twenty-five.md:16 **人物弧线**：Justina 从"可能的凶手"变成"确定的凶手"，但她的孤独也被写出来："Such a lonely business, murder."；Everett 从"深情的丈夫"变成"精于切割的共谋者"；Mrs. Watson
+ch26 chapter twenty-five.md:38 **中文理解**："我没有提，因为我不能提。Mamma 告诉我，你是 Papa 的女儿，Rebecca。你和我、和 Charlie 的血缘一样近。"
+ch26 chapter twenty-five.md:40 **关键词**：`couldn't`（不能）、`Papa’s daughter`（Papa 的女儿）、`closely related`（血缘相近）、`Charlie`（Charlie）
+ch26 chapter twenty-five.md:42 **为什么这样写**：`I didn't because I couldn't` 是 Reggie 的回答：不是不想娶，而是不能。`Mamma told me` 把谎言的责任交给母亲，`as closely related to me as
+ch26 chapter twenty-five.md:50 **中文理解**：我们已经上了火车，走到去德文郡海岸的半路，我才意识到自己一直在反复念叨："可我是 Reverend Robinson 的女儿啊。"
+ch26 chapter twenty-five.md:52 **关键词**：`halfway`（半路）、`realized`（意识到）、`repeating incessantly`（不停地重复）、`Reverend Robinson’s daughter`（Reverend Robinson 的女
+ch26 chapter twenty-five.md:80 **读者视角提示**：这段是 Mrs. Watson 的"相信"，不是证据。她的理由来自对姐姐性格的了解：一个追求完美的人不会偷情——却可能为了维持完美而杀人。
+ch26 chapter twenty-five.md:170 **中文理解**："也许这段时间里，Mr. Carstairs 一直是妻子的支柱，"Miss Charlotte 继续说，"可您会发现，警探，他也把自己与她的罪行切割得极其有效，不留任何牵连。"
+ch26 chapter twenty-five.md:174 **为什么这样写**：`pillar of strength` 先承认他的支持，`but` 再翻到另一面：支持与切割同时进行。`insulated himself most effectively` 用了一个工程词——绝缘，说明他不是被动地
+ch26 chapter twenty-five.md:214 Rebecca 的身世被母亲的一句谎言撕开，Everett 以性命发誓否认；而 Villa Inglese 的缆车与绿色织锦碎片证明 Whitehill 死在这里——Justina 独自杀人、移尸、再运回 High Burrow，Evere
+ch27 chapter twenty-six.md:14 **线索结构**：①Everett 的旅馆与别墅——他把妻子藏在 St. John's Wood；②伦敦宅邸的搜查——Charlotte 要的东西还没找到；③别墅门未反锁——有人刚离开或刚死；④Justina 的伤——太阳穴中弹，是自杀还是
+ch27 chapter twenty-six.md:38 **中文理解**：她有没有想过那个被她毒死的丈夫？还是她看着自己的"作品"，相信 Reverend Robinson 只是她命中注定要过的那种生活里一个可以接受的牺牲？
+ch27 chapter twenty-six.md:50 **中文理解**：Everett Carstairs 又是怎么面对妻子身上这杀人的一面的？他是什么时候知道的？是不是因为这个，他才总要求她证明爱他——因为只要她爱他爱得疯狂而深切，就不会像对待 Reverend Geoffrey Hammo
+ch28 chapter twenty-seven.md:16 **人物弧线**：Mrs. Watson 从悲伤的妹妹变成会开枪的女人；Charlotte 始终冷静，连发现密码都"不眨一下眼"；Everett 从"深情的鳏夫"变成"逃跑的嫌疑人"；Gables 的信仰被一句耳语击碎。
+ch28 chapter twenty-seven.md:62 **中文理解**：难怪她的女仆会相信她丈夫爱她。Mrs. Watson 对自己的衣橱颇为自豪，可 Justina 的收藏在数量与华美程度上完全不在一个量级。
+ch28 chapter twenty-seven.md:66 **为什么这样写**：`No wonder` 把衣橱与"丈夫的爱"连起来：一个女人若被这样供养，旁人自然会以为她被爱。`took great pride` 是 Mrs. Watson 的自我对照，`different order of ma
+ch28 chapter twenty-seven.md:92 **读者视角提示**：这份电报是本章的转折点。它把 Justina 从"嫌疑人"变成"死者"，也把 Everett 从"丈夫"变成"最后见到她的人"。
+ch28 chapter twenty-seven.md:104 **读者视角提示**：这一巴掌是 Mrs. Watson 全书最失控的一刻。她不是以侦探身份，而是以妹妹身份动手的。
+ch28 chapter twenty-seven.md:138 **为什么这样写**：`I understand your haste` 先共情，`I am also in the greatest hurry` 再把自己放进同一处境——她不是拦他，而是和他一样急。`But sir` 之后是底线：`po
+ch28 chapter twenty-seven.md:178 Noble House 的搜查找到绣着密码的婚纱衬裙，却等来 Justina 的死讯；Everett 回宅后先被 Mrs. Watson 扇耳光，再听到妻子死讯，坚称"不可能"后夺门而逃——Mrs. Watson 朝天开枪，逼他接受警方押送
+ch29 chapter twenty-eight.md:12 **情感弧线位置**：真相与恐惧同时到达。Mrs. Watson 读到姐姐的杀人自白，又看见姐姐的尸体；她对 Everett 的恨与对 Justina 的痛缠在一起。章末 Charlie 的请求把"找回失踪的孩子们"变成新的行动线。
+ch29 chapter twenty-eight.md:14 **线索结构**：①衬裙密码——Justina 的自白与 Everett 的操控；②Warthorpe House 地牢——另一个可能被砌死的女人；③凶案现场的整洁——枪杀不像发生过；④花瓶与弹痕——子弹可能先击中花瓶；⑤Reggie 与 
+ch29 chapter twenty-eight.md:16 **人物弧线**：Justina 从"冷面凶手"变成"被爱操控的凶手"：她的自白里有恐惧、有服从，也有"我被许诺了巨大的奖赏"的自我辩解。Everett 从"深情丈夫"变成"教唆者"，却仍无实证。Mrs. Watson 从复仇者变回调查者，
+ch29 chapter twenty-eight.md:42 **为什么这样写**：`did not die from childbirth` 先推翻官方说法，`I killed her` 再直接认罪。`at Everett Carstairs's urging` 把主谋指向丈夫，`He promis
+ch29 chapter twenty-eight.md:56 **读者视角提示**：这段是 Everett 操控 Justina 的核心证据：他用另一个女人的命，测试妻子是否还服从。
+ch29 chapter twenty-eight.md:114 **为什么这样写**：`exactly like this one` 把一只花瓶与祖父家连起来，`etched peacocks and flowers` 是具体的纹样。`she'd hated them` 是私人记忆：花瓶代表姐姐的挑剔与
+ch30 chapter twenty-nine.md:12 **情感弧线位置**：全书最大的反转：Justina 不是被丈夫杀的，而是被继子意外打死的。Mrs. Watson 的恨意突然失去对象——她恨的 Everett 没有动手，动手的是一个她看着长大的孩子。章末 Reggie 的忏悔把"谋杀"降
+ch30 chapter twenty-nine.md:16 **人物弧线**：Reggie 从"沉默的继承人"变成"误杀母亲的儿子"；Rebecca 从"骄傲的寡妇"变成"自责的目击者"；Mrs. Watson 从"复仇者"变成"无法恨任何人的旁观者"；Everett 从"嫌疑人"变成"失去妻子的丈
+ch30 chapter twenty-nine.md:110 **中文理解**：这个无害的男孩怎么会是造成 Justina 死亡的人——而不是那个把她变成扭曲的灰姑娘、带她进城堡、又顺手把她扭得更歪的丈夫？
+ch30 chapter twenty-nine.md:122 **中文理解**：他向父亲伸出手。可 Everett Carstairs 踉跄后退，一步，又一步。"我以为，"他低声说，泪水顺着脸流下来，"我以为那是 Broadfield 家的孩子。天哪，怎么会是你？不可能是你，Reggie。不可能是你。
+ch30 chapter twenty-nine.md:126 **为什么这样写**：`reached out` 与 `stumbled back` 是一组反向动作：儿子求靠近，父亲往后退。`I thought it was that Broadfield boy` 暴露了 Everett 一直在怀疑别
+ch30 chapter twenty-nine.md:138 **为什么这样写**：`straightened my arm and fired off to my right` 是极具体的动作，说明他确实开了枪，但方向不是母亲。`I meant to do that` 承认开枪是故意的，`to te
+ch31 chapter thirty.md:10 **一句话概括**：Justina 之死被认定为意外，Reggie 未被起诉，Everett 也因衬裙证据不被采信而获释。Mrs. Watson 失眠、参加葬礼、把钻石首饰交给 Rebecca。Everett 登门送来一本相册，里面有 Ju
+ch31 chapter thirty.md:12 **情感弧线位置**：全书最沉重的收束。正义没有到来：Reggie 无意杀人却背上人命，Everett 操纵一切却全身而退，Justina 死了却仍在保护儿子。Mrs. Watson 得到一本相册，也得到一段被调换的人生。
+ch31 chapter thirty.md:14 **线索结构**：①相册——姐妹的过去与 Justina 未说出口的爱；②Nesbitt 遗嘱——重男轻女的条款；③婴儿调换——Reggie 与 Rebecca 的真实身份；④Justina 的谎言——保护儿子的动机；⑤Everett 的"
+ch31 chapter thirty.md:78 **为什么这样写**：`Then she saw` 是一个迟到的发现：照片里的背景不是随便的花园，而是她们少女时代的现场。`weeded assiduously` 与 `sat around doing nothing` 重演了那场对话，`
+ch31 chapter thirty.md:90 **为什么这样写**：`stipulated` 是法律词，`male heirs of her body` 是苛刻的限定：女儿只是财产的通道，真正的继承人是她生的男孩。`revert back` 与 `split among` 说明如果没生
+ch31 chapter thirty.md:92 **读者视角提示**：这条遗嘱是全书所有谋杀的起点：为了保住财产，Everett 需要一个"儿子"。下一段会揭示他如何得到这个儿子。
+ch31 chapter thirty.md:98 **中文理解**：时候到了，他的妻子生下一个女儿；他的犯罪伙伴生下一个儿子。Mrs. Watson 还能听见 Charlotte 的声音，把那串不可阻挡的事件一一摆出。孩子被调换了。更恶的事也做了。
+ch31 chapter thirty.md:122 **中文理解**：是的，有那么多的遗憾与怅惘，可对一路上被他牺牲的人命、对从老 Nesbitt 的表亲们那里偷走的遗产，他没有悔意。
+ch32 chapter thirty-one.md:12 **情感弧线位置**：全书的收束与和解。案件以死亡开始，以母女相认结束；Everett 用死亡模仿他杀害的人，Mrs. Watson 则用坦白换回女儿。最后一声"Mamma"把开篇失去的称呼还了回来。
+ch32 chapter thirty-one.md:16 **人物弧线**：Everett 至死都在安排别人，连自己的死也写成一场对照；Mrs. Watson 从"替姐姐守密"变成"向女儿坦白"；Livia 从被动等待变成主动求婚；Penelope 从"被保护的孩子"变成"早就知道并体谅母亲的人"
+ch32 chapter thirty-one.md:62 **中文理解**：大多数大产业都设有"限嗣继承"，规定产业不得出售、分割或浪费，必须整体传给单一继承人——通常是最年长的儿子；这一做法与男性长子继承制一同兴起。
+ch32 chapter thirty-one.md:98 **中文理解**："我不知道。我可怜的母亲，就这么被除掉了。"Rebecca 看起来和 Mrs. Watson 在办案过程中常有的那种茫然无助一样。"这一切太难以消化了。你知道我的脑子抓住的是什么吗——我一直在难过的是什么？这意味着我们没有
+ch32 chapter thirty-one.md:102 **为什么这样写**：`done away with just like that` 是 Rebecca 对母亲之死的总结，语气平得可怕。`too much to take in` 是全家的状态。`latched onto` 说明她的悲伤找
+ch32 chapter thirty-one.md:158 **中文理解**：可我并不觉得难受。突然之间，我不再是个孤儿了；天哪，一个女孩要有多幸运，才能有你这样的母亲。
+ch32 chapter thirty-one.md:160 **关键词**：`orphan`（孤儿）、`lucky`（幸运的）、`have you as her mother`（有你这样的母亲）
+ch32 chapter thirty-one.md:170 **中文理解**："不，不用了，我的爱。这就够了。这一直都够了，"Mrs. Watson 说，呼吸着女儿头发的味道。石炭酸。多么幸福。
+ch32 chapter thirty-one.md:176 **读者视角提示**：`Carbolic acid` 呼应 Penelope 的医学教育，也呼应 Mrs. Watson 一生的选择：她最终得到的不是体面，是一个可以闻着头发说"够了"的女儿。
+ch32 chapter thirty-one.md:214 Everett 以阿托品自尽，至死模仿他杀害的人；Rebecca 选择暂缓公开家丑，Reggie 学会把罪责分担出去，Livia 向 Stephen 求婚。Mrs. Watson 去巴黎向 Penelope 坦白，却发现女儿早已知道——最后
+
+合计 637 行候选 / 35 个文件

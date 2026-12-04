@@ -7,7 +7,7 @@ modified: "2026-12-04"
 
 ## 本章导航
 
-**一句话概括**：一名来自 Shropshire 的年轻人 Chester Broadfield 前来认尸，凭母亲右肘内侧三颗呈等边三角形排列的红痣，确认死者是 Mrs. Whitehill。她生前留下密封信，嘱咐管家若十日内未归便转交儿子；信却在第七天不翼而飞。女仆 Dawkins 补充：Mrs. Carstairs 的衣物少了一些，但旅行提包全在；她还记得女主人温柔注视第二件婚纱的样子。章末 Lord Ingram 挥着电报：有人在 Taunton 见过 Mrs. Carstairs。
+**一句话概括**：一名来自 Shropshire 的年轻人 Chester Broadfield 前来认尸，凭母亲右肘内侧三颗呈等边三角形排列的红痣，确认死者是 Mrs. Whitehill。她生前留下密封信，嘱咐管家若十日内未归便转交儿子；信却在七天后不翼而飞。女仆 Dawkins 补充：Mrs. Carstairs 的衣物少了一些，但旅行提包全在；她还记得女主人温柔注视第二件婚纱的样子。章末 Lord Ingram 挥着电报：有人在 Taunton 见过 Mrs. Carstairs。
 
 **情感弧线位置**：从"尸体身份未定"的悬置落到"死者另有其人"的确认，情绪短暂松弛，又立刻被新线索拉紧。Mrs. Whitehill 的密封信与失踪的衣物说明这不是单纯的意外；Dawkins 的婚纱回忆则让 Justina 的婚姻多了一层柔软的背面。
 
@@ -65,7 +65,7 @@ modified: "2026-12-04"
 
 **为什么这样写**：`Seven days passed` 先把时间推到"十天"期限之内，制造紧迫感。`dust` 是个日常动作，却正好撞见异常。`aired out the room daily` 是管家的尽责证明，也排除"房间久无人进"的可能——信不是被遗忘，而是被人拿走。日常细节在这里变成了不在场证明。
 
-**读者视角提示**：信在第七天消失，而 Mrs. Whitehill 的十天期限未到。拿走信的人知道期限，也知道信的存在。
+**读者视角提示**：信在七天后消失，而 Mrs. Whitehill 的十天期限未到。拿走信的人知道期限，也知道信的存在。
 
 ---
 
@@ -151,4 +151,4 @@ modified: "2026-12-04"
 
 ## 一句话总结
 
-尸体被确认为 Mrs. Whitehill——她带着一封"十日内未归便转交儿子"的密封信来到 Devon，信却在第七天失踪；Dawkins 的证词补出 Justina 失踪衣物与留存提包的矛盾，也留下她温柔注视婚纱的一幕；而 Taunton 的目击者，让"Justina 还活着"第一次有了人证。
+尸体被确认为 Mrs. Whitehill——她带着一封"十日内未归便转交儿子"的密封信来到 Devon，信却在七天后失踪；Dawkins 的证词补出 Justina 失踪衣物与留存提包的矛盾，也留下她温柔注视婚纱的一幕；而 Taunton 的目击者，让"Justina 还活着"第一次有了人证。

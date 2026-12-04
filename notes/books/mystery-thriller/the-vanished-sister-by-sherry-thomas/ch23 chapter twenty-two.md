@@ -7,7 +7,7 @@ modified: "2026-12-04"
 
 ## 本章导航
 
-**一句话概括**：Whitehill 的葬礼上，Mrs. Watson 仍在消化 Justina 的密信——"Acknowledge with notice in Times"，后附 Playfair 密码。Rebecca 那句"half siblings"也被证实：她是 Everett Carstairs 的亲生女儿，与 Reginald 同父异母。调查转到 Lady Vardon 与 Whitehill 的旧情人：Lady Vardon 远在百慕大且健在；葬礼上，Mrs. Hawthorn 指认出一位持有 Whitehill 提包的 Mr. Arbuthnot，包中红漆盒里装着多位绅士的来信。遗嘱宣读后，Whitehill 留给儿子的密封信揭出：Chester 的生父是 Reverend Rutherford，而非他以为的父亲。
+**一句话概括**：Whitehill 的葬礼上，Mrs. Watson 仍在消化 Justina 的密信——"Acknowledge with notice in Times"，后附 Playfair 密码。Rebecca 那句"half siblings"仍悬着：她被告知是 Everett Carstairs 的亲生女儿、与 Reginald 同父异母，但 Everett 否认。调查转到 Lady Vardon 与 Whitehill 的旧情人：Lady Vardon 远在百慕大且健在；葬礼上，Mrs. Hawthorn 指认出一位持有 Whitehill 提包的 Mr. Arbuthnot，包中红漆盒里装着多位绅士的来信。遗嘱宣读后，Whitehill 留给儿子的密封信揭出：Chester 的生父是 Reverend Rutherford，而非他以为的父亲。
 
 **情感弧线位置**：从葬礼的肃穆转入身世的震荡。前半章是悼词与追踪，后半章是两封信的揭秘——一封来自 Justina，一封来自 Whitehill。两封信都在说：死者/失踪者早已安排好自己身后的事。
 
@@ -125,7 +125,7 @@ modified: "2026-12-04"
 
 **为什么这样写**：`whom he and the world believed to be his father` 先把"世人以为"摆出来，再用 `had in fact not sired him` 推翻。`unfortunate injury` 写得极含蓄，读者要自己补出"失去生育能力"。`reached out to his good friend` 把一桩可能难堪的交易写成朋友间的求助，语气克制，反而更让人难受。
 
-**读者视角提示**：这封信解释了 Broadfield 的身世，也解释了 Whytehill 为何对儿子心存愧疚。它与 Rebecca 的身世形成对照：两个家庭都在"父亲"这个词上藏了秘密。
+**读者视角提示**：这封信解释了 Broadfield 的身世，也解释了 Whitehill 为何对儿子心存愧疚。它与 Rebecca 的身世形成对照：两个家庭都在"父亲"这个词上藏了秘密。
 
 ---
 
