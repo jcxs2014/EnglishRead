@@ -1,0 +1,55 @@
+{
+ "book": "tomorrow-is-a-new-day-by-jane-crane",
+ "chapter": "ch09",
+ "text": "notes/books/novels/tomorrow-is-a-new-day-by-jane-crane/text/ch09_chapter_9.txt",
+ "facts": [
+  {
+   "fact": "Faith 一下午联系旧友，人人都说有伴侣、孩子或工作走不开，她发现自己已经被落下两年。",
+   "anchor": "two years was long enough for Faith to get left behind",
+   "start": 457,
+   "end": 511
+  },
+  {
+   "fact": "她翻到 Rob 的号码，手指悬在拨号键上，最后还是关掉手机扔到沙发上。",
+   "anchor": "Her finger hovered over the call button",
+   "start": 985,
+   "end": 1024
+  },
+  {
+   "fact": "Grace 发短信约三姐妹当晚喝酒，Faith 撒谎说自己已有安排。",
+   "anchor": "Already got plans",
+   "start": 7576,
+   "end": 7593
+  },
+  {
+   "fact": "两个妹妹吵到尖叫，母亲 Maggie 把茶壶砸在茶几上才让她们停下。",
+   "anchor": "Maggie slammed the teapot down onto the coffee table.",
+   "start": 9975,
+   "end": 10028
+  },
+  {
+   "fact": "Maggie 哭着说等她和爸爸不在了，姐妹俩就只剩彼此，家人最重要。",
+   "anchor": "When me and your dad are gone, you’ll only have each other.",
+   "start": 10266,
+   "end": 10325
+  },
+  {
+   "fact": "Hope 的真正来意是通知 Faith：她和 Rob 很快要同居，要 Faith 清楚边界。",
+   "anchor": "We’re going to be moving in together soon.",
+   "start": 12915,
+   "end": 12957
+  },
+  {
+   "fact": "Faith 说 Rob 只是来店里买三明治，又故意开玩笑说他们在熟食柜台做了爱。",
+   "anchor": "Then we had sex on the deli counter",
+   "start": 13543,
+   "end": 13578
+  },
+  {
+   "fact": "Faith 让 Hope 转告 Grace：她想她，很快就会联系。",
+   "anchor": "Tell her I miss her, and I’ll be in touch soon.",
+   "start": 13998,
+   "end": 14045
+  }
+ ]
+}
