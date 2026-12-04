@@ -63,7 +63,7 @@ modified: "2026-12-04"
 
 **为什么这样写**：他在同事尸骨未寒时开口要删邮件，而且用「标准流程」四个字把销毁证据包装成合规操作。作者让 Preston 的恶不带情绪——他不是在慌张灭迹，是在按流程办事。这种冷静比咆哮更让人害怕。
 
-**读者视角提示**：wiped 与上一章的「水汽损坏录像」形成一对：一个用超自然抹掉痕迹，一个用权力抹掉痕迹。两种「消失」在同一本书里并行。
+**读者视角提示**：wiped 与同章前段 Paul 讲的「水汽损坏录像」形成一对：一个用超自然抹掉痕迹，一个用权力抹掉痕迹。两种「消失」在同一本书里并行。
 
 > **原句 6:** "“I trust that I don't need to remind you of your NDA, Ward?” Ethan swallowed as he choked out the words. “N-No, sir,” he said, his nails digging into his legs as he gripped them tight under the desk."
 

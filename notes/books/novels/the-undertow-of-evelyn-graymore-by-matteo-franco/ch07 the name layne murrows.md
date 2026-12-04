@@ -23,7 +23,7 @@ modified: "2026-12-04"
 
 **为什么这样写**：先用「希望」再立刻掐断，是本章的开门节奏：她以为自己会醒在家里，作者用一个身体信号否掉这个可能。hunger 被放在最后才出现，前面全是「痛」与「熟悉感」——读者和她一起，先感到不对，再知道哪里不对。
 
-**读者视角提示**：注意 pain 被形容成「熟悉」——她对疼痛并不陌生（上一章刚死过一遍）。真正陌生的是 hunger，这一章要教她认识它。
+**读者视角提示**：注意 pain 被形容成「熟悉」——她对疼痛并不陌生（两章前刚死过一遍）。真正陌生的是 hunger，这一章要教她认识它。
 
 > **原句 2:** "“Now, now, princess…don’t you remember, you wanted this?” His voice echoed around me as the billowing shadows began to encircle me, as if I were prey being hunted by a wild animal."
 

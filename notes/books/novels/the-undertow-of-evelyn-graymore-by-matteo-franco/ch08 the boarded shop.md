@@ -43,7 +43,7 @@ modified: "2026-12-04"
 
 **为什么这样写**：整段最重的是「clinical」——医院、停尸房、公文用的词。钉在门上的不是仇人的名字，是一家公司的名字：暴力被制度化了，连署名都不必是 Preston 本人。
 
-**读者视角提示**：上一章 Preston 说「一个电话就能让你们流落街头」，这一章牌子替他兑现了。读者此刻才知道那不是醉话。
+**读者视角提示**：钉在门上的不是仇人的名字，是一家公司的名字：暴力被制度化了，连署名都不必是 Preston 本人。第 4 章后巷里 Preston 提过的「一个电话」，在这里以一块胶合板的形式兑现。
 
 > **原句 4:** "“Oh…I’m sorry to tell you, but Mr. Graymore passed away, right after his daughter went missin’. They shut the place down immediately.” He sighed, “A tragedy, really. They were good people.”"
 
