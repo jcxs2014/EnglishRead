@@ -17,17 +17,17 @@
 | 7 | ch07 | Seven | 1780 | ✅ 6 块 rc=0 | ef6ff101b |
 | 8 | ch08 | Eight | 1281 | ✅ 4 块 rc=0 | 76eafbc26 |
 | 9 | ch09 | Nine | 2957 | ✅ 7 块 rc=0 | 8215d504d |
-| 10 | ch10 | Ten | 2888 | | |
-| 11 | ch11 | Eleven | 1869 | | |
-| 12 | ch12 | Twelve | 7112 | | |
-| 13 | ch13 | Thirteen | 2155 | | |
-| 14 | ch14 | Fourteen | 1413 | | |
-| 15 | ch15 | Fifteen | 2431 | | |
-| 16 | ch16 | Sixteen | 2820 | | |
-| 17 | ch17 | Seventeen | 1386 | | |
-| 18 | ch18 | Eighteen | 1005 | | |
-| 19 | ch19 | Nineteen | 3802 | | |
-| 20 | ch20 | Twenty | 3131 | | |
+| 10 | ch10 | Ten | 2888 | ✅ 8 块 rc=0 | 56a6c9072 |
+| 11 | ch11 | Eleven | 1869 | ✅ 6 块 rc=0 | bb2f22b26 |
+| 12 | ch12 | Twelve | 7112 | ✅ 13 块 rc=0 | 7f4b851a4 |
+| 13 | ch13 | Thirteen | 2155 | ✅ 6 块 rc=0 | 720d6f128 |
+| 14 | ch14 | Fourteen | 1413 | ✅ 4 块 rc=0 | 9ca10c6c5 |
+| 15 | ch15 | Fifteen | 2431 | ✅ 6 块 rc=0 | 5fc714050 |
+| 16 | ch16 | Sixteen | 2820 | ✅ 6 块 rc=0 | 4f4c0c4cb |
+| 17 | ch17 | Seventeen | 1386 | ✅ 4 块 rc=0 | 93c0c32b8 |
+| 18 | ch18 | Eighteen | 1005 | ✅ 4 块 rc=0 | 45770ceb3 |
+| 19 | ch19 | Nineteen | 3802 | ✅ 6 块 rc=0 | 25cf0bba1 |
+| 20 | ch20 | Twenty | 3131 | ✅ 6 块 rc=0 | 69bc5723e |
 | 21 | ch21 | Twenty-One | 4345 | | |
 | 22 | ch22 | Twenty-Two | 1971 | | |
 | 23 | ch23 | Twenty-Three | 2536 | | |
