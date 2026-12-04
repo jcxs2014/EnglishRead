@@ -1,0 +1,55 @@
+{
+ "book": "what-the-chrysalis-keeps-by-mica-merrill-rice",
+ "chapter": "ch01",
+ "text": "notes/books/novels/what-the-chrysalis-keeps-by-mica-merrill-rice/text/ch01_chapter_1.txt",
+ "facts": [
+  {
+   "fact": "Imogen 每晚在 Brody 的地下拳场打黑拳，赛前反复对自己念两条杀人犯守则：不说、快跑",
+   "anchor": "don’t tell and run like hell",
+   "start": 88,
+   "end": 116
+  },
+  {
+   "fact": "她每赢一场拿一百美元，输了分文没有",
+   "anchor": "I get a hundred bucks if I win. Nothing if I lose.",
+   "start": 2031,
+   "end": 2081
+  },
+  {
+   "fact": "台上她被叫 Mexican cutie、Egyptian Goddess、Puerto Rican Lolita，却从不说明自己是海地裔美国人",
+   "anchor": "I don’t bother to tell them I’m Haitian-American",
+   "start": 4230,
+   "end": 4278
+  },
+  {
+   "fact": "Red 这个绰号来自她穿红色抹胸和运动裤、结巴地出现在陌生人 Mabel 家门口那天",
+   "anchor": "arrives tongue tied on the doorstep of a stranger in nothing but a red tube top",
+   "start": 1039,
+   "end": 1118
+  },
+  {
+   "fact": "打拳时她闪回那一夜：握刀捅进他的脖子，血喷出来，那人倒地",
+   "anchor": "In one fluid motion, I ram it into his neck.",
+   "start": 5091,
+   "end": 5135
+  },
+  {
+   "fact": "搏斗与杀人回忆同步倒数，从五分钟一路切到一分钟",
+   "anchor": "Five minutes.",
+   "start": 2826,
+   "end": 2839
+  },
+  {
+   "fact": "最终她把对手打晕，Brody 宣布她获胜",
+   "anchor": "She is alive. He is still dead.",
+   "start": 6824,
+   "end": 6855
+  },
+  {
+   "fact": "她从在森林里浑身是血醒来那夜起就一路逃亡",
+   "anchor": "Like I have every night since waking in the forest covered in blood.",
+   "start": 237,
+   "end": 305
+  }
+ ]
+}
