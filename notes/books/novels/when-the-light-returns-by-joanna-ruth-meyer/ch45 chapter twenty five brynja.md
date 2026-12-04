@@ -34,19 +34,19 @@ modified: "2026-12-04"
 **为什么这样写**：这一块用一个「不灌火的空球」写悲痛：她手上做着的活停了，因为要说的那句话太重。作者让「他自己的选择」和「她没有选择」并排，是这位母亲在替女儿区分两种死——丈夫是自杀，女儿是被牺牲的。
 **读者视角提示**：记住「空球」：这一章里她手里那个没灌火的球，就是她说不出口的东西。
 
-> **原句 4:** "“She was away from home for half her life,” Dagfinna cries, “away from me, serving my brother, your Lords-damned father. She never came back. I haven’t seen my daughter since she was thirteen years old.”"
-
-**中文理解**：「她半辈子都不在家，」Dagfinna 哭喊，「离开我，去服侍我哥哥——你那个该下地狱的父亲。她再也没回来。从我女儿十三岁起，我就没见过她。」
-**关键词**：away from home for half her life / serving my brother / your Lords-damned father / never came back / since she was thirteen
-**为什么这样写**：这一块把「丧女」算到具体的人头上：不是命运，是她的哥哥，也就是 Brynja 的父亲。作者让「十三岁」这个年龄出现，因为从那一年起，这个母亲就只剩等待。而「你那个该下地狱的父亲」这句，把姑侄之间最后一点体面也撕了。
-**读者视角提示**：把这一块和第一章「父亲的 Collection」对上：被收进笼子的从来不只孩子，还有他们的家人。
-
-> **原句 5:** "Her hands still, but her shoulders shake. “She has promised me my Indridi. A host of Vaxandi, to bring her back to life.” Horror grips me."
+> **原句 4:** "Her hands still, but her shoulders shake. “She has promised me my Indridi. A host of Vaxandi, to bring her back to life.” Horror grips me."
 
 **中文理解**：她的手停了，肩膀却在抖。「她答应把我的 Indridi 还给我。一整队 Vaxandi，让她复活。」恐惧攫住了她。
 **关键词**：her hands still / her shoulders shake / promised me my Indridi / a host of Vaxandi / bring her back to life / Horror grips me
 **为什么这样写**：这一块用「手停、肩抖」写崩溃：一个人可以继续干活，也可以继续相信，但身体会分开来做这两件事。作者让「复活」这个承诺出现，因为这是女王收买所有人最贵的一张支票——她卖的不是权力，是死人。
 **读者视角提示**：记住「复活」：这一章之后，你会明白这个宫里每一个人的价码。
+
+> **原句 5:** "“She was away from home for half her life,” Dagfinna cries, “away from me, serving my brother, your Lords-damned father. She never came back. I haven’t seen my daughter since she was thirteen years old.”"
+
+**中文理解**：「她半辈子都不在家，」Dagfinna 哭喊，「离开我，去服侍我哥哥——你那个该下地狱的父亲。她再也没回来。从我女儿十三岁起，我就没见过她。」
+**关键词**：away from home for half her life / serving my brother / your Lords-damned father / never came back / since she was thirteen
+**为什么这样写**：这一块把「丧女」算到具体的人头上：不是命运，是她的哥哥，也就是 Brynja 的父亲。作者让「十三岁」这个年龄出现，因为从那一年起，这个母亲就只剩等待。而「你那个该下地狱的父亲」这句，把姑侄之间最后一点体面也撕了。
+**读者视角提示**：把这一块和第一章「父亲的 Collection」对上：被收进笼子的从来不只孩子，还有他们的家人。
 
 > **原句 6:** "Finnur sets his jaw, looking suddenly far older than his sixteen years. “It’s time we spread all our cards out, Brynja, and see who holds the winning hand.”"
 
