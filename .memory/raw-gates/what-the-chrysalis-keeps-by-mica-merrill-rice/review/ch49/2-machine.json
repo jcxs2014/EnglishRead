@@ -1,0 +1,276 @@
+{
+  "chapter": 49,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/what-the-chrysalis-keeps-by-mica-merrill-rice/ch49 epilogue.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/what-the-chrysalis-keeps-by-mica-merrill-rice/text/ch49_epilogue.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "I open the door to the New York City apartment Annabelle and I share, flinging my shoes into the mini pile I’ve collecte",
+          "ok": true,
+          "pos": 9
+        },
+        {
+          "text": "Fifteen years have passed since I lost Taryn. Though the ache never leaves me, it only changes shape. I still find her w",
+          "ok": true,
+          "pos": 775
+        }
+      ],
+      "words": 62
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "“Happy birthday, Taryn. I hope your toes are in the sand somewhere.” I say softly. She would have been thirty-six today",
+          "ok": true,
+          "pos": 921
+        }
+      ],
+      "words": 21
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "There were days when I wasn’t sure I’d ever see her again. It felt like she was in prison for an eternity, locked up for",
+          "ok": true,
+          "pos": 1608
+        }
+      ],
+      "words": 52
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "Taryn’s body was never found. That has been the hardest part—not knowing where she was. I wanted a place where I could h",
+          "ok": true,
+          "pos": 3471
+        },
+        {
+          "text": "Annabelle and Hunter helped me find the best spot at Green-Lawn Cemetery. She will have the shade of the trees and views",
+          "ok": true,
+          "pos": 3684
+        },
+        {
+          "text": "But not yet",
+          "ok": true,
+          "pos": 3859
+        }
+      ],
+      "words": 81
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "Annabelle had shared the exact whereabouts of the other women’s bodies—all but one were accounted for: Hazel",
+          "ok": true,
+          "pos": 4718
+        },
+        {
+          "text": "the woman who I named Zoe from the forest in Claiborne. Her real name was Ambi and I made sure that’s what was etched in",
+          "ok": true,
+          "pos": 5129
+        }
+      ],
+      "words": 45
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "Inside is a single picture",
+          "ok": true,
+          "pos": 7539
+        },
+        {
+          "text": "Standing in front of the Eiffel Tower is a woman with unmistakably confident eyes. Her lips reach ear to ear in a way th",
+          "ok": true,
+          "pos": 7567
+        },
+        {
+          "text": "Dangling around her neck, is a single key on a chain",
+          "ok": true,
+          "pos": 7787
+        },
+        {
+          "text": "Hazel is alive. And so are we",
+          "ok": true,
+          "pos": 8006
+        }
+      ],
+      "words": 54
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 69,
+        "关键词": 0,
+        "为什么这样写": 71,
+        "读者视角提示": 22
+      },
+      "cjk_ratio": {
+        "中文理解": 0.75,
+        "关键词": 0.0,
+        "为什么这样写": 0.65,
+        "读者视角提示": 0.32
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 36,
+        "关键词": 0,
+        "为什么这样写": 68,
+        "读者视角提示": 21
+      },
+      "cjk_ratio": {
+        "中文理解": 0.68,
+        "关键词": 0.0,
+        "为什么这样写": 0.88,
+        "读者视角提示": 0.48
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 56,
+        "关键词": 0,
+        "为什么这样写": 71,
+        "读者视角提示": 25
+      },
+      "cjk_ratio": {
+        "中文理解": 0.68,
+        "关键词": 0.0,
+        "为什么这样写": 0.6,
+        "读者视角提示": 0.47
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 89,
+        "关键词": 0,
+        "为什么这样写": 65,
+        "读者视角提示": 24
+      },
+      "cjk_ratio": {
+        "中文理解": 0.66,
+        "关键词": 0.0,
+        "为什么这样写": 0.56,
+        "读者视角提示": 0.63
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 54,
+        "关键词": 0,
+        "为什么这样写": 65,
+        "读者视角提示": 16
+      },
+      "cjk_ratio": {
+        "中文理解": 0.57,
+        "关键词": 0.0,
+        "为什么这样写": 0.62,
+        "读者视角提示": 0.34
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 73,
+        "关键词": 0,
+        "为什么这样写": 78,
+        "读者视角提示": 38
+      },
+      "cjk_ratio": {
+        "中文理解": 0.78,
+        "关键词": 0.0,
+        "为什么这样写": 0.66,
+        "读者视角提示": 0.69
+      }
+    }
+  ],
+  "form": {
+    "h1": "49. Epilogue",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 6,
+    "block_median": 6,
+    "block_range": [
+      4,
+      9
+    ],
+    "profile": "novels",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 6,
+    "quote_long": 0,
+    "segments": 13,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 1540,
+    "block_target": [
+      3,
+      5
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 48 章中位 7、最高 9（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

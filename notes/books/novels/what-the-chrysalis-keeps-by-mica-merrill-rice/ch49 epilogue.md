@@ -6,7 +6,7 @@ modified: "2026-12-04"
 # 49. Epilogue
 
 ## 本章导航
-- **一句话概括**：十五年后，Imogen 在纽约做夜班护士，与 Annabelle 住 Hunter 父母的 Soho 公寓。Taryn 的生日这天，她们要去墓园看她：Taryn 的遗体从未找到，Annabelle 因当年的案子服过刑，Peyton 帮她们把 Swallowtail 交还保护协会。出门前，信箱里掉出一封巴黎寄来的信——一张照片：Hazel 站在埃菲尔铁塔前，活着。
+- **一句话概括**：十五年后，Imogen 在纽约做夜班护士，与 Annabelle 住 Hunter 父母的 Soho 公寓。Taryn 的生日这天，她们要去墓园看她：Taryn 的遗体从未找到，Annabelle 因当年的案子服过刑，Peyton 帮她们拆掉 Fiona 留下的产权欺诈、把 Swallowtail 交还保护协会。出门前，信箱里掉出一封巴黎寄来的信——一张照片：Hazel 站在埃菲尔铁塔前，活着。
 - **情感弧线位置**：尾声：创伤被安放进日常（工作、家庭、墓园、防身课）；最后一个悬念落地。
 - **Tropes 兑现/反转**：团圆结局 trope 兑现；反转是「团圆」的名单——死了那么多人，而唯一没有墓碑的那个还活着。
 - **人物弧线**：Imogen：从逃亡者变成夜班护士、手语学习者和「Titi」；她不再靠消失保护自己，而是靠照顾别人活着。
@@ -17,7 +17,7 @@ modified: "2026-12-04"
 
 **中文理解**：她打开与 Annabelle 合住的纽约公寓门，把鞋扔进门边那堆小鞋堆，然后倒在客厅沙发上。……失去 Taryn 已经十五年了。疼痛从未离开，只是换了形状；她仍以不同的方式发现姐姐在自己身边。
 **关键词**：flinging my shoes / Fifteen years / the ache never leaves me / only changes shape
-**为什么这样写**：开篇全是生活细节：鞋堆、沙发、下班。十五年不用解释，用「the ache...only changes shape」一句带过——这是全书对悲伤最成熟的说法：它不消失，只变形。鞋堆这个小画面说明她终于有了一个可以随便扔鞋的地方。
+**为什么这样写**：开篇全是生活细节：鞋堆、沙发、下班。十五年不用解释，用「the ache...only changes shape」一句带过——这是全书对悲伤极成熟的说法：它不消失，只变形。鞋堆这个小画面说明她终于有了一个可以随便扔鞋的地方。
 **读者视角提示**：记住「changes shape」：这句可以和第一章的「mountain of scars inside of me」对照——伤还在，但不再需要藏。
 
 > **原句 2:** "“Happy birthday, Taryn. I hope your toes are in the sand somewhere.” I say softly. She would have been thirty-six today."
