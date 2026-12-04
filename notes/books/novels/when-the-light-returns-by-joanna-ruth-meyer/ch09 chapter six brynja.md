@@ -96,7 +96,7 @@ modified: "2026-12-04"
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
 | looming | 赫然耸现，逼近 | I turn my head slightly to see Brandr looming on the queen’s left side, clothed in his prismatic robes with his multicolored gem flashing on his brow. |
-| clotting | 凝结，结块 | I blink at her, fear sliding down my spine, the cut on my knee stiffening as it begins to clot. |
+| clot | 凝结，结块 | I blink at her, fear sliding down my spine, the cut on my knee stiffening as it begins to clot. |
 | roiling | 翻腾，翻滚 | My stomach is roiling. |
 | mar | 损毁，破坏（外观） | This close I see that her dark skin really is smooth and flawless, not the barest scratch or freckle to mar it, like she is made of blown glass. |
 
