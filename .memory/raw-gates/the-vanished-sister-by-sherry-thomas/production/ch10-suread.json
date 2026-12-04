@@ -1,0 +1,67 @@
+{
+ "book": "the-vanished-sister-by-sherry-thomas",
+ "chapter": "ch10",
+ "text": "notes/books/mystery-thriller/the-vanished-sister-by-sherry-thomas/text/ch10_chapter_nine.txt",
+ "facts": [
+  {
+   "fact": "Livia 记得 1886 年 12 月 Stephen 因 Moriarty 一条消息从她生活中消失的旧事，如今又为他担心。",
+   "anchor": "cold December morning in 1886",
+   "start": 771,
+   "end": 800
+  },
+  {
+   "fact": "Bideford 的 MacDonald 警探前来向 Sherrinford Holmes 请教案件。",
+   "anchor": "Inspector MacDonald of the Bideford Constabulary",
+   "start": 6391,
+   "end": 6439
+  },
+  {
+   "fact": "Mrs. Carstairs 房里留下一封短信：“对不起，但你再也见不到我了。”",
+   "anchor": "you will never see me again",
+   "start": 8568,
+   "end": 8595
+  },
+  {
+   "fact": "卖火柴与糖果的女人认出 Justina，说她几天前付六便士托她代买当天早晨第一班去 Taunton 的车票。",
+   "anchor": "first train out in the morning bound for Taunton",
+   "start": 10878,
+   "end": 10926
+  },
+  {
+   "fact": "Everett 从伦敦发电报：今晚末班车回 Ilfracombe。",
+   "anchor": "Will arrive in Ilfracombe on the last train tonight.",
+   "start": 12581,
+   "end": 12633
+  },
+  {
+   "fact": "Charlotte 提醒 Mrs. Watson：完整的真相可能让她失去自我安慰的余地。",
+   "anchor": "the full, unfettered truth",
+   "start": 16406,
+   "end": 16432
+  },
+  {
+   "fact": "Mrs. Watson 回答：她无法忍受继续无知，宁愿知道真相。",
+   "anchor": "my ignorance has become intolerable",
+   "start": 16893,
+   "end": 16928
+  },
+  {
+   "fact": "Charlotte 接受委托，替 Mrs. Watson 查明真相。",
+   "anchor": "I accept your commission",
+   "start": 19362,
+   "end": 19386
+  },
+  {
+   "fact": "Charlotte 说 Albrecht 的党羽年初注册了空壳公司 Lucerne Exports，之后没有大动作。",
+   "anchor": "Lucerne Exports",
+   "start": 2275,
+   "end": 2290
+  },
+  {
+   "fact": "Mrs. Watson 并不信任 Everett，但也不认为一定是他害了 Justina。",
+   "anchor": "did away with Justina",
+   "start": 21395,
+   "end": 21416
+  }
+ ]
+}
