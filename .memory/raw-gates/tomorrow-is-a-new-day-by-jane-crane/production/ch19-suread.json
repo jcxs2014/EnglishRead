@@ -1,0 +1,55 @@
+{
+ "book": "tomorrow-is-a-new-day-by-jane-crane",
+ "chapter": "ch19",
+ "text": "notes/books/novels/tomorrow-is-a-new-day-by-jane-crane/text/ch19_chapter_19.txt",
+ "facts": [
+  {
+   "fact": "Faith 已联系殡仪馆，Hope 的遗体停在那里，家属可以去见她。",
+   "anchor": "They’ve got her… Hope… there now.",
+   "start": 1542,
+   "end": 1575
+  },
+  {
+   "fact": "Grace 对 Faith 说这次不会再把一切丢给她一个人处理。",
+   "anchor": "Not again.",
+   "start": 1194,
+   "end": 1204
+  },
+  {
+   "fact": "三姐妹的旧房间一点没变：同样的芭蕾粉墙色、两个便宜白衣柜、三张单人床。",
+   "anchor": "Same wall colour (Ballerina Pink)",
+   "start": 4392,
+   "end": 4425
+  },
+  {
+   "fact": "Grace 在 Hope 的鞋盒里找到一把霓虹粉发刷，刷毛上缠着 Hope 标志性的铜色头发。",
+   "anchor": "Hope’s characteristic copper hair",
+   "start": 8292,
+   "end": 8325
+  },
+  {
+   "fact": "Faith 说巴厘岛的钱是被一个她当时交往的男人「借」走没还，不是什么大数目。",
+   "anchor": "borrowed but never paid back",
+   "start": 13936,
+   "end": 13964
+  },
+  {
+   "fact": "Faith 承认自己曾动过拆散 Hope 和 Rob 的念头，不是因为爱 Rob，是怕自己变成孤单的失败者。",
+   "anchor": "I was tempted.",
+   "start": 15398,
+   "end": 15412
+  },
+  {
+   "fact": "Grace 说 Faith 那种想做就做、不管后果的劲头，正是她一直羡慕的。",
+   "anchor": "That’s a quality I’ve always envied.",
+   "start": 15946,
+   "end": 15982
+  },
+  {
+   "fact": "两人在 Hope 的遗物里找到一包 Mayfair 香烟，里面还剩两支，塞着一个橘色打火机。",
+   "anchor": "there were still two left",
+   "start": 17339,
+   "end": 17364
+  }
+ ]
+}
