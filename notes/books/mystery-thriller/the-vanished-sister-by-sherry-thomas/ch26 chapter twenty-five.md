@@ -23,9 +23,9 @@ modified: "2026-12-04"
 
 > **原句 1:** It’s probably much too forward of me to write to you, given that we’re minimally acquainted. But I’m in a state of bewilderment and you’re family, for better or for worse.
 
-**中文理解**：我们 barely 相识，我这样写信给您大概太冒昧了。可我正处于极度困惑之中，而您算是家人——好也罢，坏也罢。
+**中文理解**：我们几乎不认识，我这样写信给您大概太冒昧了。可我正处于极度困惑之中，而您算是家人——好也罢，坏也罢。
 
-**关键词**：`forward`（冒昧的、唐突的）、`minimally acquainted`（ barely 相识）、`bewilderment`（困惑、迷惘）、`for better or for worse`（好也罢坏也罢）
+**关键词**：`forward`（冒昧的、唐突的）、`minimally acquainted`（几乎不认识）、`bewilderment`（困惑、迷惘）、`for better or for worse`（好也罢坏也罢）
 
 **为什么这样写**：`much too forward` 先道歉，`minimally acquainted` 又承认关系疏远——这两句是礼数。`But` 之后才是真话：她没人可问。`you're family, for better or for worse` 把"家人"说成一种无法选择的处境，正好对应她此刻的心情：她刚发现自己的家族关系可能是假的。
 
@@ -119,7 +119,7 @@ modified: "2026-12-04"
 
 > **原句 9:** I—I’d be rather surprised if Mrs. Carstairs had expected me,” said Mrs. Albright at last. “Mr. Carstairs wrote me and said that the house would be ready on the sixth. But I was eager to come to the coast—I grew up in Weymouth, by the sea, and spent far too many years inland when I was in Canada.
 
-**中文理解**："我——如果 Mrs. Carstairs 预料到我会来，我倒会挺意外的，"Mrs. Albright 终于说。"Mr. Carstairs 写信给我，说房子六号才能准备好。可我太想來海边了——我在 Weymouth 长大，后来在加拿大又在内陆待了太多年。"
+**中文理解**："我——如果 Mrs. Carstairs 预料到我会来，我倒会挺意外的，"Mrs. Albright 终于说。"Mr. Carstairs 写信给我，说房子六号才能准备好。可我太想来海边了——我在 Weymouth 长大，后来在加拿大又在内陆待了太多年。"
 
 **关键词**：`expected`（预料）、`ready`（准备好）、`eager`（急切的）、`inland`（内陆）
 
