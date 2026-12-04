@@ -123,7 +123,7 @@ modified: "2026-12-04"
 
 **关键词**：`around two`（两点左右）、`locked from within`（从里面锁上）、`knocked`（敲门）、`no one answered`（无人应答）
 
-**为什么这样写**：`locked from within` 是关键：如果里面没人，门不会被反锁；如果有人，那人又不应门。`knocked` 与 `no one answered` 构成一个小型的僵局——她知道里面有人，里面的人也知道她知道。`around two` 把时间钉在半夜，与前面的"十二点半"形成第二段时间线。
+**为什么这样写**：`locked from within` 是关键：门是从里面锁上的，说明至少有人从里面锁过；`knocked` 与 `no one answered` 构成一个小型的僵局——若里面有人，那人选择了不出声。`around two` 把时间钉在半夜，与前面的"十二点半"形成第二段时间线。
 
 **读者视角提示**：反锁的图书室是本章的"密室"。后面谁有钥匙、谁在里面，都会从这里展开。
 
