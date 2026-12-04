@@ -207,7 +207,7 @@ modified: "2026-12-04"
 | **sniffle** | 抽鼻子 | laughing and sniffling |
 | **latch** | 抓住、盯住 | my mind has latched onto |
 | **shattered** | 破碎的、极度打击的 | the most shattered of the siblings |
-| **sizzle** | 滋滋作响 | jambon was already sizzling |
+| **sizzling** | 滋滋作响 | jambon was already sizzling |
 
 ## 一句话总结
 
