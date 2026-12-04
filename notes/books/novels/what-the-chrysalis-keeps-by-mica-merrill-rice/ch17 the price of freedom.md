@@ -31,7 +31,7 @@ modified: "2026-12-04"
 
 **中文理解**：反抗没有意义，改变不了她的处境；她的意识飘走了——飘出这个房间，回到她从前的卧室。
 **关键词**：no point in resisting / My mind floats away / Out of this room / Back to my old bedroom
-**为什么这样写**：三句话完成一次解离：判断（反抗无用）、动作（意识漂浮）、目的地（旧卧室）。这不是逃避，是她从小练成的生存技术——把「这里」换成「那里」，让身体独自承受。句子的空间移动（out of / back to）写得像一条逃生路线。
+**为什么这样写**：五个短句完成一次解离：判断（反抗无用）、动作（意识漂浮）、目的地（旧卧室）。这不是逃避，是她从小练成的生存技术——把「这里」换成「那里」，让身体独自承受。句子的空间移动（out of / back to）写得像一条逃生路线。
 **读者视角提示**：记住「old bedroom」这个目的地：她逃向的不是安全的地方，是另一段创伤的记忆。
 
 > **原句 4:** "The first night Isaac came to me, I lay stiff as a board, unable to speak. He asked if I could keep a secret. All I could do was nod in agreement. … Having a real-life friend—not the ones I lived vicariously through in the stories I read—was all I ever wanted."
@@ -59,7 +59,7 @@ modified: "2026-12-04"
 
 **中文理解**：他的话和 Isaac 当年的话一模一样——又一个注定被撕毁的承诺；这一次她准备好了，她拒绝再被人利用。……「求你把我的姐妹也带上。」她假装哀求。……她绝不会活着离开这里。
 **关键词**：just like Isaac’s / This time I’m ready / I pretend to beg / I’m never leaving here alive
-**为什么这样写**：结尾把「顺从」和「清醒」同时写出来：她跪着求，心里在算。那句「I pretend」是关键——她第一次在施害者面前演一个角色，而不是真的崩溃。最后一句「I'm never leaving here alive」不是绝望，是判断；与她的假求饶放在同一章，形成冷到极点的反差。
+**为什么这样写**：结尾把「顺从」和「清醒」同时写出来：她跪着求，心里在算。那句「I pretend」是关键——她在施害者面前演一个角色，而不是真的崩溃。最后一句「I'm never leaving here alive」不是绝望，是判断；与她的假求饶放在同一章，形成冷到极点的反差。
 **读者视角提示**：记住「never leaving alive」：这句话会不会应验，是全书后半段最大的悬念。
 
 ## 本章词汇

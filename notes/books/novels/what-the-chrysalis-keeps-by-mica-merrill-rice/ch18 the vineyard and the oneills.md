@@ -24,7 +24,7 @@ modified: "2026-12-04"
 
 **中文理解**：倒数第二排，一个男人蹲着修剪枝叶；他身旁的黑拉布拉多朝她和 Annabelle 小跑过来，尾巴摇着，一副友好接纳的样子。……「这位是 Moose，我的得力搭档。」
 **关键词**：crouched, pruning the foliage / tail wagging in friendly acceptance / Moose, my trusty sidekick
-**为什么这样写**：Moose 是全书第一只不带恶意的活物：它的接纳写在尾巴上，不需要试探。Hunter 介绍它的语气也轻，说明这个人还保留着正常的社交能力——在这座庄园里，这本身就是稀有品质。
+**为什么这样写**：Moose 是全书第一只不带恶意的动物：它的接纳写在尾巴上，不需要试探。Hunter 介绍它的语气也轻，说明这个人还保留着正常的社交能力——在这座庄园里，这本身就是稀有品质。
 **读者视角提示**：记住 Moose：一条狗在这本书里出现，通常意味着有人还愿意无条件地喜欢谁。
 
 > **原句 3:** "“Annabelle doesn’t speak.” … “I dunno. I stopped asking questions a long time ago, no one wants to offer up answers. She’s been like this since she got here. I can get her to write notes on occasion, but we keep it friendly, nothing personal.”"
@@ -38,7 +38,7 @@ modified: "2026-12-04"
 
 **中文理解**：一个不想谈过去的女人永远不会谈——这是她自己做过的选择，也是她一直承受的代价。此刻她对 Annabelle 的敬意比十分钟前多了。
 **关键词**：doesn’t want to talk about her past / a choice I have made / more respect for Annabelle
-**为什么这样写**：Imogen 把 Annabelle 的沉默读成主动选择，而不是创伤后遗症——这是她第一次在别人身上看见自己。两句「This is a choice I have made」把她的沉默从羞耻改写成决定；敬意的增长不靠情节，靠一次辨认。
+**为什么这样写**：Imogen 把 Annabelle 的沉默读成主动选择，而不是创伤后遗症——这是她在别人身上看见自己的一次。「This is a choice I have made」一句把她的沉默从羞耻改写成决定；敬意的增长不靠情节，靠一次辨认。
 **读者视角提示**：记住这份敬意：它会在她后面替 Annabelle 做决定时变成负担。
 
 > **原句 5:** "“Parents? Alice and Flynn weren’t their parents.” He rubs the stubble on his chin. “Now that I think of it, I am positive they never had kids of their own. When Sasha, Annabelle, and Tatum all arrived about five years ago, they were lost and looked like they were in some kind of trouble. They took them in and showed them the ropes.”"

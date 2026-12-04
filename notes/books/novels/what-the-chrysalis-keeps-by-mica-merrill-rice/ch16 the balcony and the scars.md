@@ -17,22 +17,22 @@ modified: "2026-12-04"
 
 **中文理解**：她身上几乎每个孔窍都在愤怒地尖叫，头像一面定音鼓在打拍子；这是她荒唐的「戒断」第三天，她快疯了。……没有人会看见她体内那座伤疤堆成的山。
 **关键词**：screaming in fury / a kettledrum keeping time / day three / the mountain of scars inside of me
-**为什么这样写**：开篇全是身体的声音：尖叫、鼓点。戒断是假的（她喝过氧化氢演出来的），但痛苦是真的——这是全书第一次让她为「演」付出真实代价。「mountain of scars inside」把外表的伤与内里的伤分层：外面的淤青会褪，里面的不会。
+**为什么这样写**：开篇全是身体的声音：尖叫、鼓点。戒断是假的（她喝过氧化氢演出来的），但痛苦是真的——这是她为「演」付出的真实代价。「mountain of scars inside」把外表的伤与内里的伤分层：外面的淤青会褪，里面的不会。
 **读者视角提示**：记住「inside of me」这个位置：她的伤被安排在看不见的地方，这正是她后面能继续扮演的原因。
 
 > **原句 2:** "“If you are to stay at Swallowtail, you are to remain clean.” She eyes me, head to toe, in disgust. “Each day you will get up and shower, change into your work clothes, and line up with the other women at precisely 8 a.m.” … “The doors lock each night at 8 p.m. for your safety. Consider the next month probation.”"
 
 **中文理解**：Sasha 说：你要留在 Swallowtail，就得保持干净。她从头到脚嫌恶地打量：每天起床洗澡、换工作服，八点整和其他女人列队。……门每晚八点上锁，为了你的安全；接下来一个月算试用期。
 **关键词**：remain clean / line up with the other women / at precisely 8 a.m. / The doors lock each night / probation
-**为什么这样写**：三条规矩把「庇护」写成寄宿学校加监狱的混合物：清洁、列队、宵禁、试用期。「for your safety」是全书最典型的规训话术——锁门叫保护，列队叫秩序。「precisely」这个词暴露了她的控制癖：时间要精确到分。
+**为什么这样写**：四条规矩把「庇护」写成寄宿学校加监狱的混合物：清洁、列队、宵禁、试用期。「for your safety」是全书最典型的规训话术——锁门叫保护，列队叫秩序。「precisely」这个词暴露了她的控制癖：时间要精确到分。
 **读者视角提示**：记住 8 a.m. 与 8 p.m. 这两个时间：它们是这栋房子的节拍器，什么时候破例，什么时候就会出事。
 
 > **原句 3:** "Me: wish you were here, Taryn. you’ll never believe the shit i just went through. i have no idea if any of this is normal. do i even belong here? if you were here, you would know what to do."
 
 **中文理解**：短信写着：真希望你在，Taryn；你不会相信我刚经历了什么；我完全不知道这一切算不算正常；我到底属于这里吗？你要在的话，你会知道该怎么做。
 **关键词**：wish you were here / you’ll never believe / do i even belong here / you would know what to do
-**为什么这样写**：这条短信把全章的奢华全部打回原形：她住进有壁炉的房间，却在问「我到底属不属于这里」。三个问句全是求助，而收件人是一个发不出去的号码；「you would know what to do」说明她至今仍把姐姐当成判断是非的唯一标准。
-**读者视角提示**：记住「do i even belong here」：这是她第一次承认自己想留下。
+**为什么这样写**：这条短信把全章的奢华全部打回原形：她住进有壁炉的房间，却在问「我到底属不属于这里」。三句全是求助，而收件人是一个发不出去的号码；「you would know what to do」说明她至今仍把姐姐当成判断是非的唯一标准。
+**读者视角提示**：记住「do i even belong here」：这是她第一次问自己是否属于这里。
 
 > **原句 4:** "I dart towards the French doors, opening one of them as quietly as I can. Tucking against the corner of the balcony, I shrink to the smallest version of myself, right as I hear the door close and Sasha enter."
 
@@ -45,7 +45,7 @@ modified: "2026-12-04"
 
 **中文理解**：她转身时，阳光照上她赤裸的背——虹彩色的伤疤爬满皮肤，像被困住的鳗鱼尾巴在皮下卷曲。……手机从胸衣里滑出，啪地砸在石头上；Sasha 僵住，侧过头。……一只乌鸦落在阳台边沿，爪子叩着金属。……一只鸟救了她。
 **关键词**：Iridescent scars / like trapped eel tails / smacks the stone with a thud / Saved by a bird
-**为什么这样写**：伤疤的比喻是全书最怪也最准的一处：鳗鱼在皮下卷曲，说明伤是旧的、活的、还在动。「trapped」这个词把 Sasha 也放进了笼子——她既是看守也是被关过的人。手机落地那一下把偷窥变成生死瞬间，乌鸦的解围则像作者开的一个黑色玩笑：她的命暂时由一只鸟保管。
+**为什么这样写**：伤疤的比喻极怪也极准：鳗鱼在皮下卷曲，说明伤是旧的、活的、还在动。「trapped」这个词把 Sasha 也放进了笼子——她既是看守也是被关过的人。手机落地那一下把偷窥变成生死瞬间，乌鸦的解围则像作者开的一个黑色玩笑：她的命暂时由一只鸟保管。
 **读者视角提示**：记住那些疤：它们是 Sasha 唯一露出的破绽，后面会用上。
 
 > **原句 6:** "“This is Red. I would like Hunter to train her today. She will replace Ambi.” … “I should mention that Annabelle cannot speak, though she is very creative and capable of communicating. Aren’t you, Annabelle?”"
