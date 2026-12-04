@@ -1,0 +1,67 @@
+{
+ "book": "what-remains-of-the-sun-by-maria-r-dawn",
+ "chapter": "ch20",
+ "text": "notes/books/novels/what-remains-of-the-sun-by-maria-r-dawn/text/ch20_20_chapter_twenty.txt",
+ "facts": [
+  {
+   "fact": "Silas 用刀不用矛教 Lily 与 Luka 近身格斗；他是 Luka 的「可怕保镖」",
+   "anchor": "preferred a knife over a spear",
+   "start": 625,
+   "end": 655
+  },
+  {
+   "fact": "Maude 拒收道歉，警告她别利用 Kyer 的关心从他那拿到东西",
+   "anchor": "do not use Kyer’s care for you",
+   "start": 3136,
+   "end": 3166
+  },
+  {
+   "fact": "Luka 闭眼掀袖，让 Kyer 看左肘弯的针疤；Kyer 说要查",
+   "anchor": "exposing the lumpy patch of scars",
+   "start": 3947,
+   "end": 3980
+  },
+  {
+   "fact": "她向 Kyer 道歉：认伤害、不认离开",
+   "anchor": "I’m sorry I never came back, but I can’t tell you I’m sorry I left",
+   "start": 5641,
+   "end": 5707
+  },
+  {
+   "fact": "Kyer 告诉她：要当 Tyrsia 的平等伙伴，就得替 Guardian 做决定，包括不想做的",
+   "anchor": "As the Guardian’s compliment",
+   "start": 8873,
+   "end": 8901
+  },
+  {
+   "fact": "Kyer 反驳：北方那套靠撕活人 shard、死胎与变形支撑",
+   "anchor": "babies born still because their parents couldn’t afford a soul in a bottle",
+   "start": 10428,
+   "end": 10502
+  },
+  {
+   "fact": "Kyer 透露：Keara 尸体从未找到，几年前发现的证据让 Draven 显得站得住脚",
+   "anchor": "Keara’s body was never found",
+   "start": 13622,
+   "end": 13650
+  },
+  {
+   "fact": "Reave 下城爆发革命，Kael 收拢各区头目——这场战争由她的逃亡引发",
+   "anchor": "Kael? He took control of the district’s leaders, bringing them together to form a revolution",
+   "start": 17130,
+   "end": 17222
+  },
+  {
+   "fact": "新任务：去 Gridian 夺枪、杀 Diseased 的 Caiven，并救出他扣押的一名 Ashin 女子",
+   "anchor": "Caiven also keeps people",
+   "start": 21936,
+   "end": 21960
+  },
+  {
+   "fact": "那名女子若被发现会被杀、灵魂被销毁——与她家人同样的下场",
+   "anchor": "The same fate that had befallen her family",
+   "start": 22256,
+   "end": 22298
+  }
+ ]
+}

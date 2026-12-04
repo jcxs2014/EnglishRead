@@ -1,0 +1,55 @@
+{
+ "book": "what-remains-of-the-sun-by-maria-r-dawn",
+ "chapter": "ch01",
+ "text": "notes/books/novels/what-remains-of-the-sun-by-maria-r-dawn/text/ch01_1_chapter_one.txt",
+ "facts": [
+  {
+   "fact": "Lily 与 Reina 在上城区废弃广场设伏，拦截偷走幽灵武器的窃贼",
+   "anchor": "They chose this spot to intercept the thieves—a gateway among many that separated Reave’s upper class from its lower.",
+   "start": 1083,
+   "end": 1200
+  },
+  {
+   "fact": "Reina 与 Xavier 是自幼相识的收养兄妹，共同继承了地下城一家武器作坊，客户是 Kael",
+   "anchor": "They were adopted siblings who’d known each other since they were small.",
+   "start": 6418,
+   "end": 6490
+  },
+  {
+   "fact": "窃贼带来一只 specter：与 ghostsoil 融合、受 handler 操控的人",
+   "anchor": "Specters were humans fused with the material.",
+   "start": 11511,
+   "end": 11556
+  },
+  {
+   "fact": "楼梯壁画：Valen 与两个化身儿子，Valen 右侧那位的脸被人用厚漆涂黑（Caine 未被涂）",
+   "anchor": "But the face of the figure at Valen’s right had been slathered by a paint so thick it looked like tar.",
+   "start": 9746,
+   "end": 9848
+  },
+  {
+   "fact": "Lily 一枪打碎 specter 的假肢（化为黑沙），随后被它扑倒；一个小孩出现使它停手",
+   "anchor": "The destroyed ghostsoil poured to the ground as glittering, black sand",
+   "start": 12704,
+   "end": 12774
+  },
+  {
+   "fact": "小孩是 Hazevale 皇子，眼里的金光是 Guardian；Guardian 传统上与 Wraith（Lily 的灵魂）成对",
+   "anchor": "The Guardian. God of life and soul, traditionally bonded to its opposite, the Wraith",
+   "start": 16118,
+   "end": 16202
+  },
+  {
+   "fact": "Lily 是 Evelians（Wraith 家族血脉）的失落转世，前任 Keara 参加了切断两对 Dusk/Dawn Flares 的战争",
+   "anchor": "She was the lost reincarnation of the Evelians, the Wraith’s family line.",
+   "start": 16625,
+   "end": 16698
+  },
+  {
+   "fact": "缴获的 escence 有半公斤，来自 Aarin 所效忠的领主；Reina 提议当晚找 Aarin 领赏",
+   "anchor": "“Half a kilogram.”",
+   "start": 20241,
+   "end": 20259
+  }
+ ]
+}

@@ -95,7 +95,7 @@ modified: "2026-12-04"
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
 | beldams | 丑老太婆（贬称） | The way his father spoke of Ashbourne’s Imordial led him to believe the continent of Imara was crawling with boil-covered beldams who cackled in the moonlight. |
-| siphons | 抽取，虹吸走 | Each blessing took something from Jarek, but shadow-walking siphons the most. |
+| siphon | 抽取，虹吸走 | Each blessing took something from Jarek, but shadow-walking siphoned the most. |
 | moniker | 绰号，名号 | At least it wasn’t that wretched god-eating moniker she’d spat at him the other day. |
 | ingots | 铸锭，金属块 | Heating the sand needed to be slow; otherwise, the ingots would crack and disintegrate quickly. |
 

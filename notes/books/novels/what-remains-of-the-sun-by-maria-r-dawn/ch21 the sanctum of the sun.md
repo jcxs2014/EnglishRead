@@ -45,7 +45,7 @@ modified: "2026-12-04"
 
 **中文理解**：一名助手熟练地冲上去，把掌心按在那人胸口；一声令人作呕的皮肉撕裂，在他叫完之前就掐断了声音；助手退开跪下时，一枚黄色的灵魂在他掌中跳动——就在那具献祭者的手臂像被拉薄的布料一样爆开、露出硬化的 ghostsoil 尖刺之前。
 **关键词**：a practiced rush / a sickening tear of flesh / a yellow soul now danced / a spike of hardened ghostsoil
-**为什么这样写**：作者把最恐怖的画面交给「熟练」：practiced、before he was finished——仪式之所以可怕，是因为它被做惯了。灵魂是黄的，和橱窗里那只商品一样。
+**为什么这样写**：作者把最恐怖的画面交给「熟练」：practiced、before the assistant was finished——仪式之所以可怕，是因为它被做惯了。灵魂是黄的——和他方才在献祭者胸口看见的那一点柠檬黄一样。
 **读者视角提示**：记住「熟练」。这不是一次暴行，是一条流水线。
 
 > **原句 6:** "Nickolai’s words sputtered, and he gasped. Jarek released the man’s fear, gifting it to the minister. He tore up the stairs and out into the snow."

@@ -67,7 +67,7 @@ modified: "2026-12-04"
 **中文理解**：Luka Hazevale——Valen 的第四位化身；他替她说话了——一件她不相信他那身血会允许的事，也是她自己不会为自己做的事。
 **关键词**：Luka Hazevale / Valen’s Fourth Incarnation / spoke up for her / his blood would allow
 **为什么这样写**：作者用三个短句把身份、排行、行为排在一起：先说他是谁，再说什么不可能，最后亮出他真的做了。身份与行动的反差，就是这一章的温度。
-**读者视角提示**：记住「第四」。他是第四个被分到灵魂的孩子，也就是说，前面还有三个——其中两个她已经见过。
+**读者视角提示**：记住「第四」。这意味着他之前还有三位化身；她真正近距离见过的只有 Draven 一个，Caine 与 Brialis 此时还只是名字与传闻。
 
 > **原句 9:** "The Stalker’s grip weakened under the onslaught of the Wraith’s touch. When her windpipe was finally free, all Lily could do was hold back the need to sob as she watched the light drain from the woman’s terrified eyes, her face seared with marks from Lily’s angry fingers."
 

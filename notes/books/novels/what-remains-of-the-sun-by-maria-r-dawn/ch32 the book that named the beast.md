@@ -23,7 +23,7 @@ modified: "2026-12-04"
 > **原句 2:** "The lifetime on a ghosted weapon as well made as these would last years. She wouldn’t be surprised if they carried at least half a soul’s energy."
 
 **中文理解**：做得这么好的 ghosted 武器，使用寿命能以年计；她不会惊讶它们每把至少装着半个灵魂的能量。
-**关键词**：The lifetime / last years / a half a soul’s energy
+**关键词**：The lifetime / last years / at least half a soul’s energy
 **为什么这样写**：作者用「半条灵魂」标注武器的价格：不是钱，是命。她清点的是货，也是别人的残余。
 **读者视角提示**：记住「半个灵魂」。这是这批枪真正的成本。
 
@@ -65,7 +65,7 @@ modified: "2026-12-04"
 > **原句 8:** "“And you’re completely ignoring that I let it. It led me to killing more than I ever wanted in a matter of minutes. I’ll destroy more than I’ll ever get the chance to save, and I will do it again! Is that what you want to hear?”"
 
 **中文理解**：「你完全无视了：是我放它出来的。它让我在几分钟里杀了比我想要的更多。我摧毁的会永远多过我救得回来的，而我还会再做一次！这就是你想听的吗？」
-**关键词**：I let it / killing more than I ever wanted / destroy more than save / I will do it again
+**关键词**：I let it / killing more than I ever wanted / destroy more than I’ll ever / I will do it again
 **为什么这样写**：作者让她把「认罪」与「再犯」放在同一句：她要的不是宽恕，是被允许继续。这才是她的立场。
 **读者视角提示**：记住「我还会再做一次」。她第一次为自己的能力做了辩护。
 

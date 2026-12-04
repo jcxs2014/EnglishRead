@@ -1,0 +1,67 @@
+{
+ "book": "what-remains-of-the-sun-by-maria-r-dawn",
+ "chapter": "ch24",
+ "text": "notes/books/novels/what-remains-of-the-sun-by-maria-r-dawn/text/ch24_24_chapter_twenty_four.txt",
+ "facts": [
+  {
+   "fact": "Lily 在旅店与 Croll 研究庄园图纸，琢磨明晚宴会时怎么带两个女孩出去",
+   "anchor": "how to get the girls tomorrow",
+   "start": 352,
+   "end": 381
+  },
+  {
+   "fact": "Caiven 私室有逃生电梯连地道，但两张图纸都没标电梯位置——她要找 graft 备用",
+   "anchor": "wasn’t marked on either map",
+   "start": 1985,
+   "end": 2012
+  },
+  {
+   "fact": "她拍了他手臂后想起约定；Draven 大笑，两人第一次无算计地接触",
+   "anchor": "I promised not to touch him.",
+   "start": 13487,
+   "end": 13515
+  },
+  {
+   "fact": "她要的是解释，他给出结论：他放走了 Wraith",
+   "anchor": "I let the Wraith go.",
+   "start": 22988,
+   "end": 23008
+  },
+  {
+   "fact": "他供认没有杀 Keara；脸红得像被烧过",
+   "anchor": "I didn’t kill her",
+   "start": 24831,
+   "end": 24848
+  },
+  {
+   "fact": "他认下杀 Leona（Serpent 的 Imordial）与 Ragnar Argent（Gnaw 的 Imordial），自认等同取了 Keara 的命",
+   "anchor": "I killed Leona and Ragnar",
+   "start": 25970,
+   "end": 25995
+  },
+  {
+   "fact": "Minerva 在 Jasmine Maina 遗嘱旁发现 Keara 手记，日期在战后数日",
+   "anchor": "a record written by Keara",
+   "start": 27426,
+   "end": 27451
+  },
+  {
+   "fact": "听完后她说「我相信你」，并追问那一夜其余细节",
+   "anchor": "I believe you",
+   "start": 28765,
+   "end": 28778
+  },
+  {
+   "fact": "她请他答应：若她护不住 Luka，由他代为保护",
+   "anchor": "will you protect him if I can’t",
+   "start": 30566,
+   "end": 30597
+  },
+  {
+   "fact": "她问他「Jarek 是谁」，他说是「比大多数人更好的好人」，她笑说期待认识他",
+   "anchor": "I look forward to getting to know him",
+   "start": 32288,
+   "end": 32325
+  }
+ ]
+}

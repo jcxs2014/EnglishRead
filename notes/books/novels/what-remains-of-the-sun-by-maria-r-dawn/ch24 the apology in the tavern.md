@@ -102,7 +102,7 @@ modified: "2026-12-04"
 ### ⭐⭐ 进阶
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
-| calloused | 起茧的，粗糙的 | Her gaze immediately locked onto his hands—stained and calloused like Reina’s used to be from working metal all day. |
+| calloused | 起茧的，粗糙的 | Lily’s gaze immediately locked onto his hands—stained and calloused like Reina’s used to be from working with metal all day. |
 | smothered | 压住，闷熄 | The warmth of the alcohol smothered her anxiety as she watched Draven Hazevale, Valen’s fearsome God Eating Incarnation, patiently puzzle over the contact. |
 | flustered | 慌乱的，窘迫的 | “That’s your name, isn’t it? Or has your companion from earlier left you so flustered you’ve forgotten?” |
 | diffident | 缺乏自信的，羞怯的 | His face turned diffident, complete with another blush to his cheeks. |

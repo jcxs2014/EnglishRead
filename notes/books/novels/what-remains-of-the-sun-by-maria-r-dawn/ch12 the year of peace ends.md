@@ -30,7 +30,7 @@ modified: "2026-12-04"
 > **原句 3:** "The sensation was like slipping into a steaming bath—pulling back from the temperature at first before eventually succumbing to temptation and submerging completely. She hoped what she killed felt the same."
 
 **中文理解**：那感觉像滑进一池热水——先是缩了一下，最后还是忍不住整个人沉进去；她希望被她杀死的东西也有同样的感觉。
-**关键词**：slipping into a steaming bath / pulling back at first / submerging completely / felt the same
+**关键词**：slipping into a steaming bath / pulling back from the temperature / submerging completely / felt the same
 **为什么这样写**：作者用洗澡写杀人，把「舒适」与「死亡」放进同一个句子里。最后那句「希望它也有同样的感觉」是全章最冷的一笔温柔——她开始替死者设想。
 **读者视角提示**：记住这个「希望」。她在给死亡找体面，也在给自己找许可。
 
@@ -74,7 +74,7 @@ modified: "2026-12-04"
 **中文理解**：缠在她手腕上的雾向外扭，把自己拉成一个模糊的人形；空气变厚，热气压过来，直到她的肺发烫、皮肤上冒出细汗。
 **关键词**：The vapor clinging to her wrists / a vaguely human shape / The air thickened / sweat beaded
 **为什么这样写**：作者让影子「长成人」：先有形，再有温度。恐怖不是从看见开始的，是从体感开始的——她先觉得热，才看见他。
-**读者视角提示**：记住「先热后见」。这个顺序在本章出现了两次。
+**读者视角提示**：记住「先热后见」。她是先觉得热，才看见他成形。
 
 > **原句 10:** "I’ve seen him before. His shadowed likeness hung from the banners above Reave’s streets. In memorializing murals painted on the city’s walls. Drawn in textbooks depicting the imperial family."
 

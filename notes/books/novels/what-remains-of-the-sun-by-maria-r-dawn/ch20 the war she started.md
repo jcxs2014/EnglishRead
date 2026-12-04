@@ -59,7 +59,7 @@ modified: "2026-12-04"
 
 **中文理解**：「或者她根本没有死在那里。」Kyer 望向帐篷的海洋，「几年前，有人发现了能证明那一夜到底发生了什么的东西——一件让 Draven 显得更站得住脚的东西。」
 **关键词**：never died there / something was discovered / everything that happened that night / a more favorable light
-**为什么这样写**：作者用一句「或者她没有死」推翻第三章的整段记忆：读者和 Lily 一样，第一次意识到「他杀了 Keara」可能只是传说。真相被写成一件「被发现的东西」，而不是一次解释。
+**为什么这样写**：作者用一句「或者她没有死」推翻第二章以来的公论：读者在第十章已看见他放走 Keara，这里再往前推一步——她可能根本没死，案子从「他杀没杀」变成「她后来怎样」。真相被写成一件「被发现的东西」，而不是一次解释。
 **读者视角提示**：记住「没有死」。这条线会重写此前所有关于 Keara 的判断。
 
 > **原句 8:** "“Not exactly. Reave’s lower half didn’t take the invasion kindly, and unlike Markoth, they have the power to fight back. More than the Swarm was counting on. That smuggler you worked for, Kael? He took control of the district’s leaders, bringing them together to form a revolution."

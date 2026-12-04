@@ -22,10 +22,10 @@ modified: "2026-12-04"
 
 > **原句 2:** "“He knew I was here,” she told Luka, who simply blinked back at her. “The empire thinks I’m from Markoth. Only Tyrisa knows I was born on the peninsula; that there was even a possibility I would be here. There’s no one else he could’ve got that information from.”"
 
-**中文理解**：「他知道我在这里，」她告诉 Luka，而他只是眨眼看她，「帝国以为我来自 Markoth；只有 Tyrisia 知道我生在半岛、知道我有可能会在这里。这消息他没有别处能拿到。」
+**中文理解**：「他知道我在这里，」她告诉 Luka，而他只是眨眼看她，「帝国以为我来自 Markoth；只有 Tyrisa 知道我生在半岛、知道我有可能会在这里。这消息他没有别处能拿到。」
 **关键词**：He knew I was here / The empire thinks I’m from Markoth / Only Tyrisa knows / no one else
 **为什么这样写**：作者把推理过程完整交给读者：不是一个名字，是三条排除。她由此确定来路，读者也第一次和她同步得出结论。
-**读者视角提示**：记住「只有 Tyrisia 知道」。这一句把 Draven 的立场钉在 Amalia 一边。
+**读者视角提示**：记住「只有 Tyrisa 知道」。这一句把 Draven 的立场钉在 Amalia 一边。
 
 > **原句 3:** "That was it? She’d been seeing that wolf since spring, and it was now early fall. And if he was beastshifting to spy on them, she would’ve felt him approaching until he reached the Flare’s blind spot."
 

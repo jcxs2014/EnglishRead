@@ -25,7 +25,7 @@ modified: "2026-12-04"
 **中文理解**：油腻的黑暗在那具魁梧、赤裸的身影里缠进缠出，它拖着身子进入视野；假肢边缘在微光里闪出富丽的银色。
 **关键词**：Oily darkness / the hulking, nude figure / its prosthetic limbs / a rich silver
 **为什么这样写**：作者先写「黑暗在身体里进出」，再写金属的光：怪物不是一个整体，是两种东西拼在一起。"rich silver" 让恐怖带上贵重感。
-**读者视角提示**：记住「银色」。这只东西在第五章就有同款假肢。
+**读者视角提示**：记住「银色」。这只东西的同类在第一章就出现过：那只被她一枪打碎假肢的 specter。
 
 > **原句 3:** "“Grapefruit,” Maude mumbled. “Grapefruit that cost me the last of my allowance.” She stood upright, sheathing the knife back in its place on her arm."
 

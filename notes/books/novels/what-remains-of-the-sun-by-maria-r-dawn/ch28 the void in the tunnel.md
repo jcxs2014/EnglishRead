@@ -98,7 +98,7 @@ modified: "2026-12-04"
 |---|---|---|
 | pistol | 手枪 | Lily lifted her pistol from her hip and fired at it. |
 | bars | 栏杆，铁栅 | Hands braced on the bars and the sound from her impact still ringing in the air, Lily shook her head in disbelief. |
-| thumb | 拇指 | She quickly and harshly cut herself along the top of her thumb, right beside her other marks. |
+| thumb | 拇指 | She set the rifle down, held steady, then quickly and harshly cut herself along the top of her thumb, right beside her other marks. |
 | rock | 石头 | Lily knelt to the ground and fished up a rock with a pointed edge. |
 
 ## 一句话总结

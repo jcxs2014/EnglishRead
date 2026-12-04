@@ -53,21 +53,21 @@ modified: "2026-12-04"
 **中文理解**：Cara——Failish 山脚下的那个村子——自己闯进 Jarek 的脑子：浸着灰，散出和景象一样刺鼻的臭；一段他庆幸自己记不起开头的记忆；他也无法把眼前这个紧张的女人想成那一切的原因。
 **关键词**：Soaked with ash / a stench as noxious as the sight / couldn’t remember the start / the cause of it all
 **为什么这样写**：作者让「地名」代替「回忆」：一个词就能带回气味。这一段也是全章唯一把他和她放进同一幅画面的地方——他闻过她造成的后果。
-**读者视角提示**：记住「Cara」。这个名字在前面的押送与审讯里都出现过，到这里才落到具体的气味上。
+**读者视角提示**：记住「Cara」。这个名字此前只出现过两次：灰雨之夜的记忆（ch03）与 Kyer 讲帝国旧事时（ch07）；到这里才落到具体的气味上。
 
 > **原句 7:** "If Brialis let him go and doesn’t want him back, then who’s tearing down an entire town looking for him? Who’s permitting multiple blessings on a single soul?"
 
 **中文理解**：如果 Brialis 放他走、也不想他回来，那么是谁在拆掉整座镇找他？又是谁在允许一个灵魂拥有多重祝福？
 **关键词**：let him go / tearing down an entire town / multiple blessings / a single soul
 **为什么这样写**：作者用两个问句把全章的线索收成两个缺口：追捕者与授权者不是同一个人。问题一旦这样摆出来，答案就只剩「还有第三方」。
-**读者视角提示**：记住「多重祝福」。这是全书第一次把「越界」明确指向一个活人。
+**读者视角提示**：记住「多重祝福」。这是全书第一次把「越界」写成有人在背后授权——不是天灾，也不是死人的旧账。
 
 > **原句 8:** "“Whatever is going on, it sounds like the Guardian and the Vulpes are still aligned and working together.” Sterling’s mood shifted to a solemn blue, an odd change for him."
 
 **中文理解**：「不管在发生什么，听上去 Guardian 和 Vulpes 仍然结盟，还在合作。」Sterling 的情绪转成肃穆的蓝——对他来说是个反常的变化。
 **关键词**：Guardian and the Vulpes / still aligned / working together / a solemn blue
 **为什么这样写**：作者让最爱开玩笑的人先变色：坏消息由一个不可靠的乐天派说出，分量反而更重。"solemn blue" 把情绪写成颜色，延续全书用色读人的写法。
-**读者视角提示**：记住「仍然结盟」。三对里断了两对，剩下的一对还在——这就是他们唯一的希望。
+**读者视角提示**：记住「仍然结盟」。在 Valen 断掉两对（Guardian–Wraith、Vulpes–Serpent）之后，至少 Guardian 与 Vulpes 这两条线还在合作——Sterling 把仅存的好消息说得像坏消息。
 
 > **原句 9:** "“It’s another advantage over the southern realms,” Kyer responded, dejected. The room fell silent. So much information and it felt like they were no closer to answers."
 

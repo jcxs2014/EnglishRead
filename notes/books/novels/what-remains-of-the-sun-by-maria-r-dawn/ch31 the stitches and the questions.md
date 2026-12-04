@@ -32,7 +32,7 @@ modified: "2026-12-04"
 **中文理解**：她喉咙正中一块又大又凶的淤伤；他胸口一紧，从耳根查到衣领，又在她下颌线上找到一串更小的淤青。
 **关键词**：A large, angry contusion / the center of her throat / a smaller set of bruises / up to her jawline
 **为什么这样写**：作者用「清点伤痕」写愤怒：他不喊，只是数。数得越细，越说明他在想谁留下的。
-**读者视角提示**：记住这些「小淤青」。掐痕之外的那些，是别的手指留下的。
+**读者视角提示**：记住这些「小淤青」。她喉咙上的伤不止一处，从颈侧一直堆到下颌线。
 
 > **原句 4:** "Anyone else would have an infection by now, so count Dabria’s blessings the Serpent is combating it. I’ve done what I can, but the wound needs to be closed, or it won’t heal properly."
 
@@ -59,8 +59,8 @@ modified: "2026-12-04"
 
 **中文理解**：「他们把账算在他头上：我身上错的东西，是我死去的父亲的血。你知道吗？他们说对了。我希望能像他那样过一辈子——帮人，给出去，而不是拿走。」
 **关键词**：blamed him for it / my dead father’s blood / helping people like he did / Giving to them instead of taking
-**为什么这样写**：作者让她接受了一个错误的归因，只为了留住父亲：她知道那套血统论不对，可她宁愿用它来解释自己。这一句是她最脆弱的地方。
-**读者视角提示**：记住「他们说对了」。她信了一件不该信的事。
+**为什么这样写**：作者让她把「我为什么不对」归到死去的父亲的血上，还让她说「他们说对了」——外人的偏见被她内化成对自己的解释。紧接着她说想成为那个「给出去」的人（下一句点明是 Luka）：同一段里，自我贬低与自我期许并排，这才是她最脆弱的地方。
+**读者视角提示**：记住「他们说对了」。她把对自己的差评，建立在一条对自己不利的血统解释上。
 
 > **原句 8:** "“Your touch doesn’t have to hold malice. Maybe there should be an emotion like regret, sorrow, empathy, kindness.” Carefully, he rotated her hand and held it within his own. “Don’t be the Wraith everyone expects you to be. Be the Wraith you want to be."
 

@@ -1,0 +1,61 @@
+{
+ "book": "what-remains-of-the-sun-by-maria-r-dawn",
+ "chapter": "ch06",
+ "text": "notes/books/novels/what-remains-of-the-sun-by-maria-r-dawn/text/ch06_6_chapter_six.txt",
+ "facts": [
+  {
+   "fact": "Lily 推断 Neir 把 Xavier 关在 Midtown 港口拘留所，或押往 Failen 治「窝藏 Wraith」之罪",
+   "anchor": "lockup, in Midtown near the ports",
+   "start": 1113,
+   "end": 1146
+  },
+  {
+   "fact": "枪匠 Nat 与 Benny（Reina、Xavier 继承作坊的前主人）是旧合伙人；Lily 用金币买 vanishing graft",
+   "anchor": "She and Benny, the man Reina and Xavier inherited the smithery from",
+   "start": 2210,
+   "end": 2277
+  },
+  {
+   "fact": "她等了一整队 Stalker 却没等到，俱乐部恢复常态，Neir 与 Xavier 都不见了",
+   "anchor": "There was no sign of Neir.",
+   "start": 1018,
+   "end": 1044
+  },
+  {
+   "fact": "升降机上看到 Reave 由 ghostsoil 支撑的日常技术：医疗器械、储藏保鲜、轨道与升降机",
+   "anchor": "Most of Reave’s technology was crafted using ghostsoil.",
+   "start": 6286,
+   "end": 6341
+  },
+  {
+   "fact": "她在 Midtown 等到那个 Hazevale 男孩出现——他最不该遇到的人",
+   "anchor": "This was a Hazevale child",
+   "start": 9093,
+   "end": 9118
+  },
+  {
+   "fact": "两人靠紫眼与「皮肤发麻」互相认出 Wraith 与 Guardian 的身份",
+   "anchor": "“Your eyes are purple. And my skin feels funny.”",
+   "start": 11127,
+   "end": 11175
+  },
+  {
+   "fact": "她意识到男孩和自己一样是祖父棋盘上的棋子，也是蒙尘镜中的倒影",
+   "anchor": "This boy was like her reflection in a clouded mirror.",
+   "start": 12821,
+   "end": 12874
+  },
+  {
+   "fact": "退路 Tyrsia 的 Amalia 曾救她、养她，但目的是要一个能摧毁帝国的武器",
+   "anchor": "Amalia Argent—Imordial for the Gnaw",
+   "start": 14474,
+   "end": 14509
+  },
+  {
+   "fact": "男孩求她带自己离开，她伸手，他握住——「我有一点点信任」",
+   "anchor": "reached out to grab her hand, she squeezed it",
+   "start": 16700,
+   "end": 16745
+  }
+ ]
+}
