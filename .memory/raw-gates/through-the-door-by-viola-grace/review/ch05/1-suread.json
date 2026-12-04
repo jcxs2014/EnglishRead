@@ -1,0 +1,56 @@
+{
+ "book": "through-the-door-by-viola-grace",
+ "chapter": "ch05",
+ "text": "notes/books/novels/through-the-door-by-viola-grace/text/ch05_chapter_5.txt",
+ "facts": [
+  {
+   "fact": "Devran 告诉 Aya 已定位她的村庄：家人仍在一起、都在 Siloven；总管 Yvari 是 Hmrain Vecchin 的女儿。",
+   "anchor": "I have also located your village. They are still together and on Siloven.",
+   "start": 256,
+   "end": 329
+  },
+  {
+   "fact": "Devran 说明 Siloven 上多物种是瘟疫后被买来充当 Vecchin，Terran 是实验：Misty 成了世界守护者 Overseer Mekked 的伴侣。",
+   "anchor": "An experiment because a Terran is now the consort of Overseer Mekked, the guardian of the world Vecchin.",
+   "start": 1322,
+   "end": 1426
+  },
+  {
+   "fact": "Aya 睡着后，Devran 决定次日问她是否愿做自己的 avatar，并打算见完 Kazi 后把部分能量注入她。",
+   "anchor": "Tomorrow, he would ask her if she wanted to be his avatar",
+   "start": 2929,
+   "end": 2986
+  },
+  {
+   "fact": "Devran 在早餐时正式提出 avatar：给她自己的血以编程心智、便于连接；外貌基本不变，徽记会移过身体；见 Kazi 之后执行。",
+   "anchor": "Well, you would be my companion, and I would give you some of my blood",
+   "start": 9736,
+   "end": 9806
+  },
+  {
+   "fact": "Aya 告诉 Nemsara 她看不见船上导航用的颜色光谱，只能看见墙上的 sigil；Nemsara 停下并承认没想到，须重做路线。",
+   "anchor": "Nemsara stopped in place. “I... had not considered that. What can you see?”",
+   "start": 11044,
+   "end": 11119
+  },
+  {
+   "fact": "Nemsara 请示后获授权：Aya 可在让她自在的开放空间（她提议 med bay）为需要的船员做 soothing。",
+   "anchor": "In that case, you will engage in the soothing in an open space where you feel at ease.",
+   "start": 15411,
+   "end": 15497
+  },
+  {
+   "fact": "Devran 自陈是 lord of time，并给出分工：Kazi 掌正义、Isuul 掌知识、Dytura 掌死亡记忆；Skylar 正成为 Terran 的 Dyturan，Chloe 是 seed of life。",
+   "anchor": "According to the records, there is a woman named Skylar who is transforming into the ghost of memory for your people.",
+   "start": 19961,
+   "end": 20078
+  },
+  {
+   "fact": "Devran 说自己在修复舱旁待了整整六十天并与她心智相连，因此了解她；随后把制成的 fiddle 和弓递给她。",
+   "anchor": "I sat near your repair unit and spoke to you for all sixty days.",
+   "start": 23250,
+   "end": 23314
+  }
+ ],
+ "source": "T3 R1 盲读子代理（只读 text/，未开 md）"
+}
