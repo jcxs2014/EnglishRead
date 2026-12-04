@@ -60,7 +60,7 @@ modified: "2026-12-05"
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
 | solemn | 庄重的，肃穆的 | Some, but not all, of the other First Ones stand solemn and still around the Violet Lord. |
-| unmake | 毁掉，使不复存在 | Do it quickly, lest the world be unmade, and unless I do not see clearly, it is not yet time for that. |
+| unmade | 被毁掉的 | Do it quickly, lest the world be unmade, and unless I do not see clearly, it is not yet time for that. |
 | unworthy | 不配的，不值得的 | Your life was restored to you in an act of great mercy. But no longer will you command any power. You are unworthy, and I strip it from you. |
 | unveiled | 揭开的，显露的 | The Yellow Lord has returned to his house; the sun is unveiled. |
 

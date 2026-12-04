@@ -84,12 +84,12 @@ modified: "2026-12-04"
 | winks | 眨眼间出现/消失 | He winks in and out of existence, wielding his time magic, but he’s never quick enough to catch me. |
 | straining | 绷紧，用力过度 | I run with all that’s in me, tiny nails on the shadowy floor, muscles straining, blood pumping. |
 | wearied | 疲惫的 | I hover near her, my wings wearied from trying to hold me in place. |
-| sheer | 纯粹的，完全的 | I see a sudden flash of my father’s cruel smile in the moment before he put out my eye. |
+| jolts | 颠簸，震动 | The barrel sways as Adriel carries it, jolts as he sets it down. |
 
 ### ⭐ 常用
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
-| barrel | 木桶 | He sets it down. There is no sound after that—he must have wielded his time magic and gone somewhere else. |
+| barrel | 木桶 | I spend some moments panicking, running in circles around the bottom of the barrel. |
 | beak | 鸟喙 | I give a harsh cry and dive, hurtling downward, striking the side of Adriel’s head with my beak. |
 | falcon | 隼 | I take a risk during one of these instances: I shift into my human self and then assume the form of a falcon. |
 | muzzle | （动物的）口套 | She lifts a trembling hand and takes the iron muzzle from the White Lady’s mouth. |

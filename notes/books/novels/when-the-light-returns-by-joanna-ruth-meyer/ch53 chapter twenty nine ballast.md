@@ -82,7 +82,7 @@ modified: "2026-12-04"
 ### ⭐ 常用
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
-| dais | 高台 | Brynja staggers, half collapsing into her chair. |
+| dais | 高台 | I stalk down the steps of the dais and obey, flicking my gaze to Brynja in panic. What now? |
 | embrace | 拥抱 | And then I’m pulling her into a fierce embrace, and I don’t care that the queen and her court and my mother are watching. |
 | spire | 尖塔 | Put her in the spire. |
 | council | 议事会 | This is not a council,” says Valrún sharply, “and I am not here to take advice, not even from you. |

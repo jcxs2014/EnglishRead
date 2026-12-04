@@ -76,7 +76,7 @@ modified: "2026-12-05"
 |---|---|---|
 | studded | 布满，镶嵌 | Valrún shrieks, lashing out at me with a Green magic vine studded with poison thorns. |
 | clacking | 咔哒作响 | She sends the beasts and the dead at me, clacking and snarling. |
-| oily | 油滑的，谄媚的 | The real animals fly or run away then, and I am left battling the ones made of darkness that ooze in and out of my consciousness like oil. |
+| ooze | 渗出，缓缓移动 | The real animals fly or run away then, and I am left battling the ones made of darkness that ooze in and out of my consciousness like oil. |
 | brittle | 尖利易碎的 | Her voice is brittle and bright, a storm and a whisper. |
 
 ### ⭐ 常用

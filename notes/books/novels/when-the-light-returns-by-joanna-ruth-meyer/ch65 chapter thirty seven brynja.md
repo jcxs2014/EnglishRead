@@ -76,7 +76,7 @@ modified: "2026-12-05"
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
 | cliff | 悬崖 | I step into the cliff as easy as breathing. |
-| ring | 戒指 | A metal band weighs heavy on my finger. I begin to pull it off, meaning to drop it into the nothingness and continue on my way. |
+| ring | 戒指 | But this thought distresses me so much I slide the ring back on, and the panic in my heart subsides. |
 | blades | 刀刃 | That is all the time it takes for Jóvin to form nine blades out of glittering light, each appearing beside one of the queen’s Skapari. |
 | stone | 石头 | But then I see him, a man with black-and-white hair and a single blue eye, clothed in feathers, fixed in the spoke of a broad stone wheel, a crumpled body at his feet. |
 
