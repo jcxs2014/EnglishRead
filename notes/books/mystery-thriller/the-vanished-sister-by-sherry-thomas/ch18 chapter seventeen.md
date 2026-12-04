@@ -169,7 +169,7 @@ modified: "2026-12-04"
 |---|---|---|
 | **chirp** | 雀跃地说、叽叽喳喳地说 | chirped Carlisle |
 | **gawk** | 瞪眼看、呆看 | gawk at her. |
-| **rectify** | 纠正、弥补 | I’ll consider the situation rectified |
+| **rectified** | 被纠正、被弥补 | I’ll consider the situation rectified |
 | **amble** | 漫步、缓行 | ambling about London |
 | **heedless** | 不加留意的、不顾的 | heedless of the attention |
 

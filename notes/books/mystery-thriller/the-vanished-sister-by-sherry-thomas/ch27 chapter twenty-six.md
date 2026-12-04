@@ -135,7 +135,7 @@ modified: "2026-12-04"
 |---|---|---|
 | **hansom** | 双轮双座马车 | got into a hansom cab |
 | **constable** | 警员、巡警 | stationed a constable |
-| **porte cochere** | 门廊（车辆可通行的门廊） | porte cochere |
+| **porte cochere** | 门廊（车辆可通行的门廊） | a drive that girded it, passing under a porte cochere that shaded the front door of the villa. |
 | **yew** | 紫杉 | yew hedge |
 | **loiter** | 徘徊、闲荡 | The longer I loitered |
 

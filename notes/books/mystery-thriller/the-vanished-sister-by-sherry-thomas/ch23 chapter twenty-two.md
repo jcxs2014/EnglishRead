@@ -171,7 +171,7 @@ modified: "2026-12-04"
 | **dwindle** | 减少、缩小 | the number of mourners dwindled. |
 | **grit** | 咬紧（牙关） | gritted his teeth |
 | **skim** | 浏览、略读 | As he skimmed the letter |
-| **squint** | 眯眼看 | he squinted before he began reading |
+| **squint** | 眯眼看 | He took out a piece of paper, unfolded it, and squinted before he began reading. |
 
 ## 一句话总结
 

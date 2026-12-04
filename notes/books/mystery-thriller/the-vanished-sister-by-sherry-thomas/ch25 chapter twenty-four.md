@@ -183,7 +183,7 @@ modified: "2026-12-04"
 | **bolt** | 猛冲、逃跑 | why I hadn’t bolted for the exit |
 | **eavesdrop** | 偷听 | had I not decided to eavesdrop |
 | **broil** | 炙烤；（喻）饱受煎熬 | I broiled in my guilt |
-| **waylay** | 伏击、拦截 | unless some great misfortune has waylaid me |
+| **waylaid** | 被伏击、被拦截 | unless some great misfortune has waylaid me |
 
 ## 一句话总结
 
