@@ -51,9 +51,9 @@ modified: "2026-12-04"
 
 **关键词**：`silently`（沉默地）、`album`（相册）、`I cannot be sure`（我不确定）、`at least`（至少）
 
-**为什么这样写**：`sat silently` 先写出两个敌对者之间的空白，`brought out an album` 则是一个和解的姿态。`I cannot be sure` 是 Everitt 少见的谦卑——他不确定这份礼物是否被接受。`at least` 把期待降到最低，反而更真诚。
+**为什么这样写**：`sat silently` 先写出两个敌对者之间的空白，`brought out an album` 则是一个和解的姿态。`I cannot be sure` 是 Everett 少见的谦卑——他不确定这份礼物是否被接受。`at least` 把期待降到最低，反而更真诚。
 
-**读者视角提示**：相册是 Everett 唯一一次不以操控为目的的举动。它是否可信，要看他后面说了什么。
+**读者视角提示**：相册是 Everett 少有的不以操控为目的的举动。它是否可信，要看他后面说了什么。
 
 ---
 
@@ -65,7 +65,7 @@ modified: "2026-12-04"
 
 **为什么这样写**：`Dear Jo` 是姐妹之间的昵称，`I drew this for your birthday` 是少女的心意。`every five or ten years` 与 `when we're old women` 把未来想得很长，`A very grand idea, no?` 带一点俏皮。`Wait for it` 是最痛的一句：她没能等到。这个计划只完成了一幅。
 
-**读者视角提示**：Justina 的爱一直存在，只是被体面与恐惧压住了。这张小像是她留给妹妹的唯一证据。
+**读者视角提示**：Justina 的爱一直存在，只是被体面与恐惧压住了。这张小像是她留给妹妹的直接证据。
 
 ---
 
@@ -135,7 +135,7 @@ modified: "2026-12-04"
 
 **关键词**：`demanded`（要求）、`illegitimate niece`（私生外甥女）、`hold it against`（因此责怪）、`apologize`（道歉）
 
-**为什么这样写**：`I almost forgot` 是一个可怕的坦白：改变两个人一生的要求，他差点忘了。`I can no longer remember why` 说明当年的残忍只是顺手，不是深思。`Justina did not speak to me for a few days` 是姐姐唯一的反抗，也是她保护妹妹的方式。最后 `Please do not hold it against her` 把道歉的对象从 Mrs. Watson 转向 Justina——他替她求情，却已经太晚。
+**为什么这样写**：`I almost forgot` 是一个可怕的坦白：改变两个人一生的要求，他差点忘了。`I can no longer remember why` 说明当年的残忍只是顺手，不是深思。`Justina did not speak to me for a few days` 是姐姐少有的反抗，也是她保护妹妹的方式。最后 `Please do not hold it against her` 把道歉的对象从 Mrs. Watson 转向 Justina——他替她求情，却已经太晚。
 
 **读者视角提示**：这句道歉把全书的起点接回终点：开篇 Justina 带来的"私生外甥女"要求，原来出自 Everett。Mrs. Watson 与 Justina 几十年的裂痕，始作俑者竟是这个道歉的人。
 
