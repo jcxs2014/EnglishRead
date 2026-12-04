@@ -1,0 +1,55 @@
+{
+ "book": "what-the-chrysalis-keeps-by-mica-merrill-rice",
+ "chapter": "ch42",
+ "text": "notes/books/novels/what-the-chrysalis-keeps-by-mica-merrill-rice/text/ch42_chapter_42.txt",
+ "facts": [
+  {
+   "fact": "她在厨房地板上醒来满身是血，立刻知道这血不是她的",
+   "anchor": "This blood is not my own.",
+   "start": 425,
+   "end": 450
+  },
+  {
+   "fact": "她看见 Sasha 站在 Sevrin 床边，床单被血浸透",
+   "anchor": "Sasha standing next to Sevrin’s bed",
+   "start": 806,
+   "end": 841
+  },
+  {
+   "fact": "Tatum 掀开被子，Sevrin 被斩首",
+   "anchor": "Sevrin has been beheaded.",
+   "start": 1595,
+   "end": 1620
+  },
+  {
+   "fact": "Raven 指着她喊「你杀了她」",
+   "anchor": "You killed her!",
+   "start": 1637,
+   "end": 1652
+  },
+  {
+   "fact": "Sasha 说这里在她来之前一直太平",
+   "anchor": "Everything inside these gates was peaceful until you arrived.",
+   "start": 2394,
+   "end": 2455
+  },
+  {
+   "fact": "她反问 Sasha 为什么只有她站在尸体旁",
+   "anchor": "Then how come you were the one standing over her",
+   "start": 2460,
+   "end": 2508
+  },
+  {
+   "fact": "她祈祷 Hunter 以为她已经走了，别来找她",
+   "anchor": "Don’t come for me, Hunter.",
+   "start": 3636,
+   "end": 3662
+  },
+  {
+   "fact": "Tatum 用枪押她下地窖，把铁铐扣上她手腕",
+   "anchor": "Steel snaps around my wrists",
+   "start": 4383,
+   "end": 4411
+  }
+ ]
+}
