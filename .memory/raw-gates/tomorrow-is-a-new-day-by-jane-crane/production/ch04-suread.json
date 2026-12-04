@@ -1,0 +1,55 @@
+{
+ "book": "tomorrow-is-a-new-day-by-jane-crane",
+ "chapter": "ch04",
+ "text": "notes/books/novels/tomorrow-is-a-new-day-by-jane-crane/text/ch04_chapter_4.txt",
+ "facts": [
+  {
+   "fact": "Grace 用了两天长工时、全员上阵，终于找齐足够的尤加利叶，完成酒店楼梯扶手的花环。",
+   "anchor": "two days of long hours and all hands on deck",
+   "start": 475,
+   "end": 519
+  },
+  {
+   "fact": "Lucy 说 Gregg 从第一天就把 Grace 当竞争对手，全公司都知道，只有 Grace 自己没看出来。",
+   "anchor": "Gregg saw you as competition from day one.",
+   "start": 1790,
+   "end": 1832
+  },
+  {
+   "fact": "Grace 收拾工具时脑中响起父亲的话：别因为有几个文凭就觉得自己特别，别太得意。",
+   "anchor": "Don’t get too full of yerself girl",
+   "start": 2721,
+   "end": 2755
+  },
+  {
+   "fact": "玫瑰香把 Grace 带回东区花摊，她仿佛又变回周六早晨坐在倒扣箱子上听父亲吆喝的小女孩。",
+   "anchor": "sitting on an upturned box behind the stall",
+   "start": 7039,
+   "end": 7082
+  },
+  {
+   "fact": "十二年前 Grace 刚进 Whyman’s 时 Gregg 曾友善地带她上手，因为那时他还没把她当威胁。",
+   "anchor": "He’d shown her the ropes, answered her endless questions",
+   "start": 10023,
+   "end": 10079
+  },
+  {
+   "fact": "David 讨厌杂物，台面必须空无一物，连水壶和茶壶都想收进柜子。",
+   "anchor": "David hated clutter",
+   "start": 12751,
+   "end": 12770
+  },
+  {
+   "fact": "David 不喝酒，说自己不喜欢那种失控的感觉。",
+   "anchor": "And I don’t like feeling out of control",
+   "start": 15016,
+   "end": 15055
+  },
+  {
+   "fact": "Grace 回家发现 David 不在，心里悄悄松了口气，只想安静几分钟。",
+   "anchor": "She found she was quietly relieved to have the house to herself",
+   "start": 8878,
+   "end": 8941
+  }
+ ]
+}
