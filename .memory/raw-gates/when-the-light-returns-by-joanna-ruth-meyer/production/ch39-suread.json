@@ -1,0 +1,55 @@
+{
+ "book": "when-the-light-returns-by-joanna-ruth-meyer",
+ "chapter": "ch39",
+ "text": "notes/books/novels/when-the-light-returns-by-joanna-ruth-meyer/text/ch39_two_days_ago_saga.txt",
+ "facts": [
+  {
+   "fact": "Saga 与 Leifur 把马留在 Tenebris 的马厩，不想让 Vil 与 Aelia 知道他们要去哪、也不信他们不会拦。",
+   "anchor": "We left our horses in the stable in Tenebris",
+   "start": 215,
+   "end": 259
+  },
+  {
+   "fact": "Leifur 讲家世：父亲也是皇家卫队，侍奉她父亲直到战场受伤、失去一条腿，随后带着荣誉退役、在 Saadone City 外得到农田。",
+   "anchor": "He served your father until he was wounded in battle. He lost his leg.",
+   "start": 1589,
+   "end": 1659
+  },
+  {
+   "fact": "母亲去世后，父亲才把他带到 Staltoria City，请她父亲给他一个卫队委任——他给了。",
+   "anchor": "It was only after she died,” Leifur goes on, “that my father brought me to Staltoria City",
+   "start": 2451,
+   "end": 2540
+  },
+  {
+   "fact": "Leifur 说他与初来时的 Hilf 一起受训，也认识 Njala。",
+   "anchor": "I trained alongside Hilf, when he first came",
+   "start": 2833,
+   "end": 2877
+  },
+  {
+   "fact": "他说在大家都以为她死了的那两年，他和 Indridi 很亲近；可 Indridi 眼里只有她哥哥。",
+   "anchor": "But she only had eyes for your brother.",
+   "start": 3350,
+   "end": 3389
+  },
+  {
+   "fact": "两人在星空下交换 Skaanda 婚礼誓言：身体与灵魂、生与死；他说会永远站在她身边，如果她希望。",
+   "anchor": "Body and soul. Life and death.",
+   "start": 6235,
+   "end": 6265
+  },
+  {
+   "fact": "天亮时一辆像小船、顶部是玻璃穹顶的魔法车越过山丘驶来，里面坐着一只白隼。",
+   "anchor": "a vehicle, perhaps?—comes toward us over the hills",
+   "start": 7288,
+   "end": 7338
+  },
+  {
+   "fact": "隼脚上的信：这辆车会安全载你们穿过 Galdur Skjöld 到 Regla City；到宫殿之前等我，我不确定女王会不会接见你。——F",
+   "anchor": "Wait for me before you come to the palace.",
+   "start": 8247,
+   "end": 8289
+  }
+ ]
+}
