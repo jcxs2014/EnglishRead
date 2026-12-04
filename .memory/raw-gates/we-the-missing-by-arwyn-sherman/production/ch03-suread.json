@@ -1,0 +1,55 @@
+{
+ "book": "we-the-missing-by-arwyn-sherman",
+ "chapter": "ch03",
+ "text": "notes/books/mystery-thriller/we-the-missing-by-arwyn-sherman/text/ch03_three.txt",
+ "facts": [
+  {
+   "fact": "Dani 上车后主动叫 Caroline 别再分开坐。",
+   "anchor": "“It’s silly to sit apart now that we know one another,”",
+   "start": 30,
+   "end": 85
+  },
+  {
+   "fact": "Dani 说家里的生意是做全天然纯素肥皂。",
+   "anchor": "“Oh… We make soap. Like, all-natural vegan stuff.”",
+   "start": 1201,
+   "end": 1251
+  },
+  {
+   "fact": "Dani 不信她的项目“傻”，提出要看她的本子。",
+   "anchor": "“I doubt it’s silly. Can I see?”",
+   "start": 2033,
+   "end": 2065
+  },
+  {
+   "fact": "Caroline 告诉他本子里记的全是失踪的人。",
+   "anchor": "“It’s all the missing people.”",
+   "start": 2186,
+   "end": 2216
+  },
+  {
+   "fact": "Dani 翻看后说她记录得很细。",
+   "anchor": "“You’re thorough,” he says",
+   "start": 2781,
+   "end": 2807
+  },
+  {
+   "fact": "Dani 说需要搭档就给他打电话。",
+   "anchor": "“If you need a partner in crime, you have my number.”",
+   "start": 3379,
+   "end": 3432
+  },
+  {
+   "fact": "到校后 Dani 被一群男生围住，一起走进校门。",
+   "anchor": "She watches as Dani is flanked by a group of boys",
+   "start": 4712,
+   "end": 4761
+  },
+  {
+   "fact": "Caroline 下车时把马克笔握断了，黑墨水漏到手指和路面上。",
+   "anchor": "she’s gripped her marker so tightly it’s broken",
+   "start": 5388,
+   "end": 5435
+  }
+ ]
+}
