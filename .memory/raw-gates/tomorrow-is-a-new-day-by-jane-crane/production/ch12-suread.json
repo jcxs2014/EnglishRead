@@ -1,0 +1,55 @@
+{
+ "book": "tomorrow-is-a-new-day-by-jane-crane",
+ "chapter": "ch12",
+ "text": "notes/books/novels/tomorrow-is-a-new-day-by-jane-crane/text/ch12_chapter_12.txt",
+ "facts": [
+  {
+   "fact": "Grace 回家冻得发抖，发现 David 又把暖气调低，温度计显示十六度。",
+   "anchor": "Grace checked the temperature – sixteen degrees.",
+   "start": 988,
+   "end": 1036
+  },
+  {
+   "fact": "David 承认他也觉得两人之间不对劲，而且已经有一阵子了。",
+   "anchor": "I have done for a while now.",
+   "start": 2390,
+   "end": 2418
+  },
+  {
+   "fact": "David 抱怨 Grace 升职后总不在家，周末都在工作。",
+   "anchor": "You’re never here, Grace.",
+   "start": 3412,
+   "end": 3437
+  },
+  {
+   "fact": "Grace 爆发，问 David 是不是把她当成干完家务就得赶在他回家前收工的灰姑娘。",
+   "anchor": "Fucking Cinderella",
+   "start": 3999,
+   "end": 4017
+  },
+  {
+   "fact": "医院消息：Hope 过马路被车撞，脑部出血、压力过大，要开颅手术。",
+   "anchor": "They’ve got to open her head.",
+   "start": 17358,
+   "end": 17387
+  },
+  {
+   "fact": "Faith 为圆「已有安排」的谎，独自在汉堡店喝健怡可乐吃薯条。",
+   "anchor": "nursing a Diet Coke and a large portion of fries",
+   "start": 10835,
+   "end": 10883
+  },
+  {
+   "fact": "David 在醫院说不跟 Grace 上楼，理由是明天要上班，她「有家人在」。",
+   "anchor": "I’m not going to come with you",
+   "start": 18231,
+   "end": 18261
+  },
+  {
+   "fact": "章末 Faith 主动伸手握住 Grace 的手。",
+   "anchor": "This time it was Faith who reached out to take her sister’s hand.",
+   "start": 19099,
+   "end": 19164
+  }
+ ]
+}
