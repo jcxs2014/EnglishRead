@@ -36,7 +36,7 @@ modified: "2026-12-04"
 
 > **原句 4:** "The Red Skapari looks me square in the eye and says: “Ísold Solstrøm.” The earth shakes beneath me, and I fear I will never again be still."
 
-**中文理解**：红宝石的 Skapari 直视她的眼睛说：「Ísold Solstrøm。」脚下的大地摇晃，她怕自己再也静不下来。
+**中文理解**：红魔法 Skapari 直视她的眼睛说：「Ísold Solstrøm。」脚下的大地摇晃，她怕自己再也静不下来。
 **关键词**：looks me square in the eye / Ísold Solstrøm / The earth shakes beneath me / never again be still
 **为什么这样写**：这一块用名字完成一次地震：不是敌人、不是刺客，是一个姓。作者让「大地摇晃」这个比喻出现，因为对一个以「永恒」为目标的人来说，过去找上门比任何军队都可怕。而「再也静不下来」这句，预告了下一章的失控。
 **读者视角提示**：记住这个姓：Solstrøm——和 Valrún 一样。
