@@ -38,14 +38,14 @@ modified: "2026-12-04"
 
 **中文理解**：可看着他吊在绳子上，没有一点诗意。那年她十三岁，Taryn 刚满十六；是 Taryn 让她们没被送进寄养系统，是 Taryn 教会她怎么在雷达下生活。Taryn 是她的整个世界，而她把它全扔了。
 **关键词**：nothing poetic / I was thirteen / kept us out of foster care / my whole world
-**为什么这样写**：先驳掉别人给自杀加的诗意（姐姐的朋友曾把它说成「谢幕」），再用两个年龄钉住事实：十三岁看见，十六岁的姐姐接手。三个「She is」排比把 Taryn 的功能与意义一次说尽——保护者、老师、全世界——最后半句「and I threw it all away」把整段抬高又摔下。
+**为什么这样写**：先驳掉别人给自杀加的诗意（姐姐的朋友曾把它说成「谢幕」），再用两个年龄钉住事实：十三岁看见，十六岁的姐姐接手。三句以 She 起头的排比把 Taryn 的功能与意义一次说尽——保护者、老师、全世界——最后半句「and I threw it all away」把整段抬高又摔下。
 **读者视角提示**：记住十三与十六这两个年龄差，它决定了两姐妹在那晚之后各自的处境。
 
 > **原句 5:** "“My days of backpacking the world are long gone, sugar,” she says, waving a hand in the air and laughing. “Since my Arnold died, I only have the energy to work here. But I do love it.”"
 
 **中文理解**：Wanda 摆摆手笑着说：我背着包满世界跑的日子早就过去了，亲爱的；自从 Arnold 走了，我只剩力气在这儿上班——不过我是真喜欢这份工。
 **关键词**：backpacking the world / long gone / Since my Arnold died / I do love it
-**为什么这样写**：Wanda 是全书第一个不带威胁的成年人：她的损失（丈夫死了、体力没了）被她说得轻描淡写，还用「But I do love it」把话题拉回光亮处。这段对话的作用是给 Imogen 一个安全的日常样本——有人可以在失去之后继续上班、开玩笑、记得顾客。
+**为什么这样写**：Wanda 是全书少见的、不带威胁的成年人：她的损失（丈夫死了、体力没了）被她说得轻描淡写，还用「But I do love it」把话题拉回光亮处。这段对话的作用是给 Imogen 一个安全的日常样本——有人可以在失去之后继续上班、开玩笑、记得顾客。
 **读者视角提示**：Wanda 的善意不是闲笔；记住她，后面镇上出事时她的位置会很关键。
 
 > **原句 6:** "The bells above the door jingle, and a pocket of stagnant air blows past my face. The door closes, though no one is there. The hairs on my arm stand at attention."

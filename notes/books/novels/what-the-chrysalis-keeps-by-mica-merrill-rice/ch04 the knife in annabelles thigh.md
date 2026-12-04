@@ -59,7 +59,7 @@ modified: "2026-12-04"
 
 **中文理解**：她挂挡、冲出小巷，轮胎在路面上尖叫，留下一团烟；就在这片混乱里，她看见那女人的眼睛正盯着自己——平静、镇定。
 **关键词**：peel out of the alley / tires scream / through the commotion / calm and collected
-**为什么这样写**：逃跑段用三个声音动词（throwing、scream、commotion）把速度拉满，最后一句却突然静下来：被抢的女人不喊不追，只是看。这一眼把胜利翻成不安——Fiona 第一次遇到不怕她的人。「calm and collected」与她自己的心跳形成对位，为这个女人的身份留下钩子。
+**为什么这样写**：逃跑段用三个动作与声响词（throwing、scream、commotion）把速度拉满，最后一句却突然静下来：被抢的女人不喊不追，只是看。这一眼把胜利翻成不安——Fiona 第一次遇到不怕她的人。「calm and collected」与她自己的心跳形成对位，为这个女人的身份留下钩子。
 **读者视角提示**：记住这个女人的眼神——她是本章唯一没有被 Fiona 的暴力打乱节奏的人。
 
 ## 本章词汇
