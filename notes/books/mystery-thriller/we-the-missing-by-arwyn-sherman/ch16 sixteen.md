@@ -21,7 +21,7 @@ modified: "2026-12-04"
 
 > **原句 2:** "Caroline crosses her arms tightly and refuses to move, her breath ragged as she considers this. Part of her does but she’s scared he’ll confirm the dark, loping fear that runs in the back of her mind. Before she can open her mouth and tell him no, he speaks anyway. “She doesn’t think about you at all.”"
 **中文理解**：Caroline 紧紧抱住手臂，拒绝移动，呼吸粗重地想着这件事。她有一部分想知道，却又怕他证实那个一直在她脑后的、黑暗而奔跑的恐惧。她还没开口说「不要」，他已经先说了：她根本不想你。
-**关键词**：crosses her arms, refuses to move, ragged breath, dark, loping fear, tell him no, doesn’t think about you
+**关键词**：crosses her arms, refuses to move, breath ragged, dark, loping fear, tell him no, doesn’t think about you
 **为什么这样写**：作者先写她的身体在拒绝，再写她的好奇心在背叛她；「dark, loping fear」把恐惧写成一个会跑的东西，一直在她脑后追。Dani 抢在她拒绝之前开口，说明他读到的不是她的话，而是她不敢承认的部分。
 **读者视角提示**：这句话是全书对母女关系最狠的一刀；记住它是 Dani 读心所得，不是 Maria 亲口说的。
 
