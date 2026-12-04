@@ -9,7 +9,7 @@ modified: "2026-12-04"
 - **一句话概括**：暴雨天，Raven 给 Sevrin 上药，Sevrin 警告 Imogen「你和我们不一样，睡觉睁一只眼」。Raven 则说出一套完整的生存哲学：像她们这样的女人不属于门外，身上的伤就是留下来的价钱。第二天 Sasha 宣布要去 Finger Lakes 谈生意，并让全员统一口径——Hazel「自己决定离开」；Imogen 趁机去葡萄园向 Hunter 道别，他坚持追问，最后带她进了树林深处一间只有他知道的小屋。
 - **情感弧线位置**：逼到墙角：所有人都在替她决定「安全」的含义，她唯一能做的选择是把 Hunter 推开。
 - **Tropes 兑现/反转**：逃亡者 trope 兑现为「为保护别人而主动断绝关系」；反转是 Raven 的坦白——她把受害说成会员费，而且真心相信。
-- **人物弧线**：Imogen：从被 Sevrin 威胁时的隐忍，到哭着对 Hunter 说「跟我在一起不安全」；她第一次为别人而不是为自己做决定。
+- **人物弧线**：Imogen：从被 Sevrin 威胁时的隐忍，到哭着对 Hunter 说「跟我在一起不安全」；她为别人而不是为自己做决定。
 - **叙事手法**：以暴雨写情绪，以「空位」写失踪；Raven 的长段独白承担世界观；结尾用「something following us just out of reach」制造尾随感。
 
 ## 精读
@@ -45,7 +45,7 @@ modified: "2026-12-04"
 
 **中文理解**：「跟我在一起不安全，Hunter。我是来道别的。」……「你信我吗？」他问。……「信。」……「那就告诉我，为什么你觉得跟我在一起不安全？」
 **关键词**：not safe with me / I came to say goodbye / Do you trust me / Yes
-**为什么这样写**：她来道别，他用一个问题把她留下：先问「你信我吗」，得到「信」之后，才要求她交代。这个顺序很聪明——不是逼供，是先取得授权。她的「Yes」是全书第一次对活人给出的无条件信任。
+**为什么这样写**：她来道别，他用一个问题把她留下：先问「你信我吗」，得到「信」之后，才要求她交代。这个顺序很聪明——不是逼供，是先取得授权。她的「Yes」是她对活人少有的一次无条件信任。
 **读者视角提示**：记住这个「Yes」：它把她后面所有的选择都变成自愿。
 
 > **原句 6:** "“Listen, there is a cabin in the woods that I used to go to. Only I know it exists. We can go there and talk.” … He leads me into the woods, Moose between us, and the air of something following us just out of reach."

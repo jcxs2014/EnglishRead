@@ -7,9 +7,9 @@ modified: "2026-12-04"
 
 ## 本章导航
 - **一句话概括**：Hunter 把 Imogen 带到溪边的木屋，她在门口被闪回击中：那晚的声音、玻璃、满手血。屋里，她说出真名 Imogen，承认自己杀了一个人、是故意的、不记得全部细节。Hunter 要报警，她拒绝，只求他带那些女人走；他提出让当律师的姐姐帮忙。她答应合作，条件是「我跑的时候，别追我」——因为真正有危险的只有一个人：他。
-- **情感弧线位置**：告解章：她把最重的秘密交给一个认识不到一个月的人，也因此把他拖进危险。
+- **情感弧线位置**：告解章：她把最重的秘密交给一个认识不久的人，也因此把他拖进危险。
 - **Tropes 兑现/反转**：木屋告白 trope 兑现；反转是「求救」的方向——她不求自己被救，只求他逃。
-- **人物弧线**：Imogen：从「我叫 Red」的伪装，到说出「It's…Imogen」；她的坦白有保留（不记得那晚），但足够让她第一次在别人面前完整地存在。
+- **人物弧线**：Imogen：从「我叫 Red」的伪装，到说出「It's…Imogen」；她的坦白有保留（不记得那晚），但足够让她在别人面前完整地存在。
 - **叙事手法**：闪回插在进门那一刻（声音先于画面）；对话按「你是谁—你做了什么—为什么不做」三步推进；结尾用一问一答把全章翻转。
 
 ## 精读
@@ -24,7 +24,7 @@ modified: "2026-12-04"
 
 **中文理解**：「我的名字不是 Red。」她停顿一拍，等他的第一反应；他的表情平静而接纳，于是她继续说：「是……Imogen。我是受邀来 Swallowtail 的，但事实是，我需要一个地方躲起来。」
 **关键词**：My name isn’t Red / calm and receptive / It’s…Imogen / a place to hide
-**为什么这样写**：这是全书最重要的一次自我介绍：她先收回假名，再给出真名，最后才说动机。省略号在「It's…Imogen」里停了一下——说出真名需要力气。「calm and receptive」是她的观察，也是她敢继续说下去的条件。
+**为什么这样写**：这是一次重要的自我介绍：她先收回假名，再给出真名，最后才说动机。省略号在「It's…Imogen」里停了一下——说出真名需要力气。「calm and receptive」是她的观察，也是她敢继续说下去的条件。
 **读者视角提示**：记住「Imogen」被说出口的这一刻：从这章起，Hunter 是唯一知道她真名的人。
 
 > **原句 3:** "“I killed a man.” My voice is barely a whisper. … “Because I did it on purpose. I was drunk, I was high, but in that moment, I knew what I was doing. It wasn’t an accident. And I know if he was here, I would do it again.”"

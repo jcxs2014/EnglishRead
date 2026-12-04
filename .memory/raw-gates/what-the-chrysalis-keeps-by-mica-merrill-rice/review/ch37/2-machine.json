@@ -1,0 +1,281 @@
+{
+  "chapter": 37,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/what-the-chrysalis-keeps-by-mica-merrill-rice/ch37 the sanctuary.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/what-the-chrysalis-keeps-by-mica-merrill-rice/text/ch37_chapter_37.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "“Why did you do that? It wasn’t all Sevrin’s fault,” I whisper",
+          "ok": true,
+          "pos": 338
+        },
+        {
+          "text": "She shakes her arm free. “Girl, you really need to work on thanking people for doing you favors, you know that?” Her eye",
+          "ok": true,
+          "pos": 398
+        }
+      ],
+      "words": 39
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "I follow them into the greenhouse—the all-glass structure known as The Sanctuary",
+          "ok": true,
+          "pos": 825
+        },
+        {
+          "text": "The air is warm and humid. Plants and flowers of all kinds occupy nearly every inch of space. A bird calls out overhead;",
+          "ok": true,
+          "pos": 994
+        }
+      ],
+      "words": 59
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "“I control every opportunity here. The drugs and alcohol in the toolbox belong to me. The trysts in the woods? Nothing m",
+          "ok": true,
+          "pos": 1836
+        },
+        {
+          "text": "It would be such a shame if Hunter were to die because you defied me, wouldn’t it?”",
+          "ok": true,
+          "pos": 2089
+        }
+      ],
+      "words": 56
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "“Did you know that the Swallowtail butterfly is poisonous?” Sasha says, as she flicks the barrel of the needle. “It is q",
+          "ok": true,
+          "pos": 2686
+        }
+      ],
+      "words": 53
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "Reaching into a terrarium full of white mice with pink little eyes, Sasha pulls one out. Her thumb caresses its soft fur",
+          "ok": true,
+          "pos": 3103
+        },
+        {
+          "text": "And then it stops",
+          "ok": true,
+          "pos": 3665
+        },
+        {
+          "text": "Sasha drops it into the tank with the snake",
+          "ok": true,
+          "pos": 3728
+        }
+      ],
+      "words": 48
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "“Cell phones are evil, aren’t they?” Her eyes burn into mine",
+          "ok": true,
+          "pos": 4325
+        },
+        {
+          "text": "“You are not God. You don’t get to punish people.”",
+          "ok": true,
+          "pos": 5258
+        },
+        {
+          "text": "“You’re right. I am not God",
+          "ok": true,
+          "pos": 5521
+        },
+        {
+          "text": "I am better.”",
+          "ok": true,
+          "pos": 5547
+        }
+      ],
+      "words": 31
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 47,
+        "关键词": 0,
+        "为什么这样写": 60,
+        "读者视角提示": 13
+      },
+      "cjk_ratio": {
+        "中文理解": 0.65,
+        "关键词": 0.0,
+        "为什么这样写": 0.62,
+        "读者视角提示": 0.37
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 72,
+        "关键词": 0,
+        "为什么这样写": 59,
+        "读者视角提示": 15
+      },
+      "cjk_ratio": {
+        "中文理解": 0.79,
+        "关键词": 0.0,
+        "为什么这样写": 0.68,
+        "读者视角提示": 0.44
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 77,
+        "关键词": 0,
+        "为什么这样写": 64,
+        "读者视角提示": 22
+      },
+      "cjk_ratio": {
+        "中文理解": 0.79,
+        "关键词": 0.0,
+        "为什么这样写": 0.62,
+        "读者视角提示": 0.47
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 57,
+        "关键词": 0,
+        "为什么这样写": 75,
+        "读者视角提示": 21
+      },
+      "cjk_ratio": {
+        "中文理解": 0.67,
+        "关键词": 0.0,
+        "为什么这样写": 0.63,
+        "读者视角提示": 0.62
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 51,
+        "关键词": 0,
+        "为什么这样写": 67,
+        "读者视角提示": 20
+      },
+      "cjk_ratio": {
+        "中文理解": 0.73,
+        "关键词": 0.0,
+        "为什么这样写": 0.64,
+        "读者视角提示": 0.57
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 48,
+        "关键词": 0,
+        "为什么这样写": 91,
+        "读者视角提示": 26
+      },
+      "cjk_ratio": {
+        "中文理解": 0.72,
+        "关键词": 0.0,
+        "为什么这样写": 0.75,
+        "读者视角提示": 0.55
+      }
+    }
+  ],
+  "form": {
+    "h1": "37. Chapter 37",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 6,
+    "block_median": 6,
+    "block_range": [
+      4,
+      9
+    ],
+    "profile": "novels",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 6,
+    "quote_long": 0,
+    "segments": 14,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 1036,
+    "block_target": [
+      2,
+      3
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 48 章中位 7、最高 9（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}
