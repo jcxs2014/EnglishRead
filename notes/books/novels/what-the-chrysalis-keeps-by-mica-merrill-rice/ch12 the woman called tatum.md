@@ -38,7 +38,7 @@ modified: "2026-12-04"
 
 **中文理解**：她自报姓名：顺便说一句，我叫 Tatum；你有真名吗？别告诉我他们就叫你 Red。Imogen 答：就……叫 Red。无论说多少次，Red 这个名字都不太合身，可她随它去了——Imogen 已经消失很久了。
 **关键词**：My name is Tatum / Do you have a real name / just Red / Imogen has been gone
-**为什么这样写**：这段是全书「名字」主题的第一次正面交锋：Tatum 直接问真名，Imogen 用化名挡回去。叙述里那句「never quite fits」说明她清楚自己在用假身份；「Imogen has been gone a long time」则把改名说成一种死亡——她已经在为自己办丧事。
+**为什么这样写**：这段是全书「名字」主题的一次正面交锋：Tatum 直接问真名，Imogen 用化名挡回去。叙述里那句「never quite fits」说明她清楚自己在用假身份；「Imogen has been gone a long time」则把改名说成一种死亡——她已经在为自己办丧事。
 **读者视角提示**：记住 Tatum 问过真名——这个问题她以后还会问，或者已经知道答案。
 
 > **原句 5:** "In the glove box, beside the brush, is another gun. I force my expression to stay neutral, though this is anything but normal. … It’s just a gun. Everyone has one in their glovebox, Imogen. Get a grip. … I remove the gun from my waistband and place it beside its twin, exchanging it for the brush."

@@ -1,0 +1,55 @@
+{
+ "book": "what-the-chrysalis-keeps-by-mica-merrill-rice",
+ "chapter": "ch11",
+ "text": "notes/books/novels/what-the-chrysalis-keeps-by-mica-merrill-rice/text/ch11_chapter_11.txt",
+ "facts": [
+  {
+   "fact": "她在掏空的树洞里过了一夜，天亮才爬出来，肋骨一动就疼",
+   "anchor": "I emerge from the base of a hollowed tree trunk",
+   "start": 221,
+   "end": 268
+  },
+  {
+   "fact": "Marcus 在 Mabel 屋外抓头发踱步，反复说自己没做，随后往老教堂跑",
+   "anchor": "Marcus is pacing outside, ripping at his hair",
+   "start": 2731,
+   "end": 2776
+  },
+  {
+   "fact": "她发现 Mabel 歪在椅子上已死：眼睛像玻璃珠，手臂上插着一根针",
+   "anchor": "Her eyes are a pair of dull, glass stones. A needle protrudes from her arm.",
+   "start": 4012,
+   "end": 4087
+  },
+  {
+   "fact": "针的接口是紫色而不是橙色，她认出这是 Tony 的东西",
+   "anchor": "A stranger wearing a purple hub, instead of orange.",
+   "start": 4812,
+   "end": 4863
+  },
+  {
+   "fact": "Tony 追来，她肘击破窗爬进一栋空屋，从另一侧跑出去",
+   "anchor": "My elbow plows through the center of the pane.",
+   "start": 5608,
+   "end": 5654
+  },
+  {
+   "fact": "一辆白色野马停下，女人喊她「上车，Red」，她惊觉对方知道自己的名字",
+   "anchor": "My head snaps to the car. How does she know my name?",
+   "start": 7440,
+   "end": 7492
+  },
+  {
+   "fact": "黑发女人开车正面撞倒 Tony，Tony 倒在地上不动",
+   "anchor": "The car meets Tony’s body without hesitation.",
+   "start": 9348,
+   "end": 9393
+  },
+  {
+   "fact": "枪响后 Tony 眉心留下一个弹孔，枪握在她手里",
+   "anchor": "A single bullet hole marks the space between Tony’s eyebrows.",
+   "start": 10282,
+   "end": 10343
+  }
+ ]
+}

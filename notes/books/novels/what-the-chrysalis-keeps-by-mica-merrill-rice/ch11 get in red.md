@@ -31,7 +31,7 @@ modified: "2026-12-04"
 
 **中文理解**：Marcus 反复念：不是我做的，不是我做的；他们会来找我；不是我做的——那些慌乱的话一股脑倒出来，他的目光四处乱飘，就是不落在她身上。
 **关键词**：I didn’t do it / They’re gonna find me / frantic words pour out / everywhere but on me
-**为什么这样写**：本章最关键的一句伏笔塞在一个疯老人的嘴里：重复四次的「不是我做的」，说明有件事已经被算到他头上。「They're gonna find me」里的「they」没有指代——可能是警察，也可能是凶手。他的目光不看她，说明他怕的不是她，是别的什么。
+**为什么这样写**：本章最关键的一句伏笔塞在一个疯老人的嘴里：重复三次的「不是我做的」，说明有件事已经被算到他头上。「They're gonna find me」里的「they」没有指代——可能是警察，也可能是凶手。他的目光不看她，说明他怕的不是她，是别的什么。
 **读者视角提示**：记住「I didn't do it」——它后面一定会被解释；同时记住 Marcus 跑向了老教堂。
 
 > **原句 4:** "Her body is slumped to the side. Blood stains her teeth, and her tongue hangs from her mouth. Her eyes are a pair of dull, glass stones. A needle protrudes from her arm."

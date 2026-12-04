@@ -31,7 +31,7 @@ modified: "2026-12-04"
 
 **中文理解**：你只要赢就行了。我本来可以还清他的钱、跟他两清；你该谢我没罚你，记住这一点——这都是你的错。
 **关键词**：All you had to do was win / paid him back / thank me for not punishing you / This is your fault
-**为什么这样写**：四句话完成一次责任转嫁：条件（只要赢）→ 他的损失（本来能还债）→ 恩惠（没罚你）→ 判决（你的错）。「You should thank me」是最典型的施虐语法：把不伤害说成恩典。读者能听出他其实在怕——怕那个「他」（big boss）。
+**为什么这样写**：五句话完成一次责任转嫁：条件（只要赢）→ 他的损失（本来能还债）→ 恩惠（没罚你）→ 判决（你的错）。「You should thank me」是最典型的施虐语法：把不伤害说成恩典。读者能听出他其实在怕——怕那个「他」（big boss）。
 **读者视角提示**：记住「paid him back」——Brody 欠着别人的钱，这才是他暴怒的真正原因。
 
 > **原句 4:** "“River is gonna take your spot from now on. In the meantime, you’ve got a debt to pay.” … He heads out the door, right as Tony walks in, vengeance fuels his eyes."
