@@ -34,19 +34,19 @@ modified: "2026-12-04"
 **为什么这样写**：作者用一个破折号把 Prism 的定义塞进句子中间：所有魔法，只除一种。这个「除」很重要——它既给 Finnur 划出上限，也把 Ghost Lord 之力单独标出来，让读者记住这个世界的魔法还有一条谁也没越过的边。后半句用时间（七个月）量他的成长，顺带交代 Kallias 死了多久。
 **读者视角提示**：注意那个「除」。凡是「除了……」的限定，都是在提醒读者去看被排除的那一样。
 
-> **原句 4:** "If it is, though, I’m not sure where that leaves me. I killed Kallias, stabbed him right through the heart, and looked him in the eyes while I did it. Sometimes I can still feel his blood, warm and sticky, on my hand."
-
-**中文理解**：可如果真是这样（Iljaria 都是和平主义者），她不知道自己算在哪一边。她杀了 Kallias，一刀刺穿心脏，杀的时候看着他的眼睛；有时她还能感到他的血温温黏黏地留在手上。
-**关键词**：where that leaves me / stabbed him right through the heart / looked him in the eyes / warm and sticky, on my hand
-**为什么这样写**：这三句是本章的自审：她先承认族人「和平主义」这个标签，再把自己杀人的细节一条条摊开——不是「我杀了他」，而是「刺穿心脏」「看着他的眼睛」。最后落在血的触感上：温、黏、还在。作者不给她辩解，也不给她定罪，只让她反复摸那只手，读者自己判断她是不是和平主义者。
-**读者视角提示**：把「和平主义」和「我杀了他」并排放：这一章真正的问题不是她回不回得了家，而是她还配不配说自己是 Iljaria。
-
-> **原句 5:** "The Galdur Skjöld was erected by my people centuries ago to keep the nonmagical Daerosians and Skaandans out of Iljaria and, if you ascribe to my friend Saga’s view, to remove themselves from the need to participate in any conflict that arose on the peninsula. Historically, the Iljaria are pacifists."
+> **原句 4:** "The Galdur Skjöld was erected by my people centuries ago to keep the nonmagical Daerosians and Skaandans out of Iljaria and, if you ascribe to my friend Saga’s view, to remove themselves from the need to participate in any conflict that arose on the peninsula. Historically, the Iljaria are pacifists."
 
 **中文理解**：Galdur Skjöld 是她的族人几百年前筑起的：把非魔法的 Daerosians 与 Skaandans 挡在 Iljaria 之外；按她朋友 Saga 的看法，也是为了让自己不必参与半岛上发生的任何冲突。历史上，Iljaria 是和平主义者。
 **关键词**：erected by my people centuries ago / keep the nonmagical out / remove themselves from the need / any conflict / pacifists
 **为什么这样写**：这一句把「屏障」的两层用途写在一起：对外的说法是挡住外人，Saga 的说法是挡住麻烦。作者用一个 if you ascribe to 把两种解释并置，不裁决哪一种对——因为对一个刚杀了人的归乡者来说，两种解释都不利：要么族人排外，要么族人逃避。最后那句「历史上」是她的护身符，也是她的难题。
 **读者视角提示**：留意 historically 这个词：它说的是过去，没说现在。本章接下来要见的，正是现在的 Iljaria。
+
+> **原句 5:** "If it is, though, I’m not sure where that leaves me. I killed Kallias, stabbed him right through the heart, and looked him in the eyes while I did it. Sometimes I can still feel his blood, warm and sticky, on my hand."
+
+**中文理解**：可如果真是这样（Iljaria 都是和平主义者），她不知道自己算在哪一边。她杀了 Kallias，一刀刺穿心脏，杀的时候看着他的眼睛；有时她还能感到他的血温温黏黏地留在手上。
+**关键词**：where that leaves me / stabbed him right through the heart / looked him in the eyes / warm and sticky, on my hand
+**为什么这样写**：这三句是本章的自审：她先承认族人「和平主义」这个标签，再把自己杀人的细节一条条摊开——不是「我杀了他」，而是「刺穿心脏」「看着他的眼睛」。最后落在血的触感上：温、黏、还在。作者不给她辩解，也不给她定罪，只让她反复摸那只手，读者自己判断她是不是和平主义者。
+**读者视角提示**：把「和平主义」和「我杀了他」并排放：这一章真正的问题不是她回不回得了家，而是她还配不配说自己是 Iljaria。
 
 > **原句 6:** "The two Skapari turn their attention to the Galdur Skjöld and lift their hands. The gems flash on their brows. In unison they shut their eyes and open their mouths. Music pours from their lips, and the magical barrier begins to shake."
 
