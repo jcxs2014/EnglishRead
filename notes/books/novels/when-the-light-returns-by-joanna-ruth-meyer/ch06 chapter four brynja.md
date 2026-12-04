@@ -32,7 +32,7 @@ modified: "2026-12-04"
 **中文理解**：她命令码头为她移位，码头动了，但不够快。那名 Skapari 跟着移过来，把一只冰冷的铁颈圈扣在她脖子上。她尖叫着跳开，眼前一片白。铁在烧。
 **关键词**：tell the dock to shift / not fast enough / a cold iron collar / my vision going white / The iron burns
 **为什么这样写**：这一块是本章的物理转折：她的魔法第一次被写成「可以命令世界」的东西（码头听她的），紧接着就被一只铁圈关掉。作者把「快」和「不够快」放在一起：她不是不会用力量，是对手比她更快、更懂她的力量。最后三个字「铁在烧」把抽象的封魔写成皮肤上的痛。
-**读者视角提示**：注意「码头听她的」：这是全章唯一一次她的魔法顺利生效，也是最后一次。
+**读者视角提示**：注意「码头听她的」：这是全章唯一一次她的魔法顺利生效，也是这一章里最后一次。
 
 > **原句 4:** "I claw at the collar with both hands, but I can’t find the latch. Panic overwhelms me. The breath chokes out of my lungs. Finnur pulls me gently to my feet again, but I hardly know it’s him. I can’t feel my magic. I can’t feel my magic."
 

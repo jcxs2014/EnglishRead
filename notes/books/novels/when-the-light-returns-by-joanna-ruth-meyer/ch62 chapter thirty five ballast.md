@@ -6,7 +6,7 @@ modified: "2026-12-05"
 # 62. Chapter Thirty-Five: Ballast
 
 ## 本章导航
-- **一句话概括**：Valrún 在圣山 Sögu Byrjun 的十二格石盘上举行仪式，十位被铁锁住的 Skapari 各站一格；她揭穿 Brandr 的 Ghost 身份、用 Prism Stone 镇住众人，命令每位 Skapari 把自己的主神绑到身上；Blue Lady 把全部力量自愿灌进 Ballast，自己化为空壳；太阳像彗星坠落，Yellow Lord 降临，Jóvin 吸干他、把 Yellow 魔法师全烧成灰，最后把刀割向 Ballast 的喉咙。
+- **一句话概括**：Valrún 在圣山 Sögu Byrjun 的十二格石盘上举行仪式，十位 Skapari 各站一格（除 Jóvin 外都被铁锁住）；她揭穿 Brandr 的 Ghost 身份、用 Prism Stone 镇住众人，命令每位 Skapari 把自己的主神绑到身上；Blue Lady 把全部力量自愿灌进 Ballast，自己化为空壳；太阳像彗星坠落，Yellow Lord 降临，Jóvin 吸干他、把 Yellow 魔法师全烧成灰，最后把刀割向 Ballast 的喉咙。
 - **情感弧线位置**：全书高潮，Ballast 线第二十一格：荒诞（童谣式列队）→ 绝望（无路可逃）→ 惊骇（绑神仪式）→ 剧痛（Blue Lady 被抽空）→ 天变（黑暗降临）→ 断（割喉）。全章他从囚徒变成弑神仪式的容器。
 - **Tropes 兑现/反转**：兑现「末日仪式」「神自愿牺牲」；反转在「神早就知道，且允许」——所有反抗都在剧本里。
 - **人物弧线**：Ballast：从被锁的见证者，到承接神力的人，再到被割喉的人；Blue Lady：从被囚的神，到自愿清空自己的母亲式角色；Valrún：把整座圣山变成自己加冕舞台的女王；Jóvin：从失力的前 Stjarna 变成吸干神的人；Brandr：从 Prism Master 变成 Ghost 的代言。
@@ -102,7 +102,7 @@ modified: "2026-12-05"
 **中文理解**：有那么一拍，他的目光落在他的独眼上。然后他感到像有一把刀割过喉咙，热血可怕地涌出来。然后——
 **关键词**：his eyes catch on my single one / like a knife slashed across my throat / the hot, awful rush of blood / And then
 **为什么这样写**：结尾用一个破折号切断：不写结果，只写到「血流出来」。作者让最后一拍是「对视」，因为 Jóvin 要杀他之前先看了他一眼——这一眼里有恨，也有某种确认。而「然后——」把读者悬在半空，正是全书最狠的一次收束。
-**读者视角提示**：记住这个破折号：下一章会从血泊里接上。
+**读者视角提示**：记住这个破折号：这场死亡会在后文接上。
 
 ## 本章词汇
 ### ⭐⭐⭐ 高级

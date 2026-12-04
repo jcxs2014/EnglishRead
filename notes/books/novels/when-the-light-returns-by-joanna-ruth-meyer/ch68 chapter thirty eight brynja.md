@@ -36,7 +36,7 @@ modified: "2026-12-05"
 
 > **原句 4:** "My gut wrenches at this look into Valrún’s story, because it so mirrors my own. I grew up in a house by the sea. My twin brother resented my power, while my parents feared it. What would I have become if I’d never gone to Daeros?"
 
-**中文理解**：看到 Valrún 的故事，她的胃一抽——那太像她自己的了。她也在海边的房子里长大。她的双生哥哥怨恨她的力量，父母则害怕它。如果她从没去 Daeros，她会变成什么样？
+**中文理解**：看到 Valrún 的故事，她的胃一抽——那太像她自己的了。她也在海边的房子里长大。她的双生兄弟怨恨她的力量，父母则害怕它。如果她从没去 Daeros，她会变成什么样？
 **关键词**：mirrors my own / a house by the sea / my twin brother resented my power / my parents feared it / if I’d never gone to Daeros
 **为什么这样写**：这一块用「镜子」写反派：不是为她开脱，是让主角看见自己可能的路。作者让「海边的房子」「双生哥哥」「父母害怕」三个细节一一对上，因为她和 Valrún 的起点几乎一样。而这个问题没有答案，只有后怕。
 **读者视角提示**：把这一块和「Bronze Lord 的传说」对上：这本书里所有坏人都有一个可以被理解的开头。

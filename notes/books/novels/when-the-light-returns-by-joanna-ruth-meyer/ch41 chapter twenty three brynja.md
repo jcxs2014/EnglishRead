@@ -6,7 +6,7 @@ modified: "2026-12-04"
 # 41. Chapter Twenty-Three: Brynja
 
 ## 本章导航
-- **一句话概括**：七位 First Ones 已被锁在地底，Brynja 的 Prism 钥匙被没收、日夜被铁颈圈折磨；在 Skapari 的宴会上，Valrún 宣布三周后的季节交替之日要在圣山唤回 Yellow Lord、恢复光魔法与 Soul's Rest，随后又让众人向「我的妹妹和她的儿子、Iljaria 的高公主与王子」行礼——走进来的是 Gulla 和 Ballast。
+- **一句话概括**：七位 First Ones 已被锁在地底，Brynja 的 Prism 钥匙被没收、日夜被铁颈圈折磨；在 Skapari 的宴会上，Valrún 宣布三周后的季节交替之日要在圣山唤回 Yellow Lord、恢复光魔法与 Soul's Rest，随后又让众人向「我的姐姐和她的儿子、Iljaria 的高公主与王子」行礼——走进来的是 Gulla 和 Ballast。
 - **情感弧线位置**：Brynja 线第十二格：麻木（封魔）→ 恐惧（宴会）→ 反抗（心里说不）→ 崩塌（认出他们）。全章的压抑在最后四句被彻底击穿。
 - **Tropes 兑现/反转**：兑现「鸿门宴」「身份揭晓」；反转在「她的爱人和他的母亲，是女王的家人」。
 - **人物弧线**：Brynja：从被封魔的囚徒，到听见决战日程的人，再到看见 Ballast 站在敌人席上的人；Valrún：用宴会宣布日程与血统的女王；Gulla：从逃出的母亲变成「高公主」；Ballast：从玻璃塔的囚犯变成「王子」。
@@ -38,7 +38,7 @@ modified: "2026-12-04"
 
 **中文理解**：她和其他人一起站起，转向门口。一个女人大步走进来，身后跟着一个年轻男人。她肺里的空气全没了，膝盖化成水。因为那是 Gulla。那是 Ballast。
 **关键词**：turn toward the door / a woman strides in / All the breath leaves my lungs / my knees turn to water / it is Gulla / it is Ballast
-**为什么这样写**：结尾用身体反应代替惊呼：先失去呼吸，再失去膝盖，最后才给出名字。作者让「Gulla」先于「Ballast」出现，因为母亲的身份是这一章的谜底——她是女王的妹妹。而两个名字各占一句，是因为每一个都足够让她站不住。
+**为什么这样写**：结尾用身体反应代替惊呼：先失去呼吸，再失去膝盖，最后才给出名字。作者让「Gulla」先于「Ballast」出现，因为母亲的身份是这一章的谜底——她是女王的姐姐。而两个名字各占一句，是因为每一个都足够让她站不住。
 **读者视角提示**：把这一块和「母亲找回声音」的那一夜对上：她回来了，而且是以公主的身份。
 
 ## 本章词汇
@@ -67,4 +67,4 @@ modified: "2026-12-04"
 | hall | 大厅 | Valrún calls the host of her Skapari to dine with her at an extravagant feast in her great hall. |
 
 ## 一句话总结
-七位神已被锁在她脚下，她被铁颈圈折磨得连梦都做不了；宴会上女王宣布三周后要唤回 Yellow Lord，然后让所有人向「我的妹妹和她的儿子」行礼——门开时走进来的，是 Gulla 和 Ballast。
+七位神已被锁在她脚下，她被铁颈圈折磨得连梦都做不了；宴会上女王宣布三周后要唤回 Yellow Lord，然后让所有人向「我的姐姐和她的儿子」行礼——门开时走进来的，是 Gulla 和 Ballast。

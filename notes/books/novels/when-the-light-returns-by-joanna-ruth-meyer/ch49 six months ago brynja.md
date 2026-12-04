@@ -38,7 +38,7 @@ modified: "2026-12-04"
 
 **中文理解**：「我不想要婚礼，Bal。我不想要王冠。我不想要 Skaanda 和 Aerona 看着我们、想象出一桩 Daeros-Iljaria 的阴谋。我要和平。还有休息。」她吸一口气。「我要你。」
 **关键词**：don’t want a wedding / don’t want a crown / imagine a plot / peace / rest / I want you
-**为什么这样写**：这一块用四个「不想要」把她对权力的全部厌倦说完：婚礼、王冠、猜忌、阴谋。作者让最后一个「我要你」短到只有三个词，因为前面那些都是不要，这一个才是要。而「休息」这个词最动人——一个从九岁起就在逃命的人，想要的是睡觉。
+**为什么这样写**：这一块用四个「不想要」把她对权力的全部厌倦说完：婚礼、王冠、猜忌、阴谋。作者让最后一个「我要你」短到只有三个词，因为前面那些都是不要，这一个才是要。而「休息」这个词最动人——一个从小就在逃命的人，想要的是睡觉。
 **读者视角提示**：把这一块和她的订婚保密对上：她要的不是名分，是这个人。
 
 > **原句 5:** "“‘I bind myself to you,’” the clerk reads, “‘soul and mind, heart and body. I will love and honor you every day that I live, though the earth crack, though the sun fall, though the dark is never-ending.’”

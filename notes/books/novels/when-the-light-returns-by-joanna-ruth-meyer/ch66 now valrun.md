@@ -46,7 +46,7 @@ modified: "2026-12-05"
 **中文理解**：可她的怒火还没有满足。她忽然察觉到身后黑暗里有一个强大的存在。用 Prism Lady 的眼睛，她看见那是 Bronze Lord。不。是一位 Bronze Lady。
 **关键词**：fury is not yet sated / a powerful presence / the Prism Lady's eyes / the Bronze Lord / No / A Bronze Lady
 **为什么这样写**：结尾用两个词的替换完成反转：Bronze Lord 变成 Bronze Lady——Brynja 接过了那位神的力量与身份。作者让「不」这个单字独立成句，因为连女王都需要一秒钟来理解自己看见了什么。
-**读者视角提示**：记住「Bronze Lady」：下一章她们要正面相对。
+**读者视角提示**：记住「Bronze Lady」：两章之后她们要正面相对。
 
 ## 本章词汇
 ### ⭐⭐⭐ 高级

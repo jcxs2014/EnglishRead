@@ -32,7 +32,7 @@ modified: "2026-12-04"
 **中文理解**：她狠狠扇他一巴掌，他倒吸一口气，怔怔看着她。然后她哭得像心碎了一样。她从来没有打过他，从来没有。打他的那个人一直是他父亲。
 **关键词**：slaps me hard / I suck in a breath / weeping like her heart is broken / never, ever struck me before / My father was the one who hit me
 **为什么这样写**：这一块用一次巴掌把全章的恐惧翻出来：她打他，不是因为恨，是因为怕——怕到用上了她最恨的那种动作。作者紧接着用「从来没有」和「父亲才是打人的那个」两句话，让这一巴掌变成一次坠落：她变成了她最不想成为的人，只因为儿子差点没了。
-**读者视角提示**：把这一巴掌和第一章父亲那一巴掌对上：同一个动作，两种来处。这一章之后，母亲的手再没打过他。
+**读者视角提示**：把这一巴掌和父亲的巴掌对上：同一个动作，两种来处。这一章之后，母亲的手再没打过他。
 
 > **原句 4:** "My heart jolts as she pulls something from her pocket and lays it in my hand: my ring, the etched metal and polished blue stone no worse for its trip through the Galdur Skjöld, thank the First Ones."
 

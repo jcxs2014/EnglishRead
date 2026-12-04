@@ -32,7 +32,7 @@ modified: "2026-12-05"
 **中文理解**：挣开束缚的 Bronze Lady 走到巨兽面前，望进它那只燃烧的独眼，把手放在它巨大的肩上。于是她明白了：这头兽是她的情人变的，那个被废黜的国王，那个混血的耻辱。
 **关键词**：strides up to the beast / its single, blazing eye / one hand upon its great shoulder / her lover in another form / the deposed king / the half-blooded disgrace
 **为什么这样写**：这一块用「独眼」认出人：她看见那只眼睛才明白。作者让「混血的耻辱」这个说法出现，因为这是女王嘴里的原话——她到此刻仍然只看得见血统。而「我的血亲」这一层关系，她随后也只是轻蔑地提了一句。
-**读者视角提示**：把这一块和「Gulla 是她的妹妹」对上：她连自己的外甥都不认。
+**读者视角提示**：把这一块和「Gulla 是她的姐姐」对上：她连自己的外甥都不认。
 
 > **原句 4:** "That doesn’t matter. They cannot defeat me. They are not stronger than the Queen Eternal. I sing at the dark, I call it around me like a shield. I raise an army with my power, forming soldiers of earth and song, darkness and fire."
 
