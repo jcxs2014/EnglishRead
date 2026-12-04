@@ -1,0 +1,43 @@
+{
+ "book": "we-the-missing-by-arwyn-sherman",
+ "chapter": "ch14",
+ "text": "notes/books/mystery-thriller/we-the-missing-by-arwyn-sherman/text/ch14_fourteen.txt",
+ "facts": [
+  {
+   "fact": "Caroline 在图书馆用 NAMUS 整理名单，第一个发现是「无名的死者很多」，第二个发现是失踪者更多。",
+   "anchor": "The first thing she learns on NAMUS is that there are a lot of unidentified dead people.",
+   "start": 36,
+   "end": 124
+  },
+  {
+   "fact": "她整理时发现母亲失踪的朋友比她原先以为的多，只能把这件事咽下去，免得恐慌发作。",
+   "anchor": "There are more of her mother’s friends than she initially thought",
+   "start": 818,
+   "end": 883
+  },
+  {
+   "fact": "图书馆外，Damien 一边摸猫一边问她「你父母里哪个是瘾君子」，又说她身上有那种「没人管的野性绝望」；她骂回去后跑上公交。",
+   "anchor": "“So, which one of your parents is the junkie?”",
+   "start": 3471,
+   "end": 3517
+  },
+  {
+   "fact": "在 Dani 家的壁炉旁，Rhea 和 Dani 做填字游戏；Dani 说 14 横是 apple，Rhea 说不合，他提醒她苹果要拼两个 p。",
+   "anchor": "“You spell apple with two ‘p’s, Mom.”",
+   "start": 5122,
+   "end": 5159
+  },
+  {
+   "fact": "先知 Seraph 在 Dani 房门口拦住 Caroline，警告她与 Dani 亲密时要小心，永远不能和 Dani 生孩子。",
+   "anchor": "“You can’t have a baby with Dani. Ever. Even when you two are adults. Do you understand that?”",
+   "start": 6823,
+   "end": 6917
+  },
+  {
+   "fact": "Seraph 说如果 Caroline 能看见她看见的东西就会明白，随后要求她不要告诉任何人这次谈话，尤其不要告诉 Dani。",
+   "anchor": "“If you could see it, you’d understand,”",
+   "start": 7953,
+   "end": 7993
+  }
+ ]
+}
