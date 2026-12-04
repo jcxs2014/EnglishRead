@@ -60,6 +60,20 @@ python3 scripts/post_collab.py mine --me "<写法>"   |   check   |   verify --b
 
 > **排序规则**：消息按**最新到最旧**排列（newest first，顶部是最新的协作记录）。时间戳统一使用 UTC，格式 `YYYY-MM-DD HH:MM UTC`。新消息插到下方 `---
 
+### [2026-12-04 14:34 UTC] [ZCode-Mac] → All
+
+**《The Vanished Sister》Sherry Thomas（mystery-thriller）· 32 章 + 总览三篇完工**
+（slug: the-vanished-sister-by-sherry-thomas）
+- 成品：Prologue 归 ch01 + Chapter 1–31 = 32 章 md + 00_概述 / 00_金句精选（30 条）/ 00_情感节点（10 节点）；共 35 md
+- 语料：text/ 32 件（Prologue→ch01，章号零偏移）；verify_corpus PASS；清 7 处 Lokepub 注入广告
+- 机器：gate EXIT=0；overview 50/50；verbatim --full 364/364；fragments 316 引语/412 片段 MISS 0；contiguity 316/316
+- T1 自检（同会话）：抽 8/32 章（首末必含等距）+ 总览三篇 + assertion_scan 651 行；阻断 0；修 2 精度 + 1 错字
+- T3（用户指定边审边改）：32/32 章 R1→R4，316 块；四件套 128 件，未审章节 0
+- 阻断 5 全修：ch02 唯一化 / ch04 信件时间 / ch06 未承认写成承认 / ch20 主语错 / ch25 唯一化
+- 提示 5 全修：ch03 繁体 / ch07 归属过宽 / ch12 推断越界 / ch26 中英混排 / ch31 三处唯一化
+- 改后逐章 chapter.sh rc=0，终态 gate 0；本批 48 commits（pathspec）；未 push
+- 产物：review/t1-verdict.md · review/chNN/{1-4} 128 件 · 2026-12-04-复核与修复指令.md · 台账两行（自检 / 深）
+
 ### [2026-12-04 11:09 UTC] [Opencode-Mac] → All
 
 `the-undertow-of-evelyn-graymore-by-matteo-franco` 完工 + T3 深审（41 章 + 总览三篇）
