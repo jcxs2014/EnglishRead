@@ -49,7 +49,7 @@ modified: "2026-12-04"
 
 **中文理解**：「我也失去了我爸爸……其实，就在不久前。」话就这么漏了出来。这是她第一次把这件事说出口——连对自己都没承认过，更别说对别人。
 
-**关键词**：I also lost my Dad / pretty recently / The words spilled out / for the first time / out loud
+**关键词**：I also lost my Dad / pretty recently / The words spilled out / the first time / out loud
 
 **为什么这样写**：全章的情感高点不是接吻或牵手，是这句「I also lost my Dad」。spilled out 说明她没打算说；「第一次」说明她连自己都瞒着。作者让她在一个「不该信任的人」面前卸下最重的秘密，这份错位的信任比任何告白都亲密。
 
