@@ -39,7 +39,7 @@ modified: "2026-12-04"
 
 **中文理解**：「我们买下了这栋楼的共同所有权，Evie！听清楚！」他吼道。「你爸什么都付不起，是我们救了你们这对可怜虫六个月。一个电话，我们就不会再让你们拖欠的租金拖着。」
 
-**关键词**：co-ownership of the building / saved your sorry asses / for the last six months / one phone call / overdue rent
+**关键词**：co-ownership / saved your sorry asses / for the last six months / one phone call / overdue rent
 
 **为什么这样写**：这一句把「钱」和「命」绑在一起：他不是在威胁打她，而是在威胁让她无家可归。co-ownership 与 one phone call 一前一后，把整栋楼写成他手里的一枚开关——Preston 的权力不是拳头，是产权。
 
@@ -98,8 +98,8 @@ modified: "2026-12-04"
 ### ⭐ 常用
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
-| deadbolt | 死锁，防盗锁 | I twisted the deadbolt and flipped the CLOSED sign over as the last customer left for the day. |
-| slipped my earbuds | 把耳机塞回去 | “No, thank you,” I muttered, turning it off and slipping my earbuds into my bag. |
+| tallied | 清点，算（账） | After cleaning my workstation, I tallied the register while absently listening to a true crime podcast in my earbuds. |
+| slipping my earbuds | 把耳机塞回去 | “No, thank you,” I muttered, turning it off and slipping my earbuds into my bag. |
 | crawl into bed | 爬进被窝（只想赶紧睡下） | All I wanted was to drop off the money at the bank and crawl into bed. |
 | towering frame | 高耸的身影 | I stared up at his towering frame, silhouetted by the glow of the light behind him. |
 | ragged breaths | 粗重急促的呼吸 | He laughed through ragged breaths, his eyes wide and wild, staring down at me. |

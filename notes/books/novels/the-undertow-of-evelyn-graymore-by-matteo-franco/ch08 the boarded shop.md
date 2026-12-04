@@ -128,7 +128,7 @@ modified: "2026-12-04"
 ### ⭐ 常用
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
-| broke through the surface | 破水而出 | I gasped as I broke through the surface, the crisp night air filling my lungs—the first since Preston Willows had stolen the last of it. |
+| tinged | 带有（某种色调、气味） | It had been well over a week since I vanished, and even the air smelled different now, tinged with the underlying scent of darkness, now my source of sustenance. |
 | figure the rest out | 剩下的以后再想 | I’d make up a lie and figure the rest out later. |
 | night owl | 夜猫子 | He was never much of a night owl. That had always been me. |
 | tunneled | （视野）收窄成隧道状 | My vision tunneled. Breath ragged. |
