@@ -1,0 +1,55 @@
+{
+ "book": "tomorrow-is-a-new-day-by-jane-crane",
+ "chapter": "ch23",
+ "text": "notes/books/novels/tomorrow-is-a-new-day-by-jane-crane/text/ch23_chapter_23.txt",
+ "facts": [
+  {
+   "fact": "Hope 的葬礼定在下周五上午，Maggie 说选了漂亮的柳木棺材，把手会饰以野花花束。",
+   "anchor": "The service will be next week. Friday. In the morning.",
+   "start": 344,
+   "end": 398
+  },
+  {
+   "fact": "消息传开后，市场里的摊主轮流来看 Grace，人人都带吃的或咖啡。",
+   "anchor": "she’d been inundated with other traders",
+   "start": 1026,
+   "end": 1065
+  },
+  {
+   "fact": "Grace 把账本摊开，父亲只说「事情会自己解决，一向如此」。",
+   "anchor": "Things will sort themselves out",
+   "start": 4830,
+   "end": 4861
+  },
+  {
+   "fact": "Grace 说出十八年前她在 The Little Star 后巷看见父亲和女人在一起，并听见他们。",
+   "anchor": "in the yard behind The Little Star, with a woman",
+   "start": 7465,
+   "end": 7513
+  },
+  {
+   "fact": "Tommy 承认自己当年不是好丈夫，但发誓「只有那一次」，说自己已经不是当年那个人。",
+   "anchor": "it was only that once",
+   "start": 8048,
+   "end": 8069
+  },
+  {
+   "fact": "Grace 说那晚她失去了父亲，无法承诺修复，只能承诺「试着」。",
+   "anchor": "I can only promise to try.",
+   "start": 9052,
+   "end": 9078
+  },
+  {
+   "fact": "旧照片里三姐妹穿同款围裙裙、小 straw hat，Grace 红、Hope 绿、Faith 蓝。",
+   "anchor": "Grace’s dress was red, Hope’s was green, and Faith’s was blue.",
+   "start": 11380,
+   "end": 11442
+  },
+  {
+   "fact": "Grace 在厨房惊恐发作，Faith 抓住她肩膀，让她看着自己跟着呼吸。",
+   "anchor": "Breathe with me, in and out, slowly.",
+   "start": 16404,
+   "end": 16440
+  }
+ ]
+}
