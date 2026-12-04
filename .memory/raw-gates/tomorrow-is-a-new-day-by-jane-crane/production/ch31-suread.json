@@ -1,0 +1,55 @@
+{
+ "book": "tomorrow-is-a-new-day-by-jane-crane",
+ "chapter": "ch31",
+ "text": "notes/books/novels/tomorrow-is-a-new-day-by-jane-crane/text/ch31_chapter_31.txt",
+ "facts": [
+  {
+   "fact": "送别时 Faith 最后一次挥手，钻进出租车后座去机场回巴厘岛。",
+   "anchor": "Faith climbed into the back of the car",
+   "start": 854,
+   "end": 892
+  },
+  {
+   "fact": "Maggie 叮嘱 Faith 在外面看好自己的饮料，说网上看到有女孩被下药拐卖。",
+   "anchor": "Watch your drinks.",
+   "start": 68,
+   "end": 86
+  },
+  {
+   "fact": "Debbie 从抽屉里翻出一张旧班级合影，两人边看边笑。",
+   "anchor": "the old school photo",
+   "start": 3245,
+   "end": 3265
+  },
+  {
+   "fact": "Debbie 指着照片里的 Georgina Moore，说她二十二岁晨跑时猝死，心脏有未确诊的问题。",
+   "anchor": "She was only twenty-two.",
+   "start": 5119,
+   "end": 5143
+  },
+  {
+   "fact": "Grace 看着合影感慨：总以为还有时间，其实现在就是仅有的一切。",
+   "anchor": "Now is all we’ve got.",
+   "start": 5955,
+   "end": 5976
+  },
+  {
+   "fact": "Debbie 说买这家酒馆时 Terry 想再等等，她坚持立刻做，事实证明是对的。",
+   "anchor": "Sometimes you just have to go for it",
+   "start": 6243,
+   "end": 6279
+  },
+  {
+   "fact": "Grace 对 Matthew 说她不害怕未来，因为她回家了，身边是爱她本来的样子的人。",
+   "anchor": "I’m not scared of the future because I’m home.",
+   "start": 8819,
+   "end": 8865
+  },
+  {
+   "fact": "Grace 主动吻 Matthew，末了用命令句收尾。",
+   "anchor": "Now, stop talking and kiss me.",
+   "start": 9700,
+   "end": 9730
+  }
+ ]
+}
