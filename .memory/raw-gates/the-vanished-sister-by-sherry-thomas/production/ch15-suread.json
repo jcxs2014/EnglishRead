@@ -1,0 +1,61 @@
+{
+ "book": "the-vanished-sister-by-sherry-thomas",
+ "chapter": "ch15",
+ "text": "notes/books/mystery-thriller/the-vanished-sister-by-sherry-thomas/text/ch15_chapter_fourteen.txt",
+ "facts": [
+  {
+   "fact": "Mrs. Stanmore Newell 说她在 Mrs. Carstairs 失踪前夜/当夜凌晨看见一个男人从宅子往高地走去。",
+   "anchor": "walking away from the house in the direction of the downs",
+   "start": 2800,
+   "end": 2857
+  },
+  {
+   "fact": "Taunton 卖姜啤酒的老人说那位女士“长得很像你”（Mrs. Watson），并想起她就是让他代买去伦敦车票的人。",
+   "anchor": "She looked a great deal like you",
+   "start": 6545,
+   "end": 6577
+  },
+  {
+   "fact": "Mrs. Watson 推断 Justina 两次让别人代买车票，是为了被人记住“她独自离开”，而不是难以被认出。",
+   "anchor": "less memorable",
+   "start": 7973,
+   "end": 7987
+  },
+  {
+   "fact": "Everett 承认在烧 Justina 最喜欢的几件裙子；Mrs. Watson 闻到的是丝毛燃烧的气味。",
+   "anchor": "burning a few of her favorite dresses",
+   "start": 9019,
+   "end": 9056
+  },
+  {
+   "fact": "Justina 曾匿名参观 Eastleigh Park，看见年幼的 Lord Ingram 在露台上画画。",
+   "anchor": "She said she saw the youngest son of the house drawing",
+   "start": 10476,
+   "end": 10530
+  },
+  {
+   "fact": "Mrs. Watson 决定从此刻起收缩介入，不再追查姐姐的私事。",
+   "anchor": "curtail our involvement",
+   "start": 16934,
+   "end": 16957
+  },
+  {
+   "fact": "Charlotte 接受 Mrs. Watson 同行，二人乘首班车去 Shropshire 调查 Mrs. Whitehill 之死。",
+   "anchor": "We leave on the first train",
+   "start": 26479,
+   "end": 26506
+  },
+  {
+   "fact": "Mrs. Stanmore Newell 猜测凌晨的男人可能是本地农夫，也可能是 Mrs. Carstairs 的秘密情人。",
+   "anchor": "secret lover",
+   "start": 3357,
+   "end": 3369
+  },
+  {
+   "fact": "Everett 说十五年前那个女人与他并无私情，后来在加勒比置产移居。",
+   "anchor": "bought a place in the Caribbean",
+   "start": 13007,
+   "end": 13038
+  }
+ ]
+}
