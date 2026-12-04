@@ -21,7 +21,7 @@ modified: "2026-12-04"
 
 > **原句 2:** "When his hands touch her head, the scream that was lodged in her throat unleashes itself in full force, cut short for a moment by a dull slap from the palm of his hand before continuing, lungs bursting with the strain of it."
 **中文理解**：他的手碰到她的头时，一直卡在喉咙里的尖叫终于全力冲出来；一记闷响的耳光把它打断了一瞬，然后又继续，肺被绷到要炸开。
-**关键词**：hands touch her head, scream lodged in her throat, unleashes, dull slap, cut short, lungs bursting
+**关键词**：hands touch her head, the scream that was lodged in her throat, unleashes, dull slap, cut short, lungs bursting
 **为什么这样写**：作者把尖叫写成一件被「卡住」的东西：先 lodged，再 unleashes，再被 slap 打断，再继续。一个声音经历四次变化，暴力因此有了节奏；「lungs bursting」让读者感到她是在用身体换这声叫。
 **读者视角提示**：她的尖叫被听见了，但救人的人来得很晚；记住这个时间差，它决定了后面她对「保护」的信任程度。
 

@@ -15,7 +15,7 @@ modified: "2026-12-04"
 ## 精读
 > **原句 1:** "“Who swapped out your taste buds and what did they do to Caroline’s?” Caroline stops mid-bite, hand still in front of her mouth. A car backfires on a nearby street, sending a large bang reverberating through the air."
 **中文理解**：Damien 开玩笑问：谁把你的味蕾换掉了，他们对 Caroline 做了什么？她咬到一半停住，手还举在嘴前。附近街上一辆车回火，巨响在空气里震荡。
-**关键词**：swapped out your taste buds, stops mid-bite, hand in front of her mouth, car backfires, reverberating
+**关键词**：swapped out your taste buds, stops mid-bite, hand still in front of her mouth, car backfires, reverberating
 **为什么这样写**：一句玩笑触发了真正的恐惧：她停住的动作比任何解释都早。作者用汽车回火的声音给这一刻配了一个「砰」，既像惊吓，也像某种确认；读者还不知道她在怕什么，但身体已经先知道了。
 **读者视角提示**：口味改变是怀孕的第一个信号；记住 Maria 也说过同样的话，母女经历在这里重叠。
 

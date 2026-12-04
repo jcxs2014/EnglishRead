@@ -46,7 +46,7 @@ modified: "2026-12-04"
 > **原句 6:** "Mom not doing angel tar anymore Caroline writes while Damien sleeps with his arm thrown around her waist. Told Alec he turned into demon but told Damien he overdosed—why did she change her story? Did she realize she sounds insane?"
 **中文理解**：Caroline 在 Damien 搂着她腰睡着时写下：妈妈不再用 angel tar 了。她告诉 Alec 的是 Roger 变成了恶魔，告诉 Damien 的却是 overdose——为什么改口？是意识到自己听起来疯了吗？
 **关键词**：Mom not doing angel tar, Damien sleeps, Told Alec, turned into demon, told Damien, overdosed, change her story
-**为什么这样写**：日记把两条互相矛盾的说法并排摆开，不加判断，只留问号。作者用「Damien sleeps with his arm around her waist」这个亲密画面做背景，让冷静的推理显得更孤绝：她躺在一个人怀里，却在分析另一个人的谎。
+**为什么这样写**：日记把两条互相矛盾的说法并排摆开，不加判断，只留问号。作者用「Damien sleeps with his arm thrown around her waist」这个亲密画面做背景，让冷静的推理显得更孤绝：她躺在一个人怀里，却在分析另一个人的谎。
 **读者视角提示**：Maria 改口的原因是本条线索的关键；注意「她是否意识到自己听起来疯了」这个问法，它暗示 Maria 可能也在保护什么。
 
 ## 本章词汇

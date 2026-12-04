@@ -27,7 +27,7 @@ modified: "2026-12-04"
 
 > **原句 3:** "“Sorta. So, my parents almost split up a while ago. Or, my dad left my mom for someone else. Before I was born. This woman showed up at the commune with a toddler. She had just escaped an abusive relationship in another district and came to stay with us. Her husband had turned—”"
 **中文理解**：Dani 说算是吧：他父母很久以前差点分开，或者说父亲为了别人离开了母亲，那是在他出生之前。那个女人带着一个幼儿来到 commune，她刚从一个虐待她的关系里逃出来，从另一个 district 来投靠他们。她的丈夫已经变——
-**关键词**：almost split up, left my mom for someone else, showed up with a toddler, escaped an abusive relationship, another district
+**关键词**：almost split up, left my mom for someone else, showed up at the commune with a toddler, escaped an abusive relationship, another district
 **为什么这样写**：这段家史被讲得断断续续，时间线来回跳，正像一个孩子在复述他从别人那里拼来的往事。「Her husband had turned—」话没说完就被打断，既是叙述者的犹豫，也是作者在吊着读者：那个丈夫「变成了」什么，下一段才揭晓。
 **读者视角提示**：注意「before I was born」：Dani 把父母的裂痕追溯到自己出生之前，这解释了他后来为什么把一切归咎于自己。
 
@@ -39,7 +39,7 @@ modified: "2026-12-04"
 
 > **原句 5:** "“Wanna know what is super fucked up, though? Our wings are as natural to us as breathing is to humans. Like how little kids hold their breath to get their way but can’t suffocate themselves because their body kicks in. It’s like that. She had to cut her own wings off to do it.”"
 **中文理解**：他问她想不想知道更操蛋的部分：翅膀对他们来说像呼吸一样自然，就像小孩憋气耍赖也憋不死自己，因为身体会接管。她得先把自己的翅膀割掉，才能做成那件事。
-**关键词**：super fucked up, wings as natural as breathing, hold their breath, body kicks in, cut her own wings off
+**关键词**：super fucked up, wings are as natural to us as breathing, hold their breath, body kicks in, cut her own wings off
 **为什么这样写**：作者用「小孩憋气」这个非常日常的比喻解释一个残酷的事实：身体不允许你轻易死。因此自杀变成一项需要先对抗本能的工程——「cut her own wings off」把悲剧具体化，也让读者明白这个族群的身体有多强韧。
 **读者视角提示**：翅膀与死亡绑定的设定后面还会用到；记住「割掉翅膀才能死」这条规则。
 

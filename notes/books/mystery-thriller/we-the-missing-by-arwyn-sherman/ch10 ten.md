@@ -21,7 +21,7 @@ modified: "2026-12-04"
 
 > **原句 2:** "“How.” A loud crash as she slams one plate. “The fuck.” A second plate crash landing. “Am I supposed to make breakfast when there is nothing in the fucking fridge!” She finishes screaming with a flourishing slam of the cupboard."
 **中文理解**：她一字一顿地骂：怎么。一只盘子砸下去，巨响。「他妈。」第二只盘子落地。「冰箱里什么都没有，你让我怎么做早餐！」最后以一记夸张的摔柜门收尾。
-**关键词**：How, The fuck, a loud crash, second plate, nothing in the fridge, flourishing slam
+**关键词**：How, The fuck, a loud crash, second plate, nothing in the fucking fridge, flourishing slam
 **为什么这样写**：骂人被拆成单词，中间夹着器物碎裂的声音，读者读到的是一段有节拍的暴力。最后「flourishing」这个词带着表演感，说明她不是在解决问题，而是在演一场给 Roger 看的怒火。盘子越碎，早餐越远。
 **读者视角提示**：这场爆发不是关于鸡蛋；留意 Roger 在场，Maria 的火力其实有观众。
 
@@ -51,7 +51,7 @@ modified: "2026-12-04"
 
 > **原句 7:** "“So there’s demons, too?” “That’s the easiest word for them. But they don’t really bend to any master. They’re just kinda gross and eat people.” “Eat people?” “Yeah…sorry. If it makes you feel better, they eat us too.”"
 **中文理解**：她问，那也有恶魔吗？Dani 说那是最省事的叫法，但它们不真正服从任何主人，只是有点恶心，而且吃人。她重复「吃人？」他道歉，又说如果这能让她好受点：它们也吃我们。
-**关键词**：demons, easiest word, don’t bend to any master, gross, eat people, eat us too
+**关键词**：demons, easiest word, don’t really bend to any master, gross, eat people, eat us too
 **为什么这样写**：恐怖被讲得很随意：「kinda gross」像在形容一种难吃的东西，紧接着「eat people」才让分量落地。最后那句黑色幽默既安抚又不安——人类不是唯一的食物，只是食物链上更低的一环。
 **读者视角提示**：恶魔「不服从主人」这一点很重要：它们不是谁的工具，后面出现的「野狗」才更可怕。
 

@@ -16,7 +16,7 @@ modified: "2026-12-04"
 > **原句 1:** "She’d tried to get him to cancel because the idea of a bunch of people in a loud environment sounded like a complete nightmare, but this group is the only lead he’s found that might get him to angel tar. And spending time with them is how he was going to do it."
 **中文理解**：她本来想让他取消，因为一群人在吵闹的地方对她来说像一场彻底的噩梦；但这群人是 Dani 找到的唯一线索，可能通向 angel tar，而跟他们混在一起就是他打算用的办法。
 **关键词**：get him to cancel, loud environment, complete nightmare, only lead, angel tar, spending time with them
-**为什么这样写**：这句话把她的痛苦和任务放在同一个天平上：一边是「噩梦」，一边是「唯一线索」。作者不写她勇敢，而写她算过账之后仍然来了；「this is how he was going to do it」也说明她清楚自己在这盘棋里的位置——她既是同伴，也是掩护。
+**为什么这样写**：这句话把她的痛苦和任务放在同一个天平上：一边是「噩梦」，一边是「唯一线索」。作者不写她勇敢，而写她算过账之后仍然来了；「spending time with them is how he was going to do it」也说明她清楚自己在这盘棋里的位置——她既是同伴，也是掩护。
 **读者视角提示**：记住这场社交的代价：她不是变外向了，是在用忍受换线索。
 
 > **原句 2:** "A million charming, nice things she could say are caged in the nervousness taking over her. The worst part of her anxiety is that there are two distinct personalities in her—the one in her head, who is clever, witty, and fun, and the one she presents to the world, which is quiet and makes people look for the nearest exit."

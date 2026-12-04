@@ -17,7 +17,7 @@ modified: "2026-12-04"
 **中文理解**：Damien 在她耳边说：混进不属于你的地方，诀窍就是表现得像你本来就该在那儿，世上最自然不过。他的话擦过耳畔，让她脊背一凉。
 **关键词**：places you don’t belong, act like, most natural thing, brush against her ear, shiver down her spine
 **为什么这样写**：这句话既是进入酒店的技巧，也是 Damien 的生存哲学：不属于的地方，靠表演就能占有。作者用「brush against her ear」写亲密，用「shiver」写危险，两种感觉同时出现，预告了这段关系的性质。
-**读者视角提示**：记住这句「act like you belong」，它也适用于 Caroline 后来在怪物堆里的处境。
+**读者视角提示**：记住这句「act like it’s the most natural thing in the world」，它也适用于 Caroline 后来在怪物堆里的处境。
 
 > **原句 2:** "“You’re always drawing scenes from high up, so I figured you like rooftops. This one is the nicest in the city that you can reach,” Damien explains, arms out like he’s a showman offering his final, best act."
 **中文理解**：Damien 说她总画高处的景，所以猜她喜欢屋顶；这是城里她能到达的最好的一个。他张开双臂，像个推销最后压轴节目的表演者。

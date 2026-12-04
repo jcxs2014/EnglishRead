@@ -21,7 +21,7 @@ modified: "2026-12-04"
 
 > **原句 2:** "Her mother’s arms wrap around her, Maria’s hair soft against her daughter’s cheek as she tries to cover Caroline with her small body. “I’m sorry,” Maria whispers into her ear. “I am so, so sorry.”"
 **中文理解**：母亲的手臂环住她，Maria 的头发软软地贴在她脸颊上，她试着用自己不大的身体把 Caroline 盖住。她对着女儿的耳朵低声说对不起，一遍又一遍。
-**关键词**：arms wrap around her, soft against her cheek, small body, I’m sorry, so, so sorry
+**关键词**：arms wrap around her, soft against her daughter’s cheek, small body, I’m sorry, so, so sorry
 **为什么这样写**：这是全书里 Maria 第一次真正以身体保护女儿：不是承诺，不是拥抱，而是在怪物面前把自己变小、挡在前面。作者用「small body」强调她并不强大，保护因此更珍贵；连续的道歉则让这份保护带着亏欠，读者会同时感到温暖和心碎。
 **读者视角提示**：记住这一刻：Maria 不是不爱她，只是几乎从不以对的方式爱；这会让后面「离开她」的决定更难。
 
@@ -33,7 +33,7 @@ modified: "2026-12-04"
 
 > **原句 4:** "“Did you call the police?” Lysander asks. Maria shakes her head, using her soggy napkin to wipe her sniffling. “What would I tell them? That my boyfriend turned into a goddamn monster then jumped through the window? They’ll think I’m on drugs.”"
 **中文理解**：Lysander 问她报警了吗。Maria 摇头，用湿透的纸巾擦鼻子，反问：她该怎么跟警察说？说她男朋友变成了一个该死的怪物，然后从窗户跳出去了？他们会以为她在吸毒。
-**关键词**：call the police, soggy napkin, boyfriend turned into a monster, jumped through the window, think I’m on drugs
+**关键词**：call the police, soggy napkin, boyfriend turned into a goddamn monster, jumped through the window, think I’m on drugs
 **为什么这样写**：这句自嘲把整个超自然事件拉回现实：就算她说真话，也没人会信，因为她本来就在吸毒。作者让 Maria 用「goddamn monster」这种粗粝的口气复述，既好笑又悲凉——她连求助的资格都没有。
 **读者视角提示**：这句话解释了为什么这个城市的失踪案没人管：目击者的话天然不可信。
 
