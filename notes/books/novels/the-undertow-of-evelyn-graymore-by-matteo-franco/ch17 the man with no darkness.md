@@ -75,7 +75,17 @@ modified: "2026-12-04"
 
 **读者视角提示**：她改口的理由不是怕暴露，是「没打算杀他」。这个区别很关键：她不是变谨慎了，是变软弱了。
 
-> **原句 7:** "“I work at Willows Realty Co. downtown as a paralegal.” The words sent a jolt of electricity through me. Waves of confusion and anger rippled through my body."
+> **原句 7:** "“So, Ethan Ward,” I paused, my voice dropping low, the golden song wrapping around my words. “Tell me why you’re really here tonight.” If Ethan was hiding any darkness, my magic would drag it right up to the surface."
+
+**中文理解**：「那么，Ethan Ward，」她顿了顿，声音压低，金色的歌声裹住她的话。「告诉我，你今晚到底为什么来。」如果他心里藏着任何黑暗，她的魔法会把它拽到表面。
+
+**关键词**：the golden song / wrapping around my words / why you’re really here / drag it right up to the surface
+
+**为什么这样写**：这是她第一次对 Ethan 使用歌声——不是逼他做坏事，而是「验货」。作者让她在试探与好奇之间不给自己留界线：她需要确认他真的没有黑暗，而这份确认本身已经是一次侵犯。
+
+**读者视角提示**：记住这一句。第 37 章 Ethan 回忆起自己被金光控制过时，源头之一就在这里；他当时以为那只是「聊得投缘」。
+
+> **原句 8:** "“I work at Willows Realty Co. downtown as a paralegal.” The words sent a jolt of electricity through me. Waves of confusion and anger rippled through my body."
 
 **中文理解**：「我在市中心的 Willows Realty Co. 做 paralegal。」这句话像电流一样击中她。困惑与愤怒的波浪在她体内荡开。
 
@@ -85,7 +95,7 @@ modified: "2026-12-04"
 
 **读者视角提示**：注意她先愤怒、后算计。情绪过去得很快，因为复仇比愤怒更重要。
 
-> **原句 8:** "Maybe he could give me exactly what Jake couldn't? I had to keep him around."
+> **原句 9:** "Maybe he could give me exactly what Jake couldn't? I had to keep him around."
 
 **中文理解**：也许他能给她，Jake 给不了的东西？她得把他留在身边。
 
@@ -95,7 +105,7 @@ modified: "2026-12-04"
 
 **读者视角提示**：从这一刻起，她对他说的每句话都可以有两种读法：真的，和有用的。读者要一直带着这个双重视角往下读。
 
-> **原句 9:** "“Pike Place,” I said quickly. “Monday night. 7 o’clock.” It was one of my favorite places to go with Dad."
+> **原句 10:** "“Pike Place,” I said quickly. “Monday night. 7 o’clock.” It was one of my favorite places to go with Dad."
 
 **中文理解**：「Pike Place，」她脱口而出，「周一晚上。七点。」那是她和父亲最喜欢去的地方之一。
 
