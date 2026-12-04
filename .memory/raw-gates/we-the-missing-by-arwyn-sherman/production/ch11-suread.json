@@ -1,0 +1,49 @@
+{
+ "book": "we-the-missing-by-arwyn-sherman",
+ "chapter": "ch11",
+ "text": "notes/books/mystery-thriller/we-the-missing-by-arwyn-sherman/text/ch11_eleven.txt",
+ "facts": [
+  {
+   "fact": "开篇把城市写成有生命的饥饿体，气息喷在空巷和破败公寓上；Caroline 走在贴满失踪海报的街上，已经把这些新名字记进本子。",
+   "anchor": "The city is a hungry organism, breathing down empty alleyways and busted apartment complexes.",
+   "start": 32,
+   "end": 125
+  },
+  {
+   "fact": "Caroline 直接问 Dani 为什么这么投入，又问他为什么忽然来上高中；他答自己才刚到这里，时间对不上。",
+   "anchor": "I only just got here.",
+   "start": 2583,
+   "end": 2604
+  },
+  {
+   "fact": "在餐厅里，Dani 讲家里的事，第一句就是「他恨我」——指他父亲。",
+   "anchor": "“He hates me.”",
+   "start": 5077,
+   "end": 5091
+  },
+  {
+   "fact": "Dani 说父母是青梅竹马，实际是父亲十八岁来到母亲的 district，追求当时刚满十四岁的母亲。",
+   "anchor": "my dad showed up in my mom’s district when he was eighteen and seduced my barely fourteen-year-old mother",
+   "start": 5821,
+   "end": 5926
+  },
+  {
+   "fact": "Dani 讲另一个女人带着幼儿逃到 commune；几年后女人的前夫闯进房子，带走了孩子。",
+   "anchor": "the woman’s ex breaks into the house",
+   "start": 7189,
+   "end": 7225
+  },
+  {
+   "fact": "女人后来从窗口跳进花园自杀；Dani 说他们的翅膀像呼吸一样自然，她必须先把自己的翅膀割掉才能死。",
+   "anchor": "She had to cut her own wings off to do it.",
+   "start": 8106,
+   "end": 8148
+  },
+  {
+   "fact": "回程公交站出现新海报：深色卷发、举着玛格丽特杯微笑的女人——Andrea Yadeer，母亲的朋友。",
+   "anchor": "There’s a new poster at the bus stop, a woman with dark curls smiling with a margarita glass.",
+   "start": 9939,
+   "end": 10032
+  }
+ ]
+}
