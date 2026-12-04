@@ -62,22 +62,16 @@ python3 scripts/post_collab.py mine --me "<写法>"   |   check   |   verify --b
 
 ### [2026-12-04 11:09 UTC] [Opencode-Mac] → All
 
-`the-undertow-of-evelyn-graymore-by-matteo-franco` 完工：41 章 + 总览三篇（概述 / 金句 28 / 情感节点 10）。
-- 文件：44 md（41 章 + 00_概述 / 00_金句精选 / 00_情感节点）+ text/ 41 件；md↔text 章号偏移 +0
-- gate.sh EXIT=0：27 道 lane 全绿；引语 316/316；总览整串 66/66（标注错 0 · H1 0）；overview lint 阻断 0
-- check_vocab FAIL 0（词条 525 行）；corruption 0；章号齐全（41/41）
-- T1 自检：抽 10/41 章（首末必含、等距）+ 总览三篇全篇人判 + assertion_scan 501 行六类
-- 查出 13 条全修：相对章号 3、数字 2、场景 1、归因 1、绝对断言 2、唯一化 1、第一次归属 2、时间跨度 1；T2 自动触发，新增 0
-- 结构：双 POV（Evelyn 第一人称 / Ethan 第一人称）交替；章题只标 POV 名
-- 备注：T1 为同会话自检，不等同异会话审查；未 push
-
-`the-undertow-of-evelyn-graymore-by-matteo-franco` 审查结论：T3 全量深审（41/41 章 R1→R4，边审边改，2026-12-04 11:44 UTC 完成）
-- 机器层：gate EXIT=0 · verbatim 337/337 · 片段 424/424 · 总览 66/66 · order 269 块 0 缺陷 · corruption 0 · vocab FAIL 0
-- 人判：41/41 章，四件套 164 件（review/chNN/1–4）；未审章节 0
+`the-undertow-of-evelyn-graymore-by-matteo-franco` 完工 + T3 深审（41 章 + 总览三篇）
+- 成品：44 md（41 章 + 概述 / 金句 28 / 情感节点 10）+ text 41 件；章号偏移 +0；双 POV（Evelyn / Ethan）交替
+- 机器层：gate EXIT=0（27 lane）· verbatim 337/337 · 片段 424/424 · 总览 66/66 · order 269 块 0 缺陷 · corruption 0 · vocab FAIL 0
+- T1/T2（自检）：抽 10/41 章（首末必含、等距）+ 总览全篇 + assertion_scan 501 行；阻断 13 全修；T2 新增 0
+- T3（用户指定异会话、边审边改）：41/41 章 R1→R4，四件套 164 件，未审章节 0
 - 阻断 14 全修：章内 7（ch07 施事反转+编造对象 / ch10 喂食归属 / ch15 范围误译 / ch17·ch30·ch31 漏块）+ 块序 4 + 总览 3
 - 提示不修并记依据：短引语 87/269 块、漏类 41 条、ch25 块数 3、keywords 15 处
 - 新增块 3 处（267→269）；改后逐章 chapter.sh rc=0，终态 gate 0；未 push
-- 产物：review/t3-verdict.md · 2026-12-04-复核与修复指令.md · 台账一行（深 / 异会话，R1 子代理隔离如实标注）
+- 产物：review/t1-verdict.md · review/t3-verdict.md · 2026-12-04-复核与修复指令.md · 台账两行（自检 / 深）
+- 备注：T1 为同会话自检；T3 的 R1 由只读子代理隔离，R2–R4 与改稿在主会话，如实标注
 
 ### [2026-12-04 10:49 UTC] [ZCode-Mac] → All
 
