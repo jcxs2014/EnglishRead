@@ -1,0 +1,55 @@
+{
+ "book": "tomorrow-is-a-new-day-by-jane-crane",
+ "chapter": "ch32",
+ "text": "notes/books/novels/tomorrow-is-a-new-day-by-jane-crane/text/ch32_chapter_32.txt",
+ "facts": [
+  {
+   "fact": "六个月后，The Flower Cart 在 The Little Star 后院开业，马厩改成店铺加教室。",
+   "anchor": "The Flower Cart was ready to open for business",
+   "start": 292,
+   "end": 338
+  },
+  {
+   "fact": "Debbie 把酒馆后院给 Grace 用，提议合伙：她管账和杂事，Grace 管花和创作。",
+   "anchor": "We’d be partners.",
+   "start": 710,
+   "end": 727
+  },
+  {
+   "fact": "Grace 开业前对 Debbie 说，这几个月没有她不知道怎么办，她救了自己的命。",
+   "anchor": "You saved my life.",
+   "start": 1790,
+   "end": 1808
+  },
+  {
+   "fact": "Faith 从巴厘岛赶回来参加开业，对 Grace 说「我说过我会回来」。",
+   "anchor": "Told you I’d be back.",
+   "start": 2608,
+   "end": 2629
+  },
+  {
+   "fact": "David 带着巧克力来，强吻 Grace，说当初放手是错误，要她回去。",
+   "anchor": "I want you back, Gracie.",
+   "start": 5296,
+   "end": 5320
+  },
+  {
+   "fact": "Grace 拒绝 David：她对「历史」不感兴趣，她要的是未来。",
+   "anchor": "I want a future.",
+   "start": 5976,
+   "end": 5992
+  },
+  {
+   "fact": "Matthew 送她一张黑白照片：她在院子里插花，头发垂下来，专注又开心。",
+   "anchor": "a black and white portrait",
+   "start": 7533,
+   "end": 7559
+  },
+  {
+   "fact": "Matthew 说他想他爱上了她，Grace 回答同样的话。",
+   "anchor": "I think I might be in love with you.",
+   "start": 8288,
+   "end": 8324
+  }
+ ]
+}
