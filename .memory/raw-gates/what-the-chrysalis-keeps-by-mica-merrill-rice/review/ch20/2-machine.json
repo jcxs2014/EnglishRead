@@ -1,0 +1,281 @@
+{
+  "chapter": 20,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/what-the-chrysalis-keeps-by-mica-merrill-rice/ch20 dont be late.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/what-the-chrysalis-keeps-by-mica-merrill-rice/text/ch20_chapter_20.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "I swallow the lump in my throat, convincing myself that I can do this",
+          "ok": true,
+          "pos": 16
+        },
+        {
+          "text": "Fighting women in a ring is easier than walking into a pack of strangers with no boxing gloves to shield me",
+          "ok": true,
+          "pos": 87
+        }
+      ],
+      "words": 36
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "“I’m sure it’s better than getting the shit beat out of you on a daily basis.”",
+          "ok": true,
+          "pos": 324
+        },
+        {
+          "text": "A wave of fury swells inside my chest. I did not get the shit beat out of me every day. I lost one time",
+          "ok": true,
+          "pos": 399
+        },
+        {
+          "text": "I’ll let her have this round",
+          "ok": true,
+          "pos": 581
+        }
+      ],
+      "words": 48
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "The guest house sits as though it were an afterthought in the planning of the estate; it’s half the size of the main dwe",
+          "ok": true,
+          "pos": 716
+        },
+        {
+          "text": "“Sevrin. I’ll let you get cleaned up and then meet us in the foyer in thirty minutes.”",
+          "ok": true,
+          "pos": 2115
+        }
+      ],
+      "words": 51
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "Be on time. That was always a challenge for Taryn. She was late for almost everything. It used to drive me insane. We we",
+          "ok": true,
+          "pos": 3016
+        },
+        {
+          "text": "The only time she was on time, was the night she came back to find me with him",
+          "ok": true,
+          "pos": 3246
+        }
+      ],
+      "words": 49
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "Fucking Taryn. Why couldn’t you just let me be that night",
+          "ok": true,
+          "pos": 3326
+        },
+        {
+          "text": "Me: will you forgive me for leaving you",
+          "ok": true,
+          "pos": 3594
+        },
+        {
+          "text": "Me: i love you",
+          "ok": true,
+          "pos": 4047
+        }
+      ],
+      "words": 25
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "I hit send on the last message, get the error back, and hide the phone in the netting of the box spring. I have twenty m",
+          "ok": true,
+          "pos": 4063
+        },
+        {
+          "text": "Don’t be late",
+          "ok": true,
+          "pos": 2616
+        }
+      ],
+      "words": 46
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 41,
+        "关键词": 0,
+        "为什么这样写": 66,
+        "读者视角提示": 30
+      },
+      "cjk_ratio": {
+        "中文理解": 0.87,
+        "关键词": 0.0,
+        "为什么这样写": 0.57,
+        "读者视角提示": 0.88
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 47,
+        "关键词": 0,
+        "为什么这样写": 65,
+        "读者视角提示": 18
+      },
+      "cjk_ratio": {
+        "中文理解": 0.76,
+        "关键词": 0.0,
+        "为什么这样写": 0.62,
+        "读者视角提示": 0.58
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 53,
+        "关键词": 0,
+        "为什么这样写": 63,
+        "读者视角提示": 24
+      },
+      "cjk_ratio": {
+        "中文理解": 0.76,
+        "关键词": 0.0,
+        "为什么这样写": 0.75,
+        "读者视角提示": 0.89
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 57,
+        "关键词": 0,
+        "为什么这样写": 80,
+        "读者视角提示": 25
+      },
+      "cjk_ratio": {
+        "中文理解": 0.72,
+        "关键词": 0.0,
+        "为什么这样写": 0.74,
+        "读者视角提示": 0.56
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 31,
+        "关键词": 0,
+        "为什么这样写": 85,
+        "读者视角提示": 18
+      },
+      "cjk_ratio": {
+        "中文理解": 0.69,
+        "关键词": 0.0,
+        "为什么这样写": 0.79,
+        "读者视角提示": 0.4
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 45,
+        "关键词": 0,
+        "为什么这样写": 74,
+        "读者视角提示": 29
+      },
+      "cjk_ratio": {
+        "中文理解": 0.85,
+        "关键词": 0.0,
+        "为什么这样写": 0.76,
+        "读者视角提示": 0.57
+      }
+    }
+  ],
+  "form": {
+    "h1": "20. Chapter 20",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 6,
+    "block_median": 6,
+    "block_range": [
+      4,
+      9
+    ],
+    "profile": "novels",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 6,
+    "quote_long": 0,
+    "segments": 14,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 835,
+    "block_target": [
+      2,
+      3
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 48 章中位 7、最高 9（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

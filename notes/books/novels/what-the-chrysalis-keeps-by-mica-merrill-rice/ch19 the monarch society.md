@@ -24,7 +24,7 @@ modified: "2026-12-04"
 
 **中文理解**：报纸头版登了她的照片——一张旧照，她、母亲和 Isaac 三个人；标题是「恋童犯与杀人犯获两个连续终身监禁」。……可要是有人知道她还活着，她会掉进另一种地狱。
 **关键词**：front page of the paper / Two Consecutive Life Sentences / I was still alive / a new kind of hell
-**为什么这样写**：这一小段完成了两件事：复仇成功（证据送到了），以及身份的死局（官方记录里她已经是死者）。「Pedophile and Murderer」这个标题只判了 Isaac 两项罪，母亲的死被算在他头上——她再一次被写进别人的案子。最后一句把「活着」变成新的危险。
+**为什么这样写**：这一小段完成了两件事：复仇成功（证据送到了），以及身份的死局（官方记录里她已经是死者）。「Pedophile and Murderer」这个标题只给了 Isaac 两个连续终身监禁，母亲的死被算在他头上——她再一次被写进别人的案子。最后一句把「活着」变成新的危险。
 **读者视角提示**：记住「still alive」：在官方档案里她是死人，这个身份既是保护也是枷锁。
 
 > **原句 3:** "I’m filled with nothing. Not rage, nor sadness. My mind is at constant odds; a blanket of drug-induced haze covers all reason and logic. … Sasha beats me senseless when Aleksei is gone, careful not to mar the visage. The clients don’t care about the cuts and bruises, as long as we have a pretty face."
@@ -46,21 +46,21 @@ modified: "2026-12-04"
 **中文理解**：Sasha 朝她走来、手里像拎一只设计师手袋那样拎着一颗砍下的头的画面，她此生都忘不掉；血从那个女人的脖子上滴进草地，在阳光下留下一道诡异发亮的暗红痕迹。
 **关键词**：a severed head in her hand / like a designer clutch / Blood dripped / glistening eerily in the sun
 **为什么这样写**：比喻选得极准：「like a designer clutch」把凶器变成配饰，说明在 Sasha 的日常里，人头是随手携带的东西。血落在草地上「glistening eerily」，太阳照常明亮——自然对这件事没有反应，恐怖因此成立。
-**读者视角提示**：记住这颗头属于 Coco，以及「不服从就被处置」这条规矩：它悬在 Fiona 每一个决定的头上。
+**读者视角提示**：记住这颗头，以及「不服从就被处置」这条规矩：它悬在 Fiona 每一个决定的头上。
 
-> **原句 6:** "The heads she takes, she stuffs in a storage room next to the cellar. Rows of apothecary jars stuffed with heads, embalmed and forever memorialized. And her, standing there, chest puffed with pride."
+> **原句 6:** "“We have a special guest this evening—Mr. Gray, our most important client. For whatever reason, Fiona, Aleksei believes you are best suited for his needs.” … “Sasha, I wondered if I could bring a guest in with us tonight,” he asks, though it’s not a question. … “I can triple your price, of course.”"
+
+**中文理解**：Sasha 说今晚有位特别客人——他们最重要的客户 Mr. Gray；不知为什么，Aleksei 认为她最适合他的需求。……Mr. Gray 问：Sasha，我想今晚带一位客人一起来——这话不是商量。……当然，我可以付三倍价钱。
+**关键词**：our most important client / best suited for his needs / bring a guest in with us / triple your price
+**为什么这样写**：三个人用几句对白完成一次买卖：Sasha 分配（best suited），Gray 加价（triple），没人问 Fiona。Gray 的语气被特意注明「though it’s not a question」——有钱人在这里不需要请求。这也是本章第一次出现「客户带客人」的变数，为后面的场面埋线。
+**读者视角提示**：记住「triple your price」：价钱可以谈，人不能；这条规则后面会被用来检验所有人的底线。
+
+> **原句 7:** "The heads she takes, she stuffs in a storage room next to the cellar. Rows of apothecary jars stuffed with heads, embalmed and forever memorialized. And her, standing there, chest puffed with pride."
 
 **中文理解**：她砍下的头被塞进地下室旁边的储藏室：一排排药罐里泡着头颅，被防腐处理、永久保存；而她站在那儿，胸口因为骄傲而挺起。
 **关键词**：a storage room next to the cellar / Rows of apothecary jars / embalmed and forever memorialized / chest puffed with pride
 **为什么这样写**：药罐本该装草药，这里装人头——容器与内容的错位比任何形容词都狠。「forever memorialized」把谋杀说成收藏，Sasha 的骄傲因此不是变态的狂喜，是收藏家的满足。这段也解释了第十三章为什么有那么多蝴蝶标本：她收集的是「被固定住的美」。
 **读者视角提示**：记住药罐与蝴蝶标本的对应：Sasha 的审美就是把人变成标本。
-
-> **原句 7:** "“We have a special guest this evening—Mr. Gray, our most important client. For whatever reason, Fiona, Aleksei believes you are best suited for his needs.” … “Sasha, I wondered if I could bring a guest in with us tonight,” he asks, though it’s not a question. … “I can triple your price, of course.”"
-
-**中文理解**：Sasha 说今晚有位特别客人——他们最重要的客户 Mr. Gray；不知为什么，Aleksei 认为她最适合他的需求。……Mr. Gray 问：Sasha，我想今晚带一位客人一起来——这话不是商量。……当然，我可以付三倍价钱。
-**关键词**：our most important client / best suited for his needs / bring a guest in with us / triple your price
-**为什么这样写**：三个人用三句话完成一次买卖：Sasha 分配（best suited），Gray 加价（triple），没人问 Fiona。Gray 的语气被特意注明「though it’s not a question」——有钱人在这里不需要请求。这也是本章第一次出现「客户带客人」的变数，为后面的场面埋线。
-**读者视角提示**：记住「triple your price」：价钱可以谈，人不能；这条规则后面会被用来检验所有人的底线。
 
 > **原句 8:** "“I promise to reward you. I have an errand to run in a couple of weeks, and I want you to come with me. A client of mine has a package for me to repay an old debt. Would you like to come with me?” … I have not been out of the gates since I arrived. To join Aleksei on one of his trips sends me into a natural high."
 

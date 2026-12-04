@@ -38,14 +38,14 @@ modified: "2026-12-04"
 
 **中文理解**：「要准时。」这对 Taryn 一直是个难题：她几乎什么都迟到，曾把她逼疯——在这方面姐妹俩正好相反。……Taryn 唯一准时的一次，就是回来发现她和他在一起的那晚。
 **关键词**：always a challenge for Taryn / late for almost everything / quite the opposite / the night she came back
-**为什么这样写**：这句是全书的钥匙之一：Taryn 的「准时」与她的死（或失踪）直接相连——她准时赶到，才撞见了那一幕。作者用「on time」这个再普通不过的词，把日常习惯变成命运的扳机。姐妹的「相反」也不只是作息，是对危险的反应速度。
+**为什么这样写**：这句是全书的钥匙之一：Taryn 的「准时」与那一夜直接相连——她准时赶到，才撞见了那一幕。作者用「on time」这个再普通不过的词，把日常习惯变成命运的扳机。姐妹的「相反」也不只是作息，是对危险的反应速度。
 **读者视角提示**：记住「that night」：Taryn 到底看到了什么、之后发生了什么，是整本书悬着的核心。
 
 > **原句 5:** "Fucking Taryn. Why couldn’t you just let me be that night? … Me: will you forgive me for leaving you? … Me: i love you."
 
 **中文理解**：该死的 Taryn，那晚你为什么就不能别管我？……短信写着：你会原谅我离开你吗？……我爱你。
 **关键词**：Fucking Taryn / let me be that night / forgive me for leaving you / i love you
-**为什么这样写**：先是一句怨恨（你为什么不能别管我），紧接着是三条求和短信——恨与爱在同一页上互相打脸，这正是丧亲者最真实的状态。短信只有三句，一句比一句短，最后只剩「i love you」，没有称呼也没有标点，像把话直接放进一个空洞。
+**为什么这样写**：先是一句怨恨（你为什么不能别管我），紧接着是两条求和短信——恨与爱在同一页上互相打脸，这正是丧亲者最真实的状态。短信只有两条，一句比一句短，最后只剩「i love you」，没有称呼也没有标点，像把话直接放进一个空洞。
 **读者视角提示**：记住「forgive me for leaving you」：她求的不是原谅离开，是原谅她活下来。
 
 > **原句 6:** "I hit send on the last message, get the error back, and hide the phone in the netting of the box spring. I have twenty minutes to shower and change before I need to be in the foyer to meet the others. … Don’t be late."

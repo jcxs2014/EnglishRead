@@ -1,0 +1,291 @@
+{
+  "chapter": 21,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/what-the-chrysalis-keeps-by-mica-merrill-rice/ch21 who is weak now.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/what-the-chrysalis-keeps-by-mica-merrill-rice/text/ch21_chapter_21.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "The walls are painted Cabernet red, the floors a sleek black tile. There are gaudy velvet couches and beds covered in bl",
+          "ok": true,
+          "pos": 16
+        },
+        {
+          "text": "“Have you ever fucked someone at knife point?”",
+          "ok": true,
+          "pos": 742
+        }
+      ],
+      "words": 51
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "I steel myself as the whisper of anticipation prepares itself behind me. The pollution of all-too-familiar breaths break",
+          "ok": true,
+          "pos": 1296
+        },
+        {
+          "text": "I go limp. I beg to whatever silent presence exists in this universe to make it stop",
+          "ok": true,
+          "pos": 2231
+        },
+        {
+          "text": "Nothing responds",
+          "ok": true,
+          "pos": 2317
+        }
+      ],
+      "words": 59
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "“Now baby! Kill her while she’s weak!”",
+          "ok": true,
+          "pos": 2597
+        },
+        {
+          "text": "Kitty’s words ignite my thoughts with acute force; my eyes fling open. I am anything but weak",
+          "ok": true,
+          "pos": 2633
+        }
+      ],
+      "words": 25
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "Rage replaces pain. I swat Kitty’s hand away, propelling my hand over the knife. I twist on the bed. Mr. Gray’s eyes are",
+          "ok": true,
+          "pos": 2970
+        },
+        {
+          "text": "Kitty lunges. I drive the knife through her stomach and watch her collapse",
+          "ok": true,
+          "pos": 3110
+        }
+      ],
+      "words": 40
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "“On your knees.” My voice is steady. He looks at me dumbfounded and trembling. “I said, get on your goddamn knees.”",
+          "ok": true,
+          "pos": 3533
+        },
+        {
+          "text": "And I pull",
+          "ok": true,
+          "pos": 3831
+        },
+        {
+          "text": "The power of the gun rattles my body. The shot lands just below his clavicle, knocking him backward. I squeeze the trigg",
+          "ok": true,
+          "pos": 3843
+        }
+      ],
+      "words": 55
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "“Who’s weak now?”",
+          "ok": true,
+          "pos": 4426
+        },
+        {
+          "text": "Something otherworldly takes over my body. I pummel the knife into her again. And again",
+          "ok": true,
+          "pos": 4441
+        },
+        {
+          "text": "Sasha’s face is the last thing I see before she smashes my head into the wall",
+          "ok": true,
+          "pos": 4746
+        },
+        {
+          "text": "All pain returns. The universe wins again",
+          "ok": true,
+          "pos": 4824
+        }
+      ],
+      "words": 44
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 69,
+        "关键词": 0,
+        "为什么这样写": 71,
+        "读者视角提示": 22
+      },
+      "cjk_ratio": {
+        "中文理解": 0.85,
+        "关键词": 0.0,
+        "为什么这样写": 0.57,
+        "读者视角提示": 0.38
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 84,
+        "关键词": 0,
+        "为什么这样写": 57,
+        "读者视角提示": 13
+      },
+      "cjk_ratio": {
+        "中文理解": 0.87,
+        "关键词": 0.0,
+        "为什么这样写": 0.35,
+        "读者视角提示": 0.39
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 37,
+        "关键词": 0,
+        "为什么这样写": 69,
+        "读者视角提示": 17
+      },
+      "cjk_ratio": {
+        "中文理解": 0.71,
+        "关键词": 0.0,
+        "为什么这样写": 0.64,
+        "读者视角提示": 0.65
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 49,
+        "关键词": 0,
+        "为什么这样写": 68,
+        "读者视角提示": 30
+      },
+      "cjk_ratio": {
+        "中文理解": 0.64,
+        "关键词": 0.0,
+        "为什么这样写": 0.65,
+        "读者视角提示": 0.88
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 72,
+        "关键词": 0,
+        "为什么这样写": 69,
+        "读者视角提示": 29
+      },
+      "cjk_ratio": {
+        "中文理解": 0.81,
+        "关键词": 0.0,
+        "为什么这样写": 0.45,
+        "读者视角提示": 0.59
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 72,
+        "关键词": 0,
+        "为什么这样写": 61,
+        "读者视角提示": 22
+      },
+      "cjk_ratio": {
+        "中文理解": 0.74,
+        "关键词": 0.0,
+        "为什么这样写": 0.43,
+        "读者视角提示": 0.69
+      }
+    }
+  ],
+  "form": {
+    "h1": "21. Chapter 21",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 6,
+    "block_median": 6,
+    "block_range": [
+      4,
+      9
+    ],
+    "profile": "novels",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 6,
+    "quote_long": 0,
+    "segments": 16,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 913,
+    "block_target": [
+      2,
+      3
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 48 章中位 7、最高 9（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

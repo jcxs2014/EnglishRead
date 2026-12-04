@@ -31,7 +31,7 @@ modified: "2026-12-04"
 
 **中文理解**：「来啊宝贝！趁她虚弱杀了她！」……Kitty 的话以极大的力量点燃她的意识；她猛地睁眼——她绝不是虚弱的。
 **关键词**：Kill her while she’s weak / ignite my thoughts / my eyes fling open / I am anything but weak
-**为什么这样写**：转折点是敌人给的：正是「weak」这个词让她醒过来。作者的因果链很清楚——不是勇气救了她，是被叫做弱者这件事。这句「I am anything but weak」是全书对 Fiona 最准确的总结，她的一切行动都从这句话长出来。
+**为什么这样写**：转折点是敌人给的：正是「weak」这个词让她醒过来。作者的因果链很清楚——不是勇气救了她，是被叫做弱者这件事。这句「I am anything but weak」是全书对 Fiona 极准确的总结，她的一切行动都从这句话长出来。
 **读者视角提示**：记住「weak」这个词：它在她这里不是描述，是开关。
 
 > **原句 4:** "Rage replaces pain. I swat Kitty’s hand away, propelling my hand over the knife. I twist on the bed. Mr. Gray’s eyes are wide with confusion. … Kitty lunges. I drive the knife through her stomach and watch her collapse."
@@ -45,8 +45,8 @@ modified: "2026-12-04"
 
 **中文理解**：「跪下。」她的声音很稳；他一脸茫然地发抖。「我说了，给我跪下。」……然后她扣下扳机。枪的后坐力震着她的身体，第一枪打在他锁骨下方，把他掀翻；她再扣一次，第二颗子弹止住了他的尖叫。
 **关键词**：On your knees / My voice is steady / the power of the gun rattles my body / the second bullet silencing his scream
-**为什么这样写**：这段的权力关系被反转得非常彻底：刚才压着她的人现在跪着，而她的声音「steady」。注意「the power of the gun rattles my body」——枪的后坐力也在震她，说明这是她第一次用枪，力量与恐惧同时发生。「silencing his scream」与前面她「unable to shout」形成对称。
-**读者视角提示**：记住「My voice is steady」：这是她第一次在暴力中保持完全的控制，与她被压制时形成对照。
+**为什么这样写**：这段的权力关系被反转得非常彻底：刚才压着她的人现在跪着，而她的声音「steady」。注意「the power of the gun rattles my body」——枪的后坐力也在震她，说明她还不习惯枪的后坐力，力量与恐惧同时发生。「silencing his scream」与前面她「unable to shout」形成对称。
+**读者视角提示**：记住「My voice is steady」：这是她在暴力中少有的一次完全控制，与她被压制时形成对照。
 
 > **原句 6:** "“Who’s weak now?” … Something otherworldly takes over my body. I pummel the knife into her again. And again. … Sasha’s face is the last thing I see before she smashes my head into the wall. … All pain returns. The universe wins again."
 
