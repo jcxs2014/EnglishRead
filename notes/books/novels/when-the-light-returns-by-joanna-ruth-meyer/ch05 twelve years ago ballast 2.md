@@ -3,7 +3,7 @@
 modified: "2026-12-04"
 ---
 
-# 05. Twelve Years Ago: Ballast
+# 05. Twelve Years Ago: Ballast（二）
 
 ## 本章导航
 - **一句话概括**：十二年前（Year 4189），父亲把儿子们和 Iljaria 客人带到白骨之海的悬崖边，看 Brynja 的姐姐 Lilja 试飞一对魔法翅膀；Lilja 坠崖而死，Brynja 的悲痛几乎撕裂大地，而 Ballast 看见父亲在笑——他明白这是父亲故意的。

@@ -3,7 +3,7 @@
 modified: "2026-12-04"
 ---
 
-# 19. Four Months Ago: Saga
+# 19. Four Months Ago: Saga（二）
 
 ## 本章导航
 - **一句话概括**：四个月前，Saga 在父亲的议事厅里听验尸报告：父母都是中毒而死，毒药来自 Aerona 山区的一种花；她当场怀疑远在 Daeros 议和的 Vil 是否知情，几乎崩溃；Leifur 握住她的手腕、替她关窗、听她口述给哥哥的信，最后极轻地吻了她的额头——她在半睡半醒间问自己，让她安心的究竟是 Leifur 的沉稳，还是 Leifur 本人。

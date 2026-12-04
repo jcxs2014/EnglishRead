@@ -37,7 +37,7 @@ modified: "2026-12-04"
 > **原句 4:** "“I want an army,” I tell her frankly, “to drive the Aeronans out of my country.” “It isn’t your country anymore,” says Valrún. “By all accounts, you gave it up.”"
 
 **中文理解**：「我想要一支军队，」他直说，「把我的国家从 Aeronan 手里赶出去。」「它不再是你的国家了，」Valrún 说。「按大家的说法，是你自己交出去的。」
-**关键词**：I want an army / drive the Aeronans out / not your country anymore / you gave it up
+**关键词**：I want an army / drive the Aeronans out / isn’t your country anymore / you gave it up
 **为什么这样写**：这一块是他第一次以平等的姿态提要求，可对方一句话就把他打回原形：你已经不是国王了。作者让「按大家的说法」这个说法出现，说明连他的牺牲都被改写成了一个说法。而他没有反驳，因为他知道反驳也没用。
 **读者视角提示**：把这一块和 Brynja 改他话的那一夜对上：同一个动作，换了一个人做。
 

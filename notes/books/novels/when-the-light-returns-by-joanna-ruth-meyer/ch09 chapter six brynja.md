@@ -65,7 +65,7 @@ modified: "2026-12-04"
 > **原句 8:** "“He murdered our father and stole his power,” I say through gritted teeth. “Brandr isn’t blessed by the Prism Lady but the Ghost Lord.” The twist of Valrún’s lips tells me this is not news to her, and yet still my brother is allowed to wear the multicolored jewel on his brow and call himself the Prism Master."
 
 **中文理解**：「他谋杀了我们的父亲，偷走了他的力量，」她咬着牙说。「Brandr 受的不是 Prism Lady 的祝福，是 Ghost Lord 的。」Valrún 嘴角一撇，告诉她这消息并不新鲜——可她的哥哥仍然戴着那颗多彩宝石，自称 Prism Master。
-**关键词**：murdered our father / stole his power / not blessed by the Prism Lady / but the Ghost Lord / not news to her
+**关键词**：murdered our father / stole his power / isn’t blessed by the Prism Lady / but the Ghost Lord / not news to her
 **为什么这样写**：这一块的重点不是指控，是反应：女王早就知道，却照样让 Brandr 戴着 Prism Master 的宝石。作者用「嘴角一撇」这个极小的动作写完了一个国家的政治：真相在这里不是用来纠正错误的，是用来决定什么时候用的。Brynja 以为自己握着把柄，其实她握着的是一张废票。
 **读者视角提示**：注意「并不新鲜」：这句话一出来，她就该明白，这场审判从头到尾不是关于真相。
 

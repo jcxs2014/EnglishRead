@@ -30,7 +30,7 @@ modified: "2026-12-04"
 > **原句 3:** "But she has those same fierce, dark eyes, a similar distinctive spray of freckles across her face. I feel sick at the thought of that day, at the memory of Lilja’s body, broken on the snow, a scream frozen on her lips."
 
 **中文理解**：可她有同样又凶又深的眼睛，脸上有一片相似的、特别的雀斑。一想到那一天他就恶心——Lilja 的尸体摔在雪地上，唇上冻着一声尖叫。
-**关键词**：the same fierce, dark eyes / a similar distinctive spray of freckles / I feel sick / Lilja’s body, broken on the snow / a scream frozen on her lips
+**关键词**：those same fierce, dark eyes / a similar distinctive spray of freckles / I feel sick / Lilja’s body, broken on the snow / a scream frozen on her lips
 **为什么这样写**：这一块的转折词是 But：前面刚用三句话否掉她的身份，这里用一张脸把它全部拉回来。作者选的不是「长得像」，是两个具体的细节——眼睛和雀斑，正是第五章他第一次见 Brynja 时记住的东西。最后那句「尖叫冻在唇上」是全章最冷的画面：声音被冻住，等于那一声永远没有发出来。
 **读者视角提示**：把这块和第五章的出场描写对上：同一个雀斑比喻，隔了一年，从「像画笔甩的颜料」变成「像某个死人」。他记住的从来不是脸，是那天。
 

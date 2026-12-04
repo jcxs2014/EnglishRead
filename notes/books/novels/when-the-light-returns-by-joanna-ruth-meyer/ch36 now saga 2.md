@@ -3,7 +3,7 @@
 modified: "2026-12-04"
 ---
 
-# 36. Now: Saga
+# 36. Now: Saga（二）
 
 ## 本章导航
 - **一句话概括**：Saga 在露台上与 Aelia 摊牌：Aelia 承认自己一辈子活在父亲手下、怕父亲求长生后不再需要她；她说出 Vil 造的「Skaandan Fire」——装铁片的陶罐能中和魔法，帝国将在冬天从海上进攻 Iljaria；Saga 拒绝投降，回到储藏室与 Leifur、Pala 议事，用一封空信放走信隼，把印章戒指交给 Pala 回国备战，自己和 Leifur 往东去追那只隼。
@@ -16,7 +16,7 @@ modified: "2026-12-04"
 > **原句 1:** "I find Aelia on an upper terrace, standing at the stone railing and looking out over Garran City. She is dressed in a sleeveless yellow gown, and a half-circle gold bracelet adorns her right wrist, connected to a cuff on her shoulder by delicate gold chains running up the length of her."
 
 **中文理解**：她在上层露台找到 Aelia：Aelia 站在石栏杆边望向 Garran City，穿一件无袖黄裙，右腕上一只半环金镯用细金链一路连到肩上的袖箍。她想，这首饰大概是在模仿太阳。
-**关键词**：on an upper terrace / the stone railing / a sleeveless yellow gown / a half-circle gold bracelet / delicate gold chains / evoke the sun
+**关键词**：on an upper terrace / the stone railing / a sleeveless yellow gown / a half-circle gold bracelet / delicate gold chains / looking out over Garran City
 **为什么这样写**：这一块先给一张肖像：黄裙、金链、太阳。作者让 Saga「猜」这首饰的意思，说明她看人一向仔细——这份仔细在后面会被打脸。而「太阳」这个意象也预告了这一章的主题：谁在借着光说话。
 **读者视角提示**：记住「太阳」：Aelia 戴的是她父亲的帝国，不是她自己的品味。
 

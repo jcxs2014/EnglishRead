@@ -3,7 +3,7 @@
 modified: "2026-12-05"
 ---
 
-# 75. Now: Saga
+# 75. Now: Saga（四）
 
 ## 本章导航
 - **一句话概括**：世界在 Saga 眼前重造——Regla City 从余烬里立起，死者全部复生，只有武器没被带回来；Malen 与 Adriel 说是 Brynja 重建了世界，Adriel 说她已经「走出世界之外」，并带 Ballast 去找她；树下 Brandr 杀死了 Jóvin，而 Jóvin 拒绝复活——他不愿回到一个没有魔法的世界；Finnur 说出 Valrún 与 Jóvin 是他的父母；Malen 请 Saga 召集议事，Saga 接下；Vil、Aelia 与皇帝到场，Ballast 最后独自现身，悲伤像湿透的斗篷。

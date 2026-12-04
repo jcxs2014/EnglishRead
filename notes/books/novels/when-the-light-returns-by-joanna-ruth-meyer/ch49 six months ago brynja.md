@@ -30,7 +30,7 @@ modified: "2026-12-04"
 > **原句 3:** "“I don’t want to let you go,” he says, “and I want—I want you to know that I mean it. Loving you. That I won’t go back on it. I want to pledge myself to you forever. I don’t want you to feel alone.”"
 
 **中文理解**：「我不想放你走，」他说，「而且我想——我想让你知道我是认真的。爱你这件事。我不会反悔。我想把自己永远许给你。我不想让你觉得孤单。」
-**关键词**：I don’t want to let you go / know that I mean it / won’t go back on it / pledge myself to you forever / not feel alone
+**关键词**：I don’t want to let you go / know that I mean it / won’t go back on it / pledge myself to you forever / feel alone
 **为什么这样写**：这一块把求婚的真实动机说出来：不是仪式，是让她在异国有一个「有人等」的凭证。作者让「不孤单」这三个字收尾，因为这是她一生最缺的东西——她从小被送走、被利用、被关起来。而「不会反悔」这句，是对她所有被抛弃经历的正面回应。
 **读者视角提示**：记住「不孤单」：这一章之后，她会带着这句话去 Iljaria。
 

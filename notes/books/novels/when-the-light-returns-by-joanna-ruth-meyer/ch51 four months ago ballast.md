@@ -30,7 +30,7 @@ modified: "2026-12-04"
 > **原句 3:** "“That isn’t Vil’s design,” I say to the desk. “It’s my father’s.”"
 
 **中文理解**：「那不是 Vil 的设计，」他对着桌子说。「是我父亲的。」
-**关键词**：not Vil’s design / to the desk / my father’s
+**关键词**：isn’t Vil’s design / to the desk / my father’s
 **为什么这样写**：这一块用一个「对着桌子说话」的动作写震惊：他不是先看她，是先受不了看任何人。作者让「是我父亲的」这五个字单独成句，因为这句话把两代人的账并在了一起——Vil 只是捡到了父亲的东西。
 **读者视角提示**：记住「我父亲的」：这一章之后，父亲的阴影会一直在这门武器上。
 

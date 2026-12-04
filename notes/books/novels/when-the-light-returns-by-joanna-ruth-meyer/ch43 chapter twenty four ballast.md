@@ -23,7 +23,7 @@ modified: "2026-12-04"
 > **原句 2:** "But I didn’t come to Iljaria because of my mother. I came for Brynja, and I couldn’t wait any longer. My mother was angry when Valrún had me brought down from the glass prison."
 
 **中文理解**：可他来 Iljaria 不是为了母亲。他是为了 Brynja 来的，而且他再也等不下去了。女王把他从玻璃牢房带下来时，母亲很生气。
-**关键词**：not because of my mother / I came for Brynja / couldn't wait any longer / My mother was angry / brought down from the glass prison
+**关键词**：didn’t come to Iljaria because of my mother / I came for Brynja / couldn't wait any longer / My mother was angry / brought down from the glass prison
 **为什么这样写**：这一块用两个短句把他的动机说清：不是王位，不是血统，是她。作者让「等不下去」这句承担他所有的鲁莽——他不是一个精于算计的王子，是一个等不了的人。而母亲的「生气」说明他的提前暴露打乱了她的计划。
 **读者视角提示**：把这一块和他「潜入被关」对上：他为一个理由来，也为同一个理由被关。
 

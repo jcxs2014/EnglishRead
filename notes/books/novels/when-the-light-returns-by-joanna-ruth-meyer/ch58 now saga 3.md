@@ -3,7 +3,7 @@
 modified: "2026-12-04"
 ---
 
-# 58. Now: Saga
+# 58. Now: Saga（三）
 
 ## 本章导航
 - **一句话概括**：Saga 与 Leifur 跟着老鼠形态的 Ballast 一路下到宫殿最底层，穿过暗门与绳梯，进入一座悬着光球的巨大黑厅——众神被铁链锁在球里，Blue Goddess 低语、White Goddess 嘴上箍着铁；他们够不到任何一个，Saga 跪下来，开始唱歌。
@@ -23,7 +23,7 @@ modified: "2026-12-04"
 > **原句 2:** "I don’t like it down here. There isn’t enough light and it smells . . . old and foul with a tang of something sweet, slowly rotting. It smells like dead things."
 
 **中文理解**：她不喜欢底下。光不够，气味又老又脏，还带着一点正在慢慢腐烂的甜味。闻起来像死东西。
-**关键词**：don’t like it down here / not enough light / old and foul / a tang of something sweet / slowly rotting / smells like dead things
+**关键词**：don’t like it down here / isn’t enough light / old and foul / a tang of something sweet / slowly rotting / smells like dead things
 **为什么这样写**：这一块用气味写恐惧：不是看到什么，是先闻到。作者让「甜」和「腐烂」放在一起，因为死亡的味道总是先甜后臭。而「像死东西」这句很短，说明她不想再形容下去。
 **读者视角提示**：把这一块和「地底囚神」对上：这座城市把神关在气味里。
 

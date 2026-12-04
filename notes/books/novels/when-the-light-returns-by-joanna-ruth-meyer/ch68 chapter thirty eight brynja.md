@@ -44,7 +44,7 @@ modified: "2026-12-05"
 > **原句 5:** "Was it only my experiences that shaped me into what I am, or would I have reached my same convictions in a different way? My heart pumps Bronze magic through my veins, and I realize that it doesn’t matter. What might have been is meaningless. There is only who I am now, and what is before me."
 
 **中文理解**：塑造她的只是她的经历吗？还是换一条路她也会走到同样的信念？心脏把 Bronze 魔法泵过血管，她意识到这都不重要。可能成为什么没有意义。只有现在的她，和眼前的事。
-**关键词**：shaped me into what I am / the same convictions / it doesn’t matter / what might have been / who I am now / what is before me
+**关键词**：shaped me into what I am / my same convictions / it doesn’t matter / what might have been / who I am now / what is before me
 **为什么这样写**：这一块用「不重要」切断自省：她不允许自己被假设拖住。作者让「现在的我」和「眼前的事」并列，因为这是她唯一能负责的两样东西。这也把她和 Valrún 彻底分开——女王一辈子都在算「如果」，她选择只看现在。
 **读者视角提示**：记住「不重要」：这一章之后，她只为眼前动手。
 
