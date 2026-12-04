@@ -24,16 +24,16 @@ modified: "2026-12-04"
 
 > **原句 2:** "She glanced at him, and her hand flexed on his wrist. “No one was coming for us. We tried to survive, tried to make everything last, but we knew we were the living dead."
 
-**中文理解**：她看了他一眼，手指在他腕上收紧，说出全村两年的底色：没有人会来救，他们一边拖延一边等死，自称「活着的死人」。
+**中文理解**：她看了他一眼，手指在他腕上收紧，说出全村当时的底色：没有人会来救，他们一边拖延一边等死，自称「活着的死人」。
 **关键词**：hand flexed / no one was coming / living dead
-**为什么这样写**：说这句话时她的手正搭在他腕上——身体已经找到依靠，嘴里讲的却是没有依靠的两年，两个事实同时成立。"living dead" 把幸存者的自我认知压成一个词，比「绝望」具体。
+**为什么这样写**：说这句话时她的手正搭在他腕上——身体已经找到依靠，嘴里讲的却是没有依靠的日子，两个事实同时成立。"living dead" 把幸存者的自我认知压成一个词，比「绝望」具体。
 **读者视角提示**：这句解释了她获救后为什么不狂喜：希望早就被她自己关掉了。读者需要回头重读她的平静，那里不是麻木，是提前哀悼过。
 
 > **原句 3:** "The wit is the relief of tension. We achieved our goal. We survived. Now we have to learn to live again, and that requires wit, humour, and hope."
 
 **中文理解**：她说玩笑是紧张的出口：他们活下来了，接下来要学怎么重新生活，而这需要机灵、幽默和希望。
 **关键词**：relief of tension / learn to live again / humour and hope
-**为什么这样写**：把「幽默」定义成求生工具，而不是性格装饰；三个抽象名词（wit, humour, hope）压进一句，语气像总结报告，正好符合她自称「流程导向」的做事方式。
+**为什么这样写**：把「幽默」定义成求生工具，而不是性格装饰；三个抽象名词（wit, humour, hope）压进一句，语气像总结报告，与她一贯的自我管理方式一致。
 **读者视角提示**：读者会回头理解她一路上的玩笑——不是轻浮，是活下来的技术。这也提前说明她之后面对 Devran 的调侃为什么来得那么自然。
 
 > **原句 4:** "She looked and teared up at the salad, the oils, and spices nearby. He walked her over to the line and smiled. “Chef, this is the new live eater, Aya. She needs bright red.”"
@@ -64,12 +64,26 @@ modified: "2026-12-04"
 **为什么这样写**：「干得好」与「能赚钱」两个判断并排，冷静得残酷；"And you did" 三个词把她的四年结成一个账目事实，不留辩解空间。句式全是陈述，没有形容词，反而更重。
 **读者视角提示**：这句把她被囚的原因说透，也解释了她为什么在审判时只问「其他人能不能自由」——她比谁都清楚钱是怎么来的。
 
-> **原句 8:** "He offered his hand again, and she put her fingers on his wrist. They walked out of the commissary and to the oxygen farm. Time for the proper tour."
+> **原句 8:** "We have freed them and changed your trackable identity to something else. We have removed soother from your file, but you may still declare it as part of your identity as your filed occupation."
+
+**中文理解**：Devran 说站方试过锁她的钱，但他们已经把钱解出来、把她的可追踪身份换掉；档案里删掉了 soother 身份，但她仍可在填报职业时自称安抚师。
+**关键词**：freed them / trackable identity / filed occupation
+**为什么这样写**：抹掉身份是双刃：既切断追踪，也让她在法律上换了一个人；"you may still declare it" 把选择权留给她，说明他不是替她决定她是谁。
+**读者视角提示**：读者会想到她刚以「Mistress」身份被全船对待，现在连旧身份都被改写——自由与失根同时发生。
+
+> **原句 9:** "Sixty days. I thought it was six days, but the unit had to recalibrate."
+
+**中文理解**：她问自己在舱里待了多久，Devran 答六十天——他原以为是六天，但修复舱需要重新校准。
+**关键词**：Sixty days / six days / recalibrate
+**为什么这样写**：时间感在这里第一次被外部校准：她以为的六天与实际的六十天差十倍，读者也和她一起被提醒——昏迷中的身体有自己的时钟。
+**读者视角提示**：读者刚见她恢复，这句把「修复」的代价具体成两个月；也解释了她醒来后为何世界已经向前走了很远。
+
+> **原句 10:** "He offered his hand again, and she put her fingers on his wrist. They walked out of the commissary and to the oxygen farm. Time for the proper tour."
 
 **中文理解**：他再次伸手，她把手指搭在他腕上；两人走出餐厅，往氧气农场去——正式的参观开始了。
 **关键词**：fingers on his wrist / oxygen farm / proper tour
 **为什么这样写**：「搭腕」这个动作反复出现，成了两人之间不越界的接触方式；结尾用一个短句收束，把章末从审判与赔偿的沉重里拉回日常。"proper tour" 暗示她的人生从这一章才开始重新参观。
-**读者视角提示**：读者跟着她第一次走出那间房。这个结尾不给悬念，只给方向，节奏与前章的医疗急救形成对照。
+**读者视角提示**：读者跟着她走出餐厅。这个结尾不给悬念，只给方向，节奏与前章的医疗急救形成对照。
 
 ## 本章词汇
 
@@ -100,7 +114,7 @@ modified: "2026-12-04"
 | tray | 托盘 | He grinned, and she was given a tray with a block of slow-cooked steak that was falling apart as she looked at it. |
 | water | 水 | He snagged the implements she would need to take apart her meal, and when she was seated, he went and got water and tea. |
 | tea | 茶 | Devran was sitting and sipping tea while she ate. |
-| greens | 绿叶菜 | They were slightly bitter but not bad. |
+| greens | 绿叶菜 | You have already seen the greens. |
 | rations | 配给口粮 | When I ate rations, they felt like solid water when I consumed them. |
 
 ## 一句话总结

@@ -1,0 +1,56 @@
+{
+ "book": "through-the-door-by-viola-grace",
+ "chapter": "ch02",
+ "text": "notes/books/novels/through-the-door-by-viola-grace/text/ch02_chapter_2.txt",
+ "facts": [
+  {
+   "fact": "阿雅从修复舱出来，被德夫兰握住手扶出；她先问该用什么敬称，德夫兰说不需要敬称。",
+   "anchor": "the unit opened, and a cloudy grey hand took hers.",
+   "start": 269,
+   "end": 319
+  },
+  {
+   "fact": "德夫兰已按阿雅修复后的身形备好一条裙子，把她从修复舱抱出、放到医疗床上并替她穿鞋；阿雅提出先只穿一层，之后视紧张程度再加。",
+   "anchor": "I have had a dress made for your renewed figure.",
+   "start": 595,
+   "end": 643
+  },
+  {
+   "fact": "阿雅自述：去空间站之前的两年里她们失去六个人；侄女克劳迪用最少物资做出有营养的食物，先养家人、后来养所有人，不服管的人被本地妇女拿扫帚教训。",
+   "anchor": "We suffered six losses over the two years before we were taken to the station.",
+   "start": 2877,
+   "end": 2955
+  },
+  {
+   "fact": "阿雅说明灵能觉醒的四人同属一家：克劳迪、贝丝、莫莉和她本人，各自觉醒方式不同；她推测成因是环境而非家族遗传。",
+   "anchor": "Cloudy, Bess, and Molly, and me. All different activations, and all one family.",
+   "start": 3474,
+   "end": 3553
+  },
+  {
+   "fact": "阿雅说当时没有任何外部救援会来，她们知道自己已是「活死人」，于是剥掉礼仪、集中资源，只为能一起死；两年里一边求生一边准备死亡。",
+   "anchor": "No one was coming for us.",
+   "start": 4670,
+   "end": 4695
+  },
+  {
+   "fact": "德夫兰说明修复舱用的 Ra 提供的程序是一次性的，程序已结束并删除，阿雅不能再进舱，必须自行维持身体状态。",
+   "anchor": "The program concluded and deleted.",
+   "start": 8190,
+   "end": 8224
+  },
+  {
+   "fact": "德夫兰已趁阿雅修复期间转走她的资金、切断空间站的追踪、改掉她的可追踪身份并从档案删去「安抚者」身份，同时提出要以违反章程起诉关押她的空间站。",
+   "anchor": "We have moved your funds while you were being repaired.",
+   "start": 11107,
+   "end": 11162
+  },
+  {
+   "fact": "德夫兰交代：她已在修复舱待六十天（他原以为六天），已航行三十五天、还需六天，之后去见卡齐打官司，再去西洛文星参加同类聚会。",
+   "anchor": "Sixty days. I thought it was six days, but the unit had to recalibrate.",
+   "start": 12115,
+   "end": 12186
+  }
+ ],
+ "source": "T3 R1 盲读子代理（只读 text/，未开 md）"
+}
