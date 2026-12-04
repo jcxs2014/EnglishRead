@@ -31,7 +31,7 @@ modified: "2026-12-04"
 
 **中文理解**：「我看你还没告诉她。」女人说。……「我觉得这份荣幸该给你。毕竟对她们两个来说，都过了好一阵了。」Tatum 双手交叠在身前。……「要我先准备 Annabelle，还是另一个？」……女人一刀刺进 Tatum 喉咙的底部。
 **关键词**：haven’t told her yet / I thought you should have the honor / Should I prep / plunges a knife
-**为什么这样写**：Tatum 最后一句话是工作安排——她到死都在执行流程。这个细节让她的死既突然又必然：她以为自己在体系里，其实一直在刀口下。「That'll be all, Tatum」把处决说成下班，是全章最冷的一句台词。
+**为什么这样写**：Tatum 最后一句话是工作安排——她到死都在执行流程。这个细节让她的死既突然又必然：她以为自己在体系里，其实一直在刀口下。「That'll be all, Tatum」把处决说成下班，是全章极冷的一句台词。
 **读者视角提示**：记住 Tatum 的死法：她不是被敌人杀的，是被自己效忠的体系清理的。
 
 > **原句 4:** "“Oh come now, Fiona. You really didn’t think you would get away with it, did you?” … Fiona? … “Go to hell,” she seethes. … “I already did, don’t you remember?” … “You tried to burn me to the ground. But I am always one step ahead of you,” she steps in close to her."

@@ -1,0 +1,286 @@
+{
+  "chapter": 43,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/what-the-chrysalis-keeps-by-mica-merrill-rice/ch43 i am sasha.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/what-the-chrysalis-keeps-by-mica-merrill-rice/text/ch43_chapter_43.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "Smoke begins to curl from under the door. The alarms sound. Time is running out",
+          "ok": true,
+          "pos": 16
+        },
+        {
+          "text": "“There is no time for questions. You either come with me, or you stay here and die.”",
+          "ok": true,
+          "pos": 547
+        }
+      ],
+      "words": 33
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "We arrive in the kitchen where the smoke becomes heavy and suffocating",
+          "ok": true,
+          "pos": 745
+        },
+        {
+          "text": "Tatum yells out the window, “What about the others?”",
+          "ok": true,
+          "pos": 1191
+        },
+        {
+          "text": "“There are no others.”",
+          "ok": true,
+          "pos": 1242
+        }
+      ],
+      "words": 27
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "I lower the flame down into the gasoline. The fire immediately takes hold and slithers through the kitchen and down the ",
+          "ok": true,
+          "pos": 1263
+        },
+        {
+          "text": "She peels out of the garage and down the long driveway. An explosion rocks the ground",
+          "ok": true,
+          "pos": 1538
+        },
+        {
+          "text": "We drive past them, as Monarch Society—the scandals, the trophies, and every other woman left behind locked doors—burns ",
+          "ok": true,
+          "pos": 1804
+        }
+      ],
+      "words": 61
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "“That’s our hope for Swallowtail Winery. To be able to provide for those in need and teach them how to live sustainably,",
+          "ok": true,
+          "pos": 3942
+        },
+        {
+          "text": "“We’re located off of Route 9W, just north of Claiborne in beautiful Hudson Valley, New York.”",
+          "ok": true,
+          "pos": 4319
+        }
+      ],
+      "words": 55
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "“Where are we going Fiona?” Tatum says, confused and needy",
+          "ok": true,
+          "pos": 4716
+        },
+        {
+          "text": "“Fiona is dead.”",
+          "ok": true,
+          "pos": 4774
+        },
+        {
+          "text": "“I said, Fiona is dead.” I glare at her through the darkness, the glow of the dash illuminating the space between us",
+          "ok": true,
+          "pos": 4818
+        }
+      ],
+      "words": 37
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "I hold up Sasha’s silver nail guard, a symbol of dynasty that I fought and won. The power that was always meant to be mi",
+          "ok": true,
+          "pos": 5145
+        },
+        {
+          "text": "I am Sasha",
+          "ok": true,
+          "pos": 5422
+        }
+      ],
+      "words": 61
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 36,
+        "关键词": 0,
+        "为什么这样写": 54,
+        "读者视角提示": 22
+      },
+      "cjk_ratio": {
+        "中文理解": 0.78,
+        "关键词": 0.0,
+        "为什么这样写": 0.64,
+        "读者视角提示": 0.92
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 30,
+        "关键词": 0,
+        "为什么这样写": 56,
+        "读者视角提示": 15
+      },
+      "cjk_ratio": {
+        "中文理解": 0.62,
+        "关键词": 0.0,
+        "为什么这样写": 0.6,
+        "读者视角提示": 0.47
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 78,
+        "关键词": 0,
+        "为什么这样写": 79,
+        "读者视角提示": 20
+      },
+      "cjk_ratio": {
+        "中文理解": 0.69,
+        "关键词": 0.0,
+        "为什么这样写": 0.78,
+        "读者视角提示": 0.39
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 63,
+        "关键词": 0,
+        "为什么这样写": 82,
+        "读者视角提示": 15
+      },
+      "cjk_ratio": {
+        "中文理解": 0.65,
+        "关键词": 0.0,
+        "为什么这样写": 0.67,
+        "读者视角提示": 0.27
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 41,
+        "关键词": 0,
+        "为什么这样写": 59,
+        "读者视角提示": 24
+      },
+      "cjk_ratio": {
+        "中文理解": 0.52,
+        "关键词": 0.0,
+        "为什么这样写": 0.57,
+        "读者视角提示": 0.47
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 77,
+        "关键词": 0,
+        "为什么这样写": 85,
+        "读者视角提示": 22
+      },
+      "cjk_ratio": {
+        "中文理解": 0.69,
+        "关键词": 0.0,
+        "为什么这样写": 0.7,
+        "读者视角提示": 0.63
+      }
+    }
+  ],
+  "form": {
+    "h1": "43. Chapter 43",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 6,
+    "block_median": 6,
+    "block_range": [
+      4,
+      9
+    ],
+    "profile": "novels",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 6,
+    "quote_long": 0,
+    "segments": 15,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 1034,
+    "block_target": [
+      2,
+      3
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 48 章中位 7、最高 9（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

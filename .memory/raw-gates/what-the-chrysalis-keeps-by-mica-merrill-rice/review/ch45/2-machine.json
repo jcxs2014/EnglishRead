@@ -1,0 +1,333 @@
+{
+  "chapter": 45,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/what-the-chrysalis-keeps-by-mica-merrill-rice/ch45 the woman behind the mask.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/what-the-chrysalis-keeps-by-mica-merrill-rice/text/ch45_chapter_45.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "Water drips in a relentless rhythm. The air reeks of mildew. The ground beneath me is nothing more than cold stone. A ga",
+          "ok": true,
+          "pos": 16
+        },
+        {
+          "text": "Sasha’s silhouette is chained from the rafters. Her body twitches and rattles at the chains",
+          "ok": true,
+          "pos": 316
+        },
+        {
+          "text": "I gently squeeze Annabelle’s hand, and she inhales a sharp breath, her back rigid against mine",
+          "ok": true,
+          "pos": 557
+        }
+      ],
+      "words": 63
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "Another set of footsteps echoes from the stairs, lazy but deliberate. A tremor of air brushes my face and brings with it",
+          "ok": true,
+          "pos": 1020
+        },
+        {
+          "text": "She stands at the foot of the steps. Her fingers grasp the edges of the hood, and she peels it off to reveal a Venetian ",
+          "ok": true,
+          "pos": 1194
+        },
+        {
+          "text": "The woman that Tony brought to the fight club the night I lost",
+          "ok": true,
+          "pos": 1320
+        }
+      ],
+      "words": 74
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "“I see you haven’t told her yet,” the woman says",
+          "ok": true,
+          "pos": 1792
+        },
+        {
+          "text": "“I thought you should have the honor. After all, it’s been a while for them both.” Tatum clasps her hands in front of he",
+          "ok": true,
+          "pos": 1839
+        },
+        {
+          "text": "“Should I prep Annabelle first, or the other one.”",
+          "ok": true,
+          "pos": 2108
+        },
+        {
+          "text": "She plunges a knife through the bottom of Tatum’s throat",
+          "ok": true,
+          "pos": 2298
+        }
+      ],
+      "words": 56
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "“Oh come now, Fiona. You really didn’t think you would get away with it, did you?”",
+          "ok": true,
+          "pos": 3060
+        },
+        {
+          "text": "Fiona",
+          "ok": true,
+          "pos": 3073
+        },
+        {
+          "text": "“Go to hell,” she seethes",
+          "ok": true,
+          "pos": 3205
+        },
+        {
+          "text": "“I already did, don’t you remember?”",
+          "ok": true,
+          "pos": 3230
+        },
+        {
+          "text": "“You tried to burn me to the ground. But I am always one step ahead of you,” she steps in close to her",
+          "ok": true,
+          "pos": 3264
+        }
+      ],
+      "words": 55
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "“Remember what I said? You only see what you want to see, Fiona. That’s why you failed. The truth has been living under ",
+          "ok": true,
+          "pos": 3599
+        }
+      ],
+      "words": 36
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "“Take care of this.”",
+          "ok": true,
+          "pos": 3982
+        },
+        {
+          "text": "Lights flash. Air at my back. Run like hell",
+          "ok": true,
+          "pos": 4001
+        }
+      ],
+      "words": 14
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "My mind is a deluge of forgotten memories, taking me back to that night. To the moment the door ripped open",
+          "ok": true,
+          "pos": 4046
+        },
+        {
+          "text": "And I see her",
+          "ok": true,
+          "pos": 4155
+        }
+      ],
+      "words": 26
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 75,
+        "关键词": 0,
+        "为什么这样写": 74,
+        "读者视角提示": 21
+      },
+      "cjk_ratio": {
+        "中文理解": 0.73,
+        "关键词": 0.0,
+        "为什么这样写": 0.77,
+        "读者视角提示": 0.46
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 80,
+        "关键词": 0,
+        "为什么这样写": 65,
+        "读者视角提示": 14
+      },
+      "cjk_ratio": {
+        "中文理解": 0.81,
+        "关键词": 0.0,
+        "为什么这样写": 0.66,
+        "读者视角提示": 0.39
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 65,
+        "关键词": 0,
+        "为什么这样写": 67,
+        "读者视角提示": 25
+      },
+      "cjk_ratio": {
+        "中文理解": 0.62,
+        "关键词": 0.0,
+        "为什么这样写": 0.67,
+        "读者视角提示": 0.76
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 49,
+        "关键词": 0,
+        "为什么这样写": 68,
+        "读者视角提示": 18
+      },
+      "cjk_ratio": {
+        "中文理解": 0.6,
+        "关键词": 0.0,
+        "为什么这样写": 0.54,
+        "读者视角提示": 0.51
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 52,
+        "关键词": 0,
+        "为什么这样写": 75,
+        "读者视角提示": 22
+      },
+      "cjk_ratio": {
+        "中文理解": 0.76,
+        "关键词": 0.0,
+        "为什么这样写": 0.77,
+        "读者视角提示": 0.35
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 16,
+        "关键词": 0,
+        "为什么这样写": 57,
+        "读者视角提示": 17
+      },
+      "cjk_ratio": {
+        "中文理解": 0.67,
+        "关键词": 0.0,
+        "为什么这样写": 0.67,
+        "读者视角提示": 0.47
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 36,
+        "关键词": 0,
+        "为什么这样写": 64,
+        "读者视角提示": 16
+      },
+      "cjk_ratio": {
+        "中文理解": 0.84,
+        "关键词": 0.0,
+        "为什么这样写": 0.71,
+        "读者视角提示": 0.42
+      }
+    }
+  ],
+  "form": {
+    "h1": "45. Chapter 45",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 7,
+    "block_median": 6,
+    "block_range": [
+      4,
+      9
+    ],
+    "profile": "novels",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 7,
+    "quote_long": 0,
+    "segments": 20,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 786,
+    "block_target": [
+      2,
+      2
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 48 章中位 6、最高 9（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}
