@@ -107,7 +107,7 @@ modified: "2026-12-04"
 
 > **原句 8:** What if she knew I was somewhere on the coast and, in her opinion, about to commit a grave error, and then, as she was searching for me, met with this terrible misfortune?
 
-**中文理解**：如果她知道我在海岸某处，认为我即将犯下大错，然后在我寻找我的路上遭遇了这场不幸呢？
+**中文理解**：如果她知道我在海岸某处，认为我即将犯下大错，然后在她寻找我的路上遭遇了这场不幸呢？
 
 **关键词**：`grave error`（严重错误）、`searching for me`（寻找我）、`terrible misfortune`（可怕的不幸）
 
