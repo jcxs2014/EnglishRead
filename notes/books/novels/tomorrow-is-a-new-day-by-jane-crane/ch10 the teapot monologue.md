@@ -62,7 +62,7 @@ modified: "2026-12-04"
 
 **中文理解**：她学 David 的口气：冷静点 Grace、别骂人 Grace、你听起来像个市场摊贩 Grace、就跟你家人一样；然后她说：去他的。Oliver 说：那我也得说，去他的！
 **关键词**：You sound like David / a market trader / Just like your family / fuck that
-**为什么这样写**：引语里套引语，把 David 的规训原样复读一遍——这是全书第一次让读者直接听见他怎么说话。"Just like your family" 是那句最伤的：贬低她的口音，也贬低她的来处。Oliver 的接话（"fuck that too"）把紧绷的场面松开，也给了她一个同盟。
+**为什么这样写**：引语里套引语，把 David 的规训原样复读一遍——这是全书第一次让读者听见他平时怎么数落她。"Just like your family" 是那句最伤的：贬低她的口音，也贬低她的来处。Oliver 的接话（"fuck that too"）把紧绷的场面松开，也给了她一个同盟。
 **读者视角提示**：读者会和 Oliver 一起笑出来，同时记住：她模仿得太像，说明这些话她听了十年。
 
 > **原句 8:** "But not yet. Not tonight anyway. Tonight, I am endeavouring to try and rebuild my sisters’ fractured relationship."
@@ -70,7 +70,7 @@ modified: "2026-12-04"
 **中文理解**：她决定不今晚谈；今晚她要努力修补两个妹妹破碎的关系。
 **关键词**：But not yet / Not tonight / endeavouring / fractured relationship
 **为什么这样写**：三个短句一路往后退（不，不是今晚，今晚有别的事），"endeavouring" 是过于正式的用词，带一点自嘲——她明知这顿饭多半要失败，还是要去。"fractured" 说明她清楚姐妹关系的状态，不是「有点小矛盾」。
-**读者视角提示**：读者会带着「她自己的事还没解决」进入下一章的三姐妹饭局；这也解释了她为什么那么想让这顿饭成功。
+**读者视角提示**：读者会带着「她自己的事还没解决」继续往下读；这也解释了她为什么那么想让这顿饭成功。
 
 ## 本章词汇
 

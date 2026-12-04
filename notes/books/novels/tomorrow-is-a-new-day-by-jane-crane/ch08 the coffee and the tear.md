@@ -32,8 +32,8 @@ modified: "2026-12-04"
 
 **中文理解**：她说 David 对组建家庭从来没多大热情，自己起初也不在乎，以为不想要；可最近有什么不对，有什么变了，让她开始想。
 **关键词**：never been very enthusiastic / I wasn’t that fussed / something’s not right / got me thinking
-**为什么这样写**："in the beginning" 与 "lately" 划出时间线，把变化写成渐变而非事件；"something’s not right" 是重复出现的短语（上一章结尾也有近似的一句），像一句她自己都不愿说全的诊断。
-**读者视角提示**：读者会把它和上一章厨房里那些「怀疑的声音」接上：她终于在别人面前承认了。
+**为什么这样写**："in the beginning" 与 "lately" 划出时间线，把变化写成渐变而非事件；"something’s not right" 是重复出现的短语（第四章结尾也有近似的一句），像一句她自己都不愿说全的诊断。
+**读者视角提示**：读者会把它和第四章厨房里那些「怀疑的声音」接上：她终于在别人面前承认了。
 
 > **原句 4:** "‘Of course not. I’m not a total bloody idiot. No, my issue is that even when I do think about having kids, when I imagine that future, I can’t see David in it. That’s weird, isn’t it?’"
 
@@ -68,7 +68,7 @@ modified: "2026-12-04"
 **中文理解**：Grace 希望自己能把这些互相争抢的声音都关掉一分钟，好把自己的那一个听清楚。
 **关键词**：competing voices / just for a minute / hear her own / more clearly
 **为什么这样写**：章末不解决任何事，只给一个听觉的比喻：Hope 的声音、David 的声音、她自己的声音同时在响。"competing" 是关键词——这些人不是敌人，是都在替她做决定。她想要的不是答案，是安静。
-**读者视角提示**：读者被留在一个「听不清自己」的人身边；下一章她会去做一件 Hope 建议的事，但动机仍然模糊。
+**读者视角提示**：读者被留在一个「听不清自己」的人身边；接下来她会去做一件 Hope 建议的事，但动机仍然模糊。
 
 ## 本章词汇
 

@@ -33,7 +33,7 @@ modified: "2026-12-04"
 **中文理解**：她收拾工具时，脑子里清清楚楚响起父亲的声音：别因为拿了几个文凭就觉得自己特别，别太得意。
 **关键词**：her dad’s voice / full of yerself / fancy qualifications / Don’t get too cocky
 **为什么这样写**：父亲不在场，声音却「loud and clear」——用引语直接落在她脑内，比转述更响。"fancy qualifications" 是他对她所有努力的定价，"Don’t get too cocky" 是结论。她刚被团队夸完，这段声音立刻来收账。
-**读者视角提示**：读者第一次听见父亲的原话，也第一次明白她的自我怀疑从哪来：不是 Gregg，是从小装进脑子的那句话。
+**读者视角提示**：读者第一次听见父亲那句贬低她的原话，也第一次明白她的自我怀疑从哪来：不是 Gregg，是从小装进脑子的那句话。
 
 > **原句 4:** "She might be a million miles away from that East End flower stall, but the scent of roses still had the ability to take her right back there. Just for a minute she was a girl again, on a Saturday morning, sitting on an upturned box behind the stall."
 

@@ -26,7 +26,7 @@ modified: "2026-12-04"
 **中文理解**：医生道歉：Hope 的脑损伤太严重，他们能做的一切都做了，还是没能救回来；她努力想留下来，但不可能；他非常非常抱歉。
 **关键词**：The damage to Hope’s brain was too severe / everything we could / couldn’t save her / fought hard
 **为什么这样写**：宣告死亡的句子不放在最后，而被夹在中间：先给原因（损伤太重），再给努力（尽力了），再给结果（没救回来），最后补一句 "She fought hard"——这句最伤，因为它把 Hope 的性格带进了手术室。"so very, very sorry" 的重复是医生的话术，也是人的无措。
-**读者视角提示**：读者早有预感（上一章结尾的急刹车），但真正的确认仍在这一句；从这里开始，小说的时态全部变成过去式。
+**读者视角提示**：读者早有预感（第十一章结尾的急刹车），但真正的确认仍在这一句；从这里开始，小说的时态全部变成过去式。
 
 > **原句 3:** "She could see her parents, clutching each other tightly, her dad practically holding her mum up, and Rob holding his head in his hands, sobbing. But she found she couldn’t cry. She felt numb, her arms and legs were like dead weights."
 

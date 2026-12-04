@@ -18,7 +18,7 @@ modified: "2026-12-04"
 
 **中文理解**：她把话直接截断：现在不行，David，这些事我现在一点都想不了。
 **关键词**：Not now / can’t think about any of that / right now
-**为什么这样写**：两个短句、两次时间限定（"Not now" / "right now"），把门关得没有余地。她不解释、不道歉，也不说「改天」——这是全书里她第一次明确把他排在后面。称呼 "David" 放在句子中间，是提醒，也是划界。
+**为什么这样写**：两个短句、两次时间限定（"Not now" / "right now"），把门关得没有余地。她不解释、不道歉，也不说「改天」——这是她第一次把这句话说得没有余地。称呼 "David" 放在句子中间，是提醒，也是划界。
 **读者视角提示**：读者会注意到她连一句「你还好吗」都没回；这一夜的每一通电话都在提醒她，这个人的优先级已经变了。
 > **原句 2:** "‘Your dad did the flowers for my mum’s funeral a few years back. He knew I was struggling a bit back then for money, so he never let me pay him. I reckon I owe him a favour or two. G’night girls.’"
 

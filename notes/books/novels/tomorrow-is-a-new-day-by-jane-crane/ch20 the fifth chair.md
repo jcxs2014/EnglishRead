@@ -25,8 +25,8 @@ modified: "2026-12-04"
 
 **中文理解**：Tommy 说他还能记得把她捧在手里的样子：她横在他掌心，手脚乱蹬，扭得像条小鱼；他发誓差点把她摔了。
 **关键词**：holding her in my hands / legs and arms kicking out / wriggling around / almost dropped her
-**为什么这样写**：一个大男人讲女儿出生的记忆，全是手感与动作：捧、蹬、扭。"like billy-o" 是伦敦土话，说明这段话没有经过修饰，是从记忆里直接捞出来的。"almost dropped her" 是父亲的自嘲，也是他第一次显得手足无措。
-**读者视角提示**：读者会第一次看见 Tommy 作为父亲的柔软；这段后面会马上被一个更粗俗的细节推翻又加深。
+**为什么这样写**：一个大男人讲女儿出生的记忆，全是手感与动作：捧、蹬、扭。"like billy-o" 是伦敦土话，说明这段话没有经过修饰，是从记忆里直接捞出来的。"almost dropped her" 是父亲的自嘲，也是他少有的手足无措。
+**读者视角提示**：读者会再一次看见 Tommy 作为父亲的柔软；这段后面会马上被一个更粗俗的细节推翻又加深。
 
 > **原句 3:** "‘Until she pissed all over my hands and then smiled at me. I know they say a newborn baby can’t smile, but I swear to God she did."
 

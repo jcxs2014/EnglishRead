@@ -53,7 +53,7 @@ modified: "2026-12-04"
 
 **中文理解**：父亲爆发：回家干什么？除了坐在那儿跟你妈一起想「我们有个孩子死了」，还能干什么？
 **关键词**：What am I going to do at home? / sit there with your mother / one of our kids is dead
-**为什么这样写**：这句话第一次让父亲从「被审判者」变成「丧女的父亲」。"one of our kids" 是复数视角——不是「Hope」，是「我们的孩子之一」，说明他把她算在整个家里，也说明他连名字都说不出口。
+**为什么这样写**：这句话让父亲从「被审判者」变成「丧女的父亲」。"one of our kids" 是复数视角——不是「Hope」，是「我们的孩子之一」，说明他把她算在整个家里，也说明他连名字都说不出口。
 **读者视角提示**：读者会突然没法继续怪他；这也是本章最难受的地方：指责与同情同时成立。
 
 > **原句 7:** "Tommy lashed out, knocking a row of flower buckets off the top of the stall. The plastic wrapped bunches of chrysanthemums and lisianthus flowers flew across the stall, the water in the buckets splashing up onto Grace’s shoes and jeans."

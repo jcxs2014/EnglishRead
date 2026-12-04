@@ -53,7 +53,7 @@ modified: "2026-12-04"
 
 **中文理解**：Hope 的身体是空的——像被掠食者啃干净后丢下的壳；Hope 已经不在了。
 **关键词**：body was empty / like a shell / picked clean / gone
-**为什么这样写**：这句把「死」写成一个被掏空的过程：不是熄灭，是被吃空、被遗弃。"picked clean" 是动物尸体的画面，用在妹妹身上，粗粝得近乎不敬，却是 Faith 此刻最真实的感受。
+**为什么这样写**：这句把「死」写成一个被掏空的过程：不是熄灭，是被吃空、被遗弃。"picked clean" 是动物尸体的画面，用在姐姐身上，粗粝得近乎不敬，却是 Faith 此刻最真实的感受。
 **读者视角提示**：读者会想起上一段的「发光」；同一具身体，两段之间只隔了一次靠近。
 
 > **原句 7:** "‘Stop feeling sorry for yourself, you bloody drama queen. Own your shit and grow up.’"

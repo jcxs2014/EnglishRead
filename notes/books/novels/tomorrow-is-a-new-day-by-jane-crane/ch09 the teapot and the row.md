@@ -8,7 +8,7 @@ modified: "2026-12-04"
 ## 本章导航
 
 - **一句话概括**：Hope 登门找 Faith，姐妹俩从客套一路吵到尖叫，母亲 Maggie 端着茶哭喊「等我和你爸不在了，你们只剩彼此」；吵完 Hope 才说出真正的来意——她要和 Rob 同居，怕 Faith 抢人。
-- **情感弧线位置**：两个妹妹的战争正式开打，也是「三姐妹同框」的第一次（Grace 只以一条短信出现）。
+- **情感弧线位置**：两个妹妹的战争正式开打，也是「三姐妹」第一次被放进同一个场景（Grace 只以一条短信出现）。
 - **Tropes 兑现/反转**：兑现「姐妹为同一个男人对峙」；反转在 Faith 的回应——她根本没打算抢，真正刺痛她的是被当成「mousey one with no life」。
 - **人物弧线**：Faith 从躲电话、装睡，到被一句「你该留在外面」激到尖叫，再用一个黄色玩笑把场面炸掉；Hope 从兴师问罪，到最后承认自己怕。
 - **叙事手法**：双 POV 交替（FAITH AND HOPE），同一段家史给两个版本——Hope 记得自己被取代，Faith 记得自己永远在姐姐的阴影里；冲突靠短对话升级，母亲一出场节奏立刻变慢。
@@ -44,7 +44,7 @@ modified: "2026-12-04"
 
 > **原句 5:** "Faith was amazed; her confident, clever, beautiful big sister was afraid that Faith, the mousey one with no life, was going to come between her and Rob."
 
-**中文理解**：Faith 很惊讶：她那个自信、聪明、漂亮的大姐，居然怕她这个没生活、不起眼的妹妹插到她和 Rob 中间。
+**中文理解**：Faith 很惊讶：她那个自信、聪明、漂亮的姐姐，居然怕她这个没生活、不起眼的妹妹插到她和 Rob 中间。
 **关键词**：Faith was amazed / confident, clever, beautiful / mousey one with no life / come between
 **为什么这样写**：一句里塞了两组对照：Hope 的「自信聪明漂亮」对 Faith 的「mousey、没生活」，以及「怕」这个动词的错位——强者怕弱者。"mousey" 是 Faith 借用别人看她的眼光，用在自己身上，比 Hope 的指责更伤。
 **读者视角提示**：读者会第一次看见 Hope 的脆弱，也会发现 Faith 的自贬已经内化到什么程度。

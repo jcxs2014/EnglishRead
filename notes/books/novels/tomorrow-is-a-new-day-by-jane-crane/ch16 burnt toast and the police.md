@@ -19,7 +19,7 @@ modified: "2026-12-04"
 **中文理解**：他说整夜都听见她哭；她压着声音不想吵醒他，可他还是听见了；他不知道该怎么办——「你了解我，Gracie」。
 **关键词**：crying all night / keep it quiet / didn’t know what to do / You know me
 **为什么这样写**：这段话没有一个词是安慰，全是无能：听见了、没办法、你了解我。三句一层层往后退，最后把球踢给女儿。"so she wouldn’t disturb me" 说明妻子在替他着想，而他连走进去都做不到。
-**读者视角提示**：读者会第一次对 Tommy 生出同情，也会意识到这份「无能」正是这个家所有沉默的源头。
+**读者视角提示**：读者会再一次看见 Tommy 的另一面，也会意识到这份「无能」正是这个家所有沉默的源头。
 
 > **原句 2:** "She knew more about him than he realised. More than any daughter should know about their father."
 
@@ -30,7 +30,7 @@ modified: "2026-12-04"
 
 > **原句 3:** "Each time Grace turned to speak to her sister, Hope would stand up and walk away. Grace would follow, reaching out for Hope’s hand, Hope would turn and smile and then vanish."
 
-**中文理解**：每次她转头想跟姐姐说话，Hope 就站起来走开；她追上去伸手去拉，Hope 回头笑一下，然后消失。
+**中文理解**：每次她转头想跟妹妹说话，Hope 就站起来走开；她追上去伸手去拉，Hope 回头笑一下，然后消失。
 **关键词**：Hope would stand up / walk away / reaching out / smile and then vanish
 **为什么这样写**：梦用循环写成：站起、走开、回头、消失，再来一遍。三个 "would" 表示反复发生，像一段卡住的录像；"smile and then vanish" 是最狠的一拍——她不是冷漠，是笑着消失，让失去显得温柔。
 **读者视角提示**：读者会想起那条不敢听的语音：现实里她也在「伸手」与「不敢听」之间卡住。

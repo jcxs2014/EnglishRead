@@ -40,7 +40,7 @@ modified: "2026-12-04"
 **中文理解**：他说：这不对；我本该给她做婚礼捧花、给你和你姐安排伴娘花，不是做葬礼的花。
 **关键词**：It’s not right / wedding bouquet / bridesmaids’ flowers / funeral flowers
 **为什么这样写**：这是全书对「白发人送黑发人」最直接的一句：不是「她死得太早」，是「我准备的场合错了」。两组花名对举，婚礼与葬礼只差一个词，父亲却跨不过去。
-**读者视角提示**：读者会第一次看见 Tommy 彻底崩掉；他前面所有的逃避，在这句里都有了理由。
+**读者视角提示**：读者会看见 Tommy 彻底崩掉；他前面所有的逃避，在这句里都有了理由。
 
 > **原句 5:** "In the dream, Hope and Faith suddenly jumped up, both of them standing on their beds and pointing to the bedroom door. There was water pouring in underneath and filling the room."
 

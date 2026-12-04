@@ -40,7 +40,7 @@ modified: "2026-12-04"
 **中文理解**：她对追出来的妹妹说：天哪 Faith，要我讲多少遍？我不是离开你，我是离开他——她朝厨房方向甩了下头——爸爸。我现在没法应付他，我得走。
 **关键词**：I’m not leaving you / I’m leaving him / Dad / I need to get away
 **为什么这样写**：这句话把「抛弃」重新定义成「逃离」：对象不是妹妹，是父亲。"jerked her head back towards the kitchen" 是一个不肯说出名字的动作，说明她连提他都难受。三个短句一句比一句低，最后落在 "I need to get away"。
-**读者视角提示**：读者第一次知道她十六岁离家的真正原因；「他做了什么」仍然没说，但这个空白现在有了重量。
+**读者视角提示**：读者第一次听见她亲口说「我离开的是他」；「他做了什么」仍然没说，但这个空白现在有了重量。
 
 > **原句 5:** "Much to her shame, Grace’s visits home had become more and more sporadic after that. She would only go when she knew her dad wouldn’t be around, and she never stayed too long."
 
