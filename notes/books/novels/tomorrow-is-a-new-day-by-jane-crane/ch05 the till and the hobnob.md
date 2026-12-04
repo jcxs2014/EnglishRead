@@ -44,11 +44,10 @@ modified: "2026-12-04"
 
 > **原句 5:** "It would be so easy to stay here, so easy to slip back into her old life. She had a job – albeit a shitty one with no prospects but a job nonetheless – she had a warm bed, her laundry done and food on the table every night."
 
-**中文理解**：留下来太容易了，滑回旧生活也太容易：有份工作（虽然烂、没前途，但总算有）、有暖床、有人洗衣、每晚有饭。很多人会说她不知感恩，可这让她难过。
-**关键词**：so easy to stay here / slip back into her old life / a warm bed / she was ungrateful
-**为什么这样写**：两个 "so easy" 连着说，把「安逸」写成一种滑坡。"albeit a shitty one" 是先自贬再接受，语气里全是妥协。最后一句把外人的评价（"a lot of people would say"）引进来，再给出相反的感受——她不是不感恩，是害怕。
+**中文理解**：留下来太容易了，滑回旧生活也太容易：她有份工作（虽然烂、没前途，但总算有）、有暖床、有人替她洗衣、每晚桌上有饭。
+**关键词**：so easy to stay here / slip back into her old life / a warm bed / laundry done
+**为什么这样写**：两个 "so easy" 连着说，把「安逸」写成一种滑坡。"albeit a shitty one" 是先自贬再接受，语气里全是妥协；"but a job nonetheless" 又急着替自己找补。最后落在洗衣和饭——被照顾的细节，正是她最想逃也最舍不得的部分。
 **读者视角提示**：读者会跟她一起意识到：真正难的不是留下，是承认留下意味着什么。
-
 > **原句 6:** "She’d invested her faith, and more importantly, all of her money, in a man who’d promised her the exciting life she thought she wanted. But he’d disappeared into the night, leaving her with nothing. She’d had to ask her parents to pay for her ticket to come home."
 
 **中文理解**：她把信任、更重要的是把全部的钱，投给了一个承诺给她「想要的那种精彩生活」的男人；那人夜里消失，什么都没留下。她只能开口让父母替她买回程机票。

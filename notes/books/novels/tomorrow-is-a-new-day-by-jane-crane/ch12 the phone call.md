@@ -24,10 +24,9 @@ modified: "2026-12-04"
 > **原句 2:** "Grace didn’t know what kind of answer she’d been expecting but she knew it wasn’t that one. ‘So, I’m not imagining it? You feel it too.’"
 
 **中文理解**：Grace 说不清自己期待什么样的回答，但她知道不是这一个；于是她追问：所以不是我瞎想？你也感觉到了。
-**关键词**：smiled sadly / I don’t know / not imagining it / You feel it too
+**关键词**：not that one / not imagining it / You feel it too
 **为什么这样写**："not that one" 先把对方的回答定义成「不是她要的」，却不肯复述——这个省略让读者自己去填那句冷淡。她的追问用两个短句把「问题在不在我」的恐惧摊开：她要的不是安慰，是确认自己没有疯。
 **读者视角提示**：读者到这里才知道，这段关系的死不是单方面的；但「两个人都不爱了」并不意味着两个人同样有责任。
-
 > **原句 3:** "‘You’re never here, Grace. You’ve worked so many weekends in the last few  months, I can’t remember the last time we did anything together.’"
 
 **中文理解**：他说她从不在这里，最近几个月周末都在上班，他已经想不起两人上次一起做点什么是什么时候。
@@ -45,10 +44,9 @@ modified: "2026-12-04"
 > **原句 5:** "He wasn’t a bad man. He wasn’t deliberately cruel, or unkind, or unfair; he just always assumed that he knew best. In any situation."
 
 **中文理解**：他不是坏人，不是故意残忍、刻薄或不公；他只是永远假定自己最懂——在任何情况下。
-**关键词**：not a bad man / deliberately cruel / assumed that he knew best / In any situation
+**关键词**：wasn’t a bad man / deliberately cruel / assumed that he knew best / In any situation
 **为什么这样写**：这段是 Grace 在去医院路上对 David 的判词：先连用三个否定替他辩护，再给出真正的罪名——"assumed that he knew best"。"In any situation" 是独立成句的补刀，说明这不是偶发，是原则。
 **读者视角提示**：读者会拿这段去量后面 David 的每一个决定；「不是坏人」这个定语，恰恰让他的冷漠更难被指责。
-
 > **原句 6:** "‘I’m not going to come with you,’ he said. ‘I need to be up for work in the morning, and you don’t really need me. You’ve got your family… I don’t think… I mean… you understand, don’t you?’"
 
 **中文理解**：他说他不跟她上去：明天要上班，她并不真的需要他，她有家人——你理解吧？

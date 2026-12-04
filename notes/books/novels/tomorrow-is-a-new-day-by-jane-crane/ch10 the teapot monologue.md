@@ -14,16 +14,12 @@ modified: "2026-12-04"
 - **叙事手法**：升职现场的回忆与现实来访双线交织；对话密度高，情绪靠一段连珠炮独白完成（从 Windsor 到灰橱柜到茶壶），最后用两个人的笑收束。
 
 ## 精读
-> **原句 1:** "‘Ladles and jelly spoons, I give you the new Head of Floral Design, Grace Watson.’
+> **原句 1:** "‘Ladles and jelly spoons, I give you the new Head of Floral Design, Grace Watson.’"
 
-
-‘What?’ Grace remembered gripping Oliver’s arm and holding on for dear life. ‘Are you serious?’"
-
-**中文理解**：Oliver 搂着她的肩小声说「你做得到」；她问「做什么」；他当众宣布：新任花艺设计主管是 Grace Watson。她问：你是认真的吗？
-**关键词**：Ladles and jelly spoons / Head of Floral Design / Are you serious?
-**为什么这样写**：宣布用的是市场叫卖的调子（"Ladles and jelly spoons"），把一个大任命说成摊前的吆喝——这是 Oliver 的出身，也是他的幽默。她的反应只有三个字，问句短促，说明她完全没准备好。
+**中文理解**：他当众宣布：新任花艺设计主管是 Grace Watson。
+**关键词**：Ladles and jelly spoons / Head of Floral Design / Grace Watson
+**为什么这样写**：宣布用的是市场叫卖的调子（"Ladles and jelly spoons"），把一个大任命说成摊前的吆喝——这是 Oliver 的出身，也是他的幽默。一句话里只有她的名字是全名，其余都是行话与玩笑，庄重和随意被压在同一行。
 **读者视角提示**：读者会先笑，再意识到这不是她争来的位置；她是被点名的那个。
-
 > **原句 2:** "‘You’re the closest thing I’ve got to a daughter, Grace. I wouldn’t dream of leaving my business in anyone’s hands but yours.’"
 
 **中文理解**：他说她是他最接近女儿的人，他不会把生意交到别人手里。

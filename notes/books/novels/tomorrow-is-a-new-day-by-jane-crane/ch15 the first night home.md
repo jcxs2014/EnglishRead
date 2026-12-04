@@ -14,16 +14,12 @@ modified: "2026-12-04"
 - **叙事手法**：以回家路线串联（出租车 → 前院 → 厨房 → 独处），每个空间都带一段家史；对话与回忆交替，结尾用一张照片和「怕忘记笑声」收束。
 
 ## 精读
-> **原句 1:** "‘Grace… I know it’s not the best time but… what we were talking about before… well… before all this…’
+> **原句 1:** "‘Not now, David. I can’t think about any of that right now.’"
 
-
-‘Not now, David. I can’t think about any of that right now.’"
-
-**中文理解**：David 在电话里试探：Grace，我知道不是时候，但我们之前说的那件事……她打断：现在不行，我没法想这些。
-**关键词**：know it’s not the best time / before all this / Not now / can’t think about any of that
-**为什么这样写**：他知道不合时宜，还是问了；她连完整的句子都不给，直接关上门。"before all this" 是他对死亡的称呼，含糊得近乎回避；她的 "Not now" 是全书里第一次明确把他排在后面。
-**读者视角提示**：读者会注意到他问的是「我们」，不是「你还好吗」；这一夜的每一通电话都在提醒她，这个人的优先级已经变了。
-
+**中文理解**：她把话直接截断：现在不行，David，这些事我现在一点都想不了。
+**关键词**：Not now / can’t think about any of that / right now
+**为什么这样写**：两个短句、两次时间限定（"Not now" / "right now"），把门关得没有余地。她不解释、不道歉，也不说「改天」——这是全书里她第一次明确把他排在后面。称呼 "David" 放在句子中间，是提醒，也是划界。
+**读者视角提示**：读者会注意到她连一句「你还好吗」都没回；这一夜的每一通电话都在提醒她，这个人的优先级已经变了。
 > **原句 2:** "‘Your dad did the flowers for my mum’s funeral a few years back. He knew I was struggling a bit back then for money, so he never let me pay him. I reckon I owe him a favour or two. G’night girls.’"
 
 **中文理解**：司机说：你们的爸爸几年前替我母亲的葬礼做过花，他知道我当时手头紧，就没让我付钱；我欠他几个人情。晚安，姑娘们。

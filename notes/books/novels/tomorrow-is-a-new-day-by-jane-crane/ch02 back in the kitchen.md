@@ -44,11 +44,10 @@ modified: "2026-12-04"
 
 > **原句 5:** "Faith took a deep breath and moved away from her position at the sink. Stop daydreaming about might-have-beens, she chastised herself. Time to get your shit together, Faith."
 
-**中文理解**：没有工作，没有自己的房子，没有伴侣——而且看样子一时半会儿都不会有。她深吸一口气离开水槽，骂自己别再做梦，该把日子过起来了。
-**关键词**：No job / no home of her own / no significant other / get your shit together
-**为什么这样写**：三个 "no" 用破折号连成一串，像在结账；"seemingly no prospect" 连时间也一并关掉。收尾突然从自怜切成命令句（"Stop daydreaming"、"Time to get your shit together"），主语还是她，语气却换成了监工。这一转不解决任何问题，只把她从椅子上推起来。
+**中文理解**：她深吸一口气，从水槽边挪开；她骂自己别再想那些「本可能发生」的事，该把日子过起来了。
+**关键词**：moved away from her position / Stop daydreaming / might-have-beens / get your shit together
+**为什么这样写**：全段只有三个动作：吸气、离开、骂自己。真正的转折是最后一句——从「回想」切到「命令」，主语还是她，语气却换成了监工。"might-have-beens" 是本章所有假设的总称，被她自己一口否掉。
 **读者视角提示**：读者刚陪她算完一笔烂账，就被她催着往前走；这句粗口也是全书第一次让她对自己发狠，与 Grace、Hope 的抱怨方式区分开来。
-
 ## 本章词汇
 
 ### ⭐⭐⭐ 高级
