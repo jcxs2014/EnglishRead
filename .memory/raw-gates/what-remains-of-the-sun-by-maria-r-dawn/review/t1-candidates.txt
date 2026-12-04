@@ -1,0 +1,474 @@
+
+=== ①相对章号：29 行 ===
+ch01 the wraith and the guardian.md:13 - **叙事手法**：第三人称限知紧贴 Lily；世界观靠她的即时注释（specter、Diseased、ghostsoil）分段补给，不集中解释；章末以「最后一次」的预告式收束把悬念推向下一章。
+ch02 the stalker in the club.md:83 **为什么这样写**：作者让壁画在这一章「回访」：第一章只给被涂掉的脸，这一章给脸后面的身份。顺序是有意的——先让读者看见破坏，再让读者知道破坏者怕的是什么。
+ch03 the first incarnation wakes.md:56 **读者视角提示**：记住「手不听话」。这与第二章 Lily 被定住是同一写法——本书写恐惧，先夺走身体。
+ch03 the first incarnation wakes.md:77 **读者视角提示**：记住这张「空白」的脸。它与第一章壁画上被涂掉的脸是同一种写法：看不见内容，才最让人不安。
+ch03 the first incarnation wakes.md:90 **为什么这样写**：全章以 "Eyes empty." 收尾——三个词，一个句号，和开篇「金光熄灭」遥相呼应。作者不解释 Caine 为什么倒下，把疑问留给下一章，也让「空」这个字同时落在哥哥与弟弟身上。
+ch05 the night she stayed behind.md:55 **为什么这样写**：结尾只用两句：一句写「来不及说完」，一句写「人已经没了」。作者不给她告别的时间，也不给读者缓冲——第二章里那句「最后一次」在这一章兑现成空房间。
+ch06 the boy who asked to come.md:55 **为什么这样写**：作者把两人写成镜像：同在棋盘上，同是别人的棋子。"clouded mirror" 与第一章的 "cracked glass" 是同一组意象——她看自己从来都看不清楚。
+ch06 the boy who asked to come.md:56 **读者视角提示**：记住「镜子」。第二章她照的是裂镜，这一章她遇到的是镜中的另一个人。
+ch07 two hundred ninety one years.md:63 **读者视角提示**：记住「Alokya 已经没了」。第一章壁画上的皇室、第三章的战场，到这里才变成历史。
+ch08 the sun in a dead house.md:12 - **人物弧线**：Draven：对弟弟的记忆是他唯一还软的地方，对父亲则是要一个答案；Brialis：把皇位坐成礼仪，句句都在替 Valen 说话；Caine：记忆里那个送画的孩子，与第三章捅他一刀的人重叠。
+ch12 the year of peace ends.md:84 **读者视角提示**：记住「旗幡与壁画」。第一章那幅被涂掉脸的画，到这里对上了人。
+ch14 the god eater on the road.md:27 **为什么这样写**：作者用一句威胁换来一个破绽：影子先动，人物后收。Caine 的名字没出现，可读者已经从第三章知道他做了什么——这句刺中的是死因。
+ch15 the monster he did not want to be.md:48 **为什么这样写**：作者让「God Eater」这个词从内部再响一次：上一章她用它是武器，这一章它成了他的伤口。同一个称呼在两章里换了方向，人物因此有了厚度。
+ch17 the deal they offered.md:98 **读者视角提示**：记住这道注视。它把这一章的结束变成下一章的开庭。
+ch18 the orchards they will burn.md:76 **为什么这样写**：结尾用一句「离答案更远」收束整章情报：作者拒绝给读者「解谜的快感」，只给一堆更重的疑问。这也为下一章的转向留了空间。
+ch18 the orchards they will burn.md:77 **读者视角提示**：记住这份「更远」。下一章他们会换个方向找答案。
+ch20 the war she started.md:62 **为什么这样写**：作者用一句「或者她没有死」推翻第三章的整段记忆：读者和 Lily 一样，第一次意识到「他杀了 Keara」可能只是传说。真相被写成一件「被发现的东西」，而不是一次解释。
+ch25 the old name in the alley.md:77 **读者视角提示**：记住「保证」。下一章他们要用一个人来兑现它。
+ch28 the void in the tunnel.md:77 **读者视角提示**：记住这三个字。下一章的问题从这儿开始。
+ch31 the stitches and the questions.md:21 **读者视角提示**：记住这个「抓胸口」。上一章的梦，在这一章还有余震。
+ch33 what the old books said.md:28 **读者视角提示**：记住 1438。与上一章的 1407 一起，这是全书的时间骨架。
+ch34 the ethae took her.md:77 **读者视角提示**：记住 Sterling 的白脸。下一章他们要去的地方，就是那里。
+ch35 the city that was already dying.md:28 **读者视角提示**：记住「银色」。这只东西在第五章就有同款假肢。
+ch35 the city that was already dying.md:77 **读者视角提示**：记住这片光。下一章从它之后开始。
+ch36 what neir told him.md:70 **读者视角提示**：记住「三十年」。这与第七章 Croll 的说法完全对上。
+ch36 what neir told him.md:77 **读者视角提示**：记住「最深的一刀」。下一章它会兑现。
+ch37 the ring on her finger.md:20 **为什么这样写**：作者用一句祷词与一个呼吸动作收束上一章的悬念：她还活着。'Praise the sea' 这种地方化的说法，让 Maude 的信仰显得具体而小。
+ch37 the ring on her finger.md:70 **读者视角提示**：记住这枚戒指。它从第二章就戴着，到这里才摘下来。
+ch37 the ring on her finger.md:84 **读者视角提示**：记住这声「越来越远」。下一章从他被留在原地开始。
+
+=== ②绝对断言：155 行 ===
+00_情感节点.md:34 **叙事概括：** 市集里 Neir 假扮 Reina，把她按在地上；她拒绝用 Wraith，直到退无可退。裸手贴上那名女 Stalker 的脸，光从对方眼里退去，她第一次真正杀人——而对方只是奉命行事。
+00_情感节点.md:58 **叙事概括：** 半岛的渔屋里，Luka 逼她「用 Wraith」杀一朵花。她第一次主动呼唤它，花从茎到蕾枯下去，而那一缕死亡是暖的、轻的——和鱼身上那团狂躁的黑不一样。她第一次知道，死亡可以不冷。
+00_情感节点.md:70 **叙事概括：** Markoth 的木屋里，Kyer 开出条件：交出 Luka，换一座城的太平。Maude 当众指控她自私。她先承认「我巴不得能交出去」，再说「可我做不到」——她第一次当众把自己钉在这孩子身上。
+00_概述.md:26 他记得自己杀死过弟弟 Caine，可真相是：Caine 先杀了他，Serpent 把他救活；他在灰雨之夜放走了 Keara，也放走了终结战争的唯一机会。他带着 Serpent 与一身 Diseased 的诅咒回到人间，被 Amalia 的阵
+00_概述.md:28 **押送变成同行，同行变成共犯。** Gridian 的庄园里，Lily 为救两个被囚的 Ashin 女子假扮卫兵，任务失控：Gwyneth 启动 void、Estelle 误杀好友、Aarin 腹部中弹。她第一次主动用 Wraith 造出
+00_概述.md:64 **Draven / Jarek Atwood。** 从「Valen 的第一位化身、God Eater」到「愿意为一个 Evelian 去死的普通人」。他一生被当成武器与容器，唯一为自己要的东西是让养母的名字被记住。他与 Lily 的关系从
+00_金句精选.md:13 **呼应关系**：ch09 她第一次用裸手杀人，ch29 她把死气凝成晶体——那把「手」一路升级到结局。
+00_金句精选.md:24 **中文**：她只帮这最后一次；她最想要的是让 Wraith 只当一个传说，像帝国锁在地底的东西；而 Reina 与 Xavier 也不是她为此抛下的第一批人。
+00_金句精选.md:40 **为什么重要**：反派的第一次登场就把她当物：不是人，是容器。
+00_金句精选.md:61 **为什么重要**：她的「离开」第一次以「被留下」的形式实现，全书的孤独从这里开始计程。
+00_金句精选.md:67 **上下文**：Midtown 的街角，她第一次和那个男孩平视。
+00_金句精选.md:88 **上下文**：市集混战，她第一次用裸手杀人。
+00_金句精选.md:89 **为什么重要**：第一次杀人写成一次目睹：她不动手，她看着自己做了什么。
+00_金句精选.md:111 **呼应关系**：ch29 她第一次凝出晶体，ch38 她一夜毁掉三百棵树——手艺变成武器。
+00_金句精选.md:130 **上下文**：押送途中他按住杀意，第一次从内部交代动机。
+00_金句精选.md:158 **上下文**：营地长谈，她第一次向养父式的人认账。
+00_金句精选.md:173 **为什么重要**：全书唯一一次「自我介绍」式的告白：不是情话，是承认你是一个人。
+ch01 the wraith and the guardian.md:10 - **情感弧线位置**：全书开篇＝一次职业化出勤：冷静在前，旧恐惧在中间被身体先认出来，克制在章末变成「这是最后一次」的决意。
+ch01 the wraith and the guardian.md:11 - **Tropes 兑现/反转**：兑现「隐姓埋名的致命女主＋街头搭档」；反转在「该下杀手时放走了唯一该杀的人」——Wraith 与 Guardian 的宿命配对以互相放过开场。
+ch01 the wraith and the guardian.md:81 **中文理解**：她只帮这最后一次；她最想要的是让 Wraith 继续藏着，只当一个传说——像帝国锁在地底的那些东西一样；而 Reina 与 Xavier 也不会是她为这件事抛下的第一批人。
+ch02 the stalker in the club.md:12 - **人物弧线**：Lily：对血脉既羞耻又忍不住比对（照镜、看 Keara 的描述），嘴上说天亮就走；Xavier：唯一能劝她留下的人，却只劝到「不勉强」；Reina：酒后的直白把「想要孩子」的愿望摊在桌上。
+ch02 the stalker in the club.md:27 **为什么这样写**：作者给 Keara 的评价是双面的：既是唯一肯出战的英雄，也是越界者（"no different from those she had fought against"）。这一笔提前埋下全书对「力量该不该越界」的追问，也
+ch02 the stalker in the club.md:69 **为什么这样写**：作者没有直接说「这是巨蛇」，只给形状与光——"serpentine" 是唯一的提示。夜里的灯把石壁照亮一小段，剩下的交给黑暗，读者于是和 Lily 一样，只能看出一截轮廓。
+ch03 the first incarnation wakes.md:12 - **人物弧线**：Draven：从 Valen 的武器，到第一次对父亲说谎，再到醒来后连自己的名字都要别人告知；Caine：十四岁，渴望父亲认可，被哥哥护着也被哥哥压着。
+ch03 the first incarnation wakes.md:42 **读者视角提示**：记住这是他对 Valen 的第一次说谎。后面所有「武器」与「容器」的关系，都从这句谎开始松动。
+ch04 a day that lasted centuries.md:46 **中文理解**：有一条传说说你吸收 Wraith 之后就彻底疯了，袭击 Valen 并非出于清醒的神志；还有一条说你当时很清醒，只是知道每拿到一块 Guardian 就会更强，于是杀了 Caine，指望自己成为 Valen 唯一的继承人。
+ch04 a day that lasted centuries.md:56 **读者视角提示**：记住「昨天／今天」。这是他对抗几百年时间差的唯一方式：把叙述压缩成一天。
+ch05 the night she stayed behind.md:49 **读者视角提示**：记住这一推。她不是把 Reina 推开，是把她推到唯一能带她走的人怀里。
+ch05 the night she stayed behind.md:56 **读者视角提示**：记住 "completely alone"。这是她第一次真的独自留下，也是全书她反复选择的姿态。
+ch05 the night she stayed behind.md:84 Neir 认出她的那一夜，Lily 宁可挨打也不肯用 Wraith 反击；她打碎玻璃、把 Reina 交给 Aarin 带走，自己留在俱乐部的废墟里——第一次真的一个人。
+ch06 the boy who asked to come.md:10 - **情感弧线位置**：从「找 Xavier」拐到「带上一个累赘」：她的逃亡计划里第一次出现「别人」。
+ch06 the boy who asked to come.md:70 **读者视角提示**：记住 Amalia。那是 Lily 唯一能回的地方，也是唯一会把她当武器用的地方。
+ch07 two hundred ninety one years.md:11 - **Tropes 兑现/反转**：兑现「不死之身的囚徒」；反转是出去的钥匙就藏在伤他的东西里——Serpent 的阴影成了唯一的门。
+ch07 two hundred ninety one years.md:12 - **人物弧线**：Draven：从拒绝这份力量，到主动「允许」它、命令它；第一次用主君的口吻对 Croll 说话，又在听见自己像 Valen 时反胃。
+ch07 two hundred ninety one years.md:35 **读者视角提示**：记住「没有新疤」。他身上唯一的时间证据，全是死前的。
+ch08 the sun in a dead house.md:69 **为什么这样写**：作者把 Keara 的战术写成对「死亡」这个词的演示：她不杀人，她让死人再站起来。Draven 由此理解父亲为何怕死——这一段是全书对 Wraith 的第一次正面描写。
+ch08 the sun in a dead house.md:70 **读者视角提示**：记住「提线木偶」。这是 Keara 的手段，也是后来所有人评价 Wraith 时唯一举得出的例子。
+ch09 a face that was not reina.md:9 - **一句话概括**：Lily 带着 Luka 在 Reave 找飞船，被伪装成 Reina 的 Neir 与另两名 Stalker 截住；他认定她只是 reaper 而非 Imordial，打断她的手腕，还要带走 Luka；屋顶连开两枪
+ch09 a face that was not reina.md:10 - **情感弧线位置**：承上章的「躲」，落到本章的「第一次杀人」：她的自制在这一章破功，而且是为了活命。
+ch09 a face that was not reina.md:11 - **Tropes 兑现/反转**：兑现「敌人扮成亲友」（Neir 顶着 Reina 的脸）；反转是她最怕的「用 Wraith 杀人」成了唯一出路，而救她的不是朋友，是屋顶上身份不明的枪手。
+ch09 a face that was not reina.md:39 **中文理解**：每一只里都装着一样会被误认成悬在空中火焰的东西；三只是 Dusk 的灵魂——两绿一橙；最后一只是人人垂涎的黄色——唯一的 Dawn 灵魂。
+ch09 a face that was not reina.md:76 **为什么这样写**：作者把「第一次杀人」写成一次目睹而非一次动作：她只写松手、光褪、印痕，不写用力。读者看到的不是她多强，是她看着自己做了什么。
+ch09 a face that was not reina.md:90 **为什么这样写**：作者让她在消失的那一刻「预见」现场：不是被带走，而是把后果留在眼里。用蒸汽过格栅写灵魂离体，是她第一次以 Wraith 的视角看世界，也是她开始懂自己带着什么。
+ch10 the night of ashen rain.md:9 - **一句话概括**：Brialis 在 Valen 的 Coffer 前放出守墓机械要杀 Draven，逼问儿子的下落；机械刺进 Caine 留下的旧伤，唤回灰雨之夜——他放走了 Keara，也放走了终结战争的唯一机会。他用 Serpe
+ch10 the night of ashen rain.md:10 - **情感弧线位置**：真相章——他第一次看清自己那场「背叛」到底做了什么，也第一次接受后果。
+ch10 the night of ashen rain.md:27 **为什么这样写**：作者用「关节摩擦」写它不是活物：动作有、声音有，生命没有。紫色扫过面甲的那一下是全段唯一像「看」的动作，模糊得刚好让人不安。
+ch10 the night of ashen rain.md:41 **为什么这样写**：作者给全章一个转折点：一个字。前面所有关于「reaper 残忍」的设定，都在这一声「求你」里失效——他信的那套说法，第一次被当事人推翻。
+ch10 the night of ashen rain.md:49 **读者视角提示**：记住这句话。它后面被他自己重复了一次，第一次是听，第二次是说。
+ch10 the night of ashen rain.md:56 **读者视角提示**：记住「我放走了她」。这是他对父亲说的最后一句真话，也是他此后三百年里唯一确定的事。
+ch10 the night of ashen rain.md:62 **为什么这样写**：这条设定把「配对」从背景变成武器：他的神之所以能操纵情绪，是因为它和 Vulpes 本是一对。作者用一句规则，把全书的核心（配对）翻成他此刻唯一的活路。
+ch10 the night of ashen rain.md:112 那一夜他放走了 Keara，也放走了终结战争的唯一机会；三百年后他在养母儿子的坟前捡起一枚家徽，决定不换名字，把这份债背下去。
+ch11 the peninsula where she hid.md:9 - **一句话概括**：逃亡把 Lily 和 Luka 一起摔回 Alokya 半岛——她童年藏身的那间渔屋；她发现 Luka 看见的是「生命之光」、自己看见的是「死亡之气」；他治好她的手腕却晕倒，她在他手臂上看到密如针孔的旧疤；两人为「该
+ch11 the peninsula where she hid.md:10 - **情感弧线位置**：喘息章——从逃亡的暴力切到日常的修补；也是她第一次把 Wraith 当作「可以温柔使用」的东西。
+ch11 the peninsula where she hid.md:67 **中文理解**：她吸了口气——只是一朵花；当她向里探去、呼唤 Wraith，第一次希望它把那带毒的触碰赐给她时，她的心跳加快了。
+ch11 the peninsula where she hid.md:69 **为什么这样写**：作者把「第一次主动使用」写成一次请求而不是一次施暴：她向它开口，等它回应。"for the first time" 标出这是她与 Wraith 关系的转折点。
+ch11 the peninsula where she hid.md:70 **读者视角提示**：记住「第一次」。她之前每一次用它都是被逼的，这一次是她自己要的。
+ch11 the peninsula where she hid.md:77 **读者视角提示**：记住「暖」。死亡并不总是冷的——这是她第一次知道。
+ch12 the year of peace ends.md:10 - **情感弧线位置**：全书唯一的「平静章」：平静写得越像日子，被打破时越疼。
+ch12 the year of peace ends.md:60 **中文理解**：听到那个陌生的声音，她的心跳停了一拍；Luka 攥得更紧，几乎顺着她的身体往上爬；她转过身，第一次发现天黑后的林子有多可怕。
+ch12 the year of peace ends.md:62 **为什么这样写**：作者用孩子的动作写恐惧（往上爬），再让她的「第一次发现」来收：危险不是新出现的，是她一年没看过。
+ch13 the wolf had been watching.md:11 - **Tropes 兑现/反转**：兑现「敌人押送」；反转是她主动提出当 Imordial——她第一次拿自己的身份当筹码。
+ch13 the wolf had been watching.md:18 **中文理解**：厚云遮住星子，真正的夜来了；唯一把他们领回小屋的，是他们踩熟的那条小径，和 Luka 能看见活物身上生命之光的能力。
+ch13 the wolf had been watching.md:27 **为什么这样写**：作者把推理过程完整交给读者：不是一个名字，是三条排除。她由此确定来路，读者也第一次和她同步得出结论。
+ch13 the wolf had been watching.md:35 **读者视角提示**：记住「从春天起」。她以为的安全，从来没有存在过。
+ch13 the wolf had been watching.md:39 **中文理解**：「不用我说你也该知道，Amalia 不想让那孩子靠近她的城。他占着一份从来不属于他的灵魂；他还活着，唯一的原因是我们在替你、也为我们自己的好处容他活着。」
+ch13 the wolf had been watching.md:77 她决定不逃，因为另一个人的命；也因为第一次发现，自己身上那件最想藏的东西，可以拿来换人。
+ch14 the god eater on the road.md:9 - **一句话概括**：押送路上 Lily 走不动了，硬顶 Draven 换来三小时休息；他给她一个噩梦当威胁，她醒来以为 Luka 被带走，反手骂他「God Eater」，也第一次逼出他的失态；此后一路同行，两人谈起「该不该杀掉 Luka
+ch14 the god eater on the road.md:10 - **情感弧线位置**：从对抗到谈判：这一章她第一次和敌人坐下来算条件。
+ch14 the god eater on the road.md:11 - **Tropes 兑现/反转**：兑现「押送路上互相试探」；反转是「God Eater」这个名号第一次被用来伤他，而且刺中了。
+ch14 the god eater on the road.md:28 **读者视角提示**：记住这道「停住的影子」。这是本章第一次看见他失手。
+ch14 the god eater on the road.md:35 **读者视角提示**：记住「Argents」。这是他第一次把雇主的姓说出口。
+ch14 the god eater on the road.md:42 **读者视角提示**：记住「Rimore 会失去我」。这是她第一次把自己的价值摆上桌。
+ch14 the god eater on the road.md:69 **为什么这样写**：作者让她亲口承认「他在教我」：这一年的相处被她说成一种互授。交易因此不只是保命，是她第一次承认自己也想把他教成别的东西。
+ch14 the god eater on the road.md:76 **为什么这样写**：作者让「反派」说出最像道理的一段话：不是「他不配」，是「血脉不配」。这句话同时解释了 Valen 的堕落，也让他的敌意第一次带上悲悯。
+ch14 the god eater on the road.md:112 她用「God Eater」刺他，也用自己做筹码换孩子的命；而他第一次说漏了嘴——他并不是不在乎。
+ch15 the monster he did not want to be.md:10 - **情感弧线位置**：反派的内部视角章：第一次让读者从「他」的位置看「她」。
+ch15 the monster he did not want to be.md:41 **为什么这样写**：作者让她用一句家常话把父亲带出来：这是全章唯一提到家人的地方，也是她第一次在他面前放松。谈判的姿态底下，是一个会想家的人。
+ch15 the monster he did not want to be.md:60 **中文理解**：Alokya 的边界像一道从海岸到海岸的疤，把森林劈开；它张得太宽、太深，无法悄悄下去再上来，多数人唯一的过法是那些零星分布、由如今有兵驻守的塔楼放下的吊桥。
+ch15 the monster he did not want to be.md:70 **读者视角提示**：记住「怕热」。这是全书对 ghostsoil 唯一明确给出的破法。
+ch15 the monster he did not want to be.md:91 **读者视角提示**：记住这个「同时松气」。这是本章唯一一次两人同步。
+ch16 the questions they traded.md:48 **为什么这样写**：作者用一个具体数字把「治愈」翻成「代价」：两天不是形容词，是可数的失去。这个数字也让他第一次怀疑自己知道的那套规则。
+ch16 the questions they traded.md:53 **中文理解**：Guardian 被分成两半，就像当年只有他和 Valen 的时候一样；他记得自己被允许治愈时确实很耗神，但昏睡？从来没有。Caine 出生之后，Valen 突然禁了这项练习。
+ch16 the questions they traded.md:56 **读者视角提示**：记住「Caine 出生之后」。这是全书第一次把「治愈」与「Caine」放进同一句。
+ch17 the deal they offered.md:13 - **叙事手法**：全章以「进门」为骨架——营地、木屋、浴室、餐桌，一层层进到最里面的审判；红裙与留下的手套是唯一一段无对话的自我陈述。
+ch17 the deal they offered.md:35 **读者视角提示**：记住这几缕银丝。它是本章唯一诚实的时钟。
+ch18 the orchards they will burn.md:10 - **情感弧线位置**：会议章：所有线索第一次被摆在同一张桌上，结论却是「离答案更远」。
+ch18 the orchards they will burn.md:12 - **人物弧线**：Lily：从被审讯者变成执行者，抗议无效后自己找条件（冬天、枪、民心）；Jarek：第一次公开替她作证；Kyer：把善意做成战略。
+ch18 the orchards they will burn.md:13 - **叙事手法**：全章几乎全在桌边，靠问答推进；唯一的情绪爆点是「Cara」这个地名——过去以气味的形式闯进现在的会议。
+ch18 the orchards they will burn.md:55 **为什么这样写**：作者让「地名」代替「回忆」：一个词就能带回气味。这一段也是全章唯一把他和她放进同一幅画面的地方——他闻过她造成的后果。
+ch18 the orchards they will burn.md:63 **读者视角提示**：记住「多重祝福」。这是全书第一次把「越界」明确指向一个活人。
+ch18 the orchards they will burn.md:70 **读者视角提示**：记住「仍然结盟」。三对里断了两对，剩下的一对还在——这就是他们唯一的希望。
+ch19 the thing with no eyes.md:10 - **情感弧线位置**：练习与夜行：她的能力第一次被一个孩子超过，也第一次被他当作同类来教。
+ch19 the thing with no eyes.md:21 **读者视角提示**：记住这个「温」。这是她第一次感到自己的力量有残留。
+ch19 the thing with no eyes.md:48 **为什么这样写**：作者让她用身体演示「借」的代价：紫色从内往外走到可见，手从饱满走到枯瘦。能力第一次有了可怖的外观，而不是抽象的力量。
+ch19 the thing with no eyes.md:56 **读者视角提示**：记住这个「摇头」。这是全章唯一一次他直接拒绝她。
+ch20 the war she started.md:9 - **一句话概括**：Silas 教她与 Luka 用刀；Maude 冷冷警告她别拿 Kyer 的关心做筹码；Luka 终于掀开袖子让 Kyer 看针疤。Kyer 与她的长谈交出三件事：他被 Amalia 降了职、他相信 Draven 没
+ch20 the war she started.md:12 - **人物弧线**：Lily：从道歉到接下杀人任务，第一次承认「我挑起了战争」；Kyer：被降职却更自在，把「信任」当方法论；Maude：一句「别利用他的关心」把界线画死。
+ch20 the war she started.md:13 - **叙事手法**：全章是「练—谈—派活」三段，中间那段最长；所有世界大事都由对话交代，唯一的外部动作是 Luka 掀袖子的那一下。
+ch20 the war she started.md:76 **为什么这样写**：作者把「顺手救人」写成任务的隐藏条件：不是附加项，是唯一的私人理由。'after we're gone' 说明这是提前判的死刑。
+ch20 the war she started.md:77 **读者视角提示**：记住这个女人。她是这一章里唯一没有被政治语言覆盖的人。
+ch21 the sanctum of the sun.md:13 - **叙事手法**：全章以「冷」写压迫：雪、霜、金属关节的咔哒声；唯一的暖，是那枚黄色灵魂被抽出来的瞬间。
+ch21 the sanctum of the sun.md:42 **读者视角提示**：记住「与 Draven 没有分别」。这是他第一次拿哥哥当镜子。
+ch21 the sanctum of the sun.md:84 他在自己家族的城底下看见一台把活人变成金属的机器，并且第一次选择什么都不做——因为动手就正好变成他不想当的那个人。
+ch22 the apology he owed.md:10 - **情感弧线位置**：他的心思第一次不在任务上：整章一半在谈战况，一半在他自己都不愿承认的走神。
+ch22 the apology he owed.md:12 - **人物弧线**：Jarek：从「她太脆弱」到「我想要她的原谅，也想离她越远越好」；Kyer：把所有人当棋子的同时，唯一一个相信 Lily 会回来；Maude：最尖锐的反对者，且每一句都说中。
+ch23 two ashin women in a gilded house.md:35 **读者视角提示**：记住「一整个人」。这是她第一次为「人」而不是「物」冒险。
+ch23 two ashin women in a gilded house.md:46 **中文理解**：他留着她们，因为她们是 Ashin 人；他虐待她们、侵犯她们……Lily 的皮肤热得像烧起来，眼前只剩红色。这样的下场她从未想过：只因为她不常见，就被当成奖品——一件物品。
+ch23 two ashin women in a gilded house.md:55 **为什么这样写**：作者让她先给情绪许可，再给承诺：不是「别怕」，是「怕也可以走」。这句话是整章唯一不带算计的一段。
+ch24 the apology in the tavern.md:10 - **情感弧线位置**：全书第一次「和好」：不是原谅，是两个人终于用同一种语言说话。
+ch24 the apology in the tavern.md:12 - **人物弧线**：Draven：从「讲道理的反派」到承认「我该更早做点什么」；Lily：从要一个答案到给出一次信任；两人第一次叫对方的名字。
+ch24 the apology in the tavern.md:35 **读者视角提示**：记住这一拍。它是两人关系里第一次没有算计的接触。
+ch24 the apology in the tavern.md:84 **读者视角提示**：记住这个「求你」。这是她第一次向他低头，而理由不是自己。
+ch24 the apology in the tavern.md:91 **读者视角提示**：记住「我期待认识他」。这是全书第一次有人愿意从头认识他。
+ch25 the old name in the alley.md:70 **读者视角提示**：记住「替罪羊」。她第一次把一个人当工具用，而且用得很顺手。
+ch26 the names they chose.md:28 **读者视角提示**：记住「六位的血」。这是对付 Caiven 的唯一办法，也是她身上那把「活的碎刃」。
+ch26 the names they chose.md:34 **为什么这样写**：作者让父亲的规训以「内心的声音」出现：他一辈子都在被这句话管着。门把手被捏扁，是他对这句话唯一的反抗方式。
+ch26 the names they chose.md:70 **读者视角提示**：记住这句「很高兴认识你」。全书里第一次有人这样对她说话。
+ch27 the wall behind the hearth.md:10 - **情感弧线位置**：行动章：从「计划」到「执行」，也是她第一次在任务里主动暴露身份。
+ch27 the wall behind the hearth.md:34 **为什么这样写**：作者让她第一次说清自己想要什么，而且用「模糊的实话」来形容它：她自己也说不准那算不算一个愿望。这句话替她一年的隐居定了性——不是逃亡，是试住。
+ch27 the wall behind the hearth.md:42 **读者视角提示**：记住这个「活着回来」。这是他第一次把她的命放在任务之前。
+ch28 the void in the tunnel.md:12 - **人物弧线**：Lily：从「我守信」到承认「我撒了谎」，也第一次用枪杀人；Jarek：从「你的命比任务重要」到「我不接受你的道歉」，再到替她包扎。
+ch28 the void in the tunnel.md:13 - **叙事手法**：全章几乎全在黑暗里，靠声音定位（石子、爪刮、脉动）；唯一的「看见」是灯亮那一刻——一亮就看见尸体。
+ch29 the cost of the armory.md:10 - **情感弧线位置**：代价与兑现：她第一次完全主动地使用 Wraith，也第一次承担「救不了」。
+ch29 the cost of the armory.md:12 - **人物弧线**：Lily：从「借」到「命令」，从「救人」到「送人走」；Jarek：从护她到被她护，第一次被人说「你不许死」。
+ch29 the cost of the armory.md:62 **为什么这样写**：作者把「安乐死」写成一次喂食：动作词是 gently、softly、fed。同一个能力杀过人和救过人，这里是它第一次被用来「送」。
+ch29 the cost of the armory.md:69 **为什么这样写**：作者让她的力量第一次有形：不是雾，不是烟，是能刺穿身体的晶体。形态的变化，就是她从「借」到「造」的界线。
+ch29 the cost of the armory.md:77 **读者视角提示**：记住这句「拴在一起」。它第一次是诅咒，这次是挽留。
+ch29 the cost of the armory.md:81 **中文理解**：它把两条长腿并拢，高高地、瘦削地立着；没有眼珠的眼窝俯视她，像第一次真正看见她；它在一层异界的荧光里起伏，歪了歪头，然后消失在 Caspen 军械库的深处。
+ch29 the cost of the armory.md:84 **读者视角提示**：记住这个「第一次看见」。它一直在等她变成现在这样。
+ch29 the cost of the armory.md:112 她在军械库的黑暗里第一次用 Wraith 造出能杀人的东西，也第一次送走一个她救不回来的人；而那只一直没有眼睛的东西，在出口处第一次「看见」了她。
+ch30 what the god eater remembers.md:91 他记得自己第一次杀人时手上的温度，也记得自己是怎样被教成那样的；而梦里最狠的一刀，是一个假的她说出「我原谅你」。
+ch31 the stitches and the questions.md:9 - **一句话概括**：Jarek 一觉睡了两天，醒来时在 Ava 的茶园安全屋；Lily 守着他，脖子上留着 Caiven 掐出的淤痕。她用从他旧外套上拆下的料子、一套针线替他缝合手臂；两人一边缝一边交换问题：他的年纪、她父亲的职业、她在
+ch31 the stitches and the questions.md:18 **中文理解**：Jarek 猛地惊醒，直起身子抓住胸口，像心脏正在滑走；他闭着眼，唯一能感到的是耳边 Serpent 的波动正在变慢。
+ch31 the stitches and the questions.md:77 **读者视角提示**：记住「从你嘴里」。这是她第一次承认他的意见对她重要。
+ch32 the book that named the beast.md:9 - **一句话概括**：清点完四箱 ghosted 武器后，Lily 在 Ava 的茶园里等车队：Croll 说他不去 Rimore；Estelle 从楼上下来，只看了她一眼就退回去；Sterling 带来 Luka 平安的消息，也带来对她
+ch32 the book that named the beast.md:12 - **人物弧线**：Lily：从「我什么都没做错」到「我需要停止假装」；Sterling：把关心说成纪律；Croll：第一次说清自己的去向；Ivy：用一个孩子的执拗替她解了一个谜。
+ch32 the book that named the beast.md:49 **读者视角提示**：记住这句评价。这是 Croll 第一次主动提起那个孩子。
+ch32 the book that named the beast.md:70 **读者视角提示**：记住「我还会再做一次」。她第一次为自己的能力做了辩护。
+ch32 the book that named the beast.md:77 **读者视角提示**：记住这片焦土。这是她第一次无心造成破坏。
+ch32 the book that named the beast.md:91 **读者视角提示**：记住「1407」。这是全书唯一给出的明确年份锚点。
+ch33 what the old books said.md:10 - **情感弧线位置**：坦白章：两个人第一次说完「我为什么活着」。
+ch33 what the old books said.md:53 **中文理解**：「没有人知道。她死的那天，她的历史就被忘了。这一切里我唯一为自己想要的，是给她一个她从最初就该有的名分。如果我成功，我要让故事都追回到她——追回到她那个太早死去的儿子。」
+ch33 what the old books said.md:76 **为什么这样写**：结尾让她用一整章读到的道理做决定：不举枪，因为「能量彼此供养」。这是她第一次凭理解而不是恐惧行动。
+ch34 the ethae took her.md:55 **为什么这样写**：作者让唯一目击者是个孩子，而且她的证词只有三个动作：看、碰、消失。信息越少，越像真的。
+ch35 the city that was already dying.md:12 - **人物弧线**：Lily：从「我不会丢下他」到「这就是我的用途」；Maude：从刀架脖子到并肩作战；Amalia（声音）：第一次直接下命令。
+ch35 the city that was already dying.md:56 **读者视角提示**：记住这句「对抗它」。她的力量第一次有了正当性。
+ch36 what neir told him.md:48 **为什么这样写**：作者让 Neir 用「你相反的那位」暗示 Vulpes：他长期与它相处，学会了封锁情绪。这也解释了他为什么是全书唯一不能被 Serpent 读的人。
+ch37 the ring on her finger.md:28 **读者视角提示**：记住这个声音。它是这一章唯一的「他还活着」的证据。
+ch37 the ring on her finger.md:32 **中文理解**：「我不想伤你。」Xavier 清楚地吐出这句话，听上去跟她最后一次见他时一模一样——她抛下他的那一次。「听我说。」
+ch37 the ring on her finger.md:41 **为什么这样写**：作者用「推开」写保护：他把她扔出去，是因为控制快断了。这个动作既是攻击，也是最后一次救她。
+ch37 the ring on her finger.md:56 **读者视角提示**：记住这个洞。这是 Neir 第一次把「服从」换成「取代」。
+ch38 i want to keep it all.md:10 - **情感弧线位置**：收束章：所有线都回到她身上，而她第一次为自己做了选择。
+ch38 i want to keep it all.md:62 **为什么这样写**：作者用三个短句完成一次加冕：孩子问，她答，答案把功劳给了他。这是全书第一次有人明确说「你救了人」。
+ch38 i want to keep it all.md:70 **读者视角提示**：记住「是 Draven」。这是全书第一次有人当着她的面把两个名字接上。
+ch38 i want to keep it all.md:77 **读者视角提示**：记住「我也是」。这是他第一次承认自己怕。
+
+=== ③年龄数字：163 行 ===
+00_概述.md:10 **开篇是一场没有死亡的城市里的暗杀。** 1729 年 12th Rion，Reave 的上城区，Lily 与好友 Reina、Xavier 在废弃广场截回被偷的幽灵枪械。作者先给这个世界的规矩：
+00_概述.md:20 这是 Valen 家的第四位化身 Luka，也是 Guardian 的容器；而她体内藏着与 Guardian 成对的 Wraith。她放他走了，也从此被卷回棋盘：**“She would help this last time, but k
+00_概述.md:22 **三百年前的那一刀，在另一条线上慢慢被翻案。** 被父亲封进 Coffer 的 Draven 在洞里醒来，发现时间已经过去两百九十一年——
+00_概述.md:38 她按着这句话毁了三百棵树，也换回了两个活人。
+00_概述.md:44 帝国的统治者不是 Valen，而是被复活的 Caine；Valen 在 Coffer 里躺了三十年，仍在幕后。
+00_概述.md:58 **三、被造出来的人，也想要被当成人。** Neir 的动机不是权力本身，而是「我不是谁的复制品」；Luka 的一生是别人的备件；Jarek 想给养母与她的儿子一个名字。三个「工具」各自索要同一件东西：被看见。
+00_金句精选.md:48 **呼应关系**：ch10 他放走 Keara，ch36 Neir 揭穿「Luka 是 Caine 的复制品」——三次都落在同一张脸上。
+00_金句精选.md:73 **中文**：他抓住控制台边缘，嘴唇抿紧，看数字一路往上爬；它停住时，一声笑卡在喉咙里——136,389 天，两百九十一年。
+00_金句精选.md:76 **呼应关系**：ch20 Croll 说「三十年前 Valen 病倒」，ch36 Neir 说「帝国由 Caine 统治三十年」——数字一层层校时。
+00_金句精选.md:90 **呼应关系**：ch29 她「温柔地」送走 Gwyneth，ch37 被逼着射杀 Xavier——三次死亡，三种距离。
+00_金句精选.md:109 **上下文**：隐居一年，她替病鸟、病畜送终，把神力练成手艺。
+00_金句精选.md:122 **中文**：「我带着它，是因为它不给我选择；但它给了我第二次机会，我不会多用它超过必要。像你一样，Evelian，我只需要一点时间。」
+ch01 the wraith and the guardian.md:9 - **一句话概括**：1729 年 12th Rion，Lily 与 Reina、Xavier 在上城区的废广场截回被偷的幽灵枪械，撞上一只 specter；她打碎它的 ghostsoil 假肢，却在被扑倒时被一个眼含金光的男孩打断——那
+ch01 the wraith and the guardian.md:55 **为什么这样写**：作者让敌人和主角共用同一种材料：她的枪与它的手臂出自同一块金属。这一笔先把对称立起来——两边都是 ghostsoil 的产物，区别只在谁握着它。后半句的两个功能（储能、接人体）同时解释了它为何昂贵，也解释了它为何能装在
+ch01 the wraith and the guardian.md:69 **为什么这样写**：作者用一个名词句 "The Guardian." 硬生生切断叙述，像档案条目一样给神下定义。定义里最要紧的不是 Guardian 管什么，而是它「传统上」与 Wraith 成对：一句括注式的说明，把两个人写成拆不开的一
+ch01 the wraith and the guardian.md:76 **为什么这样写**：三条信息按「通缉、身份、前科」排列，一句比一句往回退：当下要她命的是皇室，解释身份的是血脉，解释仇恨来历的是上一位转世打过的仗。Keara 这一笔把私人追杀接到历史账本上——她要躲的不只是一个家族，而是一段被切断的旧秩
+ch01 the wraith and the guardian.md:83 **为什么这样写**：结尾把「帮忙」与「抛弃」放进同一句：她留下来的每一分钟都在为离开做准备。"like those the empire kept locked up under its very soil" 把她的自保和帝国的镇压并置—
+ch02 the stalker in the club.md:9 - **一句话概括**：取赏金前的一夜，Lily 在镜前把自己与 Keara 的影像对照，承认自己是 Wraith 的转世却二十年不肯取力；夜里到 Aarin 的俱乐部，被伪装成 Gnaw 的 Neir 定住身体、摘掉眼镜，认作 Eveli
+ch02 the stalker in the club.md:32 **中文理解**：大多数容器到二十岁就已取得自己的力量；Lily 没有。那需要以血统为傲，还要愿意像皇室一样在整个 Eizreth 炫耀自己——这两样她都没有。
+ch02 the stalker in the club.md:34 **为什么这样写**：作者用同龄人的进度当标尺，"Not Lily" 三个词把差距压成一句判决，再拆出理由：取力量不是技术问题，是态度问题——要骄傲、要展示。于是「不取力量」成了她对自己的宣言。
+ch02 the stalker in the club.md:35 **读者视角提示**：记住「二十岁」这道线：同龄人都已就位，只有她停在原地；这不是无能，是拒绝。
+ch02 the stalker in the club.md:147 她照镜确认自己是 Wraith 的转世、决定天亮就离开 Reave，却在 Aarin 的俱乐部里被一个假扮成 Gnaw 的 Failen Stalker 定住身体、摘掉眼镜——七年伪装在同一夜被拆穿，走不成了。
+ch03 the first incarnation wakes.md:9 - **一句话概括**：Draven 反复梦见夺取 Serpent 的那一夜：十四岁的 Caine 杀了 Alokya 女王 Leona，Draven 却把她的命放回去、谎称幻象里看见的是 Valen；随后他吞下 Serpent，痛得几乎死
+ch03 the first incarnation wakes.md:28 **读者视角提示**：记住「放回去」这个动作。它和后面他吞下 Serpent 是同一双手做的两件事：一次归还，一次夺取。
+ch03 the first incarnation wakes.md:34 **为什么这样写**：作者把最重要的信息塞进一个极短句："It was Caine." 三个词单独成句，像一根针扎进叙述。前面的长句（features、tresses、shadow）拖得越久，这一句就越冷。
+ch03 the first incarnation wakes.md:69 **为什么这样写**：作者先写「话的重量」，再给内容，让读者也挨一下。前面他刚被告知「你杀了 Caine」，这里立刻反转成「Caine 杀了你」——两个方向相反的判决之间，只隔了几页。
+ch03 the first incarnation wakes.md:76 **为什么这样写**：作者只写「没有」：没有泪、没有悔——用两个否定写弟弟的脸，比任何表情都可怕。"too weak to remove" 则把致命伤写成一种无力，而不是激烈的死斗。
+ch03 the first incarnation wakes.md:119 一段循环的梦把 Draven 带回夺取 Serpent 的那一夜，也带回他的谎言与疼痛；等他在 Coffers 里醒来，Kyer 告诉他两件事——是父亲把他放进来的，而杀死他的人正是 Caine。
+ch04 a day that lasted centuries.md:10 - **情感弧线位置**：醒来章＝从「我失败了」到「我已经不是那个人」的挣扎：他的时间只过了一天，世界却过了几百年。
+ch04 a day that lasted centuries.md:27 **为什么这样写**：作者把「弑父」写成一种仍在体内的状态（"feeling in his chest still remained"），而不是一段回忆——动机丢了，冲动还在。"he remembered he failed" 六个词收住，
+ch04 a day that lasted centuries.md:41 **为什么这样写**：作者用定义句而不是感叹句宣布他的新身份：三个动词（借力、治愈、冻结）都是中性的，读起来像医书条目——越冷静，越像判决。
+ch04 a day that lasted centuries.md:42 **读者视角提示**：记住 "frozen in time"。这三个词解释了他为什么只过了一天，世界却过了几百年。
+ch04 a day that lasted centuries.md:48 **为什么这样写**：两条传说互为反面：一条说他疯了（无罪），一条说他精算（有罪）。作者把两种解释并排放，不给答案，读者只能和 Draven 一样，先被「别人怎么看我」击中。
+ch04 a day that lasted centuries.md:49 **读者视角提示**：记住这两条。它们不是背景，是全书要拆的谎——每一条都对应后面某个人的立场。
+ch05 the night she stayed behind.md:11 - **Tropes 兑现/反转**：兑现「有人冲上来救她」；反转是救她的两个人都被她亲手推开——她选择独自留下。
+ch05 the night she stayed behind.md:48 **为什么这样写**：作者把三个人的位置写成一张对峙图：推开、撞上、箍住、互指——每个动作都在移动「谁保护谁」。Lily 这一推既是背叛，也是托付。
+ch06 the boy who asked to come.md:13 - **叙事手法**：双线并置——她找 Xavier 的紧迫（lockup、Perex、Failen）与她奢侈的停留（买衣服、坐升降机、看风景）交替；最后用一次握手把两条线并成一条。
+ch06 the boy who asked to come.md:20 **为什么这样写**：作者用一个「如果」把最坏的两种结局排开：就地受审，或押去首都。两个地名（Midtown、Failen）在句子里承担了地图功能——读者由此知道她为什么非往上走不可。
+ch06 the boy who asked to come.md:48 **为什么这样写**：作者让两个孩子用身体感受互相验证身份：不靠典籍、不靠仪式，只靠「皮肤发麻」。神性在这里被写成一种过敏反应。
+ch06 the boy who asked to come.md:105 她本想把 Hazevale 的孩子当逃出城的盾牌，结果先给了他一只手；那一握让「一个人走」的计划变成了「两个人走」。
+ch07 two hundred ninety one years.md:9 - **一句话概括**：洞里，Draven 发现自己既冻不死也饿不死，只要有一点光 Serpent 就会醒；他借影子移动、踢碎计数器，看到「距阀门开启 136,389 天」——两百九十一年；割短头发后他在金属反光里认不出自己。守柜人 Cro
+ch07 two hundred ninety one years.md:34 **为什么这样写**：作者用「疤」当时间标尺：新的伤不留痕，旧的伤留着。这一句同时交代了两件事——他死过一次，而且那一次是弟弟下的手。
+ch07 two hundred ninety one years.md:46 **中文理解**：他抓住控制台的边缘，嘴唇抿紧，看数字一路往上爬；它终于停住时，一声笑卡在他喉咙里——距阀门开启 136,389 天。两百九十一年。
+ch07 two hundred ninety one years.md:67 **中文理解**：「只有 Brialis，」Croll 说。「她出生在将近一百五十年前；大约三十年前，His Highness 病倒之后，她接掌了皇位。」
+ch07 two hundred ninety one years.md:69 **为什么这样写**：两个数字把三百年的空白填上：父亲病了三十年，女儿执政三十年。作者不写「时间过去了」，只给两个年份，读者自己算出这段空白有多长。
+ch07 two hundred ninety one years.md:70 **读者视角提示**：记住「三十年」。Valen 三十年没公开露面——这条信息往后会变成政治悬念。
+ch07 two hundred ninety one years.md:105 他在洞里确认自己已经死了两百九十一年、身体却被 Serpent 修得完好；他剪掉长发、踢碎计数器，最后踏进自己的影子里——不是逃出去，是走出去。
+ch08 the sun in a dead house.md:13 - **叙事手法**：两次长闪回嵌在一条现在时的动线上（门厅→走廊→王座厅），换场全靠 Flare 的感应与脚步的声响；结尾用「胸口起伏」这一生理细节完成全部反转。
+ch08 the sun in a dead house.md:41 **为什么这样写**：作者先否定（不是城市），再给真正的东西（湖没了）。一个地理事实比任何战报都更说明这三百年发生了什么——水没了，城市还立着。
+ch08 the sun in a dead house.md:83 **为什么这样写**：作者用两个短句先把他写成尸体（金袍、双手交叠），再用四个词的短句推翻它："A chest that rose and fell." 全章所有的死气，在这一句里被换成呼吸。
+ch09 a face that was not reina.md:32 **中文理解**：graft 是一种独特的 ghosted 造物，只在 Reave 的下城区制造；它们用被切成上百片的 shard 制成，壳上刻的符文能赋予使用者 Flare 魔法给不了的能力。
+ch09 a face that was not reina.md:35 **读者视角提示**：记住「切成上百片」。神的碎片在这里是可以按片卖的，这一点后面还会再用。
+ch09 a face that was not reina.md:41 **为什么这样写**：作者把灵魂写成商品陈列：颜色分类、成色对比、稀缺标注，一样不少。三个深色对一个亮色，不用一句评论就把等级制摆上货架。
+ch09 a face that was not reina.md:48 **为什么这样写**：作者用两个「本该」的对照拆穿伪装：该动的人不动，该叉腰的手抱着。读者比 Lily 早知道不对，紧张感来自「她还在往那边走」。
+ch09 a face that was not reina.md:67 **中文理解**：Luka Hazevale——Valen 的第四位化身；他替她说话了——一件她不相信他那身血会允许的事，也是她自己不会为自己做的事。
+ch09 a face that was not reina.md:69 **为什么这样写**：作者用三个短句把身份、排行、行为排在一起：先说他是谁，再说什么不可能，最后亮出他真的做了。身份与行动的反差，就是这一章的温度。
+ch09 a face that was not reina.md:70 **读者视角提示**：记住「第四」。他是第四个被分到灵魂的孩子，也就是说，前面还有三个——其中两个她已经见过。
+ch10 the night of ashen rain.md:32 **中文理解**：Keara Evelian 的眼睛撕进他体内——像一道光刺穿吞掉过去一年的黑暗；他吞下 Serpent 之后一切都消失了，然后她突然就在那里；他把她按在地上，一只手掐着喉咙，另一只手把 Wraith 从她身体里抽出来。
+ch10 the night of ashen rain.md:55 **为什么这样写**：作者让「承认」只有三个词，让父亲的愤怒只有颜色。语言越短，责任越重；而「damage was done」这句判断是他自己下的，不是父亲的。
+ch10 the night of ashen rain.md:69 **为什么这样写**：作者用「围裙」与「家徽」两件东西写这个养母：一件是干活的，一件是出身。她把两样都给了他，而这两样东西，一样在记忆里、一样在坟里。
+ch10 the night of ashen rain.md:74 **中文理解**：如果 Serpent 要逼他动手、从而给他第二条命，那这条命不会再是「Valen 的儿子」；这倒也合适，因为按定义他早已不是化身了。可他的名字不配被重写——在「他名字所来自的那个人」放的火留下的余烬里，还有太多没有名字的故
+ch11 the peninsula where she hid.md:20 **为什么这样写**：作者把「带孩子逃跑」写成外交事故：她要躲的不只是追兵，是两个国家之间的条约。个人选择被抬到政治尺度，逃亡的代价因此具体。
+ch11 the peninsula where she hid.md:46 **中文理解**：两条手臂的肘弯里满是疤，衬在肤色上发白；有些是细得几乎看不见的线，有些更厚、发炎，像被反复割开过。
+ch11 the peninsula where she hid.md:62 **为什么这样写**：一句话说清全书最重要的一对关系：它们不是敌人，是互相教对方的两位。作者用「教」而不是「斗」，把后来的战争写成一场失学。
+ch12 the year of peace ends.md:9 - **一句话概括**：时间跳到 1730 年，Lily 与 Luka 在 Alokya 的 Acadia 村过了一年近乎寻常的日子：她替猎来的畜生送终、他试着用植物的生命修补盲童的 shard；某个夜晚一个自称 Jarek 的男人在林中叫
+ch12 the year of peace ends.md:27 **为什么这样写**：作者把「神力」写成可计量的液体：一滴、多少、预热。能力一旦能被秤，就变成了手艺——这是她这一年的变化。
+ch12 the year of peace ends.md:55 **为什么这样写**：作者用两个女人解释两种神性：痛与快乐各自长成一种待人方式。这段看似闲聊，实则在教 Luka（和读者）怎么从举止认神。
+ch12 the year of peace ends.md:77 **读者视角提示**：记住「先热后见」。这个顺序在本章出现了两次。
+ch12 the year of peace ends.md:126 她用一年时间把「用 Wraith」练成了日常，直到一个男人在夜里叫出她的姓——那只她一直躲着的手，原来早被算进了别人的计划里。
+ch13 the wolf had been watching.md:9 - **一句话概括**：那个夜里 Draven 放他们回屋收拾行装：他已在附近盯了一两个月（就是她一直以为的那头狼），现在只要他们跟他走；Lily 从「只有 Tyrsia 知道她出生在半岛」推出他来自 Amalia，于是决定安静地走——同时
+ch13 the wolf had been watching.md:13 - **叙事手法**：全章几乎都在屋内与夜路上，靠对话和影子的移动制造压迫；最关键的信息（盯了一两个月）藏在最普通的问答里。
+ch13 the wolf had been watching.md:20 **为什么这样写**：作者一句话交代了两件事：夜得靠别人的眼睛走，回去的路只有一条。这既写处境，也写关系——她此刻要靠这孩子认路。
+ch13 the wolf had been watching.md:41 **为什么这样写**：作者用一句外交辞令把「仁慈」拆开：容他活着不是善意，是交易。"for our benefit" 四个词让整句话露出牙齿。
+ch14 the god eater on the road.md:25 **中文理解**：「你敢碰我，我就把你弟弟没做完的事做完，」Lily 低吼，「不管你有什么期限，都能等上几小时。」Draven 那道躁动的影子忽然一滞，缓慢地悬在他身体四周。
+ch14 the god eater on the road.md:81 **中文理解**：「我带着它，是因为它不给我选择。」Draven 把项链塞回衣领，「但它确实给了我第二次机会，我不会多用它超过必要。」他走向门口、开门、停在半途：「像你一样，Evelian，我只需要一点时间。」
+ch15 the monster he did not want to be.md:20 **为什么这样写**：作者用两句引语把「一个人」拆成两个版本：一个在评估危险，一个在替她说话。读者由此知道，关于她的说法没有一种可靠——这正是本章标题的意思。
+ch15 the monster he did not want to be.md:21 **读者视角提示**：记住这两个版本。后面每个人的评价，都在这两极之间摆。
+ch15 the monster he did not want to be.md:90 **为什么这样写**：结尾把两个人的松弛叠在一起：她背着身松一口气，他也背着身松一口气。谁都没看见谁，但读者看见了两个都在硬撑的人。
+ch16 the questions they traded.md:9 - **一句话概括**：过境后的几夜，Lilith 半夜来找 Jarek：说有只「像猫又不像猫」的东西一路跟着他们；她其实是想让他确认自己没疯，他则承认 beastshift 是他最不愿再碰的能力。她用「一问换一问」的规矩交换情报：Luka
+ch16 the questions they traded.md:39 **中文理解**：可他心里还是不舒服：打乱她的生活、还要求一个孩子的死——这确实是整件事里最糟的部分；当初得知 Brialis——一个快要活到第二个世纪的女人——有个儿子时，他以为那会是个成年男人。
+ch16 the questions they traded.md:46 **中文理解**：Jarek 眼睛一震，不知该怎么接：「昏睡？多久？」她捏着手腕内侧按了按拇指：「最长大概两天。」
+ch16 the questions they traded.md:49 **读者视角提示**：记住「两天」。后面他关于 Guardian 的判断，全部由这个数字引发。
+ch16 the questions they traded.md:97 **为什么这样写**：作者把天大的消息给了一个小反应：她几乎笑出来。紧接着他用一句刻薄把气氛按回去——两个人都怕这一刻太像人和人。
+ch16 the questions they traded.md:133 他们用问题换问题：她换到「什么都没有跟着你」，他换到「你可以复活」；这一夜之后，两个人都比出发时更难把对方当成一个任务。
+ch17 the deal they offered.md:34 **为什么这样写**：作者用「得意还在、皱纹多了」写八年：性格没变，时间只留在皮肤上。重逢因此既温暖又残忍——她被夺走的时间，在别人脸上。
+ch17 the deal they offered.md:55 **为什么这样写**：作者让「规矩」和「嫌弃」出现在同一次呼吸里：他在教她怎么当 Imordial，也在挑她的衣服。两件事都成立，人物因此可气又可信。
+ch17 the deal they offered.md:62 **为什么这样写**：作者让他在「教你」和「试探你」之间露了怯：白色是历史知识，也是他递给她的台阶。'less confident' 三个词把施恩者写成了不确定的人。
+ch17 the deal they offered.md:63 **读者视角提示**：记住「白色」。他后来没有再说第二次，但这条线索留下了。
+ch17 the deal they offered.md:76 **为什么这样写**：作者用三个短句把最可怕的信息摊开：不是虐待，是采集。'doctors' 这个词比「施暴者」更冷——它意味着流程、记录与目的。
+ch18 the orchards they will burn.md:11 - **Tropes 兑现/反转**：兑现「情报会议」；反转是「要她做的事」不是杀人，是毁掉一整个产业与几十年的树。
+ch18 the orchards they will burn.md:34 **为什么这样写**：作者把「遗传」写成悬念装置：一个死了几百年的人，忽然在一个孩子脸上回来。读者由此开始怀疑时间、血统与记录。
+ch18 the orchards they will burn.md:62 **为什么这样写**：作者用两个问句把全章的线索收成两个缺口：追捕者与授权者不是同一个人。问题一旦这样摆出来，答案就只剩「还有第三方」。
+ch19 the thing with no eyes.md:9 - **一句话概括**：Lily 在 Lithance 林边练习：Luka 已经学会把 aura 凝成实体（Argent 与 Maina 都严禁的事），她却连凝住都做不到，只能靠「借」来的死气腐蚀树木。夜里，一只无眼、有两只前肢、以 nec
+ch19 the thing with no eyes.md:28 **读者视角提示**：记住「连两位神都夺不走」。这句话把医术放在了神力之上。
+ch20 the war she started.md:20 **为什么这样写**：作者用武器的选择写性格：长矛是保持距离，刀是必须靠近。'horribly close' 三个词替这一章定了调——她要学的东西，全都是「靠近」。
+ch20 the war she started.md:55 **为什么这样写**：作者让 Kyer 一口气举三个例子，句句都是她见过的：撕、死胎、变形。反问不是修辞，是账单——他要她承认自己享受过这套系统的便利。
+ch20 the war she started.md:60 **中文理解**：「或者她根本没有死在那里。」Kyer 望向帐篷的海洋，「几年前，有人发现了能证明那一夜到底发生了什么的东西——一件让 Draven 显得更站得住脚的东西。」
+ch20 the war she started.md:69 **为什么这样写**：作者让「她逃走的后果」以最具体的方式回来：不是抽象的愧疚，是旧识变成将军。'you worked for' 四个词把她和这场战争直接连上。
+ch21 the sanctum of the sun.md:27 **为什么这样写**：作者只写「裹得严」与「姿态凄凉」两件事：保暖做到了，活气没有。一座城的衰败被压缩进路人的肩膀。
+ch22 the apology he owed.md:67 **中文理解**：「行，」Jarek 挤出一句，「她什么时候到的？」「三天前。但愿她离「守墓人」Caiven 还保持着一个好距离。」
+ch22 the apology he owed.md:70 **读者视角提示**：记住「三天前」。他已经在心里算她走了多久。
+ch23 two ashin women in a gilded house.md:9 - **一句话概括**：Lily 在 Caiven 的庄园里扮了三天卫兵，等 Novak（Kyer 的变形狐间谍）把她调到女眷那一层；她本来只为救一个叫 Gwyneth 的 Ashin 女子而来，却发现屋里有两个，而且都年轻得过分。她用「我
+ch23 two ashin women in a gilded house.md:10 - **情感弧线位置**：任务章：她要偷的不再是一批枪，是两个人。
+ch23 two ashin women in a gilded house.md:12 - **人物弧线**：Lily：从「只救一个」到「两个都不能丢」；Estelle：从戒备到伸手；Gwyneth：用「我很满足」把自己锁起来。
+ch23 two ashin women in a gilded house.md:13 - **叙事手法**：前半是潜入（空间描写密集：砖墙、走廊、天窗），后半是对话（三个女人边走边说）；所有转折都发生在走路的时候。
+ch23 two ashin women in a gilded house.md:34 **为什么这样写**：作者用「货」与「人」并列，点出这次任务的质变：以前她搬的是物，现在要搬的是命。"entire person" 三个词把难度量化。
+ch23 two ashin women in a gilded house.md:48 **为什么这样写**：作者把「稀有」写成罪名：她的血统让她被追杀，也让她们被收藏。两条命运在这里合流，她的愤怒因此有了自指的成分。
+ch23 two ashin women in a gilded house.md:91 她要在明天的宴会上偷走两个女孩：一个伸出手，一个把那只手拉回去——而她只有一夜时间让后者相信，出去比留下安全。
+ch24 the apology in the tavern.md:18 **中文理解**：她的班几个小时前就结束了；她回到城中心的旅店，梳洗过，又花了差不多同样长的时间琢磨明天怎么把那两个女孩弄出来。
+ch24 the apology in the tavern.md:25 **中文理解**：Caiven 的私人房间里有部逃生电梯，连到庄园底下的隧道系统；隧道在图纸上看得见——一条通往军械库，一条通向外头，可电梯的位置两张图上都没标。
+ch24 the apology in the tavern.md:41 **为什么这样写**：作者让全章最重要的一句只有六个词：不辩解、不铺陈，直接给结果。她要求解释，他先给结论——这一顺序让坦白显得笨拙而可信。
+ch24 the apology in the tavern.md:48 **为什么这样写**：作者用两个细节承担情绪：神的温顺与人的脸红。说这句话时，他体内的神没有动，动的只有血——羞耻被写成生理现象。
+ch24 the apology in the tavern.md:55 **为什么这样写**：作者让他在澄清无罪的同时认下别的罪：不给自己洗白，也不接受减免。'might as well' 三个词把「没杀」重新算成「同样有罪」。
+ch24 the apology in the tavern.md:62 **为什么这样写**：作者把真相放进「文件」而不是「回忆」：它可查、可读、可反驳。这也解释了为什么一个三百年的案子能重启——因为纸留下来了。
+ch24 the apology in the tavern.md:69 **为什么这样写**：作者用三个「不知道」收尾：他能证明自己放人，却证明不了她的结局。这份不完整让他的清白带着缺口，也因此不像编的。
+ch24 the apology in the tavern.md:70 **读者视角提示**：记住这三个「不知道」。它们是下一段故事的入口。
+ch25 the old name in the alley.md:20 **为什么这样写**：作者让他的判断在半句里自我否定三次：有意思、不是诱人、除非她不是她。这份犹豫比任何表白都清楚——他不是没感觉，是不肯承认。
+ch25 the old name in the alley.md:41 **为什么这样写**：作者用「一起」两次把命令改成承诺：他不许她单独行动，也不许自己单独离开。这一句是整章的转折。
+ch25 the old name in the alley.md:42 **读者视角提示**：记住这两个「一起」。他后面所有的越界，都是从这里开始的。
+ch25 the old name in the alley.md:62 **为什么这样写**：作者把两个人的「爱」摆在一起，让它们互相作证又互相否定：他说的是过去式，她说的是被她见证过的强度。争论的其实是谁更有资格说这个词。
+ch26 the names they chose.md:10 - **情感弧线位置**：全书最静的一章：两个被家族定义的人，在一场雨里互相重新命名。
+ch26 the names they chose.md:13 - **叙事手法**：全章几乎只有一个场景（阳台），靠对话与雨声推进；两次「报名字」把节奏钉住：她先说全名，他才敢说自己的。
+ch26 the names they chose.md:25 **中文理解**：碎刃是用六位 Imordial 的混合血铸成的短剑，几百年前——在他第一辈子之前——被用来控制 Diseased 灵魂的增加。
+ch26 the names they chose.md:27 **为什么这样写**：作者用一个物件把力量体系收口：六位神的血能造出「管住不死者」的刀。"before his first life" 提醒读者：他记得的比在场所有人都久。
+ch26 the names they chose.md:55 **为什么这样写**：作者让「和好」有条件：不是原谅，是要求被看见的方式改变。这句话把两人的关系从历史里挪出来，放到两个具体的人之间。
+ch26 the names they chose.md:98 她把自己的两个姓都摆出来，他把所有头衔都摘掉；一场雨里，他们互相认识了那个没有传说的人。
+ch27 the wall behind the hearth.md:11 - **Tropes 兑现/反转**：兑现「乔装潜入」；反转是救人的关键不是武力，是一个被关了三年的女孩记得的细节。
+ch27 the wall behind the hearth.md:98 她把头盔摘下来，用一个真实的身份换来两个女孩的信任；他们从壁炉后的暗道沉下去——光留在上面，前面全是黑的。
+ch28 the void in the tunnel.md:9 - **一句话概括**：升降机落地后，Gwyneth 把两人引进陷阱——她启动了一只守隧道的 void（ghostsoil 机械兽），拖着 Estelle 逃走。Lily 与 Aarin 分头：他挡怪、她去出口，出口却是锁着的；她唤来 Cr
+ch28 the void in the tunnel.md:34 **为什么这样写**：作者用「绝不」写一个被关三年的人：她的勇气不是希望，是拒绝。三个短句把她的立场钉死。
+ch28 the void in the tunnel.md:60 **中文理解**：「你做的事是骗我——做得还挺好，我得说——还因此违背了不止一个承诺。你让那两个女孩跑回 Caiven 那里，毁了这次行动，更别提独自去追一只 void 的鲁莽——」
+ch29 the cost of the armory.md:11 - **Tropes 兑现/反转**：兑现「女主觉醒」；反转是觉醒的代价是两条命（Gwyneth 死了，Aarin 半死），而不是胜利的烟花。
+ch29 the cost of the armory.md:27 **为什么这样写**：作者用一个技术动作写她的专业：不喊口号，先调参数。'narrow and quiet' 三个词同时交代了她的处境（不能惊动人）和她的性格（能不吵就不吵）。
+ch29 the cost of the armory.md:39 **中文理解**：他光头、皮肤苍白，脖子与右半边脸被层层疤痕堆得发软发胀；他的半个身子像是有人想用黏土捏出一个人形。
+ch29 the cost of the armory.md:48 **为什么这样写**：作者用「翻墙—跪下」两个动作完成视角切换：从战斗到救护，只用一个身体姿势。灯光越薄，她要处理的事越重。
+ch31 the stitches and the questions.md:112 她替他缝上手臂，他替她缝合一个更旧的口子：两个人都在告诉对方，可以不必成为别人期待的样子——然后他逃进浴室，承认这不该有的感觉。
+ch32 the book that named the beast.md:18 **中文理解**：四十把 phantom、同样数量的手雷、二十把能量刀，还有少量 ghosted 护甲与盾牌，分装在四只箱子里。
+ch32 the book that named the beast.md:25 **中文理解**：做得这么好的 ghosted 武器，使用寿命能以年计；她不会惊讶它们每把至少装着半个灵魂的能量。
+ch32 the book that named the beast.md:27 **为什么这样写**：作者用「半条灵魂」标注武器的价格：不是钱，是命。她清点的是货，也是别人的残余。
+ch32 the book that named the beast.md:28 **读者视角提示**：记住「半个灵魂」。这是这批枪真正的成本。
+ch32 the book that named the beast.md:55 **为什么这样写**：作者用三个动作写完一场无声的审判：看、站起、握拳。没有一句台词，但读者知道她恨谁。
+ch32 the book that named the beast.md:67 **中文理解**：「你完全无视了：是我放它出来的。它让我在几分钟里杀了比我想要的更多。我摧毁的会永远多过我救得回来的，而我还会再做一次！这就是你想听的吗？」
+ch32 the book that named the beast.md:88 **中文理解**：图下注释写着：「一只 ethae 正在从荆棘上采收能量。」在 1407 年 Guardian 被腐蚀之前，农夫们常向这些存在献上供品，换取 Ettan 的祝福均匀地铺开。
+ch32 the book that named the beast.md:90 **为什么这样写**：作者用一条注释把整本书的时间线钉死：1407 年，Guardian 被腐蚀。此前它们与人是互惠的，此后人类只剩恐惧。
+ch33 what the old books said.md:9 - **一句话概括**：Ava 的书房里，Lily 读农书读到两条硬信息：能量养人能养地、循环才能转；以及自 1438 年 Reapers 战争后，转世循环在慢慢停摆。Jarek 进来找书，两人从斗嘴到交换最要紧的实话：他要为 Eizret
+ch33 what the old books said.md:13 - **叙事手法**：前半是书页（引文式段落），后半是对话；两条线最后在一句「能量彼此供养」上合并——她靠这句话在结尾放下枪。
+ch33 what the old books said.md:25 **中文理解**：那段开头写：没有比 Eocera 山间那场暴雪更明显的后果了；关于 Reatian 帝国怎么运作，外界所知甚少，但已知的是，自 1438 年 Reapers 战争之后，转世循环就在慢慢停摆，结果是人活过了身体的天年。
+ch33 what the old books said.md:41 **为什么这样写**：作者让他把自己的死说成道德：死是「无私」，活才是「自私」。这个颠倒正是他三百年来的病。
+ch34 the ethae took her.md:9 - **一句话概括**：回庄园的路上，Sterling 一边聊果酱一边说出两件要紧事：Luka 一见血就失控（Silas 想帮他处理伤口却被踢打），以及一个传说——当年 Jarek 掐住 Keara 时停手，是因为 Wraith 在他体内的
+ch35 the city that was already dying.md:46 **中文理解**：「从 Zaitrerin 走是聪明的，渡船一条直线就到大陆中央。」她眉皱着，脸绷得紧，「Zander 第二天就把他做的事告诉我了。
+ch35 the city that was already dying.md:48 **为什么这样写**：作者让「聪明」与「皱眉」并列：她在夸一个让她担心了十年的决定。夸奖里带着旧伤。
+ch35 the city that was already dying.md:49 **读者视角提示**：记住她第二天就知道了。她的沉默不是不知情，是选择。
+ch36 what neir told him.md:20 **为什么这样写**：作者用一块布交代一个人的死：不写脸，只写盖着。第二条消息紧接着来，读者连哀悼的时间都没有。
+ch36 what neir told him.md:62 **为什么这样写**：作者用一句解释了三件旧事：Luka 为什么像 Caine、Brialis 为什么送走他又找他、她为什么「不像活人」。真相不是新信息，是旧线索的钥匙。
+ch36 what neir told him.md:67 **中文理解**：「第二位化身剩下的那部分，如今统治着 Reatian 帝国。从三十年前 Valen 被放进 Coffer 起就是如此。
+ch37 the ring on her finger.md:9 - **一句话概括**：爆炸之后，Maude 与 Lily 分头行动：Maude 去取炸药石，Lily 上楼顶架枪。她在一间民宅里撞见第二只 specter——那是 Xavier，被 ghostsoil 融合了将近一年还认得她。她下不了手，
+ch37 the ring on her finger.md:11 - **Tropes 兑现/反转**：兑现「旧友重逢」；反转是重逢的三个人——Xavier 成了 specter、Reina 已成戒指、Maude 在流血。
+ch37 the ring on her finger.md:12 - **人物弧线**：Lily：从「我不杀他」到被按着手指扣下扳机；Neir：从走狗变成第三个玩家；Whart：以最标准的官僚姿态死掉。
+ch37 the ring on her finger.md:69 **为什么这样写**：作者用三个短句写哀悼：认物、失语、逼视。没有回忆，没有哭喊，只有一枚被转动的旧戒指。
+ch37 the ring on her finger.md:112 她在一夜之间认出了三个人：一个成了怪物，一个成了戒指，一个在流血；而她被按着手指，替自己最爱的那个扣下了扳机。
+ch38 i want to keep it all.md:34 **为什么这样写**：作者用一个「一模一样」把两个敌人变成同一种受害者：Luka 手臂上的针疤，Neir 也有。恨意在这里被迫分叉。
+ch38 i want to keep it all.md:53 **中文理解**：她把手顺着树干滑下去，在树根前跪下——就像不到一天前在 Ava 的安全屋里那样；Wraith 聚在她手中，她把两只手轮流埋进凉土，把自己的痛喂给大地，直到四周的土干裂崩碎。
+ch38 i want to keep it all.md:76 **为什么这样写**：作者用四句、十二个词写完一次和解：她道歉，他承认。谁也没有解释，谁也没有安慰，只有两个都怕过的人对上话。
+
+=== ⑥场景方位：1 行 ===
+ch33 what the old books said.md:105 他要把命交给 Eizreth，她要把「值」还给他；他们谁也没说爱，却把彼此最不能碰的东西交了出去——然后窗外的黑暗里，一个孩子提着篮子走向地窖。
+
+=== ⑤方向施受：71 行 ===
+00_情感节点.md:82 **叙事概括：** Gridian 的旅店里，他把酒推到她面前，说「我欠你一个道歉」。她不要道歉，要解释。他给出那一夜的真相：他放走了 Keara，他没有杀她，他杀的是 Leona 与 Ragnar。她听完，说「我相信你」。
+00_金句精选.md:26 **为什么重要**：开篇就把「自保」与「抛弃」写成同一件事，全书的情感债务从这句起算。
+00_金句精选.md:39 **上下文**：章末 Neir 摘掉她的眼镜，把认出她写成「鉴定古董」。
+00_金句精选.md:68 **为什么重要**：把「宿敌之子」写成「镜中的自己」，两人此后的关系全从这句长出来。
+00_金句精选.md:110 **为什么重要**：把「习惯」写成事实而非堕落，读者因此更不安。
+00_金句精选.md:180 **为什么重要**：把「表白」伪装成旧账：她不说爱，说他欠她的那条链子。
+ch02 the stalker in the club.md:20 **为什么这样写**：作者把照镜写成辨认祖先的仪式：她看的不是自己的脸，是「该长成什么样」的样本。"convinced herself was an illusion" 先替读者立好她的自我欺骗——她明明看得见 Wraith，却坚持那只是错
+ch02 the stalker in the club.md:41 **为什么这样写**：一句「能解释的」与「绝对解释不了的」对比，把外貌写成通缉令：皮肤可以找借口，头发不能。"before she ever stepped" 还说明这不是她到了 Reave 才暴露的——她一出生就带着标签。
+ch02 the stalker in the club.md:48 **为什么这样写**：这段是全书的底层账目：灵魂不是抽象概念，而是会流动、会被消耗、会滋养土地的能源。作者把它写成一条封闭循环（出生离开、死亡归还），后面所有的掠夺与交易才有重量。
+ch02 the stalker in the club.md:90 **为什么这样写**：一段话交代了世界为何衰败：不是战争打坏了土地，是三对「配对」被拆散，造灵魂的链条断了两环。作者把灾难写成结构问题，读者于是明白后面要找的不是凶手，是修复。
+ch02 the stalker in the club.md:118 **为什么这样写**：反派把认出她写成「鉴定古董」：不说「你是逃犯」，而说「你身上有件东西属于某个家族」。这种措辞比威胁更冷——在他眼里她不是人，是容器。
+ch03 the first incarnation wakes.md:20 **为什么这样写**：开篇把「记忆」写成机械故障：不是想起，是被迫重播（"as soon as it ended"）。作者不写 Draven 的情绪，只写光熄、血渗，让画面自己冷下来——读者先看见死亡，再慢慢知道这死亡对他意味着什么。
+ch03 the first incarnation wakes.md:48 **为什么这样写**："in offering" 是宗教用语，作者用它把父亲的命令写成赐福——接受的人没有拒绝的余地。"seamlessly" 与 "pulse hammered" 并置：手上无缝，身体在发抖，两个层次的反应被拉开。
+ch04 a day that lasted centuries.md:34 **为什么这样写**：一句台词把三方关系全说清：Serpent 护他、Valen 杀不了他、于是选择让他睡着。作者用「保护」解释「囚禁」，把父亲的处置写成一种无能的妥协。
+ch04 a day that lasted centuries.md:35 **读者视角提示**：记住「护着你」。这条命是 Serpent 留的，也就意味着他欠它——后面 Kyer 会拿这一点做文章。
+ch04 a day that lasted centuries.md:91 Draven 在 Coffers 里醒来，得知自己成了靠 Serpent 活着的 Diseased，也得知世人把他写成疯子或弑弟者；他拒绝用记忆换自由，只说「对我来说只过了一天」，然后让黑暗重新合上。
+ch05 the night she stayed behind.md:41 **为什么这样写**：作者用一个明喻把「直觉」写成入室盗窃：不是看见，是摸索。这也解释了 Aarin 为什么不帮她——他不是认出她，是感到她身上有锁。
+ch06 the boy who asked to come.md:27 **为什么这样写**：作者用一句话把地下经济的人际网接上：Nat 不是新角色，她属于 Lily 来之前就已存在的那一层关系。这样后面「欠 Benny 的人情」才有出处，而不是临时编出来的钥匙。
+ch06 the boy who asked to come.md:76 **为什么这样写**：作者把「结盟」写成一次握手，而且先写她的反应（"something quiet in her chest"）再写动作，让这个决定显得不是计算，是被打动。
+ch07 two hundred ninety one years.md:20 **为什么这样写**：作者用「放弃」开头：不是想通了，是试过之后发现做不到。这一句把「求死」写成一项失败的工程，读者立刻明白他的处境不是「快死了」，是「死不了」。
+ch07 two hundred ninety one years.md:27 **为什么这样写**：作者把「控制欲」写成生理冲动（"the want...was fierce"），而不是策略。影子会自己动，这件事既让他着迷也让他不安——读者因此先感到力量，后知道它能做什么。
+ch07 two hundred ninety one years.md:41 **为什么这样写**：作者把凶器写成 "caress"，把弟弟写成 "undulating image"——痛与亲密被拧在同一句里。那团光正在 fade，说明这一幕是死前残影，不是梦。
+ch09 a face that was not reina.md:34 **为什么这样写**：作者把「凡人也能有神力」写成一项产业：神的力量被切片、刻符、出售。这段设定让后面的逃亡有了解法，也让帝国的等级制出现一个漏洞。
+ch10 the night of ashen rain.md:20 **为什么这样写**：作者让门先关、话后到：先是空间被封死，再是判词落地。她把「永生」说成 Valen 的愿望，等于把眼前这具呼吸着的干尸命名为「成就」——恐怖因此有了正当性。
+ch10 the night of ashen rain.md:34 **为什么这样写**：作者用「光刺穿黑暗」写记忆回来：不是慢慢想起，是被击穿。第一句把她写成入侵者，第三句把他写成行刑者，两句之间没有过渡——读者和他一起愣住。
+ch11 the peninsula where she hid.md:34 **为什么这样写**：作者把「给」写成一场挣扎：不是慷慨，是忍。她先咬袖子再脱衣服，一个动作分成三步，读者看得见她的不情愿，也看得见她还是给了。
+ch12 the year of peace ends.md:41 **为什么这样写**：作者把「变容易」写成事实，不写成堕落：没有评判，只有陈述。正因为没有评判，读者才更不安——她自己在习惯。
+ch12 the year of peace ends.md:83 **为什么这样写**：作者把「认人」写成一次公共记忆的检索：她不是从私人经历里认出他，是从帝国的宣传物里。这一笔同时说明他多有名，和她多无处可躲。
+ch12 the year of peace ends.md:97 **为什么这样写**：结尾把「被操纵」写成一种语气：内容没变，温度变了。作者用「该死的温和」收束全章——她的狠话被泡软了，威胁因此更像撒娇。
+ch15 the monster he did not want to be.md:13 - **叙事手法**：全章用他的感官（情绪的色、影子的重量、血的腥）来写，读者被迫从他的角度理解她的恐惧；结尾把「看见」写成双向的——她看见了他洗不掉的东西。
+ch16 the questions they traded.md:62 **为什么这样写**：作者把「像 Caine」写成一个生理反应（脉搏乱），而不是一句判断。亲缘在这里不是解释，是症状。
+ch16 the questions they traded.md:104 **为什么这样写**：结尾把他的不甘写成一句自我承认：她高兴，是他造成的。"No more games" 是请求也是认输——这一夜他输了，但输得不难受。
+ch17 the deal they offered.md:20 **为什么这样写**：作者把「回家」写成一次过敏：空气越干净，她越觉得自己不该在这里。景物的美被写成审判，读者的不适因此先于情节出现。
+ch17 the deal they offered.md:69 **为什么这样写**：作者把「交易」写成三句「恢复」：一切归位，代价被隐去。'no longer our problem' 是这份善意最真实的一层——他们要的从来不是她，是清账。
+ch17 the deal they offered.md:90 **为什么这样写**：作者让她先承认「我想甩掉他」，再说「做不到」——坦白比誓言更有力，因为她没有把自己写成好人。
+ch18 the orchards they will burn.md:48 **为什么这样写**：作者用一句夸奖把决定说成事实：不是征求，是通知。"Nothing gets past you" 听着像赞美，实际是把责任交到她手上。
+ch18 the orchards they will burn.md:69 **为什么这样写**：作者让最爱开玩笑的人先变色：坏消息由一个不可靠的乐天派说出，分量反而更重。"solemn blue" 把情绪写成颜色，延续全书用色读人的写法。
+ch19 the thing with no eyes.md:27 **为什么这样写**：作者把「要毁掉的东西」先写成奇迹：不是树，是几代人的成果。读者因此明白 Kyer 的计划有多重，也让她的抵触有了分量。
+ch19 the thing with no eyes.md:55 **为什么这样写**：作者把请求写成一个动作：先握住、再打圈、再开口。温柔的顺序让拒绝更疼——他不是不信她，是不敢回想。
+ch19 the thing with no eyes.md:97 **为什么这样写**：结尾拒绝把共情写成救赎：处境没变，只是从「一个人」变成「有人也在这里」。这个分寸让整章的暖意可信。
+ch20 the war she started.md:27 **为什么这样写**：作者让 Maude 拒绝接受道歉，理由却不是恨，是保护父亲：她怕的不是 Lily 坏，是父亲的软。这一句把「受害者」写成了守护者。
+ch20 the war she started.md:41 **为什么这样写**：作者把道歉写成四句排比，前三句认错，最后一句划界：她认伤害，不认选择。这个转折让道歉不廉价——她不是求原谅，是求被听懂。
+ch20 the war she started.md:70 **读者视角提示**：记住 Kael。她欠 Reave 的账，从现在起有了名字。
+ch21 the sanctum of the sun.md:53 **中文理解**：Nickolai 的话噎住了，他倒抽一口气；Jarek 放开那人的恐惧，把它当作礼物送给这位讲道者；然后他冲上台阶，跑进雪里。
+ch22 the apology he owed.md:48 **为什么这样写**：作者让他的辩解（「体格」）当场失效：他越解释，越暴露自己在看什么。'statue' 这个比喻又把欲望写成了不敢碰的东西。
+ch22 the apology he owed.md:62 **为什么这样写**：作者把「道歉」写成一对矛盾：他既要原谅，又怕面对。'saved' 与 'damned' 并列，说明他对 Keara 的感激与怨恨是同一种强度。
+ch22 the apology he owed.md:69 **为什么这样写**：结尾用一句绰号收场：'Crypt Keeper' 把 Caiven 写成看管坟墓的人，也把这场任务的方向定了——她要走进一座坟。
+ch24 the apology in the tavern.md:20 **为什么这样写**：作者用「下班很久了」交代时间的推移，再让「琢磨怎么弄出来」占满后半句：她的休息时间被任务吃掉了。这一句把「疲惫」写成了工作的延长。
+ch25 the old name in the alley.md:48 **为什么这样写**：作者让攻击从「受害者自己的影子」里长出来：不是外来的惩罚，是他自己带的东西。这个意象把暴力写成因果。
+ch25 the old name in the alley.md:76 **为什么这样写**：结尾把生杀权交回「Wraith」的名下，用神的名义说人的决定：他既给了她面子，也给自己留了后手。'some kind of guarantee' 把合作写成抵押。
+ch26 the names they chose.md:69 **为什么这样写**：结尾用一句正式的问候收束全章：不是情话，是自我介绍。作者把「认识」写成两人能给彼此的最高承诺。
+ch27 the wall behind the hearth.md:32 **中文理解**：「我一直想要的，就是过一种没有 Wraith 的人生……」她把这当作一个模糊的实话承认了，「我想我在 Reave 找到了。」
+ch27 the wall behind the hearth.md:41 **为什么这样写**：作者把「承诺」写成触觉：她看的不是他的脸，是他手放的位置。要她保证的不是忠诚，是活着回来。
+ch27 the wall behind the hearth.md:48 **为什么这样写**：作者让最怕的人说出最具体的恐惧：不是「我们会被杀」，是「她会宁愿当初就死」。这句话把「留下」写成了另一种保护。
+ch28 the void in the tunnel.md:41 **为什么这样写**：作者把背叛写成一句道歉：她不是在害人，是在求生。「对不起」三个字让读者没法简单地恨她。
+ch28 the void in the tunnel.md:105 她在黑暗里赢了一场不该赢的仗：怪被打碎、守卫被杀、女孩背叛了她——而她欠他的那条手臂，从此再也长不回来。
+ch29 the cost of the armory.md:20 **为什么这样写**：作者让逃跑者把背叛说成履约：不是不忠，是「超额完成」。这句话把雇佣关系的本质说穿了——钱买到的是范围，不是忠诚。
+ch29 the cost of the armory.md:21 **读者视角提示**：记住「比约定的多」。这一章里所有人都在算自己欠多少、该还多少。
+ch29 the cost of the armory.md:76 **为什么这样写**：作者把「表白」伪装成一句反问与一句旧账：她不说爱，说他欠她的那个「链子」。这句既是理由，也是她给自己找的台阶。
+ch29 the cost of the armory.md:83 **为什么这样写**：结尾把「怪物」写成一个见证者：它不攻击，只是看，然后走回它来的地方。它像在确认她够不够格——而答案还没给。
+ch30 what the god eater remembers.md:27 **为什么这样写**：作者让父亲用「示范」完成教育：先把神迹给你看，再把它捏碎给你看。最后那句把屠杀说成维修。
+ch30 what the god eater remembers.md:42 **读者视角提示**：记住「是我的」。他护人的方式，是替人背罪。
+ch31 the stitches and the questions.md:12 - **人物弧线**：Jarek：从「我欠她一个答案」到承认「没有你我做不成」；Lily：从「我必须成为他们期待的样子」到说出「我想像父亲那样给，而不是取」。
+ch31 the stitches and the questions.md:41 **为什么这样写**：作者把「神迹」与「缝针」并列：神能抗感染，却不能替他把皮肉合上。这一句把她的作用写成了不可替代的手艺。
+ch32 the book that named the beast.md:41 **为什么这样写**：作者把「对视」写成一次点亮：它不是在威胁她，是在回应她。这个反应让怪物从「威胁」变成「同类之间的招呼」。
+ch35 the city that was already dying.md:41 **为什么这样写**：作者让 Maude 一边撇清、一边解释：她不是冷血，是算过成本。这句话把「不救」写成一种负责。
+ch35 the city that was already dying.md:63 **读者视角提示**：记住「也为他们的」。这句把屠杀说成了公共服务。
+ch36 what neir told him.md:69 **为什么这样写**：作者用一句「剩下的那部分」写恐怖：统治帝国的不是一个人，是残余。这个措辞把「不死」写成了「不完整」。
+ch36 what neir told him.md:76 **为什么这样写**：结尾让敌人留下一句预言式的恶意：他不威胁杀她，他威胁「伤她」，还说自己是在帮忙。这句话把「恶」写成了「替你好」。
+ch37 the ring on her finger.md:48 **为什么这样写**：作者用一个假肢写他的权力来源：不是身体强，是借来的。'echo of every soul' 把将军写成一堆死人的总和。
+ch38 i want to keep it all.md:55 **为什么这样写**：作者把「毁掉一片果园」写成一次献祭：她喂给土地的不是毒，是痛。这个动词让破坏与疗愈变成同一件事。
+
+=== ④亲属身份：41 行 ===
+00_情感节点.md:46 **叙事概括：** 机械爪刺进旧伤，Draven 回到那一夜：他把 Keara 按在地上抽取 Wraith，她却在蓝色嘴唇间说「求你」。他松手，她逃进灰雾；他回到父亲面前，承认「我放走了她」。
+00_金句精选.md:46 **上下文**：Sarnin 战场，Draven 掐住 Leona 抽取 Wraith，幻象让他看见弟弟。
+00_金句精选.md:47 **为什么重要**：全书最重要的一次「手软」被写成幻觉：他放过敌人，因为看见的是弟弟。
+00_金句精选.md:82 **为什么重要**：四个字推翻「父亲已死」：Valen 没死，也没醒。
+ch02 the stalker in the club.md:81 **中文理解**：她想起壁画上那具被颜料糊住的身体——Valen 的第一位化身，因为在他父亲的战争里扮演的角色，被记作「噬神者」；这故事不论高位还是底层都听过：他如何杀死 Dusk Flares 的容器，吞下他们的灵魂以夺取力量。
+ch03 the first incarnation wakes.md:11 - **Tropes 兑现/反转**：兑现「长子是父亲的武器」「兄弟相残」；反转是「我以为是我杀了他」，真相是「Caine 杀了我」。
+ch03 the first incarnation wakes.md:27 **为什么这样写**：作者用「液体的金子」写生命的可逆：能被拿走，也能被放回。这一放是全章最重要的一次选择——他当着弟弟的面，把弟弟刚拿到的战功撤掉了。
+ch03 the first incarnation wakes.md:35 **读者视角提示**：记住这一瞬。它不是幻觉的装饰，而是让他松手的东西——也是他随后对父亲说谎的原因。
+ch03 the first incarnation wakes.md:39 **中文理解**：「是你，」Draven 撒了谎，「我在她的位置上看见的是你。父亲，请恕我无礼，但我绝不会拿你的性命冒险。」
+ch03 the first incarnation wakes.md:41 **为什么这样写**：作者明写 "lied"，读者因此知道这句奉承是假的：他把看见 Caine 的真相换成看见 Valen——既解释了自己的迟疑，又把忠诚重新摆回桌上。一句谎同时护住了弟弟，也把自己更牢地钉在父亲手里。
+ch03 the first incarnation wakes.md:60 **中文理解**：「是你父亲把你放进 Coffers 的。」「Valen，」他低声说，脑子里浮起关于父亲的最后一段记忆——那双看着 Draven 吞下 Serpent 的眼睛里，闪着恶意的光。
+ch03 the first incarnation wakes.md:62 **为什么这样写**：作者用一句转述给父子关系定性：不是「安排」，是「放进」——像把东西收进柜子。紧接着的闪回只剩一双眼睛，说明他对父亲的记忆已经缩到只剩「看」。
+ch04 a day that lasted centuries.md:11 - **Tropes 兑现/反转**：兑现「被封印的长子醒来」；反转是救他的既不是父亲也不是兄弟，而是一个毫不相干的 Terin，而他要付的代价是「讲自己的故事」。
+ch04 a day that lasted centuries.md:25 **中文理解**：在落到这里之前，他曾试图杀死自己的父亲；那份感觉还留在胸口——愤怒，以及一种打不碎的、非做不可的决心；他想不起是什么把自己推到那一步，但他记得自己失败了。
+ch07 two hundred ninety one years.md:39 **中文理解**：扭曲的钢刃深深扎进他的肉又拔出来，把他残破的身体裹进一次紧紧的拥抱；弟弟那具起伏不定的影像朝他伸出一只布满紫斑的手臂，拳里攥着一团光——绿色、浓烈、正在熄灭。
+ch08 the sun in a dead house.md:9 - **一句话概括**：Draven 潜回 Failen 的 Ironfall：记忆里的训练场、永生根树、奇曼的轻蔑，与眼前死掉的城堡、被挖空的湖交替；Brialis 在门厅等他，把他叫作「懦夫的攻击犬」，却还是带他去见父亲——王座厅里那具
+ch08 the sun in a dead house.md:11 - **Tropes 兑现/反转**：兑现「归来者发现家宅已成废墟」；反转是父亲没有死、也没有活——他被保存着，像 Draven 自己一样。
+ch08 the sun in a dead house.md:55 **为什么这样写**：作者让最狠的话配最优雅的动作：笑是绷紧的，步子是从容的。侮辱被包装成礼仪，正因为如此才像家训——她说这话时像在重复父亲的口吻。
+ch08 the sun in a dead house.md:74 **中文理解**：「你觉得我能去 Erebria 吗？在我做了那些事之后？」Caine 回头迎上他的目光——两人眼里那层金光一模一样。「如果父亲如愿，我想这就是你离它最近的一次了。」
+ch08 the sun in a dead house.md:76 **为什么这样写**：作者让兄弟用同一双金眼对视，再让弟弟给出最悲观的回答：不是「你不能去」，是「你到不了，除了现在」。这句话把 Draven 的救赎问题提前宣判。
+ch08 the sun in a dead house.md:112 他回到一座褪成黑白的宫殿，记忆里的树、弟弟、阳光全成了陪葬；而王座厅里那具干尸还有呼吸——父亲没有死，只是被保存着，和他自己一样。
+ch10 the night of ashen rain.md:12 - **人物弧线**：Draven：从「我是武器」到「我做了选择」；Brialis：从法官到母亲，最后伸手唤他；Keara（记忆里）：从「reaper」到会求饶、也会放人的老人。
+ch11 the peninsula where she hid.md:84 **读者视角提示**：记住「妈妈想让我走」。如果 Valen 已死、Brialis 掌权，那送走儿子的人正是掌权者本人。
+ch15 the monster he did not want to be.md:39 **中文理解**：「别告诉我你不熟半岛的老谚语？」她问得理所当然，「我父亲以前想拒绝我什么的时候，就拿这话来说。」她唇上浮起一点笑，「那我换到什么？」
+ch16 the questions they traded.md:55 **为什么这样写**：作者用一个「突然禁止」把疑点钉住：为什么弟弟一出生，父亲就不许治愈了？这个问题在本章没有答案，却把 Valen 的动机推到台前。
+ch18 the orchards they will burn.md:32 **中文理解**：Jarek 的脑子立刻跳到 Caine——那孩子像他像得令人不安；而如果 Brialis 真是 Luka 的母亲，这相似背后就是些可怕的含义。
+ch19 the thing with no eyes.md:25 **中文理解**：那不是一座城，也不是一个民族，可这些树看起来并无不同：Reave 用这些花做到的事——把像她父亲那样的人的心血，做成一种连 Guardian 与 Wraith 都夺不走的、能治绝症的药——是个奇迹。
+ch20 the war she started.md:11 - **Tropes 兑现/反转**：兑现「养父式导师」；反转是这位导师不劝她回头，只劝她「对自己也放一点手」。
+ch23 two ashin women in a gilded house.md:25 **中文理解**：这里再也不是 Lily 母亲在睡前故事里读到的那个如画乌托邦：如今它过度拥挤，完全落在 Brialis 的保险箱里；这一点让她想起 Reave。
+ch23 two ashin women in a gilded house.md:27 **为什么这样写**：作者用「睡前故事」与「保险箱」对照：母亲讲的是传说，她看见的是仓库。两座城被一句「想起 Reave」连起来，她的流亡因此有了坐标。
+ch26 the names they chose.md:32 **中文理解**：「脆弱带来软弱，软弱又跟着脆弱；最好两样都别流血，Draven。」Jarek 尽力不去听父亲固执的唠叨，攥住门把手，直到它在手里被捏扁。
+ch30 what the god eater remembers.md:41 **为什么这样写**：作者让他用「职责」抢下杀人的活：不是想杀，是不想让弟弟杀。这份保护以最残酷的形式完成。
+ch30 what the god eater remembers.md:60 **中文理解**：Caine 的面容在他自己与哥哥之间闪动；他把影子收回，跪下，一只手放在 Draven 的脖子上，另一只放在他肩上；Draven 感到自己的脉搏在 Caine 拇指的按压下渐渐微弱。「这是你想要的吗？」
+ch31 the stitches and the questions.md:48 **为什么这样写**：作者让 Ava 一开口就把他放回「儿子」的位置，还顺手评了个级。这句玩笑替读者说出了心里话：这一家人，能忍的不多。
+ch31 the stitches and the questions.md:60 **中文理解**：「他们把账算在他头上：我身上错的东西，是我死去的父亲的血。你知道吗？他们说对了。我希望能像他那样过一辈子——帮人，给出去，而不是拿走。」
+ch31 the stitches and the questions.md:62 **为什么这样写**：作者让她接受了一个错误的归因，只为了留住父亲：她知道那套血统论不对，可她宁愿用它来解释自己。这一句是她最脆弱的地方。
+ch33 what the old books said.md:49 **读者视角提示**：记住「一个人」。弟弟死的时候，没有人在他身边。
+ch34 the ethae took her.md:18 **中文理解**：Erebria 也许是 Primordials 来的地方，可按他受过的所有教导，它听起来比 Theila 更像地狱；Jarek 想象它像父亲说的那样寒冷荒凉，可至少 Eizreth 那轮显眼的月亮还经历光、美与四季更替——
+ch36 what neir told him.md:11 - **Tropes 兑现/反转**：兑现「宿敌当面对质」；反转是敌人不杀他，只留下一个事实——他弟弟活着，而且不是他认识的那个人。
+ch36 what neir told him.md:60 **中文理解**：「Luka 就是 Caine——精确到分子层面的复制品。Luka 是为 Caine 而存在的；可 Brialis 把他养大，她爱他胜过怕她哥哥，这也是她丢掉灵魂的原因。」
+ch36 what neir told him.md:105 他在一间黑旅店里被打得几乎没有还手之力，却换来了一个比伤更重的消息：他杀死过的弟弟还活着，而这个世界上还有另一个孩子，从出生起就为那个弟弟准备着。
+
+合计 460 行候选 / 41 个文件
