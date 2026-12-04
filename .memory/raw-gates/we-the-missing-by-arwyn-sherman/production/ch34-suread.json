@@ -1,0 +1,49 @@
+{
+ "book": "we-the-missing-by-arwyn-sherman",
+ "chapter": "ch34",
+ "text": "notes/books/mystery-thriller/we-the-missing-by-arwyn-sherman/text/ch34_thirty_four.txt",
+ "facts": [
+  {
+   "fact": "Caroline 打电话预约堕胎，诊所前台查了之后说：就算今天能安排，她也已经太大月份了。",
+   "anchor": "you’re too far along.",
+   "start": 597,
+   "end": 618
+  },
+  {
+   "fact": "前台建议她去别的州，如果她能出行；她没有钱、也没法不让 Damien 察觉，只能挂电话。",
+   "anchor": "There are other states you could go to",
+   "start": 675,
+   "end": 713
+  },
+  {
+   "fact": "她想起美术老师说的抛硬币法：不是让硬币决定，而是发现自己希望它落在哪面；过去一周她其实偷偷希望留下。",
+   "anchor": "Not permitting the coin to decide but to discover the side you were hoping it would land.",
+   "start": 1135,
+   "end": 1224
+  },
+  {
+   "fact": "Dimitri 说 Damien 太不稳定，是因为他体内「上帝的成分」太多，是 Nephilim 血统太浓的诅咒。",
+   "anchor": "He has too much God in him.",
+   "start": 5132,
+   "end": 5159
+  },
+  {
+   "fact": "Damien 说自己被 Dimitri 带走后，第一件事就是被捅到不能动；他没死，Dimitri 发现他有用。",
+   "anchor": "The first thing Dimitri did was stab me until I couldn’t move.",
+   "start": 7662,
+   "end": 7724
+  },
+  {
+   "fact": "Caroline 告诉 Damien，district 那边以为他死了；她记得 Dani 说过送回去的血衣。",
+   "anchor": "They think you’re dead.",
+   "start": 7386,
+   "end": 7409
+  },
+  {
+   "fact": "Damien 让她别再叫「我爸爸」，直接叫 Dimitri，因为不想被提醒两人有血缘。",
+   "anchor": "just say Dimitri",
+   "start": 9666,
+   "end": 9682
+  }
+ ]
+}
