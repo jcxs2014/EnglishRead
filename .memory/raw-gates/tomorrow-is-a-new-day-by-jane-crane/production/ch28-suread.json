@@ -1,0 +1,55 @@
+{
+ "book": "tomorrow-is-a-new-day-by-jane-crane",
+ "chapter": "ch28",
+ "text": "notes/books/novels/tomorrow-is-a-new-day-by-jane-crane/text/ch28_chapter_28.txt",
+ "facts": [
+  {
+   "fact": "Hope 葬礼当天天气好得刺眼，Grace 觉得这种晴朗简直是对她的冒犯。",
+   "anchor": "practically an insult",
+   "start": 117,
+   "end": 138
+  },
+  {
+   "fact": "Tommy 在工具棚里偷偷用白色绣球和常春藤拼出 HOPE 四个字母。",
+   "anchor": "the four letters that spelled out her name",
+   "start": 4815,
+   "end": 4857
+  },
+  {
+   "fact": "Tommy 说这是 Hope 一直说要在婚礼捧花里用的花，因为绣球让她想起家。",
+   "anchor": "hydrangeas reminded her of home",
+   "start": 5171,
+   "end": 5202
+  },
+  {
+   "fact": "Grace 梦见水从卧室门底涌进来，Hope 和 Faith 站在床上呼救，她被被子压住起不来。",
+   "anchor": "water pouring in underneath",
+   "start": 7616,
+   "end": 7643
+  },
+  {
+   "fact": "Maggie 告诉 Grace，她早就知道丈夫生意要垮、一直在赌博填窟窿。",
+   "anchor": "he’s been gambling to try and cover the losses",
+   "start": 9602,
+   "end": 9648
+  },
+  {
+   "fact": "Maggie 要所有人十点前准备好，在楼下等着「Hope 到家」。",
+   "anchor": "ready and waiting for when Hope gets here",
+   "start": 10536,
+   "end": 10577
+  },
+  {
+   "fact": "Faith 讲 Arif 的船首航烧毁后他大笑，说「现在一切又都是新的了」。",
+   "anchor": "now everything is new again",
+   "start": 17381,
+   "end": 17408
+  },
+  {
+   "fact": "Faith 在门口说，如果 Grace 愿意，她可以当她的啦啦队长。",
+   "anchor": "I can be your cheerleader.",
+   "start": 14153,
+   "end": 14179
+  }
+ ]
+}
