@@ -1,0 +1,61 @@
+{
+ "book": "through-the-door-by-viola-grace",
+ "chapter": "ch03",
+ "text": "notes/books/novels/through-the-door-by-viola-grace/text/ch03_chapter_3.txt",
+ "facts": [
+  {
+   "fact": "她在大房间里醒来，胸口砰砰跳；她判断这是对新环境的恐惧，让自己感受它，但不让它占满全部。",
+   "anchor": "Aya sat up and stretched, ignoring the thudding in her chest.",
+   "start": 163,
+   "end": 224
+  },
+  {
+   "fact": "她在舰内迷路，一名软灰色、带深红冠毛的船员（Brieto）带她坐电梯、指路去餐厅。",
+   "anchor": "The being walked with her to the lift, up two floors, and then directed her.",
+   "start": 1899,
+   "end": 1975
+  },
+  {
+   "fact": "她向 Brieto 交代过去：被关在五米见方、没有出口的房间里四年，所以大片空旷反而让她害怕。",
+   "anchor": "I was confined in a room, five metres by five metres. No exit. For four years.",
+   "start": 2421,
+   "end": 2499
+  },
+  {
+   "fact": "Brieto 解释大家称她「Mistress」：她是 Devran 的伴侣，而舰上记忆里他从未有过伴侣，只能套用 Hmrain 的礼制。",
+   "anchor": "You are the companion of Devran. He has not had a companion in the ship’s memory, so we are going with Hmrain protocols.",
+   "start": 2149,
+   "end": 2269
+  },
+  {
+   "fact": "有人要她坐回「领主之桌」，她当场发火：刚摆脱四年被人规定坐在哪里，这盘饭差点扣到对方身上。",
+   "anchor": "I just got away from four years of being told where to be. You nearly wore this plate. Now, please, let me eat.",
+   "start": 4948,
+   "end": 5059
+  },
+  {
+   "fact": "她独自找到氧气农场，靠着一棵大树坐下痛哭——树能承受她的眼泪。",
+   "anchor": "Aya walked into the depths of the green space, found a heavy tree, and sat down against it, letting herself cry. The tree could take it.",
+   "start": 6126,
+   "end": 6262
+  },
+  {
+   "fact": "Devran 发现她失踪四小时，广播寻人后，一名园丁报告她在氧气农场哭泣。",
+   "anchor": "one gardener finally called in to say she was in the oxygen farm, and she was weeping.",
+   "start": 7379,
+   "end": 7465
+  },
+  {
+   "fact": "Devran 承认自己从没有伴侣，但现在有了；他提出一份契约，说能给她相当大的保护。",
+   "anchor": "That is true, but I have one now. Would you like a contract? It will offer you considerable protection.",
+   "start": 10082,
+   "end": 10185
+  },
+  {
+   "fact": "章末他让她喝完水与茶，带她去看她自小行星撞击后再没见过的星星。",
+   "anchor": "Finish your water and tea, and we will go see the stars.",
+   "start": 15761,
+   "end": 15817
+  }
+ ]
+}

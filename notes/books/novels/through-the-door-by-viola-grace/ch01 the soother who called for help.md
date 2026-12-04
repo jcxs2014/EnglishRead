@@ -45,7 +45,7 @@ modified: "2026-12-04"
 
 > **原句 5:** "Sleeping her way through the stars in a windowless room had not been in her contract. It was frustrating as hell, but she sent the messages out to the station array with hope that they would reach someone who could help. She was losing weight, and no one would listen."
 
-**中文理解**：她自嘲「一路睡过星空」——窗外无星、房里无窗，这不在合同里；她只能一遍遍把求救信号送进站内阵列，盼着有人接住。体重在掉，没有人听她说话。
+**中文理解**：她自嘲「一路睡过星空」——房里无窗、也看不见星，这不在合同里；她只能一遍遍把求救信号送进站内阵列，盼着有人接住。体重在掉，没有人听她说话。
 **关键词**：windowless room / station array / no one would listen
 **为什么这样写**："Sleeping her way through the stars" 把星际航行写成反讽：她确实身在太空，却只见过墙。合同（contract）第二次出现，每一次都用来量她失去了什么。求救被写成日常动作（sent the messages），没有戏剧化，反而显出这件事她已经重复了很久。
 **读者视角提示**：读者知道信号总有一天会被收到，但叙述不给时间表；"no one would listen" 把希望压到最低，下一段 Devran 推门进来才有分量。
@@ -75,7 +75,7 @@ modified: "2026-12-04"
 
 **中文理解**：修复舱合上，机器开始运转，去稳住这个「没有可依靠之人」的安抚师；Devran 对自己说不会动心，但若恰好同路，他不介意捎她一程。
 **关键词**：no one to lean on / infatuated / offer her transport
-**为什么这样写**：叙述第一次整段站进 Devran 的脑子：先用 "no one to lean on" 替她定位，再用 "wasn’t going to become infatuated" 给自己设限，最后用 "supposed he could" 留一道门——三层退让写尽他嘴上克制、心里已经松动。"whirred to life" 把机器启动声与他的心动并置。
+**为什么这样写**：叙述在章末整段站进 Devran 的脑子：先用 "no one to lean on" 替她定位，再用 "wasn’t going to become infatuated" 给自己设限，最后用 "supposed he could" 留一道门——三层退让写尽他嘴上克制、心里已经松动。"whirred to life" 把机器启动声与他的心动并置。
 **读者视角提示**：读者已经预感到他会一路照看她，这句否认因此好笑又可信；章末不给承诺，只给「顺路」，感情线的速度被刻意调慢。
 
 ## 本章词汇

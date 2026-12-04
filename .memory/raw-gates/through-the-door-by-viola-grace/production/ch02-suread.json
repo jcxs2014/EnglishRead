@@ -1,0 +1,55 @@
+{
+ "book": "through-the-door-by-viola-grace",
+ "chapter": "ch02",
+ "text": "notes/books/novels/through-the-door-by-viola-grace/text/ch02_chapter_2.txt",
+ "facts": [
+  {
+   "fact": "修复舱打开：她低头看见恢复的身形，当场哭出来——身体曾陪她熬过世界末日，现在又回到她手里。",
+   "anchor": "She looked down and burst into tears. She was back. Her body had gotten her through the end of the world, and it was back.",
+   "start": 678,
+   "end": 800
+  },
+  {
+   "fact": "她讲自己的村子：Cloudy、Bess、Molly 和她同属一家，四人觉醒出不同的通灵能力；侄女 Cloudy 用有限物资把全村喂活。",
+   "anchor": "Cloudy, Bess, and Molly, and me. All different activations, and all one family.",
+   "start": 3474,
+   "end": 3553
+  },
+  {
+   "fact": "她说没有人会来救：物种还没进入太空，全村一边撑着一口气活，一边准备一起死。",
+   "anchor": "We tried to live and prepared to die for two years.",
+   "start": 4991,
+   "end": 5042
+  },
+  {
+   "fact": "她解释安抚的技术：把客户的欲望切开、分流、化成细丝引进自己脑中，然后放掉。",
+   "anchor": "I split it, divert it, break it into smaller tendrils, and let it into my mind.",
+   "start": 13643,
+   "end": 13722
+  },
+  {
+   "fact": "Devran 说明她不能再进修复舱：Ra 给的是只跑一次的程序，用完即删，接下来只能靠她自己恢复。",
+   "anchor": "That was a singular program provided by Ra. He is attached to his technology and shared a program that altered the repair unit long enough to get you on your feet. The program concluded and deleted.",
+   "start": 8026,
+   "end": 8224
+  },
+  {
+   "fact": "她在修复舱里待了六十天，不是她以为的六天；她醒来时身体已复原。",
+   "anchor": "Sixty days. I thought it was six days, but the unit had to recalibrate.",
+   "start": 12115,
+   "end": 12186
+  },
+  {
+   "fact": "Devran 说站方违反了章程：他们本应给安抚师固定工时、心理刺激，并安排人陪她在站内走动。",
+   "anchor": "They are to have the care and keeping of the soothers, providing them with set hours when possible and mental stimulation.",
+   "start": 10600,
+   "end": 10722
+  },
+  {
+   "fact": "Devran 告诉她下一站安排：先去见 Kazi 立案，再去 Siloven 参加 Terran 聚会——她的村子就在那里。",
+   "anchor": "There is a party on a world named Siloven.",
+   "start": 12475,
+   "end": 12517
+  }
+ ]
+}

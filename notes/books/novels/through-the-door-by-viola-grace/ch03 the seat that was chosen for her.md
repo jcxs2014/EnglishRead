@@ -55,7 +55,7 @@ modified: "2026-12-04"
 **中文理解**：Devran 没有跑，因为事情不紧急；但他感到紧迫——她很难过，而且独自一人，这个组合不好。
 **关键词**：He didn’t run / felt the urgency / not a good combination
 **为什么这样写**：用「没跑」写克制，用「感到紧迫」写在意，两个动作互相拆台，正是他的性格；"not a good combination" 是判断句，不是抒情句，符合一个习惯处理变量的人。
-**读者视角提示**：视角切到他，读者第一次看见他如何评估她的状态——不是心疼，是风险管理，但风险管理的对象只有她一个。
+**读者视角提示**：视角切到他，读者看见他如何评估她的状态——不是心疼，是风险管理，但风险管理的对象只有她一个。
 
 > **原句 7:** "That is true, but I have one now. Would you like a contract? It will offer you considerable protection.”"
 

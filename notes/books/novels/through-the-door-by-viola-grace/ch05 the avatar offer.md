@@ -27,7 +27,7 @@ modified: "2026-12-04"
 **中文理解**：她赤身钻进被单，安顿好后他低声说话，灯暗下去；他的眼睛仍在发亮，做着他每晚要做的事。
 **关键词**：crawled between the sheets / lights went dim / eyes still glowed
 **为什么这样写**：亲密被写成生活细节而不是情欲场面：脱衣、上床、关灯、他在旁边发光办公。她的裸体在这里是「不再需要遮蔽」的信号，与他非人的身体并置，安全感靠环境而不是台词建立。
-**读者视角提示**：读者会注意到她第一次不穿衣服睡觉——上一章她还要靠层层衣物压住恐慌。这个变化没有人大惊小怪，反而可信。
+**读者视角提示**：读者会注意到她第一次不穿衣服睡觉——第三章她还靠层层衣物压住恐慌。这个变化没有人大惊小怪，反而可信。
 
 > **原句 3:** "She murmured, “I imprinted on you, like a baby duck. You were the first thing I saw, so I belong to you.”"
 
@@ -40,7 +40,7 @@ modified: "2026-12-04"
 
 **中文理解**：他说想让她成为自己的化身，替他把一部分心智与力量带到那些呼唤他的世界，问她有没有兴趣。
 **关键词**：my avatar / portion of my mind and power / interested
-**为什么这样写**：提议用 "portion"（一部分）而不是「全部」，把风险说小；问句结尾把决定权交给她。这个职位本质是代理人，也是他第一次向她要求什么。
+**为什么这样写**：提议用 "portion"（一部分）而不是「全部」，把风险说小；问句结尾把决定权交给她。这个职位本质是代理人，也是他第一次请她承担一个角色。
 **读者视角提示**：读者会警惕：她刚从「被当成工具」里出来，现在又被邀请成为工具——但这次她有拒绝权，这个差别是全书的关键。
 
 > **原句 5:** "Well, you would be my companion, and I would give you some of my blood, which would program your mind to allow for easy connection. You would remain generally the same in appearance, but my icon and marks would move across your body. You would have access to portions of my mind, certain exhibitions of energy, and minor abilities.”"
