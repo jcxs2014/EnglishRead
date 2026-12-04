@@ -1,0 +1,49 @@
+{
+ "book": "we-the-missing-by-arwyn-sherman",
+ "chapter": "ch20",
+ "text": "notes/books/mystery-thriller/we-the-missing-by-arwyn-sherman/text/ch20_twenty.txt",
+ "facts": [
+  {
+   "fact": "木板路上，Caroline 在巷子里发现深深嵌进砖墙的爪痕：边缘像炭灰、闻起来腐烂；对路人像涂鸦，对他们是「有人在这里变成怪物」的证据。",
+   "anchor": "deeply embedded claw marks",
+   "start": 564,
+   "end": 590
+  },
+  {
+   "fact": "Caroline 问 Dani，那些不再是人的东西会不会孤独；Dani 说自己更担心有恶魔在逃，而不是它们的心情。",
+   "anchor": "“Do you think they’re lonely?”",
+   "start": 990,
+   "end": 1020
+  },
+  {
+   "fact": "在浴室里，Requiem 反锁门、抓住她的头；她被掌掴、拽着头发按在瓷砖上，尖叫被掐断。",
+   "anchor": "When his hands touch her head, the scream",
+   "start": 3502,
+   "end": 3543
+  },
+  {
+   "fact": "事后 Rhea 说今晚情绪太高、不能草率决定，要等明天；Dani 吼问还需要什么事实，他砸开门时她在尖叫、门是锁着的。",
+   "anchor": "“We don’t have all the facts. We can’t make rash decisions.”",
+   "start": 7802,
+   "end": 7862
+  },
+  {
+   "fact": "全家只有 Yaesh 来看她；他离开前把一样东西塞进她手心——一把折叠刀。",
+   "anchor": "He takes her other hand and presses something into her palm",
+   "start": 8820,
+   "end": 8879
+  },
+  {
+   "fact": "她逃出 commune 后，在街上看见那只「狗」嘴里叼着一条人腿，像嚼一根生皮骨头；它发现她后冲过来。",
+   "anchor": "It’s a leg. A human leg, dismembered and hanging from its jaw like a rawhide bone.",
+   "start": 12445,
+   "end": 12527
+  },
+  {
+   "fact": "Damien 在街上截住逃跑的她，提出带她回自己家过夜，保证不会趁人之危，自己睡地板。",
+   "anchor": "“I’m a lot of terrible things, but I’m not a creep.",
+   "start": 14599,
+   "end": 14650
+  }
+ ]
+}
