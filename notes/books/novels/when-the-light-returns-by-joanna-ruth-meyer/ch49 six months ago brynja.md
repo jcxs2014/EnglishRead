@@ -41,7 +41,7 @@ modified: "2026-12-04"
 **为什么这样写**：这一块用四个「不想要」把她对权力的全部厌倦说完：婚礼、王冠、猜忌、阴谋。作者让最后一个「我要你」短到只有三个词，因为前面那些都是不要，这一个才是要。而「休息」这个词最动人——一个从小就在逃命的人，想要的是睡觉。
 **读者视角提示**：把这一块和她的订婚保密对上：她要的不是名分，是这个人。
 
-> **原句 5:** "“‘I bind myself to you,’” the clerk reads, “‘soul and mind, heart and body. I will love and honor you every day that I live, though the earth crack, though the sun fall, though the dark is never-ending.’”
+> **原句 5:** "“‘I bind myself to you,’” the clerk reads, “‘soul and mind, heart and body. I will love and honor you every day that I live, though the earth crack, though the sun fall, though the dark is never-ending.’”"
 
 **中文理解**：「我把自己绑给你，」书记员念道，「灵魂与心智，心与身。凡我活着的每一天，我都会爱你、敬你，哪怕大地崩裂，哪怕太阳坠落，哪怕黑暗永无止境。」
 **关键词**：I bind myself to you / soul and mind, heart and body / love and honor you every day / though the earth crack / though the sun fall / the dark is never-ending
