@@ -1,0 +1,55 @@
+{
+ "book": "tomorrow-is-a-new-day-by-jane-crane",
+ "chapter": "ch03",
+ "text": "notes/books/novels/tomorrow-is-a-new-day-by-jane-crane/text/ch03_chapter_3.txt",
+ "facts": [
+  {
+   "fact": "Grace 在办公室里赶接下来两个月的员工排班表，因为 Gregg 突然辞职，人手不够。",
+   "anchor": "Staff rotas for the next couple of months",
+   "start": 1246,
+   "end": 1287
+  },
+  {
+   "fact": "Gregg 对 Grace 升职极为愤怒，四处说她是靠跟人睡觉才拿到这个职位。",
+   "anchor": "she’d practically shagged her way into the job",
+   "start": 1656,
+   "end": 1702
+  },
+  {
+   "fact": "Gregg 当面骂 Grace 是摆摊出身、不知天高地厚的暴发户，随即辞职。",
+   "anchor": "I’m not taking orders from some jumped up market trader who’s gotten too big for her boots.",
+   "start": 2351,
+   "end": 2442
+  },
+  {
+   "fact": "Lucy 说 Connie 和 Miranda 愿意加班，帮 Grace 撑过周六的 Mayhew 婚礼。",
+   "anchor": "Connie and Miranda have agreed to do some overtime",
+   "start": 3480,
+   "end": 3530
+  },
+  {
+   "fact": "Grace 发现 Gregg 辞职前把尤加利叶订单取消了，而这是每件婚礼布置都要用的材料。",
+   "anchor": "He cancelled the order!",
+   "start": 4260,
+   "end": 4283
+  },
+  {
+   "fact": "Hope 建议 Grace 去找父亲，说他在花业干了一辈子，也许有供应商的联系方式。",
+   "anchor": "why don’t you ask Dad?",
+   "start": 5785,
+   "end": 5807
+  },
+  {
+   "fact": "Grace 拒绝找父亲，认定父亲只会借机提醒她有多没用。",
+   "anchor": "Love to remind me how crap I am, you mean.",
+   "start": 6001,
+   "end": 6043
+  },
+  {
+   "fact": "Hope 在电话里说自己听得出 Grace 在咬嘴唇，那是她紧张时的习惯。",
+   "anchor": "I can hear it. You always do it when you’re stressed.",
+   "start": 5647,
+   "end": 5700
+  }
+ ]
+}
