@@ -43,7 +43,7 @@ modified: "2026-12-04"
 
 > **原句 5:** "It feels like someone is ripping off a limb when she steps back from me, her fingers still tangled in my shirt. Her eyes are wet."
 
-**中文理解**：她从她怀里退开时，感觉像有人把他的一条肢体撕下来，她的手指还缠在他的衬衫上。她的眼睛湿了。
+**中文理解**：Brynja 从他怀里退开时，感觉像有人把他的一条肢体撕下来，她的手指还缠在他的衬衫上。她的眼睛湿了。
 **关键词**：ripping off a limb / steps back from me / her fingers still tangled / Her eyes are wet
 **为什么这样写**：这一块用「撕下肢体」写分别：不是舍不得，是身体的一部分被拿走。作者让「手指还缠在衬衫上」这个细节收尾，因为真正的分离总是慢半拍——人已经退了，手还没放。
 **读者视角提示**：记住这个动作：这一章之后，他们要各自变成别的东西。
