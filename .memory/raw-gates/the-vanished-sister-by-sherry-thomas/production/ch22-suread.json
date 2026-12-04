@@ -1,0 +1,67 @@
+{
+ "book": "the-vanished-sister-by-sherry-thomas",
+ "chapter": "ch22",
+ "text": "notes/books/mystery-thriller/the-vanished-sister-by-sherry-thomas/text/ch22_chapter_twenty_one.txt",
+ "facts": [
+  {
+   "fact": "Emaline 说 Noble House 只有日本屏风、佛兰德斯挂毯与古董蕾丝，没有住在那里的女人做的针线活。",
+   "anchor": "nothing done by those who live there",
+   "start": 1910,
+   "end": 1946
+  },
+  {
+   "fact": "Treadles 推测“Cromer”可能在口耳相传中变成“Combe Martin”，Whitehill 因此去了错误的海岸。",
+   "anchor": "Cromer didn’t become Combe Martin",
+   "start": 4472,
+   "end": 4505
+  },
+  {
+   "fact": "Rebecca 打开丧服手袋取发票时，Lord Ingram 看见里面有一把象牙柄小型手枪。",
+   "anchor": "ivory-handled derringer",
+   "start": 9593,
+   "end": 9616
+  },
+  {
+   "fact": "Rebecca 说丈夫用她的钱买珠宝，死后她才发现珠宝都到了情妇手里。",
+   "anchor": "ended up in the hands of his mistress",
+   "start": 10225,
+   "end": 10262
+  },
+  {
+   "fact": "Rebecca 请 Sherlock Holmes 找到情妇并追回珠宝。",
+   "anchor": "secure the return of my jewelry",
+   "start": 10486,
+   "end": 10517
+  },
+  {
+   "fact": "Rebecca 形容自己的婚姻既是监狱又是战场，她勉强保住理智逃出来。",
+   "anchor": "prison and a battlefield",
+   "start": 13631,
+   "end": 13655
+  },
+  {
+   "fact": "Rebecca 说当年她把 Reggie 当兄弟，从未想过嫁他。",
+   "anchor": "thought of him as a brother",
+   "start": 16225,
+   "end": 16252
+  },
+  {
+   "fact": "Rebecca 回忆母亲多年前也曾失踪，家人嘱咐她不要对“Aunt Watson”提起。",
+   "anchor": "not to say anything about it",
+   "start": 18186,
+   "end": 18214
+  },
+  {
+   "fact": "Rebecca 用这句话回答“Reggie 是否赢得过父亲的尊重”——实际上没有。",
+   "anchor": "Sometimes it is what it is.",
+   "start": 20541,
+   "end": 20568
+  },
+  {
+   "fact": "Livia 在马车窗外听见 Rebecca 惊呼：“什么叫我们是同父异母的兄妹？Papa 不可能是我的生父。”",
+   "anchor": "half siblings",
+   "start": 22130,
+   "end": 22143
+  }
+ ]
+}
