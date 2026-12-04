@@ -48,7 +48,7 @@ modified: "2026-12-04"
 **为什么这样写**：这段话把「仁慈」和「处死」装进同一个句子里：选项一是活，选项二是死，而两个选项的结果都是交出 Daeros。作者让皇帝用「我仁慈」开头，是要读者听见这个词的反讽——仁慈在这里只是把武力翻译成礼貌的修辞。还有「你父亲的罪」：罪可以继承，王位也可以，Junius 把两件事绑在一起，正是为了让「不交」变成不孝。
 **读者视角提示**：留意 inevitable 这个词：皇帝没给第二种可能留位置。在这个前提下，后面那句被改掉的回答才显得那么致命。
 
-> **原句 6:** "“I will never . . .” The words, for a moment, slip away from me. My tongue feels heavy, slow, the air strangely charged around me. But then I find my voice again; the words reassemble themselves in my mind, trip easily from my lips:
+> **原句 6:** "“I will never . . .” The words, for a moment, slip away from me. My tongue feels heavy, slow, the air strangely charged around me. But then I find my voice again; the words reassemble themselves in my mind, trip easily from my lips:"
 
 **中文理解**：他开口说「我绝不……」，话却忽然从嘴边滑走了；舌头又重又慢，四周的空气像带了电。随后他重新找到声音——那些词在他脑子里重新拼好，轻轻松松地从唇间溜出来。
 **关键词**：slip away from me / My tongue feels heavy, slow / the air strangely charged / reassemble themselves in my mind
