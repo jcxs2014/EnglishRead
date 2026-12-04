@@ -110,7 +110,7 @@ modified: "2026-12-04"
 ### ⭐ 常用
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
-| orchard | 果园 | Lily moved toward the furthest tree she set her sights on. |
+| orchard | 果园 | Adrenaline surged through Lily, sharpened by the brief taste of freedom after vanishing to the orchard. |
 | trunk | 树干 | Trailing a frozen hand down its trunk, she fell to her knees at its base. |
 | soil | 土壤 | The Wraith pooled in her hands, and she buried one then the other in the cool soil. |
 | cuffs | 镣铐，手铐 | Slowly, his thumbs brushed over the cuffs, and with a press, they lit up, opened, and fell to the ground. |

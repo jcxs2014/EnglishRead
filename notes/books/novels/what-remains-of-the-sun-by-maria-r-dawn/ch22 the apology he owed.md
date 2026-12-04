@@ -83,7 +83,7 @@ modified: "2026-12-04"
 |---|---|---|
 | groused | 抱怨，发牢骚 | “I’m ignoring you,” Jarek groused. |
 | bristled | 恼怒，竖起防备 | “All of that only happens if Caiven is dead.” Maude bristled as Kyer remained impassive. |
-| trafficked | 被贩卖的 | “You trust Lilith with that girl?” |
+| trafficked | 被贩卖的 | He had mentioned the trafficked girl before, but the priority had always been the guns. |
 | fragrant | 芳香的；（此处）气味明显的 | Maude’s anger returned palpably fragrant, even to Kyer whose face was hard but didn’t bleed it like his daughter. |
 
 ### ⭐ 常用

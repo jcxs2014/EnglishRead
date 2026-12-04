@@ -112,7 +112,7 @@ modified: "2026-12-04"
 |---|---|---|
 | ledge | 壁架，边沿 | In one of the instances where she pried her face from the ground to look for a landmark, she spied a pair of sunglasses resting on a ledge at the top of a landing. |
 | trinkets | 小饰品，零碎玩意 | Not long after, she found one selling what she was looking for among other mismatched trinkets. |
-| belly | 腹部，肚子 | Lily turned away after spotting several women with swollen bellies jumbled in the fray. |
+| belly | 腹部，肚子 | Her back slammed to the ground, and the air in her belly flew from her lungs. |
 | roar | 吼叫 | Neir would roar in fury, and Lily prayed that whoever came to her rescue would begin anew somewhere far away. |
 
 ## 一句话总结

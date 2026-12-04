@@ -97,7 +97,7 @@ modified: "2026-12-04"
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
 | sconce | 壁灯，烛台 | Lily angled the book in her lap so the pages caught the light from the closest sconce in Ava’s study. |
-| bench | 长凳 | Lily slid down the wall, crossed her legs, and thumbed to a random page filled with words that were no longer interesting. |
+| bench | 长凳 | Lily blew a strand of hair from her face and stretched her numb legs along the length of the window bench. |
 | shelf | 书架 | She turned slightly, seeing his hand still braced against the shelf. |
 | cellar | 地窖 | “To the root cellar.” |
 

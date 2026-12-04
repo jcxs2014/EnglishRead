@@ -105,7 +105,7 @@ modified: "2026-12-04"
 | conniving | 工于心计的 | She wasn’t as conniving as everyone made her out to be, nor did he think she would argue some of the points made. |
 | snarky | 尖刻嘲弄的 | He decided she was no longer intimidating, just insufferable, and… what was the word Sterling used? Snarky! |
 | skulked | 潜行，鬼鬼祟祟地移动 | Over the winter, voids, the same mechanisms that were guarding Brialis in Ironfall, skulked between towers like drones of wasps defending their hive. |
-| bleeds | 渗入，融入 | Jarek bled into the shadows, nestling with the darkness beneath the base of the tower. |
+| bled | 渗入，融入 | Jarek bled into the shadows, nestling with the darkness beneath the base of the tower. |
 
 ### ⭐ 常用
 | 词/短语 | 释义 | 例句 |

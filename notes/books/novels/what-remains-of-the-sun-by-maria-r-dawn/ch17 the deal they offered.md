@@ -93,7 +93,7 @@ modified: "2026-12-04"
 > **原句 12:** "Lily’s stomach clenched. She twisted her head over her shoulder to Draven who hadn’t moved. He gave her no emotion behind his demand, but his gaze didn’t pull away from hers as he waited for those answers she could no longer keep to herself."
 
 **中文理解**：Lily 的胃一缩；她扭头看向身后没有动过的 Draven。他提出要求时脸上没有任何情绪，可他的目光没有从她身上移开——他在等她交出那些再也瞒不住的答案。
-**关键词**：stomach clenched / over her shoulder / no emotion behind his demand / couldn’t keep to herself
+**关键词**：stomach clenched / over her shoulder / no emotion behind his demand / could no longer keep
 **为什么这样写**：结尾把「审判」交给最没资格审判她的人：他安静、无表情、不退让。读者的紧张因此不来自威胁，而来自一个不肯放过她的注视。
 **读者视角提示**：记住这道注视。它把这一章的结束变成下一章的开庭。
 

@@ -37,7 +37,7 @@ modified: "2026-12-04"
 > **原句 4:** "She lifted her left hand into the air, turning it back and forth. Before her eyes, the purple bruising faded to a sickly yellow as the pain vanished completely. And all it took was one touch."
 
 **中文理解**：她把左手举到空中来回翻转；就在她眼前，那片紫色的淤伤褪成病态的黄，疼痛完全消失——而这一切只要一次触碰。
-**关键词**：turned it back and forth / faded to a sickly yellow / the pain vanished / one touch
+**关键词**：turning it back and forth / faded to a sickly yellow / the pain vanished / one touch
 **为什么这样写**：作者用「黄」写痊愈：不是恢复原色，是先变成更难看的颜色。这个细节让奇迹显得不干净——像她身上的东西一样，救人也带着病气。
 **读者视角提示**：记住「一次触碰」。她能杀人只要一次触碰，他被治好也只要一次。
 
@@ -110,7 +110,7 @@ modified: "2026-12-04"
 ### ⭐ 常用
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
-| fern | 蕨类植物 | The tips of its leaves had browned, and when she took it into her hand, the plum vapor reached toward Lily, swirling around her fingers. |
+| fern | 蕨类植物 | Just in front of her, nestled into the ground was the faint glow of a necro aura coming off a fern. |
 | cloak | 斗篷，披风 | He already had his cloak wrapped around his body like a blanket. |
 | spear | 矛，鱼叉 | He emerged from the cabin while she was leaning over the side of the river, spear at the ready. |
 | pocketknife | 折叠小刀 | In the meantime, she went through the old, rusted belongings of the camp, finished cleaning the garden, and sharpened fallen branches to a fine point with a chipped pocketknife. |

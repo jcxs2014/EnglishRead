@@ -83,7 +83,7 @@ modified: "2026-12-04"
 | compote | 糖渍果泥 | “Otherwise the texture in the compote won’t pair well with the bread.” |
 | brooding | 沉思，郁郁寡欢 | “Are you listening, or did you go back to brooding?” |
 | catastrophe | 灾难，大祸 | “If you could, would that be such a catastrophe?” |
-| irredeemably | 无可救药地 | Memories aside, the longer he fantasized about threading a finger in the knotted lace at her chest, the more he started to feel irredeemably selfish. |
+| irredeemably | 无可救药地 | The longer he fantasized about threading a finger in the knotted lace at her chest, the more he started to feel irredeemably selfish. |
 
 ### ⭐⭐ 进阶
 | 词/短语 | 释义 | 例句 |
