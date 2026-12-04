@@ -1,0 +1,49 @@
+{
+ "book": "we-the-missing-by-arwyn-sherman",
+ "chapter": "ch42",
+ "text": "notes/books/mystery-thriller/we-the-missing-by-arwyn-sherman/text/ch42_forty_two.txt",
+ "facts": [
+  {
+   "fact": "Caroline 在医院醒来，Yaesh 告诉她右耳听不见，身上是厚厚的新疤；她缺了半截小指、一排牙。",
+   "anchor": "“You can’t hear out of your right ear,”",
+   "start": 1502,
+   "end": 1541
+  },
+  {
+   "fact": "Yaesh 说为了稳住她，孩子被提前取出，太早了；Caroline 说「我不信你」，他解释她当时怀孕二十或二十一周。",
+   "anchor": "it was too early",
+   "start": 2586,
+   "end": 2602
+  },
+  {
+   "fact": "Yaesh 说孩子比人类胎儿活得久，但还是太早；Caroline 追问「所以他活过？」，答案是「勉强」。",
+   "anchor": "He lived longer than a human would",
+   "start": 2835,
+   "end": 2869
+  },
+  {
+   "fact": "Yaesh 说他们以为她撑不过去，就把孩子埋了；Caroline 要见他，被告知已经太迟。",
+   "anchor": "we buried him",
+   "start": 3203,
+   "end": 3216
+  },
+  {
+   "fact": "Yaesh 说 Damien 在孩子出生时给他取名 Lief，她可以改；Caroline 说「不，很好」，因为那是他们唯一谈过的名字。",
+   "anchor": "Damien named him",
+   "start": 4950,
+   "end": 4966
+  },
+  {
+   "fact": "床头有 Damien 留下的项链和一张短笺：你值得更好的 / 对不起 / -d。",
+   "anchor": "you deserved better",
+   "start": 7685,
+   "end": 7704
+  },
+  {
+   "fact": "去 upstate 的车上，她把从 Maria 那里偷来的塑料钻石丢出窗外，看它闪了一下就消失。",
+   "anchor": "lets it drop outside",
+   "start": 10022,
+   "end": 10042
+  }
+ ]
+}
