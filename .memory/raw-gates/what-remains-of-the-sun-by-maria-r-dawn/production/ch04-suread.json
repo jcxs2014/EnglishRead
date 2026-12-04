@@ -1,0 +1,55 @@
+{
+ "book": "what-remains-of-the-sun-by-maria-r-dawn",
+ "chapter": "ch04",
+ "text": "notes/books/novels/what-remains-of-the-sun-by-maria-r-dawn/text/ch04_4_chapter_four.txt",
+ "facts": [
+  {
+   "fact": "Draven 在黑暗中醒来，有人喊“He’s up!”，Kyer 已替他穿好衣服",
+   "anchor": "A woman’s voice split across his skull.",
+   "start": 173,
+   "end": 212
+  },
+  {
+   "fact": "他记得自己曾试图弑父但失败；Caine 阻止他，据 Kyer 说他反过来杀了 Caine",
+   "anchor": "he remembered he failed",
+   "start": 1798,
+   "end": 1821
+  },
+  {
+   "fact": "Kyer 说 Serpent 复活后一直护他，Valen 杀不了他便索性让他永不醒来",
+   "anchor": "so he thought it best you never woke up",
+   "start": 2890,
+   "end": 2929
+  },
+  {
+   "fact": "他如今看见的是情绪而非生命金光——Serpent（恐惧与阴影之神）的影响",
+   "anchor": "Now he could see their emotions.",
+   "start": 4310,
+   "end": 4342
+  },
+  {
+   "fact": "Kyer 告诉他已成了 Diseased（灵魂拒绝离体、把宿主冻结在时间里）",
+   "anchor": "Are you familiar with the tales of the Diseased?",
+   "start": 4718,
+   "end": 4766
+  },
+  {
+   "fact": "传说有两种版本：吸收 Wraith 后发疯，或为独吞 Guardian 而杀 Caine 争继承权",
+   "anchor": "you struck Caine down in hopes you’d be Valen’s sole heir",
+   "start": 10150,
+   "end": 10207
+  },
+  {
+   "fact": "Draven 说只有三位 Flare，Kyer 猜缺的是 Wraith；Keara Evelian 发动 Reapers 战争阻止 Valen 扩张",
+   "anchor": "Its Imordial, Keara Evelian, started the Reapers’ War",
+   "start": 12093,
+   "end": 12146
+  },
+  {
+   "fact": "他击碎墙面、听见 Valen 的余音“Kill him”，最后拒绝合作，只说“对我来说只过了一天”",
+   "anchor": "Kill him. He disrespected you.",
+   "start": 13291,
+   "end": 13321
+  }
+ ]
+}
