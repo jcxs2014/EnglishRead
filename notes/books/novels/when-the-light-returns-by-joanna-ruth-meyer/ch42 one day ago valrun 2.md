@@ -15,10 +15,10 @@ modified: "2026-12-04"
 ## 精读
 > **原句 1:** "I should have made sure my sister was dead before I abandoned her in Daeros. Regret is a bitter thing. So is mercy. The ghosts you do not kill come back to haunt you."
 
-**中文理解**：她当初把妹妹丢在 Daeros 时，就该确认她死了。后悔是苦的。仁慈也是。你没杀掉的鬼魂，会回来找你。
+**中文理解**：她当初把姐姐丢在 Daeros 时，就该确认她死了。后悔是苦的。仁慈也是。你没杀掉的鬼魂，会回来找你。
 **关键词**：should have made sure my sister was dead / abandoned her in Daeros / Regret is a bitter thing / So is mercy / The ghosts you do not kill
 **为什么这样写**：开篇用一句冷酷的自我审判定调：她把「没杀」当成错误。作者让「后悔」和「仁慈」并列成同样的苦味，因为在她这里，仁慈只是没算干净的账。而「鬼魂回来」这句谚语，正好是这一章的剧情。
-**读者视角提示**：记住「仁慈也是苦的」：这一章她对妹妹的每一次让步，都在心里标好了价。
+**读者视角提示**：记住「仁慈也是苦的」：这一章她对姐姐的每一次让步，都在心里标好了价。
 
 > **原句 2:** "“Valrún,” says Ísold. “I am here to claim my birthright, and my son’s.” I jerk around to face her, poison flowers blooming among Malen’s innocuous garden. “You will never sit on the throne of Iljaria.”"
 
@@ -31,7 +31,7 @@ modified: "2026-12-04"
 
 **中文理解**：她的眼睛有一种被追猎过的神色，轻声说：「你从来没有被困在一个恶王的网里，被他的力量缠住，无论你怎么挣扎都挣不开。」
 **关键词**：a haunted look / says quietly / the web of a wicked king / tangled in the strands / wriggle free
-**为什么这样写**：这一块用「网」写受害者的处境：不是不想逃，是被缠住。作者让这句话成为全章的道德中心——女王一直在说「你本来可以走」，而妹妹回答「你没被网过」。这也是全书对「自由意志」最诚实的一次讨论。
+**为什么这样写**：这一块用「网」写受害者的处境：不是不想逃，是被缠住。作者让这句话成为全章的道德中心——女王一直在说「你本来可以走」，而姐姐回答「你没被网过」。这也是全书对「自由意志」最诚实的一次讨论。
 **读者视角提示**：把这一块和 Gulla 被割舌的旧事对上：两个女人，同一个暴君，不同的牢。
 
 > **原句 4:** "“I am the older,” she goes on. “By twelve minutes.” I clench my jaw and don’t answer her. There isn’t any point. Cruel that the number of the First Ones’ perfection separates me from her."
@@ -43,7 +43,7 @@ modified: "2026-12-04"
 
 > **原句 5:** "I remind myself I need only to indulge my sister for three weeks. When I am Queen Eternal, I will slay her, as I should have done long ago, and all of this will fade to nothing more than an unpleasant memory."
 
-**中文理解**：她提醒自己：只需要纵容妹妹三周。等她成为永恒女王，她就杀了她——早就该这么做——这一切都会淡成一段不愉快的回忆。
+**中文理解**：她提醒自己：只需要纵容姐姐三周。等她成为永恒女王，她就杀了她——早就该这么做——这一切都会淡成一段不愉快的回忆。
 **关键词**：indulge my sister for three weeks / When I am Queen Eternal / I will slay her / should have done long ago / an unpleasant memory
 **为什么这样写**：结尾把「妥协」写成「延期」：她答应，是因为她算好了三周后可以反手。作者用「淡成一段不愉快的回忆」这种轻描淡写的说法，说明她连杀人都在用「整理记忆」的方式想。而「早就该这么做」这句，呼应了开头的后悔。
 **读者视角提示**：把这一块和开头的「鬼魂」对上：她上一次没杀成，这一次她打算杀。
@@ -74,4 +74,4 @@ modified: "2026-12-04"
 | jaw | 下颌 | I clench my jaw and don’t answer her. |
 
 ## 一句话总结
-妹妹的第一句话是「放了我儿子」，第二句是「我来讨回继承权」；她亮出十二分钟的证据，揭穿女王抹掉她的那段历史——女王答应了，因为她在心里已经判了她第二次死刑。
+姐姐的第一句话是「放了我儿子」，第二句是「我来讨回继承权」；她亮出十二分钟的证据，揭穿女王抹掉她的那段历史——女王答应了，因为她在心里已经判了她第二次死刑。
