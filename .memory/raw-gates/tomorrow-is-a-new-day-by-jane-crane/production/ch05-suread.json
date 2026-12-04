@@ -1,0 +1,55 @@
+{
+ "book": "tomorrow-is-a-new-day-by-jane-crane",
+ "chapter": "ch05",
+ "text": "notes/books/novels/tomorrow-is-a-new-day-by-jane-crane/text/ch05_chapter_5.txt",
+ "facts": [
+  {
+   "fact": "Faith 想尽办法找工作，唯一碰到的空缺是本地超市的收银助理。",
+   "anchor": "the only vacancy she’d come across was for a checkout assistant",
+   "start": 334,
+   "end": 397
+  },
+  {
+   "fact": "父亲用「要饭的没得挑」逼 Faith 接下超市的工作，说总比在家闲着强。",
+   "anchor": "Beggars can’t be choosers, Faith",
+   "start": 484,
+   "end": 516
+  },
+  {
+   "fact": "收银主管 Derek 认出 Faith 是同校校友，还当众提起她曾和他哥哥 Scott 接吻。",
+   "anchor": "I think you snogged my older brother, Scott.",
+   "start": 2033,
+   "end": 2077
+  },
+  {
+   "fact": "Derek 不许把码货的岗位叫 shelf-stacker，说人力资源部认为这个词有贬义。",
+   "anchor": "We don’t use that term anymore.",
+   "start": 3267,
+   "end": 3298
+  },
+  {
+   "fact": "Maggie 抢走饼干罐不让 Tommy 吃 Hobnob，拿他因糖尿病失明截肢的 Uncle Jim 作警告。",
+   "anchor": "Do you want to end up like your Uncle Jim?",
+   "start": 4624,
+   "end": 4666
+  },
+  {
+   "fact": "Faith 把钱和信任都投给一个承诺带她过好日子的男人，那人夜里消失，什么都没留下。",
+   "anchor": "he’d disappeared into the night, leaving her with nothing",
+   "start": 10707,
+   "end": 10764
+  },
+  {
+   "fact": "钱被骗光后，Faith 只能开口让父母替她买回程机票。",
+   "anchor": "She’d had to ask her parents to pay for her ticket to come home.",
+   "start": 10766,
+   "end": 10830
+  },
+  {
+   "fact": "父亲在接她回家的车上说她剪短头发像男孩，鼻环让她像头得奖的公牛。",
+   "anchor": "And the nose ring makes her look like a prize bull.",
+   "start": 11539,
+   "end": 11590
+  }
+ ]
+}
