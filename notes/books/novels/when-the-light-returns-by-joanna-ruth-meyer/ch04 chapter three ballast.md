@@ -62,26 +62,26 @@ modified: "2026-12-04"
 **为什么这样写**：这一块把「遗传」写成了「债」：父亲把蓝眼睛分给孩子们，于是拿回一只的时候，他觉得自己只是在收账。作者用一句轻描淡写的「我猜」把最残酷的逻辑说完了——不是父亲恨他，是父亲觉得公平。婴儿的「又沉又软」和这句冷逻辑贴在一起，读者会同时感到怀抱的温度和账本的冷。
 **读者视角提示**：记住「眼睛是父亲给的」这个说法。它把伤疤从「父亲打我」改写成「父亲收回他自己的东西」，痛苦因此更难反驳。
 
-> **原句 8:** "“But that’s what you were going to do. That’s what we all agreed on: Face the Aeronans. Drive them into the sea. Secure Daeros’s freedom. Of course, that was before your Iljaria lover weaseled her way into your mind just like she weaseled her way into your bed, and made you change your answer. Betrayed you. Made you look a fool. Again.”"
+> **原句 8:** "Inside, beneath a folded blanket, is my carefully hoarded stash of coins, divided into four pouches. I had Brynja filch them for me from the royal treasury, little by little, so that Vil—when he inevitably takes stock of the treasury—won’t know anything is missing."
+
+**中文理解**：箱子里面、一条叠好的毯子下面，是他小心攒下的一堆钱币，分成四袋。他让 Brynja 一点一点从王室金库里偷出来，这样等 Vil 迟早清点金库时，就不会发现少了什么。
+**关键词**：carefully hoarded stash of coins / divided into four pouches / Brynja filch them / little by little / won’t know anything is missing
+**为什么这样写**：这一块把「国王」和「小偷」放在一个人身上：他签掉了国家，却提前几个月就在为家人偷路费。作者用「一点一点」写这个过程——不是一次搬空，是每天拿一点，像鼹鼠打洞。最妙的是他让 Brynja 去偷：他最信任的人替他做了最不体面的事，而这件事现在成了他照顾家人的本钱。
+**读者视角提示**：注意「四袋」：几个母亲，几份出路。他把一个王国拆成了几份能带走的行李。
+
+> **原句 9:** "“But that’s what you were going to do. That’s what we all agreed on: Face the Aeronans. Drive them into the sea. Secure Daeros’s freedom. Of course, that was before your Iljaria lover weaseled her way into your mind just like she weaseled her way into your bed, and made you change your answer. Betrayed you. Made you look a fool. Again.”"
 
 **中文理解**：Lysandra 说：那本来就是你打算做的，是我们大家说好的——迎战 Aeronan，把他们赶下海，保住 Daeros 的自由。当然，那是在你的 Iljaria 情人钻进你脑子之前——就像她钻进你的床一样——让你改了答案，背叛了你，让你又当了一次傻瓜。
 **关键词**：Face the Aeronans / Drive them into the sea / weaseled her way into your mind / weaseled her way into your bed / Betrayed you
 **为什么这样写**：这段话把「战略分歧」和「私生活羞辱」缝在一起：先用四个短句把原本的计划喊得铿锵（迎战、赶下海、保自由），再一个「当然」把时间拨回那一夜，用同一个动词 weasel 连着说脑子和床。作者的用意不是让 Lysandra 说得对，而是让她说得难听——难听才像真的：她骂的不是政治，是一个被抢走舞台的公主在找最伤人的说法。
 **读者视角提示**：注意 weasel 用了两次：一次进脑子，一次进床。这个重复是 Lysandra 的恶意，也是本章要 Ballast 自己回答的问题——这两件事在他心里是不是同一件。
 
-> **原句 9:** "She begged me to accept Junius’s demand to relinquish my crown and in so doing prevent a war that, in her mind, Daeros had no hope of winning. I told her I would rather die the free king of Daeros than live as the coward who bared his neck to Junius. We were both angry and didn’t even try to keep our voices low."
+> **原句 10:** "She begged me to accept Junius’s demand to relinquish my crown and in so doing prevent a war that, in her mind, Daeros had no hope of winning. I told her I would rather die the free king of Daeros than live as the coward who bared his neck to Junius. We were both angry and didn’t even try to keep our voices low."
 
 **中文理解**：她求他接受 Junius 的条件、交出水王冠，从而避免一场她认为 Daeros 毫无胜算的战争。他告诉她：他宁愿做自由的 Daeros 国王去死，也不愿做一个向 Junius 低头的懦夫活着。两个人都气极了，根本没压低声音。
 **关键词**：She begged me to accept / prevent a war / Daeros had no hope of winning / rather die the free king / bared his neck / keep our voices low
 **为什么这样写**：这段回闪把「背叛」翻了个面：她不是突然动手，她先求过他，求的是她判断中唯一能救人的路；他也不是没听见，他听见了，仍然选了体面。作者特意补上最后一句——两人都没压低声音——说明这场争吵是公开的，宫里的人都听见了，于是「她改了他的话」这件事在旁人眼里才那么像预谋。读者在这里第一次拿到完整的因果：她的魔法是错的，但她的判断可能是对的。
 **读者视角提示**：把这段和 Lysandra 的骂并排读：一个说她背叛，一个说她求救。同一件事，两个版本，差别在谁先开口。
-
-> **原句 10:** "Inside, beneath a folded blanket, is my carefully hoarded stash of coins, divided into four pouches. I had Brynja filch them for me from the royal treasury, little by little, so that Vil—when he inevitably takes stock of the treasury—won’t know anything is missing."
-
-**中文理解**：箱子里面、一条叠好的毯子下面，是他小心攒下的一堆钱币，分成四袋。他让 Brynja 一点一点从王室金库里偷出来，这样等 Vil 迟早清点金库时，就不会发现少了什么。
-**关键词**：carefully hoarded stash of coins / divided into four pouches / Brynja filch them / little by little / won’t know anything is missing
-**为什么这样写**：这一块把「国王」和「小偷」放在一个人身上：他签掉了国家，却提前几个月就在为家人偷路费。作者用「一点一点」写这个过程——不是一次搬空，是每天拿一点，像鼹鼠打洞。最妙的是他让 Brynja 去偷：他最信任的人替他做了最不体面的事，而这件事现在成了他照顾家人的本钱。
-**读者视角提示**：注意「四袋」：几个母亲，几份出路。他把一个王国拆成了几份能带走的行李。
 
 > **原句 11:** "Elpis—Theron, Alcaeus, and Lysandra’s mother—kneels before me and presses her face to the floor. “Thank you for your kindness to my children,” she whispers. “I know it isn’t what they deserve.”"
 
