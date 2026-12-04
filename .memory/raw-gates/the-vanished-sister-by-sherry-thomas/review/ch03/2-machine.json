@@ -1,0 +1,322 @@
+{
+  "chapter": 3,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/mystery-thriller/the-vanished-sister-by-sherry-thomas/ch03 chapter two.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/mystery-thriller/the-vanished-sister-by-sherry-thomas/text/ch03_chapter_two.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "The two sisters walked to the edge of Sans Souci’s terrace. “Prove it,” said Mrs. Watson, staring at the crenellated roo",
+          "ok": true,
+          "pos": 1148
+        }
+      ],
+      "words": 38
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "Penelope’s elfin face scrunched up with something halfway between mortification and relief, as if she were about to conf",
+          "ok": true,
+          "pos": 2314
+        }
+      ],
+      "words": 40
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "Penelope moved closer and traced her fingers along the beveled edge of the dressing table. “Ash said he knew the name of",
+          "ok": true,
+          "pos": 3825
+        }
+      ],
+      "words": 67
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "Everything wore on Mrs. Watson, but the worst—the worst had not been anything terrible. To the contrary, the worst had b",
+          "ok": true,
+          "pos": 5813
+        }
+      ],
+      "words": 35
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "The proof of Justina’s sincerity arrived shortly before dinner, a seven-piece diamond parure: a triple-tier necklace the",
+          "ok": true,
+          "pos": 7462
+        }
+      ],
+      "words": 37
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "She flipped the necklace around, found the mechanism, released a whole central section, and pinned it on Penelope as a h",
+          "ok": true,
+          "pos": 8418
+        }
+      ],
+      "words": 47
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "But between those two trips, I was in London on my own and it was during that time that I, or Sherlock Holmes, rather, r",
+          "ok": true,
+          "pos": 10393
+        }
+      ],
+      "words": 60
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "So I broke into their minimally staffed London town house instead. And when I did that, I found the typewriter on which ",
+          "ok": true,
+          "pos": 13273
+        }
+      ],
+      "words": 27
+    },
+    {
+      "block": "原句9",
+      "no": 9,
+      "segments": [
+        {
+          "text": "Lord Ingram glanced toward Miss Charlotte, who said, after a spoonful of soup, “Ma’am, I have not yet told you everythin",
+          "ok": true,
+          "pos": 15824
+        }
+      ],
+      "words": 21
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 39,
+        "关键词": 14,
+        "为什么这样写": 99,
+        "读者视角提示": 34
+      },
+      "cjk_ratio": {
+        "中文理解": 0.51,
+        "关键词": 0.23,
+        "为什么这样写": 0.68,
+        "读者视角提示": 0.87
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 49,
+        "关键词": 13,
+        "为什么这样写": 77,
+        "读者视角提示": 36
+      },
+      "cjk_ratio": {
+        "中文理解": 0.54,
+        "关键词": 0.19,
+        "为什么这样写": 0.4,
+        "读者视角提示": 0.65
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 71,
+        "关键词": 16,
+        "为什么这样写": 101,
+        "读者视角提示": 43
+      },
+      "cjk_ratio": {
+        "中文理解": 0.62,
+        "关键词": 0.22,
+        "为什么这样写": 0.75,
+        "读者视角提示": 0.67
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 56,
+        "关键词": 18,
+        "为什么这样写": 91,
+        "读者视角提示": 40
+      },
+      "cjk_ratio": {
+        "中文理解": 0.7,
+        "关键词": 0.22,
+        "为什么这样写": 0.71,
+        "读者视角提示": 0.77
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 59,
+        "关键词": 11,
+        "为什么这样写": 86,
+        "读者视角提示": 24
+      },
+      "cjk_ratio": {
+        "中文理解": 0.77,
+        "关键词": 0.17,
+        "为什么这样写": 0.55,
+        "读者视角提示": 0.63
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 61,
+        "关键词": 11,
+        "为什么这样写": 85,
+        "读者视角提示": 40
+      },
+      "cjk_ratio": {
+        "中文理解": 0.69,
+        "关键词": 0.14,
+        "为什么这样写": 0.54,
+        "读者视角提示": 0.85
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 68,
+        "关键词": 16,
+        "为什么这样写": 73,
+        "读者视角提示": 41
+      },
+      "cjk_ratio": {
+        "中文理解": 0.54,
+        "关键词": 0.18,
+        "为什么这样写": 0.37,
+        "读者视角提示": 0.56
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 37,
+        "关键词": 14,
+        "为什么这样写": 79,
+        "读者视角提示": 33
+      },
+      "cjk_ratio": {
+        "中文理解": 0.93,
+        "关键词": 0.18,
+        "为什么这样写": 0.52,
+        "读者视角提示": 0.85
+      }
+    },
+    {
+      "block": "原句9",
+      "cjk": {
+        "中文理解": 25,
+        "关键词": 16,
+        "为什么这样写": 78,
+        "读者视角提示": 40
+      },
+      "cjk_ratio": {
+        "中文理解": 0.45,
+        "关键词": 0.2,
+        "为什么这样写": 0.57,
+        "读者视角提示": 0.75
+      }
+    }
+  ],
+  "form": {
+    "h1": "03. Chapter Two",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 9,
+    "block_median": 10.0,
+    "block_range": [
+      8,
+      13
+    ],
+    "profile": "mystery-thriller",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 9,
+    "quote_long": 0,
+    "segments": 9,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 2812,
+    "block_target": [
+      5,
+      9
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 31 章中位 10、最高 13（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

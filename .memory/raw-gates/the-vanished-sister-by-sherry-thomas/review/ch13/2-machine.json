@@ -1,0 +1,322 @@
+{
+  "chapter": 13,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/mystery-thriller/the-vanished-sister-by-sherry-thomas/ch13 chapter twelve.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/mystery-thriller/the-vanished-sister-by-sherry-thomas/text/ch13_chapter_twelve.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "The spot, had it been a grave site, would have been large enough for two coffins to be placed side by side. The filled p",
+          "ok": true,
+          "pos": 2394
+        }
+      ],
+      "words": 57
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "Mrs. Albright sported a large and very beautiful handkerchief today. Bear in mind that anything I consider beautiful wou",
+          "ok": true,
+          "pos": 3315
+        }
+      ],
+      "words": 68
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "And the cameo brooch she wore is also more expensive than it looks. It’s carved from sardonyx shell, for one thing, and ",
+          "ok": true,
+          "pos": 3835
+        }
+      ],
+      "words": 49
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "A mysterious drowning was a police matter. A lady leaving her privileged existence behind, however incomprehensible the ",
+          "ok": true,
+          "pos": 4391
+        }
+      ],
+      "words": 28
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "The gold-filigree bracelet that he disdained would have made many a poorer man’s wife weep with joy. But he was not wron",
+          "ok": true,
+          "pos": 5847
+        }
+      ],
+      "words": 36
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "I would like to see the body, too, Inspector. Dawkins has been with my mother only in the past two years, but I’ve been ",
+          "ok": true,
+          "pos": 7149
+        }
+      ],
+      "words": 29
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "Sir, this is not Mrs. Carstairs. Her hairline is square and extremely neat. This woman’s is anything but. And I dare say",
+          "ok": true,
+          "pos": 8766
+        }
+      ],
+      "words": 48
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "My husband was a wastrel who had squandered his inheritance and we had to live off my dowry. So I was the one, essential",
+          "ok": true,
+          "pos": 12862
+        }
+      ],
+      "words": 53
+    },
+    {
+      "block": "原句9",
+      "no": 9,
+      "segments": [
+        {
+          "text": "Charlie is five years younger, but Reggie and I are the same age. We were constant companions as children and today I st",
+          "ok": true,
+          "pos": 13311
+        }
+      ],
+      "words": 39
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 68,
+        "关键词": 12,
+        "为什么这样写": 71,
+        "读者视角提示": 39
+      },
+      "cjk_ratio": {
+        "中文理解": 0.93,
+        "关键词": 0.19,
+        "为什么这样写": 0.52,
+        "读者视角提示": 0.85
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 84,
+        "关键词": 18,
+        "为什么这样写": 74,
+        "读者视角提示": 36
+      },
+      "cjk_ratio": {
+        "中文理解": 0.81,
+        "关键词": 0.25,
+        "为什么这样写": 0.48,
+        "读者视角提示": 0.55
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 56,
+        "关键词": 31,
+        "为什么这样写": 73,
+        "读者视角提示": 30
+      },
+      "cjk_ratio": {
+        "中文理解": 0.64,
+        "关键词": 0.34,
+        "为什么这样写": 0.45,
+        "读者视角提示": 0.64
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 46,
+        "关键词": 17,
+        "为什么这样写": 76,
+        "读者视角提示": 38
+      },
+      "cjk_ratio": {
+        "中文理解": 0.88,
+        "关键词": 0.19,
+        "为什么这样写": 0.63,
+        "读者视角提示": 0.86
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 51,
+        "关键词": 16,
+        "为什么这样写": 69,
+        "读者视角提示": 32
+      },
+      "cjk_ratio": {
+        "中文理解": 0.71,
+        "关键词": 0.21,
+        "为什么这样写": 0.44,
+        "读者视角提示": 0.73
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 28,
+        "关键词": 12,
+        "为什么这样写": 69,
+        "读者视角提示": 44
+      },
+      "cjk_ratio": {
+        "中文理解": 0.68,
+        "关键词": 0.17,
+        "为什么这样写": 0.57,
+        "读者视角提示": 0.79
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 65,
+        "关键词": 12,
+        "为什么这样写": 87,
+        "读者视角提示": 46
+      },
+      "cjk_ratio": {
+        "中文理解": 0.62,
+        "关键词": 0.19,
+        "为什么这样写": 0.6,
+        "读者视角提示": 0.77
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 63,
+        "关键词": 13,
+        "为什么这样写": 99,
+        "读者视角提示": 47
+      },
+      "cjk_ratio": {
+        "中文理解": 0.9,
+        "关键词": 0.21,
+        "为什么这样写": 0.56,
+        "读者视角提示": 0.7
+      }
+    },
+    {
+      "block": "原句9",
+      "cjk": {
+        "中文理解": 46,
+        "关键词": 17,
+        "为什么这样写": 67,
+        "读者视角提示": 38
+      },
+      "cjk_ratio": {
+        "中文理解": 0.72,
+        "关键词": 0.22,
+        "为什么这样写": 0.47,
+        "读者视角提示": 0.59
+      }
+    }
+  ],
+  "form": {
+    "h1": "13. Chapter Twelve",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 9,
+    "block_median": 10.0,
+    "block_range": [
+      8,
+      13
+    ],
+    "profile": "mystery-thriller",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 9,
+    "quote_long": 0,
+    "segments": 9,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 2460,
+    "block_target": [
+      4,
+      8
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 31 章中位 10、最高 13（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

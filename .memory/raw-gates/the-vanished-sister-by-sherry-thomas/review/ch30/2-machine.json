@@ -1,0 +1,349 @@
+{
+  "chapter": 30,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/mystery-thriller/the-vanished-sister-by-sherry-thomas/ch30 chapter twenty-nine.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/mystery-thriller/the-vanished-sister-by-sherry-thomas/text/ch30_chapter_twenty_nine.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "She had changed, thought Charlotte. When she was younger, such a trip would have met her definition of torment. Now? Now",
+          "ok": true,
+          "pos": 4656
+        }
+      ],
+      "words": 25
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "She could not tell that the masonry had been put in place by a complete novice. This was the sort of solid construction ",
+          "ok": true,
+          "pos": 5446
+        }
+      ],
+      "words": 43
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "Was this what one got when one was willing to kill for happiness",
+          "ok": true,
+          "pos": 6708
+        }
+      ],
+      "words": 13
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "But Mrs. Watson could see, from the hatch, that there was nothing in the cramped space underneath. No skeletons, or any ",
+          "ok": true,
+          "pos": 8313
+        }
+      ],
+      "words": 37
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "Hollow-eyed, hollow-cheeked, they looked as if they hadn’t eaten in days and were barely able to remain upright",
+          "ok": true,
+          "pos": 9481
+        }
+      ],
+      "words": 18
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "Forgive me. I never meant to harm a hair on her head. And I am leaving to turn myself in",
+          "ok": true,
+          "pos": 10072
+        }
+      ],
+      "words": 20
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "No, it was my fault,” said Rebecca, standing entirely in the shadow of a hornbeam. She was still marvelously tall and pr",
+          "ok": true,
+          "pos": 10162
+        }
+      ],
+      "words": 44
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "How could this harmless boy be the one responsible for Justina’s death—and not her husband who had made her into a twist",
+          "ok": true,
+          "pos": 10492
+        }
+      ],
+      "words": 36
+    },
+    {
+      "block": "原句9",
+      "no": 9,
+      "segments": [
+        {
+          "text": "He reached out a hand to his father. But Everett Carstairs stumbled back, one step, then another. “I thought,” he murmur",
+          "ok": true,
+          "pos": 10805
+        }
+      ],
+      "words": 48
+    },
+    {
+      "block": "原句10",
+      "no": 10,
+      "segments": [
+        {
+          "text": "I straightened my arm and fired off to my right. I meant to do that and to tell her, ‘See, I used it.’ But the bullet ri",
+          "ok": true,
+          "pos": 19169
+        }
+      ],
+      "words": 31
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 33,
+        "关键词": 9,
+        "为什么这样写": 66,
+        "读者视角提示": 30
+      },
+      "cjk_ratio": {
+        "中文理解": 0.66,
+        "关键词": 0.19,
+        "为什么这样写": 0.42,
+        "读者视角提示": 0.57
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 49,
+        "关键词": 15,
+        "为什么这样写": 46,
+        "读者视角提示": 34
+      },
+      "cjk_ratio": {
+        "中文理解": 0.94,
+        "关键词": 0.19,
+        "为什么这样写": 0.34,
+        "读者视角提示": 0.77
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 19,
+        "关键词": 6,
+        "为什么这样写": 61,
+        "读者视角提示": 28
+      },
+      "cjk_ratio": {
+        "中文理解": 0.9,
+        "关键词": 0.15,
+        "为什么这样写": 0.8,
+        "读者视角提示": 0.6
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 50,
+        "关键词": 11,
+        "为什么这样写": 60,
+        "读者视角提示": 51
+      },
+      "cjk_ratio": {
+        "中文理解": 0.78,
+        "关键词": 0.18,
+        "为什么这样写": 0.36,
+        "读者视角提示": 0.78
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 26,
+        "关键词": 16,
+        "为什么这样写": 52,
+        "读者视角提示": 33
+      },
+      "cjk_ratio": {
+        "中文理解": 0.87,
+        "关键词": 0.21,
+        "为什么这样写": 0.35,
+        "读者视角提示": 0.89
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 22,
+        "关键词": 10,
+        "为什么这样写": 55,
+        "读者视角提示": 33
+      },
+      "cjk_ratio": {
+        "中文理解": 0.88,
+        "关键词": 0.16,
+        "为什么这样写": 0.44,
+        "读者视角提示": 0.72
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 61,
+        "关键词": 18,
+        "为什么这样写": 55,
+        "读者视角提示": 33
+      },
+      "cjk_ratio": {
+        "中文理解": 0.74,
+        "关键词": 0.25,
+        "为什么这样写": 0.41,
+        "读者视角提示": 0.67
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 49,
+        "关键词": 14,
+        "为什么这样写": 53,
+        "读者视角提示": 39
+      },
+      "cjk_ratio": {
+        "中文理解": 0.8,
+        "关键词": 0.19,
+        "为什么这样写": 0.38,
+        "读者视角提示": 0.59
+      }
+    },
+    {
+      "block": "原句9",
+      "cjk": {
+        "中文理解": 58,
+        "关键词": 16,
+        "为什么这样写": 59,
+        "读者视角提示": 32
+      },
+      "cjk_ratio": {
+        "中文理解": 0.54,
+        "关键词": 0.19,
+        "为什么这样写": 0.38,
+        "读者视角提示": 0.74
+      }
+    },
+    {
+      "block": "原句10",
+      "cjk": {
+        "中文理解": 37,
+        "关键词": 8,
+        "为什么这样写": 64,
+        "读者视角提示": 44
+      },
+      "cjk_ratio": {
+        "中文理解": 0.77,
+        "关键词": 0.12,
+        "为什么这样写": 0.34,
+        "读者视角提示": 0.86
+      }
+    }
+  ],
+  "form": {
+    "h1": "30. Chapter Twenty-Nine",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 10,
+    "block_median": 10.0,
+    "block_range": [
+      8,
+      13
+    ],
+    "profile": "mystery-thriller",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 10,
+    "quote_long": 0,
+    "segments": 10,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 3534,
+    "block_target": [
+      6,
+      11
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 31 章中位 10、最高 13（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

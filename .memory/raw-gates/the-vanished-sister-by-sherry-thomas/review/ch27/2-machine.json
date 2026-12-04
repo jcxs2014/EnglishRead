@@ -1,0 +1,300 @@
+{
+  "chapter": 27,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/mystery-thriller/the-vanished-sister-by-sherry-thomas/ch27 chapter twenty-six.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/mystery-thriller/the-vanished-sister-by-sherry-thomas/text/ch27_chapter_twenty_six.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "At least he didn’t appear to suspect that he was being actively surveilled—or he wouldn’t have returned to the same hote",
+          "ok": true,
+          "pos": 804
+        }
+      ],
+      "words": 21
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "Did she ever think about the husband she poisoned? Or did she look upon her work and believe that Reverend Robinson had ",
+          "ok": true,
+          "pos": 5656
+        }
+      ],
+      "words": 34
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "And how did Everett Carstairs deal with this murderous aspect in his wife? When had he learned? Was that why he always w",
+          "ok": true,
+          "pos": 5952
+        }
+      ],
+      "words": 52
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "The longer I loitered outside that villa, the more",
+          "ok": true,
+          "pos": 8866
+        },
+        {
+          "text": "ominous everything seemed. But as this is an official investigation, I did not want to knock on the door—or break and en",
+          "ok": true,
+          "pos": 8917
+        }
+      ],
+      "words": 35
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "Treadles knocked. When he received no response, he knocked harder. Still nothing. Reflexively he tried the door handle. ",
+          "ok": true,
+          "pos": 9916
+        }
+      ],
+      "words": 21
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "Through the opening of the door, he could see part of an upholstered armchair. Was that a honey-colored skirt extending ",
+          "ok": true,
+          "pos": 10776
+        }
+      ],
+      "words": 26
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "The skirt, elegantly ruffled, was on a woman who also wore a white blouse with puffed sleeves. The blouse was stained wi",
+          "ok": true,
+          "pos": 11055
+        }
+      ],
+      "words": 23
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "Mrs. Carstairs, dead from a bullet to the temple",
+          "ok": true,
+          "pos": 11185
+        }
+      ],
+      "words": 9
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 29,
+        "关键词": 14,
+        "为什么这样写": 80,
+        "读者视角提示": 38
+      },
+      "cjk_ratio": {
+        "中文理解": 0.91,
+        "关键词": 0.19,
+        "为什么这样写": 0.54,
+        "读者视角提示": 0.75
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 51,
+        "关键词": 16,
+        "为什么这样写": 75,
+        "读者视角提示": 39
+      },
+      "cjk_ratio": {
+        "中文理解": 0.71,
+        "关键词": 0.24,
+        "为什么这样写": 0.44,
+        "读者视角提示": 0.62
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 69,
+        "关键词": 20,
+        "为什么这样写": 83,
+        "读者视角提示": 40
+      },
+      "cjk_ratio": {
+        "中文理解": 0.56,
+        "关键词": 0.22,
+        "为什么这样写": 0.55,
+        "读者视角提示": 0.75
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 44,
+        "关键词": 15,
+        "为什么这样写": 55,
+        "读者视角提示": 29
+      },
+      "cjk_ratio": {
+        "中文理解": 0.83,
+        "关键词": 0.19,
+        "为什么这样写": 0.38,
+        "读者视角提示": 0.91
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 29,
+        "关键词": 12,
+        "为什么这样写": 75,
+        "读者视角提示": 39
+      },
+      "cjk_ratio": {
+        "中文理解": 0.67,
+        "关键词": 0.17,
+        "为什么这样写": 0.54,
+        "读者视角提示": 0.89
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 37,
+        "关键词": 14,
+        "为什么这样写": 71,
+        "读者视角提示": 28
+      },
+      "cjk_ratio": {
+        "中文理解": 0.9,
+        "关键词": 0.17,
+        "为什么这样写": 0.54,
+        "读者视角提示": 0.7
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 38,
+        "关键词": 11,
+        "为什么这样写": 65,
+        "读者视角提示": 33
+      },
+      "cjk_ratio": {
+        "中文理解": 0.9,
+        "关键词": 0.15,
+        "为什么这样写": 0.52,
+        "读者视角提示": 0.77
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 10,
+        "关键词": 7,
+        "为什么这样写": 81,
+        "读者视角提示": 42
+      },
+      "cjk_ratio": {
+        "中文理解": 0.4,
+        "关键词": 0.19,
+        "为什么这样写": 0.66,
+        "读者视角提示": 0.76
+      }
+    }
+  ],
+  "form": {
+    "h1": "27. Chapter Twenty-Six",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 8,
+    "block_median": 10.0,
+    "block_range": [
+      8,
+      13
+    ],
+    "profile": "mystery-thriller",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 8,
+    "quote_long": 0,
+    "segments": 9,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 1944,
+    "block_target": [
+      4,
+      6
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 31 章中位 10、最高 13（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

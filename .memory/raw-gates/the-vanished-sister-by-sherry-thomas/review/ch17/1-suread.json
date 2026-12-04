@@ -1,0 +1,67 @@
+{
+ "book": "the-vanished-sister-by-sherry-thomas",
+ "chapter": "ch17",
+ "text": "notes/books/mystery-thriller/the-vanished-sister-by-sherry-thomas/text/ch17_chapter_sixteen.txt",
+ "facts": [
+  {
+   "fact": "Charlotte 解释“Cherchez l’homme”：她见过自己的母亲为极有魅力的男人不顾一切。",
+   "anchor": "throw caution to the wind",
+   "start": 1058,
+   "end": 1083
+  },
+  {
+   "fact": "Mrs. Whitehill 房中的一只红漆盒在她离家后失踪，盒子一直上锁。",
+   "anchor": "red-lacquered box",
+   "start": 5280,
+   "end": 5297
+  },
+  {
+   "fact": "偷信者留下一个空白信封，上面压着同一块镇纸，管家直到拂晓除尘才发现信被调包。",
+   "anchor": "left a blank envelope",
+   "start": 3604,
+   "end": 3625
+  },
+  {
+   "fact": "管家承认后园有梯子，窃贼可能从楼上盥洗室窗户爬入。",
+   "anchor": "we even had a ladder in the garden",
+   "start": 4480,
+   "end": 4514
+  },
+  {
+   "fact": "医生半夜出诊归来，在离 Boxton 一英里处遇到一个骑马离开的人。",
+   "anchor": "encountered a rider who was leaving",
+   "start": 10327,
+   "end": 10362
+  },
+  {
+   "fact": "管家说那晚头痛服了鸦片酊，睡得很沉，没听见任何动静。",
+   "anchor": "dram of laudanum",
+   "start": 11999,
+   "end": 12015
+  },
+  {
+   "fact": "律师处有一封 Mrs. Whitehill 留给儿子、要在遗嘱宣读后交付的密封信。",
+   "anchor": "signed and sealed letter",
+   "start": 14717,
+   "end": 14741
+  },
+  {
+   "fact": "Miss Osmond 说 Mrs. Whitehill 在她母亲去世前两天来探访。",
+   "anchor": "two days before my mother passed away",
+   "start": 16330,
+   "end": 16367
+  },
+  {
+   "fact": "Mrs. Osmond 临终前说：“有些事只能托付给某些人，不能给别人。”",
+   "anchor": "Certain things you entrust",
+   "start": 18953,
+   "end": 18979
+  },
+  {
+   "fact": "Miss Osmond 惊觉：她们来查 Mrs. Whitehill 之死，是否与母亲临终的请求有关。",
+   "anchor": "has something to do with the request",
+   "start": 19625,
+   "end": 19661
+  }
+ ]
+}

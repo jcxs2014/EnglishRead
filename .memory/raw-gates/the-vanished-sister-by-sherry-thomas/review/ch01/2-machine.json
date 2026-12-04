@@ -1,0 +1,295 @@
+{
+  "chapter": 1,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/mystery-thriller/the-vanished-sister-by-sherry-thomas/ch01 prologue.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/mystery-thriller/the-vanished-sister-by-sherry-thomas/text/ch01_prologue.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "In the antique bassinet, baby Penelope slept under a Honiton lace–trimmed blanket, her lips slightly apart, her cheeks r",
+          "ok": true,
+          "pos": 14
+        }
+      ],
+      "words": 21
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "She, not the greatest musical theater actress, had gone on to an enviable career as a demi-mondaine. And now, His Grace ",
+          "ok": true,
+          "pos": 332
+        }
+      ],
+      "words": 46
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "But this opportunity, as all opportunities did, came with a cost: Penelope would not be there. She and her nanny would l",
+          "ok": true,
+          "pos": 601
+        }
+      ],
+      "words": 44
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "Justina had not indulged in hysterics when she learned that her little sister intended to try her luck onstage. Instead ",
+          "ok": true,
+          "pos": 2013
+        }
+      ],
+      "words": 39
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "Her father held one of the greatest hereditary titles in the country, her half brothers were highborn, the eldest a futu",
+          "ok": true,
+          "pos": 6793
+        }
+      ],
+      "words": 48
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "He asked me to remind you that your happiness and security—as well as Penelope’s—rests on the flimsy foundation of a man",
+          "ok": true,
+          "pos": 11120
+        }
+      ],
+      "words": 30
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "Maybe Mr. Everett Carstairs of Noble House was just the sort to be bothered by the thought of an illegitimate niece. But",
+          "ok": true,
+          "pos": 12870
+        }
+      ],
+      "words": 47
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "I’m coming!” She permitted herself to say it for the very last time. “My love, Mamma is coming",
+          "ok": true,
+          "pos": 13603
+        }
+      ],
+      "words": 18
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 37,
+        "关键词": 20,
+        "为什么这样写": 119,
+        "读者视角提示": 63
+      },
+      "cjk_ratio": {
+        "中文理解": 0.65,
+        "关键词": 0.19,
+        "为什么这样写": 0.79,
+        "读者视角提示": 0.88
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 64,
+        "关键词": 32,
+        "为什么这样写": 121,
+        "读者视角提示": 39
+      },
+      "cjk_ratio": {
+        "中文理解": 0.54,
+        "关键词": 0.28,
+        "为什么这样写": 0.66,
+        "读者视角提示": 0.7
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 48,
+        "关键词": 15,
+        "为什么这样写": 80,
+        "读者视角提示": 58
+      },
+      "cjk_ratio": {
+        "中文理解": 0.73,
+        "关键词": 0.19,
+        "为什么这样写": 0.51,
+        "读者视角提示": 0.78
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 47,
+        "关键词": 22,
+        "为什么这样写": 104,
+        "读者视角提示": 54
+      },
+      "cjk_ratio": {
+        "中文理解": 0.8,
+        "关键词": 0.2,
+        "为什么这样写": 0.59,
+        "读者视角提示": 0.78
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 70,
+        "关键词": 16,
+        "为什么这样写": 114,
+        "读者视角提示": 43
+      },
+      "cjk_ratio": {
+        "中文理解": 0.79,
+        "关键词": 0.19,
+        "为什么这样写": 0.66,
+        "读者视角提示": 0.62
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 43,
+        "关键词": 12,
+        "为什么这样写": 107,
+        "读者视角提示": 41
+      },
+      "cjk_ratio": {
+        "中文理解": 0.72,
+        "关键词": 0.18,
+        "为什么这样写": 0.63,
+        "读者视角提示": 0.68
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 53,
+        "关键词": 23,
+        "为什么这样写": 115,
+        "读者视角提示": 46
+      },
+      "cjk_ratio": {
+        "中文理解": 0.65,
+        "关键词": 0.2,
+        "为什么这样写": 0.64,
+        "读者视角提示": 0.73
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 20,
+        "关键词": 10,
+        "为什么这样写": 106,
+        "读者视角提示": 44
+      },
+      "cjk_ratio": {
+        "中文理解": 0.61,
+        "关键词": 0.16,
+        "为什么这样写": 0.6,
+        "读者视角提示": 0.79
+      }
+    }
+  ],
+  "form": {
+    "h1": "01. Prologue",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 8,
+    "block_median": 10.0,
+    "block_range": [
+      8,
+      13
+    ],
+    "profile": "mystery-thriller",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 8,
+    "quote_long": 0,
+    "segments": 8,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 2410,
+    "block_target": [
+      4,
+      8
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 31 章中位 10、最高 13（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

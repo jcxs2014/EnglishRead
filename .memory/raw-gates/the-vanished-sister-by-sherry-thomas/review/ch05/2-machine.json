@@ -1,0 +1,295 @@
+{
+  "chapter": 5,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/mystery-thriller/the-vanished-sister-by-sherry-thomas/ch05 chapter four.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/mystery-thriller/the-vanished-sister-by-sherry-thomas/text/ch05_chapter_four.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "Despite Livia’s wariness, she failed to perceive High Burrow as outright sinister. She found Gothic revival houses ridic",
+          "ok": true,
+          "pos": 2393
+        }
+      ],
+      "words": 54
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "She tried to remind herself that this man voluntarily espoused the former Justina Redmayne, that he was at least incapab",
+          "ok": true,
+          "pos": 4879
+        }
+      ],
+      "words": 61
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "She does not make me feel embraced, but she is exceptionally regal without being overbearing, and her smiles convey warm",
+          "ok": true,
+          "pos": 7155
+        }
+      ],
+      "words": 67
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "Mrs. Wellesley, Mrs. Carstairs’s daughter from her first marriage, is not as beautiful as her mother, but prepossessing ",
+          "ok": true,
+          "pos": 8581
+        }
+      ],
+      "words": 70
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "The solid backing on the shelf that separated the reading nook from the rest of the library made it impossible to see bu",
+          "ok": true,
+          "pos": 10230
+        }
+      ],
+      "words": 68
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "I heard tiny clinks and scratches. By the time I realized the person was picking a lock, a drawer slid open. It closed a",
+          "ok": true,
+          "pos": 10857
+        }
+      ],
+      "words": 30
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "She did not look unwell to me, but unhappy. You know that empty-eyed look. When she smiled, the corners of her lips felt",
+          "ok": true,
+          "pos": 12083
+        }
+      ],
+      "words": 36
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "Perhaps I’m getting suspicious over nothing, but quarter past five seems remarkably early to be returning from a morning",
+          "ok": true,
+          "pos": 12900
+        }
+      ],
+      "words": 23
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 76,
+        "关键词": 19,
+        "为什么这样写": 77,
+        "读者视角提示": 33
+      },
+      "cjk_ratio": {
+        "中文理解": 0.75,
+        "关键词": 0.22,
+        "为什么这样写": 0.45,
+        "读者视角提示": 0.85
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 67,
+        "关键词": 17,
+        "为什么这样写": 87,
+        "读者视角提示": 33
+      },
+      "cjk_ratio": {
+        "中文理解": 0.64,
+        "关键词": 0.24,
+        "为什么这样写": 0.56,
+        "读者视角提示": 0.63
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 92,
+        "关键词": 21,
+        "为什么这样写": 78,
+        "读者视角提示": 36
+      },
+      "cjk_ratio": {
+        "中文理解": 0.79,
+        "关键词": 0.28,
+        "为什么这样写": 0.45,
+        "读者视角提示": 0.59
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 92,
+        "关键词": 26,
+        "为什么这样写": 86,
+        "读者视角提示": 42
+      },
+      "cjk_ratio": {
+        "中文理解": 0.67,
+        "关键词": 0.31,
+        "为什么这样写": 0.65,
+        "读者视角提示": 0.82
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 81,
+        "关键词": 23,
+        "为什么这样写": 71,
+        "读者视角提示": 36
+      },
+      "cjk_ratio": {
+        "中文理解": 0.51,
+        "关键词": 0.24,
+        "为什么这样写": 0.49,
+        "读者视角提示": 0.71
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 43,
+        "关键词": 10,
+        "为什么这样写": 61,
+        "读者视角提示": 43
+      },
+      "cjk_ratio": {
+        "中文理解": 0.9,
+        "关键词": 0.16,
+        "为什么这样写": 0.43,
+        "读者视角提示": 0.75
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 54,
+        "关键词": 15,
+        "为什么这样写": 61,
+        "读者视角提示": 35
+      },
+      "cjk_ratio": {
+        "中文理解": 0.89,
+        "关键词": 0.23,
+        "为什么这样写": 0.36,
+        "读者视角提示": 0.65
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 32,
+        "关键词": 13,
+        "为什么这样写": 69,
+        "读者视角提示": 34
+      },
+      "cjk_ratio": {
+        "中文理解": 0.89,
+        "关键词": 0.17,
+        "为什么这样写": 0.43,
+        "读者视角提示": 0.77
+      }
+    }
+  ],
+  "form": {
+    "h1": "05. Chapter Four",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 8,
+    "block_median": 10.0,
+    "block_range": [
+      8,
+      13
+    ],
+    "profile": "mystery-thriller",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 8,
+    "quote_long": 0,
+    "segments": 8,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 2256,
+    "block_target": [
+      4,
+      7
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 31 章中位 10、最高 13（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

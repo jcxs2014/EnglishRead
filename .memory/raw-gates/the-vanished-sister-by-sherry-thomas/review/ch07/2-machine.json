@@ -1,0 +1,403 @@
+{
+  "chapter": 7,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/mystery-thriller/the-vanished-sister-by-sherry-thomas/ch07 chapter six.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/mystery-thriller/the-vanished-sister-by-sherry-thomas/text/ch07_chapter_six.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "You are correct that it’s not a sewing kit. But its discovery should bolster the view that there was once a Roman fort i",
+          "ok": true,
+          "pos": 3390
+        }
+      ],
+      "words": 65
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "I wish you were the kind of man who listened when his wife spoke. I wish I hadn’t seen your arrival in Birmingham as a s",
+          "ok": true,
+          "pos": 5548
+        }
+      ],
+      "words": 58
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "You see why I worry, Charlotte? Our dear Mrs. Watson doesn’t hold a grudge very well. The more time she spends near Mrs.",
+          "ok": true,
+          "pos": 7729
+        }
+      ],
+      "words": 39
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "Lord Ingram made quick work of the locks. The two desk drawers contained only blank stationery, new pen nibs, and the so",
+          "ok": true,
+          "pos": 8550
+        }
+      ],
+      "words": 40
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "Four ribbons, each with a different set of motifs,” she said after a while. “And each motif with twenty-three small desi",
+          "ok": true,
+          "pos": 17379
+        }
+      ],
+      "words": 34
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "But I wondered whether the twenty-three designs in each motif didn’t represent the letters of the alphabet, minus, say, ",
+          "ok": true,
+          "pos": 17699
+        }
+      ],
+      "words": 23
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "It’s crossed my mind that perhaps the husband knows of Justina Carstairs’s association with Moriarty and that this is hi",
+          "ok": true,
+          "pos": 18700
+        }
+      ],
+      "words": 30
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "At the end of his song, Mrs. Watson was startled to realize that she hadn’t been thinking of Justina, Miss Charlotte, or",
+          "ok": true,
+          "pos": 22703
+        }
+      ],
+      "words": 80
+    },
+    {
+      "block": "原句9",
+      "no": 9,
+      "segments": [
+        {
+          "text": "My husband never adored me a single day of his life. He’d only ever been devoted to Mrs. Albright, dear Cousin Maggie",
+          "ok": true,
+          "pos": 26488
+        }
+      ],
+      "words": 22
+    },
+    {
+      "block": "原句10",
+      "no": 10,
+      "segments": [
+        {
+          "text": "It doesn’t matter that the light is but a reflection. It doesn’t even matter that he knows it is but a reflection. Men h",
+          "ok": true,
+          "pos": 27273
+        }
+      ],
+      "words": 39
+    },
+    {
+      "block": "原句11",
+      "no": 11,
+      "segments": [
+        {
+          "text": "Oh, Jo. Dear little Jo. You haven’t changed at all.” Justina paused, as if she didn’t know what to say—or as if she did ",
+          "ok": true,
+          "pos": 29014
+        }
+      ],
+      "words": 65
+    },
+    {
+      "block": "原句12",
+      "no": 12,
+      "segments": [
+        {
+          "text": "Good night, Jo. I don’t plan on seeing you off tomorrow, so let this be our good-bye. Thank you for accepting my invitat",
+          "ok": true,
+          "pos": 30092
+        }
+      ],
+      "words": 35
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 87,
+        "关键词": 15,
+        "为什么这样写": 96,
+        "读者视角提示": 54
+      },
+      "cjk_ratio": {
+        "中文理解": 0.87,
+        "关键词": 0.2,
+        "为什么这样写": 0.62,
+        "读者视角提示": 0.87
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 80,
+        "关键词": 15,
+        "为什么这样写": 95,
+        "读者视角提示": 47
+      },
+      "cjk_ratio": {
+        "中文理解": 0.92,
+        "关键词": 0.2,
+        "为什么这样写": 0.66,
+        "读者视角提示": 0.77
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 44,
+        "关键词": 10,
+        "为什么这样写": 74,
+        "读者视角提示": 33
+      },
+      "cjk_ratio": {
+        "中文理解": 0.54,
+        "关键词": 0.19,
+        "为什么这样写": 0.46,
+        "读者视角提示": 0.75
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 51,
+        "关键词": 18,
+        "为什么这样写": 73,
+        "读者视角提示": 37
+      },
+      "cjk_ratio": {
+        "中文理解": 0.76,
+        "关键词": 0.19,
+        "为什么这样写": 0.54,
+        "读者视角提示": 0.67
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 53,
+        "关键词": 13,
+        "为什么这样写": 70,
+        "读者视角提示": 35
+      },
+      "cjk_ratio": {
+        "中文理解": 0.79,
+        "关键词": 0.21,
+        "为什么这样写": 0.5,
+        "读者视角提示": 0.9
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 33,
+        "关键词": 7,
+        "为什么这样写": 82,
+        "读者视角提示": 38
+      },
+      "cjk_ratio": {
+        "中文理解": 0.73,
+        "关键词": 0.16,
+        "为什么这样写": 0.53,
+        "读者视角提示": 0.86
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 38,
+        "关键词": 14,
+        "为什么这样写": 78,
+        "读者视角提示": 41
+      },
+      "cjk_ratio": {
+        "中文理解": 0.57,
+        "关键词": 0.18,
+        "为什么这样写": 0.45,
+        "读者视角提示": 0.79
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 96,
+        "关键词": 16,
+        "为什么这样写": 77,
+        "读者视角提示": 34
+      },
+      "cjk_ratio": {
+        "中文理解": 0.65,
+        "关键词": 0.21,
+        "为什么这样写": 0.49,
+        "读者视角提示": 0.74
+      }
+    },
+    {
+      "block": "原句9",
+      "cjk": {
+        "中文理解": 28,
+        "关键词": 19,
+        "为什么这样写": 75,
+        "读者视角提示": 47
+      },
+      "cjk_ratio": {
+        "中文理解": 0.56,
+        "关键词": 0.22,
+        "为什么这样写": 0.46,
+        "读者视角提示": 0.84
+      }
+    },
+    {
+      "block": "原句10",
+      "cjk": {
+        "中文理解": 46,
+        "关键词": 14,
+        "为什么这样写": 67,
+        "读者视角提示": 36
+      },
+      "cjk_ratio": {
+        "中文理解": 0.88,
+        "关键词": 0.22,
+        "为什么这样写": 0.45,
+        "读者视角提示": 0.77
+      }
+    },
+    {
+      "block": "原句11",
+      "cjk": {
+        "中文理解": 74,
+        "关键词": 14,
+        "为什么这样写": 90,
+        "读者视角提示": 31
+      },
+      "cjk_ratio": {
+        "中文理解": 0.71,
+        "关键词": 0.2,
+        "为什么这样写": 0.65,
+        "读者视角提示": 0.72
+      }
+    },
+    {
+      "block": "原句12",
+      "cjk": {
+        "中文理解": 47,
+        "关键词": 10,
+        "为什么这样写": 73,
+        "读者视角提示": 48
+      },
+      "cjk_ratio": {
+        "中文理解": 0.82,
+        "关键词": 0.18,
+        "为什么这样写": 0.54,
+        "读者视角提示": 0.76
+      }
+    }
+  ],
+  "form": {
+    "h1": "07. Chapter Six",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 12,
+    "block_median": 10.0,
+    "block_range": [
+      8,
+      13
+    ],
+    "profile": "mystery-thriller",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 12,
+    "quote_long": 0,
+    "segments": 12,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 5351,
+    "block_target": [
+      10,
+      15
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 31 章中位 10、最高 13（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

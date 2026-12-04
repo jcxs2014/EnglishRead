@@ -1,0 +1,67 @@
+{
+ "book": "the-vanished-sister-by-sherry-thomas",
+ "chapter": "ch28",
+ "text": "notes/books/mystery-thriller/the-vanished-sister-by-sherry-thomas/text/ch28_chapter_twenty_seven.txt",
+ "facts": [
+  {
+   "fact": "Noble House 的花园从英式变为法式，门口立着棋子造型的巨型修剪灌木，夜里显得阴森。",
+   "anchor": "formal French one",
+   "start": 1214,
+   "end": 1231
+  },
+  {
+   "fact": "管家 Gables 说他在 Carstairs 家工作近二十年，认为他们是正派雇主，拒绝警方搜查。",
+   "anchor": "nearly twenty years",
+   "start": 2776,
+   "end": 2795
+  },
+  {
+   "fact": "Charlotte 在 Justina 婚纱衬裙上发现白底白线的几何密码刺绣。",
+   "anchor": "geometric codes",
+   "start": 9515,
+   "end": 9530
+  },
+  {
+   "fact": "Charlotte 宣布把衬裙作为证据带走。",
+   "anchor": "taking the petticoat as evidence",
+   "start": 9832,
+   "end": 9864
+  },
+  {
+   "fact": "Treadles 电报：J. Carstairs 在 St. John's Wood 宅中枪身亡，Everett 行踪不明。",
+   "anchor": "shot to death",
+   "start": 10645,
+   "end": 10658
+  },
+  {
+   "fact": "Mrs. Watson 在 Noble House 楼梯上扇了 Everett 一耳光，骂他杀了姐姐。",
+   "anchor": "slapped him so hard",
+   "start": 11823,
+   "end": 11842
+  },
+  {
+   "fact": "Everett 冷冷否认自己伤害过任何人，反指 Mrs. Watson 歇斯底里。",
+   "anchor": "never harmed a single soul",
+   "start": 12211,
+   "end": 12237
+  },
+  {
+   "fact": "Everett 听到妻子死讯后的第一反应：不可能；随后追问谁告诉他们的。",
+   "anchor": "That is not possible",
+   "start": 12810,
+   "end": 12830
+  },
+  {
+   "fact": "Mrs. Watson 掏枪朝天开火，逼停载着 Everett 的出租马车。",
+   "anchor": "fired it into the air",
+   "start": 15024,
+   "end": 15045
+  },
+  {
+   "fact": "Mrs. Watson 对 Everett 说：要么在警方押送下同行，要么别走。",
+   "anchor": "police escort",
+   "start": 15586,
+   "end": 15599
+  }
+ ]
+}

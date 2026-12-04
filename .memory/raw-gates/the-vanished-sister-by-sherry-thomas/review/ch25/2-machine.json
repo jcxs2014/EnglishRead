@@ -1,0 +1,376 @@
+{
+  "chapter": 25,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/mystery-thriller/the-vanished-sister-by-sherry-thomas/ch25 chapter twenty-four.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/mystery-thriller/the-vanished-sister-by-sherry-thomas/text/ch25_chapter_twenty_four.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "In the box I gave into your keeping, there is a letter in the secret compartment that must be—should the worst happen—su",
+          "ok": true,
+          "pos": 1328
+        }
+      ],
+      "words": 56
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "I, Caroline Anne Osmond, née Gramercy, do hereby solemnly avow, under the gaze of the Almighty, that everything I shall ",
+          "ok": true,
+          "pos": 2098
+        }
+      ],
+      "words": 27
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "Mrs. Watson nodded, her stomach clenched as tight as a white-knuckled fist. Surely, Mrs. Osmond’s affair hadn’t been wit",
+          "ok": true,
+          "pos": 2529
+        }
+      ],
+      "words": 21
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "The laboratory found no arsenic in the sample. I laughed at myself. Of course there wouldn’t have been—I’d read too many",
+          "ok": true,
+          "pos": 3790
+        }
+      ],
+      "words": 27
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "Thank goodness Mrs. Robinson—Mrs. Carstairs now—thank goodness she was there. We threw away the coffee, threw away the c",
+          "ok": true,
+          "pos": 5767
+        }
+      ],
+      "words": 32
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "When I last saw Reverend Robinson from the doorway of his sickroom, all the curtains had been drawn to keep out daylight",
+          "ok": true,
+          "pos": 9936
+        }
+      ],
+      "words": 48
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "What would I have seen, had I been a more dutiful cousin and approached his bed? Would I have noticed dilated pupils, th",
+          "ok": true,
+          "pos": 10446
+        }
+      ],
+      "words": 39
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "I asked him no questions. I only helped him feed those letters into the grate. They were so many. So many",
+          "ok": true,
+          "pos": 13052
+        }
+      ],
+      "words": 21
+    },
+    {
+      "block": "原句9",
+      "no": 9,
+      "segments": [
+        {
+          "text": "Before Mrs. Osmond passed away recently, she implored me to make public your culpability in the matter of Reverend Robin",
+          "ok": true,
+          "pos": 17689
+        }
+      ],
+      "words": 53
+    },
+    {
+      "block": "原句10",
+      "no": 10,
+      "segments": [
+        {
+          "text": "I believe three weeks sufficient time for you to make all necessary arrangements. If I do not read your obituary by then",
+          "ok": true,
+          "pos": 18018
+        }
+      ],
+      "words": 41
+    },
+    {
+      "block": "原句11",
+      "no": 11,
+      "segments": [
+        {
+          "text": "Know, however, that should anything happen to me, your crime will be made public and infamy will forever be associated w",
+          "ok": true,
+          "pos": 18490
+        }
+      ],
+      "words": 33
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 87,
+        "关键词": 15,
+        "为什么这样写": 62,
+        "读者视角提示": 35
+      },
+      "cjk_ratio": {
+        "中文理解": 0.89,
+        "关键词": 0.18,
+        "为什么这样写": 0.39,
+        "读者视角提示": 0.74
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 27,
+        "关键词": 17,
+        "为什么这样写": 54,
+        "读者视角提示": 43
+      },
+      "cjk_ratio": {
+        "中文理解": 0.46,
+        "关键词": 0.24,
+        "为什么这样写": 0.35,
+        "读者视角提示": 0.91
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 26,
+        "关键词": 13,
+        "为什么这样写": 66,
+        "读者视角提示": 37
+      },
+      "cjk_ratio": {
+        "中文理解": 0.39,
+        "关键词": 0.2,
+        "为什么这样写": 0.45,
+        "读者视角提示": 0.55
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 38,
+        "关键词": 15,
+        "为什么这样写": 84,
+        "读者视角提示": 26
+      },
+      "cjk_ratio": {
+        "中文理解": 0.86,
+        "关键词": 0.18,
+        "为什么这样写": 0.54,
+        "读者视角提示": 0.81
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 48,
+        "关键词": 13,
+        "为什么这样写": 79,
+        "读者视角提示": 31
+      },
+      "cjk_ratio": {
+        "中文理解": 0.58,
+        "关键词": 0.17,
+        "为什么这样写": 0.37,
+        "读者视角提示": 0.72
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 53,
+        "关键词": 16,
+        "为什么这样写": 68,
+        "读者视角提示": 27
+      },
+      "cjk_ratio": {
+        "中文理解": 0.68,
+        "关键词": 0.19,
+        "为什么这样写": 0.47,
+        "读者视角提示": 0.77
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 58,
+        "关键词": 13,
+        "为什么这样写": 58,
+        "读者视角提示": 38
+      },
+      "cjk_ratio": {
+        "中文理解": 0.89,
+        "关键词": 0.18,
+        "为什么这样写": 0.38,
+        "读者视角提示": 0.58
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 33,
+        "关键词": 10,
+        "为什么这样写": 59,
+        "读者视角提示": 42
+      },
+      "cjk_ratio": {
+        "中文理解": 0.89,
+        "关键词": 0.24,
+        "为什么这样写": 0.34,
+        "读者视角提示": 0.69
+      }
+    },
+    {
+      "block": "原句9",
+      "cjk": {
+        "中文理解": 61,
+        "关键词": 10,
+        "为什么这样写": 60,
+        "读者视角提示": 37
+      },
+      "cjk_ratio": {
+        "中文理解": 0.6,
+        "关键词": 0.15,
+        "为什么这样写": 0.3,
+        "读者视角提示": 0.74
+      }
+    },
+    {
+      "block": "原句10",
+      "cjk": {
+        "中文理解": 57,
+        "关键词": 12,
+        "为什么这样写": 56,
+        "读者视角提示": 35
+      },
+      "cjk_ratio": {
+        "中文理解": 0.79,
+        "关键词": 0.15,
+        "为什么这样写": 0.33,
+        "读者视角提示": 0.56
+      }
+    },
+    {
+      "block": "原句11",
+      "cjk": {
+        "中文理解": 49,
+        "关键词": 12,
+        "为什么这样写": 72,
+        "读者视角提示": 56
+      },
+      "cjk_ratio": {
+        "中文理解": 0.91,
+        "关键词": 0.2,
+        "为什么这样写": 0.42,
+        "读者视角提示": 0.61
+      }
+    }
+  ],
+  "form": {
+    "h1": "25. Chapter Twenty-Four",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 11,
+    "block_median": 10.0,
+    "block_range": [
+      8,
+      13
+    ],
+    "profile": "mystery-thriller",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 11,
+    "quote_long": 0,
+    "segments": 11,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 3494,
+    "block_target": [
+      6,
+      11
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 31 章中位 10、最高 13（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

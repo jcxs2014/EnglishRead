@@ -1,0 +1,61 @@
+{
+ "book": "the-vanished-sister-by-sherry-thomas",
+ "chapter": "ch21",
+ "text": "notes/books/mystery-thriller/the-vanished-sister-by-sherry-thomas/text/ch21_chapter_twenty.txt",
+ "facts": [
+  {
+   "fact": "Emaline 靴尖有泥点；伦敦雨夜刚停，Charlotte 推测她昨夜去过 Broadfield 的旅馆。",
+   "anchor": "mud spots at the toes",
+   "start": 5723,
+   "end": 5744
+  },
+  {
+   "fact": "Charlotte 直接问 Emaline 是否后悔这段婚姻，以此施压。",
+   "anchor": "regret your marriage",
+   "start": 6663,
+   "end": 6683
+  },
+  {
+   "fact": "Charlotte 指出 Broadfield 娶 Emaline 的最大障碍不是她的已婚身份，而是他母亲会拼死反对甚至断绝关系。",
+   "anchor": "opposed his marriage to you",
+   "start": 7238,
+   "end": 7265
+  },
+  {
+   "fact": "Emaline 说 Reginald 的沉默其实是不愿跟她说话，矜持只是心不在焉的伪装。",
+   "anchor": "reserve but a mask",
+   "start": 10312,
+   "end": 10330
+  },
+  {
+   "fact": "Emaline 明白丈夫晚婚是因为他花了很久才放弃 Rebecca Wellesley。",
+   "anchor": "give up on Mrs. Wellesley",
+   "start": 10805,
+   "end": 10830
+  },
+  {
+   "fact": "Reginald 在 Cowes 给她买巧克力，忘了她多次说过自己对巧克力过敏；她由此认定婚姻无法挽回。",
+   "anchor": "allergic to chocolate",
+   "start": 12390,
+   "end": 12411
+  },
+  {
+   "fact": "Emaline 与 Chester 连续三夜在图书室见面，但她说只是谈话。",
+   "anchor": "Three nights",
+   "start": 13059,
+   "end": 13071
+  },
+  {
+   "fact": "Emaline 相信 Chester 不知道母亲就在附近、更不知道她死了；他期待的是母亲的雷霆之怒，不是自由或遗产。",
+   "anchor": "no idea Mrs. Whitehill was in the area",
+   "start": 16622,
+   "end": 16660
+  },
+  {
+   "fact": "Emaline 承认在 Mrs. Carstairs 失踪那天，她与 Chester 越过了朋友的界限。",
+   "anchor": "more than friends",
+   "start": 14261,
+   "end": 14278
+  }
+ ]
+}

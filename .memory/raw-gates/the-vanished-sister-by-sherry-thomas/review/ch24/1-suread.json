@@ -1,0 +1,67 @@
+{
+ "book": "the-vanished-sister-by-sherry-thomas",
+ "chapter": "ch24",
+ "text": "notes/books/mystery-thriller/the-vanished-sister-by-sherry-thomas/text/ch24_chapter_twenty_three.txt",
+ "facts": [
+  {
+   "fact": "Treadles 答应 Arbuthnot：若信件与命案无关，报告里只写“私人性质、对调查无帮助的通信”。",
+   "anchor": "correspondence of a private nature",
+   "start": 1720,
+   "end": 1754
+  },
+  {
+   "fact": "Charlotte 请 Treadles 查当年为 Reverend Broadfield 诊治、知道他无法生育的医生姓名。",
+   "anchor": "Reverend Broadfield’s physician",
+   "start": 3522,
+   "end": 3553
+  },
+  {
+   "fact": "旅店女主人 Tilly 说那位老先生在 Mrs. Whitehill 之后来问房，得到同样“周五才有房”的回答。",
+   "anchor": "same answer she did",
+   "start": 13154,
+   "end": 13173
+  },
+  {
+   "fact": "老先生登记为 Sutton Coldfield 的 Chamberlain Street 住户 Mr. T. Eddington。",
+   "anchor": "Chamberlain Street",
+   "start": 16991,
+   "end": 17009
+  },
+  {
+   "fact": "地图上 Chamberlain Street 两条街外就是 Chester Broadfield 住的 Equerry Street。",
+   "anchor": "Equerry Street",
+   "start": 17585,
+   "end": 17599
+  },
+  {
+   "fact": "Charlotte 发现红漆盒底部有暗格，机关是一颗金属小球与磁铁，需敲击盒角才能打开。",
+   "anchor": "metal ball",
+   "start": 21586,
+   "end": 21596
+  },
+  {
+   "fact": "暗格里的信寄给 Mrs. Osmond，邮戳是 1855 年，距今三十五年。",
+   "anchor": "1855",
+   "start": 22745,
+   "end": 22749
+  },
+  {
+   "fact": "那封信是 Mrs. Osmond 婚外情人的情书，内容露骨，Mrs. Watson 读得面红耳赤。",
+   "anchor": "erotica",
+   "start": 25081,
+   "end": 25088
+  },
+  {
+   "fact": "Charlotte 请 Arbuthnot 次晨一早就去邮局查是否有留给他的信。",
+   "anchor": "post office first thing tomorrow morning",
+   "start": 27255,
+   "end": 27295
+  },
+  {
+   "fact": "Tilly 说老先生曾与 Miss Gregory 同桌喝茶，谈的是巴黎某歌剧院演出。",
+   "anchor": "opera",
+   "start": 14948,
+   "end": 14953
+  }
+ ]
+}

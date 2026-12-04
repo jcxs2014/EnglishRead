@@ -1,0 +1,322 @@
+{
+  "chapter": 4,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/mystery-thriller/the-vanished-sister-by-sherry-thomas/ch04 chapter three.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/mystery-thriller/the-vanished-sister-by-sherry-thomas/text/ch04_chapter_three.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "You may wish to know then, dear madam, that Sherlock Holmes does not exist and the “sister” who serves as his oracle and",
+          "ok": true,
+          "pos": 1114
+        }
+      ],
+      "words": 57
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "One is almost obliged to admire the breathtaking cheek of Miss Holmes, foisting a fictional creation upon an unsuspectin",
+          "ok": true,
+          "pos": 1432
+        }
+      ],
+      "words": 49
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "I recognized the typewriter that produced this letter,” said Charlotte. “It was the same one used for those notes we rec",
+          "ok": true,
+          "pos": 2752
+        }
+      ],
+      "words": 27
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "De Lacey would have thought twice about signing his name to such a note,” said Stephen, his hand, warm and steady, still",
+          "ok": true,
+          "pos": 3261
+        }
+      ],
+      "words": 40
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "He underestimated Holmes three years ago, and he might have also underestimated Mrs. Carstairs. He reasoned that since t",
+          "ok": true,
+          "pos": 4240
+        }
+      ],
+      "words": 51
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "Charlotte shrugged. “All I can deduce, at the present, is that whatever she wants is worth more to her than a fistful of",
+          "ok": true,
+          "pos": 6526
+        }
+      ],
+      "words": 24
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "If you’re speaking of means to neutralize Mrs. Carstairs as a threat, so that she would not expose me, then the answer i",
+          "ok": true,
+          "pos": 7555
+        }
+      ],
+      "words": 42
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "Moreover the villa comes with a great many beehives—we’ll be able to sell our own honey. How does Granny Holmes’s Apian ",
+          "ok": true,
+          "pos": 9379
+        }
+      ],
+      "words": 46
+    },
+    {
+      "block": "原句9",
+      "no": 9,
+      "segments": [
+        {
+          "text": "They failed to close the window",
+          "ok": true,
+          "pos": 14955
+        }
+      ],
+      "words": 6
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 68,
+        "关键词": 22,
+        "为什么这样写": 84,
+        "读者视角提示": 34
+      },
+      "cjk_ratio": {
+        "中文理解": 0.56,
+        "关键词": 0.23,
+        "为什么这样写": 0.5,
+        "读者视角提示": 0.68
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 63,
+        "关键词": 19,
+        "为什么这样写": 76,
+        "读者视角提示": 36
+      },
+      "cjk_ratio": {
+        "中文理解": 0.64,
+        "关键词": 0.2,
+        "为什么这样写": 0.46,
+        "读者视角提示": 0.57
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 35,
+        "关键词": 10,
+        "为什么这样写": 77,
+        "读者视角提示": 31
+      },
+      "cjk_ratio": {
+        "中文理解": 0.56,
+        "关键词": 0.16,
+        "为什么这样写": 0.53,
+        "读者视角提示": 0.82
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 50,
+        "关键词": 16,
+        "为什么这样写": 85,
+        "读者视角提示": 29
+      },
+      "cjk_ratio": {
+        "中文理解": 0.55,
+        "关键词": 0.2,
+        "为什么这样写": 0.67,
+        "读者视角提示": 0.57
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 52,
+        "关键词": 15,
+        "为什么这样写": 84,
+        "读者视角提示": 34
+      },
+      "cjk_ratio": {
+        "中文理解": 0.46,
+        "关键词": 0.19,
+        "为什么这样写": 0.53,
+        "读者视角提示": 0.63
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 33,
+        "关键词": 11,
+        "为什么这样写": 87,
+        "读者视角提示": 32
+      },
+      "cjk_ratio": {
+        "中文理解": 0.69,
+        "关键词": 0.15,
+        "为什么这样写": 0.66,
+        "读者视角提示": 0.73
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 52,
+        "关键词": 17,
+        "为什么这样写": 78,
+        "读者视角提示": 39
+      },
+      "cjk_ratio": {
+        "中文理解": 0.71,
+        "关键词": 0.22,
+        "为什么这样写": 0.48,
+        "读者视角提示": 0.74
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 62,
+        "关键词": 15,
+        "为什么这样写": 92,
+        "读者视角提示": 36
+      },
+      "cjk_ratio": {
+        "中文理解": 0.63,
+        "关键词": 0.18,
+        "为什么这样写": 0.56,
+        "读者视角提示": 0.68
+      }
+    },
+    {
+      "block": "原句9",
+      "cjk": {
+        "中文理解": 10,
+        "关键词": 4,
+        "为什么这样写": 109,
+        "读者视角提示": 36
+      },
+      "cjk_ratio": {
+        "中文理解": 0.91,
+        "关键词": 0.12,
+        "为什么这样写": 0.71,
+        "读者视角提示": 0.72
+      }
+    }
+  ],
+  "form": {
+    "h1": "04. Chapter Three",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 9,
+    "block_median": 10.0,
+    "block_range": [
+      8,
+      13
+    ],
+    "profile": "mystery-thriller",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 9,
+    "quote_long": 0,
+    "segments": 9,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 2569,
+    "block_target": [
+      5,
+      8
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 31 章中位 10、最高 13（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

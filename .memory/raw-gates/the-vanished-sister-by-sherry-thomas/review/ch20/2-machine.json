@@ -1,0 +1,322 @@
+{
+  "chapter": 20,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/mystery-thriller/the-vanished-sister-by-sherry-thomas/ch20 chapter nineteen.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/mystery-thriller/the-vanished-sister-by-sherry-thomas/text/ch20_chapter_nineteen.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "However, I had the opportunity to observe him closely in Ilfracombe, when he came to identify his mother and I saw smear",
+          "ok": true,
+          "pos": 602
+        }
+      ],
+      "words": 46
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "But that his shoes and clothes hadn’t been properly cleaned caught my attention—as if he’d just reached Birmingham and i",
+          "ok": true,
+          "pos": 1285
+        }
+      ],
+      "words": 27
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "Did you lodge at the Red Schooner in Combe Martin from August sixth to August ninth, under the name of Whitby",
+          "ok": true,
+          "pos": 4781
+        }
+      ],
+      "words": 21
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "Allow me to assure you, miss, that we met at a strictly chaperoned dance in Birmingham. I was there because I’d promised",
+          "ok": true,
+          "pos": 8349
+        }
+      ],
+      "words": 56
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "Perhaps for that reason I didn’t treat her as other young men might their sweethearts. We bickered as much as we talked,",
+          "ok": true,
+          "pos": 8761
+        }
+      ],
+      "words": 65
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "He was superior to me in almost every way: better-born, better-looking, better-dressed, better-spoken. But I foolishly t",
+          "ok": true,
+          "pos": 10041
+        }
+      ],
+      "words": 66
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "She chose him. And it was a terrible blow. But two months after her wedding, I wrote to her, because I did believe that ",
+          "ok": true,
+          "pos": 10618
+        }
+      ],
+      "words": 42
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "What if she knew I was somewhere on the coast and, in her opinion, about to commit a grave error, and then, as she was s",
+          "ok": true,
+          "pos": 12523
+        }
+      ],
+      "words": 33
+    },
+    {
+      "block": "原句9",
+      "no": 9,
+      "segments": [
+        {
+          "text": "What if it was my fault after all",
+          "ok": true,
+          "pos": 12723
+        }
+      ],
+      "words": 8
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 54,
+        "关键词": 15,
+        "为什么这样写": 74,
+        "读者视角提示": 28
+      },
+      "cjk_ratio": {
+        "中文理解": 0.73,
+        "关键词": 0.23,
+        "为什么这样写": 0.47,
+        "读者视角提示": 0.47
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 44,
+        "关键词": 14,
+        "为什么这样写": 94,
+        "读者视角提示": 38
+      },
+      "cjk_ratio": {
+        "中文理解": 0.9,
+        "关键词": 0.2,
+        "为什么这样写": 0.62,
+        "读者视角提示": 0.88
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 16,
+        "关键词": 17,
+        "为什么这样写": 78,
+        "读者视角提示": 34
+      },
+      "cjk_ratio": {
+        "中文理解": 0.31,
+        "关键词": 0.22,
+        "为什么这样写": 0.6,
+        "读者视角提示": 0.92
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 74,
+        "关键词": 16,
+        "为什么这样写": 64,
+        "读者视角提示": 36
+      },
+      "cjk_ratio": {
+        "中文理解": 0.82,
+        "关键词": 0.16,
+        "为什么这样写": 0.38,
+        "读者视角提示": 0.88
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 84,
+        "关键词": 15,
+        "为什么这样写": 94,
+        "读者视角提示": 39
+      },
+      "cjk_ratio": {
+        "中文理解": 0.9,
+        "关键词": 0.22,
+        "为什么这样写": 0.44,
+        "读者视角提示": 0.59
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 92,
+        "关键词": 14,
+        "为什么这样写": 76,
+        "读者视角提示": 24
+      },
+      "cjk_ratio": {
+        "中文理解": 0.83,
+        "关键词": 0.19,
+        "为什么这样写": 0.4,
+        "读者视角提示": 0.46
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 59,
+        "关键词": 18,
+        "为什么这样写": 66,
+        "读者视角提示": 38
+      },
+      "cjk_ratio": {
+        "中文理解": 0.89,
+        "关键词": 0.23,
+        "为什么这样写": 0.45,
+        "读者视角提示": 0.88
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 38,
+        "关键词": 12,
+        "为什么这样写": 79,
+        "读者视角提示": 39
+      },
+      "cjk_ratio": {
+        "中文理解": 0.93,
+        "关键词": 0.18,
+        "为什么这样写": 0.61,
+        "读者视角提示": 0.67
+      }
+    },
+    {
+      "block": "原句9",
+      "cjk": {
+        "中文理解": 12,
+        "关键词": 7,
+        "为什么这样写": 82,
+        "读者视角提示": 28
+      },
+      "cjk_ratio": {
+        "中文理解": 0.86,
+        "关键词": 0.22,
+        "为什么这样写": 0.75,
+        "读者视角提示": 0.78
+      }
+    }
+  ],
+  "form": {
+    "h1": "20. Chapter Nineteen",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 9,
+    "block_median": 10.0,
+    "block_range": [
+      8,
+      13
+    ],
+    "profile": "mystery-thriller",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 9,
+    "quote_long": 0,
+    "segments": 9,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 2214,
+    "block_target": [
+      4,
+      7
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 31 章中位 10、最高 13（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

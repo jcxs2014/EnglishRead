@@ -1,0 +1,67 @@
+{
+ "book": "the-vanished-sister-by-sherry-thomas",
+ "chapter": "ch30",
+ "text": "notes/books/mystery-thriller/the-vanished-sister-by-sherry-thomas/text/ch30_chapter_twenty_nine.txt",
+ "facts": [
+  {
+   "fact": "Charlotte 把 Justina 给 Tobias Hedge 的信重新寄出试探，但《泰晤士报》上至今没有任何回应。",
+   "anchor": "no acknowledgment in The Times",
+   "start": 1616,
+   "end": 1646
+  },
+  {
+   "fact": "Warthorpe House 的城堡地牢是一间只能从天花板活板进入的 oubliette。",
+   "anchor": "oubliette",
+   "start": 6406,
+   "end": 6415
+  },
+  {
+   "fact": "拆开砖墙与铁门后，地牢是一间空的无窗房间，没有任何人被关押的痕迹。",
+   "anchor": "empty, windowless room",
+   "start": 8024,
+   "end": 8046
+  },
+  {
+   "fact": "Everett 说那里从来没有关过任何人，不明白 Justina 为何不信。",
+   "anchor": "never anyone down there",
+   "start": 8668,
+   "end": 8691
+  },
+  {
+   "fact": "Reggie 与 Rebecca 出现在 Warthorpe 的小屋前，眼窝深陷、面颊凹陷，像几天没吃东西。",
+   "anchor": "Hollow-eyed, hollow-cheeked",
+   "start": 9639,
+   "end": 9666
+  },
+  {
+   "fact": "Reggie 承认自己开枪，子弹反弹后击中 Justina，她当场死亡。",
+   "anchor": "the bullet ricocheted",
+   "start": 19664,
+   "end": 19685
+  },
+  {
+   "fact": "Reggie 十六岁时从 Mamma 口中得知：Rebecca 不是 Papa 的继女，而是他的亲生骨肉。",
+   "anchor": "flesh and blood",
+   "start": 12053,
+   "end": 12068
+  },
+  {
+   "fact": "Reggie 说他把枪朝右方打了一枪，本意是示威，不是杀人。",
+   "anchor": "fired off to my right",
+   "start": 19583,
+   "end": 19604
+  },
+  {
+   "fact": "Justina 当时还训斥他：“别挥枪，除非你打算用。”",
+   "anchor": "unless you plan to use it",
+   "start": 19114,
+   "end": 19139
+  },
+  {
+   "fact": "Reggie 说那场他一直害怕的大灾难终于成真，而且是他自己招来的。",
+   "anchor": "brought it upon myself",
+   "start": 20065,
+   "end": 20087
+  }
+ ]
+}

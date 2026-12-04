@@ -1,0 +1,430 @@
+{
+  "chapter": 32,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/mystery-thriller/the-vanished-sister-by-sherry-thomas/ch32 chapter thirty-one.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/mystery-thriller/the-vanished-sister-by-sherry-thomas/text/ch32_chapter_thirty_one.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "A thunderstorm rolled in. Lightning flashed against a dirty-rag sky. Across the street, a stream of dark umbrellas flowe",
+          "ok": true,
+          "pos": 73
+        }
+      ],
+      "words": 23
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "How well he’d known how to play on her emotions, this brother-in-law. Had he really forgotten to tell her that crucial b",
+          "ok": true,
+          "pos": 352
+        }
+      ],
+      "words": 42
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "After some good old-fashioned police work, Inspector MacDonald learned that Maggie Simpson, Cordelia Carstairs’s cousin,",
+          "ok": true,
+          "pos": 3236
+        }
+      ],
+      "words": 53
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "Most large estates were entailed, which restricted the property from being sold, divided, or wasted, and made sure the e",
+          "ok": true,
+          "pos": 5349
+        }
+      ],
+      "words": 43
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "The doctor—maybe they’d struck a bargain ahead of time—declared that Papa died from a broken heart,” said Rebecca, her e",
+          "ok": true,
+          "pos": 6881
+        }
+      ],
+      "words": 56
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "A fitting end, but scarcely a just one. Everett Carstairs had lived a full and sumptuous life and only the loss of Justi",
+          "ok": true,
+          "pos": 7207
+        }
+      ],
+      "words": 56
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "I have no idea. My poor mother, done away with just like that.” Rebecca looked as lost and helpless as Mrs. Watson had o",
+          "ok": true,
+          "pos": 7656
+        }
+      ],
+      "words": 63
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "Perhaps not by blood. But when you get to my age, you’ll realize that the bonds you forge for yourself, by love, by care",
+          "ok": true,
+          "pos": 8021
+        }
+      ],
+      "words": 40
+    },
+    {
+      "block": "原句9",
+      "no": 9,
+      "segments": [
+        {
+          "text": "All my life I’ve felt a bit wrong,” he told her. “I guess now I finally know why. And I think for the first time, I can ",
+          "ok": true,
+          "pos": 8539
+        }
+      ],
+      "words": 47
+    },
+    {
+      "block": "原句10",
+      "no": 10,
+      "segments": [
+        {
+          "text": "After you leave London this time, I’m not sure when we’ll see each other again. More movements on the Continent meant he",
+          "ok": true,
+          "pos": 14100
+        }
+      ],
+      "words": 40
+    },
+    {
+      "block": "原句11",
+      "no": 11,
+      "segments": [
+        {
+          "text": "Every time I saw you in the past year I’ve carried it on me, in case I got up the courage to propose",
+          "ok": true,
+          "pos": 15081
+        }
+      ],
+      "words": 23
+    },
+    {
+      "block": "原句12",
+      "no": 12,
+      "segments": [
+        {
+          "text": "But I didn’t feel terrible. Suddenly I wasn’t an orphan anymore, and my goodness, how lucky did a girl have to be to hav",
+          "ok": true,
+          "pos": 24965
+        }
+      ],
+      "words": 28
+    },
+    {
+      "block": "原句13",
+      "no": 13,
+      "segments": [
+        {
+          "text": "No, no need, my love. This is enough. This has always been enough,” said Mrs. Watson, breathing in the scent of her daug",
+          "ok": true,
+          "pos": 26262
+        }
+      ],
+      "words": 28
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 33,
+        "关键词": 17,
+        "为什么这样写": 70,
+        "读者视角提示": 22
+      },
+      "cjk_ratio": {
+        "中文理解": 0.67,
+        "关键词": 0.22,
+        "为什么这样写": 0.55,
+        "读者视角提示": 0.51
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 50,
+        "关键词": 18,
+        "为什么这样写": 54,
+        "读者视角提示": 29
+      },
+      "cjk_ratio": {
+        "中文理解": 0.93,
+        "关键词": 0.24,
+        "为什么这样写": 0.36,
+        "读者视角提示": 0.71
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 67,
+        "关键词": 17,
+        "为什么这样写": 48,
+        "读者视角提示": 24
+      },
+      "cjk_ratio": {
+        "中文理解": 0.48,
+        "关键词": 0.23,
+        "为什么这样写": 0.29,
+        "读者视角提示": 0.49
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 62,
+        "关键词": 17,
+        "为什么这样写": 69,
+        "读者视角提示": 36
+      },
+      "cjk_ratio": {
+        "中文理解": 0.87,
+        "关键词": 0.22,
+        "为什么这样写": 0.4,
+        "读者视角提示": 0.64
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 63,
+        "关键词": 13,
+        "为什么这样写": 65,
+        "读者视角提示": 31
+      },
+      "cjk_ratio": {
+        "中文理解": 0.58,
+        "关键词": 0.17,
+        "为什么这样写": 0.36,
+        "读者视角提示": 0.76
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 55,
+        "关键词": 13,
+        "为什么这样写": 59,
+        "读者视角提示": 31
+      },
+      "cjk_ratio": {
+        "中文理解": 0.38,
+        "关键词": 0.19,
+        "为什么这样写": 0.36,
+        "读者视角提示": 0.76
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 93,
+        "关键词": 14,
+        "为什么这样写": 70,
+        "读者视角提示": 25
+      },
+      "cjk_ratio": {
+        "中文理解": 0.75,
+        "关键词": 0.2,
+        "为什么这样写": 0.41,
+        "读者视角提示": 0.69
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 56,
+        "关键词": 13,
+        "为什么这样写": 62,
+        "读者视角提示": 31
+      },
+      "cjk_ratio": {
+        "中文理解": 0.88,
+        "关键词": 0.21,
+        "为什么这样写": 0.39,
+        "读者视角提示": 0.39
+      }
+    },
+    {
+      "block": "原句9",
+      "cjk": {
+        "中文理解": 72,
+        "关键词": 17,
+        "为什么这样写": 62,
+        "读者视角提示": 32
+      },
+      "cjk_ratio": {
+        "中文理解": 0.82,
+        "关键词": 0.22,
+        "为什么这样写": 0.38,
+        "读者视角提示": 0.71
+      }
+    },
+    {
+      "block": "原句10",
+      "cjk": {
+        "中文理解": 54,
+        "关键词": 11,
+        "为什么这样写": 51,
+        "读者视角提示": 27
+      },
+      "cjk_ratio": {
+        "中文理解": 0.92,
+        "关键词": 0.19,
+        "为什么这样写": 0.34,
+        "读者视角提示": 0.77
+      }
+    },
+    {
+      "block": "原句11",
+      "cjk": {
+        "中文理解": 27,
+        "关键词": 10,
+        "为什么这样写": 71,
+        "读者视角提示": 40
+      },
+      "cjk_ratio": {
+        "中文理解": 0.9,
+        "关键词": 0.16,
+        "为什么这样写": 0.5,
+        "读者视角提示": 0.71
+      }
+    },
+    {
+      "block": "原句12",
+      "cjk": {
+        "中文理解": 40,
+        "关键词": 12,
+        "为什么这样写": 51,
+        "读者视角提示": 35
+      },
+      "cjk_ratio": {
+        "中文理解": 0.87,
+        "关键词": 0.22,
+        "为什么这样写": 0.3,
+        "读者视角提示": 0.61
+      }
+    },
+    {
+      "block": "原句13",
+      "cjk": {
+        "中文理解": 35,
+        "关键词": 11,
+        "为什么这样写": 64,
+        "读者视角提示": 40
+      },
+      "cjk_ratio": {
+        "中文理解": 0.62,
+        "关键词": 0.19,
+        "为什么这样写": 0.39,
+        "读者视角提示": 0.51
+      }
+    }
+  ],
+  "form": {
+    "h1": "32. Chapter Thirty-One",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 13,
+    "block_median": 10.0,
+    "block_range": [
+      8,
+      13
+    ],
+    "profile": "mystery-thriller",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 13,
+    "quote_long": 0,
+    "segments": 13,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 4702,
+    "block_target": [
+      9,
+      15
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 31 章中位 10、最高 13（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

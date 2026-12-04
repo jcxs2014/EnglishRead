@@ -1,0 +1,332 @@
+{
+  "chapter": 16,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/mystery-thriller/the-vanished-sister-by-sherry-thomas/ch16 chapter fifteen.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/mystery-thriller/the-vanished-sister-by-sherry-thomas/text/ch16_chapter_fifteen.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "It was difficult to spend time with Mrs. Watson without arriving at a deep appreciation for her warmth, generosity, and ",
+          "ok": true,
+          "pos": 910
+        }
+      ],
+      "words": 49
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "So it was not that her joie de vivre had diminished, but rather that she’d been thrown out to sea by her sister’s action",
+          "ok": true,
+          "pos": 1445
+        }
+      ],
+      "words": 24
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "She had large, slightly bulbous eyes, a long nose, and wide, thin lips. Yet she was far more attractive than those descr",
+          "ok": true,
+          "pos": 4708
+        }
+      ],
+      "words": 56
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "The windows and mirrors in the drawing room—and elsewhere in the house—had not been covered with crepe, as was the custo",
+          "ok": true,
+          "pos": 5456
+        },
+        {
+          "text": "I thought I’d let her have a bit more light and brightness in her own home",
+          "ok": true,
+          "pos": 5755
+        }
+      ],
+      "words": 65
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "I might need to make a slight correction to that, Inspector. Mr. Broadfield, you see, I’m afraid he does—did not know hi",
+          "ok": true,
+          "pos": 7577
+        }
+      ],
+      "words": 25
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "After Mr. Whitehill passed away eight years ago, Mrs. Whitehill and I went away on holiday at least twice a year. Mrs. W",
+          "ok": true,
+          "pos": 8197
+        }
+      ],
+      "words": 43
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "When I looked back, it seemed obvious. For several days she’d been distracted, but in a happy manner, if you understand ",
+          "ok": true,
+          "pos": 11762
+        }
+      ],
+      "words": 35
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "A lady’s heart doesn’t wither with age. Some become disillusioned by gentlemen because some gentlemen cannot be trusted.",
+          "ok": true,
+          "pos": 12400
+        }
+      ],
+      "words": 31
+    },
+    {
+      "block": "原句9",
+      "no": 9,
+      "segments": [
+        {
+          "text": "Maybe she was, too, poor Mrs. Whitehill. She was so full of anticipation when she boarded the train that day. So",
+          "ok": true,
+          "pos": 13910
+        },
+        {
+          "text": "very happy",
+          "ok": true,
+          "pos": 14023
+        }
+      ],
+      "words": 22
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 57,
+        "关键词": 20,
+        "为什么这样写": 64,
+        "读者视角提示": 41
+      },
+      "cjk_ratio": {
+        "中文理解": 0.7,
+        "关键词": 0.23,
+        "为什么这样写": 0.41,
+        "读者视角提示": 0.72
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 27,
+        "关键词": 17,
+        "为什么这样写": 57,
+        "读者视角提示": 26
+      },
+      "cjk_ratio": {
+        "中文理解": 0.93,
+        "关键词": 0.25,
+        "为什么这样写": 0.4,
+        "读者视角提示": 0.65
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 77,
+        "关键词": 19,
+        "为什么这样写": 79,
+        "读者视角提示": 41
+      },
+      "cjk_ratio": {
+        "中文理解": 0.92,
+        "关键词": 0.26,
+        "为什么这样写": 0.49,
+        "读者视角提示": 0.89
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 73,
+        "关键词": 12,
+        "为什么这样写": 70,
+        "读者视角提示": 51
+      },
+      "cjk_ratio": {
+        "中文理解": 0.71,
+        "关键词": 0.19,
+        "为什么这样写": 0.4,
+        "读者视角提示": 0.91
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 28,
+        "关键词": 19,
+        "为什么这样写": 73,
+        "读者视角提示": 36
+      },
+      "cjk_ratio": {
+        "中文理解": 0.58,
+        "关键词": 0.21,
+        "为什么这样写": 0.57,
+        "读者视角提示": 0.54
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 41,
+        "关键词": 15,
+        "为什么这样写": 69,
+        "读者视角提示": 36
+      },
+      "cjk_ratio": {
+        "中文理解": 0.49,
+        "关键词": 0.2,
+        "为什么这样写": 0.48,
+        "读者视角提示": 0.88
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 56,
+        "关键词": 18,
+        "为什么这样写": 54,
+        "读者视角提示": 39
+      },
+      "cjk_ratio": {
+        "中文理解": 0.88,
+        "关键词": 0.21,
+        "为什么这样写": 0.42,
+        "读者视角提示": 0.85
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 49,
+        "关键词": 20,
+        "为什么这样写": 59,
+        "读者视角提示": 43
+      },
+      "cjk_ratio": {
+        "中文理解": 0.72,
+        "关键词": 0.24,
+        "为什么这样写": 0.36,
+        "读者视角提示": 0.7
+      }
+    },
+    {
+      "block": "原句9",
+      "cjk": {
+        "中文理解": 27,
+        "关键词": 13,
+        "为什么这样写": 63,
+        "读者视角提示": 38
+      },
+      "cjk_ratio": {
+        "中文理解": 0.59,
+        "关键词": 0.17,
+        "为什么这样写": 0.45,
+        "读者视角提示": 0.9
+      }
+    }
+  ],
+  "form": {
+    "h1": "16. Chapter Fifteen",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 9,
+    "block_median": 10.0,
+    "block_range": [
+      8,
+      13
+    ],
+    "profile": "mystery-thriller",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 9,
+    "quote_long": 0,
+    "segments": 11,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 2458,
+    "block_target": [
+      4,
+      8
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 31 章中位 10、最高 13（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

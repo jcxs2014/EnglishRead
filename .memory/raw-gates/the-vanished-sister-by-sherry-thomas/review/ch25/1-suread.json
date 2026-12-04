@@ -1,0 +1,67 @@
+{
+ "book": "the-vanished-sister-by-sherry-thomas",
+ "chapter": "ch25",
+ "text": "notes/books/mystery-thriller/the-vanished-sister-by-sherry-thomas/text/ch25_chapter_twenty_four.txt",
+ "facts": [
+  {
+   "fact": "Whitehill 在给 Arbuthnot 的信中叮嘱：除非她遭遇大不幸，否则不要打开盒子；若她出事，把暗格信与密封信交给警方。",
+   "anchor": "do not open the box",
+   "start": 1618,
+   "end": 1637
+  },
+  {
+   "fact": "Mrs. Osmond 的忏悔书称：Justina（当时的 Mrs. Robinson）涉嫌用阿托品毒杀丈夫 Reverend Robinson。",
+   "anchor": "atropine",
+   "start": 5616,
+   "end": 5624
+  },
+  {
+   "fact": "Osmond 曾把 Robinson 的头发送曼彻斯特实验室化验，结果没有砷。",
+   "anchor": "no arsenic",
+   "start": 3900,
+   "end": 3910
+  },
+  {
+   "fact": "老厨娘 Mrs. Biggs 回忆：一条浸过阿托品溶液、用作洗眼液的布差点被拿去滤咖啡，是 Mrs. Robinson 及时认出。",
+   "anchor": "collyrium",
+   "start": 5646,
+   "end": 5655
+  },
+  {
+   "fact": "Osmond 意识到：Justina 威胁她闭嘴，等于承认自己犯了罪。",
+   "anchor": "admitted to her evildoing",
+   "start": 14062,
+   "end": 14087
+  },
+  {
+   "fact": "Whitehill 写信给 Justina，限她三周内“安排后事”（刊登讣告），否则公开罪行。",
+   "anchor": "three weeks",
+   "start": 18345,
+   "end": 18356
+  },
+  {
+   "fact": "Whitehill 不愿公开丑闻，因为 Mrs. Carstairs 有罪，她的孩子们无辜。",
+   "anchor": "her children are not",
+   "start": 16986,
+   "end": 17006
+  },
+  {
+   "fact": "Whitehill 在信末警告：若她出事，Justina 的罪行会被公开，并牵连她最亲近的人。",
+   "anchor": "should anything happen to me",
+   "start": 18843,
+   "end": 18871
+  },
+  {
+   "fact": "Robinson 去世当天，Osmond 其实不在场，而是在五十英里外的 Spalding 与情人 T 幽会。",
+   "anchor": "fifty miles away in Spalding",
+   "start": 6721,
+   "end": 6749
+  },
+  {
+   "fact": "Justina 把 Osmond 写给情人的信还给她，暗示若她声张，就用这封信毁掉她的名声与婚姻。",
+   "anchor": "I would pay with my reputation",
+   "start": 13764,
+   "end": 13794
+  }
+ ]
+}

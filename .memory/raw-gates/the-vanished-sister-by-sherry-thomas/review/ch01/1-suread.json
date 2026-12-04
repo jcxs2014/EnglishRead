@@ -1,0 +1,67 @@
+{
+ "book": "the-vanished-sister-by-sherry-thomas",
+ "chapter": "ch01",
+ "text": "notes/books/mystery-thriller/the-vanished-sister-by-sherry-thomas/text/ch01_prologue.txt",
+ "facts": [
+  {
+   "fact": "1866 年，Joanna Redmayne 在摇篮边望着女儿 Penelope，泪流满面。",
+   "anchor": "Joanna Redmayne gazed at her daughter, tears spilling down her face.",
+   "start": 160,
+   "end": 228
+  },
+  {
+   "fact": "公爵 Wycliffe 是 Joanna 的保护人、Penelope 的生父，即将让她成为 Eastleigh Park 实际上的女主人。",
+   "anchor": "His Grace the Duke of Wycliffe, her protector and Penelope’s father, was about to make her the de facto mistress of Eastleigh Park",
+   "start": 455,
+   "end": 585
+  },
+  {
+   "fact": "代价是 Penelope 与保姆住在几英里外的小屋，Joanna 一天最多见她一小时。",
+   "anchor": "She and her nanny would lodge in a cottage several miles away",
+   "start": 712,
+   "end": 773
+  },
+  {
+   "fact": "公爵的两个长子以允许 Joanna 入住为条件，逼父亲承诺不在死前娶她。",
+   "anchor": "had extracted a promise from their father that he would not marry her on his deathbed",
+   "start": 6397,
+   "end": 6482
+  },
+  {
+   "fact": "女仆 Polly Banning 通报来访者自称 Mrs. Carstairs。",
+   "anchor": "“She said her name is Mrs. Carstairs,” Polly continued",
+   "start": 1936,
+   "end": 1990
+  },
+  {
+   "fact": "Justina 守寡后带着一个女儿改嫁，成为 Noble House 之主（Mr. Carstairs）的妻子。",
+   "anchor": "Justina, widowed and mother to a little girl, had achieved a spectacular remarriage and nabbed the master of Noble House",
+   "start": 2485,
+   "end": 2605
+  },
+  {
+   "fact": "姐妹俩自祖父葬礼后已十四年未见。",
+   "anchor": "Fourteen years had flown by since they’d last seen each other at their grandfather’s funeral",
+   "start": 4319,
+   "end": 4411
+  },
+  {
+   "fact": "Justina 提议把 Penelope 说成表兄 Gordon Redmayne 的遗孤；Gordon 的孩子比 Penelope 早生几个月，全家死于流感。",
+   "anchor": "Their cousin Gordon Redmayne’s child had been born a few months before Penelope.",
+   "start": 7333,
+   "end": 7413
+  },
+  {
+   "fact": "Justina 转达丈夫的威胁：Joanna 与 Penelope 的安稳全系于公爵相信孩子是他的。",
+   "anchor": "He asked me to remind you that your happiness and security—as well as Penelope’s—rests on the flimsy foundation of a man’s belief that you are the mother of his child.",
+   "start": 11375,
+   "end": 11542
+  },
+  {
+   "fact": "Joanna 接受了安排；她最后对 Penelope 自称 Mamma。",
+   "anchor": "“My love, Mamma is coming.”",
+   "start": 13968,
+   "end": 13995
+  }
+ ]
+}

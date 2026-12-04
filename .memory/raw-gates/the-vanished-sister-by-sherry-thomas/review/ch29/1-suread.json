@@ -1,0 +1,61 @@
+{
+ "book": "the-vanished-sister-by-sherry-thomas",
+ "chapter": "ch29",
+ "text": "notes/books/mystery-thriller/the-vanished-sister-by-sherry-thomas/text/ch29_chapter_twenty_eight.txt",
+ "facts": [
+  {
+   "fact": "破译的衬裙文字：Justina 承认在 Everett 的催促下杀死了 Cordelia Carstairs，Everett 许诺娶她。",
+   "anchor": "I killed her at Everett Carstairs’s urging",
+   "start": 2343,
+   "end": 2385
+  },
+  {
+   "fact": "衬裙文字说 Everett 曾告诉她：他爱的是“愿意为他杀人的女人”。",
+   "anchor": "would kill for him",
+   "start": 2482,
+   "end": 2500
+  },
+  {
+   "fact": "十五年后 Everett 把 Lady Vardon 关进 Warthorpe House 地牢，要 Justina 把入口砌死。",
+   "anchor": "Warthorpe House",
+   "start": 2768,
+   "end": 2783
+  },
+  {
+   "fact": "Justina 砌墙时总觉得听见哭泣声；Everett 说门后无人，后来 Lady Vardon 在百慕大被发现还活着。",
+   "anchor": "weeping and whimpering",
+   "start": 3456,
+   "end": 3478
+  },
+  {
+   "fact": "St. John's Wood 的客厅异常整洁，只有扶手椅背上有几滴血，不像枪杀现场。",
+   "anchor": "eerily undisturbed",
+   "start": 6441,
+   "end": 6459
+  },
+  {
+   "fact": "展示架上有一只刻着孔雀与花卉的黄铜花瓶，与 Mrs. Watson 祖父家的一对相同，Justina 一直留着。",
+   "anchor": "etched peacocks",
+   "start": 8144,
+   "end": 8159
+  },
+  {
+   "fact": "Everett 看着妻子尸体说“这是我的错，如果我没去 Noble House，她就不会死”。",
+   "anchor": "This is my fault",
+   "start": 10431,
+   "end": 10447
+  },
+  {
+   "fact": "Treadles 说证据不足，不能逮捕 Everett，只能把他安排在警方招待所并派人看守。",
+   "anchor": "lack enough evidence",
+   "start": 11307,
+   "end": 11327
+  },
+  {
+   "fact": "Charlie 求 Mrs. Watson 帮忙找到失踪的 Reggie 与 Rebecca。",
+   "anchor": "find them",
+   "start": 15980,
+   "end": 15989
+  }
+ ]
+}

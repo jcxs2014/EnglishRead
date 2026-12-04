@@ -1,0 +1,55 @@
+{
+ "book": "the-vanished-sister-by-sherry-thomas",
+ "chapter": "ch27",
+ "text": "notes/books/mystery-thriller/the-vanished-sister-by-sherry-thomas/text/ch27_chapter_twenty_six.txt",
+ "facts": [
+  {
+   "fact": "Lord Ingram 跟踪 Everett 从 Lisson Grove 旅馆到 St. John's Wood 的一栋别墅。",
+   "anchor": "a villa in St. John’s Wood",
+   "start": 7729,
+   "end": 7755
+  },
+  {
+   "fact": "Treadles 带队搜查 Carstairs 家伦敦宅邸，要求所有人留在客厅。",
+   "anchor": "search this town house",
+   "start": 2642,
+   "end": 2664
+  },
+  {
+   "fact": "Treadles 敲门无人应，转动门把手，门直接开了——没有被从里面反锁。",
+   "anchor": "hadn’t been locked from the inside",
+   "start": 10292,
+   "end": 10326
+  },
+  {
+   "fact": "众人在别墅楼上发现 Justina 死于太阳穴中弹，白衬衫染血。",
+   "anchor": "bullet to the temple",
+   "start": 11476,
+   "end": 11496
+  },
+  {
+   "fact": "Treadles 注意到 Carstairs 宅邸的家具厚重结实，艺术品全是古典题材。",
+   "anchor": "solidity to the furnishing",
+   "start": 5185,
+   "end": 5211
+  },
+  {
+   "fact": "Treadles 猜想：Everett 总要求妻子证明爱他，是因为若她爱得够深，就不会像毒死前夫那样害他。",
+   "anchor": "prove her love",
+   "start": 6218,
+   "end": 6232
+  },
+  {
+   "fact": "Lord Ingram 说这是正式调查，不愿未经 Treadles 同意就敲门或闯入。",
+   "anchor": "without your say-so",
+   "start": 9267,
+   "end": 9286
+  },
+  {
+   "fact": "Treadles 怀疑 Mrs. Albright 给 Everett 发了电报，警告他警方再次问话。",
+   "anchor": "Mrs. Albright wired him",
+   "start": 9525,
+   "end": 9548
+  }
+ ]
+}

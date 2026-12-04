@@ -1,0 +1,55 @@
+{
+ "book": "the-vanished-sister-by-sherry-thomas",
+ "chapter": "ch14",
+ "text": "notes/books/mystery-thriller/the-vanished-sister-by-sherry-thomas/text/ch14_chapter_thirteen.txt",
+ "facts": [
+  {
+   "fact": "Chester Broadfield 凭母亲右肘内侧三颗红痣（等边三角形）认出死者是 Mrs. Whitehill。",
+   "anchor": "trio of small reddish moles",
+   "start": 1964,
+   "end": 1991
+  },
+  {
+   "fact": "Mrs. Whitehill 出发前在床头留了密封信，嘱管家若她十日内未归就转交儿子。",
+   "anchor": "in case she did not return in ten days",
+   "start": 3340,
+   "end": 3378
+  },
+  {
+   "fact": "七天后管家发现密封信不见了，遂写信询问 Broadfield 是否取走。",
+   "anchor": "the sealed note was gone",
+   "start": 3482,
+   "end": 3506
+  },
+  {
+   "fact": "Mrs. Whitehill 留下的 Devon 地址是家客栈，但她从未按约抵达。",
+   "anchor": "never arrived at the appointed time",
+   "start": 4095,
+   "end": 4130
+  },
+  {
+   "fact": "女仆 Dawkins 说 Mrs. Carstairs 有些衣物不见了，但她带来的旅行提包全都还在。",
+   "anchor": "travel satchels",
+   "start": 5642,
+   "end": 5657
+  },
+  {
+   "fact": "Dawkins 说 Mr. Carstairs 对妻子总是轻声细语、尊重她的意见，认为他很爱她。",
+   "anchor": "always takes her opinions into consideration",
+   "start": 7751,
+   "end": 7795
+  },
+  {
+   "fact": "Dawkins 回忆 Justina 在衣帽间温柔注视第二件婚纱的样子。",
+   "anchor": "how tenderly she regarded that wedding gown",
+   "start": 9222,
+   "end": 9265
+  },
+  {
+   "fact": "章末 Lord Ingram 挥着电报：Mrs. Watson 与 Penelope 在 Taunton 找到有人说前几天见过 Mrs. Carstairs。",
+   "anchor": "saw Mrs. Carstairs the other day",
+   "start": 10354,
+   "end": 10386
+  }
+ ]
+}

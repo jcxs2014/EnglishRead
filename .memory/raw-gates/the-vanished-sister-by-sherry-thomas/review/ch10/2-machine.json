@@ -1,0 +1,376 @@
+{
+  "chapter": 10,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/mystery-thriller/the-vanished-sister-by-sherry-thomas/ch10 chapter nine.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/mystery-thriller/the-vanished-sister-by-sherry-thomas/text/ch10_chapter_nine.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "But the letter was by now more than a day old and Livia had not forgotten that cold December morning in 1886. The night ",
+          "ok": true,
+          "pos": 676
+        }
+      ],
+      "words": 51
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "Miss Redmayne, who’d been rubbing Mrs. Watson on the back, glanced at the body in the rowboat and murmured, “Surely, thi",
+          "ok": true,
+          "pos": 1340
+        }
+      ],
+      "words": 30
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "A few of Albrecht’s loyalists arrived from the Continent at the beginning of the year and registered a limited company c",
+          "ok": true,
+          "pos": 2097
+        }
+      ],
+      "words": 60
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "And that’s why Mr. Marbleton and his friends are keeping a careful eye on the situation,” said Charlotte. “We should be ",
+          "ok": true,
+          "pos": 2687
+        }
+      ],
+      "words": 33
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "According to Mr. Reginald Carstairs and Mrs. Rebecca Wellesley, both of whom I spoke to just now, when they entered Mrs.",
+          "ok": true,
+          "pos": 8127
+        }
+      ],
+      "words": 49
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "One of them, a woman who sold matches and boiled sweets, recognized her. She said the lady in the picture came by a few ",
+          "ok": true,
+          "pos": 10245
+        }
+      ],
+      "words": 69
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "I did not want my sister to be dead. If she’d had enough of being the mistress of Noble House, I am all for her running ",
+          "ok": true,
+          "pos": 14222
+        }
+      ],
+      "words": 36
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "But what if she already had her train ticket in her pocket? What if she meant a proper good-bye? What if she meant for t",
+          "ok": true,
+          "pos": 15079
+        }
+      ],
+      "words": 44
+    },
+    {
+      "block": "原句9",
+      "no": 9,
+      "segments": [
+        {
+          "text": "But the truth hardly ever conforms to anyone’s hopes. And the full, unfettered truth may deny you not only the resolutio",
+          "ok": true,
+          "pos": 16007
+        }
+      ],
+      "words": 42
+    },
+    {
+      "block": "原句10",
+      "no": 10,
+      "segments": [
+        {
+          "text": "But you know how it is. I cannot experience the future; I can only live in the present. And in the present my ignorance ",
+          "ok": true,
+          "pos": 16439
+        }
+      ],
+      "words": 27
+    },
+    {
+      "block": "原句11",
+      "no": 11,
+      "segments": [
+        {
+          "text": "Nevertheless, I accept your commission, ma’am, and I thank you for your trust. I hope you’re prepared for what we shall ",
+          "ok": true,
+          "pos": 18935
+        }
+      ],
+      "words": 23
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 67,
+        "关键词": 20,
+        "为什么这样写": 57,
+        "读者视角提示": 32
+      },
+      "cjk_ratio": {
+        "中文理解": 0.66,
+        "关键词": 0.24,
+        "为什么这样写": 0.31,
+        "读者视角提示": 0.67
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 36,
+        "关键词": 15,
+        "为什么这样写": 68,
+        "读者视角提示": 41
+      },
+      "cjk_ratio": {
+        "中文理解": 0.4,
+        "关键词": 0.21,
+        "为什么这样写": 0.48,
+        "读者视角提示": 0.61
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 74,
+        "关键词": 16,
+        "为什么这样写": 69,
+        "读者视角提示": 30
+      },
+      "cjk_ratio": {
+        "中文理解": 0.67,
+        "关键词": 0.21,
+        "为什么这样写": 0.46,
+        "读者视角提示": 0.91
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 47,
+        "关键词": 14,
+        "为什么这样写": 69,
+        "读者视角提示": 44
+      },
+      "cjk_ratio": {
+        "中文理解": 0.59,
+        "关键词": 0.19,
+        "为什么这样写": 0.53,
+        "读者视角提示": 0.68
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 56,
+        "关键词": 12,
+        "为什么这样写": 84,
+        "读者视角提示": 43
+      },
+      "cjk_ratio": {
+        "中文理解": 0.45,
+        "关键词": 0.18,
+        "为什么这样写": 0.75,
+        "读者视角提示": 0.86
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 88,
+        "关键词": 17,
+        "为什么这样写": 92,
+        "读者视角提示": 39
+      },
+      "cjk_ratio": {
+        "中文理解": 0.8,
+        "关键词": 0.22,
+        "为什么这样写": 0.7,
+        "读者视角提示": 0.75
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 42,
+        "关键词": 15,
+        "为什么这样写": 77,
+        "读者视角提示": 36
+      },
+      "cjk_ratio": {
+        "中文理解": 0.75,
+        "关键词": 0.19,
+        "为什么这样写": 0.48,
+        "读者视角提示": 0.64
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 60,
+        "关键词": 16,
+        "为什么这样写": 70,
+        "读者视角提示": 41
+      },
+      "cjk_ratio": {
+        "中文理解": 0.94,
+        "关键词": 0.17,
+        "为什么这样写": 0.52,
+        "读者视角提示": 0.76
+      }
+    },
+    {
+      "block": "原句9",
+      "cjk": {
+        "中文理解": 60,
+        "关键词": 20,
+        "为什么这样写": 67,
+        "读者视角提示": 38
+      },
+      "cjk_ratio": {
+        "中文理解": 0.92,
+        "关键词": 0.26,
+        "为什么这样写": 0.54,
+        "读者视角提示": 0.61
+      }
+    },
+    {
+      "block": "原句10",
+      "cjk": {
+        "中文理解": 37,
+        "关键词": 13,
+        "为什么这样写": 62,
+        "读者视角提示": 27
+      },
+      "cjk_ratio": {
+        "中文理解": 0.88,
+        "关键词": 0.18,
+        "为什么这样写": 0.47,
+        "读者视角提示": 0.61
+      }
+    },
+    {
+      "block": "原句11",
+      "cjk": {
+        "中文理解": 40,
+        "关键词": 11,
+        "为什么这样写": 75,
+        "读者视角提示": 39
+      },
+      "cjk_ratio": {
+        "中文理解": 0.89,
+        "关键词": 0.17,
+        "为什么这样写": 0.66,
+        "读者视角提示": 0.7
+      }
+    }
+  ],
+  "form": {
+    "h1": "10. Chapter Nine",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 11,
+    "block_median": 10.0,
+    "block_range": [
+      8,
+      13
+    ],
+    "profile": "mystery-thriller",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 11,
+    "quote_long": 0,
+    "segments": 11,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 4257,
+    "block_target": [
+      8,
+      13
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 31 章中位 10、最高 13（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

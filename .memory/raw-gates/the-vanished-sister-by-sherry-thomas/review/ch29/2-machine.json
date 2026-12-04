@@ -1,0 +1,349 @@
+{
+  "chapter": 29,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/mystery-thriller/the-vanished-sister-by-sherry-thomas/ch29 chapter twenty-eight.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/mystery-thriller/the-vanished-sister-by-sherry-thomas/text/ch29_chapter_twenty_eight.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "I added paragraph breaks and punctuation, and corrected for x’s and z’s, which Mrs. Carstairs had omitted in her alphabe",
+          "ok": true,
+          "pos": 1163
+        }
+      ],
+      "words": 33
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "Cordelia Carstairs did not die from childbirth. I killed her at Everett Carstairs’s urging: He promised to marry me if I",
+          "ok": true,
+          "pos": 2212
+        }
+      ],
+      "words": 27
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "Fifteen years after we were married, one day he asked if I would still kill for him. Then he began to pay attention to a",
+          "ok": true,
+          "pos": 2416
+        }
+      ],
+      "words": 70
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "I pounded on the door with the trowel that had been provided and was met with resolute silence. Yet as I began the mason",
+          "ok": true,
+          "pos": 3205
+        }
+      ],
+      "words": 34
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "If anyone is reading this, something must have happened to me. But the truth should be known. Yes, I killed Cordelia Car",
+          "ok": true,
+          "pos": 4123
+        }
+      ],
+      "words": 36
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "But I’m not sure,” continued Miss Charlotte, “whether the message on Mrs. Carstairs’s wedding petticoat would pass muste",
+          "ok": true,
+          "pos": 5624
+        }
+      ],
+      "words": 58
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "The parlor looked eerily undisturbed. A murder scene should be more disorderly, shouldn’t it? One where a gun had been d",
+          "ok": true,
+          "pos": 6239
+        }
+      ],
+      "words": 36
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "Her grandfather had had a pair of vases that looked exactly like this one, with etched peacocks and flowers, gifts from ",
+          "ok": true,
+          "pos": 7833
+        }
+      ],
+      "words": 52
+    },
+    {
+      "block": "原句9",
+      "no": 9,
+      "segments": [
+        {
+          "text": "I’m afraid we lack enough evidence. And frankly, ever since Lord Ingram was wrongly arrested, Scotland Yard has been ver",
+          "ok": true,
+          "pos": 10976
+        }
+      ],
+      "words": 51
+    },
+    {
+      "block": "原句10",
+      "no": 10,
+      "segments": [
+        {
+          "text": "You probably didn’t come just to be our kindly aunt, did you, Aunt Watson",
+          "ok": true,
+          "pos": 14803
+        }
+      ],
+      "words": 14
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 38,
+        "关键词": 9,
+        "为什么这样写": 70,
+        "读者视角提示": 33
+      },
+      "cjk_ratio": {
+        "中文理解": 0.63,
+        "关键词": 0.13,
+        "为什么这样写": 0.47,
+        "读者视角提示": 0.62
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 39,
+        "关键词": 17,
+        "为什么这样写": 58,
+        "读者视角提示": 41
+      },
+      "cjk_ratio": {
+        "中文理解": 0.51,
+        "关键词": 0.24,
+        "为什么这样写": 0.34,
+        "读者视角提示": 0.79
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 84,
+        "关键词": 14,
+        "为什么这样写": 58,
+        "读者视角提示": 28
+      },
+      "cjk_ratio": {
+        "中文理解": 0.61,
+        "关键词": 0.18,
+        "为什么这样写": 0.27,
+        "读者视角提示": 0.62
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 41,
+        "关键词": 11,
+        "为什么这样写": 81,
+        "读者视角提示": 43
+      },
+      "cjk_ratio": {
+        "中文理解": 0.91,
+        "关键词": 0.16,
+        "为什么这样写": 0.45,
+        "读者视角提示": 0.67
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 48,
+        "关键词": 15,
+        "为什么这样写": 65,
+        "读者视角提示": 43
+      },
+      "cjk_ratio": {
+        "中文理解": 0.67,
+        "关键词": 0.23,
+        "为什么这样写": 0.45,
+        "读者视角提示": 0.75
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 84,
+        "关键词": 19,
+        "为什么这样写": 72,
+        "读者视角提示": 40
+      },
+      "cjk_ratio": {
+        "中文理解": 0.7,
+        "关键词": 0.25,
+        "为什么这样写": 0.43,
+        "读者视角提示": 0.75
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 54,
+        "关键词": 16,
+        "为什么这样写": 63,
+        "读者视角提示": 49
+      },
+      "cjk_ratio": {
+        "中文理解": 0.89,
+        "关键词": 0.21,
+        "为什么这样写": 0.41,
+        "读者视角提示": 0.89
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 69,
+        "关键词": 15,
+        "为什么这样写": 69,
+        "读者视角提示": 42
+      },
+      "cjk_ratio": {
+        "中文理解": 0.8,
+        "关键词": 0.23,
+        "为什么这样写": 0.44,
+        "读者视角提示": 0.67
+      }
+    },
+    {
+      "block": "原句9",
+      "cjk": {
+        "中文理解": 60,
+        "关键词": 13,
+        "为什么这样写": 52,
+        "读者视角提示": 27
+      },
+      "cjk_ratio": {
+        "中文理解": 0.68,
+        "关键词": 0.16,
+        "为什么这样写": 0.3,
+        "读者视角提示": 0.73
+      }
+    },
+    {
+      "block": "原句10",
+      "cjk": {
+        "中文理解": 17,
+        "关键词": 9,
+        "为什么这样写": 66,
+        "读者视角提示": 35
+      },
+      "cjk_ratio": {
+        "中文理解": 0.59,
+        "关键词": 0.19,
+        "为什么这样写": 0.47,
+        "读者视角提示": 0.59
+      }
+    }
+  ],
+  "form": {
+    "h1": "29. Chapter Twenty-Eight",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 10,
+    "block_median": 10.0,
+    "block_range": [
+      8,
+      13
+    ],
+    "profile": "mystery-thriller",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 10,
+    "quote_long": 0,
+    "segments": 10,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 2771,
+    "block_target": [
+      5,
+      9
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 31 章中位 10、最高 13（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

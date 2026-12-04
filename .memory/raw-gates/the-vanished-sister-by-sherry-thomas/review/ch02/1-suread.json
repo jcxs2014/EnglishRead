@@ -1,0 +1,67 @@
+{
+ "book": "the-vanished-sister-by-sherry-thomas",
+ "chapter": "ch02",
+ "text": "notes/books/mystery-thriller/the-vanished-sister-by-sherry-thomas/text/ch02_chapter_one.txt",
+ "facts": [
+  {
+   "fact": "1890 年 8 月，Mrs. Watson 与众人乘帆船在 North Devon 海岸出游。",
+   "anchor": "What a perfect day, thought Mrs. Watson drowsily.",
+   "start": 55,
+   "end": 104
+  },
+  {
+   "fact": "Penelope 已在法国读医五年（共七年学制）。",
+   "anchor": "Penelope, five years into her seven-year French medical education",
+   "start": 3119,
+   "end": 3184
+  },
+  {
+   "fact": "过去三年 Miss Charlotte 智胜 Moriarty，Moriarty 转入藏匿。",
+   "anchor": "ever since Miss Charlotte had outmaneuvered Moriarty",
+   "start": 2862,
+   "end": 2914
+  },
+  {
+   "fact": "悬崖上拿望远镜的女人来自 High Burrow，宅子属林肯郡的 Carstairs 家族。",
+   "anchor": "“The Carstairses of Lincolnshire,” said Miss Charlotte",
+   "start": 8150,
+   "end": 8204
+  },
+  {
+   "fact": "Philana Newell（Mrs. Newell 的孙女）新近与 Carstairs 家的小儿子订婚，Newell 一家将到 High Burrow 做客。",
+   "anchor": "Philana Newell, Mrs. Newell’s granddaughter, had become engaged recently to none other than the Carstairses’ younger son",
+   "start": 10590,
+   "end": 10710
+  },
+  {
+   "fact": "Justina 为当年拿 Joanna 在老公爵眼中的信誉相威胁而道歉，但声明并不认为提供体面伪装有错，且当年并无落实威胁的打算。",
+   "anchor": "I would like to apologize to you, Joanna.",
+   "start": 15629,
+   "end": 15670
+  },
+  {
+   "fact": "Justina 邀请 Joanna 与 Miss Redmayne 到 High Burrow 参加家庭聚会、见姨母与表亲。",
+   "anchor": "I should like you and Miss Redmayne to join us.",
+   "start": 17756,
+   "end": 17803
+  },
+  {
+   "fact": "Justina 以“表兄 Gordon 之女”的说法把 Penelope 纳入可受邀的亲属范围。",
+   "anchor": "“Miss Redmayne, being ostensibly our cousin Gordon’s daughter, is eminently eligible.",
+   "start": 17983,
+   "end": 18068
+  },
+  {
+   "fact": "Joanna 从未被自己的孩子叫过“母亲”——这是她对姐姐道歉的回应。",
+   "anchor": "I have never been called ‘mother’ by my own child.",
+   "start": 16524,
+   "end": 16574
+  },
+  {
+   "fact": "Justina 临走前承认 Joanna 走的路并不失败，反而证明她看错了。",
+   "anchor": "you did well and proved me wrong. Brava, Joanna, brava.",
+   "start": 18972,
+   "end": 19027
+  }
+ ]
+}

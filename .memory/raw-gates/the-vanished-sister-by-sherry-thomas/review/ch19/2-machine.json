@@ -1,0 +1,349 @@
+{
+  "chapter": 19,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/mystery-thriller/the-vanished-sister-by-sherry-thomas/ch19 chapter eighteen.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/mystery-thriller/the-vanished-sister-by-sherry-thomas/text/ch19_chapter_eighteen.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "There were four Holmes girls: Henrietta, Bernadine, Olivia, and Charlotte. Miss Charlotte and Miss Olivia had always bee",
+          "ok": true,
+          "pos": 654
+        }
+      ],
+      "words": 36
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "I thought her instructive. Livia cared so much what other people thought. My mother, too. Henrietta was the complete opp",
+          "ok": true,
+          "pos": 2814
+        }
+      ],
+      "words": 32
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "She didn’t say anything—never been the confiding kind, Amadea—but she did change her plans on me rather abruptly. She ar",
+          "ok": true,
+          "pos": 8906
+        }
+      ],
+      "words": 66
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "Rather cheered up, I’d say. She was a bit distracted when she first arrived. Tense, even fretful. But in a much more ant",
+          "ok": true,
+          "pos": 9550
+        }
+      ],
+      "words": 27
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "Yes, three parties. A mother-and-daughter pair who stayed three nights. An elderly gent who stayed two nights and did so",
+          "ok": true,
+          "pos": 14288
+        }
+      ],
+      "words": 45
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "On the surface, this would appear to negate certain possibilities, but if anything Mrs. Watson’s heart careened about in",
+          "ok": true,
+          "pos": 14787
+        }
+      ],
+      "words": 65
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "The wife was tall and gangly, the husband short and round, both plain as toast even before the addition of almost comica",
+          "ok": true,
+          "pos": 15859
+        }
+      ],
+      "words": 24
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "She didn’t and we didn’t press,” said the husband rather apologetically, “as we also can’t reveal too much of ourselves ",
+          "ok": true,
+          "pos": 17228
+        }
+      ],
+      "words": 28
+    },
+    {
+      "block": "原句9",
+      "no": 9,
+      "segments": [
+        {
+          "text": "I’ve always thought of cul-de-sacs as very fine things,” commented Miss Charlotte. “They tell you unequivocally that you",
+          "ok": true,
+          "pos": 18497
+        }
+      ],
+      "words": 34
+    },
+    {
+      "block": "原句10",
+      "no": 10,
+      "segments": [
+        {
+          "text": "We are builders of elegant theories, are we not?” Miss Charlotte pointed the tip of her slender umbrella south of the vi",
+          "ok": true,
+          "pos": 18779
+        }
+      ],
+      "words": 67
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 31,
+        "关键词": 14,
+        "为什么这样写": 67,
+        "读者视角提示": 26
+      },
+      "cjk_ratio": {
+        "中文理解": 0.31,
+        "关键词": 0.18,
+        "为什么这样写": 0.44,
+        "读者视角提示": 0.59
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 46,
+        "关键词": 23,
+        "为什么这样写": 64,
+        "读者视角提示": 40
+      },
+      "cjk_ratio": {
+        "中文理解": 0.69,
+        "关键词": 0.23,
+        "为什么这样写": 0.43,
+        "读者视角提示": 0.53
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 80,
+        "关键词": 15,
+        "为什么这样写": 52,
+        "读者视角提示": 30
+      },
+      "cjk_ratio": {
+        "中文理解": 0.77,
+        "关键词": 0.2,
+        "为什么这样写": 0.31,
+        "读者视角提示": 0.71
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 41,
+        "关键词": 14,
+        "为什么这样写": 63,
+        "读者视角提示": 45
+      },
+      "cjk_ratio": {
+        "中文理解": 0.82,
+        "关键词": 0.2,
+        "为什么这样写": 0.43,
+        "读者视角提示": 0.88
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 56,
+        "关键词": 16,
+        "为什么这样写": 85,
+        "读者视角提示": 37
+      },
+      "cjk_ratio": {
+        "中文理解": 0.6,
+        "关键词": 0.18,
+        "为什么这样写": 0.73,
+        "读者视角提示": 0.74
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 81,
+        "关键词": 15,
+        "为什么这样写": 71,
+        "读者视角提示": 30
+      },
+      "cjk_ratio": {
+        "中文理解": 0.76,
+        "关键词": 0.19,
+        "为什么这样写": 0.41,
+        "读者视角提示": 0.65
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 41,
+        "关键词": 16,
+        "为什么这样写": 57,
+        "读者视角提示": 37
+      },
+      "cjk_ratio": {
+        "中文理解": 0.89,
+        "关键词": 0.22,
+        "为什么这样写": 0.39,
+        "读者视角提示": 0.65
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 40,
+        "关键词": 13,
+        "为什么这样写": 60,
+        "读者视角提示": 34
+      },
+      "cjk_ratio": {
+        "中文理解": 0.82,
+        "关键词": 0.18,
+        "为什么这样写": 0.44,
+        "读者视角提示": 0.69
+      }
+    },
+    {
+      "block": "原句9",
+      "cjk": {
+        "中文理解": 48,
+        "关键词": 16,
+        "为什么这样写": 64,
+        "读者视角提示": 38
+      },
+      "cjk_ratio": {
+        "中文理解": 0.69,
+        "关键词": 0.2,
+        "为什么这样写": 0.47,
+        "读者视角提示": 0.75
+      }
+    },
+    {
+      "block": "原句10",
+      "cjk": {
+        "中文理解": 68,
+        "关键词": 15,
+        "为什么这样写": 70,
+        "读者视角提示": 24
+      },
+      "cjk_ratio": {
+        "中文理解": 0.47,
+        "关键词": 0.19,
+        "为什么这样写": 0.53,
+        "读者视角提示": 0.55
+      }
+    }
+  ],
+  "form": {
+    "h1": "19. Chapter Eighteen",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 10,
+    "block_median": 10.0,
+    "block_range": [
+      8,
+      13
+    ],
+    "profile": "mystery-thriller",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 10,
+    "quote_long": 0,
+    "segments": 10,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 3297,
+    "block_target": [
+      6,
+      10
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 31 章中位 10、最高 13（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

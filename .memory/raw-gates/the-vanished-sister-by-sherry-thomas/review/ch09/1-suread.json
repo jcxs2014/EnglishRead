@@ -1,0 +1,55 @@
+{
+ "book": "the-vanished-sister-by-sherry-thomas",
+ "chapter": "ch09",
+ "text": "notes/books/mystery-thriller/the-vanished-sister-by-sherry-thomas/text/ch09_chapter_eight.txt",
+ "facts": [
+  {
+   "fact": "Mrs. Watson 看到水中尸体，第一反应是自己还在做梦、没有醒来。",
+   "anchor": "She never woke up this morning.",
+   "start": 13,
+   "end": 44
+  },
+  {
+   "fact": "尸体没穿鞋，丝袜破烂，脚趾缺失数根。",
+   "anchor": "And several missing toes.",
+   "start": 2247,
+   "end": 2272
+  },
+  {
+   "fact": "Charlotte 以 Sherrinford Holmes 身份查看尸体，警告 Mrs. Watson：脸部最软的部分已被甲壳类啃食。",
+   "anchor": "the softest parts will have been picked clean",
+   "start": 3158,
+   "end": 3203
+  },
+  {
+   "fact": "尸体的脸在岩石上撞烂，嘴唇被啃光，露出牙根。",
+   "anchor": "the woman had no lips",
+   "start": 4070,
+   "end": 4091
+  },
+  {
+   "fact": "Mrs. Watson 想不起上次看姐姐的脚是什么时候，只记得那时十趾完好。",
+   "anchor": "all ten toes clean and intact",
+   "start": 4778,
+   "end": 4807
+  },
+  {
+   "fact": "Mrs. Watson 向警长承认：死者身高、体形、肤色与 High Burrow 的女主人有几分相似。",
+   "anchor": "bears a certain resemblance",
+   "start": 8149,
+   "end": 8176
+  },
+  {
+   "fact": "Charles Carstairs 赶到认尸，坚称死者绝不可能是他母亲，母亲只是“去了不知何处”。",
+   "anchor": "My mother has left for parts unknown.",
+   "start": 11964,
+   "end": 12001
+  },
+  {
+   "fact": "负责此案的警长是 Benson，已派警员骑马去 High Burrow。",
+   "anchor": "Sergeant Benson",
+   "start": 11297,
+   "end": 11312
+  }
+ ]
+}

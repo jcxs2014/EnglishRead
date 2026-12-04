@@ -1,0 +1,61 @@
+{
+ "book": "the-vanished-sister-by-sherry-thomas",
+ "chapter": "ch11",
+ "text": "notes/books/mystery-thriller/the-vanished-sister-by-sherry-thomas/text/ch11_chapter_ten.txt",
+ "facts": [
+  {
+   "fact": "验尸官 Merriweather 医生说死者死于溺亡，肺中有大量水。",
+   "anchor": "died of drowning",
+   "start": 302,
+   "end": 318
+  },
+  {
+   "fact": "医生确认：尸体上的割伤与底栖生物啃食痕迹都是死后造成的。",
+   "anchor": "took place after death as well",
+   "start": 1950,
+   "end": 1980
+  },
+  {
+   "fact": "医生检验肺部的水，确认是海水。",
+   "anchor": "It was salt water.",
+   "start": 4139,
+   "end": 4157
+  },
+  {
+   "fact": "尸体被发现的三天前，Justina 还活得好好的——那天正是 Mrs. Watson 一行抵达 High Burrow 的日子。",
+   "anchor": "very much alive and well",
+   "start": 3202,
+   "end": 3226
+  },
+  {
+   "fact": "Everett 坚称死者不是妻子：发际线形状不对，而且死者没有耳洞。",
+   "anchor": "this woman did not have pierced ears",
+   "start": 7278,
+   "end": 7314
+  },
+  {
+   "fact": "Everett 承认约十五年前 Justina 曾不告而别，他几天后在另一处产业找到她，两人在那里住了一周。",
+   "anchor": "about fifteen years ago",
+   "start": 11163,
+   "end": 11186
+  },
+  {
+   "fact": "Everett 说 Mrs. Albright 只是方便的挡箭牌，他不愿让妻子以为自己的心完全属于她。",
+   "anchor": "convenient decoy",
+   "start": 19438,
+   "end": 19454
+  },
+  {
+   "fact": "Everett 回答为何娶一个必须时时提防的女人：因为他爱她。",
+   "anchor": "Because I loved her, of course.",
+   "start": 20712,
+   "end": 20743
+  },
+  {
+   "fact": "Charlotte 注意到：物证显示死者死亡时间比 Mrs. Carstairs 失踪更久。",
+   "anchor": "dead for longer than Mrs. Carstairs had disappeared",
+   "start": 15426,
+   "end": 15477
+  }
+ ]
+}

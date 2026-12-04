@@ -1,0 +1,349 @@
+{
+  "chapter": 18,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/mystery-thriller/the-vanished-sister-by-sherry-thomas/ch18 chapter seventeen.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/mystery-thriller/the-vanished-sister-by-sherry-thomas/text/ch18_chapter_seventeen.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "Three years ago, Holmes had hired the lodge as her hiding place and stayed out of view for months—and from there she’d s",
+          "ok": true,
+          "pos": 212
+        }
+      ],
+      "words": 33
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "Lord Ingram had expected the question in the wake of his divorce but now, three years later, its arrival startled him. “",
+          "ok": true,
+          "pos": 1957
+        }
+      ],
+      "words": 29
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "The two men looked at each other. It was rather difficult to overstate the irony—and humor—of Mr. Gregory, a legendary s",
+          "ok": true,
+          "pos": 5114
+        }
+      ],
+      "words": 43
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "But she did meet the physical description you gave, though I’d have put her age as closer to forty-eight than fifty-seve",
+          "ok": true,
+          "pos": 6870
+        }
+      ],
+      "words": 35
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "At this point, a woman, who could very well be your Mrs. Whitehill, approached me and asked about the travel labels on m",
+          "ok": true,
+          "pos": 8402
+        }
+      ],
+      "words": 24
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "If Mrs. Whitehill’s heart had been felled by Mr. Gregory, what had made her turn around and head for the South West Coas",
+          "ok": true,
+          "pos": 10194
+        }
+      ],
+      "words": 23
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "That day at dinner Charlotte had not recited the entirety of the letter from “de Lacey” to Mrs. Carstairs. There had als",
+          "ok": true,
+          "pos": 11044
+        }
+      ],
+      "words": 49
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "They’d met on the first park bench and been reunited on the second one after his imprisonment by Moriarty. And the picni",
+          "ok": true,
+          "pos": 12649
+        }
+      ],
+      "words": 50
+    },
+    {
+      "block": "原句9",
+      "no": 9,
+      "segments": [
+        {
+          "text": "I doubt it,” said Mrs. Wellesley bluntly. “Noble House is all she has. Noble House is all she is. Not being the mistress",
+          "ok": true,
+          "pos": 15236
+        }
+      ],
+      "words": 36
+    },
+    {
+      "block": "原句10",
+      "no": 10,
+      "segments": [
+        {
+          "text": "Livia’s face flamed. Carriages rolled past as thunderously as locomotives. And every shopper on Regent Street seemed to ",
+          "ok": true,
+          "pos": 15911
+        }
+      ],
+      "words": 27
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 45,
+        "关键词": 15,
+        "为什么这样写": 69,
+        "读者视角提示": 39
+      },
+      "cjk_ratio": {
+        "中文理解": 0.8,
+        "关键词": 0.23,
+        "为什么这样写": 0.46,
+        "读者视角提示": 0.8
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 47,
+        "关键词": 10,
+        "为什么这样写": 71,
+        "读者视角提示": 40
+      },
+      "cjk_ratio": {
+        "中文理解": 0.7,
+        "关键词": 0.16,
+        "为什么这样写": 0.44,
+        "读者视角提示": 0.65
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 65,
+        "关键词": 12,
+        "为什么这样写": 57,
+        "读者视角提示": 30
+      },
+      "cjk_ratio": {
+        "中文理解": 0.79,
+        "关键词": 0.18,
+        "为什么这样写": 0.32,
+        "读者视角提示": 0.62
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 56,
+        "关键词": 18,
+        "为什么这样写": 82,
+        "读者视角提示": 38
+      },
+      "cjk_ratio": {
+        "中文理解": 0.84,
+        "关键词": 0.19,
+        "为什么这样写": 0.49,
+        "读者视角提示": 0.73
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 30,
+        "关键词": 15,
+        "为什么这样写": 70,
+        "读者视角提示": 35
+      },
+      "cjk_ratio": {
+        "中文理解": 0.6,
+        "关键词": 0.19,
+        "为什么这样写": 0.56,
+        "读者视角提示": 0.67
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 24,
+        "关键词": 12,
+        "为什么这样写": 67,
+        "读者视角提示": 34
+      },
+      "cjk_ratio": {
+        "中文理解": 0.49,
+        "关键词": 0.17,
+        "为什么这样写": 0.53,
+        "读者视角提示": 0.68
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 48,
+        "关键词": 12,
+        "为什么这样写": 72,
+        "读者视角提示": 29
+      },
+      "cjk_ratio": {
+        "中文理解": 0.48,
+        "关键词": 0.16,
+        "为什么这样写": 0.46,
+        "读者视角提示": 0.51
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 70,
+        "关键词": 12,
+        "为什么这样写": 60,
+        "读者视角提示": 39
+      },
+      "cjk_ratio": {
+        "中文理解": 0.8,
+        "关键词": 0.15,
+        "为什么这样写": 0.42,
+        "读者视角提示": 0.75
+      }
+    },
+    {
+      "block": "原句9",
+      "cjk": {
+        "中文理解": 43,
+        "关键词": 17,
+        "为什么这样写": 65,
+        "读者视角提示": 36
+      },
+      "cjk_ratio": {
+        "中文理解": 0.44,
+        "关键词": 0.25,
+        "为什么这样写": 0.48,
+        "读者视角提示": 0.68
+      }
+    },
+    {
+      "block": "原句10",
+      "cjk": {
+        "中文理解": 41,
+        "关键词": 12,
+        "为什么这样写": 68,
+        "读者视角提示": 34
+      },
+      "cjk_ratio": {
+        "中文理解": 0.66,
+        "关键词": 0.19,
+        "为什么这样写": 0.46,
+        "读者视角提示": 0.64
+      }
+    }
+  ],
+  "form": {
+    "h1": "18. Chapter Seventeen",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 10,
+    "block_median": 10.0,
+    "block_range": [
+      8,
+      13
+    ],
+    "profile": "mystery-thriller",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 10,
+    "quote_long": 0,
+    "segments": 10,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 3135,
+    "block_target": [
+      6,
+      10
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 31 章中位 10、最高 13（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}
