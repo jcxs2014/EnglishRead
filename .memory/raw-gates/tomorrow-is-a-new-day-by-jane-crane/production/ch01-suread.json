@@ -1,0 +1,55 @@
+{
+ "book": "tomorrow-is-a-new-day-by-jane-crane",
+ "chapter": "ch01",
+ "text": "notes/books/novels/tomorrow-is-a-new-day-by-jane-crane/text/ch01_chapter_1.txt",
+ "facts": [
+  {
+   "fact": "Grace 与 Hope 的固定碰头点是肯辛顿花园阿尔伯特纪念堂后面一家无座位的咖啡亭外。",
+   "anchor": "outside a coffee hut, tucked away behind the Albert Memorial in Kensington Gardens",
+   "start": 559,
+   "end": 641
+  },
+  {
+   "fact": "Hope 抱怨 Faith 一走两年、钱花光了才回来，父母却不问一句就接纳她。",
+   "anchor": "doesn’t come home for two years but then toddles back once she’s out of cash",
+   "start": 106,
+   "end": 182
+  },
+  {
+   "fact": "Faith 回家两周，母亲已经在替她洗衣熨衣、收拾她到处乱扔的东西。",
+   "anchor": "She’s been home for two weeks and Mum’s already running around after her.",
+   "start": 2179,
+   "end": 2252
+  },
+  {
+   "fact": "Rob 是 Faith 少女时代的男友，如今是 Hope 的现任男友，这段旧事让两姐妹都别扭。",
+   "anchor": "Rob – Faith’s teenage boyfriend, Hope’s current boyfriend",
+   "start": 2830,
+   "end": 2887
+  },
+  {
+   "fact": "Grace 新升任主管后抱怨工作全是文书和排班争吵，怀念亲自做花束的日子。",
+   "anchor": "It’s all bloody paperwork and people bitching over rotas.",
+   "start": 4301,
+   "end": 4358
+  },
+  {
+   "fact": "母亲曾向 Hope 表示担心 Grace 与 David 的关系，Grace 以「一切都好」带过。",
+   "anchor": "Apparently, the last time she spoke to you, you said things weren’t going so well.",
+   "start": 5786,
+   "end": 5868
+  },
+  {
+   "fact": "Hope 身高近六英尺，一头天然蓬松的红卷发、一双绿色大眼睛，走到哪里都引人回头。",
+   "anchor": "At almost six-feet-tall, with a head of naturally bouncy red curls and enormous green eyes",
+   "start": 8840,
+   "end": 8930
+  },
+  {
+   "fact": "Hope 反讽 Grace 没有划界限，只是在十六岁就搬走，把父母留给她一个人应付。",
+   "anchor": "You moved out as soon as you were sixteen and left me to it!",
+   "start": 7553,
+   "end": 7613
+  }
+ ]
+}

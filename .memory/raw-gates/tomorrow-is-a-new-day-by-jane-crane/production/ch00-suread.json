@@ -1,0 +1,49 @@
+{
+ "book": "tomorrow-is-a-new-day-by-jane-crane",
+ "chapter": "ch00",
+ "text": "notes/books/novels/tomorrow-is-a-new-day-by-jane-crane/text/ch00_prologue.txt",
+ "facts": [
+  {
+   "fact": "开篇是四月一个潮湿的周二早晨，Grace 站在一座刚挖开的墓穴边上。",
+   "anchor": "just like the one Grace found herself standing at the edge of on that wet spring Tuesday morning",
+   "start": 813,
+   "end": 909
+  },
+  {
+   "fact": "花圈里别着一张黑边的白色卡片，雨水把墨迹晕开，她仍读懂了。",
+   "anchor": "the white card, edged in black, that had been tucked into the wreath",
+   "start": 193,
+   "end": 261
+  },
+  {
+   "fact": "Grace 厌恶「Sorry for your loss」这句话，因为死者并没有「丢失」，东西才会丢。",
+   "anchor": "Why are they lost? They’re not lost; they’re dead.",
+   "start": 468,
+   "end": 518
+  },
+  {
+   "fact": "细雨像亮片一样落在她的黑羊毛外套上，她手指已经冻得发麻。",
+   "anchor": "The drizzle sat lightly on top of Grace’s black wool jacket, like glitter.",
+   "start": 1110,
+   "end": 1184
+  },
+  {
+   "fact": "她意识到旁边几个吊唁者正看着她站在敞开的墓穴边自言自语。",
+   "anchor": "aware that a few other mourners were watching her standing by the open grave and muttering to herself",
+   "start": 1348,
+   "end": 1449
+  },
+  {
+   "fact": "她对着墓穴问：没有你，我以后该怎么办。",
+   "anchor": "‘What am I ever going to do without you?’",
+   "start": 1451,
+   "end": 1492
+  },
+  {
+   "fact": "她说他们本该还剩很多年，问对方自己现在该怎么办。",
+   "anchor": "‘We were supposed to have years left. What am I meant to do now?’",
+   "start": 1042,
+   "end": 1107
+  }
+ ]
+}
