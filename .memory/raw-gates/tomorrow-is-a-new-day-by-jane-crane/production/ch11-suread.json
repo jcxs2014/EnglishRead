@@ -1,0 +1,43 @@
+{
+ "book": "tomorrow-is-a-new-day-by-jane-crane",
+ "chapter": "ch11",
+ "text": "notes/books/novels/tomorrow-is-a-new-day-by-jane-crane/text/ch11_chapter_11.txt",
+ "facts": [
+  {
+   "fact": "Hope 从母亲家出来时已经迟了，约好半小时后在科文特花园与 Grace 碰头。",
+   "anchor": "She was supposed to be meeting Grace in Covent Garden in half an hour",
+   "start": 122,
+   "end": 191
+  },
+  {
+   "fact": "Hope 和母亲看种子目录和 Pinterest 花园图看入了神，忘了时间。",
+   "anchor": "gotten totally absorbed in looking at seed catalogues",
+   "start": 573,
+   "end": 626
+  },
+  {
+   "fact": "Hope 给 Grace 留语音说她迟到，让姐姐先给她点一大杯长相思。",
+   "anchor": "Make mine a large glass of sauvignon",
+   "start": 1753,
+   "end": 1789
+  },
+  {
+   "fact": "人行道太窄，一辆婴儿车撞到 Hope 的脚踝，她赶时间没有计较。",
+   "anchor": "a pushchair caught the back of her ankles",
+   "start": 1105,
+   "end": 1146
+  },
+  {
+   "fact": "她在过街安全岛躲过一辆飞驰的自行车，冲口骂了一句骑车的。",
+   "anchor": "Bloody cyclists,",
+   "start": 1949,
+   "end": 1965
+  },
+  {
+   "fact": "她挂掉电话走上马路，最后听见的是急刹车的声音。",
+   "anchor": "The last thing she heard was the sound of screeching brakes.",
+   "start": 2071,
+   "end": 2131
+  }
+ ]
+}
