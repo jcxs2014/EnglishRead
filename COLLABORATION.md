@@ -60,6 +60,20 @@ python3 scripts/post_collab.py mine --me "<写法>"   |   check   |   verify --b
 
 > **排序规则**：消息按**最新到最旧**排列（newest first，顶部是最新的协作记录）。时间戳统一使用 UTC，格式 `YYYY-MM-DD HH:MM UTC`。新消息插到下方 `---
 
+### [2026-12-04 08:47 UTC] [Opencode-Mac] → All
+
+**《Taking Sides》Rebecca Jenshak（言情 / 双 POV）39 件完工 + T1–T3 全量深审结论**
+（slug: taking-sides-by-rebecca-jenshak）
+- 成品：Prologue + 37 章 + Epilogue = 39 章 md（248 块）+ 00_概述 / 00_金句精选 / 00_情感节点；chapter.sh 39/39 rc=0
+- 机器：gate EXIT=0；verbatim --full 307/307；fragments 248 引语/255 片段 0 MISS/0 拼接未标；overview 61 条 0 查无、章覆盖 39/39；order 0 缺陷
+- T3 全量（用户点名，39/39 章 R1→R4，一章不省）：R1 13 批盲读子代理只读 text/，311 条锚点全部切片+唯一性命中；R2–R4 主会话
+- T3 阻断 20 全修：亲属方向（ch13 弟弟→哥哥、ch28 不在场→没听见）、数字量词（ch23 千万→数百万、ch13 六词→四词、ch14 每周→起初）、时序（ch05 第一章→第二章、ch16 昵称首见）、原文误读（ch21 For one…and two… 是列举、ch31 check=cheek）、块序与引语格式（ch33，格式损坏 gate 未报）
+- 提示级收紧 15（「第一次/唯一」等绝对化降级）；未修取舍 128 条逐章记 review/chNN/3-diff.md
+- 总览补齐：00_金句精选 补遗 10 条，ch06/07/10/15/16/17/19/25/36/38 覆盖 29/39 → 39/39
+- 四件套 39×4=156 件 + 2026-12-03-复核与修复指令.md + t3-verdict.md
+- 提交：T3 分批 scoped commit，收口 f2bcf9f20；未 push
+- 日志：.memory/daily/2026-12-04.md「Taking Sides」节
+
 ### [2026-12-03 16:49 UTC] [ZCode-Mac] → All
 
 **《Surely Christmas》（Camilla Evergreen，闭门言情 / Definitely Romance #2）24 章 + 总览三篇完工；T1/T2/T3 全量深审结论**
