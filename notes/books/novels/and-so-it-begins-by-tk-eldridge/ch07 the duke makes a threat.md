@@ -6,7 +6,7 @@ modified: "2026-12-05"
 # 07. Chapter 7
 
 ## 本章导航
-- **一句话概括**：2023 年白宫为非洲大陆自贸区代表团举行的招待会上，乔与阿伊莎以珠宝和纳米设备为伪装入场；乔当众斥责里士满公爵阿什顿·伦诺克斯的厌女言行，离场时收到他的威胁。
+- **一句话概括**：2023 年白宫为非洲大陆自贸区代表团举行的招待会上，乔与阿伊莎借大使阿迪勒·曼苏里的家族关系、以珠宝和纳米设备为伪装入场；乔当众斥责里士满公爵阿什顿·伦诺克斯的厌女言行，离场时收到他的威胁。
 - **情感弧线位置**：主线对手阿什顿正式登场，乔与他的敌意关系由此起头；也是她从「幕后组织者」走到「公开对抗」的一幕。
 - **Tropes 兑现/反转**：兑现 enemies to lovers 的敌意开场、masquerade（礼服即装备）；反转是乔不靠魅力周旋，而是当众撕破脸。
 - **人物弧线**：乔：从礼貌克制的宾客，到公开斥责、拒绝退让；阿什顿：从轻佻的公爵，到被羞辱后放出威胁；阿伊莎：情报搭档，留下来继续套取信息。
@@ -26,21 +26,21 @@ modified: "2026-12-05"
 **中文理解**：「这位是阿什顿·伦诺克斯阁下，英格兰里士满公爵、苏格兰伦诺克斯公爵。」那人留着修剪成短波浪的深红头发，眼睛随光线在蓝与绿之间变换。那套燕尾服极为合身，为宽肩、窄臀，以及一个注重外表的人所拥有的结实四肢量身裁剪。
 **关键词**：His Grace、Ashton Lennox、Duke of Richmond、Duke of Lennox、eyes that shifted、The tux fit him perfectly、physical appearance
 **为什么这样写**：介绍词把两个公爵领地名念全，等于把此人的分量先摆上桌；接着镜头从上到下扫过：发色、变色的眼睛、合身的燕尾服。最后半句「spent time on his physical appearance」是判断句，暗示这副外表是经营出来的，不是天生的。
-**读者视角提示**：注意「eyes that shifted from blue to green」——超自然的暗示藏在生理细节里，叙述者不解释。名字与头衔要记牢：阿什顿·伦诺克斯，后文他会以「Ash」出现。
+**读者视角提示**：注意「eyes that shifted from blue to green」——超自然的暗示藏在生理细节里，叙述者不解释。名字与头衔要记牢：阿什顿·伦诺克斯，ch09 他会以「Ash」出现。
 
 > **原句 3:** "“A pleasure, Your Grace,” Jo said to the man, but didn’t offer her hand. Something about him had her hackles up before he’d even opened his mouth."
 
 **中文理解**：「幸会，阁下，」乔对他说，却没有伸手。他还没开口，她心里就已竖起防备。
 **关键词**：A pleasure、Your Grace、didn’t offer her hand、hackles up、before he’d even opened his mouth
 **为什么这样写**：一句话里有两个相反的动作：嘴上说幸会，手却不伸。叙述者不解释原因，只说「他还没开口」——防备先于证据，直觉比礼貌更早做出判断。
-**读者视角提示**：这是乔对这个人的第一次身体反应。记住「没有伸手」：在社交场合，这是明确的拒绝信号；后文两人的每一次靠近，都要回看这个起点。
+**读者视角提示**：这是乔对这个人的第一次身体反应。记住「没有伸手」：在社交场合，这是明确的拒绝信号——两人的关系从拒绝开始。
 
 > **原句 4:** "“It’s like those people who say we should take care of veterans before we take care of immigrants. Why is it one or the other? Why can’t it be both?”"
 
 **中文理解**：「就像那些人说，我们应该先照顾退伍军人，再照顾移民。为什么非得二选一？为什么不能两者都做？」
 **关键词**：take care of veterans、before we take care of immigrants、one or the other、Why can’t it be both
-**为什么这样写**：乔把「生物材料 vs 脏弹」的技术争论翻译成一句人人都懂的公共政策反驳：先军人还是先移民。两个反问短促、重复，像把对方的二选一逻辑当场拆掉；她的立场不是选边，而是拒绝被逼着选边。
-**读者视角提示**：注意她争的不是哪个威胁更大，而是「为什么只能有一个威胁」。这种「两者都要」的思路，正是她后来同时对付多条战线的底色。
+**为什么这样写**：乔用一个公共政策类比，把对方的二选一逻辑当场拆掉：先军人还是先移民。两个反问短促、重复，像把「只能选一个」的前提掀翻；她的立场不是选边，而是拒绝被逼着选边。
+**读者视角提示**：注意她争的不是哪个威胁更大，而是「为什么只能有一个威胁」。这种「两者都要」的思路，就是她面对复杂威胁时的底色。
 
 > **原句 5:** "“What’s wrong?” she said to him. “What’s wrong is that you’re an arrogant asshole with a penchant for misogynistic behavior and a talent for thinking you’re all that, when you’re not.”"
 
@@ -54,7 +54,7 @@ modified: "2026-12-05"
 **中文理解**：「我会尽我所能毁掉你的人生，乔琳·怀尔德主管。这是你唯一的警告。」说完他转身离开门厅，乔看着他坐进一辆林肯城市轿车的后座，被车带走。一阵寒意穿过她，她有一瞬间的预感。
 **关键词**：ruin your life、Director Jolene Wilder、your only warning、left the lobby、Lincoln Town Car、A shiver、a moment of premonition
 **为什么这样写**：威胁用全名与头衔说出，像一份正式宣战；接着不给乔回应，只写他上车离开，把空间留给她的身体反应——一阵寒意、一瞬间的预感。威胁的余波比威胁本身更响。
-**读者视角提示**：这句「唯一的警告」是全书主线的发令枪。乔的预感没有内容，只有方向；她知道这个人会改变她的人生，但不知道以什么方式。
+**读者视角提示**：这句「唯一的警告」是全书主线的发令枪。乔的预感没有内容，只有一阵寒意；威胁已经落下，回应还没有。
 
 ## 本章词汇
 

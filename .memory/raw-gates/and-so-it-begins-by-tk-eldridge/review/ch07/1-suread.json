@@ -1,0 +1,55 @@
+{
+ "book": "and-so-it-begins-by-tk-eldridge",
+ "chapter": "ch07",
+ "text": "notes/books/novels/and-so-it-begins-by-tk-eldridge/text/ch07_chapter_7.txt",
+ "facts": [
+  {
+   "fact": "日期：本篇场景标注为 2023 年、地点 College Park, MD，Aisha 与 Jolene 坐在 Bentley 后座等候下车。",
+   "anchor": "College Park, MD 2023",
+   "start": 41,
+   "end": 62
+  },
+  {
+   "fact": "数字：Aisha 对 Jolene 说，已经过去两年多，他们仍未查出这一切的幕后主使。",
+   "anchor": "It’s been over two years",
+   "start": 65,
+   "end": 89
+  },
+  {
+   "fact": "关系：Aisha 说明大使 Adil Mansouri 是她母亲的堂兄（first cousin），她自小称他 Uncle Adil，但严格说是表亲而非叔叔。",
+   "anchor": "He’s my mother’s first cousin.",
+   "start": 1269,
+   "end": 1299
+  },
+  {
+   "fact": "关系：Aisha 把 Jolene Wilder 介绍给大使，说明她是 The Wilder Institute 的 Director，也是自己的老板。",
+   "anchor": "This is Jolene Wilder, Director of The Wilder Institute and my boss.",
+   "start": 2783,
+   "end": 2851
+  },
+  {
+   "fact": "数字：Jolene 看上去像三十五六岁的女人，实际年龄约两百零七岁。",
+   "anchor": "two hundred and seven years old",
+   "start": 3816,
+   "end": 3847
+  },
+  {
+   "fact": "数字：白宫东厅晚宴约有来自 AfCFTA 联盟各成员国的一百名宾客。",
+   "anchor": "approximately one hundred guests",
+   "start": 2191,
+   "end": 2223
+  },
+  {
+   "fact": "关系：Jolene 在人群中认出 William Harrington 和他的新婚妻子 Alyssa Cartier Harrington。",
+   "anchor": "his new wife, Alyssa Cartier Harrington",
+   "start": 3596,
+   "end": 3635
+  },
+  {
+   "fact": "动作：Ashton Lennox 被 Jo 斥责、又被 Adil 警告后，把餐巾扔到盘子上并起身离席。",
+   "anchor": "He tossed his napkin onto his plate and rose from his seat.",
+   "start": 9887,
+   "end": 9946
+  }
+ ]
+}
