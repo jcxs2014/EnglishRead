@@ -82,7 +82,7 @@ modified: "2026-12-05"
 **中文理解**：我在十二岁那年就在 Brennar Holt 身上见过它。我在 Jess Aubry 身上见过。我在一个叫 Timon 的男孩身上见过——他像你一样带了四年剑，二十一岁死在 Greywater 的医务帐篷里，张着嘴；他们把他装进封闭的箱子，对着它唱，管那叫“光辉热”。
 **关键词**：Brennar Holt、Jess Aubry、Timon、radiant fever
 **为什么这样写**：三个名字排成一份名单，每个名字都是一次“我早见过”，这比任何论证都更能压垮她——因为名单证明这不是她的特例，而是流程。Timon 的细节全是身体与文书：张着嘴、封闭的箱子、唱、一个好听的名字 radiant fever；官方命名与死状并置，谎言不需要被指认就自己破了。
-**读者视角提示**：注意“张着嘴”——第一章她看着战场上张着嘴的尸体，第二章 Alvin 用它形容一个死去的骑士，下一段她将用它形容自己。
+**读者视角提示**：注意“张着嘴”——第一章她看着战场上下颌松垂的尸体，第二章 Alvin 用它形容一个死去的骑士，下一段她将用它形容自己。
 
 > **原句 11:** "Right now I'm asking you to hear what else I came to say." He leaned in until I could smell the road dust on his cloak. "You're not blessed, girl. You're dying. And they are measuring the girl.""
 

@@ -1,0 +1,55 @@
+{
+ "book": "a-bargain-of-bones-by-esther-whitt",
+ "chapter": "ch02",
+ "text": "notes/books/novels/a-bargain-of-bones-by-esther-whitt/text/ch02_2_seraphina.txt",
+ "facts": [
+  {
+   "fact": "书记员在巷口拦住塞拉菲娜，转达教区长已收下她的报告：北场守住，共四十三根钉，并说忏悔者正等她。",
+   "anchor": "North field, held, forty-three pins",
+   "start": 2872,
+   "end": 2907
+  },
+  {
+   "fact": "忏悔者在附属礼拜堂用黄铜尺宣读塞拉菲娜右前臂主圣痕的尺寸：边缘距腕骨四又四分之一，记为三级成熟组织。",
+   "anchor": "Margin at four and one quarter",
+   "start": 7057,
+   "end": 7087
+  },
+  {
+   "fact": "忏悔者数出塞拉菲娜肘上三处新卫星痕，最大半寸，命书记员按「上升」记录，而上次计数为零。",
+   "anchor": "Three visible. Largest at one half",
+   "start": 7910,
+   "end": 7944
+  },
+  {
+   "fact": "次日晨点名时塞拉菲娜收到密封调令：东去瓦尔登米尔修道院，随六十人纵队在一小时内出发。",
+   "anchor": "column of sixty leaving within the hour",
+   "start": 12244,
+   "end": 12283
+  },
+  {
+   "fact": "阿尔文说他在塞拉菲娜十二岁时就在布伦纳·霍尔特身上见过同样的圣痕蔓延模式。",
+   "anchor": "on Brennar Holt when you were twelve",
+   "start": 21146,
+   "end": 21182
+  },
+  {
+   "fact": "阿尔文告诉塞拉菲娜，佩特拉·安塞尔姆的名字今春已送到该隐办公室，教团已选定她接替塞拉菲娜的剑。",
+   "anchor": "They've already picked her, Seraphina",
+   "start": 22647,
+   "end": 22684
+  },
+  {
+   "fact": "阿尔文给塞拉菲娜一份加密地标路线，起点在旧阿什克罗夫特道淹死的里程碑以东三日路程，通向荒漠中被逐出教会的死灵法师玛洛·布莱克伍德。",
+   "anchor": "three days east of the drowned milepost",
+   "start": 24072,
+   "end": 24111
+  },
+  {
+   "fact": "塞拉菲娜最终选择向东，跨出瓦尔登米尔大道路边，走进荆棘，朝低丘后的低语荒原而去。",
+   "anchor": "stepped off the road, and the briar",
+   "start": 29410,
+   "end": 29445
+  }
+ ]
+}

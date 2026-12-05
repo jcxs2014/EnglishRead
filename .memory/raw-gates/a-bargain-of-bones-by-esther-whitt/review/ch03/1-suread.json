@@ -1,0 +1,55 @@
+{
+ "book": "a-bargain-of-bones-by-esther-whitt",
+ "chapter": "ch03",
+ "text": "notes/books/novels/a-bargain-of-bones-by-esther-whitt/text/ch03_3_seraphina.txt",
+ "facts": [
+  {
+   "fact": "叙述者（Seraphina）说自己已十一天没睡好，担心缺觉会让她犯错，打算向 Garrow 买两罐热病药膏。",
+   "anchor": "I hadn't slept properly in eleven days",
+   "start": 1875,
+   "end": 1913
+  },
+  {
+   "fact": "Alvin 曾告诉她从溺没的里程标往东步行三天可到；她左臂有伤，走不了三天，只能搭 Ashcroft 的马车。",
+   "anchor": "Three days east of the milepost",
+   "start": 2175,
+   "end": 2206
+  },
+  {
+   "fact": "那枚铜令牌在她口袋里装了九年、边缘磨光；Garrow 看到令牌后拒绝卖药也不给她马车票。",
+   "anchor": "from nine years in my pocket",
+   "start": 9364,
+   "end": 9392
+  },
+  {
+   "fact": "告示写明 Seraphina Bardot 是东部连的 Knight-Consecrate，在 Valdenmere 调防队伍出发后失踪。",
+   "anchor": "Knight-Consecrate, Eastern Company",
+   "start": 10824,
+   "end": 10858
+  },
+  {
+   "fact": "告示把她的身份标为 HOLLOW（空心者），并注明恩典放弃待签发 Writ。",
+   "anchor": "Designation: HOLLOW",
+   "start": 10922,
+   "end": 10941
+  },
+  {
+   "fact": "Garrow 说马厩里有两名审判官的书记官带账簿、四名见习骑士随行，正盘问入城旅人昨夜睡在哪里、与谁同睡。",
+   "anchor": "two clerks at the stables with ledgers",
+   "start": 11770,
+   "end": 11808
+  },
+  {
+   "fact": "她放弃往东的 ward-stone，改沿防线内侧往北，去两年前冬天失效、一直没人修补的界石处。",
+   "anchor": "the stones had failed two winters back",
+   "start": 21403,
+   "end": 21441
+  },
+  {
+   "fact": "她抵达的界碑是花岗岩，高一人半，倾斜十度，基座被黑水淹到第三行刻文。",
+   "anchor": "tilted ten degrees off true",
+   "start": 22940,
+   "end": 22967
+  }
+ ]
+}

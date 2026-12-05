@@ -42,7 +42,7 @@ modified: "2026-12-05"
 **为什么这样写**：三层递进：定义（别人用）→ 她听过（旁观）→ 她说过（共犯）。最后一句不写羞耻，只写皮肤绷紧，把道德冲击落在身体上。Hollow 的定义本身也很精确：“walked and talked” 保留了人的外表，“nothing left inside it the Light could find” 把判断权交给光——她无法自辩，因为检验标准不在她手里。
 **读者视角提示**：注意这个词是宗教术语，不是法律术语。它先取消她的灵魂，再取消她的补给权。
 
-> **原句 5:** "Pending Writ. They had written it before I'd made it off the road. Who had held the pen? Someone had counted heads at the midday halt and found one missing and had not waited an hour."
+> **原句 5:** "Pending Writ. They had written it before I'd made it off the road. Who had held the pen? Someone had counted heads at the midday halt and found one missing and had not waited an hour. Three years the chapterhouse couldn't find the coin to mend a palisade gap. This they'd managed between a head-count and dusk."
 
 **中文理解**：等候 Writ。我还没离开那条路，他们就已经写好了。谁握的笔？有人在正午歇脚时点了人数、发现少一个，连一个钟头都没等。三年了，chapterhouse 找不出钱来补栅栏的缺口；这件事他们却在一次点数和天黑之间办成了。
 **关键词**：before I'd made it off the road、had not waited an hour
