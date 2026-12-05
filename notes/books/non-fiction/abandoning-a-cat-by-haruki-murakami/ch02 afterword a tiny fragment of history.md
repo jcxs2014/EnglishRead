@@ -35,7 +35,7 @@ modified: "2026-12-05"
 
 > **原句 1:** "For quite some time I’ve been wanting to write about my late father and his life in some sort of organized fashion, but time passed by and I just couldn’t get started. For one thing, I feel kind of reluctant to write about my family, and I just couldn’t figure out where to begin and what approach to take."
 
-**中文理解**：村上很久以来就想把亡父的一生有条理地写下来，但时间过去，始终没能动笔。原因之一是他不太愿意写自己的家庭，也不知道从哪里开始、用什么写法。
+**中文理解**：村上很久以来就想把亡父的一生有条理地写下来，但时间过去，迟迟没能动笔。原因之一是他不太愿意写自己的家庭，也不知道从哪里开始、用什么写法。
 
 **关键词**：late father / organized fashion / reluctant / where to begin / what approach
 
