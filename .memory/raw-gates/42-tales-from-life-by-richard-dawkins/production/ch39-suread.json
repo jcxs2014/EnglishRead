@@ -1,0 +1,43 @@
+{
+ "book": "42-tales-from-life-by-richard-dawkins",
+ "chapter": "ch39",
+ "text": "notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/text/ch39_38_the_copepod_s_tale.txt",
+ "facts": [
+  {
+   "fact": "海克尔美丽的桡足类图版已成为整部《自然界的艺术形态》的象征。",
+   "anchor": "Not surprisingly, Haeckel’s beautiful copepod picture has come to stand for his whole Art Forms in Nature collection.",
+   "start": 75,
+   "end": 192
+  },
+  {
+   "fact": "它们是浮游生物（plankton），planktos 在希腊语里意为“漫游、漂流”。",
+   "anchor": "They are denizens of the plankton, and planktos is Greek for wandering or drifting.",
+   "start": 446,
+   "end": 529
+  },
+  {
+   "fact": "约一半的桡足类是寄生虫。",
+   "anchor": "About half of all copepods are parasites.",
+   "start": 653,
+   "end": 694
+  },
+  {
+   "fact": "一项估计认为全球桡足类数量超过 10^21，即一千万亿亿。",
+   "anchor": "One estimate of worldwide copepod numbers puts the figure at more than 10^21, or a thousand billion billion.",
+   "start": 959,
+   "end": 1067
+  },
+  {
+   "fact": "桡足类是海洋食物链中主要的第二环节。",
+   "anchor": "They are the principal second step in the food chains of the world’s oceans.",
+   "start": 1068,
+   "end": 1144
+  },
+  {
+   "fact": "自然选择偏爱那些不被吃掉的桡足类，而不是把“食物链环节”当命运。",
+   "anchor": "Natural selection favours those copepods who don’t get eaten",
+   "start": 2143,
+   "end": 2203
+  }
+ ]
+}
