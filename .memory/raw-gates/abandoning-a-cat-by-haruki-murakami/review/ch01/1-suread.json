@@ -1,0 +1,289 @@
+{
+ "book": "abandoning-a-cat-by-haruki-murakami",
+ "chapter": "ch01",
+ "text": "notes/books/non-fiction/abandoning-a-cat-by-haruki-murakami/text/ch01_abandoning_a_cat.txt",
+ "facts": [
+  {
+   "fact": "父亲骑自行车载村上，把一只成年母猫装进箱子送到 Koroen 海边，放在树丛中便掉头回家；到家开门时，刚被丢掉的猫已先到门口，竖着尾巴喵叫迎接。",
+   "anchor": "arrived at the beach at Koroen, set the box down among some trees",
+   "start": 1575,
+   "end": 1640
+  },
+  {
+   "fact": "父亲每天早饭前坐在家中玻璃圆筒内那尊菩萨像前，闭眼诵经良久；村上幼时问他为谁祈祷，他答是为战争中死去的人——包括阵亡的日本兵和作为敌人的中国人。",
+   "anchor": "he would sit for a long time in front of the butsudan shrine",
+   "start": 3368,
+   "end": 3428
+  },
+  {
+   "fact": "祖父 Benshiki 70 岁时、1958 年 8 月 25 日早晨 8:50 在京都山科（东山区）Keihan Keishin 线无人看守道口被列车撞死（当日台风下雨、撑伞、耳背）；长子 Shimei 辞去大阪税务署工作继任 Anyoji 寺住持，后由其子 Junichi 接任。",
+   "anchor": "at eight fifty on the morning of August 25, 1958, he was struck by a train",
+   "start": 6202,
+   "end": 6276
+  },
+  {
+   "fact": "父亲幼年被送到奈良某寺当弟子（意在送养给住持家），后因不适应新环境、受寒伤身而返回京都家中；父亲从不提此事，是堂兄 Junichi 告诉村上的。",
+   "anchor": "he was sent to be an apprentice at a temple somewhere in Nara",
+   "start": 12907,
+   "end": 12968
+  },
+  {
+   "fact": "父亲 1936 年从东山中学毕业、18 岁入 Seizan 学寮，因忘办手续失去四年缓征，1938 年 20 岁被征入第 16 师团第 16 辎重联队；第 20 步兵联队 1937 年 12 月攻入南京，父亲晚了近一年，村上得知后如释重负。",
+   "anchor": "My father was drafted in August 1938.",
+   "start": 19085,
+   "end": 19122
+  },
+  {
+   "fact": "父亲只对村上讲过一次战争：所属部队处决一名被俘中国士兵，那人知道自己要死却不挣扎、不露惧色，闭目静坐，被军刀斩首；父亲说其态度堪称典范，终其一生怀有敬意。",
+   "anchor": "he told me a story about how his unit had executed a captured Chinese soldier",
+   "start": 23725,
+   "end": 23802
+  },
+  {
+   "fact": "父亲 1941 年 11 月 30 日退役（珍珠港事件前八天）；他原属的第 16 师团后被送往菲律宾，第 20 联队至 1942 年 2 月 15 日仅剩 378 人，全师团 18,000 人中仅 580 人生还，死亡率逾 96%。",
+   "anchor": "on November 30, 1941, my father was released from military service",
+   "start": 34330,
+   "end": 34396
+  },
+  {
+   "fact": "村上婚后、专职写作后与父亲疏远，二十多年不见面、非必要不交谈；父亲 2008 年 8 月 90 岁在京都西阵医院临终前几天，两人面对面交谈并达成某种和解；全书以庭院松树上那只爬上却下不来的小白猫收尾。",
+   "anchor": "My father and I finally talked face-to-face shortly before he died",
+   "start": 49151,
+   "end": 49217
+  }
+ ],
+ "relations": [
+  {
+   "a": "村上春树",
+   "b": "父亲",
+   "relation": "父子；村上少年成绩平平令父亲失望，成年后约二十多年不相见，父亲临终前几天在京都西阵医院和解"
+  },
+  {
+   "a": "父亲",
+   "b": "祖父 Benshiki",
+   "relation": "父子；父亲是六兄弟中的次子，祖父是 Anyoji 寺住持"
+  },
+  {
+   "a": "祖父 Benshiki",
+   "b": "Anyoji 寺",
+   "relation": "住持；原为爱知县农家幼子，被送寺院修行后出任京都 Anyoji 寺住持"
+  },
+  {
+   "a": "伯父 Shimei",
+   "b": "祖父 Benshiki",
+   "relation": "长子；原想当兽医，战后在大阪税务署任课长，祖父死后辞职称继 Anyoji 寺住持"
+  },
+  {
+   "a": "Shimei",
+   "b": "Junichi",
+   "relation": "父子；Junichi 后来接任 Anyoji 寺住持，并告知村上父亲幼年被送养及 Shimei 继任的缘由"
+  },
+  {
+   "a": "Junichi",
+   "b": "村上春树",
+   "relation": "堂兄弟；向村上提供父亲童年送养、Shimei 接任寺院等家族信息"
+  },
+  {
+   "a": "母亲",
+   "b": "父亲",
+   "relation": "夫妻；祖父死讯传来当夜，母亲哭着抱住父亲求他「千万不要答应接手寺院」"
+  },
+  {
+   "a": "母亲",
+   "b": "村上春树",
+   "relation": "母子；大阪船场商家长女、国文教师，战时婚约对象死于战争"
+  },
+  {
+   "a": "父亲",
+   "b": "被俘中国士兵",
+   "relation": "处决的讲述者/目击者；父亲说该俘虏闭目静坐、毫不挣扎地被军刀斩首，并称其态度堪称典范"
+  },
+  {
+   "a": "父亲",
+   "b": "16 师团阵亡战友",
+   "relation": "同袍；父亲每天晨祷即为包括他们在内的战争死者祈祷，晚年因独活而痛苦"
+  },
+  {
+   "a": "村上春树",
+   "b": "两只猫",
+   "relation": "童年记忆；被丢到 Koroen 海边却先回家的母猫，以及爬上庭院松树却下不来的小白猫"
+  }
+ ],
+ "numbers": [
+  {
+   "value": "1955",
+   "meaning": "村上上小学低年级、全家住 Shukugawa 的年份（约数）",
+   "anchor": "so it was probably around 1955, or a little later",
+   "start": 1196,
+   "end": 1245
+  },
+  {
+   "value": "1958-08-25",
+   "meaning": "祖父 Benshiki 被 Keihan Keishin 线列车撞死的日期",
+   "anchor": "at eight fifty on the morning of August 25, 1958",
+   "start": 6202,
+   "end": 6250
+  },
+  {
+   "value": "70 岁",
+   "meaning": "祖父死亡时的年龄",
+   "anchor": "when he was seventy, at eight fifty on the morning",
+   "start": 6181,
+   "end": 6231
+  },
+  {
+   "value": "1938-08",
+   "meaning": "父亲被征入伍的月份",
+   "anchor": "My father was drafted in August 1938.",
+   "start": 19085,
+   "end": 19122
+  },
+  {
+   "value": "1937-12",
+   "meaning": "第 20 步兵联队攻入南京的月份",
+   "anchor": "took place the previous year, in December 1937",
+   "start": 19180,
+   "end": 19226
+  },
+  {
+   "value": "1941-11-30",
+   "meaning": "父亲退役、恢复平民身份的日期",
+   "anchor": "on November 30, 1941, my father was released",
+   "start": 34330,
+   "end": 34374
+  },
+  {
+   "value": "八天",
+   "meaning": "父亲退役距珍珠港事件的天数",
+   "anchor": "November 30 was eight days before the attack on Pearl Harbor",
+   "start": 34437,
+   "end": 34497
+  },
+  {
+   "value": "1945-06-12",
+   "meaning": "父亲收到第三次征兵令的日期",
+   "anchor": "On June 12, 1945, after he had entered Kyoto Imperial University",
+   "start": 41298,
+   "end": 41362
+  },
+  {
+   "value": "1947-09",
+   "meaning": "父亲从京都帝国大学文学部毕业的月份",
+   "anchor": "graduated in September 1947",
+   "start": 35799,
+   "end": 35826
+  },
+  {
+   "value": "1949-01",
+   "meaning": "村上出生的月份",
+   "anchor": "I was born in January 1949",
+   "start": 42156,
+   "end": 42182
+  },
+  {
+   "value": "1944-10",
+   "meaning": "父亲入京都帝国大学文学部的月份（校方记录）",
+   "anchor": "literature department of Kyoto Imperial University in October 1944",
+   "start": 35728,
+   "end": 35794
+  },
+  {
+   "value": "1945-08-15",
+   "meaning": "战争结束日",
+   "anchor": "on August 15, the war ended, and on October 28 my father was released",
+   "start": 41814,
+   "end": 41883
+  },
+  {
+   "value": "18,000",
+   "meaning": "第 16 师团原有人数",
+   "anchor": "out of a division that had originally numbered 18,000 men",
+   "start": 39730,
+   "end": 39787
+  },
+  {
+   "value": "580",
+   "meaning": "第 16 师团生还人数",
+   "anchor": "with ultimately only 580 survivors",
+   "start": 39695,
+   "end": 39729
+  },
+  {
+   "value": "96%",
+   "meaning": "第 16 师团死亡率",
+   "anchor": "a death rate exceeding 96 percent",
+   "start": 39789,
+   "end": 39822
+  },
+  {
+   "value": "378",
+   "meaning": "第 20 步兵联队 1942-02-15 剩余人数",
+   "anchor": "the 20th Infantry Regiment was reduced to 378 men",
+   "start": 37641,
+   "end": 37690
+  },
+  {
+   "value": "2008-08",
+   "meaning": "父亲去世的月份",
+   "anchor": "he died, in August 2008, at the age of ninety",
+   "start": 18796,
+   "end": 18841
+  },
+  {
+   "value": "90 岁",
+   "meaning": "父亲去世时的年龄",
+   "anchor": "he died, in August 2008, at the age of ninety",
+   "start": 18796,
+   "end": 18841
+  },
+  {
+   "value": "1917-12-01",
+   "meaning": "父亲出生日期",
+   "anchor": "My father was born on December 1, 1917",
+   "start": 7414,
+   "end": 7452
+  },
+  {
+   "value": "1936",
+   "meaning": "父亲从东山中学毕业、入 Seizan 学寮前一年",
+   "anchor": "in 1936 and entered the School for Seizan Studies at eighteen",
+   "start": 16057,
+   "end": 16118
+  },
+  {
+   "value": "1938-10-03",
+   "meaning": "父亲从宇品港乘运输船出发的日期",
+   "anchor": "boarded a troop transport in Ujina Harbor on October 3, 1938",
+   "start": 19711,
+   "end": 19771
+  },
+  {
+   "value": "1939-08-20",
+   "meaning": "父亲随部队返回日本的日期",
+   "anchor": "returned to Japan on August 20, 1939",
+   "start": 27006,
+   "end": 27042
+  },
+  {
+   "value": "二十多年",
+   "meaning": "父子互不见面的年数",
+   "anchor": "didn’t see each other for over twenty years",
+   "start": 48406,
+   "end": 48449
+  },
+  {
+   "value": "96 岁",
+   "meaning": "母亲当时的年龄",
+   "anchor": "My mother, who is now ninety-six",
+   "start": 43635,
+   "end": 43667
+  },
+  {
+   "value": "四五百家",
+   "meaning": "Anyoji 寺的檀家数",
+   "anchor": "four or five hundred families in its parish",
+   "start": 5258,
+   "end": 5301
+  }
+ ]
+}

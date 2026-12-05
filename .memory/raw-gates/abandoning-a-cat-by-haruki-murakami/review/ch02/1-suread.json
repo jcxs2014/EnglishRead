@@ -1,0 +1,93 @@
+{
+ "book": "abandoning-a-cat-by-haruki-murakami",
+ "chapter": "ch02",
+ "text": "notes/books/non-fiction/abandoning-a-cat-by-haruki-murakami/text/ch02_afterword_a_tiny_fragment_of_history.txt",
+ "facts": [
+  {
+   "fact": "作者多年想写已故父亲的一生却迟迟无法动笔，这念头像卡在喉咙的一小块骨头盘桓多年；后来他想起曾与父亲去海边弃猫，从这件事写起，其余内容便顺畅流出。",
+   "anchor": "I remembered the time my father and I went to the seaside to get rid of a cat",
+   "start": 446,
+   "end": 523
+  },
+  {
+   "fact": "他写作的原因之一，是要展示战争能多深地改变一个普通、鲜为人知的公民，并影响其生活与心智；在此个案中，这一切的结果就是“我”。",
+   "anchor": "how deeply war can transform a person—an ordinary, little-known citizen",
+   "start": 661,
+   "end": 732
+  },
+  {
+   "fact": "父亲命运只要改变一分，“我”就不会存在；作者因此说历史是从无数可能性中诞生的单一、无情的现实。",
+   "anchor": "my father’s fate had changed by even a fraction, the fact is I wouldn’t exist",
+   "start": 841,
+   "end": 918
+  },
+  {
+   "fact": "历史不只在过去，它会成为流淌在意识与无意识中的热血，并必然传给下一代；作者所写既是个人故事，也是造就整个世界的更大故事的一小片。",
+   "anchor": "history is not simply in the past",
+   "start": 1013,
+   "end": 1046
+  },
+  {
+   "fact": "作者声明无意把此文写成某种讯息，只想如实呈现这段发生在历史偏僻角落的未知故事。",
+   "anchor": "I didn’t intend, though, to write this as some kind of message",
+   "start": 1402,
+   "end": 1464
+  },
+  {
+   "fact": "这篇短文最初在 Bungeishunju 杂志发表，该社编辑部为其核对事实，作者深表感谢；他斟酌发表形式后决定出单行本，文末落款 2020 年 2 月。",
+   "anchor": "The editorial staff of Bungeishunju fact-checked the essay",
+   "start": 1859,
+   "end": 1917
+  }
+ ],
+ "relations": [
+  {
+   "a": "作者",
+   "b": "父亲",
+   "relation": "父子；作者长期想写父亲的一生，并回忆与父亲去海边弃猫"
+  },
+  {
+   "a": "作者",
+   "b": "猫",
+   "relation": "作者成长过程中身边有猫；曾与父亲去海边把猫丢弃"
+  },
+  {
+   "a": "父亲",
+   "b": "战争",
+   "relation": "战争深刻改变这位普通公民的一生与心智"
+  },
+  {
+   "a": "作者",
+   "b": "Bungeishunju 编辑部",
+   "relation": "该编辑部为首次发表于其杂志的文章核对事实，作者致谢"
+  },
+  {
+   "a": "历史",
+   "b": "下一代",
+   "relation": "历史成为意识与无意识中的热血，并必然传给下一代"
+  }
+ ],
+ "numbers": [
+  {
+   "value": "one",
+   "meaning": "写作原因之一（One reason）",
+   "anchor": "One reason I wanted to write this was",
+   "start": 615,
+   "end": 652
+  },
+  {
+   "value": "February",
+   "meaning": "落款月份（2 月）",
+   "anchor": "February 2020",
+   "start": 2001,
+   "end": 2014
+  },
+  {
+   "value": "2020",
+   "meaning": "文末落款年份",
+   "anchor": "February 2020",
+   "start": 2001,
+   "end": 2014
+  }
+ ]
+}

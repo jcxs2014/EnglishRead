@@ -1,0 +1,514 @@
+{
+  "chapter": 1,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/non-fiction/abandoning-a-cat-by-haruki-murakami/ch01 abandoning a cat.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/non-fiction/abandoning-a-cat-by-haruki-murakami/text/ch01_abandoning_a_cat.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "And, as is the case with most children and parents, I imagine, some of my memories of my father are happy, some not quit",
+          "ok": true,
+          "pos": 202
+        }
+      ],
+      "words": 49
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "When we were living in Shukugawa (part of Nishinomiya City, in Hyogo Prefecture), one day we went to the beach to get ri",
+          "ok": true,
+          "pos": 493
+        }
+      ],
+      "words": 34
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "At home, my father and I got off the bike—discussing how we felt sorry for the cat, but what could we do?—and when we op",
+          "ok": true,
+          "pos": 2147
+        }
+      ],
+      "words": 64
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "Every morning, before breakfast, he would sit for a long time in front of the butsudan shrine in our home, intently reci",
+          "ok": true,
+          "pos": 3302
+        }
+      ],
+      "words": 48
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "Once, when I was a child, I asked him whom he was praying for. And he replied that it was for those who had died in the ",
+          "ok": true,
+          "pos": 4358
+        }
+      ],
+      "words": 43
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "My grandfather had six sons (not a single daughter) and was a healthy, hearty man, but, sadly, when he was seventy, at e",
+          "ok": true,
+          "pos": 6005
+        }
+      ],
+      "words": 54
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "But I get the feeling that the experience remained with him, as a deep emotional scar. I can’t point to any particular e",
+          "ok": true,
+          "pos": 13624
+        }
+      ],
+      "words": 37
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "My father was drafted in August 1938. The 20th Infantry Regiment’s infamous march into Nanjing took place the previous y",
+          "ok": true,
+          "pos": 18892
+        }
+      ],
+      "words": 50
+    },
+    {
+      "block": "原句9",
+      "no": 9,
+      "segments": [
+        {
+          "text": "He related matter-of-factly how the execution had taken place. Though the Chinese soldier knew that he was going to be k",
+          "ok": true,
+          "pos": 23730
+        }
+      ],
+      "words": 41
+    },
+    {
+      "block": "原句10",
+      "no": 10,
+      "segments": [
+        {
+          "text": "Needless to say, my father’s recounting of this cold-blooded beheading with a sword became deeply etched in my young min",
+          "ok": true,
+          "pos": 25829
+        }
+      ],
+      "words": 43
+    },
+    {
+      "block": "原句11",
+      "no": 11,
+      "segments": [
+        {
+          "text": "But quite unexpectedly, on November 30, 1941, my father was released from military service and allowed to return to civi",
+          "ok": true,
+          "pos": 33910
+        }
+      ],
+      "words": 49
+    },
+    {
+      "block": "原句12",
+      "no": 12,
+      "segments": [
+        {
+          "text": "It’s just a hypothesis, but if my father’s fate had been different and if he’d been shipped off to the Philippines with ",
+          "ok": true,
+          "pos": 39884
+        }
+      ],
+      "words": 55
+    },
+    {
+      "block": "原句13",
+      "no": 13,
+      "segments": [
+        {
+          "text": "And there, in the final days of his life—the very final few days—my father and I managed an awkward conversation and rea",
+          "ok": true,
+          "pos": 48970
+        }
+      ],
+      "words": 43
+    },
+    {
+      "block": "原句14",
+      "no": 14,
+      "segments": [
+        {
+          "text": "One evening, as I sat on the porch, this cat suddenly raced straight up into the tall, beautiful pine tree in our garden",
+          "ok": true,
+          "pos": 51535
+        }
+      ],
+      "words": 55
+    },
+    {
+      "block": "原句15",
+      "no": 15,
+      "segments": [
+        {
+          "text": "Occasionally, my mind takes me back to that tall pine tree in the garden of our house in Shukugawa. To thoughts of that ",
+          "ok": true,
+          "pos": 54547
+        }
+      ],
+      "words": 64
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 62,
+        "关键词": 0,
+        "为什么这样写": 80,
+        "句子结构": 45,
+        "表达方式": 29
+      },
+      "cjk_ratio": {
+        "中文理解": 0.89,
+        "关键词": 0.0,
+        "为什么这样写": 0.85,
+        "句子结构": 0.3,
+        "表达方式": 0.37
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 41,
+        "关键词": 0,
+        "为什么这样写": 80,
+        "句子结构": 50,
+        "表达方式": 58
+      },
+      "cjk_ratio": {
+        "中文理解": 0.87,
+        "关键词": 0.0,
+        "为什么这样写": 0.67,
+        "句子结构": 0.34,
+        "表达方式": 0.62
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 82,
+        "关键词": 0,
+        "为什么这样写": 87,
+        "句子结构": 55,
+        "表达方式": 36
+      },
+      "cjk_ratio": {
+        "中文理解": 0.86,
+        "关键词": 0.0,
+        "为什么这样写": 0.87,
+        "句子结构": 0.29,
+        "表达方式": 0.4
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 62,
+        "关键词": 0,
+        "为什么这样写": 97,
+        "句子结构": 53,
+        "表达方式": 36
+      },
+      "cjk_ratio": {
+        "中文理解": 0.91,
+        "关键词": 0.0,
+        "为什么这样写": 0.89,
+        "句子结构": 0.3,
+        "表达方式": 0.33
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 54,
+        "关键词": 0,
+        "为什么这样写": 90,
+        "句子结构": 49,
+        "表达方式": 44
+      },
+      "cjk_ratio": {
+        "中文理解": 0.89,
+        "关键词": 0.0,
+        "为什么这样写": 0.87,
+        "句子结构": 0.29,
+        "表达方式": 0.39
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 71,
+        "关键词": 0,
+        "为什么这样写": 93,
+        "句子结构": 45,
+        "表达方式": 37
+      },
+      "cjk_ratio": {
+        "中文理解": 0.81,
+        "关键词": 0.0,
+        "为什么这样写": 0.86,
+        "句子结构": 0.26,
+        "表达方式": 0.29
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 52,
+        "关键词": 0,
+        "为什么这样写": 99,
+        "句子结构": 38,
+        "表达方式": 34
+      },
+      "cjk_ratio": {
+        "中文理解": 0.91,
+        "关键词": 0.0,
+        "为什么这样写": 0.88,
+        "句子结构": 0.24,
+        "表达方式": 0.39
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 67,
+        "关键词": 0,
+        "为什么这样写": 93,
+        "句子结构": 34,
+        "表达方式": 37
+      },
+      "cjk_ratio": {
+        "中文理解": 0.76,
+        "关键词": 0.0,
+        "为什么这样写": 0.87,
+        "句子结构": 0.18,
+        "表达方式": 0.35
+      }
+    },
+    {
+      "block": "原句9",
+      "cjk": {
+        "中文理解": 54,
+        "关键词": 0,
+        "为什么这样写": 79,
+        "句子结构": 60,
+        "表达方式": 48
+      },
+      "cjk_ratio": {
+        "中文理解": 0.9,
+        "关键词": 0.0,
+        "为什么这样写": 0.63,
+        "句子结构": 0.49,
+        "表达方式": 0.44
+      }
+    },
+    {
+      "block": "原句10",
+      "cjk": {
+        "中文理解": 64,
+        "关键词": 0,
+        "为什么这样写": 87,
+        "句子结构": 30,
+        "表达方式": 35
+      },
+      "cjk_ratio": {
+        "中文理解": 0.86,
+        "关键词": 0.0,
+        "为什么这样写": 0.83,
+        "句子结构": 0.17,
+        "表达方式": 0.47
+      }
+    },
+    {
+      "block": "原句11",
+      "cjk": {
+        "中文理解": 55,
+        "关键词": 0,
+        "为什么这样写": 79,
+        "句子结构": 52,
+        "表达方式": 49
+      },
+      "cjk_ratio": {
+        "中文理解": 0.73,
+        "关键词": 0.0,
+        "为什么这样写": 0.85,
+        "句子结构": 0.29,
+        "表达方式": 0.46
+      }
+    },
+    {
+      "block": "原句12",
+      "cjk": {
+        "中文理解": 72,
+        "关键词": 0,
+        "为什么这样写": 86,
+        "句子结构": 54,
+        "表达方式": 38
+      },
+      "cjk_ratio": {
+        "中文理解": 0.86,
+        "关键词": 0.0,
+        "为什么这样写": 0.85,
+        "句子结构": 0.3,
+        "表达方式": 0.36
+      }
+    },
+    {
+      "block": "原句13",
+      "cjk": {
+        "中文理解": 64,
+        "关键词": 0,
+        "为什么这样写": 80,
+        "句子结构": 21,
+        "表达方式": 36
+      },
+      "cjk_ratio": {
+        "中文理解": 0.86,
+        "关键词": 0.0,
+        "为什么这样写": 0.72,
+        "句子结构": 0.12,
+        "表达方式": 0.46
+      }
+    },
+    {
+      "block": "原句14",
+      "cjk": {
+        "中文理解": 72,
+        "关键词": 0,
+        "为什么这样写": 60,
+        "句子结构": 34,
+        "表达方式": 26
+      },
+      "cjk_ratio": {
+        "中文理解": 0.92,
+        "关键词": 0.0,
+        "为什么这样写": 0.72,
+        "句子结构": 0.21,
+        "表达方式": 0.3
+      }
+    },
+    {
+      "block": "原句15",
+      "cjk": {
+        "中文理解": 79,
+        "关键词": 0,
+        "为什么这样写": 86,
+        "句子结构": 46,
+        "表达方式": 45
+      },
+      "cjk_ratio": {
+        "中文理解": 0.9,
+        "关键词": 0.0,
+        "为什么这样写": 0.83,
+        "句子结构": 0.3,
+        "表达方式": 0.45
+      }
+    }
+  ],
+  "form": {
+    "h1": "01. Abandoning a Cat",
+    "h1_shape_ok": true,
+    "nav_count": 0,
+    "nav_count_ok": true,
+    "nav_counts": [
+      0
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "句子结构",
+      "表达方式"
+    ],
+    "blocks": 15,
+    "block_median": 9.0,
+    "block_range": [
+      5,
+      10
+    ],
+    "profile": "non-fiction",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "句子结构",
+      "表达方式"
+    ],
+    "profile_optional": [],
+    "baseline": "default"
+  },
+  "counts": {
+    "blocks": 15,
+    "quote_long": 0,
+    "segments": 15,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 9863,
+    "block_target": [
+      15,
+      15
+    ],
+    "block_hint": "长章触顶：本章 9863 词，按每千词 2–4 块需 20 块以上，但硬上限 15；覆盖偏薄属已知限制，不报警"
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "新书（基线 1 章 <3，按 2–15 硬门）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}
