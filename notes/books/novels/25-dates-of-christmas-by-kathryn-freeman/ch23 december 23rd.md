@@ -46,7 +46,7 @@ modified: "2026-12-05"
 
 **中文理解**：「谢谢。」她看着他深深咽了一下。「这很用心。」他抬眼看她，她看见他的真诚。「我会好好珍藏。」他拿出两个装饰球：一个画着纽约天际线前的黄色出租车，另一个——这个难找得多——画着大本钟前的红色双层巴士。
 **关键词**：deep swallow / very thoughtful / treasure them / yellow cab / red double decker
-**为什么这样写**：她没有选通用的圣诞球，而是选了纽约和伦敦——他生活过的两个地方，也是他母亲和他自己的来处。黄色出租车对纽约，红色巴士对大本钟对伦敦，两个城市把他的人生拼在一起。deep swallow 说明他被击中了。
+**为什么这样写**：她没有选通用的圣诞球，而是选了纽约和伦敦——他生活过的两个地方，也是他母亲和他自己的来处。黄色出租车配纽约，红色巴士配大本钟与伦敦，两个城市把他的人生拼在一起。deep swallow 说明他被击中了。
 **读者视角提示**：这份礼物不是「纪念你妈妈」，是「纪念你从哪里来」。她做对了。
 
 > **原句 6:** "“Not just a memory of Mum, but a memory of this time we had together. A memory of you.” Her heart cartwheeled, and if she’d only thought she was falling in love before, now she knew she’d dived into it, head first."
