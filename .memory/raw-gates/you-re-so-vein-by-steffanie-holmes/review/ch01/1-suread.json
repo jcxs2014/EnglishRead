@@ -1,0 +1,54 @@
+{
+  "chapter": "ch01",
+  "text": "text/ch01_chapter_1_komal.txt",
+  "facts": [
+    {
+      "fact": "社区厅的议会会议上，Komal 故意让塑料椅发出吱嘎声，惹恼主持会议的代理市长 Augustin Durant；议员 Mowbray 在旁边忍笑。",
+      "anchor": "Acting Mayor Augustin Durant glances up from his boring agenda",
+      "start": 601,
+      "end": 663
+    },
+    {
+      "fact": "Komal 自称体内有退役军人本能，家人朋友叫她 Madam MacGyver，因为她能修好任何东西；她父亲是资深议员 Chirag Ahuja。",
+      "anchor": "My friends and family call me Madam MacGyver because I can fix any problem",
+      "start": 1220,
+      "end": 1294
+    },
+    {
+      "fact": "Komal 的父亲 Chirag 上周例行扫描发现癌症已扩散到肾脏，周末做了大手术切除，正在病房康复；他经营 Chirag's Takeaways。",
+      "anchor": "the cancer has spread to his kidney",
+      "start": 4558,
+      "end": 4593
+    },
+    {
+      "fact": "距离选举不到三周，Augustin 即将正式成为市长；Komal 认为除了让他的日子难过，自己无能为力。",
+      "anchor": "the election fewer than three weeks away",
+      "start": 5109,
+      "end": 5149
+    },
+    {
+      "fact": "Durant 宣布为维修 High Street 地下基础设施，所有商铺从下周一起白天关门四周，以保障安全和无阻碍通行。",
+      "anchor": "close during daylight hours for the next four weeks, starting Monday",
+      "start": 5676,
+      "end": 5744
+    },
+    {
+      "fact": "Durant 说商户可从下午六点后开门，议会将搭临时桥跨过敞开的排水沟；Komal 担心父亲的外卖店和自己的旅游办公室都会失去客人。",
+      "anchor": "shops and businesses will be able to open their doors from six pm onwards",
+      "start": 6424,
+      "end": 6497
+    },
+    {
+      "fact": "Komal 把直升机形减压球掷向 Augustin，却打中窗边盆栽；盆栽似乎主动卷住球，她还瞥见他手腕上的藤蔓纹身。",
+      "anchor": "which happens to be a small helicopter-shaped stress ball",
+      "start": 10381,
+      "end": 10438
+    },
+    {
+      "fact": "表决时所有人举手赞成 Durant 的提案；Komal 对他说“这事没完”，窗边的盆栽随即颤抖。",
+      "anchor": "By the window, the pot plant shivers.",
+      "start": 11894,
+      "end": 11931
+    }
+  ]
+}
