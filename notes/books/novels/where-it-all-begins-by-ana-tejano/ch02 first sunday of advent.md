@@ -69,9 +69,9 @@ modified: "2026-12-05"
 
 **关键词**：eyes flew open / the sound / a familiar figure / an equally familiar green jacket / summoned
 
-**为什么这样写**：从闭眼祈祷到"眼睛猛地睁开"，只用一个动作就完成了场景切换；作者不先说是谁，只用"熟悉的身影 + 同样熟悉的绿外套"让读者和 Nico 同时认出来。Huh 单独成段，是愣住的那半秒；As if his prayers summoned... 把巧合写成应验，语气半开玩笑，却正好接住前面第三支蜡烛的伏笔。
+**为什么这样写**：从闭眼祈祷到"眼睛猛地睁开"，只用一个动作就完成了场景切换；作者不先说是谁，只用"熟悉的身影 + 同样熟悉的绿外套"让读者和 Nico 同时认出来。Huh 后面一顿，是愣住的那半秒；As if his prayers summoned... 把巧合写成应验，语气半开玩笑，却正好接住前面第三支蜡烛的伏笔。
 
-**读者视角提示**：这是本章最像"作者显灵"的一刻，但作者没有让她开口，只让她出现。先别急着高兴——下一块她就会用行动告诉你，这次重逢对她意味着什么。
+**读者视角提示**：这是本章最像"作者显灵"的一刻，但作者没有让她开口，只让她出现。先别急着高兴——后面她就会用行动告诉你，这次重逢对她意味着什么。
 
 ---
 
@@ -88,7 +88,19 @@ modified: "2026-12-05"
 
 ---
 
-> **原句 6:** "A few beats passed, and he thought she was going to ignore him again, but to his surprise—and delight—Faith raised her hand to wave and smiled back."
+> **原句 6:** "He watched as she opened the passenger-side door, a brief twinge of disappointment tugging at his chest when she climbed in. But then she paused, straightened up, and turned, her eyes landing right on him. He realized now why Tita Love looked familiar: she looked like Faith. She must be her mom."
+
+**中文理解**：他看着她打开副驾驶车门，上车时胸口掠过一丝失望。但她随即停住、直起身、转过身，目光正落在他身上。他这才明白 Tita Love 为什么眼熟：她长得像 Faith，应该是她妈妈。
+
+**关键词**：a brief twinge of disappointment / paused, straightened up, and turned / her eyes landing right on him / Tita Love looked familiar / She must be her mom
+
+**为什么这样写**：这一块把两个"应验"叠在一起：他刚求她回头，她就真的停下、转身、看他；也是在这一刻，他才把 Tita Love 和 Faith 的脸对上，补上"她是谁"的答案。twinge of disappointment 先把他压低，再让"她转身"把他抬起来，情绪有一个短短的下沉与回弹。She must be her mom 是推断句，作者用 must be 而不是确认，保留了他自己的惊讶。
+
+**读者视角提示**：到这一块读者才和 Nico 同时确认：刚才那位和他聊工作的 Tita Love 就是 Faith 的妈妈。下一块的挥手，因此不只是回应他，也是当着她家人的面。
+
+---
+
+> **原句 7:** "A few beats passed, and he thought she was going to ignore him again, but to his surprise—and delight—Faith raised her hand to wave and smiled back."
 
 **中文理解**：过了几拍，他以为她又要不理他了，但出乎意料、也让他高兴的是，Faith 抬起手挥了挥，还朝他笑了。
 
