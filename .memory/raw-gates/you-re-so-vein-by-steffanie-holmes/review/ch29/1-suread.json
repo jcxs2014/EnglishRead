@@ -1,0 +1,54 @@
+{
+  "chapter": "ch29",
+  "text": "text/ch29_chapter_29_komal.txt",
+  "facts": [
+    {
+      "fact": "章首是「Argleton Weather Watch」的预警：请准备好迎接好戏，因为大自然要发飙了——为后文雷暴埋线。",
+      "anchor": "Mother Nature is about to throw a hissy fit",
+      "start": 92,
+      "end": 135
+    },
+    {
+      "fact": "Komal 在空荡的村绿地上来回踱步，心率降不下来；她不敢回家，因为一回去就得面对自己刚向对手承诺退出市长竞选的事实。",
+      "anchor": "I just promised my rival I’d withdraw from the mayoral race",
+      "start": 433,
+      "end": 492
+    },
+    {
+      "fact": "雷声滚过、闪电劈下，雨变成四面八方砸来的冷水；她蹲在 Glazed and Confused 门外雨棚下，咬住 spell bag、握拳抵眼，按治疗师教的方法从一百倒数，直到日出的第一线光出现，告诉自己「我熬过了黑暗，我安全了」。",
+      "anchor": "count backwards from one hundred",
+      "start": 1189,
+      "end": 1221
+    },
+    {
+      "fact": "她走进雨里，瞥见影子闪过 Zen and Tonic 的转角，低声问「Hello?」，回应她的只有雷声；她后悔没让 Augustin 送她回家。",
+      "anchor": "A shadow darts around the corner of Zen and Tonic",
+      "start": 2034,
+      "end": 2083
+    },
+    {
+      "fact": "回到家时 Papa 正在工坊打磨一张给她的办公桌，说「我当市长的女儿该有一张表明她办事认真的桌子」；桌角刻着与 Gorilla Gardener 所种同款的花，其中一个抽屉带暗格。",
+      "anchor": "My daughter the mayor deserves a desk",
+      "start": 4385,
+      "end": 4422
+    },
+    {
+      "fact": "Papa 讲述移民往事：两人从德里来，母亲怀着 Preeti 时被本地妈妈群拿咖喱开侮辱性玩笑、孤独到想回印度，他几乎真的把她送回去；他因此在医院总想帮助那些没有家人与社群的人。",
+      "anchor": "The local mothers’ group made offensive jokes about curry",
+      "start": 5383,
+      "end": 5440
+    },
+    {
+      "fact": "Papa 用沾木屑的手捧住她的脸说以她为傲，称她是「远见者」而 Augustin 只会让 Argleton 维持原样；Komal 于是收回退选决定，答应「我会赢，为你赢，Papa」，并自我说服 Augustin 会理解。",
+      "anchor": "I’ll win for you, Papa.",
+      "start": 8030,
+      "end": 8053
+    },
+    {
+      "fact": "章末附一条「Komal 的 Uncurse November 村节创意」——「浪漫灾难节」：最糟约会重演赛、速配宾果、市长朗读本地档案里的分手信；紧接着一句「我做不到。我要去睡了」，收束她的崩溃。",
+      "anchor": "I can’t do this. I’m going to bed.",
+      "start": 8522,
+      "end": 8556
+    }
+  ]
+}
