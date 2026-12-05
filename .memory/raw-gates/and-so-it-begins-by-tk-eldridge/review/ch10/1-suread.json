@@ -1,0 +1,49 @@
+{
+ "book": "and-so-it-begins-by-tk-eldridge",
+ "chapter": "ch10",
+ "text": "notes/books/novels/and-so-it-begins-by-tk-eldridge/text/ch10_chapter_10.txt",
+ "facts": [
+  {
+   "fact": "日期：爆炸发生一周后，Ash 站在当地消防站屋顶上眺望 Stonewall Gap 的废墟。",
+   "anchor": "One week later",
+   "start": 51,
+   "end": 65
+  },
+  {
+   "fact": "Ash 站在当地消防站的屋顶上，隔河望向被炸毁的 Stonewall Gap, Virginia。",
+   "anchor": "roof of the local fire station",
+   "start": 135,
+   "end": 165
+  },
+  {
+   "fact": "数字：消防队长 Ridley 说这只是一枚炸弹造成的破坏，队伍仍在由外向内清理现场。",
+   "anchor": "One big-assed motherfucker of a bomb",
+   "start": 905,
+   "end": 941
+  },
+  {
+   "fact": "关系：Ridley 的孙女随舞蹈团参加 Founders Day 游行，失去双腿，情况危重但医生说能活下来。",
+   "anchor": "lost both of her legs",
+   "start": 1889,
+   "end": 1910
+  },
+  {
+   "fact": "数字：作案者等到 Pride 彩车行至观礼台正对面时才引爆炸弹。",
+   "anchor": "Pride float was across from the viewing stands",
+   "start": 2171,
+   "end": 2217
+  },
+  {
+   "fact": "关系：Ash 把手放在队长肩上轻捏一下，答应尽力追查。",
+   "anchor": "put a hand on the Chief’s shoulder",
+   "start": 1449,
+   "end": 1483
+  },
+  {
+   "fact": "Ash 掏出手机打给 Jo，问她在 Stonewall Gap, Virginia 附近有哪些人手可以支援。",
+   "anchor": "Jo, who do you have near Stonewall Gap, Virginia?",
+   "start": 2591,
+   "end": 2640
+  }
+ ]
+}
