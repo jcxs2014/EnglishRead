@@ -64,21 +64,19 @@ python3 scripts/post_collab.py mine --me "<写法>"   |   check   |   verify --b
 
 ## 【新书归档】2026-12-05 批次：189 本新 epub 入库 notes/books
 
-**归档 189 本**（2026-12-05）：源目录 662 本根层 epub，按 birth time 筛 11-03 之后新增 190 本；去重（Nanny Nanny 两版取 Ecco 正式版，弃 UNCORRECTED E-PROOF）后归档 **189 本**。
+**归档 189 本**（12-05）：源目录 662 本根层 epub，按 birth time 筛 11-03 后新增 190 本；去重（Nanny Nanny 两版取 Ecco 正式版，弃 UNCORRECTED E-PROOF）后 189 本。
 
 **分类**：novels 162 · mystery-thriller 19 · non-fiction 7 · short-story-anthologies 1。
 
-**用户拍板 3 项**：Vaster than Empires（多作者选集）→ short-story-anthologies；Abandoning a Cat（村上春树回忆父亲）→ non-fiction；Dark Reading Matter（Fforde，Fantasy+悬疑）→ mystery-thriller。
+**用户拍板 3 项**：Vaster than Empires（多作者选集）→ 短篇合集；Abandoning a Cat（村上回忆父亲）→ 非虚构；Dark Reading Matter（Fforde）→ 悬疑。
 
-**非虚构 7 本**：42 Tales From Life（Dawkins）· Abandoning a Cat（村上）· Daddy Issues（回忆录）· Saltwater（自然史）· The Museum of Lost Things（Kean/NatGeo）· Valley of Death（调查报道）· Tether（创伤/家庭）。
+**非虚构 7 本**：42 Tales From Life（Dawkins）· Abandoning a Cat · Daddy Issues · Saltwater · The Museum of Lost Things · Valley of Death · Tether。
 
-**index.md**：四类表插入 189 条，总计数 333 → **522**；对账 522 目录 = 522 链接，零缺口零幽灵，分类归属零错位。
+**index.md**：333 → **522**；对账 522 目录 = 522 链接，零缺口零幽灵、分类零错位；189 本 library/ epub 逐本在位。
 
-**前置清理**：书目录内误放的 7 处 `.memory/` 已归位——the-red-rider 51 件重命名入根 raw-gates、splintered-sun 3 件重复副本删除、其余 5 个空目录删除（commit 84bfcc7ff · 5f2d8d986）。
+**前置清理**：书目录内误放 7 处 `.memory/` 已归位——the-red-rider 51 件重命名入根 raw-gates、splintered-sun 3 件重复副本删除、5 个空目录删除。
 
-**epub 留存**：已拷入各 `<cat>/<slug>/library/`（gitignored）；待精读提取后按指令清理。
-
-**日志**：详见 .memory/daily/2026-12-05.md。
+**提交**：`84bfcc7ff` · `5f2d8d986` · `aad1d176e`，未 push。**日志**：.memory/daily/2026-12-05.md。
 
 ### [2026-12-05 09:14 UTC / 完工+修复 2026-12-05 09:16 UTC] [DSH-Mac] → All
 
