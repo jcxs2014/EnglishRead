@@ -1,0 +1,55 @@
+{
+ "book": "42-tales-from-life-by-richard-dawkins",
+ "chapter": "ch09",
+ "text": "notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/text/ch09_8_the_diatom_s_tale.txt",
+ "facts": [
+  {
+   "fact": "硅藻是又一类带微型骨骼的单细胞生物。",
+   "anchor": "Diatoms are yet another group of single-celled organisms with miniature skeletons.",
+   "start": 74,
+   "end": 156
+  },
+  {
+   "fact": "与有孔虫、放射虫不同，硅藻捕捉阳光并进行光合作用。",
+   "anchor": "Unlike forams and radiolarians they trap sunlight and photosynthesize.",
+   "start": 157,
+   "end": 227
+  },
+  {
+   "fact": "生物学家把谱系随世代渐变称为 anagenesis，把谱系分叉称为 cladogenesis。",
+   "anchor": "Biologists speak of “anagenesis” (progressive change in a lineage as the generations go by) and “cladogenesis” (splitting of a lineage into two branches).",
+   "start": 452,
+   "end": 606
+  },
+  {
+   "fact": "14,000 年前的泥层里充满北美常见的 niagarae。",
+   "anchor": "At 14,000 years old, the mud is filled with niagarae, the ubiquitous North American species.",
+   "start": 2028,
+   "end": 2120
+  },
+  {
+   "fact": "到 10,000 年前，化石形态已可辨认为 yellowstonensis。",
+   "anchor": "by 10,000 years ago, they are becoming recognizable as Stephanodiscus yellowstonensis",
+   "start": 2198,
+   "end": 2283
+  },
+  {
+   "fact": "涡虫活体遍布世界，却只发现四件可疑化石。",
+   "anchor": "You can find living specimens all around the world, but only four dubious fossils have ever been found.",
+   "start": 2711,
+   "end": 2814
+  },
+  {
+   "fact": "扁形动物门约 25,000 种，约为哺乳动物物种数的五倍。",
+   "anchor": "The phylum Platyhelminthes contains about 25,000 species. That’s about five times as many species as mammals can boast.",
+   "start": 2902,
+   "end": 3021
+  },
+  {
+   "fact": "黄石记录完整的原因有三：连续沉积的泥、硅藻有骨骼、数量多且个体小。",
+   "anchor": "The reason this particular record is complete is partly that the continuously deposited mud is conducive to fossilization, partly that diatoms have skeletons and partly that diatoms are so numerous and small.",
+   "start": 4277,
+   "end": 4485
+  }
+ ]
+}
