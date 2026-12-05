@@ -1,0 +1,55 @@
+{
+ "book": "you-re-so-vein-by-steffanie-holmes",
+ "chapter": "ch11",
+ "text": "notes/books/novels/you-re-so-vein-by-steffanie-holmes/text/ch11_chapter_11_augustin.txt",
+ "facts": [
+  {
+   "fact": "开场：Hannah 倒着探头看他摊开的书，他答「我在看书」——书上是吸血鬼从坟墓里钻出、村民举剑惊恐围观的木刻插图。",
+   "anchor": "I’m reading.” I turn the page, my gaze skittering over elaborate woodcut images of vampires emerging from graves while terrified villages look on, swords raised.",
+   "start": 621,
+   "end": 782
+  },
+  {
+   "fact": "他承认自己无法专心，一直回想昨晚和某位惹人冒火的议员跳舞、她的头发垂在他肩上的触感，并声明自己「没在想那条红内裤」。",
+   "anchor": "But I’m not thinking about those red knickers.",
+   "start": 994,
+   "end": 1040
+  },
+  {
+   "fact": "他解释这本书是魔法书，收着防护咒与用吸血鬼的血做的民间验方，是他离开时从 Dusk Court 的图书馆带走的。",
+   "anchor": "Specifically, it contains protection spells and simple folk remedies that use vampire blood. I took it from the Dusk Court library when I left.",
+   "start": 1247,
+   "end": 1390
+  },
+  {
+   "fact": "Hannah 问偷书不怕罚款吗，他答：当然怕——「至今还会梦见 1891 年那个对我嘘声的馆员」。",
+   "anchor": "I still have nightmares about the one who shushed me in 1891.",
+   "start": 1573,
+   "end": 1634
+  },
+  {
+   "fact": "他确实答应过 Hannah 生日购物，但临近又犹豫：Komal 鼓动店家抵制，愿意开夜间时段的店很少，他担心 Hannah 当众发作、身份被人发现。",
+   "anchor": "I did. But now that it’s nearly here, I’m having second thoughts.",
+   "start": 3121,
+   "end": 3186
+  },
+  {
+   "fact": "他试过若干偏方：把血兑骆驼奶、在脸上画符、满月下跳了一支让 Hannah 笑到直不起腰的丢人舞蹈。",
+   "anchor": "I painted sigils on my face. I performed a humiliating dance under the full moon that had Hannah bent double with hysterics.",
+   "start": 4092,
+   "end": 4216
+  },
+  {
+   "fact": "Komal 回信调侃：为治他娇弱的体质，她开的方子是维多利亚式疗养——去海边、怅望窗外、写糟糕的诗，而且「离这里越远越好」。",
+   "anchor": "To ease your delicate constitution, Mr Coffin-MAN, I prescribe the Victorian curative of convalescing by the sea, staring wistfully out of a window, and writing terrible poetry. Far, far away from here.",
+   "start": 5436,
+   "end": 5638
+  },
+  {
+   "fact": "他偷偷起草了一首嘲讽她的打油诗，写到「要把 Argleton 拨回正轨，你没戏，因为我会赢下这个夜晚……」时被 Hannah 一问，慌忙删掉。",
+   "anchor": "But when it comes to putting Argleton right, you have no chance, for I’ll win the night…",
+   "start": 6043,
+   "end": 6131
+  }
+ ]
+}
