@@ -1,0 +1,55 @@
+{
+ "book": "42-tales-from-life-by-richard-dawkins",
+ "chapter": "ch02",
+ "text": "notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/text/ch02_1_the_cephalopod_s_tale.txt",
+ "facts": [
+  {
+   "fact": "头足类的围食管神经节膨大成大脑袋，道金斯据此说食物等于要从脑中间穿过",
+   "anchor": "in cephalopods the circum-oesophageal ganglion has grown into a large brain",
+   "start": 738,
+   "end": 813
+  },
+  {
+   "fact": "日本飞鱿被天敌追赶时跃出浪面，像飞鱼一样在空中滑翔",
+   "anchor": "Japanese flying squid even achieve lift-off from the waves, and they glide through the air like flying fish when pursued by predators.",
+   "start": 1335,
+   "end": 1469
+  },
+  {
+   "fact": "一只名叫 Houdini 的章鱼被关在拧紧盖子的玻璃罐里，从里面把盖子拧开逃走",
+   "anchor": "One octopus Houdini, trapped in a glass jar with the lid screwed down, managed to unscrew it from the inside and make its escape.",
+   "start": 2564,
+   "end": 2693
+  },
+  {
+   "fact": "章鱼全身神经细胞中不到三成位于脑内，其余分布在八条腕与身体各处",
+   "anchor": "fewer than 30 per cent of them reside in the brain",
+   "start": 3426,
+   "end": 3476
+  },
+  {
+   "fact": "头足类能在短短 200 毫秒内在皮肤上造出图样",
+   "anchor": "they can create patterns in their skin in as little as 200 milliseconds",
+   "start": 8221,
+   "end": 8292
+  },
+  {
+   "fact": "罗杰·汉隆与实验室成员把 iPod 接到一段新鲜鱿鱼皮的主神经上，电流让色素细胞随音乐开合",
+   "anchor": "Roger Hanlon and his lab members connected an iPod to a main nerve leading to a piece of fresh squid skin.",
+   "start": 10672,
+   "end": 10778
+  },
+  {
+   "fact": "螳螂虾有十六种感光视蛋白，不是三种也不是四种",
+   "anchor": "Mantis shrimps have not three, not four, but sixteen kinds of light-sensitive opsins.",
+   "start": 16481,
+   "end": 16566
+  },
+  {
+   "fact": "头足类皮肤每平方毫米有 200 个以上像素，作者比作一块大显示屏",
+   "anchor": "with more than 200 pixels per square millimetre",
+   "start": 19718,
+   "end": 19765
+  }
+ ]
+}
