@@ -1,0 +1,67 @@
+{
+ "book": "42-tales-from-life-by-richard-dawkins",
+ "chapter": "ch40",
+ "text": "notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/text/ch40_39_the_cowfish_s_tale.txt",
+ "facts": [
+  {
+   "fact": "“鱼”和“虫”一样是动物学上不精确的词，指祖先从未离开水的脊椎动物。",
+   "anchor": "“Fish” is another of those zoologically imprecise words, like “worm”.",
+   "start": 69,
+   "end": 138
+  },
+  {
+   "fact": "我们与鳟鱼的亲缘比鳟鱼与鲨鱼更近；我们与腔棘鱼更近。",
+   "anchor": "We are closer cousins to trout than trout are to sharks.",
+   "start": 499,
+   "end": 555
+  },
+  {
+   "fact": "海克尔图版里的箱鲀在真骨鱼中不寻常：有由骨板组成的硬箱状装甲。",
+   "anchor": "The cowfishes of Haeckel’s picture are unusual among teleosts in having hard box-like armour composed of bony plates.",
+   "start": 841,
+   "end": 958
+  },
+  {
+   "fact": "真骨鱼相当于生物版的“笛卡尔潜水器”——瓶中的小玩具。",
+   "anchor": "A teleost fish is the biological equivalent of a Cartesian diver, a little toy in a bottle.",
+   "start": 1381,
+   "end": 1472
+  },
+  {
+   "fact": "箱鲀属于更大的类群：没有导管，气体必须从血液分泌进鳔或从鳔吸回血液。",
+   "anchor": "Cowfish belong to the far larger group where this duct is absent and gas must be secreted into, or reabsorbed from, the bloodstream.",
+   "start": 2330,
+   "end": 2462
+  },
+  {
+   "fact": "鲨鱼靠富含油、低密度的肝和软骨骨架避免下沉，但缺少调节中性浮力点的能力。",
+   "anchor": "Sharks avoid sinking by means of an oil-rich, low-density liver, and by making their skeleton from cartilage instead of heavy bone.",
+   "start": 2966,
+   "end": 3097
+  },
+  {
+   "fact": "箱鲀像飞艇一样悬停在精确控制的水层，两侧胸鳍与尾部像螺旋桨/舵。",
+   "anchor": "A cowfish hovers at a precisely controlled level like a dirigible airship",
+   "start": 3436,
+   "end": 3509
+  },
+  {
+   "fact": "骨板之间有弹性软骨，允许极小的体积变化；1% 的体积变化就足以显著改变中性浮力点。",
+   "anchor": "There is flexible cartilage between the bony plates, and this allows a tiny change.",
+   "start": 4628,
+   "end": 4711
+  },
+  {
+   "fact": "鱼有鳔，乌贼有“海螵蛸”（cuttlebone）：碳酸钙、多孔、极轻，捡起来会浮。",
+   "anchor": "These are flat white objects made of calcium carbonate, familiar to beachcombers and caged canaries.",
+   "start": 5274,
+   "end": 5374
+  },
+  {
+   "fact": "鹦鹉螺通过向壳室内泵入/抽出气体来在不同深度保持中性浮力；菊石大概也如此。",
+   "anchor": "Nautilus maintains neutral buoyancy at different depths by pumping gas in and out of the chambers",
+   "start": 5877,
+   "end": 5974
+  }
+ ]
+}
