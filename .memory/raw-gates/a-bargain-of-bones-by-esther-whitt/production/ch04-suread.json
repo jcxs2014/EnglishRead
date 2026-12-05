@@ -1,0 +1,67 @@
+{
+ "book": "a-bargain-of-bones-by-esther-whitt",
+ "chapter": "ch04",
+ "text": "notes/books/novels/a-bargain-of-bones-by-esther-whitt/text/ch04_4_seraphina.txt",
+ "facts": [
+  {
+   "fact": "1. 进入 Wastes 后空气没有任何气味，吸进胸口也不变暖",
+   "anchor": "came in without any smell on it",
+   "start": 214,
+   "end": 245
+  },
+  {
+   "fact": "2. 她每心跳一次，灼热就朝肩头爬一指宽，数着数着数丢了",
+   "anchor": "the heat went up a finger's width",
+   "start": 961,
+   "end": 994
+  },
+  {
+   "fact": "3. 她跪在树根旁时心跳彻底停了一拍，视野从两侧合拢",
+   "anchor": "nothing where the next should have been",
+   "start": 5223,
+   "end": 5262
+  },
+  {
+   "fact": "4. 一具亡者（Warden）把她从门口抱进 Veilhome，Marleaux 说它只会做这一件事",
+   "anchor": "The Warden brought you in",
+   "start": 14692,
+   "end": 14717
+  },
+  {
+   "fact": "5. Marleaux 左锁骨上有被烙的破碎太阳印记，说明她被开除教籍",
+   "anchor": "the broken sun with its rays split",
+   "start": 14071,
+   "end": 14105
+  },
+  {
+   "fact": "6. Marleaux 说灼伤不是圣热也不是虔信者印记，而是一场“收成”",
+   "anchor": "It's a harvest.",
+   "start": 19109,
+   "end": 19124
+  },
+  {
+   "fact": "7. 剑被造来在活人体内开通道，通过握剑的手把火抽出，一部分掷向亡者",
+   "anchor": "draw the fire out of it through the hand that holds the hilt",
+   "start": 19423,
+   "end": 19483
+  },
+  {
+   "fact": "8. 她说东方结界一直在失效，教团宁可烧掉骑士也不承认",
+   "anchor": "would rather burn its knights than admit it",
+   "start": 20064,
+   "end": 20107
+  },
+  {
+   "fact": "9. 她估计 Seraphina 只剩六个月，不再拔剑也许更久",
+   "anchor": "You have six months",
+   "start": 23687,
+   "end": 23706
+  },
+  {
+   "fact": "10. 唯一能停下来的办法是双人血契，而另一半只能是 Marleaux 自己",
+   "anchor": "It would be me",
+   "start": 29118,
+   "end": 29132
+  }
+ ]
+}
