@@ -1,0 +1,49 @@
+{
+ "book": "25-dates-of-christmas-by-kathryn-freeman",
+ "chapter": "ch10",
+ "text": "notes/books/novels/25-dates-of-christmas-by-kathryn-freeman/text/ch10_december_10th.txt",
+ "facts": [
+  {
+   "fact": "第十天任务：去画画。",
+   "anchor": "We’re painting today.",
+   "start": 1107,
+   "end": 1128
+  },
+  {
+   "fact": "卢克订了科林写在窗背面的画室。",
+   "anchor": "I’ve booked the place Colin wrote on the back of the window.",
+   "start": 1671,
+   "end": 1731
+  },
+  {
+   "fact": "安娜对卢克说「科林确保我有你」。",
+   "anchor": "Colin made sure I have you.",
+   "start": 5705,
+   "end": 5732
+  },
+  {
+   "fact": "安娜说科林在告诉她之前几个月就知道自己要死了。",
+   "anchor": "He knew he was dying months before he told me.",
+   "start": 6371,
+   "end": 6417
+  },
+  {
+   "fact": "卢克说科林是在告诉安娜之后才告诉他的。",
+   "anchor": "But he only told me after he’d told you.",
+   "start": 7289,
+   "end": 7329
+  },
+  {
+   "fact": "卢克解释自己的画：科林是他的光，他是暗。",
+   "anchor": "He was always the light to my dark.",
+   "start": 15142,
+   "end": 15177
+  },
+  {
+   "fact": "卢克看安娜的画，说「你画了一种感觉」。",
+   "anchor": "You painted a feeling.",
+   "start": 14373,
+   "end": 14395
+  }
+ ]
+}
