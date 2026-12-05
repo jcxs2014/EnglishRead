@@ -117,19 +117,7 @@ modified: "2026-12-04"
 
 ---
 
-> **原句 9:** So around two in the morning I left my room and tried to enter the library, only to find it locked from within. I knocked, but no one answered.
-
-**中文理解**：于是凌晨两点左右，我离开房间，想去图书室，却发现门从里面锁上了。我敲了门，没有人应。
-
-**关键词**：`around two`（两点左右）、`locked from within`（从里面锁上）、`knocked`（敲门）、`no one answered`（无人应答）
-
-**为什么这样写**：`locked from within` 是关键：门是从里面锁上的，说明至少有人从里面锁过；`knocked` 与 `no one answered` 构成一个小型的僵局——若里面有人，那人选择了不出声。`around two` 把时间钉在半夜，与前面的"十二点半"形成第二段时间线。
-
-**读者视角提示**：反锁的图书室是本章的"密室"。后面谁有钥匙、谁在里面，都会从这里展开。
-
----
-
-> **原句 10:** Inspector MacDonald glanced at Charlotte, plainly to inquire whether Sherrinford Holmes had any questions, now that they were near the end of the interview. Charlotte beckoned him closer and whispered in his ear, “She never answered your question.”
+> **原句 9:** Inspector MacDonald glanced at Charlotte, plainly to inquire whether Sherrinford Holmes had any questions, now that they were near the end of the interview. Charlotte beckoned him closer and whispered in his ear, “She never answered your question.”
 
 **中文理解**：MacDonald 警探朝 Charlotte 看了一眼，显然是在问 Sherrinford Holmes 还有没有问题——访谈已近尾声。Charlotte 招手让他靠近，在他耳边低声说："她根本没有回答你的问题。"
 
@@ -138,6 +126,18 @@ modified: "2026-12-04"
 **为什么这样写**：`glanced` 与 `beckoned` 是两个很小的动作，却把审讯的权力关系翻了过来：名义上警探主导，实际关键提示来自旁听的 Charlotte。`whispered in his ear` 说明这句话不能公开说——不是指控，而是提醒。`never answered` 一针见血：Mrs. Albright 用一段旧规矩回避了"有没有去查看图书室"这个具体问题。
 
 **读者视角提示**：注意 Charlotte 没有替警探问，而是让他自己回去问。这种"只点破、不代劳"的方式，是她一贯的分寸。
+
+---
+
+> **原句 10:** So around two in the morning I left my room and tried to enter the library, only to find it locked from within. I knocked, but no one answered.
+
+**中文理解**：于是凌晨两点左右，我离开房间，想去图书室，却发现门从里面锁上了。我敲了门，没有人应。
+
+**关键词**：`around two`（两点左右）、`locked from within`（从里面锁上）、`knocked`（敲门）、`no one answered`（无人应答）
+
+**为什么这样写**：`locked from within` 是关键：门是从里面锁上的，说明至少有人从里面锁过；`knocked` 与 `no one answered` 构成一个小型的僵局——若里面有人，那人选择了不出声。`around two` 把时间钉在半夜，与前面的"十二点半"形成第二段时间线。
+
+**读者视角提示**：反锁的图书室是本章的"密室"。后面谁有钥匙、谁在里面，都会从这里展开。
 
 ---
 

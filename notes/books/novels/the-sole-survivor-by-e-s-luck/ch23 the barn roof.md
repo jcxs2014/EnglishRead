@@ -71,19 +71,19 @@ modified: "2026-11-29"
 **为什么这样写**：方案把履约、回家与关闭追踪器串成行动链；敌人的攻击反而成为掩盖撤离的窗口。
 **读者视角提示**：读者手里有了全书最后几章的作战地图——每一条都将在后续逐项兑现或失约。
 
-> **原句 9:** "“But you said it yourself, baby: you deserve peace, and part of that is getting the hell away from here. So, when we go back to the garrison to disable your tracker, we’ll give them the drive. I trust that Ayanna will know how to use it to expose the truth—better than we do, anyway.”"
-
-**中文理解**：John 提出折中：回驻地解除追踪器时交出证据 U 盘，由 Ayanna 公开真相，Claire 则先保安全回家。
-**关键词**：when we go back to the garrison / we’ll give them the drive / expose the truth
-**为什么这样写**：证据与逃亡被拆成两步；John 把“亲手揭发”改成“交给能公开的人”，以降低 Claire 的死亡风险。
-**读者视角提示**：Claire 仍放弃亲手复仇，但同意由白玫瑰使用证据。
-
-> **原句 10:** "My heart ached with the possibility of finally leaving this awful place, drawing a line under this horrific chapter in our lives. “I can’t go without exposing this,” I said softly, regretfully. I wished that I could."
+> **原句 9:** "My heart ached with the possibility of finally leaving this awful place, drawing a line under this horrific chapter in our lives. “I can’t go without exposing this,” I said softly, regretfully. I wished that I could."
 
 **中文理解**：她为终于能离开而心动，却还是承认：不把真相公开，她无法安心离开。
 **关键词**：My heart ached / heart ached with / the possibility of
 **为什么这样写**：愿望与责任同一句拉扯；"I wished that I could" 让拒绝显得不是英雄主义，而是真实的不舍。
 **读者视角提示**：她最后选择「交盘不亲手」——本句是这个折中的心理基础。
+
+> **原句 10:** "“But you said it yourself, baby: you deserve peace, and part of that is getting the hell away from here. So, when we go back to the garrison to disable your tracker, we’ll give them the drive. I trust that Ayanna will know how to use it to expose the truth—better than we do, anyway.”"
+
+**中文理解**：John 提出折中：回驻地解除追踪器时交出证据 U 盘，由 Ayanna 公开真相，Claire 则先保安全回家。
+**关键词**：when we go back to the garrison / we’ll give them the drive / expose the truth
+**为什么这样写**：证据与逃亡被拆成两步；John 把“亲手揭发”改成“交给能公开的人”，以降低 Claire 的死亡风险。
+**读者视角提示**：Claire 仍放弃亲手复仇，但同意由白玫瑰使用证据。
 
 > **原句 11:** "They don’t like people, John had said when I asked. Can’t blame them, really. Then he cradled me in his arms and told me that he loved me, and that no time apart could ever change what we had."
 

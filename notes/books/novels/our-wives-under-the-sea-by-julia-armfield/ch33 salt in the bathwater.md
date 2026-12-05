@@ -57,7 +57,19 @@ modified: "2026-10-29"
 
 ---
 
-> **原句 4:** "“Miri,” Carmen is saying, and I’m unsure how long I’ve been silent, whether I have missed her saying something else, “you never told me anything. You told me she was delayed and then she came back and then it was fine."
+> **原句 4:** "Carmen calls me to tell me about her eye surgery. The after-effects are peculiar, she says, everything tinted a pale tangerine, the shades of figures that cannot be real rotating in the corners of her vision."
+
+**中文理解**：Carmen 打电话来跟她讲自己做眼部手术的事。她说术后反应很怪：眼前的一切都染成淡橘色，视野角落里还有些不可能是真的shape 在转。
+
+**关键词**：her eye surgery / The after-effects are peculiar / tinted a pale tangerine / figures that cannot be real
+
+**为什么这样写**：这一段形式上是寒暄电话，内容却是「看见不该看见的东西」。作者把它放在照料 Leah 的间隙里：一个朋友的眼睛刚被修好、正在产生幻觉；另一个人的眼睛已经变成水。`cannot be real` 和 `pale tangerine` 让整段像隔着有色玻璃看，也替本章染了色。
+
+**读者视角提示**：注意 Miri 没有对 Carmen 说 Leah 的事（下文 Carmen 直接质问她「你什么都没告诉我」）。
+
+---
+
+> **原句 5:** "“Miri,” Carmen is saying, and I’m unsure how long I’ve been silent, whether I have missed her saying something else, “you never told me anything. You told me she was delayed and then she came back and then it was fine."
 
 **中文理解**：Carmen 在电话那头说着话，Miri 走了神，说不准自己已经沉默多久、是否错过了什么；Carmen 便点破她什么都没讲过，只报过 Leah 延误、回来、没事这三段。
 
@@ -68,18 +80,6 @@ modified: "2026-10-29"
 **读者视角提示**：全段没有一句 Miri 的辩解；她的沉默被写成一段时间长度（how long），不是内容。
 
 ---
-
----
-
-> **原句 5:** "Carmen calls me to tell me about her eye surgery. The after-effects are peculiar, she says, everything tinted a pale tangerine, the shades of figures that cannot be real rotating in the corners of her vision."
-
-**中文理解**：Carmen 打电话来跟她讲自己做眼部手术的事。她说术后反应很怪：眼前的一切都染成淡橘色，视野角落里还有些不可能是真的shape 在转。
-
-**关键词**：her eye surgery / The after-effects are peculiar / tinted a pale tangerine / figures that cannot be real
-
-**为什么这样写**：这一段形式上是寒暄电话，内容却是「看见不该看见的东西」。作者把它放在照料 Leah 的间隙里：一个朋友的眼睛刚被修好、正在产生幻觉；另一个人的眼睛已经变成水。`cannot be real` 和 `pale tangerine` 让整段像隔着有色玻璃看，也替本章染了色。
-
-**读者视角提示**：注意 Miri 没有对 Carmen 说 Leah 的事（下文 Carmen 直接质问她「你什么都没告诉我」）。
 
 ---
 

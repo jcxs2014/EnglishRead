@@ -14,17 +14,7 @@ modified: "2026-12-03"
 
 ## 精读
 
-> **原句 1:** "“You are a beautiful young woman now,” Aunt Hinaala says, when I finally reach her. Then, “You have the scent of death about you.”"
-
-**中文理解**：姨妈说：你现在是个漂亮的年轻女人了；等她走近，又说：你身上有死亡的气味。
-
-**关键词**：beautiful young woman / scent of death
-
-**为什么这样写**：先给一句普通的亲昵，再突然翻到「死亡的气味」——两句之间的落差就是先知的说话方式：他们看见的比问候更重要。
-
-**读者视角提示**：这句诊断不是诅咒，是 Hinaala 的感知方式；它为这一章的预言定下基调，也解释了 Yuala 为什么从小怕她。
-
-> **原句 2:** "“It also began to pain me,” I admit. “A reminder of how much Kelem hates me.”"
+> **原句 1:** "“It also began to pain me,” I admit. “A reminder of how much Kelem hates me.”"
 
 **中文理解**：她承认：它也开始让我难受；它提醒我 Kelem 有多恨我。
 
@@ -34,7 +24,7 @@ modified: "2026-12-03"
 
 **读者视角提示**：她退还项链不是赌气，是自保；这份诚实只有对 Aiku 才说得出口。
 
-> **原句 3:** "Yanamat has been too stoic for her romantic visions and she believes he holds himself back because he still has feelings for you, which you encourage with outrageous flirting.”"
+> **原句 2:** "Yanamat has been too stoic for her romantic visions and she believes he holds himself back because he still has feelings for you, which you encourage with outrageous flirting.”"
 
 **中文理解**：Aiku 说：Yanamat 对她的浪漫幻想太冷淡了，她认为他之所以克制，是因为对你还有感情，而你还用那种无法无天的调情鼓励他。
 
@@ -43,6 +33,16 @@ modified: "2026-12-03"
 **为什么这样写**：用「too stoic」写 Yanamat 的性格，再用「outrageous flirting」把妹妹的嫉妒翻译成一个具体的误读；Aiku 不是在替妹妹开脱，是在解释一场误会怎么长成仇恨。
 
 **读者视角提示**：「which you encourage」是 Aiku 的看法——他认为 Yuala 也有责任，这让他的调停显得公平。
+
+> **原句 3:** "“You are a beautiful young woman now,” Aunt Hinaala says, when I finally reach her. Then, “You have the scent of death about you.”"
+
+**中文理解**：姨妈说：你现在是个漂亮的年轻女人了；等她走近，又说：你身上有死亡的气味。
+
+**关键词**：beautiful young woman / scent of death
+
+**为什么这样写**：先给一句普通的亲昵，再突然翻到「死亡的气味」——两句之间的落差就是先知的说话方式：他们看见的比问候更重要。
+
+**读者视角提示**：这句诊断不是诅咒，是 Hinaala 的感知方式；它为这一章的预言定下基调，也解释了 Yuala 为什么从小怕她。
 
 > **原句 4:** "“It is a type of whale that lives north of us, near the ice people. This one beached itself.”"
 
@@ -74,17 +74,7 @@ modified: "2026-12-03"
 
 **读者视角提示**：预言里没有给出路，只有时间表——秋天；读者的紧张从此有了倒计时。
 
-> **原句 7:** "“We can agree to slavery or fight. Those are the choices we have.”"
-
-**中文理解**：母亲说：我们可以同意做奴隶，或者打；这就是我们仅有的选择。
-
-**关键词**：slavery or fight / choices
-
-**为什么这样写**：用「or」把两条路压成一句，没有第三条；「Those are the choices」是陈述，不是征求，母亲的现实主义在这一刻最冷也最清楚。
-
-**读者视角提示**：她不是在说服，是在替全场把结论说出来。
-
-> **原句 8:** "“They will not come,” Grandfather says. “Until we give up our spiders and those with their gifts, they will not defend us.”"
+> **原句 7:** "“They will not come,” Grandfather says. “Until we give up our spiders and those with their gifts, they will not defend us.”"
 
 **中文理解**：祖父说：他们不会来；除非我们放弃蜘蛛和那些有蜘蛛礼物的人，否则他们不会来保卫我们。
 
@@ -93,6 +83,16 @@ modified: "2026-12-03"
 **为什么这样写**：用「until」把条件说死：援助不是白给的，代价是放弃他们的力量来源；这句话把「盟友」和「交易」的差别挑明。
 
 **读者视角提示**：祖父说「our spiders」——在他嘴里，蜘蛛已经是「我们的」，这和前面族人要清剿它们形成反转。
+
+> **原句 8:** "“We can agree to slavery or fight. Those are the choices we have.”"
+
+**中文理解**：母亲说：我们可以同意做奴隶，或者打；这就是我们仅有的选择。
+
+**关键词**：slavery or fight / choices
+
+**为什么这样写**：用「or」把两条路压成一句，没有第三条；「Those are the choices」是陈述，不是征求，母亲的现实主义在这一刻最冷也最清楚。
+
+**读者视角提示**：她不是在说服，是在替全场把结论说出来。
 
 > **原句 9:** "“The warning is enough,” Grandfather says, going to rest his forehead against hers. And then, very quietly, “Remember us if we fail.”"
 

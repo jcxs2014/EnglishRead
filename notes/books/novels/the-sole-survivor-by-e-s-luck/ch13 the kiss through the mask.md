@@ -36,19 +36,19 @@ modified: "2026-11-29"
 **为什么这样写**：恐怖以慢动作呈现——面具、背心、拇指，三帧后才有爆炸；"the world blew apart" 的主语是 world 而非 bomb：从这一秒起她的世界确实换了物理常数。
 **读者视角提示**：Jim J 的广播（上一章末）终于有了实体payload——预言与爆炸之间的间隔，就是本章的倒计时。
 
-> **原句 4:** "As quickly as I’d had the thought, two sharp whistle blasts cut through the din of screaming and fleeing, and a crowd of new people flooded into the ruined auditorium from the side hallways. I’d have guessed they were more Delta soldiers—reinforcements to help evacuate—but they wore gas masks and armbands, and their first act was to fire on the surviving Delta soldiers."
-
-**中文理解**：两声哨响切开尖叫与奔逃——新的人流从侧廊涌入废墟礼堂；她本以为是来增援的 Delta 士兵，可他们戴防毒面具、缠臂章，第一件事是朝幸存的 Delta 士兵开火。
-**关键词**：two sharp whistle blasts / flooded into the ruined auditorium / As quickly as
-**为什么这样写**：误认（增援→敌军）替读者完成视角校准——救援与屠杀在同一个人群里换装；ch12 的两声哨在此兑现：计划的每个环节都在按剧本走，只是剧本比想象的多杀一层。
-**读者视角提示**：现在场上有三方——Order 在天顶、白玫瑰在门口、Delta 在血泊——她的逃生窗只在夹缝里。
-
-> **原句 5:** "Lying on my stomach, I took brief stock of myself. My right ear was ringing; my left one was completely silent. Blood leaked out of it onto my white sheath dress, staining it with deep red drops."
+> **原句 4:** "Lying on my stomach, I took brief stock of myself. My right ear was ringing; my left one was completely silent. Blood leaked out of it onto my white sheath dress, staining it with deep red drops."
 
 **中文理解**：爆炸后，Claire 右耳鸣响、左耳完全失声；血从左耳流出，染白裙。
 **关键词**：right ear was ringing / left one was completely silent / deep red drops
 **为什么这样写**：听觉被切成两种失衡状态，视觉又用白色礼服上的血红标记伤害；身体成为战场损毁报告。
 **读者视角提示**：失聪会在逃跑时进一步削弱她判断追兵方位的能力。
+
+> **原句 5:** "As quickly as I’d had the thought, two sharp whistle blasts cut through the din of screaming and fleeing, and a crowd of new people flooded into the ruined auditorium from the side hallways. I’d have guessed they were more Delta soldiers—reinforcements to help evacuate—but they wore gas masks and armbands, and their first act was to fire on the surviving Delta soldiers."
+
+**中文理解**：两声哨响切开尖叫与奔逃——新的人流从侧廊涌入废墟礼堂；她本以为是来增援的 Delta 士兵，可他们戴防毒面具、缠臂章，第一件事是朝幸存的 Delta 士兵开火。
+**关键词**：two sharp whistle blasts / flooded into the ruined auditorium / As quickly as
+**为什么这样写**：误认（增援→敌军）替读者完成视角校准——救援与屠杀在同一个人群里换装；ch12 的两声哨在此兑现：计划的每个环节都在按剧本走，只是剧本比想象的多杀一层。
+**读者视角提示**：现在场上有三方——Order 在天顶、白玫瑰在门口、Delta 在血泊——她的逃生窗只在夹缝里。
 
 > **原句 6:** "His mouth opened to argue, right as another hail of bullets sailed over our heads. A split-second of indecision lingered in his brown eyes before he shook his head and stood. “Stay here,” he ordered."
 

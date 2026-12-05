@@ -54,17 +54,7 @@ modified: "2026-12-03"
 
 **读者视角提示**：注意祖母的鬼魂不是来安慰她的，是来带路的；这颗被吃掉的浆果既是玩笑，也是「死人不再需要食物」的提醒。
 
-> **原句 5:** "He discovered what I am, Grandmother says, her voice scratchy, faint. I’m sorry, Yuala. I’m sorry it is you."
-
-**中文理解**：祖母说：他发现了我是个什么；对不起，Yuala；对不起，偏偏是你。
-
-**关键词**：discovered what I am / sorry / it is you
-
-**为什么这样写**：三句话没有一句解释「他」是谁，也没有说「什么」是什么；重复的「I’m sorry」把道歉说成一种遗传——她不是在为过去道歉，是在为 Yuala 继承了她的命运道歉。
-
-**读者视角提示**：注意「I’m sorry it is you」把整章的幻觉变成一份家族诊断：祖母的能力、祖母的追杀者，如今都落到了 Yuala 身上。
-
-> **原句 6:** "We dangle from his grip. He has a narrow face and large black eyes, his thin lips pulled back as if he doesn’t want to touch us. He is familiar, yet no one I know."
+> **原句 5:** "We dangle from his grip. He has a narrow face and large black eyes, his thin lips pulled back as if he doesn’t want to touch us. He is familiar, yet no one I know."
 
 **中文理解**：她们悬在那个男人的手里；他有一张窄脸和一双大黑眼睛，薄唇向后咧着，好像不愿意碰她们；他很眼熟，却不是她认识的任何人。
 
@@ -73,6 +63,16 @@ modified: "2026-12-03"
 **为什么这样写**：用「dangle」写完全的无助，再用外貌特写把恐惧聚焦到一张脸上；「familiar, yet no one I know」制造认知裂缝——读者和她一样，知道这张脸重要，却说不出是谁。
 
 **读者视角提示**：记住这张窄脸和大黑眼；它是祖母故事里的追杀者，也可能是 Yuala 未来要面对的人——这一章没有给名字。
+
+> **原句 6:** "He discovered what I am, Grandmother says, her voice scratchy, faint. I’m sorry, Yuala. I’m sorry it is you."
+
+**中文理解**：祖母说：他发现了我是个什么；对不起，Yuala；对不起，偏偏是你。
+
+**关键词**：discovered what I am / sorry / it is you
+
+**为什么这样写**：三句话没有一句解释「他」是谁，也没有说「什么」是什么；重复的「I’m sorry」把道歉说成一种遗传——她不是在为过去道歉，是在为 Yuala 继承了她的命运道歉。
+
+**读者视角提示**：注意「I’m sorry it is you」把整章的幻觉变成一份家族诊断：祖母的能力、祖母的追杀者，如今都落到了 Yuala 身上。
 
 > **原句 7:** "I place its arm over me and it grumbles, annoyed to be disturbed."
 

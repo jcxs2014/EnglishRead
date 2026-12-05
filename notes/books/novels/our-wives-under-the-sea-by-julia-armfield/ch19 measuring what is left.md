@@ -27,19 +27,7 @@ modified: "2026-10-29"
 
 ---
 
-> **原句 2:** "Leah is in the bathroom, the sound machine playing, the phone ringing. My bad tooth is aching, though I’m doing my best to ignore it. Our quarterly water bill is in the region of twelve times above average and I have no clear idea of how we’re going to pay it."
-
-**中文理解**：Leah 在浴室里，白噪音机开着，电话在响。她的坏牙在疼，她尽量不去理会。季度水费是平均值的十二倍上下，她完全不知道这笔钱要怎么付。
-
-**关键词**：the sound machine playing / My bad tooth is aching / twelve times above average / no clear idea of how we’re going to pay it
-
-**为什么这样写**：三句话并置三样失控的东西：浴室里的人、响着的电话、付不起的水费。第一句只报状态不给反应，第二句用「尽量不去理会」交代她处理一切的方式——牙疼如此，账单也如此。十二倍这个数字是全章唯一精确的账目，它把 Leah 的泡澡习惯翻译成一张付不起的单子；而电话在句首响着，没有人接。
-
-**读者视角提示**：这里的电话只是背景音，但记住它在响。往后它会变成深夜无人说话的来电；也记住「十二倍」——水是这个家里最先泄漏的东西。
-
----
-
-> **原句 3:** "This happened once, a long time ago: Leah and I on an early date and a man in between us at the bar, forcing a leg between our stools with the forward-thrusting motion of someone preventing an elevator door from closing. Are you sisters, he had said, and she told him yes and then kissed my open mouth."
+> **原句 2:** "This happened once, a long time ago: Leah and I on an early date and a man in between us at the bar, forcing a leg between our stools with the forward-thrusting motion of someone preventing an elevator door from closing. Are you sisters, he had said, and she told him yes and then kissed my open mouth."
 
 **中文理解**：很久以前的一次早期约会，酒吧里一个男人挤进两人中间，把一条腿顶进她们的凳子之间，动作像有人伸手挡住将要合上的电梯门。他问她们是不是姐妹，Leah 答“是”，然后吻了她张开的嘴。
 
@@ -48,6 +36,18 @@ modified: "2026-10-29"
 **为什么这样写**：整句只有一个冒号，冒号前是“发生过一次，很久以前”，冒号后才摆出场景。电梯门那个比喻同时干了三件事：写向前顶的力、写被卡住的缝隙、写这个男人的功能就是不让门关上。“Are you sisters” 之后没有多余的话，Leah 的答话和那个吻用 and 串在同一口气里，中间不留停顿——撒谎和亲吻被写成同一个动作。句号落在 mouth 上，画面在最敞开的地方被切断。
 
 **读者视角提示**：她记住的不是被冒犯，而是 Leah 怎么回答。那个 yes 省掉了全部解释；把它和上一块里她没说出口的“我有妻子”并排看，两个词的分量就出来了。
+
+---
+
+> **原句 3:** "Leah is in the bathroom, the sound machine playing, the phone ringing. My bad tooth is aching, though I’m doing my best to ignore it. Our quarterly water bill is in the region of twelve times above average and I have no clear idea of how we’re going to pay it."
+
+**中文理解**：Leah 在浴室里，白噪音机开着，电话在响。她的坏牙在疼，她尽量不去理会。季度水费是平均值的十二倍上下，她完全不知道这笔钱要怎么付。
+
+**关键词**：the sound machine playing / My bad tooth is aching / twelve times above average / no clear idea of how we’re going to pay it
+
+**为什么这样写**：三句话并置三样失控的东西：浴室里的人、响着的电话、付不起的水费。第一句只报状态不给反应，第二句用「尽量不去理会」交代她处理一切的方式——牙疼如此，账单也如此。十二倍这个数字是全章唯一精确的账目，它把 Leah 的泡澡习惯翻译成一张付不起的单子；而电话在句首响着，没有人接。
+
+**读者视角提示**：这里的电话只是背景音，但记住它在响。往后它会变成深夜无人说话的来电；也记住「十二倍」——水是这个家里最先泄漏的东西。
 
 ---
 

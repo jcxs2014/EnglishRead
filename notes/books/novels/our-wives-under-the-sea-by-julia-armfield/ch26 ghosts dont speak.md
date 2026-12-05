@@ -27,19 +27,7 @@ modified: "2026-10-29"
 
 ---
 
-> **原句 2:** "I said nothing, only sitting down beside her by the hatch and touching her arm very gently. She hadn’t eaten, it occurred to me, in however long. Matteo was somewhere else, presumably on the main deck, though I wasn’t aware of this as fact, just as something that had to be."
-
-**中文理解**：她什么也没说，只在舱口边坐下，很轻地碰了碰 Jelka 的手臂。她忽然想到，Jelka 已经不知道多久没吃东西了。Matteo 在别处，大概在主舱，可这不是她确认过的事实，只是「只能如此」的推断。
-
-**关键词**：sitting down beside her / touching her arm very gently / hadn’t eaten / just as something that had to be
-
-**为什么这样写**：这一段把三件事按「知道的程度」排开：坐着、碰她（确定的动作）；她没吃东西（刚想到）；Matteo 在哪（只是推断）。第三句用「I wasn’t aware of this as fact, just as something that had to be」明说自己在猜——叙事者在这里承认她的世界已经开始靠推论运转。随后 Jelka 那句话才是重点：「如果不是鬼，那是什么？」
-
-**读者视角提示**：注意「她没吃东西」是本章唯一一次有人想到另一个人的身体需要；而三人的位置关系已经只能靠「想必」来维持。
-
----
-
-> **原句 3:** "They think that when you’re haunted you hear someone speaking but you don’t. Or not usually. Most of the time, if you hear something speaking, it’s not a ghost – it’s something worse."
+> **原句 2:** "They think that when you’re haunted you hear someone speaking but you don’t. Or not usually. Most of the time, if you hear something speaking, it’s not a ghost – it’s something worse."
 
 **中文理解**：她先纠正一个通行的看法：人以为闹鬼就是听见有谁在说话，她说其实听不见，或者不常听见。真听见有东西在说话的时候，那多半不是鬼，是比鬼更糟的东西。
 
@@ -51,7 +39,7 @@ modified: "2026-10-29"
 
 ---
 
-> **原句 4:** "But when I told my priest, he said that it couldn’t have been a ghost because a ghost wouldn’t have spoken. He said that demons masquerade as ghosts to try to tempt us, to drag us into sinning."
+> **原句 3:** "But when I told my priest, he said that it couldn’t have been a ghost because a ghost wouldn’t have spoken. He said that demons masquerade as ghosts to try to tempt us, to drag us into sinning."
 
 **中文理解**：神父把她的看见否掉了：鬼不会说话，所以那不可能是鬼。他给出的解释是恶魔扮成鬼，为的是引诱人，把人拖进罪里。
 
@@ -60,6 +48,18 @@ modified: "2026-10-29"
 **为什么这样写**：两句都是间接引语，Leah 只转述神父的判断，不转述 Jelka 当时怎么反应。第一句用 couldn’t have been 这种对过去的否定推测，把她讲出来的那件事改写成不成立的事；第二句换上 masquerade，让恶魔成了会装扮的角色。tempt 与 drag 一个在前面勾、一个在后面拖，罪被写成既诱人又不由自己走进去。
 
 **读者视角提示**：这段话把判断权整个交给权威，理由只有一条：鬼不开口，所以开过口的一定不是鬼。读者可以把它当成 Jelka 的信仰背景，也可以注意到这条规则有多省事——它一次就把所有反例都改判了。
+
+---
+
+> **原句 4:** "I said nothing, only sitting down beside her by the hatch and touching her arm very gently. She hadn’t eaten, it occurred to me, in however long. Matteo was somewhere else, presumably on the main deck, though I wasn’t aware of this as fact, just as something that had to be."
+
+**中文理解**：她什么也没说，只在舱口边坐下，很轻地碰了碰 Jelka 的手臂。她忽然想到，Jelka 已经不知道多久没吃东西了。Matteo 在别处，大概在主舱，可这不是她确认过的事实，只是「只能如此」的推断。
+
+**关键词**：sitting down beside her / touching her arm very gently / hadn’t eaten / just as something that had to be
+
+**为什么这样写**：这一段把三件事按「知道的程度」排开：坐着、碰她（确定的动作）；她没吃东西（刚想到）；Matteo 在哪（只是推断）。第三句用「I wasn’t aware of this as fact, just as something that had to be」明说自己在猜——叙事者在这里承认她的世界已经开始靠推论运转。随后 Jelka 那句话才是重点：「如果不是鬼，那是什么？」
+
+**读者视角提示**：注意「她没吃东西」是本章唯一一次有人想到另一个人的身体需要；而三人的位置关系已经只能靠「想必」来维持。
 
 ---
 

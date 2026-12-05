@@ -71,26 +71,26 @@ modified: "2026-11-29"
 **为什么这样写**：溺水意象两词完成——被囚的窒息感与吻的氧气感同轴；「换气」暗示这不是奢侈品而是生存必需，欲望被写成呼吸系统的一部分。
 **读者视角提示**：水意象会在本书反复回流——记住这一句的水温。
 
-> **原句 9:** "I didn’t want to mourn his absence while he was still here, warm and sweet and sated in my arms. I needed to savour the moment. “My heart,” I said quietly, stroking his chest."
+> **原句 9:** "At the mention of time, I started and sat up. … John glanced at his watch, then drew me back down into a soft kiss. … “It’s been just under an hour."
+
+**中文理解**：亲密相处不到一小时，John 看表后吻 Claire，说仍在允许时间内。
+**关键词**：At the mention of time / glanced at his watch / just under an hour
+**为什么这样写**：手表把激情拉回任务时限；"just under" 精确到边界，安抚背后是随时可能被截断的倒计时。
+**读者视角提示**：这场重逢不是逃离，而是黑窗期里的一次短暂会师。
+
+> **原句 10:** "I didn’t want to mourn his absence while he was still here, warm and sweet and sated in my arms. I needed to savour the moment. “My heart,” I said quietly, stroking his chest."
 
 **中文理解**：她不愿在 John 还活着时提前哀悼；她搂紧他，轻声叫他 "my heart"，想把这个瞬间留住。
 **关键词**：my heart / I didn’t want / didn’t want to
 **为什么这样写**：昵称出现之前先拒绝悲伤——"didn't want to mourn" 把爱写成对当下的紧抓，而非对未来的许诺。
 **读者视角提示**：他在等她追问——读者也在。下一块引语就是答案。
 
-> **原句 10:** "“Captured some Delta soldiers and tortured them for info on how to get inside,” he replied, looking away. He didn’t like me knowing this side of him. “I was desperate, and there weren’t a lot of options."
+> **原句 11:** "“Captured some Delta soldiers and tortured them for info on how to get inside,” he replied, looking away. He didn’t like me knowing this side of him. “I was desperate, and there weren’t a lot of options."
 
 **中文理解**：John 承认自己走投无路时抓捕 Delta 士兵并拷问情报；他别开目光，不愿 Claire 看见自己的这一面。
 **关键词**：Captured some Delta soldiers / tortured them for info / looking away
 **为什么这样写**：他先承认抓捕与拷问，再转身回避 Claire 的目光；事实与姿态并置，让道德滑坡既被说出口，又仍难以面对。
 **读者视角提示**：她将如何接住这句话？读者读到的不是答案，是两种道德观在一张床上的会师。
-
-> **原句 11:** "At the mention of time, I started and sat up. … John glanced at his watch, then drew me back down into a soft kiss. … “It’s been just under an hour."
-
-**中文理解**：亲密相处不到一小时，John 看表后吻 Claire，说仍在允许时间内。
-**关键词**：At the mention of time / glanced at his watch / just under an hour
-**为什么这样写**：手表把激情拉回任务时限；"just under" 精确到边界，安抚背后是随时可能被截断的倒计时。
-**读者视角提示**：这场重逢不是逃离，而是黑窗期里的一次短暂会师。
 
 > **原句 12:** "He listened quietly, rubbing my back and letting me unload. I omitted nothing but my time in the White Room. That’d only upset him, make him even more desperate to extract me from this place, and that wouldn’t do either of us any good."
 
@@ -106,19 +106,19 @@ modified: "2026-11-29"
 **为什么这样写**：她用“保护”拒绝同行，又用情报留下合作；留下不是屈服，而是换一种参战方式。
 **读者视角提示**：这只是临时方案；两人仍需寻找安全撤离的办法。
 
-> **原句 14:** "“Hang one of these in the window of the balcony door,” he said. “Or anything you can find that’s white. … “I’ll ask them to keep an eye out for it from the street.”"
-
-**中文理解**：John 约定 Claire 在阳台窗挂白色毛巾或任何白色物，并会请卧底从街上留意，作为求见信号。
-**关键词**：window of the balcony door / anything you can find that’s white / keep an eye out for it
-**为什么这样写**：白色信号把牵挂变成可识别的实物，卧底关系从此有了秘密协议；普通毛巾被重新编码为暗号。
-**读者视角提示**：这只是临时方案；信号本身也有风险，她甚至发誓不到万不得已不用。
-
-> **原句 15:** "Neither can exist without the other; and that’s how I know we’ll be together again. Because we have to be, the way that a compass can’t help but point north, and magnets can’t help but touch.”"
+> **原句 14:** "Neither can exist without the other; and that’s how I know we’ll be together again. Because we have to be, the way that a compass can’t help but point north, and magnets can’t help but touch.”"
 
 **中文理解**：她说光与暗彼此不能独立存在，正如他们必然重逢；罗盘必指北，磁石必相吸。
 **关键词**：we have to be / magnets can't help but touch / Neither can exist
 **为什么这样写**：承诺被升级为物理定律；"can't help but" 的重复把人的意愿写成自然本能，也暴露她有多需要相信。
 **读者视角提示**：这句是全书的情感锚点句——此后的每一次分离，都可以回到这道「定理」上充电。
+
+> **原句 15:** "“Hang one of these in the window of the balcony door,” he said. “Or anything you can find that’s white. … “I’ll ask them to keep an eye out for it from the street.”"
+
+**中文理解**：John 约定 Claire 在阳台窗挂白色毛巾或任何白色物，并会请卧底从街上留意，作为求见信号。
+**关键词**：window of the balcony door / anything you can find that’s white / keep an eye out for it
+**为什么这样写**：白色信号把牵挂变成可识别的实物，卧底关系从此有了秘密协议；普通毛巾被重新编码为暗号。
+**读者视角提示**：这只是临时方案；信号本身也有风险，她甚至发誓不到万不得已不用。
 
 ## 本章词汇
 

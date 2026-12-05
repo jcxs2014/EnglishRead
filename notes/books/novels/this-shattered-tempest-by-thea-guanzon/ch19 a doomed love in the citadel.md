@@ -55,27 +55,7 @@ modified: "2026-11-01"
 
 - **读者视角提示**：注意「because it was easier」和后面那个「because」是两种不同的理由：一个是技巧，一个是资格。她选在这个人怀里说，是因为这个人已经先替她保守过一件大事。
 
-> **原句 5:** "“You never have to see Urduja Silim again,” he promised her, still in that same fierce growl. “You’ll stay here, and when she dies you’ll return to Nenavar to take your rightful throne. You will erase every trace of her from the Roof of Heaven, from history. And I will strike down anyone who might dare stand in your way.”"
-
-- **中文理解**：「你再也不用见乌尔杜佳·西利姆了。」他仍然用那种凶狠的低吼向她保证。「你留在这里，等她死了，你就回内纳瓦去，坐上本该属于你的王座。你要把她的痕迹从天穹宫、从史书里一笔一笔抹掉。谁敢挡你的路，我就替你把谁打下去。」
-
-- **关键词**：Urduja Silim · rightful throne · strike down
-
-- **为什么这样写**：他把一段本该是安慰的话说成了战争计划：留在这里、等她死、回去复位、抹掉痕迹、打下去——五个动作一个接一个，中间没有一句「你不必难过」。凶狠的句式（still in that same fierce growl）不是失控，是他在替她把这件她说不出口的事办掉。
-
-- **读者视角提示**：注意条件的次序：她的复位被排在「等她死」之后，也就是说他给她的未来是他亲手安排在别人的死亡上的。这段话兑现了他一贯的处事方式，也把他后面隐瞒父亲阴谋的选择衬得更沉重。
-
-> **原句 6:** "“I’m your family, too,” Alaric said quietly, kissing the valley between her breasts. It seemed impossible that he wouldn’t have noticed the way her pulse leapt, but at least his current position ensured that he didn’t see the fresh surge of tears pooling in her eyes."
-
-- **中文理解**：「我也是你的家人。」阿拉里克轻声说，吻了吻她双乳之间的凹陷。他不可能没察觉她的脉搏猛地一跳，可至少他此刻的位置让他看不见她眼里新涌上来的泪。
-
-- **关键词**：family too · pulse leapt · tears pooling
-
-- **为什么这样写**：这一段的重量全在「看不见」上：她刚说完自己只剩下一个杀人的祖母和一个靠不住的父亲，他没有讲道理，只把自己填进那个空位；而她这一次没有回答，只有脉搏和眼泪在答。叙述把吻、脉搏、眼泪三样东西叠在同一句里，等于让身体替她说话。
-
-- **读者视角提示**：这句「我也是你的家人」是她整章最想要又最不敢要的东西——下一块的「我们还结了婚，那我们就是一家人」正是他接着往下补的。读到那里时回头看这一句，会明白她为什么当场没有出声。
-
-> **原句 7:** "I listen to your every inflection when you speak. I know what it means when you lift your chin or square your shoulders, or when your spine curves. I could spend a hundred lifetimes figuring you out, Tala, and it would be no great hardship.”"
+> **原句 5:** "I listen to your every inflection when you speak. I know what it means when you lift your chin or square your shoulders, or when your spine curves. I could spend a hundred lifetimes figuring you out, Tala, and it would be no great hardship.”"
 
 - **中文理解**：他说她说话的每一个语调他都在听，她抬下巴、端平肩膀、脊背弯下去各是什么意思他都知道；他愿意花一百辈子去弄懂她，而且不觉得这是什么苦差。
 
@@ -85,7 +65,17 @@ modified: "2026-11-01"
 
 - **读者视角提示**：这三句里没有一个「爱」字。读的时候可以数一数他列举了几个动作，再想想一个人要盯着另一个人多久，才攒得出这份清单。
 
-> **原句 8:** "But, right now, Talasyn didn’t want to think about the future. Whatever future was waiting for her at the end of the next war, Alaric wouldn’t be in it. The pain flared through her, more searing than any eclipse."
+> **原句 6:** "“You never have to see Urduja Silim again,” he promised her, still in that same fierce growl. “You’ll stay here, and when she dies you’ll return to Nenavar to take your rightful throne. You will erase every trace of her from the Roof of Heaven, from history. And I will strike down anyone who might dare stand in your way.”"
+
+- **中文理解**：「你再也不用见乌尔杜佳·西利姆了。」他仍然用那种凶狠的低吼向她保证。「你留在这里，等她死了，你就回内纳瓦去，坐上本该属于你的王座。你要把她的痕迹从天穹宫、从史书里一笔一笔抹掉。谁敢挡你的路，我就替你把谁打下去。」
+
+- **关键词**：Urduja Silim · rightful throne · strike down
+
+- **为什么这样写**：他把一段本该是安慰的话说成了战争计划：留在这里、等她死、回去复位、抹掉痕迹、打下去——五个动作一个接一个，中间没有一句「你不必难过」。凶狠的句式（still in that same fierce growl）不是失控，是他在替她把这件她说不出口的事办掉。
+
+- **读者视角提示**：注意条件的次序：她的复位被排在「等她死」之后，也就是说他给她的未来是他亲手安排在别人的死亡上的。这段话兑现了他一贯的处事方式，也把他后面隐瞒父亲阴谋的选择衬得更沉重。
+
+> **原句 7:** "But, right now, Talasyn didn’t want to think about the future. Whatever future was waiting for her at the end of the next war, Alaric wouldn’t be in it. The pain flared through her, more searing than any eclipse."
 
 - **中文理解**：可此刻塔拉辛不想去想将来：下一场战争尽头等着她的那个未来里不会有阿拉里克，这念头烧得比月食还烈。
 
@@ -94,6 +84,16 @@ modified: "2026-11-01"
 - **为什么这样写**：甜的部分刚到手，作者立刻翻面。她不是被谁告知这个结局，而是自己算出来的——战争结束之日就是两人分开之时。紧接的下一句是「She hugged him tighter in a selfish bid for comfort.」，那个「selfish」把她的清醒和贪心一次性写尽。
 
 - **读者视角提示**：注意这里的比较级「more searing than any eclipse」：她把一场天象借来当尺子，给心里的痛定出量级，等于承认这份痛在她这儿已经是天灾，不是一时情绪。
+
+> **原句 8:** "“I’m your family, too,” Alaric said quietly, kissing the valley between her breasts. It seemed impossible that he wouldn’t have noticed the way her pulse leapt, but at least his current position ensured that he didn’t see the fresh surge of tears pooling in her eyes."
+
+- **中文理解**：「我也是你的家人。」阿拉里克轻声说，吻了吻她双乳之间的凹陷。他不可能没察觉她的脉搏猛地一跳，可至少他此刻的位置让他看不见她眼里新涌上来的泪。
+
+- **关键词**：family too · pulse leapt · tears pooling
+
+- **为什么这样写**：这一段的重量全在「看不见」上：她刚说完自己只剩下一个杀人的祖母和一个靠不住的父亲，他没有讲道理，只把自己填进那个空位；而她这一次没有回答，只有脉搏和眼泪在答。叙述把吻、脉搏、眼泪三样东西叠在同一句里，等于让身体替她说话。
+
+- **读者视角提示**：这句「我也是你的家人」是她整章最想要又最不敢要的东西——下一块的「我们还结了婚，那我们就是一家人」正是他接着往下补的。读到那里时回头看这一句，会明白她为什么当场没有出声。
 
 > **原句 9:** "The walls that she’d encased herself in all these long years waved their white flag, falling apart in the sweet agony of a yearning fulfilled even as many more sparked to life. She understood, at last, what she felt for him. She knew now that hers was a doomed love."
 

@@ -27,31 +27,7 @@ modified: "2026-10-29"
 
 ---
 
-> **原句 2:** "That night, the fight sat between us like something sore and satisfying – tender pulp of a fresh-pulled tooth. The sense of something better off removed. I felt good to have scrapped and apologised."
-
-**中文理解**：那晚，那场争吵横在他们之间，像一样又痛又让人舒服的东西——像刚拔下来的牙髓，软的那一团。还有一种「拿掉反而更好」的感觉。她说，吵过、又道过歉之后，她感觉很好。
-
-**关键词**：the fight sat between us / tender pulp of a fresh-pulled tooth / better off removed / scrapped and apologised
-
-**为什么这样写**：作者用牙医的比喻写一场和好：sore and satisfying 两个词彼此打架，「满足」出现在「疼」旁边，读者立刻知道这不是一场解决了的争执，而是一场让两人都松了口气的争执。第三句 I felt good 把话说得太满，紧接着整晚她都在 party 上「登记那道痛」——作者让她自己承认：那点舒服恰恰来自还没好。全章最残忍的结构在这里埋下：她后来想不起究竟为什么吵，只记得吵完很轻松。
-
-**读者视角提示**：记住「拔牙」。全书后面还会用牙齿、牙龈、咬合来写这对夫妻的沟通——疼过之后的那点轻松，是这段关系最真实的样子。
-
----
-
-> **原句 3:** "During the toasts, I saw several people from the Centre standing with hands clasped in front of them or under their chins, the way you might expect to witness at a church event. I stood with Leah and registered a sense of unzipping, turned my head into her neck and whispered that I was sorry about the fight."
-
-**中文理解**：敬酒的时候，她看见中心来的几个人双手交握在身前，或者托在下巴下面，那姿态像在教堂活动上会看到的样子。她站在 Leah 身边，感到某种「拉链被拉开」似的松动，把脸转进她的颈侧，低声为那场争吵道歉。
-
-**关键词**：hands clasped / at a church event / a sense of unzipping / sorry about the fight
-
-**为什么这样写**：这一段把「仪式」和「道歉」并置：中心的同事像在教堂里那样交握双手，而她的道歉发生在同一批人中间、只有耳语那么大。unzipping 是全章最奇怪的比喻——不是拥抱、不是和解，是拉链被拉开，身体先于语言松了一下。作者不写 Leah 怎么回应，因为回应不重要：她要的是那句「对不起」被说出口，在这个像教堂又像欢送会的场合里。
-
-**读者视角提示**：这是全书唯一一次她为那场争吵道歉。注意道歉之后并没有和好——下一节直接跳到几个月后的浴室。作者把「以为还有时间」写成了省略号。
-
----
-
-> **原句 4:** "If it were possible now to look back and feel at least secure in the fact that I had predicted something, noted some foul planetary alignment and spoken my fears aloud, that might be of some comfort. As it was, I suspected nothing. Leah had gone and returned many times before and I had no reason to presume this trip would be any different."
+> **原句 2:** "If it were possible now to look back and feel at least secure in the fact that I had predicted something, noted some foul planetary alignment and spoken my fears aloud, that might be of some comfort. As it was, I suspected nothing. Leah had gone and returned many times before and I had no reason to presume this trip would be any different."
 
 **中文理解**：如果现在回头看时能确信自己当时预言过什么——注意到某个凶险的星象、把害怕说出口——那也许会好受一点。可事实是她什么也没怀疑：Leah 出过远门，也回来过很多次，她没有理由认为这一次会不同。
 
@@ -63,7 +39,43 @@ modified: "2026-10-29"
 
 ---
 
-> **原句 5:** "Leah has been in the bathroom for upwards of two hours, running the taps and listening to her sound machine, which fills the flat with a foaming swell of noise. I haven’t asked her to come out this morning; I rolled over and refused to get up when I heard her at the sink at quarter past six."
+> **原句 3:** "That night, the fight sat between us like something sore and satisfying – tender pulp of a fresh-pulled tooth. The sense of something better off removed. I felt good to have scrapped and apologised."
+
+**中文理解**：那晚，那场争吵横在他们之间，像一样又痛又让人舒服的东西——像刚拔下来的牙髓，软的那一团。还有一种「拿掉反而更好」的感觉。她说，吵过、又道过歉之后，她感觉很好。
+
+**关键词**：the fight sat between us / tender pulp of a fresh-pulled tooth / better off removed / scrapped and apologised
+
+**为什么这样写**：作者用牙医的比喻写一场和好：sore and satisfying 两个词彼此打架，「满足」出现在「疼」旁边，读者立刻知道这不是一场解决了的争执，而是一场让两人都松了口气的争执。第三句 I felt good 把话说得太满，紧接着整晚她都在 party 上「登记那道痛」——作者让她自己承认：那点舒服恰恰来自还没好。全章最残忍的结构在这里埋下：她后来想不起究竟为什么吵，只记得吵完很轻松。
+
+**读者视角提示**：记住「拔牙」。全书后面还会用牙齿、牙龈、咬合来写这对夫妻的沟通——疼过之后的那点轻松，是这段关系最真实的样子。
+
+---
+
+> **原句 4:** "During the toasts, I saw several people from the Centre standing with hands clasped in front of them or under their chins, the way you might expect to witness at a church event. I stood with Leah and registered a sense of unzipping, turned my head into her neck and whispered that I was sorry about the fight."
+
+**中文理解**：敬酒的时候，她看见中心来的几个人双手交握在身前，或者托在下巴下面，那姿态像在教堂活动上会看到的样子。她站在 Leah 身边，感到某种「拉链被拉开」似的松动，把脸转进她的颈侧，低声为那场争吵道歉。
+
+**关键词**：hands clasped / at a church event / a sense of unzipping / sorry about the fight
+
+**为什么这样写**：这一段把「仪式」和「道歉」并置：中心的同事像在教堂里那样交握双手，而她的道歉发生在同一批人中间、只有耳语那么大。unzipping 是全章最奇怪的比喻——不是拥抱、不是和解，是拉链被拉开，身体先于语言松了一下。作者不写 Leah 怎么回应，因为回应不重要：她要的是那句「对不起」被说出口，在这个像教堂又像欢送会的场合里。
+
+**读者视角提示**：这是全书唯一一次她为那场争吵道歉。注意道歉之后并没有和好——下一节直接跳到几个月后的浴室。作者把「以为还有时间」写成了省略号。
+
+---
+
+> **原句 5:** "“Structurally,” I read aloud to myself, for no other reason than because it is underlined, “there are three classes of sensory receptors: free nerve endings, encapsulated nerve endings, and specialized cells. Free nerve endings are simply free dendrites at the end of a neuron that extend into a tissue. Pain, heat, and cold are all sensed through free nerve endings.”"
+
+**中文理解**：她从慈善店淘来一本人体解剖学教科书，翻着它，盼能遇到前任主人留下的批注——这是她最喜欢做的事。她念出的那一段被前主人划了线：感觉受器分三类，游离神经末梢、有被囊的神经末梢和特化细胞；而痛、热、冷，全都由游离神经末梢感知。
+
+**关键词**：three classes of sensory receptors / free nerve endings / specialized cells / Pain, heat, and cold
+
+**为什么这样写**：这一段表面是闲读，实际是给全章装了一块说明书：痛、热、冷都靠「裸露的神经末梢」感知——没有东西包着的部分最敏感。Miri 偏偏把这一句挑出来念，说明她的注意力已经被 Leah 的身体占住了。前一句「为了遇到前任主人的批注」也不白写：她习惯通过别人留在物件上的痕迹去认识一个不在场的人，而她现在正是这样面对自己的妻子。
+
+**读者视角提示**：把「游离神经末梢」记下来。下一节她就去擦浴缸里那层不知道是壳还是皮的东西。
+
+---
+
+> **原句 6:** "Leah has been in the bathroom for upwards of two hours, running the taps and listening to her sound machine, which fills the flat with a foaming swell of noise. I haven’t asked her to come out this morning; I rolled over and refused to get up when I heard her at the sink at quarter past six."
 
 **中文理解**：Leah 在浴室里待了两个多小时，开着水龙头听她那台白噪音机——那声音把整间公寓填满，像一层不断涌起的泡沫。今天早上她没有叫 Leah 出来；六点一刻听见她在水槽边时，她翻了个身，拒绝起床。
 
@@ -75,7 +87,7 @@ modified: "2026-10-29"
 
 ---
 
-> **原句 6:** "I didn’t take possession of the spare room immediately on Leah’s return but rather moved across in a strop one night when Leah had kept me awake sleepwalking back and forth between bedroom and bathroom, lying down only to get up again. I had intended to stay in the spare room only one night and yet somehow never moved back."
+> **原句 7:** "I didn’t take possession of the spare room immediately on Leah’s return but rather moved across in a strop one night when Leah had kept me awake sleepwalking back and forth between bedroom and bathroom, lying down only to get up again. I had intended to stay in the spare room only one night and yet somehow never moved back."
 
 **中文理解**：她并不是在 Leah 一回来就占下客房的——是某天夜里赌气搬过去的，因为 Leah 梦游似的在卧室和浴室之间来回走，刚躺下又起来，弄得她整夜睡不着。她本来只打算在客房睡一晚，可不知怎么，就再也没搬回去。
 
@@ -84,18 +96,6 @@ modified: "2026-10-29"
 **为什么这样写**：这一段替整章最沉默的事实补了来历：分房不是决定，是一次赌气加上一次没改回来。作者用「打算只住一晚」和「再也没搬回」两个短句把时间拉开，中间没有任何解释——因为当事人自己也不愿看。in a strop 是英式口语里的「赌气」，用在这里有点自嘲，正是这种自嘲让后面的「never moved back」更凉。
 
 **读者视角提示**：分房在这本书里不是背景，是情节。注意她后面还有一句「有时候在黑暗里想象 Leah 敲那面隔开她们的墙」——那面墙从这里开始存在。
-
----
-
-> **原句 7:** "“Structurally,” I read aloud to myself, for no other reason than because it is underlined, “there are three classes of sensory receptors: free nerve endings, encapsulated nerve endings, and specialized cells. Free nerve endings are simply free dendrites at the end of a neuron that extend into a tissue. Pain, heat, and cold are all sensed through free nerve endings.”"
-
-**中文理解**：她从慈善店淘来一本人体解剖学教科书，翻着它，盼能遇到前任主人留下的批注——这是她最喜欢做的事。她念出的那一段被前主人划了线：感觉受器分三类，游离神经末梢、有被囊的神经末梢和特化细胞；而痛、热、冷，全都由游离神经末梢感知。
-
-**关键词**：three classes of sensory receptors / free nerve endings / specialized cells / Pain, heat, and cold
-
-**为什么这样写**：这一段表面是闲读，实际是给全章装了一块说明书：痛、热、冷都靠「裸露的神经末梢」感知——没有东西包着的部分最敏感。Miri 偏偏把这一句挑出来念，说明她的注意力已经被 Leah 的身体占住了。前一句「为了遇到前任主人的批注」也不白写：她习惯通过别人留在物件上的痕迹去认识一个不在场的人，而她现在正是这样面对自己的妻子。
-
-**读者视角提示**：把「游离神经末梢」记下来。下一节她就去擦浴缸里那层不知道是壳还是皮的东西。
 
 ---
 

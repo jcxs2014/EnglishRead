@@ -36,33 +36,33 @@ modified: "2026-11-29"
 **为什么这样写**：上台的动作越庄重，身体的反应越失控； Thousands 把个人恐慌放大为公共表演，她必须在快昏倒时继续扮演象征。
 **读者视角提示**：她此时还没有进入演讲， merely 上台就已经耗尽体力。
 
-> **原句 4:** "“This corset is suffocating me,” I answered in a bare whisper. “Polly laced me so tight, I feel like I’m about to faint.” I suddenly had a flicker of realization: this was probably her revenge."
-
-**中文理解**：她气若游丝地告诉 Hamilton：束腰勒得她快昏了——随即闪过一个念头：这大概是 Polly 的复仇，盼她当场摔个大跟头。
-**关键词**：a bare whisper / Polly laced me so tight / her revenge
-**为什么这样写**：身体刑具接替了语言刑具——白房之后，压迫换了件华服继续；"probably her revenge" 的低声自语把 ch07 的旧账自动结转，这场晚宴的恶意无需再解释。
-**读者视角提示**：注意：她在台上必须同时演优雅与呼吸——读者会从这一秒开始替她屏息。
-
-> **原句 5:** "I only remembered taking one short breath at a time, focusing only on getting through the next sentence. Polite but enthusiastic applause followed, and I let out a long sigh of relief, even though I was still deeply uncomfortable. But I made it, I told myself, with a touch of pride."
+> **原句 4:** "I only remembered taking one short breath at a time, focusing only on getting through the next sentence. Polite but enthusiastic applause followed, and I let out a long sigh of relief, even though I was still deeply uncomfortable. But I made it, I told myself, with a touch of pride."
 
 **中文理解**：她靠逐句短呼吸读完演讲，换来礼貌而热烈的掌声；她松了一大口气，又为自己完成了演讲而感到一点骄傲。
 **关键词**：one short breath at a time / Polite but enthusiastic applause / But I made it
 **为什么这样写**：呼吸被切成最小单位，生存任务也被缩成下一句；掌声证明表演成功，却丝毫不能消除她的不适。
 **读者视角提示**：她完成的是公开任务，不是自我认同；掌声越热烈，疏离越深。
 
-> **原句 6:** "He wore a tweed jacket and a pocket watch, like he’d stepped out of a time machine. He reached for my hand, and when I shook it, he held on for a couple extra seconds, a kindly smile on his face. His palm was warm and dry, and he exuded a grandfatherly aura that I immediately felt charmed by."
-
-**中文理解**：老人穿斜纹软呢外套、戴怀表，像从旧时代走来；握手时多握了几秒，掌心温暖干燥，让 Claire 立刻感到一种慈祥的魅力。
-**关键词**：a pocket watch / a couple extra seconds / grandfatherly aura
-**为什么这样写**：老人被写成从旧世界漏进来的人——tweed 与 pocket watch 是另一个时代的物证；「多握几秒」的细节量出他的孤独，也为下文的赠礼做体温铺垫。
-**读者视角提示**：在这晚密集的礼仪表演里，这个握手显得格外真实——请珍惜它三秒钟，作者马上要收利息。
-
-> **原句 7:** "As Hamilton took his spot next to me, another wave of dizziness made me clutch my arms around myself. … There’s a private restroom at the back. … “We’ll let him blame me for giving you permission.”"
+> **原句 5:** "As Hamilton took his spot next to me, another wave of dizziness made me clutch my arms around myself. … There’s a private restroom at the back. … “We’ll let him blame me for giving you permission.”"
 
 **中文理解**：Claire 再次眩晕；Hamilton 指出后方有私人洗手间，并承诺替她承担批准离席的责任。
 **关键词**：private restroom / blame me for giving you permission / another wave of dizziness
 **为什么这样写**：身体救援被写成一次权限转移：Hamilton 用“怪我”替她挡住权力，却也提醒她这份自由随时可被收回。
 **读者视角提示**：他能保护她免于昏倒，却不能取消晚宴或改变 Julius 的规则。
+
+> **原句 6:** "“This corset is suffocating me,” I answered in a bare whisper. “Polly laced me so tight, I feel like I’m about to faint.” I suddenly had a flicker of realization: this was probably her revenge."
+
+**中文理解**：她气若游丝地告诉 Hamilton：束腰勒得她快昏了——随即闪过一个念头：这大概是 Polly 的复仇，盼她当场摔个大跟头。
+**关键词**：a bare whisper / Polly laced me so tight / her revenge
+**为什么这样写**：身体刑具接替了语言刑具——白房之后，压迫换了件华服继续；"probably her revenge" 的低声自语把 ch07 的旧账自动结转，这场晚宴的恶意无需再解释。
+**读者视角提示**：注意：她在台上必须同时演优雅与呼吸——读者会从这一秒开始替她屏息。
+
+> **原句 7:** "He wore a tweed jacket and a pocket watch, like he’d stepped out of a time machine. He reached for my hand, and when I shook it, he held on for a couple extra seconds, a kindly smile on his face. His palm was warm and dry, and he exuded a grandfatherly aura that I immediately felt charmed by."
+
+**中文理解**：老人穿斜纹软呢外套、戴怀表，像从旧时代走来；握手时多握了几秒，掌心温暖干燥，让 Claire 立刻感到一种慈祥的魅力。
+**关键词**：a pocket watch / a couple extra seconds / grandfatherly aura
+**为什么这样写**：老人被写成从旧世界漏进来的人——tweed 与 pocket watch 是另一个时代的物证；「多握几秒」的细节量出他的孤独，也为下文的赠礼做体温铺垫。
+**读者视角提示**：在这晚密集的礼仪表演里，这个握手显得格外真实——请珍惜它三秒钟，作者马上要收利息。
 
 > **原句 8:** "“I lost my daughter in a skirmish with the Order when she was out on patrol. This mirror was her most prized possession, because it was passed down in our family for generations, even after the Fall. I thought, with your interest in history, you might enjoy it.”
 
@@ -85,19 +85,19 @@ modified: "2026-11-29"
 **为什么这样写**：两个反问步步收紧，把「好人」与「共犯」之间的距离量到零；结尾把顺从者与直接施暴者放在同一架道德天平上。
 **读者视角提示**：她开始用道德语言审判老人，也把自己放回这套价值判断中。
 
-> **原句 11:** "He’d been so warm and kind, seeming excited to meet me, and I felt as though I’d crushed his spirit. But this is a lie, I reminded myself. This persona, this ball, everything—it’s all a lie."
-
-**中文理解**：Henry 的温暖与兴奋让她心沉，她觉得自己伤了他的善意；随即提醒自己，这份亲切与整个舞会都是谎言。
-**关键词**：warm and kind / crushed his spirit / all a lie
-**为什么这样写**：善意与自我提醒紧贴出现，温情立刻被认知改写；"all a lie" 把私人愧疚转成政治警惕。
-**读者视角提示**：此刻的读者多半会心疼 Henry 而不认同她——作者故意让两边都有理，等你在下一句一起动摇。
-
-> **原句 12:** "Would I be my father’s daughter if I pretended otherwise? … I didn’t shed any tears. I straightened my back and gave him the same distant, dispassionate smile I’d given everyone all evening."
+> **原句 11:** "Would I be my father’s daughter if I pretended otherwise? … I didn’t shed any tears. I straightened my back and gave him the same distant, dispassionate smile I’d given everyone all evening."
 
 **中文理解**：Claire 自问能否对老人的处境视而不见；她没有流泪，挺直背，露出整晚对待宾客时那种疏离、冷淡的笑容。
 **关键词**：my father’s daughter / didn’t shed any tears / distant, dispassionate smile
 **为什么这样写**：三个动作把真实情绪压回礼仪面具后面；她不流泪，不是因为不悲伤，而是因为悲伤会破坏演出。
 **读者视角提示**：这一决定让她保住了疏离的礼仪面具，却伤害了唯一善意对待她的人。
+
+> **原句 12:** "He’d been so warm and kind, seeming excited to meet me, and I felt as though I’d crushed his spirit. But this is a lie, I reminded myself. This persona, this ball, everything—it’s all a lie."
+
+**中文理解**：Henry 的温暖与兴奋让她心沉，她觉得自己伤了他的善意；随即提醒自己，这份亲切与整个舞会都是谎言。
+**关键词**：warm and kind / crushed his spirit / all a lie
+**为什么这样写**：善意与自我提醒紧贴出现，温情立刻被认知改写；"all a lie" 把私人愧疚转成政治警惕。
+**读者视角提示**：此刻的读者多半会心疼 Henry 而不认同她——作者故意让两边都有理，等你在下一句一起动摇。
 
 > **原句 13:** "I asked myself, feeling despair creep in. Does it matter when they can make anyone believe anything? The dancing began soon after, and the live feed was cut to allow people to enjoy the evening."
 

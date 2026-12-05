@@ -42,6 +42,7 @@ modified: "2026-11-29"
 **关键词**：stolen away from John / armoured military truck / ever see anyone I loved again
 **为什么这样写**：现在时的白屋与过去时的卡车被一个时间标记切开；"fast-motion" 让被掳过程像无法暂停的影像，也建立双线对表。
 **读者视角提示**：这正是 John 记忆中「两周前」的海滩失去，两个 POV 从此共享同一条时间线。
+
 > **原句 5:** "The feeling of being trapped closed like a cage around my chest. I crumpled at his words, but my mind still raced with thoughts of escape and of my husband."
 
 **中文理解**：被困的感觉像笼子收紧胸口；她身体垮下去，脑子却仍在逃跑与丈夫之间狂转。
@@ -49,18 +50,20 @@ modified: "2026-11-29"
 **为什么这样写**："closed like a cage" 把心理感受写成物理动作；crumpled（垮掉）与 still raced（仍在狂转）的身心分裂，是这段囚禁最准确的引擎。
 **读者视角提示**：此刻读者手里同时拿着两条线的地图——一条线在审讯，一条线在崩溃，双线同步是本类型的安全带。
 
-> **原句 6:** "There was a pause, and I wondered briefly if he’d refuse to answer me anything. … But he eventually said, “Major Andrew Hamilton. … But for now, I’ve been assigned as your personal security.”"
-
-**中文理解**：Hamilton 沉默后自报姓名，并说明自己目前担任 Claire 的私人安保。
-**关键词**：Major Andrew Hamilton / personal security / pause
-**为什么这样写**：身份不是被动揭露，而是 Hamilton 在沉默后主动给出；"personal security" 把一个控制者包装成保护者，为后续关系定下矛盾基调。
-**读者视角提示**：她需要保护，却正被扣押她的人保护——这就是 Delta 给她的第一个逻辑陷阱。
-> **原句 7:** "After my tears subsided, a horrible, leaden numbness set in. A bottomless emptiness opened up inside me, and I could recognize it for what it was: a coping mechanism. If I felt nothing, I could survive the agonizing rupture in my world."
+> **原句 6:** "After my tears subsided, a horrible, leaden numbness set in. A bottomless emptiness opened up inside me, and I could recognize it for what it was: a coping mechanism. If I felt nothing, I could survive the agonizing rupture in my world."
 
 **中文理解**：Claire 的崩溃过后变成麻木；她明知这是 coping mechanism，却主动把它当作熬过失去 John 的工具。
 **关键词**：leaden numbness / coping mechanism / survive the agonizing rupture
 **为什么这样写**：麻木不是 passive 的失能，而是她的生存策略；"bottomless emptiness" 与 "coping mechanism" 并置，让读者同时看见伤口与自救。
 **读者视角提示**：她从这里开始把情感切成可管理的份量，为下一步「收集情报」腾出理性空间。
+
+> **原句 7:** "There was a pause, and I wondered briefly if he’d refuse to answer me anything. … But he eventually said, “Major Andrew Hamilton. … But for now, I’ve been assigned as your personal security.”"
+
+**中文理解**：Hamilton 沉默后自报姓名，并说明自己目前担任 Claire 的私人安保。
+**关键词**：Major Andrew Hamilton / personal security / pause
+**为什么这样写**：身份不是被动揭露，而是 Hamilton 在沉默后主动给出；"personal security" 把一个控制者包装成保护者，为后续关系定下矛盾基调。
+**读者视角提示**：她需要保护，却正被扣押她的人保护——这就是 Delta 给她的第一个逻辑陷阱。
+
 > **原句 8:** "They’ll have less patience for it than I do, especially because they’re pulling out all the stops for you. Tell them that you’d trade paradise for the Wasteland, and they might just snap.”"
 
 **中文理解**：Hamilton 给出本章最重的警告：上面的人对她的抵触没什么耐心——为她「倾尽所有手段」；若听她说「放着天堂不要换荒原」，可能会当场翻脸。
@@ -68,31 +71,34 @@ modified: "2026-11-29"
 **为什么这样写**：pulling out all the stops 暗示她在 Delta 眼中的价值远超普通俘虏；paradise / Wasteland 的对偶把意识形态冲突压进两个名词，威胁也因此披上「为你好」的外衣。
 **读者视角提示**：「他们」是谁、她为什么值得这种规格——悬念在此升级为全书引擎。
 
-> **原句 9:** "Since they’d attacked the Post a month ago, we knew they were in the area, apparently drawn to it by Asha’s radio calls in her attempts to contact the Delta. While the Delta had never replied to her calls, the Order had followed her directions right to the Post…and to me."
+> **原句 9:** "Hours later, the sky was dark, and the only light was from the truck’s headlights as Hamilton pulled onto an old, decrepit highway. … “Gangs roam these roads,” I said haltingly, glancing over at Hamilton. … “It’s fine,” he replied dismissively."
+
+**中文理解**：卡车驶入昏暗旧公路；Claire 警告帮派常在路边出没，Hamilton 却 dismissively 保证没事。
+**关键词**：old, decrepit highway / Gangs roam these roads / dismissively
+**为什么这样写**：她的荒原经验与他的制度自信正面相撞；"It’s fine" 越短，越显他对真实风险的无知。
+**读者视角提示**：这段争论为紧接着的伏击蓄力—— Hamilton 的傲慢很快会由尸体买单。
+
+> **原句 10:** "Since they’d attacked the Post a month ago, we knew they were in the area, apparently drawn to it by Asha’s radio calls in her attempts to contact the Delta. While the Delta had never replied to her calls, the Order had followed her directions right to the Post…and to me."
 
 **中文理解**：Claire 推断 Order 一个月前袭击 Post，是顺着 Asha 联系 Delta 的无线电信号找来的；Delta 从未回应，Order 却跟到了她。
 **关键词**：a month ago / Asha’s radio calls / followed her directions
 **为什么这样写**：因果链用「Delta 没回应 / Order 跟来了」的对照完成——Asha 想求救的对象没有救她，追杀她的人却准确接收了信号。
 **读者视角提示**：Asha 的背叛不再是抽象指控，而是一条可追踪的通信路径。
-> **原句 10:** "Anger and betrayal still burned in my chest at the thought of Asha, my once-best friend. Some part of me still couldn’t believe that she’d sold me out so completely, that she’d lied for months. But then, she had not been the friend I had known; her eyes were dark and haunted, her demeanour bitter and secretive."
+
+> **原句 11:** "Anger and betrayal still burned in my chest at the thought of Asha, my once-best friend. Some part of me still couldn’t believe that she’d sold me out so completely, that she’d lied for months. But then, she had not been the friend I had known; her eyes were dark and haunted, her demeanour bitter and secretive."
 
 **中文理解**：对 Asha 的愤怒与被叛感仍在——曾是挚友、撒了几个月的谎、把她彻底卖了；但她已不是她认识的那个人：眼神阴郁惊惶，举止苦涩而遮掩。
 **关键词**：sold me out / dark and haunted / she had not been
 **为什么这样写**：once-best 一个连字词完成整段悼词——友谊死在形容词里；sold me out 用商贩动词写背叛，把信任写成交易。后半句 "she had not been the friend I had known" 把恨转成困惑：她不认识的是现在这个 Asha。
 **读者视角提示**：系列读者会在这里接到前两卷的伏笔——Asha 的变化是跨书长线，本章只给断面。
 
-> **原句 11:** "The sound of machine gun fire drowned out my words. The man and woman dropped like marionettes with their strings cut, their threadbare clothing riddled with bullet holes. Crimson gushed from a dozen wounds on each of them."
+> **原句 12:** "The sound of machine gun fire drowned out my words. The man and woman dropped like marionettes with their strings cut, their threadbare clothing riddled with bullet holes. Crimson gushed from a dozen wounds on each of them."
 
 **中文理解**：Claire 的警告被枪声淹没；路边一男一女像被剪断提线的木偶倒下，衣服被打成筛孔，鲜血从多处伤口涌出。
 **关键词**：machine gun fire / marionettes with their strings cut / a dozen wounds
 **为什么这样写**：marionette 与死亡动作并置，把 AI 的「自动」写成没有人在场的木偶戏；"a dozen wounds" 用复数堆出暴力的过量。
 **读者视角提示**：她第一次亲眼看见 Delta 的技术如何把人当成威胁标记，而不是有生命的个体。
-> **原句 12:** "Hours later, the sky was dark, and the only light was from the truck’s headlights as Hamilton pulled onto an old, decrepit highway. … “Gangs roam these roads,” I said haltingly, glancing over at Hamilton. … “It’s fine,” he replied dismissively."
 
-**中文理解**：卡车驶入昏暗旧公路；Claire 警告帮派常在路边出没，Hamilton 却 dismissively 保证没事。
-**关键词**：old, decrepit highway / Gangs roam these roads / dismissively
-**为什么这样写**：她的荒原经验与他的制度自信正面相撞；"It’s fine" 越短，越显他对真实风险的无知。
-**读者视角提示**：这段争论为紧接着的伏击蓄力—— Hamilton 的傲慢很快会由尸体买单。
 > **原句 13:** "“You ought to know that. They got too close; they paid the price.” Outrage and nausea burned in my chest, but nothing I could say would help the dead couple."
 
 **中文理解**：Hamilton 说那对男女靠得太近、咎由自取；她心中只剩愤怒与恶心，却知道任何话都救不回死者。

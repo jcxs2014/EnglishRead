@@ -92,19 +92,19 @@ modified: "2026-11-29"
 **为什么这样写**：医学科普以「脑内语音」插入——知识在此刻是诅咒也是地图；四与六分钟的并列把模糊恐惧变成可计算的倒计时。
 **读者视角提示**：六分钟——本段之后的每一个动作都要换算成剩余分钟数。
 
-> **原句 12:** "Taking a deep breath, I lifted my arm over my head, gently but firmly. The pain intensified, but I ground my teeth and kept going, using my good arm to pull upward on the joint. With a jolt, it popped back into the socket, and the relief was instant and overwhelming."
-
-**中文理解**：John 忍住肩痛，用未受伤的手臂把脱臼的肩关节拉回原位；复位瞬间，剧痛才转为轻松。
-**关键词**：lifted my arm over my head / pull upward on the joint / popped back into the socket
-**为什么这样写**：急救先要求他修复自己的身体；"popped back into the socket" 让疼痛与解脱共用同一个短促动作。
-**读者视角提示**：肩膀复位后，他才能给 Claire 做胸外按压；身体疼痛没有消失，只是被急救目标压过。
-
-> **原句 13:** "I ripped the front of her dress open to expose her chest. I’d done CPR before, but not on someone I loved with every fibre of my being. Not on my wife."
+> **原句 12:** "I ripped the front of her dress open to expose her chest. I’d done CPR before, but not on someone I loved with every fibre of my being. Not on my wife."
 
 **中文理解**：John 撕开 Claire 的衣裙准备急救；他做过 CPR，却从未给最爱的人、自己的妻子做过。
 **关键词**：expose her chest / done CPR before / Not on my wife
 **为什么这样写**：医学动作与婚姻称谓相撞；"Not on my wife" 把专业经验推向情感极限，也解释他为何会恐惧。
 **读者视角提示**：他随后反复人工呼吸与胸外按压，甚至压断她的肋骨；急救的代价与成果同时累积。
+
+> **原句 13:** "Taking a deep breath, I lifted my arm over my head, gently but firmly. The pain intensified, but I ground my teeth and kept going, using my good arm to pull upward on the joint. With a jolt, it popped back into the socket, and the relief was instant and overwhelming."
+
+**中文理解**：John 忍住肩痛，用未受伤的手臂把脱臼的肩关节拉回原位；复位瞬间，剧痛才转为轻松。
+**关键词**：lifted my arm over my head / pull upward on the joint / popped back into the socket
+**为什么这样写**：急救先要求他修复自己的身体；"popped back into the socket" 让疼痛与解脱共用同一个短促动作。
+**读者视角提示**：肩膀复位后，他才能给 Claire 做胸外按压；身体疼痛没有消失，只是被急救目标压过。
 
 > **原句 14:** "And then, the most beautiful sound in the world: she coughed, and water shot out of her mouth. “Thank Christ,” I blew out, cupping her face in my hands. My voice came out broken."
 

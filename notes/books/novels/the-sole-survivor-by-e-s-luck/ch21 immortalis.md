@@ -29,26 +29,26 @@ modified: "2026-11-29"
 **为什么这样写**：暗号被当成真实酒名执行，说明 The Onyx 把秘密接头藏在公开消费里；酒保虽不耐烦仍回应，显示这套暗号确实有效。
 **读者视角提示**：酒保没有收钱，而是按下隐藏按钮，等 Holly 来领人。
 
-> **原句 3:** "The memory of Claire tearfully telling me that they’d tried to initiate her once with a spiked drink came back to me, and I took a deep breath to keep myself in check."
+> **原句 3:** "Five minutes passed before a door behind the bar opened, and the familiar face of Claire’s sister, Holly, appeared. Her golden hair had grown out to chin length since the hack job they’d given her as punishment last year, and she wore a black dress."
+
+**中文理解**：等待五分钟后，Holly 从吧台后的门出现；她金发已长到下巴，穿黑裙，没有明显 Order 标识。
+**关键词**：Five minutes passed / Holly, appeared / black dress
+**为什么这样写**：五分鐘等待把暗号变成确认；她的普通装束与旧惩罚发型并置，既显示她在组织内仍活动，也显示她在刻意隐藏身份。
+**读者视角提示**：她看见 John 时明显意外，但仍带两人进入地下室。
+
+> **原句 4:** "The memory of Claire tearfully telling me that they’d tried to initiate her once with a spiked drink came back to me, and I took a deep breath to keep myself in check."
 
 **中文理解**：John 想起 Claire 曾哭着说 Order 用下药饮料试图给她入会；他深吸一口气，压住怒火。
 **关键词**：to keep myself in check / keep myself in check / The memory of
 **为什么这样写**：一坛酒的三重身份（社交/测谎/药物门槛）在一句话里完成；"keep myself in check" 的克制与前文的感官过载互文——本章他的怒火全程都这样被摁着。
 **读者视角提示**：旧创伤被新的现场重新激活；John 必须保持克制，才能继续取证并带 Kimmy 安全离开。
 
-> **原句 4:** "There was a click, and a segment of the wall swung inward, revealing a hole carved into the dirt. Calling it a passage would’ve been generous; it was just big enough for a person to walk through."
+> **原句 5:** "There was a click, and a segment of the wall swung inward, revealing a hole carved into the dirt. Calling it a passage would’ve been generous; it was just big enough for a person to walk through."
 
 **中文理解**：暗门机关：按对一块砖，墙体旋开一个「称它通道都算客气」的土洞，只够一个人侧身通过。
 **关键词**：Calling it a passage would've been generous / calling it a passage / would ve been generous
 **为什么这样写**：从夜店的「镜子之墙」到地窖的「砖块之墙」，两面墙互为镜像；"Calling it a passage would've been generous" 用反讽写空间的逼仄。
 **读者视角提示**：金眼=Odessa 的视觉符号——之后凡是「眼睛」意象都挂在这条线上。
-
-> **原句 5:** "Five minutes passed before a door behind the bar opened, and the familiar face of Claire’s sister, Holly, appeared. Her golden hair had grown out to chin length since the hack job they’d given her as punishment last year, and she wore a black dress."
-
-**中文理解**：等待五分钟后，Holly 从吧台后的门出现；她金发已长到下巴，穿黑裙，没有明显 Order 标识。
-**关键词**：Five minutes passed / Holly, appeared / black dress
-**为什么这样写**：五分鐘等待把暗号变成确认；她的普通装束与旧惩罚发型并置，既显示她在组织内仍活动，也显示她在刻意隐藏身份。
-**读者视角提示**：她看见 John 时明显意外，但仍带两人进入地下室。
 
 > **原句 6:** "“The way I see it, Claire’s always been Holly’s weakness—maybe her only one. No matter how committed she’s been to the cause, she’s never managed to fully convince herself that Claire deserves all this.”"
 

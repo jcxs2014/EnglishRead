@@ -64,19 +64,19 @@ modified: "2026-11-29"
 - **为什么这样写**：把伪装过程拆成一串动作——变身、穿衣、蹭泥、踱步，每个动作都服务于「园丁」的身份，伪装的专业性与从容感被动作链写尽。「saunter」的从容与前文变身的紧张形成反差，Sterling 的应变能力由此立住。
 - **读者视角提示**：注意他选择伪装成园丁的巧思——在农庄门口出现的园丁最自然，不会引起怀疑，还能合法地站在门前挡路。这份「用日常身份做掩护」的机敏，是他从暗处守护转向正面应对的第一步。
 
-> **原句 8:** "“Sterling Ward. The gardener.” I squeeze his hand tight enough that I know I’m causing him pain, but he doesn’t flinch, just locks eyes with me and nods."
-
-- **中文理解**：Sterling 伸出手，对方犹豫着最终握上：「Sterling Ward，园丁。」他握手的力道大到清楚知道对方在疼，但对方没有退缩，只与他对视、点头。
-- **关键词**：The gardener / causing him pain / doesn’t flinch
-- **为什么这样写**：握手是一场无声的交锋——Sterling 用疼痛试探对方的底，对方不退，说明他也不是普通之人。两个「不动」的人（一个不退、一个不动）在握手里互相试探，人物的不简单被动作写透，无需一句解释。
-- **读者视角提示**：注意对方「不退」的反应——与 Caspian 的恐惧不同，来客面对 Sterling 的威慑毫无惧意，暗示他也有底气（或许正是那个影子实体）。两个非常规人物的对视，让读者预感到这场对峙只是前哨。
-
-> **原句 9:** "I’ve never seen him before, but now that I’m closer, I get a better whiff of his scent and it’s eerily familiar."
+> **原句 8:** "I’ve never seen him before, but now that I’m closer, I get a better whiff of his scent and it’s eerily familiar."
 
 - **中文理解**：Sterling 从未见过这个男人，但靠近之后闻到他的气息，却感到一种诡异的熟悉。
 - **关键词**：never seen him before / a better whiff / eerily familiar
 - **为什么这样写**：「从未见过，却觉得熟悉」的悖论，是本章最大的悬念钩子。作者不解释熟悉从何而来，只让 Sterling 的直觉作证——嗅觉是 Sterling 最可靠的感官，他说熟悉，读者就必须认真对待，悬念的重量由此加在来客身上。
 - **读者视角提示**：注意这个「熟悉」指向的可能——或许是同类的气息，或许是与海兽有关的旧识。读者会随 Sterling 一起猜测，来客的来历因此成为驱动翻页的核心疑问。
+
+> **原句 9:** "“Sterling Ward. The gardener.” I squeeze his hand tight enough that I know I’m causing him pain, but he doesn’t flinch, just locks eyes with me and nods."
+
+- **中文理解**：Sterling 伸出手，对方犹豫着最终握上：「Sterling Ward，园丁。」他握手的力道大到清楚知道对方在疼，但对方没有退缩，只与他对视、点头。
+- **关键词**：The gardener / causing him pain / doesn’t flinch
+- **为什么这样写**：握手是一场无声的交锋——Sterling 用疼痛试探对方的底，对方不退，说明他也不是普通之人。两个「不动」的人（一个不退、一个不动）在握手里互相试探，人物的不简单被动作写透，无需一句解释。
+- **读者视角提示**：注意对方「不退」的反应——与 Caspian 的恐惧不同，来客面对 Sterling 的威慑毫无惧意，暗示他也有底气（或许正是那个影子实体）。两个非常规人物的对视，让读者预感到这场对峙只是前哨。
 
 > **原句 10:** "Evil in a designer suit."
 

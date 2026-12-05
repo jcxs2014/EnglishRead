@@ -45,17 +45,7 @@ modified: "2026-11-01"
 
 - **读者视角提示**：这句表面在讲龙，实际递给她一面镜子：她自己也被「以太的」与「内纳瓦伦的」两种归属同时拉扯，这层相似随后由她自己的自语点破。
 
-> **原句 4:** "A darkly vindictive little thrill shot up Talasyn’s spine. To have people who were completely on her side, who weren’t terrified of Urduja—it was a rush unlike any other. For a brief moment she gave herself over to the fantasy of drawing out this confrontation."
-
-- **中文理解**：一阵阴沉的、带报复意味的快意顺着脊背窜上来；身边有人完全站在她这边、不怕乌尔杜佳，这种滋味此前没有过；有那么一瞬，她放任自己去想象把这场对峙拖长。
-
-- **关键词**：vindictive, thrill, rush, confrontation
-
-- **为什么这样写**：快意被写成「shot up」，从脊柱往上走，与第一块里往下沉的石头正好反向；「gave herself over」说明她清楚这是放纵，却并不急着收手——失控在这一刻是被默许的。
-
-- **读者视角提示**：叙述者没有替她绕开「vindictive」这个词；读者被邀着跟她一起享受这一刻，然后才跟她一起被常识拽回来。
-
-> **原句 5:** "As she turned into the corridor where the throne hall was located, Talasyn drew to an abrupt halt, the way blocked by the flattened, diamond-section blades of two tall spears that their respective pikemen had crossed inches from her nose."
+> **原句 4:** "As she turned into the corridor where the throne hall was located, Talasyn drew to an abrupt halt, the way blocked by the flattened, diamond-section blades of two tall spears that their respective pikemen had crossed inches from her nose."
 
 - **中文理解**：拐进去王座厅的那条走廊时，塔拉辛猛地停住——两杆长矛的扁平菱形矛刃被各自的长矛手交叉着，停在她鼻尖前几寸。
 
@@ -64,6 +54,16 @@ modified: "2026-11-01"
 - **为什么这样写**：全章第一次「被拦住」用的是纯物件：矛刃、菱形截面、几寸。叙述不写规矩是什么，只写它离她的脸有多近——后面所有关于礼仪、缴械、放行的争执，都从这几寸开始。
 
 - **读者视角提示**：这一拦之后才有人把规矩说出来（只有两位陛下可入内、随行须留在原地）。注意她此刻没有拔剑，也没有喊——她一路的克制从这里开始计。
+
+> **原句 5:** "A darkly vindictive little thrill shot up Talasyn’s spine. To have people who were completely on her side, who weren’t terrified of Urduja—it was a rush unlike any other. For a brief moment she gave herself over to the fantasy of drawing out this confrontation."
+
+- **中文理解**：一阵阴沉的、带报复意味的快意顺着脊背窜上来；身边有人完全站在她这边、不怕乌尔杜佳，这种滋味此前没有过；有那么一瞬，她放任自己去想象把这场对峙拖长。
+
+- **关键词**：vindictive, thrill, rush, confrontation
+
+- **为什么这样写**：快意被写成「shot up」，从脊柱往上走，与第一块里往下沉的石头正好反向；「gave herself over」说明她清楚这是放纵，却并不急着收手——失控在这一刻是被默许的。
+
+- **读者视角提示**：叙述者没有替她绕开「vindictive」这个词；读者被邀着跟她一起享受这一刻，然后才跟她一起被常识拽回来。
 
 > **原句 6:** "“Hang your protocols,” he snapped. “My wife and I were attacked in our own home by people who almost succeeded in killing us because they shut off our aethermancy. We are not about to walk into another enclosed room full of Nenavarene with no way to protect ourselves if another sariman cage pops up out of nowhere. So you may kindly invite Queen Urduja to shove—”"
 

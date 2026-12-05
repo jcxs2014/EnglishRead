@@ -51,19 +51,7 @@ modified: "2026-10-29"
 
 ---
 
-> **原句 4:** "At some point, Matteo brought out four wide electric torches and placed them round the base of the main deck. Since the console lights had failed, we’d been sitting in semi-darkness, and in this fresh illumination, I looked about the craft the way one might peruse a Spot the Difference game – the same, but with deliberate mistakes. Same console, but with all the buttons dim, same machinery, only silent."
-
-**中文理解**：某个时候，Matteo 拿出四把宽体电筒，围着主舱底部摆了一圈。控制台的灯坏了之后，他们一直坐在半暗里；在这片新亮起来的光里，她打量船舱的方式像在看一局「找不同」——还是一样，只是被人为放进了错误。同样的控制台，只是所有按钮都暗着；同样的机器，只是不出声了。
-
-**关键词**：four wide electric torches / a Spot the Difference game / with deliberate mistakes / only silent
-
-**为什么这样写**：章题在这里落地，而且是作为**感知方式**落地的：她不是在害怕，她是在做校对。这正是全书对「灾难」最准确的描写——先注意到哪里不对，再意识到不对意味着什么。三组 same…but… 的排比把差异一个个列出来：按钮暗了、机器静了，人还在。四把电筒是全章唯一一次有人「改善」环境，可惜只改善了看得见的表面。
-
-**读者视角提示**：记住「找不同」这个姿势：后面她会反复清点、比对、确认哪一样还在原位。这是她的应对机制，也是这本书写悲伤的方法。
-
----
-
-> **原句 5:** "It was like the dispassionate realisation that one has left the house without first turning a light out – unfortunate but hardly a disaster. I don’t remember thinking we would die, so much as noting that we wouldn’t be able to come back up again. I don’t remember thinking we could fix things, only wondering what would happen next."
+> **原句 4:** "It was like the dispassionate realisation that one has left the house without first turning a light out – unfortunate but hardly a disaster. I don’t remember thinking we would die, so much as noting that we wouldn’t be able to come back up again. I don’t remember thinking we could fix things, only wondering what would happen next."
 
 **中文理解**：这一切她都想到了，但只在一个「隔开」的距离上想到：就像出门时忘了关灯——不幸，但算不上灾难。她记得的不是「我们会死」，而是「我们回不去了」；不是「我们能修好」，而只是「接下来会怎样」。
 
@@ -75,19 +63,19 @@ modified: "2026-10-29"
 
 ---
 
-> **原句 6:** "When I was seven, my father taught me to swim, by which I mean that he wrenched my knuckles from the side of the municipal swimming pool and hurled me into the deep end with a ruthlessness bordering on zealotry. Just keep your head up, he yelled, impassive to my shrieking and to the well-intentioned lifeguard who blew a feeble whistle twice and then gave up."
+> **原句 5:** "At some point, Matteo brought out four wide electric torches and placed them round the base of the main deck. Since the console lights had failed, we’d been sitting in semi-darkness, and in this fresh illumination, I looked about the craft the way one might peruse a Spot the Difference game – the same, but with deliberate mistakes. Same console, but with all the buttons dim, same machinery, only silent."
 
-**中文理解**：七岁那年父亲教她游泳——所谓教，是把她的指节从市立泳池的池边掰开，然后带着近乎狂热的狠劲把她扔进深水区。他就喊「把头抬起来」，对她的尖叫无动于衷，对那个吹了两声弱哨子就放弃的救生员也无动于衷。
+**中文理解**：某个时候，Matteo 拿出四把宽体电筒，围着主舱底部摆了一圈。控制台的灯坏了之后，他们一直坐在半暗里；在这片新亮起来的光里，她打量船舱的方式像在看一局「找不同」——还是一样，只是被人为放进了错误。同样的控制台，只是所有按钮都暗着；同样的机器，只是不出声了。
 
-**关键词**：wrenched my knuckles / hurled me into the deep end / bordering on zealotry / blew a feeble whistle twice
+**关键词**：four wide electric torches / a Spot the Difference game / with deliberate mistakes / only silent
 
-**为什么这样写**：这段把「被扔进水里」写成一次家族遗传：她的父亲靠把她推下去来治她的怕水，而方法居然有效——因为不学会游就会被捞上来直接送进验尸官那里。作者用两个动作（掰开指节、扔）和一个无效的救生员，把这场「教学」写成一次合法的暴力；zealotry 这个词把父亲的热心写得比冷漠更吓人。这一段也是全章的钥匙：Leah 对深水的熟悉，从来不是热爱，是被迫学会的。
+**为什么这样写**：章题在这里落地，而且是作为**感知方式**落地的：她不是在害怕，她是在做校对。这正是全书对「灾难」最准确的描写——先注意到哪里不对，再意识到不对意味着什么。三组 same…but… 的排比把差异一个个列出来：按钮暗了、机器静了，人还在。四把电筒是全章唯一一次有人「改善」环境，可惜只改善了看得见的表面。
 
-**读者视角提示**：读完这段再回头看第一节那个「隔着一层」的平静，就会明白她的镇定是从哪里来的——她七岁就被教会了怎么在下坠时不喊。
+**读者视角提示**：记住「找不同」这个姿势：后面她会反复清点、比对、确认哪一样还在原位。这是她的应对机制，也是这本书写悲伤的方法。
 
 ---
 
-> **原句 7:** "Neither of them said anything to this, although Matteo did begin to whistle, which was a weak advance on Jelka’s humming. He whistled tunefully and through his teeth, Farewell and adieu to you fair Spanish ladies swooning low about the tin-can confines of the craft."
+> **原句 6:** "Neither of them said anything to this, although Matteo did begin to whistle, which was a weak advance on Jelka’s humming. He whistled tunefully and through his teeth, Farewell and adieu to you fair Spanish ladies swooning low about the tin-can confines of the craft."
 
 **中文理解**：两个人都没回答她那句「我们是不是该做点什么」，不过 Matteo 开始吹口哨——比起 Jelka 的哼歌，这算是微弱的进步。他吹得很准，用牙缝出声，《别了，别了，美丽的西班牙女士》低低地在罐头似的船舱里回绕。
 
@@ -96,6 +84,18 @@ modified: "2026-10-29"
 **为什么这样写**：她的问句没有人回答（问题本身在上一段，是这一块的空位），Matteo 用口哨作答：一首告别的歌，吹得很轻，只在牙缝里。把这个反应写成「微弱的进步」，是整章最刻薄也最温柔的一句——三个人都已经放弃了「做点什么」，只剩彼此的声音还能比较。tin-can confines 又把艇写回罐头：人在里面，声音在里面，出不去。
 
 **读者视角提示**：留意这首曲子的名字——它是一首告别歌。作者从不直接写「他们觉得回不去了」，只让某人吹一首这样的歌。
+
+---
+
+> **原句 7:** "When I was seven, my father taught me to swim, by which I mean that he wrenched my knuckles from the side of the municipal swimming pool and hurled me into the deep end with a ruthlessness bordering on zealotry. Just keep your head up, he yelled, impassive to my shrieking and to the well-intentioned lifeguard who blew a feeble whistle twice and then gave up."
+
+**中文理解**：七岁那年父亲教她游泳——所谓教，是把她的指节从市立泳池的池边掰开，然后带着近乎狂热的狠劲把她扔进深水区。他就喊「把头抬起来」，对她的尖叫无动于衷，对那个吹了两声弱哨子就放弃的救生员也无动于衷。
+
+**关键词**：wrenched my knuckles / hurled me into the deep end / bordering on zealotry / blew a feeble whistle twice
+
+**为什么这样写**：这段把「被扔进水里」写成一次家族遗传：她的父亲靠把她推下去来治她的怕水，而方法居然有效——因为不学会游就会被捞上来直接送进验尸官那里。作者用两个动作（掰开指节、扔）和一个无效的救生员，把这场「教学」写成一次合法的暴力；zealotry 这个词把父亲的热心写得比冷漠更吓人。这一段也是全章的钥匙：Leah 对深水的熟悉，从来不是热爱，是被迫学会的。
+
+**读者视角提示**：读完这段再回头看第一节那个「隔着一层」的平静，就会明白她的镇定是从哪里来的——她七岁就被教会了怎么在下坠时不喊。
 
 ---
 

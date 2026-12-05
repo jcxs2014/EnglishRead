@@ -63,7 +63,19 @@ modified: "2026-10-29"
 
 ---
 
-> **原句 5:** "“I wonder, Miri,” says the therapist, “whether you have properly taken the time to imagine what it is your wife has been through. There is a difference, of course, between understanding and forgiving and I don’t believe one necessarily prompts the other, but it might be easier for you to cope with the fact of now if you choose to contend with the truth of before.”"
+> **原句 5:** "Later on, back home, I become briefly convinced that Leah has vanished. I move from room to room, checking wardrobes, opening drawers and upsetting piles of clothes from the armchairs on which I’ve allowed them to gather."
+
+**中文理解**：后来回到家，她有一小段时间确信 Leah 已经消失。她一个房间一个房间地走，翻衣柜、开抽屉，把堆在扶手椅上的衣服翻乱——那是她允许自己乱堆的地方。
+
+**关键词**：briefly convinced / checking wardrobes / opening drawers / upsetting piles of clothes
+
+**为什么这样写**：注意时态在这里切成了现在时（become、move、check），全章其余是过去时——这不是回忆，是她此刻还在做的动作。检查的顺序从衣柜到抽屉再到衣堆，全是「衣服」：Leah 的消失先是衣服的消失。briefly 是作者替她留的体面，可后面她还会盯着洗手池的排水口看几秒，那几秒已经不体面了。
+
+**读者视角提示**：这一段之后她「当然」在浴室门口看见 Leah——find 的顺序与呼吸的顺序相反：先找，再看见，再不明白自己怎么会漏看。这种「先确认消失」的直觉，比任何化验单都更像诊断。
+
+---
+
+> **原句 6:** "“I wonder, Miri,” says the therapist, “whether you have properly taken the time to imagine what it is your wife has been through. There is a difference, of course, between understanding and forgiving and I don’t believe one necessarily prompts the other, but it might be easier for you to cope with the fact of now if you choose to contend with the truth of before.”"
 
 **中文理解**：咨询师问她有没有真正想过妻子经历过什么，并区分「理解」与「原谅」——两者不一定互为因果，但若她愿意面对「之前」的真相，或许更能应付「现在」。
 
@@ -75,7 +87,7 @@ modified: "2026-10-29"
 
 ---
 
-> **原句 6:** "I take the thickest book I can find from the shelf and carry it back to the coffee table, pull a slip of paper from my own handbag and hold it up for a moment before sliding it between the very last page of the book and the back cover."
+> **原句 7:** "I take the thickest book I can find from the shelf and carry it back to the coffee table, pull a slip of paper from my own handbag and hold it up for a moment before sliding it between the very last page of the book and the back cover."
 
 **中文理解**：她从书架上拿下能找到的最厚一本，带回茶几，从自己包里抽出一张纸条，举了一下，然后把它夹进书的最后一页与封底之间；她做完这个动作才说「这就是我想象的样子」。
 
@@ -84,18 +96,6 @@ modified: "2026-10-29"
 **为什么这样写**：这是全章的枢纽，也是全书最像「实验」的一处：她没有描述想象，而是做了一个可看的模型。夹在最后一页与封底之间的纸条代表 Leah，最后那一下合书代替了「压碎」这个词；而下一步（任其重量合上）她留到动作完成之后才让人看见。她做完才说话，而且说的是「This is how I imagine it」，把解释权交给对方去看。前面那句回忆（在观景台上想说而没说的话）说明这个模型其实存了很多年，只是今天才有道具。
 
 **读者视角提示**：读这一段时留意 Leah 的眼睛——它「慢慢地从咨询师移到书上」。这一块里她唯一的动作是看，而看的方向正是 Miri 想让她看的地方。
-
----
-
-> **原句 7:** "Later on, back home, I become briefly convinced that Leah has vanished. I move from room to room, checking wardrobes, opening drawers and upsetting piles of clothes from the armchairs on which I’ve allowed them to gather."
-
-**中文理解**：后来回到家，她有一小段时间确信 Leah 已经消失。她一个房间一个房间地走，翻衣柜、开抽屉，把堆在扶手椅上的衣服翻乱——那是她允许自己乱堆的地方。
-
-**关键词**：briefly convinced / checking wardrobes / opening drawers / upsetting piles of clothes
-
-**为什么这样写**：注意时态在这里切成了现在时（become、move、check），全章其余是过去时——这不是回忆，是她此刻还在做的动作。检查的顺序从衣柜到抽屉再到衣堆，全是「衣服」：Leah 的消失先是衣服的消失。briefly 是作者替她留的体面，可后面她还会盯着洗手池的排水口看几秒，那几秒已经不体面了。
-
-**读者视角提示**：这一段之后她「当然」在浴室门口看见 Leah——find 的顺序与呼吸的顺序相反：先找，再看见，再不明白自己怎么会漏看。这种「先确认消失」的直觉，比任何化验单都更像诊断。
 
 ---
 

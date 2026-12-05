@@ -75,19 +75,7 @@ modified: "2026-10-29"
 
 ---
 
-> **原句 6:** "I know I’m not supposed to respond, but I can’t stop it now. I hear it all the time. I thought if he would listen with me, it would make it easier."
-
-**中文理解**：Jelka 承认她知道不该回应，可是已经停不下来；她说她一直都能听见，原以为让 Matteo 陪她一起听会好受些。
-
-**关键词**：not supposed to respond / can’t stop it now / I hear it all the time / if he would listen with me
-
-**为什么这样写**：三句话都是自陈，三个「I」开头，句式一模一样——这是告解，不是辩论。第一句先认错（not supposed to），第二句承认失控（can’t stop），第三句才说出她真正的请求：**想有人陪她一起听**。作者把最需要被理解的一句放在最后，并且不给叙述者任何回应，让请求悬在那里。
-
-**读者视角提示**：她不是要说服谁，她要的是同伴。下一句「Do you hear it, Leah?」才是她真正问出口的问题——她把 Leah 也拉进这个可能性里。
-
----
-
-> **原句 7:** "There’s a point between the sea and the air that is both and also not quite either. Does that make sense? I’m talking about the point at the very top of the ocean that is constantly evaporating and condensing, where water yearns towards air and air yearns towards water."
+> **原句 6:** "There’s a point between the sea and the air that is both and also not quite either. Does that make sense? I’m talking about the point at the very top of the ocean that is constantly evaporating and condensing, where water yearns towards air and air yearns towards water."
 
 **中文理解**：她讲海与空气交界的那一层：那里既属于两者，又不完全属于任何一者。她问「这说得通吗」，然后解释那是海洋最顶部不断蒸发与凝结的地方，水渴望变成空气，空气也渴望变成水。
 
@@ -96,6 +84,18 @@ modified: "2026-10-29"
 **为什么这样写**：这一节不写任何事件，只写一个定义。它先用否定式定义（both and also not quite either），再用 Does that make sense? 直接向听者发问——这句话没有指定听者，于是它越过在场的任何人，落到读者身上。动词 yearn 本来用于人的渴望，这里被安在水和空气身上，于是「想变成别的东西」不再是人的专利，而成了这一层的物理属性。句子从短判断逐渐加长到带从句的解释，语速跟着慢下来。
 
 **读者视角提示**：两个 yearns 的方向是相反的：水向空气去，空气向水去。读的时候留意谁在渴望变成谁，本章人物的变化都写成液体的、可以往返回去的形状。
+
+---
+
+> **原句 7:** "I know I’m not supposed to respond, but I can’t stop it now. I hear it all the time. I thought if he would listen with me, it would make it easier."
+
+**中文理解**：Jelka 承认她知道不该回应，可是已经停不下来；她说她一直都能听见，原以为让 Matteo 陪她一起听会好受些。
+
+**关键词**：not supposed to respond / can’t stop it now / I hear it all the time / if he would listen with me
+
+**为什么这样写**：三句话都是自陈，三个「I」开头，句式一模一样——这是告解，不是辩论。第一句先认错（not supposed to），第二句承认失控（can’t stop），第三句才说出她真正的请求：**想有人陪她一起听**。作者把最需要被理解的一句放在最后，并且不给叙述者任何回应，让请求悬在那里。
+
+**读者视角提示**：她不是要说服谁，她要的是同伴。下一句「Do you hear it, Leah?」才是她真正问出口的问题——她把 Leah 也拉进这个可能性里。
 
 ---
 

@@ -51,19 +51,7 @@ modified: "2026-10-29"
 
 ---
 
-> **原句 4:** "This fall, so a teenaged Jelka had read with the breathlessness that accompanies a crush, precipitated a lifetime of physical hardship, from gangrene and bleeding from the nose and mouth, to parts of the body falling off, to blindness and even stigmata."
-
-**中文理解**：她十三岁那年特别迷恋圣 Lidwina——那位在冰上摔断肋骨、从此半身瘫痪的荷兰神秘主义者。这场摔伤，少年 Jelka 是带着「迷恋时才有的那种屏息」读进去的：它引来一生的肉体苦难，坏疽、口鼻出血、身体的一部分脱落、失明，甚至圣痕。
-
-**关键词**：the breathlessness that accompanies a crush / a lifetime of physical hardship / parts of the body falling off / stigmata
-
-**为什么这样写**：作者把「读圣徒传」写成「追星」：breathlessness that accompanies a crush 是全书对宗教热情最不虔敬、也最准确的比喻。接着是一串病历式列举，越列越重，最后落在 stigmata——伤口成了神圣的证明。这个女孩迷恋的不是安慰，是受苦的极致；Leah 转述时没有评价，可这个细节解释了为什么在海底，Jelka 是三个人里最不慌的那个。
-
-**读者视角提示**：留意「迷恋痛苦」与「祈祷」在她身上是一回事。后面她讲圣布伦丹的九年航程时，你会想起这一串病名。
-
----
-
-> **原句 5:** "No – what it is is that I’m fucking furious I can’t do the thing that I wanted to do, and I feel better in places where there aren’t any churches. I was pretty chastened by this and didn’t ask her any personal questions for a long time afterwards, which I think is what she’d hoped."
+> **原句 4:** "No – what it is is that I’m fucking furious I can’t do the thing that I wanted to do, and I feel better in places where there aren’t any churches. I was pretty chastened by this and didn’t ask her any personal questions for a long time afterwards, which I think is what she’d hoped."
 
 **中文理解**：她摇头，说：不是那样，我只是气疯了，因为我做不成自己想做的那件事；在没有教堂的地方，我反而舒服些。Leah 说自己当时被噎住了，此后很久没再问她私人的问题——这大概正是 Jelka 想要的。
 
@@ -72,6 +60,18 @@ modified: "2026-10-29"
 **为什么这样写**：引语从“不”字起头，被否定的那个问句留在引语外面，读者先听见否定，再回头补问题。破折号之后是本段的重量所在：粗口与“想做的那件事”并置，把志愿落空压成一句不解释的怒气。第二句转回 Leah 的位置，她没反驳，只记下自己被“chastened”，并把这反应算作对方的目的；“我想”两个字给叙述者留了余地。整段没有一字交代那件事是什么。
 
 **读者视角提示**：这个信息缺口是有意的——Jelka想做的是什么，要靠同一段前面她当辅祭、想受训做神父那几句来补。别把“没有教堂的地方”读成风景偏好。
+
+---
+
+> **原句 5:** "This fall, so a teenaged Jelka had read with the breathlessness that accompanies a crush, precipitated a lifetime of physical hardship, from gangrene and bleeding from the nose and mouth, to parts of the body falling off, to blindness and even stigmata."
+
+**中文理解**：她十三岁那年特别迷恋圣 Lidwina——那位在冰上摔断肋骨、从此半身瘫痪的荷兰神秘主义者。这场摔伤，少年 Jelka 是带着「迷恋时才有的那种屏息」读进去的：它引来一生的肉体苦难，坏疽、口鼻出血、身体的一部分脱落、失明，甚至圣痕。
+
+**关键词**：the breathlessness that accompanies a crush / a lifetime of physical hardship / parts of the body falling off / stigmata
+
+**为什么这样写**：作者把「读圣徒传」写成「追星」：breathlessness that accompanies a crush 是全书对宗教热情最不虔敬、也最准确的比喻。接着是一串病历式列举，越列越重，最后落在 stigmata——伤口成了神圣的证明。这个女孩迷恋的不是安慰，是受苦的极致；Leah 转述时没有评价，可这个细节解释了为什么在海底，Jelka 是三个人里最不慌的那个。
+
+**读者视角提示**：留意「迷恋痛苦」与「祈祷」在她身上是一回事。后面她讲圣布伦丹的九年航程时，你会想起这一串病名。
 
 ---
 

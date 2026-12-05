@@ -27,6 +27,7 @@ modified: "2026-12-04"
 **关键词**：not that one / not imagining it / You feel it too
 **为什么这样写**："not that one" 先把对方的回答定义成「不是她要的」，却不肯复述——这个省略让读者自己去填那句冷淡。她的追问用两个短句把「问题在不在我」的恐惧摊开：她要的不是安慰，是确认自己没有疯。
 **读者视角提示**：读者到这里才知道，这段关系的死不是单方面的；但「两个人都不爱了」并不意味着两个人同样有责任。
+
 > **原句 3:** "‘You’re never here, Grace. You’ve worked so many weekends in the last few  months, I can’t remember the last time we did anything together.’"
 
 **中文理解**：他说她从不在这里，最近几个月周末都在上班，他已经想不起两人上次一起做点什么是什么时候。
@@ -47,19 +48,20 @@ modified: "2026-12-04"
 **关键词**：wasn’t a bad man / deliberately cruel / assumed that he knew best / In any situation
 **为什么这样写**：这段是 Grace 在去医院路上对 David 的判词：先连用三个否定替他辩护，再给出真正的罪名——"assumed that he knew best"。"In any situation" 是独立成句的补刀，说明这不是偶发，是原则。
 **读者视角提示**：读者会拿这段去量后面 David 的每一个决定；「不是坏人」这个定语，恰恰让他的冷漠更难被指责。
-> **原句 6:** "‘I’m not going to come with you,’ he said. ‘I need to be up for work in the morning, and you don’t really need me. You’ve got your family… I don’t think… I mean… you understand, don’t you?’"
 
-**中文理解**：他说他不跟她上去：明天要上班，她并不真的需要他，她有家人——你理解吧？
-**关键词**：not going to come with you / up for work in the morning / don’t really need me / you understand
-**为什么这样写**：四个短句层层撤退：先给理由（上班），再替她判定需求（不需要我），再指出替代品（家人），最后要她同意（understand）。"I don’t think… I mean…" 的结巴不是内疚，是在找一个最省力的说法。
-**读者视角提示**：读者会记住他的「relieved」——被允许离开时，他脸上的表情比任何争吵都说明问题。
-
-> **原句 7:** "She’d made such a big deal about being too busy to go out with Hope and Grace that she’d had no option but to leave the house for a while to make her excuse look genuine."
+> **原句 6:** "She’d made such a big deal about being too busy to go out with Hope and Grace that she’d had no option but to leave the house for a while to make her excuse look genuine."
 
 **中文理解**：她为了不让「已有安排」的谎露馅，只好真的出门待一阵，装出忙碌的样子。
 **关键词**：made such a big deal / no option / leave the house / excuse look genuine
 **为什么这样写**：这句是整章的黑色幽默：她撒了谎，于是必须一个人坐在汉堡店里，表演「有地方可去」。叙述把她写成自己谎言的演员，孤独因此有了形状——周围是情侣、朋友、带孩子的父母。
 **读者视角提示**：读者会先笑这层荒诞，再被下一句「never felt so alone」击中；这一晚她本可以和姐姐们在一起。
+
+> **原句 7:** "‘I’m not going to come with you,’ he said. ‘I need to be up for work in the morning, and you don’t really need me. You’ve got your family… I don’t think… I mean… you understand, don’t you?’"
+
+**中文理解**：他说他不跟她上去：明天要上班，她并不真的需要他，她有家人——你理解吧？
+**关键词**：not going to come with you / up for work in the morning / don’t really need me / you understand
+**为什么这样写**：四个短句层层撤退：先给理由（上班），再替她判定需求（不需要我），再指出替代品（家人），最后要她同意（understand）。"I don’t think… I mean…" 的结巴不是内疚，是在找一个最省力的说法。
+**读者视角提示**：读者会记住他的「relieved」——被允许离开时，他脸上的表情比任何争吵都说明问题。
 
 > **原句 8:** "This time it was Faith who reached out to take her sister’s hand."
 

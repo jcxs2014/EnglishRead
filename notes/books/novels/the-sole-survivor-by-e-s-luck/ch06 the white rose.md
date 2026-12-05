@@ -21,6 +21,7 @@ modified: "2026-11-29"
 **关键词**：the hundredth time / nothing to go on / frustration was starting to boil over
 **为什么这样写**：精确的「第一百次」把挫败写成重复劳动；"again" 的反复出现说明这不是偶然失手，而是长期被困住的日常。
 **读者视角提示**：他必须用行动抵抗无力感，哪怕行动本身毫无结果。
+
 > **原句 2:** "Not sure how they’re getting around, but we’re to shoot them on sight, just like Wastelanders. Look out for their armbands so we can bring the corpses back for ID. If anyone spots Ayanna Taylor, she is to be taken into custody.”"
 
 **中文理解**：John 在树上窃听到巡逻口令：追捕白玫瑰，就地处决——与荒原人同等待遇；认臂章收尸验明正身；Ayanna Taylor 一经发现就地拘押。
@@ -35,18 +36,20 @@ modified: "2026-11-29"
 **为什么这样写**：视线受限让信息只能靠声音拼凑；"hesitating" 与 "cut in coldly" 一软一硬，基层良心当场被命令碾碎。
 **读者视角提示**：注意队伍里的「犹豫者」——本类型里，愿意说半句话的底层士兵通常是后面倒戈的种子。
 
-> **原句 4:** "Without giving it much thought, I lined him up in the crosshairs as he grabbed her by her ponytail and dragged her out of the bushes. … Everything inside me went quiet. … On the exhale, I squeezed the trigger."
-
-**中文理解**：Delta 士兵抓住少女马尾把她拖出灌木；John 几乎未经思考就瞄准目标，在呼气末扣下扳机。
-**关键词**：lined him up in the crosshairs / grabbed her by her ponytail / squeezed the trigger
-**为什么这样写**：救援决定被压缩成两个动作——瞄准与扣扳机；"without giving it much thought" 说明善良先于算计。
-**读者视角提示**：John 又一次先行动、后解释，这次枪口对准的是 Delta 士兵。
-> **原句 5:** "They sat together on the grass, and I realized they were eating together, unaware that a bunch of soldiers were watching them. … A few seconds later, gunshots erupted, and the soldiers advanced on the group. An ambush."
+> **原句 4:** "They sat together on the grass, and I realized they were eating together, unaware that a bunch of soldiers were watching them. … A few seconds later, gunshots erupted, and the soldiers advanced on the group. An ambush."
 
 **中文理解**：一群穿便衣与战术装备的人正在吃东西，完全没发现 Delta 士兵在监视；片刻后枪声响起，士兵逼近——这是伏击。
 **关键词**：eating together / gunshots erupted / An ambush
 **为什么这样写**：先写毫无防备的日常，再写枪声，和平与暴力的切换只隔几秒；"An ambush" 两词把场面定性。
 **读者视角提示**：John 看到的是 Delta 主动猎杀自己人，这为白玫瑰的叛离提供了现场证据。
+
+> **原句 5:** "Without giving it much thought, I lined him up in the crosshairs as he grabbed her by her ponytail and dragged her out of the bushes. … Everything inside me went quiet. … On the exhale, I squeezed the trigger."
+
+**中文理解**：Delta 士兵抓住少女马尾把她拖出灌木；John 几乎未经思考就瞄准目标，在呼气末扣下扳机。
+**关键词**：lined him up in the crosshairs / grabbed her by her ponytail / squeezed the trigger
+**为什么这样写**：救援决定被压缩成两个动作——瞄准与扣扳机；"without giving it much thought" 说明善良先于算计。
+**读者视角提示**：John 又一次先行动、后解释，这次枪口对准的是 Delta 士兵。
+
 > **原句 6:** "The girl shot up from the ground, looking around with wide, terrified eyes. Thankfully, she recovered fast and dove back behind the trees for cover. Good, I have enough to do."
 
 **中文理解**：被救的少女从地上弹起，惊恐四顾，随后迅速躲回树后；John 确认她暂时安全，自己还有任务要完成。
@@ -60,6 +63,7 @@ modified: "2026-11-29"
 **关键词**：Two left / about eight people / at most, nineteen
 **为什么这样写**：数字让白玫瑰从模糊的「反抗者」变成具体队伍；年龄与性别也解释 John 的惊讶与保护欲。
 **读者视角提示**：这群人将成为他的同盟，但此刻他还只敢藏在树后观察。
+
 > **原句 8:** "Showing myself was a risk that normally, I wouldn’t be dumb enough to take. But these people might know something that could help me. Now, they owed me a favour."
 
 **中文理解**：John 内心天人交战：现身本是不该犯的傻，但这些人可能知道情报，而且现在欠他一个人情。

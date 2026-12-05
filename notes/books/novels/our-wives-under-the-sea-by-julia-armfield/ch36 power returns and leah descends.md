@@ -83,19 +83,7 @@ modified: "2026-10-29"
 
 ---
 
-> **原句 6:** "“Are you going to slap me,” I said and he stopped, dropped my arm and looked at his fingers, and I felt my unkindness in the twist of his mouth but found there was nothing I could say to make it better. “I don’t—” I started, and then abandoned the thought, felt it slip from the upper drift of my mind to somewhere lower."
-
-**中文理解**：她说：「你是要打我吗？」他停住了，松开她的手臂，低头看自己的手指；她从他的嘴角看出自己的不厚道，却想不出一句话能补救。她开口「我不是——」，随即放弃了这个念头，感觉它从脑子较高处滑到更低的地方。
-
-**关键词**：Are you going to slap me / dropped my arm / I felt my unkindness / slip from the upper drift of my mind
-
-**为什么这样写**：这句话是反问，不是指控，可它立刻让 Matteo 松手并查看自己的手——像确认自己还是不是那个人。`the twist of his mouth` 把她的愧疚放在对方脸上，`nothing I could say` 又把补救的门关上。后半句 `slip from the upper drift of my mind to somewhere lower` 是全章对「念头沉下去」最直白的一次显影：「Sunken thoughts」不再是别人的声音，是她自己的语言。
-
-**读者视角提示**：紧接着「Sunken thoughts」那句里的声音「不是我的」——可她刚用一模一样的词描述自己的念头。这两句要一起读。
-
----
-
-> **原句 7:** "“I promise you,” I said again, “we won’t lose power. I promise. I just want to know,” I said, without really meaning to say this part aloud, “I just want to know that it wasn’t for nothing. I just want to know what’s here.”"
+> **原句 6:** "“I promise you,” I said again, “we won’t lose power. I promise. I just want to know,” I said, without really meaning to say this part aloud, “I just want to know that it wasn’t for nothing. I just want to know what’s here.”"
 
 **中文理解**：Leah 再次承诺不会断电，中途漏出一句本来不想说出口的话：她只想知道这一切不是白费，只想知道这里有什么。
 
@@ -106,6 +94,18 @@ modified: "2026-10-29"
 **读者视角提示**：那句旁白插在引语中间，位置刚好把「承诺」和「真正想说的话」隔开。她说的和想的不是同一件事，这一点 Matteo 也听出来了。
 
 ---
+
+---
+
+> **原句 7:** "“Are you going to slap me,” I said and he stopped, dropped my arm and looked at his fingers, and I felt my unkindness in the twist of his mouth but found there was nothing I could say to make it better. “I don’t—” I started, and then abandoned the thought, felt it slip from the upper drift of my mind to somewhere lower."
+
+**中文理解**：她说：「你是要打我吗？」他停住了，松开她的手臂，低头看自己的手指；她从他的嘴角看出自己的不厚道，却想不出一句话能补救。她开口「我不是——」，随即放弃了这个念头，感觉它从脑子较高处滑到更低的地方。
+
+**关键词**：Are you going to slap me / dropped my arm / I felt my unkindness / slip from the upper drift of my mind
+
+**为什么这样写**：这句话是反问，不是指控，可它立刻让 Matteo 松手并查看自己的手——像确认自己还是不是那个人。`the twist of his mouth` 把她的愧疚放在对方脸上，`nothing I could say` 又把补救的门关上。后半句 `slip from the upper drift of my mind to somewhere lower` 是全章对「念头沉下去」最直白的一次显影：「Sunken thoughts」不再是别人的声音，是她自己的语言。
+
+**读者视角提示**：紧接着「Sunken thoughts」那句里的声音「不是我的」——可她刚用一模一样的词描述自己的念头。这两句要一起读。
 
 ---
 

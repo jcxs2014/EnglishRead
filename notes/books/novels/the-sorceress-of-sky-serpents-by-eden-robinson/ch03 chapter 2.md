@@ -124,17 +124,7 @@ modified: "2026-12-03"
 
 **读者视角提示**：注意她喊了两遍才被听见，还被骂「you stupid girl」；她的「无用」在这一刻第一次被反转。
 
-> **原句 12:** "A small cluster of sky eels grabs my future husband and pulls him skyward near me. They will drop him to crush his bones, and if he survives that fall and fights back, they will lift and drop him again and again until he is too broken to resist. I can’t watch him being killed and do nothing."
-
-**中文理解**：一小群天鳗抓住她的未婚夫，把他往天上拖；它们会把他摔下来砸碎骨头，若他还能反抗就一遍遍抬起再摔下，直到他再也动不了；她没法看着他被杀死而什么都不做。
-
-**关键词**：pulls him skyward / drop him / do nothing
-
-**为什么这样写**：先写天鳗的杀法——反复摔落，比一口咬死更残忍；再写她的反应只有一句「I can’t watch... and do nothing」，决定下得干脆，与她平日被说的「stupid fearlessness」对上。
-
-**读者视角提示**：她救的是那个她并不爱的未婚夫；这一跃既是勇气也是她对「有用」的执念——她终于有了可以做的事。
-
-> **原句 13:** "Instead of running, Kelem tries to stop the log with his foot. It’s caught and he twists in agony, his mouth opening soundlessly."
+> **原句 12:** "Instead of running, Kelem tries to stop the log with his foot. It’s caught and he twists in agony, his mouth opening soundlessly."
 
 **中文理解**：Kelem 没有跑，他想用脚挡住滚动的原木；脚被压住，他痛得扭动，嘴张开却发不出声音。
 
@@ -143,6 +133,16 @@ modified: "2026-12-03"
 **为什么这样写**：「Instead of running」先写他反常的选择，再写后果；「his mouth opening soundlessly」把惨叫写成无声，比喊出来更疼——声音被痛堵住了。
 
 **读者视角提示**：Kelem 前面还在打趣她，这里突然命悬一线；读者要记住，压住他的是自己人推倒的原木，不是天鳗。
+
+> **原句 13:** "A small cluster of sky eels grabs my future husband and pulls him skyward near me. They will drop him to crush his bones, and if he survives that fall and fights back, they will lift and drop him again and again until he is too broken to resist. I can’t watch him being killed and do nothing."
+
+**中文理解**：一小群天鳗抓住她的未婚夫，把他往天上拖；它们会把他摔下来砸碎骨头，若他还能反抗就一遍遍抬起再摔下，直到他再也动不了；她没法看着他被杀死而什么都不做。
+
+**关键词**：pulls him skyward / drop him / do nothing
+
+**为什么这样写**：先写天鳗的杀法——反复摔落，比一口咬死更残忍；再写她的反应只有一句「I can’t watch... and do nothing」，决定下得干脆，与她平日被说的「stupid fearlessness」对上。
+
+**读者视角提示**：她救的是那个她并不爱的未婚夫；这一跃既是勇气也是她对「有用」的执念——她终于有了可以做的事。
 
 > **原句 14:** "I wiggle out from under her foot while she’s distracted and run to the sled, throwing off the food and drinks and dragging it towards Kelem. Mother watches me, wordlessly furious. Grandfather picks Kelem up and tenderly places him on the sled."
 

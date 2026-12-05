@@ -78,26 +78,26 @@ modified: "2026-11-29"
 **为什么这样写**：身份披露放在演讲最后一拍；「radical act of resistance」把言情小说的核心命题（爱情）焊进革命叙事。
 **读者视角提示**：她不再只以「Sole Survivor」发言，而是以妻子、以选择者的身份署名。
 
-> **原句 10:** "Horror rose inside me as half the crowd abruptly turned on the other half. Dozens of simultaneous gunshots rang out, and the screams grew louder and shriller. People tried to escape, but the others—clearly Order recruits in plainclothes—shot them."
-
-**中文理解**：人群中约一半突然攻击另一半；数十人同时开枪，试图逃跑的人被伪装成平民的 Order 成员射击。
-**关键词**：half the crowd abruptly turned / Dozens of simultaneous gunshots / Order recruits in plainclothes
-**为什么这样写**：庆祝现场瞬间变成内战，便衣让敌人无法被快速识别；枪声的复数与尖叫的升级把失控写成群体运动。
-**读者视角提示**：白玫瑰此时才冲击大门，已错过原定时点，现场变成多方混战。
-
-> **原句 11:** "He fell like a marionette whose strings were abruptly cut, and for a second, the silence was so deep that I felt it would freeze us all here, for eternity, stuck in this moment."
+> **原句 10:** "He fell like a marionette whose strings were abruptly cut, and for a second, the silence was so deep that I felt it would freeze us all here, for eternity, stuck in this moment."
 
 **中文理解**：Julius 像被剪断提线的木偶倒下；寂静深得仿佛要把所有人永远冻在那一刻。
 **关键词**：fell like a marionette / silence was so deep / He fell like
 **为什么这样写**：marionette 之喻接住 ch24 的「提线木偶」——提线的人先被剪线；静默则让死亡从动作变成时间冻结。
 **读者视角提示**：John 的任务至此揭晓——ch25 的瞄准镜圆框与这一幕完成对焦。
 
-> **原句 12:** "“You’ve managed to assassinate the Sire, a feat few have attempted and none have achieved. I admit, I craved the thrill of killing him, but I’ll satisfy myself with pulling your beating heart from your chest and Ascending to my full power.”"
+> **原句 11:** "“You’ve managed to assassinate the Sire, a feat few have attempted and none have achieved. I admit, I craved the thrill of killing him, but I’ll satisfy myself with pulling your beating heart from your chest and Ascending to my full power.”"
 
 **中文理解**：Jim J 祝贺 Claire 杀死 Sire，却又说更想亲手剜出她的心，以完成 Ascension。
 **关键词**：a feat few have attempted / pulling your beating heart / You’ve managed to
 **为什么这样写**：祝贺与威胁共用一句，胜利瞬间被劫持成新反派的登场；"pulling your beating heart" 把宗教升级写成肉体屠杀。
 **读者视角提示**：记住「Ascend/Ascension」——它会在 ch29 再次弹出。
+
+> **原句 12:** "Horror rose inside me as half the crowd abruptly turned on the other half. Dozens of simultaneous gunshots rang out, and the screams grew louder and shriller. People tried to escape, but the others—clearly Order recruits in plainclothes—shot them."
+
+**中文理解**：人群中约一半突然攻击另一半；数十人同时开枪，试图逃跑的人被伪装成平民的 Order 成员射击。
+**关键词**：half the crowd abruptly turned / Dozens of simultaneous gunshots / Order recruits in plainclothes
+**为什么这样写**：庆祝现场瞬间变成内战，便衣让敌人无法被快速识别；枪声的复数与尖叫的升级把失控写成群体运动。
+**读者视角提示**：白玫瑰此时才冲击大门，已错过原定时点，现场变成多方混战。
 
 > **原句 13:** "Join the Order and you will not be harmed. Join the Order and you will be rewarded. Join the Order and even death becomes merely the justice we bestow upon lesser beings.”"
 

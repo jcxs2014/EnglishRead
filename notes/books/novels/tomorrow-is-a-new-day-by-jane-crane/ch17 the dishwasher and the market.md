@@ -56,19 +56,19 @@ modified: "2026-12-04"
 **为什么这样写**：这段回忆故意不美化：父亲不是慈父，是「老混蛋」。正因如此，"we never ran away from each other" 才有分量——不是因为他们相爱，是因为他们不逃。这句话直接照到 Grace 与 Tommy 身上。
 **读者视角提示**：读者会听出 Oliver 在说别人、指她；也会注意到 Grace 的反驳（「我的情况不一样」）正是她一直以来的防线。
 
-> **原句 7:** "‘I knew you’d come,’ she repeated, taking Grace’s face in her hands. ‘Where’s Hope? Did you bring Hope?’"
-
-**中文理解**：母亲重复说「我就知道你会来」，双手捧住 Grace 的脸，然后往她身后看：Hope 呢？你把 Hope 带来了吗？
-**关键词**：I knew you’d come / taking Grace’s face / Did you bring Hope?
-**为什么这样写**：三个动作一气呵成：说、捧脸、往身后看。母亲不是忘了，是记忆停在了女儿还活着的那一刻；"Did you bring Hope?" 是全章最疼的一句，因为它把 Grace 回家的意义整个问反了。
-**读者视角提示**：读者会明白这个家现在的中心是母亲的错乱；也理解 Faith 为什么说「她每次想起来就像又失去一次」。
-
-> **原句 8:** "‘You can’t run forever Gracie Watson. Eventually we all have to go home.’"
+> **原句 7:** "‘You can’t run forever Gracie Watson. Eventually we all have to go home.’"
 
 **中文理解**：Oliver 在她关门时自言自语：你不能永远逃，Gracie Watson；我们最后都得回家。
 **关键词**：can’t run forever / Gracie Watson / have to go home
 **为什么这样写**：这句放在 Grace 离开之后，只有读者和 Oliver 听见，像是给整章盖章。"Gracie Watson" 用全名，语气从亲昵变成宣告；"go home" 既是回父母家，也是回到她一直回避的那件事。
 **读者视角提示**：读者会带着这句话进入下一章：她要去市场找父亲了，这句预言开始兑现。
+
+> **原句 8:** "‘I knew you’d come,’ she repeated, taking Grace’s face in her hands. ‘Where’s Hope? Did you bring Hope?’"
+
+**中文理解**：母亲重复说「我就知道你会来」，双手捧住 Grace 的脸，然后往她身后看：Hope 呢？你把 Hope 带来了吗？
+**关键词**：I knew you’d come / taking Grace’s face / Did you bring Hope?
+**为什么这样写**：三个动作一气呵成：说、捧脸、往身后看。母亲不是忘了，是记忆停在了女儿还活着的那一刻；"Did you bring Hope?" 是全章最疼的一句，因为它把 Grace 回家的意义整个问反了。
+**读者视角提示**：读者会明白这个家现在的中心是母亲的错乱；也理解 Faith 为什么说「她每次想起来就像又失去一次」。
 
 ## 本章词汇
 

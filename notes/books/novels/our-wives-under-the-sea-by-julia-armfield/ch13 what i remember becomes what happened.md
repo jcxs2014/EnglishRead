@@ -39,31 +39,7 @@ modified: "2026-10-29"
 
 ---
 
-> **原句 3:** "The space around us is a claw half grasped, holding tight without quite crushing, and I wish, in the idle way I always wish it these days, that I felt more confident in my ability to breathe."
-
-**中文理解**：她把两人之间的空间写成一只半握的爪：握得紧，却还没到捏碎的程度；她照旧许愿，希望自己更有把握呼吸。
-
-**关键词**：a claw half grasped / without quite crushing / my ability to breathe
-
-**为什么这样写**：句子先给形状（claw half grasped），再用 "without quite crushing" 把力度卡在「还没」上——危险与安全共用同一只手。and I wish 之后要的不是平安，而是 "more confident in my ability to breathe"，愿望被降级成对能力的信心；"in the idle way I always wish it these days" 插在中间，等于说这个愿望她每天都要许一次，已经许得漫不经心。
-
-**读者视角提示**：数一下句子里有几个软化词：half grasped、without quite crushing、more confident——三个叠在一起，才是这段真正的语气；重心不在爪，在最后四个词 my ability to breathe。
-
----
-
-> **原句 4:** "When three weeks had passed and Leah did not return, the Centre called to tell me there had been a delay. How exactly can a submarine be delayed, I asked – imagined underwater toll roads, found myself on the precipice of a laugh. It was nothing, so they said, to be concerned about."
-
-**中文理解**：三周过去、Leah 没有回来，Centre 打来说行程延误了。她问：一艘潜艇到底怎么「延误」——她甚至在脑子里看见了水下的收费站，差一点笑出来。对方说没什么可担心的。
-
-**关键词**：there had been a delay / can a submarine be delayed / underwater toll roads / nothing to be concerned about
-
-**为什么这样写**：荒诞感先由一个反问承担：潜艇不是火车，延误这个词在这里没有对应的物理。她想象水下收费站，是全书最轻的一笔幽默，而它恰好长在恐怖开始的地方——差一点笑出来，说明她还没把「不回来」当回事。最后一句是机构的口径，作者只转述，不评论，让读者自己去称它的重量。
-
-**读者视角提示**：注意「三周」这个数字：这正是 Leah 本该离开的时长。机构用「延误」这个中性的词，把一次失踪变成了日程问题。
-
----
-
-> **原句 5:** "The morning it works, I am already planning the rest of my day: idle pile-up of tea and spoons and gummy vitamins, unread emails and post left unopened and linens changed, salt hidden, residue scrubbed from the sides of the bath."
+> **原句 3:** "The morning it works, I am already planning the rest of my day: idle pile-up of tea and spoons and gummy vitamins, unread emails and post left unopened and linens changed, salt hidden, residue scrubbed from the sides of the bath."
 
 **中文理解**：电话终于接通的那天早上，她没写接电话，先写自己已经在排布一天：茶、勺子、维生素、没拆的信、换床单、把盐藏起来、刷掉浴缸边的垢。
 
@@ -75,7 +51,19 @@ modified: "2026-10-29"
 
 ---
 
-> **原句 6:** "I remember the slip of the craft across the water, long metal nose and sculpted conning tower, the way it seemed to dip and slink, eel-like, white lights along its spine and finial. I watched it float, not bobbing, seeming less to sit upon the water than to hang within it, half submerged and threatening to sink."
+> **原句 4:** "The space around us is a claw half grasped, holding tight without quite crushing, and I wish, in the idle way I always wish it these days, that I felt more confident in my ability to breathe."
+
+**中文理解**：她把两人之间的空间写成一只半握的爪：握得紧，却还没到捏碎的程度；她照旧许愿，希望自己更有把握呼吸。
+
+**关键词**：a claw half grasped / without quite crushing / my ability to breathe
+
+**为什么这样写**：句子先给形状（claw half grasped），再用 "without quite crushing" 把力度卡在「还没」上——危险与安全共用同一只手。and I wish 之后要的不是平安，而是 "more confident in my ability to breathe"，愿望被降级成对能力的信心；"in the idle way I always wish it these days" 插在中间，等于说这个愿望她每天都要许一次，已经许得漫不经心。
+
+**读者视角提示**：数一下句子里有几个软化词：half grasped、without quite crushing、more confident——三个叠在一起，才是这段真正的语气；重心不在爪，在最后四个词 my ability to breathe。
+
+---
+
+> **原句 5:** "I remember the slip of the craft across the water, long metal nose and sculpted conning tower, the way it seemed to dip and slink, eel-like, white lights along its spine and finial. I watched it float, not bobbing, seeming less to sit upon the water than to hang within it, half submerged and threatening to sink."
 
 **中文理解**：她记得一次送 Leah 出海：潜艇滑出去，长长的金属船首和雕出的指挥塔，像鳗鱼那样一沉一潜，脊背和顶端亮着白灯；它浮着却不像在浮，更像悬在水里，半沉，随时要沉下去。
 
@@ -87,7 +75,7 @@ modified: "2026-10-29"
 
 ---
 
-> **原句 7:** "But even so, this is what I remember, and short of getting in contact with the other wives on board the viewing deck that day, none of whose names I even recall, there is no way of checking this scenario for accuracy. What I remember, then, becomes what happened: Leah leaving like the summer from the ocean, not by degrees but all at once."
+> **原句 6:** "But even so, this is what I remember, and short of getting in contact with the other wives on board the viewing deck that day, none of whose names I even recall, there is no way of checking this scenario for accuracy. What I remember, then, becomes what happened: Leah leaving like the summer from the ocean, not by degrees but all at once."
 
 **中文理解**：她先把核对的路摆出来，又立刻堵死：除非去联系那天在观景台上的其他妻子，可她连一个名字都想不起来。于是她记住的版本就成了发生过的事——Leah 像夏天从海面上撤走，不是渐渐，是一下子。
 
@@ -96,6 +84,18 @@ modified: "2026-10-29"
 **为什么这样写**：起句是 "But even so"，让步的对象被留在句子外面，读者只听见她在反驳自己；"short of getting in contact with the other wives" 先给出一条核对的路，"none of whose names I even recall" 立刻把它取消，一句话里先开门再关门。结论句只有主谓宾：What I remember becomes what happened；冒号之后才补比喻，把「离开」写成季节从海上撤走，not by degrees but all at once 用两个介词短语否掉渐进。
 
 **读者视角提示**：这一块把「记忆不等于事实」直接写了出来；一旦接受这句，前面那些「我记得」都成了可怀疑的材料，而后面所有等待的叙述都建在这句给出的许可上。
+
+---
+
+> **原句 7:** "When three weeks had passed and Leah did not return, the Centre called to tell me there had been a delay. How exactly can a submarine be delayed, I asked – imagined underwater toll roads, found myself on the precipice of a laugh. It was nothing, so they said, to be concerned about."
+
+**中文理解**：三周过去、Leah 没有回来，Centre 打来说行程延误了。她问：一艘潜艇到底怎么「延误」——她甚至在脑子里看见了水下的收费站，差一点笑出来。对方说没什么可担心的。
+
+**关键词**：there had been a delay / can a submarine be delayed / underwater toll roads / nothing to be concerned about
+
+**为什么这样写**：荒诞感先由一个反问承担：潜艇不是火车，延误这个词在这里没有对应的物理。她想象水下收费站，是全书最轻的一笔幽默，而它恰好长在恐怖开始的地方——差一点笑出来，说明她还没把「不回来」当回事。最后一句是机构的口径，作者只转述，不评论，让读者自己去称它的重量。
+
+**读者视角提示**：注意「三周」这个数字：这正是 Leah 本该离开的时长。机构用「延误」这个中性的词，把一次失踪变成了日程问题。
 
 ---
 

@@ -57,33 +57,33 @@ modified: "2026-11-29"
 **为什么这样写**：动作的加速度靠感官升级写出来——火花、坡度、心跳逐项加压；"Did I call the slope gentle before?" 用自嘲拆掉英雄姿态。
 **读者视角提示**：这是全书最荒唐的逃生术——它的可信度恰好来自前文他把高科技功能全关掉的伏笔。
 
-> **原句 7:** "She was talking to the unmasked guy, and something about him made my hackles rise. I’d never seen him around the garrison before, and he seemed…too confident. Too happy, given that we were in the middle of a fucking warzone."
-
-**中文理解**：Claire 正与一名没戴面罩的男人说话；John 觉得他太自信、太开心，明明身处战场却毫无恐惧。
-**关键词**：made my hackles rise / too confident. Too happy / was talking to
-**为什么这样写**：用情绪不合时宜做敌我识别；"too confident" 与 "Too happy" 把快乐写成战场上的破绽。
-**读者视角提示**：读者已知他们是假白玫瑰——这段是「知情者视角」的煎熬时刻：你看得见，他快一点。
-
-> **原句 8:** "It was when I rounded the corner toward the southern gate that I finally spotted Claire. The street had emptied, and she was standing by the fence, surrounded by a large group of White Rose soldiers wearing their gas masks. All but one."
+> **原句 7:** "It was when I rounded the corner toward the southern gate that I finally spotted Claire. The street had emptied, and she was standing by the fence, surrounded by a large group of White Rose soldiers wearing their gas masks. All but one."
 
 **中文理解**：John 转到南门时找到 Claire；她站在围栏边，被一大群戴防毒面具的士兵围住，只有一人没有戴面具。
 **关键词**：southern gate / surrounded by a large group / All but one
 **为什么这样写**：空街与包围圈制造孤立感；唯一未戴面具的人成为视觉异常，也是 John 判断敌我的关键。
 **读者视角提示**：他注意到那男人过于自信，随后 Claire 表情转为恐惧。
 
-> **原句 9:** "I peeked around the corner and saw a masked man wearing a strange gold circlet. He was the one who’d spoken, and on his signal, the masked Order members swarmed around the dumpster."
+> **原句 8:** "She was talking to the unmasked guy, and something about him made my hackles rise. I’d never seen him around the garrison before, and he seemed…too confident. Too happy, given that we were in the middle of a fucking warzone."
 
-**中文理解**：John 看见一名戴金圈的面具人；他发出信号，Order 成员立刻围住垃圾箱掩体。
-**关键词**：a strange gold circlet / swarmed around the dumpster / I peeked around
-**为什么这样写**：先识别金圈，再写群体行动；"on his signal" 把个人造型变成指挥系统，邪教等级一目了然。
-**读者视角提示**：金圈者此后就是 Order 的现场指挥脸——记住这顶圈。
+**中文理解**：Claire 正与一名没戴面罩的男人说话；John 觉得他太自信、太开心，明明身处战场却毫无恐惧。
+**关键词**：made my hackles rise / too confident. Too happy / was talking to
+**为什么这样写**：用情绪不合时宜做敌我识别；"too confident" 与 "Too happy" 把快乐写成战场上的破绽。
+**读者视角提示**：读者已知他们是假白玫瑰——这段是「知情者视角」的煎熬时刻：你看得见，他快一点。
 
-> **原句 10:** "I shot the guy closest to me, and the group scattered. Claire got a hand around her gun and shot the man holding onto her. He fell, and she ran to me."
+> **原句 9:** "I shot the guy closest to me, and the group scattered. Claire got a hand around her gun and shot the man holding onto her. He fell, and she ran to me."
 
 **中文理解**：John 射向最近的人，人群散开；Claire 拿到手枪，射中控制她的人，随后跑向 John。
 **关键词**：I shot the guy closest / the group scattered / she ran to me
 **为什么这样写**：两个人各自开枪、互相接应，短暂夺回主动权；"she ran to me" 把战斗动作变成重逢后的第一动作。
 **读者视角提示**：这次成功反击只买到短暂喘息；Order 随后用卡车运来更多兵力。
+
+> **原句 10:** "I peeked around the corner and saw a masked man wearing a strange gold circlet. He was the one who’d spoken, and on his signal, the masked Order members swarmed around the dumpster."
+
+**中文理解**：John 看见一名戴金圈的面具人；他发出信号，Order 成员立刻围住垃圾箱掩体。
+**关键词**：a strange gold circlet / swarmed around the dumpster / I peeked around
+**为什么这样写**：先识别金圈，再写群体行动；"on his signal" 把个人造型变成指挥系统，邪教等级一目了然。
+**读者视角提示**：金圈者此后就是 Order 的现场指挥脸——记住这顶圈。
 
 > **原句 11:** "I was so busy watching everyone else that I didn’t notice the guy with the gold circlet approaching us from behind. At the last second, I turned, just in time to see him point his gun at us and fire. I braced myself for a bullet, but what came out was thin, surprisingly strong netting coated in a thin layer of something sticky that glued it to the ground."
 

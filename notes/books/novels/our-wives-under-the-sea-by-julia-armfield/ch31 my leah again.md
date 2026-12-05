@@ -71,21 +71,7 @@ modified: "2026-10-29"
 
 ---
 
-> **原句 5:** "Juna calls and asks if I want to talk to her and I tell her to give me more time. I call Carmen instead, but I have lost track of the days and she is having her eye operation."
-
-**中文理解**：Juna 打电话来问她要不要谈，她说再给她一点时间。她改打给 Carmen，却已经记不清日子，而那天正赶上 Carmen 做眼部手术。
-
-**关键词**：give me more time / I call Carmen instead / lost track of the days / her eye operation
-
-**为什么这样写**：两句连续两个电话，一次推掉、一次打错时机。`instead` 是全段的关键词：她不是选择打给谁，而是在逃避一个人时撞上另一个人。`lost track of the days` 把照护中的时间感写掉，而「眼部手术」与 Leah 的眼睛在同一章并置——一个在治，一个已经变成水。
-
-**读者视角提示**：注意她把 Juna 排在后头：Jelka 的死讯还没拆封，而另一条人情线（Carmen）恰好也在同一天需要她。
-
----
-
----
-
-> **原句 6:** "When something bad is actually happening, it’s easy to underreact, because a part of you is wired to assume it isn’t real. When you stop underreacting, the horror is unique because it is, unfortunately, endless."
+> **原句 5:** "When something bad is actually happening, it’s easy to underreact, because a part of you is wired to assume it isn’t real. When you stop underreacting, the horror is unique because it is, unfortunately, endless."
 
 **中文理解**：叙述在这里转成一句泛论：坏事真在发生的时候人反而容易反应不足，因为身体里有一部分被设定成「这不是真的」；等到不再反应不足，那种恐惧之所以特别，是因为它没有尽头。
 
@@ -94,6 +80,20 @@ modified: "2026-10-29"
 **为什么这样写**：场景忽然中断，换成一句泛论，通篇用「你」，一个「我」都不给，像把刚发生的事拿去套一个公式。两个 `When` 从句前后对称，第二个把 `underreacting` 重复一遍再加 `stop`，句子的重心就落到 `endless` 上；`unfortunately` 塞在两个逗号之间，是这一章少见的、叙述者自己出声的地方。
 
 **读者视角提示**：`actually` 和 `isn’t real` 被放进同一句里对着；读完再回看这一章前面她抱住 Leah 的那个动作，它也正是「反应不足」。
+
+---
+
+---
+
+> **原句 6:** "Juna calls and asks if I want to talk to her and I tell her to give me more time. I call Carmen instead, but I have lost track of the days and she is having her eye operation."
+
+**中文理解**：Juna 打电话来问她要不要谈，她说再给她一点时间。她改打给 Carmen，却已经记不清日子，而那天正赶上 Carmen 做眼部手术。
+
+**关键词**：give me more time / I call Carmen instead / lost track of the days / her eye operation
+
+**为什么这样写**：两句连续两个电话，一次推掉、一次打错时机。`instead` 是全段的关键词：她不是选择打给谁，而是在逃避一个人时撞上另一个人。`lost track of the days` 把照护中的时间感写掉，而「眼部手术」与 Leah 的眼睛在同一章并置——一个在治，一个已经变成水。
+
+**读者视角提示**：注意她把 Juna 排在后头：Jelka 的死讯还没拆封，而另一条人情线（Carmen）恰好也在同一天需要她。
 
 ---
 

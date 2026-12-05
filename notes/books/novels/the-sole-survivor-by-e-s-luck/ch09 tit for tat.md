@@ -22,26 +22,26 @@ modified: "2026-11-29"
 **为什么这样写**：走廊的繁复先完成身份排练，两人桌又把宏大的权力空间缩成私密对峙；正式程度越高，餐桌上的危险越像一对一的谈判。
 **读者视角提示**：奢华不是背景装饰：它既震慑她，也为 Julius 的自我展示服务。
 
-> **原句 2:** "“I apologize. I was under a great deal of stress, and I think my kneejerk reaction was emotional rather than rational. Everything that happened on the day of my rescue confused me, and I reacted poorly."
-
-**中文理解**：Claire 为先前的行为道歉，把抵抗解释成压力下、救援当天的情绪反应，而不是理性判断。
-**关键词**：I apologize / emotional rather than rational / I reacted poorly
-**为什么这样写**：道歉是表演的核心动作；emotional rather than rational 恰好给 Julius 提供了他想听的降服理由，而“救援当天”再次把绑架改写成获救。
-**读者视角提示**：她说的每句话都在修正自己的公开形象，真实意图仍藏在话外。
-
-> **原句 3:** "And if that meant pretending to be the soft, submissive woman Julius clearly wanted me to be, then so be it. I’d stab him in the back at the first opportunity."
+> **原句 2:** "And if that meant pretending to be the soft, submissive woman Julius clearly wanted me to be, then so be it. I’d stab him in the back at the first opportunity."
 
 **中文理解**：确认 John 还活着后，她决定回到 Julius 身边：必要时扮演柔顺女人，再找机会背后捅刀。
 **关键词**：soft, submissive woman / stab him in the back / stab him in the
 **为什么这样写**：把返回写成主动渗透而非屈服；"so be it" 与 "stab him in the back" 一冷一热，伪装的两面在同一个段落里对折。
 **读者视角提示**：这是全书的「表演总开关」——此后她的每一次顺从都要回到这一段来对表。
 
-> **原句 4:** "“You aren’t to be trusted,” he finally replied, taking a sip from his wine. “However, you’ll find that the more you give me what I want, the more you’ll be rewarded. Punishment only comes with direct defiance of my orders."
+> **原句 3:** "“You aren’t to be trusted,” he finally replied, taking a sip from his wine. “However, you’ll find that the more you give me what I want, the more you’ll be rewarded. Punishment only comes with direct defiance of my orders."
 
 **中文理解**：Julius 的驯化规则：你不值得信任——但给我的越多，奖励越多；惩罚只因直接违令；只要肯配合，我能让你比任何时候都富有、安全。
 **关键词**：aren't to be trusted / the more you give me / direct defiance of my orders
 **为什么这样写**：先用一句否定钉住权力关系，再给出市场化的服从方案——暴政被写成激励结构；"direct defiance" 的限定词暴露他的统治哲学：他不怕你有异心，只怕你表现出来。
 **读者视角提示**：记住这条规则——她的全部冒险策略都将在「不直接违令」的缝隙里进行。
+
+> **原句 4:** "“I apologize. I was under a great deal of stress, and I think my kneejerk reaction was emotional rather than rational. Everything that happened on the day of my rescue confused me, and I reacted poorly."
+
+**中文理解**：Claire 为先前的行为道歉，把抵抗解释成压力下、救援当天的情绪反应，而不是理性判断。
+**关键词**：I apologize / emotional rather than rational / I reacted poorly
+**为什么这样写**：道歉是表演的核心动作；emotional rather than rational 恰好给 Julius 提供了他想听的降服理由，而“救援当天”再次把绑架改写成获救。
+**读者视角提示**：她说的每句话都在修正自己的公开形象，真实意图仍藏在话外。
 
 > **原句 5:** "I knew no more punishment would be necessary once you’d come to your senses, which is why I didn’t allow any further force to be applied during your stay in the White Room.”"
 

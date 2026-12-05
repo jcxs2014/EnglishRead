@@ -15,19 +15,19 @@ modified: "2026-11-29"
 
 ## 精读
 
-> **原句 1:** "I thought about the White Room and the electric rods and Julius. … We weren’t out of the woods yet, and telling him now would just upset him when we both needed to be thinking about how to get home from here."
-
-**中文理解**：Claire 想到白房、电击棒与 Julius 的伤害，但两人尚未脱险、还需设法回家，她判断现在坦白只会扰乱求生。
-**关键词**：the White Room / electric rods and Julius / how to get home from here
-**为什么这样写**：她不是不想说，而是判断当下坦白会分散求生注意力；保护对方与隐瞒真相在同一决定里互相拉扯。
-**读者视角提示**：这份暂缓的坦白会成为后来关系中的暗债。
-
-> **原句 2:** "I’d been stuck for weeks with people who at best tolerated me, at worst tortured and imprisoned me. Being with him again felt like a vital bone being reset; I felt like myself once more."
+> **原句 1:** "I’d been stuck for weeks with people who at best tolerated me, at worst tortured and imprisoned me. Being with him again felt like a vital bone being reset; I felt like myself once more."
 
 **中文理解**：这几周里的人最好也只是容忍她，最坏折磨囚禁她；重回 John 身边像断骨被重新接上，她终于又是自己。
 **关键词**：at worst tortured and imprisoned me / a vital bone being reset / at best tolerated
 **为什么这样写**：医疗意象贯穿（infirmary→bone being reset）——创伤的修复被写成骨科手术：疼，但复位；"at best tolerated" 与 "at worst tortured" 的对仗给这几周的剂量做了精确标定。
 **读者视角提示**：这是她「自我感」回归的坐标句——白房夺走的东西，此刻补回了一半。
+
+> **原句 2:** "I thought about the White Room and the electric rods and Julius. … We weren’t out of the woods yet, and telling him now would just upset him when we both needed to be thinking about how to get home from here."
+
+**中文理解**：Claire 想到白房、电击棒与 Julius 的伤害，但两人尚未脱险、还需设法回家，她判断现在坦白只会扰乱求生。
+**关键词**：the White Room / electric rods and Julius / how to get home from here
+**为什么这样写**：她不是不想说，而是判断当下坦白会分散求生注意力；保护对方与隐瞒真相在同一决定里互相拉扯。
+**读者视角提示**：这份暂缓的坦白会成为后来关系中的暗债。
 
 > **原句 3:** "“What about my tracker? Aren’t they going to know—” “They can hack them here,” John cut in, stroking my cheek. … “Once we leave, they won’t be able to see you anymore.”"
 
@@ -36,54 +36,54 @@ modified: "2026-11-29"
 **为什么这样写**：自由被具体成一个技术动作（disable）——反乌托邦世界里，自由是关掉一枚芯片；摸脸的动作又让技术承诺带上亲密触感。
 **读者视角提示**：她刚拿到离开的技术保障，随后就会明白身体的自由不等于能放下 Delta。
 
-> **原句 4:** "“They were dressed like us,” John said, at attention now. “And I saw them firing on the Delta soldiers before they went after Claire.” Ayanna shook her head in confusion."
-
-**中文理解**：John 说追兵穿着与白玫瑰相同的服装，而且在追 Claire 前先向 Delta 士兵开火；Ayanna 困惑地摇头。
-**关键词**：dressed like us / shook her head in confusion / in confusion
-**为什么这样写**：相同制服与反常开火顺序并置，Ayanna 的困惑把事件从普通追捕升级为身份疑云；她暂时无法判断敌我。
-**读者视角提示**：假旗行动的疑云就此挂起——谁在借白玫瑰的皮杀人？记住这个问题。
-
-> **原句 5:** "John sat in the chair and pulled me onto his lap, with my back facing Gizzi. His arms tightened around me protectively as Gizzi withdrew a long, extremely thin needle from a bag on the floor."
-
-**中文理解**：John 把 Claire 抱到膝上、背对 Gizzi，双臂护紧；Gizzi 从包里抽出一根极细的长针。
-**关键词**：pulled me onto his lap / a long, extremely thin needle / tightened around me protectively
-**为什么这样写**：亲密姿态包住一次医疗暴力——protectively 与 needle 同框；「极细长针」的物理细节先于功能出现，恐惧走触觉而非解释。
-**读者视角提示**：这个拥抱的姿势将在三十分钟内被迫中断——读者可以开始计时了。
-
-> **原句 6:** "Kimmy looked inside my left ear with her light and declared what I already knew: my eardrum had ruptured. Thankfully, my other ear was intact and had mostly stopped ringing. She said the ruptured eardrum would heal on its own within a few weeks; I’d just have to keep it clean and free of infection."
+> **原句 4:** "Kimmy looked inside my left ear with her light and declared what I already knew: my eardrum had ruptured. Thankfully, my other ear was intact and had mostly stopped ringing. She said the ruptured eardrum would heal on its own within a few weeks; I’d just have to keep it clean and free of infection."
 
 **中文理解**：Kimmy 确认 Claire 左耳鼓膜破裂，右耳完好；她说鼓膜几周内会自行愈合，只需保持清洁、避免感染。
 **关键词**：eardrum had ruptured / other ear was intact / within a few weeks
 **为什么这样写**：诊断把爆炸伤害拆成可治疗与不可逆两部分；几周的愈合期又提醒她，身体恢复需要时间，而营地只剩半小时。
 **读者视角提示**：听力恢复与立即返营构成时间冲突。
 
-> **原句 7:** "However, there is a way to earn a temporary stay of execution for your doomed cause. Return the Sole Survivor to us, and we will leave you unharmed. Resist, and we will spare no man, woman, or child."
-
-**中文理解**：Julius 提出暂缓处决的条件：交回 Sole Survivor；若白玫瑰抵抗，就不分男女老幼，全部杀光。
-**关键词**：temporary stay of execution / Return the Sole Survivor / spare no man, woman, or child
-**为什么这样写**：交人与屠杀被写成二选一，条件句把灭绝包装成可选的司法程序；温柔的条件句背后是不留余地的最后通牒。
-**读者视角提示**：与 ch05 的「they might just snap」对读——现在你知道 snap 长什么样了。
-
-> **原句 8:** "“The Order turning up was an unexpected surprise that helped us by taking out a bunch of the Delta military before we even started shooting. Unintentional on their part, I’m sure, but it meant we only lost a couple today. That said…the civilian death toll is predicted to be high, and that’s never a good day for us.”"
+> **原句 5:** "“The Order turning up was an unexpected surprise that helped us by taking out a bunch of the Delta military before we even started shooting. Unintentional on their part, I’m sure, but it meant we only lost a couple today. That said…the civilian death toll is predicted to be high, and that’s never a good day for us.”"
 
 **中文理解**：Ayanna 说 Order 意外先除掉大批 Delta 军人，使白玫瑰当天只损失两人，但平民死亡预计很高。
 **关键词**：unexpected surprise / only lost a couple today / civilian death toll is predicted to be high
 **为什么这样写**：敌方突袭被算成己方战术优势，紧接的平民死亡又撕掉胜利感；数字对比让“帮忙”带上血腥的偶然性。
 **读者视角提示**：这场胜利不会轻易转化为政治正当性。
 
-> **原句 9:** "I squirmed, managing to get a hand around the long needle. I braced myself before yanking it out. My stomach roiled with queasiness at the sensation, but there was still no pain, thankfully."
+> **原句 6:** "“They were dressed like us,” John said, at attention now. “And I saw them firing on the Delta soldiers before they went after Claire.” Ayanna shook her head in confusion."
 
-**中文理解**：她扭身摸到长针，一咬牙拔了出来——胃里翻江倒海，但幸好没有痛感。
-**关键词**：a hand around the long needle / yanking it out / roiled with queasiness
-**为什么这样写**：自主权以最物理的方式夺回——她不谈判、不请示，先拔针再说；queasiness 的恶心感是身体在替她记账：这半场手术的账，现在就还。
-**读者视角提示**：这是她本章第一个「自己动手」的决定——后面还有更大的。
+**中文理解**：John 说追兵穿着与白玫瑰相同的服装，而且在追 Claire 前先向 Delta 士兵开火；Ayanna 困惑地摇头。
+**关键词**：dressed like us / shook her head in confusion / in confusion
+**为什么这样写**：相同制服与反常开火顺序并置，Ayanna 的困惑把事件从普通追捕升级为身份疑云；她暂时无法判断敌我。
+**读者视角提示**：假旗行动的疑云就此挂起——谁在借白玫瑰的皮杀人？记住这个问题。
 
-> **原句 10:** "You have half an hour.” I jolted again, making a move to stand, but Gizzi put a firm hand on my shoulder to keep me seated. “I’m not done,” she protested, but there was fear in her voice."
+> **原句 7:** "John sat in the chair and pulled me onto his lap, with my back facing Gizzi. His arms tightened around me protectively as Gizzi withdrew a long, extremely thin needle from a bag on the floor."
+
+**中文理解**：John 把 Claire 抱到膝上、背对 Gizzi，双臂护紧；Gizzi 从包里抽出一根极细的长针。
+**关键词**：pulled me onto his lap / a long, extremely thin needle / tightened around me protectively
+**为什么这样写**：亲密姿态包住一次医疗暴力——protectively 与 needle 同框；「极细长针」的物理细节先于功能出现，恐惧走触觉而非解释。
+**读者视角提示**：这个拥抱的姿势将在三十分钟内被迫中断——读者可以开始计时了。
+
+> **原句 8:** "However, there is a way to earn a temporary stay of execution for your doomed cause. Return the Sole Survivor to us, and we will leave you unharmed. Resist, and we will spare no man, woman, or child."
+
+**中文理解**：Julius 提出暂缓处决的条件：交回 Sole Survivor；若白玫瑰抵抗，就不分男女老幼，全部杀光。
+**关键词**：temporary stay of execution / Return the Sole Survivor / spare no man, woman, or child
+**为什么这样写**：交人与屠杀被写成二选一，条件句把灭绝包装成可选的司法程序；温柔的条件句背后是不留余地的最后通牒。
+**读者视角提示**：与 ch05 的「they might just snap」对读——现在你知道 snap 长什么样了。
+
+> **原句 9:** "You have half an hour.” I jolted again, making a move to stand, but Gizzi put a firm hand on my shoulder to keep me seated. “I’m not done,” she protested, but there was fear in her voice."
 
 **中文理解**：Julius 只给半小时；Claire 惊起想走，Gizzi 按住她，说现在拔针会前功尽弃。
 **关键词**：half an hour / firm hand on my shoulder / fear in her voice
 **为什么这样写**：通牒把倒计时具体化，Gizzi 的手则把倒计时压进医疗现场；恐惧不是来自命令，而是来自时间突然不够。
 **读者视角提示**：她必须在半小时内决定拔针、谈判并返回 Delta。
+
+> **原句 10:** "I squirmed, managing to get a hand around the long needle. I braced myself before yanking it out. My stomach roiled with queasiness at the sensation, but there was still no pain, thankfully."
+
+**中文理解**：她扭身摸到长针，一咬牙拔了出来——胃里翻江倒海，但幸好没有痛感。
+**关键词**：a hand around the long needle / yanking it out / roiled with queasiness
+**为什么这样写**：自主权以最物理的方式夺回——她不谈判、不请示，先拔针再说；queasiness 的恶心感是身体在替她记账：这半场手术的账，现在就还。
+**读者视角提示**：这是她本章第一个「自己动手」的决定——后面还有更大的。
 
 > **原句 11:** "I’m going back because I need to protect you. I’m going to knock down the house of cards that holds this place up. And when that happens, we’ll be together again."
 

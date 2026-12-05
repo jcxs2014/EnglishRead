@@ -78,26 +78,26 @@ modified: "2026-11-29"
 **为什么这样写**：档案把传言变成可播放的证据；"For the first time" 标志她多年信念终于得到实物确认，而不是新的猜测。
 **读者视角提示**：她仍必须决定是否播放；知道真相与亲眼看见之间还有一道门槛。
 
-> **原句 10:** "Each and every one. You’re the last left alive.” For the first time, my father paled, and my heart hurt as despair seeped into the cracks of his furious façade."
+> **原句 10:** "He’d met my father for the first time at his execution. He didn’t know my father and never had. … In truth, Julius was only there to see to his death."
+
+**中文理解**：Claire 意识到 Julius 此前从不认识父亲；两人第一次见面就是父亲的处决现场，他此前的说法只是敷衍她。
+**关键词**：for the first time at his execution / didn’t know my father / only there to see to his death
+**为什么这样写**："first time" 把两人关系钉在执行现场；他并非父亲旧识，只是死亡流程的监督者。
+**读者视角提示**：这戳破了 Julius 过去关于“只见过一次”的暗示。
+
+> **原句 11:** "Each and every one. You’re the last left alive.” For the first time, my father paled, and my heart hurt as despair seeped into the cracks of his furious façade."
 
 **中文理解**：Julius 说 Starlings 已被一个不剩全部消灭；父亲第一次脸色苍白，绝望从他愤怒的面具下渗出来。
 **关键词**：You're the last left alive / Each and every / every one You’re
 **为什么这样写**：敌人的胜利宣言与父亲的身体崩溃并置——"Each and every one" 越冷静，父亲的崩溃越刺眼。
 **读者视角提示**：父亲暴露的代价是他想都没想的那些同志——真相的学费从别人的命里扣。
 
-> **原句 11:** "“That’s what you don’t understand, Ainsley: you are an ant living in my anthill.” He withdrew a piece of paper from his clipboard. “And like an ant, you can be crushed in an instant.
+> **原句 12:** "“That’s what you don’t understand, Ainsley: you are an ant living in my anthill.” He withdrew a piece of paper from his clipboard. “And like an ant, you can be crushed in an instant.
 
 **中文理解**：Julius 把父亲比作蚁丘里的蚂蚁，并威胁说他可以像踩蚂蚁一样轻易碾碎他。
 **关键词**：an ant living in my anthill / withdrew a piece of paper / crushed in an instant
 **为什么这样写**：所有权修辞（my anthill）宣告暴政的法律基础；"crushed in an instant" 又把这种权力写成随手可用的暴力。
 **读者视角提示**：蚂蚁比喻把政治压迫写成私产关系，也解释 Julius 为何把人的生命视为可支配资源。
-
-> **原句 12:** "He’d met my father for the first time at his execution. He didn’t know my father and never had. … In truth, Julius was only there to see to his death."
-
-**中文理解**：Claire 意识到 Julius 此前从不认识父亲；两人第一次见面就是父亲的处决现场，他此前的说法只是敷衍她。
-**关键词**：for the first time at his execution / didn’t know my father / only there to see to his death
-**为什么这样写**："first time" 把两人关系钉在执行现场；他并非父亲旧识，只是死亡流程的监督者。
-**读者视角提示**：这戳破了 Julius 过去关于“只见过一次”的暗示。
 
 > **原句 13:** "“Your kind always want something,” my father replied. “Leave my girls alone, and you can have whatever you want.” Julius paused, as if deliberating, but then said, “I want you to beg.”"
 

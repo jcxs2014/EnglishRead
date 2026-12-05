@@ -39,19 +39,7 @@ modified: "2026-10-29"
 
 ---
 
-> **原句 3:** "I smelled burning flesh again, just for a moment, and thought about saying something, then distracted myself with thoughts of things I had left above sea level, of polystyrene cups and orange juice and pizza, of the sound of our neighbours’ television and the way Miri bit at the skin of her lip so often that kissing tasted bloody; metallic zip of a licked battery."
-
-**中文理解**：气味先回来：她又闻到烧焦的人肉，只有一小会儿。她想说点什么，随即把自己岔开——去想留在海平面以上的东西：塑料杯、橙汁、披萨、邻居家电视的声音，还有 Miri 常常咬破嘴唇上的皮，所以接吻时有血味，像舔过的电池那股金属味。
-
-**关键词**：burning flesh / polystyrene cups / neighbours’ television / licked battery
-
-**为什么这样写**：这是全章结构上最要紧的一块：恐惧以嗅觉出现，然后被一份生活清单压住。清单的顺序是从远到近——杯子、果汁、披萨这些物件，到电视这种声音，最后落到身体（咬破的嘴唇、金属味），越往下越私人。thought about saying something, then distracted myself 一句把「沉默」写成主动动作：她不是没话说，是选择岔开。末尾那个比喻把血味说成电池，日常、准确，而且冷——爱在这里是用金属味记住的。
-
-**读者视角提示**：把 burning flesh 和 licked battery 放在一起看：一个是这艘船里的味道，一个是家里的味道，两者都是金属的。她用一个替换另一个，读者因此知道她正在用想念压住恐慌。
-
----
-
-> **原句 4:** "None of us commented on the strangeness of the situation, on the way a routine research dive had so quickly turned into this. As before, during the fall, the impulse to question felt curiously flattened, the notion of how this had happened somehow beside the point."
+> **原句 3:** "None of us commented on the strangeness of the situation, on the way a routine research dive had so quickly turned into this. As before, during the fall, the impulse to question felt curiously flattened, the notion of how this had happened somehow beside the point."
 
 **中文理解**：他们谁都没有评论这件事有多怪——一次例行的科研下潜这么快要变成这个样子。就像坠落的时候一样，想问的冲动被奇怪地压平了，「这到底是怎么发生的」仿佛变得不重要。
 
@@ -60,6 +48,18 @@ modified: "2026-10-29"
 **为什么这样写**：这一块解释了整章的语调：不是他们不想问，是问的冲动被削掉了。作者用 flattened 这个动作性很强的词描述一种消失——像被压平的纸，形状还在，厚度没了。beside the point 是关键：不是不知道答案，是答案不再重要。归来的岸上线也靠这句成立——两个月后她仍然不问，因为「问」这个动作在他们之间已经被压平过一次了。
 
 **读者视角提示**：注意 flattened 这个动词——它写的是「消失的方式」，不是「消失的程度」：形状还在，厚度没了。
+
+---
+
+> **原句 4:** "I smelled burning flesh again, just for a moment, and thought about saying something, then distracted myself with thoughts of things I had left above sea level, of polystyrene cups and orange juice and pizza, of the sound of our neighbours’ television and the way Miri bit at the skin of her lip so often that kissing tasted bloody; metallic zip of a licked battery."
+
+**中文理解**：气味先回来：她又闻到烧焦的人肉，只有一小会儿。她想说点什么，随即把自己岔开——去想留在海平面以上的东西：塑料杯、橙汁、披萨、邻居家电视的声音，还有 Miri 常常咬破嘴唇上的皮，所以接吻时有血味，像舔过的电池那股金属味。
+
+**关键词**：burning flesh / polystyrene cups / neighbours’ television / licked battery
+
+**为什么这样写**：这是全章结构上最要紧的一块：恐惧以嗅觉出现，然后被一份生活清单压住。清单的顺序是从远到近——杯子、果汁、披萨这些物件，到电视这种声音，最后落到身体（咬破的嘴唇、金属味），越往下越私人。thought about saying something, then distracted myself 一句把「沉默」写成主动动作：她不是没话说，是选择岔开。末尾那个比喻把血味说成电池，日常、准确，而且冷——爱在这里是用金属味记住的。
+
+**读者视角提示**：把 burning flesh 和 licked battery 放在一起看：一个是这艘船里的味道，一个是家里的味道，两者都是金属的。她用一个替换另一个，读者因此知道她正在用想念压住恐慌。
 
 ---
 

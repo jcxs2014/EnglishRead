@@ -22,26 +22,26 @@ modified: "2026-11-29"
 **为什么这样写**：以钟表写恐惧——除周五外，晚八点把全城生活切成允许与禁止的两半；工作豁免又提醒她，自由仍有等级。
 **读者视角提示**：注意「周五例外」——例外就是缝隙，本类型的缝隙从不浪费。
 
-> **原句 2:** "I knew now that I had to turn the idea I’d had in the hospital with Hamilton into action. Something in me felt certain that finding the truth about my father’s death was the key to learning the worst secrets of this awful place, and there was one location that I thought might have the answers I sought: the Military Archives level I’d seen in the Pyramid’s elevator."
-
-**中文理解**：Claire 决定实施医院里对 Hamilton 门禁设备产生的念头，并锁定 Pyramid 电梯里的 Military Archives，寻找父亲死亡真相。
-**关键词**：turn the idea I’d had / my father’s death / Military Archives
-**为什么这样写**：门禁设备与档案库两个线索合并成明确目标；她不再只求生，而是主动追查体制最核心的秘密。
-**读者视角提示**：这是一条可能通向父亲死亡真相的线，也是一条可能让她无法回家的线。
-
-> **原句 3:** "I’d met him in a meadow that reminded me of one I’d visited often with John when I lived with him and Kimmy at their trailer camp. Find the truth, he’d whispered, but when I asked him what he meant, he merely repeated it. The dream ended when I reached out to touch him."
+> **原句 2:** "I’d met him in a meadow that reminded me of one I’d visited often with John when I lived with him and Kimmy at their trailer camp. Find the truth, he’d whispered, but when I asked him what he meant, he merely repeated it. The dream ended when I reached out to touch him."
 
 **中文理解**：父亲的梦变了质地：草地（像她与 John、Kimmy 住拖车营时常去的那片）里，父亲只反复低语「找出真相」——问也不答，她伸手触碰的瞬间梦醒。
 **关键词**：Find the truth / reached out to touch him / I’d met him
 **为什么这样写**：梦的材质写思念的材质——旧梦是想念，新梦是任务；触碰即醒的设定把「真相」永远留在伸手可及又不可及的位置，像档案库的门。
 **读者视角提示**：本类型里亡父托梦=行动指令——她的下一章就该动身了。
 
-> **原句 4:** "Cause chaos and uncertainty, even in little ways. That’s the problem with them: they’re not a straightforward enemy. They hide in the shadows and use espionage most of the time instead of coming right out and attacking.”"
+> **原句 3:** "Cause chaos and uncertainty, even in little ways. That’s the problem with them: they’re not a straightforward enemy. They hide in the shadows and use espionage most of the time instead of coming right out and attacking.”"
 
 **中文理解**：指纹门禁失灵，Hamilton 押注是 Order 入侵捣乱——他们的可怕在不成章法：藏于阴影、以谍报代替正面进攻，专在小处制造混乱与不确定。
 **关键词**：even in little ways / hide in the shadows / Cause chaos and
 **为什么这样写**：敌方战术通过军人之口成文——「小处破坏」的描述恰好给本章的门禁故障一个现实出口； espionage 一词把 Order 从狂徒升格为情报机构。
 **读者视角提示**：门禁故障+PID 备用通道=她日后行动的物理可行性——这段是技术铺垫，不是闲笔。
+
+> **原句 4:** "I knew now that I had to turn the idea I’d had in the hospital with Hamilton into action. Something in me felt certain that finding the truth about my father’s death was the key to learning the worst secrets of this awful place, and there was one location that I thought might have the answers I sought: the Military Archives level I’d seen in the Pyramid’s elevator."
+
+**中文理解**：Claire 决定实施医院里对 Hamilton 门禁设备产生的念头，并锁定 Pyramid 电梯里的 Military Archives，寻找父亲死亡真相。
+**关键词**：turn the idea I’d had / my father’s death / Military Archives
+**为什么这样写**：门禁设备与档案库两个线索合并成明确目标；她不再只求生，而是主动追查体制最核心的秘密。
+**读者视角提示**：这是一条可能通向父亲死亡真相的线，也是一条可能让她无法回家的线。
 
 > **原句 5:** "He leveled his gaze, and I forced myself not to look away as he inspected my expression. “Its mission,” he said silkily, “was the same as all companies of the time: deliver value to shareholders.” “And did it?”"
 
@@ -78,19 +78,19 @@ modified: "2026-11-29"
 **为什么这样写**：他的 bitterness 不是悔恨，而是项目失败的怨气；"specimens" 从头到尾没有变成“人”，语言层面的人性豁免正是恐怖所在。
 **读者视角提示**：全书最大的谜底落锤——maneater 不是退化，是出厂设置。荒原的原罪姓 Omega。
 
-> **原句 10:** "They’d created a bioweapon of their own and unleashed it on the poor people left behind in the world they’d helped ruin. And the cold look in Julius’s eyes told me he regretted nothing, that he didn’t even see the Wastelanders he’d targeted as human beings."
-
-**中文理解**：Claire 认定 Omega 制造并释放了针对荒原居民的生物武器；Julius 冷酷的神情说明他毫无悔意，也不把他们当人。
-**关键词**：created a bioweapon of their own / regretted nothing / as human beings
-**为什么这样写**：她把项目失败、释放与繁殖串成一条因果链；"as human beings" 的否定把暴行从政策错误升级为彻底的非人化。
-**读者视角提示**：荒原的食人者不再是天灾遗留，而是 Omega 亲手释放的活体武器。
-
-> **原句 11:** "And because we crafted the specimens to reproduce easily and quickly—allowing us to produce their offspring on an efficient timeline, should the project have succeeded—they simply bred like rabbits and spread far and wide. One of my better ideas in the face of failure.”"
+> **原句 10:** "And because we crafted the specimens to reproduce easily and quickly—allowing us to produce their offspring on an efficient timeline, should the project have succeeded—they simply bred like rabbits and spread far and wide. One of my better ideas in the face of failure.”"
 
 **中文理解**：标本被设计得极易繁殖，于是像兔子一样扩散四方；Julius 却把这一步自评为「败局中的一步好棋」。
 **关键词**：bred like rabbits / One of my better ideas / one of my better
 **为什么这样写**：“bred like rabbits” 把种族清洗写成失控的养殖业；"One of my better ideas" 的自满是他给自己的勋章。
 **读者视角提示**：这段读完，ch07 的 leaflets 与 ch13 的死亡都换了底色——作者要的就是这种回溯式眩晕。
+
+> **原句 11:** "They’d created a bioweapon of their own and unleashed it on the poor people left behind in the world they’d helped ruin. And the cold look in Julius’s eyes told me he regretted nothing, that he didn’t even see the Wastelanders he’d targeted as human beings."
+
+**中文理解**：Claire 认定 Omega 制造并释放了针对荒原居民的生物武器；Julius 冷酷的神情说明他毫无悔意，也不把他们当人。
+**关键词**：created a bioweapon of their own / regretted nothing / as human beings
+**为什么这样写**：她把项目失败、释放与繁殖串成一条因果链；"as human beings" 的否定把暴行从政策错误升级为彻底的非人化。
+**读者视角提示**：荒原的食人者不再是天灾遗留，而是 Omega 亲手释放的活体武器。
 
 > **原句 12:** "“But I’ll tell you the same thing I told my worthless eldest son,” he continued, levelling me with a hard stare. I was shocked to learn this man had children. Whoever they were, I immediately pitied them."
 

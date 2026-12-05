@@ -14,17 +14,7 @@ modified: "2026-12-03"
 
 ## 精读
 
-> **原句 1:** "She places her velvet-covered gift in my hands. When I open it, I find a thick gold chain, hung with a heavy carved eagle pendant, olden-style wings raised, an heirloom."
-
-**中文理解**：她把天鹅绒包着的礼物放进 Yuala 手里；打开是一条粗金链，挂着沉重的雕鹰吊坠，古式翅膀上扬，是件传家宝。
-
-**关键词**：velvet-covered gift / carved eagle pendant / heirloom
-
-**为什么这样写**：用「velvet-covered」先给礼物一层郑重，再逐件描出金链、鹰形、翅膀；「heirloom」三个字把它从首饰变成家族的信用。
-
-**读者视角提示**：注意这件东西不是给「救命的医生」的酬金，是给「Kelem 的朋友」的信物；它把 Yuala 正式拉进了这个家庭的关系网。
-
-> **原句 2:** "“I want to thank you for Kelem’s life,” Shetlud says. “You fought for him and did such a thing no one else here could do. I owe you much.”"
+> **原句 1:** "“I want to thank you for Kelem’s life,” Shetlud says. “You fought for him and did such a thing no one else here could do. I owe you much.”"
 
 **中文理解**：Shetlud 说：我要谢你救回 Kelem 的命；你为他拼命，做了这里没有第二个人做得到的事；我欠你很多。
 
@@ -33,6 +23,16 @@ modified: "2026-12-03"
 **为什么这样写**：三句话层层加码：先谢命，再说明「没人做得到」，最后落到「欠」；「I owe you much」不是客套，是把一笔债当众认下。
 
 **读者视角提示**：注意她说「I owe you」，而 Yuala 立刻回「You owe me nothing」——一个要记账，一个要把它抹掉，两人的关系从这里开始平等。
+
+> **原句 2:** "She places her velvet-covered gift in my hands. When I open it, I find a thick gold chain, hung with a heavy carved eagle pendant, olden-style wings raised, an heirloom."
+
+**中文理解**：她把天鹅绒包着的礼物放进 Yuala 手里；打开是一条粗金链，挂着沉重的雕鹰吊坠，古式翅膀上扬，是件传家宝。
+
+**关键词**：velvet-covered gift / carved eagle pendant / heirloom
+
+**为什么这样写**：用「velvet-covered」先给礼物一层郑重，再逐件描出金链、鹰形、翅膀；「heirloom」三个字把它从首饰变成家族的信用。
+
+**读者视角提示**：注意这件东西不是给「救命的医生」的酬金，是给「Kelem 的朋友」的信物；它把 Yuala 正式拉进了这个家庭的关系网。
 
 > **原句 3:** "His mother weeps as well and reaches out to hold me. We cry against each other and she buries her head in my neck and breaks, sobbing uncontrollably."
 
@@ -44,17 +44,7 @@ modified: "2026-12-03"
 
 **读者视角提示**：注意这场哭发生在礼物之后——Shetlud 先还债，再崩溃；她把谢意和悲痛分开，说明她分得清谁救了儿子、谁让她失去了什么。
 
-> **原句 4:** "“Only that when they are behaving extremely, you help me calm them down so they see that not all people are their enemies.”"
-
-**中文理解**：Aiku 说：我只求你一件事——当他们做得太过时，你帮我让他们冷静下来，让他们看见不是所有人都与他们为敌。
-
-**关键词**：behaving extremely / calm them down / not all people are their enemies
-
-**为什么这样写**：把「亲情」写成一项外交任务：他要的不是妹妹听话，而是她当缓冲带；「not all people are their enemies」说明母亲和祖父已经把世界看成敌营。
-
-**读者视角提示**：注意 Aiku 用的是「help me」，不是命令；他把 Yuala 当成同僚，这也解释了她为什么愿意把「想上战船」告诉他。
-
-> **原句 5:** "“Mother told Smoyga if he ever hurt you, she would burn alive all his wives and children before she killed him. Grandfather has made it clear that if anyone enters the worm tunnels, he will publicly eviscerate them. That is why he and the Master Carver were yowling in the sorcerers’ cave—to discourage rash actions.”"
+> **原句 4:** "“Mother told Smoyga if he ever hurt you, she would burn alive all his wives and children before she killed him. Grandfather has made it clear that if anyone enters the worm tunnels, he will publicly eviscerate them. That is why he and the Master Carver were yowling in the sorcerers’ cave—to discourage rash actions.”"
 
 **中文理解**：Aiku 说：母亲告诉 Smoyga，如果他敢伤害你，她会先烧死他所有的妻儿，再杀他；祖父也放话，谁进虫洞就公开开膛；这就是他和木雕师在巫师洞里嚎叫的原因——吓退轻举妄动的人。
 
@@ -63,6 +53,16 @@ modified: "2026-12-03"
 **为什么这样写**：两个威胁都极端到近乎荒唐，却被平静地转述；「discourage rash actions」把暴怒翻译成政策工具，读者才知道母亲和祖父的凶狠是在替她挡刀。
 
 **读者视角提示**：注意这是别人转述的母爱——Yuala 自己从没听母亲说过；读者要比她先明白，母亲的沉默里藏着多大的火。
+
+> **原句 5:** "“Only that when they are behaving extremely, you help me calm them down so they see that not all people are their enemies.”"
+
+**中文理解**：Aiku 说：我只求你一件事——当他们做得太过时，你帮我让他们冷静下来，让他们看见不是所有人都与他们为敌。
+
+**关键词**：behaving extremely / calm them down / not all people are their enemies
+
+**为什么这样写**：把「亲情」写成一项外交任务：他要的不是妹妹听话，而是她当缓冲带；「not all people are their enemies」说明母亲和祖父已经把世界看成敌营。
+
+**读者视角提示**：注意 Aiku 用的是「help me」，不是命令；他把 Yuala 当成同僚，这也解释了她为什么愿意把「想上战船」告诉他。
 
 > **原句 6:** "“I want to fight the raiders. I want to sit in a war canoe.”"
 

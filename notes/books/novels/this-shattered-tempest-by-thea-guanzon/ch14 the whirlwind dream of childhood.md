@@ -95,17 +95,7 @@ modified: "2026-11-01"
 
 - **读者视角提示**：这一块前面几段是伊莱丝和塞夫雷姆在训练舱里往死里对打，她靠着墙看；再往后几段，她真的在算怎么用一件普通兵器应付他们。
 
-> **原句 9:** "“Whatever issues you and I have at present, I won’t let you face my father by yourself. I won’t take my anger out on you like that. Do you think so little of me— No.” He lifted his hand as though warding off the verbal barb that he was certain she was about to fling in his direction."
-
-- **中文理解**：「不管你我眼下有什么问题，我不会让你一个人去见我父亲。我不会把火撒在你身上。你就这么看我——不。」他抬起手，像要挡开他确信她马上就要甩过来的那句难听话。
-
-- **关键词**：by yourself · my anger · warding off
-
-- **为什么这样写**：这一段他把立场讲全了：账没算完，界线却画在父亲那里——他可以生她的气，不会拿父亲当武器。`Do you think so little of me—` 说到一半自己刹车，改成一声「No.」，再抬手挡话：他先替她把最难听的那句猜出来，然后不许她说。一个人把对方的反击预演到这个地步，说明他清楚自己伤过她什么。
-
-- **读者视角提示**：紧接着的下一段只有一行，是她没说出口的回答：「I think the world of you.」那句话留在心里，他听不见。
-
-> **原句 10:** "These chambers had once belonged to Alaric’s mother. And yet there were no portraits, no trinkets, no trace of Sancia Ossinast. Had his idea of refurbishment also involved dismantling any personal touches she’d left behind?"
+> **原句 9:** "These chambers had once belonged to Alaric’s mother. And yet there were no portraits, no trinkets, no trace of Sancia Ossinast. Had his idea of refurbishment also involved dismantling any personal touches she’d left behind?"
 
 - **中文理解**：这间寝宫从前属于阿拉里克的母亲。可这里没有肖像、没有小摆设、没有桑西亚·奥西纳斯特留下的任何痕迹。他所谓的「翻新」，是不是也顺手把她留下的所有私人物件都拆掉了？
 
@@ -114,6 +104,16 @@ modified: "2026-11-01"
 - **为什么这样写**：三连否定（no portraits, no trinkets, no trace）把一间「刚翻新过」的屋子写成一处被清空的遗址。最后那句是她的猜测，不是叙述者的判断——作者用问号把「他到底知不知道自己住的是什么地方」悬在那里。
 
 - **读者视角提示**：上一段他只说了一句「夜后的寝宫，最近翻新过」，语气是木的（`in a wooden tone`）。至于这间屋子原本是谁的、为什么一点私物都没有，文本没有给答案，只给了这三重否定和一个问句。
+
+> **原句 10:** "“Whatever issues you and I have at present, I won’t let you face my father by yourself. I won’t take my anger out on you like that. Do you think so little of me— No.” He lifted his hand as though warding off the verbal barb that he was certain she was about to fling in his direction."
+
+- **中文理解**：「不管你我眼下有什么问题，我不会让你一个人去见我父亲。我不会把火撒在你身上。你就这么看我——不。」他抬起手，像要挡开他确信她马上就要甩过来的那句难听话。
+
+- **关键词**：by yourself · my anger · warding off
+
+- **为什么这样写**：这一段他把立场讲全了：账没算完，界线却画在父亲那里——他可以生她的气，不会拿父亲当武器。`Do you think so little of me—` 说到一半自己刹车，改成一声「No.」，再抬手挡话：他先替她把最难听的那句猜出来，然后不许她说。一个人把对方的反击预演到这个地步，说明他清楚自己伤过她什么。
+
+- **读者视角提示**：紧接着的下一段只有一行，是她没说出口的回答：「I think the world of you.」那句话留在心里，他听不见。
 
 > **原句 11:** "A shock of black hair had escaped the wide brim of her mobcap when she curtsied. It trailed down the side of a face that was leaner than it had been the last time Talasyn saw it, but still the same ebony complexion, the same strong chin. The same eyes, dark brown and piercing enough to cut through metalglass, hardened by war."
 

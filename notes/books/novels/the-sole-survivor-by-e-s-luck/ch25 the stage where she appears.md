@@ -22,19 +22,19 @@ modified: "2026-11-29"
 **为什么这样写**：踱步与烦躁互相刺激，把战前焦虑写成身体噪音；Kimmy 的专注需求提醒读者，今天任何分心都可能致命。
 **读者视角提示**：John 的不安既来自 Claire 四天无消息，也来自对 Order 异常的预感。
 
-> **原句 2:** "It was rare for her to be out of the public eye for more than a day, and it’d been four without a word. There was no way for me to check on her, and according to Ayanna, there was no new intel from their informants."
-
-**中文理解**：最让他心慌的不是战局而是人：Claire 自上次幽会后四天未公开露面、无线报——没有任何渠道确认她是否安好。
-**关键词**：out of the public eye / four without a word / no new intel
-**为什么这样写**：以「曝光频率」反推安危——公众人物的失踪自带报警器；情报渠道全部失灵的写法让恐惧无处落脚。
-**读者视角提示**：结合 ch24 的刺杀——读者比 John 多知道一层：她「消失」的原因可能比他想的更惊悚。
-
-> **原句 3:** "Kimmy shrugged. “Ayanna says they have reports that they’re planning another attack later this month and are waiting on supplies. They don’t like to do raids here because it might blow the cover of their undercover people.”"
+> **原句 2:** "Kimmy shrugged. “Ayanna says they have reports that they’re planning another attack later this month and are waiting on supplies. They don’t like to do raids here because it might blow the cover of their undercover people.”"
 
 **中文理解**：Kimmy 说 Ayanna 得到报告：Order 等候补给，计划本月晚些时候再次袭击；他们避免在此处突袭，以免暴露卧底身份。
 **关键词**：planning another attack later this month / waiting on supplies / blow the cover
 **为什么这样写**：袭击计划被推迟到补给到位，说明 Order 并非只靠狂热，也在计算资源；"cover" 又提醒 John，敌方眼线可能就在身边。
 **读者视角提示**：这解释了近期安静，却不能保证今天不会出事。
+
+> **原句 3:** "It was rare for her to be out of the public eye for more than a day, and it’d been four without a word. There was no way for me to check on her, and according to Ayanna, there was no new intel from their informants."
+
+**中文理解**：最让他心慌的不是战局而是人：Claire 自上次幽会后四天未公开露面、无线报——没有任何渠道确认她是否安好。
+**关键词**：out of the public eye / four without a word / no new intel
+**为什么这样写**：以「曝光频率」反推安危——公众人物的失踪自带报警器；情报渠道全部失灵的写法让恐惧无处落脚。
+**读者视角提示**：结合 ch24 的刺杀——读者比 John 多知道一层：她「消失」的原因可能比他想的更惊悚。
 
 > **原句 4:** "Ayanna had been shocked and horrified like we were, but she’d said it was safer for Claire if they revealed the information after we’d rescued her. I agreed. She’d made a copy of the drive for the White Rose and returned the original to me."
 

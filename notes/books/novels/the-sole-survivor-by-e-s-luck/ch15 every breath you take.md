@@ -43,19 +43,19 @@ modified: "2026-11-29"
 **为什么这样写**：一句粗口完成三层功能（揭发/质问/自伤）——他愤怒的真相是「我又被瞒了一次」；rubbing my eye 的小动作把「不敢相信」挂在手上。
 **读者视角提示**：Kimmy 上一章还劝他别让情绪带偏判断——本章她自己先被感情搅进去，作者在玩公平。
 
-> **原句 5:** "I ignored her, fixing Ayanna with a hostile glare. … I strode to the door, where she still stood. … When she still didn’t move, I shoved past her, leaving Kimmy sputtering behind me."
-
-**中文理解**：Ayanna 不肯让路，John 推开她离开，把仍在抗议的 Kimmy 留在原地。
-**关键词**：still didn’t move / shoved past her / sputtering behind me
-**为什么这样写**：命令没有得到服从，身体冲突便把语言冲突升级；他离开 Ayanna，也把 Kimmy 暂时留在尴尬的中间位置。
-**读者视角提示**：决裂从此刻开始，但屋顶夜谈还会给兄妹关系一次修复机会。
-
-> **原句 6:** "And then, on top of holding my wife hostage from me, you try to rope my sister in with you, to turn her against me.” Kimmy looked even more upset."
+> **原句 5:** "And then, on top of holding my wife hostage from me, you try to rope my sister in with you, to turn her against me.” Kimmy looked even more upset."
 
 **中文理解**：John 指控 Ayanna 扣着他的妻子，又拉妹妹入伙、让她反对自己。
 **关键词**：holding my wife hostage / rope my sister in / turn her against me
 **为什么这样写**："on top of" 层层加码，把私人绑架与亲情操纵压进同一句；两项指控共享一个主语，强化他被两面控制的感受。
 **读者视角提示**：威胁之所以奏效又失败，是因为两人都握着对方要的东西——这叫僵局，不是谁赢。
+
+> **原句 6:** "I ignored her, fixing Ayanna with a hostile glare. … I strode to the door, where she still stood. … When she still didn’t move, I shoved past her, leaving Kimmy sputtering behind me."
+
+**中文理解**：Ayanna 不肯让路，John 推开她离开，把仍在抗议的 Kimmy 留在原地。
+**关键词**：still didn’t move / shoved past her / sputtering behind me
+**为什么这样写**：命令没有得到服从，身体冲突便把语言冲突升级；他离开 Ayanna，也把 Kimmy 暂时留在尴尬的中间位置。
+**读者视角提示**：决裂从此刻开始，但屋顶夜谈还会给兄妹关系一次修复机会。
 
 > **原句 7:** "She’d have never been able to live with it, even if you and Kimmy escaped, and you know it. She couldn’t deliberately sacrifice anyone to save herself—not even strangers."
 

@@ -44,7 +44,17 @@ modified: "2026-12-03"
 
 **读者视角提示**：Tky 的反应不是感动，而是「如果父亲这样，事情一定很糟」——他先读信号，再读感情。
 
-> **原句 4:** "Mother came to me. She took one of my hands and held it to her cheek. “It is good to see you alive, Tky. Stay that way, please.”"
+> **原句 4:** "Why do zealots so love their cleansing fires?"
+
+**中文理解**：为什么狂信徒这么爱他们的净化之火？
+
+**关键词**：zealots / cleansing fires
+
+**为什么这样写**：一句反问把整章的暴行压缩成一个问题：不是「他们为什么杀人」，而是「为什么用火、为什么叫净化」；「cleansing」是 Ehstes 的词，叙述者把它原样送回去。
+
+**读者视角提示**：这是 Tky 少有一次直接评论政治；他没有答案，读者也不该急着有。
+
+> **原句 5:** "Mother came to me. She took one of my hands and held it to her cheek. “It is good to see you alive, Tky. Stay that way, please.”"
 
 **中文理解**：母亲走过来，握住他的一只手贴在自己脸上：很高兴看到你活着，Tky；请你继续活着。
 
@@ -54,7 +64,7 @@ modified: "2026-12-03"
 
 **读者视角提示**：母亲说的是「stay alive」，不是「come back」——她知道他要去的地方有多危险，也知道拦不住。
 
-> **原句 5:** "“Grim Ehstes brought the slaves up from the pits and had them chained outside,” the guard said. “The sky people will feast on them before they attack us. If you have a place to hide tonight, go to it and fortify yourself.”"
+> **原句 6:** "“Grim Ehstes brought the slaves up from the pits and had them chained outside,” the guard said. “The sky people will feast on them before they attack us. If you have a place to hide tonight, go to it and fortify yourself.”"
 
 **中文理解**：港口守卫说：Grim Ehstes 把奴隶从坑里提上来，锁在城外；天民会先吃他们，再来打我们；如果你今晚有地方躲，就去加固它。
 
@@ -64,7 +74,7 @@ modified: "2026-12-03"
 
 **读者视角提示**：守卫说这话时在磨剑——他知道自己不会躲；这句建议和下一段他的家人之死放在一起，才显出重量。
 
-> **原句 6:** "“All dead. We tried to settle in Haapalis for the free land, but my wife and children were eaten in the first winter.”"
+> **原句 7:** "“All dead. We tried to settle in Haapalis for the free land, but my wife and children were eaten in the first winter.”"
 
 **中文理解**：都死了；我们想搬到 Haapalis 去领免费土地，可我妻子和孩子在第一个冬天就被吃掉了。
 
@@ -74,7 +84,7 @@ modified: "2026-12-03"
 
 **读者视角提示**：这个无名守卫是 Tky 的镜子：同样失去一切、同样没有退路，却选择留下守城；Tky 后面冒充英雄，多少是因为看见了这个人。
 
-> **原句 7:** "I took my flute from my pouch. I began to play as I walked forward, a song that was used to keep the marchers’ time on long treks. The guards moved to let me pass and the crowd moved to let me through to the prisoners."
+> **原句 8:** "I took my flute from my pouch. I began to play as I walked forward, a song that was used to keep the marchers’ time on long treks. The guards moved to let me pass and the crowd moved to let me through to the prisoners."
 
 **中文理解**：他从袋里取出长笛，一边往前走一边吹，吹的是一首给长途行军打拍子的曲子；守卫让开，人群也让开，一直让他走到囚犯面前。
 
@@ -84,7 +94,7 @@ modified: "2026-12-03"
 
 **读者视角提示**：他「simply refused to think」——吹笛子是他唯一能让自己不崩溃的方式；音乐在这里既是表演，也是护身符。
 
-> **原句 8:** "“I came back with my mind broken and he was the only one who would take me in. Everyone else spat on me.”"
+> **原句 9:** "“I came back with my mind broken and he was the only one who would take me in. Everyone else spat on me.”"
 
 **中文理解**：他说：我回来的时候脑子已经坏了，只有他肯收留我；其他人都朝我吐口水。
 
@@ -94,7 +104,7 @@ modified: "2026-12-03"
 
 **读者视角提示**：Tky 对 Ehstes 说的是「只有他肯收留我」，不是「他是个好人」——他知道在这个人面前，只有具体的事才管用。
 
-> **原句 9:** "“It does no good for both of us to die, and I won’t let you burn alone.”"
+> **原句 10:** "“It does no good for both of us to die, and I won’t let you burn alone.”"
 
 **中文理解**：他说：两个人都死没有好处，我不会让你一个人被烧。
 
@@ -104,7 +114,7 @@ modified: "2026-12-03"
 
 **读者视角提示**：这句话之前他把长笛塞给 Walanusua——一个乐手把唯一的乐器交出去，等于把身份也交了出去。
 
-> **原句 10:** "“The seers showed us that the Sorceress of Sky Serpents was born on this night twenty years ago,” Ehstes said as if we were chatting in the market. “And yet nothing has been done to track her down and destroy her and her magic.”"
+> **原句 11:** "“The seers showed us that the Sorceress of Sky Serpents was born on this night twenty years ago,” Ehstes said as if we were chatting in the market. “And yet nothing has been done to track her down and destroy her and her magic.”"
 
 **中文理解**：Ehstes 像在市场上闲聊一样说：先知显示，天蛇女巫就在二十年前的今夜出生；可至今没人去追查她、毁掉她和她的魔法。
 
@@ -113,16 +123,6 @@ modified: "2026-12-03"
 **为什么这样写**：用「as if we were chatting in the market」写残忍的随意：一场屠杀之间，他谈的是二十年前的一个孩子；「destroy her and her magic」把全书的核心任务第一次说出口。
 
 **读者视角提示**：二十年前的今夜，正是两条叙事线交汇的时间标记；记住这个数字，后面会有人对得上。
-
-> **原句 11:** "Why do zealots so love their cleansing fires?"
-
-**中文理解**：为什么狂信徒这么爱他们的净化之火？
-
-**关键词**：zealots / cleansing fires
-
-**为什么这样写**：一句反问把整章的暴行压缩成一个问题：不是「他们为什么杀人」，而是「为什么用火、为什么叫净化」；「cleansing」是 Ehstes 的词，叙述者把它原样送回去。
-
-**读者视角提示**：这是 Tky 少有一次直接评论政治；他没有答案，读者也不该急着有。
 
 > **原句 12:** "“I won’t,” I said, and soon I was standing alone with the new corpses and the dying fires, my heart still hammering."
 

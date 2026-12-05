@@ -44,17 +44,7 @@ modified: "2026-12-03"
 
 **读者视角提示**：她不是猜的——她说的是「pulse」，说明她一直在数这个节奏；这份仔细是她被信任的起点。
 
-> **原句 4:** "I don’t understand the spiders. I can’t hear their hum. There hasn’t been a Sister who could for many, many years.”"
-
-**中文理解**：Sister 说：我不懂蜘蛛；我听不见它们的嗡鸣；已经很多很多年没有一位 Sister 能听见了。
-
-**关键词**：can’t hear their hum / many, many years
-
-**为什么这样写**：用「many, many years」的重复把「失传」写得有长度；一个守洞人说「我不懂」，反而让 Yuala 的能力显得更罕见。
-
-**读者视角提示**：这句话是 Quagwis 的坦白，不是嫉妒——她守了一辈子洞，却听不见洞里的声音；这份谦卑让后面她的认可更有分量。
-
-> **原句 5:** "“I’ve always heard them. It’s like when people share their minds. I can hear the hum of their sharing, but I can’t join.”"
+> **原句 4:** "“I’ve always heard them. It’s like when people share their minds. I can hear the hum of their sharing, but I can’t join.”"
 
 **中文理解**：她说：我一直都能听见；就像人们共享心思时那样，我能听见他们嗡鸣的共享，却无法加入。
 
@@ -63,6 +53,16 @@ modified: "2026-12-03"
 **为什么这样写**：把蜘蛛的嗡鸣与人的心语放在同一个句法里：她能听见两种「共享」，却都进不去；「can’t join」是她一生的位置，也是这一章她与蜘蛛亲近的原因。
 
 **读者视角提示**：这句话同时解释了她为什么懂蜘蛛、为什么懂被排除的人——她的缺陷就是她的语言。
+
+> **原句 5:** "I don’t understand the spiders. I can’t hear their hum. There hasn’t been a Sister who could for many, many years.”"
+
+**中文理解**：Sister 说：我不懂蜘蛛；我听不见它们的嗡鸣；已经很多很多年没有一位 Sister 能听见了。
+
+**关键词**：can’t hear their hum / many, many years
+
+**为什么这样写**：用「many, many years」的重复把「失传」写得有长度；一个守洞人说「我不懂」，反而让 Yuala 的能力显得更罕见。
+
+**读者视角提示**：这句话是 Quagwis 的坦白，不是嫉妒——她守了一辈子洞，却听不见洞里的声音；这份谦卑让后面她的认可更有分量。
 
 > **原句 6:** "Inside the room, the cocoon has reached the floor. It has split open and what has poured out is pink gel. The Raven Shaman kneels, collecting the bits of bone and teeth in the puddle and scooping them into a velvet bag."
 

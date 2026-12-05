@@ -36,19 +36,19 @@ modified: "2026-11-29"
 **为什么这样写**："What other little experiments" 把一桩已知悲剧扩写成无限威胁；引号里的 experiments 满是轻蔑与恐惧。
 **读者视角提示**：John 把一场多年战争追溯到一个具体敌人；Claire 的沉默叹气则把个人出身与这场战争绑在一起。
 
-> **原句 4:** "I laughed against his lips. I knew I should tell him about my plan to get into the Military Archives. But it would be incredibly dangerous, and I knew John."
-
-**中文理解**：她笑着吻他，心里却藏着潜入军事档案的计划；她太了解 John，知道他绝不会允许她独自涉险。
-**关键词**：I laughed against / laughed against his / against his lips
-**为什么这样写**：亲密与隐瞒同帧——"I knew John" 不是信任的缺席，而是她提前听见了他的反对。
-**读者视角提示**：她此时选择维护相聚，不主动挑起争论；隐瞒计划也意味着 John 对她的行动并不完全知情。
-
-> **原句 5:** "I showed him Holly’s note, and his expression changed to a frown. “I can’t go, so I was hoping—” “You want me to,” John said with a nod. “I can do that."
+> **原句 4:** "I showed him Holly’s note, and his expression changed to a frown. “I can’t go, so I was hoping—” “You want me to,” John said with a nod. “I can do that."
 
 **中文理解**：Claire 出示 Holly 的密信；John 皱眉后点头，答应替她赴约。
 **关键词**：Holly’s note / You want me to / I can do that
 **为什么这样写**：请求没有换来长篇风险评估，而是一个点头；John 用行动兑现信任，Claire 的 Relief 则来自他愿意承担同样的风险。
 **读者视角提示**：他将去找 Ayanna 协助；Claire 则暂时保留自己的档案库计划。
+
+> **原句 5:** "I laughed against his lips. I knew I should tell him about my plan to get into the Military Archives. But it would be incredibly dangerous, and I knew John."
+
+**中文理解**：她笑着吻他，心里却藏着潜入军事档案的计划；她太了解 John，知道他绝不会允许她独自涉险。
+**关键词**：I laughed against / laughed against his / against his lips
+**为什么这样写**：亲密与隐瞒同帧——"I knew John" 不是信任的缺席，而是她提前听见了他的反对。
+**读者视角提示**：她此时选择维护相聚，不主动挑起争论；隐瞒计划也意味着 John 对她的行动并不完全知情。
 
 > **原句 6:** "They sold them in the drugstore as a ‘marital aid’, because whoever arranged the marriages in the compounds was aware that those unions often didn’t include orgasms, particularly for the women. They were discreetly advertised as an alternative to cheating on your chosen spouse."
 
@@ -99,19 +99,19 @@ modified: "2026-11-29"
 **为什么这样写**：三名词清单像作战简报；"pretty face" 把被轻视转成隐形优势，完成她的自我辩护。
 **读者视角提示**：这就是她整场战争的打法总纲——所有被低估的人都是这样赢的。
 
-> **原句 13:** "He sighed heavily and lay back again, drawing me into his arms. “I should be proud to have such a brave wife at my side.” I smiled faintly and kissed his jaw."
-
-**中文理解**：John 最终放下反对，把 Claire 拉回怀里，承认应该为有这样勇敢的妻子感到骄傲。
-**关键词**：lay back again / brave wife at my side / kissed his jaw
-**为什么这样写**：从突然坐起到重新躺下，姿态变化先于语言完成让步；他仍不赞同风险，却开始尊重她的自主决定。
-**读者视角提示**：这不是风险消失，而是两人从保护者与被保护者升级为彼此信任的战友。
-
-> **原句 14:** "You always want to take care of everything, and I know you’d prefer to wrap me in cotton wool and never let anything bad touch me. That’s your nature. But this is the real world, where we can’t control everything, and where doing what’s right is rarely also what’s easy.”"
+> **原句 13:** "You always want to take care of everything, and I know you’d prefer to wrap me in cotton wool and never let anything bad touch me. That’s your nature. But this is the real world, where we can’t control everything, and where doing what’s right is rarely also what’s easy.”"
 
 **中文理解**：谈判收尾：她承认让他放弃掌控有多难——他总想包办一切、恨不得把她裹进棉花里什么坏事都不许沾；可这是真实世界——没人能控制一切，而「做对的事」很少恰好「容易」。
 **关键词**：wrap me in cotton wool / doing what's right is rarely also what's easy / your nature
 **为什么这样写**：她把他的爱命名为天性（your nature）再请它让位——温柔条款式的说服没有赢家只有分工；结尾的对仗（right/easy）是全章的题眼。
 **读者视角提示**：这一句可以作为本书的「方法论」摘句——后面所有的艰难选择都在它下面过账。
+
+> **原句 14:** "He sighed heavily and lay back again, drawing me into his arms. “I should be proud to have such a brave wife at my side.” I smiled faintly and kissed his jaw."
+
+**中文理解**：John 最终放下反对，把 Claire 拉回怀里，承认应该为有这样勇敢的妻子感到骄傲。
+**关键词**：lay back again / brave wife at my side / kissed his jaw
+**为什么这样写**：从突然坐起到重新躺下，姿态变化先于语言完成让步；他仍不赞同风险，却开始尊重她的自主决定。
+**读者视角提示**：这不是风险消失，而是两人从保护者与被保护者升级为彼此信任的战友。
 
 > **原句 15:** "“Wait till Friday. That’s when I’ll have to go meet Holly, and it’ll be easier for you to blend in with people on the streets later at night. If we get it done at the same time, then when we meet next, we’ll both be able to share what we learn.”"
 

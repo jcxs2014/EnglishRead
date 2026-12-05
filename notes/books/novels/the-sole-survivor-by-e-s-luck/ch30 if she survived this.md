@@ -92,19 +92,19 @@ modified: "2026-11-29"
 **为什么这样写**：ch08 的「关掉信标」愿望在此终于兑现——技术自由的支票用最朴素的方式入账；「some peace of mind」的 some 保留了他仅有的谨慎乐观。
 **读者视角提示**：追踪器是全书的猎犬——它的关闭等于给逃亡打开了裁判哨。
 
-> **原句 12:** "“Because my mother loved them. She told me that in the Old World, white roses symbolized purity in the face of evil, and resistance to oppression and violence. I’ve never forgotten it.”"
-
-**中文理解**：白玫瑰之名的出处：她母亲爱白玫瑰——旧世界里白玫瑰象征「在邪恶面前的纯洁、对压迫与暴力的抵抗」；她从未忘记。
-**关键词**：my mother loved them / purity in the face of evil / resistance to oppression and violence
-**为什么这样写**：组织的名字在此完成词源授予——把政治纲领压缩进一种花；母亲传授的含义则让抵抗成为可继承的价值。
-**读者视角提示**：命名即宣言——读者此刻才真正认识这面旗。
-
-> **原句 13:** "It surprised me a little, if only because she’d always been reluctant to let us leave before. “If there’s a chance she can be treated at home, then you have to go. Kimmy, too.”"
+> **原句 12:** "It surprised me a little, if only because she’d always been reluctant to let us leave before. “If there’s a chance she can be treated at home, then you have to go. Kimmy, too.”"
 
 **中文理解**：Ayanna 过去不愿放他们走，这次却主动让 John 带 Claire 回家；如果家里有治疗机会，Kimmy 也必须同行。
 **关键词**：reluctant to let us leave / treated at home / Kimmy, too
 **为什么这样写**：她对离开的犹豫反衬决定的艰难；"Kimmy, too" 把医疗照护者纳入撤离，而不是让 John 独自承担。
 **读者视角提示**：医院被封锁，至少数日无法解放；Ayanna 无车可给，三人只能自行踏上危险归途。
+
+> **原句 13:** "“Because my mother loved them. She told me that in the Old World, white roses symbolized purity in the face of evil, and resistance to oppression and violence. I’ve never forgotten it.”"
+
+**中文理解**：白玫瑰之名的出处：她母亲爱白玫瑰——旧世界里白玫瑰象征「在邪恶面前的纯洁、对压迫与暴力的抵抗」；她从未忘记。
+**关键词**：my mother loved them / purity in the face of evil / resistance to oppression and violence
+**为什么这样写**：组织的名字在此完成词源授予——把政治纲领压缩进一种花；母亲传授的含义则让抵抗成为可继承的价值。
+**读者视角提示**：命名即宣言——读者此刻才真正认识这面旗。
 
 > **原句 14:** "You’ve earned the right to go home.” Kimmy’s tears spilled over, and I was surprised when she threw her arms around Ayanna’s neck and kissed her again, deeper and more passionately this time."
 

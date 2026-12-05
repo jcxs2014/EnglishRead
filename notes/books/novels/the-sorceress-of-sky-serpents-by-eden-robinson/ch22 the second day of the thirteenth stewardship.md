@@ -34,17 +34,7 @@ modified: "2026-12-03"
 
 **读者视角提示**：这是 Tky 的说话方式——用比喻代替术语，既是在解释，也是在试探对方有没有基本的想象力。
 
-> **原句 3:** "Think of time as a wet dough. Some momentous events cause the dough to jiggle. This is what the seers perceive, but they need to access the ether, which is outside the dough.”"
-
-**中文理解**：他说：把时间想成一块湿面团；一些重大的事件会让面团抖动；这就是先知感知到的东西，但他们需要进入「以太」，那是在面团之外。
-
-**关键词**：wet dough / jiggle / ether
-
-**为什么这样写**：用厨房里的面团解释最玄的能力：抖动是征兆，以太是观察的位置；比喻越日常，先知的世界越可理解。
-
-**读者视角提示**：「outside the dough」——先知看时间，是从面团外面看；这个位置也解释了他们的疏离与疯狂。
-
-> **原句 4:** "She wouldn’t leave the seers, so they threw her out of the tower. The sky people ate her body last night. I saw them fly away with her head.”"
+> **原句 3:** "She wouldn’t leave the seers, so they threw her out of the tower. The sky people ate her body last night. I saw them fly away with her head.”"
 
 **中文理解**：Walanusua 说：她不肯离开先知们，所以他们把她扔出塔；昨晚天民吃了她的尸体；我看见他们带着她的头飞走。
 
@@ -54,7 +44,7 @@ modified: "2026-12-03"
 
 **读者视角提示**：Walanusua 说这话时还抱着 Tky 给的长笛——他刚失去塔里最年长的人，手里唯一的安慰是朋友昨天给的乐器。
 
-> **原句 5:** "He was a man not much older than me, wearing leather armour, a cedar string with protection charms hanging from his neck."
+> **原句 4:** "He was a man not much older than me, wearing leather armour, a cedar string with protection charms hanging from his neck."
 
 **中文理解**：他比 Tky 大不了多少，穿着皮甲，脖子上挂着一串雪松护身符。
 
@@ -64,7 +54,7 @@ modified: "2026-12-03"
 
 **读者视角提示**：Renya「mostly deaf」——他被留下是因为听不见，而不是因为忠诚；这个偶然让他成了 Tky 在塔里少数能说话的守卫。
 
-> **原句 6:** "Ehstes walked in and everyone froze. I put my flute down and stood, slowly, as if he would attack if I made a sudden move."
+> **原句 5:** "Ehstes walked in and everyone froze. I put my flute down and stood, slowly, as if he would attack if I made a sudden move."
 
 **中文理解**：Ehstes 走进来，所有人都僵住了；Tky 放下长笛慢慢站起，好像动作一快就会招来攻击。
 
@@ -73,6 +63,16 @@ modified: "2026-12-03"
 **为什么这样写**：用「froze」写全场的恐惧，再用「slowly」写 Tky 的身体语言；一个统治者的出场不需要台词，所有人的静止已经说明一切。
 
 **读者视角提示**：Tky 的第一反应是放下乐器——在这个人面前，连音乐都像武器；这也预示他后面只能用说话保命。
+
+> **原句 6:** "Think of time as a wet dough. Some momentous events cause the dough to jiggle. This is what the seers perceive, but they need to access the ether, which is outside the dough.”"
+
+**中文理解**：他说：把时间想成一块湿面团；一些重大的事件会让面团抖动；这就是先知感知到的东西，但他们需要进入「以太」，那是在面团之外。
+
+**关键词**：wet dough / jiggle / ether
+
+**为什么这样写**：用厨房里的面团解释最玄的能力：抖动是征兆，以太是观察的位置；比喻越日常，先知的世界越可理解。
+
+**读者视角提示**：「outside the dough」——先知看时间，是从面团外面看；这个位置也解释了他们的疏离与疯狂。
 
 > **原句 7:** "They stood before Ehstes, looking through him, through the walls, to all appearances mad people."
 

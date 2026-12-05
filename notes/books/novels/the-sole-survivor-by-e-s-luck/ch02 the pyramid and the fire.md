@@ -56,6 +56,7 @@ modified: "2026-11-29"
 **关键词**：precisely timed / one after the other / done on purpose
 **为什么这样写**：John 的迟疑与 Kimmy 的补句形成接力——同样的观察由两个人拼成结论，也为后续内乱埋线。
 **读者视角提示**：爆炸从此不只是「墙后出事」，而成为 Delta 内部有人主动出手的信号。
+
 > **原句 7:** "“I’ve lost everyone I was closest to—except for you, you pigheaded ass. You’re all I’ve got.” I stared at her, guilt swirling in my gut at her tears, which now streamed down her cheeks."
 
 **中文理解**：Kimmy 说 John 是她最亲近的人里唯一剩下的；她骂他 pigheaded ass，却在他沉默的愧疚里把依赖暴露无遗。
@@ -70,18 +71,20 @@ modified: "2026-11-29"
 **为什么这样写**：先写恐惧再写澄清，崩溃的语序不是先讲道理；"didn't mean…" 把指责扭成挽留，也让下文的军事决定带上私人代价。
 **读者视角提示**：前章 John 说「没有别的选项」，本章她给出的新选项是「别把我也弄丢」——两条线在此刻拧成同一股绳。
 
-> **原句 9:** "“But remember what Granddad said right before he died, when we told him we’d go looking for the PNCs?” Kimmy gave a sad smile. “‘You two could take on the devil himself as long as you were together.’”"
-
-**中文理解**：John 提起祖父临终前的话；Kimmy 笑着复述：只要两人在一起，就能挑战魔鬼。
-**关键词**：Granddad / take on the devil himself / as long as you were together
-**为什么这样写**：已故长辈的话把兄妹和解升级成家族信念——"together" 既是情感安慰，也是他们继续行动的条件。
-**读者视角提示**：爷爷的遗言为下一句「Claire 还活着」提供情绪支点：先稳住彼此，才能继续相信她。
-> **原句 10:** "“Kimmy,” I sighed, pulling her into my side, my arm around her shoulders. … “I’m sorry,” she blubbered, turning her face against my shoulder. … “It’s alright,” I murmured, pecking the top of her head."
+> **原句 9:** "“Kimmy,” I sighed, pulling her into my side, my arm around her shoulders. … “I’m sorry,” she blubbered, turning her face against my shoulder. … “It’s alright,” I murmured, pecking the top of her head."
 
 **中文理解**：John 把 Kimmy 拉进怀里；她为刚才的话道歉，他则轻吻她的头顶，轻声说没关系。
 **关键词**：pulling her into my side / I’m sorry / pecking the top of her head
 **为什么这样写**：和解不靠宏大宣言，而靠拥抱、道歉与轻吻三个动作；两人的台词互相接住，关系在近距离里重新稳定。
 **读者视角提示**：这是本章第一次真正把注意力从 Claire 身上移开，落到仍活着的人身上。
+
+> **原句 10:** "“But remember what Granddad said right before he died, when we told him we’d go looking for the PNCs?” Kimmy gave a sad smile. “‘You two could take on the devil himself as long as you were together.’”"
+
+**中文理解**：John 提起祖父临终前的话；Kimmy 笑着复述：只要两人在一起，就能挑战魔鬼。
+**关键词**：Granddad / take on the devil himself / as long as you were together
+**为什么这样写**：已故长辈的话把兄妹和解升级成家族信念——"together" 既是情感安慰，也是他们继续行动的条件。
+**读者视角提示**：爷爷的遗言为下一句「Claire 还活着」提供情绪支点：先稳住彼此，才能继续相信她。
+
 > **原句 11:** "“Because you taught her everything you could,” Kimmy replied, and I leaned my head on top of hers. “And you loved her well. You gave her a reason to finally believe that people could stay."
 
 **中文理解**：和好之际她说出信 Claire 活着的理由：John 把能教的都教了她、好好爱过她，让她终于相信人可以留下来。John 把头搁在她头顶听完这段话。

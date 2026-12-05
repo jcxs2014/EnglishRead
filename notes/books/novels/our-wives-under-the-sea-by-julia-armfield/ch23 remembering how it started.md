@@ -87,19 +87,7 @@ modified: "2026-10-29"
 
 ---
 
-> **原句 7:** "I call the Centre to talk about the therapy bill and find that once again, I can’t get through. I put the phone down and think, in a blunt and ugly manner, that I do not have the patience for this."
-
-**中文理解**：她打电话到 Centre 想谈治疗账单，发现又一次打不通。她放下电话，以一种粗鲁而难看的想法承认：她对这件事没有耐心了。
-
-**关键词**：call the Centre / once again, I can’t get through / blunt and ugly manner / do not have the patience for this
-
-**为什么这样写**：两个句子，一句写动作（打不通），一句写念头，中间用「in a blunt and ugly manner」这个自我判词隔开——她不是在抱怨机构，而是在审判自己的不耐烦。「once again」把这次失败放进一串失败里；「I put the phone down」是个干脆的、不加修饰的收句动作，作者不给她任何解释或补救的机会。
-
-**读者视角提示**：Centre 这条线到这一章已经只剩「打不通」；注意她把不耐烦说成「ugly」，这个形容词此后会经常用在她对自己的描述上。
-
----
-
-> **原句 8:** "The latter was a mistake – it seemed to haunt me about the flat as I tried to find a suitable place to put it, appearing at times to reflect not me but my mother’s empty house, as though on a time delay. I tapped the second knuckle of a finger lightly against the glass and it sounded like something knocking to be let in."
+> **原句 7:** "The latter was a mistake – it seemed to haunt me about the flat as I tried to find a suitable place to put it, appearing at times to reflect not me but my mother’s empty house, as though on a time delay. I tapped the second knuckle of a finger lightly against the glass and it sounded like something knocking to be let in."
 
 **中文理解**：那句「the latter was a mistake」里的东西，要读到后半句「reflect not me」才认得出是镜子。它像在公寓里到处跟着她，她找不到合适的地方安置，有时映出的不是她，而是母亲空掉的房子，仿佛隔着一段时间差。她用食指第二个指节轻轻敲了敲玻璃，听上去像有谁在敲门，要求进来。
 
@@ -108,6 +96,18 @@ modified: "2026-10-29"
 **为什么这样写**：开头不说是镜子，用「The latter」把指认推给读者，破折号而不是句号，让「错误」和解释黏在同一句里。「seemed to haunt me about the flat」的 about 是口语里的「在……各处」，一个介词就让镜子有了移动的能力；「not me but my mother’s empty house」用 not…but 把映照的对象整个换掉，空房子比人影更吓人。「as though on a time delay」把灵异解释成设备故障，恐怖因此更日常。末句从触觉（second knuckle、lightly）转到听觉（sounded like），玻璃被写成了门，整段没有出现一个「鬼」字。
 
 **读者视角提示**：注意敲的是「第二个指节」而且「lightly」——这是不敢用力的动作；镜子里出现的是空掉的房子，不是母亲本人。
+
+---
+
+> **原句 8:** "I call the Centre to talk about the therapy bill and find that once again, I can’t get through. I put the phone down and think, in a blunt and ugly manner, that I do not have the patience for this."
+
+**中文理解**：她打电话到 Centre 想谈治疗账单，发现又一次打不通。她放下电话，以一种粗鲁而难看的想法承认：她对这件事没有耐心了。
+
+**关键词**：call the Centre / once again, I can’t get through / blunt and ugly manner / do not have the patience for this
+
+**为什么这样写**：两个句子，一句写动作（打不通），一句写念头，中间用「in a blunt and ugly manner」这个自我判词隔开——她不是在抱怨机构，而是在审判自己的不耐烦。「once again」把这次失败放进一串失败里；「I put the phone down」是个干脆的、不加修饰的收句动作，作者不给她任何解释或补救的机会。
+
+**读者视角提示**：Centre 这条线到这一章已经只剩「打不通」；注意她把不耐烦说成「ugly」，这个形容词此后会经常用在她对自己的描述上。
 
 ---
 
