@@ -1,0 +1,55 @@
+{
+ "book": "42-tales-from-life-by-richard-dawkins",
+ "chapter": "ch14",
+ "text": "notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/text/ch14_13_the_sand_dollar_s_tale.txt",
+ "facts": [
+  {
+   "fact": "作者界定沙钱（sand dollar）是扁平化的海胆，不是海星。",
+   "anchor": "Sand dollars are flattened sea urchins.",
+   "start": 311,
+   "end": 350
+  },
+  {
+   "fact": "作者用旋转角度给对称分类：双向对称图形转 180° 不变，两侧对称要转 360° 才复原。",
+   "anchor": "If you rotate the biradial figure (c) through 180°, it will look the same.",
+   "start": 1691,
+   "end": 1765
+  },
+  {
+   "fact": "作者举 Tribrachidium heraldicum 作为三向（120°）对称的例子，它是前寒武纪埃迪卡拉动物。",
+   "anchor": "About as “was” as the fossil record has to offer: Tribrachidium heraldicum, a Precambrian animal as old as the hills, specifically the Ediacaran Hills",
+   "start": 2584,
+   "end": 2734
+  },
+  {
+   "fact": "作者给出左右必须对称的理由：左右不对称的动物会倾向于打转，走不了最短路线。",
+   "anchor": "An animal that was asymmetrical in the left-right plane would have a tendency to go round in circles",
+   "start": 5664,
+   "end": 5764
+  },
+  {
+   "fact": "作者判定雄性招潮蟹的大螯在实用意义上不但没用，而且是负值，因为它够不到嘴。",
+   "anchor": "The enlarged claw of the fiddler crab is not just relatively useless; its usefulness in the utilitarian sense is literally negative.",
+   "start": 8428,
+   "end": 8560
+  },
+  {
+   "fact": "沙钱的肛门仍留在上表面（与所有海胆相同），但朝拖尾端偏移，这是它唯一一点两侧对称倾向的一部分。",
+   "anchor": "The anus, though still in the upper surface as in all sea urchins, is shifted a little way towards the trailing end.",
+   "start": 10585,
+   "end": 10701
+  },
+  {
+   "fact": "作者指出五亿年前寒武纪已有许多类群的两侧对称棘皮动物，所以沙钱的两侧对称是向更古老形态的回返。",
+   "anchor": "As far back as the Cambrian period half a billion years ago, there were many groups of bilaterally symmetrical echinoderms.",
+   "start": 12087,
+   "end": 12210
+  },
+  {
+   "fact": "作者用龟类作“双重折返”的例子：最早祖先在海里，后上陆，再像鲸与儒艮一样回到海里成为海龟。",
+   "anchor": "Then, like whales and dugongs, they returned to the sea as sea turtles.",
+   "start": 12567,
+   "end": 12638
+  }
+ ]
+}
