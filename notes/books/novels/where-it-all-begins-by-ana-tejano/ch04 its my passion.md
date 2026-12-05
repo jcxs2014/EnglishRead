@@ -12,7 +12,7 @@ modified: "2026-12-05"
 **情感弧线位置**：第一次并肩出行、第一次互相交底；从轻松打闹升温到触到她的伤口，弧线在"靠近—被挡回—仍愿意等"之间，是全书前段的情感小高潮。
 
 **Tropes 兑现/反转**：
-- 公交同乘：车身一晃，她撞进他怀里，香水味先于对话抵达
+- 公交同乘：车身一晃，她被惯性甩到他身上，香水味先于对话抵达
 - 互相采访：两个人都被问"为什么做这行"，答案却一个藏、一个坦白
 - 绰号打闹：她越抗议，他越叫，绰号变成只有他们懂的暗号
 - 前任话题：他以为关系够近了，一问就把门关上
@@ -29,7 +29,7 @@ modified: "2026-12-05"
 
 **关键词**：didn’t take too long / wish to go on fieldwork / come true / a public bus / community Christmas parties
 
-**为什么这样写**：ch03 他还在遗憾周六没能和她一起出勤，这一章开头一句就把愿望兑现，连过渡都省了——作者用 didn’t take too long 把等待压缩掉，让读者直接坐上车。public bus 是个好选择：不是他开车，也不是专车，两个人并肩坐在硬座上，身体距离由车厢决定，而不是由他决定。community Christmas parties 交代了他们的工作日常，也预告这一章会在人群与节日里展开。
+**为什么这样写**：ch02 他还在遗憾周六没能和她一起出勤，这一章开头一句就把愿望兑现，连过渡都省了——作者用 didn’t take too long 把等待压缩掉，让读者直接坐上车。public bus 是个好选择：不是他开车，也不是专车，两个人并肩坐在硬座上，身体距离由车厢决定，而不是由他决定。community Christmas parties 交代了他们的工作日常，也预告这一章会在人群与节日里展开。
 
 **读者视角提示**：注意"愿望成真"这四个字：它听起来像好事，但这一章真正发生的，是他问了一个不该问的问题。作者先把糖递过来，后面才好扎针。
 
@@ -45,7 +45,7 @@ modified: "2026-12-05"
 
 **为什么这样写**：ch03 结尾他刚给她起绰号，这一章开头绰号已经用顺嘴了。她一边抗议一边还是在工作，reports won't make themselves 把她的责任心和好胜写在一句抱怨里。made a face 是孩子气的动作，说明她并没有真的被冒犯——如果他真踩到线，她不会只做个鬼脸。绰号与抗议一来一回，成了两个人之间固定的开场仪式。
 
-**读者视角提示**：她越说"别这么叫"，这个称呼就越牢固。读者可以留意：她后来一次也没有真的要求他停下来。
+**读者视角提示**：她越说"别这么叫"，这个称呼就越牢固。读者可以留意：她每次只是嘴上抗议，没有真的坚持要他停。
 
 ---
 
@@ -81,13 +81,37 @@ modified: "2026-12-05"
 
 **关键词**：flood-prone / Makati / tuned into the news / classes would be suspended / prepare to evacuate
 
-**为什么这样写**：她的答案从童年住址开始，而不是从"我很有热情"开始——这就是 Nico 那一问要的东西。flood-prone 是个冷静的形容词，但后面跟着的是小孩等停课通知的日常；灾难在她的记忆里不是新闻画面，是"今天要不要上学"。她摇头拒绝饼干的小动作插在句子里，让这段自述不显得像面试，而是两个人在车上分零食时顺口讲起的事。
+**为什么这样写**：她的答案从童年住址开始，而不是从"我很有热情"开始——这就是 Nico 那一问要的东西。flood-prone 是个冷静的形容词，但后面跟着的是等停课通知的日常；灾难在她的记忆里不是新闻画面，是"今天要不要上学"。她摇头拒绝饼干的小动作插在句子里，让这段自述不显得像面试，而是两个人在车上分零食时顺口讲起的事。
 
 **读者视角提示**：这段解释了她为什么后来会去看风暴路径、去做防灾志愿。作者没有直接写"她因此立志"，而是让童年的一场水灾自己长出后面的选择。
 
 ---
 
-> **原句 6:** "Which finally gave him enough courage to ask, “So who’s that guy you keep looking up online?”
+> **原句 6:** "Faith stared at him, stunned. Then she blinked and shook her head, then named an international tech firm, whose brand name Nico recognized. “I worked there for a year, but I never felt like I fit in, even if it was aligned with my IT degree. Why are you laughing?”"
+
+**中文理解**：Faith 愣住了，盯着他。然后她眨眨眼、摇摇头，说出一家 Nico 认得出品牌的国际科技公司。"我在那里工作了一年，可我从没觉得自己融进去，哪怕那份工作和我的 IT 学位是对口的。你笑什么？"
+
+**关键词**：stunned / an international tech firm / worked there for a year / never felt like I fit in / aligned with my IT degree
+
+**为什么这样写**：这一段把她从"有热情的人"变成"走过弯路的人"：她不是一开始就在非营利，是在科技公司做了一年、学位对口却始终不合群，才转到现在这条路。stunned 说明她没料到他会追问到这一层；Why are you laughing? 又把话头交回给他，让下一段他的反应有落点。她的来路因此不是一句"我有热情"，而是一次失败的尝试。
+
+**读者视角提示**：注意"学位对口"和"融不进去"的并置：不是能力不够，是位置不对。她后来能在非营利做网站、做手册，正是这段"不合群"的另一种用法。
+
+---
+
+> **原句 7:** "“Yes.” Nico shifted in his seat, angling himself to face her. “I’ve always loved history, learning all the stories of how things came to be. I especially love Philippine history that I even taught it for a while in Iloilo before I went to Manila for grad school.”"
+
+**中文理解**："对。"Nico 在座位上动了动，侧过身面向她。"我一直喜欢历史，喜欢了解事物是怎么来的。我尤其喜欢菲律宾史，去 Manila 读研之前，我还在 Iloilo 教过一阵子。"
+
+**关键词**：shifted in his seat / always loved history / Philippine history / taught it in Iloilo / grad school
+
+**为什么这样写**：她的天气故事讲完，轮到他交底：历史、菲律宾史、在 Iloilo 教书、去 Manila 读研。作者把两个人的"来路"做成镜像——她从灾害里找到方向，他从故事里找到方向；一个向外救人，一个向内理解人。shifted in his seat, angling himself to face her 是身体语言：他不是随口答，是把整个身子转过来讲自己的事。
+
+**读者视角提示**：这一段解释了他为什么后来会用"历史"的眼光看她的伤口：他习惯找事情的来龙去脉，也习惯等一个故事慢慢讲完。
+
+---
+
+> **原句 8:** "Which finally gave him enough courage to ask, “So who’s that guy you keep looking up online?”
 >
 >
 > Hurt flickered in her eyes, and all her guards went up in a snap. Her voice sounded cool as she asked, “What do you mean?”"
@@ -102,7 +126,7 @@ modified: "2026-12-05"
 
 ---
 
-> **原句 7:** "There was so much he wanted to know about her. But to do that, it felt like he had to climb over this fence—or wall—that her ex had built around her."
+> **原句 9:** "There was so much he wanted to know about her. But to do that, it felt like he had to climb over this fence—or wall—that her ex had built around her."
 
 **中文理解**：他想知道关于她的一切。但要真正做到，他觉得自己必须先翻过一道篱笆——或者一堵墙——那是她前任在她周围筑起来的。
 
@@ -114,7 +138,7 @@ modified: "2026-12-05"
 
 ---
 
-> **原句 8:** "“You win this round, French Fries,” he said with a huff, but he was smiling, and she smiled back. His heart jumped.
+> **原句 10:** "“You win this round, French Fries,” he said with a huff, but he was smiling, and she smiled back. His heart jumped.
 >
 > Good thing he was a patient guy."
 
@@ -122,7 +146,7 @@ modified: "2026-12-05"
 
 **关键词**：You win this round / with a huff / smiling / smiled back / His heart jumped / a patient guy
 
-**为什么这样写**：她没有回答，他也没有追到底，只用"这局你赢"把僵局变成游戏。with a huff 是装出来的不服气，but he was smiling 立刻拆穿他；她也笑了回来，说明这一回合虽然没问出答案，关系反而更近了一点。His heart jumped 是全章第三次写他的心跳，前面两次都藏在叙述里，这次单独成句，分量更重。最后一句 a patient guy 既是自嘲，也是给自己的台阶：他决定等。
+**为什么这样写**：她没有回答，他也没有追到底，只用"这局你赢"把僵局变成游戏。with a huff 是装出来的不服气，but he was smiling 立刻拆穿他；她也笑了回来，说明这一回合虽然没问出答案，关系反而更近了一点。His heart jumped 是全章唯一一次直接写他的心跳，前面都藏在动作与独白里，这次单独成句，分量更重。最后一句 a patient guy 既是自嘲，也是给自己的台阶：他决定等。
 
 **读者视角提示**：这一章没有解决"那个男人是谁"，但解决了另一件事——他可以等。作者用一句轻描淡写的自评收尾，把悬念留到 ch05，也把他的耐心立住了。
 
