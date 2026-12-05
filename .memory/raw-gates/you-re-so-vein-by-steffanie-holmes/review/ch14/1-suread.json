@@ -1,0 +1,54 @@
+{
+  "chapter": "ch14",
+  "text": "text/ch14_chapter_14_augustin.txt",
+  "facts": [
+    {
+      "fact": "与他同住、并非他亲生孩子的 Hannah 发消息列出生日购物清单（薯片、Scampi Fries、胡萝卜、Jaffa Jonuts 等），并问他是否卖掉了她的围巾；Augustin 冒雨从市场买齐所有东西，还救了两株 Sambucus nigra。",
+      "anchor": "laden with every item on Hannah’s extensive birthday make-up shopping list",
+      "start": 416,
+      "end": 490
+    },
+    {
+      "fact": "Augustin 发现 Beth 和 Celeste 在他小屋外窥探，Nevermore Coven 已盯上他；他怕她们发现 Hannah，只能让她当晚待在屋里、远离窗户。",
+      "anchor": "I can’t risk them finding out about Hannah, so she has to stay inside tonight",
+      "start": 1335,
+      "end": 1412
+    },
+    {
+      "fact": "Augustin 躲在门廊阴影里偷看 Komal 与 Joe 约会：Joe 自称公司 CEO、CTO、CFO 兼 Chief Guru，推销 BurpeeSurprizz（两个 z）健身应用，还称 Komal 父亲向他保证过她的投入度。",
+      "anchor": "Komal, I am CEO, CTO, CFO and Chief Guru of my company.",
+      "start": 8643,
+      "end": 8698
+    },
+    {
+      "fact": "Augustin 闯进办公室送零食，向 Joe 龇出獠牙；Joe 惊恐逃走，Komal 顺势结束约会，还叫他去隔壁 Beth 店里买蘑菇松饼。",
+      "anchor": "I bare my fangs at a human.",
+      "start": 11569,
+      "end": 11596
+    },
+    {
+      "fact": "Augustin 告诉 Komal 他不是 husker，Sanctus 那晚的爆发是因为 Gideon 不让他进门；Komal 第一次直呼他 Augustin，他承认被她当成杀人犯而感到受伤。",
+      "anchor": "my little outburst at Sanctus had nothing to do with Alyra’s death",
+      "start": 14380,
+      "end": 14446
+    },
+    {
+      "fact": "在 Black Crag，Augustin 向 Reginald 借医学词典，描述心悸、气短、胃翻腾、忧郁与狂喜交替等症状；Gideon 和 Alaric 一致诊断他恋爱了。",
+      "anchor": "Chest palpitations, shortness of breath. Churning stomach.",
+      "start": 18243,
+      "end": 18301
+    },
+    {
+      "fact": "群聊里 Arabella 转达 Gideon 的说法：Augustin 有 Alyra 死亡时的不在场铁证，Nevermore Coven 停止追查他；Komal 连说三遍没有爱上他。",
+      "anchor": "Augustin has an impenetrable alibi for Alyra’s death",
+      "start": 20368,
+      "end": 20420
+    },
+    {
+      "fact": "章末 Komal 列出 Uncurse November 节日的几个点子（地精迁移、闹鬼物品节、失物时装秀、鬼魂猎寻煎饼早餐），随后自己全盘否决，承认毫无头绪。",
+      "anchor": "Oh, who am I kidding? These are all terrible.",
+      "start": 23231,
+      "end": 23276
+    }
+  ]
+}
