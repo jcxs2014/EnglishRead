@@ -15,7 +15,8 @@
 10. ch21 / 「安娜第一次正面质疑他的『为你好』」 / 「安娜又一次正面质疑他的『为你好』」 / ch09「You think I’m that weak...」已是第一次。
 11. ch12 / 「下一章他又会退」 / 「第十四章他又会退」 / 下一章 ch13 是水疗升级；退在 ch14（自认 coward）。
 12. ch18 / 「g stomach tightened」 / 「his stomach tightened」 / 原句「his stomach tightened」。
+13. ch26 词表 / 高级档 over-the-top / 下调至常用档 / check_vocab 判「高级档混入常用词」WARN；调整后 0 FAIL 0 WARN。
 
-候选行：assertion_scan.py 六类共 439 行（① 7 / ② 100 / ③ 247 / ④ 46 / ⑤ 15 / ⑥ 10），①②③⑥全读、④⑤全读；未再发现阻断型新事实错误。
+候选行：assertion_scan.py 六类共 439 行（① 7 / ② 100 / ③ 247 / ④ 46 / ⑤ 15 / ⑥ 10），①②③⑥全读、④⑤全读；未再发现阻断型新事实错误；check_vocab 364 词条 0 FAIL 0 WARN。
 
 T2 断言全扫（T1 12 条阻断自动触发）：439 行六类逐条回 text/；新增阻断 0；T1 清单 12 条全修；修改章 chapter.sh 8/8 rc=0；gate EXIT=0。T3 深审未做（待用户发起）。

@@ -76,7 +76,6 @@ modified: "2026-12-05"
 
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
-| over-the-top | 过头的、夸张的 | We’ve got a tree we cut down ourselves, covered with over-the-top decorations. |
 | officially | 正式地、官方地 | Her eyes popped wide open and he realized he was now officially shouting at the woman he needed to beg to marry him. |
 | enthusiastic | 热情的、热心的 | If I remember, when Pearl invited us around for Thanksgiving you were less than enthusiastic. |
 | frustration | 沮丧、懊恼 | He tugged at his hair, his whole body radiating anxiety, frustration. |
@@ -99,6 +98,7 @@ modified: "2026-12-05"
 | face | 脸 | He sighed again and drew a hand down his face. |
 | mouth | 嘴 | His mouth curved in a smug smile. |
 | turkey | 火鸡 | “So, the turkey.” |
+| over-the-top | 过头的、夸张的 | We’ve got a tree we cut down ourselves, covered with over-the-top decorations. |
 | beautiful set | 漂亮的一套 | It hadn’t just been that he’d given her an easel and a beautiful set of brushes and watercolors. |
 
 ## 一句话总结
