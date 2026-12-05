@@ -1,0 +1,54 @@
+{
+  "chapter": "ch19",
+  "text": "text/ch19_chapter_19_komal.txt",
+  "facts": [
+    {
+      "fact": "Komal 被抱怨吃太多 pakoras 的 Isis 吵醒，闹钟显示 5.15 pm；Isis、Dora、Beth、Maisie 睡在她的睡袋里，Celeste 端来茶杯和派对剩菜。",
+      "anchor": "My alarm clock blinks 5.15 pm.",
+      "start": 746,
+      "end": 776
+    },
+    {
+      "fact": "Komal 回想 Augustin 当众喊出爱她的话，怀疑 His marriage resume was serious?，并想到他两次把她从糟糕约会中救出、在壁橱里安慰她、对 Harish 嫉妒。",
+      "anchor": "His marriage resume was serious?",
+      "start": 2655,
+      "end": 2687
+    },
+    {
+      "fact": "除 Beth 外的朋友们都说 Augustin 显然爱她，Maisie 喊 Finally!；Komal 承认 There might be a spark，并说那只是 A teeny, tiny sparklet.",
+      "anchor": "There might be a spark",
+      "start": 7905,
+      "end": 7927
+    },
+    {
+      "fact": "Reginald 来到 Komal 的小屋门口，说 The Conclave representatives have woken from their dreamless sleep，要带她去 Black Crag。",
+      "anchor": "The Conclave representatives have woken from their dreamless sleep",
+      "start": 8274,
+      "end": 8340
+    },
+    {
+      "fact": "在 Black Crag 起居室，Irene 斜靠在 Alaric 的椅子上，Alaric 和 Gideon 站在壁炉旁，Dante 坐在对面，Kael 站在 Dante 身后；Augustin 藏在壁炉阴影里，不看她。",
+      "anchor": "Irene reclines in Alaric’s chair",
+      "start": 10594,
+      "end": 10626
+    },
+    {
+      "fact": "Dante 说 Conclave 来裁决允许人类与吸血鬼结婚的提案，他们选出的 champion 必须完成三项挑战，第一项是 Dusk Court，并指定 Komal 为 champion。",
+      "anchor": "The first challenge is Dusk Court",
+      "start": 12282,
+      "end": 12315
+    },
+    {
+      "fact": "Augustin 低声反对 She’s human... She can’t be champion.；Irene 说她查过规则、没有条款禁止人类当 champion；Komal 为了朋友 Winnie 接受挑战。",
+      "anchor": "She can’t be champion.",
+      "start": 12654,
+      "end": 12676
+    },
+    {
+      "fact": "Dante 让人把一只盛满暗红色液体的高脚杯放在 Komal 旁边，说 Your challenge is simple, human... Drink.",
+      "anchor": "filled to the brim with a dark crimson liquid",
+      "start": 14262,
+      "end": 14307
+    }
+  ]
+}
