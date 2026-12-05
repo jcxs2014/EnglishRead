@@ -1,0 +1,54 @@
+{
+  "chapter": "ch17",
+  "text": "text/ch17_chapter_17_komal.txt",
+  "facts": [
+    {
+      "fact": "Harish 发消息说 Komal 的母亲邀请他参加启动派对；他自称观鸟爱好者，说来时会从树林直接赶来，想找 Small-headed Flycatcher，并称呼她 future wife。",
+      "anchor": "I can’t wait to meet you, future wife!",
+      "start": 459,
+      "end": 497
+    },
+    {
+      "fact": "Augustin 出现在门口，送她一盆带刺的 Queen of Crimson，说这植物让他想到她；他身后是三位 Conclave 代表。",
+      "anchor": "It’s called Queen of Crimson. It reminded me of you.",
+      "start": 5195,
+      "end": 5247
+    },
+    {
+      "fact": "Augustin 介绍代表：Blood Morrigan 的凯尔特战士 Kael Morrigan、Blood Delassane 的档案女皇 Irene、Blood Medici 的 Dante di Sangro。",
+      "anchor": "Kael Morrigan, Celtic warrior of the Blood Morrigan",
+      "start": 6219,
+      "end": 6270
+    },
+    {
+      "fact": "Dante 吻 Komal 的手并说她闻起来像黑李子、大概尝起来也是；Augustin 挡在她前面说 We will not drink the hostess。",
+      "anchor": "We will not drink the hostess.",
+      "start": 7259,
+      "end": 7289
+    },
+    {
+      "fact": "Kael 先因 Komal 知晓吸血鬼而把剑尖抵住她喉咙，随后又因她提到石圈而挥剑砍来；Augustin 打落剑，Dante 推开 Kael 的手臂，剑锋以一寸之差掠过她的鼻子。",
+      "anchor": "the blade misses my nose by an inch",
+      "start": 9767,
+      "end": 9802
+    },
+    {
+      "fact": "Irene 宣布 Komal 必须和 Augustin 一起完成各宫廷的仪式挑战，并说从来没有人类活下来过。",
+      "anchor": "No human has survived it",
+      "start": 17646,
+      "end": 17670
+    },
+    {
+      "fact": "拍照时姑妈们把两人摆成情侣姿势，Harish 声称 Komal 是他未来妻子；Augustin 说 Councillor Ahuja does not want your company. Or your children，Komal 当众羞辱他后，他留下一句她宁可学死灵术也不会跟他约会便消失。",
+      "anchor": "Councillor Ahuja does not want your company. Or your children.",
+      "start": 28118,
+      "end": 28180
+    },
+    {
+      "fact": "章末 Komal 在雨中发现 Augustin 陪两个外甥 Kiaan 和 Nikhil 玩恐龙游戏、被记者拍摄，怒斥他利用孩子拉同情票；Augustin 说他拒绝相信爱会痛成这样、自己不可能爱她，随即离开，Komal 最后自问 Could I?",
+      "anchor": "I refuse to believe it hurts this much",
+      "start": 35341,
+      "end": 35379
+    }
+  ]
+}
