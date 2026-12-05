@@ -1,0 +1,55 @@
+{
+ "book": "you-re-so-vein-by-steffanie-holmes",
+ "chapter": "ch06",
+ "text": "notes/books/novels/you-re-so-vein-by-steffanie-holmes/text/ch06_chapter_6_komal.txt",
+ "facts": [
+  {
+   "fact": "七点一刻，Komal 才匆匆走进 Nevermore Bookshop 的读书会室，一进门就连声道歉，理由是 Kiaan 把一块乐高塞进了鼻孔。",
+   "anchor": "SORRY, SORRY,” I SAY AS I hurry into the book club room at Nevermore Bookshop at quarter past seven. “Kiaan got a piece of Lego stuck up his nose",
+   "start": 455,
+   "end": 600
+  },
+  {
+   "fact": "Arabella 皱着眉问 Komal 是不是真想当市长，说这份工作尽是文书、坑洼路面和冲着树篱嚷嚷的老人，等于配着不新鲜饼干的炼狱。",
+   "anchor": "Do you even want to be mayor?” Arabella wrinkles her brow. “It’s all paperwork, potholes and pensioners yelling about hedges. It’s purgatory with stale biscuits.",
+   "start": 4840,
+   "end": 5001
+  },
+  {
+   "fact": "Gideon 说自己是送未婚妻来的，之后要上 Black Crag 和 Allie、Augustin 一起喝血、商量对策；说完他俯身吻别 Arabella。",
+   "anchor": "I’m dropping off my ravishing fiancée before joining Allie and Augustin for a glass of blood up at Black Crag. We have strategising to do.” Gideon leans in close to kiss Arabella goodbye.",
+   "start": 6364,
+   "end": 6551
+  },
+  {
+   "fact": "Gideon 不肯说出他和 Augustin 之间那笔安排的细节，说那是 Augustin 的秘密；他只给建议：想赢 Augustin 就需要吸血鬼的选票，揭穿凶手就能轻松取胜。",
+   "anchor": "I’ve never denied that Augustin and I had an arrangement, but the details of that are his secret to reveal.” Gideon straightens. “However, I’ll give you a little of my wisdom for free. If you wish to win against Augustin, you need the vampire vote. And he’s doing a lot of good in the vampire community right now. Your win will come easily if you unmask the husker.",
+   "start": 11368,
+   "end": 11733
+  },
+  {
+   "fact": "Mina 复盘调查：至今有三名被害人——Danny 和 Patrick 两人在村里遇害，两人都曾在 Sanctus Estate 工作；第三名是 Alyra，死在 Sanctus Estate 里。",
+   "anchor": "To recap our investigation so far, we have three victims,” says Mina. “Two humans – Danny and Patrick – who were husked here in the village. Both of them used to work at Sanctus Estate. Our third victim is Alyra, husked to death on Sanctus Estate",
+   "start": 14486,
+   "end": 14732
+  },
+  {
+   "fact": "Beth 说竞选需要一个能围绕它来组织的大而惹眼的活动，并提醒选举不到三周了。",
+   "anchor": "Beth writes this up. “A worthy cause. Now, what else? We need something big and splashy we can organise around. The election is in less than three weeks.",
+   "start": 18377,
+   "end": 18530
+  },
+  {
+   "fact": "Komal 提出做一款村庄应用：带互动地图、公告和日落日历，还可以让吸血鬼在本地商铺的网上下单、由 Thralls 在早上取货，这样他们就不必离开庄园。",
+   "anchor": "What if we went one better and made a local village app? It would include an interactive map of the village with businesses and historical sites highlighted. It would also be useful for announcements and getting people involved in civic affairs. As part of the app, we could build in tools that will be useful for our Upyr residents, like a sunset calendar. Maybe it could even have a shopping function where vampires order online at local businesses, and the Thralls could pick up items in the morning. They wouldn’t have to leave the estate.",
+   "start": 20417,
+   "end": 20960
+  },
+  {
+   "fact": "全章收尾一句：Komal 认定有这些朋友在她这边，Augustin Durant 毫无胜算。",
+   "anchor": "With friends like these in my corner, Augustin Durant doesn’t stand a chance.",
+   "start": 22004,
+   "end": 22081
+  }
+ ]
+}
