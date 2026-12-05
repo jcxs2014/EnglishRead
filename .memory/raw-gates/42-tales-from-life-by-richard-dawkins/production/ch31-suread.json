@@ -1,0 +1,73 @@
+{
+ "book": "42-tales-from-life-by-richard-dawkins",
+ "chapter": "ch31",
+ "text": "notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/text/ch31_30_the_embryo_s_tale.txt",
+ "facts": [
+  {
+   "fact": "本章开头的图不出自《自然界的艺术形态》，而是海克尔《人类演化》（Anthropogenie 英译）1903 年第五版。",
+   "anchor": "The illustration that begins our Tale is not from Art Forms in Nature but from the fifth edition of Haeckel’s treatise on Human Evolution",
+   "start": 126,
+   "end": 263
+  },
+  {
+   "fact": "海克尔想证明早期胚胎极其相似，随发育逐渐分化；图版有 18 种脊椎动物、三个胚胎阶段。",
+   "anchor": "Haeckel’s purpose was to demonstrate that early embryos look extremely alike, and that they diverge progressively as they develop.",
+   "start": 434,
+   "end": 564
+  },
+  {
+   "fact": "海克尔被指（至少有几分道理）偷懒或欺瞒地夸大早期胚胎的相似程度。",
+   "anchor": "Haeckel was accused, with some justification, of (at best) lazily or (at worst) mendaciously exaggerating the effect he was trying to show",
+   "start": 803,
+   "end": 941
+  },
+  {
+   "fact": "海克尔把这当作“生物发生律”的证据：个体发育重演系统发育。",
+   "anchor": "Haeckel saw this as evidence for his so-called biogenetic law: “Ontogeny recapitulates phylogeny”.",
+   "start": 1091,
+   "end": 1189
+  },
+  {
+   "fact": "海克尔的主要对手是“胚胎学之父”冯·贝尔（1792–1876）；他更早指出早期胚胎相似，但认为胚胎像祖先的胚胎，而非祖先的成体。",
+   "anchor": "His main opponent was Karl Ernst von Baer (1792–1876), known as “The father of embryology”.",
+   "start": 1628,
+   "end": 1719
+  },
+  {
+   "fact": "重演说被更灵活的“异时发育”（heterochrony）取代：演化变化来自胚胎发育速率/时序的改变。",
+   "anchor": "It has been replaced by the more flexible notion that evolutionary change comes about through changes in the rate and/or timing of embryonic development",
+   "start": 2072,
+   "end": 2224
+  },
+  {
+   "fact": "生殖系统相对加速叫 progenesis；除生殖外全身发育迟缓叫 neoteny；两者都导致 paedomorphosis（成体保留幼年特征）。",
+   "anchor": "If the reproductive system speeds up relative to the rest of the body, it’s called progenesis. If development is retarded in all systems except reproduction, it’s neoteny.",
+   "start": 2640,
+   "end": 2811
+  },
+  {
+   "fact": "1864 年 34 只活体美西螈从墨西哥运到巴黎，分给两家动物园；Duméril 成功繁殖，两只却变成 Ambystoma 蝾螈。",
+   "anchor": "In 1864, thirty-four live axolotls were shipped from Mexico to Paris and divided among two zoos.",
+   "start": 3205,
+   "end": 3301
+  },
+  {
+   "fact": "成年吉娃娃更像幼狼而非成年狼；家犬普遍有幼态延续，育种者无意中选了 neoteny。",
+   "anchor": "The point is that the adult chihuahua is much more like a juvenile wolf than an adult wolf.",
+   "start": 5597,
+   "end": 5688
+  },
+  {
+   "fact": "人类也是幼态延续：我们的头骨与其他大猿相比，像幼年黑猩猩那样圆顶。",
+   "anchor": "We ourselves are paedomorphic. Our skull, compared to other great apes, is domed like that of a juvenile chimpanzee",
+   "start": 6239,
+   "end": 6354
+  },
+  {
+   "fact": "如果海克尔对，演化变化只能加在胚胎发育末端（影响成体）；加斯唐相反，认为变化常从早期胚胎阶段出发。",
+   "anchor": "If Haeckel was right that embryology is a re-enactment of evolution, it would follow that evolutionary change must be tacked on to the end of embryonic development.",
+   "start": 7218,
+   "end": 7382
+  }
+ ]
+}
