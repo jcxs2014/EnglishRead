@@ -1,0 +1,42 @@
+{
+  "chapter": "ch15",
+  "text": "text/ch15_chapter_15_augustin.txt",
+  "facts": [
+    {
+      "fact": "Augustin 自问是否爱上 Komal，承认她虽是人类、爱她会被禁止并危及两人和 Hannah，但他可能已有一点点爱上她。",
+      "anchor": "She’s also human. Loving her is forbidden.",
+      "start": 346,
+      "end": 388
+    },
+    {
+      "fact": "Hannah 在迷宫花圃除草，指出他每次谈到 Komal 就露出痴汉表情，并说自己已经长大、他可以去和 Komal 约会。",
+      "anchor": "Because you get that sappy look on your face whenever you talk about her.",
+      "start": 2311,
+      "end": 2384
+    },
+    {
+      "fact": "Augustin 回答 Hannah 是他的全世界，不能为约会人类而冒险让她陷入危险。",
+      "anchor": "You’re my whole world.",
+      "start": 3084,
+      "end": 3106
+    },
+    {
+      "fact": "Hannah 反驳：Komal 知道吸血鬼存在却没尖叫逃走，而且 Augustin 和朋友们正要让吸血鬼改变对 Hannah 的看法。",
+      "anchor": "She knows about vampires, and she hasn’t run away screaming",
+      "start": 3539,
+      "end": 3598
+    },
+    {
+      "fact": "Augustin 决定把自己的婚姻简历投给 Komal 的父亲 Chirag Ahuja，让 Chirag 判断他是否适合做女婿；若被丢到一边，Komal 就永远不必知道。",
+      "anchor": "I’ll let Chirag decide if I’m a good fit for his daughter.",
+      "start": 5059,
+      "end": 5117
+    },
+    {
+      "fact": "章末他拿起最爱的钢笔填写简历，自嘲自己最擅长的就是填表。",
+      "anchor": "If there’s one thing I’m good at, it’s filling in forms.",
+      "start": 5237,
+      "end": 5293
+    }
+  ]
+}
