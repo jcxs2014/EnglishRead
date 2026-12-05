@@ -1,0 +1,55 @@
+{
+ "book": "and-so-it-begins-by-tk-eldridge",
+ "chapter": "ch09",
+ "text": "notes/books/novels/and-so-it-begins-by-tk-eldridge/text/ch09_chapter_9.txt",
+ "facts": [
+  {
+   "fact": "阿什顿不愿让英爱两国大使馆知道他的事，同意到学院与乔会面",
+   "anchor": "he agreed to meet at the Institute",
+   "start": 464,
+   "end": 498
+  },
+  {
+   "fact": "乔直接问阿什顿关于 Apex 财团——华盛顿一家所谓的智库",
+   "anchor": "Tell me what you know about the Apex Consortium, a supposed think tank in DC",
+   "start": 2699,
+   "end": 2775
+  },
+  {
+   "fact": "阿什顿承认 Orion 与 SIN 类似：表面智库，实为情报机构前台",
+   "anchor": "Orion is a bit like your SIN",
+   "start": 3839,
+   "end": 3867
+  },
+  {
+   "fact": "Orion 隶属国家情报总监办公室",
+   "anchor": "under the aegis of the Office of the Director of National Intelligence",
+   "start": 4025,
+   "end": 4095
+  },
+  {
+   "fact": "阿什顿说 Apex 煽动愤怒、仇恨、不信任，最重要的是恐惧",
+   "anchor": "They foment anger, hatred, distrust, but most of all fear.",
+   "start": 4990,
+   "end": 5048
+  },
+  {
+   "fact": "阿什顿为晚宴上的无礼正式道歉，承认那些借口只是借口",
+   "anchor": "I’m sorry I was such an asshole at the dinner",
+   "start": 6380,
+   "end": 6425
+  },
+  {
+   "fact": "叙述说 SIN 从 1901 年的小实验成长为遍布全球的组织",
+   "anchor": "SIN had grown from that little experiment in 1901",
+   "start": 7937,
+   "end": 7986
+  },
+  {
+   "fact": "乔相信 SIN 能应付 Apex，怀尔德医生会为此骄傲",
+   "anchor": "Dr. Theophilus Wilder would be proud.",
+   "start": 8354,
+   "end": 8391
+  }
+ ]
+}
