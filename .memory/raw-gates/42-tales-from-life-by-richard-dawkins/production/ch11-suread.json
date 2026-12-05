@@ -1,0 +1,43 @@
+{
+ "book": "42-tales-from-life-by-richard-dawkins",
+ "chapter": "ch11",
+ "text": "notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/text/ch11_10_the_trilobite_s_tale.txt",
+ "facts": [
+  {
+   "fact": "海克尔这幅图版题为 Aspidonia，是他自造的词，已不再是动物学上独立的类群。",
+   "anchor": "Haeckel’s illustration is labelled Aspidonia, his own coining.",
+   "start": 61,
+   "end": 123
+  },
+  {
+   "fact": "图中还放了现存的鲎（Limulus），它不再被视为残存的三叶虫，而与蜘蛛远缘。",
+   "anchor": "Haeckel included Limulus, the still living horseshoe “crab”",
+   "start": 315,
+   "end": 374
+  },
+  {
+   "fact": "图中上下中部是板足鲎（eurypterids），巨型海蝎，最大体长可达 2.5 米。",
+   "anchor": "The largest of them reached 2.5 metres in length",
+   "start": 688,
+   "end": 736
+  },
+  {
+   "fact": "三叶虫与板足鲎都在二叠纪末的“大死亡”中灭绝，那次灭绝的起因至今没有定论，与 2 亿年后恐龙末期的陨石撞击不同。",
+   "anchor": "Nobody knows with confidence exactly what caused The Great Dying",
+   "start": 1039,
+   "end": 1103
+  },
+  {
+   "fact": "三叶虫头后的体节彼此相似，但越往尾部越有明显的大小梯度；环节动物则是各节大小相近。",
+   "anchor": "In trilobites the segments behind the head are in most respects similar to each other",
+   "start": 1514,
+   "end": 1599
+  },
+  {
+   "fact": "这种线性缩小在胚胎学家看来只是一个简单的化学梯度，但这只是稳妥的猜测，无法验证。",
+   "anchor": "In the terms of an embryologist, it’s a simple chemical gradient.",
+   "start": 2023,
+   "end": 2088
+  }
+ ]
+}
