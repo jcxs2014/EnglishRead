@@ -40,7 +40,7 @@ modified: "2026-12-05"
 **中文理解**：「你会忘掉关于网络的一切，只记得它是一所高效、声誉良好的教育机构。你会忘掉我，忘掉我们之间的一切。还有，布莱克？你永远不能再对女人或孩子动手。如果你失控动手，你就会失明。」
 **关键词**：forget everything、an efficient and highly regarded educational facility、forget me、never strike out、a woman or child、struck blind
 **为什么这样写**：三重命令层层递进：先抹掉组织，再抹掉私情，最后加一道行为禁令。前两项是清场，第三项是惩罚兼保护——她把「不许再犯」写进他的身体，而不是指望他记住教训。
-**读者视角提示**：这是乔第一次把「魅惑」用于私怨。她保留了他对学院的「良好印象」，等于给组织留了一个无害的旧熟人；而「struck blind」的咒，说明她的权力可以越过记忆，直接改写后果。
+**读者视角提示**：这是乔第一次对亲近的人使用魅惑。她保留了他对学院的「良好印象」，等于给组织留了一个无害的旧熟人；而「struck blind」的咒，说明她的权力可以越过记忆，直接改写后果。
 
 > **原句 5:** "Did a part of her regret not going out with Lisa and Aisha? Not really. This, to her, was the ultimate luxury. A cup of good tea, a pleasant environment, and a well-written story were, for Jo, the idea of a wonderful evening."
 

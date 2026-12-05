@@ -26,14 +26,14 @@ modified: "2026-12-05"
 **中文理解**：私人车厢是她偏好的出行方式，所以当医生和助手邀请她同去波士顿哈佛时，她答应了，并提议用她叔叔的车厢。事实上，那就是她的车厢——因为如今她叔叔只存在于纸面上。
 **关键词**：private rail car、Harvard、her uncle’s rail car、only existed on paper
 **为什么这样写**：先让所有权绕一个弯：表面是「叔叔的车厢」，真相是「她的车厢」，最后一句才把弯拉直。"only existed on paper" 是轻描淡写的惊悚——一个只活在文件里的叔叔，暗示身份可以伪造，也暗示这个人已经被处理掉。
-**读者视角提示**：这句话是全章最冷的一笔，却用最平的陈述句写出。记住「纸面上的叔叔」，第三章会解释他去了哪里。
+**读者视角提示**：这句话是全章最冷的一笔，却用最平的陈述句写出。记住「纸面上的叔叔」，ch03 会解释他去了哪里。
 
 > **原句 3:** "The whole arrangement was highly unusual all around. Dr. Wilder was a witch, as was Edison, and Jo was a vampire. One of their other assistants was a wolf shifter who had stayed behind to handle the doctor’s classes while they traveled."
 
 **中文理解**：这整套安排在任何意义上都极不寻常。怀尔德医生是女巫，爱迪生也是，而乔是吸血鬼。他们另一位助手是狼形者，留在家里代医生上课。
 **关键词**：arrangement、witch、vampire、wolf shifter、stayed behind
 **为什么这样写**：用「极不寻常」先定调，再用三个身份短句逐一落钉：女巫、女巫、吸血鬼；最后补一个缺席的狼形者，把三人的小团体扩到第四个成员。身份不是被解释出来的，而是被清点出来的，像点名一样干脆。
-**读者视角提示**：四种物种里，只有狼形者没上车——缺席本身就是信息，说明这个团体还有第四个人。也注意「助手」与「客人」的称呼：乔在这个团体里的位置尚未命名。
+**读者视角提示**：三种物种里，只有狼形者没上车——缺席本身就是信息，说明这个团体还有第四个人。也注意「助手」与「客人」的称呼：乔在这个团体里的位置尚未命名。
 
 > **原句 4:** "“Perhaps we need to simply take a page from Scotland Yard, and do it ourselves,” Jo said. Everyone went silent as they thought about her statement, then Wilder slowly started to smile. “When we stop in DC, how about we make it a short stay?”"
 

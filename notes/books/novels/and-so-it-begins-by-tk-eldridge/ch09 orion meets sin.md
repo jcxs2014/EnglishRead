@@ -26,7 +26,7 @@ modified: "2026-12-05"
 **中文理解**：「别跟我装傻，伦诺克斯。这屋里智商高的人不止你一个。告诉我你都知道 Apex 财团的什么——华盛顿那家所谓的智库。」
 **关键词**：Don’t play stupid、Lennox、a high IQ、the Apex Consortium、a supposed think tank in DC
 **为什么这样写**：乔不铺垫，直接掀桌：先禁止对方装傻，再提醒他自己也不笨，最后点名 Apex。三句话从态度到能力再到问题，步步紧逼；「supposed」一词尤其刻薄——她不信那家智库的表面身份。
-**读者视角提示**：这是乔第一次在对话里占据上风。注意她叫他「Lennox」而不是「Your Grace」：称呼一换，高低位就换了。
+**读者视角提示**：这是乔第一次在正式会谈里压住他。注意她叫他「Lennox」而不是「Your Grace」：称呼一换，高低位就换了。
 
 > **原句 3:** "“Orion is a bit like your SIN,” Ash replied. “We look like a think tank, and we do do a lot of research and policy work, but we’re also a front for our own intelligence agency that works under the aegis of the Office of the Director of National Intelligence.”"
 
@@ -46,7 +46,7 @@ modified: "2026-12-05"
 
 **中文理解**：「另外，不管这值多少，我为晚宴上那么混蛋道歉。我可以找借口——说我太累、压力大、担心队里某个人，但那只是借口。借口不能让它变成对的。」
 **关键词**：for what it’s worth、I’m sorry、such an asshole at the dinner、make excuses、overtired and stressed、an excuse、doesn’t make it right
-**为什么这样写**：道歉的结构是「先认错，再自己拆掉借口」：他本可以把压力当理由，却当场把理由判成借口。最后一句「doesn’t make it right」堵死了所有辩解，也让这次道歉比上一章的威胁更像一个成年人的话。
+**为什么这样写**：道歉的结构是「先认错，再自己拆掉借口」：他本可以把压力当理由，却当场把理由判成借口。最后一句「doesn’t make it right」堵死了所有辩解，也让这次道歉比 ch07 的威胁更像一个成年人的话。
 **读者视角提示**：这是阿什顿第一次真正低头。注意他没有要求乔也道歉——他很清楚她不会，也不该；这份克制是他的人物转折点。
 
 > **原句 6:** "SIN had grown from that little experiment in 1901 to an organization with branches around the world, able to police their own kind and assist various governments when situations called for it. Somehow, though, Jo had a feeling that Apex, if that’s who was truly behind all of this, would be an adversary that would take all of their best efforts, and then some. Either way, she was sure SIN was up to the task – and Dr. Theophilus Wilder would be proud."
@@ -54,7 +54,7 @@ modified: "2026-12-05"
 **中文理解**：SIN 从 1901 年那个小实验，长成了一个在世界各地设有分支、能够管束同类、并在需要时协助各国政府的组织。然而不知为何，乔有一种感觉：如果这一切真是 Apex 所为，那将是一个需要他们全力以赴、甚至还不够的对手。无论如何，她相信 SIN 担得起这个任务——而西奥菲勒斯·怀尔德医生会为此骄傲。
 **关键词**：that little experiment、branches around the world、police their own kind、assist various governments、an adversary、all of their best efforts、up to the task、Dr. Theophilus Wilder would be proud
 **为什么这样写**：结尾把镜头从两个人拉回整个组织：从小实验到全球分支，SIN 的履历被压缩成一句。接着用「and then some」承认对手可能更强，最后以怀尔德的骄傲收束——既是传承，也是给自己打气。
-**读者视角提示**：注意这段的语气：不是胜券在握，而是「知道很难，但仍然要上」。怀尔德的名字在章末出现，把乔的个人决断接回第一章的起点。
+**读者视角提示**：注意这段的语气：不是胜券在握，而是「知道很难，但仍然要上」。怀尔德的名字在章末出现，把乔的个人决断接回 ch01 的起点。
 
 ## 本章词汇
 

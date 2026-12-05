@@ -7,7 +7,7 @@ modified: "2026-12-05"
 
 ## 本章导航
 - **一句话概括**：2001 年的学院园，乔以「乔琳·怀尔德」的身份主持董事会，接待军方与情报官布莱克·斯蒂尔；第二天早晨 9·11 发生，S.I.N. 与联邦机构的合作已成定局。
-- **情感弧线位置**：时间跃进近六十年，完成组织从宅邸到学院、从地方到全国化的过渡；乔与布莱克握手时的异样，为第五章的感情线埋种。
+- **情感弧线位置**：时间跃进近六十年，完成组织从宅邸到学院、从地方到全国化的过渡；乔与布莱克握手时的异样，为 ch05 的感情线埋种。
 - **Tropes 兑现/反转**：兑现 immortal leader、institutional legacy；反转是「与政府合作」并非谈成，而是被 9·11 强行决定。
 - **人物弧线**：乔：从怀旧的管理者，到在触碰中动摇、又迅速把注意力压回职责的领导者；怀尔德以画像与遗产的形式退场；布莱克：带着请求而来，留下一个未解的身体反应。
 - **叙事手法**：先给人物小传式背景（年龄、改名、助手），再切入会议现场；对话在「四物种」与「情报共享」两条线上交织；结尾用 8:46 的时间戳完成历史定格。
@@ -19,7 +19,7 @@ modified: "2026-12-05"
 **中文理解**：西奥菲勒斯·怀尔德医生以一百八十二岁的高龄去世。学院主厅里挂着一幅他的肖像，由诺曼·洛克威尔绘制。
 **关键词**：Dr. Theophilus Wilder、one hundred and eighty-two、a portrait of him、Norman Rockwell、the main hall of the Institute
 **为什么这样写**：怀尔德的退场只用两句话：一个岁数，一幅画。没有死亡场面，也没有哀悼，只有「学院」这个机构把他保存下来；洛克威尔的名字则把这位女巫嵌进美国通俗文化的记忆里，暗示组织已经进入主流视野。
-**读者视角提示**：第一章还在车厢里谈建组织的医生，这一章已经成了墙上的画。时间跨度不靠旁白说明，靠一幅肖像完成。
+**读者视角提示**：ch01 还在车厢里谈建组织的医生，这一章已经成了墙上的画。时间跨度不靠旁白说明，靠一幅肖像完成。
 
 > **原句 2:** "She’d picked her last name to honor Dr. Wilder – and her first name in a moment of snark and whimsy, after the Dolly Parton song. As far as Jo was concerned, Dolly’s Jolene character was a badass and she liked the feeling of power the name gave her."
 
@@ -46,7 +46,7 @@ modified: "2026-12-05"
 
 **中文理解**：布莱克的手碰到她时，乔倒吸了一口气，随即对他微笑。「别告诉将军，但我们大概会帮你们——按我们的条件。明天我给你电话。」
 **关键词**：drew in a sharp breath、the touch of his hand、smiled at Blake、on our terms、I’ll call you tomorrow
-**为什么这样写**：身体反应先于决定：一个吸气，一个微笑，然后才是条件。乔把「帮忙」说成既定事实，却把方式牢牢抓在手里——「on our terms」是整句话的重心，也是她一贯的行事方式。
+**为什么这样写**：身体反应先于决定：一个吸气，一个微笑，然后才是条件。乔把「帮忙」说成大概率的事，却把方式牢牢抓在手里——「on our terms」是整句话的重心，也是她一贯的行事方式。
 **读者视角提示**：这个「sharp breath」没有解释。它既可能是心动，也可能是别的感应；本章只留下反应，不给答案，答案要到后面几章才落地。
 
 > **原句 6:** "The decision, however, was made for them the next morning when the first plane flew into the World Trade Center on September 11, 2001 at 8:46am Eastern Time. There was no further discussion – the Supernatural Intelligence Network would be working with various US agencies from that moment forward."
