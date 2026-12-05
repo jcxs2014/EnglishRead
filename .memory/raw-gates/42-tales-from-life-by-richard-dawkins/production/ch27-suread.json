@@ -1,0 +1,85 @@
+{
+ "book": "42-tales-from-life-by-richard-dawkins",
+ "chapter": "ch27",
+ "text": "notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/text/ch27_26_the_old_oak_tree_s_tale.txt",
+ "facts": [
+  {
+   "fact": "海克尔大概是最早把整个生命画成分枝树的人；本章图是一棵扭曲的橡树，横线代表阶梯，从矿物到人，人在顶端。",
+   "anchor": "Ernst Haeckel was, I think, the first to draw the pedigree of the whole of life as a branching tree",
+   "start": 86,
+   "end": 185
+  },
+  {
+   "fact": "“sub-primate mammals”（亚灵长类哺乳动物）这种说法是侮辱；韦氏词典把它定义为“不是灵长类的哺乳动物”，那为什么不直接说 non-primate？",
+   "anchor": "You’ll sometimes see the phrase “sub-primate mammals”. It’s an outrage.",
+   "start": 1062,
+   "end": 1133
+  },
+  {
+   "fact": "不存在“演化阶梯”，没有能把现存动物排高低的梯子；这是个神话。",
+   "anchor": "But there is no “evolutionary scale”, no ladder on which living animals can be ranked. It’s a myth.",
+   "start": 1663,
+   "end": 1762
+  },
+  {
+   "fact": "想给动物排高低的人，通常把至少四种标准混在一起：原始/先进、简单/复杂、聪明程度、与人的相似程度。",
+   "anchor": "People who think you can rank animals on some kind of ladder, a dimension of “lower” versus “higher”, usually have in mind a messy confusion between at least four different criteria",
+   "start": 1765,
+   "end": 1946
+  },
+  {
+   "fact": "“原始”的严格定义是“像祖先”；说海绵比龙虾原始，意思是共同祖先更像海绵而不是龙虾。",
+   "anchor": "It means “resembling ancestors”.",
+   "start": 2386,
+   "end": 2418
+  },
+  {
+   "fact": "人与肺鱼最近共同祖先生活在泥盆纪，它更像肺鱼而不是人，所以说肺鱼更原始；Tiktaalik 是相关化石。",
+   "anchor": "The most recent shared ancestor of a human and a lungfish lived in the Devonian period.",
+   "start": 3269,
+   "end": 3356
+  },
+  {
+   "fact": "复杂度的“写书测试”：同样详细写龙虾与 bongololo（齐切瓦语的马陆），龙虾的书更长，因为它的体节几乎各不相同，而马陆的体节大量重复。",
+   "anchor": "We write a book describing the lobster, and another book describing the bongololo.",
+   "start": 5434,
+   "end": 5516
+  },
+  {
+   "fact": "马的脚比人的脚简单，但人的脚更原始（保留五趾）；简单与原始不必相关。",
+   "anchor": "A horse’s foot is simpler than a human foot, but the human foot is more primitive.",
+   "start": 7140,
+   "end": 7222
+  },
+  {
+   "fact": "在特定窄用途下可以沿某个维度排名，但要说明维度与测量、知道维度间不相关、不能给所有物种排名（兔 vs 鹦鹉）、同一动物不同部位可能排名不同。",
+   "anchor": "For particular narrow purposes, you can legitimately rank species along any of those three dimensions",
+   "start": 8619,
+   "end": 8720
+  },
+  {
+   "fact": "第四个标准是“与人的相似程度”：把人类当顶峰，是势利的阶梯神话。",
+   "anchor": "There’s a fourth criterion that people sometimes vaguely have in mind when they talk of “higher” animals.",
+   "start": 9291,
+   "end": 9396
+  },
+  {
+   "fact": "1907 年 Wilson 把海绵强行挤过丝质细筛，细胞散成浑云，后在海水里重新聚成小团，最终 reconstitute 出活海绵。",
+   "anchor": "In 1907, an American biologist called Henry Van Peters Wilson forcibly pushed a sponge through a fine sieve made of silk.",
+   "start": 11084,
+   "end": 11205
+  },
+  {
+   "fact": "作者区分：反对的是给同时代动物排高低；祖先到后代的演化常常是进步的（红皇后军备竞赛、复杂器官），海克尔这一点是对的。",
+   "anchor": "I think a very good case can be made that evolution from ancestor to descendant is very often progressive",
+   "start": 12119,
+   "end": 12224
+  },
+  {
+   "fact": "但比较现代动物时，给它们排高低要受本章所有限制；作者诚恳建议：别这么做。",
+   "anchor": "My earnest advice is, don’t do it.",
+   "start": 14080,
+   "end": 14114
+  }
+ ]
+}
