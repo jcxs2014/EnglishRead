@@ -1,0 +1,48 @@
+{
+  "chapter": "ch08",
+  "text": "text/ch08_chapter_8_augustin.txt",
+  "facts": [
+    {
+      "fact": "Augustin 敲下法槌结束议会，压掉了 Komal 的十一月解咒节庆提案，因为社区大厅十五分钟后要交给 Naughty Knitting Club。",
+      "anchor": "we have to vacate the community hall in fifteen minutes",
+      "start": 518,
+      "end": 573
+    },
+    {
+      "fact": "Augustin 把 Komal 引进文具柜密谈，说柜上施了咒，里面说的话外面听不到，因为议会里只有 Komal 知道他是吸血鬼。",
+      "anchor": "Because no one else on the council knows what I am",
+      "start": 3035,
+      "end": 3085
+    },
+    {
+      "fact": "Augustin 要 Komal 退出市长选举，称这场选举牵涉的事远超她所知。",
+      "anchor": "I need you to drop out of the mayoral race",
+      "start": 6421,
+      "end": 6463
+    },
+    {
+      "fact": "他透露三位 Conclave 代表下周抵达，表面谈修改吸血鬼与人类性关系法律，实为调查 Sanctus Estate。",
+      "anchor": "three representatives of the Conclave to visit the village",
+      "start": 7761,
+      "end": 7819
+    },
+    {
+      "fact": "Komal 拒绝退选，坚持作为旅游委员会主席与唯一知情的议员参与接待和谈判。",
+      "anchor": "I insist on being involved",
+      "start": 12494,
+      "end": 12520
+    },
+    {
+      "fact": "两人发现门打不开，Augustin 判断是 Councillor McDougal 以为他们已离开而锁了柜门。",
+      "anchor": "Councillor McDougal must have locked the cupboard",
+      "start": 13114,
+      "end": 13163
+    },
+    {
+      "fact": "章末柜内灯泡熄灭，二人被锁在黑暗中，悬念收束。",
+      "anchor": "the dim bulb above our heads goes out",
+      "start": 13261,
+      "end": 13298
+    }
+  ]
+}
