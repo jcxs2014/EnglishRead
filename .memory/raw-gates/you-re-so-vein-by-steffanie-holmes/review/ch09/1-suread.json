@@ -1,0 +1,48 @@
+{
+  "chapter": "ch09",
+  "text": "text/ch09_chapter_9_komal.txt",
+  "facts": [
+    {
+      "fact": "Mamma 发消息说 Rishi 觉得约会很愉快，会在村政厅外等她，还强调 Rishi 有自己的 segway。",
+      "anchor": "Did you know that he has his own segway",
+      "start": 190,
+      "end": 229
+    },
+    {
+      "fact": "Komal 被锁在文具柜里、陷入黑暗恐惧；Augustin 说她摔门时切断了他与门咒的连接，无法解咒。",
+      "anchor": "What human is afraid of the sun moving below the horizon",
+      "start": 2639,
+      "end": 2695
+    },
+    {
+      "fact": "Augustin 为安抚她讲身世：他在孤儿院长大，Durants 夫妇向 Dusk Court 申请生养儿子获批，他 36 岁时接受 Kiss 成为他们的儿子。",
+      "anchor": "I was thirty-six when their application was approved",
+      "start": 9397,
+      "end": 9449
+    },
+    {
+      "fact": "他又说受 Kiss 一百年后母亲想要一个女儿（他的妹妹），打算把法庭 Thrall Isabelle 变成吸血鬼，仪式出错，三人全部死亡。",
+      "anchor": "something went wrong, and all three of them died",
+      "start": 10706,
+      "end": 10754
+    },
+    {
+      "fact": "Augustin 转了一圈把整扇门踢飞，门砸在桌上碎裂，Komal 爬出柜子来到光亮处。",
+      "anchor": "the whole door flies off",
+      "start": 11875,
+      "end": 11899
+    },
+    {
+      "fact": "Komal 逃回父母后花园里带轮子的小屋：这房子是父母在 Preeti 离开出轨丈夫后买给她的，当时 twins 还是婴儿。",
+      "anchor": "My parents bought the tiny home on wheels for Preeti",
+      "start": 13486,
+      "end": 13538
+    },
+    {
+      "fact": "群聊里 Arabella 因 Gideon 安排 Conclave 来访却不告诉她而暴怒（她是共同投资人），并警告代表们要 Komal 完成仪式后才会听她陈述。",
+      "anchor": "until you complete their rituals",
+      "start": 18685,
+      "end": 18717
+    }
+  ]
+}
