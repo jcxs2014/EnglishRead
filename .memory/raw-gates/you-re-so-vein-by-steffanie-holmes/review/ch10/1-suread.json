@@ -1,0 +1,54 @@
+{
+  "chapter": "ch10",
+  "text": "text/ch10_chapter_10_komal.txt",
+  "facts": [
+    {
+      "fact": "Augustin 到医院找 Papa 在他退出市长竞选的文书上签字，好让 Komal 正式参选；他说自己不会在议会表格上撒谎。",
+      "anchor": "his mayoral withdrawal paperwork so you can officially enter the race",
+      "start": 1518,
+      "end": 1587
+    },
+    {
+      "fact": "他带了一瓶血，解释 Conclave 来访的压力和 Komal 的存在让他不适，且忙得没去惯常的献血俱乐部。",
+      "anchor": "too busy to get to my usual feeding club",
+      "start": 2122,
+      "end": 2162
+    },
+    {
+      "fact": "Papa 坚持要去 Social Night，Augustin 用魔法让花束不断增殖遮住护士站，Komal 推着轮椅把 Papa 偷运出医院。",
+      "anchor": "These flowers seem to be exploding",
+      "start": 6666,
+      "end": 6700
+    },
+    {
+      "fact": "开车回家时 Papa 三周来第一次呼吸到新鲜空气，快活大笑。",
+      "anchor": "as he tastes fresh air for the first time in three weeks",
+      "start": 7960,
+      "end": 8016
+    },
+    {
+      "fact": "Mamma 邀请 Augustin 留下拉票；Sunita Auntie 的相亲名片印着 Komal 的英国皇家空军毕业照和简历，她说家里还有五盒。",
+      "anchor": "Half of matchmaking is in the marketing",
+      "start": 15732,
+      "end": 15771
+    },
+    {
+      "fact": "Papa 点名要 Komal 与 Augustin 跳宝莱坞舞曲 Jashn-E-Bahaara，Augustin 动作笨拙、转圈时撞到自己的鼻子，亲戚们却喝彩，Mamma 宣布 Augustin 获胜。",
+      "anchor": "Augustin attempts another spin and smacks himself in the nose",
+      "start": 28469,
+      "end": 28530
+    },
+    {
+      "fact": "Augustin 捂着肚子说不舒服先行离开，Komal 讥讽吸血鬼不是不会生病吗。",
+      "anchor": "He slips out the gate without answering, disappearing into the night",
+      "start": 30105,
+      "end": 30173
+    },
+    {
+      "fact": "章末 Sepulchrr App 公告：Sanctus 的 Brimstone 将办竞选假面舞会，三位 Conclave 贵宾出席，面具强制。",
+      "anchor": "campaign masquerade at Brimstone",
+      "start": 30543,
+      "end": 30575
+    }
+  ]
+}
