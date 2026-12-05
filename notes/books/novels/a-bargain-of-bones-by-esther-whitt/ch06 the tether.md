@@ -68,7 +68,7 @@ modified: "2026-12-05"
 **中文理解**：不是“不管代价”。你会知道代价是什么。然后你再决定。过来。
 **关键词**：Not whatever it costs、know what it costs、Then you'll decide、Come
 **为什么这样写**：四个短句把“同意”从一句口号改成一道程序：先告知，再决定。Marleaux 不接受模糊的献身，因为这正是教团的做法——让人在不知道代价的情况下宣誓。她要求的是有信息的同意，这是她与教团的根本区别。
-**读者视角提示**：全书后面每一次她说“你可以拒绝”，都可以回到这一句。这是她给 Seraphina 的第一件东西：不是救命，是知情。
+**读者视角提示**：后面每一次她给出选择，都可以回到这一句。这是她给 Seraphina 的第一件东西：不是救命，是知情。
 
 > **原句 9:** "irreversible without death of one party. severance requires one soul to absorb fatal rupture. do not attempt."
 
@@ -82,7 +82,7 @@ modified: "2026-12-05"
 **中文理解**：一旦封上，你就无法退出。不是如果你后来恨我。不是如果教团抓走我、你被切断反而更好。不是如果一年后你找到摆脱那把剑的办法、不再需要我。契约会保持。如果你想破它，我们中有一个会死，而我不会告诉你哪一个，因为我不知道。
 **关键词**：will not be able to leave it、Not if、The bond will hold
 **为什么这样写**：三个“Not if”把未来的三种反悔逐条堵死，包括最体面的一种（不再需要她）。这是把“永远”写成法律条款，而不是情话；最后一句“我不知道哪一个”保留了不确定性，使契约既绝对又不可预测。
-**读者视角提示**：注意这三个“如果”其实就是后面剧情的三个方向：恨、教团、痊愈。作者在这里提前把结局的几种可能摆上桌。
+**读者视角提示**：注意这三个“如果”预演了后面剧情的三种压力方向：恨、教团、痊愈。作者在这里提前把结局的几种可能摆上桌。
 
 > **原句 11:** "Not salvation. Nobody was offering me that. Just the one door left with a handle on my side."
 

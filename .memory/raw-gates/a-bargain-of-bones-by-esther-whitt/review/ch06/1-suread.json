@@ -1,0 +1,55 @@
+{
+ "book": "a-bargain-of-bones-by-esther-whitt",
+ "chapter": "ch06",
+ "text": "notes/books/novels/a-bargain-of-bones-by-esther-whitt/text/ch06_6_seraphina.txt",
+ "facts": [
+  {
+   "fact": "骑士叙述者一夜未带剑，醒来时手先摸向腰间空处，随后抓桌上的黄铜墨水瓶当武器。",
+   "anchor": "the empty place at my hip first",
+   "start": 47,
+   "end": 78
+  },
+  {
+   "fact": "玛尔洛说绿外套骷髅是奥西安，替她看守宅子；他一小时前听见叙述者上楼，等着问他是否要早餐。",
+   "anchor": "That’s Ossian. He keeps the house",
+   "start": 3108,
+   "end": 3141
+  },
+  {
+   "fact": "奥西安葬在墓中四十余年，玛尔洛坐在墓石旁问他记不记得名字，他试了三次才说出；他起身已十年，每年亲手在册子上记明这是自己的选择。",
+   "anchor": "For forty-odd years. I sat by the stone",
+   "start": 7949,
+   "end": 7988
+  },
+  {
+   "fact": "玛尔洛墙上红字记下该仪式：两魂共存、永久、需双方之血与心口铭文、手工闭合成环，三次记录中两次存活。",
+   "anchor": "survival of ritual: two of three",
+   "start": 15017,
+   "end": 15049
+  },
+  {
+   "fact": "墙上深色字为玛尔洛九年前所写：除一方死亡外不可逆，解除需要一个灵魂吸收致命断裂，并标勿试。",
+   "anchor": "severance requires one soul to absorb",
+   "start": 15255,
+   "end": 15292
+  },
+  {
+   "fact": "玛尔洛有七份解除永久绑定的记录：五人死亡、两人仍被绑定，无人活着分开。",
+   "anchor": "seven records of people trying",
+   "start": 15752,
+   "end": 15782
+  },
+  {
+   "fact": "另一方案邻近绑定需两人同处此室九十天才定型；叙述者想到佩特拉春天满十八岁，且Rook若在此期破门，两人都无法动手。",
+   "anchor": "Ninety days inside this room, both of us",
+   "start": 18173,
+   "end": 18213
+  },
+  {
+   "fact": "叙述者通过掌心进入玛尔洛的感知：她十年来独自听见雾中上百亡魂的呼声，如今不再独自。",
+   "anchor": "Ten years. Alone in that.",
+   "start": 28388,
+   "end": 28413
+  }
+ ]
+}

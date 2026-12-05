@@ -1,0 +1,55 @@
+{
+ "book": "a-bargain-of-bones-by-esther-whitt",
+ "chapter": "ch05",
+ "text": "notes/books/novels/a-bargain-of-bones-by-esther-whitt/text/ch05_5_seraphina.txt",
+ "facts": [
+  {
+   "fact": "叙述者（女骑士）四天前离开 Valdenmere 大道，随身带着剑和 Alvin 给的方向，身后没有任何命令。",
+   "anchor": "Four days ago I had stepped off",
+   "start": 1648,
+   "end": 1679
+  },
+  {
+   "fact": "Marleaux 说另外三个能持刀近活人心脏的人里，最近的一个在西边四十天路程、围墙线以内，她无法抵达。",
+   "anchor": "The nearest is forty days west",
+   "start": 5189,
+   "end": 5219
+  },
+  {
+   "fact": "Marleaux 说她十年来一直在收殓骑士修会的死者，墙上图表就是他们的记录。",
+   "anchor": "the dead of your Order for ten years",
+   "start": 9543,
+   "end": 9579
+  },
+  {
+   "fact": "Marleaux 说左锁骨的破日烙印是她二十岁时被烙上的，起因远轻于她现在给出的条件。",
+   "anchor": "They burned that into me at twenty",
+   "start": 10776,
+   "end": 10810
+  },
+  {
+   "fact": "Marleaux 说第二种印记要求双方在固定结界内待满九十天，任一方越界结就会撕裂。",
+   "anchor": "fixed warded perimeter for ninety days",
+   "start": 6328,
+   "end": 6366
+  },
+  {
+   "fact": "她在厨房看到铜锅、花和面包时心脏停跳，数到两拍后心跳猛烈恢复。",
+   "anchor": "My chest stopped.",
+   "start": 16518,
+   "end": 16535
+  },
+  {
+   "fact": "她缝左袖口时右臂骤然痉挛，骨针脱手弹落地板缝，她跪地找遍也没找到。",
+   "anchor": "The needle left my fingers",
+   "start": 21828,
+   "end": 21854
+  },
+  {
+   "fact": "结尾一个穿长外套、戴帽、看不见脸的身影站在房间唯一出口的门口。",
+   "anchor": "stood in the only door out of the room",
+   "start": 25926,
+   "end": 25964
+  }
+ ]
+}

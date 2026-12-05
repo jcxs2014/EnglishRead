@@ -1,0 +1,55 @@
+{
+ "book": "a-bargain-of-bones-by-esther-whitt",
+ "chapter": "ch04",
+ "text": "notes/books/novels/a-bargain-of-bones-by-esther-whitt/text/ch04_4_seraphina.txt",
+ "facts": [
+  {
+   "fact": "主角越过里程碑石后进入荒原，脚下地面变平，空气既无雨味也无积水腐臭，吸入后不在胸腔里发热。",
+   "anchor": "the ground changed under me",
+   "start": 49,
+   "end": 76
+  },
+  {
+   "fact": "羊皮纸写明向东三日的路程，而主角只剩三天的硬面包、一皮袋水和一条还能用的手臂。",
+   "anchor": "Three days east, the parchment said.",
+   "start": 1133,
+   "end": 1169
+  },
+  {
+   "fact": "布莱克伍德说主角在午夜稍后面朝下倒在她门前草地里，心率约为应有的一半，是守门亡灵 Warden 把她抱进来的。",
+   "anchor": "The Warden brought you in.",
+   "start": 14692,
+   "end": 14718
+  },
+  {
+   "fact": "布莱克伍德说 Warden 是空壳，里面没有人的意志，它只会把倒地者抱进来、放下、再回岗。",
+   "anchor": "He is hollow. No one is in him.",
+   "start": 15003,
+   "end": 15034
+  },
+  {
+   "fact": "布莱克伍德判定主角只剩六个月，若不再拔剑或可略久，再拔则更短，因为伤痕已越过肘部且心跳已开始停摆。",
+   "anchor": "You have six months.",
+   "start": 23687,
+   "end": 23707
+  },
+  {
+   "fact": "布莱克伍德在 Veilhome 住了十年，听过许多死于同一伤痕的黎明之刃骑士，他们死后只重复一句：我不知道自己给出的是什么。",
+   "anchor": "I have spent ten years in this place",
+   "start": 21802,
+   "end": 21838
+  },
+  {
+   "fact": "布莱克伍德说荒原上没有别人能当另一半，死灵绑定的对象就是她自己，代价是两人共享痛感与方位，一人死另一人只剩数小时。",
+   "anchor": "It would be me.",
+   "start": 29118,
+   "end": 29133
+  },
+  {
+   "fact": "章末主角手里握着不字却始终没说出来，以沉默接受了在自己与布莱克伍德两人心口刻下绑定。",
+   "anchor": "I kept waiting to hear myself say no.",
+   "start": 30211,
+   "end": 30248
+  }
+ ]
+}

@@ -33,7 +33,7 @@ modified: "2026-12-05"
 **中文理解**：她在给我留出空间。我知道那是什么。我给刚被告知外科医生发现什么的士兵做过同样的事。
 **关键词**：giving me the room、I knew what that was、the surgeon found
 **为什么这样写**：Marleaux 不说话、只拨火，被翻译成一种她熟悉的职业动作：告诉病人坏消息后留出沉默。这一句同时完成两件事——让读者看出 Marleaux 的体贴，也让 Seraphina 承认自己懂这种体贴，于是她无法把对方简化成异端。
-**读者视角提示**：接下来她说“那比逼我更难受”。沉默在这里是一种压力，因为没有人可反抗。
+**读者视角提示**：接下来她想“那比逼我更难受”。沉默在这里是一种压力，因为没有人可反抗。
 
 > **原句 4:** "There are three others I would let near a living heart with a knife, for lesser work than this. None I can reach. The nearest is forty days west, inside the wardline, where you can’t go. The other two I haven’t heard from in a year, and I don’t send living people after silence. And none of them could hold this against a martyr-blade."
 
@@ -102,7 +102,7 @@ modified: "2026-12-05"
 
 **中文理解**：我的双手自己背到身后，左手腕扣进右拳，右拳松着，因为手指已经握不紧；双脚自动分开到与肩同宽，脊背挺直。军人的立正。Sister Agathe 在十一岁那年把我们摆成这个姿势，我一生都用它来接命令。
 **关键词**：went behind my back on their own、fingers wouldn't close hard、Soldier's rest、receive every order
-**为什么这样写**：她走向 Marleaux 准备开口时，身体自动进入接受命令的姿势——这是全章最残酷的反讽：她要做的是人生第一个自主决定，身体却摆出服从的队形。手指握不紧的细节同时提醒读者：这个“立正”已经残缺。
+**为什么这样写**：她走向 Marleaux 准备开口时，身体自动进入接受命令的姿势——这是全章最残酷的反讽：她要做的是一次真正的自主选择，身体却摆出服从的队形。手指握不紧的细节同时提醒读者：这个“立正”已经残缺。
 **读者视角提示**：注意“on their own”：她的自主决定是由一套训练出来的动作完成的。作者不解决这个矛盾，只把它摆出来。
 
 > **原句 14:** "Tall. Clothed. It slid out of the dark of the corridor without hurry and stood directly in the arch, and the grey light from the windows reached it and showed me a long coat and a hat and nothing of the face beneath."

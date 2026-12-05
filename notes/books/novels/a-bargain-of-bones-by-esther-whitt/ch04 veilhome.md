@@ -26,7 +26,7 @@ modified: "2026-12-05"
 **中文理解**：皮下的热从谷仓之后变了。它不再待在手臂里。它在移动。我每心跳一次，热就朝肩头爬上一指宽，停在那里；下一跳又把它推得更远；我数了一阵子，后来数丢了。
 **关键词**：It moved、a finger's width、lost the count
 **为什么这样写**：把“恶化”写成可计量的位移：每一拍一指宽，读者能算出她离锁骨还有多远。数着数着“lost the count”才是真正的恐怖——不是痛，是连计量它的能力都在失去；而她唯一的应对手段，向来就是计量。
-**读者视角提示**：注意这一句把心跳变成计时器。第一章她用心跳数自己的恐惧，这一章心跳在数她的死期。
+**读者视角提示**：注意这一句把心跳变成计时器。前一章她只能感到心跳漏掉一拍，这一章心跳在数她的死期。
 
 > **原句 3:** "One moment the fog stood in front of me, all of it, and the next the right side of the world was simply gone, a wall of grey that was not fog. I stopped and turned my whole head to find the ground again and the grey turned with me."
 
@@ -54,7 +54,7 @@ modified: "2026-12-05"
 **中文理解**：握柄从她手指下溜走。她的手落回自己大腿上，就那样搁着。那些死人的手臂把我从地上抬起来，全部重量——背包、剑、还有右臂那截死沉——它们里面没有一丝我能感觉到的用力；我的头抵着一副胸甲，上面只有铁锈和湿羊毛的味道，别的什么都没有。
 **关键词**：slid out from under、lay there、the dead arms lifted me、nothing else
 **为什么这样写**：拔剑失败没有被写成戏剧性的挣扎，而是“滑走”和“搁着”——两个被动的动词，把九年的训练一笔勾销。抱起她的亡者没有腐臭、没有呼吸、没有用力，只有铁锈和湿羊毛；这份“干净”比腐烂更不祥，因为它说明这具身体里已经没有可腐败的东西。
-**读者视角提示**：她被自己发誓要消灭的东西抱着走。这个画面在全书后面会反复被提起——救她的第一双手，属于一具尸体。
+**读者视角提示**：她被自己发誓要消灭的东西抱着走。这个画面在章内会被 Marleaux 补一句“是 Warden 把你抱进来的”——救她的第一双手，属于一具尸体。
 
 > **原句 7:** "A pale face. Pale enough that the hearth-light sat on the skin of it without warming it. She was wiping black ink from her fingers, one finger at a time, and her eyes never left my face while she did it."
 
@@ -89,7 +89,7 @@ modified: "2026-12-05"
 **中文理解**：他们那样写，是为了让你每天都说一遍；你说一遍，通道就在你体内坐得更顺一点。誓词让火保持安静，好让剑能干净地取走它。那不是信仰。那是维护。
 **关键词**：say it every day、sits a little more easily、the vow holds the fire still、maintenance
 **为什么这样写**：全章最致命的一段：不是揭穿教义是假的，而是揭穿教义的功能——誓词是一道让容器更顺从的工序。叙述让她每天早晨在冷石板上念的句子，在这里被翻译成保养手册的一行；maintenance 这个平庸的词，比任何亵渎都更彻底地取消了神圣。
-**读者视角提示**：注意 she 用的动词：holds still（按住不动）。誓词不是点燃信仰，是压住火，方便抽取。回看第一章她缠伤时念的祷词，味道会完全不同。
+**读者视角提示**：注意她用的动词：holds still（按住不动）。誓词不是点燃信仰，是压住火，方便抽取。回看第一章她缠伤时念的祷词，味道会完全不同。
 
 > **原句 12:** "They stand in the fog out there in their grey cloaks and they say one thing, over and over, and it is always the same thing, in every tongue, from every century the Order has existed." She let a breath pass, and for the length of it her jaw set. "I did not know what I was giving. That is what they say.""
 
