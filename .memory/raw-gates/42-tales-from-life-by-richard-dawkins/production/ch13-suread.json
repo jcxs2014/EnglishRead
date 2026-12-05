@@ -1,0 +1,61 @@
+{
+ "book": "42-tales-from-life-by-richard-dawkins",
+ "chapter": "ch13",
+ "text": "notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/text/ch13_12_the_starfish_s_tale.txt",
+ "facts": [
+  {
+   "fact": "Dawkins 在 2001 年为一本汇集牛津教师谈 tutorial 的短文集撰稿。",
+   "anchor": "In 2001, I contributed to a short book in which a number of Oxford dons reflected on The Oxford Tutorial.",
+   "start": 72,
+   "end": 177
+  },
+  {
+   "fact": "Dawkins 说明自己刻意选了一个初见之下冷僻的题目：海星液压系统。",
+   "anchor": "I deliberately chose a very obscure and recondite tutorial subject – as it might appear at first sight – the starfish hydraulic system",
+   "start": 302,
+   "end": 436
+  },
+  {
+   "fact": "海星没有血管，也没有循环系统。",
+   "anchor": "Starfish don’t have blood vessels or a circulatory system.",
+   "start": 827,
+   "end": 885
+  },
+  {
+   "fact": "海水从海星背面一个叫筛板（madreporite）的孔进入体内管道。",
+   "anchor": "Sea water enters via a hole in the upper surface of the starfish called the madreporite.",
+   "start": 4793,
+   "end": 4881
+  },
+  {
+   "fact": "关于管足协调的第一种理论压低中枢神经系统的作用。",
+   "anchor": "The first theory downplays the role of the central nervous system.",
+   "start": 6528,
+   "end": 6594
+  },
+  {
+   "fact": "von Frisch 的学生 Martin Lindauer 记录了一次蜂群未能达成共识的场合。",
+   "anchor": "Martin Lindauer, a former pupil of von Frisch, described a remarkable occasion where no consensus was reached.",
+   "start": 11834,
+   "end": 11944
+  },
+  {
+   "fact": "GA Kerkut 在 1953 年一篇论文中试图解决两种理论的分歧。",
+   "anchor": "In a careful paper of 1953, GA Kerkut attempted to resolve the disagreement.",
+   "start": 15179,
+   "end": 15255
+  },
+  {
+   "fact": "Kerkut 的结论是：若海星算有脑，那它就有五个。",
+   "anchor": "If a starfish can be said to have a brain at all, it has five!",
+   "start": 17970,
+   "end": 18032
+  },
+  {
+   "fact": "海星（以及推测所有棘皮动物）全身都表达头部 hox 基因。",
+   "anchor": "Starfish (and presumably all echinoderms) have head hox genes expressed all over the body.",
+   "start": 20732,
+   "end": 20822
+  }
+ ]
+}
