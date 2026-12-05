@@ -1,0 +1,55 @@
+{
+ "book": "42-tales-from-life-by-richard-dawkins",
+ "chapter": "ch05",
+ "text": "notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/text/ch05_4_the_antelope_s_tale.txt",
+ "facts": [
+  {
+   "fact": "美洲人称 pronghorn 为 antelope，但文本说它不是真正的 antelope、也不是 deer，而与 giraffe 关系更近",
+   "anchor": "is not a real antelope, and not a deer, but is more related",
+   "start": 367,
+   "end": 426
+  },
+  {
+   "fact": "达尔文把性选择定义为同性成员之间争夺接近异性的机会，实际中几乎总是雄性之间的竞争",
+   "anchor": "competition among the members of the same sex for access",
+   "start": 1073,
+   "end": 1129
+  },
+  {
+   "fact": "白尾鹿雌鹿偏爱大角，道金斯推测因为角的大小标示年龄与身体状况",
+   "anchor": "who admire large antlers, perhaps because antler size signifies age and condition",
+   "start": 2373,
+   "end": 2454
+  },
+  {
+   "fact": "大角羊以足以击碎人类头骨的力道正面相撞，冲刺间隙只是摆好姿势等下一次对撞",
+   "anchor": "clash headto head with such force as might crack a human skull",
+   "start": 3231,
+   "end": 3293
+  },
+  {
+   "fact": "在 Maynard Smith 的 ESS 框架下，谋杀不是稳定策略，受控报复才是",
+   "anchor": "Controlled retaliation is an ESS.",
+   "start": 5027,
+   "end": 5060
+  },
+  {
+   "fact": "D'Arcy Thompson 在邓迪大学任自然历史教授三十二年，随后在圣安德鲁斯任同一职位三十一年",
+   "anchor": "at the University of Dundee for thirty-two years",
+   "start": 5827,
+   "end": 5875
+  },
+  {
+   "fact": "羚羊角不是犀牛角那种毛发固结的实心块，而是包着骨芯的中空管",
+   "anchor": "they are hollow tubes around a bony core",
+   "start": 8439,
+   "end": 8479
+  },
+  {
+   "fact": "鹿角每年脱落，在每个繁殖季（rut）重新长出，外面覆盖有血供的 velvet",
+   "anchor": "They are shed annually and regrown for each breeding season, the “rut”",
+   "start": 9625,
+   "end": 9695
+  }
+ ]
+}
