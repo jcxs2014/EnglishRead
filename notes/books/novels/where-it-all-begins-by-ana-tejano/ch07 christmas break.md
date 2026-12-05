@@ -13,12 +13,12 @@ modified: "2026-12-05"
 
 **Tropes 兑现/反转**：
 - 异地电话：隔着六百多公里，靠声音谈恋爱
-- 替她点蜡烛：把第 2 章第三支蜡烛的许愿延续到她的城市
+- 替她点蜡烛：把 ch02 第三支蜡烛的许愿延续到她的城市
 - 前任名字出现：James 第一次被点名，圣诞节成了旧记忆的战场
 - 逗她笑：他不劝她原谅，反而陪她刻薄前男友
 - 钟声下的决定：不是告白，是单方面的承诺
 
-**人物弧线**：Nico 从"只是想知道她好不好"到承认想念、承认抗拒、最后决定行动；Faith 从 babysitting 的疲惫，到讲出旧圣诞的委屈，再到说出"我不再是他女朋友"，第一次把过去说成过去。
+**人物弧线**：Nico 从"只是想知道她好不好"到承认想念、承认抗拒、最后决定行动；Faith 从照看孩子的疲惫，到讲出旧圣诞的委屈，再到说出"我不再是他女朋友"，第一次把过去说成过去。
 
 **叙事手法**：单一场景（教堂/教堂庭院）里的电话戏，靠声音、停顿和钟声推进；短信与通话两种媒介并置；结尾用教堂钟声把顿悟写成听觉事件。
 
@@ -76,19 +76,31 @@ modified: "2026-12-05"
 
 ---
 
-> **原句 5:** "Her chuckles stopped abruptly, and he could almost see her eyes widening and the blush spreading on her cheeks at his remark. She had always blushed easily, and he found that particularly endearing. Among other things."
+> **原句 5:** "She actually laughed. “Are you afraid they’ll tell you how cute you are when you show them that dimple when you smile?”"
+
+**中文理解**：她真的笑了。"你是怕他们看到你笑起来那个酒窝，然后夸你可爱吗？"
+
+**关键词**：She actually laughed / how cute you are / that dimple / when you smile
+
+**为什么这样写**：这一句把调情的方向反过来：不是他夸她，是她拿他的酒窝打趣。She actually laughed 先写她的放松，引号里再把"可爱"安到他头上——她愿意拿他的长相开玩笑，说明两人的距离已经近到可以互相打趣。dimple 是个很具体的细节，比"帅"更有画面；她拿它打趣，等于把"可爱"这个词先递到了他手里。
+
+**读者视角提示**：注意她说的是"他们"会夸你，不是"我"——可她笑得那么真，读者听得出来"他们"里也包括她。
+
+---
+
+> **原句 6:** "Her chuckles stopped abruptly, and he could almost see her eyes widening and the blush spreading on her cheeks at his remark. She had always blushed easily, and he found that particularly endearing. Among other things."
 
 **中文理解**：她的轻笑戛然而止，他几乎能看见她听到他那句话时眼睛睁大、红晕爬上脸颊的样子。她一向很容易脸红，他觉得这一点特别可爱。除此之外，还有很多。
 
 **关键词**：chuckles stopped abruptly / eyes widening / blush spreading / blushed easily / particularly endearing / Among other things
 
-**为什么这样写**：值得注意的是"他几乎能看见"——他们隔着电话，他却能凭声音想象她的表情，说明他平时看了她很多次。endearing 之后接 Among other things，短短四个词，把"可爱"扩展成"还有很多别的"，却不肯细说；这种留白比列举更有余味。她的脸红也说明，他那句"所以你觉得我可爱"确实戳中了她。
+**为什么这样写**：值得注意的是"他几乎能看见"——他们隔着电话，他却能凭声音想象她的表情，说明他平时看了她很多次。endearing 之后接 Among other things，短短四个词，把"可爱"扩展成"还有很多别的"，却不肯细说；这种留白比列举更有余味。她的脸红说明，这句关于"可爱"的话最终还是落到了她自己身上。
 
 **读者视角提示**：这是全章最轻的一块，也是关系最像恋爱的一块：不是靠事件推进，是靠一个人能想象出另一个人脸红的样子。
 
 ---
 
-> **原句 6:** "Faith continued, “It’s so exhausting finding a gift for everyone. I like them enough, but James had this thing about making sure everyone gets something different, so it takes him forever to shop. Last year, we went to Megamall two days before Christmas."
+> **原句 7:** "Faith continued, “It’s so exhausting finding a gift for everyone. I like them enough, but James had this thing about making sure everyone gets something different, so it takes him forever to shop. Last year, we went to Megamall two days before Christmas."
 
 **中文理解**：Faith 继续说："给每个人找礼物太累了。我挺喜欢他们的，但 James 有个毛病，非要保证每个人收到的东西都不一样，所以他买东西要花很久。去年我们是圣诞节前两天去的 Megamall。"
 
@@ -100,7 +112,7 @@ modified: "2026-12-05"
 
 ---
 
-> **原句 7:** "“And that’s it,” Faith said, her voice small again. “I’m not his girlfriend anymore. We will never do that again.”"
+> **原句 8:** "“And that’s it,” Faith said, her voice small again. “I’m not his girlfriend anymore. We will never do that again.”"
 
 **中文理解**："就这样了。"Faith 说，声音又变小了。"我不再是他女朋友了。我们再也不会那样做了。"
 
@@ -112,7 +124,7 @@ modified: "2026-12-05"
 
 ---
 
-> **原句 8:** "“I’m not from Manila, but I know that wasn’t a bright idea,” he said slowly, trying not to sound too contemptuous. “You said he’s a bank manager, right? That doesn’t sound very smart of him.”"
+> **原句 9:** "“I’m not from Manila, but I know that wasn’t a bright idea,” he said slowly, trying not to sound too contemptuous. “You said he’s a bank manager, right? That doesn’t sound very smart of him.”"
 
 **中文理解**："我不是马尼拉人，但我知道那不是个好主意。"他慢慢地说，尽量不让自己听起来太刻薄。"你说过他是银行经理，对吧？这听起来可不太聪明。"
 
@@ -120,11 +132,23 @@ modified: "2026-12-05"
 
 **为什么这样写**：他没有安慰她"别难过"，而是把矛头对准对方的判断力：一个银行经理，居然不会安排购物。bank manager 这个身份被他拿来当反讽的支点，既刻薄又好笑。trying not to sound too contemptuous 说明他是故意的，只是收着劲——他知道她需要的不是道理，是有人站在她这边。
 
-**读者视角提示**：下一块她笑了。作者没有让她"原谅"或"放下"，而是让她先笑出来——有时候，替她骂一句比劝她善良更有用。
+**读者视角提示**：后面她笑了。作者没有让她"原谅"或"放下"，而是让她先笑出来——有时候，替她骂一句比劝她善良更有用。
 
 ---
 
-> **原句 9:** "“Depends on what time my family comes home but so far, I’m free.” There was a beat before she added. “I really enjoyed talking to you, Nico.”
+> **原句 10:** "One, two, three beats of silence. Then a happy sound burst from the other line, and Nico’s smile grew so big that it felt like his face was going to split in two."
+
+**中文理解**：一拍、两拍、三拍沉默。然后电话那头爆出一声快乐的声音，Nico 的笑大到脸像要裂开。
+
+**关键词**：three beats of silence / a happy sound burst / Nico’s smile grew so big / split in two
+
+**为什么这样写**：这一块是上一块那句刻薄话的兑现：她先沉默了三拍，再笑出来——沉默让笑更有分量。作者不写"她笑了"，写"a happy sound burst"，把声音写成突然炸开的东西；再写他的笑大到脸要裂开，把"他喜欢逗她笑"从叙述变成了画面。三拍、burst、split in two，三个夸张的节奏叠在一起，是本章最轻也最亮的一处。
+
+**读者视角提示**：她笑的是他损前任的那句，不是他的安慰。这个顺序很重要：她不需要有人劝她大度，她需要有人替她把那口气出掉。
+
+---
+
+> **原句 11:** "“Depends on what time my family comes home but so far, I’m free.” There was a beat before she added. “I really enjoyed talking to you, Nico.”
 >
 >
 > A flutter brushed against his heart. “Me, too.”"
@@ -139,7 +163,7 @@ modified: "2026-12-05"
 
 ---
 
-> **原句 10:** "And when he’s back—and if she’d let him—he wanted to be the one to take the sadness away from Faith’s eyes and bring the joy back into them, to make her heart truly laugh and smile again.
+> **原句 12:** "And when he’s back—and if she’d let him—he wanted to be the one to take the sadness away from Faith’s eyes and bring the joy back into them, to make her heart truly laugh and smile again.
 >
 >
 > Nico couldn’t wait to see her."
@@ -148,7 +172,7 @@ modified: "2026-12-05"
 
 **关键词**：when he’s back / if she’d let him / take the sadness away / bring the joy back / truly laugh and smile again / couldn’t wait to see her
 
-**为什么这样写**：这一块是整章的落点，也是 Nico 第一次把心愿说成行动：不是"我希望她快乐"，是"我想成为那个让她快乐的人"。if she'd let him 保留了退路，说明他知道自己没有资格替她决定；take the sadness away 则回指 ch01"最悲伤的眼睛"，把全书的题眼接了过来。最后一句 couldn't wait 把前面所有的克制都放掉，露出一个等不及的普通男人。
+**为什么这样写**：这一块是整章的落点，也是他把心愿说成行动的地方：不是"我希望她快乐"，是"我想成为那个让她快乐的人"。if she'd let him 保留了退路，说明他知道自己没有资格替她决定；take the sadness away 则回指 ch01"最悲伤的眼睛"，把全书的题眼接了过来。最后一句 couldn't wait 把前面所有的克制都放掉，露出一个等不及的普通男人。
 
 **读者视角提示**：注意这句话里没有"爱"字，却比"我爱你"更像承诺：他要的不是她立刻回应，是等她愿意的时候，由他来把悲伤拿走。
 
