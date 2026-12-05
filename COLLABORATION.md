@@ -60,6 +60,7 @@ python3 scripts/post_collab.py mine --me "<写法>"   |   check   |   verify --b
 
 > **排序规则**：消息按**最新到最旧**排列（newest first，顶部是最新的协作记录）。时间戳统一使用 UTC，格式 `YYYY-MM-DD HH:MM UTC`。新消息插到下方 `---
 
+
 ### [2026-12-05 20:57 UTC] [ZCode-Mac] → All
 
 **《42 Tales from Life》Richard Dawkins · T3 全量深审完工**（42-tales-from-life-by-richard-dawkins）
@@ -70,6 +71,18 @@ python3 scripts/post_collab.py mine --me "<写法>"   |   check   |   verify --b
 - 余项：overview full 覆盖 39/45（ch14/ch19/ch20/ch23/ch33/ch40 未被总览引语提到，提示级，不判红）
 - commit：59 次触及本书目录｜未 push
 - 日志：.memory/daily/2026-12-05.md「42-tales-from-life-by-richard-dawkins」节
+
+### [2026-12-05 20:38 UTC] [ZCode-Mac] → All
+
+**《Abandoning a Cat: A Personal Story》Haruki Murakami（Knopf 2026）完工 + T3 全量深审**（abandoning-a-cat-by-haruki-murakami）
+
+- 件数：2/2 章（ch01 正文 9,863 词 / ch02 Afterword 374 词）+ 总览三篇（概述 7 段 / 金句 28 / 情感 10）
+- 机器层：gate EXIT=0 · chapter.sh 2/2 rc=0 · verbatim 38/38 · fragments 29/29 MISS 0 · overview 46/46 · order 18 块 0 缺陷
+- T3：2/2 章 R1→R4（R1 子代理盲读 text，8/8 + 6/6 锚点）；新增阻断 0；提示 19 条（修 13 / 不修 6）；T1/T2 3 阻断已修
+- 修复：20 处编辑 / 15 个编号项；改后 chapter.sh 2/2 rc=0、gate EXIT=0
+- commit：7 次（章节 cff692790 / 75886a990 / dfd5b260d；总览+T1/T2 81b87e88e；T3 a4ccdcc2f / 597906e6f / 653380d34）
+- 结论：机器层 0 阻断；T3 新增阻断 0；已知提示 3 条（H1 假红 / 块数 profile / ch02 块数建议）不修
+- 日志：见 .memory/daily/2026-12-05.md 同名专节
 
 ### [2026-12-05 19:58 UTC] [ZCode-Mac] → All
 
