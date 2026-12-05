@@ -1,0 +1,55 @@
+{
+ "book": "you-re-so-vein-by-steffanie-holmes",
+ "chapter": "ch43",
+ "text": "notes/books/novels/you-re-so-vein-by-steffanie-holmes/text/ch43_chapter_43_augustin.txt",
+ "facts": [
+  {
+   "fact": "她告诉他：想过了明天的选举，她打算退选。",
+   "anchor": "I’ve been thinking about the election tomorrow. I’m going to pull out of the race.",
+   "start": 1359,
+   "end": 1441
+  },
+  {
+   "fact": "他回她：不行，因为退选的是他。",
+   "anchor": "No, you’re not. Because I’m pulling out.",
+   "start": 1446,
+   "end": 1486
+  },
+  {
+   "fact": "他反对她退选，说她付出了那么多、应用很出色，村子需要像她这样有奇趣的人。",
+   "anchor": "You worked so hard. The app is brilliant. The village needs someone like you, someone with whimsy.",
+   "start": 2397,
+   "end": 2495
+  },
+  {
+   "fact": "她提议交给命运；他说命运待他不厚，她笑着反驳：命运把他带到 Argleton，让他撞上她。",
+   "anchor": "Fate set you on a path to collide with me.",
+   "start": 2770,
+   "end": 2812
+  },
+  {
+   "fact": "她定下约定：无论世界怎么对他们、无论之后来的是谁，他们都站在一起——他、她、Hannah。",
+   "anchor": "no matter who or what comes after us, we stand together. You, me and Hannah.",
+   "start": 3322,
+   "end": 3398
+  },
+  {
+   "fact": "他心里发酸：这个了不起、勇敢、不可思议的女人心里有他们的一席之地——这念头像久违的太阳把他照暖。",
+   "anchor": "The thought that this remarkable, brave, impossible woman has a place in her heart for us",
+   "start": 3683,
+   "end": 3772
+  },
+  {
+   "fact": "袭击发生后 Hannah 坚持跟他一起去：他脸上有一道大划痕，她认定「你需要我的保护」。",
+   "anchor": "you’ve got a big scratch down your cheek. I’m going with you. You need my protection.",
+   "start": 7689,
+   "end": 7774
+  },
+  {
+   "fact": "他认出袭击者的机器是 di Sangro Siphon——也就是说，袭击者就是那个 husker，而他是下一个目标。",
+   "anchor": "That machine was a di Sangro Siphon. Which means my attacker is the husker, and I’m their next victim.",
+   "start": 9137,
+   "end": 9239
+  }
+ ]
+}
