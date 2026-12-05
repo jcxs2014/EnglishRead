@@ -1,0 +1,55 @@
+{
+ "book": "abandoning-a-cat-by-haruki-murakami",
+ "chapter": "ch01",
+ "text": "notes/books/non-fiction/abandoning-a-cat-by-haruki-murakami/text/ch01_abandoning_a_cat.txt",
+ "facts": [
+  {
+   "fact": "父子骑车把一只母猫丢到 Koroen 海滩，回家发现猫已先到家、摇着尾巴喵叫迎接",
+   "anchor": "the cat we’d just abandoned was there, greeting us with a friendly meow",
+   "start": 2305,
+   "end": 2376
+  },
+  {
+   "fact": "父亲每天早饭前会在家中佛坛菩萨像前闭眼诵经很久",
+   "anchor": "before breakfast, he would sit for a long time in front of the butsudan shrine",
+   "start": 3350,
+   "end": 3428
+  },
+  {
+   "fact": "幼年村上问父亲为谁祈祷，父亲答是为战争死难者——日本战友与中国敌人",
+   "anchor": "it was for those who had died in the war",
+   "start": 4482,
+   "end": 4522
+  },
+  {
+   "fact": "祖父 Benshiki 于 1958-08-25 台风天在京都山科京阪京津线无人道口被火车撞死，享年七十",
+   "anchor": "he was struck by a train while crossing the tracks of the Keihan Keishin Line",
+   "start": 6252,
+   "end": 6329
+  },
+  {
+   "fact": "父亲作为 16 运输联队二等兵于 1938-10-03 从宇品港乘运输船出发，10-06 抵上海",
+   "anchor": "boarded a troop transport in Ujina Harbor on October 3, 1938, and arrived in Shanghai on October 6",
+   "start": 19711,
+   "end": 19809
+  },
+  {
+   "fact": "父亲讲述部队处决一名中国战俘，这次处决用的是日本刀斩首",
+   "anchor": "for this particular execution a Japanese sword was used",
+   "start": 26053,
+   "end": 26108
+  },
+  {
+   "fact": "父亲于 1941-11-30 退役，距珍珠港事件只有八天",
+   "anchor": "on November 30, 1941, my father was released from military service",
+   "start": 34330,
+   "end": 34396
+  },
+  {
+   "fact": "父亲 2008 年 8 月在京都西阵医院去世，享年九十",
+   "anchor": "he died, in August 2008, at the age of ninety",
+   "start": 18796,
+   "end": 18841
+  }
+ ]
+}
