@@ -1,0 +1,67 @@
+{
+ "book": "42-tales-from-life-by-richard-dawkins",
+ "chapter": "ch10",
+ "text": "notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/text/ch10_9_the_worm_s_tale.txt",
+ "facts": [
+  {
+   "fact": "林奈建立「vermes」这一范畴，把一切细长、无脊柱的动物都收进去。",
+   "anchor": "erected “vermes” (Latin for worms) to embrace anything long and thin and lacking a backbone",
+   "start": 281,
+   "end": 372
+  },
+  {
+   "fact": "海克尔认为环节动物是节肢动物的祖先；这个错误一直延续到作者 1960 年代的本科周记。",
+   "anchor": "Haeckel thought annelid worms were ancestral to arthropods, a common error that lasted long enough to pepper my weekly essays",
+   "start": 2236,
+   "end": 2361
+  },
+  {
+   "fact": "环节动物的担轮幼虫与软体动物的同名幼虫几乎无法区分，这本应让人怀疑海克尔的结论。",
+   "anchor": "which are all but indistinguishable from the identically named trochophore larvae of molluscs",
+   "start": 2543,
+   "end": 2636
+  },
+  {
+   "fact": "蛇的骨架至少有上百节椎骨，有些物种有数百节。",
+   "anchor": "There are at least a hundred vertebrae, and several hundred in some species.",
+   "start": 4247,
+   "end": 4323
+  },
+  {
+   "fact": "蚯蚓有五对充当心脏的血管，被谨慎地称为「假心」。",
+   "anchor": "an earthworm has five pairs of hearts, sometimes cautiously called “pseudohearts”",
+   "start": 6090,
+   "end": 6171
+  },
+  {
+   "fact": "帕洛洛虫生活在萨摩亚、汤加、斐济等南太平洋岛屿的珊瑚礁。",
+   "anchor": "lives on reefs around Samoa, Tonga, Fiji and other islands of the south Pacific",
+   "start": 7982,
+   "end": 8061
+  },
+  {
+   "fact": "作者把叙述交给 1854 年萨摩亚传教士 Gill 牧师的一封信。",
+   "anchor": "let me hand over to an 1854 letter by the Rev. Mr Gill, missionary on Samoa",
+   "start": 8176,
+   "end": 8251
+  },
+  {
+   "fact": "帕洛洛虫长出可脱落的尾部 epitoke，长度与前段 atoke 相当。",
+   "anchor": "It develops a detachable rear end called the epitoke, about the same length as the front end (the atoke).",
+   "start": 9726,
+   "end": 9831
+  },
+  {
+   "fact": "作者 1989 年造出「Evolution of Evolvability」这一说法。",
+   "anchor": "when I coined the phrase “Evolution of Evolvability” in 1989",
+   "start": 10851,
+   "end": 10911
+  },
+  {
+   "fact": "朱利安·赫胥黎 1957 年造出 clade 一词，取自希腊语的「树枝」。",
+   "anchor": "Julian Huxley coined it in 1957: clade, from the Greek for “branch”",
+   "start": 12917,
+   "end": 12984
+  }
+ ]
+}
