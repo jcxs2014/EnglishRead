@@ -1,0 +1,67 @@
+{
+ "book": "a-bargain-of-bones-by-esther-whitt",
+ "chapter": "ch02",
+ "text": "notes/books/novels/a-bargain-of-bones-by-esther-whitt/text/ch02_2_seraphina.txt",
+ "facts": [
+  {
+   "fact": "1. 她下射击踏板时故意用左手扣住剑鞘，好让别人不去看发抖的右手",
+   "anchor": "nobody would look at the other one",
+   "start": 397,
+   "end": 431
+  },
+  {
+   "fact": "2. 她还没开口，报告就被书记写在石板上；九年“报告先于身体”的顺序被制度抢走",
+   "anchor": "chalked on a slate while I was still on the ladder",
+   "start": 3299,
+   "end": 3349
+  },
+  {
+   "fact": "3. Confessor 用黄铜尺逐段丈量她的烧伤，由书记记入账本",
+   "anchor": "He was measuring how much of me was gone",
+   "start": 7678,
+   "end": 7718
+  },
+  {
+   "fact": "4. 缠完绷带后她想把手臂要回来：不是“光的”，是她自己的",
+   "anchor": "I wanted my arm back. My own arm. Not the Light's. Mine.",
+   "start": 11483,
+   "end": 11539
+  },
+  {
+   "fact": "5. 账本判定她 functional，于是她被调往东边的 Valdenmere chapterhouse",
+   "anchor": "the ledger said serve",
+   "start": 12496,
+   "end": 12517
+  },
+  {
+   "fact": "6. 行军途中她的心跳停了一拍，随即右半视野全黑，她躲进路沟",
+   "anchor": "One beat missing",
+   "start": 14387,
+   "end": 14403
+  },
+  {
+   "fact": "7. Alvin 在废祠里告诉她教团在 Consumed Grace 上撒谎：灼伤会一路走到心脏",
+   "anchor": "The Order is lying about the Consumed Grace",
+   "start": 20652,
+   "end": 20695
+  },
+  {
+   "fact": "8. Alvin 说 Petra 已被选中接她的剑，教团在为“她之后”做准备",
+   "anchor": "They've already picked her, Seraphina",
+   "start": 22647,
+   "end": 22684
+  },
+  {
+   "fact": "9. Alvin 交给她一张密码路线，指向 Wastes 里被开除教籍的 Necromancer Marleaux Blackwood",
+   "anchor": "Marleaux Blackwood",
+   "start": 23342,
+   "end": 23360
+  },
+  {
+   "fact": "10. 她最终从 Valdenmere 公路上迈下去，走进荆棘",
+   "anchor": "and the briar closed over me",
+   "start": 29432,
+   "end": 29460
+  }
+ ]
+}
