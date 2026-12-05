@@ -1,0 +1,55 @@
+{
+ "book": "and-so-it-begins-by-tk-eldridge",
+ "chapter": "ch04",
+ "text": "notes/books/novels/and-so-it-begins-by-tk-eldridge/text/ch04_chapter_4.txt",
+ "facts": [
+  {
+   "fact": "怀尔德医生以一百八十二岁高龄去世，学院主厅挂着他由诺曼·洛克威尔绘制的肖像",
+   "anchor": "Dr. Theophilus Wilder had died at the ripe old age of one hundred and eighty-two.",
+   "start": 421,
+   "end": 502
+  },
+  {
+   "fact": "乔约十年前改名乔琳·怀尔德，姓名大约每三四十年换一次",
+   "anchor": "She’d changed her name to Jolene Wilder about ten years ago",
+   "start": 2050,
+   "end": 2109
+  },
+  {
+   "fact": "「乔琳」这个名字来自多莉·帕顿的歌曲，乔觉得歌里的乔琳是个狠角色",
+   "anchor": "after the Dolly Parton song",
+   "start": 2544,
+   "end": 2571
+  },
+  {
+   "fact": "戴利将军带布莱克·斯蒂尔来，是因为截获了可能针对美国本土的恐怖袭击情报",
+   "anchor": "The general has brought me here because we have picked up some chatter that there may be a terrorist attack on US soil.",
+   "start": 4654,
+   "end": 4773
+  },
+  {
+   "fact": "马格努斯抱怨上一次共享情报时，政府一方开枪打了他们的人",
+   "anchor": "one of yours shot one of ours",
+   "start": 5164,
+   "end": 5193
+  },
+  {
+   "fact": "布莱克握手时乔倒吸一口气，事后承认两人之间有某种「连接」",
+   "anchor": "There’s a connection between Mr. Steele and I",
+   "start": 7389,
+   "end": 7434
+  },
+  {
+   "fact": "2001 年 9 月 11 日 8:46，第一架飞机撞入世界贸易中心",
+   "anchor": "the first plane flew into the World Trade Center on September 11, 2001 at 8:46am Eastern Time",
+   "start": 9256,
+   "end": 9349
+  },
+  {
+   "fact": "9·11 之后，S.I.N. 从此与美国各机构合作，不再有讨论余地",
+   "anchor": "the Supernatural Intelligence Network would be working with various US agencies from that moment forward",
+   "start": 9385,
+   "end": 9489
+  }
+ ]
+}
