@@ -1,0 +1,54 @@
+{
+  "chapter": "ch07",
+  "text": "text/ch07_chapter_7_augustin.txt",
+  "facts": [
+    {
+      "fact": "Gideon 发消息召集当晚九点在 Allie 家开战情会，说已得知三位 Conclave 代表是谁，并称 Komal 参选让整个计划更复杂。",
+      "anchor": "Komal running for mayor has just made our whole plan more complicated",
+      "start": 155,
+      "end": 224
+    },
+    {
+      "fact": "Augustin 与 Hannah 乘 Reginald 开的车去 Black Crag，途中看见 Komal 在 Rose & Wimple 户外桌与一名高个英俊男子分食甜点，对方替她擦嘴角。",
+      "anchor": "wipes a speck of something from the corner of her full, annoying lips",
+      "start": 1311,
+      "end": 1380
+    },
+    {
+      "fact": "Alaric 已经 500 多岁，因 Augustin 坐了他的椅子而发火，猫 Mirabelle 还占着脚凳。",
+      "anchor": "At over 500 years old",
+      "start": 9892,
+      "end": 9913
+    },
+    {
+      "fact": "三人分属不同法庭：Alaric 出身 Nightshade Court（战士法庭），Gideon 是 Midnight Court 的失势之子，Augustin 是 Dusk Court（法师法庭）代表；他们因 Alaric 要娶凡人而秘密结盟。",
+      "anchor": "And I am our Dusk Court representative",
+      "start": 10734,
+      "end": 10772
+    },
+    {
+      "fact": "Alaric 公布三位 Conclave 代表：Nightshade 派 Kael Morrigan（Blood Morrigan），Midnight 派 Irene of the Blood Delassane（Empress of the Archives），Dusk 派 Dante di Sangro（Blood Medici）。",
+      "anchor": "The Dusk Court sends Dante di Sangro, of the Blood Medici",
+      "start": 14544,
+      "end": 14601
+    },
+    {
+      "fact": "Augustin 听到 Dante di Sangro 的名字强烈反对，要求 Dusk Court 换人，但 Alaric 说 di Sangro 是自愿来的。",
+      "anchor": "We have to go back to Dusk Court and say they must send someone else",
+      "start": 16489,
+      "end": 16557
+    },
+    {
+      "fact": "Alaric 与 Gideon 提议让 Komal 以人类身份向 di Sangro 陈述，Augustin 愤怒拒绝，说不能这样利用 Ahuja 女士。",
+      "anchor": "She can present the human side of the argument",
+      "start": 18617,
+      "end": 18663
+    },
+    {
+      "fact": "章末 Jo 的邮件给出法医结论：毒素是混入 Alyra 自身血液的真菌孢子，她推断出自吸血鬼魔法，凶手很可能是 Dusk Court 吸血鬼。",
+      "anchor": "you are probably looking at a Dusk Court vampire",
+      "start": 20766,
+      "end": 20814
+    }
+  ]
+}
