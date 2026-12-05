@@ -95,17 +95,17 @@ modified: "2026-12-05"
 
 **表达方式**：gracefully fletched arrow 把鱿鱼重新写成工艺品，at full tilt 是速度习语；括号里的自述让作者现身，读者从听众变成被交代底牌的同伴；video screen 这个比喻此后一直用到章末。
 
-> **原句 6:** "Look, and marvel, at Roger Hanlon’s photo of a male squid below (half white and half brown) courting a brown female. He displays his friendly side to her, resembling her colour and striped pattern. But see his other side."
+> **原句 6:** "Look, and marvel, at Roger Hanlon’s photo of a male squid below (half white and half brown) courting a brown female. He displays his friendly side to her, resembling her colour and striped pattern. But see his other side. His skin on that side has suddenly changed to white, to intimidate a rival (off picture). If the female moves to the other side, he will instantly switch off the aggressive white display."
 
-**中文理解**：请看罗杰·汉隆拍的那张照片，并且惊叹吧：一只雄鱿（一半白、一半褐）正在追求一只褐色雌鱿。它把“友好的一面”朝着她，颜色和条纹都学她；再看它另一面。
+**中文理解**：请看罗杰·汉隆拍的那张照片，并且惊叹吧：一只雄鱿（一半白、一半褐）正在追求一只褐色雌鱿。它把“友好的一面”朝着她，颜色和条纹都学她；再看它另一面——那一面的皮肤突然变成白色，用来吓退画面外的对手。如果雌鱿转到另一侧，他会立刻关掉这面“攻击性白色”。
 
-**关键词**：Look, and marvel / male squid / courting a brown female / friendly side / resembling her colour / other side
+**关键词**：Look, and marvel / courting a brown female / friendly side / resembling her colour / changed to white / intimidate a rival / switch off / aggressive white display
 
-**为什么这样写**：作者先不讲原理，先让读者看：朝向雌鱿的那一面在学她的颜色和条纹，另一面只留一句“但看它另一面”就推给读者。身体被一句话切成两半，那半边在做什么成了悬念，读者非往下看不可。
+**为什么这样写**：作者先不讲原理，先让读者看一张“两面派”的照片：朝雌鱿的一面在学她的颜色和条纹，朝对手的一面突然变白示警；雌鱿一转身，白色又立刻关掉。同一具身体同时做求偶与威胁两件事，靠的不是两套器官，而是一块可瞬间改写的皮肤——这正是后半章“皮肤是显示屏”的预演。
 
-**句子结构**：第一句是祈使句，括号里的 half white and half brown 先给出视觉事实；第二句用现在分词 resembling 补充“友好”的具体做法；第三句只有五个词，命令式的急转，把读者的视线推到照片的另一半。
+**句子结构**：第一句是祈使句，括号里的 half white and half brown 先给出视觉事实；第二句用现在分词 resembling 补充“友好”的具体做法；第三句只有五个词，命令式的急转，把读者的视线推到照片的另一半；第四、五句用 has suddenly changed 与 will instantly switch off 两个动作，把“变白”与“关白”写成可切换的显示。
 
-**表达方式**：marvel 是展览与宗教的语汇，作者把一张科研照片当奇观推介；friendly side 与 other side 都是日常说法，却把同一具身体分成朝她的与背她的两半；末句短促，靠句长制造转头。
+**表达方式**：marvel 是展览与宗教的语汇，作者把一张科研照片当奇观推介；friendly side 与 other side 把同一具身体分成朝她的与背她的两半；aggressive white display 把颜色写成一种“显示模式”，switch off 则把它写成开关。
 
 > **原句 7:** "Dotted through the skin are “chromatophores”, little elastic bags of pigment. As with the computer screen, there are three different colours, not red, blue and green but red, yellow and brown. There are muscles radiating out from each chromatophore like the spokes of a wheel, the bag of dye being the hub."
 
