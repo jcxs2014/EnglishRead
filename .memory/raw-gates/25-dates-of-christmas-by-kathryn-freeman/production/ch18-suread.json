@@ -1,0 +1,49 @@
+{
+ "book": "25-dates-of-christmas-by-kathryn-freeman",
+ "chapter": "ch18",
+ "text": "notes/books/novels/25-dates-of-christmas-by-kathryn-freeman/text/ch18_december_18th.txt",
+ "facts": [
+  {
+   "fact": "第十八天任务：看圣诞电影。",
+   "anchor": "Watch Christmas movies.",
+   "start": 1337,
+   "end": 1360
+  },
+  {
+   "fact": "卢克说怕自己想吻安娜，根本不需要槲寄生。",
+   "anchor": "I’m scared I’ll want to kiss you. And I don’t even need the damn mistletoe.",
+   "start": 5862,
+   "end": 5937
+  },
+  {
+   "fact": "卢克得到了那份工作。",
+   "anchor": "He’d got the fucking job.",
+   "start": 6786,
+   "end": 6811
+  },
+  {
+   "fact": "新工作在北卡罗来纳，负责一个小型中心，专门帮助处境艰难的青少年。",
+   "anchor": "He was going to North Carolina to run a small center that specialized in working with teenagers going through a tough time.",
+   "start": 6919,
+   "end": 7042
+  },
+  {
+   "fact": "想到要离开安娜，疼的是他的心。",
+   "anchor": "It was his damn heart.",
+   "start": 7800,
+   "end": 7822
+  },
+  {
+   "fact": "两人终于接吻，数周的渴望结束。",
+   "anchor": "Weeks of wanting to feel those soft lips on him were over",
+   "start": 12853,
+   "end": 12910
+  },
+  {
+   "fact": "卢克在吻后提醒安娜要远离他这样的男人。",
+   "anchor": "“You have to give guys like me a wide berth,” he reminded her.",
+   "start": 14553,
+   "end": 14615
+  }
+ ]
+}
