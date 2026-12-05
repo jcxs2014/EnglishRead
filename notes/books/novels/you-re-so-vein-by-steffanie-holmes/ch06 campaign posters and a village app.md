@@ -56,21 +56,28 @@ modified: "2026-12-05"
 **为什么这样写**：To recap 是做简报的口气，开口先把人数报出来：three victims，先给总数，再往下拆。拆的时候用破折号把 Danny and Patrick 夹在中间，像在名单上特意点出的名字；紧跟的 who were husked here in the village 交代了地点和遭遇。随后一句挑出共同点：Both of them used to work at Sanctus Estate——used to 是「过去」，如今不在这儿了；他们过去做事的地方，都是 Sanctus Estate。单看都是事实，连起来，被害人就和同一个地方拴在了一起。
 **读者视角提示**：听简报要抓那个共同点：被害人从前都在 Sanctus Estate 做事。这段只摆事实，没下结论——这是谁下的手、为什么挑中他们，这里都没有答案。还有那个 used to：是早就走了，还是最近才走，这里也没说。
 
-> **原句 7:** "“There’s plenty we can do. We can… win me the mayoral race! And then I can use whimsy and delight to make everyone feel safe again while we catch the killer.”"
+> **原句 7:** "Our third victim is Alyra, husked to death on Sanctus Estate, which suggests the killer is someone who lives on the estate or has security access to enter, but might not be the case, as both Lord John Astor and Celeste were able to sneak in without security catching them."
+
+**中文理解**：「我们的第三名受害者是 Alyra，她是在 Sanctus Estate 被掏空致死的；这说明凶手可能是住在庄园里、或有安保权限进得去的人——不过也不一定，因为 Lord John Astor 和 Celeste 都曾绕过安保溜进去过。」
+**关键词**：Our third victim is Alyra / security access to enter / might not be the case / sneak in
+**为什么这样写**：这句先把第三名受害者补上，再顺着地点推凶手：Alyra 死在庄园，所以凶手要么住在那儿、要么有进出的权限。推到这里，句子却自己拐了个弯——but might not be the case，举出两个人名作反例：John Astor 和 Celeste 都曾绕过安保溜进去。一个刚刚立起来的推断，当场被自己拆掉一半；这份谨慎也让「凶手在庄园内部」这条线索没有变成结论。
+**读者视角提示**：留意这句的自我修正：先给方向，再亲手把方向放宽。两个反例里有一个是 Celeste——她们的朋友，这条线索因此也带着风险。
+
+> **原句 8:** "“There’s plenty we can do. We can… win me the mayoral race! And then I can use whimsy and delight to make everyone feel safe again while we catch the killer.”"
 
 **中文理解**：「我们能做的事多着呢。我们可以……帮我把市长选举赢下来！这样一来，我就能用奇思妙想和欢乐，让大家重新感到安全，与此同时我们把凶手抓住。」
 **关键词**：There’s plenty we can do / win me the mayoral race / whimsy and delight / catch the killer
 **为什么这样写**：开口是一句宽心的断语：There’s plenty we can do，听着胸有成竹。可紧接着的 We can 后面偏偏卡着省略号——能做的事一时想不出，憋了半拍才蹦出 win me the mayoral race；主语是 we，受益的却是 me，请大家帮忙，帮的是「我」的竞选。这句本来站不太稳，却用感叹号喊成了口号。后面再补张更大的期票：whimsy and delight，要靠它们让 everyone feel safe again，句尾还挂上 while we catch the killer，把抓凶手也一并捎上。
 **读者视角提示**：这句的破绽很有意思：前头刚说「多着呢」，真正点出名的却只有 win me the mayoral race。至于 whimsy and delight 怎么换来安全，话里没讲——它更像打气，不像方案。还有那层没说破的意思：把竞选赢下来，被当成了「我们能做的事」的答案。
 
-> **原句 8:** "What if we went one better and made a local village app? It would include an interactive map of the village with businesses and historical sites highlighted. It would also be useful for announcements and getting people involved in civic affairs."
+> **原句 9:** "What if we went one better and made a local village app? It would include an interactive map of the village with businesses and historical sites highlighted. It would also be useful for announcements and getting people involved in civic affairs."
 
 **中文理解**：要是我们更上一层楼，做一个本地村庄的应用程序呢？它可以收录一张村里的互动地图，把各家商铺和历史遗址都标出来。它还可以用来发布公告，让大家都参与到公共事务里来。
 **关键词**：went one better / a local village app / an interactive map / civic affairs
 **为什么这样写**：What if we 是提建议的句式，语气轻，像随口一抛；went one better 却带着较劲的意味——不是照做，而是要比现有的再高一筹。后面的句子都以 It would 起头，并排铺开：先说 would include，讲应用里装着什么——an interactive map，再用 with businesses and historical sites highlighted 把地图上的标注一笔带过；再说 would also be useful for，讲它能干什么——发 announcements，让人参与 civic affairs，从「看地图」走到了「管事务」。设想的句子用的都是 would，一切还只在嘴上。
 **读者视角提示**：较劲的对象是谁、原先那一招是什么，这段话没有点明，只能从 went one better 里听出「不认输」的味道。另外留意主语：What if we——提的是大家一块儿干的事，不是一个人的独角戏。
 
-> **原句 9:** "I beam around the room. Everyone is so enthusiastic about helping me, and I love that they’re bringing ideas to the table, even if some of their ideas are a smidge self-serving. But if that makes Argleton a better place to live, then that’s all good by me."
+> **原句 10:** "I beam around the room. Everyone is so enthusiastic about helping me, and I love that they’re bringing ideas to the table, even if some of their ideas are a smidge self-serving. But if that makes Argleton a better place to live, then that’s all good by me."
 
 **中文理解**：我朝满屋子的人咧嘴直笑。每个人都这么热心地要帮我，我喜欢他们纷纷把主意端上桌来，哪怕其中有些主意有一丁点儿自私。不过，只要这能让 Argleton 变成一个更宜居的地方，那在我看来都挺好。
 **关键词**：beam around the room / bringing ideas to the table / a smidge self-serving / a better place to live

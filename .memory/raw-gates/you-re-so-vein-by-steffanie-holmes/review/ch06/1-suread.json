@@ -1,0 +1,54 @@
+{
+  "chapter": "ch06",
+  "text": "text/ch06_chapter_6_komal.txt",
+  "facts": [
+    {
+      "fact": "Mamma 发消息说 Papa 已安排 Komal 与 Nisha Auntie 的儿子 Rishi 相亲，地点 Rose & Wimple，时间 8 点整；并数落她 32 岁还没丈夫。",
+      "anchor": "at the Rose & Wimple at 8 on the dot",
+      "start": 177,
+      "end": 213
+    },
+    {
+      "fact": "Komal 在 7 点 15 分赶到 Nevermore Bookshop 的读书会，Mina、Maisie、Isis、Celeste 等人正在为她制作市长竞选海报。",
+      "anchor": "I hurry into the book club room at Nevermore Bookshop at quarter past seven",
+      "start": 479,
+      "end": 554
+    },
+    {
+      "fact": "Maisie 的海报指控 Augustin Durant 曾试图关停 Argleton Gazette，借此攻击他的竞选资格。",
+      "anchor": "Augustin Durant tried to shut down the Argleton Gazette",
+      "start": 1533,
+      "end": 1588
+    },
+    {
+      "fact": "Gideon 说 Sanctus 的吸血鬼成员乐见吸血鬼当市长，并告诉 Komal 想赢必须拿下吸血鬼选票，抓到 husker 就能轻松获胜。",
+      "anchor": "Your win will come easily if you unmask the husker",
+      "start": 11682,
+      "end": 11732
+    },
+    {
+      "fact": "Mina 复盘调查：共有三名受害者，人类 Danny 与 Patrick 在村里被 husk，二人都曾在 Sanctus Estate 工作，第三名受害者 Alyra 死在 Sanctus Estate。",
+      "anchor": "we have three victims",
+      "start": 14521,
+      "end": 14542
+    },
+    {
+      "fact": "Beth 指出选举不到三周就要举行，并追问 Komal 的竞选纲领。",
+      "anchor": "The election is in less than three weeks",
+      "start": 18489,
+      "end": 18529
+    },
+    {
+      "fact": "Komal 把「打破十一月节庆诅咒」定为竞选承诺，因为市议会禁止十一月举办任何村内活动。",
+      "anchor": "I will break the November festival curse",
+      "start": 18606,
+      "end": 18646
+    },
+    {
+      "fact": "章末 Komal 认定有朋友们助阵，Augustin Durant 毫无胜算，信心满满地收束本章。",
+      "anchor": "With friends like these in my corner",
+      "start": 22004,
+      "end": 22040
+    }
+  ]
+}
