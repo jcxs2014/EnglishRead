@@ -1,0 +1,55 @@
+{
+ "book": "you-re-so-vein-by-steffanie-holmes",
+ "chapter": "ch05",
+ "text": "notes/books/novels/you-re-so-vein-by-steffanie-holmes/text/ch05_chapter_5_komal.txt",
+ "facts": [
+  {
+   "fact": "Komal 夜里赶到医院父亲的病房，看见父亲床边坐着一个男人，她瞪着对方，问他来这里做什么。",
+   "anchor": "I glare at the man sitting next to my father’s hospital bed.",
+   "start": 295,
+   "end": 355
+  },
+  {
+   "fact": "护士站的 Shera 二十二年来周五晚上都到 Chirag’s Takeaways 买咖喱，因此在夜间探视时间快结束时放 Komal 进了病房。",
+   "anchor": "has been coming to Chirag’s Takeaways for her Friday night curry for twenty-two years",
+   "start": 1658,
+   "end": 1743
+  },
+  {
+   "fact": "Komal 把一大块 paneer 舀到勺子上递向 Augustin；Augustin 的目光先扫向她父亲再回到她身上，最后一刻张开嘴，让她把勺子塞了进去。",
+   "anchor": "he opens his mouth and allows me to shove the spoon inside",
+   "start": 6327,
+   "end": 6385
+  },
+  {
+   "fact": "父亲拍着那叠征婚简历，说没有忘记对女儿的承诺，要为她找一个配得上她的丈夫。",
+   "anchor": "I will find a husband worthy of you.",
+   "start": 8521,
+   "end": 8557
+  },
+  {
+   "fact": "Augustin 说参选文件几周前就截止、Komal 不能参选；Komal 拿出手机上的镇宪章，说条文只要求得到议会批准，并没有禁止迟来的候选人。",
+   "anchor": "It doesn’t say anything about disallowing a late candidate, as long as I get council approval.",
+   "start": 12398,
+   "end": 12492
+  },
+  {
+   "fact": "Augustin 低吼说她参选只是出于怨气；Komal 笑着承认，并说怨气是最纯粹的政治动机。",
+   "anchor": "Spite is the purest political motive.",
+   "start": 13993,
+   "end": 14030
+  },
+  {
+   "fact": "父亲用笔敲着写字板，对 Augustin 说改日再继续下棋，他和女儿要开竞选策略会。",
+   "anchor": "The People’s Pappadum and his daughter need to have a campaign strategy session.",
+   "start": 14161,
+   "end": 14241
+  },
+  {
+   "fact": "附在章末的报纸报道称，民调显示 Augustin Durant 将以很大优势获胜，但票还没开，距投票站开放不到三周，Komal Ahuja 加入了竞选。",
+   "anchor": "With less than three weeks until the polls open",
+   "start": 14455,
+   "end": 14502
+  }
+ ]
+}
