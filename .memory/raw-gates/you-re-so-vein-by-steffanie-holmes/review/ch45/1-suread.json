@@ -1,0 +1,54 @@
+{
+  "chapter": "ch45",
+  "text": "text/ch45_chapter_45_komal.txt",
+  "facts": [
+    {
+      "fact": "风暴预警称两股锋面可能相撞，形成阿格尔顿（Argleton）史上最大飓风；科玛尔中午才醒，仍沉浸在与奥古斯丁共度的一夜和两人的承诺里，已不在乎市长选举。",
+      "anchor": "I WAKE UP AT MIDDAY, still floating from my night with Augustin",
+      "start": 516,
+      "end": 579
+    },
+    {
+      "fact": "晚上7点，科玛尔穿着深红“胜利裙”给奥古斯丁发视频，他不接电话，只回短信说已与汉娜道别、雷金纳德带她去黑崖（Black Crag）参加游园会，并说“无论如何，你要足够坚强活下来”。",
+      "anchor": "Reginald has taken her to Black Crag for the fete.",
+      "start": 2257,
+      "end": 2307
+    },
+    {
+      "fact": "在社区大厅，Nevermore Coven 成员和家人围着科玛尔提要求：贝丝重做她的头发并要她简化建筑审批，梅茜要增加《Argleton Gazette》经费，米娜打乱她的卡片，妈妈要她把主街改名“咖喱大道”并让自己穿紫腰带。",
+      "anchor": "Why don’t you rename Main Street to Curry Avenue?",
+      "start": 4396,
+      "end": 4445
+    },
+    {
+      "fact": "普丽蒂（Preeti）喊她帮忙拆椅子，科玛尔终于爆发喊“停下”，指责亲友只把她当获取好处的工具；普丽蒂反击说她没有自己的孩子、欠侄子们，科玛尔说自己一生都被“只有有用才有价值”的信念困住、永远不够。",
+      "anchor": "You’re not going to have kids of your own, so you owe them",
+      "start": 9616,
+      "end": 9674
+    },
+    {
+      "fact": "科玛尔宣布她仍会上台演讲，但无论输赢都是为自己而做；她第一次不把亲友的受伤当自己的责任，坐上台边椅子，塞莱斯特（Celeste）则命令普丽蒂把椅子摆完。",
+      "anchor": "I’m going to get up on that stage",
+      "start": 11244,
+      "end": 11277
+    },
+    {
+      "fact": "奥古斯丁迟到、不看科玛尔也不回答；梅茜介绍他上台后，他照纸宣读，指控对手科玛尔窃取 Sanctus Estate 私人的信息、滥用市议员职权，并摔下一叠文件，吸血鬼人群随即冲向台前，阿拉里克（Alaric）拔剑筑起防线。",
+      "anchor": "Komal stole the information of private citizens living in the Sanctus Estate",
+      "start": 15014,
+      "end": 15090
+    },
+    {
+      "fact": "真正击垮科玛尔的不是背叛或人群，而是父亲帕帕羞愧低头的样子；奥古斯丁宣布她不合适当市长后离场，科玛尔意识到这像萨姆（Sam）那次一样，自己又被骗了。",
+      "anchor": "It’s Sam all over again.",
+      "start": 16659,
+      "end": 16683
+    },
+    {
+      "fact": "贝丝和塞莱斯特把科玛尔拖到 Nevermore 书店的活动室，她在那里崩溃大哭；温妮（Winnie）最后赶到，说她去找奥古斯丁算账，但他消失了，不在小屋，没人知道他在哪。",
+      "anchor": "But he’s disappeared. He isn’t at his cottage.",
+      "start": 18644,
+      "end": 18690
+    }
+  ]
+}
