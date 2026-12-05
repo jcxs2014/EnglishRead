@@ -1,0 +1,49 @@
+{
+ "book": "abandoning-a-cat-by-haruki-murakami",
+ "chapter": "ch02",
+ "text": "notes/books/non-fiction/abandoning-a-cat-by-haruki-murakami/text/ch02_afterword_a_tiny_fragment_of_history.txt",
+ "facts": [
+  {
+   "fact": "村上多年想写亡父生平却迟迟无法动笔，这个念头像卡在喉咙里的小骨头",
+   "anchor": "like a small piece of bone stuck in my throat",
+   "start": 390,
+   "end": 435
+  },
+  {
+   "fact": "写这篇的原因之一是想展示战争如何深刻改变一个普通人及其生活与心智",
+   "anchor": "to show how deeply war can transform a person",
+   "start": 653,
+   "end": 698
+  },
+  {
+   "fact": "若父亲的命运改变哪怕一分，作者就不会存在",
+   "anchor": "if my father’s fate had changed by even a fraction",
+   "start": 838,
+   "end": 888
+  },
+  {
+   "fact": "历史不只是过去，它成为流在意识与无意识中的热血，并被传给下一代",
+   "anchor": "It becomes part of the warm blood flowing in both our conscious and unconscious mind",
+   "start": 1048,
+   "end": 1132
+  },
+  {
+   "fact": "作者无意把此文写成某种讯息，只想原样呈现这段偏僻角落的历史",
+   "anchor": "I didn’t intend, though, to write this as some kind of message",
+   "start": 1402,
+   "end": 1464
+  },
+  {
+   "fact": "《文藝春秋》编辑部在初刊时核对了这篇随笔的事实",
+   "anchor": "The editorial staff of Bungeishunju fact-checked the essay",
+   "start": 1859,
+   "end": 1917
+  },
+  {
+   "fact": "后记落款为 2020 年 2 月",
+   "anchor": "February 2020",
+   "start": 2001,
+   "end": 2014
+  }
+ ]
+}
