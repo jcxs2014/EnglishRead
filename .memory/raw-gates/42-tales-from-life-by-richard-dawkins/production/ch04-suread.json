@@ -1,0 +1,55 @@
+{
+ "book": "42-tales-from-life-by-richard-dawkins",
+ "chapter": "ch04",
+ "text": "notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/text/ch04_3_the_tale_of_darwin_s_pigeons.txt",
+ "facts": [
+  {
+   "fact": "Haeckel 用达尔文的鸽子回应达尔文主义的批评者",
+   "anchor": "Haeckel made forceful use of Darwin’s pigeons in replying to a contemporary critic of Darwinism",
+   "start": 516,
+   "end": 611
+  },
+  {
+   "fact": "Virchow 要求以实验作为证据",
+   "anchor": "Virchow demanded proof in the form of “experiment, the test as well as the highest means of evidence”",
+   "start": 917,
+   "end": 1018
+  },
+  {
+   "fact": "Haeckel 认为自然选择唯一可能的实验证明就是人工选择",
+   "anchor": "For Haeckel realized that the only possible experimental demonstration of natural selection would be artificial selection",
+   "start": 1117,
+   "end": 1238
+  },
+  {
+   "fact": "各类家鸽都是岩鸽的后代（Haeckel 引 Darwin）",
+   "anchor": "descendants of a single wild variety, the rock pigeon (Columba livia)",
+   "start": 2341,
+   "end": 2410
+  },
+  {
+   "fact": "Hopkins 1896 年在伊利诺伊大学农业中心启动一项持续 130 年的实验",
+   "anchor": "an experiment lasting 130 years and counting, was begun in 1896 by CG Hopkins at the University of Illinois Agricultural Center",
+   "start": 4102,
+   "end": 4229
+  },
+  {
+   "fact": "图表展示前 75 代对油含量的双向选择",
+   "anchor": "The graph opposite shows the first seventy-five generations of selection for and against oil",
+   "start": 4597,
+   "end": 4689
+  },
+  {
+   "fact": "Darwin 与 Wallace 的洞见：不需要人类选择者",
+   "anchor": "It was the great insight of Darwin and Wallace that no human selector is necessary",
+   "start": 4898,
+   "end": 4980
+  },
+  {
+   "fact": "Darwin 把性选择分为雄性争夺雌性的两类途径",
+   "anchor": "he distinguished two categories, two ways in which males compete for access to females",
+   "start": 5487,
+   "end": 5573
+  }
+ ]
+}
