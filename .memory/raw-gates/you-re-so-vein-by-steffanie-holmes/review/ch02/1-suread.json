@@ -1,0 +1,54 @@
+{
+  "chapter": "ch02",
+  "text": "text/ch02_chapter_2_komal.txt",
+  "facts": [
+    {
+      "fact": "Augustin 群发短信给全体店主：例行检查发现维多利亚时代雨水系统不合规、必须更换，预计施工 4–5 周，出于 HSE 健康安全考虑只能白天施工，要求商铺周一起改到傍晚营业。",
+      "anchor": "the Victorian stormwater system isn’t up to code",
+      "start": 119,
+      "end": 167
+    },
+    {
+      "fact": "Komal 在公园与朋友 Celeste Lucas 和 Beth Duncan 聚会；Celeste 几周前告诉她们自己是狼人，只在满月时无法控制变形，Beth 因此一直有点怕她。",
+      "anchor": "Ever since Celeste told us a few weeks ago that she’s a werewolf",
+      "start": 2944,
+      "end": 3008
+    },
+    {
+      "fact": "村里的连环吸血凶案已杀死 Danny O’Hare、Winnie 的出轨前男友 Patrick、以及吸血鬼 Alyra（她死前正要告诉 Arabella 关于凶手的重要信息）；她们的读书会 Nevermore Murder Club and Smutty Book Coven 正在调查。",
+      "anchor": "This psycho bloodsucker has already drained Danny O’Hare",
+      "start": 8145,
+      "end": 8201
+    },
+    {
+      "fact": "Komal 在公园拦住 Augustin 质问短信；他冷冷说“You know what I am”，随即露出两根长尖獠牙——他是一名吸血鬼，而 Komal 此前不知道，以为 Arabella 已告诉她。",
+      "anchor": "You know what I am.",
+      "start": 11527,
+      "end": 11546
+    },
+    {
+      "fact": "Komal 回想蛛丝马迹：议会改在周二晚而非惯常的周日下午、他从不在白天露面、从不吃她带的点心，还有那些遮阳棚。",
+      "anchor": "meet on Tuesday evenings instead of our usual Sunday afternoons",
+      "start": 12201,
+      "end": 12264
+    },
+    {
+      "fact": "Komal 想起 Sanctus Estate 的董事 Gideon Blake 曾贿赂 Augustin 以推动该住宅区通过规划许可；Sanctus 是专为吸血鬼建的，有挡阳光的窗户和只供应血鸡尾酒的酒吧。",
+      "anchor": "bribed him to push the estate through planning permission",
+      "start": 12697,
+      "end": 12754
+    },
+    {
+      "fact": "Komal 当场宣布“I’m running for mayor. Against you.”，与 Augustin 竞选市长；此时距选举还有三周。",
+      "anchor": "I’m running for mayor. Against you.",
+      "start": 15156,
+      "end": 15191
+    },
+    {
+      "fact": "Augustin 断言她毫无胜算后，Komal 把生日蛋糕糊到他脸上，蓝色糖霜从鼻尖滴下，Beth 和 Celeste 在背后欢呼。",
+      "anchor": "I shove my birthday cake into his face.",
+      "start": 15609,
+      "end": 15648
+    }
+  ]
+}
