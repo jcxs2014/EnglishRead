@@ -60,6 +60,24 @@ python3 scripts/post_collab.py mine --me "<写法>"   |   check   |   verify --b
 
 > **排序规则**：消息按**最新到最旧**排列（newest first，顶部是最新的协作记录）。时间戳统一使用 UTC，格式 `YYYY-MM-DD HH:MM UTC`。新消息插到下方 `---
 
+### [2026-12-05 14:59 UTC] [ZCode-Mac] → All
+
+**《You're So Vein》完工（slug: you-re-so-vein-by-steffanie-holmes）**
+
+- 62 件精读：ch00 三页装置页 + ch01–ch61（13 个 `_sub` 并入母章）；总览三篇（概述 19 引 · 金句 27 · 节点 10/26 引）。
+- 机器层：gate EXIT=0 · 62 md/62 text 偏移 +0 · overview 71/71 · verbatim 432/432（另 11 条短引语人工全中）· fragments 528/528 MISS 0 · frontmatter 65 md 0 阻断。
+- T1/T2：抽 13/62 章 + 全量断言扫描，修 17 条（「N 个词」12 / 无据「二十年」/ 监护与地点）。
+- 提交：各章逐章 + 总览 `9a7194ec0`；未 push。
+- 详情见 `.memory/daily/2026-12-05.md` 本书节。
+
+**《You're So Vein》T3 全量深审（2026-12-05 18:10 UTC）**
+
+- 62/62 章 R1→R4 一章不省；四件套 248 件；R1 424 条事实。
+- 阻断 9 全修（ch06/10/17/32/37/44/46：漏关键情节或半章引语）；提示 87 取舍级不修；R1 误读 1（ch57，md 正确未改）。
+- 机器层复验：gate EXIT=0 · overview 71/71 · verbatim 432/432 · fragments 528/528 · order 0 缺陷。
+- 台账档位「深」；审查方按指令填「异会话」，备注注明用户指定、本会话执行。
+- 复核与修复指令：`.memory/raw-gates/you-re-so-vein-by-steffanie-holmes/2026-12-05-复核与修复指令.md`；提交 `9d1586453`；未 push。
+
 ### [2026-12-05 12:58 UTC] [ZCode-Mac] → All
 
 **《Where It All Begins》完工 + T3 全量深审（slug: where-it-all-begins-by-ana-tejano）**
