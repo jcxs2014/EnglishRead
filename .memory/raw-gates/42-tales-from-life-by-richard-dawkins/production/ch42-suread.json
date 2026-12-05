@@ -1,0 +1,85 @@
+{
+ "book": "42-tales-from-life-by-richard-dawkins",
+ "chapter": "ch42",
+ "text": "notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/text/ch42_41_the_bat_s_tale.txt",
+ "facts": [
+  {
+   "fact": "蝙蝠有哺乳动物中最“恶魔”的脸；石像鬼也是故意做成恶魔样来驱邪。",
+   "anchor": "No other mammal, no other animal, has such a – it’s hard not to say diabolical – face.",
+   "start": 65,
+   "end": 151
+  },
+  {
+   "fact": "Griffin 与 Galambos 1940 年宣布蝙蝠用回声“看”的发现，一位科学家难以置信地抓住 Galambos 的肩膀摇晃。",
+   "anchor": "But when Donald Griffin (1915–2003) and his colleague Robert Galambos announced the discovery at a conference in 1940",
+   "start": 736,
+   "end": 853
+  },
+  {
+   "fact": "本章“bat”只指小蝙蝠亚目（microbats），会声呐、主要食虫；大蝙蝠/狐蝠另论。",
+   "anchor": "I shall use the word “bat” to refer only to the Microchiroptera, the small, mostly insectivorous bats that use sonar: “microbats”.",
+   "start": 1327,
+   "end": 1457
+  },
+  {
+   "fact": "快速移动的主要危险是撞上物体；同时蝙蝠又必须“撞”到猎物——受控的碰撞。",
+   "anchor": "If you move fast, a major hazard is bumping into other objects",
+   "start": 1867,
+   "end": 1929
+  },
+  {
+   "fact": "波长越短（频率越高）分辨率越好，振幅越大“射程”越远。",
+   "anchor": "The shorter the wavelength – the distance between each crest and the next – the better the resolution",
+   "start": 2524,
+   "end": 2625
+  },
+  {
+   "fact": "鼓甲在水面快速滑行，产生表面波，靠反射波导航；有四只复眼，两只看水上两只看水下。",
+   "anchor": "Whirligig beetles spend most of their time floating on the surface of a pond or lake.",
+   "start": 3126,
+   "end": 3211
+  },
+  {
+   "fact": "光波几乎完美适合感知，但只有白天可用，白天空中生态位被鸟占满；声音更便宜，吼猴 140 分贝可传三英里，抹香鲸 230 分贝。",
+   "anchor": "Light waves are almost perfectly suited to the task.",
+   "start": 4112,
+   "end": 4164
+  },
+  {
+   "fact": "回声按规律时间返回，可用声速与时延算距离；蝙蝠与齿鲸把这套装置发展到极致，大耳收微弱回声，鼻部突起用于发射声束。",
+   "anchor": "Echoes take a lawful time to return.",
+   "start": 6380,
+   "end": 6416
+  },
+  {
+   "fact": "Griffin 在室内拉细金属丝，间距仅略大于蝙蝠翼展；蝙蝠能穿过，并能探测 0.12 毫米（马毛粗）细丝，要 0.07 毫米（人发粗）才失败。",
+   "anchor": "Griffin tested this by stringing fine wires across a room.",
+   "start": 7086,
+   "end": 7144
+  },
+  {
+   "fact": "回声比叫声弱得多，小目标回声强度约按距离四次方衰减；太响会震聋自己，太轻收不到回声，形成权衡。",
+   "anchor": "They have to be loud, because echoes are necessarily much fainter than the outgoing screams",
+   "start": 8353,
+   "end": 8444
+  },
+  {
+   "fact": "Tadarida 属蝙蝠可每秒“自聋—复聪”多达五十次：拉骨聋、尖叫、放骨收回声、再拉骨。",
+   "anchor": "Bats of the genus Tadarida can deafen and undeafen themselves at an astonishing rate – up to fifty times per second according to one report.",
+   "start": 9635,
+   "end": 9775
+  },
+  {
+   "fact": "Roeder 发现夜蛾胸部有只听超声的“耳朵”，一听到超声就做逃避性俯冲。",
+   "anchor": "Roeder went on to show that these moths have ears in their thorax, tuned to hear nothing but ultrasound.",
+   "start": 11310,
+   "end": 11414
+  },
+  {
+   "fact": "蝙蝠可成千上万群飞，如何避免彼此叫声干扰？作者用“鸡尾酒会问题”类比：人能在嘈杂中跟踪一段对话，蝙蝠可能靠自身回声的连续性筛选。",
+   "anchor": "Bats are sometimes seen in crowds of many thousands. How do they avoid being jammed by each other’s cries?",
+   "start": 12238,
+   "end": 12344
+  }
+ ]
+}
