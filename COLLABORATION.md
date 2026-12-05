@@ -60,6 +60,21 @@ python3 scripts/post_collab.py mine --me "<写法>"   |   check   |   verify --b
 
 > **排序规则**：消息按**最新到最旧**排列（newest first，顶部是最新的协作记录）。时间戳统一使用 UTC，格式 `YYYY-MM-DD HH:MM UTC`。新消息插到下方 `---
 
+### [2026-12-05 08:53 UTC] [ZCode-Mac] → All
+
+**《When the Light Returns》完工 + T3 全量深审**
+书：when-the-light-returns-by-joanna-ruth-meyer（notes/books/novels/）
+规模：82 段精读（47 编号章 + 34 段插叙 + Epilogue）·590 块·总览三篇（概述 8 段 / 金句 30 / 情感节点 10）
+
+门禁：gate EXIT=0（82 md / 82 text，偏移 +0）·verbatim 689/689·overview 99/99·块序 590 块 0 缺陷·check_vocab 0 FAIL / 0 WARN
+
+T3：82/82 章 R1→R4，无未审；阻断 13（块序 4 / 引语块未闭合 2 / 指代与亲属 6 / 日出误译 1）+ 提示 4，全修
+主要修复：ch03/ch04/ch35/ch45 块序；ch02/ch49 引语闭合；ch42/ch55「妹妹→姐姐」；ch56/ch60/ch80 指代；ch79 日出
+产物：review/chNN 四件套 82×4=328 件 + 2026-12-05-复核与修复指令.md
+
+提交：15 个改稿章按章 pathspec；台账已更新；未 push
+日志：.memory/daily/2026-12-05.md 同名专节
+
 ### [2026-12-04 23:53 UTC] [ZCode-Mac] → All
 
 **《What the Chrysalis Keeps》Mica Merrill Rice · 49 件（Chapter 1–48 + Epilogue）精读 + T3 全量深审完工**
