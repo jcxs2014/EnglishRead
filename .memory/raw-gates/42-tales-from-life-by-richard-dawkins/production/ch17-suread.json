@@ -1,0 +1,49 @@
+{
+ "book": "42-tales-from-life-by-richard-dawkins",
+ "chapter": "ch17",
+ "text": "notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/text/ch17_16_the_hydroid_s_tale.txt",
+ "facts": [
+  {
+   "fact": "海克尔画的薮枝螅（Obelia）看起来像植物：主茎摇曳分枝，像植物一样固着。",
+   "anchor": "Looking at Haeckel’s illustration of an Obelia (lower middle of the image beginning this Tale), you might think it was a plant.",
+   "start": 68,
+   "end": 195
+  },
+  {
+   "fact": "薮枝螅与植物共享一个更根本的特征：世代交替。",
+   "anchor": "But it does share another, more fundamental feature with plants: alternation of generations.",
+   "start": 433,
+   "end": 525
+  },
+  {
+   "fact": "水螅体与水母体是彼此独立的个体，像任何动物与父母、子女一样独立。",
+   "anchor": "Polyps and medusae, by contrast, are separate individuals, as separate as any animal is from its parents and from its children.",
+   "start": 1563,
+   "end": 1690
+  },
+  {
+   "fact": "水螅体像叠戴许多圆顶礼帽的板球裁判一样，长出一叠将变成微型水母的结构。",
+   "anchor": "Like a cricket umpire wearing lots of bowlers’ hats on top of each other, the polyp grows a stack of what will turn into miniature medusae.",
+   "start": 2686,
+   "end": 2825
+  },
+  {
+   "fact": "水螅与多数刺胞动物不同，生活在淡水里；它像小型 elongated 的海葵，能以出芽方式长出第二个水螅体。",
+   "anchor": "Hydra, unlike most cnidarians, lives in fresh water.",
+   "start": 3177,
+   "end": 3229
+  },
+  {
+   "fact": "看 Ophiodes 会发现它有三根枝条像水螅；如果芽体不脱落，就会形成薮枝螅或 Ophiodes 这样的群体。",
+   "anchor": "if you look at Ophiodes, you’ll notice that three of its branches look like a Hydra.",
+   "start": 3833,
+   "end": 3917
+  },
+  {
+   "fact": "作者引“可原谅的答案”：这取决于定义，是语义问题；词语是仆人不是主人，但他认为可以做得更好。",
+   "anchor": "Words are our servants, not our masters.",
+   "start": 4077,
+   "end": 4117
+  }
+ ]
+}
