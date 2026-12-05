@@ -1,0 +1,41 @@
+{
+ "chapter": "ch01",
+ "facts": [
+  {
+   "fact": "安娜在已故哥哥科林的公寓厨房里盯着他自制的降临节日历，意识到他再也不住在这里，强忍着眼泪。",
+   "anchor": "Anna stared at the homemade advent calendar on the kitchen table in her brother’s condo. The one he no longer lived in. Because he no longer lived.",
+   "start": 43,
+   "end": 190
+  },
+  {
+   "fact": "卢克是科林最好的朋友，也是安娜目前同住的人；他在门口瞪着她，催她打开日历。",
+   "anchor": "Luke, her brother’s best friend, the man she was currently sharing Colin’s New Jersey condo with—as if her life wasn’t wretched enough—glared at her from the doorway.",
+   "start": 257,
+   "end": 423
+  },
+  {
+   "fact": "六周前卢克搬来与安娜、科林同住，两周前科林去世；两人都答应科林留在公寓直到圣诞节后。",
+   "anchor": "Not the moving in to live with her and Colin six weeks ago. Not the death of his best friend two weeks ago. Not the promise they both gave Colin that they’d stay in his place until after Christmas.",
+   "start": 1343,
+   "end": 1540
+  },
+  {
+   "fact": "科林留下有二十四个窗口的日历，对应二十四天、二十四项活动；第一扇窗的指令是买一棵树，旁边画着带星的树。",
+   "anchor": "She peeled back the sticky tape on the window and read the note behind it. Buy a tree. Next to it was a scrawled picture of a tree with a star on top.",
+   "start": 6191,
+   "end": 6341
+  },
+  {
+   "fact": "圣诞树农场当日名额已满，卢克替安娜求情说她刚失去哥哥、买树是科林最后的请求之一，店员于是同意卖给他们预先砍好的树。",
+   "anchor": "“She’s just lost her brother,” he told the guy quietly. “One of his last requests was for her to buy a tree. Surely you can slot us in at some point today?”",
+   "start": 14292,
+   "end": 14448
+  },
+  {
+   "fact": "卢克原本坚持要小树，却主动改口要丰田卡罗拉车顶能放下的最高树，因为他看出安娜总把别人的需求放在自己之前。",
+   "anchor": "“I don’t. But you do.” He’d watched and listened to her enough to know she put everyone else’s needs before her own. “And so would Colin, if he was here.”",
+   "start": 14873,
+   "end": 15027
+  }
+ ]
+}
