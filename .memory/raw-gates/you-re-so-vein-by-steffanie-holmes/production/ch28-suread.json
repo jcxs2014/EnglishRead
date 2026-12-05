@@ -1,0 +1,49 @@
+{
+ "book": "you-re-so-vein-by-steffanie-holmes",
+ "chapter": "ch28",
+ "text": "notes/books/novels/you-re-so-vein-by-steffanie-holmes/text/ch28_chapter_28_the_killer.txt",
+ "facts": [
+  {
+   "fact": "开场两句：「不妙。非常不妙。」他承认一切都不照自己的计划走。",
+   "anchor": "Nothing is going according to my plan.",
+   "start": 75,
+   "end": 113
+  },
+  {
+   "fact": "第一个变数：一个他从不想见的人以 Conclave 代表团成员的身份出现；他写信告发 Augustin 时没想到对方会亲自来。",
+   "anchor": "someone I never wished to meet shows up as part of the Conclave delegation",
+   "start": 121,
+   "end": 195
+  },
+  {
+   "fact": "他怕那个人得知自己的真相后会杀了自己——尽管两人有血缘关系。",
+   "anchor": "If he learns the truth about me, I’ve no doubt he’ll kill me too, even though we share blood.",
+   "start": 274,
+   "end": 367
+  },
+  {
+   "fact": "他赶到 Augustin 的小屋，正好看见他把 Komal 抱进屋；他在外面看了几个钟头，却看不到窗内。",
+   "anchor": "I arrive at Augustin’s cottage in time to see him carry Komal inside.",
+   "start": 379,
+   "end": 448
+  },
+  {
+   "fact": "门开时他最怕的事被坐实：Augustin 把她按在门框上吻，像要靠她呼吸。",
+   "anchor": "presses her against the frame, and kisses her like he needs her to breathe.",
+   "start": 644,
+   "end": 719
+  },
+  {
+   "fact": "他连问三个「万一」：万一他说服 Komal 退选、万一让她怀孕、万一他又一次拿走从他这里夺走的东西。",
+   "anchor": "What if once again, he gets to have what he has taken from me?",
+   "start": 902,
+   "end": 964
+  },
+  {
+   "fact": "章末他决定不再坐等 Komal 打败 Augustin——「又该我咬人了。」",
+   "anchor": "It’s time for me to bite again.",
+   "start": 1110,
+   "end": 1141
+  }
+ ]
+}
