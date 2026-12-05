@@ -1,0 +1,54 @@
+{
+  "chapter": "ch48",
+  "text": "text/ch48_chapter_48_augustin.txt",
+  "facts": [
+    {
+      "fact": "开篇：代理镇长奥古斯丁（Augustin，汉娜之父）蜷在贝丝（Beth）那辆带广藿香气味的掀背车后座，一行人冒雨赶往机库；前排是直升机驾驶员科玛尔（Komal），中间挤着艾琳（Irene）与但丁（Dante）。",
+      "anchor": "CRAMMED IN THE BACK seat of Beth’s patchouli-scented hatchback",
+      "start": 46,
+      "end": 108
+    },
+    {
+      "fact": "科玛尔把自家直升机命名为“Aishwarya”，安排贝丝、但丁、卡莉斯塔（Callista）与艾琳坐后排，奥古斯丁坐副驾；她给每人套上耳机并逐一检查安全带。",
+      "anchor": "Komal has her helicopter – Aishwarya – ready for us.",
+      "start": 1294,
+      "end": 1346
+    },
+    {
+      "fact": "科玛尔童年收集 Airfix 飞机模型，涂装总涂出线外，却花数小时让模型在空中“飞”——这段回忆解释她为何恐飞仍要驾机去救汉娜。",
+      "anchor": "When I was a kid, I collected Airfix aeroplane kits.",
+      "start": 2874,
+      "end": 2926
+    },
+    {
+      "fact": "奥古斯丁自述原本志向是从政：追随父亲进入 Dusk 议会，在宫廷花园随母亲学植物魔法，想为没有家庭的孩子改善处境；这条路径因女儿汉娜而中断。",
+      "anchor": "I intended to follow my father onto the Dusk council.",
+      "start": 3895,
+      "end": 3948
+    },
+    {
+      "fact": "科玛尔对众人谎称飞行安全，说飓风 Mindy 要到次日早晨才登陆，必须赶在那之前返航，否则大家会“在山顶晒日光浴”（即被阳光烧死）。",
+      "anchor": "Hurricane Mindy isn’t due until morning",
+      "start": 1860,
+      "end": 1899
+    },
+    {
+      "fact": "抵达石阵后，奥古斯丁看见汉娜被绑在中央石坛上，衣衫被撕开、胸口被刻入符号、血流不止而伤口不愈合；凯尔（Kael）穿金边白袍站在她上方举剑。",
+      "anchor": "splayed out over a flat stone altar in the centre of the towering stone circle",
+      "start": 10051,
+      "end": 10129
+    },
+    {
+      "fact": "凯尔自曝与奥古斯丁的“husker”（剥皮者）是笔友：对方监视奥古斯丁已久并写信告知汉娜的存在；他十年前潜入奥古斯丁父母房中杀害二人，却让婴儿逃脱。",
+      "anchor": "Your husker and I are pen pals.",
+      "start": 19586,
+      "end": 19617
+    },
+    {
+      "fact": "章末钩子：贝丝用仪式法杖击中凯尔后脑，科玛尔驾 Aishwarya 压低机头，旋翼把凯尔的头整齐削落，救下奥古斯丁与汉娜。",
+      "anchor": "Kael’s head falls neatly from his shoulders.",
+      "start": 20858,
+      "end": 20902
+    }
+  ]
+}
