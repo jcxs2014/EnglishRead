@@ -1,0 +1,54 @@
+{
+  "chapter": "ch04",
+  "text": "text/ch04_chapter_4_augustin.txt",
+  "facts": [
+    {
+      "fact": "Augustin 离开 Komal 后，在巨大腊肠狗雕像旁接上小女孩 Hannah 抱她回家；Hannah 比同龄人瘦小得多，他说自己对此负有责任。",
+      "anchor": "meeting up with Hannah on the corner beside the large sausage dog statue",
+      "start": 395,
+      "end": 467
+    },
+    {
+      "fact": "Hannah 下周过生日；Augustin 不记得自己的生日，说他们每年二月庆祝他的 Bloodeve，也照常给她过生日。",
+      "anchor": "It’s my birthday next week.",
+      "start": 1675,
+      "end": 1702
+    },
+    {
+      "fact": "自从 Gideon Blake 来到村里、开始把吸血鬼搬进 Sanctus Estate，Augustin 就害怕被人看见和 Hannah 在一起，怕族人知道真相。",
+      "anchor": "started moving vampires onto Sanctus Estate",
+      "start": 2485,
+      "end": 2528
+    },
+    {
+      "fact": "Augustin 在屋后用彩绘石头、太阳能火把和泥土小径为 Hannah 建了一座专属迷宫，因为她读了希腊神话后迷上迷宫。",
+      "anchor": "I could at least make her a labyrinth of her very own",
+      "start": 4603,
+      "end": 4656
+    },
+    {
+      "fact": "Hannah 如今痴迷开店，只想拥有一家花店卖东西给别人；Augustin 不忍告诉她她永远做不到。",
+      "anchor": "She talks about nothing else but owning a flower shop",
+      "start": 4736,
+      "end": 4789
+    },
+    {
+      "fact": "Augustin 与 Gideon 的协议订于 Gideon 爱上 Nevermore 成员 Arabella Lestrange 之前；Gideon 后来把庄园一半控制权交给她，而 Arabella 不知道 Augustin 的秘密。",
+      "anchor": "before he fell in love with Arabella Lestrange",
+      "start": 3302,
+      "end": 3348
+    },
+    {
+      "fact": "Hannah 的生日补偿是一次夜间购物之旅，前提是店主配合；Augustin 相信等 Sanctus 的吸血鬼来光顾，他们一定会配合。",
+      "anchor": "a late-night shopping trip",
+      "start": 3740,
+      "end": 3766
+    },
+    {
+      "fact": "Augustin 起初认定 Komal 参选只是玩笑，随即下定决心：如果她真参选，他必须把她拉下马。",
+      "anchor": "If she runs, I have to bring her down.",
+      "start": 6292,
+      "end": 6330
+    }
+  ]
+}
