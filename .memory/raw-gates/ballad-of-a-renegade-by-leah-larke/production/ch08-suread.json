@@ -1,0 +1,67 @@
+{
+ "book": "ballad-of-a-renegade-by-leah-larke",
+ "chapter": "ch08",
+ "text": "notes/books/novels/ballad-of-a-renegade-by-leah-larke/text/ch08_8_partner_projects.txt",
+ "facts": [
+  {
+   "fact": "Professor Wen 的水系实操课：学生用魔法给一排空加仑水壶灌水，分两队接力比赛",
+   "anchor": "the students tasked with conjuring water and filling empty gallon jugs",
+   "start": 248,
+   "end": 318
+  },
+  {
+   "fact": "水壶接力最后一棒是 Cyra 对 Akira，Akira 先灌满、水溢出壶沿，赢了比赛；Cyra 只差几秒",
+   "anchor": "water spilled over the brim of Akira’s jug",
+   "start": 2643,
+   "end": 2685
+  },
+  {
+   "fact": "Professor Hollis 宣布进化水晶「伙伴项目」配对：Akira 与 Cyra 被分到一组，要共同种一棵苹果树一学期",
+   "anchor": "Akira Rhoki and Cyra Byrogan",
+   "start": 4722,
+   "end": 4750
+  },
+  {
+   "fact": "Akira 自述身世：被父母丢在 Saraneca 孤儿院门口，后来 CCB 测试出她会吸水，才被送进 Castoria 的寄宿学校",
+   "anchor": "dumping me on the steps of a Saraneca orphanage",
+   "start": 9077,
+   "end": 9124
+  },
+  {
+   "fact": "Akira 指出全年级 102 名新生里只有四名 Clovian 出身的学生，所谓「按才录取」并不平等",
+   "anchor": "Four out of a hundred and two",
+   "start": 10259,
+   "end": 10288
+  },
+  {
+   "fact": "Cyra 承认 Akira 的生活更难，但拒绝为「自己在这里」道歉，也不肯停止争夺第一",
+   "anchor": "I will not apologize for being here",
+   "start": 10524,
+   "end": 10559
+  },
+  {
+   "fact": "Akira 用红碧玉会的邀请反击：两人天赋相当，唯一多出来的考虑就是 Cyra 的姓氏与家族权势",
+   "anchor": "Were you invited to join the Order of the Red Lapis?",
+   "start": 11484,
+   "end": 11536
+  },
+  {
+   "fact": "Pippin Howke 自述出身：父母开面包店，Nailah 家开酒馆，Akira 是 Clovian 出身，三家都没有 Syphon",
+   "anchor": "My parents run a bakery",
+   "start": 17381,
+   "end": 17404
+  },
+  {
+   "fact": "Pippin 邀请 Cyra/Aurelia 次日去湖边 Midfyre 野餐，说自己不会游泳所以否决了划船",
+   "anchor": "Never learned to swim",
+   "start": 16882,
+   "end": 16903
+  },
+  {
+   "fact": "结尾：Pippin 一走，Aurelia 立刻说「我们绝对不去」湖边的野餐",
+   "anchor": "We are absolutely not going",
+   "start": 19768,
+   "end": 19795
+  }
+ ]
+}
