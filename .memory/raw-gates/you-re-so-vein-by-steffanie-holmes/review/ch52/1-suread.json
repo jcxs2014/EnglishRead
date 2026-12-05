@@ -1,0 +1,18 @@
+{
+  "chapter": "ch52",
+  "text": "text/ch52_chapter_52_augustin.txt",
+  "facts": [
+    {
+      "fact": "全章只有两句：奥古斯丁视角先是一个词“COLD.”，再补“Rather cold.”——承接上一章他被割断的藤蔓抛入洪水，浑身冰冷、意识所剩无几。",
+      "anchor": "COLD.\n\n\nRather cold.",
+      "start": 42,
+      "end": 62
+    },
+    {
+      "fact": "章节标题标注 Augustin 视角，正文仅两行体感白描、无对话无动作，以极短篇幅制造坠水后的生死悬念。",
+      "anchor": "Chapter 52: Augustin",
+      "start": 0,
+      "end": 20
+    }
+  ]
+}
