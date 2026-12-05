@@ -1,0 +1,55 @@
+{
+ "book": "and-so-it-begins-by-tk-eldridge",
+ "chapter": "ch03",
+ "text": "notes/books/novels/and-so-it-begins-by-tk-eldridge/text/ch03_chapter_3.txt",
+ "facts": [
+  {
+   "fact": "1803 年纽约，塞巴斯蒂安最先病倒，那个夏天又热又湿",
+   "anchor": "It was Sebastien that had become ill first.",
+   "start": 60,
+   "end": 103
+  },
+  {
+   "fact": "父亲艾蒂安·阿尔诺是阿尔努男爵，1789 年率全家逃离法国大革命迁居纽约",
+   "anchor": "Their father, Etienne Arnault, Baron de St. Auban of Arnoux, had brought his family from France in 1789",
+   "start": 325,
+   "end": 428
+  },
+  {
+   "fact": "医生诊断为黄热病，封锁了他们的庄园宅邸",
+   "anchor": "Yellow fever, the doctor declared, and quarantined their manor home.",
+   "start": 1003,
+   "end": 1071
+  },
+  {
+   "fact": "母亲卡桑德拉最先去世；此前他们已失去五个未满两岁的孩子",
+   "anchor": "Some may consider it a blessing that their mother Cassandra had died first",
+   "start": 1207,
+   "end": 1281
+  },
+  {
+   "fact": "叔叔塞巴斯蒂安擅自转化约瑟芬：他有选择，却没给她选择",
+   "anchor": "He had had a choice, but he did not give her one",
+   "start": 2385,
+   "end": 2433
+  },
+  {
+   "fact": "约瑟芬约七十年后才摆脱叔叔的控制",
+   "anchor": "it was about seventy years before she could finally break free of Uncle Sebastien’s hold",
+   "start": 4133,
+   "end": 4221
+  },
+  {
+   "fact": "塞巴斯蒂安那晚闯入她房间企图施暴，她反抗击退了他",
+   "anchor": "He came to her room that night and tried to force himself on her.",
+   "start": 6402,
+   "end": 6467
+  },
+  {
+   "fact": "她砍下他的头，收拾财物，并让仆人把箱子装上马车",
+   "anchor": "She beheaded him, packed up her things and the household’s valuables",
+   "start": 6769,
+   "end": 6837
+  }
+ ]
+}
