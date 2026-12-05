@@ -1,0 +1,55 @@
+{
+ "book": "42-tales-from-life-by-richard-dawkins",
+ "chapter": "ch16",
+ "text": "notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/text/ch16_15_the_jellyfish_s_tale.txt",
+ "facts": [
+  {
+   "fact": "水母是“水母型”（medusa），是刺胞动物另一种主要形态。",
+   "anchor": "A jellyfish is a medusa, the other great morph type that the cnidarians have to offer.",
+   "start": 79,
+   "end": 165
+  },
+  {
+   "fact": "水母像一只倒过来的大海葵，口/肛门在身体下方。",
+   "anchor": "It’s like a large sea anemone turned upside down, with the mouth/anus on the underside.",
+   "start": 166,
+   "end": 253
+  },
+  {
+   "fact": "水母触手可以非常长，纪录超过 30 米。",
+   "anchor": "The record is more than 30 metres.",
+   "start": 389,
+   "end": 423
+  },
+  {
+   "fact": "搏动的主要目的不是移动，而是让水流过触手，提高遇见浮游猎物的几率。",
+   "anchor": "The main purpose of the pulsation is not so much to get anywhere, more to drive a current of water past the tentacles",
+   "start": 527,
+   "end": 644
+  },
+  {
+   "fact": "水母不主动追捕猎物，也不主动逃避捕食者，所以“辐射对称”的解释仍成立。",
+   "anchor": "A jellyfish doesn’t actively pursue a prey animal, nor does it actively flee from predators.",
+   "start": 817,
+   "end": 909
+  },
+  {
+   "fact": "浮游生物的昼夜垂直迁移最早是二战中海军用声呐探测潜艇时注意到的。",
+   "anchor": "This was first noticed in the Second World War by naval personnel using sonar to detect submarines.",
+   "start": 1137,
+   "end": 1236
+  },
+  {
+   "fact": "太平洋 Mercherchar 岛上的水母湖是咸水湖，与海地下相通，住着 2000 万只 Mastigias 属水母。",
+   "anchor": "It’s a saltwater lake, communicating with the sea underground, and it’s home to 20 million jellyfish of the genus Mastigias.",
+   "start": 2322,
+   "end": 2446
+  },
+  {
+   "fact": "水母每天追随太阳：早晨到湖东端，傍晚到西端，因树荫挡光而停在离岸不远处。",
+   "anchor": "Every day the jellyfish follow the sun, going to the east end of the lake in the morning, the west end in the evening.",
+   "start": 2509,
+   "end": 2627
+  }
+ ]
+}
