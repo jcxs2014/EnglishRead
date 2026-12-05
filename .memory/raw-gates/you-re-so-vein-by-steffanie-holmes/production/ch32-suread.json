@@ -1,0 +1,19 @@
+{
+ "book": "you-re-so-vein-by-steffanie-holmes",
+ "chapter": "ch32",
+ "text": "notes/books/novels/you-re-so-vein-by-steffanie-holmes/text/ch32_chapter_32_augustin.txt",
+ "facts": [
+  {
+   "fact": "全章四句：Augustin 先自问为什么那样做，再承认她尝起来像李子、自己还想再来一次。",
+   "anchor": "WHY DID I DO THAT?",
+   "start": 42,
+   "end": 60
+  },
+  {
+   "fact": "末句：他承认还想再来一次。",
+   "anchor": "I want to do it again.",
+   "start": 109,
+   "end": 131
+  }
+ ]
+}
