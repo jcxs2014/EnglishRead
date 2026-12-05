@@ -76,7 +76,7 @@ modified: "2026-12-05"
 
 **中文理解**：柏拉图五种正多面体之一是四面体；把线框四面体蘸进肥皂水，四个面上各得到一层平的三角形皂膜；再插进吸管在中间吹一个小泡，就得到图 A 中间那个弯曲得很美的泡。
 
-**关键词**：Plato’s five regular solids / tetrahedron / wire frame / dipped in soapy water / flat triangular film / inserted a straw / blow a small bubble / beautifully curved bubble
+**关键词**：Plato’s five regular solids / tetrahedron / wire frame / dipped in soapy water / flat triangular film / insert a straw / blow a small bubble / beautifully curved bubble
 
 **为什么这样写**：作者把"物理能造出什么形状"从断言变成一套可复述的操作：先是正多面体这个几何前提，再是蘸皂液得到平膜，最后是靠加一步——吹气——把平膜变成曲面。读者在想象里做完这三步，就明白 Thompson 凭什么相信曲面也归表面张力管。
 
