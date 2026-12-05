@@ -1,0 +1,48 @@
+{
+  "chapter": "ch11",
+  "text": "text/ch11_chapter_11_augustin.txt",
+  "facts": [
+    {
+      "fact": "Gideon 连发消息猜 Augustin 恨 di Sangro 的原因（弄脏魔法书、泼血、抢镜、造谣牙贴面），并说会一直猜下去。",
+      "anchor": "tell me why you hate di Sangro",
+      "start": 279,
+      "end": 309
+    },
+    {
+      "fact": "Augustin 翻看从 Dusk Court 图书馆带走的魔法书，想找治自己胃病的方子。",
+      "anchor": "I took it from the Dusk Court library when I left",
+      "start": 1340,
+      "end": 1389
+    },
+    {
+      "fact": "Hannah 提醒他答应过的生日购物之旅；他担心 Komal 鼓动店主不给夜间营业，吸血鬼会挤满少数开门的店。",
+      "anchor": "Because you promised me my birthday shopping trip",
+      "start": 3067,
+      "end": 3116
+    },
+    {
+      "fact": "Augustin 发短信问 Komal 是否有魔法型不适，Komal 回呛称自己健康得很，还叫他 coffin-boy。",
+      "anchor": "Are you in any way afflicted with some kind of magical malaise",
+      "start": 4573,
+      "end": 4635
+    },
+    {
+      "fact": "他试着写一首押韵小诗回敬，写到一半全部删掉。",
+      "anchor": "I hit delete on the absurd little poem",
+      "start": 6220,
+      "end": 6258
+    },
+    {
+      "fact": "报纸报道：Gorilla Gardener 把 Chirag Ahuja 家门前的草坪铺满红花，Chirag 当天凌晨刚结束住院癌症治疗回家。",
+      "anchor": "returned from an extended stay in hospital for cancer treatment",
+      "start": 6809,
+      "end": 6872
+    },
+    {
+      "fact": "Chirag 受访说 Komal 竞选市长是为了让 Gorilla Gardener 这类古怪又美好的人能继续留在村里。",
+      "anchor": "My daughter Komal is running for mayor",
+      "start": 7487,
+      "end": 7525
+    }
+  ]
+}

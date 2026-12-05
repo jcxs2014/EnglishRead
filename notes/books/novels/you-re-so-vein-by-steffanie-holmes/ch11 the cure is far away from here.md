@@ -46,7 +46,7 @@ modified: "2026-12-05"
 
 **中文理解**：「你也许赢在魅力，赢在微笑和话术。你把毫无防备的选民一个个圈进来。可要说把 Argleton 拨回正轨，你毫无机会，因为我会赢下这个夜晚……」
 **关键词**：win at charm, at smiles and spin / rope unsuspecting voters in / I’ll win the night
-**为什么这样写**：他在押韵：charm 对 spin、in 对 right、night 收尾，节奏是打油诗那种轻快的四拍。内容却是他平时不肯说出口的判词——她靠魅力和话术拉票，选民毫无防备。最后一行 I’ll win the night 把「夜晚」这个词留给他自己：吸血鬼的时段、他的主场，也暗暗呼应她方才说的「离这里越远越好」。写到这里断了，因为被人打断。
+**为什么这样写**：他在押韵：spin 对 in、right 对 night，节奏是打油诗那种轻快的四拍。内容却是他平时不肯说出口的判词——她靠魅力和话术拉票，选民毫无防备。最后一行 I’ll win the night 把「夜晚」这个词留给他自己：吸血鬼的时段、他的主场，也暗暗呼应她方才说的「离这里越远越好」。写到这里断了，因为被人打断。
 **读者视角提示**：一首没写完、也没发出去的诗，是这一章最坦白的地方：他承认她赢在魅力，也承认自己只赢在夜晚。诗停下的地方，正是他心思最软的地方。
 
 > **原句 6:** "“We live in a very special place,” Ahuja reminds this reporter, standing shakily from his wheelchair to hug me before encouraging me to pick some of the flowers for myself. “My daughter Komal is running for mayor to make sure that people like the Gorilla Gardener, who make this town special, get to continue being their weird and wonderful selves. It would be a sad day if this village lost its whimsy and magic.”"
