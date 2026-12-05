@@ -1,0 +1,79 @@
+{
+ "book": "42-tales-from-life-by-richard-dawkins",
+ "chapter": "ch44",
+ "text": "notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/text/ch44_epilogue.txt",
+ "facts": [
+  {
+   "fact": "作者上学时作文结尾用“Thus we see”；为本书想一个什么样的“Thus we see”？",
+   "anchor": "When I was at school, we used to end our essays with a “Thus we see”",
+   "start": 27,
+   "end": 95
+  },
+  {
+   "fact": "海克尔《自然界的艺术形态》100 幅图没有可辨认的顺序；有些类群图多，青蛙只有一页。",
+   "anchor": "the 100 pictures in Haeckel’s Art Forms in Nature are arranged in no decided order that I can detect.",
+   "start": 232,
+   "end": 333
+  },
+  {
+   "fact": "作者从海克尔画廊选 42 幅并非随机：选的是他有话可说的生物；有些 Tale 之间有自然过渡（Worm/Trilobite/Decapod；Gastropod 在 Ammonite 之后）。",
+   "anchor": "My selection of 42 from Haeckel’s gallery is not random.",
+   "start": 586,
+   "end": 642
+  },
+  {
+   "fact": "写作时作者再次惊叹动植物确保生存（及基因生存）的方式之精细复杂；兰花、蝙蝠、瓶子草；生命里贯穿着无意识的经济平衡计算。",
+   "anchor": "Writing the Tales, I was yet again astonished by the detailed and complicated perfection of the ways animals and plants ensure their own survival",
+   "start": 1032,
+   "end": 1177
+  },
+  {
+   "fact": "这些故事让人对达尔文自然选择的精准力量生出近乎敬畏之感；但本书也接近 D’Arcy Thompson 的结构主义，两者互补不矛盾。",
+   "anchor": "These stories cannot fail to arouse a feeling almost of reverence for the sharply focused power of Darwinian natural selection.",
+   "start": 1655,
+   "end": 1782
+  },
+  {
+   "fact": "“熟悉的麻醉剂”钝化感受：我们看不见圆网有多奇妙；海星、黏菌、真菌菌丝、放射虫、地衣、瓶子草、蜘蛛都像“火星人”。",
+   "anchor": "The anaesthetic of familiarity dulls our sensitivity: we just don’t see how truly amazing an orb web is.",
+   "start": 2656,
+   "end": 2760
+  },
+  {
+   "fact": "土星 274 颗卫星中第六大的 Enceladus 是 Carolyn Porco 认为的最佳生命候选，但作者仍会惊讶；生命之岛可能彼此相距极远。",
+   "anchor": "Enceladus, sixth largest of Saturn’s 274 moons, is the best candidate according to my friend Carolyn Porco",
+   "start": 3054,
+   "end": 3160
+  },
+  {
+   "fact": "我们只有一份生命样本（Life 1.0，基于 DNA 与蛋白质）；碳基很可能（Kroto 论证），蛋白质酶可能，但未必同样 20 种氨基酸；遗传系统必须数字化，DNA 未必普遍。",
+   "anchor": "we have a sample of only one life, Life 1.0, based on DNA and protein.",
+   "start": 3447,
+   "end": 3517
+  },
+  {
+   "fact": "大象细胞并不比老鼠细胞大，只是数量更多；陆地生命是细胞构成的，但这是否普遍未知。",
+   "anchor": "An elephant’s cells are not bigger than a mouse’s. There’s just more of them.",
+   "start": 5164,
+   "end": 5241
+  },
+  {
+   "fact": "每个细胞都复制完整基因组、其中大部分从不读取，这种冗余会让任何有经济头脑的工程师惊讶。",
+   "anchor": "The fact that the entire genome is duplicated in every cell, although most of it is never read there",
+   "start": 5424,
+   "end": 5524
+  },
+  {
+   "fact": "若行星永远浓雾笼罩，回声定位的演化是可预测的；电鱼、眼睛（Land 说九种设计，动物界都出现过）。",
+   "anchor": "If there is a planet that is perpetually shrouded in thick fog, the evolution of echolocation is predictable.",
+   "start": 6737,
+   "end": 6846
+  },
+  {
+   "fact": "若本书有一个“Thus we see”，作者想就是：地球生命保存与传递基因的多样性已足够两辈子惊奇。",
+   "anchor": "If there is a “thus we see” to be discerned here, I suppose it is that.",
+   "start": 9465,
+   "end": 9536
+  }
+ ]
+}
