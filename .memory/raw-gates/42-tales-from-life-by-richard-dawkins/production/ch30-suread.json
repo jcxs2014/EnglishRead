@@ -1,0 +1,61 @@
+{
+ "book": "42-tales-from-life-by-richard-dawkins",
+ "chapter": "ch30",
+ "text": "notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/text/ch30_29_the_spider_s_tale.txt",
+ "facts": [
+  {
+   "fact": "几年前 BBC 邀请 Dawkins 参加《Seven Wonders》系列，他提名并讲述了蝙蝠的耳朵、钢琴家的手指、胚胎、Attenborough 与蜘蛛网等七件世界奇观。",
+   "anchor": "the BBC invited me to take part in a series called Seven Wonders",
+   "start": 89,
+   "end": 153
+  },
+  {
+   "fact": "跳蛛的长距离猛扑由头胸部肌肉驱动：肌肉收缩把液体高压压入中空的腿，腿伸展，把蜘蛛弹出约十五倍体长。",
+   "anchor": "The muscles that do the business are not in the legs at all but in the main body, the so-called cephalothorax.",
+   "start": 3024,
+   "end": 3134
+  },
+  {
+   "fact": "蜘蛛常在一天后吃掉自己的网以回收大部分蛋白质，而织一张网通常只花一小时或更少。",
+   "anchor": "Moreover, spiders often eat their web after only one day, thereby recycling most of the protein.",
+   "start": 3924,
+   "end": 4020
+  },
+  {
+   "fact": "蜘蛛先放一根带黏性端的长丝借风粘到对岸，沿丝过去并一路剪短收拢，同时放出新丝，这条新丝后来成为网心向外辐射的头两根辐条。",
+   "anchor": "This new thread is destined to constitute the first two spokes radiating out from the centre of the finished web.",
+   "start": 6699,
+   "end": 6812
+  },
+  {
+   "fact": "球蛛丝的胶珠内藏丝圈，昆虫撞网时丝圈松开又卷回，从而避免把猎物像蹦床一样弹回去。",
+   "anchor": "the trampoline effect is averted by the unravelling and ravelling of the coils in the beadlets",
+   "start": 8923,
+   "end": 9017
+  },
+  {
+   "fact": "Cyclosa 属以网心稳定丝带（stabilimentum）形似更大的假蜘蛛闻名，Dawkins 倾向接受这是自然选择加强的拟态这一解释。",
+   "anchor": "One genus, Cyclosa, is especially famous for this.",
+   "start": 9195,
+   "end": 9245
+  },
+  {
+   "fact": "1977 年 Sahlins 出版《The Use and Abuse of Biology》，用一整章批亲属选择，并说狩猎采集者的语言没有分数。",
+   "anchor": "Sahlins published The Use and Abuse of Biology: An Anthropological Critique of Sociobiology",
+   "start": 20514,
+   "end": 20605
+  },
+  {
+   "fact": "Dawkins 给出亲属系数 r：亲子与全同胞 1/2，半同胞、侄辈与孙辈 1/4，表亲 1/8。",
+   "anchor": "Offspring and full siblings (r=1/2) are genetically twice as close as half-siblings, nieces or grandchildren (r=1/4), and four times as close as first cousins (r=1/8).",
+   "start": 18826,
+   "end": 18993
+  },
+  {
+   "fact": "Dawkins 用思想实验收尾：若海豚能造出百米宽的细目渔网，会成为头条；蜘蛛按比例做到了同样的事，却被当成麻烦。",
+   "anchor": "Imagine that marine biologists suddenly discover a population of dolphins that manufacture fine-meshed fishing nets 100 metres wide.",
+   "start": 23326,
+   "end": 23458
+  }
+ ]
+}
