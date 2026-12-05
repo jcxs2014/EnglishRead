@@ -1,0 +1,55 @@
+{
+ "book": "and-so-it-begins-by-tk-eldridge",
+ "chapter": "ch01",
+ "text": "notes/books/novels/and-so-it-begins-by-tk-eldridge/text/ch01_chapter_1.txt",
+ "facts": [
+  {
+   "fact": "1910 年，乔乘私人铁路车厢从芝加哥前往波士顿，同行者是怀尔德医生与助手爱迪生·詹姆斯",
+   "anchor": "Jo sat primly in the rail car as it rattled its way from Chicago to Boston.",
+   "start": 71,
+   "end": 146
+  },
+  {
+   "fact": "乔的叔叔塞巴斯蒂安只存在于纸面上，这节车厢实际属于乔；叔叔越界后她确保他再也不能那样做",
+   "anchor": "her uncle only existed on paper these days",
+   "start": 652,
+   "end": 694
+  },
+  {
+   "fact": "哈佛的陈述失败后，乔说这意味他们只能靠自己来做",
+   "anchor": "It just means we have to do this on our own.",
+   "start": 4623,
+   "end": 4667
+  },
+  {
+   "fact": "乔提议建立超自然情报网络，怀尔德当场给它取名 S.I.N.",
+   "anchor": "The Supernatural Intelligence Network. S.I.N. is an excellent acronym, too.",
+   "start": 9302,
+   "end": 9377
+  },
+  {
+   "fact": "怀尔德提议落脚 DC 附近亚历山德里亚，他有一位女巫朋友伊莱贾·斯塔布勒",
+   "anchor": "His name is Elijah Stabler, his father ran an apothecary out of the home for a while in the mid-1800’s",
+   "start": 5508,
+   "end": 5610
+  },
+  {
+   "fact": "爱迪生考虑后宣布完全加入这项新事业",
+   "anchor": "I’m in. All the way in.",
+   "start": 9790,
+   "end": 9813
+  },
+  {
+   "fact": "乔是吸血鬼，怀尔德与爱迪生是女巫，另一名狼形者助手留下代课",
+   "anchor": "Dr. Wilder was a witch, as was Edison, and Jo was a vampire.",
+   "start": 3575,
+   "end": 3635
+  },
+  {
+   "fact": "乔担心若爱迪生离开，她就得抹掉他的记忆",
+   "anchor": "I’d hate to have to charm his memories away.",
+   "start": 8532,
+   "end": 8576
+  }
+ ]
+}
