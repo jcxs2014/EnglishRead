@@ -1,0 +1,61 @@
+{
+ "book": "42-tales-from-life-by-richard-dawkins",
+ "chapter": "ch25",
+ "text": "notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/text/ch25_24_the_brachiopod_s_tale.txt",
+ "facts": [
+  {
+   "fact": "海克尔图里那只“鸟蛤”其实是腕足动物，与软体动物没有亲缘，相似来自趋同演化",
+   "anchor": "It isn’t even a mollusc. It has no connection with molluscs.",
+   "start": 236,
+   "end": 296
+  },
+  {
+   "fact": "双壳软体动物的两壳分左右，腕足动物的两壳分背腹，所以图中的壳左右对称",
+   "anchor": "The two shells of a brachiopod are on its upper (dorsal) and lower (ventral) sides",
+   "start": 871,
+   "end": 953
+  },
+  {
+   "fact": "Lingula 真正像的是 Lingulella，化石出自加拿大 Burgess Shale 与中国澄江，年代逾 5 亿年",
+   "anchor": "What Lingula really resembles is Lingulella, a genus of fossil brachiopods",
+   "start": 1760,
+   "end": 1834
+  },
+  {
+   "fact": "放射性同位素测年把寒武纪起点定在 5.41 亿年前",
+   "anchor": "Current estimates of the start of the Cambrian period put it at 541 million years ago.",
+   "start": 5123,
+   "end": 5209
+  },
+  {
+   "fact": "所谓“同时”其实摊开在约 2000 万年里，作者据此质疑“突然”的字面义",
+   "anchor": "that particular “around” was smeared over some 20 million years",
+   "start": 6872,
+   "end": 6935
+  },
+  {
+   "fact": "地质学家通过岩石化学性质推算，寒武纪初期氧含量显著上升，作者列为大爆发的可能推手",
+   "anchor": "Oxygen levels increased significantly near the beginning of the Cambrian.",
+   "start": 8152,
+   "end": 8225
+  },
+  {
+   "fact": "猞猁捕食能力的每次改进都逼野兔演化反制，反之亦然，这就是军备竞赛的相互升级",
+   "anchor": "Every evolutionary improvement in the prey-catching ability of lynxes puts pressure on hares",
+   "start": 9930,
+   "end": 10022
+  },
+  {
+   "fact": "Kauffman 称寒武纪谱系图“从上往下”填满，即先有门后有属种，作者斥为荒谬",
+   "anchor": "the chart was filled in from the top down",
+   "start": 15589,
+   "end": 15630
+  },
+  {
+   "fact": "Parker 以 38 个动物门与 38 次“重大遗传事件”论证门级差异不能逐步演化",
+   "anchor": "Thirty-eight animal phyla have evolved on earth.",
+   "start": 25927,
+   "end": 25975
+  }
+ ]
+}
