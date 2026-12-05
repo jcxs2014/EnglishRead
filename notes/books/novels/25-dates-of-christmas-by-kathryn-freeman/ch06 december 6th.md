@@ -21,12 +21,14 @@ modified: "2026-12-05"
 **为什么这样写**：任务只有四个词，却比前五天的攀岩、滑板都重。她一直用「保持原样」来否认死亡，作者把这个心理机制写得很直白：kid herself。 clutter 这个词很妙，杂物本来是负面的，在这里却成了「他还在」的证据。
 **读者视角提示**：注意「Together」是科林特意加的。他连自己死后妹妹要怎么清理房间都想到了，这份周到本身就是一种残忍的温柔。
 
+
 > **原句 2:** "The moment she pushed open the door she realized it was a mistake to go in alone. The scent of Colin’s favorite cologne hit her right where it hurt, in her chest. It still looked like he would walk into it at any minute. A sock hung out of one of his drawers."
 
 **中文理解**：推开门的那一刻她就知道，一个人进来是个错误。科林最爱的古龙水气味直直撞在她最疼的地方——胸口。房间看起来仍像他随时会走进来。一只袜子从抽屉里耷拉出来。
 **关键词**：mistake to go in alone / cologne / walk into it at any minute / A sock hung out
 **为什么这样写**：击溃她的不是遗物，是气味——最看不见、最躲不开的东西。接着是那只耷拉的袜子：一个再普通不过的生活细节，却比任何照片都更像「他刚离开一会儿」。作者用「随时会走进来」和「袜子还挂着」把死亡的不可逆写成日常的暂停键。
 **读者视角提示**：气味会在这本书里反复出现。记住古龙水、洗衣粉、柑橘——它们比语言更早把人带回过去。
+
 
 > **原句 3:** "Before she had the chance, a pair of thickly muscled arms wrapped around her and held her against the brick wall of his chest. The fight whooshed out of her. The soggy mess of a woman who remained clung to him as if he was a human life raft and sobbed her heart out."
 
@@ -35,12 +37,14 @@ modified: "2026-12-05"
 **为什么这样写**：第一章她还想捶他的胸，这一章同一堵胸成了墙和救生筏。whooshed out 写的是怒气被抽走的声音，soggy mess 则把自己写得很难看——正因为难看，这个拥抱才不像浪漫桥段，而像真正的救助。
 **读者视角提示**：卢克没有说「别哭」，也没有问「你还好吗」。他只是抱住她。对他这种不擅长说话的人，身体就是他的语言。
 
+
 > **原句 4:** "“There’s never a good time.” Realization dawned and she broke away from the warmth of his embrace to look up at his implacable face. “You had to do this for your mom.” “I did.” His gaze swept round Colin’s room. “But she was organized. She’d done most of the sorting out months before she died.”"
 
 **中文理解**：「永远没有合适的时候。」她忽然明白了，从他怀抱的温暖里挣开，抬头看他那张看不出情绪的脸。「你为你妈妈做过这件事。」「做过。」他的目光扫过科林的房间。「但她很有条理。她去世前几个月就把大部分东西整理好了。」
 **关键词**：never a good time / Realization dawned / for your mom / organized
 **为什么这样写**：他先给出一句经验之谈，她立刻把它接回他的过去。implacable 又出现了，但这次她看穿那只是脸。他承认「做过」时没有情绪，转而说母亲「organised」——用称赞母亲的方式来避开自己的痛。两个失去至亲的人，一个刚崩溃，一个早已练成不崩溃。
 **读者视角提示**：他说母亲「提前整理好」，其实是在说：她连死都替他省事。这份体贴让他更难受，也为后面他替安娜挡浴室埋下伏笔。
+
 
 > **原句 5:** "“And you think he’d be happier knowing his favorite jumper was sitting on a shelf in his wardrobe, waiting to be eaten by moths, instead of being enjoyed by someone who’d bought it from a thrift store, the donation going towards doing some good?”"
 
@@ -49,12 +53,14 @@ modified: "2026-12-05"
 **为什么这样写**：卢克不讲大道理，只给两个画面：虫蛀的毛衣 vs 被人穿着的毛衣。他不否定纪念，只否定「存放」——把爱变成 moth food 才是真的浪费。这句问话很长，像一口气把逻辑推到底，也像在说服自己：他当年扔掉母亲的遗物，必须是对的。
 **读者视角提示**：注意他争的不是衣服，是「怎样才算不辜负」。安娜要留，他要放；两种都是爱，只是一个向后看，一个向前看。
 
+
 > **原句 6:** "“He was my brother too,” he snapped. Then immediately regretted it as she reared back, her jaw falling open in shock. “I’m going to make a drink,” he said roughly, dumping the bag on the floor."
 
 **中文理解**：「他也是我的兄弟，」他脱口而出。随即后悔了——她猛地往后一缩，下巴惊得张开。「我去弄杯喝的，」他粗声粗气地说，把袋子扔在地上。
 **关键词**：my brother too / snapped / immediately regretted / roughly
 **为什么这样写**：这句话他憋了很久，出口却是在吵架的当口，所以是 snapped。她惊的不是内容，是他竟然敢这么说——在血缘上，他不是。他马上用「去弄杯喝的」逃开，把刚暴露的感情重新盖住。作者让他先越界再撤退，比直接表白更真实。
 **读者视角提示**：这句是本章的转折。安娜一直用「我哥哥」划定所有权，卢克第一次提出自己也有份。
+
 
 > **原句 7:** "“It’s beyond clear to me now that Colin fits into that category as much for you as he does . . . did for me.” “He wasn’t my brother,” he said roughly. “But I loved him like he was.”"
 
@@ -63,6 +69,7 @@ modified: "2026-12-05"
 **为什么这样写**：安娜先替他确认「你失去的也是至亲」，他却先纠正事实——不是兄弟——再给出更重的一句：爱得像兄弟。Wasn’t 和 loved 之间有一个停顿，那是他给自己划的界线，也是他允许自己承认感情的地方。roughly 说明这句话对他来说并不容易。
 **读者视角提示**：他把「事实」和「感情」分开说，正好说明他这个人：不夸大身份，但也不否认爱。
 
+
 > **原句 8:** "“Would you sit down and look at this book with me? Give me some of the stories behind the pictures? I promise to go back and finish clearing his room after.”"
 
 **中文理解**：「你愿意坐下来陪我看看这本书吗？给我讲讲照片背后的故事？我保证看完就回去把房间清完。」
@@ -70,12 +77,21 @@ modified: "2026-12-05"
 **为什么这样写**：安娜没有逼他继续清理，而是请他做一件更私人的事：讲照片。I promise 是她给他的退路——看完还可以回到任务里，不必一次把伤口全打开。这个请求把「整理遗物」暂时变成「一起回忆」，是本章从痛转向暖的关键。
 **读者视角提示**：她开始主动向他要「卢克版本的科林」。这是她第一次承认，哥哥还有她不知道的一面。
 
+
 > **原句 9:** "“Best Bromance,” he read out the heading above the photo. And smiled despite the ache in his chest. “I don’t know why we clicked, it seems bizarre looking back on it.”"
 
 **中文理解**：「最佳兄弟情，」他念出照片上方的标题。胸口发疼，他还是笑了。「我不知道我们为什么会投缘，现在回头看，挺不可思议的。」
 **关键词**：Best Bromance / smiled despite / clicked / bizarre
-**为什么这样写**：标题是高中年鉴的玩笑，笑点在于两个完全不像的人被写成一对。smiled despite the ache 把两种情绪压在同一秒：他怀念，也仍然疼。bizarre 不是否认友情，而是承认它没有道理——一个优等生和一个总被功课卡住的少年，偏偏成了彼此最好的朋友。
+**为什么这样写**：标题是高中年鉴的玩笑，笑点在于两个完全不像的人被写成一对。smiled despite the ache 把两种情绪压在同一秒：他怀念，也仍然疼。bizarre 不是否认友情，而是承认它没有道理——两个看起来不像会投缘的人，偏偏成了彼此最好的朋友。
 **读者视角提示**：这张照片是全书里少数「过去的卢克」的证据。记住他年轻时的长发和笑，后面他再板着脸，你可以想起他也曾这样笑过。
+
+
+> **原句 10:**"He was starting to realize he’d do anything for this woman. And not just because he knew it was what Colin would have wanted. He liked her, admired her. And was attracted to her a little too much considering he couldn’t act on it, yet still had another twenty odd days of living with her. “Name it.”"
+
+**中文理解**：他开始意识到，自己愿意为这个女人做任何事——不只是因为这是科林所愿。他喜欢她、欣赏她，也被她吸引得太多，而他们还要同住二十来天。「说吧。」
+**关键词**：do anything for this woman / not just because / liked her, admired her / another twenty odd days
+**为什么这样写**：这是本章的落点：卢克第一次承认自己的动机不全是科林。三个短句 liked / admired / attracted 一层层加码，最后那句 another twenty odd days 把倒计时又摆出来——感情已经越界，时间却还在走。「Name it」是他对安娜请求的回答，也是他给自己下的判词。
+**读者视角提示**：记住这个「Name it」——他答应得毫不犹豫，说明他早就想答应。后面的每一次退，都要拿这一句对照。
 
 ## 本章词汇
 
