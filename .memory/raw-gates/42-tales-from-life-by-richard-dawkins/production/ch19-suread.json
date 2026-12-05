@@ -1,0 +1,43 @@
+{
+ "book": "42-tales-from-life-by-richard-dawkins",
+ "chapter": "ch19",
+ "text": "notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/text/ch19_18_the_choanoflagellate_s_tale.txt",
+ "facts": [
+  {
+   "fact": "每个领鞭虫细胞通常有一根像长鞭的鞭毛，从漏斗状结构里伸出。",
+   "anchor": "Each choanoflagellate cell typically has what looks like a long whip protruding from inside a funnel.",
+   "start": 258,
+   "end": 359
+  },
+  {
+   "fact": "Choane 在希腊语里是“漏斗”，flagellum 在拉丁语里是“鞭子”。",
+   "anchor": "Choane, in Greek, means funnel, and flagellum in Latin means whip",
+   "start": 360,
+   "end": 425
+  },
+  {
+   "fact": "有些领鞭虫自由游泳，另一些（海克尔画的大多数）群体生活、以基部固着。",
+   "anchor": "Others, including most of those illustrated by Haeckel, are colonial and anchored at their base.",
+   "start": 543,
+   "end": 639
+  },
+  {
+   "fact": "鞭毛内部是 11 根微管：两根在中央，外围一圈 9 根，且这 9 根是双联体。",
+   "anchor": "Inside the whip are eleven microtubules, two running down the centre, surrounded by a ring of nine microtubules",
+   "start": 876,
+   "end": 987
+  },
+  {
+   "fact": "9+2 结构极其特征化且普遍，必然继承自一个遥远的共同祖先，连精子尾部都一样。",
+   "anchor": "This 9+2 pattern is so characteristic and ubiquitous, it certainly is inherited from a remote ancestor.",
+   "start": 1020,
+   "end": 1123
+  },
+  {
+   "fact": "纤毛是微型鞭毛，遍布动物界与原生生物界；纤毛虫和喇叭虫（Stentor）的纤毛排成阵列。",
+   "anchor": "Cilia are miniature flagella, and they are commonly found throughout the animal and protist kingdoms.",
+   "start": 1302,
+   "end": 1403
+  }
+ ]
+}
