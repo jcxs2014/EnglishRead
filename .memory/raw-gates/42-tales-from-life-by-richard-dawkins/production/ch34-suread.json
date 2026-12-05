@@ -1,0 +1,67 @@
+{
+ "book": "42-tales-from-life-by-richard-dawkins",
+ "chapter": "ch34",
+ "text": "notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/text/ch34_33_the_pitcher_plant_s_tale.txt",
+ "facts": [
+  {
+   "fact": "食物链每一环都有不可避免的低效，形成所谓“百分之十定律”。",
+   "anchor": "There is inevitable inefficiency at each link in the chain, giving rise to the so-called 10 per cent rule.",
+   "start": 356,
+   "end": 462
+  },
+  {
+   "fact": "有些植物吃动物（多为昆虫），以此获得部分能量，哪怕只是光合作用的补充。",
+   "anchor": "Some plants eat animals, mostly insects, and obtain a portion of their energy that way, even if only as a supplement to photosynthesis.",
+   "start": 900,
+   "end": 1035
+  },
+  {
+   "fact": "捕蝇草更壮观：用威胁性闭合的“颚”把猎物关起来，闭合不到半秒，由感觉毛触发。",
+   "anchor": "More spectacular are Venus fly traps, which imprison them behind menacingly closing jaws.",
+   "start": 1327,
+   "end": 1416
+  },
+  {
+   "fact": "瓶子草习性至少在三个植物科中独立演化：新大陆的 Sarraceniaceae、旧大陆的 Nepenthaceae。",
+   "anchor": "The pitcher habit has evolved independently in at least three separate plant families, principally the Sarraceniaceae in the New World, and the Nepenthaceae in the Old World.",
+   "start": 2073,
+   "end": 2247
+  },
+  {
+   "fact": "捕虫瓶是一片变态叶（捕蝇草也是），像带活板门盖子的宽敞水桶。",
+   "anchor": "It’s a modified leaf (as is the Venus fly trap).",
+   "start": 2440,
+   "end": 2488
+  },
+  {
+   "fact": "花蜜分泌在瓶口加厚的唇——peristome 上；这唇很滑，昆虫一踩就滑进水里淹死，被酶消化。",
+   "anchor": "The nectar is secreted around the rim of the pitcher, a thickened lip called the peristome. The peristome is slippery.",
+   "start": 3115,
+   "end": 3233
+  },
+  {
+   "fact": "有些瓶子草“借”动物的颚来切碎食物：瓶内住着 nepenthephiles（蝇蛆、螨、蜘蛛等），对消化酶免疫。",
+   "anchor": "some pitcher plants borrow animal jaws to chop up their food.",
+   "start": 3827,
+   "end": 3888
+  },
+  {
+   "fact": "看起来它们的服务是被收买的：瓶水不腐臭而富氧，内壁叶绿素比外壁多，作者推测植物向瓶水供氧作为报酬。",
+   "anchor": "It looks as though their services are bought.",
+   "start": 5401,
+   "end": 5446
+  },
+  {
+   "fact": "若瓶唇是干的，蚂蚁会回巢留下化学踪迹、招来同伴；下次下雨，滑唇就利用蚂蚁的社交习性大开杀戒。",
+   "anchor": "But if it’s dry, you hurry back to the nest, laying down a chemical trail to recruit other workers to the nectar.",
+   "start": 7055,
+   "end": 7168
+  },
+  {
+   "fact": "Bauer 等人在婆罗洲用滴灌控制 N. rafflesiana 单个捕虫瓶的干湿；间歇干湿的瓶抓到更多蚂蚁。",
+   "anchor": "They manipulated the wetness or dryness of individual pitchers of Nepenthes rafflesiana, using a drip water feeder.",
+   "start": 7750,
+   "end": 7865
+  }
+ ]
+}
