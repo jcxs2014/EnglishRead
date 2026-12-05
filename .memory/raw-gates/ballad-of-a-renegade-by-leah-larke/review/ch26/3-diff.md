@@ -6,8 +6,8 @@
 - **编**：
   - 未发现。
 - **错**：
-  - **阻断** B2 中文理解/读者视角提示（错译）：把 a life left behind 译成「被抛下的人生」，并据此说「她觉得自己被丢下」；原意是她主动留在身后的生活。 证据：text/ch26_26_the_photograph.txt — 'finery evoking a life left behind'
-  - **阻断** B10 为什么这样写（跨章）：把「死在 Willowwood 的鬼」标为第五章；原句在第三章。 证据：text/ch03_3_the_saloon.txt:110
+  - **阻断** B2 中文理解/读者视角提示（错译）：把 a life left behind 译成「被抛下的人生」，并据此说「她觉得自己被丢下」；原意是她主动留在身后的生活。 证据：text/ch26_26_the_photograph.txt:56「finery evoking a life left behind」（她主动留在身后的生活）
+  - **阻断** B10 为什么这样写（跨章）：把「死在 Willowwood 的鬼」标为第五章；原句在第三章。 证据：text/ch03_3_the_saloon.txt:110「someone who died at Willowwood」
   - **提示** B1 中文理解（格式）：「把藏在水晶碎片从靴子里取出」缺「的」，语句不通。 证据：—
 - 跨章/数字/施事专项：
   - 中文理解/读者视角提示（错译）：把 a life left behind 译成「被抛下的人生」，并据此说「她觉得自己被丢下」；原意是她主动留在身后的生活。

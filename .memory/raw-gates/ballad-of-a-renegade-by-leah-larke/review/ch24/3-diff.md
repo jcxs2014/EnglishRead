@@ -6,7 +6,7 @@
 - **编**：
   - 未发现。
 - **错**：
-  - **阻断** B11 为什么这样写（跨章）：把《Myths and Legends》课与 Primorians 标为第七章；原文在第八章。 证据：text/ch08_8_partner_projects.txt:189
+  - **阻断** B11 为什么这样写（跨章）：把《Myths and Legends》课与 Primorians 标为第七章；原文在第八章。 证据：text/ch08_8_partner_projects.txt:189「Galodia Mao's massively overwrought tome on the Primorians」
   - **提示** B12 读者视角提示（跨章）：写「Kade 这个名字，下一章就会印证」；ch25 无 Kade，他在 ch24 被提名、ch26 再被问起。 证据：/usr/bin/grep -n -i "kade" text/ch25*.txt → 无输出，退出码 1
 - 跨章/数字/施事专项：
   - 为什么这样写（跨章）：把《Myths and Legends》课与 Primorians 标为第七章；原文在第八章。

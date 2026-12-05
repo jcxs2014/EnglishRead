@@ -6,7 +6,7 @@
 - **编**：
   - 未发现。
 - **错**：
-  - **阻断** B1 读者视角提示（施事）：把「他死了几天」判给 Cyra；原文是 Aedan 说的。 证据：text/ch31_31_wilderness_exercise.txt:74
+  - **阻断** B1 读者视角提示（施事）：把「他死了几天」判给 Cyra；原文是 Aedan 说的。 证据：text/ch31_31_wilderness_exercise.txt:74「He's been dead for days,」he managed to say.（Aedan）
 - 跨章/数字/施事专项：
   - 读者视角提示（施事）：把「他死了几天」判给 Cyra；原文是 Aedan 说的。
 - 处置：全部已在工作树修复；chapter.sh 复跑 rc=0。

@@ -6,7 +6,7 @@
 - **编**：
   - 未发现。
 - **错**：
-  - **阻断** B10 读者视角提示（数字）：写「下一章的两天」；ch11 没有两天制的试炼（two days 只指 Akira 感冒卧床）。 证据：/usr/bin/grep -n -i "two days\|two-day\|second day\|first day" text/ch11*.txt → 仅 'next two days'（感冒）
+  - **阻断** B10 读者视角提示（数字）：写「下一章的两天」；ch11 没有两天制的试炼（two days 只指 Akira 感冒卧床）。 证据：text/ch11_11_the_gauntlet_trials.txt:68 仅「Akira stayed in bed for the next two days」（感冒），无试炼时长
   - **提示** B2 中文理解（格式）：中文理解夹用英文 hindsight。 证据：—
   - **提示** B3 为什么这样写（越权）：写「全书第一次让她在别人面前失控」；无逐章穷举支撑。 证据：—
   - **提示** B6 读者视角提示（越权）：写「第一次在 Cyra 面前显出脑子」；无逐章穷举支撑。 证据：—
