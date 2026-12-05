@@ -1,6 +1,6 @@
 # ch05 · R3 漏/编/错对账
 
-- 语料：`text/ch05_chapter_5.txt`（9,155 字符）
+- 语料：`text/ch05_chapter_5.txt`（8,656 字符）
 - 素读：`1-suread.json` 8 条事实，8/8 锚点自校验通过
 - 机器：`2-machine.json` rc=0（5 块全命中）；`gate.sh` EXIT=0
 

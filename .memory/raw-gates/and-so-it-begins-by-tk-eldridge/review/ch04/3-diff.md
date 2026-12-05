@@ -1,6 +1,6 @@
 # ch04 · R3 漏/编/错对账
 
-- 语料：`text/ch04_chapter_4.txt`（8,986 字符）
+- 语料：`text/ch04_chapter_4.txt`（9,491 字符）
 - 素读：`1-suread.json` 8 条事实，8/8 锚点自校验通过
 - 机器：`2-machine.json` rc=0（6 块全命中）；`gate.sh` EXIT=0
 
