@@ -15,7 +15,7 @@ modified: "2026-12-05"
 - 车内坦白局：狭小空间里，她把最不愿说的往事讲给一个认识两周的人
 - 替她愤怒：他骂对方懦夫，她却替前任说话，愤怒与维护错位
 - 是或否的问题：全章标题落在"你还爱他吗"，答案只有两个词
-- 靠着睡着：她没有回答"要不要靠"，身体先替她回答
+- 靠着睡着：她没有说"要不要靠"，身体先替她回答
 
 **人物弧线**：Nico 从好奇、试探到替她不平，最后学会把心动收起来；Faith 从"我没事"的硬撑，到承认五年、四个月零三天，再到说出两声"No"，第一次在他面前真正松动。
 
@@ -29,9 +29,9 @@ modified: "2026-12-05"
 
 **关键词**：chat app / at the top of the screen / the line forming between her brows / typing, then deleting, then typing again
 
-**为什么这样写**：这一块全是动作，没有一句心理描写，却把"放不下"写得最清楚。typing, then deleting, then typing again 是三个连续动作，比"她很犹豫"有力得多——她连一句话都发不出去。眉心那道线是他看见的，作者只给他看这个，不给他看屏幕上的字，读者和她之间也隔着一层。手机屏光成为车厢里唯一的光源，像把她的秘密照给旁边的人看。
+**为什么这样写**：这一块全是动作，没有一句心理描写，却把"放不下"写得最清楚。typing, then deleting, then typing again 是三个连续动作，比"她很犹豫"有力得多——她连一句话都发不出去。眉心那道线是他看见的，作者只给他看这个，不给他看屏幕上的字，读者和她之间也隔着一层。手机屏光成为车厢里的一小片光源，像把她的秘密照给旁边的人看。
 
-**读者视角提示**：注意"他在看她的屏幕"这件事本身：他已经在越界了，只是还没开口。下一块他就会把看见的说出来。
+**读者视角提示**：注意"他在看她的屏幕"这件事本身：他已经在越界了，只是还没开口。他已经把看见的变成了问题，下一块是她给答案。
 
 ---
 
@@ -53,7 +53,7 @@ modified: "2026-12-05"
 
 **关键词**：He’s my ex / blurted / cutting him off / figured it out / jaw snapped shut
 
-**为什么这样写**：blurted 和 cutting him off 两个词都带"抢"的意味——她不等他问完就自己说了，像是再憋下去会更难受。后半句把"你早就知道"说出口，是先把难堪揽到自己身上：与其被你揭穿，不如我自己承认。jaw snapped shut 写他的反应：他本来准备好了一套追问，结果一个字也用不上了。
+**为什么这样写**：blurted 和 cutting him off 两个词都带"抢"的意味——她不等他问完就自己说了，像是再憋下去会更难受。后半句把"你早就知道"说出口，是先把难堪揽到自己身上：与其被你揭穿，不如我自己承认。jaw snapped shut 写他的反应：他没想到她会自己说，一时接不上话。
 
 **读者视角提示**：她说的不是"他是我前男友"，而是"他是我前任"——一个已经归档的词。可她手机里还留着那个人的脸，这个词和那个屏幕之间的落差，就是这一章要写的东西。
 
@@ -65,7 +65,7 @@ modified: "2026-12-05"
 
 **关键词**：her voice sounding so sad / his heart ache / five years / before I left for my last mission
 
-**为什么这样写**：五年和"最后一次出差前"两个信息放在一起，残酷才成立：不是感情淡了慢慢分开，是在她要去灾区出长差的前夜被切断。作者让她自己说，不用"她被抛弃了"这种总结句；他的 heart ache 是唯一的反应，也把读者的位置固定在"旁听者"这一侧。句子短，停顿重，像是每说一句都要喘一下。
+**为什么这样写**：五年和"最后一次出差前"两个信息放在一起，残酷才成立：不是感情淡了慢慢分开，是在她要去出长差的前夜被切断。作者让她自己说，不用"她被抛弃了"这种总结句；他的 heart ache 是唯一的反应，也把读者的位置固定在"旁听者"这一侧。句子短，停顿重，像是每说一句都要喘一下。
 
 **读者视角提示**：记住"五年"这个数字。后面她替他辩解、说"我没事"，都要拿这个数字来衡量。
 
@@ -89,7 +89,7 @@ modified: "2026-12-05"
 
 **关键词**：That’s bullshit / snapped / five years / courtesy / call it quits / What a coward
 
-**为什么这样写**：他替她说出了她不敢说的判断。snapped 说明他压不住火，这股火里有一种替她不值的急切。courtesy 这个词把分手从"感情问题"拉到"教养问题"：哪怕要结束，也该给一个说法。What a coward 是整章最直白的一句评价，作者让他说，是因为她不会说。
+**为什么这样写**：他替她说出了她不敢说的判断。snapped 说明他压不住火，这股火里有一种替她不值的急切。courtesy 这个词把分手从"感情问题"拉到"教养问题"：哪怕要结束，也该给一个说法。What a coward 是一句很直白的评价，作者让他说，是因为她不会说。
 
 **读者视角提示**：注意下一块她的反应——她没有顺着他的怒气走，反而替对方辩解。这不是她软弱，是她还在用"他不是那种人"保护自己爱过的那五年。
 
@@ -137,15 +137,27 @@ modified: "2026-12-05"
 
 ---
 
-> **原句 10:** "So instead, he relaxed, keeping his breath steady, the soft scent of delicate flowers teasing his nose with every inhale. And for the first time since he moved to Manila, he wished they’d stay stuck in traffic for just a little bit longer."
+> **原句 10:** "A sudden nudge jolted him awake. He glanced at his seatmate, ready to ask if she needed anything, then stilled when he realized that the warm weight on his shoulder was Faith. She had fallen asleep earlier too, and the last thing he remembered when he nodded off was seeing her lean against the window. But she must’ve shifted, and now she rested against him, still asleep."
+
+**中文理解**：一阵轻推把他惊醒。他看向旁边的座位，正想问她需不需要什么，却在意识到肩上的暖意是 Faith 时停住了。她先前也睡着了，他闭眼前最后记得的画面是她靠着窗；可她一定是挪过位置，现在正靠着他，还睡着。
+
+**关键词**：a sudden nudge / the warm weight on his shoulder / lean against the window / shifted / rested against him, still asleep
+
+**为什么这样写**：这一块写的是"她主动靠过来"却没醒：她原本靠窗，中途挪到他肩上，说明身体先于意识选了他。他"stilled"——不是推开，也不是叫醒，是停住不动，把这一刻让给她睡。全章从"她对着前任的手机"走到"她靠在他肩上"，两个画面都是她不说话的身体动作，作者用同一个逻辑收束：她的身体比嘴诚实。
+
+**读者视角提示**：注意她是从窗边"挪"过来的，不是一开始就靠着他。这个 shift 比任何告白都更像选择。
+
+---
+
+> **原句 11:** "So instead, he relaxed, keeping his breath steady, the soft scent of delicate flowers teasing his nose with every inhale. And for the first time since he moved to Manila, he wished they’d stay stuck in traffic for just a little bit longer."
 
 **中文理解**：于是他放松下来，保持呼吸平稳，每次吸气都有那缕细致的花香撩过鼻尖。自从搬到 Manila 以来，他第一次希望他们能在这段堵车里再多待一会儿。
 
 **关键词**：relaxed / keeping his breath steady / the soft scent of delicate flowers / wished they’d stay stuck / a little bit longer
 
-**为什么这样写**：结尾没有写"他喜欢她"，只写他控制呼吸、闻她的香水、希望堵车更久。relaxed 和 keeping his breath steady 是克制，delicate flowers 回指公交车上的那一嗅，把两章的气味连成一条线。wished they'd stay stuck in traffic 是全章唯一一次他承认自己想要时间停下来——不是要她回应，只是想让这一刻长一点。
+**为什么这样写**：结尾没有写"他喜欢她"，只写他控制呼吸、闻她的香水、希望堵车更久。relaxed 和 keeping his breath steady 是克制，delicate flowers 回指 ch04 公交车上的那一嗅，把两章的气味连成一条线。wished they'd stay stuck in traffic 是全章唯一一次他承认自己想要时间停下来——不是要她回应，只是想让这一刻长一点。
 
-**读者视角提示**：这一章以"希望堵车"结束，和开头的"期待回程"正好合上。作者没有让关系更进一步，只让他学会在不能前进的时候，享受停住的那一会儿。
+**读者视角提示**：这一章以"希望堵车"结束：作者没有让关系更进一步，只让他学会在不能前进的时候，享受停住的那一会儿。
 
 ## 本章词汇
 
