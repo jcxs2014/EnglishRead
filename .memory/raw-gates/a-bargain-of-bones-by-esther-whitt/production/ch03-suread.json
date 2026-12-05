@@ -1,0 +1,67 @@
+{
+ "book": "a-bargain-of-bones-by-esther-whitt",
+ "chapter": "ch03",
+ "text": "notes/books/novels/a-bargain-of-bones-by-esther-whitt/text/ch03_3_seraphina.txt",
+ "facts": [
+  {
+   "fact": "1. Garrow 给她看通缉告示：她被定为 Hollow，等候 Grace-Abandonment 的 Writ",
+   "anchor": "Designation: HOLLOW",
+   "start": 10922,
+   "end": 10941
+  },
+  {
+   "fact": "2. 告示写明任何援助都等于援助被诅咒者，所以 Garrow 拒卖退烧膏",
+   "anchor": "Any aid rendered is aid rendered to the damned",
+   "start": 10977,
+   "end": 11023
+  },
+  {
+   "fact": "3. 她发现通缉文书在她还没离开 Valdenmere 公路前就已写好",
+   "anchor": "They had written it before I'd made it off the road",
+   "start": 11257,
+   "end": 11308
+  },
+  {
+   "fact": "4. 两名见习骑士从干草棚下走过，其中一个说她春天在 Greywater 守了六小时",
+   "anchor": "She held the Greywater step for six hours in the spring",
+   "start": 15537,
+   "end": 15592
+  },
+  {
+   "fact": "5. 灼热已爬到肘上并向锁骨蔓延，她想起 Alvin 的话：它到心脏就停",
+   "anchor": "It gets to the heart",
+   "start": 16597,
+   "end": 16617
+  },
+  {
+   "fact": "6. 她回忆 Soren 在 Ashcroft 回廊替她包扎，承认自己当年会为他不动",
+   "anchor": "I would have held still for him if the chapterhouse burned around us",
+   "start": 17343,
+   "end": 17411
+  },
+  {
+   "fact": "7. 她想明白 Soren 的忠诚会让他把她交出去，因为那是他被塑造的爱",
+   "anchor": "Hand her over so the Light could finish its work",
+   "start": 18601,
+   "end": 18649
+  },
+  {
+   "fact": "8. 她放弃使用会连累 Garrow 上绞架的教团银币",
+   "anchor": "I found I couldn't do that to him. Or to anyone. Even now.",
+   "start": 19872,
+   "end": 19930
+  },
+  {
+   "fact": "9. 她起身的理由：若她今晚被抓，Writ 之后剑会提前落到 Petra 手里",
+   "anchor": "the sword would come free",
+   "start": 20132,
+   "end": 20157
+  },
+  {
+   "fact": "10. 她绕过东门、北上踏过溺死的里程碑，走进 Wastes",
+   "anchor": "Ahead, the Wastes watched.",
+   "start": 24816,
+   "end": 24842
+  }
+ ]
+}
