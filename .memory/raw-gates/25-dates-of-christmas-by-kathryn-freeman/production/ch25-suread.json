@@ -1,0 +1,49 @@
+{
+ "book": "25-dates-of-christmas-by-kathryn-freeman",
+ "chapter": "ch25",
+ "text": "notes/books/novels/25-dates-of-christmas-by-kathryn-freeman/text/ch25_december_25th.txt",
+ "facts": [
+  {
+   "fact": "卢克说他还买了火鸡。",
+   "anchor": "I even bought a turkey.",
+   "start": 3191,
+   "end": 3214
+  },
+  {
+   "fact": "圣诞当天收到科林写给两人的信。",
+   "anchor": "it’s from Colin. To both of us.",
+   "start": 4261,
+   "end": 4292
+  },
+  {
+   "fact": "科林说降临历是为了让两个最亲近他的人认识彼此。",
+   "anchor": "I always thought it was wrong that the two people I loved the most, who were the closest to me, didn’t know each other.",
+   "start": 5946,
+   "end": 6065
+  },
+  {
+   "fact": "科林在给安娜的信里希望卢克想明白、好好待她。",
+   "anchor": "I just hope that best friend of mine comes to his senses and does right by you.",
+   "start": 9128,
+   "end": 9207
+  },
+  {
+   "fact": "卢克对安娜说「我爱你」。",
+   "anchor": "“I’m in love with you, Anna.",
+   "start": 12440,
+   "end": 12468
+  },
+  {
+   "fact": "安娜求卢克留下。",
+   "anchor": "“Then stay, please.”",
+   "start": 14018,
+   "end": 14038
+  },
+  {
+   "fact": "安娜说她爱卢克。",
+   "anchor": "Because I love you, too.",
+   "start": 14161,
+   "end": 14185
+  }
+ ]
+}
