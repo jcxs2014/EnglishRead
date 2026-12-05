@@ -1,0 +1,79 @@
+{
+ "book": "42-tales-from-life-by-richard-dawkins",
+ "chapter": "ch23",
+ "text": "notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/text/ch23_22_the_lichen_s_tale.txt",
+ "facts": [
+  {
+   "fact": "作者给地衣下定义：地衣是被光合伙伴改造的真菌；并注明 OED 同时接受 lie-kin 与 litchin 两种读音。",
+   "anchor": "A lichen (pronounced lie-kin or litchin – the Oxford English Dictionary allows both) is a fungus transfigured by a photosynthetic partner",
+   "start": 72,
+   "end": 209
+  },
+  {
+   "fact": "作者把地衣的共生深度与珊瑚—虫黄藻、植物—菌根相比，说地衣把共生推到更深的一层。",
+   "anchor": "But lichens carry symbiosis to an altogether deeper level.",
+   "start": 485,
+   "end": 543
+  },
+  {
+   "fact": "作者说地衣的外形既不像真菌也不像藻，看起来像全新类型的生物。",
+   "anchor": "It looks like a whole new type of organism.",
+   "start": 1094,
+   "end": 1137
+  },
+  {
+   "fact": "作者说多数地衣不止一个真菌加一个光合伙伴，而是一个住着其他真菌、细菌、微小蠕虫和缓步动物的群落。",
+   "anchor": "A lichen is home to other fungi, bacteria, microscopic worms and the charismatically adorable tardigrades.",
+   "start": 2122,
+   "end": 2228
+  },
+  {
+   "fact": "作者点明缓步动物是最有可能熬过星际空间暴露的动物；并说它们被送入太空十天、无空气无水、受正常致死剂量辐射仍存活。",
+   "anchor": "If any animal might have a chance of surviving exposure to interplanetary space, it’s a tardigrade.",
+   "start": 2505,
+   "end": 2604
+  },
+  {
+   "fact": "作者举 Parmelina tiliacea 为例：先干燥、再在 -196°C 液氮里浸一周，仍能复活。",
+   "anchor": "Lichens of the species Parmelina tiliacea even revived after being first dried out and then plunged for a week in liquid nitrogen at minus 196°C.",
+   "start": 2971,
+   "end": 3116
+  },
+  {
+   "fact": "作者说地衣能耐受相当于人类致死剂量 12,000 倍的放射性。",
+   "anchor": "They can tolerate radioactivity at 12,000 times the lethal dose for humans.",
+   "start": 3228,
+   "end": 3303
+  },
+  {
+   "fact": "作者说有些地衣估计已活了 8,000 年以上，随后补一句 \"So far.\"。",
+   "anchor": "Some are estimated to have lived more than 8,000 years.",
+   "start": 3730,
+   "end": 3785
+  },
+  {
+   "fact": "作者说两个共生伙伴的基因组在地衣体内保持分离，因此严格说来没有“地衣基因”。",
+   "anchor": "The genomes of the symbiotic partners remain separate in the body of the lichen.",
+   "start": 4270,
+   "end": 4350
+  },
+  {
+   "fact": "作者承认地衣不符合他“共享繁殖单元才会形成最亲密共生”的预测，并说自己是 reluctantly 记下这一点。",
+   "anchor": "I now reluctantly have to record that lichens do not.",
+   "start": 6041,
+   "end": 6094
+  },
+  {
+   "fact": "作者定义 isidia 为地衣表面的指状突起，断落后可被风吹到新地点长成克隆地衣。",
+   "anchor": "Isidia are finger-like outgrowths of a lichen’s surface.",
+   "start": 6917,
+   "end": 6973
+  },
+  {
+   "fact": "作者定义 soredia 为像灰尘一样聚在地衣表面的小颗粒，每个含少量被菌丝包裹的光合细胞。",
+   "anchor": "Soredia are small granules that gather, like dust, on a lichen’s surface.",
+   "start": 7188,
+   "end": 7261
+  }
+ ]
+}
