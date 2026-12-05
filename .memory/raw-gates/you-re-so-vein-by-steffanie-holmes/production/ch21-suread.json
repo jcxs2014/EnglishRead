@@ -1,0 +1,55 @@
+{
+ "book": "you-re-so-vein-by-steffanie-holmes",
+ "chapter": "ch21",
+ "text": "notes/books/novels/you-re-so-vein-by-steffanie-holmes/text/ch21_chapter_21_komal.txt",
+ "facts": [
+  {
+   "fact": "Dante 借「午夜低语」在她颅内说话：他知道她和朋友们在查吸血鬼凶案，而且她正被人小心盯着看。",
+   "anchor": "I know that you and your friends are investigating the husker. You’re being watched carefully.",
+   "start": 356,
+   "end": 450
+  },
+  {
+   "fact": "Dante 说 Kael Morrigan 不是为了人鬼关系才离开城堡，他来是因为知道 Augustin 在推动改法；他想警告 Augustin，但对方不听，认为 Augustin 会听她的。",
+   "anchor": "He came specifically because he knew Augustin was asking for these law changes.",
+   "start": 633,
+   "end": 712
+  },
+  {
+   "fact": "他给出一个可验证的示好：Kael 不太可能是凶手，并暗示下一个该看的地方；他说自己受 Dusk Court 魔法约束不得泄密，这是不背誓能说的极限（紧接着的原句要她仔细看 Lilac）。",
+   "anchor": "I’m bound by Dusk Court magic to never reveal our secrets, and this is the most I can say without breaking an oath",
+   "start": 1444,
+   "end": 1558
+  },
+  {
+   "fact": "血喝完的那一刻 Dante 的声音就消失了；她放下空杯，说自己为「手几乎没抖」而自豪，只说了句「喝完了」。",
+   "anchor": "Dante’s voice vanishes the moment the blood runs out.",
+   "start": 1614,
+   "end": 1667
+  },
+  {
+   "fact": "她想让 Augustin 看她，他却对着一副盔甲说话，还从口袋里取出一块缀着亮珠的宝石色布片，郑重地披在盔甲肩上。",
+   "anchor": "He removes an object from his pocket – a beautiful, jewel-coloured scrap of fabric edged with sparkling beads – and drapes it reverently around the suit of armour’s shoulders.",
+   "start": 2798,
+   "end": 2973
+  },
+  {
+   "fact": "他把昨夜的表白解释成患了一场「棺材炎」——一种会令吸血鬼产生幻觉的罕见重病。",
+   "anchor": "I’ve been suffering from a bout of coffinitis.",
+   "start": 3240,
+   "end": 3286
+  },
+  {
+   "fact": "他称自己在病中误以为自己对她生了情意，如今「病情好转」，承认当时的行为愚蠢，并希望两人忘掉这件不愉快的事。",
+   "anchor": "I was suffering under the mistaken impression that I had developed an affection for you.",
+   "start": 3458,
+   "end": 3546
+  },
+  {
+   "fact": "她抢在他回应前转身离开，一路走到 Reginald 那辆「死亡陷阱」车旁才哭出来。",
+   "anchor": "I turn before he can respond, before he can say something else that sounds sensible but feels like a stake between the ribs.",
+   "start": 5118,
+   "end": 5242
+  }
+ ]
+}
