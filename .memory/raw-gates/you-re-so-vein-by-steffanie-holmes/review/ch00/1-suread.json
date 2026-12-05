@@ -1,0 +1,54 @@
+{
+  "chapter": "ch00",
+  "text": "text/ch00_front_matter_gazette_articles_and_poster.txt",
+  "facts": [
+    {
+      "fact": "本地餐馆老板、Argleton Axolotls 板球队队长 Chirag Ahuja 宣布退出村长（市长）竞选。",
+      "anchor": "local restaurateur, captain of the Argleton Axolotls cricket team",
+      "start": 149,
+      "end": 214
+    },
+    {
+      "fact": "Ahuja 解释退选原因：他的癌症复发，妻子 Diya 决定（他也承认妻子总是对的）他应专注健康。",
+      "anchor": "that is, my wife, Diya, has decided",
+      "start": 481,
+      "end": 516
+    },
+    {
+      "fact": "Ahuja 的竞选纲领是“Bold, Bright, and Beautiful”，计划把 Old Mill 改造成过山车公园、举办国际美食节、给市政建筑刷上鲜艳颜色。",
+      "anchor": "turning the Old Mill into a roller-coaster park",
+      "start": 831,
+      "end": 878
+    },
+    {
+      "fact": "Ahuja 退选后，地方议员 Augustin Durant 预计以压倒性多数胜选；他的纲领是可依赖性、稳健财政政策、反对深夜巴士服务。",
+      "anchor": "popular local councillor Augustin Durant",
+      "start": 929,
+      "end": 969
+    },
+    {
+      "fact": "匿名“游击园丁”再次出手，在 Rose & Wimple 酒馆外的坑洞周围种上一圈鲜艳花朵，花是从未见过的康乃馨品种。",
+      "anchor": "adding a border of bright blooms to the pothole outside the Rose & Wimple",
+      "start": 1253,
+      "end": 1326
+    },
+    {
+      "fact": "督察 Haynes 表示按镇条例这些花技术上算涂鸦，警告游击园丁把活动限制在自己菜地，否则将招致他的怒火。",
+      "anchor": "according to town ordinances, they’re technically graffiti",
+      "start": 1859,
+      "end": 1917
+    },
+    {
+      "fact": "酒吧告示板上的竞选海报称 Augustin Durant 已作为议员服务 Argleton 及周边县十年。",
+      "anchor": "as a council member for the last ten years",
+      "start": 2228,
+      "end": 2270
+    },
+    {
+      "fact": "海报被人手写追加一句“Komal Ahuja, will you kindly STOP messing with my posters?”，暗示 Komal 一直在破坏 Augustin 的竞选海报。",
+      "anchor": "Komal Ahuja, will you kindly STOP messing with my posters?",
+      "start": 2841,
+      "end": 2899
+    }
+  ]
+}
