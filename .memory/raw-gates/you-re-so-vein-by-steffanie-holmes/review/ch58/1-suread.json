@@ -1,0 +1,48 @@
+{
+  "chapter": "ch58",
+  "text": "text/ch58_chapter_58_augustin.txt",
+  "facts": [
+    {
+      "fact": "众人回到 Argleton：洪水、山体滑坡、倒树切断道路，房屋屋顶被掀，一排联排屋像巨型多米诺一样相互倾倒。",
+      "anchor": "a street of townhouses toppled into each other like giant dominoes",
+      "start": 481,
+      "end": 547
+    },
+    {
+      "fact": "Augustin 照料刚转化的 Komal；Dante 送来上好年份的血（di Sangro 酒庄）；家人被告知 Komal 生病、暂住 Black Crag 城堡，因她的小屋已被洪水冲毁。",
+      "anchor": "We tell her family that she’s sick and will be living at Black Crag",
+      "start": 895,
+      "end": 962
+    },
+    {
+      "fact": "Gorilla Gardener（Augustin）连夜出动，修补民宅花园、给医院与养老村送免费花束。",
+      "anchor": "the Gorilla Gardener works overtime, skulking through the night-time shadows",
+      "start": 1534,
+      "end": 1610
+    },
+    {
+      "fact": "Hannah 与 Augustin 也住进 Black Crag（Reginald 提议、Alaric 勉强同意）；Nevermore 书店成了社区枢纽，Beth 为 Hannah 做了六个月的抑制饥渴药。",
+      "anchor": "She made Hannah a six-month supply of that elixir that curbs her hunger.",
+      "start": 2431,
+      "end": 2503
+    },
+    {
+      "fact": "回小屋查看：两棵倒树砸烂迷宫，花圃被连根拔起，房子只剩一堆瓦砾与泡烂的书。",
+      "anchor": "Two trees have fallen over the labyrinth, smashing it to pieces.",
+      "start": 3382,
+      "end": 3446
+    },
+    {
+      "fact": "唯一幸存的是信箱，红旗竖起——有信。",
+      "anchor": "the letterbox stands sentinel – the only remnant of our life here",
+      "start": 4176,
+      "end": 4241
+    },
+    {
+      "fact": "章末 Augustin 不再绝望，开始想象在原址建新屋：直升机坪、红花园、窗边三把椅子，以及一副双人棺材。",
+      "anchor": "perhaps a helipad, and a garden of red flowers, and three seats",
+      "start": 4529,
+      "end": 4592
+    }
+  ]
+}
