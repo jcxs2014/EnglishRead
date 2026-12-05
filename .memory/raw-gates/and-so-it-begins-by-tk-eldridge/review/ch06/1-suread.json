@@ -1,0 +1,55 @@
+{
+ "book": "and-so-it-begins-by-tk-eldridge",
+ "chapter": "ch06",
+ "text": "notes/books/novels/and-so-it-begins-by-tk-eldridge/text/ch06_chapter_6.txt",
+ "facts": [
+  {
+   "fact": "关系：Lisa 仍跟随 Jo 工作，但她已嫁给猎人 Ian Sommers，有两个孩子（一个上高中、一个在 Georgetown University 读大学）。",
+   "anchor": "married to a hunter named Ian Sommers with two kids",
+   "start": 2483,
+   "end": 2534
+  },
+  {
+   "fact": "关系：Simon 指出 William Harrington 是白宫幕僚长，同时也是 shifter，其情报供 SIN 使用。",
+   "anchor": "William Harrington is the White House Chief of Staff",
+   "start": 5537,
+   "end": 5589
+  },
+  {
+   "fact": "关系：Simon 提议把 Jace Mellin 派去当 William 的新私人助理；Jace 此前已做 Simon 的助手六个月。",
+   "anchor": "I want to send Jace Mellin in as",
+   "start": 12100,
+   "end": 12132
+  },
+  {
+   "fact": "关系：Joe 将在今天会上介绍 Olivia Shen 作为自己的接任者，她从里斯本远程接入。",
+   "anchor": "Joe will be introducing Olivia as his replacement today",
+   "start": 3956,
+   "end": 4011
+  },
+  {
+   "fact": "日期：Jo 经历过 1918 年西班牙流感大流行，当时美国死了数十万人、全球约五千万人。",
+   "anchor": "Spanish flu pandemic of 1918",
+   "start": 739,
+   "end": 767
+  },
+  {
+   "fact": "数字：Magnus 问 SIN 成立以来换过多少届政府，Jo 回答自 1901 年以来共 22 位总统。",
+   "anchor": "Twenty-two Presidents since 1901",
+   "start": 10775,
+   "end": 10807
+  },
+  {
+   "fact": "数字：Simon 说过去三周内发现有若干团体行动方式几乎彼此一致。",
+   "anchor": "over the past three weeks",
+   "start": 6012,
+   "end": 6037
+  },
+  {
+   "fact": "日期：Olivia 报告她此刻在西班牙 Valencia，昨天一群激进分子烧毁了一所学校。",
+   "anchor": "a group of radicals burned down a school yesterday",
+   "start": 8443,
+   "end": 8493
+  }
+ ]
+}
