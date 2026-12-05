@@ -1,0 +1,55 @@
+{
+ "book": "42-tales-from-life-by-richard-dawkins",
+ "chapter": "ch03",
+ "text": "notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/text/ch03_2_the_hummingbird_s_tale.txt",
+ "facts": [
+  {
+   "fact": "红喉蜂鸟（Archilocus colubris）不停歇飞越墨西哥湾，航程 500 英里",
+   "anchor": "500 miles non-stop across the Gulf of Mexico in the case of the ruby-throated hummingbird, Archilocus colubris",
+   "start": 854,
+   "end": 964
+  },
+  {
+   "fact": "波音梦想客机起飞前装约 90 吨燃油",
+   "anchor": "The Dreamliner is filled to the gunwales with about 90 tonnes of fuel before the flight",
+   "start": 2090,
+   "end": 2177
+  },
+  {
+   "fact": "蜂鸟正常体重约 4 克，为 500 英里迁徙加油后升到 6 克",
+   "anchor": "The hummingbird’s normal weight is about 4 grams, rising to 6 grams after tanking up for the epic 500-mile migration",
+   "start": 2295,
+   "end": 2411
+  },
+  {
+   "fact": "Endler 把孔雀鱼移植到有捕食者和无捕食者的溪流",
+   "anchor": "Endler transplanted guppies into streams, some of which had predators, others happened to be free of them",
+   "start": 8483,
+   "end": 8588
+  },
+  {
+   "fact": "移植到无捕食者溪流的孔雀鱼随时间演化出更鲜艳的颜色",
+   "anchor": "Over time, fish transplanted into a stream without predators evolved brighter colours",
+   "start": 8590,
+   "end": 8675
+  },
+  {
+   "fact": "Fisher 在 1930 年化解了 Wallace 的反对",
+   "anchor": "Wallace’s objection was resolved in 1930 by Ronald Fisher",
+   "start": 11133,
+   "end": 11190
+  },
+  {
+   "fact": "以色列动物学家 Zahavi 与「昂贵信号＝真实价值徽章」的论述关联最深",
+   "anchor": "The emphasis on costly signals as a badge of genuine worth is largely associated with the Israeli zoologist Amotz Zahavi",
+   "start": 13463,
+   "end": 13583
+  },
+  {
+   "fact": "Grafen 的数学建模为 Zahavi 的 handicap principle 定案",
+   "anchor": "It took the mathematics of Alan Grafen to settle the matter in Zahavi’s favour",
+   "start": 20392,
+   "end": 20470
+  }
+ ]
+}
