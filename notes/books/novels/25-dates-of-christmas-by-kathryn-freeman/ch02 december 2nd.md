@@ -9,7 +9,7 @@ modified: "2026-12-05"
 
 - **一句话概括**：降临历第二天是「挂圣诞装饰」；安娜追问出卢克的过去——十岁随母亲从英国来美、母亲十五年前死于乳腺癌——装饰时卢克一句「这些都是为你买的」刺伤安娜，又隔着门道歉，答应穿圣诞毛衣、戴驯鹿头饰，最后在假笑里笑出了真。
 - **情感弧线位置**：晨间的试探与好奇 → 装饰时的记忆碰撞 → 「全都为你」引爆 → 门口谈判式和解 → 假笑变真笑；关系从互相防备转向第一次合作。
-- **Tropes 兑现/反转**：兑现「同住一屋被迫相处」与「一起装饰圣诞树」的节日 bonding；反转在「他冷」并非无感——卢克对圣诞的回避来自母亲化疗的最后一年，安娜的怀旧正好踩在他的伤口上。
+- **Tropes 兑现/反转**：兑现「同住一屋被迫相处」（两人此前几乎没相处过）与「一起装饰圣诞树」的节日 bonding；反转在「他冷」并非无感——卢克对圣诞的回避来自母亲化疗的最后一年，安娜的怀旧正好踩在他的伤口上。
 - **人物弧线**：安娜从「用话刺他」到主动递出科林的毛衣、提出荒诞条件；卢克从「用单音节挡人」到承认「我只有科林」、隔着门说 sorry、戴上驯鹿头饰。
 - **叙事手法**：双视角，前半安娜、`* * *` 后切卢克；对话密集，信息多藏在答非所问与停顿里（「You can ask.」「Cancer.」「I had Colin.」），身体动作（耸肩、下颌收紧、转身）替代情绪说明。
 
@@ -39,21 +39,21 @@ modified: "2026-12-05"
 
 **中文理解**：「我不知道你的情况，但他应该猜到我爸妈会尽快再上飞机。」情绪堵在她喉咙里。「我觉得他是不想让我一个人。」
 **关键词**：circumstances / on a plane again / don’t want me to be alone
-**为什么这样写**：安娜在替科林解释遗愿，也在替自己说出最不敢承认的事：父母会继续他们的旅行，朋友各有各的家，她只剩下这间公寓和这个不熟的男人。Emotion lodged in her throat 是一个说不下去的动作，后面那句因此显得很轻，却正是全章的情感支点。
+**为什么这样写**：安娜在替科林解释遗愿，也在替自己说出最不敢承认的事：父母会继续他们的旅行，朋友各有各的家，她只剩下这间公寓和这个同住的男人。Emotion lodged in her throat 是一个说不下去的动作，后面那句因此显得很轻，却正是全章的情感支点。
 **读者视角提示**：她说的是「他不想让我一个人」，没有说「我不想一个人」。这份自尊会一直撑着她，直到撑不住为止。
 
 > **原句 5:** "“I had Colin.” His tone was flat, his face devoid of all expression. It made her wonder if she’d got him wrong and that he wasn’t unfeeling, unemotional. That in fact sometimes he felt too much, so he slid on a mask to hide it."
 
 **中文理解**：「我有科林。」他的语气平平的，脸上没有任何表情。这反倒让她怀疑自己看错了他：也许他并非没有感情、无动于衷；也许有时候他感受得太多，才戴上一张面具把它藏起来。
 **关键词**：I had Colin / flat / devoid of all expression / a mask
-**为什么这样写**：三个词回答「你有什么人」——不是女朋友，不是家人，是科林。过去式 had 把「拥有」和「失去」压在同一只词里。flat 和 devoid 写的是脸，不是心；安娜由此第一次反向读他：面无表情不等于没有，可能正好相反。这个判断是全书理解卢克的钥匙。
+**为什么这样写**：三个词回答「你有什么人」——科林。过去式 had 把「拥有」和「失去」压在同一只词里。flat 和 devoid 写的是脸，不是心；安娜由此第一次反向读他：面无表情不等于没有，可能正好相反。这个判断是全书理解卢克的钥匙。
 **读者视角提示**：她说「也许他感受得太多」，这既是替他辩护，也是她开始在意他的证据。
 
 > **原句 6:** "“Oh look, I remember this one.” She clutched at an ornament with a seaside scene on it. “We bought it in Key West.” She dived down to pick up another, a brown bear. “Oh and this we got when we went to Banff. Colin must have pinched them from Mom and Dad.”"
 
 **中文理解**：「哦看，这个我记得。」她抓起一个画着海边景色的挂饰。「这是我们在 Key West 买的。」她又弯腰去捡另一个，一只棕熊。「哦，这个是我们去 Banff 的时候买的。科林肯定是从爸妈那儿顺来的。」
 **关键词**：seaside scene / Key West / Banff / pinched
-**为什么这样写**：安娜的怀旧是用一件件小东西串起来的：海边、棕熊、旅行地名，全是可触摸的记忆。她越说越兴奋，完全没注意身边人的沉默。Key West 和 Banff 两个地名把「科林的家庭」具体化，也把卢克排除在外——这些假期里没有他。
+**为什么这样写**：安娜的怀旧是用一件件小东西串起来的：海边、棕熊、旅行地名，全是可触摸的记忆。她越说越兴奋，完全没注意身边人的沉默。Key West 和 Banff 两个地名把「科林的家庭」具体化；她越说越兴奋，没注意这些回忆里没有卢克。
 **读者视角提示**：她每报一个地名，卢克就多一分被隔在门外的感觉。下一段他的「伤口」正是被这些快乐的回忆蹭开的。
 
 > **原句 7:** "Her words brushed against wounds already raw from Colin’s death. He didn’t want to be reminded of how much better a person Colin was, he fucking knew it. Didn’t want to be reminded of his mum, of how he’d had to decorate their tree when chemo had made her too weak."

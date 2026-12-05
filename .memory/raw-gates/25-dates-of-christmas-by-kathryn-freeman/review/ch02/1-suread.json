@@ -1,0 +1,41 @@
+{
+ "chapter": "ch02",
+ "facts": [
+  {
+   "fact": "卢克揭开圣诞日历第二扇窗（第 2 天）；当天的任务是布置圣诞装饰。",
+   "anchor": "He set his mug on the table with a grunt, leaned over her—wow, how did he smell so good? He had to have showered already—and peeled back window number two.",
+   "start": 4150,
+   "end": 4305
+  },
+  {
+   "fact": "安娜是科林的妹妹；尽管她和哥哥感情很好，但在科林去世前她几乎没和卢克相处过，卢克对她一直只是“远处”的存在。",
+   "anchor": "It was funny, despite how close she’d been with her brother, she’d spent very little time with Luke, before now. He’d always been around, but in the distance.",
+   "start": 334,
+   "end": 492
+  },
+  {
+   "fact": "安娜推算卢克在美国住了二十二年（十岁来美，故约三十二岁），他与科林同岁、同校，卢克点头确认。",
+   "anchor": "“So twenty . . . two years?” She guessed he was the same age as Colin as they’d been to school together. Luke nodded.",
+   "start": 2559,
+   "end": 2676
+  },
+  {
+   "fact": "卢克说母亲死于乳腺癌，说完就转身背对安娜，明显不想继续这个话题；此前他只肯答母亲是十五年前去世的。",
+   "anchor": "“Breast cancer.” He turned his back on her, an obvious signal the conversation was over.",
+   "start": 3834,
+   "end": 3922
+  },
+  {
+   "fact": "卢克打断安娜，说科林准备这一切“全是为了你”；他语气里的旧伤与火气刺伤了安娜，她随后哭着离开。",
+   "anchor": "“It was all for you,” he interrupted again. He tried to make his voice softer this time, but she’d raked up too many bad memories, rubbed salt into too many unhealed wounds.",
+   "start": 10919,
+   "end": 11092
+  },
+  {
+   "fact": "安娜隔着房门提出和好条件：卢克要穿圣诞毛衣、戴驯鹿发箍、笑着陪她装饰圣诞树，全程不许抱怨；卢克答应，只拒绝唱歌。",
+   "anchor": "“Does that mean he’ll wear a Christmas jumper, a reindeer headband and a huge smile as he decorates the tree with her? All while he sings Christmas songs. Without moaning once.”",
+   "start": 13312,
+   "end": 13489
+  }
+ ]
+}
