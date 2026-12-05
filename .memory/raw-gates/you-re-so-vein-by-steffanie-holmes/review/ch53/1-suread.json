@@ -1,0 +1,54 @@
+{
+  "chapter": "ch53",
+  "text": "text/ch53_chapter_53_komal.txt",
+  "facts": [
+    {
+      "fact": "开篇：科玛尔掉头用探照灯搜水面，发现奥古斯丁被洪水冲下街道、双臂张开撞上对街大橡树，她估计他断了几根肋骨。",
+      "anchor": "He throws his arms out as he slams into the large oak",
+      "start": 410,
+      "end": 463
+    },
+    {
+      "fact": "奥古斯丁从水中伸出藤蔓缠住直升机滑橇，徒手攀爬；母亲与父亲合力把他湿透的身体拖进机舱。",
+      "anchor": "Mamma and Papa haul his sodden body over the side.",
+      "start": 1103,
+      "end": 1153
+    },
+    {
+      "fact": "降落点：Alaric 城堡对面田野已淹、路上堵满弃车，朋友用橙色喷漆画出十英尺高的字母 K 标记停机位；城堡门口手写牌警告“别碰剑”。",
+      "anchor": "DO NOT TOUCH THE SWORDS",
+      "start": 2209,
+      "end": 2232
+    },
+    {
+      "fact": "Celeste 说全员睡在舞厅，靠 Alaric 收藏的“绗缝世纪”被子保暖；雷金纳德提供棚里的旧油罐车，并提到自己曾因兴致飞过俄国 MiG。",
+      "anchor": "Alaric had a ‘quilting’ century",
+      "start": 3440,
+      "end": 3471
+    },
+    {
+      "fact": "Preeti 向科玛尔道歉，承认自己一直把妹妹当仆人使唤、把她的付出视为理所当然；科玛尔刚救回父母。",
+      "anchor": "I’ve been treating you like a servant.",
+      "start": 5913,
+      "end": 5951
+    },
+    {
+      "fact": "转折：Irene 已带走汉娜；但丁说自己试图阻止但失败，贝丝转述 Irene 称“她已经做了决定，汉娜必须跟她走”。",
+      "anchor": "“Irene took her.”",
+      "start": 7042,
+      "end": 7059
+    },
+    {
+      "fact": "贝丝塞给科玛尔两小瓶药剂，供找到汉娜时使用；众人原本已准备出发，Isis 差点说服大家掀开那块紫布。",
+      "anchor": "Beth drops a couple of vials into my hand.",
+      "start": 7831,
+      "end": 7873
+    },
+    {
+      "fact": "章末钩子：奥古斯丁判断 Irene 把汉娜带往英格兰的 Dusk Court，路途遥远；科玛尔提醒他们还有一架直升机，随即准备追击。",
+      "anchor": "“To Dusk Court.” Augustin’s mouth forms a thin, worried line.",
+      "start": 8005,
+      "end": 8066
+    }
+  ]
+}

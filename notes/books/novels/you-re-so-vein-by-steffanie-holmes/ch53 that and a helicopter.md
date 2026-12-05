@@ -37,7 +37,7 @@ modified: "2026-12-05"
 
 > **原句 4:** "“I do! Because you were out there tonight literally saving Mamma and Papa’s lives and I’ve been treating you like a servant. I didn’t mean to take you for granted, but I realise that’s what I did."
 
-**中文理解**：「我要说！因为你今晚真的在外面救 Mamma 和 Papa 的命，而我一直把你当佣人使。我不是有意把你当作理所当然，但我意识到我就是这么做的。
+**中文理解**：「我要说！因为你今晚真的在外面救 Mamma 和 Papa 的命，而我一直把你当佣人使。我不是有意把你当作理所当然，但我意识到我就是这么做的。」
 **关键词**：treating you like a servant / take you for granted / that’s what I did
 **为什么这样写**：这句道歉的结构是先给事实、再给结论：一边是救命，一边是使唤，两件事并排，落差自己说话。I didn’t mean to 与 that’s what I did 对起来——动机与结果分开认，才显得不推卸。
 **读者视角提示**：留意她认错的方式：没有找理由，先把「我就是这么做的」认下来，再谈本意。
