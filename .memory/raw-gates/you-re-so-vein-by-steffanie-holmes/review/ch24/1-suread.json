@@ -1,0 +1,54 @@
+{
+  "chapter": "ch24",
+  "text": "text/ch24_chapter_24_komal.txt",
+  "facts": [
+    {
+      "fact": "章首是母亲 Mamma 转述父亲的话：他从公园回来浑身湿透却很高兴，让 Komal 转告——即使她真的爱上 Augustin Durant，也绝不能退出市长竞选，因为「Ahuja 家的人有始有终」，父亲想看她站上宣誓台，而母亲想要她那个「房地产经纪人之日」。",
+      "anchor": "Ahujas finish what they start",
+      "start": 228,
+      "end": 257
+    },
+    {
+      "fact": "Hannah 以不可能的力量把 Komal 按倒在冰冷的泥地上，皮肤贴上去像混凝土；Komal 在她张开的嘴里看到一对细长獠牙，意识到这个女孩是吸血鬼，而她认知中「吸血鬼儿童并不存在」。",
+      "anchor": "Her skin against mine feels like concrete",
+      "start": 542,
+      "end": 583
+    },
+    {
+      "fact": "Augustin 在旁嘶喊「Hannah, no!」，却被女孩非人的嘶声淹没；Komal 一边抵住她的喉咙一边暗骂 Augustin 一如既往地没用，视野边缘开始发黑。",
+      "anchor": "I’m aware of Augustin screaming",
+      "start": 649,
+      "end": 680
+    },
+    {
+      "fact": "獠牙刺入皮肤时 Komal 感到的不是痛而是纯粹的狂喜，她放弃挣扎、任由黑暗把自己带走——她因失血而昏厥。",
+      "anchor": "a vampire bite is supposed to be bliss",
+      "start": 1200,
+      "end": 1238
+    },
+    {
+      "fact": "她在一间温暖的屋子里醒来：炉火、缀着小灯的书架、一角落堆满平装书，还有一张整块橡木雕成的吧台——上面不摆酒瓶，而是一双双标着手写价签的鞋（Hannah 的鞋店）。Augustin 说「我住这儿」。",
+      "anchor": "a wooden bar carved from a single piece of oak",
+      "start": 1708,
+      "end": 1754
+    },
+    {
+      "fact": "Komal 逐渐想起前情：Augustin 在她竞选启动会上失控、承认以为自己爱上了她，随后又在 Black Crag 对她冷淡；父亲把外套递给她后她出现异常，于是她克服对黑暗的恐惧、来林中木屋还外套并道歉。",
+      "anchor": "his admission that he thought he was in love with me",
+      "start": 2929,
+      "end": 2981
+    },
+    {
+      "fact": "Augustin 逼她喝下加了蜂蜜的印度奶茶，承认里面滴了自己的几滴血，能让她伤口愈合、恢复体力，并说「你昨晚似乎并不讨厌这味道」。",
+      "anchor": "Just a few droplets of mine",
+      "start": 4882,
+      "end": 4909
+    },
+    {
+      "fact": "章末 Augustin 摊牌：Upyr 被禁止把儿童变成吸血鬼，但 Hannah 不是 Upyr——「她是 Dhampir（半吸血鬼）」，并解释自己过去一直替她锉平獠牙。",
+      "anchor": "But Hannah is not Upyr. She is Dhampir.",
+      "start": 5449,
+      "end": 5488
+    }
+  ]
+}
