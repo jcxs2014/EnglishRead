@@ -31,7 +31,7 @@ modified: "2026-12-05"
 **可质疑处**：
 1. "It follows almost necessarily from Darwinian theory that, though some hummingbirds make it across the Gulf of Mexico, many perish on the way." 这是理论推论，不是观测数据。章内没有给出蜂鸟跨湾迁徙的死亡率，读者只能接受"必然有大量死亡"的论证；这个"几乎必然"的强度，取决于读者对达尔文理论的信赖。
 2. Fisher 段落把"雌性偏好受遗传控制"作为 supposing 的假设，再用"后来的显式数学证实"收尾；章内没有给出数学细节，也没有说明"在什么条件下"放大过程会被反向选择止住。读者若追问"为什么不会无限放大"，只能得到"会被捕食者止住"这一句。
-3. Zahavi 的"昂贵信号必诚实"依赖"只有高质量个体付得起代价"，但章内也承认不健康的雄鸟"仍然会尝试"（unhealthy ones still make the attempt）；这一现象如何与"诚实"相容，要到 Grafen 的模型才被处理，而本章只用一段话带过，读者容易把"昂贵"直接等同于"诚实"。
+3. Zahavi 的"昂贵信号必诚实"依赖"只有高质量个体付得起代价"，但章内（Hamilton 一节）也承认不健康的雄鸟"仍然会尝试"（unhealthy ones still make the attempt）；这一现象如何与"诚实"相容，要到 Grafen 的模型才被处理，而本章只用一段话带过，读者容易把"昂贵"直接等同于"诚实"。
 
 ## 选择性精读
 
@@ -137,7 +137,7 @@ modified: "2026-12-05"
 
 **关键词**：key insight / inherit / from their father / male coloration / manifest / from their mother / preferring male colours / amplified
 
-**为什么这样写**：这是 Fisher 给出的机制：雌性的偏好本身也是可遗传的性状；它和雄性的颜色基因在亲子之间交叉传递，因此两者可以一起被放大。作者用"父亲→女儿""母亲→儿子"的对称结构把机制说得像一本家庭账本，读者能一步步跟上。
+**为什么这样写**：这是 Fisher 给出的机制：雌性的偏好本身也是可遗传的性状；它和雄性的颜色基因在亲子之间交叉传递，因此偏好可以在演化中被放大。作者用"父亲→女儿""母亲→儿子"的对称结构把机制说得像一本家庭账本，读者能一步步跟上。
 
 **句子结构**：第一句 Fisher’s key insight was that... 用表语从句给出核心；第二句 And males inherit... 与第一句严格平行（females/males、father/mother、coloration/preferring colours），even though 从句重复"不表达"；第三句 It doesn’t matter... 先排除"哪种颜色"的问题，but 转折到"微弱但会被放大"。
 
