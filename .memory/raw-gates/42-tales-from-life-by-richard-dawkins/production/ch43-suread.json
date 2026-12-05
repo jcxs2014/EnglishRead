@@ -1,0 +1,79 @@
+{
+ "book": "42-tales-from-life-by-richard-dawkins",
+ "chapter": "ch43",
+ "text": "notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/text/ch43_42_the_frog_s_tale.txt",
+ "facts": [
+  {
+   "fact": "青蛙是“把爬行的蝾螈改装成跳跃机器”的产物；石炭纪/二叠纪曾有巨型蝾螈。",
+   "anchor": "A frog is what you get if you take a crawling salamander and rejig it for jumping.",
+   "start": 66,
+   "end": 148
+  },
+  {
+   "fact": "两栖类未完全脱离水：多数蛙仍把卵产在水里，蝌蚪在淡水里游泳进食。",
+   "anchor": "A minority of species of frog have evolved various techniques for reproducing on land, but the majority lay their eggs in water.",
+   "start": 1184,
+   "end": 1312
+  },
+  {
+   "fact": "蛙失去尾巴与鱼式游泳步态，改为跳跃。",
+   "anchor": "Along with the tail, they have lost even a vestige of the ancient swimming gait.",
+   "start": 2436,
+   "end": 2516
+  },
+  {
+   "fact": "Pusey 讲座说服作者：蛙身体的每一处怪癖都归结为“青蛙跳”；最早化石蛙 Triadobatrachus 约 26 节椎骨。",
+   "anchor": "In a tour de force of a lecture, he persuaded us that every peculiarity of the frog’s body comes down to the same one fact: frogs jump.",
+   "start": 2923,
+   "end": 3058
+  },
+  {
+   "fact": "蛙后腿巨大，骨盆带异常大而强壮；髂骶关节在起跳时伸直，增加推力。",
+   "anchor": "A frog’s hind legs are huge. Frogs have an unusually large and strong pelvic girdle",
+   "start": 4814,
+   "end": 4897
+  },
+  {
+   "fact": "巨蛙跳约 3 米（十倍体长），火箭蛙可跳五十倍体长；蛙用弹弓式弹性储能。",
+   "anchor": "The goliath frog is said to jump 3 metres, or about ten times its body length.",
+   "start": 5872,
+   "end": 5950
+  },
+  {
+   "fact": "飞蛙用蹼膜从高树滑翔，落点可超过 15 米。",
+   "anchor": "This tree frog sets off on a leap and comes to rest more than 15 metres away!",
+   "start": 9128,
+   "end": 9205
+  },
+  {
+   "fact": "脊椎动物胚胎趾间一般有蹼，凋亡把它雕掉；鸭、水獭等抑制凋亡，保留蹼足。",
+   "anchor": "In most species, including humans, apoptosis carves the webbing away.",
+   "start": 11899,
+   "end": 11968
+  },
+  {
+   "fact": "蛙舌用弹弓原理加“挤橙子核”原理弹射，唾液可逆黏附。",
+   "anchor": "The tongue shoots out extremely fast, using a version of the catapult principle",
+   "start": 13264,
+   "end": 13343
+  },
+  {
+   "fact": "蛙几乎只看见相对背景运动的东西；静止食物前会饿死；视网膜有“虫检测器”。",
+   "anchor": "The frog sees pretty much only objects that move relative to their background.",
+   "start": 15027,
+   "end": 15105
+  },
+  {
+   "fact": "Sperry 皮肤移植：背皮移到腹、腹皮移到背，蛙仍擦皮肤“本来位置”，说明神经化学寻址。",
+   "anchor": "When they later tickled the patch of dark back skin, in its new position on the belly, the frog wiped its back",
+   "start": 18585,
+   "end": 18695
+  },
+  {
+   "fact": "蝌蚪与蛙同一基因组；变态是基因开关；蝶类 pupation 类似瑞典 Dagen H 的彻底切换。",
+   "anchor": "Obviously, a vegetarian swimming tadpole with gills, and the insectivorous jumping frog with lungs that it becomes, have the same genome",
+   "start": 21298,
+   "end": 21434
+  }
+ ]
+}
