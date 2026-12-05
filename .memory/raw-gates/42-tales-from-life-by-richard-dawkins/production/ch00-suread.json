@@ -1,0 +1,55 @@
+{
+ "book": "42-tales-from-life-by-richard-dawkins",
+ "chapter": "ch00",
+ "text": "notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/text/ch00_prologue.txt",
+ "facts": [
+  {
+   "fact": "中世纪动物寓言集是把动物插图汇编成册的集子（道金斯说它们把神话动物、真实动物和貌似真实却画得离奇的动物混在一起，几乎不加区分）",
+   "anchor": "Mediaeval bestiaries were compendia of animal illustrations",
+   "start": 80,
+   "end": 139
+  },
+  {
+   "fact": "道金斯说自己手头有一部十二世纪的动物寓言集，并从中引了两条（鹧鸪与母狮）",
+   "anchor": "A delightful twelfth-century bestiary in my possession",
+   "start": 419,
+   "end": 473
+  },
+  {
+   "fact": "那部寓言集称母狮产下的幼崽是死的，停放三天后由公狮吹气复生，并以此比附圣父使基督复活",
+   "anchor": "When a lioness gives birth to her cubs, she brings them forth dead",
+   "start": 908,
+   "end": 974
+  },
+  {
+   "fact": "寓言集的重点不是自然史，而是从动物身上引出的道德或寓意教训",
+   "anchor": "The point was not natural history but moral or allegorical lessons",
+   "start": 1206,
+   "end": 1272
+  },
+  {
+   "fact": "道金斯与合著者 Yan Wong 在《祖先的故事》里采用乔叟式朝圣结构，从现代人出发一路回溯",
+   "anchor": "my co-author Yan Wong and I embarked on a Chaucerian pilgrimage",
+   "start": 2768,
+   "end": 2831
+  },
+  {
+   "fact": "《祖先的故事》全书共 59 则 Tale，每一则都在一个会合点由新加入的朝圣者讲出",
+   "anchor": "In all, there were 59 Tales.",
+   "start": 3672,
+   "end": 3700
+  },
+  {
+   "fact": "《蚱蜢的故事》借两种北美蚱蜢讲种族问题，说明每则 Tale 都只是从名义上的讲述动物起笔",
+   "anchor": "The Grasshopper’s Tale, for instance, was an essay on race",
+   "start": 3909,
+   "end": 3967
+  },
+  {
+   "fact": "本书的贯穿线索是德国动物学家兼艺术家海克尔（1834–1919）精美细致的生物画",
+   "anchor": "Instead, it is the beautiful and meticulous biological art of the celebrated German zoologist and artist Ernst Haeckel (1834–1919).",
+   "start": 5268,
+   "end": 5399
+  }
+ ]
+}
