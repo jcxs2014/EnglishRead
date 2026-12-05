@@ -1,0 +1,48 @@
+{
+  "chapter": "ch30",
+  "text": "text/ch30_chapter_30_komal.txt",
+  "facts": [
+    {
+      "fact": "Komal 天亮回家后给 Augustin 发短信：她因不想让 Papa 失望而坚持竞选市长，并承诺若胜选会保留深夜村庄购物等 Hannah 想要的东西。",
+      "anchor": "I’m still running for mayor. I couldn’t disappoint Papa.",
+      "start": 348,
+      "end": 404
+    },
+    {
+      "fact": "Komal 闭眼仍能感到 Augustin 的嘴唇和獠牙抵着她的舌头——这是她「碾压他」计划之外的身体记忆。",
+      "anchor": "the sharp point of his fang sliding against my tongue",
+      "start": 681,
+      "end": 734
+    },
+    {
+      "fact": "Beth 质问 Komal 睡着时一直喊 Augustin 的名字；Komal 惊醒时手先捂住 Hannah 咬她的伤口，以为 Hannah 又回来了。",
+      "anchor": "You were calling Augustin’s name.",
+      "start": 1048,
+      "end": 1081
+    },
+    {
+      "fact": "Komal 一觉睡到傍晚，Beth 和 Celeste 把她摇醒；她看钟发现已是 6.39 pm，辩论二十分钟后开始，而她没有设闹钟、彻底忘了。",
+      "anchor": "6.39 pm. I slept all day.",
+      "start": 1462,
+      "end": 1487
+    },
+    {
+      "fact": "Komal 想到二十分钟后要上台碾压 Augustin，却下不了手，因为她知道他要输掉什么，也见过他对村里孩子和治安的在意。",
+      "anchor": "I’m supposed to crush Augustin.",
+      "start": 1627,
+      "end": 1658
+    },
+    {
+      "fact": "Komal 自我打气：初吻只算意外，胜选后要逼吸血鬼改法，因为 Hannah 应得这一切。",
+      "anchor": "Hannah deserves this.",
+      "start": 3159,
+      "end": 3180
+    },
+    {
+      "fact": "Beth 已安排好一切，把 Komal 推出门，说「You’ve got an election to win」。",
+      "anchor": "You’ve got an election to win.",
+      "start": 3421,
+      "end": 3451
+    }
+  ]
+}
