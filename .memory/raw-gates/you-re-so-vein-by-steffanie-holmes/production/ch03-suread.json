@@ -1,0 +1,55 @@
+{
+ "book": "you-re-so-vein-by-steffanie-holmes",
+ "chapter": "ch03",
+ "text": "notes/books/novels/you-re-so-vein-by-steffanie-holmes/text/ch03_chapter_3_the_killer.txt",
+ "facts": [
+  {
+   "fact": "开场：叙述者「我」在暗处看着 Komal 从 Augustin 身边走开，忍不住微笑。",
+   "anchor": "I WATCH FROM THE SHADOWS as Komal stalks away from Augustin, and I can’t help but smile.",
+   "start": 44,
+   "end": 132
+  },
+  {
+   "fact": "他自述为猎杀 Augustin Durant 而来 Argleton，曾向 Ordo Exsecrati 举报其恶行，对方毫无作为。",
+   "anchor": "I informed the Ordo Exsecrati about his depravity, and they’ve done nothing.",
+   "start": 354,
+   "end": 430
+  },
+  {
+   "fact": "他提到「抽干 Alyra」之后才知道自己有怎样的能力。",
+   "anchor": "After draining Alyra, I now know what I’m capable of.",
+   "start": 604,
+   "end": 657
+  },
+  {
+   "fact": "他盘算用这场选举去转移 Nevermore Coven 的注意。",
+   "anchor": "And this election could be the perfect thing to distract the Nevermore Coven.",
+   "start": 842,
+   "end": 919
+  },
+  {
+   "fact": "他自称蛰伏期间得知吸血鬼之血有魔力，并在做实验、完善计划、学习新技能。",
+   "anchor": "knowing what I now know about the magical properties of vampire blood",
+   "start": 1001,
+   "end": 1070
+  },
+  {
+   "fact": "他打算看 Komal 赢下选举，再看 Augustin 求饶，然后终结他。",
+   "anchor": "I’ll cheer when Komal whips the election from under his smug nose.",
+   "start": 1369,
+   "end": 1435
+  },
+  {
+   "fact": "他设想一场引人注目的吸血鬼凶案：「吸血鬼市长」、Gideon Blake 的朋友，死于同类之手。",
+   "anchor": "The blood of the vampire mayor, friend of Gideon Blake, spilled by one of his own.",
+   "start": 1515,
+   "end": 1597
+  },
+  {
+   "fact": "章末两句：「Komal 会赢。」「我会确保如此。」",
+   "anchor": "I’ll make certain of it.",
+   "start": 1889,
+   "end": 1913
+  }
+ ]
+}
