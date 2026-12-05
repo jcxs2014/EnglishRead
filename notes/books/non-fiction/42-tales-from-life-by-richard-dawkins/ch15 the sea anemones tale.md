@@ -66,7 +66,7 @@ modified: "2026-12-05"
 
 **为什么这样写**：这是全章最精彩的一段“命名辩论”：作者先给比喻（鱼叉），再解释为什么不是枪（叉尖系线），最后又推翻鱼叉的发射方式（不是飞出，而是翻转）。命名的两次修正让读者同时记住结构与机制，也展示了科普写作如何用日常物件逼近微观世界。
 
-**句子结构**：第一句是定义句（A is a cell containing B）；第二句用 I call it A rather than B because... 的解释结构，when 从句 + at the end of... 把“系线”写清楚；第三句用 unlike... 的转折加冒号，最后用 explosively turns inside out 给出真正的机制。
+**句子结构**：第一句是定义句，直接给出 cnidocyte 与 nematocyst 的包含关系；第二句用 I call it A rather than B because... 的解释结构，when 从句 + at the end of... 把“系线”写清楚；第三句用 unlike... 的转折加冒号，最后用 explosively turns inside out 给出真正的机制。
 
 **表达方式**：miniature harpoon 把微观结构缩成捕鲸工具；tethered 是“系绳”的航海/狩猎词；turns inside out 是日常动作（把口袋翻过来），却准确描述了刺丝囊的发射。
 
