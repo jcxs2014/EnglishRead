@@ -1,0 +1,61 @@
+{
+ "book": "where-it-all-begins-by-ana-tejano",
+ "chapter": "ch05",
+ "text": "notes/books/novels/where-it-all-begins-by-ana-tejano/text/ch05_5_a_yes_or_no_question.txt",
+ "facts": [
+  {
+   "fact": "回程的面包车上，Faith 打开聊天软件，那个男人的脸在窗口顶端；她皱着眉，手指打了又删、删了又打。",
+   "anchor": "her fingers were typing, then deleting, then typing again.",
+   "start": 1667,
+   "end": 1725
+  },
+  {
+   "fact": "Nico 再次问“那人是谁”，她终于脱口而出：他是我前任；她认定他早就猜到，或者已经从别人那里听过。",
+   "anchor": "He’s my ex,",
+   "start": 2584,
+   "end": 2595
+  },
+  {
+   "fact": "她声音难过地说：他们在一起五年，他在她最后一次出差前跟她分了手。",
+   "anchor": "We were together for five years. He broke up with me before I left for my last mission.",
+   "start": 2942,
+   "end": 3029
+  },
+  {
+   "fact": "细节：起飞前一晚他们约吃饭，快吃完时他把分手丢给她；她措手不及，等想好怎么回应已经太晚，之后他不接电话，连她在 Iloilo 时也不回。",
+   "anchor": "he dropped it on me just as we finished eating.",
+   "start": 3805,
+   "end": 3852
+  },
+  {
+   "fact": "Nico 骂对方没礼貌、是懦夫；她反而替前任辩解：他不是那种人，只是不擅长表达自己。",
+   "anchor": "He just doesn’t express himself well.",
+   "start": 4823,
+   "end": 4860
+  },
+  {
+   "fact": "他问她分手多久，她说四个月；他追问多少天，她答“三天，但这不重要”，还坚持自己“已经走出来了”。",
+   "anchor": "Three, but that’s not relevant,",
+   "start": 5495,
+   "end": 5526
+  },
+  {
+   "fact": "他问“你还爱他吗？”她先轻声说 No，再说一遍更响、更坚定：No。",
+   "anchor": "Softer at first, then louder, firmer.",
+   "start": 7290,
+   "end": 7327
+  },
+  {
+   "fact": "他说“你前任放你走是个白痴”；她眼里涌起泪，眨回去，笑着用肩膀轻轻碰了他一下。",
+   "anchor": "Your ex was an idiot for letting you go.",
+   "start": 7512,
+   "end": 7552
+  },
+  {
+   "fact": "回程堵车，两人都睡着，她最后靠在他肩上；他心里生出一种温暖熟悉的东西，却按下不谈——只希望堵车再久一点。",
+   "anchor": "he wished they’d stay stuck in traffic for just a little bit longer.",
+   "start": 8910,
+   "end": 8978
+  }
+ ]
+}
