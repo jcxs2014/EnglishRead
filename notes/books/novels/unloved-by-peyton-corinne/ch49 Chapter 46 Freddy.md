@@ -5,72 +5,49 @@ POV: Freddy
 chapter_num: 49
 ---
 
+# 49. Chapter 46 Freddy
+
 ## 本章导航
 
 - **场景/时间**：学期末、感恩节放假前最后一周
 - **地点**：Hockey rink + 冰球场
 - **主要人物**：Freddy、Coach Harris、John Fredderic（父亲）、Rhys、Bennett、Toren
 - **情绪基调**：对抗 → 愤怒 → 被保护 → 感恩
-- **主要情节点**：Freddy 的父亲带着 scouts 出现在 closed practice；Coach Harris 公开宣布 Freddy 是 free agent 已签约 Dallas；父亲侮辱 Freddy 的母亲（"A goddamn bitch—"）；Freddy 说"Don't fuck talk about my mom"；Coach Harris 把父亲赶出 arena 并永久禁止他踏入；Coach Harris 说"How many years have you been punishing Freddy for being better than you?"；Rhys 和 Bennett 支持 Freddy
+- **主要情节点**：Freddy 的父亲带着 scouts 出现在 closed practice；Coach Harris 公开宣布 Freddy 是 free agent 已签约 Dallas；父亲侮辱 Freddy 的母亲（"A goddamn bitch—"）；Freddy 说"Don't fucking talk about my mom"；Coach Harris 把父亲赶出 arena 并永久禁止他踏入；Coach Harris 说"How many years have you been punishing Freddy for being better than you?"；Rhys 和 Bennett 支持 Freddy
 
 ---
 
 ## 精读
 
-### 原句 1
-> "A goddamn bitch—"
+> **原句 1:** "A goddamn bitch—"
 
 **中文理解**：你妈是个该死的婊子——
-
-**关键词**：`mom`——父亲对 Freddy 母亲的侮辱
-
+**关键词**：A goddamn bitch / goddamn bitch
 **为什么这样写**：John Fredderic 侮辱已故的母亲是 Freddy 的最后底线。Freddy 的反应是"blood boils"和"Don't fucking talk about my mom"。这是 narcissistic father 的 verbal abuse。
 
----
-
-### 原句 2
-> "How many years have you been punishing Freddy for being better than you?"
-
-**中文理解**：你有多少年一直在因为 Freddy 比你强而惩罚他？
-
-**关键词**：`better than you`——Coach Harris 对 John 的 confrontation
-
-**为什么这样写**：Coach Harris 公开说出了 truth：John 一直因为 Freddy 比他强而 punishment him。这是 narcissistic injury：John sees Freddy's success as a threat to his own legacy。
-
----
-
-### 原句 3
-> "You're banned. No games, no practices, nothing that involves you stepping foot in this arena."
+> **原句 2:** "You're banned. No games, no practices, nothing that involves you stepping foot in this arena."
 
 **中文理解**：你被禁止了。比赛、训练、任何踏入这个竞技场的事都不行。
-
-**关键词**：`banned`——Coach Harris 对 John 的制裁
-
+**关键词**：banned / You're banned No games / banned No games no
 **为什么这样写**：Coach Harris 完全站在 Freddy 一边，banned John Fredderic from the arena。这是 authority figure 第一次 publicly defend Freddy against his father。
 
----
+> **原句 3:** "How many years have you been punishing Freddy for being better than you?"
 
-### 原句 4
-> "Keep the head up, kid."
+**中文理解**：你有多少年一直在因为 Freddy 比你强而惩罚他？
+**关键词**：better than you / How many years have / many years have you
+**为什么这样写**：Coach Harris 公开说出了 truth：John 一直因为 Freddy 比他强而 punishment him。这是 narcissistic injury：John sees Freddy's success as a threat to his own legacy。
+
+> **原句 4:** "Keep the head up, kid."
 
 **中文理解**：抬起头来，孩子。
-
-**关键词**：`keep the head up`——Coach Harris 的鼓励
-
+**关键词**：keep the head up / Keep the head up / the head up kid
 **为什么这样写**：Coach Harris 的"keep the head up"是父亲应该给但从未给过 Freddy 的 encouragement。Coach Harris 是另一个 father figure——类似 Archer。
 
----
-
-### 原句 5
-> "I've got places to be and people to see."
+> **原句 5:** "I've got places to be and people to see."
 
 **中文理解**：我有地方要去、要见的人。
-
-**关键词**：`people to see`——Freddy 的 signature smirk
-
+**关键词**：people to see / I've got places to / got places to be
 **为什么这样写**：Freddy 用他的 signature smirk 来 mask 刚才的 emotional confrontation。他的"places to be"是去见 Ro——他被她 ask on a date 的 high 仍然在持续。
-
----
 
 ## 词汇
 

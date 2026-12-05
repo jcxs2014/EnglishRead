@@ -5,6 +5,8 @@ POV: Ro
 chapter_num: 40
 ---
 
+# 40. Chapter 37 Ro
+
 ## 本章导航
 
 - **场景/时间**：Halloween 第二天早晨 + 周五下午
@@ -17,60 +19,35 @@ chapter_num: 40
 
 ## 精读
 
-### 原句 1
-> "Will you sleep here?"
+> **原句 1:** "Will you sleep here?"
 
 **中文理解**：你能在这里睡吗？
-
-**关键词**：`sleep here`——Freddy 的 vulnerable request
-
+**关键词**：sleep here / Will you sleep here / Will you sleep
 **为什么这样写**：Freddy 的"will you sleep here"不是 sexual 的——他是"just want to hold you"。这是一个 emotional request：他在 Halloween 的 chaos 之后想要 comfort。他的 vulnerable request 和 Tyler's demanding behavior 形成 contrast。Freddy asks；Tyler takes。
 
----
-
-### 原句 2
-> "I just want to hold you. Just for tonight, please."
+> **原句 2:** "I just want to hold you. Just for tonight, please."
 
 **中文理解**：我只想抱着你。就这一晚，求你了。
-
-**关键词**：`just want to hold you`——Freddy 的 pure desire
-
+**关键词**：just want to hold you / I just want to / just want to hold
 **为什么这样写**：Freddy explicitly says"just want to hold you"——他 not asking for sex or anything more。他只是想要 intimacy without sex。这是 emotional connection：Freddy 想要 physical comfort without要求 anything in return。
 
----
-
-### 原句 3
-> "You know you could come with me—be my date." … It made my heart soar.
-
-**中文理解**：Freddy 邀请 Ro 做他的 date——这句话让 Ro 的心"soar"（翱翔）。她真的想去，但最终选择了留下。
-
-**关键词**：`come with me` / `heart soar`——Ro 的 internal conflict
-
-**为什么这样写**："be my date" 是 Freddy 第一次正式邀请 Ro——而 Ro 的反应是"heart soar"，说明她的感情已经藏不住了。但她有 prior commitment：Sadie 和 Rhys 的正式活动需要她照顾 Oliver and Liam。Ro choose 朋友 over romance——但 "heart soar" 说明她真的想去。这是 relationship priorities 的 conflict。
-
----
-
-### 原句 4
-> "after measuring his broad chest turned to labored breathing from us both and another almost-kiss"
+> **原句 3:** "after measuring his broad chest turned to labored breathing from us both and another almost-kiss"
 
 **中文理解**：量完他宽阔的胸膛后，我们俩都呼吸急促，又一次差点亲上。
-
-**关键词**：`almost-kiss`——又一次"almost"
-
+**关键词**：almost-kiss / after measuring his broad / measuring his broad chest
 **为什么这样写**：Ro 和 Freddy 的"almost-kiss"第三次出现了。每次他们都 stopped short of the real thing。This time he backed away with"signature smile"——但他自己"never looked comfortable, stiff and anxious"。这表明 Freddy 也在挣扎。
 
----
+> **原句 4:** "You know you could come with me—be my date." … It made my heart soar.
 
-### 原句 5
-> "Ready?"
+**中文理解**：Freddy 邀请 Ro 做他的 date——这句话让 Ro 的心"soar"（翱翔）。她真的想去，但最终选择了留下。
+**关键词**：come with me / heart soar
+**为什么这样写**："be my date" 是 Freddy 第一次正式邀请 Ro——而 Ro 的反应是"heart soar"，说明她的感情已经藏不住了。但她有 prior commitment：Sadie 和 Rhys 的正式活动需要她照顾 Oliver and Liam。Ro choose 朋友 over romance——但 "heart soar" 说明她真的想去。这是 relationship priorities 的 conflict。
+
+> **原句 5:** "Ready?"
 
 **中文理解**：准备好了吗？
-
-**关键词**：`Ready?`——Ro 对看到 Freddy in suit 的 dread
-
+**关键词**：Ready?
 **为什么这样写**：Ro 的"Ready?"是在问自己——关于看到 Freddy in the suit she helped pick out。她对 dirty chai 的记忆和"suit nearly made me choke"说明她有多 attracted to him。但她选择了留守。
-
----
 
 ## 词汇
 

@@ -5,6 +5,8 @@ POV: Freddy
 chapter_num: 52
 ---
 
+# 52. Chapter 49 Freddy
+
 ## 本章导航
 
 - **场景/时间**：感恩节前，Saturday morning
@@ -17,49 +19,29 @@ chapter_num: 52
 
 ## 精读
 
-### 原句 1
-> "Do I look all right?"
+> **原句 1:** "Do I look all right?"
 
 **中文理解**：我看起来没事吗？
-
-**关键词**：`all right`——Freddy 的 deflection
-
+**关键词**：all right / Do I look all / I look all right
 **为什么这样写**：Freddy 用"smile and nod"来 deflect。他的真实感受是"pain in my head"和 struggling。他 use his usual mask to hide his pain。
 
----
-
-### 原句 2
-> "It was strange, how brutal she wanted me to be with her, and I aimed to please her."
+> **原句 2:** "It was strange, how brutal she wanted me to be with her, and I aimed to please her."
 
 **中文理解**：她想要我对她粗暴，这很奇怪，而我的目标就是让她满意。
-
-**关键词**：`brutal`——Carmen 的性偏好
-
+**关键词**：brutal / It was strange how / was strange how brutal
 **为什么这样写**：Carmen wanted Freddy to be brutal。这是她的 desire，而 Freddy 的目标是"please her"。这种 dynamic 是 problematic——Freddy 在迎合别人的 desires 而不是 his own comfort。
 
----
-
-### 原句 3
-> "I didn't like it. But I did like the way she soothed me afterward."
-
-**中文理解**：我不喜欢。但我喜欢事后她安慰我的方式。
-
-**关键词**：`soothed me`——Freddy 对 aftercare 的渴望
-
-**为什么这样写**：Freddy didn't like the sexual act itself but craved the aftercare。这是 attachment behavior——他在寻找 emotional comfort through physical intimacy。他的 trauma 是 sought comfort in all the wrong places。
-
----
-
-### 原句 4
-> "I wanted her praise, which I only really received when I fucked her hard and fast, furious."
+> **原句 3:** "I wanted her praise, which I only really received when I fucked her hard and fast, furious."
 
 **中文理解**：我想要她的表扬，而我只有在狠狠、快速、愤怒地和她做爱时才能得到。
-
-**关键词**：`praise`——Freddy 的 conditioned response
-
+**关键词**：praise / I wanted her praise / wanted her praise which
 **为什么这样写**：Freddy learned that praise was earned through sexual performance。这是 conditioning——he had to earn love through sex。这影响了他后来与 Ro 的关系：he's afraid he's only valuable for what he can do sexually。
 
----
+> **原句 4:** "I didn't like it. But I did like the way she soothed me afterward."
+
+**中文理解**：我不喜欢。但我喜欢事后她安慰我的方式。
+**关键词**：soothed me / I didn't like it / didn't like it But
+**为什么这样写**：Freddy didn't like the sexual act itself but craved the aftercare。这是 attachment behavior——他在寻找 emotional comfort through physical intimacy。他的 trauma 是 sought comfort in all the wrong places。
 
 ## 词汇
 

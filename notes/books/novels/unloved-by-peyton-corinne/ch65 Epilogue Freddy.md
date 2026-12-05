@@ -5,6 +5,8 @@ POV: Freddy
 chapter_num: 65
 ---
 
+# 65. Epilogue Freddy
+
 ## 本章导航
 
 - **场景/时间**：五年后，Ro 的研究生毕业典礼
@@ -17,71 +19,41 @@ chapter_num: 65
 
 ## 精读
 
-### 原句 1
-> "Her name is Elsie. Elsie Rose Shariff."
+> **原句 1:** "Her name is Elsie. Elsie Rose Shariff."
 
 **中文理解**：她叫 Elsie。Elsie Rose Shariff。
-
-**关键词**：`Elsie`——以 Matt 妈妈命名的女儿
-
+**关键词**：Elsie / Her name is Elsie / name is Elsie Elsie
 **为什么这样写**：Matt 和 Ro 的女儿以 Matt's mom (Elsie) 命名。这是 Matt honoring his mother。
 
----
-
-### 原句 2
-> "I'd taken Ro's last name after we married."
+> **原句 2:** "I'd taken Ro's last name after we married."
 
 **中文理解**：我们结婚后我随了 Ro 的姓。
-
-**关键词**：`last name`——Matt 随了 Ro 的姓氏 Shariff
-
+**关键词**：last name / I'd taken Ro's last / taken Ro's last name
 **为什么这样写**：Matt 婚后改随了 Ro 的姓——他要卸下 Fredderic 这个带着噩梦记忆的姓氏。他想成为 Shariff 家的人。
 
----
-
-### 原句 3
-> "You've always been a father to me, and I want her to know you as my dad—as her grandfather."
+> **原句 3:** "You've always been a father to me, and I want her to know you as my dad—as her grandfather."
 
 **中文理解**：你一直像父亲一样对我，我想让她知道你是我的爸爸——她的爷爷。
-
-**关键词**：`grandfather`——Archer 成为 Elsie 的爷爷
-
+**关键词**：grandfather / You've always been a / always been a father
 **为什么这样写**：Matt asks Archer to be Elsie's grandfather。这是 official adoption of Archer as his father figure。
 
----
-
-### 原句 4
-> "No, Matty. You'll always be my favorite kid."
+> **原句 4:** "No, Matty. You'll always be my favorite kid."
 
 **中文理解**：不，Matty。你永远是我最爱的孩子。
-
-**关键词**：`favorite kid`——Archer 对 Matt 的爱
-
+**关键词**：favorite kid / No Matty You'll always / Matty You'll always be
 **为什么这样写**：Archer says Matt will always be his favorite kid。这是 deep father-son relationship。
 
----
+> **原句 5:** "Dr. Rosalie Shariff!"
 
-### 原句 5
-> "Dr. Rosalie Shariff!"
-
-**中文理解**：Rosalie Shariff 博士！
-
-**关键词**：`Dr.`——Ro 获得 PhD
-
+**中文理解**：有人当众叫出她婚后的全名与学位——这一刻她同时是妻子、是医生、是她自己，三个身份第一次在一句称呼里到齐。
+**关键词**：Dr / Dr Rosalie Shariff / Rosalie Shariff
 **为什么这样写**：Ro 毕业了，获得 PhD！Matt shouting "That's my wife!" 充满 pride。
 
----
-
-### 原句 6
-> "These girls—this family we've made. This is what I was made for—for loving them, protecting them all."
+> **原句 6:** "These girls—this family we've made. This is what I was made for—for loving them, protecting them all."
 
 **中文理解**：这些女孩——我们组建的家庭。这就是我被创造的原因——去爱她们，保护她们所有人。
-
-**关键词**：`family`——Matt 的圆满
-
+**关键词**：family / These girls this family / girls this family we've
 **为什么这样写**：Matt reflects on his life——他在 protecting and loving his family。这与他童年时被父亲忽视形成对比。
-
----
 
 ## 词汇
 

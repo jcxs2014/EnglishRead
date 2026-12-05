@@ -5,6 +5,8 @@ POV: Ro
 chapter_num: 64
 ---
 
+# 64. Chapter 61 Ro
+
 ## 本章导航
 
 - **场景/时间**：二月，一个普通的夜晚
@@ -17,60 +19,35 @@ chapter_num: 64
 
 ## 精读
 
-### 原句 1
-> "It makes me think of you."
+> **原句 1:** "It makes me think of you."
 
 **中文理解**：这让我想到你。
-
-**关键词**：`think of you`——Ro 听歌想到 Matt
-
+**关键词**：think of you / It makes me think / makes me think of
 **为什么这样写**：The song "Jump Rope Gazers" by The Beths 让 Ro 想到 Matt。Matt pays attention to what songs she plays。
 
----
-
-### 原句 2
-> "Being with him is easy. Loving him is even easier."
-
-**中文理解**：和他在一起很容易。爱他更容易。
-
-**关键词**：`easy`——Ro 对这段关系的感受
-
-**为什么这样写**：Ro reflects on how easy their relationship is。与 Tyler 时期的 difficulty 形成对比。
-
----
-
-### 原句 3
-> "I am so thankful—for all of it."
+> **原句 2:** "I am so thankful—for all of it."
 
 **中文理解**：我非常感恩——为这一切。
-
-**关键词**：`thankful`——Ro 的 gratitude
-
+**关键词**：thankful / I am so thankful / am so thankful for
 **为什么这样写**：Ro 对生活里所有的改变心怀感激。她一路从痛苦走到幸福——这就是她的成长。
 
----
-
-### 原句 4
-> "Matt now calls my parents more than I do."
+> **原句 3:** "Matt now calls my parents more than I do."
 
 **中文理解**：Matt 现在给我父母打电话的次数比我打给他们还多。
-
-**关键词**：`calls my parents`——Matt 融入 Ro 的家庭
-
+**关键词**：calls my parents / Matt now calls my / now calls my parents
 **为什么这样写**：Matt 和 Ro 的父母建立了 relationship。他定期和 Archer 吃午饭。
 
----
+> **原句 4:** "Being with him is easy. Loving him is even easier."
 
-### 原句 5
-> "This is a good relationship, how it's supposed to be."
+**中文理解**：和他在一起很容易。爱他更容易。
+**关键词**：easy / Being with him is / with him is easy
+**为什么这样写**：Ro reflects on how easy their relationship is。与 Tyler 时期的 difficulty 形成对比。
+
+> **原句 5:** "This is a good relationship, how it's supposed to be."
 
 **中文理解**：这是一段好的关系，应该是这个样子。
-
-**关键词**：`normal`——Ro 意识到 healthy relationship 是什么样的
-
+**关键词**：This is a good / is a good relationship / a good relationship how
 **为什么这样写**：Ro reflects on how Matt 的行为（trust, concern for safety）是 normal 和 healthy。这是与 Tyler's control 的对比。
-
----
 
 ## 词汇
 

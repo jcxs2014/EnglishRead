@@ -5,6 +5,8 @@ POV: Freddy
 chapter_num: 47
 ---
 
+# 47. Chapter 44 Freddy
+
 ## 本章导航
 
 - **场景/时间**：十一月中旬，晚上
@@ -17,71 +19,41 @@ chapter_num: 47
 
 ## 精读
 
-### 原句 1
-> "Tell me about her."
+> **原句 1:** "Tell me about her."
 
 **中文理解**：告诉我关于她的事。
-
-**关键词**：`her`——Ro asks about Freddy's mom
-
+**关键词**：her / Tell me about her / Tell me about
 **为什么这样写**：Ro asks about Freddy's mom——这是第一次有人主动问他 about his mother。大多数人 avoid 这个话题，但 Ro wants to know。这是一种 emotional intimacy 的建立。
 
----
-
-### 原句 2
-> "She was really smart." Ro rewards the quick confession with a smile. "Yeah?" "Yeah." I nod. "She finished her master's early—sports medicine—and got offers, like, everywhere."
+> **原句 2:** "She was really smart." Ro rewards the quick confession with a smile. "Yeah?" "Yeah." I nod. "She finished her master's early—sports medicine—and got offers, like, everywhere."
 
 **中文理解**：她真的很聪明。她提前完成了运动医学硕士学位——到处都给她 offer。
-
-**关键词**：`smart`——Freddy 对母亲的描述
-
+**关键词**：smart / She was really smart / was really smart Ro
 **为什么这样写**：Freddy 立刻说妈妈"smart"——这说明他对她智力的 admiration。妈妈的 career success 是他 identity 的一部分。
 
----
-
-### 原句 3
-> "Ro's been to every home game we've played."
+> **原句 3:** "Ro's been to every home game we've played."
 
 **中文理解**：Ro 参加了我们队的每一场主场比赛。
-
-**关键词**：`every home game`——Ro 对 Freddy 的 devotion
-
+**关键词**：every home game / Ro's been to every / been to every home
 **为什么这样写**：Freddy 发现 Ro 的日历上 mark 了他所有的比赛。她 never miss a home game。这是一个 silent declaration of her feelings——她用行动而非言语表达。
 
----
-
-### 原句 4
-> "Do you like me? Do you have feelings for me?"
+> **原句 4:** "Do you like me? Do you have feelings for me?"
 
 **中文理解**：你喜欢我吗？你对我有感觉吗？
-
-**关键词**：`do you like me`——Freddy 的 vulnerable question
-
+**关键词**：do you like me / Do you like me / you like me Do
 **为什么这样写**：Freddy barges into the bathroom steam-filled room 来问这个问题。这是一个 extremely vulnerable moment。他的 insecurity about being wanted（来自父亲的冷漠和前任 Carmen 的拒绝）让他 need verbal confirmation。
 
----
-
-### 原句 5
-> "Of course I like you. There's no part of you I wouldn't like."
+> **原句 5:** "Of course I like you. There's no part of you I wouldn't like."
 
 **中文理解**：我当然喜欢你。你的任何一部分我都会喜欢。
-
-**关键词**：`no part of you I wouldn't like`——Ro 的 unconditional acceptance
-
+**关键词**：no part of you I wouldn't like / Of course I like / course I like you
 **为什么这样写**：Ro 的回答是 unconditional acceptance。她说"no part of you I wouldn't like"——这直接针对 Freddy 的 deepest fear（他不配被爱）。
 
----
-
-### 原句 6
-> "Loving Rosalie Shariff would be the easiest thing I've ever done—I know, because I'm already doing it."
+> **原句 6:** "Loving Rosalie Shariff would be the easiest thing I've ever done—I know, because I'm already doing it."
 
 **中文理解**：爱 Rosalie Shariff 是我做过的最简单的事——我知道，因为我已经正在爱着她了。
-
-**关键词**：`loving Rosalie`——Freddy 的内心 love confession
-
+**关键词**：loving Rosalie / Loving Rosalie Shariff would / Rosalie Shariff would be
 **为什么这样写**：Freddy 在浴室的 afterglow 中 realize 他已经在 love Ro 了。这是他的内心 confession——他还没有说出口，但他在心里承认了。"Easiest thing I've ever done"意味着这个 love 不需要努力，是 natural 和 inevitable。
-
----
 
 ## 词汇
 

@@ -5,6 +5,8 @@ POV: Ro
 chapter_num: 53
 ---
 
+# 53. Chapter 50 Ro
+
 ## 本章导航
 
 - **场景/时间**：感恩节前一天晚上
@@ -17,71 +19,41 @@ chapter_num: 53
 
 ## 精读
 
-### 原句 1
-> "She was my biology professor freshman year."
+> **原句 1:** "She was my biology professor freshman year."
 
 **中文理解**：她是我大一的生物学教授。
-
-**关键词**：`professor`——Freddy 与 Carmen 的权力不对等关系
-
+**关键词**：professor / She was my biology / was my biology professor
 **为什么这样写**：Carmen 是 Freddy 的 professor——这是一个 power imbalance 关系。老师有权力 over 学生。这使得这段关系 inherently problematic。
 
----
-
-### 原句 2
-> "I was so depressed, and I was drinking all the time."
+> **原句 2:** "I was so depressed, and I was drinking all the time."
 
 **中文理解**：我当时很抑郁，一直在喝酒。
-
-**关键词**：`depressed`——Freddy 的 mental state
-
+**关键词**：depressed / I was so depressed / was so depressed and
 **为什么这样写**：Freddy 在母亲去世后用 drinking 来 cope。他的 depression 和 grief 让他 vulnerable to manipulation。
 
----
-
-### 原句 3
-> "She was married."
+> **原句 3:** "She was married."
 
 **中文理解**：她已婚。
-
-**关键词**：`married`——Carmen 的 betrayal
-
+**关键词**：married / She was married
 **为什么这样写**：Carmen 已婚——这使得整个 affair 更复杂。Carmen's husband 是她利用 Freddy 的见证人。
 
----
-
-### 原句 4
-> "But I thought it was real. I thought I was in love with her," he laughs, but there's no humor in it. "And I thought she loved me."
+> **原句 4:** "But I thought it was real. I thought I was in love with her," he laughs, but there's no humor in it. "And I thought she loved me."
 
 **中文理解**：我以为我爱上她了。我以为她爱我。
-
-**关键词**：`thought`——Freddy 的 illusions
-
+**关键词**：thought / But I thought it / I thought it was
 **为什么这样写**：Freddy thought the relationship was real。他 was manipulated into believing Carmen loved him。Carmel later told him she "didn't mean for him to get the wrong impression"。
 
----
-
-### 原句 5
-> "My mom would be so disappointed in me."
+> **原句 5:** "My mom would be so disappointed in me."
 
 **中文理解**：我妈妈会对我非常失望的。
-
-**关键词**：`disappointed`——Freddy 的 shame
-
+**关键词**：disappointed / My mom would be / mom would be so
 **为什么这样写**：Freddy 的 shame about his past behavior。He feels like he's disappointed his deceased mother。这是他的 guilt 和 self-hatred 的表现。
 
----
-
-### 原句 6
-> "I know I won't sleep. I'll spend the night watching over him."
+> **原句 6:** "I know I won't sleep. I'll spend the night watching over him."
 
 **中文理解**：我知道我睡不着。我会整夜守着他。
-
-**关键词**：`watching over him`——Ro 的 nurturing instinct
-
+**关键词**：watching over him / I know I won't / know I won't sleep
 **为什么这样写**：Ro 选择照顾 Freddy——这是她想要保护他的表现。她想要 be the person who finally loves him for who he is, not what he can do。
-
----
 
 ## 词汇
 

@@ -5,6 +5,8 @@ POV: Ro
 chapter_num: 62
 ---
 
+# 62. Chapter 59 Ro
+
 ## 本章导航
 
 - **场景/时间**：圣诞节，在 Ro 父母家 → Solvang 小镇酒店
@@ -17,71 +19,41 @@ chapter_num: 62
 
 ## 精读
 
-### 原句 1
-> "You are everything to your father and me."
+> **原句 1:** "You are everything to your father and me."
 
 **中文理解**：你是我和你父亲的一切。
-
-**关键词**：`everything`——妈妈对 Ro 的无条件的爱
-
+**关键词**：everything / You are everything to / are everything to your
 **为什么这样写**：Mrs. Shariff 告诉 Ro 她是父母的祝福和一切。这是 Ro 终于感到被 fully seen and loved by her parents。
 
----
-
-### 原句 2
-> "I'm so proud of you."
+> **原句 2:** "I'm so proud of you."
 
 **中文理解**：我为你骄傲。
-
-**关键词**：`proud`——妈妈对 Ro 的支持
-
+**关键词**：proud / I'm so proud of / so proud of you
 **为什么这样写**：妈妈 proud of Ro for being strong。这与 Tyler's criticism 形成对比。
 
----
-
-### 原句 3
-> "I love you."
+> **原句 3:** "I love you."
 
 **中文理解**：我爱你。
-
-**关键词**：`I love you`——Ro 第一次主动说出这三个字
-
+**关键词**：I love you
 **为什么这样写**：Ro 终于主动对 Matt 说"I love you"——这是她第一次说出口。她 finally feels safe enough to express her feelings。
 
----
-
-### 原句 4
-> "I think falling in love with you is the easiest thing I've ever done."
+> **原句 4:** "I think falling in love with you is the easiest thing I've ever done."
 
 **中文理解**：我觉得爱上你是世界上最简单的事。
-
-**关键词**：`easiest thing`——Ro 对 Matt 的爱的确认
-
+**关键词**：easiest thing / I think falling in / think falling in love
 **为什么这样写**：Ro tells Matt that falling in love with him is the easiest thing she's ever done。这是 vulnerable and honest。
 
----
-
-### 原句 5
-> "You said something really similar once."
+> **原句 5:** "You said something really similar once."
 
 **中文理解**：你曾经说过非常相似的话。
-
-**关键词**：`similar`——Matt 回忆 Ro 在大一派对上说的话
-
+**关键词**：similar / You said something really / said something really similar
 **为什么这样写**：Matt 回忆 Ro 在大一派对上说"you'd be really easy to love"。He remembered this for years。
 
----
-
-### 原句 6
-> "It's the first time anyone has said anything about me being easily loveable."
+> **原句 6:** "It's the first time anyone has said anything about me being easily loveable."
 
 **中文理解**：这是第一次有人说我是容易被爱的。
-
-**关键词**：`easily loveable`——Matt 被 Ro 的话感动
-
+**关键词**：easily loveable / It's the first time / the first time anyone
 **为什么这样写**：Matt deeply affected by what Ro said when she was drunk。这是他第一次 feel loveable beyond his body/sex。
-
----
 
 ## 词汇
 

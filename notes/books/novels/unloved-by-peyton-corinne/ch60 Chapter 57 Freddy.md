@@ -5,6 +5,8 @@ POV: Freddy
 chapter_num: 60
 ---
 
+# 60. Chapter 57 Freddy
+
 ## 本章导航
 
 - **场景/时间**：期末考试后
@@ -17,71 +19,41 @@ chapter_num: 60
 
 ## 精读
 
-### 原句 1
-> "I know I'm going to graduate—something my dad swore I'd never do."
+> **原句 1:** "I know I'm going to graduate—something my dad swore I'd never do."
 
 **中文理解**：我知道我会毕业——我爸曾发誓说我永远做不到。
-
-**关键词**：`graduate`——Freddy 克服父亲的负面预期
-
+**关键词**：graduate / I know I'm going / know I'm going to
 **为什么这样写**：Freddy's father 一直否定他。Freddy 通过考试这件事证明父亲是错的。他 mom wanted him to graduate。
 
----
-
-### 原句 2
-> "I don't… I want to know how. To do it."
+> **原句 2:** "I don't… I want to know how. To do it."
 
 **中文理解**：我想知道怎么做。
-
-**关键词**：`to do it`——Ro 主动请求学习
-
+**关键词**：to do it / I don't I want / don't I want to
 **为什么这样写**：Ro wants to learn how to give a blowjob。她主动表达了 desire——这与 Tyler 时期的 shame 形成对比。
 
----
-
-### 原句 3
-> "Such a good girl."
+> **原句 3:** "Such a good girl."
 
 **中文理解**：真是个好女孩。
-
-**关键词**：`good girl`——Freddy 的 positive reinforcement
-
+**关键词**：good girl / Such a good girl
 **为什么这样写**：Freddy 在夸 Ro 说出 "suck your cock" 这句话。这是两人之间的情欲互动方式——他夸她坦白自己的欲望。
 
----
-
-### 原句 4
-> "I was your first kiss?"
+> **原句 4:** "I was your first kiss?"
 
 **中文理解**：我是你的初吻？
-
-**关键词**：`first kiss`——Freddy 得知自己是 Ro 的初吻
-
+**关键词**：first kiss / I was your first / was your first kiss
 **为什么这样写**：Freddy 得知自己是 Ro 的初吻时很兴奋——"像中了彩票"。
 
----
-
-### 原句 5
-> "You told me you'd be right back, and you left me there."
+> **原句 5:** "You told me you'd be right back, and you left me there."
 
 **中文理解**：你说你马上回来，然后你就把我丢在那儿了。
-
-**关键词**：`left me`——Freddy 在大一派对后消失了
-
+**关键词**：left me / You told me you'd / told me you'd be
 **为什么这样写**：Freddy doesn't remember the party at all——he was grieving his mother's death。他不知道自己遇到了 Ro。
 
----
-
-### 原句 6
-> "It was the weekend before the start of fall semester."
+> **原句 6:** "It was the weekend before the start of fall semester."
 
 **中文理解**：那是秋季学期开始前的那个周末。
-
-**关键词**：`weekend`——Freddy 意识到这是他妈妈去世的周末
-
+**关键词**：weekend / It was the weekend / was the weekend before
 **为什么这样写**：Freddy realize 那是他妈妈去世的周末——he got the phone call 和 had to leave。
-
----
 
 ## 词汇
 

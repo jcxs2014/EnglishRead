@@ -5,6 +5,8 @@ POV: Freddy
 chapter_num: 63
 ---
 
+# 63. Chapter 60 Freddy
+
 ## 本章导航
 
 - **场景/时间**：新学期第一场主场比赛
@@ -17,71 +19,41 @@ chapter_num: 63
 
 ## 精读
 
-### 原句 1
-> "They're here for me. My family."
+> **原句 1:** "They're here for me. My family."
 
 **中文理解**：他们是为我来的。我的家人。
-
-**关键词**：`my family`——Matt 的 family 定义改变
-
+**关键词**：my family / They're here for me / here for me My
 **为什么这样写**：Matt sees Ro, her parents, AND Archer at his game。这是 his real family——not his father。这是 healing。
 
----
-
-### 原句 2
-> "You were incredible out there, Matty."
+> **原句 2:** "You were incredible out there, Matty."
 
 **中文理解**：你今晚太棒了，Matty。
-
-**关键词**：`incredible`——Archer 对 Matt 的骄傲
-
+**关键词**：incredible / You were incredible out / were incredible out there
 **为什么这样写**：Archer at the game, watching Matt play。他为 Matt 感到骄傲。
 
----
-
-### 原句 3
-> "And because I loved her." Tears well in his eyes, and he tries hopelessly to wipe them away before they truly fall. "I still do. I always will."
+> **原句 3:** "And because I loved her." Tears well in his eyes, and he tries hopelessly to wipe them away before they truly fall. "I still do. I always will."
 
 **中文理解**：我爱她。我仍然爱着她。我永远都会。
-
-**关键词**：`loved her`——Archer 坦白对 Elsie 的爱
-
+**关键词**：loved her / And because I loved / because I loved her
 **为什么这样写**：Archer reveals he loved Matt's mom, Elsie, and still loves her。他 the one who truly loved her。
 
----
-
-### 原句 4
-> "I love you like you're my own son. And I will always, always be here for you."
+> **原句 4:** "I love you like you're my own son. And I will always, always be here for you."
 
 **中文理解**：我像亲生儿子一样爱你。我永远永远都会在这里等你。
-
-**关键词**：`my own son`——Archer 对 Matt 的父爱
-
+**关键词**：my own son / I love you like / love you like you're
 **为什么这样写**：Archer says "I love you like you're my own son"。这是 Matt's father figure——not John。
 
----
-
-### 原句 5
-> "Matty, I nearly tried to murder your father when he showed up to the funeral."
+> **原句 5:** "Matty, I nearly tried to murder your father when he showed up to the funeral."
 
 **中文理解**：他出现在葬礼上时我差点杀了他。
-
-**关键词**：`murder your father`——Archer 和 John 在葬礼上的冲突
-
+**关键词**：murder your father / Matty I nearly tried / I nearly tried to
 **为什么这样写**：Archer 和 Matt 的爸爸 John 在 Elsie 的葬礼上打了起来。Archer had so much anger at John。
 
----
-
-### 原句 6
-> "I don't look like Archer, but right now it feels like I do."
+> **原句 6:** "I don't look like Archer, but right now it feels like I do."
 
 **中文理解**：我和 Archer 不像，但此刻感觉像。
-
-**关键词**：`looks like`——Matt 和 Archer 的 connection
-
+**关键词**：I don't look like / don't look like Archer / look like Archer but
 **为什么这样写**：Matt 和 Archer 共享这一刻的情绪——两人没有血缘，却像一家人。
-
----
 
 ## 词汇
 

@@ -5,6 +5,8 @@ POV: Freddy
 chapter_num: 54
 ---
 
+# 54. Chapter 51 Freddy
+
 ## 本章导航
 
 - **场景/时间**：感恩节早晨
@@ -17,71 +19,41 @@ chapter_num: 54
 
 ## 精读
 
-### 原句 1
-> "I feel a bit like I've been hit by a semi or have a raging hangover from alcohol I definitely didn't drink."
+> **原句 1:** "I feel a bit like I've been hit by a semi or have a raging hangover from alcohol I definitely didn't drink."
 
 **中文理解**：我感觉自己像被卡车撞了一样。
-
-**关键词**：`hit by a semi`——Freddy 的 physical state
-
+**关键词**：hit by a semi / feel a bit like / a bit like I've
 **为什么这样写**：Freddy 被 Toren Kane 的 left hook 打伤了。他 wake up with headache 但感到 emotional relief——他终于卸下了心里的石头。
 
----
-
-### 原句 2
-> "The giant boulder forever resting on my chest and shoulders has finally been chipped away."
+> **原句 2:** "The giant boulder forever resting on my chest and shoulders has finally been chipped away."
 
 **中文理解**：永远压在我胸口和肩膀上的巨石终于被削掉了一角。
-
-**关键词**：`boulder`——Freddy 的 emotional relief
-
+**关键词**：boulder / The giant boulder forever / giant boulder forever resting
 **为什么这样写**：Freddy feel relief after confessing。他的 shame 和 secrets 已经释放——"Not gone, but lighter"。Ro 没有 judge him，她仍然在这里。
 
----
-
-### 原句 3
-> "What she did to you? That's unforgivable, Matt. She took advantage of you, used you, manipulated you."
-
-**中文理解**：她对你做的事是不可原谅的，Matt。她利用了你、操控了你。
-
-**关键词**：`unforgivable`——Ro 对 Carmen 的愤怒
-
-**为什么这样写**：Ro 是 furious at Carmen——not at Freddy。她的愤怒是 protective 的。她 immediately recognize Carmen 的 manipulation。
-
----
-
-### 原句 4
-> "I'm withdrawing from her program."
+> **原句 3:** "I'm withdrawing from her program."
 
 **中文理解**：我要退出她的项目。
-
-**关键词**：`withdrawing`——Ro 的 decisive action
-
+**关键词**：withdrawing / I'm withdrawing from her / withdrawing from her program
 **为什么这样写**：Ro immediately take action。她 switch to Dr. Khabra's program——她 pick Khabra first anyway before Tyler messed with her plans。这说明 Ro 有自己的 agency 和 priorities。
 
----
+> **原句 4:** "What she did to you? That's unforgivable, Matt. She took advantage of you, used you, manipulated you."
 
-### 原句 5
-> "I love her. I do—and it's more than that; I admire her."
+**中文理解**：她对你做的事是不可原谅的，Matt。她利用了你、操控了你。
+**关键词**：unforgivable / What she did to / she did to you
+**为什么这样写**：Ro 是 furious at Carmen——not at Freddy。她的愤怒是 protective 的。她 immediately recognize Carmen 的 manipulation。
+
+> **原句 5:** "I love her. I do—and it's more than that; I admire her."
 
 **中文理解**：我爱她。我爱——而且不止如此；我崇拜她。
-
-**关键词**：`love her`——Freddy 的内心 love confession
-
+**关键词**：love her / love her I do / I do and it's
 **为什么这样写**：Freddy realize 他 love Ro。他 admire 她——"every piece that makes her my Rosalie"。这是他的内心 love confession。
 
----
-
-### 原句 6
-> "She thinks I'm smart and kind and a good person. And, as hard as it is to admit, she's the first one to really see me like that."
+> **原句 6:** "She thinks I'm smart and kind and a good person. And, as hard as it is to admit, she's the first one to really see me like that."
 
 **中文理解**：她觉得我聪明、善良、是个好人。而且，虽然很难承认，她是第一个真正这样看待我的人。
-
-**关键词**：`first one to really see me`——Freddy 的 healing
-
+**关键词**：first one to really see me / She thinks I'm smart / thinks I'm smart and
 **为什么这样写**：Freddy finally feel seen for who he is。Ro loves him for who he is, not what he can do for her。这是 healing moment。
-
----
 
 ## 词汇
 

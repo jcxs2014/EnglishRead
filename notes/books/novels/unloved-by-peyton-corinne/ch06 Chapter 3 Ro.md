@@ -5,6 +5,8 @@ POV: Ro
 chapter_num: 6
 ---
 
+# 06. Chapter 3 Ro
+
 ## 本章导航
 - **场景/时间**：Waterfell University 图书馆三楼 / 夏季学期 B 学期期末周
 - **地点**：图书馆三楼阅览区 → 走廊（撞上 Freddy）
@@ -16,83 +18,47 @@ chapter_num: 6
 
 ## 精读
 
-### 原句 1
-> "I've changed my outfit an embarrassing number of times, and yet I still feel ridiculous and wrong as I step out of the elevator onto the third floor of the library."
+> **原句 1:** "I've changed my outfit an embarrassing number of times, and yet I still feel ridiculous and wrong as I step out of the elevator onto the third floor of the library."
 
 **中文理解**：我已经换了无数次衣服，多到令人尴尬，但我站在图书馆三楼的电梯里时仍然觉得自己可笑又不对劲。
-
-**关键词**：**embarrassing number of times / ridiculous / wrong / step out of the elevator
-
+**关键词**：embarrassing number of times / ridiculous / wrong / step out of the elevator
 **为什么这样写**：开篇即揭示 Ro 对这次见面的极度重视——换衣服的细节是极度焦虑的外化。"Ridiculous and wrong"两个形容词并置，说明 Ro 的自我评判不仅是"觉得自己不好看"，而是"觉得自己的存在本身不合时宜"。这种深层的羞耻感是前几章累积的结果：Tyler 的忽视、贬低已经在她心里生了根。电梯是过渡空间——她从中走出，踏入 Freddy 的领地。
-
 **读者视角提示**：这个开场与 ch04 的办公室场景形成对比：Ro 在 Tyler 面前穿得体的辅导服，而在 Freddy 面前换上"白色网球裙和薰衣草蝴蝶结"——前者是专业身份，后者是被看见、被渴望的女性身份。
 
----
-
-### 原句 2
-> "He's as tall and well built as I remember, resembling some type of clean-cut supermodel with that slight mischief burning like green embers in his eyes."
+> **原句 2:** "He's as tall and well built as I remember, resembling some type of clean-cut supermodel with that slight mischief burning like green embers in his eyes."
 
 **中文理解**：他和我记忆里一样高大健壮，像某个帅气的超级名模，眼睛里闪烁着像绿色余烬般的轻微狡黠。
-
-**关键词**：**clean-cut supermodel / mischief / green embers / burning
-
+**关键词**：clean-cut supermodel / mischief / green embers / burning
 **为什么这样写**：Ro 对 Freddy 的描写是高度理想化的——"clean-cut supermodel"暗示他是可远观而不可亵玩的偶像，而非真实的人。"Green embers"视觉感极强，与之前暗示 Freddy 有绿眼珠（ch04 line 33）的细节一致。"Mischief"（狡黠）点出 Freddy 的性格：他是麻烦制造者，而 Ro 明知这一点仍然无法自拔。这个句子的时态也值得注意——"as I remember"（如我所记得），Ro 在用记忆美化他，而不是观察真实的他。
-
 **读者视角提示**："Looking like he does shouldn't be legal"（line 39）——Ro 自己的判断插入叙事，打破第四面墙般的自我吐槽，承认 Freddy 的外表具有某种越界的不真实感。
 
----
-
-### 原句 3
-> "In the summer, though, he's dressed indecently. A baby-blue linen button-down hangs off his broad shoulders, the buttons undone one below what most guys would wear so his shining tanned chest glows even in the fluorescent light of the library."
+> **原句 3:** "In the summer, though, he's dressed indecently. A baby-blue linen button-down hangs off his broad shoulders, the buttons undone one below what most guys would wear so his shining tanned chest glows even in the fluorescent light of the library."
 
 **中文理解**：但到了夏天，他穿得就很不得体。一件婴儿蓝亚麻衬衫挂在他宽阔的肩上，扣子比大多数男生少解开一颗，在图书馆的荧光灯下，他晒得黝黑的胸部依然闪闪发光。
-
-**关键词**：**indecently / baby-blue linen / shining tanned chest / fluorescent
-
+**关键词**：indecently / baby-blue linen / shining tanned chest / fluorescent
 **为什么这样写**："Indecently"（不体面地）是 Ro 对 Freddy 夏季穿着的判断——但她的语气不是批评，而是渴望。"Baby-blue linen"与男性气概的碰撞：颜色柔软，轮廓却硬朗，两个元素共同构建 Freddy 的矛盾气质——既精致又粗犷。"Undone buttons... shining tanned chest"是典型的言情小说封面描写，把 Freddy 放在一个浪漫化的性感祭坛上。
-
 **读者视角提示**：Line 36 的蝴蝶结纹身（"a butterfly of all things"）是点睛之笔——这个"最不阳刚"的图案出现在最阳刚的冰球运动员身上，是全书最有代表性的隐喻：Freddy 的复杂性不在表面。
 
----
-
-### 原句 4
-> "Thought you'd grow out of that look by now."
+> **原句 4:** "Thought you'd grow out of that look by now."
 
 **中文理解**：（我）以为你现在已经不再穿那种look了。
-
-**关键词**：**grow out of / that look / mutters under his breath
-
+**关键词**：grow out of / that look
 **为什么这样写**：Tyler 用"that look"评价 Ro 的穿着，语气是居高临下的嫌弃。"Grow out of"暗示 Ro 的风格是"幼稚的、需要戒掉的"，而她穿的是她"真正的样子"（ch06 line 15: "it's exactly me"）。这与 Freddy 的"you’re good, princess"（line 120）形成尖锐对照——一个贬低，一个肯定；一个是身边的人，一个是暗恋对象。Tyler 的贬低没有恶意，却恰恰是伤害最深的那种话：他不在乎 Ro 的感受。
-
 **读者视角提示**：Line 93 的细节很关键："I've loved Tyler for years, and I know he hates when I dress like this"——Ro 知道 Tyler 不喜欢，但她还是穿了。这说明她穿这套衣服是为了 Freddy，而不是 Tyler。她的欲望已经转向了。
 
----
-
-### 原句 5
-> "And… I'm a little worried I'm drooling."
+> **原句 5:** "And… I'm a little worried I'm drooling."
 
 **中文理解**：而且……我有一点担心我是不是在流口水。
-
-**关键词**：**drooling / scene out of a movie / freshman year / dreams
-
+**关键词**：drooling / And I'm a little / I'm a little worried
 **为什么这样写**：Ro 以第三人称视角观察自己——"I'm a little worried"是冷静的、用幽默包裹的自我羞耻感。"Drooling"（流口水）是全章最暴露欲望的瞬间，身体反应越过了理智的边界。与 line 30 的"like a scene out of a movie, or one of my dreams from freshman year"呼应——Ro 的 Freddy 是幻想的投影，不是真实的人，她把真实的 Freddy 套进了她大一时的梦中模板。
-
 **读者视角提示**：读者会注意到 Ro 在 Freddy 面前完全失去了自我——她的身体、她的注意力、她的理智全部失控。这种"在他面前融化"的描写是浪漫小说中常见的女性欲望表达，在本书中却带着某种令读者心疼的脆弱感。
 
----
-
-### 原句 6
-> "You're good, princess." He smirks, winking a little as he picks my phone up off the ground and checks it. "Not a scratch. You're in luck."
+> **原句 6:** "You're good, princess." He smirks, winking a little as he picks my phone up off the ground and checks it. "Not a scratch. You're in luck."
 
 **中文理解**：你没事，公主。手机没刮花。你运气真好。
-
-**关键词**：**princess / in luck / smirk / wink
-
+**关键词**：princess / in luck / smirk / wink
 **为什么这样写**：Freddy 捡起 Ro 的手机并用"princess"称呼她——这是一个亲密的、略带调侃的称呼，暗示他可能知道 Ro 对他的暗恋，或者只是他惯用的撩人方式。这个词在此刻的冲击力是 Ro 的反应——"I sputter, backing up and nearly tripping over my own feet"——她完全失语。"You're in luck"也是双关：手机没摔坏是运气，但"捡到手机还能跟她说上话"本身似乎也是某种好运。
-
 **读者视角提示**：Freddy 的语言是控制性的、确定性的——"You're good"、"Not a scratch"、"You're in luck"——每个短句都在宣告他处理局面、掌控一切的能力。他甚至在掌控 Ro 的"没出事"。这是霸道总裁原型的初始形态，但 Ro 的视角让这一切都蒙上了紧张和渴望的滤镜。
-
----
 
 ## 词汇
 ### ⭐⭐⭐ 高级
