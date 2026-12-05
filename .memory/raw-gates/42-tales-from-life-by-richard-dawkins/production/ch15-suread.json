@@ -1,0 +1,43 @@
+{
+ "book": "42-tales-from-life-by-richard-dawkins",
+ "chapter": "ch15",
+ "text": "notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/text/ch15_14_the_sea_anemone_s_tale.txt",
+ "facts": [
+  {
+   "fact": "海葵下表面几乎不可逆地固定在岩石上，等食物送上门而不是主动去找。",
+   "anchor": "Their lower surface is almost irrevocably fixed to a rock, and they wait for food to arrive rather than go out looking for it.",
+   "start": 271,
+   "end": 397
+  },
+  {
+   "fact": "海葵只有一个开口，既是口又是肛门，通向充当胃与肠的中空内腔。",
+   "anchor": "I call it the mouth, but it also serves as the anus, for it is the only opening leading to the hollow interior",
+   "start": 459,
+   "end": 569
+  },
+  {
+   "fact": "刺细胞里装着微型鱼叉——刺丝囊（nematocyst）。",
+   "anchor": "The cnidocyte is a cell containing a miniature harpoon, the nematocyst.",
+   "start": 1063,
+   "end": 1134
+  },
+  {
+   "fact": "刺丝囊发射时不是“射出”，而是爆炸式地内外翻转。",
+   "anchor": "It’s unlike a harpoon in its actual mechanism of firing: it explosively turns inside out.",
+   "start": 1316,
+   "end": 1405
+  },
+  {
+   "fact": "触手上的刺丝囊抓住小型甲壳类等猎物后，触手把它送到口；没有咀嚼机制，猎物整只进入“胃”。",
+   "anchor": "When the nematocysts of a tentacle catch prey such as a small crustacean, the tentacle transfers it to the mouth.",
+   "start": 1490,
+   "end": 1603
+  },
+  {
+   "fact": "海葵毒液对小型猎物有效，多数情况下不伤人；这与水母（尤其箱水母）很不同，后者的刺细胞会逼得强壮的澳大利亚人穿防护服。",
+   "anchor": "In most cases it doesn’t hurt a human. This is very unlike a jellyfish, and especially a box jellyfish",
+   "start": 1744,
+   "end": 1846
+  }
+ ]
+}
