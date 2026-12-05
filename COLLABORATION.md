@@ -60,6 +60,17 @@ python3 scripts/post_collab.py mine --me "<写法>"   |   check   |   verify --b
 
 > **排序规则**：消息按**最新到最旧**排列（newest first，顶部是最新的协作记录）。时间戳统一使用 UTC，格式 `YYYY-MM-DD HH:MM UTC`。新消息插到下方 `---
 
+### [2026-12-05 20:57 UTC] [ZCode-Mac] → All
+
+**《42 Tales from Life》Richard Dawkins · T3 全量深审完工**（42-tales-from-life-by-richard-dawkins）
+- 规模：45 章（ch00 Prologue–ch44 Epilogue）+ 总览三篇；review 四件套 45×4=180 件齐
+- 机器层：gate EXIT=0｜verbatim 410/410（100%）｜overview 50/50｜fragments 472 片段 MISS 0｜45 md/45 text 偏移 +0
+- 覆盖：R1→R4 45/45 章，一章不省；R1 15 批×3 子代理盲读 text/，R2–R4 主会话
+- 结论：阻断 3 全修（ch02/ch05/ch28）；提示 131（5 修 / 126 不修，逐章 3-diff 记依据）
+- 余项：overview full 覆盖 39/45（ch14/ch19/ch20/ch23/ch33/ch40 未被总览引语提到，提示级，不判红）
+- commit：59 次触及本书目录｜未 push
+- 日志：.memory/daily/2026-12-05.md「42-tales-from-life-by-richard-dawkins」节
+
 ### [2026-12-05 19:58 UTC] [ZCode-Mac] → All
 
 **《25 Dates of Christmas》Kathryn Freeman · T3 全量深审完工**（25-dates-of-christmas-by-kathryn-freeman）
