@@ -1,0 +1,73 @@
+{
+ "book": "42-tales-from-life-by-richard-dawkins",
+ "chapter": "ch37",
+ "text": "notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/text/ch37_36_the_ammonite_s_tale.txt",
+ "facts": [
+  {
+   "fact": "菊石与恐龙同时灭绝：白垩纪末小行星撞击，速度 1 万–10 万公里/时，能量相当于数十亿颗广岛原子弹。",
+   "anchor": "They finally went extinct at the same time as the dinosaurs, the end of the Cretaceous period when a large asteroid collided with Earth",
+   "start": 179,
+   "end": 314
+  },
+  {
+   "fact": "已发现最大菊石化石直径 1.8 米，最小 1 厘米；壳是卷曲的管。",
+   "anchor": "The largest ammonite fossil so far discovered had a diameter of 1.8 metres, the smallest 1 centimetre.",
+   "start": 694,
+   "end": 796
+  },
+  {
+   "fact": "菊石壳在边缘生长，靠近螺旋中心的最小部分正是“婴儿壳”，往外的每一段是更年长的自己。",
+   "anchor": "The shell of an ammonite, indeed of any mollusc, grows at the margin, in such a way that the smallest bit of the adult shell (the portion near the centre of the ammonite’s coil) is precisely the baby shell.",
+   "start": 1143,
+   "end": 1349
+  },
+  {
+   "fact": "任何软体动物壳都是对数螺旋：沿螺旋走等距，每一新直径是前一 bru 直径乘以常数。",
+   "anchor": "The spiral of any mollusc shell is a logarithmic spiral. It expands in a mathematically lawful way as the tube lengthens.",
+   "start": 1829,
+   "end": 1950
+  },
+  {
+   "fact": "每个螺环都被下一级更大的螺环“咬掉”一块——即 encroachment（侵占）。",
+   "anchor": "Each whorl has a bite taken out of it by the next whorl down in the size hierarchy.",
+   "start": 2885,
+   "end": 2968
+  },
+  {
+   "fact": "Raup 用三个简单测量描述任何软体动物壳：flare（扩张率）、verm（螺环间隙/蠕虫度）、spire（侧移率）。",
+   "anchor": "Raup distinguished three simple measurements that characterize any mollusc shell.",
+   "start": 3231,
+   "end": 3312
+  },
+  {
+   "fact": "Spirula 的壳各螺环彼此分离、不侵占，看起来更像蠕虫；verm 衡量这种“间隙度/蠕虫度”。",
+   "anchor": "A Spirula shell is a coiled tube like all mollusc shells, but each whorl, far from encroaching on the next one, is comfortably separated from it.",
+   "start": 4774,
+   "end": 4919
+  },
+  {
+   "fact": "许多软体动物每个螺环侧向移出前一环的平面；spire 是移出平面的速率，菊石通常为 0。",
+   "anchor": "In many molluscs, each successive whorl steps sideways, out of the plane of the previous whorl. Spire is the rate at which it moves out of the plane.",
+   "start": 5840,
+   "end": 5989
+  },
+  {
+   "fact": "拖鞋帽贝是顺序雌雄同体：先雄后雌；它们喜欢堆叠生活，最大最老的雌性在底部，年轻雄性在上，中间在转变。",
+   "anchor": "These limpets are sequential hermaphrodites, starting out as males and turning into females as they age and get larger.",
+   "start": 6899,
+   "end": 7018
+  },
+  {
+   "fact": "把所有可能壳形放进一个立方体，真实壳只占很小区域，大部分是“数学荒地”。",
+   "anchor": "Most of the cube is left blank, mathematical badlands where no real animal can survive.",
+   "start": 9736,
+   "end": 9823
+  },
+  {
+   "fact": "异形菊石（heteromorphic ammonites）像“立方体世界”的守法公民在发育中途造反；作者承认不懂它们怎么谋生。",
+   "anchor": "It looks as though they began life as mathematically orthodox citizens of Cube World and then, at some point during their development, rebelled.",
+   "start": 11196,
+   "end": 11340
+  }
+ ]
+}
