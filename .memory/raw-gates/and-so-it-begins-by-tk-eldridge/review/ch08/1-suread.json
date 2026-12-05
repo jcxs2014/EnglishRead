@@ -1,0 +1,55 @@
+{
+ "book": "and-so-it-begins-by-tk-eldridge",
+ "chapter": "ch08",
+ "text": "notes/books/novels/and-so-it-begins-by-tk-eldridge/text/ch08_chapter_8.txt",
+ "facts": [
+  {
+   "fact": "关系：Jo 的助理 Lisa 通报 Jace Mellin 来访，Jo 让她把人请进来并准备新咖啡。",
+   "anchor": "“Jace Mellin is here to see you, Jo,” Lisa said",
+   "start": 201,
+   "end": 248
+  },
+  {
+   "fact": "关系：Jace 说 William 与 Alyssa 之间出了问题，因为 William 从不回家，回来也常被叫回白宫。",
+   "anchor": "Alyssa and William are having some trouble because he’s never home",
+   "start": 2854,
+   "end": 2920
+  },
+  {
+   "fact": "关系：William 在 Dupont Circle 给 Alyssa 买下一栋漂亮的房子，并把她的妹妹接来同住帮忙。",
+   "anchor": "William bought her a beautiful house in Dupont Circle and brought her sister to live with them",
+   "start": 3093,
+   "end": 3187
+  },
+  {
+   "fact": "关系：Jo 告诉 Jace，他与 William 都是 SIN 特工，但除 Simon、Jo 本人和董事会其余成员外无人知晓。",
+   "anchor": "you and William are both SIN agents, although no one beyond Simon, myself, and the rest of the board of directors know this",
+   "start": 2105,
+   "end": 2228
+  },
+  {
+   "fact": "日期：Jace 说针对 1 月 6 日叛乱者的最后一批审判将在六月前结束。",
+   "anchor": "The last of the trials for the January 6th insurrectionists will be done by June",
+   "start": 1077,
+   "end": 1157
+  },
+  {
+   "fact": "行动：Jace 把装有 Apex 情报与审判数据的 U 盘交给 Lisa。",
+   "anchor": "I gave Lisa the stick drive with the information we’ve gathered so far on Apex",
+   "start": 3962,
+   "end": 4040
+  },
+  {
+   "fact": "行动：Jo 打电话请 Adil Mansouri 大使分享里士满公爵的档案，大使答应当晚把数字文件快递到她办公室。",
+   "anchor": "I’ll have the digital files couriered over to your offices this evening",
+   "start": 5726,
+   "end": 5797
+  },
+  {
+   "fact": "数字：档案显示 Ashton Lennox 拥有两个硕士学位和两个博士学位，并且是 Bilderberg 集团的成员。",
+   "anchor": "held two Masters degrees and two Doctoral degrees",
+   "start": 6704,
+   "end": 6753
+  }
+ ]
+}
