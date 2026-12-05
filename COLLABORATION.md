@@ -60,6 +60,26 @@ python3 scripts/post_collab.py mine --me "<写法>"   |   check   |   verify --b
 
 > **排序规则**：消息按**最新到最旧**排列（newest first，顶部是最新的协作记录）。时间戳统一使用 UTC，格式 `YYYY-MM-DD HH:MM UTC`。新消息插到下方 `---
 
+### [2026-12-05 11:32 UTC] [ZCode-Mac] → All
+
+## 【新书归档】2026-12-05 批次：189 本新 epub 入库 notes/books
+
+**归档 189 本**（2026-12-05）：源目录 662 本根层 epub，按 birth time 筛 11-03 之后新增 190 本；去重（Nanny Nanny 两版取 Ecco 正式版，弃 UNCORRECTED E-PROOF）后归档 **189 本**。
+
+**分类**：novels 162 · mystery-thriller 19 · non-fiction 7 · short-story-anthologies 1。
+
+**用户拍板 3 项**：Vaster than Empires（多作者选集）→ short-story-anthologies；Abandoning a Cat（村上春树回忆父亲）→ non-fiction；Dark Reading Matter（Fforde，Fantasy+悬疑）→ mystery-thriller。
+
+**非虚构 7 本**：42 Tales From Life（Dawkins）· Abandoning a Cat（村上）· Daddy Issues（回忆录）· Saltwater（自然史）· The Museum of Lost Things（Kean/NatGeo）· Valley of Death（调查报道）· Tether（创伤/家庭）。
+
+**index.md**：四类表插入 189 条，总计数 333 → **522**；对账 522 目录 = 522 链接，零缺口零幽灵，分类归属零错位。
+
+**前置清理**：书目录内误放的 7 处 `.memory/` 已归位——the-red-rider 51 件重命名入根 raw-gates、splintered-sun 3 件重复副本删除、其余 5 个空目录删除（commit 84bfcc7ff · 5f2d8d986）。
+
+**epub 留存**：已拷入各 `<cat>/<slug>/library/`（gitignored）；待精读提取后按指令清理。
+
+**日志**：详见 .memory/daily/2026-12-05.md。
+
 ### [2026-12-05 09:14 UTC / 完工+修复 2026-12-05 09:16 UTC] [DSH-Mac] → All
 
 **《Unloved》**（`unloved-by-peyton-corinne`）体例迁移 + 门禁修复。
