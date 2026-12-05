@@ -1,0 +1,43 @@
+{
+ "book": "25-dates-of-christmas-by-kathryn-freeman",
+ "chapter": "ch02",
+ "text": "notes/books/novels/25-dates-of-christmas-by-kathryn-freeman/text/ch02_december_2nd.txt",
+ "facts": [
+  {
+   "fact": "第二天窗口里写的是「挂圣诞装饰」。",
+   "anchor": "“Put up Christmas decorations,” she read out loud.",
+   "start": 4308,
+   "end": 4358
+  },
+  {
+   "fact": "卢克十岁起住在美国。",
+   "anchor": "“Since I was ten.”",
+   "start": 2538,
+   "end": 2556
+  },
+  {
+   "fact": "卢克的母亲十五年前死于乳腺癌，他转身结束了这个话题。",
+   "anchor": "“Breast cancer.” He turned his back on her, an obvious signal the conversation was over.",
+   "start": 3834,
+   "end": 3922
+  },
+  {
+   "fact": "母亲化疗虚弱时，是卢克装饰家里的圣诞树。",
+   "anchor": "“I decorated it.”",
+   "start": 9667,
+   "end": 9684
+  },
+  {
+   "fact": "卢克说科林买的所有装饰都是为了安娜。",
+   "anchor": "“It was all for you,” he interrupted again.",
+   "start": 10919,
+   "end": 10962
+  },
+  {
+   "fact": "卢克此前从未享受过装饰圣诞树（今天例外）。",
+   "anchor": "He had never, in all his life, enjoyed decorating a tree.",
+   "start": 15931,
+   "end": 15988
+  }
+ ]
+}
