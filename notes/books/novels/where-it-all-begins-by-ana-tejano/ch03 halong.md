@@ -66,7 +66,7 @@ modified: "2026-12-05"
 
 **中文理解**：他觉得有趣：他们怎么老是有这种小插曲。周一上班时 Faith 对教堂那次算不上照面的相遇只字未提，但今天早上她对他笑了，之后一天里也笑了好几次。她对他不如对别人热络，可也没有躲着他——这已经算是一种胜利。
 
-**关键词**：moments like this / non-encounter at church / smiled at him / not avoiding him / kind of a win
+**关键词**：moments like this / non-encounter at church / smile at him / not avoiding him / kind of a win
 
 **为什么这样写**：这一块写的是"没有发生的事"：她没提教堂、没躲他、也没对他特别热情。作者把"不回避"记成 kind of a win，标准低得可爱，正好说明 Nico 已经在用恋爱的尺度量日常。non-encounter 这个词是他自己给那次偶遇起的名字，带一点自嘲，也带一点不甘心。
 
@@ -126,7 +126,7 @@ modified: "2026-12-05"
 
 **中文理解**：但她似乎并不在意。Faith 对他笑了，这是他认识她以来，第一个真正抵达眼睛的笑。"开车小心，Nico。"
 
-**关键词**：didn’t seem concerned / smiled at him / reached her eyes / Halong sa pag-drive
+**关键词**：didn’t seem concerned / smile at him / reached her eyes / Halong sa pag-drive
 
 **为什么这样写**：reached her eyes 是本章对"笑"的最后一次校准：前面她给过 pained half-smile，也给过大哭大笑，只有这一次，笑到了眼睛。作者没有翻译那句 Hiligaynon，而是让它在语境里自己落地——她用的是母语，叫的是他的名字，关心的是他开车回家。语言换了，距离也就换了。
 

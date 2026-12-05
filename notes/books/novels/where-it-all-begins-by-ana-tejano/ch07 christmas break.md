@@ -168,7 +168,7 @@ modified: "2026-12-05"
 | 词汇 | 释义 | 例句 |
 |------|------|------|
 | impulsive | adj. 冲动的、凭一时兴起的 | "Sometimes, he was impulsive this way—when he wanted something, he just went for it" |
-| tousle | vt. 把（头发）弄乱 | "a light breeze caressed Nico’s skin again, tousling his hair" |
+| dismay | n. 沮丧、懊恼（常指事情不如所愿时的一沉） | "A twinge of dismay pulled at him, too." |
 | disdain | n. 轻蔑、鄙夷 | "“Ugh, people,” she replied with disdain" |
 | rustling | n. 窸窸窣窣的声音（衣物、纸张摩擦） | "There was some rustling, and he tried to imagine where she could be" |
 
