@@ -1,0 +1,85 @@
+{
+ "book": "42-tales-from-life-by-richard-dawkins",
+ "chapter": "ch28",
+ "text": "notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/text/ch28_27_the_ctenophore_s_tale.txt",
+ "facts": [
+  {
+   "fact": "栉水母（comb jellies）像水母，曾与它们同归“腔肠动物门”；现在认为相似只是巧合，另立栉水母门。",
+   "anchor": "Ctenophores, or comb jellies, look like jellyfish and they used to be classified with them in the “Coelenterate” phylum.",
+   "start": 232,
+   "end": 352
+  },
+  {
+   "fact": "栉水母是唯一靠纤毛推进的大型动物；用 colloblasts 黏丝捕食，除 Haeckelia 外没有刺细胞。",
+   "anchor": "They are the only large animals that rely on cilia for propulsion.",
+   "start": 890,
+   "end": 956
+  },
+  {
+   "fact": "今天（很有争议地）把栉水母视为其余动物界的姐妹群。",
+   "anchor": "Ctenophores are today (very controversially) regarded as the sister group to the rest of the animal kingdom.",
+   "start": 1606,
+   "end": 1714
+  },
+  {
+   "fact": "黑猩猩与倭黑猩猩约 150–200 万年前分化；人类是它们的姐妹群，大猩猩是三者组成的群的姐妹群。",
+   "anchor": "Chimps and bonobos branched from a common ancestor only about 1.5 to 2 million years ago.",
+   "start": 1888,
+   "end": 1977
+  },
+  {
+   "fact": "姐妹群是“不属于该群、但亲缘最近的现存亲属”，不一定是单一物种（如长臂猿 14 种）。",
+   "anchor": "The sister group is the closest living relative that is not a member of the group under consideration.",
+   "start": 2169,
+   "end": 2271
+  },
+  {
+   "fact": "外群只需不属于研究群、且与它们共享更早祖先；可以是任意远亲，不必“原始”。",
+   "anchor": "The only essential qualification of the outgroup is that it is not a member of the group of interest, and shares with them an earlier ancestor.",
+   "start": 2597,
+   "end": 2740
+  },
+  {
+   "fact": "过去动物学家确信海绵是其余动物的姐妹群（也最“原始”），栉水母则被归入其余动物。",
+   "anchor": "There was a time when zoologists were in no doubt: sponges were the sister group to the rest of the animal kingdom",
+   "start": 3662,
+   "end": 3776
+  },
+  {
+   "fact": "Schultz 等 2023 年《Nature》论文比较两种海绵、两种栉水母与海葵/水母、文昌鱼的染色体基因序列，用共线性图判断亲缘。",
+   "anchor": "A paper by DT Schultz and colleagues published in Nature in 2023 looked at the exact sequences of genes on the chromosomes of two sponge species and two ctenophore species",
+   "start": 4264,
+   "end": 4435
+  },
+  {
+   "fact": "栉水母与水母只有两例整条染色体相似（C13-J4、C5-J5），其余是大量染色体片段互换，说明分化已久。",
+   "anchor": "In only two cases is there whole chromosome resemblance (ctenophore 13 with jellyfish 4, and C5 with J5).",
+   "start": 7642,
+   "end": 7747
+  },
+  {
+   "fact": "染色体比较把栉水母放到“其余动物界”（含海绵）之外，因此结论是栉水母为姐妹群。",
+   "anchor": "The chromosome comparison puts the ctenophores outside “the-rest-of-the-animal-kingdom”, where “the-rest-of-the-animal-kingdom” includes the sponges.",
+   "start": 8879,
+   "end": 9028
+  },
+  {
+   "fact": "若栉水母真是姐妹群，则要么它们独立发明神经与肌肉，要么共同祖先有而海绵丢失；两种都似乎不太可能，反而支持“海绵是姐妹群”。",
+   "anchor": "If ctenophores really are the sister group, then either they must have independently invented nerves and muscles or, if the common ancestor had them, the sponges must have lost them.",
+   "start": 9429,
+   "end": 9611
+  },
+  {
+   "fact": "海绵基因组里有大量构建神经与肌肉所需的基因，只是不表达；这可能说明海绵是“丢失”而非从未拥有。",
+   "anchor": "Sponges, although they have neither nerves nor muscles today, possess in their genomes many of the genes needed to build both.",
+   "start": 9861,
+   "end": 9987
+  },
+  {
+   "fact": "所有陆生植物的姐妹群似乎是绿藻的一纲 Zygnematophyceae；海克尔图中的该类群都是鼓藻，所以下一则叫 Desmid's Tale。",
+   "anchor": "the sister group of all land plants seems to be a class of green algae called the Zygnematophyceae.",
+   "start": 10748,
+   "end": 10847
+  }
+ ]
+}
