@@ -1,0 +1,54 @@
+{
+  "chapter": "ch39",
+  "text": "text/ch39_chapter_39_komal.txt",
+  "facts": [
+    {
+      "fact": "Mamma 发短信追问 Komal 是否在和 Augustin Durant 交往，因为 Papa 在理发店遇到一位「在马戏团的年轻印度小伙」，已打电话安排双方父母见面；她还宣布选定了红金绶带，急着公布头衔好印新名片。",
+      "anchor": "Are you dating Augustin Durant?",
+      "start": 44,
+      "end": 75
+    },
+    {
+      "fact": "周三晚 Nevermore Coven 聚会，Komal 宣布今晚不谈新嫌疑人；Arabella 抱怨大家从不讨论选书，Maisie 说被 husker、Gazette 预算见底、以及不敢去酒馆（不信任 Lilac）压得连短信都读不进去。",
+      "anchor": "We never discuss the book.",
+      "start": 729,
+      "end": 755
+    },
+    {
+      "fact": "Komal 心里承认她不敢向朋友吐真话：她曾因怕黑把生活搞砸、在辩论桌下吻了竞争对手、在吸血鬼派对上惊恐发作还推给 Augustin、他说爱她而她没勇气回应，如今又怕他仍爱着 Dante。",
+      "anchor": "I kissed my rival under a table",
+      "start": 2178,
+      "end": 2209
+    },
+    {
+      "fact": "她只肯说想帮一个十岁的女孩：那孩子聪明可爱，却因罕见皮肤病不能见阳光，梦想当店主却从未进过商店（店铺夜里都关门），所以 Komal 要为她做一件特别的事。",
+      "anchor": "wonderful and smart",
+      "start": 3042,
+      "end": 3061
+    },
+    {
+      "fact": "Beth 提醒该先定 Uncurse November Festival 的主题，Komal 脱口说办「遗产节」；Dora 回忆上次遗产节的惨剧：Plantaganet 剧团与 Waterloo 历史学会争夺战役重演、Colonel Whitby 负责火炮展示把教堂轰出一个洞、烘焙帐篷为「最正宗司康配方」打成一团。",
+      "anchor": "Colonel Whitby was in charge of the cannon display",
+      "start": 4006,
+      "end": 4056
+    },
+    {
+      "fact": "Komal 改提「不准确历史遗产节」：各社团照常摆展，但一切从轻、滑稽，压轴是重演一段虚构的镇史关键时刻——她自嘲又当了一回解决一切的 Madam MacGyver。",
+      "anchor": "What about the Historically Inaccurate Heritage Festival?",
+      "start": 4327,
+      "end": 4384
+    },
+    {
+      "fact": "众人加码：Mina 用 BrailleNote 记笔记并提议史家朗读书中最香艳的章节；Isis 提议 Komal 的爸爸开中世纪咖喱摊；Maisie 提议报纸做「历史上的互动犯罪」展、募款换掉 Windows 98 和兼作野生动物栖息地的空调；Beth 提供古方草药茶。",
+      "anchor": "upgrade from Windows 98",
+      "start": 5338,
+      "end": 5361
+    },
+    {
+      "fact": "全员欢呼通过；Komal 自认也许已把与 Augustin 的关系搞砸、也许因害怕推开了他，但绝不辜负 Hannah——章末她把重心放回为这个十岁女孩圆梦。",
+      "anchor": "not going to let Hannah down",
+      "start": 6113,
+      "end": 6141
+    }
+  ]
+}
