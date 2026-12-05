@@ -1,0 +1,55 @@
+{
+ "book": "and-so-it-begins-by-tk-eldridge",
+ "chapter": "ch07",
+ "text": "notes/books/novels/and-so-it-begins-by-tk-eldridge/text/ch07_chapter_7.txt",
+ "facts": [
+  {
+   "fact": "乔与阿伊莎的耳环是纳米监听器，项链藏有纳米摄像头，二人戴隐形耳机",
+   "anchor": "The earrings were nanotech listening devices",
+   "start": 553,
+   "end": 597
+  },
+  {
+   "fact": "乔外表像三十多岁的女人，实际约二百零七岁",
+   "anchor": "she was all of about two hundred and seven years old",
+   "start": 3795,
+   "end": 3847
+  },
+  {
+   "fact": "大使介绍阿什顿·伦诺克斯：英格兰里士满公爵、苏格兰伦诺克斯公爵",
+   "anchor": "This is His Grace, Ashton Lennox, Duke of Richmond in England, and Duke of Lennox in Scotland.",
+   "start": 4825,
+   "end": 4919
+  },
+  {
+   "fact": "乔未与他交谈就已心生戒备，拒绝伸手",
+   "anchor": "Something about him had her hackles up before he’d even opened his mouth.",
+   "start": 5409,
+   "end": 5482
+  },
+  {
+   "fact": "乔在生物材料与脏弹之争中反问：为什么只能二选一，不能两者都管",
+   "anchor": "Why is it one or the other? Why can’t it be both?",
+   "start": 6558,
+   "end": 6607
+  },
+  {
+   "fact": "乔当众骂阿什顿是傲慢的混蛋，惯于厌女，还自以为了不起",
+   "anchor": "you’re an arrogant asshole with a penchant for misogynistic behavior",
+   "start": 9071,
+   "end": 9139
+  },
+  {
+   "fact": "阿什顿回骂乔「傲慢的婊子」，阿迪勒警告他注意言辞",
+   "anchor": "You arrogant bitch",
+   "start": 9598,
+   "end": 9616
+  },
+  {
+   "fact": "乔离场时，阿什顿在门厅威胁要尽其所能毁掉她的人生",
+   "anchor": "I’m going to do my best to ruin your life, Director Jolene Wilder.",
+   "start": 12287,
+   "end": 12353
+  }
+ ]
+}
