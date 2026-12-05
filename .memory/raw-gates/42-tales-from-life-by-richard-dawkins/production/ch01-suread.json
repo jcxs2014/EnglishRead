@@ -1,0 +1,55 @@
+{
+ "book": "42-tales-from-life-by-richard-dawkins",
+ "chapter": "ch01",
+ "text": "notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/text/ch01_haeckel_s_tale.txt",
+ "facts": [
+  {
+   "fact": "海克尔被称为“德国的达尔文”，但道金斯认为魏斯曼也争这个头衔，海克尔更像“德国的赫胥黎”加艺术气质。",
+   "anchor": "Ernst Haeckel was known as “the German Darwin”",
+   "start": 89,
+   "end": 135
+  },
+  {
+   "fact": "遗传学家 Goldschmidt 说海克尔是他那个时代最受爱戴也最被憎恨的人之一。",
+   "anchor": "Haeckel became one of the best loved and one of the most hated men of his age.",
+   "start": 643,
+   "end": 721
+  },
+  {
+   "fact": "海克尔信奉社会达尔文主义与种族优越论，并沉迷于已被否定的“重演律”（个体发育重演系统发育）。",
+   "anchor": "Haeckel unfortunately embraced Social Darwinism and theories of racial superiority",
+   "start": 1023,
+   "end": 1105
+  },
+  {
+   "fact": "1866 年 10 月海克尔带着《普通形态学》校样到 Down House 拜访达尔文，他 32 岁、达尔文 57 岁。",
+   "anchor": "The meeting occurred in October 1866, when Haeckel was 32 and Darwin 57.",
+   "start": 2111,
+   "end": 2183
+  },
+  {
+   "fact": "午宴上海克尔激动地挥臂痛骂“顽固的戴假发的教授们”，达尔文只是把手放在他宽肩上点头微笑，海克尔视之为祝福。",
+   "anchor": "Darwin just put his hand on Haeckel’s broad shoulder, nodded and smiled.",
+   "start": 3436,
+   "end": 3508
+  },
+  {
+   "fact": "海克尔 1834 年生于波茨坦，学医却不喜欢行医，狡猾地把门诊时间定在清晨六点前，几乎没病人上门。",
+   "anchor": "he cunningly set his consulting hours before 6 a.m., and was seldom troubled by patients",
+   "start": 3936,
+   "end": 4024
+  },
+  {
+   "fact": "海克尔是杰出画家，据说影响了克里姆特与蒙克；1900 年巴黎世博正门由 Binet 设计、灵感来自海克尔的放射虫图。",
+   "anchor": "The grand gateway to the Paris World Fair in 1900, designed by René Binet, was inspired by Haeckel’s drawings of Radiolaria.",
+   "start": 4228,
+   "end": 4352
+  },
+  {
+   "fact": "海克尔《自然界的艺术形态》收 100 幅图版，道金斯从中挑选并补充其他专著插图，数下来恰好 42 个。",
+   "anchor": "When I counted these, they really did come to exactly 42.",
+   "start": 5458,
+   "end": 5515
+  }
+ ]
+}
