@@ -1,0 +1,54 @@
+{
+  "chapter": "ch36",
+  "text": "text/ch36_chapter_36_komal.txt",
+  "facts": [
+    {
+      "fact": "Beth 给 Komal 报喜：美容灵药（beauty elixir）的预约开放后生意爆棚，吸血鬼和人类都在追捧，断言 Komal「这次选举稳了」；Beth 是 Komal 的闺蜜兼美容店店主，正帮她把竞选做起来。",
+      "anchor": "The app is a smash success!",
+      "start": 43,
+      "end": 70
+    },
+    {
+      "fact": "Komal 被家事淹没：姐姐 Preeti 的诊所因一名医生跳槽去 Grimdale 而缺人手，她替 Preeti 轮班看双胞胎；同时去医院看因感染病情恶化的父亲、替他的一长串朋友跑腿换选票，清晨还在 Chirag's Takeaways 揉 roti 揉到手腕发疼。",
+      "anchor": "clinic lost a doctor to Grimdale",
+      "start": 494,
+      "end": 526
+    },
+    {
+      "fact": "选举前几天的周五夜里，Augustin Durant 猛砸 Komal 的门，说 Conclave 的代表今晚要在 Black Crag 见她，为的是 Kael 的挑战——他既是她的市长竞选对手，也是她暗中动心的吸血鬼。",
+      "anchor": "meeting at Black Crag tonight",
+      "start": 2032,
+      "end": 2061
+    },
+    {
+      "fact": "Komal 抱怨自己穿着 Helitours 运动裤和 Snoopy T 恤不像样，Augustin 说「你今晚不会死」，又说「我看得很清楚，你美得超凡」；她换上黑裤红衬衫、把木筷插进发髻（可当木桩），手袋里装匕首与圣水瓶。",
+      "anchor": "You will not die tonight.",
+      "start": 2530,
+      "end": 2555
+    },
+    {
+      "fact": "车上两人谈「那个吻」，Augustin 改口称她 Councillor Ahuja，提议把两次接吻当成「一时的判断失误」以维持竞选体面；Komal 嘴上应下却感到失望，并自述三周前还恨这个男人。",
+      "anchor": "momentary lapses of judgement",
+      "start": 5506,
+      "end": 5535
+    },
+    {
+      "fact": "到 Black Crag 后，Irene 与 Kael 占着原属 Alaric 与 Winnie 的坐椅，Kael 把长剑横在膝上就着磨刀石磨剑；Dante 立在窗边、双手插袋不露声色。",
+      "anchor": "Kael has his sword over his knee",
+      "start": 8729,
+      "end": 8761
+    },
+    {
+      "fact": "Irene 先问 Komal 对 Alaric 提案（修法允许吸血鬼与人类交合）的看法，Komal 答 Winnie 与 Alaric 应当可以结婚、「他们的结合不伤害任何人」；Irene 说她研究 Alaric 藏书中的 Dhampir 尚无定论，今晚是 Kael 召她来的。",
+      "anchor": "Winnie and Alaric should be allowed to marry",
+      "start": 10800,
+      "end": 10844
+    },
+    {
+      "fact": "Kael 开出条件：只要 Komal 给出任何一条 Augustin 不该当市长的理由，他就投票赞成修法、让 Winnie 与 Alaric 成婚；Komal 随即醒悟 Kael 真正要的是 Hannah 的证据——他已知或怀疑 Augustin 藏着 Dhampir，于是她拒绝用 Sanctus 贿赂的把柄换胜利，章末 Kael 逼问「到底有没有任何理由」。",
+      "anchor": "why Augustin should be disqualified",
+      "start": 12669,
+      "end": 12704
+    }
+  ]
+}
