@@ -1,0 +1,43 @@
+{
+ "book": "and-so-it-begins-by-tk-eldridge",
+ "chapter": "ch10",
+ "text": "notes/books/novels/and-so-it-begins-by-tk-eldridge/text/ch10_chapter_10.txt",
+ "facts": [
+  {
+   "fact": "爆炸一周后，阿什顿站在当地消防站屋顶，惊恐地望着被毁的斯通沃尔峡",
+   "anchor": "Ash stared in horror at the devastation before him.",
+   "start": 67,
+   "end": 118
+  },
+  {
+   "fact": "消防队长里德利说，这是一枚「大得离谱的混蛋炸弹」",
+   "anchor": "One big-assed motherfucker of a bomb",
+   "start": 905,
+   "end": 941
+  },
+  {
+   "fact": "爆炸发生在建国日游行，队长的孙女正随舞蹈队行进",
+   "anchor": "It was the Founder’s Day parade. My granddaughter was marching in it with her dance troupe.",
+   "start": 1718,
+   "end": 1809
+  },
+  {
+   "fact": "队长孙女重伤，失去双腿，但医生说能活下来",
+   "anchor": "She’s in critical condition, lost both of her legs",
+   "start": 1860,
+   "end": 1910
+  },
+  {
+   "fact": "队长说凶手等到骄傲游行花车经过看台才引爆炸弹，这是纯粹的仇恨犯罪",
+   "anchor": "They waited until the Pride float was across from the viewing stands before they set off the bomb.",
+   "start": 2149,
+   "end": 2247
+  },
+  {
+   "fact": "阿什顿在屋顶打电话给乔，问她附近有没有人手可以支援",
+   "anchor": "Jo, who do you have near Stonewall Gap, Virginia?",
+   "start": 2591,
+   "end": 2640
+  }
+ ]
+}
