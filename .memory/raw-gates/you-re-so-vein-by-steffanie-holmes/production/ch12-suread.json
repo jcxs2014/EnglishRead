@@ -1,0 +1,55 @@
+{
+ "book": "you-re-so-vein-by-steffanie-holmes",
+ "chapter": "ch12",
+ "text": "notes/books/novels/you-re-so-vein-by-steffanie-holmes/text/ch12_chapter_12_komal.txt",
+ "facts": [
+  {
+   "fact": "Komal 说服村里其他店家不要接受新的夜间营业时段，以示抗议——她自己把这算作一场小胜。",
+   "anchor": "I convinced all the other shopkeepers not to adopt the new hours in protest – a small win, but I’ll take it.",
+   "start": 898,
+   "end": 1006
+  },
+  {
+   "fact": "首个夜售之夜只有 Nevermore 书店开门，店里挤满吸血鬼与人类、收银机响个不停，她不得不承认 Augustin 说对了。",
+   "anchor": "Augustin was right. Damn him.",
+   "start": 1314,
+   "end": 1343
+  },
+  {
+   "fact": "Beth 在会上说她知道凶手怎么拿到 Alyra 的血：有人闯进她的店，把它偷走了。",
+   "anchor": "Someone broke into my shop and stole it.",
+   "start": 3571,
+   "end": 3611
+  },
+  {
+   "fact": "作案手法是撬开她厨房窗户的锁；她因为忙着在 Sanctus 做吸血鬼护理，直到当天才发现，冰箱里存的少量吸血鬼血被全部取走。",
+   "anchor": "They jimmied the lock on the kitchen window.",
+   "start": 3990,
+   "end": 4034
+  },
+  {
+   "fact": "Beth 承认血是她从客户身上取的：Alyra 曾教她，把吸血鬼血混进护理品能让成分渗入吸血鬼坚韧的皮肤。",
+   "anchor": "Alyra was the one who showed me that mixing vampire blood into treatments helps them penetrate tough vampire skin.",
+   "start": 4642,
+   "end": 4756
+  },
+  {
+   "fact": "Komal 向朋友们交代自己为何懂「赐吻」流程：议事会上她和 Augustin 被反锁在文具柜里，他讲了自己在维多利亚时代的伦敦当孤儿、进入吸血鬼主持的秘术会社的经历。",
+   "anchor": "We, er, got locked in the stationery cupboard at the council meeting, and he told me about being an orphan in Victorian London and joining an occult society run by vampires.",
+   "start": 7506,
+   "end": 7679
+  },
+  {
+   "fact": "Beth 承认自己一直谎称父母在印度修道院或比利时公社，其实她是孤儿；她怕被人同情，说 Nevermore 的大家是她唯一的家人。",
+   "anchor": "I didn’t want anyone to feel sorry for me. You guys are the only family I have. I’d do anything for you.",
+   "start": 9367,
+   "end": 9471
+  },
+  {
+   "fact": "众人开窗偷听：Augustin 在街灯下与一个年轻女孩争执，声音疲惫地说「太冒险了」，因为书店里全是吸血鬼。",
+   "anchor": "Augustin’s voice cracks with weariness.",
+   "start": 14665,
+   "end": 14704
+  }
+ ]
+}
