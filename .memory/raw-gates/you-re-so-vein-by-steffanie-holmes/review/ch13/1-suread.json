@@ -1,0 +1,48 @@
+{
+  "chapter": "ch13",
+  "text": "text/ch13_chapter_13_komal.txt",
+  "facts": [
+    {
+      "fact": "母亲 Mamma 发邮件提醒 Komal 当晚八点与 Joe 约会，说 Joe 有家科技创业公司，听起来聪明又成功。",
+      "anchor": "Don’t forget your date with Joe tonight. He expects you at eight.",
+      "start": 44,
+      "end": 109
+    },
+    {
+      "fact": "Lilac 在酒馆密谈中解释 Dusk Court 魔法：每个吸血鬼的魔法不同，但共同点是必须献祭；血是魔法的燃料，法术越难需要越多血。",
+      "anchor": "All Dusk Court magic has one thing in common – it requires a sacrifice.",
+      "start": 4677,
+      "end": 4748
+    },
+    {
+      "fact": "Lilac 承认她给 Danny 喝过让人类忘记吸血鬼的魔药，这违反 Conclave 法律；她以此显示自己会破例。",
+      "anchor": "You gave Danny a potion to make him forget about vampires",
+      "start": 3167,
+      "end": 3224
+    },
+    {
+      "fact": "Lilac 列出 Argleton 其他 Dusk Court 吸血鬼：Dalton La Rue、Huxley Vale、Elery Anne，并说 Sanctus 还有更多不择手段的前成员。",
+      "anchor": "Dalton La Rue, Huxley Vale, Elery Anne",
+      "start": 6706,
+      "end": 6744
+    },
+    {
+      "fact": "Lilac 证实 Augustin 也是 Dusk Court：他随父母在她之前几年离开，父母半夜消失，据传他父亲与祭司团不和；他在宫廷时总在花园对植物说话或在图书馆研读草药学。",
+      "anchor": "Supposedly, his father was on the outs with the priesthood",
+      "start": 7081,
+      "end": 7139
+    },
+    {
+      "fact": "Mina 指出 Augustin 来自掌握制造迷倒 Alyra 那种毒药魔法的宫廷，且 Alyra 死当晚他在 Sanctus 外情绪激动；Beth 质问 Komal 为何替他辩护。",
+      "anchor": "Augustin comes from the court with the magic required to create a poison",
+      "start": 8382,
+      "end": 8454
+    },
+    {
+      "fact": "章末 Komal 逐条自问为何替 Augustin 说话，最终承认不能因私人感情妨碍真相：Augustin Durant 可能就是凶手。",
+      "anchor": "Augustin Durant could be the killer.",
+      "start": 9639,
+      "end": 9675
+    }
+  ]
+}
