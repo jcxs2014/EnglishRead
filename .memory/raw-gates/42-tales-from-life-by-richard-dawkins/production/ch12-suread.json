@@ -1,0 +1,55 @@
+{
+ "book": "42-tales-from-life-by-richard-dawkins",
+ "chapter": "ch12",
+ "text": "notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/text/ch12_11_the_decapod_s_tale.txt",
+ "facts": [
+  {
+   "fact": "十足类像披甲的自动机器人，用管状铰接硬件在海底撬动，内置软件的目标是复制自身。",
+   "anchor": "Look at these mechanical robots, carapaced automata levering their tubular hinged hardware across the sea bed",
+   "start": 66,
+   "end": 175
+  },
+  {
+   "fact": "作者说，把龙虾活煮的做法很难辩护；称它们为机器人并不否认它们会受苦。",
+   "anchor": "The practice of boiling lobsters alive is hard to defend.",
+   "start": 536,
+   "end": 593
+  },
+  {
+   "fact": "海克尔的十足类图版里除两只虾外全是蟹。",
+   "anchor": "Haeckel’s decapods are all crabs except for two shrimps.",
+   "start": 611,
+   "end": 667
+  },
+  {
+   "fact": "图版中左是斑节珊瑚虾（Stenopus hispidus），红白条纹是清洁虾的典型制服。",
+   "anchor": "At middle left of his illustration is the banded coral shrimp, Stenopus hispidus.",
+   "start": 668,
+   "end": 749
+  },
+  {
+   "fact": "五对腹肢（swimmerets）高速划水，不从同步而是按顺序，从最后一对开始向前。",
+   "anchor": "They paddle at high speed, not synchronously but in order, beginning with the rear pair",
+   "start": 1623,
+   "end": 1710
+  },
+  {
+   "fact": "所有附肢都按同一模块化设计建造，利用分节的工程优势。",
+   "anchor": "all the appendages are built to the same modular design, exploiting the “engineering” advantage of segmentation.",
+   "start": 2065,
+   "end": 2177
+  },
+  {
+   "fact": "环节动物像一列全是相同车厢的火车，三叶虫像车厢逐渐缩小但样式相同的火车，龙虾/虾则像一列载着各种专用车厢的火车。",
+   "anchor": "If an annelid worm is a train with lots of identical trucks, and a trilobite is a train with progressively shrinking but otherwise similar trucks, a lobster or a shrimp is a train with a diverse array of specialized trucks.",
+   "start": 2853,
+   "end": 3076
+  },
+  {
+   "fact": "相邻体节联合成单元的区域叫 tagma（体段）；蟹把体段化推到极致，整只蟹像一个大体段。",
+   "anchor": "A region of the body where neighbouring segments are united as a unit is known as a tagma.",
+   "start": 4166,
+   "end": 4256
+  }
+ ]
+}
