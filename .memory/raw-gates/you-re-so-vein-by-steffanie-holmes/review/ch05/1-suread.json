@@ -1,0 +1,54 @@
+{
+  "chapter": "ch05",
+  "text": "text/ch05_chapter_5_komal.txt",
+  "facts": [
+    {
+      "fact": "Komal 到医院发现 Augustin 正与父亲 Chirag 在病床桌上摆棋；桌上摆着一排白兵，他说自己是在探望一位重要的议员同僚。",
+      "anchor": "Augustin Durant’s disgustingly perfect head snaps up from the game of chess",
+      "start": 385,
+      "end": 460
+    },
+    {
+      "fact": "护士站的 Shera 二十二年来每周五都到 Chirag's Takeaways 吃咖喱，因此放过了探视时间已过才赶到的 Komal。",
+      "anchor": "for her Friday night curry for twenty-two years",
+      "start": 1696,
+      "end": 1743
+    },
+    {
+      "fact": "父亲入院次日早上，医院出现“Gorilla Good Vibes”花篮，附手绘大猩猩招牌让访客自取；大家都认为是游击园丁所为，花篮总在夜里神秘补满，即使装了摄像头也被挪回原处。",
+      "anchor": "Gorilla Good Vibes basket appeared in the hospital",
+      "start": 1920,
+      "end": 1970
+    },
+    {
+      "fact": "Komal 撞落一叠“婚姻简历”；父亲说没忘记承诺要给她找个配得上的丈夫——这是她在他初次患病时给他找的“任务”。",
+      "anchor": "Marriage resumes.",
+      "start": 8432,
+      "end": 8449
+    },
+    {
+      "fact": "父亲称 Komal 是“a real catch”，邀请 Augustin 也把简历放进那叠；Augustin 噎住，婉拒说她对自己家来说“太闹腾”（too boisterous）。",
+      "anchor": "Perhaps you’d like to add your resume to the pile?",
+      "start": 10280,
+      "end": 10330
+    },
+    {
+      "fact": "Komal 故意把一勺鸡肉奶酪咖喱（paneer tikka masala）喂给 Augustin——吸血鬼吃普通食物会生病——他为了不扫父亲的兴还是咽下，并连声称赞。",
+      "anchor": "allows me to shove the spoon inside",
+      "start": 6350,
+      "end": 6385
+    },
+    {
+      "fact": "Komal 当面告诉 Augustin“I’m running against you, and I’m going to win.”；父亲听后精神大振，要做她的竞选经理，她还引镇宪章称迟到候选人只要议会批准即可。",
+      "anchor": "I’m running against you, and I’m going to win.",
+      "start": 11580,
+      "end": 11626
+    },
+    {
+      "fact": "《Argleton Gazette》记者 Maisie Collins 报道 Komal Ahuja（Chirag Ahuja 的女儿）参选，称她曾为 RAF 驾驶直升机、五年前因父亲生病回乡；Durant 回应说她“是飞行员，不是政治家”。",
+      "anchor": "Komal Ahuja – daughter of Chirag Ahuja – has entered the race",
+      "start": 14564,
+      "end": 14625
+    }
+  ]
+}
