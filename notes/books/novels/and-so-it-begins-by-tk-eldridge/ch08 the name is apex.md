@@ -24,7 +24,7 @@ modified: "2026-12-05"
 > **原句 2:** "Jace let out a breath. “William and I believe they’re all being controlled by a group called Apex. We don’t have much information on the group beyond the name, but we’re working on it.”"
 
 **中文理解**：杰斯吐出一口气。「威廉和我认为，他们全都受一个叫 Apex 的组织操控。除了名字，我们对这个组织了解不多，但我们正在查。」
-**关键词**：let out a breath、William and I believe、controlled by a group called Apex、not much information、beyond the name、working on it
+**关键词**：let out a breath、William and I believe、controlled by a group called Apex、beyond the name、working on it
 **为什么这样写**：先一个「吐气」的动作，把沉重感放出来，再给结论：Apex。信息只有名字，但「威廉和我认为」把白宫高层与 SIN 绑在一起；「beyond the name」既是坦白，也是在请求更多资源。
 **读者视角提示**：Apex 这个名字第一次被正式说出。注意杰斯的措辞是「believe」而不是「know」——他们有的是推断，不是证据，这会影响后文行动的正当性。
 

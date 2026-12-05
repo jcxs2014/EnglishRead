@@ -79,7 +79,7 @@ modified: "2026-12-05"
 |---|---|---|
 | masks | 口罩 | The human assistants, the hunters and witches, had suffered some losses, but most had taken advantage of the spells and protections the magical community had created – as well as taking basic human precautions of masks, distancing, and sanitizing. |
 | remote | 远程的 | How’s Andrew doing with college going remote? |
-| agenda | 议程 | I wanted a moment to make sure she was ready as she went over her notes and the agenda for the meeting. |
+| agenda | 议程 | She wanted a moment to make sure she was ready as she went over her notes and the agenda for the meeting. |
 | tablet | 平板电脑 | She looked down at her tablet, then up at the gathered group. |
 
 ## 一句话总结
