@@ -1,0 +1,54 @@
+{
+  "chapter": "ch47",
+  "text": "text/ch47_chapter_47_augustin.txt",
+  "facts": [
+    {
+      "fact": "开篇奥古斯丁消化但丁的话：凯尔·莫里根杀了他的父母和伊莎贝尔；同时他承认在演讲中背叛科玛尔是故意的，宁可让她恨他、远离他而安全。",
+      "anchor": "KAEL MORRIGAN KILLED MY PARENTS, my Isabelle.",
+      "start": 442,
+      "end": 487
+    },
+    {
+      "fact": "他以吸血鬼速度赶到黑崖，发现汉娜已失踪，厨房地板上只有一圈完美的血——朵拉（Dora）的预言成真；他从阿拉里克城堡取了两把剑，用数小时驱动草木搜寻，仍找不到她。",
+      "anchor": "A perfect circle of blood on the floor",
+      "start": 1235,
+      "end": 1273
+    },
+    {
+      "fact": "但丁称凯尔属于“被诅咒修会”（Ordo Exsecrati）——中世纪专门消灭达姆菲尔猎人的秘密吸血鬼战士团体；奥古斯丁说该组织不存在，但丁坚称档案显示它从未解散，仍在秘密猎杀吸血鬼猎人。",
+      "anchor": "The Ordo Exsecrati – the Accursed Order",
+      "start": 3043,
+      "end": 3082
+    },
+    {
+      "fact": "但丁取出项链小瓶，里面是伊莎贝尔与他的血，作为“永远在一起”的誓言；他揭晓汉娜是伊莎贝尔和他的女儿，奥古斯丁从汉娜略似地中海人的鼻子、橄榄色皮肤和左颊酒窝确认他说的是真话。",
+      "anchor": "She’s Dante’s daughter.",
+      "start": 8634,
+      "end": 8657
+    },
+    {
+      "fact": "奥古斯丁透露昨夜遭到剥皮者袭击；他判断凯尔不是剥皮者——对方体型更小，并用 Zen and Tonic 的香水掩盖气味；但丁发誓不是他派凯尔来的，并请求参与营救自己的女儿。",
+      "anchor": "Kael isn’t the husker.",
+      "start": 9588,
+      "end": 9610
+    },
+    {
+      "fact": "朵拉的预言是完美血圈与月光下一块大石上的汉娜；科玛尔说她知道地点并可以开飞机送他们，奥古斯丁因夜间风暴拒绝，科玛尔坚持用“不按常理的阿胡贾方式”，他最终同意。",
+      "anchor": "Hannah on a large stone under the moonlight",
+      "start": 10643,
+      "end": 10686
+    },
+    {
+      "fact": "科玛尔抓起飞行夹克，让贝丝开车送他们去直升机坪，并短信通知 coven：代理市长要去找女儿，请众人替他们管理村庄、把所有人撤到高地。",
+      "anchor": "Get everyone to evacuate to higher ground.",
+      "start": 12301,
+      "end": 12343
+    },
+    {
+      "fact": "章末群聊里，科玛尔说奥古斯丁背着两把剑像“哥特超级英雄”、表情像有人违反了他最爱的地方法规，她只希望能及时赶到汉娜身边；伊西斯（Isis）用章鱼贴脸的谚语收尾。",
+      "anchor": "Augustin has two swords strapped to his back like some kind of goth superhero",
+      "start": 12395,
+      "end": 12472
+    }
+  ]
+}
