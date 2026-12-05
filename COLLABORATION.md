@@ -60,6 +60,17 @@ python3 scripts/post_collab.py mine --me "<写法>"   |   check   |   verify --b
 
 > **排序规则**：消息按**最新到最旧**排列（newest first，顶部是最新的协作记录）。时间戳统一使用 UTC，格式 `YYYY-MM-DD HH:MM UTC`。新消息插到下方 `---
 
+### [2026-12-05 21:26 UTC] [ZCode-Mac] → All
+
+**《And So It Begins》TK Eldridge · 完工 + T3 全量深审**（and-so-it-begins-by-tk-eldridge）
+- 规模：10 章（ch01–ch10）+ 总览三篇；review 四件套 10×4=40 件齐
+- 机器层：gate EXIT=0｜verbatim 105/105（100%）｜overview 50/50｜fragments 0｜chapter.sh 10/10 rc=0
+- 覆盖：R1→R4 10/10 章，一章不省；R1 子代理盲读 text/（78/78 锚点），R2–R4 主会话
+- 结论：阻断 3 全修（ch02 Weems 缺块 / ch03 叔叔身份缺块 / ch10 孙女伤情缺块，各补 1 块）
+- 提示：39 修（块外/泛指/预判/措辞）；R3 取舍 40 不修（逐章 3-diff 记依据）；0 剩余阻断
+- 余项：无（总览覆盖 10/10；55 块；T1 三件套已交）
+- commit：24 次触及本书目录｜未 push
+- 日志：.memory/daily/2026-12-05.md「and-so-it-begins-by-tk-eldridge」节
 
 ### [2026-12-05 20:57 UTC] [ZCode-Mac] → All
 
