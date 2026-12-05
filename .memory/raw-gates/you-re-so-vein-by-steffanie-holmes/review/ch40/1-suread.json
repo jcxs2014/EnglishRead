@@ -1,0 +1,54 @@
+{
+  "chapter": "ch40",
+  "text": "text/ch40_chapter_40_augustin.txt",
+  "facts": [
+    {
+      "fact": "开篇 Hannah 与 Augustin 在炉边玩 Monopoly，Hannah 正把「冰淇淋加血」的圣代舀到一半；Augustin 喝的是 Dante di Sangro 的「维多利亚码头工人」血酒——他嫌这人可憎，却承认其血酒是天才之作；父女俩从无访客。",
+      "anchor": "HANNAH AND I ARE PLAYING Monopoly beside the fire",
+      "start": 42,
+      "end": 91
+    },
+    {
+      "fact": "敲门的是 Komal，穿辩论那件红夹克、翻领别一枚女巫胸针；她说不是来找 Augustin，而是来给 Hannah 补过迟到的生日惊喜。",
+      "anchor": "come for Hannah.",
+      "start": 917,
+      "end": 933
+    },
+    {
+      "fact": "Komal 保证安全：Gideon 与 Arabella 在 Sanctus 办招待会拖住 Conclave，Nevermore Coven 全员盯梢；她对朋友的说法是 Hannah 是「人类朋友，父母是 Dusk Court 的 Thrall，患罕见皮肤病不能见阳光」。",
+      "anchor": "distracting the Conclave",
+      "start": 1271,
+      "end": 1295
+    },
+    {
+      "fact": "去村里的路上 Alaric 持剑在林中作哨；村中心 Spell The Tea、Zen and Tonic、Glazed and Confused 等店开门营业，约三十名吸血鬼上街购物，爵士四重奏在酒馆遮棚下演奏，Lilac 在烘焙店外摆摊。",
+      "anchor": "Thirty or so vampires are out shopping",
+      "start": 3889,
+      "end": 3927
+    },
+    {
+      "fact": "Komal 给 Hannah 别上手写名牌「我叫 Hannah，我来帮忙」（角落画了小蝙蝠），安排她当晚当 Isis 与 Dora 的店员，付合法工资并给员工折扣，让她体验梦想的店主生活。",
+      "anchor": "Hi, my name is Hannah",
+      "start": 4898,
+      "end": 4919
+    },
+    {
+      "fact": "Hannah 闻遍所有蜡烛挑了十支；Isis 送她一本给初学小女巫的咒语书，Hannah 说「我想变勇敢」，Augustin 却担心她从未显露的魔法可能危险。",
+      "anchor": "I want to be brave.",
+      "start": 8819,
+      "end": 8838
+    },
+    {
+      "fact": "Dora 一碰 Augustin 的肩膀就浑身一震，把他拉进储藏室说出异象：树影在小屋外窥视他、他与 Komal 站在 Dusk Court 议会前流泪、石板地上一个完美的血圈、Hannah 被放在月光下的大石上、一把剑挥向她的喉咙；Dora 已看穿 Hannah 是 Dhampir，但答应保密。",
+      "anchor": "a sword swinging for her throat",
+      "start": 11405,
+      "end": 11436
+    },
+    {
+      "fact": "章末群聊：Arabella 忆起 John Astor 曾炫耀 Cleopatra 不是死于蛇咬，而是「被唯一能作用于 Upyr 的毒，藏在空心发梳里」；她联想到 Jo 在 Alyra 身上发现的独特残留，推断凶手用了这种毒；Winnie 说「我知道该从哪儿开始」。",
+      "anchor": "hidden in a hollow hair comb",
+      "start": 12515,
+      "end": 12543
+    }
+  ]
+}
