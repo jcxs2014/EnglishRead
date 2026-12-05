@@ -32,7 +32,7 @@ modified: "2026-12-05"
 
 **中文理解**：「我很庆幸我们没有。」他轻声说的话像一条温暖的毯子落在她身上。「我很庆幸我们一起过了这个月。」「我也是。」她低声笑了。
 **关键词**：glad we didn’t / warm blanket / this month together / Me, too
-**为什么这样写**：他们刚说完「如果没有这个降临历，我们早就各走各的」，他补上这一句。quietly spoken 和 warm blanket 让这句话没有攻击性，只有庆幸。两个人都知道这段关系有时限，所以「一起过过」本身就值得高兴。
+**为什么这样写**：他补上这一句。quietly spoken 和 warm blanket 让这句话没有攻击性，只有庆幸。两个人都知道这段关系有时限，所以「一起过过」本身就值得高兴。
 **读者视角提示**：这是少有的、两个人都没有防备的时刻。记住它的温度，后面会冷。
 
 > **原句 4:** "He shuffled uncomfortably on his feet. “The lodge I used to live in came with the job. When I handed my notice in . . .” Her heart thudded. “You became homeless?” He lifted his big shoulders up and down. “Technically yes. But when I get another job, I’ll get somewhere else to live.”"
