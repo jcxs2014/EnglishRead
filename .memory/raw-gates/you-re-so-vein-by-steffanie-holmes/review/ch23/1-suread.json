@@ -1,0 +1,54 @@
+{
+  "chapter": "ch23",
+  "text": "text/ch23_chapter_23_komal.txt",
+  "facts": [
+    {
+      "fact": "Komal 穿着 Augustin 的外套出门，意识到自己要在夜里独自走去他家；this reaction to the dark for five years now，黑暗让她胸口发紧、无法呼吸。",
+      "anchor": "this reaction to the dark for five years now",
+      "start": 746,
+      "end": 790
+    },
+    {
+      "fact": "一只黑乌鸦从灌木里飞出，是 Mina’s husband, Quoth.；它把一个小袋子和写着 from Dora 的纸条丢到她手里，是 spell bag，她放进口袋后感觉好些。",
+      "anchor": "Mina’s husband, Quoth.",
+      "start": 1395,
+      "end": 1417
+    },
+    {
+      "fact": "Komal 脑中响起 Sam 的声音：You want to be a mother, but you can’t even sleep without a light on.，她恨自己让 Sam 赢了。",
+      "anchor": "You want to be a mother, but you can’t even sleep",
+      "start": 2491,
+      "end": 2540
+    },
+    {
+      "fact": "Komal 跑过墓地、村庄绿地——那里有 huge trenches and old Victorian pipes exposed——进入林间小路。",
+      "anchor": "huge trenches and old Victorian pipes exposed",
+      "start": 3118,
+      "end": 3163
+    },
+    {
+      "fact": "她几乎错过房子，唯一线索是 a wooden letterbox carved like a mermaid 和一条石砌小径；她听到树后有声音，便躲进灌木。",
+      "anchor": "a wooden letterbox carved like a mermaid",
+      "start": 3930,
+      "end": 3970
+    },
+    {
+      "fact": "Komal 看到 Augustin 在石头、灯和蜡烛画成的圆形迷宫里玩；一个女孩在中央木桌后经营鞋店，Augustin 说 I’ve battled the minotaur and made it to the labyrinth shopping mall，女孩拿出被她 bedazzled 的 Augustin 的 brogues。",
+      "anchor": "I’ve battled the minotaur and made it to the labyrinth shopping mall",
+      "start": 5119,
+      "end": 5187
+    },
+    {
+      "fact": "Komal 认为 Augustin 很会带孩子，后悔为此吼他，决定把外套塞进信箱离开；她踩到一丛小灌木，Augustin 猛然抬头、嗅空气。",
+      "anchor": "Councillor Ahuja, I can smell you.",
+      "start": 8022,
+      "end": 8056
+    },
+    {
+      "fact": "Augustin 说 Councillor Ahuja, I can smell you. Come out of the bushes, please.；Komal 走出时手臂被带刺灌木划出血痕，随即向后倒，a pair of fangs sink towards my neck。",
+      "anchor": "a pair of fangs sink towards my neck",
+      "start": 8506,
+      "end": 8542
+    }
+  ]
+}
