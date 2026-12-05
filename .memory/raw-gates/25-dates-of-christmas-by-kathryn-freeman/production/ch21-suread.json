@@ -1,0 +1,43 @@
+{
+ "book": "25-dates-of-christmas-by-kathryn-freeman",
+ "chapter": "ch21",
+ "text": "notes/books/novels/25-dates-of-christmas-by-kathryn-freeman/text/ch21_december_21st.txt",
+ "facts": [
+  {
+   "fact": "第二十一天任务：去卢克工作过的户外中心。",
+   "anchor": "Predictably, the advent calendar today had read visit Luke’s work.",
+   "start": 617,
+   "end": 683
+  },
+  {
+   "fact": "卢克说不再在这里工作、回来感觉奇怪。",
+   "anchor": "It just feels weird being back when I no longer work here.",
+   "start": 555,
+   "end": 613
+  },
+  {
+   "fact": "卢克在科林去世前一周带他来过这里。",
+   "anchor": "I brought Colin here the week before he died.",
+   "start": 10719,
+   "end": 10764
+  },
+  {
+   "fact": "安娜说科林告诉她那天是他最开心的一天。",
+   "anchor": "“He told me he’d had the best time,” she said finally into the silence.",
+   "start": 11341,
+   "end": 11412
+  },
+  {
+   "fact": "卢克说想成为安娜的「那个人」，成为科林希望他成为的人。",
+   "anchor": "I want to be your person, the man Colin would want me to be for you.",
+   "start": 14815,
+   "end": 14883
+  },
+  {
+   "fact": "卢克承诺永远不会让安娜孤单。",
+   "anchor": "You’ll never be alone. I will always be here for you.",
+   "start": 15181,
+   "end": 15234
+  }
+ ]
+}
