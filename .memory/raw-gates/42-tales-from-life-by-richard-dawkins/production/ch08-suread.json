@@ -1,0 +1,55 @@
+{
+ "book": "42-tales-from-life-by-richard-dawkins",
+ "chapter": "ch08",
+ "text": "notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/text/ch08_7_the_radiolarian_s_tale.txt",
+ "facts": [
+  {
+   "fact": "放射虫是单细胞变形虫状生物，靠硅质骨架区别于普通变形虫，体宽不超过 2 毫米",
+   "anchor": "no more than 2 millimetres across, and most smaller than that",
+   "start": 443,
+   "end": 504
+  },
+  {
+   "fact": "D’Arcy Thompson 把石子落入牛奶溅起的照片放在《生长与形态》卷首，用来示意物理本身能造出动物状形状",
+   "anchor": "The frontispiece of his classic book On Growth and Form is a photograph of the splash when a pebble is dropped into milk.",
+   "start": 1840,
+   "end": 1961
+  },
+  {
+   "fact": "Thompson 认为放射虫由遵循表面张力定律的小泡系统发育而成，硅质若沉积在泡与泡的交界处就能形成骨架",
+   "anchor": "Thompson believed that a radiolarian develops as a system of tiny “vesicles” that follow the same physical laws, laws of surface tension, as bubbles in a froth.",
+   "start": 3245,
+   "end": 3405
+  },
+  {
+   "fact": "数学家证明纯六边形无法无缝包裹空间，必须掺入五边形，足球表皮与 C60 都是这个道理",
+   "anchor": "no system of hexagons alone can wrap flawlessly around a space",
+   "start": 5033,
+   "end": 5095
+  },
+  {
+   "fact": "在四面体线框里吹泡得到的曲面与化石放射虫 Callimitra agnesae 的骨骼相合，道金斯判 Thompson 得分",
+   "anchor": "And now for something so beautiful that words are inadequate to describe it: a fossil radiolarian called Callimitra agnesae (see below).",
+   "start": 6953,
+   "end": 7089
+  },
+  {
+   "fact": "道金斯用雪花下落时穿过的局部微气候序列解释每片雪花为何独一无二",
+   "anchor": "The atmosphere during a snowstorm is a congeries of little local microclimates.",
+   "start": 8783,
+   "end": 8862
+  },
+  {
+   "fact": "海克尔在 1860 年致未婚妻 Anna Sethe 的信中称一天发现十二个新种",
+   "anchor": "an 1860 letter from Ernst Haeckel to his fiancée Anna Sethe, in which he claimed to have discovered no fewer than twelve new species in a single day",
+   "start": 10760,
+   "end": 10908
+  },
+  {
+   "fact": "Roger Anderson 1983 年专著记载海克尔命名 3,508 个新种、共描述 4,318 种，并质疑部分仅凭单个标本立种",
+   "anchor": "Haeckel identified no less than 3,508 new species and described an impressive array of 4,318 species in total.",
+   "start": 11916,
+   "end": 12026
+  }
+ ]
+}
