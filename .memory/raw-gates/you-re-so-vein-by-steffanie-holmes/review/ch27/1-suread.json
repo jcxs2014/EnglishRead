@@ -1,0 +1,30 @@
+{
+  "chapter": "ch27",
+  "text": "text/ch27_chapter_27_augustin.txt",
+  "facts": [
+    {
+      "fact": "本章为 Augustin 第一人称视角：章题与章内标题都署名 Augustin，与全书 Komal／Augustin 双视角交替的体例一致，无 Komal 视角内容。",
+      "anchor": "Chapter 27: Augustin\n\n\n\n\n\n\n\n\n27Augustin",
+      "start": 0,
+      "end": 39
+    },
+    {
+      "fact": "全章正文仅一句「I'M A FOOL.」（我是个傻瓜），没有场景、对话或其他人名出场；这是所负责六章中最短的一章，全文仅 54 个字符。",
+      "anchor": "27Augustin\n\n\nI’M A FOOL.",
+      "start": 29,
+      "end": 53
+    },
+    {
+      "fact": "该自判句独立成段并位于文末，构成全章唯一信息：Augustin 以「傻瓜」定性自己，未说明因何自责，也未提及 Komal 或 Hannah。",
+      "anchor": "Augustin\n\n\nI’M A FOOL.\n",
+      "start": 31,
+      "end": 54
+    },
+    {
+      "fact": "章内标题写作「27Augustin」（数字与名字连排、无空格），与第 24、25、26 章的章内标题格式相同，可据此定位视角而不依赖章题。",
+      "anchor": "Chapter 27: Augustin",
+      "start": 0,
+      "end": 20
+    }
+  ]
+}
