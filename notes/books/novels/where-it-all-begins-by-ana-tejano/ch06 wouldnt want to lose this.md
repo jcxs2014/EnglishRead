@@ -15,7 +15,7 @@ modified: "2026-12-05"
 - 妹妹当推手：Lucy 一路逼问，替读者把"你是不是喜欢她"问出口
 - 市集寻宝：他找的不是礼物，是一枚和绰号对应的薯条吊坠
 - 补送礼物：已经送过一份，还要再送一份，理由是"我想给"
-- 掉外套追出来：她跑回来还衣服，真正的借口是再见一面
+- 掉外套追出来：她跑回来还衣服，也多了一次单独说话的机会
 - 拥抱：他先越界，她没有推开，反而回抱
 
 **人物弧线**：Nico 从"我们只是朋友"的口头否认，到当着妹妹承认"她是我最爱"，再到主动拥抱；Faith 从前任的阴影里走出来，第一次主动追出来、第一次回抱。
@@ -32,7 +32,7 @@ modified: "2026-12-05"
 
 **为什么这样写**：开头不写圣诞节，也不写他期待见谁，只写一个被妹妹拖着逛市集的疲惫哥哥。第四次、第五次、第二杯咖啡，三个数字都在说他心不在焉；而"要不是答应了 Lucy"又说明他不是被迫，是自愿陪。这种"累但愿意"的基调，正好是整章他对她的态度：嘴上说只是朋友，行动上一直在往她那边走。
 
-**读者视角提示**：注意他数不清第几次——一个平时记性很好的人开始数不清，说明他心里装着别的事。下一块就会告诉你那是什么。
+**读者视角提示**：注意他数不清第几次——一个连第几次都数不清的人，说明他心里装着别的事。下一块就会告诉你那是什么。
 
 ---
 
@@ -54,7 +54,7 @@ modified: "2026-12-05"
 
 **关键词**：couldn’t sleep anymore / stirred / pretended to be asleep / panicked gasp / kept his eyes closed
 
-**为什么这样写**：这一块补叙一周前回程车上她靠着他睡着的事。他装睡，不是害羞，是体贴：如果她醒来发现靠在他肩上，第一反应一定是尴尬；他闭着眼，就把这份尴尬留给她自己消化。panicked gasp 证明他猜对了。作者用"正确决定"这种带一点得意的措辞，写他替她着想时的那点小心思。
+**为什么这样写**：这一块补叙一周多前回程车上她靠着他睡着的事。他装睡，不是害羞，是体贴：如果她醒来发现靠在他肩上，第一反应一定是尴尬；他闭着眼，就把这份尴尬留给她自己消化。panicked gasp 证明他猜对了。作者用"正确决定"这种带一点得意的措辞，写他替她着想时的那点小心思。
 
 **读者视角提示**：他装睡到司机报站，等于把她的难堪延长了一路，也把自己偷来的那点亲近延长了一路。这种"体贴里夹着私心"的写法，是整章他最可爱的地方。
 
@@ -96,19 +96,34 @@ modified: "2026-12-05"
 
 ---
 
-> **原句 7:** "“I think this is my favorite of all the things I received. Thank you, Nico.” Her smile was radiant, and for a moment, it didn’t look like she was someone nursing a broken heart. She took a step toward him, and his breath caught in his throat at the thought of her giving him a hug, but she settled back, shaking her head slightly."
+> **原句 7:** "“I have something else.” Nico motioned for her to open her hand, and when she did, he pressed the small package into her palm.
+>
+>
+> “I found it at a bazaar last weekend and remembered you,” he continued, watching her inspect the necklace. Suddenly, his cheeks grew warm, and he slid his hands into his pockets, rocking back on his heels as he watched her. “I hope you like it.”"
+
+**中文理解**："我还有一样东西。"Nico 示意她摊开手，等她照做，他把那个小包按进她掌心。"上周末我在市集看到它，想到了你。"他继续说，看她端详那条项链。忽然他脸颊发热，把双手插进口袋，脚跟前后晃着看她，"希望你喜欢。"
+
+**关键词**：I have something else / pressed the small package into her palm / found it at a bazaar / remembered you / his cheeks grew warm / I hope you like it
+
+**为什么这样写**：这一块把"送礼物"写成一次小小的冒险：他先让她摊手，再把小包按进掌心，动作比话先到。found it at a bazaar and remembered you 是整份礼物的理由——不是贵，是"看到它时想到你"。他的脸颊发热、手插口袋、脚跟前后晃，三个小动作暴露他其实很在意她的反应；I hope you like it 说得轻，重量全在前面那句 remembered you。
+
+**读者视角提示**：注意他先送的是"另一样东西"——之前已经有一份正式礼物，这一份是额外的。多出来的那一次想起，才是这一章的重点。
+
+---
+
+> **原句 8:** "“I think this is my favorite of all the things I received. Thank you, Nico.” Her smile was radiant, and for a moment, it didn’t look like she was someone nursing a broken heart. She took a step toward him, and his breath caught in his throat at the thought of her giving him a hug, but she settled back, shaking her head slightly."
 
 **中文理解**："我觉得这是我收到的所有东西里最喜欢的一件。谢谢你，Nico。"她的笑光彩照人，有那么一瞬间，她看起来不像一个还在养心碎的人。她朝他迈了一步，他想到她可能要抱他，呼吸都卡在喉咙里；但她又退了回去，轻轻摇了摇头。
 
 **关键词**：my favorite of all the things I received / radiant / nursing a broken heart / took a step toward him / settled back
 
-**为什么这样写**：favorite of all the things I received 把她收到的所有礼物都比了下去——包括同事们的、朋友的；这一句的分量比"谢谢"重得多。radiant 是全章对她笑的最高评价，后面紧跟"不像在养心碎的人"，说明这个笑是真的。她迈一步又退回去，是本章最克制的动作：想靠近，又提醒自己还不是时候。他的 breath caught 则暴露了他一直在等这个拥抱。
+**为什么这样写**：favorite of all the things I received 把她收到的所有礼物都比了下去——包括同事们在交换礼物时送的；这一句的分量比"谢谢"重得多。radiant 是全章对她笑的最高评价，后面紧跟"不像在养心碎的人"，说明这个笑是真的。她迈一步又退回去，是本章最克制的动作：想靠近，又提醒自己还不是时候。他的 breath caught 则暴露了他一直在等这个拥抱。
 
 **读者视角提示**：她退回去的那一下，比抱上来更让人心里一动。作者让她退，是为了把拥抱留到章末——那时是她追出来找他，主动权换了手。
 
 ---
 
-> **原句 8:** "“Wouldn’t want you to lose that,” she said, motioning vaguely toward him. “You might get cold on the plane and all.”
+> **原句 9:** "“Wouldn’t want you to lose that,” she said, motioning vaguely toward him. “You might get cold on the plane and all.”
 >
 >
 > He didn’t get cold easily, but he nodded anyway, eyes still on her. “Yes, wouldn’t want to lose this either.”"
@@ -123,7 +138,7 @@ modified: "2026-12-05"
 
 ---
 
-> **原句 9:** "He was faster this time, closing the distance between them before she could wave and pulled her into a hug. There was a sharp breath, and Nico worried he might’ve done too much, been too forward, but he felt her relax as her arms went around him to hug him back too."
+> **原句 10:** "He was faster this time, closing the distance between them before she could wave and pulled her into a hug. There was a sharp breath, and Nico worried he might’ve done too much, been too forward, but he felt her relax as her arms went around him to hug him back too."
 
 **中文理解**：这一次他更快，在她来得及挥手之前就缩短了距离，把她拉进怀里。她倒吸了一口气，Nico 担心自己做得太多、太冒进，但他感觉到她放松下来，手臂也环上来回抱住了他。
 
@@ -135,7 +150,7 @@ modified: "2026-12-05"
 
 ---
 
-> **原句 10:** "Then it was over. He stepped back, all his nerves buzzing, and he felt a sense of satisfaction when he saw that Faith seemed to take a second to recover from that too. “Merry Christmas again, French Fries.”"
+> **原句 11:** "Then it was over. He stepped back, all his nerves buzzing, and he felt a sense of satisfaction when he saw that Faith seemed to take a second to recover from that too. “Merry Christmas again, French Fries.”"
 
 **中文理解**：然后拥抱结束了。他退开，全身的神经都在嗡嗡作响；当他看见 Faith 似乎也需要一秒钟才缓过来时，他心里生出一种满足感。"再说一次圣诞快乐，French Fries。"
 
