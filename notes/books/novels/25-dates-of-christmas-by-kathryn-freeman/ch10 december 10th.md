@@ -33,7 +33,7 @@ modified: "2026-12-05"
 **中文理解**：「他们应该不听你的。你失去了哥哥，安娜。他们还有彼此可以分担失去儿子的痛。谁来帮你？」她直直看进他那双直接的绿眼睛。「科林确保我有你。」他眨了眨眼，移开目光。「我是个糟糕的家人替代品。」
 **关键词**：should have ignored you / Who is here to help you / Colin made sure I have you / poor substitute
 **为什么这样写**：卢克替她抱不平，问句一句比一句重，最后落到「谁来帮你」——这句话既是质问，也是他想留下的理由。安娜的回答很短，却把科林、把他、把她自己绑在一起：科林安排了你。他立刻用「替代品」贬低自己，不是谦虚，是他真觉得自己不够格。
-**读者视角提示**：她说「我有你」时没有犹豫。这是他第一次被她明确放进「家人」的位置，也是他第一次往后退。
+**读者视角提示**：她说「我有你」时没有犹豫。这是他第一次被她明确放进「我有你」的位置，也是他第一次往后退。
 
 > **原句 4:** "“He knew he was dying months before he told me.” Tears welled and she squeezed her eyes shut, trying to stem their fall. “I trusted him with everything, my dating failures, the trauma of losing patients I thought would pull through, my loneliness after the last guy I thought was IT, ran for the hills when I told him I was falling for him.”"
 

@@ -39,13 +39,13 @@ modified: "2026-12-05"
 
 **中文理解**：他要去北卡罗来纳，经营一个小型中心，专门帮助那些处境艰难的青少年。让他们从照护里喘口气，就像他那个年纪时拼命需要的那样。如果他当时有这样的地方……他的胃缩紧了。也许一切会不一样。
 **关键词**：North Carolina / small center / teenagers going through a tough time / If he’d had it
-**为什么这样写**：这份工作几乎是为他量身定做的：小中心、青少年、照护者喘息。可最后一句把职业理想翻成旧伤：如果他当年有这个地方，也许不会把母亲最后的岁月过成赌气。g stomach tightened 是身体在替他回答。
+**为什么这样写**：这份工作几乎是为他量身定做的：小中心、青少年、照护者喘息。可最后一句把职业理想翻成旧伤：如果他当年有这个地方，也许不会把母亲最后的岁月过成赌气。his stomach tightened 是身体在替他回答。
 **读者视角提示**：他的梦想不只是工作，是回到十五岁救自己。这也是他为什么对 Mateo 那么上心。
 
 > **原句 5:** "Sex with her wasn’t, and never had been, on the cards though, and the fact he’d be moving away just made it more certain. Still, it wasn’t his dick that ached at the thought of being so far from her. It was his damn heart."
 
 **中文理解**：和她做爱从来都不在计划里，而他要搬走这件事让这更确定了。可想到要离她那么远，疼的不是他的下半身。是他那颗该死的心。
-**关键词**：never had been on the cards / moving away / not his dick / his damn heart
+**关键词**：never had been on the cards / moving away / wasn’t his dick / his damn heart
 **为什么这样写**：他先把性排除掉，用很粗的直白（his dick）作对照，再给出真正的答案：heart。damn 这个词又出现，像他恨自己居然动了心。身体的欲望可以解释，心的疼解释不了，所以他更怕。
 **读者视角提示**：这是卢克第一次把「想要她」和「爱她」分开，并且承认后者更麻烦。
 

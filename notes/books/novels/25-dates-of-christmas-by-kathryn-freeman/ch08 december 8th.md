@@ -53,7 +53,7 @@ modified: "2026-12-05"
 
 **中文理解**：「十五岁。」他咽了口唾沫。「正是我妈妈告诉我她得了癌症时的年纪。Mateo 有个姐姐，所以不是一个人，但对他和家里来说，这是很难的一段。」
 **关键词**：Fifteen / the same age I was / Mum told me / a tough time
-**为什么这样写**：数字对上了：十五年前他十五岁，如今 Mateo 十五岁。这个巧合让他没法只当一个旁观者。他特意说 Mateo 有姐姐、不是一个人——这是在安慰自己，也是在说当年的他其实也有人，只是他没开口。
+**为什么这样写**：数字对上了：他十五岁那年妈妈告诉他得了癌症，如今 Mateo 也十五岁。这个巧合让他没法只当一个旁观者。他特意说 Mateo 有姐姐、不是一个人——这是在安慰自己，也是在说当年的他其实也有人，只是他没开口。
 **读者视角提示**：注意他记得的是「妈妈告诉我」的那一刻，不是病房或葬礼。坏消息落在孩子身上的那个瞬间，他记了十五年。
 
 > **原句 7:** "“No. I bottled it all up inside. The anger, the resentment that I was left doing stuff for her while my mates were out enjoying themselves.” He felt a sting at the back of his eyes. “She’d have been gutted if she’d known, but I didn’t say anything, so nothing changed.”"

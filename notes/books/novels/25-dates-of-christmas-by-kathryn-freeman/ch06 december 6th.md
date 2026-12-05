@@ -32,7 +32,7 @@ modified: "2026-12-05"
 
 **中文理解**：还没等她动手，一双肌肉厚实的手臂就环住她，把她按在他砖墙一样的胸口。她身上的劲儿一下子泄光了。剩下的那个湿漉漉、乱糟糟的女人紧紧抓住他，像抓住一只救生筏，放声大哭。
 **关键词**：wrapped around her / brick wall of his chest / whooshed out / human life raft
-**为什么这样写**：上一章她还想捶他的胸，这一章同一堵胸成了墙和救生筏。whooshed out 写的是怒气被抽走的声音，soggy mess 则把自己写得很难看——正因为难看，这个拥抱才不像浪漫桥段，而像真正的救助。
+**为什么这样写**：第一章她还想捶他的胸，这一章同一堵胸成了墙和救生筏。whooshed out 写的是怒气被抽走的声音，soggy mess 则把自己写得很难看——正因为难看，这个拥抱才不像浪漫桥段，而像真正的救助。
 **读者视角提示**：卢克没有说「别哭」，也没有问「你还好吗」。他只是抱住她。对他这种不擅长说话的人，身体就是他的语言。
 
 > **原句 4:** "“There’s never a good time.” Realization dawned and she broke away from the warmth of his embrace to look up at his implacable face. “You had to do this for your mom.” “I did.” His gaze swept round Colin’s room. “But she was organized. She’d done most of the sorting out months before she died.”"

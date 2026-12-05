@@ -67,7 +67,7 @@ modified: "2026-12-05"
 
 **中文理解**：「他对你来说不只是最好的朋友，」她轻声说。「他也是你的兄弟。」他以为自己已经不会再被这种剧烈的痛和眼泪刺到了。「他是，」他声音嘶哑。「他是我的家人。」
 **关键词**：more than a best friend / your brother too / fierce ache / my family
-**为什么这样写**：安娜替他说出了他不敢说的身份。上一章他说「他不是我兄弟，但我爱他像兄弟」，这一章她直接把它盖章：他也是你的兄弟。他的回答从「He was」到「He was my family」，第二句更短、更重，croaked 说明他几乎说不出来。
+**为什么这样写**：安娜替他说出了他不敢说的身份。第六章他说「他不是我兄弟，但我爱他像兄弟」，这一章她直接把它盖章：他也是你的兄弟。他的回答从「He was」到「He was my family」，第二句更短、更重，croaked 说明他几乎说不出来。
 **读者视角提示**：这句话是全书对卢克身份的第一次正式承认。科林不只是他的朋友，是他的家人；安娜在替科林完成这个承认。
 
 > **原句 9:** "There was a huge difference between being her friend, providing comfort, and all the other things he wanted to do with Anna, though. Things he dreamt about at night, that had him waking up with his hand around his hard, throbbing dick."

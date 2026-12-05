@@ -54,7 +54,7 @@ modified: "2026-12-05"
 **中文理解**：看安娜爬墙……很让人分心。他看过成百上千个女人攀岩，但从没有像现在这样盯着一对臀部看。也许他从没见过这么圆、这么翘的。
 **关键词**：Watching Anna climb / distracting / fixated / rounded, so pert
 **为什么这样写**：省略号先替他把「不该说」的部分吞掉，接着他自己承认了：看过几百个女人，只有这一个让他移不开眼。fixated 比「看」重，是钉住；rounded, so pert 则是很直白的身体赞美。作者让卢克的视角比安娜的更粗、更直接，正好符合他「行动先于语言」的人设。
-**读者视角提示**：对照上一章他列的「不能」清单——现在清单还在，眼睛已经不听指挥了。
+**读者视角提示**：对照第三章他给自己列的「不能」清单——现在清单还在，眼睛已经不听指挥了。
 
 > **原句 7:** "Grief hit him like a runaway truck and he had to turn away, to blink, and blink again as tears stung his eyes. “Hey.” Her elbow nudged his. “What’s wrong?” Anna’s face looked up at him in concern."
 

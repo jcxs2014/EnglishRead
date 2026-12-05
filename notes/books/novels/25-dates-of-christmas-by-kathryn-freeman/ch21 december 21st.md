@@ -19,7 +19,7 @@ modified: "2026-12-05"
 **中文理解**：卡车停在户外中心外，入口的树上缠满圣诞灯，亮得耀眼；安娜又偷偷看了卢克一眼，看他那双还攥着方向盘的大手。「卢克，你紧张吗？」「不。」他呼出一口气，回望眼前那栋木楼，冰柱灯挂在覆雪的屋顶下。「只是不再在这里工作了还回来，感觉很奇怪。」
 **关键词**：ablaze with Christmas lights / large hands / are you nervous / no longer work here
 **为什么这样写**：开篇的灯越亮，他的沉默越重。她看的是手，不是脸——手还抓着方向盘，说明他不想下车。他嘴上说「不」，下一句就露了：不是紧张，是「不再属于这里」。节日布景和失业的现实摆在一起，很凉。
-**读者视角提示**：注意「no longer work here」——上一章他刚承认无家可归，这里又回到失去的地方。
+**读者视角提示**：注意「no longer work here」——第十九章他刚承认无家可归，这里又回到失去的地方。
 
 > **原句 2:** "“Stop it, Anna.” He’d opened the passenger door and was staring at her with an anguished look on his face. “Stop what?” “I know what you’re thinking.” His gaze found hers, hot, intense. “And if you’re not careful I’ll give it to you.”"
 
@@ -33,7 +33,7 @@ modified: "2026-12-05"
 **中文理解**：「而我们昨晚做的、我们今天早上都在想的，恰恰相反。那是我趁你脑子不清醒占你便宜。」怒火烧过她全身。「你觉得我那么弱，连自己想什么都不知道？」
 **关键词**：total opposite / taking advantage / not thinking clearly / don’t know my own damn mind
 **为什么这样写**：他把「保护」说成「不占便宜」，听起来高尚，实际剥夺了她的判断力。她的反击很准：你把我当成什么都不知道的弱者。anger burned 说明这句话戳到了她最痛的地方——她已经被前男友们当成好欺负的人。
-**读者视角提示**：这是全书里安娜第一次正面质疑他的「为你好」。他的保护欲有盲点。
+**读者视角提示**：这是安娜又一次正面质疑他的「为你好」。他的保护欲有盲点。
 
 > **原句 4:** "“I think you can handle anything in this place, hell, anything life throws at you. I said we were here to observe because, as you left the truck, you said you wanted to get this done so you could be somewhere I wasn’t.” He paused, inhaled a deep breath."
 

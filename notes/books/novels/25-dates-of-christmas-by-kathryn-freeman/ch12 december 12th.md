@@ -33,7 +33,7 @@ modified: "2026-12-05"
 **中文理解**：「会。」他的目光垂到桌面，又钉回她脸上。「但先跟你说清楚，我也想看到我的手放在你身上。」他的声音低成一阵深沉的隆隆声。「我想让你看看它们能做什么。」
 **关键词**：zeroed back / my hands on you too / deep rumble / show you what they can do
 **为什么这样写**：她先开口，他没有退，反而把同样的话说回去，还加了一句「show you」。zeroed 是瞄准，deep rumble 是声音先于内容抵达。这段没有碰触，却比碰触更近，因为两个人都把「想」说成了「要」。
-**读者视角提示**：这是卢克第一次没有用「不能」打断。记住这个时刻，因为下一章他又会退。
+**读者视角提示**：这是卢克第一次没有用「不能」打断。记住这个时刻，因为第十四章他又会退。
 
 > **原句 4:** "“A tent.” Luke dragged a hand down his face. “Two figures round a campfire. That’s the tattoo I’m going to get.” Slapping both his hands on the table, he levered to his feet."
 
