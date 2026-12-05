@@ -1,0 +1,48 @@
+{
+  "chapter": "ch20",
+  "text": "text/ch20_chapter_20_augustin.txt",
+  "facts": [
+    {
+      "fact": "Komal 笑着问挑战是否只是喝一杯 room-temperature blood；Augustin 全身发抖，想冲过去打掉她手里的高脚杯。",
+      "anchor": "I just have to drink a cup of room-temperature blood?",
+      "start": 259,
+      "end": 312
+    },
+    {
+      "fact": "Augustin 因昨晚告白被拒而发誓 I promised myself that I wouldn’t fight for her.，也怕自己对 Komal 的感情让 Conclave 顺藤摸瓜查到 Hannah。",
+      "anchor": "I promised myself that I wouldn’t fight for her.",
+      "start": 558,
+      "end": 606
+    },
+    {
+      "fact": "Kael 威胁要把她的皮从骨头上剥下来；Komal 仰头把血一饮而尽。",
+      "anchor": "Komal throws back her head and gulps down the drink.",
+      "start": 1328,
+      "end": 1380
+    },
+    {
+      "fact": "Augustin 闻到铜、丁香和黑樱桃的气味，看她喝血时身体起反应，只得换姿势遮掩；Gideon 带着会意的笑看着他。",
+      "anchor": "The Midnight Murmur.",
+      "start": 3124,
+      "end": 3144
+    },
+    {
+      "fact": "Augustin 认出 Dante 用了 The Midnight Murmur：一道法术加一滴血，施法者就能把私密讯息传给喝下液体的人；这法术是 Dante 一个世纪前教他的。",
+      "anchor": "He taught me the spell a century ago.",
+      "start": 2924,
+      "end": 2961
+    },
+    {
+      "fact": "Augustin 想到自己 already failed one woman I loved，决定不能替 Komal 出面，否则会暴露自己爱着人类，把另一个女人拖入毁灭。",
+      "anchor": "I’ve already failed one woman I loved.",
+      "start": 3768,
+      "end": 3806
+    },
+    {
+      "fact": "Augustin 幻想把獠牙刺进 Komal 的脖子、给她 the Kiss、让她永远属于自己并给 Hannah 一个家；他用藤蔓缠住手腕捏痛自己以压住欲望。",
+      "anchor": "Loving her in silence is safer for everyone.",
+      "start": 4461,
+      "end": 4505
+    }
+  ]
+}
