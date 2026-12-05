@@ -1,0 +1,55 @@
+{
+ "book": "42-tales-from-life-by-richard-dawkins",
+ "chapter": "ch07",
+ "text": "notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/text/ch07_6_the_foram_s_tale.txt",
+ "facts": [
+  {
+   "fact": "道金斯为亲眼看有孔虫壳体，步行到牛津大学自然史博物馆，要求查看馆藏标本",
+   "anchor": "I walked to the Oxford University Museum of Natural History and asked to see their specimens",
+   "start": 186,
+   "end": 278
+  },
+  {
+   "fact": "馆方交给他的是一袋标注来自“Dog’s Bay”的沙",
+   "anchor": "labelled as coming from",
+   "start": 315,
+   "end": 338
+  },
+  {
+   "fact": "他在爱尔兰度假时偶然读到 Robert Lloyd Praeger 1937 年初版的《The Way that I Went》",
+   "anchor": "The Way that I Went, first published in 1937",
+   "start": 559,
+   "end": 603
+  },
+  {
+   "fact": "Praeger 记载 Dog’s Bay 的沙中已发现不少于 124 个有孔虫种和变种",
+   "anchor": "no less than 124 species and varieties have been found here",
+   "start": 905,
+   "end": 964
+  },
+  {
+   "fact": "2024 年 7 月一个狂风大作的康尼马拉日子，他到 Dog’s Bay 海滩多处采沙样",
+   "anchor": "On a wild, windy Connemara day in July 2024",
+   "start": 1774,
+   "end": 1817
+  },
+  {
+   "fact": "现生有孔虫据信至少有 6,000 种",
+   "anchor": "at least 6,000 species of extant forams",
+   "start": 4485,
+   "end": 4524
+  },
+  {
+   "fact": "已描述的化石有孔虫约 40,000 种",
+   "anchor": "about 40,000 have been described",
+   "start": 4645,
+   "end": 4677
+  },
+  {
+   "fact": "若钻井穿过的岩层富含 Ticinella primula，则属早 Albian，约 1.11 亿至 1.06 亿年前",
+   "anchor": "rich in Ticinella primula",
+   "start": 5941,
+   "end": 5966
+  }
+ ]
+}
