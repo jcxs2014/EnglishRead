@@ -17,7 +17,7 @@ modified: "2026-12-05"
 > **原句 1:** "Anna’s heart raced that little bit faster the moment she laid her eyes on what she was supposed to spend the next hour or so doing. She wasn’t sure, because Luke’s face wore its default implacable expression, but she sensed, from the stiff way he held his shoulders, that her companion wasn’t that enamored with Colin’s instruction for today, either."
 
 **中文理解**：一看见接下来一小时左右要做的这件事，安娜的心就多跳了几下。她拿不准，因为卢克脸上还是那副默认的、看不出情绪的表情；但从他肩膀绷紧的样子，她感觉到同伴对科林今天安排的这项任务也不太感冒。
-**关键词**：heart raced / implacable expression / stiff way he held his shoulders / not that enamored
+**关键词**：heart raced / implacable expression / stiff way he held his shoulders / wasn’t that enamored
 **为什么这样写**：先写她的心跳，再写他的肩膀——两个人的抗拒一个在体内，一个在体表。implacable 是安娜给卢克贴惯的标签，可她偏偏能从「肩膀绷紧」读出他的不情愿，说明她已经在观察他，而且看得比她自己承认的更细。叙述故意不先说是滑板，让读者和她一起猜这份「任务」有多荒唐。
 **读者视角提示**：她读他的方式已经变了：从「他没表情」到「他肩膀紧」。这种细读是心动的早期症状，只是她还没命名。
 

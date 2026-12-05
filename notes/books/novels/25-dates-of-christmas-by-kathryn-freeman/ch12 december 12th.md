@@ -73,7 +73,7 @@ modified: "2026-12-05"
 > **原句 9:** "He definitely wasn’t blind, and though the jury was still out on his level of intelligence, he wasn’t stupid. The next twelve days would be a different sort of torture to that he’d thought of when he’d started this advent calendar journey."
 
 **中文理解**：他肯定不瞎；至于智力水平，陪审团还没定论，但他不蠢。接下来的十二天，会是一种和他刚踏上这趟降临历之旅时所想的完全不同的折磨。
-**关键词**：not blind / not stupid / next twelve days / a different sort of torture
+**关键词**：wasn’t blind / wasn’t stupid / next twelve days / a different sort of torture
 **为什么这样写**：他接受了 Simon 的判断，只否认「瞎」和「蠢」，等于承认自己看得见、也知道自己想要什么。最后一句把「折磨」重新定义：一开始他以为是被迫做傻事，现在他知道了，真正的折磨是想要却不能要。十二天这个倒计时又出现，压力更具体了。
 **读者视角提示**：这是章末的自知时刻。他不是不明白，他是明白了还要往后退。
 

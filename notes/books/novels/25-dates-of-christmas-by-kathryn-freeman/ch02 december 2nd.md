@@ -31,7 +31,7 @@ modified: "2026-12-05"
 > **原句 3:** "She blinked, then realized it wasn’t a statement, it was an answer. And very possibly a reason why this man was the way he was. “That’s awful. The same as Colin or—” “Breast cancer.” He turned his back on her, an obvious signal the conversation was over."
 
 **中文理解**：她眨了眨眼，才明白那不是一句陈述，而是一个回答。也很可能正是这个男人变成现在这样的原因。「太可怕了。和科林一样，还是——」「乳腺癌。」他转过身背对她，明摆着是在说谈话到此为止。
-**关键词**：not a statement / Breast cancer / turned his back
+**关键词**：wasn’t a statement / Breast cancer / turned his back
 **为什么这样写**：安娜先误听成陈述，再意识到那是回答——这个小小的错位让「Cancer」落得更重。她把他的病与科林的病并排，是想共情，却正好踩中他的禁区；他不解释、不展开，只用一个转身把门关上。作者不写他的表情，只写背脊，读者和安娜一样只能看见一堵墙。
 **读者视角提示**：记住这个转身。卢克的悲伤不是没有，而是被他自己列为不可进入的区域；后面每一次他主动开口，都是从这个转身里往回走一步。
 
