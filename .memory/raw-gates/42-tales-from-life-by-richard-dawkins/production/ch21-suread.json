@@ -1,0 +1,79 @@
+{
+ "book": "42-tales-from-life-by-richard-dawkins",
+ "chapter": "ch21",
+ "text": "notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/text/ch21_20_the_coral_s_tale.txt",
+ "facts": [
+  {
+   "fact": "珊瑚与人类是仅有的两种“重画世界地图”的动物；相当一部分岛屿是珊瑚岛，其中不少有人居住。",
+   "anchor": "Corals have the distinction, together with humans, of being the only animals that have redrawn the map of the world.",
+   "start": 64,
+   "end": 180
+  },
+  {
+   "fact": "珊瑚分硬珊瑚（有白垩质骨架）与软珊瑚（无）；《管水母的故事》里“群体何时成个体”的难题又回来了。",
+   "anchor": "They are in turn divided into hard corals, which have a chalky skeleton, and soft corals, which don’t.",
+   "start": 624,
+   "end": 726
+  },
+  {
+   "fact": "珊瑚是数百到数千个水螅体的克隆，每个水螅体像微型海葵，用刺细胞捕捉小动物。",
+   "anchor": "A coral is a clone of hundreds, sometimes thousands, of polyps, each polyp like a miniature sea anemone",
+   "start": 873,
+   "end": 976
+  },
+  {
+   "fact": "珊瑚虫的食物通常由生活在组织里的光合“虫黄藻”（多为甲藻）补充。",
+   "anchor": "the coral polyps’ diet is typically supplemented by photosynthesizing “zooxanthellae” (usually dinoflagellates) that live in their tissues.",
+   "start": 1054,
+   "end": 1193
+  },
+  {
+   "fact": "据说珊瑚礁容纳了四分之一的海洋物种，却只占海洋面积不到千分之一。",
+   "anchor": "It has been said that coral reefs are home to a quarter of all marine species, although they occupy less than a tenth of 1 per cent of the area of the oceans.",
+   "start": 1387,
+   "end": 1545
+  },
+  {
+   "fact": "达尔文的“沉降说”：海底死珊瑚骨架山逐渐下沉，活珊瑚在顶部跟上沉降，保持在有光有食物的浅层。",
+   "anchor": "He thought the undersea mountain of dead coral skeletons gradually subsides.",
+   "start": 1924,
+   "end": 2000
+  },
+  {
+   "fact": "珊瑚礁鱼类多鲜艳，开阔海洋鱼类多为单色或银色；鲜艳颜色是信号。",
+   "anchor": "Fishes that live on coral reefs tend to be brightly coloured, whereas those in the open ocean are mostly monochrome or silvery.",
+   "start": 2825,
+   "end": 2952
+  },
+  {
+   "fact": "约 208 种珊瑚礁鱼和 51 种珊瑚礁虾充当“清洁工”；大客户不吞它们，因为要回来再清洁。",
+   "anchor": "There is a unique role undertaken by (according to a recent estimate) 208 species of coral reef fish, and also fifty-one species of coral reef shrimps: professional cleaners.",
+   "start": 4163,
+   "end": 4337
+  },
+  {
+   "fact": "清洁工有显眼的“制服”（通常两侧各一条纵纹），这“安全通行证”使它们能进入捕食者张开的嘴剔牙。",
+   "anchor": "In order to be recognized and not eaten, the cleaners have a special uniform, usually consisting of a conspicuous stripe running the length of the body on both sides.",
+   "start": 5280,
+   "end": 5446
+  },
+  {
+   "fact": "海水升温哪怕 1–2°C，虫黄藻就会离开珊瑚，珊瑚“白化”；若招不回新藻，珊瑚死亡。",
+   "anchor": "As little as a one- to two-degree warming of the sea can cause the zooxanthellae to leave their corals, which are then said to become “bleached”.",
+   "start": 6751,
+   "end": 6896
+  },
+  {
+   "fact": "自 1950 年以来估计全球 50% 珊瑚礁已消失；2023 年以来 80% 的礁遭遇白化级温度压力。",
+   "anchor": "Since 1950, an estimated 50 per cent of the world’s coral reefs have been lost",
+   "start": 6956,
+   "end": 7034
+  },
+  {
+   "fact": "若这种情况持续，珊瑚画出的地图可能悄悄、不可逆地褪去。",
+   "anchor": "If that situation persists, the map that corals have drawn might quietly and irrevocably fade.",
+   "start": 7932,
+   "end": 8026
+  }
+ ]
+}
