@@ -1,0 +1,49 @@
+{
+  "book": "42-tales-from-life-by-richard-dawkins",
+  "chapter": "ch18",
+  "text": "text/ch18_17_the_siphonophore_s_tale.txt",
+  "facts": [
+    {
+      "fact": "蜇刺触手（dactylozooids）悬在浮囊下方，可伸展达 30 米，鱼碰到即被刺麻并由触手卷向浮囊。",
+      "anchor": "extending as far as 30 metres",
+      "start": 1502,
+      "end": 1531
+    },
+    {
+      "fact": "葡萄牙僧帽水母 Physalia 自身没有泳钟（nectophores），不会游动，只靠“帆”漂流。",
+      "anchor": "lacks nectophores and is not a swimmer",
+      "start": 1342,
+      "end": 1380
+    },
+    {
+      "fact": "Julian Huxley 于 1912 年、年仅二十五岁时出版了《The Individual in the Animal Kingdom》一书。",
+      "anchor": "called The Individual in the Animal Kingdom, published in 1912 when he was only twentyfive years old",
+      "start": 2708,
+      "end": 2808
+    },
+    {
+      "fact": "道金斯在相近年纪得到了 Huxley 年轻时曾任的职位：牛津新学院动物学导师。",
+      "anchor": "tutor in zoology at New College, Oxford",
+      "start": 2974,
+      "end": 3013
+    },
+    {
+      "fact": "按 Huxley 的判据，把个体切成两半，两半都不能存活（兔子即为例）。",
+      "anchor": "Cut it in half and neither half will survive.",
+      "start": 3555,
+      "end": 3600
+    },
+    {
+      "fact": "一群植物上的雌性蚜虫满足第 3 条判据（基因相同的克隆），但不满足第 1、2 条。",
+      "anchor": "The group of female aphids fulfils criterion 3 but fails number 1 and 2.",
+      "start": 5138,
+      "end": 5210
+    },
+    {
+      "fact": "按道金斯自拟的三条判据，葡萄牙僧帽水母三条全部满足，因此应算作一个个体。",
+      "anchor": "fulfils all three criteria. It is an individual.",
+      "start": 5422,
+      "end": 5470
+    }
+  ]
+}

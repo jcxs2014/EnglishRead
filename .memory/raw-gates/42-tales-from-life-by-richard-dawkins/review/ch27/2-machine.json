@@ -1,0 +1,369 @@
+{
+  "chapter": 27,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/ch27 the old oak trees tale.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/text/ch27_26_the_old_oak_tree_s_tale.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "The illustration that begins this Tale is one of many similar ones that Haeckel produced in the form of a gnarled oak tr",
+          "ok": true,
+          "pos": 206
+        }
+      ],
+      "words": 57
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "You’ll sometimes see the phrase “sub-primate mammals”. It’s an outrage. Or, just as bad, “sub-mammalian vertebrates”. We",
+          "ok": true,
+          "pos": 1038
+        }
+      ],
+      "words": 33
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "People who think you can rank animals on some kind of ladder, a dimension of “lower” versus “higher”, usually have in mi",
+          "ok": true,
+          "pos": 1713
+        }
+      ],
+      "words": 50
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "It means “resembling ancestors”. The proposition “a sponge is more primitive than a lobster” means: “If we could see the",
+          "ok": true,
+          "pos": 2311
+        }
+      ],
+      "words": 46
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "The most recent shared ancestor of a human and a lungfish lived in the Devonian period. It resembled a lungfish more tha",
+          "ok": true,
+          "pos": 3183
+        }
+      ],
+      "words": 34
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "We write a book describing the lobster, and another book describing the bongololo. It’s important that both books go int",
+          "ok": true,
+          "pos": 5317
+        }
+      ],
+      "words": 48
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "A horse’s foot is simpler than a human foot, but the human foot is more primitive. We have retained the ancestral five d",
+          "ok": true,
+          "pos": 7004
+        }
+      ],
+      "words": 33
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "There’s a fourth criterion that people sometimes vaguely have in mind when they talk of “higher” animals. The fourth ver",
+          "ok": true,
+          "pos": 9133
+        }
+      ],
+      "words": 47
+    },
+    {
+      "block": "原句9",
+      "no": 9,
+      "segments": [
+        {
+          "text": "In 1907, an American biologist called Henry Van Peters Wilson forcibly pushed a sponge through a fine sieve made of silk",
+          "ok": true,
+          "pos": 10910
+        }
+      ],
+      "words": 54
+    },
+    {
+      "block": "原句10",
+      "no": 10,
+      "segments": [
+        {
+          "text": "But, to repeat, when we are comparing modern animals with modern animals, ranking them as higher or lower is subject to ",
+          "ok": true,
+          "pos": 13716
+        }
+      ],
+      "words": 37
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 87,
+        "关键词": 0,
+        "为什么这样写": 72,
+        "句子结构": 24,
+        "表达方式": 44
+      },
+      "cjk_ratio": {
+        "中文理解": 0.89,
+        "关键词": 0.0,
+        "为什么这样写": 0.82,
+        "句子结构": 0.15,
+        "表达方式": 0.37
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 65,
+        "关键词": 0,
+        "为什么这样写": 62,
+        "句子结构": 33,
+        "表达方式": 45
+      },
+      "cjk_ratio": {
+        "中文理解": 0.44,
+        "关键词": 0.0,
+        "为什么这样写": 0.57,
+        "句子结构": 0.29,
+        "表达方式": 0.52
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 58,
+        "关键词": 0,
+        "为什么这样写": 70,
+        "句子结构": 20,
+        "表达方式": 31
+      },
+      "cjk_ratio": {
+        "中文理解": 0.84,
+        "关键词": 0.0,
+        "为什么这样写": 0.76,
+        "句子结构": 0.16,
+        "表达方式": 0.38
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 70,
+        "关键词": 0,
+        "为什么这样写": 74,
+        "句子结构": 43,
+        "表达方式": 47
+      },
+      "cjk_ratio": {
+        "中文理解": 0.83,
+        "关键词": 0.0,
+        "为什么这样写": 0.76,
+        "句子结构": 0.39,
+        "表达方式": 0.39
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 36,
+        "关键词": 0,
+        "为什么这样写": 72,
+        "句子结构": 19,
+        "表达方式": 31
+      },
+      "cjk_ratio": {
+        "中文理解": 0.9,
+        "关键词": 0.0,
+        "为什么这样写": 0.8,
+        "句子结构": 0.27,
+        "表达方式": 0.29
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 58,
+        "关键词": 0,
+        "为什么这样写": 72,
+        "句子结构": 34,
+        "表达方式": 33
+      },
+      "cjk_ratio": {
+        "中文理解": 0.77,
+        "关键词": 0.0,
+        "为什么这样写": 0.81,
+        "句子结构": 0.27,
+        "表达方式": 0.34
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 32,
+        "关键词": 0,
+        "为什么这样写": 67,
+        "句子结构": 21,
+        "表达方式": 39
+      },
+      "cjk_ratio": {
+        "中文理解": 0.86,
+        "关键词": 0.0,
+        "为什么这样写": 0.79,
+        "句子结构": 0.29,
+        "表达方式": 0.34
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 56,
+        "关键词": 0,
+        "为什么这样写": 57,
+        "句子结构": 23,
+        "表达方式": 32
+      },
+      "cjk_ratio": {
+        "中文理解": 0.84,
+        "关键词": 0.0,
+        "为什么这样写": 0.54,
+        "句子结构": 0.17,
+        "表达方式": 0.43
+      }
+    },
+    {
+      "block": "原句9",
+      "cjk": {
+        "中文理解": 57,
+        "关键词": 0,
+        "为什么这样写": 64,
+        "句子结构": 37,
+        "表达方式": 25
+      },
+      "cjk_ratio": {
+        "中文理解": 0.61,
+        "关键词": 0.0,
+        "为什么这样写": 0.79,
+        "句子结构": 0.23,
+        "表达方式": 0.3
+      }
+    },
+    {
+      "block": "原句10",
+      "cjk": {
+        "中文理解": 49,
+        "为什么这样写": 61,
+        "关键词": 0,
+        "句子结构": 33,
+        "表达方式": 34
+      },
+      "cjk_ratio": {
+        "中文理解": 0.84,
+        "为什么这样写": 0.77,
+        "关键词": 0.0,
+        "句子结构": 0.35,
+        "表达方式": 0.39
+      }
+    }
+  ],
+  "form": {
+    "h1": "26. The Old Oak Tree’s Tale",
+    "h1_shape_ok": true,
+    "nav_count": 0,
+    "nav_count_ok": true,
+    "nav_counts": [
+      0
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "句子结构",
+      "表达方式"
+    ],
+    "blocks": 10,
+    "block_median": 8,
+    "block_range": [
+      4,
+      15
+    ],
+    "profile": "non-fiction",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "句子结构",
+      "表达方式"
+    ],
+    "profile_optional": [],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 10,
+    "quote_long": 0,
+    "segments": 10,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 2374,
+    "block_target": [
+      4,
+      7
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 44 章中位 8、最高 15（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

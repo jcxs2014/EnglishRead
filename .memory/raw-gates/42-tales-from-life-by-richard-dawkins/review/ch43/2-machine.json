@@ -1,0 +1,519 @@
+{
+  "chapter": 43,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/ch43 the frogs tale.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/text/ch43_42_the_frog_s_tale.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句0",
+      "no": 0,
+      "segments": [
+        {
+          "text": "A frog is what you get if you take a crawling salamander and rejig it for jumping",
+          "ok": true,
+          "pos": 50
+        },
+        {
+          "text": "Moving on from the Carboniferous to the Permian, imagine a predatory newt bigger than the largest crocodile. Today’s “gi",
+          "ok": true,
+          "pos": 420
+        }
+      ],
+      "words": 48
+    },
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "Justifying their class name, the Amphibians’ emancipation from water is incomplete. A minority of species of frog have e",
+          "ok": true,
+          "pos": 1073
+        }
+      ],
+      "words": 64
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "In a tour de force of a lecture, he persuaded us that every peculiarity of the frog’s body comes down to the same one fa",
+          "ok": true,
+          "pos": 2873
+        }
+      ],
+      "words": 47
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "According to the school of thought to which Mr Pusey subscribed, a frog is what you get if you take a salamander and com",
+          "ok": true,
+          "pos": 3503
+        }
+      ],
+      "words": 79
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "A frog’s hind legs are huge. Frogs have an unusually large and strong pelvic girdle, to support the large, muscular legs",
+          "ok": true,
+          "pos": 4747
+        }
+      ],
+      "words": 43
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "The goliath frog is said to jump 3 metres, or about ten times its body length. The aptly named rocket frog of Australia ",
+          "ok": true,
+          "pos": 5796
+        }
+      ],
+      "words": 56
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "It has been calculated that the power of a frog’s jump is seven or eight times as great as its actual muscle power. The ",
+          "ok": true,
+          "pos": 7051
+        }
+      ],
+      "words": 55
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "Notice, in the illustration on the following page, the extensive webbing stretched between the digits of both the front ",
+          "ok": true,
+          "pos": 8896
+        }
+      ],
+      "words": 56
+    },
+    {
+      "block": "原句9",
+      "no": 9,
+      "segments": [
+        {
+          "text": "Vertebrate embryos in general have webbing between their digits. In most species, including humans, apoptosis carves the",
+          "ok": true,
+          "pos": 11701
+        }
+      ],
+      "words": 43
+    },
+    {
+      "block": "原句10",
+      "no": 10,
+      "segments": [
+        {
+          "text": "The tongue shoots out extremely fast, using a version of the catapult principle discussed above, combined with a version",
+          "ok": true,
+          "pos": 13112
+        }
+      ],
+      "words": 33
+    },
+    {
+      "block": "原句11",
+      "no": 11,
+      "segments": [
+        {
+          "text": "The frog sees pretty much only objects that move relative to their background. It will starve to death when surrounded b",
+          "ok": true,
+          "pos": 14868
+        }
+      ],
+      "words": 28
+    },
+    {
+      "block": "原句12",
+      "no": 12,
+      "segments": [
+        {
+          "text": "They found five different types of ganglion cell in the retina, each reporting a different kind of information. The most",
+          "ok": true,
+          "pos": 19861
+        }
+      ],
+      "words": 37
+    },
+    {
+      "block": "原句13",
+      "no": 13,
+      "segments": [
+        {
+          "text": "When they later tickled the patch of dark back skin, in its new position on the belly, the frog wiped its back, in the p",
+          "ok": true,
+          "pos": 18403
+        }
+      ],
+      "words": 50
+    },
+    {
+      "block": "原句14",
+      "no": 14,
+      "segments": [
+        {
+          "text": "Obviously, a vegetarian swimming tadpole with gills, and the insectivorous jumping frog with lungs that it becomes, have",
+          "ok": true,
+          "pos": 21088
+        }
+      ],
+      "words": 38
+    },
+    {
+      "block": "原句15",
+      "no": 15,
+      "segments": [
+        {
+          "text": "On “Dagen H” (H Day) 3 September 1967, between 4.30 a.m. and 5 a.m., all traffic movement was banned to avoid dangerous ",
+          "ok": true,
+          "pos": 24032
+        }
+      ],
+      "words": 37
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句0",
+      "cjk": {
+        "中文理解": 66,
+        "关键词": 0,
+        "为什么这样写": 73,
+        "句子结构": 39,
+        "表达方式": 37
+      },
+      "cjk_ratio": {
+        "中文理解": 0.81,
+        "关键词": 0.0,
+        "为什么这样写": 0.86,
+        "句子结构": 0.33,
+        "表达方式": 0.49
+      }
+    },
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 88,
+        "关键词": 0,
+        "为什么这样写": 65,
+        "句子结构": 38,
+        "表达方式": 38
+      },
+      "cjk_ratio": {
+        "中文理解": 0.88,
+        "关键词": 0.0,
+        "为什么这样写": 0.83,
+        "句子结构": 0.18,
+        "表达方式": 0.39
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 73,
+        "关键词": 0,
+        "为什么这样写": 66,
+        "句子结构": 29,
+        "表达方式": 44
+      },
+      "cjk_ratio": {
+        "中文理解": 0.58,
+        "关键词": 0.0,
+        "为什么这样写": 0.55,
+        "句子结构": 0.2,
+        "表达方式": 0.46
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 97,
+        "关键词": 0,
+        "为什么这样写": 72,
+        "句子结构": 30,
+        "表达方式": 37
+      },
+      "cjk_ratio": {
+        "中文理解": 0.76,
+        "关键词": 0.0,
+        "为什么这样写": 0.7,
+        "句子结构": 0.22,
+        "表达方式": 0.28
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 56,
+        "关键词": 0,
+        "为什么这样写": 58,
+        "句子结构": 30,
+        "表达方式": 29
+      },
+      "cjk_ratio": {
+        "中文理解": 0.71,
+        "关键词": 0.0,
+        "为什么这样写": 0.82,
+        "句子结构": 0.37,
+        "表达方式": 0.34
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 70,
+        "关键词": 0,
+        "为什么这样写": 68,
+        "句子结构": 38,
+        "表达方式": 34
+      },
+      "cjk_ratio": {
+        "中文理解": 0.88,
+        "关键词": 0.0,
+        "为什么这样写": 0.85,
+        "句子结构": 0.3,
+        "表达方式": 0.35
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 70,
+        "关键词": 0,
+        "为什么这样写": 67,
+        "句子结构": 29,
+        "表达方式": 21
+      },
+      "cjk_ratio": {
+        "中文理解": 0.93,
+        "关键词": 0.0,
+        "为什么这样写": 0.85,
+        "句子结构": 0.21,
+        "表达方式": 0.23
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 57,
+        "关键词": 0,
+        "为什么这样写": 54,
+        "句子结构": 26,
+        "表达方式": 27
+      },
+      "cjk_ratio": {
+        "中文理解": 0.88,
+        "关键词": 0.0,
+        "为什么这样写": 0.61,
+        "句子结构": 0.22,
+        "表达方式": 0.31
+      }
+    },
+    {
+      "block": "原句9",
+      "cjk": {
+        "中文理解": 67,
+        "关键词": 0,
+        "为什么这样写": 78,
+        "句子结构": 28,
+        "表达方式": 24
+      },
+      "cjk_ratio": {
+        "中文理解": 0.86,
+        "关键词": 0.0,
+        "为什么这样写": 0.74,
+        "句子结构": 0.25,
+        "表达方式": 0.31
+      }
+    },
+    {
+      "block": "原句10",
+      "cjk": {
+        "中文理解": 46,
+        "关键词": 0,
+        "为什么这样写": 72,
+        "句子结构": 22,
+        "表达方式": 33
+      },
+      "cjk_ratio": {
+        "中文理解": 0.84,
+        "关键词": 0.0,
+        "为什么这样写": 0.86,
+        "句子结构": 0.22,
+        "表达方式": 0.36
+      }
+    },
+    {
+      "block": "原句11",
+      "cjk": {
+        "中文理解": 33,
+        "关键词": 0,
+        "为什么这样写": 78,
+        "句子结构": 18,
+        "表达方式": 26
+      },
+      "cjk_ratio": {
+        "中文理解": 0.89,
+        "关键词": 0.0,
+        "为什么这样写": 0.85,
+        "句子结构": 0.2,
+        "表达方式": 0.23
+      }
+    },
+    {
+      "block": "原句12",
+      "cjk": {
+        "中文理解": 58,
+        "关键词": 0,
+        "为什么这样写": 72,
+        "句子结构": 27,
+        "表达方式": 25
+      },
+      "cjk_ratio": {
+        "中文理解": 0.89,
+        "关键词": 0.0,
+        "为什么这样写": 0.85,
+        "句子结构": 0.23,
+        "表达方式": 0.28
+      }
+    },
+    {
+      "block": "原句13",
+      "cjk": {
+        "中文理解": 65,
+        "关键词": 0,
+        "为什么这样写": 80,
+        "句子结构": 30,
+        "表达方式": 34
+      },
+      "cjk_ratio": {
+        "中文理解": 0.86,
+        "关键词": 0.0,
+        "为什么这样写": 0.86,
+        "句子结构": 0.22,
+        "表达方式": 0.38
+      }
+    },
+    {
+      "block": "原句14",
+      "cjk": {
+        "中文理解": 75,
+        "关键词": 0,
+        "为什么这样写": 68,
+        "句子结构": 33,
+        "表达方式": 28
+      },
+      "cjk_ratio": {
+        "中文理解": 0.85,
+        "关键词": 0.0,
+        "为什么这样写": 0.82,
+        "句子结构": 0.15,
+        "表达方式": 0.29
+      }
+    },
+    {
+      "block": "原句15",
+      "cjk": {
+        "中文理解": 38,
+        "关键词": 0,
+        "为什么这样写": 75,
+        "句子结构": 30,
+        "表达方式": 36
+      },
+      "cjk_ratio": {
+        "中文理解": 0.5,
+        "关键词": 0.0,
+        "为什么这样写": 0.79,
+        "句子结构": 0.24,
+        "表达方式": 0.34
+      }
+    }
+  ],
+  "form": {
+    "h1": "42. The Frog’s Tale",
+    "h1_shape_ok": true,
+    "nav_count": 0,
+    "nav_count_ok": true,
+    "nav_counts": [
+      0
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "句子结构",
+      "表达方式"
+    ],
+    "blocks": 15,
+    "block_median": 8,
+    "block_range": [
+      4,
+      15
+    ],
+    "profile": "non-fiction",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "句子结构",
+      "表达方式"
+    ],
+    "profile_optional": [],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 15,
+    "quote_long": 0,
+    "segments": 16,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 4733,
+    "block_target": [
+      9,
+      15
+    ],
+    "block_hint": "块数 15 偏离本书常见区间 4–12（本书 44 章中位 8、最高 15（同类书按本书分布判））"
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 44 章中位 8、最高 15（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

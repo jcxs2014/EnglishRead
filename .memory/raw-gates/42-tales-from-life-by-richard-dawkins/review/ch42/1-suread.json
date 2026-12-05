@@ -1,0 +1,55 @@
+{
+  "book": "42-tales-from-life-by-richard-dawkins",
+  "chapter": "ch42",
+  "text": "text/ch42_41_the_bat_s_tale.txt",
+  "facts": [
+    {
+      "fact": "1940年，唐纳德·格里芬（Donald Griffin，1915–2003）与同事罗伯特·加兰博斯（Robert Galambos）在会议上宣布发现蝙蝠回声定位，一名科学家抓住加兰博斯的双肩摇晃，称这不可能。",
+      "anchor": "seized Galambos by the shoulders and shook him",
+      "start": 889,
+      "end": 935
+    },
+    {
+      "fact": "格里芬在房间里横拉细金属丝测试蝙蝠，丝距仅略大于蝙蝠翼展，蝙蝠能察觉细至0.12毫米（约一根马毛宽）的金属丝。",
+      "anchor": "could detect them even when the wires were as thin as 0.12 millimetres",
+      "start": 7465,
+      "end": 7535
+    },
+    {
+      "fact": "吼猴凭借喉旁一个大的骨质共鸣箱，140分贝的叫声可传遍三英里热带雨林。",
+      "anchor": "their 140 decibels can be heard across three miles of tropical forest",
+      "start": 5284,
+      "end": 5353
+    },
+    {
+      "fact": "抹香鲸的叫声可达230分贝，比吼猴和蝙蝠都更响。",
+      "anchor": "whose cries can reach a massive 230 decibels",
+      "start": 6149,
+      "end": 6193
+    },
+    {
+      "fact": "塔达里达蝙蝠（Tadarida）能每秒最多五十次使自己致聋、再及时恢复听力以接收回波。",
+      "anchor": "up to fifty times per second according to one report",
+      "start": 9722,
+      "end": 9774
+    },
+    {
+      "fact": "肯尼思·罗德尔（Kenneth Roeder，1908–1979）观察夜蛾，一播放模拟蝙蝠叫声的高强度超声，夜蛾立刻进入逃避性俯冲。",
+      "anchor": "the moths instantly went into an evasive power dive",
+      "start": 11178,
+      "end": 11229
+    },
+    {
+      "fact": "当时为牛津本科生的JA Gray与AAI Wedderburn让受试本科生左耳每半秒听一个三词序列、右耳同时听另一不同序列，以测试按意义跨耳切换注意。",
+      "anchor": "Each subject heard a sequence of three words in the left ear, half a second apart",
+      "start": 14254,
+      "end": 14335
+    },
+    {
+      "fact": "哲学家托马斯·内格尔（Thomas Nagel）一篇被大量引用的论文标题是《成为一只蝙蝠是什么感觉？》，他提出生物要有意识就必须“像某种东西”。",
+      "anchor": "What is it like to be a bat?",
+      "start": 18946,
+      "end": 18974
+    }
+  ]
+}

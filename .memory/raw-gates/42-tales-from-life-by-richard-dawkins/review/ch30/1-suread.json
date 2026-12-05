@@ -1,0 +1,55 @@
+{
+  "book": "42-tales-from-life-by-richard-dawkins",
+  "chapter": "ch30",
+  "text": "text/ch30_29_the_spider_s_tale.txt",
+  "facts": [
+    {
+      "fact": "多年前 BBC 邀请作者参与《Seven Wonders》系列节目，他提名并讲述自己的七个世界奇观，其中包括蝙蝠的耳朵、钢琴家的手指、胚胎、David Attenborough 爵士和蜘蛛网。",
+      "anchor": "the BBC invited me to take part in a series called Seven Wonders",
+      "start": 89,
+      "end": 153
+    },
+    {
+      "fact": "跳蛛的远距离扑跳靠体液液压驱动：头胸部肌肉收缩把液体压入空心的腿，将蜘蛛弹出约十五倍体长。",
+      "anchor": "shooting the spider some fifteen times its own body length",
+      "start": 3224,
+      "end": 3282
+    },
+    {
+      "fact": "蜘蛛常在做网仅一天后就把网吃掉以回收大部分蛋白质，而且通常能在一小时或更短时间内重建整张网。",
+      "anchor": "she typically completes the task in an hour or less",
+      "start": 4269,
+      "end": 4320
+    },
+    {
+      "fact": "建网第一步是架桥：蜘蛛放出一根带粘性末端的长丝，长丝像风筝一样乘风飘到对岸并粘住。",
+      "anchor": "It catches the breeze like a kite",
+      "start": 6340,
+      "end": 6373
+    },
+    {
+      "fact": "铺粘性螺旋之前，蜘蛛先由内向外织一张不粘的临时螺旋作脚手架，再从外向内铺粘性螺旋并边铺边拆掉临时螺旋。",
+      "anchor": "a temporary spiral of non-sticky silk, built from the inside out",
+      "start": 7503,
+      "end": 7567
+    },
+    {
+      "fact": "圆网粘丝中嵌有小胶珠，每个胶珠内盘着线圈；昆虫撞网时线圈的散开与重新卷起避免了把猎物弹回去的“蹦床效应”。",
+      "anchor": "the trampoline effect is averted by the unravelling and ravelling of the coils in the beadlets",
+      "start": 8923,
+      "end": 9017
+    },
+    {
+      "fact": "Cyclosa 属蜘蛛用树枝和叶子做出形似蜘蛛的诱饵（stabilimentum），一篇保护期刊文章据此断言蜘蛛具有自我意识，作者明确驳斥这一推论。",
+      "anchor": "For a spider to make a decoy statue of itself out of twigs and leaves",
+      "start": 9784,
+      "end": 9853
+    },
+    {
+      "fact": "Marshall Sahlins 于 1977 年出版《The Use and Abuse of Biology》，书中专章讨论亲缘选择，作者认为这暴露了他对生物学的深刻误解。",
+      "anchor": "In 1977, a peak time in the controversy, Sahlins published The Use and Abuse of Biology",
+      "start": 20473,
+      "end": 20560
+    }
+  ]
+}

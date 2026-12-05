@@ -1,0 +1,55 @@
+{
+  "book": "42-tales-from-life-by-richard-dawkins",
+  "chapter": "ch36",
+  "text": "text/ch36_35_the_tortoise_s_tale.txt",
+  "facts": [
+    {
+      "fact": "丁尼生的名句“大自然满口鲜血与利爪”出自《悼念A.H.H.》，实际上比《物种起源》早九年问世。",
+      "anchor": "predated Origin of Species by nine years",
+      "start": 233,
+      "end": 273
+    },
+    {
+      "fact": "动物避免被吃有四类主要策略：反击（野牛）、伪装（柳雷鸟）、逃跑（野兔）和装甲防御（刺猬或乌龟）。",
+      "anchor": "fighting back (the buffalo strategy), camouflage (willow ptarmigan), running away (hare) and armoured defence",
+      "start": 1468,
+      "end": 1577
+    },
+    {
+      "fact": "野牛能有效以攻击性防御对抗狮子，有时把狮子高高抛向空中。",
+      "anchor": "Buffaloes can be effective in aggressive defence against lions, sometimes tossing them high in the air.",
+      "start": 1663,
+      "end": 1766
+    },
+    {
+      "fact": "据记载，剑羚甚至能用剑状角杀死狮子。",
+      "anchor": "Oryx have even been known to kill lions with their sword-like horns.",
+      "start": 1769,
+      "end": 1837
+    },
+    {
+      "fact": "跳羚（以及若干其他羚羊）会做出 stotting／pronking（源自南非荷兰语“炫耀”）的垂直跳跃，高约2米。",
+      "anchor": "the spectacular vertical leaping up to about 2 metres high",
+      "start": 4325,
+      "end": 4383
+    },
+    {
+      "fact": "在两名徒步者遭熊威胁的笑话里，一人说自己不必跑赢熊，只要跑赢同伴。",
+      "anchor": "I only have to outrun you",
+      "start": 6060,
+      "end": 6085
+    },
+    {
+      "fact": "一只鹰一次只能抓一只椋鸟，因此鸟群越大、个体成为牺牲品的概率越低。",
+      "anchor": "A hawk can take only one starling at a time.",
+      "start": 5665,
+      "end": 5709
+    },
+    {
+      "fact": "食物链中每一层的数量只是下一层的很小一部分（约十分之一）。",
+      "anchor": "a small fraction (about a tenth) of numbers at the level below",
+      "start": 1169,
+      "end": 1231
+    }
+  ]
+}

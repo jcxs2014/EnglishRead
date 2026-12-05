@@ -1,0 +1,55 @@
+{
+ "book": "42-tales-from-life-by-richard-dawkins",
+ "chapter": "ch43",
+ "text": "text/ch43_42_the_frog_s_tale.txt",
+ "facts": [
+  {
+   "fact": "歌利亚蛙是现存最大的蛙，分布于热带非洲，体长35厘米，能捕食小型哺乳动物。",
+   "anchor": "The largest surviving frog is the goliath frog of tropical Africa (not pictured by Haeckel), 35 centimetres long and capable of preying on small mammals.",
+   "start": 753,
+   "end": 906
+  },
+  {
+   "fact": "Pusey 研究的最早已知化石蛙（旧称 Protobatrachus，后称 Triadobatrachus）背长尾短，合计约二十六节椎骨。",
+   "anchor": "This animal had a long back and a short tail, adding up to some twenty-six vertebrae.",
+   "start": 3200,
+   "end": 3285
+  },
+  {
+   "fact": "澳大利亚的火箭蛙（rocket frog）一次可跳自身身长的五十倍。",
+   "anchor": "The aptly named rocket frog of Australia can jump fifty times its own body length.",
+   "start": 5951,
+   "end": 6033
+  },
+  {
+   "fact": "跳蚤把肌肉能量储存在 resilin 这种弹性材料里，能跳自身高度的六十倍。",
+   "anchor": "Using resilin as an elastic store of muscular energy, a flea can jump sixty times its own height.",
+   "start": 7762,
+   "end": 7859
+  },
+  {
+   "fact": "Malcolm Burrows 发现 Issus 虫两条跳跃腿由齿状齿轮联动，同时踢出时加速度达 500g。",
+   "anchor": "According to Malcolm Burrows, who discovered these astonishing cogs, the simultaneous, resilin-powered explosive kick of the two legs propels the insect with an acceleration of 500g.",
+   "start": 8201,
+   "end": 8383
+  },
+  {
+   "fact": "Sperry 团队把背部小块皮肤移植到腹部、腹部皮肤移植到背部，两处皮肤都与身体断开后重新接活；随后触碰移植块，蛙仍去擦皮肤原本应在的位置。",
+   "anchor": "They then grafted the back skin onto the belly, and the belly skin onto the back.",
+   "start": 18287,
+   "end": 18368
+  },
+  {
+   "fact": "1967年9月3日瑞典“Dagen H”当天4:30至5:00，一切车辆通行被禁止，以便把左行改为右行。",
+   "anchor": "3 September 1967, between 4.30 a.m. and 5 a.m., all traffic movement was banned to avoid dangerous confusion.",
+   "start": 24280,
+   "end": 24389
+  },
+  {
+   "fact": "Haeckel 图中左侧那只蛙背上整齐排列着两排、每排六只蝌蚪。",
+   "anchor": "the one with two neat rows of six tadpoles arrayed with military precision on its back",
+   "start": 27111,
+   "end": 27197
+  }
+ ]
+}

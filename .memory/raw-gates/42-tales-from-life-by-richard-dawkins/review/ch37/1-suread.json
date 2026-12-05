@@ -1,0 +1,55 @@
+{
+  "book": "42-tales-from-life-by-richard-dawkins",
+  "chapter": "ch37",
+  "text": "text/ch37_36_the_ammonite_s_tale.txt",
+  "facts": [
+    {
+      "fact": "白垩纪末一颗小行星以每小时1万至10万公里的相对速度撞击地球，菊石与恐龙同期灭绝。",
+      "anchor": "collided with Earth at a relative speed between 10,000 and 100,000 kph",
+      "start": 295,
+      "end": 365
+    },
+    {
+      "fact": "迄今发现的最大菊石化石直径1.8米，最小的只有1厘米。",
+      "anchor": "The largest ammonite fossil so far discovered had a diameter of 1.8 metres, the smallest 1 centimetre.",
+      "start": 694,
+      "end": 796
+    },
+    {
+      "fact": "David Raup（1933–2015）在1960年代提出用三个简单测量刻画任何软体动物的壳。",
+      "anchor": "David Raup (1933–2015) in the 1960s",
+      "start": 3194,
+      "end": 3229
+    },
+    {
+      "fact": "Dactylioceras 的斜率几乎正好是 Stephanoceras 的 2/3，即其管口张开速度约为后者的 2/3。",
+      "anchor": "The slope for Dactylioceras is almost exactly 2/3 that of Stephanoceras",
+      "start": 4318,
+      "end": 4389
+    },
+    {
+      "fact": "拖鞋帽贝是顺序雌雄同体，幼时是雄性，随年龄增长变大而转为雌性。",
+      "anchor": "These limpets are sequential hermaphrodites, starting out as males and turning into females as they age and get larger.",
+      "start": 6899,
+      "end": 7018
+    },
+    {
+      "fact": "拖鞋帽贝彼此黏附堆叠，一打（12只）堆在一起很常见，堆底是最大最老的雌性。",
+      "anchor": "Stacks of a dozen slipper limpets are common, piled on top of each other in order. At the bottom of the stack are the largest and oldest limpets, therefore female.",
+      "start": 7268,
+      "end": 7431
+    },
+    {
+      "fact": "Raup 于1966年发表了他的著名论文。",
+      "anchor": "Raup published his famous paper in 1966",
+      "start": 8524,
+      "end": 8563
+    },
+    {
+      "fact": "发现者 Wolfgang Grulke 把这些背离常规的菊石称为 heteromorphic ammonites（异形菊石）。",
+      "anchor": "what its discoverer Wolfgang Grulke calls heteromorphic ammonites",
+      "start": 11127,
+      "end": 11192
+    }
+  ]
+}

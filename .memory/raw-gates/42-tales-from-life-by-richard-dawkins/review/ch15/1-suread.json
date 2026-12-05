@@ -1,0 +1,55 @@
+{
+  "book": "42-tales-from-life-by-richard-dawkins",
+  "chapter": "ch15",
+  "text": "text/ch15_14_the_sea_anemone_s_tale.txt",
+  "facts": [
+    {
+      "fact": "海葵的下表面几乎不可逆地固着在岩石上，它们等着食物自己到来，而不是出去寻找。",
+      "anchor": "Their lower surface is almost irrevocably fixed to a rock, and they wait for food to arrive rather than go out looking for it.",
+      "start": 271,
+      "end": 397
+    },
+    {
+      "fact": "海葵被称作“有口无肛”的袋子：那个口同时充当肛门，是通向中空内部的唯一开口，而中空内部承担胃加肠的角色。",
+      "anchor": "I call it the mouth, but it also serves as the anus, for it is the only opening leading to the hollow interior, which plays the role of stomach plus intestine.",
+      "start": 459,
+      "end": 618
+    },
+    {
+      "fact": "海葵的触手上装备着数千件微小毒器，称为 cnidoblasts 或 cnidocytes；其所隶属的 Cnidaria（刺胞动物门）一名源自希腊语 knide，意为荨麻。",
+      "anchor": "The tentacles are armed with thousands of tiny venomous weapons called cnidoblasts or cnidocytes.",
+      "start": 702,
+      "end": 799
+    },
+    {
+      "fact": "刺细胞（cnidocyte）是一个内含微型鱼叉的细胞，那支鱼叉叫刺丝囊（nematocyst）；发射时它像鱼叉一样尖端仍系在刺细胞上，但机制不同——它是爆炸式地由内向外翻转。",
+      "anchor": "The cnidocyte is a cell containing a miniature harpoon, the nematocyst.",
+      "start": 1063,
+      "end": 1134
+    },
+    {
+      "fact": "成排的刺丝囊沿围绕海葵口的触手排列；当触手的刺丝囊抓住小甲壳类这样的猎物时，触手把它转送到口部。",
+      "anchor": "When the nematocysts of a tentacle catch prey such as a small crustacean, the tentacle transfers it to the mouth.",
+      "start": 1490,
+      "end": 1603
+    },
+    {
+      "fact": "海葵没有咀嚼机制，猎物整个地直接进入“胃”。",
+      "anchor": "There’s no mechanism for chewing. The prey goes straight into the “stomach” whole.",
+      "start": 1604,
+      "end": 1686
+    },
+    {
+      "fact": "海葵毒液对小型猎物有效，多数情况下不伤人；这与水母、尤其是箱水母很不相同，后者的刺丝囊足以逼得强壮的澳大利亚人也穿上防护连体衣。",
+      "anchor": "Sea anemone venom is effective against its small prey. In most cases it doesn’t hurt a human.",
+      "start": 1689,
+      "end": 1782
+    },
+    {
+      "fact": "海葵是固着在基底上的“水螅型”（polyp），除挥动或缩回触手外不能移动；水母是不固着、漂浮或轻游的“水母型”（medusae），刺胞动物通常在生命的不同时期呈现这两种形态——海葵没有水母型阶段。",
+      "anchor": "Although sea anemones don’t have a medusa stage, cnidarians typically manifest themselves in these two forms, polyp and medusa, frequently both, at different times in their life.",
+      "start": 2558,
+      "end": 2736
+    }
+  ]
+}

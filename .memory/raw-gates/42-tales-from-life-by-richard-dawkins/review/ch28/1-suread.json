@@ -1,0 +1,55 @@
+{
+  "book": "42-tales-from-life-by-richard-dawkins",
+  "chapter": "ch28",
+  "text": "text/ch28_27_the_ctenophore_s_tale.txt",
+  "facts": [
+    {
+      "fact": "梳状水母（ctenophores，又称 comb jellies）过去与海蜇类一起被归入“Coelenterate”门，如今被认为只是外表相似；它们自成一门 Ctenophora（希腊语“comb-bearers”），与刺胞动物门 Cnidaria 完全分开。",
+      "anchor": "the comb jellies have a phylum of their own, Ctenophora (Greek comb-bearers), which is quite separate from the Cnidaria",
+      "start": 459,
+      "end": 578
+    },
+    {
+      "fact": "黑猩猩与倭黑猩猩约在 150 万至 200 万年前从共同祖先分化；在现存物种中，人类是它们最近的表亲，即它们的“姐妹群”。",
+      "anchor": "Chimps and bonobos branched from a common ancestor only about 1.5 to 2 million years ago.",
+      "start": 1888,
+      "end": 1977
+    },
+    {
+      "fact": "大猿（great apes）的姐妹群是亚洲的 14 种长臂猿（gibbons），图中未画出。",
+      "anchor": "the sister group of the great apes is the set of fourteen species of gibbons, not shown in the diagram",
+      "start": 2318,
+      "end": 2420
+    },
+    {
+      "fact": "DT Schultz 及同事于 2023 年在《Nature》发表论文，比较两种海绵与两种梳状水母染色体上的基因序列，并以一种水母和文昌鱼（Branchiostoma，又称 Amphioxus）代表其余动物。",
+      "anchor": "A paper by DT Schultz and colleagues published in Nature in 2023 looked at the exact sequences of genes on the chromosomes of two sponge species and two ctenophore species",
+      "start": 4264,
+      "end": 4435
+    },
+    {
+      "fact": "合成线（synteny）图显示，两种海绵的 16 号染色体可被视为与两侧对称动物（bilaterian）的 8 号染色体相同，只是方向倒转。",
+      "anchor": "chromosome 16 on two sponges can be regarded as the “same” chromosome as the bilaterian’s chromosome 8 (inverted, but this doesn’t affect the argument)",
+      "start": 5533,
+      "end": 5684
+    },
+    {
+      "fact": "梳状水母与海蜇之间只有两例整条染色体相似：梳状水母 13 号对海蜇 4 号，C5 对 J5；其余都是染色体碎块的大混杂。",
+      "anchor": "In only two cases is there whole chromosome resemblance (ctenophore 13 with jellyfish 4, and C5 with J5)",
+      "start": 7642,
+      "end": 7746
+    },
+    {
+      "fact": "染色体比较把梳状水母置于“其余动物界”之外，而“其余动物界”包含海绵；据此梳状水母是姐妹群，这也是研究者的结论。",
+      "anchor": "The chromosome comparison puts the ctenophores outside “the-rest-of-the-animal-kingdom”, where “the-rest-of-the-animal-kingdom” includes the sponges.",
+      "start": 8879,
+      "end": 9028
+    },
+    {
+      "fact": "海绵基因组已被测序：海绵今天既无神经也无肌肉，但其基因组含许多构建二者所需的基因，只是这些基因未表达。",
+      "anchor": "Sponges, although they have neither nerves nor muscles today, possess in their genomes many of the genes needed to build both.",
+      "start": 9861,
+      "end": 9987
+    }
+  ]
+}

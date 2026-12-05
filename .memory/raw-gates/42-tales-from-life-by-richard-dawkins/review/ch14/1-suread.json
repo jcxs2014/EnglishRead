@@ -1,0 +1,55 @@
+{
+  "book": "42-tales-from-life-by-richard-dawkins",
+  "chapter": "ch14",
+  "text": "text/ch14_13_the_sand_dollar_s_tale.txt",
+  "facts": [
+    {
+      "fact": "沙钱（sand dollar）是扁平化的海胆。",
+      "anchor": "Sand dollars are flattened sea urchins.",
+      "start": 311,
+      "end": 350
+    },
+    {
+      "fact": "海胆没有海星那样的手臂，但有排列成五条大道的管足，从坚硬壳体中心向外伸出。",
+      "anchor": "they do have tube feet arranged in five avenues",
+      "start": 398,
+      "end": 445
+    },
+    {
+      "fact": "达尔金想到一种具三向（120°）对称的动物 Tribrachidium heraldicum——一种前寒武纪（埃迪卡拉）动物，古老到无人能判断它的亲缘关系。",
+      "anchor": "Tribrachidium heraldicum, a Precambrian animal as old as the hills",
+      "start": 2634,
+      "end": 2700
+    },
+    {
+      "fact": "雄性招潮蟹若失去那只大螯，另一侧的小螯就会长大顶替它的位置。",
+      "anchor": "if a male loses his major claw, the minor one on the other side grows to take its place",
+      "start": 7735,
+      "end": 7822
+    },
+    {
+      "fact": "海星行走时由管足群拉动，五条腕中有一条领先，但领先的腕不断换到另一条腕上。",
+      "anchor": "the lead continually switches to a different arm",
+      "start": 9900,
+      "end": 9948
+    },
+    {
+      "fact": "沙钱的肛门仍在体表上方，但向拖尾的一端偏移了一点，因为沙钱有前后端之分。",
+      "anchor": "is shifted a little way towards the trailing end",
+      "start": 10652,
+      "end": 10700
+    },
+    {
+      "fact": "远在约 5 亿年前的寒武纪，就已存在许多类群的双侧对称棘皮动物。",
+      "anchor": "As far back as the Cambrian period half a billion years ago",
+      "start": 12087,
+      "end": 12146
+    },
+    {
+      "fact": "海葵哪里也不去，牢牢坐在岩石上，世界从各方向等概率地到来，所以不妨呈辐射对称。",
+      "anchor": "They sit firmly on a rock.",
+      "start": 8626,
+      "end": 8652
+    }
+  ]
+}

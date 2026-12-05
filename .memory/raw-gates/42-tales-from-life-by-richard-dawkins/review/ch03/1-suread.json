@@ -1,0 +1,55 @@
+{
+  "book": "42-tales-from-life-by-richard-dawkins",
+  "chapter": "ch03",
+  "text": "text/ch03_2_the_hummingbird_s_tale.txt",
+  "facts": [
+    {
+      "fact": "红玉喉蜂鸟（ruby-throated hummingbird，Archilocus colubris）能不停顿飞越墨西哥湾 500 英里，约相当于自身体长的 1000 万倍。",
+      "anchor": "500 miles non-stop across the Gulf of Mexico",
+      "start": 854,
+      "end": 898
+    },
+    {
+      "fact": "蜂鸟以花蜜和昆虫为食，长途迁徙前把食物转化为脂肪；其正常体重约 4 克，补给后升至 6 克，为 500 英里迁徙加满油后的燃料约占满载起飞重量的三分之一。",
+      "anchor": "about 4 grams, rising to 6 grams after tanking up for the epic 500-mile migration",
+      "start": 2330,
+      "end": 2411
+    },
+    {
+      "fact": "波音梦想客机（Boeing Dreamliner）可不加油从伦敦直飞珀斯，距离约为自身长度的 25 万倍；起飞前装载约 90 吨燃油并用掉几乎全部，约占满载起飞重量的三分之一。",
+      "anchor": "a distance that is about a quarter of a million times its own length",
+      "start": 1432,
+      "end": 1500
+    },
+    {
+      "fact": "约翰·恩德勒（John Endler）把孔雀鱼移植到有捕食者和无捕食者的溪流：无捕食者溪流中的雄鱼随时间变得更鲜艳，捕食者多的溪流中雄鱼则变得像雌鱼那样暗淡。",
+      "anchor": "Endler transplanted guppies into streams",
+      "start": 8483,
+      "end": 8523
+    },
+    {
+      "fact": "恩德勒在飞机上向邻座讲述孔雀鱼移植实验，对方听到这是达尔文自然选择理论后说“我不信那套”，转身终止了谈话；恩德勒是 1986 年《Natural Selection in the Wild》专著的作者。",
+      "anchor": "turned away and terminated the conversation",
+      "start": 9951,
+      "end": 9994
+    },
+    {
+      "fact": "罗纳德·费希尔（Ronald Fisher）在 1930 年解决了华莱士的反对意见，主张雌性偏好本身也受遗传控制，可与雄性色彩在进化中同步互相放大，直至被反方向的选择压力制止。",
+      "anchor": "resolved in 1930 by Ronald Fisher",
+      "start": 11157,
+      "end": 11190
+    },
+    {
+      "fact": "以色列动物学家阿莫茨·扎哈维（Amotz Zahavi）提出“障碍原理”：雄性鲜艳色彩招来捕食者这一代价本身正是信号价值所在，证明其能背负障碍存活。",
+      "anchor": "the Israeli zoologist Amotz Zahavi",
+      "start": 13549,
+      "end": 13583
+    },
+    {
+      "fact": "达尔文在《The Variation of Animals and Plants Under Domestication》中把各种家鸽品种追溯回野生岩鸽 Columba livia。",
+      "anchor": "back to the wild rock pigeon, Columba livia",
+      "start": 21963,
+      "end": 22006
+    }
+  ]
+}

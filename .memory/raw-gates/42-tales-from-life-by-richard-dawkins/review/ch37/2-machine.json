@@ -1,0 +1,374 @@
+{
+  "chapter": 37,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/ch37 the ammonites tale.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/text/ch37_36_the_ammonite_s_tale.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "Ammonites are extinct cephalopod molluscs that flourished in the sea while dinosaurs ruled the land. They finally went e",
+          "ok": true,
+          "pos": 62
+        }
+      ],
+      "words": 58
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "The shell of an ammonite, indeed of any mollusc, grows at the margin, in such a way that the smallest bit of the adult s",
+          "ok": true,
+          "pos": 1120
+        }
+      ],
+      "words": 71
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "The spiral of any mollusc shell is a logarithmic spiral. It expands in a mathematically lawful way as the tube lengthens",
+          "ok": true,
+          "pos": 1802
+        }
+      ],
+      "words": 44
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "I drew the best-fit logarithmic spiral, superimposed in red on Haeckel’s ammonite. Note that the penultimate whorl encro",
+          "ok": true,
+          "pos": 2641
+        }
+      ],
+      "words": 52
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "Flare. The rate at which the tube expands, the rate we just discussed – the slope of the line on a logarithmic scale. Am",
+          "ok": true,
+          "pos": 3381
+        }
+      ],
+      "words": 50
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "A Spirula shell is a coiled tube like all mollusc shells, but each whorl, far from encroaching on the next one, is comfo",
+          "ok": true,
+          "pos": 4724
+        }
+      ],
+      "words": 49
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "In many molluscs, each successive whorl steps sideways, out of the plane of the previous whorl. Spire is the rate at whi",
+          "ok": true,
+          "pos": 5767
+        }
+      ],
+      "words": 49
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "These limpets are sequential hermaphrodites, starting out as males and turning into females as they age and get larger. ",
+          "ok": true,
+          "pos": 6806
+        }
+      ],
+      "words": 48
+    },
+    {
+      "block": "原句9",
+      "no": 9,
+      "segments": [
+        {
+          "text": "We can represent all possible molluscs as points inside a cube, with the three dimensions corresponding to flare, verm a",
+          "ok": true,
+          "pos": 9281
+        },
+        {
+          "text": "Most of the cube is left blank, mathematical badlands where no real animal can survive",
+          "ok": true,
+          "pos": 9607
+        }
+      ],
+      "words": 37
+    },
+    {
+      "block": "原句10",
+      "no": 10,
+      "segments": [
+        {
+          "text": "It looks as though they began life as mathematically orthodox citizens of Cube World and then, at some point during thei",
+          "ok": true,
+          "pos": 11043
+        }
+      ],
+      "words": 39
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 85,
+        "关键词": 0,
+        "为什么这样写": 65,
+        "句子结构": 55,
+        "表达方式": 49
+      },
+      "cjk_ratio": {
+        "中文理解": 0.89,
+        "关键词": 0.0,
+        "为什么这样写": 0.7,
+        "句子结构": 0.43,
+        "表达方式": 0.48
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 85,
+        "关键词": 0,
+        "为什么这样写": 81,
+        "句子结构": 44,
+        "表达方式": 46
+      },
+      "cjk_ratio": {
+        "中文理解": 0.84,
+        "关键词": 0.0,
+        "为什么这样写": 0.88,
+        "句子结构": 0.29,
+        "表达方式": 0.41
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 66,
+        "关键词": 0,
+        "为什么这样写": 67,
+        "句子结构": 37,
+        "表达方式": 35
+      },
+      "cjk_ratio": {
+        "中文理解": 0.93,
+        "关键词": 0.0,
+        "为什么这样写": 0.81,
+        "句子结构": 0.29,
+        "表达方式": 0.39
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 76,
+        "关键词": 0,
+        "为什么这样写": 72,
+        "句子结构": 41,
+        "表达方式": 37
+      },
+      "cjk_ratio": {
+        "中文理解": 0.88,
+        "关键词": 0.0,
+        "为什么这样写": 0.83,
+        "句子结构": 0.22,
+        "表达方式": 0.4
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 72,
+        "关键词": 0,
+        "为什么这样写": 58,
+        "句子结构": 35,
+        "表达方式": 33
+      },
+      "cjk_ratio": {
+        "中文理解": 0.78,
+        "关键词": 0.0,
+        "为什么这样写": 0.65,
+        "句子结构": 0.27,
+        "表达方式": 0.34
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 79,
+        "关键词": 0,
+        "为什么这样写": 61,
+        "句子结构": 44,
+        "表达方式": 48
+      },
+      "cjk_ratio": {
+        "中文理解": 0.71,
+        "关键词": 0.0,
+        "为什么这样写": 0.56,
+        "句子结构": 0.37,
+        "表达方式": 0.47
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 63,
+        "关键词": 0,
+        "为什么这样写": 72,
+        "句子结构": 30,
+        "表达方式": 30
+      },
+      "cjk_ratio": {
+        "中文理解": 0.65,
+        "关键词": 0.0,
+        "为什么这样写": 0.58,
+        "句子结构": 0.2,
+        "表达方式": 0.29
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 71,
+        "关键词": 0,
+        "为什么这样写": 78,
+        "句子结构": 47,
+        "表达方式": 32
+      },
+      "cjk_ratio": {
+        "中文理解": 0.89,
+        "关键词": 0.0,
+        "为什么这样写": 0.65,
+        "句子结构": 0.3,
+        "表达方式": 0.4
+      }
+    },
+    {
+      "block": "原句9",
+      "cjk": {
+        "中文理解": 59,
+        "关键词": 0,
+        "为什么这样写": 80,
+        "句子结构": 35,
+        "表达方式": 42
+      },
+      "cjk_ratio": {
+        "中文理解": 0.69,
+        "关键词": 0.0,
+        "为什么这样写": 0.87,
+        "句子结构": 0.22,
+        "表达方式": 0.36
+      }
+    },
+    {
+      "block": "原句10",
+      "cjk": {
+        "中文理解": 56,
+        "关键词": 0,
+        "为什么这样写": 96,
+        "句子结构": 30,
+        "表达方式": 46
+      },
+      "cjk_ratio": {
+        "中文理解": 0.89,
+        "关键词": 0.0,
+        "为什么这样写": 0.83,
+        "句子结构": 0.22,
+        "表达方式": 0.43
+      }
+    }
+  ],
+  "form": {
+    "h1": "36. The Ammonite’s Tale",
+    "h1_shape_ok": true,
+    "nav_count": 0,
+    "nav_count_ok": true,
+    "nav_counts": [
+      0
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "句子结构",
+      "表达方式"
+    ],
+    "blocks": 10,
+    "block_median": 8,
+    "block_range": [
+      4,
+      15
+    ],
+    "profile": "non-fiction",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "句子结构",
+      "表达方式"
+    ],
+    "profile_optional": [],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 10,
+    "quote_long": 0,
+    "segments": 11,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 1937,
+    "block_target": [
+      4,
+      6
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 44 章中位 8、最高 15（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

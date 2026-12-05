@@ -1,0 +1,55 @@
+{
+  "book": "42-tales-from-life-by-richard-dawkins",
+  "chapter": "ch05",
+  "text": "text/ch05_4_the_antelope_s_tale.txt",
+  "facts": [
+    {
+      "fact": "哈克尔（Haeckel）的插图里共有六只羚羊，外加三种不属于羚羊的偶蹄动物：水牛、鹿和叉角羚。",
+      "anchor": "Haeckel’s picture contains an assortment of six antelopes plus three other artiodactyls",
+      "start": 73,
+      "end": 160
+    },
+    {
+      "fact": "叉角羚在美洲被叫作“antelope”，但它既不是真羚羊也不是鹿，与长颈鹿关系更近，且是仅次于猎豹的第二快哺乳动物。",
+      "anchor": "It’s distinguished as the second-fastest living mammal after the cheetah.",
+      "start": 473,
+      "end": 546
+    },
+    {
+      "fact": "鹿不属于牛科（bovids）而属鹿科（cervids），长的是鹿角而非角；鹿角通常分叉，且每年脱落重新长出。",
+      "anchor": "Deer, not bovids but cervids, have antlers instead of horns.",
+      "start": 622,
+      "end": 682
+    },
+    {
+      "fact": "达尔西·温特沃斯·汤普森（D’Arcy Wentworth Thompson）在邓迪大学任自然史教授三十二年，随后在圣安德鲁斯大学任同一教职三十一年。",
+      "anchor": "He was the Professor5 of Natural History at the University of Dundee for thirty-two years",
+      "start": 5786,
+      "end": 5875
+    },
+    {
+      "fact": "犀牛角的形状是对数螺旋，成因是前侧生长率高于后侧、且从前到后存在递减的生长率梯度。",
+      "anchor": "Technically, it’s a logarithmic spiral",
+      "start": 6743,
+      "end": 6781
+    },
+    {
+      "fact": "羚羊等牛科的角不是实心块，而是包着骨芯的空心管；其生长环纹随季节快慢而成，可像数树轮一样用来判断动物年龄。",
+      "anchor": "Instead, they are hollow tubes around a bony core.",
+      "start": 8430,
+      "end": 8480
+    },
+    {
+      "fact": "鹿角每年脱落，并在每个繁殖季（rut）重新长出，生长期的骨外包有供血的活组织“velvet”。",
+      "anchor": "They are shed annually and regrown for each breeding season",
+      "start": 9625,
+      "end": 9684
+    },
+    {
+      "fact": "雄性大角羊（bighorn sheep）头对头相撞的力度足以击裂人的头骨。",
+      "anchor": "Male bighorn sheep clash headto head with such force as might crack a human skull.",
+      "start": 3212,
+      "end": 3294
+    }
+  ]
+}

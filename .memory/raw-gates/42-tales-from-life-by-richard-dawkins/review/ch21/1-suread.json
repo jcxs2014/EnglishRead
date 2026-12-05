@@ -1,0 +1,55 @@
+{
+  "book": "42-tales-from-life-by-richard-dawkins",
+  "chapter": "ch21",
+  "text": "text/ch21_20_the_coral_s_tale.txt",
+  "facts": [
+    {
+      "fact": "珊瑚与海葵被归入刺胞动物门中的同一类群 Anthozoa。",
+      "anchor": "Corals are classified in the same group of cnidarians as sea anemones, the Anthozoa.",
+      "start": 539,
+      "end": 623
+    },
+    {
+      "fact": "达尔文提出珊瑚礁形成的“沉降”理论：死珊瑚骨骼构成的海底山逐渐下沉，活珊瑚在上方随之生长以保持处在受光带。",
+      "anchor": "an ingenious “subsidence” theory of how coral reefs are formed",
+      "start": 1860,
+      "end": 1922
+    },
+    {
+      "fact": "珊瑚礁占海洋面积不到百分之一的一成，却据称养育了全部海洋物种的四分之一。",
+      "anchor": "coral reefs are home to a quarter of all marine species, although they occupy less than a tenth of 1 per cent of the area of the oceans",
+      "start": 1409,
+      "end": 1544
+    },
+    {
+      "fact": "据近期估计，208 种珊瑚礁鱼和 51 种珊瑚礁虾承担“专业清洁工”角色。",
+      "anchor": "208 species of coral reef fish, and also fifty-one species of coral reef shrimps",
+      "start": 4233,
+      "end": 4313
+    },
+    {
+      "fact": "清洁鱼会进入大型捕食者张开的嘴，为其剔牙。",
+      "anchor": "cleaners will enter the open jaws of a large predator in order to pick its teeth",
+      "start": 5519,
+      "end": 5599
+    },
+    {
+      "fact": "海水仅升温一到两度就足以让虫黄藻离开珊瑚，使珊瑚“白化”，若招不回新藻便会死亡。",
+      "anchor": "a one- to two-degree warming of the sea can cause the zooxanthellae to leave their corals",
+      "start": 6764,
+      "end": 6853
+    },
+    {
+      "fact": "自 1950 年以来，估计全球 50% 的珊瑚礁已因白化与污染等原因消失。",
+      "anchor": "Since 1950, an estimated 50 per cent of the world’s coral reefs have been lost",
+      "start": 6956,
+      "end": 7034
+    },
+    {
+      "fact": "自 2023 年起，遭受白化级温度胁迫的珊瑚礁比例已达 80%。",
+      "anchor": "Since 2023, we’ve hit 80 per cent as the figure for reefs exposed to bleaching-level temperature stress",
+      "start": 7173,
+      "end": 7276
+    }
+  ]
+}

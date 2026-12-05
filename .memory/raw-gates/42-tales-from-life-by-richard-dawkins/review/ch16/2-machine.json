@@ -1,0 +1,253 @@
+{
+  "chapter": 16,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/ch16 the jellyfishs tale.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/text/ch16_15_the_jellyfish_s_tale.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "A jellyfish is a medusa, the other great morph type that the cnidarians have to offer. It’s like a large sea anemone tur",
+          "ok": true,
+          "pos": 63
+        }
+      ],
+      "words": 49
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "These can be very long. The record is more than 30 metres. The whole circular body pulsates gently, propelling it slowly",
+          "ok": true,
+          "pos": 348
+        }
+      ],
+      "words": 62
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "The fact that the whole animal moves doesn’t fall foul of my rationale for radial symmetry. A jellyfish doesn’t actively",
+          "ok": true,
+          "pos": 707
+        }
+      ],
+      "words": 31
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "This was first noticed in the Second World War by naval personnel using sonar to detect submarines. It looked (or rather",
+          "ok": true,
+          "pos": 1115
+        }
+      ],
+      "words": 61
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "The best example I know of directed locomotion among true jellyfish is the strange case of the Pacific island of Mercher",
+          "ok": true,
+          "pos": 2097
+        }
+      ],
+      "words": 53
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "Every day the jellyfish follow the sun, going to the east end of the lake in the morning, the west end in the evening. I",
+          "ok": true,
+          "pos": 2478
+        }
+      ],
+      "words": 55
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 71,
+        "关键词": 0,
+        "为什么这样写": 75,
+        "句子结构": 44,
+        "表达方式": 40
+      },
+      "cjk_ratio": {
+        "中文理解": 0.8,
+        "关键词": 0.0,
+        "为什么这样写": 0.86,
+        "句子结构": 0.32,
+        "表达方式": 0.45
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 83,
+        "关键词": 0,
+        "为什么这样写": 78,
+        "句子结构": 40,
+        "表达方式": 48
+      },
+      "cjk_ratio": {
+        "中文理解": 0.86,
+        "关键词": 0.0,
+        "为什么这样写": 0.68,
+        "句子结构": 0.33,
+        "表达方式": 0.36
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 42,
+        "关键词": 0,
+        "为什么这样写": 88,
+        "句子结构": 43,
+        "表达方式": 41
+      },
+      "cjk_ratio": {
+        "中文理解": 0.91,
+        "关键词": 0.0,
+        "为什么这样写": 0.86,
+        "句子结构": 0.39,
+        "表达方式": 0.44
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 94,
+        "关键词": 0,
+        "为什么这样写": 91,
+        "句子结构": 41,
+        "表达方式": 48
+      },
+      "cjk_ratio": {
+        "中文理解": 0.93,
+        "关键词": 0.0,
+        "为什么这样写": 0.88,
+        "句子结构": 0.28,
+        "表达方式": 0.42
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 60,
+        "关键词": 0,
+        "为什么这样写": 65,
+        "句子结构": 45,
+        "表达方式": 45
+      },
+      "cjk_ratio": {
+        "中文理解": 0.64,
+        "关键词": 0.0,
+        "为什么这样写": 0.78,
+        "句子结构": 0.26,
+        "表达方式": 0.38
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 71,
+        "关键词": 0,
+        "为什么这样写": 76,
+        "句子结构": 46,
+        "表达方式": 41
+      },
+      "cjk_ratio": {
+        "中文理解": 0.9,
+        "关键词": 0.0,
+        "为什么这样写": 0.8,
+        "句子结构": 0.36,
+        "表达方式": 0.39
+      }
+    }
+  ],
+  "form": {
+    "h1": "15. The Jellyfish’s Tale",
+    "h1_shape_ok": true,
+    "nav_count": 0,
+    "nav_count_ok": true,
+    "nav_counts": [
+      0
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "句子结构",
+      "表达方式"
+    ],
+    "blocks": 6,
+    "block_median": 8,
+    "block_range": [
+      4,
+      15
+    ],
+    "profile": "non-fiction",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "句子结构",
+      "表达方式"
+    ],
+    "profile_optional": [],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 6,
+    "quote_long": 0,
+    "segments": 6,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 491,
+    "block_target": [
+      2,
+      2
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 44 章中位 9、最高 15（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

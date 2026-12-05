@@ -1,0 +1,55 @@
+{
+  "book": "42-tales-from-life-by-richard-dawkins",
+  "chapter": "ch39",
+  "text": "text/ch39_38_the_copepod_s_tale.txt",
+  "facts": [
+    {
+      "fact": "黑克尔的桡足类插图最终被视为其整部《自然的艺术形态》（Art Forms in Nature）图集的代表。",
+      "anchor": "Haeckel’s beautiful copepod picture has come to stand for his whole Art Forms in Nature collection",
+      "start": 93,
+      "end": 191
+    },
+    {
+      "fact": "全球约一半的桡足类是寄生生物。",
+      "anchor": "About half of all copepods are parasites",
+      "start": 653,
+      "end": 693
+    },
+    {
+      "fact": "作者已故的同事 Robert May 常爱说：“粗略地说，所有物种都是昆虫。”",
+      "anchor": "My late colleague Robert May was fond of saying, “To a first approximation, all species are insects.”",
+      "start": 695,
+      "end": 796
+    },
+    {
+      "fact": "对全球桡足类数量的一项估计超过 10^21，即“一千个十亿的十亿”。",
+      "anchor": "One estimate of worldwide copepod numbers puts the figure at more than 10^21, or a thousand billion billion",
+      "start": 959,
+      "end": 1066
+    },
+    {
+      "fact": "陆地上由绿叶完成光合作用，绿叶总面积估计达数亿平方公里。",
+      "anchor": "On land, this is achieved by green leaves, whose total area has been estimated at hundreds of millions of square kilometres",
+      "start": 1270,
+      "end": 1393
+    },
+    {
+      "fact": "地球光合作用的另一半由海洋表层的浮游植物承担。",
+      "anchor": "The other half is accounted for by phytoplankton in the surface layers of the sea",
+      "start": 1466,
+      "end": 1547
+    },
+    {
+      "fact": "桡足类等微型浮游动物依次被更大的浮游动物捕食，食物链最终通向大型鱼类和鲸。",
+      "anchor": "Copepods and other microscopic zooplankton are in their turn eaten by larger planktonic animals",
+      "start": 1734,
+      "end": 1829
+    },
+    {
+      "fact": "自然选择偏爱那些不被吃掉的桡足类，而非屈从于食物链一环角色的个体。",
+      "anchor": "Natural selection favours those copepods who don’t get eaten",
+      "start": 2143,
+      "end": 2203
+    }
+  ]
+}

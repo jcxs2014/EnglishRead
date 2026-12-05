@@ -1,0 +1,55 @@
+{
+  "book": "42-tales-from-life-by-richard-dawkins",
+  "chapter": "ch13",
+  "text": "text/ch13_12_the_starfish_s_tale.txt",
+  "facts": [
+    {
+      "fact": "2001 年，道金斯为一本由多位牛津教师反思《牛津导师制》的短文集撰稿，回忆自己本科时特意选了“海星液压系统”这个冷僻的导师课题目。",
+      "anchor": "In 2001, I contributed to a short book in which a number of Oxford dons reflected on The Oxford Tutorial.",
+      "start": 72,
+      "end": 177
+    },
+    {
+      "fact": "海星呈辐射对称，有五条等长的腕从中央体向外辐射（少数物种多于五条），没有血管和循环系统。",
+      "anchor": "They have five equal arms radiating out from a central body",
+      "start": 1954,
+      "end": 2013
+    },
+    {
+      "fact": "海星让海水从身体上表面的筛板孔进入，再经石管送到环绕中央的环管，由环管分出五条侧管，每条腕一条。",
+      "anchor": "Sea water enters via a hole in the upper surface of the starfish called the madreporite. A pipe called the stone canal conveys the sea water down to a ring pipe going all the way round",
+      "start": 4793,
+      "end": 4977
+    },
+    {
+      "fact": "蜜蜂舞蹈由卡尔·冯·弗里施（1886–1982）发现；侦察蜂回巢后用这种八字舞“鼓吹”自己找到的新巢址。",
+      "anchor": "using the famous bee dance, discovered by Karl von Frisch (1886–1982).",
+      "start": 9133,
+      "end": 9203
+    },
+    {
+      "fact": "冯·弗里施的学生马丁·林道尔记录了一次未能达成共识的情形：蜂群在长时间争论后一分为二，各飞向一个候选巢址，蜂王只随其中一半，另一半注定灭亡。",
+      "anchor": "Eventually, after a long tussle at the hustings, the swarm split in two.",
+      "start": 12092,
+      "end": 12164
+    },
+    {
+      "fact": "JE Smith 做实验把海星翻成背面朝上，使其管足无物可抓，管足仍朝同一方向协同指向前方，他据此断定中枢神经系统必起作用。",
+      "anchor": "JE Smith, who conducted this simple experiment, concluded that the central nervous system must play a role.",
+      "start": 13961,
+      "end": 14068
+    },
+    {
+      "fact": "1953 年，GA Kerkut 为检验中枢神经理论，在腕中部切断一条桡神经，结果切口远侧所有管足不再参与其余管足的共同方向性。",
+      "anchor": "When a radial nerve was cut halfway along its arm, all the tube feet on the far side of the cut no longer participated in the shared directionality of all the other tube feet",
+      "start": 17035,
+      "end": 17209
+    },
+    {
+      "fact": "海星（推而广之所有棘皮动物）全身表达头部 hox 基因，而本该在身体后段表达的 hox 基因大多缺失，因此整个棘皮动物身体可视为一个“大头”。",
+      "anchor": "Starfish (and presumably all echinoderms) have head hox genes expressed all over the body.7 But hox genes that are normally expressed further back are largely missing. Hence the conclusion that the whole echinoderm body is one big head.",
+      "start": 20732,
+      "end": 20968
+    }
+  ]
+}

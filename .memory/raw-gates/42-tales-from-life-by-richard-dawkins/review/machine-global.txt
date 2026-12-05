@@ -1,0 +1,81 @@
+=== overview quotes ===
+=== lane：完整 lane（epub） ===
+00_情感节点.md: 19/19 ✅
+00_概述.md: 3/3 ✅
+00_金句精选.md: 28/28 ✅
+
+=== 总览引文 50/50 可核实（100%）；完全干净文件 3/3；已核覆盖 3/3 篇（无引语 0 · 口径外 0）；🔶 跨缝隙拼接 0 条（提示，不判红）===
+
+=== overview full ===
+=== 总览整串核查（42-tales-from-life-by-richard-dawkins）===
+  参照集：text/ 逐章（45 章） ｜ 总览文件 3 个
+  A 整串：命中 52 ｜ 🔶 拼接 0 ｜ ⚪ 省略号图式 0 ｜ ❌ 查无 0 ｜ 短引语列出 10
+  B 章节标签：对 2 ｜ 标注与实章不符 0（**只报不判红**：分不清真错标与有意的相关章引用）｜ 无标签未判 31 ｜ 无法判定(无逐章参照) 0
+  F 无引号引语标签：对 0 ｜ 不符 0（**只报不判红**）｜ 跳过 1
+  C 跨章多重命中：0 ｜ E H1 语义错配：0
+  ⚠️ 章节覆盖：全书 45 章（md ∪ text/）｜ 引语标签覆盖 39 章 ｜ **未被任何总览引语提到 6 章**
+      未覆盖章号（最多列 20）：ch14, ch19, ch20, ch23, ch33, ch40
+  ⚠️ 节点节内引语无行内章号：19 条 / 1 个文件 —— 节标题虽带（chNN），但引语行自身无标注 ⇒ **这些引语的章节归属未经对账**（节点常跨章，如「节点二：德尔斐（ch06-08）」，故不代人对账、只列出）
+      00_情感节点.md：19 条
+
+=== quotes verbatim --full ===
+00_情感节点.md: 19/19 ✅（另有 1 条短引语未校验）
+00_概述.md: 3/3 ✅
+ch00 prologue.md: 6/6 ✅
+ch01 haeckels tale.md: 5/5 ✅
+ch02 the cephalopods tale.md: 11/11 ✅
+ch03 the hummingbirds tale.md: 12/12 ✅
+ch04 the tale of darwins pigeons.md: 5/5 ✅
+ch05 the antelopes tale.md: 8/8 ✅
+ch06 the lizards tale.md: 8/8 ✅
+ch07 the forams tale.md: 6/6 ✅
+ch08 the radiolarians tale.md: 8/8 ✅
+ch09 the diatoms tale.md: 5/5 ✅
+ch10 the worms tale.md: 10/10 ✅
+ch11 the trilobites tale.md: 4/4 ✅
+ch12 the decapods tale.md: 9/9 ✅
+ch13 the starfishs tale.md: 12/12 ✅
+ch14 the sand dollars tale.md: 8/8 ✅
+ch15 the sea anemones tale.md: 5/5 ✅
+ch16 the jellyfishs tale.md: 6/6 ✅
+ch17 the hydroids tale.md: 6/6 ✅
+ch18 the siphonophores tale.md: 8/8 ✅
+ch19 the choanoflagellates tale.md: 4/4 ✅
+ch20 the dinoflagellates tale.md: 4/4 ✅
+ch21 the corals tale.md: 9/9 ✅
+ch22 the mushrooms tale.md: 7/7 ✅
+ch23 the lichens tale.md: 6/6 ✅
+ch24 the slime moulds tale.md: 10/10 ✅
+ch25 the brachiopods tale.md: 15/15 ✅
+ch26 the sponges tale.md: 8/8 ✅
+ch27 the old oak trees tale.md: 10/10 ✅
+ch28 the ctenophores tale.md: 10/10 ✅
+ch29 the desmids tale.md: 10/10 ✅
+ch30 the spiders tale.md: 12/12 ✅
+ch31 the embryos tale.md: 10/10 ✅
+ch32 the sea squirts tale.md: 6/6 ✅
+ch33 the nudibranchs tale.md: 8/8 ✅
+ch34 the pitcher plants tale.md: 10/10 ✅
+ch35 the orchids tale.md: 15/15 ✅
+ch36 the tortoises tale.md: 9/9 ✅
+ch37 the ammonites tale.md: 10/10 ✅
+ch38 the gastropods tale.md: 11/11 ✅
+ch39 the copepods tale.md: 4/4 ✅
+ch40 the cowfishs tale.md: 8/8 ✅
+ch41 the barnacles tale.md: 10/10 ✅
+ch42 the bats tale.md: 15/15 ✅
+ch43 the frogs tale.md: 15/15 ✅
+ch44 epilogue.md: 10/10 ✅
+
+⚠️ 全书共 1 条短引语（<20 flat 字符）未被校验——按规则须人工 grep 兜底
+
+○ 总览三篇 1 个文件 0 提取——**本工具不判红**（总览引语主管门禁是 verify_overview_quotes）
+    · 00_金句精选.md  → 须由 verify_overview_quotes 覆盖；若它也 0 提取则该文件引语确实无人核实
+
+=== 总计 410/410 引文可核实（100%）；完全干净文件 47/47；正文章节 0 提取 0；总览 0 提取转交 1；--full 整串取证 0 ===
+
+=== fragments indep ===
+
+=== 逐片段核验（独立实现） ===
+  引语条数 388 ｜ 受检片段 472 ｜ ❌ MISS 0 ｜ ❌ 拼接未标省略号 0 ｜ 缺参照章 0
+  ⇒ 每个受检片段都在**本章** text/ 里逐字命中

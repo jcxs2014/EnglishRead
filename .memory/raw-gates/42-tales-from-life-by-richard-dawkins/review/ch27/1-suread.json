@@ -1,0 +1,55 @@
+{
+  "book": "42-tales-from-life-by-richard-dawkins",
+  "chapter": "ch27",
+  "text": "text/ch27_26_the_old_oak_tree_s_tale.txt",
+  "facts": [
+    {
+      "fact": "恩斯特·海克尔（Ernst Haeckel）最早把整个生命的谱系画成分枝树，并多次重绘；其中一类插图把树画成虬曲的橡树，用横线表示从矿物、单细胞动物、无脊椎动物、脊椎动物到哺乳动物、人类居顶端的“阶梯”。",
+      "anchor": "Ernst Haeckel was, I think, the first to draw the pedigree of the whole of life as a branching tree, and he redrew his tree many times.",
+      "start": 86,
+      "end": 221
+    },
+    {
+      "fact": "韦氏词典把 sub-primate 定义为“非灵长类的哺乳动物”，而《牛津英语词典》根本不承认 sub-primate 这个词存在。",
+      "anchor": "the Oxford English Dictionary doesn’t acknowledge the existence of “sub-primate",
+      "start": 1314,
+      "end": 1393
+    },
+    {
+      "fact": "人与肺鱼最近的共同祖先生活在泥盆纪；晚泥盆世的提塔利克鱼（Tiktaalik）即便不是人类直系祖先也与之相近，但它远更像肺鱼而不像人，因此肺鱼比人更“原始”。",
+      "anchor": "The most recent shared ancestor of a human and a lungfish lived in the Devonian period.",
+      "start": 3269,
+      "end": 3356
+    },
+    {
+      "fact": "以“同等详细程度写成的书有多长”衡量复杂性：bongololo（蜈蚣类）节数更多但大多彼此相同，龙虾只有二十一节却几乎节节不同，所以龙虾的“书”明显更长，龙虾更复杂。",
+      "anchor": "Therefore, although the lobster has only twenty-one segments, the book of the lobster will be significantly longer than the book of the bongololo.",
+      "start": 6306,
+      "end": 6452
+    },
+    {
+      "fact": "马的脚比人的脚简单，但人的脚反而更“原始”：人保留了祖先的五趾，马则只剩中趾，因此马更不原始、更高度演化。",
+      "anchor": "A horse’s foot is simpler than a human foot, but the human foot is more primitive.",
+      "start": 7140,
+      "end": 7222
+    },
+    {
+      "fact": "一米宽的海绵长 1 毫米要五年，按此速率长到一米需五千年；作者提醒生长速率未必恒定，故只应说“很久”而非确指五千年。",
+      "anchor": "A metre-wide sponge takes five years to grow 1 millimetre.",
+      "start": 10553,
+      "end": 10611
+    },
+    {
+      "fact": "1907 年美国生物学家 Henry Van Peters Wilson 把海绵强行压过丝制细筛，海绵化为一片分离细胞的浑浊液；这些细胞先聚成小团、再成大团，最终重组为一群可存活的海绵。",
+      "anchor": "In 1907, an American biologist called Henry Van Peters Wilson forcibly pushed a sponge through a fine sieve made of silk.",
+      "start": 11084,
+      "end": 11205
+    },
+    {
+      "fact": "作者设想用时间机器让祖先野兔对上现代猞猁，猞猁轻松获胜；反过来现代野兔也能毫无问题地跑赢祖先猞猁（双方在军备竞赛中实际效率不变，即红皇后效应）。",
+      "anchor": "if, with a time machine, you could pit an ancestral hare against a modern lynx, the lynx would win easily. And a modern hare could outrun an ancestral lynx, no problem.",
+      "start": 13049,
+      "end": 13217
+    }
+  ]
+}

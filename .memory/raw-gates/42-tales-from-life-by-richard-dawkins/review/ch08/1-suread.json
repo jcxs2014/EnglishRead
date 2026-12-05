@@ -1,0 +1,55 @@
+{
+ "book": "42-tales-from-life-by-richard-dawkins",
+ "chapter": "ch08",
+ "text": "text/ch08_7_the_radiolarian_s_tale.txt",
+ "facts": [
+  {
+   "fact": "放射虫是单细胞、变形虫状的生物，直径不超过 2 毫米，会长出通常由二氧化硅构成的骨骼。",
+   "anchor": "no more than 2 millimetres across",
+   "start": 443,
+   "end": 476
+  },
+  {
+   "fact": "放射虫生活在海洋上层的浮游生物中，用细长的伪足捕捉更小的猎物；每根伪足都由一根硅质刺撑住。",
+   "anchor": "Each pseudopodium is stiffened by a silica spike",
+   "start": 938,
+   "end": 986
+  },
+  {
+   "fact": "达尔西·汤普森（D’Arcy Thompson）名作《论生长与形态》的卷首插图是一颗卵石落进牛奶溅起水花的照片，他被这个形状联想到海葵。",
+   "anchor": "a photograph of the splash when a pebble is dropped into milk",
+   "start": 1899,
+   "end": 1960
+  },
+  {
+   "fact": "三个大小相同的肥皂泡相接时，泡与泡之间的平面彼此成 120° 角。",
+   "anchor": "set at an angle of 120° to each other",
+   "start": 4139,
+   "end": 4176
+  },
+  {
+   "fact": "足球表面的单元由六边形与五边形混排，纯碳分子 Carbon60（巴基球）的原子排布与足球完全一样。",
+   "anchor": "Buckyballs are remarkable molecules of pure carbon, Carbon60",
+   "start": 5261,
+   "end": 5321
+  },
+  {
+   "fact": "汤普森用肥皂泡做实验——先在四面体框架里吹出一个泡，再在泡中吹泡——得到的形状对应一种名叫 Callimitra agnesae 的化石放射虫，作者判他“比赛与盘”都赢。",
+   "anchor": "a fossil radiolarian called Callimitra agnesae",
+   "start": 7030,
+   "end": 7076
+  },
+  {
+   "fact": "1860 年，海克尔写信给他的未婚妻 Anna Sethe，声称自己在一天之内就发现了不下十二个新物种。",
+   "anchor": "an 1860 letter from Ernst Haeckel to his fiancée Anna Sethe",
+   "start": 10760,
+   "end": 10819
+  },
+  {
+   "fact": "罗杰·安德森 1983 年关于放射虫的专著说，海克尔命名了不下 3,508 个新种，总共描述了 4,318 个种。",
+   "anchor": "Haeckel identified no less than 3,508 new species",
+   "start": 11916,
+   "end": 11965
+  }
+ ]
+}

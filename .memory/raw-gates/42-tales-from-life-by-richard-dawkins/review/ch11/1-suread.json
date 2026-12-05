@@ -1,0 +1,55 @@
+{
+ "book": "42-tales-from-life-by-richard-dawkins",
+ "chapter": "ch11",
+ "text": "text/ch11_10_the_trilobite_s_tale.txt",
+ "facts": [
+  {
+   "fact": "Haeckel 把自己画的插图题名为 Aspidonia（他自己的生造词），该词今天已不再使用，也不再被视为动物学上独立的类群。",
+   "anchor": "Haeckel’s illustration is labelled Aspidonia, his own coining. It’s not a word in current usage, and is no longer rated as a zoologically distinct category.",
+   "start": 61,
+   "end": 217
+  },
+  {
+   "fact": "图中大多数动物是三叶虫，曾在海中数量极多，如今已灭绝。",
+   "anchor": "Most of the animals in the picture are trilobites, once hugely numerous in the sea, now extinct.",
+   "start": 218,
+   "end": 314
+  },
+  {
+   "fact": "Haeckel 把 Limulus（现存的马蹄蟹）画进图中，它已不再被视为幸存的三叶虫，而与蜘蛛有远亲关系。",
+   "anchor": "Haeckel included Limulus, the still living horseshoe",
+   "start": 315,
+   "end": 367
+  },
+  {
+   "fact": "插图中上中与下中是两只广翅鲎（巨型海蝎），最大者体长达到 2.5 米。",
+   "anchor": "The largest of them reached 2.5 metres in length",
+   "start": 688,
+   "end": 736
+  },
+  {
+   "fact": "广翅鲎与三叶虫在二叠纪末的“大死亡”中一同灭绝，那次灭绝让位给恐龙时代。",
+   "anchor": "They went extinct at the end of the Permian period, along with the trilobites and the great majority of all animal species",
+   "start": 844,
+   "end": 966
+  },
+  {
+   "fact": "恐龙时代末的较小灾难发生在 2 亿年之后，由一颗巨型小行星撞击造成；而大死亡的成因无人敢断言。",
+   "anchor": "unlike the lesser catastrophe at the end of the dinosaur era, 200 million years later, which was caused by the impact of a giant asteroid",
+   "start": 1105,
+   "end": 1242
+  },
+  {
+   "fact": "环节动物的体节沿体长通常大小相同，而三叶虫头部之后的体节常呈明显的尺寸梯度，越往后越小。",
+   "anchor": "In trilobites the segments behind the head are in most respects similar to each other but there’s often a distinct size gradient as you move backwards down the animal.",
+   "start": 1514,
+   "end": 1681
+  },
+  {
+   "fact": "最后一批三叶虫在四分之一亿年前化为石头，因此上述渐变假说无法通过实验检验。",
+   "anchor": "we can’t test it because the last of the trilobites turned to stone a quarter of a billion years ago",
+   "start": 2112,
+   "end": 2212
+  }
+ ]
+}

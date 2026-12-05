@@ -1,0 +1,369 @@
+{
+  "chapter": 29,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/ch29 the desmids tale.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/text/ch29_28_the_desmid_s_tale.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "Desmids do reproduce sexually, but they don’t have males or females. Like us, they produce gametes that unite (“conjugat",
+          "ok": true,
+          "pos": 188
+        }
+      ],
+      "words": 55
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "Sex where the two gametes are the same size is called isogamy. The more common kind of sex, where there are males and fe",
+          "ok": true,
+          "pos": 518
+        }
+      ],
+      "words": 56
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "Isogamy, where there is no systematic difference in gamete size, tends to evolve to anisogamy. I say “tends to” because ",
+          "ok": true,
+          "pos": 1139
+        }
+      ],
+      "words": 37
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "In isogamy, which seems like a fairer system, the costs are shared equally by the two parents. Each parent has to contri",
+          "ok": true,
+          "pos": 1850
+        }
+      ],
+      "words": 52
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "The volume of a zygote is the sum of the contributions of the two parents. If two V gametes mate, the zygote will have a",
+          "ok": true,
+          "pos": 2934
+        }
+      ],
+      "words": 50
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "So you can see that minimal success is achieved by middle-sized gametes, maximum success by both very large and very sma",
+          "ok": true,
+          "pos": 6630
+        }
+      ],
+      "words": 47
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "It follows from PBS that anisogamy is expected in multicellular organisms more than in unicellular ones. This is because",
+          "ok": true,
+          "pos": 7158
+        }
+      ],
+      "words": 45
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "If one parent is more likely than the other to spend time or resources on feeding and caring for the young, it is the mo",
+          "ok": true,
+          "pos": 9339
+        }
+      ],
+      "words": 68
+    },
+    {
+      "block": "原句9",
+      "no": 9,
+      "segments": [
+        {
+          "text": "Of the fortyeight males invited to go to bed with females, 75 per cent answered yes in Experiment 1, 69 per cent in Expe",
+          "ok": true,
+          "pos": 12016
+        }
+      ],
+      "words": 53
+    },
+    {
+      "block": "原句10",
+      "no": 10,
+      "segments": [
+        {
+          "text": "It is a striking thought that so much drama should grow out of two unequally sized cells, and that it all began with not",
+          "ok": true,
+          "pos": 12950
+        }
+      ],
+      "words": 48
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 77,
+        "关键词": 0,
+        "为什么这样写": 69,
+        "句子结构": 49,
+        "表达方式": 53
+      },
+      "cjk_ratio": {
+        "中文理解": 0.86,
+        "关键词": 0.0,
+        "为什么这样写": 0.62,
+        "句子结构": 0.33,
+        "表达方式": 0.44
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 67,
+        "关键词": 0,
+        "为什么这样写": 71,
+        "句子结构": 35,
+        "表达方式": 39
+      },
+      "cjk_ratio": {
+        "中文理解": 0.68,
+        "关键词": 0.0,
+        "为什么这样写": 0.85,
+        "句子结构": 0.36,
+        "表达方式": 0.43
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 60,
+        "关键词": 0,
+        "为什么这样写": 73,
+        "句子结构": 33,
+        "表达方式": 36
+      },
+      "cjk_ratio": {
+        "中文理解": 0.85,
+        "关键词": 0.0,
+        "为什么这样写": 0.86,
+        "句子结构": 0.32,
+        "表达方式": 0.33
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 58,
+        "关键词": 0,
+        "为什么这样写": 88,
+        "句子结构": 35,
+        "表达方式": 44
+      },
+      "cjk_ratio": {
+        "中文理解": 0.77,
+        "关键词": 0.0,
+        "为什么这样写": 0.88,
+        "句子结构": 0.2,
+        "表达方式": 0.41
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 52,
+        "关键词": 0,
+        "为什么这样写": 65,
+        "句子结构": 31,
+        "表达方式": 34
+      },
+      "cjk_ratio": {
+        "中文理解": 0.81,
+        "关键词": 0.0,
+        "为什么这样写": 0.73,
+        "句子结构": 0.24,
+        "表达方式": 0.44
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 62,
+        "关键词": 0,
+        "为什么这样写": 72,
+        "句子结构": 29,
+        "表达方式": 37
+      },
+      "cjk_ratio": {
+        "中文理解": 0.9,
+        "关键词": 0.0,
+        "为什么这样写": 0.86,
+        "句子结构": 0.19,
+        "表达方式": 0.28
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 64,
+        "关键词": 0,
+        "为什么这样写": 76,
+        "句子结构": 27,
+        "表达方式": 41
+      },
+      "cjk_ratio": {
+        "中文理解": 0.9,
+        "关键词": 0.0,
+        "为什么这样写": 0.85,
+        "句子结构": 0.27,
+        "表达方式": 0.38
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 97,
+        "关键词": 0,
+        "为什么这样写": 89,
+        "句子结构": 41,
+        "表达方式": 43
+      },
+      "cjk_ratio": {
+        "中文理解": 0.89,
+        "关键词": 0.0,
+        "为什么这样写": 0.78,
+        "句子结构": 0.29,
+        "表达方式": 0.36
+      }
+    },
+    {
+      "block": "原句9",
+      "cjk": {
+        "中文理解": 43,
+        "关键词": 0,
+        "为什么这样写": 66,
+        "句子结构": 37,
+        "表达方式": 38
+      },
+      "cjk_ratio": {
+        "中文理解": 0.64,
+        "关键词": 0.0,
+        "为什么这样写": 0.86,
+        "句子结构": 0.35,
+        "表达方式": 0.38
+      }
+    },
+    {
+      "block": "原句10",
+      "cjk": {
+        "中文理解": 66,
+        "关键词": 0,
+        "为什么这样写": 95,
+        "句子结构": 33,
+        "表达方式": 48
+      },
+      "cjk_ratio": {
+        "中文理解": 0.84,
+        "关键词": 0.0,
+        "为什么这样写": 0.86,
+        "句子结构": 0.24,
+        "表达方式": 0.42
+      }
+    }
+  ],
+  "form": {
+    "h1": "28. The Desmid’s Tale",
+    "h1_shape_ok": true,
+    "nav_count": 0,
+    "nav_count_ok": true,
+    "nav_counts": [
+      0
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "句子结构",
+      "表达方式"
+    ],
+    "blocks": 10,
+    "block_median": 8,
+    "block_range": [
+      4,
+      15
+    ],
+    "profile": "non-fiction",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "句子结构",
+      "表达方式"
+    ],
+    "profile_optional": [],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 10,
+    "quote_long": 0,
+    "segments": 10,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 2265,
+    "block_target": [
+      4,
+      7
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 44 章中位 8、最高 15（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

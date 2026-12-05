@@ -1,0 +1,55 @@
+{
+  "book": "42-tales-from-life-by-richard-dawkins",
+  "chapter": "ch44",
+  "text": "text/ch44_epilogue.txt",
+  "facts": [
+    {
+      "fact": "达尔金斯从海克尔的《Art Forms in Nature》图集中挑出 42 幅画，并说明这次挑选并非随机，而是选了自己有话可说的生物。",
+      "anchor": "My selection of 42 from Haeckel’s gallery is not random.",
+      "start": 586,
+      "end": 642
+    },
+    {
+      "fact": "达尔金斯指出《蠕虫的故事》《三叶虫的故事》《十足类动物的故事》三篇构成一个前后相承的序列。",
+      "anchor": "The Worm’s, Trilobite’s and Decapod’s Tales form a sequence.",
+      "start": 797,
+      "end": 857
+    },
+    {
+      "fact": "达尔金斯以猪笼草为例，说它们为了在主餐（阳光与二氧化碳）之外再弄到一份氮和磷的\"配菜\"费尽心机。",
+      "anchor": "the lengths to which pitcher plants go to secure a side dish of nitrogen and phosphorus",
+      "start": 1295,
+      "end": 1382
+    },
+    {
+      "fact": "达尔金斯引述朋友卡罗琳·波尔科的说法，称土星 274 颗卫星中第六大的恩克拉多斯是太阳系内最可能存在生命的候选地。",
+      "anchor": "Enceladus, sixth largest of Saturn’s 274 moons, is the best candidate according to my friend Carolyn Porco",
+      "start": 3054,
+      "end": 3160
+    },
+    {
+      "fact": "诺贝尔化学奖得主哈里·克罗托在去世前不久向达尔金斯论证：只有碳原子能联手组装生命所需的大而复杂的分子。",
+      "anchor": "the Nobel-prizewinning chemist Harry Kroto shortly before his death",
+      "start": 3915,
+      "end": 3982
+    },
+    {
+      "fact": "达尔金斯举例说，蝙蝠在夜间、河豚在浑水中、抹香鲸在黑暗深海、油鸱在洞穴里，都使用回声定位。",
+      "anchor": "bats use echolocation at night. River dolphins use it in murky water. Sperm whales use it in the dark depths. Oilbirds use it in caves.",
+      "start": 6601,
+      "end": 6736
+    },
+    {
+      "fact": "达尔金斯引《Eyes to See》作者迈克尔·兰德的说法，称物理学只允许九种造眼方案，而动物界已把九种全发明出来了。",
+      "anchor": "Michael Land, author of Eyes to See, puts it at nine",
+      "start": 7133,
+      "end": 7185
+    },
+    {
+      "fact": "达尔金斯说地衣已经是自己喜爱的科幻作家约翰·温德姆一部小说的主题。",
+      "anchor": "lichens already are the subject of a novel by one of my favourite science-fiction authors, John Wyndham",
+      "start": 8029,
+      "end": 8132
+    }
+  ]
+}

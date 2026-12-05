@@ -1,0 +1,55 @@
+{
+  "book": "42-tales-from-life-by-richard-dawkins",
+  "chapter": "ch07",
+  "text": "text/ch07_6_the_foram_s_tale.txt",
+  "facts": [
+    {
+      "fact": "道金斯为了亲眼看有孔虫标本，走到牛津大学自然历史博物馆求看藏品，拿到一罐标注来自「Dog's Bay」的沙子。",
+      "anchor": "I walked to the Oxford University Museum of Natural History and asked to see their specimens.",
+      "start": 186,
+      "end": 279
+    },
+    {
+      "fact": "爱尔兰植物学家兼游记作家 Robert Lloyd Praeger 的《The Way that I Went》初版于 1937 年。",
+      "anchor": "first published in 1937 by the Irish botanist and travel writer Robert Lloyd Praeger",
+      "start": 580,
+      "end": 664
+    },
+    {
+      "fact": "Praeger 引述说 Dog's Bay 的沙几乎全由有孔虫壳体构成，当地已发现不少于 124 个种和变种。",
+      "anchor": "no less than 124 species and varieties have been found here",
+      "start": 905,
+      "end": 964
+    },
+    {
+      "fact": "2024 年 7 月一个狂风大作的康尼马拉日子，道金斯在 Dog's Bay 海滩各处采集沙样装罐带回牛津。",
+      "anchor": "On a wild, windy Connemara day in July 2024, I collected sand samples from various parts of the beach at Dog’s Bay",
+      "start": 1774,
+      "end": 1888
+    },
+    {
+      "fact": "书中说有孔虫现存至少 6,000 种，已描述的化石种约 40,000 个。",
+      "anchor": "There are thought to be at least 6,000 species of extant forams",
+      "start": 4461,
+      "end": 4524
+    },
+    {
+      "fact": "白垩纪约为 1.45 亿至 6600 万年前，下分十二个阶。",
+      "anchor": "runs approximately from 145 million to 66 million years ago",
+      "start": 5050,
+      "end": 5109
+    },
+    {
+      "fact": "若钻井岩层富含 Ticinella primula，则判定为早阿尔布期，约 1.11 亿至 1.06 亿年前。",
+      "anchor": "If the rock you are drilling through is rich in Ticinella primula, you know you are in the early Albian, somewhere between 111 million and 106 million years ago.",
+      "start": 5901,
+      "end": 6062
+    },
+    {
+      "fact": "Whiteinella archaeocretacea 作为指示种横跨森诺曼期与土仑期之分界，土仑期约始于 9390 万年前。",
+      "anchor": "Whiteinella archaeocretacea bridges the divide between the Cenomanian and its successor, the Turonian, which begins at about 93.9 million years ago.",
+      "start": 6887,
+      "end": 7035
+    }
+  ]
+}

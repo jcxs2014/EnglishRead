@@ -1,0 +1,55 @@
+{
+  "book": "42-tales-from-life-by-richard-dawkins",
+  "chapter": "ch35",
+  "text": "text/ch35_34_the_orchid_s_tale.txt",
+  "facts": [
+    {
+      "fact": "一株黑麦的根系（含共生菌根）表面积被计算为 400 平方米，比一个网球场还大。",
+      "anchor": "has been calculated as 400 square metres, or more than a tennis court",
+      "start": 942,
+      "end": 1011
+    },
+    {
+      "fact": "进化军备竞赛的结果是猎豹最高时速达 70 英里，羚羊跑得几乎一样快，边跑边闪躲。",
+      "anchor": "culminating in cheetahs with a top speed of 70 mph and antelopes nearly as fleet of foot",
+      "start": 2903,
+      "end": 2991
+    },
+    {
+      "fact": "兰花科被确认的物种超过 30,000 种，达尔文为此专门写了一本书。",
+      "anchor": "More than 30,000 species are recognized.",
+      "start": 11862,
+      "end": 11902
+    },
+    {
+      "fact": "大约三分之一的兰花物种被认为是行骗者，而已知的欺骗性植物中很大一部分是兰花。",
+      "anchor": "Roughly a third of orchid species are thought to be deceivers",
+      "start": 13398,
+      "end": 13459
+    },
+    {
+      "fact": "Ophrys speculum 由一种深色独居蜂 Dasycolia ciliata 授粉，外形也与这种蜂相似。",
+      "anchor": "Ophrys speculum is pollinated by, and resembles, a particular species of dark-coloured solitary wasps, Dasycolia ciliata",
+      "start": 14078,
+      "end": 14198
+    },
+    {
+      "fact": "euglossine（兰花蜂）有 200 多个物种，雄蜂靠兰花制造或提供原料来配制求偶香水。",
+      "anchor": "euglossine bees, of which there are more than 200 species",
+      "start": 19742,
+      "end": 19799
+    },
+    {
+      "fact": "锤兰属 Drakaea 共有十个物种，每一种都由 Zaspilothynnus 属中自己特定的独居蜂授粉。",
+      "anchor": "There are ten species of hammer orchid, each pollinated by its own particular species of solitary wasps belonging to the genus Zaspilothynnus",
+      "start": 25219,
+      "end": 25360
+    },
+    {
+      "fact": "1862 年，园艺家、地主兼兰花收藏家 James Bateman 给达尔文寄了一箱兰花，其中有马达加斯加的彗星兰 Angraecum sesquipedale。",
+      "anchor": "In 1862, the horticulturalist, landowner and orchid collector James Bateman sent Charles Darwin a box of orchids",
+      "start": 27405,
+      "end": 27517
+    }
+  ]
+}

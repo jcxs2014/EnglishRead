@@ -1,0 +1,55 @@
+{
+  "book": "42-tales-from-life-by-richard-dawkins",
+  "chapter": "ch24",
+  "text": "text/ch24_23_the_slime_mould_s_tale.txt",
+  "facts": [
+    {
+      "fact": "海克尔把黏菌归为原生动物（protozoa），即与动物相近的单细胞生物；后世作者先归为真菌，现代作者则将其归为阿米巴类。",
+      "anchor": "Haeckel regarded them as protozoa",
+      "start": 380,
+      "end": 413
+    },
+    {
+      "fact": "细胞黏菌（网柱菌类）的阿米巴在土壤中觅食细菌，食物短缺时单个阿米巴分泌环磷酸腺苷（cAMP）吸引同类向源头聚集。",
+      "anchor": "An individual amoeba secretes an attractive chemical, usually cyclic adenosine monophosphate (cAMP)",
+      "start": 1987,
+      "end": 2086
+    },
+    {
+      "fact": "无细胞黏菌的巨大原质团（plasmodium）推进速度比单个小阿米巴快，记录到的速度为每小时1至5厘米。",
+      "anchor": "Speeds of between 1 and 5 centimetres per hour have been recorded",
+      "start": 4907,
+      "end": 4972
+    },
+    {
+      "fact": "原质团原本是相同细胞核的克隆，但若在若干关键遗传位点上相容，两个原质团可以融合成一个嵌合体（chimera）。",
+      "anchor": "the two are capable of merging to form a chimera",
+      "start": 5304,
+      "end": 5352
+    },
+    {
+      "fact": "日本研究者在琼脂迷宫里把切碎的原质团小块播下，稍后在两处投下食物，原质团找到两处食物并大体放弃了死胡同。",
+      "anchor": "the experimenters plonked food down in two places",
+      "start": 7923,
+      "end": 7972
+    },
+    {
+      "fact": "研究者以东京为中心，在周边三十六个卫星城镇各放一块食物，黏菌长出的主干脉络与人类规划者苦心设计的铁路网相似。",
+      "anchor": "thirty-six towns in the vicinity of Tokyo",
+      "start": 10234,
+      "end": 10275
+    },
+    {
+      "fact": "旅行商问题中，城市数增至十二个时可选路线约两千万条，而黏菌以先铺满再收缩的方式，搜索时间接近城市数的简单函数而非指数函数。",
+      "anchor": "With twelve cities the number of alternative routes is about 20 million",
+      "start": 11528,
+      "end": 11599
+    },
+    {
+      "fact": "在U形陷阱实验中，实验者用黏液涂满琼脂，黏菌逃脱陷阱所需时间变长，因为额外黏液给了它们“你来过这里”的假信息。",
+      "anchor": "The experimenters smothered the agar with slime",
+      "start": 9722,
+      "end": 9769
+    }
+  ]
+}

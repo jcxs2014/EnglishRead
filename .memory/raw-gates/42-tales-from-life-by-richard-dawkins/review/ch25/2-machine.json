@@ -1,0 +1,514 @@
+{
+  "chapter": 25,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/ch25 the brachiopods tale.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/text/ch25_24_the_brachiopod_s_tale.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "Look at the beautiful cockle shell below, taken from Haeckel’s picture. Do you see anything wrong with it? It’s too symm",
+          "ok": true,
+          "pos": 58
+        }
+      ],
+      "words": 34
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "Lingula looks like a mussel. Once again the resemblance is purely superficial. What Lingula really resembles is Lingulel",
+          "ok": true,
+          "pos": 1639
+        }
+      ],
+      "words": 44
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "In a major advance since Darwin’s time, knowing the half-life of radioactive isotopes means we can now accurately date f",
+          "ok": true,
+          "pos": 4726
+        }
+      ],
+      "words": 68
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "It’s entirely plausible that their pre-Cambrian ancestors had no hard skeleton – hence no fossils. That compels a rephra",
+          "ok": true,
+          "pos": 6438
+        }
+      ],
+      "words": 45
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "First, “around the same time” does include the word “around”, and that particular “around” was smeared over some 20 mill",
+          "ok": true,
+          "pos": 6713
+        }
+      ],
+      "words": 49
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "By measuring the chemical properties of rocks, geologists are able to estimate the oxygen abundance when the rocks were ",
+          "ok": true,
+          "pos": 7917
+        }
+      ],
+      "words": 53
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "Calcium plays a big part in hardening skeletons. It’s hard to be a predator if you don’t have hard parts. And a hard she",
+          "ok": true,
+          "pos": 8371
+        }
+      ],
+      "words": 34
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "What exactly is an evolutionary arms race? When a lynx chases a hare, it’s simply a race, a race run on a timescale of s",
+          "ok": true,
+          "pos": 9007
+        }
+      ],
+      "words": 55
+    },
+    {
+      "block": "原句9",
+      "no": 9,
+      "segments": [
+        {
+          "text": "But now I want to turn to an amusing major misunderstanding ignited by the poetic notion of an evolutionary “explosion”.",
+          "ok": true,
+          "pos": 13152
+        }
+      ],
+      "words": 60
+    },
+    {
+      "block": "原句10",
+      "no": 10,
+      "segments": [
+        {
+          "text": "“Top down” can only mean that the higher categories “sprang forth” in the sense of suddenly inventing new phyla, without",
+          "ok": true,
+          "pos": 15634
+        }
+      ],
+      "words": 38
+    },
+    {
+      "block": "原句11",
+      "no": 11,
+      "segments": [
+        {
+          "text": "The source is easy to guess, and indeed Kauffman spells it out: “In his book about the Cambrian explosion, Wonderful Lif",
+          "ok": true,
+          "pos": 15878
+        }
+      ],
+      "words": 42
+    },
+    {
+      "block": "原句12",
+      "no": 12,
+      "segments": [
+        {
+          "text": "As I have put it before, animals capable of living can be seen as widely spaced islands set in a multi-dimensional space",
+          "ok": true,
+          "pos": 19364
+        }
+      ],
+      "words": 54
+    },
+    {
+      "block": "原句13",
+      "no": 13,
+      "segments": [
+        {
+          "text": "Using his famous analogy of the microscope, RA Fisher demonstrated that as mutations get smaller and smaller, they conve",
+          "ok": true,
+          "pos": 20684
+        }
+      ],
+      "words": 63
+    },
+    {
+      "block": "原句14",
+      "no": 14,
+      "segments": [
+        {
+          "text": "He is actually saying that a couple of parents, belonging to one phylum, mated and gave birth to a child of a different ",
+          "ok": true,
+          "pos": 26197
+        }
+      ],
+      "words": 55
+    },
+    {
+      "block": "原句15",
+      "no": 15,
+      "segments": [
+        {
+          "text": "The late Daniel Dennett told me of a conversation with a fellow American philosopher who thought Wonderful Life was sayi",
+          "ok": true,
+          "pos": 26841
+        }
+      ],
+      "words": 58
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 58,
+        "关键词": 0,
+        "为什么这样写": 80,
+        "句子结构": 57,
+        "表达方式": 36
+      },
+      "cjk_ratio": {
+        "中文理解": 0.76,
+        "关键词": 0.0,
+        "为什么这样写": 0.82,
+        "句子结构": 0.6,
+        "表达方式": 0.4
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 63,
+        "关键词": 0,
+        "为什么这样写": 72,
+        "句子结构": 44,
+        "表达方式": 47
+      },
+      "cjk_ratio": {
+        "中文理解": 0.63,
+        "关键词": 0.0,
+        "为什么这样写": 0.67,
+        "句子结构": 0.36,
+        "表达方式": 0.41
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 94,
+        "关键词": 0,
+        "为什么这样写": 66,
+        "句子结构": 44,
+        "表达方式": 33
+      },
+      "cjk_ratio": {
+        "中文理解": 0.86,
+        "关键词": 0.0,
+        "为什么这样写": 0.77,
+        "句子结构": 0.31,
+        "表达方式": 0.35
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 83,
+        "关键词": 0,
+        "为什么这样写": 77,
+        "句子结构": 37,
+        "表达方式": 26
+      },
+      "cjk_ratio": {
+        "中文理解": 0.91,
+        "关键词": 0.0,
+        "为什么这样写": 0.82,
+        "句子结构": 0.35,
+        "表达方式": 0.35
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 69,
+        "关键词": 0,
+        "为什么这样写": 80,
+        "句子结构": 46,
+        "表达方式": 28
+      },
+      "cjk_ratio": {
+        "中文理解": 0.82,
+        "关键词": 0.0,
+        "为什么这样写": 0.81,
+        "句子结构": 0.43,
+        "表达方式": 0.31
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 73,
+        "关键词": 0,
+        "为什么这样写": 72,
+        "句子结构": 37,
+        "表达方式": 27
+      },
+      "cjk_ratio": {
+        "中文理解": 0.91,
+        "关键词": 0.0,
+        "为什么这样写": 0.8,
+        "句子结构": 0.26,
+        "表达方式": 0.29
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 39,
+        "关键词": 0,
+        "为什么这样写": 62,
+        "句子结构": 33,
+        "表达方式": 35
+      },
+      "cjk_ratio": {
+        "中文理解": 0.83,
+        "关键词": 0.0,
+        "为什么这样写": 0.91,
+        "句子结构": 0.39,
+        "表达方式": 0.41
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 70,
+        "关键词": 0,
+        "为什么这样写": 82,
+        "句子结构": 33,
+        "表达方式": 35
+      },
+      "cjk_ratio": {
+        "中文理解": 0.91,
+        "关键词": 0.0,
+        "为什么这样写": 0.79,
+        "句子结构": 0.25,
+        "表达方式": 0.43
+      }
+    },
+    {
+      "block": "原句9",
+      "cjk": {
+        "中文理解": 94,
+        "关键词": 0,
+        "为什么这样写": 77,
+        "句子结构": 39,
+        "表达方式": 48
+      },
+      "cjk_ratio": {
+        "中文理解": 0.82,
+        "关键词": 0.0,
+        "为什么这样写": 0.72,
+        "句子结构": 0.26,
+        "表达方式": 0.55
+      }
+    },
+    {
+      "block": "原句10",
+      "cjk": {
+        "中文理解": 60,
+        "关键词": 0,
+        "为什么这样写": 71,
+        "句子结构": 34,
+        "表达方式": 31
+      },
+      "cjk_ratio": {
+        "中文理解": 0.83,
+        "关键词": 0.0,
+        "为什么这样写": 0.7,
+        "句子结构": 0.39,
+        "表达方式": 0.44
+      }
+    },
+    {
+      "block": "原句11",
+      "cjk": {
+        "中文理解": 62,
+        "关键词": 0,
+        "为什么这样写": 64,
+        "句子结构": 31,
+        "表达方式": 33
+      },
+      "cjk_ratio": {
+        "中文理解": 0.66,
+        "关键词": 0.0,
+        "为什么这样写": 0.61,
+        "句子结构": 0.25,
+        "表达方式": 0.43
+      }
+    },
+    {
+      "block": "原句12",
+      "cjk": {
+        "中文理解": 98,
+        "关键词": 0,
+        "为什么这样写": 80,
+        "句子结构": 36,
+        "表达方式": 42
+      },
+      "cjk_ratio": {
+        "中文理解": 0.9,
+        "关键词": 0.0,
+        "为什么这样写": 0.89,
+        "句子结构": 0.22,
+        "表达方式": 0.39
+      }
+    },
+    {
+      "block": "原句13",
+      "cjk": {
+        "中文理解": 71,
+        "关键词": 0,
+        "为什么这样写": 74,
+        "句子结构": 36,
+        "表达方式": 39
+      },
+      "cjk_ratio": {
+        "中文理解": 0.72,
+        "关键词": 0.0,
+        "为什么这样写": 0.88,
+        "句子结构": 0.23,
+        "表达方式": 0.41
+      }
+    },
+    {
+      "block": "原句14",
+      "cjk": {
+        "中文理解": 87,
+        "关键词": 0,
+        "为什么这样写": 74,
+        "句子结构": 42,
+        "表达方式": 42
+      },
+      "cjk_ratio": {
+        "中文理解": 0.89,
+        "关键词": 0.0,
+        "为什么这样写": 0.71,
+        "句子结构": 0.27,
+        "表达方式": 0.35
+      }
+    },
+    {
+      "block": "原句15",
+      "cjk": {
+        "中文理解": 81,
+        "关键词": 0,
+        "为什么这样写": 73,
+        "句子结构": 39,
+        "表达方式": 37
+      },
+      "cjk_ratio": {
+        "中文理解": 0.65,
+        "关键词": 0.0,
+        "为什么这样写": 0.73,
+        "句子结构": 0.3,
+        "表达方式": 0.49
+      }
+    }
+  ],
+  "form": {
+    "h1": "24. The Brachiopod’s Tale",
+    "h1_shape_ok": true,
+    "nav_count": 0,
+    "nav_count_ok": true,
+    "nav_counts": [
+      0
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "句子结构",
+      "表达方式"
+    ],
+    "blocks": 15,
+    "block_median": 8,
+    "block_range": [
+      4,
+      15
+    ],
+    "profile": "non-fiction",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "句子结构",
+      "表达方式"
+    ],
+    "profile_optional": [],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 15,
+    "quote_long": 0,
+    "segments": 15,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 4464,
+    "block_target": [
+      8,
+      14
+    ],
+    "block_hint": "块数 15 偏离本书常见区间 4–12（本书 44 章中位 8、最高 15（同类书按本书分布判））"
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 44 章中位 8、最高 15（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

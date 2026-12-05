@@ -1,0 +1,55 @@
+{
+  "book": "42-tales-from-life-by-richard-dawkins",
+  "chapter": "ch04",
+  "text": "text/ch04_3_the_tale_of_darwin_s_pigeons.txt",
+  "facts": [
+    {
+      "fact": "海克尔（Haeckel）在反驳达尔文主义的批评者、德国医学家鲁道夫·菲尔绍（Rudolf Virchow）时，着力使用了达尔文的鸽子。",
+      "anchor": "Haeckel made forceful use of Darwin’s pigeons in replying to a contemporary critic of Darwinism, Rudolf Virchow",
+      "start": 516,
+      "end": 627
+    },
+    {
+      "fact": "菲尔绍虽然不信教，却认为达尔文的进化论尚未得到证明。",
+      "anchor": "Virchow, though not religious, thought that Darwinian evolution was unproven.",
+      "start": 713,
+      "end": 790
+    },
+    {
+      "fact": "达尔文书中那只被当作所有人工选择产物祖先的野岩鸽插图，是用钉子倒挂着展示的。",
+      "anchor": "is hanging upside down from a nail",
+      "start": 2628,
+      "end": 2662
+    },
+    {
+      "fact": "1896 年，CG Hopkins 在伊利诺伊大学农业中心启动了一项已持续 130 年且仍在继续的玉米选择实验。",
+      "anchor": "an experiment lasting 130 years and counting, was begun in 1896 by CG Hopkins at the University of Illinois Agricultural Center",
+      "start": 4102,
+      "end": 4229
+    },
+    {
+      "fact": "研究者每一代都测量玉米籽粒的蛋白质含量，稍后也开始测量油含量，并分高油、低油、高蛋白、低蛋白谱系进行繁育。",
+      "anchor": "they have been measuring the protein content of kernels, and, starting a little later, the oil content",
+      "start": 4398,
+      "end": 4500
+    },
+    {
+      "fact": "书中的图表展示了对油含量进行正向与反向选择的前七十五代。",
+      "anchor": "The graph opposite shows the first seventy-five generations of selection for and against oil.",
+      "start": 4597,
+      "end": 4690
+    },
+    {
+      "fact": "海克尔在 1879 年称，扇尾鸽、翻飞鸽、球胸鸽等家鸽品种都是单一野生岩鸽（Columba livia）的后代。",
+      "anchor": "descendants of a single wild variety, the rock pigeon (Columba livia)",
+      "start": 2341,
+      "end": 2410
+    },
+    {
+      "fact": "达尔文指出扇尾鸽的扇形部分确由尾羽构成，而孔雀的“尾”并非尾羽，而是背部大幅增大的羽毛，因此应称之为“train”。",
+      "anchor": "it’s made from massively enlarged feathers from the bird’s back",
+      "start": 3166,
+      "end": 3229
+    }
+  ]
+}

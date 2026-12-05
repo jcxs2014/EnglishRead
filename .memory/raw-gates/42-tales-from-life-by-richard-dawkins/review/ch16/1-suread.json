@@ -1,0 +1,55 @@
+{
+  "book": "42-tales-from-life-by-richard-dawkins",
+  "chapter": "ch16",
+  "text": "text/ch16_15_the_jellyfish_s_tale.txt",
+  "facts": [
+    {
+      "fact": "水母的触手可长逾30米，创下纪录。",
+      "anchor": "The record is more than 30 metres.",
+      "start": 389,
+      "end": 423
+    },
+    {
+      "fact": "二战期间，海军人员用声纳探测潜艇时首次注意到浮游生物的昼夜垂直迁移。",
+      "anchor": "This was first noticed in the Second World War by naval personnel using sonar to detect submarines.",
+      "start": 1137,
+      "end": 1236
+    },
+    {
+      "fact": "浮游生物形成的巨墙每晚上升、次日早晨下沉，像缓慢呼吸的巨人的横膈膜。",
+      "anchor": "It was a great wall of planktonic organisms, rising and falling like the diaphragm of a slowly breathing giant.",
+      "start": 1387,
+      "end": 1498
+    },
+    {
+      "fact": "“箱水母”长有眼睛，能用来追捕猎物，但它们属于正常水母之外的类群。",
+      "anchor": "even have eyes with which they can pursue prey",
+      "start": 2014,
+      "end": 2060
+    },
+    {
+      "fact": "太平洋岛屿Mercherchar上的盐湖住着2000万只Mastigias属水母。",
+      "anchor": "it’s home to 20 million jellyfish of the genus Mastigias",
+      "start": 2389,
+      "end": 2445
+    },
+    {
+      "fact": "这座湖东西向延伸2.5公里。",
+      "anchor": "The lake stretches 2.5 kilo-metres in an east–west direction.",
+      "start": 2447,
+      "end": 2508
+    },
+    {
+      "fact": "水母每天追随太阳，早晨去湖东端、傍晚去湖西端，因树荫挡光而停在尽头之前。",
+      "anchor": "going to the east end of the lake in the morning, the west end in the evening",
+      "start": 2549,
+      "end": 2626
+    },
+    {
+      "fact": "水母像珊瑚一样带有需要光照的共生绿藻，其日常迁移被推测是为藻类而行。",
+      "anchor": "they have symbiotic green algae that need light",
+      "start": 2739,
+      "end": 2786
+    }
+  ]
+}

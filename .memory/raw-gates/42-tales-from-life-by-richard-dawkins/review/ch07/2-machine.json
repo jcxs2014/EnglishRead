@@ -1,0 +1,258 @@
+{
+  "chapter": 7,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/ch07 the forams tale.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/text/ch07_6_the_foram_s_tale.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "Inspired by Haeckel’s drawing of these exquisite little creatures, I wanted to see foraminiferan shells for myself, so I",
+          "ok": true,
+          "pos": 51
+        }
+      ],
+      "words": 47
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "The sand, excessively white, is in itself remarkable, for it is formed not of quartz grains, as is usual, but of shells ",
+          "ok": true,
+          "pos": 700
+        }
+      ],
+      "words": 54
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "Dog’s Bay was evidently Foraminifera City",
+          "ok": true,
+          "pos": 1623
+        },
+        {
+          "text": "On a wild, windy Connemara day in July 2024, I collected sand samples from various parts of the beach at Dog’s Bay, and ",
+          "ok": true,
+          "pos": 1742
+        }
+      ],
+      "words": 55
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "It is at first sight remarkable if these tiny creatures construct their tests by their own behavioural skills rather tha",
+          "ok": true,
+          "pos": 3074
+        }
+      ],
+      "words": 48
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "There are thought to be at least 6,000 species of extant forams, some living in the plankton, others in the deep sea, bu",
+          "ok": true,
+          "pos": 4401
+        }
+      ],
+      "words": 68
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "If the rock you are drilling through is rich in Ticinella primula, you know you are in the early Albian, somewhere betwe",
+          "ok": true,
+          "pos": 5835
+        }
+      ],
+      "words": 45
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 90,
+        "关键词": 0,
+        "为什么这样写": 77,
+        "句子结构": 44,
+        "表达方式": 55
+      },
+      "cjk_ratio": {
+        "中文理解": 0.77,
+        "关键词": 0.0,
+        "为什么这样写": 0.86,
+        "句子结构": 0.29,
+        "表达方式": 0.43
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 104,
+        "关键词": 0,
+        "为什么这样写": 64,
+        "句子结构": 31,
+        "表达方式": 43
+      },
+      "cjk_ratio": {
+        "中文理解": 0.85,
+        "关键词": 0.0,
+        "为什么这样写": 0.85,
+        "句子结构": 0.17,
+        "表达方式": 0.39
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 102,
+        "关键词": 0,
+        "为什么这样写": 75,
+        "句子结构": 58,
+        "表达方式": 39
+      },
+      "cjk_ratio": {
+        "中文理解": 0.72,
+        "关键词": 0.0,
+        "为什么这样写": 0.66,
+        "句子结构": 0.32,
+        "表达方式": 0.36
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 88,
+        "关键词": 0,
+        "为什么这样写": 74,
+        "句子结构": 44,
+        "表达方式": 48
+      },
+      "cjk_ratio": {
+        "中文理解": 0.77,
+        "关键词": 0.0,
+        "为什么这样写": 0.73,
+        "句子结构": 0.28,
+        "表达方式": 0.35
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 101,
+        "关键词": 0,
+        "为什么这样写": 69,
+        "句子结构": 40,
+        "表达方式": 44
+      },
+      "cjk_ratio": {
+        "中文理解": 0.83,
+        "关键词": 0.0,
+        "为什么这样写": 0.59,
+        "句子结构": 0.21,
+        "表达方式": 0.34
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 62,
+        "关键词": 0,
+        "为什么这样写": 72,
+        "句子结构": 30,
+        "表达方式": 49
+      },
+      "cjk_ratio": {
+        "中文理解": 0.49,
+        "关键词": 0.0,
+        "为什么这样写": 0.71,
+        "句子结构": 0.16,
+        "表达方式": 0.38
+      }
+    }
+  ],
+  "form": {
+    "h1": "06. The Foram’s Tale",
+    "h1_shape_ok": true,
+    "nav_count": 0,
+    "nav_count_ok": true,
+    "nav_counts": [
+      0
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "句子结构",
+      "表达方式"
+    ],
+    "blocks": 6,
+    "block_median": 8,
+    "block_range": [
+      4,
+      15
+    ],
+    "profile": "non-fiction",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "句子结构",
+      "表达方式"
+    ],
+    "profile_optional": [],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 6,
+    "quote_long": 0,
+    "segments": 7,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 1189,
+    "block_target": [
+      2,
+      4
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 44 章中位 9、最高 15（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "book": "42-tales-from-life-by-richard-dawkins",
+  "chapter": "ch09",
+  "text": "text/ch09_8_the_diatom_s_tale.txt",
+  "facts": [
+    {
+      "fact": "硅藻是单细胞生物，与有孔虫和放射虫不同，它们捕捉阳光进行光合作用。",
+      "anchor": "Unlike forams and radiolarians they trap sunlight and photosynthesize.",
+      "start": 157,
+      "end": 227
+    },
+    {
+      "fact": "生物学家用 cladogenesis 指一个谱系分裂成两个分支。",
+      "anchor": "(splitting of a lineage into two branches).",
+      "start": 563,
+      "end": 606
+    },
+    {
+      "fact": "Stephanodiscus yellowstonensis 只分布在黄石湖。",
+      "anchor": "which is confined, as you might guess, to Yellowstone Lake.",
+      "start": 1436,
+      "end": 1495
+    },
+    {
+      "fact": "沿湖底岩芯向上，到约一万年前化石逐渐变为可辨认的 Stephanodiscus yellowstonensis。",
+      "anchor": "until, by 10,000 years ago, they are becoming recognizable as Stephanodiscus yellowstonensis.",
+      "start": 2191,
+      "end": 2284
+    },
+    {
+      "fact": "涡虫纲约有四千个物种，但迄今只找到四块存疑的化石。",
+      "anchor": "but only four dubious fossils have ever been found",
+      "start": 2763,
+      "end": 2813
+    },
+    {
+      "fact": "扁形动物门约有二万五千个物种。",
+      "anchor": "The phylum Platyhelminthes contains about 25,000 species.",
+      "start": 2902,
+      "end": 2959
+    },
+    {
+      "fact": "文中设想：若所有曾生存过的脊椎动物都形成化石，人会陷在齐膝深的化石中。",
+      "anchor": "if all vertebrates that ever lived had fossilized",
+      "start": 3609,
+      "end": 3658
+    },
+    {
+      "fact": "西特韦尔的诗句称每一个活人有上百万死者。",
+      "anchor": "For every man alive there are a million dead,",
+      "start": 3791,
+      "end": 3836
+    }
+  ]
+}

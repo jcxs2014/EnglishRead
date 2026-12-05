@@ -1,0 +1,55 @@
+{
+  "book": "42-tales-from-life-by-richard-dawkins",
+  "chapter": "ch29",
+  "text": "text/ch29_28_the_desmid_s_tale.txt",
+  "facts": [
+    {
+      "fact": "鼓藻能进行有性生殖，但没有雄性也没有雌性，其交配型只分正（plus）与负（minus）两类，两个 plus 或两个 minus 不能交配。",
+      "anchor": "Desmids do reproduce sexually, but they don’t have males or females.",
+      "start": 205,
+      "end": 273
+    },
+    {
+      "fact": "两个 plus 配子不能结合，两个 minus 配子也不能结合，所有交配都发生在 plus 与 minus 之间。",
+      "anchor": "Two pluses can’t mate together, nor can two minuses.",
+      "start": 1063,
+      "end": 1115
+    },
+    {
+      "fact": "Geoffrey Parker（利物浦大学）与两位同事 Robin Baker、Victor Smith 用一个数学经济模型算出同配型为何不稳定，作者合称其为 PBS。",
+      "anchor": "by Geoffrey Parker of the University of Liverpool, and two colleagues, Robin Baker and Victor Smith",
+      "start": 1507,
+      "end": 1606
+    },
+    {
+      "fact": "若幂函数指数 x 超过某阈值（在一套合理假设下约为 1.5），自然选择就变为分裂型选择（disruptive），同时偏爱更大与更小的配子。",
+      "anchor": "If x exceeds a certain threshold (around 1.5 on one reasonable set of assumptions), natural selection becomes disruptive",
+      "start": 6004,
+      "end": 6124
+    },
+    {
+      "fact": "Nancy Knowlton 意识到有一类藻可供检验「多细胞更易出现异配」这一推论，即团藻类（volvocine）谱系。",
+      "anchor": "Nancy Knowlton realized that there is one group of algae in which this could be tested.",
+      "start": 7477,
+      "end": 7564
+    },
+    {
+      "fact": "该谱系从单细胞的衣藻（Chlamydomonas）一直到含数百个细胞的团藻（Volvox）。",
+      "anchor": "which conveniently ranges from unicellular (Chlamydomonas) to many hundreds of cells (Volvox)",
+      "start": 7725,
+      "end": 7818
+    },
+    {
+      "fact": "Russell Clark 与 Elaine Hatfield 的实验雇了 5 名女生和 4 名男生充当「同伙」（confederates）。",
+      "anchor": "Five female and four male students served as confederates.",
+      "start": 11582,
+      "end": 11640
+    },
+    {
+      "fact": "实验 1 中受邀上床的 48 名男性有 75% 答应，实验 2 中为 69%。",
+      "anchor": "Of the fortyeight males invited to go to bed with females, 75 per cent answered yes in Experiment 1, 69 per cent in Experiment 2.",
+      "start": 12101,
+      "end": 12230
+    }
+  ]
+}

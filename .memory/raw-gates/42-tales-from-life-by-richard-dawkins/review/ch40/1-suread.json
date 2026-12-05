@@ -1,0 +1,55 @@
+{
+  "book": "42-tales-from-life-by-richard-dawkins",
+  "chapter": "ch40",
+  "text": "text/ch40_39_the_cowfish_s_tale.txt",
+  "facts": [
+    {
+      "fact": "海克尔图中的牛鱼（cowfish）在真骨鱼类中很特殊：体表覆盖由骨板组成的坚硬箱状甲壳。",
+      "anchor": "The cowfishes of Haeckel’s picture are unusual among teleosts in having hard box-like armour composed of bony plates.",
+      "start": 841,
+      "end": 958
+    },
+    {
+      "fact": "在笛卡尔潜水器实验里，拧紧瓶盖加压，潜水器下沉；松开后它上浮。",
+      "anchor": "Increase the pressure and the diver will descend. Release it, and it will go up.",
+      "start": 1915,
+      "end": 1995
+    },
+    {
+      "fact": "牛鱼属于没有导管的那一大类真骨鱼类，气体必须从血液分泌进鱼鳔，或从鱼鳔重吸收回血液。",
+      "anchor": "Cowfish belong to the far larger group where this duct is absent and gas must be secreted into, or reabsorbed from, the bloodstream.",
+      "start": 2330,
+      "end": 2462
+    },
+    {
+      "fact": "鱼类想上浮时，把气体（主要是氧、二氧化碳和氮）从血液释放进鱼鳔。",
+      "anchor": "Fish release gas (mainly oxygen, carbon dioxide and nitrogen) from the blood into the swim bladder when they want to rise",
+      "start": 2510,
+      "end": 2631
+    },
+    {
+      "fact": "鲨鱼靠富含油脂的低密度肝脏，以及用软骨而非重骨造骨架来避免下沉。",
+      "anchor": "Sharks avoid sinking by means of an oil-rich, low-density liver, and by making their skeleton from cartilage instead of heavy bone.",
+      "start": 2966,
+      "end": 3097
+    },
+    {
+      "fact": "牛鱼的骨板之间有柔性软骨，允许极微小的体积变化。",
+      "anchor": "There is flexible cartilage between the bony plates, and this allows a tiny change.",
+      "start": 4628,
+      "end": 4711
+    },
+    {
+      "fact": "体积只要变化百分之一，就足以显著改变中性浮力点。",
+      "anchor": "A one per cent change in volume is enough to significantly shift the point of neutral buoyancy.",
+      "start": 4786,
+      "end": 4881
+    },
+    {
+      "fact": "乌贼从多孔的“骨”中分泌或抽走气体，从而在不同深度保持中性浮力。",
+      "anchor": "The cuttlefish secretes or withdraws gas from the porous “bone”, enabling it to maintain neutral buoyancy at different depths.",
+      "start": 5519,
+      "end": 5645
+    }
+  ]
+}

@@ -1,0 +1,340 @@
+{
+  "chapter": 12,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/ch12 the decapods tale.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/text/ch12_11_the_decapod_s_tale.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "Look at these mechanical robots, carapaced automata levering their tubular hinged hardware across the sea bed, cranking ",
+          "ok": true,
+          "pos": 51
+        }
+      ],
+      "words": 34
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "The sense in which they are robots is shared with every other animal including ourselves, but their articulated limbs ar",
+          "ok": true,
+          "pos": 282
+        }
+      ],
+      "words": 51
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "As it happens, Haeckel’s decapods are all crabs except for two shrimps. At middle left of his illustration is the banded",
+          "ok": true,
+          "pos": 579
+        }
+      ],
+      "words": 44
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "The five abdominal appendages are called swimmerets, and they do what the name suggests: act as paddles for swimming. Th",
+          "ok": true,
+          "pos": 1479
+        }
+      ],
+      "words": 69
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "The legs of the shrimps clearly resemble each other more than they resemble the swimmerets behind them, but all the appe",
+          "ok": true,
+          "pos": 1928
+        }
+      ],
+      "words": 69
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "While the swimmeret branches are feathery paddles, the legs terminate in little claws. Not so little in the case of the ",
+          "ok": true,
+          "pos": 2349
+        }
+      ],
+      "words": 82
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "If an annelid worm is a train with lots of identical trucks, and a trilobite is a train with progressively shrinking but",
+          "ok": true,
+          "pos": 2818
+        }
+      ],
+      "words": 40
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "Returning to crustaceans, crabs push tagmatization to an extreme. A typical crab looks like one big tagma, the carapace.",
+          "ok": true,
+          "pos": 4508
+        }
+      ],
+      "words": 56
+    },
+    {
+      "block": "原句9",
+      "no": 9,
+      "segments": [
+        {
+          "text": "Modular design has great advantages, but the modules don’t have to be identical. You can keep the benefits of repetition",
+          "ok": true,
+          "pos": 5204
+        }
+      ],
+      "words": 60
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 60,
+        "关键词": 0,
+        "为什么这样写": 91,
+        "句子结构": 46,
+        "表达方式": 46
+      },
+      "cjk_ratio": {
+        "中文理解": 0.91,
+        "关键词": 0.0,
+        "为什么这样写": 0.85,
+        "句子结构": 0.29,
+        "表达方式": 0.33
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 75,
+        "关键词": 0,
+        "为什么这样写": 96,
+        "句子结构": 53,
+        "表达方式": 43
+      },
+      "cjk_ratio": {
+        "中文理解": 0.89,
+        "关键词": 0.0,
+        "为什么这样写": 0.9,
+        "句子结构": 0.44,
+        "表达方式": 0.34
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 56,
+        "关键词": 0,
+        "为什么这样写": 73,
+        "句子结构": 51,
+        "表达方式": 51
+      },
+      "cjk_ratio": {
+        "中文理解": 0.66,
+        "关键词": 0.0,
+        "为什么这样写": 0.74,
+        "句子结构": 0.34,
+        "表达方式": 0.42
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 90,
+        "关键词": 0,
+        "为什么这样写": 89,
+        "句子结构": 31,
+        "表达方式": 51
+      },
+      "cjk_ratio": {
+        "中文理解": 0.78,
+        "关键词": 0.0,
+        "为什么这样写": 0.83,
+        "句子结构": 0.16,
+        "表达方式": 0.42
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 94,
+        "关键词": 0,
+        "为什么这样写": 78,
+        "句子结构": 56,
+        "表达方式": 52
+      },
+      "cjk_ratio": {
+        "中文理解": 0.88,
+        "关键词": 0.0,
+        "为什么这样写": 0.84,
+        "句子结构": 0.32,
+        "表达方式": 0.51
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 108,
+        "关键词": 0,
+        "为什么这样写": 102,
+        "句子结构": 53,
+        "表达方式": 34
+      },
+      "cjk_ratio": {
+        "中文理解": 0.91,
+        "关键词": 0.0,
+        "为什么这样写": 0.85,
+        "句子结构": 0.31,
+        "表达方式": 0.29
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 59,
+        "关键词": 0,
+        "为什么这样写": 86,
+        "句子结构": 44,
+        "表达方式": 44
+      },
+      "cjk_ratio": {
+        "中文理解": 0.94,
+        "关键词": 0.0,
+        "为什么这样写": 0.83,
+        "句子结构": 0.27,
+        "表达方式": 0.35
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 80,
+        "关键词": 0,
+        "为什么这样写": 84,
+        "句子结构": 47,
+        "表达方式": 44
+      },
+      "cjk_ratio": {
+        "中文理解": 0.75,
+        "关键词": 0.0,
+        "为什么这样写": 0.85,
+        "句子结构": 0.26,
+        "表达方式": 0.39
+      }
+    },
+    {
+      "block": "原句9",
+      "cjk": {
+        "中文理解": 92,
+        "关键词": 0,
+        "为什么这样写": 93,
+        "句子结构": 63,
+        "表达方式": 42
+      },
+      "cjk_ratio": {
+        "中文理解": 0.91,
+        "关键词": 0.0,
+        "为什么这样写": 0.85,
+        "句子结构": 0.43,
+        "表达方式": 0.35
+      }
+    }
+  ],
+  "form": {
+    "h1": "11. The Decapod’s Tale",
+    "h1_shape_ok": true,
+    "nav_count": 0,
+    "nav_count_ok": true,
+    "nav_counts": [
+      0
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "句子结构",
+      "表达方式"
+    ],
+    "blocks": 9,
+    "block_median": 8,
+    "block_range": [
+      4,
+      15
+    ],
+    "profile": "non-fiction",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "句子结构",
+      "表达方式"
+    ],
+    "profile_optional": [],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 9,
+    "quote_long": 0,
+    "segments": 9,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 926,
+    "block_target": [
+      2,
+      3
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 44 章中位 8、最高 15（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

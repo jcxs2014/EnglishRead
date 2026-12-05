@@ -1,0 +1,55 @@
+{
+  "book": "42-tales-from-life-by-richard-dawkins",
+  "chapter": "ch06",
+  "text": "text/ch06_5_the_lizard_s_tale.txt",
+  "facts": [
+    {
+      "fact": "科莫多巨蜥能闻到五英里外的血腥味，也能轻易跑赢人（除非那人是博尔特）。",
+      "anchor": "It can smell blood five miles away and can easily outrun you",
+      "start": 500,
+      "end": 560
+    },
+    {
+      "fact": "生物学家布赖恩·古德温（1931–2009）把动物形态比作浴缸排水时形成的漩涡。",
+      "anchor": "Goodwin likened animal form to a whirlpool",
+      "start": 1956,
+      "end": 1998
+    },
+    {
+      "fact": "约翰·梅纳德·史密斯（1920–2004）是古德温在萨塞克斯大学的同事，被视为其功能主义对应者。",
+      "anchor": "John Maynard Smith (1920–2004), could be taken as his functionalist counterpart",
+      "start": 2759,
+      "end": 2838
+    },
+    {
+      "fact": "蚁狮在沙中挖出锥形坑并潜伏在坑底，蚂蚁掉进去后会被其颚抓住。",
+      "anchor": "They lurk in the sand at the bottom of conical pits, which they dig.",
+      "start": 4469,
+      "end": 4537
+    },
+    {
+      "fact": "鸵鸟把这种步态发挥到极致，能达到每小时40英里的速度。",
+      "anchor": "ostriches carry it to the extreme of achieving speeds of 40 mph",
+      "start": 8612,
+      "end": 8675
+    },
+    {
+      "fact": "恐鸟（moa）在被毛利入侵者灭绝时，前肢已退化到字面意义上的无。",
+      "anchor": "tragically eaten to extinction by the Māori invaders of New Zealand",
+      "start": 8960,
+      "end": 9027
+    },
+    {
+      "fact": "鲸豚类尾部改为上下摆动，因而长出了由无骨结缔组织加固的水平尾鳍。",
+      "anchor": "This necessitated the growth of horizontal flukes, stiffened by boneless connective tissue.",
+      "start": 10889,
+      "end": 10980
+    },
+    {
+      "fact": "非洲跳兔既不是有袋类也不是兔类，而是啮齿动物。",
+      "anchor": "They are rodents. They have been known to fool people into thinking they are small kangaroos.",
+      "start": 12621,
+      "end": 12714
+    }
+  ]
+}

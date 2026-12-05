@@ -1,0 +1,55 @@
+{
+ "book": "42-tales-from-life-by-richard-dawkins",
+ "chapter": "ch41",
+ "text": "text/ch41_40_the_barnacle_s_tale.txt",
+ "facts": [
+  {
+   "fact": "达尔文从1846年到1854年共八年主要在做全面的藤壶分类学修订，这八年中任何一年他都可以发表《物种起源》却没有发表。",
+   "anchor": "was what Darwin mostly did from 1846 to 1854, eight years during any one of which he could have published On the Origin of Species but didn’t",
+   "start": 526,
+   "end": 667
+  },
+  {
+   "fact": "1858年达尔文差点被别人抢先，抢先者是AR Wallace。",
+   "anchor": "And in 1858 he very nearly was. By AR Wallace.",
+   "start": 720,
+   "end": 766
+  },
+  {
+   "fact": "分类学之父Linnaeus把藤壶与如今称为软体动物的类群归在一起。",
+   "anchor": "Linnaeus, the father of taxonomy, classified the barnacles with what we now call molluscs",
+   "start": 821,
+   "end": 910
+  },
+  {
+   "fact": "达尔文在1843年、即《物种起源》发表前十六年写道，分类应按生物的实际亲缘关系（共同血统）来分组。",
+   "anchor": "Darwin wrote that in 1843, sixteen years before On the Origin of Species.",
+   "start": 2364,
+   "end": 2437
+  },
+  {
+   "fact": "一位伦敦俱乐部会员被问会怎样整理书籍时，毫不犹豫地吼道“高的放左边，矮的放右边”。",
+   "anchor": "Tallest on the left, shortest on the right",
+   "start": 3470,
+   "end": 3512
+  },
+  {
+   "fact": "藤壶腿上羽毛状的“cirri”（即藤壶拉丁名Cirripedia的由来）像抄网一样不停摆动捕捉猎物。",
+   "anchor": "their feathery extensions or “cirri” (hence the barnacles’ Latin name, Cirripedia)",
+   "start": 4781,
+   "end": 4863
+  },
+  {
+   "fact": "Sacculina寄生在蟹身上，蟹体外只能看到一个球状囊袋，而它身体的主体是伸入蟹内部的分枝根系。",
+   "anchor": "Sacculina parasitizes crabs. All that you see outside the crab is what looks like a bulbous bladder.",
+   "start": 5983,
+   "end": 6083
+  },
+  {
+   "fact": "藤壶雁（Branta leucopsis）的名字来自一个传说，说它们是从鹅颈藤壶中孵出来的。",
+   "anchor": "Barnacle geese (Branta leucopsis) get their name from a version of the legend that they hatched from goose barnacles.",
+   "start": 1421,
+   "end": 1538
+  }
+ ]
+}

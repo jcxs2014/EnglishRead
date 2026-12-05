@@ -1,0 +1,55 @@
+{
+  "book": "42-tales-from-life-by-richard-dawkins",
+  "chapter": "ch17",
+  "text": "text/ch17_16_the_hydroid_s_tale.txt",
+  "facts": [
+    {
+      "fact": "在开头那幅 Haeckel 的 Obelia 插图中，Obelia 的主茎像植物一样摇摆分枝、像植物一样固着，有的枝条末端形似花朵，有的形似种子荚。",
+      "anchor": "Its main stem sways and branches like a plant.",
+      "start": 196,
+      "end": 242
+    },
+    {
+      "fact": "Obelia 像许多刺胞动物一样，其生命周期在无性的水螅型（polyp）阶段与有性的水母型（medusa）阶段之间交替。",
+      "anchor": "has a life cycle that alternates between the asexual polyp stage and the sexual medusa",
+      "start": 562,
+      "end": 648
+    },
+    {
+      "fact": "毛虫会先大部分溶解成一摊原料、再重组为蝴蝶，这属于同一个体的变态（metamorphosis）而非生殖行为。",
+      "anchor": "the caterpillar largely dissolves into a puddle of raw materials before reconstituting itself as a butterfly",
+      "start": 964,
+      "end": 1072
+    },
+    {
+      "fact": "水螅型与水母型是各自独立的个体：水螅型以无性方式生出水母型，水母型则以有性方式生出水螅型。",
+      "anchor": "asexual in the case of polyps giving rise to medusae, whereas a medusa reproduces sexually to give rise to polyps",
+      "start": 1751,
+      "end": 1864
+    },
+    {
+      "fact": "海葵属于水螅型，并且完全没有水母型阶段；而水母类是大型水母型，其水螅型则小而微不足道。",
+      "anchor": "Sea anemones are polyps, and they have no medusae at all.",
+      "start": 2282,
+      "end": 2339
+    },
+    {
+      "fact": "水母产卵、卵发育为幼虫，幼虫沉到底部长成小水螅型；该水螅型像叠戴多顶保龄球帽的板球裁判一样长出一叠微型水母，并依次芽出（这一过程称为 strobilation）。",
+      "anchor": "These are budded off in succession – a process called strobilation",
+      "start": 2826,
+      "end": 2892
+    },
+    {
+      "fact": "Hydra 与多数刺胞动物不同，生活在淡水中，体型像海葵但更小、更细长；图中看似单个 Hydra，其实正在芽出一个终将脱离并固着下来的女儿水螅型。",
+      "anchor": "Hydra, unlike most cnidarians, lives in fresh water.",
+      "start": 3177,
+      "end": 3229
+    },
+    {
+      "fact": "有时 Hydra 会同时长出许多芽，以此配得上它那个神话名字；如果这些芽不脱离，就会形成类似 Obelia 或 Ophiodes 那样的群体，而 Ophiodes 有三条分枝看起来就像 Hydra。",
+      "anchor": "Sometimes a Hydra will justify its mythological name by growing many buds at the same time.",
+      "start": 3508,
+      "end": 3599
+    }
+  ]
+}

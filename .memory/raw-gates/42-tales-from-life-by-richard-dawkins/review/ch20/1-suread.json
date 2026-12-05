@@ -1,0 +1,55 @@
+{
+  "book": "42-tales-from-life-by-richard-dawkins",
+  "chapter": "ch20",
+  "text": "text/ch20_19_the_dinoflagellate_s_tale.txt",
+  "facts": [
+    {
+      "fact": "海克尔图中所绘的甲藻是单细胞、多为海洋的生物，常显著不对称，且同种所有成员以同样的特定方式不对称（即规律的不对称）。",
+      "anchor": "They are single-celled, mostly marine organisms, often strikingly asymmetrical",
+      "start": 382,
+      "end": 460
+    },
+    {
+      "fact": "甲藻有两条鞭毛，都按此前在《领鞭毛虫的故事》里见过的特征性 9+2 结构建造。",
+      "anchor": "Dinoflagellates have two whips, both flagella built to the characteristic 9+2 design",
+      "start": 877,
+      "end": 961
+    },
+    {
+      "fact": "两条鞭毛通常互相垂直，像直升机的双旋翼，两者共同摆动的效果是让身体不停打转，从而螺旋式前进。",
+      "anchor": "the two flagella typically are perpendicular to each other",
+      "start": 1043,
+      "end": 1101
+    },
+    {
+      "fact": "在一个僻静的佛罗里达海滩之夜，一位朋友为作者赤脚在岸上起舞，湿沙上划出快速消退的蓝色光弧，其成因就是甲藻。",
+      "anchor": "a friend danced for me on the shore, her bare feet inscribing graceful arcs of fast-fading blue light",
+      "start": 1437,
+      "end": 1538
+    },
+    {
+      "fact": "甲藻受扰动时（如波浪、划桨或湿滩上的舞步）发出幽蓝的光，并依靠自身固有的化学发光，不借助共生细菌（不同于发光的深海鱼和鱿鱼）。",
+      "anchor": "They give off a ghostly blue light when disturbed",
+      "start": 1700,
+      "end": 1749
+    },
+    {
+      "fact": "约半数甲藻物种是光合作用者，含有多种捕光色素，并非都是叶绿素那样的绿色。",
+      "anchor": "About half of all dinoflagellate species are photosynthesizers",
+      "start": 1982,
+      "end": 2044
+    },
+    {
+      "fact": "臭名昭著的赤潮由大量红色甲藻聚集造成。",
+      "anchor": "The notorious red-tides are caused by vast concentrations of red dinoflagellates",
+      "start": 2275,
+      "end": 2355
+    },
+    {
+      "fact": "进行光合作用的甲藻中，有些以所谓虫黄藻的身份共生，与水母、巨蛤、裸鳃类、海葵以及最著名的珊瑚等伙伴紧密共同生活。",
+      "anchor": "sharing their lives intimately with a variety of partners including jellyfish, giant clams, nudibranchs, sea anemones and, most famously, corals",
+      "start": 2467,
+      "end": 2611
+    }
+  ]
+}

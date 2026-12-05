@@ -1,0 +1,55 @@
+{
+  "book": "42-tales-from-life-by-richard-dawkins",
+  "chapter": "ch00",
+  "text": "text/ch00_prologue.txt",
+  "facts": [
+    {
+      "fact": "作者拥有一本十二世纪的动物寓言集（bestiary）。",
+      "anchor": "A delightful twelfth-century bestiary in my possession includes",
+      "start": 419,
+      "end": 482
+    },
+    {
+      "fact": "该寓言集记载：母狮产下的幼崽是死的，她把它们无生命地放置三天。",
+      "anchor": "she brings them forth dead and lays them up lifeless for three days",
+      "start": 948,
+      "end": 1015
+    },
+    {
+      "fact": "第三天王父前来，向幼崽脸上吹气，使它们复活。",
+      "anchor": "coming on the third day, breathes in their faces and makes them alive",
+      "start": 1038,
+      "end": 1107
+    },
+    {
+      "fact": "Douglas Adams 曾告诉作者，他想回大学学动物学；作者劝阻了他。",
+      "anchor": "he wanted to go back to university to study zoology",
+      "start": 2455,
+      "end": 2506
+    },
+    {
+      "fact": "作者与合著者 Yan Wong 以乔叟式的朝圣方式，向过去逆行。",
+      "anchor": "my co-author Yan Wong and I embarked on a Chaucerian pilgrimage",
+      "start": 2768,
+      "end": 2831
+    },
+    {
+      "fact": "在约 600 万年前的汇合点，黑猩猩和倭黑猩猩的朝圣者最先加入。",
+      "anchor": "around the 6-million-year rendezvous point, were the chimpanzee and bonobo",
+      "start": 3166,
+      "end": 3240
+    },
+    {
+      "fact": "在 800 或 900 万年前，大猩猩的朝圣者加入人类、黑猩猩和倭黑猩猩。",
+      "anchor": "were joined by the gorilla pilgrims",
+      "start": 3341,
+      "end": 3376
+    },
+    {
+      "fact": "本书每篇 Tale 都以激发它的 Haeckel 绘图或绘画开篇。",
+      "anchor": "Each Tale begins with the Haeckel drawing or painting that inspired it",
+      "start": 5827,
+      "end": 5897
+    }
+  ]
+}

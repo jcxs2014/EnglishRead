@@ -1,0 +1,55 @@
+{
+ "book": "42-tales-from-life-by-richard-dawkins",
+ "chapter": "ch26",
+ "text": "text/ch26_25_the_sponge_s_tale.txt",
+ "facts": [
+  {
+   "fact": "诗人柯勒律治（Coleridge）到皇家研究院听科学讲座，以扩充自己的比喻素材。",
+   "anchor": "The poet Coleridge attended science lectures at the Royal Institution to enlarge his stock of metaphors.",
+   "start": 69,
+   "end": 173
+  },
+  {
+   "fact": "海绵没有肠、没有脑、没有神经系统，也没有可辨认的器官。",
+   "anchor": "They have no gut, no brain, no nervous system, no discernible organs.",
+   "start": 1770,
+   "end": 1839
+  },
+  {
+   "fact": "海绵体壁布满许多入水孔（ostia）或称孔（pores），该门因此得名 Porifera（多孔动物门）。",
+   "anchor": "It’s perforated by lots of ostia or pores, hence the name of the phylum, Porifera.",
+   "start": 1891,
+   "end": 1973
+  },
+  {
+   "fact": "Haeckel 所绘的小海绵 Sycurus primitivus 只有 2 到 7 厘米长。",
+   "anchor": "It’s only 2 to 7 centimetres long",
+   "start": 1471,
+   "end": 1504
+  },
+  {
+   "fact": "典型浴用海绵会有成千上万个领细胞腔（choanocyte chambers）。",
+   "anchor": "A typical bath sponge would have thousands of these choanocyte chambers.",
+   "start": 3225,
+   "end": 3297
+  },
+  {
+   "fact": "Haeckel 多次修改该海绵的属名（Sycetta primitiva、Sycettaga primitiva），但种名 primitive 始终保留。",
+   "anchor": "At various times he revised its generic name (Sycetta primitiva, Sycettaga primitiva, and none of his generic names are now current), but the specific name doggedly remains: primitive.",
+   "start": 4192,
+   "end": 4376
+  },
+  {
+   "fact": "玻璃海绵 Euplectella（维纳斯花篮）被不起眼地放在 Haeckel 那幅插图右下角。",
+   "anchor": "Euplectella, the Venus flower basket, is tucked inconspicuously in the bottom right-hand corner of Haeckel’s illustration at the beginning of this Tale.",
+   "start": 3800,
+   "end": 3952
+  },
+  {
+   "fact": "海水从遍布体表的 ostia 流入，经一个大孔 osculum 排出。",
+   "anchor": "expel it through one big hole, the “osculum”",
+   "start": 1100,
+   "end": 1144
+  }
+ ]
+}

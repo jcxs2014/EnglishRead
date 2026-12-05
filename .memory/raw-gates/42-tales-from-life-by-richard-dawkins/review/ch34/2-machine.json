@@ -1,0 +1,369 @@
+{
+  "chapter": 34,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/ch34 the pitcher plants tale.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/text/ch34_33_the_pitcher_plant_s_tale.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "There is inevitable inefficiency at each link in the chain, giving rise to the so-called 10 per cent rule. Only about 10",
+          "ok": true,
+          "pos": 340
+        }
+      ],
+      "words": 52
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "Some plants have discovered ways to turn the tables and reverse the normal course of energy flow. Some plants eat animal",
+          "ok": true,
+          "pos": 783
+        }
+      ],
+      "words": 40
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "The pitcher habit has evolved independently in at least three separate plant families, principally the Sarraceniaceae in",
+          "ok": true,
+          "pos": 2043
+        }
+      ],
+      "words": 32
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "The nectar is secreted around the rim of the pitcher, a thickened lip called the peristome. The peristome is slippery. I",
+          "ok": true,
+          "pos": 3078
+        }
+      ],
+      "words": 52
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "In a similar way, some pitcher plants borrow animal jaws to chop up their food. Not only do they capture wild animals as",
+          "ok": true,
+          "pos": 3768
+        }
+      ],
+      "words": 36
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "The interior of the pitcher is home to a motley infauna of maggots, mites, spiders, etc., which apparently have evolved ",
+          "ok": true,
+          "pos": 3969
+        }
+      ],
+      "words": 52
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "It looks as though their services are bought. The water in the pitcher does not become foetid as you’d expect of stagnan",
+          "ok": true,
+          "pos": 5353
+        }
+      ],
+      "words": 62
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "Now imagine you are a worker ant who stumbles upon Nepenthes nectar. If it’s wet, you fall into the pitcher and are neve",
+          "ok": true,
+          "pos": 6859
+        }
+      ],
+      "words": 48
+    },
+    {
+      "block": "原句9",
+      "no": 9,
+      "segments": [
+        {
+          "text": "They manipulated the wetness or dryness of individual pitchers of Nepenthes rafflesiana, using a drip water feeder. Sure",
+          "ok": true,
+          "pos": 7689
+        }
+      ],
+      "words": 48
+    },
+    {
+      "block": "原句10",
+      "no": 10,
+      "segments": [
+        {
+          "text": "Even in the kingdom of plants, the ways of natural selection are Machiavellian indeed. The next Tale will offer no disse",
+          "ok": true,
+          "pos": 8038
+        }
+      ],
+      "words": 21
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 72,
+        "关键词": 0,
+        "为什么这样写": 89,
+        "句子结构": 44,
+        "表达方式": 43
+      },
+      "cjk_ratio": {
+        "中文理解": 0.92,
+        "关键词": 0.0,
+        "为什么这样写": 0.87,
+        "句子结构": 0.3,
+        "表达方式": 0.46
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 53,
+        "关键词": 0,
+        "为什么这样写": 70,
+        "句子结构": 28,
+        "表达方式": 38
+      },
+      "cjk_ratio": {
+        "中文理解": 0.85,
+        "关键词": 0.0,
+        "为什么这样写": 0.58,
+        "句子结构": 0.22,
+        "表达方式": 0.37
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 48,
+        "关键词": 0,
+        "为什么这样写": 87,
+        "句子结构": 28,
+        "表达方式": 32
+      },
+      "cjk_ratio": {
+        "中文理解": 0.54,
+        "关键词": 0.0,
+        "为什么这样写": 0.92,
+        "句子结构": 0.19,
+        "表达方式": 0.32
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 61,
+        "关键词": 0,
+        "为什么这样写": 77,
+        "句子结构": 44,
+        "表达方式": 44
+      },
+      "cjk_ratio": {
+        "中文理解": 0.78,
+        "关键词": 0.0,
+        "为什么这样写": 0.79,
+        "句子结构": 0.27,
+        "表达方式": 0.51
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 42,
+        "关键词": 0,
+        "为什么这样写": 67,
+        "句子结构": 37,
+        "表达方式": 47
+      },
+      "cjk_ratio": {
+        "中文理解": 0.66,
+        "关键词": 0.0,
+        "为什么这样写": 0.56,
+        "句子结构": 0.26,
+        "表达方式": 0.49
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 69,
+        "关键词": 0,
+        "为什么这样写": 77,
+        "句子结构": 31,
+        "表达方式": 51
+      },
+      "cjk_ratio": {
+        "中文理解": 0.82,
+        "关键词": 0.0,
+        "为什么这样写": 0.83,
+        "句子结构": 0.27,
+        "表达方式": 0.48
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 73,
+        "关键词": 0,
+        "为什么这样写": 80,
+        "句子结构": 32,
+        "表达方式": 43
+      },
+      "cjk_ratio": {
+        "中文理解": 0.88,
+        "关键词": 0.0,
+        "为什么这样写": 0.57,
+        "句子结构": 0.22,
+        "表达方式": 0.39
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 64,
+        "关键词": 0,
+        "为什么这样写": 78,
+        "句子结构": 44,
+        "表达方式": 39
+      },
+      "cjk_ratio": {
+        "中文理解": 0.78,
+        "关键词": 0.0,
+        "为什么这样写": 0.81,
+        "句子结构": 0.23,
+        "表达方式": 0.4
+      }
+    },
+    {
+      "block": "原句9",
+      "cjk": {
+        "中文理解": 62,
+        "关键词": 0,
+        "为什么这样写": 87,
+        "句子结构": 33,
+        "表达方式": 42
+      },
+      "cjk_ratio": {
+        "中文理解": 0.75,
+        "关键词": 0.0,
+        "为什么这样写": 0.87,
+        "句子结构": 0.24,
+        "表达方式": 0.38
+      }
+    },
+    {
+      "block": "原句10",
+      "cjk": {
+        "中文理解": 37,
+        "关键词": 0,
+        "为什么这样写": 71,
+        "句子结构": 29,
+        "表达方式": 38
+      },
+      "cjk_ratio": {
+        "中文理解": 0.84,
+        "关键词": 0.0,
+        "为什么这样写": 0.65,
+        "句子结构": 0.25,
+        "表达方式": 0.47
+      }
+    }
+  ],
+  "form": {
+    "h1": "33. The Pitcher Plant’s Tale",
+    "h1_shape_ok": true,
+    "nav_count": 0,
+    "nav_count_ok": true,
+    "nav_counts": [
+      0
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "句子结构",
+      "表达方式"
+    ],
+    "blocks": 10,
+    "block_median": 8,
+    "block_range": [
+      4,
+      15
+    ],
+    "profile": "non-fiction",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "句子结构",
+      "表达方式"
+    ],
+    "profile_optional": [],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 10,
+    "quote_long": 0,
+    "segments": 10,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 1359,
+    "block_target": [
+      2,
+      4
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 44 章中位 8、最高 15（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

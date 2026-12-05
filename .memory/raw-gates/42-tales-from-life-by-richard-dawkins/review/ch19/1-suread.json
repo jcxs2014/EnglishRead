@@ -1,0 +1,49 @@
+{
+  "book": "42-tales-from-life-by-richard-dawkins",
+  "chapter": "ch19",
+  "text": "text/ch19_18_the_choanoflagellate_s_tale.txt",
+  "facts": [
+    {
+      "fact": "领鞭毛虫（choanoflagellate）的每个细胞通常有一根看似从漏斗内部伸出的长鞭状结构。",
+      "anchor": "Each choanoflagellate cell typically has what looks like a long whip protruding from inside a funnel.",
+      "start": 258,
+      "end": 359
+    },
+    {
+      "fact": "Choane 在希腊语中意为漏斗，flagellum 在拉丁语中意为鞭子。",
+      "anchor": "Choane, in Greek, means funnel, and flagellum in Latin means whip (think flagellation).",
+      "start": 360,
+      "end": 447
+    },
+    {
+      "fact": "有些领鞭毛虫自由游泳，把鞭毛当小桨或推进器使用；另一些（包括 Haeckel 所绘的大多数）是群体生活并以基部固着。",
+      "anchor": "Others, including most of those illustrated by Haeckel, are colonial and anchored at their base.",
+      "start": 543,
+      "end": 639
+    },
+    {
+      "fact": "鞭毛内部有十一根微管，两根沿中央延伸，外围是一圈九根微管，且这九根本身是双联体，构成 9+2 模式。",
+      "anchor": "Inside the whip are eleven microtubules, two running down the centre, surrounded by a ring of nine microtubules, which are themselves doublets.",
+      "start": 876,
+      "end": 1019
+    },
+    {
+      "fact": "精子细胞的尾部也具有同样的 9+2 模式。",
+      "anchor": "Even tails of sperm cells have the same pattern.",
+      "start": 1124,
+      "end": 1172
+    },
+    {
+      "fact": "9+2 横切模式也是纤毛的特征，虽然中央两根有时缺失。",
+      "anchor": "The 9+2 cross-sectional pattern is also characteristic of cilia, although the central two are sometimes missing.",
+      "start": 1189,
+      "end": 1301
+    },
+    {
+      "fact": "钟虫（Stentor）是最大的纤毛虫之一，其纤毛聚成大阵列如鬃毛，可见于其喇叭口（钟形口）边缘。",
+      "anchor": "Its cilia are typically arranged together in a large array, like bristles, as you can see round the rim of the bell of Stentor’s trumpet.",
+      "start": 1566,
+      "end": 1703
+    }
+  ]
+}

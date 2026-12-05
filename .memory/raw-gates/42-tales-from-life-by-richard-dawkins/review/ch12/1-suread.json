@@ -1,0 +1,55 @@
+{
+  "book": "42-tales-from-life-by-richard-dawkins",
+  "chapter": "ch12",
+  "text": "text/ch12_11_the_decapod_s_tale.txt",
+  "facts": [
+    {
+      "fact": "赫克尔图示中的十足类动物除两只虾外全部是蟹：中间偏左是带纹珊瑚虾 Stenopus hispidus，中间偏右是普通对虾 Palaemon serratus。",
+      "anchor": "Haeckel’s decapods are all crabs except for two shrimps",
+      "start": 611,
+      "end": 666
+    },
+    {
+      "fact": "带纹珊瑚虾第三对足上有极长的钳，用于清洁、捡食以及防御领地对手。",
+      "anchor": "Note the extremely long pincers on the third pair of legs",
+      "start": 859,
+      "end": 916
+    },
+    {
+      "fact": "虾腹部有五对附肢，称为游泳足（swimmerets）。",
+      "anchor": "The five abdominal appendages are called swimmerets",
+      "start": 1505,
+      "end": 1556
+    },
+    {
+      "fact": "游泳足从最后一对开始依次向前拍打，而最前一对与最后一体节同时拍打，开启下一轮循环。",
+      "anchor": "beginning with the rear pair, then the pair ahead of that",
+      "start": 1682,
+      "end": 1739
+    },
+    {
+      "fact": "昆虫三大体段（tagmata）中，腹部通常有十一个体节，有时因性别而异。",
+      "anchor": "the abdomen (typically eleven segments, sometimes varying by sex)",
+      "start": 4530,
+      "end": 4595
+    },
+    {
+      "fact": "椰子蟹（陆蟹）的腹部可从上方看见，与多数蟹将腹部折藏于头胸甲下的情况不同。",
+      "anchor": "the coconut (land) crab, whose abdomen is visible from above",
+      "start": 4976,
+      "end": 5036
+    },
+    {
+      "fact": "蟹的形态与生活方式在十足类甲壳动物中多次独立演化，这一趋同过程被命名为“蟹化”（carcinization）。",
+      "anchor": "a convergent process that has even been given a name, carcinization",
+      "start": 5225,
+      "end": 5292
+    },
+    {
+      "fact": "节肢动物与脊椎动物各自独立发明了铰链关节。",
+      "anchor": "Arthropods and vertebrates independently invented the hinge",
+      "start": 2674,
+      "end": 2733
+    }
+  ]
+}

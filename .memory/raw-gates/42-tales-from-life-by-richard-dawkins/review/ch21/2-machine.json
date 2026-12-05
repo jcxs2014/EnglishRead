@@ -1,0 +1,345 @@
+{
+  "chapter": 21,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/ch21 the corals tale.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/text/ch21_20_the_coral_s_tale.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "Corals have the distinction, together with humans, of being the only animals that have redrawn the map of the world. Amo",
+          "ok": true,
+          "pos": 48
+        }
+      ],
+      "words": 47
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "They are in turn divided into hard corals, which have a chalky skeleton, and soft corals, which don’t. The Siphonophore’",
+          "ok": true,
+          "pos": 605
+        }
+      ],
+      "words": 42
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "A coral is a clone of hundreds, sometimes thousands, of polyps, each polyp like a miniature sea anemone, feeding in a si",
+          "ok": true,
+          "pos": 852
+        }
+      ],
+      "words": 47
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "It has been said that coral reefs are home to a quarter of all marine species, although they occupy less than a tenth of",
+          "ok": true,
+          "pos": 1353
+        }
+      ],
+      "words": 57
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "He thought the undersea mountain of dead coral skeletons gradually subsides. As it does so, the living corals on the top",
+          "ok": true,
+          "pos": 1884
+        }
+      ],
+      "words": 38
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "Fishes that live on coral reefs tend to be brightly coloured, whereas those in the open ocean are mostly monochrome or s",
+          "ok": true,
+          "pos": 2774
+        }
+      ],
+      "words": 34
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "In order to be recognized and not eaten, the cleaners have a special uniform, usually consisting of a conspicuous stripe",
+          "ok": true,
+          "pos": 5216
+        }
+      ],
+      "words": 55
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "As little as a one- to two-degree warming of the sea can cause the zooxanthellae to leave their corals, which are then s",
+          "ok": true,
+          "pos": 6667
+        },
+        {
+          "text": "Since 2023, we’ve hit 80 per cent as the figure for reefs exposed to bleaching-level temperature stress",
+          "ok": true,
+          "pos": 7086
+        }
+      ],
+      "words": 77
+    },
+    {
+      "block": "原句9",
+      "no": 9,
+      "segments": [
+        {
+          "text": "If that situation persists, the map that corals have drawn might quietly and irrevocably fade",
+          "ok": true,
+          "pos": 7842
+        }
+      ],
+      "words": 15
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 75,
+        "关键词": 0,
+        "为什么这样写": 83,
+        "句子结构": 42,
+        "表达方式": 43
+      },
+      "cjk_ratio": {
+        "中文理解": 0.93,
+        "关键词": 0.0,
+        "为什么这样写": 0.87,
+        "句子结构": 0.29,
+        "表达方式": 0.39
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 58,
+        "关键词": 0,
+        "为什么这样写": 75,
+        "句子结构": 24,
+        "表达方式": 34
+      },
+      "cjk_ratio": {
+        "中文理解": 0.78,
+        "关键词": 0.0,
+        "为什么这样写": 0.77,
+        "句子结构": 0.18,
+        "表达方式": 0.49
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 76,
+        "关键词": 0,
+        "为什么这样写": 71,
+        "句子结构": 34,
+        "表达方式": 39
+      },
+      "cjk_ratio": {
+        "中文理解": 0.88,
+        "关键词": 0.0,
+        "为什么这样写": 0.81,
+        "句子结构": 0.24,
+        "表达方式": 0.42
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 75,
+        "关键词": 0,
+        "为什么这样写": 73,
+        "句子结构": 35,
+        "表达方式": 38
+      },
+      "cjk_ratio": {
+        "中文理解": 0.93,
+        "关键词": 0.0,
+        "为什么这样写": 0.88,
+        "句子结构": 0.21,
+        "表达方式": 0.36
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 56,
+        "关键词": 0,
+        "为什么这样写": 76,
+        "句子结构": 27,
+        "表达方式": 32
+      },
+      "cjk_ratio": {
+        "中文理解": 0.92,
+        "关键词": 0.0,
+        "为什么这样写": 0.77,
+        "句子结构": 0.23,
+        "表达方式": 0.42
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 48,
+        "关键词": 0,
+        "为什么这样写": 65,
+        "句子结构": 25,
+        "表达方式": 35
+      },
+      "cjk_ratio": {
+        "中文理解": 0.84,
+        "关键词": 0.0,
+        "为什么这样写": 0.84,
+        "句子结构": 0.28,
+        "表达方式": 0.44
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 77,
+        "关键词": 0,
+        "为什么这样写": 74,
+        "句子结构": 29,
+        "表达方式": 39
+      },
+      "cjk_ratio": {
+        "中文理解": 0.88,
+        "关键词": 0.0,
+        "为什么这样写": 0.85,
+        "句子结构": 0.21,
+        "表达方式": 0.45
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 89,
+        "关键词": 0,
+        "为什么这样写": 88,
+        "句子结构": 39,
+        "表达方式": 41
+      },
+      "cjk_ratio": {
+        "中文理解": 0.76,
+        "关键词": 0.0,
+        "为什么这样写": 0.77,
+        "句子结构": 0.25,
+        "表达方式": 0.31
+      }
+    },
+    {
+      "block": "原句9",
+      "cjk": {
+        "中文理解": 30,
+        "关键词": 0,
+        "为什么这样写": 81,
+        "句子结构": 23,
+        "表达方式": 31
+      },
+      "cjk_ratio": {
+        "中文理解": 0.91,
+        "关键词": 0.0,
+        "为什么这样写": 0.72,
+        "句子结构": 0.25,
+        "表达方式": 0.32
+      }
+    }
+  ],
+  "form": {
+    "h1": "20. The Coral’s Tale",
+    "h1_shape_ok": true,
+    "nav_count": 0,
+    "nav_count_ok": true,
+    "nav_counts": [
+      0
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "句子结构",
+      "表达方式"
+    ],
+    "blocks": 9,
+    "block_median": 8,
+    "block_range": [
+      4,
+      15
+    ],
+    "profile": "non-fiction",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "句子结构",
+      "表达方式"
+    ],
+    "profile_optional": [],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 9,
+    "quote_long": 0,
+    "segments": 10,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 1313,
+    "block_target": [
+      2,
+      4
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 44 章中位 8、最高 15（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

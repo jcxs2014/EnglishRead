@@ -1,0 +1,55 @@
+{
+  "book": "42-tales-from-life-by-richard-dawkins",
+  "chapter": "ch01",
+  "text": "text/ch01_haeckel_s_tale.txt",
+  "facts": [
+    {
+      "fact": "In 1866 Haeckel sent Darwin an advance proof copy of his book Generelle Morphologie der Organismen.",
+      "anchor": "In 1866, Haeckel sent Darwin an advance proof copy of his book",
+      "start": 1846,
+      "end": 1908
+    },
+    {
+      "fact": "Haeckel and Darwin met in October 1866, when Haeckel was 32 and Darwin 57.",
+      "anchor": "The meeting occurred in October 1866, when Haeckel was 32 and Darwin 57.",
+      "start": 2111,
+      "end": 2183
+    },
+    {
+      "fact": "Overawed, Haeckel began jabbering in broken English.",
+      "anchor": "Overawed, Haeckel began jabbering in broken English.",
+      "start": 2909,
+      "end": 2961
+    },
+    {
+      "fact": "At lunch Haeckel waved his arms and railed against professors who still rejected evolution; nobody could understand him and Emma looked impatient, while Darwin put a hand on his shoulder, nodded and smiled.",
+      "anchor": "Darwin just put his hand on Haeckel’s broad shoulder, nodded and smiled.",
+      "start": 3436,
+      "end": 3508
+    },
+    {
+      "fact": "After lunch Darwin introduced Haeckel to Hooker.",
+      "anchor": "Darwin introduced him to Hooker",
+      "start": 3692,
+      "end": 3723
+    },
+    {
+      "fact": "Haeckel was born in Potsdam in 1834 and trained as a doctor, like Darwin with little enthusiasm.",
+      "anchor": "Born in Potsdam in 1834, Haeckel trained as a doctor",
+      "start": 3765,
+      "end": 3817
+    },
+    {
+      "fact": "Haeckel published roughly 3,000 detailed drawings of the animals he studied.",
+      "anchor": "he published around 3,000 exquisitely detailed drawings",
+      "start": 4720,
+      "end": 4775
+    },
+    {
+      "fact": "Dawkins’s selection from Haeckel’s 100 plates, plus a few others, came to exactly 42 Tales.",
+      "anchor": "they really did come to exactly 42",
+      "start": 5480,
+      "end": 5514
+    }
+  ]
+}

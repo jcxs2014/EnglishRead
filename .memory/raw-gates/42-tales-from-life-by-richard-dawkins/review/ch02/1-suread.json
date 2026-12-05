@@ -1,0 +1,55 @@
+{
+  "book": "42-tales-from-life-by-richard-dawkins",
+  "chapter": "ch02",
+  "text": "text/ch02_1_the_cephalopod_s_tale.txt",
+  "facts": [
+    {
+      "fact": "A colleague from Dawkins's Berkeley California days, lecturing on cephalopods, opened with a phrase he remembered: “These are the Martians.”",
+      "anchor": "These are the Martians.",
+      "start": 456,
+      "end": 479
+    },
+    {
+      "fact": "Japanese flying squid leave the waves and glide through the air like flying fish when pursued by predators; their jet nozzle swivels like a VTOL aircraft's so they can jet in any direction.",
+      "anchor": "Japanese flying squid even achieve lift-off from the waves",
+      "start": 1335,
+      "end": 1393
+    },
+    {
+      "fact": "An octopus named Houdini, trapped in a glass jar whose lid was screwed down, unscrewed the lid from the inside and escaped.",
+      "anchor": "One octopus Houdini, trapped in a glass jar with the lid screwed down",
+      "start": 2564,
+      "end": 2633
+    },
+    {
+      "fact": "In an octopus fewer than 30 per cent of the nerve cells are in the brain, whereas the human brain holds more than 99 per cent of the body's neurones.",
+      "anchor": "But fewer than 30 per cent of them reside in the brain.",
+      "start": 3422,
+      "end": 3477
+    },
+    {
+      "fact": "Cephalopods live one to two years, put all their efforts into a single “big bang” reproductive event, and then die.",
+      "anchor": "They put all their efforts into one “big bang” reproductive event",
+      "start": 4611,
+      "end": 4676
+    },
+    {
+      "fact": "The colossal squid Mesonychoteuthis hamiltoni is shorter but heavier (about 500 kilograms) than the giant squid Architeuthis dux, which reaches 13 metres; the colossal squid has the largest eye of any living animal, about the size of a soccer ball.",
+      "anchor": "the shorter, but heavier (about 500 kilograms)",
+      "start": 4847,
+      "end": 4893
+    },
+    {
+      "fact": "Roger Hanlon photographed a male squid courting a brown female: the half of its body turned toward her is white and brown, matching her colour and stripes, while its other side has turned white to intimidate an off-camera rival.",
+      "anchor": "a male squid below (half white and half brown) courting a brown female",
+      "start": 6274,
+      "end": 6344
+    },
+    {
+      "fact": "Hanlon, Vecchione and Alcock report that Octopus cyanea on Pacific coral reefs changes its appearance more than 150 times per hour while foraging each day, creating skin patterns in as little as 200 milliseconds.",
+      "anchor": "change their appearance more than 150 times per hour while foraging each day",
+      "start": 7711,
+      "end": 7787
+    }
+  ]
+}

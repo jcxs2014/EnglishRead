@@ -1,0 +1,437 @@
+{
+  "chapter": 30,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/ch30 the spiders tale.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/text/ch30_29_the_spider_s_tale.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "A few years ago, the BBC invited me to take part in a series called Seven Wonders. I was asked to nominate, and speak ab",
+          "ok": true,
+          "pos": 56
+        },
+        {
+          "text": "the spider’s web",
+          "ok": true,
+          "pos": 317
+        }
+      ],
+      "words": 51
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "They pull a variety of silks from a battery of gun turrets at their rear end, a versatile range of elastic but strong pr",
+          "ok": true,
+          "pos": 1007
+        }
+      ],
+      "words": 45
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "I think of the web as a way of expanding the reach of the spider, and doing so much more cheaply than growing equivalent",
+          "ok": true,
+          "pos": 3610
+        }
+      ],
+      "words": 51
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "The spider’s web seems like a wonder of the world because it is an amazing work of architecture built by the behaving sp",
+          "ok": true,
+          "pos": 4583
+        }
+      ],
+      "words": 45
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "But there is also an ingenious shortcut: she takes the high road. She launches a single long thread of silk, with a stic",
+          "ok": true,
+          "pos": 6147
+        }
+      ],
+      "words": 44
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "But before spinning the sticky spiral, she needs scaffolding in the form of a temporary spiral of non-sticky silk, built",
+          "ok": true,
+          "pos": 7360
+        }
+      ],
+      "words": 54
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "Spider webs often have a structure in the centre called the stabilimentum, perhaps because it was thought to add structu",
+          "ok": true,
+          "pos": 8946
+        }
+      ],
+      "words": 36
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "No, it doesn’t! It doesn’t provide even weak evidence that spiders are self-aware at all, let alone as self-aware as we ",
+          "ok": true,
+          "pos": 10840
+        }
+      ],
+      "words": 39
+    },
+    {
+      "block": "原句9",
+      "no": 9,
+      "segments": [
+        {
+          "text": "The Cyclosa’s behaviour is the embryology of the dummy spider. Genes, inherited from successful ancestors, manipulated t",
+          "ok": true,
+          "pos": 15202
+        }
+      ],
+      "words": 39
+    },
+    {
+      "block": "原句10",
+      "no": 10,
+      "segments": [
+        {
+          "text": "In passing it needs to be remarked that the epistemological problems presented by a lack of linguistic support for r, co",
+          "ok": true,
+          "pos": 20720
+        },
+        {
+          "text": "Hunters and gatherers generally do not have counting systems beyond one, two, and three",
+          "ok": true,
+          "pos": 21147
+        }
+      ],
+      "words": 49
+    },
+    {
+      "block": "原句11",
+      "no": 11,
+      "segments": [
+        {
+          "text": "I’m not here concerned what the terms in the equation mean. I don’t know and you (probably) don’t know, and (certainly) ",
+          "ok": true,
+          "pos": 22169
+        }
+      ],
+      "words": 41
+    },
+    {
+      "block": "原句12",
+      "no": 12,
+      "segments": [
+        {
+          "text": "But as this Tale has shown, from the point of view of The Extended Phenotype the building of the spider’s web is no more",
+          "ok": true,
+          "pos": 23508
+        }
+      ],
+      "words": 46
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 83,
+        "关键词": 0,
+        "为什么这样写": 106,
+        "句子结构": 77,
+        "表达方式": 56
+      },
+      "cjk_ratio": {
+        "中文理解": 0.65,
+        "关键词": 0.0,
+        "为什么这样写": 0.76,
+        "句子结构": 0.39,
+        "表达方式": 0.39
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 67,
+        "关键词": 0,
+        "为什么这样写": 89,
+        "句子结构": 39,
+        "表达方式": 55
+      },
+      "cjk_ratio": {
+        "中文理解": 0.91,
+        "关键词": 0.0,
+        "为什么这样写": 0.84,
+        "句子结构": 0.21,
+        "表达方式": 0.46
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 66,
+        "关键词": 0,
+        "为什么这样写": 86,
+        "句子结构": 32,
+        "表达方式": 47
+      },
+      "cjk_ratio": {
+        "中文理解": 0.86,
+        "关键词": 0.0,
+        "为什么这样写": 0.8,
+        "句子结构": 0.22,
+        "表达方式": 0.44
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 59,
+        "关键词": 0,
+        "为什么这样写": 87,
+        "句子结构": 33,
+        "表达方式": 50
+      },
+      "cjk_ratio": {
+        "中文理解": 0.92,
+        "关键词": 0.0,
+        "为什么这样写": 0.89,
+        "句子结构": 0.23,
+        "表达方式": 0.56
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 46,
+        "关键词": 0,
+        "为什么这样写": 85,
+        "句子结构": 31,
+        "表达方式": 65
+      },
+      "cjk_ratio": {
+        "中文理解": 0.87,
+        "关键词": 0.0,
+        "为什么这样写": 0.87,
+        "句子结构": 0.23,
+        "表达方式": 0.53
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 63,
+        "关键词": 0,
+        "为什么这样写": 80,
+        "句子结构": 36,
+        "表达方式": 58
+      },
+      "cjk_ratio": {
+        "中文理解": 0.9,
+        "关键词": 0.0,
+        "为什么这样写": 0.87,
+        "句子结构": 0.17,
+        "表达方式": 0.49
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 43,
+        "关键词": 0,
+        "为什么这样写": 84,
+        "句子结构": 39,
+        "表达方式": 53
+      },
+      "cjk_ratio": {
+        "中文理解": 0.64,
+        "关键词": 0.0,
+        "为什么这样写": 0.82,
+        "句子结构": 0.2,
+        "表达方式": 0.37
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 71,
+        "关键词": 0,
+        "为什么这样写": 92,
+        "句子结构": 37,
+        "表达方式": 56
+      },
+      "cjk_ratio": {
+        "中文理解": 0.87,
+        "关键词": 0.0,
+        "为什么这样写": 0.86,
+        "句子结构": 0.24,
+        "表达方式": 0.48
+      }
+    },
+    {
+      "block": "原句9",
+      "cjk": {
+        "中文理解": 52,
+        "关键词": 0,
+        "为什么这样写": 83,
+        "句子结构": 40,
+        "表达方式": 64
+      },
+      "cjk_ratio": {
+        "中文理解": 0.8,
+        "关键词": 0.0,
+        "为什么这样写": 0.84,
+        "句子结构": 0.2,
+        "表达方式": 0.52
+      }
+    },
+    {
+      "block": "原句10",
+      "cjk": {
+        "中文理解": 65,
+        "关键词": 0,
+        "为什么这样写": 86,
+        "句子结构": 30,
+        "表达方式": 52
+      },
+      "cjk_ratio": {
+        "中文理解": 0.89,
+        "关键词": 0.0,
+        "为什么这样写": 0.88,
+        "句子结构": 0.17,
+        "表达方式": 0.51
+      }
+    },
+    {
+      "block": "原句11",
+      "cjk": {
+        "中文理解": 47,
+        "关键词": 0,
+        "为什么这样写": 86,
+        "句子结构": 53,
+        "表达方式": 60
+      },
+      "cjk_ratio": {
+        "中文理解": 0.87,
+        "关键词": 0.0,
+        "为什么这样写": 0.83,
+        "句子结构": 0.24,
+        "表达方式": 0.49
+      }
+    },
+    {
+      "block": "原句12",
+      "cjk": {
+        "中文理解": 57,
+        "关键词": 0,
+        "为什么这样写": 74,
+        "句子结构": 33,
+        "表达方式": 52
+      },
+      "cjk_ratio": {
+        "中文理解": 0.89,
+        "关键词": 0.0,
+        "为什么这样写": 0.56,
+        "句子结构": 0.16,
+        "表达方式": 0.37
+      }
+    }
+  ],
+  "form": {
+    "h1": "29. The Spider’s Tale",
+    "h1_shape_ok": true,
+    "nav_count": 0,
+    "nav_count_ok": true,
+    "nav_counts": [
+      0
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "句子结构",
+      "表达方式"
+    ],
+    "blocks": 12,
+    "block_median": 8,
+    "block_range": [
+      4,
+      15
+    ],
+    "profile": "non-fiction",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "句子结构",
+      "表达方式"
+    ],
+    "profile_optional": [],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 12,
+    "quote_long": 0,
+    "segments": 14,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 4117,
+    "block_target": [
+      7,
+      13
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 44 章中位 8、最高 15（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

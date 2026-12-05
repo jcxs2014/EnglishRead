@@ -1,0 +1,55 @@
+{
+  "book": "42-tales-from-life-by-richard-dawkins",
+  "chapter": "ch10",
+  "text": "text/ch10_9_the_worm_s_tale.txt",
+  "facts": [
+    {
+      "fact": "卡尔·林奈（1707–1778）设“vermes”（拉丁语“虫”）一名，把一切细长、无脊椎的动物都收罗进去。",
+      "anchor": "Carl Linnaeus (1707–1778), revered as the father of taxonomy, erected “vermes” (Latin for worms) to embrace anything long and thin and lacking a backbone.",
+      "start": 219,
+      "end": 373
+    },
+    {
+      "fact": "作者道金斯做学生时，与一位同校男生在苏格兰海岸找到一条 5 米长的 Lineus longissimus（纽虫）。",
+      "anchor": "a fellow schoolboy and I found a 5 metre-long specimen of Lineus longissimus",
+      "start": 817,
+      "end": 893
+    },
+    {
+      "fact": "分子生物学家 Sydney Brenner 选中秀丽隐杆线虫 C. elegans，作为研究神经系统遗传学的理想实验动物。",
+      "anchor": "C.elegans was the inspired choice of the great molecular biologist Sydney Brenner as the ideal experimental animal for the study of the genetics of the nervous system.",
+      "start": 1451,
+      "end": 1618
+    },
+    {
+      "fact": "1854 年萨摩亚传教士 Gill 牧师在信中记下：Palolo 虫每年在月亮进入下弦的那天早晨出现，或在十月、或在十一月，年年同一天。",
+      "anchor": "It invariably appears on the morning of the day when the moon enters her last quarter",
+      "start": 8440,
+      "end": 8525
+    },
+    {
+      "fact": "Palolo 虫（Eunice viridis）在珊瑚礁洞里生活，长出可脱落的后端 epitoke，长约等于前端 atoke。",
+      "anchor": "The name Palolo Worm is occasionally given to other species on some islands, but it mostly refers to Eunice viridis, which lives in burrows on coral reefs. It develops a detachable rear end called the epitoke, about the same length as the front end (the atoke).",
+      "start": 9570,
+      "end": 9831
+    },
+    {
+      "fact": "作者道金斯于 1989 年造出“Evolution of Evolvability”（可演化性的演化）一语。",
+      "anchor": "when I coined the phrase “Evolution of Evolvability” in 1989",
+      "start": 10851,
+      "end": 10911
+    },
+    {
+      "fact": "Julian Huxley 于 1957 年造出 clade 一词，源自希腊语“branch（枝）”。",
+      "anchor": "Julian Huxley coined it in 1957: clade, from the Greek for “branch”",
+      "start": 12917,
+      "end": 12984
+    },
+    {
+      "fact": "达尔文采集甲虫时两手各捏一只，又看见极想要的第三种，便把其中一只塞进嘴里腾出手去抓第三种。",
+      "anchor": "He popped one of the two beetles in his mouth in order to free up a hand to catch the third one.",
+      "start": 19566,
+      "end": 19662
+    }
+  ]
+}

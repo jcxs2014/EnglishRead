@@ -1,0 +1,55 @@
+{
+  "book": "42-tales-from-life-by-richard-dawkins",
+  "chapter": "ch23",
+  "text": "text/ch23_22_the_lichen_s_tale.txt",
+  "facts": [
+    {
+      "fact": "地衣（lichen）是一个真菌被光合伙伴改造后的整体，光合伙伴是绿藻、蓝细菌或两者兼有。",
+      "anchor": "is a fungus transfigured by a photosynthetic partner, either a green alga, or blue-green bacteria, or both.",
+      "start": 157,
+      "end": 264
+    },
+    {
+      "fact": "一株地衣体内还住着其他真菌、细菌、微小蠕虫和缓步动物，构成一个微型生态系统。",
+      "anchor": "A lichen is home to other fungi, bacteria, microscopic worms and the charismatically adorable tardigrades.",
+      "start": 2122,
+      "end": 2228
+    },
+    {
+      "fact": "缓步动物被送入太空十天，无空气、无水且承受正常致死剂量的辐射，仍安然存活。",
+      "anchor": "they have been taken into space for ten days, with no air, no water and with (normally) lethal doses of radiation, and survived with characteristic insouciance.",
+      "start": 2613,
+      "end": 2773
+    },
+    {
+      "fact": "Parmelina tiliacea 地衣先被完全干燥，再浸入 −196°C 液氮一周后仍能复活。",
+      "anchor": "Lichens of the species Parmelina tiliacea even revived after being first dried out and then plunged for a week in liquid nitrogen at minus 196°C.",
+      "start": 2971,
+      "end": 3116
+    },
+    {
+      "fact": "地衣能耐受相当于人类致死剂量 12,000 倍的放射性。",
+      "anchor": "They can tolerate radioactivity at 12,000 times the lethal dose for humans.",
+      "start": 3228,
+      "end": 3303
+    },
+    {
+      "fact": "在北极，地衣是驯鹿（美洲称 caribou）饮食的重要组成部分。",
+      "anchor": "In the Arctic they constitute an important part of the diet of reindeer",
+      "start": 3545,
+      "end": 3616
+    },
+    {
+      "fact": "有些地衣估计已存活 8,000 多年。",
+      "anchor": "Some are estimated to have lived more than 8,000 years.",
+      "start": 3730,
+      "end": 3785
+    },
+    {
+      "fact": "真菌能产生数以百万计的孢子，但新地衣只有在发芽孢子遇到合适的光合伙伴、且处于正确生境时才能形成。",
+      "anchor": "The fungus can produce spores by the millions, but a new lichen can be formed only if a germinating spore encounters the appropriate photobiont, and, if the combination is to continue to maturity, this must happen in the right habitat.",
+      "start": 6188,
+      "end": 6423
+    }
+  ]
+}

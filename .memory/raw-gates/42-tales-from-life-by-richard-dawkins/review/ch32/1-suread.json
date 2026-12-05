@@ -1,0 +1,55 @@
+{
+  "book": "42-tales-from-life-by-richard-dawkins",
+  "chapter": "ch32",
+  "text": "text/ch32_31_the_sea_squirt_s_tale.txt",
+  "facts": [
+    {
+      "fact": "海鞘（被囊动物）属于脊索动物门，脊椎动物是脊索动物门下的另一个亚门。",
+      "anchor": "Sea squirts, or tunicates, are members of the phylum Chordata. We vertebrates are another sub-phylum of the Chordata.",
+      "start": 90,
+      "end": 207
+    },
+    {
+      "fact": "成年海鞘的外形完全不像脊椎动物，其亲缘关系是由形似蝌蚪、并具脊索的幼虫暴露出来的。",
+      "anchor": "Their affinity was betrayed by their larvae, which look like tadpoles, and they have a notochord",
+      "start": 264,
+      "end": 360
+    },
+    {
+      "fact": "海鞘的水流从口吸管进入，由鳃篮中的纤毛推动，再从心房吸管流出，鳃篮充当滤食的网。",
+      "anchor": "Water flows in through the oral siphon, propelled by cilia in the branchial basket, and out through the atrial siphon.",
+      "start": 713,
+      "end": 831
+    },
+    {
+      "fact": "海鞘幼虫在神经索前端有脑，但最终以头部固着于岩石、转入成体生活时便会失去这个脑。",
+      "anchor": "It has a brain at the front end of the nerve cord, which it loses when it finally settles down to adult life, fastened by its head to a rock.",
+      "start": 1479,
+      "end": 1620
+    },
+    {
+      "fact": "加斯唐（Garstang）与海克尔相反，认为固着的成体形态出现得早，蝌蚪状幼虫只是借浮游生物长距离扩散的装置。",
+      "anchor": "Garstang, by contrast, thought the sedentary adult form arose early, with the tadpole larva serving as a device for long-distance spreading via the plankton.",
+      "start": 1817,
+      "end": 1974
+    },
+    {
+      "fact": "现代被囊动物中的一个亚群 Larvaceae 只以蝌蚪形态存在，生命周期中没有固着阶段。",
+      "anchor": "One subgroup of modern tunicates, the Larvaceae, exists only as tadpoles. They have no sedentary phase in their life cycle.",
+      "start": 2102,
+      "end": 2225
+    },
+    {
+      "fact": "分子证据支持海鞘是脊椎动物的姐妹群，也就是说非脊椎动物中与脊椎动物最近的近亲是海鞘。",
+      "anchor": "molecular evidence does support the view that the sea squirts are the sister group to the vertebrates.",
+      "start": 2767,
+      "end": 2869
+    },
+    {
+      "fact": "文昌鱼 Branchiostoma 看起来更像脊椎动物，但它只是外群，海鞘才是脊椎动物的姐妹群。",
+      "anchor": "But the lancelet is the outgroup and sea squirts are the sister group to vertebrates.",
+      "start": 3210,
+      "end": 3295
+    }
+  ]
+}

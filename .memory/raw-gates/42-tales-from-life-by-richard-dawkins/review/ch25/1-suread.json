@@ -1,0 +1,55 @@
+{
+  "book": "42-tales-from-life-by-richard-dawkins",
+  "chapter": "ch25",
+  "text": "text/ch25_24_the_brachiopod_s_tale.txt",
+  "facts": [
+    {
+      "fact": "哈克尔（Haeckel）图中那只“鸟蛤”其实是腕足动物，属于一个完全不同的门，与软体动物的相似源于趋同演化。",
+      "anchor": "a brachiopod, a member of an entirely different phylum.",
+      "start": 350,
+      "end": 405
+    },
+    {
+      "fact": "双壳软体动物（如鸟蛤、扇贝）的两片壳位于左右两侧，而腕足动物的两片壳位于背侧与腹侧，所以图中贝壳呈左右对称。",
+      "anchor": "The two shells of a brachiopod are on its upper (dorsal) and lower (ventral) sides",
+      "start": 871,
+      "end": 953
+    },
+    {
+      "fact": "Lingula 外形像贻贝，真正相似的是 Lingulella——一种可追溯到 5 亿多年前加拿大伯吉斯页岩和中国澄江化石地的腕足动物化石属。",
+      "anchor": "a genus of fossil brachiopods going back more than 500 million years to the Burgess Shale rocks in Canada",
+      "start": 1805,
+      "end": 1910
+    },
+    {
+      "fact": "1867 年一份发现 Lingulella 的报告引述戴维森先生（Mr Davidson）把 Lingulella 并入 Lingula，即把寒武纪物种与现生物种归入同一属。",
+      "anchor": "merging Lingulella in Lingula",
+      "start": 2139,
+      "end": 2168
+    },
+    {
+      "fact": "按放射性同位素定年，目前估计寒武纪开始于 5.41 亿年前。",
+      "anchor": "Current estimates of the start of the Cambrian period put it at 541 million years ago.",
+      "start": 5123,
+      "end": 5209
+    },
+    {
+      "fact": "“生命晚餐原则”取自伊索寓言：野兔为保命而跑，猞猁只为晚餐而跑，因此猎物一方在军备竞赛上的投入偏向更强。",
+      "anchor": "The hare is running for his life, while the lynx is only running for his dinner.",
+      "start": 10648,
+      "end": 10728
+    },
+    {
+      "fact": "费希尔（RA Fisher）用显微镜调焦类比突变：突变越小越趋近 50% 的改善概率，突变越大越接近 100% 有害。",
+      "anchor": "as mutations get smaller and smaller, they converge on a 50 per cent probability of improvement",
+      "start": 20975,
+      "end": 21070
+    },
+    {
+      "fact": "帕克（Andrew Parker）称地球上演化出了 38 个动物门，认为只需 38 次“重大遗传事件”就能各自产生一个门。",
+      "anchor": "Thirty-eight animal phyla have evolved on earth. So only 38 monumental genetic events have taken place",
+      "start": 25927,
+      "end": 26029
+    }
+  ]
+}

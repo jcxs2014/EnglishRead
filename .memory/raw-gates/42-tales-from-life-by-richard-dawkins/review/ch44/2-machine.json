@@ -1,0 +1,374 @@
+{
+  "chapter": 44,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/ch44 epilogue.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/text/ch44_epilogue.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "When I was at school, we used to end our essays with a “Thus we see”, a final paragraph opening with that cliché. What k",
+          "ok": true,
+          "pos": 18
+        }
+      ],
+      "words": 63
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "My selection of 42 from Haeckel’s gallery is not random. I chose pictures where I felt I had something to say about the ",
+          "ok": true,
+          "pos": 571
+        }
+      ],
+      "words": 37
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "Writing the Tales, I was yet again astonished by the detailed and complicated perfection of the ways animals and plants ",
+          "ok": true,
+          "pos": 1009
+        },
+        {
+          "text": "Running through all life is a set of finely judged, but unconscious calculations of economic balance. As finely balanced",
+          "ok": true,
+          "pos": 1415
+        }
+      ],
+      "words": 68
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "These stories cannot fail to arouse a feeling almost of reverence for the sharply focused power of Darwinian natural sel",
+          "ok": true,
+          "pos": 1629
+        }
+      ],
+      "words": 57
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "The other-worldly Platonic geometry of Radiolaria? The extreme sports of lichens? The slow-motion rapacity of a pitcher ",
+          "ok": true,
+          "pos": 2398
+        }
+      ],
+      "words": 51
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "Enceladus, sixth largest of Saturn’s 274 moons, is the best candidate according to my friend Carolyn Porco, who has vica",
+          "ok": true,
+          "pos": 3011
+        }
+      ],
+      "words": 30
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "As is often said, we have a sample of only one life, Life 1.0, based on DNA and protein. But that doesn’t bar us from in",
+          "ok": true,
+          "pos": 3382
+        }
+      ],
+      "words": 34
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "An elephant’s cells are not bigger than a mouse’s. There’s just more of them. A lot more",
+          "ok": true,
+          "pos": 5111
+        }
+      ],
+      "words": 17
+    },
+    {
+      "block": "原句9",
+      "no": 9,
+      "segments": [
+        {
+          "text": "The Bat’s Tale: bats use echolocation at night. River dolphins use it in murky water. Sperm whales use it in the dark de",
+          "ok": true,
+          "pos": 6516
+        }
+      ],
+      "words": 46
+    },
+    {
+      "block": "原句10",
+      "no": 10,
+      "segments": [
+        {
+          "text": "If there is a “thus we see” to be discerned here, I suppose it is that",
+          "ok": true,
+          "pos": 9377
+        }
+      ],
+      "words": 16
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 79,
+        "关键词": 0,
+        "为什么这样写": 74,
+        "句子结构": 37,
+        "表达方式": 55
+      },
+      "cjk_ratio": {
+        "中文理解": 0.75,
+        "关键词": 0.0,
+        "为什么这样写": 0.8,
+        "句子结构": 0.24,
+        "表达方式": 0.52
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 58,
+        "关键词": 0,
+        "为什么这样写": 79,
+        "句子结构": 37,
+        "表达方式": 49
+      },
+      "cjk_ratio": {
+        "中文理解": 0.79,
+        "关键词": 0.0,
+        "为什么这样写": 0.81,
+        "句子结构": 0.3,
+        "表达方式": 0.52
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 99,
+        "关键词": 0,
+        "为什么这样写": 78,
+        "句子结构": 35,
+        "表达方式": 49
+      },
+      "cjk_ratio": {
+        "中文理解": 0.84,
+        "关键词": 0.0,
+        "为什么这样写": 0.89,
+        "句子结构": 0.2,
+        "表达方式": 0.38
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 83,
+        "关键词": 0,
+        "为什么这样写": 71,
+        "句子结构": 42,
+        "表达方式": 39
+      },
+      "cjk_ratio": {
+        "中文理解": 0.74,
+        "关键词": 0.0,
+        "为什么这样写": 0.63,
+        "句子结构": 0.31,
+        "表达方式": 0.33
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 82,
+        "关键词": 0,
+        "为什么这样写": 78,
+        "句子结构": 30,
+        "表达方式": 44
+      },
+      "cjk_ratio": {
+        "中文理解": 0.92,
+        "关键词": 0.0,
+        "为什么这样写": 0.85,
+        "句子结构": 0.34,
+        "表达方式": 0.34
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 40,
+        "关键词": 0,
+        "为什么这样写": 64,
+        "句子结构": 21,
+        "表达方式": 31
+      },
+      "cjk_ratio": {
+        "中文理解": 0.51,
+        "关键词": 0.0,
+        "为什么这样写": 0.61,
+        "句子结构": 0.16,
+        "表达方式": 0.28
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 44,
+        "关键词": 0,
+        "为什么这样写": 85,
+        "句子结构": 27,
+        "表达方式": 41
+      },
+      "cjk_ratio": {
+        "中文理解": 0.73,
+        "关键词": 0.0,
+        "为什么这样写": 0.83,
+        "句子结构": 0.2,
+        "表达方式": 0.51
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 23,
+        "关键词": 0,
+        "为什么这样写": 65,
+        "句子结构": 28,
+        "表达方式": 26
+      },
+      "cjk_ratio": {
+        "中文理解": 0.85,
+        "关键词": 0.0,
+        "为什么这样写": 0.79,
+        "句子结构": 0.36,
+        "表达方式": 0.44
+      }
+    },
+    {
+      "block": "原句9",
+      "cjk": {
+        "中文理解": 71,
+        "关键词": 0,
+        "为什么这样写": 76,
+        "句子结构": 20,
+        "表达方式": 41
+      },
+      "cjk_ratio": {
+        "中文理解": 0.89,
+        "关键词": 0.0,
+        "为什么这样写": 0.84,
+        "句子结构": 0.25,
+        "表达方式": 0.35
+      }
+    },
+    {
+      "block": "原句10",
+      "cjk": {
+        "中文理解": 22,
+        "关键词": 0,
+        "为什么这样写": 92,
+        "句子结构": 30,
+        "表达方式": 35
+      },
+      "cjk_ratio": {
+        "中文理解": 0.85,
+        "关键词": 0.0,
+        "为什么这样写": 0.89,
+        "句子结构": 0.48,
+        "表达方式": 0.42
+      }
+    }
+  ],
+  "form": {
+    "h1": "Epilogue",
+    "h1_shape_ok": true,
+    "nav_count": 0,
+    "nav_count_ok": true,
+    "nav_counts": [
+      0
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "句子结构",
+      "表达方式"
+    ],
+    "blocks": 10,
+    "block_median": 8,
+    "block_range": [
+      4,
+      15
+    ],
+    "profile": "non-fiction",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "句子结构",
+      "表达方式"
+    ],
+    "profile_optional": [],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 10,
+    "quote_long": 0,
+    "segments": 11,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 1614,
+    "block_target": [
+      3,
+      5
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 44 章中位 8、最高 15（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

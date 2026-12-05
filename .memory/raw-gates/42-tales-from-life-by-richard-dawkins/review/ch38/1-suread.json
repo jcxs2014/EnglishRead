@@ -1,0 +1,55 @@
+{
+  "book": "42-tales-from-life-by-richard-dawkins",
+  "chapter": "ch38",
+  "text": "text/ch38_37_the_gastropod_s_tale.txt",
+  "facts": [
+    {
+      "fact": "腹足类（gastropods）是蜗牛及其近缘软体动物，其贝壳是一条盘卷的管，被包含在 Raup 立方体之内。",
+      "anchor": "Gastropods are snails and related molluscs.",
+      "start": 90,
+      "end": 133
+    },
+    {
+      "fact": "作者的模型假定只有三个基因（等位基因）决定贝壳在立方体中的位置，即 flare 基因、verm 基因和 spire 基因。",
+      "anchor": "The model assumes that only three genes (alleles) govern the position of a shell in the cube",
+      "start": 1914,
+      "end": 2006
+    },
+    {
+      "fact": "作者进行人工选择实验时，屏幕上有九只计算机生成的蜗牛（或菊石等），它们因在立方体中互为近邻而看起来非常相似。",
+      "anchor": "I was confronted with nine computer-generated snails",
+      "start": 1397,
+      "end": 1449
+    },
+    {
+      "fact": "作者用偏心率约 0.8、比鸡蛋更细长的橙色椭圆演示：当上一圈椭圆管“侵占”下一圈时，相减后的剩余部分（蓝线轮廓）呈泪滴形。",
+      "anchor": "The orange ellipses have an eccentricity of about 0.8, slimmer than a chicken egg.",
+      "start": 4188,
+      "end": 4270
+    },
+    {
+      "fact": "作者指出 Vermicularia 的壳先以正统 Turritella 式螺旋生长八圈，之后其生长模式脱离常规，走入立方体中最狂野的区域。",
+      "anchor": "After eight turns around an orthodox turritelline spiral",
+      "start": 6654,
+      "end": 6710
+    },
+    {
+      "fact": "作者说明 Partula suturalis 的壳旋向受遗传控制，且左旋为显性。",
+      "anchor": "Handedness is under genetic control, with left-handedness dominant.",
+      "start": 8049,
+      "end": 8116
+    },
+    {
+      "fact": "作者把两只计算机生成贝壳编程为初始 spire 很高、随后在发育中系统性降低，从而复现 Maureus tigris 与 Conus generalis 实物的尖顶外观。",
+      "anchor": "They were programmed with an initially high spire that systematically decreased as they developed.",
+      "start": 8720,
+      "end": 8818
+    },
+    {
+      "fact": "作者称 D'Arcy Thompson 的《Growth and Form》一书中最著名的一章是最后一章“On the theory of transformations”。",
+      "anchor": "On the theory of transformations",
+      "start": 10332,
+      "end": 10364
+    }
+  ]
+}

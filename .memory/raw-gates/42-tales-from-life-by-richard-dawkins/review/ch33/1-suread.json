@@ -1,0 +1,55 @@
+{
+  "book": "42-tales-from-life-by-richard-dawkins",
+  "chapter": "ch33",
+  "text": "text/ch33_32_the_nudibranch_s_tale.txt",
+  "facts": [
+    {
+      "fact": "道金斯开篇承认自己忍不住先做审美判断，说这些海蛞蝓美得离奇，并用彩色照片补充 Haeckel 的粉彩色调画作，以展现裸鳃类鲜艳的色泽。",
+      "anchor": "Haeckel chose more pastel shades",
+      "start": 210,
+      "end": 242
+    },
+    {
+      "fact": "裸鳃类吃刺胞动物，但不消化其刺丝囊，而是把刺丝囊转移到自己的皮肤上（尤其是背部触手状突起），转移后的刺丝囊仍能发射防卫。",
+      "anchor": "But instead of digesting the nematocysts, they transfer them to their own skin",
+      "start": 964,
+      "end": 1042
+    },
+    {
+      "fact": "Tritonia 平时像陆生蛞蝓一样在海底爬行，一旦察觉危险的海星捕食者，就猛缩足部肌肉把自己弹起，靠痉挛式收缩游出一段安全距离再落回海底。",
+      "anchor": "it hits the emergency button, violently contracting the foot muscles",
+      "start": 2467,
+      "end": 2535
+    },
+    {
+      "fact": "Willows 利用裸鳃类有巨大且可逐个命名的神经细胞，在 Tritonia 脑中命名了约五十个大神经细胞，且在每个个体中都能重复识别。",
+      "anchor": "Willows was able to name about fifty large nerve cells",
+      "start": 4019,
+      "end": 4073
+    },
+    {
+      "fact": "对 Tritonia 的脑细胞 15 和 24 施加微弱电流，会收起身体左右两侧所有鳃。",
+      "anchor": "Brain cells 15 and 24, for instance, withdraw all the gills on both the left and right sides",
+      "start": 4846,
+      "end": 4938
+    },
+    {
+      "fact": "海星触发的逃逸游泳是一段约半分钟的交替肌肉收缩；对细胞簇中任意一个细胞施加单次电刺激即可触发整套 30 秒序列，但并非每次都成功。",
+      "anchor": "a single electric stimulus to any one of the cluster can trigger the whole 30-second sequence",
+      "start": 5840,
+      "end": 5933
+    },
+    {
+      "fact": "Willows 的同事 Derek Dorsett 从离体脑（无虫体，只有脑和若干神经）记录神经冲动，发现脑有时会输出与逃逸游泳痉挛节律完全相同的冲动模式。",
+      "anchor": "Willows’s colleague Derek Dorsett recorded nerve impulses from nerves leading out of a detached brain",
+      "start": 6227,
+      "end": 6328
+    },
+    {
+      "fact": "神经生物学家 David Bentley 和 Ron Hoy 发现，太年幼还不会鸣叫的蟋蟀若虫，其中枢神经系统已能产生与成虫歌声相同的节律性神经冲动模式。",
+      "anchor": "the neurobiologists David Bentley and Ron Hoy found that the central nervous system of a cricket nymph",
+      "start": 6830,
+      "end": 6932
+    }
+  ]
+}

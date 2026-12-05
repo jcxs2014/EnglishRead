@@ -1,0 +1,55 @@
+{
+  "book": "42-tales-from-life-by-richard-dawkins",
+  "chapter": "ch34",
+  "text": "text/ch34_33_the_pitcher_plant_s_tale.txt",
+  "facts": [
+    {
+      "fact": "食物链每一环约有10%的能量传递（即“10 per cent rule”），因此食草动物的生物量约为捕食它们的食肉动物的十倍。",
+      "anchor": "Only about 10 per cent of the energy gets through to each next level.",
+      "start": 463,
+      "end": 532
+    },
+    {
+      "fact": "捕蝇草的陷阱在不到半秒内闭合，速度堪比动物肌肉，由感觉毛被触碰触发，雨滴等无生命移动物不会触发，移动昆虫需触碰两根毛或同一根毛两次。",
+      "anchor": "The trap shuts at a speed worthy of animal muscle, taking less than half a second.",
+      "start": 1417,
+      "end": 1499
+    },
+    {
+      "fact": "猪笼草瓶口一圈加厚的唇叫 peristome，植物在此分泌花蜜，唇面湿滑，昆虫踩上去便滑入瓶中的水里溺死并被酶消化。",
+      "anchor": "The nectar is secreted around the rim of the pitcher, a thickened lip called the peristome.",
+      "start": 3115,
+      "end": 3206
+    },
+    {
+      "fact": "部分猪笼草不只捕野物，还养着被称为 nepenthephiles 的“家养动物”（蛆、螨、蜘蛛等），它们已对消化酶免疫，用下颚替植物嚼碎猎物，死后或蜕下的壳也归植物所有。",
+      "anchor": "they also keep what we can call domestic animals known as nepenthephiles",
+      "start": 3936,
+      "end": 4008
+    },
+    {
+      "fact": "马来西亚有小型的红色螃蟹特别喜欢猪笼草，会偷走瓶中的昆虫猎物，有时自己也陷进去被困。",
+      "anchor": "In Malaysia there are small red crabs with a special affinity for pitcher plants",
+      "start": 4997,
+      "end": 5077
+    },
+    {
+      "fact": "作者认为 nepenthephiles 不像寄生虫而像受雇的帮手：瓶中的水没有像死水那样发臭，反而富含氧气，瓶内壁细胞比外壁含更多叶绿素，提示植物可能在向瓶液泵氧。",
+      "anchor": "The water in the pitcher does not become foetid as you’d expect of stagnant water.",
+      "start": 5447,
+      "end": 5529
+    },
+    {
+      "fact": "某些 Nepenthes 的滑溜只限于加厚的瓶唇且仅在湿润时生效，作者推断这种时滑时不滑是榨取蚂蚁社会性招募习性的狡计：干燥时工蚁回巢留化学踪迹招来同伴，下次下雨瓶唇变滑，植物便坐享蚁宴。",
+      "anchor": "It looks as though the intermittent on-again, off-again slipperiness is a cunning device to exploit the social recruiting habit of ants.",
+      "start": 7486,
+      "end": 7622
+    },
+    {
+      "fact": "布里斯托大学的 Ulrike Bauer 及同事在婆罗洲用滴灌水器操控 Nepenthes rafflesiana 单个捕虫瓶的干湿，结果时干时湿的瓶唇比持续湿滑的瓶抓到更多蚂蚁。",
+      "anchor": "The idea has been tested in ingenious experiments in Borneo by Ulrike Bauer of the University of Bristol and her colleagues.",
+      "start": 7625,
+      "end": 7749
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "book": "42-tales-from-life-by-richard-dawkins",
+  "chapter": "ch22",
+  "text": "text/ch22_21_the_mushroom_s_tale.txt",
+  "facts": [
+    {
+      "fact": "真菌不属于植物，而与动物亲缘更近；它们自成一界，与动物、植物、原生生物、细菌、古菌平级。",
+      "anchor": "fungi are not plants. They are actually more closely related to animals",
+      "start": 135,
+      "end": 206
+    },
+    {
+      "fact": "可见的蘑菇只是“冰山一角”，真正的主体是地下菌丝体网络；单株蜜环菌的菌丝体横跨可超过一公里。",
+      "anchor": "The mycelium of a single honey fungus can measure more than a kilometre across",
+      "start": 2206,
+      "end": 2284
+    },
+    {
+      "fact": "蘑菇可在一夜之间冒出，其生长产生的压力足以顶起沉重的铺路石板。",
+      "anchor": "A field mushroom can spring up overnight. The pressure a growing mushroom can exert is capable of pushing up heavy paving stones",
+      "start": 2477,
+      "end": 2605
+    },
+    {
+      "fact": "真菌的菌丝体像“反过来的肠道”：菌丝钻入食物内部，以数量多、直径小来扩大接触面积。",
+      "anchor": "A fungal mycelium is a kind of inverse intestine",
+      "start": 3539,
+      "end": 3587
+    },
+    {
+      "fact": "若干白蚁属在巢内栽培“菌圃”，把嚼碎的木头喂给真菌，由真菌把木头分解成白蚁可利用的形式。",
+      "anchor": "Several termite genera cultivate fungus gardens inside their gigantic castles, feeding chewed-up wood to the fungi",
+      "start": 4983,
+      "end": 5097
+    },
+    {
+      "fact": "新大陆切叶蚁采集大量鲜叶在地下巢中堆肥、种菌；其栽培的真菌约在一千万年前被驯化，且这些蚂蚁只吃这一种菌。",
+      "anchor": "domesticated by ants perhaps 10 million years ago, and these ants eat nothing else",
+      "start": 5845,
+      "end": 5927
+    },
+    {
+      "fact": "菌根为植物供应磷酸盐等矿质养分，作为交换获得光合作用产生的碳化合物。",
+      "anchor": "Mycorrhizae supply the plant with mineral nutrients such as phosphates. In exchange, they receive carbon compounds",
+      "start": 6798,
+      "end": 6912
+    },
+    {
+      "fact": "作者怀疑“树木之间利他互助、互发虫害警告”之说；他认为真菌才是主动方，以自身利益在地下经济中“向富树征税补贴穷树”。",
+      "anchor": "Fungi are managing the underground economy in their own interest, taxing rich trees to support poor trees",
+      "start": 8983,
+      "end": 9088
+    }
+  ]
+}
