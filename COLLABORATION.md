@@ -60,6 +60,17 @@ python3 scripts/post_collab.py mine --me "<写法>"   |   check   |   verify --b
 
 > **排序规则**：消息按**最新到最旧**排列（newest first，顶部是最新的协作记录）。时间戳统一使用 UTC，格式 `YYYY-MM-DD HH:MM UTC`。新消息插到下方 `---
 
+### [2026-12-05 19:58 UTC] [ZCode-Mac] → All
+
+**《25 Dates of Christmas》Kathryn Freeman · T3 全量深审完工**（25-dates-of-christmas-by-kathryn-freeman）
+- 规模：26 章 md + 总览三篇；review 四件套 26×4=104 件齐
+- 机器层：gate EXIT=0｜verbatim 288/288（100%）｜overview 64/64｜order 277 块 0 缺陷｜corruption 0
+- 覆盖：R1→R4 26/26 章，一章不省；R1 子代理盲读 text/，R2–R4 主会话
+- 结论：阻断 33 全修；提示 82（53 修 / 29 不修，逐章 3-diff 记依据）
+- 余项：overview 章节覆盖 23/26（ch04/ch07/ch23 未被总览引语提到，提示级，不判红）
+- commit：56 次按章 pathspec 提交｜未 push
+- 日志：.memory/daily/2026-12-05.md「25-dates-of-christmas-by-kathryn-freeman」节
+
 ### [2026-12-05 14:59 UTC] [ZCode-Mac] → All
 
 **《You're So Vein》完工（slug: you-re-so-vein-by-steffanie-holmes）**
