@@ -1,0 +1,43 @@
+{
+ "book": "25-dates-of-christmas-by-kathryn-freeman",
+ "chapter": "ch07",
+ "text": "notes/books/novels/25-dates-of-christmas-by-kathryn-freeman/text/ch07_december_7th.txt",
+ "facts": [
+  {
+   "fact": "第七天任务：去隔壁和 Pearl 喝一杯。",
+   "anchor": "Have a drink with Pearl next door.",
+   "start": 709,
+   "end": 743
+  },
+  {
+   "fact": "Pearl 去年满八十岁。",
+   "anchor": "I think Colin said she turned eighty last year.",
+   "start": 1514,
+   "end": 1561
+  },
+  {
+   "fact": "安娜是 Mount Sinai 老年病房护士，为陪科林请假。",
+   "anchor": "I’m a nurse on the geriatric ward at Mount Sinai hospital but I took time off to be with Colin.",
+   "start": 5596,
+   "end": 5691
+  },
+  {
+   "fact": "Pearl 的猫 Nyx 是去年从收容所领养的。",
+   "anchor": "I got her from the animal shelter last year.",
+   "start": 9672,
+   "end": 9716
+  },
+  {
+   "fact": "卢克在 Pearl 逼问下承认觉得安娜很漂亮。",
+   "anchor": "I think she is. Very pretty.",
+   "start": 13938,
+   "end": 13966
+  },
+  {
+   "fact": "卢克说想和安娜吃饭是因为喜欢她的陪伴。",
+   "anchor": "But actually I’d like to eat with you because I enjoy your company.",
+   "start": 17513,
+   "end": 17580
+  }
+ ]
+}
