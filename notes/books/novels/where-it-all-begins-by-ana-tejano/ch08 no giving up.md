@@ -139,7 +139,7 @@ modified: "2026-12-05"
 
 **关键词**：The battle isn’t over yet / keep fighting / if we don’t, who will? / no matter how long it takes / Promise me you won’t give up
 
-**为什么这样写**：这是全篇的题眼，也是标题的来源。她没有说"一切都会好起来"，只说"战斗还没结束"——承认现实，再要求坚持。if we don't, who will? 把责任从"政府"转回"我们"，和前面 Nico 的愤怒形成一个闭环。Promise me 是请求，也是把彼此绑在同一场战斗里的方式。
+**为什么这样写**：这是全篇的题眼，也是标题的来源。她没有说"一切都会好起来"，只说"战斗还没结束"——承认现实，再要求坚持。if we don't, who will? 把责任从"政府"转回"我们"，和前面他的愤怒形成一个闭环。Promise me 是请求，也是把彼此绑在同一场战斗里的方式。
 
 **读者视角提示**：剧本以 FADE TO BLACK 收尾，没有给胜利，只给了一个承诺。这个结尾的重量，来自前面所有的疲惫、愤怒和移民幻想——他们不是不知道有多难，是知道了还选择留下。
 

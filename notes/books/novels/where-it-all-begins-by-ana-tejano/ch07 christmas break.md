@@ -46,9 +46,9 @@ modified: "2026-12-05"
 
 **关键词**：One, two, three / set the candles / dropped the coins / usual prayers / the girl in Manila / already starting to miss
 
-**为什么这样写**：一、二、三的数数，把点蜡烛写成一个小仪式；第三支蜡烛在第二章是"特别的意向"，这里成了具体的她。作者不写"他为她祈祷"，而写"祈祷到那个女孩时笑得更开"——笑是漏出来的，比任何说明都真。the girl in Manila 这个说法既亲昵又克制，像他不肯在祈祷里直呼其名。
+**为什么这样写**：一、二、三的数数，把点蜡烛写成一个小仪式；第三支蜡烛在 ch02 是"特别的意向"，这里成了具体的她。作者不写"他为她祈祷"，而写"祈祷到那个女孩时笑得更开"——笑是漏出来的，比任何说明都真。the girl in Manila 这个说法既亲昵又克制，像他不肯在祈祷里直呼其名。
 
-**读者视角提示**：第三支蜡烛的伏笔在这里收了一半：第二章他还不知道她会不会回应，这一章她已经在电话那头了。
+**读者视角提示**：第三支蜡烛的伏笔在这里收了一半：ch02 他还不知道她会不会回应，这一章她已经在电话那头了。
 
 ---
 
@@ -106,9 +106,9 @@ modified: "2026-12-05"
 
 **关键词**：And that’s it / her voice small again / not his girlfriend anymore / never do that again
 
-**为什么这样写**：前面还在滔滔不绝地抱怨，这一句突然收小，像是说着说着撞到了墙。I'm not his girlfriend anymore 是对自己的提醒，不只是对他说的；We will never do that again 里的 we 还没有完全改成 they——她用的仍是她和 James 的旧主语。作者让她自己说出这句话，比任何人替她宣布都更有分量。
+**为什么这样写**：前面还在滔滔不绝地抱怨，这一句突然收小，像是说着说着撞到了墙。I'm not his girlfriend anymore 是对自己的提醒，不只是对他说的；We will never do that again 里的 we 还没有完全改成 they——她用的仍是她和前任的旧主语。作者让她自己说出这句话，比任何人替她宣布都更有分量。
 
-**读者视角提示**：这句"我再也不是他女朋友了"是全章的转折：她第一次用现在时确认结束。下一块 Nico 的回应，决定她能不能从这句话里走出来。
+**读者视角提示**：这句"我再也不是他女朋友了"是全章的转折：她第一次用现在时确认结束。下一块他的回应，决定她能不能从这句话里走出来。
 
 ---
 
@@ -118,7 +118,7 @@ modified: "2026-12-05"
 
 **关键词**：not a bright idea / trying not to sound too contemptuous / a bank manager / doesn’t sound very smart
 
-**为什么这样写**：他没有安慰她"别难过"，而是把矛头对准 James 的判断力：一个银行经理，居然不会安排购物。bank manager 这个身份被他拿来当反讽的支点，既刻薄又好笑。trying not to sound too contemptuous 说明他是故意的，只是收着劲——他知道她需要的不是道理，是有人站在她这边。
+**为什么这样写**：他没有安慰她"别难过"，而是把矛头对准对方的判断力：一个银行经理，居然不会安排购物。bank manager 这个身份被他拿来当反讽的支点，既刻薄又好笑。trying not to sound too contemptuous 说明他是故意的，只是收着劲——他知道她需要的不是道理，是有人站在她这边。
 
 **读者视角提示**：下一块她笑了。作者没有让她"原谅"或"放下"，而是让她先笑出来——有时候，替她骂一句比劝她善良更有用。
 
@@ -148,7 +148,7 @@ modified: "2026-12-05"
 
 **关键词**：when he’s back / if she’d let him / take the sadness away / bring the joy back / truly laugh and smile again / couldn’t wait to see her
 
-**为什么这样写**：这一块是整章的落点，也是 Nico 第一次把心愿说成行动：不是"我希望她快乐"，是"我想成为那个让她快乐的人"。if she'd let him 保留了退路，说明他知道自己没有资格替她决定；take the sadness away 则回指第一章"最悲伤的眼睛"，把全书的题眼接了过来。最后一句 couldn't wait 把前面所有的克制都放掉，露出一个等不及的普通男人。
+**为什么这样写**：这一块是整章的落点，也是 Nico 第一次把心愿说成行动：不是"我希望她快乐"，是"我想成为那个让她快乐的人"。if she'd let him 保留了退路，说明他知道自己没有资格替她决定；take the sadness away 则回指 ch01"最悲伤的眼睛"，把全书的题眼接了过来。最后一句 couldn't wait 把前面所有的克制都放掉，露出一个等不及的普通男人。
 
 **读者视角提示**：注意这句话里没有"爱"字，却比"我爱你"更像承诺：他要的不是她立刻回应，是等她愿意的时候，由他来把悲伤拿走。
 
