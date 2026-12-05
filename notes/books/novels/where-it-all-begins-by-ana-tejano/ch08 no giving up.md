@@ -13,7 +13,7 @@ modified: "2026-12-05"
 
 **Tropes 兑现/反转**：
 - 异地视频：整篇只有一块屏幕，两个人靠声音和表情撑着
-- 灾后疲惫：她通宵监测台风，他隔着屏幕心疼
+- 灾后疲惫：她深夜监测台风，他隔着屏幕心疼
 - 一起吐槽政府：不劝她正能量，先陪她把火发完
 - 移民幻想：新西兰、霍比特人、更好的治理，短暂逃离现实
 - 不放弃的承诺：标题在最后一句被点出来
@@ -96,7 +96,19 @@ modified: "2026-12-05"
 
 ---
 
-> **原句 7:** "It’s just...there is NO plan!
+> **原句 7:** "It’s still going. On paper everything looks great: the home school program is almost done, and we’re submitting it for approval next week. We also just closed the deal with Rain and her company for the online learning system they’re providing. I’m pretty sure everything will be ready for whenever school starts again, but..."
+
+**中文理解**："还在推进。纸面上一切看起来都很好：在家上学计划快完成了，下周就提交审批。我们刚和 Rain 的公司敲定协议，由他们提供在线学习系统。我相当确定，等学校复课时一切都会准备好，可是……"
+
+**关键词**：still going / on paper / home school program / submitting it for approval / closed the deal with Rain / online learning system
+
+**为什么这样写**：这一块先说"纸面上都很好"，再留一个 but——好话越具体，后面的爆发越有落差。home school program、approval、Rain 的在线学习系统，都是他真正在做的事；Rain 又是 Faith 的朋友，这条线把两个人的世界悄悄连上。最后那个省略号是气口：他还没说完，下一块就把"纸面很好"和"实际没人动"撕开。
+
+**读者视角提示**：注意"on paper"这个限定词：他不是在报喜，是在给后面的"没有计划"搭台阶。越是列得清楚，越显得他憋了很久。
+
+---
+
+> **原句 8:** "It’s just...there is NO plan!
 > We have a plan, but the people we need to work with, the ones who have the power to move things? Nothing!"
 
 **中文理解**："只是……根本没有计划！我们有计划，可那些我们需要合作的人、那些真正有权推动事情的人？什么都没有！"
@@ -109,7 +121,7 @@ modified: "2026-12-05"
 
 ---
 
-> **原句 8:** "(hesitant) Nico, have you ever thought of…well, leaving? Migrating to another place?"
+> **原句 9:** "(hesitant) Nico, have you ever thought of…well, leaving? Migrating to another place?"
 
 **中文理解**：（迟疑地）Nico，你有没有想过……嗯，离开？移民去别的地方？
 
@@ -121,19 +133,19 @@ modified: "2026-12-05"
 
 ---
 
-> **原句 9:** "French Fries, I hope you don’t forget that what you do—it matters. Because of you, communities will be ready to face any risk, parents can provide for their children and they can rebuild their lives again. The ocean won’t be complete if not for those individual drops, so your drop is important. Don’t forget that, okay?"
+> **原句 10:** "French Fries, I hope you don’t forget that what you do—it matters. Because of you, communities will be ready to face any risk, parents can provide for their children and they can rebuild their lives again. The ocean won’t be complete if not for those individual drops, so your drop is important. Don’t forget that, okay?"
 
 **中文理解**："French Fries，我希望你别忘了，你做的事——是有意义的。因为你，社区才能准备好面对任何风险；父母才能养活孩子，才能重新把生活建起来。海洋少了每一滴水都不完整，所以你那一滴很重要。别忘了，好吗？"
 
 **关键词**：what you do—it matters / communities will be ready / rebuild their lives / individual drops / your drop is important
 
-**为什么这样写**：他没有否定她刚才想逃的念头，而是把话题拉回她做过的事：ready to face any risk、rebuild their lives，都是具体的成果。individual drops 的比喻很朴素，甚至有点老套，但放在她刚说完"我们的努力像丢进海里的一滴"之后，正好接住她的原话，把"无意义"翻成"不可缺少"。最后一句 Don't forget that, okay? 是请求，不是命令。
+**为什么这样写**：他没有否定她刚才想逃的念头，而是把话题拉回她做过的事：ready to face any risk、rebuild their lives，都是具体的成果。individual drops 的比喻很朴素，甚至有点老套，但正好把"无意义"翻成"不可缺少"。最后一句 Don't forget that, okay? 是请求，不是命令。
 
 **读者视角提示**：这段话之所以不显得说教，是因为他先陪她骂了政府、聊了移民，等她情绪落地才说。安慰的顺序很重要：先站队，再讲意义。
 
 ---
 
-> **原句 10:** "The battle isn’t over yet, okay? I don’t know how or when it will end, but I know that we have to keep fighting because if we don’t, who will? We will win this, no matter how long it takes. Promise me you won’t give up."
+> **原句 11:** "The battle isn’t over yet, okay? I don’t know how or when it will end, but I know that we have to keep fighting because if we don’t, who will? We will win this, no matter how long it takes. Promise me you won’t give up."
 
 **中文理解**："战斗还没结束，好吗？我不知道它会怎么结束、什么时候结束，但我知道我们必须继续打下去——如果我们不打，谁来打？不管要多久，我们都会赢。答应我，你别放弃。"
 
@@ -142,6 +154,24 @@ modified: "2026-12-05"
 **为什么这样写**：这是全篇的题眼，也是标题的来源。她没有说"一切都会好起来"，只说"战斗还没结束"——承认现实，再要求坚持。if we don't, who will? 把责任从"政府"转回"我们"，和前面他的愤怒形成一个闭环。Promise me 是请求，也是把彼此绑在同一场战斗里的方式。
 
 **读者视角提示**：剧本以 FADE TO BLACK 收尾，没有给胜利，只给了一个承诺。这个结尾的重量，来自前面所有的疲惫、愤怒和移民幻想——他们不是不知道有多难，是知道了还选择留下。
+
+---
+
+> **原句 12:** "Nico stares at her, unable to speak for a while. Then a smile breaks out of his face, a wide and true one.
+>
+>
+> NICO
+>
+>
+> “No giving up. Promise.”"
+
+**中文理解**：Nico 看着她，好一会儿说不出话。然后一个笑容从他脸上绽开，宽大而真实。"不放弃。我保证。"
+
+**关键词**：unable to speak / a smile breaks out / wide and true / No giving up / Promise
+
+**为什么这样写**：她说完那段战斗宣言，他没有立刻回答——unable to speak 让承诺先沉一下，再让笑"破"出来。a wide and true one 是全篇最松的一笔：不是被说服，是被她点着了。No giving up. Promise. 两个短句把标题原样接住，也把两个人的关系写成并肩：她说"我们打"，他答"我保证"。
+
+**读者视角提示**：FADE TO BLACK 之前，作者只给了这一个笑和两个短句。没有胜利、没有解封，只有两个人约好继续打——这就是这篇番外的分量。
 
 ## 本章词汇
 
