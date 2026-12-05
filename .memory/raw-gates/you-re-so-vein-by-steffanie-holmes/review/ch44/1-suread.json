@@ -1,0 +1,24 @@
+{
+  "chapter": "ch44",
+  "text": "text/ch44_chapter_44_the_killer.txt",
+  "facts": [
+    {
+      "fact": "以杀手第一人称开场：她确认目标是达姆菲尔（Dhampir），连声重复这一发现，意识到这会改变一切。",
+      "anchor": "SHE’S DHAMPIR.\n\n\nShe’s Dhampir.",
+      "start": 46,
+      "end": 77
+    },
+    {
+      "fact": "杀手判断“达姆菲尔”身份让整个计划与认知都被推翻，必须重新打算。",
+      "anchor": "This changes everything.",
+      "start": 80,
+      "end": 104
+    },
+    {
+      "fact": "章末钩子：杀手承认自己已经犯下大错，暗示她此前对目标或相关的人做了不可挽回的事。",
+      "anchor": "I’ve made a terrible mistake.",
+      "start": 107,
+      "end": 136
+    }
+  ]
+}
