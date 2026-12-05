@@ -45,7 +45,7 @@ modified: "2026-12-06"
 > **原句 5:** "Some part of me stood very still behind my own eyes and said don’t, and it was the part that had walked away from the Valdenmere road, and it was not the part that owned my hand. My hand belonged to the drills."
 
 **中文理解**：我身体里有某一部分知道。这一点我要记在案上。我眼睛后面有某一部分站着一动不动，说“别”，那是从 Valdenmere 公路上走掉的那一部分，而它不是拥有我手的那一部分。我的手属于操练。
-**关键词**：Some part of me knew、said don't、not the part that owned my hand、belonged to the drills
+**关键词**：said don't、not the part that owned my hand、belonged to the drills
 **为什么这样写**：她把自我拆成两半：判断的她与执行的手。用“拥有”这个词，说明她对自己的身体没有主权；“属于操练”则把责任推给训练，而不是意志。这句是全章最诚实也最可怕的自述：她知道错，但她的手不听她的。
 **读者视角提示**：注意“I want that on the record”——她在向读者作证，仿佛预知事后会被审判。
 

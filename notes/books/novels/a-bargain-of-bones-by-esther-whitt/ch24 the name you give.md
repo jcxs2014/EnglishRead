@@ -6,7 +6,7 @@ modified: "2026-12-06"
 # 24. Chapter Twenty-Four
 
 ## 本章导航
-- **一句话概括**：六天后两人回到 Veilhome：Ossian 用墓穴里的骨头把自己拼回来，Donn 撑到看见她的脸才散，留下一段没有仪式的民间祝福；Marleaux 把 Ossian 的第一页账簿给她看——上面写着“她没有给我命名，这一点很重要”；随后三封信报来：Petra 在祝圣礼上公开说“我不 consent”并带两个见习修女骑马走了，Nesta 在分发抄本，Soren 在牢里反复背诵誓言；两人在雨后的院子里把“选择”说清楚，交换一把普通的钥匙；四个月后她磨一把没有任何符文、只会切的钢剑，而远方的下一任 High Intercessor 收到了第一份译本，下令唤醒深备队。
+- **一句话概括**：六天后两人回到 Veilhome：Ossian 用墓穴里的骨头把自己拼回来，Donn 撑到看见她的脸才散，留下一段没有仪式的民间祝福；Marleaux 把 Ossian 的第一页账簿给她看——上面写着“她没有给我命名，这一点很重要”；随后三封信报来：Petra 在祝圣礼上公开表示不同意并带两个见习修女骑马走了，Nesta 在分发抄本，Soren 在牢里反复背诵誓言；两人在雨后的院子里把“选择”说清楚，交换一把普通的钥匙；四周后她磨一把没有任何符文、只会切的钢剑，而远方的下一任 High Intercessor 收到了第一份译本，下令唤醒深备队。
 - **情感弧线位置**：收束与余波章。从归来的疲惫，到送别与命名，到胜利的具体形状（三个女孩、几份抄本），到两个人的自由选择，最后以一个不祥的远景收尾。
 - **Tropes 兑现/反转**：兑现归家、遗言、情书、战后日常；反转“胜利”——它不是大合唱，是三个女孩偷马；反转“命名”——名字由自己给；反转“结局”——最后一页把镜头交给新的敌人。
 - **人物弧线**：Seraphina 从“被命名/被使用”的人变成自己命名、自己选择的人；她接受了一把“只会切”的剑，也接受了爱需要每天重新选择。
@@ -33,12 +33,12 @@ modified: "2026-12-06"
 **中文理解**：愿你在一栋回应你钥匙的房子里暖和。愿你被你自己给的名字称呼，并愿它站得住。
 **关键词**：a house that answers to your key、the name you give、may it hold
 **为什么这样写**：祝福把“家”定义为“回应你的钥匙”，把“名字”定义为“你自己给的”。这两句与全书所有“别人给你命名”的场景相反；而“may it hold”是一个愿望，不是保证——名字需要被维持。
-**读者视角提示**：注意“the name you give”：不是“真名”，是自选名。这与 Ossian 的账簿、Petra 的“我不 consent”构成同一主题。
+**读者视角提示**：注意“the name you give”：不是“真名”，是自选名。这与 Ossian 的账簿、Petra 的“不同意”构成同一主题。
 
 > **原句 4:** "Six days he could have let go. Any hour after that. He wanted to see your face first.”"
 
 **中文理解**：尖塔沉下去的那天早上，他就已经很薄了。我们还在屋顶上的时候，我通过符文感到他变薄。他本可以六天前就放手。之后的任何一个小时都可以。他想先看到你的脸。
-**关键词**：He was thin、could have let go、any hour、wanted to see your face first
+**关键词**：could have let go、any hour、wanted to see your face first
 **为什么这样写**：Donn 的死被写成一次等待：不是被留住，是自己选择多撑六天。最后一句把“见你最后一面”从俗套里救出来——他要的不是告别，是确认她回来了。
 **读者视角提示**：注意“through the runes”：Marleaux 能感到他变薄，说明这栋房子本身是一张感知网。
 
@@ -59,7 +59,7 @@ modified: "2026-12-06"
 > **原句 7:** "It’s no hardship. I’ve grown used to having you at the table. I don’t intend to lose you to a careless mile.”"
 
 **中文理解**：这不算苦。我已经习惯餐桌上有你。我不打算因为一英里的大意就失去你。
-**关键词**：no hardship、used to having you at the table、not intend to lose you、a careless mile
+**关键词**：no hardship、used to having you at the table、a careless mile
 **为什么这样写**：Marleaux 的告白方式是“风险管理”：她把“不想失去你”说得像一条巡逻纪律。这种笨拙的务实正是她的语言，而“餐桌”是她能给的最具体的归属。
 **读者视角提示**：注意她说这话时没有看对方：她在整理围巾，用动作遮住表情。
 
@@ -108,7 +108,7 @@ modified: "2026-12-06"
 > **原句 14:** "No runes along the fuller. No weight on the soul when I lifted it. It did nothing but cut."
 
 **中文理解**：普通的钢。Ossian 在东翼的箱子里找到的，一把两百年前有人丢下的剑；我用一个下午又一个下午把锈磨掉，重新开出一道能撑住的刃。没有符文沿着血槽。举起来时灵魂上没有重量。它除了切什么也不做。
-**关键词**：Plain steel、ground the rust off、No runes、No weight on the soul、nothing but cut
+**关键词**：No runes、No weight on the soul、nothing but cut
 **为什么这样写**：结尾的剑是对 Dawnblade 的完整反面：无符文、无灵魂重量、无意见。它只是一件工具，而工具可以被放下。这是她重新做一个人的标志。
 **读者视角提示**：注意“It did nothing but cut”：在这个世界里，“只做一件事”是一种奢侈的自由。
 
@@ -154,4 +154,4 @@ modified: "2026-12-06"
 | gate | 大门 | The Warden stood at the perimeter where he always stood. |
 
 ## 一句话总结
-她在回家的六天里送走了等到见她最后一面才散的 Donn，读到 Ossian 账簿上“她没有给我命名”的批注，收到 Petra 公开拒绝祝圣并带两个女孩骑马走掉的信；然后她在雨后院子里把“我要每天早上被一个本可以选别人的人选中”说完，接过一把普通的钥匙，四个月后磨一把只会切的钢剑——而远方的新任 High Intercessor 已经读到了译本，正在无声地唤醒深备队。
+她在回家的六天里送走了等到见她最后一面才散的 Donn，读到 Ossian 账簿上“她没有给我命名”的批注，收到 Petra 公开拒绝祝圣并带两个女孩骑马走掉的信；然后她在雨后院子里把“我要每天早上被一个本可以选别人的人选中”说完，接过一把普通的钥匙，四周后磨一把只会切的钢剑——而远方的新任 High Intercessor 已经读到了译本，正在无声地唤醒深备队。

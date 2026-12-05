@@ -101,7 +101,7 @@ modified: "2026-12-06"
 > **原句 13:** "It touched my left side, the side I could still feel, and ran along my ribs and up over my shoulder and was gone past me into the grey on the other side of the road."
 
 **中文理解**：它来了。它碰到我左侧——我还能感觉到的那一侧，沿着肋骨往上爬过肩膀，然后越过我，进了路另一边的灰雾里。
-**关键词**：It came、the side I could still feel、past me、into the grey
+**关键词**：the side I could still feel、past me、into the grey
 **为什么这样写**：考验被写成一次“经过”：那东西有明确的敌意，却没有攻击，只是擦过她的身体去往别处。她没有拔剑，也没有躲；她让它过去。这个动作比战斗更能说明她的改变——她学会了不回应。
 **读者视角提示**：注意“我还能感觉到的那一侧”：她被触碰的正好是仅剩有知觉的半边身体，恐惧因此有物理落点。
 

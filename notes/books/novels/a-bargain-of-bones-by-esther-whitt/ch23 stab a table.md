@@ -17,7 +17,7 @@ modified: "2026-12-06"
 > **原句 1:** "Choose. I’m not letting go of you. I’m not going up those stairs to kneel. There’s no version of this where you get to be the one who pays. Not for me. I won’t carry that.”"
 
 **中文理解**：选别的。喊声已经从我身上走光了。没有空气留给它了。选。我不会放开你。我不会走上那些台阶去跪下。这件事没有任何一个版本是让你来付账。不是为我。我不背这个。
-**关键词**：Choose something else、not letting go、not going up to kneel、you get to be the one who pays、won't carry that
+**关键词**：not letting go、not going up to kneel、you get to be the one who pays、won't carry that
 **为什么这样写**：她在体力耗尽时把话说成短句：选、放开、不跪、不背。这不是劝说，是把选项重新摆到对方面前——她把“替我死”从“礼物”重新定义为“我背不起的债”。
 **读者视角提示**：注意“Choose”出现两次：她把 Marleaux 曾经给她的“选择权”原样还回去。
 
@@ -38,7 +38,7 @@ modified: "2026-12-06"
 > **原句 4:** "The receiving shape. The seam wasn’t damage. It was a channel. This had never been an altar, not to the hands that cut the spirals. It was the first mouth of the harvest, the place the pattern in my blade had been made, and the only place a blade like mine could be unmade and have it count for anything."
 
 **中文理解**：接收的形状。裂缝不是损伤。它是一条通道。对那些刻螺旋的手来说，这从来不是祭坛。它是收成的第一张嘴，是我剑里那个图案被造出来的地方，也是唯一一个能把这样的剑毁掉、并且让它算数的地方。
-**关键词**：The receiving shape、not damage、a channel、never been an altar、the first mouth、only place
+**关键词**：The receiving shape、a channel、never been an altar、the first mouth、only place
 **为什么这样写**：四个否定句把“圣坛”逐层拆掉：不是损伤、不是祭坛、不是终点，而是源头。她终于找到正确的作用点——不是杀人，是拆掉模具。这也是全书对“去中心化抵抗”的最终答案。
 **读者视角提示**：注意“have it count for anything”：她要的不是破坏，是让破坏有效。
 
@@ -52,7 +52,7 @@ modified: "2026-12-06"
 > **原句 6:** "The other way. The way I’d found by accident in the ravine off the Ashcroft Road and once more in the dark, tied to a chair. I opened it and let the fire that lay under the burn, the fire that had been mine before any Intercessor touched my forehead with oil, come up out of my chest and down both arms into the steel."
 
 **中文理解**：不是走十五岁誓言在我体内切开的那条通道。走另一条。那条我在 Ashcroft 路边的沟里偶然找到、又在黑暗中被绑在椅子上用过一次的。我打开它，让烧伤下面那团火——在任何 Intercessor 用油碰我额头之前就属于我的火——从胸口升起，顺着两臂进入钢里。
-**关键词**：Not down the channel、The other way、before any Intercessor、mine、into the steel
+**关键词**：The other way、before any Intercessor、mine、into the steel
 **为什么这样写**：她明确区分两条通道：誓言的（向外抽）与自己的（向内给）。后者是她两次濒死时偶然发现的，现在被主动使用。这句话完成了“力量所有权”的回收：不是借神之火，是把自己的火灌进教团的工具。
 **读者视角提示**：注意“the fire that had been mine”：整本书的所有权争夺在这一句结算。
 
@@ -66,7 +66,7 @@ modified: "2026-12-06"
 > **原句 8:** "Broke, tip to guard, in a single instant, into pieces that came apart in the air around my fists and hung there for one impossible beat, dozens of them, every shard burning red along every edge, and for that beat I was holding a hilt with nothing above it while the linen around the grip smoked against my palms."
 
 **中文理解**：没有弯。没有裂。断了，从尖到护手，一瞬间断成碎片，碎片在她拳头周围的空气里散开、悬了不可想象的一拍；每一片边缘都烧得通红，而在那一拍里，我握着一个柄，上面什么也没有，柄上的亚麻布在我掌心冒烟。
-**关键词**：Not bent、Not cracked、Broke、tip to guard、a hilt with nothing above it
+**关键词**：Broke、tip to guard、a hilt with nothing above it
 **为什么这样写**：剑的死亡被写成一次“完整的断裂”：不是弯折，是从尖到护手同时碎掉。她握着一个空柄——九年的身份在这一刻变成一件冒烟的把手。作者用“impossible beat”让读者和她一起停在那个空拍上。
 **读者视角提示**：注意“smoked against my palms”：剑在烧她的手，也在烧自己。
 
@@ -115,7 +115,7 @@ modified: "2026-12-06"
 > **原句 15:** "The case went inside her coat, against her ribs, under the wool and the leather both, and she buttoned the coat over it to the throat and stood for a moment with her hand pressed flat against the shape of it. It sat against her like something she’d swallowed."
 
 **中文理解**：包裹被放回箱子里。箱子被放进她的大衣里，贴着肋骨，隔着羊毛与皮革；她把大衣一直扣到喉咙，站了一会儿，手掌平按着它的形状。它贴着她，像她咽下去的什么东西。
-**关键词**：went back into the case、inside her coat、against her ribs、buttoned、something she'd swallowed
+**关键词**：inside her coat、against her ribs、buttoned、something she'd swallowed
 **为什么这样写**：Rook 拿到 Cain 的账本，却没有上交——她把它藏进自己的衣服里，贴着身体。“像咽下去的东西”说明她知道这份证据的重量，也知道自己接下来要带着它活。这是全书最后一次视角切换，也是“选择”主题在敌人身上的回声。
 **读者视角提示**：注意她先看指南针：针死了，说明 Seraphina 的剑已毁；然后她读名单，第四行停住呼吸——她的忠诚开始裂开。
 

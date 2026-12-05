@@ -87,7 +87,7 @@ modified: "2026-12-05"
 > **原句 11:** "Silence under my breastbone. The room swung left. Half of it went dark, as though a hand had been laid over one eye."
 
 **中文理解**：胸骨下面一片静。房间向左倾。半边视野暗下去，像有人把手掌盖在一只眼睛上。
-**关键词**：Not slowed、Stopped、Silence under my breastbone、laid over one eye
+**关键词**：Silence under my breastbone、laid over one eye
 **为什么这样写**：这一段把停跳写在“厨房”这个最日常的场景里，句子短到几乎断裂：四个词、四个词、十五个词。hand over one eye 的比喻把失明写成温柔的遮盖，反衬出这不是意外而是收账——她的身体挑了她最没有防备、最像“生活”的一刻下手。
 **读者视角提示**：注意她后面数的数：One. Two. 她在厨房里数自己的心跳，像在数还剩几口饭。
 
@@ -108,7 +108,7 @@ modified: "2026-12-05"
 > **原句 14:** "Tall. Clothed. It slid out of the dark of the corridor without hurry and stood directly in the arch, and the grey light from the windows reached it and showed me a long coat and a hat and nothing of the face beneath."
 
 **中文理解**：高。穿着衣服。它不急不缓地从走廊的黑暗里滑出来，直接站在门拱下；窗子进来的灰光照出长外套和一顶帽子，帽檐底下什么脸都看不见。
-**关键词**：Tall、a long coat and a hat、nothing of the face、the only door
+**关键词**：Tall、a long coat and a hat、nothing of the face
 **为什么这样写**：本章结束在一个不露脸的人身上：只有轮廓、外套、帽子。前面十三块都在处理“看不看得见”的问题——她藏伤、她避开目光、Marleaux 要她直视烙印——最后进来的东西偏偏没有脸。
 **读者视角提示**：它站在唯一的门口。这一章她刚决定不再逃，出口就被一个无脸的东西占住了。
 

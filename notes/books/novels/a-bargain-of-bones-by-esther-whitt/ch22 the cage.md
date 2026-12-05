@@ -59,7 +59,7 @@ modified: "2026-12-06"
 > **原句 7:** "At fifteen, Sister Bardot, with your mother’s name still fresh on the parish roll and a bowl of hot food in front of you and a sword that shone when you held it. Would you have refused the blessing?”"
 
 **中文理解**：你当时会说不吗？十五岁的 Sister Bardot，你母亲的名字还新在教区名册上，面前是一碗热饭和一把握在手里会发亮的剑。你会拒绝这份祝福吗？
-**关键词**：Would you have said no、At fifteen、hot food、a sword that shone、refused the blessing
+**关键词**：At fifteen、hot food、a sword that shone、refused the blessing
 **为什么这样写**：这是全书最有效的一次反问，因为它真的成立：十五岁的她不会拒绝。Cain 用她的过去堵住她的现在，把“同意”问题偷换成“你当年会不会”。这也是她后来必须区分“当年的我”与“现在的我”的原因。
 **读者视角提示**：注意“your mother's name still fresh”：他连她母亲的死期都拿来当筹码。
 
@@ -73,7 +73,7 @@ modified: "2026-12-06"
 > **原句 9:** "Then it isn’t holy.” My throat closed and I forced it open. “Lives nobody agreed to give. That’s not salvation, Intercessor. That’s a cage. The children are in it."
 
 **中文理解**：那它就不神圣。没有人同意给出的生命。那不是救赎，Intercessor。那是笼子。孩子们在里面。Carrow 在里面。我也在里面。
-**关键词**：isn't holy、nobody agreed、not salvation、a cage、I'm in it
+**关键词**：isn't holy、nobody agreed、not salvation、a cage
 **为什么这样写**：全书的论点在这里被压缩成一句：神圣性的判据是同意，不是效果。笼子的比喻把“保护”与“囚禁”合并，而“我也在里面”让她不再是旁观者——她是同一座笼子的住户。
 **读者视角提示**：注意她说“Then”：她接的是上一段“它挡住了黑暗”，即使用效果也不能证明神圣。
 

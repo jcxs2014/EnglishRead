@@ -80,7 +80,7 @@ modified: "2026-12-06"
 > **原句 10:** "‘I find I am prepared for you to come back a person I shall have to learn again,’” I said. My voice did not do what I wanted. I went on. “‘I would rather learn you again than have returned to me the version I had kept. A kept thing is not a living one.’”"
 
 **中文理解**：“我发现我已经准备好，让你回来时成为一个我必须重新认识的人，”我念道。我的声音没有按我的意思走。我继续。“‘我宁愿重新认识你，也不愿把那个我留住的版本还给我。被留住的东西不是活的东西。’”
-**关键词**：read it to her、My voice did not do、went on、A kept thing
+**关键词**：My voice did not do、went on、A kept thing
 **为什么这样写**：她原本不打算念出来（“没有一部分我想读给任何人听”），却还是念了，而且声音失控。这个动作比任何告白都更暴露：她把一封写给自己的信交给了对方听。引文重复一次，情绪因此有了回声。
 **读者视角提示**：注意她只念“中间”部分：省略了开头与落款，说明她仍在保护自己。
 
@@ -101,7 +101,7 @@ modified: "2026-12-06"
 > **原句 13:** "Her fingers slid over the parchment, over the inked channel and the hatching of the flats, until the heel of her palm reached the back of my hand where it had come to rest on the table beside hers. She stopped there. Then the fingers came over my knuckles, over the mud and the ink and the old silver burns, and settled."
 
 **中文理解**：她的手指滑过羊皮纸，越过墨画的航道与浅滩的排线，直到掌根碰到我搁在她手边桌上的手背。她停在那里。然后手指越过我的指节，越过泥、墨和旧的银色烧伤，停住。
-**关键词**：Across it、the heel of her palm、over my knuckles、settled
+**关键词**：the heel of her palm、over my knuckles、settled
 **为什么这样写**：亲密被写成一个路径：从地图上的航道，到手背，到指节，最后“停住”。地图是这场行动的技术核心，而手从地图移到人身上，等于把“计划”换成“在场”。注意她经过的是“泥、墨、旧烧伤”——她没有避开伤。
 **读者视角提示**：注意“settled”：不是抓住，是安放。这个动词与全章的“控制/被控制”主题正好相反。
 

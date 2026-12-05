@@ -17,14 +17,14 @@ modified: "2026-12-06"
 > **原句 1:** "Soot, decades of it, baked into whatever surface was curving over me. And under both of those, close and sharp and coppery, fresh blood that wasn’t mine."
 
 **中文理解**：接下来是气味。湿土。几十年的烟灰，烤进我头顶那道弧面的材质里。在这两样下面，近、尖、带铜味：不属于我的新鲜血。
-**关键词**：Damp earth、Soot、coppery、fresh blood that wasn't mine
+**关键词**：Soot、coppery、fresh blood that wasn't mine
 **为什么这样写**：Marleaux 的醒来顺序是嗅觉先于视觉：土、烟灰、血。三个气味句全是名词短语，没有动词，像她在逐项登记；最后一项“不属于我的血”才是让她睁眼的原因。叙述者用清单式的冷静建立她的职业人格。
 **读者视角提示**：注意“wasn't mine”——她先确认血不是自己的，才去找血的主人。这个顺序说明她的第一反应是判断，不是恐慌。
 
 > **原句 2:** "Cold came through the knot under my collarbone in spikes. Jagged, each one landing a half-beat after I heard her take a breath, each one with edges, and I knew that cold."
 
 **中文理解**：冷从锁骨下的结里一阵阵刺进来。尖利，每一阵都在我听见她呼吸之后半拍才落下；我认得那种冷。我在战场上走过、为死者静场时，从垂死的人身上感到过它。
-**关键词**：in spikes、a half-beat after、I knew that cold、the dying
+**关键词**：in spikes、a half-beat after、I knew that cold
 **为什么这样写**：契约让她在听见呼吸之后半拍才收到痛——这个“半拍延迟”把共感写成一种次级的、总慢一拍的感知；而她认得这种冷，因为她在战场上送走过太多人。诊断能力来自创伤经验，不是医学训练。
 **读者视角提示**：注意她没有说“我担心”，她说“我认得”。Marleaux 的关心总是以识别的形式出现。
 
@@ -101,7 +101,7 @@ modified: "2026-12-06"
 > **原句 13:** "I’d expected the tether to be loud this close. It wasn’t. It had gone silent, completely, for the first time since I’d drawn the runes onto both our chests, and where the pain and the cold had been running all evening there was warmth now. Thick, almost golden, moving between us slow and heavy and wanting."
 
 **中文理解**：砖窑变窄了。她背后的砖、我们身下的干草、她身体与我之间的那一小段空间，除此之外没有别的存在。我以为这么近，契约会很吵。它没有。它彻底安静了，自我把符文画上我们两人的胸口以来第一次；而整个晚上在那里流动的痛与冷，现在变成了暖。
-**关键词**：The kiln had narrowed、gone silent、for the first time、there was warmth now
+**关键词**：gone silent、for the first time、there was warmth now
 **为什么这样写**：空间先收缩，声音再消失，温度最后出现——三个感官变化写欲望的升起，却没有一个“欲”字。契约的沉默是关键：不是感情变淡，是疼痛退场后，剩下的东西才被听见。
 **读者视角提示**：注意“for the first time”：她们绑在一起这么久，这是第一次没有痛在中间。作者把亲密写成“噪音停止后的残余”。
 

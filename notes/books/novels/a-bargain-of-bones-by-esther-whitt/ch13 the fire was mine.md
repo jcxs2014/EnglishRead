@@ -31,7 +31,7 @@ modified: "2026-12-06"
 > **原句 3:** "And Marleaux would feel it. The pull. Through the knot. She’d told me what it was for her when the sword woke, the drag, the heat, and she was on her knees already with blood running out of her nose."
 
 **中文理解**：而 Marleaux 会感觉到它。那股抽取。通过那个结。她告诉过我剑醒来时对她是什么感觉：拖拽、灼热；而她现在正跪着，鼻血流出来。
-**关键词**：Marleaux would feel it、the pull、the drag, the heat、already on her knees
+**关键词**：Marleaux would feel it、the pull、the drag、the heat
 **为什么这样写**：她不拔剑的理由不是怕自己暴露，而是怕对方疼。这把“克制”从战术升级为伦理：她第一次把别人的痛算进自己的战斗决策。重复的短句（The pull. Through the knot.）模拟那种传导的节奏。
 **读者视角提示**：注意她把“她已经跪着”作为最后一条理由：画面比论证更有说服力。
 
@@ -115,7 +115,7 @@ modified: "2026-12-06"
 > **原句 15:** "Maybe it had never been the blade alone. Maybe the steel was only how they usually tasted me, the needle swinging to whatever the sword dragged out through my arm, and I had just poured that out raw in a light that filled the ravine wall to wall. Warm and bright and mine."
 
 **中文理解**：也许从来就不只是那把刀。也许钢只是他们惯常“尝”我的方式：针会转向剑从我手臂里拖出来的东西；而我刚刚把那东西原样倒了出来，用一道填满整面沟壁的光。温暖、明亮、是我的。而山脊上三百年的铁与骨，正是被造来尝这个的。
-**关键词**：never been the blade alone、how they usually tasted me、poured that out raw、built to taste exactly that
+**关键词**：never been the blade alone、how they usually tasted me、poured that out raw
 **为什么这样写**：结尾完成最后一次归因：追踪器不是找剑，是找火；剑只是“常用取火口”。这样，她刚才的救人行为本身就构成了暴露。tasted 这个动词把猎捕写成品尝，cold 而精准。
 **读者视角提示**：注意“usually”：制度有备用方案，她只是走了常用管道。最后一句把三百年的工程与她的体温接上。
 

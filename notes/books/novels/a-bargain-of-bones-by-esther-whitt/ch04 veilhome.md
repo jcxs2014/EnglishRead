@@ -94,7 +94,7 @@ modified: "2026-12-05"
 > **原句 12:** "They stand in the fog out there in their grey cloaks and they say one thing, over and over, and it is always the same thing, in every tongue, from every century the Order has existed." She let a breath pass, and for the length of it her jaw set. "I did not know what I was giving. That is what they say.""
 
 **中文理解**：他们穿着灰斗篷站在外面的雾里，一遍又一遍只说一件事，永远是同一件，用每一种语言，从教团存在的每一个世纪起。她让一口气过去，那口气的时间里她咬紧了牙。“我不知道我给出的是什么。他们说的就是这个。”
-**关键词**：They don't rest、one thing, over and over、every tongue、I did not know what I was giving
+**关键词**：one thing、over and over、every tongue、I did not know what I was giving
 **为什么这样写**：亡者不再是被消灭的怪物，而是证人：他们重复的那句话是一句忏悔，而且主语是“我”——每个世纪的骑士都在说同一句“我不知道我给出的是什么”。这句话把恐怖从外部转到内部：她将来也会站在雾里说它。
 **读者视角提示**：这一句之后，“净化”这个职业的整个意义被反转：她一直在杀的是和她一样被骗的人。
 

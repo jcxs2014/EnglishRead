@@ -59,7 +59,7 @@ modified: "2026-12-06"
 > **原句 7:** "My whole right side leaned toward it. The way it had every morning before I’d known. The way a dog leans toward a hand that’s beaten it, because the hand is also the one that feeds."
 
 **中文理解**：我的整个右侧都朝它倾过去。像它每天早上那样，在我还不知道的时候。像一条狗朝打过它的那只手倾过去，因为那只手也是喂它的那只。
-**关键词**：whole right side leaned、every morning、a dog leans、beaten it、feeds it
+**关键词**：whole right side leaned、every morning、a dog leans、beaten it
 **为什么这样写**：狗与手的比喻把成瘾写成条件反射：她不是爱剑，是被训练成朝剑倾斜。这个比喻同时解释了为什么“火是我的”这么难说出口——她的身体把施虐者当成了供养者。
 **读者视角提示**：注意“before I'd known”：无知时期的忠诚，比知情后的服从更让她难以原谅自己。
 

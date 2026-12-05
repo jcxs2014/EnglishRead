@@ -45,7 +45,7 @@ modified: "2026-12-05"
 > **原句 5:** "Pending Writ. They had written it before I'd made it off the road. Who had held the pen? Someone had counted heads at the midday halt and found one missing and had not waited an hour."
 
 **中文理解**：等候 Writ。我还没离开那条路，他们就已经写好了。谁握的笔？有人在正午歇脚时点了人数、发现少一个，连一个钟头都没等。三年了，chapterhouse 找不出钱来补栅栏的缺口；这件事他们却在一次点数和天黑之间办成了。
-**关键词**：before I'd made it off the road、had not waited an hour、between a head-count and dusk
+**关键词**：before I'd made it off the road、had not waited an hour
 **为什么这样写**：四个问句与对比句把官僚的速度写成恐怖：追捕她不需要预算，修墙需要。最后一句的对照（三年 vs 一个下午）不需要形容词，制度优先级自己现形。“Who had held the pen?” 是唯一一次她把怒火指向具体的人，但立刻又收回——因为答案不重要，流程才是。
 **读者视角提示**：这一句回应第二章“报告先于身体”：现在连除名也先于她的实际逃亡。文件永远比她快一步。
 
@@ -84,14 +84,11 @@ modified: "2026-12-05"
 **为什么这样写**：三个短句（Love her correctly / Love her enough / Hand her over）把神学逻辑拆成三段论：爱→救灵魂→交出人。叙述者不控诉 Soren 虚伪，反而强调他的“忠实”，这使悲剧无法归咎于个人品行，只能归咎于被交付的形状——而形状的末端是制度的手。
 **读者视角提示**：这是全书对“爱能否被制度征用”的第一次正面回答。注意句末的“finish its work”：在教团语法里，杀死她叫作完成。
 
-> **原句 11:** "Garrow's thick neck. His sweat still drying on that paper.
+> **原句 11:** "I found I couldn't do that to him. Or to anyone. Even now."
 
-
-I found I couldn't do that to him. Or to anyone. Even now."
-
-**中文理解**：Garrow 粗厚的脖子。他的汗还晾在那张纸上。我发现我下不了手，对他，或对任何人。即使到了现在。
-**关键词**：thick neck、sweat still drying、couldn't do that to him
-**为什么这样写**：前两个短句只是画面：脖子、汗、纸——三样东西合起来就是“一个会因此上绞架的活人”。第三个短句才给判断，而判断用的是 couldn't，不是 wouldn't：她没有选择善良，是善良在她身上还没被拆掉。“Or to anyone. Even now.” 把范围从 Garrow 扩到所有人，也把她自己的堕落预设又推迟了一步。
+**中文理解**：我发现我下不了手，对他，或对任何人。即使到了现在。
+**关键词**：couldn't do that to him、Or to anyone、Even now
+**为什么这样写**：判断用的是 couldn't，不是 wouldn't：她没有选择善良，是善良在她身上还没被拆掉。“Or to anyone. Even now.” 把范围从 Garrow 扩到所有人，也把她自己的堕落预设又推迟了一步。三个短句里没有一个“我决定”，只有“我发现”——她对自己的底线也没有主权，只有观察权。
 **读者视角提示**：这是她在本章唯一一次主动放弃有效手段。逃亡故事里，“不肯用假银”看似不理性，但它保住了她后面还能做选择的资格。
 
 > **原句 12:** "Petra's hand, half-raised at the foot of the ladder. Petra's name somewhere on a cleaner sheet than mine. If they took me tonight the Writ would come, and after the Writ the sword would come free, and it would go into her hand sooner than it ever should."

@@ -59,7 +59,7 @@ modified: "2026-12-06"
 > **原句 7:** "We hung there in the archway with the current pulling at us and the taste of my own blood in my mouth, until the grip on the knot loosened a fraction and then another fraction and let go. The corridor went back to having a floor. Her fingers opened on my shoulder and closed again, once, and I knew that for what it was and pulled us both through the arch."
 
 **中文理解**：我们挂在拱门里，水流拉着我们，我嘴里有自己血的味道，直到扣在结上的那只手松开一分、又松开一分、放开了。走廊重新有了地板。她的手指在我肩上张开又合上一次；我明白那是什么意思，把我们一起拉过拱门。
-**关键词**：hung there、loosened a fraction、had a floor、closed again once
+**关键词**：hung there、loosened a fraction、closed again once
 **为什么这样写**：危机解除不靠胜利，靠“一点一点松开”。fraction 重复两次，写出结界的退让是渐进的；而她的手指“张开又合上”是一个约定的信号，不需要语言。这句之后她们才真正进入墓室。
 **读者视角提示**：注意“the corridor went back to having a floor”：空间恢复是因为感知恢复，不是环境变了。
 

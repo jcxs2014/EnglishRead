@@ -38,14 +38,14 @@ modified: "2026-12-06"
 > **原句 4:** "Every dead thing under this town heard that, and a fair stretch of the Wastes besides. I came because I’d rather it was me that answered than some of what else is listening.”"
 
 **中文理解**：你把整条街都“响”了，姑娘。这个镇子下面每一个死的东西都听见了，Wastes 那边也有一大片。我来，是因为我宁愿应答的是我，而不是别的什么在听。
-**关键词**：rang the whole street、heard that、rather it was me、what else is listening
+**关键词**：heard that、rather it was me、what else is listening
 **为什么这样写**：Donn 的第一句话不是责备，是竞争：他抢在“别的东西”之前来应答。这把他的出场从“亡魂显灵”变成“一个老人赶来挡门”。而“整条街都听见了”也解释了为什么追兵会来。
 **读者视角提示**：注意他说“girl”：他对 Marleaux 的称呼始终带一种长辈的粗鲁亲昵。
 
 > **原句 5:** "He found the children playing by the well, and he sat down on the wall in his good cloak, and he talked to them about their priest.” Donn’s mouth worked. “About how he’d been a kind man once and had let something sick into his soul."
 
 **中文理解**：他发现孩子们在井边玩，就坐在井栏上、穿着他的好斗篷，跟他们谈他们的神父。谈他曾经是个善良的人，后来让某种病进了灵魂。说教会不想伤害 Donn 神父。
-**关键词**：the children playing、in his good cloak、a kind man once、something sick、didn't want to hurt
+**关键词**：the children playing、in his good cloak、a kind man once、something sick
 **为什么这样写**：整段是审讯术的完美示范：先降低场景（井边、孩子），再降低威胁（好斗篷、不想伤害），最后把“帮忙”交给爱他的人。作者不用“阴险”这个词，只让读者看见斗篷与措辞的配合。
 **读者视角提示**：注意“something sick into his soul”：审判者给的是病因，不是罪名——这让人更容易配合。
 

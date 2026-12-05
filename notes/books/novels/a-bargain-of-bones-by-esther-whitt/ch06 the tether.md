@@ -52,7 +52,7 @@ modified: "2026-12-05"
 > **原句 6:** "Because the question I’d just thrown at her wasn’t about a skeleton in a green coat. I knew that. She knew it. A woman with six months left and no door she could find, offered a thing she couldn’t want and couldn’t refuse."
 
 **中文理解**：因为我刚扔给她的那个问题，不是关于一具穿绿外套的骸骨。我知道。她也知道。一个只剩六个月、找不到任何出口的女人，被给了她既无法想要、也无法拒绝的东西。
-**关键词**：not about a skeleton、six months left、no door、couldn't want and couldn't refuse
+**关键词**：six months left、no door、couldn't want and couldn't refuse
 **为什么这样写**：她当场把自己的质问翻译回自己身上：她不是在替 Ossian 争辩，是在替自己害怕。“couldn't want and couldn't refuse” 精确描述了她的处境——不是被强迫，是选项被设计成只剩一个。这句之后，她对 Marleaux 的敌意失去了道德高地。
 **读者视角提示**：这是全章最诚实的一刻：她承认自己在用别人的案子审自己。下一段她就说出了“I'll take it”。
 
@@ -80,7 +80,7 @@ modified: "2026-12-05"
 > **原句 10:** "Once it’s sealed, you will not be able to leave it. Not if you come to hate me. Not if the Order takes me and you’d be better off cut loose. Not if in a year you’ve found a way to be rid of that sword and don’t need me anymore. The bond will hold."
 
 **中文理解**：一旦封上，你就无法退出。不是如果你后来恨我。不是如果教团抓走我、你被切断反而更好。不是如果一年后你找到摆脱那把剑的办法、不再需要我。契约会保持。如果你想破它，我们中有一个会死，而我不会告诉你哪一个，因为我不知道。
-**关键词**：will not be able to leave it、Not if、The bond will hold、one of us dies
+**关键词**：will not be able to leave it、Not if、The bond will hold
 **为什么这样写**：三个“Not if”把未来的三种反悔逐条堵死，包括最体面的一种（不再需要她）。这是把“永远”写成法律条款，而不是情话；最后一句“我不知道哪一个”保留了不确定性，使契约既绝对又不可预测。
 **读者视角提示**：注意这三个“如果”其实就是后面剧情的三个方向：恨、教团、痊愈。作者在这里提前把结局的几种可能摆上桌。
 

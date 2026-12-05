@@ -73,7 +73,7 @@ modified: "2026-12-06"
 > **原句 9:** "Vorn looked at that in the first year after the catastrophe and decided it would break the first time two parishes disagreed. So he built something that didn’t need anyone to agree.” Her thumb moved once along the brass. “He built the blade.”"
 
 **中文理解**：Vorn 在灾变后的第一年看着这套办法，判定它只要有两个教区意见不合就会崩。所以他造了一个不需要任何人同意的办法。他造了那把剑。
-**关键词**：needed cooperation、would break、didn't need anyone to agree、built the blade
+**关键词**：would break、didn't need anyone to agree、built the blade
 **为什么这样写**：一句话解释了整本书的制度起源：不是因为邪恶，是因为“协作太慢”。三个动词（looked、decided、built）构成一条工程决策链，而“didn't need anyone to agree”正是所有暴政的定义。
 **读者视角提示**：注意这把剑的诞生理由不是信仰，是效率。这是全书对制度最冷的一次解释。
 
@@ -108,7 +108,7 @@ modified: "2026-12-06"
 > **原句 14:** "I could feel her want in it as plainly as I felt my own, and I could feel the other thing now too, under the want, the thing that had made her push. Fear. Sharp and total. It tasted of basin water and old linen. The fear of someone standing over a bed, counting breaths."
 
 **中文理解**：契约还是热的。还是她的。我能像感到自己的欲望一样清楚地感到她的欲望，而现在我也能感到欲望底下的另一样东西——那个让她推开我的东西。恐惧。尖锐而彻底。尝起来像盆里的水和旧亚麻布。一个站在床边数呼吸的人的恐惧。
-**关键词**：still hot、her want、Fear、basin water and old linen、counting breaths
+**关键词**：her want、Fear、basin water and old linen、counting breaths
 **为什么这样写**：这段把拒绝解释成创伤反应，而不是不喜欢：她尝到的是“盆水与旧亚麻布”，正是 Marleaux 为 Agna 守灵两天的气味。爱意与恐惧同时在场，作者拒绝给出简单的答案。
 **读者视角提示**：注意“counting breaths”与本章开头的“数地面起伏”形成呼应：Marleaux 用计数对抗失控，而她最怕的正是数着一个人的呼吸等它停。
 
