@@ -137,7 +137,7 @@ modified: "2026-12-05"
 
 **关键词**：majority of a cephalopod’s nerve cells / distributed all around the body / one big data screen / 200 pixels per square millimetre / Charles Sherrington / topmost sheet
 
-**为什么这样写**：这一段做两件事：先用数字把皮肤确认为设备（每平方毫米 200 像素以上），再把一位十九世纪的生理学家请出来。数字给量，引文给质；读者刚被规格说服，作者马上把话头交给一段抒情文字。
+**为什么这样写**：这一段做两件事：先用数字把皮肤确认为设备（每平方毫米 200 像素以上），再把一位二十世纪的生理学家请出来。数字给量，引文给质；读者刚被规格说服，作者马上把话头交给一段抒情文字。
 
 **句子结构**：第一句用 As we saw above 回指前文，not… but… 把“不在脑里”与“分布在全身”对举；第二句以 one big data screen 作同位语，pixels 补规格，like a huge population of light-emitting diodes 收在明喻上；第三句主语换成 Charles Sherrington，以 likened … to: 结尾，冒号把话头交给引文。
 
