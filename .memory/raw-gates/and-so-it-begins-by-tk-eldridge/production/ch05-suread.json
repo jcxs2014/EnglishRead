@@ -1,0 +1,55 @@
+{
+ "book": "and-so-it-begins-by-tk-eldridge",
+ "chapter": "ch05",
+ "text": "notes/books/novels/and-so-it-begins-by-tk-eldridge/text/ch05_chapter_5.txt",
+ "facts": [
+  {
+   "fact": "桑德拉告诉乔：吸血鬼只有一个命定伴侣，相遇时双方身上会出现印记",
+   "anchor": "Apparently, vampires had one mate and they would know when they met them",
+   "start": 856,
+   "end": 928
+  },
+  {
+   "fact": "安妮·约翰逊死后，乔才明白伴侣之绊的代价；桑德拉向她解释了一切",
+   "anchor": "It bothered her that it took the loss of Anne Johnson for Jo to understand what had happened.",
+   "start": 2116,
+   "end": 2209
+  },
+  {
+   "fact": "安妮的伴侣乔尔·詹宁斯在被安顿约一个月后，走进海滩篝火自尽",
+   "anchor": "He’d taken his own life by walking into a beach bonfire about a month after they’d got him settled.",
+   "start": 2431,
+   "end": 2530
+  },
+  {
+   "fact": "布莱克质疑乔派马格努斯去温尼伯的决定，乔说公事上不接受质疑",
+   "anchor": "when it comes to business, I don’t appreciate having my decisions questioned",
+   "start": 3323,
+   "end": 3399
+  },
+  {
+   "fact": "乔让布莱克搬去对面的公寓，结束两年的同居关系",
+   "anchor": "I think it’s time you moved into that apartment across the quad.",
+   "start": 3501,
+   "end": 3565
+  },
+  {
+   "fact": "乔抹去布莱克关于网络的记忆，并下咒：若他对妇孺动手就会失明",
+   "anchor": "You will never strike out at a woman or child.",
+   "start": 4640,
+   "end": 4686
+  },
+  {
+   "fact": "布莱克被西蒙护送到里格利的一处空房，之后由乔和丽莎打包他的物品",
+   "anchor": "He’s to be escorted to the empty unit on Rigley",
+   "start": 4999,
+   "end": 5046
+  },
+  {
+   "fact": "乔拒绝丽莎的夜店邀约，认为一杯好茶、好书与安静环境才是终极奢侈",
+   "anchor": "This, to her, was the ultimate luxury.",
+   "start": 8407,
+   "end": 8445
+  }
+ ]
+}
