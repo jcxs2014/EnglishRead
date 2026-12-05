@@ -1,0 +1,55 @@
+{
+ "book": "and-so-it-begins-by-tk-eldridge",
+ "chapter": "ch03",
+ "text": "notes/books/novels/and-so-it-begins-by-tk-eldridge/text/ch03_chapter_3.txt",
+ "facts": [
+  {
+   "fact": "日期：The chapter is set in New York, NY in 1803, where a doctor declared yellow fever and quarantined the family’s manor home.",
+   "anchor": "New York, NY 1803",
+   "start": 41,
+   "end": 58
+  },
+  {
+   "fact": "日期：Etienne Arnault brought his family from France in 1789 to avoid the French Revolution and set up a shipping and distribution company in New York.",
+   "anchor": "brought his family from France in 1789",
+   "start": 390,
+   "end": 428
+  },
+  {
+   "fact": "数字：Cassandra and Etienne had lost five other children who never made it past two years old, and four of their children survived into adulthood.",
+   "anchor": "five others that never made it past two years old",
+   "start": 1348,
+   "end": 1397
+  },
+  {
+   "fact": "关系：Etienne named his son Sebastien after his brother, believing the brother had died in the French Revolution.",
+   "anchor": "Etienne had named his son after his brother",
+   "start": 1892,
+   "end": 1935
+  },
+  {
+   "fact": "数字：In 1803 Josephine was just sixteen and Seraphine fourteen, and Josephine had had her debut that spring.",
+   "anchor": "Josephine, just sixteen, and Seraphine, fourteen",
+   "start": 1083,
+   "end": 1131
+  },
+  {
+   "fact": "数字：It was about seventy years before Josephine broke free of Uncle Sebastien’s hold, after which she killed her sire.",
+   "anchor": "about seventy years before she could finally break free",
+   "start": 4140,
+   "end": 4195
+  },
+  {
+   "fact": "关系：Uncle Sebastien’s sire was the Marquis Jacques du Motier, killed when Sebastien had been only thirty years turned; another of the Marquis’s ‘children’ then trained him.",
+   "anchor": "Her uncle’s sire, the Marquis Jacques du Motier",
+   "start": 4857,
+   "end": 4904
+  },
+  {
+   "fact": "Josephine beheaded Uncle Sebastien, packed her things and the household valuables, and had a servant burn the house with only his body inside after they drove away.",
+   "anchor": "She beheaded him",
+   "start": 6769,
+   "end": 6785
+  }
+ ]
+}
