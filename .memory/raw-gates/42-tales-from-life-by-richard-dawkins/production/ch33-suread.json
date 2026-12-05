@@ -1,0 +1,67 @@
+{
+ "book": "42-tales-from-life-by-richard-dawkins",
+ "chapter": "ch33",
+ "text": "notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/text/ch33_32_the_nudibranch_s_tale.txt",
+ "facts": [
+  {
+   "fact": "动物展示鲜艳颜色，通常要么是性广告，要么是吓退性竞争者的展示，要么是对捕食者的警告。",
+   "anchor": "When any animal sports bright colours, you can be pretty sure it’s either a sexual advertisement",
+   "start": 394,
+   "end": 490
+  },
+  {
+   "fact": "没有证据表明海蛞蝓能看见颜色，所以它们艳丽的色彩不太可能是给同类看的，目标几乎肯定是捕食者。",
+   "anchor": "There’s no evidence that nudibranchs can see colour, so it’s unlikely their gorgeous hues are aimed at each other.",
+   "start": 616,
+   "end": 730
+  },
+  {
+   "fact": "海蛞蝓吃刺胞动物，但不消化刺丝囊，而是把它们转移到自己皮肤上，尤其是背上的触手状突起。",
+   "anchor": "But instead of digesting the nematocysts, they transfer them to their own skin, especially the cnidarian-like tentacles that decorate their backs.",
+   "start": 964,
+   "end": 1110
+  },
+  {
+   "fact": "刺丝囊的鱼叉仍能工作，用来防御海蛞蝓的天敌，可能也解释了鲜艳的警告色。",
+   "anchor": "The nematocysts’ harpoons still work – they defend the nudibranch",
+   "start": 1111,
+   "end": 1176
+  },
+  {
+   "fact": "看 Tritonia：背上有两排羽毛状鳃，从一排“舷窗”伸出，遇险可缩回。",
+   "anchor": "Have a look, now, at Tritonia (in the bottom left of Haeckel’s illustration at the beginning of this Tale).",
+   "start": 2010,
+   "end": 2117
+  },
+  {
+   "fact": "察觉到危险海星时，Tritonia 猛缩足肌，把自己弹起，身体痉挛式收缩，相当于游泳。",
+   "anchor": "if it gets wind of (I suppose that should be “gets current of”) a dangerous starfish predator, it hits the emergency button, violently contracting the foot muscles.",
+   "start": 2372,
+   "end": 2536
+  },
+  {
+   "fact": "神经细胞 15 在物种所有个体左脑的同一位置可重复找到；对应的是右侧的细胞 24。",
+   "anchor": "Nerve cell 15 is repeatably found in the same place in the left brain in all members of the species.",
+   "start": 3623,
+   "end": 3723
+  },
+  {
+   "fact": "Willows 把细电极插进 Tritonia 可命名的大神经细胞，通弱电流，动物会像被提线木偶操控一样做出特定反应。",
+   "anchor": "Willows and his colleagues inserted very fine electrodes into Tritonia’s nameable large nerve cells and passed a weak electric current through them.",
+   "start": 4584,
+   "end": 4732
+  },
+  {
+   "fact": "逃避游泳是持续约半分钟的交替肌肉收缩模式，不由单个命名细胞发起，而由一簇小细胞中任一个触发。",
+   "anchor": "It’s a sustained pattern of alternate muscular contractions lasting about half a minute.",
+   "start": 5563,
+   "end": 5651
+  },
+  {
+   "fact": "Dorsett 记录离体大脑，发现它有时会输出与逃避游泳痉挛完全同节奏的冲动模式——大脑自带模式发生器。",
+   "anchor": "He found that sometimes the brain pumped out a pattern of impulses with exactly the same rhythm as the convulsive contractions of the escape swimming response.",
+   "start": 6380,
+   "end": 6539
+  }
+ ]
+}
