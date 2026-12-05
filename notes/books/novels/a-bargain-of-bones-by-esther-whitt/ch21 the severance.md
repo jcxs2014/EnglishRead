@@ -127,7 +127,7 @@ modified: "2026-12-06"
 |---|---|---|
 | gullet | 食道；咽喉 | It was a gullet. |
 | severance | 切断；解除契约 | Severance requires one soul to absorb fatal rupture. |
-| rupture | 断裂 | Irreversible without death of one party. |
+| rupture | 断裂 | Severance requires one soul to absorb fatal rupture. |
 | mortar | 灰浆 | It tore out of the rotten stone trailing mortar and the chain came free in my hands with Marleaux on the other end of it, and I turned and hauled her bodily off the step toward the arch. |
 | wards | 结界 | The wards had torn that out of her and shoved it through me, and if I was getting hers, she was getting mine, and I didn’t want to know which one. |
 | threshold | 门槛 | Plain stone met my hand. The edge of a threshold. |

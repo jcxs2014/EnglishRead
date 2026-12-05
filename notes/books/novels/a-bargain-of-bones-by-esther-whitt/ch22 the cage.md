@@ -150,7 +150,7 @@ modified: "2026-12-06"
 | lantern | 提灯 | The lantern was in his left hand. |
 | coat | 外套 | Her coat squeaked with wet. |
 | water | 水 | The water had risen another hand’s width while I’d been fighting her. |
-| hand | 手 | I put my forehead against hers. |
+| hand | 手 | His right hand rose. |
 
 ## 一句话总结
 在干净得像另一个世界的祭坛前，Cain 用四十二个孩子的名字为自己的算术辩护，承认他挑选孤儿、也承认十五岁的她会哭着感恩；她拒绝交箱、拒绝下跪，把“未经同意的命”叫作笼子，同时发现 Marleaux 已经把解除契约的工作收进自己脑内——而她唯一剩下的杠杆，是脚底下那座给这把剑上过锁的第一祭坛。

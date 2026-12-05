@@ -129,7 +129,7 @@ modified: "2026-12-06"
 | peened | 锤击铆死 | Peened over, both ends, so the pin couldn’t walk out. |
 | hinge | 铰链 | A band, two fingers wide. A hinge on the outside, toward my thumb, with a pin running through it. |
 | severance | 切断；解除 | irreversible without death of one party. severance requires one soul to absorb fatal rupture. do not attempt. |
-| ledger | 账簿 | The Church had told me the fire was God’s and the body was the Church’s and the sword was the only honest way to join the two. |
+| ledger | 账簿 | Nine years, the Church had put warmth into my palm and called it grace and written the cost in a ledger I’d never seen. |
 | rupture | 断裂 | While I put the rupture into Marleaux and watched her die for a clean chest. |
 
 ### ⭐⭐ 进阶

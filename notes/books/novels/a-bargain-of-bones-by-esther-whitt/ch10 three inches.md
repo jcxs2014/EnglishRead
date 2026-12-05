@@ -136,7 +136,7 @@ modified: "2026-12-06"
 
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
-| oilskin | 油布；防水布 | The packet he’d been dragging at the strap for, the one he’d got half out of the bag before the road shook, lay by his open hand. |
+| oilskin | 油布；防水布 | I dragged her and the oilskin packet across the frost-stiff ruts with my own blood marking every foot of it, and the hooves came on behind the mist, and the ditch took us. |
 | post-bag | 邮袋 | He fumbled at the strap of the post-bag with fingers that wouldn’t work, got the flap up, got a hand inside and a corner of oilskin half out of it. |
 | ruts | 车辙 | He went down into the ruts under it. |
 | brambles | 荆棘丛 | Brush over us. Dead brambles and reeds, thick enough. |
@@ -151,7 +151,7 @@ modified: "2026-12-06"
 | mud | 泥 | Mud in my coat, mud in my mouth. |
 | hooves | 蹄声 | Then I heard the hooves. |
 | branch | 树枝 | A birch branch, down off one of the dead trees along the road, thick as my forearm and half-buried. |
-| packet | 小包；油布包 | I closed my fingers on it and took it with me. |
+| packet | 小包；油布包 | The packet he’d been dragging at the strap for, the one he’d got half out of the bag before the road shook, lay by his open hand. |
 
 ## 一句话总结
 在通往 Ashcroft 的路上，她学会了三寸也是信号、学会了在救一个人和活两个人之间选、学会了一个 Necromancer 的力量不是拳头而是站在门口等；当教条命令她把昏死的异端留在泥里时，她用一条能用的手臂拖着两个人与一个遗物，爬进了沟里。

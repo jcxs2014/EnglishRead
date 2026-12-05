@@ -146,7 +146,7 @@ modified: "2026-12-05"
 
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
-| mug | 大杯 | Clay, glazed in a brown that didn’t match anything else in the room, and steam came off it. |
+| mug | 大杯 | A mug sat at the empty place across from the skeleton. |
 | bench | 长凳 | The bench was pine, worn pale along the edge where years of legs had slid over it. |
 | spoon | 勺子 | Marleaux spun from the hearth with the spoon still in her hand, dripping, and her eyes found mine across the kitchen. |
 | curtain | 窗帘 | Light came in through the gap in the curtains. |

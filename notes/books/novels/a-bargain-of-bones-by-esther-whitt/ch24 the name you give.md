@@ -148,10 +148,10 @@ modified: "2026-12-06"
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
 | key | 钥匙 | Her hand went into her pocket and came out with an iron key, new-cut, the teeth still bright from the file. |
-| ledger | 账簿 | He lifted out a thick volume bound in brown leather with a brass plate on the cover, and carried it to the table in both hands, and set it down in front of me, and slid it the last inch with one finger. |
+| ledger | 账簿 | She set a damp leather satchel on the table beside the ledger and began working at the knot of the wool scarf around her neck with fingers that didn’t want to bend. |
 | window | 窗 | Rain against the window of the upstairs room. |
 | arm | 手臂 | My right arm lay on my thigh while I worked and it was only an arm, cool through the sleeve, resting. |
-| gate | 大门 | The Warden stood at the perimeter where he always stood. |
+| gate | 大门 | I’d walk back from the flats a second time and knock at that gate and ask to come in.” |
 
 ## 一句话总结
 她在回家的六天里送走了等到见她最后一面才散的 Donn，读到 Ossian 账簿上“她没有给我命名”的批注，收到 Petra 公开拒绝祝圣并带两个女孩骑马走掉的信；然后她在雨后院子里把“我要每天早上被一个本可以选别人的人选中”说完，接过一把普通的钥匙，四周后磨一把只会切的钢剑——而远方的新任 High Intercessor 已经读到了译本，正在无声地唤醒深备队。

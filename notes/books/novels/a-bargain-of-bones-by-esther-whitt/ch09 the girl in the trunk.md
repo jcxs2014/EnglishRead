@@ -148,7 +148,7 @@ modified: "2026-12-06"
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
 | cellar | 地窖 | The cellar steps turned twice before they stopped turning. |
-| trunk | 箱子；行李箱 | Wood gone black with rot. Iron bands rusted through at the corners. |
+| trunk | 箱子；行李箱 | The candle showed me a vault with a low ribbed ceiling and, against the far wall, a trunk. |
 | basket | 篮子 | A girl with a basket and an errand and a mother who’d told her twice. |
 | candle | 蜡烛 | I had the tallow candle in my left hand and nothing to steady myself with, so I went down close to the wall with my hip brushing the stone, and the flame leaned and straightened with every step. |
 | mist | 雾 | The mist had thickened while we were under the house. |

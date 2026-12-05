@@ -141,7 +141,7 @@ modified: "2026-12-06"
 | dispatch case | 公文箱 | At his feet, half in the shadow of the altar’s edge, sat a heavy leather dispatch case, its brass clasps catching the light. |
 | vault | 拱顶 | A column of black seawater burst through the fissure beside the stairs and hit the vault. |
 | banister | 栏杆 | She swayed, found the banister with her hip, stayed on her feet, and I didn’t look to check, because the bond told me she had. |
-| brine | 盐水 | By the time I’d got my knees under me it had reached the riser Marleaux stood on and gone past it, and she stood in it to the thigh with the current dragging at her coat and her hands still raised. |
+| brine | 盐水 | The brine around the lowest risers surged upward, swallowed the next step, the next. |
 
 ### ⭐ 常用
 

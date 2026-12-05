@@ -139,17 +139,17 @@ modified: "2026-12-06"
 | plinth | 基座；台座 | The plinth we knelt on stood at its center, and all around the curve of the wall from the waterline to the vault ran panels of glass gone green-black with age, each one set deep in its own alcove. |
 | slipway | 船台；下水坡道 | The slipway went down from the ruins in broken steps that had been a road once, and then the steps ended and it was silt. |
 | bladder | 气囊；呼吸袋 | The breathing bladder came out after it, framed in brass with a brass regulator at the neck and a waxed hose coiled against the body. |
-| silt | 淤泥 | My boots went in to the ankle and came out with a suck. |
+| silt | 淤泥 | One long suck, a drag toward the stair that pulled the silt off the plinth’s edge and laid the stone bare in a widening ring. |
 | kelp | 海带；巨藻 | A landing. Inside the posts, to the left, waist-high and covered in kelp. |
-| barnacled | 长满藤壶的 | The spires grew. |
+| barnacles | 藤壶 | My knees came down on the floor and the barnacles went through the wool and into skin. |
 
 ### ⭐ 常用
 
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
-| hood | 头罩 | Leather closed over my scalp and down over my ears and the world went quiet and close. |
+| hood | 头罩 | A hiss, and the air in the hood changed. |
 | rope | 绳 | I picked up the weighted guide rope, the one that ran down from the spool into the black, and wrapped it once around my right fist. |
-| lantern | 提灯 | Marleaux’s light came over my shoulder from behind and lifted. |
+| lantern | 提灯 | Marleaux knelt beside me at the table and raised the lantern. |
 | dagger | 匕首 | My hand slid down my hip to the dagger sheath at the back of the harness and closed on the grip. |
 | sleet | 雨夹雪 | Around noon the snow turned to sleet and came through the roof in cold lines, and Marleaux slept against my shoulder for perhaps an hour. |
 

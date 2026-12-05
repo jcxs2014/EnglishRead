@@ -136,7 +136,7 @@ modified: "2026-12-06"
 
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
-| plinth | 基座；台座 | I came down hard on the right one. The shock of the stone went up into my hip, the weights at my belt dragged me sideways, and the case tipped in my arms, slid, and I caught it against my thigh with my numb fingers barely closing. |
+| plinth | 基座；台座 | At the plinth’s edge the water began to boil. |
 | silt | 淤泥 | My hand slammed flat to the plinth and the boot ground, and the stone was wet and gritty with silt and I felt the skin of my wrist go against it, felt the small bones shift. |
 | harness | 背带；挽具 | Iron across the harness on my back. |
 | cuffs | 铐；手铐 | A second chain. Cuffs at my ankles. |
@@ -148,7 +148,7 @@ modified: "2026-12-06"
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
 | wrist | 手腕 | A boot came down on my wrist. |
-| boot | 靴子 | Iron-shod. All of a man’s weight behind it. |
+| boot | 靴子 | A boot came down on my wrist. |
 | chain | 铁链 | The first of the chains came over us. |
 | sword | 剑 | Five swords had already said it. |
 | stone | 石头 | The stone was slick. |

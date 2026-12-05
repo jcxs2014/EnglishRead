@@ -140,7 +140,7 @@ modified: "2026-12-06"
 | slate | 石板 | The flap was stiff with mud. I worked it open and found a slab of slate lying loose by my knee, fallen from some old shelf in the kiln wall, and I tipped the satchel out onto it and began to sort by feel. |
 | linen | 亚麻布 | The roll of linen, still dry at its heart though the outer layer was damp. |
 | waterskin | 水袋 | And a waterskin that sloshed with perhaps four swallows in it when I shook it. |
-| stitches | 缝线；针脚 | “That’s all of them.” I cut the silk close to the skin and set the needle on the slate. “Fourteen. I’d rather have done twenty, but the edges are holding and I’ve no more light to work in.” |
+| stitches | 缝线；针脚 | Fourteen stitches a hand’s width from where my fingers rested. |
 | hound | 猎犬 | Rook was somewhere behind us with a lantern and a hound, and I didn’t have a good answer to any of it. |
 
 ### ⭐ 常用

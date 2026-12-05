@@ -140,14 +140,14 @@ modified: "2026-12-06"
 | apron | 围裙 | The apron strings came loose in one yank and the apron dropped where she stood. |
 | pommel | 剑柄头 | Both her hands slammed down on the pommel. |
 | breach | 破口；缺口 | Frost bloomed along the edges of the breach where it touched. |
-| hinge | 铰链 | The gate groaned. |
+| hinge | 铰链 | Then he stooped to the lower hinge and looked at it for a long moment, the way a man looks at a tooth he’s decided to keep. |
 | runes | 符文 | Runes I hadn’t known were there flared along the wall in a dull red line and faded, flared and faded, and each time the fading took longer. |
 
 ### ⭐ 常用
 
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
-| chain | 铁链 | My left hand closed on it. |
+| chain | 铁链 | The last link dropped over the shank and the chain went taut between the well-housing and the wall, a sagging black line across the mouth of the breach at the height of a man’s chest, and the runes along it caught the fog-light. |
 | mud | 泥 | My boots slid in the mud. |
 | frost | 霜 | The frost had gone out of the yard. |
 | wall | 墙 | The wall came in. |
