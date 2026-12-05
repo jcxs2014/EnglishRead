@@ -1,0 +1,48 @@
+{
+  "chapter": "ch56",
+  "text": "text/ch56_chapter_56_komal.txt",
+  "facts": [
+    {
+      "fact": "Komal 告诉 Augustin，既然知道自己当不成市长，她已报名搜救（search-and-rescue）训练课程，以后在 Argleton 的时间会变少。",
+      "anchor": "I’ve decided to sign up for a training course for search-and-rescue",
+      "start": 224,
+      "end": 291
+    },
+    {
+      "fact": "在 Dulcina 的仪式圆环旁，Augustin 解释：husker 袭击他之后，他认为只有让 Komal 远离自己才能保护她，因此选择当众羞辱她、先伤透她的心。",
+      "anchor": "the only way to protect you was to make sure you were far away from me",
+      "start": 1328,
+      "end": 1398
+    },
+    {
+      "fact": "Komal 拒绝承认关系已毁：‘你没毁掉我们。我没那么脆弱，Durant。’她说自己的讨好型人格已成过去。",
+      "anchor": "No, you haven’t broken us. I’m not that weak, Durant.",
+      "start": 2722,
+      "end": 2775
+    },
+    {
+      "fact": "Komal 抢过 Irene 的信朗读：Irene 以 Conclave 成员身份准许 Augustin 给 Komal 吸血鬼之吻（the Kiss），并邀她结盟 Midnight Court。",
+      "anchor": "permission to give her the Kiss",
+      "start": 4385,
+      "end": 4416
+    },
+    {
+      "fact": "Augustin 追问她是否真愿意，Komal 毫不犹豫答 yes；他要她亲口说出想要什么，她说想变成吸血鬼——为 Hannah、为他，也为她自己。",
+      "anchor": "You didn’t even hesitate.",
+      "start": 4808,
+      "end": 4833
+    },
+    {
+      "fact": "Augustin 坦白爱她、愿卸下孤独的铠甲；Komal 回应爱他，称他是她的城墙与脚下的大地。",
+      "anchor": "I don’t know if I can honour it. I love you.",
+      "start": 7177,
+      "end": 7221
+    },
+    {
+      "fact": "Komal 主动要求 the Kiss；Augustin 咬她脖颈、划开自己手腕喂血，她昏睡前听他低语：醒来后你就是我们中的一员。",
+      "anchor": "I want you to give me the Kiss.",
+      "start": 13145,
+      "end": 13176
+    }
+  ]
+}
