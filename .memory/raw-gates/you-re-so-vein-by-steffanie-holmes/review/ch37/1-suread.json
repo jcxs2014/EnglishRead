@@ -1,0 +1,54 @@
+{
+  "chapter": "ch37",
+  "text": "text/ch37_chapter_37_augustin.txt",
+  "facts": [
+    {
+      "fact": "Augustin 开场独白：Komal 只要提一句 Sanctus 贿赂，Conclave 就能把他踢出市长选战；但代价是他沦为弃子、失去社区地位、与 Hannah 再也不能住 Sanctus、可能被迫离开 Argleton，而他内心仍喊「做吧做吧做吧」。",
+      "anchor": "mention the Sanctus bribe",
+      "start": 143,
+      "end": 168
+    },
+    {
+      "fact": "Komal 当众回答「我想不出任何理由」，Kael 立刻暴起，单手掐住她脖子把她提离地面；她双脚乱踢、眼睛凸出，Kael 抽剑，Augustin 知道她在替他撒谎。",
+      "anchor": "think of any reason at all",
+      "start": 522,
+      "end": 548
+    },
+    {
+      "fact": "Augustin 袖口射出藤蔓，缠住 Kael 手腕、夺下剑并收紧他的头颅，直到掐脖的手指松开；他警告若 Kael 再动 Komal，就请 Mora 降罚，并会亲手了结这位 Morrigan，即使因此自毁。",
+      "anchor": "vines shoot from the cuffs of my sleeves",
+      "start": 920,
+      "end": 960
+    },
+    {
+      "fact": "Kael 撂下「别再用你的手碰我，小子」离场；Irene 嫌满屋「粗野的雄性气息」令她口渴，摇银铃命 Reginald 把她的 Thrall 送到餐厅，Dante 带着看好戏的笑随她出去。",
+      "anchor": "All this uncouth male energy",
+      "start": 2908,
+      "end": 2936
+    },
+    {
+      "fact": "独处后 Komal 说会留瘀伤、喉咙火辣；她问藤蔓是不是 Dusk Court 魔法，Augustin 答所有 Dusk Court 吸血鬼都有超出普通 Upyr 的魔法，植物魔法是母亲所传，母亲教他与自然和谐而非命令自然。",
+      "anchor": "magic beyond that of an ordinary Upyr",
+      "start": 3685,
+      "end": 3722
+    },
+    {
+      "fact": "Komal 说出拒绝交易的真因：Kael 要的不是 Gideon 交易的情报，而是知道或怀疑 Hannah 是 Dhampir；Augustin 惊觉 Hannah 正在这座城堡里，却不能杀 Conclave 成员，否则自己会被处死、Hannah 再无人保护。",
+      "anchor": "He knows about Hannah. Or he suspects.",
+      "start": 4875,
+      "end": 4913
+    },
+    {
+      "fact": "Komal 承诺若他出事，她会照顾 Hannah，「无论我们之间发生什么，Hannah 现在有我了，我永远守诺，Durant」；Augustin 说这是他收到过最善意的提议，几乎吻她，却被她举杯挡在唇前。",
+      "anchor": "the kindest thing anyone",
+      "start": 6645,
+      "end": 6669
+    },
+    {
+      "fact": "Augustin 判断她不是厌恶而是害怕，决定耐心等待；章末他提醒：Irene 虽已被争取过来，仍须在书中找到支持修法的依据，而历史由 Kael 这类人书写多年——「要是我能改变她对我的看法就好了」。",
+      "anchor": "If only I could change her mind about me.",
+      "start": 8503,
+      "end": 8544
+    }
+  ]
+}
