@@ -1,0 +1,54 @@
+{
+  "chapter": "ch21",
+  "text": "text/ch21_chapter_21_komal.txt",
+  "facts": [
+    {
+      "fact": "Komal 喝血时 Dante 的声音在她脑中响起，叫她不要慌、不要露出能听见的神色，并说这是 a Midnight Murmur spell，Dusk Court 吸血鬼借此秘密通讯。",
+      "anchor": "Dante’s voice rings out inside my skull.",
+      "start": 58,
+      "end": 98
+    },
+    {
+      "fact": "Dante 警告 Komal 她和朋友们调查 husker 的事正被密切注视，Conclave 内有派系想利用凶手；Kael Morrigan 离开城堡是因为知道 Augustin 在推动改法。",
+      "anchor": "Kael Morrigan didn’t volunteer to leave his castle",
+      "start": 534,
+      "end": 584
+    },
+    {
+      "fact": "Dante 说曾试图警告 Augustin 提防 Kael 但 Augustin 不听，认为他会听 Komal 的；Dante 自称想改法、抓住 husker、让 Sanctus Estate 成功。",
+      "anchor": "This is what we call a Midnight Murmur spell.",
+      "start": 194,
+      "end": 239
+    },
+    {
+      "fact": "Dante 受 Dusk Court 魔法约束不能泄露秘密，只能提示 Look carefully at Lilac. She’s more than she seems.",
+      "anchor": "Look carefully at Lilac. She’s more than she seems.",
+      "start": 1560,
+      "end": 1611
+    },
+    {
+      "fact": "血喝完后 Dante 的声音消失，Komal 放下空杯说 Done；Irene 说今晚到此为止，她和 Kael 还在决定各自的挑战，Kael 叫她学着握剑。",
+      "anchor": "Kael and I are still deciding on our challenges.",
+      "start": 1828,
+      "end": 1876
+    },
+    {
+      "fact": "Komal 追上 Augustin，他停下却不转身，对着一套盔甲说 Councillor Ahuja... You were brave tonight.，并把一条镶珠的彩色布巾披在盔甲肩上。",
+      "anchor": "says solemnly to a suit of armour",
+      "start": 2600,
+      "end": 2633
+    },
+    {
+      "fact": "Komal 想谈昨晚，Augustin 打断说自己得了 coffinitis——一种让吸血鬼产生幻觉的罕见病，之前以为对她有感情是误判，并说 I didn’t mean any of it.",
+      "anchor": "I’ve been suffering from a bout of coffinitis.",
+      "start": 3240,
+      "end": 3286
+    },
+    {
+      "fact": "Komal 回敬说希望他在本周大辩论前完全康复，转身走到 Reginald 的车旁才 burst into tears。",
+      "anchor": "before I burst into tears",
+      "start": 5294,
+      "end": 5319
+    }
+  ]
+}
