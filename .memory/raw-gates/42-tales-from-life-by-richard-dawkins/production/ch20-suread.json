@@ -1,0 +1,43 @@
+{
+ "book": "42-tales-from-life-by-richard-dawkins",
+ "chapter": "ch20",
+ "text": "notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/text/ch20_19_the_dinoflagellate_s_tale.txt",
+ "facts": [
+  {
+   "fact": "甲藻是单细胞、主要海生、常呈惊人不对称的生物，而且“像是有意为之”。",
+   "anchor": "They are single-celled, mostly marine organisms, often strikingly asymmetrical and they look as though they really mean it!",
+   "start": 382,
+   "end": 505
+  },
+  {
+   "fact": "同一物种的成员都以同样方式不对称，是“规则的不对称”。",
+   "anchor": "The members of a species are all asymmetrical in the same particular way: their asymmetry is regular asymmetry.",
+   "start": 506,
+   "end": 617
+  },
+  {
+   "fact": "Dinoflagellate 由希腊语“旋转”与拉丁语“鞭子”合成。",
+   "anchor": "“Dinoflagellate” combines a Greek word meaning “whirl” with the Latin for “whip”.",
+   "start": 795,
+   "end": 876
+  },
+  {
+   "fact": "两根鞭毛通常互相垂直，像直升机两副旋翼，一起拍打使身体旋转、螺旋前进。",
+   "anchor": "Like the two rotors of a helicopter, the two flagella typically are perpendicular to each other",
+   "start": 1006,
+   "end": 1101
+  },
+  {
+   "fact": "受波浪、船桨或舞步扰动时，甲藻发出幽蓝的光；发光靠自身化学，不依赖共生细菌。",
+   "anchor": "They give off a ghostly blue light when disturbed, for example, by waves, or rowing oars.",
+   "start": 1700,
+   "end": 1789
+  },
+  {
+   "fact": "部分光合甲藻以“虫黄藻”身份与水母、巨蛤、海蛞蝓、海葵、珊瑚等共生。",
+   "anchor": "Among the photosynthesizing dinoflagellates, some make their living symbiotically as so-called zooxanthellae",
+   "start": 2357,
+   "end": 2465
+  }
+ ]
+}
