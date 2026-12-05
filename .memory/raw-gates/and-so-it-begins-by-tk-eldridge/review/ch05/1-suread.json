@@ -1,0 +1,55 @@
+{
+ "book": "and-so-it-begins-by-tk-eldridge",
+ "chapter": "ch05",
+ "text": "notes/books/novels/and-so-it-begins-by-tk-eldridge/text/ch05_chapter_5.txt",
+ "facts": [
+  {
+   "fact": "日期：故事标注时间为 2005 年，地点 College Park, MD。",
+   "anchor": "College Park, MD 2005",
+   "start": 40,
+   "end": 61
+  },
+  {
+   "fact": "关系：Blake 已在 Jo 的公寓与她同住两年，两人是恋人与朋友。",
+   "anchor": "Blake had taken up residence in Jo’s apartment",
+   "start": 260,
+   "end": 306
+  },
+  {
+   "fact": "关系：Sandra 告诉 Jo，吸血鬼只有一个 mate，相遇时双方身上会出现标记。",
+   "anchor": "vampires had one mate and they would know when they met them",
+   "start": 868,
+   "end": 928
+  },
+  {
+   "fact": "关系：Anne Johnson 是 Joel Jennings 的 mate；Joel 被安置约一个月后走进海滩篝火自杀。",
+   "anchor": "He’d taken his own life by walking into a beach bonfire",
+   "start": 2431,
+   "end": 2486
+  },
+  {
+   "fact": "数字：Jo 的阁楼里存着一百多年份的家具与装饰。",
+   "anchor": "over a hundred years’ worth of furniture",
+   "start": 7172,
+   "end": 7212
+  },
+  {
+   "fact": "关系：Jo 命令 Simon 把 Blake 送到 Rigley 的空房，并让他忘记 Network 与她自己。",
+   "anchor": "He’s to be escorted to the empty unit on Rigley",
+   "start": 4999,
+   "end": 5046
+  },
+  {
+   "fact": "Jo 扇了 Blake 一记耳光，并警告他再质疑就取他性命。",
+   "anchor": "then slapped him hard enough to make him stumble",
+   "start": 3956,
+   "end": 4004
+  },
+  {
+   "fact": "关系：Lisa 邀 Jo 与 Aisha 同去 DC 的新俱乐部，Jo 拒绝并留下整理房间。",
+   "anchor": "I’m going out with Aisha to a new club in DC",
+   "start": 6255,
+   "end": 6299
+  }
+ ]
+}

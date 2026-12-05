@@ -19,14 +19,14 @@ modified: "2026-12-05"
 **中文理解**：后来与桑德拉的一次谈话，补上了她一直缺失的信息。原来吸血鬼只有一个命定伴侣，相遇时双方身上会出现印记，彼此就能认出对方。双方的礼物与才能会因此绽放、改变；而如果吸血鬼转化了自己的伴侣，转化后的一段时间里，吸血鬼会虚弱得像普通人。
 **关键词**：a conversation with Sandra、one mate、a marking、Gifts and talents、weak as a human、after the turning
 **为什么这样写**：这段把「命定伴侣」写成一套有代价的机制：有印记、有才能变化、有转化后的虚弱期。不是浪漫承诺，而是风险说明书；最后半句「weak as a human」把超自然优势一笔抹掉，暗示伴侣关系对吸血鬼而言是软肋。
-**读者视角提示**：记住这套规则——印记、才能变化、转化后的虚弱。它不是背景装饰，后文判断谁与谁有「连接」、谁在转化后变弱，都要拿它对照。
+**读者视角提示**：记住这套规则——印记、才能变化、转化后的虚弱。它不是背景装饰：这三条就是判断「伴侣之绊」的硬指标。
 
 > **原句 2:** "Sandra sat her down and explained it all before they took Joel Jennings, Anne’s mate, and set him up in a place nearby where they could keep an eye on him and let him process his grief. He didn’t last very long, however. He’d taken his own life by walking into a beach bonfire about a month after they’d got him settled."
 
 **中文理解**：桑德拉把一切解释给她听，随后他们把安妮的伴侣乔尔·詹宁斯安置在附近一处地方，方便照看，也让他慢慢消化悲伤。可他没撑多久。被安顿大约一个月后，他走进海滩的篝火，结束了自己的生命。
 **关键词**：Joel Jennings、Anne’s mate、process his grief、didn’t last very long、taken his own life、a beach bonfire、about a month
-**为什么这样写**：这段用「安置—照看—没撑多久」三段式写一场殉情：组织能提供房子和监视，却提供不了活下去的理由。海滩篝火既是死法，也是度假场景的反讽——别人围着火玩，他走进火里。
-**读者视角提示**：乔尔之死是「伴侣之绊」的代价展示。注意乔对这件事的反应是「花了很久才明白」，不是当场领悟；这段记忆会改变她对布莱克的态度。
+**为什么这样写**：这段用「安置—照看—没撑多久」三段式写一场殉情：组织能提供房子和监视，却提供不了活下去的理由。海滩篝火本是度假场景，他却把它当成死法——场景与死法互为反讽。
+**读者视角提示**：乔尔之死是「伴侣之绊」的代价展示：组织能安置他、监视他，却留不住他。「He didn’t last very long」五个词，把制度的无力写尽。
 
 > **原句 3:** "This was not the first time Blake had questioned her decisions, but it was the last. “Because Magnus is an alpha and he could handle them with the least amount of bloodshed,” Jo replied, her tone cooling. “And while we are lovers and friends, when it comes to business, I don’t appreciate having my decisions questioned.”"
 
