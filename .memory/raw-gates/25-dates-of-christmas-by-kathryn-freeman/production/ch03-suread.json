@@ -1,0 +1,37 @@
+{
+ "book": "25-dates-of-christmas-by-kathryn-freeman",
+ "chapter": "ch03",
+ "text": "notes/books/novels/25-dates-of-christmas-by-kathryn-freeman/text/ch03_december_3rd.txt",
+ "facts": [
+  {
+   "fact": "卢克在户外荒野中心当教练。",
+   "anchor": "“I’ve been working as an instructor for an outdoor wilderness center.”",
+   "start": 1215,
+   "end": 1285
+  },
+  {
+   "fact": "科林的骨灰放在壁炉台上的罐子里。",
+   "anchor": "His ashes are in a pot on the mantlepiece.",
+   "start": 2142,
+   "end": 2184
+  },
+  {
+   "fact": "降临历只有二十四扇窗，圣诞节当天没有任务。",
+   "anchor": "There were twenty-four, not twenty-five windows.",
+   "start": 3735,
+   "end": 3783
+  },
+  {
+   "fact": "谁先摔下板谁做晚饭。",
+   "anchor": "First one to fall off makes dinner.",
+   "start": 7581,
+   "end": 7616
+  },
+  {
+   "fact": "安娜说卢克现在来了，就算守了约。",
+   "anchor": "“Well you’re here now,” she said softly. “So you kept your promise.”",
+   "start": 13424,
+   "end": 13492
+  }
+ ]
+}
