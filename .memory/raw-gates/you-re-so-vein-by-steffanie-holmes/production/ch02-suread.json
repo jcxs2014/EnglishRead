@@ -1,0 +1,55 @@
+{
+ "book": "you-re-so-vein-by-steffanie-holmes",
+ "chapter": "ch02",
+ "text": "notes/books/novels/you-re-so-vein-by-steffanie-holmes/text/ch02_chapter_2_komal.txt",
+ "facts": [
+  {
+   "fact": "Komal 低吼着把手机摔向桌子",
+   "anchor": "I growl as I throw my phone at the table",
+   "start": 576,
+   "end": 616
+  },
+  {
+   "fact": "Celeste 几周前告诉朋友们自己是狼人，Beth 从那以后在她身边有些紧张",
+   "anchor": "Ever since Celeste told us a few weeks ago that she’s a werewolf, Beth has been a bit nervous around her.",
+   "start": 2944,
+   "end": 3049
+  },
+  {
+   "fact": "Augustin 的竞选对手里有一个疯狂的陆军上校，计划在村绿地上重新架设大炮",
+   "anchor": "he’s running against that mad army colonel who plans to reinstate cannons on the village green",
+   "start": 4008,
+   "end": 4102
+  },
+  {
+   "fact": "Augustin 向 Lucas 小姐、Duncan 小姐和 Ahuja 议员道晚安，并说自己在晚间散步",
+   "anchor": "Good evening, Ms Lucas, Ms Duncan. Councillor Ahuja, I am on my evening walk",
+   "start": 9557,
+   "end": 9633
+  },
+  {
+   "fact": "Augustin 那个不算微笑的表情里露出两颗又长又尖的獠牙",
+   "anchor": "Poking out of that not-smile are two long, sharp fangs.",
+   "start": 11919,
+   "end": 11974
+  },
+  {
+   "fact": "Komal 当面告诉 Augustin，她要竞选市长，对手就是他",
+   "anchor": "I’m running for mayor. Against you.",
+   "start": 15156,
+   "end": 15191
+  },
+  {
+   "fact": "Komal 把生日蛋糕按到 Augustin 脸上",
+   "anchor": "I shove my birthday cake into his face.",
+   "start": 15609,
+   "end": 15648
+  },
+  {
+   "fact": "Komal 笑着蹦回朋友们那边，丢下一句：愿最好的吸血鬼——或者人类——获胜",
+   "anchor": "Durant.” I grin as I skip back to my friends. “And may the best vampire – or human – win.",
+   "start": 16235,
+   "end": 16324
+  }
+ ]
+}
