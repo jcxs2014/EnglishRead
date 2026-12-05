@@ -1,0 +1,55 @@
+{
+ "book": "42-tales-from-life-by-richard-dawkins",
+ "chapter": "ch22",
+ "text": "notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/text/ch22_21_the_mushroom_s_tale.txt",
+ "facts": [
+  {
+   "fact": "作者指出真菌不是植物，而是与动物、植物、原生生物、细菌、古菌并列的一界",
+   "anchor": "Fungus biologists tend to be housed in botany departments, but fungi are not plants.",
+   "start": 72,
+   "end": 156
+  },
+  {
+   "fact": "单个蜜环菌的菌丝体可横跨一公里以上",
+   "anchor": "The mycelium of a single honey fungus can measure more than a kilometre across.",
+   "start": 2206,
+   "end": 2285
+  },
+  {
+   "fact": "生长中的蘑菇靠吸水产生的压力能顶起沉重的铺路石",
+   "anchor": "The pressure a growing mushroom can exert is capable of pushing up heavy paving stones.",
+   "start": 2519,
+   "end": 2606
+  },
+  {
+   "fact": "真菌菌丝体是「反向肠道」：菌丝穿入食物，而非食物穿过管道",
+   "anchor": "A fungal mycelium is a kind of inverse intestine.",
+   "start": 3539,
+   "end": 3588
+  },
+  {
+   "fact": "切叶蚁约一千万年前驯化了所种的菌，并且只吃这种菌",
+   "anchor": "It’s a domestic crop like our wheat, domesticated by ants perhaps 10 million years ago, and these ants eat nothing else.",
+   "start": 5808,
+   "end": 5928
+  },
+  {
+   "fact": "菌根向植物提供磷酸盐等矿物养分，以换取光合作用产生的碳化合物",
+   "anchor": "Mycorrhizae supply the plant with mineral nutrients such as phosphates.",
+   "start": 6798,
+   "end": 6869
+  },
+  {
+   "fact": "作者与 Sheldrake 认为管理地下经济的是真菌，不是互相施惠的树",
+   "anchor": "Fungi are managing the underground economy in their own interest, taxing rich trees to support poor trees.",
+   "start": 8983,
+   "end": 9089
+  },
+  {
+   "fact": "真菌与光合藻类或细菌结合，成为地衣这一新类型生物",
+   "anchor": "The result is a new type of organism, so different from a fungus on its own that it thereby becomes recognized as something entirely new: a lichen.",
+   "start": 10167,
+   "end": 10314
+  }
+ ]
+}
