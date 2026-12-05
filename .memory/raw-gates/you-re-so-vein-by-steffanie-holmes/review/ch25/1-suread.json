@@ -1,0 +1,54 @@
+{
+  "chapter": "ch25",
+  "text": "text/ch25_chapter_25_augustin.txt",
+  "facts": [
+    {
+      "fact": "章首是 Gideon 的短信：追问 Augustin 是否已把自己的「AFFLICTION（病症）」告诉 Komal，嘲笑他缺席 Black Crag 庆功宴是因为「把她的人类脑子操坏」，并请求允许他把这事告诉一直追问 Augustin 的 Dante。",
+      "anchor": "Have you told Komal about your AFFLICTION yet?",
+      "start": 51,
+      "end": 97
+    },
+    {
+      "fact": "Hannah 从书堆后探头，被 Komal 发现后撞翻书堆摔出来；Komal 拍着沙发让她坐下，Hannah 脱口问「Can I, Dad?」——听到「Dad」一词，Komal 的鼻孔翕动。",
+      "anchor": "At the word Dad, Komal’s nostrils flare.",
+      "start": 1564,
+      "end": 1604
+    },
+    {
+      "fact": "Augustin 讲述身世：父母曾向法庭申请再育一个妹妹，挑中的女子是他朋友 Isabelle——Dusk Court 的 Thrall、癌症病人，不经过 Kiss 就活不久。",
+      "anchor": "was a Thrall at Dusk Court",
+      "start": 7541,
+      "end": 7567
+    },
+    {
+      "fact": "Isabelle 在 Kiss 仪式前几天坦白自己怀了宫廷某吸血鬼的孩子，胎儿将是 Dhampir，以她虚弱的身子生产必死；父母不肯杀婴，用秘典推断若在她怀孕时把她变成吸血鬼，胎儿就不再是 Dhampir——他们错了：产房里三人齐声惨叫，随后只剩死寂。",
+      "anchor": "All three of them were screaming",
+      "start": 9541,
+      "end": 9573
+    },
+    {
+      "fact": "Augustin 破门而入，发现 Isabelle 与父母都已被撕成碎片，血泊里一个婴儿哭着、嘴里露出两颗最小的獠牙；他把三人葬在母亲最爱的夜花坛下，清理现场、带上 Isabelle 缝的婴儿衣物，喂饱孩子后连夜逃出宫廷。",
+      "anchor": "found Isabelle and my parents dead, their bodies torn to pieces",
+      "start": 9955,
+      "end": 10018
+    },
+    {
+      "fact": "他逃到 Argleton，借山中城堡里一位隐居军阀的「影子」庇护（其他吸血鬼不敢犯其领地），亲手建了这座小屋；Hannah 在 Komal 看见他们在 Nevermore Bookshop 门外的那晚刚满十岁，Dhampir 与人类一样长大。",
+      "anchor": "She turned ten the night you saw us outside Nevermore Bookshop",
+      "start": 11252,
+      "end": 11314
+    },
+    {
+      "fact": "Augustin 说明后果：若 Conclave 发现 Hannah，两人都会被立即处死——「如果我们走运的话」；他研究 Dhampir 传说的皮面笔记堆在书架，指出她能晒太阳但眼睛极怕光、有少许超常力气、未继承其父的 Dusk Court 魔法，且因他白天必须睡而无法上学。",
+      "anchor": "Immediate execution, for both of us.",
+      "start": 11937,
+      "end": 11973
+    },
+    {
+      "fact": "章末 Komal 转告：Dante 在昨晚挑战中用了 Midnight Murmur 咒，并说 Kael 此行另有目的——想弄清 Augustin 为何要改法，还叮嘱 Augustin 要格外小心因为「他不会听」；随后 Augustin 把沾血的豌豆大衣揉在膝上，闻到李子与雪松气息，反胃之外升起 Desire、Yearning、Hunger。",
+      "anchor": "I breathe in her rich plum and cedar scent",
+      "start": 23344,
+      "end": 23386
+    }
+  ]
+}
