@@ -97,11 +97,11 @@ modified: "2026-12-05"
 
 > **原句 6:** "An accomplished mathematician and classicist, as well as eminent zoologist, he was less interested in evolutionary explanations than physical ones. By that I mean he invoked physics and mathematics to explain the forms of living creatures, rather than selection pressures."
 
-**中文理解**：他既是成就斐然的数学家和古典学者，也是著名动物学家；比起演化解释，他更关心物理解释——也就是说，他援引物理和数学来解释生物的形态，而不是援引选择压力。
+**中文理解**：达尔西·汤普森既是成就斐然的数学家和古典学者，也是著名动物学家；比起演化解释，他更关心物理解释——也就是说，他援引物理和数学来解释生物的形态，而不是援引选择压力。
 
 **关键词**：mathematician / classicist / evolutionary explanations / physical ones / physics and mathematics / selection pressures
 
-**为什么这样写**：这一段先把后文要用的解释路线交代清楚：接下来讲角形，问的不是"什么选择压力造成了它"，而是"什么生长速率造成了它"。作者把物理和数学写成他援引的工具，又把选择压力放在 rather than 后面排除掉，等于先给后文的生长梯度论证划出方法边界。
+**为什么这样写**：这一段先把汤普森的解释路线交代清楚：接下来讲角形，问的不是"什么选择压力造成了它"，而是"什么生长速率造成了它"。作者把物理和数学写成他援引的工具，又把选择压力放在 rather than 后面排除掉，等于先给后文的生长梯度论证划出方法边界。
 
 **句子结构**：第一句用 An accomplished mathematician and classicist, as well as eminent zoologist 三个身份并列作主语补足语，主句 he was less interested in evolutionary explanations than physical ones 用 less... than... 比较两种兴趣；第二句 By that I mean 是对上一句的自我释义，invoked physics and mathematics to explain the forms of living creatures, rather than selection pressures 用 rather than 把两种解释对立。
 
