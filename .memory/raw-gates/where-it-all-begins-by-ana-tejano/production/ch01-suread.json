@@ -1,0 +1,55 @@
+{
+ "book": "where-it-all-begins-by-ana-tejano",
+ "chapter": "ch01",
+ "text": "notes/books/novels/where-it-all-begins-by-ana-tejano/text/ch01_1_the_saddest_eyes.txt",
+ "facts": [
+  {
+   "fact": "Nico 被闹醒抬头，第一念头是眼前皱眉的漂亮女孩有他见过最悲伤的眼睛（全章题眼，也是原书名 Keep the Faith 第一章的同款开场）。",
+   "anchor": "She had the saddest eyes he had ever seen.",
+   "start": 55,
+   "end": 97
+  },
+  {
+   "fact": "周四是 Nico 最讨厌的日子：车牌尾号 7 撞上 number-coding，必须早上七点前到 Pasig，不能送妹妹上学，还要在办公室待到晚上七点。",
+   "anchor": "His car’s plate number ended with a seven, so it was number-coding day",
+   "start": 330,
+   "end": 400
+  },
+  {
+   "fact": "第一次照面：他睡在她的工位上，她一字一顿地宣示主权；他还没认出她是谁。",
+   "anchor": "“You. Are. At my desk,” she repeated through gritted teeth.",
+   "start": 1440,
+   "end": 1499
+  },
+  {
+   "fact": "他随后认出她：那个在外省出差、只靠报告和视频会议出现的同事，桌上软木板照片的主人就是她。",
+   "anchor": "She was the one on a mission trip to a municipality three hours away from his hometown",
+   "start": 1545,
+   "end": 1631
+  },
+  {
+   "fact": "真相来自 onboarding buddy Alvin：她男友在她出差前一晚提了分手；Nico 追问的理由是“她为什么看起来那么难过”。",
+   "anchor": "“Her boyfriend broke up with her,” Alvin explained without missing a beat.",
+   "start": 5099,
+   "end": 5173
+  },
+  {
+   "fact": "他醒来发现她电脑屏上是他的社交媒体照片——她其实在偷看他，被他撞破后脸红合上电脑逃走。",
+   "anchor": "His photos, actually, from his social media profile, on her computer screen.",
+   "start": 3651,
+   "end": 3727
+  },
+  {
+   "fact": "April 把 Faith 桌上的照片收进黑色纸袋还给她，并替他澄清“不是 Nico 的错，他根本没看见那些照片”。",
+   "anchor": "“I took them down. Thought it would help you if I cleaned it up when you told me what happened.”",
+   "start": 7515,
+   "end": 7611
+  },
+  {
+   "fact": "收尾：他伸手讲和，她回握；互通姓名后他笑着说“I know”，把她的名字记在了心里。",
+   "anchor": "“Promise I won’t sleep on your desk again. Peace?”",
+   "start": 9566,
+   "end": 9616
+  }
+ ]
+}
