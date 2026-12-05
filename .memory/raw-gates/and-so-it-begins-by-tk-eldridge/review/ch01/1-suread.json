@@ -1,0 +1,55 @@
+{
+ "book": "and-so-it-begins-by-tk-eldridge",
+ "chapter": "ch01",
+ "text": "notes/books/novels/and-so-it-begins-by-tk-eldridge/text/ch01_chapter_1.txt",
+ "facts": [
+  {
+   "fact": "日期：全文场景时间标注为 1910 年，地点为美国。",
+   "anchor": "1910, United States of America",
+   "start": 39,
+   "end": 69
+  },
+  {
+   "fact": "关系：Jo 是 Dr. Theophilus Wilder 的正式客人，Edison James 是 Dr. Wilder 的研究助理。",
+   "anchor": "she was officially a guest of Dr. Theophilus Wilder",
+   "start": 150,
+   "end": 201
+  },
+  {
+   "fact": "关系：Jo 提议使用她叔叔 Sebastien 的私人车厢，因为这位叔叔如今只存在于纸面上。",
+   "anchor": "her uncle only existed on paper these days",
+   "start": 652,
+   "end": 694
+  },
+  {
+   "fact": "数字：Jo 建议在陈述中加入苏格兰场自 1829 年成立以来的成绩。",
+   "anchor": "Scotland Yard since their founding in 1829",
+   "start": 1320,
+   "end": 1362
+  },
+  {
+   "fact": "关系：Dr. Wilder 与 Edison 是巫师，Jo 是吸血鬼，另一名留在学校代课的助理是狼形变身者。",
+   "anchor": "Dr. Wilder was a witch, as was Edison, and Jo was a vampire",
+   "start": 3575,
+   "end": 3634
+  },
+  {
+   "fact": "数字：他们在抵达波士顿四天后离开，气氛与来时不同。",
+   "anchor": "They left Boston four days after they arrived",
+   "start": 4400,
+   "end": 4445
+  },
+  {
+   "fact": "数字：Wilder 只给 Edison 三天时间考虑是否随他们迁往 DC 附近。",
+   "anchor": "You have three days",
+   "start": 7194,
+   "end": 7213
+  },
+  {
+   "fact": "动作：Edison 走回主车厢后宣布自己完全加入这个计划。",
+   "anchor": "I’m in. All the way in.",
+   "start": 9790,
+   "end": 9813
+  }
+ ]
+}
