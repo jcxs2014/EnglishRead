@@ -54,7 +54,7 @@ modified: "2026-12-05"
 **中文理解**：这身军装简直在尖叫：对，请来抓我，一个孤零零的伤兵——最好下手了。她的目光扫过林地，锁定了一个死人。那人穿着一件及踝的皮质长外套，里面是克洛维亚蓝的马甲和棕褐色马裤。
 **关键词**：uniform screamed、easy pickings、honed in、leather duster、Clovian-blue
 **为什么这样写**：让制服「尖叫」，是拟人，也是把危险说成一句招供；"easy pickings" 是狩猎词，谁在猎谁立刻颠倒。接着的动作只有两个："Eyes shifting" 与 "honed in"，然后就是一份服装清单——及踝、克洛维亚蓝、棕褐。作者不写她犹豫，只写她看中了什么：在战场上，死人首先是一套可用的装备。
-**读者视角提示**：这一段没有任何道德评论。她从一个死人身上剥衣服，就像前面从 Dag 身上拿东西一样自然——这是本章对「战争把人变成什么」最不声张的回答。
+**读者视角提示**：这一段没有任何道德评论。她从一个死人身上剥衣服，动作里没有一丝犹豫——这是本章对「战争把人变成什么」最不声张的回答。
 
 > **原句 7:** "Cyra ignored her thundering heart, so loud surely one of them could hear it. “Not a soldier, sir,” she answered. Female Clovian soldiers, even in militias, were far less common than in the Castorian military."
 

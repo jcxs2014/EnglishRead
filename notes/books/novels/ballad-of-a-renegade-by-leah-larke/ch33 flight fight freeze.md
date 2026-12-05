@@ -61,7 +61,7 @@ modified: "2026-12-05"
 **中文理解**：「Cyra Byrogan，你真是先贤送来的礼物。」
 **关键词**：Cyra Byrogan、a gift from the Ancients
 **为什么这样写**：这一块是「仇人重逢」的第一句：不喊不骂，反而感谢神。"a gift from the Ancients" 是最恐怖的说法——在他眼里，她是神送给他的奖品；而「先贤」本来是她的信仰词汇，被他拿去用，等于把神也拉到自己那边。作者用一句「感谢」写出了最深的恶意。
-**读者视角提示**：注意她立刻认出了他：胡子、黄牙、脖子上的疤。三个细节在第二章就出现过——这条线埋了三十一章。
+**读者视角提示**：注意她立刻认出了他：胡子、黄牙、脖子上的疤。三个细节在第十四章就出现过——这条线埋了十九章。
 
 > **原句 8:** "“The Ancients put her in my path; I am not going to squander the opportunity again. For now, she remains alive.”"
 

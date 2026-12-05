@@ -19,7 +19,7 @@ modified: "2026-12-05"
 **中文理解**：「成功了！」Finn 一边喊一边现身。「哦，我要是你就躲开。」他朝 Cyra 挥手，她这才反应过来：Finn 用时间施法把火球冻住了。
 **关键词**：It worked、I would move、frozen the fireball、time cast
 **为什么这样写**：这一块的节奏是「先结果、后解释」：读者和 Cyra 一样，先被一颗停在鼻尖前两英尺的火球吓到，再被一句轻飘飘的「哦，我要是你就躲开」提醒——这是玩笑。"finally registered" 说明她的脑子慢了半拍，作者用这个延迟让读者共享她的迟钝。Finn 的性格也在这里定型：他不是先道歉，是先报成果。
-**读者视角提示**：注意他练的是「时间施法」——三年级才开课的科目。这一块既是炫技，也是伏笔：他一直在偷偷学不该学的东西。
+**读者视角提示**：注意他练的是「时间施法」——黑水晶的功课，连 Cyra 都还只能让物体减速。这一块既是炫技，也是伏笔：他在课外自己啃下了这门硬功夫。
 
 > **原句 2:** "Thick silence filled the passenger car. Even the ever-breezy Finn appeared flustered, leg bouncing restlessly in his seat, eyes missing their confident gleam."
 
@@ -39,7 +39,7 @@ modified: "2026-12-05"
 
 **中文理解**：骑手，两个，戴着兜帽、穿着黑袍。他们手里握着的东西她只在书里见过——长步枪。
 **关键词**：Riders, two of them、hoods and black robes、only had seen in books、long rifles
-**为什么这样写**：这一块只用名词和短句：骑手、兜帽、黑袍、长步枪。前面铺垫了「城堡内禁止火器」，这里让两把枪出现，规则就被违反了。"only had seen in books" 一句最重——对卡斯蒂利亚的贵族孩子来说，枪是书本知识；现在它成了追他们的东西。作者不写她的恐惧，只写她的认知：她认得这是什么，所以更怕。
+**为什么这样写**：这一块只用名词和短句：骑手、兜帽、黑袍、长步枪。前面交代了「王国境内禁止火器」，这里让两把枪出现，规则就被违反了。"only had seen in books" 一句最重——对卡斯蒂利亚的贵族孩子来说，枪是书本知识；现在它成了追他们的东西。作者不写她的恐惧，只写她的认知：她认得这是什么，所以更怕。
 **读者视角提示**：注意「黑袍」和前面红碧玉会的黑、白、橘袍呼应：这套世界里的颜色一直代表身份。黑袍骑士是谁的人，后面会揭晓。
 
 > **原句 5:** "The rider rounded on Aedan, and for one horrifying moment, Cyra believed the knight was about to kill him. For all his faults, Aedan did not deserve to die."
@@ -103,7 +103,7 @@ modified: "2026-12-05"
 
 **中文理解**：Finn 的眼里闪起挑战与促狭，那表情让 Cyra 内心一缩，一个悲惨的认知沉到她胃底：接下来的整场比赛，她要单独和这个蠢货 Finn 待在一起。
 **关键词**：sparked with challenge、internal cringe、miserable realization、stuck alone、stupid Finn
-**为什么这样写**：这一块是本章的收尾，也是下一章的开场：两个人都出局了队友，只剩彼此。"sparked with challenge and mischief" 与她的 "internal cringe" 正好相反——他兴奋，她绝望；"stuck alone with stupid Finn" 这句孩子气的抱怨，把全章的紧张一下子放掉。作者用一个「糟糕」的念头结束一章，比任何豪言都更像十七岁。
+**为什么这样写**：这一块是本章的收尾，也是下一章的开场：两个人都出局了队友，只剩彼此。"sparked with challenge and mischief" 与她的 "internal cringe" 正好相反——他兴奋，她绝望；"stuck alone with stupid Finn" 这句孩子气的抱怨，把全章的紧张一下子放掉。作者用一个「糟糕」的念头结束一章，比任何豪言都更像十八岁。
 **读者视角提示**：注意她把 Finn 叫「stupid」——这个词她用了很多次，每次都在强调「我不喜欢他」。书读到这里的人都知道，这种强调通常是反的。
 
 ## 本章词汇

@@ -47,7 +47,7 @@ modified: "2026-12-05"
 **中文理解**：「你想玩『有权势的父亲』这个游戏吗，Fletcher？因为我每次都会赢。我还想知道，等我告诉我父亲你差点淹死一个学生，他会对你父亲说什么？」
 **关键词**：game of powerful fathers、win every time、nearly drowned、what mine will say to yours
 **为什么这样写**：这是本章最锋利的一句话，也是 Cyra 最矛盾的一句话：她用 Akira 最恨的武器（姓氏）去救 Akira。"game" 这个词把两个家族的权势写成一场小孩的游戏，"every time" 则是稳赢的宣告；最后一句把威胁具体化——不是「我会打你」，是「我父亲会跟你父亲说话」，暴力被翻译成家长之间的对话，这才是贵族子弟真正的杀伤力。
-**读者视角提示**：记住她此刻的得意，和下一块的后悔。作者把这两块挨着放，就是要读者看见：她赢的方式，正是她昨天被指责的方式。
+**读者视角提示**：记住她此刻的得意——她赢的方式（搬出姓氏），正是她昨天被 Akira 指责的方式。作者把这两句挨着放，就是要读者看见这个矛盾。
 
 > **原句 6:** "It was a cocky, reluctant sort of smile, the look almost comical with her soaked black hair plastered to the sides of her face. But it was a smile all the same. “It was for a worthy cause,” she allowed, sounding as if the admission cost her."
 
@@ -70,19 +70,19 @@ modified: "2026-12-05"
 **为什么这样写**：这句话的分量全在 "matter-of-factly"：他说得像在报年龄，因为对他来说这确实是事实，不是丑闻。可紧接着的 "shoulders dragged up with a slow shrug" 出卖了他——肩膀是「拖」起来的，动作是「慢」的，这份沉重不用一个形容词就说完了。作者让身体替他说了那句他没说的「我很怕」。
 **读者视角提示**：注意 Cyra 的反应是「Ah，立刻明白了」——她没有惊讶，也没有追问。这个反应本身就是对 Pippin 的接纳，也是本书对这件事的态度：不猎奇，不辩论。
 
-> **原句 9:** "My dream is to become a master builder. If the Academy Board grants my application and places me on the Builder Track, First Class, then I have to sign the Code of Conduct pledge."
-
-**中文理解**：我的梦想是成为建筑大师。如果学院董事会批准我的申请、把我放进建筑师路线第一等，那我就必须签那份行为守则誓约。
-**关键词**：master builder、Builder Track, First Class、Code of Conduct pledge
-**为什么这样写**：这两句话把一个人的一生压成一条流程：梦想（master builder）→ 审批（Board）→ 分轨（First Class）→ 签字（pledge）。作者用制度名词写命运，比任何控诉都冷。"If" 这个词很关键：他的梦想是有条件的，条件不在他手里。
-**读者视角提示**：把这一块和 Akira 说的「姓氏决定一切」对读：Pippin 没有姓氏可依，只能靠签字换一条路；而这份誓约要求他承诺一件他做不到的事（下一块的婚姻法案）。
-
-> **原句 10:** "The Syphon Marriage and Progeny Act required all career track Syphons to marry by thirty and have children."
+> **原句 9:** "The Syphon Marriage and Progeny Act required all career track Syphons to marry by thirty and have children."
 
 **中文理解**：《Syphon 婚姻与子嗣法案》要求所有走职业路线的 Syphon 在三十岁前结婚并生育子女。
 **关键词**：Marriage and Progeny Act、career track、marry by thirty、have children
 **为什么这样写**：一句话，三个条件：三十岁、结婚、生育。作者用法律条文的句式写它，不加评论，反而让读者自己算出它对 Pippin 意味着什么——他刚刚坦白自己喜欢男孩，紧接着就是这条「必须结婚生子」的法。这两块之间的空白，就是全章最重的地方。
 **读者视角提示**：注意这是「职业路线 Syphon」的义务，不是所有人的。也就是说：越有天赋、越想往上走的人，越没有选择。这条法律后面还会回来。
+
+> **原句 10:** "My dream is to become a master builder. If the Academy Board grants my application and places me on the Builder Track, First Class, then I have to sign the Code of Conduct pledge."
+
+**中文理解**：我的梦想是成为建筑大师。如果学院董事会批准我的申请、把我放进建筑师路线第一等，那我就必须签那份行为守则誓约。
+**关键词**：master builder、Builder Track, First Class、Code of Conduct pledge
+**为什么这样写**：这两句话把一个人的一生压成一条流程：梦想（master builder）→ 审批（Board）→ 分轨（First Class）→ 签字（pledge）。作者用制度名词写命运，比任何控诉都冷。"If" 这个词很关键：他的梦想是有条件的，条件不在他手里。
+**读者视角提示**：把这一块和 Akira 说的「姓氏决定一切」对读：Pippin 没有姓氏可依，只能靠签字换一条路；而这份誓约要求他承诺一件他做不到的事（前面那块讲的婚姻法案）。
 
 > **原句 11:** "After Cyra and Akira’s official peace agreement at Midfyre, becoming friends was easy. Given they were suitemates, friendship was far more convenient than continuing their hostile rivalry, the girls quickly discovering far more similarities than differences."
 
@@ -95,7 +95,7 @@ modified: "2026-12-05"
 
 **中文理解**：Finn 的风系和水系施法更强，但 Cyra 上手火系的速度惊人——那是她唯一胜过「神奇兄弟」的元素。
 **关键词**：better at wind and water、taken to fire、impressive speed、the only element、outshined
-**为什么这样写**：这一块是战前的能力对照表，写法像赛前分析：他强在哪、她强在哪、差距在哪。"the only element" 这个限定很重要——她赢不了全能，只能在自己那一门里赢；而火，恰好是她唯一不用水晶就能使出的元素（下一块会点明）。这也暗示了她的性格：火是她的本命。
+**为什么这样写**：这一块是战前的能力对照表，写法像赛前分析：他强在哪、她强在哪、差距在哪。"the only element" 这个限定很重要——她赢不了全能，只能在自己那一门里赢；而火，恰好是她唯一不用水晶就能使出的元素（紧接着的原文点明）。这也暗示了她的性格：火是她的本命。
 **读者视角提示**：记住「火是唯一不用水晶的元素」。这不是设定细节，是她的底牌——第一章她在战场上用的却是冰，说明那时候她已经离自己的本命很远了。
 
 > **原句 13:** "“Finn Calderis, you are officially inducted into the Order of the Red Lapis.” He faced Cyra with a brotherly smile. “The vote for Cyra Byrogan?” Again, all hands shot up, and Kasian grinned."

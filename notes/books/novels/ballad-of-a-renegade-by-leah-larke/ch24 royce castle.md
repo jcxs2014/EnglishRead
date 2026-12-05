@@ -88,7 +88,7 @@ modified: "2026-12-05"
 
 **中文理解**：「我相信吸能之力的起源比 Mei 与 Narses 要早得多——早到这片大陆最早的居民，Primorians。」……「Primorians 是神话。」
 **关键词**：much further back、Mei and Narses、the Primorians、a myth
-**为什么这样写**：这一块把 Royce 的动机从「权力」推到「执念」：他要的不是统治，是「起源」。"much further back" 是一种学术式的执拗；Cyra 回一句「那是神话」，两句话就把两人的世界观摆开——她信现实，他信传说。"Primorians" 这个词在本书前面出现过（第七章的《Myths and Legends》课），这里被反派捡起来，成了一把钥匙。
+**为什么这样写**：这一块把 Royce 的动机从「权力」推到「执念」：他要的不是统治，是「起源」。"much further back" 是一种学术式的执拗；Cyra 回一句「那是神话」，两句话就把两人的世界观摆开——她信现实，他信传说。"Primorians" 这个词在本书前面出现过（第八章的《Myths and Legends》课），这里被反派捡起来，成了一把钥匙。
 **读者视角提示**：记住 Primorians。它在这一章只是一个疯子的理论，但作者花了整整一段来铺，说明它后面会有用。
 
 > **原句 12:** "“I wish to explore if such a thing is possible,” Royce said, the fanatical glint in his eyes darkening."
@@ -96,7 +96,7 @@ modified: "2026-12-05"
 **中文理解**：「我想探究这种事是否可能，」Royce 说，他眼里的狂热之光暗了下去。
 **关键词**：explore、such a thing is possible、fanatical glint、darkening
 **为什么这样写**：这一块是本章的收束，也是反派的定性：他要「探究」的是「没有魔法天赋的人能否获得魔法」——一个听起来像慈善、做起来像实验的愿望。"fanatical glint" 是作者给的眼神；"darkening" 则让这眼神从兴奋转向阴沉，暗示他的「探究」不会只停在理论上。
-**读者视角提示**：注意他把「控制命运」说成学术目标。本书里最可怕的人，往往是那些把恶行说成研究的人——Kade 这个名字，下一章就会印证。
+**读者视角提示**：注意他把「控制命运」说成学术目标。本书里最可怕的人，往往是那些把恶行说成研究的人——Kade 这个名字，后面就会印证。
 
 ## 本章词汇
 

@@ -26,7 +26,7 @@ modified: "2026-12-05"
 **中文理解**：「我认为，」Kasian 用平稳的声音开口，「我们应该争取和平——听取殖民地的申诉，并据此调整。」
 **关键词**：steady voice、strive for peace、grievances、adjust accordingly
 **为什么这样写**：这一块是 Kasian 的第一次政治表态，短、稳、没有修辞。"steady voice" 与母亲的 "snapped" 形成对照；"listen to the colonies' grievances" 则是全书里 Castoria 一方第一次说出「听」这个字。作者让他用最简单的句式说最难的话，因为在他的位置上，说「和平」需要更大的勇气。
-**读者视角提示**：注意 Cyra 立刻附议。兄妹俩在这个房间里站到了同一侧——这是他们成年后第一次真正的同盟。
+**读者视角提示**：注意 Cyra 立刻附议。兄妹俩在这个房间里站到了同一侧——这是他们成年后在父母面前第一次真正联手。
 
 > **原句 3:** "“I’d like to write to Idris Mahano and call for a summit of sorts. I will personally attend, representing the Crown, along with the Speaker of Parliament."
 
@@ -60,7 +60,7 @@ modified: "2026-12-05"
 
 **中文理解**：「在河边——是我先发现你的。」羞耻充满他的眼睛，他很快移开目光。「你躺在水里。我以为你死了。」
 **关键词**：I found you first、Shame filled his eyes、thought you were dead
-**为什么这样写**：这一块是「告白」的反面：不是「我救了你」，是「我先找到你，却没救你"。"Shame filled his eyes" 是全书 Aedan 最脆弱的一次；"I thought you were dead" 则把他钉在那一夜的无力里。作者让他主动交出这件羞耻的事，因为真正的亲密不是展示强项，是交出弱点。
+**为什么这样写**：这一块是「告白」的反面：不是「我救了你」，是「我先找到你，却没救你"。"Shame filled his eyes" 是 Aedan 少有的脆弱时刻；"I thought you were dead" 则把他钉在那一夜的无力里。作者让他主动交出这件羞耻的事，因为真正的亲密不是展示强项，是交出弱点。
 **读者视角提示**：注意他说话时「移开目光」。他不敢看她——这份不敢，比任何解释都更说明他在乎。
 
 > **原句 8:** "“Akira shoved past me, hauled you to shore, and breathed life into your lungs. You were so cold—lips blue.”"

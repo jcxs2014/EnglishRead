@@ -1,0 +1,67 @@
+{
+ "book": "ballad-of-a-renegade-by-leah-larke",
+ "chapter": "ch05",
+ "text": "notes/books/novels/ballad-of-a-renegade-by-leah-larke/text/ch05_5_korina.txt",
+ "facts": [
+  {
+   "fact": "次日 Cyra 到 Hadara 家，Hadara 焦躁地等在门口：Korina 一早骑马跑了，只留下一张字条",
+   "anchor": "Korina ran away",
+   "start": 679,
+   "end": 694
+  },
+  {
+   "fact": "Hadara 抛出第一个炸弹：Korina 是 Syphon，她多年前就知道，并在 CCB（卡斯蒂利亚人口普查局）来查时把六岁的女儿藏了起来",
+   "anchor": "Korina is a Syphon",
+   "start": 1268,
+   "end": 1286
+  },
+  {
+   "fact": "Hadara 抛出第二个炸弹：她早就看出 Cyra 是卡斯蒂利亚士兵，还嘲笑她化名取自人人皆知的故事书",
+   "anchor": "I know Nyssa is not your real name",
+   "start": 3467,
+   "end": 3501
+  },
+  {
+   "fact": "Hadara 不求解释也不追究战争旧账，只求 Cyra 把 Korina 找回来，让她知道自己不是孤身一人",
+   "anchor": "Show her that she is not alone",
+   "start": 4612,
+   "end": 4642
+  },
+  {
+   "fact": "Cyra 骑马两天来到银蓝色的湖边——Hadara 猜女儿会去那里，一家人曾想在此建木屋",
+   "anchor": "The silver-blue lake came into view",
+   "start": 4870,
+   "end": 4905
+  },
+  {
+   "fact": "Korina 用指尖把一片枯叶冻住，边缘结霜、叶柄僵直，是一次没有水晶的完美冰冻施法",
+   "anchor": "a perfect freezing cast",
+   "start": 9757,
+   "end": 9780
+  },
+  {
+   "fact": "Cyra 为了让她不孤单，也亮出底牌：指尖擦过另一片叶子，久未使用的热流窜上右臂，一簇小火焰把叶子烧尽",
+   "anchor": "a small flame sputtered forth",
+   "start": 11090,
+   "end": 11119
+  },
+  {
+   "fact": "Korina 由此拼出真相：Cyra 是 Syphon 也是卡斯蒂利亚人，斥她是敌人；Cyra 认下逃兵/叛徒的称呼，说自己更喜欢「renegade」",
+   "anchor": "You’re the enemy",
+   "start": 12770,
+   "end": 12786
+  },
+  {
+   "fact": "Cyra 对「叛徒」的回应——她自称 renegade（变节者/离群者），本书书名即此",
+   "anchor": "Personally, I prefer renegade",
+   "start": 13067,
+   "end": 13096
+  },
+  {
+   "fact": "夜里 Cyra 讲述 Castoria 的「Clovian-Chosen」收养计划：孩子通常五到八岁被带走，进寄宿学校、学施法与历史",
+   "anchor": "between five and eight",
+   "start": 17112,
+   "end": 17134
+  }
+ ]
+}

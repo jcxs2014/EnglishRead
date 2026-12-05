@@ -61,7 +61,7 @@ modified: "2026-12-05"
 **中文理解**：「确认你的名字是 Cyra Byrogan，」他咬牙说，眼白亮得吓人。「Razi 国王与 Zephyrina 王后之女，也是战时率领数百次任务、导致数千人死亡的游骑兵。」
 **关键词**：Confirm、Cyra Byrogan、Daughter of King Razi、hundreds of missions、deaths of thousands
 **为什么这样写**：这一段把她的身份拆成两半：血统（王与后之女）和战绩（数百次任务、数千人死亡）。前者是头衔，后者是罪状；作者把两者并列，让「公主」和「屠夫」在同一个句子里。Roderick 要她「确认」，像在办手续——他不是在问她是谁，是要她自己签字。
-**读者视角提示**：注意「数千人」这个数字：全书第一次给她的战功标了价。这个数字后面会被反复引用，也会被她自己反复咀嚼。
+**读者视角提示**：注意「数千人」这个数字：这是全书第一次把这么重的死亡数记在她名下——从此这份重量一直跟着她。
 
 > **原句 8:** "“A small unit of ten Clovian soldiers, including my younger brother,” he said, voice shaking, “pursued the retreating enemy into the Vinmore swamp. None of them returned. So, I ask again, did you sink the Soltana?”"
 
@@ -75,7 +75,7 @@ modified: "2026-12-05"
 **中文理解**：「我不知道，」她回答，绷住脸上的所有情绪，一连串记忆却劈开她的脑子。齐膝深的水里拼命奔逃的画面，雨抽在她脸上，闪电劈开黑暗。
 **关键词**：I don’t know、schooling her features、cleaved through her mind、knee-high water、lightning slashed
 **为什么这样写**：这一块的关键是「她其实记得」：嘴上说不知道，脑子里全是画面。"schooling her features"（训练自己的表情）是她的老本事；"cleaved"（劈开）说明记忆是硬闯进来的；后面两个画面（齐膝的水、闪电）具体得像亲历——读者因此知道她的「不知道」是选择，不是失忆。
-**读者视角提示**：注意她答的是「不知道」，不是「不是我」。这个差别很重要：她没有撒谎，也没有认罪——她只是拒绝把那段记忆交给一个拿枪的人。
+**读者视角提示**：注意她答的是「不知道」，不是「不是我」。这个差别很重要：她没有认罪，也没有把那段记忆交给一个拿枪的人。
 
 > **原句 10:** "“Then why, Finn, for the love of all the Ancients—why are you doing this?” A look glinted in his eyes she couldn’t interpret. “You seriously don’t know?”"
 

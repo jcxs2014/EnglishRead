@@ -26,13 +26,13 @@ modified: "2026-12-05"
 **中文理解**：有那么奇妙的几秒，她看见了他们的未来：两对夫妻成婚，孩子们一起玩。Aedan 和 Cyra 与 Kasian 和 Akira 一起，让所有人都过得更好——卡斯蒂利亚人和克洛维亚人都一样。
 **关键词**：a wondrous few seconds、envisioned their future、children playing、make things better
 **为什么这样写**：这一块是「白日梦」的写法：只有几秒钟，却给了她全部的未来。"wondrous"（奇妙的）与 "few seconds" 放在一起，说明这份幸福短得像幻觉；"Castorian and Clovian alike" 则把这个梦从私人扩到政治——她想要的不是两个人的幸福，是四个人的、两个民族的。作者让她梦见得越全，后面的爆炸就越残忍。
-**读者视角提示**：记住这个画面。它是全书唯一一次「所有人都幸福」的想象，也是作者埋得最深的一颗雷。
+**读者视角提示**：记住这个画面。它是全书少有的「所有人都幸福」的想象，也是作者埋得最深的一颗雷。
 
 > **原句 3:** "“I wouldn’t be breathing if it weren’t for you. I’m so glad we were paired to grow apple trees together back at Wyndfyre.”"
 
 **中文理解**：「要不是你，我早就不喘气了。真高兴当年在 Wyndfyre 我们被分到一组种苹果树。」
 **关键词**：wouldn’t be breathing、if it weren’t for you、paired、grow apple trees
-**为什么这样写**：这一块用「苹果树」回收八年前的一个细节：第八章她们被分到一组种树，那时是惩罚，现在是恩情。"I wouldn't be breathing" 说明了生死之交的分量；"grow apple trees" 则让这份恩情有了一个温柔的出处。作者用一句轻描淡写的话，把两个女孩的十年缝在一起。
+**为什么这样写**：这一块用「苹果树」回收六年前的一个细节：第八章她们被分到一组种树，那时是惩罚，现在是恩情。"I wouldn't be breathing" 说明了生死之交的分量；"grow apple trees" 则让这份恩情有了一个温柔的出处。作者用一句轻描淡写的话，把两个女孩的六年缝在一起。
 **读者视角提示**：注意她说这话的时机：就在 Akira 要为爱情冒险之前。她在告诉朋友：你值得幸福。
 
 > **原句 4:** "“For tonight,” Cyra went on, reveling in the sight of their two men together, “let’s imagine whatever we want—the moon, the stars.” She cut a glance toward the glass-paned wall overlooking the moon-kissed bay."
@@ -68,7 +68,7 @@ modified: "2026-12-05"
 **中文理解**：所以，这就是他们的计划。秘密结婚。绕过国王与王后的批准，让什么都阻止不了。老一套：先求原谅，不求许可。
 **关键词**：their plan、marry in secret、bypass、nothing could be stopped、forgiveness, not permission
 **为什么这样写**：这一块是「计划的定性」：不是冲动，是策略。"bypass"（绕过）说明他们清楚规则；"ask for forgiveness, not permission" 则是一句英文俗语，用在这里既是勇气，也是赌博。作者让 Cyra 用「老一套」来形容，说明她既佩服又担心。
-**读者视角提示**：注意「让什么都阻止不了」：这句话在下一章会被打脸——能阻止他们的不是国王，是爆炸。
+**读者视角提示**：注意「让什么都阻止不了」：这句话在同一章后半就会被打破——能阻止他们的不是国王，是爆炸。
 
 > **原句 9:** "The sense that they were on the precipice of something persisted even hours after she and Aedan stumbled into their hotel room and tucked into bed. It was a sense of foreboding she could not describe, like destiny was about to deliver them all a cruel hand."
 
@@ -96,7 +96,7 @@ modified: "2026-12-05"
 **中文理解**：「他们想要一场战争，」她沙哑地说，更多是说给自己听而不是 Aedan。「现在他们有了。」
 **关键词**：They wanted a war、rasped、more to herself、They’ll have one now
 **为什么这样写**：这一块是「宣战」的最短版本：九个词，两句话，没有形容词。"more to herself than to Aedan" 说明这不是说给谁听的政治表态，是她自己下的决定；"They'll have one now" 里的 "now" 是时间戳——从这一刻起，战争不再是可能性。作者让她在呕吐之后说这句话，身体的崩溃和意志的成形同时发生。
-**读者视角提示**：注意她说的是「他们」，不是「NOC」。她把整个克洛维亚都放进了这个「他们」——这份扩大，是仇恨的开始。
+**读者视角提示**：注意她说的是「他们」——在她心里，这笔账已经从一个人（Nestor）扩到了一群人。这份扩大，是仇恨的开始。
 
 > **原句 13:** "It spread something else through her veins. Something new and raw and welcome—a slow-burning wrath, promising bloody vengeance for the innocent lives claimed today."
 

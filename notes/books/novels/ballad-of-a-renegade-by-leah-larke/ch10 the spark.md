@@ -23,7 +23,7 @@ modified: "2026-12-05"
 
 > **原句 2:** "It squeezed a wistful sadness around her chest. Revisiting those years now, at twenty-nine, how ridiculous some things seemed in hindsight—knowing what she now knew, living the life she had lived."
 
-**中文理解**：一阵怅然的悲伤挤紧了她的胸口。二十九岁的现在回看那些年，有些事情在 hindsight 里显得多么可笑——知道了她现在知道的，过着她已经活过的那种人生。
+**中文理解**：一阵怅然的悲伤挤紧了她的胸口。二十九岁的现在回看那些年，有些事情事后想起来显得多么可笑——知道了她现在知道的，过着她已经活过的那种人生。
 **关键词**：wistful sadness、at twenty-nine、ridiculous、in hindsight
 **为什么这样写**：这一段只有一句半心理描写，却完成了一次时间跳跃：从「十五岁的教室」跳到「二十九岁的营火」。"ridiculous" 这个词很重——她不是在怀念，是在审判当年的自己：为班级排名拼命，值得吗？"knowing what she now knew" 留了一个空白，读者要到下一段才知道她「知道」的是什么。
 **读者视角提示**：注意作者没有写她「后悔」。她用的词是可笑（ridiculous），比后悔更冷——后悔还带着热度，可笑是站在远处看。
@@ -32,7 +32,7 @@ modified: "2026-12-05"
 
 **中文理解**：一股羞耻、悲伤与悔恨的潮水，把任何刚萌芽的喜悦都闷死了。这些刺人的情绪堵住她的喉咙，让她需要吸一口气、需要一点时间把自己收拢起来。
 **关键词**：tide of shame、fledgling joy、stabbing emotions、thickened her throat
-**为什么这样写**：三个抽象名词（shame、sorrow、regret）被写成「潮水」，而快乐是「刚长羽毛的雏鸟」——一个淹死一个，意象是对着来的。"thickened her throat" 是身体反应，不是比喻；作者让情绪先卡住喉咙，再让读者知道她说不下去。这一段是她讲故事讲到一半的停顿，也是全书第一次让她在别人面前失控。
+**为什么这样写**：三个抽象名词（shame、sorrow、regret）被写成「潮水」，而快乐是「刚长羽毛的雏鸟」——一个淹死一个，意象是对着来的。"thickened her throat" 是身体反应，不是比喻；作者让情绪先卡住喉咙，再让读者知道她说不下去。这一段是她讲故事讲到一半的停顿，也是她难得在旁人面前哽住的一次。
 **读者视角提示**：注意她「需要一点时间把自己收拢」——这是她四年来的标准动作：情绪上来，先压下去，再继续说话。
 
 > **原句 4:** "Raising her eyes, Cyra hesitated, instincts screaming to lie, to hedge. To confirm what she detected in Korina’s softened features. The truth would only yield more questions."
@@ -54,7 +54,7 @@ modified: "2026-12-05"
 **中文理解**：「几个月前，」她开口，声音发紧，「我听见几个旅人谈起 Royce 州长——他们以前在他庄园干活。他们说 Royce 关着一批被俘的 Syphon，正在他们身上做实验。这就解释了那些士兵为什么想收走他们找到的每一个 Syphon。」
 **关键词**：her voice hitching、former workers、captured Syphons、experimenting on them、collect any Syphons
 **为什么这样写**：这条情报是「二手转述」：旅人→Korina→Cyra，两层过滤，作者故意让信息来源不可靠，为后面的「如果属实」留余地。"her voice hitching" 说明她讲到一半就哽住了；最后一句把前面所有零散的恐惧串起来——民兵不是在抓罪犯，是在收原料。
-**读者视角提示**：注意她说的是「解释」（explains）。这个词说明她不是单纯害怕，她在推理——这也是她第一次在 Cyra 面前显出脑子。
+**读者视角提示**：注意她说的是「解释」（explains）。这个词说明她不是单纯害怕，她在推理——这也是她少有的在 Cyra 面前显出判断力的时刻。
 
 > **原句 7:** "The war ended four years ago. If this information was true, then these prisoners had been held for four long years—a direct violation of the Castorian-Clovian Peace Accords, the least of Governor Royce’s crimes."
 
@@ -82,7 +82,7 @@ modified: "2026-12-05"
 **中文理解**：「红碧玉会胜场最多的五名三年级学生被选中参赛。冠军成为 High Phoenix，兼校学生会主席，另外四人拿到学生会席位。」
 **关键词**：five junior class students、most Red Lapis match wins、the champion、High Phoenix、student council seats
 **为什么这样写**：这一段把全书学院线的规则一次讲清：胜场→资格→冠军→最高位置。作者用制度语言写它，因为这就是 Cyra 当年相信的东西：只要赢，就能上位。注意「另外四人」——制度连安慰奖都安排好了，说明它设计的不是公平，是排序。
-**读者视角提示**：把这一段和 Akira 的「姓氏决定一切」对读：一个说规则公平，一个说规则是幌子。谁对，下一章的两天会回答。
+**读者视角提示**：把这一段和 Akira 的「姓氏决定一切」对读：一个说规则公平，一个说规则是幌子。谁对，下一章会回答。
 
 > **原句 11:** "“Of course.” Pride laced the words, and why not. At the time, it was her proudest achievement, earned through talent, determination, and hard work."
 

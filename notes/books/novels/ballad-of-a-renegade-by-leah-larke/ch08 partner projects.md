@@ -61,7 +61,7 @@ modified: "2026-12-05"
 **中文理解**：Akira 抬起下巴，又一层冰覆上她绷硬的脸。「如果我弄明白了怎么挑父母，我会选一对真正想要我的，而不是把我丢在 Saraneca 孤儿院台阶上的那种。」
 **关键词**：tipped up her chin、another layer of ice、choose parents、actually wanted me、dumping me
 **为什么这样写**：这句话是对 Cyra 上一句「我们又不能选父母」的正面回击：Cyra 用这句话为自己开脱，Akira 就用它捅回去——「不能选」对她是字面意义上的痛。"another layer of ice" 说明她的防御是一层层加的；"dumping"（像丢垃圾一样丢）是她的用词，比「抛弃」更脏、更具体；"the steps" 这个地点也让画面成立：一个婴儿被放在台阶上。
-**读者视角提示**：这是全章情感的转折点。在此之前她是「莫名其妙的敌人」，在此之后她是「有理由的人」。注意 Cyra 的下一句反应：她的愤怒「动摇了」。
+**读者视角提示**：这是全章情感的转折点。在此之前她是「莫名其妙的敌人」，在此之后她是「有理由的人」。注意紧接着的原文里她的反应：愤怒「动摇了」。
 
 > **原句 8:** "You have no idea. I’m sure you studied very hard with your private tutors. Attended the best schools designed for Castorian aristocracy. Never had to wonder if another child was going to swipe your meal."
 

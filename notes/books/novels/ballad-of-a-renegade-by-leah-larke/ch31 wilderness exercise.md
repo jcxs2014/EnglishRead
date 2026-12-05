@@ -19,7 +19,7 @@ modified: "2026-12-05"
 **中文理解**：她从未这么近地看过死人——更别说这么年轻的人，只比她二十岁大几岁。苍蝇围着尸体成群飞舞，对这两个闯入者愤怒地嗡嗡叫，腐烂的气味压倒一切。
 **关键词**：never seen a dead person、so young、Flies swarmed、buzzing angrily、stench of decay
 **为什么这样写**：这一块用「年龄」写冲击：不是「一具尸体」，是「只比她大几岁的人"。"only a few years older than her twenty" 把死亡拉到她的年纪上；"swarmed" 与 "buzzing angrily" 则让苍蝇成了先行者——它们比她更早接受这具尸体。作者用感官（视觉、听觉、嗅觉）三层叠加，让读者也逃不掉。
-**读者视角提示**：注意她数的是「几天前死的」。这个法医式的判断，说明她已经在用训练里的方式思考，而不是单纯地怕。
+**读者视角提示**：注意「几天前死的」是 Aedan 的判断。这个法医式的判断，说明他已经在用训练里的方式思考，而不是单纯地怕。
 
 > **原句 2:** "Ignoring the man’s blank eyes and half-open mouth, she found another dark stain in the center of his chest. “And I doubt he shot himself in the head after shooting himself in the chest. Someone killed him.”"
 

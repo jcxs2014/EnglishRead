@@ -61,7 +61,7 @@ modified: "2026-12-05"
 **中文理解**：「因为我觉得你很美，」Finn 低声说，目光专注得让人不安。「你有冲劲、有趣、聪明，我喜欢你。已经有一阵子了。」
 **关键词**：beautiful、unnervingly intense、driven, funny, and smart、for a while now
 **为什么这样写**：告白的顺序值得注意：先说「美」（外貌），再说三个形容词（driven、funny、smart），最后才说「我喜欢你」——他把喜欢建立在具体的东西上，不是一句空话。"eyes unnervingly intense" 是 Cyra 的感受：她受不了这个强度，因为这不是他平时的样子。"for a while now" 四个词把时间拉长，说明这不是一时冲动。
-**读者视角提示**：记住这句告白的每一个词，因为下一章它会被人亲口推翻。作者把真话与谎话写得一模一样，读者只能和 Cyra 一起赌。
+**读者视角提示**：记住这句告白的每一个词，因为同一章的幻境会把它亲口推翻。作者把真话与谎话写得一模一样，读者只能和 Cyra 一起赌。
 
 > **原句 8:** "“‘Your final test begins in this box,’” he read aloud. “‘The contents will reveal your true self, and in discovery you will find your end.’”
 
@@ -82,7 +82,7 @@ modified: "2026-12-05"
 **中文理解**：「所以，你是靠关系往上爬的，」Aurelia 说，从 Akira 身旁的黑暗里走出来。「我们都这么干。你以为我为什么跟你做朋友？」
 **关键词**：used your connections、We all do it、why I’m friends with you
 **为什么这样写**：幻觉里最狠的一刀来自最好的朋友：不是敌人骂她，是 Aurelia 承认「友谊也是交易」。"We all do it" 把她的处境普遍化——不是「你特殊地坏」，是「大家都这样，只有你假装不是」；"Why do you think I'm friends with you?" 则直接拆掉她最后一点安全感。
-**读者视角提示**：注意 Aurelia 在现实里确实说过类似的话（第九章她承认想靠 Cyra 进红碧玉会）。幻觉不是凭空造谣，是把真话拧到最痛的角度——这正是它可怕的地方。
+**读者视角提示**：注意 Aurelia 在现实里确实在意这类事（第九章她拿到红碧玉会邀请时，第一反应是问 Cyra 有没有帮忙）。幻觉不是凭空造谣，是把真话拧到最痛的角度——这正是它可怕的地方。
 
 > **原句 11:** "“I don’t want to be you, Kasian. I want to be me.” Even as she said the words, she felt their truth in them rush through her body. “I want to be me.”"
 

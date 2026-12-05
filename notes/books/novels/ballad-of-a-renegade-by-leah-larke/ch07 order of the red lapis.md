@@ -79,7 +79,7 @@ modified: "2026-12-05"
 
 > **原句 10:** "The two students within the circle began casting at each other in a fierce duel of elemental magic. Her mouth fell open as streams of fire, balls of ice, and rivers of water soared across the room, the two students exchanging casts as if trying to eviscerate each other. Her unease at all the mysterious posturing and performative ritual vanished."
 
-**中文理解**：圈内的两名学生开始互相施法，一场凶猛的 elemental 魔法决斗。火流、冰球、水柱横穿大厅，两人交换着法术，像要把对方开膛破肚，她的嘴张开了。她对那些神秘做派和表演式仪式的所有不安，都消失了。
+**中文理解**：圈内的两名学生开始互相施法，一场凶猛的元素魔法决斗。火流、冰球、水柱横穿大厅，两人交换着法术，像要把对方开膛破肚，她的嘴张开了。她对那些神秘做派和表演式仪式的所有不安，都消失了。
 **关键词**：fierce duel、streams of fire、balls of ice、rivers of water、eviscerate、her unease vanished
 **为什么这样写**：三个名词短语排成一条水龙：fire（流）、ice（球）、water（河）——三种元素各有各的形态词，作者不肯重复。动词 "eviscerate"（取出内脏）狠得过分，正是为了让读者明白这不是表演。"her unease ... vanished" 是她的心理转折：她不是被说服的，是被暴力说服的。
 **读者视角提示**：注意她是「嘴张开」而不是「鼓掌」。这个反应保留了一点旁观者的清醒——她知道自己看的是什么，也知道这不太对。

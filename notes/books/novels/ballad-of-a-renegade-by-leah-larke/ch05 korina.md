@@ -47,7 +47,7 @@ modified: "2026-12-05"
 **中文理解**：就在沙滩上方，散落的树叶与断枝之间，坐着 Korina。那少女下巴搁在手臂上，膝盖抱在胸前，望着静止的水面。她的眼睛又红又肿，眼下挂着黑圈，头发乱成一团。
 **关键词**：just up from the sand、chin on her arms、knees hugging her chest、red and puffy、disheveled mess
 **为什么这样写**：三个镜头从远到近：位置（沙滩上方）、姿势（抱膝托腮）、脸（红肿的眼睛、黑眼圈、乱发）。姿势是防御性的——膝盖抱胸，把自己缩到最小；"stared out over the still water" 里 "still" 既写湖面，也写她的停滞。整段没有一个心理词，情绪全靠身体写出来。
-**读者视角提示**：注意 Cyra 是「找了两个小时」才到这的：断枝、脚印、爬过树根与倒木。作者把这段搜索写得很细，是为了让读者感到——找到她不容易，所以不能弄丢。
+**读者视角提示**：注意 Cyra 是循着断枝、脚印、爬过树根与倒木才找到这里的（文中是「一小时内」）。作者把这段搜索写得很细，是为了让读者感到——找到她不容易，所以不能弄丢。
 
 > **原句 6:** "Korina’s watery eyes shifted toward the lake’s edge. “No one will understand. At best, they’ll cast me out, or perhaps sell me to those soldiers, who will take me to Governor Royce’s estate and no one will ever see me again.”"
 
@@ -61,7 +61,7 @@ modified: "2026-12-05"
 **中文理解**：她从地上找到一片枯叶，碰了碰尖尖的叶尖。霜从那凹凸不平的表面漫开，裹住叶缘和纤细的叶柄。叶子在效果下僵直——一次完美的冰冻施法。
 **关键词**：dry leaf、pointed tip、Frost rolled、willowy stem、perfect freezing cast
 **为什么这样写**：这是全书的「魔法演示」写法：不用光、不用声，只用一片叶子。三个动词——touched、rolled、stiffened——把一次施法写成物理过程；"a perfect freezing cast" 是 Cyra 的职业判断（她见过多少施法），用「完美」这个词，等于给这女孩的天赋盖章。选择枯叶而不是别的东西，也有意思：枯叶本来就死了，被冻住只是死得更彻底——正好是 Korina 此刻对自己的看法。
-**读者视角提示**：这块和下一块是镜像：她冻住叶子，Cyra 烧掉叶子。一个用冷，一个用热；一个藏了多年，一个四年没碰。
+**读者视角提示**：这块和下一块是镜像：她冻住叶子，Cyra 烧掉叶子。一个用冷，一个用热；一个藏了多年，一个许久没有动用。
 
 > **原句 8:** "“You might be surprised.” She brushed her index finger against the jagged edge of another leaf. The familiar flash of heat, so long dormant, rushed a tingling sensation through her right arm, and a small flame sputtered forth, consuming the leaf in seconds."
 

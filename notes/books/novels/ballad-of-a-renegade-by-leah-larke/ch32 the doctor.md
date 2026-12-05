@@ -72,7 +72,7 @@ modified: "2026-12-05"
 
 > **原句 9:** "“You could say I have something up my sleeve, or ring, as it were.” She shoved her left hand into Finn’s cell, the movement more forceful than she intended, spiking fresh pain through her left side."
 
-**中文理解**：「你可以说我在袖子里藏了点东西——或者说，在戒指里。」她把手伸进 Finn 的牢房，动作比她 intended 更用力，左侧又刺起一阵新痛。
+**中文理解**：「你可以说我在袖子里藏了点东西——或者说，在戒指里。」她把手伸进 Finn 的牢房，动作比她本打算的更用力，左侧又刺起一阵新痛。
 **关键词**：up my sleeve、or ring、shoved her left hand、more forceful、fresh pain
 **为什么这样写**：这一块是「底牌」的亮相：她藏了一整本书的水晶碎片，终于拿出来。"up my sleeve, or ring" 是一个双关——袖子是俗语，戒指是事实；"more forceful than she intended" 则说明她连炫耀都带着伤。作者让她的「希望」以疼痛为代价展示，这很 Cyra。
 **读者视角提示**：注意 Finn 的反应（下一块）：「七层地狱」。他的惊讶里带着算计——他立刻算出这颗碎片够用几次。

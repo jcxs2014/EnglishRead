@@ -16,17 +16,17 @@ modified: "2026-12-05"
 
 > **原句 1:** "A prickle of annoyance bristled through Cyra, thanking all the Ancients that she had possessed the foresight to remove the hidden crystal shard from her boot and wedge the thin fragment within the ring band on her left finger. The fractured crystal was small enough to fit in the space, the ruby ring snug but not uncomfortable."
 
-**中文理解**：一阵恼意刺过 Cyra，她庆幸自己有先见之明，把藏在水晶碎片从靴子里取出，塞进左手戒指的戒圈里。那块碎晶小得刚好嵌进那道缝，红宝石戒指紧却不难受。
+**中文理解**：一阵恼意刺过 Cyra，她庆幸自己有先见之明，把藏着的水晶碎片从靴子里取出，塞进左手戒指的戒圈里。那块碎晶小得刚好嵌进那道缝，红宝石戒指紧却不难受。
 **关键词**：prickle of annoyance、foresight、wedge the thin fragment、ring band、snug
 **为什么这样写**：这一块把「反抗」藏在一件首饰里：她被搜过身、被换过衣，却把最后的武器塞进了戒指。"foresight" 是她的职业本能；"wedge"（楔入）说明她连一分空间都算过；"snug but not uncomfortable" 则让这份秘密有了触感——她随时能摸到它。作者用一个小动作交代她没打算认命。
 **读者视角提示**：注意她「庆幸」的方式：不是「我还有武器」，是「还好我早想到了」。她的安全感来自准备，不来自希望。
 
 > **原句 2:** "When she and Jiro opened their saloon, Cyra had donned a gown in celebration. The black and vermillion dress was simple compared to the gowns of her past as a royal and student at Wyndfyre, but she enjoyed indulging in the finery—finery evoking a life left behind."
 
-**中文理解**：她和 Jiro 开酒馆时，她曾穿上一条裙子庆祝。那条黑红相间的裙子，比起她身为王族和 Wyndfyre 学生时的礼服要简单得多，但她享受沉溺于这种华服——那种唤起被抛下的人生的华服。
+**中文理解**：她和 Jiro 开酒馆时，她曾穿上一条裙子庆祝。那条黑红相间的裙子，比起她身为王族和 Wyndfyre 学生时的礼服要简单得多，但她享受沉溺于这种华服——那种唤起被留在身后的生活的华服。
 **关键词**：donned a gown、black and vermillion、simple compared、indulging in the finery、a life left behind
 **为什么这样写**：这一块是「衣服」与「身份」的连线：她穿裙子=承认自己还惦记旧生活。"finery evoking a life left behind" 是整段的钥匙——不是裙子好看，是裙子会说话；"indulging" 则带一点罪恶感，像偷吃。作者用一个衣橱，写了她四年的自我禁令。
-**读者视角提示**：注意她说的是「被抛下的人生」，不是「过去的人生」。抛弃是主动的，被抛下是被动的——她心里一直觉得自己是被丢下的那个。
+**读者视角提示**：注意她说的是「被留在身后的生活」，不是「过去的生活」。那是她主动离开的生活——这份华服提醒她的，是自己丢下了什么。
 
 > **原句 3:** "One cast. Perhaps two small ones, at most. Positively useless against the half dozen or so militia soldiers milling the grounds."
 
@@ -81,7 +81,7 @@ modified: "2026-12-05"
 
 **中文理解**：「我父母也像所有人一样以为我死了。我没有权力了——不再有了。照片里的那个女人死在战争里。」
 **关键词**：thought me dead、no power、not anymore、died in the war
-**为什么这样写**：这一块是 Cyra 的自我否认："the woman in this photograph died in the war" 与第五章的「让 Cyra 成为死在 Willowwood 的鬼」是同一个说法，只是这一次她是对着一个外人说。"not anymore" 三个词把她的现在和过去切开；而她说「我父母也以为我死了」时，语气里没有恨，只有事实。
+**为什么这样写**：这一块是 Cyra 的自我否认："the woman in this photograph died in the war" 与第三章的「让 Cyra 成为死在 Willowwood 的鬼」是同一个说法，只是这一次她是对着一个外人说。"not anymore" 三个词把她的现在和过去切开；而她说「我父母也以为我死了」时，语气里没有恨，只有事实。
 **读者视角提示**：注意她越否认，Royce 越满意——因为一个「死而复生的公主」比一个「有权势的公主」更有故事。她的否认，正好成了他的卖点。
 
 > **原句 11:** "The gold dress was an historical costume, evoking the Castorian noble fashion from the Age of Queens—a period some three hundred years ago characterized by two back-to-back, long-ruling female monarchs."

@@ -54,7 +54,7 @@ modified: "2026-12-05"
 **中文理解**：「既然我们只能指望你陪伴很短一段时间，我想试试不同的方法。我的首要目标有两个：进入 Castoria，以及一条通往 Pyral 矿的路线。联系人和储藏点的情报算是额外收获。」
 **关键词**：a short time、something different、twofold、Pyral Mines、a bonus
 **为什么这样写**：这一块是「审讯目标」的清单：两个主目标，一个附加。作者用项目管理式的语言写酷刑，让 Kade 显得像个研究员而不是暴徒；"a short time" 则暗示他知道她可能活不久（或会被 Royce 带走）。这种冷静的算计，比愤怒更让人无助。
-**读者视角提示**：注意「Pyral 矿」这个地名：它是 Kade 的真正目标，后面会成为重要地点。
+**读者视角提示**：注意「Pyral 矿」这个地名：它是 Kade 索要的路线终点，也是这场审讯的真正目标之一。
 
 > **原句 7:** "“I must be careful using the rod on the chest, as its effect can stop the heart,” Kade said, tone matter-of-fact as if instructing a student or giving a lecture. “Now, Mr. Calderis”—he flicked his eyes to Finn—“are you going to let your princess suffer?”"
 

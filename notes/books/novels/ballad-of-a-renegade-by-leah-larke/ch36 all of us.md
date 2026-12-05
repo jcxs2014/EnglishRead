@@ -32,7 +32,7 @@ modified: "2026-12-05"
 
 **中文理解**：Finn 回以一个惊愕的表情，眼睛睁得很大，像不认识她。他确实不认识。那个残忍夺走这四条命的人死在战争里。这个地狱般的地方把这个幽灵从坟墓里复活了——只是暂时的。
 **关键词**：didn’t recognize her、He wouldn’t、died in the war、resurrected this phantom
-**为什么这样写**：这一块是「身份」的再次分裂：她知道 Finn 看见的不是她，是「战争里的她"。"He wouldn't" 三个词干脆利落——他确实不认识，因为这个人本该死了；"resurrected this phantom" 则把地牢写成招魂的地方。作者用「幽灵」这个词，呼应第五章她给自己办的葬礼。
+**为什么这样写**：这一块是「身份」的再次分裂：她知道 Finn 看见的不是她，是「战争里的她"。"He wouldn't" 三个词干脆利落——他确实不认识，因为这个人本该死了；"resurrected this phantom" 则把地牢写成招魂的地方。作者用「幽灵」这个词，呼应第三章她给自己办的葬礼。
 **读者视角提示**：注意「just for now」：她知道这只是暂时的。她在借用那个自己，而不是变回她。
 
 > **原句 4:** "“Finn, I want you to take Hiram and the others through the castle to the train,” she said, before reason could change her mind. “I’m going after Royce and Kade.”"

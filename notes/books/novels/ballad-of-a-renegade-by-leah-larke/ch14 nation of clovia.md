@@ -26,7 +26,7 @@ modified: "2026-12-05"
 **中文理解**：一道受伤的神色扭过 Finn 的脸。「我没看见那个标记，Cyra，但你爱信什么就信什么吧。」这句话说出来是瘪的，几乎是悲伤的。
 **关键词**：flash of hurt、didn’t see the marker、believe what you want、deflated、almost sad
 **为什么这样写**：这一块的功能是「拆弹」：Cyra 一直用「时机太巧」来证明他的告白是假的，他一句「我没看见标记」就把这个证据作废。"deflated"（瘪掉）与 "almost sad" 两个词把气话写成泄了气的球——他不是在反驳，是在放弃。"believe what you want" 是最伤人的让步句：我不解释了。
-**读者视角提示**：Cyra 的反应在下一块：她意识到他可能是真的。作者把「真相」放在一句最没力气的话里，这是本章的写法。
+**读者视角提示**：Cyra 的反应紧接着：她意识到他可能是真的。作者把「真相」放在一句最没力气的话里，这是本章的写法。
 
 > **原句 3:** "A grim smile spread across the man’s face. “We came for the Lieutenant General’s life. Now, we’ll leave yours to fate.”"
 
@@ -44,9 +44,9 @@ modified: "2026-12-05"
 
 > **原句 5:** "Cyra shoved the crystal into his grasp. “You do it. You’re better at time-casting, and it’s quite literally both our necks.”"
 
-**中文理解**：Cyra 把水晶塞进他手里。「你来。你时间施法比我强，而且这 literally 是我们俩的脖子。」
+**中文理解**：Cyra 把水晶塞进他手里。「你来。你时间施法比我强，而且这字面上就是我们俩的脖子。」
 **关键词**：shoved the crystal、You do it、better at time-casting、both our necks
-**为什么这样写**：这一块是「信任」的第一次实付：她把最后一颗水晶交给一个她骂了三年的对手，理由只有两个字——他更强。"quite literally both our necks" 里的 literally 是她的口头禅，也是她第一次把「我们」说得这么自然。作者让她在生死关头承认他的长处，比任何告白都更有分量。
+**为什么这样写**：这一块是「信任」的第一次实付：她把只剩一次施法的水晶交给一个她骂了三年的对手，理由只有两个字——他更强。"quite literally both our necks" 里的 literally 是她的口头禅，也是她第一次把「我们」说得这么自然。作者让她在生死关头承认他的长处，比任何告白都更有分量。
 **读者视角提示**：注意她没有说「我信你」。她说的是「你更强」。对她这种把「第一」刻进骨头的人来说，这句话比「我信你」更贵。
 
 > **原句 6:** "From her vantage point, as close to the gorge’s edge as she dared, she spied the train’s wreckage. Smoke billowed upwards from the heap of smashed cars, now piled on top of each other, unrecognizable within the burning mess."
@@ -75,7 +75,7 @@ modified: "2026-12-05"
 **中文理解**：她考虑过给出同样的答案——Saraneca，或者殖民地的任何地方。也许他们会信，也许他们会骂两人都是骗子然后直接开枪。「Tarrinth，」她诚实回答，耳朵刚好捕到 Finn 唇间挤出一句低声的咒骂。
 **关键词**：considered giving the same answer、maybe they’d believe、Tarrinth、honestly、a low curse
 **为什么这样写**：这一块是 Cyra 的「诚实」第一次成为战术失误：她算过利弊（也许信、也许开枪），最后还是说了真话。作者把答案压缩成一个地名（Tarrinth，王国的首都），让这个音节替她自曝身份；Finn 那声低咒是全场唯一懂这地名意味着什么的人。
-**读者视角提示**：注意她「考虑过」撒谎。这不是她突然变诚实，是她算完之后选择了诚实——而代价马上就来（下一块）。
+**读者视角提示**：注意她「考虑过」撒谎。这不是她突然变诚实，是她算完之后选择了诚实——而代价马上就来（接下来的两块）。
 
 > **原句 10:** "“I am Cyra Byrogan,” she said quickly, thumping heart threatening to burst out of her chest. “King Razi’s daughter.”"
 
@@ -95,7 +95,7 @@ modified: "2026-12-05"
 
 **中文理解**：一点火花在他们之间点燃，骤然烧起一股突然而令人惊讶的欲望。某种尚未确定之物的雏鸟。
 **关键词**：A spark ignited、roaring to life、surprising desire、The fledgling、yet to be determined
-**为什么这样写**：这一块是全书第一次正面写「火花」——注意和第十章标题《The Spark》呼应：那一章是旧我复燃，这一章是感情点燃，同一个词，两种火。"roaring to life" 是猛火，"fledgling" 是雏鸟，两个意象一猛一软，正好对上「欲望」和「尚未确定」。"yet to be determined" 是作者留的活口：她不让这段关系在这一章定性。
+**为什么这样写**：这一块是全书第一次把「火花」用在感情上——注意和第十章标题《The Spark》呼应：那一章是旧我复燃，这一章是感情点燃，同一个词，两种火。"roaring to life" 是猛火，"fledgling" 是雏鸟，两个意象一猛一软，正好对上「欲望」和「尚未确定」。"yet to be determined" 是作者留的活口：她不让这段关系在这一章定性。
 **读者视角提示**：注意这段吻发生在「叛军刚走、Finn 带伤」的场合。作者故意把浪漫放在最不浪漫的时刻——血、泥、哭声之后。这份「不合时宜」正是它真实的原因。
 
 > **原句 13:** "So, curling up next to Finn, using the rise and fall of his chest to calm her nerves, Cyra attempted sleep. “Please don’t die.” … “I’ll try not to,” he whispered back, both surrendering to the encroaching night."

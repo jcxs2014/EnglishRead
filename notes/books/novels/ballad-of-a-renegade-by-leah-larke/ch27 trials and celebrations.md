@@ -84,26 +84,26 @@ modified: "2026-12-05"
 **为什么这样写**：这一块是全书对「制度性沉默」最清楚的一次陈述：不是没人相信她们，是「相信也没用」。"richest and most influential" 对 "little political influence" 是一场悬殊的对照；"without emotion" 则是最痛的地方——她连愤怒都省了，因为愤怒也要力气。
 **读者视角提示**：注意「three」这个数字：不是一个人。作者用「三个」告诉读者，这不是孤例，是模式。
 
-> **原句 11:** "“You can do what you like, Cyra, but leave my name out of it. I earned my new position at the CIC in spite of Illias. My whole future hinges on the next few months."
-
-**中文理解**：「你想做什么都行，Cyra，但别把我的名字扯进去。我是在 Illias 的阻挠下挣到 CIC 这个新职位的。我整个未来都押在接下来几个月上。」
-**关键词**：leave my name out、earned my new position、in spite of Illias、whole future hinges
-**为什么这样写**：这一块是 Jia 的边界，也是她的无奈："leave my name out of it" 不是懦弱，是算过代价后的选择。"in spite of Illias" 说明她赢过一次；"whole future hinges" 则说明她不能再赌。作者让受害者说出「我不想当英雄」，这是对「正义」最现实的注脚。
-**读者视角提示**：注意 Cyra 没有说服她。作者没有让主角赢下这场对话——因为现实中，这样的对话通常赢不了。
-
-> **原句 12:** "Burning anger replaced the frost in Cyra veins. “I don’t have to toe the line, Jia. I am in a position to help—or at least try.”"
+> **原句 11:** "Burning anger replaced the frost in Cyra veins. “I don’t have to toe the line, Jia. I am in a position to help—or at least try.”"
 
 **中文理解**：燃烧的愤怒取代了她血管里的霜。「我不必守这条线，Jia。我有位置可以帮上忙——至少可以试。」
 **关键词**：Burning anger、frost、toe the line、in a position to help
 **为什么这样写**：这一块是 Cyra 的自我定位：她和 Jia 的区别不是勇气，是「位置」。"toe the line"（踩着线走）是服从的比喻；"in a position to help" 则承认了她的特权——她第一次把「公主」这个身份当成工具，而不是负担。作者让她的正义感建立在自省上，而不是优越感上。
 **读者视角提示**：注意她说的是「至少可以试」，不是「我一定做到」。这份谨慎，说明她已经开始懂政治的重量。
 
+> **原句 12:** "“You can do what you like, Cyra, but leave my name out of it. I earned my new position at the CIC in spite of Illias. My whole future hinges on the next few months."
+
+**中文理解**：「你想做什么都行，Cyra，但别把我的名字扯进去。我是在 Illias 的阻挠下挣到 CIC 这个新职位的。我整个未来都押在接下来几个月上。」
+**关键词**：leave my name out、earned my new position、in spite of Illias、whole future hinges
+**为什么这样写**：这一块是 Jia 的边界，也是她的无奈："leave my name out of it" 不是懦弱，是算过代价后的选择。"in spite of Illias" 说明她赢过一次；"whole future hinges" 则说明她不能再赌。作者让受害者说出「我不想当英雄」，这是对「正义」最现实的注脚。
+**读者视角提示**：注意 Cyra 没有说服她。作者没有让主角赢下这场对话——因为现实中，这样的对话通常赢不了。
+
 > **原句 13:** "She posted the letter before caution summoned any hesitation. Someone had to stop this man. The queen would do something, surely."
 
 **中文理解**：她在谨慎来得及唤起犹豫之前，把信寄了出去。总得有人阻止这个人。王后一定会做点什么，一定。
 **关键词**：before caution、posted the letter、Someone had to、The queen would do something、surely
 **为什么这样写**：这一块用「抢在犹豫之前」写决心：不是想清楚了才做，是怕自己反悔才赶紧做。"Someone had to" 是她的道德句式；"surely" 则是一个人在说服自己——她其实不确定。作者用最后那个「一定」埋下了后面所有失望的种子。
-**读者视角提示**：注意这封信没有署名受害者。她守住了对 Akira 的承诺，也把自己放到了风口上——这是她第一次为别人冒险，而不是为自己。
+**读者视角提示**：注意这封信没有署名受害者。她守住了对 Akira 的承诺，也把自己放到了风口上——这一次，她为的是别人，不是自己。
 
 ## 本章词汇
 

@@ -40,7 +40,7 @@ modified: "2026-12-05"
 **中文理解**：「王室和议会因为战争，把婚龄要求延后了三年。不过，Kasian 已经三十二岁——古稀之年了——又是王位继承人，时间在滴答作响。」
 **关键词**：extended the marriage age、three years、ancient thirty-two、heir to the throne、time is ticking
 **为什么这样写**：这条信息是「顺手扔下的炸弹」：他先讲法律（延后三年），再讲人（Kasian 三十二），最后用 "time is ticking" 把一切都变成倒计时。"ancient thirty-two" 是夸张的调侃，也是 Finn 的说话方式；但「王位继承人」四个字说明这不是家务事，是国事。
-**读者视角提示**：注意 Cyra 听到的重点不是「哥哥要结婚」，是「时间」。这本书里所有的政治压力最后都落在个人的时间表上——三十岁、三十二岁、四年、三个月。
+**读者视角提示**：注意 Cyra 听到的重点不是「哥哥要结婚」，是「时间」。这本书里所有的政治压力最后都落在个人的时间表上——三十岁、三十二岁、四年。
 
 > **原句 5:** "“Oh, right, and your best friend. Or she used to be, anyway. I wonder if she’ll still consider you her best friend after mourning your death for four years only to discover that you’re alive and well, choosing to work in a dingy Vinmore saloon."
 

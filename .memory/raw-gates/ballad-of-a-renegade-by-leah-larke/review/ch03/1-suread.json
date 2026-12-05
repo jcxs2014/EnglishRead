@@ -1,0 +1,55 @@
+{
+ "book": "ballad-of-a-renegade-by-leah-larke",
+ "chapter": "ch03",
+ "text": "notes/books/novels/ballad-of-a-renegade-by-leah-larke/text/ch03_3_the_saloon.txt",
+ "facts": [
+  {
+   "fact": "四年后：Cyra 以「Nyssa」身份在 Lofton 生活，三年前认识退伍兵 Jiro，一年后合伙买下酒馆并同床",
+   "anchor": "Cyra had met him three years ago",
+   "start": 5132,
+   "end": 5164
+  },
+  {
+   "fact": "Jiro 身上有伤疤，来自他在 Vinmore 第七步兵师的服役经历；Cyra 熟知这类伤",
+   "anchor": "battle scars from Jiro’s time in Vinmore’s 7th Infantry Division",
+   "start": 1145,
+   "end": 1209
+  },
+  {
+   "fact": "早晨楼下传来打碎玻璃声——常客 Sal 昨夜在酒馆地板上过的夜",
+   "anchor": "Sal may have spent the night on the saloon floor",
+   "start": 2987,
+   "end": 3035
+  },
+  {
+   "fact": "Sal 的朋友 Jafa 来领人，替满地碎玻璃与洒掉的酒道歉并承诺赔偿",
+   "anchor": "We will cover any expenses",
+   "start": 8008,
+   "end": 8034
+  },
+  {
+   "fact": "两人去林中打靶：Cyra 一枪把钉在树干上的红桃皇后牌射穿了眼",
+   "anchor": "She had struck the Queen of Hearts through the eye",
+   "start": 10078,
+   "end": 10128
+  },
+  {
+   "fact": "争论中 Jiro 骂 Castoria 的王室是懦夫——坐在安稳处把成千上万人送去送死",
+   "anchor": "Anyone who sits in comfort while casually sending thousands to their deaths is a coward",
+   "start": 11097,
+   "end": 11184
+  },
+  {
+   "fact": "Cyra 觉得反常：Castoria 统治这些土地一千多年，却轻易放弃，四年无声无息",
+   "anchor": "Castoria ruled these lands for over a thousand years",
+   "start": 11919,
+   "end": 11971
+  },
+  {
+   "fact": "Cyra 决心永远以 Nyssa 的身份活下去，让「Castoria 游骑兵 Cyra」成为死在 Willowwood 的另一个人的鬼魂",
+   "anchor": "someone who died at Willowwood",
+   "start": 5884,
+   "end": 5914
+  }
+ ]
+}

@@ -33,21 +33,21 @@ modified: "2026-12-05"
 **中文理解**：「你听说的列车与桥梁坍塌的故事是个谎言。」这句话成功抓住了 Akira 的全部注意力。「桥不是因为腐烂才塌的。车上也没有发生故障。」
 **关键词**：is a lie、captured Akira’s full attention、didn’t fail due to rot、no onboard malfunction
 **为什么这样写**：这一块是 Cyra 的「交换」：她用一个更大的秘密换 Akira 的信任。两句话都是否定句（不是腐烂、不是故障），先拆掉官方版本，再讲真相——这是她讲机密的方式，也是她当游骑兵的习惯。"captured her full attention" 说明这个筹码够重。
-**读者视角提示**：注意 Cyra 违反的是母亲的封口令。她为了朋友破了誓——这是她第一次把「人」放在「规矩」前面。
+**读者视角提示**：注意 Cyra 违反的是母亲的封口令。她为了朋友破了誓——把「人」放在「规矩」前面。
 
-> **原句 4:** "“Regardless, I couldn’t stop him, Cyra. No matter what I said or did—he was stronger than me.” Her gaze darted in all directions, glassy eyes valiantly battling more tears."
-
-**中文理解**：「不管怎样，我阻止不了他，Cyra。不管我说了什么、做了什么——他比我强壮。」她的目光四处乱窜，玻璃般的眼睛拼命忍住更多的泪。
-**关键词**：couldn’t stop him、No matter what、he was stronger、glassy eyes、valiantly battling
-**为什么这样写**：这一块是本章最重的一句，也是全书对那件事唯一一次正面陈述：不说细节，只说「他比我强壮」。"No matter what I said or did" 提前否掉了所有「你当时为什么不反抗」的质问；"valiantly battling more tears" 里的 valiantly（英勇地）用在一个忍泪的动作上，是作者对她的敬意。
-**读者视角提示**：读到这里应当明白：她的「僵住」不是懦弱，是创伤反应。作者用整章的篇幅，把一个被误读为「不够强」的人还原成「受过伤还在打」。
-
-> **原句 5:** "Cyra grasped Akira’s hand. “Whatever happened, it was and always will be his fault. His choice. His crime.”"
+> **原句 4:** "Cyra grasped Akira’s hand. “Whatever happened, it was and always will be his fault. His choice. His crime.”"
 
 **中文理解**：Cyra 握住 Akira 的手。「不管发生了什么，那都是、也永远是——他的错。他的选择。他的罪。」
 **关键词**：grasped Akira’s hand、whatever happened、his fault、His choice、His crime
 **为什么这样写**：三个短句排成三级判决：fault（错）、choice（选择）、crime（罪）。作者不写长篇安慰，只写三记钉子——因为此刻任何解释都是多余的。"always will be" 加了时间维度：不是「当时是他的错」，是「永远是」。这一句是全章的情感锚点。
 **读者视角提示**：注意 Cyra 没有问「你为什么不早说」。她跳过了追问，直接给判决——这是朋友该做的事。
+
+> **原句 5:** "“Regardless, I couldn’t stop him, Cyra. No matter what I said or did—he was stronger than me.” Her gaze darted in all directions, glassy eyes valiantly battling more tears."
+
+**中文理解**：「不管怎样，我阻止不了他，Cyra。不管我说了什么、做了什么——他比我强壮。」她的目光四处乱窜，玻璃般的眼睛拼命忍住更多的泪。
+**关键词**：couldn’t stop him、No matter what、he was stronger、glassy eyes、valiantly battling
+**为什么这样写**：这一块是本章最重的一句，也是全书对那件事最直接的一次正面陈述：不说细节，只说「他比我强壮」。"No matter what I said or did" 提前否掉了所有「你当时为什么不反抗」的质问；"valiantly battling more tears" 里的 valiantly（英勇地）用在一个忍泪的动作上，是作者对她的敬意。
+**读者视角提示**：读到这里应当明白：她的「僵住」不是懦弱，是创伤反应。作者用整章的篇幅，把一个被误读为「不够强」的人还原成「受过伤还在打」。
 
 > **原句 6:** "“Illias Malcom is the dean’s son. He’s the nephew of one of the richest men in the kingdom. No authority is going to listen to me, a Clovian-born orphan with nothing.”"
 

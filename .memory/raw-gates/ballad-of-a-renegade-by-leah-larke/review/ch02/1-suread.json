@@ -1,0 +1,67 @@
+{
+ "book": "ballad-of-a-renegade-by-leah-larke",
+ "chapter": "ch02",
+ "text": "notes/books/novels/ballad-of-a-renegade-by-leah-larke/text/ch02_2_found.txt",
+ "facts": [
+  {
+   "fact": "开篇：一只手指掀起 Cyra 的右眼皮，随即收回，黑暗重新合上——她无法睁眼也无法回应",
+   "anchor": "A finger raised her right eyelid",
+   "start": 22,
+   "end": 54
+  },
+  {
+   "fact": "发现她的是孩子：一个声音问「她还活着吗」，更小的声音说她看着像死了，并催 Korina 在天黑前回家",
+   "anchor": "Come on, Korina, we need to be home before dark",
+   "start": 295,
+   "end": 342
+  },
+  {
+   "fact": "她醒来时躺在一户人家的行军床/小床上，身上换了干净衣服、伤口被处理过，屋里是烤培根的香味",
+   "anchor": "lying on a cot pressed against the far wall of a common room",
+   "start": 1177,
+   "end": 1237
+  },
+  {
+   "fact": "女主人 Hadara 自我介绍，并依次介绍孩子：大女儿 Korina、男孩 Roone、最小的 Sage",
+   "anchor": "My eldest, who is gawking at you",
+   "start": 5022,
+   "end": 5054
+  },
+  {
+   "fact": "Cyra 化名「Nyssa」——那是她童年最爱的《Myer’s Tales》里夜精灵的名字，也是她给玩偶起的名字",
+   "anchor": "The name of the night fairy in Myer’s Tales",
+   "start": 5891,
+   "end": 5934
+  },
+  {
+   "fact": "Hadara 介绍 Lofton：镇长 Ernest Loft 约六年前发现铜矿后建镇，现有约七百居民，有电报邮局、酒馆、咖啡馆、杂货店，还在建学校",
+   "anchor": "He founded the town about six years ago when he discovered a copper source",
+   "start": 7414,
+   "end": 7488
+  },
+  {
+   "fact": "Hadara 的丈夫属殖民地第十步兵团，一年前战死——这是全章她唯一的伤心事",
+   "anchor": "He was part of the 10th Colonial Infantry",
+   "start": 12990,
+   "end": 13031
+  },
+  {
+   "fact": "Hadara 说她知道 Cyra 的「秘密」，误以为她是逃兵，还说自己不评判她离开的决定、宁愿丈夫当年也离开",
+   "anchor": "I know your secret, Nyssa",
+   "start": 14560,
+   "end": 14585
+  },
+  {
+   "fact": "Hadara 说镇上今早收到电报：卡斯蒂利亚王国投降，Clovia 独立、赢得自由",
+   "anchor": "The Kingdom of Castoria has surrendered",
+   "start": 16256,
+   "end": 16295
+  },
+  {
+   "fact": "结尾：Cyra 答应为庆祝战争结束再留一夜，明早再决定自己余下的人生",
+   "anchor": "a morning where she would decide the rest of her life",
+   "start": 18265,
+   "end": 18318
+  }
+ ]
+}

@@ -35,25 +35,25 @@ modified: "2026-12-05"
 **为什么这样写**：这段是「看」的段落，但她看得很细：衬衫、马甲、外套、长裤、头发——一层层看下去，最后停在一撮「倔强」的头发上。"Someone—Cyra suspected Fabien—" 这个猜测说明她对这家人的了解已经细到能分辨谁管谁；"one stubborn lock" 是唯一没被驯服的部分，也是他的本性。
 **读者视角提示**：注意她说「他确实好看」的方式：先给结论（And he did），再给证据（衣着清单）。这是她一贯的观察法——先判断，后举证。只是这一次，判断里带了别的味道。
 
-> **原句 4:** "He was brilliant, because of course he was, dancing skills as adept as his casting—natural, fluid, effortless. She didn’t mind it this time, quite the contrary."
-
-**中文理解**：他很出色——当然出色，舞技和他的施法一样娴熟：自然、流畅、毫不费力。这次她不介意，恰恰相反。
-**关键词**：brilliant、of course he was、natural, fluid, effortless、quite the contrary
-**为什么这样写**："because of course he was" 是 Cyra 的口头禅式认命：她早就知道他会什么都好，只是以前这让她生气。"natural, fluid, effortless" 三个形容词是舞技，也是他这个人——什么都不费力。最后半句 "quite the contrary" 是她对自己的惊讶：她本来该恼，结果喜欢。
-**读者视角提示**：把这一块和第六章的「羽毛舞」对读：那时她看他的天赋是「威胁」，现在看他的舞步是「好看」。同一个人的同一种天赋，眼光变了。
-
-> **原句 5:** "There was no taunt behind the words. No tease in his smile. His amber eyes were soft as they met hers."
+> **原句 4:** "There was no taunt behind the words. No tease in his smile. His amber eyes were soft as they met hers."
 
 **中文理解**：这句话背后没有嘲弄。他的笑里没有戏弄。他的琥珀色眼睛对上她的时候是软的。
 **关键词**：no taunt、no tease、amber eyes、soft
 **为什么这样写**：两个「没有」先清场，才让「软」这个字有地方落。作者用否定句写真诚：她太熟悉他的嘲讽，所以先确认「这次没有」，才敢相信后面的温柔。"His amber eyes were soft" 是全章最短的一句，也是最不像 Finn 的一句——正因如此才可信。
 **读者视角提示**：注意她判断真诚的方式是「排除」：没有嘲弄、没有戏弄。她不信承诺，只信「你没有在做你平时那套」。
 
+> **原句 5:** "He was brilliant, because of course he was, dancing skills as adept as his casting—natural, fluid, effortless. She didn’t mind it this time, quite the contrary."
+
+**中文理解**：他很出色——当然出色，舞技和他的施法一样娴熟：自然、流畅、毫不费力。这次她不介意，恰恰相反。
+**关键词**：brilliant、of course he was、natural, fluid, effortless、quite the contrary
+**为什么这样写**："because of course he was" 是 Cyra 的口头禅式认命：她早就知道他会什么都好，只是以前这让她生气。"natural, fluid, effortless" 三个形容词是舞技，也是他这个人——什么都不费力。最后半句 "quite the contrary" 是她对自己的惊讶：她本来该恼，结果喜欢。
+**读者视角提示**：把这一块和第六章的「羽毛舞」对读：那时她看他的天赋是「威胁」，现在看他的舞步是「好看」。同一个人的同一种天赋，眼光变了。
+
 > **原句 6:** "“I completely romanticized fighting. When faced with real danger, I crumpled.” She frowned at her fidgeting hands, remembering her sobs."
 
 **中文理解**：「我把战斗彻底浪漫化了。真遇到危险，我就垮了。」她皱着眉看自己不安的手，想起自己的哭声。
 **关键词**：romanticized fighting、real danger、crumpled、fidgeting hands、her sobs
-**为什么这样写**：这是全章最诚实的一次自评，也是全书对「英雄」的第一次拆解：她不是怕死，是发现自己没有自己以为的那么硬。"crumpled"（揉皱、垮掉）这个词选得准——不是「失败」，是「瘪下去」；"fidgeting hands" 与 "her sobs" 是她不敢看的两样东西，作者让她一边说一边看。
+**为什么这样写**：这也是全书对「英雄」的一次正面拆解：她不是怕死，是发现自己没有自己以为的那么硬。"crumpled"（揉皱、垮掉）这个词选得准——不是「失败」，是「瘪下去」；"fidgeting hands" 与 "her sobs" 是她不敢看的两样东西，作者让她一边说一边看。
 **读者视角提示**：注意她说这话的对象是 Finn——一个刚刚替她挡枪的人。她挑了一个最有资格评判她的人来坦白，这是她表达信任的方式。
 
 > **原句 7:** "His features softened. “But I would jump in front of a bullet for you again—no question.” The statement knocked the breath from her lungs, thundering heart only intensifying at the look on his face, the way his eyes drifted to her mouth."
@@ -82,7 +82,7 @@ modified: "2026-12-05"
 **中文理解**：「但你还是该得到一个答复。是的，Finn。」她笑了，尽量说得随意。「下学期开始的时候，我很愿意跟你喝一杯。」
 **关键词**：deserve an answer、Yes, Finn、sound casual、I’d love to
 **为什么这样写**：这一块是「被打断之后的重启」：刚才的暴力插曲差点毁了气氛，她主动把话接回来。"still deserve an answer" 是她的公平感——她不想让他空等；"trying to sound casual" 说明她其实不 casual；"I'd love to" 是全章唯一一次她直说「愿意」。
-**读者视角提示**：注意她说的是「下学期」——她把这段关系放到一个安全的距离上，像给自己留了一条退路。这条退路后面会不会用上，是下一章的悬念。
+**读者视角提示**：注意她说的是「下学期」——她把这段关系放到一个安全的距离上，像给自己留了一条退路。这条退路后面会不会用上，得往后看。
 
 > **原句 11:** "This would either be fun and exciting, a love for the ages, or it would end in disaster and devastation. She sensed there would be no in between."
 

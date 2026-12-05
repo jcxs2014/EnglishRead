@@ -33,7 +33,7 @@ modified: "2026-12-05"
 **中文理解**：「这不是我想要的，」Aurelia 哭着说，用手背抹掉脸上的泪。「这不是我计划的。」
 **关键词**：not what I wanted、scrubbing tears、not what I planned
 **为什么这样写**：两句话只差一个词：wanted（想要）与 planned（计划）。前者是心，后者是账本——她哭的不只是没拿到第一志愿，是整套人生规划作废。"scrubbing"（用力擦）这个动作说明她在跟眼泪较劲，越擦越狼狈。
-**读者视角提示**：把这句话和第八章她的「我要提升家族地位」对读：她的人生一直是计划出来的，所以一旦计划落空，她就不知道怎么办。这也是她后来会走向别处的伏笔。
+**读者视角提示**：把这句话和第七章她的「我要提升家族地位」对读：她的人生一直是计划出来的，所以一旦计划落空，她就不知道怎么办。这也是她后来会走向别处的伏笔。
 
 > **原句 4:** "Except by morning, he dismissed whatever it was, offering little more than a shrug. A fuss over nothing. In hindsight, Cyra really wished she had trusted her gut."
 
@@ -67,7 +67,7 @@ modified: "2026-12-05"
 
 **中文理解**：「他是个残忍的混蛋，多年来打老婆孩子却一直没事，因为谁敢训斥一个 Fletcher 家的人。」Aedan 抬起头，喉咙动了动，两人的目光对上。
 **关键词**：cruel bastard、got away with beating、who would dare、admonish a Fletcher、throat bobbing
-**为什么这样写**：这一块把「恶霸」的底牌翻开：Aedan 的暴力是学来的，是在一个「没人敢管」的家里长大的。"who would dare to admonish a Fletcher" 一句既是控诉，也是解释——他不是天生坏，是从小看着坏被纵容。"throat bobbing" 是全书他唯一一次露出要哭的样子，作者只给一个吞咽的动作，不给眼泪。
+**为什么这样写**：这一块把「恶霸」的底牌翻开：Aedan 的暴力是学来的，是在一个「没人敢管」的家里长大的。"who would dare to admonish a Fletcher" 一句既是控诉，也是解释——他不是天生坏，是从小看着坏被纵容。"throat bobbing" 是他少有的露出要哭的样子，作者只给一个吞咽的动作，不给眼泪。
 **读者视角提示**：注意他说的是「打老婆孩子」，不是「打我」。他用复数把自己藏在家人里——这份回避，比直接说更让人难受。
 
 > **原句 9:** "“Subdue your partner without causing them injury. It takes as much skill to apply strength as it does to know when and how to hold back. And remember, do not underestimate someone simply because you have physicality on your side."
