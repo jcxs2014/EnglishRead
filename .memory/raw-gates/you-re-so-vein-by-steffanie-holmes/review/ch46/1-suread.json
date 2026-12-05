@@ -1,0 +1,54 @@
+{
+  "chapter": "ch46",
+  "text": "text/ch46_chapter_46_komal.txt",
+  "facts": [
+    {
+      "fact": "贝丝发消息说要过来；科玛尔心碎到无法入睡，手机上她参与设计的 Argleton app 头条是“市长候选人因隐私泄露被取消资格”，妈妈夺走手机不让她看。",
+      "anchor": "MAYORAL CANDIDATE DISQUALIFIED OVER PRIVACY BREACH",
+      "start": 423,
+      "end": 473
+    },
+    {
+      "fact": "妈妈告诉科玛尔，帕帕的癌症再次扩散、不会很快好转，因此她该搬出去，不能无限期把人生押在家人身上；科玛尔第一反应是恐慌：“你们要赶我走？”",
+      "anchor": "the cancer has spread again",
+      "start": 1853,
+      "end": 1880
+    },
+    {
+      "fact": "妈妈剖析科玛尔竞选市长是出于对“辜负家人”的愧疚，说自己在她身上看到自己；她已雇 Dolly Auntie 做清洁洗衣，普丽蒂也会减少诊所工时，并告诉科玛尔无论选择什么，他们都以她为荣。",
+      "anchor": "Whatever you choose to do, we’re proud of you.",
+      "start": 4040,
+      "end": 4086
+    },
+    {
+      "fact": "贝丝带着“道歉布朗尼”上门，布朗尼掺了她的 Healing Elixir，科玛尔咬一口就吐出来；贝丝为施压她当市长、为对奥古斯丁的偏见道歉，宣布从今以后“站科玛尔这边”，两人拥抱。",
+      "anchor": "They’re apology brownies.",
+      "start": 5852,
+      "end": 5877
+    },
+    {
+      "fact": "贝丝透露：米娜（Mina）已推理出汉娜是达姆菲尔，整个 coven 都知道并会保密；更糟的是，雷金纳德和汉娜在黑崖失踪，现场有挣扎痕迹，凯尔·莫里根（Kael Morrigan）也失踪了。",
+      "anchor": "But Reginald and Hannah are missing, too.",
+      "start": 8359,
+      "end": 8400
+    },
+    {
+      "fact": "科玛尔和贝丝冲进暴雨，屋角影子一动，藤蔓立刻把来人撞到墙上——是但丁·迪·桑格罗（Dante di Sangro）；奥古斯丁从树林走出，身缠带刺藤蔓、背着双剑，像“猎人赫恩”（Herne the Hunter）一样掐住但丁，逼问汉娜下落。",
+      "anchor": "A father whose child has been taken.",
+      "start": 10507,
+      "end": 10543
+    },
+    {
+      "fact": "但丁说奥古斯丁错怪了他：他爱伊莎贝尔（Isabelle），两人秘密相恋，伊莎贝尔同意接受“吻”以便与他结婚；他溜进她寝宫时发现她已被撕开喉咙死去，奥古斯丁的父母约翰（John）与杜尔西娜（Dulcina）也被杀得无法用暮光魔法复活。",
+      "anchor": "I could never hurt Isabelle. I loved her.",
+      "start": 11924,
+      "end": 11965
+    },
+    {
+      "fact": "但丁描述凶手：他跑到窗边，看见一个身影走进海里，血色随身体褪去染红海水，背上绑着染血长剑；那人回头时他认出来——凯尔·莫里根，章末揭晓真正的灭门凶手。",
+      "anchor": "Dante hisses, “Kael Morrigan.”",
+      "start": 14092,
+      "end": 14122
+    }
+  ]
+}
