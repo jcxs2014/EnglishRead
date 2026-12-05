@@ -1,0 +1,24 @@
+{
+  "chapter": "ch61",
+  "text": "text/ch61_chapter_61_the_killer.txt",
+  "facts": [
+    {
+      "fact": "凶手（第一人称‘我’）在人群围住最新受害者时溜到边缘；Augustin 与 Komal 跑来，Nevermore Coven 帮忙推开人群，但为时已晚。",
+      "anchor": "I SLINK AWAY TO THE edge of the crowd",
+      "start": 46,
+      "end": 83
+    },
+    {
+      "fact": "凶手决定暂不杀 Augustin——因为知道他有女儿、也看出他对 Komal 的爱是真的；同时遗憾没能亲手杀 Kael，并预料 Kael 的同门得知后会涌向 Argleton。",
+      "anchor": "I won’t be killing him. For now, at least.",
+      "start": 344,
+      "end": 386
+    },
+    {
+      "fact": "凶手发现他们已找到 Dulcina 的笔记本，担心秘密即将暴露，必须转移视线；下一个目标是 Dante di Sangro。",
+      "anchor": "They’ve found Dulcina’s notebook.",
+      "start": 617,
+      "end": 650
+    }
+  ]
+}
