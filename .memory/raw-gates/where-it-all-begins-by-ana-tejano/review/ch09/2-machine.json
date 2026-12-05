@@ -1,0 +1,243 @@
+{
+ "chapter": 9,
+ "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/where-it-all-begins-by-ana-tejano/ch09 lets run away.md",
+ "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/where-it-all-begins-by-ana-tejano/text/ch09_let_s_run_away.txt",
+ "verdict": "ok",
+ "quotes": [
+  {
+   "block": "原句1",
+   "no": 1,
+   "segments": [
+    {
+     "text": "It took Nico seven weeks, three days, fifteen hours, and thirty minutes to see me",
+     "ok": true,
+     "pos": 681
+    }
+   ],
+   "words": 15
+  },
+  {
+   "block": "原句2",
+   "no": 2,
+   "segments": [
+    {
+     "text": "“Argh, Nico!” I wailed as the tears spilled out of my eyes, the edges of my face mask catching the waterfall. We had tal",
+     "ok": true,
+     "pos": 1312
+    }
+   ],
+   "words": 52
+  },
+  {
+   "block": "原句3",
+   "no": 3,
+   "segments": [
+    {
+     "text": "I really want to hug you right now, and it sucks that I can’t",
+     "ok": true,
+     "pos": 2358
+    }
+   ],
+   "words": 14
+  },
+  {
+   "block": "原句4",
+   "no": 4,
+   "segments": [
+    {
+     "text": "“But just because we can, doesn’t mean we should,” he said with a resigned sigh. “I know we talked about this, but I did",
+     "ok": true,
+     "pos": 3300
+    }
+   ],
+   "words": 38
+  },
+  {
+   "block": "原句5",
+   "no": 5,
+   "segments": [
+    {
+     "text": "We spent the next few minutes transferring Fidel from the plastic bag it came with into a bigger clay pot, our hands bru",
+     "ok": true,
+     "pos": 6188
+    }
+   ],
+   "words": 39
+  },
+  {
+   "block": "原句6",
+   "no": 6,
+   "segments": [
+    {
+     "text": "But every day, for a couple of hours, I have peace here. And seeing new leaves grow from plants, especially from those t",
+     "ok": true,
+     "pos": 7489
+    }
+   ],
+   "words": 59
+  },
+  {
+   "block": "原句7",
+   "no": 7,
+   "segments": [
+    {
+     "text": "“Ha!” Ever since we talked about moving to New Zealand in one of our video calls, we always found a way to bring it back",
+     "ok": true,
+     "pos": 8281
+    }
+   ],
+   "words": 45
+  },
+  {
+   "block": "原句8",
+   "no": 8,
+   "segments": [
+    {
+     "text": "We burst out laughing, the sound loud and happy in the quiet garden, and for a moment, it felt like things were okay. I ",
+     "ok": true,
+     "pos": 8892
+    }
+   ],
+   "words": 60
+  },
+  {
+   "block": "原句9",
+   "no": 9,
+   "segments": [
+    {
+     "text": "“There will always be a lot of work. And the world will always need some saving. Our time, however, is limited.” He said",
+     "ok": true,
+     "pos": 9650
+    }
+   ],
+   "words": 39
+  },
+  {
+   "block": "原句10",
+   "no": 10,
+   "segments": [
+    {
+     "text": "I’m saying,” Nico said slowly, his low voice sending a shiver up my spine. He was never one to shy away from eye contact",
+     "ok": true,
+     "pos": 10668
+    }
+   ],
+   "words": 59
+  },
+  {
+   "block": "原句11",
+   "no": 11,
+   "segments": [
+    {
+     "text": "He was kind and funny; he loves his family and mine, has unlimited compassion for others that he’d put someone else’s ne",
+     "ok": true,
+     "pos": 12512
+    }
+   ],
+   "words": 62
+  },
+  {
+   "block": "原句12",
+   "no": 12,
+   "segments": [
+    {
+     "text": "“I can’t believe you’d even think that I don’t want you. Of course, I do!” I said, laughing as I tugged at his hand. “Bu",
+     "ok": true,
+     "pos": 13003
+    },
+    {
+     "text": "a proposal .”",
+     "ok": true,
+     "pos": 13221
+    }
+   ],
+   "words": 48
+  },
+  {
+   "block": "原句13",
+   "no": 13,
+   "segments": [
+    {
+     "text": "“Okay, you can go back to holding hands now.” Mommy waved a hand and turned back to the door. Then she paused, looked ba",
+     "ok": true,
+     "pos": 14271
+    }
+   ],
+   "words": 50
+  }
+ ],
+ "form": {
+  "h1": "Let’s Run Away",
+  "h1_shape_ok": true,
+  "nav_count": 5,
+  "nav_count_ok": true,
+  "nav_counts": [
+   5
+  ],
+  "nav_missing": [],
+  "subitems_modal": [
+   "中文理解",
+   "关键词",
+   "为什么这样写",
+   "读者视角提示"
+  ],
+  "blocks": 13,
+  "block_median": 11,
+  "block_range": [
+   7,
+   13
+  ],
+  "profile": "novels",
+  "profile_subitems": [
+   "中文理解",
+   "关键词",
+   "为什么这样写",
+   "读者视角提示"
+  ],
+  "profile_optional": [
+   "句子结构"
+  ],
+  "baseline": "book"
+ },
+ "counts": {
+  "blocks": 13,
+  "quote_long": 0,
+  "segments": 14,
+  "segment_miss": 0,
+  "struct_bad": 0,
+  "empty_quote": 0,
+  "keyword_bad": 0,
+  "cjk_low": 0,
+  "template": 0,
+  "keyword_long": 0,
+  "hole": 0,
+  "block_count": 0,
+  "words": 2734,
+  "block_target": [
+   5,
+   9
+  ],
+  "block_hint": ""
+ },
+ "block_limit": {
+  "lo": 2,
+  "hi": 15,
+  "basis": "本书 8 章中位 11、最高 12（同类书按本书分布判）"
+ },
+ "issues": {
+  "struct": [],
+  "empty_quote": [],
+  "keyword": [],
+  "cjk": [],
+  "quote_long": [],
+  "template": [],
+  "keyword_long": [],
+  "hole": [],
+  "block_count": []
+ },
+ "notes": {
+  "gate_rc": 0,
+  "verify_quotes": "13/13",
+  "t3_date": "2026-12-05"
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "book": "where-it-all-begins-by-ana-tejano",
+ "chapter": "ch01",
+ "text": "notes/books/novels/where-it-all-begins-by-ana-tejano/text/ch01_1_the_saddest_eyes.txt",
+ "facts": [
+  {
+   "fact": "Nico Tamayo 在睡觉时被弄醒，睁眼看到一个漂亮女孩正皱着眉低头看他。",
+   "anchor": "This was the first thought in Nico Tamayo’s head as he was roused from his sleep, blinking at the pretty girl frowning down at him.",
+   "start": 102,
+   "end": 233
+  },
+  {
+   "fact": "那天是周四；Nico 的车牌尾号是 7，周四属于限行日，他必须赶在早上 7 点道路限行开始前出门，因此不能送妹妹上学。",
+   "anchor": "It was Thursday, Nico’s least favorite day of the week ever since he moved to Metro Manila. His car’s plate number ended with a seven, so it was number-coding day, which wasn’t a problem until he moved to his aunt’s house in Sucat and got a new job in Pasig. This meant he had to leave way earlier than usual to make it before road restrictions started at seven in the morning, and he couldn’t drop his sister off at school.",
+   "start": 238,
+   "end": 662
+  },
+  {
+   "fact": "女孩咬着牙、一字一顿地重复说，对方正坐在她的桌子前。",
+   "anchor": "“You. Are. At my desk,” she repeated through gritted teeth.",
+   "start": 1440,
+   "end": 1499
+  },
+  {
+   "fact": "Nico 认出这个女孩：她曾去一个离他家乡三小时车程的市镇出差，负责发报告、偶尔通过视频会议参加他们的会议；他面前软木板照片里的人就是她，那张桌子是她的。",
+   "anchor": "Now he recognized her. She was the one on a mission trip to a municipality three hours away from his hometown, the one who sent reports, and occasionally joined their meetings via video call. She was the one in the pictures on the corkboard in front of him—in short, she owned this desk.",
+   "start": 1522,
+   "end": 1809
+  },
+  {
+   "fact": "女孩的电脑屏幕上显示着 Nico 社交媒体资料里的照片。",
+   "anchor": "His photos, actually, from his social media profile, on her computer screen.",
+   "start": 3651,
+   "end": 3727
+  },
+  {
+   "fact": "Alvin 对 Nico 说，Faith 的男朋友和她分手了。",
+   "anchor": "“Her boyfriend broke up with her,” Alvin explained without missing a beat.",
+   "start": 5099,
+   "end": 5173
+  },
+  {
+   "fact": "April 打断 Faith，说照片都在袋子里，是她把照片取下来的，因为她听 Faith 讲了事情经过后想帮她清理。",
+   "anchor": "“I heard you. They’re in the bag,” she cut off gently. “I took them down. Thought it would help you if I cleaned it up when you told me what happened.”",
+   "start": 7460,
+   "end": 7611
+  },
+  {
+   "fact": "两人握手时，Nico 告诉女孩自己的全名是 Nicolas，但大家都叫他 Nico。",
+   "anchor": "“My name is Nicolas, by the way. But everyone calls me Nico.” They were still shaking each other’s hands.",
+   "start": 9846,
+   "end": 9951
+  }
+ ]
+}

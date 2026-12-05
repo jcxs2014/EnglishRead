@@ -1,0 +1,241 @@
+{
+ "chapter": 8,
+ "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/where-it-all-begins-by-ana-tejano/ch08 no giving up.md",
+ "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/where-it-all-begins-by-ana-tejano/text/ch08_no_giving_up.txt",
+ "verdict": "ok",
+ "quotes": [
+  {
+   "block": "原句1",
+   "no": 1,
+   "segments": [
+    {
+     "text": "It’s been three months since the lockdown started, but natural disasters don’t stop, and neither does development work. ",
+     "ok": true,
+     "pos": 88
+    }
+   ],
+   "words": 46
+  },
+  {
+   "block": "原句2",
+   "no": 2,
+   "segments": [
+    {
+     "text": "A few seconds later, FAITH ALVAREZ’s screen appears, looking as if she just woke up. As she shows up on the screen, she ",
+     "ok": true,
+     "pos": 964
+    }
+   ],
+   "words": 45
+  },
+  {
+   "block": "原句3",
+   "no": 3,
+   "segments": [
+    {
+     "text": "No, the typhoon’s on its way out so I can stay home today. (snorts) Not like that’s a new thing. I have a series of call",
+     "ok": true,
+     "pos": 1788
+    }
+   ],
+   "words": 32
+  },
+  {
+   "block": "原句4",
+   "no": 4,
+   "segments": [
+    {
+     "text": "You know we don’t take breaks from saving the world. (shakes head) I’m just glad we don’t have to worry about relief goo",
+     "ok": true,
+     "pos": 1995
+    }
+   ],
+   "words": 58
+  },
+  {
+   "block": "原句5",
+   "no": 5,
+   "segments": [
+    {
+     "text": "I’m",
+     "ok": true,
+     "pos": 960
+    },
+    {
+     "text": "(frowns) not okay. (sigh) You know yesterday, when we started to feel the winds and rains here, I felt scared. I haven’t",
+     "ok": true,
+     "pos": 4197
+    }
+   ],
+   "words": 48
+  },
+  {
+   "block": "原句6",
+   "no": 6,
+   "segments": [
+    {
+     "text": "No, you’re not. Everything else is a mess, not you",
+     "ok": true,
+     "pos": 5297
+    }
+   ],
+   "words": 10
+  },
+  {
+   "block": "原句7",
+   "no": 7,
+   "segments": [
+    {
+     "text": "It’s still going. On paper everything looks great: the home school program is almost done, and we’re submitting it for a",
+     "ok": true,
+     "pos": 5837
+    }
+   ],
+   "words": 54
+  },
+  {
+   "block": "原句8",
+   "no": 8,
+   "segments": [
+    {
+     "text": "It’s just",
+     "ok": true,
+     "pos": 6250
+    },
+    {
+     "text": "there is NO plan",
+     "ok": true,
+     "pos": 6261
+    }
+   ],
+   "words": 5
+  },
+  {
+   "block": "原句9",
+   "no": 9,
+   "segments": [
+    {
+     "text": "(hesitant) Nico, have you ever thought of",
+     "ok": true,
+     "pos": 7418
+    },
+    {
+     "text": "well, leaving? Migrating to another place",
+     "ok": true,
+     "pos": 7460
+    }
+   ],
+   "words": 12
+  },
+  {
+   "block": "原句10",
+   "no": 10,
+   "segments": [
+    {
+     "text": "French Fries, I hope you don’t forget that what you do—it matters. Because of you, communities will be ready to face any",
+     "ok": true,
+     "pos": 8361
+    }
+   ],
+   "words": 56
+  },
+  {
+   "block": "原句11",
+   "no": 11,
+   "segments": [
+    {
+     "text": "The battle isn’t over yet, okay? I don’t know how or when it will end, but I know that we have to keep fighting because ",
+     "ok": true,
+     "pos": 9818
+    }
+   ],
+   "words": 46
+  },
+  {
+   "block": "原句12",
+   "no": 12,
+   "segments": [
+    {
+     "text": "Nico stares at her, unable to speak for a while. Then a smile breaks out of his face, a wide and true one",
+     "ok": true,
+     "pos": 10034
+    }
+   ],
+   "words": 23
+  }
+ ],
+ "form": {
+  "h1": "No Giving Up",
+  "h1_shape_ok": true,
+  "nav_count": 5,
+  "nav_count_ok": true,
+  "nav_counts": [
+   5
+  ],
+  "nav_missing": [],
+  "subitems_modal": [
+   "中文理解",
+   "关键词",
+   "为什么这样写",
+   "读者视角提示"
+  ],
+  "blocks": 12,
+  "block_median": 11,
+  "block_range": [
+   7,
+   13
+  ],
+  "profile": "novels",
+  "profile_subitems": [
+   "中文理解",
+   "关键词",
+   "为什么这样写",
+   "读者视角提示"
+  ],
+  "profile_optional": [
+   "句子结构"
+  ],
+  "baseline": "book"
+ },
+ "counts": {
+  "blocks": 12,
+  "quote_long": 0,
+  "segments": 15,
+  "segment_miss": 0,
+  "struct_bad": 0,
+  "empty_quote": 0,
+  "keyword_bad": 0,
+  "cjk_low": 0,
+  "template": 0,
+  "keyword_long": 0,
+  "hole": 0,
+  "block_count": 0,
+  "words": 1852,
+  "block_target": [
+   3,
+   6
+  ],
+  "block_hint": ""
+ },
+ "block_limit": {
+  "lo": 2,
+  "hi": 15,
+  "basis": "本书 8 章中位 11、最高 13（同类书按本书分布判）"
+ },
+ "issues": {
+  "struct": [],
+  "empty_quote": [],
+  "keyword": [],
+  "cjk": [],
+  "quote_long": [],
+  "template": [],
+  "keyword_long": [],
+  "hole": [],
+  "block_count": []
+ },
+ "notes": {
+  "gate_rc": 0,
+  "verify_quotes": "12/12",
+  "t3_date": "2026-12-05"
+ }
+}

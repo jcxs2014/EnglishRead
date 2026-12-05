@@ -1,0 +1,207 @@
+{
+ "chapter": 3,
+ "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/where-it-all-begins-by-ana-tejano/ch03 halong.md",
+ "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/where-it-all-begins-by-ana-tejano/text/ch03_3_halong.txt",
+ "verdict": "ok",
+ "quotes": [
+  {
+   "block": "原句1",
+   "no": 1,
+   "segments": [
+    {
+     "text": "Nico was lost",
+     "ok": true,
+     "pos": 19
+    }
+   ],
+   "words": 3
+  },
+  {
+   "block": "原句2",
+   "no": 2,
+   "segments": [
+    {
+     "text": "“Faith?” he said out loud, even if he knew she couldn’t hear her. He leaned toward his windshield, squinting at the figu",
+     "ok": true,
+     "pos": 944
+    }
+   ],
+   "words": 33
+  },
+  {
+   "block": "原句3",
+   "no": 3,
+   "segments": [
+    {
+     "text": "April said goodbye to him later, and he assumed Faith also left, only to find her still at her desk, staring at a photo ",
+     "ok": true,
+     "pos": 1523
+    }
+   ],
+   "words": 52
+  },
+  {
+   "block": "原句4",
+   "no": 4,
+   "segments": [
+    {
+     "text": "It was funny how they kept having moments like this. Faith said nothing about their brief non-encounter at church when h",
+     "ok": true,
+     "pos": 1790
+    }
+   ],
+   "words": 63
+  },
+  {
+   "block": "原句5",
+   "no": 5,
+   "segments": [
+    {
+     "text": "As it turned out, Nico only had to take the next road to go around the closed one that the map pointed him to—which wasn",
+     "ok": true,
+     "pos": 4220
+    }
+   ],
+   "words": 71
+  },
+  {
+   "block": "原句6",
+   "no": 6,
+   "segments": [
+    {
+     "text": "Nico shifted in his seat, casting another look at the girl seated beside him. Her fingers moved across her screen, her m",
+     "ok": true,
+     "pos": 6622
+    }
+   ],
+   "words": 52
+  },
+  {
+   "block": "原句7",
+   "no": 7,
+   "segments": [
+    {
+     "text": "“Treated with pesticides and chemicals. Not to mention hydrogenated oils, anti-foaming agents, preservatives",
+     "ok": true,
+     "pos": 9439
+    },
+    {
+     "text": "” she counted off her fingers. “The deep frying means it’s coated in fat, not to mention all the salt. Cholesterol and s",
+     "ok": true,
+     "pos": 9548
+    }
+   ],
+   "words": 57
+  },
+  {
+   "block": "原句8",
+   "no": 8,
+   "segments": [
+    {
+     "text": "He didn’t know what to expect in response to his joking remark, but Faith bursting into laughter wasn’t one of them. The",
+     "ok": true,
+     "pos": 10884
+    }
+   ],
+   "words": 62
+  },
+  {
+   "block": "原句9",
+   "no": 9,
+   "segments": [
+    {
+     "text": "But she didn’t seem concerned. Faith smiled at him, and for the first time since he met her, this one actually reached h",
+     "ok": true,
+     "pos": 17586
+    }
+   ],
+   "words": 28
+  },
+  {
+   "block": "原句10",
+   "no": 10,
+   "segments": [
+    {
+     "text": "The fluttering in his chest grew stronger, and Nico almost let out a laugh at how much it tickled. But he bit his lip in",
+     "ok": true,
+     "pos": 17741
+    }
+   ],
+   "words": 58
+  }
+ ],
+ "form": {
+  "h1": "03. Halong",
+  "h1_shape_ok": true,
+  "nav_count": 5,
+  "nav_count_ok": true,
+  "nav_counts": [
+   5
+  ],
+  "nav_missing": [],
+  "subitems_modal": [
+   "中文理解",
+   "关键词",
+   "为什么这样写",
+   "读者视角提示"
+  ],
+  "blocks": 10,
+  "block_median": 11,
+  "block_range": [
+   7,
+   13
+  ],
+  "profile": "novels",
+  "profile_subitems": [
+   "中文理解",
+   "关键词",
+   "为什么这样写",
+   "读者视角提示"
+  ],
+  "profile_optional": [
+   "句子结构"
+  ],
+  "baseline": "book"
+ },
+ "counts": {
+  "blocks": 10,
+  "quote_long": 0,
+  "segments": 11,
+  "segment_miss": 0,
+  "struct_bad": 0,
+  "empty_quote": 0,
+  "keyword_bad": 0,
+  "cjk_low": 0,
+  "template": 0,
+  "keyword_long": 0,
+  "hole": 0,
+  "block_count": 0,
+  "words": 3406,
+  "block_target": [
+   6,
+   11
+  ],
+  "block_hint": ""
+ },
+ "block_limit": {
+  "lo": 2,
+  "hi": 15,
+  "basis": "本书 8 章中位 11、最高 13（同类书按本书分布判）"
+ },
+ "issues": {
+  "struct": [],
+  "empty_quote": [],
+  "keyword": [],
+  "cjk": [],
+  "quote_long": [],
+  "template": [],
+  "keyword_long": [],
+  "hole": [],
+  "block_count": []
+ },
+ "notes": {
+  "gate_rc": 0,
+  "verify_quotes": "10/10",
+  "t3_date": "2026-12-05"
+ }
+}

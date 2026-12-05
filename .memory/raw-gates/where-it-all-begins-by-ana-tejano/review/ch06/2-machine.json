@@ -1,0 +1,214 @@
+{
+ "chapter": 6,
+ "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/where-it-all-begins-by-ana-tejano/ch06 wouldnt want to lose this.md",
+ "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/where-it-all-begins-by-ana-tejano/text/ch06_6_wouldn_t_want_to_lose_this.txt",
+ "verdict": "ok",
+ "quotes": [
+  {
+   "block": "原句1",
+   "no": 1,
+   "segments": [
+    {
+     "text": "Nico took a sip from his coffee as he turned to look at what his sister was holding, for the fourth time that morning. O",
+     "ok": true,
+     "pos": 106
+    }
+   ],
+   "words": 75
+  },
+  {
+   "block": "原句2",
+   "no": 2,
+   "segments": [
+    {
+     "text": "Technically, they were in the same neighborhood on weekends, even though the south of Metro Manila was a pretty big plac",
+     "ok": true,
+     "pos": 1668
+    }
+   ],
+   "words": 69
+  },
+  {
+   "block": "原句3",
+   "no": 3,
+   "segments": [
+    {
+     "text": "Nico couldn’t sleep anymore, but when she stirred as they approached the HQ, he closed his eyes and pretended to be asle",
+     "ok": true,
+     "pos": 3755
+    }
+   ],
+   "words": 50
+  },
+  {
+   "block": "原句4",
+   "no": 4,
+   "segments": [
+    {
+     "text": "So instead of walking on eggshells around her, Nico called her out. Jokingly, of course, like that time he plucked her p",
+     "ok": true,
+     "pos": 4344
+    }
+   ],
+   "words": 56
+  },
+  {
+   "block": "原句5",
+   "no": 5,
+   "segments": [
+    {
+     "text": "It was nice, for lack of a better word. Nico enjoyed getting to know Faith, and he liked making her laugh. Her eyes were",
+     "ok": true,
+     "pos": 4651
+    }
+   ],
+   "words": 33
+  },
+  {
+   "block": "原句6",
+   "no": 6,
+   "segments": [
+    {
+     "text": "“Nope. She hates it, actually.” He placed his hand on her shoulder as he stepped around her, then checked the road to ma",
+     "ok": true,
+     "pos": 8627
+    }
+   ],
+   "words": 56
+  },
+  {
+   "block": "原句7",
+   "no": 7,
+   "segments": [
+    {
+     "text": "I have something else.” Nico motioned for her to open her hand, and when she did, he pressed the small package into her ",
+     "ok": true,
+     "pos": 11683
+    }
+   ],
+   "words": 24
+  },
+  {
+   "block": "原句8",
+   "no": 8,
+   "segments": [
+    {
+     "text": "“I think this is my favorite of all the things I received. Thank you, Nico.” Her smile was radiant, and for a moment, it",
+     "ok": true,
+     "pos": 12050
+    }
+   ],
+   "words": 64
+  },
+  {
+   "block": "原句9",
+   "no": 9,
+   "segments": [
+    {
+     "text": "Wouldn’t want you to lose that,” she said, motioning vaguely toward him. “You might get cold on the plane and all",
+     "ok": true,
+     "pos": 14524
+    }
+   ],
+   "words": 21
+  },
+  {
+   "block": "原句10",
+   "no": 10,
+   "segments": [
+    {
+     "text": "He was faster this time, closing the distance between them before she could wave and pulled her into a hug. There was a ",
+     "ok": true,
+     "pos": 15059
+    }
+   ],
+   "words": 52
+  },
+  {
+   "block": "原句11",
+   "no": 11,
+   "segments": [
+    {
+     "text": "Then it was over. He stepped back, all his nerves buzzing, and he felt a sense of satisfaction when he saw that Faith se",
+     "ok": true,
+     "pos": 15549
+    }
+   ],
+   "words": 38
+  }
+ ],
+ "form": {
+  "h1": "06. Wouldn’t Want to Lose This",
+  "h1_shape_ok": true,
+  "nav_count": 5,
+  "nav_count_ok": true,
+  "nav_counts": [
+   5
+  ],
+  "nav_missing": [],
+  "subitems_modal": [
+   "中文理解",
+   "关键词",
+   "为什么这样写",
+   "读者视角提示"
+  ],
+  "blocks": 11,
+  "block_median": 11,
+  "block_range": [
+   7,
+   13
+  ],
+  "profile": "novels",
+  "profile_subitems": [
+   "中文理解",
+   "关键词",
+   "为什么这样写",
+   "读者视角提示"
+  ],
+  "profile_optional": [
+   "句子结构"
+  ],
+  "baseline": "book"
+ },
+ "counts": {
+  "blocks": 11,
+  "quote_long": 0,
+  "segments": 11,
+  "segment_miss": 0,
+  "struct_bad": 0,
+  "empty_quote": 0,
+  "keyword_bad": 0,
+  "cjk_low": 0,
+  "template": 0,
+  "keyword_long": 0,
+  "hole": 0,
+  "block_count": 0,
+  "words": 2994,
+  "block_target": [
+   5,
+   9
+  ],
+  "block_hint": ""
+ },
+ "block_limit": {
+  "lo": 2,
+  "hi": 15,
+  "basis": "本书 8 章中位 11、最高 13（同类书按本书分布判）"
+ },
+ "issues": {
+  "struct": [],
+  "empty_quote": [],
+  "keyword": [],
+  "cjk": [],
+  "quote_long": [],
+  "template": [],
+  "keyword_long": [],
+  "hole": [],
+  "block_count": []
+ },
+ "notes": {
+  "gate_rc": 0,
+  "verify_quotes": "11/11",
+  "t3_date": "2026-12-05"
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "book": "where-it-all-begins-by-ana-tejano",
+ "chapter": "ch09",
+ "text": "notes/books/novels/where-it-all-begins-by-ana-tejano/text/ch09_let_s_run_away.txt",
+ "facts": [
+  {
+   "fact": "Nico花了七周三天十五小时三十分钟才见到「我」（Faith）。",
+   "anchor": "It took Nico seven weeks, three days, fifteen hours, and thirty minutes to see me.",
+   "start": 752,
+   "end": 834
+  },
+  {
+   "fact": "Faith见到Nico本人时哭喊「Argh, Nico!」，泪水涌出、被口罩边缘接住；此前几个月两人每天通话两三次，但都比不上当面听到他叫她的小名。",
+   "anchor": "“Argh, Nico!” I wailed as the tears spilled out of my eyes, the edges of my face mask catching the waterfall. We had talked twice, thrice a day every day in the past months, but all of it paled in comparison to hearing his silly little pet name for me in person.",
+   "start": 1400,
+   "end": 1662
+  },
+  {
+   "fact": "Faith的母亲定下的彻底消毒程序占去她等Nico的一小时：在外接触他人超过一小时者须在进客厅前完成——鞋子留在门外指定垫上，钥匙、包、钱包、饰品放进门口带便携紫外线消毒灯的塑料箱，换下的外衣进肥皂水桶当天单独洗，淋浴后刷牙并用抗菌漱口水漱口，最后服500毫克维生素C补充剂（近期换成软糖型，像奖励）。",
+   "anchor": "One hour of the wait to see Nico was because of my mother’s thorough disinfection procedure, required for anyone who had to spend more than an hour exposed to other people before making it past the living room. And I meant very thorough : starting with leaving your footwear outside the house on a designated mat, then depositing all keys, bags, wallets, and accessories in a plastic box by the door that had a portable UV disinfection light attached to the lid. I told Nico to bring a change of clothes because the next step after was to go straight to the bathroom on the first floor for a shower, where outside clothes should go into the bucket with soapy water, to be washed separately within the day. After a shower, toothbrush, and gargling with antiseptic mouthwash, the last step to gain clearance to the rest of the house was to take a 500mg Vitamin C supplement, recently upgraded to a gummy form, making it feel like a reward.",
+   "start": 4738,
+   "end": 5675
+  },
+  {
+   "fact": "几周前老板要Faith做RT-PCR检测以便复工，她结果阴性、未再外出故无暴露风险；Nico有两次阴性结果——回马尼拉办健康通行前一次、抵达后一次。",
+   "anchor": "A few weeks ago, our boss had me get an RT-PCR test for clearance because we’re about to return to field work. Thankfully, I tested negative, and I haven’t gone out yet, so there was no possible exposure. Nico had two negative test results—the first one before he travelled back to Manila to get a health clearance, and another one when he arrived.",
+   "start": 2703,
+   "end": 3051
+  },
+  {
+   "fact": "Nico挑眉后还是去取手套，两人用几分钟把植物Fidel从原装塑料袋移进更大的陶盆，一起填土时手相碰。",
+   "anchor": "His eyebrows rose in amusement, but he went to get the gloves. We spent the next few minutes transferring Fidel from the plastic bag it came with into a bigger clay pot, our hands brushing as we packed the soil together.",
+   "start": 6352,
+   "end": 6572
+  },
+  {
+   "fact": "Nico直视Faith（他从不回避眼神接触），目光强烈得让她再次遗憾两人都戴着口罩、看不到他整张脸；他说出「Let’s run away, Faith」，向她提出一起逃走。",
+   "anchor": "He was never one to shy away from eye contact, and the intensity in his gaze was doing so many things to me that once again I hated that we were both wearing masks so I couldn’t see his whole face. “Let’s run away, Faith.”",
+   "start": 11151,
+   "end": 11373
+  },
+  {
+   "fact": "Nico让步说目的地不必是新西兰、现在去那里也不容易，他们可以去任何地方——留在这里、回他家乡或另一个省，只要和Faith在一起他哪里都行。",
+   "anchor": "“Okay, it doesn’t have to be New Zealand,” he relented. “Realistically speaking, it’s not going to be easy to go there now. We can go anywhere—stay here, back to my hometown, another province. I’m fine anywhere as long as I’m with you.”",
+   "start": 11642,
+   "end": 11878
+  },
+  {
+   "fact": "Faith的母亲在门口停下、回头眯眼看两人，说新西兰是个好主意，但除非带上她，谁也别想去。",
+   "anchor": "Then she paused, looked back at us, her eyes narrowing a little. “And New Zealand is a wonderful idea, but no one is going there unless you bring me with you.”",
+   "start": 14937,
+   "end": 15096
+  }
+ ]
+}

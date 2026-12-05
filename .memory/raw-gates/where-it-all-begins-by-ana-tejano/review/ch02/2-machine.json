@@ -1,0 +1,166 @@
+{
+ "chapter": 2,
+ "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/where-it-all-begins-by-ana-tejano/ch02 first sunday of advent.md",
+ "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/where-it-all-begins-by-ana-tejano/text/ch02_2_first_sunday_of_advent.txt",
+ "verdict": "ok",
+ "quotes": [
+  {
+   "block": "原句1",
+   "no": 1,
+   "segments": [
+    {
+     "text": "Sunday found Nico visiting a new parish in the neighboring village for Mass, at the request of his mom’s cousin, Tita Re",
+     "ok": true,
+     "pos": 277
+    }
+   ],
+   "words": 72
+  },
+  {
+   "block": "原句2",
+   "no": 2,
+   "segments": [
+    {
+     "text": "He normally took only two candles, one for his family and one for his work—which was an extended prayer for the country ",
+     "ok": true,
+     "pos": 2146
+    }
+   ],
+   "words": 46
+  },
+  {
+   "block": "原句3",
+   "no": 3,
+   "segments": [
+    {
+     "text": "Sometime in the afternoon, though, when he was back at his desk, he heard Faith ask April about joining the activity on ",
+     "ok": true,
+     "pos": 2929
+    }
+   ],
+   "words": 46
+  },
+  {
+   "block": "原句4",
+   "no": 4,
+   "segments": [
+    {
+     "text": "Nico’s eyes flew open, and he turned toward the sound and spotted a familiar figure in an equally familiar green jacket",
+     "ok": true,
+     "pos": 4109
+    }
+   ],
+   "words": 21
+  },
+  {
+   "block": "原句5",
+   "no": 5,
+   "segments": [
+    {
+     "text": "As Faith followed her brother to a black car, a small prayer formed in his head",
+     "ok": true,
+     "pos": 6611
+    }
+   ],
+   "words": 16
+  },
+  {
+   "block": "原句6",
+   "no": 6,
+   "segments": [
+    {
+     "text": "He watched as she opened the passenger-side door, a brief twinge of disappointment tugging at his chest when she climbed",
+     "ok": true,
+     "pos": 6739
+    }
+   ],
+   "words": 52
+  },
+  {
+   "block": "原句7",
+   "no": 7,
+   "segments": [
+    {
+     "text": "A few beats passed, and he thought she was going to ignore him again, but to his surprise—and delight—Faith raised her h",
+     "ok": true,
+     "pos": 7049
+    }
+   ],
+   "words": 27
+  }
+ ],
+ "form": {
+  "h1": "02. First Sunday of Advent",
+  "h1_shape_ok": true,
+  "nav_count": 5,
+  "nav_count_ok": true,
+  "nav_counts": [
+   5
+  ],
+  "nav_missing": [],
+  "subitems_modal": [
+   "中文理解",
+   "关键词",
+   "为什么这样写",
+   "读者视角提示"
+  ],
+  "blocks": 7,
+  "block_median": 11,
+  "block_range": [
+   7,
+   13
+  ],
+  "profile": "novels",
+  "profile_subitems": [
+   "中文理解",
+   "关键词",
+   "为什么这样写",
+   "读者视角提示"
+  ],
+  "profile_optional": [
+   "句子结构"
+  ],
+  "baseline": "book"
+ },
+ "counts": {
+  "blocks": 7,
+  "quote_long": 0,
+  "segments": 7,
+  "segment_miss": 0,
+  "struct_bad": 0,
+  "empty_quote": 0,
+  "keyword_bad": 0,
+  "cjk_low": 0,
+  "template": 0,
+  "keyword_long": 0,
+  "hole": 0,
+  "block_count": 0,
+  "words": 1318,
+  "block_target": [
+   2,
+   4
+  ],
+  "block_hint": ""
+ },
+ "block_limit": {
+  "lo": 2,
+  "hi": 15,
+  "basis": "本书 8 章中位 11、最高 13（同类书按本书分布判）"
+ },
+ "issues": {
+  "struct": [],
+  "empty_quote": [],
+  "keyword": [],
+  "cjk": [],
+  "quote_long": [],
+  "template": [],
+  "keyword_long": [],
+  "hole": [],
+  "block_count": []
+ },
+ "notes": {
+  "gate_rc": 0,
+  "verify_quotes": "7/7",
+  "t3_date": "2026-12-05"
+ }
+}

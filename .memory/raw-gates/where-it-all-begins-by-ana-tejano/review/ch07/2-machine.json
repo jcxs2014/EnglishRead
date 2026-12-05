@@ -1,0 +1,231 @@
+{
+ "chapter": 7,
+ "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/where-it-all-begins-by-ana-tejano/ch07 christmas break.md",
+ "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/where-it-all-begins-by-ana-tejano/text/ch07_7_christmas_break.txt",
+ "verdict": "ok",
+ "quotes": [
+  {
+   "block": "原句1",
+   "no": 1,
+   "segments": [
+    {
+     "text": "Nico wasn’t entirely sure if he should send another message, but he wasn’t the type to overthink things, so he went ahea",
+     "ok": true,
+     "pos": 37
+    }
+   ],
+   "words": 26
+  },
+  {
+   "block": "原句2",
+   "no": 2,
+   "segments": [
+    {
+     "text": "One, two, three",
+     "ok": true,
+     "pos": 1646
+    }
+   ],
+   "words": 3
+  },
+  {
+   "block": "原句3",
+   "no": 3,
+   "segments": [
+    {
+     "text": "If he had missed her during the weekends, being here was an entirely different kind of",
+     "ok": true,
+     "pos": 1899
+    },
+    {
+     "text": "longing . That was the only word he could use to describe this. It had only been a few days since he went home, a little",
+     "ok": true,
+     "pos": 1987
+    }
+   ],
+   "words": 89
+  },
+  {
+   "block": "原句4",
+   "no": 4,
+   "segments": [
+    {
+     "text": "Her phone was already ringing when he realized maybe he should’ve sent a message first. Sometimes, he was impulsive this",
+     "ok": true,
+     "pos": 2865
+    }
+   ],
+   "words": 82
+  },
+  {
+   "block": "原句5",
+   "no": 5,
+   "segments": [
+    {
+     "text": "She actually laughed. “Are you afraid they’ll tell you how cute you are when you show them that dimple when you smile?”",
+     "ok": true,
+     "pos": 4594
+    }
+   ],
+   "words": 22
+  },
+  {
+   "block": "原句6",
+   "no": 6,
+   "segments": [
+    {
+     "text": "Her chuckles stopped abruptly, and he could almost see her eyes widening and the blush spreading on her cheeks at his re",
+     "ok": true,
+     "pos": 4787
+    }
+   ],
+   "words": 36
+  },
+  {
+   "block": "原句7",
+   "no": 7,
+   "segments": [
+    {
+     "text": "Faith continued, “It’s so exhausting finding a gift for everyone. I like them enough, but James had this thing about mak",
+     "ok": true,
+     "pos": 7514
+    }
+   ],
+   "words": 43
+  },
+  {
+   "block": "原句8",
+   "no": 8,
+   "segments": [
+    {
+     "text": "“And that’s it,” Faith said, her voice small again. “I’m not his girlfriend anymore. We will never do that again.”",
+     "ok": true,
+     "pos": 8187
+    }
+   ],
+   "words": 20
+  },
+  {
+   "block": "原句9",
+   "no": 9,
+   "segments": [
+    {
+     "text": "“I’m not from Manila, but I know that wasn’t a bright idea,” he said slowly, trying not to sound too contemptuous. “You ",
+     "ok": true,
+     "pos": 8760
+    }
+   ],
+   "words": 35
+  },
+  {
+   "block": "原句10",
+   "no": 10,
+   "segments": [
+    {
+     "text": "One, two, three beats of silence. Then a happy sound burst from the other line, and Nico’s smile grew so big that it fel",
+     "ok": true,
+     "pos": 8944
+    }
+   ],
+   "words": 33
+  },
+  {
+   "block": "原句11",
+   "no": 11,
+   "segments": [
+    {
+     "text": "Depends on what time my family comes home but so far, I’m free.” There was a beat before she added. “I really enjoyed ta",
+     "ok": true,
+     "pos": 10764
+    }
+   ],
+   "words": 27
+  },
+  {
+   "block": "原句12",
+   "no": 12,
+   "segments": [
+    {
+     "text": "And when he’s back—and if she’d let him—he wanted to be the one to take the sadness away from Faith’s eyes and bring the",
+     "ok": true,
+     "pos": 11730
+    }
+   ],
+   "words": 37
+  }
+ ],
+ "form": {
+  "h1": "07. Christmas Break",
+  "h1_shape_ok": true,
+  "nav_count": 5,
+  "nav_count_ok": true,
+  "nav_counts": [
+   5
+  ],
+  "nav_missing": [],
+  "subitems_modal": [
+   "中文理解",
+   "关键词",
+   "为什么这样写",
+   "读者视角提示"
+  ],
+  "blocks": 12,
+  "block_median": 11,
+  "block_range": [
+   7,
+   13
+  ],
+  "profile": "novels",
+  "profile_subitems": [
+   "中文理解",
+   "关键词",
+   "为什么这样写",
+   "读者视角提示"
+  ],
+  "profile_optional": [
+   "句子结构"
+  ],
+  "baseline": "book"
+ },
+ "counts": {
+  "blocks": 12,
+  "quote_long": 0,
+  "segments": 13,
+  "segment_miss": 0,
+  "struct_bad": 0,
+  "empty_quote": 0,
+  "keyword_bad": 0,
+  "cjk_low": 0,
+  "template": 0,
+  "keyword_long": 0,
+  "hole": 0,
+  "block_count": 0,
+  "words": 2262,
+  "block_target": [
+   4,
+   7
+  ],
+  "block_hint": ""
+ },
+ "block_limit": {
+  "lo": 2,
+  "hi": 15,
+  "basis": "本书 8 章中位 11、最高 13（同类书按本书分布判）"
+ },
+ "issues": {
+  "struct": [],
+  "empty_quote": [],
+  "keyword": [],
+  "cjk": [],
+  "quote_long": [],
+  "template": [],
+  "keyword_long": [],
+  "hole": [],
+  "block_count": []
+ },
+ "notes": {
+  "gate_rc": 0,
+  "verify_quotes": "12/12",
+  "t3_date": "2026-12-05"
+ }
+}

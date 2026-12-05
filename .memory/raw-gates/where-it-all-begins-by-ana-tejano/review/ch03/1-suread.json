@@ -1,0 +1,55 @@
+{
+ "book": "where-it-all-begins-by-ana-tejano",
+ "chapter": "ch03",
+ "text": "notes/books/novels/where-it-all-begins-by-ana-tejano/text/ch03_3_halong.txt",
+ "facts": [
+  {
+   "fact": "Nico 下班后替妹妹跑腿，去 HQ 附近一家热门面包店，并已把店址钉在手机导航 app 里。",
+   "anchor": "He always thought of himself as someone who had good navigation skills, and in theory, his after work side quest for his sister tonight should be easy—it was near the HQ, a popular stop, and he had pinned its location in the navigation app on his phone.",
+   "start": 54,
+   "end": 307
+  },
+  {
+   "fact": "Faith 沉默良久后点头说「Okay, sure」，答应了 Nico 的请求。",
+   "anchor": "The seconds stretched on for a long time before she finally nodded. “Okay, sure.”",
+   "start": 4206,
+   "end": 4287
+  },
+  {
+   "fact": "两人到 Sweet Reds 时店已关门；Faith 坐在 Nico 的副驾驶座，盯着关闭的店面，和 Nico 一样失望。",
+   "anchor": "But then that meant Faith wouldn’t be sitting in his passenger seat, staring at the closed storefront, looking as disappointed as he felt.",
+   "start": 4796,
+   "end": 4934
+  },
+  {
+   "fact": "Faith 说好友的同事做的 revel bars 比店里好，愿意把对方的联系方式给 Nico 让他去订，同时夸 Sweet Reds 的柠檬方块很棒。",
+   "anchor": "Faith let out a little huff. “My best friend’s co-worker makes way better revel bars. I’ll give you her contact number if you want, so you can order. But Sweet Reds’ lemon squares, however, are great.”",
+   "start": 5174,
+   "end": 5375
+  },
+  {
+   "fact": "Nico 在电话里用 Ilonggo 回答自己还在 Pasig，并为没买到对方要的点心道歉，解释他找到店时店已关门。",
+   "anchor": "“Still in Pasig,” Nico replied in Ilonggo, leaning his head against the window. “I didn’t get your treat, sorry gid ha? It took me too long to find the place—it was closed when I finally got here.”",
+   "start": 6053,
+   "end": 6250
+  },
+  {
+   "fact": "Faith 掰着手指数落薯条含农药、化学物质、氢化油、消泡剂和防腐剂。",
+   "anchor": "“Treated with pesticides and chemicals. Not to mention hydrogenated oils, anti-foaming agents, preservatives…” she counted off her fingers.",
+   "start": 9888,
+   "end": 10027
+  },
+  {
+   "fact": "Faith 接过 Nico 的手机输入自己的号码，并让自己的手机响一声，两人互存了号码。",
+   "anchor": "She took his phone with no protest and typed. A few seconds later, her phone on her lap lit up with a call. “There. Saved your number, too. But mind you, I give sucky directions, but I will try my best.”",
+   "start": 17453,
+   "end": 17656
+  },
+  {
+   "fact": "Nico 在道别时说出「Good night, French Fries.」",
+   "anchor": "“Good night, French Fries.”",
+   "start": 18865,
+   "end": 18892
+  }
+ ]
+}
