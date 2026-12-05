@@ -423,6 +423,12 @@ def check_chapter(book: Path, md: Path, form: dict | None = None) -> dict:
         return res
 
     corpus_n = norm(corpus.read_text(encoding="utf-8", errors="replace"))
+    # 微章豁免（2026-12-05，you-re-so-vein ch27 实证）：全件只有 ≤3 个非空行——按提取件惯例即
+    # 「nav 标题 + 书内 h1 + 唯一一段正文」——物理上拆不出两块 ⇒ 块数下限降为 1。
+    # 只放宽这一类章的下限；上限不动，≥2 段的章判据完全不变。
+    _nonblank = sum(1 for _l in corpus.read_text(encoding="utf-8", errors="replace").split("\n") if _l.strip())
+    _micro = _nonblank <= 3
+    _block_floor = 1 if _micro else MIN_BLOCKS   # ⚠️ 不能叫 floor：第 474 行的循环变量重名会把它覆盖成 8
     # ⚠️ 2026-10-21：本项**必须大小写不敏感**。
     # 本库其余全部引语门禁（verify_quotes.flat_alpha / quotecheck.chapter.flat_with_bounds /
     # overviewcheck.full.flat_alpha）都走 `.lower()` 口径；只有本文件原先是大小写敏感，
@@ -514,18 +520,18 @@ def check_chapter(book: Path, md: Path, form: dict | None = None) -> dict:
         basis = f"本书 {len(sib)} 章中位 {med:g}、最高 {top}（同类书按本书分布判）"
         if n_blocks > hi_eff:
             bcount_bad.append(f"块数 {n_blocks} 超本书上限 {hi_eff}（{basis}）")
-        elif n_blocks < MIN_BLOCKS:
-            bcount_bad.append(f"块数 {n_blocks} 低于下限 {MIN_BLOCKS}")
-        elif not (med * 0.5 <= n_blocks <= max(med * 1.5, med + 2)):
+        elif n_blocks < _block_floor:
+            bcount_bad.append(f"块数 {n_blocks} 低于下限 {_block_floor}")
+        elif not _micro and not (med * 0.5 <= n_blocks <= max(med * 1.5, med + 2)):
             bcount_hint = (f"块数 {n_blocks} 偏离本书常见区间 "
                            f"{max(MIN_BLOCKS, round(med * 0.5))}–{round(max(med * 1.5, med + 2))}（{basis}）")
     else:
         basis = f"新书（基线 {len(sib)} 章 <3，按 2–{MAX_BLOCKS} 硬门）"
         if n_blocks > MAX_BLOCKS:
             bcount_bad.append(f"块数 {n_blocks} 超上限 {MAX_BLOCKS}（拆得过碎，读起来费劲；{basis}）")
-        elif n_blocks < MIN_BLOCKS:
-            bcount_bad.append(f"块数 {n_blocks} 低于下限 {MIN_BLOCKS}（{basis}）")
-        elif not (lo <= n_blocks <= hi):
+        elif n_blocks < _block_floor:
+            bcount_bad.append(f"块数 {n_blocks} 低于下限 {_block_floor}（{basis}）")
+        elif not _micro and not (lo <= n_blocks <= hi):
             bcount_hint = f"块数 {n_blocks} 偏离本章篇幅建议 {lo}–{hi}（本章 {words} 词）"
         elif words >= MAX_BLOCKS * 550 and n_blocks >= MAX_BLOCKS:
             # 长章触顶：密度建议与硬上限冲突时的正常态，不是缺陷（motherclown ch06 13,300 词实证）
@@ -534,7 +540,7 @@ def check_chapter(book: Path, md: Path, form: dict | None = None) -> dict:
                            f"覆盖偏薄属已知限制，不报警")
         hi_eff = MAX_BLOCKS
 
-    res["block_limit"] = {"lo": MIN_BLOCKS, "hi": hi_eff, "basis": basis}
+    res["block_limit"] = {"lo": _block_floor, "hi": hi_eff, "basis": basis}
     nav_n = len(d["nav"])
     res["form"] = {
         "h1": d["h1"],
@@ -641,7 +647,8 @@ def print_contract(book: Path) -> None:
     print("  6 模板套话   「本句描写了场景与人物的反应」「把 X 重新定义 as Y」「此句通过修辞与节奏把人物的")
     print("               内心状态外化」「为后续情节的转折埋下伏笔」等；同一句在同一字段重复 ≥3 次也算")
     print("  7 残句缺词   `的` 后直接跟动词（`把 X 的 写成…`、`\"祖母\"的 词与并列`）= 名词被删掉了，读不通")
-    print(f"  8 块数       新书每章 {MIN_BLOCKS}–{MAX_BLOCKS} 块（>{MAX_BLOCKS} 或 <{MIN_BLOCKS} 判红）；"
+    print(f"  8 块数       新书每章 {MIN_BLOCKS}–{MAX_BLOCKS} 块（>{MAX_BLOCKS} 或 <{MIN_BLOCKS} 判红；"
+          f"语料全件只有一段正文的微章下限为 1）；"
           f"已有 ≥3 章的书按本书分布判：上限 = max({MAX_BLOCKS}, 本书最高章)"
           f"（本章按词数的建议区间见 chapter.sh 输出；genre profile 只作参照，不覆盖上面的判据）")
     print()
@@ -794,7 +801,7 @@ def check_all(book: Path, as_json: bool = False) -> int:
             dev.append(f"导航 {f['nav_count']} 项（本书常见 {f['nav_counts']}）")
         # 新书（<3 章）没有可信众数：硬判据是 2–15（20-gate 33 条，2026-10-21 拍板），
         # profile 的 3–10 只是前 3 章参照——按它判红会把新书合法章打成越界（2026-11-09 forest-of-carnage 实测）
-        lo, hi = (f["block_range"] if f["baseline"] == "book" else (2, 15))
+        lo, hi = (f["block_range"] if f["baseline"] == "book" else (r["block_limit"]["lo"], 15))
         if not (lo <= f["blocks"] <= hi):
             tag = "本书范围" if f["baseline"] == "book" else "新书硬门"
             dev.append(f"块数 {f['blocks']} 越出{tag} {lo}–{hi}")
