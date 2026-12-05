@@ -1,0 +1,41 @@
+{
+ "chapter": "ch9",
+ "facts": [
+  {
+   "fact": "安娜在厨房等卢克，质问他前一晚为何彻夜不见；卢克只含糊说自己去散步，随后岔开话题。",
+   "anchor": "I went for a walk,” he muttered, padding into the kitchen, presumably to make his customary mug of good old British tea.",
+   "start": 1726,
+   "end": 1846
+  },
+  {
+   "fact": "卢克告诉安娜，她不该满足于被夸“非常漂亮”，她值得一个认为她摘下了月亮的男人；安娜读出潜台词：那个人不会是他。",
+   "anchor": "You shouldn’t be happy with being called very pretty. You deserve a guy who thinks you hung the moon.",
+   "start": 3463,
+   "end": 3564
+  },
+  {
+   "fact": "安娜打开第九天的窗卡，任务写着“去中央公园动物园”，她自嘲要和大猩猩逛一天。",
+   "anchor": "she opened the window for day nine. “Visit Central Park Zoo,” she read out. “Oh goody, I get to spend the day in a zoo with a gorilla.",
+   "start": 4106,
+   "end": 4240
+  },
+  {
+   "fact": "安娜戴上亡兄科林的厚重劳力士，心里问哥哥：让好友卢克来分散她的丧亲之痛，这是不是他的安排。",
+   "anchor": "Walking over to her dresser, she secured his heavy Rolex onto her wrist. Was this part of your plan, bro?",
+   "start": 6241,
+   "end": 6346
+  },
+  {
+   "fact": "在动物园，卢克说科林是想让安娜重访童年最爱之地，也让他记住患病前那个健康开朗的母亲。",
+   "anchor": "I think Colin wanted you to revisit a place you loved as a kid,” he said through a tight throat. “And me to remember my mum the way she was for most of my childhood.",
+   "start": 9550,
+   "end": 9715
+  },
+  {
+   "fact": "厨房里两人险些接吻，卢克却自问这是否是科林的本意、自己是否在占他悲痛中的妹妹便宜，随即后退。",
+   "anchor": "Do you really think this is what Colin intended? A voice niggled. Take advantage of his kid sister when she’s grieving and vulnerable?",
+   "start": 15629,
+   "end": 15763
+  }
+ ]
+}
