@@ -1,0 +1,54 @@
+{
+  "chapter": "ch43",
+  "text": "text/ch43_chapter_43_augustin.txt",
+  "facts": [
+    {
+      "fact": "送科玛尔回去的路上，奥古斯丁在花园主径与她最后一次接吻，直到她喘不过气；汉娜在窗口看着，科玛尔说出“孩子们”时闪过一丝忧伤，奥古斯丁还尝到她唇上的李子味。",
+      "anchor": "Hannah is watching us from her window.",
+      "start": 299,
+      "end": 337
+    },
+    {
+      "fact": "科玛尔提出退出明天的市长选举，奥古斯丁立刻说自己才要退出；两人争执谁更该退，最后同意把胜负交给命运和民主投票，无论谁赢都合作。",
+      "anchor": "I’m going to pull out of the race.",
+      "start": 1407,
+      "end": 1441
+    },
+    {
+      "fact": "科玛尔承诺无论世界如何、无论谁追来，他们三人都站在一起——“你、我和汉娜”；随后她独自走进黑暗回家，攥着护身符袋说今晚不怕。",
+      "anchor": "You, me and Hannah.",
+      "start": 3379,
+      "end": 3398
+    },
+    {
+      "fact": "科玛尔走后仅三步，一个影子从暗处扑出，把奥古斯丁撞到老橡树干上；袭击者持一台带两根湿针的奇怪机器（di Sangro Siphon），被他躲开后机器扎进树里，对方踢中他的脸、拔出机器逃入林中，留下尿泡花般的刺鼻气味。",
+      "anchor": "I take only three steps before a figure leaps out of the shadows",
+      "start": 4655,
+      "end": 4719
+    },
+    {
+      "fact": "汉娜在屋里喊要血巧克力；奥古斯丁安抚她后，把一朵与科玛尔耳后相同的花放进一碗水中施法，借花瓣视野看到她穿过村绿地、走进父母家，确认她安全。",
+      "anchor": "Do you want to see me do some magic?",
+      "start": 6276,
+      "end": 6312
+    },
+    {
+      "fact": "汉娜发现他脸上的划伤，坚持带上小匕首同行“保护”他；两人在树下捡到一只碎玻璃瓶，标签是贝丝·邓肯（Beth Duncan）健康店 Zen and Tonic 的“Enlightenment Elixir”，奥古斯丁推断凶手用它掩盖自身气味。",
+      "anchor": "“Enlightenment Elixir” by Zen and Tonic",
+      "start": 8453,
+      "end": 8492
+    },
+    {
+      "fact": "气味在小溪边消失，父女俩回到小屋玩桌游；奥古斯丁没有告诉汉娜真相——那台机器是 di Sangro Siphon，说明袭击者就是“剥皮者”（husker），下一个目标是他，汉娜和科玛尔因此更危险。",
+      "anchor": "my attacker is the husker, and I’m their next victim",
+      "start": 9186,
+      "end": 9238
+    },
+    {
+      "fact": "章末，奥古斯丁在确认袭击者是剥皮者、汉娜与科玛尔更危险后，感到自己必须做一件让他“冷如坟墓”的事（为保护她们而准备背叛科玛尔），本章未明说内容。",
+      "anchor": "I know what I must do.",
+      "start": 9383,
+      "end": 9405
+    }
+  ]
+}
