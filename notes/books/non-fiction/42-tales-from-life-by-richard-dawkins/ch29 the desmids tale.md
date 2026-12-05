@@ -187,7 +187,7 @@ modified: "2026-12-05"
 
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
-| gamete | n. 配子 | Desmids do reproduce sexually, but they don’t have males or females. |
+| gamete | n. 配子 | If a V gamete mates with a V/2 gamete, the zygote will have a volume of one and a half units. |
 | sperm | n. 精子 | All animals and plants (not including algae) are anisogamous: they have males (who make many small sperms) and females (who make relatively few large eggs). |
 | egg | n. 卵子 | In anisogamy, the large egg provides 100 per cent of the necessary nourishment. |
 
