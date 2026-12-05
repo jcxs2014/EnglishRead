@@ -1,0 +1,54 @@
+{
+  "chapter": "ch33",
+  "text": "text/ch33_chapter_33_komal.txt",
+  "facts": [
+    {
+      "fact": "Mamma 短信说 Papa 觉得发晕、她先带他回家；她夸 Komal 表现好，但怪她漏提「房地产经纪人日」，并已让 Dolly 做正式绶带。",
+      "anchor": "I had to take Papa home; he was feeling a bit faint.",
+      "start": 44,
+      "end": 96
+    },
+    {
+      "fact": "Beth 说辩论「本来可以更好」，因为赢家该在台上而不是躲在桌下；Komal 辩称是围巾被卡住。",
+      "anchor": "My scarf got caught.",
+      "start": 649,
+      "end": 669
+    },
+    {
+      "fact": "Maisie 说 Augustin 以两票之差赢下辩论，但全场都在谈 App：人们当场下载测试版，吸血鬼还称赞日落日历。",
+      "anchor": "Augustin may have won by two votes",
+      "start": 674,
+      "end": 708
+    },
+    {
+      "fact": "Augustin 主动向 Komal 道谢，说自青年时看父亲在 Dusk Court 议会辩论以来，从未如此享受政治。",
+      "anchor": "when I watched my father do battle on the Dusk Court council",
+      "start": 1198,
+      "end": 1258
+    },
+    {
+      "fact": "两人互放狠话调情：他说「All is fair in war and local government.」，又说冲突已解决除非她想投诉，她回「Sit on a stake and rotate!」。",
+      "anchor": "All is fair in war and local government.",
+      "start": 1459,
+      "end": 1499
+    },
+    {
+      "fact": "Beth 问既然她真爱 Augustin，还要不要在选举中碾压他；Komal 答「Absolutely」，随后 Beth 说必须解决 husking 才能赢吸血鬼票。",
+      "anchor": "are we still going to crush him in the elections?",
+      "start": 2806,
+      "end": 2855
+    },
+    {
+      "fact": "Mina 布置 Gideon 吸血鬼派对的计划：两人贴身盯住吧台的 Lilac，其余人分散套线索，「不想再有一条人命算在我们账上」。",
+      "anchor": "Two of us will stick close to Lilac",
+      "start": 3314,
+      "end": 3349
+    },
+    {
+      "fact": "Hannah 深夜发消息说 Augie 已睡，Komal 提议带 Isis 送的镶钻枪去小屋，给 Augustin 的西装加钻，Hannah 立刻答应。",
+      "anchor": "I’ll bring a rhinestone gun my friend Isis gave me",
+      "start": 3944,
+      "end": 3994
+    }
+  ]
+}
