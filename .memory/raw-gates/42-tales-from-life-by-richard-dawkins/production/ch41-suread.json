@@ -1,0 +1,67 @@
+{
+ "book": "42-tales-from-life-by-richard-dawkins",
+ "chapter": "ch41",
+ "text": "notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/text/ch41_40_the_barnacle_s_tale.txt",
+ "facts": [
+  {
+   "fact": "达尔文的儿子问“爸爸在哪儿做他的藤壶？”，作者说这个故事未必真，但很像真的。",
+   "anchor": "“But where does your Papa do his barnacles?”",
+   "start": 74,
+   "end": 118
+  },
+  {
+   "fact": "达尔文 1846–1854 年主要在做藤壶分类修订，这八年里任何一年都可以发表《物种起源》却没有。",
+   "anchor": "“His barnacles”, a comprehensive revision of the taxonomy of barnacles, was what Darwin mostly did from 1846 to 1854, eight years during any one of which he could have published On the Origin of Species but didn’t.",
+   "start": 454,
+   "end": 668
+  },
+  {
+   "fact": "林奈把藤壶归入我们今天叫软体动物的类群；作者说这可以理解，因为固着岩石的藤壶像帽贝，鹅颈藤壶像贻贝。",
+   "anchor": "Linnaeus, the father of taxonomy, classified the barnacles with what we now call molluscs, and you have to sympathize.",
+   "start": 821,
+   "end": 939
+  },
+  {
+   "fact": "白颊黑雁的名字来自“从鹅颈藤壶里孵出”的传说，因为打开藤壶后外形像鸟胚胎。",
+   "anchor": "Barnacle geese (Branta leucopsis) get their name from a version of the legend that they hatched from goose barnacles.",
+   "start": 1421,
+   "end": 1538
+  },
+  {
+   "fact": "达尔文 1843 年说，分类就是按生物的实际亲缘关系（共同祖先）来分组。",
+   "anchor": "classification consists in grouping beings according to their actual relationship, ie their consanguinity, or descent from common stocks.",
+   "start": 2223,
+   "end": 2360
+  },
+  {
+   "fact": "伦敦俱乐部里一位保守绅士被问怎么整理书，他吼道：“左边最高的，右边最矮的。”",
+   "anchor": "“Tallest on the left, shortest on the right,” he roared without hesitation.",
+   "start": 3469,
+   "end": 3544
+  },
+  {
+   "fact": "藤壶像一只仰躺、腿伸在水里、永久固定在一处岩石上的虾。",
+   "anchor": "The barnacle inside its limpet-like case can be seen as a shrimp that, instead of actively swimming, lies on its back with its legs in the air (or rather the water), fixed permanently to one spot on a rock.",
+   "start": 4447,
+   "end": 4653
+  },
+  {
+   "fact": "藤壶的腿不停摆动，羽毛状延伸（cirri，因此拉丁名 Cirripedia）像扫网一样捕食。",
+   "anchor": "The barnacle’s legs wave ceaselessly back and forth, their feathery extensions or “cirri” (hence the barnacles’ Latin name, Cirripedia) serving as a sweep-net to catch prey.",
+   "start": 4728,
+   "end": 4901
+  },
+  {
+   "fact": "变化到几乎认不出的冠军是寄生藤壶 Sacculina：蟹体外只看到球状囊，主体是伸进蟹体内的分枝根系。",
+   "anchor": "The prize for evolutionary change going wildly beyond all recognition must go to parasitic barnacles such as Sacculina",
+   "start": 5821,
+   "end": 5939
+  },
+  {
+   "fact": "最后，即使最疯狂的藤壶也逃不出自己的历史。",
+   "anchor": "In the end, even the wildest barnacle cannot quite outrun its history.",
+   "start": 6540,
+   "end": 6610
+  }
+ ]
+}
