@@ -1,0 +1,55 @@
+{
+ "book": "and-so-it-begins-by-tk-eldridge",
+ "chapter": "ch02",
+ "text": "notes/books/novels/and-so-it-begins-by-tk-eldridge/text/ch02_chapter_2.txt",
+ "facts": [
+  {
+   "fact": "1943 年，乔在亚历山德里亚卡莱尔宅邸的壁龛里喝茶；这处宅邸约 1918 年购入",
+   "anchor": "She sat in the alcove of Dr. Wilder’s apartments in The Carlyle House that she’d purchased around 1918",
+   "start": 170,
+   "end": 272
+  },
+  {
+   "fact": "乔告诉怀尔德，棒球手莫·伯格已正式加入 OSS，且当间谍超过十二年",
+   "anchor": "Moe Berg is now an official member of the OSS",
+   "start": 2010,
+   "end": 2055
+  },
+  {
+   "fact": "早年斯塔布勒药铺的顾客乔赛亚·威姆斯曾闯进他们的套房，撞见乔在吸爱迪生的血",
+   "anchor": "One man, a client of Stabler’s apothecary business, was a Mr. Josiah Weems.",
+   "start": 3453,
+   "end": 3528
+  },
+  {
+   "fact": "乔花了整整二十分钟「魅惑」威姆斯，让他忘掉看到的事",
+   "anchor": "It took Jo a solid twenty minutes of ‘charming’ him to get him to forget what he’d seen",
+   "start": 3874,
+   "end": 3961
+  },
+  {
+   "fact": "内战旧医院改成学员兵营、谷仓改成体能训练场，外表破败是有意维持的假象",
+   "anchor": "All in all, it was, so far, a successful mirage.",
+   "start": 4887,
+   "end": 4935
+  },
+  {
+   "fact": "安妮说自己是被巴巴里海盗袭击村庄后，为活命而主动请求转化",
+   "anchor": "I asked to be turned",
+   "start": 5982,
+   "end": 6002
+  },
+  {
+   "fact": "桑德拉说自己是被违背意愿转化的，不愿细谈",
+   "anchor": "I was turned against my will.",
+   "start": 6327,
+   "end": 6356
+  },
+  {
+   "fact": "乔十六岁濒死时被转化，没有选择，且转化过程并不愉快",
+   "anchor": "I was sixteen and near death when I was turned.",
+   "start": 6526,
+   "end": 6573
+  }
+ ]
+}
