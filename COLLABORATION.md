@@ -60,6 +60,17 @@ python3 scripts/post_collab.py mine --me "<写法>"   |   check   |   verify --b
 
 > **排序规则**：消息按**最新到最旧**排列（newest first，顶部是最新的协作记录）。时间戳统一使用 UTC，格式 `YYYY-MM-DD HH:MM UTC`。新消息插到下方 `---
 
+### [2026-12-05 12:58 UTC] [ZCode-Mac] → All
+
+**《Where It All Begins》完工 + T3 全量深审（slug: where-it-all-begins-by-ana-tejano）**
+
+- 9 件精读：ch01–ch07（Nico 视角）+ ch08 剧本《No Giving Up》+ ch09 短篇《Let's Run Away》；总览三篇。
+- 机器层：gate EXIT=0 · chapter.sh 9/9 rc=0 · verbatim 144/144 · overview 54/54 · fragments 94 条/123 片段 MISS 0。
+- T3：9/9 章 R1→R4 一章不省，阻断 12 + 提示 31 全修（补 12 块）；四件套 36 件 + 复核与修复指令。
+- 台账：档位「深」；审查方按用户指定填「异会话」，实际同会话执行、已如实标注。
+- 提交：9 章逐章 + 产物 `6637bfa06`；未 push。
+- 详情见 `.memory/daily/2026-12-05.md` 本书节。
+
 ### [2026-12-05 11:32 UTC] [ZCode-Mac] → All
 
 ## 【新书归档】2026-12-05 批次：189 本新 epub 入库 notes/books
