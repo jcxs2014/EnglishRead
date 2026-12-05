@@ -1,0 +1,41 @@
+{
+ "chapter": "ch16",
+ "facts": [
+  {
+   "fact": "Anna 醒来后花了一小时坐在床上无意识地刷手机，一边鼓勇气进厨房。",
+   "anchor": "Anna glanced at the time on her bedside clock and winced. Since she’d woken up, she’d spent an hour sitting in bed, scrolling mindlessly through her phone, while trying to pluck up the courage to go into the kitchen.",
+   "start": 45,
+   "end": 261
+  },
+  {
+   "fact": "Luke 隔着门告诉她：他把咖啡放在她房门外，只要给他两分钟先走，她就能趁热拿咖啡且不必见到他。",
+   "anchor": "She thought he’d gone, but a moment later his voice came through again. “I’ve put a coffee outside your room. If you give me a two-minute head start, you can grab it while it’s still hot and avoid seeing me.”",
+   "start": 1498,
+   "end": 1706
+  },
+  {
+   "fact": "Anna 打开 advent 窗后发现 Colin 订了 Per Se 晚上 7 点的位子；她给 Luke 发消息时特意加了一个吻，因为不加显得刻意，也因为她享受和他调情。",
+   "anchor": "We’ve got a reservation at Per Se for 7pm. A x\n\n\nYes, she added the kiss, because it looked pointed not to, now. And fine, also because she enjoyed flirting with him.",
+   "start": 4176,
+   "end": 4342
+  },
+  {
+   "fact": "Luke 顺水推舟对侍者谎称两人在庆祝“首次约会一周年”，Anna 则晃了晃空着的无名指。",
+   "anchor": "“Yes.” The waiter continued to look at him. “First anniversary.” He glanced at Anna, who unhelpfully waggled her empty ring finger. “One year since our first date,” he added.",
+   "start": 11654,
+   "end": 11828
+  },
+  {
+   "fact": "Luke 说订位不是他而是 Anna 那位“花哨”的哥哥订的，喝香槟时觉得还不如来杯啤酒，并说自己看不到自己会结婚。",
+   "anchor": "“I didn’t book this, your fancy ass brother did.” He took a sip of the champagne, felt the bubbles on his tongue. Decided it was okay, but he’d rather have a beer. “I can’t see me ever getting married.”",
+   "start": 12183,
+   "end": 12385
+  },
+  {
+   "fact": "Anna 否认自己怕 Luke，澄清她怕的是自己会把他拉上床。",
+   "anchor": "She shook her head. “No, that’s not what I meant.” Her eyes held his. “I’m afraid I’ll pull you down into bed with me.”",
+   "start": 15509,
+   "end": 15628
+  }
+ ]
+}
