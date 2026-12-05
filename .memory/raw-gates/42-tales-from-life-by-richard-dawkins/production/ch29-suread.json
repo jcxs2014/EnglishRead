@@ -1,0 +1,91 @@
+{
+ "book": "42-tales-from-life-by-richard-dawkins",
+ "chapter": "ch29",
+ "text": "notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/text/ch29_28_the_desmid_s_tale.txt",
+ "facts": [
+  {
+   "fact": "鼓藻有性生殖，但没有雌雄之分：两个配子大小相同，融合成合子。",
+   "anchor": "Desmids do reproduce sexually, but they don’t have males or females.",
+   "start": 205,
+   "end": 273
+  },
+  {
+   "fact": "配子同大叫 isogamy（同配）；雌雄配子大小悬殊叫 anisogamy（异配），所有动物和植物（不含藻类）都是异配。",
+   "anchor": "Sex where the two gametes are the same size is called isogamy.",
+   "start": 538,
+   "end": 600
+  },
+  {
+   "fact": "同配时没有雌雄，但有两个交配型（plus/minus），同号不能交配，所有交配都发生在正负之间。",
+   "anchor": "although there is no male–female distinction, there are two mating types, arbitrarily called plus and minus.",
+   "start": 954,
+   "end": 1062
+  },
+  {
+   "fact": "同配倾向于演化成异配；这一转变多次独立发生，说明同配不稳定。",
+   "anchor": "Isogamy, where there is no systematic difference in gamete size, tends to evolve to anisogamy.",
+   "start": 1162,
+   "end": 1256
+  },
+  {
+   "fact": "PBS 模型是经济学模型：制造合子代价高昂，需要亲本投入营养。",
+   "anchor": "It’s an economic model. Making a zygote is costly.",
+   "start": 1628,
+   "end": 1678
+  },
+  {
+   "fact": "同配时两亲各付一半成本；异配时大卵提供 100% 营养，母亲承担 100% 成本，精子几乎只贡献 DNA。",
+   "anchor": "In isogamy, which seems like a fairer system, the costs are shared equally by the two parents.",
+   "start": 1881,
+   "end": 1975
+  },
+  {
+   "fact": "合子体积是两亲贡献之和：V+V=2V，V+V/2=1.5，V/3+V/3=2V/3。",
+   "anchor": "The volume of a zygote is the sum of the contributions of the two parents.",
+   "start": 2973,
+   "end": 3047
+  },
+  {
+   "fact": "中等大小配子成功率最低，极大和极小配子成功率最高；大配子与小配子互相交配，就是我们说的卵和精子。",
+   "anchor": "So you can see that minimal success is achieved by middle-sized gametes, maximum success by both very large and very small gametes.",
+   "start": 6690,
+   "end": 6821
+  },
+  {
+   "fact": "PBS 推论：多细胞生物比单细胞更预期异配，因为合子体积要在许多细胞间分配，增大配子投资更划算。",
+   "anchor": "It follows from PBS that anisogamy is expected in multicellular organisms more than in unicellular ones.",
+   "start": 7222,
+   "end": 7326
+  },
+  {
+   "fact": "只要合子存活率随配子大小陡升，选择就驱动分化成许多小配子和少数大配子；团藻谱系（单细胞 Chlamydomonas 到多细胞 Volvox）验证了这一点。",
+   "anchor": "In summary, whenever zygote survival rises steeply enough with gamete size, selection drives a split into many small and few large gametes",
+   "start": 8091,
+   "end": 8229
+  },
+  {
+   "fact": "雌雄之分古老、深刻、普遍；雌雄同体不是中间态，而是两者兼有，只产精子或卵，不产中间大小配子。",
+   "anchor": "The male–female divide is ancient, deep and ubiquitous.",
+   "start": 8787,
+   "end": 8842
+  },
+  {
+   "fact": "经济不平等延伸到行为：更多照顾幼体的是母亲；更挑剔的是雌性；雄性争斗、主动求偶、炫耀颜色/歌声。",
+   "anchor": "If one parent is more likely than the other to spend time or resources on feeding and caring for the young, it is the mother.",
+   "start": 9409,
+   "end": 9534
+  },
+  {
+   "fact": "Clark & Hatfield 实验：48 名男性被女性邀约上床，实验 1 有 75% 答应，实验 2 有 69%；48 名女性被男性邀约，两次都是 0%。",
+   "anchor": "Of the fortyeight males invited to go to bed with females, 75 per cent answered yes in Experiment 1, 69 per cent in Experiment 2.",
+   "start": 12101,
+   "end": 12230
+  },
+  {
+   "fact": "从两个大小不等的细胞长出这么多戏剧，令人惊叹；一切都始于配子大小的经济漂移。",
+   "anchor": "It is a striking thought that so much drama should grow out of two unequally sized cells",
+   "start": 13041,
+   "end": 13129
+  }
+ ]
+}
