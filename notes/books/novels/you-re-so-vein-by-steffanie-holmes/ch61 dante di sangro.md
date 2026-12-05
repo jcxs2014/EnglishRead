@@ -30,7 +30,7 @@ modified: "2026-12-05"
 
 > **原句 3:** "The Nevermore Coven is piecing together my secrets."
 
-**中文理解**：Nevermore Coven 正在把我的秘密一块块拼起来。
+**中文理解**：Nevermore 女巫团正在做一件事：把我的秘密一块块拼起来。
 **关键词**：piecing together my secrets
 **为什么这样写**：这句是全章唯一一句承认被动的话。piecing together 把侦探工作写成像拼图：一块块凑，还没成图，但已经能看出轮廓。句子短，语气却第一次有点紧。
 **读者视角提示**：留意他没有慌：只是记下这一条，然后继续安排下一步。这种冷静比暴怒更让人不安。
@@ -63,7 +63,7 @@ modified: "2026-12-05"
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
 | victim | 受害者 | I SLINK AWAY TO THE edge of the crowd as they gather around my latest victim. |
-| scent | 气味；踪迹（keep off my scent 不让他们循迹） | But I have to keep them off my scent until then, even if that means sacrifice. |
+| scent | 气味；踪迹（不让他们循着我的气味追踪） | But I have to keep them off my scent until then, even if that means sacrifice. |
 
 ## 一句话总结
 

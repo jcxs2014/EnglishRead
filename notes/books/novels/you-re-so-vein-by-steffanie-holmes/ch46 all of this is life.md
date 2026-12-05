@@ -52,7 +52,7 @@ modified: "2026-12-05"
 > **原句 6:** "“You’re one of the most important people in the world to me. I never want you to feel like I don’t see you. From now on, I’m Team Komal, which means Team-Let-Komal-Decide-Her-Own-Path-Instead-Of-Bulldozing-Over-Her-For-My-Own-Needs.”"
 
 **中文理解**：「你是我在这世上最重要的人之一。我永远不想让你觉得我看不见你。从今往后，我是 Team Komal——也就是『让 Komal 自己决定她的路』队，而不是『为了我的需要把她推着走』队。」
-**关键词**：most important people in the world / I’m Team Komal / Let-Komal-Decide-Her-Own-Path
+**关键词**：most important people in the world / I’m Team Komal
 **为什么这样写**：这段道歉先用两句表白垫底（最重要的人、不想让你觉得我看不见你），再给出一个新队名。队名故意造得又长又拗口，把「不再替她做主」这件事说成一个笑话——也正因如此，才显得诚恳。
 **读者视角提示**：留意那串连字符里藏着的话：她承认过去是「为了我的需要」在推她。
 

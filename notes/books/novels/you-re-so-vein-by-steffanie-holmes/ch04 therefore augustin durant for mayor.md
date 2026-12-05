@@ -58,7 +58,7 @@ modified: "2026-12-05"
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
 | persuasive | 有说服力的、能说动人的 | But I’m certain they will, once the Sanctus vampires come visiting. I can be persuasive. |
-| Provided | 只要……就行；前提是（此处作连词，等于 providing that） | Provided the shopkeepers comply. |
+| Provided | 只要……就行；前提是（此处作连词，相当于「只要」） | Provided the shopkeepers comply. |
 | smearing | 抹得到处都是（smear 的现在分词） | Hannah scoops up more blue icing with her fingers, smearing it all over her favourite dress in the process. |
 | snuggles | 依偎、蜷着身子贴近（snuggle 的第三人称单数现在式） | She snuggles down against me and reaches up with cool fingers to touch my cheek. |
 | unhinged | 疯疯癫癫的、行事没谱的 | Of course, it was just Komal being her wild, unhinged self. |

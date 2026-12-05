@@ -77,7 +77,7 @@ modified: "2026-12-05"
 | airborne | 已离地升空的；在空中飞行的 | Of course, they crashed the helicopter into a tree within ten minutes of getting it airborne. |
 | infuriate | 激怒；惹恼 | I didn’t know it was possible for this man to infuriate me more. |
 | untimely | 过早的；来得不是时候的（met an untimely end 一命呜呼） | It smells like a unicorn with a sugar addiction met an untimely end. |
-| partakes | 参与；享用（partake 的第三人称单数，partake in） | He never partakes in the snacks that I bring to meetings. |
+| partakes | 参与；享用（partake 的第三人称单数，后接 in 表示参与） | He never partakes in the snacks that I bring to meetings. |
 
 ### ⭐ 常用
 
@@ -87,7 +87,7 @@ modified: "2026-12-05"
 | civic duty | 公民义务 | Komal Ahuja cannot refuse her civic duty. |
 | daylight hours | 白天的时间；日间时段 | The fact that I’ve never seen him attend any village event during the daylight hours. |
 | challenge | 挑战（此处指她出的难题） | They rush off to complete my challenge, buying me at least seventeen more minutes to vent with my friends. |
-| edge | 边缘（send someone over the edge 把人逼到情绪失控） | It’s the cold certainty in his voice that sends me over the edge. |
+| edge | 边缘（把人逼到情绪失控） | It’s the cold certainty in his voice that sends me over the edge. |
 | emotional journey | 情绪的起伏变化；心路历程 | His face collapses as he reads the emotional journey on my face. |
 
 ## 一句话总结
