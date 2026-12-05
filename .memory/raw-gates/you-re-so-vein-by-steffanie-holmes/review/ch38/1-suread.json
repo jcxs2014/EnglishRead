@@ -1,0 +1,54 @@
+{
+  "chapter": "ch38",
+  "text": "text/ch38_chapter_38_augustin.txt",
+  "facts": [
+    {
+      "fact": "开篇 Augustin 在棺材里辗转：Komal 已表明会为 Hannah 而战，但他仍必须赢下选举，因为若 Kael 知道 Hannah 的存在，他需要任何可用的筹码把 Kael 挡在她之外。",
+      "anchor": "I lie in my coffin, tossing and turning",
+      "start": 208,
+      "end": 247
+    },
+    {
+      "fact": "他陪 Hannah 逛她新开的「蜡烛商行」，又一起做 Sanctus 专属竞选海报；Hannah 想出标语「投票给 Augustin：唯一坦然承认自己是怪物的政客」，还问他为何不能和 Komal 一起当市长、好顺便告白。",
+      "anchor": "THE ONLY POLITICIAN TO FREELY ADMIT",
+      "start": 1131,
+      "end": 1166
+    },
+    {
+      "fact": "复印到一半没墨，Augustin 徒手把整台打印机从墙上扯下抱进城；到绿地才发现文具店仍挂着「投 Komal」海报，几乎全村店铺都贴 Komal 的竞选海报（多带 Alaric 的手笔），他第一次感到赢不了的徒劳。",
+      "anchor": "I rip the printer out of the wall",
+      "start": 1791,
+      "end": 1824
+    },
+    {
+      "fact": "他在酒馆露天座看见 Komal 与 Dante 十指相扣、仰头大笑，怒而把打印机砸在两人桌上；Dante 一口血喷在自己蓝丝绸衬衫前襟，还自嘲从「潇洒浪子」变成「犯罪现场风」。",
+      "anchor": "Dante spits a mouthful of blood down the front of his shirt",
+      "start": 4283,
+      "end": 4342
+    },
+    {
+      "fact": "他把 Komal 拉进教堂低声交代 Dante 底细：Dante 曾任 Dusk Court 高阶祭司，是审议他父母为 Isabelle 申请 Kiss 的长老之一，投反对票并以「星象不利」屡次拖延日期，最后他父母越过他拿到许可；Dante 与他父亲在祭司团中是政敌，父亲主张严控魔法、Dante 主张向所有吸血鬼开放。",
+      "anchor": "He was a high priest, one of the elders",
+      "start": 8289,
+      "end": 8328
+    },
+    {
+      "fact": "Augustin 承认少年时爱过 Dante：Dante 借书给他、陪他在伦敦的公园夜游听他讲花草，第一次指尖相触让他明白爱不是学术好奇；Dante 在他还是人类时不肯越界，说等待会让一切更甜。",
+      "anchor": "I cared for him, as more than a friend.",
+      "start": 10110,
+      "end": 10149
+    },
+    {
+      "fact": "他转述 Lilac 的话：Hannah 出生那夜 Lilac 偷进产房，见 Dante 从房中出来浑身是血，因此 Dante 当晚可能在场、也可能知道 Hannah 的秘密；同时他第一次怀疑「Dhampir 弑母」的旧说，若 Hannah 是无辜的呢。",
+      "anchor": "she saw Dante in their chambers",
+      "start": 13510,
+      "end": 13541
+    },
+    {
+      "fact": "Dora Meriwether 进教堂换主日鲜花，Komal 用「屋顶募款、暴露疗法」遮掩过去；Augustin 躲在长椅后离场，章末自问：若 Dora 没进来，Komal 原本要说出什么？",
+      "anchor": "What was Komal about to reveal?",
+      "start": 17121,
+      "end": 17152
+    }
+  ]
+}
