@@ -1,0 +1,54 @@
+{
+  "chapter": "ch35",
+  "text": "text/ch35_chapter_35_komal.txt",
+  "facts": [
+    {
+      "fact": "Mamma 短信说 Papa 仍疲倦，明天下午带他看专科医生；她要 Komal 代 Preeti 去男孩们的家长会，还催她安排米其林评审到 Papa 店里尝 pakoras。",
+      "anchor": "I’m taking Papa to the specialist tomorrow afternoon",
+      "start": 44,
+      "end": 96
+    },
+    {
+      "fact": "Komal 在假面舞会上想：在 Augustin 面前她是另一个 Komal，像回到那个她以为死在夜间任务里的旧自己。",
+      "anchor": "an old version of myself I thought bled out on a night mission",
+      "start": 2295,
+      "end": 2357
+    },
+    {
+      "fact": "Komal 当众质问 Conclave 的 Mora 做法「you’re talking about killing children」，主张 Dhampir 也有生存权，并反问他们可曾亲眼见过 Dhampir 的「恶行」。",
+      "anchor": "you’re talking about killing children",
+      "start": 7054,
+      "end": 7091
+    },
+    {
+      "fact": "Irene 施法冻住全场，宣布将查档案与 Alaric 的图书馆；若发现记录有偏差，就判 Komal 赢得对她的 challenge。",
+      "anchor": "I shall declare her to have passed my challenge",
+      "start": 10496,
+      "end": 10543
+    },
+    {
+      "fact": "Kael 临走盯着 Augustin 放话：若发现哪个 Upyr 私藏 Dhampir，他会把「它和它的饲养者」一起解决。",
+      "anchor": "I wouldn’t hesitate to put it – and its keeper",
+      "start": 11283,
+      "end": 11329
+    },
+    {
+      "fact": "Dante 在舞池告诉 Komal：di Sangro Siphon 的针若涂上吸血鬼血，也能抽取 Upyr 的血，用力过猛会留下圆形淤痕。",
+      "anchor": "a siphon would work on an Upyr as well as any human",
+      "start": 20476,
+      "end": 20527
+    },
+    {
+      "fact": "Augustin 把 Dante 扔过舞池砸上食物桌，吼「Don’t touch her again」，Komal 随即闪回并惊恐发作。",
+      "anchor": "Don’t touch her again",
+      "start": 21724,
+      "end": 21745
+    },
+    {
+      "fact": "coven 在角落拼合线索：凶手可能用 siphon 储血而非当场饮血，所以能隔数月作案；Maisie 提醒这意味凶手不一定是吸血鬼，甚至可能是人类。",
+      "anchor": "then it could be anyone. Even a human.",
+      "start": 30085,
+      "end": 30123
+    }
+  ]
+}
