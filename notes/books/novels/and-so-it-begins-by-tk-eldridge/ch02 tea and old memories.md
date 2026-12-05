@@ -19,28 +19,35 @@ modified: "2026-12-05"
 **中文理解**：战争让许多东西因配给而变得稀缺，乔于是慢慢品味早晨那杯茶。她坐在怀尔德医生公寓的壁龛里——这处卡莱尔宅邸是她大约 1918 年买下的，此前他们在杜克街的杜拉尼宅邸已经住不下了。
 **关键词**：rationing、savor、alcove、The Carlyle House、around 1918、Dulany House on Duke Street
 **为什么这样写**：开场不写战争大事，只写一杯茶和一处壁龛，把「稀缺」落到味觉上。第二句顺势交代地产沿革：1918 年购入、从杜拉尼宅邸搬出，组织的成长用住址的升级来度量，而不是用编制或人数。
-**读者视角提示**：注意「around 1918」这一模糊说法——叙述者对时间只肯给大约数。宅邸是组织的壳，后文它还会再搬一次，住址变化就是组织编年史。
+**读者视角提示**：注意「around 1918」这一模糊说法——叙述者对时间只肯给大约数；宅邸是组织的壳，连购入年份都只给大约数。
 
 > **原句 2:** "They didn’t bother with making the outside of the structure look polished and presentable, and they took care to make sure that while the outbuildings were structurally sound, they didn’t look very stable or secure. Appearances could dissuade even the most random social calls, and they took advantage of the worn presentation to add it to their arsenal of protections."
 
 **中文理解**：他们不费心把建筑外观弄得光鲜体面，还特意确保附属建筑虽然结构牢固，看上去却不怎么稳当、不怎么安全。外表能劝退哪怕最随意的串门，他们干脆利用这副破败相，把它算进防护手段里。
 **关键词**：outside、polished and presentable、structurally sound、look very stable or secure、Appearances、arsenal of protections
 **为什么这样写**：这段把「伪装」写成防御工事：不是藏起来，而是主动经营一副不值得闯的样子。两个「看似」形成反差——结构牢固 vs 看上去不稳，功能完好 vs 外观破败；破败本身成了武器。
-**读者视角提示**：这是全章的题眼：卡莱尔宅邸是一座「成功的海市蜃楼」。后文你看到旧医院、谷仓、兵营，都该按这个逻辑读——外表越糟，里面越有用。
+**读者视角提示**：这是全章的题眼：「worn presentation」不是疏忽，而是被主动加进「arsenal of protections」的一件武器——外表越糟，里面越安全。
 
-> **原句 3:** "“I was sixteen and near death when I was turned. I wasn’t given a choice, and he kept me with him until I was ready to be on my own. But it was not a pleasant transition and most definitely was not the kind of situation a young girl should be in.”"
+> **原句 3:** "One man, a client of Stabler’s apothecary business, was a Mr. Josiah Weems. He somehow found his way to their suite of rooms and walked in on Jo feeding on Edison."
+
+**中文理解**：其中一个是斯塔布勒药铺的顾客，乔赛亚·威姆斯先生。他不知怎么摸到了他们的套房，撞见乔正在吸爱迪生的血。
+**关键词**：Stabler’s apothecary business、Mr. Josiah Weems、suite of rooms、walked in、feeding on Edison
+**为什么这样写**：一次安全事故被写成「不知怎么」的误闯：没有守卫、没有预警，只有一个名字和一间被走错的套房。句子越平，漏洞越明显——当时的住处几乎不设防。
+**读者视角提示**：这一块补上了伪装的反面：外表能挡住随意的目光，却挡不住一个已经走进门的人。注意「Stabler’s apothecary business」——他们的旧住处与斯塔布勒的药铺有关，访客本就混杂。
+
+> **原句 4:** "“I was sixteen and near death when I was turned. I wasn’t given a choice, and he kept me with him until I was ready to be on my own. But it was not a pleasant transition and most definitely was not the kind of situation a young girl should be in.”"
 
 **中文理解**：「我被转化时十六岁，已经濒死。没有人给我选择，他把我留在他身边，直到我能独立为止。但那不是一次愉快的过渡，更绝不是一个年轻女孩该待的处境。」
 **关键词**：sixteen、near death、wasn’t given a choice、kept me with him、not a pleasant transition、a young girl
 **为什么这样写**：三个短句各管一件事：年龄与濒死、没有选择、被留在身边；最后一句才落下判断——「不该是一个年轻女孩待的处境」。陈述顺序像证词，先事实后评价，评价用双重否定加重语气。
 **读者视角提示**：这段话与 ch03 的闪回直接对接：十六岁、濒死、没有选择，三个要素会在 1803 年的纽约逐一兑现。注意她说的是「他把我留在身边」，不是「他救了我」。
 
-> **原句 4:** "Tonight, she couldn’t keep her focus on the book in her hands, and she had no interest in her violin. The memories came rolling through like a tidal wave and she closed her eyes and let them wash over her."
+> **原句 5:** "Tonight, she couldn’t keep her focus on the book in her hands, and she had no interest in her violin. The memories came rolling through like a tidal wave and she closed her eyes and let them wash over her."
 
 **中文理解**：今晚，她无法把注意力留在手里的书上，也对小提琴提不起兴趣。记忆像潮水一样涌来，她闭上眼睛，任它们冲刷自己。
 **关键词**：couldn’t keep her focus、the book in her hands、her violin、rolling through like a tidal wave、wash over her
 **为什么这样写**：用两个否定（看不进书、不想拉琴）先把日常出口逐一关掉，再放记忆进来。「tidal wave」不是随便的比喻：水既能淹没也能退去，为 ch03 的回忆体叙事定了调——她不是主动回忆，是被动承受。
-**读者视角提示**：章末那句「有时必须记住，才能忘记」是她对自己的解释。记住这个姿势：闭眼、任潮水冲刷——ch03 整章就是这场潮水。
+**读者视角提示**：记住这个姿势：闭眼、任潮水冲刷——她是被动承受，不是主动回忆；这份被动正是 ch03 整章回忆的入口。
 
 ## 本章词汇
 

@@ -1,0 +1,55 @@
+{
+ "book": "and-so-it-begins-by-tk-eldridge",
+ "chapter": "ch02",
+ "text": "notes/books/novels/and-so-it-begins-by-tk-eldridge/text/ch02_chapter_2.txt",
+ "facts": [
+  {
+   "fact": "日期：1943年，故事发生在弗吉尼亚州的亚历山大里亚（Alexandria, VA）。",
+   "anchor": "Alexandria, VA 1943",
+   "start": 39,
+   "end": 58
+  },
+  {
+   "fact": "日期：Jo 与 Dr. Wilder、Edison 一行早在 1908 年就落脚亚历山大里亚，在 Duke Street 的房子里租下房间。",
+   "anchor": "first settled in Alexandria, in 1908",
+   "start": 3129,
+   "end": 3165
+  },
+  {
+   "fact": "数字：Jo 约在 1918 年买下 The Carlyle House 中 Dr. Wilder 的公寓，此前他们在 Dulany House 的住处已不够用。",
+   "anchor": "purchased around 1918",
+   "start": 251,
+   "end": 272
+  },
+  {
+   "fact": "关系：Stabler 的客户 Josiah Weems 摸到他们的套房，撞见 Jo 正在吸 Edison 的血。",
+   "anchor": "walked in on Jo feeding on Edison",
+   "start": 3582,
+   "end": 3615
+  },
+  {
+   "fact": "数字：Jo 花了整整二十分钟对 Weems 施展“魅力”，让他忘掉看到的事。",
+   "anchor": "a solid twenty minutes",
+   "start": 3885,
+   "end": 3907
+  },
+  {
+   "fact": "数字：Jo 被转变成吸血鬼时十六岁、濒临死亡，且没有被告知选择。",
+   "anchor": "I was sixteen and near death when I was turned",
+   "start": 6526,
+   "end": 6572
+  },
+  {
+   "fact": "关系：Anne 被转变时年纪比 Jo 大，但成为吸血鬼的时间比 Jo 少约五十年。",
+   "anchor": "about fifty years less than Jo",
+   "start": 6268,
+   "end": 6298
+  },
+  {
+   "fact": "数字：Moe Berg 已当间谍十二年或更久，如今是 OSS 的正式成员。",
+   "anchor": "a spy for the past twelve years or more",
+   "start": 2131,
+   "end": 2170
+  }
+ ]
+}
