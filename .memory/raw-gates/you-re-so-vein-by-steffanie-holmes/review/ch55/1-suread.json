@@ -1,0 +1,54 @@
+{
+  "chapter": "ch55",
+  "text": "text/ch55_chapter_55_augustin.txt",
+  "facts": [
+    {
+      "fact": "Hierophant（大祭司）喝令众人退后，称 Hannah 危险；Augustin 看出他眼里是学术好奇，判断祭司们会先解剖研究她、再抽血施法、把骨头串起来当护身符。",
+      "anchor": "his gold diadem glinting in the moonlight",
+      "start": 82,
+      "end": 123
+    },
+    {
+      "fact": "Augustin 上前宣称 Hannah 是他的女儿，Dante 插话称严格来说是他的女儿，被 Hierophant 喝止。",
+      "anchor": "“I know exactly what she is.” I step forward",
+      "start": 1482,
+      "end": 1526
+    },
+    {
+      "fact": "Komal 抓起狮鹫雕像的一条腿猛砸祭坛，碎石堵住沟槽、Hannah 的血不再流，仪式被中断；Komal 只对暴怒的 Hierophant 说‘手滑’。",
+      "anchor": "She’s got the leg of a gryphon statue in her hands",
+      "start": 1938,
+      "end": 1988
+    },
+    {
+      "fact": "Komal 当众用碎石割开手臂，以血试探 Hannah 能否自控；Hannah 转头埋进她肩头哭泣、全身发抖，但终究没有咬。",
+      "anchor": "My daughter turns her head away. She sobs into Komal’s shoulder",
+      "start": 5162,
+      "end": 5225
+    },
+    {
+      "fact": "Dante 作证：John 与 Dulcina 被杀后他在场，看见 Kael Morrigan 提着血剑离开，Hannah 在摇篮里毫发无伤、被 John 的幻术藏住；Hierophant 以杖尖水晶施真话魔法，确认他们说的是真话。",
+      "anchor": "I saw Kael Morrigan leave with his bloody sword",
+      "start": 7901,
+      "end": 7948
+    },
+    {
+      "fact": "Hierophant 宣布将商议、破晓前给答复；Hannah 须被锁在接待室等候（房间是舒适的大藏书室），Etta 另转交 Irene 的密封信。",
+      "anchor": "The priests require Hannah to remain under lock and key while they deliberate",
+      "start": 9247,
+      "end": 9324
+    },
+    {
+      "fact": "Augustin 带 Komal 走进亡母 Dulcina 荒废的花园，在毒花园玻璃暖房的锁抽屉里取出母亲留下的皮革笔记（药用植物与血魔法笔记）。",
+      "anchor": "Inside is a small notebook, bound in discoloured leather",
+      "start": 19370,
+      "end": 19426
+    },
+    {
+      "fact": "章末：Komal 收回自己说的‘我们’，明确告诉 Augustin 两人再也不可能、她已放下——Augustin 却因她那句话重新生出希望。",
+      "anchor": "I’m not pining for you, Durant. I’ve moved on.",
+      "start": 20434,
+      "end": 20480
+    }
+  ]
+}
