@@ -68,7 +68,7 @@ modified: "2026-12-05"
 
 **中文理解**：外群唯一必要的资格是：它不属于研究中的群，并且与这个群共享一个更早的祖先。外群“远”到什么程度并不重要——不过研究猿类时，选一个比蜗牛更近的亲属通常更有用。
 
-**关键词**：essential qualification / outgroup / not a member / shares an earlier ancestor / how far “out” / closer relative than a snail
+**关键词**：essential qualification / outgroup / not a member / shares with them an earlier ancestor / how far “out” / closer relative than a snail
 
 **为什么这样写**：作者把外群与姐妹群分开：姐妹群是精确的亲缘位置，外群只是“随便挑一个远亲做比较”。蜗牛的例子带一点幽默，说明外群可以很远，但太远就没有信息量；这个区分让后文的染色体比较方法更容易理解。
 
