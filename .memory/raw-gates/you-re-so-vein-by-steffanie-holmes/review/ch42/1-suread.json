@@ -1,0 +1,54 @@
+{
+  "chapter": "ch42",
+  "text": "text/ch42_chapter_42_komal.txt",
+  "facts": [
+    {
+      "fact": "科玛尔（Komal）主动提出送吸血鬼奥古斯丁（Augustin）和他十岁的达姆菲尔女儿汉娜（Hannah）回小屋；她一手牵着汉娜，另一手攥着朵拉（Dora）为她做的护身符袋，感觉今夜两人之间有什么变了。",
+      "anchor": "I offer to walk Augustin and Hannah back to their cottage.",
+      "start": 67,
+      "end": 125
+    },
+    {
+      "fact": "在刻字信箱前，汉娜拥抱科玛尔，说这是她最开心的一晚并感谢让她上菜；奥古斯丁把雷金纳德（Reginald）给的零食盒交给汉娜，让她先进屋，说自己想单独和科玛尔谈谈。",
+      "anchor": "I’d like to speak to Komal alone.",
+      "start": 1945,
+      "end": 1978
+    },
+    {
+      "fact": "汉娜进屋后，奥古斯丁第一次直呼“科玛尔”并邀她散步，她答应了；他检查完防护藤蔓，拿出两个保温杯，给她热印度奶茶，自己那杯掺血，说他因为喜欢闻她喝茶的味道才养成喝茶习惯。",
+      "anchor": "I enjoy the scent when you drink it, so I took up the habit.",
+      "start": 3010,
+      "end": 3070
+    },
+    {
+      "fact": "奥古斯丁咬破手掌，把血滴在曾送给科玛尔的那株“丑仙人掌”上，花苞在月光下绽出深红花朵；科玛尔由此认出他就是每晚给医院送花、在坑洼里种花、并为她父亲帕帕（Papa）种下红花的“大猩猩园丁”（Gorilla Gardener），他说主要是想看她笑。",
+      "anchor": "The Gorilla Gardener. It’s you.",
+      "start": 5366,
+      "end": 5397
+    },
+    {
+      "fact": "奥古斯丁讲述自己离开暮光法庭（Dusk Court）后，亲手在林中建起这座小屋：他用吊带把幼年汉娜绑在树上，让她看着房子一点点长出来，后来她帮忙铺路、打理花园；他只想远离宫廷规则并守住汉娜。",
+      "anchor": "I built this place with my own hands.",
+      "start": 7251,
+      "end": 7288
+    },
+    {
+      "fact": "科玛尔向奥古斯丁坦白，自从回家后她害怕自己正在被家人占用的巨大空间吞没、失去自我，并说自己从未对任何人承认过这一点；奥古斯丁没有追问，让黑暗吞下她的坦白。",
+      "anchor": "I’m afraid I’m starting to lose myself in the huge space my family takes up.",
+      "start": 9873,
+      "end": 9949
+    },
+    {
+      "fact": "奥古斯丁承认自己害怕：只要法律不改，知道汉娜身世的科玛尔就永远有危险，而凯尔（Kael）可能已经察觉；他说自己既保护不了汉娜也保护不了科玛尔，却仍想把她抱到膝上亲吻。",
+      "anchor": "I’m terrified that I can’t protect her and I can’t protect you",
+      "start": 15347,
+      "end": 15409
+    },
+    {
+      "fact": "奥古斯丁低声说了句脏话，在魔法林间空地吻了科玛尔，两人几乎越界；他最终停下，给出三个理由——需要恢复、要赶在汉娜来找之前回去、以及他为两人做了许多周密计划，不愿一夜用尽，随后牵手在月光下返程。",
+      "anchor": "I have made many careful, considered plans for the two of us together.",
+      "start": 21703,
+      "end": 21773
+    }
+  ]
+}
