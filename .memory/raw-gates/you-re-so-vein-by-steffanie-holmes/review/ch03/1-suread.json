@@ -1,0 +1,42 @@
+{
+  "chapter": "ch03",
+  "text": "text/ch03_chapter_3_the_killer.txt",
+  "facts": [
+    {
+      "fact": "凶手在暗处看着 Komal 愤然离开 Augustin，自称与 Komal 很像，认为 Augustin 从未预料到她，也不会预料到自己。",
+      "anchor": "I WATCH FROM THE SHADOWS as Komal stalks away from Augustin",
+      "start": 44,
+      "end": 103
+    },
+    {
+      "fact": "凶手来 Argleton 就是为了追杀 Augustin Durant，曾向 Ordo Exsecrati 举报他的“堕落”，但对方毫无行动。",
+      "anchor": "He’s the reason I came to Argleton",
+      "start": 318,
+      "end": 352
+    },
+    {
+      "fact": "吸干吸血鬼 Alyra 之后，凶手确认了自己的能力，认为动手的时机已到。",
+      "anchor": "After draining Alyra, I now know what I’m capable of.",
+      "start": 604,
+      "end": 657
+    },
+    {
+      "fact": "凶手计划用这场选举分散 Nevermore 读书会的注意力，同时一直在试验吸血鬼血液的魔法特性、延续自己被剥夺的家族传承。",
+      "anchor": "this election could be the perfect thing to distract the Nevermore Coven",
+      "start": 846,
+      "end": 918
+    },
+    {
+      "fact": "凶手打算制造一起高调吸血鬼谋杀：让身为 Gideon Blake 朋友的吸血鬼市长死于同族之手，使吸血鬼世界陷入混乱，再混入其中逐个猎杀。",
+      "anchor": "friend of Gideon Blake, spilled by one of his own",
+      "start": 1547,
+      "end": 1596
+    },
+    {
+      "fact": "凶手断言“Komal will win.”，并说自己会确保这一点。",
+      "anchor": "Komal will win.",
+      "start": 1871,
+      "end": 1886
+    }
+  ]
+}
