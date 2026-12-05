@@ -1,0 +1,55 @@
+{
+ "book": "42-tales-from-life-by-richard-dawkins",
+ "chapter": "ch35",
+ "text": "notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/text/ch35_34_the_orchid_s_tale.txt",
+ "facts": [
+  {
+   "fact": "单株黑麦的根系（含菌根）表面积被算出为 400 平方米，超过一个网球场，这就是植物不能拔根走路的原因",
+   "anchor": "has been calculated as 400 square metres, or more than a tennis court",
+   "start": 942,
+   "end": 1011
+  },
+  {
+   "fact": "食肉者追食草者、猎物又跑得更快的军备竞赛，顶点是时速 70 英里的猎豹与速度相近的羚羊",
+   "anchor": "culminating in cheetahs with a top speed of 70 mph",
+   "start": 2903,
+   "end": 2953
+  },
+  {
+   "fact": "作者回答“植物为何不演化无人机技术”：昆虫、鸟、蝙蝠早已把带翅膀与导航系统的“无人机”做出来，植物只需征用",
+   "anchor": "Insects, birds and bats had all got there first.",
+   "start": 6578,
+   "end": 6626
+  },
+  {
+   "fact": "约三分之一的兰花物种被认为是欺骗者，且已知欺骗植物中很大一部分是兰花",
+   "anchor": "Roughly a third of orchid species are thought to be deceivers",
+   "start": 13398,
+   "end": 13459
+  },
+  {
+   "fact": "雄性姬蜂访问澳洲 Cryptostylis 属兰花时被观察到射精，作者推测那超常刺激来自气味",
+   "anchor": "Male ichneumon wasps visiting Australian orchids of the genus Cryptostylis",
+   "start": 15238,
+   "end": 15312
+  },
+  {
+   "fact": "Karremans 2023 年的书推翻旧说：Brassia 确实由猎蛛蜂传粉，但蜂不刺花，而是去找花里根本没有的花蜜",
+   "anchor": "According to Adam Karremans, in his 2023 book",
+   "start": 18441,
+   "end": 18486
+  },
+  {
+   "fact": "达尔文把同一只小蜂放回拖鞋兰唇瓣，重复五次，每次它都从同一个小孔爬出且沾满花粉",
+   "anchor": "I repeated the operation five times, always with the same result.",
+   "start": 23638,
+   "end": 23703
+  },
+  {
+   "fact": "达尔文 1882 年去世；1903 年那种长舌蛾终于在马达加斯加被发现，亚种名 praedicta 即“被预言者”",
+   "anchor": "Darwin died in 1882. In 1903 the moth was finally discovered in Madagascar",
+   "start": 28646,
+   "end": 28720
+  }
+ ]
+}
