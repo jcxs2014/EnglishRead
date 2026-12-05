@@ -1,0 +1,79 @@
+{
+ "book": "42-tales-from-life-by-richard-dawkins",
+ "chapter": "ch24",
+ "text": "notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/text/ch24_23_the_slime_mould_s_tale.txt",
+ "facts": [
+  {
+   "fact": "“黏菌”是个大杂烩，把演化来源不同、却趋同到相似生活方式的生物收在一起。",
+   "anchor": "The name “slime mould” is a catch-all, uniting heterogeneous creatures of different evolutionary provenance that have converged on a similar, very remarkable, way of life.",
+   "start": 208,
+   "end": 379
+  },
+  {
+   "fact": "两类黏菌：细胞黏菌（网柱黏菌）能形成真正多细胞体；无细胞/合胞黏菌（黏菌纲）形成大多核体。",
+   "anchor": "The two kinds are the cellular slime moulds (dictyostelids), which are capable of forming truly multicellular bodies, and the acellular, or “syncytial”, slime moulds (myxomycetes), which form large multinucleate bodies.",
+   "start": 1111,
+   "end": 1330
+  },
+  {
+   "fact": "饥饿时单个变形虫分泌 cAMP，像模因/绯闻一样向外扩散，吸引其他变形虫聚成“蛞蝓”体。",
+   "anchor": "An individual amoeba secretes an attractive chemical, usually cyclic adenosine monophosphate (cAMP), which diffuses outwards like a popular meme or a juicy rumour.",
+   "start": 1987,
+   "end": 2150
+  },
+  {
+   "fact": "无细胞黏菌不形成蛞蝓体：细胞核反复分裂而子核之间不形成细胞膜，形成合胞体。",
+   "anchor": "Instead, under the right circumstances, the nucleus of an amoeba repeatedly divides, without cell membranes forming between the daughter nuclei.",
+   "start": 3486,
+   "end": 3630
+  },
+  {
+   "fact": "结果形成巨大的合胞体——铺展的多核黏液垫，叫原质团（plasmodium）。",
+   "anchor": "This results in a gigantic “syncytium”: a kind of spreading mat of multinucleate slime called a “plasmodium”.",
+   "start": 3631,
+   "end": 3740
+  },
+  {
+   "fact": "原质团比单个小变形虫快得多，记录速度 1–5 厘米/小时。",
+   "anchor": "It advances much faster than a single small amoeba. Speeds of between 1 and 5 centimetres per hour have been recorded.",
+   "start": 4855,
+   "end": 4973
+  },
+  {
+   "fact": "迷宫实验：原质团找到食物，也探索死胡同，最后放弃死胡同、集中主干道。",
+   "anchor": "In mazes, for example.",
+   "start": 7506,
+   "end": 7528
+  },
+  {
+   "fact": "黏菌到处留下黏液，第二条规则压过第一条：“避开走过的区域——黏液痕迹就是标记。”",
+   "anchor": "Everywhere they go, they leave slime, and they have a second rule that overrides the first: “Avoid areas where you’ve already been, which are identified by the slime trail.”",
+   "start": 9375,
+   "end": 9548
+  },
+  {
+   "fact": "实验者把琼脂涂满黏液，结果黏菌花更长时间才逃出 U 形陷阱。",
+   "anchor": "The experimenters smothered the agar with slime. The result was that the slime moulds took longer to escape the trap.",
+   "start": 9722,
+   "end": 9839
+  },
+  {
+   "fact": "研究者以东京为中心、在 36 个卫星城镇放食物；黏菌长出的网络后来与人类规划的铁轨网相似。",
+   "anchor": "Researchers took a map, with Tokyo in the centre, and put a blob of food on each of the thirty-six satellite towns.",
+   "start": 10277,
+   "end": 10392
+  },
+  {
+   "fact": "旅行商问题：12 个城市约有 2000 万条可能路线；黏菌似乎能避开组合爆炸，找到高效路线。",
+   "anchor": "With twelve cities the number of alternative routes is about 20 million.",
+   "start": 11528,
+   "end": 11600
+  },
+  {
+   "fact": "最富想象力的科幻作家，能想出比一条缓慢流动、爬行、扩张、脉动的黏液之河更外星的外星生物吗？",
+   "anchor": "Yet could even the most inventive science-fiction author dream up an alien more alien than a slow-flowing, creeping, expanding, pulsating river of slime?",
+   "start": 12845,
+   "end": 12998
+  }
+ ]
+}
