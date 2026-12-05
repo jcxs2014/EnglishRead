@@ -1,0 +1,55 @@
+{
+ "book": "and-so-it-begins-by-tk-eldridge",
+ "chapter": "ch04",
+ "text": "notes/books/novels/and-so-it-begins-by-tk-eldridge/text/ch04_chapter_4.txt",
+ "facts": [
+  {
+   "fact": "数字：乔（Jo）实际年龄一百八十五岁，外貌却像三十多岁。",
+   "anchor": "one hundred and eighty-five years of age",
+   "start": 213,
+   "end": 253
+  },
+  {
+   "fact": "数字：Dr. Theophilus Wilder 死于一百八十二岁。",
+   "anchor": "one hundred and eighty-two",
+   "start": 475,
+   "end": 501
+  },
+  {
+   "fact": "关系：Dr. Theophilus Wilder 立乔（Jo）为继承人，乔由此继承他留下的事业与生活。",
+   "anchor": "making her his heir",
+   "start": 2004,
+   "end": 2023
+  },
+  {
+   "fact": "关系：Lisa 是乔的现任助理，出身猎人（hunter）家庭，负责安排乔的生活。",
+   "anchor": "Her latest assistant, Lisa",
+   "start": 1508,
+   "end": 1534
+  },
+  {
+   "fact": "关系：General Daley 带来一名情报官 Blake Steele 参加与 Network 的会面。",
+   "anchor": "I’ve brought one of our intelligence officers, Blake Steele, with me",
+   "start": 3985,
+   "end": 4053
+  },
+  {
+   "fact": "动作：乔在会上一一报出董事会六人姓名：右侧 Sandra Boscombe、Aisha Lincoln、Joseph Mendelssohn，左侧 Katherine Winthrop、Magnus Volkov、Simon Dershowitz。",
+   "anchor": "we have Sandra Boscombe, Aisha Lincoln, and Joseph Mendelssohn.",
+   "start": 4193,
+   "end": 4256
+  },
+  {
+   "fact": "数字：董事会成员 Sandra Boscombe 身高约五英尺一，是最早与乔一起建立 Network 的人。",
+   "anchor": "Petite at about five foot one",
+   "start": 8533,
+   "end": 8562
+  },
+  {
+   "fact": "日期：2001 年 9 月 11 日上午 8:46（东部时间）第一架飞机撞入世贸中心，Network 随即决定与美国各机构合作。",
+   "anchor": "September 11, 2001 at 8:46am Eastern Time",
+   "start": 9308,
+   "end": 9349
+  }
+ ]
+}
