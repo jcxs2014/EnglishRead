@@ -1,0 +1,61 @@
+{
+ "book": "42-tales-from-life-by-richard-dawkins",
+ "chapter": "ch36",
+ "text": "notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/text/ch36_35_the_tortoise_s_tale.txt",
+ "facts": [
+  {
+   "fact": "丁尼生“自然，红牙红爪”这句名诗早于《物种起源》九年，却很适合概括达尔文主义。",
+   "anchor": "Tennyson’s famous phrase, “Nature red in tooth and claw”, would make a good summing up of Darwinism, although the poem where it appears, In Memoriam AHH, actually predated Origin of Species by nine years.",
+   "start": 70,
+   "end": 274
+  },
+  {
+   "fact": "作者引俗语：如果蚊子没弄死你，鳄鱼也会；不被寄生虫阴死，就可能被捕食者暴力杀死。",
+   "anchor": "“If the skeeters don’t get you, then the gators will.”",
+   "start": 647,
+   "end": 701
+  },
+  {
+   "fact": "避免被吃的四种主要策略：反击（水牛）、伪装（柳雷鸟）、逃跑（野兔）、装甲防御（刺猬/龟）。",
+   "anchor": "Four main types come to mind: fighting back (the buffalo strategy), camouflage (willow ptarmigan), running away (hare) and armoured defence – the hedgehog or tortoise strategy.",
+   "start": 1438,
+   "end": 1614
+  },
+  {
+   "fact": "要点是：你不可能两样都擅长；自然选择偏爱把其中一样做到极好、完全放弃另一样的个体。",
+   "anchor": "The main point is that you can’t excel at both, so natural selection favours individuals who do one of the two really well, making no attempt at the other one.",
+   "start": 2049,
+   "end": 2208
+  },
+  {
+   "fact": "长出一层原始龟壳的突变野兔，会被跑得更快（因为没有壳拖累）的对手淘汰。",
+   "anchor": "A mutant hare, who grew the initial rudiments of a defensive shield like a tortoise shell, would be outcompeted by rival hares running that little bit faster",
+   "start": 2457,
+   "end": 2614
+  },
+  {
+   "fact": "伪装与奔跑可以并存，因为快肌与极佳的隐蔽毛色在物理上不冲突。",
+   "anchor": "This works because there’s no physical incompatibility between fast muscles and a superbly cryptic pelage.",
+   "start": 3286,
+   "end": 3392
+  },
+  {
+   "fact": "存在一个精细的“起飞距离”，在暴露太晚与太早之间取最优。",
+   "anchor": "There’s a finely judged “flight-initiation distance”, an optimum between breaking cover too late and too soon.",
+   "start": 3873,
+   "end": 3983
+  },
+  {
+   "fact": "跳羚（springbok）的“stotting/pronking”（南非语“炫耀”）可垂直跳到约 2 米高。",
+   "anchor": "Stotting (or “pronking” from the Afrikaans for “showing off”) is the spectacular vertical leaping up to about 2 metres high, performed by springboks in southern Africa",
+   "start": 4260,
+   "end": 4427
+  },
+  {
+   "fact": "本章总教训：猎物与其说在跟捕食者竞争，不如说在跟同类竞争“不被吃”的特权。",
+   "anchor": "The general lesson of this Tale is that prey animals may be competing not so much against the predator as against rivals for the privilege of not being eaten.",
+   "start": 5421,
+   "end": 5579
+  }
+ ]
+}
