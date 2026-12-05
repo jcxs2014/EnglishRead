@@ -131,7 +131,7 @@ modified: "2026-12-05"
 | shackles | 镣铐 | Shackles reclaimed Finn’s wrists before he was locked in the adjoining cell. |
 | syringe | 注射器 | Lashes fluttering open, she spied a large syringe. |
 | burn | 烧伤、灼伤 | The burns on her arm, neck, and chest smarted. |
-| cot | 行军床、小床 | She immediately sank onto her cot, shoulders sagging. |
+| cot | 行军床、小床 | He immediately sank onto his cot, shoulders sagging. |
 | cell | 牢房 | When the oversized oaf shoved her into the cell, Cyra felt his hesitation. |
 
 ## 一句话总结

@@ -125,7 +125,7 @@ modified: "2026-12-05"
 | rowboat | 小划艇 | I possess a small rowboat, but unless you know where you’re going, I really do not advise a swamp adventure. |
 | whiskey | 威士忌 | “Vinmore rye whiskey.” He released a luxurious exhale. |
 | decanters | 醒酒器、玻璃酒瓶 | Atop the silver tray sat a set of gleaming crystal decanters. |
-| tapestry | 挂毯 | Candles and lanterns lit the entry hall, illuminating lavish wall decor complete with a blend of pastoral tapestries, antlers of various animals, and guns—lots and lots of guns. |
+| tapestries | 挂毯（复数） | Candles and lanterns lit the entry hall, illuminating lavish wall decor complete with a blend of pastoral tapestries, antlers of various animals, and guns—lots and lots of guns. |
 
 ## 一句话总结
 十年前的真相在货运车厢里被说完：王后逼他分手，哥哥被以叛国罪抓走，他只有两个月——Cyra 的恨终于有了形状；而沼泽尽头的 Royce 城堡里，主人用威士忌和礼貌接待她，把 Finn 送进「下面」，并宣布要在竞选宴会上把她当作与 Castoria 修好的第一座桥。

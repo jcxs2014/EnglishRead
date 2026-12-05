@@ -54,7 +54,7 @@ modified: "2026-12-05"
 **中文理解**：尽管 Mahano 总统明确表示「生为 Syphon 不是罪」，但根据《克洛维亚联合省宪章》，持有和使用施法水晶是违法的。然而，Syphon 会在这里出生——在 Cyra 看来，这是这个新国家尚未真正面对的现实。
 **关键词**：not a crime、possession and use、Charter、yet to truly face
 **为什么这样写**：这一段是本书政治设定的核心：法律把「身份」和「器具」分开——天生的能力无罪，拿着水晶有罪。这个区分既是保护（她可以活着）也是陷阱（她只要用一次就犯法）。"a reality this new nation had yet to truly face" 是叙述者的判词，语气冷静，却预告了后面所有冲突：一个建在「平等」口号上的国家，正在制造自己的地下人群。
-**读者视角提示**：记住这条法律的漏洞：她安全的唯一办法是永远不用魔法。这也解释了为什么她四年没碰水晶——不是不想，是不能。
+**读者视角提示**：记住这条法律的漏洞：她安全的唯一办法是永远不用魔法。这也解释了她为什么把水晶藏得那么深——不是不想用，是不能用。
 
 > **原句 7:** "“Syphon magic is a virus,” Captain Roderick said as if stating a well-known fact. “It turns normal humans into unnatural monsters. We beat those bastards in the war, but the disease lingers.”"
 

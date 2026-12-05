@@ -40,7 +40,7 @@ modified: "2026-12-05"
 **中文理解**：枪声意味着两件事。第一：卡斯蒂利亚确实输掉了这场仗。第二：如果她再不把自己这条倒霉的屁股从这片注定完蛋的荒原上拖走，她很快就会加入他们的行列。
 **关键词**：Firearms、definitely lost、wasteland、join their ranks
 **为什么这样写**：用编号清单写恐惧——"One:... Two:..." 是士兵的思维格式，把「敌人在开枪」翻译成两条可执行的情报。"sorry butt" 让语气突然口语化，是 Cyra 的自我解嘲；"join their ranks" 是双关，ranks 既是军阶队列，也是死者的队伍。全章第一次出现「战争输了」的判断，不是在战场上喊出来的，而是在心里用清单列出来的。
-**读者视角提示**：这里是全书政治背景的唯一直接交代：卡斯蒂利亚对克洛维亚殖民地作战，且已经输了。注意她说「输」时没有愤怒，只有计算——这也是她后面能活下来的原因。
+**读者视角提示**：这里是全书政治背景最早的一次直接交代：卡斯蒂利亚对克洛维亚殖民地作战，且已经输了。注意她说「输」时没有愤怒，只有计算——这也是她后面能活下来的原因。
 
 > **原句 5:** "The obnoxiously handsome prick had the audacity to smile just before he fired at point-blank range. The wound in her side a fuck you, signed Adonis North. The fiend’s second shot had killed Dag, who had jumped into the bullet’s path, saving her life before the smoky chaos of the battle swept them away on its tide."
 

@@ -115,7 +115,7 @@ modified: "2026-12-05"
 | hackles | （动物）颈背毛；raise hackles 发怒 | Her amusement died, however, when she felt her hackles rise, sensing a glare. |
 | exuberant | 兴高采烈的 | The other side erupted into exuberant yells as water spilled over the brim of Akira’s jug, winning the game for their side. |
 | presiding | 主持、居高临下地看着 | She flicked a venomous glance at Aurelia, now presiding over Pippin—the boy on his hands and knees, digging with the spade. |
-| sulky | 闷闷不乐的 | “Well, that was disappointing, but at least the game was fun,” Aurelia said as they sulkily marched to their next practical class of the day. |
+| sulkily | 闷闷不乐地 | “Well, that was disappointing, but at least the game was fun,” Aurelia said as they sulkily marched to their next practical class of the day. |
 | pontificate | 高谈阔论、说教 | And, yes, inevitably we will grow up and forget everything, and our elders will pontificate on how we should have paid more attention in our wasted youth. |
 
 ### ⭐ 常用

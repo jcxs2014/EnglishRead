@@ -45,7 +45,7 @@ modified: "2026-12-05"
 > **原句 5:** "The still inebriated patron lifted his head, attempting a swig of the caramel-brown liquid. The bottle’s nose missed his mouth, whiskey leaking down the sides of his face. “Oops,” he muttered before actually turning his head and lapping up the spilled liquid like a dog."
 
 **中文理解**：这位还没醒酒的客人抬起头，想就着瓶子喝一口焦糖色的液体。瓶口没对准嘴，威士忌顺着他的脸侧流下来。「哎呀，」他嘟囔了一句，然后真的转过头，像狗一样去舔洒出来的酒。
-**关键词**：still inebriated、missing his mouth、leaking down the sides、lapping up、like a dog
+**关键词**：still inebriated、missed his mouth、leaking down the sides、lapping up、like a dog
 **为什么这样写**：三个动作一个比一个低：抬头（人）→ 瓶口对不准（醉）→ 舔桌上的酒（狗）。"like a dog" 是明喻，也是判决；"actually" 这个词最狠，它承认了读者以为他不会真的舔。整段用慢镜头写丑态，不评价，只把尊严一层层剥掉——喜剧的效果全靠这份不评价。
 **读者视角提示**：这一段是全章的「低音」。它先让读者笑，再让读者意识到：这个镇上的人可以烂成这样，而 Cyra 要在这里藏一辈子。
 

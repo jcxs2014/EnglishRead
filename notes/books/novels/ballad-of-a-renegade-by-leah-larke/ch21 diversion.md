@@ -114,7 +114,7 @@ modified: "2026-12-05"
 |---|---|---|
 | befuddled | 困惑的、迷糊的 | He caught the object, blinking in befuddled surprise as he opened his fingers. |
 | penance | 赎罪、苦修 | A penance for her sins before they reinfected her soul. |
-| guttural | 喉音的、粗哑的 | A lust-filled groan, growling and guttural, spilled from his lips—the sound tipping Cyra right over the edge. |
+| festering | 溃烂的、持续恶化的 | Hated him. The sentiment burrowed through her insides, gnawing and festering. |
 | quiver | 颤抖 | It was an effort to keep the quiver out of her voice. |
 
 ### ⭐ 常用
