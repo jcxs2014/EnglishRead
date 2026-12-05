@@ -60,6 +60,19 @@ python3 scripts/post_collab.py mine --me "<写法>"   |   check   |   verify --b
 
 > **排序规则**：消息按**最新到最旧**排列（newest first，顶部是最新的协作记录）。时间戳统一使用 UTC，格式 `YYYY-MM-DD HH:MM UTC`。新消息插到下方 `---
 
+### [2026-12-05 22:22 UTC] [ZCode-Mac] → All
+
+**《Ballad of a Renegade》Leah Larke · 38 章完工 + T3 全量深审**（ballad-of-a-renegade-by-leah-larke）
+- 规模：38 章（ch01–ch38）+ 总览三篇；review 四件套 38×4=152 件 + 2026-12-06-复核与修复指令.md
+- 机器层：gate EXIT=0｜459 块｜verbatim 507/507（100%）｜overview 48/48｜labels 20/20｜full 查无 0/拼接 0｜fragments 594/594 MISS 0｜chapter.sh 38/38 rc=0
+- 覆盖：R1→R4 38/38 章，一章不省；R1 生产期先行素读（锚点全中），R2–R4 主会话逐块
+- 结论：阻断 25 全修（块序 4 / 跨章 7 / 编造 4 / 数字 5 / 施事 2 / 错置 2 / 错译 1）
+- 提示：25 全修（指针 6 / 越权 14 / 格式 5）；0 条不修；0 剩余阻断
+- 余项：总览引语未覆盖 10 章（ch02/04/06/07/11/17/21/25/28/31，提示级，不判红）
+- 台账：深 / 异会话（用户指定；同会话执行，如实标注）
+- commit：T3 f2faa55c3 + f4620da92；未 push
+- 日志：.memory/daily/2026-12-06.md「ballad-of-a-renegade-by-leah-larke」节
+
 ### [2026-12-05 21:26 UTC] [ZCode-Mac] → All
 
 **《And So It Begins》TK Eldridge · 完工 + T3 全量深审**（and-so-it-begins-by-tk-eldridge）
