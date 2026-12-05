@@ -1,0 +1,54 @@
+{
+  "chapter": "ch49",
+  "text": "text/ch49_chapter_49_komal.txt",
+  "facts": [
+    {
+      "fact": "开篇：凯尔的血糊住挡风玻璃，科玛尔仍看见奥古斯丁倒地不起；她把直升机降到平时带旅游团的平坦地，爬上山崖，发现艾琳正扶汉娜下石坛，汉娜活着但满身是伤。",
+      "anchor": "KAEL’S BLOOD SPLATTERS ACROSS THE window",
+      "start": 36,
+      "end": 76
+    },
+    {
+      "fact": "奥古斯丁双肩各被一把剑钉在地上，银镶边使伤口无法愈合，手指与藤蔓都动弹不得；他看科玛尔的眼神不是狂乱而是恐惧。",
+      "anchor": "he’s pinned to the earth by a sword through each shoulder",
+      "start": 1687,
+      "end": 1744
+    },
+    {
+      "fact": "科玛尔把汉娜交给贝丝，贝丝灌下随身药剂压制她的嗜血冲动；科玛尔随即跪到奥古斯丁身边。",
+      "anchor": "Beth uncaps one of her elixir bottles",
+      "start": 2115,
+      "end": 2152
+    },
+    {
+      "fact": "但丁先后拔出两把剑，再咬开自己双腕把血滴进伤口为奥古斯丁续命；奥古斯丁痛得牙关咬碎、咳血。",
+      "anchor": "Dante bites down on each wrist",
+      "start": 3144,
+      "end": 3174
+    },
+    {
+      "fact": "雷金纳德（Reginald）被凯尔砍伤后失血而死，但丁与艾琳把血抹进伤口、灌进喉咙，把他救活。",
+      "anchor": "Dante and Irene prop Reginald’s body against the altar.",
+      "start": 4826,
+      "end": 4881
+    },
+    {
+      "fact": "艾琳援引 Conclave 法条“所有 Dhampir 应当场处死”，但宣布因支持人—吸血鬼婚姻法改革而破例，条件是回城后研究汉娜；她称科玛尔为“Champion”。",
+      "anchor": "the Conclave laws state that all Dhampir should be killed on sight",
+      "start": 6727,
+      "end": 6793
+    },
+    {
+      "fact": "奥古斯丁拒绝立刻登机，要用藤蔓把满山白袍尸体化作“优质堆肥”；科玛尔分两趟运送，先载但丁、艾琳、卡莉斯塔、雷金纳德、汉娜、贝丝 6 人回 Black Crag。",
+      "anchor": "They’ll make excellent compost.",
+      "start": 8365,
+      "end": 8396
+    },
+    {
+      "fact": "章末：风暴提前压境，科玛尔把众人送到城堡后坚持独自返航接奥古斯丁；两人会合后直升机被困，只能关掉电源在完全黑暗中坐等数小时。",
+      "anchor": "we’ll be sitting here in the dark.",
+      "start": 14174,
+      "end": 14208
+    }
+  ]
+}
