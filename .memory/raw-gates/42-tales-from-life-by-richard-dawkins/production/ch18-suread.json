@@ -1,0 +1,55 @@
+{
+ "book": "42-tales-from-life-by-richard-dawkins",
+ "chapter": "ch18",
+ "text": "notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/text/ch18_17_the_siphonophore_s_tale.txt",
+ "facts": [
+  {
+   "fact": "管水母通过不可逆地联合许多“个员”（水螅体或水母体）达到复杂结构。",
+   "anchor": "It achieves its complexity by irrevocably uniting many individual “zooids” – polyps or medusae.",
+   "start": 135,
+   "end": 230
+  },
+  {
+   "fact": "葡萄牙战舰（Physalia）露出水面的是充气浮囊，上面顶着一片帆，真能当帆用。",
+   "anchor": "The part you see above the surface is a gas-filled float surmounted by a sail",
+   "start": 530,
+   "end": 607
+  },
+  {
+   "fact": "gastrozooids 是专司消化吸收的个员，把营养供给全体个员。",
+   "anchor": "Then there are the gastrozooids, polyps specialized for digesting food and absorbing the nutrients, to be fed to all the zooids.",
+   "start": 878,
+   "end": 1006
+  },
+  {
+   "fact": "指状个员提供触手，从浮囊下垂，可延伸至 30 米。",
+   "anchor": "Then there are the dactylozooids, polyps that provide the tentacles. They trail below the float, extending as far as 30 metres.",
+   "start": 1405,
+   "end": 1532
+  },
+  {
+   "fact": "管水母的每个“器官”都酷似我们在水母或海葵身上会称作“个体”的东西。",
+   "anchor": "Each “organ” bears a marked resemblance to an entity that we’d equally happily call an individual if we met it in the form of a jellyfish or a sea anemone.",
+   "start": 2221,
+   "end": 2376
+  },
+  {
+   "fact": "赫胥黎把“彼此必需的异质部分之间的分工”定为个体的定义特征。",
+   "anchor": "Huxley singled out division of labour among mutually necessary heterogeneous parts as his defining feature of an individual.",
+   "start": 3185,
+   "end": 3309
+  },
+  {
+   "fact": "如果葡萄牙战舰的个员彼此基因不同，作者会称之为群体；但它们基因完全相同。",
+   "anchor": "If the zooids of a Physalia were genetically distinct from one another, I’d call it a colony. But they are not. They are genetically identical.",
+   "start": 3970,
+   "end": 4113
+  },
+  {
+   "fact": "葡萄牙战舰满足全部三条标准（物理相连、赫胥黎式不可分割、基因相同），所以作者判定它是“一个个体”。",
+   "anchor": "The Portuguese Man o’ War fulfils all three criteria. It is an individual.",
+   "start": 5396,
+   "end": 5470
+  }
+ ]
+}
