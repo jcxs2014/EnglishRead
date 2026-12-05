@@ -1,0 +1,54 @@
+{
+  "chapter": "ch16",
+  "text": "text/ch16_chapter_16_komal.txt",
+  "facts": [
+    {
+      "fact": "Gideon 发消息说明 Conclave 仪式规则：每位代表提出与本宫廷相关的挑战，只有吸血鬼能参加，所以 Komal 没有危险，只需微笑展示 Argleton 的人与吸血鬼可以共存。",
+      "anchor": "Only vampires can participate in the challenges, so you’re not in any danger.",
+      "start": 237,
+      "end": 314
+    },
+    {
+      "fact": "Komal 驾驶以 Aishwarya Rai Bachchan 命名的直升机带一家澳大利亚游客看 Long Bess and Her Daughters 石圈：新石器时代约公元前 3000 年、比金字塔更古老；她保持 4.8 星评分。",
+      "anchor": "This stone circle was built in the Neolithic Period, circa 3000 BC",
+      "start": 795,
+      "end": 861
+    },
+    {
+      "fact": "Komal 在父亲 Chirag 的餐馆 Chirag's Takeaways 发现朋友们正筛选婚姻简历；Beth 说 Papa 忙于筹备启动派对，把挑未来丈夫的任务交给了她们。",
+      "anchor": "he’s delegated your future husband to us",
+      "start": 5504,
+      "end": 5544
+    },
+    {
+      "fact": "Isis 朗读一份钢笔手写简历：年龄写「生理三十六岁，按儒略历一百五十岁」，饮食只喝经同意的成人血液、绝不喝 di Sangro 年份酒。",
+      "anchor": "Physically thirty-six, but according to the Julian calendar",
+      "start": 7392,
+      "end": 7451
+    },
+    {
+      "fact": "简历的 Likes 写园艺、阅读、孩子——但不吃孩子，并在下面画了三道线；众人笑翻，Komal 认出只有 Augustin 会用钢笔。",
+      "anchor": "children – but not eating them",
+      "start": 7917,
+      "end": 7947
+    },
+    {
+      "fact": "Augustin 本人出现在餐馆并承认简历是真的；Komal 把简历撕碎抛过头顶，宣称要在投票中打败他、并嫁给一个有趣且绝不是他的男人。",
+      "anchor": "I’m going to marry someone fabulous and fun and absolutely not you.",
+      "start": 13749,
+      "end": 13816
+    },
+    {
+      "fact": "Augustin 离开时脚步拖沓，Komal 觉得他看起来几乎像失望。",
+      "anchor": "He almost looks… disappointed?",
+      "start": 14120,
+      "end": 14150
+    },
+    {
+      "fact": "闺蜜私聊中 Dora 说她看出 Augustin 是真心的、确实对 Komal 有感情；Maisie 称这是典型的宿敌变恋人，Celeste 预言 Conclave 会逼两人合作。",
+      "anchor": "He was sincere. I saw it. I think he really does have feelings for her.",
+      "start": 14491,
+      "end": 14562
+    }
+  ]
+}
