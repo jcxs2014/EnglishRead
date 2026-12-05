@@ -1,0 +1,54 @@
+{
+  "chapter": "ch12",
+  "text": "text/ch12_chapter_12_komal.txt",
+  "facts": [
+    {
+      "fact": "母亲 Mamma 发邮件：父亲要为 Komal 办一场竞选启动派对，只请几位生意朋友和几名记者；母亲说她已同意，并提议 Komal 当市长后的首个公告是给房地产经纪人设官方公共假日。",
+      "anchor": "Your father wants to host a launch party for you.",
+      "start": 44,
+      "end": 93
+    },
+    {
+      "fact": "Winnie 展示 Alaric 熬夜做的竞选海报：一只狐狸在垃圾桶里翻找，配文 VOTE KOMAL AHUJA FOR MAYOR；Alaric 以此表示他信任 Komal 能办好 Conclave 的事。",
+      "anchor": "VOTE KOMAL AHUJA FOR MAYOR.",
+      "start": 1823,
+      "end": 1850
+    },
+    {
+      "fact": "Beth 在周三书友会上宣布：有人撬开她厨房窗户的锁，从她冰箱里偷走了 Alyra 给她的两小瓶吸血鬼血；Mina 因此推断凶手很可能是 Sanctus 的吸血鬼，并要求 Beth 列出所有客户名单。",
+      "anchor": "Alyra gave me two vials of her blood",
+      "start": 4936,
+      "end": 4972
+    },
+    {
+      "fact": "Beth 承认自己是孤儿（此前谎称父母在印度南部修行所、又说是比利时公社），并借拥抱要 Komal 给她重建钢管舞工作室的规划豁免；Komal 答应想办法解决。",
+      "anchor": "I’m an orphan, too, and you don’t see me breaking my own moral code",
+      "start": 8776,
+      "end": 8843
+    },
+    {
+      "fact": "Beth 以官方竞选经理身份安排本周末在 Komal 父母家办启动派对（中立场地），Gideon 与 Arabella 邀请包括 Conclave 代表在内的 Sanctus 关键成员，Lilac 负责吧台，刚出院的 Papa 坚持承办餐饮；Maisie 还安排了本地电视台全程拍摄。",
+      "anchor": "Your dad wants me, as official campaign manager, to arrange everything",
+      "start": 11611,
+      "end": 11681
+    },
+    {
+      "fact": "众人在书店窗边偷听到 Augustin 在街灯下与一个小女孩争吵：女孩抱怨整天被困在家里，质问为什么不能在自己生日这天逛商店；Augustin 说太冒险，已把她要的书都买来了。",
+      "anchor": "Why can’t I do what I want on my own birthday!",
+      "start": 14956,
+      "end": 15002
+    },
+    {
+      "fact": "Komal 意识到 Augustin 因为 Dhampir 的风险永远不能有孩子；她回忆起多年前见他推着穿粉色连体衣的女婴散步，并想到自己因癌症也不能生育。",
+      "anchor": "He can’t have children. Ever. Because of the risk of Dhampir.",
+      "start": 17213,
+      "end": 17274
+    },
+    {
+      "fact": "章末 Augustin 仍站在书店外，捕捉到 Komal 的注视，嘴角浮起一个好奇的半笑；Komal 摸着耳边的红花，想知道若他知道她的秘密会怎样。",
+      "anchor": "a small, curious half-smile",
+      "start": 19218,
+      "end": 19245
+    }
+  ]
+}
