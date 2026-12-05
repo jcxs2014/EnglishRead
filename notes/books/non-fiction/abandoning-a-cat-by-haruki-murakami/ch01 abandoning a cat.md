@@ -36,17 +36,17 @@ modified: "2026-12-05"
 
 ## 选择性精读
 
-> **原句 1:** "Of course I have a lot of memories of my father. It’s only natural, considering that we lived under the same roof of our not exactly spacious home from the time I was born until I left home at eighteen. And, as is the case with most children and parents, I imagine, some of my memories of my father are happy, some not quite so much."
+> **原句 1:** "And, as is the case with most children and parents, I imagine, some of my memories of my father are happy, some not quite so much. But for some reason the memories that remain most vividly in my mind now fall into neither category; they involve more ordinary events."
 
-**中文理解**：作者说，自己对父亲当然有许多记忆；从出生到十八岁离家，两人一直住在同一座并不宽敞的房子里，记忆多也理所当然。和大多数亲子一样，这些记忆有的快乐、有的不那么快乐。但如今留得最鲜明的，既不属于快乐也不属于不快乐，而是一些更普通的事。
+**中文理解**：作者说，和大多数亲子一样，他对父亲的记忆有的快乐、有的不那么快乐。但如今留得最鲜明的记忆，既不属于快乐，也不属于不快乐，而是一些更普通的事。
 
-**关键词**：memories of my father / under the same roof / neither category / more ordinary events
+**关键词**：memories of my father / happy / neither category / more ordinary events
 
-**为什么这样写**：开篇不先写父亲其人，也不先写战争，而是先给"记忆"分类：快乐与不快乐都被排除，真正留下的是"普通事件"。这为全篇定调——弃猫、诵经、看电影都不是戏剧性场面，却最能留住一个人；也提示读者，作者要从日常细节里追问父亲的一生。
+**为什么这样写**：开篇先给"记忆"分类：快乐与不快乐都被排除，真正留下的是"普通事件"。这为全篇定调——后面要写的弃猫、诵经都不是戏剧性场面，却最能留住一个人；也提示读者，作者要从日常细节里追问父亲的一生。
 
-**句子结构**：三句层层收窄。第一句总说记忆很多；第二句用 It’s only natural, considering that... 解释原因（同住到十八岁）；第三句先以 some...some... 分成两类，再用 But 把两类一起否定，落到 neither category 与 more ordinary events。最后这一转，正是全篇的入口。
+**句子结构**：第一句用 as is the case with most children and parents 作插入比较，some...some not quite so much 把记忆分成两类；第二句用 But 一转，先以 neither category 否定前两类，再用分号引出 more ordinary events。否定—转折—落点，三步行进。
 
-**表达方式**：插入语 I imagine 缓和了断言，像在跟读者商量；not exactly spacious 用轻描淡写写家境；most vividly 与 more ordinary 形成反差——最鲜明的记忆恰恰最平常。
+**表达方式**：I imagine 像在跟读者商量；not quite so much 是含蓄的否定；most vividly 与 more ordinary 形成反差——最鲜明的记忆恰恰最平常。
 
 > **原句 2:** "When we were living in Shukugawa (part of Nishinomiya City, in Hyogo Prefecture), one day we went to the beach to get rid of a cat. Not a kitten but an older female cat."
 
@@ -112,7 +112,7 @@ modified: "2026-12-05"
 
 **中文理解**：但作者觉得，那段经历留在了父亲心里，成了一道深深的情感伤疤。他拿不出具体证据，只是父亲身上有某种东西让他这样觉得。
 
-**关键词**：remained with him / deep emotional scar / no particular evidence / something about him
+**关键词**：remained with him / deep emotional scar / particular evidence / something about him
 
 **为什么这样写**：从祖父之死转到父亲少年时被送去做寺院学徒的经历。作者不直接断言父亲受了伤，而是说"我感觉""我拿不出证据"——这种谨慎反而让判断更可信：他写的是记忆中的直觉，不是史料。这也与弃猫主题呼应：被送走、被遗弃的经验会留下看不见的疤。
 
