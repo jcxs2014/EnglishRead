@@ -1,0 +1,48 @@
+{
+  "chapter": "ch57",
+  "text": "text/ch57_chapter_57_komal.txt",
+  "facts": [
+    {
+      "fact": "Komal 在 Dusk Court 月光中醒来：牙齿酸胀如铅、饥渴难耐；Augustin 吻她后递上血杯，她连喝三杯仍要更多。",
+      "anchor": "handing me a goblet of blood, which I scarf down",
+      "start": 242,
+      "end": 290
+    },
+    {
+      "fact": "Hannah 与 Dante 跑进房间；Hannah 拥抱父亲时石地缝里冒出亮黄色花朵，随后爬上床摸 Komal 的尖牙，说她很酷。",
+      "anchor": "bright yellow flowers spring from the stones beneath their feet",
+      "start": 654,
+      "end": 717
+    },
+    {
+      "fact": "Hannah 说自己不再被关在牢房里，并宣布有消息。",
+      "anchor": "I’m not locked in a cell anymore, so yes.",
+      "start": 1000,
+      "end": 1041
+    },
+    {
+      "fact": "Dante 宣布：祭司们研究 Hannah 的血样、查阅古籍后，同意必须让 Hannah 活下去。",
+      "anchor": "they have agreed that Hannah must be allowed to live",
+      "start": 1197,
+      "end": 1249
+    },
+    {
+      "fact": "但附条件：若 Hannah 选择留在庭外，须由一名高阶祭司严密监视，确保她不会危害人类或吸血鬼；Dante 主动请缨担任此职并鞠躬。",
+      "anchor": "she is to be monitored closely by a high-ranking priest",
+      "start": 1306,
+      "end": 1361
+    },
+    {
+      "fact": "Dante 强调这不是最终定论，Hannah 的存在暂时仍须保密，但这是开端——他们承认她存在、且不是怪物。",
+      "anchor": "We still have to keep her presence a secret for now.",
+      "start": 1552,
+      "end": 1604
+    },
+    {
+      "fact": "Augustin 喜极无言；Komal 心想他们仍有太多要争取，但已证明吸血鬼能改变，Hannah 有机会过真正的人生。",
+      "anchor": "And we can be a family.",
+      "start": 1973,
+      "end": 1996
+    }
+  ]
+}
