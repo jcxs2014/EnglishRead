@@ -1,0 +1,55 @@
+{
+ "book": "you-re-so-vein-by-steffanie-holmes",
+ "chapter": "ch01",
+ "text": "notes/books/novels/you-re-so-vein-by-steffanie-holmes/text/ch01_chapter_1_komal.txt",
+ "facts": [
+  {
+   "fact": "开场：代理市长 Augustin Durant 从枯燥的维修议题议程上抬头，琥珀色的眼睛落到 Komal 身上、眉间皱起一条线；她甜笑一声，又故意来了一次。",
+   "anchor": "Acting Mayor Augustin Durant glances up from his boring agenda of maintenance issues, a line appearing across his brow as his amber eyes land on me. I smile sweetly and do it again.",
+   "start": 601,
+   "end": 782
+  },
+  {
+   "fact": "Komal 自述：在其他人面前她是开朗、明亮、讨好众生的 Komal Ahuja，亲友因为她什么问题都能解决而叫她「Madam MacGyver」。",
+   "anchor": "I’m bubbly, bright, people-pleasing Komal Ahuja. My friends and family call me Madam MacGyver because I can fix any problem.",
+   "start": 1171,
+   "end": 1295
+  },
+  {
+   "fact": "Komal 的父亲上周去做例行扫描，查出癌症已扩散到肾脏，周末动了大手术把肾切除，之后要在病房休养一阵。",
+   "anchor": "And then last week he went in for a routine scan, and we found out that the cancer has spread to his kidney. He had a big operation over the weekend to remove it",
+   "start": 4486,
+   "end": 4647
+  },
+  {
+   "fact": "Augustin 宣布：出于安全并便于施工进入 High Street 地下设施，所有商业场所从周一起的四周内白天一律关门。",
+   "anchor": "to allow unimpeded access to the infrastructure beneath High Street, all commercial premises will be required to close during daylight hours for the next four weeks, starting Monday.",
+   "start": 5563,
+   "end": 5745
+  },
+  {
+   "fact": "Komal 替家里的外卖店和自己疏于打理的旅游生意发愁，念头落到最坏处：难道自己只剩夜间飞行观光可做？紧接着她写血液都冻住了。",
+   "anchor": "What if the only thing I can do is fly tours at night?",
+   "start": 7227,
+   "end": 7281
+  },
+  {
+   "fact": "Komal 掷出的减压球没打中 Augustin、砸向盆栽——看上去像是植物主动迎上球、把它裹住、无害地收进垂叶里；她当即认定这不可能。",
+   "anchor": "Actually, it looks like the plant slams into the ball, wraps it and drops it harmlessly into its trailing foliage. But that’s impossible.",
+   "start": 11029,
+   "end": 11166
+  },
+  {
+   "fact": "表决时其他议员的手齐刷刷举起，Komal 双手握拳垂在身侧；Augustin 冲她露出得意的一笑，敲下木槌、进入一般事务环节。",
+   "anchor": "Augustin flashes me a smug smile as he bangs his gavel and opens the floor to general business.",
+   "start": 11620,
+   "end": 11715
+  },
+  {
+   "fact": "全章收尾：Augustin 从 Komal 身边掠过落座，她丢下一句「这还没完」；最后一个镜头给到窗边的盆栽——它打了个颤。",
+   "anchor": "By the window, the pot plant shivers.",
+   "start": 11894,
+   "end": 11931
+  }
+ ]
+}
