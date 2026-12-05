@@ -1,0 +1,55 @@
+{
+ "book": "you-re-so-vein-by-steffanie-holmes",
+ "chapter": "ch61",
+ "text": "notes/books/novels/you-re-so-vein-by-steffanie-holmes/text/ch61_chapter_61_the_killer.txt",
+ "facts": [
+  {
+   "fact": "开场：人群围住他最新的受害者，他悄悄退到人群边缘；Augustin 与 Komal 跑过来，Nevermore Coven 开始疏散人群，但已经太迟。",
+   "anchor": "I SLINK AWAY TO THE edge of the crowd as they gather around my latest victim.",
+   "start": 46,
+   "end": 123
+  },
+  {
+   "fact": "他自评一句「我这个人，做事向来彻底」。",
+   "anchor": "I am nothing if not thorough.",
+   "start": 226,
+   "end": 255
+  },
+  {
+   "fact": "他改了口：既知道 Augustin 有个女儿、也看出他对 Komal 的爱是真的，所以不杀他——至少暂时。",
+   "anchor": "Now that I know about Augustin’s daughter, and I see that his love for Komal is real, I won’t be killing him. For now, at least.",
+   "start": 258,
+   "end": 386
+  },
+  {
+   "fact": "他本想亲手杀 Kael，但还有的是活要干；Kael 的同门一旦得知他死在追查 Dhampir 的路上，就会涌来 Argleton。",
+   "anchor": "The others in his order will flock to Argleton once they learn he died while on the trail of a Dhampir.",
+   "start": 477,
+   "end": 580
+  },
+  {
+   "fact": "他有了新麻烦：他们找到了 Dulcina 的笔记本。",
+   "anchor": "They’ve found Dulcina’s notebook.",
+   "start": 617,
+   "end": 650
+  },
+  {
+   "fact": "他估计他们还没翻看，但一旦看了，很快就能拼出真相——Nevermore Coven 正在把他的秘密一块块拼起来。",
+   "anchor": "The Nevermore Coven is piecing together my secrets.",
+   "start": 752,
+   "end": 803
+  },
+  {
+   "fact": "章末他宣布今晚只是开始，下一个目标已经想好了。",
+   "anchor": "Tonight is just the beginning. And I think I have just the vampire in mind for my next kill.",
+   "start": 966,
+   "end": 1058
+  },
+  {
+   "fact": "全章最后一行只有这个名字：Dante di Sangro。",
+   "anchor": "Dante di Sangro.",
+   "start": 1061,
+   "end": 1077
+  }
+ ]
+}
