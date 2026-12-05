@@ -1,0 +1,49 @@
+{
+ "book": "25-dates-of-christmas-by-kathryn-freeman",
+ "chapter": "ch15",
+ "text": "notes/books/novels/25-dates-of-christmas-by-kathryn-freeman/text/ch15_december_15th.txt",
+ "facts": [
+  {
+   "fact": "第十五天任务：盛装去科林最喜欢的酒吧敬他一杯。",
+   "anchor": "Dress up, raise a toast to me in my favorite bar.",
+   "start": 2405,
+   "end": 2454
+  },
+  {
+   "fact": "卢克确认是 Bemelmans 酒吧。",
+   "anchor": "Bemelmans?",
+   "start": 3724,
+   "end": 3734
+  },
+  {
+   "fact": "卢克想喝 Manhattan。",
+   "anchor": "I could go a Manhattan.",
+   "start": 4078,
+   "end": 4101
+  },
+  {
+   "fact": "安娜发现卢克临时出去买了外套。",
+   "anchor": "You dashed out to buy a jacket?",
+   "start": 8504,
+   "end": 8535
+  },
+  {
+   "fact": "卢克回忆十八岁和科林在酒吧被赶出去。",
+   "anchor": "We both got thrown out.",
+   "start": 11092,
+   "end": 11115
+  },
+  {
+   "fact": "安娜的长篇分析让卢克得出「你要避开我这样的男人」。",
+   "anchor": "You’re saying you need to give men like me a wide berth.",
+   "start": 15634,
+   "end": 15690
+  },
+  {
+   "fact": "卢克说他真的很享受和安娜相处。",
+   "anchor": "But I’ve really enjoyed spending time with you.",
+   "start": 18655,
+   "end": 18702
+  }
+ ]
+}
