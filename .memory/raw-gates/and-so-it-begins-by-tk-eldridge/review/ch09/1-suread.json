@@ -1,0 +1,49 @@
+{
+ "book": "and-so-it-begins-by-tk-eldridge",
+ "chapter": "ch09",
+ "text": "notes/books/novels/and-so-it-begins-by-tk-eldridge/text/ch09_chapter_9.txt",
+ "facts": [
+  {
+   "fact": "关系：Jo 请大使 Mansouri 代为联系 Ashton Lennox，询问他是否愿意见她。",
+   "anchor": "Jo had asked Ambassador Mansouri to reach out to Ashton Lennox",
+   "start": 63,
+   "end": 125
+  },
+  {
+   "fact": "数字：Lennox 的办公室在两周后才打电话来安排会面。",
+   "anchor": "It took two weeks before his office called her to schedule a meeting",
+   "start": 307,
+   "end": 375
+  },
+  {
+   "fact": "行为：Jo 当面要求 Ash 交代 Apex Consortium，即华盛顿特区那家所谓智库的情况。",
+   "anchor": "Tell me what you know about the Apex Consortium",
+   "start": 2699,
+   "end": 2746
+  },
+  {
+   "fact": "关系：Ash 说明 Orion 表面是智库，实为在国家情报总监办公室旗下运作的情报机构。",
+   "anchor": "we’re also a front for our own intelligence agency",
+   "start": 3963,
+   "end": 4013
+  },
+  {
+   "fact": "数字：Ash 说 Apex 是他过去四年的关注重点。",
+   "anchor": "Since that’s been your focus for the past four years",
+   "start": 3510,
+   "end": 3562
+  },
+  {
+   "fact": "行为：Ash 答应向上级请示可披露多少 Apex 信息，并为晚宴上的失礼道歉。",
+   "anchor": "let me check with my superiors",
+   "start": 6103,
+   "end": 6133
+  },
+  {
+   "fact": "日期：SIN 起源于 1901 年的一次小实验，后发展为在全球设有分支的组织。",
+   "anchor": "that little experiment in 1901",
+   "start": 7956,
+   "end": 7986
+  }
+ ]
+}

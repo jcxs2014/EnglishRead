@@ -33,7 +33,7 @@ modified: "2026-12-05"
 **中文理解**：「Orion 有点像你们的 SIN，」阿什回答。「我们看起来像智库，也确实做很多研究与政策工作，但我们同时是我们自己情报机构的前台，那家机构隶属国家情报总监办公室。」
 **关键词**：Orion、a bit like your SIN、look like a think tank、research and policy work、a front、intelligence agency、the Office of the Director of National Intelligence
 **为什么这样写**：阿什顿用「有点像你们的 SIN」把两家组织拉平，再主动交代 Orion 的双层结构：智库是皮，情报机构是骨。最后抬出国家情报总监办公室，等于告诉乔：我不是单打独斗，背后有国家机器。
-**读者视角提示**：这段是双方互亮底牌的核心：SIN 与 Orion 不是民间对民间，而是两种「体制外—体制内」的镜像。记住「front」这个词，它同时适用于两边。
+**读者视角提示**：这段是双方互亮底牌的核心：SIN 与 Orion 不是普通智库对智库，而是两层身份叠在一起——智库是皮，情报机构是骨。记住「front」这个词，它同时适用于两边。
 
 > **原句 4:** "“This is precisely what Apex encourages. They foment anger, hatred, distrust, but most of all fear. When a group of people are afraid, they react. It’s why we have so many mass shooting events, murders of trans women, and so on.”"
 
@@ -47,7 +47,7 @@ modified: "2026-12-05"
 **中文理解**：「另外，不管这值多少，我为晚宴上那么混蛋道歉。我可以找借口——说我太累、压力大、担心队里某个人，但那只是借口。借口不能让它变成对的。」
 **关键词**：for what it’s worth、I’m sorry、such an asshole at the dinner、make excuses、overtired and stressed、an excuse、doesn’t make it right
 **为什么这样写**：道歉的结构是「先认错，再自己拆掉借口」：他本可以把压力当理由，却当场把理由判成借口。最后一句「doesn’t make it right」堵死了所有辩解，也让这次道歉比 ch07 的威胁更像一个成年人的话。
-**读者视角提示**：这是阿什顿第一次真正低头。注意他没有要求乔也道歉——他很清楚她不会，也不该；这份克制是他的人物转折点。
+**读者视角提示**：这是阿什顿第一次真正低头。注意道歉的结构：认错、拆借口、不要求对等——这份克制是他的人物转折点。
 
 > **原句 6:** "SIN had grown from that little experiment in 1901 to an organization with branches around the world, able to police their own kind and assist various governments when situations called for it. Somehow, though, Jo had a feeling that Apex, if that’s who was truly behind all of this, would be an adversary that would take all of their best efforts, and then some. Either way, she was sure SIN was up to the task – and Dr. Theophilus Wilder would be proud."
 
