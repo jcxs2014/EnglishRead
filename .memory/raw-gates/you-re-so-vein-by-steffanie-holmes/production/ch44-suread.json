@@ -1,0 +1,19 @@
+{
+ "book": "you-re-so-vein-by-steffanie-holmes",
+ "chapter": "ch44",
+ "text": "notes/books/novels/you-re-so-vein-by-steffanie-holmes/text/ch44_chapter_44_the_killer.txt",
+ "facts": [
+  {
+   "fact": "全章四句：他确认她是 Dhampir，说这改变了一切，并承认自己犯了一个可怕的错误。",
+   "anchor": "She’s Dhampir.",
+   "start": 63,
+   "end": 77
+  },
+  {
+   "fact": "末句：承认自己犯了一个可怕的错误（未说错在何处）。",
+   "anchor": "I’ve made a terrible mistake.",
+   "start": 107,
+   "end": 136
+  }
+ ]
+}
