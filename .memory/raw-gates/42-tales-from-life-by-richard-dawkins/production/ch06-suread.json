@@ -1,0 +1,55 @@
+{
+ "book": "42-tales-from-life-by-richard-dawkins",
+ "chapter": "ch06",
+ "text": "notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/text/ch06_5_the_lizard_s_tale.txt",
+ "facts": [
+  {
+   "fact": "海克尔图中左侧近顶部的“飞蜥”，拉丁名确为 Draco。",
+   "anchor": "The “flying lizard” (on the left near the top of Haeckel’s illustration above) is indeed called Draco in Latin.",
+   "start": 270,
+   "end": 381
+  },
+  {
+   "fact": "Goodwin 说漩涡只有顺时针与逆时针两种稳定形态，没有中间形态。",
+   "anchor": "whirlpools have only two stable forms, a clockwise spiral and an anticlockwise spiral. There are no intermediates.",
+   "start": 2102,
+   "end": 2216
+  },
+  {
+   "fact": "Maynard Smith 是 Goodwin 在萨塞克斯大学的同事，被视为功能主义一方的对照人物。",
+   "anchor": "his sometime colleague at the University of Sussex, John Maynard Smith (1920–2004), could be taken as his functionalist counterpart.",
+   "start": 2707,
+   "end": 2839
+  },
+  {
+   "fact": "蚁狮坑壁按沙的休止角自然稳定，是物理吸引子，蚁狮的行为不需要精细的遗传设定。",
+   "anchor": "The sides naturally settle at the sand’s angle of repose – a physical attractor – so the ant lion’s behaviour does not need fine-tuned genetic specification.",
+   "start": 5139,
+   "end": 5296
+  },
+  {
+   "fact": "道金斯把这种步态称作 ostrich gait；鸵鸟把它推到每小时 40 英里的速度。",
+   "anchor": "I chose to call it the ostrich gait because ostriches carry it to the extreme of achieving speeds of 40 mph.",
+   "start": 8568,
+   "end": 8676
+  },
+  {
+   "fact": "恐鸟的前肢缩到几乎没有；这种巨鸟被新西兰的毛利入侵者吃到灭绝。",
+   "anchor": "They shrank to literally nothing in the moas, those spectacular giants tragically eaten to extinction by the Māori invaders of New Zealand",
+   "start": 8889,
+   "end": 9027
+  },
+  {
+   "fact": "海豚与鲸仍被体型、生活方式相当的黑枪鱼和剑鱼超过。",
+   "anchor": "they are nevertheless outpaced by fish of comparable size and way of life such as the black marlin (Istiompax indica) and the swordfish (Xiphias gladius).",
+   "start": 11691,
+   "end": 11845
+  },
+  {
+   "fact": "非洲跳兔不是兔类，而是啮齿类。",
+   "anchor": "they aren’t hares. They are rodents.",
+   "start": 12602,
+   "end": 12638
+  }
+ ]
+}
