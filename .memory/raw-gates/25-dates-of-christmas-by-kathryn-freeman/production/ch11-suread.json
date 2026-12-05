@@ -1,0 +1,49 @@
+{
+ "book": "25-dates-of-christmas-by-kathryn-freeman",
+ "chapter": "ch11",
+ "text": "notes/books/novels/25-dates-of-christmas-by-kathryn-freeman/text/ch11_december_11th.txt",
+ "facts": [
+  {
+   "fact": "第十一天任务：卢克带安娜去公园。",
+   "anchor": "Luke, take Anna to the park.",
+   "start": 904,
+   "end": 932
+  },
+  {
+   "fact": "卢克计划走 Reeves Brook Loop Trail，时间够再加 Raccoon Brook Hills。",
+   "anchor": "I thought we’d do Reeves Brook Loop Trail, maybe add on Raccoon Brook Hills if we have time,",
+   "start": 2891,
+   "end": 2983
+  },
+  {
+   "fact": "卢克在那块石头上第一次告诉科林母亲生病。",
+   "anchor": "It was the place I first told Colin that Mum was sick,",
+   "start": 8015,
+   "end": 8069
+  },
+  {
+   "fact": "卢克在那块石头上承认想有一天经营户外中心。",
+   "anchor": "And where I admitted I wanted to run an outdoor center one day.",
+   "start": 8863,
+   "end": 8926
+  },
+  {
+   "fact": "卢克说想再带安娜回来。",
+   "anchor": "I could bring you back, if you want.",
+   "start": 11050,
+   "end": 11086
+  },
+  {
+   "fact": "安娜提议把科林的骨灰撒在这里。",
+   "anchor": "You know, I think we should spread Colin’s ashes here.",
+   "start": 11400,
+   "end": 11454
+  },
+  {
+   "fact": "安娜说科林对卢克不只是挚友，也是兄弟。",
+   "anchor": "“He was more than a best friend to you,” she said softly. “He was your brother, too.”",
+   "start": 11593,
+   "end": 11678
+  }
+ ]
+}
