@@ -1,0 +1,67 @@
+{
+ "book": "ballad-of-a-renegade-by-leah-larke",
+ "chapter": "ch04",
+ "text": "notes/books/novels/ballad-of-a-renegade-by-leah-larke/text/ch04_4_the_poster.txt",
+ "facts": [
+  {
+   "fact": "打完靶半小时后，Cyra 和 Jiro 沿林间小路回 Lofton；镇上因铜矿兴旺，镇长还想修铁路延伸线",
+   "anchor": "picked their way along the forest-lined path back to Lofton",
+   "start": 60,
+   "end": 119
+  },
+  {
+   "fact": "Cyra 在 Hadara 的咖啡馆看出快十六岁的 Korina 近几个月心事重重、笑容发紧，但 Korina 用「没什么」搪塞",
+   "anchor": "the last few months you’ve just seemed",
+   "start": 4468,
+   "end": 4506
+  },
+  {
+   "fact": "五名穿天蓝色双排扣制服、戴宽檐帽的 Vinmore 民兵走进咖啡馆",
+   "anchor": "They wore matching sky-blue jackets",
+   "start": 5903,
+   "end": 5938
+  },
+  {
+   "fact": "领队 Captain Roderick 自称是州长 James Royce 的私人民兵指挥官，来搜捕一名男性 Syphon（约三十岁）",
+   "anchor": "We are here in search of a criminal",
+   "start": 7137,
+   "end": 7172
+  },
+  {
+   "fact": "世界观：总统 Mahano 明确「生为 Syphon 不是罪」，但《克洛维亚联合省宪章》禁止持有和使用施法水晶",
+   "anchor": "possession and use of casting crystals was illegal",
+   "start": 10084,
+   "end": 10134
+  },
+  {
+   "fact": "Roderick 把 Syphon 魔法说成病毒，称其把正常人变成怪物、战争打赢了但「病」还在，州长视之为新国家的瘟疫",
+   "anchor": "Syphon magic is a virus",
+   "start": 11429,
+   "end": 11452
+  },
+  {
+   "fact": "通缉海报：男性约三十岁、棕发棕眼、铜棕色肤色、身高六英尺四英寸，名叫 Finn",
+   "anchor": "goes by the name of Finn",
+   "start": 13316,
+   "end": 13340
+  },
+  {
+   "fact": "悬赏金额一千银币，要活捉交给州长 James Royce；Cyra 认出海报上的 Finn，谎称只是被赏金吓了一跳",
+   "anchor": "a thousand silver heads",
+   "start": 14560,
+   "end": 14583
+  },
+  {
+   "fact": "Cyra 以酒馆/店主身份强撑镇定，否认镇上有 Syphon，心里知道民兵不是冲她来的",
+   "anchor": "There are no Syphons in this town",
+   "start": 10829,
+   "end": 10862
+  },
+  {
+   "fact": "结尾：她把海报撕碎扔掉，整个下午都在想 Finn 为何出现，恐惧这平静生活要结束",
+   "anchor": "Fear her life in this peaceful town barreled toward its end",
+   "start": 20998,
+   "end": 21057
+  }
+ ]
+}
