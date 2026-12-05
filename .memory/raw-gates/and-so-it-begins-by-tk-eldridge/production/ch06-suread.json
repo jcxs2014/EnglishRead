@@ -1,0 +1,55 @@
+{
+ "book": "and-so-it-begins-by-tk-eldridge",
+ "chapter": "ch06",
+ "text": "notes/books/novels/and-so-it-begins-by-tk-eldridge/text/ch06_chapter_6.txt",
+ "facts": [
+  {
+   "fact": "2021 年疫情中，吸血鬼与狼形者似乎免疫，人类助手、猎人与女巫则有损失",
+   "anchor": "even though vampires and shifters seemed to be immune",
+   "start": 217,
+   "end": 270
+  },
+  {
+   "fact": "有人谣传女巫制造了病毒，大众媒体的虚假信息宣传让民众不知该信谁",
+   "anchor": "with the rise in disinformation campaigns by mass media, no one knew who to trust",
+   "start": 1830,
+   "end": 1911
+  },
+  {
+   "fact": "乔在会上定调：美国国家安全的最大威胁是本土滋生的恐怖主义",
+   "anchor": "the greatest threat to the national security of the United States is home-grown terrorism",
+   "start": 4752,
+   "end": 4841
+  },
+  {
+   "fact": "乔追问西蒙：是不是有一个伞状组织在幕后操纵这些团体",
+   "anchor": "You’re thinking there’s an umbrella organization that’s playing puppet master to all of these groups, correct?",
+   "start": 6871,
+   "end": 6981
+  },
+  {
+   "fact": "西蒙提出：S.I.N. 本身就是这类拥有全球触角的富豪组织之一",
+   "anchor": "SIN is itself one of these organizations.",
+   "start": 9386,
+   "end": 9427
+  },
+  {
+   "fact": "乔引用怀尔德的话：暴力是世界上最有价值的商品，也是唯一真正的权力来源",
+   "anchor": "violence is the single most valuable commodity in the world and the only true source of power",
+   "start": 10107,
+   "end": 10200
+  },
+  {
+   "fact": "西蒙提议把杰斯·梅林安插到白宫，做威廉·哈林顿的新私人助理",
+   "anchor": "I want to send Jace Mellin in as William’s new personal assistant.",
+   "start": 12100,
+   "end": 12166
+  },
+  {
+   "fact": "西蒙补齐拼图后，乔意识到威胁比她原先希望的更严峻",
+   "anchor": "Now she knew better.",
+   "start": 14393,
+   "end": 14413
+  }
+ ]
+}
