@@ -1,0 +1,55 @@
+{
+ "book": "42-tales-from-life-by-richard-dawkins",
+ "chapter": "ch26",
+ "text": "notes/books/non-fiction/42-tales-from-life-by-richard-dawkins/text/ch26_25_the_sponge_s_tale.txt",
+ "facts": [
+  {
+   "fact": "诗人柯尔律治去皇家学会听科学讲座，为的是扩充自己的比喻储备。",
+   "anchor": "The poet Coleridge attended science lectures at the Royal Institution to enlarge his stock of metaphors.",
+   "start": 69,
+   "end": 173
+  },
+  {
+   "fact": "海绵蛋白形成弹性骨架，通常由碳酸钙（白垩）或二氧化硅（玻璃）骨针加固。",
+   "anchor": "Spongin forms a kind of elastic skeleton that pervades the body of the sponge, usually reinforced by spicules of either calcium carbonate (chalk) or silica (glass)",
+   "start": 552,
+   "end": 715
+  },
+  {
+   "fact": "海克尔另一部专著里画的 Sycurus primitivus 只有 2–7 厘米长，拿它洗澡根本不够用。",
+   "anchor": "It’s only 2 to 7 centimetres long – it wouldn’t go far if you tried to wash yourself with it.",
+   "start": 1471,
+   "end": 1564
+  },
+  {
+   "fact": "海绵没有肠、没有脑、没有神经系统、没有可辨认的器官。",
+   "anchor": "They have no gut, no brain, no nervous system, no discernible organs.",
+   "start": 1770,
+   "end": 1839
+  },
+  {
+   "fact": "海绵中央腔内壁的许多细胞有鞭毛，像领鞭虫一样，被称为 choanocytes。",
+   "anchor": "Many of the cells that line the inside of this little sponge’s central cavity have flagella",
+   "start": 1974,
+   "end": 2065
+  },
+  {
+   "fact": "典型浴用海绵有成千上万个领细胞腔，极大增加拦截微型猎物的机会。",
+   "anchor": "A typical bath sponge would have thousands of these choanocyte chambers.",
+   "start": 3225,
+   "end": 3297
+  },
+  {
+   "fact": "海克尔多次改属名（Sycetta primitiva、Sycettaga primitiva 等，现已不用），但种名 primitive 顽固地保留下来。",
+   "anchor": "but the specific name doggedly remains: primitive.",
+   "start": 4326,
+   "end": 4376
+  },
+  {
+   "fact": "道金斯说自己从不用“高等/低等”或“演化阶梯”这类说法，并认为“primitive”一词应被怀疑地对待。",
+   "anchor": "I never call an animal “lower” or “higher”, nor do I ever use the phrase “evolutionary scale”.",
+   "start": 4745,
+   "end": 4839
+  }
+ ]
+}
