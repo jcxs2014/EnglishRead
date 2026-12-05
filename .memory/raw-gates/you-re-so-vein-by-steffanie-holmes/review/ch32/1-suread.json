@@ -1,0 +1,36 @@
+{
+  "chapter": "ch32",
+  "text": "text/ch32_chapter_32_augustin.txt",
+  "facts": [
+    {
+      "fact": "Augustin 以全大写「WHY DID I DO THAT?」开章，质问自己为何在辩论桌下吻了 Komal。",
+      "anchor": "WHY DID I DO THAT?",
+      "start": 42,
+      "end": 60
+    },
+    {
+      "fact": "他把同一句自责改成小写再问一遍「Why did I do that?」，显示懊悔迅速被别的情绪顶掉。",
+      "anchor": "Why did I do that?",
+      "start": 63,
+      "end": 81
+    },
+    {
+      "fact": "他记得 Komal 尝起来像李子：「She tastes like plums.」",
+      "anchor": "She tastes like plums.",
+      "start": 84,
+      "end": 106
+    },
+    {
+      "fact": "紧接着他承认「I want to do it again.」，欲望压过理智，构成章末钩子。",
+      "anchor": "I want to do it again.",
+      "start": 109,
+      "end": 131
+    },
+    {
+      "fact": "本章标题为 Augustin、正文仅四句，是辩论接吻之后一段无场景、无对话的纯内心插曲。",
+      "anchor": "Chapter 32: Augustin",
+      "start": 0,
+      "end": 20
+    }
+  ]
+}
