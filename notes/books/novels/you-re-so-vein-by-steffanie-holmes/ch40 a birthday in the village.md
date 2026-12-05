@@ -46,7 +46,7 @@ modified: "2026-12-05"
 
 **中文理解**：「在我来的地方，魔法不是希望。它是武器。」
 **关键词**：magic isn’t hope / It’s a weapon
-**为什么这样写**：两句话，两个定义：先否定对方的说法（不是希望），再给自己的说法（是武器）。句式对得极整，语气也因此显得不容商量。全章的立场冲突都压在这十二个词里。
+**为什么这样写**：两句话，两个定义：先否定对方的说法（不是希望），再给自己的说法（是武器）。句式对得极整，语气也因此显得不容商量。全章的立场冲突都压在这两句话里。
 **读者视角提示**：留意这句是回答谁：一个在店里卖蜡烛与符袋的人。两种魔法观撞在一起，谁也没退。
 
 > **原句 6:** "“You’re in danger, and so is Komal.” Dora swallows. “I saw a shadow in the trees, watching you at your cottage. I saw you and Komal standing in front of the Dusk Court council. Tears stream down your face. I saw a perfect circle of blood on a flagstone floor. And I saw Hannah laid out over a large stone beneath the moonlight, a sword swinging for her throat.”"

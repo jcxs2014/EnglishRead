@@ -40,7 +40,7 @@ modified: "2026-12-05"
 **中文理解**：「没错。」他终于转过身来，眼睛与我对上时，那是一双机器的眼睛——冷、清，没有从前为我暗暗烧着的那团火。「我希望我们能忘掉这件不愉快的事，别让它影响改革，也别影响我们的市长竞选。或者其他任何事。」
 **关键词**：the eyes of a machine / devoid of the warm fire / Or anything else
 **为什么这样写**：Correct 一个词就把话钉死，紧接着是「终于转身」——前面他一直不肯看她，这一眼因此格外重。眼睛被比作机器：冷、清，且「没有从前那团火」。末句把要忘的事一件件列出来：改革、竞选，最后加一句 Or anything else——把「其他任何事」也划进该忘的范围。
-**读者视角提示**：这是全章最伤人的一句，伤在最后那五个词：连「别的什么」都不许留下。留意他说话时她还在替他维持体面——手在抖，语气却学着他的平。
+**读者视角提示**：这是全章最伤人的一句，伤在最后那三个词：连「别的什么」都不许留下。留意他说话时她还在替他维持体面——手在抖，语气却学着他的平。
 
 > **原句 5:** "Please. Yell at me. Call my ideas absurd. Throw that bedazzled scarf at my head. Do something that tells me you feel a small spark, too?"
 

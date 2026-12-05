@@ -25,7 +25,7 @@ modified: "2026-12-05"
 
 **中文理解**：——藤蔓从我袖口射出。它们在空气里穿行、扭动，缠上 Kael 的手腕，越收越紧，把刀从半空里夺下来、扔到一边。
 **关键词**：vines shoot from the cuffs / twisting around Kael’s wrist / pluck the blade
-**为什么这样写**：开头是一个破折号，接住上一段被刀光打断的动作；接着四个动词连着走：射出、穿行、缠上、收紧。藤蔓的每个动作都写得像有意志，最后一个动作是「夺下来、扔到一边」——不是挡，是卸。整句没有一句写他的情绪，凶劲全在这些动词里。
+**为什么这样写**：开头是一个破折号，接住上一段被刀光打断的动作；接着动词一个接一个：射出、穿行、缠上、收紧。藤蔓的每个动作都写得像有意志，最后一个动作是「夺下来、扔到一边」——不是挡，是卸。整句没有一句写他的情绪，凶劲全在这些动词里。
 **读者视角提示**：注意这是他自己也陌生的东西：藤蔓从袖口出来，像身体里另有一套反应。这一幕之后，他才开始解释这是什么。
 
 > **原句 3:** "Instead, I turn my ire on Kael. As an ancient vampire, he should be able to overpower me easily, but my fear and rage send more vines to encircle him. I’ve never used them as a weapon before, but when it comes to protecting someone I love…"

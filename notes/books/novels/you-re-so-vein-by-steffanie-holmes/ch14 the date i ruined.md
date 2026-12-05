@@ -48,7 +48,7 @@ modified: "2026-12-05"
 **中文理解**：「他是那种日出前打坐三小时、剩下一天都在骂初级开发人员的人。他还告诉我，他已经把我们的蜜月订好了……在一家止语瑜伽静修营！不，我不嫁他。」
 **关键词**：meditates for three hours / yelling at junior developers / a silent yoga retreat / I’m not marrying him
 **为什么这样写**：两个细节先把人立住：天没亮就打坐，白天冲初级开发人员发脾气；自律和脾气摆在一起，人的样子就出来了。接着甩出蜜月已经订在静修营这件事，荒唐感自己冒出来；末尾一句极短的否定收口，拒绝因此显得干脆，不像撒娇。
-**读者视角提示**：她数落得越细，越像在列一份证据清单；末句的「不嫁」只有三个词，说得又快又干脆。
+**读者视角提示**：她数落得越细，越像在列一份证据清单；末句的「不嫁」又短又干脆，说得像把话摔在桌上。
 
 > **原句 6:** "I’m not the husker, and my little outburst at Sanctus had nothing to do with Alyra’s death. Ask Gideon – he’s the one who wouldn’t let me inside that night. That’s what I was yelling about."
 

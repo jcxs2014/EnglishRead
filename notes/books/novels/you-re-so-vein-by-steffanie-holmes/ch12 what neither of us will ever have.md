@@ -67,7 +67,7 @@ modified: "2026-12-05"
 
 **中文理解**：我想我记得他抱过一个婴儿——一个穿粉色连体衣的女孩。那是我第一次外派前休假回村的时候。我正准备去酒吧见朋友，他抱着她在村绿地边上走，婴儿车上挂满袋子，怀里是一小团活物，他的身体僵着、笨拙，却悄悄透着高兴。
 **关键词**：a girl in a pink onesie / before my first deployment / arms full of a tiny living creature / stiff, awkward, quietly delighted
-**为什么这样写**：记忆从一个具体的小物件开始——粉色的连体衣，然后是时间锚点：第一次外派前的休假。接着是画面：婴儿车挂满袋子，他怀里一小团活物。最后三个词写他的身体——stiff、awkward，却 quietly delighted：僵、笨、又藏不住高兴。笨拙和喜悦并排，比直接写「他很开心」更可信。
+**为什么这样写**：记忆从一个具体的小物件开始——粉色的连体衣，然后是时间锚点：第一次外派前的休假。接着是画面：婴儿车挂满袋子，他怀里一小团活物。最后几个词写他的身体——stiff、awkward，却 quietly delighted：僵、笨、又藏不住高兴。笨拙和喜悦并排，比直接写「他很开心」更可信。
 **读者视角提示**：这段记忆之所以重要，是因为她把「抱孩子」这件事安在了他身上，而不是别人。留意她记得的细节：袋子、连体衣的颜色、他身体的样子——记这么清楚，说明当时她看了很久。
 
 > **原句 9:** "Maybe it’s about unfairness – what cancer is trying to take away from me, what death has already taken from him, what neither of us will ever have."

@@ -60,7 +60,7 @@ modified: "2026-12-05"
 
 **中文理解**：「就是在那儿，在我得到那一吻的一百年之后，我母亲开始想要一个女儿——给我添个妹妹。我和宫廷里名叫 Isabelle 的 Thrall 成了朋友，他们想把她也变成我们的一员。可仪式进行中出了差错，他们三个都死了。」
 **关键词**：one hundred years after / a sister for me / something went wrong / all three of them died
-**为什么这样写**：时间被拉得很长：一百年之后才起了添个妹妹的念头，可见这家人过日子的尺度与人类不同。前半句还是家常的愿望，后半句用 But 一折，something went wrong 说得极轻，重量全压在最后四个词上：all three of them died。三个人是谁，前文已经交代——父亲、母亲、朋友。一句之内，家重新没有了。
+**为什么这样写**：时间被拉得很长：一百年之后才起了添个妹妹的念头，可见这家人过日子的尺度与人类不同。前半句还是家常的愿望，后半句用 But 一折，something went wrong 说得极轻，重量全压在最后五个词上：all three of them died。三个人是谁，前文已经交代——父亲、母亲、朋友。一句之内，家重新没有了。
 **读者视角提示**：他把最重的事说得最轻：出了差错，三个人都死了。这种说法本身就是他的性格——事情再疼，也要按顺序讲完。
 
 > **原句 8:** "I can’t say out loud why I’m still in Argleton – not because of Papa, but because I’ve screwed up my life so bad that I don’t know how to fix it."

@@ -33,7 +33,7 @@ modified: "2026-12-05"
 **中文理解**：他轻轻退开，把每一个拒绝他的机会都留给我。让我跑。可我被钉在原地。像被 Irene 施了冰冻魔法。可那是他。是他，比我想承认的更久。
 **关键词**：giving me every opportunity / rooted in place / It’s been him / longer than I care to admit
 **为什么这样写**：这一段的节奏是三次停顿：退开、给机会、她不动。rooted in place 是身体的答案，比任何心理描写都直接。最后两句「是他/是他很久了」重复同一个字，第二句加上时间，等于承认了一件她一直不肯承认的事。
-**读者视角提示**：留意「让我跑」这个短句：三个词独立成句，把退路摆在她面前，也让她的不动更有分量。
+**读者视角提示**：留意「让我跑」这个短句：两个词独立成句，把退路摆在她面前，也让她的不动更有分量。
 
 > **原句 4:** "He raises an eyebrow. His mouth curves – smug, amused, unbearably kissable. “No, it’s because you attract danger the way I attract… votes.”"
 
