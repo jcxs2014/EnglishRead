@@ -1,0 +1,55 @@
+{
+ "book": "you-re-so-vein-by-steffanie-holmes",
+ "chapter": "ch00",
+ "text": "notes/books/novels/you-re-so-vein-by-steffanie-holmes/text/ch00_front_matter_gazette_articles_and_poster.txt",
+ "facts": [
+  {
+   "fact": "报道一：Chirag Ahuja（本地餐馆老板、Argleton Axolotls 板球队队长、以奇思妙想著称）退出镇长竞选。",
+   "anchor": "Chirag Ahuja – local restaurateur, captain of the Argleton Axolotls cricket team, and delighter in all things whimsical – is pulling out of the mayoral race.",
+   "start": 134,
+   "end": 291
+  },
+  {
+   "fact": "引述他本人的话：癌症复发，他决定——其实是妻子 Diya 决定、他也承认她事事正确——最好把重心放在健康上。",
+   "anchor": "my cancer has come back, and I’ve decided – that is, my wife, Diya, has decided, and I concede she is correct in all things – that it’s best to focus on my health.",
+   "start": 437,
+   "end": 600
+  },
+  {
+   "fact": "他原先的政纲「Bold, Bright, and Beautiful」之下，计划把老磨坊改成过山车乐园来吸引更多家庭。",
+   "anchor": "attract more families to the village by turning the Old Mill into a roller-coaster park.",
+   "start": 791,
+   "end": 879
+  },
+  {
+   "fact": "报道判断：Ahuja 退选后，本地议员 Augustin Durant 将以压倒性多数胜出，他的政纲是可靠、稳健财政、反对夜班公交。",
+   "anchor": "will take the vote in a sweeping majority.",
+   "start": 1080,
+   "end": 1122
+  },
+  {
+   "fact": "报道二：「游击园丁」数周来夜里在村里多处留下花丛；在村里未破的凶案之后这是个受欢迎的消遣，但执法部门担心其夜间活动可能转为恶意。",
+   "anchor": "It’s a welcome distraction after the unsolved murders in the village, although law enforcement is concerned that the Guerilla Gardener’s night-time activities could turn malicious.",
+   "start": 1644,
+   "end": 1824
+  },
+  {
+   "fact": "Haynes 警督说按镇条例花坛算乱涂乱画，建议园丁把活动限制在自家份地里，免得招惹他的怒火。",
+   "anchor": "I suggest they confine their activities to their own allotment, lest they incur my wrath.",
+   "start": 1986,
+   "end": 2075
+  },
+  {
+   "fact": "海报：Augustin Durant 已做了十年议会成员；紧接着一句写他「有责任心、值得信赖，而且毫无个性」。",
+   "anchor": "Augustin Durant has served the residents of Argleton and the surrounding county as a council member for the last ten years.",
+   "start": 2148,
+   "end": 2271
+  },
+  {
+   "fact": "海报的最后一行是写给 Komal Ahuja 的话：能不能别再乱动我的海报。",
+   "anchor": "Komal Ahuja, will you kindly STOP messing with my posters?",
+   "start": 2841,
+   "end": 2899
+  }
+ ]
+}
