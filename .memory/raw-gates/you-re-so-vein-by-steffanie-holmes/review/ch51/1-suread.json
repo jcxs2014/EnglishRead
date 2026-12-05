@@ -1,0 +1,54 @@
+{
+  "chapter": "ch51",
+  "text": "text/ch51_chapter_51_komal.txt",
+  "facts": [
+    {
+      "fact": "开篇：奥古斯丁白天陷入死睡，科玛尔用应急毯把他从头到脚裹严、连脚和头都不留缝，防止阳光透入；风暴整日肆虐。",
+      "anchor": "AUGUSTIN DROPS INTO A DEAD sleep",
+      "start": 36,
+      "end": 68
+    },
+    {
+      "fact": "科玛尔反复推演后认定：在法律修改、汉娜不再被视为威胁、husker 落网之前，两人不能在一起；她决定亲手抓 husker，并困惑凶手为何从人类转向吸血鬼、为何存血不饮。",
+      "anchor": "Why save the blood instead of drinking it?",
+      "start": 884,
+      "end": 926
+    },
+    {
+      "fact": "雨势稍缓，两人走上石阵；科玛尔介绍这是没有公路、只有她持有降落执照的旅游点，德鲁伊与 Wiccan 团体、Nevermore Coven 都在此举行仪式。",
+      "anchor": "I’m the only tour operator who has a license to land.",
+      "start": 2784,
+      "end": 2837
+    },
+    {
+      "fact": "电台播报：维多利亚时代排水系统在洪水中垮塌，Argleton 中心被数英尺深的水淹没，居民已及时撤往 Black Crag。",
+      "anchor": "The old Victorian stormwater system collapsed",
+      "start": 4345,
+      "end": 4390
+    },
+    {
+      "fact": "科玛尔发现自家平房全淹、父母被困屋顶；奥古斯丁先看见屋顶一串彩灯拼出“HELP”。",
+      "anchor": "a string of fairy lights on the roof spells",
+      "start": 5963,
+      "end": 6006
+    },
+    {
+      "fact": "旅游直升机 Aishwarya 没有救援吊索，奥古斯丁需要血才能把藤蔓强化成承重绳；科玛尔拉开衣领说“咬我，吸血鬼”，他咬下后她陷入极乐幻象。",
+      "anchor": "“Bite me, vampire.”",
+      "start": 8557,
+      "end": 8576
+    },
+    {
+      "fact": "救援顺序：先用藤蔓吊索把父亲（Papa）吊上滑橇，再救母亲（Mamma）；父亲说 Preeti 与双胞胎已先逃出。",
+      "anchor": "Papa reaches the skids.",
+      "start": 12605,
+      "end": 12628
+    },
+    {
+      "fact": "章末钩子：一阵狂风把直升机压向树梢，藤蔓被树枝齐刷刷割断，奥古斯丁坠入下方翻涌的洪水。",
+      "anchor": "Augustin drops into the churning waters below.",
+      "start": 14331,
+      "end": 14377
+    }
+  ]
+}
