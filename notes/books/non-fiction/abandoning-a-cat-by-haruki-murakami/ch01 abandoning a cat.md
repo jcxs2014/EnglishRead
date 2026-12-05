@@ -8,7 +8,7 @@ modified: "2026-12-05"
 ## 概览
 
 - **出处**：Haruki Murakami, *Abandoning a Cat: A Personal Story*，Philip Gabriel 英译（Alfred A. Knopf, 2026）；原日文刊于《文藝春秋》（Bungei-shunju），英文版曾以稍异形式刊于《The New Yorker》
-- **作者**：村上春树（1949— ），日本小说家；父亲村上千秋是国语教师、京都寺院住持之子
+- **作者**：村上春树（1949— ），日本小说家；父亲是国语教师、京都寺院住持之子
 - **章节定位**：全书正文首篇，书内无 Part、无编号；以童年弃猫的记忆为起点，追索父亲的家族、战争经历与父子关系。书末另有 *Afterword: A Tiny Fragment of History*
 - **字符数**：55,472（text/ 提取件，约 9,900 词）
 - **一句话主旨**：一只被丢弃却自己回家的猫，引出父亲作为僧人之子、被战争征召、在中国战场辗转的普通一生；村上追问父亲如何幸存、创伤如何传给下一代，最终确认"我"的存在只是偶然，而每个无名个体仍要背负并传递自己的历史
@@ -90,7 +90,7 @@ modified: "2026-12-05"
 
 **关键词**：praying for / died in the war / Japanese soldiers / the Chinese / their enemy
 
-**为什么这样写**：这一问一答揭开了仪式的对象：父亲祈祷的不只是己方死者，也包括敌方死者。短短两句把"敌人"与"人"并置，说明父亲的战争记忆不是胜负叙事，而是一份道德负担；这也是全篇理解父亲的关键——他每天早晨面对的不是荣耀，而是死者。
+**为什么这样写**：这一问一答揭开了仪式的对象：父亲祈祷的不只是己方死者，也包括敌方死者。短短两句把"敌人"与"人"并置，说明父亲的战争记忆不是胜负叙事，而是一份道德负担；这也是全篇理解父亲的关键——他面对的不是荣耀，而是死者。
 
 **句子结构**：第一句用 Once, when I was a child 引出提问，whom he was praying for 作 asked 的宾语；第二句 And he replied that... 用间接引语回答；第三句是名词性补充（His fellow Japanese soldiers...as well as the Chinese...），把两类死者并列，没有谓语动词，像一份名单。
 
@@ -138,7 +138,7 @@ modified: "2026-12-05"
 
 **关键词**：matter-of-factly / the execution / struggle / show any fear / eyes closed / decapitated
 
-**为什么这样写**：全章最沉重的一段，却用最平的语调写。matter-of-factly 既是父亲的讲述方式，也是作者的叙述方式；不写血、不写喊叫，只写受害者闭眼坐着，然后一个短句 And he was decapitated. 把死亡砸下来。平静与残酷的落差，比任何渲染都更有力。
+**为什么这样写**：全章极沉重的一段，却用最平的语调写。matter-of-factly 既是父亲的讲述方式，也是作者的叙述方式；不写血、不写喊叫，只写受害者闭眼坐着，然后一个短句 And he was decapitated. 把死亡砸下来。平静与残酷的落差，比任何渲染都更有力。
 
 **句子结构**：第一句用 how 从句概括讲述方式；第二句用 Though 让步，再接 didn’t...didn’t...but just sat... 三个否定与动作并列，写受害者的镇定；第三句只有四个词，主语 he 承接前句，被动语态 was decapitated 把施暴者隐去。
 
