@@ -1,0 +1,43 @@
+{
+ "book": "25-dates-of-christmas-by-kathryn-freeman",
+ "chapter": "ch05",
+ "text": "notes/books/novels/25-dates-of-christmas-by-kathryn-freeman/text/ch05_december_5th.txt",
+ "facts": [
+  {
+   "fact": "第五天任务：去攀岩。",
+   "anchor": "The advent window for day five had read simply Go Climbing.",
+   "start": 118,
+   "end": 177
+  },
+  {
+   "fact": "卢克为了陪科林辞掉了户外中心的工作。",
+   "anchor": "I left to spend time with Colin. Like you did.",
+   "start": 2571,
+   "end": 2617
+  },
+  {
+   "fact": "安娜请了无薪长假，圣诞节后回原医院工作。",
+   "anchor": "The hospital gave me extended leave. Unpaid, but I go back to my old job after Christmas.",
+   "start": 2622,
+   "end": 2711
+  },
+  {
+   "fact": "卢克说安娜给了科林照护、安慰和情感支持；自己只是让他累到暂时忘记生病。",
+   "anchor": "You gave him what he needed; care, comfort, emotional support.",
+   "start": 3978,
+   "end": 4040
+  },
+  {
+   "fact": "卢克问安娜是否决定怎么处理科林的骨灰。",
+   "anchor": "Have you decided what to do with Colin’s ashes yet?",
+   "start": 14043,
+   "end": 14094
+  },
+  {
+   "fact": "安娜问卢克能否回原职，他含糊说「在考虑各种选择」。",
+   "anchor": "I’m exploring my options,” he evaded.",
+   "start": 13947,
+   "end": 13984
+  }
+ ]
+}
