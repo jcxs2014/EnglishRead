@@ -1,0 +1,48 @@
+{
+  "chapter": "ch18",
+  "text": "text/ch18_chapter_18_augustin.txt",
+  "facts": [
+    {
+      "fact": "Hannah 在派对前给 Augustin 发消息，让他 Tell me what Komal wears! Send me a photo if you can sneak one，说要据此给 Komal 做配套围巾，还因为 you’re in love with her 愿意给折扣。",
+      "anchor": "Tell me what Komal wears! Send me a photo if you can sneak one",
+      "start": 74,
+      "end": 136
+    },
+    {
+      "fact": "Augustin 浑身发抖地逃离派对；Gideon 在后面喊他，他置之不理，把 Gideon 和 Alaric 留下来应付 the delegates。",
+      "anchor": "I’M SHAKING AS I FLEE the party",
+      "start": 239,
+      "end": 270
+    },
+    {
+      "fact": "Augustin 想到 Lord Alaric Valerian 可以为了真爱打破亲族规则，而自己既没有 Lord 头衔、也没有 Lady of Agony 站在自己这边，还须替 Hannah 着想。",
+      "anchor": "Men like Lord Alaric Valerian get to break the rules",
+      "start": 463,
+      "end": 515
+    },
+    {
+      "fact": "Dante di Sangro 走上被雨淋湿的车道挡住 Augustin 的去路，说 It’s been years, Augustin. I thought that we could talk.",
+      "anchor": "Dante di Sangro steps onto the rain-soaked driveway, blocking my escape.",
+      "start": 785,
+      "end": 857
+    },
+    {
+      "fact": "Augustin 把 Dante 推得跌进一丛需要修剪的 Escallonia 灌木，自己冲过车道尽头逃走。",
+      "anchor": "sending him sprawling into an Escallonia bush that desperately needs a prune",
+      "start": 1249,
+      "end": 1325
+    },
+    {
+      "fact": "Dante 在 Augustin 身后喊 I was in love with her!，说他失去了她，也失去了 Augustin；Augustin 心里承认自己知道，因为胸口像被掏空。",
+      "anchor": "“I was in love with her!” Dante yells after me",
+      "start": 1446,
+      "end": 1492
+    },
+    {
+      "fact": "Augustin 断定 Komal 厌恶自己、不要他靠近她和她的家人，于是决定让 Conclave 一切顺利以保住 Hannah 的希望，并必须忘记 Komal Ahuja。",
+      "anchor": "Which means I must forget Komal Ahuja.",
+      "start": 2200,
+      "end": 2238
+    }
+  ]
+}
