@@ -1,0 +1,54 @@
+{
+  "chapter": "ch54",
+  "text": "text/ch54_chapter_54_komal.txt",
+  "facts": [
+    {
+      "fact": "Nevermore Coven 的 Beth 发消息给 Komal，说全伙已备好剑、口袋塞满大蒜，随时跟进魔法吸血鬼法庭帮她找 Hannah（Arabella 仍坚称大蒜无用、也拒穿大蒜味香水）。",
+      "anchor": "with swords drawn and our pockets stuffed with garlic",
+      "start": 154,
+      "end": 207
+    },
+    {
+      "fact": "Komal 乘 Aishwarya（加满 Reginald 弄来的俄罗斯航空燃油）按 Augustin 给的坐标飞到海边，站在冷风里的海滩上。",
+      "anchor": "With Aishwarya full of Reginald’s Russian jet fuel",
+      "start": 373,
+      "end": 423
+    },
+    {
+      "fact": "Augustin 在 Komal 眼前挥手破幻，现出伸入海中、通向圆形岛屿巨堡的石头长堤——即 Dusk Court。",
+      "anchor": "a dramatic stone causeway juts out into the ocean",
+      "start": 961,
+      "end": 1010
+    },
+    {
+      "fact": "Augustin 警告：未受 Thrall 的人类禁止入庭，他和 Dante 已违反所有律法，劝 Komal 不要同行；Komal 坚持要去，理由是若两人被杀，总得有人照顾 Hannah。",
+      "anchor": "Un-Thralled humans are forbidden at court",
+      "start": 1630,
+      "end": 1671
+    },
+    {
+      "fact": "Augustin 伸手扶 Komal 上长堤，Komal 拒绝、自己爬上去——她决定不再靠别人给自己幸福，也接受 Augustin 心里只有 Hannah。",
+      "anchor": "I ignore his outstretched hand and scramble up on my own",
+      "start": 2342,
+      "end": 2398
+    },
+    {
+      "fact": "Augustin 介绍门前两尊巨像为 Dusk Court 的创始人 Pythagoras 与 Empedocles。",
+      "anchor": "Pythagoras and Empedocles, two of the founders of Dusk Court",
+      "start": 3681,
+      "end": 3741
+    },
+    {
+      "fact": "Augustin 让 Komal 在雕像厅等候、别碰任何东西，随后把手按上巨像的手当众消失，只剩 Komal 独自面对石怪雕像。",
+      "anchor": "Wait here. Don’t touch anything.",
+      "start": 5241,
+      "end": 5273
+    },
+    {
+      "fact": "章末钩子：两人被带入玻璃穹顶圆厅，Hannah 站在祭坛中央，手臂伤口流血、滴入坛上迷宫沟槽，四周黑袍祭司围着不转身。",
+      "anchor": "Her lip trembles as blood drips from a wound in her arm",
+      "start": 6888,
+      "end": 6943
+    }
+  ]
+}
