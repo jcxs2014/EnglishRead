@@ -1,0 +1,55 @@
+{
+ "book": "a-bargain-of-bones-by-esther-whitt",
+ "chapter": "ch01",
+ "text": "notes/books/novels/a-bargain-of-bones-by-esther-whitt/text/ch01_1_seraphina.txt",
+ "facts": [
+  {
+   "fact": "黎明前最后一只亡者停止移动，她仍按规矩在空地守满一刻钟静默，才开口宣布清场。",
+   "anchor": "stopped moving a little before dawn",
+   "start": 50,
+   "end": 85
+  },
+  {
+   "fact": "她决定报告里写四十三具，收尸队若数出四十一或四十五就按收尸队的算。",
+   "anchor": "I'd put forty-three in the report",
+   "start": 10015,
+   "end": 10048
+  },
+  {
+   "fact": "Petra 十七岁、瘦，双手举成人规格的铁剑劈木桩，第四击时剑脱手飞进泥里。",
+   "anchor": "She was seventeen and thin.",
+   "start": 13273,
+   "end": 13300
+  },
+  {
+   "fact": "Petra 从二遍钟起就在训练场练剑，还没吃东西，被要求吃完再练。",
+   "anchor": "Since second bell, Knight-Consecrate.",
+   "start": 16504,
+   "end": 16541
+  },
+  {
+   "fact": "Rector Tull 捏着 Petra 手上的血泡，说这是“蒙福印记之始”，两名记室在蜡板上记下样式与深度。",
+   "anchor": "the first of the markings of the blessed",
+   "start": 19034,
+   "end": 19074
+  },
+  {
+   "fact": "她回答 Tull 自己十五岁就被认定印记，当时母亲下葬刚满三周。",
+   "anchor": "Fifteen, Rector.",
+   "start": 21417,
+   "end": 21433
+  },
+  {
+   "fact": "她右手握住 Dawnblade 剑柄却拔不出来，抽筋从手腕窜到肩，膝盖弯了下去。",
+   "anchor": "The sword stayed in its sheath.",
+   "start": 26452,
+   "end": 26483
+  },
+  {
+   "fact": "守望线把亡者震退后，她胸口漏掉一拍心跳，随即把这次异样归为今晨清场之伤的代价。",
+   "anchor": "where the next beat should have been",
+   "start": 29140,
+   "end": 29176
+  }
+ ]
+}

@@ -25,22 +25,22 @@ modified: "2026-12-05"
 
 **中文理解**：其中一具生前是个留长辫的女人。辫子没有烧掉，就横在她头边的泥里，又黑又整齐。
 **关键词**：long braid、had not burned、dark and neat
-**为什么这样写**：全场四十多具尸体，她只详细写一条辫子。火把身体烧成 rough shape of people，却偏偏留下最像人的那一处；dark and neat 两个偏褒义的词放在焦土里，构成一种不合时宜的整洁，比直接写惨更刺人。上一段她刚承认自己的眼睛想滑开、而她不许它们滑开——这条辫子就是她逼自己看住的地方。
+**为什么这样写**：全场四十多具尸体，她只详细写一条辫子。火把身体烧成 rough shape of people，却偏偏留下最像人的那一处；dark and neat 两个偏褒义的词放在焦土里，构成一种不合时宜的整洁，比直接写惨更刺人。同一段的前面她刚承认自己的眼睛想滑开、而她不许它们滑开——这条辫子就是她逼自己看住的地方。
 **读者视角提示**：这条辫子不会在情节里回收。它的作用是让“四十三个”这个数字先长出一张具体的脸。
 
-> **原句 3:** "Each layer smothered a little of the heat. Not the pain, the heat, and the heat was what mattered. Heat made the fingers twitch, and a sword hand that twitched was no sword hand at all."
-
-**中文理解**：每缠一层，就压住一点热。不是痛，是热——热才是要紧的。热让手指发抖，而一只发抖的剑手根本不算剑手。
-**关键词**：smothered、Not the pain, the heat、sword hand
-**为什么这样写**：她在给自己缠伤，脑子里算的却是这只手还能不能用。叙述把痛降级成可忽略项，把热升格为敌人：痛只是感受，热会让手指抖，手指一抖，职业身份就作废。“a sword hand that twitched was no sword hand at all” 用同语反复下判决，句式和她的处境一样没有退路。这一段越冷静，后文手拔不出剑就越像一笔早已记下的账。
-**读者视角提示**：注意她把身体拆成零件来评估（手指、肌腱、剑手），这是九年的职业习惯，也是她后来能忍受被当成器皿的原因。
-
-> **原句 4:** "The old burns started at the knuckles. White and ropy, they ran up the back of my hand and wrapped around my wrist. Each year's scars lay over the last, until the skin there had no grain left."
+> **原句 3:** "The old burns started at the knuckles. White and ropy, they ran up the back of my hand and wrapped around my wrist. Each year's scars lay over the last, until the skin there had no grain left."
 
 **中文理解**：旧伤从指节开始。白而粗粝，像绳子一样爬上手背、绕住手腕。每一年的疤盖住上一年的，直到那里的皮肤再也没有纹理。
 **关键词**：ropy、Each year's scars、no grain left
 **为什么这样写**：ropy 把愈合的疤写成绳索，grain（皮纹、木纹）被磨掉则意味着皮肤失去了质地——她的右臂成了一张逐年叠加的账页。动词是 lay over（覆盖上去），不是 heal（愈合）；叙述者不控诉，只呈现层数，读者自己算出她这些年被烧过多少次。
 **读者视角提示**：把年和疤绑在一起的写法，稍后会被 Rector 的话语闭环——同一套损耗，在教团口中是恩典。
+
+> **原句 4:** "Each layer smothered a little of the heat. Not the pain, the heat, and the heat was what mattered. Heat made the fingers twitch, and a sword hand that twitched was no sword hand at all."
+
+**中文理解**：每缠一层，就压住一点热。不是痛，是热——热才是要紧的。热让手指发抖，而一只发抖的剑手根本不算剑手。
+**关键词**：smothered、Not the pain, the heat、sword hand
+**为什么这样写**：她在给自己缠伤，脑子里算的却是这只手还能不能用。叙述把痛降级成可忽略项，把热升格为敌人：痛只是感受，热会让手指抖，手指一抖，职业身份就作废。“a sword hand that twitched was no sword hand at all” 用同语反复下判决，句式和她的处境一样没有退路。这一段越冷静，后文手拔不出剑就越像一笔早已记下的账。
+**读者视角提示**：注意她把身体拆成零件来评估（手指、肌腱、剑手），这是九年的职业习惯，也是她后来能忍受被当成器皿的原因。
 
 > **原句 5:** "The report came before the infirmary, because that was the order things went in. A knight who went to the infirmary first had decided her arm mattered more than what she'd seen."
 
@@ -70,9 +70,9 @@ modified: "2026-12-05"
 **为什么这样写**：Rector 不责骂，他把痛重新命名：颤抖成了聆听，水泡成了印记。命名的同时，他的拇指还按着水泡不放——语言与身体动作之间没有任何缓冲，这就是权力的完整形态：先造成痛，再解释痛的意义。句子从“他的手”开始，而不是从“他说”开始，读者先看见动作，才听见道理。
 **读者视角提示**：留意 listen（聆听）：在这套话语里，受苦的人永远是听的一方，说话的是神意；而神意的代言人正捏着她的手。
 
-> **原句 9:** "He rubbed the blisters and told me the fire came to those who had made room for it, and I believed him. That night I fell asleep holding my hands against my chest. For the first time since the funeral, someone had looked at them and seen something worth keeping."
+> **原句 9:** "I was fifteen. My mother had been in the ground three weeks, and our house had already gone to someone else. My hands had been shaking then too. He rubbed the blisters and told me the fire came to those who had made room for it, and I believed him. That night I fell asleep holding my hands against my chest. For the first time since the funeral, someone had looked at them and seen something worth keeping."
 
-**中文理解**：他搓着我的水泡，告诉我火会来到那些为它腾出地方的人身上，而我信了他。那天夜里我抱着双手睡着。葬礼之后第一次，有人看着它们，看见了值得留下的东西。
+**中文理解**：我十五岁。母亲下葬刚满三周，我们的房子已经归了别人。那时我的手也在抖。他搓着我的水泡，告诉我火会来到那些为它腾出地方的人身上，而我信了他。那天夜里我抱着双手睡着。葬礼之后第一次，有人看着它们，看见了值得留下的东西。
 **关键词**：I believed him、holding my hands against my chest、something worth keeping
 **为什么这样写**：这一段解释了上一段为什么可怕——同一套话她十五岁就听过，而且信了。holding my hands against my chest 是一个孩子护住被认可之物的动作；since the funeral 三个词交代了母亲刚下葬、房子已归他人，她的被遗弃与这次“被看见”挨得太近，所以她把伤害当成了收留。全章最狠的一句不是 Tull 说的，是她自己承认的 I believed him。
 **读者视角提示**：她此刻的沉默不是懦弱，是认出了自己。要判断她后面每一次让步，都得回到这个十五岁。
@@ -109,7 +109,7 @@ modified: "2026-12-05"
 
 **中文理解**：这就是那件事。我存在的唯一用途。教团养我的唯一理由，我此刻站在这道墙上的唯一理由——否则我就该躺在雾里，张着嘴。
 **关键词**：The one thing I was for、the only reason、with my mouth open
-**为什么这样写**：三句都是定义句，她在用教团的语言给自己定价：能拔剑就值得被喂饭，不能拔剑就相当于尸体。最刺人的是 with my mouth open——开场她盯着四十多具张着嘴的尸体看，现在她用同一个姿势形容自己报废后的样子。前后呼应不靠形容词，靠一个身体细节。
+**为什么这样写**：三句都是定义句，她在用教团的语言给自己定价：能拔剑就值得被喂饭，不能拔剑就相当于尸体。最刺人的是 with my mouth open——开场她盯着四十多具下颌松垂的尸体看，现在她用同一个姿势形容自己报废后的样子。前后呼应不靠形容词，靠一个身体细节。
 **读者视角提示**：本章真正被拔掉的不是剑，是“我为什么还活着”的答案。她的自我价值完全挂在功能上，这也解释了下一章她为什么不肯停下来。
 
 > **原句 15:** "An empty space where the next beat should have been. Not fear. I knew what fear did to a heart, and this wasn't that."
