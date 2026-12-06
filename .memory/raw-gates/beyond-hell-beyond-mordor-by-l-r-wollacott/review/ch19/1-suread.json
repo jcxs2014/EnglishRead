@@ -1,0 +1,82 @@
+{
+  "book": "beyond-hell-beyond-mordor-by-l-r-wollacott",
+  "chapter": "ch19",
+  "text": "notes/books/novels/beyond-hell-beyond-mordor-by-l-r-wollacott/text/ch19_the_long_debate.txt",
+  "facts": [
+    {
+      "fact": "长篇辩论结束后，卡帕（Cappa）重重坐到座位上叹气，只盼能吃喝，再也不想经历这种冗长辩论。",
+      "anchor": "Cappa sat down heavily on a seat and sighed. It was over. Finally, he could eat and drink something. He hoped to never experience that level of tedious debate ever again!",
+      "start": 0,
+      "end": 170
+    },
+    {
+      "fact": "国王先追问罗马旧大陆的知识（幸而不知罗马—赫尔维蒂—波伊战争），再追问神话、神祇与一切魔法之事，哈德里安（Hadrian）被召来作答。",
+      "anchor": "First the King wanted to know as much as possible about the Old World of the Romans, albeit thankfully he did not know about the Roman–Helvetii–Boii wars. Then a discussion on myths, deities and anything magical. Hadrian had been summoned to give the answers.",
+      "start": 286,
+      "end": 545
+    },
+    {
+      "fact": "国王转向弗伦皮（Flumpi），花了一个多小时感谢她与洪德（hunds）的牺牲，并特别记下克林卡（Klinka）的勇敢。",
+      "anchor": "From here the King moved to Flumpi, where he spent over an hour thanking her and the hunds for their sacrifice. He then asked for every detail about the Bridge Battle and especially took note of Klinka’s bravery.",
+      "start": 708,
+      "end": 920
+    },
+    {
+      "fact": "弗伦皮被单独留下与国王科洛（Kollo）密谈；卡帕请求保留心灵联结以探知国王对洪德的想法，被她一个眼神拒绝。",
+      "anchor": "In this side chamber, Aarun, Khazumar, Atronius and Kol soon joined him, Porta close behind. Flumpi had surprisingly been asked to remain with King Kollo for further private discussions that no one was permitted to hear.",
+      "start": 1670,
+      "end": 1890
+    },
+    {
+      "fact": "科尔（Kol）自愿接下西境王国远征，理由是五十年前他父亲曾率舰队勘察过那片海岸。",
+      "anchor": "“I will,” Kol accepted. “My father surveyed their shoreline with the fleet fifty years ago. It would seem fate has had a hand in delivering this task to me.”",
+      "start": 5213,
+      "end": 5370
+    },
+    {
+      "fact": "卡祖玛（Khazumar）答应陪卡帕前往被遗忘之地，并说两千多年来没有矮人踏足那里，连那里是否还有人都不确定。",
+      "anchor": "Khazumar frowned. “If you went there alone, you would end up dead, so I guess I will go with you. As regards the name of that land, it is quite literal. No dwarf has set foot there for over twenty centuries. No one even knows if there are people there anymore, let alone who they are and what allegiance they are likely to have regarding Hadea.”",
+      "start": 5663,
+      "end": 6008
+    },
+    {
+      "fact": "在繁殖地，女王萨齐（Sadzie）的五名护卫围攻弗伦皮，用爪牙轮番从两侧取血，萨齐无意干预。",
+      "anchor": "As she approached the main clearing it did not look good as five of the Queen’s bodyguards quickly surrounded her. With one snapping at her from one direction that she blocked, another would draw blood with a claw or teeth from the opposite angle. It was the time-honoured method of death for banished hund, and Sadzie had no intention of intervening.",
+      "start": 9713,
+      "end": 10064
+    },
+    {
+      "fact": "萨齐最终答应在首次收成之后到国王河浅滩与科洛会面商谈，并命弗伦皮治伤后回去复命、不许再回繁殖地。",
+      "anchor": "“Take my answer to this Kollo and tell him I will meet him there after the first harvest of the dwarves to discuss this matter further. Now go and get those wounds tended, then return to your dwarves, but do not come back here again.”",
+      "start": 15436,
+      "end": 15670
+    }
+  ],
+  "relations": [
+    "Cappa—Porta：卡帕的部下，值勤十六小时后被派去传令让守卫休整",
+    "Cappa—Flumpi：心灵联结的伙伴，卡帕请求保留联结被弗伦皮拒绝",
+    "Cappa—Kol：同席议事，卡帕信任他却难以喜欢他",
+    "Cappa—Khazumar：朋友，卡祖玛答应陪他远征被遗忘之地",
+    "Kol—Khazumar：同席的矮人将领，彼此不服、暗存竞争",
+    "Flumpi—Sadzie：母女，弗伦皮是遭放逐的女儿",
+    "Bint—Flumpi：宾特是弗伦皮的护卫，萨齐看出她为护弗伦皮会弑君",
+    "Kollo III—Flumpi：矮人国王与洪德使者，单独密谈并托她向洪德女王传和平契约",
+    "Aarun—Kol：精灵领主与矮人将领，就「信任需靠赢得」公开对立"
+  ],
+  "numbers": [
+    "over an hour",
+    "another hour",
+    "fifty years ago",
+    "over twenty centuries",
+    "five of the Queen’s bodyguards",
+    "ten thousand",
+    "one tenth",
+    "over five years",
+    "three hundred years ago",
+    "twenty thousand dwarves",
+    "two full dwarven divisions",
+    "within a week",
+    "first harvest",
+    "six months"
+  ]
+}

@@ -51,7 +51,7 @@ modified: "2026-12-06"
 
 > **原句 6:** "“I have just left the dwarven King, Kollo III, who wishes for peace. Their war with the orcs and goblins is reaching a climax and they need every warrior in the southern peninsula not guarding the northern mountains against us. He offers peace and a pact that gives us all these lands to be ours permanently. He asks us to help fight the enemy. If the dwarves fail, we are next.”"
 
-**中文理解**：Flumpi 说：我刚从矮人国王 Kollo 三世那里来，他希望和平。他们与兽人、哥布林的战争正到紧要关头，需要把每一个战士都调去南方半岛，而不是留在北方山区防备我们。他提出和平与盟约，把这些土地永久给我们。他请我们帮忙对抗敌人。如果矮人失败，下一个就是我们。
+**中文理解**：Flumpi 说：我刚从矮人国王 Kollo 三世那里来，他希望和平。他们与兽人、哥布林的战争正到紧要关头，需要南方半岛的每一个战士——那些没有留在北方山区防备我们的人。他提出和平与盟约，把这些土地永久给我们。他请我们帮忙对抗敌人。如果矮人失败，下一个就是我们。
 **关键词**：wishes for peace / permanently / help fight / we are next
 **为什么这样写**：提案的结构很清晰：现状（战争到紧要关头）、条件（土地永久归 hund）、义务（参战）、后果（矮人败则 hund 亡）。"If the dwarves fail, we are next" 是最有说服力的一句——不是道义，是存亡顺序。Flumpi 复述得几乎像外交文书，说明她已经学会了这套语言。
 **读者视角提示**：注意她说的是「他提出」，不是「他请求」；她把自己放在平等谈判的位置上。
