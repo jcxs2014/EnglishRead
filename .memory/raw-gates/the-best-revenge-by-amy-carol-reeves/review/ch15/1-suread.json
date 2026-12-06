@@ -1,0 +1,55 @@
+{
+ "book": "the-best-revenge-by-amy-carol-reeves",
+ "chapter": "ch15",
+ "text": "notes/books/novels/the-best-revenge-by-amy-carol-reeves/text/ch15_chapter_15.txt",
+ "facts": [
+  {
+   "fact": "Rebecca 将 Chad 最新 Instagram 帖子的截图发给 Natalie 和 Hannah。帖子是一张白马克杯茶的照片，配文说写作截止日期临近、自己正在感冒，并承认自己在电视采访前吃了感冒药。",
+   "anchor": "Rebecca did send Natalie and me a screenshot of Chad’s latest Instagram post.",
+   "start": 425,
+   "end": 502
+  },
+  {
+   "fact": "James 告诉 Hannah 自己看了采访，笑着称其为 Bludie dumpster fire!，并说他原以为 Chad Warwick 会更圆滑。",
+   "anchor": "“You watched the interview, right?” He chuckles and takes a sip of tea. “Bludie dumpster fire! I thought Chad Warwick was smoother.",
+   "start": 1001,
+   "end": 1132
+  },
+  {
+   "fact": "Hannah 下午在书架旁发现 Aubrey 抱膝瘫坐、睫毛膏被泪水冲花；Aubrey 说自己的继父是 dickwad，擅自闯进她的生活并对她指手画脚。",
+   "anchor": "My stepdad is a dickwad. He thinks he can just sail into my life and tell me what to do.",
+   "start": 2255,
+   "end": 2343
+  },
+  {
+   "fact": "Aubrey 说因为妈妈 knocked up，她现在必须和继妹 Ella 共用一间房。",
+   "anchor": "I have to share a room with my stepsister, Ella, now because Mom is knocked up.",
+   "start": 2363,
+   "end": 2442
+  },
+  {
+   "fact": "Hannah 提议让 Aubrey 主持每周播客，并说小录音室会在 early January 完工；Aubrey 答应主持，并承诺 I can keep it clean.。",
+   "anchor": "We’ll have the little studio finished by early January. I’ve heard the way you smear Ayn Rand and Twilight.",
+   "start": 3421,
+   "end": 3528
+  },
+  {
+   "fact": "Alex 问 Hannah 对 James 说了什么，Hannah 说只说了 Chad 是她的前男友；Alex 警告她 I think you're treading on some thin ice, Han.，并担心 James 会发现她是破坏采访的幕后主使。",
+   "anchor": "I think you’re treading on some thin ice, Han.",
+   "start": 4827,
+   "end": 4873
+  },
+  {
+   "fact": "Hannah 到地下储藏室拿备用纸火鸡，撞见 James 在翻旧卡片目录；James 发起比赛，看谁先找到自己中学时最爱的书，Hannah 选出 The Baby-Sitters Club Mary Anne's Revenge，James 选出 The Chocolate War。",
+   "anchor": "“Quick—let’s each find our favorite book from middle school. Go!”",
+   "start": 8779,
+   "end": 8844
+  },
+  {
+   "fact": "James 问 Hannah 当晚是否愿意来一场正式晚餐约会：他接送、付账，一切按传统方式办；Hannah 答应后主动吻了他，随后 Alex 下楼撞见。",
+   "anchor": "“True. Would you go out on a proper dinner date with me this evening? Like a bludie-boringly traditional date where I pick you up and pay and everything?”",
+   "start": 11043,
+   "end": 11197
+  }
+ ]
+}

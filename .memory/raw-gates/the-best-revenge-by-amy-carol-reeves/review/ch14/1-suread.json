@@ -1,0 +1,55 @@
+{
+ "book": "the-best-revenge-by-amy-carol-reeves",
+ "chapter": "ch14",
+ "text": "notes/books/novels/the-best-revenge-by-amy-carol-reeves/text/ch14_chapter_14.txt",
+ "facts": [
+  {
+   "fact": "在 Thanksgiving 前的 whiskey bar 约会中，Hannah 对 James 说 Chad Warwick 是她的 ex；James 惊问 Warwick?，说自己没料到。",
+   "anchor": "I feel like I should tell you that Chad Warwick is the ex.",
+   "start": 3316,
+   "end": 3374
+  },
+  {
+   "fact": "James 告诉 Hannah，他和 Brianna 收到 Everly 在 Manhattan apartment 举办 yearly infamous literary Christmas Eve party 的邀请，并提议往 Chad 的鸡尾酒里加 laxative；Hannah 拒绝，让他只代表 library 出席。",
+   "anchor": "that Brianna and I received an invite to Everly’s yearly infamous literary Christmas Eve party at her Manhattan apartment.",
+   "start": 4399,
+   "end": 4521
+  },
+  {
+   "fact": "James 步行送 Hannah 回公寓，路程约 four blocks；Hannah 判断接吻与否由她决定，最终决定不吻，两人互道晚安后 James 离开。",
+   "anchor": "James walks me to my apartment—only about four blocks away from the bar.",
+   "start": 5251,
+   "end": 5323
+  },
+  {
+   "fact": "在 Thanksgiving 前的周末播出的电视采访中，Chad 说耶稣的母亲 Margaret 骑着 llama 逃到马槽，James 问他 Do you mean Mary?，并说不记得 Nativity story 里有 llama；Chad 改口说 Mary with a donkey，脸变红。",
+   "anchor": "Do you mean Mary? And I don’t remember a llama in the Nativity story.",
+   "start": 11766,
+   "end": 11835
+  },
+  {
+   "fact": "同一场采访中，Chad 说除了父亲之外，Everly Bunton 一直是他的 rock，Robert 补充 He's absolutely smitten；随后 Chad 谈到他们期待 little one 在 New Year 到来。",
+   "anchor": "After Dad here, it’s been Everly Bunton. She’s been my rock through it all—the ups, the downs.",
+   "start": 12155,
+   "end": 12249
+  },
+  {
+   "fact": "Chad 在采访中称家族来自 Moray、Warwick clan 在 late 1800s 移民；Rebecca 说他们的 fourth-great-grandfather 是当地 mayor，因欠所有人钱而逃亡，且 Chad 和 Dad 都知道他们不是 Scottish。",
+   "anchor": "Our fourth-great-grandfather was a mayor there, fleeing because he owed everyone money. Both Chad and Dad know we’re not Scottish",
+   "start": 14053,
+   "end": 14182
+  },
+  {
+   "fact": "账号 Followers 在 past few weeks 涨到 500；一个叫 Elaine 的私密账号留言说 grad school 时与 Chad 的约会是最糟的一次，Chad 在 expensive vegan restaurant 点 tempeh，卡被拒后她付了全单，Chad 从未还钱。",
+   "anchor": "WORST date of my life with Chad Warwick back in grad school. True story: He took me to an expensive vegan restaurant where he ordered tempeh.",
+   "start": 16198,
+   "end": 16339
+  },
+  {
+   "fact": "Caden 回复 Hannah 说，他昨天完成染发，Chad 今早要求他修正；他告诉 Chad 新系列产品不适合他的发质，结果今早的 fix 让头发更蓝。",
+   "anchor": "I finished it yesterday, and he demanded I correct it this morning.",
+   "start": 17279,
+   "end": 17346
+  }
+ ]
+}

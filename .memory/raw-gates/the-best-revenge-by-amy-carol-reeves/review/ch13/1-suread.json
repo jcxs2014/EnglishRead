@@ -1,0 +1,55 @@
+{
+ "book": "the-best-revenge-by-amy-carol-reeves",
+ "chapter": "ch13",
+ "text": "notes/books/novels/the-best-revenge-by-amy-carol-reeves/text/ch13_chapter_13.txt",
+ "facts": [
+  {
+   "fact": "Kailyn 告诉 Hannah，Chad 要来镇上担任 Earnshaw 的写作职位，Taylor 在 this spring 入学后迫不及待要上他的课。",
+   "anchor": "Did you hear he’s going to be in town for a writer’s position at Earnshaw? Taylor is champing at the bit to take his class when she starts this spring.",
+   "start": 2750,
+   "end": 2901
+  },
+  {
+   "fact": "Taylor 对围着的年轻女性说，她的 half sister Hannah 曾与 Chad 交往 two years，并且每天早上都能睡在他身边醒来。",
+   "anchor": "My half sister, Hannah, was his girlfriend for two years. Like, she got to sleep with him and wake up to him every single morning!",
+   "start": 5211,
+   "end": 5341
+  },
+  {
+   "fact": "Taylor 在朋友面前说，Chad 为了他的经纪人甩了 Hannah。",
+   "anchor": "“He left her for his agent,” Taylor says knowingly.",
+   "start": 5828,
+   "end": 5879
+  },
+  {
+   "fact": "一位朋友在手机上翻出一个名为 ChadWarwicksLips 的恶搞账号给众人看。",
+   "anchor": "“There’s this hilarious new parody account,” another friend says, pulling it up on her phone. “It’s called, ‘ChadWarwicksLips.’",
+   "start": 6616,
+   "end": 6743
+  },
+  {
+   "fact": "Hannah 问 Natalie 是不是她发的 Brando 帖，Natalie 回答 Sure did!。",
+   "anchor": "did you do the Brando post?”",
+   "start": 7605,
+   "end": 7758
+  },
+  {
+   "fact": "Rebecca 在转发邮件中告诉 Hannah，Chad 本科时的女友 Phoebe 指控他偷了她的一篇短篇小说去杂志发表。",
+   "anchor": "They were both English majors, and he said she accused him of stealing one of her short stories for publication in a magazine.",
+   "start": 8289,
+   "end": 8415
+  },
+  {
+   "fact": "Hannah 盯着 Rebecca 转发来的一封标注为 thirteen years ago 的邮件截图；邮件中 Chad 称让女人写作（或 VOTE）是极大的错误。",
+   "anchor": "Whoever thought it was a good idea for women to write (or VOTE) for that matter, was sorely mistaken.",
+   "start": 8678,
+   "end": 8779
+  },
+  {
+   "fact": "Rebecca 在邮件中转述：five years later 她因 Chad 偷她自己的作品用于 MFA 申请论文而质问他，Chad 回信坚称女人永远不会凭自身才华在创作或任何值得注意的领域出类拔萃。",
+   "anchor": "I told you years ago, and I stand by my words that women will never excel at anything creative or noteworthy on their own merits.",
+   "start": 9690,
+   "end": 9819
+  }
+ ]
+}

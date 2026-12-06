@@ -49,28 +49,42 @@ modified: "2026-12-06"
 **为什么这样写**：这是全章的喜剧高点，也是全书的道德高点：一个靠偷女性言情小说成名的人，连圣诞故事都记不住，还把圣母的名字、坐骑全说错。错误选得极准——Margaret（普通英文名）、llama（南美动物），说明他对这个故事没有一点真感情，只有表演。
 **读者视角提示**：注意他还说"absolutely inspiring"——空话越大，错得越显眼。
 
-> **原句 6:** "It’s like I never existed, as if I wasn’t the one person who brought him tempeh and worked overtime to pay all the bills and his tuition."
+> **原句 6:** "“After Dad here, it’s been Everly Bunton. She’s been my rock through it all—the ups, the downs.”"
+
+**中文理解**：Chad 说："除了我爸，就是 Everly Bunton。她是我一路以来的磐石——起起落落，全靠她。"
+**关键词**：Everly Bunton / my rock / the ups, the downs
+**为什么这样写**：这是全章最刺人的一句，因为它是"感谢环节"：主持人问谁支持他最多，他把两年里付房租、买 tempeh、熬夜校稿的人整个跳过了。"my rock"和"the ups, the downs"都是婚姻誓词式的词，他把它用在经纪人身上；越深情，越像当众注销 Hannah 的存在。
+**读者视角提示**：注意他说这话时"beaming"——他不是在掩饰，是真心觉得这就是事实。这正是下一块"我从未存在过"的引信。
+
+> **原句 7:** "It’s like I never existed, as if I wasn’t the one person who brought him tempeh and worked overtime to pay all the bills and his tuition."
 
 **中文理解**：就像我从未存在过，好像我不是那个给他送 tempeh、加班付所有账单和学费的人。
 **关键词**：never existed / brought him tempeh / pay all the bills and his tuition
 **为什么这样写**：这段的痛点是"公开抹除"：不是他私下否认她，是在电视上重新讲述自己的人生，把她从他的履历里删掉。三个具体贡献（tempeh、账单、学费）和"never existed"并排，构成全章最锋利的对照。
 **读者视角提示**：注意她一边看一边吃东西——啜冰渣、嚼蛋糕。这个动作让羞辱变得日常，也让读者坐在她旁边。
 
-> **原句 7:** "“That’s an easy one, James. The Gremlin Who Stole Christmas.”"
+> **原句 8:** "“This is such bullshit. I’ve literally visited the Warwick area of England where we’re from. Our fourth-great-grandfather was a mayor there, fleeing because he owed everyone money. Both Chad and Dad know we’re not Scottish,” Rebecca quips as she finishes her martini."
+
+**中文理解**：Rebecca 说："这全是胡说。我亲自去过我们 Warwick 家在英格兰的那片地方。我们的第四代曾祖父是那儿的市长，因为欠了所有人钱才逃走。Chad 和爸都知道我们不是苏格兰人。"她说完，把马天尼喝完了。
+**关键词**：Warwick area of England / fourth-great-grandfather / not Scottish
+**为什么这样写**：这句是"血统谎"的当场拆穿，而且拆得极具体：不是"你不像苏格兰人"，是"我去过我们真正的老家、曾祖父是欠债跑路的市长"。注意"fleeing because he owed everyone money"——她用一个家族丑闻替换了他的贵族叙事；"finishes her martini"这个动作让揭穿显得像顺手。
+**读者视角提示**：注意 Chad 在节目里说的是"Moray""Warwick clan""our plaid"——越具体越假；Rebecca 的版本也有具体地名和人物，但每一句都能对上家族记录。
+
+> **原句 9:** "“That’s an easy one, James. The Gremlin Who Stole Christmas.”"
 
 **中文理解**：他说这题太简单了，然后一脸笃定地报出书名：The Gremlin Who Stole Christmas——"偷圣诞的小妖精"。
 **关键词**：The Gremlin Who Stole Christmas / easy one
 **为什么这样写**：这句是上一句的翻版：他先吹"easy one"，再说错书名。Gremlin（小妖精）和 Grinch（绿毛怪）只差几个字母，却足够暴露他从不读书——尤其不读儿童文学。一个自称写"给人温暖的故事"的人，连最著名的圣诞故事都叫不出名字。
 **读者视角提示**：注意 James 只回了一个词"Grinch?"——他不纠正整句，只递一个台阶，让对方自己踩空。
 
-> **原句 8:** "Caden: 😊 I aimed to please. I finished it yesterday, and he demanded I correct it this morning. I told him we have a new line of product, and it must not take well to his hair. Unfortunately, this morning’s “fix” was even more blue. Oops! #Smurfhair"
+> **原句 10:** "Caden: 😊 I aimed to please. I finished it yesterday, and he demanded I correct it this morning. I told him we have a new line of product, and it must not take well to his hair. Unfortunately, this morning’s “fix” was even more blue. Oops! #Smurfhair"
 
 **中文理解**：Caden：😊 我努力让人满意。昨天弄好了，他今早要求我修正。我告诉他我们有一款新产品，可能对他的头发不太友好。不幸的是，今早的"修正"更蓝了。Oops! #Smurfhair
 **关键词**：aimed to please / new line of product / even more blue / #Smurfhair
 **为什么这样写**：这段是复仇的第一次"技术性胜利"：不是骂人，是利用职业权限做了一次无法追责的破坏。Caden 的措辞全是客服腔（"a new line of product""must not take well to his hair"），礼貌得毫无破绽，恶意全在结果里。
 **读者视角提示**：注意"Oops!"——一个词就把整件事推给意外。这是全书最优雅的一次报复。
 
-> **原句 9:** "James: Sorry for the late text, but your ex-boyfriend needs to fire his hairdresser. 😊"
+> **原句 11:** "James: Sorry for the late text, but your ex-boyfriend needs to fire his hairdresser. 😊"
 
 **中文理解**：James：抱歉这么晚发消息，但你前男友该换个发型师了。😊
 **关键词**：late text / fire his hairdresser / 😊
