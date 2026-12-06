@@ -1,0 +1,141 @@
+{
+  "chapter": "ch99",
+  "facts": [
+    {
+      "fact": "卡达姆把冰袋敷在被打痛的腮帮上，并恶狠狠地瞪向隔着审讯室桌子坐在对面的 Sawant。",
+      "anchor": "Kadam winced as he applied an icepack to his aching jaw.",
+      "start": 22,
+      "end": 78
+    },
+    {
+      "fact": "卡达姆把从 Sawant 柜子里取来的大张纸摊在桌上，指出上面有二十六个照片与姓名，比钱达克惨案的二十名死者多；他推断多出的六个是同时失明的幸存者。",
+      "anchor": "Kadam spread on the desk the large sheet of paper that he had taken from Sawant’s cupboard.",
+      "start": 412,
+      "end": 503
+    },
+    {
+      "fact": "卡达姆端详铜牌：顶端有一个穿绳的孔，正面刻着‘Sawant’和数字 269，那是员工名册上的序号。",
+      "anchor": "It had a punched hole at the top for a string to pass through. On the face was stamped ‘Sawant’ and a number: 269.",
+      "start": 2069,
+      "end": 2183
+    },
+    {
+      "fact": "卡达姆指出 Sawant 在浦那国家法医实验室任职期间受过法医毒理学训练，熟悉琥珀酰胆碱与氯化钾这类药物；其首名受害者 Rajesh Prasad 也在浦那，且 Sawant 接办 Kailash Jalan 案时故意不让查 CCTNS 数据库，好让 Jalan 成为系列首案。",
+      "anchor": "One part of your training was forensic toxicology, which familiarized you with drugs like succinylcholine and potassium chloride.",
+      "start": 2401,
+      "end": 2530
+    },
+    {
+      "fact": "卡达姆推断首案琥珀酰胆碱剂量没算准，Prasad 短暂反抗，指纹因此留在取眼勺上；而 Sawant 特意把这把勺放在 Lalit Natrajan 尸体旁，还装作不认识它。",
+      "anchor": "He was able to resist briefly, which is how his fingerprint ended up on the enucleation spoon.",
+      "start": 3027,
+      "end": 3121
+    },
+    {
+      "fact": "Sawant 的镇定首次崩裂，他骂卡达姆别拿失明开玩笑，说父亲当年宁愿自己死了，也不愿失明后无法养家，每次听到都让他心碎。",
+      "anchor": "For the first time, Sawant’s calm façade cracked.",
+      "start": 3992,
+      "end": 4041
+    },
+    {
+      "fact": "卡达姆说二十周年纪念会上 Sawant 遇到 Subbu Pillai、Deven Bhoir 和 Malini Yadav，并说服他们：纪念死者最恰当的方式就是惩罚那些逃避法律的人。",
+      "anchor": "‘Then the twentieth-anniversary memorial came along,’ went on Kadam.",
+      "start": 4749,
+      "end": 4817
+    },
+    {
+      "fact": "结尾 Sawant 讽刺地慢慢鼓掌，称卡达姆的表演配得上‘Kutta Kadam’；卡达姆则承认 Tara Mishra 对他的警告是对的——他只顾着‘持刀女人’的预言，忘了她说过最大的危险就藏在明处、已在近旁。",
+      "anchor": "she did warn me correctly about you",
+      "start": 6025,
+      "end": 6060
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Jagdish Dinkar Sawant 是 Sawant 的父亲；卡达姆从纸上照片（戴墨镜、酷似 Sawant）认出来并当面问他。",
+      "anchor": "‘Jagdish Dinkar Sawant,’ read out Kadam. ‘Your father?’",
+      "start": 873,
+      "end": 928
+    },
+    {
+      "description": "Sawant 把卡达姆彻底耍了；卡达姆自认被戏弄成了‘chutiya’。",
+      "anchor": "You made a complete chutiya of me.",
+      "start": 299,
+      "end": 333
+    },
+    {
+      "description": "Rajesh Prasad 是 Sawant 的第一名受害者，常驻浦那。",
+      "anchor": "And your first victim was Pune-based: Rajesh Prasad.",
+      "start": 2531,
+      "end": 2583
+    },
+    {
+      "description": "Sawant 把沾有 Prasad 指纹的取眼勺栽到 Lalit Natrajan 的尸体旁。",
+      "anchor": "You made sure to plant that spoon by Lalit Natrajan’s body.",
+      "start": 3160,
+      "end": 3219
+    },
+    {
+      "description": "Sawant 说服 Subbu Pillai、Deven Bhoir、Malini Yadav 入伙，以惩罚逃法者来纪念钱达克惨案死者。",
+      "anchor": "You convinced them that the only befitting remembrance for the victims was to punish those who were evading the law.",
+      "start": 4917,
+      "end": 5033
+    },
+    {
+      "description": "Devkumar Kapoor 是 Chandak 的老板；Sawant 当警察时曾希望把他绳之以法，后来发现自己无能为力。",
+      "anchor": "You hoped to bring the Chandak owner—Devkumar Kapoor—to book.",
+      "start": 4516,
+      "end": 4577
+    },
+    {
+      "description": "Sawant 与卡达姆在审讯室隔桌对坐，Sawant 也回以同样恶狠狠的目光。",
+      "anchor": "seated across him in the interrogation room",
+      "start": 115,
+      "end": 158
+    },
+    {
+      "description": "Sawant 的父亲失明后无法养家，曾说宁愿自己死了；Sawant 每听一次就心碎一次。",
+      "anchor": "He would have preferred that to being unable to provide for his family.",
+      "start": 4254,
+      "end": 4325
+    },
+    {
+      "description": "Tara Mishra 曾警告卡达姆，他最大的危险藏在明处且已在近旁。",
+      "anchor": "my greatest danger was hidden in plain sight and already close.",
+      "start": 6181,
+      "end": 6244
+    }
+  ],
+  "numbers": [
+    {
+      "value": "20：钱达克惨案死亡人数（Twenty people died）",
+      "anchor": "Twenty people died in the Chandak tragedy.",
+      "start": 507,
+      "end": 549
+    },
+    {
+      "value": "26：纸上照片与姓名的数量（twenty-six）",
+      "anchor": "twenty-six pictures and names here",
+      "start": 563,
+      "end": 597
+    },
+    {
+      "value": "6：与二十名死者一同被计入的失明人数（the six people who lost their vision）",
+      "anchor": "the six people who lost their vision",
+      "start": 656,
+      "end": 692
+    },
+    {
+      "value": "269：铜牌上的员工名册序号",
+      "anchor": "a number: 269",
+      "start": 2169,
+      "end": 2182
+    },
+    {
+      "value": "第二十周年：二十周年纪念会（twentieth-anniversary memorial）",
+      "anchor": "twentieth-anniversary memorial",
+      "start": 4759,
+      "end": 4789
+    }
+  ]
+}

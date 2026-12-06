@@ -1,0 +1,183 @@
+{
+  "chapter": "ch100",
+  "facts": [
+    {
+      "fact": "拉内双手掩面呻吟，说连环谋杀竟由警方自己人主谋——一名受勋警官，而且他还在主持侦办自己的罪行，媒体会把拉内的裤子撕掉。",
+      "anchor": "Rane groaned and buried his face in his hands. ‘This is terrible for the image of the police. We’ve got serial murders masterminded by one of our own. A decorated officer, no less. And he was leading the bloody investigation into his own crimes! The media’s going to tear my chaddis off.’",
+      "start": 24,
+      "end": 312
+    },
+    {
+      "fact": "卡达姆告诉拉内，博伊尔和马利尼正在大量招供，转为污点证人可能是他们唯一的出路。",
+      "anchor": "They’re singing like canaries. Turning approver might be their only way out.",
+      "start": 615,
+      "end": 691
+    },
+    {
+      "fact": "卡达姆说明作案团伙的结构：皮莱是研究员，翻查法律档案寻找被埋没、搞砸、行贿或耗尽而司法失败的案件。",
+      "anchor": "‘They filled in the structure of the operation. Each had a role. It was almost militaristic. Pillai was the researcher—he scoured legal archives for cases where justice had failed. Cases that were buried, botched, bribed or bled dry by the system.’",
+      "start": 762,
+      "end": 1010
+    },
+    {
+      "fact": "卡达姆交代诱骗手法：马利尼冒充健康教练，利用贾兰对她的好感约他晨间散步；博伊尔当巴夫纳尼的教练，把他带到阿雷越野跑；皮莱威胁重开涉法鲁基的旧洗钱案，拉利特·纳特拉詹便匆忙现身。",
+      "anchor": "‘Malini posed as a wellness coach and invited Jalan for a breakfast walk, knowing that he was attracted to her. Bhoir became Bhavnani’s trainer. Got him to Aarey to run cross-country. Lalit Natrajan came scurrying out the moment Pillai threatened to reopen an old money-laundering case involving Farooqui.’",
+      "start": 1299,
+      "end": 1605
+    },
+    {
+      "fact": "萨万特亲自下手杀人，手法精准、专业、高效；因所有凶案都在清晨发生，他们白天照常作息，不显异常。",
+      "anchor": "And then Sawant stepped in to do the actual killing. Precise. Professional. Efficient. And since all the killings happened early morning, they could continue with their day routines so that nothing seemed off.",
+      "start": 2092,
+      "end": 2301
+    },
+    {
+      "fact": "卡达姆解释挖眼动机：萨万特的父亲失明后觉得自己被无视、被遗忘，萨万特把“盲目的司法”（andha kanoon）字面化，弄瞎罪人作为惩罚、象征与致敬。",
+      "anchor": "‘Sawant’s father lost his eyesight, remember? He felt invisible. Forgotten. I think “andha kanoon”—blind justice—became something literal to Sawant. So he blinded the guilty. As punishment. As symbolism. As tribute.’",
+      "start": 2628,
+      "end": 2844
+    },
+    {
+      "fact": "卡达姆望着窗外反驳“只为一桩悲剧”的说法：是每天成千上万未获正义、未得回应的祈求，萨万特只是决定开始替它们作答。",
+      "anchor": "‘Not one tragedy,’ he said quietly. ‘Thousands. Every day. This city is full of prayers that never got justice, were never answered. Sawant just decided to start answering them.’",
+      "start": 3078,
+      "end": 3256
+    },
+    {
+      "fact": "结尾卡达姆起身说现在要处理余波，真相已出且难看但仍是真相；他扶着凯图尔的手臂走到门口，对沙拉德说丛林仍在、只是穿上制服，并承认自己与萨万特差别不大，随后离开。",
+      "anchor": "‘You know what I’ve realized, Sharad? For all our systems, our rules, our fancy ranks … the jungle’s still here. Just dressed in a uniform.’ He took a breath. ‘The truth is that there isn’t much that separates me from Sawant.’",
+      "start": 3798,
+      "end": 4024
+    }
+  ],
+  "relationships": [
+    {
+      "description": "拉内是警察局长（Commissioner），卡达姆称他“Commissioner saheb”。",
+      "anchor": "That’s your privilege, Commissioner saheb.",
+      "start": 461,
+      "end": 503
+    },
+    {
+      "description": "拉内的名字是沙拉德，卡达姆在结尾这样称呼他。",
+      "anchor": "You know what I’ve realized, Sharad?",
+      "start": 3799,
+      "end": 3835
+    },
+    {
+      "description": "被捕的萨万特是受勋警官，且曾主持侦办自己的罪行。",
+      "anchor": "he was leading the bloody investigation into his own crimes",
+      "start": 209,
+      "end": 268
+    },
+    {
+      "description": "皮莱在团伙中担任研究员，负责翻查法律档案找司法失败的案件。",
+      "anchor": "Pillai was the researcher—he scoured legal archives for cases where justice had failed.",
+      "start": 855,
+      "end": 942
+    },
+    {
+      "description": "萨万特负责跟踪目标，建立关于目标习惯、作息与弱点的档案。",
+      "anchor": "He tracked the targets. Built dossiers on them—their habits, routines, weaknesses.",
+      "start": 1092,
+      "end": 1174
+    },
+    {
+      "description": "博伊尔和马利尼在团伙中充当渗透者，负责接近目标并赢得信任。",
+      "anchor": "Bhoir and Malini played the infiltrators. Got close. Earned trust.",
+      "start": 1175,
+      "end": 1241
+    },
+    {
+      "description": "博伊尔成为巴夫纳尼的健身教练，把他带到阿雷越野跑。",
+      "anchor": "Bhoir became Bhavnani’s trainer. Got him to Aarey to run cross-country.",
+      "start": 1411,
+      "end": 1482
+    },
+    {
+      "description": "马利尼冒充贾兰的健康教练，知道贾兰被她吸引，约他晨间散步。",
+      "anchor": "Malini posed as a wellness coach and invited Jalan for a breakfast walk, knowing that he was attracted to her.",
+      "start": 1300,
+      "end": 1410
+    },
+    {
+      "description": "马利尼在 Constellation 108 与阿迪卡里会面，并安排了多次幽会。",
+      "anchor": "‘Malini met him at Constellation 108 and fixed up multiple trysts with him.’",
+      "start": 1633,
+      "end": 1709
+    },
+    {
+      "description": "马利尼色诱迪皮·帕特尔，给他描绘真正恋爱的幽会幻梦，让他笑着走进陷阱。",
+      "anchor": "‘Malini seduced him. Fed him dreams of a romantic rendezvous—an actual romance rather than a relationship between escort and pimp. He walked into the trap with a smile on his face.’",
+      "start": 1733,
+      "end": 1914
+    },
+    {
+      "description": "萨万特的父亲失明，萨万特由此把“盲目的司法”字面化。",
+      "anchor": "Sawant’s father lost his eyesight, remember?",
+      "start": 2629,
+      "end": 2673
+    },
+    {
+      "description": "卡达姆说“法律是地图，正义是目的地”这句话是马利尼对他说的，引自弗兰克·马多克斯的书《玻璃眼》。",
+      "anchor": "That’s what Malini said to me. Quoting a book by Frank Maddox. The Glass Eye.",
+      "start": 3444,
+      "end": 3521
+    },
+    {
+      "description": "凯图尔走进来劝她父亲休息；结尾卡达姆扶着凯图尔的手臂走到门口。",
+      "anchor": "Ketul walked in. ‘You should rest,’ she said to her father.",
+      "start": 2914,
+      "end": 2973
+    },
+    {
+      "description": "卡达姆扶着凯图尔的手臂走到门口。",
+      "anchor": "He held Ketul’s arm and walked to the door, then paused.",
+      "start": 3739,
+      "end": 3795
+    },
+    {
+      "description": "卡达姆对拉内说，尽管有制度、规则与头衔，丛林仍在，只是穿上了制服。",
+      "anchor": "For all our systems, our rules, our fancy ranks … the jungle’s still here. Just dressed in a uniform.",
+      "start": 3836,
+      "end": 3937
+    }
+  ],
+  "numbers": [
+    {
+      "value": "第100章（章节编号100）",
+      "anchor": "Chapter 100",
+      "start": 0,
+      "end": 11
+    },
+    {
+      "value": "Constellation 108（地点名中的数字108）",
+      "anchor": "Constellation 108",
+      "start": 1652,
+      "end": 1669
+    },
+    {
+      "value": "一台机器、四个活动部件（One machine, four moving parts）",
+      "anchor": "One machine, four moving parts.",
+      "start": 2482,
+      "end": 2513
+    },
+    {
+      "value": "一桩悲剧、一家工厂（over one tragedy. One factory）",
+      "anchor": "All this … over one tragedy. One factory.",
+      "start": 2869,
+      "end": 2910
+    },
+    {
+      "value": "成千上万、每一天（Thousands. Every day）",
+      "anchor": "Thousands. Every day.",
+      "start": 3115,
+      "end": 3136
+    },
+    {
+      "value": "所有凶案都发生在清晨（early morning）",
+      "anchor": "all the killings happened early morning",
+      "start": 2189,
+      "end": 2228
+    }
+  ]
+}

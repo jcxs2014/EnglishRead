@@ -1,0 +1,135 @@
+{
+  "chapter": "ch98",
+  "facts": [
+    {
+      "fact": "卡达姆把相框放回桌上，心里确认萨万特就是背叛他的人。",
+      "anchor": "Kadam sighed heavily as he placed the photo frame back on the table.",
+      "start": 22,
+      "end": 90
+    },
+    {
+      "fact": "卡达姆骂自己是蠢货，甩了自己一记耳光，随后命令自己先把正事办了。",
+      "anchor": "a sharp slap cracked across his own cheek",
+      "start": 737,
+      "end": 778
+    },
+    {
+      "fact": "卡达姆进入萨万特的卧室，在柜子后壁发现所有凶案受害者的死后照片，照片下用塑料袋夹着人体器官。",
+      "anchor": "Pinned to the back wall were photographs of all the murder victims.",
+      "start": 1226,
+      "end": 1293
+    },
+    {
+      "fact": "卡达姆打开抽屉找到注射器、乳胶手套、一次性手机和伸缩警棍，又从小冰箱里取出红色瓶盖的琥珀胆碱，下一排是氯化钾。",
+      "anchor": "Rows of medical bottles sat inside, their red caps ominously bright.",
+      "start": 2209,
+      "end": 2277
+    },
+    {
+      "fact": "卡达姆在鞋架上认出一双磨损的耐克空军一号鞋。",
+      "anchor": "Nike Air Force 1s.",
+      "start": 2576,
+      "end": 2594
+    },
+    {
+      "fact": "卡达姆闻到新鲜的老人头须后水气味，随即萨万特从窗帘后冲出，怒吼着扑向他。",
+      "anchor": "Sawant charged through it, breathing hard, his eyes burning with fury.",
+      "start": 3273,
+      "end": 3343
+    },
+    {
+      "fact": "卡达姆逃进卧室闩上门，用手机先打给辛德（不在服务区），再打给拉内（转语音信箱）。",
+      "anchor": "He yanked out his phone and dialled Shinde. Out of network.",
+      "start": 4015,
+      "end": 4074
+    },
+    {
+      "fact": "萨万特破门而入将卡达姆打倒并掐住他喉咙，卡达姆掏出先前藏好的琥珀胆碱注射器扎进萨万特大腿并推入药液，萨万特随即瘫痪倒地。",
+      "anchor": "He rammed it into Sawant’s thigh and drove the plunger in.",
+      "start": 5284,
+      "end": 5342
+    }
+  ],
+  "relationships": [
+    {
+      "description": "卡达姆曾敬重、欣赏并信任萨万特，把他当作年轻版的自己。",
+      "anchor": "Kadam had come to respect him. Admire his competence. Trust his instincts.",
+      "start": 236,
+      "end": 310
+    },
+    {
+      "description": "卡达姆甚至设想过凯图尔与萨万特交往。",
+      "anchor": "even imagining Ketul having a relationship with him",
+      "start": 345,
+      "end": 396
+    },
+    {
+      "description": "萨万特一直在把卡达姆当傻子耍。",
+      "anchor": "Sawant had been playing him for a fool.",
+      "start": 459,
+      "end": 498
+    },
+    {
+      "description": "萨万特屋里那根伸缩警棍是凶手作案特征的一部分。",
+      "anchor": "part of the killer’s signature",
+      "start": 2124,
+      "end": 2154
+    },
+    {
+      "description": "卡达姆拨给拉内只得到语音信箱，说明拉内是他求助的联系人。",
+      "anchor": "He cursed and tried Rane. Voicemail.",
+      "start": 4075,
+      "end": 4111
+    },
+    {
+      "description": "卡达姆的拇指停在凯图尔的名字上，最终决定不把她卷进来。",
+      "anchor": "thumb hovering over Ketul’s name",
+      "start": 4185,
+      "end": 4217
+    },
+    {
+      "description": "萨万特把卡达姆按在地上，双手死死掐住他的喉咙。",
+      "anchor": "hands locked around Kadam’s throat",
+      "start": 5031,
+      "end": 5065
+    },
+    {
+      "description": "拉内在卡达姆瘫坐时回拨了电话。",
+      "anchor": "Rane.\n\n\nKadam stared at the screen for a long time.",
+      "start": 5776,
+      "end": 5827
+    }
+  ],
+  "numbers": [
+    {
+      "value": "98（章号）",
+      "anchor": "Chapter 98",
+      "start": 0,
+      "end": 10
+    },
+    {
+      "value": "One pair（一双磨损的鞋）",
+      "anchor": "One pair stood out—worn down, battered from use.",
+      "start": 2462,
+      "end": 2510
+    },
+    {
+      "value": "1（Nike Air Force 1s 型号中的数字）",
+      "anchor": "Nike Air Force 1s",
+      "start": 2576,
+      "end": 2593
+    },
+    {
+      "value": "seconds（卡达姆自知只剩几秒）",
+      "anchor": "Kadam knew he only had seconds.",
+      "start": 3983,
+      "end": 4014
+    },
+    {
+      "value": "one（最后一股力气）",
+      "anchor": "With one last burst of strength",
+      "start": 5139,
+      "end": 5170
+    }
+  ]
+}
