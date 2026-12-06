@@ -1,0 +1,55 @@
+{
+ "book": "birthmark-by-ong-chin-huat",
+ "chapter": "ch07",
+ "text": "notes/books/novels/birthmark-by-ong-chin-huat/text/ch07_chapter_7_li_yen.txt",
+ "facts": [
+  {
+   "fact": "The doorbell rings while Kah Lai is in the bathroom; it is already five.",
+   "anchor": "When the doorbell rang, Kah Lai was in the bathroom.",
+   "start": 21,
+   "end": 73
+  },
+  {
+   "fact": "Cynthia and Mun Lee arrive composed, pressed and polished.",
+   "anchor": "When she opened the door, Cynthia and Mun Lee stood composed and faintly perfumed.",
+   "start": 366,
+   "end": 448
+  },
+  {
+   "fact": "Kah Lai sways, pale, and Mun Lee steadies her by the elbow.",
+   "anchor": "Kah Lai swayed slightly where she stood. The colour had drained from her face.",
+   "start": 1731,
+   "end": 1809
+  },
+  {
+   "fact": "Kah Lai says she does not want to give her daughters away but cannot keep both.",
+   "anchor": "‘I don’t want to give my daughters away,’ Kah Lai said. ‘But we cannot keep both.",
+   "start": 2259,
+   "end": 2340
+  },
+  {
+   "fact": "Mun Lee offers a cheque, saying it is support for the one who stays, not payment.",
+   "anchor": "‘It is not payment,’ Mun Lee said evenly. ‘Think of it as support. For the one who stays.’",
+   "start": 2742,
+   "end": 2832
+  },
+  {
+   "fact": "Her fingers pause over the faint mark on the left side of the baby's waist; she memorizes it.",
+   "anchor": "Her fingers paused over the faint discolouration on the left side of the baby’s waist.",
+   "start": 3117,
+   "end": 3203
+  },
+  {
+   "fact": "She whispers to the marked baby that Mama loves her and asks forgiveness, then hands her to Cynthia.",
+   "anchor": "‘Mama loves you very much. Forgive me.’",
+   "start": 3433,
+   "end": 3472
+  },
+  {
+   "fact": "The cheque is for RM 30,000, which she puts in the drawer beneath the television and cannot feel better about.",
+   "anchor": "RM 30,000.",
+   "start": 4278,
+   "end": 4288
+  }
+ ]
+}

@@ -13,8 +13,8 @@
 | 3 | ch03 | Chapter 3 | Kah Lai | 860 | 已写 | fb397b063 |
 | 4 | ch04 | Chapter 4 | Cynthia | 459 | 已写 | f08e09743 |
 | 5 | ch05 | Chapter 5 | Kah Lai | 694 | 已写 | 15d166856 |
-| 6 | ch06 | Chapter 6 | Cynthia | 429 | 已写 | |
-| 7 | ch07 | Chapter 7 | Li Yen | 777 | 待写 |  |
+| 6 | ch06 | Chapter 6 | Cynthia | 429 | 已写 | 4380d1757 |
+| 7 | ch07 | Chapter 7 | Li Yen | 777 | 已写 | |
 | 8 | ch08 | Chapter 8 | Cynthia | 443 | 待写 |  |
 | 9 | ch09 | Chapter 9 | Li Yen | 514 | 待写 |  |
 | 10 | ch10 | Chapter 10 | Nicole | 480 | 待写 |  |
