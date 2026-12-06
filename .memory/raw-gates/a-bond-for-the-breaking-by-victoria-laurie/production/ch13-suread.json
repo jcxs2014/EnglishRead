@@ -1,0 +1,61 @@
+{
+ "book": "a-bond-for-the-breaking-by-victoria-laurie",
+ "chapter": "ch13",
+ "text": "notes/books/mystery-thriller/a-bond-for-the-breaking-by-victoria-laurie/text/ch13_chapter_13.txt",
+ "facts": [
+  {
+   "fact": "两名杀手分别患脑癌与肝硬化，都只剩几周寿命，且身上都带着 Hannah 的名字。",
+   "anchor": "One had brain cancer and the other had cirrhosis of the liver",
+   "start": 205,
+   "end": 266
+  },
+  {
+   "fact": "Gib 的狗 Moose 是罗威纳与比特混血，性格可爱，却爱偷 Dovey 的袜子。",
+   "anchor": "a penchant for stealing my socks",
+   "start": 1719,
+   "end": 1751
+  },
+  {
+   "fact": "Dovey 半开玩笑让 Bits 去找 Phoenix，Bits 立刻消失又回来，像在逗他们。",
+   "anchor": "Bits, go find the Phoenix, would you?",
+   "start": 9681,
+   "end": 9718
+  },
+  {
+   "fact": "Dovey 断定 Falcon 没有 Phoenix，否则他会直接统治世界，不会为 Veda 争宠。",
+   "anchor": "it’s not the Falcon",
+   "start": 11200,
+   "end": 11219
+  },
+  {
+   "fact": "Phoenix 能复活任何死法的法师，甚至复活整支军队，因此等于永生。",
+   "anchor": "The Phoenix can bring back to life any mystic who’s died by any means",
+   "start": 11874,
+   "end": 11943
+  },
+  {
+   "fact": "Gib 震惊发现大脚怪也真实存在，Dovey 说有些法师还养它们当宠物。",
+   "anchor": "Bigfoot is real?!",
+   "start": 13146,
+   "end": 13163
+  },
+  {
+   "fact": "第二名杀手身份确认：巴尔的摩 49 岁水管工，患胶质母细胞瘤，有厌女言论。",
+   "anchor": "Gerrard Rodighiero",
+   "start": 14342,
+   "end": 14360
+  },
+  {
+   "fact": "SPL 被 Elric 设下咒术，unbound 经过会忘记见过这栋楼，因此他们不可能自行锁定目标。",
+   "anchor": "Elric has warded the building",
+   "start": 17750,
+   "end": 17779
+  },
+  {
+   "fact": "凌晨三点 Ursula 打电话哭喊：Dex 快死了。",
+   "anchor": "He’s dying!",
+   "start": 19471,
+   "end": 19482
+  }
+ ]
+}
