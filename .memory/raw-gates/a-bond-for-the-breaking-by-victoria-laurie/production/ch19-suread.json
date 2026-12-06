@@ -1,0 +1,61 @@
+{
+ "book": "a-bond-for-the-breaking-by-victoria-laurie",
+ "chapter": "ch19",
+ "text": "notes/books/mystery-thriller/a-bond-for-the-breaking-by-victoria-laurie/text/ch19_chapter_19.txt",
+ "facts": [
+  {
+   "fact": "Ursula 假扮 Dovey，把支票与四名死者的证据袋交给 Elric，指认 Fitch 用笔召唤杀手。",
+   "anchor": "Fitch has turned the pen into a trinket that calls unbound serial killers",
+   "start": 2134,
+   "end": 2207
+  },
+  {
+   "fact": "Elric 说比赛照常，仍要“Dovey”挑选法器；这正落入 Dovey 的圈套。",
+   "anchor": "You’ll be selecting the trinkets once again for us",
+   "start": 3786,
+   "end": 3836
+  },
+  {
+   "fact": "Ursula 把一支小瓶交给 Falcon，声称是 Ursula 做好的毒药，实际是 truth serum。",
+   "anchor": "She has prepared the potion you requested",
+   "start": 6910,
+   "end": 6951
+  },
+  {
+   "fact": "Dovey 以 Petra 的身份抵达乡村俱乐部，Elric 完全没有识破。",
+   "anchor": "He believed I was Petra!",
+   "start": 12817,
+   "end": 12841
+  },
+  {
+   "fact": "Veda 在 mummy mask 前向“Petra”宣誓效忠，誓言当场生效。",
+   "anchor": "I pledge fealty to you and only you, my queen",
+   "start": 19750,
+   "end": 19795
+  },
+  {
+   "fact": "面具在 Veda 指尖前消失，她跪地寻找；其实是 Dex 偷走了它。",
+   "anchor": "Veda was absolutely frantic",
+   "start": 20785,
+   "end": 20812
+  },
+  {
+   "fact": "Falcon 把“毒药”倒进 Veda 的酒里，结果她当众说出背叛 Elric 的全部计划。",
+   "anchor": "I would’ve gotten rid of that … that bitch!",
+   "start": 22201,
+   "end": 22244
+  },
+  {
+   "fact": "Elric 用 Crushing Curse 处决 Fitch，随后合拢帐篷，把 Dovey 等人关在外面。",
+   "anchor": "Fitch dropped to the ground as Elric crossed his arms",
+   "start": 28417,
+   "end": 28470
+  },
+  {
+   "fact": "树林里涌出成百上千的 unbound 杀手，章末停在死亡逼近的瞬间。",
+   "anchor": "Leaving us to face death as it came.",
+   "start": 28591,
+   "end": 28627
+  }
+ ]
+}
