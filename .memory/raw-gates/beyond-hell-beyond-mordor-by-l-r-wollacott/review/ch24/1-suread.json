@@ -1,0 +1,76 @@
+{
+  "book": "beyond-hell-beyond-mordor-by-l-r-wollacott",
+  "chapter": "ch24",
+  "text": "notes/books/novels/beyond-hell-beyond-mordor-by-l-r-wollacott/text/ch24_medusa.txt",
+  "facts": [
+    {
+      "fact": "Sadzie 承认自己被暗矮人的毒侵入血液，在“服下仅有的药赌一把”与“截掉爪子阻止毒到心”之间选择了截肢；数周来精灵为她做了人造爪，能走路但爪须手动伸出。",
+      "anchor": "The elves said a poison had entered my bloodstream from a cut. I suppose I smashed a vial or something killing one of those dark dwarves. They said I had a choice: take what potion they had and hope it worked or remove the paw to stop the poison reaching my heart. I chose to lose the paw.",
+      "start": 2332,
+      "end": 2621
+    },
+    {
+      "fact": "Flumpi 当面叫 Hintac“Pa”，说 Hintac 追随母亲五十年、两人彼此有情；Sadzie 起初喝止，最终松口说也许日后会应允，但眼下 Hintac 仍随 Flumpi 出行。",
+      "anchor": "No, Mother, you insult Hintac’s loyalty and love. He has followed you for fifty years and yet you know of his feelings for you, and you feel for him equally.",
+      "start": 4344,
+      "end": 4501
+    },
+    {
+      "fact": "Sadzie 说明自己无法解除对 Flumpi 的放逐，必须由其他 hund 提出请求。",
+      "anchor": "“I cannot lift your banishment, Flumpi, my daughter, it must be requested by the other hunds, as you know,” Sadzie admitted.",
+      "start": 5412,
+      "end": 5536
+    },
+    {
+      "fact": "Sadzie 已与 Kollo 商定：两 pack、近两千名族人归 Flumpi 指挥，主力仍留繁殖地，她将在那里备战、日后或可前来会合。",
+      "anchor": "I have agreed with Kollo that two packs, nearly two thousands of my people, will serve under your command, daughter, but the bulk will remain at the breeding grounds where I will begin preparations for us to perhaps join you later.",
+      "start": 6496,
+      "end": 6727
+    },
+    {
+      "fact": "母女熟睡时，Hadea 正在组建入侵 Medusa（矮人称之为 Forgotten Lands）的舰队；Igluk 受试炼后归来，力量更强、更狠毒，并认定痛苦比死亡更能逼人服从。",
+      "anchor": "As they slept, in Hadea another fleet was being created – an invasion force for Medusa, the land the dwarves called the Forgotten Lands. Igluk had returned after all, more powerful than before and with a new level of vindictive resolve.",
+      "start": 7680,
+      "end": 7916
+    },
+    {
+      "fact": "Igluk 奉命带两名下属去 Medusa：一名是身份保密、总戴兜帽斗篷的新门徒 Romulus，另一名是他憎恨的 Orka 队长 Remus；两人都在训练庞大 Orka 军队。",
+      "anchor": "Igluk felt a rage burn inside his head, as he recalled the orders from Hades to take two subordinates with him to Medusa. A new disciple called Romulus was unknown to him.",
+      "start": 9968,
+      "end": 10139
+    },
+    {
+      "fact": "巨魔过去从不同时出现十只以上，近来却成五十只一群到处出现，且日出不躲就会被石化；Igluk 甚至造了一艘可遮阳运载巨魔的战舰，却想不起这命令是不是自己下的。",
+      "anchor": "He had even had a warship created so a large group could travel to Medusa hidden from the sun, but he had received no orders to do this, and for the life of him he could not recall if it was his idea to bring trolls or someone else’s.",
+      "start": 12289,
+      "end": 12523
+    },
+    {
+      "fact": "Igluk 曾请求灭绝在 King’s Bridge 失败的哥布林，Hades 不允，反从更南之地为它们找来一种小而敏捷、满口獠牙的坐骑；Igluk 另命 Remus 训练小队兽人作前哨散兵。",
+      "anchor": "He had asked that the goblins be eradicated for their failure at the King’s Bridge, but Hades had reneged and instead brought from lands farther south a specific mount for them.",
+      "start": 14478,
+      "end": 14655
+    }
+  ],
+  "relations": [
+    "Sadzie—Flumpi：母女；Sadzie 私下称她为珍爱的女儿，但无法解除其放逐",
+    "Sadzie—Hintac：彼此有情；Hintac 跟了她五十年，Flumpi 愿称其为 Pa",
+    "Flumpi—Conni / Wezzer：贴身护卫，藏在帘后偷听被当场发现",
+    "King Kollo—Flumpi：盟友；Kollo 同意拨两 pack hund 归她指挥",
+    "Igluk—Hades：主仆；Igluk 受试炼后力量增强，但野心未消",
+    "Igluk—Remus：同僚兼宿怨；Remus 是 Orka 队长，被派同赴 Medusa",
+    "Igluk—Romulus：新门徒，身份对他保密、始终罩袍遮面",
+    "Igluk—巨魔：使用者与疑虑者；他造舰运巨魔却不知是谁的主意"
+  ],
+  "numbers": [
+    "fifty years",
+    "two packs",
+    "nearly two thousands",
+    "ten times the size",
+    "thirty-foot waves",
+    "groups of fifty trolls",
+    "more than ten trolls",
+    "two subordinates",
+    "thousands of years"
+  ]
+}
