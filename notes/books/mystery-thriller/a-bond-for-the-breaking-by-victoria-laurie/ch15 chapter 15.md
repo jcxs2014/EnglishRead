@@ -89,7 +89,7 @@ modified: "2026-12-06"
 **中文理解**：Finn 说，“Ember the First”为救 Esmé 而死；如果那只小狗没有牺牲自己，他也不会在这里，Clepsydra 和她的情人 Sequoia 早已统治世界。
 **关键词**：died saving / sacrificed / Clepsydra / Sequoia
 **为什么这样写**：用一句“我不会在这里”把过去与现在连起来；Ember 的死不只是宠物故事，而是权力史的一部分。
-**读者视角提示**：这句话把 Sequoia 的失踪、Bow of Anubis 与 Ember 的重生串在一起；下一章会继续拆这条线。
+**读者视角提示**：这句话把 Sequoia 的失踪、Bow of Anubis 与 Ember 的重生串在一起；后文会继续拆这条线。
 
 > **原句 14:** "The other puzzle piece that slid into place was that Ember had died a year ago, and the ash in the fireplace was the place of her rebirth. She’d been reborn into the puppy that was currently healing Dex, pulling him back from death, which had perhaps been only an hour away when he’d stepped off the plane."
 **中文理解**：另一块拼图归位：Ember 一年前死过，壁炉里的灰是她重生的地方；她重生为正在治愈 Dex 的小狗，把可能只剩一小时寿命的他从死亡边缘拉回。

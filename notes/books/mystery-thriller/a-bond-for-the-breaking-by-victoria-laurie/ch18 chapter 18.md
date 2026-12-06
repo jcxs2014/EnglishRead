@@ -21,7 +21,7 @@ modified: "2026-12-06"
 
 > **原句 2:** "“Then I don’t see that we have a choice. We need to find the trinket that holds Veda’s memories and destroy it. If that’s what the Falcon is truly worried about, then if we take it off the table, there won’t be any threat left for him to have to defend himself against.”"
 **中文理解**：Dovey 说别无选择：必须找到并销毁装着 Veda 记忆的法器；如果 Falcon 真正担心的就是这个，那么把它拿掉，他就不再有需要防卫的威胁。
-**关键词**：no choice / destroy it / take it off the table / threat
+**关键词**：don’t see / destroy it / take it off the table / threat
 **为什么这样写**：三个短句把方案说死；“take it off the table”既是比喻，也是字面意义上的“从桌上拿走”。
 **读者视角提示**：这个方案的前提是“Falcon 怕的是 Veda 恢复力量”；后文 Finn 会把这个前提补全，也会让它更危险。
 
@@ -45,7 +45,7 @@ modified: "2026-12-06"
 
 > **原句 6:** "The Falcon wasn’t always on the side of the Seven, and back then, his power as a merlin wasn’t held in very high regard. He defected from the Pharo’s court at the start of the Mystic Wars, opting to be tutored by Adolpho in the hopes of becoming a more skilled and powerful merlin."
 **中文理解**：Falcon 并非一直站在“七人”这边；当年他的 merlin 之力并不被看重。神秘战争开始时，他叛离 Pharo 的宫廷，投靠 Adolpho 受训，想变得更强。
-**关键词**：not always / defected / tutored / more powerful
+**关键词**：wasn’t always / defected / tutored / more powerful
 **为什么这样写**：把 Falcon 从“天生强者”改写成“叛逃的学徒”；他的野心与不安全感同时暴露。
 **读者视角提示**：这段历史解释了 Veda 为何恨他：叛逃不仅是政治背叛，也是对 binder 的背叛。
 

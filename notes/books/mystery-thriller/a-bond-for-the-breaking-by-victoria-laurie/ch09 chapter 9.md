@@ -17,7 +17,7 @@ modified: "2026-12-06"
 **中文理解**：Gib 戴着手套检查纸条，说折痕表明它曾被整齐折好；除了那一小块干血，纸没有受潮。
 **关键词**：creases / neatly folded / gloved hand / dried blood
 **为什么这样写**：先给一个可验证的细节，再补“没有受潮”；两句都是观察，却已经指向“纸条是死后放的”。
-**读者视角提示**：Gib 的专业性在这里第一次压过他的“新手”标签；他不是只会问蠢问题的人。
+**读者视角提示**：Gib 的专业性在这里再次压过他的“新手”标签；他不是只会问蠢问题的人。
 
 > **原句 2:** "“If it’d been placed in Phillipa’s mouth prior to her death, her saliva would’ve softened the creases in the folds. Instead, they’re still crisp and evenly creased.”"
 **中文理解**：如果纸条是 Phillipa 死前被放进嘴里的，唾液会把折痕泡软；但折痕仍然挺括、整齐，说明它是死后才塞进去的。
@@ -95,7 +95,7 @@ modified: "2026-12-06"
 **中文理解**：Jacquelyn 临走前警告：Veda 已经盯上她，要她注意背后。
 **关键词**：Veda / out for you / Watch your six
 **为什么这样写**：不解释原因，只给名字与一句军事俚语；章末因此像被人从背后拍了一下。
-**读者视角提示**：Veda 的敌意从晚宴上的羞辱升级为明确威胁；下一章必须处理这条线。
+**读者视角提示**：Veda 的敌意从晚宴上的羞辱升级为明确威胁；这条线会在后文继续发酵。
 
 ## 本章词汇
 

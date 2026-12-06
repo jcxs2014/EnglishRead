@@ -9,7 +9,7 @@ modified: "2026-12-06"
 - **一句话概括**：杀手 horde 冲垮防线，Gib 与 Finn 重伤、Dex 被围；Brutellah 及时赶到焚烧敌群，Finn 靠胸针复活，而 Veda 把濒死的 Gib 完全绑定成自己的新 merlin。
 - **情感弧线位置**：全线崩溃与最后一秒的救援。Dovey 从指挥者变成伤者与搬运者，最后被 Veda 的“礼物”震住。
 - **线索结构**：horde 袭击 → 三人防线 → 蛋盾与闪电 → 哨子无声 → Brutellah → Finn 之死与复活 → Gib 的致命伤 → Veda 的 binding。
-- **人物弧线**：Veda 从尖叫的累赘变成救命者；Finn 用身体挡在最前；Gib 的身份被彻底改变；Dovey 第一次真正体会到“没有牌可打”。
+- **人物弧线**：Veda 从尖叫的累赘变成救命者；Finn 用身体挡在最前；Gib 的身份被彻底改变；Dovey 真正体会到“没有牌可打”。
 - **叙事手法**：高强度动作场面，短句与拟声词密集；救援靠声音与光影出现，结尾用一句平静的说明反转。
 
 ## 精读
@@ -51,7 +51,7 @@ modified: "2026-12-06"
 
 > **原句 7:** "A moment later the light from the moon high above us blinked out, and something flapped at the air with the force of a helicopter’s blades. Then the grass all around me erupted in fire, the heat of it making me react instinctively, curling into a ball and covering myself with the shield I’d still managed to hold on to."
 **中文理解**：片刻后月光熄灭，什么东西以直升机旋翼般的力量拍打空气；接着她周围的草地喷发火焰，她本能地蜷成一团，用仍握着的盾护住自己。
-**关键词**：moon blinked out / flapped / erupted in fire / curled
+**关键词**：moon blinked out / flapped / erupted in fire / curling
 **为什么这样写**：先遮光，再给声音，再给火；读者和 Dovey 一样不知道来者是谁。
 **读者视角提示**：这是 Brutellah 的登场；龙的出现被写成自然灾害，而不是英雄亮相。
 

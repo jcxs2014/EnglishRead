@@ -33,13 +33,13 @@ modified: "2026-12-06"
 
 > **原句 4:** "Ida and Henry were bound quite late in life by their grandson. They raised him, if memory serves me. He hid his mystic powers from them for a long time, but as they aged, he couldn’t bear to be without them, so he bound them."
 **中文理解**：Ida 和 Henry 晚年才被孙子绑定；他们把他养大，他长期隐瞒自己的法师身份，但眼看他们老去，舍不得失去他们，就为他们做了 binding。这个孙子如今在 Petra 的宫廷工作。
-**关键词**：bound late / grandson / Petra’s side / purpose
+**关键词**：bound late / grandson / raised him / hid his mystic powers
 **为什么这样写**：一段家庭史解释了“为什么老人还在上班”，也解释了“为什么没有 wards”；每个细节都在为 vulnerability 服务。
 **读者视角提示**：他们的孙子在 Petra 那边，这条关系可能会在后文变成线索或嫌疑。
 
 > **原句 5:** "She was nowhere near the condition I’d found Dex in, but she wasn’t well off, either. I wondered if I should bring Bits over to help stem the toxin’s advancement or find a way for her to cuddle with Ember, but the latter option didn’t seem to be something I could procure."
 **中文理解**：Ursula 的状况远没有 Dex 那么糟，但也谈不上好；Dovey 想带 Bits 来压住毒素，或让她抱抱 Ember，可后者她没法安排。
-**关键词**：nowhere near / not well off / Bits / Ember
+**关键词**：nowhere near / well off / Bits / Ember
 **为什么这样写**：用两个否定句写“中间状态”；再把两个救命选项摆出来，一个风险大，一个不可行。
 **读者视角提示**：Dovey 现在手里有两条治愈线，却都被秘密绑住；能力越多，选择越难。
 
