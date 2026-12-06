@@ -1,0 +1,61 @@
+{
+ "book": "beyond-the-edge-of-light-by-jamie-lowther-pinkerton",
+ "chapter": "ch21",
+ "text": "notes/books/novels/beyond-the-edge-of-light-by-jamie-lowther-pinkerton/text/ch21_chapter_20.txt",
+ "facts": [
+  {
+   "fact": "1940 年 8 月 20 日，Paget 带 Missie 去英格兰中部一处营地；门口哨兵检查证件，营内穿蓝灰制服的男子三五成群，有人朝他们的车吐唾沫、转过身去。",
+   "anchor": "‘What are the uniforms?’ Missie said",
+   "start": 800,
+   "end": 836
+  },
+  {
+   "fact": "Paget 说那些是法国军服，穿的人不是法国人；这就是他要 Missie 来翻译的原因。",
+   "anchor": "‘French uniforms. The men wearing them aren’t.’",
+   "start": 1041,
+   "end": 1088
+  },
+  {
+   "fact": "营房里的波兰上校 Bronek Petelicki 银发、刮得很干净，左耳只剩一块被疤痕包围的残肉；身旁站着大胡子军士长 Andrzej Kowalski。",
+   "anchor": "A ragged obtrusion surrounded by scar tissue was all that remained of his left ear.",
+   "start": 2078,
+   "end": 2161
+  },
+  {
+   "fact": "Petelicki 用带口音的英语说，他们来英国是因为以为英国要他们帮忙杀德国人；Paget 反问那为什么被关在营里。",
+   "anchor": "‘We come to your country because we think you wish for us to help you kill Germans.’",
+   "start": 3908,
+   "end": 3992
+  },
+  {
+   "fact": "Petelicki 讲波德海尔的家乡：德军入侵后他们翻喀尔巴阡山逃走，最后一眼看见山谷在烧，德军杀害留下的老人、强奸妇女。",
+   "anchor": "In the valley, Podhale burns.",
+   "start": 5287,
+   "end": 5316
+  },
+  {
+   "fact": "他们经罗马尼亚、叙利亚、法国、挪威到布列塔尼，最后夺船到加的夫，却被英军持刺刀迎接、缴械、赶上运牲口的车厢。",
+   "anchor": "‘English soldiers greet us with bayonets.",
+   "start": 7341,
+   "end": 7382
+  },
+  {
+   "fact": "Paget 补上 Petelicki 没说的细节：法军阻止他们撤离布列塔尼时，这支部队不杀德国人、改杀法国人——一个法国军官。",
+   "anchor": "‘What the colonel hasn’t told you is that when our French allies",
+   "start": 7929,
+   "end": 7993
+  },
+  {
+   "fact": "Paget 开出条件：当晚午夜有车把他们送到英格兰东部训练区，配发英军步兵营的武器弹药与英军制服，肩章写\"Poland\"。",
+   "anchor": "‘At midnight tonight, transport will arrive to take you and your command",
+   "start": 9084,
+   "end": 9156
+  },
+  {
+   "fact": "Petelicki 举杯说\"为杀德国人\"，Missie 接\"为杀纳粹\"。",
+   "anchor": "‘To killing Germans.’",
+   "start": 10692,
+   "end": 10713
+  }
+ ]
+}
