@@ -1,0 +1,55 @@
+{
+ "book": "the-bone-woman-by-paige-shelton",
+ "chapter": "ch26",
+ "text": "notes/books/mystery-thriller/the-bone-woman-by-paige-shelton/text/ch26_chapter_26.txt",
+ "facts": [
+  {
+   "fact": "Susan 说自己有精神健康障碍，有时会出现精神病性症状和暴力行为，所以 David 会坐在旁边陪着。",
+   "anchor": "Sometimes I deal with psychosis and violent behavior, and that’s why David will sit here with us.",
+   "start": 1327,
+   "end": 1424
+  },
+  {
+   "fact": "Susan 让 David 把黄皮笔记本交给 Hazel，说里面有真相，但她的记忆不能完全相信。",
+   "anchor": "Horrible things happened, but my memory isn’t to be completely trusted.",
+   "start": 2956,
+   "end": 3027
+  },
+  {
+   "fact": "笔记本第一页写着“Rogue taxidermy”，Susan 说他把事情推得太远、cracked，随后解释为精神失常、失去理智，并说那些素描是她画的。",
+   "anchor": "“Rogue taxidermy! Rogue taxidermy. That’s what he called it.",
+   "start": 3749,
+   "end": 3809
+  },
+  {
+   "fact": "Hazel 以为最后那张最详细的素描是 Susan 的自画像，Susan 纠正说画中人是 Hazel 的母亲。",
+   "anchor": "“That’s not me, Hazel. That’s your mom.”",
+   "start": 5700,
+   "end": 5740
+  },
+  {
+   "fact": "Hazel 猜箱子里有红围巾、烧烤叉、金吊坠和刀；Susan 说没有刀，其余东西都是 Catalina 的。",
+   "anchor": "“No knife, but the other things were Catalina’s.”",
+   "start": 8478,
+   "end": 8527
+  },
+  {
+   "fact": "Susan 说事情崩盘那天 Wilmot 叫她来帮忙，她帮忙把人和东西都清理干净。",
+   "anchor": "“When it all fell apart, Wilmot called me to help that day.",
+   "start": 6546,
+   "end": 6605
+  },
+  {
+   "fact": "Susan 说最后一堂课发生时 Hazel 在 Tucson 参加一个工作坊，父亲特意把课安排在她不在家的时候。",
+   "anchor": "When the last class happened, you were in Tucson for a workshop.",
+   "start": 7125,
+   "end": 7189
+  },
+  {
+   "fact": "Hazel 问 Susan 是否在回到屋里、两个女孩被留在露台时尖叫过；Susan 说不记得，但 Hazel 看出她被这个问题惊到，认为她在撒谎。",
+   "anchor": "She was lying, but I didn’t challenge her.",
+   "start": 10435,
+   "end": 10477
+  }
+ ]
+}
