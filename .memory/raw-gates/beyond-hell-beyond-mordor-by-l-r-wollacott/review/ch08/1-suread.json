@@ -1,0 +1,76 @@
+{
+  "book": "beyond-hell-beyond-mordor-by-l-r-wollacott",
+  "chapter": "ch08",
+  "text": "notes/books/novels/beyond-hell-beyond-mordor-by-l-r-wollacott/text/ch08_the_tunnel.txt",
+  "facts": [
+    {
+      "fact": "Aarun 先滑下陡坡，左右折冲把板刃压进硬雪，做出轻松的样子。",
+      "anchor": "Not waiting for an answer, Aarun launched down the slope and immediately started zigzagging to dig the skii edges into the compacted snow. He of course made it look easy.",
+      "start": 622,
+      "end": 792
+    },
+    {
+      "fact": "Flumpi 在 Cappa 心中说话，恐惧消失，他随之下滑。",
+      "anchor": "Still the fear gripped him until a soft voice echoed in his mind.\n\n\n“Think only of the challenge, my Cappa, we will descend together.",
+      "start": 1309,
+      "end": 1442
+    },
+    {
+      "fact": "他们数小时滑下二十多里格，远比在雪堆里跋涉快。",
+      "anchor": "On and downwards they sped. Faster and further, they travelled down the glacier. The speed was obvious, but it was the sight of the mountain range vanishing past them on their left that gave a real sense of distance. They had travelled over twenty leagues in a few hours. Had they fought through the snow drifts they would barely have moved in the same period.",
+      "start": 2093,
+      "end": 2453
+    },
+    {
+      "fact": "他们抵达的不是堡垒而是北门；Khazumar 证实此地昨日刚被大批哥布林攻打，若今日再来墙已无人守。",
+      "anchor": "No, the glacier has saved several days of travel. This is the northern entrance. Khazumar has already confirmed this place was attacked yesterday by a large force of goblins here at this gate, more than likely the same ones the hunds destroyed. They were easily turned away, but the officer here had been about to join the main fort defences to the south. If the goblins had attacked today, they would have found the wall undefended.",
+      "start": 4110,
+      "end": 4543
+    },
+    {
+      "fact": "Aarun 令众人休息进食数小时后穿隧道，要在一下午走完二十里格到南面堡垒，并告知入侵军已北进。",
+      "anchor": "A very lucky turn of events. No matter, we move forwards. Gather your warriors, Cappa. You will have a few hours to rest and eat, then we must march through the tunnel. No snow, but endless darkness covering twenty more leagues. We have one afternoon to reach the southern fort, no longer.”\n\n\n“Twenty leagues in that time are impossible.”\n\n\n“Tainu will make you change your mind, Cappa. Word has reached us here that the invasion force has started their march north,” Aarun advised, “Be quick to gather your people.",
+      "start": 4688,
+      "end": 5203
+    },
+    {
+      "fact": "Aarun 转述 Hadrian 的推断：Hades 把 Tartaros 逐出冥府，欲把此界与冥界在一切维度合一。",
+      "anchor": "I have, Cappa, and what he believes is that Hades has somehow thrown out the God Tartaros from his Underworld kingdom many have known as the Pit of Tartarus, and seeks to unite this world with the Underworld, not just here but in ALL dimensions.",
+      "start": 7953,
+      "end": 8198
+    },
+    {
+      "fact": "Aarun 认定众神之钥是替 Hades 打开冥界的门，位置应在 Hadea 堡垒的坑口，也就是 Tartaros 原来的所在。",
+      "anchor": "But the Key to the Gods that you seek is the doorway that will open the Underworld for Hades, and I can only think that this is at the pit in Hadea Fortress, perhaps where Tartaros existed prior to the arrival of Hades. I guess defeating Him will have to be done there.",
+      "start": 8567,
+      "end": 8836
+    },
+    {
+      "fact": "Aarun 引精灵经文：古时天上三度出现三双怪眼，天变色，最近两次为绿色，被古人称为“Three”，受其触碰者有光环，Cappa 正有。",
+      "anchor": "Our scriptures speak of a sight that happened several times thousands of years ago. Three sets of hideous eyes appeared in the sky above the mountains, and each time the sky changed into vast ranges of colours, but the last two have been green. They were named the Three by the ancients, but whether this name was given to them or was just a logical choice is unknown. It is said a certain aura surrounds a person who has been touched by the Three, and that aura is around you, Cappa.",
+      "start": 10559,
+      "end": 11043
+    }
+  ],
+  "relations": [
+    "Cappa—Aarun：精灵领主兼滑雪教练，直言进谏并替 Cappa 谋划",
+    "Cappa—Porta：副手，催他行动、替他驱赶掉队者",
+    "Cappa—Flumpi：血盟使 Flumpi 能在远处传念助他",
+    "Cappa—Tainu：她私下鼓励他，Aarun 警告这会危及她的近卫身份",
+    "Tainu—Aarun：近卫与主君，纪律面前情谊须隐藏",
+    "Khazumar—Hadrian：矮人领主与罗马人互相敬重石工与战意",
+    "Aarun—Hadrian：Aarun 已与 Hadrian 讨论过冥界与维度之事",
+    "Cappa—Khazumar：互相试探信任，仍未完全信服"
+  ],
+  "numbers": [
+    "over twenty leagues in a few hours",
+    "twenty more leagues",
+    "one afternoon",
+    "two hundred years",
+    "one hundred and fifty years",
+    "sixty-seventy years",
+    "over two hundred years",
+    "twenty-three inches",
+    "three paces"
+  ]
+}
