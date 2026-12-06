@@ -1,0 +1,55 @@
+{
+ "book": "beyond-hell-beyond-mordor-by-l-r-wollacott",
+ "chapter": "ch13",
+ "text": "notes/books/novels/beyond-hell-beyond-mordor-by-l-r-wollacott/text/ch13_part_12.txt",
+ "facts": [
+  {
+   "fact": "Igluk 自知不是将领、不懂战术，只靠直觉判断敌人最弱处。",
+   "anchor": "He really was not a general or versed in tactics",
+   "start": 441,
+   "end": 489
+  },
+  {
+   "fact": "一声爆炸，Igluk 无需报告就知道桥已被矮人炸毁。",
+   "anchor": "the bridge had been blown up by the dwarves",
+   "start": 1284,
+   "end": 1327
+  },
+  {
+   "fact": "Aarun 隔河嘲讽 Igluk：哥布林去了北边，你对全军的控制正在失效。",
+   "anchor": "Your control is failing, mage.",
+   "start": 3816,
+   "end": 3846
+  },
+  {
+   "fact": "Aarun 的计划是让 Cappa 在恰当时机现身，分散法师的注意力，好让精灵卫队放箭。",
+   "anchor": "the right declaration from Cappa at the right time might distract the mage",
+   "start": 5264,
+   "end": 5338
+  },
+  {
+   "fact": "女王 Sadzie 斥责 Flumpi 把整个族群拖入战争。",
+   "anchor": "You have committed our people to a war",
+   "start": 7323,
+   "end": 7361
+  },
+  {
+   "fact": "Sadzie 将 Flumpi 及其追随者逐出群山。",
+   "anchor": "You and your followers are banished from the mountains.",
+   "start": 8920,
+   "end": 8975
+  },
+  {
+   "fact": "二十只 hund 中只有十只选择站到 Flumpi 一边，随后数百只也跟了过来。",
+   "anchor": "Of the twenty in the line, ten joined Flumpi",
+   "start": 8109,
+   "end": 8153
+  },
+  {
+   "fact": "Sadzie 心里仍认可女儿的领导力，打算过几年再赦免她。",
+   "anchor": "In a few years she could always pardon her.",
+   "start": 11061,
+   "end": 11104
+  }
+ ]
+}
