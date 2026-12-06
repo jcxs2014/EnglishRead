@@ -72,7 +72,7 @@ modified: "2026-12-06"
 | bus | 公交车 | ‘Only the bus,’ Li Yen replied. ‘The LRT was fine.’ |
 | lunch | 午饭 | Aunty Rosie would be coming by later to help with lunch. |
 | laptop | 笔记本电脑 | Long desks stretched across the room, punctuated by laptops and careful stacks of paper. |
-| desk | 桌子；工位 | ‘This will be your seat,’ Jessica said, indicating an empty station about midway. |
+| desk | 桌子；工位 | When she left, Li Yen sat very straight, hands folded on the desk before her. |
 
 ## 一句话总结
 一个穿母亲旧衣的女孩第一天走进光鲜的公关公司，在玻璃隔断里第一次量出“努力”与“老练”的距离；同事的一句提醒和一堆名片上的名字接住了她，她还不知道是否属于这里，只知道自己要学。

@@ -64,7 +64,7 @@ modified: "2026-12-06"
 | daughter | 女儿 | A daughter would be different. |
 | son | 儿子 | ‘Don’t forget your son,’ Mun Lee would say lightly when Cynthia lingered too long at the baby’s side. |
 | kitchen | 厨房 | Later, when the house had quieted, Cynthia found Mun Lee in the kitchen, the last of his tea going cold beside him. |
-| baby | 婴儿 | She led him to the room where Nicole was sleeping. |
+| baby | 婴儿 | She was a new baby and required constant attention. |
 | asleep | 睡着 | Seemingly satisfied with her attempt, Nicole fell back asleep. |
 
 ## 一句话总结

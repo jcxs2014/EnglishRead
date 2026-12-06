@@ -65,7 +65,7 @@ modified: "2026-12-06"
 | bedroom | 卧室 | The bedroom was dimly lit. |
 | envelope | 信封 | Inside the lift, as the doors slid shut, she looked down at the envelope in her hand. |
 | ceiling | 天花板 | Nicole remained still, staring at the ceiling. |
-| glass | 玻璃杯 | Winston appeared behind her, holding two crystal tumblers. |
+| glass | 玻璃 | With the soothing sound of Sade playing in the background, Nicole looked around the minimalist apartment, but her attention was firmly captured by the wall of glass overlooking the city in Winston’s penthouse. |
 
 ## 一句话总结
 一个十九岁的女孩在年长男人的顶层公寓里度过了第一次亲密的夜晚，他周到而温柔欠奉；离开时她拿着一个沉重的信封，没有打开，却已经知道它意味着什么。

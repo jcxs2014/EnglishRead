@@ -66,7 +66,7 @@ modified: "2026-12-06"
 |---|---|---|
 | bay | 停车位 | where she found Nicole’s silver Toyota Vios Hybrid in its regular bay |
 | aisle | 货架通道 | a man walked into the drinks’ aisle. |
-| shelves | 货架 | The Carlsberg sat exactly where she’d been told to expect, on the bottom shelf. |
+| shelf | 货架 | The Carlsberg sat exactly where she’d been told to expect, on the bottom shelf. |
 | escalator | 自动扶梯 | Li Yen bought a bottle of mineral water she did not need, paid at the self-checkout, and took the escalator down to the basement. |
 | carpark | 停车场 | She left the apartment and took the lift down to the carpark |
 

@@ -17,7 +17,7 @@ modified: "2026-12-06"
 > **原句 1:** "The image stayed with her long after she left the mall. It wasn’t simply jewellery. It was entry."
 
 **中文理解**：离开商场很久之后，那幅画面还留在她心里。那不只是首饰。那是入场。
-**关键词**：stayed with her、not simply jewellery、entry
+**关键词**：stayed with her、wasn’t simply jewellery、entry
 **为什么这样写**：第一句是时间的延宕：不是当场想要，而是走后还留。第二句先否定“首饰”，第三句再给出真正的名字：entry。这个词把一件昂贵的物品变成了通行证，也暴露她的世界观：东西的价值在于能带她进哪里。两句极短，判断却极重。
 **读者视角提示**：记住 entry 这个词。她后面加入应用、接受晚餐，都是同一个逻辑的延伸：寻找入口，而不是寻找人。
 

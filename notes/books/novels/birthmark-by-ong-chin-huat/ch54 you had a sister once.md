@@ -51,7 +51,7 @@ modified: "2026-12-06"
 
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
-| doze | 打盹；半睡 | Kah Lai lay dozing, the television at a low volume. |
+| dozing | 打盹；半睡 | Kah Lai lay dozing, the television at a low volume. |
 | prompted | 被提示的；被引导的 | Not in response to a question. Not prompted. |
 | beautician | 美容师 | before Li Yen asked if the woman remembered a friend who’d worked as a beautician years ago. |
 | uncertainty | 不确定；犹豫 | ‘That sounds right,’ the woman said, uncertainty softening her voice. |

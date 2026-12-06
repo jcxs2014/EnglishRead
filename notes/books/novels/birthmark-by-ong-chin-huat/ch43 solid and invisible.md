@@ -31,7 +31,7 @@ modified: "2026-12-06"
 > **原句 3:** "Later, during a brief lull, her mind drifted back to the Aleni event. She didn’t think of the decor or the crowd. It was something else she couldn’t quite put her finger on. Nobody had looked entirely happy, and everyone had seemed to be putting on an act."
 
 **中文理解**：后来，在一个短暂的间歇里，她的思绪飘回 Aleni 活动。她想的不是装饰或人群，而是某种她说不太清的东西。没有人看起来真正开心，每个人都像是在演戏。
-**关键词**：not the decor、couldn’t quite put her finger on、putting on an act
+**关键词**：didn’t think of the decor、couldn’t quite put her finger on、putting on an act
 **为什么这样写**：她先排除装饰和人群，把观察从表面挪到气氛。couldn’t quite put her finger on 是诚实的犹豫，她不想把感觉说成结论。最后一句是她的新发现：那个光鲜的世界并不比她的艰难世界更自在。
 **读者视角提示**：这个念头让她意外，因为它第一次让她和 Nicole 的世界有了共通之处：人人都演。下一章如果她与 Nicole 交谈，这句话是最好的入口。
 

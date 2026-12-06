@@ -64,7 +64,7 @@ modified: "2026-12-06"
 | doorbell | 门铃 | The doorbell rang, catching her off-guard. |
 | wrist | 手腕 | She raised her wrist and looked at the Cartier bracelet. |
 | mirror | 镜子 | She looked in the mirror; a polished version of herself stared back. |
-| bracelet | 手镯 | She slid it off and placed it on the marble counter. |
+| bracelet | 手镯 | She raised her wrist and looked at the Cartier bracelet. |
 | phone | 手机 | Beyond the bathroom door, her phone vibrated again. |
 
 ## 一句话总结

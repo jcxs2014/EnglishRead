@@ -31,7 +31,7 @@ modified: "2026-12-06"
 > **原句 3:** "Leaving was not what troubled her most. It was the possibility that something disastrous might happen, and she wouldn’t be there to manage it."
 
 **中文理解**：让她最不安的不是离开。而是可能发生什么灾难性的事，而她不在那里处理。
-**关键词**：not leaving、disastrous、manage it
+**关键词**：not what troubled her most、disastrous、manage it
 **为什么这样写**：第一句先把“离开”排除，第二句才给出真正的恐惧：不在场。manage 是她一贯的角色，她的恐惧不是想念，而是失职。disastrous 说得很重，because 对她来说，母亲摔一跤就是灾难。
 **读者视角提示**：这一句之后，她仍会去。这个“怕却仍去”的决定，比她所有被动的忍耐都更像一次主动。
 

@@ -61,7 +61,7 @@ modified: "2026-12-06"
 
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
-| bag | 包 | He placed it on the dining table without a word. |
+| bag | 包 | Then, he opened the bag and removed two pale suede pouches. |
 | table | 桌子 | He placed it on the dining table without a word. |
 | safe | 保险箱 | Nicole took the items on the dining table and carried them to the safe concealed within the cabinetry. |
 | phone | 手机 | Nicole set the phone down. |

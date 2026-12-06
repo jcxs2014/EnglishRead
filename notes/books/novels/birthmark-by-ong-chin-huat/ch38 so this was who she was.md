@@ -24,7 +24,7 @@ modified: "2026-12-06"
 > **原句 2:** "That shook Nicole more than anything else. Li Yen’s confusion had been genuine. Whatever this was, Li Yen had been thrown into it blind, just like Nicole."
 
 **中文理解**：这比什么都更让 Nicole 震动。Li Yen 的困惑是真的。不管这件事是什么，Li Yen 也是被蒙着眼睛扔进来的，和 Nicole 一样。
-**关键词**：shook her、genuine、thrown into it blind
+**关键词**：shook Nicole、genuine、thrown into it blind
 **为什么这样写**：第一句先给反应，第二句给原因：困惑不是演的。第三句用 thrown、blind 两个词把她自己也算进去，这是全章唯一一次她把对方放在与自己平等的位置。just like Nicole 结束全句，既是对 Li Yen 的判断，也是对自己的承认。
 **读者视角提示**：这一判断会决定她下一步：如果对方知道，她可以质问；如果对方不知道，事情就变成她要不要告诉。她选择了暂时不发消息。
 

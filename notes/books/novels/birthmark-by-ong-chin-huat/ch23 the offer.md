@@ -17,14 +17,14 @@ modified: "2026-12-06"
 > **原句 1:** "She knelt, lifted Kah Lai gently, and spoke calmly though her own pulse raced. Her mum’s lip had split against a tooth; the bleeding looked worse than it was."
 
 **中文理解**：她跪下，轻轻扶起 Kah Lai，尽管自己的心跳飞快，声音却很镇定。母亲的嘴唇被牙齿磕裂了；血看起来比实际严重。事后她才发觉，自己一直在发抖。
-**关键词**：spoke calmly、pulse raced、trembling
+**关键词**：spoke calmly、pulse raced、bleeding looked worse
 **为什么这样写**：前两句写“做”，第三句写“迟到的感觉”。calmly 与 raced 在同一句里对撞：外面镇定，里面狂奔。looked worse than it was 是照护者的专业判断，她先评估，再处理。Only later 把发抖藏到最后一刻，说明她不是不害怕，而是先把手上的事做完。
 **读者视角提示**：这一段的顺序就是她的性格：判断、行动、然后才允许自己有反应。对比母亲此刻的“stunned”，母女两人的身体状态正好互换。
 
 > **原句 2:** "It occurred to her, as she stood waiting at the kopitiam, that no one would be there to cook for her if Li Yen herself fell ill. The thought passed without self-pity."
 
 **中文理解**：站在咖啡店等餐时她想到：如果 Li Yen 自己病倒了，也不会有人给她做饭。这个念头过去时没有带一点自怜。
-**关键词**：no one would be there、if she fell ill、without self-pity
+**关键词**：no one would be there、if Li Yen herself fell ill、without self-pity
 **为什么这样写**：她把自己的名字放进第三人称的句式里：if Li Yen herself fell ill，好像在想另一个需要被照顾的人。这个距离感正是她的自我保护。without self-pity 是叙述者的评价，也是她一贯的自我要求：连一个孤零零的念头，都要被检查是否过于可怜自己。
 **读者视角提示**：她买的是给母亲的粥和豆花，想到的却是自己没人照顾。给予与匮乏在同一分钟里出现，这是全章最安静的一句。
 

@@ -19,7 +19,7 @@ modified: "2026-12-06"
 **中文理解**：可一分钟后，她又发现自己想起 Li Yen 的家——那个和她长得一样的人是怎么随口说起它的，没有一点修饰。一栋旧楼，一个窄厨房。父母在隔壁房间睡着。一种靠日常和必需撑起来的生活。Nicole 感到一种意外的东西：羡慕。
 **关键词**：offhandedly、routine and necessity、envy
 **为什么这样写**：offhandedly 说明 Li Yen 没有诉苦，也没有炫耀，只是描述；正因如此，那种生活对 Nicole 显得扎实。routine and necessity 是她自己不会用的词，它们代表一种她缺少的秩序。envy 单独放在最后，不加解释，比她任何一句自夸都诚实。
-**读者视角提示**：她羡慕的不是贫穷，而是“被需要”和“有结构”。这和她在上一章说的“没人真正了解我”是同一个缺口。
+**读者视角提示**：她羡慕的不是贫穷，而是“被需要”和“有结构”。这和她在第四十八章说的“没人真正了解我”是同一个缺口。
 
 > **原句 2:** "She had never asked questions. She had never needed to. For the first time, another question surfaced: Who else might be watching those transactions?"
 

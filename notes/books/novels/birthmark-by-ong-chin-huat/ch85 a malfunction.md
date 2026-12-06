@@ -45,7 +45,7 @@ modified: "2026-12-06"
 | lustre | 光泽；光彩 | The bracelet on her wrist appeared to lose its lustre. |
 | discretionary | 可自由支配的 | That account is not discretionary |
 | irregularities | 不合规矩的事；异常 | I do not tolerate irregularities. |
-| malfunction | 故障；运转失常 | Now, there appears to be a malfunction. |
+| malfunction | 故障；运转失常 | ‘Now,’ he said, ‘there appears to be a malfunction.’ |
 
 ### ⭐⭐ 进阶
 

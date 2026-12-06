@@ -61,8 +61,8 @@ modified: "2026-12-06"
 
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
-| suitcase | 行李箱 | She closed it halfway and turned towards the wardrobe. |
-| wardrobe | 衣柜 | Behind the line of dresses, the safe remained concealed. |
+| suitcase | 行李箱 | She closed the suitcase fully and zipped it shut. |
+| wardrobe | 衣柜 | Without putting on any music, she opened her suitcase, then walked to her wardrobe. |
 | sunglasses | 墨镜 | Dior sunglasses followed, the lenses dark enough to obscure expression. |
 | passport | 护照 | She checked for her passport, only to find it beneath her make-up case. |
 | shoes | 鞋 | At the entrance, she slipped on her shoes and lifted the suitcase handle. |

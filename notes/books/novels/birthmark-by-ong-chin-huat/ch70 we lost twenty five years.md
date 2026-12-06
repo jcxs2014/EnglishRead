@@ -18,7 +18,7 @@ modified: "2026-12-06"
 
 **中文理解**：“但一个人去感觉很奇怪。我们失去了二十五年。我不想再失去更多了。”
 **关键词**：twenty-five years、lose any more、alone
-**为什么这样写**：二十五年是一个精确到近乎残忍的数字，它把两人的年龄、被分开的全部时间压缩成一个整数。lose 用了两次，第二次是 any more，说明她把时间当成仍在流失的东西。alone 则把她自己的孤独也说了出来。
+**为什么这样写**：二十五年是一个精确到近乎残忍的数字，它把被分开的全部时间压缩成一个整数。lose 用了两次，第二次是 any more，说明她把时间当成仍在流失的东西。alone 则把她自己的孤独也说了出来。
 **读者视角提示**：这句话既是邀请，也是压力。Li Yen 听到的是“我想补偿”，读者也可以听出“我不想一个人去”。
 
 > **原句 2:** "Li Yen thought of work. Of leave applications and calendar approvals. Of medication schedules and grocery lists. Her life did not permit spontaneity; everything needed advance planning."

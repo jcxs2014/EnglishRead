@@ -38,7 +38,7 @@ modified: "2026-12-06"
 > **原句 4:** "Hanis nodded and turned back to the call. ‘Sure. Can I have the name of your guest?’ ‘Nicole Ting,’ the voice said."
 
 **中文理解**：Hanis 点头，转回电话。“当然。可以给我你同伴的名字吗？”“Nicole Ting。”那个声音说。
-**关键词**：plus one、the name of your guest、Nicole Ting
+**关键词**：name of your guest、Nicole Ting
 **为什么这样写**：前面全是事务性的忙乱：名单、素食选项、粉丝数。最后一句只有两个词，却让两条平行了三十一章的线第一次真正碰上。voice said 不告诉我们说话的人是谁，因为读者已经知道。作者没有加任何感叹或停顿，越平常越有冲击。
 **读者视角提示**：此刻 Li Yen 可能就在办公室，也可能没听见。她不知道这个名字意味着什么，读者知道。下一章的悬念不是“会不会见面”，而是“见面时谁知道”。
 
