@@ -1,0 +1,43 @@
+{
+ "book": "birthmark-by-ong-chin-huat",
+ "chapter": "ch06",
+ "text": "notes/books/novels/birthmark-by-ong-chin-huat/text/ch06_chapter_6_cynthia.txt",
+ "facts": [
+  {
+   "fact": "Cynthia can barely contain her anticipation when Mun Lee comes home that evening.",
+   "anchor": "Cynthia could barely contain herself when Mun Lee stepped through the door that evening.",
+   "start": 22,
+   "end": 110
+  },
+  {
+   "fact": "She tells him before he removes his shoes that she has found twin daughters, one to be given up.",
+   "anchor": "‘I found someone,’ she said before he had even removed his shoes. ‘Twin daughters. They’re giving one up for adoption.’",
+   "start": 359,
+   "end": 478
+  },
+  {
+   "fact": "Mun Lee, indifferent, tells her to arrange the meeting first.",
+   "anchor": "‘I think you should arrange the meeting first,’ he replied evenly.",
+   "start": 705,
+   "end": 771
+  },
+  {
+   "fact": "She cooks his favourite dishes hoping to put him in a receptive mood.",
+   "anchor": "She hoped a dinner of his favourite dishes would put him in a receptive mood.",
+   "start": 1647,
+   "end": 1724
+  },
+  {
+   "fact": "She proposes five o'clock after work and Kah Lai agrees.",
+   "anchor": "‘After work then. Five?’",
+   "start": 2246,
+   "end": 2270
+  },
+  {
+   "fact": "That night she cannot sleep, listening to her husband's breathing.",
+   "anchor": "That night, sleep refused to come.",
+   "start": 2417,
+   "end": 2451
+  }
+ ]
+}
