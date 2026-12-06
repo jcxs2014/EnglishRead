@@ -1,0 +1,55 @@
+{
+ "book": "birthmark-by-ong-chin-huat",
+ "chapter": "ch23",
+ "text": "notes/books/novels/birthmark-by-ong-chin-huat/text/ch23_chapter_23_li_yen.txt",
+ "facts": [
+  {
+   "fact": "She knows the public healthcare system well and finally secures a leading neurologist's government-hospital slot.",
+   "anchor": "She knew which counters required persistence, which nurses responded to politeness, which clerks softened when addressed as ‘kak’ or ‘auntie’.",
+   "start": 100,
+   "end": 242
+  },
+  {
+   "fact": "She never imagined becoming her mother's caregiver at this age; her father helps only evenings and Sundays, hunched and limping.",
+   "anchor": "She had never imagined she would become her mother’s caregiver, at least not at this age.",
+   "start": 529,
+   "end": 618
+  },
+  {
+   "fact": "Back from hospital, she hears a thud and finds her mother on the bathroom floor with blood at her mouth.",
+   "anchor": "She found her mother on the tiled floor, stunned, blood pooling faintly at the corner of her mouth.",
+   "start": 1135,
+   "end": 1234
+  },
+  {
+   "fact": "She kneels, lifts her mother and speaks calmly although her pulse races.",
+   "anchor": "She knelt, lifted Kah Lai gently, and spoke calmly though her own pulse raced.",
+   "start": 1301,
+   "end": 1379
+  },
+  {
+   "fact": "Her mother's lip is split against a tooth and the bleeding looks worse than it is; she wipes it, applies ice and antiseptic.",
+   "anchor": "Her mum’s lip had split against a tooth; the bleeding looked worse than it was.",
+   "start": 1380,
+   "end": 1459
+  },
+  {
+   "fact": "Only afterwards does she realize she is trembling.",
+   "anchor": "Only later did she realize, she was trembling.",
+   "start": 1598,
+   "end": 1644
+  },
+  {
+   "fact": "Waiting for congee, she thinks no one would cook for her if she fell ill, without self-pity.",
+   "anchor": "It occurred to her, as she stood waiting at the kopitiam, that no one would be there to cook for her if Li Yen herself fell ill. The thought passed without self-pity.",
+   "start": 1918,
+   "end": 2084
+  },
+  {
+   "fact": "Her cracked phone brings an email offering her the Capital PR internship, starting Monday.",
+   "anchor": "She opened the email.",
+   "start": 3002,
+   "end": 3023
+  }
+ ]
+}

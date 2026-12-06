@@ -29,8 +29,8 @@
 | 19 | ch19 | Chapter 19 | Li Yen | 624 | 已写 | 1badd883c |
 | 20 | ch20 | Chapter 20 | Nicole | 559 | 已写 | 7382485ff |
 | 21 | ch21 | Chapter 21 | Li Yen | 729 | 已写 | cf7c4a15d |
-| 22 | ch22 | Chapter 22 | Nicole | 606 | 已写 | |
-| 23 | ch23 | Chapter 23 | Li Yen | 566 | 待写 |  |
+| 22 | ch22 | Chapter 22 | Nicole | 606 | 已写 | ec2b091ff |
+| 23 | ch23 | Chapter 23 | Li Yen | 566 | 已写 | |
 | 24 | ch24 | Chapter 24 | Nicole | 480 | 待写 |  |
 | 25 | ch25 | Chapter 25 | Li Yen | 666 | 待写 |  |
 | 26 | ch26 | Chapter 26 | Cynthia | 673 | 待写 |  |
