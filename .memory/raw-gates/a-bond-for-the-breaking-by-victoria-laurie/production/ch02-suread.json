@@ -1,0 +1,55 @@
+{
+ "book": "a-bond-for-the-breaking-by-victoria-laurie",
+ "chapter": "ch02",
+ "text": "notes/books/mystery-thriller/a-bond-for-the-breaking-by-victoria-laurie/text/ch02_chapter_2.txt",
+ "facts": [
+  {
+   "fact": "Gib 凌晨三点半才到，Dovey 仍因 Elric 的到访与命令而心神不宁。",
+   "anchor": "Gib arrived around three-thirty a.m.",
+   "start": 12,
+   "end": 48
+  },
+  {
+   "fact": "Dovey 意识到这段关系里权力一直握在 Elric 手中，自己过去甘愿交出主动权。",
+   "anchor": "Elric had always had all the power within our relationship",
+   "start": 348,
+   "end": 406
+  },
+  {
+   "fact": "Elric 要 Gib 出席接待会，是为了让他在宫廷面前表态效忠。",
+   "anchor": "He simply wants to see you there as a show of allegiance.",
+   "start": 2715,
+   "end": 2772
+  },
+  {
+   "fact": "Dex 正在给 Gib 补神秘世界的历史，Dovey 直言这段历史充满暴力与复仇。",
+   "anchor": "mystic history is a terrible thing to recount",
+   "start": 3301,
+   "end": 3346
+  },
+  {
+   "fact": "第二天早上 Dovey 才想起，昨晚忘了把从 Arlo 那里拿到的纽扣盖交给 Gib。",
+   "anchor": "I’d forgotten to give Gib the button covers",
+   "start": 9283,
+   "end": 9326
+  },
+  {
+   "fact": "Ursula 戴上了 Falcon the Wise 送的金币戒指，用尽咒语也取不下来。",
+   "anchor": "I can’t get it off",
+   "start": 13515,
+   "end": 13533
+  },
+  {
+   "fact": "Ursula 认定另一枚戒指已经戴在 Dex 手上，她能感到他的位置。",
+   "anchor": "I’m convinced it’s now on Dex’s finger",
+   "start": 17346,
+   "end": 17384
+  },
+  {
+   "fact": "Ursula 记得能杀死当代所有法师的配方，因此是活着的最危险法师。",
+   "anchor": "Ursula was the most dangerous mystic alive today",
+   "start": 15628,
+   "end": 15676
+  }
+ ]
+}
