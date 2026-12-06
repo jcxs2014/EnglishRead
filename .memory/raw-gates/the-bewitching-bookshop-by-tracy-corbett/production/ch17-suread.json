@@ -1,0 +1,73 @@
+{
+ "book": "the-bewitching-bookshop-by-tracy-corbett",
+ "chapter": "ch17",
+ "text": "notes/books/novels/the-bewitching-bookshop-by-tracy-corbett/text/ch17_chapter_16.txt",
+ "facts": [
+  {
+   "fact": "Seb 因昨夜躲在地下室做 Remy 的珠宝设计、戴降噪耳机而错过风暴救援",
+   "anchor": "Maybe if he hadn’t been hiding out in his basement practicing making Remy’s jewellery designs",
+   "start": 268,
+   "end": 361
+  },
+  {
+   "fact": "Ambrose 与 Isla 的 DNA 匹配：两人是表亲",
+   "anchor": "We’re cousins",
+   "start": 7349,
+   "end": 7362
+  },
+  {
+   "fact": "Ambrose 推断 Isla 是失踪的 Fabian 叔叔的女儿",
+   "anchor": "Isla must be Uncle Fabian’s daughter",
+   "start": 7725,
+   "end": 7761
+  },
+  {
+   "fact": "Hudson 拒绝承认 DNA 结果，称 Fabian 已死二十多年、信息是骗局",
+   "anchor": "My brother has been dead for over twenty years",
+   "start": 7851,
+   "end": 7897
+  },
+  {
+   "fact": "Hudson 在镇民会议上指控 Remy 无照施法、诅咒他、公开施法，要求放逐",
+   "anchor": "She’s a witch who’s been allowed to cause havoc her whole life with no accountability",
+   "start": 22403,
+   "end": 22488
+  },
+  {
+   "fact": "Seb 当众为 Remy 辩护：她从小没有魔法指导",
+   "anchor": "Remy didn’t grow up around magic",
+   "start": 20019,
+   "end": 20051
+  },
+  {
+   "fact": "Seb 说 Remy 的母亲利用她的天赋赚钱，让她害怕自己的力量",
+   "anchor": "Her mother used Remy’s gift for her own financial gains",
+   "start": 20639,
+   "end": 20694
+  },
+  {
+   "fact": "Ambrose 在会议上陈述 Remy 昨夜救 Noah 的经过，称她是英雄",
+   "anchor": "She is a hero",
+   "start": 25853,
+   "end": 25866
+  },
+  {
+   "fact": "Hudson 坚持行使自由裁量必须一致同意，借此卡住投票",
+   "anchor": "Only if we’re unanimous in agreement",
+   "start": 18442,
+   "end": 18478
+  },
+  {
+   "fact": "Hudson 因书店被毁要大幅降低收购价",
+   "anchor": "I’ll be reducing my offer substantially",
+   "start": 27233,
+   "end": 27272
+  },
+  {
+   "fact": "Evander 提议凌晨用集体魔法修复书店，投票通过（只有 Hudson 不投）",
+   "anchor": "All in favour of using our collective magic to repair The Whispering Oak?",
+   "start": 28429,
+   "end": 28502
+  }
+ ]
+}
