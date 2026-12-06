@@ -1,0 +1,73 @@
+{
+ "book": "beneath-the-hazel-tree-by-c-c-wood",
+ "chapter": "ch10",
+ "text": "notes/books/novels/beneath-the-hazel-tree-by-c-c-wood/text/ch10_chapter_10.txt",
+ "facts": [
+  {
+   "fact": "Ewan 回家时见 Cael 端着威士忌，衬衫解开半截，头发抓得凌乱。",
+   "anchor": "He held a crystal tumbler of what appeared to be whiskey, and his shirt was unbuttoned halfway down his chest.",
+   "start": 1361,
+   "end": 1471
+  },
+  {
+   "fact": "Cael 说 Ella 把他锁在房门外。",
+   "anchor": "“Ella locked me out of her room,” he grumbled.",
+   "start": 1829,
+   "end": 1875
+  },
+  {
+   "fact": "Cael 说 Ella 已表明不会在他们两人之间做选择。",
+   "anchor": "“There is no need to be jealous, brother. Ella has already made it clear that she will not choose between us.",
+   "start": 2186,
+   "end": 2295
+  },
+  {
+   "fact": "Ewan 承认自己不是气 Cael 碰了 Ella，而是嫉妒他抢了先。",
+   "anchor": "He mistook the reasons for my anger. I wasn’t enraged because he touched Ella. I was envious that he was her first.",
+   "start": 2322,
+   "end": 2437
+  },
+  {
+   "fact": "Cael 说 Ella 房里的声音直接传进书房，他每夜都听得见。",
+   "anchor": "“The sound from her room travels directly into this study. I heard her every night.”",
+   "start": 3056,
+   "end": 3140
+  },
+  {
+   "fact": "Ewan 承认按同辈的标准这段关系是错的，足够让他们被社交圈排挤。",
+   "anchor": "According to our peers, it would be wrong. Or at the very least scandalous enough to ensure we were never invited to their homes again.",
+   "start": 4373,
+   "end": 4508
+  },
+  {
+   "fact": "Ewan 想到大陆别处并不把这种安排当反常。",
+   "anchor": "But in other parts of the continent, such arrangements were not considered abnormal.",
+   "start": 4509,
+   "end": 4593
+  },
+  {
+   "fact": "Cael 说还是想办法共享她，虽然两人都配不上她。",
+   "anchor": "“No, it is better if we find a way to share her. Though neither of us truly deserves her.”",
+   "start": 5050,
+   "end": 5140
+  },
+  {
+   "fact": "Ewan 认为 Ella 心善，只能由他们主动推开她。",
+   "anchor": "Her kind and generous heart meant we had to be the ones to push her away.",
+   "start": 5238,
+   "end": 5311
+  },
+  {
+   "fact": "Cael 猜 Ella 是被压垮了，决定今晚先喝醉，把想清楚的时间留给她。",
+   "anchor": "My hypothesis is that she is overwhelmed. She is untouched in so many ways. For tonight, I intend to get drunk and go to bed so that she has time to think.”",
+   "start": 5564,
+   "end": 5720
+  },
+  {
+   "fact": "Ewan 说很高兴回家，让 Cael 把酒壶拿来省得走过去续杯。",
+   "anchor": "“I’m happy to be home. Now, why don’t you bring that decanter over here, so we don’t have to walk over to the cabinet to refill our glasses?”",
+   "start": 5942,
+   "end": 6083
+  }
+ ]
+}
