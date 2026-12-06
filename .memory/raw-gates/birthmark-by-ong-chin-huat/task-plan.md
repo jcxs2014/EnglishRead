@@ -66,8 +66,8 @@
 | 56 | ch56 | Chapter 56 | Li Yen | 703 | 已写 | 3a360533f |
 | 57 | ch57 | Chapter 57 | Nicole | 545 | 已写 | d2e827094 |
 | 58 | ch58 | Chapter 58 | Jessica | 278 | 已写 | a1eda505a |
-| 59 | ch59 | Chapter 59 | Nicole | 516 | 已写 | |
-| 60 | ch60 | Chapter 60 | Li Yen | 376 | 待写 |  |
+| 59 | ch59 | Chapter 59 | Nicole | 516 | 已写 | 0c5746528 |
+| 60 | ch60 | Chapter 60 | Li Yen | 376 | 已写 | |
 | 61 | ch61 | Chapter 61 | Nicole | 456 | 待写 |  |
 | 62 | ch62 | Chapter 62 | Li Yen | 918 | 待写 |  |
 | 63 | ch63 | Chapter 63 | Nicole | 801 | 待写 |  |
