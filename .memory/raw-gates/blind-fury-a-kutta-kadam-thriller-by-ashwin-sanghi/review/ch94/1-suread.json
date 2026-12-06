@@ -1,0 +1,153 @@
+{
+  "chapter": "ch94",
+  "facts": [
+    {
+      "fact": "Rane 花了一个小时说服内政部长，批准 Kadam 对 Subbu Pillai 的审讯。",
+      "anchor": "It took me an hour to convince the home minister to greenlight your interrogation of Subbu Pillai.",
+      "start": 23,
+      "end": 121
+    },
+    {
+      "fact": "Rane 反对把 Pillai 带到警局，改为叫 Pillai 到自己的办公室，对外称是讨论法律事务的例行会议，房里只有他、Kadam 和 Pillai 三人。",
+      "anchor": "Just … don’t bring him to the station. It’ll set off alarm bells everywhere. Instead, I’ll call him to my office. If anyone asks, we’ll say it’s a routine meeting to discuss a legal matter. Just you, me and him in the room. No one else.",
+      "start": 979,
+      "end": 1215
+    },
+    {
+      "fact": "Pillai 带着招牌式的派头走进 Rane 的办公室，笑着抱怨只接到一个语焉不详的「紧急」电话。",
+      "anchor": "Pillai entered Rane’s office with his trademark swagger, flashing a bright smile.",
+      "start": 1357,
+      "end": 1438
+    },
+    {
+      "fact": "Kadam 当面告诉 Pillai，他现在是头号嫌疑人。",
+      "anchor": "You are now my prime suspect.",
+      "start": 2038,
+      "end": 2067
+    },
+    {
+      "fact": "Kadam 逐条列出怀疑依据：Pillai 的父亲死于 Chandak Chemicals 惨案；他有带着私人复仇色彩追正义的名声；他查过受害者的法律史；他的手机记录把他定位在多个案发现场附近（并非全部）；他在 Tanmoy Adhikari 谋杀现场附近被监控拍到；他与 Deven Bhoir 和 Malini Yadav 是朋友，后两人都是涉案关注对象。",
+      "anchor": "Your father was a victim of the Chandak Chemicals tragedy. You have a reputation for chasing justice with a personal vendetta and you’ve been digging into the legal histories of our victims. Your phone records place you at or near multiple crime scenes, though not all. You were seen on CCTV near the site of Tanmoy Adhikari’s murder. You’re friends with Deven Bhoir and Malini Yadav—both persons of interest.",
+      "start": 2482,
+      "end": 2891
+    },
+    {
+      "fact": "Pillai 竖起手指逐条反驳：若为复仇他只会找 Devkumar Kapoor，不会找无关的人；查受害者的法律史是他的本职工作，他只在法律框架内追正义；手机定位可能是别人拿了他的手机或基站出错，并反问为何他只与部分案发现场有关。",
+      "anchor": "Point one: Yes, my father died in the Chandak Chemicals disaster. If I wanted revenge, I’d go after Devkumar Kapoor … not unrelated individuals.’\n\n\nThen his middle finger. ‘Point two: Yes, I looked into the victims’ legal histories. That’s my job. If I suspect wrongful acquittals, I investigate. I’m committed to justice—through the law, not outside it.’\n\n\nThen his ring finger. ‘Point three: Phone location? Laughable. Maybe someone else had my phone. Maybe GPS pinged off a wrong tower. And anyway, if I’m the killer, why am I only linked to some of the crime scenes, not all? Are you sure you want to build a case against me on half a breadcrumb trail?’",
+      "start": 3476,
+      "end": 4133
+    },
+    {
+      "fact": "Pillai 说他会轻松通过测谎，但拒绝继续配合这场闹剧；随后给出二选一：要么正式起诉他、在法庭上见，要么承认这是钓鱼调查并放他走；并警告若走起诉路线，他会让部门、内政部长、首席部长和整个政府难堪，许多人的职业生涯会终结。",
+      "anchor": "‘I’ll pass your polygraph with flying colours. But I refuse to play along with this circus any longer.’ He straightened his cuffs. ‘Either you charge me—formally, on the record—and then you’ll have the pleasure of facing me in court, where I’ve buried better men than you. Or you admit this was a fishing expedition, and you let me walk.’\n\n\nHe let the silence stretch, then leaned in, his voice dropping. ‘But I warn you—go down the first road, and you won’t just lose. You’ll embarrass your department, your home minister, chief minister and the entire administration. Careers will end. And I promise you, gentlemen, mine won’t be one of them.’",
+      "start": 4451,
+      "end": 5096
+    },
+    {
+      "fact": "Pillai 站起来，目光扫过 Kadam 和 Rane，再次露出冷淡而算计的微笑，说该说的都说了，球在他们那边。",
+      "anchor": "He stood. His gaze swept over Kadam and Rane. Then he smiled again—cold, tight, calculated. ‘I’ve said all I needed to. The ball is in your court.’",
+      "start": 5099,
+      "end": 5246
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Pillai 称 Rane 为「Commissioner saheb」，并称 Kadam 是 Rane 的「kutta」（走狗），即 Kadam 是 Rane 的下属。",
+      "anchor": "‘Commissioner saheb,’ he said, turning to Rane, ‘your kutta has gone rabid.’",
+      "start": 3073,
+      "end": 3149
+    },
+    {
+      "description": "Subbu Pillai 是公诉人，媒体被他掌控、公众爱戴他，执政党还在考虑给他下届选举的票。",
+      "anchor": "he’s the public prosecutor. He’s got the media eating out of his hand, the public adores him and the ruling party’s seriously considering giving him a ticket for the next election.",
+      "start": 567,
+      "end": 747
+    },
+    {
+      "description": "Pillai 的父亲死于 Chandak Chemicals 惨案，是那场惨案的受害者。",
+      "anchor": "my father died in the Chandak Chemicals disaster",
+      "start": 3492,
+      "end": 3540
+    },
+    {
+      "description": "Pillai 说若他要复仇，对象会是 Devkumar Kapoor，而不是无关的人（暗示 Kapoor 与 Chandak Chemicals 惨案有关）。",
+      "anchor": "If I wanted revenge, I’d go after Devkumar Kapoor … not unrelated individuals.",
+      "start": 3542,
+      "end": 3620
+    },
+    {
+      "description": "Pillai 与 Deven Bhoir 和 Malini Yadav 是朋友，这两人都是本案的涉案关注对象。",
+      "anchor": "You’re friends with Deven Bhoir and Malini Yadav—both persons of interest.",
+      "start": 2817,
+      "end": 2891
+    },
+    {
+      "description": "Tanmoy Adhikari 是谋杀案受害者，Pillai 被指出现在其谋杀现场附近的监控画面中。",
+      "anchor": "You were seen on CCTV near the site of Tanmoy Adhikari’s murder.",
+      "start": 2752,
+      "end": 2816
+    },
+    {
+      "description": "Rane 向内政部长争取批准，说明内政部长掌握着对 Pillai 审讯的批准权。",
+      "anchor": "It took me an hour to convince the home minister",
+      "start": 23,
+      "end": 71
+    }
+  ],
+  "numbers": [
+    {
+      "value": "an hour（一小时）",
+      "anchor": "It took me an hour",
+      "start": 23,
+      "end": 41
+    },
+    {
+      "value": "twice（两次）、one case（一个案子）",
+      "anchor": "Meeting twice in the course of one case",
+      "start": 1585,
+      "end": 1624
+    },
+    {
+      "value": "one by one（逐条）",
+      "anchor": "Kadam ticked them off, one by one.",
+      "start": 2446,
+      "end": 2480
+    },
+    {
+      "value": "one finger（一根手指）",
+      "anchor": "one finger",
+      "start": 3463,
+      "end": 3473
+    },
+    {
+      "value": "Point one（第一点）",
+      "anchor": "Point one:",
+      "start": 3476,
+      "end": 3486
+    },
+    {
+      "value": "Point two（第二点）",
+      "anchor": "Point two:",
+      "start": 3649,
+      "end": 3659
+    },
+    {
+      "value": "Point three（第三点）",
+      "anchor": "Point three:",
+      "start": 3857,
+      "end": 3869
+    },
+    {
+      "value": "half a breadcrumb trail（半条面包屑式的线索链）",
+      "anchor": "half a breadcrumb trail",
+      "start": 4108,
+      "end": 4131
+    },
+    {
+      "value": "one of them（其中之一）",
+      "anchor": "mine won’t be one of them.",
+      "start": 5069,
+      "end": 5095
+    }
+  ]
+}

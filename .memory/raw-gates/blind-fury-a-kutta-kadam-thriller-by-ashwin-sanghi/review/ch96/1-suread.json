@@ -1,0 +1,117 @@
+{
+  "chapter": "ch96",
+  "facts": [
+    {
+      "fact": "Rane 怒斥 Chandak 是肮脏的混蛋，质问 Kadam 为什么放他走，要求立刻一起去对质，说完站起身。",
+      "anchor": "Rane snapped, face flushed with fury.",
+      "start": 44,
+      "end": 81
+    },
+    {
+      "fact": "Kadam 不动，只说 No. Later.，并解释策略：让 Chandak 觉得自己安全、无人能动，他就会放松警惕，同时他们去施压软目标。",
+      "anchor": "if we make him feel safe—untouchable—he’ll lower his guard. In the meantime, we squeeze the soft targets.",
+      "start": 902,
+      "end": 1007
+    },
+    {
+      "fact": "Rane 的怒气消退，眼里露出危险的光，说他喜欢这个主意，并问先对谁下手。",
+      "anchor": "‘I like it,’ he said. ‘Whom do we go after first?’",
+      "start": 1129,
+      "end": 1179
+    },
+    {
+      "fact": "Kadam 与 Shinde、Sawant 一同把 Malini Yadav 和 Deven Bhoir 带进房间，招呼他们坐下。",
+      "anchor": "Malini Yadav and Deven Bhoir exchanged wary glances.",
+      "start": 1327,
+      "end": 1379
+    },
+    {
+      "fact": "Kadam 摊出 Chandak Chemicals 受害者名单，三个名字被红笔划线；Malini 认出那是他们父亲的名字。",
+      "anchor": "a printout of the Chandak Chemicals victims list. Three names were underlined in red",
+      "start": 1853,
+      "end": 1937
+    },
+    {
+      "fact": "Kadam 出示二十周年纪念照片，点出 Deven 穿的是 Adidas Ultraboost，又摊出 Dippy Patel 案发现场的足迹分析，质问 Deven 当天早上在哪里。",
+      "anchor": "Matches the sole of an Ultraboost.",
+      "start": 2826,
+      "end": 2860
+    },
+    {
+      "fact": "Kadam 警告说 Pillai 会为自保反咬，两人会被留下顶罪，逼他们立刻全部交代；Bhoir 用手挡着在 Malini 耳边低语。",
+      "anchor": "you two will be left holding the noose.",
+      "start": 3392,
+      "end": 3431
+    },
+    {
+      "fact": "Malini 说法律是地图、正义是目的地，又说地图常把人带进丛林、即丛林的法则；Kadam 僵住，随即起身命 Shinde 和 Sawant 记录口供，自己走出房间，Shinde 追着追问也没能让他停下。",
+      "anchor": "He turned and strode out of the room.",
+      "start": 4955,
+      "end": 4992
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Rane 对 Kadam 发火质问，要求他去对付 Chandak（下属/搭档对上司表达不满）。",
+      "anchor": "Rane snapped, face flushed with fury.",
+      "start": 44,
+      "end": 81
+    },
+    {
+      "description": "Shinde 和 Sawant 是 Kadam 的手下，站在他身旁。",
+      "anchor": "Shinde and Sawant stood by his side.",
+      "start": 1288,
+      "end": 1324
+    },
+    {
+      "description": "Shinde 称 Kadam 为 Saheb，追出去质问他要去哪。",
+      "anchor": "‘Saheb! What are you doing?",
+      "start": 5029,
+      "end": 5056
+    },
+    {
+      "description": "Malini 和 Deven 的父亲都在 Chandak Chemicals 死者名单上。",
+      "anchor": "‘Those are our fathers’ names. So?’",
+      "start": 2049,
+      "end": 2084
+    },
+    {
+      "description": "Bhoir 依赖 Malini 做决定：她是 strategist，他只是 muscle。",
+      "anchor": "She was the strategist. He was just the muscle.",
+      "start": 3759,
+      "end": 3806
+    },
+    {
+      "description": "Malini 和 Deven 都给 Pillai 的第二条电话线打过电话。",
+      "anchor": "Both of you were merrily making calls to his second phone line.",
+      "start": 3209,
+      "end": 3272
+    },
+    {
+      "description": "纪念照里 Shetkar 与 Malini 同框，Deven 和 Pillai 在侧。",
+      "anchor": "Shetkar with Malini, with Deven and Pillai to the side.",
+      "start": 2243,
+      "end": 2298
+    }
+  ],
+  "numbers": [
+    {
+      "value": "三个名字（Three names）被红笔划线",
+      "anchor": "Three names were underlined in red",
+      "start": 1903,
+      "end": 1937
+    },
+    {
+      "value": "二十周年（twentieth-year）纪念",
+      "anchor": "the twentieth-year memorial",
+      "start": 2214,
+      "end": 2241
+    },
+    {
+      "value": "第二条（second）电话线",
+      "anchor": "his second phone line",
+      "start": 3250,
+      "end": 3271
+    }
+  ]
+}

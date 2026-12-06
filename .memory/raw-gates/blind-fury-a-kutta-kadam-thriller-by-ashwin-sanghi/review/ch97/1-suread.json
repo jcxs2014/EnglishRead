@@ -1,0 +1,129 @@
+{
+  "chapter": "ch97",
+  "facts": [
+    {
+      "fact": "卡达姆把多功能工具收回口袋，走进屋内；屋子安静、井然有序，一如他上次来时那样。",
+      "anchor": "Kadam slipped his multitool back into his pocket and stepped inside.",
+      "start": 60,
+      "end": 128
+    },
+    {
+      "fact": "卡达姆直接走进客厅，在书架上扫视书脊，看到弗兰克·马多克斯的《玻璃眼》——旧书、卷角、熟悉。",
+      "anchor": "The Glass Eye by Frank Maddox. Old. Dog-eared. Familiar.",
+      "start": 556,
+      "end": 612
+    },
+    {
+      "fact": "卡达姆最近与德赛医生讨论过这本书之后重读了一遍，书中讲的是图书管理员埃利亚斯·索恩在女儿被入室杀害后变成义警的故事。",
+      "anchor": "He’d re-read the book recently, after discussing it with Dr Desai.",
+      "start": 824,
+      "end": 890
+    },
+    {
+      "fact": "卡达姆翻书找到两处划线句子，其中“法律是地图；正义是目的地”正是马利尼·亚达夫逐字引用过的那一句，他盯着它，感到心寒但并不意外。",
+      "anchor": "The same line Malini Yadav had quoted, word for word.",
+      "start": 1575,
+      "end": 1628
+    },
+    {
+      "fact": "卡达姆注意到旁边架子上的相框，照片里一个穿工装的男人搂着十几岁的儿子，两人笑容满面。",
+      "anchor": "It was a photograph. A man in factory overalls stood proudly with his arm around a teenage boy, his son.",
+      "start": 1995,
+      "end": 2099
+    },
+    {
+      "fact": "卡达姆凑近确认工装胸前的褪色标志是两个相扣的 C，即钱达克化工；照片中的少年正是当年的 ACP 乌尔哈斯·萨万特。",
+      "anchor": "Two interlinked Cs.",
+      "start": 2183,
+      "end": 2202
+    },
+    {
+      "fact": "卡达姆认出老人脖子上挂的黄铜圆牌是进厂用的原始令牌，正是萨万特一直反复摆弄的那一枚。",
+      "anchor": "The same brass token that Sawant kept fidgeting with.",
+      "start": 2695,
+      "end": 2748
+    },
+    {
+      "fact": "卡达姆回想起此前在皮莱办公室的会面：萨万特曾笑着对皮莱说“法律是地图；正义是目的地。但地图需要像你这样的领航员”，他当时还拿这句话开玩笑，完全没领会其中含义；如今一切都说得通了。",
+      "anchor": "He recalled the earlier meeting in Pillai’s office.",
+      "start": 2832,
+      "end": 2883
+    }
+  ],
+  "relationships": [
+    {
+      "description": "照片中穿工装的男人是站在他身旁那个少年的父亲（男人的儿子）。",
+      "anchor": "stood proudly with his arm around a teenage boy, his son",
+      "start": 2042,
+      "end": 2098
+    },
+    {
+      "description": "照片中的少年是 ACP 乌尔哈斯·萨万特。",
+      "anchor": "was a teenage ACP Ulhas Sawant",
+      "start": 2545,
+      "end": 2575
+    },
+    {
+      "description": "照片中的男人曾是钱达克化工的工人。",
+      "anchor": "The man had been a worker at Chandak Chemicals.",
+      "start": 2430,
+      "end": 2477
+    },
+    {
+      "description": "马利尼·亚达夫逐字引用过马多克斯小说里的同一句台词。",
+      "anchor": "The same line Malini Yadav had quoted, word for word.",
+      "start": 1575,
+      "end": 1628
+    },
+    {
+      "description": "卡达姆此前与德赛医生讨论过《玻璃眼》这本书。",
+      "anchor": "after discussing it with Dr Desai",
+      "start": 856,
+      "end": 889
+    },
+    {
+      "description": "萨万特曾在皮莱的办公室与皮莱会面，卡达姆在场并记得那次会面。",
+      "anchor": "He recalled the earlier meeting in Pillai’s office.",
+      "start": 2832,
+      "end": 2883
+    },
+    {
+      "description": "埃利亚斯·索恩是小说中在女儿被杀害后变成义警的图书管理员。",
+      "anchor": "the librarian who transforms into a vigilante after his daughter is murdered",
+      "start": 977,
+      "end": 1053
+    },
+    {
+      "description": "《玻璃眼》的作者是弗兰克·马多克斯。",
+      "anchor": "The Glass Eye by Frank Maddox.",
+      "start": 556,
+      "end": 586
+    }
+  ],
+  "numbers": [
+    {
+      "value": "97（章节号）",
+      "anchor": "Chapter 97",
+      "start": 0,
+      "end": 10
+    },
+    {
+      "value": "两处（划线两次）：twice",
+      "anchor": "Underlined twice",
+      "start": 1361,
+      "end": 1377
+    },
+    {
+      "value": "两个相扣的 C：Two",
+      "anchor": "Two interlinked Cs.",
+      "start": 2183,
+      "end": 2202
+    },
+    {
+      "value": "一个男人对抗潮流：One",
+      "anchor": "One man against the tide",
+      "start": 1175,
+      "end": 1199
+    }
+  ]
+}
