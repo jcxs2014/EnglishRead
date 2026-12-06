@@ -1,0 +1,55 @@
+{
+ "book": "the-bone-woman-by-paige-shelton",
+ "chapter": "ch14",
+ "text": "notes/books/mystery-thriller/the-bone-woman-by-paige-shelton/text/ch14_chapter_14.txt",
+ "facts": [
+  {
+   "fact": "Minnie 把学生的名单交给了 Hazel。",
+   "anchor": "MINNIE GAVE ME the names.",
+   "start": 36,
+   "end": 61
+  },
+  {
+   "fact": "Minnie 说当年那件事可能是名单上除她以外的五个学生之一做的。",
+   "anchor": "“It could be any of the five others on the list.”",
+   "start": 939,
+   "end": 988
+  },
+  {
+   "fact": "Minnie 承认她与 Thalia 在二十岁出头时交往过，但没成。",
+   "anchor": "Thalia and I did date, later when we were in our early twenties",
+   "start": 1148,
+   "end": 1211
+  },
+  {
+   "fact": "Minnie 说 Danielle 最后已知在肉铺工作。",
+   "anchor": "last I knew Danielle worked at the butcher shop",
+   "start": 2170,
+   "end": 2217
+  },
+  {
+   "fact": "匿名邮件的发件地址代号是 AZBOY2435。",
+   "anchor": "It’s from AZBOY2435",
+   "start": 4720,
+   "end": 4739
+  },
+  {
+   "fact": "Minnie 说那封匿名邮件在播客上线三天后寄到。",
+   "anchor": "it arrived three days after the podcast became live",
+   "start": 5238,
+   "end": 5289
+  },
+  {
+   "fact": "跟踪者承认自己戴着手套把骨头放到乌龟标本的脚边。",
+   "anchor": "He’d worn gloves when he took put the bone under the turtle’s foot.",
+   "start": 7062,
+   "end": 7129
+  },
+  {
+   "fact": "章末跟踪者想起邮局老太太的名字叫 Pearly，并考虑要不要对她下手。",
+   "anchor": "He’d remembered her name. Pearly.",
+   "start": 8193,
+   "end": 8226
+  }
+ ]
+}
