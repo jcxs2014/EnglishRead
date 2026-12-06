@@ -1,0 +1,55 @@
+{
+ "book": "the-best-revenge-by-amy-carol-reeves",
+ "chapter": "ch33",
+ "text": "notes/books/novels/the-best-revenge-by-amy-carol-reeves/text/ch33_chapter_33.txt",
+ "facts": [
+  {
+   "fact": "汉娜质问 James：他先抽身、发来一条短信，又在她试着推开门时把门关上。",
+   "anchor": "closed the door when I tried to open it again",
+   "start": 420,
+   "end": 465
+  },
+  {
+   "fact": "James 解释：他没有和别人在一起，而且事先不知道 Freya 的存在。",
+   "anchor": "I didn’t know about Freya",
+   "start": 1424,
+   "end": 1449
+  },
+  {
+   "fact": "他说自己错过了女儿近两年，但“跟一个将死的女人算账又有什么意义”。",
+   "anchor": "take a dyin’ woman to task",
+   "start": 1869,
+   "end": 1895
+  },
+  {
+   "fact": "他承认羞愧：严格来说那是他还在婚姻里时的婚外情，所以不敢告诉她。",
+   "anchor": "technically, it was an affair",
+   "start": 2877,
+   "end": 2906
+  },
+  {
+   "fact": "他读了《The Disclosure》，说“我不赞成复仇，但有时候你得让正确的事发生”。",
+   "anchor": "don’t endorse revenge",
+   "start": 3624,
+   "end": 3645
+  },
+  {
+   "fact": "洗澡时他说：“总得有人揭穿那些混蛋。”",
+   "anchor": "expose the bawbags",
+   "start": 11905,
+   "end": 11923
+  },
+  {
+   "fact": "看着 Freya 睡着，她想起 Dr. Sloane 的话：“当母亲有上百万种方式。”",
+   "anchor": "a million ways to be a mother",
+   "start": 6175,
+   "end": 6204
+  },
+  {
+   "fact": "结尾四个词：她让 Chad 走了。",
+   "anchor": "I let Chad go",
+   "start": 13863,
+   "end": 13876
+  }
+ ]
+}
