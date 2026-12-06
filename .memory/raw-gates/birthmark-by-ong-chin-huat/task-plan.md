@@ -86,8 +86,8 @@
 | 76 | ch76 | Chapter 76 | Bali | 1180 | 已写 | 7bb5f66c5 |
 | 77 | ch77 | Chapter 77 | Bali | 833 | 已写 | 36f3532ed |
 | 78 | ch78 | Chapter 78 | Nusa Penida | 1108 | 已写 | b379574c9 |
-| 79 | ch79 | Chapter 79 | Li Yen | 725 | 已写 | |
-| 80 | ch80 | Chapter 80 | Li Yen | 824 | 待写 |  |
+| 79 | ch79 | Chapter 79 | Li Yen | 725 | 已写 | 870164f46 |
+| 80 | ch80 | Chapter 80 | Li Yen | 824 | 已写 | |
 | 81 | ch81 | Chapter 81 | Li Yen | 801 | 待写 |  |
 | 82 | ch82 | Chapter 82 | Li Yen | 384 | 待写 |  |
 | 83 | ch83 | Chapter 83 | Li Yen | 411 | 待写 |  |

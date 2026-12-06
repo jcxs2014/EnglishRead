@@ -1,0 +1,151 @@
+{
+ "book": "birthmark-by-ong-chin-huat",
+ "chapter": "ch80",
+ "text": "notes/books/novels/birthmark-by-ong-chin-huat/text/ch80_chapter_80_li_yen.txt",
+ "facts": [
+  {
+   "fact": "She is asked to return to the police station the next morning.",
+   "anchor": "Li Yen had been asked to return to the police station the following morning.",
+   "start": 22,
+   "end": 98
+  },
+  {
+   "fact": "The officer taking her statement is a young man of at most twenty-five, with limited English and a blue ballpoint.",
+   "anchor": "The police officer who took her statement was a young man who couldn’t have been more than twenty-five.",
+   "start": 101,
+   "end": 204
+  },
+  {
+   "fact": "He looks at her passport photo, then her face, then the photo again.",
+   "anchor": "he looked at her passport photo, then at her face, then back at the photo again.",
+   "start": 449,
+   "end": 529
+  },
+  {
+   "fact": "He asks: Nicole Ting?",
+   "anchor": "‘Nicole Ting?’ he asked.",
+   "start": 532,
+   "end": 556
+  },
+  {
+   "fact": "The word yes comes out before she can stop it.",
+   "anchor": "The word ‘yes’ came out before she could stop it.",
+   "start": 586,
+   "end": 635
+  },
+  {
+   "fact": "She is unsure why she said it: shock, or exhaustion.",
+   "anchor": "She wasn’t even sure why she said it. Shock, probably. Or exhaustion.",
+   "start": 638,
+   "end": 707
+  },
+  {
+   "fact": "It may be that she carries Nicole's passport, while her own frayed one lies at the bottom of the cliff in her backpack.",
+   "anchor": "Or the simple fact that Nicole’s passport was the one she was carrying, because hers—her own battered Malaysian passport with the frayed cover—was somewhere at the bottom of a Nusa Penida cliff, still inside her backpack.",
+   "start": 708,
+   "end": 929
+  },
+  {
+   "fact": "The officer writes Nicole Ting and moves on.",
+   "anchor": "The officer wrote Nicole Ting in his notebook and moved on to the next question.",
+   "start": 932,
+   "end": 1012
+  },
+  {
+   "fact": "Just like that, Li Yen ceases to exist.",
+   "anchor": "And just like that, Li Yen ceased to exist.",
+   "start": 1015,
+   "end": 1058
+  },
+  {
+   "fact": "Asked for parents, she gives Kah Lai and Ah Keong, then is asked: biological parents?",
+   "anchor": "‘Biological parents?’",
+   "start": 1389,
+   "end": 1410
+  },
+  {
+   "fact": "She is caught off-guard and says yes, biological.",
+   "anchor": "She blinked, momentarily caught off-guard. ‘Yes,’ she said after a moment. ‘Biological.’",
+   "start": 1413,
+   "end": 1501
+  },
+  {
+   "fact": "The officer says the cause is consistent with accidental fall: death by misadventure.",
+   "anchor": "‘The cause of death is consistent with accidental fall,’ the officer said. ‘Death by misadventure.",
+   "start": 1640,
+   "end": 1738
+  },
+  {
+   "fact": "She is cleared to return to Malaysia; the body will be held for post-mortem and the embassy will coordinate repatriation.",
+   "anchor": "‘There is no indication of foul play. You are cleared to return to Malaysia. The body will be held for post-mortem examination. The embassy will coordinate repatriation with the family.’",
+   "start": 1741,
+   "end": 1927
+  },
+  {
+   "fact": "Asked whether she wishes to remain in Bali, she shakes her head.",
+   "anchor": "‘Do you wish to remain in Bali?’ She shook her head.",
+   "start": 1958,
+   "end": 2012
+  },
+  {
+   "fact": "The bank balance is modest: enough for home expenses, not for extended Bali stay, embassy visits and transport.",
+   "anchor": "The numbers were modest. Enough for routine expenses at home. Not enough for extended accommodation in Bali, five-star or not, embassy appointments, and transport back and forth to Denpasar.",
+   "start": 2731,
+   "end": 2921
+  },
+  {
+   "fact": "Replacing a passport abroad requires documentation, processing time and days of waiting.",
+   "anchor": "Replacing a passport abroad required documentation, processing time, and days of waiting.",
+   "start": 2924,
+   "end": 3013
+  },
+  {
+   "fact": "Her parents expect her return; meals and medication are needed.",
+   "anchor": "At home, her parents would be expecting her return. Meals needed to be made, and medication needed to be purchased.",
+   "start": 3269,
+   "end": 3384
+  },
+  {
+   "fact": "Studying Nicole's passport again: the resemblance is exact, the birth date matches, the signature curves differently.",
+   "anchor": "She opened it again, studying the photograph. The resemblance remained exact. The date of birth matched her own. The signature above the image curved slightly differently.",
+   "start": 3576,
+   "end": 3747
+  },
+  {
+   "fact": "There was no scheme or calculation, just a girl with no passport or money and a flight booked under her dead sister's name.",
+   "anchor": "There was no scheme, no calculated decision made over a candlelit dinner with a glass of wine in hand. There was just a girl with no passport, no money, and a return flight to Kuala Lumpur booked under her dead sister’s name.",
+   "start": 3999,
+   "end": 4224
+  },
+  {
+   "fact": "She has RM 340 left, checked three times.",
+   "anchor": "She had RM 340 left in her account. She had checked three times.",
+   "start": 4472,
+   "end": 4536
+  },
+  {
+   "fact": "Her mother's medication runs out in four days.",
+   "anchor": "Her mother’s medication ran out in four days.",
+   "start": 4539,
+   "end": 4584
+  },
+  {
+   "fact": "Nicole's passport is valid, her face is her face, and the flight leaves tomorrow at 6.15.",
+   "anchor": "Nicole’s passport was valid. Nicole’s face was her face. Nicole’s flight home left tomorrow at 6.15 a.m.",
+   "start": 4587,
+   "end": 4691
+  },
+  {
+   "fact": "She opens AirAsia on Nicole's phone and retrieves the booking.",
+   "anchor": "Li Yen launched the AirAsia app on Nicole’s phone and retrieved the booking.",
+   "start": 4694,
+   "end": 4770
+  },
+  {
+   "fact": "She does not tap confirm for a moment, then presses the button.",
+   "anchor": "For a moment, she did not tap confirm. Then she pressed the button.",
+   "start": 4864,
+   "end": 4933
+  }
+ ]
+}
