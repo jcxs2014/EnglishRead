@@ -28,9 +28,9 @@
 | ch17 | ch17 a bad idea.md | 2551 | 宅中晚餐/反扣喉/别让他走 | 完工 | 30f721f79 |
 | ch18 | ch18 the only one who knows.md | 2945 | 一夜/照片里的脸/路边呕吐 | 完工 | 30f721f79 |
 | ch19 | ch19 waiting in the dark.md | 1935 | 蒙面闯公寓/绑住她/我知道你的味道 | 完工 | 30f721f79 |
-| ch20 | — | 1434 | | 待写 | |
-| ch21 | — | 2058 | | 待写 | |
-| ch22 | — | 2476 | | 待写 | |
+| ch20 | ch20 a good liar.md | 1434 | 请假/备货/串供 | 完工 | d98ea56dd |
+| ch21 | ch21 should i be scared.md | 2058 | 仓库尸体/搬进他家/该害怕吗 | 完工 | d98ea56dd |
+| ch22 | ch22 an understanding.md | 2476 | 挣脱束缚/默契/她回来 | 完工 | d98ea56dd |
 | ch23 | — | 1704 | | 待写 | |
 | ch24 | — | 2804 | | 待写 | |
 | ch25 | — | 1412 | | 待写 | |
