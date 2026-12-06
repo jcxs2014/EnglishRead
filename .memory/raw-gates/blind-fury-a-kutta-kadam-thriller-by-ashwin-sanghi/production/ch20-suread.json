@@ -1,0 +1,55 @@
+{
+ "book": "blind-fury-a-kutta-kadam-thriller-by-ashwin-sanghi",
+ "chapter": "ch20",
+ "text": "notes/books/mystery-thriller/blind-fury-a-kutta-kadam-thriller-by-ashwin-sanghi/text/ch20_chapter_20.txt",
+ "facts": [
+  {
+   "fact": "清晨阳光透过窗帘把 Kadam 晒醒。",
+   "anchor": "The sun blazed through the curtains like a spotlight, forcing Kadam awake.",
+   "start": 22,
+   "end": 96
+  },
+  {
+   "fact": "Kadam 把客厅一角隔成自己的临时睡铺。",
+   "anchor": "He had curtained off a corner of the living room as a makeshift sleeping area for himself.",
+   "start": 296,
+   "end": 386
+  },
+  {
+   "fact": "一条短信先吓到了他，后来他才发现是营销噱头。",
+   "anchor": "The text message had spooked him. It was only later that he realized it was a marketing gimmick.",
+   "start": 846,
+   "end": 942
+  },
+  {
+   "fact": "Ketul 清晨上香点灯后念 Gayatri 咒十一次。",
+   "anchor": "listening as Ketul’s chanted the Gayatri mantra eleven times",
+   "start": 1556,
+   "end": 1616
+  },
+  {
+   "fact": "Kadam 轻声安慰 Ketul，说知道她想念 Nirmal。",
+   "anchor": "‘I know you miss Nirmal,’ he said quietly.",
+   "start": 2659,
+   "end": 2701
+  },
+  {
+   "fact": "Kadam 提出 Harry Bhavnani 是演员，可能见过黑幕。",
+   "anchor": "‘Harry Bhavnani was an actor,’ Kadam explained",
+   "start": 3689,
+   "end": 3735
+  },
+  {
+   "fact": "Sawant 来电报告又出现一具尸体，作案手法相同，眼睛被摘除。",
+   "anchor": "‘Another body’s turned up. Same MO—eyes removed.’",
+   "start": 4187,
+   "end": 4236
+  },
+  {
+   "fact": "新死者为男性、六十多岁、身份未确认，地点在 Madh Island。",
+   "anchor": "‘Male, sixties, not identified yet,’ said Sawant. ‘Madh Island.’",
+   "start": 4338,
+   "end": 4402
+  }
+ ]
+}
