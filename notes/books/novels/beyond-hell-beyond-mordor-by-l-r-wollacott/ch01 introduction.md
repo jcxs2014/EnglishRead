@@ -7,7 +7,7 @@ modified: "2026-12-06"
 
 ## 本章导航
 - **一句话概括**：罗马第十军团的百夫长 Cappa 魂魄离体，被自称「三神」的 First、Second、Third 召到宇宙中枢；他被指定为「记录者」，任务是被送往 Hades 掌管的星球 Tulla，记录诸神之争并寻找「众神之钥」，随后赤身醒来于暴风雪中。
-- **情感弧线位置**：全书开篇（Introduction，Cappa 视角）。从魂魄失位的眩晕，到被指认为「选错的人」的愤懑，到受威胁与灼烧后的隐忍，最后落回雪地里对战友的一声呼喊。
+- **情感弧线位置**：全书开篇（Introduction，Cappa 视角）。从魂魄失位的眩晕，到被指认为「选错的人」的愤懑，到 Third 要消灭他、First 以「只能引导」拦下，再到受威胁与灼烧后的隐忍，最后落回雪地里对战友的一声呼喊。
 - **Tropes 兑现/反转**：兑现「被更高存在选中的普通人」与「三国式声音议会」；反转在于理由——First 说这是算出来的结果（"I have calculated beyond all knowledge"），Cappa 自己则从头到尾认定该来的是 Hadrian。
 - **人物弧线**：Cappa 的处境从「我不该在这里」推进到「I am listening」，再到挨了灼烧后决定「choose his words more wisely」；他唯一守住的东西是身份——"I am not subservient to you or your slave"。
 - **叙事手法**：全章几乎没有场景，靠对话与内心独白推进；三个声音用语气分工（First 讲道理、Second 施压、Third 起杀心），一律不给外貌；回忆只占一段，用军团、罗讷河与绿光三个具体锚点交代「怎么被带走的」；结尾用一个名字把宇宙尺度拉回地面。
@@ -35,19 +35,19 @@ modified: "2026-12-06"
 **为什么这样写**："Listen, or die." 单独成段，四个词就是一份最后通牒，连主语都省了——说话的人不需要被认出来，只需要被服从。紧接着的整段训话用 "chastised" 一个动词收尾，把场面定性为训诫而不是谈判：Second 不给理由，只给条件和后果。"the high-born" 在这句里第一次出现，却不说指的是谁，这个留白让 Second 的偏爱在后文才有落点（同一章稍后 Second 说 "except my high-born, of course" 时才有落点）。"focal point of life is pointed at you" 把「你很重要」说成一句勉强的让步——重要不等于被看重。
 **读者视角提示**："Obey and live. Disobey, and..." 是整齐的对照句，读起来像法律条文；但条文的两端都是别人定的，Cappa 能选的只有哪一边。
 
-> **原句 4:** "“Let me exterminate this vile insult to life! We gave them a part of us so they may have… life… and this scum dares to question us. I will remove it from existence!”"
-
-**中文理解**：Third 请求允许他消灭这个「对生命的卑劣侮辱」：我们分出了自己的一部分让他们得以有……生命……而这个渣滓竟敢质疑我们；他要把它从存在中抹掉。
-**关键词**：exterminate / vile insult / scum / remove it from existence
-**为什么这样写**：Third 通篇不称 Cappa 为 he，只用 it——"remove it from existence" 把处决说成清理。句子中间的省略号（"may have… life…"）是 Third 自己都说不下去的停顿：赐予生命这件事在他看来也许并不值得夸口。最能说明他立场的是 "We gave them a part of us"——生命被描述成从神身上割下的一块东西，因此收回它也理直气壮；这句话和本章后半段「三神各割一片灵魂造出生命」的创世叙述正好互为注脚。
-**读者视角提示**：注意 Third 的愤怒点是「竟敢质疑」，不是「做错了什么」；在他的秩序里，提问本身就是罪。
-
-> **原句 5:** "One moment marching with the First Cohort of the 10th Legion of Roma towards a known barbarian incursion across the Rhone River. Orders came directly from Gaius Julius Caesar, who he had met five times and spoken to once just a week earlier. Then the sky began to glow green, and everything went hazy."
+> **原句 4:** "One moment marching with the First Cohort of the 10th Legion of Roma towards a known barbarian incursion across the Rhone River. Orders came directly from Gaius Julius Caesar, who he had met five times and spoken to once just a week earlier. Then the sky began to glow green, and everything went hazy."
 
 **中文理解**：前一刻他还随罗马第十军团第一大队向罗讷河对岸的蛮族进发，命令直接来自盖乌斯·尤利乌斯·凯撒——他见过凯撒五次，一周前还说过一次话。然后天开始发绿光，一切变得模糊。
 **关键词**：First Cohort / 10th Legion / Gaius Julius Caesar / glow green
 **为什么这样写**：这段回忆先把历史坐标钉死：军团编号、大队、河名、统帅姓名，全是可查的名目；再补两个精确到次数的细节（见过五次、说过一次），让 Cappa 的地位具体可信——他不是普通兵，是能和凯撒说上话的百夫长。等读者信了这套历史语气，最后一句才把类型掀翻：绿光、地面发软、人一个个倒下。"Then" 这个词承担了全部转折，没有任何解释，和 Cappa 本人的体验一样突然。
 **读者视角提示**：凯撒的两次数字是本章唯一带计数的个人经历，记住它们——这是 Cappa 用来证明「我原本属于那个世界」的证据。
+
+> **原句 5:** "“Let me exterminate this vile insult to life! We gave them a part of us so they may have… life… and this scum dares to question us. I will remove it from existence!”"
+
+**中文理解**：Third 请求允许他消灭这个「对生命的卑劣侮辱」：我们分出了自己的一部分让他们得以有……生命……而这个渣滓竟敢质疑我们；他要把它从存在中抹掉。
+**关键词**：exterminate / vile insult / scum / remove it from existence
+**为什么这样写**：Third 通篇不称 Cappa 为 he，只用 it——"remove it from existence" 把处决说成清理。句子中间的省略号（"may have… life…"）是 Third 自己都说不下去的停顿：赐予生命这件事在他看来也许并不值得夸口。最能说明他立场的是 "We gave them a part of us"——生命被描述成从神身上割下的一块东西，因此收回它也理直气壮；这句话和本章后半段「三神各割一片灵魂造出生命」的创世叙述正好互为注脚。
+**读者视角提示**：注意 Third 的愤怒点是「竟敢质疑」，不是「做错了什么」；在他的秩序里，提问本身就是罪。
 
 > **原句 6:** "The Three chose to think about creating companions of their own but no such energy existed other than within them. So, they each cut free a piece of their soul, and merged them to create a huge explosion that cartwheeled energy throughout the universes of all the time dimensions."
 
@@ -56,21 +56,28 @@ modified: "2026-12-06"
 **为什么这样写**：这段是全书世界观的第一次交底，却写得像工艺说明：先讲动机（想要同伴），再讲限制（没有别的能量），最后讲做法（割灵魂、合并、爆炸）。"cut free a piece of their soul" 让创世带上自残的意味——生命不是被「说」出来的，是从神身上切下来的；这正好解释 Third 为什么能理直气壮地说「我们给了他们一部分自己」。"cartwheeled" 这个动词选得古怪，把爆炸写成翻滚着铺开的东西，而不是一个瞬间，暗示能量至今仍在扩散。
 **读者视角提示**：记住「割灵魂」这个动作。它既是创世，也是后来一切争端的本钱——谁给出的东西，谁就认为有权收回。
 
-> **原句 7:** "A great deal of energy had been expended watching a group of humans on a ridiculous planet called Terra, so you will be sent back to join the plots of the God Hades. Not to Terra but to Tulla, a world now seen to be Hades’ planet. Your purpose will be to record all that happens and seek any information about the Key to the Gods."
+> **原句 7:** "It was discovered that a key had been created by the God Hades seconds before he was cast into the void. It contained most of his energy, enough to reverse the curse of the Three. They needed to know where the key was hidden and whether it could only unify Hades, rather than all the Gods."
+
+**中文理解**：后来发现，Hades 在被抛入虚空前几秒造了一把钥匙，里面存着他大部分能量，足以逆转三神的诅咒。三神需要知道钥匙藏在哪，以及它是否只能让 Hades 归位，而不是让所有神合一。
+**关键词**：key / seconds before / reverse the curse / unify Hades
+**为什么这样写**：这段把任务的目标具体化：不是「找一件宝物」，而是「找一件能逆转战局的东西」。"seconds before he was cast into the void" 说明 Hades 早有准备，败局里留了后手；"enough to reverse the curse" 则把钥匙从纪念品变成武器。最后一句的 "whether" 表明连三神也不确定钥匙的作用范围——他们怕的不只是 Hades 复活，而是所有神一起回来。
+**读者视角提示**：记住「只能让 Hades 归位，还是让所有神合一」这个区别；全书后面每一次争夺钥匙，都在回答这个问题。
+
+> **原句 8:** "A great deal of energy had been expended watching a group of humans on a ridiculous planet called Terra, so you will be sent back to join the plots of the God Hades. Not to Terra but to Tulla, a world now seen to be Hades’ planet. Your purpose will be to record all that happens and seek any information about the Key to the Gods."
 
 **中文理解**：为了观察一个叫 Terra 的荒唐星球上的一群人类，已经耗费了大量能量，所以你要被送回去，卷入 Hades 的布局——但不是回 Terra，而是去 Tulla，一个如今被视为 Hades 领地的世界。你的任务是记录发生的一切，并设法找出关于「众神之钥」的情报。
 **关键词**：Terra / Tulla / record all that happens / Key to the Gods
 **为什么这样写**：这一段把全书的任务书一次交代完：目的地（Tulla）、雇主（三神）、职责（记录）、目标（众神之钥）。值得注意的是两个星球名的并置——"Not to Terra but to Tulla" 用同一个句式否掉故乡，说明 Cappa 的回程从一开始就被取消了；"ridiculous planet" 顺手贬低了人类，和三神一贯的口气一致。"record all that happens" 是全书对「记录者」的第一次定义：他不是战士，也不是使者，是一个被派去旁观的人。
 **读者视角提示**：任务里没有「阻止 Hades」这一项，只有「记录」和「寻找」；三神要的是情报，不是胜利。这个分寸后面会反复出现。
 
-> **原句 8:** "How? As feeling came back to his hands the sense of fur vanished, and then his eyes opened and he could see his hands again, and the rest of him too, naked in a snow blizzard. A solid ground was beneath him, and the earlier images had vanished. He was now awake."
+> **原句 9:** "How? As feeling came back to his hands the sense of fur vanished, and then his eyes opened and he could see his hands again, and the rest of him too, naked in a snow blizzard. A solid ground was beneath him, and the earlier images had vanished. He was now awake."
 
 **中文理解**：怎么会？双手恢复知觉时，毛皮的触感消失了；他睁开眼，重新看见自己的手，也看见自己的全身——赤身裸体，身处暴风雪。脚下是坚实的地面，先前的影像已经不见。他醒了。
 **关键词**：sense of fur / naked in a snow blizzard / now awake
 **为什么这样写**：从宇宙回到身体，作者只用了触觉一个通道：先是毛皮的暖，再是雪地的冷，中间没有任何过渡句。"naked" 放在句子最末，读者和 Cappa 同时发现自己没有衣服——这种「迟到的发现」比直接写「他赤身裸体」更有冲击。最后一句 "He was now awake." 四个词独立成句，把前面几页的神话叙述一刀切回肉身，也把「醒来」和「到达」叠成同一件事。
 **读者视角提示**：毛皮的暖从哪来，本章不解释；记住这个没有来源的温度，它和雪同时出现，是传送留下的唯一痕迹。
 
-> **原句 9:** "Eyes peered into the dark, trying to recognise anyone, and he spotted a soldier, someone no one could forget even if they wanted to. Crawling forwards, Cappa raised his voice over all the others. “Porta… Porta… what the hell happened?” So began the truth…"
+> **原句 10:** "Eyes peered into the dark, trying to recognise anyone, and he spotted a soldier, someone no one could forget even if they wanted to. Crawling forwards, Cappa raised his voice over all the others. “Porta… Porta… what the hell happened?” So began the truth…"
 
 **中文理解**：他在黑暗里张望，想认出熟面孔，终于看见一个士兵——一个谁想忘也忘不掉的人。Cappa 向前爬，压过所有人的声音喊出那个名字：「Porta……Porta……到底出了什么事？」真相就从这里开始。
 **关键词**：spotted a soldier / Porta / So began the truth

@@ -1,0 +1,73 @@
+{
+  "book": "beyond-hell-beyond-mordor-by-l-r-wollacott",
+  "chapter": "ch01",
+  "text": "notes/books/novels/beyond-hell-beyond-mordor-by-l-r-wollacott/text/ch01_introduction.txt",
+  "facts": [
+    {
+      "fact": "First 告诉 Cappa 他没有死：身体已被送到新世界，而他的灵魂是凭 First 的意志留在此处。",
+      "anchor": "First seemed to find amusement at this creature’s efforts to understand. “Irrelevant questions, but I see the summons has not diminished your curiosity. The answers are far beyond your understanding. Suffice to say, your body is in your new world, while your essence, mind, or soul, whichever you prefer, is here by my will alone.”",
+      "start": 1517,
+      "end": 1848
+    },
+    {
+      "fact": "三神宣称一切生命都由他们创造，他们能感知并看见众神却进不了凡间，因此需要 Cappa 替他们行事。",
+      "anchor": "“Right? You question what right I have? Why, the right that we as the Three created all life in this universal dimension, in ALL universal dimensions. Here we sense the presence of the Gods, and we see them, but cannot enter the mortal realm, so we need you.”",
+      "start": 2323,
+      "end": 2582
+    },
+    {
+      "fact": "Cappa 回想自己被召走的那一刻：正随罗马第 10 军团第一大队向罗讷河进军、奉凯撒之命，随后天空转绿、一切变得模糊。",
+      "anchor": "One moment marching with the First Cohort of the 10th Legion of Roma towards a known barbarian incursion across the Rhone River. Orders came directly from Gaius Julius Caesar, who he had met five times and spoken to once just a week earlier. Then the sky began to glow green, and everything went hazy.",
+      "start": 4716,
+      "end": 5017
+    },
+    {
+      "fact": "Third 要求把 Cappa 消灭，First 制止，说凡人的脑容量上限是他们自己设定的，只能引导不能惩罚。",
+      "anchor": "“Stop,” said First. “His brain capacity limits are what we set. We cannot judge these puny mortals by our knowledge, they are less than children. We must guide, not punish. They are nothing, but everything indicates he is the chosen one in this dimension.”",
+      "start": 7033,
+      "end": 7289
+    },
+    {
+      "fact": "三神各自从自己的灵魂割下一片并合在一起，引爆出一场把能量撒遍所有时间维度宇宙的爆炸，由此造出生命。",
+      "anchor": "The Three chose to think about creating companions of their own but no such energy existed other than within them. So, they each cut free a piece of their soul, and merged them to create a huge explosion that cartwheeled energy throughout the universes of all the time dimensions.",
+      "start": 9233,
+      "end": 9513
+    },
+    {
+      "fact": "Hades 被抛入虚空前数秒造出一把钥匙，其中存着他大部分能量，足以逆转三神的诅咒。",
+      "anchor": "It was discovered that a key had been created by the God Hades seconds before he was cast into the void. It contained most of his energy, enough to reverse the curse of the Three.",
+      "start": 11059,
+      "end": 11238
+    },
+    {
+      "fact": "三神把 Cappa 派往 Hades 的星球 Tulla，命他记录当地发生的一切并查探钥匙的下落。",
+      "anchor": "Now it is you who will be sent. A great deal of energy had been expended watching a group of humans on a ridiculous planet called Terra, so you will be sent back to join the plots of the God Hades. Not to Terra but to Tulla, a world now seen to be Hades’ planet.",
+      "start": 11432,
+      "end": 11694
+    },
+    {
+      "fact": "Cappa 赤身醒在暴雪中的田野里，从黑暗中认出人群里一个谁都不会忘的士兵，便爬过去压过众人提高嗓门喊话。",
+      "anchor": "Eyes peered into the dark, trying to recognise anyone, and he spotted a soldier, someone no one could forget even if they wanted to. Crawling forwards, Cappa raised his voice over all the others.",
+      "start": 12686,
+      "end": 12881
+    }
+  ],
+  "relations": [
+    "Cappa—First：被 First 以意志扣留灵魂并指派任务，处于被迫服从的地位",
+    "Cappa—Second：Second 视人类为低等造物，以死亡威胁他服从",
+    "Cappa—Third：Third 称他为「abomination」，主张直接消灭他",
+    "First—Second—Third：合称 the Three，共同创造生命；First 主导决断，Third 最冷酷，Second 蔑视人类",
+    "Cappa—Hadrian：朋友；Hadrian 是 lore master，Cappa 认为被错抓的本该是他",
+    "Cappa—Porta：同军团伙伴，Cappa 醒来后第一个喊的人",
+    "Cappa—Gaius Julius Caesar：Cappa 是凯撒麾下第 10 军团士兵，见过凯撒五次、一周前说过一次话",
+    "the Three—Hades/Tartaros：三神击碎众神；Hades 私造钥匙，Tartaros 被容许留在连接诸维度的 Tartarus"
+  ],
+  "numbers": [
+    "the First Cohort of the 10th Legion",
+    "five times",
+    "just a week earlier",
+    "Billions of years",
+    "thousands of years",
+    "seconds before he was cast into the void"
+  ]
+}
