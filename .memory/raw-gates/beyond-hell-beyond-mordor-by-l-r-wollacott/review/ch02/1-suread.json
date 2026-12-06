@@ -1,0 +1,71 @@
+{
+  "book": "beyond-hell-beyond-mordor-by-l-r-wollacott",
+  "chapter": "ch02",
+  "text": "notes/books/novels/beyond-hell-beyond-mordor-by-l-r-wollacott/text/ch02_the_naked_legion.txt",
+  "facts": [
+    {
+      "fact": "数百名军团兵全裸、无武器地聚拢起来；Cappa 开始把这些人编成小组，多数人还在争论到底发生了什么。",
+      "anchor": "It took some time to gather a few hundred legionnaires. All were naked, all unarmed. That was the first task. Many began to argue over what exactly had happened. Few could see just how dangerously exposed they all were without weapons. They literally had their hands and feet for protection.",
+      "start": 20,
+      "end": 311
+    },
+    {
+      "fact": "Hadrian 向 Cappa 报告：Helvetii 与 Boii 也被送到此地，约四五千人，而罗马人不足一千、无甲无备。",
+      "anchor": "“It would make sense, I agree. If correct, though, there are about four to five thousand barbarians who will be hellbent on our blood, and we are barely a thousand, with no armour and unprepared. We are defenceless. I would not give a feather for our chances of survival now.”",
+      "start": 1690,
+      "end": 1966
+    },
+    {
+      "fact": "Cappa 命 Hadrian 派出搜索队，去找罗马人的随军家属，同时寻找高级军官。",
+      "anchor": "Cappa turned back to face Hadrian. “Send out a search party to find our camp followers. We may also find our senior officers. The Gods know we need some leadership!”",
+      "start": 2837,
+      "end": 3002
+    },
+    {
+      "fact": "Cappa 命 Hadrian 把抓到的蛮族一个个绑起来、把他们的女人隔得远远的，有余力再修路障。",
+      "anchor": "“Barbarians. Make sure every single one is tied up, and their women kept far away from them. If we have the time, build a barricade, but focus on finding and binding first.”",
+      "start": 3595,
+      "end": 3768
+    },
+    {
+      "fact": "Porta 带回面包、大量衣物和几把匕首，并说此地的人个子很小，金属头盔几乎戴不上他的头。",
+      "anchor": "“Food I have, though I do not exactly know what it is. Bread, I think. We have quite a lot of clothes and a few daggers, but it seems the people on this land are small, Cappa. These metal helmets barely sit on my head.”",
+      "start": 5407,
+      "end": 5626
+    },
+    {
+      "fact": "Porta 说军中无人会打造 gladius，但已找到部分随军家属，或许其中有人是铁匠。",
+      "anchor": "Porta sighed and looked at the ground. “We have many who are skilled at maintenance of all our equipment and the making but not the gladius. We did find some of our camp followers, so maybe someone in that group is a blacksmith?”",
+      "start": 6021,
+      "end": 6250
+    },
+    {
+      "fact": "Cappa 估算过家底：能派的守卫不足一百人，而对面是 Helvetii 与 Boii 的大群人马。",
+      "anchor": "Why were they here? Cappa knew his purpose, but who ruled the land and how did it affect the task. Right now, survival was key. Stretched thin already, there would be barely a hundred guards compared to the horde of Helvetii and Boii.",
+      "start": 6887,
+      "end": 7121
+    },
+    {
+      "fact": "Cappa 规定女人暂时不许碰——他可不想为此把自己的侦察兵钉上十字架，也庆幸 Porta 找到了衣服。",
+      "anchor": "“Porta, the females are off limits for now. I do not want to have to crucify my best scout and thief. I am also glad you found some clothes, it was becoming embarrassing.”",
+      "start": 7250,
+      "end": 7421
+    }
+  ],
+  "relations": [
+    "Cappa—Hadrian：Cappa 是百夫长，Hadrian 是年轻的 junior officer、军团里的哲学家与 lore master；Cappa 会叫他的全名 Octavian Fabius Hadrianus，而他讨厌这个名字",
+    "Cappa—Porta：Porta 是全军最好的侦察兵和小偷，爱开玩笑，称 Cappa 为「Emperor」",
+    "Cappa—军团：目前唯一的百夫长，负责编组、分工与下达命令",
+    "Hadrian—军团：负责武器（标枪、盾、木剑）与搜索队，向 Cappa 复命",
+    "罗马人—Helvetii/Boii：被一同传送到此的敌对蛮族，被绑在树上、由持矛守卫看管",
+    "罗马男人—罗马随军女人：女人被安置在树枝搭的简易棚里，Cappa 下令隔离以维持秩序"
+  ],
+  "numbers": [
+    "a few hundred legionnaires",
+    "about four to five thousand barbarians",
+    "barely a thousand",
+    "ten axes",
+    "barely a hundred guards",
+    "one hour"
+  ]
+}

@@ -28,19 +28,33 @@ modified: "2026-12-06"
 **为什么这样写**：这段几乎全是数量词：四五千对不足一千，中间夹着 "no armour and unprepared" 两个否定。Hadrian 是军团里最有学问的人（前文交代他是哲学家、传说学者和秘术师），可他一开口先算兵力，说明学问在雪原上不能当饭吃。"We are defenceless." 独立成短句，把前面的换算收成一个结论；最后 "I would not give a feather" 用一句轻描淡写的俗语收尾，越轻越显得情况糟。
 **读者视角提示**：这是全书第一次给出敌我兵力比，后面每一次战术选择都要受这个数字约束；记住「不足一千」这个上限。
 
-> **原句 3:** "For Cappa personally, he remembered everything as though it had been a dream and yet knew it was not. However, he could not share his experience with anyone, especially Hadrian, or he would be hunted as a heretic."
+> **原句 3:** "“Barbarians. Make sure every single one is tied up, and their women kept far away from them. If we have the time, build a barricade, but focus on finding and binding first.”"
+
+**中文理解**：Cappa 下令：先找蛮族，把每一个都绑起来，把他们的女人隔得远远的；有余力再修路障，但优先搜索与捆绑。
+**关键词**：tied up / women kept far away / barricade / finding and binding first
+**为什么这样写**：这道命令的次序就是他的优先级：先控制人，再修工事。"their women kept far away from them" 把性暴力风险当成军中纪律问题处理，而不是战后再说；"focus on finding and binding first" 则承认人手不足，只能做最要紧的两件。一个百夫长在雪原上重建秩序，靠的就是这种排序。
+**读者视角提示**：注意他没有先修防御工事；在他眼里，失控的士兵比外面的敌人更急。
+
+> **原句 4:** "For Cappa personally, he remembered everything as though it had been a dream and yet knew it was not. However, he could not share his experience with anyone, especially Hadrian, or he would be hunted as a heretic."
 
 **中文理解**：对 Cappa 本人来说，他记得一切，像做过一场梦，却又清楚那不是梦。可他没法把这段经历告诉任何人，尤其是 Hadrian——否则他会被当作异端追猎。
 **关键词**：as though it had been a dream / could not share / hunted as a heretic
 **为什么这样写**：这一块把上一章（Introduction）的全部内容变成 Cappa 私人的秘密。"as though it had been a dream and yet knew it was not" 用一组自相矛盾的判断写出记忆的质地：越想否认，越确定是真的。"especially Hadrian" 是全段最狠的一笔——Hadrian 正是军团里最懂神话与传说的人，偏偏他最不能知道；学问在这里不是帮助，是危险。"hunted as a heretic" 则交代了罗马世界的规则：说出真相的代价不是被嘲笑，是被追杀。
 **读者视角提示**：此后 Cappa 的每一次沉默都值得留意；他不是没有答案，而是答案不能出口。
 
-> **原句 4:** "He was without a doubt the best thief and scavenger. Also, their predicament did not affect him in the least. He was thriving in the crisis. “Food I have, though I do not exactly know what it is. Bread, I think. We have quite a lot of clothes and a few daggers, but it seems the people on this land are small, Cappa. These metal helmets barely sit on my head.”"
+> **原句 5:** "He was without a doubt the best thief and scavenger. Also, their predicament did not affect him in the least. He was thriving in the crisis. “Food I have, though I do not exactly know what it is. Bread, I think. We have quite a lot of clothes and a few daggers, but it seems the people on this land are small, Cappa. These metal helmets barely sit on my head.”"
 
 **中文理解**：Porta 无疑是全队最好的盗贼和搜刮者；这场困境对他毫无影响，他在危机里如鱼得水。他带回了食物——他自己也说不清是什么，大概是面包——还有很多衣服和几把匕首。但他说，这片土地上的人个子很小，这些金属头盔几乎戴不上他的头。
 **关键词**：best thief and scavenger / thriving / people on this land are small / barely sit on my head
 **为什么这样写**：先给评价再让本人说话，评价里 "thriving" 一词把灾难写成他的主场：别人被剥夺的一切，正好是他的技能。接着信息由他随口带出——食物、衣服、匕首，都是生存必需；最后一句才拐进世界设定：头盔太小。叙述不解释原因，只让 Cappa 在下一段亲手拈起头盔，确认「几乎像是给孩子做的」。一个道具同时完成三件事：证明这片土地有居民、居民与罗马人体型不同、罗马人的装备在这里全部不合用。
 **读者视角提示**：头盔是本章唯一一件「外来物证」，它的尺寸比任何解释都可靠；记住 Porta 说这话时的语气是报账，不是警告。
+
+> **原句 6:** "Porta sighed and looked at the ground. “We have many who are skilled at maintenance of all our equipment and the making but not the gladius. We did find some of our camp followers, so maybe someone in that group is a blacksmith?”"
+
+**中文理解**：Porta 叹气承认：军中很多人会维护装备，也会打造东西，但没人会造 gladius；他们找到了部分随军家眷，也许那里面有人是铁匠。
+**关键词**：not the gladius / camp followers / blacksmith
+**为什么这样写**：这段把「没有武器」从情绪变成工艺问题：不是不想造，是没人会造罗马短剑。答案落在家眷身上——军队的战斗力被系在一群随营平民的技能上，这在一个以军团为荣的罗马人听来很难堪。"maybe" 则说明连这点希望也是猜的。
+**读者视角提示**：记住「家眷里可能有铁匠」；后面木剑、金属重铸，都是从这条线索长出来的。
 
 ## 本章词汇
 
