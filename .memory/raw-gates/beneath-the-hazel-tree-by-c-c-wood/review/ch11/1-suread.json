@@ -1,0 +1,55 @@
+{
+ "book": "beneath-the-hazel-tree-by-c-c-wood",
+ "chapter": "ch11",
+ "text": "notes/books/novels/beneath-the-hazel-tree-by-c-c-wood/text/ch11_chapter_11.txt",
+ "facts": [
+  {
+   "fact": "艾拉（Ellandra）深夜从舞会归来，因双腿疲惫无法爬藤架，改走厨房侧门，从门旁松动砖块后取出私藏的备用钥匙开门进屋。",
+   "anchor": "I kept a spare one hidden behind a loose brick beside the door.",
+   "start": 842,
+   "end": 905
+  },
+  {
+   "fact": "她在楼梯口被伊万（Ewan）从背后抓住，一手捂嘴一手揽腰，认出他熟悉的气味后没有反抗，被他拖过走廊进了他的房间。",
+   "anchor": "I didn’t resist as Ewan dragged me across the hall and into his room.",
+   "start": 2267,
+   "end": 2336
+  },
+  {
+   "fact": "伊万反锁房门、把钥匙收进口袋后拦住她的坦白，告知他已与凯尔（Cael）谈过并达成一致：不会逼她在兄弟二人之间做选择。",
+   "anchor": "Cael and I talked earlier. I know what happened last night, and I know how my brother feels about you. He and I have come to an agreement. We won’t ask you to choose…",
+   "start": 6264,
+   "end": 6430
+  },
+  {
+   "fact": "伊万解释多年疏远的真正原因：他本打算在她满十八岁时表明心意，但凯尔提醒他们会被同辈苛责、她也会被连带排斥。",
+   "anchor": "I wanted to declare my intentions when you turned eighteen, but Cael reminded me that we would be judged harshly if we pursued you.",
+   "start": 7208,
+   "end": 7339
+  },
+  {
+   "fact": "艾拉承认自己无法在兄弟二人之间抉择，对他们两人都有感情。",
+   "anchor": "I have… feelings for both of you.",
+   "start": 6640,
+   "end": 6673
+  },
+  {
+   "fact": "她推开伊万，控诉他和凯尔近十年把她关在这栋宅子里，使她既无朋友也无社交。",
+   "anchor": "You and Cael have kept me locked in this house for nearly a decade!",
+   "start": 8783,
+   "end": 8850
+  },
+  {
+   "fact": "伊万道歉并承诺今后带她去任何她想去的地方，不再拒绝宴会与舞会的邀请。",
+   "anchor": "I promise that I will take you anywhere you might want to go.",
+   "start": 9049,
+   "end": 9110
+  },
+  {
+   "fact": "章末伊万请求她今晚留下陪他，哪怕只是抱着她。",
+   "anchor": "Will you stay with me tonight?",
+   "start": 10132,
+   "end": 10162
+  }
+ ]
+}
