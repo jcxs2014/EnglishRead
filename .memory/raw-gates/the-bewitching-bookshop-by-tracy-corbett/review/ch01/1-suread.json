@@ -1,0 +1,68 @@
+{
+  "chapter": "ch01",
+  "text_file": "text/ch01_prologue.txt",
+  "facts": [
+    {
+      "summary": "七岁的 Remy Starling 随母亲乘小船前往英吉利海峡中的小岛 Whisper Haven，度过她第一次家庭假期，并在那里爱上书。",
+      "anchor": "Remy Starling was seven years old when she fell in love with books",
+      "start": 50,
+      "end": 116
+    },
+    {
+      "summary": "母亲给 Remy 买了一块蘑菇形面包店的柠檬蛋糕，两人坐在喷得很高的巨型喷泉旁吃。",
+      "anchor": "Her mother had treated Remy to a slice of lemony cake from the mushroom-shaped bakery",
+      "start": 421,
+      "end": 506
+    },
+    {
+      "summary": "Remy 的外祖母 Celeste Starling 住在 Whisper Haven，在巨大橡树里经营一家名叫 The Whispering Oak 的书店。",
+      "anchor": "Whisper Haven was home to her grandmother, Celeste Starling, who owned a bookshop called The Whispering Oak",
+      "start": 650,
+      "end": 757
+    },
+    {
+      "summary": "Remy 的母亲 Meadow Starling 从不对她笑，告诉她世界对像她这样的人既可怕又不安全，因此她们必须不停搬家以躲避想伤害她们的坏人。",
+      "anchor": "She was very different to Remy\u2019s mother, Meadow Starling, who never smiled",
+      "start": 1009,
+      "end": 1083
+    },
+    {
+      "summary": "书店故事时间，Remy 坐在一个黑卷发男孩旁边，男孩递给她一颗紫色的耐嚼糖果；男孩的弟弟穿着带巨大鳞片尾巴的 T-Rex 服装。",
+      "anchor": "Remy had sat next to a boy with black wavy hair, who offered her a chewy purple sweet",
+      "start": 1371,
+      "end": 1456
+    },
+    {
+      "summary": "外祖母打开一本闪亮的蓝色大书，讲一个没有朋友和家人的孤独海女巫被一群爱说闲话的人鱼接纳、并被教会游泳的故事。",
+      "anchor": "her grandmother opened a large sparkly blue book and began telling the story of a lonely sea witch",
+      "start": 1619,
+      "end": 1717
+    },
+    {
+      "summary": "故事时间结束、孩子们走出书店后，Remy 的母亲与外祖母开始争吵，Remy 听不清内容但看出两人都很难过。",
+      "anchor": "her mother had started arguing with her grandmother",
+      "start": 2744,
+      "end": 2795
+    },
+    {
+      "summary": "Remy 跑到码头时控制不住，魔法像火箭一样从她体内迸发，炸毁了英吉利海峡里的一艘渔船，她由此知道自己再也不被允许回到 Whisper Haven。",
+      "anchor": "her magic burst from her body like a rocket and blew up a fishing boat in the English Channel",
+      "start": 3367,
+      "end": 3460
+    }
+  ],
+  "relationships": [
+    "Celeste Starling 是 Remy Starling 的外祖母",
+    "Meadow Starling 是 Remy Starling 的母亲",
+    "Celeste Starling 拥有并经营书店 The Whispering Oak",
+    "黑卷发男孩是穿 T-Rex 服装男孩的哥哥",
+    "黑卷发男孩与穿 T-Rex 服装的男孩是参加书店故事时间的岛上孩子"
+  ],
+  "numbers_dates": [
+    "seven years old",
+    "very first family holiday",
+    "one of her grandmother\u2019s magical stories",
+    "English Channel",
+    "T-Rex"
+  ]
+}
