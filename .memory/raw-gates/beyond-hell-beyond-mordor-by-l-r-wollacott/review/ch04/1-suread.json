@@ -1,0 +1,74 @@
+{
+  "book": "beyond-hell-beyond-mordor-by-l-r-wollacott",
+  "chapter": "ch04",
+  "text": "notes/books/novels/beyond-hell-beyond-mordor-by-l-r-wollacott/text/ch04_the_parley.txt",
+  "facts": [
+    {
+      "fact": "卡祖玛（Khazumar）率五千名战士列阵高原，却无法让部下向眼前这些「不该存在」的生物发起进攻。",
+      "anchor": "Right now, he was struggling to even keep the five thousand warriors he commanded in line, as before them stood creatures that should not exist!",
+      "start": 179,
+      "end": 323
+    },
+    {
+      "fact": "矮人奉人类为「传说」，相信人类一旦回归便意味着世界末日，因此全军都不敢先动手。",
+      "anchor": "Humans were part of the Dwarven Myths of Lore and were a race that despoiled everything they touched. Should they return, according to the fable, it meant the end of the world, and every warrior believed these myths.",
+      "start": 829,
+      "end": 1045
+    },
+    {
+      "fact": "精灵领主阿伦（Aarun）奉国王之命前来查证「人类回归」的预言；此前他已在矮人都城 Kwala 研究五年。",
+      "anchor": "He had been researching at the capital of the dwarven kingdom, Kwala, for five years when strange reports had been received in the north, and he rushed to join this force sent to investigate further.",
+      "start": 1452,
+      "end": 1651
+    },
+    {
+      "fact": "卡祖玛告诉阿伦：南方正在组建新军，三万人至少要一个月后才能赶到，冬季天气拖慢了一切调动。",
+      "anchor": "Yes, a new army is being created as we speak. We are to delay them here and await the thirty thousand who will be sent as soon as possible from the south, but they are at least a month away and most are being drawn right across the northern peninsula.",
+      "start": 4407,
+      "end": 4658
+    },
+    {
+      "fact": "阿伦下跪在罗马卫队面前，以化解一触即发的紧张对峙。",
+      "anchor": "Blocked, the creature stopped, looked directly at Cappa, raising the thought in his mind – why? Then suddenly the emissary diffused the tension by kneeling in front of the guard.",
+      "start": 8795,
+      "end": 8973
+    },
+    {
+      "fact": "阿伦自称「Gallicia 之使节、出使 Dwarmania 王国」，要求谈判并追问罗马人为何来到矮人土地。",
+      "anchor": "I am Lord Aarun, Emissary of Gallicia to the Dwarmanian Kingdom. I seek the right to parley and find the reasons for your arrival in the lands of our friends the dwarves.",
+      "start": 8977,
+      "end": 9147
+    },
+    {
+      "fact": "卡帕（Cappa）越众而出，鞠躬并请阿伦起身，引他去见 legate Tatrius，声明双方无高下之分。",
+      "anchor": "All stood stock still. Tatrius was struck dumb, but somehow Cappa was not. Stepping forwards, Cappa bowed and gestured for the creature to stand.",
+      "start": 9151,
+      "end": 9296
+    },
+    {
+      "fact": "Tatrius 同意谈判，指定树林外第一间木屋，但扬言自己仍可能屠杀这些「矮人小孩」。",
+      "anchor": "We will parley, elf, but do not think we trust you. Bring your group to the first wooden hut beyond these trees. There we will discuss what you can offer us to enable any pacts, but do not get your hopes too high that we will still not butcher your children dwarves.",
+      "start": 11659,
+      "end": 11925
+    }
+  ],
+  "relations": [
+    "Khazumar—Aarun：四十年老友；Khazumar 口头否认 friendship、动辄辱骂，阿伦则笑着称他「我的朋友」。",
+    "Aarun—Cappa：阿伦在离开前特意再看卡帕一眼，卡帕两次注意到这种注视，决定日后私下找他谈。",
+    "Tatrius—Cappa：Cappa 是 Tatrius 麾下军官，当众替 Tatrius 解围，但已开始怀疑其判断力。",
+    "罗马人—矮人/精灵：彼此把对方当神话怪物，恐惧令罗马阵线动摇，有人逃亡。",
+    "Khazumar—Tatrius：经阿伦传话首次接触，尚未见面。"
+  ],
+  "numbers": [
+    "five thousand warriors",
+    "five years",
+    "forty years",
+    "thirty thousand",
+    "twenty elves",
+    "twenty paces",
+    "ten legionnaires",
+    "seven-foot elf and a four-foot dwarf",
+    "a week ago",
+    "three thousand"
+  ]
+}
