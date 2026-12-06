@@ -1,0 +1,55 @@
+{
+ "book": "body-shop-by-k-a-knight",
+ "chapter": "ch13",
+ "text": "notes/books/novels/body-shop-by-k-a-knight/text/ch13_chapter_13.txt",
+ "facts": [
+  {
+   "fact": "今晚她完全没有看见他，而他一直看着她。",
+   "anchor": "She didn’t see me at all tonight, but I saw her.",
+   "start": 14,
+   "end": 62
+  },
+  {
+   "fact": "她当晚极好看，而这份好看全是为了那个白痴，他心里过不去。",
+   "anchor": "She looked incredible, and I hate that it was all for that idiot.",
+   "start": 63,
+   "end": 128
+  },
+  {
+   "fact": "他难以相信她真的和那个人去约会了。",
+   "anchor": "I can’t believe she went on a date with him.",
+   "start": 129,
+   "end": 173
+  },
+  {
+   "fact": "他趁她白天上班，用自己的门禁码溜进她的公寓，装上了画质更好的摄像头。",
+   "anchor": "I waited until she was at work today, snuck in using my code, and installed them since they are better quality.",
+   "start": 351,
+   "end": 462
+  },
+  {
+   "fact": "有人对她下过手，这件事一直让他不安。",
+   "anchor": "Someone went after her, and that bothers me.",
+   "start": 497,
+   "end": 541
+  },
+  {
+   "fact": "她仰躺在床上，眼睛盯着天花板，正对着他装在烟雾探测器里的镜头。",
+   "anchor": "Her eyes are on the ceiling, staring right at the camera I installed in the smoke detector.",
+   "start": 1455,
+   "end": 1546
+  },
+  {
+   "fact": "她白天戴的面具卸下了，笑容消退，对着镜头眨眼，满脸疲惫和烦躁。",
+   "anchor": "The mask she wears all day is gone, her smile fading as she blinks into the camera, looking tired and annoyed.",
+   "start": 1674,
+   "end": 1784
+  },
+  {
+   "fact": "她不知道自己已经在他慢慢合拢的陷阱里，而他认为这无关紧要。",
+   "anchor": "She doesn’t know she’s in my trap and it’s slowly closing, but that doesn’t matter.",
+   "start": 3591,
+   "end": 3674
+  }
+ ]
+}
