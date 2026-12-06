@@ -6,7 +6,7 @@ modified: "2026-12-06"
 # 22. Remus
 
 ## 本章导航
-- **一句话概括**：Part Five: Traitors 第三段——Hintac 报告 Tatrius 一行被 Hades 改造，反而促使女王 Sadzie 决定杀死国王 Kollo，以向 Hades 邀功。Flumpi 带二十只 hund 在河北岸行进，森林忽然死寂；Bint 发现至少两百只 hund 的爪印。Flumpi 派 Bint 求援，自己赶去警告国王。营中真相是暗矮人阴谋：十五名守卫被策反，要在饭里下药、用假 hund 爪杀人、留下活口作证。Flumpi 赶到时 Kollo 已重伤，她挡住母亲；箭从暗处射来，Sadzie 中箭。暗矮人自称「Hadea 的黑暗矮人」，Orka 随即出现。Orka 队长 Remus 接到 Hades 的命令撤退——计划作废。
+- **一句话概括**：Part Five: Traitors 第三段——Hintac 报告 Tatrius 一行被 Hades 改造，反而促使女王 Sadzie 决定杀死国王 Kollo，以向 Hades 邀功。Flumpi 带二十只 hund 在河北岸行进，森林忽然死寂；Bint 发现至少两百只 hund 的爪印。Flumpi 派 Bint 求援，自己赶去警告国王。营中真相是暗矮人阴谋：十五名守卫被策反，要在饭里下药、用假 hund 爪杀人、留下活口作证。Flumpi 赶到时 Kollo 已重伤，她挡住母亲；第一箭射向 Flumpi，Sadzie 扑身挡下、中箭。暗矮人自称「Hadea 的黑暗矮人」，Orka 随即出现。Orka 队长 Remus 接到 Hades 的命令撤退——计划作废。
 - **情感弧线位置**：从和平会谈前的疑惧，到森林死寂的恐怖，到母女对峙的误解，再到阴谋揭穿与战斗爆发；结尾落在敌方一次不甘的撤退上。
 - **Tropes 兑现/反转**：兑现「鸿门宴」「冒充者嫁祸」「母女反目」；反转在于真正的叛徒不是 hund，而是矮人自己的王宫卫队——被压迫者的复仇。
 - **人物弧线**：Flumpi 从信使变成战场指挥；Sadzie 从可能的刺客变成被陷害者；Remus 从执行者变成被神召回的人；暗矮人把「被忽视」变成杀人的理由。

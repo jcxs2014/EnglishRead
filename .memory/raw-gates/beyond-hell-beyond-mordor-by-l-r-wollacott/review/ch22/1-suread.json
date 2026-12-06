@@ -1,0 +1,78 @@
+{
+  "book": "beyond-hell-beyond-mordor-by-l-r-wollacott",
+  "chapter": "ch22",
+  "text": "notes/books/novels/beyond-hell-beyond-mordor-by-l-r-wollacott/text/ch22_remus.txt",
+  "facts": [
+    {
+      "fact": "Hintac 向 Sadzie 女王报告 Tatrius 及其追随者的下场，并说明许多人类已离开 Tatrius，在西北方建了一个小镇，不想与任何人为难。",
+      "anchor": "Hintac gave a report to Queen Sadzie on what had happened to Tatrius and his followers. He also clarified that many of the humans had left Tatrius and had created a tiny village to the northwest, looking for no trouble with anyone.",
+      "start": 461,
+      "end": 692
+    },
+    {
+      "fact": "二人还发现山谷里有至少两百 hund 的新鲜脚印；Flumpi 眉头紧锁、眼睛发橙光，断言母亲不会背叛自己的人民去攻击国王，那等于让所有 hund 自杀。",
+      "anchor": "Flumpi’s brows furrowed and her eyes glowed orange. “My mother would not betray her people and attack the King, which would be suicide for all of us.”",
+      "start": 3696,
+      "end": 3846
+    },
+    {
+      "fact": "Flumpi 判断只有 Bint 能及时赶到自己人和矮人那里求援，便贴颊告别，派她独自离去；自己带 Wezzer、Conni 去给国王报信。",
+      "anchor": "“Only you can reach our people and the dwarves fast enough to make a difference. Only you.” Flumpi closed on her companion and rubbed her cheek against Bint’s.",
+      "start": 5110,
+      "end": 5269
+    },
+    {
+      "fact": "阴谋暴露：二十五名矮人卫兵中有十五人属于叛乱一方，当天要奉 Hades 之命刺杀 King Kollo；计划在午饭下药，用做成 hund 爪模样的器具割喉，并故意留活口当“hund 背叛”的证人。",
+      "anchor": "Of the twenty-five dwarven guards, fifteen belonged to the conspiracy, and on this day, King Kollo was to be assassinated by order of Hades.",
+      "start": 7344,
+      "end": 7484
+    },
+    {
+      "fact": "Flumpi 带小队赶到营地，看见母亲正面对包围 King Kollo 的矮人卫兵；Kollo 身上多处流血，几乎要昏死，伤口位置却在侧面和背后。",
+      "anchor": "Flumpi arrived with her small group at the camp to see her mother facing the dwarven guard who had surrounded King Kollo. A second glance told her that Kollo was bleeding from several wounds and looked to be close to passing out or dying.",
+      "start": 7507,
+      "end": 7745
+    },
+    {
+      "fact": "矮人们用的其实是兽人弓；第一支射向 Flumpi 的箭被 Sadzie 扑身推开，箭正中 Sadzie 胸口、被骨头挡碎，第二支又深插入她肩后。",
+      "anchor": "The first that Flumpi knew anything about her error was when her mother lunged forwards and pushed her aside. The arrow intended for Flumpi hit Sadzie cleanly in the chest.",
+      "start": 8801,
+      "end": 8973
+    },
+    {
+      "fact": "两名暗矮人首领自称“Chosen Ones”即 Hadea 的 Dark Dwarves，宣称他们无处不在——王庭、陆军、海军都有，并说新国王已由他们选好。",
+      "anchor": "We are the Chosen Ones, or the Dark Dwarves of Hadea, and we are everywhere, hund, everywhere! In the King’s court, the army, the navy, everywhere.",
+      "start": 11936,
+      "end": 12083
+    },
+    {
+      "fact": "Orka 队长 Remus 接到的命令是杀掉 Kollo 和所有暗矮人、只留被下药的证人；如今他必须再杀数百 hund 才能完成计划，Hades 却在他脑中命他撤退、让别人掩护。",
+      "anchor": "Noooo. Leeeaaave, Remus. Send others to cover your retreat, you are too precious to lose. Let the others die. The plan is no longer valid. All are expendable, you must return.",
+      "start": 15878,
+      "end": 16053
+    }
+  ],
+  "relations": [
+    "Sadzie—Flumpi：母女；Sadzie 是 hund 女王，Flumpi 是被放逐的女儿、人称“Queen’s daughter”",
+    "Flumpi—Bint：亲族兼贴身护卫，Flumpi 称她 kin，派她独自突围求援",
+    "Flumpi—Wezzer / Conni：随行护卫，Conni 称 Bint 为 sister",
+    "Sadzie—Hintac：女王与其卫队长，Hintac 回报 Tatrius 之事",
+    "Flumpi—Cappa：伴侣，通过 bond 联系；Cappa 已归队十天后失联",
+    "Killin / Konlos—Hades：暗矮人同谋，奉 Hades 之命刺杀 Kollo",
+    "Remus—Hades：Orka 队长是 Hades 培养的棋子，被令撤退保全",
+    "King Kollo—Sadzie：被刺杀对象；Sadzie 为其挡箭受伤",
+    "Flumpi—King Kollo：Flumpi 为 Kollo 担保和平，并挡在母亲与矮人之间"
+  ],
+  "numbers": [
+    "Ten days",
+    "twenty of her pack",
+    "at least two hundred hund",
+    "twenty-five dwarven guards",
+    "fifteen belonged to the conspiracy",
+    "ten years of planning",
+    "ten years",
+    "a thousand years",
+    "two hundred hund",
+    "twenty-five dwarves and the same number of hund"
+  ]
+}
