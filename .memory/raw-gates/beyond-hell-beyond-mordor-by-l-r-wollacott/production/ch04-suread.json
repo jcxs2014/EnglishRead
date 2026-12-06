@@ -1,0 +1,67 @@
+{
+ "book": "beyond-hell-beyond-mordor-by-l-r-wollacott",
+ "chapter": "ch04",
+ "text": "notes/books/novels/beyond-hell-beyond-mordor-by-l-r-wollacott/text/ch04_part_3.txt",
+ "facts": [
+  {
+   "fact": "来袭者并非孩子，而是留长须、持重斧的矮人战士。",
+   "anchor": "long beards and heavy axes on every single dwarf",
+   "start": 421,
+   "end": 469
+  },
+  {
+   "fact": "在矮人的传说里，人类是会毁掉所触及一切的种族。",
+   "anchor": "Humans were part of the Dwarven Myths of Lore and were a race that despoiled everything they touched.",
+   "start": 829,
+   "end": 930
+  },
+  {
+   "fact": "Khazumar 是 Dwarmania 北方堡垒的指挥官，正竭力约束手下的五千战士。",
+   "anchor": "Lord Khazumar, Commander of the Northern Forts of Dwarmania",
+   "start": 1085,
+   "end": 1144
+  },
+  {
+   "fact": "与 Khazumar 并肩的是一位名叫 Aarun 的精灵。",
+   "anchor": "an elf called Aarun",
+   "start": 1266,
+   "end": 1285
+  },
+  {
+   "fact": "Aarun 奉精灵王之命前来查证「人类回归」的预言是否成真。",
+   "anchor": "sent by his king to investigate whether the foretelling that the humans had returned had come true.",
+   "start": 1350,
+   "end": 1449
+  },
+  {
+   "fact": "矮人正在组建援军，三万人至少还要一个月才能从南方赶到。",
+   "anchor": "await the thirty thousand who will be sent as soon as possible from the south, but they are at least a month away",
+   "start": 4483,
+   "end": 4596
+  },
+  {
+   "fact": "Aarun 在罗马人的卫队前下跪，以此化解一触即发的对峙。",
+   "anchor": "the emissary diffused the tension by kneeling in front of the guard.",
+   "start": 8905,
+   "end": 8973
+  },
+  {
+   "fact": "Cappa 上前扶起 Aarun，说这里没有人高人一等。",
+   "anchor": "No one here is superior or inferior.",
+   "start": 9300,
+   "end": 9336
+  },
+  {
+   "fact": "Aarun 警告罗马人不要因矮人个子矮就称他们孩子，否则会有人掉脑袋。",
+   "anchor": "Refer to them as children due to their height and someone will lose their head.",
+   "start": 11004,
+   "end": 11083
+  },
+  {
+   "fact": "Tatrius 同意和谈，却仍出言威胁要宰掉「你们的孩子矮人」。",
+   "anchor": "do not get your hopes too high that we will still not butcher your children dwarves.",
+   "start": 11841,
+   "end": 11925
+  }
+ ]
+}
