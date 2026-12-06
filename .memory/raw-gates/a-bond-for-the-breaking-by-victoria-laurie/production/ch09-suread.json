@@ -1,0 +1,55 @@
+{
+ "book": "a-bond-for-the-breaking-by-victoria-laurie",
+ "chapter": "ch09",
+ "text": "notes/books/mystery-thriller/a-bond-for-the-breaking-by-victoria-laurie/text/ch09_chapter_9.txt",
+ "facts": [
+  {
+   "fact": "Gib 从折痕与干燥程度判断，纸条是 Phillipa 死后才被塞进嘴里的。",
+   "anchor": "The creases show that it’d been neatly folded",
+   "start": 465,
+   "end": 510
+  },
+  {
+   "fact": "Dovey 说 Elric 不会为 Phillipa 动用高级复活法器，因为她只是业务人员，不是心腹。",
+   "anchor": "Replacing Phillipa is going to be a chore",
+   "start": 2525,
+   "end": 2566
+  },
+  {
+   "fact": "Bits 每次救人都会昏睡虚弱近两周，过度使用可能送命。",
+   "anchor": "Each time my sweet picklepuss had brought back to life someone I loved",
+   "start": 5516,
+   "end": 5586
+  },
+  {
+   "fact": "Dovey 切到手指，Bits 几秒内让伤口完全消失。",
+   "anchor": "Bits had healed the wound in seconds.",
+   "start": 11982,
+   "end": 12019
+  },
+  {
+   "fact": "Gib 坦白记得自己死后灵魂离体，是 Bits 把他拉回身体。",
+   "anchor": "I remember dying, Dovey",
+   "start": 12699,
+   "end": 12722
+  },
+  {
+   "fact": "Gib 与 Dovey 握手立誓，绝不泄露 Bits 的治愈能力。",
+   "anchor": "I promise you I will never tell a soul about Bits’s power to heal.",
+   "start": 14482,
+   "end": 14548
+  },
+  {
+   "fact": "Jacquelyn 说 Falcon 无法给活物附上治愈力，只有 Phoenix 的传说提到过。",
+   "anchor": "the Falcon can’t enchant a creature to heal",
+   "start": 24048,
+   "end": 24091
+  },
+  {
+   "fact": "Jacquelyn 临走警告：Veda 已经盯上 Dovey，要她小心。",
+   "anchor": "Veda. That mystic is out for you, Dovey.",
+   "start": 27559,
+   "end": 27599
+  }
+ ]
+}
