@@ -1,0 +1,55 @@
+{
+ "book": "birthmark-by-ong-chin-huat",
+ "chapter": "ch13",
+ "text": "notes/books/novels/birthmark-by-ong-chin-huat/text/ch13_chapter_13_li_yen.txt",
+ "facts": [
+  {
+   "fact": "At seventeen, after SPM, Li Yen spends her days helping at her mother's market stall.",
+   "anchor": "By seventeen, with her SPM over, Li Yen spent her days helping at her mother’s market stall.",
+   "start": 22,
+   "end": 114
+  },
+  {
+   "fact": "On good days her mother makes change; on bad days she leaves everything to Li Yen and Milon.",
+   "anchor": "On better days, she could make change. On worse days, she tired of even that and left it all to Li Yen and Milon.",
+   "start": 327,
+   "end": 440
+  },
+  {
+   "fact": "At the kopitiam she wonders whether this stall is all she will ever be.",
+   "anchor": "She wondered if this was all she would ever be.",
+   "start": 1157,
+   "end": 1204
+  },
+  {
+   "fact": "She has lived in the low-cost Cheras flat all her life and knows its creaking stair and jammed window.",
+   "anchor": "She had lived there all her life. She knew which stair creaked, which window jammed in heavy rains.",
+   "start": 1502,
+   "end": 1601
+  },
+  {
+   "fact": "While other girls discuss university, she listens more than she speaks.",
+   "anchor": "While other girls discussed university courses, Li Yen listened more than she spoke.",
+   "start": 1673,
+   "end": 1757
+  },
+  {
+   "fact": "A classmate's PR agency internship draws her interest.",
+   "anchor": "When she learned that a former classmate had applied for an internship at a public relations agency, Li Yen looked into it as well",
+   "start": 2070,
+   "end": 2200
+  },
+  {
+   "fact": "At dinner she says she might apply for a job.",
+   "anchor": "‘I might apply for a job,’ she said.",
+   "start": 2537,
+   "end": 2573
+  },
+  {
+   "fact": "A degree would cost about 50,000 or more, and her mother notes she would be twenty-two by then.",
+   "anchor": "‘About 50,000 for the degree. Maybe more.’",
+   "start": 2812,
+   "end": 2854
+  }
+ ]
+}
