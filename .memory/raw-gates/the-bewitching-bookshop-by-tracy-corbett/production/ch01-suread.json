@@ -1,0 +1,55 @@
+{
+ "book": "the-bewitching-bookshop-by-tracy-corbett",
+ "chapter": "ch01",
+ "text": "notes/books/novels/the-bewitching-bookshop-by-tracy-corbett/text/ch01_prologue.txt",
+ "facts": [
+  {
+   "fact": "Remy 七岁那年第一次随母亲坐小船去英吉利海峡中的小岛 Whisper Haven，从此爱上书",
+   "anchor": "Remy Starling was seven years old when she fell in love with books",
+   "start": 50,
+   "end": 116
+  },
+  {
+   "fact": "岛上的彩色商店做成故事书角色的形状，母亲给她买蘑菇形面包店的柠檬蛋糕",
+   "anchor": "the colourful shops were shaped like characters from a storybook",
+   "start": 353,
+   "end": 417
+  },
+  {
+   "fact": "外婆 Celeste Starling 拥有开在巨大橡树里的书店 The Whispering Oak",
+   "anchor": "owned a bookshop called The Whispering Oak, built from gnarled wood and housed inside a giant oak tree",
+   "start": 715,
+   "end": 817
+  },
+  {
+   "fact": "母亲 Meadow Starling 从不笑，告诉 Remy 世界危险、有人想伤害她们，所以她们不停搬家",
+   "anchor": "who never smiled, and who told Remy the world was a frightening and unsafe place",
+   "start": 1067,
+   "end": 1147
+  },
+  {
+   "fact": "故事时间 Remy 坐在一个黑卷发男孩旁边，他递给她一颗紫色软糖；他弟弟穿着 T-Rex 服装",
+   "anchor": "sat next to a boy with black wavy hair, who offered her a chewy purple sweet",
+   "start": 1380,
+   "end": 1456
+  },
+  {
+   "fact": "Celeste 讲了一个没有亲友、害怕世界的孤独海女巫被美人鱼们接纳的故事",
+   "anchor": "began telling the story of a lonely sea witch who had no friends or family",
+   "start": 1672,
+   "end": 1746
+  },
+  {
+   "fact": "故事结束后母亲与外婆争吵，Remy 双手发抖、肚子像蛇一样翻搅",
+   "anchor": "her mother had started arguing with her grandmother",
+   "start": 2744,
+   "end": 2795
+  },
+  {
+   "fact": "她跑到码头时魔法像火箭般爆出，炸毁了英吉利海峡里的一艘渔船",
+   "anchor": "her magic burst from her body like a rocket and blew up a fishing boat in the English Channel",
+   "start": 3367,
+   "end": 3460
+  }
+ ]
+}
