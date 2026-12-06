@@ -1,0 +1,55 @@
+{
+ "book": "birthmark-by-ong-chin-huat",
+ "chapter": "ch58",
+ "text": "notes/books/novels/birthmark-by-ong-chin-huat/text/ch58_chapter_58_jessica.txt",
+ "facts": [
+  {
+   "fact": "Jessica is at her desk early, scanning emails in the one quiet hour before interruptions.",
+   "anchor": "Jessica was already at her desk when the first emails arrived.",
+   "start": 23,
+   "end": 85
+  },
+  {
+   "fact": "The clinic's email is not angry, which worries her: a polite complaint can be worse than a rude one.",
+   "anchor": "The message was not angry, which was what concerned her. A politely worded complaint was often more worrying than one littered with rudeness.",
+   "start": 428,
+   "end": 569
+  },
+  {
+   "fact": "The event did not fail outright, but key media did not come, some influencers barely posted, and expected coverage did not materialize.",
+   "anchor": "The fifth anniversary celebration had not failed outright. Guests had attended. Photos had circulated. But several key media had not turned up; some of the influencers Li Yen had selected had posted little or nothing about the event; and the coverage the clinic had expected had not materialized.",
+   "start": 624,
+   "end": 920
+  },
+  {
+   "fact": "What surprises her is Li Yen's name: she is dependable and the assignment routine, so Jessica expected better.",
+   "anchor": "That was what surprised her. Li Yen was dependable, and the assignment had been routine. Jessica had expected better from her.",
+   "start": 997,
+   "end": 1123
+  },
+  {
+   "fact": "A series of small mistakes had been left uncorrected.",
+   "anchor": "A series of small mistakes had been left uncorrected.",
+   "start": 1192,
+   "end": 1245
+  },
+  {
+   "fact": "A past relationship ended quietly with his withdrawal disguised as busyness; she did not chase him.",
+   "anchor": "Their relationship had ended quietly, his gradual withdrawal disguised as busyness. She had not chased him.",
+   "start": 1347,
+   "end": 1454
+  },
+  {
+   "fact": "She moved on, but the experience made her warier of people.",
+   "anchor": "She had moved on, though the experience had made her more wary of people.",
+   "start": 1455,
+   "end": 1528
+  },
+  {
+   "fact": "She adjusts tasks, replies to the client and does not call Li Yen. Not yet.",
+   "anchor": "She did not call Li Yen. Not yet.",
+   "start": 1653,
+   "end": 1686
+  }
+ ]
+}
