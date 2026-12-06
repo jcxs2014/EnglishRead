@@ -1,0 +1,55 @@
+{
+ "book": "birthmark-by-ong-chin-huat",
+ "chapter": "ch20",
+ "text": "notes/books/novels/birthmark-by-ong-chin-huat/text/ch20_chapter_20_nicole.txt",
+ "facts": [
+  {
+   "fact": "She arrives early at the restaurant; the reservation is under Winston, no surname.",
+   "anchor": "The reservation was under ‘Winston’. No surname.",
+   "start": 225,
+   "end": 273
+  },
+  {
+   "fact": "She settles her handbag and dress, then scrolls TikTok without taking any of it in.",
+   "anchor": "She declined a drink and placed her Jacquemus handbag in her lap, smoothing the fabric of her dress before sitting.",
+   "start": 463,
+   "end": 578
+  },
+  {
+   "fact": "She tells herself she is in control and could leave, but her hands are not steady.",
+   "anchor": "She told herself she was in control. That she had chosen this. That she could get up and leave if she wanted to. Still, her hands were not entirely steady as she reached for her bag.",
+   "start": 911,
+   "end": 1093
+  },
+  {
+   "fact": "Two years earlier, with Silas out, her parents exchanged a nod: after seventeen years they decided to stop waiting.",
+   "anchor": "They had been waiting for the right time for seventeen years. Perhaps there was no right time. Only the decision to stop waiting.",
+   "start": 1393,
+   "end": 1522
+  },
+  {
+   "fact": "Her father says they have something to tell her and it never affected how they feel.",
+   "anchor": "‘We need to tell you something.’ He appeared to be speaking carefully. ‘It has never affected how we feel about you.’",
+   "start": 1741,
+   "end": 1858
+  },
+  {
+   "fact": "Her father tells her she is adopted, and her mother says she is still their daughter.",
+   "anchor": "‘You are adopted,’ he said finally.",
+   "start": 1979,
+   "end": 2014
+  },
+  {
+   "fact": "She asks whether Silas is adopted too and is told no.",
+   "anchor": "‘Is Silas adopted too?’ she asked quietly.",
+   "start": 2377,
+   "end": 2419
+  },
+  {
+   "fact": "Alone, she studies her reflection and waist birthmark and wonders who she resembles.",
+   "anchor": "Later, alone in her room, she stood before the mirror and studied her reflection. The fine skin. The birthmark at her waist. Her features that did not quite echo anyone else in the house. She wondered who she resembled.",
+   "start": 2450,
+   "end": 2669
+  }
+ ]
+}
