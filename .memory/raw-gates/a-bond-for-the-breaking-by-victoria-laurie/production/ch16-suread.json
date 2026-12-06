@@ -1,0 +1,55 @@
+{
+ "book": "a-bond-for-the-breaking-by-victoria-laurie",
+ "chapter": "ch16",
+ "text": "notes/books/mystery-thriller/a-bond-for-the-breaking-by-victoria-laurie/text/ch16_chapter_16.txt",
+ "facts": [
+  {
+   "fact": "Gib 在 Braithwaite 夫妇的凶案现场发现两名连环杀手的痕迹：Executioner 与 Butcher of Baytown。",
+   "anchor": "We’ve got traces of two serial killers here.",
+   "start": 371,
+   "end": 415
+  },
+  {
+   "fact": "死者是 Ida 与 Henry Braithwaite；Ida 在 SPL 做客房清洁，Henry 是 Elric 车队的司机。",
+   "anchor": "Ida worked in housekeeping at SPL.",
+   "start": 870,
+   "end": 904
+  },
+  {
+   "fact": "Dovey 判断有人把外地的 unbound 杀手引到 Elric 的领地，宫廷正遭受攻击。",
+   "anchor": "Someone is luring these unbound evil men to court.",
+   "start": 1853,
+   "end": 1903
+  },
+  {
+   "fact": "这对夫妇晚年才被孙子绑定，没有设防，也没有防御法器。",
+   "anchor": "Ida and Henry were bound quite late in life by their grandson.",
+   "start": 2264,
+   "end": 2326
+  },
+  {
+   "fact": "Dovey 转述 Finn 的判断：那场 merlin 对决只是表演，Falcon 远强于 Fitch。",
+   "anchor": "The merlin match was merely performative",
+   "start": 10081,
+   "end": 10121
+  },
+  {
+   "fact": "Ursula 想戴狮头徽章伪装成匿名顾客，跟 Dovey 一起去见 Fitch。",
+   "anchor": "I’ll wear the lion’s head medallion.",
+   "start": 11846,
+   "end": 11882
+  },
+  {
+   "fact": "狮头徽章能让人变成任何想象中的面容、身形与声音。",
+   "anchor": "transform the bearer into any visage they could think of",
+   "start": 16332,
+   "end": 16388
+  },
+  {
+   "fact": "Dovey 用能复制钞票的金顶针收买 Gert，Gert 笑骂她是无赖。",
+   "anchor": "You’re a scoundrel, Dovey Van Dalen.",
+   "start": 23543,
+   "end": 23579
+  }
+ ]
+}
