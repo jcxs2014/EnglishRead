@@ -1,0 +1,71 @@
+{
+  "book": "beyond-hell-beyond-mordor-by-l-r-wollacott",
+  "chapter": "ch25",
+  "text": "notes/books/novels/beyond-hell-beyond-mordor-by-l-r-wollacott/text/ch25_the_master_plan.txt",
+  "facts": [
+    {
+      "fact": "哈迪斯计划杀死所有位面的凡人性命，因为他判断其他神无法重聚这些生命之力；一旦统一，连其他神也挡不住他。",
+      "anchor": "Only Hades knew he intended to kill all mortal life in every dimension, as none of the other Gods would have the ability to reunite their lifeforce.",
+      "start": 143,
+      "end": 291
+    },
+    {
+      "fact": "胜利之际诸神被三神（the Three）打散成碎片时，哈迪斯把本质转入钥匙以制造自己也被击碎的假象，并在转移前几秒借仆从伊格卢克（Igluk）之力把塔耳塔洛斯（Tartaros）逐出他的坑。",
+      "anchor": "At the point of victory, when the Gods were scattered by the Three into minute pieces throughout the dimensions, he then transferred his essence to the key, giving the impression that his strength had indeed also been shattered. It fooled the Three completely, and seconds before the transfer, Hades had taken the time to expel Tartaros from his pit",
+      "start": 767,
+      "end": 1116
+    },
+    {
+      "fact": "塔耳塔洛斯趁哈迪斯傲慢不备偷走钥匙，被放逐前把钥匙扔进连续体，钥匙碎裂消失。",
+      "anchor": "In his arrogance though, in the very seconds of victory, Hades did not see Tartaros steal his key, and his last action before being cast out was to throw the key into the continuum, where it shattered and vanished.",
+      "start": 1468,
+      "end": 1682
+    },
+    {
+      "fact": "数千年后钥匙化入其他位面的人类灵魂，最终被确认只有一个灵魂持有钥匙，而这个灵魂就在所谓“降临”之后的本星球上。",
+      "anchor": "That had then been refined into the fact that ONE soul had the key, and that soul was right here on this planet after the so-called arrival.",
+      "start": 1808,
+      "end": 1948
+    },
+    {
+      "fact": "哈迪斯现在怀疑阿特罗尼乌斯（Atronius）是这个强大能量源的接收者，并打算尽快查清。",
+      "anchor": "He now suspected Atronius of being the recipient of this powerful source of energy. He would have to find out soon.",
+      "start": 2025,
+      "end": 2140
+    },
+    {
+      "fact": "哈迪斯此前已在无数位面中搜寻过数万亿个灵魂，只找到疯狂，但线索显示“降临”确已发生。",
+      "anchor": "He had previously searched trillions of souls in countless dimensions. He had found nothing more than insanity, but there was a suggestion, a possibility, so the arrival had taken place.",
+      "start": 2141,
+      "end": 2327
+    },
+    {
+      "fact": "哈迪斯反而加大力度让凡人困于战争与求生，使神秘主义者无暇比对经文，以便完成后杀死所有幸存者。",
+      "anchor": "instead he had upped his efforts to keep mortal life confused and occupied with war and survival. The mystics would not compare the scriptures if they were all on the brink of death.",
+      "start": 3090,
+      "end": 3272
+    },
+    {
+      "fact": "伊格卢克的任务是把哈迪斯带得离目标更近；哈迪斯发誓最终灭绝一切生命，再按其形象重生。",
+      "anchor": "Hades’ revenge for his dislocated isolation would be terrible if he succeeded. Igluk’s mission was to bring him closer to his aim.",
+      "start": 3478,
+      "end": 3608
+    }
+  ],
+  "relations": [
+    "Hades—Tartaros：哈迪斯把塔耳塔洛斯逐出自己的坑，塔耳塔洛斯则偷走他的钥匙并扔进连续体",
+    "Hades—Igluk：伊格卢克是哈迪斯的仆从，奉命把他带近目标",
+    "Hades—Atronius：哈迪斯怀疑他是钥匙能量的接收者，欲查明",
+    "Hades—Tatrius：哈迪斯曾误以为钥匙在塔特里乌斯身上",
+    "Hades—the Three：哈迪斯要击败三神并统一所有位面深渊",
+    "Hades—众神：众神被三神打散，哈迪斯独藏实力"
+  ],
+  "numbers": [
+    "the Three",
+    "thousands of years",
+    "ONE soul",
+    "trillions of souls",
+    "countless dimensions",
+    "seconds before the transfer"
+  ]
+}
