@@ -8,7 +8,7 @@ modified: "2026-12-06"
 ## 本章导航
 - **一句话概括**：离开 Graham 的营地后，Hazel 在回家路上听 Minnie 关于 Wilmot 的播客，第一次知道父亲的童年：祖父死于矿难，祖母在 Wilmot 十七岁时去世，他跟着邻居入行做标本。次日上午她到警长拖车办公室，Calloway 已从 Minnie 处拿到学生名单。两人驱车去 Jeff Ranke 的修车行，途中 Calloway 私下告诉她自己在 Prescott 查不到 Verro 的记录。Jeff 承认自己是当年的学生，讲述第六或第七节课的血腥场面：他认定是 Silas 带进一个用带血尸体部件拼成的“东西”和一桶血，所有人身上都沾了血；Silas 说恨他们所有人、要杀他们，此后他与父亲 Bud 也没人再见过，据说是当天离开了小镇。Jeff 还提到 Hazel 的姨妈 Susan Shaw 当年也在场帮忙，以及多年前在图森遇到一个自称 Wilmot、酷似成年 Silas 的流浪汉，口中念着“sins of the father”。Hazel 震惊于自己对此毫无记忆。
 - **情感弧线位置**：本章从 Graham 的实验室过渡到 Jeff 家的旧事重述，是调查由物证转向人证的一章。Hazel 在播客里接近父亲的过去，情绪是好奇夹着疏离；在警长办公室她保持专业，却因 Verro 的事暗暗不安；Pearly 的直觉让她警觉；到 Jeff 家后，她先被一句“He adored you”触动，又被迫听血腥细节，最后在 Susan Shaw 的名字面前失去对自身记忆的把握。整体从平稳的查访滑向自我怀疑。
-- **线索结构**：① 播客身世线：Wilmot 出生在 Black Vulture 附近；祖父在 Wilmot 五岁时死于矿难；祖母在他十七岁时去世；邻居是标本师，他由此成为学徒。② 名单线：Calloway 已从 Minnie 处拿到六名学生名单；Thalia 仍能联系；Danielle 已不在肉铺、电话停机；Jeff 仍在修车。③ Verro 线：Calloway 查不到 Verro 在 Prescott 的记录，说他给 Virgie 的推荐人还没打电话核实；收集指纹的正是 Verro。④ Pearly 线：两天前的夜里她确信邮局后门有人；她给 Hazel 留了一个从 Missouri 寄来的箱子。⑤ 围巾线：围巾与骸骨颈上的那条完全相同，但没有可用的 DNA。⑥ Jeff 证词线：十七岁第一次打鹿；第六或第七节课，Silas 带来“东西”和一桶血；所有人都沾血，Wilmot 帮他们清洗衣物；Silas 与 Bud 当天离开小镇，Johnny Clark 此后再没见过。⑦ Susan 线：Susan Shaw 是 Hazel 母亲的姐妹，当年在课堂附近出现、帮忙善后。⑧ 图森线：一个自称 Wilmot 的流浪汉酷似成年 Silas，念叨“sins of the father”。
+- **线索结构**：① 播客身世线：Wilmot 出生在 Black Vulture 附近；祖父在 Wilmot 五岁时死于矿难；祖母在他十七岁时去世；邻居是标本师，他由此成为学徒。② 名单线：Calloway 已从 Minnie 处拿到学生名单；Thalia 仍能联系；Danielle 已不在肉铺、电话停机；Jeff 仍在修车。③ Verro 线：Calloway 查不到 Verro 在 Prescott 的记录，说他给 Virgie 的推荐人还没打电话核实；收集指纹的正是 Verro。④ Pearly 线：两天前的夜里她确信邮局后门有人；她给 Hazel 留了一个从 Missouri 寄来的箱子。⑤ 围巾线：围巾与骸骨颈上的那条完全相同，但没有可用的 DNA。⑥ Jeff 证词线：十七岁第一次打鹿；第六或第七节课，Jeff 认定 Silas 带来“东西”和一桶血；所有人都沾血，Wilmot 帮他们清洗衣物；Silas 与 Bud 据称当天离开小镇，Johnny Clark 此后再没见过。⑦ Susan 线：Susan Shaw 是 Hazel 母亲的姐妹，当年在课堂附近出现、帮忙善后。⑧ 图森线：一个自称 Wilmot 的流浪汉酷似成年 Silas，念叨“sins of the father”。
 - **人物弧线**：Hazel 这章里始终在“听”：听播客、听 Calloway、听 Pearly、听 Jeff。她对父亲的好奇和陌生感同时增长，听到 Jeff 说 Wilmot “adored you”时强忍眼泪，最后被自己记忆的空白吓住。Calloway 已拿到名单，主动带 Hazel 同行，对 Verro 起疑却又不想让她多想；他对 Jeff 既施压又留有余地。Jeff 说话直、记得细，承认自己当年害怕逃跑，也承认自己说不清 Silas 的动机。Claire 护着丈夫、引用《圣经》，对警察不信任。Pearly 凭直觉行事，谨慎而不愿多事。Chris 对 Hazel 仍有旧怨。
 - **叙事手法**：第一人称过去时。开篇用“开车回家听播客”把背景交代装进日常动作；中段在警长拖车里用白板名单和短对话推进，再插一段 Hazel 对 Chris 旧怨的回想。Pearly 在邮局门口拦车是本章唯一的街头插曲，用她的絮语制造不安。后半章几乎全在 Jeff 家里：沙发、躺椅、柠檬水、陶瓷耶稣像构成安静的室内背景，Jeff 的长段回忆从第一只鹿讲到血、桶、誓约，最后用 Susan Shaw 的名字引爆 Hazel 的记忆危机。
 
@@ -59,7 +59,7 @@ modified: "2026-12-06"
 **中文理解**：Jeff 说课上这些人是他召集来的；当年他没这样想过，但他们多多少少都是局外人。Minnie 不循常规但不吓人，而且她是唯一不来自虐待家庭的人。
 **关键词**：outsiders / unconventional / intimidating / abusive situation
 **为什么这样写**：“we were all outsiders”把上课的人连成一个群体：他们来学标本，不只是对手艺好奇，也是为了找一个不属于家的地方。Minnie 的“例外”被单独点出，既解释她为何敢说话，也为后文各人的家庭创伤做铺垫。
-**读者视角提示**：注意“except she was the only one of us who didn’t come from some sort of abusive situation”——这句话把其余五个人都放进了受虐家庭的范围。Jeff 接下来的讲述会让这一点更具体。
+**读者视角提示**：注意“except she was the only one of us who didn’t come from some sort of abusive situation”——这句话把其他人都放进了受虐家庭的范围。Jeff 接下来的讲述会让这一点更具体。
 
 > **原句 9:** "“It was only about the sixth or maybe seventh class or so. I was running late, literally running to get downtown from the bus stop in front of my house. Anyway, I missed everything that happened to lead to all the yelling that I heard when I went through the museum’s door."
 **中文理解**：Jeff 说事情大约发生在第六节或第七节课；那天他从家门口的公交站一路跑着进城，迟到了，所以没看见引发争吵的经过，只在走进博物馆大门时听见里面一片喊叫。
