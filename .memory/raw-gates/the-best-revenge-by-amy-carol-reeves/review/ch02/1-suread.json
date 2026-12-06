@@ -1,0 +1,55 @@
+{
+ "book": "the-best-revenge-by-amy-carol-reeves",
+ "chapter": "ch02",
+ "text": "notes/books/novels/the-best-revenge-by-amy-carol-reeves/text/ch02_chapter_2.txt",
+ "facts": [
+  {
+   "fact": "Han 的孪生姐妹 Natalie 发短信约她周六午饭，定在 noon 吃 street tacos；Natalie 说当天有个 crazy case 要讲，自己已把辩方打得落花流水。",
+   "anchor": "Fine. Street tacos at noon. I’ve had this crazy case today I need to tell you about. I made fucking mincemeat of the Defense.",
+   "start": 1803,
+   "end": 1928
+  },
+  {
+   "fact": "Chad Warwick（Han 的同居男友）与 Han 为他的下一本书头脑风暴；他提出把背景放回大学，构思校园连环杀手与转为调查者的文学教授之间的猫鼠游戏。",
+   "anchor": "a story about a campus serial killer and a literature professor-turned-investigator who starts putting together the clues",
+   "start": 5387,
+   "end": 5508
+  },
+  {
+   "fact": "Han 告诉 Chad 她开始写自己的书；她说只能利用午休和 Chad 睡着后的深夜来写。",
+   "anchor": "Just something I’ve been working on in my lunch breaks and late at night after you’re asleep.",
+   "start": 6977,
+   "end": 7070
+  },
+  {
+   "fact": "Han 向 Chad 介绍这本小说：它是 romance、更偏向 rom-com；她已有前三章的 rough draft，并在写详细的 synopsis；故事讲成功的 hobby farmer Delaney 与苏格兰帅哥 Harris McGallagher 打博客战。",
+   "anchor": "How I have a rough draft of the first three chapters and that I’m plotting more in a detailed synopsis. How it’s about a successful hobby farmer named Delaney",
+   "start": 7772,
+   "end": 7930
+  },
+  {
+   "fact": "Chad 问能不能看稿；Han 兴奋地打开笔记本电脑，把前三章和 working synopsis 发到他邮箱，并说暂定书名是 The Hobby Farm Wars。",
+   "anchor": "I grab my satchel excitedly, open my laptop and email him the first three chapters and working synopsis. “The tentative title is The Hobby Farm Wars.”",
+   "start": 9019,
+   "end": 9169
+  },
+  {
+   "fact": "Chad 在手机上读稿，嘴唇弯起笑，读着读着笑出声，说 This is good. Really good.",
+   "anchor": "He starts reading the book on his phone, his lips curving into a smile. At one point he chuckles. “This is good. Really good.”",
+   "start": 9174,
+   "end": 9300
+  },
+  {
+   "fact": "Chad 提议两人作为真正的 literary couple 应互相批评作品；Han 回忆起她曾温和批评 Chad 的《Elevator Musings》开篇，Chad 受伤、生闷气，此后她只给赞美或语法修改。",
+   "anchor": "He got hurt when I gently criticized the opening chapter where Floor One represents Wordsworthian childhood innocence",
+   "start": 10262,
+   "end": 10379
+  },
+  {
+   "fact": "到 10:30，Chad 说要去睡并问 Han 要不要一起；Han 说想泡茶再写一点，原文以 But McGallagher awaits 说明她留下来写。",
+   "anchor": "I should. It’s 10:30. Late for thirtysomething librarians. But McGallagher awaits.",
+   "start": 11166,
+   "end": 11248
+  }
+ ]
+}

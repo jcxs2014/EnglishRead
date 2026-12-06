@@ -35,28 +35,35 @@ modified: "2026-12-06"
 **为什么这样写**：这是全书"这个家怎么处理伤痛"的样本：父亲刚搬走，母亲不谈离婚，谈面条的挤压工艺。形容词全落在"superior"这种比较级上，好像只要还有一件事分得出高下，日子就还能过。女儿记了二十多年，记住的不是悲伤，是"她怎么能在这一天想着这个"——这个疑问就是汉娜后来处理一切感情问题的方式：不追问，先转移。
 **读者视角提示**：这顿饭之后就是"去意大利"。这家人不解决问题，他们换一个地方生活。汉娜对 Chad 的忍耐，源头在这里。
 
-> **原句 4:** "He looks like he wants to say something else. I briefly wonder if he’s going to do a: It’s either-them-or-me ultimatum. He won’t. Even if he wants to move out, he knows I’m essentially his patron."
-
-**中文理解**：他看起来还想说什么。我短暂地想，他会不会下"要么它们要么我"的最后通牒。他不会。就算他想搬走，他也知道，我基本上就是他的金主。
-**关键词**：ultimatum / move out / his patron
-**为什么这样写**：这句是全章的重心，也是整本书权力关系的说明书。她先替他把台词想好（ultimatum），再替他否定（He won’t），最后给出理由——不是爱，是钱："I’m essentially his patron"。用"patron"而不是"landlady"或"the one paying"，带一点艺术赞助人的意味，讽刺更准：她供养的不是一个男人，是一个"艺术家"。她看得这么清楚，转身还是去泡茶了。
-**读者视角提示**：这段之后她做了什么？道歉、泡茶、问要不要加 stevia。看清不等于能改，这是汉娜前半本书的处境。
-
-> **原句 5:** "Lovingly, I pick her up. Over the years, I’ve acquired a modest doll collection—all based on strong literary or historical women. Some are special-collection Barbie dolls."
-
-**中文理解**：我心疼地把她抱起来。这些年我攒了一套不大的玩偶收藏——全是以文学或历史上的强大女性为原型。有几个是特别版芭比。
-**关键词**：doll collection / strong literary or historical women / Barbie
-**为什么这样写**：玩偶是她的自我投射：她挑的不是公主，是"strong literary or historical women"；她给它们掸灰、排队，做"完美的玩偶家长"——这几乎就是她想象中当母亲的样子：先照顾好一群有名字的女儿。"Lovingly"这个副词放在动作最前面，说明这套收藏在她心里的分量，也说明被弄坏的不是玩具。
-**读者视角提示**：留意"strong"这个词：她挑玩偶的标准，就是她想成为的那种人。收藏和写作对她来说是同一件事——给女性人物一个不被嘲笑的位置。
-
-> **原句 6:** "Taylor: Do u think that Chad will teach another writing class soon? One of my friends took his class two years ago. I want to be a writer JUST LIKE HIM and I would LUV to take his class!!!"
+> **原句 4:** "Taylor: Do u think that Chad will teach another writing class soon? One of my friends took his class two years ago. I want to be a writer JUST LIKE HIM and I would LUV to take his class!!!"
 
 **中文理解**："你觉得 Chad 会不会很快再开写作课？我一个朋友两年前上过他的课。我想当一个 JUST LIKE HIM 的作家，我超想上他的课！！！"
 **关键词**：writing class / JUST LIKE HIM / LUV
 **为什么这样写**：这条消息里大写和感叹号是常态（前一条已经撒过一串表情），唯独"JUST LIKE HIM"整句大写——她的目标不是"成为作家"，是"成为像他那样的作家"。"LUV"这种拼法不是错字，是粉丝语气：她把写作当成能接近偶像的门票。
 **读者视角提示**：注意"his class"——她要的是他的课，不是写作本身。这条消息埋了一根很细的线。
 
-> **原句 7:** "She knew she wouldn’t like her rival Scottish hobby-farmer blogger, but she never expected to find him so fucking attractive. People usually aren’t more attractive than their online headshot."
+> **原句 5:** "“One of your motherfucking dolls out of the motherfucking closet!” he roars, pulling the pad off for a second, angry tears pouring from his eyes."
+
+**中文理解**：Chad 吼出来："你那些他妈的玩偶，从他那妈的衣柜里拖出来了一个！"他一把扯下额头的热敷垫，愤怒的眼泪往下掉。
+**关键词**：dolls out of the closet / roars / angry tears
+**为什么这样写**：这一吼把"怕玩偶"从怪癖变成了指控：他不说"我害怕"，他说"你的东西越界了"。注意他骂的是玩偶，发火的对象却是 Hannah；"angry tears"更暴露了失控——一个成年人被几个塑料娃娃逼到哭，这不是恐惧，是羞耻被点燃。前文他把猫锁进浴室，说明他需要一个替罪者，而猫和玩偶都不会辩解。
+**读者视角提示**：注意他始终没说"对不起"。这场冲突的结局是 Hannah 道歉、泡茶、问要不要加 stevia。
+
+> **原句 6:** "He looks like he wants to say something else. I briefly wonder if he’s going to do a: It’s either-them-or-me ultimatum. He won’t. Even if he wants to move out, he knows I’m essentially his patron."
+
+**中文理解**：他看起来还想说什么。我短暂地想，他会不会下"要么它们要么我"的最后通牒。他不会。就算他想搬走，他也知道，我基本上就是他的金主。
+**关键词**：ultimatum / move out / his patron
+**为什么这样写**：这句是全章的重心，也是整本书权力关系的说明书。她先替他把台词想好（ultimatum），再替他否定（He won’t），最后给出理由——不是爱，是钱："I’m essentially his patron"。用"patron"而不是"landlady"或"the one paying"，带一点艺术赞助人的意味，讽刺更准：她供养的不是一个男人，是一个"艺术家"。她看得这么清楚，转身还是去泡茶了。
+**读者视角提示**：这段之后她做了什么？道歉、泡茶、问要不要加 stevia。看清不等于能改，这是汉娜前半本书的处境。
+
+> **原句 7:** "Lovingly, I pick her up. Over the years, I’ve acquired a modest doll collection—all based on strong literary or historical women. Some are special-collection Barbie dolls."
+
+**中文理解**：我心疼地把她抱起来。这些年我攒了一套不大的玩偶收藏——全是以文学或历史上的强大女性为原型。有几个是特别版芭比。
+**关键词**：doll collection / strong literary or historical women / Barbie
+**为什么这样写**：玩偶是她的自我投射：她挑的不是公主，是"strong literary or historical women"；她给它们掸灰、排队，做"完美的玩偶家长"——这几乎就是她想象中当母亲的样子：先照顾好一群有名字的女儿。"Lovingly"这个副词放在动作最前面，说明这套收藏在她心里的分量，也说明被弄坏的不是玩具。
+**读者视角提示**：留意"strong"这个词：她挑玩偶的标准，就是她想成为的那种人。收藏和写作对她来说是同一件事——给女性人物一个不被嘲笑的位置。
+
+> **原句 8:** "She knew she wouldn’t like her rival Scottish hobby-farmer blogger, but she never expected to find him so fucking attractive. People usually aren’t more attractive than their online headshot."
 
 **中文理解**：她知道自己不会喜欢那个跟她打对台的苏格兰业余农场博主，却没想到他竟这么他妈的好看。人通常不会比自己的网络头像更好看。
 **关键词**：rival / so fucking attractive / online headshot

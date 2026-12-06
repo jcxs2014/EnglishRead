@@ -14,11 +14,11 @@ modified: "2026-12-06"
 
 ## 精读
 
-> **原句 1:** "I fluff my hair, freshly highlighted just for this televised interview. I’m wearing a lavender fit-and-flare dress from Anthropologie—a cool $318 before tax. After my six-figure book advance, I can afford it."
+> **原句 1:** "I fluff my hair, freshly highlighted just for this televised interview. I’m wearing a lavender fit-and-flare dress from Anthropologie—a cool $318 before tax. After my six-figure book advance, I can afford it. I smooth my skirt, glancing at the glinting engagement ring from Chad (he PROPOSED!) on my finger."
 
 **中文理解**：我把头发拨松——为了这次电视采访刚做的挑染；身上是 Anthropologie 的紫色收腰连衣裙，税前足足 318 美元。拿到六位数预付之后，我买得起。
 **关键词**：freshly highlighted / $318 / six-figure book advance
-**为什么这样写**：这段把"成功"换算成可数的东西：一次挑染、一条裙子、一个价签、一笔预付。她不说"我很有名"，说的是"我买得起"——一个长期缺钱的人对体面的想象，总是以账单为单位。318 美元精确到个位，正因为她的现实里每一笔钱都要算；也正因为这个数字太像真的，下一段被打断时读者才跟着一起醒过来。
+**为什么这样写**：这段把"成功"换算成可数的东西：一次挑染、一条裙子、一个价签、一笔预付，还有一枚"他求婚了"的戒指。她不说"我很有名"，说的是"我买得起"——一个长期缺钱的人对体面的想象，总是以账单为单位。318 美元精确到个位，正因为她的现实里每一笔钱都要算；也正因为这个数字太像真的，下一段被打断时读者才跟着一起醒过来。
 **读者视角提示**：记住这个价签。全章的幻想都带价格，而真实生活里她连剪头发的钱都省。
 
 > **原句 2:** "Alex sports marvelous blond locks, and he always looks so fresh, wonderful and upbeat. Meanwhile, I haven’t been to the salon since Chad’s MFA program tuition went up. Hence, my hair stays secured in an unflattering knot at the back of my head and doesn’t pair well with my tortoiseshell glasses."
@@ -42,19 +42,19 @@ modified: "2026-12-06"
 **为什么这样写**：本章的引爆点用最轻的口吻说出来。"readers are dumb"短得像结论，前面还垫一句"I know"——他不是在转述坏消息，是在给自己找台阶。列举类型时语速越来越快，最后在"rom-com"前卡住：那个"he grimaces"是叙述，不是台词，说明 Hannah 连他皱眉都看在眼里。读者此刻已经知道她在写什么，所以这句判决其实是冲着她来的，只是他还不知道。
 **读者视角提示**：注意她记下的是他的表情，不是他的论点。她听得比 Chad 以为的仔细得多。
 
-> **原句 5:** "Why? Anyone can write that stuff, and yes, although I’m selling my soul a bit, I’ll finally be on the Barnes and Noble bookstore shelves and have my works read. I need to evolve if I’m going to reach the masses."
-
-**中文理解**："为什么不行？那种东西谁都会写。没错，我是在卖掉一点灵魂，但至少我的书终于能上 Barnes and Noble 的书架、真的有人读。要触达大众，我就得进化。"
-**关键词**：selling my soul / Barnes and Noble / reach the masses
-**为什么这样写**：这段话的毛病不在"想被读"，而在"谁都会写"。他一边贬低通俗写作，一边承认自己要靠它上架；"selling my soul"是用自嘲换豁免——先把妥协说成牺牲，就不必承认自己是在讨好市场。最妙的是"evolve"：进化在他嘴里成了向下兼容，好像读者是需要迁就的低等物种。
-**读者视角提示**：他始终没提"想写好"，只提"被读"和"上架"。在他心里这两件事是同一件。
-
-> **原句 6:** "I bristle, thinking of my own bold, beautiful Harris McGallagher. There is nothing dumb about him. Or my future smart female readers."
+> **原句 5:** "I bristle, thinking of my own bold, beautiful Harris McGallagher. There is nothing dumb about him. Or my future smart female readers."
 
 **中文理解**：我心里一紧，想起我自己那个大胆、漂亮的 Harris McGallagher。他一点都不蠢。我未来那些聪明的女读者也不蠢。
 **关键词**：bristle / bold, beautiful Harris McGallagher / future smart female readers
 **为什么这样写**：全章最接近正面反抗的一次发生在心里，而且没有说出口。她用来形容自己笔下男人的词是"bold, beautiful"——Chad 绝不会用这两个词夸人。"Or my future smart female readers"把战场从一本书扩大到一群人：她要护的不只是稿子，还有"读言情的人不蠢"这件事。但她只是"bristle"，下一句就转成建议，把攻击性收回去。
 **读者视角提示**：注意"future"：读者还不存在，书也没写完。她的底气是赊来的，这也正是她不敢开口的原因。
+
+> **原句 6:** "Why? Anyone can write that stuff, and yes, although I’m selling my soul a bit, I’ll finally be on the Barnes and Noble bookstore shelves and have my works read. I need to evolve if I’m going to reach the masses."
+
+**中文理解**："为什么不行？那种东西谁都会写。没错，我是在卖掉一点灵魂，但至少我的书终于能上 Barnes and Noble 的书架、真的有人读。要触达大众，我就得进化。"
+**关键词**：selling my soul / Barnes and Noble / reach the masses
+**为什么这样写**：这段话的毛病不在"想被读"，而在"谁都会写"。他一边贬低通俗写作，一边承认自己要靠它上架；"selling my soul"是用自嘲换豁免——先把妥协说成牺牲，就不必承认自己是在讨好市场。最妙的是"evolve"：进化在他嘴里成了向下兼容，好像读者是需要迁就的低等物种。
+**读者视角提示**：他始终没提"想写好"，只提"被读"和"上架"。在他心里这两件事是同一件。
 
 > **原句 7:** "I take a sip of my drink to hide my smile. His pretentiousness can be crazy-cute when I’m in the right mood with a good drink in my hand."
 

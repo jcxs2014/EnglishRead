@@ -39,7 +39,7 @@ modified: "2026-12-06"
 
 **中文理解**：也许是有点恼火，我想向他证明：我在一份全职工作的边角料时间里，也能写出一本很棒的书。"是言情，更偏 rom-com 一点。"
 **关键词**：mildly annoyed / kick-ass book / rom-com
-**为什么这样写**：坦白不是被问出来的，是被激出来的——"mildly annoyed"是全章情绪的转折点。她要证明的东西很具体：不是"我能写"，而是"我在全职工作之余也能写"，等于把他前一句"图书馆工作会扼杀创造力"顶回去。"rom-com"这个词她说得很轻，却是全章最危险的两个音节：她清楚 Chad 前一天才对着这个词皱过脸。
+**为什么这样写**：坦白不是被问出来的，是被激出来的——"mildly annoyed"是全章情绪的转折点。她要证明的东西很具体：不是"我能写"，而是"我在全职工作之余也能写"。"rom-com"这个词她说得很轻，却是全章最危险的两个音节：她清楚 Chad 刚才才对着这个词皱过脸。
 **读者视角提示**：注意她的动机是"prove to him"，不是"share with him"。连坦白都带着赌气，这段关系的底色就出来了。
 
 > **原句 5:** "“Absolutely. You should keep writing it. Maybe we’ll end up as a smoking-hot literary couple, like Sylvia Plath and Ted Hughes.”"

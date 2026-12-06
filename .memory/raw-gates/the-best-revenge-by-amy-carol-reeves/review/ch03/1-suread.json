@@ -1,0 +1,55 @@
+{
+ "book": "the-best-revenge-by-amy-carol-reeves",
+ "chapter": "ch03",
+ "text": "notes/books/novels/the-best-revenge-by-amy-carol-reeves/text/ch03_chapter_3.txt",
+ "facts": [
+  {
+   "fact": "周五做 Pap smear 时，Dr. Sloane 对 Hannah 说，她昨天刚给一位 forty-five-year-old 接生，也给 twenty-five-year-olds 开过 fertility drugs。",
+   "anchor": "I just delivered a baby to a forty-five-year-old yesterday, and I’ve had to put twenty-five-year-olds on fertility drugs.",
+   "start": 2464,
+   "end": 2585
+  },
+  {
+   "fact": "Hannah 和 Natalie 在 ten 岁时，父亲为了他的 twentysomething 秘书 Kailyn 离开母亲。",
+   "anchor": "We were ten when Dad left her for his twentysomething secretary, Kailyn.",
+   "start": 3786,
+   "end": 3858
+  },
+  {
+   "fact": "Taylor 给 Hannah 发短信，说她终于被 Earnshaw U 录取了；她当时 twenty-three 岁，last year、the year before、the year before that 都没被录取。",
+   "anchor": "LOL. I was finally accepted at Earnshaw U!!!!",
+   "start": 6516,
+   "end": 6561
+  },
+  {
+   "fact": "Hannah 认定是 Kailyn 雇的 essay writing coach 帮 Taylor 写了申请作文，更可能是代写。",
+   "anchor": "Kailyn hired an essay writing coach who either helped Taylor with her application essay or (more likely) wrote it for her.",
+   "start": 6868,
+   "end": 6990
+  },
+  {
+   "fact": "Chad 把 Hannah 的猫 Emily 和 Charlotte 锁在浴室；他冲 Hannah 吼叫，说这些猫把她的娃娃从衣柜里拖了出来。",
+   "anchor": "One of your motherfucking dolls out of the motherfucking closet",
+   "start": 8301,
+   "end": 8364
+  },
+  {
+   "fact": "Hannah 向 Chad 道歉，承认这都是她的错，她没有把储物箱的盖子盖回去。",
+   "anchor": "It’s my fault. I didn’t put the lid back on. I’m sorry.",
+   "start": 8597,
+   "end": 8652
+  },
+  {
+   "fact": "Chad 要求 Hannah 给他泡 Lavender chamomile 茶，并加上 a teaspoon of stevia 和 a parsley sprig。",
+   "anchor": "Could you please add a teaspoon of stevia and a parsley sprig",
+   "start": 9372,
+   "end": 9433
+  },
+  {
+   "fact": "Chad 在 Hannah 的手写笔记旁写下 this is good! 和 bring this out more! 两条批注。",
+   "anchor": "this is good! and bring this out more!",
+   "start": 11027,
+   "end": 11065
+  }
+ ]
+}
