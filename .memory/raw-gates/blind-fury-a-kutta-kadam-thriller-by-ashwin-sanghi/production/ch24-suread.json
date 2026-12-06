@@ -1,0 +1,55 @@
+{
+ "book": "blind-fury-a-kutta-kadam-thriller-by-ashwin-sanghi",
+ "chapter": "ch24",
+ "text": "notes/books/mystery-thriller/blind-fury-a-kutta-kadam-thriller-by-ashwin-sanghi/text/ch24_chapter_24.txt",
+ "facts": [
+  {
+   "fact": "Kadam 接 Sawant 电话时鞋带只系了一半，本正要出门傍晚散步；叙述说他很少带来好消息。",
+   "anchor": "his sneaker still half-laced",
+   "start": 97,
+   "end": 125
+  },
+  {
+   "fact": "Shinde 的团队看完 Bhavnani 大楼的监控：Bhavnani 每晚有新女孩来访、每早同一教练 Bhoir 上门；遇害当天他 5 点半独自穿运动服离家。",
+   "anchor": "Bhavnani left his house alone at 5.30 a.m., wearing a tracksuit.",
+   "start": 662,
+   "end": 726
+  },
+  {
+   "fact": "监控里还有另一名男子反复出现在 Bhavnani 门口，不是 Bhoir；门卫登记的名字是 Ronnie Coleman。",
+   "anchor": "Society register says Ronnie Coleman.",
+   "start": 1084,
+   "end": 1121
+  },
+  {
+   "fact": "Kadam 一听就断言这是假名：Ronnie Coleman 是前健美冠军、被许多人视为史上最伟大，健美爱好者拿它当化名很合理。",
+   "anchor": "‘It’s a fake name. You’ll be chasing a ghost.’",
+   "start": 1228,
+   "end": 1274
+  },
+  {
+   "fact": "NCRB 总部在德里，运行备受争议、缺乏专门法律监管的 AFRS 人脸识别系统；副局长 Harsh Balakrishnan 掌管这套数据。",
+   "anchor": "Harsh Balakrishnan, deputy director of the NCRB, was the man with the key to this treasure trove.",
+   "start": 2519,
+   "end": 2616
+  },
+  {
+   "fact": "Kadam 用 Telegram 加密视频电话软磨硬泡求 Bala 帮忙，Bala 骂他情感勒索后答应五分钟回电，并要求对任何人保密。",
+   "anchor": "I’ll call you back in five minutes.",
+   "start": 3340,
+   "end": 3375
+  },
+  {
+   "fact": "Bala 查回照片中的人叫 Oswald Xavier，住 Goregaon，并与孟买大毒贩 Brijesh Kunwar 有关系。",
+   "anchor": "The guy in your photo is Oswald Xavier. Lives in Goregaon.",
+   "start": 3449,
+   "end": 3507
+  },
+  {
+   "fact": "Shinde 说 Natrajan 住处没见到此人；Jalan 大楼的监控本应在旧案卷里却不见踪影，当年负责封控现场的是 Parulkar，大楼自身系统数月前已被覆盖。",
+   "anchor": "Parulkar was the officer who secured the scene back then.",
+   "start": 4592,
+   "end": 4649
+  }
+ ]
+}
