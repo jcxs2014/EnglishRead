@@ -1,0 +1,55 @@
+{
+ "book": "blind-fury-a-kutta-kadam-thriller-by-ashwin-sanghi",
+ "chapter": "ch61",
+ "text": "notes/books/mystery-thriller/blind-fury-a-kutta-kadam-thriller-by-ashwin-sanghi/text/ch61_chapter_61.txt",
+ "facts": [
+  {
+   "fact": "Kadam 一边抱怨凶手像导游，一边穿过 Karnala 鸟类保护区走向 Sawant 与 Shinde 守着的案发现场。",
+   "anchor": "grumbled Kadam as he trudged through Karnala Bird Sanctuary towards the crime scene where Sawant and Shinde were waiting",
+   "start": 171,
+   "end": 291
+  },
+  {
+   "fact": "法医报告作案手法：疑似琥珀胆碱造成肌肉麻痹、取出眼睛、氯化钾（尚待确认）停跳心脏。",
+   "anchor": "Probably succinylcholine to cause muscle paralysis. Extraction of eyes. Potassium chloride",
+   "start": 827,
+   "end": 917
+  },
+  {
+   "fact": "死者身份是 Dippy Patel，是从他的信用卡认出来的。",
+   "anchor": "Dippy Patel. Got that from his credit card.",
+   "start": 1016,
+   "end": 1059
+  },
+  {
+   "fact": "死亡时间在早上 6 点到 9 点之间。",
+   "anchor": "Between 6 and 9 a.m.",
+   "start": 1235,
+   "end": 1255
+  },
+  {
+   "fact": "尸体附近有五种以上不同的脚印，Sawant 说这是「证据太多」的麻烦。",
+   "anchor": "More than five distinct foot patterns near the body.",
+   "start": 1625,
+   "end": 1677
+  },
+  {
+   "fact": "Kadam 排除 Tara Mishra 与 Sarla，因为两人都在医院，不可能溜出去杀人。",
+   "anchor": "We can safely rule out Tara Mishra and Sarla. Both are in hospital.",
+   "start": 1910,
+   "end": 1977
+  },
+  {
+   "fact": "Kadam 想起在 Page Three 活动上见过 Patel 的照片，地点是 Juhu 的 Constellation 108。",
+   "anchor": "Some place called Constellation 108, in Juhu.",
+   "start": 2627,
+   "end": 2672
+  },
+  {
+   "fact": "Kadam 下令调取该处的监控录像，查清为什么有人要 Dippy Patel 死。",
+   "anchor": "tell your team to get CCTV feeds from that place",
+   "start": 2827,
+   "end": 2875
+  }
+ ]
+}
