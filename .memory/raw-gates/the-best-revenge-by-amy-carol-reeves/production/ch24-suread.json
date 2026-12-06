@@ -1,0 +1,55 @@
+{
+ "book": "the-best-revenge-by-amy-carol-reeves",
+ "chapter": "ch24",
+ "text": "notes/books/novels/the-best-revenge-by-amy-carol-reeves/text/ch24_chapter_24.txt",
+ "facts": [
+  {
+   "fact": "回家看 The Scoop 直播；汉娜心里涌起骄傲——她正在“活过来”，能起身、洗头、吃蔬菜了。",
+   "anchor": "coming back to life",
+   "start": 930,
+   "end": 949
+  },
+  {
+   "fact": "Chad 在节目上自称“女性写作的拥护者”，说要多给女作家空间。",
+   "anchor": "champion women",
+   "start": 5123,
+   "end": 5137
+  },
+  {
+   "fact": "Trisha 当面读出他多年前的邮件；Chad 辩解“我那时才二十二岁”。",
+   "anchor": "twenty-two",
+   "start": 6710,
+   "end": 6720
+  },
+  {
+   "fact": "第二封邮件（五年前给 Rebecca）被读出；Trisha 指出“那才六年前”。",
+   "anchor": "only six years ago",
+   "start": 10528,
+   "end": 10546
+  },
+  {
+   "fact": "两天后参议员 Warwick 拎着水果蛋糕上门，开价三千美元让汉娜收手。",
+   "anchor": "What’s your price",
+   "start": 14855,
+   "end": 14872
+  },
+  {
+   "fact": "参议员识破汉娜撒谎：“你现在这个表情，跟我撒谎时一模一样。”",
+   "anchor": "same expression I do when I lie",
+   "start": 14559,
+   "end": 14590
+  },
+  {
+   "fact": "汉娜心想：要是 James 知道她和另外两个女人在给人“应得的报应”，他还会爱她吗？",
+   "anchor": "still love me",
+   "start": 16830,
+   "end": 16843
+  },
+  {
+   "fact": "她想“也许我该坦白”，但下一段就是“但我做不到”。",
+   "anchor": "Perhaps I should come clean",
+   "start": 17041,
+   "end": 17068
+  }
+ ]
+}
