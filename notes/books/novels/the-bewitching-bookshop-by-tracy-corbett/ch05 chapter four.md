@@ -75,17 +75,7 @@ modified: "2026-12-06"
 
 **读者视角提示**：注意「flickering movie image」——无声电影的画质是跳动的，暗示她在 Seb 眼里既迷人又不稳定。
 
-> **原句 7:** "‘Essential items I really need. I would go to the mainland to buy more, but… well, the truth is, the journey made me seasick, and I… I don’t have any money.’"
-
-**中文理解**：「一些我真正需要的必需品。我本可以去 mainland 再买，但……说实话，坐船让我晕得厉害，而且我……我没有钱。」
-
-**关键词**：Essential items / the journey made me seasick / I don’t have any money
-
-**为什么这样写**：这是 Remy 第一次主动示弱：她把「没钱」和「晕船」一起说出口，等于把自尊摊在柜台上。断句里的省略号和重复（I… I don’t）让她的窘迫可听可见。Seb 的意外也在这里——他看见这个「危险女人」低头。
-
-**读者视角提示**：注意她买的是内衣却说不出口，最后要 Theo 替她点破；这份羞耻感是后文她与 Seb 关系缓和时的重要记忆点。
-
-> **原句 8:** "And there it was. The ugly truth hidden beneath the ethereal packaging. There was no regret in her voice, no shame in her expression, and Seb felt an increasing dislike towards Remy Starling."
+> **原句 7:** "And there it was. The ugly truth hidden beneath the ethereal packaging. There was no regret in her voice, no shame in her expression, and Seb felt an increasing dislike towards Remy Starling."
 
 **中文理解**：就是这样。空灵包装底下藏着的丑陋真相。她的声音里没有悔意，表情里没有羞愧，Seb 对 Remy Starling 的厌恶又深了一层。
 
@@ -94,6 +84,16 @@ modified: "2026-12-06"
 **为什么这样写**：Seb 的偏见在这一句彻底定型：他把 Remy 承认「和外婆联系不多」听成了冷血，而不是伤口。作者用「ethereal packaging」总结他眼中的她——好看、飘渺、没有心。读者知道这句话不公平，但也能理解他为什么这么想，这正是双 POV 的张力。
 
 **读者视角提示**：记住「no regret」这个判断；后文当 Seb 知道 Remy 被母亲瞒了三年，这句话会回头打他的脸。
+
+> **原句 8:** "‘Essential items I really need. I would go to the mainland to buy more, but… well, the truth is, the journey made me seasick, and I… I don’t have any money.’"
+
+**中文理解**：「一些我真正需要的必需品。我本可以去 mainland 再买，但……说实话，坐船让我晕得厉害，而且我……我没有钱。」
+
+**关键词**：Essential items / the journey made me seasick / I don’t have any money
+
+**为什么这样写**：这是 Remy 第一次主动示弱：她把「没钱」和「晕船」一起说出口，等于把自尊摊在柜台上。断句里的省略号和重复（I… I don’t）让她的窘迫可听可见。Seb 的意外也在这里——他看见这个「危险女人」低头。
+
+**读者视角提示**：注意她买的是内衣却说不出口，最后要 Theo 替她点破；这份羞耻感是后文她与 Seb 关系缓和时的重要记忆点。
 
 > **原句 9:** "He’d been in the same school year as her younger sister, Orla, his first love. His only love, really. They’d dated from the age of fourteen until eighteen when she’d left Whisper Haven to move to Spain to live with her father after her parents’ divorce."
 

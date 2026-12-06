@@ -1,0 +1,74 @@
+{
+  "chapter": "ch05",
+  "text_file": "text/ch05_chapter_4.txt",
+  "facts": [
+    {
+      "summary": "塞布躲在店后地下室的门口，等父亲赫德森·奈特利离开书店后才敢上楼；父亲因塞莱斯特死后立遗嘱阻断了他收购书店的企图而暴怒。",
+      "anchor": "His father was furious that Celeste had posthumously blocked his efforts to acquire the bookshop",
+      "start": 593,
+      "end": 689
+    },
+    {
+      "summary": "赫德森痛骂塞莱斯特“欺骗”“欺诈”；塞布为塞莱斯特辩解后被他斥为“不支持”、叫去“长点胆子”；安布罗斯查医学百科考据这句话，反被父亲骂“蠢”，塞布要求父亲道歉，父亲才不情愿地照做。",
+      "anchor": "less so when Seb had demanded he apologise to Ambrose for calling him stupid",
+      "start": 1634,
+      "end": 1710
+    },
+    {
+      "summary": "塞布上楼与弟弟安布罗斯打招呼，问他吃过早饭没有；塞布说要去 The Bootiful Boutique 送几条项链，回来路上到贝拉店里给安布罗斯带肉桂酥皮点心。",
+      "anchor": "to drop off a couple more necklaces for them to sell",
+      "start": 3319,
+      "end": 3371
+    },
+    {
+      "summary": "在靴形建筑 The Bootiful Boutique，店主西奥·戈德克雷斯特正拿香水喷雾追着哥哥埃文德跑；塞布拿出两条镶生日石的银项链，西奥夸“真可爱”，塞布心里明白自己设计平庸、一直卖不出去。",
+      "anchor": "held up two silver necklaces, each with a small birthstone enclosed in a silver clasp",
+      "start": 9907,
+      "end": 9992
+    },
+    {
+      "summary": "雷米·斯塔林进门；西奥献宝般拿出以塞莱斯特命名的香水“Celestielle”，雷米冷淡表示自己与祖母没多少来往，塞布因此对她反感加深。",
+      "anchor": "It was inspired by your late grandmother",
+      "start": 13777,
+      "end": 13817
+    },
+    {
+      "summary": "雷米承认自己仓促离开布莱顿、落了必需品、晕船且没钱，请求赊账；西奥谎称塞莱斯特账户尚有余额、不用付钱，塞布知道塞莱斯特一向只付现金，但不拆穿。",
+      "anchor": "I was hoping to open an account with you and pay you at a later date",
+      "start": 16192,
+      "end": 16260
+    },
+    {
+      "summary": "塞布到 The Sugared Crumb 买美式咖啡和给安布罗斯的肉桂酥皮（葡萄干改提子干）；贝拉透露岛上流言说雷米炸了塞布的自行车，塞布心里一沉。",
+      "anchor": "Rumour has it she blew up your bicycle",
+      "start": 20838,
+      "end": 20876
+    },
+    {
+      "summary": "塞布走出面包店时正撞见雷米离开精品店；她绕喷泉打转、浑身发出白光，一道白光炸中喷泉，水墙砸下把他掀翻，咖啡与热巧克力全毁、雷米不见踪影；他断定“雷米·斯塔林必须走”。",
+      "anchor": "a blast of white light exploded from her and hit the water fountain",
+      "start": 22229,
+      "end": 22296
+    }
+  ],
+  "relationships": [
+    "塞布·奈特利与赫德森·奈特利：父子，关系紧张；父亲因亡妻之痛与遗嘱受挫而暴躁。",
+    "塞布与安布罗斯：兄弟，塞布保护、照顾弟弟，安布罗斯留在主屋与父亲同住。",
+    "塞布与雷米·斯塔林：初识即互相反感；塞布视她为危险、不正常的人。",
+    "塞莱斯特与雷米：祖孙，雷米自称与祖母“没多少来往”。",
+    "塞莱斯特与赫德森：赫德森想收购书店，被塞莱斯特遗嘱阻止。",
+    "西奥与埃文德·戈德克雷斯特：兄弟，共同经营 The Bootiful Boutique，年近七十仍互相打闹。",
+    "塞布与贝拉：从小一起长大的朋友；贝拉的妹妹奥拉是塞布的初恋。",
+    "塞布与奥拉：十四岁至十八岁交往，奥拉因父母离婚随父迁往西班牙而分手。"
+  ],
+  "numbers_dates": [
+    "父亲脾气变坏已持续两年，始于母亲去世。",
+    "塞布今年三十岁。",
+    "西奥与埃文德年近七十（late sixties）。",
+    "安布罗斯提到的瑞士科学家是 1940 年代的人，曾让老鼠躯干长出人耳。",
+    "塞布与奥拉从十四岁交往到十八岁。",
+    "岛上只有六栋建筑；除一辆共用高尔夫球车外禁止车辆。",
+    "本章是六月的一个晴天。",
+    "雷米被形容像 1920 年代电影影像。"
+  ]
+}
