@@ -31,14 +31,14 @@
 | ch20 | ch20 a good liar.md | 1434 | 请假/备货/串供 | 完工 | d98ea56dd |
 | ch21 | ch21 should i be scared.md | 2058 | 仓库尸体/搬进他家/该害怕吗 | 完工 | d98ea56dd |
 | ch22 | ch22 an understanding.md | 2476 | 挣脱束缚/默契/她回来 | 完工 | d98ea56dd |
-| ch23 | — | 1704 | | 待写 | |
-| ch24 | — | 2804 | | 待写 | |
-| ch25 | — | 1412 | | 待写 | |
-| ch26 | — | 2303 | | 待写 | |
-| ch27 | — | 962 | | 待写 | |
-| ch28 | — | 885 | | 待写 | |
-| ch29 | — | 1639 | | 待写 | |
-| ch30 | — | 2069 | | 待写 | |
+| ch23 | ch23 take everything.md | 1704 | 黄鸡闹剧/自购暗杀/拿走一切 | 完工 | f269a55d3 |
+| ch24 | ch24 the power she has.md | 2804 | 闯宅/审讯用刑/她带血回望 | 完工 | c7dd84f9c |
+| ch25 | ch25 her past.md | 1412 | 假身份/死者的名字/她为什么危险 | 完工 | 07291536b |
+| ch26 | ch26 head on.md | 2303 | 焚化炉间/Not when it comes to you/上门 | 完工 | 07291536b |
+| ch27 | ch27 the truth is out.md | 962 | 餐桌枪/悬赏自下/小无政府主义者 | 完工 | 213ff8054 |
+| ch28 | ch28 jasper.md | 885 | Olivia Sutton/未婚妻/套筒砸脸 | 完工 | 213ff8054 |
+| ch29 | ch29 the dining table.md | 1639 | 三人同桌/拔刀/暂时休战 | 完工 | 213ff8054 |
+| ch30 | ch30 haunted.md | 2069 | Jasper 幻影/因为我爱她/被缠住 | 完工 | 213ff8054 |
 | ch31 | — | 1626 | | 待写 | |
 | ch32 | — | 3032 | | 待写 | |
 | ch33 | — | 2220 | | 待写 | |
