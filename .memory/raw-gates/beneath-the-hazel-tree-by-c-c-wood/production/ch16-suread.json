@@ -1,0 +1,79 @@
+{
+ "book": "beneath-the-hazel-tree-by-c-c-wood",
+ "chapter": "ch16",
+ "text": "notes/books/novels/beneath-the-hazel-tree-by-c-c-wood/text/ch16_chapter_16.txt",
+ "facts": [
+  {
+   "fact": "Cael 问 Ewan 为什么十点钟要在草田里偷偷走。",
+   "anchor": "“Why, exactly, are we sneaking through the hay fields at ten o’clock?” I asked.",
+   "start": 71,
+   "end": 150
+  },
+  {
+   "fact": "Ewan 说这样走是因为不知道谁在看。",
+   "anchor": "“As I told you the first two times, we’re walking this way because you never know who may be watching.",
+   "start": 879,
+   "end": 981
+  },
+  {
+   "fact": "公爵说 Ella 昨晚离开庄园去节庆，今晚又有人看见她进城。",
+   "anchor": "“It seems Lady Ellandra left the estate for the festival last night. And she was seen heading into town tonight.",
+   "start": 3286,
+   "end": 3398
+  },
+  {
+   "fact": "王子派信使把请柬直接送到 Ella 手上，避开其他人。",
+   "anchor": "The prince sent her an invitation via courier and ensured it was delivered directly to her. No one else.",
+   "start": 3399,
+   "end": 3503
+  },
+  {
+   "fact": "公爵说王子昨夜舞会上与 Ella 跳了很久。",
+   "anchor": "“The prince spent a great deal of the ball dancing with her last night.",
+   "start": 3538,
+   "end": 3609
+  },
+  {
+   "fact": "公爵说王子今晚要向 Ella 表明意图，同时安排与邻国贵族之女的婚约。",
+   "anchor": "Tonight, it is my understanding that he intends to declare his intentions to her while arranging a betrothal with the daughter of a minor nobleman in a neighboring kingdom.",
+   "start": 3610,
+   "end": 3782
+  },
+  {
+   "fact": "Cael 血都凉了，认定王子要对 Ella 做他对 Alice 做过的事。",
+   "anchor": "The blood in my veins turned to ice. I had no doubt he intended to do to my Ella what he’d done to Alice.",
+   "start": 3786,
+   "end": 3891
+  },
+  {
+   "fact": "公爵说王子打算明晚把 Ella 带走。",
+   "anchor": "“My spy in the palace has explained that the prince intends to take your sister tomorrow night.",
+   "start": 4989,
+   "end": 5084
+  },
+  {
+   "fact": "公爵说若 Ella 不去舞会，王子有手下准备绑架她。",
+   "anchor": "If she does not arrive at the dance, he has an agent ready to stage her abduction.",
+   "start": 5141,
+   "end": 5223
+  },
+  {
+   "fact": "Ewan 说他只要公爵亲自确保 Ella 安全，不要用手下代替。",
+   "anchor": "“I have everything I need. My only requirement is that you make sure Ella remains safe. Not your men. You.",
+   "start": 5941,
+   "end": 6047
+  },
+  {
+   "fact": "Cael 承认多年没真正看见 Ella，也开始觉得没真正看见 Ewan。",
+   "anchor": "For years, I hadn’t truly seen Ella. I was beginning to think I hadn’t truly seen Ewan either.",
+   "start": 9432,
+   "end": 9526
+  },
+  {
+   "fact": "Cael 说不准今晚更需要保护的是王子还是 Ella。",
+   "anchor": "With the unfamiliar mood Ewan was in, I wasn’t sure who would need my protection from him more—the prince or Ella.",
+   "start": 10572,
+   "end": 10686
+  }
+ ]
+}
