@@ -1,0 +1,73 @@
+{
+ "book": "the-bewitching-bookshop-by-tracy-corbett",
+ "chapter": "ch09",
+ "text": "notes/books/novels/the-bewitching-bookshop-by-tracy-corbett/text/ch09_chapter_8.txt",
+ "facts": [
+  {
+   "fact": "花园派对表面普通，实际处处是魔法：占卜、改配方、召唤火、光学幻术",
+   "anchor": "under the façade of regularity was a host of abnormalities itching to be unleashed",
+   "start": 511,
+   "end": 593
+  },
+  {
+   "fact": "Seb 为派对布下保护结界，防止外人察觉魔法",
+   "anchor": "Seb’s contribution to the party was a ward spell that protected the gathering",
+   "start": 1234,
+   "end": 1311
+  },
+  {
+   "fact": "Seb 四岁生日后在一顿家庭晚餐上召唤掉落的勺子，母亲欣喜、父亲惊恐",
+   "anchor": "Seb’s own magical abilities surfaced just after his fourth birthday during a family dinner",
+   "start": 2204,
+   "end": 2294
+  },
+  {
+   "fact": "Flossie（Florence Tremain）送 Remy 一大束花，并报了花店店名",
+   "anchor": "I’m Florence Tremain, I own The Enchanted Rose",
+   "start": 3193,
+   "end": 3239
+  },
+  {
+   "fact": "Lonnie 送 Remy 手绘招牌和素描本铅笔，因为 Seb 说她喜欢画画",
+   "anchor": "There are some sketch pads and pencils in there too. Seb mentioned you liked drawing.",
+   "start": 8315,
+   "end": 8400
+  },
+  {
+   "fact": "Isla Carson 带着婴儿 Noah 请求在古董店工作，只要一周无薪试用",
+   "anchor": "Would you consider a trial period? Let me work a week with no pay",
+   "start": 15671,
+   "end": 15736
+  },
+  {
+   "fact": "Hudson 反对雇用 Isla，称单亲父母不可靠",
+   "anchor": "Single parents are not reliable employees",
+   "start": 21776,
+   "end": 21817
+  },
+  {
+   "fact": "Seb 反驳父亲对 Isla 的偏见，说母亲会震惊",
+   "anchor": "Mum would be appalled",
+   "start": 21978,
+   "end": 21999
+  },
+  {
+   "fact": "Remy 当众承认母亲是骗子、自己一辈子假装女巫",
+   "anchor": "I’ve spent my entire life pretending to be… well, for want of a better word… a witch",
+   "start": 27209,
+   "end": 27293
+  },
+  {
+   "fact": "Hudson 认出 Remy 穿的裙子是亡妻 Mhairi 的，当众质问 Seb",
+   "anchor": "That dress belonged to Mhairi",
+   "start": 28529,
+   "end": 28558
+  },
+  {
+   "fact": "章末烧烤炉爆炸",
+   "anchor": "The barbeque blew up",
+   "start": 28628,
+   "end": 28648
+  }
+ ]
+}
