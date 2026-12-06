@@ -1,0 +1,55 @@
+{
+ "book": "a-bond-for-the-breaking-by-victoria-laurie",
+ "chapter": "ch05",
+ "text": "notes/books/mystery-thriller/a-bond-for-the-breaking-by-victoria-laurie/text/ch05_chapter_5.txt",
+ "facts": [
+  {
+   "fact": "Ursula 嘴上说“还撑得住”，但脸色更白、动作更僵、声音更轻，毒素明显在扩散。",
+   "anchor": "I’m managing",
+   "start": 769,
+   "end": 781
+  },
+  {
+   "fact": "Qin Shi 几乎从不离开法器库，这次却被 Elric 放出来参加接待会。",
+   "anchor": "He’d once been kidnapped and held hostage",
+   "start": 3157,
+   "end": 3198
+  },
+  {
+   "fact": "Qin 判断 Elric 让 Dovey 当女伴，是为了让 Veda 更想得到他。",
+   "anchor": "Probably to make Veda jealous.",
+   "start": 7049,
+   "end": 7079
+  },
+  {
+   "fact": "Dovey 开始看清她与 Elric 的关系本质是控制，而非爱情。",
+   "anchor": "that it had been about control",
+   "start": 9705,
+   "end": 9735
+  },
+  {
+   "fact": "Veda 入场后 Elric 明显着迷，Dovey 感到被冷落与旧伤复发。",
+   "anchor": "The cold prickle of rejection churned in my chest.",
+   "start": 12347,
+   "end": 12397
+  },
+  {
+   "fact": "第一场 merlin 对决由 Falcon 对 Veda 的新门徒 Fitch Klingmann，三局两胜。",
+   "anchor": "the champion will be my good friend and faithful merlin, Falcon the Wise",
+   "start": 17407,
+   "end": 17479
+  },
+  {
+   "fact": "第二局 Falcon 用怀表倒回几秒，识破并反制 Fitch 的放大镜攻击。",
+   "anchor": "The pocket watch had rewound time",
+   "start": 32366,
+   "end": 32399
+  },
+  {
+   "fact": "第三局黑蛇催眠 Falcon，白蛇却盘在战利品桌上盯住 Dovey，最后朝她脸上扑来。",
+   "anchor": "the sparkling white serpent launch itself right at me",
+   "start": 40177,
+   "end": 40230
+  }
+ ]
+}
