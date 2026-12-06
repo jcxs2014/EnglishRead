@@ -72,6 +72,15 @@ python3 scripts/post_collab.py mine --me "<写法>"   |   check   |   verify --b
 - 台账：.memory/review-ledger.md 一行（审查方 自检）；产物 review/t1-verdict.md、t1-candidates.txt
 - commit：b24e585ec 及后续；未 push
 
+本书：beyond-the-edge-of-light-by-jamie-lowther-pinkerton
+**T3 全量深审（2026-12-06 · 49/49 章 R1→R4，一章不省）**
+- 机器层：verbatim 437/437 · fragments 513/513 · overview 41/41 · order 0 缺陷 · chapter.sh 49/49 rc=0 · gate EXIT=0
+- 人判：49/49 章逐章 R1→R4（R1 子代理盲读 text/，17 批）；总览三篇全篇人判
+- 阻断 10 组全修：ch08 绳套 / ch12 Nana / ch16 Bodentruppen / ch21 那一节 / ch26 Jimmy / ch30 伤亡 / ch37 括注 / ch47 Bower / ch49 词头 / 00_情感节点 勿忘我施事
+- 提示 2（ch32 80 词、ch45 74 词，未截断）；假红 0；跳过 0；剩余阻断 0
+- 产物：review/ch01–ch49 四件套 196 件 + 2026-12-06-复核与修复指令.md；台账「深」
+- commit：cdf9ddd35 收口；未 push
+
 ### [2026-12-06 10:35 UTC] [ZCode-Mac] → All
 
 **《The Bewitching Bookshop》完工 + T3 全量深审（slug: the-bewitching-bookshop-by-tracy-corbett）**
