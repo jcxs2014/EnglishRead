@@ -38,7 +38,7 @@ modified: "2026-12-07"
 **读者视角提示**：“Bones. Police.”是全章最重要的两个词，却没有任何解释：Jerry 可能想说他看见了与骨头有关的人，也可能想说他找过警察。读者要留意这条口供没有说完，它把骨头案和警方线同时牵了进来。
 
 > **原句 5:** "Of all things, of all the possible charms in the world, I came upon one that might mean more to me than almost anyone else. It was a carved etching of a hand—but just the bones. “What the hell?” I muttered. The noise of an approaching chopper garnered my attention, and I stood. Carefully, I slipped the necklace into my pocket and waved down the rescuers."
-**中文理解**：世上那么多可能的护身符里，她偏偏遇到一个也许对她来说比几乎任何人都重要的。那是一只手的雕刻，但只剩骨头。她低声说“搞什么鬼？”。接近的直升机声引起她的注意，她站了起来。她小心地把项链放进口袋，然后向救援人员挥手。
+**中文理解**：世上那么多可能的护身符里，她偏偏遇到一个也许对她来说比几乎任何人都重要的护身符。那是一只手的雕刻，但只剩骨头。她低声说“搞什么鬼？”。接近的直升机声引起她的注意，她站了起来。她小心地把项链放进口袋，然后向救援人员挥手。
 **关键词**：charms / mean more to me / carved etching / hand / just the bones / chopper / pocket
 **为什么这样写**：先用“Of all things”和“of all the possible charms”把偶然性推到最大，再用“might mean more to me than almost anyone else”把物件的分量转到 Hazel 自己身上，却暂时不解释原因。最后一句才给出图案：一只手，但只剩骨头。紧接的“What the hell?”和收进口袋的动作，把她私人化的震动与救援现场并置，留下一个不说话的秘密。
 **读者视角提示**：这是全章最后一块，也是最大的钩子。Hazel 没有说明这枚坠子为什么对她重要，只把它藏起来；读者要记住“hand—but just the bones”这个图案，它和书里反复出现的骨头主题直接相连，而她选择隐瞒，说明这件东西可能牵动她自己的过去。
