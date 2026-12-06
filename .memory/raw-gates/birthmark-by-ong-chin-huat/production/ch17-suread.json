@@ -1,0 +1,55 @@
+{
+ "book": "birthmark-by-ong-chin-huat",
+ "chapter": "ch17",
+ "text": "notes/books/novels/birthmark-by-ong-chin-huat/text/ch17_chapter_17_li_yen.txt",
+ "facts": [
+  {
+   "fact": "Two years later Kah Lai finally learns there is a name for what is happening to her.",
+   "anchor": "It was only two years later that Kah Lai finally learned that there was a name for what was happening to her.",
+   "start": 22,
+   "end": 131
+  },
+  {
+   "fact": "At seventeen Li Yen expects life to widen, but it narrows.",
+   "anchor": "Just when seventeen-year-old Li Yen thought her life might begin to widen, it narrowed instead.",
+   "start": 134,
+   "end": 229
+  },
+  {
+   "fact": "Kah Lai is finally seen at University Malaya Medical Centre after months of waiting and a long journey.",
+   "anchor": "After months of waiting, Kah Lai was finally seen at University Malaya Medical Centre.",
+   "start": 499,
+   "end": 585
+  },
+  {
+   "fact": "The slow diagnosis is Parkinson's disease.",
+   "anchor": "The diagnosis came slowly, through referrals and scans and appointments spaced too far apart. Parkinson’s disease.",
+   "start": 848,
+   "end": 962
+  },
+  {
+   "fact": "Looking back, Li Yen sees every symptom was present for two years while they wilfully ignored them.",
+   "anchor": "Looking back, Li Yen realized that every single symptom had been present, alerting them, since the beginning, over two years now, but they had chosen to wilfully ignore them until they all became too glaringly obvious to ignore.",
+   "start": 1045,
+   "end": 1273
+  },
+  {
+   "fact": "As Kah Lai worsens, Milon takes over the stall when she is absent and the household loses its order.",
+   "anchor": "Milon took over when she was absent.",
+   "start": 1357,
+   "end": 1393
+  },
+  {
+   "fact": "Ah Keong accepts the diagnosis as fate; Li Yen researches the future instead.",
+   "anchor": "He accepted the diagnosis the way he accepted most hardships—as fate.",
+   "start": 1826,
+   "end": 1895
+  },
+  {
+   "fact": "Oddly, having a name brings relief, since uncertainty was worse than the label.",
+   "anchor": "There was relief, oddly, in having a name for it. The unpredictability had been worse than the label.",
+   "start": 2170,
+   "end": 2271
+  }
+ ]
+}
