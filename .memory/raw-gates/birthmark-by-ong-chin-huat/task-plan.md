@@ -74,8 +74,8 @@
 | 64 | ch64 | Chapter 64 | Li Yen | 390 | 已写 | 15d1646d7 |
 | 65 | ch65 | Chapter 65 | Nicole | 580 | 已写 | cd55d6cb8 |
 | 66 | ch66 | Chapter 66 | Li Yen | 352 | 已写 | 939da0fef |
-| 67 | ch67 | Chapter 67 | Nicole | 601 | 已写 | |
-| 68 | ch68 | Chapter 68 | Cynthia | 840 | 待写 |  |
+| 67 | ch67 | Chapter 67 | Nicole | 601 | 已写 | e10dd208b |
+| 68 | ch68 | Chapter 68 | Cynthia | 840 | 已写 | |
 | 69 | ch69 | Chapter 69 | Li Yen | 501 | 待写 |  |
 | 70 | ch70 | Chapter 70 | Li Yen | 1131 | 待写 |  |
 | 71 | ch71 | Chapter 71 | Nicole | 575 | 待写 |  |
