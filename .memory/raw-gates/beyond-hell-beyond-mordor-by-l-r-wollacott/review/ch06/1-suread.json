@@ -1,0 +1,74 @@
+{
+  "book": "beyond-hell-beyond-mordor-by-l-r-wollacott",
+  "chapter": "ch06",
+  "text": "notes/books/novels/beyond-hell-beyond-mordor-by-l-r-wollacott/text/ch06_the_dwarves.txt",
+  "facts": [
+    {
+      "fact": "Tatrius 用「Novoroma 帝国平等公民权」的空头承诺拉拢追随 Obelix 的蛮族，图谋夺权；Spartikus 事前警告 Cappa，议会介入使计划落空。",
+      "anchor": "Tatrius was openly plotting a takeover bid using the barbarians that followed Obelix, a fool if there ever was one. Taken in by false promises of equal citizenship in the Novoroma Empire, Tatrius secured his loyalty, but it was something everyone knew would never be honoured.",
+      "start": 70,
+      "end": 346
+    },
+    {
+      "fact": "Cappa 担心带走太多人会削弱票数、让 Tatrius 宣布戒严，因此只答应带一百人去援助 Khazumar。",
+      "anchor": "Cappa was seriously concerned that if he took many men away from the plateau it would allow Tatrius enough influence to declare martial law, there being less voting power to oppose him. So, he decided he would take only a few to help Khazumar – one hundred was the agreed figure.",
+      "start": 1121,
+      "end": 1400
+    },
+    {
+      "fact": "阿伦私下向 Tatrius 承诺，很快会向矮人国王提起 Novoroma 一事，并特意不让 Khazumar 听见。",
+      "anchor": "Nevertheless, the elf decided to give Tatrius his promise that he would speak to the dwarven King very shortly on this matter, making sure Khazumar did not hear his words.",
+      "start": 1630,
+      "end": 1801
+    },
+    {
+      "fact": "Khazumar 的斥候估计登陆敌军至少五个 horde、可能超过一万五千人。",
+      "anchor": "“Scouts have estimated at least five hordes, so possibly over fifteen thousand, but that is not the greatest concern.”\n\n\n“The invasion is not your greatest concern. Explain,” Cappa said.",
+      "start": 2919,
+      "end": 3105
+    },
+    {
+      "fact": "Khazumar 判断敌军目标是攻取 King’s Fort 并毁掉 King’s Tunnel，以此打击矮人士气、引发农民恐慌。",
+      "anchor": "We struggled to even see a target, but now believe the objective is to attack the King’s Fort and destroy the King’s Tunnel. It would be a dire blow to our morale, and the farmers and villagers may panic.",
+      "start": 3320,
+      "end": 3524
+    },
+    {
+      "fact": "Cappa 以「只为友谊」为由请战，Khazumar 压下自尊，以罗马式前臂礼接受他的援助。",
+      "anchor": "Khazumar bowed then and in true Roman fashion offered his forearm, which Cappa gladly accepted.\n\n\n“Your offer of friendship is accepted, Cappa, although my pride is stung.",
+      "start": 4491,
+      "end": 4662
+    },
+    {
+      "fact": "Khazumar 说堡垒守军约五百人，近日暴雪使主路几乎无法通行，走陆路要数日、来不及。",
+      "anchor": "No one, and at the fort the garrison numbers perhaps five hundred. Our problem is the recent snowstorms that have made the main routes almost impassable to large bodies of warriors. It will take several days to reach the fort. Too long.",
+      "start": 4792,
+      "end": 5028
+    },
+    {
+      "fact": "最终方案：约七百余人滑雪（skii）翻越 Kunar Glacier 驰援，另有四千多名矮人沿谷地转海岸道路行军。",
+      "anchor": "So, there it was. A plan had evolved using the skii where a force of just over seven hundred would try to reach the fort believed to be in danger. A further four thousand plus dwarves would march back down the valley and turn along the coast road in the hope that the snow was thinner to allow faster marching.",
+      "start": 7831,
+      "end": 8141
+    }
+  ],
+  "relations": [
+    "Tatrius—Obelix：Tatrius 以平等公民权换取 Obelix 效忠，众人皆知不会兑现。",
+    "Spartikus—Cappa：Spartikus 把 Tatrius 的阴谋告知 Cappa，两人在议会联手阻止。",
+    "Cappa—Khazumar：由求援转为盟友，以「友谊」为唯一条件，行前臂礼。",
+    "Aarun—Tatrius：阿伦私下许诺向矮人国王说情，同时瞒着 Khazumar。",
+    "Aarun—Khazumar：阿伦主张滑雪、下 Kunar Glacier，Khazumar 认为耻辱且危险，勉强接受。",
+    "Cappa—Tatrius：Cappa 带一百人离开，Tatrius 留营继续推 Novoroma 法案，双方互不信任。"
+  ],
+  "numbers": [
+    "one hundred",
+    "five hordes",
+    "fifteen thousand",
+    "thirty leagues",
+    "five hundred",
+    "forty-eight hours",
+    "two hundred",
+    "seven hundred",
+    "four thousand plus"
+  ]
+}
