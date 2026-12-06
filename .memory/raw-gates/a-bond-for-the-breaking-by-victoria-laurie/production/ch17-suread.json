@@ -1,0 +1,61 @@
+{
+ "book": "a-bond-for-the-breaking-by-victoria-laurie",
+ "chapter": "ch17",
+ "text": "notes/books/mystery-thriller/a-bond-for-the-breaking-by-victoria-laurie/text/ch17_chapter_17.txt",
+ "facts": [
+  {
+   "fact": "Fitch 一见面就提到 SPL 的法师接连死亡，Dovey 假装 Jacquelyn 说局势已受控。",
+   "anchor": "Mystics from SPL appear to be dropping like flies",
+   "start": 2736,
+   "end": 2785
+  },
+  {
+   "fact": "Fitch 说比赛只是把 Veda 带来、让 Elric 开条件的借口，Veda 仍为输掉而不满。",
+   "anchor": "the match itself was only an excuse to get us here",
+   "start": 7329,
+   "end": 7379
+  },
+  {
+   "fact": "Fitch 透露 Veda 的记忆在战后被夺走，她来 Elric 宫廷是为了找回装着记忆的法器。",
+   "anchor": "Veda’s memories were taken from her when she was captured",
+   "start": 7841,
+   "end": 7898
+  },
+  {
+   "fact": "Fitch 说 Veda 造过四个 merlin，只有他还活着，另外三个都被她榨死。",
+   "anchor": "I’m the only one still alive",
+   "start": 10403,
+   "end": 10431
+  },
+  {
+   "fact": "Fitch 说 Veda 痴迷 Phoenix，逼他继续造那件害死前三任 merlin 的法器。",
+   "anchor": "She wants me to work on the trinket the other three of her merlins died while working to create",
+   "start": 10903,
+   "end": 10998
+  },
+  {
+   "fact": "Fitch 说自己不能离开也不能杀 Veda，但找到了一个漏洞。",
+   "anchor": "I may have discovered a loophole",
+   "start": 12959,
+   "end": 12991
+  },
+  {
+   "fact": "Fitch 给“Jacquelyn”的狗哨只能在紧急时用，并警告 Dovey 已等于死人。",
+   "anchor": "that’s to be used only in an emergency",
+   "start": 14554,
+   "end": 14592
+  },
+  {
+   "fact": "Dovey 认出支票上的笔迹与死者身上的纸条一致，确认 Fitch 写了所有名字。",
+   "anchor": "He was the one calling serial killers to Elric’s court",
+   "start": 19049,
+   "end": 19103
+  },
+  {
+   "fact": "章末：Fitch 刚用同一支笔签下 Veda 的名字，等于签了她的死亡令。",
+   "anchor": "he’d also just signed Veda’s",
+   "start": 19777,
+   "end": 19805
+  }
+ ]
+}
