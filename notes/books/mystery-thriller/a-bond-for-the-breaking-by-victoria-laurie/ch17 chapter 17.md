@@ -97,7 +97,7 @@ modified: "2026-12-06"
 | fledgling | 新手，羽翼未丰的 | I’d heard that some of the mystics from the Pharo’s forces had been robbed of their memories, which required a very powerful trinket and left the mystic whose memories were taken with a fraction of the power they’d held before—returning them to near fledgling mystic status. |
 | residual | 残留的 | “Still, they’ve both been alive for about the same number of centuries. I’m sure their paths have crossed before. Perhaps there’s still some residual ill will over an encounter long ago?” |
 | divulge | 泄露，透露 | Fitch leaned forward, the truth potion coursing through him and allowing him to divulge so many secrets. |
-| protégés | 门徒，被提携者 | Most newly bound mystics were slaves to their binders, or to the binding nature of the spell that they were bound with, and mystics who weren’t initially bound with a line in their binding spell to prevent them from murdering their binders attempted to murder their binders if the curse of that spell was particularly cruel. |
+| protégés | 门徒，被提携者 | Once a binder died, the binding spell attached to every mystic they’d spellbound was lifted, and their protégés were freed of the burden of that binding spell while still retaining all their mystical powers. |
 | sauntered | 悠闲地走 | “Thank you for a lovely time,” he said to me, then popped the candy into his mouth and sauntered out of the bar. |
 | spellcasting | 施咒，法术 | Three is a powerful number in spellcasting. Especially where a name is concerned. |
 
