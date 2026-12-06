@@ -105,7 +105,17 @@ modified: "2026-12-06"
 
 **读者视角提示**：注意「sacrifice」——他不是说说而已；后文他真的准备去 Tremorlan Cove 找她。
 
-> **原句 10:** "A paper aeroplane was lying on the grass, like the ones they used to make as kids. Puzzled, he twisted to see who had thrown it, but the square was empty apart from Ambrose and Isla."
+> **原句 10:** "‘Tomorrow, I’m taking the first sea taxi to Tremorlan Cove to search for her. Ambrose and Isla will look after the shop. I have no idea if I’ll find her, and I don’t know if I can change her mind about us if I do, but I have to try.’"
+
+**中文理解**：「明天，我要搭第一班海上出租车去 Tremorlan Cove 找她。Ambrose 和 Isla 会照看店里。我不知道能不能找到她，也不知道找到后能不能改变她对我们的想法，但我必须试一试。」
+
+**关键词**：Tomorrow / the first sea taxi / search for her / I have to try
+
+**为什么这样写**：这是 Seb 对父亲说的最后一句话，也是全书从「等」转向「追」的转折：他不再等 Remy 回来，而是决定自己去找。作者用三个短句把计划、安排、风险一次说清，最后落在「I have to try」——不是保证成功，只是保证行动。
+
+**读者视角提示**：注意「Ambrose and Isla will look after the shop」——他把家人安排好了才走；这份周全让下一章的出发不是逃跑，而是负责。
+
+> **原句 11:** "A paper aeroplane was lying on the grass, like the ones they used to make as kids. Puzzled, he twisted to see who had thrown it, but the square was empty apart from Ambrose and Isla."
 
 **中文理解**：草地上躺着一只纸飞机，像他们小时候折的那种。他困惑地转身看是谁扔的，可广场上除了 Ambrose 和 Isla 没有别人。
 
@@ -115,7 +125,7 @@ modified: "2026-12-06"
 
 **读者视角提示**：注意「as kids」——父亲用儿子小时候的语言递出和解；这比任何道歉都更像 Hudson。
 
-> **原句 11:** "Almost not daring to breathe, Seb picked up the folded paper and opened it. Written in Remy’s curly handwriting was an address. Seb’s heartrate increased. He looked up at his father, desperate to understand what was going on."
+> **原句 12:** "Almost not daring to breathe, Seb picked up the folded paper and opened it. Written in Remy’s curly handwriting was an address. Seb’s heartrate increased. He looked up at his father, desperate to understand what was going on."
 
 **中文理解**：Seb 几乎不敢呼吸，捡起折好的纸打开。上面用 Remy 卷曲的字迹写着一个地址。他的心怦怦直跳。他抬头看父亲，急切地想弄明白发生了什么。
 
@@ -125,7 +135,7 @@ modified: "2026-12-06"
 
 **读者视角提示**：注意「Remy’s curly handwriting」——Seb 认得她的字；这份熟悉感比地址本身更动人。
 
-> **原句 12:** "His father’s hand rested on the window handle. ‘Any hint of a curse and she’s gone, you hear me?’ The steel was back but without any real threat this time."
+> **原句 13:** "His father’s hand rested on the window handle. ‘Any hint of a curse and she’s gone, you hear me?’ The steel was back but without any real threat this time."
 
 **中文理解**：父亲的手搭在窗把手上。「只要有一丝诅咒的迹象，她就得走，听见没有？」那股强硬又回来了，但这次没有真正的威胁。
 
@@ -135,7 +145,7 @@ modified: "2026-12-06"
 
 **读者视角提示**：注意「window handle」——他随时可以关窗，但他没有；这个动作比台词更诚实。
 
-> **原句 13:** "A beat followed before a water fight broke out, something they hadn’t done since their mum had died. Ambrose wasn’t a natural at physical games and he usually needed coaxing to join in. Not today. Today, he laughed, and played, and splashed around like a kid."
+> **原句 14:** "A beat followed before a water fight broke out, something they hadn’t done since their mum had died. Ambrose wasn’t a natural at physical games and he usually needed coaxing to join in. Not today. Today, he laughed, and played, and splashed around like a kid."
 
 **中文理解**：停顿一拍后，一场水仗爆发了——这是母亲去世后他们再没做过的事。Ambrose 不擅长体力游戏，通常要人哄才肯加入。今天不用。今天他笑着、玩着、像孩子一样泼水。
 

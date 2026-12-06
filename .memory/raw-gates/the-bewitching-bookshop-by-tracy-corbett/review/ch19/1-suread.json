@@ -1,0 +1,73 @@
+{
+ "chapter": "ch19",
+ "text_file": "text/ch19_chapter_18.txt",
+ "facts": [
+  {
+   "summary": "Remy 离开 Whisper Haven 已五天；Seb 几乎不吃不睡，晚上躲在地下室照着 Remy 的设计做首饰，想借此对她死心却做不到。",
+   "anchor": "It had been five days since Remy had left Whisper Haven.",
+   "start": 52,
+   "end": 108
+  },
+  {
+   "summary": "Hudson 在镇议会表决获胜后遭 Covenment 排斥、被排除在社交活动之外，镇上人避着他；Seb 认为这是他自找的。",
+   "anchor": "His father was currently ostracised from the Covenment",
+   "start": 2486,
+   "end": 2540
+  },
+  {
+   "summary": "Theo 点破：真正的障碍是 Hudson，把 Hudson 争取过来全家就都赢；办法是让 Hudson 以为这是他自己拿的主意。",
+   "anchor": "The obstacle is Hudson. Win him over and you all win.",
+   "start": 7516,
+   "end": 7569
+  },
+  {
+   "summary": "Seb 闯进父亲办公室，一把夺走他的钢笔，指出父亲只是假装忙碌，好掩盖被人冷落的难堪。",
+   "anchor": "Seb walked over and swiped the fountain pen from his father",
+   "start": 14056,
+   "end": 14115
+  },
+  {
+   "summary": "Seb 当面对父亲说清：他不要没有 Remy 的生活，并反问若自己离开 Whisper Haven，Ambrose 还会留下吗。",
+   "anchor": "do you think Ambrose will stay here if I leave?",
+   "start": 21606,
+   "end": 21653
+  },
+  {
+   "summary": "Seb 宣布次日搭第一班海上出租船去 Tremorlan Cove 找 Remy，承认自己曾对她撒谎背叛，这次不会再犯。",
+   "anchor": "Tomorrow, I’m taking the first sea taxi to Tremorlan Cove to search for her.",
+   "start": 23103,
+   "end": 23179
+  },
+  {
+   "summary": "一架纸飞机落在草地上；Hudson 从 The Old Lantern 楼上窗口探身让他打开，纸上是 Remy 手写的地址——她把地址寄给 Hudson，好让他转寄买书店的钱。",
+   "anchor": "A paper aeroplane was lying on the grass",
+   "start": 25896,
+   "end": 25936
+  },
+  {
+   "summary": "Hudson 给出附条件的默许：只要出现一点诅咒的迹象，Remy 就得走；Seb 追问这是否算得到祝福。",
+   "anchor": "Any hint of a curse and she’s gone, you hear me?",
+   "start": 27193,
+   "end": 27241
+  }
+ ],
+ "relationships": [
+  "Seb 与 Hudson：父子；Seb 本周一直回避父亲，最终主动摊牌，以自己离开、Ambrose 一家随之离开相逼。",
+  "Seb 与 Ambrose：兄弟；Seb 不愿把弟弟带离 Whisper Haven，Theo 断言 Seb 走到哪 Ambrose 就跟到哪。",
+  "Seb 与 Remy：恋人关系；Seb 对 Theo 承认她是「my person」，决定去 Tremorlan Cove 找她。",
+  "Theo 与 Seb：The Bootiful Boutique 店主与首饰供货者，亦师亦友，替 Seb 出「让 Hudson 以为是自己的主意」的策略。",
+  "Hudson 与 Remy：敌对；Hudson 主导镇议会将她逐出，却又私下收着她的地址信。",
+  "Ambrose、Isla 与 Noah：伴侣与孩子，同住古董店，Ambrose 教 Isla 跳 quadrille。",
+  "Nigel 与 Seb：Seb 的西班牙猎犬/使魔（familiar），守在 The Whispering Oak 外思念 Remy，逼 Seb 去解决。"
+ ],
+ "numbers_dates": [
+  "五天（five days since Remy had left Whisper Haven）",
+  "Seb 三十岁（I’m thirty years old）",
+  "三周前（until three weeks ago）才懂得父母那种爱",
+  "认识 Remy 不到一个月（less than a month）",
+  "明天（Tomorrow）搭第一班 sea taxi 去 Tremorlan Cove",
+  "上周暴风雨（storms of last weekend）已过",
+  "镇议会已投票（The town council voted）",
+  "Hudson 的 five o’clock shadow"
+ ]
+}
