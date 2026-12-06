@@ -1,0 +1,55 @@
+{
+ "book": "a-bond-for-the-breaking-by-victoria-laurie",
+ "chapter": "ch06",
+ "text": "notes/books/mystery-thriller/a-bond-for-the-breaking-by-victoria-laurie/text/ch06_chapter_6.txt",
+ "facts": [
+  {
+   "fact": "白蛇扑向 Dovey 的瞬间，一道金光闪过，金色盾牌挡住了獠牙。",
+   "anchor": "In the nanosecond before the white snake could sink its fangs into me",
+   "start": 12,
+   "end": 81
+  },
+  {
+   "fact": "Elric 以为是 Dovey 激活了盾牌，把金蛋作为战利品奖给她。",
+   "anchor": "You had every right to defend yourself. Well done, my dove.",
+   "start": 4257,
+   "end": 4316
+  },
+  {
+   "fact": "Dovey 知道救自己的另有其人，怀疑是 Gib 在暗处隔空激活了盾牌。",
+   "anchor": "Elric thought I had activated the shield.",
+   "start": 4335,
+   "end": 4376
+  },
+  {
+   "fact": "Dovey 对 Qin 说 Ursula “under the weather”，立刻意识到失言，因为法师不会生病。",
+   "anchor": "Mystics don’t get sick.",
+   "start": 6733,
+   "end": 6756
+  },
+  {
+   "fact": "Qin 与 Dovey 立下束缚誓言，答应不把她说的秘密告诉 Elric。",
+   "anchor": "I, Qin Shi, swear upon my life never to divulge",
+   "start": 12052,
+   "end": 12099
+  },
+  {
+   "fact": "Gib 承认自己在约三十英尺外、用纽扣盖隐身，隔空唤醒了金蛋。",
+   "anchor": "maybe thirty feet",
+   "start": 18235,
+   "end": 18252
+  },
+  {
+   "fact": "Gib 保证不挑衅 Elric，话出口时与 Dovey 握手，无意中形成束缚承诺。",
+   "anchor": "I would never do something so dumb",
+   "start": 21044,
+   "end": 21078
+  },
+  {
+   "fact": "Gib 看出 Elric 把 Dovey 当棋子刺激他和 Veda，并劝她离开这份工作。",
+   "anchor": "he was clearly using you like a pawn on the chessboard tonight",
+   "start": 22613,
+   "end": 22675
+  }
+ ]
+}
