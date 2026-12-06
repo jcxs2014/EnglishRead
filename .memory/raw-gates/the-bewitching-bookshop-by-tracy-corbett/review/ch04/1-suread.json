@@ -1,0 +1,76 @@
+{
+  "chapter": "ch04",
+  "text_file": "text/ch04_chapter_3.txt",
+  "facts": [
+    {
+      "summary": "Remy 身无分文地从布莱顿赶来：昨夜在夜店打现金短工，今晨 4 点赶首班车去伦敦，因普利茅斯与博德明延误，下午 4 点后才到 Looe，错过末班海上出租，由渔夫用小艇送过海，途中还晕船。",
+      "anchor": "Without enough money for the train fare, she’d had to work a cash-in-hand shift at one of the shady nightclubs in Brighton last night",
+      "start": 800,
+      "end": 933
+    },
+    {
+      "summary": "外婆给她的店钥匙打不开门，她决定破门而入；Sebastian Knightley 出现后她失控，把他炸了——实际炸的是他的自行车，差点还有他的狗。",
+      "anchor": "she’d blown him up. Well, his bicycle. And nearly his dog.",
+      "start": 2845,
+      "end": 2903
+    },
+    {
+      "summary": "她在书店两层翻看书籍，儿童与成人书标题各异，但 The Storm Witch of Porthcurno 等所有书翻开都是空白页。",
+      "anchor": "Remy wiped dust away from a book called The Storm Witch of Porthcurno and opened it to find… blank pages.",
+      "start": 9250,
+      "end": 9355
+    },
+    {
+      "summary": "她上到外婆生前的住处，发现两扇门中有一扇几乎隐形：与墙同色、无外铰链、无把手，只有一个钥匙孔。",
+      "anchor": "a second door next to it, almost invisible. It was flush against the wall, stained the same colour as the walls, and with no external hinges or a handle, just a keyhole.",
+      "start": 12144,
+      "end": 12313
+    },
+    {
+      "summary": "隔壁 The Old Lantern 的老板 Hudson Knightley 上门替儿子补送信，称外婆晚年财务困难时他借出大笔钱并垫付修葺与账单，随后提出：要么还钱，要么把书店卖给他、从店价中扣除欠款后把余额付给她。",
+      "anchor": "Or… you sell me the business. We deduct the amount owing from the property value and I pay you the balance.",
+      "start": 17267,
+      "end": 17374
+    },
+    {
+      "summary": "Remy 回绝卖店，理由是外婆遗嘱规定：她必须在此居住并经营书店满两年，才被允许出售。",
+      "anchor": "It was a stipulation in my grandmother’s will. I have to live here and manage the bookshop for two years before I’m allowed to sell.",
+      "start": 17980,
+      "end": 18112
+    },
+    {
+      "summary": "Hudson 丢下“我要我的钱”离开后，又有人敲门；她受惊失控，指尖魔法火花点燃地上枯叶，小火四起，她跪着用手掌扑灭。",
+      "anchor": "Someone knocked on the door and she startled so hard, she banged her head on the wooden frame. Her control slipped and sparks of magic flew from her fingertips and ignited the dead leaves lying on the floor. Mini fires sprung up around her. She crawled around on her knees extinguishing the flames with the palms of her hands, ignoring the searing heat.",
+      "start": 20150,
+      "end": 20503
+    },
+    {
+      "summary": "她开门却不见人，门口放着一只礼篮（果蔬、甜点、奶酪、面包、自制果酱）和邻居手写的欢迎卡片，写着 Celeste 对他们很重要、他们期待见到新店主。",
+      "anchor": "Please accept this gift as a little something from your new neighbours to help you settle in. Celeste was very dear to us all.",
+      "start": 21325,
+      "end": 21451
+    }
+  ],
+  "relationships": [
+    "Remy 与 Celeste：Celeste 是 Remy 的外婆、The Whispering Oak 前店主，已去世；遗嘱要求 Remy 在此住满两年才能卖店。",
+    "Remy 与 Meadow：母女；母亲 Meadow 已迁居挪威，早年一直把 Remy 当作自己的“witchy sidekick”。",
+    "Remy 与 Sebastian Knightley：邻居/初见即冲突；她炸了他的自行车、差点伤到他的狗，他骂她“dangerous… and weird”。",
+    "Remy 与 Ambrose Knightley：Sebastian 的弟弟；Remy 认为他是绅士，会在击剑决斗中捍卫她的名誉。",
+    "Remy 与 Hudson Knightley：Sebastian 的父亲、隔壁 The Old Lantern 的老板；自称外婆的债主，上门要求还钱或收购书店。",
+    "Hudson 与 Sebastian：父子；Hudson 派儿子送信，儿子没有送到。",
+    "Remy 与岛上其他店主：尚未见面；他们送来礼篮和欢迎卡片，称 Celeste 对他们很重要。",
+    "Remy 与布莱顿的房东：昨天早上她被驱逐，随后得知外婆去世。"
+  ],
+  "numbers_dates": [
+    "4 a.m.：今晨去伦敦的首班车发车时间",
+    "after 4 p.m.：抵达 Looe 的时间（因普利茅斯、博德明延误）",
+    "yesterday morning：被驱逐并得知外婆去世",
+    "last night：在布莱顿夜店打现金短工",
+    "aged seven：她上一次到访 The Whispering Oak 的年龄",
+    "two years：遗嘱要求居住并经营书店的年限，期间不得出售",
+    "a couple of hours：她自述已在 Whisper Haven 待的时间",
+    "two weeks：做酒吧女招待的时长（因“偷水”灭火被解雇）",
+    "a whole month：做清洁工的时长（烫坏经理皮椅）",
+    "early twenties：她为摆脱母亲控制而打多份兼职的时期"
+  ]
+}
