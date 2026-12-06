@@ -1,0 +1,55 @@
+{
+ "book": "beneath-the-hazel-tree-by-c-c-wood",
+ "chapter": "ch10",
+ "text": "notes/books/novels/beneath-the-hazel-tree-by-c-c-wood/text/ch10_chapter_10.txt",
+ "facts": [
+  {
+   "fact": "凯尔向刚回家的弟弟伊万抱怨：埃拉今晚把他锁在自己房门外，他进不去。",
+   "anchor": "Ella locked me out of her room,” he grumbled.",
+   "start": 1830,
+   "end": 1875
+  },
+  {
+   "fact": "凯尔承认前一晚他和埃拉在厨房里私会（tryst），这正是埃拉今晚锁门的原因。",
+   "anchor": "We had a tryst in the kitchen last night.",
+   "start": 1981,
+   "end": 2022
+  },
+  {
+   "fact": "面对伊万的暴怒，凯尔否认自己夺走了埃拉的童贞，说只是让她体验了他取悦她的一种方式。",
+   "anchor": "I did not take her innocence.",
+   "start": 2628,
+   "end": 2657
+  },
+  {
+   "fact": "凯尔指出，过去一周埃拉自慰时想的不是他，而是另一个人（伊万）。",
+   "anchor": "And it was not me she was thinking of when she touched herself the past week.",
+   "start": 2760,
+   "end": 2837
+  },
+  {
+   "fact": "凯尔解释原因：埃拉觉得伊万离开那天给她的吻最令她受启发，所以那晚想的是伊万。",
+   "anchor": "Apparently, she found your kisses the day you left most inspiring.",
+   "start": 3746,
+   "end": 3812
+  },
+  {
+   "fact": "凯尔告诉伊万，埃拉已明确表示不会在他们兄弟之间二选一，伊万并未失去她。",
+   "anchor": "Ella has already made it clear that she will not choose between us.",
+   "start": 2228,
+   "end": 2295
+  },
+  {
+   "fact": "凯尔说当天他已向埃拉解释兄弟俩不会逼她选一个，并要求伊万别让他变成说谎的人。",
+   "anchor": "I explained that we would not ask her to pick one of us. Don’t make me a liar.",
+   "start": 4184,
+   "end": 4262
+  },
+  {
+   "fact": "凯尔最终让步，同意想办法共享埃拉，并说他们兄弟俩谁都不真正配得上她。",
+   "anchor": "No, it is better if we find a way to share her.",
+   "start": 5051,
+   "end": 5098
+  }
+ ]
+}
