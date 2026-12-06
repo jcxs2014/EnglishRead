@@ -1,0 +1,75 @@
+{
+  "book": "beyond-hell-beyond-mordor-by-l-r-wollacott",
+  "chapter": "ch17",
+  "text": "notes/books/novels/beyond-hell-beyond-mordor-by-l-r-wollacott/text/ch17_atronius.txt",
+  "facts": [
+    {
+      "fact": "一周后，新罗马官员 Atronius Marcel Julii 率一小队精灵和一队人类骑麋鹿抵达 King’s Fort 门口，Aarun 的无骑手麋鹿为全队引路。",
+      "anchor": "A week later a new Roman official from the forum turned up at the gate of the King’s Fort. Cappa recognised him instantly, Atronius Marcel Julii, known generally as Atronius.",
+      "start": 0,
+      "end": 174
+    },
+    {
+      "fact": "Tatrius 在 Cappa 离开期间图谋政变、宣布戒严失败；约五十名罗马人（多为随营人员）与约两百名 Helvetii（Obelix 的部落）离开 plateau，经一条矮人也不知的小道向西北开拔。",
+      "anchor": "Casualties had been light, and thankfully there were no fatalities, but fifty Romans, mostly camp followers, and about two hundred Helvetii, Obelix’s tribe, had left the arrival plateau and started to march northwest.",
+      "start": 1398,
+      "end": 1615
+    },
+    {
+      "fact": "Atronius 已被推选为新的 Legate，但任命须经 Cappa 接受才正式生效。",
+      "anchor": "Cappa was also advised that Atronius had been voted in as the new “Legate”, but it was only official on Cappa’s acceptance of him.",
+      "start": 1949,
+      "end": 2079
+    },
+    {
+      "fact": "Cappa 告知 Atronius：矮人王约五天后到访，本要见人类领袖（原先指 Cappa），如今由 Atronius 接手接待。",
+      "anchor": "“News arrived a few days ago. I have been reliably informed they will be here in about five days.”",
+      "start": 6442,
+      "end": 6540
+    },
+    {
+      "fact": "Flumpi 几乎堵住门口现身，把 Atronius 吓得僵住；她短暂与他结契让他听懂话，并当面说“我不喜欢矮人，宁可哥布林”。",
+      "anchor": "Flumpi moved to her pile of blankets. “If you wish,” she said to Cappa, then looking at Atronius said, “No, I do not like dwarf. I prefer goblin, orc at a pinch.”",
+      "start": 7853,
+      "end": 8015
+    },
+    {
+      "fact": "Tainu 来邀 Cappa 同游 Tunnel of Kings；Flumpi 低声警告 Atronius 别打她主意，说该怕的不是 Cappa 的怒气而是她自己的。",
+      "anchor": "“It is not his anger you need to be concerned with, Legate, it is MINE.”",
+      "start": 12455,
+      "end": 12527
+    },
+    {
+      "fact": "Tatrius 与 Obelix、二十名罗马人、一百名 Helvetii 在山另一侧跪拜 Hades，随后被改造成橙红皮肤、黑瞳、四足蹄行的 Overseer。",
+      "anchor": "At first their skin changed colour to a deep orange-red, then their pupils turned black. Their hair fell out, or more accurately evaporated, and their spines began to bend marginally so they would forever stoop.",
+      "start": 13990,
+      "end": 14201
+    },
+    {
+      "fact": "Sadzie 女王的近卫 Hintac 藏身南侧岬角林中，窥见整场变形，随后带四名同伴赶回，要把消息报给女王。",
+      "anchor": "High up on a promontory to the south of those ships, hidden in the foliage, lay Hintac, Queen Sadzie’s personal bodyguard, on a secret mission.",
+      "start": 15344,
+      "end": 15487
+    }
+  ],
+  "relations": [
+    "Atronius—Cappa：新任 Legate 与 Centurion，上下级但 Atronius 主动以朋友相待",
+    "Atronius—Julii/Gaius Julius Caesar：姓名与 Julii 家族有间接关联",
+    "Tatrius—Hades：叛逃者成为 Hades 的 Overseer 仆从",
+    "Obelix—Tatrius：Obelix 带二十名罗马人、一百名 Helvetii 仍追随 Tatrius",
+    "Hintac—Sadzie：Hintac 是 Sadzie 女王的贴身近卫，奉命跟踪叛徒",
+    "Tainu—Aarun：Aarun 的女儿（本章尚未点明，仅以 Tainu 身份出现）",
+    "Cappa—Flumpi：结契，Flumpi 可感知 Cappa 并护住 Tainu 与他的关系"
+  ],
+  "numbers": [
+    "A week later",
+    "700 BC",
+    "fifty Romans",
+    "two hundred Helvetii",
+    "five days",
+    "twenty Romans",
+    "one hundred Helvetii",
+    "four feet",
+    "a week ago"
+  ]
+}
