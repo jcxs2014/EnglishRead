@@ -1,0 +1,54 @@
+{
+  "chapter": "ch44",
+  "source": "text/ch44_chapter_43.txt",
+  "facts": [
+    {
+      "fact": "9 月 2 日周一傍晚，两人南行途中在 Ribblesdale 一间路边客栈歇脚，吃过早饭后各自上楼回房。",
+      "anchor": "THEY BROKE THE JOURNEY SOUTH AT A ROADSIDE INN IN RIBBLESDALE",
+      "start": 44,
+      "end": 105
+    },
+    {
+      "fact": "Missie 穿睡裙拖鞋，打算锁门关灯先睡，以免 Paget 重演在 Bull 发生的事；她低头道晚安侧身走过，他却没动。",
+      "anchor": "before Paget had thoughts of repeating what had occurred at the Bull",
+      "start": 473,
+      "end": 541
+    },
+    {
+      "fact": "Paget 两步跨过楼梯平台，抓住她手肘把她推进她的房间，命她坐下，又把她按坐到床上，她第一次真正感到害怕。",
+      "anchor": "Paget crossed the landing in a couple of strides and, gripping her elbow",
+      "start": 1462,
+      "end": 1534
+    },
+    {
+      "fact": "Missie 反击说没人问过她意愿：她走进 Miss Ormesby 的办公室，出来就成了 Third Officer Ormesby。",
+      "anchor": "I went into that bloody office Miss Ormesby and came out Third Officer Ormesby",
+      "start": 971,
+      "end": 1049
+    },
+    {
+      "fact": "她质问是否意味着冷血杀害俘虏，Paget 沉默后瘫坐在床边，明确承认：不否认。",
+      "anchor": "No. I don’t deny it.",
+      "start": 2732,
+      "end": 2752
+    },
+    {
+      "fact": "Paget 称没有选择，说千百万人会想求和以保住房舍妻儿，并说“目的证明手段正当”。",
+      "anchor": "the ends justify the means",
+      "start": 5208,
+      "end": 5234
+    },
+    {
+      "fact": "他临走警告说 Shingle Street 发生的一切永远不能外泄，任何人都不能知道。",
+      "anchor": "No one can ever know what happened at Shingle Street",
+      "start": 4996,
+      "end": 5048
+    },
+    {
+      "fact": "Missie 问 Durkheim 会怎样，Paget 答“没事，他不是我们要找的人”，随后开门离开。",
+      "anchor": "Nothing. He’s not our man.",
+      "start": 5520,
+      "end": 5546
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "chapter": "ch37",
+  "source": "text/ch37_chapter_36.txt",
+  "facts": [
+    {
+      "fact": "Missie 打破沉默，问 Paget 说‘只要波兰伤员’是什么意思。",
+      "anchor": "‘What did you mean by just the Polish wounded?’",
+      "start": 329,
+      "end": 376
+    },
+    {
+      "fact": "Paget 回答：波兰伤员必须分开处理。",
+      "anchor": "They need to be dealt with separately.",
+      "start": 810,
+      "end": 848
+    },
+    {
+      "fact": "三名男子走到路中间，Paget 减速停车。",
+      "anchor": "three figures stepped out into the road ahead of them.",
+      "start": 1336,
+      "end": 1390
+    },
+    {
+      "fact": "Gooch 说自己 1896 年以少年号手身份入伍。",
+      "anchor": "Joined as a boy trumpeter back in ninety-six.",
+      "start": 2563,
+      "end": 2608
+    },
+    {
+      "fact": "Gooch 说那是一架 Dornier，撞上了树梢。",
+      "anchor": "One of them Dorniers. Clipped the trees, it did.",
+      "start": 3473,
+      "end": 3521
+    },
+    {
+      "fact": "门房给 Paget 22 号房（一楼左侧），给 Missie 21 号房。",
+      "anchor": "Room twenty-two for you, sir, as requested. First floor, on the left. Twenty-one",
+      "start": 6157,
+      "end": 6237
+    },
+    {
+      "fact": "Paget 在前门电话亭打伦敦号码，对‘叔叔’说包裹已安全抵达并已送出。",
+      "anchor": "The parcel has arrived safe and sound. I’ve sent it on its way.",
+      "start": 6824,
+      "end": 6887
+    },
+    {
+      "fact": "Missie 想到只有 Conrad 见过她这样的身体，试图遮掩。",
+      "anchor": "what only Conrad had seen",
+      "start": 9097,
+      "end": 9122
+    }
+  ]
+}

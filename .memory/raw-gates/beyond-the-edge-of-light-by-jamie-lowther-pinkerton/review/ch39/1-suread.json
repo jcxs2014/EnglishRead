@@ -1,0 +1,54 @@
+{
+  "chapter": "ch39",
+  "source": "text/ch39_chapter_38.txt",
+  "facts": [
+    {
+      "fact": "Missie 明确知道自己永远属于 Conrad。",
+      "anchor": "She knew now, without any question, that she would always be his",
+      "start": 425,
+      "end": 489
+    },
+    {
+      "fact": "Paget 对 Fitzgerald 说，他把自己的房间让给了那位三级军官，因为她的房间没有浴室。",
+      "anchor": "I gave the third officer my room. It has its own bath. Hers does not.",
+      "start": 2337,
+      "end": 2406
+    },
+    {
+      "fact": "Fitzgerald 报告：重组完成，武器、尸体、装备都已处理掉。",
+      "anchor": "Re-org complete. Weapons, bodies, kit – all away.",
+      "start": 3123,
+      "end": 3172
+    },
+    {
+      "fact": "Mitchell 指挥官把 E 艇拖走，沉入深水。",
+      "anchor": "Commander Mitchell towed the E-boat off and sank her in deep water.",
+      "start": 3250,
+      "end": 3317
+    },
+    {
+      "fact": "Fitzgerald 说波兰人不高兴但已撤离，最后得由英军‘收尾’。",
+      "anchor": "Our lads had to finish things off.",
+      "start": 3641,
+      "end": 3675
+    },
+    {
+      "fact": "警犬循迹四分之一英里后，发现一具尸体。",
+      "anchor": "They followed it a quarter mile – until we found a body.",
+      "start": 3925,
+      "end": 3981
+    },
+    {
+      "fact": "尸体双臂交叉胸前、盖着芦苇，不是自己弄成这样的。",
+      "anchor": "Arms crossed on his chest, covered over with reeds. Didn’t do that himself.",
+      "start": 4219,
+      "end": 4294
+    },
+    {
+      "fact": "Paget 要 Fitzgerald 去坠机现场会合，并带上警犬。",
+      "anchor": "Meet me there, at the crash site. And bring dogs.",
+      "start": 5045,
+      "end": 5094
+    }
+  ]
+}

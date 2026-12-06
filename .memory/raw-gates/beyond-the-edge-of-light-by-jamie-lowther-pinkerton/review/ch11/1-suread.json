@@ -1,0 +1,54 @@
+{
+  "chapter": "ch11",
+  "source": "text/ch11_chapter_10.txt",
+  "facts": [
+    {
+      "fact": "Eben Emael is described as the most powerful fortress in existence, holding a garrison of thirteen hundred men who could go days without seeing the sun.",
+      "anchor": "the thirteen hundred men of the garrison could go days without seeing the sun",
+      "start": 2345,
+      "end": 2422
+    },
+    {
+      "fact": "Hitler summoned General Kurt Student the previous October and instructed him to neutralize the problem of Eben Emael.",
+      "anchor": "instructed to neutralize the problem of Eben Emael",
+      "start": 3098,
+      "end": 3148
+    },
+    {
+      "fact": "Not one of the eighty-eight men of Storm Group Granite obeyed Witzig's order to sleep; Abels and three Condor Legion veterans played poker instead.",
+      "anchor": "None of the eighty-eight men of Storm Group Granite managed to obey the order.",
+      "start": 4130,
+      "end": 4208
+    },
+    {
+      "fact": "Conrad rides with a fifty-kilogram hollow charge between his feet, a weapon released to Granite only days before they left Czechoslovakia, with one trial firing per troop against concrete.",
+      "anchor": "His mind lingered on the fifty-kilogram dome of high explosive between his feet",
+      "start": 7589,
+      "end": 7668
+    },
+    {
+      "fact": "The tug pilot radios that strong tailwinds have them early, the release point is switched from Alpha to Bravo and Wenzel leads; Bravo is ten minutes away, the target another five or six.",
+      "anchor": "Ten minutes to Bravo. Depending on tailwinds, another five or six to target.",
+      "start": 1427,
+      "end": 1503
+    },
+    {
+      "fact": "After take-off the glider's undercarriage trolley falls away and forty minutes later they enter enemy air space.",
+      "anchor": "Forty minutes later they entered enemy air space.",
+      "start": 9687,
+      "end": 9736
+    },
+    {
+      "fact": "Weber, twenty, shows a photograph of a bride he has not seen for half a year; Conrad tells him he has no one, and Weber answers that he is lucky.",
+      "anchor": "Do you have someone, Herr Leutnant?",
+      "start": 12010,
+      "end": 12045
+    },
+    {
+      "fact": "Conrad's charge on the cupola detonates, the shock wave radiating out through two and a half metres of reinforced concrete.",
+      "anchor": "radiate out through two and a half metres of reinforced concrete",
+      "start": 16705,
+      "end": 16769
+    }
+  ]
+}

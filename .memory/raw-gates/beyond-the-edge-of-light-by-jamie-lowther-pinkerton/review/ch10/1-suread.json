@@ -1,0 +1,54 @@
+{
+  "chapter": "ch10",
+  "source": "text/ch10_chapter_9.txt",
+  "facts": [
+    {
+      "fact": "Yusupov drives Conrad and Missie to the Scheherazade and parks in the taxi rank across from the club, telling them the place will also be full of racegoers from Longchamp.",
+      "anchor": "Yusupov said as he pulled into the taxi rank across from the club",
+      "start": 352,
+      "end": 417
+    },
+    {
+      "fact": "The Cossack doorman Maxim tells Yusupov the club is full: Josephine Baker is playing and Yusupov's brother has taken the evening off.",
+      "anchor": "Josephine Baker’s playing tonight, and my brother – the idle cur",
+      "start": 1333,
+      "end": 1397
+    },
+    {
+      "fact": "Biffy Dunderdale, with his wife June, insists Missie and Conrad join his table as his guests; June later says Biffy is a very junior British Embassy man, more clerk than diplomat.",
+      "anchor": "He runs the Passport Control Office.",
+      "start": 7178,
+      "end": 7214
+    },
+    {
+      "fact": "Missie tells the Dunderdales she met Conrad in Munich the previous year, travelling home from finishing school in Switzerland while he was on leave from military training.",
+      "anchor": "I was on my way home from finishing school in Switzerland",
+      "start": 4623,
+      "end": 4680
+    },
+    {
+      "fact": "June Dunderdale says Biffy speaks Russian from living in Odessa as a child and German because his mother is Austrian.",
+      "anchor": "Russian because he lived in Odessa when he was a kid.",
+      "start": 6419,
+      "end": 6472
+    },
+    {
+      "fact": "The Notre-Dame concierge unlocks a side door for them and boasts she still climbs two hundred steps to the gallery every morning.",
+      "anchor": "I can still climb two hundred steps up to the gallery every morning",
+      "start": 11720,
+      "end": 11787
+    },
+    {
+      "fact": "In the cathedral tower Conrad gives Missie a Boucheron box holding a diamond forget-me-not brooch he bought that afternoon at the Ritz.",
+      "anchor": "On its lid was a single word: Boucheron.",
+      "start": 15344,
+      "end": 15384
+    },
+    {
+      "fact": "At dawn in the hotel Conrad says they must end it; Missie takes the brooch from her lapel and places the forget-me-not in his palm, saying she must forget.",
+      "anchor": "placed the forget-me-not in his palm",
+      "start": 22227,
+      "end": 22263
+    }
+  ]
+}

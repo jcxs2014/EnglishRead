@@ -1,0 +1,54 @@
+{
+  "chapter": "ch43",
+  "source": "text/ch43_chapter_42.txt",
+  "facts": [
+    {
+      "fact": "1100 时（9 月 2 日周一），Paget 与 Missie 驱车前往目的地，Paget 看地图说还有十分钟到；距 Shingle Street 那夜仅过了约三十六小时。",
+      "anchor": "Ten minutes and we’ll be there.",
+      "start": 766,
+      "end": 797
+    },
+    {
+      "fact": "车驶入石门柱后沿混凝土道到检查站，牌子上写着 OFFICERS’ P.O.W. CAMP NO. 1, GRIZEDALE HALL，四周是高围栏与带刺铁丝网岗台。",
+      "anchor": "OFFICERS’ P.O.W. CAMP NO. 1, GRIZEDALE HALL",
+      "start": 2920,
+      "end": 2963
+    },
+    {
+      "fact": "迎接者是银发英国上校 Faulkner，系一战勋章、持手杖，直到彩窗光下 Missie 才看出他右腿是假腿。",
+      "anchor": "Faulkner’s right leg was prosthetic",
+      "start": 4739,
+      "end": 4774
+    },
+    {
+      "fact": "门房内挂着约二十件大衣（半打深蓝色，其余英军卡其色），架上一排军帽下各压着一张写有英军军衔与德国姓名的卡片。",
+      "anchor": "A score of overcoats hung on hangers from a rail",
+      "start": 3848,
+      "end": 3896
+    },
+    {
+      "fact": "Faulkner 用杖敲地说足球到了、周六比赛；Pohle 上尉笑着引用日内瓦公约称军官战俘不得被强迫劳动，战俘们哄笑。",
+      "anchor": "The football has arrived. The game is on for Saturday.",
+      "start": 6337,
+      "end": 6391
+    },
+    {
+      "fact": "Paget 对 Durkheim 中尉陈述事实：他昨夜抵达，前天 0100 至 0800 之间在东海岸上空被击落，是机组唯一幸存者、一名空勤机枪手。",
+      "anchor": "some time between 0100 and 0800 hours yesterday morning",
+      "start": 7776,
+      "end": 7831
+    },
+    {
+      "fact": "Paget 指其可能是在空袭掩护下被空投的间谍、准备落地后换装接头；Durkheim 解领口掏出身份牌并拍打飞行徽章自证。",
+      "anchor": "Durkheim unbuttoned his collar and fumbled for his identity disc",
+      "start": 9330,
+      "end": 9394
+    },
+    {
+      "fact": "Durkheim 自报为 Staffel 3、Erprobungsgruppe 210 的 Leutnant，说自己飞的是单座战斗机 Me 109，不是 Dornier 的机枪手也不是间谍。",
+      "anchor": "I am Leutnant Durkheim of Staffel 3, Erprobungsgruppe 210",
+      "start": 9492,
+      "end": 9549
+    }
+  ]
+}

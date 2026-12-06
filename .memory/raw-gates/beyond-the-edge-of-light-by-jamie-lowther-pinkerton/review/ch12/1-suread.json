@@ -1,0 +1,54 @@
+{
+  "chapter": "ch12",
+  "source": "text/ch12_chapter_11.txt",
+  "facts": [
+    {
+      "fact": "Missie arrives alone on a blacked-out station platform at night and finds the RTO hut only by the letters stencilled above its door.",
+      "anchor": "The letters R.T.O. were stencilled in white paint above the door.",
+      "start": 1458,
+      "end": 1523
+    },
+    {
+      "fact": "A sergeant, not an officer, signs her in and orders her to report to Major Anderson at the Main House at 0800 the next morning, with a billet at 27 Shenley Road and a 0730 pick-up at the Old Swan.",
+      "anchor": "report to Major Anderson at the Main House at 0800 hours",
+      "start": 3740,
+      "end": 3796
+    },
+    {
+      "fact": "Landlady Mrs Jennings lays down house rules at 27 Shenley Road: no smoking, drinking, pets, music or men.",
+      "anchor": "No smoking, no drinking, no pets, no music, no men.",
+      "start": 5237,
+      "end": 5288
+    },
+    {
+      "fact": "Evie, the girl in the next room, says she came from the Foreign Office on temporary attachment and warns Missie not to ask what Bletchley Park does.",
+      "anchor": "Foreign Office. There’s a crowd of us here on temporary attachment.",
+      "start": 9437,
+      "end": 9504
+    },
+    {
+      "fact": "Nana Schmidt, warned by Missie's father that as a German national she would be interned, chooses to return to her sister in Königsberg, with passage secured aboard an American freighter from the Pool of London.",
+      "anchor": "passage was secured aboard an American freighter offering a fee-paying cabin",
+      "start": 14125,
+      "end": 14201
+    },
+    {
+      "fact": "Because all Missie's letters to Conrad since Paris had gone unanswered, she gives Nana a sealed envelope to hand to him or his parents in Germany.",
+      "anchor": "As all Missie’s letters to Conrad since Paris had gone unanswered",
+      "start": 14449,
+      "end": 14514
+    },
+    {
+      "fact": "Missie answers an Evening Standard advertisement and works for the Refugee Children's Movement at Bloomsbury House, which had evacuated almost nine thousand children from the Reich.",
+      "anchor": "almost nine thousand had been evacuated from the Reich",
+      "start": 16098,
+      "end": 16152
+    },
+    {
+      "fact": "In spring Missie telephones the London number Biffy gave her, is tested at King Charles Street, and two months later is told to take the seven p.m. train from Euston with a sealed envelope, a second-class ticket and luggage for a long stay.",
+      "anchor": "take the seven p.m. train from Euston that same evening",
+      "start": 21092,
+      "end": 21147
+    }
+  ]
+}

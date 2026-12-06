@@ -1,0 +1,36 @@
+{
+  "chapter": "ch49",
+  "source": "text/ch49_epilogue.txt",
+  "facts": [
+    {
+      "fact": "2019年的尾声场景中，Charlie 坐在地上/椅旁，脚边是空的档案夹，膝上放着一叠纸，身边沙发上还散着其他纸张。",
+      "anchor": "CHARLIE SITS WITH THE EMPTY FILE at his feet, a stack of papers on his knees",
+      "start": 43,
+      "end": 119
+    },
+    {
+      "fact": "他盯着那个他自以为认识的女人的侧脸：她双眼闭着，下巴垂到胸口，呼吸平稳，显然已经睡着。",
+      "anchor": "Her eyes are closed, her chin has dropped to her chest",
+      "start": 220,
+      "end": 274
+    },
+    {
+      "fact": "过去几小时里，她曾从椅子上费力起身，把那张磨损的照片斜靠到花瓶上，夹在他祖父的照片和他们全家度假的合影之间。",
+      "anchor": "prop the worn photograph against the vase",
+      "start": 378,
+      "end": 419
+    },
+    {
+      "fact": "日记引文记载：这些步枪发下来不久、尚未受训时，东萨福克海岸宣布红色警报，他们在一道长砖墙后挖壕据守，面对奥尔德堡沼泽。",
+      "anchor": "a red alert was declared along the East Suffolk coast",
+      "start": 827,
+      "end": 880
+    },
+    {
+      "fact": "该引文出自 1940 年 9 月 1 日十八岁的 Ronald Ashford 的日记，他服役于东萨福克奥尔德堡排的地方防卫志愿队（LDV）。",
+      "anchor": "diary of eighteen-year-old Ronald Ashford, serving with the Local Defence",
+      "start": 1256,
+      "end": 1329
+    }
+  ]
+}
