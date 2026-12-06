@@ -85,7 +85,7 @@ modified: "2026-12-06"
 | impugned | 被质疑、被损害（名誉） | It brought honour – as they were always quick to point out lest honour be impugned – but little wealth. |
 | obtrusion | 突兀伸出的东西、碍眼之物 | After three centuries of neglect the manor house itself had become subsumed back into the landscape, an ivy-covered obtrusion crowned with the nests of storks, flanked by stands of dark poplar and approached along a ragged avenue of weary limes. |
 | subsumed | 被吞并、消融于 | After three centuries of neglect the manor house itself had become subsumed back into the landscape, an ivy-covered obtrusion crowned with the nests of storks, flanked by stands of dark poplar and approached along a ragged avenue of weary limes. |
-| scythed | 大幅删削（如用镰刀割） | Once she had scythed it back, the result was as close as he would come to capturing what needed to be said. |
+| scythed | 大幅删削（如用镰刀割） | Once he had scythed it back, the result was as close as he would come to capturing what needed to be said. |
 | gorget | （军服的）颈甲、领章 | Removing his gauntlets, he straightened the steel feldgendarmerie gorget at his neck. |
 
 ### ⭐⭐ 进阶
