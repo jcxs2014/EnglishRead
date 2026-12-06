@@ -39,7 +39,7 @@ modified: "2026-12-06"
 
 **中文理解**：「你那时候那么小、那么甜。我太想爱你了，想到害怕。我满脑子都是：如果像失去我的 Theresa 那样失去你，会是什么感觉。我做不到。我没法再经历一次那种痛。」
 **关键词**：wanted to love you / frightened me / lose you / couldn’t go through that pain
-**为什么这样写**：这段话把「冷」的因果倒过来说：不是不爱，是爱得太想，所以怕。三个 "I couldn't" 的变体（couldn't do it / couldn't go through）把拒绝写成能力问题——她不是不愿，是做不到。"the way I'd lost my Theresa" 第一次说出女儿的名字，一个名字让那个死婴从背景变成一个人。
+**为什么这样写**：这段话把「冷」的因果倒过来说：不是不爱，是爱得太想，所以怕。两个 "I couldn't"（couldn't do it / couldn't go through）把拒绝写成能力问题——她不是不愿，是做不到。"the way I'd lost my Theresa" 第一次说出女儿的名字，一个名字让那个死婴从背景变成一个人。
 **读者视角提示**：注意这段话仍然是以「我」为中心的：她想的是自己的痛，不是 Ella 的孤独。这不是控诉，是作者留下的诚实——她的苦衷是真的，她造成的伤害也是真的，两者不能互相抵消。
 
 > **原句 5:** "“I know that it’s too late, but I want you to know that I have loved you, even if I haven’t loved you as well as you deserved. And that I’m so grateful that you have helped take care of me even though I haven’t deserved it.”"

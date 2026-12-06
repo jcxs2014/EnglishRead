@@ -25,7 +25,7 @@ modified: "2026-12-06"
 
 **中文理解**：看来王子花在格斗训练上的时间，远不如花在折磨年轻女人上的时间多。
 **关键词**：fight training / a lot less time / torture of young women
-**为什么这样写**：这是 Ewan 全章唯一一句嘲讽，而且用的是一种冷到发干的比较级：不是骂他残忍，是说他「专业不对口」。这句话的狠在于它把虐待当成一项他更擅长的技能来统计——读者会笑一下，然后立刻不舒服，因为笑的对象是一个刚被绑在床上的女孩。
+**为什么这样写**：这是 Ewan 全章最冷的一句嘲讽，而且用的是一种冷到发干的比较级：不是骂他残忍，是说他「专业不对口」。这句话的狠在于它把虐待当成一项他更擅长的技能来统计——读者会笑一下，然后立刻不舒服，因为笑的对象是一个刚被绑在床上的女孩。
 **读者视角提示**：注意这句嘲讽是 Ewan 的自我保护：他用玩笑把愤怒压住，否则他会失控。前面写过他「不能留太多痕迹」，这句玩笑和那条纪律是同一件事。
 
 > **原句 3:** "“You’re going to feel the effects of the poison soon. Though your death won’t be pleasant, I regret that it won’t be as prolonged and painful as what you deserve."

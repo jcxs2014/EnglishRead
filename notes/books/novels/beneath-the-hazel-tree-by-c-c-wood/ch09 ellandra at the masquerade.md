@@ -33,7 +33,7 @@ modified: "2026-12-06"
 **中文理解**：我少女时代常这样溜出去，发现虽然不难，棚架在手下却会不祥地晃动。我默默向神祈祷，希望它能撑住我的体重，撑过节庆接下来的三个夜晚。
 **关键词**：sneak out / trellis shifted ominously / prayed / three nights
 **为什么这样写**："as an adolescent" 一句把她的乖巧履历戳破了：她不是第一次偷跑，这套路线是旧的。"shifted ominously" 是整段唯一的危险信号，而且危险来自木头，不是人——她怕的是摔下去，不是被抓。祈祷「撑三个夜晚」也说明她打算连去三晚，这个决定做得比读者以为的更早。
-**读者视角提示**：记住「三个夜晚」。她为三晚都做了准备：三件礼服、三次爬窗、三次回来。这份周密后面会跟她的运气形成对照。
+**读者视角提示**：记住「三个夜晚」。她为连着三晚都做了准备：三件礼服，和一条要反复使用的出逃路线。这份周密后面会跟她的运气形成对照。
 
 > **原句 4:** "Even if he doesn’t wish to marry me, I would love to see him up close. I’ve heard that he is extremely handsome. And that his eyes are as cold and blue as the winter sea."
 
