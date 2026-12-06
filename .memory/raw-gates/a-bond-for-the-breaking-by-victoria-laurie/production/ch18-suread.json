@@ -1,0 +1,67 @@
+{
+ "book": "a-bond-for-the-breaking-by-victoria-laurie",
+ "chapter": "ch18",
+ "text": "notes/books/mystery-thriller/a-bond-for-the-breaking-by-victoria-laurie/text/ch18_chapter_18.txt",
+ "facts": [
+  {
+   "fact": "Dovey 向 Gib 解释 protégé 与 mentee 的传统区别：前者是被绑定的 unbound，后者是受训者。",
+   "anchor": "a protégé is reserved for an unbound you’ve spellbound",
+   "start": 987,
+   "end": 1041
+  },
+  {
+   "fact": "Dovey 提议找到并销毁装着 Veda 记忆的法器，以消除 Falcon 的威胁。",
+   "anchor": "We need to find the trinket that holds Veda’s memories",
+   "start": 2037,
+   "end": 2091
+  },
+  {
+   "fact": "Finn 揭示 Veda 的记忆法器不在 Elric 的金库，而在 Petra 手里。",
+   "anchor": "Because that trinket currently belongs to Petra.",
+   "start": 3283,
+   "end": 3331
+  },
+  {
+   "fact": "Dovey 推断 Petra 想用 Veda 的记忆换 Falcon，所以 Falcon 才要杀 Veda。",
+   "anchor": "She wants to trade Veda’s memory trinket for the Falcon!",
+   "start": 5254,
+   "end": 5310
+  },
+  {
+   "fact": "Finn 纠正 Ursula：Adolpho 只是 Falcon 的导师，真正 binding 他的人是 Veda。",
+   "anchor": "his mentee was the Falcon",
+   "start": 7070,
+   "end": 7095
+  },
+  {
+   "fact": "Finn 说 Veda 若恢复记忆，会用 Falcon 的 binding spell 和新地位摧毁他。",
+   "anchor": "she’ll use her new position within the Court of Dobromila-Ostergaard",
+   "start": 8131,
+   "end": 8199
+  },
+  {
+   "fact": "Dovey 设计了一场在 Petra 与 Elric 共有的乡村俱乐部举行的第二场 merlin 对决。",
+   "anchor": "The plan I laid out for the five of us was complicated.",
+   "start": 13378,
+   "end": 13433
+  },
+  {
+   "fact": "Bits 反复瞬移回 Ursula 腿上为她治病，最后累得昏睡。",
+   "anchor": "Bits teleported himself back into Ursula’s lap",
+   "start": 17751,
+   "end": 17797
+  },
+  {
+   "fact": "Dovey 用狮头徽章变成 Petra，连 Finn 都几乎分不出真假。",
+   "anchor": "now I was a close enough replica of her",
+   "start": 22521,
+   "end": 22560
+  },
+  {
+   "fact": "Dovey 以 Petra 的身份命令 Finn 说出全部阴谋，利用他的誓言 loophole。",
+   "anchor": "tell me, Petra Dobromila-Ostergaard, all about this plot",
+   "start": 22701,
+   "end": 22757
+  }
+ ]
+}
