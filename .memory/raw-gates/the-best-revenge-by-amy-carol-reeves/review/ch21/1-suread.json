@@ -1,0 +1,55 @@
+{
+ "book": "the-best-revenge-by-amy-carol-reeves",
+ "chapter": "ch21",
+ "text": "notes/books/novels/the-best-revenge-by-amy-carol-reeves/text/ch21_chapter_21.txt",
+ "facts": [
+  {
+   "fact": "James 在次日早晨的工作会议上告诉 Hannah 和 Alex：Chad 当众放屁，社交媒体已经炸开。",
+   "anchor": "The guy broke wind in front of everyone. Social media has been exploding.",
+   "start": 554,
+   "end": 627
+  },
+  {
+   "fact": "Hannah 提议主动联系她的前男友 Chad，因为他春天会来 Indianapolis 担任 Earnshaw 的教职。",
+   "anchor": "He’ll be in Indianapolis some in the spring for the Earnshaw teaching position. I think we should reach out to him,",
+   "start": 1017,
+   "end": 1132
+  },
+  {
+   "fact": "James 谨慎地答应由他去联系 Warwick 的公关。",
+   "anchor": "Well, I guess I’ll reach out to Warwick’s publicist,” James says cautiously.",
+   "start": 1815,
+   "end": 1891
+  },
+  {
+   "fact": "Alex 问 Hannah 前一晚是怎么做到的；Hannah 回答：Rebecca 的研究助理把乳制品放进了 Chad 的咖啡。",
+   "anchor": "Rebecca’s research assistant put dairy in his coffee.",
+   "start": 2154,
+   "end": 2207
+  },
+  {
+   "fact": "Alex 警告 Hannah：如果她不对 James 说实话，事情会以和 James 的糟糕结局收场。",
+   "anchor": "this is going to end badly with James if you aren’t fucking honest",
+   "start": 2507,
+   "end": 2573
+  },
+  {
+   "fact": "在 mid-December 补过的感恩节晚餐上，Hannah 的妹妹 Natalie 举杯对 Mom 说，她感谢 Mom 从未对她们说过谎，一次也没有。",
+   "anchor": "I’m thankful that you’ve never told a lie to us, ever. Not once,",
+   "start": 5154,
+   "end": 5218
+  },
+  {
+   "fact": "Natalie 问 Mom 能否让 Hannah 和她一起去听 Mom 的会议；Mom 笑着拒绝，说术语太多，而且只有持证治疗师才被允许参加。",
+   "anchor": "And only licensed therapists are permitted to attend.",
+   "start": 6037,
+   "end": 6090
+  },
+  {
+   "fact": "Hannah 在心里追问：Mom 多年来一直告诉她们她要去参加一个并不存在的会议。",
+   "anchor": "why Mom has been telling us for years that she’s going to a conference that doesn’t exist",
+   "start": 6313,
+   "end": 6402
+  }
+ ]
+}

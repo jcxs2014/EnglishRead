@@ -1,0 +1,55 @@
+{
+ "book": "the-best-revenge-by-amy-carol-reeves",
+ "chapter": "ch20",
+ "text": "notes/books/novels/the-best-revenge-by-amy-carol-reeves/text/ch20_chapter_20.txt",
+ "facts": [
+  {
+   "fact": "Rebecca 在 Comeuppance Crew 群聊中提议，由她安排人在下周 Chad 于 Earnshaw 的 Keynote Address 前把少量牛奶掺进 Chad 的咖啡。",
+   "anchor": "Rebecca: Hey Comeuppance Crew! How about me arranging to have a little milk slipped into Chad’s coffee before his Keynote Address at Earnshaw next week",
+   "start": 40,
+   "end": 191
+  },
+  {
+   "fact": "叙述者 Me 问 Rebecca 她的实习生何时给 Chad 那杯掺了乳糖的咖啡；Rebecca 答 Forty-five minutes ago.。",
+   "anchor": "Forty-five minutes ago.",
+   "start": 876,
+   "end": 942
+  },
+  {
+   "fact": "Chad 在演讲中称，他的书《The Hobby Farm Wars》的灵感来自他前往苏格兰高地的旅行。",
+   "anchor": "My book, The Hobby Farm Wars, was inspired during my trips to the Scottish Highlands.",
+   "start": 1798,
+   "end": 1884
+  },
+  {
+   "fact": "Chad 在演讲中称 Everly Bunton 是 the love of my life，并朝第一排的她示意。",
+   "anchor": "Then more inspiration came when I met the love of my life, Everly Bunton.",
+   "start": 2352,
+   "end": 2425
+  },
+  {
+   "fact": "Chad 在演讲中放了一个响亮且持续很久的屁，脸涨红，观众中传出尴尬的笑声。",
+   "anchor": "And then it happens: Chad releases a loud and sustained fart.",
+   "start": 3122,
+   "end": 3183
+  },
+  {
+   "fact": "Chad 发短信给妹妹 Rebecca，指责她那 tart little research assistant 给了他咖啡，并说 YOU put her up to this；还说爸爸认为她一向像妈妈，爱报复、嫉妒更成功的人。",
+   "anchor": "Chad: Your tart little research assistant gave me that coffee. YOU put her up to this.",
+   "start": 5138,
+   "end": 5224
+  },
+  {
+   "fact": "Chad 发布办公室声明，称自己 lactose intolerant，演讲前被给了含普通牛奶的咖啡（尽管他要求 nondairy milk），并希望这次尴尬能提高人们对食物过敏或不耐受的认识。",
+   "anchor": "The truth is I’m lactose intolerant, and if I ingest dairy, I experience flatulence.",
+   "start": 8209,
+   "end": 8293
+  },
+  {
+   "fact": "Rebecca 在群聊中说期待两周后的 The Scoop 采访，并问派对是否照旧。",
+   "anchor": "Rebecca: Looking forward to The Scoop interview in two weeks! Party still?",
+   "start": 8864,
+   "end": 8938
+  }
+ ]
+}
