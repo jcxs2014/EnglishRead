@@ -1,0 +1,69 @@
+{
+  "book": "beyond-hell-beyond-mordor-by-l-r-wollacott",
+  "chapter": "ch18",
+  "text": "notes/books/novels/beyond-hell-beyond-mordor-by-l-r-wollacott/text/ch18_the_king_of_dwarmania.txt",
+  "facts": [
+    {
+      "fact": "Khazumar 以堡内最高军官身份，指导 Atronius 如何觐见 Dwarmania 国王及全部王室礼仪。",
+      "anchor": "Khazumar, as the official senior officer at the fort, began to advise him as to how to approach the King and all the royal protocols.",
+      "start": 242,
+      "end": 375
+    },
+    {
+      "fact": "Atronius 带来详述军团战术的卷轴，交付 Khazumar 并建议按此训练矮人，以换取补给、稳固人类在 Dwarmania 的存在。",
+      "anchor": "He had also brought, initially for Khazumar, scrolls describing the legion’s tactics in detail, and advising on best procedures for training the dwarves.",
+      "start": 1292,
+      "end": 1445
+    },
+    {
+      "fact": "Tainu 把自己备用的精灵卫队制服交给 Cappa，让他穿着站在 Atronius 身旁以示精灵的效忠；她说话时失口称 Aarun 为 father。",
+      "anchor": "“I am one of the smallest in our guard, and I was chosen to donate my spare uniform so it would be adjusted for you, Cappa.",
+      "start": 3415,
+      "end": 3538
+    },
+    {
+      "fact": "Cappa 追问“father”所指，Flumpi 直接点破：Tainu 就是 Aarun 的女儿。",
+      "anchor": "Flumpi growled. “Yes, yes, Tainu is Aarun’s daughter, could you not smell their similarities?”",
+      "start": 5246,
+      "end": 5340
+    },
+    {
+      "fact": "Cappa 坚持要让 Flumpi 一同进主堡，争执五分钟后 Khazumar 到场，守卫放行；Dwarmania 国王 Kollo III 正好召 Atronius 上前。",
+      "anchor": "They reached the entrance to the keep in good time, but Cappa refused to go forwards unless Flumpi was allowed in with him on his assurances.",
+      "start": 5934,
+      "end": 6075
+    },
+    {
+      "fact": "Igluk 五小时前被召到 Mort-Orcis 与 Hadea 所称的 Pit 边缘，Hades 始终一言不发；他把败因推给哥布林和抗命的 Orka 指挥官。",
+      "anchor": "Nevertheless, he had been summoned five hours earlier, and true to form Hades never said a word.",
+      "start": 7080,
+      "end": 7176
+    },
+    {
+      "fact": "Hades 宣称并无失败：他真正要的是北方奴隶王国的国王，计划正顺利推进，败仗反而把一名傻瓜推上敌军高位。",
+      "anchor": "“I wanted their King of the slave’s kingdom in the north. My plans are working well.",
+      "start": 10686,
+      "end": 10770
+    },
+    {
+      "fact": "Hades 命 Igluk 走到 Pit 边缘，黑暗主动吞没他；众人只听到惨叫，从此再没人见过这位 orc-mage。",
+      "anchor": "Hade’s laughter seemed at odds to the hysterical screaming of Igluk. One second, he was there, then he was gone.",
+      "start": 13369,
+      "end": 13481
+    }
+  ],
+  "relations": [
+    "Tainu—Aarun：父女，Tainu 失口称 father 后由 Flumpi 证实",
+    "Cappa—Flumpi：结契伙伴，Cappa 坚持带她进堡",
+    "Atronius—Khazumar：Atronius 向 Khazumar 学习矮人王室礼仪",
+    "Atronius—Cappa：Legate 与 Centurion，Cappa 穿精灵卫队制服陪同",
+    "Kollo III—Dwarmania：Kollo III 是 Dwarmania 国王",
+    "Igluk—Hades：orc-mage 是 Hades 的仆从，被其审问并吞入 Pit"
+  ],
+  "numbers": [
+    "A few days later",
+    "five minutes",
+    "five hours",
+    "Kollo III"
+  ]
+}
