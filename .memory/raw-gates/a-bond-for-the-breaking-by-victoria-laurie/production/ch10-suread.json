@@ -1,0 +1,55 @@
+{
+ "book": "a-bond-for-the-breaking-by-victoria-laurie",
+ "chapter": "ch10",
+ "text": "notes/books/mystery-thriller/a-bond-for-the-breaking-by-victoria-laurie/text/ch10_chapter_10.txt",
+ "facts": [
+  {
+   "fact": "Dovey 不知道 Bits 的治愈力从何而来；Gib 猜测 Bits 可能瞬移到了 Phoenix 所在之处。",
+   "anchor": "If it wasn’t the Falcon, then I don’t know who it could’ve been",
+   "start": 345,
+   "end": 408
+  },
+  {
+   "fact": "Dovey 说 Elric 若拥有 Phoenix 早就统治世界了，他几百年来一直在派人寻找。",
+   "anchor": "he’s been actively seeking its whereabouts for centuries",
+   "start": 1169,
+   "end": 1225
+  },
+  {
+   "fact": "Dovey 认为 Elric 故意制造她仍是“最爱”的假象，让 Veda 嫉妒并更想加入宫廷。",
+   "anchor": "He certainly seems intent on creating that illusion.",
+   "start": 2028,
+   "end": 2080
+  },
+  {
+   "fact": "Veda 是稀有的 merlin 制造者，能让被绑定者直接成为 merlin。",
+   "anchor": "She’s a merlin maker, Gib.",
+   "start": 3096,
+   "end": 3122
+  },
+  {
+   "fact": "Phillipa 的住处是一栋整洁的英式小屋，屋内毫无打斗痕迹，说明她没在家遇害。",
+   "anchor": "The third one on the left",
+   "start": 4660,
+   "end": 4685
+  },
+  {
+   "fact": "在树林里发现 Phillipa 的珊瑚色羊绒披肩与被刀划破的衬衫，确认这里就是杀害现场。",
+   "anchor": "a coral-colored cashmere pashmina",
+   "start": 13848,
+   "end": 13881
+  },
+  {
+   "fact": "Dovey 禁止 Gib 叫 CSI，因为 Phillipa 必须永远做无名尸，否则会危及法师秘密与 Gib 自己。",
+   "anchor": "Phillipa needs to remain a Jane Doe",
+   "start": 14477,
+   "end": 14512
+  },
+  {
+   "fact": "Gib 接到电话：模仿 Black Dahlia 的杀手又作案了。",
+   "anchor": "The Black Dahlia copycat has struck again.",
+   "start": 16954,
+   "end": 16996
+  }
+ ]
+}
