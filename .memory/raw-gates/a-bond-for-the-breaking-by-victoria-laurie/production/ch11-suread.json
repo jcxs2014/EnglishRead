@@ -1,0 +1,55 @@
+{
+ "book": "a-bond-for-the-breaking-by-victoria-laurie",
+ "chapter": "ch11",
+ "text": "notes/books/mystery-thriller/a-bond-for-the-breaking-by-victoria-laurie/text/ch11_chapter_11.txt",
+ "facts": [
+  {
+   "fact": "排水塘现场有三具尸体：Hannah、Jim Steel，以及另一名连环杀手。",
+   "anchor": "I was shocked that there were three bodies lying there",
+   "start": 1671,
+   "end": 1725
+  },
+  {
+   "fact": "技术员发现两组指纹分别对应 Patricia Akers 案与 Baltimore Bandit 案，现场有两名连环杀手。",
+   "anchor": "two sets of prints that match crime scenes for two separate serial killers",
+   "start": 5068,
+   "end": 5142
+  },
+  {
+   "fact": "Steel 的尸体发黄，Dovey 判断他可能肝衰竭，因此不是法师。",
+   "anchor": "his complexion appeared yellowed",
+   "start": 6886,
+   "end": 6918
+  },
+  {
+   "fact": "Atticus 命令 Gib 把 Dovey 赶出案件，必要时以妨碍调查逮捕她。",
+   "anchor": "get rid of the P.I.",
+   "start": 7999,
+   "end": 8018
+  },
+  {
+   "fact": "Hannah 车库上的公寓门被踹开，屋内有打斗与血迹。",
+   "anchor": "her door had been kicked in",
+   "start": 12973,
+   "end": 13000
+  },
+  {
+   "fact": "Myrtle 是 Hannah 的 binder，把从人口贩卖中救出的她当女儿养大。",
+   "anchor": "She was like my daughter.",
+   "start": 20336,
+   "end": 20361
+  },
+  {
+   "fact": "Myrtle 认为 unbound 进不了 SPL，真正的主使可能是法师。",
+   "anchor": "Perhaps your unbound was sent by a mystic",
+   "start": 25855,
+   "end": 25896
+  },
+  {
+   "fact": "章末把调查方向翻回“法师内部谋杀”，与 Phillipa 案的纸条线索合流。",
+   "anchor": "the real murderer was a mystic after all",
+   "start": 25918,
+   "end": 25958
+  }
+ ]
+}
