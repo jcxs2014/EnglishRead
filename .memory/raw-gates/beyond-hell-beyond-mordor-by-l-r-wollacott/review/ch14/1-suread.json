@@ -1,0 +1,73 @@
+{
+  "book": "beyond-hell-beyond-mordor-by-l-r-wollacott",
+  "chapter": "ch14",
+  "text": "notes/books/novels/beyond-hell-beyond-mordor-by-l-r-wollacott/text/ch14_the_horde.txt",
+  "facts": [
+    {
+      "fact": "兽人猛攻之下，斯巴达库斯的部下只能用弓支援，卡帕必须按兵不动，眼看矮人苦战、许多人倒下。",
+      "anchor": "men could contribute with the bow, but he had to stand fast and watch the brave dwarves battle the enemy, many falling.",
+      "start": 128,
+      "end": 247
+    },
+    {
+      "fact": "卡帕命波尔塔用标枪打击过桥兽人的侧翼，以制造混乱、削弱其冲锋。",
+      "anchor": "Use the javelins to hit those heathens on the flanks as they move across the bridge. The more chaos we cause, the less effective their charge will be. Move!",
+      "start": 654,
+      "end": 810
+    },
+    {
+      "fact": "卡帕起身刺杀那些跃过盾墙、避开竖立长矛的兽人。",
+      "anchor": "With the last words, Cappa rose and despatched several orcs that had leapt over the shield wall, avoiding the raised pikes.",
+      "start": 997,
+      "end": 1120
+    },
+    {
+      "fact": "阿拉伦下令盾墙退向两翼，命卡帕卸除全部遮蔽、当即向对方发出挑战。",
+      "anchor": "Now, Cappa. Now is your time. Shield wall will retire, split to either flank. Cappa, remove all coverings. Now offer your challenge",
+      "start": 2707,
+      "end": 2838
+    },
+    {
+      "fact": "伊格鲁克大笑后问对方该怎么称呼，怀疑他是精灵与矮人的混血。",
+      "anchor": "What should I call you? You are not a dwarf, nor an elf. You are a half-breed of elf and dwarf?",
+      "start": 5123,
+      "end": 5218
+    },
+    {
+      "fact": "卡帕的白色头盔与盔甲由矮人铁匠不到两天前打造，此刻已被兽人血染出黑斑。",
+      "anchor": "Cappa looked resplendent in his white helmet and armour that had been created by dwarven blacksmiths barely two days earlier.",
+      "start": 5222,
+      "end": 5347
+    },
+    {
+      "fact": "伊格鲁克高喊杀光所有人，宣称人类只是神话、在场只有一个人类。",
+      "anchor": "Kill them all! Humans are a myth and there is only one of them! Kill them all! Elf, dwarf, hund and HUMAN!",
+      "start": 7424,
+      "end": 7530
+    },
+    {
+      "fact": "卡帕回头要找波尔塔，发现他已带着四名惯常随从先行出发，去查明后方开来的纵队。",
+      "anchor": "Cappa turned to look at Porta, only to see that he was already a distance away with his four usual accomplices in all his tasks, good or bad.",
+      "start": 8582,
+      "end": 8723
+    }
+  ],
+  "relations": [
+    "卡帕—哈德良：卡帕下令，哈德良领三十人充当矮人的支援并贴身随他冲杀",
+    "卡帕—波尔塔：卡帕命波尔塔以标枪打侧翼，后又派他去查明后方纵队",
+    "卡帕—阿拉伦：阿拉伦在左高地指挥，命卡帕卸除伪装、发出挑战",
+    "卡帕—伊格鲁克：两人在桥头当面对峙；卡帕宣告人类到来，伊格鲁克先大笑后失色",
+    "奥尔卡—伊格鲁克：奥尔卡只向哈迪斯负责，公然嘲弄法师，法师反觉其难制"
+  ],
+  "numbers": [
+    "thirty of our people",
+    "five javelins",
+    "barely two days earlier",
+    "one hundred to investigate the howling",
+    "four hundred Orka",
+    "two thousand",
+    "five hundred trolls",
+    "twice the size of a normal orc",
+    "tens of thousands of years earlier"
+  ]
+}
