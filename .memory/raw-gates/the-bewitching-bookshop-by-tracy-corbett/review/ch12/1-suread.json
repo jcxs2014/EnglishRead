@@ -1,0 +1,73 @@
+{
+  "chapter": "ch12",
+  "text_file": "text/ch12_chapter_11.txt",
+  "facts": [
+    {
+      "summary": "Remy 反复翻遍祖母的咒语书，只找到一处与修复/复原有关的记载，旁边有红色墨水反复划线的旁注写明「仅限非生命物体」，因此她断定这不是安全的治疗练习。",
+      "anchor": "there was a scribbled side note that read non-living objects only",
+      "start": 232,
+      "end": 297
+    },
+    {
+      "summary": "Remy 先让魔法把冷掉的洗澡水加热成功，得意之下又要求加泡泡，结果水像失控的水壶般沸腾，整间浴室被巨大肥皂泡填满，她只好逐个戳破并开窗排出泡沫。",
+      "anchor": "the entire bathroom was filled with giant soapy suds",
+      "start": 1202,
+      "end": 1254
+    },
+    {
+      "summary": "Remy 用「repair and restore」咒语修补撕破的黑裙，裙子完好如初却变成粉红色；她再伸手触碰，裙子转为茄紫色，虽不是黑色但比粉色好得多，她不敢再冒险。",
+      "anchor": "the garment turned an aubergine colour",
+      "start": 4083,
+      "end": 4121
+    },
+    {
+      "summary": "Remy 盯着 Hudson 寄来的信，信上整齐打印着威胁采取法律行动的字句、期限与后果，她对着信质问 Hudson 为何如此不讲理，随后把信揉皱塞进放着母亲烟斗的床头柜抽屉。",
+      "anchor": "stared at the neatly typed words threatening court action",
+      "start": 7421,
+      "end": 7478
+    },
+    {
+      "summary": "Bella 带着第二篮食物来访，解释岛上商户轮流每周去大陆采购，本周轮到她、下周轮到 Theo，并让 Remy 在周三晚上前把订单交给 Theo。",
+      "anchor": "let him have your order by Wednesday evening",
+      "start": 10158,
+      "end": 10202
+    },
+    {
+      "summary": "Bella 透露 Celeste 曾向 Hudson 借钱，镇上其他人也凑了钱，只有 Hudson 要求偿还；Celeste 晚年生病、花钱请护工，并「希望 Remy 会出现接手经营书店」，Remy 听后极度自责。",
+      "anchor": "I think she hoped you might show up and take over running the bookshop.",
+      "start": 13960,
+      "end": 14031
+    },
+    {
+      "summary": "Bella 把刷卡设备与 Remy 的银行账户关联并当场测试，交易完成后 Remy 账户里只有五便士；Remy 决定第二天重新开张书店。",
+      "anchor": "You now have the heady sum of five pence in your bank account.",
+      "start": 19545,
+      "end": 19607
+    },
+    {
+      "summary": "Bella 承认自己先前给 Seb 发过消息，Remy 打开门口包裹，里面有 Seb 的手写便条（称众人凑了现金、祝重新开张顺利）和一只银耳环，耳环纹样与她背上的纹身完全一致，随后耳环开始发光。",
+      "anchor": "It was an exact replica of the tattoo on her back.",
+      "start": 21743,
+      "end": 21793
+    }
+  ],
+  "relationships": [
+    "Remy 是 Celeste 的孙女，继承了 Celeste 在 Whisper Haven 的书店；她此前从不知道祖母生病。",
+    "Sebastian（Seb）是 Hudson Knightley 的儿子；Hudson 的妻子 Mhairi 已去世，Bella 说 Hudson 自丧妻后失去同理心。",
+    "Bella 的姐姐曾与 Seb 是童年恋人（childhood sweethearts），多年前姐姐搬走时两人已分手。",
+    "Bella 经营面包店，是岛上轮流代购的一员；下周轮值者是 Theo，Bella 当晚要招待 Theo 与 Evander 吃惠灵顿牛排。",
+    "Hudson 借钱给 Celeste，并以法律行动威胁 Remy；镇上其他商户也凑钱帮过 Celeste，但不要求偿还。",
+    "Remy 的母亲一直劝阻她来 Whisper Haven，并隐瞒 Celeste 的病情；Remy 提到母亲时差点说漏自己的秘密。",
+    "Flossie 在派对上送花，Lonnie 送招牌与速写本；Nigel 是陪在 Remy 身边的狗。",
+    "Remy 对 Seb 有明显好感（反复画他的眼睛与耳垂），但嘴上否认在寻找爱情。"
+  ],
+  "numbers_dates": [
+    "距离 Hudson 被砸伤事件已四天；她说自己整整四天没有发生爆炸。",
+    "时间线：周日睡了一整天；周一早上发现锅炉关闭、洗澡水变冷，并在门口发现邻居们送的礼物；随后两天修复书籍；周三让魔法做晚饭，盘子碎裂；现在是周四。",
+    "她在周四修复黑裙，并计划周五重新开张书店。",
+    "Bella 本周负责代购，Theo 下周负责；Remy 须在周三晚上前把订单交给 Theo。",
+    "Bella 测试刷卡后，Remy 账户余额为五便士（five pence）。",
+    "Celeste 经营书店数十年（decades），最后两三年因病无法工作并花钱请护工。",
+    "Remy 的地理课内容是「如何用二十英镑从 Bath 到 Glasgow」；她说自己从未拥有过自己的床。"
+  ]
+}

@@ -75,7 +75,17 @@ modified: "2026-12-06"
 
 **读者视角提示**：记住「earlobe」；本章后段 Bella 会看到这张画，这个细节会被当众点破。
 
-> **原句 7:** "‘You didn’t put in a food order so I figured you didn’t know about our system.’ Bella carried the hamper over to the sales counter. ‘Travelling to the mainland is a pain, so we take turns to do a weekly shop. It was my turn this week so I picked you up a few bits.’"
+> **原句 7:** "Resisting the urge to tear it into shreds, she picked it up and stared at the neatly typed words threatening court action. The letter quoted deadlines and listed repercussions that shoved a very large spanner into any hope of retaining ownership of the bookshop long-term."
+
+**中文理解**：她忍住把它撕成碎片的冲动，捡起来盯着那些威胁起诉的印刷字句。信里列着截止日期和后果，把她长期保住书店的任何希望都塞进了一根巨大的扳手。
+
+**关键词**：Resisting the urge to tear it / threatening court action / deadlines and listed repercussions / retaining ownership
+
+**为什么这样写**：这一块把外部的倒计时重新拉回桌面：Remy 可以练习魔法、可以和 Bella 说笑，但 Hudson 的信一直在那里。作者用「a very large spanner」这个机械比喻，让法律威胁显得又冷又具体；也解释了她为什么把信藏进放母亲烟斗的抽屉——两种「遗产」被关在一起。
+
+**读者视角提示**：注意她把信和母亲的烟斗放在同一个抽屉：一个是母亲留下的骗术道具，一个是 Hudson 留下的法律威胁；她还没准备好处理其中任何一个。
+
+> **原句 8:** "‘You didn’t put in a food order so I figured you didn’t know about our system.’ Bella carried the hamper over to the sales counter. ‘Travelling to the mainland is a pain, so we take turns to do a weekly shop. It was my turn this week so I picked you up a few bits.’"
 
 **中文理解**：「你没下食品订单，我猜你不知道我们的系统。」Bella 把食物篮搬到收银台，「去 mainland 很麻烦，所以我们轮流每周采购。这周轮到我，就顺手给你带了些东西。」
 
@@ -85,7 +95,7 @@ modified: "2026-12-06"
 
 **读者视角提示**：注意「system」这个词——岛上的互助是有组织的；后文「全镇都借过钱」的真相会从这里长出来。
 
-> **原句 8:** "‘We all know about that.’ Bella got up from the bench seat, seemingly annoyed. ‘And I can tell you it’s a contentious point.’ ‘Why?’ ‘Because we all chipped in,’ she said with a shrug. ‘But Hudson’s the only one expecting the money back. It’s bad form.’"
+> **原句 9:** "‘We all know about that.’ Bella got up from the bench seat, seemingly annoyed. ‘And I can tell you it’s a contentious point.’ ‘Why?’ ‘Because we all chipped in,’ she said with a shrug. ‘But Hudson’s the only one expecting the money back. It’s bad form.’"
 
 **中文理解**：「我们都知道那件事。」Bella 从长椅上站起来，似乎有点恼火，「我可以告诉你，这是个有争议的话题。」「为什么？」「因为我们都出了钱，」她耸耸肩，「但只有 Hudson 指望把钱要回去。这很不地道。」
 
@@ -95,7 +105,7 @@ modified: "2026-12-06"
 
 **读者视角提示**：注意「we all chipped in」——这句话把「债务」变成「共同投资」；后文 Remy 开店，就是替所有人把这份投资赚回来。
 
-> **原句 9:** "Bella looked uncomfortable. ‘I think she hoped you might show up and take over running the bookshop.’ Remy hadn’t thought it was possible to feel any worse about her grandmother’s situation but she was wrong."
+> **原句 10:** "Bella looked uncomfortable. ‘I think she hoped you might show up and take over running the bookshop.’ Remy hadn’t thought it was possible to feel any worse about her grandmother’s situation but she was wrong."
 
 **中文理解**：Bella 看上去有些不自在。「我想她一直希望你会出现，接手经营这家书店。」Remy 原以为自己对外婆的处境已经不能再难受了，但她错了。
 
@@ -105,7 +115,7 @@ modified: "2026-12-06"
 
 **读者视角提示**：注意「show up」这个动词——Celeste 等的不是能力，是人；这和后文 Remy 决定开店形成呼应。
 
-> **原句 10:** "‘She mentioned that.’ Bella radiated genuine empathy which only made Remy feel more guilty. ‘She was never angry about it, just sad. I think she wanted a relationship with you before it was too late but she never blamed you.’"
+> **原句 11:** "‘She mentioned that.’ Bella radiated genuine empathy which only made Remy feel more guilty. ‘She was never angry about it, just sad. I think she wanted a relationship with you before it was too late but she never blamed you.’"
 
 **中文理解**：「她提过。」Bella 散发出的真诚共情只让 Remy 更愧疚。「她从不为此生气，只是难过。我想她希望在还来得及之前和你建立关系，但她从没怪过你。」
 
@@ -115,7 +125,7 @@ modified: "2026-12-06"
 
 **读者视角提示**：注意「before it was too late」——Celeste 已经来不及了；这句话会变成 Remy 留下来的情感动力。
 
-> **原句 11:** "Inside the box was a solitary earring. Remy lifted it to the light to see better. It was silver, with a swirl of delicate lines, interspersed with small stars. It was an exact replica of the tattoo on her back."
+> **原句 12:** "Inside the box was a solitary earring. Remy lifted it to the light to see better. It was silver, with a swirl of delicate lines, interspersed with small stars. It was an exact replica of the tattoo on her back."
 
 **中文理解**：盒子里只有一只耳环。Remy 把它举到光下细看：银色，细细的线条盘旋，点缀着小星星。它和她背上的纹身一模一样。
 
@@ -125,13 +135,13 @@ modified: "2026-12-06"
 
 **读者视角提示**：注意「solitary earring」——只有一只；后文可能会揭示另一只的去向，或它为什么成单。
 
-> **原句 12:** "Remy touched the earring and tiny sparks of light burst from the stars. And then the earring began to glow."
+> **原句 13:** "Remy touched the earring and tiny sparks of light burst from the stars. And then the earring began to glow."
 
 **中文理解**：Remy 碰了碰耳环，星星里迸出细小的光点。然后耳环开始发光。
 
 **关键词**：tiny sparks of light / burst from the stars / began to glow
 
-**为什么这样写**：章末用两个短句把「定情信物」变成「魔法物品」：它不只属于她，还回应她。作者不解释原因，只让光发生——读者的好奇和 Remy 的心跳一起悬在半空。这个结尾也为下一章留下一个明确的钩子：耳环是什么？
+**为什么这样写**：章末用两个短句把「定情信物」变成「魔法物品」：它不只属于她，还回应她。作者不解释原因，只让光发生——读者的好奇和 Remy 的心跳一起悬在半空。这个结尾也为后文留下一个明确的钩子：耳环是什么？
 
 **读者视角提示**：注意发光发生在她「触碰」之后——和空白书需要她念书名一样，魔法似乎认她的主动；这条规则会越来越重要。
 
