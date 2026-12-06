@@ -49,11 +49,11 @@ modified: "2026-12-06"
 
 **中文理解**：「我没有出生证明，也没有任何正式身份证明。我只有那张照片。我知道我母亲叫 Wilma Carson，以前住在 Tremorlan Cove 附近，这就是我全部的信息。」
 
-**关键词**：no birth certificate / that photo / Wilma Carson / Tremorlan Cove
+**关键词**：don’t have a birth certificate / that photo / Wilma Carson / Tremorlan Cove
 
 **为什么这样写**：这段话把一个成年人的「无身份」写得具体：没有出生证明、没有 ID，只有一张照片和一个名字。作者用清单式的短句让读者感到她的匮乏，也为后文「寻亲」线埋下明确的线索——Wilma Carson 与 Tremorlan Cove。
 
-**读者视角提示**：记住「Wilma Carson」和「Tremorlan Cove」；这两个信息后文一定会被用上。
+**读者视角提示**：记住「Wilma Carson」和「Tremorlan Cove」；这两个信息后文可能会被用上。
 
 > **原句 5:** "‘Wait while I head outside; the reception might be better… What? No, that’s not what I said. I don’t want to stop court action; I said the exact opposite.’"
 
