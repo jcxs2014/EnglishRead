@@ -41,8 +41,8 @@
 | 31 | ch31 | Chapter 31 | Nicole | 805 | 已写 | ac4bfef60 |
 | 32 | ch32 | Chapter 32 | Li Yen | 1037 | 已写 | 5793563f5 |
 | 33 | ch33 | Chapter 33 | Nicole | 666 | 已写 | 0c8fa3b4e |
-| 34 | ch34 | Chapter 34 | Nicole | 1100 | 已写 | |
-| 35 | ch35 | Chapter 35 | Li Yen | 881 | 待写 |  |
+| 34 | ch34 | Chapter 34 | Nicole | 1100 | 已写 | a2c15575f |
+| 35 | ch35 | Chapter 35 | Li Yen | 881 | 已写 | |
 | 36 | ch36 | Chapter 36 | Nicole | 497 | 待写 |  |
 | 37 | ch37 | Chapter 37 | Li Yen | 807 | 待写 |  |
 | 38 | ch38 | Chapter 38 | Nicole | 638 | 待写 |  |
