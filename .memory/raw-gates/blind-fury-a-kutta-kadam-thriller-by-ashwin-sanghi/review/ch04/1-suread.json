@@ -1,0 +1,111 @@
+{
+  "chapter": "ch04",
+  "facts": [
+    {
+      "fact": "次日，Kadam 与 Ketul 走进警察局长 Rane 的办公室，在 Rane 对面的椅子上坐下。",
+      "anchor": "stepping into the commissioner’s office the next day",
+      "start": 77,
+      "end": 129
+    },
+    {
+      "fact": "会议室里，Shinde 把 ACP Ulhas Sawant 介绍给 Kadam 和 Ketul。",
+      "anchor": "Meet ACP Ulhas Sawant.",
+      "start": 2039,
+      "end": 2061
+    },
+    {
+      "fact": "Sawant 做案情简报：两名死者 Kailash Jalan 与 Harry Bhavnani 的双眼都被挖掉。",
+      "anchor": "Both men had their eyes removed.",
+      "start": 4484,
+      "end": 4516
+    },
+    {
+      "fact": "Kadam 追问两起尸检是否都由 Shirodkar 完成，Sawant 确认后，Kadam 决定先去找法医。",
+      "anchor": "Were both post-mortems done by Shirodkar?",
+      "start": 5229,
+      "end": 5270
+    },
+    {
+      "fact": "Rane 私下问起 Ketul，Kadam 说 Nirmal 在那天终于向她表白，一小时后他就死了。",
+      "anchor": "He finally did—on that day. An hour later, he was dead.",
+      "start": 6472,
+      "end": 6527
+    },
+    {
+      "fact": "Kadam 讲述 Ketul 在他心梗那夜呼救、找邻居 Dr Desai，并在术后照顾他，从而走出抑郁。",
+      "anchor": "she rushed out of her room, took one look at me, then ran to get our neighbour, Dr Desai",
+      "start": 7648,
+      "end": 7736
+    },
+    {
+      "fact": "临别时，Rane 从抽屉拿出两张顾问证件交给 Kadam 和 Ketul，欢迎两人加入并说要抓住凶手。",
+      "anchor": "pulled out two consultant ID cards for Kadam and Ketul",
+      "start": 8348,
+      "end": 8402
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Sawant 是 Kadam 在警官学院授课时带过的学员。",
+      "anchor": "You gave a lecture at the academy.",
+      "start": 2214,
+      "end": 2248
+    },
+    {
+      "description": "被杀的技术员 Nirmal 与 Ketul 不只是朋友。",
+      "anchor": "I heard that techie boy who got killed and she were more than friends.",
+      "start": 6233,
+      "end": 6303
+    },
+    {
+      "description": "Nirmal 暗恋 Ketul 很久，却一直没敢表白。",
+      "anchor": "He’d loved her for a long time, but never mustered up the courage to tell her.",
+      "start": 6393,
+      "end": 6471
+    },
+    {
+      "description": "Kadam 心梗手术后，Ketul 几乎成了他的护士。",
+      "anchor": "she pretty much became my nurse.",
+      "start": 7885,
+      "end": 7917
+    }
+  ],
+  "numbers": [
+    {
+      "value": "死者 Kailash Jalan 五十二岁",
+      "anchor": "Kailash Jalan, fifty-two",
+      "start": 3449,
+      "end": 3473
+    },
+    {
+      "value": "两起谋杀相隔六个月",
+      "anchor": "The two murders are six months apart.",
+      "start": 4446,
+      "end": 4483
+    },
+    {
+      "value": "两案死亡时间相近：上午 5 点至 8 点之间",
+      "anchor": "between 5 a.m. and 8 a.m.",
+      "start": 4579,
+      "end": 4604
+    },
+    {
+      "value": "Bhavnani 凭三部接连的热门作品而成名",
+      "anchor": "three back-to-back hits",
+      "start": 3862,
+      "end": 3885
+    },
+    {
+      "value": "Nirmal 表白一小时后便死了",
+      "anchor": "An hour later, he was dead.",
+      "start": 6500,
+      "end": 6527
+    },
+    {
+      "value": "Rane 拿出两张顾问证件（Kadam 与 Ketul 各一张）",
+      "anchor": "two consultant ID cards",
+      "start": 8359,
+      "end": 8382
+    }
+  ]
+}

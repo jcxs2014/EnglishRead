@@ -1,0 +1,105 @@
+{
+  "chapter": "ch01",
+  "facts": [
+    {
+      "fact": "一名男子躺在地上一动不动，衣服被露水打湿，呼吸短促而惊恐",
+      "anchor": "a man lay motionless on the ground, his clothes damp with dew, his breaths coming in short, terrified gasps",
+      "start": 407,
+      "end": 514
+    },
+    {
+      "fact": "麻痹剂生效，受害者的双眼因恐惧圆睁却被冻结，身体无法回应大脑的指令",
+      "anchor": "The paralytic had done its job: the victim’s eyes—wide with terror—were frozen open",
+      "start": 618,
+      "end": 701
+    },
+    {
+      "fact": "凶手用小刀沿受害者右眼白色巩膜一圈切开，割断固定眼球的薄膜；受害者脑中剧痛，但肌肉无法反应",
+      "anchor": "The knife made an incision around the circumference of the white sclera of his eye, cutting through the thin membrane that held it in place",
+      "start": 1338,
+      "end": 1477
+    },
+    {
+      "fact": "凶手用带缺口的长柄钢勺从受害者眼角轻压舀出眼球，眼球伴随湿滑的吸附声脱出",
+      "anchor": "With clinical precision, the killer dipped the spoon into the corner of the victim’s eye, pressing gently, and then scooped. The eye came out with a wet, sucking sound.",
+      "start": 1825,
+      "end": 1993
+    },
+    {
+      "fact": "另一只眼也被同样挖出，第二颗带血的眼球与第一颗先后落入塑料袋，底部发出扑通声",
+      "anchor": "the process was repeated with his other eye. The second eye, wet and dripping blood, joined the first inside a plastic pouch, making a plopping sound as it hit the bottom.",
+      "start": 2106,
+      "end": 2277
+    },
+    {
+      "fact": "凶手哼着小曲准备第二支注射器，弹了两下后把液体注入受害者手臂",
+      "anchor": "Humming a light tune, the killer prepared another syringe, tapping it twice before injecting the liquid into the victim’s arm.",
+      "start": 2280,
+      "end": 2406
+    },
+    {
+      "fact": "受害者最终失去意识，器官相继衰竭，痛苦随之消散而死",
+      "anchor": "Finally, merciful darkness descended. His organs gave up one after another.",
+      "start": 2674,
+      "end": 2749
+    },
+    {
+      "fact": "凶手起身环顾，欣赏四周景色，心想这片宁静还能维持多久",
+      "anchor": "Such a nice, peaceful place, thought the killer. I wonder how long it will stay this way.",
+      "start": 3084,
+      "end": 3173
+    }
+  ],
+  "relationships": [
+    {
+      "description": "兜帽行凶者跪在受害男子身旁，手持空注射器耐心等待",
+      "anchor": "Kneeling next to the man, a figure shrouded in a hoodie waited patiently, holding an empty syringe.",
+      "start": 518,
+      "end": 617
+    },
+    {
+      "description": "行凶者用手指轻弹受害者的眉心",
+      "anchor": "The attacker tapped the man between the eyebrows",
+      "start": 835,
+      "end": 883
+    },
+    {
+      "description": "凶手（兜帽行凶者）拿出一把柄特别长的怪异不锈钢勺",
+      "anchor": "The killer pulled out a strange-looking stainless-steel spoon with a disproportionately long handle.",
+      "start": 1645,
+      "end": 1745
+    },
+    {
+      "description": "凶手把第二支注射器中的液体注入受害者手臂",
+      "anchor": "the killer prepared another syringe, tapping it twice before injecting the liquid into the victim’s arm",
+      "start": 2302,
+      "end": 2405
+    }
+  ],
+  "numbers": [
+    {
+      "value": "11月3日清晨6点45分",
+      "anchor": "3 November, 6.45 a.m.",
+      "start": 20,
+      "end": 41
+    },
+    {
+      "value": "第一章",
+      "anchor": "Chapter 1",
+      "start": 0,
+      "end": 9
+    },
+    {
+      "value": "两下",
+      "anchor": "tapping it twice",
+      "start": 2339,
+      "end": 2355
+    },
+    {
+      "value": "第二只眼睛",
+      "anchor": "The second eye",
+      "start": 2151,
+      "end": 2165
+    }
+  ]
+}

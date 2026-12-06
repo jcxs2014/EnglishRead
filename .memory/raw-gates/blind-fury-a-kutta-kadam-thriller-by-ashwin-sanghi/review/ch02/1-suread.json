@@ -1,0 +1,147 @@
+{
+  "chapter": "ch02",
+  "facts": [
+    {
+      "fact": "尼基尔数到一百后喊话开始找朋友，塔库尔村的孩子们在桑贾伊·甘地国家公园边缘玩捉迷藏。",
+      "anchor": "‘Ninety-eight, ninety-nine … hundred! Ready or not, here I come!’ Nikhil called out in warning and began searching for his friends.",
+      "start": 44,
+      "end": 175
+    },
+    {
+      "fact": "希瓦为躲藏跑到一处废弃水井后蹲下，双手撑地时摸到湿黏的东西，低头查看。",
+      "anchor": "Suddenly, he felt something wet and sticky beneath his palms, and looked down.",
+      "start": 1176,
+      "end": 1254
+    },
+    {
+      "fact": "孩子们循着尖叫声绕过水井，发现一具仰面躺着的男尸，双眼被挖去，只剩血淋淋的眼窝。",
+      "anchor": "A man’s body lay on the ground, partially concealed by the well, his face turned to the sky. He had no eyes; only gaping, bloody sockets.",
+      "start": 2335,
+      "end": 2472
+    },
+    {
+      "fact": "村长带着持棍的村民查看现场确认尸体后，吩咐去叫警察。",
+      "anchor": "‘Police la bolva,’ he said. Call the police.",
+      "start": 3486,
+      "end": 3530
+    },
+    {
+      "fact": "督察贝德卡向赶到的 ACP 萨万特说明：有村民在 10.10 打热线报案，警方十分钟内到达现场。",
+      "anchor": "‘One of the villagers called the helpline at 10.10. We got here within ten minutes.’",
+      "start": 4447,
+      "end": 4531
+    },
+    {
+      "fact": "法医希罗德卡检查尸体后说没有枪伤、刺伤或勒痕，死因还太早无法判断，但断言此案绝不简单。",
+      "anchor": "‘No gunshot or stab wounds. No strangulation marks. No injuries beyond the obvious ones,’ he said in a raspy voice",
+      "start": 5792,
+      "end": 5906
+    },
+    {
+      "fact": "搜查队只找到一块手机电池，而死者钱包里的现金和银行卡都在，萨万特因此判断这不是抢劫。",
+      "anchor": "‘Cash and cards weren’t taken, so it clearly wasn’t a robbery,’ he said.",
+      "start": 7568,
+      "end": 7640
+    },
+    {
+      "fact": "萨万特查看驾照后确认死者是歌手兼演员哈里·巴夫纳尼，并下令把孩子们及其父母带来详细问话。",
+      "anchor": "‘Well, now we know the victim’s identity. It’s Harry Bhavnani,’ said Sawant.",
+      "start": 7792,
+      "end": 7868
+    }
+  ],
+  "relationships": [
+    {
+      "description": "这些孩子都是附近塔库尔村的人。",
+      "anchor": "The children, all from the nearby Thakur village, were playing their favourite game of hide-and-seek on the outskirts of Sanjay Gandhi National Park.",
+      "start": 178,
+      "end": 327
+    },
+    {
+      "description": "瓦伦因比同龄人高大强壮，成了孩子群的首领。",
+      "anchor": "Varun, who had assumed the position of leader of their group by virtue of being unusually tall and strong for his age",
+      "start": 1900,
+      "end": 2017
+    },
+    {
+      "description": "维什韦什·贝德卡是瓦赛警察局的督察。",
+      "anchor": "‘Inspector Vishwesh Bedekar, Vasai Police Station, sir,’ said the cop, saluting smartly.",
+      "start": 3533,
+      "end": 3621
+    },
+    {
+      "description": "乌拉斯·萨万特是 ACP（助理警察局长）。",
+      "anchor": "said ACP Ulhas Sawant.",
+      "start": 3857,
+      "end": 3879
+    },
+    {
+      "description": "希罗德卡医生是本案的法医。",
+      "anchor": "Dr Shirodkar, the medical examiner",
+      "start": 5194,
+      "end": 5228
+    },
+    {
+      "description": "甘帕特是萨万特团队里的成员，被派去检查死者身份。",
+      "anchor": "Sawant turned to one of his team members. ‘Ganpat, check the victim for ID.’",
+      "start": 6884,
+      "end": 6960
+    },
+    {
+      "description": "甘帕特听说死者是哈里·巴夫纳尼，认出他是歌手兼演员。",
+      "anchor": "‘The singer and actor?’ Ganpat asked in disbelief.",
+      "start": 7871,
+      "end": 7921
+    },
+    {
+      "description": "萨万特是警察专员拉内的亲信（“khaas aadmi”），因此下属听他差遣。",
+      "anchor": "Commissioner Rane’s khaas aadmi.",
+      "start": 8605,
+      "end": 8637
+    }
+  ],
+  "numbers": [
+    {
+      "value": "11月3日上午9点30分",
+      "anchor": "3 November, 9.30 a.m.",
+      "start": 20,
+      "end": 41
+    },
+    {
+      "value": "倒数到一百（Ninety-eight, ninety-nine … hundred）",
+      "anchor": "Ninety-eight, ninety-nine … hundred",
+      "start": 45,
+      "end": 80
+    },
+    {
+      "value": "村民打热线的时间 10.10",
+      "anchor": "10.10",
+      "start": 4492,
+      "end": 4497
+    },
+    {
+      "value": "十分钟内赶到现场（ten minutes）",
+      "anchor": "within ten minutes",
+      "start": 4511,
+      "end": 4529
+    },
+    {
+      "value": "萨万特查看手表时说「一小时前」（an hour ago）",
+      "anchor": "an hour ago",
+      "start": 4565,
+      "end": 4576
+    },
+    {
+      "value": "贝德卡四十多岁将近五十（late forties）",
+      "anchor": "late forties",
+      "start": 3656,
+      "end": 3668
+    },
+    {
+      "value": "钱包里有数张五百卢比纸币",
+      "anchor": "five-hundred-rupee notes",
+      "start": 7467,
+      "end": 7491
+    }
+  ]
+}
