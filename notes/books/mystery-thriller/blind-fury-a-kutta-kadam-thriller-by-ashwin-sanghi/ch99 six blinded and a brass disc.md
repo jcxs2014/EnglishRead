@@ -8,7 +8,7 @@ modified: "2026-12-06"
 ## 本章导航
 - **一句话概括**：Kadam 敷着冰袋在审讯室听 Sawant 讥笑「我还真打中你了」；他从 Sawant 橱柜里的名单发现二十六张照片＝二十名死者＋六名失明者，又凭照片与铜牌认出 Sawant 的父亲，随后还原其法医毒理学背景、被故意跳过的 CCTNS 查询、第一名受害者 Rajesh Prasad 与摘眼勺指纹；Sawant 在「别拿失明开玩笑」处破防，Kadam 则补出他想扳倒 Devkumar Kapoor 却转向「能下手的罪人」的动机、与 Pillai、Bhoir、Malini 在二十周年悼念会的结盟，以及从 Shedung 医院取药、把现场清理得像专业人士所为；Sawant 讽刺鼓掌，Kadam 反称真正的幕后是他，最后承认自己忽略了 Tara Mishra 关于「危险藏在眼前」的警告。
 - **情感弧线位置**：审讯收束段的高位对峙：Sawant 先占口头便宜，Kadam 承认被耍后借名单翻盘；一路还原时 Sawant 由沉默、怒视到手掌转铜牌，在「失明」处第一次失控，说出父亲宁愿死去的心结；Kadam 短暂流露同情，随即以「真正的幕后是你」收回上风；结尾 Tara Mishra 的旧预言把胜利变成自嘲。
-- **线索结构**：二十六张照片＝二十死者＋六失明者 → 父亲照片与铜牌 269（员工名册序号）→ 浦那国家法医实验室／毒理学 → 第一名受害者 Rajesh Prasad → 故意不查 CCTNS 以改写「系列第一名」→ 摘眼勺上的指纹 → Shedung 医院药物与「被专业清理过」的现场 → 二十周年悼念会的四人结盟 → 一连串误导（Bhagalpur Blindings、Oswald Xavier、Kunwar、Tara Mishra、角膜捐赠）→ Tara 的「藏在眼前」警告。
+- **线索结构**：二十六张照片＝二十死者＋六失明者 → 父亲照片与铜牌 269（员工名册序号）→ 浦那国家法医实验室／毒理学 → 第一名受害者 Rajesh Prasad → 故意不查 CCTNS 以改写「系列第一名」→ 摘眼勺上的指纹与栽赃 → Shedung 医院药物与「被专业清理过」的现场 → 二十周年悼念会的四人结盟 → 一连串误导（Bhagalpur Blindings、Oswald Xavier、Kunwar、Tara Mishra、角膜捐赠）→ Tara 的「藏在眼前」警告。
 - **人物弧线**：Sawant 从讥笑、沉默、怒视到破防自述，最后用慢鼓掌维持体面；Kadam 从挨打的狼狈到承认盲点，再到重新掌握节奏，中间对 Sawant 的警察梦显出短暂同情；两人在「Kutta Kadam」与「真正的幕后是你」之间完成一次位置互换。
 - **叙事手法**：几乎全程审讯室双人对白，靠 Kadam 的长段独白把物证（名单、铜牌、摘眼勺）、履历与动机串成回放；Sawant 的手部动作（fidget、rotating the disc、slow handclap）和 Kadam 的冰袋、踱步交替标记节奏；反问与「让我继续填空」维持压迫感，结尾用 Tara Mishra 的旧预言反打，把破案落成自嘲而非庆祝。
 
@@ -58,21 +58,28 @@ modified: "2026-12-06"
 **为什么这样写**：这一块把「专业」拆成三条可核查的线：训练解释药物，第一名受害者解释后来的作案模式，跳过数据库解释「系列开端」为何被人为挪动。Sadly for you 是 Kadam 少见的得意，也说明破案靠的是他坚持查库，而不是对手疏忽。
 **读者视角提示**：注意两个「第一」：Prasad 是真正的第一名，Jalan 却被 Sawant 希望算作第一名。序列被改写，是这一块的核心。
 
-> **原句 6:** "For the first time, Sawant’s calm façade cracked. ‘Don’t joke about blindness, madarchod,’ he hissed. ‘You have no idea what it’s like for a proud, hard-working man to be reduced to a helpless, self-pitying wretch. My father used to say he wished he’d died too. He would have preferred that to being unable to provide for his family. It broke my heart every time I heard him say that.’"
+> **原句 6:** "‘Since Prasad was your first victim, you didn’t get the succinylcholine dosage right. He was able to resist briefly, which is how his fingerprint ended up on the enucleation spoon.’ Kadam rubbed his scar thoughtfully. ‘You made sure to plant that spoon by Lalit Natrajan’s body. And you even asked what it was.’"
+
+**中文理解**：Kadam 继续补空白：Prasad 是 Sawant 的第一个受害者，琥珀胆碱剂量没算准，Prasad 短暂反抗，指纹因此留在摘眼勺上；他摩挲着伤疤说，Sawant 特意把那把勺栽到 Lalit Natrajan 的尸体旁，还装作不认识它、问那是什么。
+**关键词**：dosage right / resist briefly / fingerprint / enucleation spoon / plant that spoon / Natrajan’s body / asked what it was
+**为什么这样写**：这一块把「专业」翻成「算计」：剂量失误留下指纹是意外，把带指纹的勺子放到另一具尸体旁却是主动设计。指纹把 Prasad 与凶器连上，栽赃又把嫌疑引向 Rajurkar；Kadam 摩挲伤疤的动作夹在两句话之间，像是在把最后一环扣上。「And you even asked what it was」点出 Sawant 当年的表演，读者这才明白那句提问也是布局的一部分。
+**读者视角提示**：注意「意外」与「设计」的区分：指纹是失误，栽赃是选择。读到这里，前文那把「在 Natrajan 尸体附近发现的摘眼勺」终于有了来路。
+
+> **原句 7:** "For the first time, Sawant’s calm façade cracked. ‘Don’t joke about blindness, madarchod,’ he hissed. ‘You have no idea what it’s like for a proud, hard-working man to be reduced to a helpless, self-pitying wretch. My father used to say he wished he’d died too. He would have preferred that to being unable to provide for his family. It broke my heart every time I heard him say that.’"
 
 **中文理解**：Sawant 平静的假面第一次裂开：「别拿失明开玩笑，madarchod，」他嘶声说，「你根本不知道，一个自豪、勤劳的人被弄成无助又自怜的可怜虫是什么滋味。我父亲常说，他宁愿自己也死了。比起养不了家，他更愿意那样。每次听到他这么说，我的心都碎了。」
 **关键词**：calm façade cracked / blindness / proud, hard-working man / helpless, self-pitying wretch / wished he’d died / provide for his family / broke my heart
 **为什么这样写**：前面 Sawant 一直用冷笑、沉默和转牌子保持距离，这里 façade cracked 之后，句子突然变成长段自述，父亲的话被直接引出来。madarchod 与 hissed 让愤怒先冲出口，最后落在 broke my heart：杀人的情感账本第一次摊开。他说的是父亲的失明，不是自己的。
 **读者视角提示**：这不是辩解，更像一句被踩到痛处后的反击。留意「proud, hard-working」与「unable to provide」：他记住的是父亲的尊严。
 
-> **原句 7:** "‘And that’s why you joined the police, isn’t it?’ asked Kadam. There was a hint of sympathy in his voice. ‘Lofty ideals of a young cop. You hoped to bring the Chandak owner—Devkumar Kapoor—to book. But eventually you realized that you were still just as powerless to get him. So, you decided to turn your anger on guilty people you could actually do something about."
+> **原句 8:** "‘And that’s why you joined the police, isn’t it?’ asked Kadam. There was a hint of sympathy in his voice. ‘Lofty ideals of a young cop. You hoped to bring the Chandak owner—Devkumar Kapoor—to book. But eventually you realized that you were still just as powerless to get him. So, you decided to turn your anger on guilty people you could actually do something about."
 
 **中文理解**：Kadam 问：「所以你才当了警察，对吗？」他的语气里有一丝同情。「年轻警察的崇高理想：你想把 Chandak 的老板 Devkumar Kapoor 绳之以法。可你最终发现，自己照样拿他没办法。于是你决定把怒火转向那些你真能下手的罪人。」
 **关键词**：joined the police / hint of sympathy / lofty ideals / Devkumar Kapoor / to book / powerless / turn your anger on guilty people
 **为什么这样写**：Kadam 替对手把动机说完，而且用 sympathy 一词让审讯短暂变成理解。to book 与 powerless 对撞：想抓的人抓不到，于是「能下手的罪人」成了替代品。这一块把 Sawant 从冷血杀手写成失望的警察；「能下手的罪人」这个说法，也让私刑听起来像替代方案。
 **读者视角提示**：注意 Kadam 没有说「你只是借口」，而是承认他当初的理想。怒火转向谁、为什么转向，是他自己给出的解释。
 
-> **原句 8:** "‘Getting the drugs was easy because you had access to Shedung Hospital during the police camps. And you saw how enucleation spoons were used in eye surgeries. In Madh Island, I realized that the crime scenes were almost sanitized—it was as if a professional had cleaned them up. I was right. That professional was you, wasn’t it?’
+> **原句 9:** "‘Getting the drugs was easy because you had access to Shedung Hospital during the police camps. And you saw how enucleation spoons were used in eye surgeries. In Madh Island, I realized that the crime scenes were almost sanitized—it was as if a professional had cleaned them up. I was right. That professional was you, wasn’t it?’
 >
 > Sawant did a slow handclap. ‘What a masterful performance,’ he said sarcastically. ‘Truly worthy of Kutta Kadam.’"
 
@@ -81,7 +88,7 @@ modified: "2026-12-06"
 **为什么这样写**：前半把作案条件（医院取药、摘眼勺）与现场特征（sanitized）并排，最后一句 That professional was you 把「专业」从褒义翻成指控。Sawant 不否认，只慢慢鼓掌；slow 让掌声变成挑衅。Kutta Kadam 是他的反讽称呼，Kadam 的绰号在这里被对手拿来当武器。
 **读者视角提示**：注意「I was right」：Kadam 说自己在 Madh Island 时已经觉得现场太干净。掌声不是认罪，而是 Sawant 还想要最后一句。
 
-> **原句 9:** "Kadam puffed out his cheeks. ‘You know what’s funny? We think Tara Mishra is a fraud, but she did warn me correctly about you. I was obsessed with her prediction about a woman holding a knife, but I completely forgot the part where she said that my greatest danger was hidden in plain sight and already close.’"
+> **原句 10:** "Kadam puffed out his cheeks. ‘You know what’s funny? We think Tara Mishra is a fraud, but she did warn me correctly about you. I was obsessed with her prediction about a woman holding a knife, but I completely forgot the part where she said that my greatest danger was hidden in plain sight and already close.’"
 
 **中文理解**：Kadam 鼓起腮帮子：「你知道什么最滑稽吗？我们觉得 Tara Mishra 是个骗子，可她对你的警告是对的。我一直盯着她那个『拿刀的女人』的预言，却完全忘了她说过的另一半：我最大的危险就藏在眼前，而且已经离得很近。」
 **关键词**：puffed out his cheeks / Tara Mishra / fraud / warn me correctly / woman holding a knife / hidden in plain sight / already close
@@ -120,4 +127,4 @@ modified: "2026-12-06"
 | surgery | 手术 | And you saw how enucleation spoons were used in eye surgeries. |
 
 ## 一句话总结
-Kadam 从「二十六张照片」里拆出二十名死者加六名失明者，再顺着父亲的照片、铜牌 269、毒理学训练与被跳过的 CCTNS 查询还原 Sawant 的作案链；Sawant 在「失明」一句上破防，Kadam 则补完他的动机与手法，最后以 Tara Mishra 那句被忽略的「危险藏在眼前」收束全章。
+Kadam 从「二十六张照片」里拆出二十名死者加六名失明者，再顺着父亲的照片、铜牌 269、毒理学训练、被跳过的 CCTNS 查询，以及把带指纹的摘眼勺栽到 Natrajan 尸体旁这一手，还原 Sawant 的作案链；Sawant 在「失明」一句上破防，Kadam 则补完他的动机与手法，最后以 Tara Mishra 那句被忽略的「危险藏在眼前」收束全章。
