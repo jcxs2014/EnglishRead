@@ -1,0 +1,77 @@
+{
+  "book": "beyond-hell-beyond-mordor-by-l-r-wollacott",
+  "chapter": "ch23",
+  "text": "notes/books/novels/beyond-hell-beyond-mordor-by-l-r-wollacott/text/ch23_the_charge.txt",
+  "facts": [
+    {
+      "fact": "冲锋开始：至少一百名 Orka 怒吼着扑上，Flumpi 看出这不过是掩护、是牺牲；她下令“包围”，但负责撤退的那一半冲得太快，穿过包围圈走了。",
+      "anchor": "The charge took everyone by surprise. At least one hundred Orka roared in such a way that left no one in any doubt that they intended to kill and die. Flumpi looked beyond the charge and realised this was nothing more than cover, a sacrifice.",
+      "start": 0,
+      "end": 242
+    },
+    {
+      "fact": "剩下三十名 Orka 以盾牌相接围成一圈，摆出不想活的姿态；Flumpi 劝降无效，矮人指挥官下令投掷标枪，众人改扔斧头，将其逐一砍倒。",
+      "anchor": "Thirty created a circle with their shields touching and to the outside showed no intent to survive, but Flumpi could smell the fear.",
+      "start": 1228,
+      "end": 1360
+    },
+    {
+      "fact": "最后一名 Orka 挥短剑扑向 Flumpi，被她一爪削去面部仍不倒下；Bint 悄然上前咬住其后颈、摇到听见骨折声才丢下尸体。",
+      "anchor": "It was Bint who moved silently and lunged forwards to bite the back of the neck, shaking until she heard the satisfying snap of bones and dropped the corpse.",
+      "start": 2366,
+      "end": 2523
+    },
+    {
+      "fact": "找到 Sadzie 时她躺着休息，伤势不致命，但发着矮人医者解释不了的高烧，箭头上却没有毒；众人决定把她送往 King’s Fort 继续治疗。",
+      "anchor": "It took a while to find Sadzie lying up resting. Her wounds were thankfully not mortal, although the dwarven carers said an elf’s knowledge of their anatomy would be a better judge. She had a fever that they could not explain, and it seemed out of place as no poison was on the arrow tips. It was agreed she would be moved to King’s Fort for further treatment.",
+      "start": 3024,
+      "end": 3384
+    },
+    {
+      "fact": "矮人指挥官因 hund 来了远超约定的二十人而拒绝让 Flumpi 见 Kollo；Kollo 亲自下令停止指责 hund，并要求把十名被下药、留作证人的卫兵嘉奖并送回首都。",
+      "anchor": "The situation was only saved by the direct order of the King to stop blaming the hund, as they had indeed saved his life. He demanded that the ten guard dwarves who had been drugged to leave as witnesses be rewarded for their bravery and moved back to the capital.",
+      "start": 4435,
+      "end": 4699
+    },
+    {
+      "fact": "Flumpi 把两名被俘的暗矮人交给矮人审讯，两天后两人都被割喉而死，说明营中还有同伙。",
+      "anchor": "She also arranged for the two captured dark dwarves to be handed over to the dwarves for interrogation, but two days later both were found with their throats cut.",
+      "start": 5035,
+      "end": 5197
+    },
+    {
+      "fact": "Flumpi 提议给国王配四名 hund 作第二重护卫；Kollo 反而加码：新建一支五十人的 hund 连队，任何时候四人贴身，由 Bint 指挥。",
+      "anchor": "Let me finish. I think a new company should be added to my personal entourage. Say, fifty hund, with as you suggest four by my side at any given time.",
+      "start": 8373,
+      "end": 8523
+    },
+    {
+      "fact": "同一天早晨，Cappa 一行已启航前往 Forgotten Lands，沿海岸南下以避开 Gobli；舰队司令提到这个季节风向异常。",
+      "anchor": "She was right. Cappa and all the others had set sail that very morning for the Forgotten Lands, keeping to the coast to go south to avoid Gobli, not that goblins had ever been known to sail ships.",
+      "start": 10369,
+      "end": 10565
+    }
+  ],
+  "relations": [
+    "Flumpi—King Kollo：盟友；Kollo 赞她数月来促成矮人与 hund 和解",
+    "Flumpi—Sadzie：母女；Flumpi 先确认母亲伤势再处理公务",
+    "Flumpi—Bint：护卫兼亲族；Bint 将指挥新的五十人 hund 连队",
+    "King Kollo—Bint：Kollo 见识其战力后接受她统领贴身护卫",
+    "Flumpi—Cappa：伴侣；通过 bond 已失联，Cappa 当日出海",
+    "矮人指挥官—Flumpi：猜忌 hund 人数，多次拒绝其觐见",
+    "暗矮人—矮人营地：两名俘虏被灭口，说明仍有潜伏者",
+    "Flumpi—Tatrius：Flumpi 因 Tatrius 的背叛而心生疑虑"
+  ],
+  "numbers": [
+    "one hundred Orka",
+    "Thirty",
+    "five times larger",
+    "four hund",
+    "fifty hund",
+    "four by my side",
+    "ten guard dwarves",
+    "two days later",
+    "two captured dark dwarves",
+    "two dagger wounds"
+  ]
+}
