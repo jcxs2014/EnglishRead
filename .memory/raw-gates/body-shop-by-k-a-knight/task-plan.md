@@ -25,9 +25,9 @@
 | ch14 | ch14 the room spins.md | 1712 | 宿醉/锁屏照片/雇佣兵钱 | 完工 | ad37436ab |
 | ch15 | ch15 two quiet days.md | 2191 | 仓库十尸/反吓凶手/被跟踪 | 完工 | ad37436ab |
 | ch16 | ch16 stevie disappeared.md | 2515 | 赌约/追踪器/俱乐部 | 完工 | ad37436ab |
-| ch17 | — | 2551 | | 待写 | |
-| ch18 | — | 2945 | | 待写 | |
-| ch19 | — | 1935 | | 待写 | |
+| ch17 | ch17 a bad idea.md | 2551 | 宅中晚餐/反扣喉/别让他走 | 完工 | 30f721f79 |
+| ch18 | ch18 the only one who knows.md | 2945 | 一夜/照片里的脸/路边呕吐 | 完工 | 30f721f79 |
+| ch19 | ch19 waiting in the dark.md | 1935 | 蒙面闯公寓/绑住她/我知道你的味道 | 完工 | 30f721f79 |
 | ch20 | — | 1434 | | 待写 | |
 | ch21 | — | 2058 | | 待写 | |
 | ch22 | — | 2476 | | 待写 | |

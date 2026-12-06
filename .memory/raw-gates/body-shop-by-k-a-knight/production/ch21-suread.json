@@ -1,0 +1,55 @@
+{
+ "book": "body-shop-by-k-a-knight",
+ "chapter": "ch21",
+ "text": "notes/books/novels/body-shop-by-k-a-knight/text/ch21_chapter_21.txt",
+ "facts": [
+  {
+   "fact": "Banks 叫他「sir」，问她在那个街区干什么；他们那晚正好在旧仓库查线索，地下室里躺着尸体，两人站得够远，不想让 Stevie 听见。",
+   "anchor": "“What was she doing in that neighborhood, sir? It’s a good thing we were checking on the old warehouse for clues on whoever hit us,” Banks mutters as we stare at the body in the basement, far enough away so Stevie can’t hear.",
+   "start": 16,
+   "end": 241
+  },
+  {
+   "fact": "他对 Banks 说，她大概是路过时被那人堵住的，庆幸他们就在附近——把她的活下来记成一桩运气。",
+   "anchor": "“She must have been passing through when he cornered her,” I mutter. “It’s lucky we were close by.”",
+   "start": 311,
+   "end": 410
+  },
+  {
+   "fact": "他把责任揽到自己身上：那些人冲她来，是为了逼到他。",
+   "anchor": "This is all my fault. They are after her to get to me.",
+   "start": 1235,
+   "end": 1289
+  },
+  {
+   "fact": "电话里的 Tobias 嫌他办得慢，说「显然我教你的还不够」，并暗示他有别的事分了心。",
+   "anchor": "“Not fast enough! Apparently, I didn’t teach you enough, or is there something more pressing capturing your attention?”",
+   "start": 2341,
+   "end": 2460
+  },
+  {
+   "fact": "Tobias 命他砍人头换答案，否则就撤他的职，说完直接挂断。",
+   "anchor": "Start chopping off heads and get me answers or I’ll remove you from your position.",
+   "start": 2928,
+   "end": 3010
+  },
+  {
+   "fact": "他开口留她住下：暗杀在升级，住在这里他能护得更周全。",
+   "anchor": "“I’m worried about your safety. The attempts on your life are stepping up. In the meantime, I want you to stay here where I can protect you better.”",
+   "start": 9902,
+   "end": 10050
+  },
+  {
+   "fact": "她打断他准备好的解释，只让他闭嘴。",
+   "anchor": "“Keir, babe, shut the fuck up.”",
+   "start": 10226,
+   "end": 10257
+  },
+  {
+   "fact": "结尾他自问该不该害怕，答案大概是：跟 Stevie 在一起，得怕。",
+   "anchor": "Should I be scared? With Stevie, probably.",
+   "start": 10999,
+   "end": 11041
+  }
+ ]
+}

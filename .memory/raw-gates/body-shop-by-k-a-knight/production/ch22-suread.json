@@ -1,0 +1,67 @@
+{
+ "book": "body-shop-by-k-a-knight",
+ "chapter": "ch22",
+ "text": "notes/books/novels/body-shop-by-k-a-knight/text/ch22_chapter_22.txt",
+ "facts": [
+  {
+   "fact": "叙述者被束带捆住，挣脱花了很久；他还盼着她回来把已经开始的事做完。",
+   "anchor": "not proud of how long it took me to get out of those restraints, or how I hoped she would come back and finish what she started.",
+   "start": 20,
+   "end": 148
+  },
+  {
+   "fact": "她没有回来，他发怒，随后一路追踪查到她去了哪里（下一段只有两个词：To him）。",
+   "anchor": "When she didn’t, I got mad, even more so when I tracked her down and figured out where she went.",
+   "start": 149,
+   "end": 245
+  },
+  {
+   "fact": "她待到第二天早上才离开，他隔着窗看她工作了一整天，琢磨怎么把她从那个男人身边弄走。",
+   "anchor": "She doesn’t leave until morning, and I watch her all day through the window as she works, wondering how the fuck I am going to get her away from him.",
+   "start": 258,
+   "end": 407
+  },
+  {
+   "fact": "他把这段关系比作冲向悬崖的飙车，并猜她心里清楚，还笑着踩下油门。",
+   "anchor": "This is a speeding car heading right toward the edge of a cliff. The worst part is, I bet she knows it, and she’s laughing as she pushes the gas.",
+   "start": 873,
+   "end": 1018
+  },
+  {
+   "fact": "他认为她可能有求死之心，而把她留在活人世界是他的职责。",
+   "anchor": "She may have a death wish, but it’s my job to keep her in the world of the living.",
+   "start": 1021,
+   "end": 1103
+  },
+  {
+   "fact": "Keir 进店打断两人，说自己是来接“他的 Stevie girl”吃饭并带她回家的。",
+   "anchor": "“I came to pick up my Stevie girl for dinner and take her home.”",
+   "start": 2723,
+   "end": 2787
+  },
+  {
+   "fact": "Stevie 当面挑明两人上过床，并禁止他把这件事理解成她归他所有。",
+   "anchor": "“Don’t start, Ali. We fucked. Don’t get the wrong idea, thinking I belong to you or some shit.",
+   "start": 2086,
+   "end": 2180
+  },
+  {
+   "fact": "Stevie 宣布住哪里由她自己决定，她是能照顾自己的成年女人，不需要两个男人替她争。",
+   "anchor": "“Where I stay is my choice. I’m a grown woman who can look after herself. I do not need either of you arguing on my behalf.”",
+   "start": 8654,
+   "end": 8778
+  },
+  {
+   "fact": "Ali 主动提出放下两人的分歧，先查清是谁在追杀她。",
+   "anchor": "“Whatever our differences are, we need to figure out who is after her.”",
+   "start": 12488,
+   "end": 12559
+  },
+  {
+   "fact": "Stevie 回来时两人停止交谈，但他们之间已经有了一种默契。",
+   "anchor": "When Stevie returns, we stop talking, but now we have an understanding.",
+   "start": 13044,
+   "end": 13115
+  }
+ ]
+}
