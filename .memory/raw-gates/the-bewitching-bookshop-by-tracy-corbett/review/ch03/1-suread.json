@@ -1,0 +1,78 @@
+{
+  "chapter": "ch03",
+  "text_file": "text/ch03_chapter_2.txt",
+  "facts": [
+    {
+      "summary": "Ambrose 以 140 英镑买下一名男子只开价 100 英镑的维多利亚军官营徽章，并把钞票交给对方",
+      "anchor": "One hundred and forty pounds.’ Ambrose handed over the crisp bank notes to the delighted-looking man",
+      "start": 342,
+      "end": 442
+    },
+    {
+      "summary": "Hudson 听到成交细节后对 Ambrose 大吼，质问他付得比卖家开价还多",
+      "anchor": "You paid more than the seller asked for?’ His father’s yell made Seb inwardly cringe.",
+      "start": 4735,
+      "end": 4820
+    },
+    {
+      "summary": "Hudson 告诉两个儿子，处理 Celeste Starling 遗产的律师终于找到了受益人，收购隔壁书店因此可以推进",
+      "anchor": "I’ve spoken to the solicitor dealing with Celeste Starling’s estate and they’ve tracked down the beneficiary at last.",
+      "start": 7003,
+      "end": 7120
+    },
+    {
+      "summary": "Hudson 把一封信塞给 Seb，要他送到隔壁让新业主一进门就知道他们的意向，并扔给他一串钥匙让他检查书店安全",
+      "anchor": "deliver this letter next door.’ Hudson thrust the letter he’d unearthed from his pocket at Seb. ‘I want the new owner to be aware of our interest",
+      "start": 11115,
+      "end": 11260
+    },
+    {
+      "summary": "Remy 挂在橡树上够不到树枝，Seb 叫她松手，他上前接住她，两人一起跌滚到树根旁的苔藓上",
+      "anchor": "She let go and Seb stepped forwards and braced himself for the impact",
+      "start": 13875,
+      "end": 13944
+    },
+    {
+      "summary": "Seb 刚接住人就被猛击胸口向后飞出去，他的自行车被炸成扭曲的一团、冒烟，马甲烧出一个洞",
+      "anchor": "saw his bicycle was in a buckled heap. Smoke billowed from the bent metal and warped tyres.",
+      "start": 15025,
+      "end": 15116
+    },
+    {
+      "summary": "Remy 自称 Remy Starling，说 Celeste 是她祖母、把书店留给了她",
+      "anchor": "She was my grandmother. She left me the bookshop.’",
+      "start": 16973,
+      "end": 17023
+    },
+    {
+      "summary": "Seb 用钥匙替 Remy 打开书店的门，并告诉她备用钥匙挂在里面",
+      "anchor": "He moved to the front door and unlocked it for her. ‘You’ll find a spare key hanging up inside.’",
+      "start": 18566,
+      "end": 18662
+    }
+  ],
+  "relationships": [
+    "Hudson Knightley 是 Seb（Sebastian）与 Ambrose 的父亲",
+    "Ambrose 是 Seb 的弟弟（文中称 Seb 的 younger brother）",
+    "Seb 是 The Old Lantern 古董店的经理，Ambrose 是 Hudson 雇的销售助理",
+    "Seb 想自己在隔壁开一家珠宝店（jewellers）",
+    "Celeste Starling 是 Remy Starling 的祖母，把 The Whispering Oak 书店留给了 Remy",
+    "Celeste Starling 是 Whisper Haven 岛上书店 The Whispering Oak 的旧主人，已去世",
+    "Mhairi 是 Hudson 的妻子、Seb 与 Ambrose 的母亲，已因癌症去世（她选择停止化疗）",
+    "Fabian 是 Hudson 的弟弟，二十年前突然失踪",
+    "Nigel 是 Seb 的史宾格犬（spaniel）",
+    "Lonnie 与 Willard 是 Seb 的伙伴（mates）",
+    "Hudson 三年来出钱维持隔壁书店不倒，并称要连本带利收回"
+  ],
+  "numbers_dates": [
+    "Chapter 2",
+    "One hundred and forty pounds",
+    "a hundred quid",
+    "One hundred pounds",
+    "June",
+    "last three years",
+    "five years ago",
+    "two decades earlier",
+    "half an hour ago"
+  ]
+}
