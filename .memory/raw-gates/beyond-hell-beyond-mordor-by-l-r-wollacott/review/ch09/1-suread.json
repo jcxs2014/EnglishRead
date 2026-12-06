@@ -1,0 +1,77 @@
+{
+  "book": "beyond-hell-beyond-mordor-by-l-r-wollacott",
+  "chapter": "ch09",
+  "text": "notes/books/novels/beyond-hell-beyond-mordor-by-l-r-wollacott/text/ch09_the_defenders.txt",
+  "facts": [
+    {
+      "fact": "Tainu 传 Aarun 之令：所有人类暂留隧道内，并告知他们已先于敌人抵达堡垒。",
+      "anchor": "Lord Aarun has ordered that all humans are to remain in the tunnel for the moment. It has also been established that we have time to rest. We have beaten the enemy to the fort, even though we do not know how. Please respect his wishes and return to your warriors.",
+      "start": 847,
+      "end": 1110
+    },
+    {
+      "fact": "新出现的矮人领主是 Kol，King’s Fort 的指挥官。",
+      "anchor": "Who is the new dwarven Lord?” he eventually asked.\n\n\n“Lord Kol, the one I mentioned before, he is the commander of King’s Fort,",
+      "start": 1671,
+      "end": 1798
+    },
+    {
+      "fact": "Kol 认为手下承受不住“神话降临预示世界末日”的消息，故隐瞒；其斥候估敌至少五千哥布林、一万奥克，还有一种未见过的生物（疑似巨魔但太小、太有纪律）。",
+      "anchor": "I have informed Kol about the arrival, you, your wish to fight and your efforts to get here. It seems he feels that his warriors would not cope with the news of the arrival of myths portending the end of the world. His scouts have established the enemy strength as being at least five thousand goblins, ten thousand orcs and a new creature they have never seen before. They may be trolls but seem too small and, well, too disciplined, so his people are shaken.",
+      "start": 2263,
+      "end": 2723
+    },
+    {
+      "fact": "Khazumar 带回五百人，堡内仅剩不到五百，合计一千余对一万五千敌军。",
+      "anchor": "Yes, but they are too far away. Even though they are moving slowly, no one can reach us in time. No, there is us, and Kol. Just over one thousand to face an army of fifteen thousand.",
+      "start": 3717,
+      "end": 3899
+    },
+    {
+      "fact": "Khazumar 讲奥克战法：先齐声战吼，再投矛，最后狂战士冲锋撞盾墙；矮人以长矛阵加盾坡跃下的巨斧手破阵。",
+      "anchor": "Usually, the orcs fight in hordes that can range in strength. They proceed all charges with their chant, then spears, and usually finish with a berserker rampage to try and break our shield wall. We form this with large spears, pikes, to the front, not used for throwing but jabbing and impaling. Behind the wall, specially trained warriors wield the huge shield axe, which they use after running up a shield ramp to jump into the enemy ranks to cleave open gaps.",
+      "start": 4359,
+      "end": 4822
+    },
+    {
+      "fact": "Cappa 提议在南面河桥设 choke point；Khazumar 说北岸较高、只有一座桥、三十里格内四天路程无浅滩。",
+      "anchor": "I think to stand outside these walls is to invite destruction,” Khazumar said. “However, if we are to discuss this possibility, then the river to the south, yes, the one on the map, has a higher northern bank and only one bridge crossing. No ford stands within thirty leagues, four days travel, so the bridge could act as a choke point. The waterflows this time of year would be hazardous, so crossing in any kind of boat would be almost impossible.",
+      "start": 10528,
+      "end": 10977
+    },
+    {
+      "fact": "Flumpi 传念：母亲只准她的 sub-pack 助战，最多五百人，数小时内到；母亲对她与人类结盟极为愤怒。",
+      "anchor": "They have agreed that Flumpi’s sub-pack will be permitted to assist, but her mother is very angry that she has chosen to bond with me, it is unheard of in their culture,” Cappa advised Aarun.\n\n\nAarun’s face showed his joy. A single hund was a formidable hunter, but if they had thousands…\n\n\n“No, Aarun… Flumpi felt your emotions. Not thousands, five hundred at most. They will be here in a few hours.",
+      "start": 14788,
+      "end": 15188
+    },
+    {
+      "fact": "Flumpi 的 hund 将绕北翼，走一条只对 hund 有用的浅滩，袭击哥布林主力与斥候。",
+      "anchor": "They will skirt around the northern flank where they know of a ford for them, but of no use to us or the enemy. She will cast chaos and death amongst the goblins.",
+      "start": 15419,
+      "end": 15581
+    }
+  ],
+  "relations": [
+    "Cappa—Aarun：共同定策，Aarun 负责外交与面子",
+    "Cappa—Khazumar：信任渐深，但 hund 话题一点即燃",
+    "Khazumar—Kol：Khazumar 是 Kol 的上级，暂时尊重其守军处置",
+    "Kol—其守军：隐瞒“神话降临”以免军心崩溃",
+    "Cappa—Flumpi：血盟传念，情绪互相感染",
+    "Flumpi—hund 女王：母女，女王怒其与人类结盟",
+    "Tainu—Aarun：执行其命令，阻止人类出隧道",
+    "Khazumar—hund：矮人视 hund 为万恶之源，数千年宿怨"
+  ],
+  "numbers": [
+    "at least five thousand goblins, ten thousand orcs",
+    "five hundred",
+    "barely five hundred",
+    "Just over one thousand",
+    "fifteen thousand",
+    "thirty leagues, four days",
+    "five hundred at most",
+    "over fifty years",
+    "twenty-four hours",
+    "one tenth"
+  ]
+}
