@@ -18,7 +18,7 @@ modified: "2026-12-06"
 > **原句 1:** "There is so much footage from the casino, it takes us days to go through half. Luckily, the atmosphere isn’t as tense as it was before. … Give them sex and they forget everything else."
 
 **中文理解**：赌场的录像太多，几天才看完一半；好在气氛没有之前那么绷了。她给出一句几乎轻蔑的解释：男人就这么简单，给他们性，别的全忘。
-**关键词**：footage / isn’t as tense / Men are simple like that
+**关键词**：footage / isn’t as tense / Give them sex
 **为什么这样写**：开场不写她心里在想什么，先摆两件外部事实——看了几天、气氛松了——把一直绷着的那股劲按下去；第三句像随口一句评语，却把整层楼的男人归成一类。她把自己留在观察者的位置上，连情绪都不交代。
 **读者视角提示**：这句话听着像在说别人，其实也是她自己的活法：把关系简化成交换，她就不必解释自己为什么还坐在这张桌子前。注意「half」这个量词，调查并没有往前走，只是在耗时间。
 

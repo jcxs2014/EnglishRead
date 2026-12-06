@@ -25,7 +25,7 @@ modified: "2026-12-06"
 > **原句 2:** "“I’m not sure, but it was the only thing Jasper ever lost, and when he did, he turned his back on me, called me a traitor. He always said he should be the one working for Tobias,” I share."
 
 **中文理解**：他说自己也不确定，可那是 Jasper 唯一失去过的东西；丢了之后，Jasper 转身背对他，骂他是叛徒。Jasper 一直说，待在 Tobias 身边的人本该是自己。
-**关键词**：the only thing Jasper ever lost / turned my back / called me a traitor / working for Tobias
+**关键词**：the only thing Jasper ever lost / turned his back / called me a traitor / working for Tobias
 **为什么这样写**：一句推测后面紧跟两条证据，两条都出自他本人的记忆：一个动作（转身）、一个称呼（叛徒）。这一块没有形容词，全是 Jasper 说过什么、做过什么——他把弟弟的动机交给弟弟自己的话来交代。末句用 share 收，像在交出一件不太愿意拿出来的东西。
 **读者视角提示**：最刺人的是 called me a traitor 的位置：被骂的人是他，他没有反驳，只把这个词原样搬出来。前一句说「那是他唯一失去过的东西」，后一句说「他一直说该是他来干」，两句都站在弟弟的角度说话——他越讲越平，越说明这桩旧账从来没算清。
 
