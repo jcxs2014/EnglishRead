@@ -89,8 +89,8 @@
 | 79 | ch79 | Chapter 79 | Li Yen | 725 | 已写 | 870164f46 |
 | 80 | ch80 | Chapter 80 | Li Yen | 824 | 已写 | 4ff871807 |
 | 81 | ch81 | Chapter 81 | Li Yen | 801 | 已写 | d9ca0ef83 |
-| 82 | ch82 | Chapter 82 | Li Yen | 384 | 已写 | |
-| 83 | ch83 | Chapter 83 | Li Yen | 411 | 待写 |  |
+| 82 | ch82 | Chapter 82 | Li Yen | 384 | 已写 | 1702030a0 |
+| 83 | ch83 | Chapter 83 | Li Yen | 411 | 已写 | |
 | 84 | ch84 | Chapter 84 | Li Yen | 896 | 待写 |  |
 | 85 | ch85 | Chapter 85 | Li Yen | 644 | 待写 |  |
 | 86 | ch86 | Chapter 86 | Li Yen | 1033 | 待写 |  |
