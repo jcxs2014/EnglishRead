@@ -14,13 +14,13 @@ modified: "2026-12-06"
 
 ## 精读
 > **原句 1:** "I understood that the reason Sheriff Calloway had taken me out to the scene was more about Wilmot than my expertise, and though I didn’t want him feeling sorry for me, I was glad he’d gotten me out of bed."
-**中文理解**：Hazel 明白，Calloway 带她去现场，更多是因为她与 Wilmot 的关系，而不是因为她鉴骨的专业能力。她不愿警长替她难过，却又庆幸他把她从床上叫了起来。
+**中文理解**：Hazel 明白，Calloway 带她去现场，更多是因为 Wilmot，而不是因为她鉴骨的专业能力。她不愿警长替她难过，却又庆幸他把她从床上叫了起来。
 **关键词**：Sheriff Calloway / Wilmot / expertise / feeling sorry / out of bed
 **为什么这样写**：这句话把一场公事轻轻翻成私事：警长的动机不是“需要专家”，而是“因为 Wilmot”。Hazel 一边点破这一点，一边拒绝被当成需要怜悯的人；最后半句“glad he’d gotten me out of bed”又承认自己其实需要有人把她叫起来。自尊和脆弱在同一句里并存，人物的声音因此立住。
 **读者视角提示**：读这句要听出她话里的两层：一层是替警长解释，一层是替自己划界。她可以出力，但不愿被当成需要同情的对象；而最后半句的“glad”又泄露了她确实需要这次召唤。
 
 > **原句 2:** "My eyes went toward the Tumacácori mountains again, the Vulture Caves, a place that had been fodder for all kinds of local and evil fairytales, villains made of bats and blood-drinking killers. My father had loved hiking out to those caves. He’d been fascinated by the bats in the caves and their nightly exodus on their way to eat from the plentiful bounty of insects in and around The Wild."
-**中文理解**：她的目光又转向 Tumacácori 群山和 Vulture Caves。那地方是各种本地邪恶童话的素材，故事里有蝙蝠变的恶人，也有吸血杀手。父亲生前爱去那些洞穴徒步，痴迷洞里的蝙蝠，以及它们每晚成群飞出、去 The Wild 一带吃大量昆虫的习性。
+**中文理解**：她的目光又转向 Tumacácori 群山和 Vulture Caves。那地方是各种本地邪恶童话的素材，故事里有蝙蝠变的恶人，也有吸血杀手。父亲以前爱去那些洞穴徒步，痴迷洞里的蝙蝠，以及它们每晚成群飞出、去 The Wild 一带吃大量昆虫的习性。
 **关键词**：Tumacácori mountains / Vulture Caves / fairytales / nightly exodus / The Wild
 **为什么这样写**：先写“童话里的恶人”，再写父亲真实的爱好，两个画面叠在同一片山上：Vulture Caves 在旁人眼里是吓小孩的故事，在父亲眼里却是蝙蝠的观察地。蝙蝠的“nightly exodus”把黑暗、群体出动与捕食写成一种有秩序的美，这种美既解释父亲的沉迷，也让读者对他的洞穴经验产生不安。
 **读者视角提示**：注意叙述顺序：Hazel 先看山，再想起父亲。山与父亲的联系不是明说的，而是靠“父亲爱去这些洞穴”一句接上的；读者可以把 Vulture Caves 记成一个会反复回来的地点。“villains made of bats and blood-drinking killers”是当地传说的内容，不是事实判断。
