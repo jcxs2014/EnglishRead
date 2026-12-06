@@ -1,0 +1,55 @@
+{
+ "book": "the-bewitching-bookshop-by-tracy-corbett",
+ "chapter": "ch08",
+ "text": "notes/books/novels/the-bewitching-bookshop-by-tracy-corbett/text/ch08_chapter_7.txt",
+ "facts": [
+  {
+   "fact": "Remy 用打扫书店压住昨夜爆炸、向 Seb 坦白女巫身份与肩伤带来的失眠。",
+   "anchor": "Cleaning had never been Remy’s favourite job but today, it served a purpose and stopped her from overthinking.",
+   "start": 51,
+   "end": 161
+  },
+  {
+   "fact": "其他店主把当晚 7 点在 The Sugared Crumb 的欢迎派对请柬从门缝塞进书店。",
+   "anchor": "You are cordially invited to The Sugared Crumb at 7 p.m. this evening for an informal get-together to meet your new neighbours.",
+   "start": 3182,
+   "end": 3309
+  },
+  {
+   "fact": "Hudson 正申请对书店房产设押记，Remy 的去留可能不由自己决定。",
+   "anchor": "He was applying for a charge on the property.",
+   "start": 5677,
+   "end": 5722
+  },
+  {
+   "fact": "Remy 念出书名后，童书封面颜色流转、角色像睡醒一样伸展。",
+   "anchor": "Lifting the book in wonder, Remy read the title aloud, Giggles in the Kelp Forest, and watched as the colours on the cover shifted and swirled",
+   "start": 6397,
+   "end": 6539
+  },
+  {
+   "fact": "书页不再空白，被抽走的故事回到了书里。",
+   "anchor": "The pages were no longer blank.",
+   "start": 7412,
+   "end": 7443
+  },
+  {
+   "fact": "Seb 提出在欢迎派对上给 Remy 当 wingman，替她挡问题、化解可能的爆炸。",
+   "anchor": "I thought I’d stop by and see if you wanted me to act as your wingman.",
+   "start": 12472,
+   "end": 12542
+  },
+  {
+   "fact": "Seb 把一袋原本送慈善店的黑色衣物放在 Remy 门口，并留便条说 7 点回来。",
+   "anchor": "These were bagged up for the charity shop.",
+   "start": 17546,
+   "end": 17588
+  },
+  {
+   "fact": "Bella 问起火灾时，Seb 当众把责任揽到自己身上，没提 Remy。",
+   "anchor": "‘My fault for standing too close to the hob,’ Seb replied with a good-natured shrug.",
+   "start": 23910,
+   "end": 23994
+  }
+ ]
+}
