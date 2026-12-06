@@ -17,7 +17,7 @@ modified: "2026-12-06"
 > **原句 1:** "Admittedly, if I dive back into writing another romance novel, I couldn’t think of a more perfect “first time” for two librarians."
 
 **中文理解**：说实话，如果我以后真的再写一本言情小说，我想不出还有比"两个图书馆员的第一次"发生在卡片目录上更合适的设定。
-**关键词**：perfectionist and romantic / first time / two librarians
+**关键词**：another romance novel / first time / two librarians
 **为什么这样写**：这句是"把生活写成小说"的自觉：她一边经历，一边已经在想怎么写。注意"Admittedly"——她承认自己是个要电影感的人，然后反过来认定这个不浪漫的场景"非常合适"。这个转折说明她开始接受生活本来的样子，而不是电影里的样子。
 **读者视角提示**：注意"if I dive back into writing"——她还没开始写，但已经在为写作收集素材了。这是她恢复的第一个信号。
 

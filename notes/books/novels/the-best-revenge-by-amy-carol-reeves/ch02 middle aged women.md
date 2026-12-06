@@ -24,7 +24,7 @@ modified: "2026-12-06"
 > **原句 2:** "“You know what I mean, Han. They’re always getting together and drinking too much wine and watching PBS, and who’s that guy who plays the Mr. Darcy that all women over forty gush about?”"
 
 **中文理解**："你懂我意思，Han。她们总是凑在一起喝太多葡萄酒、看 PBS，还有那个演 Mr. Darcy、四十岁以上的女人都为之倾倒的家伙，他叫什么来着？"
-**关键词**：book clubs / PBS / Mr. Darcy / gush
+**关键词**：PBS / Mr. Darcy / gush / over forty
 **为什么这样写**：这段是 Chad 想象力的样品：他要写"中年女性"，脑子里却只有三个画面——酒、PBS、Mr. Darcy。三个画面全是消费场景，没有一个跟阅读有关；"gush about"更是把她们写成会尖叫的粉丝。最要命的是他说得理直气壮：他不觉得这是偏见，他觉得这是市场调研。
 **读者视角提示**：注意他连那个演员的名字都要问汉娜。他要讨好的读者，他一个也不认识。
 

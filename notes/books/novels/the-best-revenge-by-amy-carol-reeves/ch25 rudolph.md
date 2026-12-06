@@ -52,7 +52,7 @@ modified: "2026-12-06"
 > **原句 6:** "“I know. It’s just . . . I ignored so many red flags. And he didn’t just break my heart. He stole from me.”"
 
 **中文理解**："我知道。只是……我忽略了太多红旗。而且他不只是伤了我的心。他偷了我的东西。"
-**关键词**：red flags / not just break my heart / stole from me
+**关键词**：red flags / didn’t just break my heart / stole from me
 **为什么这样写**：这句是她第一次对 James 把事情说全：不是"他离开我"，是"他偷了我"。注意顺序——先说"我忽略了红旗"（自责），再说"他偷了"（定性）。她仍然把一部分责任揽在自己身上，这是她的老习惯。
 **读者视角提示**：注意 James 的反应是"Money?"——他第一反应是钱，说明在他心里"偷"还有别的可能；她的回答"我的书"才让事情落地。
 

@@ -24,7 +24,7 @@ modified: "2026-12-06"
 > **原句 2:** "“This comeuppance plan is getting Parent Trap-summer-camp-prank scary. Maybe gone too far . . .”"
 
 **中文理解**："这个报应计划越来越像《天生一对》里的夏令营恶作剧了。也许玩过头了……"
-**关键词**：Parent Trap / summer-camp-prank / gone too far
+**关键词**：Parent Trap / gone too far / scary
 **为什么这样写**：Alex 用一部儿童电影来给复仇定性，等于提醒她：你们现在的段位是"恶作剧"，不是"正义"。那个省略号很重要——他没有把话说死，把判断留给她。
 **读者视角提示**：注意"scary"这个词：他不是觉得好笑，是有点怕。这是全书第一次有盟友对计划表示不安。
 
