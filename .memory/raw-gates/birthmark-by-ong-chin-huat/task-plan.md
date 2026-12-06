@@ -32,8 +32,8 @@
 | 22 | ch22 | Chapter 22 | Nicole | 606 | 已写 | ec2b091ff |
 | 23 | ch23 | Chapter 23 | Li Yen | 566 | 已写 | b25dcf45d |
 | 24 | ch24 | Chapter 24 | Nicole | 480 | 已写 | fa0503049 |
-| 25 | ch25 | Chapter 25 | Li Yen | 666 | 已写 | |
-| 26 | ch26 | Chapter 26 | Cynthia | 673 | 待写 |  |
+| 25 | ch25 | Chapter 25 | Li Yen | 666 | 已写 | caf47fb29 |
+| 26 | ch26 | Chapter 26 | Cynthia | 673 | 已写 | |
 | 27 | ch27 | Chapter 27 | Nicole | 613 | 待写 |  |
 | 28 | ch28 | Chapter 28 | Nicole | 529 | 待写 |  |
 | 29 | ch29 | Chapter 29 | Li Yen | 1071 | 待写 |  |
