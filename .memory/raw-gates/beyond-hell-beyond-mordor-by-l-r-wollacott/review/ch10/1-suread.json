@@ -1,0 +1,71 @@
+{
+  "book": "beyond-hell-beyond-mordor-by-l-r-wollacott",
+  "chapter": "ch10",
+  "text": "notes/books/novels/beyond-hell-beyond-mordor-by-l-r-wollacott/text/ch10_igluk.txt",
+  "facts": [
+    {
+      "fact": "伊格鲁克是哈迪斯首个被强化的兽人法师，驼背仍高七英尺，肤色比普通兽人苍白得多。",
+      "anchor": "Bent at the shoulders, its skin was much paler than a normal orc, and although not the size of an Orka, he still stood seven feet high, even with the stoop.",
+      "start": 405,
+      "end": 561
+    },
+    {
+      "fact": "帐下各族首领各怀杀心：多数是兽人，配两名哥布林首领和一名奥尔卡，全靠处决与铁腕统御。",
+      "anchor": "All these horde captains were potential rivals. Most were orcs with two goblin-chiefs and one Orka, commanded through executions with a hand of iron.",
+      "start": 1026,
+      "end": 1175
+    },
+    {
+      "fact": "奥尔卡体型是普通兽人的两倍，由哈迪斯强化出智力，是哈迪斯的新宠，被当作最终击溃矮人的力量。",
+      "anchor": "In mass alone, an Orka was twice the size of a common orc and had been enhanced by Hades to permit some intelligence.",
+      "start": 2143,
+      "end": 2260
+    },
+    {
+      "fact": "法师当面点破哥布林首领的斥候被猎犬（hund）猎杀、且擅自攻打要塞北栅栏，质问其是否抗命。",
+      "anchor": "“I see hunds, my goblin friends, hunting your scouts. I see your scum failing to return,” the orc-mage spoke, snapping everyone’s eyes to him.",
+      "start": 3450,
+      "end": 3592
+    },
+    {
+      "fact": "被顶撞的哥布林首领被光泡托起，皮肤沸腾剥落、肌肉融化，最后一声无声爆炸中消失。",
+      "anchor": "A hand rose. The goblin’s words died in his mouth as a bubble of light surrounded him, lifting him into the air.",
+      "start": 5212,
+      "end": 5324
+    },
+    {
+      "fact": "法师命余下哥布林首领转告死者副手接任，并派斥候全力前出至北面河流、通往国王要塞的桥。",
+      "anchor": "“Inform that scum’s second he is now in command,” the Mage spat at the remaining goblin-chief. “I want the scouts out in force ahead of the main column as far as the river to our north where a bridge leads to the King’s Fort.",
+      "start": 5806,
+      "end": 6031
+    },
+    {
+      "fact": "奥尔卡队长手按剑柄似要动手，最终忍住转身走开；其姓名保密，法师因此嗅到危险却暂不动他。",
+      "anchor": "The captain’s hand visibly moved to the hilt of his sword, and it looked as though Igluk was about to remove another challenger, when the captain thought better of it and walked away.",
+      "start": 7574,
+      "end": 7757
+    },
+    {
+      "fact": "伊格鲁克距桥上仅五里格；他此前藏身戈布利六个月，趁哈祖玛率军北上山口时出海来袭。",
+      "anchor": "When Lord Khazumar had suddenly gathered and marched into the far northern mountain passes it was the opportunity he had been waiting for, and he set sail from Gobli, where he had been hidden for six months.",
+      "start": 8754,
+      "end": 8961
+    }
+  ],
+  "relations": [
+    "Igluk—Hades：伊格鲁克是哈迪斯首位强化的兽人法师，终生受其注视，失败即受剧痛甚至处死",
+    "Igluk—两名哥布林首领：以恐惧与当众处决统御，其中一人被光泡处决",
+    "Igluk—奥尔卡队长：彼此敌视；队长由哈迪斯直接任命，法师想杀而不能",
+    "Hades—奥尔卡：奥尔卡是哈迪斯的新宠与试验部队，五百人此战即为向哈迪斯证明战力",
+    "Khazumar—矮人军队：率主力北上进入远北山口，给伊格鲁克留下可乘之机"
+  ],
+  "numbers": [
+    "seven feet high",
+    "two goblin-chiefs and one Orka",
+    "twice the size of a common orc",
+    "five hundred Orka",
+    "five leagues or so",
+    "six months",
+    "barely two thousand dwarves"
+  ]
+}
