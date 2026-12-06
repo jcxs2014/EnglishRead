@@ -1,0 +1,54 @@
+{
+  "chapter": "ch43",
+  "source": "text/ch43_chapter_42.txt",
+  "facts": [
+    {
+      "fact": "佩吉特与米西从彭里斯机场驱车前往格里泽代尔庄园，门口标牌写着“OFFICERS’ P.O.W. CAMP NO. 1, GRIZEDALE HALL”（军官战俘一号营）。",
+      "anchor": "OFFICERS’ P.O.W. CAMP NO. 1, GRIZEDALE HALL",
+      "start": 2920,
+      "end": 2963
+    },
+    {
+      "fact": "佩吉特告诉米西，这个营地里关着潜艇兵，他们穿着英军制服，因为沾满油污的德军制服不像样。",
+      "anchor": "Submarine crews. They were all we had when the place opened",
+      "start": 2569,
+      "end": 2628
+    },
+    {
+      "fact": "银发上校福克纳拄着手杖自我介绍，米西后来才注意到他的右腿是假肢。",
+      "anchor": "Missie register that Faulkner’s right leg was prosthetic.",
+      "start": 4718,
+      "end": 4775
+    },
+    {
+      "fact": "福克纳对波勒上尉说足球已经送到、比赛定在周六，随即把战俘们赶去外面踢球。",
+      "anchor": "The football has arrived. The game is on for Saturday.",
+      "start": 6337,
+      "end": 6391
+    },
+    {
+      "fact": "佩吉特在审问杜克海姆中尉时陈述：他昨夜从东海岸被押来，前一天凌晨 0100 到 0800 之间被击落。",
+      "anchor": "shot down some time between 0100 and 0800 hours yesterday morning",
+      "start": 7766,
+      "end": 7831
+    },
+    {
+      "fact": "佩吉特指控杜克海姆可能不是飞行员，而是冒充德国空军军官、借空袭掩护空降的间谍。",
+      "anchor": "lame duck of the Luftwaffe, but Herr Durkheim the spy",
+      "start": 9163,
+      "end": 9216
+    },
+    {
+      "fact": "杜克海姆掏出身份牌，自称是第 3 中队、第 210 试验大队的少尉，驾驶单座梅塞施密特 109 战斗机，不是多尼尔轰炸机的后座机枪手。",
+      "anchor": "I am Leutnant Durkheim of Staffel 3, Erprobungsgruppe 210.",
+      "start": 9492,
+      "end": 9550
+    },
+    {
+      "fact": "佩吉特最后骂杜克海姆是“失败的梅塞施密特飞行员”，让他滚去踢球。",
+      "anchor": "Piss off and play football, Lieutenant Durkheim, failed Messerschmitt pilot.",
+      "start": 9844,
+      "end": 9920
+    }
+  ]
+}

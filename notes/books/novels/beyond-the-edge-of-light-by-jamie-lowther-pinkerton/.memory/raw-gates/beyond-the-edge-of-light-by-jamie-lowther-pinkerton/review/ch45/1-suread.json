@@ -1,0 +1,54 @@
+{
+  "chapter": "ch45",
+  "source": "text/ch45_chapter_44.txt",
+  "facts": [
+    {
+      "fact": "星期二中午，佩吉特告诉米西，今天要审的三个人里有一个必须死，米西因此恨他。",
+      "anchor": "ONE OF THE THREE MEN THEY WERE TO INTERROGATE TODAY WAS going to die.",
+      "start": 40,
+      "end": 109
+    },
+    {
+      "fact": "战前格伦磨坊在奥尔德姆雇了三千人，如今机器大厅里摆了足够关押六千名战俘的床铺。",
+      "anchor": "Glen Mill employed three thousand people in Oldham.",
+      "start": 664,
+      "end": 715
+    },
+    {
+      "fact": "米西面前的便笺上写着佩吉特口授的六个问题，佩吉特装好遮光帘，只留她周围一圈黄光。",
+      "anchor": "she had scribbled half a dozen questions, dictated to her by Paget",
+      "start": 1064,
+      "end": 1130
+    },
+    {
+      "fact": "战俘编号 2066 的飞行员哈特曼被戴上手铐押进来，他生于 1922 年 5 月 3 日，隶属第三轰炸机联队。",
+      "anchor": "Prisoner two-zero-six-six, Fly-ger Hartmann, ma’am.",
+      "start": 2887,
+      "end": 2938
+    },
+    {
+      "fact": "米西看出哈特曼最多五英尺五英寸，比尸体旁发现的衣服矮太多，因此确认他不是要处决的人。",
+      "anchor": "He’s a couple of inches shorter than me – five-five at most.",
+      "start": 5075,
+      "end": 5135
+    },
+    {
+      "fact": "哈特曼供称自己是机鼻里的投弹手，飞机坠海后飞行员尸体堵住出口，是一名军士把他救了出来。",
+      "anchor": "The unteroffizier.’ The blood-shot eyes met hers. ‘He saved me.",
+      "start": 7083,
+      "end": 7146
+    },
+    {
+      "fact": "佩吉特低声要米西继续问、他要看到更多眼泪，米西此刻恨透了他。",
+      "anchor": "keep going. I want more tears.’",
+      "start": 6041,
+      "end": 6072
+    },
+    {
+      "fact": "佩吉特追问是鲍尔还是米特尔施滕，哈特曼听到这两个名字后不再回答。",
+      "anchor": "Which one? Bauer or Mittelsten? Ask him.",
+      "start": 7252,
+      "end": 7292
+    }
+  ]
+}

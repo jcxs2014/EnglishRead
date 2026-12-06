@@ -1,0 +1,54 @@
+{
+  "chapter": "ch44",
+  "source": "text/ch44_chapter_43.txt",
+  "facts": [
+    {
+      "fact": "星期一晚，两人南下途中在里布尔代尔的乡间旅店歇脚，吃过简单的晚饭后各自回房。",
+      "anchor": "THEY BROKE THE JOURNEY SOUTH AT A ROADSIDE INN IN RIBBLESDALE.",
+      "start": 44,
+      "end": 106
+    },
+    {
+      "fact": "佩吉特抓住米西的手肘，把她强行推进她的房间，又把她按坐在床上，命令她坐下。",
+      "anchor": "gripping her elbow, forced her into her room",
+      "start": 1516,
+      "end": 1560
+    },
+    {
+      "fact": "米西指责佩吉特冷血杀害战俘，佩吉特直接承认：“不，我不否认。”",
+      "anchor": "‘No. I don’t deny it.’",
+      "start": 2731,
+      "end": 2753
+    },
+    {
+      "fact": "佩吉特辩称如果德国人获胜，他们就会奴役英国人，所以为了保住自由可以不惜一切。",
+      "anchor": "If the Germans win, they enslave us.",
+      "start": 2126,
+      "end": 2162
+    },
+    {
+      "fact": "佩吉特说数百万人不会坚持战斗，宁愿求和以保住自己的家、妻子、孩子，甚至不让女儿被强奸。",
+      "anchor": "Keep my home safe, my wife, my children alive … my daughter from being raped?",
+      "start": 4219,
+      "end": 4296
+    },
+    {
+      "fact": "佩吉特警告米西，绝不能让人知道“希格尔街”发生了什么。",
+      "anchor": "No one can ever know what happened at Shingle Street.",
+      "start": 4996,
+      "end": 5049
+    },
+    {
+      "fact": "佩吉特留下的话是：她只需记住“目的证明手段正当”。",
+      "anchor": "All that you need to remember is that the ends justify the means.",
+      "start": 5170,
+      "end": 5235
+    },
+    {
+      "fact": "米西问杜克海姆会怎样，佩吉特回答“什么也不会发生，他不是我们要找的人”。",
+      "anchor": "‘Nothing. He’s not our man.’",
+      "start": 5519,
+      "end": 5547
+    }
+  ]
+}

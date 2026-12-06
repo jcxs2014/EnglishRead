@@ -1,0 +1,54 @@
+{
+  "chapter": "ch12",
+  "source": "text/ch12_chapter_11.txt",
+  "facts": [
+    {
+      "fact": "米西深夜抵达布莱切利园车站，向RTO小屋报到，被要求次晨0800时到主楼见安德森少校",
+      "anchor": "report to Major Anderson at the Main House at 0800 hours",
+      "start": 3740,
+      "end": 3796
+    },
+    {
+      "fact": "米西住进申利路27号，房东詹宁斯太太规定每周只能洗两次澡",
+      "anchor": "Bathroom in here. Two a week.",
+      "start": 5333,
+      "end": 5362
+    },
+    {
+      "fact": "隔壁房客伊薇从外交部临时借调来此，警告米西不要打听布莱切利园在做什么",
+      "anchor": "Foreign Office. There’s a crowd of us here on temporary attachment.",
+      "start": 9437,
+      "end": 9504
+    },
+    {
+      "fact": "米西的父亲来信告知开战后德籍人士将被拘留，施密特奶奶最终决定回德国投靠柯尼斯堡的妹妹",
+      "anchor": "Nana Schmidt would go home to Germany.",
+      "start": 14027,
+      "end": 14065
+    },
+    {
+      "fact": "靠父亲外交部朋友帮忙，施密特奶奶订到一艘美国货轮的付费舱位，从伦敦Pool码头驶往柯尼斯堡",
+      "anchor": "passage was secured aboard an American freighter",
+      "start": 14125,
+      "end": 14173
+    },
+    {
+      "fact": "米西应《Evening Standard》征聘德语志愿者的广告，到霍尔本附近Bloomsbury House的难民儿童运动机构面试",
+      "anchor": "It called for volunteers who spoke German",
+      "start": 15519,
+      "end": 15560
+    },
+    {
+      "fact": "该机构六年间已从德国救出近九千名犹太儿童，安置到英国家庭或海滨空营",
+      "anchor": "almost nine thousand had been evacuated from the Reich",
+      "start": 16098,
+      "end": 16152
+    },
+    {
+      "fact": "米西凭比菲留下的伦敦电话联系上他，经国王查尔斯街口笔译测试后被录用，奉命乘当晚七点尤斯顿列车出发",
+      "anchor": "take the seven p.m. train from Euston that same evening",
+      "start": 21092,
+      "end": 21147
+    }
+  ]
+}

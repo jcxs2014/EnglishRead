@@ -1,0 +1,54 @@
+{
+  "chapter": "ch11",
+  "source": "text/ch11_chapter_10.txt",
+  "facts": [
+    {
+      "fact": "1940年5月10日0500时，朗格告知康拉德因顺风提前到达，释放点改为Bravo，由温策尔领队",
+      "anchor": "Release point Bravo, repeat Bravo. Wenzel leads.",
+      "start": 783,
+      "end": 831
+    },
+    {
+      "fact": "埃本埃马尔要塞驻军一千三百人，配有地下铁路、医院、电影院与紫外线室，可数日不见阳光",
+      "anchor": "the thirteen hundred men of the garrison could go days without seeing the sun",
+      "start": 2345,
+      "end": 2422
+    },
+    {
+      "fact": "希特勒于前一年十月召见伞兵之父库尔特·施图登特将军，命其解决埃本埃马尔要塞",
+      "anchor": "had been summoned by Hitler to a secret meeting the previous October",
+      "start": 3015,
+      "end": 3083
+    },
+    {
+      "fact": "“花岗岩”突击群共八十八人，维齐希前一晚九点下令睡觉，无人真正服从",
+      "anchor": "None of the eighty-eight men of Storm Group Granite managed to obey the order",
+      "start": 4130,
+      "end": 4207
+    },
+    {
+      "fact": "康拉德脚下是五十公斤的空心装药，因高度保密，每小队只在捷克对混凝土试爆过一次",
+      "anchor": "the fifty-kilogram dome of high explosive between his feet",
+      "start": 7610,
+      "end": 7668
+    },
+    {
+      "fact": "二十岁的猎兵韦伯在机上凝视新婚妻子的照片，康拉德对韦伯说自己没有心上人",
+      "anchor": "Weber, the twenty-year-old jäger to his left",
+      "start": 11585,
+      "end": 11629
+    },
+    {
+      "fact": "康拉德与诺伊曼把装药安在75毫米炮台穹顶上引爆，他拍着诺伊曼的肩大笑说真他妈的成了",
+      "anchor": "He slapped Neumann’s shoulder and laughed. ‘It fucking worked!’",
+      "start": 17163,
+      "end": 17226
+    },
+    {
+      "fact": "清点人员时韦伯失踪，阿贝尔斯摇头；康拉德拇指摩挲胸前口袋里米西的照片",
+      "anchor": "Conrad traced a thumb over the hard edge of Missie’s photograph",
+      "start": 17828,
+      "end": 17891
+    }
+  ]
+}

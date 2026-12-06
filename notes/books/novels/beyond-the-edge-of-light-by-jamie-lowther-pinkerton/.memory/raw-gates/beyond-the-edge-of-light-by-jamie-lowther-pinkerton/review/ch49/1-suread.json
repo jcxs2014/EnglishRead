@@ -1,0 +1,36 @@
+{
+  "chapter": "ch49",
+  "source": "text/ch49_epilogue.txt",
+  "facts": [
+    {
+      "fact": "2019 年，Charlie 坐在昏暗房间里，空档案夹放在脚边，文件堆在膝上和沙发上。",
+      "anchor": "CHARLIE SITS WITH THE EMPTY FILE at his feet",
+      "start": 43,
+      "end": 87
+    },
+    {
+      "fact": "Charlie 看着那个他以为熟悉的女人的侧影：她已闭眼打盹，还把那张旧照片靠在水瓶上，夹在祖父照片和全家度假照之间。",
+      "anchor": "to prop the worn photograph against the vase",
+      "start": 375,
+      "end": 419
+    },
+    {
+      "fact": "Charlie 透过窗外光秃的树枝，看见高速公路上高峰时段一动不动的车灯。",
+      "anchor": "he sees the stationary lights of the rush-hour traffic on the autobahn",
+      "start": 647,
+      "end": 717
+    },
+    {
+      "fact": "日记记载东萨福克海岸发布红色警报，他们在砖墙后挖射击孔，面对 Aldeburgh 沼泽布防。",
+      "anchor": "a red alert was declared along the East Suffolk coast",
+      "start": 827,
+      "end": 880
+    },
+    {
+      "fact": "这段文字出自 1940 年 9 月 1 日十八岁的 Ronald Ashford 的日记，他当时在东萨福克 Aldeburgh 排的地方自卫队服役。",
+      "anchor": "– from the diary of eighteen-year-old Ronald Ashford",
+      "start": 1245,
+      "end": 1297
+    }
+  ]
+}
