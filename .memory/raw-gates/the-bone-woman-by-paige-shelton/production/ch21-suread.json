@@ -1,0 +1,55 @@
+{
+ "book": "the-bone-woman-by-paige-shelton",
+ "chapter": "ch21",
+ "text": "notes/books/mystery-thriller/the-bone-woman-by-paige-shelton/text/ch21_chapter_21.txt",
+ "facts": [
+  {
+   "fact": "Graham 在 25 分钟后到达，身上、衣服和帽子上都沾满泥垢。",
+   "anchor": "GRAHAM ARRIVED TWENTY-FIVE minutes later. He and his clothes and cap were caked in grime.",
+   "start": 36,
+   "end": 125
+  },
+  {
+   "fact": "搜寻将近两个小时后，Graham 熄火、两人拿水时，Hazel 觉得自己听见了一声像人发出的呻吟。",
+   "anchor": "But as Graham cut the engine and we both reached for our water bottles, I thought I heard something that sounded like a human groan.",
+   "start": 1518,
+   "end": 1650
+  },
+  {
+   "fact": "他们找到的 Jerry Smoot 还活着，但已经奄奄一息。",
+   "anchor": "Jerry Smoot was alive, but barely.",
+   "start": 2812,
+   "end": 2846
+  },
+  {
+   "fact": "Graham 用卫星电话要求派直升机，把 Jerry 立刻送去 Tucson 接受治疗。",
+   "anchor": "“Send a chopper. We have a man who needs to get to Tucson for medical attention immediately.",
+   "start": 3572,
+   "end": 3664
+  },
+  {
+   "fact": "Jerry 断续告诉 Hazel，他看见了那个人，那个人打了他。",
+   "anchor": "“I saw … he hit me.”",
+   "start": 5680,
+   "end": 5700
+  },
+  {
+   "fact": "Jerry 又说出“不是。骨头。警察。他……”，随后再次陷入半昏迷。",
+   "anchor": "“No. Bones. Police. He …”",
+   "start": 5958,
+   "end": 5983
+  },
+  {
+   "fact": "Hazel 在轮胎印附近的土里发现一条半埋着的金链，上面挂着金坠子。",
+   "anchor": "Half buried in the dirt was a gold chain with a gold medallion hanging on it.",
+   "start": 7602,
+   "end": 7679
+  },
+  {
+   "fact": "坠子上的图案是一只手的雕刻，但只剩骨头。",
+   "anchor": "It was a carved etching of a hand—but just the bones.",
+   "start": 8162,
+   "end": 8215
+  }
+ ]
+}
