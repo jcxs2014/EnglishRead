@@ -1,0 +1,49 @@
+{
+ "book": "birthmark-by-ong-chin-huat",
+ "chapter": "ch02",
+ "text": "notes/books/novels/birthmark-by-ong-chin-huat/text/ch02_chapter_2_cynthia_au_yong.txt",
+ "facts": [
+  {
+   "fact": "Cynthia Au-Yong's first pregnancy nearly killed her.",
+   "anchor": "Cynthia Au-Yong’s first pregnancy had nearly killed her.",
+   "start": 30,
+   "end": 86
+  },
+  {
+   "fact": "Silas's birth was hard-won, and her husband Ting Mun Lee does not want to repeat it.",
+   "anchor": "There was no doubt that Silas’ birth was a hard-won triumph, and Ting Mun Lee had no desire to repeat the experience.",
+   "start": 167,
+   "end": 284
+  },
+  {
+   "fact": "Cynthia sees motherhood as a duty expected of her, and accepts it as right.",
+   "anchor": "For her, motherhood was a duty, something expected of her—and rightly so.",
+   "start": 510,
+   "end": 583
+  },
+  {
+   "fact": "When Silas turns five, she starts enquiring about adoption.",
+   "anchor": "When Silas turned five, she began making enquiries about adoption.",
+   "start": 1495,
+   "end": 1561
+  },
+  {
+   "fact": "Mun Lee, an engineering graduate, expands his father's spare-parts business and twice saves it from bankruptcy.",
+   "anchor": "Gradually, Mun Lee, equipped with an engineering degree, had expanded the supplier network, modernized the accounts, and steered the company away from the brink of bankruptcy not once but twice.",
+   "start": 2454,
+   "end": 2648
+  },
+  {
+   "fact": "At the beautician's, she hears of a young couple in Cheras with newborn identical twin daughters who intend to give one away.",
+   "anchor": "A friend of the beautician’s aunt knew of a young couple in Cheras who had just delivered identical twin daughters. They intended to give one away.",
+   "start": 3638,
+   "end": 3785
+  },
+  {
+   "fact": "She takes down the phone number immediately after her facial.",
+   "anchor": "When the facial ended, she took down the number immediately.",
+   "start": 3994,
+   "end": 4054
+  }
+ ]
+}
