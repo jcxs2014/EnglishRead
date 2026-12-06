@@ -99,7 +99,7 @@
 | 89 | ch89 | Chapter 89 | Li Yen | 723 | 已写 | c4c3b7fd0 |
 | 90 | ch90 | Chapter 90 | Li Yen | 703 | 已写 | 319340c69 |
 | 91 | ch91 | Chapter 91 | Li Yen | 783 | 已写 | d88fa0b37 |
-| 92 | ch92 | Chapter 92 | Li Yen | 487 | 已写 | |
-| 93 | ch93 | Chapter 93 | Li Yen | 639 | 待写 |  |
+| 92 | ch92 | Chapter 92 | Li Yen | 487 | 已写 | d5dbd19f2 |
+| 93 | ch93 | Chapter 93 | Li Yen | 639 | 已写 | |
 | 94 | ch94 | Chapter 94 | Li Yen | 611 | 待写 |  |
 | 95 | ch95 | Chapter 95 | Li Yen | 422 | 待写 |  |
