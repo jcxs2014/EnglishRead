@@ -1,0 +1,73 @@
+{
+ "book": "the-bewitching-bookshop-by-tracy-corbett",
+ "chapter": "ch18",
+ "text": "notes/books/novels/the-bewitching-bookshop-by-tracy-corbett/text/ch18_chapter_17.txt",
+ "facts": [
+  {
+   "fact": "凌晨四点，店主们（Theo、Evander、Flossie、Bella、Lonnie、Seb）冒雨来到书店",
+   "anchor": "It was 4 a.m., still dark and too early for visitors",
+   "start": 2555,
+   "end": 2607
+  },
+  {
+   "fact": "Lonnie 向 Remy 坦白：他们也有法力",
+   "anchor": "We do have powers",
+   "start": 5692,
+   "end": 5709
+  },
+  {
+   "fact": "他们因 Covenment 规定不能向任何人透露魔法，即使对方也是同类",
+   "anchor": "We’re not allowed to disclose our magic to anyone",
+   "start": 7230,
+   "end": 7279
+  },
+  {
+   "fact": "Bella 说全镇都投票让 Remy 留下",
+   "anchor": "We all voted for you to stay",
+   "start": 4343,
+   "end": 4371
+  },
+  {
+   "fact": "Lonnie 说必须一致同意，Hudson 一票否决",
+   "anchor": "But it has to be a unanimous decision",
+   "start": 4377,
+   "end": 4414
+  },
+  {
+   "fact": "Evander 用魔法修复书店的水损",
+   "anchor": "Liquid Repair!",
+   "start": 9283,
+   "end": 9297
+  },
+  {
+   "fact": "Seb 用魔法修复室内，Remy 才知道他也是巫师",
+   "anchor": "Interior Restoration!",
+   "start": 11559,
+   "end": 11580
+  },
+  {
+   "fact": "众人围圈施咒复活橡树，Remy 也加入",
+   "anchor": "Nature Renewal!",
+   "start": 14282,
+   "end": 14297
+  },
+  {
+   "fact": "Remy 握着 Seb 的手说「我再也不会信你」",
+   "anchor": "I’ll never trust you again",
+   "start": 13179,
+   "end": 13205
+  },
+  {
+   "fact": "Seb 说 Celeste 是他在岛上的主要导师",
+   "anchor": "She was my primary mentor on the island",
+   "start": 19102,
+   "end": 19141
+  },
+  {
+   "fact": "Remy 最后对 Seb 说「我本可以爱上你」，然后关门",
+   "anchor": "I could’ve loved you",
+   "start": 22746,
+   "end": 22766
+  }
+ ]
+}
