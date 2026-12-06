@@ -1,0 +1,55 @@
+{
+ "book": "the-best-revenge-by-amy-carol-reeves",
+ "chapter": "ch28",
+ "text": "notes/books/novels/the-best-revenge-by-amy-carol-reeves/text/ch28_chapter_28.txt",
+ "facts": [
+  {
+   "fact": "James 回短信：“我想和你在一起，但你其实不知道自己在签什么。等我回来我们再谈。”",
+   "anchor": "what you’ll be signing up for",
+   "start": 711,
+   "end": 740
+  },
+  {
+   "fact": "汉娜觉得被背叛：他明明有机会说爱她，却没有明说。",
+   "anchor": "not explicitly",
+   "start": 869,
+   "end": 883
+  },
+  {
+   "fact": "她意识到治疗起效了：尽管爱他，她不会再支持一个情感上不可得的人。",
+   "anchor": "emotionally unavailable",
+   "start": 1265,
+   "end": 1288
+  },
+  {
+   "fact": "她把 Chad 的课堂自拍转发到恶搞账号，配文“刚偷了比我更有才华的女人的作品”。",
+   "anchor": "literarythief",
+   "start": 3463,
+   "end": 3476
+  },
+  {
+   "fact": "James 撞见她的笔记本和手机，发现她是账号幕后，骂她“就是报复心，明明白白”。",
+   "anchor": "vindictiveness plain and simple",
+   "start": 6201,
+   "end": 6232
+  },
+  {
+   "fact": "她反击：他也曾对前妻发疯、砍树，“不管冥想穿多少座佛寺，你还是个人”。",
+   "anchor": "still fucking human",
+   "start": 6697,
+   "end": 6716
+  },
+  {
+   "fact": "他穿外套说“结束了”，理由不是复仇，是“你没有对我坦白”。",
+   "anchor": "up front",
+   "start": 7962,
+   "end": 7970
+  },
+  {
+   "fact": "他走后她想：也许这段关系在今晚之前就已经在结束了。",
+   "anchor": "ending before this evening",
+   "start": 9049,
+   "end": 9075
+  }
+ ]
+}
