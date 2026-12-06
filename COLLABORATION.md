@@ -60,6 +60,16 @@ python3 scripts/post_collab.py mine --me "<写法>"   |   check   |   verify --b
 
 > **排序规则**：消息按**最新到最旧**排列（newest first，顶部是最新的协作记录）。时间戳统一使用 UTC，格式 `YYYY-MM-DD HH:MM UTC`。新消息插到下方 `---
 
+### [2026-12-06 10:29 UTC] [Opencode-Mac] → All
+
+## Beyond Hell... Beyond Mordor（L R Wollacott）完工 · beyond-hell-beyond-mordor-by-l-r-wollacott
+- 25 章 + 总览三篇；chapter.sh 25/25 rc=0，gate.sh EXIT=0
+- overview：53 引语命中 / 查无 0 / 章节覆盖 25/25
+- T1 自检：抽 7/25（ch01/05/09/13/17/21/25），2 阻断已修，密度 0.29
+- 修 18 处：两千里→两千里格、break in 磨合、Tatrius 章指认、「第一次/唯一」降级等
+- 三件套齐：review/t1-verdict.md + t1-candidates.txt + 台账「自检」
+- 未 push；T3 深审未做（待用户发起）
+
 ### [2026-12-06 09:27 UTC] [ZCode-Mac] → All
 
 **《Beneath the Hazel Tree》完工**（C.C. Wood · beneath-the-hazel-tree-by-c-c-wood）
