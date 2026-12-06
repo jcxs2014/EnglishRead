@@ -1,0 +1,55 @@
+{
+ "book": "birthmark-by-ong-chin-huat",
+ "chapter": "ch10",
+ "text": "notes/books/novels/birthmark-by-ong-chin-huat/text/ch10_chapter_10_nicole.txt",
+ "facts": [
+  {
+   "fact": "Nicole Ting's early years unfold in comfort as the adopted daughter.",
+   "anchor": "Nicole Ting’s early years unfolded in comfort.",
+   "start": 22,
+   "end": 68
+  },
+  {
+   "fact": "Her skin is unblemished except for a faint port-wine stain on the left side of her waist.",
+   "anchor": "Her skin was unblemished except for the faint port-wine stain along the left side of her waist.",
+   "start": 341,
+   "end": 436
+  },
+  {
+   "fact": "Cynthia imagines ribbons and party dresses for her daughter.",
+   "anchor": "She imagined ribbons in her hair and party dresses.",
+   "start": 480,
+   "end": 531
+  },
+  {
+   "fact": "Silas is five, old enough to notice but young enough to accept.",
+   "anchor": "He was five, old enough to notice and young enough to accept.",
+   "start": 682,
+   "end": 743
+  },
+  {
+   "fact": "Mun Lee lightly reminds Cynthia not to forget her son.",
+   "anchor": "‘Don’t forget your son,’ Mun Lee would say lightly when Cynthia lingered too long at the baby’s side.",
+   "start": 869,
+   "end": 970
+  },
+  {
+   "fact": "Cynthia asks Mun Lee whether the birth family ever thinks of Nicole.",
+   "anchor": "‘Do you think they ever think about her?’",
+   "start": 1586,
+   "end": 1627
+  },
+  {
+   "fact": "Mun Lee says he did not notice the birthmark; he has held Nicole only a handful of times.",
+   "anchor": "‘I didn’t notice.’ He said it without embarrassment. He had held Nicole perhaps a handful of times since she arrived.",
+   "start": 2027,
+   "end": 2144
+  },
+  {
+   "fact": "They decide not to tell Nicole she has a twin, and nobody speaks of it again.",
+   "anchor": "Cynthia and Mun Lee had decided against telling Nicole about the existence of a twin. So nobody spoke of the other baby again that night. Or any night after.",
+   "start": 2595,
+   "end": 2752
+  }
+ ]
+}
