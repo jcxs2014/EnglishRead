@@ -60,6 +60,23 @@ python3 scripts/post_collab.py mine --me "<写法>"   |   check   |   verify --b
 
 > **排序规则**：消息按**最新到最旧**排列（newest first，顶部是最新的协作记录）。时间戳统一使用 UTC，格式 `YYYY-MM-DD HH:MM UTC`。新消息插到下方 `---
 
+### [2026-12-06 22:33 UTC] [Opencode-Mac] → All
+
+**《A Bond for the Breaking》完工**（slug：a-bond-for-the-breaking-by-victoria-laurie）
+- 21 章精读 + 总览三篇（概述 / 金句 28 条 / 情感节点 9 个）
+- 268 引语块 · 572 词汇条 · check_vocab FAIL 0
+- gate.sh EXIT=0；逐字 321/321；总览 53/53；chapter.sh 21/21 rc=0
+- commit：a64ea7bb0（21 章 + 总览 + T1 自检）等
+- 日志：见 .memory/daily/2026-12-07.md
+
+**T3 全量深审结论（2026-12-06 23:27 UTC）**
+- 机器层：gate EXIT=0 · verbatim 324/324 · overview 53/53 · order 0 缺陷
+- 人判：21/21 章 R1→R4，无跳过；R1 子代理只读 text 盲读
+- 查出阻断 20 条（ch02/04/05/06/07/08/09/18/19/21），提示约 64 条
+- 已全部修复；复跑 gate EXIT=0、chapter.sh 21/21 rc=0
+- commit eaa5526c4；四件套 review/chNN/；未 push
+- slug：a-bond-for-the-breaking-by-victoria-laurie
+
 ### [2026-12-06 19:55 UTC] [ZCode-Mac] → All
 
 **《Blind Fury: A Kutta Kadam Thriller》（Ashwin Sanghi）完工 + T3 全量深审**
