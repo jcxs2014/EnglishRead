@@ -1,0 +1,105 @@
+# 任务表 · Birthmark (Ong Chin Huat)
+
+- 体裁 novels 长篇 · 95 章（Chapter 1–95，epub 97 内容页 − 2 前置页）· 总览三篇
+- 批次节奏：长篇约 1 章/批；每章 `chapter.sh` rc=0 立即提交，再开下一章；每批前 `gate.sh`
+- 语料：`text/` 95 件，`verify_corpus.py` PASS（--expect 95，来源：epub spine 97 内容页 − 2 前置页；余 95 页首行 Chapter 1..95）
+- 形态：H1 `# NN. Chapter N`；导航 5 项（一句话概括 / 情感弧线位置 / Tropes 兑现/反转 / 人物弧线 / 叙事手法）；4 子项
+- 主线：双生姐妹出生后被分开抚养，Siew Kah Lai 的女儿们（Li Yen / Nicole 等视角）多年后的命运交汇
+
+| 批 | 章 | 原文标题 | POV | 词数 | 状态 | commit |
+|---|---|---|---|---|---|---|
+| 1 | ch01 | Chapter 1 | Siew Kah Lai | 675 | 已写 | 见 git log |
+| 2 | ch02 | Chapter 2 | Cynthia Au Yong | 686 | 待写 |  |
+| 3 | ch03 | Chapter 3 | Kah Lai | 860 | 待写 |  |
+| 4 | ch04 | Chapter 4 | Cynthia | 459 | 待写 |  |
+| 5 | ch05 | Chapter 5 | Kah Lai | 694 | 待写 |  |
+| 6 | ch06 | Chapter 6 | Cynthia | 429 | 待写 |  |
+| 7 | ch07 | Chapter 7 | Li Yen | 777 | 待写 |  |
+| 8 | ch08 | Chapter 8 | Cynthia | 443 | 待写 |  |
+| 9 | ch09 | Chapter 9 | Li Yen | 514 | 待写 |  |
+| 10 | ch10 | Chapter 10 | Nicole | 480 | 待写 |  |
+| 11 | ch11 | Chapter 11 | Nicole | 406 | 待写 |  |
+| 12 | ch12 | Chapter 12 | Li Yen | 445 | 待写 |  |
+| 13 | ch13 | Chapter 13 | Li Yen | 638 | 待写 |  |
+| 14 | ch14 | Chapter 14 | Nicole | 549 | 待写 |  |
+| 15 | ch15 | Chapter 15 | Li Yen | 505 | 待写 |  |
+| 16 | ch16 | Chapter 16 | Nicole | 456 | 待写 |  |
+| 17 | ch17 | Chapter 17 | Li Yen | 495 | 待写 |  |
+| 18 | ch18 | Chapter 18 | Nicole | 460 | 待写 |  |
+| 19 | ch19 | Chapter 19 | Li Yen | 624 | 待写 |  |
+| 20 | ch20 | Chapter 20 | Nicole | 559 | 待写 |  |
+| 21 | ch21 | Chapter 21 | Li Yen | 729 | 待写 |  |
+| 22 | ch22 | Chapter 22 | Nicole | 606 | 待写 |  |
+| 23 | ch23 | Chapter 23 | Li Yen | 566 | 待写 |  |
+| 24 | ch24 | Chapter 24 | Nicole | 480 | 待写 |  |
+| 25 | ch25 | Chapter 25 | Li Yen | 666 | 待写 |  |
+| 26 | ch26 | Chapter 26 | Cynthia | 673 | 待写 |  |
+| 27 | ch27 | Chapter 27 | Nicole | 613 | 待写 |  |
+| 28 | ch28 | Chapter 28 | Nicole | 529 | 待写 |  |
+| 29 | ch29 | Chapter 29 | Li Yen | 1071 | 待写 |  |
+| 30 | ch30 | Chapter 30 | Li Yen | 892 | 待写 |  |
+| 31 | ch31 | Chapter 31 | Nicole | 805 | 待写 |  |
+| 32 | ch32 | Chapter 32 | Li Yen | 1037 | 待写 |  |
+| 33 | ch33 | Chapter 33 | Nicole | 666 | 待写 |  |
+| 34 | ch34 | Chapter 34 | Nicole | 1100 | 待写 |  |
+| 35 | ch35 | Chapter 35 | Li Yen | 881 | 待写 |  |
+| 36 | ch36 | Chapter 36 | Nicole | 497 | 待写 |  |
+| 37 | ch37 | Chapter 37 | Li Yen | 807 | 待写 |  |
+| 38 | ch38 | Chapter 38 | Nicole | 638 | 待写 |  |
+| 39 | ch39 | Chapter 39 | Nicole | 1007 | 待写 |  |
+| 40 | ch40 | Chapter 40 | Li Yen | 745 | 待写 |  |
+| 41 | ch41 | Chapter 41 | Nicole | 580 | 待写 |  |
+| 42 | ch42 | Chapter 42 | Silas | 553 | 待写 |  |
+| 43 | ch43 | Chapter 43 | Li Yen | 700 | 待写 |  |
+| 44 | ch44 | Chapter 44 | Nicole | 739 | 待写 |  |
+| 45 | ch45 | Chapter 45 | Nicole | 661 | 待写 |  |
+| 46 | ch46 | Chapter 46 | Nicole | 423 | 待写 |  |
+| 47 | ch47 | Chapter 47 | Li Yen | 598 | 待写 |  |
+| 48 | ch48 | Chapter 48 | Nicole | 508 | 待写 |  |
+| 49 | ch49 | Chapter 49 | Li Yen | 924 | 待写 |  |
+| 50 | ch50 | Chapter 50 | Nicole | 561 | 待写 |  |
+| 51 | ch51 | Chapter 51 | Li Yen | 560 | 待写 |  |
+| 52 | ch52 | Chapter 52 | Nicole | 1089 | 待写 |  |
+| 53 | ch53 | Chapter 53 | Nicole | 539 | 待写 |  |
+| 54 | ch54 | Chapter 54 | Li Yen | 691 | 待写 |  |
+| 55 | ch55 | Chapter 55 | Nicole | 571 | 待写 |  |
+| 56 | ch56 | Chapter 56 | Li Yen | 703 | 待写 |  |
+| 57 | ch57 | Chapter 57 | Nicole | 545 | 待写 |  |
+| 58 | ch58 | Chapter 58 | Jessica | 278 | 待写 |  |
+| 59 | ch59 | Chapter 59 | Nicole | 516 | 待写 |  |
+| 60 | ch60 | Chapter 60 | Li Yen | 376 | 待写 |  |
+| 61 | ch61 | Chapter 61 | Nicole | 456 | 待写 |  |
+| 62 | ch62 | Chapter 62 | Li Yen | 918 | 待写 |  |
+| 63 | ch63 | Chapter 63 | Nicole | 801 | 待写 |  |
+| 64 | ch64 | Chapter 64 | Li Yen | 390 | 待写 |  |
+| 65 | ch65 | Chapter 65 | Nicole | 580 | 待写 |  |
+| 66 | ch66 | Chapter 66 | Li Yen | 352 | 待写 |  |
+| 67 | ch67 | Chapter 67 | Nicole | 601 | 待写 |  |
+| 68 | ch68 | Chapter 68 | Cynthia | 840 | 待写 |  |
+| 69 | ch69 | Chapter 69 | Li Yen | 501 | 待写 |  |
+| 70 | ch70 | Chapter 70 | Li Yen | 1131 | 待写 |  |
+| 71 | ch71 | Chapter 71 | Nicole | 575 | 待写 |  |
+| 72 | ch72 | Chapter 72 | Li Yen | 808 | 待写 |  |
+| 73 | ch73 | Chapter 73 | Nicole | 562 | 待写 |  |
+| 74 | ch74 | Chapter 74 | Bali | 605 | 待写 |  |
+| 75 | ch75 | Chapter 75 | Bali | 645 | 待写 |  |
+| 76 | ch76 | Chapter 76 | Bali | 1180 | 待写 |  |
+| 77 | ch77 | Chapter 77 | Bali | 833 | 待写 |  |
+| 78 | ch78 | Chapter 78 | Nusa Penida | 1108 | 待写 |  |
+| 79 | ch79 | Chapter 79 | Li Yen | 725 | 待写 |  |
+| 80 | ch80 | Chapter 80 | Li Yen | 824 | 待写 |  |
+| 81 | ch81 | Chapter 81 | Li Yen | 801 | 待写 |  |
+| 82 | ch82 | Chapter 82 | Li Yen | 384 | 待写 |  |
+| 83 | ch83 | Chapter 83 | Li Yen | 411 | 待写 |  |
+| 84 | ch84 | Chapter 84 | Li Yen | 896 | 待写 |  |
+| 85 | ch85 | Chapter 85 | Li Yen | 644 | 待写 |  |
+| 86 | ch86 | Chapter 86 | Li Yen | 1033 | 待写 |  |
+| 87 | ch87 | Chapter 87 | Mun Lee | 447 | 待写 |  |
+| 88 | ch88 | Chapter 88 | Li Yen | 428 | 待写 |  |
+| 89 | ch89 | Chapter 89 | Li Yen | 723 | 待写 |  |
+| 90 | ch90 | Chapter 90 | Li Yen | 703 | 待写 |  |
+| 91 | ch91 | Chapter 91 | Li Yen | 783 | 待写 |  |
+| 92 | ch92 | Chapter 92 | Li Yen | 487 | 待写 |  |
+| 93 | ch93 | Chapter 93 | Li Yen | 639 | 待写 |  |
+| 94 | ch94 | Chapter 94 | Li Yen | 611 | 待写 |  |
+| 95 | ch95 | Chapter 95 | Li Yen | 422 | 待写 |  |

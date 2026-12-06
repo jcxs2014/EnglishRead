@@ -1,0 +1,55 @@
+{
+ "book": "birthmark-by-ong-chin-huat",
+ "chapter": "ch01",
+ "text": "notes/books/novels/birthmark-by-ong-chin-huat/text/ch01_chapter_1_siew_kah_lai.txt",
+ "facts": [
+  {
+   "fact": "On a humid night, eight-and-a-half-months-pregnant Siew Kah Lai goes into labour.",
+   "anchor": "It was an exceptionally humid night when Siew Kah Lai first felt a tightening in her swollen belly.",
+   "start": 27,
+   "end": 126
+  },
+  {
+   "fact": "She shouts in Cantonese to her husband in the kitchen to take her to hospital.",
+   "anchor": "‘Quick! Take me to the hospital!’ she shouted in Cantonese to her husband, who was in the kitchen.",
+   "start": 350,
+   "end": 448
+  },
+  {
+   "fact": "Her husband Chan Ah Keong drives her in an old Proton Waja.",
+   "anchor": "Thank goodness there is petrol in the old Proton Waja, he thought.",
+   "start": 1061,
+   "end": 1127
+  },
+  {
+   "fact": "Throughout her pregnancy she had prayed to Kwan Yin, the Goddess of Mercy.",
+   "anchor": "Throughout her pregnancy, she had prayed to Kwan Yin, the Goddess of Mercy.",
+   "start": 1346,
+   "end": 1421
+  },
+  {
+   "fact": "Ah Keong waits outside the delivery room, not trusting himself with blood or panic.",
+   "anchor": "He did not trust himself with blood or panic. It was better to wait.",
+   "start": 2655,
+   "end": 2723
+  },
+  {
+   "fact": "Dr Lim listens with a stethoscope and hears two heartbeats.",
+   "anchor": "The heartbeat was there. With another beneath it.",
+   "start": 3192,
+   "end": 3241
+  },
+  {
+   "fact": "Dr Lim examines Kah Lai and orders a C-section.",
+   "anchor": "After a brief physical examination, he straightened. ‘Prepare for a C-section.’",
+   "start": 3244,
+   "end": 3323
+  },
+  {
+   "fact": "Under anaesthesia she asks that both be safe and pleads for a boy.",
+   "anchor": "‘Bless me and my child,’ she whispered. ‘Let us both be safe … and please, please give me a boy.’",
+   "start": 3808,
+   "end": 3905
+  }
+ ]
+}
