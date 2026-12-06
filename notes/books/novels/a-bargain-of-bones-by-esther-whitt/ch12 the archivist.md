@@ -19,7 +19,7 @@ modified: "2026-12-06"
 **中文理解**：从第四次开始。刚过半夜。那之后我数了二十二下。地面再一次升起又落下。“二十三。”
 **关键词**：Since the fourth one、counted twenty-two、“Twenty-three.”
 **为什么这样写**：Marleaux 用计数对付恐惧：数到二十二，然后报出“二十三”。数字在这里既是监测也是自我安抚，而读者从“又加了一次”里听见时间的重量。短句与停顿模拟地面的一次起伏。
-**读者视角提示**：注意她说“我没看你”——整章她都在避免直视，直到不得不。
+**读者视角提示**：注意“她没看我”——整章她都在避免直视，直到不得不。
 
 > **原句 2:** "This is a bend. The whole buried run from here back toward Ashcroft is taking weight it was never built to carry, and it’s bowing, and every time it bows the dead on the far side lean a little harder."
 
@@ -40,7 +40,7 @@ modified: "2026-12-06"
 **中文理解**：一阵尖锐的冷从符文直插胸口，冷到像烧；随它来的还有一种不属于我的痛。很旧。像一只手伸出去太久、手指已经麻木，最后收回来，因为永远没有人会来接。
 **关键词**：a hurt that wasn't mine、Old、a hand held out、nobody was ever going to take it
 **为什么这样写**：契约第一次把 Marleaux 的旧伤直接递给她：不是事件，是一个姿势——伸出去的手。这个比喻让“孤独”有了肌肉记忆，也解释了 Marleaux 为什么在感情上总先退一步。
-**读者视角提示**：注意 seraphina 的反应：她把手按在自己锁骨上，然后看向地板。她看见了不该看见的东西。
+**读者视角提示**：注意 Seraphina 的反应：她把手按在自己锁骨上，然后看向地板。她看见了不该看见的东西。
 
 > **原句 5:** "You said a girl’s burning arm. Here it is. I’m not a number on a page you can carry forward into next year’s column.”"
 
@@ -54,7 +54,7 @@ modified: "2026-12-06"
 **中文理解**：那些是我写的。烧伤率表格。在 Valdenmere。那些栏目是我写的。我从来没有……我从来没有让一个（这样的人）站在我面前。
 **关键词**：I wrote those、burn-rate tables、I wrote the columns、never had one stand in front of me
 **为什么这样写**：档案员的认罪不是“我错了”，而是“我从没见过我写的东西”。这句把官僚责任写成一种感官隔离：数字被生产出来时，生产者与对象从不见面。她的停顿（I never...）比任何道歉都更像崩溃。
-**读者视角提示**：注意她说话时手捂着嘴——这是本章第二个“捂嘴”的动作（第一个是 Nesta 听到 Excommunicate 时）。
+**读者视角提示**：注意她说话时手捂着嘴——这是本章第二个“捂嘴”的动作（第一个是 Nesta 看完她手臂后）。
 
 > **原句 7:** "Nobody burned. I stood there with my sleeve down over an arm that was cooking and said nothing at all."
 

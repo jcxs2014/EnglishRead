@@ -1,0 +1,55 @@
+{
+ "book": "a-bargain-of-bones-by-esther-whitt",
+ "chapter": "ch12",
+ "text": "notes/books/novels/a-bargain-of-bones-by-esther-whitt/text/ch12_12_seraphina.txt",
+ "facts": [
+  {
+   "fact": "马洛向塞拉菲娜报数：从半夜过后的第四次震动起她又数到二十二下，随即更正为二十三下。",
+   "anchor": "I counted twenty-two after that.",
+   "start": 1021,
+   "end": 1053
+  },
+  {
+   "fact": "内斯塔藏有从瓦登米尔偷出的亏空账簿，共二十年，记录边境每块石头借多少魂火才能维持点亮。",
+   "anchor": "Stolen out of Valdenmere",
+   "start": 2213,
+   "end": 2237
+  },
+  {
+   "fact": "内斯塔开门时质问马洛，为何把一名殉道者级（Martyr-class）骑士带到她的门前。",
+   "anchor": "You brought a knight to my door",
+   "start": 6557,
+   "end": 6588
+  },
+  {
+   "fact": "塞拉菲娜说自己用这把剑已九年；按马洛先前的估算，她本只剩六个月。",
+   "anchor": "Nine years. All of them with this blade.",
+   "start": 13438,
+   "end": 13478
+  },
+  {
+   "fact": "内斯塔说溺亡档案馆上方平时有四十英尺水，只有大潮低潮才露，且东墙在两百年前的旧图纸上已记为不牢。",
+   "anchor": "Forty feet of water over it",
+   "start": 19077,
+   "end": 19104
+  },
+  {
+   "fact": "内斯塔告知鲁克两天前带五匹马、一条猎犬穿过马罗渡口，其追踪针已不干净。",
+   "anchor": "Five horses, one hound.",
+   "start": 20005,
+   "end": 20028
+  },
+  {
+   "fact": "马洛在接吻前把塞拉菲娜推开并退后两步，塞拉菲娜从 tether 感到她压下的恐惧。",
+   "anchor": "She had stepped away. Two paces back",
+   "start": 30530,
+   "end": 30566
+  },
+  {
+   "fact": "章末 wardline 断裂，另一侧累积的亡者涌出；马洛鼻出血、听不见声音，塞拉菲娜拉她向远离道路与裂口的方向跑。",
+   "anchor": "The line had torn.",
+   "start": 33698,
+   "end": 33716
+  }
+ ]
+}

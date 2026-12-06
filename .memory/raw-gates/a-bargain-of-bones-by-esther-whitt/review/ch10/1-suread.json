@@ -1,0 +1,55 @@
+{
+ "book": "a-bargain-of-bones-by-esther-whitt",
+ "chapter": "ch10",
+ "text": "notes/books/novels/a-bargain-of-bones-by-esther-whitt/text/ch10_10_seraphina.txt",
+ "facts": [
+  {
+   "fact": "马车道在岭外一英里处消失，接入更宽更深的 Ashcroft Road；巴多九年只走过两次，两次都是四十人同行并全程点灯。",
+   "anchor": "gave out a mile past the ridge",
+   "start": 45,
+   "end": 75
+  },
+  {
+   "fact": "巴多问距岔口还有多远，玛洛答四英里，并说天黑前赶不到，只能摸黑走。",
+   "anchor": "How far to the fork?",
+   "start": 1688,
+   "end": 1708
+  },
+  {
+   "fact": "加里克报信：宗教裁判官 Maer Rook 正午越过界石，带四名随从、一名书记员和一条猎犬，且未在 Ashcroft 停马饮水。",
+   "anchor": "Crossed the border-stones at noon.",
+   "start": 6657,
+   "end": 6691
+  },
+  {
+   "fact": "加里克说鲁克在界石处落后他半日，若她催队步行现在只差约一小时，而她从不让人步行。",
+   "anchor": "At the stones she was half a day.",
+   "start": 6957,
+   "end": 6990
+  },
+  {
+   "fact": "玛洛把巴多拔出的三寸剑按回鞘，说三寸就是鲁克骨针上的一颤，一颤就足以让两人暴露。",
+   "anchor": "Three inches is a twitch on her needle.",
+   "start": 12102,
+   "end": 12141
+  },
+  {
+   "fact": "加里克被水尸扑倒压死，血只喷了一次；巴多站到他尸体两侧，用桦树枝独自挡下亡灵。",
+   "anchor": "Garrick. He’d told me his name twice.",
+   "start": 14712,
+   "end": 14749
+  },
+  {
+   "fact": "玛洛瞳孔全张成两个纯黑洞，以巴多从未听过的语言念咒，霜从她呼气处爬上路面。",
+   "anchor": "two round holes of absolute black",
+   "start": 16703,
+   "end": 16736
+  },
+  {
+   "fact": "巴多肋侧被最后一击划开，仍爬过约八英尺抓住玛洛衣领，把昏迷的她和油布包一起拖进路边沟里。",
+   "anchor": "Then I heard the hooves.",
+   "start": 23544,
+   "end": 23568
+  }
+ ]
+}

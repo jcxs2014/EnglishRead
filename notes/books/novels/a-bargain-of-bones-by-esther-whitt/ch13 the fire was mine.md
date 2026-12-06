@@ -67,7 +67,7 @@ modified: "2026-12-06"
 
 **中文理解**：一道新痕都没有。一个水泡都没有。九年里我看着右臂从手往上被煮，有人告诉我、我也相信：它被煮是因为圣火穿过它；烧伤是光的代价；光不是我的，所以容器要为承载它付钱。
 **关键词**：Not one line、Not one blister、the burn was the price、the light was not mine
-**为什么这样写**：三个否定砸碎九年的神学解释：如果火是圣的、她只是容器，为什么这次她用双手放出更多光，却一点没伤？作者让事实先说话，让信念在后面塌。句末的“容器付钱”是教会话术的原文复述，越完整越残忍。
+**为什么这样写**：两个“Not one”砸碎九年的神学解释：如果火是圣的、她只是容器，为什么这次她用双手放出更多光，却一点没伤？作者让事实先说话，让信念在后面塌。句末的“容器付钱”是教会话术的原文复述，越完整越残忍。
 **读者视角提示**：注意她检查的是“新伤”：旧伤仍在，所以她不能否认过去，只能重新解释它。
 
 > **原句 9:** "That was the whole of it. The same well the sword drew from. I knew that the way I knew my own name, in the body, before any word for it. The sword drew it cold. The sword drew it through my arm."
@@ -86,7 +86,7 @@ modified: "2026-12-06"
 
 > **原句 11:** "I was fifteen and they put it in my hand and said thank you. They said thank you to me, Marleaux. For the gift.”"
 
-**中文理解**：我十五岁，他们把它放进我手里，还对他说了谢谢。他们对我说了谢谢，Marleaux。为了这份天赋。
+**中文理解**：我十五岁，他们把它放进我手里，还对我道了谢。他们对我说了谢谢，Marleaux。为了这份天赋。
 **关键词**：I was fifteen、said thank you、to me、For the gift
 **为什么这样写**：同一件事的第二次讲述，这次带上了对话对象与情绪：thank you 被重复三次，每一次都更荒诞。她笑出来的声音“不是笑”，说明语言已经承担不了这个反讽。
 **读者视角提示**：注意“For the gift”独立成句：教会把剥夺命名为礼物，这是全书对“恩典”一词最直接的拆解。
@@ -96,7 +96,7 @@ modified: "2026-12-06"
 **中文理解**：这是签名。这是用他们能读的语言写在地上的一句话。Seraphina。帮我。
 **关键词**：This is a signature、a language they read、Help me
 **为什么这样写**：Marleaux 把神迹翻译成追捕语言：焦圈不是奇迹，是签名。她一边说一边用泥和叶子抹掉它——这是全书最务实的一次“销毁证据”，也说明她们的力量与暴露是同一件事。
-**读者视角提示**：注意一次是请求动作（“Help me”），一次是请求在场（先叫名字，再说“Help me”）。
+**读者视角提示**：注意她是先叫名字，再说“Help me”：名字是请求在场，求助是请求动作。
 
 > **原句 13:** "It wasn’t enough. We both knew it. Mud would hide the ring from eyes. It wouldn’t unmake heat, and you couldn’t cover the smell, and the smell was in the fog now, and the fog wasn’t going anywhere. She did it anyway. She did it because enough had stopped being on offer."
 
@@ -110,7 +110,7 @@ modified: "2026-12-06"
 **中文理解**：你没有比今早死得更快。你也没有死得更慢。关于剑的事一点没变。变的是我们知道的事。
 **关键词**：not dying any faster、not slower、Nothing about the sword's changed、what we know
 **为什么这样写**：她用会计式的冷静把灾难拆成“变量/常量”：身体没变、剑没变，变的只是知识。这句话既是安慰也是命令：现在不是崩溃的时候。它把“真相”从情感事件降级为信息事件，为下一段逃跑腾出空间。
-**读者视角提示**：注意 Seraphina 的回答：“那就是一切。”两个人的世界观差异在这一问一答里最清楚。
+**读者视角提示**：下一句 Seraphina 回答“那就是一切”——两个人的世界观差异在这一问一答里最清楚。
 
 > **原句 15:** "Maybe it had never been the blade alone. Maybe the steel was only how they usually tasted me, the needle swinging to whatever the sword dragged out through my arm, and I had just poured that out raw in a light that filled the ravine wall to wall. Warm and bright and mine."
 

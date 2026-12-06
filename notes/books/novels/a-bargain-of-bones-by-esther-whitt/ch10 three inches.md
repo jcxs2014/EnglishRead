@@ -110,7 +110,7 @@ modified: "2026-12-06"
 **中文理解**：死沉，而我只有一条能用的手臂和一侧不能用的身体，沟在六英尺外的泥和骨头那一边。我没有去想距离。我想的是下一寸，再下一寸。我拖着她和那个油布包，穿过冻硬的车辙，每一步都留下我自己的血；蹄声在雾后面逼近，沟把我们收了下去。
 **关键词**：Dead weight、six feet away、the next inch、my own blood、the ditch took us
 **为什么这样写**：这一段把英雄行为拆成“下一寸”的重复：没有力量，只有分解动作。my own blood marking every foot 让救援留下可追踪的痕迹，而 ditch took us 把藏身写成被地形吞没，不是主动隐藏。
-**读者视角提示**：注意她拖的是两个人加一个包：Marleaux 与 Garrick 的遗物。她带走的每一样都不是自己的。
+**读者视角提示**：注意她拖的是一个人加一个包：Marleaux，以及 Garrick 的遗物。她带走的每一样都不是自己的。
 
 > **原句 15:** "Through the brambles, far down the road to the west, a single point of yellow opened in the fog."
 
