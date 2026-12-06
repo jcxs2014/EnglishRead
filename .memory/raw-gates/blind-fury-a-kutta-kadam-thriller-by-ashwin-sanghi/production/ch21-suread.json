@@ -1,0 +1,55 @@
+{
+ "book": "blind-fury-a-kutta-kadam-thriller-by-ashwin-sanghi",
+ "chapter": "ch21",
+ "text": "notes/books/mystery-thriller/blind-fury-a-kutta-kadam-thriller-by-ashwin-sanghi/text/ch21_chapter_21.txt",
+ "facts": [
+  {
+   "fact": "案件发生在 11 月 15 日，Kadam 与 Ketul 中午十二点半抵达 Madh Island。",
+   "anchor": "15 November, 12.30 p.m.",
+   "start": 22,
+   "end": 45
+  },
+  {
+   "fact": "警员告知：尸体在附近的红树林里，是一名渔民发现的。",
+   "anchor": "The body is in the mangroves nearby. It was found by a fisherman.",
+   "start": 716,
+   "end": 781
+  },
+  {
+   "fact": "法医 Shirodkar 判断死亡时间在清晨 4 点到 6 点之间。",
+   "anchor": "Between 4 and 6 a.m.",
+   "start": 1013,
+   "end": 1033
+  },
+  {
+   "fact": "死者左胸皮下有硬物，Shirodkar 按过后确认是心脏起搏器。",
+   "anchor": "A hard object was lodged beneath the skin. ‘Pacemaker,’ he muttered.",
+   "start": 1534,
+   "end": 1602
+  },
+  {
+   "fact": "现场证物袋里是一把带缺口、沾着干血的不锈钢勺，Kadam 认出是摘除眼球的手术工具。",
+   "anchor": "‘An enucleation spoon,’ he said, his voice tight.",
+   "start": 2144,
+   "end": 2193
+  },
+  {
+   "fact": "Kadam 由器械断言凶手受过医学训练。",
+   "anchor": "‘The killer knows what he’s doing. He’s had medical training.’",
+   "start": 2327,
+   "end": 2389
+  },
+  {
+   "fact": "Ketul 质疑：一向缜密的凶手为何突然留下这么显眼的手术工具。",
+   "anchor": "Now, out of nowhere, he leaves behind a surgical tool as obvious as this?",
+   "start": 3307,
+   "end": 3380
+  },
+  {
+   "fact": "Kadam 判断证物不是失误，而是像一张刻意的「名片」。",
+   "anchor": "‘No. This wasn’t a mistake. This seems deliberate—like a calling card.’",
+   "start": 3741,
+   "end": 3812
+  }
+ ]
+}
