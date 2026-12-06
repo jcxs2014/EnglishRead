@@ -21,9 +21,9 @@ modified: "2026-12-06"
 **为什么这样写**：全书最温柔的一句话在这里变成武器。Soren 没有说“投降”，他说的是童年的照料用语；作者让这句台词跨越时间，读者立刻明白它不是安慰，是口令。八个词里没有一个威胁词，威胁却最大。
 **读者视角提示**：注意他先做的是“张开空手”的战术手势，然后才说这句话：先解除戒备，再启动记忆。
 
-> **原句 2:** "He was twelve, kneeling in front of me with a strip of linen between his teeth, and I’d been crying and furious about crying, and he’d caught my wrist and said it just like that. Hold still, Sera. And I had. Every time."
+> **原句 2:** "He was twelve, kneeling in front of me with a strip of linen between his teeth, and I’d been crying and furious about crying, and he’d caught my wrist and said it just like that. Hold still, Sera. And I had. Every time. For thirteen years, those words had meant that someone was about to take care of me and I could stop."
 
-**中文理解**：他十二岁，跪在我面前，牙间咬着一根亚麻布条；我当时在哭，又为自己的哭而生气；他抓住我的手腕，就那样说了一句。别动，Sera。而我照做了。每一次。
+**中文理解**：他十二岁，跪在我面前，牙间咬着一根亚麻布条；我当时在哭，又为自己的哭而生气；他抓住我的手腕，就那样说了一句。别动，Sera。而我照做了。每一次。十三年里，这句话的意思是：有人要来照顾我了，我可以停下。
 **关键词**：He was twelve、between his teeth、said it just like that、And I had、Every time
 **为什么这样写**：她把十三年的服从压缩成一个画面：一个十二岁男孩咬着布条替她包扎。Every time 三个字是整段的重心——不是一次，是每一次。这句话解释了她为什么在剑拔弩张时动不了：她的身体把“别动”编码成了被爱。
 **读者视角提示**：注意“crying and furious about crying”：她连哭都要生气，这个细节说明她从小就把脆弱当羞耻。
@@ -46,7 +46,7 @@ modified: "2026-12-06"
 
 **中文理解**：铁掌的靴子。整个人的重量压上来。我的手被砸平在石台上，靴底碾着；石头又湿又砂，我感到手腕的皮被磨开，感到小骨头错位。
 **关键词**：Iron-shod、all of a man's weight、slammed flat、the small bones shift
-**为什么这样写**：武器的丧失被写成一次碾压：不是被夺走，是被踩碎。small bones shift 是一个医学式的细节，让痛感落在结构上而不是情绪上。她的右手九年来一直是“废的”，现在连左手也被废掉。
+**为什么这样写**：武器的丧失被写成一次碾压：不是被夺走，是被踩碎。small bones shift 是一个医学式的细节，让痛感落在结构上而不是情绪上。她的右臂早已废掉，现在连左手也被踩伤。
 **读者视角提示**：注意她没有喊：整段只有身体的声音（磨、碾、错位）。
 
 > **原句 6:** "Inside my skull, a woman’s voice, high and thin and drowned, and it rose and rose and then it broke into pieces and the pieces turned to a hiss like sleet on slate, and then there was nothing where she’d been."
@@ -116,7 +116,7 @@ modified: "2026-12-06"
 
 **中文理解**：是我把她走带进来的。自愿的。用我自己的两只手。
 **关键词**：walked her into it、Willing、my own two hands
-**为什么这样写**：结尾把责任完全收回自己：不是 Soren、不是教团、不是契约，是她自己愿意走下来的。Willing 单独成句，是最重的判决。my own two hands 与开篇她数自己“两只手”的意象闭合——那双手曾经拔剑、缝衣、抱人，现在成了带人入陷阱的手。
+**为什么这样写**：结尾把责任完全收回自己：不是 Soren、不是教团、不是契约，是她自己愿意走下来的。Willing 单独成句，是最重的判决。my own two hands 与第十三章“两只手”的意象闭合——那双手曾经拔剑、缝衣、抱人，现在成了带人入陷阱的手。
 **读者视角提示**：注意“her”：她担心的不是自己会被抽干，是把 Marleaux 带到了这里。
 
 ## 本章词汇

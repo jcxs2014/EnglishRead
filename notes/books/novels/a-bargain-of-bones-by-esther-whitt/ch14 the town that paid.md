@@ -60,7 +60,7 @@ modified: "2026-12-06"
 
 **中文理解**：他想让你跟他打。那就是他爱人的方式。今晚不是时候。
 **关键词**：wants you to fight him、how he loves people、not the night for it
-**为什么这样写**：Marleaux 一句话解释了两个亡者的相处方式，也把自己放到中间：她既不站教条，也不站死者，她站“今晚不行”。这句是本章的关系宣言——她开始替活人挡人，而不是替道理挡人。
+**为什么这样写**：Marleaux 一句话解释了一个亡者与一个活人的相处方式，也把自己放到中间：她既不站教条，也不站死者，她站“今晚不行”。这句是本章的关系宣言——她开始替活人挡人，而不是替道理挡人。
 **读者视角提示**：注意她说“that's how he loves people”：把攻击性翻译成爱，是她在亡者身上学到的东西。
 
 > **原句 8:** "I would rather learn you again than have returned to me the version I had kept. A kept thing is not a living one. You taught me that at a kitchen table with a blank book, and I have not forgotten it, though I have been sparing in reminding you."

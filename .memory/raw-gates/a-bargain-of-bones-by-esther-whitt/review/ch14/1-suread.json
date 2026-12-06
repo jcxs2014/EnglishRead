@@ -1,0 +1,55 @@
+{
+ "book": "a-bargain-of-bones-by-esther-whitt",
+ "chapter": "ch14",
+ "text": "notes/books/novels/a-bargain-of-bones-by-esther-whitt/text/ch14_14_marleaux.txt",
+ "facts": [
+  {
+   "fact": "叙述者与Seraphina从上方的山脊连续跑了一天一夜，于天亮时抵达Ashcroft城墙外，先在雨里闻到硫磺、油脂、湿羊毛和一块过热太久的守晶石气味。",
+   "anchor": "The smell reached us before",
+   "start": 33,
+   "end": 60
+  },
+  {
+   "fact": "城门守门人问「两人、从哪来、做什么」，叙述者答去Vale's旅店，按每人三铜币付了六枚铜币，守门人在账本上写下远超两个词的一行。",
+   "anchor": "I put six on the sill",
+   "start": 3838,
+   "end": 3859
+  },
+  {
+   "fact": "Tess厨房的帮工Nell十三岁，去年冬天去Carrow街晾衣后头晕，三周后Tess合上了她的眼睛；病症是咳出带银色光泽的东西，被称为光病。",
+   "anchor": "Nell. Thirteen.",
+   "start": 12341,
+   "end": 12356
+  },
+  {
+   "fact": "叙述者告诉Tess，追兵是审问官Rook，带四到五人的小队，并持有一件器械。",
+   "anchor": "A cell of four, maybe five",
+   "start": 10577,
+   "end": 10603
+  },
+  {
+   "fact": "Donn说Carrow的牺牲被教会记为Consumed Grace，她手臂上那圈白色与孩子们喝的水中是同一种物质，并逼问Seraphina Carrow究竟买到了什么。",
+   "anchor": "Consumed Grace",
+   "start": 17977,
+   "end": 17991
+  },
+  {
+   "fact": "Veilhome的Ossian派麻雀信使送来一页信，说家门无条件敞开，让叙述者以归来时的任何身份回家并可带上必须带的人，还把她的离开记入账簿第一手观察、归期一栏留空。",
+   "anchor": "The door is not conditional",
+   "start": 23954,
+   "end": 23981
+  },
+  {
+   "fact": "Maren图上标注沉没教堂中殿的水道满退潮时流速四节，唯一静止的平潮只有四十分钟，两人打算三十分钟内撤出。",
+   "anchor": "Four knots at full ebb",
+   "start": 27645,
+   "end": 27667
+  },
+  {
+   "fact": "楼下街上传来金属撞击和重物落地声，Seraphina认出那是披甲者从马鞍上跳下的声音，追兵已到，而唯一的门已被叙述者锁上。",
+   "anchor": "The hunt was in the street below us",
+   "start": 33472,
+   "end": 33507
+  }
+ ]
+}

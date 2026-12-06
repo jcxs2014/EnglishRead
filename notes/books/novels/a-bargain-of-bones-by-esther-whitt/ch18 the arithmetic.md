@@ -39,7 +39,7 @@ modified: "2026-12-06"
 
 **中文理解**：虔信的人最吃得消。孤独的人最吃得消。给他们一把剑、一个用来形容燃烧的词，他们会把它带到坟墓里，一路上还感谢我们。
 **关键词**：The devout、The lonely、best of all、thank us on the way
-**为什么这样写**：整本书对“为什么选她”的最终回答：不是随机，是筛选——孤儿、无人认领、无人来问。最后一句的“感谢我们”直接对应她十五岁的“我谢了他们”，把个人记忆钉进制度设计。
+**为什么这样写**：整本书对“为什么选她”的最终回答：不是随机，是筛选——虔信者与最孤独的人最容易被说服。前一段还写明优先从征召名册、孤儿与无人认领者中挑；最后一句的“感谢我们”直接对应她十五岁的“我谢了他们”，把个人记忆钉进制度设计。
 **读者视角提示**：注意“a word for the burning”：制度提供的不是剑，是词汇。
 
 > **原句 5:** "Call the scarring a mark of blessing. Let the chaplains say it at the bedside. Let the mothers hear it. In two generations it will be scripture.’ “"
@@ -110,7 +110,7 @@ modified: "2026-12-06"
 **中文理解**：我要它放在她看得见、够不着的地方。他的眼睛短暂地扫过石台又移开。Necromancer 留下。
 **关键词**：see it and not reach it、The necromancer stays
 **为什么这样写**：Cain 的分隔命令同时是对两人的刑罚：让 Seraphina 看着答案却拿不到，让 Marleaux 留在水里。最后三个词没有任何修饰，是本章最冷的判决。
-**读者视角提示**：注意他说“I want”：全书第一次有人直白地说出自己的欲望，而欲望是折磨。
+**读者视角提示**：注意他说“I want”：这是本章唯一一次有人直白地说出自己的欲望，而欲望是折磨。
 
 > **原句 15:** "Marleaux lay flat under the chains. The tide had come up over the edge of the plinth and across it, and it lay over her hair and her ear and the line of her jaw, dark and still, and her face was the only pale thing in it."
 

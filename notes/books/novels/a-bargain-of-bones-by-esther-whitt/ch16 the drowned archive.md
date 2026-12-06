@@ -19,13 +19,13 @@ modified: "2026-12-06"
 **中文理解**：最后拿出来的是那枚铜牌。外套内袋里的铜太阳，九年贴着我的胯磨得边缘光滑；我把外套叠了两折，把牌子放在叠口上、印花朝下，免得风把它掀起来。我被配发过的一切。我曾经是的一切。
 **关键词**：the copper sun、nine years against my hip、Everything I'd been issued、Everything I'd been
 **为什么这样写**：脱衣的顺序是仪式：外套、剑、铜牌。最后一句用两个“一切”把身份与配发品画等号——不是她“拥有”这些东西，而是她“由”这些东西构成。印花朝下的细节说明她在给这套身份收殓。
-**读者视角提示**：注意这块铜牌在第二章是买东西的凭证，现在只是一块要被风吹走的金属。
+**读者视角提示**：注意这块铜牌在第三章是买东西的凭证，现在只是一块要被风吹走的金属。
 
 > **原句 2:** "Maren’s hand was small and exact. The flat was drawn in fine lines with the channels marked and the depth-posts numbered, and the Cathedral itself sat at the center with its nave outlined and the collapsed stair shaded in on the eastern side. Along the bottom ran the tide table in two columns. Day ebb. Night ebb."
 
 **中文理解**：Maren 的字小而精确。浅滩用细线画成，航道标出，深度桩编号，大教堂在正中，中殿勾出轮廓，坍塌的楼梯在东侧打上阴影。底部是两列潮汐表：日退潮、夜退潮。
 **关键词**：small and exact、the tide table、Day ebb, Night ebb
-**为什么这样写**：作者用制图员的精确对抗行动的混乱：figures、markers、two columns。潮汐表既是技术信息，也是命运表——她们只能在“夜退潮”那一栏里活。Maren 的名字在这里第三次出现，每次都是通过她的手迹。
+**为什么这样写**：作者用制图员的精确对抗行动的混乱：figures、markers、two columns。潮汐表既是技术信息，也是命运表——她们只能在“夜退潮”那一栏里活。Maren 的名字在这里再次出现，每次都是通过她的手迹。
 **读者视角提示**：注意“Day ebb / Night ebb”：这一章的所有倒计时都从这两列开始。
 
 > **原句 3:** "Then she was wrong about us.” Her weight came off the far spike. “The day ebb comes too late. Petra kneels before it.” Her voice went strange on the name. Flat, like she’d had to put it down carefully."

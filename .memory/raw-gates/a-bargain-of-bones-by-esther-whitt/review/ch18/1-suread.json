@@ -1,0 +1,55 @@
+{
+ "book": "a-bargain-of-bones-by-esther-whitt",
+ "chapter": "ch18",
+ "text": "notes/books/novels/a-bargain-of-bones-by-esther-whitt/text/ch18_18_seraphina.txt",
+ "facts": [
+  {
+   "fact": "叙事者被盐腌铁链锁在洪水中的祭坛石台上，与 Marleaux 贴身相缚，动弹不得。",
+   "anchor": "chain went taut and stayed there",
+   "start": 44,
+   "end": 76
+  },
+  {
+   "fact": "Soren 在三步外从石上捧起圣物匣，擦净盖子并描摹侧面同心圆刻纹，他和叙事者都读不懂。",
+   "anchor": "Soren bent and lifted the Reliquary",
+   "start": 1610,
+   "end": 1645
+  },
+  {
+   "fact": "醒来的 Marleaux 读出匣中宪章：外环记春、夏、两季收获与死月，内环记每季按名献上之物。",
+   "anchor": "Spring. Summer. The two harvests",
+   "start": 4403,
+   "end": 4435
+  },
+  {
+   "fact": "Vorn 的边注写：一把刃一条命烧六年，产出超过四百人教区十一倍。",
+   "anchor": "Outyields the parish eleven times over",
+   "start": 8664,
+   "end": 8702
+  },
+  {
+   "fact": "宪章载 Caul 拒绝移交石权，其石在第三个月被夺，其祭司被献上。",
+   "anchor": "stone was taken in the third month",
+   "start": 7936,
+   "end": 7970
+  },
+  {
+   "fact": "Cain 称制度无腐坏、按设计连续运转三百一十一年，他本人已背负三十年。",
+   "anchor": "three hundred and eleven years",
+   "start": 20144,
+   "end": 20174
+  },
+  {
+   "fact": "Cain 说自创会以来共 1,141 名殉道级骑士，并称东部今夜有 46 万人、Ashcroft 余 2,000 人。",
+   "anchor": "forty-one martyr-class knights",
+   "start": 21172,
+   "end": 21202
+  },
+  {
+   "fact": "潮水漫过 Marleaux 的头发与下颌，叙事者看不出她胸口起伏，已分不清呼吸是她的还是自己的。",
+   "anchor": "Her chest didn’t move that I could see.",
+   "start": 32824,
+   "end": 32863
+  }
+ ]
+}

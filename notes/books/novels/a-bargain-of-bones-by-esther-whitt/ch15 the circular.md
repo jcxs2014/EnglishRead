@@ -110,7 +110,7 @@ modified: "2026-12-06"
 **中文理解**：我塞进 Hollis 袖子里的东西，不是“走出去”。那是从门里伸手回去，伸进 Valdenmere 那间关着下一个女孩的屋子，把手放在她的手上。
 **关键词**：wasn't walking out、reaching back through the door、the next girl、on hers
 **为什么这样写**：她把“逃亡”与“伸手”分开：前者是离开，后者是干预。这个定义让她从被动受害者变成链条上的一环——她无法拆掉机器，但她可以碰一下下一个被送进去的人。
-**读者视角提示**：注意“the door”：第一章她藏伤、第二章她被除名，都是关于门的；这一次她选择从门里伸手回去。
+**读者视角提示**：注意“the door”：第一章她藏伤、第二章她被除名，都与“被看见”有关；这一次她选择从门里伸手回去。
 
 > **原句 15:** "The slack came at the turn of tonight’s ebb. Petra knelt in the Lamp Chapel at dawn tomorrow, the second day after yesterday’s first bell, and I’d counted it three times now and it came out the same. A day, near enough. Both clocks were running on the same count, and when either of them ran out there’d be nothing left to hide behind."
 

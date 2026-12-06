@@ -1,0 +1,55 @@
+{
+ "book": "a-bargain-of-bones-by-esther-whitt",
+ "chapter": "ch16",
+ "text": "notes/books/novels/a-bargain-of-bones-by-esther-whitt/text/ch16_16_seraphina.txt",
+ "facts": [
+  {
+   "fact": "Seraphina 与 Marleaux 在第一遍钟响前一小时从煤槽出逃，雪仍未停，Tess 的手扶住她的脚踝直到最后一级梯级。",
+   "anchor": "out through the coal chute",
+   "start": 43,
+   "end": 69
+  },
+  {
+   "fact": "她边骑边倒数：在地窖里算作一天，如今更少；终点是 Petra 跪在 Valdenmere 石板上、铁器落下。",
+   "anchor": "I counted as we rode",
+   "start": 512,
+   "end": 532
+  },
+  {
+   "fact": "Maren 的潮汐表上今夜夜潮只标四十分钟（不是五十、也不是四十五），该数字被墨水描过两遍。",
+   "anchor": "Forty minutes. Not fifty",
+   "start": 10023,
+   "end": 10047
+  },
+  {
+   "fact": "她脱下穿了九年的骑士灰外套与佩剑，把剑连鞘放上帆布、剑柄朝石柱，全程没有拔剑。",
+   "anchor": "Nine years I’d stood against that weight",
+   "start": 5104,
+   "end": 5144
+  },
+  {
+   "fact": "她在拱门前闭眼聆听死者，结果一片空无；Maren、Nesta 与骑士团都说这地方有死者。",
+   "anchor": "The dead were here",
+   "start": 25906,
+   "end": 25924
+  },
+  {
+   "fact": "祭坛石板上、结界玻璃罩内放着一只前臂长的黄铜匣，三百年不生绿锈；Marleaux 警告有人正想让她打开它。",
+   "anchor": "a brass case the length of my forearm",
+   "start": 32047,
+   "end": 32084
+  },
+  {
+   "fact": "她按绳索抽动数出两到三份重量，判断不止一人正沿楼梯下到密室。",
+   "anchor": "More than one weight",
+   "start": 36826,
+   "end": 36846
+  },
+  {
+   "fact": "结尾一个身影从黑暗进入拱门停住，水从身上流下，水下有绿光解释不了的微光；它身后的楼梯已不再通畅。",
+   "anchor": "the stair behind it was no longer open",
+   "start": 37613,
+   "end": 37651
+  }
+ ]
+}
