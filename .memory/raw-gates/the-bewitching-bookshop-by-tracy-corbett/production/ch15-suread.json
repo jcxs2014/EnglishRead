@@ -1,0 +1,79 @@
+{
+ "book": "the-bewitching-bookshop-by-tracy-corbett",
+ "chapter": "ch15",
+ "text": "notes/books/novels/the-bewitching-bookshop-by-tracy-corbett/text/ch15_chapter_14.txt",
+ "facts": [
+  {
+   "fact": "Seb 接到大陆来电：父亲因刑事毁坏被警告，因为他踢椅子震裂了律师事务所的前窗",
+   "anchor": "his father had been cautioned for criminal damage",
+   "start": 399,
+   "end": 448
+  },
+  {
+   "fact": "Hudson 回来后讲倒霉的一天：律师双约、秘书报警、停车罚单、车轮被夹、租车罚款",
+   "anchor": "It has been the day from hell",
+   "start": 5047,
+   "end": 5076
+  },
+  {
+   "fact": "Hudson 被泼了一身酒后去墓地，给亡妻 Mhairi 的墓买花",
+   "anchor": "I bought flowers for your mother’s grave",
+   "start": 6662,
+   "end": 6702
+  },
+  {
+   "fact": "Ambrose 和 Isla 向族谱网站提交 DNA，Ambrose 说是为了支持 Isla 找亲人",
+   "anchor": "I am doing this mainly to support Isla",
+   "start": 3971,
+   "end": 4009
+  },
+  {
+   "fact": "Seb 与 Remy 在床边被一封冰冷的信扎到，那是 Hudson 给 Remy 的律师信",
+   "anchor": "It was the letter his father had sent Remy threatening court action",
+   "start": 15142,
+   "end": 15209
+  },
+  {
+   "fact": "Seb 发现信上缠着黑暗魔法，认定 Remy 诅咒了他父亲",
+   "anchor": "This letter holds a curse",
+   "start": 16011,
+   "end": 16036
+  },
+  {
+   "fact": "Remy 回忆自己曾气冲冲地说希望 Hudson 也尝尝失控的滋味",
+   "anchor": "lose control over his decisions",
+   "start": 18273,
+   "end": 18304
+  },
+  {
+   "fact": "Remy 按 Seb 的要求撤销诅咒，信烧成灰",
+   "anchor": "The letter burst into flames and disintegrated into ash",
+   "start": 21563,
+   "end": 21618
+  },
+  {
+   "fact": "诅咒解除后 Hudson 翻脸，骂 Remy 是邪恶女巫、像她外婆",
+   "anchor": "An evil sorceress, just like your grandmother",
+   "start": 24581,
+   "end": 24626
+  },
+  {
+   "fact": "Hudson 提出替她还债、按市价买书店，限她一周离开",
+   "anchor": "I’ll wipe off your debts and buy the bookshop from you at market value",
+   "start": 26813,
+   "end": 26883
+  },
+  {
+   "fact": "Remy 责备 Seb：他口口声声相信她，事到临头却认为她会故意诅咒",
+   "anchor": "you thought the worst of me",
+   "start": 28366,
+   "end": 28393
+  },
+  {
+   "fact": "Seb 在送他的书里发现素描与题词，最后一拳砸墙",
+   "anchor": "he punched the wall",
+   "start": 31071,
+   "end": 31090
+  }
+ ]
+}
