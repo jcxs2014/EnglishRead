@@ -1,0 +1,55 @@
+{
+ "book": "blind-fury-a-kutta-kadam-thriller-by-ashwin-sanghi",
+ "chapter": "ch08",
+ "text": "notes/books/mystery-thriller/blind-fury-a-kutta-kadam-thriller-by-ashwin-sanghi/text/ch08_chapter_8.txt",
+ "facts": [
+  {
+   "fact": "Jalans 结婚二十六年，在印度拥有十所学校；Rajita 是已故 Kailash Jalan 的遗孀。",
+   "anchor": "The Jalans had been married for twenty-six years and owned ten schools across India",
+   "start": 2026,
+   "end": 2109
+  },
+  {
+   "fact": "K.J. Memorial 是第十所学校，一个月前才开办，位于 Bandra Kurla Complex。",
+   "anchor": "K.J. Memorial, the tenth, had opened only a month ago",
+   "start": 2111,
+   "end": 2164
+  },
+  {
+   "fact": "Kailash 遇害时，Rajita 在巴厘岛与大学时代的朋友聚会，为其中一人庆祝五十岁生日。",
+   "anchor": "I’d gone to Bali with some of my friends from college. One of our gang was turning fifty so we’d all gone there to celebrate",
+   "start": 3011,
+   "end": 3135
+  },
+  {
+   "fact": "Kadam 说 Jalan 死当日原定与名叫 Malini 的年轻女子晨走并吃早餐。",
+   "anchor": "We recently found he was supposed to meet a young woman—er, someone called Malini—for a morning walk and breakfast the day he died",
+   "start": 3567,
+   "end": 3697
+  },
+  {
+   "fact": "Rajita 闻言愤怒捶桌，否认认识 Malini，坚称丈夫不会背着她乱来。",
+   "anchor": "Rajita thumped her desk angrily",
+   "start": 3702,
+   "end": 3733
+  },
+  {
+   "fact": "Jalan 已死六个月，Kadam 质问 Sawant 为何笔记本的完整报告还没出。",
+   "anchor": "It’s been six months since Jalan’s death",
+   "start": 5667,
+   "end": 5707
+  },
+  {
+   "fact": "Jalan 的笔记本电脑有加密文件夹；Parulkar 从未处理，Sawant 已让网络组解密。",
+   "anchor": "The laptop has encrypted folders",
+   "start": 5850,
+   "end": 5882
+  },
+  {
+   "fact": "Sawant 提出理论：Jalan 之死把遗孀推上董事长之位，她看上去很享受这份工作，可能成为动机。",
+   "anchor": "Jalan’s death has propelled his widow to the chairmanship",
+   "start": 6114,
+   "end": 6171
+  }
+ ]
+}
