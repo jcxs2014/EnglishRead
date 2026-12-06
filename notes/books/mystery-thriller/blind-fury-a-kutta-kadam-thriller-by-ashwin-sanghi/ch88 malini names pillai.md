@@ -29,7 +29,7 @@ modified: "2026-12-06"
 
 > **原句 3:** "‘Is it? Then why didn’t you tell the police you’d made two round trips to Delhi in the week that Kailash Jalan died, not one? You handed over two boarding passes, but actually there were four, weren’t there?’
 >
-> ‘Oh, you guys finally figured that out?’ Malini laughed."
+> ‘Oh, you guys finally figured that out?’ Malini laughed. ‘Took you long enough.’"
 
 **中文理解**：面对「生活是打开的书」的反问，问话者追问：Kailash Jalan 死的那一周，她明明去了德里两次却说一次；交上去的登机牌只有两张，实际是四张。Malini 笑着承认他们终于查到了，还嫌他们太慢。
 **关键词**：two round trips / Delhi / Kailash Jalan died / boarding passes / four / Took you long enough
