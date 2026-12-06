@@ -10,4 +10,4 @@
 - 无。
 
 ## 错：两边都有但不一致
-- 块序：原 md 把「palpable tremble」放在「join or fight Hades」之前，原文相反（text/ch11:101 在 83? 实为 Hadrian 的话在 10762 之前）。已互换并重编号。**阻断（结构）**。
+- 块序：原 md 把「palpable tremble」放在「join or fight Hades」之前，原文相反（Hadrian 的话在 char 9699，tremble 在 char 10762）。已互换并重编号。**阻断（结构）**。
