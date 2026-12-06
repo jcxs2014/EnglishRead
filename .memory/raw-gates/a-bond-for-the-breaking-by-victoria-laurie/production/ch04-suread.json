@@ -1,0 +1,55 @@
+{
+ "book": "a-bond-for-the-breaking-by-victoria-laurie",
+ "chapter": "ch04",
+ "text": "notes/books/mystery-thriller/a-bond-for-the-breaking-by-victoria-laurie/text/ch04_chapter_4.txt",
+ "facts": [
+  {
+   "fact": "Falcon 卡片上的名字是 Veda；Ursula 以为她远在澳大利亚，难以接近。",
+   "anchor": "at the sight of the name written on the Falcon’s card",
+   "start": 49,
+   "end": 102
+  },
+  {
+   "fact": "Dovey 揭示 Veda 本周就在 Elric 的宫廷，Elric 要办接待会与 merlin 比赛。",
+   "anchor": "Elric is hosting her at court this week",
+   "start": 463,
+   "end": 502
+  },
+  {
+   "fact": "Ursula 拒绝杀 Veda，并看向标着 Rosary Pea 的毒药罐，暗示宁可自尽。",
+   "anchor": "Veda isn’t my enemy, Dovey.",
+   "start": 3860,
+   "end": 3887
+  },
+  {
+   "fact": "Dovey 握住 Ursula 的手逼她立誓，承诺咒在两人掌心生效。",
+   "anchor": "I promise, Dovey. I’ll fight.",
+   "start": 5394,
+   "end": 5423
+  },
+  {
+   "fact": "Dovey 想起 Bits 被 Falcon 追加附魔，拥有治愈甚至起死回生的能力。",
+   "anchor": "endowing him with the ability to heal",
+   "start": 7608,
+   "end": 7645
+  },
+  {
+   "fact": "Dovey 怀疑传说中的 Phoenix 可能是一只有生命的造物，而 Bits 的治愈力与之相似。",
+   "anchor": "the Phoenix, the most powerful trinket ever to exist",
+   "start": 7841,
+   "end": 7893
+  },
+  {
+   "fact": "Dex 手上的戒指在左右他的感情，让他把 Ursula 当成唯一所爱。",
+   "anchor": "that enchantment is causing you to feel like Ursula is the only woman for you",
+   "start": 18743,
+   "end": 18820
+  },
+  {
+   "fact": "消息若经 Esmé、Flayer、Petra 传到 Elric，Ursula 会被以叛国罪当场处死，所以只能三人知情。",
+   "anchor": "If you tell Esmé and Esmé tells the Flayer",
+   "start": 26641,
+   "end": 26683
+  }
+ ]
+}
