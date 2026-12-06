@@ -1,0 +1,55 @@
+{
+ "book": "the-best-revenge-by-amy-carol-reeves",
+ "chapter": "ch06",
+ "text": "notes/books/novels/the-best-revenge-by-amy-carol-reeves/text/ch06_chapter_6.txt",
+ "facts": [
+  {
+   "fact": "Alex 发短信给 Hannah，邀请她当晚去吃寿司、喝清酒，并说图书馆已经招到新人，她们不用再负责未来的图书馆节策划。",
+   "anchor": "do you want to grab dinner tonight? Library gossip to catch up on.",
+   "start": 102,
+   "end": 168
+  },
+  {
+   "fact": "在 Three Days Later 那天，Natalie 带着派和纸购物袋、Mom 提着食品杂货来到 Hannah 的公寓；Natalie 说 This is not okay，Mom 说 We're here to help。",
+   "anchor": "Natalie says, holding a pie and a paper shopping bag and looking around my living room with disgust.",
+   "start": 1238,
+   "end": 1338
+  },
+  {
+   "fact": "Mom 对 Hannah 说，她应该去见 Maura，还说 Maura 有几个 Monday 的预约空着。",
+   "anchor": "I think you should see her. I know she has a few Monday appointments free.",
+   "start": 6122,
+   "end": 6196
+  },
+  {
+   "fact": "Mom 告诉 Hannah 和 Natalie：Dad 在离开她 six months 后打电话哭着求她让他回去，说自己跟 Kailyn 过得很痛苦；Kailyn 怀孕后他就走不了了。",
+   "anchor": "six months after your dad left me, he called me, crying, begging for me to take him back.",
+   "start": 5005,
+   "end": 5106
+  },
+  {
+   "fact": "Natalie 对 Mom 说 sometimes we have to make sure justice happens. Otherwise, assholes would just run the world；饭后她又低声对 Hannah 说 Fuck yeah. And neither are you. Remember Drew?",
+   "anchor": "sometimes we have to make sure justice happens. Otherwise, assholes would just run the world,",
+   "start": 4868,
+   "end": 4961
+  },
+  {
+   "fact": "在 fifteen years ago 的大学二年级，Drew Crenshaw 在 the day after Christmas 甩了 Hannah；一月她在 Student Health Center 得知自己感染了 chlamydia。",
+   "anchor": "January day in the Student Health Center, I learned I had chlamydia.",
+   "start": 9585,
+   "end": 9653
+  },
+  {
+   "fact": "Natalie 在 Drew 公寓门口把手指戳到他胸口，质问他是否在明知自己有 chlamydia 的情况下还和 Hannah 上床；Drew 承认 Maybe. But I was on the med.，随后把门摔在她们脸上。",
+   "anchor": "His jerk-facade morphed into fear in the face of Natalie—so much so that he forgot to lie.",
+   "start": 10444,
+   "end": 10534
+  },
+  {
+   "fact": "Natalie 在 Student Health Center 工作的朋友得知，Drew 在 Hannah 检测结果呈阳性的同一个月里，把 chlamydia 传染给了 three other women；姐妹俩把 Drew 的脸贴到 twenty 张 READ 海报上，当天有 eight women 去做 STI 检测。",
+   "anchor": "she learned that he’d given chlamydia to three other women the same month I tested positive.",
+   "start": 10973,
+   "end": 11065
+  }
+ ]
+}

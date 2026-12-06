@@ -1,0 +1,55 @@
+{
+ "book": "the-best-revenge-by-amy-carol-reeves",
+ "chapter": "ch05",
+ "text": "notes/books/novels/the-best-revenge-by-amy-carol-reeves/text/ch05_chapter_5.txt",
+ "facts": [
+  {
+   "fact": "Chad 在 three days ago 提交了章节和 proposal；Everly 在幕后向出版社抬高这本书（和 Chad）的市场价值，一场 ongoing auction 正在进行。",
+   "anchor": "three days ago. Behind the scenes, Everly had played up the market value of the book (and Chad) to eagerly awaiting publishing houses, and there’s been an ongoing auction.",
+   "start": 1113,
+   "end": 1284
+  },
+  {
+   "fact": "Chad 对 Hannah 说，Everly 以 seven-figure deal 把书卖给了 Windshore Press。",
+   "anchor": "She sold it in a seven-figure deal to Windshore Press.",
+   "start": 2246,
+   "end": 2300
+  },
+  {
+   "fact": "Chad 把 Hannah 的《The Hobby Farm Wars》里的 the adorable Scottish hunk 和 the enemies-to-friends plotline 说成自己书里已有的内容，还列举 beautiful scenery, sexy sparks, the whole kit and caboodle。",
+   "anchor": "The Hobby Farm Wars—the adorable Scottish hunk, the enemies-to-friends plotline. It’s all there, beautiful scenery, sexy sparks, the whole kit and caboodle",
+   "start": 3274,
+   "end": 3429
+  },
+  {
+   "fact": "Chad 对 Hannah 说，她只是向他 pitch 了一个可能的 book idea，而他把它拿走了；他让她别担心，她会出现在 acknowledgments 里。",
+   "anchor": "You pitched a possible book idea to me, and I took it. Don’t worry, you will be in the acknowledgments.",
+   "start": 5044,
+   "end": 5147
+  },
+  {
+   "fact": "Hannah 对 Chad 喊 Stop with the bullshit. You knew that was my book, and you stole it as your own.",
+   "anchor": "Stop with the bullshit. You knew that was my book, and you stole it as your own.",
+   "start": 5386,
+   "end": 5466
+  },
+  {
+   "fact": "Chad 承认在 August 的那个周末纽约会议期间与经纪人 Everly 有过 one night together，并强调 Just one night。",
+   "anchor": "In August, at that weekend New York conference, well, we had one night together. Just one night",
+   "start": 6931,
+   "end": 7026
+  },
+  {
+   "fact": "Chad 宣布他将搬去 New York 与 Everly 同住。",
+   "anchor": "I’m moving to New York to live with her.",
+   "start": 7554,
+   "end": 7594
+  },
+  {
+   "fact": "Hannah 在 Monday morning 回到公寓，发现 Chad 和他的所有物品都不见了。",
+   "anchor": "I return to the apartment Monday morning feeling bloated and exhausted. Chad and all of his possessions are gone.",
+   "start": 9349,
+   "end": 9462
+  }
+ ]
+}

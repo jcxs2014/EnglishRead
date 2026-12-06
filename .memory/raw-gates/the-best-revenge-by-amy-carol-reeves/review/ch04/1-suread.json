@@ -1,0 +1,55 @@
+{
+ "book": "the-best-revenge-by-amy-carol-reeves",
+ "chapter": "ch04",
+ "text": "notes/books/novels/the-best-revenge-by-amy-carol-reeves/text/ch04_chapter_4.txt",
+ "facts": [
+  {
+   "fact": "周六在运河边散步时，Hannah 问 Chad 侦探小说的 synopsis 和章节写得怎么样，Chad 对她说「你不知道当全职作家是什么滋味」，Hannah 当场停步盯着他。",
+   "anchor": "You don’t know what it’s like to be a full-time writer, Hannah.",
+   "start": 593,
+   "end": 658
+  },
+  {
+   "fact": "Natalie 在 taco truck 旁对 Hannah 说，过去 two years 她越来越不像她自己，不再跟她去上瑜伽课或动感单车课。",
+   "anchor": "You’ve become less of your own person these past two years. You never go to yoga or spin class with me anymore.",
+   "start": 2895,
+   "end": 3007
+  },
+  {
+   "fact": "Natalie 问 Hannah：过去 five months 里 Chad 为账单出了多少钱；Hannah 回答 Nothing。",
+   "anchor": "how much has he contributed to the bills in the past five months?",
+   "start": 4404,
+   "end": 4469
+  },
+  {
+   "fact": "Alex 告诉 Hannah，公共活动协调员 Elise 辞职了，而 Brianna 刚打电话来，把下个月 Midwest Book Festival 的 publicity、interviews、scheduling 全部交给 Alex 和 Hannah 负责。",
+   "anchor": "Brianna just called me, and apparently Elise dropped the ball big-time, and now she’s put us in charge of the festival",
+   "start": 7058,
+   "end": 7176
+  },
+  {
+   "fact": "Alex 问常来图书馆的少女叫什么名字，她说 Aubrey；Alex 命她把饮料扔掉，她就把杯子丢进垃圾桶，然后和朋友去了 Graphic Novel section。",
+   "anchor": "She tosses the cup into the trash can and leaves for the Graphic Novel section with her friend.",
+   "start": 8819,
+   "end": 8914
+  },
+  {
+   "fact": "几周里 Hannah 天天加班，仍按 Chad 提出的 peak writing time 饮食要求，在下班后绕去本地市场买一磅羽衣甘蓝，回家炒给他吃。",
+   "anchor": "I stop by our local market and then sauté a pound of kale when I get home.",
+   "start": 9909,
+   "end": 9983
+  },
+  {
+   "fact": "Chad 告诉 Hannah，Everly 提到有可能签 multibook deal；此前他说 Everly 认为他很快就能拿出 polished draft。",
+   "anchor": "He said she’s mentioned the possibility of a multibook deal.",
+   "start": 11585,
+   "end": 11645
+  },
+  {
+   "fact": "母亲给 Hannah 一张名片，介绍自己的同事 Maura，并说 Hannah 现在手头紧，这些咨询 sessions 由她请客。",
+   "anchor": "“This is my colleague, Maura. She’s about your age and absolutely fantastic. I know things are a bit tight for you right now, so these sessions are on the house.”",
+   "start": 16890,
+   "end": 17052
+  }
+ ]
+}
