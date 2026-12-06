@@ -1,0 +1,54 @@
+{
+  "chapter": "ch20",
+  "source": "text/ch20_chapter_19.txt",
+  "facts": [
+    {
+      "fact": "朗格奥格岛居民连续第二夜在凌晨被两英里外施皮克罗格岛的爆炸、枪声与手榴弹声惊醒；施皮克罗格本应无人居住，其居民一年前已被撤离。",
+      "anchor": "FOR THE SECOND TIME IN AS MANY NIGHTS",
+      "start": 20,
+      "end": 57
+    },
+    {
+      "fact": "侦察飞行前一夜，阿贝尔斯与瓦特戈把联合部队运上施皮克罗格岛：人马弹药由浅吃水货船转装两艘空军救援艇驳运到码头，天亮前卸载完毕、船只离开。",
+      "anchor": "moved the combined force to the island",
+      "start": 1757,
+      "end": 1795
+    },
+    {
+      "fact": "赖因哈德作为韦伯的阵亡替补，在康拉德离开埃希劳仅数小时后接到命令，赶到威廉港归队；阿贝尔斯把他与舒尔茨、诺伊曼同住，让两名老兵照看他。",
+      "anchor": "Receiving orders to report as the battle casualty replacement for Weber",
+      "start": 2896,
+      "end": 2967
+    },
+    {
+      "fact": "岛上电台用 Enigma 发出暗语，经阿德尔曼、施图登特层层上报至帝国元帅，确认赫尔策突击群已稳固进驻前沿基地；两名军官在暗语获确认三十六小时后乘水上飞机抵岛。",
+      "anchor": "thirty-six hours after the codeword had been acknowledged",
+      "start": 5050,
+      "end": 5107
+    },
+    {
+      "fact": "赫尔策宣布：目标地点不得外泄，泄密者不论军阶一律枪决；他称已获施图登特少将授权就地行使战地简易军法，并提及马斯河桥梁行动前两名猎兵越墙会女友被枪决、四百四十人列队观刑。",
+      "anchor": "delegated authority from Generalmajor Student to exercise summary field justice",
+      "start": 6825,
+      "end": 6904
+    },
+    {
+      "fact": "康拉德指出照片判读的高价值碉堡外墙为钢筋混凝土、厚达一米，需两枚五十公斤空心装药和六秒引信。",
+      "anchor": "up to a metre thick. We’ll need a fifty-kilo hohlladung, six-second fuses.",
+      "start": 9180,
+      "end": 9254
+    },
+    {
+      "fact": "赫尔策定下海路方案：先乘橡皮艇到十公里长的鹅卵石嘴，抬艇过滩入河，在 Shingle Street 以北五百米处渡河，绕过村庄南进，直抵 Bawdsey 后门。",
+      "anchor": "Ten kilometres of shingle",
+      "start": 10171,
+      "end": 10196
+    },
+    {
+      "fact": "阿贝尔斯质疑得手后如何撤离；赫尔策说船从沙嘴外海召来、到庄园码头接人，康拉德称只需八到十分钟，阿贝尔斯不信，赫尔策答“这些船能行”。",
+      "anchor": "Eight minutes, ten at most",
+      "start": 13020,
+      "end": 13046
+    }
+  ]
+}

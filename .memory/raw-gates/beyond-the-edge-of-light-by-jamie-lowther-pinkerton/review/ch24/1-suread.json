@@ -1,0 +1,54 @@
+{
+  "chapter": "ch24",
+  "source": "text/ch24_chapter_23.txt",
+  "facts": [
+    {
+      "fact": "8月26日8点30分，帕吉特驾车带米西越过Deben河桥，离开费利克斯托与伊普斯维奇的外围，驶向更偏僻的乡野。",
+      "anchor": "Beyond the bridge over the Deben",
+      "start": 261,
+      "end": 293
+    },
+    {
+      "fact": "在Bawdsey村口第一道哨卡，帕吉特抓住一名衣冠不整的国土防卫军下士的衣领、把刀抵在他喉头，划出血后命令他戴好头盔、拿起武器。",
+      "anchor": "An obscenity was cut short by the touch of steel to the throat.",
+      "start": 3548,
+      "end": 3611
+    },
+    {
+      "fact": "A连指挥官赖特森少校自称隶属第六贝德福德郡与赫特福德郡团，用指挥棒拍米西的臀部、两次向她眨眼，并轻蔑地说陆地方向“没什么可看”。",
+      "anchor": "Wrightson, OC A Company, Sixth Beds and Herts.",
+      "start": 7973,
+      "end": 8019
+    },
+    {
+      "fact": "该连军士长告诉帕吉特，那架德军战斗机是故意低飞来诱使守军开火暴露阵地，北面哨兵还听到第二架高空飞机在侦察；赖特森当初拒绝采纳他的建议。",
+      "anchor": "probably drawing their fire intentionally to make them reveal their positions",
+      "start": 11290,
+      "end": 11367
+    },
+    {
+      "fact": "在接收站，皇家空军中队长展示雷达设备；他交给帕吉特的左轮手枪未装子弹，并说明销毁设备的暗号是电话铃响三次后停止。",
+      "anchor": "If it rings three times then stops",
+      "start": 17011,
+      "end": 17045
+    },
+    {
+      "fact": "电话果然响三次后停止，全室僵住，帕吉特拿起手榴弹递给中队长；电话再次响起，军士长接听后说只是NAAFI流动售货车要来。",
+      "anchor": "NAAFI wagon’s on its way.",
+      "start": 19484,
+      "end": 19509
+    },
+    {
+      "fact": "东巷马特洛塔的本地防卫志愿者说，昨天下午当局把Shingle Street居民全部迁走，只给两小时收拾，用巴士送到Hollesley村会堂，并封闭道路。",
+      "anchor": "Yesterday afternoon they come along and evict ’em.",
+      "start": 21331,
+      "end": 21381
+    },
+    {
+      "fact": "菲茨杰拉德军士长指出，从Shingle Street北侧小溪到Bawdsey防线有三英里多，而佩特利茨基上校全部兵力只有250人，两个连远不足以围住来敌。",
+      "anchor": "his all-up strength is only two-fifty",
+      "start": 23742,
+      "end": 23779
+    }
+  ]
+}

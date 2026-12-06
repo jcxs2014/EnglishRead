@@ -1,0 +1,54 @@
+{
+  "chapter": "ch23",
+  "source": "text/ch23_chapter_22.txt",
+  "facts": [
+    {
+      "fact": "8月25日早晨7点，安德森把两份截获材料交给帕吉特，其中一份确认Rán已到其前沿布设基地。",
+      "anchor": "It confirms Rán at its forward mounting base.",
+      "start": 172,
+      "end": 217
+    },
+    {
+      "fact": "第二份截获显示，柏林空军总部致电威廉港北海海军区，要求从“第9支队”调三艘舰艇支援，但未说明舰种。",
+      "anchor": "Three vessels from a unit called Flotilla 9.",
+      "start": 938,
+      "end": 982
+    },
+    {
+      "fact": "米西送茶进办公室，安德森察觉她自伦敦之行后与自己疏远；帕吉特随即命令米西去取过夜装备，带她出差。",
+      "anchor": "Fetch your overnight kit, Third Officer.",
+      "start": 3594,
+      "end": 3634
+    },
+    {
+      "fact": "米西与帕吉特乘火车经伦敦去费利克斯托，同车有两百名刚入伍的海军新兵，这让她想起自己护送过的难民儿童。",
+      "anchor": "two hundred teenagers fresh off the naval draft",
+      "start": 3849,
+      "end": 3896
+    },
+    {
+      "fact": "在HMS Beehive，代理指挥官答应给予便利但强调“我的基地我做主”；他称空袭从上周五即8月23日开始，此后每晚都来，且只炸镇区和海滨。",
+      "anchor": "The twenty-third, and every night since.",
+      "start": 11336,
+      "end": 11376
+    },
+    {
+      "fact": "鱼雷艇指挥官米切尔告诉帕吉特，来袭者总是单机，专炸没有防空保护的小镇，目的要么是示威、要么是掩护别处行动，并答应绕过基地指挥官直接配合帕吉特。",
+      "anchor": "Mitchell confirmed that the raiders",
+      "start": 12550,
+      "end": 12585
+    },
+    {
+      "fact": "帕吉特判断空袭是伪装：连续四晚只炸费利克斯托而不碰更重要的Bawdsey，是用固定节奏分散注意力，掩盖真正的目标。",
+      "anchor": "Timing and targeting. Four nights in a row, but none before that.",
+      "start": 14214,
+      "end": 14279
+    },
+    {
+      "fact": "空袭夜，帕吉特与米西在Deben旅馆屋顶担任火警观察；他数出五枚炸弹，其中第四枚未爆炸，随后一架双发飞机掠过，他把米西扑倒，旅馆摇晃后两人大笑。",
+      "anchor": "The fourth didn’t detonate.",
+      "start": 16855,
+      "end": 16882
+    }
+  ]
+}

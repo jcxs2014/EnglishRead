@@ -1,0 +1,54 @@
+{
+  "chapter": "ch27",
+  "source": "text/ch27_chapter_26.txt",
+  "facts": [
+    {
+      "fact": "霍尔泽突击群经一夜海上航渡，从施皮克罗格抵达斯海尔德河南岸渔村布雷斯肯斯。",
+      "anchor": "overnight sea passage from Spiekeroog, Storm Group Hölzer",
+      "start": 174,
+      "end": 231
+    },
+    {
+      "fact": "布雷斯肯斯居民按戈林亲自下令在四十八小时前被逐出。",
+      "anchor": "ejected from the village on Göring’s personal order forty-eight hours before",
+      "start": 518,
+      "end": 594
+    },
+    {
+      "fact": "港内有十二个泊位，仅八个仍停着渔船。",
+      "anchor": "each of the twelve berths, of which only eight were now occupied",
+      "start": 2090,
+      "end": 2154
+    },
+    {
+      "fact": "发射信号不由施图登特司令部发出，而由停泊的卡尔·彼得斯号上气象官经海军电台下达。",
+      "anchor": "over the naval net from the meteorologists aboard the Carl Peters",
+      "start": 938,
+      "end": 1003
+    },
+    {
+      "fact": "赖因哈德拒绝被调走，称康拉德答应过，且他知道目标，调走会破坏保密。",
+      "anchor": "You’re not sending me away. You promised you wouldn’t.",
+      "start": 4763,
+      "end": 4817
+    },
+    {
+      "fact": "康拉德命弟弟坐下写信给母亲，由军需官保管至他们归来。",
+      "anchor": "You’re going to write a letter.’ He extracted a sheet of paper",
+      "start": 6424,
+      "end": 6486
+    },
+    {
+      "fact": "赖因哈德提出条件：康拉德写米西，他才写母亲。",
+      "anchor": "I’ll write to Mama if you write to Missie.",
+      "start": 7469,
+      "end": 7511
+    },
+    {
+      "fact": "康拉德在信封上写“米西，由埃希劳男爵夫人转交”，与她来信及自己给父母的信一并装入大信封。",
+      "anchor": "Missie, care of Freifrau von Echlau",
+      "start": 8237,
+      "end": 8272
+    }
+  ]
+}

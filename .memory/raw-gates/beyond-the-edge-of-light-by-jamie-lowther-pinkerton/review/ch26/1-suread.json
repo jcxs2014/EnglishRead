@@ -1,0 +1,54 @@
+{
+  "chapter": "ch26",
+  "source": "text/ch26_chapter_25.txt",
+  "facts": [
+    {
+      "fact": "米西告诉辛西娅，佩吉特少校只是个讨厌、无礼的恶霸。",
+      "anchor": "he’s just a bully. A nasty, charmless, rude bully.",
+      "start": 405,
+      "end": 455
+    },
+    {
+      "fact": "辛西娅透露，她的吉米是冷溪卫队士兵，现为战俘，在德国野战医院，失去了一条手臂。",
+      "anchor": "A German field hospital actually. Poor duck’s lost his arm.",
+      "start": 5665,
+      "end": 5724
+    },
+    {
+      "fact": "杰拉尔德喊“时光飞逝，奥姆斯比小姐”，把米西叫进他的办公室。",
+      "anchor": "‘Tempus fugit, Miss Ormesby,’ bellowed Gerald.",
+      "start": 6432,
+      "end": 6478
+    },
+    {
+      "fact": "米西只肯透露：已知至少两个德军单位，其中一个只有名字“第9支队”，推测属德国海军，任务是“支援”。",
+      "anchor": "For one we have nothing but a name. Flotilla 9",
+      "start": 10687,
+      "end": 10733
+    },
+    {
+      "fact": "她告诉杰拉尔德，另一个单位是轰炸机，驻比利时博沃尚附近的勒库洛机场。",
+      "anchor": "At Le Culot airfield, which is near somewhere called Beauvechain",
+      "start": 11384,
+      "end": 11448
+    },
+    {
+      "fact": "两人商定掩护故事：一名机场司令部誊写命令的文书，向女友炫耀所知。",
+      "anchor": "A clerk maybe? Perhaps one who works in the headquarters at the airfield",
+      "start": 13536,
+      "end": 13608
+    },
+    {
+      "fact": "杰拉尔德提出战后为米西写一个戏剧角色。",
+      "anchor": "I would write a part for you in one of my plays.",
+      "start": 16074,
+      "end": 16122
+    },
+    {
+      "fact": "辛西娅不敲门闯入，叫米西去看某样东西。",
+      "anchor": "Missie, darling, I think you ought to come and have a look at something.",
+      "start": 16513,
+      "end": 16585
+    }
+  ]
+}

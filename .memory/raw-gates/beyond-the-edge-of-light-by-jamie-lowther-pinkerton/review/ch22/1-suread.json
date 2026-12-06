@@ -1,0 +1,54 @@
+{
+  "chapter": "ch22",
+  "source": "text/ch22_chapter_21.txt",
+  "facts": [
+    {
+      "fact": "8月21日凌晨1点，康拉德把弟弟赖因哈德布置在防波堤尽头，让他把手电朝水面照射，等候威廉港信号约定的接应。",
+      "anchor": "He found Reinhard in position at the end of the mole where he had placed him.",
+      "start": 538,
+      "end": 615
+    },
+    {
+      "fact": "康拉德劝赖因哈德报名军官选拔，赖因哈德以自己刚入伍、尚无战功为由拒绝，并要求等这次行动结束后再考虑。",
+      "anchor": "Oberfeldwebel Abels and I think you should volunteer for officer selection.",
+      "start": 3069,
+      "end": 3144
+    },
+    {
+      "fact": "赖因哈德当面揭穿康拉德想借调走自己来兑现对母亲的承诺；康拉德承认后，两人约定为了母亲、父亲和达里娅一起挺过这次行动。",
+      "anchor": "We must get through this together. You and me. For Mama, and for Papa.",
+      "start": 5029,
+      "end": 5099
+    },
+    {
+      "fact": "赖因哈德把一封米西写的信塞给康拉德，说母亲和达里娅都要求他读这封信。",
+      "anchor": "Mama says you’re to read it. I say you’re to read it.",
+      "start": 5454,
+      "end": 5507
+    },
+    {
+      "fact": "三艘德军鱼雷艇抵达，第9支队的恩格尔海军上尉拒绝上岸见赫尔策，让康拉德转告赫尔策自己下来谈。",
+      "anchor": "If your oberleutnant wants to talk to me he can get his arse down here.",
+      "start": 7072,
+      "end": 7143
+    },
+    {
+      "fact": "一名水兵向康拉德报出S艇参数：最高40节、三台戴姆勒-奔驰MB501柴油机共6000马力、艇长35米、排水量92吨、船员24人。",
+      "anchor": "Top speed forty knots. Three Daimler-Benz MB501 diesels pumping out six thousand horsepower.",
+      "start": 9654,
+      "end": 9746
+    },
+    {
+      "fact": "作战室里，赫尔策在英制海图上从Bawdsey Manor画到Orford灯塔；S-75艇长汉森认出霍利西湾，说自己当年跑东海岸驳船时常在那里避风。",
+      "anchor": "Hollesley Bay. We used to ride out bad weather there when I worked the east coast barges.",
+      "start": 13506,
+      "end": 13595
+    },
+    {
+      "fact": "恩格尔定下月光条件：新月在9月1日、也就是十天后，前后最多各放宽一天；赫尔策同意为此推迟行动，并确定上岸时间为三小时。",
+      "anchor": "New moon is September first, ten days from now.",
+      "start": 13842,
+      "end": 13889
+    }
+  ]
+}

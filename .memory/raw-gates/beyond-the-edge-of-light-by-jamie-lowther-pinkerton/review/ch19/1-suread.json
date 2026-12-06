@@ -1,0 +1,54 @@
+{
+  "chapter": "ch19",
+  "source": "text/ch19_chapter_18.txt",
+  "facts": [
+    {
+      "fact": "佩吉特只命米西于 0855 时到白厅克莱夫台阶顶会合，未说明会议内容；她提前五分钟到达，他未回应问候，只令她跟随。",
+      "anchor": "rendezvous with him at the top of the Clive Steps off Whitehall at 0855 hours",
+      "start": 2660,
+      "end": 2737
+    },
+    {
+      "fact": "简报室除首相外有五人，四人穿军装：经济战大臣道尔顿坐在丘吉尔对面，伊斯梅少将任首相私人参谋，麦克林上校掌管军情研究处（MI(R)），米西与佩吉特坐在后排无人理睬。",
+      "anchor": "five people were present, of whom four wore uniform",
+      "start": 380,
+      "end": 431
+    },
+    {
+      "fact": "伊斯梅报告：敦刻尔克之后英军又装备了两个独立旅（近卫旅与轻装师各一），相当于三个满编师可供迎战。",
+      "anchor": "we have re-equipped a further two independent brigades",
+      "start": 5155,
+      "end": 5209
+    },
+    {
+      "fact": "伊斯梅引 Station X 的照相侦察与信号情报，估计德军在法国与低地国家有 130 至 150 个师。",
+      "anchor": "between a hundred and thirty and a hundred and fifty divisions",
+      "start": 5618,
+      "end": 5680
+    },
+    {
+      "fact": "道尔顿警告公开德军小规模登陆会助长哈利法克斯的求和派，主张压制消息；丘吉尔同意，称德军靴子踏上英国滩头的消息绝不能讲。",
+      "anchor": "a story that must never be told",
+      "start": 12350,
+      "end": 12381
+    },
+    {
+      "fact": "米西被叫上前说明她翻译了截获电文并识别其重要性；她反驳“纳粹诡计”说，理由是关键词句埋在一份冗长的后勤电文里，德方若想引人注意会写得更显眼。",
+      "anchor": "the key sentence is buried in a much longer message about logistics",
+      "start": 13650,
+      "end": 13717
+    },
+    {
+      "fact": "丘吉尔指出佩吉特已获两枚军功十字：一枚在挪威、一枚三年前巴勒斯坦阿拉伯起义期间所得，那也是佩吉特与麦克林相识之地。",
+      "anchor": "The other in Palestine three years ago, sir",
+      "start": 15381,
+      "end": 15424
+    },
+    {
+      "fact": "会议判定目标为临海的 Bawdsey 雷达站；佩吉特将以“例行防务视察”为名前往，撤走 Bawdsey 及以北五英里平民，伊斯梅负责批准，行动需三个连约四百人，佩吉特称已有办法但暂不透露。",
+      "anchor": "Just Bawdsey and five miles north",
+      "start": 21808,
+      "end": 21841
+    }
+  ]
+}

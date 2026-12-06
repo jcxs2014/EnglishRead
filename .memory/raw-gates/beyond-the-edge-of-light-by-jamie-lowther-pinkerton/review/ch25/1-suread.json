@@ -1,0 +1,54 @@
+{
+  "chapter": "ch25",
+  "source": "text/ch25_chapter_24.txt",
+  "facts": [
+    {
+      "fact": "康拉德与阿贝尔斯带工作队在海滩装填两百个沙袋，花了整个上午。",
+      "anchor": "Filling two hundred sandbags from the strip of beach beside Haus Spiekeroog",
+      "start": 385,
+      "end": 460
+    },
+    {
+      "fact": "他们用一下午建起九个假阵地，取代原先用矿用胶带标出的轮廓，以对应鲍德西布局。",
+      "anchor": "the construction of nine dummy positions to replace the mine-taped outlines",
+      "start": 479,
+      "end": 554
+    },
+    {
+      "fact": "每个假阵地都装上胶合板做的“汤米”人形，供射击瞄准。",
+      "anchor": "plywood ‘Tommies’ were installed in each position to provide a face to fire at",
+      "start": 690,
+      "end": 768
+    },
+    {
+      "fact": "恩格尔下令此后每晚进行四小时高速海上航渡，以治晕船。",
+      "anchor": "a four-hour sea passage, at speed, each night thereafter",
+      "start": 1659,
+      "end": 1715
+    },
+    {
+      "fact": "康拉德是少数全程未晕船者之一，阿贝尔斯反而最后才抬头。",
+      "anchor": "Conrad had been one of the lucky few not to succumb at all",
+      "start": 1838,
+      "end": 1896
+    },
+    {
+      "fact": "该岛平坦无树，长两公里、宽一公里，首次陆上演练中侦察兵带错了路。",
+      "anchor": "lost on a flat and virtually treeless island, two kilometres by one",
+      "start": 2315,
+      "end": 2382
+    },
+    {
+      "fact": "康拉德从军服内袋取出莱因哈德转交的信，信一直未拆。",
+      "anchor": "He took it from the inner pocket of his smock",
+      "start": 2991,
+      "end": 3036
+    },
+    {
+      "fact": "他拆开信，信写于1939年8月2日，地址为伦敦SW区布拉默顿街，署名米西。",
+      "anchor": "Bramerton Street, London, SW",
+      "start": 3372,
+      "end": 3400
+    }
+  ]
+}

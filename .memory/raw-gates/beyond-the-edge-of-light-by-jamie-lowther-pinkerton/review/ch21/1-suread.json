@@ -1,0 +1,54 @@
+{
+  "chapter": "ch21",
+  "source": "text/ch21_chapter_20.txt",
+  "facts": [
+    {
+      "fact": "8 月 20 日星期二，佩吉特带米西到英格兰中部一处营地；门卫是穿大号战斗服的少年，营内穿法国军服的人朝他们的车吐口水、转过身去。",
+      "anchor": "MISSIE REACHED ACROSS PAGET AND HANDED HER PAPERS TO THE",
+      "start": 49,
+      "end": 105
+    },
+    {
+      "fact": "佩吉特告诉米西，这些人穿的是法国军服但不是法国人，所以要她来翻译德语；营中实际关押的是波兰部队。",
+      "anchor": "French uniforms. The men wearing them aren’t.",
+      "start": 1042,
+      "end": 1087
+    },
+    {
+      "fact": "他们会见波兰波德哈兰独立高地旅第二营营长佩特利茨基上校与军士长安杰伊·科瓦尔斯基；上校只剩一只耳朵，讲带浓重口音的英语，并拒绝用德语交谈。",
+      "anchor": "My name is Colonel Bronek Petelicki",
+      "start": 3350,
+      "end": 3385
+    },
+    {
+      "fact": "佩特利茨基讲述：德军入侵后他们翻越喀尔巴阡山，行军十四天到罗马尼亚康斯坦察，法军把他们船运到叙利亚、发给法军制服，后转战挪威纳尔维克，再回法国却被法军禁止作战。",
+      "anchor": "We march fourteen days",
+      "start": 5649,
+      "end": 5671
+    },
+    {
+      "fact": "佩特利茨基说，法国战败后他们夺船到加的夫，英军却以刺刀相迎、缴械，用运牛车皮把他们押送到这座营地；米西听了感到羞耻，并因与佩吉特同席而觉得自己共谋。",
+      "anchor": "They put us in trucks for cows",
+      "start": 7437,
+      "end": 7467
+    },
+    {
+      "fact": "佩吉特当面揭出该旅在布列塔尼为阻止法军拦阻而杀了一名法国军官；佩特利茨基承认“一个法国人”，并说营外三百名波德哈兰士兵唯一愿望就是多杀德国人。",
+      "anchor": "started killing Frenchmen",
+      "start": 8141,
+      "end": 8166
+    },
+    {
+      "fact": "佩吉特宣布当晚午夜派车把他们送往英格兰东部训练区，按英军步兵营标准配发轻武器、迫击炮、重机枪与英军制服，肩章写 Poland；次日由佩吉特的人教他们使用英制武器，必须数小时内学会。",
+      "anchor": "At midnight tonight, transport will arrive",
+      "start": 9085,
+      "end": 9127
+    },
+    {
+      "fact": "米西问伤耳来历，佩特利茨基说是 1920 年随毕苏斯基把布尔什维克赶过维斯瓦河时所得，比勋章更好；佩吉特语气转为敬意，追问“维斯瓦河奇迹”。",
+      "anchor": "I receive this with Marshal Piłsudski",
+      "start": 10286,
+      "end": 10323
+    }
+  ]
+}
