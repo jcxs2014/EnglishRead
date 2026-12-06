@@ -1,0 +1,78 @@
+{
+  "book": "beyond-hell-beyond-mordor-by-l-r-wollacott",
+  "chapter": "ch03",
+  "text": "notes/books/novels/beyond-hell-beyond-mordor-by-l-r-wollacott/text/ch03_the_palisade.txt",
+  "facts": [
+    {
+      "fact": "苦干十天后罗马人组织起来，筑起一道简陋木栅栏，把蛮族关在里面；但他们仍不知道身在何处、如何取得食物。",
+      "anchor": "The days did bring more good news, and after ten hard days they were more organised, having built a rudimentary palisade to keep in the barbarians. The truth, however, was more stressful as they had no idea of where they were or how to find victuals, so survival meant waiting and learning things. Then, if an opportunity arose, acting.",
+      "start": 0,
+      "end": 336
+    },
+    {
+      "fact": "蛮族人数众多，罗马人不足其五分之一；罗马随军家属逾百、蛮族随属近其两倍，其中有五十名妇女、五名铁匠和二十名八到十六岁的孩子。",
+      "anchor": "As predicted, the barbarian numbers were vast. The Romans numbered less than one fifth of their strength. In addition, there were over a hundred Roman camp followers and almost double that of barbarian followers. This included fifty women and a small number of older men who were all craftspeople of one sort or another, including five blacksmiths. A definite godsend, though all needed to be fed. Finally, there were twenty children, thankfully all at a good age of eight to sixteen, so none were infants.",
+      "start": 339,
+      "end": 845
+    },
+    {
+      "fact": "反复搜寻后确认没有高级军官，只剩八名百夫长组成 forum；又辩论一周后，决定由 Marcellus Tiberius Tatrius 出任 legate。",
+      "anchor": "After exhaustive searches it was soon found that no high-grade legate officers were present. Only eight centurions had survived and were formed into a forum. Cappa was part of this group but after another week of debate it was decided Marcellus Tiberius Tatrius would become legate to maintain a level of authority and a final voice on decisions.",
+      "start": 1275,
+      "end": 1621
+    },
+    {
+      "fact": "Cappa 安排教头并定下日常操练，规定包括自己在内每人每周至少训练四次。",
+      "anchor": "The immediate task was to find weapons and get everyone back into training. He set about organising trainers and set daily routines so that everyone, including himself, worked out at least four times a week. In time this would be intensified but demands on their tiny workforce made it impossible right then.",
+      "start": 2088,
+      "end": 2396
+    },
+    {
+      "fact": "Hadrian 向 Cappa 转告侦察兵的回报：一列战士正沿河谷向上行军。",
+      "anchor": "Hadrian walked over to him. “Scouts just returned to report to the Legate. A column of warriors is marching up the valley.”",
+      "start": 4134,
+      "end": 4257
+    },
+    {
+      "fact": "Cappa 抽出 Porta 偷来的匕首，一下子割断了绑着 Spartikus 手腕的绳子。",
+      "anchor": "Cappa listened quietly, then came to a sudden conclusion and drew one of the daggers Porta had stolen. In one swift movement he cut the rope binding Spartikus’s wrists.",
+      "start": 10259,
+      "end": 10427
+    },
+    {
+      "fact": "Cappa 向 Spartikus 提议：只要他说服足够多的族人，罗马人就武装 Boii、延长战线，先虚张声势逼对方谈判。",
+      "anchor": "“Stand. We do not have time, Spartikus. Life is our only bond now. Amongst these small warriors I see metal helmets, shields and spears. They are here to fight, but I suspect not to start one. If you can get enough of your people to agree, we will arm you and extend our line. Maybe we can bluff these people into talking first. Right now, life is more important. If we lose five hundred then none of us will survive. Will you help?”",
+      "start": 10430,
+      "end": 10863
+    },
+    {
+      "fact": "Spartikus 说自己的直属部落会听令，可出七百多人；而 Obelix 的人近其三倍、绝不会来帮忙。",
+      "anchor": "With his head lowered in thought, Spartikus rubbed his chin. “My direct tribe will do as they are commanded, so that will give us over seven hundred. Life or death will make many join me, but some will never do so. Obelix’s people number almost triple mine, and I doubt he would help his own mother, let alone you.”",
+      "start": 11992,
+      "end": 12307
+    }
+  ],
+  "relations": [
+    "Cappa—Spartikus：敌对双方谈成同盟；Cappa 割断其绳索，Spartikus 承诺说服族人并接受自由为条件",
+    "Spartikus—Obelix：同为 Boii 首领，Obelix 人数近其三倍，Spartikus 认为他连亲娘都不会救",
+    "Cappa—Tatrius：Cappa 不信任这位新 legate 的判断（false position），但仍服从并把意见通过 Hadrian 转达",
+    "Hadrian—Tatrius：Hadrian 负责说服 Tatrius 改变布阵",
+    "Hadrian—Spartikus：Hadrian 当面威胁，若伤 Cappa 就追杀他",
+    "罗马人—Boii：由敌对转为有条件同盟，罗马人提供武器并延长战线",
+    "Cappa—其母：母亲教他「never believe what someone says, only what they do」"
+  ],
+  "numbers": [
+    "ten hard days",
+    "less than one fifth",
+    "over a hundred Roman camp followers",
+    "fifty women",
+    "five blacksmiths",
+    "twenty children",
+    "eight to sixteen",
+    "Only eight centurions",
+    "four times a week",
+    "over seven hundred",
+    "almost triple",
+    "five to one"
+  ]
+}
