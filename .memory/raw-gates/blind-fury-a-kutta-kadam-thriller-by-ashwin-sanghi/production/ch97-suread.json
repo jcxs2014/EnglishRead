@@ -1,0 +1,55 @@
+{
+ "book": "blind-fury-a-kutta-kadam-thriller-by-ashwin-sanghi",
+ "chapter": "ch97",
+ "text": "notes/books/mystery-thriller/blind-fury-a-kutta-kadam-thriller-by-ashwin-sanghi/text/ch97_chapter_97.txt",
+ "facts": [
+  {
+   "fact": "门锁发出一声轻响，应声而开。",
+   "anchor": "The lock yielded with a soft click.",
+   "start": 22,
+   "end": 57
+  },
+  {
+   "fact": "书架上有一本 Frank Maddox 的旧书《The Glass Eye》，翻得卷了角，Kadam 觉得眼熟。",
+   "anchor": "The Glass Eye by Frank Maddox. Old. Dog-eared. Familiar.",
+   "start": 556,
+   "end": 612
+  },
+  {
+   "fact": "Kadam 最近与 Dr Desai 谈过之后，重读了这本书。",
+   "anchor": "He’d re-read the book recently, after discussing it with Dr Desai.",
+   "start": 824,
+   "end": 890
+  },
+  {
+   "fact": "书讲的是图书管理员 Elias Thorn 在女儿于入室暴行中被杀后化身义警的故事。",
+   "anchor": "the story of Elias Thorn, the librarian who transforms into a vigilante after his daughter is murdered following a brutal home invasion",
+   "start": 951,
+   "end": 1086
+  },
+  {
+   "fact": "书里划线的那句「The law is a map; justice is the destination.」正是 Malini Yadav 逐字引用过的话。",
+   "anchor": "The same line Malini Yadav had quoted, word for word.",
+   "start": 1575,
+   "end": 1628
+  },
+  {
+   "fact": "照片里男子工装上的褪色标志是两个交扣的 C。",
+   "anchor": "Two interlinked Cs.",
+   "start": 2183,
+   "end": 2202
+  },
+  {
+   "fact": "照片里站在父亲身旁的少年，是年轻时的 ACP Ulhas Sawant。",
+   "anchor": "was a teenage ACP Ulhas Sawant",
+   "start": 2545,
+   "end": 2575
+  },
+  {
+   "fact": "照片里老工人脖子上的黄铜圆牌，就是 Sawant 手上总摆弄的那枚。",
+   "anchor": "The same brass token that Sawant kept fidgeting with.",
+   "start": 2695,
+   "end": 2748
+  }
+ ]
+}
