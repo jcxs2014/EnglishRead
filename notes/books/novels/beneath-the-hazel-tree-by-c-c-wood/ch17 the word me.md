@@ -24,7 +24,7 @@ modified: "2026-12-06"
 > **原句 2:** "His hand clasped my elbow, pulling me to a stop. We were at the edge of the festivities, almost in the shadows. The tables nearby were empty, and there were no performers in this section of the garden. A shiver of apprehension went through me."
 
 **中文理解**：他的手扣住我的手肘，把我拉停。我们已经在庆典边缘，几乎在阴影里。附近的桌子都空着，花园的这一片没有表演者。一阵不安的寒战穿过我。
-**关键词**：clasped my elbow / edge of the festivities / almost in the shadows / no one around
+**关键词**：clasped my elbow / edge of the festivities / almost in the shadows / empty
 **为什么这样写**：危险不是靠王子的台词写的，是靠地理写的：边缘、阴影、空桌、没有表演者——四个「没有人」叠在一起，读者先于 Ella 感到不对。"A shiver of apprehension" 用的词是 apprehension（隐约的预感），不是 fear，说明她还没敢承认自己在害怕。这一段的动词全是位置与光线，一个暴力词都没有，却比后面直接动手更冷。
 **读者视角提示**：注意王子选的位置。他不是在人群里说话，是把她带到「没人看得见」的地方——这一点比他说什么都更能说明他的意图。
 

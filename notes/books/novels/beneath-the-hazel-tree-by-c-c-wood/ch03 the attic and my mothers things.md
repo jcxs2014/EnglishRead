@@ -32,7 +32,7 @@ modified: "2026-12-06"
 
 **中文理解**：他低沉的嗓音让我后颈一阵发麻，全身起了鸡皮疙瘩。我恨他的声音对我的作用。那声音每次都让我胃里一沉，激起一阵想扭动的冲动。
 **关键词**：deep rumble / prickle / goose pimples / hated the effect
-**为什么这样写**：这是全书第一次写 Ella 的身体先于理智做出反应。"prickle"、"goose pimples"、"pit in my belly" 三个生理反应排在一起，比任何「心动」都更诚实；紧接着一句 "I hated the effect his voice had on me" 立刻把感受判成罪。她越是否认，读者越清楚这是吸引——这种「身体承认、头脑否认」的写法，为后面所有的暧昧留了空间。
+**为什么这样写**：这是全书第一次写一个男人的声音让 Ella 的身体先于理智起反应。"prickle"、"goose pimples"、"pit in my belly" 三个生理反应排在一起，比任何「心动」都更诚实；紧接着一句 "I hated the effect his voice had on me" 立刻把感受判成罪。她越是否认，读者越清楚这是吸引——这种「身体承认、头脑否认」的写法，为后面所有的暧昧留了空间。
 **读者视角提示**：注意她用「恨」而不是「怕」。怕是对危险的正常反应，恨意味着她已经开始跟自己较劲。
 
 > **原句 4:** "“Mother and I have been talking, and she suggested that we refinish the attic as a suite for you. Now that you are assuming so many of the responsibilities as the lady of the house, we feel you should have more space and privacy.”"

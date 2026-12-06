@@ -39,7 +39,7 @@ modified: "2026-12-06"
 
 **中文理解**：「求你，Ella。你今晚戴上它，Ewan 和我都会安心些。它让所有人知道你在我们的保护之下，包括国王和王子。它也许比不上一副盔甲，但它仍然有意义。」
 **关键词**：Please / both feel better / under our protection / a suit of armor
-**为什么这样写**：Cael 用了一个「求」字，这是全书他第一次求人。"It shows everyone you're under our protection" 说明这枚戒指的功能是公开宣告：不是订婚的私事，是给国王和王子看的边界。"not the same as a suit of armor" 这句自嘲承认了它的无力——一枚戒指挡不住刀，但它能让动手的人知道后果。
+**为什么这样写**：Cael 用了一个「求」字，这是全书他第一次用恳求的语气说话。"It shows everyone you're under our protection" 说明这枚戒指的功能是公开宣告：不是订婚的私事，是给国王和王子看的边界。"not the same as a suit of armor" 这句自嘲承认了它的无力——一枚戒指挡不住刀，但它能让动手的人知道后果。
 **读者视角提示**：注意他先说的是「我们会安心」，不是「你会安全」。这枚戒指既保护她，也安抚他们；Ella 答应得那么快，一部分原因是她看得出这份请求背后的害怕。
 
 > **原句 5:** "“I love you, too, you know. I know I don’t show it the way that Ewan does, that I’m not as open or affectionate, but it’s still true. You are the only woman I’ve ever loved.”"

@@ -53,7 +53,7 @@ modified: "2026-12-06"
 
 **中文理解**：一个我几乎认不出的男人，因为他平时那种轻松、爱玩笑的样子不见了。站在那个位置上的，是一团愤怒与暴力的化身。
 **关键词**：almost didn’t recognize / relaxed and playful demeanor / fury and violence
-**为什么这样写**：Ella 认不出 Ewan，是因为她把「浪子」当成了他的全部。这一句用她的视角完成了一次人物揭底：前面十四章里所有的玩笑、撒娇、偷吻，都是这团怒火的盖子。"a vision of fury and violence" 不是夸他厉害，是她的恐惧——她第一次看见他能做什么。
+**为什么这样写**：Ella 认不出 Ewan，是因为她把「浪子」当成了他的全部。这一句用她的视角完成了一次人物揭底：前面二十几章里所有的玩笑、撒娇、偷吻，都是这团怒火的盖子。"a vision of fury and violence" 不是夸他厉害，是她的恐惧——她第一次看见他能做什么。
 **读者视角提示**：注意这个「认不出」和第一章她「认不出」集市上的王子是两种相反的事：一个是没看见危险，一个是看见危险原来一直在自己身边。
 
 > **原句 7:** "Ewan cocked his head to one side, studying the raging man before him with complete detachment. “You’ll see nothing except your own grave.”"

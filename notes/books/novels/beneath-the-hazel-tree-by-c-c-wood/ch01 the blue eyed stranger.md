@@ -25,7 +25,7 @@ modified: "2026-12-06"
 
 **中文理解**：尽管如此，她仍是我真正记得的唯一一位母亲。生下我的女人在我四岁时去世，我对她的记忆已经模糊。但我记得在她怀里有多暖，也依稀记得和她在一起时的快乐。
 **关键词**：only mother I truly remembered / fuzzy / vague impressions
-**为什么这样写**：这块给继母的冷待补上另一半：不是原谅，而是承认「她确实做过母亲该做的事」。叙述顺序很讲究——先说「唯一记得的母亲」，再交代生母死于四岁，最后才允许自己回忆温暖；"fuzzy" 与 "vague impressions" 反复削弱记忆的可信度，等于提前承认她对生母的感情有一部分是自己补上去的。这样写，继母的冷淡才不至于被写成纯粹的恶。
+**为什么这样写**：这块给继母的冷淡补上另一半：不是原谅，而是承认「她确实做过母亲该做的事」。叙述顺序很讲究——先说「唯一记得的母亲」，再交代生母死于四岁，最后才允许自己回忆温暖；"fuzzy" 与 "vague impressions" 反复削弱记忆的可信度，等于提前承认她对生母的感情有一部分是自己补上去的。这样写，继母的冷淡才不至于被写成纯粹的恶。
 **读者视角提示**：这段里的「暖」都带模糊限定（fuzzy、vague、impressions），唯独「她照顾过我」是事实句。记住这个分工：感情不确定，恩情确定。
 
 > **原句 3:** "Once she was gone, I had no idea what would become of me. Would Cael, my oldest stepbrother, have me removed from the house? Or would they let me stay?"

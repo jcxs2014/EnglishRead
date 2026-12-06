@@ -42,19 +42,19 @@ modified: "2026-12-06"
 **为什么这样写**：这是全章她唯一一次「拒绝」，而且拒绝得很轻：低声、垂眼、不看他。可正是这种轻，说明她是有意识地在守边界——她没有力气吵了，但也不肯点头。"damp lashes" 提醒读者她刚哭过，这句拒绝是从废墟里捡起来的一点自尊。
 **读者视角提示**：注意她拒绝的是「妻子」这个身份，不是这个人。她要把「答应」这件事留给自己，哪怕只是拖一拖——这是她上一章用命争来的东西。
 
-> **原句 5:** "I was once jealous of the way she seemed to gravitate toward my younger brother, but now I could appreciate it. His presence calmed her in a way I could not."
-
-**中文理解**：我曾经嫉妒她好像总被弟弟吸引，现在却能欣赏这一点。他的存在能让她安定下来，这是我做不到的。
-**关键词**：once jealous / gravitate toward / appreciate it / calmed her
-**为什么这样写**：全章 Cael 最大的一次转变就在这句：从「嫉妒」到「欣赏」，中间只隔着一个 "now"。他承认有一件事自己做不到——让 Ella 安定——而弟弟能做到；对一个习惯了全能的人来说，这句承认比道歉更难。"in a way I could not" 是整句的核心：他不是在夸弟弟，是在给自己定位。
-**读者视角提示**：注意这份欣赏是功能性的：他看见的是「Ewan 能安抚她」，不是「她爱 Ewan」。Cael 还在用「谁给她什么」的方式理解关系，这一点后面还会变。
-
-> **原句 6:** "“Let us take care of you, sparrow,” he murmured, his head dipping so he could press his lips to the bare skin of her shoulder."
+> **原句 5:** "“Let us take care of you, sparrow,” he murmured, his head dipping so he could press his lips to the bare skin of her shoulder."
 
 **中文理解**：「让我们照顾你，小麻雀，」他低声说，低下头把嘴唇贴在她裸露的肩上。
 **关键词**：Let us take care of you / sparrow / his head dipping / bare skin
 **为什么这样写**：全章的核心动词是 care——不是「爱」，不是「要」，是「照顾」。Ewan 说 "us"，把自己和 Cael 绑在一起，等于当着她面确认兄弟同盟；而动作只是把嘴唇贴上肩膀，轻得几乎没有欲望。这一句和上一章王子的「拖走」正好相反：一个用拉，一个用贴。
 **读者视角提示**：注意「照顾」这个词在本书里的分量。Ella 照顾了这栋房子十年，现在第一次有人对她说「让我们照顾你」——这句话是她最缺的东西。
+
+> **原句 6:** "I was once jealous of the way she seemed to gravitate toward my younger brother, but now I could appreciate it. His presence calmed her in a way I could not."
+
+**中文理解**：我曾经嫉妒她好像总被弟弟吸引，现在却能欣赏这一点。他的存在能让她安定下来，这是我做不到的。
+**关键词**：once jealous / gravitate toward / appreciate it / calmed her
+**为什么这样写**：全章 Cael 最大的一次转变就在这句：从「嫉妒」到「欣赏」，中间只隔着一个 "now"。他承认有一件事自己做不到——让 Ella 安定——而弟弟能做到；对一个习惯了全能的人来说，这句承认比道歉更难。"in a way I could not" 是整句的核心：他不是在夸弟弟，是在给自己定位。
+**读者视角提示**：注意这份欣赏是功能性的：他看见的是「Ewan 能安抚她」，不是「她爱 Ewan」。Cael 还在用「谁给她什么」的方式理解关系，这一点后面还会变。
 
 > **原句 7:** "For the first time in my life, I was truly, deeply content. I felt like I was exactly where I should be."
 
