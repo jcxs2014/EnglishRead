@@ -1,0 +1,55 @@
+{
+ "book": "blind-fury-a-kutta-kadam-thriller-by-ashwin-sanghi",
+ "chapter": "ch05",
+ "text": "notes/books/mystery-thriller/blind-fury-a-kutta-kadam-thriller-by-ashwin-sanghi/text/ch05_chapter_5.txt",
+ "facts": [
+  {
+   "fact": "Shirodkar 在停尸房见到 Kadam，破口大骂：Kadam 交辞职信那天他还开了派对。",
+   "anchor": "I threw a party the day you put in your papers",
+   "start": 417,
+   "end": 463
+  },
+  {
+   "fact": "两人相识多年，Kadam 拍着老法医的肩膀说「我们这些恐龙要抱团」。",
+   "anchor": "We dinosaurs have to stick together",
+   "start": 696,
+   "end": 731
+  },
+  {
+   "fact": "Bhavnani 尸体有手臂与大腿两处针孔：一针麻痹、一针致死。",
+   "anchor": "Probably two injections. One to paralyse him, and another to kill him.",
+   "start": 1945,
+   "end": 2015
+  },
+  {
+   "fact": "麻痹剂是琥珀胆碱，会造成瞬间肌肉瘫痪。",
+   "anchor": "succinylcholine",
+   "start": 2039,
+   "end": 2054
+  },
+  {
+   "fact": "眼部伤口有活跃循环：挖眼时受害者还活着。",
+   "anchor": "The poor chodu was alive when his eyes were removed.",
+   "start": 2585,
+   "end": 2637
+  },
+  {
+   "fact": "琥珀胆碱不影响意识与痛觉：受害者不能动、不能说，但完全清醒、能感到剧痛。",
+   "anchor": "They would have been utterly incapacitated, unable to move or communicate, but fully conscious and aware.",
+   "start": 2752,
+   "end": 2857
+  },
+  {
+   "fact": "大腿针孔比手臂粗：两种药用了两根不同的针。",
+   "anchor": "The puncture on the thigh is thicker than the one on the arm.",
+   "start": 4758,
+   "end": 4819
+  },
+  {
+   "fact": "尸检还发现合成代谢类固醇与摇头丸（MDMA）的痕迹。",
+   "anchor": "MDMA—the street calls it Ecstasy or Molly",
+   "start": 5285,
+   "end": 5326
+  }
+ ]
+}
