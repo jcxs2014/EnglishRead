@@ -1,0 +1,55 @@
+{
+ "book": "blind-fury-a-kutta-kadam-thriller-by-ashwin-sanghi",
+ "chapter": "ch31",
+ "text": "notes/books/mystery-thriller/blind-fury-a-kutta-kadam-thriller-by-ashwin-sanghi/text/ch31_chapter_31.txt",
+ "facts": [
+  {
+   "fact": "Ketul 到《孟买论坛报》的档案室查旧资料。",
+   "anchor": "Ketul looked around the archives room of the Bombay Tribune",
+   "start": 48,
+   "end": 107
+  },
+  {
+   "fact": "《孟买论坛报》1910 年由 Sir Jehangir Mehta 创办，停印后转为线上。",
+   "anchor": "established in 1910 by Sir Jehangir Mehta",
+   "start": 154,
+   "end": 195
+  },
+  {
+   "fact": "档案室负责人 Zubin Vakil 热情接待 Ketul；她是他女儿学生时代的老朋友。",
+   "anchor": "Zubin Vakil, the man in charge of the archives, beamed fondly at Ketul, who was an old friend of his daughter from her school days.",
+   "start": 764,
+   "end": 895
+  },
+  {
+   "fact": "Vakil 用一款能把人脸倒推年轻的 AI 软件查旧照片。",
+   "anchor": "An AI software that reverse ages faces.",
+   "start": 1687,
+   "end": 1726
+  },
+  {
+   "fact": "旧报道里 Rita Sharma 的孩子死于公寓火灾，母亲却毫发无伤。",
+   "anchor": "Her child had tragically perished in an apartment fire, but Rita had not even been scratched.",
+   "start": 2226,
+   "end": 2319
+  },
+  {
+   "fact": "Vakil 记得那桩案子，约在十三年前，当时舆论两极。",
+   "anchor": "It was about thirteen years ago",
+   "start": 2417,
+   "end": 2448
+  },
+  {
+   "fact": "两年后警方结案，未取得可支持起诉的证据。",
+   "anchor": "After two years, the police had finally closed the case.",
+   "start": 2710,
+   "end": 2766
+  },
+  {
+   "fact": "Rita Sharma 与 Tara Mishra 是同一名字的字母重排。",
+   "anchor": "rearranged the letters into an anagram",
+   "start": 3334,
+   "end": 3372
+  }
+ ]
+}
