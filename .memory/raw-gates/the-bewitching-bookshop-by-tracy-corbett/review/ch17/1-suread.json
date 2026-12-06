@@ -1,0 +1,80 @@
+{
+ "chapter": "ch17",
+ "text_file": "text/ch17_chapter_16.txt",
+ "facts": [
+  {
+   "summary": "Ambrose 与 Hudson 修好店外雨棚后回到古董店；Ambrose 报告前一晚风暴中闪电把 The Whispering Oak 的橡树劈成两半，书店受损严重。",
+   "anchor": "A lightning strike has split the oak tree in two.",
+   "start": 4286,
+   "end": 4335,
+   "count": 1
+  },
+  {
+   "summary": "Hudson 对书店一夜贬值幸灾乐祸，搓着手说「她的损失就是我的收获」，把此事当成庆祝的理由，Seb 当面表示不满。",
+   "anchor": "Her loss is my gain. That’s cause for celebration.",
+   "start": 4699,
+   "end": 4749,
+   "count": 1
+  },
+  {
+   "summary": "Ambrose 在族谱网站查到匹配：他与 Isla 共享父系表亲关系，宣布两人是表亲、Isla 是 Fabian 叔叔的女儿；Hudson 当场斥为「不可能」。",
+   "anchor": "We’re cousins.",
+   "start": 7349,
+   "end": 7363,
+   "count": 1
+  },
+  {
+   "summary": "Hudson 宣布因有人「违反镇规」要开镇民大会，并以镇长自居要求两个儿子到场投票支持他、不得违抗；Seb 让受惊的 Isla 先回家照顾 Noah。",
+   "anchor": "There has been a breach of the town rules.",
+   "start": 9401,
+   "end": 9443,
+   "count": 1
+  },
+  {
+   "summary": "在 The Bootiful Boutique 的镇民大会上，Hudson 坐上主席位，指控 Remy 用黑魔法诅咒他、又在非魔法人士面前施展悬浮与治疗术，要求立即把她逐出岛。",
+   "anchor": "I vote for her immediate banishment from the island.",
+   "start": 17927,
+   "end": 17979,
+   "count": 1
+  },
+  {
+   "summary": "Seb 当众揭出 Remy 从小不知魔法、从未受过训练，母亲利用她的天赋牟利并让她害怕自己的力量；Bella、Lonnie、Theo、Ambrose、Flossie 随后纷纷为 Remy 说话。",
+   "anchor": "Her mother used Remy’s gift for her own financial gains",
+   "start": 20639,
+   "end": 20694,
+   "count": 1
+  },
+  {
+   "summary": "Seb 辩称诅咒纯属意外，Remy 发现后十分羞愧；Evander 却反称「无意诅咒未必比故意轻」，Hudson 遂抓住「须全体一致」的规则，宣称 Remy 永远拿不到全票、自己已胜。",
+   "anchor": "she needs a unanimous vote, which she’ll never get.",
+   "start": 26611,
+   "end": 26662,
+   "count": 1
+  },
+  {
+   "summary": "Hudson 胜出后反悔，声称要大幅压低收购书店的报价；Flossie 提议大家用集体魔法替 Remy 修好 The Whispering Oak，Evander 把动工定在次日凌晨，表决时只有 Hudson 不赞成，Seb 深感失望。",
+   "anchor": "All in favour of using our collective magic to repair The Whispering Oak?",
+   "start": 28429,
+   "end": 28502,
+   "count": 1
+  }
+ ],
+ "relationships": [
+  "Isla Carson 经 DNA 匹配被确认为 Ambrose 与 Seb 的父系表亲，是 Fabian Knightley 的女儿（两人共享 12% DNA 标记）。",
+  "Ambrose 与 Seb 是兄弟，Hudson Knightley 是他们的父亲；Fabian 是 Hudson 的兄弟，失踪逾二十年、被推定死亡。",
+  "Isla 是婴儿 Noah 的母亲，独自抚养；她受雇于 Seb（Seb 自称经理并给了她永久合同），Hudson 名义上是老板。",
+  "Remy Starling 是 Celeste 的孙女、The Whispering Oak 的继承者；Seb 知晓并替她保守魔法秘密，两人关系亲近但此前有过冲突。",
+  "Seb、Ambrose、Hudson 与 Isla 同住/工作在 Whisper Haven 的旧灯笼古董店（The Old Lantern）。"
+ ],
+ "numbers_dates": [
+  "事发时间为某个阴郁周日上午 9 点（9 a.m. on a dreary Sunday morning）。",
+  "DNA 报告显示 Isla 与表亲共享 12% DNA 标记。",
+  "Isla 25 岁（Isla is twenty-five），在 Fabian 失踪前受孕。",
+  "Hudson 称弟弟 Fabian 已死逾二十年（dead for over twenty years）。",
+  "Remy 来到 Whisper Haven 仅三周（three weeks）。",
+  "Seb 三十岁（thirty years），称过去三周经历的情绪比此前三十年还多。",
+  "Remy 只上过一堂魔法课（After one lousy lesson）便施展了悬浮救婴。",
+  "全镇约定次日凌晨（early hours of tomorrow morning）用集体魔法修书店，避开岛上访客。",
+  "风暴后渡口当日关闭，码头需修、翻船需打捞。"
+ ]
+}
