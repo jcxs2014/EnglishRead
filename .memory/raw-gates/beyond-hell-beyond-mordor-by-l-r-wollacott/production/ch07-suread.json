@@ -1,0 +1,73 @@
+{
+ "book": "beyond-hell-beyond-mordor-by-l-r-wollacott",
+ "chapter": "ch07",
+ "text": "notes/books/novels/beyond-hell-beyond-mordor-by-l-r-wollacott/text/ch07_part_6.txt",
+ "facts": [
+  {
+   "fact": "Cappa 学滑雪时第五十次摔倒，矮人队伍在一旁大笑。",
+   "anchor": "Cappa fell for the fiftieth time",
+   "start": 21,
+   "end": 53
+  },
+  {
+   "fact": "叙述说明精灵滑雪极佳、也善于教人，矮人水平差但受过训练。",
+   "anchor": "the elves were perfect and good instructors to everyone",
+   "start": 894,
+   "end": 949
+  },
+  {
+   "fact": "女精灵 Tainu 自我介绍，说自己不是贵妇，只是 Aarun 的贴身卫兵。",
+   "anchor": "I am Tainu, Cappa, not a Lady, just a soldier in Lord Aarun’s personal guard.",
+   "start": 3120,
+   "end": 3197
+  },
+  {
+   "fact": "Aarun 出发前警告：冰川不是讲骄傲的地方，要敬畏冰面。",
+   "anchor": "The glacier is no place for pride.",
+   "start": 4332,
+   "end": 4366
+  },
+  {
+   "fact": "Khazumar 说堡垒一失，隧道与矮人的传承、荣誉都将被毁。",
+   "anchor": "Once the fort falls, they will destroy the tunnel and our heritage, our honour!",
+   "start": 4464,
+   "end": 4543
+  },
+  {
+   "fact": "Aarun 说精灵能看见魔法光环：Cappa 的是光，而 Tatrius 的是黑。",
+   "anchor": "An aura surrounds you, Cappa, one of light.",
+   "start": 7344,
+   "end": 7387
+  },
+  {
+   "fact": "遇到 hund 时，Aarun 抓住 Cappa 的前臂，警告他不要碰剑。",
+   "anchor": "Do not touch your sword, Cappa, or we are both dead.",
+   "start": 13309,
+   "end": 13361
+  },
+  {
+   "fact": "hund 用心念对 Cappa 说话，说看见了他，但他本不该存在。",
+   "anchor": "I see you, human, but you should not exist.",
+   "start": 14625,
+   "end": 14668
+  },
+  {
+   "fact": "hund 提出：一旦交出名字，就会结下永不可破的纽带。",
+   "anchor": "If I give you my name, a bond will occur that can never be broken.",
+   "start": 17933,
+   "end": 17999
+  },
+  {
+   "fact": "咬肩立约之后，hund 自报姓名 Flumpi，是 Sadzie 族、hund 女王之女。",
+   "anchor": "I am Flumpi of the Sadzie, Queen’s daughter to the hund.",
+   "start": 19567,
+   "end": 19623
+  },
+  {
+   "fact": "Aarun 警告 Cappa：矮人恨 hund，绝不能把结盟的事告诉 Khazumar。",
+   "anchor": "The dwarves hate the hund",
+   "start": 21592,
+   "end": 21617
+  }
+ ]
+}
