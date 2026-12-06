@@ -1,0 +1,816 @@
+
+=== ①相对章号：27 行 ===
+00_概述.md:102 他复出时带着旧伤与自负；他一次次错过最明显的线索，直到最后一章才承认这一点：
+ch05 the morgue tells all.md:13 - **叙事手法**：几乎全章为停尸房对话；医学术语与马拉地语粗口并置；结尾 Kadam 的一句保证后接一句内心独白「I just hope it’s before he does this again.」，把悬念推到下一章。
+ch08 the widow and the locked laptop.md:49 **读者视角提示**：留意「key」与「distraction」并置：作者暂时不想让读者站队。下一章再遇到 Rajita 的细节时，可以回到这里对照。
+ch09 the eye remembers.md:13 - **叙事手法**：以日常场景与对话推进，几乎没有案情动作；藏书与旧案回忆把 Kadam 的过去铺开；章末用一句没说完的指令收束，把悬念交给下一章。
+ch32 eye surgeon and hunted cleaner.md:55 **为什么这样写**：三句一层层收紧：先是「一切的根源」，再是「永远不放过」，最后半句第一次把念头从「躲」翻到「做」。省略号把话咽了回去，也把危险留到下一章。
+ch35 the stolen enucleation spoon.md:10 - **情感弧线位置**：第 35 章，调查线的白天行动章：上一章 Kadam 刚被噩梦惊醒，这一章由 Ketul 独自进医院取证；情绪从提防与厌恶，走到得手后的紧张。
+ch36 rita password unlocks money trail.md:20 **为什么这样写**：开章不写追捕，先写一个女人坐到桌前：上一章送来的身份材料，在这一刻变成可以登录、可以追查的账户。「Unsurprisingly」把 Natrajan 与 Tara 的牵连写成读者早有预感的事，同时把调查从人名引向银行，
+ch45 the prosecutor among five faces.md:34 **为什么这样写**：节奏从例行指令突然刹车。「ID them」表明前四人暂时只是待核查对象；「froze」先给身体反应，再补外貌，最后才给身份线索（几天前见过、检察官），名字被推到单独一行。读者与 Kadam 在同一刻完成认出，钩子留到下
+ch63 coffee shack drug front.md:69 **为什么这样写**：结尾用「By the way」把新消息轻轻带出，像日常聊天；可「movement」和「You’ll want in」立刻把重量加上去。一章在邀请上收住，不解释 Jalan 是谁、发生了什么，把下一步留给下一章。
+ch66 the night raid on the clinic.md:13 - **叙事手法**：整个潜入场面采用限知视角与动作特写；抽屉→预约簿→信件→工具→冰箱逐层推进；章末电话切断，制造下一章的钩子。
+ch67 the pillow attack and tara confession.md:63 **读者视角提示**：这一段没有解释 Sarla 是醒是梦；「as though answering a silent call」是叙述者的比喻，不是事实，答案要等下一章。
+ch70 kadam bluffs xavier into talking.md:13 - **叙事手法**：全章几乎都在拘留所现场，以对话推进；中间穿插 Xavier 的身体状态与 Kadam 的心理判断；结尾用一段对话把悬念移交给下一章。
+ch75 the bhagalpur blindings testimony.md:118 Sawant 从 Patna 连线，让 Kadam 听 Bhagalpur 致盲案的最早报道者 Thakur 讲完整段历史：33 名未决犯被注酸、15 人靠每月 750 卢比养老金过活、11 名警官定罪后多数又被推翻；Kadam 拿到名单即
+ch76 sujata reveals organ harvesting.md:13 - **叙事手法**：全章几乎是一场室内谈话，靠对话一层层揭开；Kadam 的推理插在证词之间，结尾用一条短信把线索推向下一章。
+ch77 stolen drugs and sarla unconscious.md:28 **读者视角提示**：Sujata 的「revelation」只被提了一句，没有内容：若你没读上一章，这里只知道它发生过，本章不会补。
+ch78 the note and the evil eye.md:56 **读者视角提示**：留意「seemed」：这是他的感觉，不是叙述者的断言。珠子明明是死的，目光却像是活的；合上这一章时，读者会带着这只眼睛进入下一章。
+ch79 the blindfold and the prosecutor.md:10 - **情感弧线位置**：上一章 Sarla 之死收尾，本章从余痛与失眠开始；悲伤先是背景，随后化作顿悟时的一阵寒意，又被自我怀疑拉住（是不是硬看出了联系），最后悬在「公诉检察官」这个身份上。
+ch80 the man on a mission.md:11 - **线索结构**：两条线。通话数据线：上一章 Kadam 下令调取 Pillai 的通话与基站记录，本章 Sawant 通过电信公司联系人拿到数据并送来 U 盘。动机侧写线：Pillai 的公开言论（司法积压、danda、《薄伽梵歌》）
+ch85 too clean at the vet clinic.md:10 - **情感弧线位置**：本章处在连环凶案的大范围排查段：开头带着对手变强的压力，中段靠 Kadam 自曝闯入把气氛松成黑色幽默，诊所里绷回礼貌的试探；结尾连续排除两名嫌疑人却没有带来轻松，Kadam 压低的声音反而把情绪带向下一章。
+ch85 too clean at the vet clinic.md:83 **为什么这样写**：全章一直在查别人，结尾第一次把镜头转向 Kadam 自己。声音低下去这个细节比任何说明都有效：一件不愿面对、又非做不可的事。作者不告诉读者是什么事，用明确的省略制造下一章的动力。
+ch87 the whiteboard of suspects.md:10 - **情感弧线位置**：处在连环凶案的收束排查段：开头是探视后的疲惫与「案子太乱」的判断，中段在名单与排除之间保持冷静，Sarla 一行短暂露出私人创口，结尾以 Not yet 把压力留到下一章。
+ch87 the whiteboard of suspects.md:13 - **叙事手法**：全章一个场景（公寓白板前），靠对话推进；嫌疑人名单以大段无叙述的条目插入，像案卷摘录；中段用无声的身体细节（手抖、眼泪）打破冷静；结尾用不点名的 him 和 love birds 收束，把行动推向下一章。
+ch87 the whiteboard of suspects.md:63 **为什么这样写**：章末不结案，反而把问题挂起来：Not yet 既承认不排除，也不解释理由。love birds 把两名嫌疑人并成一个对象，语气轻了一点，却马上落实成行动。整章的排除工作到这里转成下一章的走访，读者带着两个未答的问题离开
+ch88 malini names pillai.md:67 **读者视角提示**：这是直觉，不是证据：「distracted」不等于 Kunwar 已洗清，也没有指出「明处」具体指谁。读者可以把它当成作者对下一章的承诺，而不是结论。
+ch90 childhood photo and chandak chemicals.md:13 - **叙事手法**：全章一景（笔记本前），靠对话推进；先由 AI 标出线索，再由人眼与放大镜赋予意义，形成「机器发现、人解读」的分工；辨认靠五官细节（眼睛、下颌线）而不是名字；结尾用一串联调资料的待办把悬念推向下一章。
+ch91 the chandak chemicals cover up.md:79 **读者视角提示**：「最敢说话」来自 Ketul 的 Sounds like，是推断不是确认；Shetkar 是否活着，原文也没有答案。结尾那句是人物判断，不是叙述者的结论；下一章能不能真的见到人，才是它的检验。
+ch92 footprints and the trip to kharpuda.md:77 **读者视角提示**：Sawant 只是被转告的人，不是本章出场的人。茶喝完、人起身，场景干净地收束，下一章很可能就在 Kharpuda 展开。
+
+=== ②绝对断言：88 行 ===
+00_概述.md:28 凶手脚印、指纹、DNA 几乎不留；现场偏远，没有监控；死者身份各异：明星、校长、银行家、咖啡商人、毒贩。唯一稳定的，是手法。
+00_金句精选.md:27 **上下文**：尸检现场，Kadam 一行第一次了解手法。
+00_金句精选.md:43 **上下文**：心理医生 Sandra 的诊室，Kadam 第一次认真谈那个反复出现的噩梦。
+00_金句精选.md:218 **中文理解**：Kadam 望着窗外的城市说：不是一场惨案，是成千上万场。每天都是。这座城市满是那些从未得到正义、从未被回应的祈祷。Sawant 只是决定开始回应它们。
+ch01 murder in the park.md:42 **读者视角提示**：这是本章最后一句，也是凶手第一次「开口」；他口中的 peaceful 与刚才的暴行构成全书第一个反讽，暗示这类凶手会把暴力视为维持秩序的手段。
+ch03 the summon at the ashram.md:63 **读者视角提示**：这是他离开警队后的第一次接案，也是本书主线正式启动的节点。
+ch04 the briefing and the scars.md:10 - **情感弧线位置**：第 4 章，紧接第 3 章「被请出山」之后：这是 Kadam 复出后的第一场正式简报，案件线（连环挖眼案）与父女线（Ketul 的旧伤）第一次在同一章里并行，结尾用两张顾问证把两人正式绑进案子里。
+ch05 the morgue tells all.md:42 **读者视角提示**：这也解释了为什么凶手要挖眼：受害者在最后一刻唯一「能动」的就是眼睁睁地看。
+ch06 the penthouse and the missing phone.md:25 **中文理解**：Guddu 讪讪地看着他们：怎么说呢，先生……晚上六点以后，Shyam 和我总是离开这座房子，去十分钟外租的小屋。Bhavnani 先生夜里想一个人待着，为了……为了那些女性朋友。
+ch07 the aarey clearing and the burner phone.md:10 - **情感弧线位置**：第 7 章，两案并线的中点：从 Bhavnani 的公寓转到 Jalan 的第一现场，线索由「物」回到「人」，章末第一次把 Kadam 的私人记忆与办案并置。
+ch07 the aarey clearing and the burner phone.md:49 **读者视角提示**：这是本章唯一一次让私人记忆打断案情的地方。私人记忆在这里不再只是背景，而是有人在场接住的东西。
+ch10 confession and cold knot.md:32 **中文理解**：他说自己都不知道那是怎么发生的：那一夜之前，他从未与男人有过关系，事情就是发生了。他停下来，牙关咬紧，眼眶通红，悲痛与愤怒一起翻涌。接着他说：Sarla 提前回家，看见了他们；他已经不记得她说了什么，只记得她的脸碎了，像在
+ch10 confession and cold knot.md:41 **为什么这样写**：四个短句先摆出 Aryan 的惨状，再用「I should have」承认唯一正确的选择，紧跟着一个「But」把它推翻。屠宰场（abattoir）一词把施暴者写成屠夫，而「I wanted ... to bleed」说
+ch100 the law is a map.md:41 **为什么这样写**：这是全章对「为什么剜眼」的唯一正面解释，而且被 I think 明确框成 Kadam 的推测。andha kanoon 是印度语境里对司法不公的熟语，本义就是「瞎眼的法」；Sawant 把它从比喻变成动作，动机因此多了
+ch11 tejal accuses dippy patel.md:34 **为什么这样写**：这一段是完整的因果链，句子却越来越短：从「以为专业」到「下药」，再到「owned me」，最后用「For four years」砸下来。作者不评论，只让时间长度自己说话；「voice dropped to almost
+ch12 the wife beneath the uniform.md:12 - **人物弧线**：Sarika 被一层层剥开：先是干活麻利的清洁女工，再是婚姻里被伤透的女人，然后是杀过人的凶手，最后是放话要拦住 Kadam 的人。Nancy 是唯一的旁观者，她看出不对，却问不出什么。Kadam 只在照片和回忆里出现
+ch13 the spectacles case clue.md:20 **为什么这样写**：先用一个距离制造反差：一公里是地图上的近，different world 是生活上的远。routine notification 把上一次问话压成轻描淡写的一句，笔记本里的行踪则像档案编号一样冷；读者由此明白，这次登门
+ch14 priya bhatia alibi and widows.md:34 **为什么这样写**：先给时间长度（三年），再给我的期待（以为会认真），最后给他的答案（不想）——三句是一条完整的落差曲线。省略号是原话里的停顿，不是叙述者的删节；它让「不想」两个字更难说出口。voice shaky 是这段唯一的外部描写，
+ch15 the evasive trainer at body lab.md:35 **读者视角提示**：这是 Bhoir 唯一主动交出的线索，但它没有时间、没有对象，连原话都不完整。注意「But」的转折：他不是在补充，而是在给自己设边界。
+ch17 the name on both phones.md:9 - **一句话概括**：Kadam 从「孟买满城摄像头」想到调取凶案现场周边的监控，Shinde 立刻派团队；同时 Ketul 追出两案唯一共同点——同一个手机号，主人是 Tara Mishra。
+ch17 the name on both phones.md:28 **读者视角提示**：注意「眯眼」：这是他在本章第一次抓住念头的身体信号。
+ch17 the name on both phones.md:72 Kadam 由「孟买满城摄像头」想到调取凶案现场周边监控，Shinde 立即行动；Ketul 则从通话记录里挖出两案唯一的共同号码，主人名叫 Tara Mishra。
+ch22 the banker behind the pacemaker.md:35 **读者视角提示**：不要因为这里没有案情就跳过。这种慢镜头在紧张的对话章里负责调节呼吸，也让读者感到：这两个人在这家店里是熟客，而不是第一次落座。
+ch22 the banker behind the pacemaker.md:39 **中文理解**：Natrajan 曾是一家跨国银行的印度负责人，后来联合一批人创办了 Insight；如今它已是排名前十的金融机构。但他从未改变：同一所房子、同样的衣服、同样的车。
+ch24 fake name real suspect.md:80 Bhavnani 大楼的监控牵出一个冒名「Ronnie Coleman」的男子，Kadam 靠 NCRB 的人脸系统与旧人情查出他是 Oswald Xavier、并与毒贩 Brijesh Kunwar 有关，随后又在发现 Jalan 大楼监
+ch25 xavier meets the blind dealer.md:48 **为什么这样写**：这是本章唯一一次把镜头从 Xavier 身上挪开半寸。"oblivious" 直接点明他的盲点，"already reporting" 则表明跟踪不是刚开始，报告已经发出；整章的谨慎、交易和得意的哼歌，都在这一句里被重
+ch26 spoon print of a dead man.md:9 - **一句话概括**：Kadam 带 Ketul 与 Sawant 去法医实验室找 Durga Pandey 查摘眼勺：勺上没有完整指纹，唯一的半枚指纹属于浦那的 Rajesh Prasad，而此人已经死了一年多；Durga 坚称反复核对
+ch26 spoon print of a dead man.md:11 - **线索结构**：摘眼勺（无完整指纹、血迹与受害者吻合、品牌 Wells 型号 G18-346）→ 唯一一枚部分指纹 → 指向浦那的 Rajesh Prasad → 人却已死一年多 → 指纹竟与他尸检留下的记录吻合。
+ch26 spoon print of a dead man.md:67 Kadam 带着 Ketul 和 Sawant 到法医实验室找 Durga Pandey：摘眼勺上没有完整指纹，唯一的半枚指纹属于浦那的 Rajesh Prasad，而他已经死了一年多；Durga 坚称反复核对过、绝无差错，Kadam 只能
+ch30 haider and the tainted money.md:18 **中文理解**：Rane 听到「Yusuf Farooqui」就眯起眼，用印地语骂他是「老牌罪犯」（purana paapi）；他浓重的鼻音泄露出兴奋。他说 Farooqui 的名字出现在每一桩纠纷（lafda）里，可这人总是很小心，警方
+ch30 haider and the tainted money.md:27 **为什么这样写**：一份「有分量却不能用」的档案同时给出线索与旧失败：Haider 知道内情，却从未被定罪。hawala 一词直接把地下资金网络带进案情，不需要额外解释。
+ch32 eye surgeon and hunted cleaner.md:91 眼科医生 Rajurkar 在 Shedung 医院完成一台角膜移植手术，术后乘车前往诊所；秘书 Nancy 在电话里报告两名警察来问案、还两次核对清洁女工 Sarika 的名字。Sarika 嘴上说警察弄错了，转身却在洗手间剧烈呕吐，认定
+ch33 two identities from rocky.md:46 **中文理解**：Vikram 的回答带着无奈的自嘲：这里是印度，什么都可能发生。政府审计员曾发现，UIDAI 不得不取消逾 47 万张 Aadhaar 卡，原因是生物识别重复；所谓「唯一身份识别」，不过如此。
+ch35 the stolen enucleation spoon.md:46 **中文理解**：Rajurkar 说：不，基本不用；血型也不必匹配；几乎任何人都能捐献角膜；唯一的条件是供体死亡到取下角膜之间不超过六小时。
+ch36 rita password unlocks money trail.md:9 - **一句话概括**：Ketul 从 Shedung 医院回家后查 Tara Mishra 的账户：开户行是 Natrajan 的 Insight Bank；她用 Rita Sharma 的旧密码穿过银行 API 的薄弱端点，发现资金来自
+ch36 rita password unlocks money trail.md:53 **中文理解**：她的目光回到笔记本屏幕，Yusuf Farooqui 的名字在那里嘲弄她；似乎每条路都通向这个人。但这是第一次，Ketul 不确定自己是否准备好面对接下来可能挖出的东西。
+ch36 rita password unlocks money trail.md:55 **为什么这样写**：章末不给她一个胜利姿势，而给她一次犹豫：线索越收越紧，她却第一次感到害怕。这既保留悬念，也让她不只是破案工具，而是一个知道自己可能挖出什么的人。
+ch36 rita password unlocks money trail.md:56 **读者视角提示**：注意「for the first time」：前面她一直冷静推进，这个「第一次」把整章的技术节奏翻成情绪节奏。
+ch38 the spider and the watcher.md:20 **为什么这样写**：这一块不写「他们怀疑有联系」，只把两份文件并排放。两条投资线汇到同一家银行，Natrajan 与 Farooqui 的名字第一次出现在同一页证据上；读者和 Bhargava 同时看到这层关系。纸是从她手袋里拿出来的，说
+ch40 the lawyer who hated bhavnani.md:28 **读者视角提示**：Nirmal dead 是这一段唯一的硬事实：Shakti 案留下了人命。Shalini 提它未必是恶意，但效果是提醒读者：她做的功课比客套话深得多。
+ch40 the lawyer who hated bhavnani.md:48 **为什么这样写**：前面她一直讲自己的职业操作，这里第一次把评判说死：serial cheater 与 wife-beater 两个标签并列，后面立刻接她实际争取到的东西：公寓与和解金。她不是旁观者，她动过手。Kadam 的内心短评 ba
+ch44 the fingerprint of a dead man.md:9 - **一句话概括**：Shinde 带来跨州旧案记录的结果：唯一吻合的是一年前 Pune 的 Sinhagad 堡垒外科医生 Rajesh Prasad 被杀案；Kadam 震惊地把它与 Lalit Natrajan 尸体旁眼摘勺上的残缺
+ch44 the fingerprint of a dead man.md:11 - **线索结构**：七地旧案筛选（瘫痪＋摘眼＋注射致死）→ 唯一吻合：Pune、Sinhagad Fort、外科医生 Rajesh Prasad → 指纹：Natrajan 现场眼摘勺上的残缺指纹属于已死一年多的 Prasad → 两种解
+ch44 the fingerprint of a dead man.md:46 **中文理解**：Shinde 提出一个更简单的解释：也许那是凶手第一次下手，剂量没给对，Prasad 在倒下前与他搏斗过，于是器械上留下了 Prasad 的指纹。
+ch45 the prosecutor among five faces.md:27 **为什么这样写**：先报损失，再报唯一可用的材料，随后给出检索范围与结果，顺序与真实办案一致。结果是「有画面却没有死者」，摄像头的作用因此从辨认被害人转向辨认其他入镜者，下一段五张人物照片便接得顺理成章；walkers 一词也说明时间窗内
+ch47 the clock that said with love.md:9 - **一句话概括**：Kadam 一行到 Coffee Shack 总部问询 CFO Sejal Savani：她否认 Tanmoy 有仇家，却在外资问题上露怯；他办公室里唯一的私人物照与一只刻着「With love, Sejal」的银钟
+ch47 the clock that said with love.md:11 - **线索结构**：YFH 外资让董事会不安；Sejal 对「Tanmoy 私生活」一问的停顿；银钟刻字 → 可能的恋情与动机；Kadam 把五名死者并列，强调「都失去眼睛」这一唯一共同点。
+ch47 the clock that said with love.md:28 **读者视角提示**：这是本章第一次「她说得漂亮，但身体先招了」；后文银钟会发现第二次。
+ch47 the clock that said with love.md:41 **为什么这样写**：以「五个职业」的并列显示案子的跨度，再用「唯一共同点是被挖眼」把问题钉死：动机不明才是最大的恐怖。最后一句承认自己不知道，是本章的诚实收尾，也预告答案要留到后面。
+ch50 the leaked story and the doubt.md:9 - **一句话概括**：News5 把连环杀手案捅上电视：至少五名死者手法相同，警方却从未公开示警；Rane 怒查泄密者，Pillai 在直播中承诺「有证据就惩治凶手」，Kadam 离场时对「他」这个代词起了疑。
+ch50 the leaked story and the doubt.md:71 News5 把连环杀手案捅上电视，Rane 在震怒中追查泄密者，Pillai 借直播表态，而 Kadam 在离场时第一次认真怀疑：凶手也许根本不是「他」。
+ch51 the truth like a stone.md:34 **为什么这样写**：这是 Rajurkar 的「污点」第一次被门禁层之外的人说出：一个掌握眼科的医生，竟然在角膜来源上出事。读者自然会把「摘眼」与「角膜」联系起来。
+ch52 the hammer and the prophecy.md:25 **中文理解**：Kadam 鼓着腮帮子，想把女儿哄得振作一点，却无话可说；唯一能让她把整件事想明白的真相，恰恰是他没勇气告诉她的那件事。他用手机叫了出租车，愧疚沉甸甸地压在胸口。
+ch53 the coma and the guilt.md:56 **读者视角提示**：这是本章唯一一次明确说出「self-defence」；它和 Kadam 最后那句自我判决正好相反。
+ch54 the sugar sachet clue.md:55 **为什么这样写**：三句「He funds…」排比，把一包糖放大成一张网：同一个人用三种生意干三件事，出钱与用途两两成对。读者第一次看见 Farooqui 的布局可能是整套的，而不是零散巧合。
+ch56 eyes behind the bookcase.md:21 **读者视角提示**：「Once again」和「all-too-familiar」说明这不是第一次；「quickly changed the topic」既是自我防护，也让读者的注意力跟着他转向案件。
+ch59 the dubai villa cleanup order.md:55 **为什么这样写**：Haider 的问句透露他有可动用的执行人手；Farooqui 不讨论做法，只用一个点头表示同意，再用起身结束谈话，最后留下唯一的条件。「追不到我」这句放在最后，是他真正关心的边界。
+ch60 the hunter in the sanctuary.md:11 - **线索结构**：围猎是分工的（「Another hunter had been lying in wait」）；凶器与工序按顺序出现：钝尖长杆刺入大腿 → 摘眼勺 → 装眼的塑料袋 → 氯化钾注射器；战利品由凶手交给同伙，同伙「a m
+ch60 the hunter in the sanctuary.md:42 **读者视角提示**：氯化钾直接作用于心脏，懂一点医的读者会立刻明白这是处决而非斗殴。「spasmed briefly」是受害者最后一次被描写，之后他的身体就不再是叙述的中心。
+ch61 dippy patel and the club lead.md:13 - **叙事手法**：几乎全是现场对话，叙述只做穿针引线；脏话与印地语口语（Bhenchod、Bhonsdi ke、Main aa jaaoonga、Achcha、Chutiya）撑起孟买刑警的语气。信息按人物分工：法医给死因与身份，Saw
+ch61 dippy patel and the club lead.md:35 **读者视角提示**：「Both are in hospital」是本章对 Tara 与 Sarla 的唯一交代：它只说明两人不可能作案，并不说明她们与案子无关。Kadam 的「确定」只维持了半句，就被自己的念头打断。
+ch63 coffee shack drug front.md:27 **为什么这样写**：整段没有一句对白，只有手的动作和一个眼神。「cautiously」是唯一的情绪词，却足够说明他知道自己在做不能见光的事；小袋从围裙里取出，说明货就藏在他工作时穿的衣服里，制服本身就是掩护。句子短、动作快，交易在读者眨眼
+ch66 the night raid on the clinic.md:27 **为什么这样写**：这里第一次给出完整的日期表：读者可以自己把六起命案的时间线排出来，发现间隔越来越短（Prasad→Jalan 约七个月，之后是六周、两周、一周）。数字本身就是压力表。
+ch66 the night raid on the clinic.md:48 **为什么这样写**：章末一句把潜入的紧张与外面的凶险接在一起：Kadam 在找证据的同时，唯一的证人差点被杀。这种「双线同时收紧」是悬念小说常用的断章手法。
+ch67 the pillow attack and tara confession.md:55 **为什么这样写**：这是全章唯一安静下来的一段：前面的对话都在追问与自白，这里只剩监视器和一句道歉；「You deserved better. So did I.」把 Kadam 自己的失败也放进歉意里，人物因此不只是办案者。
+ch67 the pillow attack and tara confession.md:62 **为什么这样写**：章末用一个极小的动作翻盘：先是不自觉的抽动，再升级为「有目的」的动作，而唯一在场可能看见的人偏偏没有回头；读者因此比 Kadam 多知道一件事。
+ch68 sarla escapes the hospital.md:27 **为什么这样写**：内心独白没有辩解，只有恐惧与不甘；「我杀了人」的省略号表现了她不愿说完的迟疑，而她的身体在这一句里第一次成了对手。
+ch70 kadam bluffs xavier into talking.md:48 **为什么这样写**：前面全是供货细节，到这里才第一次出现整体的否认。他没有证人，只有手机里的登机牌照片：这种「可以查、却是间接」的证据让真假悬着，审讯也因此没有当场结案。
+ch72 the vet and the jab stick.md:42 **读者视角提示**：人的反应被压到最低：不问、不劝，只有跪下和注射；狗的惊叫与瘫软是这一块唯一的「回答」。
+ch76 sujata reveals organ harvesting.md:53 **中文理解**：这解释了 Prasad 为什么突然离开 Mistry Memorial。官方说法是他要去建一家新医院，一件高尚的事业，还配上告别花环与新闻稿；可新医院从未出现，没有地，也没有批文。
+ch81 three hits and an accomplice.md:67 **中文理解**：那天晚上，房间里的沉默第一次不是沉重的，而是嗡嗡作响的。案子又重新裂开了一道口。
+ch85 too clean at the vet clinic.md:38 **为什么这样写**：这是本章唯一一段完整的排除推理，而且它先承认「有渠道」再否定「有时间」：药品与器械的接触权成立，时间线却不成立。两个地点（英国、Haridwar）和两件人生大事（会议、兄长的最后仪式）都是可核对的具体细节，让「not 
+ch86 the jailhouse confrontation with bhau patil.md:41 **为什么这样写**：前面的辱骂都冲着 Kadam，这里第一次出现另一个名字。skeletons than the morgue 用夸张的比喻把把柄说成实体；when I start talking 既是威胁也是炫耀。他并没有给出证据，只让
+ch88 malini names pillai.md:59 **为什么这样写**：旧案与本案之间第一次出现可追的关系：不是父亲，而是叔叔。作者先交代「为什么以前被忽略」，再给出新发现，线索的出现因此有来路。Bihar 这个地名也把抽象的历史旧案变成可以继续查的具体方向。
+ch90 childhood photo and chandak chemicals.md:37 **读者视角提示**：注意他说的不是拒绝 AI，而是「有时」：分辨率到顶之后，换一种工具才是唯一的办法。可以跟着他的嘴形一起猜字母，作者故意让读者参与辨认，答案在下一块。
+ch91 the chandak chemicals cover up.md:31 **中文理解**：Ketul 抛出名字：Devkumar Kapoor，第四代，是个女婿。Kadam 记得这人：常上八卦版，关心时装周多过车间。Ketul 接着说，他唯一一次做商业决定就是灾难：2004 年把公司从粘合剂转向甲醛基树脂，图的
+ch91 the chandak chemicals cover up.md:43 **读者视角提示**：把「没有护眼罩」和「往脸上泼水」放在一起读：工人缺的是装备，得到的却是建议。这是本章唯一一段 Kapoor 的直接引语，记住它，等到他逃往加勒比时，这两句会显得更刺眼。
+ch91 the chandak chemicals cover up.md:78 **为什么这样写**：全章从纸面转到人：先出现唯一被点名的受害者，再出现一个起身的动作。前面都是数字（二十死、六失明）和机构（公司、法院），Shetkar 却有名字、有报道、有性格，把伤亡收成一张脸；energy shifting 用身体动
+ch92 footprints and the trip to kharpuda.md:27 **中文理解**：这一串全是落空：Rajesh Prasad 一处地面坚实，没有脚印；Kailash Jalan 的 Aarey 现场同样干净；Bhavnani 现场唯一的脚印是附近赤脚孩子留下的；Natrajan 在 Madh Islan
+ch92 footprints and the trip to kharpuda.md:29 **为什么这样写**：五个现场连着报，句式一短再短，读起来像在清点空白的账；barefoot kids 是唯一有人味的细节，却恰好说明那只是孩子的脚印。solid stone 与 firm ground 反复强调「留不下痕迹」，为后面 Di
+ch93 the witness who stayed behind.md:9 - **一句话概括**：三人拜访 Chandak Chemicals 惨案的老证人 Shetkar，重访废弃工厂；他讲述 Kapoor 如何毁掉 Kharpuda、Bhau Patil 疑收贿助其出逃、哈瓦拉经纪人 Salman Haide
+ch93 the witness who stayed behind.md:11 - **线索结构**：Shetkar 的口述（22 年、年龄 40→60）→ 废弃工厂（童年合影背景）→ Bhau Patil 疑助出逃 → Salman Haider 的哈瓦拉钱路 → 20 人纪念名单第 3/6/9 位 → Deven、
+ch93 the witness who stayed behind.md:100 三人拜访 Chandak Chemicals 惨案的幸存证人 Shetkar：废弃工厂正是 Deven 与 Malini 童年合影的背景；他讲述 Kapoor 毁掉 Kharpuda、Bhau Patil 疑受赇助逃、哈瓦拉中间人 Salm
+ch98 sawant unmasked and injected.md:47 **为什么这样写**：清单式短句一件接一件，几乎不用形容词，读起来像在清点而非描写，正合调查者的目光。jabstick 被点明是 killer’s signature，物件因此从「可疑」变成「对得上号」；红盖 ominously brigh
+ch99 six blinded and a brass disc.md:10 - **情感弧线位置**：审讯收束段的高位对峙：Sawant 先占口头便宜，Kadam 承认被耍后借名单翻盘；一路还原时 Sawant 由沉默、怒视到手掌转铜牌，在「失明」处第一次失控，说出父亲宁愿死去的心结；Kadam 短暂流露同情，随即
+ch99 six blinded and a brass disc.md:49 **中文理解**：Kadam 停了一下，敲敲桌上的纸：「那是我的错。我一直盯着死者名单，从没想到活下来的人——那六个失明、随后被从记录里抹掉的人——也有家庭……儿子……女儿。」Sawant 下颌收紧，一言不发，只在掌心转动铜牌。Kadam 
+ch99 six blinded and a brass disc.md:63 **中文理解**：Sawant 平静的假面第一次裂开：「别拿失明开玩笑，madarchod，」他嘶声说，「你根本不知道，一个自豪、勤劳的人被弄成无助又自怜的可怜虫是什么滋味。我父亲常说，他宁愿自己也死了。比起养不了家，他更愿意那样。每次听到
+ch99 six blinded and a brass disc.md:65 **为什么这样写**：前面 Sawant 一直用冷笑、沉默和转牌子保持距离，这里 façade cracked 之后，句子突然变成长段自述，父亲的话被直接引出来。madarchod 与 hissed 让愤怒先冲出口，最后落在 broke m
+
+=== ③年龄数字：484 行 ===
+00_情感节点.md:10 按叙事顺序排列，每节点含叙事概括、关键引语与情感意义。全书 100 章，以下十个节点覆盖 Kadam 的旧伤、Sarla 的沉沦、真相的揭示与收束。
+00_情感节点.md:14 **叙事概括**：全书从一个无名男子的死亡开始：他被麻痹，清醒地躺着，凶手取出他的双眼，注射致死，然后平静地离开。第二天，孩子们在废井边发现了尸体。
+00_情感节点.md:52 **情感意义**：她不是单纯的疯子：她的恨有具体的账本。Kadam 既是受害者，也是她口中「毁了她人生」的人；读者被迫同时同情两个人。
+00_概述.md:18 **一个离开警队的人被请回来。** 死者是网络剧明星 Harry Bhavnani。半年后，孟买警方又发现第二具无眼尸体。局长 Rane 与 JCP Shinde 亲自到 Lonavala 的修行所登门，请出曾经的金牌警探 Prakash 
+00_概述.md:36 妻子 Sarla 因此在六年前离开，后来失踪。她在某个清晨持锤与刀扑向 Kadam：
+00_概述.md:68 **真相：Chandak 的孩子们。** 二十名工人死亡的名单上，有几个姓氏越来越眼熟；幸存者中还有六人永久失明，他们的孩子却没有被记在名单里。监控、铜牌、鞋印、药品，一条条汇向一直站在 Kadam 身边的 ACP Ulhas Sawant
+00_概述.md:94 **三、一场惨案如何传成两代人的债。** Chandak Chemicals 的二十名死者、六名失明者，被掩盖的真相，最后变成了几个孩子合谋的私刑机器：
+00_金句精选.md:15 **呼应关系**：与 ③ 是同一医生的两次判断：开场一个，停尸房一个。
+00_金句精选.md:45 **呼应关系**：与 ⑦ 的梦中索命、⑨ 的遗书是同一段过去的三次现身：回忆、梦、别人写下的证词。
+00_金句精选.md:52 **呼应关系**：与 ⑨ 的 Sarla 遗书对读：她写的「你毁了我的生活」，他写的「是我杀了他」，两个人都在用自己的方式给同一段婚姻定罪。
+00_金句精选.md:66 **呼应关系**：与 ⑨ 的遗书相连：她在死前又把这两个名字合并了一次。
+00_金句精选.md:72 **为什么重要**：她把自己拆成两个名字：一个是母亲 Sarla，一个是杀手 Sarika。这不是疯话，而是她为自己行为划出的界线。
+00_金句精选.md:73 **呼应关系**：与 ⑧ 的袭击是同一个人的两次出手；与 ㉒ 的「身份可以凭空出现」是同一个主题的亲情版：有人真的把自己换了一个身份。
+00_金句精选.md:86 **中文理解**：屏幕上，一排排缩略图塞满文件夹：照片一张接一张打开，全是穿校服的少女，年纪不过十二到十五岁，制服上印着 K.J. 学校 unmistakable 的标志。
+00_金句精选.md:100 **中文理解**：Shrishti 低声说：我还记得他办公室的味道，须后水和香烟味；还有门关上时的咔哒声。她一抖，仿佛那声音就在房间里。她说：那年我十四岁。还有别人。他有他偏好的类型。
+00_金句精选.md:121 **中文理解**：她说：事情还没完。二十名工人死亡，六人永久失明。可即便如此，管理层还想把事情压下去。官方死因是「原有健康问题」。
+00_金句精选.md:123 **为什么重要**：数字是全书的根：二十个死者、六名失明者。官方死因那句是对「被抹去的真相」最直白的控诉。
+00_金句精选.md:152 **上下文**：Rane 办公室对质，Kadam 刚列出六条疑点。
+00_金句精选.md:170 **呼应关系**：与 ㉓ 的字母重排、㉔ 的生日相连：三个细节逐步拼出同一个人。
+ch02 the body by the well.md:32 **中文理解**：井边躺着一具男尸，脸朝天；他没有眼睛，只剩两个血洞。苍蝇在尸体周围嗡嗡飞，有的已经落进眼窝，一队蚂蚁爬向脸上干涸的血。
+ch02 the body by the well.md:39 **中文理解**：Sawant 说「好，想得周到」，并问 Bedekar 何时到场；Bedekar 答：一名村民 10.10 拨打热线，他们十分钟内赶到。
+ch02 the body by the well.md:48 **为什么这样写**：法医的台词同时完成两件事：排除常见死因（把读者引向中毒），又用「绝不简单」预告案件比普通凶杀更复杂。他毫不掩饰的不耐烦也立起了人物性格。
+ch03 the summon at the ashram.md:11 - **线索结构**：Bhavnani 与 Kailash Jalan 两案手法相同（相隔六个月）；凶手绰号 Andhaa Shaitan（盲眼恶魔）；ACP Sawant 也在办此案；死者与首席部长交好（政治压力）。
+ch03 the summon at the ashram.md:39 **中文理解**：Rane 说：网络剧明星 Harry Bhavnani 三天前被发现死亡，双眼被挖；六个月前，另一个人以同样的方式被杀。
+ch03 the summon at the ashram.md:41 **为什么这样写**：三个短句一句一个信息：身份、时间、手法。最后一句把单起凶案升级为连环案，也解释了为什么要请 Kadam。
+ch03 the summon at the ashram.md:42 **读者视角提示**：对照前章：第 2 章的尸体是 11 月 3 日早上发现的，这里说「三天前」被发现，说明本章的时间线往后推了约三天。
+ch04 the briefing and the scars.md:9 - **一句话概括**：Kadam 与 Ketul 到局长办公室报到，在会议室听 ACP Sawant 的简报：两名死者相隔六个月被挖去双眼，作案时段与针孔手法相同；Kadam 追问尸检的 Shirodkar，Ketul 追问两案还有什么联
+ch04 the briefing and the scars.md:11 - **线索结构**：死者 Kailash Jalan（52 岁，连锁学校老板）与 Harry Bhavnani（演员）；两案相隔六个月；双眼被挖；死亡时间都在早上 5–8 点之间；地点偏僻、无监控、无指纹与纤维；Jalan 手臂与腹部、B
+ch04 the briefing and the scars.md:12 - **人物弧线**：Kadam 从「这间办公室本该是我的」的苦涩，转为抓住尸检这条线；Sawant 从恭敬的「迷弟」到听见 Shirodkar 名字时的失态；Ketul 从埋头记录到主动提问；Rane 用两张顾问证把父女拉进案子，又借私聊
+ch04 the briefing and the scars.md:32 **中文理解**：Sawant 先报地点：Bhavnani 被发现于 Sanjay Gandhi 国家公园，Jalan 在 Aarey Milk Colony；受害者的照片随即换成标出两地点的地图。他接着报：两案相隔六个月，两人都被挖去双眼
+ch04 the briefing and the scars.md:86 Kadam 与 Ketul 在局长办公室和会议室里听完两起相隔六个月的挖眼命案简报：相近的死亡时段、两处针孔与同一个尸检医生 Shirodkar，让 Kadam 抓到第一条线，也让 Sawant 露出一闪而过的恼怒；Ketul 追问两案的共
+ch05 the morgue tells all.md:12 - **人物弧线**：Shirodkar 与 Kadam 的老交情（互相咒骂式亲密）；Kadam 与 Shinde 的旧怨被一句「Right, Shinde?」点破；Ketul 从医学细节推出两条调查方向。
+ch05 the morgue tells all.md:49 **读者视角提示**：下一句 Ketul 就把这两条推成两个人物：私人教练与药头——她是把医学信息翻译成调查方向的人。
+ch05 the morgue tells all.md:80 停尸房里，Shirodkar 讲明手法：琥珀胆碱麻痹、活着挖眼、氯化钾致死；Bhavnani 体内的类固醇与摇头丸又牵出私人教练与药头两条线。
+ch06 the penthouse and the missing phone.md:27 **为什么这样写**：一句家常供述同时交代了三件事：佣人不住家、夜里六点后房子空着、空着的原因。Guddu 两次拖长的「…」是真实的口吻，既替主人遮掩，又不敢隐瞒。
+ch07 the aarey clearing and the burner phone.md:11 - **线索结构**：Jalan 手机失踪；iCloud 备份中的女性约晨走短信；Malini Yadav 曾与 Jalan 被指为约见对象、又与 Bhavnani 有旧情；她两次出示出城的不在场证明；短信来自一次性手机；Kadam 提出「
+ch07 the aarey clearing and the burner phone.md:28 **读者视角提示**：手机在别人手里，备份却在调查组手里，这个不对称值得记住；留意「original Jalan investigation」：这已经是第二次翻同一宗旧案的资料，备份正是旧调查留下的遗产。
+ch07 the aarey clearing and the burner phone.md:32 **中文理解**：Sawant 回答：看不出她有杀 Jalan 的明显动机；她被 Bhavnani 甩过，这倒可以算动机，但按这把尺子量，几十个女人都想杀 Bhavnani。
+ch07 the aarey clearing and the burner phone.md:42 **读者视角提示**：注意 Kadam 没有解释发信人是谁，只给出两条可观察的特征：冒名、还会再来。把它当作入口而不是结论。
+ch08 the widow and the locked laptop.md:11 - **线索结构**：旧案负责人 Parulkar 查无结果，Jalan 的笔记本电脑留有加密文件夹；死者当天早晨原定见 Malini；遗孀称案发时人在巴厘岛；第十所学校 K.J. Memorial 一个月前才开办，Sawant 说她已坐上
+ch08 the widow and the locked laptop.md:12 - **人物弧线**：Rajita 从敌意、否认到勉强配合；Sawant 被压得擦汗怯场，却提出动机假说；Ketul 两次插话缓和气氛；Kadam 少说多看，留意照片、日历与报告进度。
+ch08 the widow and the locked laptop.md:25 **中文理解**：Rajita 身后的墙上有两张照片。一张里，她和 Kailash 分列时任印度总统两侧，那像是至少五年前的官方场合。另一张更近，是学校由马哈拉施特拉邦首席部长揭幕，满面笑容的 Rajita 在一旁看着，却没有 Kailas
+ch08 the widow and the locked laptop.md:27 **为什么这样写**：两张照片并排就是一条无声的时间线：从「与丈夫同框、靠近权力」到「独自在场、为学校站台」。作者不下一句评语，只把「without Kailash」放进破折号里，让缺席本身说话。
+ch08 the widow and the locked laptop.md:28 **读者视角提示**：对比两张照片的在场者与表情：后一张里她已经以学校主人的身份出现。等她后面谈「Kailash 的梦想」与「最好的致敬」时，读者可以自己掂量这份继承里有多少是纪念、多少是机会。
+ch09 the eye remembers.md:11 - **线索结构**：案情板上的两案共同点（挖眼、偏僻地点、琥珀胆碱、氯化钾、手机失踪、两个针孔、Malini Yadav）只是回顾；真正的新线来自 Desai 的闲聊：死时最后所见可能留在视网膜上，而 Kadam 的反应说明这条线抓住了他
+ch10 confession and cold knot.md:9 - **一句话概括**：在心理医生 Sandra Gomes 的诊室里，Kadam 把反复出现的噩梦认作一段被扭曲的真实记忆：他当年与队里新人 Aryan Kamble 的一夜被妻子 Sarla 撞见，Sarla 的半血缘兄长、黑帮头目 B
+ch10 confession and cold knot.md:11 - **线索结构**：本章不推进凶案物证，而是给出人物动机的暗线：噩梦＝记忆 → Aryan → Sarla 撞见 → Bhau Patil → 屠宰场 → Kadam 的报复 → Aryan 之死 → 此后无恋情；后半段另有一条：Sarl
+ch10 confession and cold knot.md:27 **为什么这样写**：先写抓疤、抹脸两个小动作，再让台词把「梦」改判为「记忆」。三个短词「Warped. Distorted. But real.」像在给自己下诊断：内容不可靠，事情却发生过。说完他不敢与她对视，读者由此知道接下来不是闲聊，
+ch10 confession and cold knot.md:53 **中文理解**：他先纠正称呼：其实是我的妻子；严格说，他们仍是夫妻，没有离婚。他喝了口水，继续说：Patil 曾卷入假上师 Momuma 的事；大约六年前 Sarla 离开他之后，Patil 把她送到 Momuma 的聚居地，她渐渐迷上了
+ch100 the law is a map.md:27 **为什么这样写**：用「军事化」形容一个杀人小组，把零散的凶案整理成有分工的机器。Pillai 的职责写得具体：他不杀人，只从档案里挑出「正义失败」的案子。四个过去分词排成一串，节奏紧凑，也点明筛选标准是「系统辜负过的人」。
+ch100 the law is a map.md:34 **为什么这样写**：三句话三个案例，句式几乎平行：先写伪装身份，再写如何把目标带到某处。三个人的弱点各不相同（色心、健身、旧案），套路却一致：由最合适的人去接触目标。Aarey 与晨跑也说明这些场合是精心挑过的。
+ch11 tejal accuses dippy patel.md:9 - **一句话概括**：检察官 Subbu Pillai 在办公室接待 Tejal Pandit：她指认 Dippy Patel 以模特公司和夜店为幌子敲诈、控制包括她在内的数十名女子；Pillai 说早就盯上 Dippy，并安排她戴窃听器
+ch11 tejal accuses dippy patel.md:11 - **线索结构**：Dippy Patel 的合法外壳是模特公司和几家夜店；Tejal 十九岁在夜店被搭讪，下药拍照后被控制四年，再被成组转给客户；她说受害者「有数十人」且彼此能交谈；Pillai 承认早就盯上 Dippy，却只说她的故事
+ch11 tejal accuses dippy patel.md:28 **读者视角提示**：她给的是控诉，不是证据清单。记住「the agency, the clubs」这两个门面：她的故事正是从一家夜店开始的。
+ch11 tejal accuses dippy patel.md:32 **中文理解**：拍摄几次之后，他约她吃晚饭，她以为那是工作安排。他在她的饮料里下了药；她在一个陌生房间醒来，没有衣服，手机里全是照片。她的声音低到几乎听不见：「从那以后，他就占有了我。他用那些照片把我送到别的男人面前。一个接一个。整整四年
+ch11 tejal accuses dippy patel.md:35 **读者视角提示**：「I thought it was professional」不是在怪她轻信，而是说明陷阱是从正常工作场合开始的。四年这个数字要记住：它不是一次性的伤害。
+ch11 tejal accuses dippy patel.md:48 **为什么这样写**：最后一段把威胁从「过去的故事」拉回「此刻的处境」：她的证词刚说完，危险就已经在门外。「one wrong move—one」重复那个「一」，强调代价没有余地；「held her gaze」则让警告变成两个人之间的事，而
+ch11 tejal accuses dippy patel.md:81 检察官 Subbu Pillai 在办公室接待 Tejal Pandit：她指认 Dippy Patel 以模特公司和夜店为幌子敲诈、控制包括她在内的数十名女子；Pillai 说早就盯上 Dippy，并安排她戴窃听器取证；她临走时一通电话让
+ch12 the wife beneath the uniform.md:11 - **线索结构**：这一章给的是关于「人」的线索：Sarika 是 Kadam 疏远的妻子（屏保照作证）；她与 Bhau Patil 有半血缘关系；Kadam 的出轨对象是男人；她曾刺倒 Momuma，Deva 把她拖走；她与 Kadam
+ch12 the wife beneath the uniform.md:20 **为什么这样写**：开篇先写心跳和手，不写环境：人明明在干活，注意力却不在活儿上。「swiftly, mechanically」两个副词并排，说明这套动作早已练成本能，不是今天才这么麻利。后半句把「脸」和「怒火」拴在一起，用「inevit
+ch12 the wife beneath the uniform.md:32 **中文理解**：跟 Kadam 的头几年很幸福，可没能持续。他得知 Bhau Patil 是她同父异母或同母异父的兄弟后暴怒，把婚姻打碎了。但真正致命的一击，是她发现 Kadam 背着她出轨，对象还是男人。
+ch12 the wife beneath the uniform.md:48 **为什么这样写**：前三句把账算清：他在外面享福，她一个人碎掉；「could’ve been a family」用的是虚拟式，说的是没有发生的可能。最后两句压低成耳语，却是全章最狠的：她不再叙述，而是直接对 Kadam 说话。「Sarla
+ch13 the spectacles case clue.md:34 **为什么这样写**：一段动作写足三层信息：迟疑说明她心虚，熟练说明这套动作做过很多次，缓慢则把时间拖长。作者不写「她很紧张」，而是让取盒、开盒、擦镜、戴上这一串小动作占满段落；Kadam 的两个猜测把读者也拉进那几秒的等待里。
+ch13 the spectacles case clue.md:39 **中文理解**：她把文件夹扔回来，报出两个名字：Amit Vijayakar 和 Priya Bhatia。Amit 导演了 Harry 第一部网剧爆款，Priya 是他第二部的搭档。传言说 Harry 和两人都闹翻了，而这两个人现在正合
+ch13 the spectacles case clue.md:41 **为什么这样写**：她像是在扔牌：动作是把文件夹一丢，话里却是一串精确的人名和履历。网剧爆款、第二部搭档、两人闹翻、如今合作，这四个信息连成一张关系网；最后一句 working together 尤其刺眼，因为两个都与死者有旧怨的人现在站
+ch13 the spectacles case clue.md:48 **为什么这样写**：最不起眼的道具在这里翻面：读者刚才只看见她擦眼镜，没看见盒上的字。两个来自不同人的细节（眼镜盒与台历）指向同一家诊所；sounded familiar 交代了记忆搭桥的瞬间，不声张，却比大段推理更让人信服。
+ch13 the spectacles case clue.md:49 **读者视角提示**：核对两个名字的分工：Piyush Rajurkar 是眼镜盒上的医生，Rajita Jalan 是办公室里有台历的人。Kadam 把两者并在一起，靠的是记性，不是口供。
+ch14 priya bhatia alibi and widows.md:9 - **一句话概括**：Kadam 与 Ketul 在 Film City 的化妆间讯问女演员 Priya Bhatia：她给 Harry Bhavnani 发过全大写的最后一条短信，但案发当天她在阿姆利则拍戏；Sawant 与 Shind
+ch14 priya bhatia alibi and widows.md:11 - **线索结构**：① Priya 的短信与不在场证明（阿姆利则、Khasa 的 haveli）；② Amit Vijayakar 的说辞（也在阿姆利则拍戏）；③ 两位寡妇的不在场证明（Rajita Jalan：巴厘岛，Sawant 查了
+ch14 priya bhatia alibi and widows.md:27 **为什么这样写**：他不问「你恨他吗」，而是把物证（最后一条消息）和读到的细节（大写）一起放到桌上，让对方无从回避；「neutral but pointed」把审讯者的两张脸写在一句里：声音是平的，指向却是准的。最后落在「capitali
+ch14 priya bhatia alibi and widows.md:32 **中文理解**：「Harry 和我在一起三年了，」她开口，声音发抖。「他离婚以后，我以为我们会认真起来。可是……他不想。」
+ch14 priya bhatia alibi and widows.md:41 **为什么这样写**：证词给到三个可核查的层级：记忆是否清楚（distinctly）、地点（Khasa 的 haveli）、时间点（拍到一半）。地名越具体，不在场证明越容易被旅行记录对上；haveli 是印度传统宅邸，也把拍摄现场写成一处有
+ch14 priya bhatia alibi and widows.md:46 **中文理解**：「两个寡妇也都排除了。Rajita Jalan 当时在巴厘岛，同行的有三个女人。我查过航空公司和度假村的订位。Anjali Shah 在 Bhavnani 死的那天早上，人在纳西克的冥想营。」
+ch14 priya bhatia alibi and widows.md:49 **读者视角提示**：in the clear 只是「目前排除」，不是「无罪」；Sawant 手里的凭据是订位记录，不是两位女人自己的说法。注意 widows 是复数，这一段点名的两个人正好凑齐。
+ch14 priya bhatia alibi and widows.md:83 Kadam 与 Ketul 在 Film City 讯问 Priya Bhatia，确认她给 Harry Bhavnani 发过带恨意的最后一条短信，而她案发时在阿姆利则拍戏；Sawant 与 Shinde 带回 Vijayakar 同样的
+ch15 the evasive trainer at body lab.md:9 - **一句话概括**：Sawant 来电说 Bhavnani 的私人教练 Deven Bhoir 在 Versova 的 Body Lab 工作；Kadam 与 Ketul、Sawant 前往这家豪华健身房问话，Bhoir 承认训练 Bh
+ch15 the evasive trainer at body lab.md:11 - **线索结构**：① Bhoir 的身份与日程（Body Lab 教练；训练约一年；多数工作日 6 至 8 点上门；Bhavnani 后来设了家中健身房）；② 他偷听到的电话（「risky business」「troubled time
+ch15 the evasive trainer at body lab.md:13 - **叙事手法**：全章以对话推进，场景用少量叙述句串联；开头的印地语电影台词与「human encyclopaedia」玩笑先松后紧；健身房的大理石、意大利家具与 Bhoir 的肌肉描写，和问话中的躲闪形成对照；结尾不落在答案上，而落在
+ch15 the evasive trainer at body lab.md:25 **中文理解**：他回答：训练了大约一年；对方以前常来这里，后来在家设了健身房；他多数工作日清晨六点到八点上门训练，除非对方外出拍片。
+ch15 the evasive trainer at body lab.md:34 **为什么这样写**：动作放在台词前，读者先看到他不自在，再听到他给的两个碎片短语；两个引号短语没有主语、没有对象，像从通话里剪下的片段；最后一句马上把责任推掉，信息给了，解释不给。
+ch15 the evasive trainer at body lab.md:80 Sawant 查到 Bhavnani 的私人教练 Deven Bhoir 在 Versova 的 Body Lab 工作；Kadam 一行上门问话，Bhoir 承认训练 Bhavnani 约一年、曾听到他电话里说「risky busines
+ch16 core circuit and the fight.md:9 - **一句话概括**：Kadam 搜索 Deven Bhoir 时在健身聊天室看到他曾在 Core Circuit 工作，不请自来的 Shinde 说在附近办事并与他同去；经理 John Pereira 起初推说 Bhoir 早已离职，被
+ch16 core circuit and the fight.md:11 - **线索结构**：① 聊天室帖子把 Deven Bhoir 与 Core Circuit 连起来；② Shinde 的突然到访，他说是顺路，Kadam 觉得不对劲；③ Pereira 的证词：Bhoir 压抑、突然爆发，伤及另一教练的肋
+ch16 core circuit and the fight.md:13 - **叙事手法**：第三人称限知，视角几乎不离 Kadam；信息靠对话一层层放出，叙述只在场景与动作处插入；英语叙述夹着印地语和马拉地语口语（Abbey chutiye、Sastaa aur tikaoo、Arrey saheb、Sama
+ch16 core circuit and the fight.md:18 **中文理解**：第二天，Kadam 弓着身子坐在笔记本电脑前，咬紧牙关，一根手指悬在键盘上方。他搜索了 Deven Bhoir，顺着其中一个链接进了健身聊天室；翻帖子时，他看到一条写着：「那个疯子以前在 Core Circuit 干过。知
+ch16 core circuit and the fight.md:27 **为什么这样写**：Shinde 的话故意轻描淡写：nothing in particular、drop in、casual chat 一层层把来意说小；「check how the investigation is going」又暴露他
+ch16 core circuit and the fight.md:32 **中文理解**：Core Circuit 和 Body Lab 完全是两个世界。这里吵闹又有点脏，垫子磨破了，器材明显早已过了好日子。这是那种人们来跟自己的心魔搏斗、而不是跟腰围较劲的地方。
+ch16 core circuit and the fight.md:41 **为什么这样写**：证词先给性格，再给转折，最后给伤害：quiet 出现两次，把「压抑」钉住；「One day, he just snapped」是短句，转折干脆；后面连着几个动作短句，肋骨到眼睛，伤害由轻到重；「before we pu
+ch16 core circuit and the fight.md:48 **为什么这样写**：两个比喻接力：loose cannon 指不受控、随时会伤人的家伙；ticking time bomb 把危险从「已经炸过」推到「还没炸」。最后一句换成叙述者的声音，把「炸弹爆炸」的后果具体成一堆要捡的残骸，并点出断肋
+ch16 core circuit and the fight.md:81 Kadam 顺着聊天室帖子查到 Deven Bhoir 与 Core Circuit 的关系，与不请自来的 Shinde 同去健身房；经理 John Pereira 在查执照的威胁下说出 Bhoir 曾打架打断同事肋骨、差点打瞎对方眼睛，另
+ch17 the name on both phones.md:11 - **线索结构**：凶案地点专挑无监控处（反而是线索）；现场周边监控可追踪到达与离开；Jalan 与 Bhavnani 都与同一号码长期通话（每周至少一次、持续一年多）→ Tara Mishra。
+ch17 the name on both phones.md:25 **中文理解**：Kadam 说：这座城市快被摄像头淹没了：红绿灯、店面、住宅区、ATM，在孟买过个马路都会被拍上十几次；他的眼睛眯了起来。
+ch17 the name on both phones.md:39 **中文理解**：Ketul 解释：Jalan 和 Bhavnani 都与同一个手机号有过长时间通话，有时一次超过一小时；每周至少聊一次，两案都持续了一年多。
+ch17 the name on both phones.md:41 **为什么这样写**：这是本章的硬线索：不是物证、不是目击，而是通话记录里的重合。频率与时长（每周、一小时、一年）三个数字并排，说明这不是偶然联系，而是稳定的关系。
+ch18 the woman called malini.md:9 - **一句话概括**：Juhu 机场旁的 Constellation 108 派对之夜：头晕于血糖的中年商人 Tanmoy Adhikari 被舞池里一个年轻女人盯上；她点下两杯 Don Julio 1942，提起派对主办人 Dippy（
+ch19 the fortune teller and the eye.md:11 - **线索结构**：Tara 承认与两名死者有职业往来（客户、占卜）；她声称早已看出他们的「黑暗能量」；临别威胁与陌生号码短信（The eyes never lie）把线索引向她，也引出新的不安。
+ch20 morning ritual and a new body.md:9 - **一句话概括**：清晨的小公寓里，Kadam 被阳光晒醒、听 Ketul 做完礼拜；由 Dr Desai 谈到的「视网膜残像」想到两名死者可能都见过什么；Sawant 来电说又出现一具被摘去眼睛的尸体，他立刻出门。
+ch20 morning ritual and a new body.md:20 **为什么这样写**：三句话从光写到身体再写到感受：先「blazed」和「spotlight」把早晨写得近乎粗暴，再让「grunted」「shifted」「throwing his arm」三个动作承接，最后用「supposed refug
+ch20 morning ritual and a new body.md:32 **中文理解**：几分钟后，Ketul 走进客厅，走向供奉 Lakshmi 与 Ganesha 小雕像的架子；她点了一根香插进香座，香气在屋里散开；她的动作轻柔而有节奏，像舞者跳完最后一段舞。
+ch20 morning ritual and a new body.md:41 **为什么这样写**：这是本章把闲聊变成线索的节点：两个作家名字、一个科学式的说法，听上去只是读书人的谈话，最后一句「Got me thinking」却故意收住，让读者和 Ketul 一样想知道他到底想到了什么。
+ch20 morning ritual and a new body.md:49 **读者视角提示**：注意他先应下电话里的「I’m on my way」，又对 Ketul 说「We’ve got to go」：同一件事对两个人各说一遍，既写急迫，也写他没有把同伴留在原地。
+ch21 the pacemaker and the calling card.md:34 **为什么这样写**：这一问把本章从「搜证」推向「判断」：证物太明显，反而可疑。三个「no」连排，把凶手过去的谨慎压成一句，再与「out of nowhere」的突然对照，读者也会跟着生疑。Ketul 的质疑不是插话，而是作者递给读者的一把
+ch22 the banker behind the pacemaker.md:9 - **一句话概括**：Kadam 与 Rane 在 Matunga 的 Ram Ashray 餐馆碰头；Shinde 来电用起搏器确认第三名死者是 Insight Bank 董事长 Lalit Natrajan；两人谈起他的为人、家庭与银
+ch22 the banker behind the pacemaker.md:34 **为什么这样写**：在两名警察谈案子的场景里，这段只做一件事：把喝南印度咖啡的动作放慢。"thin stream of frothy liquid" 是视觉，"tipped ... back and forth" 是手腕的动作，"caut
+ch22 the banker behind the pacemaker.md:41 **为什么这样写**：两句写履历（跨国银行的印度负责人、创办 Insight、前十机构），一句写生活（三个 same）。作者不直接评价他清廉或低调，而是让「地位之高」与「生活之不变」自己碰撞出形象。
+ch22 the banker behind the pacemaker.md:73 Kadam 与 Rane 在 Ram Ashray 喝 kaapi 的间隙交换案情：第三名死者由起搏器确认为 Insight Bank 董事长 Lalit Natrajan；两人谈起他的为人、家庭与银行往事，Kadam 最后以「创办人被夺去
+ch23 the welfare visit and cornea theory.md:9 - **一句话概括**：Sawant 在警察福利会上安顿殉职警员的家属，随后向 Rane 与 Kadam 汇报两名女嫌疑人都有不在场证明，并提出「摘眼是不是为了采集角膜」的器官移植假设；Kadam 否定角膜这条线，却因此把问题推得更深：弄不
+ch23 the welfare visit and cornea theory.md:34 **为什么这样写**：这句话把「摘眼」从骇人的细节转成一个可以调查的动机：如果眼球有医学用途，凶手的动作就有了另一种解释。两个连续的问句让假设保持开放，没有被说成证据；「Harvesting」这个字又带着把人体当资源的冷意。
+ch23 the welfare visit and cornea theory.md:73 福利会上 Sawant 一边安顿殉职警员的家属，一边向 Rane 和 Kadam 汇报两名女嫌疑人的不在场证明，并提出角膜采集的假设；Kadam 否定了角膜这条线，却把问题推得更深：弄不清凶手为何要眼睛，他们就只是在数尸体。
+ch24 fake name real suspect.md:46 **中文理解**：五分钟后 Bala 回来了：照片里的人叫 Oswald Xavier，而且他与孟买的大毒贩 Brijesh Kunwar 有关系。一个监控里的无名身影，转眼变成了有名字、有社会关系的人。
+ch25 xavier meets the blind dealer.md:21 **读者视角提示**："every now and then" 是频率上的小动作，比一路死盯后视镜更自然，也更像老手；"finally" 则让人感到这段路他一直提着气，直到车停稳才松半口。
+ch26 spoon print of a dead man.md:20 **为什么这样写**：她把一件凶器当成普通检材逐项报告，而且从最没有用的结论说起：完整指纹没有，血迹只说明器械沾过受害者的血，真正能往外追的是品牌与型号。型号把命案接到采购链上，医院、外科医生两个方向一口气点名，调查于是暂时从「谁杀了人」转
+ch26 spoon print of a dead man.md:21 **读者视角提示**：注意「Not much」与随后清单的长度并不相称：口头谦称没多少，实际给了三条结论。读到型号时不妨想一想，一件医疗器械会经过哪些人的手。
+ch26 spoon print of a dead man.md:25 **中文理解**：Durga 说，这枚指纹属于浦那的 Rajesh Prasad；问题是，这个人已经死了一年多。
+ch27 the blinded dealer.md:9 - **一句话概括**：简报揭开毒贩 Brijesh Kunwar 的惨痛过往：年轻时被比哈尔警察以缝袋长针刺瞎双眼并灌入酸液（Bhagalpur 致盲事件）；Ketul 把「他失明」与「三名死者被摘眼」连起来，Kadam 决定追查死者家族
+ch27 the blinded dealer.md:12 - **人物弧线**：Sawant 在讲述酷刑时失控、被 Rane 提醒；Ketul 再次先于众人把两条线连起来；Kadam 对 Kunwar 生出「怪物还是受害者」的犹疑。
+ch27 the blinded dealer.md:20 **为什么这样写**：两个动作（针、酸）写得极简，反而更残忍：作者不渲染，让「事实」本身压过形容词。而「语气平平、表情阴沉」的对比，则说明讲述者在努力维持职业化的冷静。
+ch27 the blinded dealer.md:71 简报揭出毒贩 Kunwar 被警察刺瞎并灌酸的往事；Ketul 把「他失明」与「三名死者被摘眼」连成复仇假设，Kadam 下令追查死者家族与比哈尔警方的关联。
+ch28 the mystic with no past.md:9 - **一句话概括**：回家歇脚的一晚：Kadam 带着一天的疲惫与厌世感，Ketul 照顾他、端上热茶；她查到做纸牌占卜的 Tara Mishra 在 2017 年前于网络和官方记录中都不存在，Facebook 2018 年才上线，也没有
+ch28 the mystic with no past.md:11 - **线索结构**：Natrajan 也去找 Tara Mishra 看牌，Kadam 要 Ketul 深挖她的背景 → 2017 年前线上线下都查无此人，Facebook 2018 年才上线 → 软文、社媒刷屏、砸钱一夜爆红 → 没有 
+ch28 the mystic with no past.md:13 - **叙事手法**：整章是居家的对话场景，几乎没有外部动作；用鞋、衬衫、旧毛巾、热茶这些生活细节调节办案的紧张；关键信息由 Ketul 的汇报带出；最后以茶面蒸汽的比喻和两个问句收束。
+ch28 the mystic with no past.md:20 **为什么这样写**：作者不先写案情，先写人回到家后的三个动作：踢鞋、扔衣、叹气。疲惫先落在身体上，读者随后才听到他对这一天的评价；「sink any lower」也把全章的阴暗底色先定下来。
+ch28 the mystic with no past.md:25 **中文理解**：这一段说：2017 年以前，她在网络上和官方记录里都没有任何存在感，仿佛根本不存在；她的 Facebook 页面直到 2018 年才上线。
+ch28 the mystic with no past.md:27 **为什么这样写**：作者没有说她「资料很少」，而是说她「没有存在感」「根本不存在」：线上与官方两条最容易留下痕迹的渠道同时空白，等于一个人通常留下的最基本信息全部缺席。这样的措辞把问题从「资料缺失」推向「身份可疑」。
+ch28 the mystic with no past.md:28 **读者视角提示**：记住两个年份：2017 是空白期的终点，2018 是 Facebook 页面上线。两件事前后紧挨，读者自然会问：这一年里发生了什么，让她突然出现？
+ch28 the mystic with no past.md:34 **为什么这样写**：这一串把「也许只是记录不全」的退路堵上：几种最常见的身份凭证一个都没有。作者又用「已经长大」和「女神显现」两个比喻，把她说成近乎超自然的存在；越离奇，越说明常规解释已经用尽。
+ch28 the mystic with no past.md:39 **中文理解**：Kadam 呷了一口茶，杯里的热气打着旋，像他脑子里的疑问：Tara Mishra 在 2017 年以前是谁？在她的秘密浮出水面之前，还会有多少人丧命？
+ch28 the mystic with no past.md:41 **为什么这样写**：全章几乎没有外部动作，收尾只给一个看得见的画面：蒸汽在杯中打旋，问题也在脑中打旋。两个问句一个朝过去（她是谁），一个朝未来（还要死多少人），把身份之谜重新系回命案。
+ch28 the mystic with no past.md:74 回家歇脚的一晚，Ketul 汇报：Tara Mishra 在 2017 年前既无线上痕迹也无官方记录，连 PAN、Aadhar、护照、驾照都没有，2018 年才靠砸钱走红；她因此推断这是个 2017 年后才出现的假名，Kadam 追问她换身
+ch29 the mafia money trail.md:20 **为什么这样写**：把「关系」落成「文件」：口头的投资安排紧接着就有注册处的表格副本作证。掏包、递纸两个动作写得具体，读者能感到这些线索是查档查来的，而不是茶桌上的传闻。
+ch29 the mafia money trail.md:35 **读者视角提示**：Dubai 与 front 两个词是本章最重的线索：钱从境外来，公司只是门面。
+ch30 haider and the tainted money.md:10 - **情感弧线位置**：第 30 章，调查中段的一次转向：从追人（Haider）转向追钱（Farooqui–Natrajan 的洗钱链）。本章自己的小弧线是「猎人 → 猎物 → 谈判者」：Kadam 先算计筹码，再被打晕绑住，最后靠嘴皮子
+ch30 haider and the tainted money.md:25 **中文理解**：几分钟后档案放到桌上，Rane 把它递给 Kadam：Haider 曾是 Farooqui 哈瓦拉（hawala）网络的一环，是关键人物之一，但警方始终无法证明。
+ch30 haider and the tainted money.md:39 **中文理解**：Kadam 猛然清醒：冷汗直流，两只手却动不了。他先是恐慌，冒出一串念头：「Succinylcholine？」（一种肌肉松弛剂）「下一个是我的眼睛吗？」挣扎之后他才发现手脚只是被绑，自己坐在扶手椅里，还能扭动；他松了口气，
+ch31 anagram reveals rita sharma.md:9 - **一句话概括**：Ketul 到《孟买论坛报》档案室找老熟人 Zubin Vakil，用能倒推年龄的 AI 人脸软件查出塔罗师 Tara Mishra 的旧身份 Rita Sharma：模特、未婚妈妈，孩子死于公寓火灾而她自己毫发无伤
+ch31 anagram reveals rita sharma.md:18 **中文理解**：Ketul 环顾《孟买论坛报》（Bombay Tribune）的档案室，神情又惊又喜。叙述者接着交代这家报纸的来路：1910 年由 Sir Jehangir Mehta 创办，几年前停止印刷，之后转为线上（online a
+ch31 anagram reveals rita sharma.md:46 **中文理解**：她照做了。Tara Mishra 的名字最早出现在 Rita Sharma 消失两年之后：报道称她是新崛起的塔罗与神秘学红人，几位名人盛赞她的预测「神准」。Ketul 盯着文章里的照片：Tara 更胖、戴眼镜、头发更短，但
+ch31 anagram reveals rita sharma.md:48 **为什么这样写**：时间差本身就是线索：旧身份消失两年后，新身份才登场，中间刚好够改头换面。外形的三处变化与「undeniable」并置，说明她改过样子，却没换掉那张脸。
+ch31 anagram reveals rita sharma.md:53 **中文理解**：Ketul 把两个名字念在一起，忽然发现它们是同一个名字：Rita Sharma 的字母重排之后就是 Tara Mishra（anagram，字母异位词）。她立刻打电话，把这个消息告诉 Kadam。
+ch31 anagram reveals rita sharma.md:55 **为什么这样写**：揭晓不靠数据库，而靠她念出两个名字：读者与角色同时看见字母的重排。这种「原来一直在眼前」的发现，比任何档案匹配都更有戏剧性。
+ch31 anagram reveals rita sharma.md:56 **读者视角提示**：anagram 说明这不是相貌相似，而是同一组字母的两个身份：改名只改了顺序，没有换材料。
+ch31 anagram reveals rita sharma.md:97 Ketul 在《孟买论坛报》档案室用 AI 人脸软件查出 Tara Mishra 的旧身份 Rita Sharma：模特、未婚妈妈，孩子死于公寓火灾而她毫发无伤；两个名字还是字母重排，Kadam 也想起她早年的争议糖果广告。
+ch32 eye surgeon and hunted cleaner.md:9 - **一句话概括**：眼科医生 Rajurkar 在 Shedung 医院完成一台角膜移植手术，乘车去诊所途中听秘书 Nancy 报告：两名警察来问案，还两次核对清洁女工 Sarika 的名字；Sarika 嘴上说警察弄错了，转身却在洗手
+ch32 eye surgeon and hunted cleaner.md:11 - **线索结构**：明线是 Rajurkar 的一天（手术、出手术室、上车、打电话）；暗线是警察对 Sarika 的注意：他们留下号码，并两次确认她的名字。结尾把暗线并到 Kadam 的调查上：Sarika 认定警察是他派来的，又留下「做
+ch32 eye surgeon and hunted cleaner.md:18 **中文理解**：Rajurkar 高而瘦，灰发刚开始后退；他除了 Ghatkopar 的诊所，还在 Panvel 附近的 Shedung 医院做顾问，每周去三个上午。今天正是他去医院的日子。
+ch32 eye surgeon and hunted cleaner.md:20 **为什么这样写**：三句话交代相貌、两个工作地点和固定日程，最后一句「Today was one such day」把常态收进一个具体的日子：故事将在最平常的一天里发生，平常才衬得出后面的异常。作者此刻只写外在安排，不写心情，人物先以专业
+ch32 eye surgeon and hunted cleaner.md:32 **中文理解**：Nancy 迟疑之后才说：警察对诊所的清洁女工 Sarika 格外在意，其中一人一直盯着她看，还两次向 Nancy 核对她的名字。
+ch32 eye surgeon and hunted cleaner.md:34 **为什么这样写**：「hesitated」是这一段真正的转折信号：连秘书都察觉到了不对劲。两次核对名字比「盯着看」具体得多，它把「感兴趣」升级成「在确认身份」；原文里的省略号正是她说不太下去的地方。
+ch32 eye surgeon and hunted cleaner.md:35 **读者视角提示**：两次核对名字说明这绝非随口一问；比起被人盯着看，这才是最让人不安的细节。
+ch33 two identities from rocky.md:9 - **一句话概括**：Ketul 回到 Nirmal 生前工作的 SafeWebber 办公室，旧老板 Vikram 把 Rocky 查到的资料交给她：纸上分两栏，Rita Sharma 与 Tara Mishra 各有整套身份号码；Vi
+ch33 two identities from rocky.md:11 - **线索结构**：明线是「把两个名字并排取证」：两栏资料把 Rita Sharma 和 Tara Mishra 的号码放在同一张纸上。暗线是「身份系统本身漏风」：Ketul 用假设句追问——若两人是同一人、生物识别数据相同，怎么会有两张
+ch33 two identities from rocky.md:20 **为什么这样写**：先给三个词的死讯，不交代死因，再写动作和物件。悲伤被落到吊坠上：一枚父亲讨厌、她却戴着的小东西，既写丧友之痛，也顺手带出父女关系的裂痕。
+ch33 two identities from rocky.md:34 **为什么这样写**：不写「这是假身份」的结论，只把字段一项项排开。清单越长，越显得两个名字背后不是化名，而是两套被系统完整登记的人生；下一段的「A person’s entire life」在这里已经呼之欲出。
+ch33 two identities from rocky.md:39 **中文理解**：Ketul 提出问题：如果 Rita 与 Tara 是同一个人，她怎么能拿到两张不同的 Aadhaar 卡？毕竟生物识别数据完全相同。
+ch33 two identities from rocky.md:41 **为什么这样写**：这一问把两栏资料并置后的疑点挑明：若两人真是同一人，生物识别相同就不该有两张卡。由她亲口问出，下一段官僚式回答才有落点，线索也由此从「名字」推进到「身份系统」。
+ch33 two identities from rocky.md:42 **读者视角提示**：注意句子的构造是「If … then … no?」的条件假设；她在追问系统的矛盾，而不是在这一句里确认两个名字必属同一人。
+ch33 two identities from rocky.md:83 Ketul 到 SafeWebber 旧办公室取回 Rocky 查出的两栏身份资料，确认 Rita Sharma 与 Tara Mishra 各有整套号码；Vikram 用 UIDAI 取消逾 47 万张重复 Aadhaar 卡的事实，解释
+ch34 the tangled web and the nightmare.md:9 - **一句话概括**：Kadam 对着信息板把全案线索过了一遍：三名死者都与 Tara Mishra（Rita Sharma）有接触，金钱链是 Farooqui → Natrajan → Jalan；随后他在沙发上睡着，梦见 Aryan 
+ch34 the tangled web and the nightmare.md:27 **为什么这样写**：一句话四个人名、四条关系，把健身房、毒品、致盲者三线缝合。作者故意让句子越滚越长，模拟「乱麻」的感觉，再让 Kadam 自己承认这团乱。
+ch34 the tangled web and the nightmare.md:28 **读者视角提示**：注意「Bhagalpur Blindings」在这里第二次出现：它把 Kunwar 的过去与本案的挖眼手法扣在一起。
+ch34 the tangled web and the nightmare.md:41 **为什么这样写**：梦里三个女人叠成一个：Sarla（旧妻）、Tara（凶手候选人）、以及 Kadam 的恐惧。声音的切换是本章最冷的细节：它暗示在 Kadam 心里，这三者已经难以分开。
+ch35 the stolen enucleation spoon.md:11 - **线索结构**：免费眼科医院的名声（司机母亲的白内障免费治好）→ Rajurkar 的角膜移植说明（无需配型、供体死后六小时内可取、医院自有眼库）→ 诊室托盘里的摘眼勺 → 型号 G18-346 = Lalit Natrajan 尸体
+ch35 the stolen enucleation spoon.md:48 **为什么这样写**：他先把「配对」的常识逐项拆掉：不需要血型，几乎人人可捐；话越说越宽，最后却收在一个极窄的时间条件上。「Almost anyone」与「only condition」并置，让「六小时」成为整段最重的信息。它不是背景知识，
+ch35 the stolen enucleation spoon.md:49 **读者视角提示**：六小时从死亡算起，不是从手术算起。读到这里不妨停一下：什么样的死亡，才能让人在六小时内取走角膜？
+ch35 the stolen enucleation spoon.md:91 Ketul 用假身份进了 Shedung 医院的眼科，从 Rajurkar 医生口中问出角膜移植的六小时时限，又趁他转身偷走托盘里的摘眼勺；回程她读出型号 G18-346，发现它与 Lalit Natrajan 尸体旁的那把同型，呼吸一滞。
+ch36 rita password unlocks money trail.md:21 **读者视角提示**：记住 Insight Bank 和 Natrajan：本章后面每一笔钱、每一份倒签文件，都要从这两个名字上过一遍。
+ch36 rita password unlocks money trail.md:34 **为什么这样写**：这一段把「猜密码」从技术活变成人物判断：与其说她在试数字，不如说她在赌人性。三个短句层层递进，最后落到「hid it in plain sight」，也为她随后换一个名字重试提供了理由。
+ch37 ritual of the silver eyes.md:20 **为什么这样写**：开头不交代时间地点，只给「静音」和「坐定」两个动作，把读者直接拉进仪式现场。手机是现代物件，神像与木台是古老物件，两者同处一室，说明这场仪式发生在她当下的生活里。神像被写成「small」而「placed reveren
+ch37 ritual of the silver eyes.md:32 **中文理解**：她给圣水瓶（kalash）饰上芒果叶，顶上放一个椰子，再披上红布；花环被小心地围在椰子四周。仪式一环接一环：Tara 又做了 Navagraha puja，祈求九位天神的赐福。
+ch37 ritual of the silver eyes.md:34 **为什么这样写**：这一段用密集的名物和动作堆出「程序感」：每件供品都有位置和次序。句子一个接一个，模拟仪式本身「一环接一环」的节奏；九位天神并列，供品次序却一点不乱，说明她把这场仪式当成必须按规矩完成的事。
+ch38 the spider and the watcher.md:41 **为什么这样写**：整章都在办公室的对话里推进，最后一段突然换成一个没有台词的人。hatred、envy、regret 三个词依次落下，情绪一层层收窄；最后一句没有主语、没有解释，停在「本可能怎样」的空白上。柱子让她先被藏住、再被看见，一
+ch39 the laughter that turns to hatred.md:20 **为什么这样写**：笑声本是出租车里那两个人的东西，作者却让它留在第三个人耳中：先用「linger」写余音，再用「hammered」「echoing」「burst」三个越来越重的词，写它如何从残留变成酷刑。声音在颅骨里找不到出口，读者的注
+ch39 the laughter that turns to hatred.md:21 **读者视角提示**：这一章从「听」开始。Sarla 不是在回想笑声的内容，而是被声音本身折磨；她与那两个人的距离，先由「cab had vanished」写出来，再由声音的滞留反衬。
+ch39 the laughter that turns to hatred.md:34 **为什么这样写**：从「站」到「笑」只用一句，笑又立刻被写成「cracked, uneven」，读者听见的不是快乐，而是裂开的声音。捂嘴、抖肩、落泪三个身体动作接着拆穿它；最后两个以「For」开头的残句不写完整句子，只写账目：一笔是失去的
+ch39 the laughter that turns to hatred.md:41 **为什么这样写**：两个画面都是她动手：一个是正面捅刺，看见对方的脸；一个是在对方睡着时割喉，看见皮肤与血。叙述没有写悔意，只写「shock」「parted」「gushed」这些可视的细节，把记忆拍成她必须重看的短片。
+ch39 the laughter that turns to hatred.md:55 **为什么这样写**：「seemed」说明倾斜的是她的感觉；三个动作从空间（房间）收到身体（肘、膝、手指、喉咙），最后全部压进一个声音。声音不是哭也不是笑，而是「growl」，情绪在这里定了型：纯粹的恨。
+ch41 the eyes in the ruins.md:27 **为什么这样写**：三句话分两层：第一句只交代「看见了什么来源」，后两句分别写两个人的反应，一人出声后退，一人无声僵住。光源是「last light」，最弱的光照出最不该看的东西；臭味先到、视线后到，读者的发现顺序与人物完全同步。
+ch41 the eyes in the ruins.md:28 **读者视角提示**：他们不是因为好奇随便走，而是循着臭味过去的，恐惧被一步步带着走。女孩的动作在外，男孩的窒息在里，两个人的反应合起来才是一次完整的惊骇。
+ch42 coffee shack ceo murder.md:20 **为什么这样写**：一章开头不铺陈现场全景，而用最短的对话钉住三件事：死者是谁、怎么死的、与什么生意有关。名片这一实物把身份从人名变成可核查的职位，「Coffee Shack」因此成为下一段的触发词。
+ch42 coffee shack ceo murder.md:25 **中文理解**：Kadam 带着粗口打断对方：他当然知道 Coffee Shack 是什么。他说，执法局的线人告诉他，Natrajan 一直在替 Yusuf Farooqui 投资 Coffee Shack，就像此前投资 Jalan 的学
+ch42 coffee shack ceo murder.md:34 **为什么这样写**：这一块把感官从屏幕拉到现场：stillness、smell、sockets 三个名词一个比一个近身，最后两个短句「Same signature. Same butchery.」像盖章，确认这是同一凶手的手笔。
+ch42 coffee shack ceo murder.md:41 **为什么这样写**：法医的解释把时间窗从模糊的「清晨」变成可用的区间，同时交代判断依据：环境与病史是两个方向相反的因素。这样读者看到的是可复核的推理，而不是凭感觉给出的时刻。
+ch42 coffee shack ceo murder.md:55 **为什么这样写**：动作先于台词：摸疤、压低声音，把刚才的怒火收成不安。三个「No」排成短句，逐项清空常规侦查的抓手；最后落下的不是判断，而是「此案不同」的承认。
+ch42 coffee shack ceo murder.md:62 **为什么这样写**：结尾不揭晓，只把「看不见对手」翻译成两个比喻：幽灵（超自然）或受过训练（专业）。两条路都通向同一个困境，短句收束，悬念停在「看不见」这一点上。
+ch43 pattern across a dozen hands.md:9 - **一句话概括**：Kadam 在 Matunga 茶馆的牌局上从 Kulpreet 的干咽与旧牌局记忆里悟出「单局看不出人，要看模式」，随即离桌打给 Shinde，请他通过 CCTNS 查全邦过去三年的同类凶案，寻找更广的模式。
+ch43 pattern across a dozen hands.md:11 - **线索结构**：明线是 Kulpreet 的「跨局模式」，暗线是凶案的「跨案模式」；两者在 Kadam 的顿悟处合流，CCTNS 的查档请求把三类作案特征（麻痹剂、挖眼、注射致死）与三年时间范围写成检索条件。
+ch43 pattern across a dozen hands.md:20 **为什么这样写**：作者连给三个「旧」的细节：旧桌面、不成套的椅子、转不动的吊扇。这个场所没有一处抢眼，空气也「barely stirred the air」，几乎完全静止；场面越安静，之后出现的任何细微动静就越容易被看见。
+ch43 pattern across a dozen hands.md:60 **中文理解**：要查的是全邦范围内的同类凶案：使用麻痹剂、挖掉眼睛、以注射方式致死。查最近三年。Kadam 说，想结束这串连环杀戮，就得找到一切开始的地方，也就是更大的那个模式。
+ch43 pattern across a dozen hands.md:62 **为什么这样写**：这一句把「模式」具体成一组可查的特征：麻痹剂、挖眼、注射致死，加上三年时间与全邦范围，就是一份可执行的检索条件。最后落在「the wider pattern」：他要找的不是单起案件，而是一组案件的共同形状。
+ch43 pattern across a dozen hands.md:97 Kadam 在 Matunga 茶馆的牌局上顿悟「看模式、不看单局」，随即离桌请 Shinde 通过 CCTNS 查全邦三年内以麻痹剂、挖眼、注射方式致死的同类凶案。
+ch44 the fingerprint of a dead man.md:27 **为什么这样写**：把跨州查案压缩成一份地名清单和三个筛选条件，读者可以自己复核为什么只剩一例；七个地名并列说明搜索面之广，反过来衬托匹配结果之稀少。
+ch44 the fingerprint of a dead man.md:28 **读者视角提示**：这是 Shinde 转述朋友的工作，不是他亲手查的；「只有一例」是三个条件共同筛选的结果，而这三个条件本身已经透露了凶手的手法特征。
+ch44 the fingerprint of a dead man.md:39 **中文理解**：他慢慢说出「眼摘勺」——就是 Lalit Natrajan 尸体旁的那把；上面的残缺指纹由 Durga 比对，结果令人难以置信：它属于一个已经死了一年多的男人。他转向 Shinde，在渐暗的光线里脸色发白，说那个人就是 R
+ch44 the fingerprint of a dead man.md:42 **读者视角提示**：指纹属于 Prasad 是 Durga 的比对结果，由 Kadam 转述；「dead for over a year」与旧案的时间相合。Kadam 脸色发白是反应，不是证据。下一块要处理的不是「指纹是谁的」，而是「为什
+ch44 the fingerprint of a dead man.md:49 **读者视角提示**：「Maybe」在引语里出现两次，这是 Shinde 的假设，不是已证实的事实。这个解释能说明「为什么器械上有指纹」，却还说明不了「为什么一年后同一把勺子出现在另一现场」。
+ch44 the fingerprint of a dead man.md:53 **中文理解**：Kadam 先说了声「行」（Barobar），随即反问：同一把勺子一年后恰好又出现在另一个现场？也许凶手是故意留下一条毫无意义的线索，想把调查者带偏。
+ch44 the fingerprint of a dead man.md:55 **为什么这样写**：先让步再反问，是 Kadam 一贯的语气节奏；两个问句把「巧合」拆成时间与地点两重不合理，然后抛出更阴暗的可能：凶手在操控调查者的思路，而不只是留下了痕迹。
+ch44 the fingerprint of a dead man.md:102 Shinde 的旧案检索只剩一例吻合：一年前在 Sinhagad 堡垒被杀的外科医生 Rajesh Prasad；Kadam 随即发现，Natrajan 现场眼摘勺上那枚令 Durga 难以置信的残缺指纹正属于这个死人，两人对「失误还是误导
+ch45 the prosecutor among five faces.md:9 - **一句话概括**：Crime Branch 的 Usgaonkar 向 Kadam 汇报：四起凶案都发生在偏僻地点，没有直接摄像头；现场一公里内只找到两处，Aarey 的录像已被覆盖，Vasai 的录像在估计死亡时间窗前后各三小时只见
+ch45 the prosecutor among five faces.md:10 - **情感弧线位置**：从 Kadam 不耐烦地要「干货」起步，中段是逐项核对录像时的冷静推敲，结尾在看到第五张照片时骤然收紧，以单独一行的名字定格。
+ch45 the prosecutor among five faces.md:11 - **线索结构**：四地现场（Aarey Milk Colony / Sanjay Gandhi National Park / Madh Island / Vasai Fort）→ 无直接 CCTV → 一公里内仅两个摄像头（乳品技术研
+ch45 the prosecutor among five faces.md:13 - **叙事手法**：以对话为主、短叙述穿插；信息按「地点 → 摄像头 → 录像 → 照片」层层收窄；末段先写四张陌生脸，再把镜头推到第五张，用外貌描写延迟身份，最后让名字独占一行作钩子。
+ch45 the prosecutor among five faces.md:18 **中文理解**：Usgaonkar 指着孟买及周边的大地图，逐一报出四名死者的遇害地点：Kailash Jalan 死在 Aarey Milk Colony，Harry Bhavnani 在 Sanjay Gandhi National 
+ch45 the prosecutor among five faces.md:21 **读者视角提示**：这是 Usgaonkar 的汇报，四个地点与「无直接 CCTV」都是陈述，不是 Kadam 的判断；「remote」是相对监控条件而言的偏僻，不等于无人区。此处只交代地点与监控条件，没有给出每起案子的时间。
+ch45 the prosecutor among five faces.md:25 **中文理解**：Usgaonkar 说 Aarey 的凶案已过去六个月，那里的录像被覆盖了；Vasai 的录像还在，他们从估计死亡时间窗的前三小时查到后三小时，画面里出现的人多是散步者，唯独没有死者本人。
+ch45 the prosecutor among five faces.md:28 **读者视角提示**：Vasai 录像并没有拍到死者或凶手，它只提供一段限定时间范围的路人画面；「mostly walkers」是 Usgaonkar 对人群的概括，不排除还有其他身份的人。死亡时间窗是「估计」的，所以前后各取三小时。
+ch45 the prosecutor among five faces.md:35 **读者视角提示**：「Kadam had seen him just a few days ago」是 Kadam 的记忆，不是照片上的信息；「high-profile prosecutor」与「formidable reputation
+ch45 the prosecutor among five faces.md:72 Usgaonkar 把四起凶案摊在地图上：现场都偏僻、没有直接监控，一公里内只找到两个摄像头，Aarey 的录像已被覆盖，Vasai 的录像在死亡时间窗前后各三小时只见路人、不见死者；Kadam 由此推敲凶手可能走的 Qila Road，而
+ch46 school photos and festering rot.md:11 - **线索结构**：两条线并行推进却不收口：明线是 Jalan 加密文件夹里的照片，给出的是动机假设；暗线是开头 Pillai 出现在案发现场附近的那张打印件，本章只抛出疑问，未再展开。
+ch46 school photos and festering rot.md:32 **中文理解**：屏幕上，一行行缩略图塞满文件夹。Kadam 眯起眼，一张张点开。照片一张接一张展开，镜头里都是十二到十五岁、穿着校服的年轻女孩：挺括的衬衫、格子裙和外套，上面印着绝不会认错的 K.J. Schools 标志。
+ch46 school photos and festering rot.md:49 **读者视角提示**：这是法律判断，不是道德判断，Shinde 自己也承认「inappropriate」。要分清「不构成可诉行为」与「没有做错事」是两回事。
+ch47 the clock that said with love.md:70 在 Coffee Shack 总部，CFO Sejal 对 Tanmoy 的私生活闪烁其词，办公室里刻着「With love, Sejal」的银钟却露了底；Kadam 面对五名职业各异的死者，仍答不出凶手为何要挖走他们的眼睛。
+ch48 the charming prosecutor and his dossier.md:35 **读者视角提示**：这一问没有出现「嫌疑」二字，但「你在案发地附近」已是半个指控。注意 Kadam 不问「你在不在」，只问「你在做什么」：他假定 Pillai 在场，等的是解释。
+ch48 the charming prosecutor and his dossier.md:39 **中文理解**：Pillai 说「行吧」：我在 Bassein 海滩有间周末小屋，用来充电、偶尔躲开工作；在那儿我早起散步，让脑子清醒。房子是给母亲买的，她却没来得及用，三年前死于脑膜炎。
+ch49 the hospital and the secretary.md:9 - **一句话概括**：Kadam、Ketul 与 Sawant 到浦那调查 Dr Rajesh Prasad 之死：Mistry Memorial Hospital 的 CEO Vaidya 说他两年前离职去开自己的医院，Prasad 多
+ch49 the hospital and the secretary.md:11 - **线索结构**：Prasad 两年前离开 Mistry Memorial → Vaidya 称他要去开新医院 → Sujata 否认并闪烁其词 → Kadam 留下名片作后续入口；旁线是 Sejal Savani 的不在场证明被核实。
+ch49 the hospital and the secretary.md:13 - **叙事手法**：三场对话（医院办公室 → 餐馆 → 秘书住址）串联，核心靠「同一件事的两种说法」推进；中间插入浦那 misal pav 的本地生活段落调节节奏，章末用 Kadam 的预感留悬念。
+ch49 the hospital and the secretary.md:20 **为什么这样写**：先一行交代地点，再让两个人的动作形成对比：一个急着用水提神，一个僵着身子慢慢挪。作者没有写「他们到了」，而是写身体的状态，读者能感到这趟长途车程确实很长。
+ch49 the hospital and the secretary.md:25 **中文理解**：Vaidya 点头说，Prasad 两年前还在这里；他是出色的普外科医生、很好的人。医院常做免费手术，这类手术的医生仍由 CSR 基金付酬，而 Prasad 还常免掉自己的费用。他死于非命，全院震惊。
+ch49 the hospital and the secretary.md:84 在浦那，Kadam 一行从 Mistry Memorial Hospital 得知 Dr Prasad 两年前离职、要去开自己的医院；Prasad 多年的私人秘书 Sujata Gore 却坚决否认这个计划，并明显有所隐瞒。Kadam 留下
+ch50 the leaked story and the doubt.md:11 - **线索结构**：电视报道给出三条硬信息（至少五名同类死者 / 瘫痪、致盲、杀害的相同手法 / 警方未发公开声明）；Rane 承认早上已与电视台编辑交涉；Pillai 在镜头前承诺依法惩凶；Kadam 对「him」这一代词起疑。
+ch50 the leaked story and the doubt.md:18 **中文理解**：News5 宣布事情远不止如此；停顿之后，调查消息源证实：Bhavnani 是同一凶手手下至少五名死者之一，每人都被同样地瘫痪、致盲、杀害。
+ch50 the leaked story and the doubt.md:20 **为什么这样写**：先抛出「anything but」的悬念，再用「She paused」停顿一拍，最后才放出三条硬信息：至少五名、同一凶手、手法一致。数字与手法的并列比形容词更狠，也让「at least」的下限意味保留下来。
+ch51 the truth like a stone.md:27 **为什么这样写**：一句话把三名死者＋一名死者遗孀＋另一名死者全接到同一个眼科医生身上，这是全书最密集的线索合流之一；而 Sarla 的出现又把它拽回家庭。
+ch53 the coma and the guilt.md:20 **为什么这样写**：一个在走、一个在坐：踱步消耗焦灼，祈祷把无力交给神明；「pendant」与「soundlessly」两个细节，比一句「两人都很担心」更能让人看见等待的形状。
+ch53 the coma and the guilt.md:48 **为什么这样写**：三个动作连成一段下坠：hurried out → sank → hid；「quivering」写手，「bitterly」写声，自责不靠「内疚」这个词来声明。
+ch54 the sugar sachet clue.md:9 - **一句话概括**：Kadam 被 Ketul 劝离医院，去快餐协会主席 Varadhan 处问询 Adhikari 与 Coffee Shack；离开时秘书 Uma 借「掉笔」递给他一包无标识糖包，揭出 Adhikari 借门店贩毒。
+ch54 the sugar sachet clue.md:11 - **线索结构**：Adhikari → Coffee Shack（会员五年、年增长超三成）→ 无标识糖包（Molly）→ 掺入饮料、调味品、甜点 → Farooqui 的三条资金线（Jalan 的学校与土地、Natrajan 的银行、C
+ch54 the sugar sachet clue.md:53 **中文理解**：Sawant 把三条线并起来：Farooqui 给 Jalan 的学校投钱、用未申报现金买地；给 Natrajan 的银行投钱、借它洗钱；给 Coffee Shack 投钱、借数百家门店贩毒。
+ch54 the sugar sachet clue.md:93 Kadam 从医院被推回办公室，在快餐协会问不出什么，却从秘书 Uma 手里得到一包掺毒的糖包；Sawant 顺势把 Farooqui 的学校、银行与 Coffee Shack 三条线并成一张网。
+ch55 the high and the fall.md:10 - **情感弧线位置**：本章是一次完整的单人起落：急切期待 → 吸入 → 欣快顶点 → 骤然反转 → 身体崩溃 → 意识消失；全程没有第二个人物，情绪只在她一具身体里涨落。
+ch55 the high and the fall.md:35 **读者视角提示**：留意「which had beat」的过去式：稳定是刚才的事，失控是现在的事；三个比喻都围着心脏与呼吸转，危机的来源始终是同一具身体。
+ch56 eyes behind the bookcase.md:11 - **线索结构**：医院（病情 + 立案搜查的策略）→ 公寓（化学气味、轨道书架）→ 眼睛墙（金属眼 + 人名纸条）；Harry Bhavnani 的名字，以及「里面会不会有真眼」的疑问，是本章留下的两个钩子。
+ch56 eyes behind the bookcase.md:12 - **人物弧线**：Kadam 从自责的丈夫回到办案节奏：欣赏 Sawant 的「阴招」，在现场被吓得爆粗又强迫自己镇定，坚持要逐一检查；Sawant 从汇报者变成执行搭档，开窗帘、推书架，最后被「可能有数百只真眼」的说法吓到。
+ch57 the ritual eyes and rita sharma.md:9 - **一句话概括**：Kadam 带 Shinde、Ketul 到病房问话 Tara Mishra：Sawant 来电说银眼没有一只是真的、名单上还有 Jalan 与 Natrajan；Kadam 先点破 Bhavnani 把她介绍给供毒
+ch57 the ritual eyes and rita sharma.md:11 - **线索结构**：三条线在病房合拢：银眼线（Sawant 确认没有真眼球，名单新增 Jalan、Natrajan，三人皆死）→ 供毒线（Bhavnani 是 Tara 的塔罗客户，把她介绍给 Xavier）→ 身份线（Kadam 末尾用
+ch57 the ritual eyes and rita sharma.md:20 **为什么这样写**：一句话里先松口气、再抛新线索：「thank God」是情绪，「Incidentally」却把两个名字说得像顺带一提；越是不经意，越显得这是从名单里顺手捞出的发现，而不是刻意安排的转折。
+ch57 the ritual eyes and rita sharma.md:21 **读者视角提示**：「also」说明名单上不止这两个名字；「no real eyes」只否定了眼球是真的，并没有否定名单本身的意义。
+ch57 the ritual eyes and rita sharma.md:39 **中文理解**：Kadam 换个话头，问她书柜后面那几百只银眼；他说其中三对提到了 Harry Bhavnani、Kailash Jalan 与 Lalit Natrajan；而这些男人现在都死了。
+ch57 the ritual eyes and rita sharma.md:42 **读者视角提示**：「hundreds」是收藏的规模，「three pairs」只是其中被点名的三对：这落差本身就在暗示，名字远不止三个。
+ch57 the ritual eyes and rita sharma.md:48 **为什么这样写**：她拧着毯子，说出的却是成套的仪式知识：功效、神明、步骤、客户，一样不缺，唯独不回答「为什么有几百只眼、为什么名单上是死人」；解释越完整，越像一层挡箭牌。
+ch58 shake the tree and dig.md:9 - **一句话概括**：离开 Tara Mishra 的医院病房二十分钟后，Shinde 在车里断言 Xavier 与 Brijesh Kunwar 百分百涉案，却拿不出证据；Kadam 抽着电子烟，用芒果谚语逗他，随后提出「摇树」：让 X
+ch58 shake the tree and dig.md:43 **为什么这样写**：先用一句怀疑压住，再让回答落到近乎格言的短句上；「buried」接住上一块的「digging」，「dig」又把全章的两个动作（摇树、挖掘）并成同一种耐心。结尾没有新线索，只有方法和信念。
+ch59 the dubai villa cleanup order.md:27 **为什么这样写**：五个名词短语连续铺开（西装、胡须、头发、香水、手表），像在给人物拍一张从整体到细节的定妆照；最后一个细节最贵，也最不经意地藏在袖口下。所有修饰都指向精心打理，没有一个词是松散的。
+ch59 the dubai villa cleanup order.md:41 **为什么这样写**：Haider 说消息前有三个动作（迟疑、吸气、脱口），把他「怕说又不得不说」的处境写在外面；Farooqui 的反应先落在脸和手上，然后才是一句旧账式的「Rita was always trouble」。
+ch59 the dubai villa cleanup order.md:42 **读者视角提示**：Haider 说的是 Tara Mishra，Farooqui 回的是 Rita：同一个消息引出两个名字，读者自然会问她们是不是同一个人。「I hear」说明消息是听来的；「I don’t know why I eve
+ch60 the hunter in the sanctuary.md:9 - **一句话概括**：11 月 30 日清晨 6:15，Karnala 鸟类保护区里，一名未点名的男子被两名猎人围猎：一人追赶，一人埋伏绊倒他；他被压制、大腿被钝刺扎入而动弹不得，眼睛被摘眼勺取出装进塑料袋，最后被氯化钾注射致死；凶手一句
+ch60 the hunter in the sanctuary.md:20 **为什么这样写**：「one such resident」用指代起笔，读者先看到的是一只看不见名字的鸟；「indignant squawk」把鸟的受惊写成抗议，仿佛是旁观者先替这场闯入发声。随后三个短句连续换主语（a man / Anot
+ch60 the hunter in the sanctuary.md:75 11 月 30 日清晨，Karnala 保护区里一名无名男子被两名猎人合围：大腿被钝刺扎中后动弹不得，双眼被摘眼勺取出装袋，最后被氯化钾注射处决；凶手与同伙用「又一个倒下了」「还有很多」为这场行刑收尾。
+ch61 dippy patel and the club lead.md:11 - **线索结构**：三条线并行：法医线（相同 MO 确认连环、信用卡确认身份、死亡时间 6 到 9 点）；现场线（五种以上脚印、村民摩托痕迹，证据过载）；人物线（Tara 与 Sarla 因住院被排除；Ketul 查照片 → Conste
+ch61 dippy patel and the club lead.md:41 **为什么这样写**：两条信息来源不同：Kadam 靠记忆和照片，Shinde 靠对场所的耳闻；一个给出地点，一个给地点加上性质（会员制、毒品传闻），读者立刻明白这里为什么值得查。「hot model」「posh」这些轻飘飘的词和命案放在一
+ch62 six victims and a seventh.md:9 - **一句话概括**：第六名死者 Dippy Patel 的照片上了情报墙；在家中的 Kadam 与 Ketul 一边斗嘴一边摊开六名死者的所有可能共同点，讨论该用 AI 检索还是靠老派判断，Kadam 最后低声说，第七个目标已经有人在挑
+ch62 six victims and a seventh.md:10 - **情感弧线位置**：接在第 61 章 Karnala 现场确认第六名死者之后，本章回到家中：从卸下力气的疲惫，经两人斗嘴的缓和，转为重新振作的办案状态，收在「第七个」带来的新寒意上。
+ch62 six victims and a seventh.md:11 - **线索结构**：六名死者名单（Rajesh Prasad、Kailash Jalan、Harry Bhavnani、Lalit Natrajan、Tanmoy Adhikari、Dippy Patel）→ 已知的共同联系（Rajurk
+ch62 six victims and a seventh.md:25 **中文理解**：Kadam 疲惫地苦笑，目光却被情报墙拉了过去：新照片是 Dippy Patel 的，他说「现在六个死者了」，语气消沉。
+ch62 six victims and a seventh.md:35 **读者视角提示**：这些只是「共同点」的候选，不是结论：Rajurkar、Tara Mishra、Farooqui、Malini Yadav、Xavier、Bhoir 都以「与某些死者有关」的身份出现，谁真有问题还不知道。名单越长，越显得
+ch62 six victims and a seventh.md:39 **中文理解**：水壶开始嘶响时，Kadam 最后看了一眼那面墙，轻声自语：六个死者了，而外面已经有人在挑选第七个。
+ch62 six victims and a seventh.md:41 **为什么这样写**：开头用水壶的嘶响把场景拉回厨房日常，结尾却从数死者滑到「第七个」；`almost to himself` 让这句话不像说给 Ketul 听，而像对自己、也对读者说出的预告。
+ch62 six victims and a seventh.md:42 **读者视角提示**：`picking out` 是「挑选」，像在挑目标而不是碰运气；`already` 强调下一案早在准备中。句子停在第七个上，没有安抚，也没有计划，悬念就悬在那里。
+ch62 six victims and a seventh.md:75 第六名死者 Dippy Patel 的照片挂上情报墙后，Kadam 与 Ketul 在家中把六名死者的共同点从熟人、医生、灵性顾问一路扩到发型师、酒店、律师和宗教场所，并就 AI 检索是否可靠争了几句；Kadam 最后看着墙低声说，外面已经
+ch63 coffee shack drug front.md:10 - **情感弧线位置**：接在第 62 章家中把六名死者名单上墙、让 Ketul 查交集之后，本章从室内推理转到街头查店：先是嫌咖啡贵、嫌服务员无礼的市井烦躁，接着是冷眼观察与味觉排疑，最后在电话里收紧成判断，并以「出发」收尾。
+ch63 coffee shack drug front.md:34 **为什么这样写**：这是排除法的高潮：先尝，再想，然后用三个「no」排成一列，把味觉上的可能性一一关掉。「turned both over in his mind」把嘴里的东西变成心里的判断；「telltale」尤其妙，它说的是「会泄露真
+ch63 coffee shack drug front.md:48 **为什么这样写**：「Spot on」先给前面的观察盖章，说明电话那头给的线索可靠。接着两个否定和一个肯定套在一起：不只是咖啡馆、不是为咖啡排队、而是为菜单外的东西。这样的句子比直接说「这里卖毒品」更有力，因为它保留了店面的正常外观。
+ch63 coffee shack drug front.md:49 **读者视角提示**：「overpriced」与开场对五百卢比的抱怨是同一个词根：同一个缺点，此刻成了判断的一部分。「kids」指店里那些十几二十岁的顾客，他们既是买主，也是最好的人流掩护。
+ch63 coffee shack drug front.md:62 **为什么这样写**：「Without a doubt」把话说满，紧接着的 But 又把它作废一半：确定的只是「有问题」，不确定的是「问题在哪」。两个名字用问句抛出，本章不解释、不给证据，是典型的悬念收束：问题本身比答案更重要。
+ch63 coffee shack drug front.md:63 **读者视角提示**：「involved」可以是供货、运输、分成，原文没有限定。不要把这两个名字当成已定的嫌犯，他们此刻只是两个可能性。
+ch64 shrishti and the buried abuse.md:9 - **一句话概括**：Sawant 报告 Jalan 照片中的四名女孩已确认，其中 Tina Chatterjee 已自杀、其父母远走圭亚那；Kadam 派 Ketul 去静修院问 Shrishti Gupta，Shrishti 说出 J
+ch64 shrishti and the buried abuse.md:11 - **线索结构**：四名女孩名单（Rajshri、Nyra、Shrishti、Tina）→ Tina 已死、父母失联（线索断）→ Shrishti 的证词（办公室、十四岁、其他受害者）→ Rajita 的知情与压事 → Ketul 的怒火
+ch64 shrishti and the buried abuse.md:13 - **叙事手法**：三个场景（警局、静修院小会客室、再回警局）几乎全靠对白推进；Shrishti 的长段自述用味道、门声等感官细节加压，Ketul 的爆发用动作和短句打断，末尾两个问号收束。
+ch64 shrishti and the buried abuse.md:18 **中文理解**：Sawant 报出四个名字：Rajshri Desai、Nyra D’Cruz、Shrishti Gupta、Tina Chatterjee；Rajshri 与 Nyra 正在国外读书，Shrishti 中学毕业后空了一年
+ch64 shrishti and the buried abuse.md:20 **为什么这样写**：四个人名先一口气列完，再逐个交代去处，像在念一份进度表；Rajshri 与 Nyra 各一句就带过，Shrishti 却连空档年、冥想团体、Lokhandwala 的静修院都交代了，四个人的分量在句子里已经不一样。`o
+ch64 shrishti and the buried abuse.md:32 **中文理解**：她声音低下去，说还记得他办公室的味道：须后水和香烟；还记得门「咔哒」关上的声音。她打了个寒颤，仿佛那声音就在房间里。她说自己当时十四岁，受害者不止她一个，他有自己的一套偏好。
+ch64 shrishti and the buried abuse.md:55 **为什么这样写**：两个问句并排，前一个问她为什么跳，后一个问是不是有人让她跳；`pressurize` 把自杀从个人选择改写成可能的外力。`I wonder …` 后面留着省略号，说明他自己也没有答案。
+ch64 shrishti and the buried abuse.md:56 **读者视角提示**：`pressurize her to jump` 是 Kadam 的假设，不是证据，本章没有给出答案；`died by suicide` 是已发生的事实陈述，与后面的两个问号要分开看。
+ch64 shrishti and the buried abuse.md:88 Jalan 照片中的四名女孩被确认后，Tina Chatterjee 已死、父母远走圭亚那，线索断在国门之外；Kadam 派同龄的 Ketul 去见 Shrishti Gupta，Shrishti 讲出十四岁时在 Jalan 隔音办公室里遭
+ch65 tara mishra in the comments.md:11 - **线索结构**：VPN 与暗网入口 → Patel 旗下模特的视频 → 匿名受害者留言（下药、被拍照、房东与警察的二次伤害）→ 截图认出 Tara Mishra → Sawant：Constellation 108、Adhikari 
+ch65 tara mishra in the comments.md:32 **中文理解**：当天早些时候，Shinde 给他看过 Dippy Patel 笔记本里的一个文件夹，全是 Patel 旗下模特出镜的不雅视频；他带着“这是私藏还是更大黑幕”的疑问潜入暗网，缩略图从几十张涨到几百张，越看越难受：没有美感，也
+ch65 tara mishra in the comments.md:34 **为什么这样写**：先用 Shinde 的文件夹给视频一个来源，再用“几十、几百”的短句加快堆积感，最后用 `no artistry, no veneer of consent` 把判断落定：问题不在露骨，而在于是否经过同意，这正是后面受
+ch65 tara mishra in the comments.md:62 **为什么这样写**：这一句把两个地点用化学成分绑在一起：不是“类似”，而是 `identical proportions`；`diluting chemicals` 说明掺入物是辅料而非主成分，专业比对的口吻让这条线索显得可靠。
+ch65 tara mishra in the comments.md:69 **为什么这样写**：前两句是归纳，第三句把两个死者并排，最后一句从陈述滑向不安的问句；`His voice dropped` 提示这不是玩笑，问句没有答案，正好停在第 65 章结尾。
+ch67 the pillow attack and tara confession.md:9 - **一句话概括**：医院枕头袭击未遂后，Kadam 从 Wagle 口中拼出经过，判断这不是挖眼案而是针对 Tara 的行刺、疑指 Yusuf Farooqui；Tara 在病床上交代 Yusuf 是孩子父亲、孩子死于短路意外、她此后在
+ch67 the pillow attack and tara confession.md:11 - **线索结构**：袭击没有化学残留、没有眼部伤，被 Kadam 与挖眼案切开；他推测 Yusuf 因 Haider 的接触而灭口；Tara 的自白补上亲子关系、孩子死因与迪拜两年；章末 Sarla 的抽动另起一条线。
+ch67 the pillow attack and tara confession.md:20 **为什么这样写**：这一段让在场者自己复述：输液架、扭打、膝撞、逃跑四个动作一个接一个，既交代袭击怎样发生，也交代警卫为什么拦不住人；短句和口语把慌乱留在叙述里。
+ch67 the pillow attack and tara confession.md:25 **中文理解**：Kadam 用三个否定把这次袭击与挖眼案切开：作案手法对不上，没有化学残留，也没有眼部创伤；他认为这不是仪式，而是一次买凶行刺，猜幕后是 Yusuf Farooqui；让 Haider 接触到他，似乎把事情搅动了起来；也许
+ch67 the pillow attack and tara confession.md:27 **为什么这样写**：这段推理同时做两件事：先划清与挖眼案的界限，再给出新的嫌疑人与新的动机（Haider 的接触）；「My guess?」又保留了不确定，读者清楚这只是判断。
+ch67 the pillow attack and tara confession.md:34 **为什么这样写**：一句话就把两件事钉在一起：Yusuf 是孩子的父亲，也正是拒绝承认孩子的人；温柔的身份与冷酷的回应并置，人物不再是一面。
+ch67 the pillow attack and tara confession.md:46 **中文理解**：Tara 说警察骚扰她，媒体把她写成怪物，她一度想结束生命；Yusuf 在新闻上看到她，打来电话，她崩溃着把一切告诉他；他寄来去迪拜的机票，她只按一周收拾行李，却待了两年。
+ch67 the pillow attack and tara confession.md:48 **为什么这样写**：这一段把外部压力与私人援手接在一起：先是被警察和媒体逼到绝境，再是 Yusuf 的机票；「只带一周行李，却待了两年」用两个数字暗示这段关系远比她原计划深。
+ch67 the pillow attack and tara confession.md:49 **读者视角提示**：留意时间顺序：孩子死后、媒体围剿、Yusuf 来电、迪拜两年；她说「两年」时并没有解释这两年是什么身份。
+ch67 the pillow attack and tara confession.md:60 **中文理解**：Kadam 身后，Sarla 的大脚趾抽动，右手手指也微微蠕动；但他沉浸在自己的思绪里，两个动作都没察觉；他消失在走廊尽头时，她的手又抽了一下，这次带着明确目的，像是在回应某种无声的召唤。
+ch67 the pillow attack and tara confession.md:93 Kadam 在医院拼出枕头袭击的经过，判断这是针对 Tara 的行刺而非挖眼案，疑指 Yusuf Farooqui；Tara 随即交代 Yusuf 是孩子父亲、孩子死于短路意外、她此后在迪拜待了两年；章末 Sarla 的手脚出现有目的的抽动
+ch68 sarla escapes the hospital.md:21 **读者视角提示**：注意纸条只有两个词：女儿的署名被省略，反而更重。
+ch69 the worli fort confrontation.md:21 **读者视角提示**：注意这里是两件不同的事：「一名病人险些被杀」与「另一名病人袭击护士后失踪」；本章后文提到搜捕 Sarla，但没有明说她就是那名失踪者。
+ch69 the worli fort confrontation.md:27 **为什么这样写**：作者不写电话内容，只写 Kadam 离开再回来，让读者和 Sawant 一起等待结果；「excitement and wariness」两个词把这次约会的两面（线索上门 / 可能是陷阱）一次点明。
+ch69 the worli fort confrontation.md:46 **中文理解**：Kadam 沉默几分钟后开口：在他看来 Xavier 极为可疑：Bhavnani 死了，同一天 Xavier 出现在他家的监控里；接着他的团队又发现 Coffee Shack 的毒品与 Tara 的存货含有相同比例的稀释剂
+ch69 the worli fort confrontation.md:49 **读者视角提示**：引语用省略号跳过了同一段中的一部分指控，只保留监控与化学配比两条；回原文补齐，才能看到 Kadam 完整的怀疑清单。
+ch70 kadam bluffs xavier into talking.md:39 **中文理解**：片刻后，两名警员把 Brijesh Kunwar 押到拘留所外的过道。他扭头四顾，像在辨认陌生的声音和气味。Kadam 让 Xavier 好好看了一眼，才示意警员把 Kunwar 带走。
+ch71 rane arrives and kunwar laughs.md:9 - **一句话概括**：Rane 到警局听取突袭 Kunwar 的汇报：毒品网络只做富人、幕后是 Farooqui，权贵来电施压，Shinde 又亮出 Suraj Yadav 的监控照片；Kadam 审讯 Kunwar，被他的大笑和「二十一
+ch71 rane arrives and kunwar laughs.md:12 - **人物弧线**：Rane 从关切到决断；Kadam 从自信审讯到承认 Kunwar 难啃；Kunwar 从沉默到最后狂笑，自述二十一岁被警察致盲；Sawant 从汇报者变成审讯搭档。
+ch71 rane arrives and kunwar laughs.md:18 **中文理解**：Rane 先夸 Sawant，与他握手，然后转向 Kadam：二十四小时内两次袭击，先是 Tara Mishra，现在是他，Sarla 又失踪了；话说到一半停住，改问 Ketul 在哪。
+ch71 rane arrives and kunwar laughs.md:20 **为什么这样写**：一句夸奖、一句转折、一串坏消息：先给 Sawant 一个短赞，再把注意力压回 Kadam。两次袭击用「first … now …」排成序列，Sarla 的失踪用省略号滑过，最后用问 Ketul 把没说出口的担心挪开。
+ch71 rane arrives and kunwar laughs.md:32 **中文理解**：Rane 说对方没明白「这个人」的关系有多深：突袭后不到一小时，他的手机就响个不停，连一位在任法官都亲自来电，突然关心起一个毒贩的健康。
+ch71 rane arrives and kunwar laughs.md:34 **为什么这样写**：不写威胁，只写来电。法官本该与毒贩保持距离，却在一小时内亲自过问，权力的分量由这个反常动作称出来。
+ch71 rane arrives and kunwar laughs.md:53 **中文理解**：他说：当年像你这样的警察把他弄瞎时，他才二十一岁。他让 Kadam「放马过来」：他从地狱走了一个来回，没有什么话或事还能吓到他。
+ch71 rane arrives and kunwar laughs.md:55 **为什么这样写**：先报年龄：二十一岁，既是受害的年纪，也是半生被毁的起点。「Do your worst」把审讯者归进「policemen like you」；「hell and back」则把恐惧的经验据为己有：你们能给的，我早经历过。
+ch71 rane arrives and kunwar laughs.md:94 Rane 在警局听完 Kunwar 案的汇报：毒品链只服务富人、真正幕后是 Farooqui，连在任法官都来电施压；Shinde 又拿出 Suraj Yadav 的监控照片。Kadam 审讯 Kunwar 却被一阵大笑顶回，对方说自己二十一
+ch72 the vet and the jab stick.md:27 **为什么这样写**：一句肖像，用了两个互相拉扯的词：「quietly」与「screaming」。破折号后的半句又替这种矛盾作解释：真正的昂贵不靠显眼，而靠不显眼。
+ch72 the vet and the jab stick.md:41 **为什么这样写**：三句全是动作和结果，没有一句安抚的台词。「didn’t answer」留下一个被省略的提问；药效被拆成「惊叫、松弛、瘫软」三个可见阶段，读者跟着狗的身体看药性发作。
+ch72 the vet and the jab stick.md:48 **为什么这样写**：一个「still」说明这一天并没有随着上一件事结束。写马只用了三个评价词，最后一句把「难搞」和「怎么应付」并排放在一起，语气像自我打气。
+ch73 dippy patel escort website.md:9 - **一句话概括**：审讯 Kunwar 与 Xavier 之后第三十六个小时，Kadam 在 Worli 宿舍收到 Sawant 从 Adhikari 名片盒里找到的 Dippy 名片；号码那头的女士冷落 Sawant，Kadam 转而
+ch73 dippy patel escort website.md:18 **中文理解**：Kadam 先反问现在还有谁用名片盒，眉毛一挑；随后靠进 Worli 警署宿舍那张旧沙发，屋里堆满杂物，飘着淡淡的茶香、旧书味和 Old Spice 须后水味。这是审讯 Kunwar 与 Xavier 之后的第三十六个小时
+ch73 dippy patel escort website.md:20 **为什么这样写**：开场不急着给案情，先把 Kadam 的身体状态摆出来：沙发是旧的，气味有三种，睡眠是缺的。三十六小时这个数字把上一轮审讯的余波带进来，而「laughter still rattling around in his he
+ch73 dippy patel escort website.md:55 **为什么这样写**：「dissolved」「bloomed」把网页切换写成化开与绽放，节奏先停一顿，再展开；三个分类用句号断开，一项一顿。最后落在「rates」和「眼熟的面孔」上，把漂亮的页面拉回买卖。
+ch73 dippy patel escort website.md:101 三十六小时后在 Worli 宿舍，Sawant 拿出从 Adhikari 名片盒里找到的 Dippy 名片；号码那头的女士冷落了他，Kadam 便借上层人脉 Jimmy 查到一个只对客户开放、按模特 / 空姐 / 女演员分类标价的陪侍网站；
+ch74 raid on dp representation.md:9 - **一句话概括**：Kadam 带一队警察突袭 Bandra–Kurla Complex 里 DP Representation 的办公室，对方质问有无搜查令，他拍出文件；从自称 Arun 的男子瞟向食品间的眼神入手，他发现第二台「冰箱
+ch74 raid on dp representation.md:11 - **线索结构**：DP Representation 的豪华办公室 → 四张桌与四名男子 → Arun 瞟向食品间 → 触感不同的「冰箱」 → 机械咔哒后的密室 → 两台笔记本与被掐断的视频通话 → Platinum Clients 数
+ch74 raid on dp representation.md:25 **中文理解**：Kadam 吼出「警察！都不许动」，办公室里的世界一下子静住：空调在低语，不知哪里还有打印机在响，可人都僵住了；大房间里四张摆得整整齐齐的桌子，铺着厚实的满铺地毯。
+ch74 raid on dp representation.md:28 **读者视角提示**：注意「stilled」之后还有两种声音：真正停下来的只有人。四张桌子也提前交代了房里的规模。
+ch74 raid on dp representation.md:34 **为什么这样写**：「We do」只有两个词，是省略式的强硬回答，短得像一记断句；随后换成公文口气的「reason to believe」，把个人威压转成程序语言。sauntered 与 fanned out 一慢一散，包围感就出来了。
+ch74 raid on dp representation.md:53 **中文理解**：他走进去：密室里有种安静的紧迫感，两名女子戴着耳机坐在笔记本前，盯着满是数字和信息流的屏幕；一看到他，她们僵住了。
+ch74 raid on dp representation.md:55 **为什么这样写**：「buzzed with quiet urgency」把无声的房间写成有嗡鸣：没人大喊，但人人都在忙。两个女人、耳机、数字与信息流，几笔就说明这里不是储物间，而是一个在运转的操作点；最后一句 froze 把镜头从屏幕拉
+ch74 raid on dp representation.md:56 **读者视角提示**：数字和 feeds 说明她们在盯实时信息。她们的僵住与前面办公室里四名男子的 wide-eyed 是同一种反应，只是这里更安静。
+ch74 raid on dp representation.md:63 **读者视角提示**：字段里有 annual spending：这不是普通通讯录，而是按消费能力分层的关系网。两个名字之后故意停顿，第三个名字才是重点。
+ch74 raid on dp representation.md:69 **为什么这样写**：章末没有总结，只交代两条并行的工作：查人、查与 Bhagalpur Blindings 有关的线索。一句「But right now」把重心从名单移向机场，最后一句又把那件事与凶手直接连起来，等于给读者一个下一步的方位
+ch75 the bhagalpur blindings testimony.md:9 - **一句话概括**：Kadam 午睡中被 Sawant 从 Patna 打来的视频通话吵醒，认识最早追踪 Bhagalpur 致盲案的记者 Deviprasad Thakur，听他讲 33 名未决犯被注酸、15 人靠每月 750 卢比养
+ch75 the bhagalpur blindings testimony.md:25 **中文理解**：Sawant 先开口，向 Kadam 介绍 Deviprasad Thakur，说他是最早挖出 Bhagalpur 致盲案的记者之一，跟了这案子几十年。老人微微点头，双手合十，行了个礼貌的 namaste。
+ch75 the bhagalpur blindings testimony.md:27 **为什么这样写**：Sawant 的介绍用「first reporters」和「for decades」两个说法把老人的资历一次说清，后面口述的历史因此有了可信的来源；老人一言不发，只以点头和合十回应，既显出礼数，也把话头留给自己接下来的
+ch75 the bhagalpur blindings testimony.md:34 **为什么这样写**：先说声音再说话：沙哑被解释成「香烟与愤世嫉俗」，几十年的疲惫就压进嗓子里。接着三个短句写局势（犯罪泛滥、治安崩溃、警察决定行动），最后一句「To send a message as it were」把执法者的动机翻出来
+ch75 the bhagalpur blindings testimony.md:39 **中文理解**：老人说，警方抓了 33 名未决犯，他们全是嫌疑人，一个都没被定罪；这些人被一个个拖进审讯室。他说到这里停住，然后才吐出：酸液，直接注进他们的眼睛。
+ch75 the bhagalpur blindings testimony.md:41 **为什么这样写**：数字与身份先摆出来：33 人、全是嫌疑人、无一被定罪，这三点让「执法」的说法站不住脚；「dragged」写动作的强迫性；「And then …」的停顿把最重的两个词推到后面，越短越冷。
+ch75 the bhagalpur blindings testimony.md:48 **为什么这样写**：Kunwar 的名字把几十年前的旧案与本书正在查的线接上；「quietly」与 Kadam 的「darkened」一轻一重。结尾用「price」把养老金说成定价，等于反问谁有资格给苦难标价。
+ch75 the bhagalpur blindings testimony.md:53 **中文理解**：老人慢慢吐气，几乎是疲惫地接着说：体制起初想把它压下去，直到事情上了国际媒体才不得不行动。十一名警官被定罪，有的终身监禁，有的刑期较短；但上诉拖了很多年，高等法院以程序瑕疵、证据不足、拖延等理由处理，「都是老一套」。最终多
+ch75 the bhagalpur blindings testimony.md:55 **为什么这样写**：这一段用一句话概括了几十年的司法拉锯：「dragged on」「the usual」把反复上诉写成疲惫的惯性；「they had to act」说明改变来自舆论压力而非自省；最后「overturned」把前面的定罪一笔
+ch75 the bhagalpur blindings testimony.md:62 **为什么这样写**：镜头从人移向桌子，再移回 Kadam：一堆旧纸是几十年的证据，而 Kadam 的反应是立刻分工；「renewed energy」与他前面的沉默形成对照，说明旧案给了他新的抓手。
+ch75 the bhagalpur blindings testimony.md:70 **读者视角提示**：医院物资这条线把章节从几十年前的旧案拉回现行的调查；注意 Shinde 的眼神先移开再回来，这个小动作与他的提议放在一起，读者自然会多想一层。
+ch75 the bhagalpur blindings testimony.md:74 **中文理解**：叙述接着说：Shinde 已经第二次提议一起出现场。Kadam 心里琢磨这人打的什么算盘：想在 Rane 面前挣表现？不管是什么，他都应付得来，懒得再猜。屏幕随后黑掉。
+ch76 sujata reveals organ harvesting.md:27 **为什么这样写**：「上心」本来像夸奖，和「年轻健康」放在一起才显出挑选的意味；「prime condition」落在最后，把前面的观察收成一个冷酷的标准。她先看两个人，说明她清楚这句话有多重。
+ch76 sujata reveals organ harvesting.md:56 **读者视角提示**：这是叙述层的推断，不是 Sujata 的证词。官方版本有三件道具：新医院、花环、新闻稿；最后两句话把它们逐一归零。
+ch77 stolen drugs and sarla unconscious.md:9 - **一句话概括**：Kadam 在赶往 Shedung 医院的的士上从噩梦惊醒；医院物资主管 Ranjit Singh 报告上月盘点发现吗啡、琥珀胆碱等危险药品持续失窃，院内管理委员会的名单里又有 Rajurkar；Kadam 当场下令
+ch77 stolen drugs and sarla unconscious.md:11 - **线索结构**：噩梦（Sarla 持刀、Tara 的声音）→ Shedung 医院危险药品失窃 → 管理委员会中的 Rajurkar → Kadam 数出的九条疑点 → 越来越长的嫌疑名单 → Sarla 在 Rajurkar 诊所昏
+ch77 stolen drugs and sarla unconscious.md:13 - **叙事手法**：场景集中（的士 → 医院办公室 → 食堂），以对白推进；九条疑点用「扳手指」数出来；章末用一通电话与掉落的咖啡杯收束，把调查线骤然转成私人危机。
+ch77 stolen drugs and sarla unconscious.md:20 **为什么这样写**：梦把两个女人叠在一起：持刀的是 Sarla，声音却属于 Tara。愤怒与憎恨先写在脸上，随后被声音拆穿，恐惧因此没有单一的来源；「She is holding a knife」重复了眼看得到的动作，后一句「She is
+ch77 stolen drugs and sarla unconscious.md:21 **读者视角提示**：注意持刀者与说话者的错位：看见的是 Sarla，听见的是 Tara。这句之后 Kadam 就惊醒，梦没有解释，读者只能把它当作他潜意识里两条线的纠缠。
+ch77 stolen drugs and sarla unconscious.md:27 **为什么这样写**：先写生理反应「racing heart」，再补「long day」与两件事，读者才知道疲累从何而来；「as the light faded」既是时间，也给整章压上一层暗色。梦与现实的接缝只用「dozed off」一句带
+ch77 stolen drugs and sarla unconscious.md:39 **中文理解**：Singh 说院内有一个由四名资深医生组成的管理委员会：Naresh Guleria、Alok Gangadhar、Neelam Bhartiya 和 Piyush Rajurkar。
+ch77 stolen drugs and sarla unconscious.md:41 **为什么这样写**：四个名字平平地并列，最后一个才是重点；名单越像例行公事，Rajurkar 的出现越显得刺眼。句子把信息一次给完，不解释他为何在此，悬念留给下一段。
+ch77 stolen drugs and sarla unconscious.md:42 **读者视角提示**：读这份名单要读到最后：前三个名字是背景，第四个名字才值得停一下。
+ch77 stolen drugs and sarla unconscious.md:53 **中文理解**：Kadam 肯定 Singh 报警做得对，说这些药落到坏人手里可能致命；他看了 Shinde 一眼，安排人查进出记录、库存账目和三个月内进过库房的每个人，并要求立刻封库：没有 Singh 的签字，任何东西不得进出。
+ch77 stolen drugs and sarla unconscious.md:55 **为什么这样写**：先安抚 Singh，再给出三件具体的事：查记录、封库、签字制。命令句短而明确，「fatal consequences」把失窃从库存问题抬到人命层面。
+ch77 stolen drugs and sarla unconscious.md:62 **为什么这样写**：「Too many coincidences」先给判断，再用编号把判断拆成可数的条目；「counted on his fingers」让抽象的串联有了动作。前四条从雇佣关系、职业、私下生活跨到手术工具，跨度越大，越不像
+ch77 stolen drugs and sarla unconscious.md:67 **中文理解**：Kadam 深吸一口气，看着自己的手：还有一根手指没掰开。他说「九条」，并且觉得这不是名单的尽头。
+ch77 stolen drugs and sarla unconscious.md:69 **为什么这样写**：数字与手势对不上：嘴上说九，手上却留着一条。这个动作比任何解释都直接地表明他知道还有第十条，只是还没说出口。
+ch77 stolen drugs and sarla unconscious.md:70 **读者视角提示**：「one finger still folded」是全章的暗扣：它不告诉你第十条是什么，只告诉你还有。
+ch77 stolen drugs and sarla unconscious.md:123 Shedung 医院的物资主管 Ranjit Singh 报告危险药品持续失窃，管理委员会名单里又出现 Rajurkar；Kadam 当场封库查账，数出九条疑点后，却在嫌疑名单越拉越长时接到 Sarla 在 Rajurkar 诊所昏迷送医的
+ch78 the note and the evil eye.md:34 **为什么这样写**：Sawant 用摇头和单刀直入的「Suicide」先定性，再补细节；「face down in her own puke」是刻意粗粝的写法，让死亡毫无体面可言。钥匙、药柜、吞药连成一条她独自完成的动作链，也解释了现场为
+ch78 the note and the evil eye.md:49 **读者视角提示**：注意她只说「him」，不点名，却在句中对 Ketul 认账。「that was me」是全段最重的三个词：不是辩解，而是认领。
+ch79 the blindfold and the prosecutor.md:9 - **一句话概括**：Kadam 在 Oval Maidan 等 Ketul 时，从法院门前的蒙眼正义女神像想到所有受害者都被弄瞎，认定这是「私刑正义」式的处决；Ketul 带回六名受害者的黑底与案卷登记簿上的线索，指向州检察官 Subb
+ch79 the blindfold and the prosecutor.md:20 **为什么这样写**：三个短句层层收紧：先给「节奏」，再比作「波浪」，最后落到身体反应。悲伤被写成一阵阵外来的冲击，而不是一条平直的线；短句的停顿也定下了全章克制的语调。
+ch79 the blindfold and the prosecutor.md:21 **读者视角提示**：注意「numb」与「hits you」的并置：麻木和剧痛属于同一场悲伤的两个阶段，不是两种人。
+ch79 the blindfold and the prosecutor.md:27 **为什么这样写**：这一段把雕像拆成三件道具：剑、天平、蒙眼布，再替它们说出含义。蒙眼布本是「不受干扰」的象征，他读出的却是「不被外貌和权势动摇」；同一件东西，两种解释在此重叠。
+ch79 the blindfold and the prosecutor.md:43 **为什么这样写**：这一段不写死状，写罪行；六个人一律用「X was …」的句式排下去，像宣读一份罪状。最后一项从黑帮、毒品跳到摘取器官，分量陡然加重，也说明这份名单为什么会和 Prasad 连在一起。
+ch79 the blindfold and the prosecutor.md:70 **为什么这样写**：结尾不写行动，只写静止：人坐着，手机在掌心；两个短句反复咀嚼「公诉检察官」这个身份，最后用一个问句收住。「uphold the law」与「outside it」正好相反，这个反差就是本章留下的钩子。
+ch79 the blindfold and the prosecutor.md:108 Kadam 在 Oval Maidan 由法院门前的蒙眼正义女神像悟出所有受害者都被弄瞎，认定凶案是「私刑正义」式的处决；Ketul 带回六名受害者的黑底与案卷登记簿线索，指向州检察官 Subbu Pillai；Kadam 让 Sawant
+ch80 the man on a mission.md:9 - **一句话概括**：Kadam 与 Ketul 在家等 Sawant 的电话；Kadam 刷 YouTube 撞见 Pillai 在 News5 论坛上的发言：他谈印度超过 4700 万件的待审案件与 324 年才能清完的积压，又讲 d
+ch80 the man on a mission.md:18 **中文理解**：Kadam 坐立不安地问 Sawant 有没有消息。他和 Ketul 一小时前才回到家，等待却越来越难熬。Ketul 看了一眼手机，说没有，并提醒他这已是五分钟里的第五次；她让他试着放松，一有消息 Sawant 就会打来。
+ch80 the man on a mission.md:20 **为什么这样写**：时间在这里有两把尺子：一小时是很短的等待，五分钟却问了五次，焦躁于是有了可数的证据。「fidgeting restlessly」先写身体，再由 Ketul 的「fifth time」当面点破，最后用「He’ll cal
+ch80 the man on a mission.md:21 **读者视角提示**：留意两个数字：一小时与五分钟五次。这一章的张力几乎全来自「等」：等电话、等信息。
+ch80 the man on a mission.md:27 **为什么这样写**：「Alone now」把场景收窄到一个人和一块屏幕。叹气、敲扶手、改主意，三个小动作写的是无事可做的漂移；「He opened YouTube」看似随意，紧接着却只用「And froze.」两个词掐断节奏。先写身体僵住
+ch80 the man on a mission.md:28 **读者视角提示**：「And froze.」是本章第一个转折，短到只有两个词。注意顺序：先僵住，后看见脸，惊讶与读者同步，而不是由叙述者解释。
+ch80 the man on a mission.md:39 **中文理解**：Pillai 语气平静，像在做临床陈述：印度是世界上待审案件最多的国家，超过 4700 万件；按目前速度，清完积压要 324 年以上。Kadam 听着，不情愿地佩服起来：这个人把论证搭得像一份卷宗，一层一层、一块一块，难怪
+ch80 the man on a mission.md:41 **为什么这样写**：两个数字先声夺人：4700 万件、324 年。Kadam 的反应用「grudgingly」修饰，说明佩服是被迫的、带着戒心的。「case file」把律师与卷宗绑在一起，既夸他的专业，也点出这个人的思维是证据与定罪式的
+ch80 the man on a mission.md:42 **读者视角提示**：记住这两个数字，它们是 Pillai 论证的地基。也留意「grudgingly」：Kadam 既佩服又抵触，两种态度同时成立。
+ch80 the man on a mission.md:105 Kadam 在家等消息时刷到 Pillai 的论坛发言：他谈 4700 万件积压案件、324 年的清案时长与 danda，并在《薄伽梵歌》之后说出「法律失效就由别人来执行正义」；Kadam 由此判断他是使命型人物，怀疑挫败感是否让他越界；S
+ch81 three hits and an accomplice.md:18 **中文理解**：Kadam 像笼中困兽一样在房间里来回踱步，绷得太紧，根本没法交谈；他第五次压低声音嘟囔「那人到底来没来？」，一边瞟着门口，盼着送 USB 的人出现。
+ch81 three hits and an accomplice.md:21 **读者视角提示**：「Aala ka to maanus?」是马拉地语，大意是「那人来了没有？」。读不懂也不影响理解：语气和第五次重复已经说明一切。
+ch81 three hits and an accomplice.md:34 **为什么这样写**：一句话同时完成三件事：交代数据来源（是她整理的）、回敬父亲的焦躁（stomping the dust）、点出第三份拷贝的归属。最后那个「Ulhas ji」不只是称呼，而是信息：她已经用名字加敬称的方式提到 Sawant
+ch81 three hits and an accomplice.md:35 **读者视角提示**：注意「Three copies」：现场只有三个人，她却主动把 Sawant 算进一份。这个细节比任何台词都更能说明她把他当自己人。
+ch81 three hits and an accomplice.md:41 **为什么这样写**：先给结论「Three hits」，再逐条报点，最后补一句「That last one we already had from CCTV」：同一个结论有了第二个来源，可信度立刻不同。三条命中排在一起，也等于替读者把「五五
+ch81 three hits and an accomplice.md:48 **为什么这样写**：这一段没有新线索，作用是把技术问题翻译成现实问题：不是「能不能证明」，而是「证明不全会怎样」。「Big name. Respected.」用两个短句代替长句，分量反而更重；「blow back」把调查写成有方向的风险：
+ch81 three hits and an accomplice.md:56 **读者视角提示**：破折号后是解释而不是转折。读到这里可以回头想：三处命中、三处空白，恰好符合「两个人分工」。
+ch81 three hits and an accomplice.md:60 **中文理解**：他说，这正好解释了位置数据为什么时有时无：他会出现在一起命案，又缺席另一起；他不必每次都到场。如果他是「脑子」，那另一个人就是「手」。他停下来看着两人：得找出那第二个人。
+ch81 three hits and an accomplice.md:62 **为什么这样写**：「brain」与「hand」把同伙假说压缩成一对身体隐喻：一个负责想，一个负责做。「He doesn’t have to be there every time」是对上一块「不可能」的反面验证：不是数据坏了，是假设错了
+ch82 two needles and a jabstick.md:38 **为什么这样写**：Shirodkar 的话把「一处伤口」升级成一套流程：先制服、再杀害。粗针去的是不需要精准的部位，说明它的用途不是取人性命，而是让人失去反抗。最后 Kadam 的「They, not he」只有三个词，却是全章的转折：
+ch83 the digital bloodhound finds malini.md:20 **为什么这样写**：这不是单一工具的展示，而是拼装：hybrid 与 harnessed together 点明多个引擎合在一处，blind spots 说明为什么要把它们套在一起，scraping layer she’d written
+ch83 the digital bloodhound finds malini.md:27 **为什么这样写**：这段把镜头从系统拉回到人。Not long ago 与 But 构成对照：前一句写她曾经的程度（barely known），后一句只用一个名字和一个动作（Nirmal had changed that）就把功劳交出去。
+ch83 the digital bloodhound finds malini.md:41 **为什么这样写**：发现是图像，落在 Kadam 这里变成关系网：几句话、三个人名，把 Malini 的过去（was involved with Bhavnani）、Bhoir 的身份（Bhavnani’s personal traine
+ch83 the digital bloodhound finds malini.md:42 **读者视角提示**：注意三个动词时态的推进：was involved、was trainer、is with。也注意 Kadam 用的是 definitely：这是他的决心，不是已经验证的结论；本章结束时，这条关系链仍是待查的线索。
+ch84 two round trips expose malini.md:9 - **一句话概括**：Shinde 找 CISF 老友 Gill 查 DigiYatra：Malini 只出示首尾登机牌，数据显示她飞了两趟往返，Jalan 被杀那天（周四）她其实在孟买；随后又查到 Haider 在 Dippy Pate
+ch84 two round trips expose malini.md:10 - **情感弧线位置**：本章是办案线的推进章：开头是老友相见的松弛，查到她「确实登机」时短暂泄气，听到「两趟往返」后转为兴奋，发现自己被耍时爆出怒气，结尾又立刻转向下一条查询。
+ch84 two round trips expose malini.md:11 - **线索结构**：Gill 的机场权限 → DigiYatra → Malini 自称在德里 → 首尾两张登机牌 → 「真的登机了吗」 → 数据：两趟往返 → 周四她在孟买 → Haider 飞往迪拜。
+ch84 two round trips expose malini.md:13 - **叙事手法**：全章由对话推进，场景只有 Gill 的办公室；两次「A few minutes later」做时间跳；转折靠数据而非动作场面，Shinde 的 sat bolt upright 与一句骂语标记情绪爆点。
+ch84 two round trips expose malini.md:18 **中文理解**：Shinde 来找 Tejveer Gill。Gill 挑着眉毛看他：这个高个子、面色红润的人是中央工业安全部队（CISF）的 commandant，也是 Shinde 的老朋友。接着补出这个部队的来头：CISF 成立于 
+ch84 two round trips expose malini.md:47 **为什么这样写**：这一块是全章的翻盘。她说的「周一去、周日回」并不假，假的是「完整」：两趟往返只交出首尾两张票。Shinde 的身体动作（sat bolt upright）和骂语先爆出来，解释随后才跟上，最后又用一个新问题把气头转成行动
+ch84 two round trips expose malini.md:86 Shinde 借 CISF 老友 Gill 的机场数据核查 Malini 的德里不在场证明：她只交出首尾两张登机牌，实际却是两趟往返，Jalan 遇害的周四她人在孟买；同一轮查询还显示 Haider 在 Dippy Patel 被杀前一天飞
+ch85 too clean at the vet clinic.md:9 - **一句话概括**：Kadam 与 Shinde 前往兽医诊所试探 Ursekar；路上 Kadam 承认自己曾闯入 Rajurkar 的诊所拍日记，而日记里的时间线显示 Rajurkar 在 Bhavnani 与 Jalan 遇害时分
+ch85 too clean at the vet clinic.md:11 - **线索结构**：Malini 的登机牌行骗 → Rajurkar 的两段不在场证明（英国医学会议 / Haridwar 兄长丧事）→ Ursekar 与两名死者的养狗往来（James / Sultan）→ 诊所里的药品与器械（麻痹药、
+ch85 too clean at the vet clinic.md:84 **读者视角提示**：「Personal」与「Not looking forward to it」是两个明确信号：这不是案情安排，而是 Kadam 自己的事。本章没有给出任何具体线索，不必提前猜。
+ch85 too clean at the vet clinic.md:120 Kadam 与 Shinde 去兽医诊所当面试探 Ursekar：Rajurkar 因两段不在场证明暂时被排除，Ursekar 对与两名死者的养狗往来毫不躲闪，并解释了伸缩注射棒与氯化钾等兽医手段；问不出破绽的 Kadam 反而觉得他「太干
+ch86 the jailhouse confrontation with bhau patil.md:25 **中文理解**：Kadam 清楚这里面的讽刺：Bhau Patil 是他大半个职业生涯都在设法扳倒的人，名义上却是他的 brother-in-law——Sarla 的 half-brother；Sarla 死后，除 Ketul 之外，Bh
+ch86 the jailhouse confrontation with bhau patil.md:34 **为什么这样写**：三个连续动词 coughed、spat、sent 把动作写得又短又脏，flying 与 right into 强调没有缓冲；紧接着的咒骂说明原因：他不能忍受 Kadam 提 Sarla。动作在前、语言在后，愤怒先落在身
+ch87 the whiteboard of suspects.md:9 - **一句话概括**：Kadam 从监狱探视回来后，与 Ketul 在白板上按遇害顺序列出六名死者，再列出一长串关系人，逐条用不在场证明筛除；写到 Sarla 时 Ketul 落泪，Kadam 看见了却没有点破，最后只剩 Deven Bh
+ch87 the whiteboard of suspects.md:11 - **线索结构**：六名受害者 → 十几名关系人（供毒、洗钱、诈术、医护、检察官、妻子等）→ 逐条不在场证明（Goa、FASTag、医院、迪拜、日记、冥想营、巴厘岛、班加罗尔、公社、医院）→ 四人无不在场证明 → Bhoir 的 Body
+ch87 the whiteboard of suspects.md:20 **为什么这样写**：Kadam 先承认有收获，却不急着倒出新线索，反而说案子「乱」。tangled 是线团的意象，clutter 是桌面的意象，两个词都指向「整理」而不是「获取」；所以接下来的工作不是继续找材料，而是把已有材料重新摆放。Y
+ch87 the whiteboard of suspects.md:45 **中文理解**：Kadam 问：筛到现在还剩谁？答案是完全没有不在场证明的人。Ketul 从白板前退开，报出四个名字：Deven Bhoir、Malini Yadav、Subbu Pillai、Vasant Ursekar。
+ch87 the whiteboard of suspects.md:48 **读者视角提示**：「没有不在场证明」只是「不能排除」，不等于有罪；反过来，被排除的人也可能只是暂时排除。这四个人是下一轮谈话对象，不是四个凶手。
+ch87 the whiteboard of suspects.md:52 **中文理解**：Kadam 在 Malini 的名字下划线，说她与四名受害者都有牵扯：用来引诱 Jalan 的那张一次性手机卡上留着她的名字；她与 Bhavnani 有过往来；有人看见她和 Adhikari 在夜店；她还为 Patel 工
+ch87 the whiteboard of suspects.md:54 **为什么这样写**：先写动作，再一口气数出四条牵连，每条都带一个不同场景：手机卡、旧关系、夜店、雇主。四项排在一起，读者的第一反应必然是她最可疑；four of the victims 这个数字把零散线索压出了分量。注意他没有说任何一条是
+ch87 the whiteboard of suspects.md:55 **读者视角提示**：tangled up 是 Kadam 的用词，带着「关系复杂」而不等于「有罪」的分寸。四条里只有 burner 那条接近物证，其余是往来、目击和工作关系；紧接着他马上会提到她的拍摄档期，读的时候别停在「她最可疑」上。
+ch87 the whiteboard of suspects.md:98 Kadam 从监狱探视回来后，与 Ketul 在白板上按遇害顺序列出六名死者，再列出一长串关系人，逐条用不在场证明筛除；写到 Sarla 时 Ketul 落泪，Kadam 看见了却没有点破，最后只剩 Deven Bhoir、Malini Y
+ch88 malini names pillai.md:9 - **一句话概括**：Malini Yadav 被带到警局：Kadam 先当众喝止警员的失态，审讯中又揭穿她把德里往返从两次瞒成一次、四张登机牌只交两张；Malini 反手抛出「Subbu Pillai 才是我真正的老板，我在模特公司为他
+ch88 malini names pillai.md:11 - **线索结构**：Malini 的四张登机牌 → Subbu Pillai 是她的「真正老板」→ Bhoir 佐证 Malini、指责 Xavier 推销毒品、又否认凶案 → Adhikari 的叔叔曾是警员（且不在被起诉的十一人里）→
+ch88 malini names pillai.md:13 - **叙事手法**：全章几乎无动作，由警局、审讯室、复盘三场对话组成；信息随对白层层翻出，读者与办案者同时听到爆料，最后以一句「hiding in plain sight」收束，把判断而非结论交给读者。
+ch88 malini names pillai.md:34 **中文理解**：面对「生活是打开的书」的反问，问话者追问：Kailash Jalan 死的那一周，她明明去了德里两次却说一次；交上去的登机牌只有两张，实际是四张。Malini 笑着承认他们终于查到了，还嫌他们太慢。
+ch88 malini names pillai.md:36 **为什么这样写**：这是本章第一个反转：前一刻她还在调情，下一刻硬证据就摆到桌上。两次对一次、四张对两张，全是可核对的数字，压力比任何形容词都大。Malini 不否认，反而用「Took you long enough」抢回主动：被揭穿的人
+ch88 malini names pillai.md:37 **读者视角提示**：四张登机牌此前没有向读者铺垫，所以这一问和 Malini 一样突然。她的笑不是认输，更像是在掂量：接下来要交出的东西，比谎言更重。
+ch88 malini names pillai.md:52 **为什么这样写**：Bhoir 的话同时做了两件事：替 Malini 的时间线作旁证，又把自己钉在「说不清」的位置。「backed up」与「flat-out denies」并排放着：一边是吻合，一边是否认，作者不替读者裁决哪一边更可信。
+ch89 the ritual ledger.md:27 **为什么这样写**：一句话交代时间与地点，把追捕的紧张换成日常的等待。Lonavala 是旧事，六周是跨度，餐桌和电脑是现在；作者用「小餐桌」把两个警察放回生活尺度，再让 AI 的「交叉关联」点出他们正在做的事。
+ch89 the ritual ledger.md:43 **为什么这样写**：同一段里两种推理并置：Kadam 把「到处出现」当成嫌疑的累积，Ketul 把它拆成「接触」与「涉案」两件事。He must have had a hearty laugh 是 Kadam 的自我责备，不是证据；Ket
+ch89 the ritual ledger.md:52 **中文理解**：Kadam 把照片墙重新解释成账本与仪式地图：每只眼睛代表 Tara 自认为做过能量疗愈的人；如果其中三个名字已经死了，那其余的人可能是目标；Kadam 又补一句，也可能是受益者，取决于他们在仪式哪一边。
+ch90 childhood photo and chandak chemicals.md:9 - **一句话概括**：AI 代理标出 Deven Bhoir 账号上一张旧照：童年的 Bhoir 与 Malini 站在两名穿同样工装的男人之间；Kadam 用放大镜从模糊的厂门名牌读出「Chandak」，想起 Chandak Chemi
+ch90 childhood photo and chandak chemicals.md:11 - **线索结构**：Instagram 旧照（Bhoir 账号）→ 小男孩与小女孩（Bhoir 与 Malini）→ 两名穿相同工装的男人（可能是父亲、同事）→ 锈蚀厂门与模糊名牌 → Kadam 拼出 Chandak → Chandak
+ch90 childhood photo and chandak chemicals.md:18 **中文理解**：AI 代理标出一条 Instagram 帖子：Deven Bhoir 账号上的一张旧照。Ketul 点开它，颗粒粗糙的图像慢慢加载，显出一张抓拍：一个小男孩和一个小女孩站在两名穿蓝色工装的男人中间。
+ch90 childhood photo and chandak chemicals.md:20 **为什么这样写**：线索不是人翻出来的，是程序标出来的：这一章由机器起头。grainy 与 loaded slowly 让照片显得旧、难辨，正好对应「多年前的旧事」；candid shot 说明它不是摆拍，而是无意间留下的现场记录。两名男
+ch90 childhood photo and chandak chemicals.md:21 **读者视角提示**：注意照片来自 Bhoir 的账号：它为什么会被 AI 标出、又为什么此刻才出现，原文都还没有交代。先记住画面里的要素：小男孩、小女孩、两名穿同样工装的男人；后面的辨认都从它们出发。
+ch90 childhood photo and chandak chemicals.md:78 AI 代理标出 Deven Bhoir 账号上一张旧照：年幼的 Bhoir 与 Malini 站在两名穿同样工装的男人之间；Kadam 从模糊的厂门名牌读出「Chandak」，想起 Chandak Chemicals 的工业惨剧与脱身的厂主
+ch91 the chandak chemicals cover up.md:11 - **线索结构**：厚文件夹（全部报告）→ 创始人三代的企业史 → 第四代女婿 Kapoor → 2004 年转向甲醛树脂 → 无防护与解雇威胁 → 眼部症状与 Kapoor 的推诿 → 二十死、六失明 → 官方死因「原有健康问题」→ 逃
+ch91 the chandak chemicals cover up.md:33 **为什么这样写**：先用三代创始人的体面做对照，再让女婿出场：Kapoor 不是血亲继承者，家族传统管不住他。Kadam 的 page-three 与 fashion weeks 把他描成浮华之人，紧接着的 2004 年转向却说明浮华背后
+ch91 the chandak chemicals cover up.md:49 **中文理解**：事情没有到此为止：二十名工人死亡，六人永久失明。即便如此，管理层还想把事情压下去，官方死因写的是「原有健康问题」。Kadam 说这是典型的掩盖：要么验尸官被收买，要么 Kapoor 有足够的政治关系让真相消失。
+ch91 the chandak chemicals cover up.md:51 **为什么这样写**：死亡数字之后立刻摆出官方死因，让「掩盖」与「伤亡」并排：数字越具体，那句「原有健康问题」就越荒唐。Kadam 给的不是结论，而是两条可能路径，责任因此从一个人扩展到一套系统。
+ch91 the chandak chemicals cover up.md:52 **读者视角提示**：注意官方死因与前面「眼睛灼烧」的症状互相矛盾，这一矛盾是两块引语共同建立的。「原有健康问题」是官方说法，不是叙述者的判断；Kadam 的两种猜测也仍然只是猜测。
+ch91 the chandak chemicals cover up.md:62 **为什么这样写**：追责的路在这里被两样东西同时切断：地理（偏远小岛）与法律（没有引渡条约）。三个短句 No charges, no accountability. Nothing. 一节比一节空，最后用 Nothing 收住。Kadam
+ch92 footprints and the trip to kharpuda.md:10 - **情感弧线位置**：紧接 Chandak Chemicals 惨剧的汇报之后。开场是茶桌上的疲惫玩笑与「见了二十个鬼」的阴沉，随后转为对着脚印线索的专注推演，末尾以「两个半小时车程」的行动决定收束，压力从旧事回忆移向即将到来的当面追查
+ch92 footprints and the trip to kharpuda.md:20 **中文理解**：Shinde 走进 Kadam 的公寓，打趣他「像见了鬼」；此时距 Ketul 汇报完 Chandak Chemicals 惨剧才几分钟。Kadam 阴沉地回答：确实见了鬼，准确说，二十个。
+ch92 footprints and the trip to kharpuda.md:65 **中文理解**：Ketul 头也不抬地应下，顺带说自己刚才一直在找 Bholaram Shetkar。Kadam 猛地转身追问：找到了吗？还活着吗？Ketul 点头：活得很好，就住在 Kharpuda 旧 Chandak Chemical
+ch92 footprints and the trip to kharpuda.md:67 **为什么这样写**：一边接任务，一边已经完成了另一件事：Ketul 的效率被写成不经意的顺带一提，反而更有分量。Kadam 的 turned sharply 与连问两句，把「活着」这件事的分量抬起来；两个半小时的车程是具体数字，直接把下一
+ch93 the witness who stayed behind.md:10 - **情感弧线位置**：接在「找到 Shetkar 住处」之后，是旧案重访段：面对衰朽证人的同情与戒备并起，工厂废墟把旧事压成具体景物，名单与照片又把三条人物线收拢；结尾从迟疑转为收网式的决断。全章没有正面冲突，压力来自「越来越清楚」而不
+ch93 the witness who stayed behind.md:13 - **叙事手法**：全程以走访与对话推进；工厂废墟和手写名单是两处「物证式」描写；马拉地语短句夹在英语对话里；二十个名字整列排出，让读者与 Kadam 一起逐个读；结尾用未说完的「But first …」收住。
+ch93 the witness who stayed behind.md:18 **中文理解**：Shetkar 一开口就是讥刺：二十二年后才来问话，他在这里烂了二十年，警方忽然又离不开他了。说完他干笑，笑声很快变成一阵剧烈的咳嗽。
+ch93 the witness who stayed behind.md:20 **为什么这样写**：两个时间数字先砸下来（twenty-two years 与 two decades），警方的迟到和老人的损耗被并排放着。马拉地语一句夹在英语里，作者紧接着用 thick with sarcasm 交代语气，读者不必懂马
+ch93 the witness who stayed behind.md:21 **读者视角提示**：注意两个时间说法的差别：一个是惨案至今的二十二年，一个是他在此耗掉的二十年。咳嗽也不是闲笔，结尾他会在家中腿软倒下。
+ch93 the witness who stayed behind.md:50 **中文理解**：Kadam 读到最后一个名字时，Shinde 凑上来。沉默一拍后，他说：第 3、6、9 个名字，会不会是 Deven Bhoir、Malini Yadav、Subbu Pillai 的父亲？
+ch93 the witness who stayed behind.md:52 **为什么这样写**：名单本是死者的纪念，Shinde 却把它读成一张父辈索引：数字对上姓氏，三条原本分开的线被同一面墙收在一起。用问句而不是断言，既保留调查的谨慎，也把数名字的活儿交给读者。
+ch93 the witness who stayed behind.md:53 **读者视角提示**：回头数那二十个名字：第 3 个姓 Bhoir，第 6 个姓 Yadav，第 9 个姓 Pillai，与三个孩子的姓氏一一对应。这是本章最实的一处联系，但仍只是姓氏与序号的吻合。
+ch94 the prosecutor across the table.md:9 - **一句话概括**：Rane 在自己办公室安排 Kadam 与公共检察官 Subbu Pillai 的非正式会面；Kadam 当面宣布 Pillai 是头号嫌疑人并列出六条依据；Pillai 逐条反驳、拒绝测谎，最后以整个政府的仕途相威
+ch94 the prosecutor across the table.md:11 - **线索结构**：六条怀疑依据（父亲受害、私仇名声、查法律史、通话定位、CCTV、与 Bhoir 和 Malini 交友）→ Pillai 的三条反驳（复仇对象、本职工作、定位的替代解释）→ 测谎被拒 → 政治威胁收尾。
+ch94 the prosecutor across the table.md:18 **中文理解**：Rane 告诉 Kadam，自己花了一小时才说服内政部长放行对 Subbu Pillai 的问讯，接着反问：你确定知道自己在做什么吗？原文补了一句，他平时鼻音很重的声音此刻发尖，每当他心神不宁就会这样。
+ch94 the prosecutor across the table.md:20 **为什么这样写**：先交代批准来之不易，再反问，两件事挤在同一段里，压力立刻显形。把嗓音变化写成 always did，说明这不是偶发情绪，而是 Rane 一遇风险就紧张的老毛病；Subbu Pillai 的名字在第一段就出现，读者马上知
+ch94 the prosecutor across the table.md:21 **读者视角提示**：记住「一小时」与「内政部长」这两个信息：前者说明这次问讯的成本，后者说明能压住 Kadam 的上级不止 Rane 一个。原文在这一块没有说问讯的结果，也没说 Kadam 准备了多少证据。
+ch94 the prosecutor across the table.md:27 **为什么这样写**：三个身份一层层加上去，从职业到舆论再到政治前途，把「难碰」说透。clearing his throat 与 defensive 表明 Rane 知道这话会让 Kadam 恼火，却仍然要说，说明他担心的是后果而不是判断。
+ch94 the prosecutor across the table.md:34 **为什么这样写**：他先声夺人，把被叫来问话演成一次社交拜访；「两次见面」一句话带出他与 Kadam 已经打过交道，也说明他对案件并不陌生。笑声与 swagger 写得越满，后面翻脸的反差越大。
+ch94 the prosecutor across the table.md:50 **为什么这样写**：六条并列，从动机排到物证再排到人际，越往后越具体；最后落在两个 persons of interest 上，说明怀疑链不是凭空的。ticked them off 的动作让这段话像清单而不是发泄，Kadam 的克制也在这
+ch94 the prosecutor across the table.md:62 **中文理解**：笑容像断头台的刀一样落下。他瞪着 Kadam，目光又尖又烫：你想凭这些胡话起诉我？一堆间接线索像阴谋论一样被系在一起？哪怕一个勉强合格的律师，几分钟就能把此案烧成灰。
+ch94 the prosecutor across the table.md:64 **为什么这样写**：guillotine 把「笑停了」写成一次处决，语气从玩笑直接进入杀意；两个反问把 Kadam 的材料贬成「线」和「理论」，再用「几分钟」强调专业上的轻蔑。
+ch94 the prosecutor across the table.md:73 **为什么这样写**：用掰手指的动作组织反驳，一条一条像在庭审；第一条他不否认动机，只换目标；第二条他不否认行为，只换解释。两句都以 Yes 开头，先认下事实再转，听起来比全盘否认更有力。
+ch94 the prosecutor across the table.md:96 **为什么这样写**：威胁从「你」扩到部门与整个政府，个人对抗升级成体制风险；最后用网球习语收束，表面把主动权交出去，实际是最后通牒。cold、tight、calculated 三个词把笑与之前的 theatrical laughter 分
+ch94 the prosecutor across the table.md:131 Subbu Pillai 在 Rane 办公室被 Kadam 当面指认为头号嫌疑人，六条依据换来他逐条反驳与拒绝测谎，最后他用一场政治威胁收走主动，留下一句「球在你们那边」。
+ch95 two phones cover six murders.md:40 **中文理解**：Shinde 先只丢下两个字：His mother。Kadam 一愣：他母亲？她三年前就死了，他记得对方提过母亲死于脑膜炎。Shinde 解释，他因为觉得名字眼熟才去查：网上有她祈祷会的照片和媒体报道，人确实不在了；可她的
+ch95 two phones cover six murders.md:42 **为什么这样写**：反转被拆成三段：先抛名字，再让 Kadam 用「三年前就死了」把它否掉，最后由 Shinde 用 Still working 把否定变成线索。meningitis 与三年前这两个细节都由 Kadam 的记忆说出，而不是
+ch95 two phones cover six murders.md:53 **为什么这样写**：六个地点被分成两组、由两个人接力说完：Shinde 报亡母号码的三处，Kadam 补官方手机的三处，最后由 Shinde 命名 Split pattern。对白本身就在演示这个模式——单独一部只到一半，合起来才完整。地
+ch96 the map into the jungle.md:11 - **线索结构**：Rane 主张立刻抓人 → Kadam 判断 Pillai 会反咬，改为先突破外围 → 受害者名单（三个父亲的名字）→ 悼念会合影（同框关系）→ Ultraboost 鞋印（Dippy Patel 现场）→ 施压与交易
+ch96 the map into the jungle.md:13 - **叙事手法**：前半段是 Rane 与 Kadam 的双人对白，后半段几乎全是审讯戏：三张纸（名单、照片、脚印）像三记递进的拍子，Kadam 的轻松口吻与 Bhoir 的身体反应形成反差。结尾用 Malini 的比喻和 Kadam 的
+ch96 the map into the jungle.md:29 **为什么这样写**：He’ll stall, manipulate, twist 三个动词连成一串，先把对手的手段列清，再用 But 转成自己的计划：不是放过他，而是「让他以为安全」。soft targets 一词预告了下一场戏，也说明 
+ch96 the map into the jungle.md:42 **中文理解**：他把第一页推过桌面：Chandak Chemicals 受害者名单的打印件，三个名字被红笔划线——Ganesh Babu Bhoir、Sitaram Yadav、Gopal Swamy Pillai。Malini 看着名单
+ch96 the map into the jungle.md:44 **为什么这样写**：不提问，先亮名单：一张纸完成第一击。红笔划线把「死者」变成「被标注的证据」；三个姓氏分别对上在场的 Bhoir、Yadav 与不在场的 Pillai。Malini 的 So? 是硬撑：她只能承认名字，不能承认别的。紧接
+ch96 the map into the jungle.md:53 **中文理解**：第二张纸是照片：二十周年悼念会上的同一张，Shetkar 与 Malini 在一起，Deven 和 Pillai 在旁。也许是被悲伤连在一起，也许是别的什么。Malini 面无表情，Bhoir 却在座位上动了动，局促看得见
+ch96 the map into the jungle.md:55 **为什么这样写**：从名单（名字）到照片（关系），再到鞋（物证），三张纸层层收紧：先给身份，再给同框，最后把问题落到一个人身上。United by grief, maybe. Or something else. 用一句不确定，把读者拉进
+ch96 the map into the jungle.md:68 **为什么这样写**：上一块只是问鞋，这一块鞋变成了物证：print 与 sole 两个词把玩笑变成指控。问句之后单独一段 Silence.，留白本身就是压力。两人的反应被故意分成两种：Bhoir 是身体失控，Malini 是闭眼认命；一个
+ch96 the map into the jungle.md:99 **为什么这样写**：waited、marched、filed、wrote 四个动作都是合法手段，结果被 Nothing happened 一句抹平。statistics 与 Ghosts 是递进的两个比喻：先被数字化，再被抹去。最后一句把
+ch96 the map into the jungle.md:112 **为什么这样写**：两个比喻把「法律」与「公正」拆开：地图只是工具，目的地才重要；jungle 则暗示脱离法律的处置方式。对 Kadam 而言，真正致命的不是指控，而是这句话勾出了另一段记忆。Could it be … 用省略号把答案吞掉
+ch97 the book and the brass token.md:9 - **一句话概括**：Kadam 再次潜入那栋安静整洁的房子，在书架上抽出旧书《The Glass Eye》：书里被划了两次线的那句「The law is a map; justice is the destination.」正是 Mal
+ch97 the book and the brass token.md:11 - **线索结构**：门锁轻响 → 书架 → 旧书《The Glass Eye》 → 划了两次线的两句格言 → Malini 逐字引用过「The law is a map…」 → 相邻书架的相框 → 父子合影 → 两个交扣 C 的厂标 → 
+ch97 the book and the brass token.md:22 **为什么这样写**：一句话把抽象的道理压成两个名词：地图与目的地。紧接着的 word for word 才是这一块的重心：它把这本书和 Malini 说过的话连成同一条线。chilled 与 didn’t surprise him 并置，
+ch97 the book and the brass token.md:23 **读者视角提示**：让他发冷的不是新证据，而是一本旧书里的旧句子；Not anymore 三个词交代了他的怀疑已经走了多远。读到这里，这一块只是把最后一枚钉子敲进去，真正的问题还在后面：这本书为什么会在他手里。
+ch98 sawant unmasked and injected.md:24 **为什么这样写**：开篇先写内心的受击，而不是事件本身。quiet, inevitable, devastating 三个词一个比一个重，把真相写成躲不开也回不去的东西；随后只用单独一行的 Sawant，让名字自己砸下来。后半段列出 re
+ch98 sawant unmasked and injected.md:40 **为什么这样写**：先给动作 opened it 和反应 recoiled，再解释为什么，读者先感到不对，才看到原因。not flattering, not framed 两个否定逐一排除「纪念照」的可能，moments after de
+ch98 sawant unmasked and injected.md:67 **为什么这样写**：信息先交给鼻子，再交给判断。Old Spice. Fresh. Recent. 三个短句像在给自己下结论；blood ran cold 是身体反应，之后才是一连串推理：熟悉、多次坐在对面、不是 trace 而是 fre
+ch99 six blinded and a brass disc.md:9 - **一句话概括**：Kadam 敷着冰袋在审讯室听 Sawant 讥笑「我还真打中你了」；他从 Sawant 橱柜里的名单发现二十六张照片＝二十名死者＋六名失明者，又凭照片与铜牌认出 Sawant 的父亲，随后还原其法医毒理学背景、被故
+ch99 six blinded and a brass disc.md:11 - **线索结构**：二十六张照片＝二十死者＋六失明者 → 父亲照片与铜牌 269（员工名册序号）→ 浦那国家法医实验室／毒理学 → 第一名受害者 Rajesh Prasad → 故意不查 CCTNS 以改写「系列第一名」→ 摘眼勺上的指纹
+ch99 six blinded and a brass disc.md:29 **中文理解**：Sawant 困惑地看着他，Kadam 把从 Sawant 橱柜里取出的那张大纸摊在桌上：「Chandak 惨案死了二十人，可你这里有二十六张照片和名字。我先是奇怪，后来明白了：你把六名和二十名死者一起失去视力的失明者也算
+ch99 six blinded and a brass disc.md:31 **为什么这样写**：破口不是某件凶器，而是「数目不对」：二十与二十六的差额被 Kadam 当场解开，等于宣布他读懂了 Sawant 的分类法。Quite rightly so 带着一点承认对方道理的意味，说明 Kadam 不把六名失明者排
+ch99 six blinded and a brass disc.md:58 **为什么这样写**：这一块把「专业」拆成三条可核查的线：训练解释药物，第一名受害者解释后来的作案模式，跳过数据库解释「系列开端」为何被人为挪动。Sadly for you 是 Kadam 少见的得意，也说明破案靠的是他坚持查库，而不是对手
+ch99 six blinded and a brass disc.md:59 **读者视角提示**：注意两个「第一」：Prasad 是真正的第一名，Jalan 却被 Sawant 希望算作第一名。序列被改写，是这一块的核心。
+ch99 six blinded and a brass disc.md:81 **为什么这样写**：前半把作案条件（医院取药、摘眼勺）与现场特征（sanitized）并排，最后一句 That professional was you 把「专业」从褒义翻成指控。Sawant 不否认，只慢慢鼓掌；slow 让掌声变成挑衅
+ch99 six blinded and a brass disc.md:123 Kadam 从「二十六张照片」里拆出二十名死者加六名失明者，再顺着父亲的照片、铜牌 269、毒理学训练与被跳过的 CCTNS 查询还原 Sawant 的作案链；Sawant 在「失明」一句上破防，Kadam 则补完他的动机与手法，最后以 T
+
+=== ⑥场景方位：36 行 ===
+00_概述.md:64 在法院门口，Kadam 抬头看见蒙眼的正义女神像，忽然明白凶手为什么取走眼睛：
+ch04 the briefing and the scars.md:18 **中文理解**：Kadam 次日踏进局长办公室，心里嘀咕「这屋子比我家还大」；他觉得这里不像办公室，更像私人王国；房间一端的巨大办公桌像法官席，前面整齐排着一排排椅子。
+ch06 the penthouse and the missing phone.md:18 **中文理解**：公寓占据三十层玻璃混凝土塔楼的顶部两层，俯瞰一片安静、绿树成行的街区，像喧嚣都市里的一块绿洲。它散发着低调的奢华：门口的泊车员、楼栋之间修剪整齐的花园、会所泳池里住户隐约的嬉笑声。
+ch08 the widow and the locked laptop.md:35 **读者视角提示**：注意「the day he died」：这不是普通的约会传闻，而是死亡当天清晨的具体安排。它把 Jalan 当天的行程具体化，也让 Malini 成为必须找到的人。
+ch100 the law is a map.md:46 **中文理解**：Kadam 转头望向窗外：城市在眼前铺开，喧闹、混乱、半睡半醒。他轻声说，不是一场悲剧，而是成千上万场，每天都在发生。这座城市满是没得到正义、也从没得到回应的祈祷，Sawant 只是决定开始回应它们。
+ch11 tejal accuses dippy patel.md:13 - **叙事手法**：几乎全是对白。作者用两通电话把场景夹住（开场吹捧 / 收束警报），中间靠 Tejal 的自述推进；短句重复（「I said yes.」「God, I said yes.」）让悔意变成回声；身体动作代替情绪形容词；最后一
+ch11 tejal accuses dippy patel.md:49 **读者视角提示**：他没有让她改主意，只把风险讲明。她怎么选，本章不给答案；这也是作者收束的方式：把决定留在门口。
+ch13 the spectacles case clue.md:10 - **情感弧线位置**：第 13 章，一场客厅问话加门口复盘。Anjali 从冷淡、防备，到说出「I felt sad at my lack of sadness」时露出裂缝，随后又恢复得过于顺滑；Kadam 一路观察（nervous b
+ch18 the woman called malini.md:13 - **叙事手法**：第三人称视角几乎贴着 Adhikari 的感官（酒的热、头的飘、欲望的胀）；场景由外到内层层推进（机库外观 → 门口 → 舞池 → 吧台）；结尾用一句自我介绍戛然而止。
+ch21 the pacemaker and the calling card.md:21 **读者视角提示**：留意「Usually」与「anything but」这组对照：越是强调此地平日安宁，越显得案发当天异常。作者也没有一上来把死亡的压迫感写满，而是让你先经过风景，再接近现场。
+ch24 fake name real suspect.md:11 - **线索结构**：Bhavnani 大楼监控（每晚新女孩、每早 Bhoir、案发日 5.30 独自穿运动服出门）→ 门口另一名男子登记为 Ronnie Coleman（Kadam 判为假名）→ NCRB 的 AFRS 人脸比对 → Ba
+ch24 fake name real suspect.md:48 **为什么这样写**：这条消息一次给出两样东西：身份与关系网。毒贩的背景让 Xavier 不再只是 Bhavnani 门口的陌生人，而可能牵出另一条犯罪链；名字刚落地，最重的半句就跟着砸下来，读者来不及喘。
+ch35 the stolen enucleation spoon.md:20 **为什么这样写**：三个句子由远及近：先落在铁轨与刹车上，再是车厢门口的人堆，最后才把镜头交给 Ketul。「Impatient」与「pushed and shoved」把整站人的急躁写满，她却出现在「one of the last」里，
+ch45 the prosecutor among five faces.md:32 **中文理解**：Kadam 翻看照片打印件，前四张面孔都不认识，便吩咐查明这几人的身份，并查他们在其他凶案发生当天的行踪；看到最后一张时他僵住了：照片上的人胡子刮得干干净净，卷发，圆脸。他几天前刚见过此人，就是那位名声很大的高层检察官。最
+ch46 school photos and festering rot.md:9 - **一句话概括**：Kadam 从打印件上发现 Pillai 案发当天就在现场附近，又应 Sawant 之召到网络犯罪科查看 Jalan 笔记本里被破解的加密照片；照片中 Jalan 与 K.J. 学校的未成年女生过分亲密，Shinde
+ch46 school photos and festering rot.md:18 **中文理解**：Kadam 盯着那张打印件，脑子飞快转动。Pillai 在一桩谋杀案发生当天出现在案发现场附近。他的直觉告诉他，这么曲折的案子里容不下巧合。
+ch46 school photos and festering rot.md:92 Kadam 从打印件上发现 Pillai 案发当天就在现场附近，又在网络犯罪科看到 Jalan 笔记本里与未成年女生过分亲密的照片；面对 Shinde「法律上无可诉」的谨慎结论，他认定这是溃烂的腐败，决意一挖到底。
+ch57 the ritual eyes and rita sharma.md:12 - **人物弧线**：Tara 从没化妆、缩进枕头的虚弱，到被指为凶手时「usual spark」的回光，再到 NDPS 压力下「the fight going out of her」，最后在「Ms Rita Sharma」面前眼露恐慌、瘫
+ch57 the ritual eyes and rita sharma.md:60 **中文理解**：Kadam 带着众人往外走，却在门口回头，问她与 Yusuf Farooqui、Lalit Natrajan 是什么关系，并称她为「Ms Rita Sharma」。
+ch57 the ritual eyes and rita sharma.md:102 Tara Mishra 脱离危险后，Kadam 带人进病房问话：Sawant 报称银眼没有一只是真的、名单上还有 Jalan 与 Natrajan；Kadam 点破 Bhavnani 把她介绍给供毒者 Xavier，又逼她解释银眼背后的 V
+ch58 shake the tree and dig.md:75 Tara Mishra 的病房之后，故事退回到一辆车里：Shinde 凭直觉咬定 Xavier 与 Brijesh Kunwar，Kadam 一边抽电子烟一边用芒果谚语和「摇树」计划回应；Bhagalpur 警察这条线暂无硬连接，两人带着「
+ch61 dippy patel and the club lead.md:39 **中文理解**：Kadam 想起来了：最近在一场 Page Three 活动上见过 Patel 的照片，他和一个模特在夜店门口；他让 Ketul 去找那张照片，地点是 Juhu 的 Constellation 108。Shinde 说这地
+ch69 the worli fort confrontation.md:11 - **线索结构**：Kadam 当面把几条旧线索排成一条链：Bhavnani 死亡当天 Xavier 出现在他家监控、Tara 因 Xavier 供的货过量、Coffee Shack 的毒品与 Tara 的存货含同比例的 levamiso
+ch72 the vet and the jab stick.md:9 - **一句话概括**：兽医 Vasant Ursekar 在诊所里应付一只爪部骨裂、被主人百般溺爱的约克夏梗犬，用 Succinylcholine 让狗安静后才打好石膏；当天还没结束，他又取出可伸缩的长杆注射器，动身去赛马场照看一匹难搞的
+ch72 the vet and the jab stick.md:53 **中文理解**：他打开身后的柜子，里面的器械整齐地架在架子上，他取出长杆注射器……他把杆子收短到原长的一小部分，连同新的注射器装进工具包，把包挎上肩，走向门口。
+ch72 the vet and the jab stick.md:87 兽医 Ursekar 在诊所里被一只受伤又受宠的约克夏梗犬和它紧张的富主人折腾得够呛，用 Succinylcholine 让狗安静后才包扎好伤口；当天他还要赶去赛马场，于是取出能伸缩的长杆注射器，收短装包，带着新针出门。
+ch74 raid on dp representation.md:12 - **人物弧线**：Kadam 从要「造声势」的强攻者，变成会读眼神的观察者，最后在屏幕前收起笑意；Arun 从强撑镇定到结巴、眨眼；Sawant 从门口旁观到惊讶插话，随即决定深挖 Rajurkar 并赶去机场。
+ch77 stolen drugs and sarla unconscious.md:25 **中文理解**：Kadam 在车里醒来，等待狂跳的心平复。他心想这一天太长：早些时候 Sujata Gore 的揭发，现在又趁天色将暗赶往 Shedung；路上他睡着了，直接滑进噩梦。
+ch80 the man on a mission.md:12 - **人物弧线**：Kadam 从坐立不安的等待者变成主动的侧写者；Pillai 从被调查的律师显出「正义信徒」的一面；Ketul 是冷静的对照；Sawant 把材料送到门口。
+ch85 too clean at the vet clinic.md:18 **中文理解**：Kadam 望着窗外说，人们越来越精明，他们必须更警醒；Shinde 刚把 Malini 用登机牌行骗的事告诉了他。
+ch85 too clean at the vet clinic.md:20 **为什么这样写**：开篇不先交代案情，而是先给一句方法论式的感慨：对手在进化，调查者得更敏锐。Malini 的名字放在后一句，读者先听到判断，再知道判断的来源；登机牌这个具体物件也让那场戏法留下一个可抓的把手。望着窗外的动作说明 Kada
+ch93 the witness who stayed behind.md:63 **中文理解**：照片是活动当天拍的，Shetkar 的女儿趁他和三人聊天时按下快门。它没上过网：他不用社交媒体，这些是私人记忆。Ketul 低声明白过来：所以 AI 扫描一直没找到它。她转向 Kadam 和 Shinde：三人不只是认识，
+ch95 two phones cover six murders.md:51 **中文理解**：Shinde 逐个报出亡母号码在案发日的定位：Rajesh Prasad 被杀当天在 Sinhagad Fort；Harry Bhavnani 死的日子在 Sanjay Gandhi National Park；Dippy
+ch98 sawant unmasked and injected.md:9 - **一句话概括**：Kadam 在 Sawant 的卧室里翻出一整套杀人证据——受害者的遗照、装在塑料袋里的眼球、注射器与一次性手机、可伸缩的 jabstick、冰箱里的琥珀胆碱与氯化钾、鞋架上的 Nike Air Force 1；新鲜
+ch98 sawant unmasked and injected.md:10 - **情感弧线位置**：从「真相像一拳打在灵魂上」的沉重与羞愤开始，经清点罪证时的恶心，转入被堵在屋内的恐惧与生死搏斗，最后以无法解释的狂笑收尾；一路收紧，结尾忽然失控。
+ch98 sawant unmasked and injected.md:134 Kadam 在 Sawant 屋里找到了受害者照片、眼球、注射药物、jabstick 和 Nike 鞋这一整套罪证，又被突然现身的 Sawant 堵在屋内；他在搏斗中用事先装进口袋的琥珀胆碱注射器将对方瘫倒，铃声响起时接到 Rane 的电话
+
+=== ⑤方向施受：73 行 ===
+00_情感节点.md:41 **情感意义**：这是他一生最深的亏欠，也是他对 Sarla、对女儿沉默的原因。谜案的凶案与他自己的旧案在此叠成一个伤口。
+ch01 murder in the park.md:27 **为什么这样写**：这一段把「不能动」写成恐怖的核心：受害者并非昏迷，而是清醒地被困在自己身体里。作者用「能看一切、感一切」与「无法回应」对照，让读者代入那种眼睁睁等待的绝望。
+ch01 murder in the park.md:34 **为什么这样写**：凶器不是常见的刀，而是一把改造过的勺子：这一细节比直接写血腥更令人发冷，因为它说明凶手为「取眼」专门准备了工具。「临床般的精准」把杀人写成手术，突出其冷静与熟练。
+ch03 the summon at the ashram.md:27 **为什么这样写**：把父女关系压进「一双眼睛」里：不交代背景，只写「被压垮的往事」，留白比说明更重。最后一句的自责让 Kadam 不是完人，而是一个亏欠女儿的父亲。
+ch03 the summon at the ashram.md:62 **为什么这样写**：以父女之间「不需要语言」的默契收束全章：点头的不是警察局长，而是女儿。Kadam 的眯眼与台词，把复出写成一个猎手重新上膛的动作。
+ch100 the law is a map.md:49 **读者视角提示**：这段是 Kadam 的看法（he said quietly），不是叙述者的定论；读者可以把它当作一种解释，而不是结论。
+ch12 the wife beneath the uniform.md:34 **为什么这样写**：三层递进：先是幸福，再是暴怒，最后是最后一击。「shattered」把婚姻写成被砸碎的器物，而不是慢慢冷淡的关系；「that too with a man」是一句插入的补充，语气像她回忆时忍不住加上的刺。整段用过去完成
+ch15 the evasive trainer at body lab.md:41 **为什么这样写**：Kadam 不问「谁可不可疑」，而是给出一条可执行的判据：两份通话记录里重复出现的号码。「shows up on both」把抽象的「有关系」变成可以列出来的交集，也说明他仍把 Jalan 当作关系网的一端。
+ch18 the woman called malini.md:27 **为什么这样写**：一句话就把人物写成了反差：花衬衫暗示他想显得年轻、浪荡，身材却立刻拆穿；「was not that man」直接否定，带一点自嘲式的幽默。
+ch18 the woman called malini.md:41 **为什么这样写**：女人的主动与男人的被动被并排写出：她只是摇摆、注视，他就已经被牵着走；「hungry eyes」与「mentally stripping」把欲望写成他脑内的动作，而「Incredibly」透出他不敢相信对方独自一人。
+ch20 morning ritual and a new body.md:25 **中文理解**：Kadam 打着哈欠想再睡回去，可浴室的水声很快响起；他心想「瑜伽完了，礼拜还会远吗」，只好认命地接受休息结束；这一夜睡得很不安稳，先是失眠，后来又是那些眼睛盯着他、背景里还有笑声的怪梦。
+ch20 morning ritual and a new body.md:34 **为什么这样写**：动作全是走路、点香、插香这类小事，节奏却像仪式；「dancer completing her final routine」把礼拜写成一支熟练到身体自会记得的舞，既写出她的虔诚，也写出这个家的清晨秩序。
+ch22 the banker behind the pacemaker.md:28 **读者视角提示**：叙述只让 Kadam 皱眉，没有让他说出口，态度全靠一句内心评语交代。读时注意 "just because"：它把升职说成一件很普通的事，正好削弱了官位的威严。
+ch25 xavier meets the blind dealer.md:20 **为什么这样写**：开头不写他要见谁、买什么，只写他怎么开车。"cold precision" 与 "scanning ... for cops" 并排放着，说明这份冷静不只是驾驶习惯，更是做见不得光的事所需的纪律；"Today was 
+ch25 xavier meets the blind dealer.md:27 **为什么这样写**：这一段先给感官环境（暗、烟），再给人物轮廓（宽肩、破桌、Marlboro），最后才落到「看不见」这件事。"tracking ... with his ears" 和 "compensating for his lack
+ch25 xavier meets the blind dealer.md:34 **为什么这样写**：作者不写笼统的「毒品」，而是把药名一个个列出来，让清单自己说明这是什么样的生意。"Xavier examined each item carefully" 与 "set it aside" 又把他写成懂行的挑货人，不是
+ch29 the mafia money trail.md:34 **为什么这样写**：答案用最朴素的方式揭出：先念全名与注册地，再落一句定性。中间那次改口（was … is）像是在斟酌措辞：此人过去是、现在仍然是那层掩护。一个名字、一个城市、一个定性，就把前面的商业故事改写成了犯罪故事。
+ch32 eye surgeon and hunted cleaner.md:12 - **人物弧线**：Rajurkar 可靠而自持，多年经验之下仍不把手术当作理所当然；Nancy 警觉又善意，会把怪事如实说出来；Sarika 从低声辩解、勉强镇定，到身体崩溃，再到由恐惧转向决意。
+ch32 eye surgeon and hunted cleaner.md:27 **为什么这样写**：这是全章把手术写得最满的一段：一连串动词（scooped、gliding、separating、prepared）让读者跟着手的路径走，末尾用舞蹈和倒计时收束，把精确写成节奏感，而不是堆叠医学术语。
+ch35 the stolen enucleation spoon.md:13 - **叙事手法**：第三人称限知，全程跟着 Ketul；先靠市井对话（司机、接待员、医生）把医院写成可信的慈善机构，再让一个不锈钢小物件撬开外壳；最后一句用型号完成反转，戛然而止。
+ch35 the stolen enucleation spoon.md:28 **读者视角提示**：这是本章少见的轻笔。它先把她写成会在小事上懊悔的普通人；这份烟火气让人物立住。
+ch36 rita password unlocks money trail.md:41 **为什么这样写**：这是本章的转折：她不再把目标当作一个陌生人，而当作 Rita Sharma 来侧写。句子从名字滑向过去，再滑向密码，推理链读起来像一句咒语，也像她对自己的提醒：人会重复自己。
+ch37 ritual of the silver eyes.md:41 **为什么这样写**：「银眼」是这一章的实体中心：它不是真眼，却按真眼的方式被清洗、擦干、供奉。as if tending to something fragile, something alive 把物写成生命，也写出她的敬畏；而「手抖」
+ch38 the spider and the watcher.md:27 **为什么这样写**：这一段把 Farooqui 的势力与手法一次说清：先讲人（狡猾、靠山多），再讲法（银行→企业→现金购地）。企业名单不是闲笔，每一样都是现金流水大、容易混进脏钱的行业；最后用 laundromat 这个日常比喻收口，把学
+ch38 the spider and the watcher.md:34 **为什么这样写**：这段把「恐惧」写成比证据更有力的东西：一提到名字就变成雕像，任何威胁、引诱、豁免或保护都换不来一声。四种手段逐一列出，反而衬出沉默的彻底；最后一句直接给出结论，把 Farooqui 从嫌疑里划掉。
+ch39 the laughter that turns to hatred.md:27 **为什么这样写**：开门是每天都要做的动作，作者偏偏让它失败，用最普通的锁孔量出她失控的程度。「small jerks beneath the skin」把外面的抖写成里面的挣动，「claw its way out」又给这股力量一个想破壳
+ch43 pattern across a dozen hands.md:27 **为什么这样写**：作者把「看穿」写成对一个生理细节的读取：只写喉咙动了一下，就让 Kadam 得出「跟认输差不多」的结论。「as good as a confession」是 Kadam 的判断句，不是叙述者的定论；写得这么肯定，正好显
+ch47 the clock that said with love.md:20 **为什么这样写**：把一个 CEO 写成「好人」，反而让他的死更可疑：如果不是仇杀，动机就藏在更私密的地方。短句「No way」也写出她的极力否认，为后文的失态做对照。
+ch49 the hospital and the secretary.md:27 **为什么这样写**：用「医术好、心肠好、还免收费」三层细节，把死者写成一个近乎完人的人，再以「untimely death」一句收住。越值得惋惜，读者越会追问：这么好的人为什么会死？
+ch49 the hospital and the secretary.md:41 **为什么这样写**：一句转述、一个摇头、一句反证，矛盾就立住了。她没说「我不知道」，而是说「我本会知道」，把「我本会知道」的知情程度当作证词的分量，读者自然开始掂量医院与她谁更可信。
+ch51 the truth like a stone.md:48 **为什么这样写**：全章最重要的一句：它告诉读者 Kadam 知道妻子离开的真正原因，却一直瞒着女儿。「石头」的比喻把秘密写成身体负担，而「几乎说出口」又制造了一次悬而未决的张力。
+ch52 the hammer and the prophecy.md:12 - **人物弧线**：Kadam 由心软的父亲，到遇袭时本能闪避、夺械制人，再到跪地止血、自责；Sarla 以暴怒的袭击者现身；Rane 保持可靠后盾（院长欠他人情）的定位。
+ch52 the hammer and the prophecy.md:34 **为什么这样写**：先给听觉（脚步、呼啸），再给动作（低头），最后才补结果（脖子中锤）；「Later, he would realize」是事后回叙，把一次本能反应写成生死分界。头部与脖子、肩膀的对比，也解释了他为什么还能继续抵抗。
+ch52 the hammer and the prophecy.md:60 **中文理解**：Kadam 打电话给 Ketul，让她立刻去 Hinduja 医院，说稍后解释；随后他向 Rane 要病房外的警卫，为她的安全，也为自己的。Rane 一口答应：医院院长欠他一个人情，他会低调安排；他让 Kadam 放手去做
+ch52 the hammer and the prophecy.md:62 **为什么这样写**：暴力收尾后，这一段全是安排：一个电话给 Ketul，一个电话给 Rane。Rane 的回应从人脉（院长欠人情）到分寸（低调）再到私情（账要算），公事与私怨同时托住，也给后续留扣。
+ch53 the coma and the guilt.md:34 **为什么这样写**：先讲机制（血管脆弱 → 撞击 → 血栓），再补一句人群关联；「likely」与「frequently observed」都留有余地，没有把复杂病因说成单一原因。
+ch54 the sugar sachet clue.md:20 **为什么这样写**：开场不写案件，先写 Kadam 被劝离医院。Ketul 的语气近乎命令：把「现在只能看医院」说成事实，又点出他连祈祷都不擅长。他的「不情愿」与她的「坚持」并置，家庭压力立刻显形。
+ch54 the sugar sachet clue.md:62 **为什么这样写**：章末不写行动，写重量。糖包本来是轻的，「忽然变重」把信息的价值写成身体感觉；「tiny」与「unravel everything」一轻一重，收住整章的发现。
+ch55 the high and the fall.md:34 **为什么这样写**：同一颗心在同一段里先被写成「steady drum」，紧接着变成「jackhammer」：鼓点是节奏，风钻是暴力；后面再接「the air itself had turned against her」，把外部空气也写成
+ch55 the high and the fall.md:41 **为什么这样写**：结尾只给声音与结果，不给痛感：「dull thud」是旁人能听到的，「barely registered」却是她的主观；最后一句把「黑暗」写成主动吞人的东西，知觉先于身体落地而消失。
+ch56 eyes behind the bookcase.md:41 **为什么这样写**：感官逐层打开：先视觉（黑暗、厚窗帘），再嗅觉（chemical），最后是身体最直接的反应（喷嚏）。房子还没开始搜，身体已经先报警；「shrouded」把黑暗写成裹住人的一层东西，而不只是「没开灯」。
+ch59 the dubai villa cleanup order.md:20 **为什么这样写**：视线按由近及远排开：先是被震住的 Haider，再是天际线，然后是近处的帆、远处塔的轮廓。「beckoned alluringly」把城市写成主动招手的东西；「gaped」与「awestruck」同时给出身体反应和情绪
+ch59 the dubai villa cleanup order.md:48 **为什么这样写**：身体先变（坐直），表情再变（柔和让位给算计），最后才是话；命令部分用「a problem」和「clean up the mess」把一个人说成待清理的麻烦，接着用「机会」「忠诚」把命令包装成一场考试。
+ch60 the hunter in the sanctuary.md:41 **为什么这样写**：前面是古法的勺，这里是现代的药瓶与针筒：两套杀人工具并置，暗示这行当既懂仪式也懂医学。「clinical detachment」点明他的冷静，「plunged」则短促有力。最后用「massive cardiac arr
+ch61 dippy patel and the club lead.md:20 **为什么这样写**：开章不先写尸体，先写抱怨；「tour operator」这个反讽把连环案说成一条旅游线路，凶手挑偏远景点下手，警察只好跟着跑。一句脏话带出一串地名，Kadam 的脾气和案子的地理跨度同时到位。最后半句才让镜头落到等在现
+ch62 six victims and a seventh.md:27 **为什么这样写**：先写表情，再写视线被牵走，最后才落到照片和数字；`grim gallery` 把贴满死者照片的墙说成一座阴冷的画廊，带一点黑色幽默。破折号后补出名字，读者与 Kadam 同时看清新增的那一张。
+ch63 coffee shack drug front.md:41 **为什么这样写**：这是本章的推理落点。「So」承接前面的排除，「not ... but ...」一刀切开两种可能：不是菜单里的，而是私下传递的。「quiet second menu」把毒品生意写成餐饮行话，既贴切又冷；「never ma
+ch66 the night raid on the clinic.md:20 **为什么这样写**：这一段把「非法潜入」写成有理有据的选择而不是任性：先亮出反对方（Ketul）的意见，再解释为什么正规程序会打草惊蛇。作者借此让读者站在 Kadam一边，又保留对他越界的警惕。
+ch69 the worli fort confrontation.md:34 **为什么这样写**：Xavier 的第一句话不是问候而是驱赶，态度先于内容；他把 Kadam 的怀疑说成「mess」，用词本身就在贬低案子，也在为自己划清界限。
+ch71 rane arrives and kunwar laughs.md:25 **中文理解**：这段汇报说 Kunwar 只做富人生意：产品高端、运送低调；中间人是训练师、造型师、派对策划、礼宾、医生之类，像 Xavier 一样混在日常生活里；最后一句把 Kunwar 说成台前主导者，Yusuf Farooqui 才
+ch72 the vet and the jab stick.md:34 **为什么这样写**：「yet again」与「once more」一前一后，把解释和尝试写成循环；「nodded, but」用一个转折拆穿点头：她接受的是道理，害怕的是过程。
+ch74 raid on dp representation.md:41 **为什么这样写**：这一块几乎全靠「看不看」展开：Arun 的眼动被写成 imperceptibly，可 Kadam 还是抓住了；他自己的 gaze didn’t budge，一松一紧。老虎的比喻把一扇普通食品间门写成有危险的东西，开门的
+ch74 raid on dp representation.md:48 **为什么这样写**：四句全是短句，节奏跟着动作走：摸、觉得不对、拉、打开。冰箱一词加了单引号，暗示它只是伪装；「mechanical click」是声音上的证实，narrow entrance 与 concealed room 则把日常电
+ch75 the bhagalpur blindings testimony.md:13 - **叙事手法**：全章几乎不换场景，由视频通话与电话交替推进；历史背景靠 Thakur 口述补出；对白之间穿插 Kadam 的眼神、咒骂与内心盘算；结尾用一通陌生来电收束。
+ch77 stolen drugs and sarla unconscious.md:76 **为什么这样写**：一排问句没有答案，每个名字后面只跟一个身份标签，语速越来越快；最后一句粗口把「线索太多」写成「线索失效」。问号连成一串，条理被自己淹没：疑点可以数，嫌疑人却数不完。
+ch78 the note and the evil eye.md:27 **为什么这样写**：悲伤在这里有体积、会流动：先是「lump」堵住喉咙，再是「permeated」往下渗；「bellows with a tear」把肺写成漏气的风箱，呼吸成了漏气的机械动作。最后落到手上：他能做的只有拍一拍 Ketul 
+ch78 the note and the evil eye.md:41 **为什么这样写**：遗书没有辩解，先给结论，再倒叙原因。称呼从「didi」变成勒索，说明 Deva 的态度是随着 Bhau 入狱而变的；「demanding favours in exchange for protecting me」把「
+ch78 the note and the evil eye.md:48 **为什么这样写**：这一段是对 Ketul 的当面坦白，所以有「yes, Ketul, that was me」这样的插入语：她不把持刀的人推给别人，直接认下。「murder in my heart」与「something in me w
+ch80 the man on a mission.md:13 - **叙事手法**：单一室内场景加一整段视频；对白与内心独白交替；让 YouTube 算法把「查人」写成「被推送」，巧合因此显得自然；章末用电话铃声收束。
+ch80 the man on a mission.md:34 **为什么这样写**：先把巧合说破：「algorithm doing its job」；再用「Google’s inquisitive son」把 YouTube 写成爱打听的儿子，自嘲里带一点笑意。接着交代视频出处：同一个频道、同一条连环
+ch81 three hits and an accomplice.md:20 **为什么这样写**：开篇先给身体动作，再给一句听不懂的自语，读者和 Kadam 一同被悬在「等」里。「caged animal」把客厅写成笼子：办案的人反倒成了被困住的那个；「for the fifth time」不写等了多久，只数重复的
+ch81 three hits and an accomplice.md:63 **读者视角提示**：注意原文用的是「If he’s the brain」：这是 Kadam 的推理，不是已证实的分工。别把它当作结论，它目前只是对「三中三空」最省力的解释。
+ch81 three hits and an accomplice.md:69 **为什么这样写**：把沉默写成有两种质感：之前是「heavy」，现在是「hummed」；同一个房间、同样的安静，意义全变了。「cracked open」用的是壳的意象：案子本来是合上的，现在裂开，意味着有东西要出来。
+ch85 too clean at the vet clinic.md:31 **为什么这样写**：这一小段把 Kadam 的调查方式摊开：他没有搜查令，关键材料是靠闯入拿到的。Shinde 的「WHAT?!」全大写，替读者喊出震惊；Kadam 不辩解，反而用「那就逮捕我」把严重的事说成笑话。dryly 一词说明他清
+ch86 the jailhouse confrontation with bhau patil.md:46 **中文理解**：因为他此刻确定了一件事：Bhau 手里有 Pillai 的把柄。也许还不足以当作筹码，但 Bhau 正在气头上——而愤怒总有办法让人松口。Kadam 要做的只是等。
+ch90 childhood photo and chandak chemicals.md:36 **为什么这样写**：前一块还在依靠 AI 标出的照片，这一块却退回放大镜：工具的反差是本章的要点——机器负责「有东西值得看」，人负责「那到底是什么」。oldies like me 是自嘲，也把年龄写成一种方法：不靠速度，靠耐心和习惯。li
+ch91 the chandak chemicals cover up.md:21 **读者视角提示**：注意她说的是「我能找到的全部报告」：后面的数字都来自档案。Kadam 紧接着要「短版」，所以下一块起都是转述，读者可以把它们当作有来源的二手叙述来听，同时留意哪些细节属于转述者自己的判断。
+ch93 the witness who stayed behind.md:27 **为什么这样写**：skeleton、rusted、sunburnt skin 一路把工厂写成尸体，最后却落在 memory 上：气味不只是环境，而是这地方的记忆。refused to fade 给了它一种不肯放手的意志，废墟因此像仍握着
+ch94 the prosecutor across the table.md:57 **为什么这样写**：先夸后骂，laughter 把紧张改写成表演，imaginary tears 说明连愤怒都有演的成分；kutta 把 Kadam 从警官贬成狗，rabid 再把「疯」按回去。话是对 Rane 说的，骂的却是 Kadam
+ch94 the prosecutor across the table.md:80 **为什么这样写**：他抓住「不是全部」这个缺口反问，把 Kadam 的弱点反用；breadcrumb 的比喻把证据说成碎屑，与前面的 threads 同义重复，越说越轻蔑。
+ch95 two phones cover six murders.md:22 **为什么这样写**：Rane 的话不是安慰，而是最后通牒：furious whisper 既是怕被 Pillai 听见，也暴露了他自己的焦躁；ace up your sleeve 把 Kadam 的下一步说成一场赌博，nothing to
+ch96 the map into the jungle.md:79 **为什么这样写**：先断退路（你们打电话被看见），再描绘 Pillai 会如何抛弃他们（play the system like a violin），最后才给出口（tell me everything）。noose 把「顶罪」写成具体画面
+ch97 the book and the brass token.md:45 **为什么这样写**：slow blade 把抽象的重量写成身体感觉；回忆里的这句话此刻成了 Sawant 与 Pillai 关系的证词。navigator like you 把 Pillai 从被怀疑的人抬成指路者，也让 Kadam 明白
+
+=== ④亲属身份：94 行 ===
+00_情感节点.md:25 **叙事概括**：局长 Rane 与 JCP Shinde 亲赴修行所，把离开警队的 Kadam 请回来。他带着女儿 Ketul，重新走进这座他既熟悉又疲惫的城市。
+00_情感节点.md:34 **叙事概括**：在心理医生诊室里，Kadam 承认那个噩梦是被扭曲的记忆：他与 Aryan 的一夜被妻子撞见，Aryan 随后被黑帮折磨致死，而他选择先报复、后救人。
+00_情感节点.md:74 **情感意义**：全书家庭线的终点：恨与爱在同一封信里。Kadam 失去了曾经的妻子，Ketul 失去了母亲，而真相仍有一部分被他藏着。
+00_概述.md:22 带着女儿 Ketul，他重新走进案子。
+00_概述.md:60 **Sarla 的死与「蒙眼正义」。** 逃亡中的 Sarla 在诊所自杀，留下一封给女儿的信：
+00_概述.md:106 他的成长不在破案本身，而在不再自欺：他曾把「为了女儿好」当成隐瞒真相的理由，也曾在审讯室里对凶手生出同情。最后，他把最不体面的一句实话说了出来：
+00_金句精选.md:65 **为什么重要**：一句话宣布了身份的分裂：母亲 Sarla 已经放弃，杀手 Sarika 要接手。这是她「复仇者」身份正式登场的时刻。
+00_金句精选.md:80 **呼应关系**：与 ⑥ 的自责相连：他在给自己定罪的同时，还要撑住女儿。
+00_金句精选.md:117 **呼应关系**：与 ⑯ 是同一段叙述的两半：原因与结果；与 ㉖ 相扣：父亲的失明就在这里。
+00_金句精选.md:188 **中文理解**：Tara 说：Yusuf 是我孩子的父亲。我一告诉他，他就指责我想套住他，拒绝承认孩子。那就是我们的结局。
+00_金句精选.md:191 **呼应关系**：与 ㉔ 的「生日是真的」相扣：她可以伪造一切，但孩子的父亲是实的。
+00_金句精选.md:211 **中文理解**：Kadam 轻声说：记得吗，Sawant 的父亲失明了。他觉得自己被无视、被遗忘。我想「盲目的法」（andha kanoon）对 Sawant 变得字面化了：所以他让有罪的人失明。作为惩罚、作为象征、作为献礼。
+00_金句精选.md:213 **为什么重要**：这是作者给出的最后解释：动机不是钱，也不是恨，而是一个孩子对父亲之痛的理解方式。注意这是 Kadam 的推断（原文 `I think`）。
+ch03 the summon at the ashram.md:9 - **一句话概括**：瑜伽课后的阿什拉姆里，局长 Rane 与 JCP Shinde 登门请 Kadam 复出追查连环挖眼杀手「Andhaa Shaitan」；Kadam 携女儿 Ketul 接下此案。
+ch03 the summon at the ashram.md:12 - **人物弧线**：Kadam 携女登场（前警界金童、曾停职、健康崩过，现经营 K2 Investigations，左手缺食指、耳下有疤）；Ketul 是女儿兼搭档；Rane 是朋友兼局长（借案保位）；Shinde 是 JCP（上一案曾两
+ch03 the summon at the ashram.md:25 **中文理解**：Kadam 睁开眼，对上女儿杏仁形的眼睛；那双眼睛承载着一段压垮过他们父女的往事。他觉得自己不配得到她的忠诚，因为她为他吃了太多苦。
+ch03 the summon at the ashram.md:35 **读者视角提示**：注意说话的是女儿而不是父亲：在 K2 Investigations 里，她的角色绝不只是帮手。
+ch03 the summon at the ashram.md:53 **中文理解**：Rane 讪讪承认：Bhavnani 与首席部长是哥们儿；部长夫人喜欢 Bhavnani 的作品，还把丈夫也带成了剧迷。
+ch03 the summon at the ashram.md:93 阿什拉姆里，局长 Rane 与 JCP Shinde 登门请 Kadam 复出追查连环挖眼杀手「Andhaa Shaitan」；为好友的仕途，也为自己的正义感，Kadam 携女儿 Ketul 接下此案。
+ch04 the briefing and the scars.md:55 **为什么这样写**：这段把 Ketul 的抑郁拆成两层：一层是恋人横死，一层是把死因归结到自己命格的迷信。Kadam 用「rubbish」「fucked-up」骂占星术，却没能让女儿不信；父亲的愤怒与无力都压在那朵「乌云」里。
+ch07 the aarey clearing and the burner phone.md:9 - **一句话概括**：在 Aarey Milk Colony 的林间空地上，Kadam 一行查看第一处凶案现场：Jalan 的手机同样失踪，iCloud 备份却留下一条冒名的晨走邀约；模特 Malini Yadav 曾被指为发信人、又与 
+ch07 the aarey clearing and the burner phone.md:46 **中文理解**：只有 Ketul 明白，他刚才走神是因为想到了她母亲 Sarla。她伸手轻轻碰了碰他的手，把他拉回眼前；他感激地朝她笑笑，清了清嗓子。
+ch08 the widow and the locked laptop.md:9 - **一句话概括**：Kadam 一行在 BKC 的新校 K.J. Memorial 见到遗孀 Rajita Jalan：她为旧案的无能与反复打扰发火，否认丈夫与 Malini 有约；笔记本电脑的加密文件夹仍待解密，Sawant 提出她继
+ch08 the widow and the locked laptop.md:82 Kadam 一行在 BKC 的新校 K.J. Memorial 见到遗孀 Rajita Jalan：她为旧案的无能与反复打扰发火，否认丈夫与 Malini 有约；笔记本电脑的加密文件夹仍待解密，Sawant 提出她继任董事长或有动机，Kad
+ch10 confession and cold knot.md:34 **为什么这样写**：句子一次次断掉（「It just … it just happened」），再被身体细节接住：牙关、红眼、悲痛与愤怒。最后「stranger」既是 Sarla 的眼光，也是他对自己的判决；「And I suppose 
+ch10 confession and cold knot.md:55 **为什么这样写**：这一块把私人史接回案情：妻子、未离婚、上师、聚居地、痴迷。称呼的纠正是关键：在法律上她仍是他妻子，这让「她在跟踪我」既不只是一个前夫的疑心，也不只是家务事。信息由他一句句放下，语气平得像在念别人的卷宗。
+ch10 confession and cold knot.md:56 **读者视角提示**：记住「Technically」这个词：它说明这是法律意义上的婚姻，而不是感情上的。一个仍未离婚、又痴迷过别人的妻子，在这个男人的叙述里会被放在什么位置，读者可以自己判断。
+ch10 confession and cold knot.md:89 在心理医生 Sandra Gomes 的诊室里，Kadam 承认反复出现的噩梦是一段被扭曲的真实记忆：他当年与队里新人 Aryan Kamble 的一夜被妻子 Sarla 撞见，Sarla 的半血缘兄长、黑帮头目 Bhau Patil 的人
+ch100 the law is a map.md:11 - **线索结构**：口供链：Bhoir 与 Malini 交代行动结构 → Pillai 选案 → Sawant 锁定目标、建立档案 → Bhoir 与 Malini 渗透接近 → Malini 借 Jalan 与 Dippy、Bhoir
+ch100 the law is a map.md:39 **中文理解**：Kadam 压低声音说：Sawant 的父亲失明了，还记得吗？他觉得自己被无视、被遗忘。Kadam 认为「andha kanoon」——盲目的正义——在 Sawant 那里变成了字面意义上的东西，于是他弄瞎有罪的人：作为惩
+ch100 the law is a map.md:42 **读者视角提示**：父亲失明只是 Kadam 的一句话（remember?），把失明与剜眼连起来的更是他的推断（I think）。这不是叙述者的定论。
+ch100 the law is a map.md:102 案件收束后，Rane 与 Kadam 复盘 Pillai 选案、Bhoir 与 Malini 渗透、Sawant 行凶的四角分工；Kadam 把剜眼解释为 Sawant 对父亲失明与「盲目正义」的私人回应，又把根源指向城市里无数未获回应的祈
+ch12 the wife beneath the uniform.md:9 - **一句话概括**：清晨的诊所里，做清洁的 Sarika 一边擦玻璃柜一边想着让她满心怒火的丈夫；手机屏保的婚礼旧照揭出新郎正是年轻的 Prakash Kadam；她记起婚姻如何因 Bhau Patil 是她的 half-brother
+ch12 the wife beneath the uniform.md:18 **中文理解**：Sarika 擦着玻璃柜，心跳得厉害，双手又快又机械。她逼自己把注意力放回活儿上，可丈夫那张脸总往脑子里钻，跟着来的是一想到他就压不住的怒火。
+ch12 the wife beneath the uniform.md:21 **读者视角提示**：「estranged」说明丈夫还在，只是两人已经分居、疏远，不是亡夫。作者此刻不交代姓名和缘由，只给情绪——她是谁、恨谁，要往后读。擦柜子这个动作也别当作纯背景：一个把柜子擦得一丝不苟的人，心里翻着的却是另一种东西。
+ch12 the wife beneath the uniform.md:28 **读者视角提示**：「groom」后面的破折号才是重点——前面是对照片的描述，破折号后才是解释。「屏保」也说明这不是偶然翻到的旧物，而是她天天随身带着的东西。作者只报名字，不写「她就是他妻子」，身份由读者自己合上。
+ch12 the wife beneath the uniform.md:46 **中文理解**：「他还在外面，带着女儿过好日子。他们本可以是一家人，可最后碎掉的是她。『你毁了我的人生，Prakash Kadam，』她低声说。『Sarla 拦不住你。但 Sarika 会。』」
+ch12 the wife beneath the uniform.md:83 清晨的诊所里，Sarika 一边打扫一边想着让她满心怒火的丈夫；屏保上的婚礼旧照揭出新郎就是年轻的 Prakash Kadam；她记起婚姻如何因 Bhau Patil 是她的 half-brother、又因 Kadam 的出轨而碎裂，也记起
+ch20 morning ritual and a new body.md:12 - **人物弧线**：Kadam 从赖床、跟 Ketul 说笑的父亲形象，到接电话后立刻收心出门；Ketul 用礼拜与玩笑维持着家的节奏，又被他的匆忙打断。
+ch22 the banker behind the pacemaker.md:11 - **线索结构**：第三具尸体 → 凶手使用手术工具、有医学知识 → 起搏器确认身份（Lalit Natrajan）→ Insight Bank 的历史（坏账、被救助、如今稳健）与家庭（妻子病故、儿子在美国）→ 「视力被夺走」的讽刺。
+ch23 the welfare visit and cornea theory.md:18 **中文理解**：Sawant 把信封递过去，声音平稳：对方的丈夫死得像个英雄，但人已经带不回来。他接着说，这是马哈拉施特拉邦警察福利基金的一点心意。
+ch31 anagram reveals rita sharma.md:32 **中文理解**：Ketul 看到标题就倒吸一口气：「Infant Dies in Home Fire, Police Suspect Mother」（婴儿死于家中火灾，警方怀疑母亲）。照片里的女人正是 Tara Mishra：更年轻、更瘦
+ch31 anagram reveals rita sharma.md:41 **为什么这样写**：「not even been scratched」是全段最刺人的对比：孩子死了，母亲却毫发无伤。作者不写指控，只把事实并排摆出，读者自然会生出疑问。
+ch31 anagram reveals rita sharma.md:42 **读者视角提示**：这段只有事实，没有定罪：母亲的毫发无伤与孩子的死并排出现，疑问被留在半空。
+ch31 anagram reveals rita sharma.md:62 **为什么这样写**：这条回忆把她放回成为母亲之前的时间线：拍广告时她已经是公众面孔。Kadam 的调侃（「Grown men lined up」）缓和了查案的沉重，也补上她在塔罗师之前的另一段公众形象。
+ch33 two identities from rocky.md:12 - **人物弧线**：Ketul 一边哀悼 Nirmal，一边不肯停下查案：她攥着父亲讨厌的吊坠，却主动追问系统漏洞。Vikram 先是守公司规矩、不肯直接沾手，随后以 Rocky 的人情和对 Nirmal 的纪念为由把资料送出，分寸与善意
+ch33 two identities from rocky.md:18 **中文理解**：Nirmal 不在了。Ketul 深吸一口气，攥住胸前那枚珊瑚吊坠；她知道父亲讨厌它，可在这样的时刻，它偏偏让她心安。
+ch33 two identities from rocky.md:21 **读者视角提示**：吊坠是父亲讨厌的东西，她却一直戴着；这个细节让「她是谁」不靠背景介绍，而靠一件随身物件立起来。她此刻的脆弱和之后的强硬是同时存在的，读对话时可以留意两者如何切换。
+ch36 rita password unlocks money trail.md:10 - **情感弧线位置**：第 36 章，线索收拢段：从冷静的技术追踪，到对 Rita 的侧写，再到「母亲」旧伤的一瞬浮起，最后以不确定收束。
+ch36 rita password unlocks money trail.md:12 - **人物弧线**：Ketul 由执行者变成侧写者：她不仅查钱，也开始想象 Rita 的选择；母亲的记忆让她短暂失衡，随即用「还有凶手要抓」把自己拉回。
+ch36 rita password unlocks money trail.md:83 Ketul 用 Rita Sharma 的旧密码打开了 Tara Mishra 在 Insight Bank 的账户，顺着 Helping Hand 与壳公司查到 Yusuf Farooqui Holdings，并发现开户资料倒签、Natr
+ch40 the lawyer who hated bhavnani.md:9 - **一句话概括**：在 Flora Fountain 的星巴克，Kadam 与 Ketul 约见 Harry Bhavnani 离婚案的律师 Shalini Deshpande；她直言 Harry 是连环出轨、家暴妻子的「一流混蛋」，A
+ch48 the charming prosecutor and his dossier.md:41 **为什么这样写**：他不先辩解，而是讲生活：小屋、散步、母亲。家常细节比法律措辞更可信；「she never got to use it」带出一点哀意，也让「为什么在那儿」的回答显得自然。
+ch51 the truth like a stone.md:9 - **一句话概括**：清晨 Sawant 带来泄密案供词：法医助理 Satya Bhosale 为钱向电视台泄密，而他在 Shedung 医院随 Rajurkar 实习；更重要的是，Kadam 得知妻子 Sarla 化名 Sarika 在
+ch51 the truth like a stone.md:10 - **情感弧线位置**：第 51 章，家庭线猛然压过案件线：从办案对话转到 Kadam 对女儿无法说出的真相。
+ch51 the truth like a stone.md:12 - **人物弧线**：Sawant 学会体谅（先告知 Kadam 再行动、被 Ketul 的茶打动）；Ketul 从愤怒到自责到对母亲的爱恨交织；Kadam 在「说出真相」与「保护女儿」之间吞回了话。
+ch51 the truth like a stone.md:39 **中文理解**：Ketul 瘫坐在地，把脸埋进手里，肩膀无声地抽动；Kadam 心疼女儿，走过去轻抚她的头顶，低声说：对不起，要你经历这些。
+ch51 the truth like a stone.md:79 清晨的供词揭出泄密链条与 Rajurkar 的角膜丑闻，更把 Sarla 的下落摆到 Kadam 面前；Ketul 在崩溃中问「母亲为什么抛弃我」，而 Kadam 把最关键的真相咽了回去。
+ch52 the hammer and the prophecy.md:10 - **情感弧线位置**：第 52 章：从对女儿的愧疚与对 Sarla 的悔意出发，骤然转入遇袭的惊骇与自保，最后落在失手致伤后的自责与孤立。
+ch52 the hammer and the prophecy.md:27 **为什么这样写**：这里把「父亲」和「知情者」两种身份叠在一起：先有动作（鼓腮），再有问句（But what could he say?），最后落到「没勇气」；叫车这个日常动作与「guilt」并置，说明他带出门的不只是身体，还有一个说不出
+ch52 the hammer and the prophecy.md:94 清晨 Kadam 还在为对女儿的隐瞒而愧疚，出门便遭 Sarla 持锤持刀袭击；他在夺械扭打中把她推倒、致她头部撞地流血，随后逼司机改道 Hinduja 医院，并请 Rane 在病房外布下警卫。
+ch54 the sugar sachet clue.md:12 - **人物弧线**：Ketul 把父亲推回工作并接过医院的守候；Kadam 从心不在焉到抓住线索；Uma 冒着丢工作的风险交出证据；Sawant 先用玩笑缓和气氛，再用排比推理并线。
+ch56 eyes behind the bookcase.md:18 **中文理解**：Kadam 摇头：妻子从昨天早上起仍在昏迷；不过她已转出 ICU、住进私人病房，Ketul 正陪她说话。他不确定她能听见哪怕一个字，但 Ketul 坚持如此。熟悉的悔恨与内疚再次涌上来，几乎把他压进抑郁；他赶紧换了话题。
+ch58 shake the tree and dig.md:11 - **线索结构**：三股并行：Xavier 的尾巴由暗转明 → 让他动、动则留痕；受害者与 Bhagalpur 警察的关联 → Tanmoy 的父亲是教师，其他受害者暂无比哈尔线索，继续挖；「埋与挖」的信念收束全章。芒果谚语是「摇树」策略
+ch58 shake the tree and dig.md:32 **中文理解**：Shinde 摇头：还没有确凿的东西。Adhikari 家像许多孟加拉家庭一样定居在比哈尔，但 Tanmoy 的父亲是教师，不是警察；其他受害者也还没有比哈尔方向的联系，不过挖掘远没有结束。
+ch67 the pillow attack and tara confession.md:32 **中文理解**：Tara 低声说 Yusuf 是她孩子的父亲；她告诉他自己怀孕后，他反过来说她想用孩子套住他，并拒绝承认这个孩子，两人的关系就此结束。
+ch68 sarla escapes the hospital.md:10 - **情感弧线位置**：第 68 章，反派线的转折：Sarla 从昏迷中的「静止」转为主动行动，同时流露出一丝对女儿的软弱。
+ch68 sarla escapes the hospital.md:20 **为什么这样写**：一束花把逃亡场面按停：她刚从昏迷中醒来，最想的不是警察而是女儿。随后「愤怒压过悲伤」一句，又把她推回那个不肯示弱的 Sarla。
+ch68 sarla escapes the hospital.md:42 **读者视角提示**：护士的哀求「我有孩子」与她刚才对女儿的眼泪相呼应：她停手，可能不只是怜悯。
+ch76 sujata reveals organ harvesting.md:18 **中文理解**：Ketul 刚从一个死胡同回来：追查 Sarla 那么久，仍然一无所获，母亲像凭空消失。她眼下的阴影和绷紧的肩膀都写着疲惫；可一看到 Sujata Gore 抖得厉害，她心里某处软了下来，把自己的累放到一边。
+ch76 sujata reveals organ harvesting.md:20 **为什么这样写**：前两句先给挫败，第三句把「母亲消失」压进一个短句，第四句改从身体写疲惫：眼下的阴影、绷紧的肩膀。最后一句转折，让 Ketul 从自己的困局里走出来照顾来客；这使 Sujata 的颤抖在被听见之前就有了分量。
+ch76 sujata reveals organ harvesting.md:21 **读者视角提示**：注意「brittle」这个词：它不是「累」，而是绷得太紧、随时会断。Ketul 的疲惫与 Sujata 的颤抖并置：一个在找母亲，一个抖得端不住茶。
+ch76 sujata reveals organ harvesting.md:32 **中文理解**：她说自己起初不愿相信，只当是巧合；直到某天早上，她在桌上看到一份被遗忘的文件。那是一份付款记录：大额款项存进多个账户，不只他本人，还有妻子、家人等与他有关的人，转账毫无道理。
+ch76 sujata reveals organ harvesting.md:35 **读者视角提示**：这份记录把怀疑从手术台带到账面。注意她列的是最亲近的人：妻子、家人。钱比手术更难解释。
+ch78 the note and the evil eye.md:12 - **人物弧线**：Kadam 从无法接受，到读信后崩溃，再到强撑着做父亲；Ketul 从蜷缩低语到抱着遗体痛哭；Sarla 以遗书与遗体出现，从被追捕的逃犯变成自认两起命案的凶手；Nancy 与 Rane 等人在旁收尾。
+ch79 the blindfold and the prosecutor.md:41 **中文理解**：Ketul 听得很认真，点头说这确实讲得通：每个受害者都有见不得光的过去。她挨个点出：Bhavnani 家暴妻子，Jalan 是恋童者，Natrajan 替黑帮洗钱，Adhikari 向学童卖派对毒品，Patel 用色情与
+ch80 the man on a mission.md:46 **中文理解**：Pillai 话锋一转，声音因激情而收紧：这可是 2300 多年前就给了世界《政事论》的国度！Chanakya 强调 danda，也就是统治者的权力：他必须不偏不倚地惩罚有罪者，无论对方是仇人还是亲生儿子。唯有如此，秩序才
+ch81 three hits and an accomplice.md:25 **中文理解**：Kadam 走到一半停住：女儿是在跟 Sawant 调情吗？如果是，那反倒是好迹象——说明她正在愈合，哪怕只是一点点。
+ch81 three hits and an accomplice.md:27 **为什么这样写**：侦探的观察力被用在家事上：他先捕捉到「flirting」，再把它翻译成「healing」。「good sign」本是查案用语，挪到女儿身上，父爱与职业本能成了同一种目光；「even if just a little」把
+ch81 three hits and an accomplice.md:32 **中文理解**：Ketul 说她已经把这回要核对的关键日期整理好了，递给他一份打印件；还顺带挤兑父亲：趁你在客厅地毯上跺来跺去的时候，我把所有日期、地点、推定死亡时间都列好了，一共三份——你、我、还有 Ulhas ji 的。
+ch86 the jailhouse confrontation with bhau patil.md:32 **中文理解**：Patil 盯着他看了一拍，随即咳嗽、啐了一口，一团痰直飞到 Kadam 脸上；他低吼着骂：不许用你那张嘴提他妹妹的名字。
+ch88 malini names pillai.md:57 **中文理解**：汇报者重查了所有受害者的人际关系：只有 Adhikari 和 Prasad 在比哈尔有家人，此前因为两人的父亲都不是警察而被搁置；现在发现 Adhikari 的叔叔当年就在警队里。
+ch94 the prosecutor across the table.md:48 **中文理解**：Kadam 一条条数：父亲是 Chandak Chemicals 惨剧的受害者；有以私人恩怨追正义的名声；在查受害者的法律史；通话记录把他放在多处案发现场附近，虽然不是全部；Tanmoy Adhikari 被杀现场附近，监
+ch94 the prosecutor across the table.md:71 **中文理解**：他竖起一根手指：第一，父亲确实死在 Chandak Chemicals 灾难里；若他要复仇，会去找 Devkumar Kapoor，而不是无关的人。再竖起中指：第二，他确实查过受害者的法律史，那是他的工作；若怀疑错判就调查
+ch95 two phones cover six murders.md:9 - **一句话概括**：对质 Pillai 的僵局中，Rane 提醒 Kadam 没有把柄就只能放人；Shinde 的通话记录调查先报「与 Pillai 无直接联系」，眼看成了死胡同，却翻出 Bhoir 与 Malini 反复拨打的一个号码
+ch95 two phones cover six murders.md:10 - **情感弧线位置**：紧接第 94 章办公室对质。开场的无声怒视与「没证据就放人」把压力拉满；电话占线、「最后的希望」落空让人跌到低谷；母亲号码的反转再把人推回高点，以一句压低声音的狠话收束。
+ch95 two phones cover six murders.md:12 - **人物弧线**：Kadam 从硬撑（还有一张牌）到肩膀一垮（准备放人），再到耳朵里脉搏直响的确信；Shinde 先被当成「最后的希望」，随后用母亲号码和定位数据翻盘，兴奋压不住，声音却仍然放稳；Rane 只关心这张牌能不能落地；Pil
+ch95 two phones cover six murders.md:87 Bhoir 与 Malini 都没有直接联系过 Pillai，Kadam 几乎准备放人；但两人反复拨打的那个号码登记在 Pillai 已故母亲名下却仍然活跃，它的定位与 Pillai 官方手机各占三处现场、合起来覆盖全部六起命案，Kadam
+ch96 the map into the jungle.md:88 **中文理解**：Bhoir 把 Malini 拉近，用手遮着嘴在她耳边说话，像小孩玩传话游戏。他的恐惧已经赤裸裸藏不住，他需要一个决定：她是拿主意的人，他只是力气。Malini 没有立刻回应，盯着桌上的脚印报告，盯着工厂死者名单上被红笔标
+ch96 the map into the jungle.md:97 **中文理解**：她几乎对自己说：我曾经相信这套系统。我们等过、游行过、立案、写过请愿，什么也没发生。我们看着 Kapoor 逍遥法外，看着父亲们变成统计数字、变成鬼。她声音低而平静：系统保护它亲手造出来的怪物。然后她抬头看 Kadam，目
+ch96 the map into the jungle.md:100 **读者视角提示**：这既不是认罪也不是辩白，更像一段动机自述。她说的是「父亲们」，不是某个具体的人。注意她语气平静与内容激烈之间的反差。
+ch99 six blinded and a brass disc.md:38 **中文理解**：Kadam 指着名单上的一张照片：那人戴着墨镜，但与 Sawant 的相似一眼可辨。「Jagdish Dinkar Sawant，」Kadam 念道，「你父亲？」Sawant 不答，只低头摆弄手里的铜牌。原本值班警官想把它
+ch99 six blinded and a brass disc.md:40 **为什么这样写**：从「纸上的名字」转到「父亲」，案件忽然有了私人面孔。Sawant 用沉默回答，把话都交给手上的铜牌；Kadam 偏不没收它，让这件遗物留在儿子掌心里。问句「Your father?」之后不追逼，留白比追问更重。
+ch99 six blinded and a brass disc.md:66 **读者视角提示**：这不是辩解，更像一句被踩到痛处后的反击。留意「proud, hard-working」与「unable to provide」：他记住的是父亲的尊严。
+
+合计 802 行候选 / 103 个文件
