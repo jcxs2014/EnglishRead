@@ -1,0 +1,74 @@
+{
+  "chapter": "ch16",
+  "text_file": "text/ch16_chapter_15.txt",
+  "facts": [
+    {
+      "summary": "Remy 在厨房独立练习悬浮：茶壶自己倾斜倒茶、壶身只是轻晃洒出几滴，她认为这次练习再次成功。",
+      "anchor": "She had mastered the art of levitation.",
+      "start": 286,
+      "end": 325
+    },
+    {
+      "summary": "距与 Hudson 的冲突已过三天，Remy 只剩四天就必须离开 Whisper Haven；她已从不想留下变成害怕离开。",
+      "anchor": "It had been three days since her altercation with Hudson, which meant she only had four days left before she had to leave Whisper Haven.",
+      "start": 757,
+      "end": 893
+    },
+    {
+      "summary": "Flossie Tremain 在 The Enchanted Rose 门口拦住 Remy，说 Isla 去大陆给 Noah 登记 GP、已三小时未归，电话也不接。",
+      "anchor": "‘Isla hasn’t returned!’ Flossie pointed in the direction of the dock.",
+      "start": 5878,
+      "end": 5947
+    },
+    {
+      "summary": "Remy 赶到码头，唯一在场的 Ambrose 说海 taxi 靠不了岸，他已联系海岸警卫队派救援船，但他自己泳技不足以游过去。",
+      "anchor": "‘They cannot get near enough. I’ve contacted the coastguard to alert them",
+      "start": 8681,
+      "end": 8754
+    },
+    {
+      "summary": "两人把缆绳抛上船、绕桩收绳将船拖近；Isla 跳上码头后一个浪把船掀翻，船主落水，载着 Noah 的婴儿车不见踪影。",
+      "anchor": "The boat lurched and Remy watched in horror as the boat flipped.",
+      "start": 11952,
+      "end": 12016
+    },
+    {
+      "summary": "Remy 命令魔法“Levitate”，用尽意志把 Noah 的婴儿车从浪里抬起并抓住，救下 Noah。",
+      "anchor": "‘Levitate!’ Remy commanded, instructing her magic to bend to her will.",
+      "start": 13492,
+      "end": 13562
+    },
+    {
+      "summary": "在船屋救回 Noah 后，Ambrose 直接向船主说明那是“levitation”、是巫术；船主反讽他穿马裤戴鞋扣，只当他胡话。",
+      "anchor": "It’s called levitation. It’s a form of witchcraft performed by those with magical abilities.",
+      "start": 17336,
+      "end": 17428
+    },
+    {
+      "summary": "回程时 Remy 发现闪电劈中 The Whispering Oak，老橡树裂成两半、树枝穿破屋顶，店内书被雨水浸透。",
+      "anchor": "Lightning had struck The Whispering Oak. The giant oak tree was split in two.",
+      "start": 20323,
+      "end": 20400
+    }
+  ],
+  "relationships": [
+    "Remy Starling：The Whispering Oak 书店店主、女巫；因（她自认无意中）诅咒 Hudson Knightley，被要求限期内离开 Whisper Haven。",
+    "Seb：Hudson 之子，与 Remy 亲近；Remy 认为他在父亲被诅咒后抛弃了她（本章只在她的回忆里出现）。",
+    "Hudson Knightley：Seb 之父，被 Remy 诅咒的一方；Remy 断定事后他不会为书店付钱。",
+    "Ambrose：Hudson 的兄弟（Remy 说他对此和“his brother”一样漫不经心），穿摄政时期服装，住 The Old Lantern。",
+    "Flossie Tremain：The Enchanted Rose 的人，为迟迟未归的 Isla 向 Remy 求助。",
+    "Isla：经营花店（florists）的母亲，带婴儿 Noah 去大陆登记 GP 后被困海上。",
+    "Noah：Isla 的婴儿，被 Remy 用魔法从翻覆的船边救起。",
+    "船主：驾驶海 taxi 的人，落水后自行游到梯子获救。",
+    "Nigel：Remy 念念不忘的伙伴（她设想养一只红毛猎犬来想起它）。"
+  ],
+  "numbers_dates": [
+    "altercation with Hudson 已过三天（three days）",
+    "离必须离开 Whisper Haven 还剩四天（four days）",
+    "Three weeks ago 她还不想留下",
+    "For two days 她靠经营书店压住现实",
+    "Isla 去大陆登记 GP 已是三小时前（three hours ago）",
+    "当天是 Saturday",
+    "“A few days ago” 她以为未来在这里；“This morning” 她已接受必须走"
+  ]
+}
