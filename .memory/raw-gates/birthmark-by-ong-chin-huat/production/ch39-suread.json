@@ -1,0 +1,61 @@
+{
+ "book": "birthmark-by-ong-chin-huat",
+ "chapter": "ch39",
+ "text": "notes/books/novels/birthmark-by-ong-chin-huat/text/ch39_chapter_39_nicole.txt",
+ "facts": [
+  {
+   "fact": "Sunday dinner remains a ritual her parents insist on even after she moved out; it is their way of pretending nothing changed.",
+   "anchor": "Sunday dinner had always been a constant in Nicole’s week, one of the few remaining rituals her parents insisted on even after she had moved out.",
+   "start": 22,
+   "end": 167
+  },
+  {
+   "fact": "The house looks and smells the same, comforting once, but tonight something feels wrong.",
+   "anchor": "The gate creaked faintly when she pushed it open, the porch light cast its familiar yellow glow, and she could already smell the soy sauce, ginger, and sesame oil wafting out. Comforting, once. Tonight, something felt wrong, and she couldn’t say why.",
+   "start": 426,
+   "end": 676
+  },
+  {
+   "fact": "Silas is already there, sprawled on the sofa scrolling his phone.",
+   "anchor": "Silas was already there.",
+   "start": 679,
+   "end": 703
+  },
+  {
+   "fact": "She studies Silas's eyes and jaw, feeling an unfamiliar distance.",
+   "anchor": "She caught herself studying the shape of his eyes, the line of his jaw, wondering things she had never wondered before.",
+   "start": 1319,
+   "end": 1438
+  },
+  {
+   "fact": "Her father comes down with an assessing gaze and takes his seat at the head of the table.",
+   "anchor": "Her father followed, coming down the stairs, his expression neutral and his gaze brief and assessing before taking his seat at the head of the long dining table.",
+   "start": 1654,
+   "end": 1815
+  },
+  {
+   "fact": "Ayu, their Indonesian helper, brings steamed fish and urges her to eat more.",
+   "anchor": "Ayu, their Indonesian helper who had seen both Silas and Nicole grow up, walked out of the kitchen holding a large dish of steamed fish.",
+   "start": 1957,
+   "end": 2093
+  },
+  {
+   "fact": "Nicole casually asks whether she had siblings before being adopted.",
+   "anchor": "‘Mum,’ Nicole said at last, keeping her voice casual. ‘Did I have any siblings? When I was born, I mean. Before you adopted me.’",
+   "start": 3113,
+   "end": 3241
+  },
+  {
+   "fact": "Her father interrupts sharply: that is not important, why talk about it now.",
+   "anchor": "‘That’s not important,’ her father interrupted, sharper than necessary. ‘Why are we talking about this now?’",
+   "start": 3574,
+   "end": 3682
+  },
+  {
+   "fact": "Her mother begins to say things were difficult back then.",
+   "anchor": "‘There were … things that were difficult back then,’ she said softly.",
+   "start": 3902,
+   "end": 3971
+  }
+ ]
+}

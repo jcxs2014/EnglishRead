@@ -45,8 +45,8 @@
 | 35 | ch35 | Chapter 35 | Li Yen | 881 | 已写 | 6b5a8c5ba |
 | 36 | ch36 | Chapter 36 | Nicole | 497 | 已写 | 5a2a9c426 |
 | 37 | ch37 | Chapter 37 | Li Yen | 807 | 已写 | 0ef83767d |
-| 38 | ch38 | Chapter 38 | Nicole | 638 | 已写 | |
-| 39 | ch39 | Chapter 39 | Nicole | 1007 | 待写 |  |
+| 38 | ch38 | Chapter 38 | Nicole | 638 | 已写 | 702b8f387 |
+| 39 | ch39 | Chapter 39 | Nicole | 1007 | 已写 | |
 | 40 | ch40 | Chapter 40 | Li Yen | 745 | 待写 |  |
 | 41 | ch41 | Chapter 41 | Nicole | 580 | 待写 |  |
 | 42 | ch42 | Chapter 42 | Silas | 553 | 待写 |  |
