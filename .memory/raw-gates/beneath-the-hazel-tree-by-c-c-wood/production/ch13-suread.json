@@ -4,70 +4,52 @@
  "text": "notes/books/novels/beneath-the-hazel-tree-by-c-c-wood/text/ch13_chapter_13.txt",
  "facts": [
   {
-   "fact": "Cael 答应与 Ewan 共享 Ella，认为这是同时留住弟弟与未婚妻的唯一办法。",
-   "anchor": "I’d promised Ewan that I would share her. It was the only way I could keep both my brother and the woman who would be my wife.",
+   "fact": "Cael 承认自己已向弟弟 Ewan 承诺共享 Ella，并把这条约定当作同时留住弟弟与未婚妻的唯一办法。",
+   "anchor": "I’d promised Ewan that I would share her.",
    "start": 529,
-   "end": 655
+   "end": 570
   },
   {
-   "fact": "Cael 判断：若 Ella 不能同时拥有他们两人，她将谁都没有。",
-   "anchor": "If she could not have us both, my little Ella would have neither of us.",
-   "start": 724,
-   "end": 795
+   "fact": "Cael 昨夜先去了 Ella 的房间才发现她不在，走到走廊去敲 Ewan 的门时听见两人在房中亲热。",
+   "anchor": "Until I realized she was in Ewan’s room rather than her own.",
+   "start": 1518,
+   "end": 1578
   },
   {
-   "fact": "Cael 昨晚进 Ella 房间本想与她同睡，却发现她不在。",
-   "anchor": "“I came in here last night, planning to sleep in your bed with you. But you weren’t here.",
-   "start": 3943,
-   "end": 4032
+   "fact": "清晨 Ella 只穿着薄内衣、抱着裙子溜回卧室，发现 Cael 躺在她床上后出声质问。",
+   "anchor": "Cael, what are you doing in my room?",
+   "start": 1118,
+   "end": 1154
   },
   {
-   "fact": "Cael 去找她时，从弟弟房里听见她的声音。",
-   "anchor": "When I went looking for you, I heard your voice from my brother’s room.",
-   "start": 4033,
-   "end": 4104
+   "fact": "在 Cael 的追问下，Ella 说出 Ewan 用嘴和舌取悦她，并承认自己因此高潮。",
+   "anchor": "He used his mouth and tongue",
+   "start": 5727,
+   "end": 5755
   },
   {
-   "fact": "Cael 认为 Ella 多年来在他们面前压抑自己的想法与感受。",
-   "anchor": "Our little Ella spent too many years suppressing her thoughts and feelings around us.",
-   "start": 4398,
-   "end": 4483
+   "fact": "Ewan 不敲门便推门进屋，用受伤的语气问 Ella 为什么没等他醒来就离开。",
+   "anchor": "Why did you leave before I woke up?",
+   "start": 6434,
+   "end": 6469
   },
   {
-   "fact": "Cael 认为这个习惯是他们兄弟造成的，该由他们帮她改掉。",
-   "anchor": "Since my brother and I were responsible for that habit of hers, it was up to us to help her break it.",
-   "start": 4486,
-   "end": 4587
+   "fact": "Ella 解释她要先照料牲口、再给 Felicity 送早饭，一向起得这么早。",
+   "anchor": "I have to take care of the animals before I take Felicity her breakfast",
+   "start": 6532,
+   "end": 6603
   },
   {
-   "fact": "Cael 让她清阁楼时没意识到她在宅子里本来做了多少活。",
-   "anchor": "I hadn’t realized how much Ella was doing around the manor when I asked her to clean out the attic.",
-   "start": 6833,
-   "end": 6932
+   "fact": "Cael 想起是自己派 Ella 清理阁楼，意识到给她本就繁忙的日程又加了重活而心生愧疚。",
+   "anchor": "when I asked her to clean out the attic",
+   "start": 6892,
+   "end": 6931
   },
   {
-   "fact": "Cael 意识到自己给她排满的日子又加了活，感到愧疚。",
-   "anchor": "Guilt pierced me when I realized how much work I’d added to her already busy schedule.",
-   "start": 6933,
-   "end": 7019
-  },
-  {
-   "fact": "Ella 要求他们别在没问过她的情况下决定她的人生。",
-   "anchor": "“Don’t make any decisions regarding my life without talking to me first.”",
-   "start": 7862,
-   "end": 7935
-  },
-  {
-   "fact": "Cael 看到她这股劲头，笑了。",
-   "anchor": "A smile tugged at my mouth. There was the spark I wanted to see in her.",
-   "start": 7938,
-   "end": 8009
-  },
-  {
-   "fact": "Cael 自嘲：他清楚自己做的正是 Ella 叫他别做的事。",
-   "anchor": "I chuckled to myself at the thought, knowing Ella would point out that I was doing exactly what she told me not to.",
-   "start": 9347,
-   "end": 9462
+   "fact": "Ella 下床去换衣服前立下规矩，要求两人不得未经她同意就决定她的生活，Ewan 答应“不会”。",
+   "anchor": "Don’t make any decisions regarding my life without talking to me first.",
+   "start": 7863,
+   "end": 7934
   }
  ]
 }

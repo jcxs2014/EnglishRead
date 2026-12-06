@@ -4,70 +4,52 @@
  "text": "notes/books/novels/beneath-the-hazel-tree-by-c-c-wood/text/ch22_chapter_22.txt",
  "facts": [
   {
-   "fact": "Cael 带 Ella 走进舞会人群时后颈发麻。",
-   "anchor": "The back of my neck tingled fiercely as I guided Ella through the throng of young men and ladies at the ball.",
-   "start": 71,
-   "end": 180
-  },
-  {
-   "fact": "舞会上没人戴面具，人人欢笑，不知道今晚将发生什么。",
-   "anchor": "No one wore masks, and everyone was smiling and laughing, completely unaware of what was about to happen tonight.",
-   "start": 181,
-   "end": 294
-  },
-  {
-   "fact": "Ella 今晚像王后一样端庄美丽。",
-   "anchor": "She looked as regal and beautiful as any queen tonight.",
-   "start": 726,
-   "end": 781
-  },
-  {
-   "fact": "Ewan 进场后立刻消失在人群里。",
-   "anchor": "Ewan walked in with us and immediately vanished into the crowd despite how tall he was.",
+   "fact": "舞会入场时，埃文随凯尔与艾拉一同进门，随即消失在人堆里（他个子虽高也很快看不见了）。",
+   "anchor": "Ewan walked in with us and immediately vanished into the crowd",
    "start": 1051,
-   "end": 1138
+   "end": 1113
   },
   {
-   "fact": "国王宣布王子未婚妻是 Pylan 男爵之女 Eliza Strayer。",
-   "anchor": "We are so pleased to introduce Lady Eliza Strayer, daughter of the Baron of Pylan!”",
+   "fact": "艾拉拒绝到后场桌边坐下，理由是这双舞鞋磨脚，她打算等宣布结束再坐。",
+   "anchor": "These slippers are hurting my feet.",
+   "start": 1831,
+   "end": 1866
+  },
+  {
+   "fact": "国王罗兰在台上宣布：未来的王妃是派兰男爵之女伊莱扎·斯特雷耶小姐（Lady Eliza Strayer）。",
+   "anchor": "We are so pleased to introduce Lady Eliza Strayer, daughter of the Baron of Pylan",
    "start": 3695,
-   "end": 3778
+   "end": 3776
   },
   {
-   "fact": "Eliza 脸上平静，但手紧绷，王子把她的手指攥得关节发白。",
-   "anchor": "The girl’s face was serene, even pleased, but I could see the tension in her hand and the way the prince gripped her fingers so hard his knuckles turned white.",
-   "start": 4056,
-   "end": 4215
+   "fact": "伊莱扎看上去不超过十九岁、高瘦，亲自走上高台；这一次埃德蒙王子当众做出搀扶的姿态。",
+   "anchor": "a tall, slim young woman who couldn’t be more than nineteen climbed the stairs to the dais",
+   "start": 3843,
+   "end": 3933
   },
   {
-   "fact": "Cael 看见 Eliza 把鞋跟踩到王子脚趾上，忍住了笑。",
-   "anchor": "My eyes narrowed, but I bit back a smile when the girl shifted her foot and put her heel on his toe.",
-   "start": 4218,
-   "end": 4318
+   "fact": "伊莱扎把重心移到脚上、用鞋跟踩住王子脚趾，王子这才松开了过紧的抓握。",
+   "anchor": "the girl shifted her foot and put her heel on his toe",
+   "start": 4264,
+   "end": 4317
   },
   {
-   "fact": "Cael 说 Ella 进了洗手间，应该很快就出来。",
-   "anchor": "“She’s in the powder room. She went inside a while ago so I’m sure she’ll be out in a moment.”",
-   "start": 6203,
-   "end": 6297
+   "fact": "凯尔把艾拉送到女盥洗室门口，答应就在门外原地等。",
+   "anchor": "I’ll wait right here",
+   "start": 5636,
+   "end": 5656
   },
   {
-   "fact": "出来的女士说洗手间里没有别人。",
-   "anchor": "“There was no one else in there,” she said, backing away from me.",
-   "start": 7101,
-   "end": 7166
+   "fact": "一名从盥洗室出来的女子告诉凯尔和埃文：里面只有她们三个人，没有别人。",
+   "anchor": "There were only three of us in there. No one else.",
+   "start": 7526,
+   "end": 7576
   },
   {
-   "fact": "柜子底下几乎藏着一只小小的舞鞋。",
-   "anchor": "There, almost hidden beneath the cabinet, was a single, tiny slipper.",
-   "start": 8115,
-   "end": 8184
-  },
-  {
-   "fact": "Ella 像凭空消失了。",
-   "anchor": "It was as if she’d vanished into thin air.",
-   "start": 8325,
-   "end": 8367
+   "fact": "两人搜遍盥洗室与放清洁用品的壁橱都不见艾拉，最后在洗手台柜子底下找到她的一只小舞鞋，此外再无她来过的痕迹。",
+   "anchor": "almost hidden beneath the cabinet, was a single, tiny slipper",
+   "start": 8122,
+   "end": 8183
   }
  ]
 }

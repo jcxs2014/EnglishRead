@@ -4,70 +4,52 @@
  "text": "notes/books/novels/beneath-the-hazel-tree-by-c-c-wood/text/ch20_chapter_20.txt",
  "facts": [
   {
-   "fact": "春光明媚，Ewan 却皱着眉。",
-   "anchor": "Though it was a beautiful spring day, I scowled.",
-   "start": 71,
-   "end": 119
+   "fact": "凯尔闯进浴室，手指间晃着贝雷斯顿公爵的来信，告知约翰·克莱莫尔要见他们兄弟二人。",
+   "anchor": "Cael had barged in, the missive dangling from his fingers, stating that John Claymore wanted to see us.",
+   "start": 671,
+   "end": 774
   },
   {
-   "fact": "Ewan 只想回家，回到 Cael 床上、回到 Ella 身边。",
-   "anchor": "I, however, wanted to be back home. In Cael’s bed with my little sparrow.",
-   "start": 205,
-   "end": 278
+   "fact": "尤恩匆匆穿戴好，给艾拉留了一张字条，写明他和凯尔两个小时后回来。",
+   "anchor": "So, I’d hurriedly dressed and taken a moment to write a note for Ella, telling her that Cael and I would be back in a couple of hours.",
+   "start": 925,
+   "end": 1059
   },
   {
-   "fact": "兄弟俩骑马约二十分钟到一座废弃农场。",
-   "anchor": "There was an abandoned farm about a twenty-minute ride from our estate.",
-   "start": 1502,
-   "end": 1573
+   "fact": "收到公爵来信后半小时内，兄弟俩备好马，骑马离开村子，前往约二十分钟路程外一座废弃农场的谷仓。",
+   "anchor": "Within a half hour of receiving the duke’s message, my brother and I had our horses saddled, and we were riding further away from the village.",
+   "start": 1357,
+   "end": 1499
   },
   {
-   "fact": "谷仓破败将朽，正好作秘密会面处。",
-   "anchor": "The barn was dilapidated and nearly rotting, but it provided the perfect clandestine meeting place.",
-   "start": 1681,
-   "end": 1780
+   "fact": "公爵在谷仓里告诉兄弟俩：他已被自己的一名手下出卖，国王（他的兄弟）正在搜捕他，因此必须在当晚、即节庆最后一天动手。",
+   "anchor": "I’ve been betrayed by one of my men",
+   "start": 4846,
+   "end": 4881
   },
   {
-   "fact": "公爵说自己被一名手下出卖，国王正在搜捕他。",
-   "anchor": "“I’ve been betrayed by one of my men,” the duke stated. “My brother is searching for me right now.",
-   "start": 4845,
-   "end": 4943
-  },
-  {
-   "fact": "公爵说必须今晚动手，节庆最后一天是唯一机会。",
-   "anchor": "We must make our move tonight. The final day of the festival will be our only opportunity.",
-   "start": 4944,
-   "end": 5034
-  },
-  {
-   "fact": "公爵说若 Ella 不到场，王子已安排把她带走。",
-   "anchor": "“I told you, if she does not arrive, the prince has already arranged for her to be taken.",
-   "start": 6428,
-   "end": 6517
-  },
-  {
-   "fact": "公爵说九点前 Ella 不出门，就有人进屋把她带走。",
+   "fact": "公爵警告：若艾拉九点前不动身去舞会，今晚屋外会有国王的人进屋把她从宅邸带走。",
    "anchor": "There will be a man outside your home tonight with instructions to go inside and remove her from the manor if she does not leave for the ball by nine.",
    "start": 6518,
    "end": 6668
   },
   {
-   "fact": "Ewan 要 Cael 今晚整夜守着 Ella，不许离开一臂之距。",
-   "anchor": "I turned to Cael. “You will have to remain with her tonight. You cannot allow her out of arm’s reach.”",
-   "start": 7077,
-   "end": 7179
+   "fact": "尤恩命令凯尔当晚寸步不离守着艾拉，不许她离开一臂之距。",
+   "anchor": "You will have to remain with her tonight. You cannot allow her out of arm’s reach.",
+   "start": 7096,
+   "end": 7178
   },
   {
-   "fact": "Ewan 对公爵说他不是为公爵、是为王国而做。",
-   "anchor": "“I’m not doing it for you. I’m doing it for the kingdom.",
-   "start": 7531,
-   "end": 7587
+   "fact": "尤恩叮嘱公爵：等他们离开十五分钟后再出谷仓，由他先去林中侦察是否有人跟踪，安全就吹口哨为号。",
+   "anchor": "Wait fifteen minutes after we leave before you exit the barn.",
+   "start": 7987,
+   "end": 8048
   },
   {
-   "fact": "兄弟俩要赶回家，商量如何在犯叛国罪的同时护住 Ella。",
-   "anchor": "Cael and I needed to get home and determine how we would keep our woman safe while we committed high treason.",
-   "start": 9307,
-   "end": 9416
+   "fact": "尤恩侦察时看到公爵只带了三名手下，神色警觉且无可疑举动，随后吹了一声短促尖哨示意安全，与凯尔返家。",
+   "anchor": "There were only three of them, and they seemed alert and weren’t behaving suspiciously.",
+   "start": 8799,
+   "end": 8886
   }
  ]
 }

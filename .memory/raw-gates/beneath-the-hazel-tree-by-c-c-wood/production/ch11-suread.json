@@ -4,94 +4,52 @@
  "text": "notes/books/novels/beneath-the-hazel-tree-by-c-c-wood/text/ch11_chapter_11.txt",
  "facts": [
   {
-   "fact": "Ella 与 Edmund 王子跳了几小时舞，脚痛腿软。",
-   "anchor": "My feet ached from dancing for hours with Prince Edmund.",
-   "start": 181,
-   "end": 237
-  },
-  {
-   "fact": "Ella 不敢爬棚架，怕累坏的双腿撑不住摔伤。",
-   "anchor": "If I fell from the wooden lattice that held the vines, the likelihood that I would seriously injure myself was high.",
-   "start": 273,
-   "end": 389
-  },
-  {
-   "fact": "Ella 把一把备用钥匙藏在厨房门边松动的砖后。",
+   "fact": "艾拉（Ellandra）深夜从舞会归来，因双腿疲惫无法爬藤架，改走厨房侧门，从门旁松动砖块后取出私藏的备用钥匙开门进屋。",
    "anchor": "I kept a spare one hidden behind a loose brick beside the door.",
    "start": 842,
    "end": 905
   },
   {
-   "fact": "Ewan 在走廊捂住 Ella 的嘴，把她拖进自己房间；她闻到熟悉的气味后没有挣扎。",
-   "anchor": "I sucked in a breath to scream, but a familiar spicy scent penetrated my panic. I didn’t resist as Ewan dragged me across the hall and into his room.",
-   "start": 2187,
+   "fact": "她在楼梯口被伊万（Ewan）从背后抓住，一手捂嘴一手揽腰，认出他熟悉的气味后没有反抗，被他拖过走廊进了他的房间。",
+   "anchor": "I didn’t resist as Ewan dragged me across the hall and into his room.",
+   "start": 2267,
    "end": 2336
   },
   {
-   "fact": "Ewan 把钥匙揣进口袋，用会变色的淡褐色眼睛看着她后退。",
-   "anchor": "I watched as he dropped the key in his pocket, his changeable hazel eyes staring at me as I backed away.",
-   "start": 2552,
-   "end": 2656
+   "fact": "伊万反锁房门、把钥匙收进口袋后拦住她的坦白，告知他已与凯尔（Cael）谈过并达成一致：不会逼她在兄弟二人之间做选择。",
+   "anchor": "Cael and I talked earlier. I know what happened last night, and I know how my brother feels about you. He and I have come to an agreement. We won’t ask you to choose…",
+   "start": 6264,
+   "end": 6430
   },
   {
-   "fact": "今晚 Ewan 的眼睛像从蓝变绿，强烈得几乎发光。",
-   "anchor": "But tonight, his eyes seemed to shift from blue to green and were so intense they almost glowed.",
-   "start": 3707,
-   "end": 3803
-  },
-  {
-   "fact": "Ewan 说兄弟俩已谈过并达成约定，不会逼她选择。",
-   "anchor": "“Cael and I talked earlier. I know what happened last night, and I know how my brother feels about you. He and I have come to an agreement. We won’t ask you to choose…”",
-   "start": 6263,
-   "end": 6431
-  },
-  {
-   "fact": "Ewan 让她若不回应他的感情就现在说清楚。",
-   "anchor": "“But if you don’t return my affections, please tell me now.”",
-   "start": 6443,
-   "end": 6503
-  },
-  {
-   "fact": "Ella 承认自己在两人之间选不出来，对两人都有感情。",
-   "anchor": "“I couldn’t choose between the two of you,” I admitted. “I have… feelings for both of you.",
-   "start": 6583,
-   "end": 6673
-  },
-  {
-   "fact": "Ewan 本想在她十八岁时表白，Cael 提醒会被众人严判。",
-   "anchor": "“I wanted to declare my intentions when you turned eighteen, but Cael reminded me that we would be judged harshly if we pursued you.",
-   "start": 7207,
+   "fact": "伊万解释多年疏远的真正原因：他本打算在她满十八岁时表明心意，但凯尔提醒他们会被同辈苛责、她也会被连带排斥。",
+   "anchor": "I wanted to declare my intentions when you turned eighteen, but Cael reminded me that we would be judged harshly if we pursued you.",
+   "start": 7208,
    "end": 7339
   },
   {
-   "fact": "Ella 说自己除了仆人没有朋友、不参加宴会、没有追求者，没什么可失去。",
-   "anchor": "“Cost? I have no friends other than our staff, Ewan. I do not attend parties. I have no potential suitors. I have nothing to lose.”",
-   "start": 8405,
-   "end": 8536
+   "fact": "艾拉承认自己无法在兄弟二人之间抉择，对他们两人都有感情。",
+   "anchor": "I have… feelings for both of you.",
+   "start": 6640,
+   "end": 6673
   },
   {
-   "fact": "Ella 指责两人把她关在屋里近十年。",
-   "anchor": "“I never had a chance to find out,” I snapped. “You and Cael have kept me locked in this house for nearly a decade!”",
-   "start": 8735,
-   "end": 8851
+   "fact": "她推开伊万，控诉他和凯尔近十年把她关在这栋宅子里，使她既无朋友也无社交。",
+   "anchor": "You and Cael have kept me locked in this house for nearly a decade!",
+   "start": 8783,
+   "end": 8850
   },
   {
-   "fact": "Ewan 认错，答应带她去任何想去的地方。",
-   "anchor": "“You’re right, I would have. And now that I know, I promise that I will take you anywhere you might want to go.",
-   "start": 8999,
+   "fact": "伊万道歉并承诺今后带她去任何她想去的地方，不再拒绝宴会与舞会的邀请。",
+   "anchor": "I promise that I will take you anywhere you might want to go.",
+   "start": 9049,
    "end": 9110
   },
   {
-   "fact": "Ella 说只要他不再那样对待她，她就原谅。",
-   "anchor": "“I will forgive you as long as you never treat me like that again.",
-   "start": 9809,
-   "end": 9875
-  },
-  {
-   "fact": "Ewan 请求她今晚留下，哪怕只是抱着她。",
-   "anchor": "“Will you stay with me tonight?” he asked, cradling me closer. “Even if all I do is hold you, I want to be near you.”",
-   "start": 10131,
-   "end": 10248
+   "fact": "章末伊万请求她今晚留下陪他，哪怕只是抱着她。",
+   "anchor": "Will you stay with me tonight?",
+   "start": 10132,
+   "end": 10162
   }
  ]
 }

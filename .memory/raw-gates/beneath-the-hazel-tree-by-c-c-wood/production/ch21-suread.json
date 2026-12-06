@@ -4,79 +4,49 @@
  "text": "notes/books/novels/beneath-the-hazel-tree-by-c-c-wood/text/ch21_chapter_21.txt",
  "facts": [
   {
-   "fact": "Cael 说 Alice 并非她家人所称的病死。",
-   "anchor": "She wasn’t taken by illness, as her family stated.",
-   "start": 1785,
-   "end": 1835
+   "fact": "Cael 反锁房门挡在门口，当面告诉 Ella 王子表面迷人实则以凌虐女性为乐。",
+   "anchor": "“But he is cruel and enjoys committing evils against women.”",
+   "start": 1039,
+   "end": 1099
   },
   {
-   "fact": "Cael 说王子把 Alice 折磨数日后杀害、弃尸如垃圾。",
+   "fact": "Cael 揭穿前未婚妻 Alice 并非家族所称病死：王子折磨她数日后杀死并把尸体像垃圾一样丢弃。",
    "anchor": "He hurt her badly. For days. Then, he killed her and threw her corpse away like trash.",
    "start": 1902,
    "end": 1988
   },
   {
-   "fact": "Cael 说王子与国王十年间害过许多女人。",
-   "anchor": "“The prince and king have harmed a great many women in the past decade,” Cael continued.",
-   "start": 2552,
-   "end": 2640
+   "fact": "Ewan 承认是国王的弟弟（公爵）亲自请他出手相助。",
+   "anchor": "“Because he asked for my help,” Ewan said.",
+   "start": 3124,
+   "end": 3166
   },
   {
-   "fact": "Cael 说因此国王的弟弟决定干预。",
-   "anchor": "Because of that, the king’s brother has decided to intervene.",
-   "start": 2690,
-   "end": 2751
+   "fact": "Ella 从两人紧绷的沉默中读出：国王的弟弟要夺王位，唯一办法是杀掉国王及其继承人。",
+   "anchor": "The king’s brother intended to take the throne.",
+   "start": 2851,
+   "end": 2898
   },
   {
-   "fact": "Ewan 说 Ella 被王子看中，成了下一个目标。",
-   "anchor": "“Because you caught the prince’s eye, he has chosen you as his next victim.",
-   "start": 3451,
-   "end": 3526
-  },
-  {
-   "fact": "Ewan 说若 Ella 不去最后一场舞会，今晚就有人从宅子把她绑走。",
+   "fact": "Ewan 告知 Ella 因她引起王子注意已被选为下一个受害者，若今晚不出席闭幕舞会，王子已备好从庄园绑走她的计划。",
    "anchor": "He already has a plan in place to abduct you from the manor tonight if you do not attend the final ball of the festival.",
    "start": 3605,
    "end": 3725
   },
   {
-   "fact": "Ewan 说王子打算像对 Alice 那样对 Ella。",
-   "anchor": "He fully intends to do to you what he did to Alice.",
-   "start": 3726,
-   "end": 3777
+   "fact": "Ewan 压低声音断言：阻止王子的唯一办法就是杀了他。",
+   "anchor": "“The only way to stop him is to kill him,” Ewan stated",
+   "start": 3874,
+   "end": 3928
   },
   {
-   "fact": "Ella 脱口说他们不能死，她不能失去任何一个。",
-   "anchor": "“You can’t die.” The words burst out of my mouth, blunt and shrill. “I can’t lose either of you.”",
-   "start": 4076,
-   "end": 4173
+   "fact": "Cael 以「让大家知道她受他们保护」为由把镶碎钻的绿宝石订婚戒指戴到 Ella 手上，Ella 答应整晚戴着。",
+   "anchor": "He lifted my hand and slid the ring on my finger.",
+   "start": 5961,
+   "end": 6010
   },
   {
-   "fact": "Cael 把一枚绿宝石订婚戒指给 Ella。",
-   "anchor": "“Your engagement ring.”",
-   "start": 5496,
-   "end": 5519
-  },
-  {
-   "fact": "Cael 说戒指让所有人知道她在他们的保护之下，包括国王与王子。",
-   "anchor": "It shows everyone you’re under our protection, including the king and the prince.",
-   "start": 5686,
-   "end": 5767
-  },
-  {
-   "fact": "Cael 说自己爱她，只是不像 Ewan 那样外露，她是他唯一爱过的女人。",
-   "anchor": "“I love you, too, you know. I know I don’t show it the way that Ewan does, that I’m not as open or affectionate, but it’s still true. You are the only woman I’ve ever loved.”",
-   "start": 7013,
-   "end": 7187
-  },
-  {
-   "fact": "Ella 看出两人故意穿得与她相配，想让别人知道他们是一体。",
-   "anchor": "They wanted others to know that we were a unit—that we belonged together.",
-   "start": 8126,
-   "end": 8199
-  },
-  {
-   "fact": "事后旁白：她该听心里那个声音的。",
+   "fact": "出发前 Cael 说约四小时后一切结束、回来就睡觉，Ella 心里不信；叙述者回望点明她本该听从这个不安的直觉（计划落空）。",
    "anchor": "It turned out I should have listened to that voice.",
    "start": 8993,
    "end": 9044

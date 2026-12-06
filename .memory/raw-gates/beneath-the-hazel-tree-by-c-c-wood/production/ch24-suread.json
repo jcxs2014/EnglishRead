@@ -4,76 +4,52 @@
  "text": "notes/books/novels/beneath-the-hazel-tree-by-c-c-wood/text/ch24_chapter_24.txt",
  "facts": [
   {
-   "fact": "Cael 叫 Ewan 别再玩弄王子，说他把 Ella 吓到了。",
+   "fact": "凯尔出声制止伊万继续戏耍埃德蒙，理由是这样会把埃拉吓着。",
    "anchor": "“Stop toying with him, Ewan. You’re scaring Ella.”",
    "start": 152,
    "end": 202
   },
   {
-   "fact": "Ewan 弹开右手戒指，露出短针。",
-   "anchor": "Sighing, I flicked my thumb against the ring I wore on my right hand, revealing the short needle.",
-   "start": 385,
-   "end": 482
+   "fact": "埃德蒙扬言要当着埃拉的面杀死伊万和凯尔，并在两人的尸体旁占有她。",
+   "anchor": "“She should be frightened. I’m going to kill both of you in front of her and fuck her next to your corpses.”",
+   "start": 561,
+   "end": 669
   },
   {
-   "fact": "Ewan 讥讽王子练格斗的时间远不如折磨女人的时间多。",
-   "anchor": "It appeared the prince spent a lot less time in fight training than he did in the torture of young women.",
-   "start": 1107,
-   "end": 1212
+   "fact": "伊万把藏在戒指里的短针扎进埃德蒙头皮，抓住他的后脑把他摔向一侧，同时扫倒他的双腿。",
+   "anchor": "I felt the needle sink into his scalp as I used my hold on the base of his skull to throw him sideways as I swept his feet from beneath him.",
+   "start": 1684,
+   "end": 1824
   },
   {
-   "fact": "Ewan 告诉王子毒效很快会发作。",
-   "anchor": "“You’re going to feel the effects of the poison soon.",
-   "start": 2338,
-   "end": 2391
+   "fact": "伊万告诉埃德蒙：为了让王国相信王子一家染上急病、在一两个小时内全部死掉，必须有人做出牺牲；并称连御医也验不出毒。",
+   "anchor": "Sacrifices had to be made to convince the kingdom that your family contracted a deadly illness that progressed quickly and killed you all within an hour or two.",
+   "start": 2501,
+   "end": 2661
   },
   {
-   "fact": "Ewan 说遗憾毒发不会像王子应得的那样久、那样痛。",
-   "anchor": "I regret that it won’t be as prolonged and painful as what you deserve.",
-   "start": 2429,
-   "end": 2500
+   "fact": "埃德蒙抽搐、全身泛红、毛孔渗血，片刻后喉咙发出一声湿响，咽下最后一口气。",
+   "anchor": "In a few short moments, his agony was over, and the final breath left his body with a wet gurgle.",
+   "start": 3352,
+   "end": 3449
   },
   {
-   "fact": "毒药的效果几乎完美模仿血热病的症状。",
-   "anchor": "its effects mimicked the symptoms of a blood fever almost perfectly.",
-   "start": 3281,
-   "end": 3349
+   "fact": "凯尔翻找埃德蒙的衣柜，取出一件还系着缎带、显然从未穿过的睡袍，拿来把埃拉裹紧。",
+   "anchor": "My brother was rummaging through Edmund’s wardrobe and pulled out a dressing gown still bound by ribbon.",
+   "start": 3932,
+   "end": 4036
   },
   {
-   "fact": "Ella 被绑在床上、衣服被割开的景象会缠着 Ewan 一辈子。",
-   "anchor": "The sight of her bound to that bed with her clothing cut from her sweet body would haunt me for the rest of my life.",
-   "start": 3750,
-   "end": 3866
-  },
-  {
-   "fact": "Ewan 抱紧 Ella，发誓永远会来找她。",
-   "anchor": "My grip on her tightened. “I will always come for you,” I vowed.",
-   "start": 4365,
+   "fact": "伊万跪下把埃拉抱到胸前、问她是否还好，并向她发誓永远会来找她。",
+   "anchor": "“I will always come for you,” I vowed.",
+   "start": 4391,
    "end": 4429
   },
   {
-   "fact": "Ewan 说从带他们进王子房间的同一条密道离开。",
-   "anchor": "“Through the same passageways that brought us into the prince’s chambers.",
+   "fact": "伊万说明撤退路线：走进入王子寝殿的同一条通道，那些隧道通向宫外，是王室与宫廷遇袭时的逃生路线；他还需去与公爵的人接头报任务完成。",
+   "anchor": "“Through the same passageways that brought us into the prince’s chambers. There are tunnels that lead away from the palace, escape routes for the royal family and the court should the castle be attacked.”",
    "start": 4761,
-   "end": 4834
-  },
-  {
-   "fact": "王宫有通往宫外的隧道，是王室遇袭时的逃生路。",
-   "anchor": "There are tunnels that lead away from the palace, escape routes for the royal family and the court should the castle be attacked.",
-   "start": 4835,
-   "end": 4964
-  },
-  {
-   "fact": "Ewan 站起来把 Ella 抱进怀里。",
-   "anchor": "I rose to my feet and scooped Ella into my arms.",
-   "start": 5149,
-   "end": 5197
-  },
-  {
-   "fact": "Ewan 需要确认她安全、大致没有受伤。",
-   "anchor": "I needed the reassurance that she was safe and relatively unharmed.",
-   "start": 5270,
-   "end": 5337
+   "end": 4965
   }
  ]
 }

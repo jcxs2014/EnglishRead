@@ -4,76 +4,52 @@
  "text": "notes/books/novels/beneath-the-hazel-tree-by-c-c-wood/text/ch14_chapter_14.txt",
  "facts": [
   {
-   "fact": "Ewan 承认把活堆给 Ella，是为了让她没空去宴会、也没机会遇见想嫁的人。",
-   "anchor": "We’d piled work on her so she wouldn’t ask to attend parties and dinners. So she wouldn’t meet a man she would want to marry.",
+   "fact": "埃拉趁埃文熟睡时从他床上溜走，没有弄醒他。",
+   "anchor": "My little sparrow managed to sneak out of my bed without waking me, something I didn’t expect her to do.",
+   "start": 71,
+   "end": 175
+  },
+  {
+   "fact": "埃文推开门，看见哥哥凯尔趴在埃拉身上，脸距她只有几英寸。",
+   "anchor": "My brother had been stretched out on top of my sparrow, his face only a few inches from her.",
+   "start": 570,
+   "end": 662
+  },
+  {
+   "fact": "埃文承认他和凯尔故意给埃拉堆满活计，好让她不提出去参加宴会和晚宴。",
+   "anchor": "We’d piled work on her so she wouldn’t ask to attend parties and dinners.",
    "start": 1226,
-   "end": 1351
+   "end": 1299
   },
   {
-   "fact": "Ewan 承认两人躲着她，是怕自己管不住手。",
-   "anchor": "Then, we avoided her because neither of us trusted that we could keep our hands off of her.",
-   "start": 1352,
-   "end": 1443
-  },
-  {
-   "fact": "Cael 同意再雇一个护士或女佣。",
-   "anchor": "“I agree. I’ll see about hiring another nurse or maid today.",
-   "start": 2341,
+   "fact": "早餐时凯尔说当天就去再雇一名护士或女仆，以分担埃拉的活。",
+   "anchor": "I’ll see about hiring another nurse or maid today.",
+   "start": 2351,
    "end": 2401
   },
   {
-   "fact": "Cael 要雇整夜守着母亲、直到白班护士回来的人。",
-   "anchor": "Someone to do more than ready Mother for bed, but to stay with her all night until the day nurse returns.",
-   "start": 2402,
-   "end": 2507
+   "fact": "凯尔告诉埃文，王室又要为埃德蒙王子办一场选妃节。",
+   "anchor": "Did you know the royal family is having another festival to find a wife for Prince Edmund?",
+   "start": 3157,
+   "end": 3247
   },
   {
-   "fact": "Ewan 说贵族不敢把女儿嫁给王子，因为他有杀死未婚妻的前科。",
-   "anchor": "“They’ll never be able to get him married off. None of the nobility will risk their daughters. Not since he has a habit of killing his fiancées.”",
-   "start": 3320,
-   "end": 3465
+   "fact": "凯尔收到贝雷斯顿公爵的来信，公爵要求当晚十一点见他们兄弟两人。",
+   "anchor": "The duke has requested our presence at eleven tonight.",
+   "start": 7125,
+   "end": 7179
   },
   {
-   "fact": "Ewan 承认替王室和一小圈贵族「处理问题」。",
-   "anchor": "“I… handle certain problems for the crown and a small coterie of nobility whose interests align with the king’s.”",
-   "start": 5689,
-   "end": 5802
-  },
-  {
-   "fact": "没人知道他们请进门的浪子是刺客。",
-   "anchor": "No one knew that they were inviting an assassin into their midst when they welcomed me into their balls and country homes for a house party.",
-   "start": 5906,
-   "end": 6046
-  },
-  {
-   "fact": "Cael 点破 Ewan 是替 John Claymore 做事的双面间谍。",
+   "fact": "凯尔当面推断出埃文在为约翰·克莱莫当双面间谍，埃文点头确认。",
    "anchor": "“You’re a double agent,” he murmured. “For John Claymore.”",
    "start": 6818,
    "end": 6876
   },
   {
-   "fact": "Cael 说在 Ella 的事上两人必须对等。",
-   "anchor": "“We need equal footing when it comes to her. You are just as important to her as I am.",
-   "start": 8790,
-   "end": 8876
-  },
-  {
-   "fact": "Cael 说若让她觉得必须选，她会把两人都丢下。",
-   "anchor": "If we make her feel as though she has to choose between us, even inadvertently, she will leave us both.",
-   "start": 8877,
-   "end": 8980
-  },
-  {
-   "fact": "Ewan 劝 Cael 对她软一点，别那么居高临下。",
-   "anchor": "“You need to be… softer with her sometimes. Less imperious.",
-   "start": 10739,
-   "end": 10798
-  },
-  {
-   "fact": "Ewan 指出两人谈了好几轮，却还没问过 Ella 想要什么。",
-   "anchor": "“We need to talk to Ella about what she wants. So far, you and I have had several conversations, but have you spoken to Ella about it?”",
-   "start": 11891,
-   "end": 12026
+   "fact": "兄弟俩商定次日晚溜进埃拉的房间，当面问她想要什么，以免被人听见。",
+   "anchor": "Or perhaps we should sneak into her room tomorrow night for the conversation, so we don’t risk someone overhearing.",
+   "start": 12177,
+   "end": 12292
   }
  ]
 }

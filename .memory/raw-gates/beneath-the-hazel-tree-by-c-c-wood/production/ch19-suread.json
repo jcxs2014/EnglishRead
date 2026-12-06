@@ -4,73 +4,49 @@
  "text": "notes/books/novels/beneath-the-hazel-tree-by-c-c-wood/text/ch19_chapter_19.txt",
  "facts": [
   {
-   "fact": "Ewan 在最后关头问 Ella 是否确定要做这件事。",
-   "anchor": "“Are you sure you want to do this, sparrow?” he asked.",
-   "start": 7425,
-   "end": 7479
+   "fact": "埃拉睡梦中被顶在腹部的东西弄醒，睁眼发现自己赤裸地躺在同样赤裸的凯尔怀里，背后还贴着尤恩。",
+   "anchor": "Something thick and hard nudged my belly, waking me from a sound sleep.",
+   "start": 71,
+   "end": 142
   },
   {
-   "fact": "Ella 心跳到几乎喘不上气，分不清是兴奋还是恐惧。",
-   "anchor": "My heart was pounding so hard that I could barely breathe, but I wasn’t sure if it was from excitement or trepidation.",
-   "start": 7880,
-   "end": 7998
+   "fact": "凯尔把埃拉从他弟弟身边挪开，抓住她的腰把她翻过身，让她面朝尤恩。",
+   "anchor": "Cael shifted me away from his brother, but before I could make my dissatisfaction known, he gripped my waist and turned me over, so I faced Ewan.",
+   "start": 1942,
+   "end": 2087
   },
   {
-   "fact": "Cael 要 Ella 用自己的声音回答。",
-   "anchor": "“Use your voice, Ella,” Cael encouraged.",
-   "start": 7547,
-   "end": 7587
+   "fact": "尤恩问埃拉是否确定要继续，埃拉只点头，凯尔要她出声回答，她才说出“我确定，我想要你”。",
+   "anchor": "Use your voice, Ella,",
+   "start": 7548,
+   "end": 7569
   },
   {
-   "fact": "Ella 出声确认自己确定、想要他。",
-   "anchor": "“Yes, I’m sure. I want you.”",
-   "start": 7590,
-   "end": 7618
+   "fact": "事后尤恩对埃拉说“我爱你，小麻雀”。",
+   "anchor": "I love you, sparrow.",
+   "start": 11457,
+   "end": 11477
   },
   {
-   "fact": "Ella 觉得 Ewan 看她的样子像世上再无别物。",
-   "anchor": "The expression on his face arrested my attention. He looked at me as though nothing else existed on earth.",
-   "start": 11200,
-   "end": 11306
-  },
-  {
-   "fact": "Ewan 轻轻而虔诚地吻她，让她觉得自己被珍视。",
-   "anchor": "Ewan leaned forward and kissed me gently. Reverently. When his mouth released mine, I felt treasured.",
-   "start": 11352,
-   "end": 11453
-  },
-  {
-   "fact": "Ewan 对 Ella 说「我爱你，小麻雀」。",
-   "anchor": "“I love you, sparrow.”",
-   "start": 11456,
-   "end": 11478
-  },
-  {
-   "fact": "Ella 想说自己也爱他，却喉咙紧得说不出口。",
-   "anchor": "I could barely breathe as his words penetrated the haze clouding my mind. I wanted to tell him that I loved him as well, but my throat was too tight to speak.",
-   "start": 11481,
-   "end": 11639
-  },
-  {
-   "fact": "Ella 太久没听见这三个字，自父亲去世那天起就没有。",
+   "fact": "埃拉自父亲去世那天起再没听过“我爱你”这句话，闻言落泪且说不出回应。",
    "anchor": "I hadn’t heard those words in so long. Not since the day my father died.",
    "start": 11722,
    "end": 11794
   },
   {
-   "fact": "Cael 替她裹上睡袍，她不确定该阻止他们替她做决定，还是沉醉于被照顾。",
-   "anchor": "As Cael found a dressing gown for me and wrapped me up, I wasn’t sure if I needed to stop them from making decisions for me or revel in the way they wanted to take care of me.",
-   "start": 15152,
-   "end": 15327
+   "fact": "尤恩随即告诉埃拉，他的哥哥凯尔需要她。",
+   "anchor": "My brother needs you, sparrow.",
+   "start": 12048,
+   "end": 12078
   },
   {
-   "fact": "Ella 多年来渴望有人爱她，想沉溺其中、让他们彻底接管自己。",
-   "anchor": "I’d longed for someone to love me for years. I wanted to wallow in it. To let them take over me completely.",
-   "start": 15328,
-   "end": 15435
+   "fact": "尤恩与凯尔分工，凯尔负责给埃拉洗澡、尤恩负责食物，之后回到原处会合，两人未等埃拉同意就行动。",
+   "anchor": "You handle the bath. I’ll handle the food, and we’ll meet back here.",
+   "start": 14942,
+   "end": 15010
   },
   {
-   "fact": "Ella 问自己能不能把心交给他们。",
+   "fact": "埃拉虽想沉溺于两人的照料，却担心他们厌倦或再次忽视自己，怀疑能否把心交给他们。",
    "anchor": "Could I trust them with my heart?",
    "start": 15553,
    "end": 15586
