@@ -1,6 +1,6 @@
 # Body Shop (K.A. Knight) · 任务表
 
-- 体裁：novels（言情 / 暗黑情感长篇，双 POV：Stevie 第一人称 + Grimm 第一人称）
+- 体裁：novels（言情 / 暗黑情感长篇，多 POV：Stevie / Keir（Grimm）/ Alistair 第一人称交替）
 - 结构：epub 51 章 + Epilogue；`text/` 52 件（ch01–ch52）；前置页与 Other Books 已剔
 - 语料：`verify_corpus PASS`（expect 52；anchors 每章=Stevie；FAIL 0 / WARN 0）；已剥每章首行 epub 锚点 id（`c5J` 类）
 - H1：`# NN. Chapter N`（ch52 用 `# 52. Epilogue`）；导航 5 项 / 精读 4 子项（novels profile）
@@ -9,13 +9,13 @@
 
 | 章 | 文件名 | 词数 | 内容 | 状态 | commit |
 |---|---|---|---|---|---|
-| ch01 | ch01 the body shop.md | 1408 | 餐厅摊牌/入行五年/大单出发 | 完工 | 待填 |
-| ch02 | — | 1741 | | 待写 | |
-| ch03 | — | 1548 | | 待写 | |
-| ch04 | — | 1885 | | 待写 | |
-| ch05 | — | 884 | | 待写 | |
-| ch06 | — | 3191 | | 待写 | |
-| ch07 | — | 2745 | | 待写 | |
+| ch01 | ch01 the body shop.md | 1408 | 餐厅摊牌/入行五年/大单出发 | 完工 | a04cada01 |
+| ch02 | ch02 the cleaners arrive.md | 1741 | 宅邸清理现场/局长来电/记住名字 | 完工 | ad86f0f82 |
+| ch03 | ch03 shockblade.md | 1548 | 前台调情/派清理衣物/夜战刀场 | 完工 | ad86f0f82 |
+| ch04 | ch04 mr vale.md | 1885 | 俱乐部杀 Andre/点名清理/Mr. Vale | 完工 | ad86f0f82 |
+| ch05 | ch05 following her.md | 884 | Alistair 夜跟/送果/拨头发 | 完工 | d9d03f338 |
+| ch06 | ch06 the back bay.md | 3191 | Vale 点名赴约/海盗装/黑话拒绝 | 完工 | d9d03f338 |
+| ch07 | ch07 alistair.md | 2745 | 游乐场约会/秋千接住我/街边黑车 | 完工 | d9d03f338 |
 | ch08 | — | 1646 | | 待写 | |
 | ch09 | — | 2305 | | 待写 | |
 | ch10 | — | 2312 | | 待写 | |
