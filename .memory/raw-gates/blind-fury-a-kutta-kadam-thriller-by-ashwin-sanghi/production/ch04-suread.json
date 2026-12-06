@@ -1,0 +1,55 @@
+{
+ "book": "blind-fury-a-kutta-kadam-thriller-by-ashwin-sanghi",
+ "chapter": "ch04",
+ "text": "notes/books/mystery-thriller/blind-fury-a-kutta-kadam-thriller-by-ashwin-sanghi/text/ch04_chapter_4.txt",
+ "facts": [
+  {
+   "fact": "Kadam 走进局长办公室，暗想这间屋子比他家还大。",
+   "anchor": "Saala, this room is bigger than my house",
+   "start": 20,
+   "end": 60
+  },
+  {
+   "fact": "Shinde 向 Kadam 与 Ketul 介绍 ACP Ulhas Sawant。",
+   "anchor": "Meet ACP Ulhas Sawant",
+   "start": 2039,
+   "end": 2060
+  },
+  {
+   "fact": "Sawant 说 Kadam 曾在警校给他们那一批讲课。",
+   "anchor": "You gave a lecture at the academy",
+   "start": 2214,
+   "end": 2247
+  },
+  {
+   "fact": "Sawant 列出同批学员时提到 Aryan Kamble，Kadam 内心一震但没有露怯。",
+   "anchor": "Aryan Kamble. The name landed like a sucker punch",
+   "start": 2525,
+   "end": 2574
+  },
+  {
+   "fact": "简报的第一名死者是 Kailash Jalan，五十二岁。",
+   "anchor": "Kailash Jalan, fifty-two",
+   "start": 3449,
+   "end": 3473
+  },
+  {
+   "fact": "Bhavnani 的尸体在 Sanjay Gandhi 国家公园被发现，Jalan 的在 Aarey Milk Colony。",
+   "anchor": "Bhavnani was found in Sanjay Gandhi National Park; Jalan in Aarey Milk Colony",
+   "start": 4280,
+   "end": 4357
+  },
+  {
+   "fact": "两起谋杀相隔六个月。",
+   "anchor": "The two murders are six months apart",
+   "start": 4446,
+   "end": 4482
+  },
+  {
+   "fact": "Kadam 问两案的尸检是否都由 Shirodkar 做，Sawant 回答是。",
+   "anchor": "Were both post-mortems done by Shirodkar?",
+   "start": 5229,
+   "end": 5270
+  }
+ ]
+}
