@@ -125,7 +125,17 @@ modified: "2026-12-06"
 
 **读者视角提示**：注意顺序——他先说「main reason」是确认她没死没跑，再说派对；关心在前，邀请在后。后文他当众替她圆火灾谎，是同一套逻辑的兑现。
 
-> **原句 12:** "She wasn’t ready to display the rest of her tattoos, so she wore thick black tights under the dress to cover her legs, and the lightweight cardigan to conceal the drawings on her arms. The garment hung too loosely so she tied the ends in a knot, and with her Doc Martens on, her look was complete."
+> **原句 12:** "‘Can I ask about your tattoos? Does the artist own the copyright?’ Remy blinked away her surprise. ‘What a strange question. Why would you ask that?’ ‘Because they’re stunning. I saw the ones on your back and shoulder yesterday when I was dressing your wound, and they gave me an idea for a jewellery design.’"
+
+**中文理解**：「能问问你的纹身吗？图案的版权属于纹身师吗？」Remy 吃了一惊。「这问题真怪。你为什么问这个？」「因为它们太美了。昨天给你处理伤口时，我看到你背和肩上的图案，它们给了我一个首饰设计的灵感。」
+
+**关键词**：the artist own the copyright / What a strange question / they’re stunning / an idea for a jewellery design
+
+**为什么这样写**：这是耳环的起点：Seb 不是随口夸她的纹身，而是把它们当成设计素材；作者让「他看见她的身体」与「他尊重她的创作」同时发生，既推进感情，也为第 11 章的银耳环埋下因果。
+
+**读者视角提示**：注意他先问「版权」再夸「stunning」——他要的是许可，不是占有；这份分寸感是 Remy 后来愿意收下耳环的原因。
+
+> **原句 13:** "She wasn’t ready to display the rest of her tattoos, so she wore thick black tights under the dress to cover her legs, and the lightweight cardigan to conceal the drawings on her arms. The garment hung too loosely so she tied the ends in a knot, and with her Doc Martens on, her look was complete."
 
 **中文理解**：她不肯露出其余纹身，于是穿厚黑裤袜遮腿、用薄开衫遮手臂上的图案；裙子太松，她把衣角打结，再蹬上 Doc Martens，造型才算完成。
 
@@ -133,9 +143,9 @@ modified: "2026-12-06"
 
 **为什么这样写**：这段把「穿衣」写成「布防」：裤袜挡腿、开衫挡手臂、打结收腰，每一件都在遮。作者不写她爱美，而写她怕被看见——连身上这条裙子也要先改造成盔甲。读者由此知道，她去派对不是去社交，是去执行一次暴露任务。
 
-**读者视角提示**：注意她遮的是「drawings」，不是伤；纹身是她的作品，也是她不愿被读的自我。后文 Seb 偏偏对这些纹身感兴趣，这个反差会在两人之间打开一条缝。
+**读者视角提示**：注意她遮的是「drawings」，不是伤；纹身是她的作品，也是她不愿被读的自我。前文 Seb 已经对这些纹身感兴趣，这个反差会在两人之间打开一条缝。
 
-> **原句 13:** "‘My fault for standing too close to the hob,’ Seb replied with a good-natured shrug. ‘And Ambrose is happy; he gets to choose me another one. He’s already spoken to Theo about fabric choices.’"
+> **原句 14:** "‘My fault for standing too close to the hob,’ Seb replied with a good-natured shrug. ‘And Ambrose is happy; he gets to choose me another one. He’s already spoken to Theo about fabric choices.’"
 
 **中文理解**：Seb 答得轻松：怪自己站得离灶台太近，还说 Ambrose 正好高兴，可以再挑一件，已经和 Theo 谈过面料。
 
@@ -145,7 +155,7 @@ modified: "2026-12-06"
 
 **读者视角提示**：注意他把责任说成「站得太近」——一个任何人都可能犯的错；这比直接否认事故更有效，因为它不给人继续追问的把手。
 
-> **原句 14:** "She glanced over her shoulder to check there wasn’t someone far more interesting standing behind her. But no, this exuberant greeting was for her. She could already feel her control slipping as the familiar buzzing noise began in her head."
+> **原句 15:** "She glanced over her shoulder to check there wasn’t someone far more interesting standing behind her. But no, this exuberant greeting was for her. She could already feel her control slipping as the familiar buzzing noise began in her head."
 
 **中文理解**：她回头确认身后没有更有趣的人——没有，这阵热闹就是给她的。她能感到控制力在滑走，脑里那熟悉的嗡嗡声开始了。
 

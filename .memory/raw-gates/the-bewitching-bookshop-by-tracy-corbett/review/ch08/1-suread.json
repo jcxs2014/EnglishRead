@@ -1,0 +1,72 @@
+{
+  "chapter": "ch08",
+  "text_file": "text/ch08_chapter_7.txt",
+  "facts": [
+    {
+      "summary": "雷米收到一张从书店门缝底下塞进来的奶油色请柬：当晚七点在 The Sugared Crumb 举办邻里见面会，欢迎她加入社区。",
+      "anchor": "The cream card had been slid under the bookshop door",
+      "start": 3038,
+      "end": 3090
+    },
+    {
+      "summary": "她在书店橡树下打盹时膝上的童书发光，她把书名《Giggles in the Kelp Forest》念出声，封面上的角色伸懒腰、动了起来——一次不具攻击性的魔法。",
+      "anchor": "Lifting the book in wonder, Remy read the title aloud, Giggles in the Kelp Forest",
+      "start": 6397,
+      "end": 6478
+    },
+    {
+      "summary": "她鼓起勇气翻开书，发现书页不再空白，故事回来了。",
+      "anchor": "The pages were no longer blank.",
+      "start": 7412,
+      "end": 7443
+    },
+    {
+      "summary": "塞布敲门，雷米先挂上防盗链才开门，并说自己正在打扫、衣衫不整不便见客。",
+      "anchor": "She put the security chain across the door before opening it.",
+      "start": 8752,
+      "end": 8813
+    },
+    {
+      "summary": "塞布说明来意：怕她在人群里被当成焦点而失控，主动提出今晚当她的“wingman”，替她挡掉尴尬提问、化解可能的爆炸。",
+      "anchor": "see if you wanted me to act as your wingman",
+      "start": 12498,
+      "end": 12541
+    },
+    {
+      "summary": "塞布问她身上纹身的版权归谁、想借图案做首饰设计；雷米回答图案是她自己画的，纹身师只是照描到皮肤上。",
+      "anchor": "I designed them myself.",
+      "start": 15195,
+      "end": 15218
+    },
+    {
+      "summary": "塞布把一袋原本要送慈善店的黑色衣物放在她门口并留字条，雷米挑出连衣裙、厚黑裤袜和开衫，遮住纹身赴会。",
+      "anchor": "A stuffed bin bag had been left on her doorstep with a note.",
+      "start": 17480,
+      "end": 17540
+    },
+    {
+      "summary": "在贝拉·罗斯韦尔的面包店花园派对上，有人问起塞布灰马甲烧坏的事，塞布把责任揽在自己身上（说站得离灶台太近），没有供出雷米。",
+      "anchor": "My fault for standing too close to the hob",
+      "start": 23911,
+      "end": 23953
+    }
+  ],
+  "relationships": [
+    "雷米（Remy，女巫，刚买下/继承外婆塞莱斯特的书店）—塞布（Sebastian Knightley）：他替她取弹丸、包扎肩伤，提出当派对 wingman，两人之间张力与好感上升",
+    "雷米—塞莱斯特（Celeste，外婆，已故）：留信鼓励她“be brave”，书店与药水皆由她继承",
+    "雷米—哈德森（Hudson）：对方欲以抵押/查封（charge on the property）夺走书店，是外部威胁",
+    "塞布—安布罗斯（Ambrose）：兄弟，塞布称最信任他；安布罗斯爱穿摄政期服装、收藏成癖，并为雷米挑衣服",
+    "塞布—父亲：塞布承认帮雷米部分是想“气他父亲”",
+    "雷米—贝拉·罗斯韦尔（Bella Rosewell）：The Sugared Crumb 面包店主人，热情拥抱并欢迎她",
+    "雷米—镇上其他店主：联名发请柬，想把她纳入社区"
+  ],
+  "numbers_dates": [
+    "当晚 7 p.m. 在 The Sugared Crumb 的见面会",
+    "塞布字条写“Back at 7 p.m.”，随后七点来接她",
+    "她在岛上已四天（arrived on the island four days ago）",
+    "当日气温二十四度（twenty-four degrees today）",
+    "塞布走后两小时她洗澡更衣；二十分钟后塞布敲门",
+    "她二十七年的创伤（twenty-seven years of trauma）",
+    "时令为六月（it was June）"
+  ]
+}
