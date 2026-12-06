@@ -112,7 +112,7 @@ modified: "2026-12-06"
 | unzip | 拉开拉链 | Before the pair could unzip their pants and make demands for measuring tapes, I interrupted the tense exchange by saying, “There’s another problem you haven’t yet mentioned, Flayer.” |
 | rapt | 全神贯注的 | “It’ll be dangerous,” I warned the group, who were each leaning forward toward me, rapt with attention. |
 | relented | 让步，心软 | Qin had made a face. “Fine,” he’d relented. “But you’d better pick it if Elric asks you to be the trinket picker again.” |
-| limp | 软绵绵的，无力的 | I bit my lip, at last able to lift him from Ursula’s lap. To my keen eye, Bits appeared pale, drawn, and completely exhausted. |
+| limp | 软绵绵的，无力的 | “Is he all right?” she asked, noticing his limp form as I handled him. |
 | grimace | 苦相，龇牙 | He smiled but it was more of a grimace, and the three of them got into Gib’s Rover while I stayed back with Finn. |
 
 ### ⭐ 常用
