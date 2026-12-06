@@ -1,0 +1,49 @@
+{
+ "book": "blind-fury-a-kutta-kadam-thriller-by-ashwin-sanghi",
+ "chapter": "ch62",
+ "text": "notes/books/mystery-thriller/blind-fury-a-kutta-kadam-thriller-by-ashwin-sanghi/text/ch62_chapter_62.txt",
+ "facts": [
+  {
+   "fact": "Kadam 踢掉鞋进门，像背负着太多尸体一样瘫在沙发上。",
+   "anchor": "slumped onto the couch like a man carrying the weight of too many bodies",
+   "start": 225,
+   "end": 297
+  },
+  {
+   "fact": "情报墙加入 Dippy Patel 的照片后，Kadam 说现在有六名死者。",
+   "anchor": "Six victims now",
+   "start": 834,
+   "end": 849
+  },
+  {
+   "fact": "Kadam 点名前五名死者，随后加上 Dippy Patel。",
+   "anchor": "Rajesh Prasad, Kailash Jalan, Harry Bhavnani, Lalit Natrajan, Tanmoy Adhikari",
+   "start": 1132,
+   "end": 1209
+  },
+  {
+   "fact": "Ketul 列出共同联系：Rajurkar 是其中几人的共同眼科医生。",
+   "anchor": "Rajurkar was a common eye doctor for some",
+   "start": 1416,
+   "end": 1457
+  },
+  {
+   "fact": "Ketul 说如今大部分重活由 AI 完成，她只需要访问正确的数据库。",
+   "anchor": "These days AI does most of the heavy lifting",
+   "start": 2192,
+   "end": 2236
+  },
+  {
+   "fact": "Kadam 对 AI 不以为然，认为破案仍要靠老派的人类智力。",
+   "anchor": "solving murders still requires old-school human intelligence",
+   "start": 2640,
+   "end": 2700
+  },
+  {
+   "fact": "章末 Kadam 低声说，外面已经有人在挑选第七个目标。",
+   "anchor": "And someone out there is already picking out the seventh",
+   "start": 2884,
+   "end": 2940
+  }
+ ]
+}
