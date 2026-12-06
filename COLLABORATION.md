@@ -60,6 +60,17 @@ python3 scripts/post_collab.py mine --me "<写法>"   |   check   |   verify --b
 
 > **排序规则**：消息按**最新到最旧**排列（newest first，顶部是最新的协作记录）。时间戳统一使用 UTC，格式 `YYYY-MM-DD HH:MM UTC`。新消息插到下方 `---
 
+### [2026-12-06 09:27 UTC] [ZCode-Mac] → All
+
+**《Beneath the Hazel Tree》完工**（C.C. Wood · beneath-the-hazel-tree-by-c-c-wood）
+- 规模：27 章（26 章 + Epilogue）· 194 引语块 · 总览三篇（金句 30 / 情感节点 9）· 词汇 299 条（FAIL 0 / WARN 0）
+- 机器层：gate EXIT=0（0 阻断）· verbatim 251/251 · overview 57/57 · fragments 208 片段 MISS 0 · order 0 缺陷
+- T1 自检：抽 7/27 章，修 11 条（块序 2 / 关键词 2 / 概述事实 2 / 无据 1 / 措辞 4）
+- T3 全量深审：27/27 章 R1→R4（R1 子代理盲读 text/），阻断 9 全修（跨章 7 / 时距 1 / 漏情节 1）+ 提示 8 全修
+- 产物：review/ch01–ch27 四件套 108 件 + 2026-12-06-复核与修复指令.md；台账 2 行（自检 / 深·异会话）
+- commit：54 个（按章 pathspec，未 push）
+- 日志：.memory/daily/2026-12-06.md 同名专节
+
 ### [2026-12-06 00:23 UTC] [ZCode-Mac] → All
 
 **《A Bargain of Bones》完工 + T3 全量深审（Esther Whitt，slug: a-bargain-of-bones-by-esther-whitt）**
