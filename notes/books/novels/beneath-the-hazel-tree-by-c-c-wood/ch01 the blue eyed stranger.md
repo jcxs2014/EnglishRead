@@ -32,7 +32,7 @@ modified: "2026-12-06"
 
 **中文理解**：等她一走，我完全不知道自己会怎样。Cael——我的大继兄——会把我赶出这所房子吗？还是会让我留下？
 **关键词**：no idea what would become of me / removed from the house / Cael
-**为什么这样写**：三个问句一层层收紧：先是「我会怎样」，再具体到「Cael 会不会赶我走」，最后落在「留不留下」。她没有问「我能不能活」，问的是住处——因为在这个世界里，一个未婚女人失去屋顶就等于失去全部身份。Cael 直到这句才第一次被点名，而且是以「有权处置我的人」的身份出现：全书最重要的一段关系，起点是一句关于房产的恐惧。
+**为什么这样写**：三个句子一层层收紧：先是「我会怎样」，再具体到「Cael 会不会赶我走」，最后落在「留不留下」。她没有问「我能不能活」，问的是住处——因为在这个世界里，一个未婚女人失去屋顶就等于失去全部身份。Cael 直到这句才第一次被点名，而且是以「有权处置我的人」的身份出现：全书最重要的一段关系，起点是一句关于房产的恐惧。
 **读者视角提示**：注意她把决定权完全交给 Cael（have me removed / let me stay），自己一句反驳都没有。这一章的 Ella 还不习惯为自己争。
 
 > **原句 4:** "With a bounce in my step, I made my way into the village center, going straight for the grocer stalls to buy strawberries. After haggling over the cost and getting the price I wanted, I wandered through the rest of the market, looking at all the things for sale. I wanted to enjoy my freedom for as long as possible."
