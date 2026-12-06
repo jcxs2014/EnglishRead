@@ -21,7 +21,7 @@ modified: "2026-12-06"
 **为什么这样写**：这段话的恐怖全在停顿和句号里："The prince…" 之后的犹豫说明他在挑词，"For days." 三个词单独成句，把「好几天」的时间拉长成一种折磨；"like trash" 是最狠的收尾，一个王子的罪行最后落在一个垃圾的比喻上。Cael 没有用任何形容词描述细节，因为他讲不下去——留白比描写更重。
 **读者视角提示**：注意他对 Ella 说的是「她」，没有说细节。这是全书对暴力最克制的一次处理：读者知道的比 Ella 多一点，但都停留在「好几天」这三个字里。
 
-> **原句 3:** "The king’s brother intended to take the throne. The only way he could accomplish that would be to kill the king and his heirs."
+> **原句 2:** "The king’s brother intended to take the throne. The only way he could accomplish that would be to kill the king and his heirs."
 
 **中文理解**：国王的弟弟打算夺取王位。而他要做到这一点，唯一的办法就是杀掉国王和他的继承人。
 **关键词**：take the throne / the only way / kill the king / his heirs
