@@ -1,0 +1,67 @@
+{
+ "book": "the-best-revenge-by-amy-carol-reeves",
+ "chapter": "ch12",
+ "text": "notes/books/novels/the-best-revenge-by-amy-carol-reeves/text/ch12_chapter_12.txt",
+ "facts": [
+  {
+   "fact": "次日 James 买来她最爱的枫糖咖啡，两人在本地咖啡馆；她因为“这不算正式约会”反而放松。",
+   "anchor": "this really isn’t technically a date",
+   "start": 476,
+   "end": 512
+  },
+  {
+   "fact": "James 讲家世：十七世纪老宅、中世纪城堡，父亲早逝，母亲给城堡做导览和圣诞装饰。",
+   "anchor": "seventeenth-century home",
+   "start": 1016,
+   "end": 1040
+  },
+  {
+   "fact": "James 讲自己的离婚：ups and downs、hots and colds、trial separations，最后承认无法挽回，需要让灰尘落定。",
+   "anchor": "trial separations",
+   "start": 1708,
+   "end": 1725
+  },
+  {
+   "fact": "汉娜脱口说自己刚分手，随即后悔——她不想让 James 知道 Chad 是她的前任。",
+   "anchor": "I just went through a breakup myself",
+   "start": 2377,
+   "end": 2413
+  },
+  {
+   "fact": "她只说自己被出轨、被抛弃；James 骂“Bastard. Cheaters are the worst.”",
+   "anchor": "He cheated on me and then left me for her",
+   "start": 2914,
+   "end": 2955
+  },
+  {
+   "fact": "离开时 James 问能不能在工作之外再见面，她答应；两人尴尬地既没拥抱也没握手。",
+   "anchor": "Would that be okay?",
+   "start": 3607,
+   "end": 3626
+  },
+  {
+   "fact": "当晚 Rebecca 说账号涨粉，把编辑权交给她们；汉娜用 Canva 把 Chad 的头像 P 到罗丹《思想者》上。",
+   "anchor": "ready to roast Chad",
+   "start": 4517,
+   "end": 4536
+  },
+  {
+   "fact": "Chad 宣布成为 Earnshaw 的 Writer-In-Residence，学校还给他荣誉 MFA；他将在十一月第二周回城做电视访谈。",
+   "anchor": "Writer-In-Residence",
+   "start": 4868,
+   "end": 4887
+  },
+  {
+   "fact": "Caden 会在访谈前一天给 Chad 补染发，Chad 答应了——汉娜称他“Sucker”。",
+   "anchor": "touching up his highlights",
+   "start": 5772,
+   "end": 5798
+  },
+  {
+   "fact": "结尾她看着那张曾经属于 Chad 的书桌：现在全是她的；她想，也许、可能，她会想出另一个点子。",
+   "anchor": "it’s all mine now",
+   "start": 6036,
+   "end": 6053
+  }
+ ]
+}
