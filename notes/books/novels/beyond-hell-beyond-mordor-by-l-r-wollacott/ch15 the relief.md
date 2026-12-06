@@ -37,7 +37,7 @@ modified: "2026-12-06"
 
 > **原句 4:** "She has just advised me that one hundred and fifty of her people have perished, many she knew of old, as twenty-five were from her personal pack. They made a sacrifice to change the view of the dwarves towards them. Tomorrow morning, Flumpi will be here with her pack. If your people attack them, then you had better attack me as well."
 
-**中文理解**：Cappa 说：她刚告诉我，她的人已经死了一百五十个，很多是她早就认识的，其中二十五个来自她的亲族。他们做出这样的牺牲，是想改变矮人对它们的看法。明天早上 Flumpi 会带着她的族群到这里。如果你的人要攻击它们，最好连我一起攻击。
+**中文理解**：Cappa 说：她刚告诉我，她的人已经死了一百五十个，很多是她早就认识的，其中二十五个来自她自己的族群。他们做出这样的牺牲，是想改变矮人对它们的看法。明天早上 Flumpi 会带着她的族群到这里。如果你的人要攻击它们，最好连我一起攻击。
 **关键词**：one hundred and fifty / personal pack / sacrifice / attack me as well
 **为什么这样写**：这段话把「盟约」变成一笔可以清点的账：一百五十条命，二十五个亲族，换来一句「改变看法」。最后一句 "attack me as well" 是全书 Cappa 最直白的站队——不是请求，是把风险绑在自己身上。数字越具体，威胁越不像气话。
 **读者视角提示**：注意他说的是「改变看法」而不是「换来感激」；他清楚这份牺牲未必被承认，所以先把自己押上。

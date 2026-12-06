@@ -1,0 +1,72 @@
+{
+  "book": "beyond-hell-beyond-mordor-by-l-r-wollacott",
+  "chapter": "ch15",
+  "text": "notes/books/novels/beyond-hell-beyond-mordor-by-l-r-wollacott/text/ch15_the_relief.txt",
+  "facts": [
+    {
+      "fact": "波尔塔回报：某天早晨一大群 hund 出现使矮人惊乱，随行的蛮族驯狼人说明来意后，hund 挖开深雪开出通路。",
+      "anchor": "They advised that a large group of hund appeared one morning and sent the dwarves into a frenzy. A small group of barbarians who decided to join their journey managed to talk them down as the hunds were not acting aggressively.",
+      "start": 296,
+      "end": 523
+    },
+    {
+      "fact": "卡帕不忍这种勇气以灭绝收场，挥手让围上来的护卫退开，独自上前劝对方放下武器以换取生路。",
+      "anchor": "Cappa could not understand why he felt the way he did, but such bravery should not end in extinction. It deserved respect. Walking forwards, several of his men rushed to surround him in protection, but he raised a hand and waved them aside.",
+      "start": 2989,
+      "end": 3229
+    },
+    {
+      "fact": "兽人首领拒绝：自称哈迪亚的精英，绝不接受宽恕，并说其主借他们的眼睛看见一切。",
+      "anchor": "We are the elite of Hadea. We accept no quarter from you because our God would offer none. Finish this day with our death but know that yours will follow shortly. Our Master sees all through our eyes.",
+      "start": 3900,
+      "end": 4100
+    },
+    {
+      "fact": "卡帕正要下令了结，红光罩住残存的兽人，百支箭飞到却在空中烧成灰烬。",
+      "anchor": "With no more to say, Cappa was about to do just that when a red glow surrounded the Orka survivors. A hundred arrows flew to end them, but none reached the targets and burned to ash in the air.",
+      "start": 4290,
+      "end": 4483
+    },
+    {
+      "fact": "卡帕登上山头，见那座木桥或石桥已不存在、只剩断裂的桥桩，兽人法师也已离开。",
+      "anchor": "On walking up the hill, Cappa could see the wooden or stone bridge was no longer there and only the shattered stumps remained. The orc-mage had gone.",
+      "start": 4897,
+      "end": 5046
+    },
+    {
+      "fact": "战后清点虽非官方，但公认精灵此役只折三人。",
+      "anchor": "Although the numbers were not official, it was accepted that many orcs and goblins had been killed, while the elves had lost only three",
+      "start": 5385,
+      "end": 5520
+    },
+    {
+      "fact": "卡祖玛警告：矮人不满 hund 自由穿行其地，正商议抓捕并杀掉北上的兽群，再彻底猎杀其余。",
+      "anchor": "My people are up in arms about the hunds roaming their lands freely. They are talking about capturing and killing the pack that is moving north, then hunting down the others once and for all.",
+      "start": 6328,
+      "end": 6519
+    },
+    {
+      "fact": "卡帕说自己与弗伦皮有心灵联结，得知她族中已有一百五十人丧生，其中二十五人来自她的亲群。",
+      "anchor": "It did not take you lot long to fall back into old ways, Khazumar. Flumpi and her people have helped us far more than you can imagine. I am bonded to her, and I see and feel her thoughts, when she allows. She has just advised me that one hundred and fifty of her people have perished, many she knew of old, as twenty-five were from her personal pack.",
+      "start": 6524,
+      "end": 6874
+    }
+  ],
+  "relations": [
+    "卡帕—弗伦皮：卡帕称与她有心灵联结，能感知她的想法；她约半日内带群赶来",
+    "卡祖玛—科尔：矮人战士忠于科尔；科尔多年前有兄弟被 hund 杀死，卡祖玛怕拦不住屠杀",
+    "卡帕—卡祖玛：卡帕警告，若矮人攻击 hund 群，就等于先攻击他",
+    "奥尔卡—哈迪斯：奥尔卡自称哈迪亚精英，失败会受其主多年惩罚，仍誓言回来取卡帕首级",
+    "卡帕—奥尔卡：卡帕认出对方所用罗马式龟甲阵，两次劝降均被拒"
+  ],
+  "numbers": [
+    "only three",
+    "fifteen",
+    "about three hundred",
+    "one hundred and fifty",
+    "twenty-five",
+    "A hundred arrows",
+    "less than half a day",
+    "fifty thousand"
+  ]
+}
