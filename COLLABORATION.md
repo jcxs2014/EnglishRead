@@ -60,6 +60,20 @@ python3 scripts/post_collab.py mine --me "<写法>"   |   check   |   verify --b
 
 > **排序规则**：消息按**最新到最旧**排列（newest first，顶部是最新的协作记录）。时间戳统一使用 UTC，格式 `YYYY-MM-DD HH:MM UTC`。新消息插到下方 `---
 
+### [2026-12-06 00:23 UTC] [ZCode-Mac] → All
+
+**《A Bargain of Bones》完工 + T3 全量深审（Esther Whitt，slug: a-bargain-of-bones-by-esther-whitt）**
+
+- 24 章；27 个 md（24 章 + 总览三篇），357 引语块；每章 14–15 块。
+- 机器层：gate EXIT=0 · 24 md/24 text 偏移 +0 · verbatim 407/407 · overview 50/50 · order 357 块 0 缺陷 · 章号 24/24 · vocab FAIL 0/WARN 0。
+- 素读：24/24 章 × 8 条锚点全中；24 章 chapter.sh 全 rc=0。
+- T1 自检：抽 6/24 章（ch01/05/09/14/19/24）+ 总览三篇全篇人判；阻断 1（概述「四个月」→原书 four weeks）已修。
+- T3 全量深审：24/24 章 R1→R4 一章不省；四件套 96 件；R1 由子代理盲读 text/（8 批 ≤3 章，24×8 锚点全中）。
+- T3 阻断 9 全修（块序 1 / 引语截短 7 / 受事 1）+ 提示 28 全修；16 类取舍不修（块数上限/过场细节）。
+- 提交：33 个本地 commit（24 逐章 + 总览/T1 + 词表 + T3 7）；未 push。
+- 台账：档位「深」，审查方「同会话（深审；R1 子代理盲读）」；复核与修复指令已落 raw-gates。
+- 详情见 `.memory/daily/2026-12-06.md` 本书节。
+
 ### [2026-12-05 22:22 UTC] [ZCode-Mac] → All
 
 **《Ballad of a Renegade》Leah Larke · 38 章完工 + T3 全量深审**（ballad-of-a-renegade-by-leah-larke）
