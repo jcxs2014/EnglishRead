@@ -1,0 +1,49 @@
+{
+ "book": "blind-fury-a-kutta-kadam-thriller-by-ashwin-sanghi",
+ "chapter": "ch01",
+ "text": "notes/books/mystery-thriller/blind-fury-a-kutta-kadam-thriller-by-ashwin-sanghi/text/ch01_chapter_1.txt",
+ "facts": [
+  {
+   "fact": "11 月 3 日清晨 6:45，孟买桑贾伊·甘地国家公园刚开始苏醒，园中却已是死亡逼近的时刻。",
+   "anchor": "Mumbai’s Sanjay Gandhi National Park slowly stirred to life",
+   "start": 44,
+   "end": 103
+  },
+  {
+   "fact": "偏僻空地上一个男人一动不动躺着，衣服被露水浸湿，呼吸急促而惊恐。",
+   "anchor": "a man lay motionless on the ground, his clothes damp with dew",
+   "start": 407,
+   "end": 468
+  },
+  {
+   "fact": "凶手穿连帽衫跪在受害者旁边，手里拿着空注射器；麻痹剂让他睁着眼、能感知一切却动弹不得。",
+   "anchor": "holding an empty syringe",
+   "start": 592,
+   "end": 616
+  },
+  {
+   "fact": "凶手弹了弹他的眉心确认眼睛无法闭上，随后掏出小刀伸向他的右眼。",
+   "anchor": "his eyes remained wide open, unblinking",
+   "start": 889,
+   "end": 928
+  },
+  {
+   "fact": "凶手用一把柄格外长的不锈钢勺，先后挖出双眼，装进塑料袋。",
+   "anchor": "stainless-steel spoon with a disproportionately long handle",
+   "start": 1685,
+   "end": 1744
+  },
+  {
+   "fact": "凶手又注射一管液体，受害者心跳狂乱、开始漏跳，器官逐一衰竭而死。",
+   "anchor": "His heart pounded frantically",
+   "start": 2565,
+   "end": 2594
+  },
+  {
+   "fact": "凶手杀人后环顾四周，欣赏有豹子出没、有古代 Kanheri 石窟的绿地，心想这里还能保持多久。",
+   "anchor": "ancient Kanheri caves that were sculpted by Buddhist monks",
+   "start": 3021,
+   "end": 3079
+  }
+ ]
+}
