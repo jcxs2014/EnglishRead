@@ -123,7 +123,7 @@ modified: "2026-12-06"
 | modus operandi | 作案手法 | He grimaced. “What I mean is, there’s been a murder that resembles the modus operandi of a serial killer who’d gone quiet for the last two decades.” |
 | serial killer | 连环杀手 | He grimaced. “What I mean is, there’s been a murder that resembles the modus operandi of a serial killer who’d gone quiet for the last two decades.” |
 | homicide | 凶杀案 | “Sorry about that,” he said, looking stressed. “There’s a suspicious homicide that just came in.” |
-| crime scene | 犯罪现场 | “I can take you,” Ursula said. I eyed her doubtfully. She smiled and held up her left hand. “It’s better, Dovey. By the morning, it’ll be functional enough to keep my hands at ten and two.” |
+| crime scene | 犯罪现场 | “I can drive you back to HQ, Dovey, or I can drop you off at home. The crime scene isn’t far from HQ, though.” |
 
 ### ⭐ 常用
 | 词/短语 | 释义 | 例句 |
