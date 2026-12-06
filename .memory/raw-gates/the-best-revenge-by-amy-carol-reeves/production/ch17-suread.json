@@ -1,0 +1,55 @@
+{
+ "book": "the-best-revenge-by-amy-carol-reeves",
+ "chapter": "ch17",
+ "text": "notes/books/novels/the-best-revenge-by-amy-carol-reeves/text/ch17_chapter_17.txt",
+ "facts": [
+  {
+   "fact": "Comeuppance Crew 开会决定把 Chad 的“致命邮件”放出去，因为本周他要上女性晨间节目 The Scoop。",
+   "anchor": "release the damning emails",
+   "start": 419,
+   "end": 445
+  },
+  {
+   "fact": "Rebecca 说父亲当年怕上那档节目，“会在一桌聪明女人面前吓得拉裤子”。",
+   "anchor": "table of smart women",
+   "start": 2058,
+   "end": 2078
+  },
+  {
+   "fact": "周一汉娜去看 Harper 的篮球赛；她写侄女“有韧劲、有决心、不任人欺负”，虽非 Natalie 亲生。",
+   "anchor": "Gritty. Determined",
+   "start": 2767,
+   "end": 2785
+  },
+  {
+   "fact": "Eric 与 Natalie 为饼干销售地盘斗嘴；她以“人行道水泥里有我和 Harper 的手印和名字缩写”赢了他。",
+   "anchor": "handprints and initials",
+   "start": 5111,
+   "end": 5134
+  },
+  {
+   "fact": "治疗中汉娜问怎么信任自己的判断；Maura 开玩笑说“永远别再约会、下半辈子独身”。",
+   "anchor": "Be celibate for the rest of your life",
+   "start": 8478,
+   "end": 8515
+  },
+  {
+   "fact": "Maura 说：不冒险迈出那一步，就永远不知道 James 是疯子还是此生的爱。",
+   "anchor": "step out on a limb",
+   "start": 9413,
+   "end": 9431
+  },
+  {
+   "fact": "汉娜想：就算爱情烧成灰，她还有朋友、家人和一份深深值得的工作。",
+   "anchor": "I still have friends",
+   "start": 9925,
+   "end": 9945
+  },
+  {
+   "fact": "章末，James 提醒她说过不想在又脏又潮的地下室；她只回四个字：“我改主意了。”",
+   "anchor": "I changed my mind",
+   "start": 15546,
+   "end": 15563
+  }
+ ]
+}
