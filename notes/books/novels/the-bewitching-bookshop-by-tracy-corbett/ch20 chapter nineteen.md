@@ -115,7 +115,17 @@ modified: "2026-12-06"
 
 **读者视角提示**：注意「deliberately」——不是慌乱中丢的，是选择留下的；这份主动比任何宣言都重。
 
-> **原句 11:** "A tingle alerted her to movement on her upper arm, a warm itch, followed by the sensation of blinking. Her eye tattoo was reopening, giving her its blessing. It was all the reassurance she needed."
+> **原句 11:** "Accepting the challenge, he slid his hands up her neck and cupped her face, his thumbs stroking her cheeks. As the boat sped up and the sea spray showered them, Seb kissed her. It was the most magical moment of her life."
+
+**中文理解**：他接受了这个挑战，双手沿着她的脖子向上，捧住她的脸，拇指抚过她的脸颊。船加速，海雾喷在他们身上，Seb 吻了她。那是她一生中最神奇的时刻。
+
+**关键词**：Accepting the challenge / cupped her face / Seb kissed her / the most magical moment
+
+**为什么这样写**：这是全书爱情的收束：不是在家里、不是在床上，而是在一艘让她晕船的破船上。作者用「Accepting the challenge」把吻写成对上一句「你等得到吗」的回答；「the most magical moment」则把魔法与爱情放进同一个词里。
+
+**读者视角提示**：注意「sea spray」——她最怕的晕船环境，恰好成了最浪漫的地方；这份反差是她接受 Seb 的证明。
+
+> **原句 12:** "A tingle alerted her to movement on her upper arm, a warm itch, followed by the sensation of blinking. Her eye tattoo was reopening, giving her its blessing. It was all the reassurance she needed."
 
 **中文理解**：一阵刺痒提醒她上臂有动静，先是温热的痒，然后是「眨眼」的感觉。她的眼睛纹身正在重新睁开，像在给她祝福。这就是她需要的全部安慰。
 
@@ -125,7 +135,7 @@ modified: "2026-12-06"
 
 **读者视角提示**：注意「reopening」——不是她控制的，是它自己睁开的；这份「被原谅」的感觉来自她自己的接纳。
 
-> **原句 12:** "‘I was wrong when I said I could’ve loved you.’ His eyes had a tinge of panic in them. ‘You were?’ ‘Yeah, because I already do.’"
+> **原句 13:** "‘I was wrong when I said I could’ve loved you.’ His eyes had a tinge of panic in them. ‘You were?’ ‘Yeah, because I already do.’"
 
 **中文理解**：「我说『我本可以爱你』，那是说错了。」他的眼里闪过一丝惊慌。「说错了？」「对，因为我已经爱你了。」
 
@@ -135,7 +145,7 @@ modified: "2026-12-06"
 
 **读者视角提示**：注意「already」——不是「将来会」，是「现在就已经」；这个时态是整段感情的结算。
 
-> **原句 13:** "Remy looked over and instantly recognised the group. Theo and Evander were waving. Bella was jumping up and down, and Lonnie was holding Flossie steady on the rickety jetty. Even Hudson was there, a tad out of place in his sombre suit, and about as animated as a statue, but his presence spoke volumes."
+> **原句 14:** "Remy looked over and instantly recognised the group. Theo and Evander were waving. Bella was jumping up and down, and Lonnie was holding Flossie steady on the rickety jetty. Even Hudson was there, a tad out of place in his sombre suit, and about as animated as a statue, but his presence spoke volumes."
 
 **中文理解**：Remy 望过去，立刻认出了那群人。Theo 和 Evander 在挥手；Bella 蹦上蹦下；Lonnie 扶着 Flossie 站在摇晃的码头上。连 Hudson 也在——穿着深色西装，有点格格不入，僵硬得像雕像，但他的出现本身已经说明了一切。
 
@@ -145,7 +155,7 @@ modified: "2026-12-06"
 
 **读者视角提示**：注意 Hudson 的出现——他没有笑、没有拥抱，但来了；这份「来」比任何台词都重要。
 
-> **原句 14:** "She was finally home. She had friends, a bookshop, she was part of a community and she no longer had to hide her magic… well, most of the time."
+> **原句 15:** "She was finally home. She had friends, a bookshop, she was part of a community and she no longer had to hide her magic… well, most of the time."
 
 **中文理解**：她终于回家了。她有朋友、有一家书店，是一个社区的一部分，而且再也不用隐藏自己的魔法……嗯，大部分时候不用。
 

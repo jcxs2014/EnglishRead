@@ -1,0 +1,77 @@
+{
+  "chapter": "ch20",
+  "text_file": "text/ch20_chapter_19.txt",
+  "facts": [
+    {
+      "summary": "Remy 在 Tremorlan Cove 海边游乐场扮成「Madame Luna」算命谋生；抵达当地才四十八小时就违背了「不再骗人」的誓言，因为要等 Hudson Knightley 还她钱、得先挣口饭吃。",
+      "anchor": "Her promise never to dupe people again had lasted forty-eight hours after arriving in Tremorlan Cove",
+      "start": 537,
+      "end": 637
+    },
+    {
+      "summary": "酒馆里一名康沃尔口音的警察与女招待 Delia 交谈：持刀青年坚称刀是自己飞出手、手臂被扭到背后，但现场无人，他归咎于 Whisper Haven 的两个年轻人；案发那一段监控模糊，前后都正常。",
+      "anchor": "He’s adamant the knife flew out his hand and his arm were twisted up his back, but there was no one there.",
+      "start": 3797,
+      "end": 3903
+    },
+    {
+      "summary": "Remy 把警察的话与 Seb 先前提过的晚间冲突对上，推断是 Seb 和 Lonnie 用魔法夺刀并篡改了监控，恼怒他又对自己隐瞒了一件事。",
+      "anchor": "Seb and Lonnie had used magic to disarm the lad and altered the CCTV.",
+      "start": 5850,
+      "end": 5919
+    },
+    {
+      "summary": "游乐场老板 Igor 责她不干活、乱给老人免单，命令她立刻回帐篷接待等候的男客，并要求先收钱。",
+      "anchor": "Get back to work; you have a customer waiting. He’s inside. Make sure he pays first.",
+      "start": 7044,
+      "end": 7128
+    },
+    {
+      "summary": "帐篷里的男客正是 Sebastian Knightley；Remy 以 Madame Luna 的身份坐下，他开口说「我恋爱了」，要算那位女士是否也爱他。",
+      "anchor": "He waited until she looked at him. ‘I’m in love.’",
+      "start": 9581,
+      "end": 9630
+    },
+    {
+      "summary": "Seb 承认自己当初不诚实、拿规矩当借口隐瞒真实身份，并说已向父亲力争；父亲给了他 Remy 的住处，还给他两个信封——买下她生意的支票与生意的钥匙。",
+      "anchor": "‘He gave me the address where she’s staying so I could find her. He also gave me two envelopes.’",
+      "start": 15516,
+      "end": 15612
+    },
+    {
+      "summary": "Remy 用魔法把装支票的信封撕成碎片，留下装钥匙的信封选择回家；Seb 掀开小桌把她抱起，脚却缠住灯线，整个帐篷塌下来，Igor 在外面怒吼，两人抢回背包逃跑。",
+      "anchor": "Seb knocked away the small table and swept Remy up in his arms.",
+      "start": 18349,
+      "end": 18412
+    },
+    {
+      "summary": "两人跳上最后一班海上出租船；Remy 承认自己严重晕船，Seb 用魔法安抚她的胃；他在船上吻她，她手臂上的眼睛纹身重新睁开，她说自己「已经爱了」，抵岸时众人举着「Welcome home, Remy Starling x」横幅迎接。",
+      "anchor": "‘Yeah, because I already do.’",
+      "start": 23474,
+      "end": 23503
+    }
+  ],
+  "relationships": [
+    "Remy Starling（化名 Madame Luna）— Sebastian Knightley：恋人；Seb 曾在家族与她之间选择家族，本章扮作顾客把她赢回。",
+    "Remy — Hudson Knightley：Hudson 欠她一笔钱，她一直在等他付款。",
+    "Remy — Igor：雇佣关系；Igor 是游乐场与算命帐篷的老板，态度苛刻。",
+    "Remy — Delia：酒馆女招待，两人因各自糟糕的感情生活结成朋友，Delia 偷偷给她老板的藏酒。",
+    "Seb — Lonnie：Whisper Haven 同伴；两人共同用魔法制服持刀青年并改监控。",
+    "Remy — 持刀青年事件：Remy 不在场，仅从警察与 Delia 的对话中得知。",
+    "Remy — Theo、Evander、Bella、Lonnie、Flossie、Hudson、Noah、Nigel、Isla、Ambrose：Whisper Haven 的友人与社区，在码头拉横幅迎接她回家。",
+    "Remy — 母亲：算命用的水晶球属于她母亲，她离开时故意留下。"
+  ],
+  "numbers_dates": [
+    "第 19 章（文件内标题 Chapter 19 / 19）",
+    "「不再骗人」的誓言只维持了四十八小时（forty-eight hours）",
+    "连续四小时讲「挖掘潜意识」之类的话",
+    "在沙滩上睡了两天（two days）才去应聘算命",
+    "上周一（last Monday）离开 Whisper Haven，坐船时晕船呕吐",
+    "昨晚（last night）一位九十四岁的老妇人算命没收费",
+    "一周前（a week ago）她还有朋友、经营成功的书店、正爱上一个可爱男人",
+    "两个信封（two envelopes）：一张收购生意的支票、一把生意的钥匙",
+    "她说自己到周一（by Monday）晕船才会好",
+    "横幅文字：Welcome home, Remy Starling x",
+    "典故：Romeo and Juliet（罗密欧与朱丽叶）"
+  ]
+}
