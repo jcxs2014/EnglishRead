@@ -58,7 +58,7 @@ modified: "2026-12-06"
 > **原句 6:** "“Private dining, four guests, messy table. Wants expedited delivery,” Jack answers before tearing off the work sheet and handing it over. “Take the trainee with you.”"
 
 **中文理解**：「私人包间，四位客人，桌子很乱，要求加急送达，」Jack 一边回答，一边撕下工单递过来，「把那个菜鸟也带上。」
-**关键词**：Private dining / four guests / messy table / expedited delivery / trainee
+**关键词**：Private dining / four guests / messy table / expedited delivery
 **为什么这样写**：整段用餐饮业黑话报一桩血案：包间、客人、桌子乱、加急，每个词都体面，合起来却指向四具尸体。黑话越是熟练，越说明这是他们的日常；最后一句把菜鸟塞进队伍，也顺手把下一章的现场和人手矛盾都埋好了。
 **读者视角提示**：这份「大单」就是本章的钩子。数一下四个客人——下一章出现场时，人数要对得上。
 

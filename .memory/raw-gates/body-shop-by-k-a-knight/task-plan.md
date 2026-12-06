@@ -16,12 +16,12 @@
 | ch05 | ch05 following her.md | 884 | Alistair 夜跟/送果/拨头发 | 完工 | d9d03f338 |
 | ch06 | ch06 the back bay.md | 3191 | Vale 点名赴约/海盗装/黑话拒绝 | 完工 | d9d03f338 |
 | ch07 | ch07 alistair.md | 2745 | 游乐场约会/秋千接住我/街边黑车 | 完工 | d9d03f338 |
-| ch08 | — | 1646 | | 待写 | |
-| ch09 | — | 2305 | | 待写 | |
-| ch10 | — | 2312 | | 待写 | |
-| ch11 | — | 1820 | | 待写 | |
-| ch12 | — | 2787 | | 待写 | |
-| ch13 | — | 737 | | 待写 | |
+| ch08 | ch08 the photo.md | 1646 | 照片吃醋/会议/开枪护人 | 完工 | d5cd908eb |
+| ch09 | ch09 the hotline.md | 2305 | 花园双尸/一锤/一万二到账 | 完工 | d5cd908eb |
+| ch10 | ch10 every speed limit.md | 2312 | Alistair 赶到/三人一室/公园对峙 | 完工 | d5cd908eb |
+| ch11 | ch11 find this rug.md | 1820 | 地毯/24h 保护/餐厅告白 | 完工 | 5b9949352 |
+| ch12 | ch12 twenty guests a night.md | 2787 | 二十人餐厅/喝酒游戏/舔酒 | 完工 | 5b9949352 |
+| ch13 | ch13 cameras.md | 737 | 装摄像头/她看镜头/陷阱 | 完工 | 5b9949352 |
 | ch14 | — | 1712 | | 待写 | |
 | ch15 | — | 2191 | | 待写 | |
 | ch16 | — | 2515 | | 待写 | |
