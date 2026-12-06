@@ -1,0 +1,135 @@
+{
+  "chapter": "ch24",
+  "facts": [
+    {
+      "fact": "Kadam在准备出门散步、鞋带只系了一半时接起电话。",
+      "anchor": "Kadam growled as he answered the phone, his sneaker still half-laced.",
+      "start": 57,
+      "end": 126
+    },
+    {
+      "fact": "Sawant告诉Kadam，Shinde的团队看完了Bhavnani大楼的CCTV监控，发现了一个规律。",
+      "anchor": "Shinde saheb’s team finished going through CCTV footage from Bhavnani’s building. We’ve got a pattern.",
+      "start": 385,
+      "end": 487
+    },
+    {
+      "fact": "谋杀当天，Bhavnani早上5:30穿运动服独自离开家。",
+      "anchor": "on the day of his murder, Bhavnani left his house alone at 5.30 a.m., wearing a tracksuit.",
+      "start": 636,
+      "end": 726
+    },
+    {
+      "fact": "Kadam认定小区登记簿上的Ronnie Coleman是假名：这名字属于前健美冠军，任何健美爱好者都可能拿来冒用，Sawant会追一个幽灵。",
+      "anchor": "Ronnie Coleman is a former champion bodybuilder, considered by many to be the greatest of all time.",
+      "start": 1306,
+      "end": 1405
+    },
+    {
+      "fact": "Kadam通过加密的Telegram视频通话向NCRB副局长Harsh Balakrishnan（Bala）求助，要他通融查人。",
+      "anchor": "Bala, I need your help. Tere liye ek second ka kaam hai. Tijori khol de, raja,",
+      "start": 2620,
+      "end": 2698
+    },
+    {
+      "fact": "Bala五分钟后回电：照片中的人是Oswald Xavier，住在Goregaon，并与孟买大毒贩Brijesh Kunwar有关联。",
+      "anchor": "The guy in your photo is Oswald Xavier. Lives in Goregaon. And get this—he’s connected to Brijesh Kunwar, a big-time drug dealer in Mumbai.",
+      "start": 3449,
+      "end": 3588
+    },
+    {
+      "fact": "Kadam在三方通话中告诉Shinde：Bhavnani监控里的神秘男子就是Oswald Xavier，也就是曾与Bhoir打架、被Core Circuit开除的那个人。",
+      "anchor": "It’s Oswald Xavier—the same guy who fought with Bhoir and got thrown out of Core Circuit.",
+      "start": 4150,
+      "end": 4239
+    },
+    {
+      "fact": "Kadam同意Shinde跟踪Xavier的提议，心里盘算下一步：他们只有一次机会，错过线索就永远断了。",
+      "anchor": "‘Agreed,’ Kadam said, already planning his next move. They had one shot at Xavier. Miss it, and the trail would go cold. Permanently.",
+      "start": 5131,
+      "end": 5264
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Bhoir每天早上作为教练到Bhavnani家。",
+      "anchor": "the same trainer every morning—Bhoir",
+      "start": 589,
+      "end": 625
+    },
+    {
+      "description": "Oswald Xavier与孟买大毒贩Brijesh Kunwar有关联。",
+      "anchor": "he’s connected to Brijesh Kunwar, a big-time drug dealer in Mumbai",
+      "start": 3521,
+      "end": 3587
+    },
+    {
+      "description": "Harsh Balakrishnan（Kadam口中的Bala）是NCRB副局长，掌握面部识别系统的数据。",
+      "anchor": "Harsh Balakrishnan, deputy director of the NCRB",
+      "start": 2519,
+      "end": 2566
+    },
+    {
+      "description": "Parulkar是当年封锁案发现场的警官，Jalan大楼监控副本缺失与他有关。",
+      "anchor": "Parulkar was the officer who secured the scene back then.",
+      "start": 4592,
+      "end": 4649
+    },
+    {
+      "description": "Oswald Xavier曾与Bhoir打架，并被Core Circuit开除。",
+      "anchor": "the same guy who fought with Bhoir and got thrown out of Core Circuit",
+      "start": 4169,
+      "end": 4238
+    },
+    {
+      "description": "Sawant在Shinde的办公室汇报，两人一起查看Lalit Natrajan处的监控。",
+      "anchor": "I’m already in Shinde saheb’s office",
+      "start": 3889,
+      "end": 3925
+    },
+    {
+      "description": "Kadam以过去帮过Bala的人情，要求Bala帮忙查面部识别。",
+      "anchor": "After all the favours I’ve done for you",
+      "start": 3001,
+      "end": 3040
+    }
+  ],
+  "numbers": [
+    {
+      "value": "5.30 a.m.（谋杀当天Bhavnani独自离家时间）",
+      "anchor": "5.30 a.m.",
+      "start": 695,
+      "end": 704
+    },
+    {
+      "value": "five minutes（Bala承诺五分钟后回电）",
+      "anchor": "I’ll call you back in five minutes",
+      "start": 3340,
+      "end": 3374
+    },
+    {
+      "value": "Five minutes later（Bala五分钟后回电）",
+      "anchor": "Five minutes later",
+      "start": 3413,
+      "end": 3431
+    },
+    {
+      "value": "three-way call（Kadam要求与Shinde三方通话）",
+      "anchor": "We need a three-way call with Shinde. Right now!",
+      "start": 3836,
+      "end": 3884
+    },
+    {
+      "value": "millions of images（AFRS每天交叉比对数百万张图像）",
+      "anchor": "cross-matching millions of images daily",
+      "start": 2415,
+      "end": 2454
+    },
+    {
+      "value": "one shot（只有一次机会）",
+      "anchor": "They had one shot at Xavier.",
+      "start": 5185,
+      "end": 5213
+    }
+  ]
+}

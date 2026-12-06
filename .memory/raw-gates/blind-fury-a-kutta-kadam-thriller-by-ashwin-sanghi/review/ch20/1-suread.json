@@ -1,0 +1,123 @@
+{
+  "chapter": "ch20",
+  "facts": [
+    {
+      "fact": "中文：阳光像聚光灯一样透过窗帘，把卡达姆照醒。",
+      "anchor": "The sun blazed through the curtains like a spotlight, forcing Kadam awake.",
+      "start": 22,
+      "end": 96
+    },
+    {
+      "fact": "中文：克图尔念诵 Gayatri 咒十一次，象征对十种感官与心念的掌控。",
+      "anchor": "chanted the Gayatri mantra eleven times, signifying control of the ten sense organs and the mind.",
+      "start": 1577,
+      "end": 1674
+    },
+    {
+      "fact": "中文：卡达姆对克图尔说他知道她想念尼玛尔，但她会遇到一样好甚至更好的人，他凭直觉相信这一点。",
+      "anchor": "I know you miss Nirmal,’ he said quietly. ‘But you’ll find someone else, Ketul. Someone just as good, maybe even better. I feel it in my bones.",
+      "start": 2660,
+      "end": 2803
+    },
+    {
+      "fact": "中文：卡达姆提出：受害者的谋杀或许与他们死前看到、刻入脑中的东西有关。",
+      "anchor": "What if the victims’ murders were connected to something they saw? Something etched into their minds before they died.",
+      "start": 3520,
+      "end": 3638
+    },
+    {
+      "fact": "中文：萨万特来电报告：又出现一具尸体，手法相同，眼睛被摘除。",
+      "anchor": "Another body’s turned up. Same MO—eyes removed.",
+      "start": 4188,
+      "end": 4235
+    },
+    {
+      "fact": "中文：萨万特称死者是六十多岁的男性，身份尚未确认，地点在马德岛。",
+      "anchor": "Male, sixties, not identified yet,’ said Sawant. ‘Madh Island.",
+      "start": 4339,
+      "end": 4401
+    },
+    {
+      "fact": "中文：卡达姆对克图尔说必须走了，凶手又作案了。",
+      "anchor": "got to go, Ketul. The killer’s struck again.",
+      "start": 4530,
+      "end": 4574
+    },
+    {
+      "fact": "中文：卡达姆握紧拳头：较量重新开始，这次他拿不准是谁在猎谁，事情远未结束。",
+      "anchor": "The game had resumed, and this time, he wasn’t sure who was hunting whom. This isn’t over—not by a long shot.",
+      "start": 4601,
+      "end": 4710
+    }
+  ],
+  "relationships": [
+    {
+      "description": "中文：克图尔是卡达姆的女儿，她称他为「Baba」。",
+      "anchor": "God is always listening, Baba.",
+      "start": 2090,
+      "end": 2120
+    },
+    {
+      "description": "中文：克图尔的母亲抛弃了他们父女，此后她变得格外虔诚。",
+      "anchor": "after her mother had abandoned them",
+      "start": 2251,
+      "end": 2286
+    },
+    {
+      "description": "中文：克图尔想念尼玛尔。",
+      "anchor": "I know you miss Nirmal",
+      "start": 2660,
+      "end": 2682
+    },
+    {
+      "description": "中文：萨万特是卡达姆的同僚，来电通报命案。",
+      "anchor": "It was Sawant.",
+      "start": 4103,
+      "end": 4117
+    },
+    {
+      "description": "中文：卡达姆和德赛博士聊过马多克斯的作品。",
+      "anchor": "I was talking to Dr Desai the other day about Maddox’s work, and it made me want to revisit his book.",
+      "start": 3174,
+      "end": 3275
+    },
+    {
+      "description": "中文：哈里·巴夫纳尼是演员。",
+      "anchor": "Harry Bhavnani was an actor",
+      "start": 3690,
+      "end": 3717
+    },
+    {
+      "description": "中文：凯拉什·贾兰是学校创办人。",
+      "anchor": "Kailash Jalan was a school founder",
+      "start": 3884,
+      "end": 3918
+    }
+  ],
+  "numbers": [
+    {
+      "value": "中文：十一（eleven times，Gayatri 咒念诵十一次）",
+      "anchor": "eleven times",
+      "start": 1604,
+      "end": 1616
+    },
+    {
+      "value": "中文：十（ten sense organs，十种感官）",
+      "anchor": "ten sense organs",
+      "start": 1644,
+      "end": 1660
+    },
+    {
+      "value": "中文：六十多岁（Male, sixties）",
+      "anchor": "Male, sixties",
+      "start": 4339,
+      "end": 4352
+    },
+    {
+      "value": "中文：第 20 章（Chapter 20）",
+      "anchor": "Chapter 20",
+      "start": 0,
+      "end": 10
+    }
+  ]
+}

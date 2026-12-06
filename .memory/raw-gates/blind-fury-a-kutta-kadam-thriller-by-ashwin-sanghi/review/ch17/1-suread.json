@@ -1,0 +1,135 @@
+{
+  "chapter": "ch17",
+  "facts": [
+    {
+      "fact": "卡达姆在咖啡桌上敲着手指，扫视散放的犯罪现场照片，觉得案情有问题。",
+      "anchor": "Kadam drummed his fingers on the coffee table, eyes scanning the crime scene photos scattered before him.",
+      "start": 22,
+      "end": 127
+    },
+    {
+      "fact": "卡达姆推开茶杯，继续细看巴夫纳尼谋杀案的照片，目光锐利地逐项分析细节。",
+      "anchor": "He pushed the cup aside and continued poring over the pictures from the Bhavnani murder, his gaze sharp, dissecting every detail.",
+      "start": 441,
+      "end": 570
+    },
+    {
+      "fact": "卡达姆想到案发现场虽没有摄像头，但附近会有其他摄像头，可以追踪受害者甚至凶手。",
+      "anchor": "We may not have cameras at the scene, but there’ll be others nearby.",
+      "start": 1809,
+      "end": 1877
+    },
+    {
+      "fact": "卡达姆从座位上跳起，打电话给辛德。",
+      "anchor": "He shot up from his seat and dialled Shinde.",
+      "start": 1952,
+      "end": 1996
+    },
+    {
+      "fact": "卡达姆要求辛德调取案发现场附近所有监控录像。",
+      "anchor": "I need you to review footage from every CCTV near the crime scenes.",
+      "start": 2440,
+      "end": 2507
+    },
+    {
+      "fact": "贾兰和巴夫纳尼都与同一个手机号长时间通话，这是两案通话记录中的共同点。",
+      "anchor": "Both Jalan and Bhavnani had extended conversations with the same mobile number",
+      "start": 3232,
+      "end": 3310
+    },
+    {
+      "fact": "凯图尔说号码已经追查过，属于塔拉·米什拉。",
+      "anchor": "I got the number traced. It belongs to one Tara Mishra.",
+      "start": 3461,
+      "end": 3516
+    },
+    {
+      "fact": "卡达姆愣住，心里追问塔拉·米什拉是谁，以及她与两名谋杀受害者有何关系。",
+      "anchor": "Who the hell is Tara Mishra, and how is she connected to two murder victims?",
+      "start": 3545,
+      "end": 3621
+    }
+  ],
+  "relationships": [
+    {
+      "description": "卡达姆打电话给辛德，要求他调取监控。",
+      "anchor": "He shot up from his seat and dialled Shinde.",
+      "start": 1952,
+      "end": 1996
+    },
+    {
+      "description": "凯图尔向卡达姆说明贾兰与巴夫纳尼通话记录中的共同点。",
+      "anchor": "Ketul explained.",
+      "start": 3350,
+      "end": 3366
+    },
+    {
+      "description": "贾兰和巴夫纳尼都与同一个手机号保持长期通话。",
+      "anchor": "Both Jalan and Bhavnani had extended conversations with the same mobile number",
+      "start": 3232,
+      "end": 3310
+    },
+    {
+      "description": "该手机号属于塔拉·米什拉。",
+      "anchor": "It belongs to one Tara Mishra.",
+      "start": 3486,
+      "end": 3516
+    },
+    {
+      "description": "卡达姆追问塔拉·米什拉与两名谋杀受害者之间的关系。",
+      "anchor": "Who the hell is Tara Mishra, and how is she connected to two murder victims?",
+      "start": 3545,
+      "end": 3621
+    }
+  ],
+  "numbers": [
+    {
+      "value": "第17章（Chapter 17）",
+      "anchor": "Chapter 17",
+      "start": 0,
+      "end": 10
+    },
+    {
+      "value": "十几次（filmed a dozen times）",
+      "anchor": "filmed a dozen times",
+      "start": 1485,
+      "end": 1505
+    },
+    {
+      "value": "两个地点（the two spots in the whole of Mumbai）",
+      "anchor": "the two spots in the whole of Mumbai",
+      "start": 1556,
+      "end": 1592
+    },
+    {
+      "value": "一次猜测（one guess）",
+      "anchor": "one guess",
+      "start": 2014,
+      "end": 2023
+    },
+    {
+      "value": "一个多小时（sometimes for over an hour at a time）",
+      "anchor": "sometimes for over an hour at a time",
+      "start": 3311,
+      "end": 3347
+    },
+    {
+      "value": "每周至少一次（chat at least once a week）",
+      "anchor": "chat at least once a week",
+      "start": 3375,
+      "end": 3400
+    },
+    {
+      "value": "一年多（more than a year in both cases）",
+      "anchor": "more than a year in both cases",
+      "start": 3429,
+      "end": 3459
+    },
+    {
+      "value": "两名谋杀受害者（two murder victims）",
+      "anchor": "two murder victims",
+      "start": 3602,
+      "end": 3620
+    }
+  ]
+}

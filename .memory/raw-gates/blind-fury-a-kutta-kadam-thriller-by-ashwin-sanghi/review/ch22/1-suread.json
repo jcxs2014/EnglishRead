@@ -1,0 +1,165 @@
+{
+  "chapter": "ch22",
+  "facts": [
+    {
+      "fact": "前一天在马德（Madh）发现了第三具尸体",
+      "anchor": "They’d found the third body at Madh the previous day, the fifteenth.",
+      "start": 264,
+      "end": 332
+    },
+    {
+      "fact": "卡达姆意识到凶手正在加速，第四起命案很快会到来",
+      "anchor": "Whoever this was, he was speeding up. And that meant a fourth was coming—soon.",
+      "start": 484,
+      "end": 562
+    },
+    {
+      "fact": "卡达姆告诉拉内：凶手使用手术器械，具备医学知识",
+      "anchor": "The killer’s using a surgical tool. He has medical knowledge",
+      "start": 1847,
+      "end": 1907
+    },
+    {
+      "fact": "辛德来电报告：通过心脏起搏器确认死者是 Insight 银行董事长拉利特·纳特拉詹",
+      "anchor": "we’ve identified the victim from his pacemaker. It’s Lalit Natrajan, chairman of Insight Bank.",
+      "start": 2450,
+      "end": 2544
+    },
+    {
+      "fact": "拉内告诉卡达姆：纳特拉詹的妻子几年前因宫颈癌去世，一个儿子在美国为 IMF 或世界银行之一工作",
+      "anchor": "Wife died a few years ago; cervical cancer, I think. One son, works in the US—with the IMF or World Bank, one of those.",
+      "start": 3074,
+      "end": 3193
+    },
+    {
+      "fact": "拉内说 Insight 银行曾因放出的贷款变坏而几乎破产、被迫接受救助，如今已非常稳固",
+      "anchor": "They extended some loans that went bad. Almost went belly-up and had to be bailed out. But that’s history. They’re rock solid now.",
+      "start": 3628,
+      "end": 3758
+    },
+    {
+      "fact": "卡达姆说 Insight 银行创始人的“视力”被夺走，像个黑色笑话",
+      "anchor": "That the founder of Insight Bank had his sight taken away.",
+      "start": 3808,
+      "end": 3866
+    },
+    {
+      "fact": "拉内说除非卡达姆尽快抓住凶手，否则他的未来也会一片黑暗",
+      "anchor": "Like my future’s going to be unless you catch this fucker soon.",
+      "start": 3965,
+      "end": 4028
+    }
+  ],
+  "relationships": [
+    {
+      "description": "拉利特·纳特拉詹是 Insight 银行的董事长",
+      "anchor": "Lalit Natrajan, chairman of Insight Bank",
+      "start": 2503,
+      "end": 2543
+    },
+    {
+      "description": "拉内已升任警察局长",
+      "anchor": "ever since Rane had become police commissioner",
+      "start": 898,
+      "end": 944
+    },
+    {
+      "description": "卡达姆与拉内是共事数十年的警界同僚，也是这家餐馆数十年的老主顾",
+      "anchor": "Kadam and Rane had been patronizing the place for decades, almost since they began their police careers.",
+      "start": 787,
+      "end": 891
+    },
+    {
+      "description": "纳特拉詹曾任跨国银行的印度负责人，后来创办了 Insight 银行",
+      "anchor": "He was the India head of a multinational bank before he got a group together and set up Insight.",
+      "start": 2819,
+      "end": 2915
+    },
+    {
+      "description": "纳特拉詹的儿子在美国为 IMF 或世界银行之一工作",
+      "anchor": "One son, works in the US—with the IMF or World Bank, one of those.",
+      "start": 3127,
+      "end": 3193
+    },
+    {
+      "description": "餐馆侍者把拉内当神一样对待",
+      "anchor": "Rane was treated like a god.",
+      "start": 1106,
+      "end": 1134
+    },
+    {
+      "description": "卡达姆不满人们只因拉内升职就对他卑躬屈膝",
+      "anchor": "it bothered him when people started bowing and scraping before someone they’d known for years just because that person had got a promotion at work.",
+      "start": 1582,
+      "end": 1729
+    },
+    {
+      "description": "纳特拉詹的妻子数年前死于宫颈癌",
+      "anchor": "Wife died a few years ago; cervical cancer, I think.",
+      "start": 3074,
+      "end": 3126
+    }
+  ],
+  "numbers": [
+    {
+      "value": "第十五（the fifteenth）",
+      "anchor": "the fifteenth",
+      "start": 318,
+      "end": 331
+    },
+    {
+      "value": "六个月：第一起与第二起命案相隔",
+      "anchor": "Six months had separated the first killing from the second.",
+      "start": 368,
+      "end": 427
+    },
+    {
+      "value": "不到两周（a fortnight）：第二起与第三起命案相隔",
+      "anchor": "Barely a fortnight separated the second from the third.",
+      "start": 428,
+      "end": 483
+    },
+    {
+      "value": "再来两杯咖啡（kaapi）",
+      "anchor": "Two more kaapis",
+      "start": 1367,
+      "end": 1382
+    },
+    {
+      "value": "孟买有数千名医生和外科医生",
+      "anchor": "thousands of doctors and surgeons",
+      "start": 1982,
+      "end": 2015
+    },
+    {
+      "value": "数十年：两人在此餐馆用餐",
+      "anchor": "patronizing the place for decades",
+      "start": 811,
+      "end": 844
+    },
+    {
+      "value": "金融界前十（top ten）",
+      "anchor": "one of the top ten financial institutions",
+      "start": 2926,
+      "end": 2967
+    },
+    {
+      "value": "几年前：纳特拉詹的妻子去世",
+      "anchor": "Wife died a few years ago",
+      "start": 3074,
+      "end": 3099
+    },
+    {
+      "value": "几年前：Insight 银行曾有财务困境的传闻",
+      "anchor": "in financial trouble a few years ago",
+      "start": 3573,
+      "end": 3609
+    },
+    {
+      "value": "两三次（a couple of times）：与纳特拉詹在社交场合见过",
+      "anchor": "We met socially a couple of times.",
+      "start": 2752,
+      "end": 2786
+    }
+  ]
+}

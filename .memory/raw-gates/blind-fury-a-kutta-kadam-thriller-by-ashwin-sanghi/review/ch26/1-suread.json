@@ -1,0 +1,111 @@
+{
+  "chapter": "ch26",
+  "facts": [
+    {
+      "fact": "中文：Kadam 敲开法医实验室（Directorate of Forensic Laboratories）里 Durga Pandey 办公室的门，并以「Durga maa ki jai ho」向她致意。",
+      "anchor": "knocking on the door to Durga Pandey’s office in the Directorate of Forensic Laboratories",
+      "start": 57,
+      "end": 146
+    },
+    {
+      "fact": "中文：Kadam 向 Durga 介绍同行者 ACP Ulhas Sawant，并说 Durga 可能认识他。",
+      "anchor": "This is ACP Ulhas Sawant. You might know him",
+      "start": 320,
+      "end": 364
+    },
+    {
+      "fact": "中文：Durga 报告剜眼勺（enucleation spoon）的鉴定结果：没有完整指纹，器械上的血与死者相符，品牌为 Wells、型号 G18-346。",
+      "anchor": "There were no complete fingerprints. The blood on the instrument matches that of the victim. The brand is Wells, model number G18-346.",
+      "start": 809,
+      "end": 943
+    },
+    {
+      "fact": "中文：Durga 说勺上的部分指纹属于来自 Pune 的 Rajesh Prasad。",
+      "anchor": "It belongs to one Rajesh Prasad from Pune",
+      "start": 1818,
+      "end": 1859
+    },
+    {
+      "fact": "中文：Durga 点出矛盾：这个 Rajesh Prasad 已经死了，而且死了一年多。",
+      "anchor": "The problem—this Rajesh Prasad is dead. Has been for over a year now.",
+      "start": 1878,
+      "end": 1947
+    },
+    {
+      "fact": "中文：面对 Kadam 的「你一定弄错了」，Durga 说她已反复核对，该部分指纹确实来自已故的 Rajesh Prasad。",
+      "anchor": "I’ve checked and cross-checked. The partial fingerprint is very much from the late Rajesh Prasad.",
+      "start": 2087,
+      "end": 2184
+    },
+    {
+      "fact": "中文：Kadam 靠回椅背，一时语塞（flummoxed）。",
+      "anchor": "Kadam sat back, flummoxed.",
+      "start": 2288,
+      "end": 2314
+    },
+    {
+      "fact": "中文：Kadam 心想「googly」一个接一个没完，每来一个，凶手就离得更远。",
+      "anchor": "The googlies just don’t stop, he thought. And with each one, the killer is getting further away.",
+      "start": 2315,
+      "end": 2411
+    }
+  ],
+  "relationships": [
+    {
+      "description": "中文：Durga Pandey 在法医实验室（Directorate of Forensic Laboratories）办公，Kadam 敲的是她办公室的门。",
+      "anchor": "Durga Pandey’s office in the Directorate of Forensic Laboratories",
+      "start": 81,
+      "end": 146
+    },
+    {
+      "description": "中文：Ulhas Sawant 是 ACP（助理警务处长），由 Kadam 引见给 Durga。",
+      "anchor": "This is ACP Ulhas Sawant.",
+      "start": 320,
+      "end": 345
+    },
+    {
+      "description": "中文：Ketul 是 Kadam 的女儿；Durga 说 Kadam 把「漂亮的女儿」也带来了。",
+      "anchor": "I see you’ve brought your pretty daughter along.",
+      "start": 237,
+      "end": 285
+    },
+    {
+      "description": "中文：那枚部分指纹属于已故的 Rajesh Prasad。",
+      "anchor": "The partial fingerprint is very much from the late Rajesh Prasad.",
+      "start": 2119,
+      "end": 2184
+    },
+    {
+      "description": "中文：Durga 抽草本电子烟，并劝抽尼古丁的 Kadam 改用草本。",
+      "anchor": "Still using nicotine? You should switch to herbal.",
+      "start": 1406,
+      "end": 1456
+    },
+    {
+      "description": "中文：Sawant 恭维 Durga 是传奇人物。",
+      "anchor": "You’re an absolute legend",
+      "start": 488,
+      "end": 513
+    }
+  ],
+  "numbers": [
+    {
+      "value": "中文：第 26 章",
+      "anchor": "Chapter 26",
+      "start": 0,
+      "end": 10
+    },
+    {
+      "value": "中文：型号 G18-346",
+      "anchor": "G18-346",
+      "start": 935,
+      "end": 942
+    },
+    {
+      "value": "中文：超过一年（for over a year）",
+      "anchor": "for over a year now",
+      "start": 1927,
+      "end": 1946
+    }
+  ]
+}

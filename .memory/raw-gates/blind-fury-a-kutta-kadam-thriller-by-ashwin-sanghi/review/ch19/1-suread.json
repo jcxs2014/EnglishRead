@@ -1,0 +1,129 @@
+{
+  "chapter": "ch19",
+  "facts": [
+    {
+      "fact": "卡达姆与萨万特推门进入塔拉·米什拉的公寓",
+      "anchor": "The door creaked open and Kadam and Sawant entered",
+      "start": 22,
+      "end": 72
+    },
+    {
+      "fact": "卡达姆表明两人来自孟买警方，并指出塔拉对眼睛的痴迷",
+      "anchor": "‘We’re from Mumbai Police,’ said Kadam, surveying the room. ‘You seem to have quite a fixation with eyes.’",
+      "start": 1867,
+      "end": 1973
+    },
+    {
+      "fact": "塔拉称哈里·巴夫纳尼与凯拉什·贾兰是她的客户，她通过占卜引导过他们",
+      "anchor": "They were clients. I guided them through my readings.",
+      "start": 2524,
+      "end": 2577
+    },
+    {
+      "fact": "萨万特拿出笔记本，要求她给出最后见到两人的确切日期，并追问付款方式（现金或转账）与记录",
+      "anchor": "Sawant leaned forward, notebook out. ‘When did you last see each of them? Exact dates, please.’ His tone was flat, procedural—the practised cop cutting through her theatrics. ‘And how did they pay? Cash? Transfer? We’ll want records.’",
+      "start": 2639,
+      "end": 2873
+    },
+    {
+      "fact": "塔拉洗牌后抽出宝剑十与月亮两张牌，低语「背叛」",
+      "anchor": "Two cards fell onto the table: the Ten of Swords and The Moon. ‘Betrayal,’ she whispered, staring at the cards.",
+      "start": 3774,
+      "end": 3885
+    },
+    {
+      "fact": "塔拉警告卡达姆：他身边的女人握着刀、将要背叛他，最大的危险已经靠近",
+      "anchor": "‘And enemies … hidden in plain sight. There’s a woman beside you. She’s holding a knife, and she’s going to betray you. Your greatest danger is already close.’",
+      "start": 3927,
+      "end": 4086
+    },
+    {
+      "fact": "卡达姆认出那幅眼睛画是勒内·马格利特 1929 年的《错误的镜子》，并感叹这女人对眼睛的痴迷",
+      "anchor": "‘It’s called The False Mirror. René Magritte, 1929. Famous piece. What is it with this woman and eyes?’",
+      "start": 5691,
+      "end": 5794
+    },
+    {
+      "fact": "卡达姆收到一条短信，内容是「眼睛从不说谎」",
+      "anchor": "The eyes never lie.",
+      "start": 6355,
+      "end": 6374
+    }
+  ],
+  "relationships": [
+    {
+      "description": "萨万特称呼卡达姆为 saheb（长官）",
+      "anchor": "What the hell happened in there, saheb?",
+      "start": 5413,
+      "end": 5452
+    },
+    {
+      "description": "塔拉与哈里·巴夫纳尼、凯拉什·贾兰是职业上的相识：他们是她的客户",
+      "anchor": "‘I knew them … professionally,’ she said, her voice even.",
+      "start": 2465,
+      "end": 2522
+    },
+    {
+      "description": "卡达姆脑中闪过萨尔拉把匕首刺进莫穆玛胸口的画面",
+      "anchor": "Sarla plunging a dagger into Momuma’s chest",
+      "start": 4122,
+      "end": 4165
+    },
+    {
+      "description": "发短信的是一个卡达姆不认识的号码",
+      "anchor": "The text was from a number he didn’t recognize.",
+      "start": 6377,
+      "end": 6424
+    }
+  ],
+  "numbers": [
+    {
+      "value": "第 19 章",
+      "anchor": "Chapter 19",
+      "start": 0,
+      "end": 10
+    },
+    {
+      "value": "下午过半（mid-afternoon）",
+      "anchor": "It was mid-afternoon outside",
+      "start": 400,
+      "end": 428
+    },
+    {
+      "value": "两把椅子",
+      "anchor": "two chairs",
+      "start": 1753,
+      "end": 1763
+    },
+    {
+      "value": "两起谋杀案",
+      "anchor": "two murders",
+      "start": 2261,
+      "end": 2272
+    },
+    {
+      "value": "两张牌",
+      "anchor": "Two cards fell onto the table",
+      "start": 3774,
+      "end": 3803
+    },
+    {
+      "value": "宝剑十（塔罗牌）与月亮",
+      "anchor": "the Ten of Swords and The Moon",
+      "start": 3805,
+      "end": 3835
+    },
+    {
+      "value": "过了几分钟",
+      "anchor": "A few minutes passed",
+      "start": 5586,
+      "end": 5606
+    },
+    {
+      "value": "1929 年",
+      "anchor": "René Magritte, 1929",
+      "start": 5722,
+      "end": 5741
+    }
+  ]
+}

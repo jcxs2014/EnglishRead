@@ -1,0 +1,99 @@
+{
+  "chapter": "ch16",
+  "facts": [
+    {
+      "fact": "Kadam 在笔记本电脑上搜索 Deven Bhoir，顺着链接进入一个健身聊天室，看到一条帖子说此人曾在 Core Circuit 工作、并警告别人远离这个“疯子”。",
+      "anchor": "He had run a search on Deven Bhoir and followed one of the links to a fitness chatroom.",
+      "start": 172,
+      "end": 259
+    },
+    {
+      "fact": "门铃响起，Kadam 不情愿地去开门，见到来人是 Shinde 时吃了一惊。",
+      "anchor": "Rising reluctantly, he yanked the front door open and did a double-take.",
+      "start": 659,
+      "end": 731
+    },
+    {
+      "fact": "Shinde 声称在附近办事、顺道来看看调查进展；Kadam 虽觉得不对劲，但仍请他进门，随后两人决定一起去 Core Circuit。",
+      "anchor": "Still, rebuffing him could be a mistake.",
+      "start": 1279,
+      "end": 1319
+    },
+    {
+      "fact": "两人来到 Core Circuit 健身房，这里与 Body Lab 截然不同：嘈杂、破旧，午饭后空无一人，只有一名员工在拖地、一个留山羊胡的壮汉在呵斥他。",
+      "anchor": "Core Circuit was worlds apart from Body Lab.",
+      "start": 2121,
+      "end": 2165
+    },
+    {
+      "fact": "Kadam 追问 Bhoir 在职时的表现，经理 Pereira 回避不谈；Kadam 威胁要把他带去总部见局长、并顺路去 BMC 查执照，Pereira 脸色瞬间煞白，改口请他们进办公室。",
+      "anchor": "The colour drained from Pereira’s face in an instant.",
+      "start": 3806,
+      "end": 3859
+    },
+    {
+      "fact": "Pereira 交代：Bhoir 曾突然爆发打架，打断另一名教练的肋骨，还差点弄瞎对方的眼睛，众人合力才把他拉开。",
+      "anchor": "The madarchod got into a fight.",
+      "start": 4079,
+      "end": 4110
+    },
+    {
+      "fact": "出门后 Kadam 说 Bhoir 是麻烦，让 Shinde 安排人 24/7 跟踪他，并查清那场打架的起因。",
+      "anchor": "Have someone tail him 24/7.",
+      "start": 4928,
+      "end": 4955
+    },
+    {
+      "fact": "Kadam 说散炮尚可应付，但 Bhoir 更像定时炸弹；结尾担心炸弹一旦爆炸，从残骸里捡到的不只是断肋骨。",
+      "anchor": "And when that bomb goes off, it won’t just be broken ribs we’ll be picking out from the wreckage.",
+      "start": 5222,
+      "end": 5319
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Kadam（Prakash Kadam）是孟买犯罪分局（Mumbai Crime Branch）的警探，Shinde 是 JCP（联合警察局长），两人搭档查案。",
+      "anchor": "Prakash Kadam, Mumbai Crime Branch. This is JCP Shinde,",
+      "start": 3030,
+      "end": 3085
+    },
+    {
+      "description": "John Pereira 是 Core Circuit 健身房的经理。",
+      "anchor": "‘John Pereira,’ the man said, crossing himself half-consciously as he forced a smile. ‘Manager.’",
+      "start": 3116,
+      "end": 3212
+    },
+    {
+      "description": "Deven Bhoir 是 Core Circuit 的前员工，已经离开一段时间。",
+      "anchor": "Bhoir? He left a while ago.",
+      "start": 3355,
+      "end": 3382
+    },
+    {
+      "description": "Oswald Xavier 是与 Bhoir 打架的另一名教练，打架后两人都被开除。",
+      "anchor": "Oswald Xavier. We fired them both after the fight.",
+      "start": 4492,
+      "end": 4542
+    },
+    {
+      "description": "聊天室发帖人称 Deven Bhoir 曾在 Core Circuit 工作，是个“疯子”，劝人离他远点。",
+      "anchor": "That psycho used to work at Core Circuit.",
+      "start": 317,
+      "end": 358
+    }
+  ],
+  "numbers": [
+    {
+      "value": "第十六章（Chapter 16）",
+      "anchor": "Chapter 16",
+      "start": 0,
+      "end": 10
+    },
+    {
+      "value": "24/7（全天候跟踪）",
+      "anchor": "24/7",
+      "start": 4950,
+      "end": 4954
+    }
+  ]
+}

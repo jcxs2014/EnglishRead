@@ -1,0 +1,129 @@
+{
+  "chapter": "ch18",
+  "facts": [
+    {
+      "fact": "中文：派对在 Juhu 机场附近一座改装的机库 Constellation 108 举行，门外排队的人等着入场。",
+      "anchor": "From the outside, Constellation 108 gave almost nothing away. A revamped hangar near Juhu Aerodrome",
+      "start": 22,
+      "end": 121
+    },
+    {
+      "fact": "中文：纹身保安堵在入口逐一审视来客，女招待给获准入场的人戴上 RFID 手环并引他们进去。",
+      "anchor": "a hostess fastened a sleek RFID band around each approved wrist and ushered them in.",
+      "start": 743,
+      "end": 827
+    },
+    {
+      "fact": "中文：Tanmoy Adhikari 靠在墙边又灌了一口 Glenfiddich 18 威士忌，头晕得站不稳。",
+      "anchor": "He took another gulp of his Glenfiddich 18",
+      "start": 1729,
+      "end": 1771
+    },
+    {
+      "fact": "中文：一个年轻女人在舞池里盯着 Adhikari 随音乐扭动，随后扭着腰走到他面前。",
+      "anchor": "The woman continued to sway on the dance floor, her eyes fixed on Adhikari",
+      "start": 2570,
+      "end": 2644
+    },
+    {
+      "fact": "中文：她竖起两根手指点了两杯 Don Julio 1942，举杯向 Adhikari 致意后干了一杯，喘口气又干了另一杯。",
+      "anchor": "Two shots of Don Julio 1942. And make it quick. All that dancing has made me thirsty.",
+      "start": 3657,
+      "end": 3742
+    },
+    {
+      "fact": "中文：Adhikari 向她吹嘘派对是 Dipankar Patel 组织的，自称两人是好友；她笑说大家都只叫他 Dippy。",
+      "anchor": "You know, Dipankar Patel. The model agency owner. The guy who organizes these parties.",
+      "start": 4372,
+      "end": 4458
+    },
+    {
+      "fact": "中文：她凑近他，把手放到他大腿上，低声问「你家还是我家」。",
+      "anchor": "She leaned in, her chest brushing his arm, and placed her hand on his thigh.",
+      "start": 4862,
+      "end": 4938
+    },
+    {
+      "fact": "中文：她自报名字叫 Malini，说自己是来让他所有愿望成真的。",
+      "anchor": "it’s Malini. And I’m here to make all your wishes come true.",
+      "start": 5382,
+      "end": 5442
+    }
+  ],
+  "relationships": [
+    {
+      "description": "中文：Dipankar Patel 是模特经纪公司老板，也是这些派对的组织者。",
+      "anchor": "Dipankar Patel. The model agency owner.",
+      "start": 4382,
+      "end": 4421
+    },
+    {
+      "description": "中文：Adhikari 自称是 Dipankar 的好朋友。",
+      "anchor": "He’s a good friend of mine",
+      "start": 4459,
+      "end": 4485
+    },
+    {
+      "description": "中文：Malini 说 Dipankar 有事走开，但让她来问 Adhikari 一件事。",
+      "anchor": "He had some business to take care of. But he told me to ask you something.",
+      "start": 4738,
+      "end": 4812
+    },
+    {
+      "description": "中文：Malini 比 Adhikari 年轻得多。",
+      "anchor": "Even though she was much younger than him",
+      "start": 4063,
+      "end": 4104
+    },
+    {
+      "description": "中文：Malini 说 Dipankar 的母亲早已去世。",
+      "anchor": "his mother. And she’s been dead for a while.",
+      "start": 4605,
+      "end": 4649
+    }
+  ],
+  "numbers": [
+    {
+      "value": "中文：108（俱乐部名 Constellation 108 中的编号）",
+      "anchor": "Constellation 108",
+      "start": 40,
+      "end": 57
+    },
+    {
+      "value": "中文：18（Glenfiddich 18 威士忌的年份标识）",
+      "anchor": "Glenfiddich 18",
+      "start": 1757,
+      "end": 1771
+    },
+    {
+      "value": "中文：1942（Don Julio 1942 龙舌兰的年份标识）",
+      "anchor": "Don Julio 1942",
+      "start": 3670,
+      "end": 3684
+    },
+    {
+      "value": "中文：两根手指（示意点两杯酒）",
+      "anchor": "She held up two fingers at the bartender.",
+      "start": 3614,
+      "end": 3655
+    },
+    {
+      "value": "中文：两杯 Don Julio 1942",
+      "anchor": "Two shots of Don Julio 1942",
+      "start": 3657,
+      "end": 3684
+    },
+    {
+      "value": "中文：几秒钟（喝完第一杯后缓气）",
+      "anchor": "She paused for a couple of seconds",
+      "start": 3853,
+      "end": 3887
+    },
+    {
+      "value": "中文：六块腹肌",
+      "anchor": "six-pack abs",
+      "start": 1622,
+      "end": 1634
+    }
+  ]
+}

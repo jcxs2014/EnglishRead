@@ -1,0 +1,105 @@
+{
+  "chapter": "ch27",
+  "facts": [
+    {
+      "fact": "中文：Sawant 在简报中说 Brijesh Kunwar 六十五岁，是孟买上流社会首选的毒品供应商，Oswald Xavier 最近见过他。",
+      "anchor": "Drug supplier of choice to Mumbai’s swish set. Oswald Xavier met him recently.",
+      "start": 51,
+      "end": 129
+    },
+    {
+      "fact": "中文：Sawant 讲述 Kunwar 当年被警察用缝麻袋的长针 takwa 刺穿双眼。",
+      "anchor": "The cops took a takwa, a long needle used for stitching gunny bags, and pierced his eyes with it.",
+      "start": 665,
+      "end": 762
+    },
+    {
+      "fact": "中文：Kadam 低声认出这是「The Bhagalpur Blindings」（巴加尔普尔致盲事件）。",
+      "anchor": "‘The Bhagalpur Blindings,’ said Kadam softly.",
+      "start": 932,
+      "end": 977
+    },
+    {
+      "fact": "中文：Sawant 解释 Kunwar 脸上的烧伤：往眼里灌酸时瓶子从警察手中滑落，大量酸泼到脸上。",
+      "anchor": "While the acid was being put in Kunwar’s eyes, the bottle slipped out of the cop’s hand. A large dose of acid spilled onto Kunwar’s face.",
+      "start": 1527,
+      "end": 1664
+    },
+    {
+      "fact": "中文：Sawant 说 Kunwar 迅速上位，Babu Bihari 死后自立门户，如今据称是孟买最有势力的毒品供应商，并在高层有人脉。",
+      "anchor": "But Kunwar quickly rose through the ranks. When Babu Bihari died, Kunwar set up his own operation. He’s now said to be Mumbai’s most powerful drug supplier, with friends in high places.",
+      "start": 1998,
+      "end": 2183
+    },
+    {
+      "fact": "中文：Ketul 指出 Kunwar 多年前被弄瞎，而三起凶案中受害者的眼睛都被取走，暗示两者有关联。",
+      "anchor": "Kunwar was blinded years ago. And in all three of our murder cases, the eyes were removed",
+      "start": 2742,
+      "end": 2831
+    },
+    {
+      "fact": "中文：Kadam 判断 Kunwar 既有动机也有手段，要求调查受害者背景，看是否有亲属曾在比哈尔当警察。",
+      "anchor": "Kunwar would have both the motive and the means. Let’s check the victims’ backgrounds. Find out if any family members were ever cops in Bihar",
+      "start": 2986,
+      "end": 3127
+    },
+    {
+      "fact": "中文：结尾 Kadam 盯着 Kunwar 的照片，心想他到底是怪物，还是真正的怪物找到了完美伪装。",
+      "anchor": "did that make him a monster, or had the real monster just found the perfect cover?",
+      "start": 3211,
+      "end": 3293
+    }
+  ],
+  "relationships": [
+    {
+      "description": "中文：Oswald Xavier 最近见过毒品供应商 Brijesh Kunwar。",
+      "anchor": "Oswald Xavier met him recently.",
+      "start": 98,
+      "end": 129
+    },
+    {
+      "description": "中文：Kunwar 的叔叔求孟买黑帮头目 Babu Bihari 帮他侄子，Babu Bihari 就把 Kunwar 叫到孟买并给了他一份杂役工作。",
+      "anchor": "Kunwar’s uncle begged Babu Bihari to help his nephew",
+      "start": 1878,
+      "end": 1930
+    },
+    {
+      "description": "中文：Sawant 推测 Xavier 之流把 Kunwar 的毒品转供给有钱人和名人。",
+      "anchor": "Xavier, and others like him, supply Kunwar’s stuff to the rich and famous",
+      "start": 2417,
+      "end": 2490
+    },
+    {
+      "description": "中文：Sawant 推测 Bhoir 和 Xavier 之所以起冲突，是因为 Bhoir 不想让 Xavier 抢走他的客户。",
+      "anchor": "Maybe that’s why Bhoir and Xavier fought?",
+      "start": 2623,
+      "end": 2664
+    }
+  ],
+  "numbers": [
+    {
+      "value": "六十五岁（Brijesh Kunwar 的年龄）",
+      "anchor": "sixty-five",
+      "start": 39,
+      "end": 49
+    },
+    {
+      "value": "二十一岁（Kunwar 被警察抓走时的年龄）",
+      "anchor": "twenty-one",
+      "start": 484,
+      "end": 494
+    },
+    {
+      "value": "另外三十二人（与 Kunwar 一起被警察围捕关押）",
+      "anchor": "thirty-two others",
+      "start": 503,
+      "end": 520
+    },
+    {
+      "value": "三起（凶杀案数量，三案受害者的眼睛均被取走）",
+      "anchor": "all three of our murder cases",
+      "start": 2779,
+      "end": 2808
+    }
+  ]
+}

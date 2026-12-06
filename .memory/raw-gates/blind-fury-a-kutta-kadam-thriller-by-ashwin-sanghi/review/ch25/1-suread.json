@@ -1,0 +1,123 @@
+{
+  "chapter": "ch25",
+  "facts": [
+    {
+      "fact": "奥斯瓦尔德·泽维尔冷静地驾车穿过孟买车流，不时扫视后视镜提防警察，最终驶入 Inorbit 购物中心停车场。",
+      "anchor": "Oswald Xavier navigated through the Mumbai traffic with cold precision, his eyes scanning the rearview mirror for cops every now and then, before finally pulling into the Inorbit Mall parking lot.",
+      "start": 22,
+      "end": 218
+    },
+    {
+      "fact": "在 Nerul Gymkhana 附近，泽维尔付了三轮车费却没有进大门，而是步行几百米走进一条窄巷。",
+      "anchor": "Xavier paid the driver but instead of entering the gate, he walked a few hundred metres to a narrow lane",
+      "start": 803,
+      "end": 907
+    },
+    {
+      "fact": "在 Pooja Travels，阿朱检查了泽维尔空空的行李袋并对他搜身，然后才把他领到后屋。",
+      "anchor": "Ajju, rose and quickly checked Xavier’s empty duffel and patted him down.",
+      "start": 1600,
+      "end": 1673
+    },
+    {
+      "fact": "昆瓦尔半张脸是酸液袭击留下的狰狞疤痕，那次袭击也让他双目失明。",
+      "anchor": "Half of his face was a grotesque mask of scar tissue, the result of an acid attack that had also blinded him.",
+      "start": 2056,
+      "end": 2165
+    },
+    {
+      "fact": "泽维尔逐件仔细查看桌上的货品，不时拿起一包放到一边，直到对挑出的货满意才点头。",
+      "anchor": "Xavier examined each item carefully. Every now and then he would pick up a packet and set it aside. The pile grew rapidly till, pleased with his haul, Xavier nodded.",
+      "start": 2933,
+      "end": 3098
+    },
+    {
+      "fact": "泽维尔说 Bhavnani 一案让他必须格外小心，但庆幸对方还没能追查到他们这批化学品。",
+      "anchor": "That Bhavnani case means I have to be extra careful.",
+      "start": 3412,
+      "end": 3464
+    },
+    {
+      "fact": "泽维尔吸完昆瓦尔免费提供的一管后大笑，交出装有现金的马尼拉信封；阿朱数过钱，把货装进他的行李袋。",
+      "anchor": "Xavier laughed again and handed over a manila envelope stuffed with cash. Ajju counted the money, then nodded and placed Xavier’s purchases in his duffel.",
+      "start": 4187,
+      "end": 4341
+    },
+    {
+      "fact": "结尾：泽维尔哼着歌走回 SUV，完全没有察觉暗处有一名便衣警察在尾随他。",
+      "anchor": "oblivious to the plainclothes cop tailing him in the shadows",
+      "start": 4475,
+      "end": 4535
+    }
+  ],
+  "relationships": [
+    {
+      "description": "布里杰什·昆瓦尔是孟买最有势力、最狠毒的毒品贩子之一。",
+      "anchor": "He was one of Mumbai’s most powerful and ruthless drug dealers",
+      "start": 2591,
+      "end": 2653
+    },
+    {
+      "description": "阿朱是昆瓦尔的手下，听从昆瓦尔吩咐把毒品拿给客人看。",
+      "anchor": "‘Show our guest the maal, Ajju,’ said Kunwar softly.",
+      "start": 2721,
+      "end": 2773
+    },
+    {
+      "description": "泽维尔与昆瓦尔是买卖关系：泽维尔从昆瓦尔处进货。",
+      "anchor": "Always a pleasure to do business with you",
+      "start": 4367,
+      "end": 4408
+    },
+    {
+      "description": "塔拉·米什拉已成为泽维尔生意的常客。",
+      "anchor": "Tara Mishra has now become a regular",
+      "start": 3602,
+      "end": 3638
+    },
+    {
+      "description": "便衣警察在暗处尾随泽维尔，并已向 Sawant 报告。",
+      "anchor": "phone in hand, already reporting to Sawant",
+      "start": 4537,
+      "end": 4579
+    },
+    {
+      "description": "泽维尔每次见到昆瓦尔都强压厌恶，但仍与他做生意。",
+      "anchor": "Xavier fought down the revulsion he felt whenever he saw the man.",
+      "start": 2206,
+      "end": 2271
+    }
+  ],
+  "numbers": [
+    {
+      "value": "25（章号）",
+      "anchor": "Chapter 25",
+      "start": 0,
+      "end": 10
+    },
+    {
+      "value": "几百米（从俱乐部大门走到窄巷的距离）",
+      "anchor": "a few hundred metres",
+      "start": 870,
+      "end": 890
+    },
+    {
+      "value": "两名（一伙）飞驰而过的摩托车手",
+      "anchor": "a couple of bikers",
+      "start": 953,
+      "end": 971
+    },
+    {
+      "value": "两名男子坐在桌后",
+      "anchor": "two men sitting behind a desk",
+      "start": 1502,
+      "end": 1531
+    },
+    {
+      "value": "半张脸",
+      "anchor": "Half of his face",
+      "start": 2056,
+      "end": 2072
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "chapter": "ch15",
+  "facts": [
+    {
+      "fact": "Kadam 与 Ketul 在家喝晚茶时，ACP Ulhas Sawant 来电，Kadam 接起电话。",
+      "anchor": "She and Kadam were having their evening tea at home when his phone buzzed.",
+      "start": 144,
+      "end": 218
+    },
+    {
+      "fact": "Sawant 在电话里告诉 Kadam，Bhavnani 的私人教练 Deven Bhoir 在 Versova 的 Body Lab 工作，那是孟买富人圈的健身房。",
+      "anchor": "He works at Body Lab in Versova, fairly close to Bhavnani’s home.",
+      "start": 789,
+      "end": 854
+    },
+    {
+      "fact": "Kadam、Ketul 与 Sawant 到 Body Lab，前台 Janice 说只有会员才能进入，并提出把 Deven 叫出来。",
+      "anchor": "only members are allowed inside",
+      "start": 2055,
+      "end": 2086
+    },
+    {
+      "fact": "Bhoir 说自己训练 Bhavnani 约一年，后来多数工作日在 Bhavnani 家中健身房早上 6 点到 8 点训练，除非他在外拍片。",
+      "anchor": "I trained him there most weekdays, 6 to 8 a.m., unless he was away on shoots.",
+      "start": 3660,
+      "end": 3737
+    },
+    {
+      "fact": "Bhoir 承认有一次听到 Bhavnani 在电话里谈“risky business”和“troubled times”，但不知道通话对象是谁。",
+      "anchor": "I overheard him on the phone.",
+      "start": 4255,
+      "end": 4284
+    },
+    {
+      "fact": "被问是否给 Bhavnani 用过合成代谢类固醇或兴奋剂时，Bhoir 涨红脸坚决否认。",
+      "anchor": "Absolutely not!",
+      "start": 4971,
+      "end": 4986
+    },
+    {
+      "fact": "离开健身房后，Kadam 让 Ketul 查 Bhavnani 与 Jalan 通话记录的交叉比对结果，并提醒 Sawant：尸检显示 Bhavnani 体内有兴奋剂，需要追查来源。",
+      "anchor": "autopsy showed performance-enhancers in his system",
+      "start": 6017,
+      "end": 6067
+    },
+    {
+      "fact": "Kadam 认为 Bhoir 没把一切说出来，也不相信 Bhoir 不认识 Kailash Jalan。",
+      "anchor": "Bhoir claims no knowledge of drugs",
+      "start": 5966,
+      "end": 6000
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Ketul 与 Kadam 同住，一起在家喝晚茶。",
+      "anchor": "She and Kadam were having their evening tea at home",
+      "start": 144,
+      "end": 195
+    },
+    {
+      "description": "Ulhas Sawant 是 ACP（助理警察局长）。",
+      "anchor": "ACP Ulhas Sawant",
+      "start": 219,
+      "end": 235
+    },
+    {
+      "description": "Janice 是 Body Lab 的员工。",
+      "anchor": "I work here.",
+      "start": 1848,
+      "end": 1860
+    },
+    {
+      "description": "Deven Bhoir 是 Harry Bhavnani 的私人教练。",
+      "anchor": "personal trainer",
+      "start": 730,
+      "end": 746
+    },
+    {
+      "description": "Kadam 出示的是 Rane 提供的警员证。",
+      "anchor": "flashing the ID supplied by Rane",
+      "start": 1908,
+      "end": 1940
+    }
+  ],
+  "numbers": [
+    {
+      "value": "约一年：Bhoir 训练 Bhavnani 的时长",
+      "anchor": "About a year.",
+      "start": 3583,
+      "end": 3596
+    },
+    {
+      "value": "早上 6 点到 8 点：Bhoir 在 Bhavnani 家训练的时间",
+      "anchor": "6 to 8 a.m.",
+      "start": 3695,
+      "end": 3706
+    },
+    {
+      "value": "几周前：Bhoir 听到 Bhavnani 电话的时间（不确定）",
+      "anchor": "Maybe a few weeks ago?",
+      "start": 4546,
+      "end": 4568
+    },
+    {
+      "value": "一年前：Bhoir 从浦那搬到孟买",
+      "anchor": "a year ago from Pune",
+      "start": 4809,
+      "end": 4829
+    },
+    {
+      "value": "五星级：形容 Body Lab 之豪华",
+      "anchor": "fancier than a five-star",
+      "start": 1016,
+      "end": 1040
+    },
+    {
+      "value": "几分钟后：Bhoir 的下一位客户要来上课",
+      "anchor": "in a few minutes",
+      "start": 5415,
+      "end": 5431
+    }
+  ]
+}

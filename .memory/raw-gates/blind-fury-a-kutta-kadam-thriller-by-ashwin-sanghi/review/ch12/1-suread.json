@@ -1,0 +1,111 @@
+{
+  "chapter": "ch12",
+  "facts": [
+    {
+      "fact": "萨里卡擦着玻璃柜，手上动作又快又机械，努力把注意力放在打扫上，却不断想起她已分居的丈夫。",
+      "anchor": "Sarika’s heart raced as she wiped the glass cabinets, her hands moving swiftly, mechanically.",
+      "start": 44,
+      "end": 137
+    },
+    {
+      "fact": "早上 7 点 30 分，诊所里仍空无一人，萨里卡像往常一样提前到岗，独自打扫。",
+      "anchor": "It was 7.30 a.m. The clinic was still quiet—too quiet.",
+      "start": 330,
+      "end": 384
+    },
+    {
+      "fact": "南希用手指沿玻璃架检查打扫成果，满意地笑着让萨里卡去喝茶，说她配得上。",
+      "anchor": "Nancy ran a finger along one of the glass shelves, inspecting the work.",
+      "start": 2563,
+      "end": 2634
+    },
+    {
+      "fact": "萨里卡在诊所附近常去的摊位接过一杯奶茶和 kadak pav，这是她每天固定的早饭。",
+      "anchor": "where the vendor wordlessly handed her a small glass of tea and a kadak pav",
+      "start": 3734,
+      "end": 3809
+    },
+    {
+      "fact": "她掏出旧手机，屏保是一张婚礼旧照：新娘是她，旁边站着的新郎是年轻的普拉卡什·卡丹。",
+      "anchor": "Standing next to her was the groom—a young Prakash Kadam.",
+      "start": 4548,
+      "end": 4605
+    },
+    {
+      "fact": "她想起卡丹得知巴乌·帕蒂尔是她同母异父的兄弟后大发雷霆，这件事毁掉了他们的婚姻。",
+      "anchor": "His rage when he learnt Bhau Patil was her half-brother had shattered their marriage.",
+      "start": 4792,
+      "end": 4877
+    },
+    {
+      "fact": "她笑着回忆起自己刺向 Momuma 时他眼中的神情，随后 Deva 喊着“Didi, chalo!”把她拖走。",
+      "anchor": "She giggled, remembering the look in his eyes as she stabbed him.",
+      "start": 5086,
+      "end": 5151
+    },
+    {
+      "fact": "她低声说卡丹毁了她的人生，并说萨拉拦不住他，但萨里卡会。",
+      "anchor": "‘You ruined my life, Prakash Kadam,’ she whispered. ‘Sarla couldn’t stop you. But Sarika will.’",
+      "start": 5487,
+      "end": 5582
+    }
+  ],
+  "relationships": [
+    {
+      "description": "萨里卡与卡丹已分居，她脑中浮现的是这位丈夫的脸。",
+      "anchor": "the image of her estranged husband’s face",
+      "start": 183,
+      "end": 224
+    },
+    {
+      "description": "南希是拉朱尔卡医生的秘书。",
+      "anchor": "Nancy, the doctor’s secretary",
+      "start": 2080,
+      "end": 2109
+    },
+    {
+      "description": "巴乌·帕蒂尔是萨里卡同母异父的兄弟。",
+      "anchor": "Bhau Patil was her half-brother",
+      "start": 4816,
+      "end": 4847
+    },
+    {
+      "description": "卡丹背着萨里卡出轨，对象是个男人。",
+      "anchor": "Kadam had cheated on her—that too with a man",
+      "start": 4908,
+      "end": 4952
+    },
+    {
+      "description": "萨里卡刺死了 Momuma。",
+      "anchor": "as she stabbed him",
+      "start": 5132,
+      "end": 5150
+    },
+    {
+      "description": "Deva 把萨里卡拖离了现场。",
+      "anchor": "Deva had dragged her off",
+      "start": 5276,
+      "end": 5300
+    },
+    {
+      "description": "卡丹与萨里卡有一个女儿，卡丹现在与女儿一起生活。",
+      "anchor": "enjoying life with their daughter",
+      "start": 5388,
+      "end": 5421
+    }
+  ],
+  "numbers": [
+    {
+      "value": "第 12 章",
+      "anchor": "Chapter 12",
+      "start": 0,
+      "end": 10
+    },
+    {
+      "value": "早上 7 点 30 分",
+      "anchor": "7.30 a.m.",
+      "start": 337,
+      "end": 346
+    }
+  ]
+}

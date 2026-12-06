@@ -1,0 +1,129 @@
+{
+  "chapter": "ch23",
+  "facts": [
+    {
+      "fact": "在警察互助活动现场，Sawant 把装有马哈拉施特拉警察福利基金支票的信封交给一位殉职警察的年轻遗孀，并说她的丈夫死得英勇。",
+      "anchor": "handed over the envelope",
+      "start": 110,
+      "end": 134
+    },
+    {
+      "fact": "年轻女子收下支票后请求 Sawant 帮她儿子进入好的英语学校。",
+      "anchor": "I want to enrol him in a good school.",
+      "start": 836,
+      "end": 873
+    },
+    {
+      "fact": "Sawant 让身旁的志愿者记下学校信息，承诺去疏通关系。",
+      "anchor": "Take down the details of the schools.",
+      "start": 1290,
+      "end": 1327
+    },
+    {
+      "fact": "Sawant 与 Rane 通话，报告已走访五十多户家庭，并请 Rane 为警察与烈士家属的慈善板球赛颁奖。",
+      "anchor": "Could you present the prizes?",
+      "start": 2454,
+      "end": 2483
+    },
+    {
+      "fact": "Rane 把手机交给 Kadam，Sawant 报告 Anjali Shah 与 Rajita Jalan 在两个谋杀日期都有可靠不在场证明。",
+      "anchor": "Anjali Shah and Rajita Jalan have solid alibis for both murder dates.",
+      "start": 3051,
+      "end": 3120
+    },
+    {
+      "fact": "Sawant 提出器官移植的角度：三起谋杀中凶手都摘除了受害者的眼睛，是否在摘取角膜。",
+      "anchor": "Could there be an organ transplant angle here? Harvesting corneas?",
+      "start": 3494,
+      "end": 3560
+    },
+    {
+      "fact": "Kadam 认为角膜容易获得、移植配型标准宽松，因此角膜买卖不太可能。",
+      "anchor": "Corneas are easy to come by",
+      "start": 3809,
+      "end": 3836
+    },
+    {
+      "fact": "Kadam 推断：若凶手不是为卖眼睛，那就是另有原因；在弄清凶手为何要受害者的眼睛之前，他们只是在数尸体。",
+      "anchor": "just counting bodies.",
+      "start": 4299,
+      "end": 4320
+    }
+  ],
+  "relationships": [
+    {
+      "description": "小男孩坐在年轻女子（殉职警察的遗孀）身旁，是她的儿子。",
+      "anchor": "A small boy sat beside her",
+      "start": 303,
+      "end": 329
+    },
+    {
+      "description": "Sawant 对遗孀说，她的丈夫死得英勇。",
+      "anchor": "Your husband died a hero",
+      "start": 23,
+      "end": 47
+    },
+    {
+      "description": "Sawant 是下属，向 Kadam 定期汇报调查进展（也向 Rane 报告）。",
+      "anchor": "Regular updates to Kadam sir",
+      "start": 2762,
+      "end": 2790
+    },
+    {
+      "description": "Rane 把手机递给 Kadam，让 Kadam 与 Sawant 通话。",
+      "anchor": "said Rane, handing the phone over.",
+      "start": 2840,
+      "end": 2874
+    },
+    {
+      "description": "Kadam 结束通话后把手机还给 Rane。",
+      "anchor": "Kadam cut the call and handed the phone back to Rane.",
+      "start": 3670,
+      "end": 3723
+    },
+    {
+      "description": "小男孩对 Sawant 说，他将来也要当警察。",
+      "anchor": "I will also become poliss.",
+      "start": 1479,
+      "end": 1505
+    },
+    {
+      "description": "女子合十致谢，并示意儿子也行礼。",
+      "anchor": "The woman folded her hands and nudged her son",
+      "start": 1654,
+      "end": 1699
+    }
+  ],
+  "numbers": [
+    {
+      "value": "五十多户家庭（over fifty）",
+      "anchor": "over fifty families",
+      "start": 2056,
+      "end": 2075
+    },
+    {
+      "value": "二十轮板球赛（twenty overs）",
+      "anchor": "twenty overs",
+      "start": 2318,
+      "end": 2330
+    },
+    {
+      "value": "三起谋杀（all three murders）",
+      "anchor": "all three murders",
+      "start": 3437,
+      "end": 3454
+    },
+    {
+      "value": "两颗糖果（two）",
+      "anchor": "picked up two and handed them to the boy",
+      "start": 1610,
+      "end": 1650
+    },
+    {
+      "value": "两个谋杀日期（both murder dates）",
+      "anchor": "both murder dates",
+      "start": 3102,
+      "end": 3119
+    }
+  ]
+}

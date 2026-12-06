@@ -1,0 +1,153 @@
+{
+  "chapter": "ch13",
+  "facts": [
+    {
+      "fact": "Kadam 带着 Ketul、Sawant 坐在 Anjali Shah（Harry Bhavnani 的前妻）公寓的客厅里问话。",
+      "anchor": "He was seated in the living room of her apartment along with Ketul and Sawant.",
+      "start": 153,
+      "end": 231
+    },
+    {
+      "fact": "面对 Kadam 关于前夫死亡当天早上行踪的追问，Anjali 回避不答，只称已向警员交代过这一切。",
+      "anchor": "‘I already told the constable all this.’",
+      "start": 1051,
+      "end": 1091
+    },
+    {
+      "fact": "Anjali 说 Harry 在两人关系结束那天就已对她死掉，他真正的死亡对她并不构成冲击。",
+      "anchor": "‘He died for me the day our relationship ended. His actual death … it wasn’t a shock.’",
+      "start": 1432,
+      "end": 1518
+    },
+    {
+      "fact": "Kadam 把装有 Harry iPad 照片和其生前联系名单的文件夹推给 Anjali，让她辨认。",
+      "anchor": "Kadam slid a folder across the table. ‘Take a look. These are photos from Harry’s iPad. And a list of people he was messaging before his death. Recognize anyone?’",
+      "start": 2332,
+      "end": 2494
+    },
+    {
+      "fact": "Anjali 认出照片中那个被 Harry 搂着的年轻女子是 Malini Yadav。",
+      "anchor": "‘Malini Yadav,’ she said quietly.",
+      "start": 2976,
+      "end": 3009
+    },
+    {
+      "fact": "Anjali 说 Amit Vijayakar 和 Priya Bhatia 都与 Harry 闹翻过，两人现在正合作拍一部电影。",
+      "anchor": "‘Amit Vijayakar and Priya Bhatia. Amit directed Harry’s first web series hit, and Priya was his co-star in his second. Word is he had a falling out with both of them. The two are working together on a movie now.’",
+      "start": 3667,
+      "end": 3879
+    },
+    {
+      "fact": "Kadam 注意到 Anjali 的眼镜盒上写着‘Piyush Rajurkar, Ophthalmology’，并记起 Rajita Jalan 的办公室也有同一诊所的台历。",
+      "anchor": "That spectacle case she pulled out? It said “Piyush Rajurkar, Ophthalmology”. The name sounded familiar. Then I remembered that Rajita Jalan had a desk calendar from the same clinic in her office.",
+      "start": 4658,
+      "end": 4854
+    },
+    {
+      "fact": "Kadam 说两具尸体、两双眼睛都缺失，若一名眼科医生同时与两案有关，他们可能正盯着凶手。",
+      "anchor": "Two bodies, two pairs of eyes missing. If an ophthalmologist is connected to both, we might be staring at our killer.",
+      "start": 4974,
+      "end": 5091
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Anjali Shah 是 Harry Bhavnani 的前妻。",
+      "anchor": "Anjali Shah—Harry Bhavnani’s ex-wife",
+      "start": 113,
+      "end": 149
+    },
+    {
+      "description": "Sawant 的手下在尸体被发现当天已经问过 Anjali。",
+      "anchor": "Sawant’s men had spoken to her the day the body was found",
+      "start": 326,
+      "end": 383
+    },
+    {
+      "description": "Anjali 与 Harry 有过十年婚姻。",
+      "anchor": "Ten years of marriage.",
+      "start": 1301,
+      "end": 1323
+    },
+    {
+      "description": "Anjali 自称曾是 Harry 最好的朋友，并说 Harry 是他自己的最大敌人。",
+      "anchor": "‘Once, I was his best friend. But Harry … Harry was his own worst enemy.’",
+      "start": 3484,
+      "end": 3557
+    },
+    {
+      "description": "Anjali 在离婚后的派对上见过 Harry 带着 Malini Yadav 出现。",
+      "anchor": "Harry showed up with her.",
+      "start": 3131,
+      "end": 3156
+    },
+    {
+      "description": "Amit Vijayakar 执导过 Harry 的第一部网剧，Priya Bhatia 是 Harry 第二部网剧的女搭档。",
+      "anchor": "Amit directed Harry’s first web series hit, and Priya was his co-star in his second.",
+      "start": 3701,
+      "end": 3785
+    },
+    {
+      "description": "Amit Vijayakar 与 Priya Bhatia 现在合作拍电影。",
+      "anchor": "The two are working together on a movie now.",
+      "start": 3834,
+      "end": 3878
+    },
+    {
+      "description": "Anjali 的眼镜盒上印着眼科医生 Piyush Rajurkar 的名字。",
+      "anchor": "It said “Piyush Rajurkar, Ophthalmology”.",
+      "start": 4694,
+      "end": 4735
+    },
+    {
+      "description": "Rajita Jalan 的办公室里有同一家诊所的台历。",
+      "anchor": "Rajita Jalan had a desk calendar from the same clinic in her office.",
+      "start": 4786,
+      "end": 4854
+    },
+    {
+      "description": "Ketul 当面称 Anjali 得到了慷慨的离婚补偿（这所房子和一笔钱）。",
+      "anchor": "But you got a generous settlement, didn’t you? This house, and quite a bit of money … surely that must have soothed your pain somewhat?",
+      "start": 1832,
+      "end": 1967
+    },
+    {
+      "description": "Anjali 说 Malini Yadav 是模特，正想闯出名堂。",
+      "anchor": "I think she’s a model, trying to make it big.",
+      "start": 3231,
+      "end": 3276
+    }
+  ],
+  "numbers": [
+    {
+      "value": "不到一公里（Anjali 的公寓离 Bhavnani 的公寓）",
+      "anchor": "barely a kilometre",
+      "start": 239,
+      "end": 257
+    },
+    {
+      "value": "两遍（Kadam 读了问话笔录）",
+      "anchor": "read the transcript twice",
+      "start": 475,
+      "end": 500
+    },
+    {
+      "value": "十年（婚姻）",
+      "anchor": "Ten years of marriage.",
+      "start": 1301,
+      "end": 1323
+    },
+    {
+      "value": "第二次（问话）",
+      "anchor": "a second time",
+      "start": 602,
+      "end": 615
+    },
+    {
+      "value": "两具尸体、两双眼睛",
+      "anchor": "Two bodies, two pairs of eyes missing.",
+      "start": 4974,
+      "end": 5012
+    }
+  ]
+}

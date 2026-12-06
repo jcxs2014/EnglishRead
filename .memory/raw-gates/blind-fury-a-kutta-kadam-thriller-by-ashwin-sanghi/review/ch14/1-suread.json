@@ -1,0 +1,153 @@
+{
+  "chapter": "ch14",
+  "facts": [
+    {
+      "fact": "Kadam 在孟买 Film City 的化妆间向 Priya Bhatia 出示她发给 Harry Bhavnani 的最后一条消息，指出其中很多词用了大写，语气平静但带锋芒。",
+      "anchor": "‘That’s the last message you sent Harry Bhavnani,’ Kadam said, his tone neutral but pointed.",
+      "start": 493,
+      "end": 585
+    },
+    {
+      "fact": "Priya 承认与 Harry 交往了三年；他离婚后她以为两人会认真，但 Harry 不愿安定，只想继续在外面玩。",
+      "anchor": "‘Harry and I had been seeing each other for three years,’ she began, her voice shaky. ‘After his divorce, I thought we’d get serious. But … he didn’t want that. He just kept playing the field.’",
+      "start": 1087,
+      "end": 1280
+    },
+    {
+      "fact": "Priya 说 Harry 死前几天两人偶遇，她道了歉，Harry 说理解但还没准备好承诺，两人好聚好散；听到他死讯时她很崩溃。",
+      "anchor": "‘I actually bumped into him a couple of days before he died. I apologized, and he said that he understood, but wasn’t ready for a commitment. We parted on good terms. I was devastated when I heard he was dead.’",
+      "start": 1675,
+      "end": 1885
+    },
+    {
+      "fact": "Priya 说案发当天她在阿姆利则郊外 Khasa 的一座 haveli 拍摄，拍摄进行到一半时听到 Harry 的死讯，当天剩余拍摄因此取消。",
+      "anchor": "We were shooting in a haveli in Khasa, on the outskirts of Amritsar. We were halfway through filming when I heard about Harry’s death. I was a wreck after that and we had to cancel the rest of the shoot that day.’",
+      "start": 2291,
+      "end": 2504
+    },
+    {
+      "fact": "Sawant 转述 Amit Vijayakar 的话：Harry Bhavnani 原定在他的电影里客串，两人因创作分歧闹翻、Bhavnani 愤然离开，后来和好，Bhavnani 甚至答应回来。",
+      "anchor": "‘Amit Vijayakar said that Harry Bhavnani was supposed to make a guest appearance in his film. But they had some creative differences and Bhavnani had stormed off. They patched things up later, though. Bhavnani had even agreed to return.’",
+      "start": 2668,
+      "end": 2905
+    },
+    {
+      "fact": "Kadam 摸着疤痕追问：有人冒充 Malini Yadav 用一次性手机叫 Kailash Jalan 去 Aarey，目的何在？是否想栽赃她？可她的不在场证明很硬。",
+      "anchor": "‘That photo of Bhavnani with Malini Yadav is important,’ said Kadam, rubbing his scar. ‘Why would someone claim to be Malini Yadav and use a burner phone to ask Kailash Jalan to come to Aarey? Was the aim to frame her as the culprit? How though? Her alibi is solid.’",
+      "start": 3119,
+      "end": 3385
+    },
+    {
+      "fact": "Sawant 说两位遗孀也排除了嫌疑：Rajita Jalan 在巴厘岛与三名女性同游，机票和度假村预订都查过；Anjali Shah 在 Harry 死的那个早晨在纳西克禅修营，组织者确认她没离开过营地。",
+      "anchor": "Both widows are in the clear too. Rajita Jalan was in Bali with three women. I checked the airline and resort bookings. Anjali Shah was at a meditation camp in Nashik the morning Bhavnani died. She’d told the officer who’d notified her of Bhavnani’s death. I called the camp; the organizers confirmed she never left the premises.’",
+      "start": 3415,
+      "end": 3745
+    },
+    {
+      "fact": "Kadam 不为 Sawant 的玩笑所动，要求每个女人在两个谋杀日期都给出不在场证明；Sawant 用马拉地语说自己只是在开玩笑，Kadam 回答笑话有时会揭示更深的真相，并让他去干活。",
+      "anchor": "Kadam didn’t smile. ‘Get me alibis for each woman on both murder dates.’\n\n\n‘Arrey saheb, mi tar majaa karat hoto.’ Sawant blinked. ‘That was a joke, sir. You don’t really think the two women plotted this together?’\n\n\nKadam’s expression didn’t change. ‘Jokes sometimes reveal deeper truths, Sawant. Kaamaala lagaa.’",
+      "start": 3884,
+      "end": 4198
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Priya Bhatia 与 Harry Bhavnani 交往了三年，是他的恋人。",
+      "anchor": "seeing each other for three years",
+      "start": 1109,
+      "end": 1142
+    },
+    {
+      "description": "Priya 的经纪人在旁边陪着她，拍她的背安慰她。",
+      "anchor": "Her manager, sitting beside her, patted her back.",
+      "start": 718,
+      "end": 767
+    },
+    {
+      "description": "Ketul 扮好警察、Kadam 扮硬警察，两人配合审讯。",
+      "anchor": "playing good cop to Kadam’s tough cop",
+      "start": 1953,
+      "end": 1990
+    },
+    {
+      "description": "Sawant 和 Shinde 先去追查 Amit Vijayakar，留下 Kadam 与 Ketul 两人盘问 Priya。",
+      "anchor": "Sawant and Shinde had peeled off to chase down Amit Vijayakar, leaving the two of them to handle Priya.",
+      "start": 387,
+      "end": 490
+    },
+    {
+      "description": "Rajita Jalan 与 Anjali Shah 都是遗孀（两人的丈夫都已死）。",
+      "anchor": "Both widows are in the clear too.",
+      "start": 3415,
+      "end": 3448
+    },
+    {
+      "description": "Sawant 称呼 Kadam 为 saheb（长官／先生），两人是上下级。",
+      "anchor": "‘Arrey saheb, mi tar majaa karat hoto.’ Sawant blinked.",
+      "start": 3959,
+      "end": 4014
+    },
+    {
+      "description": "Harry Bhavnani 原定在 Amit Vijayakar 的电影里客串。",
+      "anchor": "Harry Bhavnani was supposed to make a guest appearance in his film.",
+      "start": 2694,
+      "end": 2761
+    }
+  ],
+  "numbers": [
+    {
+      "value": "章号 14",
+      "anchor": "Chapter 14",
+      "start": 0,
+      "end": 10
+    },
+    {
+      "value": "三年（Priya 与 Harry 交往的时长）",
+      "anchor": "seeing each other for three years",
+      "start": 1109,
+      "end": 1142
+    },
+    {
+      "value": "三年（Priya 说她浪费在他身上的时间）",
+      "anchor": "I’d wasted three years on him",
+      "start": 1502,
+      "end": 1531
+    },
+    {
+      "value": "几天（Harry 死前不久两人偶遇）",
+      "anchor": "a couple of days before he died",
+      "start": 1703,
+      "end": 1734
+    },
+    {
+      "value": "一半（拍摄进行到一半）",
+      "anchor": "We were halfway through filming",
+      "start": 2360,
+      "end": 2391
+    },
+    {
+      "value": "两人（Kadam 与 Ketul 留下盘问 Priya）",
+      "anchor": "leaving the two of them to handle Priya",
+      "start": 450,
+      "end": 489
+    },
+    {
+      "value": "三名女性（与 Rajita Jalan 在巴厘岛同游）",
+      "anchor": "Rajita Jalan was in Bali with three women",
+      "start": 3449,
+      "end": 3490
+    },
+    {
+      "value": "两个谋杀日期（Kadam 要求每位女性都提供这两日的不在场证明）",
+      "anchor": "Get me alibis for each woman on both murder dates.",
+      "start": 3905,
+      "end": 3955
+    },
+    {
+      "value": "两位遗孀（Rajita Jalan 与 Anjali Shah）",
+      "anchor": "Both widows are in the clear too.",
+      "start": 3415,
+      "end": 3448
+    }
+  ]
+}
