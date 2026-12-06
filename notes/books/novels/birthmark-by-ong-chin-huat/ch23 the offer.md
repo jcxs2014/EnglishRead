@@ -14,7 +14,7 @@ modified: "2026-12-06"
 
 ## 精读
 
-> **原句 1:** "She knelt, lifted Kah Lai gently, and spoke calmly though her own pulse raced. Her mum’s lip had split against a tooth; the bleeding looked worse than it was."
+> **原句 1:** "She knelt, lifted Kah Lai gently, and spoke calmly though her own pulse raced. Her mum’s lip had split against a tooth; the bleeding looked worse than it was. She gently wiped the blood from her mother’s mouth with a wet towel, held ice against the bruising, and later applied antiseptic cream. Only later did she realize, she was trembling."
 
 **中文理解**：她跪下，轻轻扶起 Kah Lai，尽管自己的心跳飞快，声音却很镇定。母亲的嘴唇被牙齿磕裂了；血看起来比实际严重。事后她才发觉，自己一直在发抖。
 **关键词**：spoke calmly、pulse raced、bleeding looked worse

@@ -1,0 +1,160 @@
+{
+  "chapter": 59,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/birthmark-by-ong-chin-huat/ch59 i know who they are.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/birthmark-by-ong-chin-huat/text/ch59_chapter_59_nicole.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "‘I’ve met your parents,’ she said quietly. Li Yen looked up. ‘I know. You came to the flat.’ ‘I mean I know who they are",
+          "ok": true,
+          "pos": 2058
+        }
+      ],
+      "words": 29
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "Nicole nodded. Although impatient by nature, she had learned to wait, especially with men like Winston and Mr Fixer. Wit",
+          "ok": true,
+          "pos": 2493
+        }
+      ],
+      "words": 27
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "As Nicole stepped into the brightness of KLCC mall, the encounter replayed in her mind, not quite as she had imagined, b",
+          "ok": true,
+          "pos": 2707
+        }
+      ],
+      "words": 33
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 36,
+        "关键词": 0,
+        "为什么这样写": 70,
+        "读者视角提示": 40
+      },
+      "cjk_ratio": {
+        "中文理解": 0.56,
+        "关键词": 0.0,
+        "为什么这样写": 0.67,
+        "读者视角提示": 0.8
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 37,
+        "关键词": 0,
+        "为什么这样写": 53,
+        "读者视角提示": 41
+      },
+      "cjk_ratio": {
+        "中文理解": 0.54,
+        "关键词": 0.0,
+        "为什么这样写": 0.69,
+        "读者视角提示": 0.89
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 43,
+        "为什么这样写": 69,
+        "关键词": 0,
+        "读者视角提示": 35
+      },
+      "cjk_ratio": {
+        "中文理解": 0.67,
+        "为什么这样写": 0.51,
+        "关键词": 0.0,
+        "读者视角提示": 0.85
+      }
+    }
+  ],
+  "form": {
+    "h1": "59. Chapter 59",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 3,
+    "block_median": 3,
+    "block_range": [
+      2,
+      4
+    ],
+    "profile": "novels",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 3,
+    "quote_long": 0,
+    "segments": 3,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 516,
+    "block_target": [
+      2,
+      2
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 94 章中位 3、最高 4（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

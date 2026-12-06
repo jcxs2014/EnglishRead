@@ -19,7 +19,7 @@ modified: "2026-12-06"
 **中文理解**：十五岁时，Nicole 已经学会了被人注视这门艺术。这不是她有意培养的本事；别人的目光只是跟着她。她装作没注意到，但她一直都知道。
 **关键词**：art of being watched、consciously cultivated、always did
 **为什么这样写**：art 说明被看不是被动遭遇，而是一项她已经掌握的技术；cultivated 又否认这份技术是她自己练的，责任被推给“别人的目光”。最后一句用 pretend 与 always 对撞，把她写成一个表面无所谓的熟练演员。三句话没有人称的愤怒，只有精准的自我观察。
-**读者视角提示**：她说“我从不看”，其实每一道目光都收下了。这种把被动变成证据的习惯，会决定她后来如何看待自己。
+**读者视角提示**：她装作不看，其实每一道目光都收下了。这种把被动变成证据的习惯，会决定她后来如何看待自己。
 
 > **原句 2:** "Her body had changed before most of the girls in her class. Curves arrived early and decisively, reshaping how teachers spoke to her and how boys avoided looking directly at her, meeting her eye. Some girls whispered. Others stared openly."
 

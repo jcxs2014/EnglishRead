@@ -18,7 +18,7 @@ modified: "2026-12-06"
 
 **中文理解**：她告诉母亲，自己要去参加一个朋友的生日晚餐。谎话出口很顺，顺得几乎太容易了。
 **关键词**：birthday dinner、smoothly、too easily
-**为什么这样写**：这是全章最短、也最重的一段。lies 没有修饰，只有一个关于流畅度的评价：almost too easily。smoothly 说明她已经不是第一次，too easily 则让她自己都吃了一惊。作者不责备她，只把这个“太容易”留在读者心里：这个家平日里有多少话是不说破的，谎话才会这么顺？
+**为什么这样写**：这是全章最短、也最重的一段。the lie 没有修饰，只有一个关于流畅度的评价：almost too easily。smoothly 说明她已经不是第一次，too easily 则让她自己都吃了一惊。作者不责备她，只把这个“太容易”留在读者心里：这个家平日里有多少话是不说破的，谎话才会这么顺？
 **读者视角提示**：记住母亲的信任在这里被利用。后面若出现母女冲突，这个夜晚会是账本上的一行。
 
 > **原句 2:** "She craved stimulation. Conversations she couldn’t have with boys her own age. A sense of being chosen on purpose, not casually."
