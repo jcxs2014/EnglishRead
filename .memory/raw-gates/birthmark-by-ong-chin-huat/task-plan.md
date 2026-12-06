@@ -77,8 +77,8 @@
 | 67 | ch67 | Chapter 67 | Nicole | 601 | 已写 | e10dd208b |
 | 68 | ch68 | Chapter 68 | Cynthia | 840 | 已写 | bcd53df8c |
 | 69 | ch69 | Chapter 69 | Li Yen | 501 | 已写 | bb3775420 |
-| 70 | ch70 | Chapter 70 | Li Yen | 1131 | 已写 | |
-| 71 | ch71 | Chapter 71 | Nicole | 575 | 待写 |  |
+| 70 | ch70 | Chapter 70 | Li Yen | 1131 | 已写 | 37699785c |
+| 71 | ch71 | Chapter 71 | Nicole | 575 | 已写 | |
 | 72 | ch72 | Chapter 72 | Li Yen | 808 | 待写 |  |
 | 73 | ch73 | Chapter 73 | Nicole | 562 | 待写 |  |
 | 74 | ch74 | Chapter 74 | Bali | 605 | 待写 |  |
