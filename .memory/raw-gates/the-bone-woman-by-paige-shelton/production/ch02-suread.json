@@ -1,0 +1,55 @@
+{
+ "book": "the-bone-woman-by-paige-shelton",
+ "chapter": "ch02",
+ "text": "notes/books/mystery-thriller/the-bone-woman-by-paige-shelton/text/ch02_chapter_2.txt",
+ "facts": [
+  {
+   "fact": "Calloway 把 Hazel 送到镇上后，开车返回现场，因为 Tucson 的调查人员随时会到。",
+   "anchor": "DROPPED me off downtown and then steered his truck back toward the scene",
+   "start": 51,
+   "end": 123
+  },
+  {
+   "fact": "Calloway 说牙科记录是目前最大的希望，但那根多出来的指骨仍是关键。",
+   "anchor": "Dental records are going to be our best hope right now, but that extra bone",
+   "start": 875,
+   "end": 950
+  },
+  {
+   "fact": "Black Vulture 有一片几乎一模一样的迷你房屋，原先是矿工住的营房，现在住着选择定居于此的人。",
+   "anchor": "A gathering of a group of almost matching tiny houses, at one time barracks where miners used to live when they were working, now occupied by those who chose to reside in Black Vulture.",
+   "start": 1590,
+   "end": 1775
+  },
+  {
+   "fact": "Hazel 的父亲生前爱徒步去 Vulture Caves，痴迷于洞里的蝙蝠和它们每晚外出觅食。",
+   "anchor": "My father had loved hiking out to those caves. He’d been fascinated by the bats in the caves and their nightly exodus on their way to eat from the plentiful bounty of insects in and around The Wild.",
+   "start": 1970,
+   "end": 2168
+  },
+  {
+   "fact": "袭击者把 Hazel 按倒在地，说她要为父亲的罪付出代价。",
+   "anchor": "“Hazel Dylan, you will pay for the sins of your father,” he said, his face way too close to mine.",
+   "start": 3933,
+   "end": 4030
+  },
+  {
+   "fact": "袭击者身手敏捷，不像太老；他从 Hazel 身上下来后跌撞奔跑，绕过建筑逃走。",
+   "anchor": "The man atop me, too agile to be too old, I decided, dismounted me, and in a stumble-run, took off down the walkway and then around the building.",
+   "start": 4211,
+   "end": 4356
+  },
+  {
+   "fact": "帮忙者自称 Sonny Riley，在 The Institute 工作，并伸出手要和 Hazel 握手。",
+   "anchor": "“I, uh, I’m Sonny Riley. I work at The Institute.” He put his hand out for me to shake.",
+   "start": 5672,
+   "end": 5759
+  },
+  {
+   "fact": "Hazel 从人行道捡回摔落的手机，屏幕比之前更裂，手指的血在开机时留下痕迹。",
+   "anchor": "I grabbed my phone from the walkway and swiped my finger over a screen that was now more cracked than it had been before, leaving a trail of blood as it came to life.",
+   "start": 6932,
+   "end": 7098
+  }
+ ]
+}
