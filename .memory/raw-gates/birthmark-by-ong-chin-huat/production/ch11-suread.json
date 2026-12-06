@@ -1,0 +1,55 @@
+{
+ "book": "birthmark-by-ong-chin-huat",
+ "chapter": "ch11",
+ "text": "notes/books/novels/birthmark-by-ong-chin-huat/text/ch11_chapter_11_nicole.txt",
+ "facts": [
+  {
+   "fact": "At fifteen Nicole has learned to be watched, followed by gazes everywhere.",
+   "anchor": "At fifteen, Nicole had already learned the art of being watched.",
+   "start": 22,
+   "end": 86
+  },
+  {
+   "fact": "Her body changes before most girls in her class, and curves arrive early and decisively.",
+   "anchor": "Her body had changed before most of the girls in her class.",
+   "start": 339,
+   "end": 398
+  },
+  {
+   "fact": "Cynthia fusses over her wardrobe, wanting fitted but tasteful, attractive but not vulgar clothes.",
+   "anchor": "‘You must dress properly,’ she would say, by which meant clothes that were fitted but tasteful, attractive but not vulgar",
+   "start": 809,
+   "end": 930
+  },
+  {
+   "fact": "Nicole inherits her mother's meticulous attention to her looks.",
+   "anchor": "Nicole had inevitably inherited her mother’s meticulous approach to her looks",
+   "start": 991,
+   "end": 1068
+  },
+  {
+   "fact": "Silas, twenty, is studying IT at Monash and keeps to himself.",
+   "anchor": "Silas, twenty years old then, was studying IT at Monash.",
+   "start": 1178,
+   "end": 1234
+  },
+  {
+   "fact": "Cynthia tells Silas he will soon be a breadwinner and must provide for a family.",
+   "anchor": "‘You will be a breadwinner one day soon; you will need to provide for your family,’ Cynthia would tell Silas.",
+   "start": 1462,
+   "end": 1571
+  },
+  {
+   "fact": "Nicole notices her mother never asks her about the future, only about appearance.",
+   "anchor": "It struck Nicole that her mother never asked her about such things.",
+   "start": 1625,
+   "end": 1692
+  },
+  {
+   "fact": "Scrolling through shinier lives online, she does not envy them but studies them.",
+   "anchor": "But she did not envy them. She merely studied them.",
+   "start": 2329,
+   "end": 2380
+  }
+ ]
+}
