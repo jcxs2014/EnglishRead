@@ -1,0 +1,104 @@
+00_情感节点.md: 20/20 ✅
+00_概述.md: ○ 0 提取（概述类，允许——散文体无编号引语块）
+ch01 two heartbeats.md: 4/4 ✅
+ch02 a daughter to adopt.md: 3/3 ✅
+ch03 two girls.md: 4/4 ✅
+ch04 the phone call.md: 2/2 ✅
+ch05 one of you will stay.md: 4/4 ✅
+ch06 tomorrow at five.md: 2/2 ✅
+ch07 the handover.md: 4/4 ✅
+ch08 nicole.md: 3/3 ✅
+ch09 an only child after all.md: 3/3 ✅
+ch10 the twin nobody mentions.md: 3/3 ✅
+ch11 the art of being watched.md: 3/3 ✅
+ch12 a rope across the river.md: 4/4 ✅
+ch13 five years felt too long.md: 3/3 ✅
+ch14 easier to be admired.md: 3/3 ✅
+ch15 only three thousand.md: 3/3 ✅
+ch16 it was entry.md: 3/3 ✅
+ch17 parkinsons disease.md: 4/4 ✅
+ch18 the lie came easily.md: 3/3 ✅
+ch19 the green brocade dress.md: 3/3 ✅
+ch20 the missing chapter.md: 3/3 ✅
+ch21 the interview.md: 3/3 ✅
+ch22 the first dinner.md: 3/3 ✅
+ch23 the offer.md: 3/3 ✅
+ch24 what was the harm.md: 3/3 ✅
+ch25 first day.md: 4/4 ✅
+ch26 the surface.md: 4/4 ✅
+ch27 what this is.md: 3/3 ✅
+ch28 the envelope.md: 3/3 ✅
+ch29 good instincts.md: 4/4 ✅
+ch30 six years later.md: 4/4 ✅
+ch31 the transaction.md: 3/3 ✅
+ch32 nicole ting.md: 4/4 ✅
+ch33 the aleni launch.md: 3/3 ✅
+ch34 their eyes met.md: 4/4 ✅
+ch35 she pulled back first.md: 3/3 ✅
+ch36 the same voice.md: 3/3 ✅
+ch37 the plastic sheet.md: 3/3 ✅
+ch38 so this was who she was.md: 3/3 ✅
+ch39 what the truth costs.md: 4/4 ✅
+ch40 there were two.md: 3/3 ✅
+ch41 discretion is protection.md: 4/4 ✅
+ch42 the folder on the third screen.md: 3/3 ✅
+ch43 solid and invisible.md: 3/3 ✅
+ch44 you should be more careful.md: 3/3 ✅
+ch45 the lack of demand.md: 3/3 ✅
+ch46 just coffee.md: 3/3 ✅
+ch47 stable kind of person.md: 3/3 ✅
+ch48 foundations that felt solid.md: 3/3 ✅
+ch49 you look like my daughter.md: 3/3 ✅
+ch50 who else is watching.md: 3/3 ✅
+ch51 sole caregiver.md: 3/3 ✅
+ch52 let me think about it.md: 4/4 ✅
+ch53 the silence was deliberate.md: 3/3 ✅
+ch54 you had a sister once.md: 3/3 ✅
+ch55 i can take care of you.md: 3/3 ✅
+ch56 not even a little.md: 3/3 ✅
+ch57 the same address.md: 3/3 ✅
+ch58 not yet.md: 2/2 ✅
+ch59 i know who they are.md: 3/3 ✅
+ch60 the same habits.md: 2/2 ✅
+ch61 i have to go.md: 3/3 ✅
+ch62 losing her grip.md: 3/3 ✅
+ch63 one mark one choice.md: 3/3 ✅
+ch64 the routines remain.md: 2/2 ✅
+ch65 prepared for what.md: 3/3 ✅
+ch66 the pattern.md: 2/2 ✅
+ch67 the first valuation.md: 3/3 ✅
+ch68 the sums.md: 3/3 ✅
+ch69 those hands.md: 3/3 ✅
+ch70 we lost twenty five years.md: 4/4 ✅
+ch71 either way she lost.md: 3/3 ✅
+ch72 four days of meals.md: 3/3 ✅
+ch73 not hers to spend.md: 3/3 ✅
+ch74 bending without breaking.md: 3/3 ✅
+ch75 the impossible hours.md: 3/3 ✅
+ch76 the sob in the shala.md: 4/4 ✅
+ch77 are you happy.md: 3/3 ✅
+ch78 the ladder gave way.md: 4/4 ✅
+ch79 two people.md: 3/3 ✅
+ch80 the name she answered.md: 3/3 ✅
+ch81 goodbye ms nicole.md: 3/3 ✅
+ch82 just one night.md: 2/2 ✅
+ch83 the balance.md: 3/3 ✅
+ch84 a daughter who never left.md: 3/3 ✅
+ch85 a malfunction.md: 3/3 ✅
+ch86 the cracks.md: 4/4 ✅
+ch87 relief not guilt.md: 2/2 ✅
+ch88 still li yen.md: 2/2 ✅
+ch89 one wrong move.md: 3/3 ✅
+ch90 this version of you.md: 3/3 ✅
+ch91 langkawi.md: 3/3 ✅
+ch92 not nicole.md: 3/3 ✅
+ch93 it was silas.md: 3/3 ✅
+ch94 hungry ghost money.md: 3/3 ✅
+ch95 somewhere i do not belong.md: 3/3 ✅
+
+○ 概述类 1 个文件 0 提取——按设计允许（散文体，无编号引语块）
+
+○ 总览三篇 1 个文件 0 提取——**本工具不判红**（总览引语主管门禁是 verify_overview_quotes）
+    · 00_金句精选.md  → 须由 verify_overview_quotes 覆盖；若它也 0 提取则该文件引语确实无人核实
+
+=== 总计 315/315 引文可核实（100%）；完全干净文件 96/96；正文章节 0 提取 0；总览 0 提取转交 1；--full 整串取证 0 ===

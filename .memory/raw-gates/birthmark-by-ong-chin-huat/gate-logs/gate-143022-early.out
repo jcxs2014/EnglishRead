@@ -1,0 +1,189 @@
+=== lane ===
+完整 lane（有 epub）
+
+=== ① verify_quotes（引语逐字，对 epub；--full 关闭 52 字符指纹盲区）===
+○ 总览三篇 1 个文件 0 提取——**本工具不判红**（总览引语主管门禁是 verify_overview_quotes）
+    · 00_金句精选.md  → 须由 verify_overview_quotes 覆盖；若它也 0 提取则该文件引语确实无人核实
+
+=== 总计 315/315 引文可核实（100%）；完全干净文件 96/96；正文章节 0 提取 0；总览 0 提取转交 1；--full 整串取证 0 ===
+
+=== ② check_vocab（词汇真实性/例句/分档）===
+词条行合计: 1423
+--- FAIL (0) ---
+--- WARN (0) ---
+
+=== ③ check_entities（梗概实体一致性）===
+=== 实体一致性检测：96 个梗概段 / 0 个文件存在未知实体 ===
+
+=== ④ corruption_scan（编辑损坏，进门禁）===
+  ✅ FAIL 0 处（U+FFFD / 双句号）
+  报告 0 处（中文重复片段 / 句中插入 / 占位崩坏）——**不判红，需人工判**
+
+=== ⑤ sweep_full（引语整串 flat）===
+  ✅ 本章命中 295 ｜ ⚠️ 跨章 0 ｜ 🔶 跨标签拼接 0 ｜ ❌ 全书查无 0
+
+=== ⑥ check_short_quotes（<20 字符短引语兜底）===
+  verify_quotes 跳过（<20 flat 字符）的引语：0 条 —— 这些主门禁**根本没查**
+  ✅ 本书无短引语，主门禁已全覆盖。
+
+=== ⑦ 逐章归属 check_chapter_quotes（不降级）===
+ch01 two heartbeats.md                         ch01 two heartbeats.md: 4/4 in ch01 text
+ch02 a daughter to adopt.md                    ch02 a daughter to adopt.md: 3/3 in ch02 text
+ch03 two girls.md                              ch03 two girls.md: 4/4 in ch03 text
+ch04 the phone call.md                         ch04 the phone call.md: 2/2 in ch04 text
+ch05 one of you will stay.md                   ch05 one of you will stay.md: 4/4 in ch05 text
+ch06 tomorrow at five.md                       ch06 tomorrow at five.md: 2/2 in ch06 text
+ch07 the handover.md                           ch07 the handover.md: 4/4 in ch07 text
+ch08 nicole.md                                 ch08 nicole.md: 3/3 in ch08 text
+ch09 an only child after all.md                ch09 an only child after all.md: 3/3 in ch09 text
+ch10 the twin nobody mentions.md               ch10 the twin nobody mentions.md: 3/3 in ch10 text
+ch11 the art of being watched.md               ch11 the art of being watched.md: 3/3 in ch11 text
+ch12 a rope across the river.md                ch12 a rope across the river.md: 4/4 in ch12 text
+ch13 five years felt too long.md               ch13 five years felt too long.md: 3/3 in ch13 text
+ch14 easier to be admired.md                   ch14 easier to be admired.md: 3/3 in ch14 text
+ch15 only three thousand.md                    ch15 only three thousand.md: 3/3 in ch15 text
+ch16 it was entry.md                           ch16 it was entry.md: 3/3 in ch16 text
+ch17 parkinsons disease.md                     ch17 parkinsons disease.md: 4/4 in ch17 text
+ch18 the lie came easily.md                    ch18 the lie came easily.md: 3/3 in ch18 text
+ch19 the green brocade dress.md                ch19 the green brocade dress.md: 3/3 in ch19 text
+ch20 the missing chapter.md                    ch20 the missing chapter.md: 3/3 in ch20 text
+ch21 the interview.md                          ch21 the interview.md: 3/3 in ch21 text
+ch22 the first dinner.md                       ch22 the first dinner.md: 3/3 in ch22 text
+ch23 the offer.md                              ch23 the offer.md: 3/3 in ch23 text
+ch24 what was the harm.md                      ch24 what was the harm.md: 3/3 in ch24 text
+ch25 first day.md                              ch25 first day.md: 4/4 in ch25 text
+ch26 the surface.md                            ch26 the surface.md: 4/4 in ch26 text
+ch27 what this is.md                           ch27 what this is.md: 3/3 in ch27 text
+ch28 the envelope.md                           ch28 the envelope.md: 3/3 in ch28 text
+ch29 good instincts.md                         ch29 good instincts.md: 4/4 in ch29 text
+ch30 six years later.md                        ch30 six years later.md: 4/4 in ch30 text
+ch31 the transaction.md                        ch31 the transaction.md: 3/3 in ch31 text
+ch32 nicole ting.md                            ch32 nicole ting.md: 4/4 in ch32 text
+ch33 the aleni launch.md                       ch33 the aleni launch.md: 3/3 in ch33 text
+ch34 their eyes met.md                         ch34 their eyes met.md: 4/4 in ch34 text
+ch35 she pulled back first.md                  ch35 she pulled back first.md: 3/3 in ch35 text
+ch36 the same voice.md                         ch36 the same voice.md: 3/3 in ch36 text
+ch37 the plastic sheet.md                      ch37 the plastic sheet.md: 3/3 in ch37 text
+ch38 so this was who she was.md                ch38 so this was who she was.md: 3/3 in ch38 text
+ch39 what the truth costs.md                   ch39 what the truth costs.md: 4/4 in ch39 text
+ch40 there were two.md                         ch40 there were two.md: 3/3 in ch40 text
+ch41 discretion is protection.md               ch41 discretion is protection.md: 4/4 in ch41 text
+ch42 the folder on the third screen.md         ch42 the folder on the third screen.md: 3/3 in ch42 text
+ch43 solid and invisible.md                    ch43 solid and invisible.md: 3/3 in ch43 text
+ch44 you should be more careful.md             ch44 you should be more careful.md: 3/3 in ch44 text
+ch45 the lack of demand.md                     ch45 the lack of demand.md: 3/3 in ch45 text
+ch46 just coffee.md                            ch46 just coffee.md: 3/3 in ch46 text
+ch47 stable kind of person.md                  ch47 stable kind of person.md: 3/3 in ch47 text
+ch48 foundations that felt solid.md            ch48 foundations that felt solid.md: 3/3 in ch48 text
+ch49 you look like my daughter.md              ch49 you look like my daughter.md: 3/3 in ch49 text
+ch50 who else is watching.md                   ch50 who else is watching.md: 3/3 in ch50 text
+ch51 sole caregiver.md                         ch51 sole caregiver.md: 3/3 in ch51 text
+ch52 let me think about it.md                  ch52 let me think about it.md: 4/4 in ch52 text
+ch53 the silence was deliberate.md             ch53 the silence was deliberate.md: 3/3 in ch53 text
+ch54 you had a sister once.md                  ch54 you had a sister once.md: 3/3 in ch54 text
+ch55 i can take care of you.md                 ch55 i can take care of you.md: 3/3 in ch55 text
+ch56 not even a little.md                      ch56 not even a little.md: 3/3 in ch56 text
+ch57 the same address.md                       ch57 the same address.md: 3/3 in ch57 text
+ch58 not yet.md                                ch58 not yet.md: 2/2 in ch58 text
+ch59 i know who they are.md                    ch59 i know who they are.md: 3/3 in ch59 text
+ch60 the same habits.md                        ch60 the same habits.md: 2/2 in ch60 text
+ch61 i have to go.md                           ch61 i have to go.md: 3/3 in ch61 text
+ch62 losing her grip.md                        ch62 losing her grip.md: 3/3 in ch62 text
+ch63 one mark one choice.md                    ch63 one mark one choice.md: 3/3 in ch63 text
+ch64 the routines remain.md                    ch64 the routines remain.md: 2/2 in ch64 text
+ch65 prepared for what.md                      ch65 prepared for what.md: 3/3 in ch65 text
+ch66 the pattern.md                            ch66 the pattern.md: 2/2 in ch66 text
+ch67 the first valuation.md                    ch67 the first valuation.md: 3/3 in ch67 text
+ch68 the sums.md                               ch68 the sums.md: 3/3 in ch68 text
+ch69 those hands.md                            ch69 those hands.md: 3/3 in ch69 text
+ch70 we lost twenty five years.md              ch70 we lost twenty five years.md: 4/4 in ch70 text
+ch71 either way she lost.md                    ch71 either way she lost.md: 3/3 in ch71 text
+ch72 four days of meals.md                     ch72 four days of meals.md: 3/3 in ch72 text
+ch73 not hers to spend.md                      ch73 not hers to spend.md: 3/3 in ch73 text
+ch74 bending without breaking.md               ch74 bending without breaking.md: 3/3 in ch74 text
+ch75 the impossible hours.md                   ch75 the impossible hours.md: 3/3 in ch75 text
+ch76 the sob in the shala.md                   ch76 the sob in the shala.md: 4/4 in ch76 text
+ch77 are you happy.md                          ch77 are you happy.md: 3/3 in ch77 text
+ch78 the ladder gave way.md                    ch78 the ladder gave way.md: 4/4 in ch78 text
+ch79 two people.md                             ch79 two people.md: 3/3 in ch79 text
+ch80 the name she answered.md                  ch80 the name she answered.md: 3/3 in ch80 text
+ch81 goodbye ms nicole.md                      ch81 goodbye ms nicole.md: 3/3 in ch81 text
+ch82 just one night.md                         ch82 just one night.md: 2/2 in ch82 text
+ch83 the balance.md                            ch83 the balance.md: 3/3 in ch83 text
+ch84 a daughter who never left.md              ch84 a daughter who never left.md: 3/3 in ch84 text
+ch85 a malfunction.md                          ch85 a malfunction.md: 3/3 in ch85 text
+ch86 the cracks.md                             ch86 the cracks.md: 4/4 in ch86 text
+ch87 relief not guilt.md                       ch87 relief not guilt.md: 2/2 in ch87 text
+ch88 still li yen.md                           ch88 still li yen.md: 2/2 in ch88 text
+ch89 one wrong move.md                         ch89 one wrong move.md: 3/3 in ch89 text
+ch90 this version of you.md                    ch90 this version of you.md: 3/3 in ch90 text
+ch91 langkawi.md                               ch91 langkawi.md: 3/3 in ch91 text
+ch92 not nicole.md                             ch92 not nicole.md: 3/3 in ch92 text
+ch93 it was silas.md                           ch93 it was silas.md: 3/3 in ch93 text
+ch94 hungry ghost money.md                     ch94 hungry ghost money.md: 3/3 in ch94 text
+ch95 somewhere i do not belong.md              ch95 somewhere i do not belong.md: 3/3 in ch95 text
+（逐章归属：全部 X/X in 本章 text）
+
+=== ⑧ 块覆盖对账（每块都进 verify_quotes）===
+✅ 块覆盖对账：95 个文件，每块都进了 verify_quotes 校验
+
+=== ⑨ 导航/总结层英文核对（六道门禁盲区）===
+  ℹ️ epub 二级参考集：Birthmark (Ong Chin Huat) (z-library.sk, 1lib.sk, z-lib.sk).epub（297916 flat 字符）　—— text/ 查无而 epub 命中将判**提示型**不判红
+  
+  === 导航/总结层英文核对：❌ 0 ｜ ⚠️ 0 ===
+
+=== ⑩ sweep_analysis_inline（分析层行内英文）===
+=== 分析层行内英文逐字核查（birthmark-by-ong-chin-huat）===
+  ✅ 逐字 1666 ｜ ⚠️ 跨章 0 ｜ 🔶 拼接 0 ｜ 🟠 部分命中 12 ｜ 🟡 词形 0 ｜ ⚪ 术语 0 ｜ 🔧B类语料缺 0 ｜ ❌ 零命中 0 ｜ 跳过 797
+
+=== ⑪ structure.py audit（结构；子项检查是假阴性高发点，0 不等于齐）===
+  本书主流子项（自推断，不套外部模板）：中文理解、为什么这样写、关键词、读者视角提示 ｜ 引语众数 3
+  ❌ 结构缺陷 0 ｜ ⚠️ 提示 0 ｜ 🔀 映射不一致 0
+
+=== ⑫ structure.py anchor（关键词锚定）===
+  ❌ 凭空造词 0 处（词全书查无）
+  ⚠️ 松散关键词 0 处（词在全书内、只是不在本引语块——多半是中译英或章内他处）
+
+=== ⑬ 空段扫描（必备章节标题在 ≠ 内容在）===
+=== 空段扫描：0 处 ===
+
+=== ⑭ verify_overview_quotes（总览三篇引语；有 00_* 才跑）===
+=== lane：完整 lane（epub） ===
+00_情感节点.md: 20/20 ✅
+00_概述.md: ➖ 无引语行（未检出待核引语形态，非门禁项）
+00_金句精选.md: 28/28 ✅
+
+=== 总览引文 48/48 可核实（100%）；完全干净文件 2/2；已核覆盖 2/3 篇（无引语 1 · 口径外 0）；🔶 跨缝隙拼接 0 条（提示，不判红）===
+
+=== ⑮ check_overview_full（章节标签对账 + H1 语义；条件性）===
+      未覆盖章号（最多列 20）：ch02, ch03, ch04, ch06, ch09, ch12, ch14, ch16, ch17, ch18, ch21, ch22, ch23, ch24, ch25, ch26, ch28, ch29, ch31, ch33 …
+
+=== ⑯ check_xref_chapter（分析层跨章指认；❌阻断 / ⚠️须人工读行）===
+=== 分析层跨章指认核对（birthmark-by-ong-chin-huat）===
+  参照集：text/（97 个提取件） + epub 交叉验证 ；只认「chNN 后 20 字符内、且不跨中文分句标点」的反引号片段
+  ✅ 归章正确 0 ｜ ❌ 伪造（全书查无）0 ｜ ⚠️ 移章（不在被引章）0
+
+=== ⑰ check_quote_blocks（引语块结构：前缀/编号/孤儿/泄漏）===
+=== 引语块结构对账（birthmark-by-ong-chin-huat）===
+  带前缀的 `> **原句 N:**` 行：95 个文件共 295 行
+  ✅ 前缀完整 · 编号连续无撞车 · 无孤儿分析 · 无自查泄漏（E/F）
+
+=== ⑱ structure.py keywords（块覆盖度 / 关键词锚定 / 拼接红线）===
+=== 引语块覆盖度：95 个 md，阻断型 0 处 ／ 提示型 11 处 ===
+
+=== ⑲ check_chinese_layer（中文层：分析字段必须是中文、不能是空话）===
+=== 汇总：295 个引语块 | 合格分析密度 100% | 整层夹杂率 0% | 阻断型 0 | 提示型 1 ===
+=== 结论：无阻断型 ===
+
+=== ⑳ 整书体检（bookform --all，判据与 chapter.sh 相同）===
+  整书体检 95 章（与 `chapter.sh` 同一实现；只报其他 lane 不查的维度）
+  汇总：空引号 0 章 ｜ 模板套话 0 章 ｜ 残句 0 章 ｜ 块数越界 0 章 ｜ 形态偏离 0 章 ｜ 无法判定 0 章（引语/子项/关键词/中文密度另有 lane，本项不重复计）
+
+=== ㉑ 总览轻量体检 ===
+总览轻量体检：3 篇 · 阻断 0 · 提示 0
+
+=== ㉒ 章号对账（md ↔ text）===
+=== 章号对账：md 95 章 ｜ text/ 95 章 ｜ 偏移 +0 ｜ 少写 0 ｜ 短件放过 0 ｜ 无原文 0 ===
+结论：✅ 章号齐全
+   （rc 层覆盖 ②③⑦⑧⑲⑳㉑㉒ 八个 lane；其余 13 个仍由文本层 ❌ 计数兜底）
+══ 正门结论：0 条阻断型（⚠️/❓ 不阻塞；退出码 0）══
