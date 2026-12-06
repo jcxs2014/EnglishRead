@@ -1,0 +1,54 @@
+{
+  "chapter": "ch35",
+  "source": "text/ch35_chapter_34.txt",
+  "facts": [
+    {
+      "fact": "0300 时，亨伯车跟在一辆救护车后面，在驼峰桥的泵房对面停下，装卸车辆堵住了窄路。",
+      "anchor": "THE HUMBER FELL INTO LINE BEHIND AN AMBULANCE.",
+      "start": 18,
+      "end": 64
+    },
+    {
+      "fact": "德军尸体被堆上卡车，六名穿英军战斗服的死者则被并排摆在对面路堤上、盖上防毒斗篷。",
+      "anchor": "six dead in British battledress, laid out on the verge opposite",
+      "start": 2046,
+      "end": 2109
+    },
+    {
+      "fact": "佩吉特一行来到丘奇农场，门口牌子上漆着“EXERCISE CONTROL”，哨兵用手电照眼并索要证件。",
+      "anchor": "stencilled on the sign hanging from the gate of Church Farm",
+      "start": 2666,
+      "end": 2725
+    },
+    {
+      "fact": "佩吉特让米西去帮医护，自己到马厩的电台摊位，下令 0315 先发全台信号一，报希格尔街 TM 366426、多人伤亡、无敌军行动，集结点霍利斯利 TM 353443。",
+      "anchor": "Time now 0315 hours. At 0345 send signal two",
+      "start": 6804,
+      "end": 6848
+    },
+    {
+      "fact": "佩吉特安排在 0345 发信号二，谎称十人受伤、一人重伤、其余轻伤，并要求野战医院不要出动。",
+      "anchor": "Ten wounded, one serious, others light.",
+      "start": 6261,
+      "end": 6300
+    },
+    {
+      "fact": "佩吉特把卸空的冲锋枪和腰带挂在马厩门柱上，要勤务兵转交菲茨军士长。",
+      "anchor": "Give them to Sarnt-Major Fitz, with my compliments.",
+      "start": 7286,
+      "end": 7337
+    },
+    {
+      "fact": "农妇把米西拉进厨房，给她三明治和热茶，让她坐在炉火边，还赶开那条叫艾迪的狗。",
+      "anchor": "Nice cup of tea and you’ll be right as April rain.",
+      "start": 8772,
+      "end": 8822
+    },
+    {
+      "fact": "希蒙在吗啡作用下被抬来并认出米西；米西随后发现佩吉特看她的眼神不同，只有康拉德曾这样看过她。",
+      "anchor": "Only Conrad had looked at her like that before",
+      "start": 13158,
+      "end": 13204
+    }
+  ]
+}

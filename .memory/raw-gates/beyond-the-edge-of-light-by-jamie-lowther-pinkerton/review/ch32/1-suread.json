@@ -1,0 +1,54 @@
+{
+  "chapter": "ch32",
+  "source": "text/ch32_chapter_31.txt",
+  "facts": [
+    {
+      "fact": "0145时，爱尔兰卫队连军士长Fitzgerald（Fitz）用两英寸迫击炮轰击客栈，第一发炸毁靠海一侧的外屋，第二发命中屋顶窗户上方。",
+      "anchor": "The first bomb demolished the seaward of the inn’s two outhouses.",
+      "start": 724,
+      "end": 789
+    },
+    {
+      "fact": "Fitz的第四发是标着白磷烟幕弹的白磷弹，他不要烟幕，要的是白磷烧毁一切的特性。",
+      "anchor": "The fourth, which he dropped through the cavity where the roof had been, was a white phosphorus smoke bomb.",
+      "start": 963,
+      "end": 1070
+    },
+    {
+      "fact": "第二发炮弹在楼上炸死Neumann，第三发穿进靠海一侧厨房爆炸，掀掉外墙；Conrad把Reinhard拖到桌下用身体护住。",
+      "anchor": "before the second bomb eviscerated Neumann on the upper floor",
+      "start": 1535,
+      "end": 1596
+    },
+    {
+      "fact": "Abels的右腿被一根半米粗的屋梁钉在地板上，膝盖上方有骨头穿出；他要Conrad把放在舱口旁的苏制空心装药（hohlladung）拿来。",
+      "anchor": "a roof timber half a metre thick had pinned his right leg to the floor",
+      "start": 2802,
+      "end": 2872
+    },
+    {
+      "fact": "Conrad把雷管交给Abels；Abels说拉火后有二十秒，命Conrad背起弟弟快走，并要他为被出卖的事报仇、让凶手在地狱门口等他。",
+      "anchor": "‘Got twenty seconds once I rip it … So … pick up your brother, boss, and fuck off before I change my mind.’",
+      "start": 4802,
+      "end": 4909
+    },
+    {
+      "fact": "Conrad背着Reinhard数到二十二个双步走上公路，跌进一处下沉菜园，认出洋葱畦和豆架。",
+      "anchor": "At twenty-two double paces he felt the hard surface of a road beneath his boots.",
+      "start": 6567,
+      "end": 6647
+    },
+    {
+      "fact": "Abels引爆空心装药后，Storm Group Hölzer只剩两人；Conrad沿堤向西南走，在芦苇塘边一处天鹅巢上放下Reinhard，发现他脉搏几乎消失。",
+      "anchor": "Storm Group Hölzer was down to two.",
+      "start": 7749,
+      "end": 7784
+    },
+    {
+      "fact": "Reinhard短暂睁眼，对Conrad说“谢谢你让我写作”，随后瞳孔放大死去；Conrad抱着他说“妈妈在这儿”，让他放手。",
+      "anchor": "‘For making me write.’",
+      "start": 10468,
+      "end": 10490
+    }
+  ]
+}

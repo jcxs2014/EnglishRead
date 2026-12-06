@@ -1,0 +1,54 @@
+{
+  "chapter": "ch36",
+  "source": "text/ch36_chapter_35.txt",
+  "facts": [
+    {
+      "fact": "0405 时康拉德熄灯伏地，听见两名英军士兵在林中搜寻：年轻的那个叫“Happy”，年长的是巴克豪斯中士。",
+      "anchor": "Reckon it were about here, Sarge.’",
+      "start": 402,
+      "end": 436
+    },
+    {
+      "fact": "巴克豪斯说这是霍利斯利的演习，他们的任务是把逃跑的“特殊部队”像抓兔子一样抓住、交给演习控制组。",
+      "anchor": "Our job’s to snare ’em like coneys",
+      "start": 1628,
+      "end": 1662
+    },
+    {
+      "fact": "康拉德在天亮前穿过一条东西向公路，进入松林，发现树间没有灌木、视线通透，无法藏身。",
+      "anchor": "equidistant ranks of pencil-straight pines faded into the grey twilight",
+      "start": 3789,
+      "end": 3860
+    },
+    {
+      "fact": "康拉德算到距慕尼黑山间那件事还差一个月满两年。",
+      "anchor": "In one month it would be two years since Munich and the mountainside.",
+      "start": 4388,
+      "end": 4457
+    },
+    {
+      "fact": "康拉德发现一名挂在树上的德军伞兵尸体：飞行服领章是空军下士，一根树枝刺穿右大腿，颈骨折断。",
+      "anchor": "The flying suit bore the collar insignia of a Luftwaffe unteroffizier.",
+      "start": 7255,
+      "end": 7325
+    },
+    {
+      "fact": "康拉德从尸体脖子上取下身份牌，上面刻着 U/Ofr Bauer, R.。",
+      "anchor": "Stamped into the aluminium was a rank and name: U/Ofr Bauer, R.",
+      "start": 9844,
+      "end": 9907
+    },
+    {
+      "fact": "尸体衣袋里的信寄给威斯特法伦某空军基地的罗伯特·鲍尔，信中照片背面写着“Alle meine Liebe”；康拉德把自己的米西照片换进这封信。",
+      "anchor": "addressed to Unteroffizier Robert Bauer, at a Luftwaffe base in Westphalia",
+      "start": 10413,
+      "end": 10487
+    },
+    {
+      "fact": "康拉德用伞兵刀刺穿自己的大腿伪造空降伤，随后花二十分钟挪到林缘，走到一座有红旗的高尔夫球场。",
+      "anchor": "He slipped the crew-knife from its housing and inserted the blade",
+      "start": 13097,
+      "end": 13162
+    }
+  ]
+}

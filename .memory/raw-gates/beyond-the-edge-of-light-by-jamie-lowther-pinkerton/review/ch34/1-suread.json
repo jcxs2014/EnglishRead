@@ -1,0 +1,54 @@
+{
+  "chapter": "ch34",
+  "source": "text/ch34_chapter_33.txt",
+  "facts": [
+    {
+      "fact": "莱因哈德断气十分钟后，康拉德仍抱着弟弟的尸体，握着他已经变凉的手。",
+      "anchor": "It was ten minutes since Reinhard’s last, long breath.",
+      "start": 175,
+      "end": 229
+    },
+    {
+      "fact": "康拉德把莱因哈德的腿并拢、双臂交叉放在胸前，用芦苇盖住尸体，最后吻了他的额头。",
+      "anchor": "He arranged Reinhard into a semblance of dignity",
+      "start": 2213,
+      "end": 2261
+    },
+    {
+      "fact": "康拉德把冲锋枪、备用弹匣和最后一枚手榴弹丢进水里，只留下手枪、地图、指南针和手电。",
+      "anchor": "He slipped the Schmeisser off his shoulder and into the water",
+      "start": 2645,
+      "end": 2706
+    },
+    {
+      "fact": "康拉德胸口浸在咸水里开始涉水，靠指南针定下向西的路线，到达沼泽边缘时估计走了一公里。",
+      "anchor": "He lowered himself chest-deep into the brackish water and began to wade.",
+      "start": 3626,
+      "end": 3698
+    },
+    {
+      "fact": "康拉德判断自己所在的半岛东临大海、西以德本河为界，必须离开半岛，而那座桥必被把守。",
+      "anchor": "bound by the sea to the east and the river Deben to the west",
+      "start": 5360,
+      "end": 5420
+    },
+    {
+      "fact": "走了约一个半小时后，康拉德推算自己距海岸约三公里，嫌太慢。",
+      "anchor": "which he reckoned put him about three kilometres from the coast",
+      "start": 8666,
+      "end": 8729
+    },
+    {
+      "fact": "康拉德算出到桥北可涉水处至少还有五公里；看表已过四点，不到一小时就要天亮。",
+      "anchor": "Another five Ks, at least. He checked his watch. Gone four.",
+      "start": 9141,
+      "end": 9200
+    },
+    {
+      "fact": "康拉德正躲进松林看地图时，近处传来一根树枝被踩断的声响。",
+      "anchor": "Somewhere close, a twig snapped.",
+      "start": 10578,
+      "end": 10610
+    }
+  ]
+}

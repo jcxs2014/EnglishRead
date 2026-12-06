@@ -1,0 +1,54 @@
+{
+  "chapter": "ch33",
+  "source": "text/ch33_chapter_32.txt",
+  "facts": [
+    {
+      "fact": "0204时，Missie在装甲车队里观战，一枚绿色信号弹从着火的客栈旁升起，司机取出Sten枪横在膝上，Missie戴上钢盔，车队开过沼泽。",
+      "anchor": "only to be cut short by the appearance of a solitary green flare",
+      "start": 834,
+      "end": 898
+    },
+    {
+      "fact": "车队在沼泽中点的泵房驼峰桥停下，两名波兰兵出现传达变更：一半人留守，一半去“pub”的新集结点，Missie担心Paget的处境。",
+      "anchor": "‘Now two RV,’ he said, making a V sign at Missie. ‘Half stay here. We go pub.’",
+      "start": 2725,
+      "end": 2803
+    },
+    {
+      "fact": "Missie在客栈火场外看到Paget安然无恙：他没戴钢盔，穿皮背心，腰挂突击队匕首和德制弹袋，挎着Schmeisser；他与她对视后移开目光。",
+      "anchor": "When she saw that Paget was among them, the surge of relief she felt was almost physical.",
+      "start": 3939,
+      "end": 4028
+    },
+    {
+      "fact": "Missie在伤兵旁看到一具与她同龄的波兰少年尸体，四肢摊开、面色无伤，头下有一圈血。",
+      "anchor": "A couple of yards beyond them lay a boy of her own age.",
+      "start": 6071,
+      "end": 6126
+    },
+    {
+      "fact": "Petelicki请Missie跟一名叫Szymon的波兰重伤兵说话，说需要的是女人的声音——母亲、姐妹或爱人的声音。",
+      "anchor": "‘It is your voice, madame,’ he said softly.",
+      "start": 7258,
+      "end": 7301
+    },
+    {
+      "fact": "英军医务兵给Szymon注射一针吗啡，在他额上用防水铅笔写下大写的M和用药时间。",
+      "anchor": "wrote a large M across it in waterproof pencil, along with the time.",
+      "start": 8242,
+      "end": 8310
+    },
+    {
+      "fact": "一架己方飞机低空掠过并扫射，医务兵扑倒护住Szymon；Paget大喊“停火，是自己人”，与Fitzgerald沿防线巡查。",
+      "anchor": "‘Cease fire!’ Paget bellowed. ‘One of ours. Cease firing.’",
+      "start": 8506,
+      "end": 8564
+    },
+    {
+      "fact": "Paget用野战敷料的纱布擦掉Missie手上的脑组织，扶她起来问她是否还好；随后命Fitz把E艇拖走击沉，天亮前撤走尸体、波兰伤兵和武器，先去农场再转Woodbridge打电话。",
+      "anchor": "Tell Commander Mitchell to tow the E-boat off and sink it.",
+      "start": 9386,
+      "end": 9444
+    }
+  ]
+}

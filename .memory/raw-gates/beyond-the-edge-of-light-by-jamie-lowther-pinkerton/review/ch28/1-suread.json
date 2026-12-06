@@ -1,0 +1,54 @@
+{
+  "chapter": "ch28",
+  "source": "text/ch28_chapter_27.txt",
+  "facts": [
+    {
+      "fact": "凌晨零时五分，康拉德在 S-75 舰桥与汉森会合；三艇从斯赫弗宁恩外与卡尔·彼得斯号会合后不到三小时完成横渡，距换乘点四海里。",
+      "anchor": "under three hours from the rendezvous with the Carl Peters out beyond the mined belt off Scheveningen",
+      "start": 467,
+      "end": 568
+    },
+    {
+      "fact": "西面闪光后康拉德看表确认正是零点过五分，二十秒后远处爆炸声传来。",
+      "anchor": "Five past midnight – on the mark.",
+      "start": 1962,
+      "end": 1995
+    },
+    {
+      "fact": "汉森取奥福德灯与鲍德西桅杆的后方位三角定位，测深读数从六米骤降到不足两米，艇身擦过砾石后通过。",
+      "anchor": "the reading dropped from six to less than two metres",
+      "start": 3975,
+      "end": 4027
+    },
+    {
+      "fact": "莱因哈德带四人下到后艇，阿贝尔斯、诺伊曼、舒尔茨与施托尔茨上首艇。",
+      "anchor": "Reinhard and four others clambered down into the rear dinghy.",
+      "start": 6701,
+      "end": 6762
+    },
+    {
+      "fact": "诺伊曼报告北面按命令搜索五十米无敌人，舒尔茨随后报告南面同样。",
+      "anchor": "Fifty metres, as ordered, Herr Leutnant.",
+      "start": 9086,
+      "end": 9126
+    },
+    {
+      "fact": "康拉德用红灯发摩尔斯 Alpha 信号，全队划桨渡河，不到三分钟登岸。",
+      "anchor": "Conrad’s crew traversed the river in under three minutes",
+      "start": 9702,
+      "end": 9758
+    },
+    {
+      "fact": "阿贝尔斯闻到汽油味后迫击炮照明弹升起，他用 Spandau 扫射低飞飞机；河面上可见九艘橡皮艇，中央五艘被磷弹引燃的火焰吞没。",
+      "anchor": "Nine dinghies were visible, strung out like ducklings across the river.",
+      "start": 13210,
+      "end": 13281
+    },
+    {
+      "fact": "战斗后残余突击群至多十二人，有人受伤、多数弹药将尽，被围在网球场大小的阵地。",
+      "anchor": "a dozen men at most, some wounded, most running low on ammunition",
+      "start": 17161,
+      "end": 17226
+    }
+  ]
+}

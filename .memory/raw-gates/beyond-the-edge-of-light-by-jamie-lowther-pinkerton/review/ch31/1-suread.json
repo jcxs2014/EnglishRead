@@ -1,0 +1,54 @@
+{
+  "chapter": "ch31",
+  "source": "text/ch31_chapter_30.txt",
+  "facts": [
+    {
+      "fact": "0117时，Conrad在河岸阵地上命令Wartgow向南脱离接触、向Schultz靠拢，并让他转告Schultz备好手榴弹。",
+      "anchor": "‘Break contact south,’ he shouted over the firing. ‘Fall back on Schultz.’",
+      "start": 384,
+      "end": 458
+    },
+    {
+      "fact": "Conrad把Abels留在原地掩护撤退，命令他听到手榴弹爆炸后只打一梭子压制敌人，不许逞强，然后撤离。",
+      "anchor": "‘Cover the withdrawal,’ he said. ‘Let them have it once you hear our grenades.",
+      "start": 710,
+      "end": 788
+    },
+    {
+      "fact": "墙下有三具尸体，其中Schultz的钢盔侧面被弹片打穿；Conrad暗自庆幸另外两具不是弟弟Reinhard。",
+      "anchor": "One was Schultz, with a ragged hole punched in the side of his helmet.",
+      "start": 1083,
+      "end": 1153
+    },
+    {
+      "fact": "Reinhard向Conrad报告敌人在前方左侧三十米、敌三死两伤、弹药正常，Conrad投出手榴弹，Wartgow等三人照做。",
+      "anchor": "‘Enemy thirty metres, front left.’ He indicated direction with an open palm",
+      "start": 1323,
+      "end": 1398
+    },
+    {
+      "fact": "Conrad命Wartgow带人去村里找S艇接应点，把Neumann留给自己，随后带Abels、Neumann冲过开阔地进入一处挂渔网的院子。",
+      "anchor": "‘Get to the houses. Find a pick-up point for the S-boats. Leave me Neumann. Now. Go!’",
+      "start": 2385,
+      "end": 2470
+    },
+    {
+      "fact": "英军Vickers重机枪扫射，先头四名德军（两名伤员和两名搀扶者）全部被打死，Wartgow双腿中弹倒下。",
+      "anchor": "The first four men – two wounded and two supporting them – were caught in the beaten zone.",
+      "start": 4656,
+      "end": 4746
+    },
+    {
+      "fact": "Wartgow被下一轮点射击毙；一颗子弹把背着空心装药的Reinhard打翻，Conrad把他拖到Wartgow尸体后，查出右胸入口伤和肩胛下拳头大的出口伤。",
+      "anchor": "he located a neat entry wound to the right pectoral.",
+      "start": 7178,
+      "end": 7230
+    },
+    {
+      "fact": "Conrad、Abels、Neumann带着重伤的Reinhard撤进“Lifeboat Inn”客栈；Neumann提议投降，Conrad拒绝，并指出外面的敌人说的是波兰语。",
+      "anchor": "The sign above the door read Lifeboat Inn.",
+      "start": 10324,
+      "end": 10366
+    }
+  ]
+}

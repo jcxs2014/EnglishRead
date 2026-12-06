@@ -1,0 +1,54 @@
+{
+  "chapter": "ch29",
+  "source": "text/ch29_chapter_28.txt",
+  "facts": [
+    {
+      "fact": "事发前十五分钟，米西坐在教堂下小巷车队第二辆亨伯车里，此处距滨海街一英里内陆，佩吉特在教堂农场设野战指挥部。",
+      "anchor": "THEY WERE SECOND IN A COLUMN OF VEHICLES WHICH FILLED the narrow lane below the church, a mile inland from Shingle Street.",
+      "start": 31,
+      "end": 153
+    },
+    {
+      "fact": "米西外罩海军厚呢大衣，里面穿女子皇家海军服务队的外套、裙子、丝袜与系带鞋，波兰司机给她倒了烈酒。",
+      "anchor": "the Wren rig of jacket, skirt, stockings and lace-up shoes",
+      "start": 990,
+      "end": 1048
+    },
+    {
+      "fact": "不到十二小时前，辛西娅兴奋地冲进杰拉尔德的办公室报信。",
+      "anchor": "Barely twelve hours had passed since Cynthia, flushed with excitement, burst into Gerald’s office.",
+      "start": 1515,
+      "end": 1613
+    },
+    {
+      "fact": "截获信号把空中支援北界定为滨海街沼泽北缘，佩吉特与佩特利茨基据此判断登陆点在离岸沙嘴处而非鲍德西。",
+      "anchor": "setting its northern boundary for air support as the limit of the Shingle Street marshes to the north",
+      "start": 2937,
+      "end": 3038
+    },
+    {
+      "fact": "信号含气象预报，与气象局报告交叉比对后确定进攻在八月三十一日至九月一日夜间。",
+      "anchor": "The attack would take place overnight on 31 August/1 September.",
+      "start": 3690,
+      "end": 3753
+    },
+    {
+      "fact": "行动代号 Rán 被布莱奇利园的人认出是北欧窃盗女神之名。",
+      "anchor": "identified in a trice by one of the mad profs at Bletchley as the Norse goddess of thieving",
+      "start": 3921,
+      "end": 4012
+    },
+    {
+      "fact": "佩吉特把米西的怀疑当成讥讽，冷落她并转而盛赞辛西娅；米西因此对好友生出嫉妒。",
+      "anchor": "Paget had interpreted her scepticism as cynicism, and it irritated him.",
+      "start": 4835,
+      "end": 4906
+    },
+    {
+      "fact": "将近一点时飞机低空掠过，波兰司机喊道是英机；第三架爬升后闪光与爆炸传来，米西祈祷康拉德平安。",
+      "anchor": "Please God keep him safe.",
+      "start": 8649,
+      "end": 8674
+    }
+  ]
+}

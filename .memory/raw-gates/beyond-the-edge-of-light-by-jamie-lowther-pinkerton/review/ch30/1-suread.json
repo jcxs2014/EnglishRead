@@ -1,0 +1,54 @@
+{
+  "chapter": "ch30",
+  "source": "text/ch30_chapter_29.txt",
+  "facts": [
+    {
+      "fact": "零点五十八分，一枚二百五十磅炸弹击中 S-76 舯部，穿透甲板在图表室爆炸，全艇二十四人非死即伤，不到一分钟沉没。",
+      "anchor": "THE TWO-HUNDRED-AND-FIFTY-POUND BOMB STRUCK AMIDSHIPS.",
+      "start": 18,
+      "end": 72
+    },
+    {
+      "fact": "汉森发现南北两面冲来的鱼雷快艇，转向海上规避；S-75 以三十五节冲上水下浅滩跃起，螺旋桨重新咬水后脱身。",
+      "anchor": "S-75 hit the incline of the submerged shoal at thirty-five knots.",
+      "start": 1186,
+      "end": 1251
+    },
+    {
+      "fact": "恩格尔率 S-74 向北，命令全速从两艘逼近的英艇之间穿过，双方以七十节接近速度擦过。",
+      "anchor": "They flashed past at a closing speed of seventy knots",
+      "start": 2294,
+      "end": 2347
+    },
+    {
+      "fact": "费利克斯托舰队指挥官米切尔中校在北口设伏，用二十毫米炮与机枪扫射 S-74。",
+      "anchor": "Commander Mitchell, commodore of the Felixstowe flotillas",
+      "start": 2756,
+      "end": 2813
+    },
+    {
+      "fact": "米切尔把三艘鱼雷艇排成散兵线向南驱赶；恩格尔以三十节撞穿拦路英艇，削掉其船尾一米木壳并切断燃油管。",
+      "anchor": "carrying away the aft metre of her wooden hull and severing a fuel line to her petrol engines",
+      "start": 5410,
+      "end": 5503
+    },
+    {
+      "fact": "一枚奥利康炮弹打中装甲上的铆钉穿透舰桥，斩下舵手头颅，尸体拖走舵轮，S-74 冲上沙嘴砾石。",
+      "anchor": "it decapitated the coxswain where he stood beside Engel",
+      "start": 6612,
+      "end": 6667
+    },
+    {
+      "fact": "恩格尔肋骨折断昏迷后醒来；艇上伤员被放下浅水，岸上火力扫射举手投降的水兵。",
+      "anchor": "The men in the shallows raised their hands and shouted their surrender.",
+      "start": 7935,
+      "end": 8006
+    },
+    {
+      "fact": "恩格尔扯下军旗用英语喊投降，随即被两发子弹击倒，最后看见东面逼近的火光。",
+      "anchor": "Surrender, we surrender!",
+      "start": 8512,
+      "end": 8536
+    }
+  ]
+}
