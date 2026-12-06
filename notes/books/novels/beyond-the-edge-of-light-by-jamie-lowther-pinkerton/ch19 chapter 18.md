@@ -42,19 +42,19 @@ modified: "2026-12-06"
 **为什么这样写**：这句话是全章的政治核心，却用最官僚的语法说出："it is our firm view that there is no sure way..."。所有残酷都藏在被动语态和名词化里（suppressed、damage），没有一个人被点名，没有一个决定被说成"我决定"。Dalton 用"if that is what it is"保留了退路，也让这句话更像一份备忘录而不是命令。
 **读者视角提示**：注意这句话和全书开头的《官方保密法》是同一条逻辑：不让人民知道，是为了让他们继续打。后面每一章的"隐瞒"都可以回到这里。
 
-> **原句 5:** "‘I doubt it, sir, because the key sentence is buried in a much longer message about logistics and lots of other dull things. Surely if the Germans really wanted to grab our attention, they would have made it far more obvious?’"
-
-**中文理解**："我不太相信，先生，因为关键的那句话埋在一份长得多的电报里，讲的是后勤和许多别的乏味事情。如果德国人真想引起我们注意，他们肯定会写得更显眼吧？"
-**关键词**：buried in a much longer message / dull things / far more obvious
-**为什么这样写**：她的论证方式很"情报"：不看内容，看包装。一个诱饵会做得显眼，而真消息往往藏在无聊里——这正是她三天前发现它的原因。最后用反问结尾（"would they have made it...?"），既表达判断，又不至于像在反驳首相。她在这场会议里唯一一次真正的专业表现，用的却是最朴素的常识。
-**读者视角提示**：注意她说"buried"：这个词既是她的发现方式，也是这份工作的日常——真东西都埋在垃圾下面。
-
-> **原句 6:** "‘We are in your debt, madam,’ he said, his smile impish, like a little boy’s. ‘But what say you, Miss Ormesby, to the charge that this is some dastardly Nazzie trick?’"
+> **原句 5:** "‘We are in your debt, madam,’ he said, his smile impish, like a little boy’s. ‘But what say you, Miss Ormesby, to the charge that this is some dastardly Nazzie trick?’"
 
 **中文理解**："我们欠你一份情，女士，"他说，笑得像个促狭的小男孩。"可你怎么看这个指控，Ormesby 小姐——说这是纳粹的什么卑鄙把戏？"
 **关键词**：in your debt / his smile impish / dastardly Nazzie trick
 **为什么这样写**：一句正式的致谢，配一个孩子的笑，再接一句带刺的提问——三段式把 Churchill 的谈话风格写全了：先给荣誉，再拆掉距离，最后把问题扔回去。"dastardly Nazzie trick" 这种漫画式的说法，既是他的口语习惯，也是在测试她会不会被这种语气带跑。
 **读者视角提示**：注意他叫她"madam"又叫"Miss Ormesby"，两个称呼在两句里切换——尊重与试探同时进行。
+
+> **原句 6:** "‘I doubt it, sir, because the key sentence is buried in a much longer message about logistics and lots of other dull things. Surely if the Germans really wanted to grab our attention, they would have made it far more obvious?’"
+
+**中文理解**："我不太相信，先生，因为关键的那句话埋在一份长得多的电报里，讲的是后勤和许多别的乏味事情。如果德国人真想引起我们注意，他们肯定会写得更显眼吧？"
+**关键词**：buried in a much longer message / dull things / far more obvious
+**为什么这样写**：她的论证方式很"情报"：不看内容，看包装。一个诱饵会做得显眼，而真消息往往藏在无聊里——这正是她三天前发现它的原因。最后用反问结尾（"would they have made it...?"），既表达判断，又不至于像在反驳首相。她在这场会议里唯一一次真正的专业表现，用的却是最朴素的常识。
+**读者视角提示**：注意她说"buried"：这个词既是她的发现方式，也是这份工作的日常——真东西都埋在垃圾下面。
 
 > **原句 7:** "‘You have the look of our Norse forebears, Major. A Varangian for the modern age. I trust you fight like one.’"
 

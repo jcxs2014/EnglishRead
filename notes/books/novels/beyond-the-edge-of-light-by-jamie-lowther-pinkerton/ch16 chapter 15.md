@@ -21,26 +21,26 @@ modified: "2026-12-06"
 **为什么这样写**：Evie 把两个男人比作"羊入屠场"，主语其实是她们自己——在这间酒馆里，猎人和猎物是可以随时对调的。Missie 的回答还在担心座位，说明她完全没进入这个游戏；一句话就把两个人的差别写清：一个在玩，一个在躲。
 **读者视角提示**：记住"Wandsworth"：Evie 用口音冒充本地人，和 Missie 在慕尼黑冒充德国人是同一种本事，只是用途不同。
 
-> **原句 2:** "‘Gordon Bennett, Missie.’ The expression on the face was gentle, understanding even. ‘You either ’ave or you ain’t.’"
-
-**中文理解**："我的天，Missie。"他脸上的神情很温和，甚至带着理解。"这种事，要么有，要么没有。"
-**关键词**：Gordon Bennett / gentle, understanding / you either ’ave or you ain’t
-**为什么这样写**："Gordon Bennett"是伦敦人的惊叹语，一句就把 Horace 的阶层和年纪钉住。他看穿了她的支吾，却不安慰，只给一条最简单的判断标准——这句话是全章对她最准的诊断：她一直在"有"和"没有"之间拖着。叙述特别指出他的"温和、理解"，说明他不是在调情，是在提醒。
-**读者视角提示**：这句土话后面会应验：她确实"有"，只是不能说；而那个人正在她心里变模糊。
-
-> **原句 3:** "It was over a year since she had made love to Conrad. Since proper sex. She had fantasized – of course she had. It was always the same. Conrad looming over her in the dawn light of the Paris hotel room, supporting himself on powerful arms, their bodies hardly touching, her clawing at him, pulling him into her."
+> **原句 2:** "It was over a year since she had made love to Conrad. Since proper sex. She had fantasized – of course she had. It was always the same. Conrad looming over her in the dawn light of the Paris hotel room, supporting himself on powerful arms, their bodies hardly touching, her clawing at him, pulling him into her."
 
 **中文理解**：她上一次和 Conrad 做爱已经是一年多以前了。真正的性。她当然幻想过。每次都是同一个画面：巴黎旅馆清晨的光里，Conrad 撑着一双有力的手臂俯在她上方，两人的身体几乎不接触，她抓着他，把他拉向自己。
 **关键词**：over a year / always the same / hardly touching / pulling him into her
 **为什么这样写**：这段的坦白在于"always the same"：不是欲望，是回放。作者把记忆写成一段固定镜头——光、手臂、距离——最后落到"pulling him into her"，一个她当时做的动作。全段没有一个形容词在评价 Conrad，只有位置和力量，说明她记住的是身体，不是话语。
 **读者视角提示**：注意"hardly touching"：这个画面里两个人其实隔着一层距离。她的记忆已经在把他往外推了。
 
-> **原句 4:** "The truth, though, was rather more complicated. Conrad had begun to fade. His features were proving slower to form in her mind’s eye. She was terrified that she would lose him altogether."
+> **原句 3:** "The truth, though, was rather more complicated. Conrad had begun to fade. His features were proving slower to form in her mind’s eye. She was terrified that she would lose him altogether."
 
 **中文理解**：可真相要复杂得多。Conrad 已经开始褪色。在她心里，他的五官成形得越来越慢。她害怕自己会彻底失去他。
 **关键词**：begun to fade / slower to form / lose him altogether
 **为什么这样写**：三句话层层收紧：先定性（更复杂），再给证据（五官成形变慢），最后给恐惧（彻底失去）。作者用"mind's eye"这个说法，把记忆写成一种视力——会衰退，而且不受意志控制。她怕的不是分手，是遗忘。
 **读者视角提示**：这一段与序幕正面对上：2019 年的老太太"记得一千年前的事"，却连早饭都想不起。她怕的事，最后以另一种方式发生了。
+
+> **原句 4:** "‘Gordon Bennett, Missie.’ The expression on the face was gentle, understanding even. ‘You either ’ave or you ain’t.’"
+
+**中文理解**："我的天，Missie。"他脸上的神情很温和，甚至带着理解。"这种事，要么有，要么没有。"
+**关键词**：Gordon Bennett / gentle, understanding / you either ’ave or you ain’t
+**为什么这样写**："Gordon Bennett"是伦敦人的惊叹语，一句就把 Horace 的阶层和年纪钉住。他看穿了她的支吾，却不安慰，只给一条最简单的判断标准——这句话是全章对她最准的诊断：她一直在"有"和"没有"之间拖着。叙述特别指出他的"温和、理解"，说明他不是在调情，是在提醒。
+**读者视角提示**：这句土话后面会应验：她确实"有"，只是不能说；而那个人正在她心里变模糊。
 
 > **原句 5:** "Work here needed to be all-consuming, or else purpose fell away and people had time to think. And too much thinking leads to doubt."
 

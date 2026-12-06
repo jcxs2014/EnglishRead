@@ -49,26 +49,26 @@ modified: "2026-12-06"
 **为什么这样写**：全章的转折靠一个身体尺寸：不是证据，不是口供，是身高。作者用"swamp"（淹没）这个动词让判断变得可见；"can't be him"三个词带来一阵解脱——对她，也对读者。
 **读者视角提示**：注意她的判断方式：她用衣服的大小，不是用审讯技巧。这个细节说明她始终在看人，不是在办案。
 
-> **原句 6:** "‘Nothing seemed to matter any more,’ he murmured at last. ‘I relaxed, just happy that it was over. I stopped trying.’ The tears had ceased. ‘The next thing I knew I was looking up at the sky.’"
+> **原句 6:** "‘Whatever you’re saying, keep going. I want more tears.’ In that moment Missie hated Paget more than she thought it possible to hate another human being."
+
+**中文理解**："不管你在说什么，继续。我要更多眼泪。"那一刻，Missie 恨 Paget，恨到她以为自己不可能这样恨一个人。
+**关键词**：keep going / I want more tears / more than she thought possible
+**为什么这样写**：全章最冷的一句引语：他要的不是情报，是情绪——因为崩溃的人会多说。作者让它紧接在男孩哭泣之后，再用一句极端的恨把读者的立场钉住。"more tears"三个词把审讯变成榨取。
+**读者视角提示**：注意"whatever you're saying"：他连内容都不关心，只关心效果。这是这一章对"专业"的最终定义。
+
+> **原句 7:** "‘Nothing seemed to matter any more,’ he murmured at last. ‘I relaxed, just happy that it was over. I stopped trying.’ The tears had ceased. ‘The next thing I knew I was looking up at the sky.’"
 
 **中文理解**："好像什么都不重要了，"他终于低声说。"我放松下来，只为一切都结束了而高兴。我不再挣扎了。"眼泪停了。"等我再有意识，我正看着天空。"
 **关键词**：nothing seemed to matter / I stopped trying / looking up at the sky
 **为什么这样写**：这段是全书对濒死体验最安静的一次描写：不是挣扎，是放弃；不是奇迹，是睁眼看见天空。作者用三个"我"开头的短句写他的放弃，再用一句被动语态写他的获救——他自己什么都没做。
 **读者视角提示**：注意"happy that it was over"：一个十九岁的男孩在沉船里感到高兴。这句话比任何哭喊都更能说明战争的代价。
 
-> **原句 7:** "‘The unteroffizier.’ The blood-shot eyes met hers. ‘He saved me.’ Paget leant forward. ‘He said “unteroffizier.”’"
+> **原句 8:** "‘The unteroffizier.’ The blood-shot eyes met hers. ‘He saved me.’ Paget leant forward. ‘He said “unteroffizier.”’"
 
 **中文理解**："那个下士。"充血的眼睛对上她的。"他救了我。"Paget 向前倾身。"他说了'下士'。"
 **关键词**：the unteroffizier / he saved me / Paget leant forward
 **为什么这样写**：三句对白加一个动作，完成一次线索交接：男孩说出救命恩人的军衔，Paget 立刻抓住这个词。"leant forward"是本章他唯一一次身体前倾——不是同情，是猎物出现了。
 **读者视角提示**：注意他没有问"他叫什么"，他先重复那个词。这是审讯者的本能：先确认关键词，再追问。
-
-> **原句 8:** "‘Whatever you’re saying, keep going. I want more tears.’ In that moment Missie hated Paget more than she thought it possible to hate another human being."
-
-**中文理解**："不管你在说什么，继续。我要更多眼泪。"那一刻，Missie 恨 Paget，恨到她以为自己不可能这样恨一个人。
-**关键词**：keep going / I want more tears / more than she thought possible
-**为什么这样写**：全章最冷的一句引语：他要的不是情报，是情绪——因为崩溃的人会多说。作者让它紧接在男孩哭泣之后，再用一句极端的恨把读者的立场钉住。"more tears"三个词把审讯变成榨取。
-**读者视角提示**：注意"whatever you're saying"：他连内容都不关心，只关心效果。这是这一章对"专业"的最终定义。
 
 ## 本章词汇
 

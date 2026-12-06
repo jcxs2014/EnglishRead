@@ -35,26 +35,26 @@ modified: "2026-12-06"
 **为什么这样写**：三个短句写一次被拒绝：对上、移开、疼。作者不写 Paget 为什么移开，只写她的解读——"clearly"这个词是她的判断，不是事实。最后一句"never be part of"把一次目光回避扩大成一种归属的判决。
 **读者视角提示**：注意这是她的视角，不是叙述者的判决。Paget 移开眼睛的原因，本章后段会给另一个答案。
 
-> **原句 4:** "‘It is your voice, madame,’ he said softly. ‘The voice of a woman. Mother, sister, sweetheart. Just speak. Szymon, he is called.’"
+> **原句 4:** "Then she noticed the unnatural tilt of the face, like a discarded mask with nothing behind it. A surge in the flames caught a halo of something wet encircling his head."
+
+**中文理解**：然后她注意到那张脸不自然的歪斜，像一张被丢弃的面具，后面什么都没有。火焰一涨，照亮了他头周围一圈湿的东西。
+**关键词**：unnatural tilt / a discarded mask / a halo of something wet
+**为什么这样写**：死亡的描写分成两步：先写"歪"（结构坏了），再写"湿"（血）。"discarded mask"是本章最冷的比喻——一个人被写成一个空壳；"halo"本是圣像用语，这里围着一圈血，神圣与残暴共用同一个词。
+**读者视角提示**：注意她先看见"没有伤口"的脸，再看见歪斜，最后才看见血。作者按她眼睛的顺序写，读者也跟着一点点明白。
+
+> **原句 5:** "‘It is your voice, madame,’ he said softly. ‘The voice of a woman. Mother, sister, sweetheart. Just speak. Szymon, he is called.’"
 
 **中文理解**："要的是你的声音，女士，"他轻声说。"一个女人的声音。母亲、姐妹、心上人。说话就行。他叫 Szymon。"
 **关键词**：your voice / mother, sister, sweetheart / just speak
 **为什么这样写**：Petelicki 把"翻译"这个任务拆掉，只留下声音的性别与角色：母亲、姐妹、心上人。三个身份并列，说明他要的不是信息，是陪伴；"just speak"是最低的要求，也是最高的要求。作者让一个上校用这种语气说话，和他先前讲家乡大火时的语气接上。
 **读者视角提示**：注意"madame"：整章他两次这样称呼她，一次是请求，一次是把她从尸体旁拉走。
 
-> **原句 5:** "Out of nowhere, she thought of Conrad. She began speaking to the Pole as if he were Conrad. As the shaking eased, tears pricked her eyes."
+> **原句 6:** "Out of nowhere, she thought of Conrad. She began speaking to the Pole as if he were Conrad. As the shaking eased, tears pricked her eyes."
 
 **中文理解**：不知从哪儿冒出来的，她想到了 Conrad。她开始对这个波兰人说话，就好像他是 Conrad。颤抖缓下来时，泪水刺着她的眼睛。
 **关键词**：out of nowhere / as if he were Conrad / the shaking eased
 **为什么这样写**：全章最私密的一句：她把一个垂死的陌生人当成自己的爱人，才找得到话。作者不写她说了什么，只写这个替换——这是她能给出的唯一东西。"the shaking eased"说明这个谎言有效，而泪水是给谁的不清楚。
 **读者视角提示**：注意"out of nowhere"：她自己也没准备。这个念头不是选择，是本能。
-
-> **原句 6:** "Then she noticed the unnatural tilt of the face, like a discarded mask with nothing behind it. A surge in the flames caught a halo of something wet encircling his head."
-
-**中文理解**：然后她注意到那张脸不自然的歪斜，像一张被丢弃的面具，后面什么都没有。火焰一涨，照亮了他头周围一圈湿的东西。
-**关键词**：unnatural tilt / a discarded mask / a halo of something wet
-**为什么这样写**：死亡的描写分成两步：先写"歪"（结构坏了），再写"湿"（血）。"discarded mask"是本章最冷的比喻——一个人被写成一个空壳；"halo"本是圣像用语，这里围着一圈血，神圣与残暴共用同一个词。
-**读者视角提示**：注意她先看见"没有伤口"的脸，再看见歪斜，最后才看见血。作者按她眼睛的顺序写，读者也跟着一点点明白。
 
 > **原句 7:** "Ripping the gauze tail from a field dressing, he used it to wipe the brain tissue from her hand. He helped her up and gripped her by the shoulders. ‘Missie, look at me,’ he said quietly."
 

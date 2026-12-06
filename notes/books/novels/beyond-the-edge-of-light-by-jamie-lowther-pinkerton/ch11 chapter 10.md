@@ -42,19 +42,19 @@ modified: "2026-12-06"
 **为什么这样写**：他把"活着"和"任务成功"绑成一条因果，随后把私人生活整块划到过去时。Heidelberg 和 civil engineer 是他原本的人生，Missie 被放在破折号里，位置比职业更靠后，像是先想起那座城，才想起城里的人。三个短句的次序是人、任务、失去的东西：先保命，再谈意义。
 **读者视角提示**：这里第一次明确写出"上一个世界"这条分界线。此后他每一次想到 Missie，都是隔着这条线在想。
 
-> **原句 5:** "The muffled thud of the hawser decoupling, followed by a sudden and dramatic deceleration, flipped already churning stomachs. As the tug’s engines dwindled into the busy night, Lange dipped the glider’s nose to capture airspeed. The rush of wind through ailerons and a frenetic smacking of canvas on stanchion proclaimed the point of no return."
-
-**中文理解**：牵引索脱开时一声闷响，接着是突然而剧烈的减速，把本已翻搅的胃又掀了一次。拖曳机的引擎声在繁忙的夜色里渐渐远去，Lange 压下机头去换取空速。气流穿过副翼的呼啸、帆布拍打支柱的急响，宣告了无法回头的那一刻。
-**关键词**：hawser decoupling / dipped the glider’s nose / capture airspeed / point of no return
-**为什么这样写**：脱钩先被写成身体反应：听见闷响，被减速推向前，然后才轮到判断。"capture airspeed" 是飞行员的行话，机头下压不是姿态，是保命。末句把三种声音叠在一起——风声、帆布声、引擎远去——用听觉宣布退路关闭，比任何一句"他们回不去了"都硬。
-**读者视角提示**："point of no return" 是本章的分水岭。此前每句对话都还带着"如果"，此后只剩下执行。
-
-> **原句 6:** "The next time Conrad’s feet touched the ground he would be complicit in the crime that was Nazism. Stamping out the time, Abels bellowed the first line of the Fallschirmjäger anthem: ‘Red shines the sun, be ready!’ Others took up the chant."
+> **原句 5:** "The next time Conrad’s feet touched the ground he would be complicit in the crime that was Nazism. Stamping out the time, Abels bellowed the first line of the Fallschirmjäger anthem: ‘Red shines the sun, be ready!’ Others took up the chant."
 
 **中文理解**：Conrad 的双脚下一次触地时，他就要成为纳粹这桩罪行的一部分。Abels 跺着拍子，吼出伞兵军歌的第一句："红日闪耀，准备着！"其他人跟着唱起来。
 **关键词**：complicit / the crime that was Nazism / Stamping out the time / took up the chant
 **为什么这样写**：一句冷静的自我判决，紧接一段唱歌的场面。作者不让 Conrad 反驳，也不给他退出的选项，只让他"知情"——complicit 选得准：不是主犯，是共犯。军歌第一句唱"红日闪耀"，在黎明前唱出来，光和罪并置；Abels 用脚打拍子，把这一刻变成集体仪式，说明跳下去的不是他一个人。
 **读者视角提示**：这是全章的政治核心。这句判决没有商量的余地，读者只能看着它被执行。
+
+> **原句 6:** "The muffled thud of the hawser decoupling, followed by a sudden and dramatic deceleration, flipped already churning stomachs. As the tug’s engines dwindled into the busy night, Lange dipped the glider’s nose to capture airspeed. The rush of wind through ailerons and a frenetic smacking of canvas on stanchion proclaimed the point of no return."
+
+**中文理解**：牵引索脱开时一声闷响，接着是突然而剧烈的减速，把本已翻搅的胃又掀了一次。拖曳机的引擎声在繁忙的夜色里渐渐远去，Lange 压下机头去换取空速。气流穿过副翼的呼啸、帆布拍打支柱的急响，宣告了无法回头的那一刻。
+**关键词**：hawser decoupling / dipped the glider’s nose / capture airspeed / point of no return
+**为什么这样写**：脱钩先被写成身体反应：听见闷响，被减速推向前，然后才轮到判断。"capture airspeed" 是飞行员的行话，机头下压不是姿态，是保命。末句把三种声音叠在一起——风声、帆布声、引擎远去——用听觉宣布退路关闭，比任何一句"他们回不去了"都硬。
+**读者视角提示**："point of no return" 是本章的分水岭。此前每句对话都还带着"如果"，此后只剩下执行。
 
 > **原句 7:** "Weber, the twenty-year-old jäger to his left, was staring at a photograph of a young woman. Conrad had attended the wedding a few weeks before they went into isolation. Weber had not seen his bride in half a year."
 

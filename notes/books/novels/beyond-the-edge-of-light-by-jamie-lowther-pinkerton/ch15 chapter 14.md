@@ -56,19 +56,19 @@ modified: "2026-12-06"
 **为什么这样写**：他明明在问两个下级军官，答案却不在他们手里——这个问题是问给在场的所有人听的。"many times over" 与前面"十三比四十八"并置，情报与战果的裂缝自己裂开。Göring 的困惑是真的：他相信数字，数字却不支持他。
 **读者视角提示**：这个问题就是本章的引子。接下来 Adelman 要给出的答案（无线电测向），会把 Conrad 派到英国去。
 
-> **原句 7:** "Conrad felt physically sick. The moment he dreaded had arrived. Finally, irrevocably, the extinguishing of the last, faint hope for him and Missie. He was going to England, but as an agent of death and the enslavement of her people."
-
-**中文理解**：Conrad 觉得生理上想吐。他一直害怕的时刻到了。终于、不可挽回地，他和 Missie 之间最后一点微弱的希望熄灭了。他要去英国，但是以死亡和奴役她同胞的代理人的身份。
-**关键词**：physically sick / irrevocably / the last, faint hope / an agent of death
-**为什么这样写**：四个短句一句比一句重：身体反应、时刻到来、希望熄灭、身份定性。"irrevocably" 是法律用语，用在这里表示没有上诉机会。"agent of death and the enslavement of her people" 是一个德国军官对自己任务的定义，作者不给他留任何自我辩解的空间。
-**读者视角提示**：这是全书对 Conrad 处境最清楚的一次判决。此后他所有的选择，都要在这个定义下读。
-
-> **原句 8:** "‘I expect you’re wondering why “Rán”?’ he said, the petulance replaced by the look of a little boy about to divulge a secret. ‘She’s the Norse goddess of thieving.’"
+> **原句 7:** "‘I expect you’re wondering why “Rán”?’ he said, the petulance replaced by the look of a little boy about to divulge a secret. ‘She’s the Norse goddess of thieving.’"
 
 **中文理解**："我猜你们在想，为什么叫'Rán'？"他说，方才的暴躁换成了一副要把秘密说出来的小男孩神情。"她是北欧的偷窃女神。"
 **关键词**：why “Rán” / a little boy about to divulge a secret / goddess of thieving
 **为什么这样写**：给一次军事行动取神话名字，是纳粹美学的典型；而 Göring 解释它时的表情，被写成"要说出秘密的小男孩"——残忍和幼稚在同一张脸上。作者不评论，只记录这个表情，读者自己判断：一个把偷窃当神话的人，正在策划一次偷窃。
 **读者视角提示**：注意引号里的"Rán"：这个名字在下一章会变成行动代号，也会变成 Conrad 命运的代号。
+
+> **原句 8:** "Conrad felt physically sick. The moment he dreaded had arrived. Finally, irrevocably, the extinguishing of the last, faint hope for him and Missie. He was going to England, but as an agent of death and the enslavement of her people."
+
+**中文理解**：Conrad 觉得生理上想吐。他一直害怕的时刻到了。终于、不可挽回地，他和 Missie 之间最后一点微弱的希望熄灭了。他要去英国，但是以死亡和奴役她同胞的代理人的身份。
+**关键词**：physically sick / irrevocably / the last, faint hope / an agent of death
+**为什么这样写**：四个短句一句比一句重：身体反应、时刻到来、希望熄灭、身份定性。"irrevocably" 是法律用语，用在这里表示没有上诉机会。"agent of death and the enslavement of her people" 是一个德国军官对自己任务的定义，作者不给他留任何自我辩解的空间。
+**读者视角提示**：这是全书对 Conrad 处境最清楚的一次判决。此后他所有的选择，都要在这个定义下读。
 
 > **原句 9:** "‘Your point was legitimate, Oberleutnant. The way you made it was not.’ The general paused. ‘But don’t rule out the maritime option.’"
 
