@@ -22,14 +22,14 @@ modified: "2026-12-06"
 > **原句 2:** "My life had been made of me figuring out how to take care of myself and immersing myself in my passions, things that included human remains—what was left of dead people. It simply didn’t occur to me to look for any sort of partnership."
 **中文理解**：她的生活一直是学着怎么照顾自己、把自己投进热爱的事情里，其中就包括人的遗骸——死去的人留下的东西。她根本没想过要去寻找任何一种伴侣关系。
 **关键词**：take care / passions / human remains / partnership
-**为什么这样写**：这段自述把独居写成长期形成的习惯，而不是一时的孤独。“figuring out how to take care of myself”把生活的重心放在自我维持上；“immersing myself in my passions”紧接着把职业对象 human remains 摆出来，语气平淡得像在报一份日常清单。最后“didn’t occur to me”说明伴侣关系从未进入她的计划，也让读者明白她对别人的接近为何先想到拒绝。
+**为什么这样写**：这段自述把独居写成长期形成的习惯，而不是一时的孤独。“figuring out how to take care of myself”把生活的重心放在自我维持上；“immersing myself in my passions”紧接着把职业对象 human remains 摆出来，语气平淡得像在报一份日常清单。最后“didn’t occur to me”说明伴侣关系从未进入她的计划，这句轻描淡写正是整段的落点。
 **读者视角提示**：这不是她排斥爱情，而是她根本没把这件事放进人生安排；“what was left of dead people”是她对遗骸的直白解释，也透出她说话时惯有的黑色幽默。读到后面她答应晚饭时，可以回想这段“没想过”的底色。
 
 > **原句 3:** "The boot didn’t completely fall apart. My methods of retrieval weren’t as careful as they would be if I was sure that this was evidence of some recent crime. If anything, it was too old to offer any real answers, to anyone except for maybe me, but as I scooped up the boot when it was released from all the grime, doubt ran through me."
 **中文理解**：那只靴子没有彻底散架。她取它的手法不像面对近期犯罪证据时那么小心；说到底，它太旧了，除了对她自己，大概给不了任何人真正的答案。可当靴子从污泥里被铲起时，怀疑还是从她心里掠过。
 **关键词**：boot / retrieval / evidence / grime / doubt
 **为什么这样写**：这段把“专业”与“私人”放在同一双手中：她清楚这东西不像新近案件的证据，所以 retrieval 不必讲究；可“too old to offer any real answers, to anyone except for maybe me”又承认它对她有特殊价值。前半句的随意与最后“doubt ran through me”的迟疑形成回折——她一边动手，一边怀疑自己该不该继续。
-**读者视角提示**：注意“没有彻底散架”这个结果带有侥幸；她不是按标准程序在取证，而是在凭好奇心挖一只旧靴子。doubt 出现的时点是在靴子已经取出之后，说明犹豫并没有让她停手。
+**读者视角提示**：注意“没有彻底散架”这个结果带有侥幸；她不是按标准程序在取证，而是在按自己的方式挖一只旧靴子。doubt 出现的时点是在靴子已经取出之后，说明迟疑发生在动手之后。
 
 > **原句 4:** "It was an old leather work boot, similar to the boots I always wore, identical to the boots Wilmot wore. The same one that lots of people around Black Vulture wore. Definitely a grocery store boot."
 **中文理解**：那是一只旧皮工作靴，跟她自己常穿的很像，跟 Wilmot 穿的完全一样，也是 Black Vulture 一带很多人穿的那种；绝对是杂货店买的普通靴子。
