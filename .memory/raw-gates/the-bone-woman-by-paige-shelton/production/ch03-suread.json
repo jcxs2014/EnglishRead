@@ -1,0 +1,55 @@
+{
+ "book": "the-bone-woman-by-paige-shelton",
+ "chapter": "ch03",
+ "text": "notes/books/mystery-thriller/the-bone-woman-by-paige-shelton/text/ch03_chapter_3.txt",
+ "facts": [
+  {
+   "fact": "Hazel 的食指被划开一道需要缝针的伤口，但镇上唯一的医生要一周后才来。",
+   "anchor": "THE GASH IN my index finger needed stitches",
+   "start": 34,
+   "end": 77
+  },
+  {
+   "fact": "女招待 Dixie 按住伤口、厨师 Doug 用餐馆急救箱里的蝶形创可贴替 Hazel 包好。",
+   "anchor": "Dixie held the gash closed while Doug taped it up with some butterfly bandages found in the diner’s first aid kit.",
+   "start": 435,
+   "end": 549
+  },
+  {
+   "fact": "Dixie 有十一个孩子，大多是她独自养大的。",
+   "anchor": "Dixie had eleven children.",
+   "start": 889,
+   "end": 915
+  },
+  {
+   "fact": "Trish 说男友 Joey 从昨天起没回她的短信。",
+   "anchor": "“Joey hasn’t answered my texts since yesterday.",
+   "start": 3753,
+   "end": 3800
+  },
+  {
+   "fact": "Trish 说 Joey 前几天表现得很怪，好像为什么事难过。",
+   "anchor": "“He was … strange the other day.”",
+   "start": 4524,
+   "end": 4557
+  },
+  {
+   "fact": "Sonny 说他已经给警察打过电话，只留下语音留言。",
+   "anchor": "“I called the police.”",
+   "start": 7790,
+   "end": 7812
+  },
+  {
+   "fact": "Sonny 说昨天见到了新的警察局长，对方来过 The Institute 处理被撞倒的仙人掌。",
+   "anchor": "“I met the new police chief yesterday,” Sonny said.",
+   "start": 8975,
+   "end": 9026
+  },
+  {
+   "fact": "Trish 在餐馆里尖叫着说发现了一具尸体。",
+   "anchor": "“A body’s been found! No!” she squealed.",
+   "start": 10945,
+   "end": 10985
+  }
+ ]
+}
