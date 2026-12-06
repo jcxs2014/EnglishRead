@@ -37,8 +37,8 @@
 | 27 | ch27 | Chapter 27 | Nicole | 613 | 已写 | d60f7e477 |
 | 28 | ch28 | Chapter 28 | Nicole | 529 | 已写 | 528805956 |
 | 29 | ch29 | Chapter 29 | Li Yen | 1071 | 已写 | 2b0eafda3 |
-| 30 | ch30 | Chapter 30 | Li Yen | 892 | 已写 | |
-| 31 | ch31 | Chapter 31 | Nicole | 805 | 待写 |  |
+| 30 | ch30 | Chapter 30 | Li Yen | 892 | 已写 | 91d217698 |
+| 31 | ch31 | Chapter 31 | Nicole | 805 | 已写 | |
 | 32 | ch32 | Chapter 32 | Li Yen | 1037 | 待写 |  |
 | 33 | ch33 | Chapter 33 | Nicole | 666 | 待写 |  |
 | 34 | ch34 | Chapter 34 | Nicole | 1100 | 待写 |  |
