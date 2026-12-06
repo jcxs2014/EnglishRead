@@ -1,0 +1,55 @@
+{
+ "book": "the-best-revenge-by-amy-carol-reeves",
+ "chapter": "ch02",
+ "text": "notes/books/novels/the-best-revenge-by-amy-carol-reeves/text/ch02_chapter_2.txt",
+ "facts": [
+  {
+   "fact": "汉娜为两人租的 1920 年代小公寓骄傲：次卧（Chad 的办公室）小得像衣帽间，热水要放五分钟才有，但她仍觉得温馨。",
+   "anchor": "run the faucet for a good five minutes",
+   "start": 545,
+   "end": 583
+  },
+  {
+   "fact": "孪生姐姐 Natalie 发短信，直接问汉娜是不是还在“养着那个作家小子”、让他写伟大的美国小说。",
+   "anchor": "you’re still supporting writer-boy",
+   "start": 1454,
+   "end": 1488
+  },
+  {
+   "fact": "两人交往两年，两只猫 Emily 与 Charlotte 是争执点；汉娜为 Chad 收起了自己的玩偶收藏，唯独猫不让步。",
+   "anchor": "the cats—they’re nonnegotiable",
+   "start": 3390,
+   "end": 3420
+  },
+  {
+   "fact": "Chad 为新书定目标读者，先想到“中年女性”，理由是她们爱聚会喝葡萄酒、看 PBS、迷恋演 Mr. Darcy 的演员。",
+   "anchor": "Middle-aged women! They’re really into book clubs",
+   "start": 4033,
+   "end": 4082
+  },
+  {
+   "fact": "Chad 认为只要写个带好口音的“Colin Fucking Firth 式”角色就能稳赢，并说这些女人本来就比较会买书。",
+   "anchor": "I’m golden",
+   "start": 4450,
+   "end": 4460
+  },
+  {
+   "fact": "汉娜半醉之下承认自己在写“偏 rom-com 的言情”，动机之一是轻度恼火，想证明自己在全职工作之余也能写出好书。",
+   "anchor": "I want to prove to him that I can write a kick-ass book",
+   "start": 7584,
+   "end": 7639
+  },
+  {
+   "fact": "Chad 听完说“很好，继续写”，并畅想把两人打造成 Sylvia Plath 与 Ted Hughes 那样的“火辣文学夫妻”。",
+   "anchor": "like Sylvia Plath and Ted Hughes",
+   "start": 9578,
+   "end": 9610
+  },
+  {
+   "fact": "汉娜当 Chad 书稿的 beta reader 必须走钢丝：她批评第一章（Floor One 象征华兹华斯式童年纯真、红色火警器代替风筝）后他受伤，她道歉。",
+   "anchor": "walk a fine line as a beta reader",
+   "start": 10227,
+   "end": 10260
+  }
+ ]
+}
