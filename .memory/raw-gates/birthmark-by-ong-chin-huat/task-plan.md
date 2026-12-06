@@ -95,8 +95,8 @@
 | 85 | ch85 | Chapter 85 | Li Yen | 644 | 已写 | fac659cb8 |
 | 86 | ch86 | Chapter 86 | Li Yen | 1033 | 已写 | dcdab7d3e |
 | 87 | ch87 | Chapter 87 | Mun Lee | 447 | 已写 | 5511d5145 |
-| 88 | ch88 | Chapter 88 | Li Yen | 428 | 已写 | |
-| 89 | ch89 | Chapter 89 | Li Yen | 723 | 待写 |  |
+| 88 | ch88 | Chapter 88 | Li Yen | 428 | 已写 | 01a0b6c70 |
+| 89 | ch89 | Chapter 89 | Li Yen | 723 | 已写 | |
 | 90 | ch90 | Chapter 90 | Li Yen | 703 | 待写 |  |
 | 91 | ch91 | Chapter 91 | Li Yen | 783 | 待写 |  |
 | 92 | ch92 | Chapter 92 | Li Yen | 487 | 待写 |  |
