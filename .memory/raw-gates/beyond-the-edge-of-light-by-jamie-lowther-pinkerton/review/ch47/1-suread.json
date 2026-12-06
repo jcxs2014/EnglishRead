@@ -1,0 +1,54 @@
+{
+  "chapter": "ch47",
+  "source": "text/ch47_chapter_46.txt",
+  "facts": [
+    {
+      "fact": "12:25，佩吉特翻第二个文件箱，问“准备好了吗”，米西在便笺上记录哈特曼的供述。",
+      "anchor": "‘READY?’ PAGET SAID, AS HE PICKED THROUGH THE SECOND BOX-FILE.",
+      "start": 18,
+      "end": 80
+    },
+    {
+      "fact": "米西提议用营地指挥官提供的录音机，被佩吉特以任务绝密为由驳回，并骂她蠢。",
+      "anchor": "the camp commandant’s offer of a tape recorder had been rebuffed",
+      "start": 290,
+      "end": 354
+    },
+    {
+      "fact": "哈特曼只交代飞机坠入海中、被两名待审者之一救起；他说救他的人活着，但没说出名字。",
+      "anchor": "Hartmann’s aircraft had come down in the sea",
+      "start": 488,
+      "end": 532
+    },
+    {
+      "fact": "囚犯以“Under-officer Bower”被通报入室，米西抬头觉得此人酷似熟人，随即认出是康拉德；康拉德问“你是这里面的人吗？”。",
+      "anchor": "‘Under-officer Bower, sir/ma’am.’",
+      "start": 1133,
+      "end": 1166
+    },
+    {
+      "fact": "米西只要求姓名、军衔、军号、出生日期；康拉德用米特尔施泰因的腔调答“Bauer. Unteroffizier. Seven-five-eight-three.”和“Twenty-eighth September, sixteen.”。",
+      "anchor": "Twenty-eighth September, sixteen.",
+      "start": 3112,
+      "end": 3145
+    },
+    {
+      "fact": "佩吉特质问单位；康拉德用德语说“我没有义务回答这个问题，小姐”，米西如实翻译。",
+      "anchor": "‘I do not have to answer that question, Fräulein.’",
+      "start": 3410,
+      "end": 3460
+    },
+    {
+      "fact": "佩吉特用头撞康拉德，康拉德只偏开一部分，被撞到上颊并压到伤腿；佩吉特踢开拐杖，康拉德倒地。",
+      "anchor": "Paget kicked away the crutch, and Conrad fell.",
+      "start": 4126,
+      "end": 4172
+    },
+    {
+      "fact": "米西尖叫求救，军警冲入；佩吉特谎称他自己摔倒撞到头；康拉德被带走，出门时对米西说“山，小姐。记住那些山。”。",
+      "anchor": "‘The mountains, Fräulein. Remember the mountains.’",
+      "start": 4978,
+      "end": 5028
+    }
+  ]
+}
