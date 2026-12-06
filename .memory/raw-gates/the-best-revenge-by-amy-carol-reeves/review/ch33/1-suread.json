@@ -1,0 +1,55 @@
+{
+ "book": "the-best-revenge-by-amy-carol-reeves",
+ "chapter": "ch33",
+ "text": "notes/books/novels/the-best-revenge-by-amy-carol-reeves/text/ch33_chapter_33.txt",
+ "facts": [
+  {
+   "fact": "James 向 Hannah 解释：是 Freya 闹脾气时把手机扔进了 loch，并非他故意失联。",
+   "anchor": "Freya knocked it into the loch while throwing a fit one day.",
+   "start": 831,
+   "end": 891
+  },
+  {
+   "fact": "Hannah 质问 James 是否另有伴侣、有个在他们交往前就出生的女儿；James 回答自己没有和别人在一起，事先也不知道 Freya 的存在。",
+   "anchor": "Hannah, I’m not with anyone else, and I didn’t know about Freya.",
+   "start": 1386,
+   "end": 1450
+  },
+  {
+   "fact": "James 说 Isobel 当初没告诉他怀孕，他因此错过了女儿 almost two years 的人生；他虽愤怒，但没有去责问一个垂死的女人。",
+   "anchor": "Sure, I was angry she never told me about the baby. I missed out on almost two years of my daughter’s life.",
+   "start": 1732,
+   "end": 1839
+  },
+  {
+   "fact": "James 说 Isobel 在还能出门时来过城堡，看了他为 Freya 准备的房间，和 Mum 相处后安心离世，就在 last week 去世。",
+   "anchor": "Freya would be loved and cared for. She just passed away last week.",
+   "start": 2241,
+   "end": 2308
+  },
+  {
+   "fact": "James 对 Hannah 说，他读过 The Disclosure 的报道，不赞成复仇，但承认 Hannah 说他是伪君子说得对，并认为那个伤害许多女人的男人必须被阻止。",
+   "anchor": "I read The Disclosure story. Sure, I don’t endorse revenge",
+   "start": 3587,
+   "end": 3645
+  },
+  {
+   "fact": "Hannah 对 James 说爱他、想和他在一起；James 微笑回应说那会很好，并说他也很久以来一直爱她、要她记下这一点。",
+   "anchor": "I love you, and I want to be with you, James.",
+   "start": 4201,
+   "end": 4246
+  },
+  {
+   "fact": "在城堡塔楼的浴缸里，James 告诉 Hannah：Earnshaw 撤销了 Chad 的职位，Windshore 取消了合同，电影合约也告吹。",
+   "anchor": "Earnshaw dropped his position. Windshore canceled his contract. The film deal is off.",
+   "start": 12764,
+   "end": 12849
+  },
+  {
+   "fact": "Hannah 在浴缸中决定目前不再复仇，认为世界如何处置他们的故事已不归她掌控，并最终放下 Chad。",
+   "anchor": "But I’m done with revenge for now. What the world decides to do with our stories is out of my hands.",
+   "start": 13529,
+   "end": 13629
+  }
+ ]
+}
