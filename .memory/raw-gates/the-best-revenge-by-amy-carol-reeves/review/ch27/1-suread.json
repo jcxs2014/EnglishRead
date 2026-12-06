@@ -1,0 +1,55 @@
+{
+ "book": "the-best-revenge-by-amy-carol-reeves",
+ "chapter": "ch27",
+ "text": "notes/books/novels/the-best-revenge-by-amy-carol-reeves/text/ch27_chapter_27.txt",
+ "facts": [
+  {
+   "fact": "在素食生食咖啡馆，Dad 对女儿 Hannah 说 Sometimes I regret leaving your mom.，即他后悔当年离开 Hannah 的妈妈。",
+   "anchor": "He sighs. “Sometimes I regret leaving your mom.”",
+   "start": 1255,
+   "end": 1303
+  },
+  {
+   "fact": "Hannah 对 Dad 说，她原以为和 James 进展顺利，但 James 前一晚离开，她认为有事情困扰他，而他不肯告诉她。",
+   "anchor": "“Well, I thought things were going well, but he took off last evening. I think something is upsetting him, but he won’t tell me.”",
+   "start": 1959,
+   "end": 2088
+  },
+  {
+   "fact": "当天下午 Hannah 到 James 的公寓查看；James 告诉她自己得飞回老家一段时间，因为家里出了危机。",
+   "anchor": "“I’m going to have to fly back home for a bit. There’s a family crisis going on.”",
+   "start": 2843,
+   "end": 2924
+  },
+  {
+   "fact": "James 在 two days later 发短信告诉 Hannah，他需要 two weeks。",
+   "anchor": "James texts me two days later to tell me that it will be two weeks.",
+   "start": 3855,
+   "end": 3922
+  },
+  {
+   "fact": "治疗师 Maura 对 Hannah 说，她一直选择情感上不可得的男人，如今终于爱上可能不同的人，却害怕失去他、害怕被抛弃。",
+   "anchor": "you have stayed with emotionally unavailable men and then now, when you finally love someone who might be different, you fear that you’ll lose him. You fear abandonment.",
+   "start": 6183,
+   "end": 6352
+  },
+  {
+   "fact": "Hannah 问 Mom 为什么嫁给 Dad；Mom 回答说她当年是 college senior，Dad 是 first-year law student，她觉得他可爱、是班上第一，因此倾心。",
+   "anchor": "“We were young—I was a college senior, and he was a first-year law student. I thought he was cute. He was the top of his class.",
+   "start": 9137,
+   "end": 9264
+  },
+  {
+   "fact": "Mom 对 Hannah 说，Chad 从来不是真的害怕那些娃娃，他只是害怕强势女性，她很早就看出来了。",
+   "anchor": "Chad was never actually afraid of the dolls. He’s just afraid of strong women.",
+   "start": 11533,
+   "end": 11611
+  },
+  {
+   "fact": "Mom 判断 Chad 的 needs 胜出：Everly 能在事业上把他带到他想去的位置，所以他需要她。",
+   "anchor": "There his ‘needs’ won out. Everly can get him where he wants to go career-wise.",
+   "start": 11836,
+   "end": 11915
+  }
+ ]
+}
