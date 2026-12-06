@@ -14,19 +14,19 @@ modified: "2026-12-06"
 
 ## 精读
 
-> **原句 1:** "She sat in tutorial rooms listening to people her age argue earnestly about theories she had already seen played out in real life, albeit in different settings. She kept checking her phone more often than she cared to admit, comparing the harsh lighting of the lecture hall with the memory of candlelit tables and five-star restaurants. She lasted just under a semester."
-
-**中文理解**：她坐在辅导教室里，听同龄人认真地争论那些她早已在现实生活中看过的理论，虽然场合不同。她读了不到一个学期。
-**关键词**：argue earnestly、already seen played out、just under a semester
-**为什么这样写**：earnestly 是同学们的态度，也是她不再拥有的东西：她已经从现实的另一面看过这些理论，所以无法再用同样认真、同样天真的方式讨论。albeit in different settings 是她唯一的让步，她并不否认课堂的价值，只是觉得它慢。最后一句话极短，像一个干脆的截止日期。
-**读者视角提示**：这一段和她十九岁时的“想学”形成对照。那时的她想进入一个更大的世界，现在她觉得课堂比她的生活小。问题是：她真的学到了什么，还是只是不耐烦？
-
-> **原句 2:** "Each encounter made her feel more certain of herself. She liked the way men listened when she spoke, the way doors simply opened for her. It wasn’t power exactly, but it felt close enough."
+> **原句 1:** "Each encounter made her feel more certain of herself. She liked the way men listened when she spoke, the way doors simply opened for her. It wasn’t power exactly, but it felt close enough."
 
 **中文理解**：每一次见面都让她更确定自己。她喜欢男人听她说话的样子，喜欢门就这么为她打开。那不完全是权力，但感觉足够接近。
 **关键词**：more certain、doors simply opened、close enough
 **为什么这样写**：三个句子都是感觉，而不是事实：certain、liked、felt。not power exactly 是她自己的修正，close enough 是她对修正的满足。作者让她自己说出这句半承认，读者则听见另一半：接近权力，但仍然是别人给的门。simply 一词尤其关键，门不是她推开的。
 **读者视角提示**：把这句话和第一章那个在产房里说“给我一个男孩”的母亲并放：两代女人都在用别人给的条件换生活。Nicole 的版本更自觉，也更昂贵。
+
+> **原句 2:** "She sat in tutorial rooms listening to people her age argue earnestly about theories she had already seen played out in real life, albeit in different settings. She kept checking her phone more often than she cared to admit, comparing the harsh lighting of the lecture hall with the memory of candlelit tables and five-star restaurants. She lasted just under a semester."
+
+**中文理解**：她坐在辅导教室里，听同龄人认真地争论那些她早已在现实生活中看过的理论，虽然场合不同。她读了不到一个学期。
+**关键词**：argue earnestly、already seen played out、just under a semester
+**为什么这样写**：earnestly 是同学们的态度，也是她不再拥有的东西：她已经从现实的另一面看过这些理论，所以无法再用同样认真、同样天真的方式讨论。albeit in different settings 是她唯一的让步，她并不否认课堂的价值，只是觉得它慢。最后一句话极短，像一个干脆的截止日期。
+**读者视角提示**：这一段和她十九岁时的“想学”形成对照。那时的她想进入一个更大的世界，现在她觉得课堂比她的生活小。问题是：她真的学到了什么，还是只是不耐烦？
 
 > **原句 3:** "The transaction no longer embarrassed her. If anything, it reassured her. There was clarity in the exchange, a certainty she found lacking in other aspects of life."
 
