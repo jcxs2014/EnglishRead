@@ -109,7 +109,7 @@ modified: "2026-12-06"
 
 **中文理解**：Seb 的手擦过她的手时，一股冲击波几乎和她的魔法一样强地穿过她。他的小指勾住她的手指——这么小的动作，本不该让她如此失控。
 
-**关键词**：his hand brushed against hers / a shockwave / His little finger hooked over hers / so disabling
+**关键词**：Seb’s hand brushed against hers / a shockwave / His little finger hooked over hers / so disabling
 
 **为什么这样写**：作者用魔法等级的词汇（shockwave、powerful）写一次指尖接触，把恋爱的心动和魔法的电流并置。Remy 刚刚学会控制体内的能量，立刻又被另一种「电流」击中——这个对照既甜又幽默。读者知道，真正的失控才刚开始。
 

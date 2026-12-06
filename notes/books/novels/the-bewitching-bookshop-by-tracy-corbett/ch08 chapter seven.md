@@ -89,7 +89,7 @@ modified: "2026-12-06"
 
 **中文理解**：她笑看树上冒出的新芽，手开始发麻，膝上的书发光；她惊讶地举起书，念出书名 Giggles in the Kelp Forest，封面颜色流转，每个角色都像从长睡里伸懒腰。
 
-**关键词**：buds of new growth / hands began to tingle / the book in her lap glowed / shifted and swirled
+**关键词**：life emerging from hibernation / hands began to tingle / the book in her lap glowed / shifted and swirled
 
 **为什么这样写**：这一次，魔法是「好」的：没有白光、没有水墙，只有发芽和发光。作者把触发点放在「life emerging from hibernation」——她的力量这次回应的是生命力，不是恐惧。读者和 Remy 同时不知道这是不是她做的，悬念因此是惊叹而不是害怕。
 

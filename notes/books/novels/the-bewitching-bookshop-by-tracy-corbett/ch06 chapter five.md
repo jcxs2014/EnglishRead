@@ -39,7 +39,7 @@ modified: "2026-12-06"
 
 **中文理解**：一张小桌、一只高脚凳占着房间中央，但让这间屋子不寻常的不是家具：桌上蹲着一只矮胖的黑坩埚，旁边是一台炉子。
 
-**关键词**：took centre stage / not the furniture / a squat black cauldron / a burner stove
+**关键词**：took centre stage / it wasn’t the furniture / a squat black cauldron / a burner stove
 
 **为什么这样写**：三句话做了一次视线转移：先给桌子和凳子（日常），再用「it wasn’t the furniture」把镜头推开，最后落在坩埚和炉子上。作者不写她的反应，只让物件排好队——罗列越平静，越像一脚踩空。坩埚是「squat」的，矮、敦实、蹲在桌上，像有什么伏在那里。
 

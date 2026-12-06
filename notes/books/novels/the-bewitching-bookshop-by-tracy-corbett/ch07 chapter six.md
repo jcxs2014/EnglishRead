@@ -139,7 +139,7 @@ modified: "2026-12-06"
 
 **中文理解**：「他去找律师了。他想弄清楚怎么推翻 Celeste 遗嘱里的限制条款，再对 The Whispering Oak 申请押记。」Seb 心里一缩，Remy 的笑消失了。
 
-**关键词**：the solicitor / overturn the caveat / apply for a charge / her smile vanished
+**关键词**：the solicitor / overturn the caveat / apply for a charge / Remy’s smile vanished
 
 **为什么这样写**：剧情转折由最不看场合的人说出来：Ambrose 只是回答哥哥「父亲在哪」，就把他刚争取到的一点希望拆了。法律词 caveat 与 charge 又冷又硬，跟前面的笑形成硬切。「Seb inwardly cringed」写他立刻明白这话的分量，却来不及拦。
 

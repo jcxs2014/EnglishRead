@@ -49,7 +49,7 @@ modified: "2026-12-06"
 
 **中文理解**：天色暗下来。像大象呼吸一样颜色的云在翻涌，脾气很坏，把影子投在暴躁的海面上。昨晚她翻遍外婆的笔记本，想找关于诅咒的记载，却什么也没有。
 
-**关键词**：Clouds the colour of elephant’s breath / cantankerous sea / her grandmother’s notebooks / nothing about curses
+**关键词**：Clouds the colour of elephant’s breath / cantankerous sea / her grandmother’s notebooks / there was nothing
 
 **为什么这样写**：「elephant’s breath」这种古怪比喻让风暴有了动物性：天不只是坏天气，是一头有脾气的巨兽。紧接着的笔记本细节把魔法世界翻过来：外婆只留下帮助人的咒语，没有黑魔法——这既替 Remy 洗清「故意诅咒」的嫌疑，也让谜团更深。
 
