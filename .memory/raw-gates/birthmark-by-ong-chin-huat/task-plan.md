@@ -18,8 +18,8 @@
 | 8 | ch08 | Chapter 8 | Cynthia | 443 | 已写 | 0f9dedd17 |
 | 9 | ch09 | Chapter 9 | Li Yen | 514 | 已写 | 2c8c6a8f0 |
 | 10 | ch10 | Chapter 10 | Nicole | 480 | 已写 | 98af60472 |
-| 11 | ch11 | Chapter 11 | Nicole | 406 | 已写 | |
-| 12 | ch12 | Chapter 12 | Li Yen | 445 | 待写 |  |
+| 11 | ch11 | Chapter 11 | Nicole | 406 | 已写 | 5c6278e0f |
+| 12 | ch12 | Chapter 12 | Li Yen | 445 | 已写 | |
 | 13 | ch13 | Chapter 13 | Li Yen | 638 | 待写 |  |
 | 14 | ch14 | Chapter 14 | Nicole | 549 | 待写 |  |
 | 15 | ch15 | Chapter 15 | Li Yen | 505 | 待写 |  |

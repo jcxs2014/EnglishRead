@@ -1,0 +1,55 @@
+{
+ "book": "birthmark-by-ong-chin-huat",
+ "chapter": "ch12",
+ "text": "notes/books/novels/birthmark-by-ong-chin-huat/text/ch12_chapter_12_li_yen.txt",
+ "facts": [
+  {
+   "fact": "Li Yen rises before sunrise every day to help her mother dress and prepare.",
+   "anchor": "Every day, she was up before sunrise to help her mother dress and prepare for the day.",
+   "start": 61,
+   "end": 147
+  },
+  {
+   "fact": "Kah Lai has fainted at the market several times; everyone blames the heat.",
+   "anchor": "She had even fainted a few times at the market over the past few months; everyone insisted it was the heat.",
+   "start": 280,
+   "end": 387
+  },
+  {
+   "fact": "Milon, a Bangladeshi odd-job worker, helps at the stall when needed.",
+   "anchor": "A Bangladeshi odd-job worker named Milon came in for a few hours when extra help was needed.",
+   "start": 483,
+   "end": 575
+  },
+  {
+   "fact": "She has no time for extracurriculars like netball or choir.",
+   "anchor": "There was no space for netball or choir any more.",
+   "start": 844,
+   "end": 893
+  },
+  {
+   "fact": "She studies out of necessity, seeing education as a rope thrown across the river.",
+   "anchor": "Education felt like a rope that had been thrown across the river.",
+   "start": 1599,
+   "end": 1664
+  },
+  {
+   "fact": "She does not resent her life, since resentment takes energy; she cultivates endurance instead.",
+   "anchor": "She did not resent her life. Resentment required excess energy. Instead, she cultivated endurance.",
+   "start": 1741,
+   "end": 1839
+  },
+  {
+   "fact": "Her mother once let slip something about another baby, a sister given away.",
+   "anchor": "Something about another baby. A sister. Given away before Li Yen was old enough to understand what that meant.",
+   "start": 2173,
+   "end": 2283
+  },
+  {
+   "fact": "She understands she will never think it through properly, and things will not get easier.",
+   "anchor": "At her age, she understood that she never would. Things were not going to get easier.",
+   "start": 2443,
+   "end": 2528
+  }
+ ]
+}
