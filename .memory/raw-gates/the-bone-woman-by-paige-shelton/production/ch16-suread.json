@@ -1,0 +1,55 @@
+{
+ "book": "the-bone-woman-by-paige-shelton",
+ "chapter": "ch16",
+ "text": "notes/books/mystery-thriller/the-bone-woman-by-paige-shelton/text/ch16_chapter_16.txt",
+ "facts": [
+  {
+   "fact": "Graham 的定制实验室设在一辆休闲拖车里，空间紧凑。",
+   "anchor": "THE CUSTOM LAB inside the recreational trailer was compact.",
+   "start": 36,
+   "end": 95
+  },
+  {
+   "fact": "Graham 在两座骨雕周围都发现了相同的靴子后跟印。",
+   "anchor": "Matching heel prints, from a boot.",
+   "start": 2847,
+   "end": 2881
+  },
+  {
+   "fact": "Hazel 说那些多出来的指骨她还没机会查看。",
+   "anchor": "I haven’t been given a chance to look at them.",
+   "start": 3356,
+   "end": 3402
+  },
+  {
+   "fact": "Hazel 回答母亲在她出生时去世。",
+   "anchor": "She died in childbirth.",
+   "start": 4146,
+   "end": 4169
+  },
+  {
+   "fact": "Graham 说这里空旷，容易实施谋杀而不被发现。",
+   "anchor": "There’s so much open space.",
+   "start": 5170,
+   "end": 5197
+  },
+  {
+   "fact": "Hazel 想起自己去洞穴找父亲、看到他脸颊带血的画面。",
+   "anchor": "I found him by the caves, and he had blood on his cheek.",
+   "start": 6470,
+   "end": 6526
+  },
+  {
+   "fact": "Hazel 曾在洞穴口发现一具被烈日晒净、骨骼完整的蝙蝠骨架。",
+   "anchor": "The specimen had been pristine, stripped clean of tissue by the hot sun, all the bones intact.",
+   "start": 7813,
+   "end": 7907
+  },
+  {
+   "fact": "Hazel 判断那段父亲带血的记忆并不真实，只是反复出现的血意象借它显形。",
+   "anchor": "It was just a way for the image of blood that kept coming to me to show itself.",
+   "start": 6588,
+   "end": 6667
+  }
+ ]
+}
