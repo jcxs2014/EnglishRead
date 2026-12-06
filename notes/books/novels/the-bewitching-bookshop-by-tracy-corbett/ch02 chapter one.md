@@ -63,7 +63,7 @@ modified: "2026-12-06"
 
 **为什么这样写**：律师的自我介绍用的是最正式的全名加职业，与 Remy 刚才的厨房灾难形成强烈反差：一边是汤和碎玻璃，一边是遗嘱与认证。这个反差本身就是本章的转折信号——她的生活即将从「躲债」切换到「继承」。
 
-**读者视角提示**：注意他的全名 Reginald Black 和职业都会被后文沿用；律师不是一次性角色，他是把 Remy 和 Whisper Haven 连起来的人。
+**读者视角提示**：注意他的全名 Reginald Black 和职业只在这一章出现；他是把 Remy 和 Whisper Haven 连起来的人。
 
 > **原句 6:** "‘I believe she wanted you to have these by way of an apology.’ Mr Black opened his briefcase and placed three items on the scuffed coffee table. Her mother’s worn pack of tarot cards, her cracked crystal ball, and a man’s smoking pipe."
 
@@ -71,7 +71,7 @@ modified: "2026-12-06"
 
 **关键词**：by way of an apology / tarot cards / cracked crystal ball / a man’s smoking pipe
 
-**为什么这样写**：母亲的全部「遗产」只有三件廉价道具，而且都带着磨损与裂痕——这就是 Remy 二十七年人生的物质总结。烟斗是男人的物件，暗示母亲的新生活里已经有别人（后文揭晓是 Torch）。「apology」一词尤其刺人：母亲用一个职业道具箱代替了道歉。
+**为什么这样写**：母亲的全部「遗产」只有三件廉价道具，而且都带着磨损与裂痕——这就是 Remy 二十七年人生的物质总结。烟斗是男人的物件，同章前文已交代母亲跟一个吞火毒的贩子 Torch 走了。「apology」一词尤其刺人：母亲用一个职业道具箱代替了道歉。
 
 **读者视角提示**：烟斗不是母亲的用品，注意这个细节；它和「Norway」「Torch」一起，拼出母亲抛下女儿的全貌。
 
@@ -111,9 +111,9 @@ modified: "2026-12-06"
 
 **关键词**：lying to her for her entire life / known Remy was a witch / Her grandmother had known too
 
-**为什么这样写**：章末没有停在「获得遗产」的喜悦，而是拐进愤怒：母亲隐瞒的不只是外婆的死，还有「你是女巫」这件事本身。最后两句用重复句式（wasn’t the only person… had known too）把真相砸实，也为下一章 Remy 与母亲/外婆关系的重新清算开了口。
+**为什么这样写**：章末没有停在「获得遗产」的喜悦，而是拐进愤怒：母亲隐瞒的不只是外婆的死，还有「你是女巫」这件事本身。最后两句用重复句式（wasn’t the only person… had known too）把真相砸实，也为全书的母女/祖孙线开了口。
 
-**读者视角提示**：注意结尾没有解释「女巫」在这个世界意味着什么——这个悬念留给下一章，也留给 Remy 踏上岛的那一刻。
+**读者视角提示**：注意结尾没有解释「女巫」在这个世界意味着什么——这个悬念留给后文，也留给她踏上岛之后的每一次选择。
 
 ## 本章词汇
 

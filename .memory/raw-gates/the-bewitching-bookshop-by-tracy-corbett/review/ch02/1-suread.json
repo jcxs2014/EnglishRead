@@ -1,0 +1,71 @@
+{
+  "chapter": "ch02",
+  "text_file": "text/ch02_chapter_1.txt",
+  "facts": [
+    {
+      "summary": "房东上门逼她搬走时，她的汤机当场爆炸，滚烫的墨西哥汤溅了房东一脸。",
+      "anchor": "the bulk of the gloopy liquid landed smack on her landlord’s already furious face.",
+      "start": 640,
+      "end": 722
+    },
+    {
+      "summary": "房东把驱逐通知拍在厨房台面上，限她当天搬走，否则就叫警察；并强调承租人是她母亲而不是她。",
+      "anchor": "Your mother had rights. She was the tenant, not you. Leave by tonight or I’m calling the police.",
+      "start": 4234,
+      "end": 4330
+    },
+    {
+      "summary": "一个自称 Reginald Black 的遗嘱与遗产事务律师敲门找她，她开门让他进屋。",
+      "anchor": "‘My name is Reginald Black,’ the man said, clearing his throat. ‘I’m a wills and probate solicitor.",
+      "start": 7457,
+      "end": 7556
+    },
+    {
+      "summary": "律师把母亲留下的三件东西摆到茶几上：用旧的塔罗牌、裂了的水晶球、一只男人的烟斗。",
+      "anchor": "Her mother’s worn pack of tarot cards, her cracked crystal ball, and a man’s smoking pipe.",
+      "start": 8922,
+      "end": 9012
+    },
+    {
+      "summary": "律师告知她外祖母 Celeste Starling 已去世三年，而她是这笔遗产的唯一受益人。",
+      "anchor": "Our client is your grandmother, Celeste Starling. You are the sole beneficiary of her estate.",
+      "start": 13056,
+      "end": 13149
+    },
+    {
+      "summary": "遗产是康沃尔郡 Whisper Haven 岛上的一家书店，名叫 The Whispering Oak。",
+      "anchor": "‘The Whispering Oak, a bookshop on the island of Whisper Haven.",
+      "start": 13831,
+      "end": 13894
+    },
+    {
+      "summary": "遗嘱附带条件：她必须搬到 Whisper Haven 并经营这家书店至少两年，才能得到房产；不接受则房产空置两年后出售、所得捐给她指定的慈善机构。",
+      "anchor": "You have been gifted the property, but only if you move to Whisper Haven and manage the shop for a period of at least two years.",
+      "start": 15692,
+      "end": 15820
+    },
+    {
+      "summary": "读完祖母的信后她意识到，母亲并不是唯一知道她是女巫的人——祖母也知道。",
+      "anchor": "Meadow Starling wasn’t the only person who’d known Remy was a witch.",
+      "start": 18035,
+      "end": 18103
+    }
+  ],
+  "relationships": [
+    "Remy Starling 是 Meadow Starling 的女儿",
+    "Celeste Starling 是 Remy 的外祖母（maternal grandmother），已去世三年",
+    "Meadow Starling 是 Celeste Starling 的女儿，已搬去挪威",
+    "Reginald Black 是处理 Celeste Starling 遗产的 wills and probate solicitor（遗嘱与遗产事务律师），受委托把 Meadow 的物品转交 Remy",
+    "Remy 的房东是这间 studio apartment 的出租人；承租人登记为 Remy 的母亲 Meadow，且 Meadow 欠他钱",
+    "Torch 是一名 fire-eating drug-dealer，Meadow 在某场演出后跟他离开 Brighton",
+    "Remy 在 Cornwall 另有一位多年未见的祖母（即 Celeste）",
+    "Whisper Haven 上有一个黑卷发男孩，童年时给过 Remy 一颗紫色糖果"
+  ],
+  "numbers_dates": [
+    "six-foot",
+    "Aged twenty-seven",
+    "Three years ago.",
+    "two years",
+    "by the end of the day"
+  ]
+}
