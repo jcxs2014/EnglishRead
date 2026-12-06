@@ -1,0 +1,167 @@
+{
+ "book": "a-bond-for-the-breaking-by-victoria-laurie",
+ "chapter": "ch02",
+ "text": "notes/books/mystery-thriller/a-bond-for-the-breaking-by-victoria-laurie/text/ch02_chapter_2.txt",
+ "facts": [
+  {
+   "fact": "Gib 在凌晨三点半左右回到 Dovey 家，脱衣后悄悄钻进被窝。",
+   "anchor": "Gib arrived around three-thirty a.m.",
+   "start": 12,
+   "end": 48
+  },
+  {
+   "fact": "Elric 要 Dovey 当晚以女伴身份陪他出席 HQ 的接待会，招待一位来自 Radcliff 法庭的秘术师。",
+   "anchor": "Elric wants me to attend a reception tonight at HQ.",
+   "start": 1008,
+   "end": 1059
+  },
+  {
+   "fact": "Dovey 告诉 Gib，Elric 要她做他的女伴（escort）。",
+   "anchor": "He wants me to be his escort.",
+   "start": 1597,
+   "end": 1626
+  },
+  {
+   "fact": "Dovey 解释 Elric 要 Gib 到场只是为了展示效忠，并非真心想见他。",
+   "anchor": "He simply wants to see you there as a show of allegiance.",
+   "start": 2715,
+   "end": 2772
+  },
+  {
+   "fact": "Dovey 告诉 Gib，若他拒绝出席，就会成为 Elric 再多一个杀他的理由。",
+   "anchor": "one more reason to kill you",
+   "start": 2849,
+   "end": 2876
+  },
+  {
+   "fact": "Gib 说他们当天花了十八个小时监视 Di Pietro 家族存放建筑机械的仓库和场地，但无人机与盯梢都没有收获。",
+   "anchor": "We spent eighteen hours today staking out a warehouse and yard",
+   "start": 5270,
+   "end": 5332
+  },
+  {
+   "fact": "第二天早上 Dovey 七点半醒来，Gib 已经离开，他那侧床单只剩一点点余温。",
+   "anchor": "he’d left me at least an hour before",
+   "start": 8176,
+   "end": 8212
+  },
+  {
+   "fact": "Ursula 打电话说自己陷入危机，Dovey 七分钟后开车上路赶往她的平房。",
+   "anchor": "Exactly seven minutes later I was on the road to Ursula’s.",
+   "start": 11984,
+   "end": 12042
+  },
+  {
+   "fact": "Ursula 举起左手给 Dovey 看：无名指上套着一枚无法取下的金环金币戒指。",
+   "anchor": "I can’t get it off,” she said in a hushed voice",
+   "start": 13515,
+   "end": 13562
+  },
+  {
+   "fact": "Ursula 昨夜戴上戒指的瞬间，另一枚戒指消失，她确信它现在戴在 Dex 手指上，并能感知他的位置。",
+   "anchor": "The second I did, the other disappeared.",
+   "start": 17305,
+   "end": 17345
+  },
+  {
+   "fact": "Dex 留言给 Ursula，感谢她送的戒指，并说戒指戴在他手上很好看。",
+   "anchor": "thank you for the ring. You know I can’t resist a yellow gold trinket",
+   "start": 19337,
+   "end": 19406
+  },
+  {
+   "fact": "数百年前 Ursula 用 Adolpho 为她打造的金环金币戒指调配毒药，反复毒杀 Pharo 直到耗尽他所有保命 trinket。",
+   "anchor": "to brew a potion that would poison the Pharo over and over",
+   "start": 14693,
+   "end": 14751
+  }
+ ],
+ "relations": [
+  {
+   "a": "Dovey",
+   "b": "Elric",
+   "relation": "旧情人/长期伴侣，Dovey 说几乎爱了他一辈子，如今视他如陌生人，且他在关系中握有全部权力。",
+   "anchor": "I’d loved that man for almost my entire life."
+  },
+  {
+   "a": "Dovey",
+   "b": "Gib",
+   "relation": "恋人，同床共枕，Dovey 要 Gib 接待会后跟她回自己家。",
+   "anchor": "I go home. With you."
+  },
+  {
+   "a": "Ursula",
+   "b": "Dovey",
+   "relation": "最好的朋友（best friend）。",
+   "anchor": "Tears streamed down my best friend’s cheeks"
+  },
+  {
+   "a": "Gib",
+   "b": "Atticus Hearst",
+   "relation": "Atticus 曾是 Gib 最好的朋友，自 Gib 与前妻婚姻期间闹翻后关系持续恶化；现为 Gib 的上司（Special Agent in Charge），不断向他施压要答案。",
+   "anchor": "Atticus Hearst used to be Gib’s best friend"
+  },
+  {
+   "a": "Ursula",
+   "b": "Dex Valerius",
+   "relation": "Dex 留言称 Ursula 为「一生所爱」，戒指使他只爱慕 Ursula，她的戒指则能实时定位他。",
+   "anchor": "I’m convinced it’s now on Dex’s finger"
+  },
+  {
+   "a": "Ursula",
+   "b": "Falcon the Wise",
+   "relation": "Falcon 以「礼物」名义送她这对戒指，她不得不收下（拒绝礼物等于送命），如今欠他一份人情。",
+   "anchor": "you did not refuse a gift from the Falcon"
+  },
+  {
+   "a": "Ursula",
+   "b": "Adolpho the Imperial",
+   "relation": "Adolpho 是她的情人（her lover），为她打造了金环金币戒指，并在被 Pharo 军队杀害前把戒指之力告诉了自己的门徒。",
+   "anchor": "crafted by her lover, Adolpho"
+  },
+  {
+   "a": "Elisabetta Stoia",
+   "b": "FBI",
+   "relation": "FBI 探员，Dovey 确信她是秘术师，六个月前从 Gib 办公室的人员名册上消失，疑似受其 binder 指使潜入 FBI。",
+   "anchor": "Elisabetta Stoia was another FBI agent"
+  }
+ ],
+ "numbers": [
+  {
+   "value": "around three-thirty a.m.",
+   "anchor": "Gib arrived around three-thirty a.m."
+  },
+  {
+   "value": "eighteen hours",
+   "anchor": "We spent eighteen hours today staking out a warehouse and yard"
+  },
+  {
+   "value": "Seven-thirty",
+   "anchor": "Seven-thirty,” I muttered"
+  },
+  {
+   "value": "Exactly seven minutes",
+   "anchor": "Exactly seven minutes later I was on the road to Ursula’s."
+  },
+  {
+   "value": "Dinner’s at seven",
+   "anchor": "Dinner’s at seven,” I mumbled"
+  },
+  {
+   "value": "nearly ten days",
+   "anchor": "nearly ten days since I’d last seen her"
+  },
+  {
+   "value": "six months earlier",
+   "anchor": "Up until six months earlier"
+  },
+  {
+   "value": "1883",
+   "anchor": "visited Elric’s court in 1883"
+  },
+  {
+   "value": "seventy-five years",
+   "anchor": "stuck with it the past seventy-five years"
+  }
+ ]
+}

@@ -1,0 +1,413 @@
+{
+  "chapter": 17,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/mystery-thriller/a-bond-for-the-breaking-by-victoria-laurie/ch17 chapter 17.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/mystery-thriller/a-bond-for-the-breaking-by-victoria-laurie/text/ch17_chapter_17.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "“It’s all anyone can talk about. Mystics from SPL appear to be dropping like flies.”",
+          "ok": true,
+          "pos": 2611
+        },
+        {
+          "text": "“We’ve got the situation completely under control,” I assured him, knowing Jacquelyn would’ve said exactly that",
+          "ok": true,
+          "pos": 2870
+        }
+      ],
+      "words": 32
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "“Veda hasn’t mentioned it, but I do know she wanted me to win. She’s still complaining that I disappointed her even thou",
+          "ok": true,
+          "pos": 6972
+        }
+      ],
+      "words": 40
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "Veda’s memories were taken from her when she was captured after the Mystic Wars. She’s been struggling to piece them bac",
+          "ok": true,
+          "pos": 7582
+        }
+      ],
+      "words": 34
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "She killed them. Worked them to death. The only reason I’m still alive is that she needed me for this little visit",
+          "ok": true,
+          "pos": 10168
+        }
+      ],
+      "words": 22
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "“Veda is a monster. She’d have me making trinkets twenty-four/seven if she could get away with it. And she’s especially ",
+          "ok": true,
+          "pos": 10415
+        }
+      ],
+      "words": 44
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "“Damn her. Veda wants me back at SPL, pronto. She’s probably looking for another trinket to make her look pretty for din",
+          "ok": true,
+          "pos": 12737
+        }
+      ],
+      "words": 30
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "“Sorry,” he said, then tapped my hand with one finger and added, “that’s to be used only in an emergency. You’ll see sho",
+          "ok": true,
+          "pos": 14064
+        }
+      ],
+      "words": 63
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "“Yes, yes. She’s as good as dead. Veda’s ambition is to become Elric’s lover and right hand. She’ll get rid of anyone sh",
+          "ok": true,
+          "pos": 14422
+        }
+      ],
+      "words": 30
+    },
+    {
+      "block": "原句9",
+      "no": 9,
+      "segments": [
+        {
+          "text": "Fitch had signed Veda’s full name. In fact, he’d signed her full name three times. Three is a powerful number in spellca",
+          "ok": true,
+          "pos": 16754
+        }
+      ],
+      "words": 22
+    },
+    {
+      "block": "原句10",
+      "no": 10,
+      "segments": [
+        {
+          "text": "I recognized the handwriting. Especially the A, K, D, E, I, and N. They had the same slope, curve, and loop as the handw",
+          "ok": true,
+          "pos": 16991
+        }
+      ],
+      "words": 37
+    },
+    {
+      "block": "原句11",
+      "no": 11,
+      "segments": [
+        {
+          "text": "He was the one calling serial killers to Elric’s court. Hannah, Phillipa, Henry, and Ida had been his test cases. I’d be",
+          "ok": true,
+          "pos": 18510
+        }
+      ],
+      "words": 57
+    },
+    {
+      "block": "原句12",
+      "no": 12,
+      "segments": [
+        {
+          "text": "And now",
+          "ok": true,
+          "pos": 19211
+        },
+        {
+          "text": "he’d also just signed Veda’s",
+          "ok": true,
+          "pos": 19221
+        }
+      ],
+      "words": 8
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 27,
+        "关键词": 0,
+        "为什么这样写": 29,
+        "读者视角提示": 23
+      },
+      "cjk_ratio": {
+        "中文理解": 0.53,
+        "关键词": 0.0,
+        "为什么这样写": 0.69,
+        "读者视角提示": 0.57
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 45,
+        "关键词": 0,
+        "为什么这样写": 22,
+        "读者视角提示": 24
+      },
+      "cjk_ratio": {
+        "中文理解": 0.7,
+        "关键词": 0.0,
+        "为什么这样写": 0.59,
+        "读者视角提示": 0.77
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 38,
+        "关键词": 0,
+        "为什么这样写": 30,
+        "读者视角提示": 31
+      },
+      "cjk_ratio": {
+        "中文理解": 0.69,
+        "关键词": 0.0,
+        "为什么这样写": 0.73,
+        "读者视角提示": 0.79
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 30,
+        "关键词": 0,
+        "为什么这样写": 22,
+        "读者视角提示": 20
+      },
+      "cjk_ratio": {
+        "中文理解": 0.61,
+        "关键词": 0.0,
+        "为什么这样写": 0.41,
+        "读者视角提示": 0.59
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 39,
+        "关键词": 0,
+        "为什么这样写": 18,
+        "读者视角提示": 22
+      },
+      "cjk_ratio": {
+        "中文理解": 0.6,
+        "关键词": 0.0,
+        "为什么这样写": 0.28,
+        "读者视角提示": 0.46
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 36,
+        "关键词": 0,
+        "为什么这样写": 24,
+        "读者视角提示": 25
+      },
+      "cjk_ratio": {
+        "中文理解": 0.63,
+        "关键词": 0.0,
+        "为什么这样写": 0.75,
+        "读者视角提示": 0.66
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 36,
+        "关键词": 0,
+        "为什么这样写": 17,
+        "读者视角提示": 26
+      },
+      "cjk_ratio": {
+        "中文理解": 0.6,
+        "关键词": 0.0,
+        "为什么这样写": 0.36,
+        "读者视角提示": 0.55
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 29,
+        "关键词": 0,
+        "为什么这样写": 27,
+        "读者视角提示": 22
+      },
+      "cjk_ratio": {
+        "中文理解": 0.57,
+        "关键词": 0.0,
+        "为什么这样写": 0.53,
+        "读者视角提示": 0.51
+      }
+    },
+    {
+      "block": "原句9",
+      "cjk": {
+        "中文理解": 25,
+        "关键词": 0,
+        "为什么这样写": 25,
+        "读者视角提示": 25
+      },
+      "cjk_ratio": {
+        "中文理解": 0.66,
+        "关键词": 0.0,
+        "为什么这样写": 0.83,
+        "读者视角提示": 0.76
+      }
+    },
+    {
+      "block": "原句10",
+      "cjk": {
+        "中文理解": 32,
+        "关键词": 0,
+        "为什么这样写": 35,
+        "读者视角提示": 23
+      },
+      "cjk_ratio": {
+        "中文理解": 0.62,
+        "关键词": 0.0,
+        "为什么这样写": 0.88,
+        "读者视角提示": 0.74
+      }
+    },
+    {
+      "block": "原句11",
+      "cjk": {
+        "中文理解": 43,
+        "关键词": 0,
+        "为什么这样写": 31,
+        "读者视角提示": 33
+      },
+      "cjk_ratio": {
+        "中文理解": 0.42,
+        "关键词": 0.0,
+        "为什么这样写": 0.69,
+        "读者视角提示": 0.79
+      }
+    },
+    {
+      "block": "原句12",
+      "cjk": {
+        "中文理解": 13,
+        "关键词": 0,
+        "为什么这样写": 20,
+        "读者视角提示": 24
+      },
+      "cjk_ratio": {
+        "中文理解": 0.68,
+        "关键词": 0.0,
+        "为什么这样写": 0.83,
+        "读者视角提示": 0.57
+      }
+    }
+  ],
+  "form": {
+    "h1": "17. Chapter 17",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 12,
+    "block_median": 13,
+    "block_range": [
+      9,
+      15
+    ],
+    "profile": "mystery-thriller",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 12,
+    "quote_long": 0,
+    "segments": 14,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 3555,
+    "block_target": [
+      6,
+      11
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 20 章中位 14、最高 15（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

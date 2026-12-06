@@ -43,37 +43,49 @@ modified: "2026-12-06"
 **为什么这样写**：用一个漫画式的表情写胜利；他越失态，读者越知道诱饵生效。
 **读者视角提示**：他看到的只是镜中倒影，不是真面具；这个“以为”是整场谈判的支点。
 
-> **原句 6:** "She held out her left hand again. “Remove the rings, Falcon, and vow never again to threaten or harm in any way me, Dex Valerius, Dovey Van Dalen, or Grant Isaac Barlow.”"
-**中文理解**：Ursula 再次伸出左手：取下戒指，并立誓永不再以任何方式威胁或伤害她、Dex、Dovey 或 Gib。
-**关键词**：left hand / Remove the rings / vow / harm
-**为什么这样写**：条件具体到名字，避免模糊承诺；她把“安全”写成一份可执行的清单。
-**读者视角提示**：这份名单也包括 Bits（下一句补上）；Ursula 在替所有人谈条件。
+> **原句 6:** "He turned it upside down and waved it at us. The box was empty. “Is this meant to mock me?”"
+**中文理解**：Falcon 把 Ursula 递上的盒子倒过来晃，盒子是空的，他质问她们是不是在嘲弄他。
+**关键词**：upside down / empty / mock
+**为什么这样写**：空盒是第二层陷阱：它把“礼物”变成“条件”，逼 Falcon 先解咒才能拿到东西。
+**读者视角提示**：Falcon 以为自己在收礼，其实已经被要求先付账；傲慢让他没立刻看穿。
 
-> **原句 7:** "“I may be no match for your power, Falcon, but I watched firsthand the Flayer’s power as he held back a murderous mob of three hundred of the unbounds’ worst killers and psychopaths, and he did that while fully protecting his queen and getting her to safety."
+> **原句 7:** "From the phone’s speaker I could hear my own voice, but the words had been spoken by Ursula when she’d offered him the vial of poison for Veda. The clip then showed her walking away, having left the vial on the table, and then the video slowed down to show how the Falcon had swooped up the vial, then crept up behind Veda to pour it into her drink."
+**中文理解**：手机放出 Dovey 的声音，但那是 Ursula 递毒药时说的话；画面显示 Ursula 离开、把瓶子留在桌上，再慢放 Falcon 抄起瓶子、绕到 Veda 身后倒进她的饮料。
+**关键词**：video / slow down / swooped up / pour
+**为什么这样写**：用“声音是 Dovey、动作是 Ursula”的错位制造证据感；慢放把 Falcon 的偷袭变成不可否认的画面。
+**读者视角提示**：这才是谈判的真正筹码：不是武力，而是能让 Elric 定他叛国的视频。
+
+> **原句 8:** "“I may be no match for your power, Falcon, but I watched firsthand the Flayer’s power as he held back a murderous mob of three hundred of the unbounds’ worst killers and psychopaths, and he did that while fully protecting his queen and getting her to safety."
 **中文理解**：Dovey 承认自己远不是 Falcon 的对手，但她亲眼见过 Flayer 独挡三百名最凶残的 unbound 杀手，还护着女王安全撤走。
 **关键词**：no match / firsthand / three hundred / protecting his queen
 **为什么这样写**：先示弱，再抬出 Finn 的战绩；威胁因此不是空话，而是有目击者的战力评估。
 **读者视角提示**：她真正卖的恐惧不是自己，而是 Finn 会为被愚弄而复仇；Falcon 必须计算这一层。
 
-> **原句 8:** "Ursula pointed to the box containing the mirror. “The power to keep that secret now rests with you, Falcon. You’re winning your freedom from this exchange.”"
-**中文理解**：Ursula 指着装镜子的盒子说：保守这个秘密的权力现在在你手里；通过这场交换，你正在赢得自由。
-**关键词**：keep that secret / rests with you / freedom / exchange
-**为什么这样写**：把威胁包装成“你赢了”；给 Falcon 一个体面的台阶，他才可能签字。
-**读者视角提示**：这不是原谅，而是交易；Falcon 得到自由，也得到把柄，双方都被绑住。
+> **原句 9:** "She held out her left hand again. “Remove the rings, Falcon, and vow never again to threaten or harm in any way me, Dex Valerius, Dovey Van Dalen, or Grant Isaac Barlow.”"
+**中文理解**：Ursula 再次伸出左手：取下戒指，并立誓永不再以任何方式威胁或伤害她、Dex、Dovey 或 Gib。
+**关键词**：left hand / Remove the rings / vow / harm
+**为什么这样写**：条件具体到名字，避免模糊承诺；她把“安全”写成一份可执行的清单。
+**读者视角提示**：名单后来还包括 Bits；Ursula 在替所有人谈条件。
 
-> **原句 9:** "Six minutes on the dot later, Ursula and I exited the Falcon’s home, the door slamming behind us. She lifted her left hand, staring at the empty space where that cursed ring had been slowly killing her, and she laughed for the first time in several long, anxious, awful days."
+> **原句 10:** "“That the real reason you coveted her death was because Veda is your binder. Not Adolpho. Veda. And should her memories return, you would become her slave. Or die. Perhaps both in the end.”"
+**中文理解**：Dovey 点破 Falcon 真正想杀 Veda 的原因：Veda 才是他的 binder，不是 Adolpho；一旦她恢复记忆，他就会成为她的奴隶，或者死去，甚至两者都有。
+**关键词**：Veda is your binder / Not Adolpho / slave / die
+**为什么这样写**：把暗杀动机翻成自保动机；这也是给 Falcon 的台阶——只要他放人，秘密就没人知道。
+**读者视角提示**：Falcon 要杀 Veda 不是野心，而是怕她恢复记忆；这让他从纯反派变成一个被自己誓言困住的人。
+
+> **原句 11:** "Six minutes on the dot later, Ursula and I exited the Falcon’s home, the door slamming behind us. She lifted her left hand, staring at the empty space where that cursed ring had been slowly killing her, and she laughed for the first time in several long, anxious, awful days."
 **中文理解**：整整六分钟后，两人走出 Falcon 的家，门在身后砰地关上；Ursula 抬起左手，看着那枚慢慢杀死她的戒指留下的空位，几天来第一次笑出声。
 **关键词**：Six minutes / door slamming / empty space / laughed
 **为什么这样写**：用精确时间写谈判的短促；"empty space"比“戒指没了”更有画面，笑则是压抑后的释放。
 **读者视角提示**：六分钟解决了几天的死亡倒计时；这份轻易反而让人后怕。
 
-> **原句 10:** "My eyes misted as I looked at the beautiful face of my best friend, now flush with life. She was happy, and pain free. My love for Ursula filled the whole of my chest, and whatever awaited us now that almost everything had changed, and so much more seemed at stake, she and I were a formidable pair."
+> **原句 12:** "My eyes misted as I looked at the beautiful face of my best friend, now flush with life. She was happy, and pain free. My love for Ursula filled the whole of my chest, and whatever awaited us now that almost everything had changed, and so much more seemed at stake, she and I were a formidable pair."
 **中文理解**：Dovey 看着好友恢复血色的脸，眼眶湿了；她快乐、无痛。对 Ursula 的爱充满胸腔；无论接下来还有什么，她们都是强大的一对。
 **关键词**：misted / flush with life / pain free / formidable pair
 **为什么这样写**：从“毒素/戒指”切回身体的红润；私人情感在此压过宫廷阴谋，成为章的落点。
 **读者视角提示**：这不是“一切都结束了”，而是“她们还在一起”；作者把安全感放在友情上。
 
-> **原句 11:** "I reached out and clasped it and an exchange of energy flowed between us that was quite unexpected, but a delightful surprise. Our bond of true friendship, it seemed, was now an unbreakable promise."
+> **原句 13:** "I reached out and clasped it and an exchange of energy flowed between us that was quite unexpected, but a delightful surprise. Our bond of true friendship, it seemed, was now an unbreakable promise."
 **中文理解**：Dovey 伸手握住她，两人之间流过一股意想不到的能量，像惊喜；她们真正友情的纽带，似乎已经变成不可违背的承诺。
 **关键词**：clasped / exchange of energy / true friendship / unbreakable promise
 **为什么这样写**：握手触发魔法，把抽象友情变成可见的 binding；结尾因此既温暖又带一点魔法世界的重量。

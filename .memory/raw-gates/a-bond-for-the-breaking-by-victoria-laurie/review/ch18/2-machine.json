@@ -1,0 +1,413 @@
+{
+  "chapter": 18,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/mystery-thriller/a-bond-for-the-breaking-by-victoria-laurie/ch18 chapter 18.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/mystery-thriller/a-bond-for-the-breaking-by-victoria-laurie/text/ch18_chapter_18.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "“Most modern mystics use the terms interchangeably, but, traditionally speaking, a protégé is reserved for an unbound yo",
+          "ok": true,
+          "pos": 863
+        }
+      ],
+      "words": 36
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "“Then I don’t see that we have a choice. We need to find the trinket that holds Veda’s memories and destroy it. If that’",
+          "ok": true,
+          "pos": 1909
+        }
+      ],
+      "words": 53
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "“Because that trinket currently belongs to Petra.”",
+          "ok": true,
+          "pos": 3151
+        },
+        {
+          "text": "“Because Veda doesn’t know who robbed her of her memories. Her best guess is that it was Elric, but I’ve learned through",
+          "ok": true,
+          "pos": 3298
+        }
+      ],
+      "words": 44
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "“You don’t become the most powerful mystic in the world by being the most loyal, Gib. You become that powerful by being ",
+          "ok": true,
+          "pos": 5682
+        }
+      ],
+      "words": 45
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "“No, Potion Master, his mentee was the Falcon.”",
+          "ok": true,
+          "pos": 6809
+        },
+        {
+          "text": "“That’s exactly what I’m saying. Someone else bound the merlin.”",
+          "ok": true,
+          "pos": 6918
+        }
+      ],
+      "words": 19
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "The Falcon wasn’t always on the side of the Seven, and back then, his power as a merlin wasn’t held in very high regard.",
+          "ok": true,
+          "pos": 7096
+        }
+      ],
+      "words": 54
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "“If Veda gets her memories back, she’ll remember not only that the Falcon was her protégé, but also his betrayal, and I ",
+          "ok": true,
+          "pos": 7717
+        }
+      ],
+      "words": 44
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "The plan I laid out for the five of us was complicated. It had far too many moving parts for everyone’s peace of mind, b",
+          "ok": true,
+          "pos": 12959
+        }
+      ],
+      "words": 44
+    },
+    {
+      "block": "原句9",
+      "no": 9,
+      "segments": [
+        {
+          "text": "Ursula and I then spent the next two days pulling together the party. Haste was necessary because Elric was looking to V",
+          "ok": true,
+          "pos": 15840
+        }
+      ],
+      "words": 49
+    },
+    {
+      "block": "原句10",
+      "no": 10,
+      "segments": [
+        {
+          "text": "I sat down with Bits on a chair opposite her and no sooner had I sat down than Bits teleported himself back into Ursula’",
+          "ok": true,
+          "pos": 17172
+        }
+      ],
+      "words": 47
+    },
+    {
+      "block": "原句11",
+      "no": 11,
+      "segments": [
+        {
+          "text": "I shuddered. I realized he’d said her name on purpose, but I didn’t like it. Petra had been my enemy for 181 years, and ",
+          "ok": true,
+          "pos": 21735
+        }
+      ],
+      "words": 38
+    },
+    {
+      "block": "原句12",
+      "no": 12,
+      "segments": [
+        {
+          "text": "“Flayer,” I said, using the crisp tone and accent that I knew mimicked her own, “tell me, Petra Dobromila-Ostergaard, al",
+          "ok": true,
+          "pos": 21948
+        }
+      ],
+      "words": 49
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 44,
+        "关键词": 0,
+        "为什么这样写": 35,
+        "读者视角提示": 19
+      },
+      "cjk_ratio": {
+        "中文理解": 0.66,
+        "关键词": 0.0,
+        "为什么这样写": 0.61,
+        "读者视角提示": 0.5
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 48,
+        "关键词": 0,
+        "为什么这样写": 26,
+        "读者视角提示": 32
+      },
+      "cjk_ratio": {
+        "中文理解": 0.71,
+        "关键词": 0.0,
+        "为什么这样写": 0.52,
+        "读者视角提示": 0.63
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 37,
+        "关键词": 0,
+        "为什么这样写": 26,
+        "读者视角提示": 23
+      },
+      "cjk_ratio": {
+        "中文理解": 0.5,
+        "关键词": 0.0,
+        "为什么这样写": 0.79,
+        "读者视角提示": 0.74
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 49,
+        "关键词": 0,
+        "为什么这样写": 22,
+        "读者视角提示": 26
+      },
+      "cjk_ratio": {
+        "中文理解": 0.71,
+        "关键词": 0.0,
+        "为什么这样写": 0.55,
+        "读者视角提示": 0.59
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 20,
+        "关键词": 0,
+        "为什么这样写": 27,
+        "读者视角提示": 22
+      },
+      "cjk_ratio": {
+        "中文理解": 0.33,
+        "关键词": 0.0,
+        "为什么这样写": 0.6,
+        "读者视角提示": 0.73
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 43,
+        "关键词": 0,
+        "为什么这样写": 27,
+        "读者视角提示": 26
+      },
+      "cjk_ratio": {
+        "中文理解": 0.57,
+        "关键词": 0.0,
+        "为什么这样写": 0.69,
+        "读者视角提示": 0.67
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 42,
+        "关键词": 0,
+        "为什么这样写": 20,
+        "读者视角提示": 26
+      },
+      "cjk_ratio": {
+        "中文理解": 0.4,
+        "关键词": 0.0,
+        "为什么这样写": 0.42,
+        "读者视角提示": 0.67
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 39,
+        "关键词": 0,
+        "为什么这样写": 33,
+        "读者视角提示": 33
+      },
+      "cjk_ratio": {
+        "中文理解": 0.75,
+        "关键词": 0.0,
+        "为什么这样写": 0.85,
+        "读者视角提示": 0.94
+      }
+    },
+    {
+      "block": "原句9",
+      "cjk": {
+        "中文理解": 37,
+        "关键词": 0,
+        "为什么这样写": 32,
+        "读者视角提示": 20
+      },
+      "cjk_ratio": {
+        "中文理解": 0.58,
+        "关键词": 0.0,
+        "为什么这样写": 0.78,
+        "读者视角提示": 0.87
+      }
+    },
+    {
+      "block": "原句10",
+      "cjk": {
+        "中文理解": 31,
+        "关键词": 0,
+        "为什么这样写": 30,
+        "读者视角提示": 25
+      },
+      "cjk_ratio": {
+        "中文理解": 0.55,
+        "关键词": 0.0,
+        "为什么这样写": 0.61,
+        "读者视角提示": 0.78
+      }
+    },
+    {
+      "block": "原句11",
+      "cjk": {
+        "中文理解": 41,
+        "关键词": 0,
+        "为什么这样写": 21,
+        "读者视角提示": 28
+      },
+      "cjk_ratio": {
+        "中文理解": 0.57,
+        "关键词": 0.0,
+        "为什么这样写": 0.64,
+        "读者视角提示": 0.78
+      }
+    },
+    {
+      "block": "原句12",
+      "cjk": {
+        "中文理解": 47,
+        "关键词": 0,
+        "为什么这样写": 19,
+        "读者视角提示": 15
+      },
+      "cjk_ratio": {
+        "中文理解": 0.59,
+        "关键词": 0.0,
+        "为什么这样写": 0.44,
+        "读者视角提示": 0.32
+      }
+    }
+  ],
+  "form": {
+    "h1": "18. Chapter 18",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 12,
+    "block_median": 13,
+    "block_range": [
+      9,
+      15
+    ],
+    "profile": "mystery-thriller",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 12,
+    "quote_long": 0,
+    "segments": 14,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 4208,
+    "block_target": [
+      8,
+      13
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 20 章中位 14、最高 15（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

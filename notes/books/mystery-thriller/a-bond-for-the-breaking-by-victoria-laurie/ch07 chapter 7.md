@@ -85,13 +85,19 @@ modified: "2026-12-06"
 **为什么这样写**：先给一个干净的否认，再把话题引向 Veda 的情绪；她没有直接指控，却给了 Qin 一个方便的替代嫌疑人。
 **读者视角提示**：这是 Dovey 第一次主动误导调查；她说的每句都是真的，但顺序在替 Gib 挡枪。
 
-> **原句 13:** "“Dovey, I think you’re worried about nothing. Qin would never suspect you because he also knows you would never steal from Elric, and by extension, you would never allow Gib to steal from him, either. Furthermore, Gib would never steal from Elric because it would put you in danger."
+> **原句 13:** "He grimaced. “What I mean is, there’s been a murder that resembles the modus operandi of a serial killer who’d gone quiet for the last two decades.”"
+**中文理解**：Gib 皱眉解释：刚发生一起凶杀，作案手法像一名沉寂了二十年的连环杀手；Atticus 因此把他从 Di Pietro 案调走，接手这一桩。
+**关键词**：grimaced / modus operandi / serial killer / two decades
+**为什么这样写**：先用“Aren’t all unbound homicides suspicious?”的日常反问铺垫，再让 Gib 用“modus operandi”这种警务术语把案件升级；章末的轻松夜谈被一条旧案阴影切断。
+**读者视角提示**：这不是普通的加班电话；沉寂二十年的杀手突然重现，意味着模仿者或原凶手回来了，也把 Gib 从政治案拉进连环谋杀线。
+
+> **原句 14:** "“Dovey, I think you’re worried about nothing. Qin would never suspect you because he also knows you would never steal from Elric, and by extension, you would never allow Gib to steal from him, either. Furthermore, Gib would never steal from Elric because it would put you in danger."
 **中文理解**：Ursula 认为 Dovey 多虑了：Qin 知道她不会偷 Elric 的东西，也就不会允许 Gib 偷；而且 Gib 绝不会做让 Dovey 陷入危险的事。
 **关键词**：worried about nothing / suspect / allow / in danger
 **为什么这样写**：Ursula 用一串“would never”构建信任链，语气笃定；但读者刚看过 Dovey 的遮掩，这份笃定反而显得脆弱。
 **读者视角提示**：Ursula 的判断基于她对三人的了解，而不是证据；她越肯定，后文若怀疑成真就越讽刺。
 
-> **原句 14:** "She looked at me over her shoulder for a beat before she answered me with a simple, “Good night, Dovey. Sleep well, my friend.” The fact that she didn’t even acknowledge my promise to her worried me more than I can say."
+> **原句 15:** "She looked at me over her shoulder for a beat before she answered me with a simple, “Good night, Dovey. Sleep well, my friend.” The fact that she didn’t even acknowledge my promise to her worried me more than I can say."
 **中文理解**：Ursula 回头看了她一会儿，只说了句“晚安，睡个好觉”，完全没有回应 Dovey 要救她的承诺；这份沉默让 Dovey 说不出的不安。
 **关键词**：over her shoulder / Good night / acknowledge / worried
 **为什么这样写**：先写一个短暂的回望，再写一句平常的晚安；越平常越显得她在回避。最后一句把读者的注意力钉在“没有回应”上。
@@ -138,4 +144,4 @@ modified: "2026-12-06"
 | guest room | 客房 | “The bed in the guest room has clean sheets on it, and there are a few pairs of freshly washed joggers and tank tops folded on top of the dryer in the guest bath.” |
 
 ## 一句话总结
-治疗法器让 Ursula 暂时脱险，却也把 Dovey 推入新的隐瞒：失窃的百万钢笔让 Gib 成为潜在嫌疑人，而 Ursula 对“会得救”的沉默比毒素更让她不安。
+治疗法器让 Ursula 暂时脱险，却也把 Dovey 推入新的隐瞒：失窃的百万钢笔让 Gib 成为潜在嫌疑人；Gib 又被调去查一桩模仿沉寂二十年杀手的凶案，而 Ursula 对“会得救”的沉默比毒素更让她不安。

@@ -1,0 +1,177 @@
+{
+ "book": "a-bond-for-the-breaking-by-victoria-laurie",
+ "chapter": "ch14",
+ "text": "notes/books/mystery-thriller/a-bond-for-the-breaking-by-victoria-laurie/text/ch14_chapter_14.txt",
+ "facts": [
+  {
+   "fact": "Dovey casts a spell that turns every red light green while Gib drives, and they reach Ursula's house in eleven minutes.",
+   "anchor": "I still cast a spell to turn every red light to green",
+   "start": 121,
+   "end": 174
+  },
+  {
+   "fact": "Ursula takes off her cuff and nail tip and tries to hand them to Dovey, but Dovey forces the trinkets back onto Ursula's wrist.",
+   "anchor": "forcing it back onto her wrist",
+   "start": 3277,
+   "end": 3307
+  },
+  {
+   "fact": "Atticus calls Gib to report two homicides at a couple's house two miles from SPL, and Gib leaves Ursula's house to go to the crime scene.",
+   "anchor": "They lived two miles from SPL.",
+   "start": 7340,
+   "end": 7370
+  },
+  {
+   "fact": "At the airport Dovey pushes essence into Qin's healing bracelet and fastens it onto Dex's right wrist.",
+   "anchor": "before putting it on his right wrist and snapping the clasp",
+   "start": 16783,
+   "end": 16842
+  },
+  {
+   "fact": "Dex recites his door code aloud and sends a bubble of turquoise essence with Latin words to remove the warehouse wards.",
+   "anchor": "Seven, two, three, one, five, eight, nine, six, nine,",
+   "start": 19382,
+   "end": 19435
+  },
+  {
+   "fact": "In the warehouse basement Dovey finds puppy paw prints leading out of a pile of ash in the fireplace and concludes Ember is a phoenix.",
+   "anchor": "were the tiny four-toed paw prints of a puppy",
+   "start": 25730,
+   "end": 25775
+  },
+  {
+   "fact": "Dovey kneels to Ember and vows never to reveal her secret and to protect her.",
+   "anchor": "I will never reveal your secret",
+   "start": 33742,
+   "end": 33773
+  },
+  {
+   "fact": "As Dovey opens the warehouse door to leave, Finn the Flayer stands in front of her blocking the exit.",
+   "anchor": "blocking my exit, was none other than Finn the Flayer",
+   "start": 36061,
+   "end": 36114
+  }
+ ],
+ "relations": [
+  {
+   "a": "Dovey",
+   "b": "Ursula",
+   "relation": "close friends; Dovey calls Ursula her best friend",
+   "anchor": "channeling its way through my best friend"
+  },
+  {
+   "a": "Dovey",
+   "b": "Gib",
+   "relation": "romantic partners; Gib kisses Dovey before leaving",
+   "anchor": "Gib leaned in to kiss me briefly"
+  },
+  {
+   "a": "Ursula",
+   "b": "Dex",
+   "relation": "Dex is the dear friend Ursula is desperate to save, and she collapses sobbing over his dying",
+   "anchor": "Tell us what’s happened so we can help Dex."
+  },
+  {
+   "a": "Dex",
+   "b": "Esmé",
+   "relation": "partners who renovated a warehouse into a shared home and are both thieves",
+   "anchor": "a three-story building that Esmé and Dex had completely renovated"
+  },
+  {
+   "a": "Esmé",
+   "b": "Finn the Flayer",
+   "relation": "Esmé is in love with Finn, who is Petra's lieutenant",
+   "anchor": "Esmé was in love with Finn the Flayer—Petra’s lieutenant."
+  },
+  {
+   "a": "Esmé and Dex",
+   "b": "Elric",
+   "relation": "they have pledged fealty to Elric",
+   "anchor": "Esmé and Dex had pledged fealty to Elric"
+  },
+  {
+   "a": "Dex",
+   "b": "Ember",
+   "relation": "Ember is Dex's one-year-old puppy",
+   "anchor": "one-year-old puppy, Ember, bounded toward us"
+  },
+  {
+   "a": "Ember",
+   "b": "Bits",
+   "relation": "Ember the Phoenix enchanted Bits with the ability to heal",
+   "anchor": "Ember the Phoenix had enchanted Bits with a gift"
+  },
+  {
+   "a": "Ursula",
+   "b": "Angelica Aguado",
+   "relation": "Angelica Aguado is the alias Ursula uses",
+   "anchor": "the name that Ursula used as an alias"
+  }
+ ],
+ "numbers": [
+  {
+   "value": "eleven minutes",
+   "anchor": "in eleven minutes flat"
+  },
+  {
+   "value": "two homicides",
+   "anchor": "two homicides"
+  },
+  {
+   "value": "two miles",
+   "anchor": "They lived two miles from SPL."
+  },
+  {
+   "value": "five thirty-eight this morning",
+   "anchor": "an Air France flight that gets in at five thirty-eight this morning"
+  },
+  {
+   "value": "ten minutes to four",
+   "anchor": "It was ten minutes to four."
+  },
+  {
+   "value": "fifteen minutes to spare",
+   "anchor": "with fifteen minutes to spare"
+  },
+  {
+   "value": "hundred meters",
+   "anchor": "the hundred meters from the bottom of the escalator"
+  },
+  {
+   "value": "5,000-square-foot",
+   "anchor": "a massive 5,000-square-foot home"
+  },
+  {
+   "value": "6-foot-3, 240 pounds",
+   "anchor": "At 6-foot-3, Dex had to weigh about 240 pounds."
+  },
+  {
+   "value": "level seven",
+   "anchor": "it was only a level seven"
+  },
+  {
+   "value": "three-thousand-year-old",
+   "anchor": "a three-thousand-year-old mystery"
+  },
+  {
+   "value": "55 pounds",
+   "anchor": "no more than perhaps 55 pounds"
+  },
+  {
+   "value": "170 odd years",
+   "anchor": "in the 170 odd years"
+  },
+  {
+   "value": "three months old",
+   "anchor": "only about three months old at the time"
+  },
+  {
+   "value": "level fifteen trinket",
+   "anchor": "A level fifteen trinket"
+  },
+  {
+   "value": "Seven, two, three, one, five, eight, nine, six, nine",
+   "anchor": "Seven, two, three, one, five, eight, nine, six, nine,"
+  }
+ ]
+}

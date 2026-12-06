@@ -1,0 +1,155 @@
+{
+ "book": "a-bond-for-the-breaking-by-victoria-laurie",
+ "chapter": "ch10",
+ "text": "notes/books/mystery-thriller/a-bond-for-the-breaking-by-victoria-laurie/text/ch10_chapter_10.txt",
+ "facts": [
+  {
+   "fact": "Gib 一边开车离开 SPL 停车场前往 Phillipa 家，一边向 Dovey 追问 Bits 的治愈能力、Veda 为何针对她等问题。",
+   "anchor": "Gib said as we headed out of the SPL lot on the way to Phillipa’s house.",
+   "start": 33,
+   "end": 105
+  },
+  {
+   "fact": "Dovey 和 Gib 用万能钥匙进屋，把 Phillipa 的整栋房子搜了一遍，没发现任何可疑或异常之处，随后判定她不是在家里被杀。",
+   "anchor": "toured the rest of the house and found nothing suspicious or out of place",
+   "start": 6612,
+   "end": 6685
+  },
+  {
+   "fact": "Dovey 告诉 Gib：Hyacinth 的妹妹 Sequoia 偷了 Elric 最珍视的宝物之一 Bow of Anubis 后失踪，而 Hyacinth 现在仍在为 Elric 工作。",
+   "anchor": "she stole the Bow of Anubis, one of Elric’s most prized possessions",
+   "start": 8389,
+   "end": 8456
+  },
+  {
+   "fact": "Gib 指着空地后方的一片树丛，推断凶手是在那里把 Phillipa 拖进树林动手的。",
+   "anchor": "Gib pointed to a cluster of trees at the back of a vacant lot",
+   "start": 10001,
+   "end": 10062
+  },
+  {
+   "fact": "Dovey 在树林边捡起一个掌心大小的金色金字塔形 trinket，把自己的 essence 收回后把它交给了 Gib（一个照明用的 level two 物件）。",
+   "anchor": "I pulled my essence back from the pyramid and gave it to him",
+   "start": 11987,
+   "end": 12047
+  },
+  {
+   "fact": "Gib 用树枝从树叶堆里挑出一条珊瑚色羊绒披肩，Dovey 认出那是 Phillipa 的东西，并断定这里就是凶杀现场。",
+   "anchor": "There, dangling on the end, was a coral-colored cashmere pashmina",
+   "start": 13816,
+   "end": 13881
+  },
+  {
+   "fact": "Gib 想叫 CSI 技术组来，Dovey 拦住他，要求让 Phillipa 永远以无名女尸（Jane Doe）的身份存在、不得被辨认，Gib 最终用树枝把衣物挑回树叶堆。",
+   "anchor": "Phillipa needs to remain a Jane Doe, Gib. Forever.",
+   "start": 14477,
+   "end": 14527
+  },
+  {
+   "fact": "Gib 接到电话，只答了一句「Barlow」，说二十分钟后到，随后叫 Dovey 跟他走，告知「Black Dahlia 模仿犯又作案了」。",
+   "anchor": "The Black Dahlia copycat has struck again.",
+   "start": 16954,
+   "end": 16996
+  }
+ ],
+ "relations": [
+  {
+   "a": "Dovey",
+   "b": "Gib",
+   "relation": "搭档兼情人；Dovey 称 Gib 为 my lover，并担心 Elric 若怀疑他会泄密就会杀掉他。",
+   "anchor": "if he suspected my lover might reveal us"
+  },
+  {
+   "a": "Dovey",
+   "b": "Elric",
+   "relation": "Dovey 自被 binding 起就是 Elric 选中的宠臣（chosen favorite），但三年前发现真相后两人信任破裂。",
+   "anchor": "from the time that I was bound, I was his chosen favorite"
+  },
+  {
+   "a": "Hyacinth",
+   "b": "Sequoia",
+   "relation": "同卵双胞胎姐妹，彼此并不亲近，传言互相憎恶；Sequoia 偷宝物后失踪。",
+   "anchor": "Even though Hyacinth and Sequoia were identical twins, they weren’t close."
+  },
+  {
+   "a": "Hyacinth",
+   "b": "Elric",
+   "relation": "Hyacinth 被迫为 Elric 工作，被留在其掌控之下以便监视。",
+   "anchor": "he would’ve done to keep her under his thumb"
+  },
+  {
+   "a": "Jacquelyn",
+   "b": "Elric",
+   "relation": "Jacquelyn 主管 Elric 在全球搜寻 Phoenix 下落的项目。",
+   "anchor": "Jacquelyn heads up that program, in fact."
+  },
+  {
+   "a": "Veda",
+   "b": "Elric",
+   "relation": "Veda 是稀有的 merlin maker，Elric 想把她纳入自己的 court，故意吊着她的感情。",
+   "anchor": "She’s a merlin maker, Gib. Those are rare and coveted."
+  },
+  {
+   "a": "Phillipa",
+   "b": "Elric",
+   "relation": "Phillipa 是 Elric 的雇员，十多年前与其他雇员一样从他手里得到 trinket。",
+   "anchor": "trinkets that Elric gave to each of his employees over a decade ago"
+  },
+  {
+   "a": "Dex",
+   "b": "Gib",
+   "relation": "Dex 给过 Gib 一些小型 token；Dex 与 Dovey 曾判断 Gib 只能激活低阶 trinket。",
+   "anchor": "He didn’t yet have a trinket other than the small tokens Dex had given him."
+  }
+ ],
+ "numbers": [
+  {
+   "value": "three years",
+   "anchor": "What I hadn’t known for the past three years"
+  },
+  {
+   "value": "a year ago",
+   "anchor": "She went missing a year ago"
+  },
+  {
+   "value": "over a decade ago",
+   "anchor": "over a decade ago"
+  },
+  {
+   "value": "a mile",
+   "anchor": "We’re only a mile from HQ."
+  },
+  {
+   "value": "a little over twenty minutes",
+   "anchor": "it only took us a little over twenty minutes"
+  },
+  {
+   "value": "twenty paces",
+   "anchor": "About twenty paces from where we found the trinket"
+  },
+  {
+   "value": "a half mile",
+   "anchor": "About a half mile from SPL"
+  },
+  {
+   "value": "twenty",
+   "anchor": "I’ll be there in twenty,"
+  },
+  {
+   "value": "levels one through three, possibly four",
+   "anchor": "levels one through three, possibly four"
+  },
+  {
+   "value": "a level two",
+   "anchor": "The lantern was, at best, a level two."
+  },
+  {
+   "value": "a level eight trinket",
+   "anchor": "perhaps a level eight trinket"
+  },
+  {
+   "value": "The third one on the left",
+   "anchor": "The third one on the left"
+  }
+ ]
+}

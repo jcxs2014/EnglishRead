@@ -1,0 +1,149 @@
+{
+ "book": "a-bond-for-the-breaking-by-victoria-laurie",
+ "chapter": "ch03",
+ "text": "notes/books/mystery-thriller/a-bond-for-the-breaking-by-victoria-laurie/text/ch03_chapter_3.txt",
+ "facts": [
+  {
+   "fact": "Ursula paces the room and tells Dovey they have to get the ring back from Dex.",
+   "anchor": "We have to get the ring back from Dex",
+   "start": 186,
+   "end": 223
+  },
+  {
+   "fact": "Dovey decides they will go to Qin Shi for a powerful trinket, jingling her keys.",
+   "anchor": "We’ll go to Qin,” I said, holding up and jingling my keys.",
+   "start": 3791,
+   "end": 3849
+  },
+  {
+   "fact": "Dovey takes Ursula's hand, flips it over, and sees thin black ink-like lines under the skin at the ring's lower edge.",
+   "anchor": "several small lines of what looked like black ink just under her skin",
+   "start": 4514,
+   "end": 4583
+  },
+  {
+   "fact": "Ursula says the toxin likely comes from an ancient cycad plant called Assassin's Whisper and that only the Falcon can make the antidote.",
+   "anchor": "known commonly as Assassin’s Whisper",
+   "start": 7200,
+   "end": 7236
+  },
+  {
+   "fact": "Ursula refuses to let Dovey take the burden, saying whatever happens next is up to her.",
+   "anchor": "Whatever happens next is up to me.",
+   "start": 11219,
+   "end": 11253
+  },
+  {
+   "fact": "Sinclair Beauchamp knocks, enters, and hands Ursula a brown paper-covered package from his messenger bag.",
+   "anchor": "Sinclair placed the package delicately into her palms",
+   "start": 14708,
+   "end": 14761
+  },
+  {
+   "fact": "Ursula unwraps the package and opens a cardboard box, then an enchanted polished mahogany box lined with blue velvet, finding an envelope and a business card.",
+   "anchor": "The interior of the box was lined with blue velvet",
+   "start": 16595,
+   "end": 16645
+  },
+  {
+   "fact": "The card bears a golden falcon crest and the name Veda Akkineni.",
+   "anchor": "embossed with the golden crest of a falcon in midflight",
+   "start": 16841,
+   "end": 16896
+  }
+ ],
+ "relations": [
+  {
+   "a": "Dovey",
+   "b": "Ursula",
+   "relation": "best friends; Dovey calls her my friend and stands by her in the crisis",
+   "anchor": "the already stifling air of my best friend’s living room"
+  },
+  {
+   "a": "Dovey",
+   "b": "Elric",
+   "relation": "former romantic partners, currently on the outs",
+   "anchor": "since Elric and I were on the outs romantically"
+  },
+  {
+   "a": "Ursula",
+   "b": "Elric",
+   "relation": "she is his sometimes advisor and works for his company SPL Inc.",
+   "anchor": "She was his sometimes advisor"
+  },
+  {
+   "a": "Ursula",
+   "b": "Sinclair Beauchamp",
+   "relation": "she took him under her wing and helped him start his messenger service; both Arlo and Ursula use him exclusively",
+   "anchor": "Taking him under her wing, Ursula had helped him start a mystic messenger"
+  },
+  {
+   "a": "Ursula",
+   "b": "Dex",
+   "relation": "Dex wears the matching ring that must be recovered from him",
+   "anchor": "the ring on Dex’s finger"
+  },
+  {
+   "a": "Dovey",
+   "b": "Qin Shi",
+   "relation": "she habitually calls on him whenever she needs a trinket",
+   "anchor": "I was so used to calling on Qin Shi anytime I needed a trinket"
+  },
+  {
+   "a": "Ursula",
+   "b": "Falcon",
+   "relation": "the Falcon has poisoned her through the ring and holds the only antidote, so she owes him a favor",
+   "anchor": "The Falcon had poisoned her."
+  }
+ ],
+ "numbers": [
+  {
+   "value": "three and a half centuries",
+   "anchor": "She’d spent three and a half centuries as a spy"
+  },
+  {
+   "value": "five hundred years",
+   "anchor": "It’s been five hundred years since the Mystic Wars ended"
+  },
+  {
+   "value": "level eight or nine",
+   "anchor": "a healing trinket on a level eight or nine at the very least"
+  },
+  {
+   "value": "a six",
+   "anchor": "The strongest healing trinket I own is a six"
+  },
+  {
+   "value": "an eighth of a gram",
+   "anchor": "even an eighth of a gram costs a sizeable fortune"
+  },
+  {
+   "value": "a quarter of a centimeter",
+   "anchor": "each no longer than a quarter of a centimeter"
+  },
+  {
+   "value": "only ten",
+   "anchor": "Sinclair Beauchamp was only ten when he became a mystic"
+  },
+  {
+   "value": "some three hundred years ago",
+   "anchor": "Sinclair had been bound some three hundred years ago"
+  },
+  {
+   "value": "every fifty to sixty years",
+   "anchor": "every fifty to sixty years or so"
+  },
+  {
+   "value": "four out of the six courts",
+   "anchor": "forbidden in four out of the six courts"
+  },
+  {
+   "value": "at least a hundred, maybe even a thousand",
+   "anchor": "at least a hundred, maybe even a thousand level nine"
+  },
+  {
+   "value": "early 1900s",
+   "anchor": "a visit Elric and I paid the ruler in the early 1900s"
+  }
+ ]
+}

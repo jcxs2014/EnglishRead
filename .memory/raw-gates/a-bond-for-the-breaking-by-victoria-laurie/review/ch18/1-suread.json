@@ -1,0 +1,151 @@
+{
+ "book": "a-bond-for-the-breaking-by-victoria-laurie",
+ "chapter": "ch18",
+ "text": "notes/books/mystery-thriller/a-bond-for-the-breaking-by-victoria-laurie/text/ch18_chapter_18.txt",
+ "facts": [
+  {
+   "fact": "Dovey tells the assembled group that Fitch confessed to her, that he was behind the murders of the mystics, and that he is now trying to murder Veda through a loophole in his binding spell.",
+   "anchor": "I told the group everything Fitch had confessed to me",
+   "start": 237,
+   "end": 290
+  },
+  {
+   "fact": "The Flayer (Finn) reveals that the trinket holding Veda's memories is not in Elric's vault but currently belongs to Petra.",
+   "anchor": "Because that trinket currently belongs to Petra.",
+   "start": 3283,
+   "end": 3331
+  },
+  {
+   "fact": "Finn corrects Ursula: Adolpho was the Falcon's mentor, not his binder, and says someone else bound the merlin.",
+   "anchor": "No, Potion Master, his mentee was the Falcon.",
+   "start": 7051,
+   "end": 7096
+  },
+  {
+   "fact": "Finn states that Veda bound the Falcon, that the Falcon defected from the Pharo's court to be tutored by Adolpho, and that Veda sent Clepsydra to kill Adolpho at the Battle of the Rhine.",
+   "anchor": "she could get to Adolpho by sending Clepsydra to kill him",
+   "start": 7931,
+   "end": 7988
+  },
+  {
+   "fact": "Dovey proposes hosting a second merlin match between the Falcon and Fitch, having the merlins repurpose trinkets from Elric's vault instead of using blanks, and holding it at the country club co-owned by Petra and Elric.",
+   "anchor": "hosting a second merlin match between the Falcon and Fitch",
+   "start": 13853,
+   "end": 13911
+  },
+  {
+   "fact": "Dovey smuggles the healing animal Bits to Ursula under the pretense of a healing trinket; Bits repeatedly teleports back to Ursula and heals her until the toxin retreats, then collapses exhausted.",
+   "anchor": "The toxin had all but retreated back into the Falcon’s ring.",
+   "start": 18414,
+   "end": 18474
+  },
+  {
+   "fact": "At the parking garage, Dovey has been transformed into a replica of Petra, and Finn addresses her as Petra while promising the plan will work.",
+   "anchor": "It will, Petra. I promise.",
+   "start": 22371,
+   "end": 22397
+  },
+  {
+   "fact": "Dovey uses the loophole of ordering the Flayer, as Petra, to recount the whole plot as part of his vow to her.",
+   "anchor": "This was the loophole I’d thought of",
+   "start": 22887,
+   "end": 22923
+  }
+ ],
+ "relations": [
+  {
+   "a": "Ursula",
+   "b": "Dex",
+   "relation": "lovers; she reaches for his hand and calls him \"my love\"",
+   "anchor": "She reached out to hold Dex’s hand"
+  },
+  {
+   "a": "Ursula",
+   "b": "Adolpho",
+   "relation": "Adolpho was Ursula's lover",
+   "anchor": "Adolpho was my lover."
+  },
+  {
+   "a": "Finn (the Flayer)",
+   "b": "Petra",
+   "relation": "lieutenant bound by a vow to Petra, including never stealing from her coffers",
+   "anchor": "Part of my lieutenant’s vow to Petra"
+  },
+  {
+   "a": "Elric",
+   "b": "Petra",
+   "relation": "husband and wife, secretly working together while scheming for advantage",
+   "anchor": "husband and wife are working together behind the scenes"
+  },
+  {
+   "a": "Veda",
+   "b": "the Falcon",
+   "relation": "Veda was the Falcon's binder; he was her protégé and betrayed her",
+   "anchor": "she’ll remember not only that the Falcon was her protégé"
+  },
+  {
+   "a": "Gib",
+   "b": "Dex",
+   "relation": "Gib is Dex's mentee, not his spellbound protégé",
+   "anchor": "Technically, you’re not a protégé, Barlow"
+  },
+  {
+   "a": "Dovey",
+   "b": "Petra",
+   "relation": "enemies for 181 years; Dovey now impersonates her",
+   "anchor": "Petra had been my enemy for 181 years"
+  },
+  {
+   "a": "Ursula",
+   "b": "Gib",
+   "relation": "Ursula poses as Gib's date/\"lover boy\" to protect her cover",
+   "anchor": "Ursula tucked the lion’s head medallion she wore"
+  }
+ ],
+ "numbers": [
+  {
+   "value": "181 years",
+   "anchor": "for 181 years"
+  },
+  {
+   "value": "ten days",
+   "anchor": "until her return in ten days’ time"
+  },
+  {
+   "value": "two days",
+   "anchor": "the party in two days’ time"
+  },
+  {
+   "value": "all five of us",
+   "anchor": "all five of us"
+  },
+  {
+   "value": "6-foot-6-inch",
+   "anchor": "all his 6-foot-6-inch frame"
+  },
+  {
+   "value": "seventeenth floor",
+   "anchor": "stopped on the seventeenth floor"
+  },
+  {
+   "value": "ten minutes",
+   "anchor": "I’d given them ten minutes together"
+  },
+  {
+   "value": "one hour",
+   "anchor": "After an hour, Ursula once again lifted her left hand"
+  },
+  {
+   "value": "two gold spheres",
+   "anchor": "I lifted out two gold spheres"
+  },
+  {
+   "value": "two pairs of binoculars",
+   "anchor": "a set of the two pairs of binoculars"
+  },
+  {
+   "value": "five courts",
+   "anchor": "against the other five courts"
+  }
+ ]
+}

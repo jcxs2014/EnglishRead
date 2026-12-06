@@ -1,0 +1,467 @@
+{
+  "chapter": 19,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/mystery-thriller/a-bond-for-the-breaking-by-victoria-laurie/ch19 chapter 19.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/mystery-thriller/a-bond-for-the-breaking-by-victoria-laurie/text/ch19_chapter_19.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "Ursula then produced the check from Gert’s bar and offered it to Jacquelyn along with the evidence bags from Phillipa’s,",
+          "ok": true,
+          "pos": 1889
+        }
+      ],
+      "words": 53
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "Again, my heart began to hammer in my chest. There was so much at stake tonight and so many things that could go wrong. ",
+          "ok": true,
+          "pos": 5107
+        }
+      ],
+      "words": 44
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "She has prepared the potion you requested, but she’s not about to get her hands dirty. If you want the deed done, you’ll",
+          "ok": true,
+          "pos": 6692
+        }
+      ],
+      "words": 43
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "She understands something is preventing you from murdering the mystic yourself, so she is going to offer you a loophole ",
+          "ok": true,
+          "pos": 7051
+        }
+      ],
+      "words": 45
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "“Hello, husband!” I called loudly after we’d advanced several meters closer to the entrance. “Throwing a soiree without ",
+          "ok": true,
+          "pos": 12057
+        }
+      ],
+      "words": 21
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "I nearly sagged with relief. He believed I was Petra! But I had to be careful here. I had to stay in character",
+          "ok": true,
+          "pos": 12455
+        }
+      ],
+      "words": 23
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "“Really, husband?” I growled, lifting my hand to push against an invisible barrier. “You would bar your wife from our sh",
+          "ok": true,
+          "pos": 13353
+        }
+      ],
+      "words": 22
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "I motioned to Finn, and he held out his palm while speaking softly a simple comeback spell. “Ancient mask of hidden secr",
+          "ok": true,
+          "pos": 16851
+        }
+      ],
+      "words": 50
+    },
+    {
+      "block": "原句9",
+      "no": 9,
+      "segments": [
+        {
+          "text": "“Mystic,” I called to her. “My husband has misled you. The key to your memories has always been locked away in my trinke",
+          "ok": true,
+          "pos": 18191
+        }
+      ],
+      "words": 51
+    },
+    {
+      "block": "原句10",
+      "no": 10,
+      "segments": [
+        {
+          "text": "“I pledge fealty to you and only you, my queen,” she said. Warmth swept through me as the promise of her fealty bound he",
+          "ok": true,
+          "pos": 19283
+        }
+      ],
+      "words": 31
+    },
+    {
+      "block": "原句11",
+      "no": 11,
+      "segments": [
+        {
+          "text": "“If you hadn’t lied, I would’ve been yours, Elric Ostergaard! I would’ve gotten rid of that",
+          "ok": true,
+          "pos": 21617
+        },
+        {
+          "text": "that bitch!” She paused to point at me, then pointed at Jacquelyn and said, “And I could’ve replaced your lieutenant wit",
+          "ok": true,
+          "pos": 21707
+        }
+      ],
+      "words": 42
+    },
+    {
+      "block": "原句12",
+      "no": 12,
+      "segments": [
+        {
+          "text": "I turned away, once again, trying to drown out the sound of more of his bones breaking. I’d experienced the Crushing Cur",
+          "ok": true,
+          "pos": 24924
+        }
+      ],
+      "words": 32
+    },
+    {
+      "block": "原句13",
+      "no": 13,
+      "segments": [
+        {
+          "text": "But now Veda wasn’t within the bounds of those wards. None of us were. And I believe we all realized at the same time th",
+          "ok": true,
+          "pos": 26612
+        }
+      ],
+      "words": 47
+    },
+    {
+      "block": "原句14",
+      "no": 14,
+      "segments": [
+        {
+          "text": "Fitch dropped to the ground as Elric crossed his arms. A whoosh of energy rippled and the flaps of the tent closed, seal",
+          "ok": true,
+          "pos": 27762
+        },
+        {
+          "text": "out. Leaving us to face death as it came",
+          "ok": true,
+          "pos": 27929
+        }
+      ],
+      "words": 39
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 41,
+        "关键词": 0,
+        "为什么这样写": 28,
+        "读者视角提示": 28
+      },
+      "cjk_ratio": {
+        "中文理解": 0.55,
+        "关键词": 0.0,
+        "为什么这样写": 0.76,
+        "读者视角提示": 0.8
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 39,
+        "关键词": 0,
+        "为什么这样写": 30,
+        "读者视角提示": 27
+      },
+      "cjk_ratio": {
+        "中文理解": 0.74,
+        "关键词": 0.0,
+        "为什么这样写": 0.86,
+        "读者视角提示": 0.9
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 33,
+        "关键词": 0,
+        "为什么这样写": 23,
+        "读者视角提示": 18
+      },
+      "cjk_ratio": {
+        "中文理解": 0.66,
+        "关键词": 0.0,
+        "为什么这样写": 0.43,
+        "读者视角提示": 0.55
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 35,
+        "关键词": 0,
+        "为什么这样写": 30,
+        "读者视角提示": 20
+      },
+      "cjk_ratio": {
+        "中文理解": 0.5,
+        "关键词": 0.0,
+        "为什么这样写": 0.5,
+        "读者视角提示": 0.5
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 26,
+        "关键词": 0,
+        "为什么这样写": 22,
+        "读者视角提示": 24
+      },
+      "cjk_ratio": {
+        "中文理解": 0.62,
+        "关键词": 0.0,
+        "为什么这样写": 0.59,
+        "读者视角提示": 0.75
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 22,
+        "关键词": 0,
+        "为什么这样写": 27,
+        "读者视角提示": 13
+      },
+      "cjk_ratio": {
+        "中文理解": 0.52,
+        "关键词": 0.0,
+        "为什么这样写": 0.87,
+        "读者视角提示": 0.43
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 34,
+        "关键词": 0,
+        "为什么这样写": 31,
+        "读者视角提示": 21
+      },
+      "cjk_ratio": {
+        "中文理解": 0.71,
+        "关键词": 0.0,
+        "为什么这样写": 0.54,
+        "读者视角提示": 0.72
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 49,
+        "关键词": 0,
+        "为什么这样写": 26,
+        "读者视角提示": 28
+      },
+      "cjk_ratio": {
+        "中文理解": 0.68,
+        "关键词": 0.0,
+        "为什么这样写": 0.67,
+        "读者视角提示": 0.9
+      }
+    },
+    {
+      "block": "原句9",
+      "cjk": {
+        "中文理解": 38,
+        "关键词": 0,
+        "为什么这样写": 25,
+        "读者视角提示": 21
+      },
+      "cjk_ratio": {
+        "中文理解": 0.73,
+        "关键词": 0.0,
+        "为什么这样写": 0.71,
+        "读者视角提示": 0.78
+      }
+    },
+    {
+      "block": "原句10",
+      "cjk": {
+        "中文理解": 31,
+        "关键词": 0,
+        "为什么这样写": 32,
+        "读者视角提示": 21
+      },
+      "cjk_ratio": {
+        "中文理解": 0.65,
+        "关键词": 0.0,
+        "为什么这样写": 0.76,
+        "读者视角提示": 0.64
+      }
+    },
+    {
+      "block": "原句11",
+      "cjk": {
+        "中文理解": 47,
+        "关键词": 0,
+        "为什么这样写": 30,
+        "读者视角提示": 20
+      },
+      "cjk_ratio": {
+        "中文理解": 0.53,
+        "关键词": 0.0,
+        "为什么这样写": 0.81,
+        "读者视角提示": 0.45
+      }
+    },
+    {
+      "block": "原句12",
+      "cjk": {
+        "中文理解": 33,
+        "关键词": 0,
+        "为什么这样写": 22,
+        "读者视角提示": 23
+      },
+      "cjk_ratio": {
+        "中文理解": 0.6,
+        "关键词": 0.0,
+        "为什么这样写": 0.85,
+        "读者视角提示": 0.64
+      }
+    },
+    {
+      "block": "原句13",
+      "cjk": {
+        "中文理解": 43,
+        "关键词": 0,
+        "为什么这样写": 22,
+        "读者视角提示": 25
+      },
+      "cjk_ratio": {
+        "中文理解": 0.69,
+        "关键词": 0.0,
+        "为什么这样写": 0.56,
+        "读者视角提示": 0.76
+      }
+    },
+    {
+      "block": "原句14",
+      "cjk": {
+        "中文理解": 44,
+        "关键词": 0,
+        "为什么这样写": 27,
+        "读者视角提示": 22
+      },
+      "cjk_ratio": {
+        "中文理解": 0.72,
+        "关键词": 0.0,
+        "为什么这样写": 0.5,
+        "读者视角提示": 0.52
+      }
+    }
+  ],
+  "form": {
+    "h1": "19. Chapter 19",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 14,
+    "block_median": 13,
+    "block_range": [
+      9,
+      15
+    ],
+    "profile": "mystery-thriller",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 14,
+    "quote_long": 0,
+    "segments": 16,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 5153,
+    "block_target": [
+      9,
+      15
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 20 章中位 13、最高 15（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

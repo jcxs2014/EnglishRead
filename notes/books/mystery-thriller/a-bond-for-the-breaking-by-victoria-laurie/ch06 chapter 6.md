@@ -6,7 +6,7 @@ modified: "2026-12-06"
 # 06. Chapter 6
 
 ## 本章导航
-- **一句话概括**：金色盾牌在最后一刻救下 Dovey，Elric 却把功劳算在她头上；Qin 在法器库里立誓保密并赠她治疗法器，Gib 则坦白自己隔三十英尺唤醒了金蛋。
+- **一句话概括**：金色盾牌在最后一刻救下 Dovey，Elric 当众判自己的宫廷获胜，却以为是 Dovey 激活了盾牌；Qin 在法器库里立誓保密并赠她治疗法器，Gib 则坦白自己隔三十英尺唤醒了金蛋。
 - **情感弧线位置**：死里逃生后的亲密与争执。Dovey 对 Gib 的感激与恐惧并置，最后在对 Elric 权力的解释中承认自己无力脱身。
 - **线索结构**：金蛋盾牌 → Gib 的远距离施法 → Qin 的保密誓言与治疗法器 → Gib 对 Elric 的“棋子”判断 → Dovey 的束缚咒处境。
 - **人物弧线**：Gib 从“需要保护的新手”露出罕见天赋；Qin 从守库人变成可靠盟友；Dovey 从被救者转为必须解释权力结构的人。
@@ -26,7 +26,7 @@ modified: "2026-12-06"
 **读者视角提示**：Falcon 也差点被杀，说明第三局的蛇并不完全受他控制；这场“比赛”比表面更危险。
 
 > **原句 3:** "To my surprise, he reached for my hand, placed the golden egg into the center of my palm, and leaned in to whisper, “You had every right to defend yourself. Well done, my dove.”"
-**中文理解**：Elric 出乎意料地牵起她的手，把金蛋放进她掌心，低声说：你完全有权自卫，干得好，我的鸽子。
+**中文理解**：Elric 已当众宣布 Fitch 的法器被彻底摧毁、比赛归他的宫廷；随后他却牵起 Dovey 的手，把金蛋放进她掌心，低声说：你完全有权自卫，干得好，我的鸽子。
 **关键词**：golden egg / palm / defend yourself / my dove
 **为什么这样写**：三个连续动作——牵手、放蛋、低语——把公开奖赏变成私密认可；“my dove”既是爱称，也是占有标记。
 **读者视角提示**：Elric 的赞美建立在错误判断上；Dovey 没有纠正，这个沉默会让后文的“棋子”指控更有力。
@@ -76,14 +76,14 @@ modified: "2026-12-06"
 > **原句 11:** "“There would be nothing I could do,” I said even more softly. “He’d kill you where you stood, Gib. And I’d have to watch him do it.”"
 **中文理解**：Dovey 更轻声地说：她什么都做不了；Elric 会当场杀了他，而她只能看着。
 **关键词**：nothing I could do / kill you / watch
-**为什么这样写**：三个短句逐层收紧，最后落在“watch”这个无能为力的动作上；比直接说“很危险”更让人发冷。
+**为什么这样写**：三个短句逐层收紧，最后落在“watch”这个无能为力的动作上；比直接说“很危险”更让人发冷。紧接着 Gib 的 promise 在握手中变成束缚誓约——她想保护他，却让他也被魔法锁住。
 **读者视角提示**：这不是夸张，而是她对 Elric 行为模式的判断；后文她对 Gib 的解释都在为这句话作注。
 
 > **原句 12:** "“I’m asking because he was clearly using you like a pawn on the chessboard tonight. He wanted to rattle a few cages, and he managed to rattle at least one.”"
 **中文理解**：Gib 说，他问这些是因为 Elric 今晚明显把 Dovey 当棋盘上的棋子，想惊动几个人，而且至少成功惊动了一个。
 **关键词**：pawn / chessboard / rattle a few cages / at least one
 **为什么这样写**：用棋局比喻把晚宴的权力操作说透；“at least one”带点自嘲，承认自己就是被惊动的那一个。
-**读者视角提示**：Gib 看穿了 Elric 的战术，却没看透自己处境的深度；这份清醒与天真并存。
+**读者视角提示**：Gib 看穿了 Elric 的战术——至少有一个笼子被惊动，多半就是 Dovey；但他还没看透自己处境的深度，这份清醒与天真并存。
 
 > **原句 13:** "He was quiet for a moment before he said, “You realize he abused you all those years you were together, right Dovey? That it was a toxic relationship.”"
 **中文理解**：Gib 沉默片刻后问：你明白那些年他一直虐待你吗？那是一段有毒的关系。
@@ -148,4 +148,4 @@ modified: "2026-12-06"
 | toxin | 毒素 | “A toxin.” |
 
 ## 一句话总结
-Gib 在暗处隔三十英尺救下 Dovey，Qin 用保密誓言和一件治疗法器加入同盟；车里 Dovey 却不得不承认，自己仍被 Elric 的权力与束缚咒牢牢困住。
+Gib 在暗处隔三十英尺救下 Dovey，Elric 当众判自己的宫廷获胜、私下却以为是 Dovey 激活了盾牌；Qin 用保密誓言和一件治疗法器加入同盟，而车里 Dovey 不得不承认，自己仍被 Elric 的权力与束缚咒牢牢困住。

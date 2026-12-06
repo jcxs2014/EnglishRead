@@ -68,10 +68,10 @@ modified: "2026-12-06"
 **读者视角提示**：派对是诱饵，也是战场；每一个来宾都可能是目标。
 
 > **原句 10:** "I sat down with Bits on a chair opposite her and no sooner had I sat down than Bits teleported himself back into Ursula’s lap. She laughed at his antics, and I got up to retrieve him again, but he did the same thing again. And again."
-**中文理解**：Dovey 抱着 Bits 坐到对面，刚坐下 Bits 就瞬移回 Ursula 腿上；她笑着去抱回来，他又重复，一次，又一次。
+**中文理解**：Dovey 抱着 Bits 坐到对面，刚坐下 Bits 就瞬移回 Ursula 腿上；她笑着去抱回来，他又重复，一次，又一次。几个小时后，Ursula 手上的毒素几乎全退回戒指，Bits 却力竭瘫倒。
 **关键词**：teleported / lap / again / And again
-**为什么这样写**：重复动作制造喜剧，也暗示 Bits 的坚持；最后“And again.”单独成句，读者才意识到他在治病。
-**读者视角提示**：Bits 的可爱与牺牲是同一件事；越觉得好笑，后面他倒下时越心疼。
+**为什么这样写**：重复动作制造喜剧，也暗示 Bits 的坚持；最后“And again.”单独成句，读者才意识到他在治病——而代价是他自己倒下。
+**读者视角提示**：Bits 的可爱与牺牲是同一件事；越觉得好笑，看到结尾他瘫在 Dovey 手里时越心疼。
 
 > **原句 11:** "I shuddered. I realized he’d said her name on purpose, but I didn’t like it. Petra had been my enemy for 181 years, and now I was a close enough replica of her to fool even her husband."
 **中文理解**：Dovey 打了个寒战；她知道 Finn 故意叫她“Petra”，但她不喜欢。Petra 做了她一百八十一年的敌人，如今她却像到能骗过 Petra 的丈夫。

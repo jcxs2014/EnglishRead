@@ -7,7 +7,7 @@ modified: "2026-12-06"
 
 ## 本章导航
 - **一句话概括**：Gib 从纸张折痕判断真名纸条是死后塞入的；Dovey 的刺猬 Bits 再次显露治愈力，Gib 也想起自己死而复生的经过；Jacquelyn 接下案子并警告 Veda 已盯上 Dovey。
-- **情感弧线位置**：秘密被迫共享。Dovey 最想藏住的 Bits 能力被 Gib 撞见，她只能用束缚承诺封口，同时面对“要不要用 Bits 救 Ursula”的抉择。
+- **情感弧线位置**：秘密被迫共享。Dovey 最想藏住的 Bits 能力被 Gib 撞见；Gib 主动立誓封口，誓言当场变成他无法违背的束缚，而 Dovey 仍要面对“要不要用 Bits 救 Ursula”的抉择。
 - **线索结构**：纸条的死后放置 → Phillipa 的化名与住处 → 复活法器的稀缺 → Bits 的治愈力与代价 → Phoenix 的传说 → Veda 的敌意。
 - **人物弧线**：Gib 从调查者变成知情者与共守秘密的人；Dovey 从独自承担转为被迫结盟；Jacquelyn 展示宫廷的冷静算计，也露出对 Dovey 的保护。
 - **叙事手法**：车内推理 → 厨房意外 → 会议室说明；三个空间把案件、私人秘密与宫廷政治串在一起，结尾用一句警告收束。
@@ -26,7 +26,7 @@ modified: "2026-12-06"
 **读者视角提示**：这条推理直接推翻“死者自己留字”的可能，也让“凶手知道真名”更成立。
 
 > **原句 3:** "“Elric can always get a new girlfriend, Gib. Replacing Phillipa is going to be a chore, and it will cost him time and other resources. He’ll be furious."
-**中文理解**：Dovey 说，Elric 随时可以换一个新女友；但 replacement Phillipa 是件麻烦事，要花时间和资源，所以他会非常愤怒。
+**中文理解**：Dovey 说，Elric 随时可以换一个新女友；但替换 Phillipa 是件麻烦事，要花时间和资源，所以他会非常愤怒。
 **关键词**：new girlfriend / replacing / chore / furious
 **为什么这样写**：用“girlfriend”与“replacing”并列，把感情与人事成本放在同一张表上；这是 Dovey 对 Elric 价值观的冷静翻译。
 **读者视角提示**：她不是在自怜，而是在解释 Elric 的行动逻辑；这份清醒也让她更能预测他的下一步。
@@ -38,7 +38,7 @@ modified: "2026-12-06"
 **读者视角提示**：Dovey 不在名单里，她对此并不惊讶；这比任何控诉都更能说明她的位置。
 
 > **原句 5:** "But Bits’s power to heal came at a cost. Each time my sweet picklepuss had brought back to life someone I loved, he’d fallen into a deep sleep and was sluggish and exhausted for almost two weeks afterward, which told me his power could be used up quickly, and too much strain might cost Bitty his life."
-**中文理解**：Bits 的治愈力有代价：每次救活她爱的人，他都会陷入深睡，虚弱疲惫近两周；这说明能力消耗得很快，过度使用可能让他送命。
+**中文理解**：Dovey 切伤拇指，Bits 几秒内就把伤口治好、连疤都没留；但这份治愈力有代价：每次救活她爱的人，他都会陷入深睡，虚弱疲惫近两周；这说明能力消耗得很快，过度使用可能让他送命。
 **关键词**：at a cost / deep sleep / used up / cost Bitty his life
 **为什么这样写**：先给“cost”，再用具体时间与状态量化；最后把“可能送命”放在句末，读者才知道这不是免费的外挂。
 **读者视角提示**：Bits 越可爱，代价越残酷；后文“要不要救 Ursula”因此不是简单的是非题。
@@ -59,7 +59,7 @@ modified: "2026-12-06"
 **中文理解**：Dovey 说，法师世界里到处都是会为了一只拥有 Bits 能力的附魔生物而杀人的家伙；名单上包括 Elric，而他必须杀了她，因为她绝不会自愿交出 Bits。
 **关键词**：littered / kill to possess / includes Elric / willingly
 **为什么这样写**：用“littered”把危险写成环境，而不是例外；“he’d have to kill me”则是她第一次把底线说得这么直。
-**读者视角提示**：这不是夸张的护宠宣言；她很清楚 Bits 的能力足以改变权力平衡。
+**读者视角提示**：这不是夸张的护宠宣言；她很清楚 Bits 的能力足以改变权力平衡。她的话刚落，Gib 就握住她的手承诺绝不泄露；这份主动的誓言当场变成他无法违背的束缚。
 
 > **原句 9:** "If it comes to that, then I’ll have a decision to make. I worry that the toxin may be too much for Bitty to overcome, and if he tried to heal her, he could die in the process. I can’t bear the thought of losing either of them, Gib, but the thought of losing both is even worse."
 **中文理解**：Dovey 说，如果走到那一步，她必须做选择；她怕毒素太强，Bits 若去救 Ursula 可能死在过程中；她无法承受失去任何一个，但更怕两个都失去。
@@ -77,7 +77,7 @@ modified: "2026-12-06"
 **中文理解**：Gib 从勒痕位置判断，凶手从背后拉绳；他推测 Phillipa 被从后方扑倒、勒住，无法尖叫或念咒，然后被刺中心脏。
 **关键词**：killer / pulling / from behind / stabbed
 **为什么这样写**：从伤口位置反推动作方向，每一步都有物理依据；这让“她没看见凶手”成为合理结论，而不是猜测。
-**读者视角提示**：这段推理直接决定了 Elric 不会浪费复活法器；案件与宫廷算计在此合流。
+**读者视角提示**：Gib 带来的四个文件夹显示，这已是第四名同样手法的受害者——模仿犯在加速。这段推理也直接决定了 Elric 不会浪费复活法器；案件与宫廷算计在此合流。
 
 > **原句 12:** "Falcon the Wise has been known to enchant other creatures with that particular trait. One of my dragons, Brutellah, for instance, gifted to me as a hatchling by the merlin some four hundred years ago, can teleport himself when he’s in the mood. But the Falcon can’t enchant a creature to heal."
 **中文理解**：Jacquelyn 说，Falcon 确实能给生物附上传送能力，比如她的龙 Brutellah 就会瞬移；但 Falcon 无法给生物附上治愈力。
@@ -141,4 +141,4 @@ modified: "2026-12-06"
 | autopsy | 尸检，验尸 | Jacquelyn frowned. “She’s been through an autopsy?” |
 
 ## 一句话总结
-Bits 的治愈力被 Gib 亲眼撞破，Dovey 用束缚承诺封住秘密；Jacquelyn 接下 Phillipa 的案子，却告诉她真正的下一个目标是 Veda。
+Bits 的治愈力被 Gib 亲眼撞破，Gib 主动立誓封住秘密、誓言当场变成束缚；Jacquelyn 接下 Phillipa 的案子，却告诉她真正的下一个目标是 Veda。

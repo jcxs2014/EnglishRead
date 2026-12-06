@@ -1,0 +1,195 @@
+{
+ "book": "a-bond-for-the-breaking-by-victoria-laurie",
+ "chapter": "ch16",
+ "text": "notes/books/mystery-thriller/a-bond-for-the-breaking-by-victoria-laurie/text/ch16_chapter_16.txt",
+ "facts": [
+  {
+   "fact": "Gib 在电话里告诉 Dovey，凶案现场的两名死者是 Henry 和 Ida Braithwaite。",
+   "anchor": "“Henry and Ida Braithwaite.”",
+   "start": 801,
+   "end": 829
+  },
+  {
+   "fact": "Gib 说草坪上还有第三具尸体，是被人用柴堆里的木头打死（bludgeoned）的，指纹指向波士顿郊区连环命案的另一名无名嫌犯，身上无身份证明，只有一张酒店房卡可回溯。",
+   "anchor": "Seems he was bludgeoned to death with a log from the woodpile.",
+   "start": 1176,
+   "end": 1238
+  },
+  {
+   "fact": "Dovey 挂断 Gib 的电话后立刻打给 Jacquelyn，把 Ida 和 Henry 被杀一事告诉她。",
+   "anchor": "hung up with Gib and immediately called Jacquelyn",
+   "start": 4696,
+   "end": 4745
+  },
+  {
+   "fact": "Jacquelyn 答应去找 Jeneve 安排点名（roll call），并同意 Dovey 去和 Fitch 谈话，但要求她别把凶案告诉 Fitch。",
+   "anchor": "I’ll get with Jeneve about that roll call.",
+   "start": 5043,
+   "end": 5085
+  },
+  {
+   "fact": "Jacquelyn 同意 Dovey 接触 Fitch，条件是不要向他透露这些谋杀案，以免 Veda 得知后逃回 Radcliff 的宫廷。",
+   "anchor": "but don’t tell him about these murders",
+   "start": 6024,
+   "end": 6062
+  },
+  {
+   "fact": "Ursula 答应在一小时内为 Dovey 配好那批吐真剂（truth-telling potion）。",
+   "anchor": "Give me an hour and I’ll have the potion ready for you.",
+   "start": 11249,
+   "end": 11304
+  },
+  {
+   "fact": "Dovey 回到 Ursula 家取走药剂，并说服 Ursula 把狮头徽章（lion’s head medallion）借给她。",
+   "anchor": "allowing me to borrow the lion’s head medallion",
+   "start": 16041,
+   "end": 16088
+  },
+  {
+   "fact": "Dovey 去 Dex 的住处，告诉他自己要向他讨一件 trinket，让他从自己的收藏里挑一件 Gert 会难以拒绝的东西。",
+   "anchor": "I’m going to ask you for a trinket",
+   "start": 14599,
+   "end": 14633
+  },
+  {
+   "fact": "Dovey 在 Gert 的酒吧用徽章变身成 Jacquelyn 的样子，Gert 认出后立刻命令她变回去。",
+   "anchor": "“Yes, Jacquelyn,” she replied",
+   "start": 17990,
+   "end": 18019
+  },
+  {
+   "fact": "Dovey 拿出一枚金色顶针（golden thimble，来自 Dex 的收藏）作为交换，换 Gert 一小时的帮忙、允许她扮成 Jacquelyn 坐在酒吧里，并给受邀客人上一杯特调。",
+   "anchor": "I unwrapped the bundle, exposing a golden thimble.",
+   "start": 21373,
+   "end": 21423
+  },
+  {
+   "fact": "Dovey 给 Gert 演示顶针的法力：轻点一张百元钞就复制出一张孪生钞票，再点一次又出一张。",
+   "anchor": "It immediately created a twin.",
+   "start": 22150,
+   "end": 22180
+  },
+  {
+   "fact": "Gert 抢过顶针答应合作，Dovey 赢下这场讨价还价。",
+   "anchor": "“You’re a scoundrel, Dovey Van Dalen.”",
+   "start": 23542,
+   "end": 23580
+  }
+ ],
+ "relations": [
+  {
+   "a": "Dovey",
+   "b": "Gib",
+   "relation": "调查搭档：Gib 在凶案现场办案，第一时间打电话向 Dovey 通报死者身份与线索，两人分工追查。",
+   "anchor": "Gib called as I was leaving Gert’s."
+  },
+  {
+   "a": "Dovey",
+   "b": "Jacquelyn",
+   "relation": "Jacquelyn 是 Elric 安保团队的负责人（Elric’s security team 的头），Dovey 向她汇报并听她调度。",
+   "anchor": "I didn’t envy Jacquelyn’s job as head of Elric’s security team."
+  },
+  {
+   "a": "Ida Braithwaite",
+   "b": "Jacquelyn、Elric、Qin",
+   "relation": "Ida 曾在 SPL 做客房服务，是 HQ 里 Jacquelyn、Elric、Qin 套房的侍者之一。",
+   "anchor": "She was one of the attendants to Jacquelyn, Elric, and Qin’s suites at HQ."
+  },
+  {
+   "a": "Henry Braithwaite",
+   "b": "Elric",
+   "relation": "Henry 是 Elric 车队里的一名司机。",
+   "anchor": "Henry was one of the drivers in Elric’s car fleet."
+  },
+  {
+   "a": "Wayne Braithwaite",
+   "b": "Henry 与 Ida Braithwaite",
+   "relation": "Wayne 是这对夫妇的孙子，由他们养大；他在他们晚年为他们做了 binding，并把他们安排进 SPL 工作，如今效力于 Petra 那一方的宫廷。",
+   "anchor": "Ida and Henry were bound quite late in life by their grandson."
+  },
+  {
+   "a": "Ursula",
+   "b": "Dovey",
+   "relation": "盟友与药剂供应者：Ursula 曾为 Lavender 配吐真剂，这次再为 Dovey 配一批，并把狮头徽章借给她。",
+   "anchor": "Do you remember the truth-telling potion you prepared for Lavender?"
+  },
+  {
+   "a": "Ursula",
+   "b": "the Falcon（Adolpho）",
+   "relation": "狮头徽章是 the Falcon 为 Ursula 打造的 trinket，由 Adolpho 在他被刺杀前夜交给她。",
+   "anchor": "The medallion was a trinket crafted for her by the Falcon."
+  },
+  {
+   "a": "Gert",
+   "b": "Jacquelyn",
+   "relation": "Gert 终身禁止 Jacquelyn 进自己的酒吧，起因是开业当天 Jacquelyn 的一条龙闹事毁了店内、酒吧被迫停业整修。",
+   "anchor": "She’s banned. For life."
+  },
+  {
+   "a": "Finn the Flayer",
+   "b": "Petra",
+   "relation": "Finn 是 Petra 的 lieutenant（副手）。",
+   "anchor": "He’s Petra’s lieutenant, Dovey."
+  },
+  {
+   "a": "Dex",
+   "b": "Dovey",
+   "relation": "朋友兼行动伙伴：Dovey 上门探望并向他讨 trinket，当晚还需要他出手帮忙。",
+   "anchor": "Dex answered his door after a few minutes of my incessant knocking."
+  }
+ ],
+ "numbers": [
+  {
+   "value": "for the last three years",
+   "anchor": "for the last three years"
+  },
+  {
+   "value": "over a thousand",
+   "anchor": "over a thousand mystics work at HQ"
+  },
+  {
+   "value": "quintuple that number",
+   "anchor": "there’re quintuple that number living within D.C., Virginia, and Maryland."
+  },
+  {
+   "value": "another five thousand",
+   "anchor": "another five thousand living near D.C."
+  },
+  {
+   "value": "well over six hundred years old",
+   "anchor": "the Falcon is well over six hundred years old"
+  },
+  {
+   "value": "three months",
+   "anchor": "The bar had had to close for three months for repairs"
+  },
+  {
+   "value": "a hundred taps",
+   "anchor": "limited to a hundred taps before the magic runs out"
+  },
+  {
+   "value": "eight times",
+   "anchor": "the trinket had been used only eight times before"
+  },
+  {
+   "value": "ten taps total",
+   "anchor": "with these two new bills makes ten taps total"
+  },
+  {
+   "value": "ninety",
+   "anchor": "you’ll still have ninety at your disposal, Gert."
+  },
+  {
+   "value": "forty-five-thousand-dollar",
+   "anchor": "you’ll have a forty-five-thousand-dollar payday"
+  },
+  {
+   "value": "since forty-two",
+   "anchor": "Had it since forty-two."
+  },
+  {
+   "value": "1945",
+   "anchor": "had stopped being minted in 1945"
+  }
+ ]
+}

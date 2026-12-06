@@ -44,19 +44,19 @@ modified: "2026-12-06"
 **读者视角提示**：纽扣盖是上一章的成果，这里却被搁置；物件的位置在替叙述者记时间。
 
 > **原句 6:** "Elric and I had seen it in Vienna during a wonderful time in our relationship, but this morning, hearing the notes of such a happy, boisterous tune only filled me with melancholy. I hated that my feelings for Elric were still ricocheting around my head like the ball in a pinball machine, never settling on one conclusion."
-**中文理解**：咖啡机的音乐让她想起与 Elric 在维也纳的快乐时光，可同样的曲调如今只让她难过；她恨自己的感情像弹球一样在脑子里乱撞，始终落不到一个结论上。
+**中文理解**：法压壶响起的《蝙蝠》旋律让她想起与 Elric 在维也纳的快乐时光，可同样的曲调如今只让她难过；她恨自己的感情像弹球一样在脑子里乱撞，始终落不到一个结论上。
 **关键词**：Vienna / boisterous / melancholy / ricocheting
 **为什么这样写**：用“happy, boisterous”与“melancholy”正面相撞，写出同一物件承载两种时间；弹球机的比喻把“理不清”变成可见的运动。
 **读者视角提示**：她并没有否定旧情，只是无法整理它；这种悬而未决会在她面对 Elric 时反复出现。
 
 > **原句 7:** "“I can’t get it off,” she said in a hushed voice, as if the walls had ears. For emphasis she began tugging on the ring, and by the redness of the skin around the bauble, I could tell she’d been doing that for quite some time."
-**中文理解**：Ursula 压低声音说戒指取不下来，仿佛墙壁都在偷听；她用力拉扯，指节周围的红肿说明她已经试了很久。
+**中文理解**：Ursula 压低声音说戒指取不下来，仿佛墙壁都在偷听；她用力拉扯，戒指周围皮肤的红肿说明她已经试了很久。
 **关键词**：hushed / walls had ears / tugging / redness
 **为什么这样写**：先写声音，再写动作，最后用皮肤的红肿补时间；不直接说“她很害怕”，而是让读者从她的音量与手指看出来。
 **读者视角提示**：“as if the walls had ears”把她的家变成不安全的地方；危险已经进入私人空间。
 
 > **原句 8:** "In other words, Ursula knew how to permanently kill off every single head of court, along with any other mystic alive at the time of the Mystic Wars. By any standard, Ursula was the most dangerous mystic alive today, and if anyone ever found out, she’d be executed within the hour. Even Elric wouldn’t spare her."
-**中文理解**：换句话说，Ursula 掌握着能永久杀死当年所有宫廷首领、以及神秘战争时期所有法师的配方；按任何标准，她都是当今最危险的法师，一旦秘密泄露，一小时内就会被处决，连 Elric 也保不住她。
+**中文理解**：换句话说，Ursula 掌握着能永久杀死当年所有宫廷首领、以及神秘战争时期所有法师的配方；按任何标准，她都是当今最危险的法师，一旦秘密泄露，一小时内就会被处决，连 Elric 也不会饶过她。
 **关键词**：permanently / most dangerous / executed / spare
 **为什么这样写**：用“In other words”把前文的戒指历史压缩成一句判词；"most dangerous"与"executed within the hour"并置，说明力量与死期只隔一层纸。
 **读者视角提示**：“Even Elric wouldn’t spare her”是本章最冷的句子；它预告了 Ursula 的处境没有政治庇护。

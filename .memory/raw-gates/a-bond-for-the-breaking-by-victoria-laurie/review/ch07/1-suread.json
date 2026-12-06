@@ -1,0 +1,161 @@
+{
+ "book": "a-bond-for-the-breaking-by-victoria-laurie",
+ "chapter": "ch07",
+ "text": "notes/books/mystery-thriller/a-bond-for-the-breaking-by-victoria-laurie/text/ch07_chapter_7.txt",
+ "facts": [
+  {
+   "fact": "Dovey takes the velvet box Qin gave her out of her handbag and hands it to Ursula, saying Qin said it would help.",
+   "anchor": "I lifted the box free and handed it to her.",
+   "start": 1001,
+   "end": 1044
+  },
+  {
+   "fact": "Ursula puts the golden oval nail tip on her left ring finger and clasps the bangle on her wrist, then sends a green orb of essence into it to activate it.",
+   "anchor": "placed the golden oval-shaped nail tip on top of the nail of her ring finger",
+   "start": 2085,
+   "end": 2161
+  },
+  {
+   "fact": "Gib calls Dex at Ursula's request and reports that Dex is fine, is taking the red-eye to France, and is only handing off a trinket Esmé left behind.",
+   "anchor": "Dex is just handing it off, then coming back home.",
+   "start": 5628,
+   "end": 5678
+  },
+  {
+   "fact": "Ursula confesses that the rings came from the merlin Falcon the Wise.",
+   "anchor": "The merlin Falcon the Wise",
+   "start": 6271,
+   "end": 6297
+  },
+  {
+   "fact": "Dovey tells Gib that Ursula knows how to create a potion that would kill Veda.",
+   "anchor": "Ursula knows how to create a potion that would kill Veda.",
+   "start": 8386,
+   "end": 8443
+  },
+  {
+   "fact": "Gib leaves Ursula's house to work a suspicious homicide that resembles a serial killer's methods, having been pulled off the Di Pietro case.",
+   "anchor": "He’s pulling me off the Di Pietro case to work this one.",
+   "start": 19651,
+   "end": 19707
+  },
+  {
+   "fact": "Qin calls Dovey and asks whether she took one of the blanks from the trinket table, then asks her to come to him first with any information about the missing pen.",
+   "anchor": "Did you maybe take one of the blanks off the trinket table home with you?",
+   "start": 15475,
+   "end": 15548
+  },
+  {
+   "fact": "Ursula offers Dovey the guest room with clean sheets and freshly washed clothes, and says she will drive Dovey to her car in the morning.",
+   "anchor": "The bed in the guest room has clean sheets on it",
+   "start": 24590,
+   "end": 24638
+  }
+ ],
+ "relations": [
+  {
+   "a": "Dovey",
+   "b": "Ursula",
+   "relation": "best friends",
+   "anchor": "My best friend closed her eyes and reached out her good hand"
+  },
+  {
+   "a": "Dovey",
+   "b": "Gib",
+   "relation": "lovers; Dovey chose Gib over Elric",
+   "anchor": "put my sweet lover in mortal danger"
+  },
+  {
+   "a": "Ursula",
+   "b": "Dex",
+   "relation": "Dex calls Ursula and says he misses her and wants her to talk to him; Ursula is afraid to speak to him",
+   "anchor": "He told me he misses you, and he wishes you’d talk to him."
+  },
+  {
+   "a": "Gib",
+   "b": "Ursula",
+   "relation": "friends; Ursula kisses his cheek and he hugs her",
+   "anchor": "Ursula leaned toward him and kissed him on the cheek."
+  },
+  {
+   "a": "Qin",
+   "b": "Dovey",
+   "relation": "colleague who supplies her with trinkets and calls her Love-Dove",
+   "anchor": "Qin gave me this. He said it would help."
+  },
+  {
+   "a": "Elric",
+   "b": "Dovey",
+   "relation": "Elric gifted her the golden egg; she chose Gib over him",
+   "anchor": "Elric gifted me the egg"
+  },
+  {
+   "a": "Ursula",
+   "b": "Elric",
+   "relation": "she served centuries ago as one of Elric's most trusted assassins",
+   "anchor": "Centuries ago, I served as one of Elric’s most trusted assassins."
+  },
+  {
+   "a": "Falcon the Wise",
+   "b": "Veda",
+   "relation": "the Falcon wants Veda dead because she threatens his influence with Elric",
+   "anchor": "Now we know why the Falcon wants Veda dead."
+  },
+  {
+   "a": "Veda",
+   "b": "Dovey",
+   "relation": "adversarial; Veda tried to kill Dovey during the tiebreaker",
+   "anchor": "She tried to kill me during the tiebreaker between the two merlins."
+  }
+ ],
+ "numbers": [
+  {
+   "value": "Two rings",
+   "anchor": "Two rings were given to Ursula."
+  },
+  {
+   "value": "twice tonight",
+   "anchor": "He’s called me twice tonight"
+  },
+  {
+   "value": "two a.m.",
+   "anchor": "Finally, around two a.m. the lines on Ursula’s hand were noticeably faded"
+  },
+  {
+   "value": "just over a million",
+   "anchor": "Retail for it went for just over a million."
+  },
+  {
+   "value": "a million dollars",
+   "anchor": "Elric paid a million dollars for a blank?"
+  },
+  {
+   "value": "two of this particular design",
+   "anchor": "They only made two of this particular design."
+  },
+  {
+   "value": "eight hundred years",
+   "anchor": "Having known him for the last eight hundred years"
+  },
+  {
+   "value": "a little over a century",
+   "anchor": "He made it a little over a century before Elric’s team caught up with him"
+  },
+  {
+   "value": "the next thousand years",
+   "anchor": "spend the next thousand years—should he live that long"
+  },
+  {
+   "value": "two decades",
+   "anchor": "gone quiet for the last two decades"
+  },
+  {
+   "value": "Two blocks",
+   "anchor": "Gib pulled up his phone and tapped at the screen. “Two blocks.”"
+  },
+  {
+   "value": "three bedrooms",
+   "anchor": "point toward the hallway leading to the three bedrooms"
+  }
+ ]
+}

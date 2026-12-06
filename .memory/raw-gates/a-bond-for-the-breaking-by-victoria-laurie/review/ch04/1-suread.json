@@ -1,0 +1,159 @@
+{
+ "book": "a-bond-for-the-breaking-by-victoria-laurie",
+ "chapter": "ch04",
+ "text": "notes/books/mystery-thriller/a-bond-for-the-breaking-by-victoria-laurie/text/ch04_chapter_4.txt",
+ "facts": [
+  {
+   "fact": "The Falcon's card names Veda as the target, and Ursula thinks she is being sent all the way to Australia to kill Veda at court.",
+   "anchor": "He wants me to travel all the way to Australia",
+   "start": 125,
+   "end": 171
+  },
+  {
+   "fact": "Dovey tells Ursula that Elric is hosting Veda at his court this week and that Dovey is to be Elric's escort.",
+   "anchor": "Elric is hosting her at court this week.",
+   "start": 463,
+   "end": 503
+  },
+  {
+   "fact": "Elric came to Dovey's door early in the morning and all but ordered her to attend as his doting companion, also insisting that Gib attend.",
+   "anchor": "He arrived at my door early this morning to all but order me",
+   "start": 1406,
+   "end": 1466
+  },
+  {
+   "fact": "Dovey told Elric that if given the choice she would decline to sleep with him because she is with Gib.",
+   "anchor": "And I said that if given the choice I would decline. I’m with Gib now.",
+   "start": 2282,
+   "end": 2352
+  },
+  {
+   "fact": "Ursula refuses to assassinate Veda, saying Veda is not her enemy and that she gave up being an assassin two centuries ago.",
+   "anchor": "I’m no longer an assassin. I gave that life up two centuries ago.",
+   "start": 3892,
+   "end": 3957
+  },
+  {
+   "fact": "Dovey clasps Ursula's hand and makes her promise to fight; Ursula whispers the promise, which becomes a binding spell.",
+   "anchor": "Finally, she whispered, “I promise, Dovey. I’ll fight.”",
+   "start": 5369,
+   "end": 5424
+  },
+  {
+   "fact": "At Gert's bar Dovey tells Dex that the Falcon tricked Ursula into taking the rings and wants her to prepare a deadly potion, and that the ring has poisoned her.",
+   "anchor": "He wants her to prepare a potion. A deadly potion.",
+   "start": 18231,
+   "end": 18281
+  },
+  {
+   "fact": "Dex butters his finger and tries again, but the ring will not come off; Dovey then forbids him from telling Esmé and he agrees the three of them will handle it alone.",
+   "anchor": "Then don’t say a word. The three of us will have to figure this out",
+   "start": 27388,
+   "end": 27455
+  }
+ ],
+ "relations": [
+  {
+   "a": "Dovey",
+   "b": "Gib",
+   "relation": "lovers; Dovey says she is with Gib now",
+   "anchor": "I’m with Gib now."
+  },
+  {
+   "a": "Ursula",
+   "b": "Dovey",
+   "relation": "best friends",
+   "anchor": "My best friend’s eyes widened."
+  },
+  {
+   "a": "Ursula",
+   "b": "Dex",
+   "relation": "Dex calls Ursula the love of his life",
+   "anchor": "Dove, she’s the love of my life."
+  },
+  {
+   "a": "Dex",
+   "b": "Esmé",
+   "relation": "thieving partners with a past romantic history",
+   "anchor": "he and his thieving partner, Esmé, had a romantic history together"
+  },
+  {
+   "a": "Esmé",
+   "b": "Finn the Flayer",
+   "relation": "romantically together; Esmé moved on to him",
+   "anchor": "Esmé had moved on from their romance to Petra’s lieutenant, Finn the Flayer"
+  },
+  {
+   "a": "Elric",
+   "b": "Veda",
+   "relation": "Elric coaxed Veda to visit his court and is hosting a welcome reception for her",
+   "anchor": "Elric has coaxed her here for a visit"
+  },
+  {
+   "a": "The Falcon",
+   "b": "Elric",
+   "relation": "the Falcon is Elric's merlin",
+   "anchor": "Elric’s merlin?"
+  },
+  {
+   "a": "Gert",
+   "b": "Dex",
+   "relation": "Gert has an enormous crush on Dex, while he sees her as a second mother",
+   "anchor": "she had an enormous crush on him"
+  },
+  {
+   "a": "Dovey",
+   "b": "Elric",
+   "relation": "Elric wants Dovey at his side playing the role of doting companion",
+   "anchor": "to play the role of doting companion"
+  },
+  {
+   "a": "Ursula",
+   "b": "The Falcon",
+   "relation": "the Falcon tricked Ursula into accepting the rings as a gift, with a favor expected in return",
+   "anchor": "The Falcon tricked Ursula into accepting the rings as a gift"
+  }
+ ],
+ "numbers": [
+  {
+   "value": "two centuries",
+   "anchor": "I gave that life up two centuries ago."
+  },
+  {
+   "value": "thirty-eight",
+   "anchor": "for someone only thirty-eight"
+  },
+  {
+   "value": "four merlins",
+   "anchor": "she’s created four merlins in the past few years"
+  },
+  {
+   "value": "barely 3 centimeters",
+   "anchor": "The toxin around the ring she’s wearing is barely 3 centimeters."
+  },
+  {
+   "value": "level fifteen",
+   "anchor": "a jaw-dropping level fifteen"
+  },
+  {
+   "value": "level six",
+   "anchor": "any trinket above a level six"
+  },
+  {
+   "value": "ten to twenty",
+   "anchor": "meet at Gert’s in ten to twenty"
+  },
+  {
+   "value": "a week",
+   "anchor": "a job in Paris that’ll take her a week"
+  },
+  {
+   "value": "five hundred years",
+   "anchor": "over the past five hundred years"
+  },
+  {
+   "value": "two—possibly three—lives",
+   "anchor": "Bits had saved two—possibly three—lives"
+  }
+ ]
+}

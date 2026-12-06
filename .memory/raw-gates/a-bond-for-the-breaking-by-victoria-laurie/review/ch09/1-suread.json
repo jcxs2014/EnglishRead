@@ -1,0 +1,175 @@
+{
+ "book": "a-bond-for-the-breaking-by-victoria-laurie",
+ "chapter": "ch09",
+ "text": "notes/books/mystery-thriller/a-bond-for-the-breaking-by-victoria-laurie/text/ch09_chapter_9.txt",
+ "facts": [
+  {
+   "fact": "Gib 从外套口袋掏出一只黑色乳胶手套戴在右手上，然后从证物袋里取出那片碎纸检查。",
+   "anchor": "Gib reached into his jacket pocket and pulled out a black latex glove",
+   "start": 305,
+   "end": 374
+  },
+  {
+   "fact": "Dovey 在十八楼会议室当面告诉 Jacquelyn：Phillipa Fenwick 被谋杀了。",
+   "anchor": "Phillipa Fenwick has been murdered, Jacquelyn",
+   "start": 17966,
+   "end": 18011
+  },
+  {
+   "fact": "Gib 把随身带来的四个文件夹逐一打开，摊在 Jacquelyn 面前的桌上，里面是四名受害者的犯罪现场照片。",
+   "anchor": "Gib then reached for the four folders that he’d brought with him",
+   "start": 18402,
+   "end": 18466
+  },
+  {
+   "fact": "Gib 向 Dovey 承诺，绝不向任何人透露 Bits 有治愈能力这件事。",
+   "anchor": "I will never tell a soul about Bits’s power to heal",
+   "start": 14496,
+   "end": 14547
+  },
+  {
+   "fact": "Bits 趴在 Dovey 手腕上，几秒内把她被刀切开的左手拇指治好，连疤都没留。",
+   "anchor": "Bits had healed the wound in seconds.",
+   "start": 11982,
+   "end": 12019
+  },
+  {
+   "fact": "Jacquelyn 要求 Dovey 与 Gib 代表 SPL 去查明这名模仿「黑色大丽花」的连环杀手身份，抓到后由她处置。",
+   "anchor": "would work on behalf of SPL to identify this Black Dahlia copycat killer",
+   "start": 25745,
+   "end": 25817
+  },
+  {
+   "fact": "Dovey 告诉 Jacquelyn，她同时还在追查前一晚被偷的那支钢笔，是 Elric 当天早上指派给她的。",
+   "anchor": "Although I’m also working on the recovery of the fountain pen that was stolen",
+   "start": 25927,
+   "end": 26004
+  },
+  {
+   "fact": "Jacquelyn 临走前警告 Dovey：Veda 那个秘术师盯上她了，要她小心背后的袭击。",
+   "anchor": "That mystic is out for you, Dovey",
+   "start": 27565,
+   "end": 27598
+  }
+ ],
+ "relations": [
+  {
+   "a": "Dovey",
+   "b": "Gib",
+   "relation": "情侣兼办案搭档；Gib 握住她的手并吻她额头",
+   "anchor": "Gib squeezed my hands and kissed me on the forehead"
+  },
+  {
+   "a": "Dovey",
+   "b": "Elric",
+   "relation": "曾是情人，关系持续两个世纪；如今 Elric 不再会为她动用复活类 trinket",
+   "anchor": "your lover for two centuries, Dovey"
+  },
+  {
+   "a": "Elric",
+   "b": "Phillipa",
+   "relation": "雇主与下属；Phillipa 主管 Elric 的商业地产资产",
+   "anchor": "As head of Elric’s commercial real estate holdings"
+  },
+  {
+   "a": "Jacquelyn",
+   "b": "Elric",
+   "relation": "Jacquelyn 是 Elric 的副手（lieutenant）",
+   "anchor": "Elric’s lieutenant pulled her chin back in alarm"
+  },
+  {
+   "a": "Dovey",
+   "b": "Bits",
+   "relation": "主人与刺猬伙伴；Bits 是 Elric 送给她的十九岁生日礼物，已陪伴近两百年",
+   "anchor": "the little hedgehog Elric gave me for my nineteenth birthday"
+  },
+  {
+   "a": "Jacquelyn",
+   "b": "Brutellah",
+   "relation": "主人与龙；Brutellah 是 merlin 在她还是幼龙时送给她的",
+   "anchor": "Brutellah, for instance, gifted to me as a hatchling by the merlin"
+  },
+  {
+   "a": "Gib",
+   "b": "Moose",
+   "relation": "主人与狗；Gib 回家遛狗 Moose",
+   "anchor": "head home to walk his dog, Moose"
+  },
+  {
+   "a": "Dovey",
+   "b": "Veda",
+   "relation": "敌对；Veda 要对付 Dovey",
+   "anchor": "That mystic is out for you, Dovey"
+  }
+ ],
+ "numbers": [
+  {
+   "value": "nearly nine a.m.",
+   "anchor": "It was nearly nine a.m."
+  },
+  {
+   "value": "twenty to twenty-five years",
+   "anchor": "updated her name every twenty to twenty-five years or so"
+  },
+  {
+   "value": "two centuries",
+   "anchor": "your lover for two centuries"
+  },
+  {
+   "value": "nineteenth birthday",
+   "anchor": "for my nineteenth birthday"
+  },
+  {
+   "value": "level three",
+   "anchor": "It was only a level three"
+  },
+  {
+   "value": "level eleven or twelve",
+   "anchor": "requiring a level eleven or twelve trinket"
+  },
+  {
+   "value": "almost two weeks",
+   "anchor": "sluggish and exhausted for almost two weeks afterward"
+  },
+  {
+   "value": "eighteenth floor",
+   "anchor": "conference room on the eighteenth floor"
+  },
+  {
+   "value": "four folders",
+   "anchor": "the four folders that he’d brought with him"
+  },
+  {
+   "value": "All four women",
+   "anchor": "All four women had been strangled, stabbed in the heart"
+  },
+  {
+   "value": "All three",
+   "anchor": "All three of his previous murders happened in Bethesda"
+  },
+  {
+   "value": "2006",
+   "anchor": "The last murder before Phillipa’s was in 2006"
+  },
+  {
+   "value": "two decades",
+   "anchor": "He went quiet for two decades"
+  },
+  {
+   "value": "less than twenty-four hours",
+   "anchor": "She’s been dead less than twenty-four hours"
+  },
+  {
+   "value": "nearly a century earlier",
+   "anchor": "posed nearly a century earlier"
+  },
+  {
+   "value": "some four hundred years ago",
+   "anchor": "some four hundred years ago"
+  },
+  {
+   "value": "several thousand years before the Mystic Wars",
+   "anchor": "written several thousand years before the Mystic Wars"
+  }
+ ]
+}

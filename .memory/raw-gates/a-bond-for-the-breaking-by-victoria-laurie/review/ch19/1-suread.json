@@ -1,0 +1,155 @@
+{
+ "book": "a-bond-for-the-breaking-by-victoria-laurie",
+ "chapter": "ch19",
+ "text": "notes/books/mystery-thriller/a-bond-for-the-breaking-by-victoria-laurie/text/ch19_chapter_19.txt",
+ "facts": [
+  {
+   "fact": "Gib outfitted the dress the narrator loaned Ursula with a microphone that transmitted sound back to Finn and the narrator on top of the parking garage.",
+   "anchor": "outfitted the dress I’d loaned Ursula with a microphone",
+   "start": 21,
+   "end": 76
+  },
+  {
+   "fact": "Ursula, wearing the narrator's identity, told Elric and Jacquelyn that Fitch was the thief and handed Jacquelyn the check from Gert's bar together with evidence bags from the murder scenes.",
+   "anchor": "Ursula then produced the check from Gert’s bar and offered it to Jacquelyn",
+   "start": 1967,
+   "end": 2041
+  },
+  {
+   "fact": "Ursula handed the Falcon a small vial and told him it was the potion he had requested, to be used as a 'truth serum'.",
+   "anchor": "She has prepared the potion you requested",
+   "start": 6910,
+   "end": 6951
+  },
+  {
+   "fact": "The Falcon snarled, moved his hand too fast to track, and the vial was gone from the table.",
+   "anchor": "When I looked for the vial, however, it was no longer on the table.",
+   "start": 8299,
+   "end": 8366
+  },
+  {
+   "fact": "The narrator, playing Petra, arrived in Finn's Escalade, crossed the ward line onto the red carpet, and ordered Elric to keep the wards lowered for the rest of her court.",
+   "anchor": "Keep the wards lowered until they arrive.",
+   "start": 15859,
+   "end": 15900
+  },
+  {
+   "fact": "Finn conjured a golden mummy mask that resembled Veda, and the mask vanished just before Veda's hands touched it.",
+   "anchor": "just before her hands were about to touch the cool metal the mask disappeared",
+   "start": 20152,
+   "end": 20229
+  },
+  {
+   "fact": "Veda pledged fealty to the narrator in Petra's guise, and the pledge bound her.",
+   "anchor": "I pledge fealty to you and only you, my queen",
+   "start": 19750,
+   "end": 19795
+  },
+  {
+   "fact": "The truth potion made Veda publicly reveal her plan to betray Elric; Elric then executed Fitch with the Crushing Curse and closed the tent flaps, leaving the narrator, Finn and Veda outside.",
+   "anchor": "sealing everyone inside in, and everyone outside … out",
+   "start": 28533,
+   "end": 28587
+  }
+ ],
+ "relations": [
+  {
+   "a": "Ursula",
+   "b": "the narrator (Dovey)",
+   "relation": "Ursula impersonates the narrator at the party",
+   "anchor": "Ursula, still portraying me, walked right up to the Falcon"
+  },
+  {
+   "a": "Elric",
+   "b": "Petra",
+   "relation": "married; a tenuous partnership",
+   "anchor": "He and Petra had a tenuous partnership"
+  },
+  {
+   "a": "Finn",
+   "b": "the narrator (as Petra)",
+   "relation": "Finn escorts her as Petra's lieutenant and lends legitimacy to the impersonation",
+   "anchor": "lent an unquestionable legitimacy to my identity as Petra"
+  },
+  {
+   "a": "Jacquelyn",
+   "b": "Elric",
+   "relation": "Jacquelyn is Elric's lieutenant and shields him",
+   "anchor": "Jacquelyn immediately stepped in front of Elric"
+  },
+  {
+   "a": "Ursula",
+   "b": "her lover",
+   "relation": "lovers; he hides her behind his 6-foot-3-inch frame",
+   "anchor": "Ursula was completely hidden by the 6-foot-3-inch frame of her lover"
+  },
+  {
+   "a": "Veda",
+   "b": "the Falcon",
+   "relation": "Veda bound the Falcon",
+   "anchor": "the Falcon had been bound by Veda"
+  },
+  {
+   "a": "Veda",
+   "b": "Radcliff",
+   "relation": "Veda is Radcliff's merlin maker",
+   "anchor": "the death of his merlin maker"
+  },
+  {
+   "a": "Fitch",
+   "b": "Elric",
+   "relation": "Fitch is the employee who stole the pen",
+   "anchor": "Your thief is Fitch"
+  }
+ ],
+ "numbers": [
+  {
+   "value": "two centuries",
+   "anchor": "Elric had been my intimate partner for two centuries"
+  },
+  {
+   "value": "two days ago",
+   "anchor": "the bill from his visit to her bar two days ago"
+  },
+  {
+   "value": "three of the six courts",
+   "anchor": "Petra had closer ties than Elric did with three of the six courts"
+  },
+  {
+   "value": "6 inches and probably 50 pounds",
+   "anchor": "He had 6 inches and probably 50 pounds on them"
+  },
+  {
+   "value": "15 feet",
+   "anchor": "Stopping 15 feet outside the entrance to the tent"
+  },
+  {
+   "value": "a hundred feet",
+   "anchor": "we were perhaps a hundred feet from the tent"
+  },
+  {
+   "value": "6-foot-3-inch",
+   "anchor": "the 6-foot-3-inch frame of her lover"
+  },
+  {
+   "value": "two feet off the ground",
+   "anchor": "Fitch was floating two feet off the ground"
+  },
+  {
+   "value": "perhaps even hundreds",
+   "anchor": "perhaps even hundreds"
+  },
+  {
+   "value": "a dozen meters",
+   "anchor": "the carpet that extended a dozen meters from the entrance of the tent"
+  },
+  {
+   "value": "all ten rings",
+   "anchor": "all ten rings on her fingers glowing brightly"
+  },
+  {
+   "value": "a serial killer or three",
+   "anchor": "bring a serial killer or three out into the open"
+  }
+ ]
+}

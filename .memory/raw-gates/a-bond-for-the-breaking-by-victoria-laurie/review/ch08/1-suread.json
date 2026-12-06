@@ -1,0 +1,193 @@
+{
+ "book": "a-bond-for-the-breaking-by-victoria-laurie",
+ "chapter": "ch08",
+ "text": "notes/books/mystery-thriller/a-bond-for-the-breaking-by-victoria-laurie/text/ch08_chapter_8.txt",
+ "facts": [
+  {
+   "fact": "Ursula drives Dovey to HQ in the morning; the toxin web on her hand is fainter but still present.",
+   "anchor": "she drove me to HQ",
+   "start": 65,
+   "end": 83
+  },
+  {
+   "fact": "Dovey finds a card in a red-wax-sealed envelope on Luna's windshield at the garage, reading 'Come see me.'",
+   "anchor": "envelope with Elric’s seal stamped across the back in red wax",
+   "start": 564,
+   "end": 625
+  },
+  {
+   "fact": "Dovey threads an oversized sewing needle into her sweatshirt and sends essence into it, turning her borrowed leisurewear into a garnet Ralph Lauren-style suit.",
+   "anchor": "my leisurewear had been transformed into something chicly fitting",
+   "start": 1670,
+   "end": 1735
+  },
+  {
+   "fact": "Elric orders Dovey to find and retrieve the stolen Montblanc pen and to name the mystic who took it; Hyacinth is to email her the guest list.",
+   "anchor": "I want you to find and retrieve the pen that was stolen",
+   "start": 7627,
+   "end": 7682
+  },
+  {
+   "fact": "Qin Shi hands Dovey a black braided leather men's bracelet with three gold plates reading Mystic, Magic, Mischief, rated level seven, to stall Dex's toxin.",
+   "anchor": "a black braided leather men’s bracelet with three gold square plates",
+   "start": 14379,
+   "end": 14447
+  },
+  {
+   "fact": "Qin tells Dovey that two mystics remembered Phillipa Fenwick taking an interest in the missing pen.",
+   "anchor": "they remembered Phillipa Fenwick taking an interest in the pen",
+   "start": 15432,
+   "end": 15494
+  },
+  {
+   "fact": "Gib picks Dovey up in his Range Rover outside HQ and, once clear of the garage, tells her he thinks a mystic has been murdered.",
+   "anchor": "I think a mystic’s been murdered.",
+   "start": 17367,
+   "end": 17400
+  },
+  {
+   "fact": "At the morgue Dovey grips Dr. Weston's hand with a silver dollar trinket and puts him in a trance so he will write up the autopsy as unremarkable and release the body to Elric's crew.",
+   "anchor": "I put him in a little trance. He’ll be fine.",
+   "start": 25444,
+   "end": 25488
+  },
+  {
+   "fact": "Dovey looks at the victim's face and identifies the body as Phillipa Fenwick.",
+   "anchor": "Her name is Phillipa Fenwick",
+   "start": 25853,
+   "end": 25881
+  },
+  {
+   "fact": "Dovey takes a scrap of paper recovered from under the victim's tongue, bags it, and later reads that it says 'Phillipa Fenwick'.",
+   "anchor": "Evidence recovered from under the victim’s tongue during the autopsy.",
+   "start": 30117,
+   "end": 30186
+  }
+ ],
+ "relations": [
+  {
+   "a": "Dovey",
+   "b": "Elric",
+   "relation": "Former lovers for two centuries; she is now a trinket detective in his employ, and he has bound her with a spell forcing her to admit her true feelings.",
+   "anchor": "You’re a trinket detective under my employ, Dovey."
+  },
+  {
+   "a": "Dovey",
+   "b": "Gib",
+   "relation": "Romantic partners; she chose to be with him after leaving Elric, and he is an FBI agent and a mystique léger.",
+   "anchor": "when I chose to be with Gib"
+  },
+  {
+   "a": "Hyacinth",
+   "b": "Elric",
+   "relation": "His assistant, who guards his door and is jealous of Dovey's past relationship with him.",
+   "anchor": "Elric’s assistant, Hyacinth"
+  },
+  {
+   "a": "Qin Shi",
+   "b": "Dovey",
+   "relation": "Friendly colleague who keeps the trinket vault at HQ and supplies her with trinkets, calling her Love-Dove.",
+   "anchor": "Yes, Love-Dove?"
+  },
+  {
+   "a": "Phillipa Fenwick",
+   "b": "Elric",
+   "relation": "Mystic who worked for him for a century, heading his commercial property management holdings from an office on the thirteenth floor.",
+   "anchor": "She headed up his commercial property management holdings"
+  },
+  {
+   "a": "Ursula",
+   "b": "Dovey",
+   "relation": "Close ally who drives her to HQ and lends her clothes from her own laundry.",
+   "anchor": "an oversized sweatshirt I’d borrowed from Ursula’s stack of folded laundry"
+  },
+  {
+   "a": "Dr. Weston",
+   "b": "Gib",
+   "relation": "Medical examiner conducting the autopsy, already familiar with Gib from prior cases.",
+   "anchor": "obviously familiar with Gib"
+  }
+ ],
+ "numbers": [
+  {
+   "value": "a little past eight a.m.",
+   "anchor": "It was a little past eight a.m."
+  },
+  {
+   "value": "4 inches in length",
+   "anchor": "an oblong box about 4 inches in length"
+  },
+  {
+   "value": "eighteenth floor",
+   "anchor": "headed for the elevator and the eighteenth floor"
+  },
+  {
+   "value": "seventeenth floor",
+   "anchor": "I pressed the button for the seventeenth floor."
+  },
+  {
+   "value": "30 feet away",
+   "anchor": "cast his essence into a trinket from 30 feet away"
+  },
+  {
+   "value": "Level seven",
+   "anchor": "Level seven. Not quite the trinket"
+  },
+  {
+   "value": "a level eight and a half",
+   "anchor": "at a level eight and a half"
+  },
+  {
+   "value": "a week. Maybe even two",
+   "anchor": "stall the effects of the toxin for a week. Maybe even two."
+  },
+  {
+   "value": "the past 100 years",
+   "anchor": "worked for Elric for the past 100 years"
+  },
+  {
+   "value": "thirteenth floor",
+   "anchor": "had an office on the thirteenth floor"
+  },
+  {
+   "value": "two a.m.",
+   "anchor": "I was calling her at two a.m."
+  },
+  {
+   "value": "around noon",
+   "anchor": "she’ll probably be in around noon"
+  },
+  {
+   "value": "two blocks from HQ",
+   "anchor": "He murdered a woman two blocks from HQ."
+  },
+  {
+   "value": "twenty years",
+   "anchor": "Twenty years. The last body was discovered"
+  },
+  {
+   "value": "2006",
+   "anchor": "the early aughts—2006, I believe"
+  },
+  {
+   "value": "three other murders",
+   "anchor": "also to three other murders that took place"
+  },
+  {
+   "value": "6-inch blade",
+   "anchor": "made by what I’d guess was a 6-inch blade"
+  },
+  {
+   "value": "two of her fingernails were broken",
+   "anchor": "Because two of her fingernails were broken"
+  },
+  {
+   "value": "since the early nineteen hundreds",
+   "anchor": "held her position within SPL since the early nineteen hundreds"
+  },
+  {
+   "value": "Since around 2020",
+   "anchor": "Since around 2020, Phillipa has gone by the street name"
+  }
+ ]
+}

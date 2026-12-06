@@ -1,0 +1,157 @@
+{
+ "book": "a-bond-for-the-breaking-by-victoria-laurie",
+ "chapter": "ch06",
+ "text": "notes/books/mystery-thriller/a-bond-for-the-breaking-by-victoria-laurie/text/ch06_chapter_6.txt",
+ "facts": [
+  {
+   "fact": "Elric 走到 Dovey 脚边把金蛋捡起来，举到眼前查看。",
+   "anchor": "bent down to my feet, where he retrieved the golden egg",
+   "start": 3015,
+   "end": 3070
+  },
+  {
+   "fact": "Elric 把金蛋放进 Dovey 掌心，低声说“你有权自卫，干得好，我的鸽子”。",
+   "anchor": "placed the golden egg into the center of my palm",
+   "start": 4180,
+   "end": 4228
+  },
+  {
+   "fact": "Elric 当众宣布 Fitch 的挂饰已被彻底摧毁，并宣布 Merlin 比试的胜者归他的宫廷。",
+   "anchor": "trinket is fully destroyed",
+   "start": 3500,
+   "end": 3526
+  },
+  {
+   "fact": "Qin 把 Dovey 与 Gib 带进 Elric 的挂饰金库，随后关上门把三人锁在里面。",
+   "anchor": "closing them with a soft boom, locking us inside",
+   "start": 10721,
+   "end": 10769
+  },
+  {
+   "fact": "Qin 握着 Dovey 的手起誓，绝不把她将要说的话泄露给包括 Elric 在内的任何人。",
+   "anchor": "swear upon my life never to divulge",
+   "start": 12064,
+   "end": 12099
+  },
+  {
+   "fact": "Qin 交给 Dovey 一个蓝色天鹅绒小盒，里面的金指甲尖挂饰用于给 Ursula 争取时间。",
+   "anchor": "Handing a small blue velvet box to me",
+   "start": 16967,
+   "end": 17004
+  },
+  {
+   "fact": "Gib 承认他趁按钮盖遮挡时掷出 essence，从约三十英尺外唤醒了金蛋护盾。",
+   "anchor": "I used the button cover right before I sent out an orb",
+   "start": 18923,
+   "end": 18977
+  },
+  {
+   "fact": "Gib 握着 Dovey 的手承诺不去招惹 Elric，无意间形成了束缚性的誓约。",
+   "anchor": "Gib had just unwittingly made me a binding promise",
+   "start": 21215,
+   "end": 21265
+  }
+ ],
+ "relations": [
+  {
+   "a": "Dovey (Dovey Van Dalen)",
+   "b": "Gib (Grant Isaac Barlow)",
+   "relation": "恋人（男女朋友）",
+   "anchor": "Your boyfriend was just here"
+  },
+  {
+   "a": "Dovey",
+   "b": "Elric Ostergaard",
+   "relation": "主从：Elric 是她的雇主兼 binder，能强制她开口",
+   "anchor": "He’s my binder."
+  },
+  {
+   "a": "Qin Shi",
+   "b": "Elric Ostergaard",
+   "relation": "雇佣关系：Qin 是 Elric 的雇员，看守金库",
+   "anchor": "Not even to my employer, Elric Ostergaard."
+  },
+  {
+   "a": "Qin Shi",
+   "b": "Dovey",
+   "relation": "宫廷内的挚友与盟友，称她 Love-Dove",
+   "anchor": "Anything for you, Love-Dove."
+  },
+  {
+   "a": "Ursula",
+   "b": "Dex",
+   "relation": "情侣",
+   "anchor": "Ursula and Dex being a couple"
+  },
+  {
+   "a": "Fitch",
+   "b": "Veda",
+   "relation": "Fitch 是 Veda 的 merlin，输掉比试后失宠",
+   "anchor": "Fitch shrank back, looking like all he wanted to do was run away and hide."
+  },
+  {
+   "a": "Jacquelyn",
+   "b": "Elric Ostergaard",
+   "relation": "夫妻，同时彼此开战却对外装作团结",
+   "anchor": "at war with his wife while they pretended"
+  },
+  {
+   "a": "Jacquelyn",
+   "b": "Priscilla",
+   "relation": "Priscilla 是 Jacquelyn 豢养的蓝龙",
+   "anchor": "blue dragon, Priscilla."
+  },
+  {
+   "a": "Dex",
+   "b": "Gib",
+   "relation": "指导者：Dex 反复告诫 Gib 不能让人看见他施法",
+   "anchor": "You and Dex have both hammered it into my head"
+  }
+ ],
+ "numbers": [
+  {
+   "value": "seventeenth floor",
+   "anchor": "to the seventeenth floor"
+  },
+  {
+   "value": "maybe thirty feet",
+   "anchor": "maybe thirty feet"
+  },
+  {
+   "value": "five to ten times that distance",
+   "anchor": "Not five to ten times that distance"
+  },
+  {
+   "value": "level nine and up on a scale of one to fourteen—or fifteen, if you counted the Phoenix",
+   "anchor": "level nine and up on a scale of one to fourteen"
+  },
+  {
+   "value": "a level six",
+   "anchor": "any trinket above a level six"
+  },
+  {
+   "value": "nearly a million to one",
+   "anchor": "outnumbered by the unbound by nearly a million to one"
+  },
+  {
+   "value": "the last 180 years",
+   "anchor": "for the last 180 years"
+  },
+  {
+   "value": "almost a year now",
+   "anchor": "for almost a year now"
+  },
+  {
+   "value": "seven ruling mystics",
+   "anchor": "among the seven ruling mystics"
+  },
+  {
+   "value": "two plus two equaling four",
+   "anchor": "two plus two equaling four"
+  },
+  {
+   "value": "king-sized Twix bar",
+   "anchor": "the king-sized Twix bar"
+  }
+ ]
+}

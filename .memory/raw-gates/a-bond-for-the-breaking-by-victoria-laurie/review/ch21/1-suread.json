@@ -1,0 +1,151 @@
+{
+ "book": "a-bond-for-the-breaking-by-victoria-laurie",
+ "chapter": "ch21",
+ "text": "notes/books/mystery-thriller/a-bond-for-the-breaking-by-victoria-laurie/text/ch21_chapter_21.txt",
+ "facts": [
+  {
+   "fact": "Dovey 把两只盒子中较小、在上面的那只交给 Ursula，自己紧紧抱着第二只，两人决定分开呈送礼盒（先她、后 Ursula）。",
+   "anchor": "I handed her the top, smaller box, but held fast to the second.",
+   "start": 541,
+   "end": 604
+  },
+  {
+   "fact": "Dovey 上前把自己的盒子递给 Falcon（Falcon 的庄园里），Falcon 打开后认出是 Eleanor of Aquitaine 的镜子。",
+   "anchor": "I stepped forward and offered him my box.",
+   "start": 5582,
+   "end": 5623
+  },
+  {
+   "fact": "Dovey 让 Falcon 看镜子里的倒影，Falcon 看到面具后低声说 the mask，并把镜子放回盒子、盖上盖子，说“我接受你的礼物，Mystic”。",
+   "anchor": "He set the mirror back into the box and closed the lid.",
+   "start": 7378,
+   "end": 7433
+  },
+  {
+   "fact": "Ursula 递上的盒子是空的，Falcon 把它倒过来摇晃并质问是否在嘲弄他；Ursula 伸出左手说礼物就在她手上，并要求 Falcon 先解除施加在她和 Dex 手指上的咒术，她才会念召回咒取回另一件。",
+   "anchor": "The box was empty.",
+   "start": 7699,
+   "end": 7717
+  },
+  {
+   "fact": "Dovey 举手机播放一段由 Gib 隐身拍摄、并专门剪辑过的视频：画面显示 Falcon 抄起那瓶毒药、绕到 Veda 身后把毒倒进她的饮品。",
+   "anchor": "then the video slowed down to show how the Falcon had swooped up the vial",
+   "start": 8664,
+   "end": 8737
+  },
+  {
+   "fact": "Dovey 威胁 Falcon：若她和 Ursula 不能活着、完好且不受束缚地离开，她的盟友就把视频交给 Elric；Elric 得知她们死讯或失踪后，会让 Flayer 对镜子念召回咒。",
+   "anchor": "then my allies will turn that video over to Elric",
+   "start": 9508,
+   "end": 9557
+  },
+  {
+   "fact": "Ursula 提出条件：Falcon 摘下戒指，并立誓永不再以任何方式威胁或伤害她、Dex Valerius、Dovey Van Dalen、Grant Isaac Barlow；Dovey 插话补上 Bits，Ursula 复述同意。",
+   "anchor": "Remove the rings, Falcon, and vow never again to threaten or harm",
+   "start": 11132,
+   "end": 11197
+  },
+  {
+   "fact": "Dovey 告诉 Falcon：没有人会知道，他真正想要 Veda 死的原因是 Veda 才是他的 binder，而非 Adolpho；Veda 的记忆一旦恢复，他就会成为她的奴隶或者死去。",
+   "anchor": "That the real reason you coveted her death was because Veda is your binder.",
+   "start": 11615,
+   "end": 11690
+  },
+  {
+   "fact": "整整六分钟后，Ursula 与 Dovey 走出 Falcon 的家，门在身后砰地关上，Ursula 抬起左手看着戒指消失的位置大笑。",
+   "anchor": "Six minutes on the dot later, Ursula and I exited the Falcon’s home",
+   "start": 12144,
+   "end": 12211
+  }
+ ],
+ "relations": [
+  {
+   "a": "Dovey Van Dalen",
+   "b": "Ursula Göransdotter",
+   "relation": "挚友／以姐妹相称，本章结尾牵手交换能量，称彼此的友谊之约不可破",
+   "anchor": "Sisters for as long as we lived."
+  },
+  {
+   "a": "Dovey Van Dalen",
+   "b": "Ursula Göransdotter",
+   "relation": "并肩谈判的搭档：Dovey 自认是“棍棒”，Ursula 是“胡萝卜”",
+   "anchor": "I was the stick; she was the carrot."
+  },
+  {
+   "a": "Falcon",
+   "b": "Ursula Göransdotter",
+   "relation": "Falcon 对 Ursula 下过咒术／戒指，正缓慢毒害她；Ursula 称他为 Potion Master 的对头，要他解咒",
+   "anchor": "release me from the spell you cast on this one and the one on Dex’s finger"
+  },
+  {
+   "a": "Falcon",
+   "b": "Dovey Van Dalen",
+   "relation": "敌对谈判双方：Falcon 一见面就问该不该当场杀了“Potion Master”，Dovey 以视频与 Flayer 的报复相威胁",
+   "anchor": "“Give me one good reason not to kill you where you stand, Potion Master,”"
+  },
+  {
+   "a": "Veda",
+   "b": "Falcon",
+   "relation": "Veda 才是 Falcon 的 binder（不是 Adolpho），她的记忆决定 Falcon 是否沦为奴隶或死亡",
+   "anchor": "Veda is your binder. Not Adolpho. Veda."
+  },
+  {
+   "a": "Dovey Van Dalen",
+   "b": "Veda",
+   "relation": "Veda 的效忠已转给 Dovey（不再是 Petra），Dovey 因此能命令她，并已将她逐出 Court of Dobromila-Ostergaard、送上飞机",
+   "anchor": "her fealty was now to me, and not Petra, meant I could order Veda around"
+  },
+  {
+   "a": "Dovey Van Dalen",
+   "b": "Elric",
+   "relation": "Elric 是 Dovey 的 binder，她的生死系于他的喜恶",
+   "anchor": "Elric would use my relationship with Gib against him because Elric was my binder"
+  },
+  {
+   "a": "Gib",
+   "b": "Dex Valerius",
+   "relation": "Gib 现已转化为 merlin，仍归 Dex 指导（mentorship）",
+   "anchor": "Gib now a merlin being one. He’d still be under Dex’s mentorship"
+  },
+  {
+   "a": "Dovey Van Dalen",
+   "b": "Dex Valerius",
+   "relation": "Dovey 已察觉 Dex 与 Ember 的秘密却未告知他，并决定守住这个秘密",
+   "anchor": "I hadn’t yet divulged to him that I knew about Ember"
+  }
+ ],
+ "numbers": [
+  {
+   "value": "three hundred（至少三百名杀手／精神病患）",
+   "anchor": "We figured there’d been at least three hundred of them."
+  },
+  {
+   "value": "three hundred（Dovey 口中的“三百名最凶恶的杀手与精神病患”）",
+   "anchor": "held back a murderous mob of three hundred of the unbounds’ worst killers"
+  },
+  {
+   "value": "Forty minutes（在门厅等候四十分钟）",
+   "anchor": "Forty minutes into our vigil the merlin at last graced us with his presence."
+  },
+  {
+   "value": "Six minutes on the dot（整整六分钟后离开）",
+   "anchor": "Six minutes on the dot later, Ursula and I exited"
+  },
+  {
+   "value": "two days prior（Bits 两天前压制 Ursula 体内毒素）",
+   "anchor": "raging through Ursula’s body two days prior"
+  },
+  {
+   "value": "level seven（镜子的等级为七级）",
+   "anchor": "The mirror was a level seven"
+  },
+  {
+   "value": "two（Falcon 说“你们带了两只盒子”）",
+   "anchor": "It seems you’ve brought me two."
+  },
+  {
+   "value": "several minutes（Falcon 权衡数分钟后发问）",
+   "anchor": "eventually, after several minutes, he spat a question at us"
+  }
+ ]
+}

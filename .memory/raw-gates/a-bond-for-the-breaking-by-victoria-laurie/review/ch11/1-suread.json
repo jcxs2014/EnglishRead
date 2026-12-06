@@ -1,0 +1,189 @@
+{
+ "book": "a-bond-for-the-breaking-by-victoria-laurie",
+ "chapter": "ch11",
+ "text": "notes/books/mystery-thriller/a-bond-for-the-breaking-by-victoria-laurie/text/ch11_chapter_11.txt",
+ "facts": [
+  {
+   "fact": "在排水塘案发现场，Atticus Hearst 从马尼拉信封里取出装着一把沾血的现代 karambit 的证物袋，Gib 伸手要，Atticus 把刀交给他细看。",
+   "anchor": "Gib reached for the knife and Atticus handed it to him to inspect it.",
+   "start": 3220,
+   "end": 3289
+  },
+  {
+   "fact": "Gib 掀起警戒带，让 Dovey 从带下穿过，两人跟着 Atticus 下到排水沟底部。",
+   "anchor": "Gib lifted the tape and allowed me to pass under it.",
+   "start": 1511,
+   "end": 1563
+  },
+  {
+   "fact": "Dovey 在车里打电话回 HQ 找 Jacquelyn，报告派对后又有第二名女神秘主义者被杀；Jacquelyn 据此认出死者是刚入职的 Hannah Michaels。",
+   "anchor": "That sounds like our newest hire, Hannah Michaels. She’s dead?",
+   "start": 8989,
+   "end": 9051
+  },
+  {
+   "fact": "Atticus 命令 Gib 结案，并要他甩掉这名私家侦探——若她不肯退出，就以妨碍公务逮捕她。",
+   "anchor": "If she refuses to butt out, arrest her for obstruction.",
+   "start": 8149,
+   "end": 8204
+  },
+  {
+   "fact": "Dovey 与 Gib 到 Hannah 的住处，发现门被踹开，Gib 拔出手枪，Dovey 摸出摇摇器，两人进屋搜查。",
+   "anchor": "her door had been kicked in. Gib withdrew his gun",
+   "start": 12973,
+   "end": 13022
+  },
+  {
+   "fact": "Myrtle Britannia 冲进 Hannah 的公寓要找人，Dovey 由此判定她就是 Hannah 的 binder（引路人）。",
+   "anchor": "I believed we’d just discovered Hannah’s binder.",
+   "start": 17801,
+   "end": 17849
+  },
+  {
+   "fact": "Myrtle 自述她四年前收留了从爱尔兰被拐来的 Hannah，一直等到 Hannah 十九岁才为她行 binder 之礼，并托关系把她送进 SPL 工作。",
+   "anchor": "I still waited until she was nineteen to bind her",
+   "start": 20543,
+   "end": 20592
+  },
+  {
+   "fact": "现场技术员比对指纹后告诉两位探员：一具尸体的指纹与 Patricia Akers 家中采集的相符，另一具与「Baltimore Bandit」系列案的五处现场相符。",
+   "anchor": "the Baltimore Bandit, the unsub who raped and murdered five women",
+   "start": 5536,
+   "end": 5601
+  },
+  {
+   "fact": "Myrtle 在结尾低声提出：那个 unbound 也许是被某个神秘主义者派来的，真正的凶手可能仍是神秘主义者。",
+   "anchor": "Perhaps your unbound was sent by a mystic, Mr. Barlow.",
+   "start": 25855,
+   "end": 25909
+  }
+ ],
+ "relations": [
+  {
+   "a": "Dovey",
+   "b": "Gib（Grant Barlow）",
+   "relation": "恋人／伴侣；Dovey 称他为 significant other，两人同时是查案搭档。",
+   "anchor": "As my significant other, and as Dex’s mentee"
+  },
+  {
+   "a": "Gib（Grant Barlow）",
+   "b": "Atticus Hearst",
+   "relation": "下属与上司：Atticus 是 Special Agent in Charge，Gib 是他手下的探员。",
+   "anchor": "I asked Gib when I spotted his boss, Special Agent in Charge Atticus Hearst."
+  },
+  {
+   "a": "Dovey",
+   "b": "Atticus Hearst",
+   "relation": "互相敌视的旧识：上一案中他视她为不配合的私家侦探，她视他为难缠的自大狂。",
+   "anchor": "Atticus and I shared an adversarial history"
+  },
+  {
+   "a": "Myrtle Britannia",
+   "b": "Hannah Michaels",
+   "relation": "binder 与 protégée，情同母女；Myrtle 收留、抚养并引她入神秘主义世界。",
+   "anchor": "She was like my daughter. I loved her."
+  },
+  {
+   "a": "Myrtle Britannia",
+   "b": "Dovey",
+   "relation": "旧识／线人关系：Myrtle 在 merchant market 摆摊，曾给 Dovey 提供过可靠线索。",
+   "anchor": "Myrtle Britannia owned a stall at the merchant market"
+  },
+  {
+   "a": "Dovey",
+   "b": "Jacquelyn",
+   "relation": "Dovey 向 HQ 汇报时由 Jacquelyn 接听，Jacquelyn 要求她尽快做完整简报。",
+   "anchor": "I made a call to HQ and was soon connected to Jacquelyn."
+  },
+  {
+   "a": "Jim Steel",
+   "b": "Hannah Michaels",
+   "relation": "凶手与被害者：Steel 是杀死 Hannah 的 unbound，随后被另一名连环杀手杀死。",
+   "anchor": "The man who killed Hannah, do you have a name?"
+  },
+  {
+   "a": "Gib（Grant Barlow）",
+   "b": "Dex",
+   "relation": "师徒：Dex 一上来就教 Gib 防御技能，是他的 mentee 关系中的导师。",
+   "anchor": "Dex started me in on defensive skills right away"
+  }
+ ],
+ "numbers": [
+  {
+   "value": "three bodies（三具尸体，而非预期的一具）",
+   "anchor": "three bodies lying there instead of the expected one"
+  },
+  {
+   "value": "two sets of prints / two separate serial killers（两组指纹、两名不同的连环杀手）",
+   "anchor": "two sets of prints that match crime scenes for two separate serial killers"
+  },
+  {
+   "value": "five crime scenes（与 Baltimore Bandit 相关的五处案发现场）",
+   "anchor": "five crime scenes associated with the Baltimore Bandit"
+  },
+  {
+   "value": "five women over the summer of 2015（2015 年夏天五名女性）",
+   "anchor": "raped and murdered five women over the summer of 2015"
+  },
+  {
+   "value": "two of those crime scenes（技术员亲自处理过其中两处）",
+   "anchor": "I personally worked two of those crime scenes"
+  },
+  {
+   "value": "Six months（Hannah 被 bound 六个月）",
+   "anchor": "Six months, but I took her in four years ago."
+  },
+  {
+   "value": "four years ago（Myrtle 四年前收留 Hannah）",
+   "anchor": "Six months, but I took her in four years ago."
+  },
+  {
+   "value": "at the age of fourteen（Hannah 十四岁来爱尔兰来美）",
+   "anchor": "came over from Ireland at the age of fourteen"
+  },
+  {
+   "value": "a year in that life（在人口贩卖圈子里待了一年）",
+   "anchor": "She spent a year in that life"
+  },
+  {
+   "value": "nineteen（Myrtle 等到她十九岁才行 binder 礼）",
+   "anchor": "I still waited until she was nineteen to bind her"
+  },
+  {
+   "value": "the last twenty years（Jim Steel 沉寂了二十年）",
+   "anchor": "he’d been dormant the last twenty years"
+  },
+  {
+   "value": "the last hundred years（Phillipa 跟随 Elric 一百年）",
+   "anchor": "she’d been with him for the last hundred years"
+  },
+  {
+   "value": "a decade or two（学会给住处设结界需要一二十年）",
+   "anchor": "That would’ve taken a decade or two to learn."
+  },
+  {
+   "value": "the four other small trinkets（架子上另外四件小饰品）",
+   "anchor": "the four other small trinkets on the shelf"
+  },
+  {
+   "value": "a few weeks ago（Hannah 几周前才搬进这间公寓）",
+   "anchor": "She moved in here only a few weeks ago"
+  },
+  {
+   "value": "until next summer（她要到明年夏天才攒够买车的钱）",
+   "anchor": "it was going to take her until next summer"
+  },
+  {
+   "value": "at least an hour（尸体运到停尸房至少要一小时）",
+   "anchor": "It’ll take at least an hour before the bodies make their way to the morgue"
+  },
+  {
+   "value": "ten minutes ago（Atticus 十分钟前才与法医办公室确认过）",
+   "anchor": "I checked in with the M.E.’s office ten minutes ago"
+  },
+  {
+   "value": "a couple of weeks（对外称两周后公布调查结果）",
+   "anchor": "in a couple of weeks"
+  }
+ ]
+}

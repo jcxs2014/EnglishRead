@@ -74,7 +74,7 @@ modified: "2026-12-06"
 **读者视角提示**：这一段是“表演性战斗”的典型：双方都没事，观众却得到了足够的刺激。
 
 > **原句 11:** "The pocket watch had rewound time, just a few seconds’ worth, but enough to know what Fitch had up his sleeve and counter it with a move to capture the handle before it could mortally injure the Falcon."
-**中文理解**：怀表把时间倒回了几秒，刚好够 Falcon 看清 Fitch 的杀招，并抢先抓住玉柄，避免被致命击中。
+**中文理解**：怀表把时间倒回了几秒，刚好够 Falcon 看清 Fitch 的杀招，并抢先抓住玉柄，避免被致命击中；Elric 判双方各得一分，比赛进入决胜的第三局。
 **关键词**：rewound time / few seconds / up his sleeve / counter
 **为什么这样写**：用一个“只倒几秒”的限制，避免时间倒流变成万能解；精确的秒数让奇迹仍有边界。
 **读者视角提示**：Falcon 的强不只在于力量，而在于预判；这场对决也提前展示了他为何难对付。
@@ -98,9 +98,9 @@ modified: "2026-12-06"
 **读者视角提示**：这一段把整章的私人刺痛收束成生死判断：她终于要验证自己在 Elric 心里到底值多少。
 
 > **原句 15:** "That’s as far as my thoughts got before I watched the sparkling white serpent launch itself right at me, its mouth open impossibly wide, exposing 3-inch, needle-sharp fangs, headed directly for my face."
-**中文理解**：她的思绪只走到这里，那条闪亮的白蛇就朝她直扑过来，嘴张得不可思议地大，露出三英寸长、针一样尖的獠牙，直取她的脸。
+**中文理解**：她的思绪只走到这里，Fitch 双蛇项圈里那条白蛇就朝她直扑过来；她为暗讽 Veda 才把项圈交给 Fitch，蛇却找上了她。嘴张得不可思议地大，露出三英寸长、针一样尖的獠牙，直取她的脸。
 **关键词**：sparkling / launch / fangs / face
-**为什么这样写**：用“That’s as far as my thoughts got”强行截断内心独白，再把镜头交给动作；细节越具体，危险越贴近。
+**为什么这样写**：用“That’s as far as my thoughts got”强行截断内心独白，再把镜头交给动作；更狠的是因果回旋——她挑项圈本是为了羞辱 Veda，白蛇却选中了她，恶意原路返回。
 **读者视角提示**：章末停在獠牙与脸之间，作者不给她（也不给读者）任何缓冲；下一章必须回答她是否被咬。
 
 ## 本章词汇

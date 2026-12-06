@@ -16,7 +16,7 @@ modified: "2026-12-06"
 > **原句 1:** "I don’t know how Bits came by the ability to heal. If it wasn’t the Falcon, then I don’t know who it could’ve been. I only know that Bits acquired this healing ability right after Ursula and I visited the Falcon."
 **中文理解**：Dovey 承认自己不知道 Bits 的治愈力从何而来；如果不是 Falcon，她想不出别人；她只确定这能力是在她和 Ursula 拜访 Falcon 之后出现的。
 **关键词**：ability to heal / Falcon / acquired / visited
-**为什么这样写**：三个“I don’t know”层层收缩，把已知与未知分开；最后一句给出唯一确定的时间点，像在黑暗里划出一小圈光。
+**为什么这样写**：两个“I don’t know”层层收缩，把已知与未知分开；最后一句“I only know”给出唯一确定的时间点，像在黑暗里划出一小圈光。
 **读者视角提示**：她的不确定不是作者偷懒，而是悬念的支点；读者会和她一起怀疑 Falcon，也会怀疑更古老的东西。
 
 > **原句 2:** "Of any explanation, that one made the most sense. But that would mean that the Phoenix was real. And that someone possessed it."

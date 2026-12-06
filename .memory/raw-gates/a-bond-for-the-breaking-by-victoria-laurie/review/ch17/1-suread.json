@@ -1,0 +1,173 @@
+{
+ "book": "a-bond-for-the-breaking-by-victoria-laurie",
+ "chapter": "ch17",
+ "text": "notes/books/mystery-thriller/a-bond-for-the-breaking-by-victoria-laurie/text/ch17_chapter_17.txt",
+ "facts": [
+  {
+   "fact": "叙述者以 Jacquelyn 的身份给 Fitch 发消息，约他下午三点在 Gert 的酒吧见面。",
+   "anchor": "a message request to Fitch—as Jacquelyn—to meet at Gert’s at three p.m.",
+   "start": 65,
+   "end": 136
+  },
+  {
+   "fact": "叙述者两点半回到 Gert 的酒吧，Gert 已把后隔间摆好餐具酒具并备好鸡尾酒，后来又端来一盘花色拼盘。",
+   "anchor": "She’d set up the back booth with her finest flatware, dishware, and glassware",
+   "start": 907,
+   "end": 984
+  },
+  {
+   "fact": "叙述者以送礼名义把几件包好的空白法器摆在 Fitch 面前，Fitch 挑走钻石玫瑰金指南针留给自己，指定用镶红蓝宝石的金狗哨为她附魔。",
+   "anchor": "He reached for the compass, and I did my best to hide the tight smile",
+   "start": 5283,
+   "end": 5352
+  },
+  {
+   "fact": "Fitch 握拳对狗哨附魔，手上泛出淡紫色 essence，把哨子交给叙述者，警告只能在紧急时使用。",
+   "anchor": "the hand holding the dog whistle was glowing brightly with lavender essence",
+   "start": 13819,
+   "end": 13894
+  },
+  {
+   "fact": "Fitch 告诉叙述者 Veda 的记忆在 Mystic Wars 后被夺走、锁在某个法器里，她投靠 Elric 就是为了换回记忆；她造过四个 merlin，只有他还活着。",
+   "anchor": "I’m the only one still alive.",
+   "start": 10403,
+   "end": 10432
+  },
+  {
+   "fact": "Fitch 抓住叙述者的手腕，要她和 Elric 把他从 Veda 手里救出来。",
+   "anchor": "Fitch reached out to grip my wrist.",
+   "start": 10712,
+   "end": 10747
+  },
+  {
+   "fact": "Fitch 用那支从空白法器桌上偷来的笔在账单上签了 Veda 的全名三次，把账挂到 Veda 名下后离开。",
+   "anchor": "he’d signed her full name three times",
+   "start": 17291,
+   "end": 17328
+  },
+  {
+   "fact": "Gert 发现留下的两个礼盒（原装药盒与护身符）已空，叙述者掏出三张五十美元再加两张五十美元付给她。",
+   "anchor": "which had formerly held the pillbox and the amulet, but were now empty",
+   "start": 17959,
+   "end": 18029
+  },
+  {
+   "fact": "叙述者把账单签名与 Hannah Michaels、Phillipa Fenwick 尸体上纸片的字迹比对，断定所有名字都是 Fitch 写的，他就是把连环杀手召来 Elric 宫廷的人。",
+   "anchor": "He was the one calling serial killers to Elric’s court.",
+   "start": 19049,
+   "end": 19104
+  }
+ ],
+ "relations": [
+  {
+   "a": "Veda",
+   "b": "Fitch",
+   "relation": "Veda 是 Fitch 的 binder（绑定者），Fitch 无法离开她、也无法直接杀她。",
+   "anchor": "She’s my binder. I can’t leave her, and I can’t kill her."
+  },
+  {
+   "a": "Jacquelyn",
+   "b": "Elric Ostergaard",
+   "relation": "Jacquelyn 是 Elric 的副手（number two）。",
+   "anchor": "Elric Ostergaard’s number two"
+  },
+  {
+   "a": "Elric",
+   "b": "Fitch",
+   "relation": "Elric 派叙述者探 Fitch 与 Veda 是否愿意加入他的 court。",
+   "anchor": "how you and Veda might be feeling about joining our court"
+  },
+  {
+   "a": "Veda",
+   "b": "Fitch 的另外三个 merlin",
+   "relation": "Veda 把前三个 merlin 工作至死，Fitch 是四个中唯一活着的。",
+   "anchor": "She killed them. Worked them to death."
+  },
+  {
+   "a": "The Falcon",
+   "b": "Veda",
+   "relation": "两人有旧怨，Falcon 曾要求 Ursula 暗杀 Veda。",
+   "anchor": "his request that Ursula assassinate her"
+  },
+  {
+   "a": "Gert",
+   "b": "叙述者",
+   "relation": "Gert 是酒吧老板兼知情同伙，称呼叙述者的真名 Dovey。",
+   "anchor": "Now, do us all a favor, Dovey, and rid my bar of that blasted dragon rider."
+  },
+  {
+   "a": "Ursula",
+   "b": "叙述者",
+   "relation": "Ursula 配制了真话药水，叙述者把它下在 Fitch 的酒里。",
+   "anchor": "the flattery and Ursula’s truth potion working their magic on him"
+  },
+  {
+   "a": "Veda",
+   "b": "Dovey",
+   "relation": "Veda 视 Dovey 为威胁，Fitch 断言她必死。",
+   "anchor": "She’s as good as dead."
+  }
+ ],
+ "numbers": [
+  {
+   "value": "three p.m.",
+   "anchor": "to meet at Gert’s at three p.m."
+  },
+  {
+   "value": "two-thirty",
+   "anchor": "At two-thirty I was back at Gert’s."
+  },
+  {
+   "value": "18-karat",
+   "anchor": "an 18-karat gold Elsa Peretti–designed pillbox with a ruby closure"
+  },
+  {
+   "value": "over twenty grand",
+   "anchor": "a diamond and rose gold compass that’d set me back over twenty grand"
+  },
+  {
+   "value": "18-karat",
+   "anchor": "pavé-set blue and violet sapphires, entwined in 18-karat yellow gold"
+  },
+  {
+   "value": "5 percent",
+   "anchor": "Fitch had left her a 5 percent tip"
+  },
+  {
+   "value": "three fifty-dollar bills",
+   "anchor": "offering Gert three fifty-dollar bills"
+  },
+  {
+   "value": "two more fifties",
+   "anchor": "I offered her two more fifties"
+  },
+  {
+   "value": "four",
+   "anchor": "murdered four innocent mystics"
+  },
+  {
+   "value": "four merlins",
+   "anchor": "She told you she’s created four merlins in the past few years, right?"
+  },
+  {
+   "value": "five centuries",
+   "anchor": "slowly regaining her power over the past five centuries"
+  },
+  {
+   "value": "seventeenth-floor",
+   "anchor": "within the confines of that seventeenth-floor vault at SPL"
+  },
+  {
+   "value": "Three",
+   "anchor": "Three is a powerful number in spellcasting."
+  },
+  {
+   "value": "three times",
+   "anchor": "he’d signed her full name three times"
+  },
+  {
+   "value": "twenty-four/seven",
+   "anchor": "She’d have me making trinkets twenty-four/seven"
+  }
+ ]
+}

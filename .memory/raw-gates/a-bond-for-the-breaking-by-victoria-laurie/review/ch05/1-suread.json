@@ -1,0 +1,221 @@
+{
+ "book": "a-bond-for-the-breaking-by-victoria-laurie",
+ "chapter": "ch05",
+ "text": "notes/books/mystery-thriller/a-bond-for-the-breaking-by-victoria-laurie/text/ch05_chapter_5.txt",
+ "facts": [
+  {
+   "fact": "Dovey arrives at HQ at half past six, half an hour before the reception, because Elric demanded she be his personal escort for the evening.",
+   "anchor": "Because Elric had demanded that I be his personal escort for the evening",
+   "start": 174,
+   "end": 246
+  },
+  {
+   "fact": "Before HQ, Dovey stops at Ursula's and sees the lines spreading down from the ring on her hand have grown and begun to fan out.",
+   "anchor": "the lines spreading down from the ring on her hand had grown several centimeters",
+   "start": 596,
+   "end": 676
+  },
+  {
+   "fact": "Qin Shi opens Elric's residence door, hugs Dovey, and shows her a compact mirror reflecting the vault lobby guarded by Jacquelyn's blue dragon Priscilla.",
+   "anchor": "lifted a small compact mirror out of his pocket",
+   "start": 3709,
+   "end": 3756
+  },
+  {
+   "fact": "Elric introduces his own merlin Falcon the Wise and, at Veda's gesture, her protege Fitch Klingmann as the two competitors.",
+   "anchor": "the champion will be my good friend and faithful merlin, Falcon the Wise",
+   "start": 17407,
+   "end": 17479
+  },
+  {
+   "fact": "Dovey picks blanks from the table and hands the gold Aquila-constellation lighter to the Falcon and the golden egg to Fitch.",
+   "anchor": "handed him the lighter, turned away without looking him in the eye",
+   "start": 24501,
+   "end": 24567
+  },
+  {
+   "fact": "In the first face-off the Falcon's lighter becomes a golden dragon breathing fire, Fitch grows a golden shield from the flame, and the crowd by applause gives the round to Fitch.",
+   "anchor": "a golden shield was growing out of the flame",
+   "start": 27271,
+   "end": 27315
+  },
+  {
+   "fact": "Veda snatches the second set of blanks from Dovey's palms, raking her nails into them, and later calls Dovey 'pigeon'.",
+   "anchor": "snatched the blanks from my open palms, raking her needle-pointed nails",
+   "start": 30791,
+   "end": 30862
+  },
+  {
+   "fact": "The Falcon's pocket watch rewinds time a few seconds, letting him catch the jade handle Fitch flung at him, and Elric calls a point to each merlin.",
+   "anchor": "The pocket watch had rewound time, just a few seconds’ worth",
+   "start": 32366,
+   "end": 32426
+  },
+  {
+   "fact": "Dovey gives the two-snake choker to Fitch and the six-sided golden die to the Falcon; in the third round the white snake settles on the spoils table and lunges at her face.",
+   "anchor": "the white snake stared directly at me from 2 feet away",
+   "start": 38919,
+   "end": 38973
+  }
+ ],
+ "relations": [
+  {
+   "a": "Dovey",
+   "b": "Elric",
+   "relation": "Former romantic partners; Elric is her binder, and she attends this evening as his escort at his request",
+   "anchor": "We’re no longer romantically involved, but I’m here tonight at his request."
+  },
+  {
+   "a": "Veda",
+   "b": "Elric",
+   "relation": "Veda flirts with Elric; Qin says Elric wants her to join his court and uses Dovey to make her jealous",
+   "anchor": "She’s been flirting with him all day."
+  },
+  {
+   "a": "Veda",
+   "b": "Fitch",
+   "relation": "Veda is the patron who presents Fitch as her newest protege from the Court of Radcliff",
+   "anchor": "my newest protégé, Fitch Klingmann"
+  },
+  {
+   "a": "Elric",
+   "b": "Falcon",
+   "relation": "Falcon is Elric's own merlin and champion in the challenge",
+   "anchor": "my good friend and faithful merlin, Falcon the Wise"
+  },
+  {
+   "a": "Dovey",
+   "b": "Qin Shi",
+   "relation": "Close friends; Qin escorts her to the buffet and she calls him her dear friend",
+   "anchor": "I adored Qin Shi"
+  },
+  {
+   "a": "Dovey",
+   "b": "Gib",
+   "relation": "Lovers; Gib is the modern-era man whose respect and love made her see Elric's control",
+   "anchor": "It wasn’t until Gib came along—a man from the modern era"
+  },
+  {
+   "a": "Dovey",
+   "b": "Ursula",
+   "relation": "Friends; Dovey checks on Ursula's ring-marked hand and tells her about Dex's ring",
+   "anchor": "I’d stopped at Ursula’s to check on her"
+  },
+  {
+   "a": "Priscilla",
+   "b": "Jacquelyn",
+   "relation": "Priscilla is one of Jacquelyn's dragons, the smallest but deadliest, set to guard the trinket vault",
+   "anchor": "Priscilla, Jacquelyn’s blue dragon"
+  }
+ ],
+ "numbers": [
+  {
+   "value": "half past six",
+   "anchor": "I arrived at HQ promptly at half past six"
+  },
+  {
+   "value": "seven (reception start)",
+   "anchor": "the reception began at seven"
+  },
+  {
+   "value": "half hour early",
+   "anchor": "at least a half hour early"
+  },
+  {
+   "value": "eighteenth floor",
+   "anchor": "pressed the button for the eighteenth floor"
+  },
+  {
+   "value": "approximately twenty-two thousand square feet",
+   "anchor": "approximately twenty-two thousand square feet"
+  },
+  {
+   "value": "late 1960s",
+   "anchor": "since he’d had the building constructed in the late 1960s"
+  },
+  {
+   "value": "4-foot-11",
+   "anchor": "the 4-foot-11 trinket guardian"
+  },
+  {
+   "value": "one hundred years",
+   "anchor": "in the one hundred years that I’d known him"
+  },
+  {
+   "value": "seven feet tall at the shoulders",
+   "anchor": "At only seven feet tall at the shoulders"
+  },
+  {
+   "value": "thirty-foot dragon",
+   "anchor": "The enormous thirty-foot dragon"
+  },
+  {
+   "value": "180 years",
+   "anchor": "our 180 years together had meant nothing"
+  },
+  {
+   "value": "nearly two hundred years",
+   "anchor": "nearly two hundred years deeply rooted"
+  },
+  {
+   "value": "ten carat or more",
+   "anchor": "ten carat or more"
+  },
+  {
+   "value": "ten rings",
+   "anchor": "the ten rings adorning Veda’s hands"
+  },
+  {
+   "value": "best two out of three",
+   "anchor": "This will be a best two out of three face-off"
+  },
+  {
+   "value": "five minutes",
+   "anchor": "five minutes to enchant their blank"
+  },
+  {
+   "value": "well over five hundred years",
+   "anchor": "a merlin for well over five hundred years"
+  },
+  {
+   "value": "last thirty to fifty years or so",
+   "anchor": "only within the last thirty to fifty years or so"
+  },
+  {
+   "value": "level four or five",
+   "anchor": "only to about a level four or five"
+  },
+  {
+   "value": "over five hundred miles",
+   "anchor": "over five hundred miles"
+  },
+  {
+   "value": "two weeks",
+   "anchor": "it’d taken me two weeks to recover"
+  },
+  {
+   "value": "at least ten degrees",
+   "anchor": "warmed at least ten degrees"
+  },
+  {
+   "value": "twenty times in size",
+   "anchor": "grew twenty times in size"
+  },
+  {
+   "value": "3 feet long, 10 or 11 feet wingspan, 6-inch talons",
+   "anchor": "its body at least 3 feet long with a wingspan that had to be 10 or 11 feet"
+  },
+  {
+   "value": "3-inch, needle-sharp fangs",
+   "anchor": "exposing 3-inch, needle-sharp fangs"
+  },
+  {
+   "value": "2 feet away",
+   "anchor": "from 2 feet away"
+  },
+  {
+   "value": "level twelve trinket",
+   "anchor": "a level twelve trinket"
+  }
+ ]
+}

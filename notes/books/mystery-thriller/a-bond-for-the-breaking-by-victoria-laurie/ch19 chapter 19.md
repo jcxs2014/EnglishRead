@@ -32,7 +32,7 @@ modified: "2026-12-06"
 **读者视角提示**：Falcon 若接下药瓶，就踏进了 Dovey 设计的“亲自下手”陷阱。
 
 > **原句 4:** "She understands something is preventing you from murdering the mystic yourself, so she is going to offer you a loophole and assure you that the potion is”—Ursula paused to use air quotes—“‘truth serum.’ That should create the ability for you to get the deed done."
-**中文理解**：Ursula 说，Ursula 知道有东西阻止 Falcon 亲自动手，所以给他一个漏洞，并保证这药是“truth serum”，这样他就能完成暗杀。
+**中文理解**：Ursula 转述 Petra 的话：Petra 知道有东西阻止 Falcon 亲自动手，所以给他一个漏洞，并保证这药是“truth serum”，这样他就能完成暗杀。
 **关键词**：preventing / loophole / truth serum / deed
 **为什么这样写**：把“毒药”说成“truth serum”，既解释 Falcon 为何能绕过 binding，又为后文的反转埋下字面意义上的伏笔。
 **读者视角提示**：Falcon 以为自己在利用漏洞，实际上他被“truth serum”这三个字骗了。
@@ -65,7 +65,7 @@ modified: "2026-12-06"
 **中文理解**：Dovey 对 Veda 说：丈夫骗了你；你记忆的钥匙一直锁在我的金库里；只要你只向我效忠，我就把面具送给你。
 **关键词**：misled / key to your memories / gift / loyalty
 **为什么这样写**：她把“效忠”包装成交易，把面具变成诱饵；条件越明确，Veda 越难拒绝。
-**读者视角提示**：Veda 的渴望被当众展示；这也让她的背叛显得更可利用。
+**读者视角提示**：Veda 的渴望被当众展示；但面具在她指尖碰到前就消失了——这份“礼物”从头到尾是假的，她效忠换来的只是一场空。
 
 > **原句 10:** "“I pledge fealty to you and only you, my queen,” she said. Warmth swept through me as the promise of her fealty bound her to me. I smiled again in victory."
 **中文理解**：Veda 说“我向你，只向你效忠，我的女王”；誓言生效，暖流穿过 Dovey，她再次露出胜利的微笑。

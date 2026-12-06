@@ -1,0 +1,135 @@
+{
+ "book": "a-bond-for-the-breaking-by-victoria-laurie",
+ "chapter": "ch20",
+ "text": "notes/books/mystery-thriller/a-bond-for-the-breaking-by-victoria-laurie/text/ch20_chapter_20.txt",
+ "facts": [
+  {
+   "fact": "Finn 挡在 Petra 身前，双手灌满深蓝 essence，像狙击手一样逐个点射冲来的 unbound。",
+   "anchor": "Finn stepped in front of me, his hands pools of dark blue essence",
+   "start": 103,
+   "end": 168
+  },
+  {
+   "fact": "Dex Valerius 把 Ursula 抱出帐篷、藏着她带到 Petra 身边放下，随后取出一支细金笔注入 essence，金笔展开成一把与他几乎等高的阔剑。",
+   "anchor": "withdrawing a thin gold pen that he pumped his essence into",
+   "start": 677,
+   "end": 736
+  },
+  {
+   "fact": "Petra 从手拿包里取出蛋，还没注入 essence，就被 Dex 撞到肩膀向后跌倒，蛋脱手掉在地上。",
+   "anchor": "so hard that I fell back, dropping the egg",
+   "start": 2236,
+   "end": 2278
+  },
+  {
+   "fact": "Petra 用尽最后 essence 吹响 Fitch 为她施过魔的哨子，哨子完全没有声音，随后巨龙 Brutellah 出现，用火焰焚烧场上的 unbound。",
+   "anchor": "It made no sound. No sound at all.",
+   "start": 6754,
+   "end": 6788
+  },
+  {
+   "fact": "Petra 撑不住 Gib 的体重时，Flayer（Finn）把 Gib 扛到一肩，替他走完剩下的路送到车边。",
+   "anchor": "lift Gib over one shoulder and carry him the rest of the way to the car",
+   "start": 9849,
+   "end": 9920
+  },
+  {
+   "fact": "Finn 在驾驶座上呕血昏沉，Ursula 抓住方向盘、把车挂空挡；Finn 整个人压在方向盘上后，车冲进路边的沟里，全车人被向前甩。",
+   "anchor": "the car careened into a ditch, throwing all of us forward",
+   "start": 12421,
+   "end": 12478
+  },
+  {
+   "fact": "Flayer 濒死时抓住衣领上带 Petra 纹章的胸针，胸针把他救活、止血并让他陷入昏睡；Petra 随后扯下胸针按在 Gib 皮肤上并注入自己的 essence，却毫无反应。",
+   "anchor": "tore the brooch out of the lapel of his coat and shoved it against Gib’s skin",
+   "start": 16446,
+   "end": 16523
+  },
+  {
+   "fact": "Gib 起身扶住倒下的 Finn，Petra 追问 Veda 用了什么 trinket，Veda 说没有用 trinket——是她自己把 Gib 治好，并宣布 Gib 已不再是 mystique léger，而是完全 bound、她的新 merlin。",
+   "anchor": "He is no longer a mystique léger, Petra. He is now fully bound.",
+   "start": 20046,
+   "end": 20109
+  }
+ ],
+ "relations": [
+  {
+   "a": "Ursula",
+   "b": "Dex Valerius",
+   "relation": "Ursula 视 Dex 为爱人（beloved），见他被围杀时尖叫着他的名字",
+   "anchor": "her beloved being felled before her eyes"
+  },
+  {
+   "a": "Veda",
+   "b": "Gib",
+   "relation": "Veda 治好 Gib 后宣称他是自己的新 merlin、献给女王的礼物（主仆/归属关系）",
+   "anchor": "My newest merlin, and a gift to my queen"
+  },
+  {
+   "a": "Petra",
+   "b": "Ursula",
+   "relation": "Petra 曾把一枚 cocktail ring 交给 Ursula，用作掩盖 Bits 治愈能力的幌子",
+   "anchor": "the cocktail ring I’d given her as a ruse to cover Bits’s healing powers"
+  },
+  {
+   "a": "Jacquelyn",
+   "b": "Brutellah",
+   "relation": "Brutellah 是 Jacquelyn 最忠诚的龙，她不解 Petra 如何让它为敌方作战",
+   "anchor": "how it was that Petra had gotten her most loyal dragon to fight for the enemy"
+  },
+  {
+   "a": "Fitch",
+   "b": "Petra",
+   "relation": "Fitch 在误以为 Petra 是 Jacquelyn 时，为她施了那枚哨子",
+   "anchor": "the whistle that Fitch had enchanted for me when he thought I was Jacquelyn"
+  },
+  {
+   "a": "Dex Valerius",
+   "b": "Ursula",
+   "relation": "Dex 把 Ursula 抱出帐篷并藏着她，把她安置在自己身后保护",
+   "anchor": "holding on to Ursula to conceal her as he’d carried her out of the tent"
+  }
+ ],
+ "numbers": [
+  {
+   "value": "CHAPTER 20",
+   "anchor": "CHAPTER 20"
+  },
+  {
+   "value": "50 feet",
+   "anchor": "It was 50 feet away"
+  },
+  {
+   "value": "5-foot claws",
+   "anchor": "massive feet tipped with 5-foot claws"
+  },
+  {
+   "value": "two feet off the ground",
+   "anchor": "lifting him two feet off the ground with one hand"
+  },
+  {
+   "value": "three of the killers",
+   "anchor": "three of the killers rushing us broke off from the front"
+  },
+  {
+   "value": "at least half a dozen times",
+   "anchor": "He’s been shot at least half a dozen times!"
+  },
+  {
+   "value": "three to five times longer than an unbound",
+   "anchor": "he’d live three to five times longer than an unbound"
+  },
+  {
+   "value": "120 pounds",
+   "anchor": "at least 120 pounds heavier than myself"
+  },
+  {
+   "value": "a torso five times my height",
+   "anchor": "a torso five times my height"
+  },
+  {
+   "value": "six of us",
+   "anchor": "Of the six of us, she’d been the least affected"
+  }
+ ]
+}

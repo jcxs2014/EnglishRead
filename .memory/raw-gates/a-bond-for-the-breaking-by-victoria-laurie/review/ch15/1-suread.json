@@ -1,0 +1,177 @@
+{
+ "book": "a-bond-for-the-breaking-by-victoria-laurie",
+ "chapter": "ch15",
+ "text": "notes/books/mystery-thriller/a-bond-for-the-breaking-by-victoria-laurie/text/ch15_chapter_15.txt",
+ "facts": [
+  {
+   "fact": "Dovey stands in the doorway and forbids Finn from crossing the threshold; the warehouse ward hurls him backward and he nearly falls.",
+   "anchor": "he was rocketed backward, causing him to stumble",
+   "start": 2886,
+   "end": 2934
+  },
+  {
+   "fact": "Dovey takes a photo of the sleeping Dex with Ember's snout pressed to his chest and shows it to Finn, planning to text it to Esmé so she stops worrying.",
+   "anchor": "making sure to include Ember’s snout pressed to Dex’s chest",
+   "start": 4610,
+   "end": 4669
+  },
+  {
+   "fact": "Dovey steps outside, closes the door, and whispers to Finn that the Falcon intends to assassinate Veda and is using Ursula to do it.",
+   "anchor": "Because the Falcon intends to assassinate Veda.",
+   "start": 10781,
+   "end": 10828
+  },
+  {
+   "fact": "At Gert's bar Finn lays a stack of hundreds on the table to pay for the meals of the mystics who fled when he walked in.",
+   "anchor": "lifted out a stack of hundreds",
+   "start": 12475,
+   "end": 12505
+  },
+  {
+   "fact": "Finn twists the thick gold ring on his pinkie and raises a bubble of secrecy around their booth before Dovey tells him about the Falcon's rings.",
+   "anchor": "twisted the thick, flat gold ring on his pinkie finger",
+   "start": 16750,
+   "end": 16804
+  },
+  {
+   "fact": "Dovey tells Finn the Falcon presented Ursula with two rings, one for her and one for the object of her affection (Dex).",
+   "anchor": "he presented Ursula with two rings",
+   "start": 18390,
+   "end": 18424
+  },
+  {
+   "fact": "Finn calls the merlin match a charade in which the Falcon held back, and tells Dovey to question Fitch about the grudge between Veda and the Falcon.",
+   "anchor": "The merlin match was a charade, Dovey.",
+   "start": 28706,
+   "end": 28744
+  },
+  {
+   "fact": "Finn tells Dovey that Ember the First died saving Esmé's life, and that without her sacrifice Clepsydra and Sequoia would rule the world.",
+   "anchor": "She died saving Esmé’s life.",
+   "start": 30833,
+   "end": 30861
+  },
+  {
+   "fact": "Before leaving, Finn lays an extra hundred on the table.",
+   "anchor": "Finn stood and laid an extra hundred on the table.",
+   "start": 29780,
+   "end": 29830
+  }
+ ],
+ "relations": [
+  {
+   "a": "Finn",
+   "b": "Esmé",
+   "relation": "in love; he acts as her boyfriend and runs her errands",
+   "anchor": "he and Esmé were in love"
+  },
+  {
+   "a": "Finn",
+   "b": "Gideon",
+   "relation": "identical twin brothers",
+   "anchor": "His identical twin brother, Gideon"
+  },
+  {
+   "a": "Gideon",
+   "b": "Esmé",
+   "relation": "Gideon is Esmé's mentee",
+   "anchor": "just so happened to be Esmé’s mentee"
+  },
+  {
+   "a": "Finn",
+   "b": "Petra",
+   "relation": "Finn is Petra's lieutenant",
+   "anchor": "he was Petra’s lieutenant"
+  },
+  {
+   "a": "Ursula",
+   "b": "Dex",
+   "relation": "Ursula loves Dex; he is the object of her affection",
+   "anchor": "one for the object of her affection"
+  },
+  {
+   "a": "Dovey",
+   "b": "Elric",
+   "relation": "Dovey is Elric's employee and former favorite",
+   "anchor": "It’s obvious why you’re Elric’s favorite."
+  },
+  {
+   "a": "Adolpho",
+   "b": "Ursula",
+   "relation": "were lovers during the Mystic Wars",
+   "anchor": "Adolpho and Ursula were lovers at the time"
+  },
+  {
+   "a": "Falcon",
+   "b": "Adolpho",
+   "relation": "the Falcon was Adolpho's protégé",
+   "anchor": "the Falcon was the protégé of Adolpho the Imperial"
+  },
+  {
+   "a": "Veda",
+   "b": "Falcon",
+   "relation": "former lovers with a complicated history",
+   "anchor": "They were lovers?"
+  },
+  {
+   "a": "Clepsydra",
+   "b": "Sequoia",
+   "relation": "lovers",
+   "anchor": "Clepsydra and her lover, Sequoia"
+  },
+  {
+   "a": "Dovey",
+   "b": "Ember",
+   "relation": "Dovey has vowed to protect Ember",
+   "anchor": "I had literally just made a vow to protect Ember"
+  },
+  {
+   "a": "Finn",
+   "b": "Dex",
+   "relation": "Finn vowed to Esmé that he would protect Valerius",
+   "anchor": "I vowed to Esmé that I would protect Valerius."
+  }
+ ],
+ "numbers": [
+  {
+   "value": "at least 3 inches",
+   "anchor": "at least 3 inches in height over Dex"
+  },
+  {
+   "value": "seven a.m.",
+   "anchor": "It’s barely seven a.m."
+  },
+  {
+   "value": "an hour and a half",
+   "anchor": "Didn’t he just get off a plane from France an hour and a half ago?"
+  },
+  {
+   "value": "five minutes",
+   "anchor": "We arrived at Gert’s bar only five minutes later."
+  },
+  {
+   "value": "a table of six",
+   "anchor": "enough food for a table of six"
+  },
+  {
+   "value": "two days ago",
+   "anchor": "She broke down two days ago"
+  },
+  {
+   "value": "five hundred years",
+   "anchor": "kept on a short leash for five hundred years"
+  },
+  {
+   "value": "level six",
+   "anchor": "This is a level six trinket at best, Dovey."
+  },
+  {
+   "value": "two years ago",
+   "anchor": "two years ago, it had been relocated"
+  },
+  {
+   "value": "a year ago",
+   "anchor": "Ember had died a year ago"
+  }
+ ]
+}

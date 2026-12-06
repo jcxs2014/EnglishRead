@@ -1,0 +1,167 @@
+{
+ "book": "a-bond-for-the-breaking-by-victoria-laurie",
+ "chapter": "ch01",
+ "text": "notes/books/mystery-thriller/a-bond-for-the-breaking-by-victoria-laurie/text/ch01_chapter_1.txt",
+ "facts": [
+  {
+   "fact": "Dovey Van Dalen climbs in through the third-story window of Arlo's house in the middle of the night and asks him for a trinket to protect Gib.",
+   "anchor": "I need a trinket,” I told Arlo in answer to his question.",
+   "start": 2433,
+   "end": 2490
+  },
+  {
+   "fact": "Arlo trades Dovey a pair of gold and emerald button covers that turn the wearer invisible and silent, taking her replicator paintbrush in exchange.",
+   "anchor": "Then he pivoted and held the trinkets out to me.",
+   "start": 17550,
+   "end": 17598
+  },
+  {
+   "fact": "Arlo awakens one button cover, walks invisibly past Dovey, out of the workshop, down the stairs and out to her car, then rings the doorbell holding her hedgehog Bits.",
+   "anchor": "standing on the front step was Arlo, holding my beloved pet hedgehog, Bits.",
+   "start": 14064,
+   "end": 14139
+  },
+  {
+   "fact": "Elric Ostergaard waits outside Dovey's back door and opens her re-warded front door himself before she can put her key in the lock.",
+   "anchor": "the knob twisted, and the door opened.",
+   "start": 22498,
+   "end": 22536
+  },
+  {
+   "fact": "Elric asks Dovey to attend his reception for Veda Akkineni as his escort, and she agrees to come.",
+   "anchor": "As my escort,” he added.",
+   "start": 28676,
+   "end": 28700
+  },
+  {
+   "fact": "Elric tells Dovey that Veda will bring her newly minted merlin Fitch Klingmann to be matched against his own merlin, the Falcon.",
+   "anchor": "Fitch Klingmann. Newly minted.",
+   "start": 28098,
+   "end": 28128
+  },
+  {
+   "fact": "Dovey refuses Elric's suggestion of resuming their romance, telling him she is with Gib now.",
+   "anchor": "I’d say no, Elric. I’m with Gib now.",
+   "start": 29275,
+   "end": 29311
+  },
+  {
+   "fact": "Elric orders Dovey to tell Barlow that his appearance at the reception is mandatory.",
+   "anchor": "Tell Barlow his appearance is mandatory.",
+   "start": 30071,
+   "end": 30111
+  }
+ ],
+ "relations": [
+  {
+   "a": "Dovey Van Dalen",
+   "b": "Elric Ostergaard",
+   "relation": "Former lovers for nearly two hundred years; he is her boss and her binder, and she ended the romance after falling for Gib.",
+   "anchor": "my boss (and former lover), Elric Ostergaard"
+  },
+  {
+   "a": "Dovey Van Dalen",
+   "b": "Gib (Grant)",
+   "relation": "Current romantic partners; he is an unbound FBI agent turned léger and castor whom she is helping.",
+   "anchor": "unbound FBI agent you were working with last year"
+  },
+  {
+   "a": "Dovey Van Dalen",
+   "b": "Arlo",
+   "relation": "Friends; he is an old albino mystic and trinket magician who supplies and repairs trinkets for her.",
+   "anchor": "my dear friend Arlo"
+  },
+  {
+   "a": "Dex Valerius",
+   "b": "Gib (Grant)",
+   "relation": "Dex is Gib's mentor and has become his close friend.",
+   "anchor": "He’s being mentored by Dex Valerius."
+  },
+  {
+   "a": "Dex Valerius",
+   "b": "Esmé Bellarose",
+   "relation": "Dex is Esmé's lieutenant; she is a thief on Elric's payroll.",
+   "anchor": "He’s her lieutenant."
+  },
+  {
+   "a": "Ursula",
+   "b": "Dex Valerius",
+   "relation": "Romantically involved; Dovey plans to use Ursula to talk Dex out of using Gib.",
+   "anchor": "Ursula and Dex are a thing."
+  },
+  {
+   "a": "Elric Ostergaard",
+   "b": "Petra",
+   "relation": "Married; Petra is described as a frighteningly jealous mystic.",
+   "anchor": "Elric’s wife, Petra"
+  },
+  {
+   "a": "Veda Akkineni",
+   "b": "Radcliff",
+   "relation": "Veda was in Radcliff's court under fealty, and Radcliff has already released her from it.",
+   "anchor": "Radcliff will release her from her fealty to him?"
+  }
+ ],
+ "numbers": [
+  {
+   "value": "nearly two hundred years (romance)",
+   "anchor": "our nearly two-hundred-year-old romance"
+  },
+  {
+   "value": "181 years",
+   "anchor": "He’d kept close tabs on me for 181 years"
+  },
+  {
+   "value": "180 years",
+   "anchor": "the endearment he’d called me for 180 years"
+  },
+  {
+   "value": "ten months",
+   "anchor": "He hadn’t used the moniker once in the past ten months"
+  },
+  {
+   "value": "twenty-five to thirty",
+   "anchor": "Perhaps only twenty-five to thirty in existence"
+  },
+  {
+   "value": "three to five times",
+   "anchor": "He’ll live three to five times longer than any unbound"
+  },
+  {
+   "value": "level three trinket from six feet away",
+   "anchor": "wake up a level three trinket from six feet away"
+  },
+  {
+   "value": "three weeks ago",
+   "anchor": "Dex told me three weeks ago"
+  },
+  {
+   "value": "level six",
+   "anchor": "anything more powerful than a level six"
+  },
+  {
+   "value": "6-foot-3-inch",
+   "anchor": "a 6-foot-3-inch frame"
+  },
+  {
+   "value": "well over a hundred years",
+   "anchor": "I’d owned for well over a hundred years in Georgetown"
+  },
+  {
+   "value": "twelfth to the fourteenth century",
+   "anchor": "from the twelfth to the fourteenth century"
+  },
+  {
+   "value": "five hundred years",
+   "anchor": "over the last five hundred years"
+  },
+  {
+   "value": "2:30 a.m.",
+   "anchor": "which read 2:30 a.m."
+  },
+  {
+   "value": "Seven o’clock",
+   "anchor": "Tonight. Seven o’clock. At the residence."
+  }
+ ]
+}

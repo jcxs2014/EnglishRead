@@ -1,0 +1,137 @@
+{
+ "book": "a-bond-for-the-breaking-by-victoria-laurie",
+ "chapter": "ch13",
+ "text": "notes/books/mystery-thriller/a-bond-for-the-breaking-by-victoria-laurie/text/ch13_chapter_13.txt",
+ "facts": [
+  {
+   "fact": "Jacquelyn 下令把全体员工置于警戒状态，让 Hyacinth 调配 Elric 的车队、并通知法庭安保接送员工上下班。",
+   "anchor": "give notice to our court security to give rides or escort",
+   "start": 830,
+   "end": 887
+  },
+  {
+   "fact": "Dovey 建议做一次点名以防还有别人失踪，Jacquelyn 说会让 Jeneve 立刻去办。",
+   "anchor": "it might be prudent to take a roll call",
+   "start": 1000,
+   "end": 1039
+  },
+  {
+   "fact": "Gib 与 Dovey 到 Cenzo's 意大利餐厅取走甜豌豆 agnolotti 与 tortiglioni rosa 的外带，又去隔壁酒铺挑了一瓶 cabernet，然后回 Gib 家。",
+   "anchor": "we picked up our to-go orders of sweet pea agnolotti and tortiglioni rosa",
+   "start": 1401,
+   "end": 1474
+  },
+  {
+   "fact": "Mateo 在 Gib 家照看狗、写作业，他父亲开车来接他去看 Wizards 的比赛，他抓起外套和背包冲出门。",
+   "anchor": "headed to a Wizards game",
+   "start": 3349,
+   "end": 3373
+  },
+  {
+   "fact": "Gib 的团队确认了第二名连环杀手的身份：来自巴尔的摩的 Gerrard Rodighiero，一名四十九岁的水管工。",
+   "anchor": "A man by the name of Gerrard Rodighiero from Baltimore.",
+   "start": 14321,
+   "end": 14376
+  },
+  {
+   "fact": "Rodighiero 因胶质母细胞瘤接受过放疗但肿瘤未缩小，两周前被医生转入姑息治疗。",
+   "anchor": "had undergone radiation treatments for his glioblastoma",
+   "start": 14855,
+   "end": 14910
+  },
+  {
+   "fact": "Dovey 随口命令 Bits 去找 Phoenix，Bits 立刻消失、随后又出现在同一个抱枕上。",
+   "anchor": "Bits, go find the Phoenix, would you?",
+   "start": 9681,
+   "end": 9718
+  },
+  {
+   "fact": "Dovey 打电话给 Myrtle 追查 Phillipa 与 Hannah 的交集，结果一无所获：两人楼层、出入口、午餐地点、上下班时间都不同。",
+   "anchor": "Phillipa worked on the thirteenth floor, Hannah on the second",
+   "start": 15860,
+   "end": 15921
+  },
+  {
+   "fact": "凌晨三点 Ursula 打电话给 Dovey 求救，说 Dex 快死了；Dovey 立刻下床穿衣。",
+   "anchor": "Ursula cried, her voice cracking on a sob",
+   "start": 19420,
+   "end": 19461
+  }
+ ],
+ "relations": [
+  {
+   "a": "Dovey",
+   "b": "Gib",
+   "relation": "恋人，同住并同床",
+   "anchor": "We traveled up the stairs together and fell into bed"
+  },
+  {
+   "a": "Mateo Gutierrez",
+   "b": "Gib",
+   "relation": "邻居家的少年，替 Gib 遛狗、看狗",
+   "anchor": "walked Moose twice a day and often stayed until his supper hour"
+  },
+  {
+   "a": "Mr. Gutierrez",
+   "b": "Mateo",
+   "relation": "父子；父亲是 D.C. 警局的 Gutierrez 警监",
+   "anchor": "Captain Gutierrez of the D.C. police"
+  },
+  {
+   "a": "Jacquelyn",
+   "b": "Dovey",
+   "relation": "上级与下属，Jacquelyn 要求随时向她汇报",
+   "anchor": "you and Barlow carry on, but continue to keep me in the loop"
+  },
+  {
+   "a": "Dovey",
+   "b": "Bits",
+   "relation": "Bits 是跟着 Dovey 的刺猬，听得懂英语",
+   "anchor": "Bits seems to have a sixth sense when it comes to me"
+  },
+  {
+   "a": "Ursula",
+   "b": "Dovey",
+   "relation": "可随时求助的朋友/同僚",
+   "anchor": "Dovey, I need you!"
+  }
+ ],
+ "numbers": [
+  {
+   "value": "forty-nine",
+   "anchor": "forty-nine-year-old plumber"
+  },
+  {
+   "value": "a hundred and sixty-four",
+   "anchor": "a hundred and sixty-four years older than you"
+  },
+  {
+   "value": "level fifteen",
+   "anchor": "The level fifteen trinket guarantees immortality"
+  },
+  {
+   "value": "ten to fifteen minutes",
+   "anchor": "can take ten to fifteen minutes"
+  },
+  {
+   "value": "thirteenth floor / second floor",
+   "anchor": "Phillipa worked on the thirteenth floor, Hannah on the second"
+  },
+  {
+   "value": "three in the morning",
+   "anchor": "at three in the morning"
+  },
+  {
+   "value": "midnight",
+   "anchor": "At midnight Gib and I called it a night"
+  },
+  {
+   "value": "three or four years old",
+   "anchor": "the vet suggested he was perhaps only three or four years old"
+  },
+  {
+   "value": "weeks to live",
+   "anchor": "Each had perhaps only weeks to live"
+  }
+ ]
+}

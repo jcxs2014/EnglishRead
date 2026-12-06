@@ -1,0 +1,131 @@
+{
+ "book": "a-bond-for-the-breaking-by-victoria-laurie",
+ "chapter": "ch12",
+ "text": "notes/books/mystery-thriller/a-bond-for-the-breaking-by-victoria-laurie/text/ch12_chapter_12.txt",
+ "facts": [
+  {
+   "fact": "Dovey hands Gib the crystal ball taken from Hannah's and orders him to push essence into it; the ball lights blue and his fear subsides.",
+   "anchor": "lifted out the crystal ball that I’d taken from Hannah’s",
+   "start": 4148,
+   "end": 4204
+  },
+  {
+   "fact": "Jacquelyn hands Dovey a gold extendable pointer with a white crystal tip that glows pink for a magic-user and blue for an unbound.",
+   "anchor": "She handed me the pointer, and I took it.",
+   "start": 10852,
+   "end": 10893
+  },
+  {
+   "fact": "Jacquelyn gives Dovey a bronze, copper and gold cicada hairpin that erases the medical examiner's memory when placed in his palm.",
+   "anchor": "She lifted out a hairpin that was tipped with a bronze, copper, and gold cicada.",
+   "start": 11100,
+   "end": 11180
+  },
+  {
+   "fact": "Jacquelyn promises to buy out Myrtle Brittania's entire inventory so the binder can take time off to grieve Hannah.",
+   "anchor": "I’ll personally see to it that we buy out her entire inventory",
+   "start": 12560,
+   "end": 12622
+  },
+  {
+   "fact": "Dr. Weston tells Gib the cause of death was cardiac tamponade from cardiac trauma, with the wound matching the weapon found at the scene.",
+   "anchor": "Cardiac tamponade caused by cardiac trauma.",
+   "start": 17797,
+   "end": 17840
+  },
+  {
+   "fact": "Weston reports finding a handwritten scrap of paper reading \"Hannah Michaels\" in Hannah's mouth under her tongue.",
+   "anchor": "I also found a piece of scrap paper in her mouth under her tongue",
+   "start": 18702,
+   "end": 18767
+  },
+  {
+   "fact": "Weston shows a third body with fresh rope burns and fingerprints matching the dagger, identifying him as the man who murdered the girl.",
+   "anchor": "“These are rope burns,” he said. “They’re fresh.",
+   "start": 20504,
+   "end": 20552
+  },
+  {
+   "fact": "Dovey presses the hairpin on Dr. Weston and commands him to forget the victim beyond strangled and an approximate description, then she and Gib wheel Hannah's body into Weston's office.",
+   "anchor": "You will remember nothing of this victim other than she was strangled",
+   "start": 23222,
+   "end": 23291
+  }
+ ],
+ "relations": [
+  {
+   "a": "Dovey",
+   "b": "Gib",
+   "relation": "partners in the investigation and lovers (she calls him \"my love\")",
+   "anchor": "Best to collect yourself, my love."
+  },
+  {
+   "a": "Jacquelyn",
+   "b": "Elric",
+   "relation": "Jacquelyn is Elric's lieutenant; Fitch has a crush on her",
+   "anchor": "Elric’s lieutenant"
+  },
+  {
+   "a": "Fitch",
+   "b": "Veda",
+   "relation": "Fitch is Veda's merlin",
+   "anchor": "Veda’s merlin is interested in my research on the Phoenix"
+  },
+  {
+   "a": "Myrtle Brittania",
+   "b": "Hannah",
+   "relation": "Myrtle was Hannah's binder",
+   "anchor": "Myrtle Brittania was Hannah’s binder"
+  },
+  {
+   "a": "Ursula",
+   "b": "Dovey",
+   "relation": "close friends; Dovey is deeply worried for her",
+   "anchor": "I was so concerned for my friend."
+  },
+  {
+   "a": "Jacquelyn",
+   "b": "Brutellah",
+   "relation": "Jacquelyn owns Brutellah, her largest dragon",
+   "anchor": "Jacquelyn’s largest dragon"
+  }
+ ],
+ "numbers": [
+  {
+   "value": "twenty minutes",
+   "anchor": "we arrived at HQ twenty minutes later."
+  },
+  {
+   "value": "30 feet",
+   "anchor": "a beast 30 feet tall at the shoulders"
+  },
+  {
+   "value": "seven",
+   "anchor": "Jacquelyn had seven dragons in total"
+  },
+  {
+   "value": "eighteenth floor",
+   "anchor": "two mystics who worked on the eighteenth floor"
+  },
+  {
+   "value": "four years",
+   "anchor": "the brief four years she’d spent with Myrtle"
+  },
+  {
+   "value": "a hundred pounds",
+   "anchor": "used in excess of a hundred pounds of force"
+  },
+  {
+   "value": "point two-six",
+   "anchor": "His BAC measured at point two-six."
+  },
+  {
+   "value": "the size of a golf ball",
+   "anchor": "had a glioblastoma the size of a golf ball"
+  },
+  {
+   "value": "an inch or so",
+   "anchor": "“Only an inch or so,” she confessed."
+  }
+ ]
+}

@@ -142,4 +142,4 @@ modified: "2026-12-06"
 | badge | 警徽，证件 | He paused in front of the clerk and held up his badge. |
 
 ## 一句话总结
-Elric 用“允许绑定 Gib”试探 Dovey 的服从，Dovey 第一次当面说不；而 Phillipa 的尸体与舌下真名纸条，把失窃案改写成一场法师内部的连环谋杀。
+Elric 用“允许绑定 Gib”试探 Dovey 的服从，Dovey 当面说“这对我很重要”；而 Phillipa 的尸体与舌下真名纸条，把失窃案改写成一场法师内部的连环谋杀。

@@ -55,17 +55,17 @@ modified: "2026-12-06"
 **为什么这样写**：用“never heard”先制造唯一性，再把 Bits 与传说级法器并列；读者会自然追问：Bits 会不会就是 Phoenix，或与它有关。
 **读者视角提示**：这是全书的重要猜测，不是已证事实；叙述者用的是“rumored”，读者应保留怀疑。
 
-> **原句 8:** "I stared at Dex’s earnest and worried expression, knowing the ring must be influencing the intensity of his feelings. “See, that’s just it, Dex. The ring you’re wearing has an enchantment, and that enchantment is causing you to feel like Ursula is the only woman for you.”"
+> **原句 8:** "“Yep. The Falcon had already secured the purchase, but Ezzy convinced the selling mystic that Boris would be the better companion and scooped up the cub before the merlin had a chance to pick him up. The Falcon confronted her."
+**中文理解**：Dex 说 Falcon 本已买下那只 bearena 幼崽，但 Esmé 说服卖家，说 Finn 的成年 bearena Boris 更适合给幼崽作伴，于是抢先带走；Falcon 因此找她对峙。
+**关键词**：secured the purchase / scooped up / cub / confronted
+**为什么这样写**：用“scooped up”这种轻快动词写一场危险的争夺，符合 Dex 的澳洲口吻；这段旧怨解释了他为何被 Falcon 选中。
+**读者视角提示**：Falcon 对 Dex 下手不只是随机报复，而是绕到 Esmé 身边；戒指是复仇工具，也是人质绳。
+
+> **原句 9:** "I stared at Dex’s earnest and worried expression, knowing the ring must be influencing the intensity of his feelings. “See, that’s just it, Dex. The ring you’re wearing has an enchantment, and that enchantment is causing you to feel like Ursula is the only woman for you.”"
 **中文理解**：Dovey 看着 Dex 恳切又焦虑的表情，知道戒指正在放大他的感情；她直接告诉他：这枚戒指有附魔，让他觉得 Ursula 是唯一的女人。
 **关键词**：earnest / influencing / enchantment / only woman
 **为什么这样写**：先写她“知道”却仍要当面说破，制造尴尬；引语用“See, that’s just it”这种口语转折，让揭穿不像审判。
 **读者视角提示**：Dex 的深情可能是真的，也可能是被放大的；这个模糊性会让后文他的选择更难判断。
-
-> **原句 9:** "“Yep. The Falcon had already secured the purchase, but Ezzy convinced the selling mystic that Boris would be the better companion and scooped up the cub before the merlin had a chance to pick him up. The Falcon confronted her."
-**中文理解**：Dex 说 Falcon 本已买下那只 bearena 幼崽，但 Esmé 说服卖家 Boris 更适合做伴，抢先带走；Falcon 因此找她对峙。
-**关键词**：secured the purchase / scooped up / cub / confronted
-**为什么这样写**：用“scooped up”这种轻快动词写一场危险的争夺，符合 Dex 的澳洲口吻；这段旧怨解释了他为何被 Falcon 选中。
-**读者视角提示**：Falcon 对 Dex 下手不只是随机报复，而是绕到 Esmé 身边；戒指是复仇工具，也是人质绳。
 
 > **原句 10:** "“Because she and I believe that if you’re in close proximity to each other, the rings will activate even more strongly. You could kill her simply by appearing at her front door. Or, being near her could activate the toxin in your ring.”"
 **中文理解**：Dovey 解释两人不能见面：靠得越近，戒指的力量越强；Dex 只要出现在 Ursula 门口就可能害死她，靠近也可能激活自己戒指里的毒素。
