@@ -22,8 +22,8 @@
 | 12 | ch12 | Chapter 12 | Li Yen | 445 | 已写 | 09df6f9d6 |
 | 13 | ch13 | Chapter 13 | Li Yen | 638 | 已写 | b01644c68 |
 | 14 | ch14 | Chapter 14 | Nicole | 549 | 已写 | c5d18c80c |
-| 15 | ch15 | Chapter 15 | Li Yen | 505 | 已写 | |
-| 16 | ch16 | Chapter 16 | Nicole | 456 | 待写 |  |
+| 15 | ch15 | Chapter 15 | Li Yen | 505 | 已写 | cca92a371 |
+| 16 | ch16 | Chapter 16 | Nicole | 456 | 已写 | |
 | 17 | ch17 | Chapter 17 | Li Yen | 495 | 待写 |  |
 | 18 | ch18 | Chapter 18 | Nicole | 460 | 待写 |  |
 | 19 | ch19 | Chapter 19 | Li Yen | 624 | 待写 |  |
