@@ -1,0 +1,72 @@
+{
+  "book": "beyond-hell-beyond-mordor-by-l-r-wollacott",
+  "chapter": "ch16",
+  "text": "notes/books/novels/beyond-hell-beyond-mordor-by-l-r-wollacott/text/ch16_kings_fort.txt",
+  "facts": [
+    {
+      "fact": "Khazumar 与 Kol 率全部矮人护送伤员北撤回堡；Cappa 与 Spartikus 留下同 Aarun 观看矮人重修被毁的木桥。",
+      "anchor": "Khazumar and Kol had all the dwarves march back to the fort, helping the wounded as the column moved ever north.",
+      "start": 599,
+      "end": 711
+    },
+    {
+      "fact": "Aarun 愤怒告知 Cappa：矮人把 cohort 改向东北，打算袭击正从丘陵开来的 hund 群，他因此对 Kol 起疑。",
+      "anchor": "“Those dwarves can drive even an elf to insanity! The fools have redirected the cohort northeast and intend to attack the hunds coming through the hills.",
+      "start": 2888,
+      "end": 3041
+    },
+    {
+      "fact": "Cappa 下令五分钟后出发追赶 hund，Aarun 说人类跟不上、提议精灵卫队单独先行，Cappa 重复命令压下反对。",
+      "anchor": "“WE leave in five minutes,” Cappa repeated, and Aarun could see it was pointless to argue.",
+      "start": 4033,
+      "end": 4123
+    },
+    {
+      "fact": "Tainu 额上缠着绷带，仍坚持继续执勤，说那只是垂死 orc 的一次擦碰、并不严重。",
+      "anchor": "“I am fine, my Lord. I will continue in my duties. It was a glancing blow from a dying orc, nothing serious.”",
+      "start": 4390,
+      "end": 4499
+    },
+    {
+      "fact": "Flumpi 决定留下等 Cappa，宣布想走的人可无污名离去、到攻打哥布林时用过的石滩渡口等她；结果一半 hund 留下。",
+      "anchor": "“Very inciteful, Bint. Go now and gather everyone. I am staying to wait for Cappa, and all are welcome, but those who wish to leave may do so with no stain on their honour.",
+      "start": 8051,
+      "end": 8223
+    },
+    {
+      "fact": "Cappa 边走向 hund 边卸下盔甲、双剑乃至随身匕首；Tainu 与两名女卫跟着卸甲，二十步内四人只剩常服。",
+      "anchor": "As he walked forwards, he began to remove his armour, swords and even his personal dagger. Shocked at first, Tainu hesitated, then in one flourish off came her own armour and weapons, and her companions followed suit.",
+      "start": 9786,
+      "end": 10003
+    },
+    {
+      "fact": "Flumpi 命令 Bint、Conni、Wezzer 各选一名精灵演示幼崽嬉戏；Wezzer 舔了 Tainu 一脸，矮人盾墙爆出笑声。",
+      "anchor": "“Bint, Conni, Wezzer… chose an elf and show child-play.”",
+      "start": 12081,
+      "end": 12137
+    },
+    {
+      "fact": "矮人不听 Kol 的进攻令，自行放下盾墙长矛；三百 hund 从林中现身，Khazumar 被 hund 母兽舔脸后拥抱她，成为首个与矮人结契者。",
+      "anchor": "Without any command, the dwarves lowered the shield-wall pikes. Kol tried to get them to attack, but no one was listening as the laughter grew louder and louder.",
+      "start": 14162,
+      "end": 14323
+    }
+  ],
+  "relations": [
+    "Cappa—Flumpi：人与 hund 的精神结契，可互传心意",
+    "Tainu—Aarun：父女（Tainu 脱口称 Aarun 为 Father）",
+    "Bint—Flumpi：Flumpi 的贴身护卫，只信任 Flumpi",
+    "Conni—Bint：姐妹，Conni 体型只有 Bint 一半",
+    "Khazumar—Kol：Khazumar 军阶更高，但 Kol 是矮人公认的领袖，其命令压过 Khazumar",
+    "Cappa—Hadrian：Cappa 有意保护 Hadrian、暂不让他承担决策"
+  ],
+  "numbers": [
+    "ten leagues",
+    "forty years",
+    "five minutes",
+    "three leagues",
+    "twenty paces",
+    "fourteen feet",
+    "three hundred"
+  ]
+}

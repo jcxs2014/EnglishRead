@@ -6,7 +6,7 @@ modified: "2026-12-06"
 # 16. King's Fort
 
 ## 本章导航
-- **一句话概括**：Part Four: King's Fort 开篇——战后次日，矮人竟转向东北，要去猎杀赶来支援的 hund；Aarun 气得眼睛发红。Tainu 头缠绷带仍坚持执勤，一句「Father」暴露了她是 Aarun 的女儿。另一边，Flumpi 的族群一半留下等她，一半准备离开。Cappa 赶到后卸下盔甲与武器，独自走向 hund；Tainu 与两名女卫跟着卸甲。Flumpi 率 hund 做出「幼崽游戏」：跃起、舔脸、打滚，矮人笑成一片，长矛落地，Kol 的进攻命令再没人听。三百只 hund 走出树林，矮人与 hund 第一次无武装接触，Khazumar 也与一只 hund 结下纽带。
+- **一句话概括**：Part Four: King's Fort 开篇——战后次日，矮人竟转向东北，要去猎杀赶来支援的 hund；Aarun 气得眼睛发红；Cappa 以「五分钟出发」压下 Aarun 的分兵提议。Tainu 头缠绷带仍坚持执勤，一句「Father」暴露了她是 Aarun 的女儿。另一边，Flumpi 的族群一半留下等她，一半准备离开。Cappa 赶到后卸下盔甲与武器，独自走向 hund；Tainu 与两名女卫跟着卸甲。Flumpi 率 hund 做出「幼崽游戏」：跃起、舔脸、打滚，矮人笑成一片，长矛落地，Kol 的进攻命令再没人听。三百只 hund 走出树林，矮人与 hund 第一次无武装接触，Khazumar 也与一只 hund 结下纽带。
 - **情感弧线位置**：从战后的腐臭与疲惫，到盟军即将自相残杀的紧绷，到卸甲独行的孤注一掷，最后落进一场意外的笑声；全章的压力在一群巨兽打滚时泄掉。
 - **Tropes 兑现/反转**：兑现「以柔克刚」「世仇化解」「命令失效」；反转在于化解千年仇恨的不是演说、战功或神迹，而是一群巨兽像幼崽一样玩耍。
 - **人物弧线**：Cappa 用暴露自己来赌和平；Tainu 从卫兵变成女儿；Flumpi 从被放逐者变成被追随的领袖；Kol 第一次发现自己的命令没人听。
@@ -61,7 +61,7 @@ modified: "2026-12-06"
 **中文理解**：当她纵身跃起足有十四英尺高时，他闭上了眼，精灵们也闭上眼；但没有撞击把他扑倒，也没有牙齿咬进他的脖子。她只是轻轻呜咽了一声，用后腿落地，把前腿温柔地搭在 Cappa 头两侧——就像 Wezzer 对 Tainu 做的那样——然后舔他的脸，直到他的头发全被口水浸透。
 **关键词**：fourteen feet / no teeth / soft whimper / licked his face
 **为什么这样写**：这段先用最坏的预期制造紧张："closed his eyes"、"no impact"、"no teeth" 三个否定一步步排除死亡。然后动作突然变轻：whimper、hind legs、forelegs、lick——动词一个比一个柔。"fourteen feet" 的爆发力与 "soft whimper" 的柔软放在一起，正是全章的情绪转折点。
-**读者视角提示**：注意「舔脸」是 hund 的社交动作，不是攻击；前面 Bint 说过它们用鼻子相触致谢，这里只是把同一套语言用在人身上。
+**读者视角提示**：注意「舔脸」是 hund 的社交动作，不是攻击；前面 Flumpi 曾用鼻尖碰 Bint 表示谢意，这里只是把同一套语言用在人身上。
 
 > **原句 8:** "The dwarves concluded that killing the orcs related to a true enemy they all recognised, while only Kol and a few others said that the hund were an enemy, with no proof for it. They had seen enough death and now they wanted life, and so they refused Kol’s orders to attack, which incidentally was unheard of in the dwarven army."
 
