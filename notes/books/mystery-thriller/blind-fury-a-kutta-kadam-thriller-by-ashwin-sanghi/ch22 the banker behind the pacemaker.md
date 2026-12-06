@@ -10,7 +10,7 @@ modified: "2026-12-06"
 - **情感弧线位置**：开章 Kadam 心情恶劣（第三具尸体在前一天被发现，凶手在加速），餐馆一段稍缓，结尾又沉下去；是连续命案压力不断累积的一章。
 - **线索结构**：第三具尸体 → 凶手使用手术工具、有医学知识 → 起搏器确认身份（Lalit Natrajan）→ Insight Bank 的历史（坏账、被救助、如今稳健）与家庭（妻子病故、儿子在美国）→ 「视力被夺走」的讽刺。
 - **人物弧线**：Kadam 对权威不敬、看不惯逢迎；Rane 同样不喜欢被当神伺候，还直言破不了案自己的「未来」会很暗；Natrajan 借 Rane 的回忆显出「有钱却不改旧习」的形象。
-- **叙事手法**：单一餐馆场景、以对话推进；南印度咖啡的动作细节放慢节奏；串入 Marathi/Tamil 口语（Tapaas kasa chaloo aahey、kaapi）；以黑色双关收尾。
+- **叙事手法**：单一餐馆场景、以对话推进；南印度咖啡的动作细节放慢节奏；对白里夹着马拉地语与印地语口语；以黑色双关收尾。
 
 ## 精读
 > **原句 1:** "Kadam’s mood soured the moment they walked in. The restaurant was the same, but nothing else was. The familiar smell of buttered idlis and steaming filter coffee hung in the air, but these days it only reminded him of how much had changed."

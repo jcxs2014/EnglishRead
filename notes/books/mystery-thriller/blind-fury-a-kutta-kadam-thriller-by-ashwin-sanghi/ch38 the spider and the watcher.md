@@ -23,7 +23,7 @@ modified: "2026-12-06"
 > **原句 2:** "Bhargava rubbed his head, his frustration evident. ‘Shaatir cheez hai. Covers his tracks very well. Plus, he has too many powerful friends. … Through the bank, he pumps money into a dozen different businesses—Jalan’s schools, a chain of gyms, a jewellery business called Shringar Ratna, an event-management outfit called Limelight Reverb and that Coffee Shack franchise. … By the way, most of the land for K.J. Schools was acquired with cash—a perfect laundromat for Farooqui.’"
 
 **中文理解**：Bhargava 摸着光头，沮丧写在脸上。他说 Farooqui 狡猾，很会抹掉踪迹，还有太多有权势的朋友；他通过银行把钱注入十几家生意：Jalan 的学校、连锁健身房、Shringar Ratna 珠宝、Limelight Reverb 活动公司，以及 Coffee Shack 加盟店。而 K.J. Schools 的大部分土地是用现金买下的，对 Farooqui 来说就是一处完美的洗钱场。
-**关键词**：Shaatir cheez hai / covers his tracks / powerful friends / pumps money / cash-heavy / laundromat
+**关键词**：Shaatir cheez hai / covers his tracks / powerful friends / pumps money / acquired with cash / laundromat
 **为什么这样写**：这一段把 Farooqui 的势力与手法一次说清：先讲人（狡猾、靠山多），再讲法（银行→企业→现金购地）。企业名单不是闲笔，每一样都是现金流水大、容易混进脏钱的行业；最后用 laundromat 这个日常比喻收口，把学校说成一台洗衣机。a dozen different businesses 也给出量级，不是模糊的「很多」。
 **读者视角提示**：留意 cash 反复出现：土地用现金买，账上最难留下痕迹。名单越长，越能理解 Bhargava 的沮丧：线索很多，能落地的很少。
 
