@@ -1,0 +1,61 @@
+{
+ "book": "the-best-revenge-by-amy-carol-reeves",
+ "chapter": "ch01",
+ "text": "notes/books/novels/the-best-revenge-by-amy-carol-reeves/text/ch01_chapter_1.txt",
+ "facts": [
+  {
+   "fact": "开场是汉娜的白日梦：晨间节目主持人 Maureen Cready 在电视采访她，问她笔下男主 Harris McGallagher 的灵感来源。",
+   "anchor": "“So where did your idea for Harris McGallagher come from?",
+   "start": 36,
+   "end": 93
+  },
+  {
+   "fact": "白日梦被一名十几岁少女读者打断；汉娜其实是图书馆员，正在做万圣节布告栏手工。",
+   "anchor": "I jump, startled, nearly dropping the scissors and construction paper in my hands.",
+   "start": 1050,
+   "end": 1132
+  },
+  {
+   "fact": "同事 Alex 抱来 Buffy 真人大小立牌，并直言汉娜眼下的黑眼圈、建议她去自己丈夫 Caden 那里剪染头发。",
+   "anchor": "holding a life-size cutout of Buffy the Vampire Slayer",
+   "start": 2997,
+   "end": 3051
+  },
+  {
+   "fact": "汉娜不去沙龙是因为 Chad 的 MFA 学费涨了、手头紧；她靠写言情小说熬夜，却还没告诉 Chad。",
+   "anchor": "tuition went up a couple months ago",
+   "start": 4442,
+   "end": 4477
+  },
+  {
+   "fact": "她把写小说的项目告诉过孪生姐姐 Natalie 并寄了开头几章，唯独瞒着 Chad。",
+   "anchor": "twin sister, Natalie",
+   "start": 4121,
+   "end": 4141
+  },
+  {
+   "fact": "Chad 借鱼塔可加金汤力的“文学转折点”宣布：经纪人 Everly 认为他的文学小说《Elevator Musings》可能永远卖不动，建议改写通俗类型（谋杀惊悚、吸血鬼或 rom-com）。",
+   "anchor": "She’s been thinking that perhaps Elevator Musings won’t ever be seen as marketable.",
+   "start": 9526,
+   "end": 9609
+  },
+  {
+   "fact": "Chad 当面说“读者很蠢”，还称写通俗东西是“卖掉一点灵魂”，只要能上 Barnes and Noble 书架就行。",
+   "anchor": "readers are dumb",
+   "start": 9637,
+   "end": 9653
+  },
+  {
+   "fact": "汉娜听了心里不服：她自己的 Harris McGallagher 一点也不蠢，她的未来女读者也不蠢。",
+   "anchor": "my own bold, beautiful Harris McGallagher",
+   "start": 9818,
+   "end": 9859
+  },
+  {
+   "fact": "汉娜的言情小说才写完前三章，还在黄笔记本上继续构思；她幻想中的六位数预付与 Chad 求婚都属于白日梦。",
+   "anchor": "I have the first three chapters typed up and am plotting more delicious romance.",
+   "start": 6129,
+   "end": 6209
+  }
+ ]
+}
