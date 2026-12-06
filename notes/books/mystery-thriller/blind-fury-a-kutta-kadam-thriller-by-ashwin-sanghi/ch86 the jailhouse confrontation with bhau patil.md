@@ -16,7 +16,7 @@ modified: "2026-12-06"
 > **原句 1:** "Normally, a steel mesh or glass barrier would separate a prisoner and a visitor. But this wasn’t a normal meeting. The jailer at Taloja was an old friend of Kadam’s and had made an exception at his request."
 
 **中文理解**：按常例，囚犯与探视者之间会隔着一道钢网或玻璃；但这次不是常规会面。Taloja 的监狱看守是 Kadam 的老友，应他的请求破了例。
-**关键词**：steel mesh / glass barrier / prisoner and a visitor / not a normal meeting / Taloja / old friend / made an exception
+**关键词**：steel mesh / glass barrier / prisoner and a visitor / wasn’t a normal meeting / Taloja / old friend / made an exception
 **为什么这样写**：先立常规（Normally…），再用 But 推翻，一句话点明这次会面的特殊；原因不抽象，落在具体的人与动作上：看守是老友、破例是应 Kadam 的请求。钢网与玻璃也提醒读者：下面两人之间没有隔栏，冲突会更直接。
 **读者视角提示**：注意 Normally 与 But 的对照：先看见标准配置，再看见例外。而例外不是偶然，是 Kadam 主动争取来的。
 

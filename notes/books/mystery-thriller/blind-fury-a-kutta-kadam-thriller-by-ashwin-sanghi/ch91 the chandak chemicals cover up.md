@@ -16,7 +16,7 @@ modified: "2026-12-06"
 > **原句 1:** "‘It was horrific,’ said Ketul, slamming a thick folder down on the table. Her voice shook with fury. ‘I’ve pulled every report I could find on the Chandak Chemicals tragedy. Pages and pages of human greed and criminal negligence. It’s sickening.’"
 
 **中文理解**：Ketul 把一只厚文件夹摔在桌上，开口就是「太可怕了」，声音因愤怒而颤抖。她说自己把 Chandak Chemicals 惨案能找的报告全找来了：一页又一页，写满人的贪婪与刑事疏忽，读来令人作呕。
-**关键词**：horrific / slammed / thick folder / fury / criminal negligence / sickening
+**关键词**：horrific / slamming / thick folder / fury / criminal negligence / sickening
 **为什么这样写**：开场不交代背景，先给一个动作和一个总评：文件夹被摔下，声音在抖。Pages and pages 说明她读的是成堆的原始材料，而不是摘要，这让她后面报出的死亡数字有了来源；criminal negligence 又把惨案定性为「人祸」而不是事故，为 Kapoor 的出场铺路。
 **读者视角提示**：注意她说的是「我能找到的全部报告」：后面的数字都来自档案。Kadam 紧接着要「短版」，所以下一块起都是转述，读者可以把它们当作有来源的二手叙述来听，同时留意哪些细节属于转述者自己的判断。
 

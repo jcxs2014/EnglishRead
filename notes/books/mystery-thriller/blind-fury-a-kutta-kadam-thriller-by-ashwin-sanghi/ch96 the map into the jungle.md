@@ -86,7 +86,7 @@ modified: "2026-12-06"
 > Her jaw clenched."
 
 **中文理解**：Bhoir 把 Malini 拉近，用手遮着嘴在她耳边说话，像小孩玩传话游戏。他的恐惧已经赤裸裸藏不住，他需要一个决定：她是拿主意的人，他只是力气。Malini 没有立刻回应，盯着桌上的脚印报告，盯着工厂死者名单上被红笔标出的父亲的名字，又看着照片里自己与 Shetkar 并肩微笑、Pillai 与 Bhoir 在旁的样子。那像上辈子的事，一段被悲伤定住、又被后来的一切败坏的纪念。她的下颌咬紧。
-**关键词**：Chinese Whispers / raw fear / strategist / just the muscle / footprint report / jaw clenched
+**关键词**：Chinese Whispers / fear was raw / strategist / just the muscle / footprint report / jaw clenched
 **为什么这样写**：He needed a decision. She was the strategist. He was just the muscle. 一句话把 Bhoir 从主谋降成从犯，也把重心移到 Malini 身上。她依次看脚印、名单、照片：正是 Kadam 摆出的三样东西，等于把这一晚的心理过程重放一遍。最后不写她的表情，只写 jaw clenched，把话留到下一块。
 **读者视角提示**：耳语的内容故意不写，读者听不到；能看到的只有她的下颌。她看的三样东西里，哪一样最让她动摇？后面的独白会回答。
 

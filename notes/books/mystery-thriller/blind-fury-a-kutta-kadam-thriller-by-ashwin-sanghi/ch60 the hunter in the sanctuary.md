@@ -23,7 +23,7 @@ modified: "2026-12-06"
 > **原句 2:** "A shadow moved and a foot suddenly stretched out in front of the target. Another hunter had been lying in wait. The prey didn’t see him till it was too late."
 
 **中文理解**：一条影子一动，一只脚突然伸到目标面前；另一名猎人早已伏在那里；猎物直到太晚才看见他。
-**关键词**：shadow moved / outstretched foot / lying in wait / the prey / too late
+**关键词**：shadow moved / stretched out / lying in wait / the prey / too late
 **为什么这样写**：动作先于解释：读者先看见「a foot suddenly stretched out」，才知道「Another hunter had been lying in wait」。「another」一个字就交代了追者不是一人，而是合围。称呼也在这一段换掉：上一句还是「target」，下一句已是「prey」；词一换，叙述的立场就从被追的人滑向猎人的视角。
 **读者视角提示**：「lying in wait」说明这一脚不是偶然，是预谋；「didn’t see him till it was too late」把「看见」和「来得及」拆开：看见的瞬间，已经来不及。
 

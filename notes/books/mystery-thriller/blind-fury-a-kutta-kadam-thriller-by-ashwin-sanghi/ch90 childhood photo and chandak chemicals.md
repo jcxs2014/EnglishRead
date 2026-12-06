@@ -25,7 +25,7 @@ modified: "2026-12-06"
 > ‘Bahut purana yaarana aahey,’ Kadam muttered. ‘Malini did mention they were childhood friends when I spoke to her at the station. Said their families knew each other.’"
 
 **中文理解**：Ketul 下结论：两人不只是情侣，从小时候就认识。Kadam 用马拉地语咕哝「交情老得很」，并回忆：他在警局与 Malini 谈话时，她提过两人是发小，两家也彼此相识。
-**关键词**：not just lovers / since they were kids / Bahut purana yaarana aahey / childhood friends / families knew each other
+**关键词**：aren’t just lovers / since they were kids / Bahut purana yaarana aahey / childhood friends / families knew each other
 **为什么这样写**：lovers 是眼下的、容易被怀疑的关系，kids 把时间一下推回照片里的童年：这一句让照片中的男孩女孩有了名字。Kadam 先用母语感叹，再补一句回忆，说明这不是全新情报——Malini 早就说过，只是当时没有和照片对上。本地语插进英语对话，也让警局里的日常质感落在纸上。
 **读者视角提示**："So" 提示这是从照片推出的结论，不是新证据。Kadam 的回忆更值得留意：一条「早就说过」的信息，直到有了照片才被重新估量。读后续章节时，可以留意还有哪些旧话会以这种方式被翻出来。
 
