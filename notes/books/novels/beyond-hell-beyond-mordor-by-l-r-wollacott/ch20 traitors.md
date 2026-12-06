@@ -6,7 +6,7 @@ modified: "2026-12-06"
 # 20. Traitors
 
 ## 本章导航
-- **一句话概括**：Part Five: Traitors 开篇——六个月过去，国王回京后宫廷气氛紧张：Kol 与国王争吵后被禁止率西行远征，改任南方军团统帅；宫廷把桥头之战包装成「国王桥之战」，为 Kol 造势。Khazumar 因主张加强北方驻军被公开指责自我膨胀，怒而与朋友疏远。南方修起二十五座石堡，半支矮人军队被锁在固定据点。精灵弓手与六百名蛮族陆续抵达，联军训练渐成。Khazumar 说出自己被迫娶国王之女、又因她剃须而离家的旧事。矮人近几周莫名更好斗。Aarun 获准前往 Forgotten Lands，一切「似乎在朝好的方向走」。
+- **一句话概括**：Part Five: Traitors 开篇——六个月过去，国王回京后宫廷气氛紧张：Kol 与国王争吵后被禁止率西行远征，改任南方军团统帅；宫廷把桥头之战包装成「国王桥之战」，为 Kol 造势。Khazumar 因主张加强北方驻军被公开指责自我膨胀，怒而与朋友疏远。南方修起二十五座石堡，半支矮人军队被锁在固定据点。精灵弓手与六百名蛮族陆续抵达，联军训练渐成。Khazumar 说出自己被迫娶国王之女、因婚姻难以维系而离京，被问起时只说她剃了胡子。矮人近几周莫名更好斗。Aarun 获准前往 Forgotten Lands，一切「似乎在朝好的方向走」。
 - **情感弧线位置**：从建设期的忙乱，到宫廷政治的怨气，到 Khazumar 的私事与怒火，最后收在一句没有底气的乐观上。
 - **Tropes 兑现/反转**：兑现「政治造神」「功高震主」「堡垒困军」；反转在于被造出来的英雄是个没打过大仗的指挥官，真正会打仗的人却被留在北方坐冷板凳。
 - **人物弧线**：Kol 被推上高位却缺少大战经验；Khazumar 从直率变成易怒，把朋友挡在墙外；Cappa 学会不去戳一头愤怒的矮人。
@@ -39,7 +39,7 @@ modified: "2026-12-06"
 
 **中文理解**：Khazumar 说：她是国王的女儿，Cappa，没人敢不理国王的女儿！Cappa 问：那你为什么敢？Khazumar 答：她是那种新派矮人女性，把胡子剃了。丑死了。没有胡子的矮人！荒唐！
 **关键词**：daughter of the King / shave off their beards / Hideous / Ridiculous
-**为什么这样写**：这是全章唯一的笑点，也是人物最赤裸的一刻。前一句还在讲政治联姻的重量，后一句就落到「她剃了胡子」——理由小得可笑，却真实。重复的感叹（Hideous、Ridiculous）让他的保守与固执一览无余，也解释了他在宫廷里为什么不受欢迎。
+**为什么这样写**：这是全章唯一的笑点，也是人物最赤裸的一刻。前一句还在讲政治联姻的重量，后一句就落到「她剃了胡子」——理由小得可笑，也正是他愿意说出口的那一个。重复的感叹（Hideous、Ridiculous）让他的保守与固执一览无余，也解释了他在宫廷里为什么不受欢迎。
 **读者视角提示**：注意他把政治后果（得罪国王）与审美偏见（没胡子）混在一起；这正是他可爱也可悲的地方。
 
 > **原句 5:** "Many began to express concerns to Cappa that the dwarves seemed to have become more belligerent in recent weeks, less willing to talk, never mind cooperating. Cappa put it down to the presence of the King that put everyone on edge. Nevertheless, it was a strange thing to witness. Cappa agreed, something odd was happening to their temperament, but he had no way of knowing what or how."

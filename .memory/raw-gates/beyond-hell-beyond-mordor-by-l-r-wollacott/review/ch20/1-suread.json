@@ -1,0 +1,80 @@
+{
+  "book": "beyond-hell-beyond-mordor-by-l-r-wollacott",
+  "chapter": "ch20",
+  "text": "notes/books/novels/beyond-hell-beyond-mordor-by-l-r-wollacott/text/ch20_traitors.txt",
+  "facts": [
+    {
+      "fact": "此后六个月堡垒从冬忙到春，国王返回首都，民众对此极不欢迎。",
+      "anchor": "For the next six months the fort was a hive of activity as winter turned to spring, prompting the King’s return to his capital, which was most unwelcome news, such was the level of respect his people held for him.",
+      "start": 24,
+      "end": 237
+    },
+    {
+      "fact": "据传科尔曾与国王激烈争吵、要求率一支远征队，结果被禁止带队去西境王国，只被任命统率南方军队，任命公告约一周后发布。",
+      "anchor": "According to rumours, Kol had insisted that he command one of the expeditions intended to find new allies. Instead of being appointed, he had been forbidden to lead those to be sent to the Kingdom of the West. He was to command the army in the south; no choice was given by the King and a proclamation of his appointment to that post followed a week or so later, much to the annoyance of Lord Khazumar.",
+      "start": 914,
+      "end": 1316
+    },
+    {
+      "fact": "斯巴提库斯（Spartikus）反驳说桥头之战的主意出自卡帕而非科尔，战场上到处领兵的是阿伦（Aarun）与卡祖玛。",
+      "anchor": "Spartikus had then ferociously added that the idea to fight at the bridge had been Cappa’s, not Kol’s. Additionally, Kol had fought well, but it was Aarun and Khazumar who were everywhere on the battlefield, leading them to victory.",
+      "start": 2153,
+      "end": 2385
+    },
+    {
+      "fact": "南方修建二十五座石堡，把半岛变成大军营，每堡驻五千人，等于把半数矮人军队锁在堡内。",
+      "anchor": "If anything, Khazumar’s opinion increased King Kollo’s focus on the south, where they were building twenty-five stone forts that effectively turned the southern peninsula into a vast military camp. The forts also locked half of the entire dwarven army inside them, with five thousand per fort.",
+      "start": 5592,
+      "end": 5885
+    },
+    {
+      "fact": "主力军团由五名集群指挥官组成，每人五万矮人，下分五个等额师。",
+      "anchor": "Consisting of five group commanders, each with fifty thousand dwarves, organised into five divisions of equal strength, it was strong enough to focus the enemy on them.",
+      "start": 6382,
+      "end": 6550
+    },
+    {
+      "fact": "许多人认为加利西亚（Gallicia）的精灵军早该南下支援；估计其兵力至少相当于两个矮人集群，因箭术而被视为三倍价值。",
+      "anchor": "Many also believed the elven army of Gallicia should already have moved south to support the dwarves. No one knew how strong the elves were, but strategy experts believed there to be an army of at least two dwarven groups, but the high levels of skills meant they were worth three times the number due to their archery skills",
+      "start": 6720,
+      "end": 7045
+    },
+    {
+      "fact": "卡祖玛自述当年是为家族利益被迫成婚而非因爱，妻子执意让他日子难过，他出走离京被视为侮辱。",
+      "anchor": "When pressed about his lack of support in the dwarven court, Khazumar added that he had been forced to marry for family advancement and not for love. He had tried to make the marriage work, but the absolute determination of the female dwarf to make his life hell made it impossible.",
+      "start": 8369,
+      "end": 8651
+    },
+    {
+      "fact": "数日后，加利西亚的第二批弓手抵达堡垒加入阿伦，使他的卫队达到一百人。",
+      "anchor": "A few days later it was Aarun who was pleasantly surprised when a new group of archers joined him from Gallicia at the fort, being the second group to arrive after those who came with Atronius. That made his guard now a total of one hundred",
+      "start": 10134,
+      "end": 10374
+    }
+  ],
+  "relations": [
+    "Kollo—Kol：国王与受宠将领，国王绕过谏议把南方军权交给科尔",
+    "Khazumar—Kollo：政见对立，卡祖玛被指夸大北方威胁、自抬身价",
+    "Khazumar—国王之女：为家族利益被迫成婚的夫妻，卡祖玛已离京分居",
+    "Cappa—Khazumar：朋友，卡帕担心他的暴怒与孤立",
+    "Aarun—Kol：阿伦主张战功应归卡祖玛而非科尔",
+    "Spartikus—Cappa：斯巴提库斯替卡帕争桥头之战的首功",
+    "Atronius—Kol：阿特罗尼乌斯盼随科尔西行，尚未获正式答复",
+    "Aarun—Tainu：泰努率精灵弓手加入阿伦的卫队（父女关系本章未点明）"
+  ],
+  "numbers": [
+    "six months",
+    "twenty-five stone forts",
+    "five thousand per fort",
+    "five group commanders",
+    "fifty thousand dwarves",
+    "five divisions",
+    "three times the number",
+    "one hundred",
+    "close to six hundred barbarians",
+    "four thousand barbarians",
+    "nine hundred Romans",
+    "ten years",
+    "twenty leagues"
+  ]
+}
