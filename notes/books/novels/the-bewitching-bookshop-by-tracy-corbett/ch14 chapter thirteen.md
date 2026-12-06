@@ -85,7 +85,17 @@ modified: "2026-12-06"
 
 **读者视角提示**：记住这只闭上的眼睛；后文 Seb 的珠宝设计可能会用到它，也可能成为她恢复的指标。
 
-> **原句 8:** "‘You don’t have to pretend you’re okay with it. I’m used to people reacting badly.’ ‘Exactly.’ He picked up a pebble and skimmed it across the water. ‘I’m trying to be supportive and not make you feel like your mother did.’"
+> **原句 8:** "‘So I decided to try it with the books. I put my hand on the gap in the shelf where the book had been and I said the title aloud, and the book magically appeared.’"
+
+**中文理解**：「所以我决定拿书来试。我把手放在书架上空出来的位置，念出书名，书就魔法般地出现了。」
+
+**关键词**：try it with the books / the gap in the shelf / said the title aloud / magically appeared
+
+**为什么这样写**：这是本章最重要的能力发现：她不只是修复旧物，还能让不存在的书回来。作者把「书店如何进货」这个现实问题，用一句魔法解决，也让读者看到她的能力正在从破坏转向创造。
+
+**读者视角提示**：注意「the gap in the shelf」——她对着空缺施法，等于用记忆填补缺失；这和空白书页的谜题是一体两面。
+
+> **原句 9:** "‘You don’t have to pretend you’re okay with it. I’m used to people reacting badly.’ ‘Exactly.’ He picked up a pebble and skimmed it across the water. ‘I’m trying to be supportive and not make you feel like your mother did.’"
 
 **中文理解**：「你不用假装没关系。我习惯了别人反应很差。」「正是这样。」他捡起一颗石子打水漂，「我在努力支持你，而不是让你像在你妈那里一样觉得自己有问题。」
 
@@ -95,7 +105,7 @@ modified: "2026-12-06"
 
 **读者视角提示**：注意「like your mother did」——Seb 已经知道她母亲如何对待她；这句话说明他听进去了她之前的所有自述。
 
-> **原句 9:** "‘A couple of weeks ago, Lonnie and I visited a pub in Tremorlan Cove. It was nearly closing time and it was just us and the barmaid. A lad came in and pulled a knife and tried to rob the place. That was scary.’"
+> **原句 10:** "‘A couple of weeks ago, Lonnie and I visited a pub in Tremorlan Cove. It was nearly closing time and it was just us and the barmaid. A lad came in and pulled a knife and tried to rob the place. That was scary.’"
 
 **中文理解**：「几周前，Lonnie 和我在 Tremorlan Cove 的一家酒吧。快打烊了，只有我们和女酒保。一个小子进来，掏出刀想抢店。那才叫吓人。」
 
@@ -105,7 +115,7 @@ modified: "2026-12-06"
 
 **读者视角提示**：注意他省略了「谁夺下刀」；这个空白后文可能会被填上，也可能成为他的秘密。
 
-> **原句 10:** "Remy stared at the pebble in her hand and willed it to levitate. It didn’t so much as flicker. ‘Try a smaller pebble.’ Seb searched for a smaller stone and handed it to her."
+> **原句 11:** "Remy stared at the pebble in her hand and willed it to levitate. It didn’t so much as flicker. ‘Try a smaller pebble.’ Seb searched for a smaller stone and handed it to her."
 
 **中文理解**：Remy 盯着手里的石子，使劲想让它浮起来。它连动都没动一下。「换颗小点的。」Seb 找了颗更小的石子递给她。
 
@@ -115,7 +125,7 @@ modified: "2026-12-06"
 
 **读者视角提示**：注意「smaller」——控制从缩小对象开始；这个思路后文还会用于她的魔法练习。
 
-> **原句 11:** "The sand shifted and sparkled, catching in the low sun rays peeking from behind the cliffs. It was as though someone had an invisible stick and was moving the sand, creating patterns and swirls in her hands. And then the sand lifted, small flurries of tiny grains dancing up and down."
+> **原句 12:** "The sand shifted and sparkled, catching in the low sun rays peeking from behind the cliffs. It was as though someone had an invisible stick and was moving the sand, creating patterns and swirls in her hands. And then the sand lifted, small flurries of tiny grains dancing up and down."
 
 **中文理解**：沙子移动、闪烁，接住悬崖后透出的低角度阳光。就像有人拿一根看不见的棍子在拨沙，在她掌心画出图案和漩涡。然后沙子升起来，细小的沙粒上下起舞。
 
@@ -125,7 +135,7 @@ modified: "2026-12-06"
 
 **读者视角提示**：注意成功的对象是「沙粒」而不是石子——她控制的不是力量大小，而是与对象的连接；这个规则对后文很重要。
 
-> **原句 12:** "She had no idea who initiated the kiss; she just knew when they came together, it was mutual and sudden and utterly delicious. And she thought she was the dangerous one? The man’s mouth was positively sinful. And he kissed her like she was his favourite flavour."
+> **原句 13:** "She had no idea who initiated the kiss; she just knew when they came together, it was mutual and sudden and utterly delicious. And she thought she was the dangerous one? The man’s mouth was positively sinful. And he kissed her like she was his favourite flavour."
 
 **中文理解**：她不知道是谁先吻的；她只知道两人贴在一起时，那是相互的、突然的、极其美味的。她还以为自己才是危险的那个？这男人的嘴简直有罪。他吻她，像在尝最爱的口味。
 
@@ -135,7 +145,7 @@ modified: "2026-12-06"
 
 **读者视角提示**：注意「who initiated」——作者故意不说是谁，让这个吻属于两个人；后文的爆炸也不是任何一方的错。
 
-> **原句 13:** "So when they were hit by a tsunami of a wave, knocking them both off their knees, neither of them saw it coming. Magic exploded from her like an incendiary, blasting through the water with such force, they ended up several feet further down the beach, knocked apart liked they’d been slapped in the face."
+> **原句 14:** "So when they were hit by a tsunami of a wave, knocking them both off their knees, neither of them saw it coming. Magic exploded from her like an incendiary, blasting through the water with such force, they ended up several feet further down the beach, knocked apart liked they’d been slapped in the face."
 
 **中文理解**：所以当一道海啸般的浪打来、把两人从跪姿掀翻时，他们都没预料到。魔法像燃烧弹一样从她体内爆开，力量穿透海水，把他们冲到海滩下游好几英尺，像被扇了一巴掌一样分开。
 
