@@ -1,0 +1,55 @@
+{
+ "book": "beneath-the-hazel-tree-by-c-c-wood",
+ "chapter": "ch16",
+ "text": "notes/books/novels/beneath-the-hazel-tree-by-c-c-wood/text/ch16_chapter_16.txt",
+ "facts": [
+  {
+   "fact": "埃文告诉弟弟凯尔，公爵会按消息里指定的接应点安排马车等候他们。",
+   "anchor": "the duke will have a conveyance awaiting us at the pick-up point he designated in his message.",
+   "start": 1207,
+   "end": 1301
+  },
+  {
+   "fact": "公爵告知：王子派信使把请柬直接送到埃拉手上，不经过其他任何人。",
+   "anchor": "The prince sent her an invitation via courier and ensured it was delivered directly to her. No one else.",
+   "start": 3399,
+   "end": 3503
+  },
+  {
+   "fact": "公爵说王子今晚一边要向埃拉表明心意，一边与邻国小贵族之女安排婚约。",
+   "anchor": "Tonight, it is my understanding that he intends to declare his intentions to her while arranging a betrothal with the daughter of a minor nobleman in a neighboring kingdom.",
+   "start": 3610,
+   "end": 3782
+  },
+  {
+   "fact": "公爵转述宫中线人的消息：王子打算明晚把埃拉带走。",
+   "anchor": "My spy in the palace has explained that the prince intends to take your sister tomorrow night.",
+   "start": 4990,
+   "end": 5084
+  },
+  {
+   "fact": "公爵说若埃拉不去舞会，王子已备好一名特工制造她被绑架的假象。",
+   "anchor": "If she does not arrive at the dance, he has an agent ready to stage her abduction.",
+   "start": 5141,
+   "end": 5223
+  },
+  {
+   "fact": "埃文当场接受公爵先前向他提出的那项差事。",
+   "anchor": "Very well. I accept the job.",
+   "start": 5661,
+   "end": 5689
+  },
+  {
+   "fact": "埃文接受差事的唯一条件：由公爵本人（而非其手下）确保埃拉安全。",
+   "anchor": "My only requirement is that you make sure Ella remains safe. Not your men. You.",
+   "start": 5968,
+   "end": 6047
+  },
+  {
+   "fact": "马车走了约四十分钟后停在宫殿门前。",
+   "anchor": "The carriage rolled to a stop in front of the palace almost forty minutes later",
+   "start": 6774,
+   "end": 6853
+  }
+ ]
+}
