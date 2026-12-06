@@ -39,7 +39,7 @@ modified: "2026-12-06"
 
 **中文理解**："我完全同意我爸说的。他把我养成了一个有强烈职业道德的人，我知道没有什么会白送到我手上。我必须靠自己的本事扬名，也必须努力工作养活自己这个作家。"
 **关键词**：nothing handed to me / my own merits / support myself
-**为什么这样写**：这段每个短语都在打自己的脸："nothing was handed to me"（汉娜给了他住处、饭、学费）、"on my own merits"（他用偷来的稿子）、"support myself as a writer"（她养了他两年）。作者不评论，只让台词自己撞上事实，读者自己听见碎裂声。
+**为什么这样写**：这段每个短语都在打自己的脸："nothing was handed to me"（汉娜给了他住处、饭、学费）、"on my own merits"（他用偷来的稿子）、"support myself as a writer"（她养着他）。作者不评论，只让台词自己撞上事实，读者自己听见碎裂声。
 **读者视角提示**：注意他说的全是"我"，一次也没提别人。这段话本来该是感谢环节，他把它说成了个人成就。
 
 > **原句 5:** "“The Nativity story, I mean, it’s full of so much hope amid bad circumstances—when Jesus’s mother, Margaret, flees to the manger on a llama . . . it’s just—absolutely inspiring.”"

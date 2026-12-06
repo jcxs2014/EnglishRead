@@ -40,7 +40,7 @@ modified: "2026-12-06"
 **中文理解**：Trisha 说："那才六年前。"
 **关键词**：only six years ago
 **为什么这样写**：五个词，第二次拆台。Chad 刚用"二十二岁"处理完第一封邮件，Trisha 立刻用第二封的时间戳把"年轻"作废。注意"only"——她不争论，只报数。
-**读者视角提示**：注意 Chad 的年龄计算：第一封十三年前（22 岁），第二封五年前（30 岁）。两封邮件把他的"年少无知"变成了"一贯如此"。
+**读者视角提示**：注意 Chad 的年龄计算：第一封十三年前（他自述当时 22 岁），第二封五年前。两封邮件把他的"年少无知"变成了"一贯如此"。
 
 > **原句 5:** "“Look, do I need to be crasser? My son is on the cusp of a fantastic literary career, and I won’t let you and my overeducated daughter—God, she’s just like her mother—ruin it. What’s your price? I brought my checkbook. Is three thousand enough for you to leave him alone?”"
 

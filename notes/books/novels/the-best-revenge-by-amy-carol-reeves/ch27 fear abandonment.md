@@ -39,7 +39,7 @@ modified: "2026-12-06"
 
 **中文理解**："我得飞回家一趟。家里出了点事。"
 **关键词**：fly back home / a family crisis
-**为什么这样写**：这句是全书第一次让 James 有秘密：他用"family crisis"这个模糊的词，把所有细节挡在外面。注意"a"——不是"the"，说明连他自己也说不清这是什么级别的事。
+**为什么这样写**：这句是 James 第一次用"family crisis"这个模糊的词，把所有细节挡在外面。注意"a"——不是"the"，说明连他自己也说不清这是什么级别的事。
 **读者视角提示**：注意汉娜的反应：她追问"可你说你妈妈没事"——她记得他之前说过的每一句话，这说明她一直在认真听。
 
 > **原句 5:** "Could he be ashamed? Could he be worried that if I know what’s going on, I won’t love him?"

@@ -33,7 +33,7 @@ modified: "2026-12-06"
 **中文理解**：Trisha 解释白裤装的选择："我们想在这里散发出集体的女性力量。我们要一起对 Chad Warwick——以及所有像他一样的男人——发出声明。我们希望读者在读到故事之前，就先看清这个信息。"
 **关键词**：collective feminist power / our statement / all the men like him / before readers
 **为什么这样写**：这句把拍摄从"受害者合影"升级为"政治声明"：白裤装是选举色，也是妇女参政论者的颜色。注意"before readers even get to the story"——她们要的是图像先于文字说话。
-**读者视角提示**：注意"collective"——这是全书第一次把她的私人复仇说成"集体"的事。
+**读者视角提示**：注意"collective"——这是第一次有人用"collective"这个词来定义她们在做的事。
 
 > **原句 4:** "I would describe myself in a lot of ways, creative, compassionate, but fierce would never be an adjective."
 

@@ -39,7 +39,7 @@ modified: "2026-12-06"
 
 **中文理解**：我从没有过通感，但现在我看见红色。满视野都是红的。我闻到红，尝到红。我一直赖以支撑的那颗宝石——他妈的被他偷了。我男朋友偷了我的点子。
 **关键词**：synesthesia / see red / precious gem / stole it
-**为什么这样写**：这段用"通感"给愤怒做了一次生理化处理：不是"我很生气"，是五官集体失灵，只剩红色。最后两个短句把比喻收回事实："he fucking stole it. My boyfriend stole my idea."——先让你看见颜色，再告诉你颜色底下是什么。这也是全书第一次由汉娜自己下定性判决，不是别人告诉她。
+**为什么这样写**：这段用"通感"给愤怒做了一次生理化处理：不是"我很生气"，是五官集体失灵，只剩红色。最后两个短句把比喻收回事实："he fucking stole it. My boyfriend stole my idea."——先让你看见颜色，再告诉你颜色底下是什么。这也是她第一次把"偷"这个字说出口——不是别人告诉她的。
 **读者视角提示**：注意"precious gem that’s been keeping me going"——写作对她不是爱好，是支撑。被偷走的不只是稿子，是她撑下去的理由。
 
 > **原句 5:** "“I was hoping to find a better time to tell you this, but, well—best to just pull off the Band-Aid. Everly and I have become very close over these past two years. She’s done everything for me. In August, at that weekend New York conference, well, we had one night together. Just one night . . .”"
@@ -47,7 +47,7 @@ modified: "2026-12-06"
 **中文理解**："我本想找个更好的时机告诉你，不过——还是一下撕掉创可贴吧。这两年 Everly 和我走得很近，她为我做了一切。八月那个纽约周末会议，我们在一起了一晚。就一晚……"
 **关键词**：pull off the Band-Aid / become very close / one night together
 **为什么这样写**：这段的可怕之处在语速：他先说"本想找个更好的时机"，再自问自答"还是一下撕掉"，然后一口气把两年、八月、一晚全倒出来。"pull off the Band-Aid"把背叛说成一次不方便的告知——痛的是她，动手的是他，而他只关心动作要快。最后那句"Just one night . . ."的省略号，是他留给自己的体面。
-**读者视角提示**：注意时间线——"these past two years"意味着这段私情几乎和她供养他的两年完全重合。他在偷她的书之前，先偷了她的时间。
+**读者视角提示**：注意时间线——"these past two years"意味着这段私情几乎和她供养他的那段时间完全重合。他在偷她的书之前，先偷了她的时间。
 
 > **原句 6:** "“Chad.” My voice comes out trembly with rage. “I am going to go into the bedroom and shut the door. I’m packing and leaving for the cabin tomorrow. I want you out by the time I get home.”"
 

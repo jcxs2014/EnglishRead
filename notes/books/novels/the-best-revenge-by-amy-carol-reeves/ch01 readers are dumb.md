@@ -53,7 +53,7 @@ modified: "2026-12-06"
 
 **中文理解**：我心里一紧，想起我自己那个大胆、漂亮的 Harris McGallagher。他一点都不蠢。我未来那些聪明的女读者也不蠢。
 **关键词**：bristle / bold, beautiful Harris McGallagher / future smart female readers
-**为什么这样写**：全章唯一一次正面反抗发生在心里，而且没有说出口。她用来形容自己笔下男人的词是"bold, beautiful"——Chad 绝不会用这两个词夸人。"Or my future smart female readers"把战场从一本书扩大到一群人：她要护的不只是稿子，还有"读言情的人不蠢"这件事。但她只是"bristle"，下一句就转成建议，把攻击性收回去。
+**为什么这样写**：全章最接近正面反抗的一次发生在心里，而且没有说出口。她用来形容自己笔下男人的词是"bold, beautiful"——Chad 绝不会用这两个词夸人。"Or my future smart female readers"把战场从一本书扩大到一群人：她要护的不只是稿子，还有"读言情的人不蠢"这件事。但她只是"bristle"，下一句就转成建议，把攻击性收回去。
 **读者视角提示**：注意"future"：读者还不存在，书也没写完。她的底气是赊来的，这也正是她不敢开口的原因。
 
 > **原句 7:** "I take a sip of my drink to hide my smile. His pretentiousness can be crazy-cute when I’m in the right mood with a good drink in my hand."
