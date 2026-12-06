@@ -1,0 +1,55 @@
+{
+ "book": "the-best-revenge-by-amy-carol-reeves",
+ "chapter": "ch12",
+ "text": "notes/books/novels/the-best-revenge-by-amy-carol-reeves/text/ch12_chapter_12.txt",
+ "facts": [
+  {
+   "fact": "Hannah 提醒自己谨慎，不愿让 James 知道 Chad Warwick 是她的前男友，尤其因为面试在即。",
+   "anchor": "I don’t want him to know Chad Warwick is my ex, particularly with the interview on the horizon.",
+   "start": 2649,
+   "end": 2744
+  },
+  {
+   "fact": "Hannah 对 James 说，她的分手很糟、突然且意外：对方出轨，然后为了那个女人离开了她。",
+   "anchor": "It was bad, and sudden and unexpected. He cheated on me and then left me for her.",
+   "start": 2875,
+   "end": 2956
+  },
+  {
+   "fact": "James 问 Hannah Gilman 能否在工作之外再见面，并问她 Would that be okay?。",
+   "anchor": "Can we meet up again outside of work, Hannah Gilman? Would that be okay?",
+   "start": 3554,
+   "end": 3626
+  },
+  {
+   "fact": "Hannah 心跳加速，认为这是介于职场友谊和约会之间的甜蜜点，回答 I'd like that.。",
+   "anchor": "My heartbeat flutters. This might be an in-between place, a sweet spot between a workplace friendship and dating. “I’d like that.”",
+   "start": 3631,
+   "end": 3761
+  },
+  {
+   "fact": "Rebecca 给 Hannah 发消息说 Instagram 账号从昨天起涨了很多粉丝；Hannah 已用短信把 Rebecca 介绍给 Natalie，她们随后得到该页面的编辑权。",
+   "anchor": "that the Instagram account has picked up a good many followers since yesterday. I’ve text-introduced her to Natalie, and she gives us editing rights to the page.",
+   "start": 4327,
+   "end": 4488
+  },
+  {
+   "fact": "Hannah 在 Canva 里把 Chad 的近距离反光作者头像贴到罗丹《思想者》的头上，配上 Me with my deep literary thoughts. #authorlife #literarygenius。",
+   "anchor": "Playing around a bit with Canva, I paste Chad’s closeup reflective author headshot over the head of Rodin’s The Thinker. Me with my deep literary thoughts. #authorlife #literarygenius",
+   "start": 4541,
+   "end": 4724
+  },
+  {
+   "fact": "Chad 将飞回 Indianapolis 接受与父亲的电视采访，并于 second week of November 在 Earnshaw's Opera House 演讲；他当天在 Instagram 宣布了新的 Writer-In-Residence 职位。",
+   "anchor": "He’s flying back to Indianapolis for the televised interview with his dad and then giving a talk at Earnshaw’s Opera House the second week of November.",
+   "start": 4898,
+   "end": 5049
+  },
+  {
+   "fact": "Alex 说 Caden 发短信给他，谈在采访前一天补染挑染的事，Chad 同意了。",
+   "anchor": "Alex said Caden texted him about touching up his highlights the day before the interview, and Chad agreed.",
+   "start": 5739,
+   "end": 5845
+  }
+ ]
+}

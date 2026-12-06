@@ -1,0 +1,55 @@
+{
+ "book": "the-best-revenge-by-amy-carol-reeves",
+ "chapter": "ch10",
+ "text": "notes/books/novels/the-best-revenge-by-amy-carol-reeves/text/ch10_chapter_10.txt",
+ "facts": [
+  {
+   "fact": "周六晚上，Natalie 与 Hannah 商定先采取温和做法：由 Natalie 下周设法约 Everly 和 Chad 开 Zoom 会议，要求最终稿写明详细致谢，并分给她们一定百分比的 advance；如果对方同意就不再追究，否则执行 Plan B。",
+   "anchor": "a detailed acknowledgment in the final draft and a percentage of the advance",
+   "start": 990,
+   "end": 1066
+  },
+  {
+   "fact": "Natalie 要 Hannah 去联系 Chad 已疏远的姐姐 Rebecca；Chad 已经将近八年没和她说话。Hannah 查到 Rebecca 比 Chad 大约三岁、现在三十九或四十岁，是一小时车程外一所女子学院的英语系主任。",
+   "anchor": "He hadn’t talked to her in almost eight years.",
+   "start": 1296,
+   "end": 1342
+  },
+  {
+   "fact": "周一晨会，James 带进来两杯热咖啡和一杯茶，两杯咖啡都是 regular, black non-flavored；Alex 笑着说 Hannah can't be your friend anymore.，James 十分尴尬，提出要回咖啡店给 Hannah 换一杯，Hannah 拒绝了。",
+   "anchor": "“Hannah can’t be your friend anymore.” Alex smirks.",
+   "start": 4454,
+   "end": 4505
+  },
+  {
+   "fact": "午餐时 Alex 告诉 Hannah，James crushing on you，还说这份好感是 reciprocated；Hannah 告诉他 Everly is pregnant，并说受孕发生在他与 Hannah 分手之前，还提到 NPR 采访。",
+   "anchor": "I tell him about the NPR interview and how conception happened even before he’d broken up with me.",
+   "start": 7733,
+   "end": 7831
+  },
+  {
+   "fact": "Hannah 从黄色笔记本上撕下前三页，那上面有 Chad 的潦草批注，还有她为《The Hobby Farm Wars》后续章节画的草图；她本想扔掉，最后交给 Natalie 作为日后可能用得上的 evidence。",
+   "anchor": "Although I wanted to throw them away, I gave them to Natalie as “evidence” if we would need them later.",
+   "start": 6442,
+   "end": 6545
+  },
+  {
+   "fact": "周三 1:00 p.m.，Zoom 会议在 Gilman Law Office 举行，参加者为 Everly Bunton、Chad Warwick、Hannah 和 Natalie Gilman；Natalie 比 Hannah 大 two minutes，要求由她发言，并提出致谢/按前三章字数分 advance/保密协议三项条件。",
+   "anchor": "giving Hannah Gilman credit for the book idea and the first three chapters",
+   "start": 10519,
+   "end": 10593
+  },
+  {
+   "fact": "Everly 拒绝所有条件，声称《The Hobby Farm Wars》是 Chad entirely, one hundred percent 自己的构思与作品，称 Hannah in essence, a secretary，并威胁 Windshore 会为 Chad 强力辩护、官司会漫长昂贵。",
+   "anchor": "The Hobby Farm Wars is entirely, one hundred percent Mr. Warwick’s own idea and work",
+   "start": 11183,
+   "end": 11267
+  },
+  {
+   "fact": "Natalie 宣布会议结束并关闭 Zoom；Hannah 哭出来；Natalie 说她们已试过 play nice，Hannah 擦着眼泪说 It's time for not-so-nice.。",
+   "anchor": "“It’s time for not-so-nice,” I say, drying my eyes.",
+   "start": 14759,
+   "end": 14810
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "book": "the-best-revenge-by-amy-carol-reeves",
+ "chapter": "ch11",
+ "text": "notes/books/novels/the-best-revenge-by-amy-carol-reeves/text/ch11_chapter_11.txt",
+ "facts": [
+  {
+   "fact": "Hannah 在上午会议上向 James 提议：安排 Chad Warwick 与他的父亲 Senator Warwick 做电视采访，并说这能引起兴趣。",
+   "anchor": "Chad Warwick,” I say. “We could perhaps schedule an interview—maybe something televised with his dad? That could garner interest.",
+   "start": 2356,
+   "end": 2487
+  },
+  {
+   "fact": "Alex 差点被糕点噎到并准备说 Chad 的坏话，Hannah 在桌下踢了 Alex 一脚并几乎摇头，因为她不想让 James 知道 Chad 是她的前男友。",
+   "anchor": "I definitely do not want him to know that Chad is my ex. At least not yet. I kick Alex under the table",
+   "start": 2698,
+   "end": 2800
+  },
+  {
+   "fact": "James 告诉 Hannah 和 Alex：Chad 的出版商正花大钱做营销，Lionsgate 已经买下电影版权，海外版权已在 fifteen countries 售出。",
+   "anchor": "Lionsgate has already bought film rights. And foreign rights were snatched up in fifteen countries already.",
+   "start": 4046,
+   "end": 4153
+  },
+  {
+   "fact": "Hannah 告诉 Alex：和解尝试是灾难，Everly 贬低她儿童图书管理员的职业并叫她 Mother Goose；Alex 骂 Bitch，在 Hannah 保证 no one gets hurt or maimed 后说 Then count me in 加入计划。",
+   "anchor": "An attempt to settle was a disaster. Everly demeaned my profession as a children’s book librarian and called me Mother Goose.",
+   "start": 5087,
+   "end": 5214
+  },
+  {
+   "fact": "Alex 告诉 Hannah，Chad 是他丈夫 Caden 的常客，并让 Caden 不要告诉任何人——包括 Hannah——他的挑染是假的。",
+   "anchor": "He was a regular, and he told Caden not to tell anyone—even you—that they were fake.",
+   "start": 6094,
+   "end": 6178
+  },
+  {
+   "fact": "James 在停车场叫住 Hannah，说欠她一杯 flavored coffee，因为他觉得自己制造了 toxic workplace environment；两人约定 tomorrow after work 去。",
+   "anchor": "“So . . . I feel like I owe you some flavored coffee.”",
+   "start": 9381,
+   "end": 9435
+  },
+  {
+   "fact": "Chad 的姐姐 Rebecca 在电话中告诉 Hannah，eight years ago Chad 开始 MFA 项目时向她要样本，她把自己准备投稿的创意随笔发给他，他却把它作为自己的项目申请材料提交。",
+   "anchor": "But instead of using it for inspiration, he submitted it as his for his program application.",
+   "start": 11772,
+   "end": 11864
+  },
+  {
+   "fact": "Rebecca 把刚建好的 @ChadWarwicksLips Instagram 页面链接发给 Hannah，并写 Just got this up and going!，说明天会让 TA 开始推广；页面简介以 Chad 口吻自称 Rising Literary Star。",
+   "anchor": "Rebecca: Just got this up and going! I’ll have my TA start promoting it tomorrow.",
+   "start": 13517,
+   "end": 13598
+  }
+ ]
+}
