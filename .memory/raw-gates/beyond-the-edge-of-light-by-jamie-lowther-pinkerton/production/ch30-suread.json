@@ -1,0 +1,49 @@
+{
+ "book": "beyond-the-edge-of-light-by-jamie-lowther-pinkerton",
+ "chapter": "ch30",
+ "text": "notes/books/novels/beyond-the-edge-of-light-by-jamie-lowther-pinkerton/text/ch30_chapter_29.txt",
+ "facts": [
+  {
+   "fact": "0058 时，一枚 250 磅炸弹击中 S-76 舯部，穿透甲板在海图室爆炸，船断成 V 形，一分钟内沉没，二十四名船员非死即重伤。",
+   "anchor": "THE TWO-HUNDRED-AND-FIFTY-POUND BOMB STRUCK AMIDSHIPS.",
+   "start": 18,
+   "end": 72
+  },
+  {
+   "fact": "Hansen 操 S-75 以三十五节冲上水下浅滩，整艘船像枪鱼跃出水面，随后推进器重新咬住水，逃出追击。",
+   "anchor": "S-75 hit the incline of the submerged shoal at thirty-five knots.",
+   "start": 1186,
+   "end": 1251
+  },
+  {
+   "fact": "Engel 的 S-74 改向北突围，凭装甲与火力在两艘英艇之间以七十节接近速度穿过。",
+   "anchor": "Kapitänleutnant Engel had gone north.",
+   "start": 1831,
+   "end": 1868
+  },
+  {
+   "fact": "Mitchell 指挥菲利克斯托鱼雷艇队，在北口等待，伏击 S-74 并把它往南赶向火力网。",
+   "anchor": "Commander Mitchell, commodore of the Felixstowe flotillas",
+   "start": 2756,
+   "end": 2813
+  },
+  {
+   "fact": "Engel 以三十节撞穿一艘鱼雷艇，削掉其船尾一米、切断油管。",
+   "anchor": "The reinforced armoured bow of the S-boat smashed through the MTB at thirty knots",
+   "start": 5327,
+   "end": 5408
+  },
+  {
+   "fact": "一发奥利康炮弹打在装甲斜面的铆钉上穿透，把舵手当场斩首，船失控冲过卵石滩。",
+   "anchor": "A single Oerlikon round struck a steel rivet",
+   "start": 6476,
+   "end": 6520
+  },
+  {
+   "fact": "英军向水中投降的船员开火；Engel 挥动降下的军旗用英语喊\"我们投降\"，随即中弹，最后看见的是被他撞沉的敌艇火光。",
+   "anchor": "Murder, not war.",
+   "start": 8183,
+   "end": 8199
+  }
+ ]
+}
