@@ -1,0 +1,55 @@
+{
+ "book": "blind-fury-a-kutta-kadam-thriller-by-ashwin-sanghi",
+ "chapter": "ch02",
+ "text": "notes/books/mystery-thriller/blind-fury-a-kutta-kadam-thriller-by-ashwin-sanghi/text/ch02_chapter_2.txt",
+ "facts": [
+  {
+   "fact": "11 月 3 日上午，塔库尔村的一群孩子在桑贾伊·甘地国家公园外围玩捉迷藏。",
+   "anchor": "hide-and-seek on the outskirts of Sanjay Gandhi National Park",
+   "start": 265,
+   "end": 326
+  },
+  {
+   "fact": "Shiva 躲在一口废弃井后，掌心按到湿黏的东西，低头一看。",
+   "anchor": "he felt something wet and sticky beneath his palms",
+   "start": 1186,
+   "end": 1236
+  },
+  {
+   "fact": "孩子们在井边发现一具男尸，面孔朝天、双眼被挖空，只剩两个血洞。",
+   "anchor": "He had no eyes; only gaping, bloody sockets.",
+   "start": 2428,
+   "end": 2472
+  },
+  {
+   "fact": "村长带执棍的村民确认尸体后，吩咐报警。",
+   "anchor": "Police la bolva",
+   "start": 3487,
+   "end": 3502
+  },
+  {
+   "fact": "瓦赛警局的 Bedekar 向 ACP Sawant 报告：村民 10.10 打热线，警察十分钟内到场。",
+   "anchor": "One of the villagers called the helpline at 10.10. We got here within ten minutes.",
+   "start": 4448,
+   "end": 4530
+  },
+  {
+   "fact": "法医 Shirodkar 初检：无枪伤、刺伤、勒痕，死因尚不明，可能是中毒。",
+   "anchor": "No gunshot or stab wounds.",
+   "start": 5793,
+   "end": 5819
+  },
+  {
+   "fact": "搜索队只找到一块手机电池，Sawant 判断凶手拆下电池以防追踪。",
+   "anchor": "Looks like the killer disabled the victim’s phone",
+   "start": 7183,
+   "end": 7232
+  },
+  {
+   "fact": "钱包里的驾照确认死者身份：歌手兼演员 Harry Bhavnani。",
+   "anchor": "It’s Harry Bhavnani",
+   "start": 7834,
+   "end": 7853
+  }
+ ]
+}
