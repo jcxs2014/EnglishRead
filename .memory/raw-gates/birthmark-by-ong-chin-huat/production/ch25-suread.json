@@ -1,0 +1,55 @@
+{
+ "book": "birthmark-by-ong-chin-huat",
+ "chapter": "ch25",
+ "text": "notes/books/novels/birthmark-by-ong-chin-huat/text/ch25_chapter_25_li_yen.txt",
+ "facts": [
+  {
+   "fact": "On her first day at Capital PR, Li Yen gets ready in under ten minutes.",
+   "anchor": "Li Yen took less than ten minutes to get ready for her first day at Capital PR.",
+   "start": 22,
+   "end": 101
+  },
+  {
+   "fact": "She wears her mother's black skirt and a brown printed polyester blouse whose colours do not match the same decade.",
+   "anchor": "She reached again into her mother’s wardrobe and selected a black skirt that hung slightly loose at the waist, pairing it with a brown printed polyester blouse whose colours did not quite belong to the same decade.",
+   "start": 130,
+   "end": 344
+  },
+  {
+   "fact": "Aunty Rosie will come later to help with lunch and Ah Keong has already left for work.",
+   "anchor": "Aunty Rosie would be coming by later to help with lunch. Ah Keong had already left for work.",
+   "start": 551,
+   "end": 643
+  },
+  {
+   "fact": "The office is slick with marble floors and a receptionist's fixed smile; she does not remember Li Yen.",
+   "anchor": "The office looked slick: marble floors, muted lighting, a receptionist whose smile appeared fixed in place.",
+   "start": 827,
+   "end": 934
+  },
+  {
+   "fact": "Jessica emerges and Li Yen relaxes, sensing purpose without hurry.",
+   "anchor": "When Jessica emerged, Li Yen felt herself relax.",
+   "start": 1048,
+   "end": 1096
+  },
+  {
+   "fact": "She glimpses herself in the glass: mismatched clothes behind a woman carved from confidence, and sees the difference between effort and sophistication.",
+   "anchor": "A slight figure in mismatched clothes trailing a woman who seemed carved from confidence. It was the first time she became acutely aware of the difference between effort and sophistication.",
+   "start": 1450,
+   "end": 1639
+  },
+  {
+   "fact": "She is introduced to fellow interns Nadia and Deepa, who joined last month.",
+   "anchor": "‘And these are your fellow interns, Nadia and Deepa. They joined last month.’",
+   "start": 1909,
+   "end": 1986
+  },
+  {
+   "fact": "Nadia privately warns her that Jessica's boss ignores interns and that people do not leave at five sharp.",
+   "anchor": "‘Jessica’s nice. But her boss is a different story. Don’t worry, she usually ignores interns. And … just so you know, people don’t leave at five sharp. It’s better to stay a bit longer.’",
+   "start": 2839,
+   "end": 3025
+  }
+ ]
+}
