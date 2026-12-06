@@ -68,14 +68,14 @@ modified: "2026-12-06"
 **中文理解**："说得通，"Ismay 说。"雷达把他们搅得够呛。"他带着歉意朝 Missie 点了点头，她回以微笑。"这可能是一次砸门抢劫。弄点设备走，搞清楚它怎么运作。"
 **关键词**：buggering things up / a smash-and-grab / get a bit of kit
 **为什么这样写**：两句粗话把整场战争的技术含量拉回地面：雷达不是魔法，是"搅得他们难受"的东西；德军的行动不是闪电战神话，是"砸门抢劫"。中间那句道歉的点头是作者加的：他刚在一位女士面前骂了粗话，马上补一个眼神——粗鲁与教养在同一个动作里，也说明 Missie 此刻已经算"在场的人"。
-**读者视角提示**：注意"smash-and-grab"这个词组：它既是本章对德军意图的判断，也是下一章英方自己要做的事。
+**读者视角提示**：注意"smash-and-grab"这个词组：它既是本章对德军意图的判断，也是后来英方自己要做的事。
 
 > **原句 9:** "‘I have an idea about that,’ said Paget. Ismay’s frustration broke surface. ‘Do you feel like sharing it, Major?’ ‘Not yet, sir. I need to take soundings first.’"
 
 **中文理解**："关于这个，我有个主意，"Paget 说。Ismay 的恼火浮了上来。"你愿意分享一下吗，少校？""还不行，先生。我得先探探口风。"
 **关键词**：I have an idea / frustration broke surface / take soundings first
 **为什么这样写**：全章最后三句把权力关系倒过来：一个少校对将军说"还不行"。Ismay 的"frustration broke surface"是本章唯一一次让高层的情绪露出来，而 Paget 的回答没有解释、没有道歉，只有一个程序性的理由（先探口风）。作者用这种方式告诉读者：这个人手里有别人没有的东西——人。
-**读者视角提示**：他说的人是谁，本章没有交代。这个悬念留到下一章，也正是全书结构上的一次换气。
+**读者视角提示**：他说的人是谁，本章没有交代。这个悬念留到后文，也正是全书结构上的一次换气。
 
 ## 本章词汇
 

@@ -18,8 +18,8 @@ modified: "2026-12-06"
 
 **中文理解**：蒸汽散去，Missie 发现自己独自站在空荡荡的站台上，只有一轮飞驰的月亮照着。
 **关键词**：the steam cleared / standing alone / a scudding moon
-**为什么这样写**：开篇一句把上一章的热闹全抹掉：蒸汽散、站台空、人只剩一个。"scudding"（疾行的、被风吹着跑的）形容月亮，说明云在动、天很黑——也把"被匆忙送走"的感觉放进风景里。没有站名，没有迎接的人，读者和她一样不知道这是哪儿。
-**读者视角提示**：注意"steam cleared"这个词组：上一章结束时她还在火车上，这一句已经是下车之后。作者省略了整段旅程，只留下蒸发的声音。
+**为什么这样写**：开篇一句把此前 Missie 那条线的热闹全抹掉：蒸汽散、站台空、人只剩一个。"scudding"（疾行的、被风吹着跑的）形容月亮，说明云在动、天很黑——也把"被匆忙送走"的感觉放进风景里。没有站名，没有迎接的人，读者和她一样不知道这是哪儿。
+**读者视角提示**：注意"steam cleared"这个词组：此前她还在赶路的途中，这一句已经是下车之后。作者省略了整段旅程，只留下蒸发的声音。
 
 > **原句 2:** "‘Like it says on the tin.’ The torchbearer waggled the muted beam at the lettering. ‘The railway transport officer is nae here. If he’s got sense in his head, he’ll be away to his bed. I’ll have to do you.’"
 

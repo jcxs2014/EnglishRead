@@ -26,7 +26,7 @@ modified: "2026-12-06"
 **中文理解**：检查证件的时候，Conrad 从侧窗望出去，注意到坡上不远处林地上有个低矮的土包。伪装得很好，他想。只有那截黑色的枪口暴露了武器的存在。
 **关键词**：a low hummock / well camouflaged / only the black muzzle
 **为什么这样写**：这一段的功能不是写景，是写他的眼睛：他已经能一眼看出机枪巢。句子的顺序也是他的思路：先看见土包，再评价伪装，最后找到破绽。"only the black muzzle" 是全段唯一的具体物，读者跟着他学会看。
-**读者视角提示**：这个观察力在下一章会救他自己。注意他随后那句自问：他是不是已经变成了会为这种事感到满意的人。
+**读者视角提示**：这个观察力在后文会救他自己。注意他随后那句自问：他是不是已经变成了会为这种事感到满意的人。
 
 > **原句 3:** "Carinhall was his memorial to her. Its architect, Werner March, designer of the Olympic Stadium in Berlin, gave Göring a hunting lodge on the scale of a palace."
 
@@ -61,7 +61,7 @@ modified: "2026-12-06"
 **中文理解**："我猜你们在想，为什么叫'Rán'？"他说，方才的暴躁换成了一副要把秘密说出来的小男孩神情。"她是北欧的偷窃女神。"
 **关键词**：why “Rán” / a little boy about to divulge a secret / goddess of thieving
 **为什么这样写**：给一次军事行动取神话名字，是纳粹美学的典型；而 Göring 解释它时的表情，被写成"要说出秘密的小男孩"——残忍和幼稚在同一张脸上。作者不评论，只记录这个表情，读者自己判断：一个把偷窃当神话的人，正在策划一次偷窃。
-**读者视角提示**：注意引号里的"Rán"：这个名字在下一章会变成行动代号，也会变成 Conrad 命运的代号。
+**读者视角提示**：注意引号里的"Rán"：这个名字在后文会变成行动代号，也会变成 Conrad 命运的代号。
 
 > **原句 8:** "Conrad felt physically sick. The moment he dreaded had arrived. Finally, irrevocably, the extinguishing of the last, faint hope for him and Missie. He was going to England, but as an agent of death and the enslavement of her people."
 
@@ -75,7 +75,7 @@ modified: "2026-12-06"
 **中文理解**："你的意见是合理的，中尉。你表达它的方式不是。"将军停了一下。"但也别排除海上方案。"
 **关键词**：legitimate / the way you made it / the maritime option / The general paused
 **为什么这样写**：Student 这两句话把"对"和"能说"分开：意见可以是对的，但在错的场合说出来就是错的。中间的"The general paused"是停顿，也是分寸——他先否定方式，再给出路。全章以他的话收尾，说明在这个系统里，活下来的方式是让上级替你说。
-**读者视角提示**：注意"the maritime option"：海上撤离是 Conrad 之前提的问题。这一句等于承认他说对了，也为下一章的出海埋下伏笔。
+**读者视角提示**：注意"the maritime option"：海上撤离是 Conrad 之前提的问题。这一句等于承认他说对了，也为后来的出海埋下伏笔。
 
 ## 本章词汇
 

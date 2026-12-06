@@ -26,7 +26,7 @@ modified: "2026-12-06"
 **中文理解**：不再是异国黎明前一条阴湿的沟，而是回到护城河边，和 Daria 躺在一起，在一个晴朗的夏日早晨把云看成各种形状——两个短星期，也是整整一辈子以前。
 **关键词**：no longer a dank ditch / beside the moat with Daria / two short weeks and a lifetime ago
 **为什么这样写**：一句里完成一次空间跳跃：从沟到护城河，从异国到家乡，从死亡到童年。作者用"no longer...but"的句式，让回忆像一次真实的转移；"two short weeks and a lifetime ago"把时间压成两个互相矛盾的量词——两周很短，但已经隔了一生。
-**读者视角提示**：这个"看云"的游戏在第二十五章出现过（Daria 教他认云）。此刻它回来，是全书最温柔的一次回扣。
+**读者视角提示**：这个"看云"的游戏此前出现过（Daria 教他认云）。此刻它回来，是全书最温柔的一次回扣。
 
 > **原句 3:** "All would be well because he, Conrad von Echlau, scion of a warrior house, holder of the Knight’s Cross, hero of Eben Emael, would look after his little brother, come what may."
 

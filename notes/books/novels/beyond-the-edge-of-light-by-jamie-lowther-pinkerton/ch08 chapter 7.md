@@ -68,7 +68,7 @@ modified: "2026-12-06"
 **中文理解**：可这负责吗？在这样严酷而不确定的时局里，计划和她的将来——他甚至到现在仍希望这是他们之间发生之事的自然结果——对她公平吗？疑虑扯了扯他的袖子。只看她一眼，它就飞走了。
 **关键词**：was it responsible / such grim and uncertain times / doubt plucked at his sleeve
 **为什么这样写**：全章第一次进入 Conrad 的内心，他问的不是"我爱她吗"，而是"我有没有资格承诺"。两个反问句连用，第二个把"计划将来"和"自然结果"绑在一起——他连"这是爱情"都要用"natural consequence"这种工程式的说法确认。"Doubt plucked at his sleeve" 把疑虑写成一个人，最后被"一眼"赶走：不是被论证说服，是被她看见。
-**读者视角提示**：这段之后，读者比他多知道一件事：他担心的"时局"，两年后会以他意想不到的方式落到他们两个人身上。
+**读者视角提示**：这段之后，读者比他多知道一件事：他担心的"时局"，一年后会以他意想不到的方式落到他们两个人身上。
 
 > **原句 9:** "He rummaged in the rucksack and pulled out the Leica. Missie pushed herself up on to her elbows as the shutter clicked. ‘One more.’ A breath of wind caught a lazy lock of hair."
 
@@ -106,4 +106,4 @@ modified: "2026-12-06"
 | carabiners | （登山用的）铁锁、弹簧扣 | They arranged the equipment into piles, each consisting of a canvas belt, from which hung a retaining ring with four detachable steel pitons and a small hammer, four heavy-stitch slings, a couple of carabiners, two prusiks, one shorter length of rope and a tin mug. |
 
 ## 一句话总结
-在云散雪晴的两天里，他们把一整段人生预支完了：她在圣母像前许下"只要我活着"，他在她身后按下第一次快门——而这张照片，七十年后会从一只旧鞋盒里被翻出来。
+在云散雪晴的两天里，他们把一整段人生预支完了：她在圣母像前许下"只要我活着"，他在她身后按下第一次快门——而这张照片，八十年后会从一只旧鞋盒里被翻出来。

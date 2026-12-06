@@ -61,7 +61,7 @@ modified: "2026-12-06"
 **中文理解**：车被干砌石墙的碎片镶成一圈光晕，像是悬在半空，然后伴着金属的剪切声和玻璃的碎裂砸了下来。
 **关键词**：haloed by shards / hang mid-air / shearing of metal / shattering of glass
 **为什么这样写**：撞车被写成一幅画：石墙碎片像光环，车悬在空中。作者用"seemed to hang"让时间停一瞬，再用两个象声名词（shearing、shattering）把它砸回地面。暴力在这里有构图，也有音效。
-**读者视角提示**：注意"haloed"：这个词上一章用在死去的波兰男孩头上（a halo of something wet）。同一个词，两种死亡。
+**读者视角提示**：注意"haloed"：这个词此前用在死去的波兰男孩头上（a halo of something wet）。同一个词，两种死亡。
 
 > **原句 8:** "‘Lend us that, lass,’ he said, flicking thumb and forefinger. ‘I’ll give it yers back, I swear it.’"
 

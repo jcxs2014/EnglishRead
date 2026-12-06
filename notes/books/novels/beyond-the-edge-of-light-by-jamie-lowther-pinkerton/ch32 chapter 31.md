@@ -61,7 +61,7 @@ modified: "2026-12-06"
 **中文理解**："谢谢你逼我写信。""别谢了。快喝一口，我们得走了。"他拧开壶盖，倒了一盖水送到弟弟唇边。他没有喝。瞳孔已经散大。
 **关键词**：for making me write / save your thanks / he didn’t drink / pupils had dilated
 **为什么这样写**：全章最短的一组对白，也是全书最重的一次感谢：不是谢救命，是谢那封家书。紧接着两句临床描述——不喝水、瞳孔散大——把死亡写成体征，而不是抒情。"He didn't drink"是转折：读者刚以为有救，下一句就把希望掐掉。
-**读者视角提示**：注意"for making me write"：上一章他还在抗拒，这一章它成了遗言里唯一的感谢。那封信现在在军需官手里。
+**读者视角提示**：注意"for making me write"：此前他还在抗拒，这一章它成了遗言里唯一的感谢。那封信现在在军需官手里。
 
 > **原句 8:** "‘She’s with us, Reiner,’ he whispered. ‘Mama’s here, now, with us.’ He stroked Reinhard’s cheek with the back of his hand, as she used to. ‘Let go, little brother.’"
 

@@ -40,7 +40,7 @@ modified: "2026-12-06"
 **中文理解**："我已经申请把他调到我连里，运气好的话甚至调到我排。就是为了替你看紧他。"
 **关键词**：asked for him to be sent / my company / keep an especially close eye
 **为什么这样写**：这句是承诺，也是权力的展示：一个骑士铁十字勋章能让哥哥把弟弟要到自己手下。句子结构很朴素——申请、连、排、看紧——但"for you"落在最后，说明这一切是为了面前这个孩子。全章后面，这份承诺会以另一种方式兑现。
-**读者视角提示**：记住"close eye"这个说法。战场上"看紧"一个人意味着什么，下一章就会知道。
+**读者视角提示**：记住"close eye"这个说法。战场上"看紧"一个人意味着什么，后文就会知道。
 
 > **原句 5:** "‘Weren’t three years in the trenches enough for you?’ she went on. ‘Do you want our sons to go through the same hell you did?’ Her mascara began to run. ‘Nobody asked me. No one ever asks the mothers.’"
 
@@ -54,7 +54,7 @@ modified: "2026-12-06"
 **中文理解**：只是在那座要塞屋顶上等坦克开来的那二十四个小时，是我一生中最强烈、最兴奋的时刻。它会永远留在我身上。而尤其可耻的是，我希望它留下。
 **关键词**：waiting on the roof / the most intense / I want it to
 **为什么这样写**：这是全书对战争最诚实的一段自白：不给它加"为了祖国"的修饰，只说"兴奋"。"It'll stay with me for ever" 是陈述，"I want it to" 才是招供——多出来的那个 "to" 承担了整段的重量。作者让他把羞耻说出来，而不是让叙述者替他评判。
-**读者视角提示**：把这段和第一章 Missie 在慕尼黑看见冲锋队打人时的震惊放在一起：两个人对同一场战争的认识，从这里开始分岔。
+**读者视角提示**：把这段和 Missie 在慕尼黑看见冲锋队打人时的震惊放在一起：两个人对同一场战争的认识，从这里开始分岔。
 
 > **原句 7:** "‘Your Tannenberg,’ said his father, staring into the flames. ‘You cherish it because it worked, not because it was right.’"
 

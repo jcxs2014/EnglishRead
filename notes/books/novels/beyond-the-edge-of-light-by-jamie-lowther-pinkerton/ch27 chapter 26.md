@@ -54,7 +54,7 @@ modified: "2026-12-06"
 **中文理解**："你写给 Missie，我就写给妈妈。"Conrad 迎住弟弟的目光，停了一两秒。"好，"他说。"但一起写。就在这儿。现在。"
 **关键词**：if you write to Missie / met the challenge / together, here, now
 **为什么这样写**：弟弟把"写信"变成交易条款，哥哥接受了，但加了三项条件：一起、在这儿、现在。"Here. Now."两个词单独成句，是命令，也是不给自己留退路——他知道自己一拖就不会写。
-**读者视角提示**：注意这是全书第一次有人当面对 Conrad 提"Missie"这个名字，而且提的人是他弟弟。这个名字在前一章还只是信纸上的字。
+**读者视角提示**：注意这是全书第一次有人当面对 Conrad 提"Missie"这个名字，而且提的人是他弟弟。这个名字此前还只是信纸上的字。
 
 > **原句 7:** "Since reading her letter, he had rehearsed the words a hundred times. But there was a macabre irony in what he was writing. If she ever got to read his words she would know the truth, but it would be too late."
 

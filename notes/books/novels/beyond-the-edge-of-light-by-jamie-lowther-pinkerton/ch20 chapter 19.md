@@ -33,13 +33,13 @@ modified: "2026-12-06"
 **中文理解**：这栋房子的位置、岛内平坦的空旷，以及沙洲形成的屏障，与西南方两百五十英里外 Bawdsey 的海岸线有几分相似。正是这一点引起了 Adelman 上校和他的计划组的注意。
 **关键词**：a passing resemblance / two hundred and fifty miles / caught the attention
 **为什么这样写**：整章的选址理由压缩成两句：地理相似，所以选它。"a passing resemblance"（几分相似）说得轻，却是全部逻辑的基础——他们要在假地方练真动作。数字"两百五十英里"把两座岛和英国海岸连起来，读者由此知道训练场的另一端在哪里。
-**读者视角提示**：记住这个"假 Bawdsey"。下一章的行动会按这里练出来的路线走。
+**读者视角提示**：记住这个"假 Bawdsey"。后来的行动会按这里练出来的路线走。
 
 > **原句 4:** "Reinhard had joined the troop. Receiving orders to report as the battle casualty replacement for Weber only hours after Conrad’s departure from Echlau, he had caught up with them at Wilhelmshaven."
 
 **中文理解**：Reinhard 已经补进了这支部队。Conrad 离开 Echlau 才几小时，他就接到命令，作为 Weber 的战场伤亡替补报到，在 Wilhelmshaven 追上了队伍。
 **关键词**：joined the troop / battle casualty replacement / only hours after
-**为什么这样写**："battle casualty replacement"是一个冷到骨头的军事术语：它不写"韦伯死了"，只写这个位置需要一个人。Reinhard 顶的正是上一章结尾那个摇头的位置。"only hours after"让时间紧得残忍——哥哥刚走，弟弟的命令就到了。
+**为什么这样写**："battle casualty replacement"是一个冷到骨头的军事术语：它不写"韦伯死了"，只写这个位置需要一个人。Reinhard 顶的正是那个空缺的位置。"only hours after"让时间紧得残忍——哥哥刚走，弟弟的命令就到了。
 **读者视角提示**：注意作者没有写 Conrad 的反应。这个空缺比任何一句悲痛都重：他知道弟弟顶的是谁的位置。
 
 > **原句 5:** "‘No disrespect, boss,’ Abels said, acknowledging that he had, ‘but he’s a cunt. Was then, is now, always will be. But he’s a switched-on cunt.’"

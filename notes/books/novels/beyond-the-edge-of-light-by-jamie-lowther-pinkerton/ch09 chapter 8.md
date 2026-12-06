@@ -54,7 +54,7 @@ modified: "2026-12-06"
 **中文理解**："他们被他骗了——或者被他们自己给他的神话骗了。就像我们被希特勒骗了一样。"察觉到他情绪变了，Missie 挽住他的胳膊。"走吧。你大老远把我弄到巴黎，不是来发愁的吧。"
 **关键词**：duped by him / mythologizing / just like we have with Hitler
 **为什么这样写**：他把拿破仑和希特勒放进同一个句式：不是"独裁者都一样"的空话，而是"被神话骗"这个具体机制。主语从"他们"滑到"我们"，说明他说的其实是德国。Missie 的回应不是辩论，是转移——"mope"这个词把政治降格成情绪，她用恋人的身份把他拉回来。
-**读者视角提示**：这是全章唯一一次他主动谈政治，也是她第一次选择不听。这个选择在下一章会以另一种方式回来。
+**读者视角提示**：这是全章唯一一次他主动谈政治，也是她第一次选择不听。这个选择在后文会以另一种方式回来。
 
 > **原句 7:** "‘I feel like a farm girl at a fashion show.’ ‘The most beautiful farm girl I’ve ever seen,’ said Conrad. She gave him a wan smile. ‘And I bet you’ve seen a few.’"
 

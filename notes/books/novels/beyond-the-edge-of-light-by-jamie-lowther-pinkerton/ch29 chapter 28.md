@@ -40,7 +40,7 @@ modified: "2026-12-06"
 **中文理解**：把空军军团的气象预报和英国气象局的数据交叉比对，是个相对简单的活。攻击将发生在 8 月 31 日到 9 月 1 日之间的夜里。
 **关键词**：cross-reference / the Met Office / overnight on 31 August/1 September
 **为什么这样写**：两个情报系统——敌人的和自家的——被并排放在一张桌子上，答案就出来了。"relatively simple"是作者刻意压低语气：最难的部分已经由敌人自己交代了。日期落在句尾，单独一句，像判决书上的时间。
-**读者视角提示**：记住这个日期。它是全书所有时间线的汇合点，也是 Missie 与 Conrad 最后一次可能相见的夜晚。
+**读者视角提示**：记住这个日期。它是全书所有时间线的汇合点，也是两条线在同一夜里最接近的地方。
 
 > **原句 5:** "To her, it was a classic of adding two and two and making five, all based on little more than a hunch. But Paget was convinced. His soldier’s sixth sense told him so apparently, which Missie thought ridiculous."
 

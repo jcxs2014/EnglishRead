@@ -68,14 +68,14 @@ modified: "2026-12-06"
 **中文理解**："去抽根烟。到外面。离别人远点。别跟任何人说话。我十分钟就回来。一个字也别说，Missie，明白吗？跟谁都不能说。"
 **关键词**：outside / away from the others / not a word / not to anyone
 **为什么这样写**：六个短句全是命令，一句比一句短，最后两句重复同一个意思，只是换了对象（"not a word" / "not to anyone"）。Anderson 的轻松全没了，这个转变本身就是对她发现之物的最高评价。作者不写"他意识到事关重大"，只写他说话的方式变了。
-**读者视角提示**：这段话和第一章安全官宣读的《官方保密法》是同一套规矩的两次出现：一次是入职威胁，一次是实战执行。
+**读者视角提示**：这段话和报到第一天安全官宣读的《官方保密法》是同一套规矩的两次出现：一次是入职威胁，一次是实战执行。
 
 > **原句 9:** "The light of the full moon lent the scene the clarity of a black-and-white photograph. She was sitting on the bench by the tennis court where Anderson had briefed her that first morning. She was excited."
 
 **中文理解**：满月的光让这一幕有了黑白照片般的清晰。她坐在网球场边的长椅上——就是 Anderson 第一天早上给她做说明的那张。她很兴奋。
 **关键词**：the clarity of a black-and-white photograph / where Anderson had briefed her / she was excited
 **为什么这样写**：结尾把场景拍成一张照片：月光、长椅、同一块地方。三个句子分别给光、位置、情绪，最后落在最朴素的两个词"she was excited"——没有解释兴奋什么，也没有写她担心什么（下一句才补）。这种"先给画面，再给一句大白话"的收法，让整章从酒馆的嘈杂安静下来。
-**读者视角提示**：注意她坐的是"第一天"那张长椅。第一章她是被带来的人，这一章她是带来消息的人——同一个位置，两种身份。
+**读者视角提示**：注意她坐的是"第一天"那张长椅。报到那天她是被带来的人，这一章她是带来消息的人——同一个位置，两种身份。
 
 ## 本章词汇
 
