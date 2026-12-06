@@ -185,7 +185,7 @@
       "读者视角提示"
     ],
     "blocks": 6,
-    "block_median": 7.0,
+    "block_median": 8.0,
     "block_range": [
       5,
       13
@@ -225,7 +225,7 @@
   "block_limit": {
     "lo": 2,
     "hi": 15,
-    "basis": "本书 33 章中位 7、最高 13（同类书按本书分布判）"
+    "basis": "本书 33 章中位 8、最高 13（同类书按本书分布判）"
   },
   "issues": {
     "struct": [],
