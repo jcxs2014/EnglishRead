@@ -1,0 +1,55 @@
+{
+ "book": "birthmark-by-ong-chin-huat",
+ "chapter": "ch04",
+ "text": "notes/books/novels/birthmark-by-ong-chin-huat/text/ch04_chapter_4_cynthia.txt",
+ "facts": [
+  {
+   "fact": "Cynthia hurries home with the number on a slip of paper, abandoning her errands.",
+   "anchor": "With the number written on a slip of paper, Cynthia hurried home, abandoning the errands she had planned.",
+   "start": 22,
+   "end": 127
+  },
+  {
+   "fact": "She does not call Mun Lee at his office, planning to tell him in the evening.",
+   "anchor": "She did not call Mun Lee at his office.",
+   "start": 168,
+   "end": 207
+  },
+  {
+   "fact": "The chain of acquaintances leads to a young Cheras couple with twin girls they cannot afford.",
+   "anchor": "A client who had heard of a young couple in Cheras who’d recently had twin girls they could not afford to keep.",
+   "start": 657,
+   "end": 768
+  },
+  {
+   "fact": "On the phone Cynthia says she is calling about the baby girl, her voice composed.",
+   "anchor": "‘Hello? I’m calling about … the baby girl,’ Cynthia spoke into the phone, her voice composed, almost formal.",
+   "start": 946,
+   "end": 1054
+  },
+  {
+   "fact": "Kah Lai is abrupt, asks how she got the number, and says she will call back.",
+   "anchor": "‘I’m busy now. I’ll call you back. Is this your number?’",
+   "start": 1273,
+   "end": 1329
+  },
+  {
+   "fact": "She chooses not to read too much into Kah Lai's abruptness, thinking she may have postpartum depression.",
+   "anchor": "But she chose not to read too much into Kah Lai’s abruptness.",
+   "start": 1399,
+   "end": 1460
+  },
+  {
+   "fact": "Months earlier Mun Lee neither objected to nor embraced the idea of adoption.",
+   "anchor": "When she’d first raised the idea of adoption months earlier, he had neither objected nor embraced it.",
+   "start": 1771,
+   "end": 1872
+  },
+  {
+   "fact": "Silas's birth was celebrated as fortune, but she remembers the uncertain months and private fear.",
+   "anchor": "Silas’ birth had been greeted with celebration. A firstborn son signified fortune.",
+   "start": 2375,
+   "end": 2457
+  }
+ ]
+}
