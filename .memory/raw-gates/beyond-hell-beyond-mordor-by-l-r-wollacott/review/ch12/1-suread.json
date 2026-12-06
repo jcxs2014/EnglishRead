@@ -1,0 +1,76 @@
+{
+  "book": "beyond-hell-beyond-mordor-by-l-r-wollacott",
+  "chapter": "ch12",
+  "text": "notes/books/novels/beyond-hell-beyond-mordor-by-l-r-wollacott/text/ch12_denizens_of_hell.txt",
+  "facts": [
+    {
+      "fact": "卡帕训话稳住军心，并示意波尔塔带人到队尾；只有五人逃向后方，被轻易打回队列。",
+      "anchor": "Even as the words left his mouth, Cappa nodded to Porta. He quickly moved behind the cohort with a few large companions. To their surprise only five made a break for the rear and they were easily beaten back into the line.",
+      "start": 794,
+      "end": 1016
+    },
+    {
+      "fact": "卡帕判断来袭者只是数百人的侦察队，坚持亲自接战，并请哈祖玛派兵支援。",
+      "anchor": "“Yes, it would be the sensible thing to do, Aarun, but my people need to see this enemy up close. If, as you say, they are a scout formation of five hundred, this is our chance. Will Khazumar assign a force to support our attack?”",
+      "start": 2022,
+      "end": 2252
+    },
+    {
+      "fact": "三路并进：罗马兵沿右侧林线，斯巴达克斯的波伊人走通往桥的石路，阿伦卫队与一百矮人走左侧林线。",
+      "anchor": "Cappa’s Romans went first and moved along the treeline to the right. Spartikus’s Boii followed and went to the main stone road directly leading to the bridge from the south where the orc force was spotted moving through the trees on either side.",
+      "start": 4024,
+      "end": 4269
+    },
+    {
+      "fact": "丘上的矮人队长违令离开右翼阵地，带走一百名矮人（其连队半数）前来增援。",
+      "anchor": "Ignoring his standing orders to hold his position on the right side of the bridge, he immediately ordered one hundred dwarves, half of his company, to move.",
+      "start": 5138,
+      "end": 5294
+    },
+    {
+      "fact": "斯巴达克斯部深入林中遭伏，一百支箭齐射，多被盾牌挡下，部分钉入树干。",
+      "anchor": "In a fluid movement one hundred arrows flew between the trees to strike home, killing many, but mostly hitting raised shields, some piercing tree trunks.",
+      "start": 7007,
+      "end": 7160
+    },
+    {
+      "fact": "撤退路上又遇至少五百兽人横阻道路与两侧林线，斯巴达克斯三人当场阵亡，被迫向左突。",
+      "anchor": "Ahead stood a wall of orcs that numbered at least another five hundred blocking the road and the treeline to either side. Spartikus knew instantly that they could not continue this way, what with the others closing in behind.",
+      "start": 9585,
+      "end": 9810
+    },
+    {
+      "fact": "阿伦决定让矮人队长以五十人断后牺牲，掩护主力撤回桥北，卡帕自责却无力改变。",
+      "anchor": "“No, he is the bravest of the brave. Cappa, get everyone back across the bridge. The captain intends to sacrifice his dwarves to save the majority. We should not waste his gift. Go, we cannot afford to hesitate, the captain has made his decision.”",
+      "start": 14852,
+      "end": 15099
+    },
+    {
+      "fact": "哈祖玛揭明断后者名克林卡，是其远房表亲、科尔看重的未来指挥官，且因违抗守山命令本会被以叛国罪逮捕。",
+      "anchor": "“A distant cousin, Cappa. Someone I knew very slightly. Kol saw him as a potential commander one day, but fate has decided otherwise. Even if he had survived, he would have been arrested for treason. He disobeyed Kol’s orders to stay on this hill.”",
+      "start": 17648,
+      "end": 17896
+    }
+  ],
+  "relations": [
+    "Cappa—Porta：卡帕示意波尔塔在队尾拦截逃兵，仅五人脱队被打回",
+    "Cappa—Aarun：战术协同，Aarun 指挥两百人盾墙并下令撤退",
+    "Spartikus—Cappa：斯巴达克斯部作诱饵深入林中，卡帕提前投入接应",
+    "Klinka—Khazumar：远房表亲，哈祖玛亲口确认其姓名与牺牲",
+    "Klinka—Kol：违抗科尔“守在此丘”的命令，若生还将被以叛国罪逮捕",
+    "矮人队长—Kol：擅自带走一百人增援，最终以五十人断后"
+  ],
+  "numbers": [
+    "only five made a break for the rear",
+    "a scout formation of five hundred",
+    "A company of one hundred warriors",
+    "one hundred dwarves, half of his company",
+    "one hundred arrows",
+    "five hundred paces",
+    "another five hundred",
+    "forty-five degrees",
+    "the formation of two hundred",
+    "half an hour",
+    "about fifty dwarves"
+  ]
+}
