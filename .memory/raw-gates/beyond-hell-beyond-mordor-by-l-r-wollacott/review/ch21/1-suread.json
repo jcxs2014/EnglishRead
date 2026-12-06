@@ -1,0 +1,73 @@
+{
+  "book": "beyond-hell-beyond-mordor-by-l-r-wollacott",
+  "chapter": "ch21",
+  "text": "notes/books/novels/beyond-hell-beyond-mordor-by-l-r-wollacott/text/ch21_the_image.txt",
+  "facts": [
+    {
+      "fact": "远征将行，众人仍为「到被遗忘之地后做什么」争执：卡帕与阿伦主张谨慎，卡祖玛主张以武力示威、从强势地位结盟，全队不足五千人。",
+      "anchor": "What they intended to do when they reached the Forgotten Lands had become the main topic for debate as the preparations were almost complete, but no one seemed to have any idea of what it would be. Cappa advocated caution, as did Aarun, while Khazumar had taken the stance that a show of power was the best way to create allies, from a position of strength. They would have less than five thousand in the expedition even with the dwarves",
+      "start": 734,
+      "end": 1171
+    },
+    {
+      "fact": "弗伦皮自首都归来，说国王科洛即将离京去见她母亲（洪德女王），并对首都的石造规模惊叹不已。",
+      "anchor": "“Far more than I expected, my Cappa. The King is coming and will leave the capital soon to meet my Queen. As for the city, it is far beyond anything I have ever seen, so many pathways, all stone.",
+      "start": 4835,
+      "end": 5030
+    },
+    {
+      "fact": "哈德里安带来卡祖玛的命令：开赴东海岸港口，天气好时约七到十天可达；卡祖玛已先出发，阿伦在等卡帕。",
+      "anchor": "“We have received orders from Khazumar to march to the east-coast port. The weather is good so we should get there in about seven to ten days.”",
+      "start": 5957,
+      "end": 6100
+    },
+    {
+      "fact": "卡帕的队列正式并入阿伦的卫队、再归卡祖玛的矮人主力，卫队指挥官是阿伦之女泰努（Tainu）。",
+      "anchor": "Here Hadrian waited patiently with the elven armour given to Cappa by Tainu. It had been red originally, now it was white, and the only red was the cloak and the feathers on top of his helmet. The cohort at the fort was now officially part of Aarun’s guard, which in turn was incorporated into the mainstream dwarven forces under Khazumar.",
+      "start": 7078,
+      "end": 7417
+    },
+    {
+      "fact": "泰努被迫承认阿伦是她父亲，但强调自己在卫队中未受偏袒，服役十五年才取得军阶。",
+      "anchor": "Having let it slip, she had been compelled to admit Aarun was of course her father, but that he in no way favoured her in his guard. She had served for fifteen years to obtain her rank.",
+      "start": 7650,
+      "end": 7835
+    },
+    {
+      "fact": "阿伦说高原队列（Plateau Cohort）已从五千减到不足两千，卡祖玛因科尔受擢升而头痛数周，并留下严令要他们跟去东港。",
+      "anchor": "“He has had a sore head for weeks since Kol left for the capital, but he left strict orders for us to follow him to the east port. The Plateau Cohort has been reduced to less than two thousand from five, which has not filled his heart with warmth.”",
+      "start": 11352,
+      "end": 11600
+    },
+    {
+      "fact": "哈德里安给卡帕看炭笔画：河、队列最初退守的树线，以及三双俯视他们处境的眼睛；卡帕要他暂不声张。",
+      "anchor": "It showed a representation of the river that ran through the arrival plateau, a line of trees where the cohort had initially withdrawn, and surprisingly three sets of eyes that were looking down upon their predicament.",
+      "start": 13541,
+      "end": 13759
+    },
+    {
+      "fact": "哈德里安在东港往战舰上装粮食时意外受伤，被送回国王堡垒养伤，远征因此失去他。",
+      "anchor": "They walked on in silence and later, as fate would have it, Hadrian was injured in an accident loading victuals onto a warship in the eastern port, consequently he was sent back to the King’s Fort to recuperate.",
+      "start": 14560,
+      "end": 14771
+    }
+  ],
+  "relations": [
+    "Aarun—Tainu：父女；泰努是阿伦卫队的指挥官",
+    "Cappa—Tainu：上下级，卡帕套出父女关系后致歉并搁置话题",
+    "Cappa—Hadrian：百夫长与副手，哈德里安忠诚，卡帕承诺绝不辜负他的信任",
+    "Cappa—Flumpi：心灵联结的伙伴，洪德文化没有道别，只有「再见之前的暂停」",
+    "Khazumar—Aarun：卡祖玛名义上统辖阿伦，曾因被嘲而醉酒失态",
+    "Kol—Khazumar：科尔的擢升令卡祖玛耿耿于怀、急于证明自己",
+    "Aarun—Cappa：同赴被遗忘之地的同伴，共同保守「三眼」之秘"
+  ],
+  "numbers": [
+    "less than five thousand",
+    "third time",
+    "seven to ten days",
+    "fifteen years",
+    "less than two thousand from five",
+    "half a league",
+    "two to three days"
+  ]
+}
