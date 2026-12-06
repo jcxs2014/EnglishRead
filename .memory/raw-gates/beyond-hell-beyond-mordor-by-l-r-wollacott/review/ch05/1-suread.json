@@ -1,0 +1,75 @@
+{
+  "book": "beyond-hell-beyond-mordor-by-l-r-wollacott",
+  "chapter": "ch05",
+  "text": "notes/books/novels/beyond-hell-beyond-mordor-by-l-r-wollacott/text/ch05_the_council_hut.txt",
+  "facts": [
+    {
+      "fact": "百夫长会议议定由 Tatrius、Hadrian、Cappa 代表罗马方；Spartikus 已是 Boii 首领，Helvetii 拒绝出席，Obelix 被本族人拉住才没打 Spartikus。",
+      "anchor": "After a long debate, the group of centurions agreed that Tatrius, Hadrian and Cappa would represent the Roman faction. Spartikus had already been established as the Boii leader, while the Helvetii refused to attend, Obelix being restrained by his people from striking Spartikus.",
+      "start": 410,
+      "end": 688
+    },
+    {
+      "fact": "Boii 在确认矮人不会进攻后被解除武装、送回栅栏；Obelix 在那里带头向他们的神 Wotan 唱诵。",
+      "anchor": "Everyone was aware that the Boii had been disarmed as soon as it was apparent these dwarves would not attack. They had also been returned to the barricade, where Obelix had started a chant to their god, Wotan.",
+      "start": 835,
+      "end": 1044
+    },
+    {
+      "fact": "Khazumar 交出背上的大战斧，自称已斩下一百颗头颅、没时间再磨一把，随后坐到阿伦旁边的木头上。",
+      "anchor": "“Look after my battle axe well, human. I have taken one hundred heads, and I have no time to break in another!” Khazumar said bluntly before moving to sit on a log next to Aarun.",
+      "start": 2458,
+      "end": 2636
+    },
+    {
+      "fact": "阿伦讲述：Isle of Sight 上的 Fortress Sight 十年前被兽人攻占，守军此后音讯全无、无一生还，敌方将其改称 Tok-Unis。",
+      "anchor": "Further south was the Isle of Sight where Fortress Sight had been captured ten years earlier by the orcs, a coincidence marking the sudden reduction in raids that had not been lost on the dwarves. The garrison were not seen or heard of again, and not a lone survivor returned to the mainland.",
+      "start": 7817,
+      "end": 8109
+    },
+    {
+      "fact": "阿伦说明兽人来自 Mort-Orcis，已知唯一一座城塞 Innok-Gor 位于中央平原。",
+      "anchor": "The orcs came from Mort-Orcis, and as far as anyone knew only one city-fortress existed in the central plains called Innok-Gor.",
+      "start": 9202,
+      "end": 9329
+    },
+    {
+      "fact": "阿伦提到极南之地 Hadea 是敌方都城所在，传说那里存在一道「通往诸神的门户/钥匙」。",
+      "anchor": "He quietly mentioned the lands to the far south as being Hadea and did not venture to elaborate on any details other than it was the place of the enemy capital. Here a portal, or key to the Gods themselves, was rumoured to exist.",
+      "start": 12458,
+      "end": 12687
+    },
+    {
+      "fact": "信使闯入报告：一支不明兽人与哥布林大军已在本处南面登陆，既未被 Light Fortress 发现，也避开了舰队；Khazumar 因抽空北方驻军而措手不及。",
+      "anchor": "The rumours of orcs in Gobli are rumours no more, Aarun. A large force of unknown orcs and goblins has landed to the south of here, and was not spotted from the Light Fortress sailing north, or by the fleets.",
+      "start": 15843,
+      "end": 16051
+    },
+    {
+      "fact": "Cappa 当众喝令 Tatrius「闭嘴，你这蠢货」；Tatrius 拔出随身短匕上前一步，被 Hadrian 与 Porta 挡住，守备军团也无人愿为他对抗 Cappa。",
+      "anchor": "Shut up, you fool! Our arrival has brought destruction to an ally’s door. Be quiet, before someone silences you permanently.",
+      "start": 17277,
+      "end": 17401
+    }
+  ],
+  "relations": [
+    "Tatrius—Cappa：公开决裂；Cappa 骂他蠢货，Tatrius 拔匕相向，被 Hadrian、Porta 拦下。",
+    "Tatrius—Spartikus：Tatrius 要求 Spartikus 留下宣誓效忠并下跪，Spartikus 一言不发离席。",
+    "Khazumar—Aarun：仍互称「朋友」又互相威胁；阿伦按住他肩膀制止发作。",
+    "Aarun—Hadrian：阿伦赞 Hadrian 通晓 lore，并安抚他不必害怕直呼 Hades 之名。",
+    "Boii—罗马：被缴械、圈在栅栏后，由 Porta 受命去监视 Spartikus。",
+    "Obelix—Wotan：Obelix 带领 Boii 向 Wotan 唱诵。"
+  ],
+  "numbers": [
+    "one hundred heads",
+    "twenty-two inches",
+    "nine hundred leagues",
+    "three hundred",
+    "ten thousand",
+    "less than a thousand orcs",
+    "fifty years",
+    "ten years",
+    "two thousand leagues",
+    "twenty dwarves"
+  ]
+}

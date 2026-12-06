@@ -7,7 +7,7 @@ modified: "2026-12-06"
 
 ## 本章导航
 - **一句话概括**：Part One: Storm 第四段——木屋谈判开场，罗马一方由 Tatrius、Hadrian、Cappa 出席，蛮族只有 Spartikus 到场，Helvetii 缺席。Tatrius 一心想建「新罗马」并保留奴隶，谈判几乎破裂；Cappa 借「共同敌人」把话头交给 Aarun，换来一整段世界局势交底（Dwarmania、失守的 Fortress Sight、兽人、哥布林、巨魔、极南 Hadea 的「众神之钥」）。Tatrius 提议改投 Hades，Cappa 当众骂他蠢货，Tatrius 拔刀被 Hadrian 与 Porta 拦住；信使随即带来兽人与哥布林已在南方登陆的消息，矮人与精灵当晚离席回营，罗马内部濒临内讧。
-- **情感弧线位置**：全章在「谈」与「打」之间来回摆。前半是程序与羞辱（席位、缴械、插话），中段因 Aarun 的讲述短暂变成求知的安静，后半连续三次升级：Tatrius 的投敌提议、Cappa 的爆发、信使的坏消息。
+- **情感弧线位置**：全章在「谈」与「打」之间来回摆。前半是程序与羞辱（席位、缴械、插话），中段因 Aarun 的讲述短暂变成求知的安静，后半连续三次升级：Tatrius 的投敌提议、信使的坏消息、Cappa 的爆发。
 - **Tropes 兑现/反转**：兑现「谈判桌上的战争」「猪队友统帅」「地图式世界观交底」；反转在于 Cappa 想出的「共同敌人」策略真的奏效了，可共同敌人一到，罗马人自己先分裂——外敌没能团结他们，反而逼出了内讧。
 - **人物弧线**：Cappa 从旁听者变成实际拍板的人，第一次当众羞辱 Legate，也第一次被矮人当作可以托付的对象；Tatrius 从统帅变成无人愿为其拔刀的孤家寡人；Khazumar 从暴怒的武夫变成向 Cappa 道谢的人。
 - **叙事手法**：会议戏，用座位、武器和插话调度四方；世界设定交给 Aarun 的长段独白，每讲一个地名就绑一条战况；Cappa 的内心吐槽（"What a bloody fool"）充当节拍器；结尾用信使打断会议，把 exposition 直接变成危机。
@@ -56,19 +56,19 @@ modified: "2026-12-06"
 **为什么这样写**：Tatrius 的这句话把外交当成了挑卖家：谁强就跟谁。Aarun 的反击不靠愤怒，靠地理——"two thousand leagues" 加 "no help and no victuals"，两个条件一摆，所谓「结盟」立刻变成送死。"Aarun’s smile vanished" 是全场唯一一次写明他收起表情，说明这句话已经越过了玩笑的边界。
 **读者视角提示**：注意 Aarun 没有否认「我们弱」，他只否认「你们有别的选择」；这是谈判里最有效的一种回答。
 
-> **原句 7:** "“Shut up, you fool! Our arrival has brought destruction to an ally’s door. Be quiet, before someone silences you permanently.” Words spoken, Cappa turned away from the Legate who had swiftly drawn a short personal dagger of his own. He moved forwards one step but then stopped as Hadrian and Porta blocked his way."
-
-**中文理解**：Cappa 骂出口：闭嘴，你这个蠢货！我们的到来已经把毁灭带到盟友门口；趁还有人没让你永远闭嘴，给我安静。话说完他转身背对统帅——Tatrius 已经迅速拔出一把随身短匕，上前一步，却被 Hadrian 和 Porta 挡住。
-**关键词**：Shut up, you fool / brought destruction / drawn a short personal dagger / blocked his way
-**为什么这样写**：这一块是全书第一次公开的军内对抗。Cappa 的两句话分工明确：先骂人（"you fool"），再认账（"our arrival has brought destruction"）——他不否认罗马人是灾星，反而拿这个当理由要求闭嘴。最狠的是动作顺序：Cappa 转身背对，等于把后背交给对方；Tatrius 拔刀上前，Hadrian 与 Porta 挡住。谁还服从谁，一个动作就写完了。
-**读者视角提示**：注意挡住 Tatrius 的是 Hadrian 和 Porta，不是卫兵；而卫兵「没有 defy Cappa 的意思」要到下一段才写。军心已经在移动，只是还没人说出来。
-
-> **原句 8:** "“The rumours of orcs in Gobli are rumours no more, Aarun. A large force of unknown orcs and goblins has landed to the south of here, and was not spotted from the Light Fortress sailing north, or by the fleets. Very good timing for the enemy, now that I have stripped the northern forts of most of their garrisons.”"
+> **原句 7:** "“The rumours of orcs in Gobli are rumours no more, Aarun. A large force of unknown orcs and goblins has landed to the south of here, and was not spotted from the Light Fortress sailing north, or by the fleets. Very good timing for the enemy, now that I have stripped the northern forts of most of their garrisons.”"
 
 **中文理解**：Khazumar 带回消息：Gobli 有兽人的传闻不再是传闻了。一支庞大的、来历不明的兽人与哥布林联军已在南边登陆，北上的途中既没被 Light Fortress 发现，也没被舰队发现。他说，敌人这时机挑得真好——恰好在他把北方各堡的守军抽走大半之后。
 **关键词**：rumours no more / landed to the south / not spotted / stripped the northern forts
 **为什么这样写**：这一块把整章的政治算计一次性作废：谈席位、谈奴隶、谈新罗马，都不如一句「敌人上岸了」。"rumours no more" 用传闻的死亡来宣布战争开始；"not spotted" 则说明对方熟悉海路与盲区，不是乌合之众。最后 "Very good timing" 是自嘲——抽空守军的人正是他自己，这句反话比任何自责都重。
 **读者视角提示**：注意消息的传递路径：信使找的是 Khazumar，不是罗马 Legate。谁在这片土地上有资格被「紧急求见」，一目了然。
+
+> **原句 8:** "“Shut up, you fool! Our arrival has brought destruction to an ally’s door. Be quiet, before someone silences you permanently.” Words spoken, Cappa turned away from the Legate who had swiftly drawn a short personal dagger of his own. He moved forwards one step but then stopped as Hadrian and Porta blocked his way."
+
+**中文理解**：Cappa 骂出口：闭嘴，你这个蠢货！我们的到来已经把毁灭带到盟友门口；趁还有人没让你永远闭嘴，给我安静。话说完他转身背对统帅——Tatrius 已经迅速拔出一把随身短匕，上前一步，却被 Hadrian 和 Porta 挡住。
+**关键词**：Shut up, you fool / brought destruction / drawn a short personal dagger / blocked his way
+**为什么这样写**：这一块是全书第一次公开的军内对抗。Cappa 的两句话分工明确：先骂人（"you fool"），再认账（"our arrival has brought destruction"）——他不否认罗马人是灾星，反而拿这个当理由要求闭嘴。最狠的是动作顺序：Cappa 转身背对，等于把后背交给对方；Tatrius 拔刀上前，Hadrian 与 Porta 挡住。谁还服从谁，一个动作就写完了。
+**读者视角提示**：注意挡住 Tatrius 的是 Hadrian 和 Porta，不是卫兵；军心已经在移动，只是还没人说出来。
 
 ## 本章词汇
 
