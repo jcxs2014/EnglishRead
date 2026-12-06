@@ -4,94 +4,52 @@
  "text": "notes/books/novels/a-bargain-of-bones-by-esther-whitt/text/ch07_7_seraphina.txt",
  "facts": [
   {
-   "fact": "1. 血契后她听见的死者低语是二手的，隔着一层“墙”，那墙是 Marleaux",
-   "anchor": "the wall was Marleaux",
-   "start": 1185,
-   "end": 1206
+   "fact": "巴多醒来时发现胸口心脏上方有九道新疤，每道都比腕脉慢半拍跳动。",
+   "anchor": "Nine lines. I didn’t need to look",
+   "start": 321,
+   "end": 354
   },
   {
-   "fact": "2. 有人把她的靴子并排摆好、松开鞋带，像给客人预备的",
-   "anchor": "laces loosened",
-   "start": 3642,
-   "end": 3656
+   "fact": "管家骷髅奥西安告诉巴多他已睡了十九小时，并把此事记入家中记录。",
+   "anchor": "You slept nineteen hours. I logged it.",
+   "start": 14925,
+   "end": 14963
   },
   {
-   "fact": "3. 她下楼时听见 Marleaux 在厨房里大声走调地唱水手歌",
-   "anchor": "wasn’t singing",
-   "start": 7387,
-   "end": 7401
+   "fact": "巴多下楼梯时看见走廊边柜上放着油布包裹的剑，长度从他肩膀到指尖。",
+   "anchor": "a shape wrapped in oilcloth",
+   "start": 9100,
+   "end": 9127
   },
   {
-   "fact": "4. 厨房的陶器没有一件配套，是逐一挑选的日常器物",
-   "anchor": "not one piece matched another",
-   "start": 10134,
-   "end": 10163
+   "fact": "玛洛在厨房角落的幽魂前双膝跪在石板地上、掌心向上，请它自行决定离去。",
+   "anchor": "went down onto both knees",
+   "start": 18009,
+   "end": 18034
   },
   {
-   "fact": "5. 骸骨管家 Ossian 用公文语气控诉 Marleaux 刷坏了养好的铜锅",
-   "anchor": "not to be scoured at all",
-   "start": 12753,
-   "end": 12777
+   "fact": "玛洛对巴多说那名老妇人的幽魂在她家做了十年客人。",
+   "anchor": "a guest in my house. For ten years.",
+   "start": 22697,
+   "end": 22732
   },
   {
-   "fact": "6. 两人目光相遇时通过契约同时脸红，分不清谁先",
-   "anchor": "I felt her go red",
-   "start": 13231,
-   "end": 13248
+   "fact": "玛洛说十年来她几乎每天早上与幽魂共饮，幽魂不能喝，只喜欢看热气。",
+   "anchor": "We’ve had tea most mornings since.",
+   "start": 22976,
+   "end": 23010
   },
   {
-   "fact": "7. Ossian 告诫她提防 Marleaux 的厨艺，说迷迭香被当成了宗教",
-   "anchor": "consider it an ambush",
-   "start": 15641,
-   "end": 15662
+   "fact": "玛洛把三把铁钥匙塞进巴多受伤的右手，分别开大门、房子与结界（wards）的门。",
+   "anchor": "Gate. House. Wards.",
+   "start": 26690,
+   "end": 26709
   },
   {
-   "fact": "8. Marleaux 跪着对亡魂说“你可以走，这是你来选的”",
-   "anchor": "It’s yours to choose",
-   "start": 19485,
-   "end": 19505
-  },
-  {
-   "fact": "9. 通过契约传来的不是怜悯而是尊重，她第一次找不到自己的恐惧",
-   "anchor": "Not pity. Respect.",
-   "start": 20043,
-   "end": 20061
-  },
-  {
-   "fact": "10. Marleaux 说老妇亡魂十年来每天来喝茶，喝不了，只喜欢看热气",
-   "anchor": "She liked the steam",
-   "start": 23034,
-   "end": 23053
-  },
-  {
-   "fact": "11. Marleaux 说教会会在半小时内把亡魂烧掉并称之为仁慈",
-   "anchor": "called it mercy",
-   "start": 23820,
-   "end": 23835
-  },
-  {
-   "fact": "12. Seraphina 坚持她选血契是算账不是信仰，也不等于归属",
-   "anchor": "That’s counting",
-   "start": 24684,
-   "end": 24699
-  },
-  {
-   "fact": "13. 她指出 Marleaux 要的是一个看她把事做对的人",
-   "anchor": "Someone to watch you do it right",
-   "start": 25815,
-   "end": 25847
-  },
-  {
-   "fact": "14. Marleaux 把全屋钥匙按进她掌心，说不从牢房里审判她",
-   "anchor": "doors unlocked",
-   "start": 26990,
-   "end": 27004
-  },
-  {
-   "fact": "15. 章末她通过契约感到 Marleaux 绷紧、朝大门方向去——有人已在结界外",
-   "anchor": "toward the gate",
-   "start": 28254,
-   "end": 28269
+   "fact": "章末寒气骤降，巴多感到有东西已经抵达庄园结界。",
+   "anchor": "Something was already at the wards.",
+   "start": 28324,
+   "end": 28359
   }
  ]
 }

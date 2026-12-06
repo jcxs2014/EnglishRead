@@ -4,94 +4,52 @@
  "text": "notes/books/novels/a-bargain-of-bones-by-esther-whitt/text/ch17_17_seraphina.txt",
  "facts": [
   {
-   "fact": "1. 从水里上来的是 Soren，他用十三年里那句“别动，Sera，让我包伤口”让 Seraphina 僵住",
-   "anchor": "Let me bind the wound",
-   "start": 2928,
-   "end": 2949
+   "fact": "索伦浑身湿透出现在地窖楼梯上，腰间佩着修道会的黄铜剑柄，身后跟着两名审判官。",
+   "anchor": "Soren. Here. Dripping on the stair",
+   "start": 1001,
+   "end": 1035
   },
   {
-   "fact": "2. 她回想十三年来这句话意味着“有人要照顾我，我可以停下”，每次都照做",
-   "anchor": "And I had. Every time.",
-   "start": 3433,
-   "end": 3455
+   "fact": "塞拉认出对面的人就是与她在同一张桌子上吃了十三年早饭的索伦。",
+   "anchor": "looked across a trestle table at me",
+   "start": 756,
+   "end": 791
   },
   {
-   "fact": "3. 地下结界找到契约，拉扯结，看两个灵魂哪个先松脱",
-   "anchor": "see which would come loose",
-   "start": 6038,
-   "end": 6064
-  },
-  {
-   "fact": "4. Soren 一节一节掰开她的手指夺走 Reliquary",
-   "anchor": "knuckle by knuckle",
-   "start": 6670,
+   "fact": "索伦逐指扳开塞拉的手，从她怀里夺走圣物匣。",
+   "anchor": "forced them back, knuckle by knuckle",
+   "start": 6652,
    "end": 6688
   },
   {
-   "fact": "5. 审问官的铁靴踩住她手腕，她感到小骨头错位",
-   "anchor": "the small bones shift",
-   "start": 7259,
-   "end": 7280
+   "fact": "一名审判官用铁靴踩住塞拉的右手腕，迫使她松开刺向索伦大腿的匕首。",
+   "anchor": "A boot came down on my wrist.",
+   "start": 7032,
+   "end": 7061
   },
   {
-   "fact": "6. 结界撕碎 Maren 的亡魂，Marleaux 脑中的路线随她消失",
-   "anchor": "nothing where she’d been",
-   "start": 8336,
-   "end": 8360
+   "fact": "索伦奉命把圣物匣放在离塞拉六步远的祭坛桌远端，让她看得见却够不到。",
+   "anchor": "Six paces back the way he’d gone.",
+   "start": 11034,
+   "end": 11067
   },
   {
-   "fact": "7. Donn 用祝圣盐在阶梯口挡住追兵，被盐打散，靴子继续下来",
-   "anchor": "the boots on the stair above kept coming",
-   "start": 9465,
-   "end": 9505
+   "fact": "第三名审判官拿出一根前臂长、刻满《敕令》经文的铁杖，用来压制通灵者的天赋。",
+   "anchor": "An iron rod, as long as a forearm",
+   "start": 12606,
+   "end": 12639
   },
   {
-   "fact": "8. 她爬到 Marleaux 身边，反复说“我在这儿”",
-   "anchor": "I’m here, I’m here",
-   "start": 10226,
-   "end": 10244
+   "fact": "铁杖落在塞拉的疤上，牵引索把她与玛洛的心跳并成一个节律，两人同时尖叫。",
+   "anchor": "One scream. Two mouths.",
+   "start": 14082,
+   "end": 14105
   },
   {
-   "fact": "9. 她看出祭坛是人造的，专门用来抽干人",
-   "anchor": "a table made to drink people",
-   "start": 12069,
-   "end": 12097
-  },
-  {
-   "fact": "10. 铁棒落在她疤痕上，契约把痛双向拉满，两人同声尖叫",
-   "anchor": "I could not tell whose throat it was",
-   "start": 14042,
-   "end": 14078
-  },
-  {
-   "fact": "11. Rook 的指南针在满屋神迹中找不到目标，因为剑未出鞘",
-   "anchor": "it was a needle",
-   "start": 17316,
-   "end": 17331
-  },
-  {
-   "fact": "12. 她们的退路绳被割断，追兵的绳仍是新蜡、完好",
-   "anchor": "in two pieces of rope",
-   "start": 18386,
-   "end": 18407
-  },
-  {
-   "fact": "13. Soren 抱着箱子站在门口为她祈祷",
-   "anchor": "praying for my soul",
-   "start": 18941,
-   "end": 18960
-  },
-  {
-   "fact": "14. 官方叫它“圣所桌”，实际正在抽干她们",
-   "anchor": "it was eating us",
-   "start": 20762,
-   "end": 20778
-  },
-  {
-   "fact": "15. 她承认是自己自愿把 Marleaux 带进这个陷阱",
-   "anchor": "With my own two hands",
-   "start": 21794,
-   "end": 21815
+   "fact": "审判官把铁链压上塞拉的背与臀部并扣住脚踝，将两人锁在祭坛石上。",
+   "anchor": "Iron across the harness on my back.",
+   "start": 20164,
+   "end": 20199
   }
  ]
 }

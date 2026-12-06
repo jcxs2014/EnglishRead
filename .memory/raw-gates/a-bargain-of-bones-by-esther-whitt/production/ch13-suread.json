@@ -4,94 +4,52 @@
  "text": "notes/books/novels/a-bargain-of-bones-by-esther-whitt/text/ch13_13_seraphina.txt",
  "facts": [
   {
-   "fact": "1. 她们和逃难的亡者跑在同一道裂口里，亡者更快",
-   "anchor": "running in the middle of them",
-   "start": 960,
-   "end": 989
+   "fact": "突围钻进荆棘时，荆棘在两人跑出不到十步处扯住 Marleaux 的外套，Seraphina 没有停，硬把她拽了过去。",
+   "anchor": "The briars took Marleaux’s coat",
+   "start": 35,
+   "end": 66
   },
   {
-   "fact": "2. 沟底六个亡者像哭了很久、不再指望有人来的身体那样垂着",
-   "anchor": "stopped expecting anyone to come",
-   "start": 5796,
-   "end": 5828
+   "fact": "她们遇上的亡灵不是来追她的，而是与她们朝同一方向逃跑、想离开同一道撕裂的死者，两人等于跑在死人中间。",
+   "anchor": "They were fleeing the same tear",
+   "start": 851,
+   "end": 882
   },
   {
-   "fact": "3. 她不敢拔剑，因为 Marleaux 会通过契约感到抽取，且已跪着流鼻血",
-   "anchor": "blood running out of her nose",
-   "start": 8938,
-   "end": 8967
+   "fact": "Seraphina 空手张开双掌挡在跪地的 Marleaux 身前时，从胸口符印处涌出的是金色暖光，而非剑刃一贯的冷光。",
+   "anchor": "And it was gold.",
+   "start": 10862,
+   "end": 10878
   },
   {
-   "fact": "4. 她空着双手挡在 Marleaux 前面，以为自己会死",
-   "anchor": "with my hands empty",
-   "start": 10502,
-   "end": 10521
+   "fact": "这次放光之后，她的左手没有一道新伤或水泡，只有右手留着九年来从手背向上烧出的旧疤。",
+   "anchor": "Not one line. Not one blister.",
+   "start": 15396,
+   "end": 15426
   },
   {
-   "fact": "5. 从符文涌出的光是暖的，像面包炉，不像剑的冷光",
-   "anchor": "This was bread",
-   "start": 11327,
-   "end": 11341
+   "fact": "Seraphina 十五岁时被教会把剑放进她手里、让她跪下受礼，对方为这份「恩赐」向她道谢，她也回谢了。",
+   "anchor": "I was fifteen and they put it in my hand",
+   "start": 20703,
+   "end": 20743
   },
   {
-   "fact": "6. 亡者被烧散后 Marleaux 脑中三十年噪音突然全静，她感到的是恐惧而非宽慰",
-   "anchor": "gone deaf",
-   "start": 13500,
-   "end": 13509
+   "fact": "Marleaux 三十年来每个清醒时刻都听见亡灵的声音，这次经结绳传来的一切忽然彻底安静，她反而惊恐。",
+   "anchor": "every waking moment for thirty years",
+   "start": 13432,
+   "end": 13468
   },
   {
-   "fact": "7. 她在地上留下一个三步宽、边缘锋利的焦黑圆环",
-   "anchor": "traced it with a finger",
-   "start": 13920,
-   "end": 13943
+   "fact": "整场光爆中剑始终未出鞘、鞘布干燥，可山脊上仍响起 Rook 指针的嘀嗒声，说明追猎者已循迹赶到。",
+   "anchor": "The sword was dry at my hip",
+   "start": 25705,
+   "end": 25732
   },
   {
-   "fact": "8. 她检查双手：右臂旧伤无新增，左掌毫无伤痕",
-   "anchor": "Not one blister",
-   "start": 15410,
-   "end": 15425
-  },
-  {
-   "fact": "9. 她意识到自己体内原本就有一口“井”，剑只是冷冷地抽它",
-   "anchor": "The same well",
-   "start": 16542,
-   "end": 16555
-  },
-  {
-   "fact": "10. 她回想十五岁被授剑，教会说烧伤是神爱的印记，而她谢了他们",
-   "anchor": "I had thanked them",
-   "start": 17286,
-   "end": 17304
-  },
-  {
-   "fact": "11. 她重复“他们对我说谢谢，为了这份天赋”，笑出来的不是笑",
-   "anchor": "For the gift",
-   "start": 20801,
-   "end": 20813
-  },
-  {
-   "fact": "12. Marleaux 说焦圈是给追兵读的“签名”，用泥和叶子抹掉它",
-   "anchor": "This is a signature",
-   "start": 22476,
-   "end": 22495
-  },
-  {
-   "fact": "13. 明知抹不干净仍做，因为“够”已不再是选项",
-   "anchor": "enough had stopped being on offer",
-   "start": 22972,
-   "end": 23005
-  },
-  {
-   "fact": "14. Marleaux 说身体与剑都没变，变的只是她们知道的事",
-   "anchor": "What’s changed is what we know",
-   "start": 24034,
-   "end": 24064
-  },
-  {
-   "fact": "15. 山脊上的指针滴答，她意识到追兵尝的是她的火，不只是剑",
-   "anchor": "built to taste exactly that",
-   "start": 26189,
-   "end": 26216
+   "fact": "听到山脊的金属声与嘀嗒声后，Marleaux 握紧 Seraphina 的手，对她说「跑」。",
+   "anchor": "Marleaux’s hand crushed mine.",
+   "start": 26247,
+   "end": 26276
   }
  ]
 }

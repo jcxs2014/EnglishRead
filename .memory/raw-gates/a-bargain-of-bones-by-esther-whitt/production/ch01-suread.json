@@ -4,52 +4,52 @@
  "text": "notes/books/novels/a-bargain-of-bones-by-esther-whitt/text/ch01_1_seraphina.txt",
  "facts": [
   {
-   "fact": "1. 天亮前 Seraphina 独自在北场完成净化，等满一刻钟的静默后才出声说“Clear”，因为规则要求这句话必须说出声才算数",
-   "anchor": "The word had to be spoken out loud for the quarter hour to count",
-   "start": 2196,
-   "end": 2260
+   "fact": "黎明前最后一只亡者停止移动，她仍按规矩在空地守满一刻钟静默，才开口宣布清场。",
+   "anchor": "stopped moving a little before dawn",
+   "start": 50,
+   "end": 85
   },
   {
-   "fact": "2. 她决定按自己数到的四十三具上报，并依规矩把胸甲留在原地让收尸队随尸体一起收走",
-   "anchor": "I’d put forty-three in the report",
+   "fact": "她决定报告里写四十三具，收尸队若数出四十一或四十五就按收尸队的算。",
+   "anchor": "I'd put forty-three in the report",
    "start": 10015,
    "end": 10048
   },
   {
-   "fact": "3. 她进骑士团九年，右臂从指节到肘部全是旧伤，用“九年”衡量自己付出的代价",
-   "anchor": "Nine years. From the knuckles to the elbow, with some to spare",
-   "start": 5284,
-   "end": 5346
+   "fact": "Petra 十七岁、瘦，双手举成人规格的铁剑劈木桩，第四击时剑脱手飞进泥里。",
+   "anchor": "She was seventeen and thin.",
+   "start": 13273,
+   "end": 13300
   },
   {
-   "fact": "4. 她跪在场边巨石旁给自己缠绷带，边缠边背教团祷词，用规程压住疼痛",
-   "anchor": "I do not choose my duty",
-   "start": 6076,
-   "end": 6099
+   "fact": "Petra 从二遍钟起就在训练场练剑，还没吃东西，被要求吃完再练。",
+   "anchor": "Since second bell, Knight-Consecrate.",
+   "start": 16504,
+   "end": 16541
   },
   {
-   "fact": "5. Rector Tull 带两名执笔书记来看见习修女 Petra Anselm 操练，抓住她的手掌按她的水泡，称这是“蒙福的第一个印记”；Seraphina 认出这番话与自己十五岁那年听到的一字不差",
-   "anchor": "The hand that shakes is the hand that has begun to listen",
-   "start": 18967,
-   "end": 19024
+   "fact": "Rector Tull 捏着 Petra 手上的血泡，说这是“蒙福印记之始”，两名记室在蜡板上记下样式与深度。",
+   "anchor": "the first of the markings of the blessed",
+   "start": 19034,
+   "end": 19074
   },
   {
-   "fact": "6. 结界线被压弯、亡者成排压上来，Seraphina 拔剑时右手痉挛僵住，拔不出 Dawnblade",
-   "anchor": "And my hand didn’t open, and didn’t pull",
-   "start": 25774,
-   "end": 25814
+   "fact": "她回答 Tull 自己十五岁就被认定印记，当时母亲下葬刚满三周。",
+   "anchor": "Fifteen, Rector.",
+   "start": 21417,
+   "end": 21433
   },
   {
-   "fact": "7. 结界爆出白光把亡者掀回雾里后，她的心跳漏了一拍，出现一段“本该有下一次搏动却空掉”的空白",
-   "anchor": "An empty space where the next beat should have been",
-   "start": 29125,
+   "fact": "她右手握住 Dawnblade 剑柄却拔不出来，抽筋从手腕窜到肩，膝盖弯了下去。",
+   "anchor": "The sword stayed in its sheath.",
+   "start": 26452,
+   "end": 26483
+  },
+  {
+   "fact": "守望线把亡者震退后，她胸口漏掉一拍心跳，随即把这次异样归为今晨清场之伤的代价。",
+   "anchor": "where the next beat should have been",
+   "start": 29140,
    "end": 29176
-  },
-  {
-   "fact": "8. 她把这异常解释为今早净化所付的代价，并说教团每位骑士都以付出这代价为荣",
-   "anchor": "And every knight of the Order was honored to pay it",
-   "start": 29850,
-   "end": 29901
   }
  ]
 }

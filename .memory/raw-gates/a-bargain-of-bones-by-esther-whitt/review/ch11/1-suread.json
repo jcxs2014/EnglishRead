@@ -1,0 +1,55 @@
+{
+ "book": "a-bargain-of-bones-by-esther-whitt",
+ "chapter": "ch11",
+ "text": "notes/books/novels/a-bargain-of-bones-by-esther-whitt/text/ch11_11_marleaux.txt",
+ "facts": [
+  {
+   "fact": "叙述者在废弃砖窑的干草上醒来，脸贴着湿冷地面，双手一度抬不起来。",
+   "anchor": "Cold against my cheek",
+   "start": 33,
+   "end": 54
+  },
+  {
+   "fact": "塞拉菲娜告诉他：洛克带着四骑、共五匹马提灯从路上经过，没有停留。",
+   "anchor": "Lantern. Five horses. Rook and four.",
+   "start": 4936,
+   "end": 4972
+  },
+  {
+   "fact": "塞拉菲娜说她把他往东拖了二十码，藏在荆棘后才进窑。",
+   "anchor": "Kiln was... twenty yards. East.",
+   "start": 5499,
+   "end": 5530
+  },
+  {
+   "fact": "他用烈酒冲洗她左肋伤口，琥珀瓶里的酒用掉了三分之一。",
+   "anchor": "The flask was down by a third.",
+   "start": 16012,
+   "end": 16042
+  },
+  {
+   "fact": "他一共缝了十四针闭合她左肋的裂伤，本想缝二十针但光线不够。",
+   "anchor": "Fourteen. I’d rather have done twenty",
+   "start": 21644,
+   "end": 21681
+  },
+  {
+   "fact": "他讲出阿格娜：十九岁的授职骑士，在雪里走了四英里来找他，两天后死在他怀里。",
+   "anchor": "Agna. Knight-Consecrate. Nineteen.",
+   "start": 23419,
+   "end": 23453
+  },
+  {
+   "fact": "她抓住他衣领要接吻，他推开拒绝，理由是她仍在由他救治。",
+   "anchor": "Not while you’re mine to mend.",
+   "start": 28546,
+   "end": 28576
+  },
+  {
+   "fact": "结尾他从地面感到阿什克罗夫特路下埋的守护石阵被重击回响，警觉地下有什么正在苏醒。",
+   "anchor": "What the hell was waking under us?",
+   "start": 30433,
+   "end": 30467
+  }
+ ]
+}

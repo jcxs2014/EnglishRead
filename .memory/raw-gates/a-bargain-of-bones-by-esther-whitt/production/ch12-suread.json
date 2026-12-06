@@ -4,94 +4,52 @@
  "text": "notes/books/novels/a-bargain-of-bones-by-esther-whitt/text/ch12_12_seraphina.txt",
  "facts": [
   {
-   "fact": "1. 章首 Marleaux 整夜数地下 ward-line 的起伏，已数到二十三次",
-   "anchor": "I counted twenty-two after that",
+   "fact": "马洛向塞拉菲娜报数：从半夜过后的第四次震动起她又数到二十二下，随即更正为二十三下。",
+   "anchor": "I counted twenty-two after that.",
    "start": 1021,
-   "end": 1052
+   "end": 1053
   },
   {
-   "fact": "2. 她说地下石阵不是断裂而是被压弯，承受从未设计过的重量",
-   "anchor": "This is a bend",
-   "start": 1779,
-   "end": 1793
+   "fact": "内斯塔藏有从瓦登米尔偷出的亏空账簿，共二十年，记录边境每块石头借多少魂火才能维持点亮。",
+   "anchor": "Stolen out of Valdenmere",
+   "start": 2213,
+   "end": 2237
   },
   {
-   "fact": "3. Nesta 骂 Marleaux 追一个死去的女孩十年，是带账本的私怨，会为证明对而让东境烧掉",
-   "anchor": "a grudge with a ledger",
-   "start": 10769,
-   "end": 10791
+   "fact": "内斯塔开门时质问马洛，为何把一名殉道者级（Martyr-class）骑士带到她的门前。",
+   "anchor": "You brought a knight to my door",
+   "start": 6557,
+   "end": 6588
   },
   {
-   "fact": "4. 通过契约 Seraphina 感到 Marleaux 的旧伤：伸出去太久而收回的手",
-   "anchor": "nobody was ever going to take it",
-   "start": 11676,
-   "end": 11708
+   "fact": "塞拉菲娜说自己用这把剑已九年；按马洛先前的估算，她本只剩六个月。",
+   "anchor": "Nine years. All of them with this blade.",
+   "start": 13438,
+   "end": 13478
   },
   {
-   "fact": "5. Seraphina 掀袖让 Nesta 数圈，说自己不是可以带进明年栏目的数字",
-   "anchor": "next year’s column",
-   "start": 13390,
-   "end": 13408
+   "fact": "内斯塔说溺亡档案馆上方平时有四十英尺水，只有大潮低潮才露，且东墙在两百年前的旧图纸上已记为不牢。",
+   "anchor": "Forty feet of water over it",
+   "start": 19077,
+   "end": 19104
   },
   {
-   "fact": "6. Nesta 承认烧伤率表格是她在 Valdenmere 写的，她从未让一个受害者站在面前",
-   "anchor": "I wrote the columns",
-   "start": 14097,
-   "end": 14116
+   "fact": "内斯塔告知鲁克两天前带五匹马、一条猎犬穿过马罗渡口，其追踪针已不干净。",
+   "anchor": "Five horses, one hound.",
+   "start": 20005,
+   "end": 20028
   },
   {
-   "fact": "7. Nesta 说旧制度下教区自愿献火，没有人被烧；Seraphina 放下袖子沉默",
-   "anchor": "Nobody burned",
-   "start": 15560,
-   "end": 15573
+   "fact": "马洛在接吻前把塞拉菲娜推开并退后两步，塞拉菲娜从 tether 感到她压下的恐惧。",
+   "anchor": "She had stepped away. Two paces back",
+   "start": 30530,
+   "end": 30566
   },
   {
-   "fact": "8. 旧制度里陪亡者说话的人被称为 quieters，事后会被感谢，而不是被烙铁",
-   "anchor": "Quieters",
-   "start": 16468,
-   "end": 16476
-  },
-  {
-   "fact": "9. Vorn 嫌协作制太慢、两教区一吵架就崩，于是造了不需要任何人同意的剑",
-   "anchor": "He built the blade",
-   "start": 17024,
-   "end": 17042
-  },
-  {
-   "fact": "10. 档案里 Vorn 按“一个受纪律约束的灵魂”对“一个教区”的产量作比较",
-   "anchor": "One disciplined soul",
-   "start": 17695,
-   "end": 17715
-  },
-  {
-   "fact": "11. Marleaux 安排 Seraphina 守第二层平台和绳子，自己下潜取箱",
-   "anchor": "You hold the second landing",
-   "start": 25415,
-   "end": 25442
-  },
-  {
-   "fact": "12. Seraphina 拒绝被安排：你无权决定我能承受知道什么、能背什么",
-   "anchor": "You don’t get to decide what I can bear knowing",
-   "start": 27043,
-   "end": 27090
-  },
-  {
-   "fact": "13. 她要求若下潜就并肩下去，由她自己决定，不再死在别人的绳子末端",
-   "anchor": "I decide that",
-   "start": 28466,
-   "end": 28479
-  },
-  {
-   "fact": "14. 她拒绝接吻后，Seraphina 从契约尝到她的恐惧：像盆水与旧亚麻布，站在床边数呼吸",
-   "anchor": "counting breaths",
-   "start": 31111,
-   "end": 31127
-  },
-  {
-   "fact": "15. 章末 ward-line 断裂，成千亡者朝同一方向逃出，她们开始跑",
-   "anchor": "the direction they were moving was away",
-   "start": 33483,
-   "end": 33522
+   "fact": "章末 wardline 断裂，另一侧累积的亡者涌出；马洛鼻出血、听不见声音，塞拉菲娜拉她向远离道路与裂口的方向跑。",
+   "anchor": "The line had torn.",
+   "start": 33698,
+   "end": 33716
   }
  ]
 }

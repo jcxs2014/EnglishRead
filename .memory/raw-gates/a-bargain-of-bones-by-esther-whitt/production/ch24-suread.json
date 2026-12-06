@@ -4,91 +4,49 @@
  "text": "notes/books/novels/a-bargain-of-bones-by-esther-whitt/text/ch24_24_seraphina.txt",
  "facts": [
   {
-   "fact": "1. Ossian 用墓穴里的骨头拼回身体，说股骨不是自己的，是 Marleaux 隔着路问了拿的",
-   "anchor": "The femurs are not my own",
+   "fact": "Seraphina 与 Marleaux 冒雨从盐滩走了六天才回到 Veilhome 大门，守门人 Warden 无言目送她们进去。",
+   "anchor": "Six days from the flats to the gate.",
+   "start": 35,
+   "end": 71
+  },
+  {
+   "fact": "Ossian 在门厅迎她们，说按他的计算两人迟到了四天。",
+   "anchor": "By my count, four days.",
+   "start": 2751,
+   "end": 2774
+  },
+  {
+   "fact": "Ossian 告诉他新换的股骨不是自己的，取自礼拜堂墙下墓室的存骨，是 Marleaux 隔着路程求来的。",
+   "anchor": "The femurs are not my own.",
    "start": 3145,
-   "end": 3170
+   "end": 3171
   },
   {
-   "fact": "2. Donn 留下的民间祝福：愿土地知道你的重量，不问你是谁家的",
-   "anchor": "not ask whose you are",
-   "start": 7301,
-   "end": 7322
+   "fact": "Father Donn 在客厅把四十年前自编的祝福念给 Seraphina，念完即从炉边由下而上逐渐消散。",
+   "anchor": "May the ground know your weight",
+   "start": 7265,
+   "end": 7296
   },
   {
-   "fact": "3. 祝福：愿你被自己给的名字称呼，并愿它站得住",
-   "anchor": "the name you give",
-   "start": 7557,
-   "end": 7574
+   "fact": "Ossian 把账簿首页给 Seraphina 看：Marleaux 记下他在坟边第四次才说出「Ossian」，且始终没有替他取名。",
+   "anchor": "She did not name me.",
+   "start": 13586,
+   "end": 13606
   },
   {
-   "fact": "4. Donn 本可六天前就散，撑到看见 Seraphina 的脸才走",
-   "anchor": "see your face first",
-   "start": 9140,
-   "end": 9159
+   "fact": "Valdenmere 来信记述见习修女 Anselm 在祝圣礼上当着全体教士拒绝宣誓，随后与另外两名见习修女骑走教会第二好的马逃入西部山区。",
+   "anchor": "she did not consent.",
+   "start": 16216,
+   "end": 16236
   },
   {
-   "fact": "5. 她承认第一根支撑是她毁的，会有村子醒来发现结界死了",
-   "anchor": "I never forgot for a day that I’d done that",
-   "start": 10798,
-   "end": 10841
+   "fact": "Marleaux 告诉 Seraphina，Soren 还活着，被关在 Valdenmere 东礼拜堂下的惩戒牢房，日夜从头到尾反复背诵誓言。",
+   "anchor": "They’ve kept him at Valdenmere.",
+   "start": 18984,
+   "end": 19015
   },
   {
-   "fact": "6. Ossian 账簿第一页写着“她没有给我命名，这一点很重要”",
-   "anchor": "This is important",
-   "start": 13607,
-   "end": 13624
-  },
-  {
-   "fact": "7. Marleaux 说已习惯餐桌上有她，不打算因一英里的大意失去她",
-   "anchor": "lose you to a careless mile",
-   "start": 14883,
-   "end": 14910
-  },
-  {
-   "fact": "8. Petra 在祝圣礼上说不 consent，趁众人还在讨论合法性就从侧门走了",
-   "anchor": "walked out the side door",
-   "start": 16300,
-   "end": 16324
-  },
-  {
-   "fact": "9. 她评价自己那一个词“Choose”：不够，但也是全部，其余是 Petra 自己做的",
-   "anchor": "She’d done the rest herself",
-   "start": 17254,
-   "end": 17281
-  },
-  {
-   "fact": "10. 成功的样子是三个女孩骑着偷来的马进山，没有人会写赞美诗",
-   "anchor": "Nobody writes a hymn about it",
-   "start": 17563,
-   "end": 17592
-  },
-  {
-   "fact": "11. Soren 被关在 Valdenmere 东礼拜堂下，反复从头背诵誓言",
-   "anchor": "again from the start",
-   "start": 19462,
-   "end": 19482
-  },
-  {
-   "fact": "12. 她希望 Soren 恨她，因为恨至少能让他站住",
-   "anchor": "something he could stand on",
-   "start": 20657,
-   "end": 20684
-  },
-  {
-   "fact": "13. 她在院子里说：不想被留住，也不想留住人，只想每天被一个本可选别人的人选中",
-   "anchor": "chosen every morning",
-   "start": 23469,
-   "end": 23489
-  },
-  {
-   "fact": "14. 她磨了一把无符文、灵魂无重量的普通钢剑，除了切什么也不做",
-   "anchor": "It did nothing but cut",
-   "start": 26177,
-   "end": 26199
-  },
-  {
-   "fact": "15. 章末新一任 High Intercessor 收到译本，下令无声唤醒深备队",
+   "fact": "一名将在入冬前成为 High Intercessor 的男子读完译本，命抄写员唤醒 deep reserve，天亮前调动每个会所的人马且不许走漏消息。",
    "anchor": "Wake the deep reserve",
    "start": 29887,
    "end": 29908

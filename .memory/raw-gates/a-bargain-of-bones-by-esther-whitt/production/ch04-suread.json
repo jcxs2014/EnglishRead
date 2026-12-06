@@ -4,64 +4,52 @@
  "text": "notes/books/novels/a-bargain-of-bones-by-esther-whitt/text/ch04_4_seraphina.txt",
  "facts": [
   {
-   "fact": "1. 进入 Wastes 后空气没有任何气味，吸进胸口也不变暖",
-   "anchor": "came in without any smell on it",
-   "start": 214,
-   "end": 245
+   "fact": "主角越过里程碑石后进入荒原，脚下地面变平，空气既无雨味也无积水腐臭，吸入后不在胸腔里发热。",
+   "anchor": "the ground changed under me",
+   "start": 49,
+   "end": 76
   },
   {
-   "fact": "2. 她每心跳一次，灼热就朝肩头爬一指宽，数着数着数丢了",
-   "anchor": "the heat went up a finger's width",
-   "start": 961,
-   "end": 994
+   "fact": "羊皮纸写明向东三日的路程，而主角只剩三天的硬面包、一皮袋水和一条还能用的手臂。",
+   "anchor": "Three days east, the parchment said.",
+   "start": 1133,
+   "end": 1169
   },
   {
-   "fact": "3. 她跪在树根旁时心跳彻底停了一拍，视野从两侧合拢",
-   "anchor": "nothing where the next should have been",
-   "start": 5223,
-   "end": 5262
-  },
-  {
-   "fact": "4. 一具亡者（Warden）把她从门口抱进 Veilhome，Marleaux 说它只会做这一件事",
-   "anchor": "The Warden brought you in",
+   "fact": "布莱克伍德说主角在午夜稍后面朝下倒在她门前草地里，心率约为应有的一半，是守门亡灵 Warden 把她抱进来的。",
+   "anchor": "The Warden brought you in.",
    "start": 14692,
-   "end": 14717
+   "end": 14718
   },
   {
-   "fact": "5. Marleaux 左锁骨上有被烙的破碎太阳印记，说明她被开除教籍",
-   "anchor": "the broken sun with its rays split",
-   "start": 14071,
-   "end": 14105
+   "fact": "布莱克伍德说 Warden 是空壳，里面没有人的意志，它只会把倒地者抱进来、放下、再回岗。",
+   "anchor": "He is hollow. No one is in him.",
+   "start": 15003,
+   "end": 15034
   },
   {
-   "fact": "6. Marleaux 说灼伤不是圣热也不是虔信者印记，而是一场“收成”",
-   "anchor": "It's a harvest.",
-   "start": 19109,
-   "end": 19124
-  },
-  {
-   "fact": "7. 剑被造来在活人体内开通道，通过握剑的手把火抽出，一部分掷向亡者",
-   "anchor": "draw the fire out of it through the hand that holds the hilt",
-   "start": 19423,
-   "end": 19483
-  },
-  {
-   "fact": "8. 她说东方结界一直在失效，教团宁可烧掉骑士也不承认",
-   "anchor": "would rather burn its knights than admit it",
-   "start": 20064,
-   "end": 20107
-  },
-  {
-   "fact": "9. 她估计 Seraphina 只剩六个月，不再拔剑也许更久",
-   "anchor": "You have six months",
+   "fact": "布莱克伍德判定主角只剩六个月，若不再拔剑或可略久，再拔则更短，因为伤痕已越过肘部且心跳已开始停摆。",
+   "anchor": "You have six months.",
    "start": 23687,
-   "end": 23706
+   "end": 23707
   },
   {
-   "fact": "10. 唯一能停下来的办法是双人血契，而另一半只能是 Marleaux 自己",
-   "anchor": "It would be me",
+   "fact": "布莱克伍德在 Veilhome 住了十年，听过许多死于同一伤痕的黎明之刃骑士，他们死后只重复一句：我不知道自己给出的是什么。",
+   "anchor": "I have spent ten years in this place",
+   "start": 21802,
+   "end": 21838
+  },
+  {
+   "fact": "布莱克伍德说荒原上没有别人能当另一半，死灵绑定的对象就是她自己，代价是两人共享痛感与方位，一人死另一人只剩数小时。",
+   "anchor": "It would be me.",
    "start": 29118,
-   "end": 29132
+   "end": 29133
+  },
+  {
+   "fact": "章末主角手里握着不字却始终没说出来，以沉默接受了在自己与布莱克伍德两人心口刻下绑定。",
+   "anchor": "I kept waiting to hear myself say no.",
+   "start": 30211,
+   "end": 30248
   }
  ]
 }

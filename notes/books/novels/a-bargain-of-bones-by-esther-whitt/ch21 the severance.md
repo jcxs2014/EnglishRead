@@ -60,7 +60,7 @@ modified: "2026-12-06"
 
 **中文理解**：“她在里面，”他说。他的声音后面没有呼吸，也不需要。“我撑不了太久。”
 **关键词**：She's inside、no breath behind it、cannot hold this long
-**为什么这样写**：Ossian 的出场没有解释他是怎么从三天外的 Veilhome 赶来的，只有一句“她在里面”和一句“我撑不了太久”。他把“不可能”变成“已经做到”，而作者拒绝解释——这让他的忠诚显得不需要理由。
+**为什么这样写**：Ossian 的出场没有解释他是怎么从几天外的 Veilhome 赶来的，只有一句“她在里面”和一句“我撑不了太久”。他把“不可能”变成“已经做到”，而作者拒绝解释——这让他的忠诚显得不需要理由。
 **读者视角提示**：注意“didn't need any”：一个不需要呼吸的声音，说出最需要力气的话。
 
 > **原句 8:** "Her hands were in front of her, dragged down by the chain. Iron cuffs, each one cinched tight to her wrist with a thick leather strap, and a length of links between them that disappeared into the water and came up again somewhere it had been fixed to the floor."
@@ -74,7 +74,7 @@ modified: "2026-12-06"
 
 **中文理解**：“Seraphina，”她说。那个词从她中间断开。
 **关键词**：Seraphina、broken in the middle
-**为什么这样写**：名字被说成一件断成两截的东西：不是喊叫，不是哭泣，是发音本身裂开。作者用“in the middle”让读者听见那个断口，也让上一章“她没叫过我名字”的债在这里被还上。
+**为什么这样写**：名字被说成一件断成两截的东西：不是喊叫，不是哭泣，是发音本身裂开。作者用“in the middle”让读者听见那个断口。
 **读者视角提示**：注意 Seraphina 的反应是“我逼自己把它咽下去”：她不敢接住这份情绪，因为还有事要做。
 
 > **原句 10:** "It tore out of the rotten stone trailing mortar and the chain came free in my hands with Marleaux on the other end of it, and I turned and hauled her bodily off the step toward the arch."
@@ -116,7 +116,7 @@ modified: "2026-12-06"
 
 **中文理解**：她把 severance 念进我的皮肤，她把代价通过结往自己那边拖，而她已经选好了是哪一个灵魂。
 **关键词**：speaking the severance、dragging the cost、toward herself、already chosen
-**为什么这样写**：结尾三个动作全是主动语态：念、拖、选。她没有征求同意，因为如果问，Seraphina 会拒绝——这是全书唯一一次“为了对方而替对方决定”，也正是前面反复批判的行为。作者把伦理困境留在这里，不给答案。
+**为什么这样写**：结尾三个动作全是主动语态：念、拖、选。她没有征求同意，因为如果问，Seraphina 会拒绝——这是又一次“为了对方而替对方决定”，也正是前面反复批判的行为。作者把伦理困境留在这里，不给答案。
 **读者视角提示**：注意“already”：决定在开口之前就做完了。下一章的问题不是“她会不会死”，是“Seraphina 能不能阻止”。
 
 ## 本章词汇

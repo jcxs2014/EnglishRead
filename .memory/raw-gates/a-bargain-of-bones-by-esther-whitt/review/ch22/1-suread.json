@@ -1,0 +1,55 @@
+{
+ "book": "a-bargain-of-bones-by-esther-whitt",
+ "chapter": "ch22",
+ "text": "notes/books/novels/a-bargain-of-bones-by-esther-whitt/text/ch22_22_seraphina.txt",
+ "facts": [
+  {
+   "fact": "水已淹到叙述者胸骨，体内的牵引仍未减缓，他开口对 Marleaux 喊停。",
+   "anchor": "The water was at my breastbone",
+   "start": 727,
+   "end": 757
+  },
+  {
+   "fact": "叙述者用指甲抠进 Marleaux 锁骨上方那块滚烫的烙印；Marleaux 反射性地咬住他手掌跟部又松开。",
+   "anchor": "I dug my nails into it.",
+   "start": 570,
+   "end": 593
+  },
+  {
+   "fact": "Cain 说二十年前的那个春天，骑士 Ilse Carrow 被带到 Ashcroft 节点，时年二十六岁。",
+   "anchor": "Twenty years ago this spring",
+   "start": 9323,
+   "end": 9351
+  },
+  {
+   "fact": "Cain 说那道结界里有四十二个孩子：六岁的 Hanne Ostler、四岁的 Brack 双胞胎、十一岁的 Jory Pell。",
+   "anchor": "Forty-two children were inside",
+   "start": 9810,
+   "end": 9840
+  },
+  {
+   "fact": "Cain 说 Ashcroft 节点已衰竭六年，石中水库大约只剩一季。",
+   "anchor": "It has been failing for six years.",
+   "start": 11255,
+   "end": 11289
+  },
+  {
+   "fact": "Cain 要叙述者交出 Marleaux 衣下那只箱子，交换条件是走上台阶在干燥祭坛前跪下受死、Marleaux 潮退后可走过滩涂。",
+   "anchor": "The necromancer has it under her coat.",
+   "start": 13242,
+   "end": 13280
+  },
+  {
+   "fact": "Marleaux 闭口停止念诵，把抽取移进自己脑内完成，叙述者胸骨中央有东西被撕开。",
+   "anchor": "Something in me tore.",
+   "start": 17718,
+   "end": 17739
+  },
+  {
+   "fact": "章末叙述者握住 Dawnblade 却不拔剑，认定此剑与水下第一座祭坛同源，祭坛正在听。",
+   "anchor": "the first altar listened for it",
+   "start": 21564,
+   "end": 21595
+  }
+ ]
+}

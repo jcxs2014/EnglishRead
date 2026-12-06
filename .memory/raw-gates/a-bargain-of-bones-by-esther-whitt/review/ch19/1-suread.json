@@ -1,0 +1,55 @@
+{
+ "book": "a-bargain-of-bones-by-esther-whitt",
+ "chapter": "ch19",
+ "text": "notes/books/novels/a-bargain-of-bones-by-esther-whitt/text/ch19_19_seraphina.txt",
+ "facts": [
+  {
+   "fact": "审判官在楼梯平台用刀割断Seraphina的负重背带，配重摔在石地上，随后松手让她左侧身砸在地板。",
+   "anchor": "Someone cut the harness off me there",
+   "start": 780,
+   "end": 816
+  },
+  {
+   "fact": "审判官把Seraphina按进一张重得掀不动的木椅，铁箍锁臂、绳索勒胸、脚链拴在前腿，只留约三口气的松动。",
+   "anchor": "three breaths of slack in a rope",
+   "start": 3602,
+   "end": 3634
+  },
+  {
+   "fact": "Rook把Seraphina的剑横放在她与石栏之间的干石桌上，剑柄朝她，距离十英尺。",
+   "anchor": "laid the sword down lengthwise",
+   "start": 4642,
+   "end": 4672
+  },
+  {
+   "fact": "Cain说潮水一小时内涨到最高，他的两名手下用绳托住Marleaux双肩，让她嘴高出水面一指宽，并称无人伤害她。",
+   "anchor": "reaches its height within the hour",
+   "start": 10963,
+   "end": 10997
+  },
+  {
+   "fact": "Soren在十三年前、Seraphina十一岁时就在院子里叫她\"Sera\"。",
+   "anchor": "He’d called me that at eleven",
+   "start": 13200,
+   "end": 13229
+  },
+  {
+   "fact": "Cain提出把Seraphina胸中的瘴气切除并转入Marleaux体内，称这样只有已被教会逐出活人十年的Marleaux会死。",
+   "anchor": "read out of the living ten years ago",
+   "start": 16457,
+   "end": 16493
+  },
+  {
+   "fact": "Cain说四年前就按同一亏空锻造了姊妹剑，当晚已从防线放出信鸟，Petra Anselm天亮前将被唤醒接剑。",
+   "anchor": "keyed to the same deficit four years ago",
+   "start": 20706,
+   "end": 20746
+  },
+  {
+   "fact": "Cain宣布今晚到此为止，命人清场并把剑留在石桌上；Seraphina被独自关进黑屋，感到Marleaux的第二颗心仍在跳。",
+   "anchor": "That’s enough for tonight",
+   "start": 23711,
+   "end": 23736
+  }
+ ]
+}

@@ -4,93 +4,51 @@
  "text": "notes/books/novels/a-bargain-of-bones-by-esther-whitt/text/ch21_21_seraphina.txt",
  "facts": [
   {
-   "fact": "1. 她把这处“教团圣心”改称“咽喉”",
-   "anchor": "It was a gullet",
-   "start": 1024,
-   "end": 1039
+   "fact": "塞拉菲娜发现卡因引以为傲的装置不是祭坛也不是仪式，而是地板里一张会吮吸她热量的“嘴”，它先饮尽她掌中的火。",
+   "anchor": "A mouth in the floor, and it was hungry",
+   "start": 906,
+   "end": 945
   },
   {
-   "fact": "2. 她把火全部灌进地下那张嘴，撑到它噎住",
-   "anchor": "began to choke",
-   "start": 2794,
-   "end": 2808
+   "fact": "塞拉菲娜通过胸前的结感到六十英尺下方的玛洛在畏缩，并同时尝到冷水与腕上铁镣。",
+   "anchor": "sixty feet below and impossibly near",
+   "start": 1543,
+   "end": 1579
   },
   {
-   "fact": "3. 手铐烧开时皮留在铁上，手腕带着撕裂声离开",
-   "anchor": "my wrists left without it",
-   "start": 3703,
-   "end": 3728
+   "fact": "塞拉菲娜始终没有拔剑，因为罗克玻璃下的骨针一旦钢刃出鞘就会指向她，她到不了楼梯。",
+   "anchor": "I kept it sheathed",
+   "start": 7390,
+   "end": 7408
   },
   {
-   "fact": "4. 地板不用剑也能尝她，但 Rook 的针只要剑不出鞘就找不到——这是她唯一的运气",
-   "anchor": "since the nave",
-   "start": 7372,
-   "end": 7386
+   "fact": "门口只有一名约十九岁的骑士见习生，提灯笼持钉锤，独自抽到坏班。",
+   "anchor": "Knight-Aspirant. Nineteen, perhaps",
+   "start": 8060,
+   "end": 8094
   },
   {
-   "fact": "5. 她用钉锤与体重放倒两名审问官，剑滑进黑暗",
-   "anchor": "skidded into the dark",
-   "start": 11951,
-   "end": 11972
+   "fact": "奥西安站在开裂的拱门下，剑尖拄地、剑柄顶住裂缝，用身体撑住大教堂的拱。",
+   "anchor": "he was holding the Cathedral up",
+   "start": 16611,
+   "end": 16642
   },
   {
-   "fact": "6. Maren 残魂只剩一个手势，指向楼梯下面",
-   "anchor": "Maybe only down",
-   "start": 15481,
-   "end": 15496
+   "fact": "塞拉菲娜拉动锁链时挂锁没有断，地板上的铁环从朽石中被拉脱，玛洛随链子被拖离祭坛台阶。",
+   "anchor": "The padlock didn’t give. The ring did.",
+   "start": 20469,
+   "end": 20507
   },
   {
-   "fact": "7. Ossian 用剑撑住裂开的拱门，说 Marleaux 在里面、他撑不了太久",
-   "anchor": "I cannot hold this long",
-   "start": 17685,
-   "end": 17708
+   "fact": "玛洛念出的规则是：切断联结不可逆，除非一方死亡，须由一个灵魂承受致命断裂。",
+   "anchor": "Irreversible without death of one party",
+   "start": 24909,
+   "end": 24948
   },
   {
-   "fact": "8. Marleaux 被铁铐与皮带锁在祭坛台阶，链子固定在地板铁环上",
-   "anchor": "fixed to the floor",
-   "start": 18918,
-   "end": 18936
-  },
-  {
-   "fact": "9. 她叫 Seraphina 的名字时声音从中间断开",
-   "anchor": "broken in the middle",
-   "start": 19294,
-   "end": 19314
-  },
-  {
-   "fact": "10. 她拽出腐烂石头里的铁环，把 Marleaux 从台阶拖向拱门",
-   "anchor": "off the step toward the arch",
-   "start": 20667,
-   "end": 20695
-  },
-  {
-   "fact": "11. Ossian 的剑断，拱门与礼拜堂顶塌下",
-   "anchor": "nowhere to be but down",
-   "start": 20824,
-   "end": 20846
-  },
-  {
-   "fact": "12. 救出后两人心跳第一次同步，疼痛短暂消失",
-   "anchor": "none of it hurt",
-   "start": 23177,
-   "end": 23192
-  },
-  {
-   "fact": "13. Marleaux 说她在契约里全程感到 Seraphina 烧自己",
-   "anchor": "I felt you do it",
-   "start": 23483,
-   "end": 23499
-  },
-  {
-   "fact": "14. Marleaux 贴着皮肤念出 severance 的条件：一方吸收致命断裂",
-   "anchor": "absorb fatal rupture",
-   "start": 24981,
-   "end": 25001
-  },
-  {
-   "fact": "15. 她把代价往自己身上拖，已经选好由谁承担",
-   "anchor": "already chosen which soul",
-   "start": 25434,
+   "fact": "玛洛把断裂的代价经结拖向自己，已经选定由哪一个灵魂承担。",
+   "anchor": "she had already chosen which soul",
+   "start": 25426,
    "end": 25459
   }
  ]

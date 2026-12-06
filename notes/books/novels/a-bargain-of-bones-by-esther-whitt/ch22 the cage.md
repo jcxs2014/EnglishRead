@@ -32,7 +32,7 @@ modified: "2026-12-06"
 
 **中文理解**：即使从这里，隔着盐卤和腐臭，我也能闻到他。干亚麻。熏香。一个有火的房间。
 **关键词**：smell him、Dry linen、Incense、a room with a fire
-**为什么这样写**：Cain 的出场先给气味：干、暖、干净。这三个词与她们身上的海水、血、铁锈形成阶级对照——他不参与浸泡。A room with a fire 回应第一章 Seraphina 对“暖房间”的渴望：他有她一生被关在门外的那个房间。
+**为什么这样写**：Cain 的出场先给气味：干、暖、干净。这三个词与她们身上的海水、血、铁锈形成阶级对照——他不参与浸泡。A room with a fire 回应第十三章 Seraphina 对“面包炉/暖房间”的渴望：他有她一生被关在门外的那个房间。
 **读者视角提示**：注意“Even from down here”：距离与气味的不合理，强调他的权力不受环境影响。
 
 > **原句 4:** "He had seven villages at his back with their walls already breached and no fuel for the stones and a single knight who had sworn to him, and he made a decision in that room that every High Intercessor since has carried. I have carried it thirty years. I am not ashamed of its weight.”"

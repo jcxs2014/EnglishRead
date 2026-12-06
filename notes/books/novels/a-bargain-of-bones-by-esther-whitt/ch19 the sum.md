@@ -67,7 +67,7 @@ modified: "2026-12-06"
 
 **中文理解**：碰我一下，我就把你的手咬下来。
 **关键词**：Touch me、bite your hand off
-**为什么这样写**：这是她对 Soren 说的话，也是全章唯一一次她主动使用暴力语言。句子短、粗、具体——不是“我恨你”，而是“别碰我”。在一个人不断被触碰、被绑、被摆布的章节里，拒绝触碰就是最后的自主权。
+**为什么这样写**：这是她对 Soren 说的话，也是全章最直接的一次暴力语言。句子短、粗、具体——不是“我恨你”，而是“别碰我”。在一个人不断被触碰、被绑、被摆布的章节里，拒绝触碰就是最后的自主权。
 **读者视角提示**：注意这句之后 Soren 的手停在半空：他真的怕她。
 
 > **原句 9:** "My chin went into the sodden collar at my throat and my chest heaved against the rope and I was coughing, hacking, and between coughs my throat worked in gulps around nothing, around air, trying to be rid of water that was filling a mouth sixty feet below me."

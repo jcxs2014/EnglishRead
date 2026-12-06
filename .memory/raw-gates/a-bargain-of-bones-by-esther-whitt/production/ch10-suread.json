@@ -4,94 +4,52 @@
  "text": "notes/books/novels/a-bargain-of-bones-by-esther-whitt/text/ch10_10_seraphina.txt",
  "facts": [
   {
-   "fact": "1. 上 Ashcroft 路后她的左手始终停在剑柄上方一寸，不合上",
-   "anchor": "an inch above the hilt",
-   "start": 993,
-   "end": 1015
+   "fact": "马车道在岭外一英里处消失，接入更宽更深的 Ashcroft Road；巴多九年只走过两次，两次都是四十人同行并全程点灯。",
+   "anchor": "gave out a mile past the ridge",
+   "start": 45,
+   "end": 75
   },
   {
-   "fact": "2. 她问过夜路计划，Marleaux 答“计划就是走进黑暗”，还讽刺说低地喜欢人声",
-   "anchor": "That’s the whole of the plan",
-   "start": 1839,
-   "end": 1867
+   "fact": "巴多问距岔口还有多远，玛洛答四英里，并说天黑前赶不到，只能摸黑走。",
+   "anchor": "How far to the fork?",
+   "start": 1688,
+   "end": 1708
   },
   {
-   "fact": "3. 她承认院子里那一寸的光已被追兵的骨针捕捉，她在山脊上就知道，还是走了",
-   "anchor": "I’d known it and walked anyway",
-   "start": 8008,
-   "end": 8038
+   "fact": "加里克报信：宗教裁判官 Maer Rook 正午越过界石，带四名随从、一名书记员和一条猎犬，且未在 Ashcroft 停马饮水。",
+   "anchor": "Crossed the border-stones at noon.",
+   "start": 6657,
+   "end": 6691
   },
   {
-   "fact": "4. 逃出的 Garrick 被沼泽尸群压死在车辙里，她记住那个声音",
-   "anchor": "I will hear until I die",
-   "start": 11147,
-   "end": 11170
+   "fact": "加里克说鲁克在界石处落后他半日，若她催队步行现在只差约一小时，而她从不让人步行。",
+   "anchor": "At the stones she was half a day.",
+   "start": 6957,
+   "end": 6990
   },
   {
-   "fact": "5. 她拔剑三寸，Marleaux 把剑按回鞘：三寸已足够让 Rook 的针颤一下",
-   "anchor": "Three inches is a twitch on her needle",
+   "fact": "玛洛把巴多拔出的三寸剑按回鞘，说三寸就是鲁克骨针上的一颤，一颤就足以让两人暴露。",
+   "anchor": "Three inches is a twitch on her needle.",
    "start": 12102,
-   "end": 12140
+   "end": 12141
   },
   {
-   "fact": "6. Marleaux 逼她选：他死我们活，或他死我们一起死",
-   "anchor": "he dies and we live",
-   "start": 12216,
-   "end": 12235
+   "fact": "加里克被水尸扑倒压死，血只喷了一次；巴多站到他尸体两侧，用桦树枝独自挡下亡灵。",
+   "anchor": "Garrick. He’d told me his name twice.",
+   "start": 14712,
+   "end": 14749
   },
   {
-   "fact": "7. 尸潮绕过她去追 Garrick，她第一次不是亡者的目标",
-   "anchor": "like a fence-post",
-   "start": 14153,
-   "end": 14170
+   "fact": "玛洛瞳孔全张成两个纯黑洞，以巴多从未听过的语言念咒，霜从她呼气处爬上路面。",
+   "anchor": "two round holes of absolute black",
+   "start": 16703,
+   "end": 16736
   },
   {
-   "fact": "8. 看见 Marleaux 眼睛全黑时，她所有训练同时告诉她那是什么",
-   "anchor": "every lesson I’d ever been taught stood up",
-   "start": 16909,
-   "end": 16951
-  },
-  {
-   "fact": "9. 她原以为死灵术是拳头攥住死者，实际是像人站在门口却不推门的压力",
-   "anchor": "There was no fist",
-   "start": 18053,
-   "end": 18070
-  },
-  {
-   "fact": "10. 一部分亡魂从尖叫变成说话，她感到它们“答应”了 Marleaux",
-   "anchor": "felt them agree",
-   "start": 18548,
-   "end": 18563
-  },
-  {
-   "fact": "11. Marleaux 放出一圈冷，所有尸体在同一瞬间被撤去支撑、堆下不动",
-   "anchor": "the heaps did not move",
-   "start": 20029,
-   "end": 20051
-  },
-  {
-   "fact": "12. 她受过的所有教导都说把昏死的 Marleaux 留在泥里",
-   "anchor": "leave her there",
-   "start": 21822,
-   "end": 21837
-  },
-  {
-   "fact": "13. 她拿走 Garrick 用命带出的油布包，因为那是路上唯一还能带走的东西",
-   "anchor": "died bringing it",
-   "start": 23067,
-   "end": 23083
-  },
-  {
-   "fact": "14. 她用一条手臂把 Marleaux 和油布包拖过车辙，留下自己的血，爬进沟里",
-   "anchor": "the ditch took us",
-   "start": 24821,
-   "end": 24838
-  },
-  {
-   "fact": "15. 章末雾中亮起一个黄点——追兵的马灯逼近",
-   "anchor": "a single point of yellow",
-   "start": 26000,
-   "end": 26024
+   "fact": "巴多肋侧被最后一击划开，仍爬过约八英尺抓住玛洛衣领，把昏迷的她和油布包一起拖进路边沟里。",
+   "anchor": "Then I heard the hooves.",
+   "start": 23544,
+   "end": 23568
   }
  ]
 }

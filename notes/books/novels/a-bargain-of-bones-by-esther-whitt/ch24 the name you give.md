@@ -35,7 +35,7 @@ modified: "2026-12-06"
 **为什么这样写**：祝福把“家”定义为“回应你的钥匙”，把“名字”定义为“你自己给的”。这两句与全书所有“别人给你命名”的场景相反；而“may it hold”是一个愿望，不是保证——名字需要被维持。
 **读者视角提示**：注意“the name you give”：不是“真名”，是自选名。这与 Ossian 的账簿、Petra 的“不同意”构成同一主题。
 
-> **原句 4:** "Six days he could have let go. Any hour after that. He wanted to see your face first.”"
+> **原句 4:** "He was thin the morning the spires went. I felt him go thin through the runes while we were still on the roof.” Her thumb moved over the inside of my wrist. “Six days he could have let go. Any hour after that. He wanted to see your face first.”"
 
 **中文理解**：尖塔沉下去的那天早上，他就已经很薄了。我们还在屋顶上的时候，我通过符文感到他变薄。他本可以六天前就放手。之后的任何一个小时都可以。他想先看到你的脸。
 **关键词**：could have let go、any hour、wanted to see your face first
@@ -105,7 +105,7 @@ modified: "2026-12-06"
 **为什么这样写**：全书的爱情定义：不是契约、不是命运、不是不可解除的绑定，而是每天重新选择。这句同时否定了教团的“永久绑定”和她自己曾经依赖的契约——她要的是可撤销但每天续签的关系。
 **读者视角提示**：注意“could choose otherwise”：选择的价值来自可拒绝性，这正是她一路争的东西。
 
-> **原句 14:** "No runes along the fuller. No weight on the soul when I lifted it. It did nothing but cut."
+> **原句 14:** "Plain steel. Ossian had found it in a chest in the east wing, a sword somebody had left behind two centuries ago when they left everything else, and I’d ground the rust off it over a week of afternoons and put an edge back on it that would hold. No runes along the fuller. No weight on the soul when I lifted it. It did nothing but cut."
 
 **中文理解**：普通的钢。Ossian 在东翼的箱子里找到的，一把两百年前有人丢下的剑；我用一个下午又一个下午把锈磨掉，重新开出一道能撑住的刃。没有符文沿着血槽。举起来时灵魂上没有重量。它除了切什么也不做。
 **关键词**：No runes、No weight on the soul、nothing but cut

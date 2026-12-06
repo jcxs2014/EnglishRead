@@ -4,94 +4,52 @@
  "text": "notes/books/novels/a-bargain-of-bones-by-esther-whitt/text/ch14_14_marleaux.txt",
  "facts": [
   {
-   "fact": "1. 进 Ashcroft 时 Marleaux 闻出 ward-stone 烧得太热太久的气味",
-   "anchor": "running too hot for too long",
-   "start": 342,
-   "end": 370
+   "fact": "叙述者与Seraphina从上方的山脊连续跑了一天一夜，于天亮时抵达Ashcroft城墙外，先在雨里闻到硫磺、油脂、湿羊毛和一块过热太久的守晶石气味。",
+   "anchor": "The smell reached us before",
+   "start": 33,
+   "end": 60
   },
   {
-   "fact": "2. Tess 说孩子咳出发银光的“光病”，每三个月来的牧师称之为恩典、让他们感恩",
-   "anchor": "calls it a grace",
-   "start": 12212,
-   "end": 12228
+   "fact": "城门守门人问「两人、从哪来、做什么」，叙述者答去Vale's旅店，按每人三铜币付了六枚铜币，守门人在账本上写下远超两个词的一行。",
+   "anchor": "I put six on the sill",
+   "start": 3838,
+   "end": 3859
   },
   {
-   "fact": "3. Marleaux 推断地下 ward-stone 被逼超载后从未冷却，二十年把骑士的火渗进井水",
-   "anchor": "never cooled",
-   "start": 13165,
-   "end": 13177
+   "fact": "Tess厨房的帮工Nell十三岁，去年冬天去Carrow街晾衣后头晕，三周后Tess合上了她的眼睛；病症是咳出带银色光泽的东西，被称为光病。",
+   "anchor": "Nell. Thirteen.",
+   "start": 12341,
+   "end": 12356
   },
   {
-   "fact": "4. Donn 把 Consumed Grace 翻成还在渗的恩典，质问 Carrow 到底买到了什么",
-   "anchor": "What exactly did she buy",
-   "start": 18284,
-   "end": 18308
+   "fact": "叙述者告诉Tess，追兵是审问官Rook，带四到五人的小队，并持有一件器械。",
+   "anchor": "A cell of four, maybe five",
+   "start": 10577,
+   "end": 10603
   },
   {
-   "fact": "5. Seraphina 辩护：Carrow 来时镇子已死三分之一、没有墙，她只是一个人",
-   "anchor": "She was one knight",
-   "start": 18491,
-   "end": 18509
+   "fact": "Donn说Carrow的牺牲被教会记为Consumed Grace，她手臂上那圈白色与孩子们喝的水中是同一种物质，并逼问Seraphina Carrow究竟买到了什么。",
+   "anchor": "Consumed Grace",
+   "start": 17977,
+   "end": 17991
   },
   {
-   "fact": "6. Donn 逼问 Carrow 是英雄还是被骗的女孩，说不可能两者都是",
-   "anchor": "it can’t be both",
-   "start": 19221,
-   "end": 19237
-  },
-  {
-   "fact": "7. Marleaux 挡在两人中间，说 Donn 想让她打架，那是他爱人的方式，今晚不是时候",
-   "anchor": "That’s how he loves people",
-   "start": 20363,
-   "end": 20389
-  },
-  {
-   "fact": "8. Ossian 信里说他宁愿重新认识她，也不愿要回他留住的版本",
-   "anchor": "A kept thing is not a living one",
-   "start": 23600,
-   "end": 23632
-  },
-  {
-   "fact": "9. Ossian 信末：门不是有条件的，从来不是",
+   "fact": "Veilhome的Ossian派麻雀信使送来一页信，说家门无条件敞开，让叙述者以归来时的任何身份回家并可带上必须带的人，还把她的离开记入账簿第一手观察、归期一栏留空。",
    "anchor": "The door is not conditional",
    "start": 23954,
    "end": 23981
   },
   {
-   "fact": "10. Marleaux 把信读给 Seraphina 听，声音失控，只念中间那段",
-   "anchor": "My voice did not do what I wanted",
-   "start": 24760,
-   "end": 24793
+   "fact": "Maren图上标注沉没教堂中殿的水道满退潮时流速四节，唯一静止的平潮只有四十分钟，两人打算三十分钟内撤出。",
+   "anchor": "Four knots at full ebb",
+   "start": 27645,
+   "end": 27667
   },
   {
-   "fact": "11. 潮汐图显示满退潮四节，中殿只有平潮四十分钟可行动",
-   "anchor": "she’s marked it at forty minutes",
-   "start": 27773,
-   "end": 27805
-  },
-  {
-   "fact": "12. Marleaux 明说不再通过剑取火，宁可让 Seraphina 用未训练的原生火力",
-   "anchor": "Never through that again",
-   "start": 28617,
-   "end": 28641
-  },
-  {
-   "fact": "13. 她的手从地图航道移到 Seraphina 的手背、指节，停住",
-   "anchor": "over my knuckles",
-   "start": 30940,
-   "end": 30956
-  },
-  {
-   "fact": "14. 她额头停在离对方太阳穴一次呼吸处，没有吻下去",
-   "anchor": "did not close the last distance",
-   "start": 31888,
-   "end": 31919
-  },
-  {
-   "fact": "15. 街面传来金属撞击，Seraphina 认出那是骑士落地的声音，追兵到了",
-   "anchor": "Dropping from a saddle in armor",
-   "start": 33424,
-   "end": 33455
+   "fact": "楼下街上传来金属撞击和重物落地声，Seraphina认出那是披甲者从马鞍上跳下的声音，追兵已到，而唯一的门已被叙述者锁上。",
+   "anchor": "The hunt was in the street below us",
+   "start": 33472,
+   "end": 33507
   }
  ]
 }

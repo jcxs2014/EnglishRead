@@ -19,7 +19,7 @@ modified: "2026-12-06"
 **中文理解**：选别的。喊声已经从我身上走光了。没有空气留给它了。选。我不会放开你。我不会走上那些台阶去跪下。这件事没有任何一个版本是让你来付账。不是为我。我不背这个。
 **关键词**：not letting go、not going up to kneel、you get to be the one who pays、won't carry that
 **为什么这样写**：她在体力耗尽时把话说成短句：选、放开、不跪、不背。这不是劝说，是把选项重新摆到对方面前——她把“替我死”从“礼物”重新定义为“我背不起的债”。
-**读者视角提示**：注意“Choose”出现两次：她把 Marleaux 曾经给她的“选择权”原样还回去。
+**读者视角提示**：注意句首的“Choose”：她把 Marleaux 曾经给她的“选择权”原样还回去。
 
 > **原句 2:** "It carried the feel of a hand that had been reaching for a latch in the dark and had closed on nothing, and was now, slowly, drawing back."
 
@@ -39,7 +39,7 @@ modified: "2026-12-06"
 
 **中文理解**：接收的形状。裂缝不是损伤。它是一条通道。对那些刻螺旋的手来说，这从来不是祭坛。它是收成的第一张嘴，是我剑里那个图案被造出来的地方，也是唯一一个能把这样的剑毁掉、并且让它算数的地方。
 **关键词**：The receiving shape、a channel、never been an altar、the first mouth、only place
-**为什么这样写**：四个否定句把“圣坛”逐层拆掉：不是损伤、不是祭坛、不是终点，而是源头。她终于找到正确的作用点——不是杀人，是拆掉模具。这也是全书对“去中心化抵抗”的最终答案。
+**为什么这样写**：两处否定把“圣坛”逐层拆掉：不是损伤、不是祭坛、不是终点，而是源头。她终于找到正确的作用点——不是杀人，是拆掉模具。这也是全书对“去中心化抵抗”的最终答案。
 **读者视角提示**：注意“have it count for anything”：她要的不是破坏，是让破坏有效。
 
 > **原句 5:** "Fair enough. I’d come all this way, it turned out, to stab a table."
@@ -88,7 +88,7 @@ modified: "2026-12-06"
 
 **中文理解**：“跟我待着，”我贴着她耳朵说。“我抓住你了。你现在可以放开它们了。放开它们，Marleaux，我抓住你了。”
 **关键词**：Stay with me、I've got you、let them go、I've got you
-**为什么这样写**：两次“I've got you”夹着“let them go”：她提供的不是命令，是替代性的支撑——你可以放手，因为有人抓着你。这句与第一章的“我在这儿”闭合：从报告位置到提供承重。
+**为什么这样写**：两次“I've got you”夹着“let them go”：她提供的不是命令，是替代性的支撑——你可以放手，因为有人抓着你。这句与第十七章的“我在这儿”闭合：从报告位置到提供承重。
 **读者视角提示**：注意“against her ear”：在洪流与亡者咆哮中，她选择最私密的距离说话。
 
 > **原句 12:** "We broke the surface of the bay together, and I dragged air into me with a sound I’d never made before, and beside me Marleaux came up choking and coughing seawater onto my shoulder."
@@ -116,7 +116,7 @@ modified: "2026-12-06"
 
 **中文理解**：包裹被放回箱子里。箱子被放进她的大衣里，贴着肋骨，隔着羊毛与皮革；她把大衣一直扣到喉咙，站了一会儿，手掌平按着它的形状。它贴着她，像她咽下去的什么东西。
 **关键词**：inside her coat、against her ribs、buttoned、something she'd swallowed
-**为什么这样写**：Rook 拿到 Cain 的账本，却没有上交——她把它藏进自己的衣服里，贴着身体。“像咽下去的东西”说明她知道这份证据的重量，也知道自己接下来要带着它活。这是全书最后一次视角切换，也是“选择”主题在敌人身上的回声。
+**为什么这样写**：Rook 拿到 Cain 的账本，却没有上交——她把它藏进自己的衣服里，贴着身体。“像咽下去的东西”说明她知道这份证据的重量，也知道自己接下来要带着它活。这是全书又一次视角切换，也是“选择”主题在敌人身上的回声。
 **读者视角提示**：注意她先看指南针：针死了，说明 Seraphina 的剑已毁；然后她读名单，第四行停住呼吸——她的忠诚开始裂开。
 
 ## 本章词汇

@@ -16,9 +16,9 @@ modified: "2026-12-06"
 
 > **原句 1:** "Soot, decades of it, baked into whatever surface was curving over me. And under both of those, close and sharp and coppery, fresh blood that wasn’t mine."
 
-**中文理解**：接下来是气味。湿土。几十年的烟灰，烤进我头顶那道弧面的材质里。在这两样下面，近、尖、带铜味：不属于我的新鲜血。
+**中文理解**：几十年的烟灰，烤进我头顶那道弧面的材质里。在这之下，近、尖、带铜味：不属于我的新鲜血。
 **关键词**：Soot、coppery、fresh blood that wasn't mine
-**为什么这样写**：Marleaux 的醒来顺序是嗅觉先于视觉：土、烟灰、血。三个气味句全是名词短语，没有动词，像她在逐项登记；最后一项“不属于我的血”才是让她睁眼的原因。叙述者用清单式的冷静建立她的职业人格。
+**为什么这样写**：Marleaux 的醒来顺序是嗅觉先于视觉：烟灰、血。两个气味句全是名词短语，没有动词，像她在逐项登记；最后一项“不属于我的血”才是让她睁眼的原因。叙述者用清单式的冷静建立她的职业人格。
 **读者视角提示**：注意“wasn't mine”——她先确认血不是自己的，才去找血的主人。这个顺序说明她的第一反应是判断，不是恐慌。
 
 > **原句 2:** "Cold came through the knot under my collarbone in spikes. Jagged, each one landing a half-beat after I heard her take a breath, each one with edges, and I knew that cold."
@@ -98,7 +98,7 @@ modified: "2026-12-06"
 **为什么这样写**：三个时间点构成控诉：名册在前、尸体变冷在后、她本人还没回到山上。制度的书写速度超过死亡本身——这与第三章 Seraphina 的“通缉令在我离开公路前就写好”是同一主题的重复，但这次受害者是 Marleaux 爱的人。
 **读者视角提示**：注意“Radiant fever”是官方病名，与“blessed to death”并置：一个词来自死者，一个词来自档案。
 
-> **原句 13:** "I’d expected the tether to be loud this close. It wasn’t. It had gone silent, completely, for the first time since I’d drawn the runes onto both our chests, and where the pain and the cold had been running all evening there was warmth now. Thick, almost golden, moving between us slow and heavy and wanting."
+> **原句 13:** "The kiln had narrowed. There was the brick behind her and the straw under us and the small space between her body and mine, and nothing else existed past the edge of it. I’d expected the tether to be loud this close. It wasn’t. It had gone silent, completely, for the first time since I’d drawn the runes onto both our chests, and where the pain and the cold had been running all evening there was warmth now. Thick, almost golden, moving between us slow and heavy and wanting."
 
 **中文理解**：砖窑变窄了。她背后的砖、我们身下的干草、她身体与我之间的那一小段空间，除此之外没有别的存在。我以为这么近，契约会很吵。它没有。它彻底安静了，自我把符文画上我们两人的胸口以来第一次；而整个晚上在那里流动的痛与冷，现在变成了暖。
 **关键词**：gone silent、for the first time、there was warmth now

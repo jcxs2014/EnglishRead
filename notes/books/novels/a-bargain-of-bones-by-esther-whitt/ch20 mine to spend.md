@@ -46,7 +46,7 @@ modified: "2026-12-06"
 
 **中文理解**：有人会在我用完之后发现这些。一个没有名字的记录，只是一张从什么东西上掉下来的纸。笔尖抬起来。他们应该知道那是谁的一生。即使他们判定这一生不算数。
 **关键词**：Someone will find these、a record without a name、whose life it was、didn't count
-**为什么这样写**：Ossian 的记账哲学是全书对“被命名”的第二次讨论：名字不是身份标签，是承认这条命曾经存在。最后一句“即使他们判定不算数”把制度判词与记录行为分开——写下来本身就是抵抗。
+**为什么这样写**：Ossian 的记账哲学是全书对“被命名”的又一次讨论：名字不是身份标签，是承认这条命曾经存在。最后一句“即使他们判定不算数”把制度判词与记录行为分开——写下来本身就是抵抗。
 **读者视角提示**：注意这段话出现在她被剥夺名字（只剩军阶）之后，是作者故意安排的对照。
 
 > **原句 6:** "Ranks.” The pen scratched. “A rank is what the body’s for. It’s not who’s in it.”"
@@ -75,7 +75,7 @@ modified: "2026-12-06"
 **中文理解**：Petra 不会因此得救。Petra 会因此成为下一个。在我之后是她。在她之后，是下一个在院子里把“Sister”念破音的谁。
 **关键词**：wouldn't be saved、would be next、After me, her、whoever cracked
 **为什么这样写**：四个短句把“链条”写成接力：她、Petra、下一个。最后一句用“念破音”的细节把抽象的传承变成可听见的声音。这句话让她从“救一个人”升级为“断一条链”。
-**读者视角提示**：注意“cracked on Sister”：这个细节来自第十五章，作者没有重复解释，假定读者记得。
+**读者视角提示**：注意“cracked on Sister”：这个细节来自第十九章，作者没有重复解释，假定读者记得。
 
 > **原句 10:** "Nine years, the Church had put warmth into my palm and called it grace and written the cost in a ledger I’d never seen. One night, a woman the Church had read out of the living had made me read the cost before she’d let me bleed."
 

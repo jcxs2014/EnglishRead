@@ -4,94 +4,52 @@
  "text": "notes/books/novels/a-bargain-of-bones-by-esther-whitt/text/ch15_15_seraphina.txt",
  "facts": [
   {
-   "fact": "1. Seraphina 认出来的是抓人的 Retrieval men：先动手，再祈祷",
-   "anchor": "They lay hands first and pray after",
-   "start": 2055,
-   "end": 2090
+   "fact": "六名披甲侦察兵骑马赶到 Tess 的客栈；主角从他们沿墙展开的方式判断这是先动手再祈祷的回收队，不是驱魔师。",
+   "anchor": "That was a lot of iron for one inn.",
+   "start": 1597,
+   "end": 1632
   },
   {
-   "fact": "2. Marleaux 开门是“问”不是“拖”，像手掌与拳头的差别",
-   "anchor": "a fist in your collar",
-   "start": 5261,
-   "end": 5282
+   "fact": "Marleaux 双手并拢向下一压，把走廊整段三百年的灰泥天花板砸在正试图爬起的士兵身上。",
+   "anchor": "The ceiling in the corridor came down.",
+   "start": 6812,
+   "end": 6850
   },
   {
-   "fact": "3. Marleaux 把楼梯与走廊天花板掀塌，灰尘填到胸口，外面有人尖叫、无人回应命令",
-   "anchor": "nobody was answering him",
-   "start": 7244,
-   "end": 7268
+   "fact": "Tess 掀开护墙板暗门，露出贴烟囱砖壁向下、仅容一人的竖井，梯子固定在砖上，三人由此下到地窖。",
+   "anchor": "running down behind the chimney breast",
+   "start": 9137,
+   "end": 9175
   },
   {
-   "fact": "4. Donn 说全镇地下的死者都听见了，他来是因为宁愿应的是自己",
-   "anchor": "rather it was me that answered",
-   "start": 12789,
-   "end": 12819
+   "fact": "Donn 说他在被捕前的春天为女孩 Wenna 行坚信礼，她当时九岁；后来正是她牵着他的手把他带上山交给审判官。",
+   "anchor": "Nine years old. She had a lisp",
+   "start": 13520,
+   "end": 13550
   },
   {
-   "fact": "5. Donn 讲审判者如何坐在井边对孩子说神父曾被病侵入灵魂、教会不想伤害他",
-   "anchor": "let something sick into his soul",
-   "start": 14841,
-   "end": 14873
+   "fact": "那一年的高等审判官带十二名骑士进山谷审问，村民无一人被用刑；他改从孩子口中套出 Donn 的藏身处。",
+   "anchor": "came up the valley with twelve knights",
+   "start": 14372,
+   "end": 14410
   },
   {
-   "fact": "6. Donn 总结：他们不必打垮任何人，只需要一个爱你、相信他们的人",
-   "anchor": "somebody who loves you",
-   "start": 16485,
-   "end": 16507
+   "fact": "通告宣布 Valdenmere 的见习修女 Petra Anselm 被擢升为 Knight-Consecrate，两天后黎明在 Lamp Chapel 接受私下祝圣。",
+   "anchor": "rank of Knight-Consecrate",
+   "start": 23539,
+   "end": 23564
   },
   {
-   "fact": "7. Donn 说 Seraphina 不软弱，她是第一个松开手的人",
-   "anchor": "the first one who let go of a hand",
-   "start": 17007,
-   "end": 17041
+   "fact": "主角把写着 Choose 一词的羊皮纸卷塞进给修道院送油的车夫 Hollis 掌心，托他藏进车中带进 Valdenmere。",
+   "anchor": "I put the roll into it.",
+   "start": 28244,
+   "end": 28267
   },
   {
-   "fact": "8. 她用右臂把 Marleaux 抱到胸口，手掌平放不动，共感的噪音随之退去",
-   "anchor": "over the plaster-dusted wool and left it",
-   "start": 18346,
-   "end": 18386
-  },
-  {
-   "fact": "9. 她三次停在吻前，这次的理由是：合上就再也打不开",
-   "anchor": "it wouldn’t open back",
-   "start": 20539,
-   "end": 20560
-  },
-  {
-   "fact": "10. 公文宣布 Petra 擢升 Knight-Consecrate，黎明私授、领预留的殉道级剑",
-   "anchor": "a new light raised among them",
-   "start": 23797,
-   "end": 23826
-  },
-  {
-   "fact": "11. 她拆解“私授/预留”，说剑像按尺寸裁好的棺材",
-   "anchor": "a coffin cut to measure",
-   "start": 24352,
-   "end": 24375
-  },
-  {
-   "fact": "12. 她想起自己曾用同一种声音告诉 Petra“你会习惯这个重量”，并把她的表情读成信仰",
-   "anchor": "read as faith",
-   "start": 24949,
-   "end": 24962
-  },
-  {
-   "fact": "13. 她撕下海图边角，决定只写一个无法被追证的词",
-   "anchor": "Nobody could swear to it",
-   "start": 27265,
-   "end": 27289
-  },
-  {
-   "fact": "14. 她意识到自己不是逃出去，而是从门里伸手回去碰下一个女孩",
-   "anchor": "putting my hand on hers",
-   "start": 29591,
-   "end": 29614
-  },
-  {
-   "fact": "15. 潮汐窗口与 Petra 祝圣两个时钟同数，约剩一天",
-   "anchor": "nothing left to hide behind",
-   "start": 29925,
-   "end": 29952
+   "fact": "结尾在地窖黑暗中，Marleaux 的拇指在主角手背上动了一下，主角握着她的手没有松开。",
+   "anchor": "I did not let go.",
+   "start": 30014,
+   "end": 30031
   }
  ]
 }
