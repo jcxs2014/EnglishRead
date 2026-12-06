@@ -1,0 +1,67 @@
+{
+ "book": "the-bewitching-bookshop-by-tracy-corbett",
+ "chapter": "ch03",
+ "text": "notes/books/novels/the-bewitching-bookshop-by-tracy-corbett/text/ch03_chapter_2.txt",
+ "facts": [
+  {
+   "fact": "Seb 指出弟弟 Ambrose 花 140 镑买下卖家只开价 100 镑的维多利亚军官帽徽",
+   "anchor": "You gave him more money than he asked for. He only wanted a hundred quid for the badges.",
+   "start": 1659,
+   "end": 1747
+  },
+  {
+   "fact": "Hudson 说律师找到了 Celeste 遗产的受益人，终于可以推进收购书店",
+   "anchor": "they’ve tracked down the beneficiary at last",
+   "start": 7075,
+   "end": 7119
+  },
+  {
+   "fact": "Hudson 认为新业主须偿还他这三年来维持书店的钱",
+   "anchor": "they’ll have to pay me back for keeping the place standing for the last three years",
+   "start": 7681,
+   "end": 7764
+  },
+  {
+   "fact": "Seb 的梦想是在隔壁开一家自己的珠宝店",
+   "anchor": "you won’t be fulfilling your ambition to set up a jewellers next door",
+   "start": 5756,
+   "end": 5825
+  },
+  {
+   "fact": "Knightley 家的旧伤：Hudson 的弟弟 Fabian 二十年前突然失踪",
+   "anchor": "melancholy brought on two decades earlier by the sudden disappearance of Hudson’s younger brother, Fabian",
+   "start": 6190,
+   "end": 6295
+  },
+  {
+   "fact": "Hudson 派 Seb 把收购意向信送到书店并检查房屋安全",
+   "anchor": "I want the new owner to be aware of our interest the moment they step foot over that threshold",
+   "start": 11212,
+   "end": 11306
+  },
+  {
+   "fact": "Seb 发现 Remy 挂在橡树上、进不了自己的书店",
+   "anchor": "Hanging from the giant oak tree housing The Whispering Oak was a woman with long white-blonde hair",
+   "start": 11953,
+   "end": 12051
+  },
+  {
+   "fact": "Remy 掉下来时爆炸炸毁了 Seb 的自行车并烧穿他的背心",
+   "anchor": "Smoke billowed from the bent metal and warped tyres",
+   "start": 15064,
+   "end": 15115
+  },
+  {
+   "fact": "Remy 反驳 Seb 的指责：她刚刚才知道外婆去世",
+   "anchor": "I’ve only just learned of her death",
+   "start": 18160,
+   "end": 18195
+  },
+  {
+   "fact": "Ambrose 当众说 Remy 穿得像女巫，并称 Whisper Haven 不评判",
+   "anchor": "it’s perfectly okay if you are a witch; we don’t judge in Whisper Haven",
+   "start": 19511,
+   "end": 19582
+  }
+ ]
+}
