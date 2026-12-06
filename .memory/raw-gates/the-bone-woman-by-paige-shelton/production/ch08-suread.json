@@ -1,0 +1,49 @@
+{
+ "book": "the-bone-woman-by-paige-shelton",
+ "chapter": "ch08",
+ "text": "notes/books/mystery-thriller/the-bone-woman-by-paige-shelton/text/ch08_chapter_8.txt",
+ "facts": [
+  {
+   "fact": "Hazel 走向 Calloway 途中听到响尾蛇的警告声，意识到自己没带枪。",
+   "anchor": "A distinct warning rattle reached my ears.",
+   "start": 904,
+   "end": 946
+  },
+  {
+   "fact": "Calloway 开枪吓走蛇后，命令 Hazel 此后随时随身带枪。",
+   "anchor": "Calloway holstered his. “I want you to carry your gun with you at all times until further notice.”",
+   "start": 2924,
+   "end": 3022
+  },
+  {
+   "fact": "第二件骨雕是用铁丝和木片把骨头摆成的蝎子。",
+   "anchor": "Someone had sculpted, again obviously using wire and pieces of wood, the form of a scorpion.",
+   "start": 4557,
+   "end": 4649
+  },
+  {
+   "fact": "蝎子雕塑的尾骨上竖插着一把烧烤叉，充当尾针。",
+   "anchor": "Stuck up from the tailbone was a barbeque fork",
+   "start": 5044,
+   "end": 5090
+  },
+  {
+   "fact": "艺术法医 Graham Kucera 指出蝎子两条前臂的桡骨和尺骨都装反了。",
+   "anchor": "“The radius and ulna are reversed, on both arms.”",
+   "start": 7905,
+   "end": 7954
+  },
+  {
+   "fact": "Hazel 在蝎子钳指间又发现一根多余的指骨，与第一具骨雕的签名相同。",
+   "anchor": "Stuck between two fingers of a pincher was another extra phalanx.",
+   "start": 8803,
+   "end": 8868
+  },
+  {
+   "fact": "Calloway 电话告知第一具骸骨经牙科记录确认，死者是名叫 Wilmot Dylan 的男子。",
+   "anchor": "The records connected directly to a man named Wilmot Dylan.",
+   "start": 13775,
+   "end": 13834
+  }
+ ]
+}
