@@ -7,30 +7,30 @@
 
 | 批 | 章 | 所属 | 标题 | 状态 | commit |
 |---|---|---|---|---|---|
-| 1 | ch01 | Introduction | Introduction | ✅ 9 块 rc=0（块数 ⚠️ 9 > 建议 4–7） | |
-| 2 | ch02 | Part One: Storm | The Naked Legion | | |
-| 3 | ch03 | Part One: Storm | The Palisade | | |
-| 4 | ch04 | Part One: Storm | The Parley | | |
-| 5 | ch05 | Part One: Storm | The Council Hut | | |
-| 6 | ch06 | Part Two: Friendship | The Dwarves | | |
-| 7 | ch07 | Part Two: Friendship | Learning Skii | | |
-| 8 | ch08 | Part Two: Friendship | The Hund | | |
-| 9 | ch09 | Part Two: Friendship | The Tunnel | | |
-| 10 | ch10 | Part Two: Friendship | Igluk | | |
-| 11 | ch11 | Part Three: Bridge | The Orc Mage | | |
-| 12 | ch12 | Part Three: Bridge | Denizens of Hell | | |
-| 13 | ch13 | Part Three: Bridge | The Crossing | | |
-| 14 | ch14 | Part Three: Bridge | The Horde | | |
-| 15 | ch15 | Part Three: Bridge | The Relief | | |
-| 16 | ch16 | Part Four: King's Fort | King's Fort | | |
-| 17 | ch17 | Part Four: King's Fort | Atronius | | |
-| 18 | ch18 | Part Four: King's Fort | The King of Dwarmania | | |
-| 19 | ch19 | Part Four: King's Fort | The Long Debate | | |
-| 20 | ch20 | Part Five: Traitors | Traitors | | |
-| 21 | ch21 | Part Five: Traitors | The Image | | |
-| 22 | ch22 | Part Five: Traitors | Remus | | |
-| 23 | ch23 | Part Five: Traitors | The Charge | | |
-| 24 | ch24 | Part Five: Traitors | Medusa | | |
-| 25 | ch25 | Part Five: Traitors | The Master Plan | | |
-| — | — | 总览三篇 | 00_概述 / 00_金句精选 / 00_情感节点 | | |
+| 1 | ch01 | Introduction | Introduction | ✅ 9 块 rc=0 | d354c369c |
+| 2 | ch02 | Part One: Storm | The Naked Legion | ✅ 4 块 rc=0 | a80ca0e93 |
+| 3 | ch03 | Part One: Storm | The Palisade | ✅ 6 块 rc=0 | 323dbe7ad |
+| 4 | ch04 | Part One: Storm | The Parley | ✅ 6 块 rc=0 | f6af09082 |
+| 5 | ch05 | Part One: Storm | The Council Hut | ✅ 8 块 rc=0 | 72fa1dbce |
+| 6 | ch06 | Part Two: Friendship | The Dwarves | ✅ 4 块 rc=0 | 9dcfd79d1 |
+| 7 | ch07 | Part Two: Friendship | Learning Skii | ✅ 10 块 rc=0 | 431afd378 |
+| 8 | ch08 | Part Two: Friendship | The Tunnel | ✅ 7 块 rc=0 | d29dc4283 |
+| 9 | ch09 | Part Two: Friendship | The Defenders | ✅ 8 块 rc=0 | eef6d938f |
+| 10 | ch10 | Part Two: Friendship | Igluk | ✅ 5 块 rc=0 | aad0289c6 |
+| 11 | ch11 | Part Three: Bridge | The Bridge | ✅ 7 块 rc=0 | ee5e4f8da |
+| 12 | ch12 | Part Three: Bridge | Denizens of Hell | ✅ 8 块 rc=0 | 23a6a92bf |
+| 13 | ch13 | Part Three: Bridge | The Crossing | ✅ 6 块 rc=0 | 4b94994fa |
+| 14 | ch14 | Part Three: Bridge | The Horde | ✅ 7 块 rc=0 | 33ccf158a |
+| 15 | ch15 | Part Three: Bridge | The Relief | ✅ 4 块 rc=0 | 5b87d5dd5 |
+| 16 | ch16 | Part Four: King's Fort | King's Fort | ✅ 8 块 rc=0 | 352d4e279 |
+| 17 | ch17 | Part Four: King's Fort | Atronius | ✅ 8 块 rc=0 | 968b128da |
+| 18 | ch18 | Part Four: King's Fort | The King of Dwarmania | ✅ 7 块 rc=0 | 6e644aaed |
+| 19 | ch19 | Part Four: King's Fort | The Long Debate | ✅ 8 块 rc=0 | ada048272 |
+| 20 | ch20 | Part Five: Traitors | Traitors | ✅ 6 块 rc=0 | c52ce1783 |
+| 21 | ch21 | Part Five: Traitors | The Image | ✅ 7 块 rc=0 | 35da2f64b |
+| 22 | ch22 | Part Five: Traitors | Remus | ✅ 8 块 rc=0 | 062d61af8 |
+| 23 | ch23 | Part Five: Traitors | The Charge | ✅ 6 块 rc=0 | eb985db29 |
+| 24 | ch24 | Part Five: Traitors | Medusa | ✅ 8 块 rc=0 | 1a6a8061e |
+| 25 | ch25 | Part Five: Traitors | The Master Plan | ✅ 5 块 rc=0 | 809c08b0e |
+| — | — | 总览三篇 | 00_概述 / 00_金句精选 / 00_情感节点 | ✅ overview 53 命中/0 查无/25 章全覆盖 | — |
 | — | — | T1 自检 | t1-verdict.md / t1-candidates.txt / 台账一行 | | |

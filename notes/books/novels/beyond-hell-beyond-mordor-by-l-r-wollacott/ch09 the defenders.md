@@ -40,7 +40,7 @@ modified: "2026-12-06"
 **中文理解**：Khazumar 讲解：兽人通常以大小不一的部落作战。每次冲锋都先唱战歌，然后投掷长矛，最后以狂战士式的猛冲试图冲垮我们的盾墙。我们的盾墙由长矛、长枪排在前方构成，不是用来投掷，而是用来刺和捅穿。
 **关键词**：hordes / chant / berserker rampage / shield wall / jabbing and impaling
 **为什么这样写**：这是一段纯战术说明，却写得像一套固定程序：chant → spears → berserker。"usually finish with" 说明这套流程重复到可以被预测，而可预测正是 Cappa 后面敢设计伏击的前提。最后一句纠正一个常识：pikes 不是投掷武器，是刺击武器——矮人的战法靠的是站住，不是扔出去。
-**读者视角提示**：把这三步记住：歌声、投矛、猛冲。下一章的战斗会按这个顺序来，也会在这里被打破。
+**读者视角提示**：把这三步记住：歌声、投矛、猛冲。桥头之战会按这个顺序来，也会在这里被打破。
 
 > **原句 5:** "“Do you refer to those hunds? Hunds are not accepted by any dwarf! They roam the mountains, but we know they are friends to no one. They may have helped us by killing those goblin scouts, but it was for their benefit and not ours.”"
 
@@ -53,7 +53,7 @@ modified: "2026-12-06"
 
 **中文理解**：Cappa 说：你的仇恨毫无道理，Khazumar。你说说看，你这辈子有哪一次见过 hund 袭击矮人？他一边说，Flumpi 的怒火一边通过纽带涌入，搅乱他的情绪。我等着——没有吧？那为什么恨它们？这只是你处理创伤的方式，把一切不幸都怪到 hund 头上，已经成了你们教养的一部分。
 **关键词**：irrational / Name me a time / Flumpi’s anger / trauma
-**为什么这样写**：Cappa 用的是最直接的辩论法：要证据。"Name me a time" 把对方逼到举证的位置，接着 "I am waiting… No?" 自己替对方回答。更关键的是叙述插了一句：他的怒气有一半来自 Flumpi——他不是冷静的仲裁者，而是被纽带牵着走的人。"It is just your way of dealing with trauma" 则把一个民族的偏见解释成集体心理防御，既刻薄又准确。
+**为什么这样写**：Cappa 用的是最直接的辩论法：要证据。"Name me a time" 把对方逼到举证的位置，接着 "I am waiting… No?" 自己替对方回答。更关键的是叙述插了一句：他的怒气有一部分来自 Flumpi——他不是冷静的仲裁者，而是被纽带牵着走的人。"It is just your way of dealing with trauma" 则把一个民族的偏见解释成集体心理防御，既刻薄又准确。
 **读者视角提示**：注意 Cappa 的「理性」并不纯粹；他自己也知道情绪被影响了。这条纽带给他力量，也让他越来越难分清哪些怒气是自己的。
 
 > **原句 7:** "“I think to stand outside these walls is to invite destruction,” Khazumar said. “However, if we are to discuss this possibility, then the river to the south, yes, the one on the map, has a higher northern bank and only one bridge crossing. No ford stands within thirty leagues, four days travel, so the bridge could act as a choke point."

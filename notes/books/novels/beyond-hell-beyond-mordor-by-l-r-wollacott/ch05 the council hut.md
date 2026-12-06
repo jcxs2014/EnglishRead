@@ -6,7 +6,7 @@ modified: "2026-12-06"
 # 05. The Council Hut
 
 ## 本章导航
-- **一句话概括**：Part One: Storm 第四段——木屋谈判开场，罗马一方由 Tatrius、Hadrian、Cappa 出席，蛮族只有 Spartikus 到场，Helvetii 缺席。Tatrius 一心想建「新罗马」并保留奴隶，谈判几乎破裂；Cappa 借「共同敌人」把话头交给 Aarun，换来一整段世界局势交底（Dwarmania、失守的 Fortress Sight、兽人、哥布林、巨魔、极南 Hadea 的「众神之钥」）。Tatrius 提议改投 Hades，Cappa 当众骂他蠢货，Tatrius 拔刀被 Hadrian 与 Porta 拦住；信使随即带来兽人与哥布林已在南方登陆的消息，矮人与精灵连夜离去，罗马内部濒临内讧。
+- **一句话概括**：Part One: Storm 第四段——木屋谈判开场，罗马一方由 Tatrius、Hadrian、Cappa 出席，蛮族只有 Spartikus 到场，Helvetii 缺席。Tatrius 一心想建「新罗马」并保留奴隶，谈判几乎破裂；Cappa 借「共同敌人」把话头交给 Aarun，换来一整段世界局势交底（Dwarmania、失守的 Fortress Sight、兽人、哥布林、巨魔、极南 Hadea 的「众神之钥」）。Tatrius 提议改投 Hades，Cappa 当众骂他蠢货，Tatrius 拔刀被 Hadrian 与 Porta 拦住；信使随即带来兽人与哥布林已在南方登陆的消息，矮人与精灵当晚离席回营，罗马内部濒临内讧。
 - **情感弧线位置**：全章在「谈」与「打」之间来回摆。前半是程序与羞辱（席位、缴械、插话），中段因 Aarun 的讲述短暂变成求知的安静，后半连续三次升级：Tatrius 的投敌提议、Cappa 的爆发、信使的坏消息。
 - **Tropes 兑现/反转**：兑现「谈判桌上的战争」「猪队友统帅」「地图式世界观交底」；反转在于 Cappa 想出的「共同敌人」策略真的奏效了，可共同敌人一到，罗马人自己先分裂——外敌没能团结他们，反而逼出了内讧。
 - **人物弧线**：Cappa 从旁听者变成实际拍板的人，第一次当众羞辱 Legate，也第一次被矮人当作可以托付的对象；Tatrius 从统帅变成无人愿为其拔刀的孤家寡人；Khazumar 从暴怒的武夫变成向 Cappa 道谢的人。
@@ -30,7 +30,7 @@ modified: "2026-12-06"
 
 > **原句 3:** "He refused to give up his sword, which Cappa noted was almost the size of the gladius, the favoured Roman sword at twenty-two inches long. “Look after my battle axe well, human. I have taken one hundred heads, and I have no time to break in another!”"
 
-**中文理解**：Khazumar 拒绝交出佩剑——Cappa 注意到那剑几乎和罗马人惯用的 gladius 一样长，二十二英寸。他把战斧递过来时说：替我看好这把斧子，人类；我砍过一百颗头，可没时间再磨一把新的。
+**中文理解**：Khazumar 拒绝交出佩剑——Cappa 注意到那剑几乎和罗马人惯用的 gladius 一样长，二十二英寸。他把战斧递过来时说：替我看好这把斧子，人类；我砍过一百颗头，可没时间再磨合一把新的。
 **关键词**：refused to give up his sword / twenty-two inches / one hundred heads / break in another
 **为什么这样写**：缴械是谈判的礼节，Khazumar 却只交出一件，还留下一句带着炫耀的托付。"one hundred heads" 是赤裸的战功，"no time to break in another" 把斧头当成需要磨合的工具——杀人对他是手艺，不是暴行。前面那句尺寸对照更是暗写：矮人的剑与罗马短剑几乎等长，说明双方的武备并不像身高差距那么大。
 **读者视角提示**：注意 Cappa 在量剑，而不是在听威胁；他从一开始就在估算对方的战斗力。
@@ -51,7 +51,7 @@ modified: "2026-12-06"
 
 > **原句 6:** "Tatrius sighed. “So, you are weak. Perhaps we should ally with this Hades and not you?” Aarun’s smile vanished. “Then you have two thousand leagues to travel south with no help and no victuals. I doubt you will get very far!”"
 
-**中文理解**：Tatrius 叹了口气说：这么说你们很弱；也许我们该去跟这位 Hades 结盟，而不是你们。Aarun 的笑容消失了：那你们就得往南走两千里，没有援手，也没有给养——我看你们走不了多远。
+**中文理解**：Tatrius 叹了口气说：这么说你们很弱；也许我们该去跟这位 Hades 结盟，而不是你们。Aarun 的笑容消失了：那你们就得往南走两千里格，没有援手，也没有给养——我看你们走不了多远。
 **关键词**：you are weak / ally with this Hades / smile vanished / two thousand leagues
 **为什么这样写**：Tatrius 的这句话把外交当成了挑卖家：谁强就跟谁。Aarun 的反击不靠愤怒，靠地理——"two thousand leagues" 加 "no help and no victuals"，两个条件一摆，所谓「结盟」立刻变成送死。"Aarun’s smile vanished" 是全场唯一一次写明他收起表情，说明这句话已经越过了玩笑的边界。
 **读者视角提示**：注意 Aarun 没有否认「我们弱」，他只否认「你们有别的选择」；这是谈判里最有效的一种回答。

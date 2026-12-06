@@ -24,7 +24,7 @@ modified: "2026-12-06"
 > **原句 2:** "In his arrogance though, in the very seconds of victory, Hades did not see Tartaros steal his key, and his last action before being cast out was to throw the key into the continuum, where it shattered and vanished."
 
 **中文理解**：然而就在胜利的那几秒，Hades 太过自负，没有看见 Tartaros 偷走了他的钥匙；Tartaros 被放逐前的最后一个动作，就是把钥匙扔进连续体，钥匙在那里碎裂、消失。
-**关键词**：arrogance / steal his key / thrown into the continuum / shattered
+**关键词**：arrogance / steal his key / throw the key into the continuum / shattered
 **为什么这样写**：这句是全书最大的一次「计划出错」，却只用一句话交代。"in the very seconds of victory" 把失败钉在胜利的同一刻；"did not see" 是自负的代价。钥匙没有落进任何人手里，而是碎进时空——这为后面「化入人类灵魂」留了唯一的可能。
 **读者视角提示**：注意「碎裂」不是「丢失」；碎裂意味着钥匙变成了别的东西，也意味着它可能藏在任何人身上。
 

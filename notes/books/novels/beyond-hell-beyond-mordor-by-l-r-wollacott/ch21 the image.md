@@ -9,7 +9,7 @@ modified: "2026-12-06"
 - **一句话概括**：Part Five: Traitors 第二段——出征前的日子被无休止的会议磨掉：Cappa 主张谨慎，Khazumar 坚持「以力量示人」，而他的骄傲正被 Kol 的升迁刺激。Flumpi 从首都回来，扑倒 Cappa 打滚，惊叹矮人城市的石工与桥梁。Cappa 的队伍被编入 Aarun 的卫队，直属 Tainu。出发前，Hadrian 给 Cappa 看一幅炭笔画：天上有三双眼睛俯视他们——与精灵经文的记载相同。Hadrian 随后在东港装载补给时受伤，被送回堡垒。Cappa 开始怀疑：如果 Hades 疯了，是不是三神造成的。
 - **情感弧线位置**：从会议疲劳与政治摩擦，到 Flumpi 归来的轻松，再到画纸上三双眼睛带来的寒意；全章在出发的脚步声里收束。
 - **Tropes 兑现/反转**：兑现「临行前的争吵」「恋人重逢」「不祥预兆」；反转在于预兆不是来自敌人，而是来自 Cappa 自己的「雇主」——三神。
-- **人物弧线**：Cappa 从烦躁的执行者变成开始怀疑立场的人；Khazumar 的骄傲变成危险；Flumpi 从战士变成外交信使；Hadrian 从学者变成唯一看见真相的人。
+- **人物弧线**：Cappa 从烦躁的执行者变成开始怀疑立场的人；Khazumar 的骄傲变成危险；Flumpi 从战士变成外交信使；Hadrian 从学者变成第一个看见真相的人。
 - **叙事手法**：日常片段串联（会议、重逢、酒宴、行军），节奏松弛；关键信息用一幅画引爆；结尾用一个问句把全书的政治冲突升级成神学问题。
 
 ## 精读
@@ -33,7 +33,7 @@ modified: "2026-12-06"
 **中文理解**：跑到 Cappa 跟前，她又高高跃起，重重扑在他身上，把他从矮墙上撞了下去，两人在草地上滚作一团。Cappa 笑着喊：这可不是迎接军方要人的体面方式——他整个人陷在她厚厚的毛里。
 **关键词**：jumped high / fell off the wall / honourable way / drowning
 **为什么这样写**：这段是全书少见的纯喜剧：一个百夫长被一只巨兽扑下墙，还要在草地上自嘲军衔。"drowning in her thick fur" 把体型差写成触觉，也让危险感彻底消失。笑点建立在「重要成员」与「滚在草地上」的反差上，说明他们之间的关系已经不需要礼节。
-**读者视角提示**：注意 Flumpi 的迎接方式一直是身体接触；在 hund 的文化里，这比任何称呼都正式。
+**读者视角提示**：注意 Flumpi 的迎接方式一直是身体接触；对她来说，这比任何称呼都更直接。
 
 > **原句 4:** "“Far more than I expected, my Cappa. The King is coming and will leave the capital soon to meet my Queen. As for the city, it is far beyond anything I have ever seen, so many pathways, all stone. I could visit there a thousand times and still find something new. They build so high, and the bridges are so big I could run for an hour and still not reach the other side."
 

@@ -40,7 +40,7 @@ modified: "2026-12-06"
 **中文理解**：所有人都僵住了。Tatrius 一时说不出话，Cappa 却不知怎的没有。他走上前，躬身行礼，示意对方站起来，说：这里没有人高人一等；请起身见我们的统帅 Tatrius，我们也想和谈。
 **关键词**：struck dumb / Stepping forwards / bowed / superior or inferior
 **为什么这样写**：这一块的关键是「谁动」。全军僵住，统帅失语，动的是一个百夫长；三个动作——上前、躬身、示意起身——每一个都在替罗马人挽回体面。"No one here is superior or inferior" 由罗马人说出来尤其重：说这话的是一支以征服为业的军队，而听这话的是一个刚跪下的大个子精灵。这句话既是礼节，也是把自己从「神话中的灾星」位置上往下拉。
-**读者视角提示**：Cappa 说的是 "No one here"，不是 "You are not inferior"——他把双方一起放平，避免施恩的姿态；这是全书里他第一次真正意义的外交发言。
+**读者视角提示**：Cappa 说的是 "No one here，不是笼统的「你不低人一等」——他把双方一起放平，避免施恩的姿态；这是全书里他第一次真正意义的外交发言。
 
 > **原句 5:** "“I must ask that you do not refer to the dwarves as children, although I understand from this distance how such an error has occurred. Parley, I desire, but a dwarf is not known for polite conversation. Refer to them as children due to their height and someone will lose their head.”"
 

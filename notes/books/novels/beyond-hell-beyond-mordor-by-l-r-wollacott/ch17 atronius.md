@@ -32,7 +32,7 @@ modified: "2026-12-06"
 
 **中文理解**：Atronius 郑重地说：Cappa，你也许没意识到，在所有人眼里，你已经是这个新世界最有经验的领袖。这给了人们希望，而希望是一股很难反驳的力量。你的眼界已经打开，高原上的人还在努力理解这个新世界——包括我。
 **关键词**：most experienced leader / hope / powerful force / me included
-**为什么这样写**：这段话解释了一个看似不合理的安排：为什么新 Legate 要 Cappa 认可。"hope is a powerful force to argue against" 把政治权威的来源说成情绪，而不是制度；最后 "me included" 是自我降格，让这段恭维不像恭维，而像求教。
+**为什么这样写**：这段话解释了一个看似不合理的安排：为什么新 Legate 要 Cappa 认可。"that is a powerful force to argue against" 把政治权威的来源说成情绪，而不是制度；最后 "me included" 是自我降格，让这段恭维不像恭维，而像求教。
 **读者视角提示**：注意 Atronius 承认自己「还在努力理解」；这位新领袖上台第一件事就是承认无知，和 Tatrius 的自信正好相反。
 
 > **原句 4:** "“Do Legate’s taste nice?” she growled sharply. Cappa could not keep a straight face and burst out laughing. The look on Atronius’s face was priceless. He had of course not heard her comment, but fear was still written across his face."
