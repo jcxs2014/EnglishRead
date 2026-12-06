@@ -1,0 +1,67 @@
+{
+ "book": "the-bewitching-bookshop-by-tracy-corbett",
+ "chapter": "ch04",
+ "text": "notes/books/novels/the-bewitching-bookshop-by-tracy-corbett/text/ch04_chapter_3.txt",
+ "facts": [
+  {
+   "fact": "Remy 付不起车票，昨晚在 Brighton 夜店打黑工，凌晨四点赶第一班火车",
+   "anchor": "Without enough money for the train fare, she’d had to work a cash-in-hand shift at one of the shady nightclubs in Brighton last night",
+   "start": 800,
+   "end": 933
+  },
+  {
+   "fact": "她错过末班海上出租车，一位渔夫用小艇送她上岛，她一路晕船",
+   "anchor": "she also suffered from seasickness",
+   "start": 1384,
+   "end": 1418
+  },
+  {
+   "fact": "书店内部有一棵巨大的橡树干穿过天花板，圆形墙壁全是书架",
+   "anchor": "It was only now she realised the trunk was inside the shop",
+   "start": 6498,
+   "end": 6556
+  },
+  {
+   "fact": "书店里所有书翻开都是空白页",
+   "anchor": "They were all blank",
+   "start": 9483,
+   "end": 9502
+  },
+  {
+   "fact": "楼上的祖母住处：扶手椅旁有编织篮和一本摊开的空白书",
+   "anchor": "There was a basket of knitting next to the chair and an open book",
+   "start": 11066,
+   "end": 11131
+  },
+  {
+   "fact": "她发现一扇与墙齐平、无铰链无把手的暗门，只有钥匙孔",
+   "anchor": "just a keyhole",
+   "start": 12298,
+   "end": 12312
+  },
+  {
+   "fact": "Hudson 提两个选择：偿还欠款，或把书店卖给他",
+   "anchor": "You may wish to repay the amount owing and compensate me for the financial inconvenience I’ve suffered",
+   "start": 17014,
+   "end": 17116
+  },
+  {
+   "fact": "Remy 说明遗嘱规定两年内不得出售，因此拒绝",
+   "anchor": "I have to live here and manage the bookshop for two years before I’m allowed to sell",
+   "start": 18027,
+   "end": 18111
+  },
+  {
+   "fact": "Hudson 走后又有敲门声，她受惊失控，指尖火花点燃枯叶",
+   "anchor": "sparks of magic flew from her fingertips and ignited the dead leaves",
+   "start": 20269,
+   "end": 20337
+  },
+  {
+   "fact": "她开门发现没人，门口放着邻居送的礼物篮",
+   "anchor": "On her doorstep was a gift basket",
+   "start": 20958,
+   "end": 20991
+  }
+ ]
+}
