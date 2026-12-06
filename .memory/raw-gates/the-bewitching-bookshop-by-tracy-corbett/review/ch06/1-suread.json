@@ -1,0 +1,75 @@
+{
+  "chapter": "ch06",
+  "text_file": "text/ch06_chapter_5.txt",
+  "facts": [
+    {
+      "summary": "Remy 取出祖母留给她的黄铜钥匙，钥匙竟配上了书墙上那扇暗门的锁；她推门进入一间狭小的杂物间，室内有书桌与高凳，桌上赫然放着一只矮黑的坩埚和一个炉子。",
+      "anchor": "There was a satisfying click as the key turned and the door gently creaked open. The room ahead was narrow and filled with clutter. A small desk and a perching stool took centre stage, but it wasn’t the furniture that made the room unusual. On the desk sat a squat black cauldron.",
+      "start": 3557,
+      "end": 3837
+    },
+    {
+      "summary": "Remy 从药瓶、成摞的配方笔记与法术书确认：已故的祖母 Celeste Starling 也是一名女巫，她因此震惊于母亲 Meadow 从未告知，并推测祖母当年一直隐瞒自己的能力。",
+      "anchor": "Celeste Starling had definitely been a witch.",
+      "start": 6292,
+      "end": 6337
+    },
+    {
+      "summary": "当她感到熟悉的燥热与恐慌从四肢升起时，Remy 赶紧退出密室并锁上门，因为怕自己在那里失控爆炸会炸掉整座岛。",
+      "anchor": "Remy made a hasty exit, locking the door behind her",
+      "start": 6413,
+      "end": 6464
+    },
+    {
+      "summary": "在悬崖边的僻静处，Remy 撞见带着婴儿 Noah 的年轻女子 Isla；Isla 请她帮忙在原地看一会儿孩子，自己好去巨石后面方便，Remy 勉强答应。",
+      "anchor": "‘Before you go, could you do me a massive favour?’",
+      "start": 14709,
+      "end": 14759
+    },
+    {
+      "summary": "Remy 试着触碰哭闹的 Noah 的脸颊，婴儿立刻停止哭泣；她一松手孩子又哭，反复几次后 Noah 在她手下安静入睡，她自己也无法解释，只当是巧合。",
+      "anchor": "Like a light switch being flicked, he stopped crying.",
+      "start": 17049,
+      "end": 17102
+    },
+    {
+      "summary": "Isla 告诉 Remy：Noah 九个月大，是她独自抚养；母亲在她四岁时去世，两位养母在她十七岁时离婚并与之疏远，她刚失业、租约又到期，才来岛上待几天重整生活。",
+      "anchor": "‘Nine months.’ Isla rolled onto her stomach",
+      "start": 19477,
+      "end": 19520
+    },
+    {
+      "summary": "Remy 回到镇上想把狗送走，古董店门口走出 Sebastian Knightley；他先纠正狗名叫 Nigel，随即指责 Remy 偷了他的狗并说她撒谎，两人在店门外激烈争吵。",
+      "anchor": "His name is Nigel.",
+      "start": 27351,
+      "end": 27369
+    },
+    {
+      "summary": "争执中 Remy 的魔力失控，古董店的木招牌轰然爆裂，木片四射；她本能地扑到 Nigel 身前护住狗，肩胛被碎片击中倒地，Sebastian 反问她是否又要推给打火机故障。",
+      "anchor": "And the wooden sign exploded with a loud bang.",
+      "start": 30110,
+      "end": 30156
+    }
+  ],
+  "relationships": [
+    "Remy 与 Celeste Starling：外孙女与已故祖母，二人同为女巫，祖母留下一把能开密室的黄铜钥匙和一封遗信。",
+    "Remy 与 Meadow Starling：母女；母亲长期隐瞒家族魔法、阻止 Remy 与祖母来往，并以「独自生活更安全」为由让她不断转学。",
+    "Remy 与 Sebastian Knightley：书店邻居，关系敌对；他误以为她偷狗，争吵中她的魔力炸毁其店招牌。",
+    "Remy 与 Nigel：Sebastian 的猎犬（Remy 先前误称它为 Brian），一路跟着她到悬崖并护在她身边。",
+    "Remy 与 Isla：悬崖边初识的年轻母亲，彼此处境相似（无依无靠、被迫转向新生活），Remy 帮她照看婴儿 Noah 后匆匆道别，未答应再见面。",
+    "Isla 与 Noah：母子，Noah 九个月大，Isla 独自抚养。",
+    "Remy 与 Whisper Haven 六家店铺：书店 The Whispering Oak 属其一，另有 The Sugared Crumb、The Crafty Easel、The Enchanted Rose、The Bootiful Boutique、The Old Lantern。"
+  ],
+  "numbers_dates": [
+    "昨夜她一连睡了十二个小时（Twelve solid hours）",
+    "她只有两条完全相同的裙子（two dresses, both exactly the same）",
+    "密室位于书店内，她下了两段金属楼梯（two flights of metal steps）才到户外",
+    "镇上店铺共六家（The last of the six shops in the circle）",
+    "Noah 九个月大（Nine months）",
+    "Isla 的母亲在她四岁时去世（she died when I was four）",
+    "Isla 的两位养母在她十七岁时离婚（They divorced when I was seventeen）",
+    "Remy 到岛上也才两三天（only been on the island a couple of days）",
+    "祖母 Celeste 已去世一段时间（She died a while back）",
+    "她曾受邀参加一次儿童生日会，点燃蛋糕蜡烛引来消防队，男孩的眉毛花了六个月才长回来（six months）"
+  ]
+}

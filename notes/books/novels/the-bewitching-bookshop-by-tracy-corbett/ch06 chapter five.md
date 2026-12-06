@@ -7,7 +7,7 @@ modified: "2026-12-06"
 
 ## 本章导航
 
-- **一句话概括**：Remy 在祖母的老屋里睡足十二小时，用黄铜钥匙打开那扇暗门，发现里面是一只黑色坩埚和架上的魔药瓶；她由此确认祖母 Celeste 也是女巫、自己的能力是遗传而非事故；她锁门逃出书店，在悬崖边被 Seb 的狗缠住，又替陌生母亲 Isla 看护婴儿 Noah，第一次发现自己的手能让一个生命安静下来；回到镇上，Seb 当面指控她偷狗，她的魔力炸碎古董店的招牌，她扑身护狗，肩胛被碎片击中。
+- **一句话概括**：Remy 在祖母的老屋里睡足十二小时，用黄铜钥匙打开那扇暗门，发现里面是一只黑色坩埚和架上的魔药瓶；她由此确认祖母 Celeste 也是女巫、自己的能力是遗传而非事故；她锁门逃出书店，在悬崖边被 Seb 的狗缠住，又替陌生母亲 Isla 看护婴儿 Noah，发现自己的手能让一个生命安静下来；回到镇上，Seb 当面指控她带走他的狗，她的魔力炸碎古董店的招牌，她扑身护狗，肩胛被碎片击中。
 - **情感弧线位置**：这是 Remy 对自己「是什么」的第一次翻案，也只翻了半页。前半靠一间密室把「异类」改写成「血脉」，中段靠一个婴儿把「只会破坏」改写成「也能安抚」，后半又被一场当街的指控和一次爆炸推回原形。弧线的高点落在婴儿的睡脸上，不在密室里。
 - **Tropes 兑现/反转**：兑现「秘密房间 / 遗产揭开身世 / 宿敌式初遇 / 狗是识人的裁判」；反转有三处——女巫传承不是荣耀，是母亲一直瞒着她的家事；「治愈之手」不是新长的本领，她从小就在用，只是被母亲当成解宿醉的工具；「英雄救美」翻了面，是她扑身护住男主的狗，代价是自己挂彩。
 - **人物弧线**：Remy 的自我判断走了一个来回：密室让她第一次有「同类」，婴儿让她第一次被需要，Seb 一句「你为什么带走我的狗」又把她推回「没人信我」的位置。她最后仍然没有接下 Isla 那句「Maybe see you around?」，理由写在后面——交朋友会伤人。这份自保和开头的失眠是同一件东西。Seb 只出场一次，形象却裂成两半：aura 是暖的，话是硬的。
@@ -115,7 +115,17 @@ modified: "2026-12-06"
 
 **读者视角提示**：注意「as though she was dying」和「the complaining would stop」的对比：母亲演得很响，女儿做得很静。这也解释了她为什么接不住 Isla 那句赞美。
 
-> **原句 11:** "Her neighbour didn’t look impressed. His black hair moved in the breeze, and even though his aura radiated warmth and kindness, his tone was harsh. ‘Why did you take my dog?’"
+> **原句 11:** "‘My mum was from this area.’ Isla tore open the wrapping with her teeth. ‘I never knew her; she died when I was four. My foster mums couldn’t tell me anything about her, so I thought I’d come here and, I don’t know… get a sense of her, if that doesn’t sound crazy.’"
+
+**中文理解**：「我妈妈就是这一带的人。」Isla 用牙撕开包装，「我从没见过她；我四岁时她就去世了。我的养母们什么都不知道，所以我想来这里，怎么说呢……感受一下她，如果这听起来不算疯的话。」
+
+**关键词**：My mum was from this area / she died when I was four / My foster mums / get a sense of her
+
+**为什么这样写**：这段是 Isla 的身世第一次被摊开：母亲早逝、养母离婚、她来岛上是为了「感受」一个从未见过的母亲。作者用「if that doesn’t sound crazy」让她先自嘲，读者反而更心疼；这条线也为后文 DNA 寻亲（她是 Fabian 的女儿）埋下最重要的伏笔。
+
+**读者视角提示**：记住「she died when I was four」和「foster mums」——后文 DNA 结果会从这里长出来；这也是 Remy 第一次遇到「和自己一样没有家人」的人。
+
+> **原句 12:** "Her neighbour didn’t look impressed. His black hair moved in the breeze, and even though his aura radiated warmth and kindness, his tone was harsh. ‘Why did you take my dog?’"
 
 **中文理解**：她的邻居看起来并不买账。黑发在风里动，尽管他的气场透着温暖和善意，语气却很冲：「你为什么带走我的狗？」
 
@@ -125,7 +135,7 @@ modified: "2026-12-06"
 
 **读者视角提示**：注意「my dog」这个所有格：他开口的第一件事不是问狗怎么样，是追究归属。这一句定下了整场对话的调子——他要的不是真相，是认错。
 
-> **原句 12:** "And the wooden sign exploded with a loud bang. Shards of wood flew through the air. Remy’s instinct to duck was usurped by the need to protect Nigel and she leapt in front of the dog. Pain slammed into her back as something penetrated her shoulder blade and sent her falling heavily to the ground."
+> **原句 13:** "And the wooden sign exploded with a loud bang. Shards of wood flew through the air. Remy’s instinct to duck was usurped by the need to protect Nigel and she leapt in front of the dog. Pain slammed into her back as something penetrated her shoulder blade and sent her falling heavily to the ground."
 
 **中文理解**：木招牌轰然炸开，木片飞过空中。Remy 想蹲下的本能被「护住 Nigel」压了过去，她扑到狗身前。疼痛砸上她的背，有什么东西扎进肩胛骨，把她重重掀倒在地。
 
@@ -165,4 +175,4 @@ modified: "2026-12-06"
 
 ## 一句话总结
 
-Remy 在祖母的老屋里睡足十二小时，用黄铜钥匙打开暗室，发现祖母 Celeste 是女巫、自己的能力是遗传；她慌乱锁门逃出，在悬崖边被 Seb 的狗跟住，又替 Isla 看护婴儿 Noah，第一次发现自己的手能让一个生命安静；回到镇上，Seb 指控她带走他的狗，她的魔力炸碎招牌，她扑身护狗，肩胛被碎片击中。
+Remy 在祖母的老屋里睡足十二小时，用黄铜钥匙打开暗室，发现祖母 Celeste 是女巫、自己的能力是遗传；她慌乱锁门逃出，在悬崖边被 Seb 的狗跟住，又替 Isla 看护婴儿 Noah，发现自己的手能让一个生命安静；回到镇上，Seb 指控她带走他的狗，她的魔力炸碎招牌，她扑身护狗，肩胛被碎片击中。
