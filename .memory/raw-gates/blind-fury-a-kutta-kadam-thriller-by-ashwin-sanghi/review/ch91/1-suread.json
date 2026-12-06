@@ -1,0 +1,105 @@
+{
+  "chapter": "ch91",
+  "facts": [
+    {
+      "fact": "Ketul 把一叠厚文件夹摔在桌上，说她已经把能找到的关于 Chandak Chemicals 惨案的报告全部调出来了。",
+      "anchor": "‘It was horrific,’ said Ketul, slamming a thick folder down on the table.",
+      "start": 22,
+      "end": 95
+    },
+    {
+      "fact": "Ketul 说 Chandak Chemicals 曾是一个受人尊敬、近百年历史的商业帝国的一部分，创始人家族三代都以讲道德著称。",
+      "anchor": "So Chandak Chemicals was once part of a respected business empire—nearly a century old.",
+      "start": 539,
+      "end": 626
+    },
+    {
+      "fact": "Ketul 说 Devkumar Kapoor 在 2004 年把公司重心从粘合剂转向甲醛基树脂，为的是更高利润率。",
+      "anchor": "In 2004, he chose to pivot the company’s focus—from adhesives to formaldehyde-based resins.",
+      "start": 1150,
+      "end": 1241
+    },
+    {
+      "fact": "工厂工人没有配发任何防护装备，连基本的护目镜都没有。",
+      "anchor": "The factory workers weren’t given any protective gear. No gloves, no goggles—not even basic eye shields.",
+      "start": 1323,
+      "end": 1427
+    },
+    {
+      "fact": "Kapoor 让工人多眨眼、往脸上泼水，用以应付眼睛灼烧的症状。",
+      "anchor": "Kapoor told the workers to blink more. And to splash water on their faces.",
+      "start": 1733,
+      "end": 1807
+    },
+    {
+      "fact": "二十名工人死亡，六人永久失明。",
+      "anchor": "Twenty workers died. Six lost their eyesight permanently.",
+      "start": 1875,
+      "end": 1932
+    },
+    {
+      "fact": "Kapoor 逃往与印度没有引渡条约的加勒比偏远岛屿，此后没有指控、没有追责。",
+      "anchor": "Fled to some remote Caribbean island without an extradition treaty with India.",
+      "start": 2487,
+      "end": 2565
+    },
+    {
+      "fact": "Kadam 让 Ketul 查 Bholaram Shetkar 是否还在世，若在世就去见他，并说 Chandak Chemicals 的事还没完。",
+      "anchor": "Find out if he’s still alive. If he is, we’re going to meet him.",
+      "start": 3379,
+      "end": 3443
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Ketul 把整理好的 Chandak Chemicals 资料文件夹交给 Kadam，两人是共同办案的搭档。",
+      "anchor": "Kadam took the folder from her, weighing it in his hands.",
+      "start": 271,
+      "end": 328
+    },
+    {
+      "description": "Devkumar Kapoor 是 Chandak Chemicals 家族的第四代，以女婿身份进入这个企业。",
+      "anchor": "He was the fourth generation—a son-in-law.",
+      "start": 854,
+      "end": 896
+    },
+    {
+      "description": "Bholaram Shetkar 是当年工人中发声最多的人，被多篇报道引用为群体代言人。",
+      "anchor": "Bholaram Shetkar. He’s quoted in several pieces. Sounds like he was the most outspoken of the group.",
+      "start": 3237,
+      "end": 3337
+    }
+  ],
+  "numbers": [
+    {
+      "value": "nearly a century（近一百年历史）",
+      "anchor": "nearly a century old",
+      "start": 605,
+      "end": 625
+    },
+    {
+      "value": "2004（年份）",
+      "anchor": "In 2004",
+      "start": 1150,
+      "end": 1157
+    },
+    {
+      "value": "the fourth generation（第四代）",
+      "anchor": "the fourth generation",
+      "start": 861,
+      "end": 882
+    },
+    {
+      "value": "Twenty（20 名工人死亡）",
+      "anchor": "Twenty workers died.",
+      "start": 1875,
+      "end": 1895
+    },
+    {
+      "value": "Six（6 人永久失明）",
+      "anchor": "Six lost their eyesight permanently.",
+      "start": 1896,
+      "end": 1932
+    }
+  ]
+}

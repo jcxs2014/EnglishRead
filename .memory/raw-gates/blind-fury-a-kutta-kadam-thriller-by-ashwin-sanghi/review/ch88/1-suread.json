@@ -1,0 +1,141 @@
+{
+  "chapter": "ch88",
+  "facts": [
+    {
+      "fact": "玛利尼·亚达夫走进警局，所有人扭头张口结舌盯着她。",
+      "anchor": "Jaws dropped and heads turned as Malini Yadav walked into the police station.",
+      "start": 22,
+      "end": 99
+    },
+    {
+      "fact": "卡达姆吩咐先把玛利尼带去审讯室，随后让站长派人拖地，擦掉警员们淌在地上的口水，并让警员把眼睛放回眼眶、把裤子里那玩意儿收好，还补了一句对站长也适用。",
+      "anchor": "‘Wipe all the drool puddled on the floor.",
+      "start": 565,
+      "end": 606
+    },
+    {
+      "fact": "玛利尼交代她与德文从小就是朋友、两家人相识多年，但去年才成为情侣。",
+      "anchor": "We’ve been friends since childhood. Our families have known each other for years. But we only became a couple last year.",
+      "start": 1552,
+      "end": 1672
+    },
+    {
+      "fact": "卡达姆点破她隐瞒了在凯拉什·贾兰死亡那一周两次往返德里的事实，交出的登机牌只有两张，实际有四张。",
+      "anchor": "Then why didn’t you tell the police you’d made two round trips to Delhi in the week that Kailash Jalan died, not one?",
+      "start": 1748,
+      "end": 1865
+    },
+    {
+      "fact": "玛利尼反将一军，说苏布·皮莱才是她真正的老板，她在模特经纪公司做卧底是为了调查迪皮·帕特尔的活动。",
+      "anchor": "‘He’s my real boss,’ said Malini. ‘I’ve been working undercover for him at the modelling agency so that we could investigate Dippy Patel’s activities.",
+      "start": 2245,
+      "end": 2395
+    },
+    {
+      "fact": "卡达姆告诉萨万特，博伊尔是单独受审的，他印证了玛利尼的说法，承认自己受不了泽维尔、指称泽维尔试图向他的客户推销毒品，但断然否认参与谋杀。",
+      "anchor": "We questioned him separately. He backed up Malini’s version of events and admitted he can’t stand Xavier—claims Xavier tried to push drugs on his clients. But he flat-out denies any involvement in the murders.",
+      "start": 2854,
+      "end": 3063
+    },
+    {
+      "fact": "萨万特查到阿迪卡里的叔叔当年是警队警察，但不在被起诉的十一名警官之列。",
+      "anchor": "Now, it turns out that Adhikari’s uncle was a policeman in the force at that time. But he wasn’t one of the eleven officers charged.",
+      "start": 3577,
+      "end": 3709
+    },
+    {
+      "fact": "卡达姆摇头否定继续追查叔叔，判断巴加尔普尔若真是关键就会有更多受害者指向那里，真凶是别的东西，且藏在眼皮底下。",
+      "anchor": "If Bhagalpur were the key, we’d see more victims pointing in that direction.",
+      "start": 4032,
+      "end": 4108
+    }
+  ],
+  "relationships": [
+    {
+      "description": "卡达姆、辛德、凯图尔与站长同坐，玛利尼到达时由陪同的女警通报。",
+      "anchor": "Kadam, Shinde and Ketul were sitting with the station house officer",
+      "start": 228,
+      "end": 295
+    },
+    {
+      "description": "玛利尼称德文是她男友，两人自幼为友、两家相识多年。",
+      "anchor": "Our families have known each other for years.",
+      "start": 1588,
+      "end": 1633
+    },
+    {
+      "description": "玛利尼受苏布·皮莱指挥，在其手下做卧底。",
+      "anchor": "He’s my real boss",
+      "start": 2246,
+      "end": 2263
+    },
+    {
+      "description": "玛利尼卧底的目的是调查迪皮·帕特尔的活动。",
+      "anchor": "so that we could investigate Dippy Patel’s activities",
+      "start": 2341,
+      "end": 2394
+    },
+    {
+      "description": "玛利尼在凯拉什·贾兰死亡那一周两次往返德里。",
+      "anchor": "the week that Kailash Jalan died",
+      "start": 1823,
+      "end": 1855
+    },
+    {
+      "description": "博伊尔称泽维尔试图向他的客户推销毒品，因此容不下泽维尔。",
+      "anchor": "claims Xavier tried to push drugs on his clients",
+      "start": 2959,
+      "end": 3007
+    },
+    {
+      "description": "阿迪卡里的叔叔当年在警队当警察。",
+      "anchor": "Adhikari’s uncle was a policeman in the force at that time",
+      "start": 3600,
+      "end": 3658
+    },
+    {
+      "description": "只有阿迪卡里和普拉萨德有亲属在比哈尔。",
+      "anchor": "Only Adhikari and Prasad had family in Bihar",
+      "start": 3465,
+      "end": 3509
+    },
+    {
+      "description": "萨万特向卡达姆汇报阿迪卡里叔叔的线索，请示是否继续深挖。",
+      "anchor": "Should I do some more digging on the uncle?",
+      "start": 3906,
+      "end": 3949
+    }
+  ],
+  "numbers": [
+    {
+      "value": "章号：88",
+      "anchor": "Chapter 88",
+      "start": 0,
+      "end": 10
+    },
+    {
+      "value": "恋爱时长：一年左右（a year or so）",
+      "anchor": "‘A year or so,’ said Malini.",
+      "start": 1522,
+      "end": 1550
+    },
+    {
+      "value": "往返德里次数：两趟（two round trips）",
+      "anchor": "two round trips to Delhi",
+      "start": 1795,
+      "end": 1819
+    },
+    {
+      "value": "登机牌实际张数：四张（four）",
+      "anchor": "there were four",
+      "start": 1916,
+      "end": 1931
+    },
+    {
+      "value": "巴加尔普尔案被起诉的警官人数：十一名（eleven officers）",
+      "anchor": "one of the eleven officers charged",
+      "start": 3674,
+      "end": 3708
+    }
+  ]
+}

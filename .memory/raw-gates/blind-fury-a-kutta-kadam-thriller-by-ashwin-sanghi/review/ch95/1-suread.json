@@ -1,0 +1,123 @@
+{
+  "chapter": "ch95",
+  "facts": [
+    {
+      "fact": "苏布·皮莱（Subbu Pillai）死死盯着卡达姆（Kadam），面色冷酷愤怒；卡达姆毫不退缩地迎视他，两人都不眨眼。",
+      "anchor": "Subbu Pillai stared daggers at Kadam, his face a mask of cold fury.",
+      "start": 69,
+      "end": 136
+    },
+    {
+      "fact": "拉内（Rane）把卡达姆拉到远离皮莱、听不见谈话的角落，低声说若卡达姆袖中还有王牌现在就得打出，否则他们没东西能扣住皮莱、只能放人。",
+      "anchor": "‘If you’ve got an ace up your sleeve, now’s the time to pull it. Otherwise, we have to let him go.",
+      "start": 450,
+      "end": 548
+    },
+    {
+      "fact": "卡达姆说还剩一张牌——他已让辛德（Shinde）去查一件事，并要求由自己打电话；拉内让他到外面打，自己留下看住皮莱。",
+      "anchor": "‘I’ve got one more card. I asked Shinde to run something down. Let me make the call.’",
+      "start": 611,
+      "end": 696
+    },
+    {
+      "fact": "辛德回电后报告：博伊尔（Bhoir）和马利尼（Malini）都没有直接打给皮莱，但两人都多次拨打同一个号码。",
+      "anchor": "‘Wait—I said no direct calls,’ Shinde said.",
+      "start": 1818,
+      "end": 1861
+    },
+    {
+      "fact": "辛德说那个号码属于皮莱的母亲——她已去世，但号码仍在使用，因其不在皮莱名下而未被注意。",
+      "anchor": "‘His mother,’ Shinde said, unable to keep the excitement out of his voice.",
+      "start": 2026,
+      "end": 2100
+    },
+    {
+      "fact": "辛德称其服务商线人确认：谋杀案发生当天，那个号码出现在案发现场。",
+      "anchor": "My guy just confirmed—on the days of the murders, that number was present at the crime scenes.",
+      "start": 2646,
+      "end": 2740
+    },
+    {
+      "fact": "辛德说两部手机呈现分工模式：母亲的号码对应三处案发地，皮莱的公务手机对应另外三处，合起来覆盖全部六起谋杀现场。",
+      "anchor": "‘Split pattern. But together? The two phones cover all six murder scenes.’",
+      "start": 3124,
+      "end": 3198
+    },
+    {
+      "fact": "卡达姆压低声音说他们抓住了这个混蛋。",
+      "anchor": "We’ve got the bastard.",
+      "start": 3285,
+      "end": 3307
+    }
+  ],
+  "relationships": [
+    {
+      "fact": "拉内是卡达姆的同僚：他示意并把卡达姆领到房间远角，避开皮莱单独谈话。",
+      "anchor": "He gestured sharply and led Kadam to a far corner of the cavernous room",
+      "start": 276,
+      "end": 347
+    },
+    {
+      "fact": "拉内让卡达姆到外面打电话，并承诺自己留在房里看住皮莱。",
+      "anchor": "‘Do it outside,’ Rane hissed. ‘I’ll keep Pillai in here.",
+      "start": 699,
+      "end": 755
+    },
+    {
+      "fact": "辛德是卡达姆的下属/线人，称呼卡达姆为 Saheb，被派去查电话记录并回电汇报。",
+      "anchor": "‘Saheb, sorry,’ Shinde said when Kadam answered.",
+      "start": 1292,
+      "end": 1340
+    },
+    {
+      "fact": "博伊尔与马利尼都多次拨打同一个号码（皮莱母亲的号码）。",
+      "anchor": "both Bhoir and Malini made several calls to the same number",
+      "start": 1877,
+      "end": 1936
+    },
+    {
+      "fact": "皮莱是本案嫌疑人：其公务手机在贾兰（Jalan）、纳特拉詹（Natrajan）、阿迪卡里（Adhikari）遇害地点出现。",
+      "anchor": "Pillai’s official phone pinged at the locations where Jalan, Natrajan and Adhikari were killed.",
+      "start": 3001,
+      "end": 3096
+    },
+    {
+      "fact": "拉内指出他们手里没有能扣住皮莱的证据，否则只能放他走。",
+      "anchor": "Otherwise, we have to let him go.",
+      "start": 515,
+      "end": 548
+    }
+  ],
+  "numbers": [
+    {
+      "fact": "还剩一张牌（one more card）",
+      "anchor": "one more card",
+      "start": 621,
+      "end": 634
+    },
+    {
+      "fact": "她已去世三年（three years）",
+      "anchor": "three years",
+      "start": 2151,
+      "end": 2162
+    },
+    {
+      "fact": "两人都多次拨打（several calls）",
+      "anchor": "several calls",
+      "start": 1904,
+      "end": 1917
+    },
+    {
+      "fact": "覆盖全部六起谋杀现场（all six murder scenes）",
+      "anchor": "all six murder scenes",
+      "start": 3175,
+      "end": 3196
+    },
+    {
+      "fact": "两部手机（The two phones）",
+      "anchor": "The two phones",
+      "start": 3154,
+      "end": 3168
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "chapter": "ch77",
+  "facts": [
+    {
+      "fact": "中文：出租车停在 Shedung 医院时 Kadam 猛地惊醒，意识到自己在车上睡着了并做了噩梦。",
+      "anchor": "Kadam jerked awake as the cab came to a halt.",
+      "start": 241,
+      "end": 286
+    },
+    {
+      "fact": "中文：Shinde 领 Kadam 穿过医院走廊，来到门牌写着“Ranjit Singh, GM (Materials)”的办公室。",
+      "anchor": "He led Kadam through the hospital corridors, to a door with a plaque that read ‘Ranjit Singh, GM (Materials)’.",
+      "start": 916,
+      "end": 1026
+    },
+    {
+      "fact": "中文：Ranjit Singh 报告上个月盘点发现医院物资持续被盗，吗啡、琥珀胆碱、苯巴比妥、氯化钾、环氧乙烷和氟烷等危险药品失踪。",
+      "anchor": "Dangerous substances like morphine, succinylcholine, phenobarbital, potassium chloride, ethylene oxide and halothane have gone missing.",
+      "start": 2110,
+      "end": 2245
+    },
+    {
+      "fact": "中文：Kadam 听到琥珀胆碱和氯化钾后起了兴趣，追问了一句。",
+      "anchor": "‘Did you say succinylcholine and potassium chloride?’ asked Kadam, intrigued.",
+      "start": 2298,
+      "end": 2375
+    },
+    {
+      "fact": "中文：Singh 说出内部董事会四名医生中包含 Rajurkar，Kadam 惊讶地追问，因他以为 Rajurkar 已不在医院。",
+      "anchor": "‘Rajurkar!’ exclaimed Kadam.",
+      "start": 2698,
+      "end": 2726
+    },
+    {
+      "fact": "中文：Kadam 让 Shinde 派组查过去三个月仓库门禁日志和库存记录，并要求封库、无 Singh 签字不得进出。",
+      "anchor": "JCP Shinde will arrange for a team to go through your access logs, your inventory records, everyone who has entered that store in the last three months.",
+      "start": 3131,
+      "end": 3283
+    },
+    {
+      "fact": "中文：Kadam 扳着手指逐条列出 Rajurkar 涉案的九条线索。",
+      "anchor": "He counted on his fingers as he listed them.",
+      "start": 3658,
+      "end": 3702
+    },
+    {
+      "fact": "中文：Shinde 接到电话告知 Sarla 在 Rajurkar 的诊所被发现昏迷并被送医，Kadam 手里的塑料咖啡杯落地。",
+      "anchor": "She was found unconscious at Rajurkar’s clinic. Rushed to the hospital.",
+      "start": 5156,
+      "end": 5227
+    }
+  ],
+  "relationships": [
+    {
+      "description": "中文：Shinde 是 JCP，Kadam 是孟买警方的顾问。",
+      "anchor": "I’m JCP Shinde and this is Prakash Kadam, consultant with Mumbai Police.",
+      "start": 1172,
+      "end": 1244
+    },
+    {
+      "description": "中文：Ranjit Singh 负责 Shedung 医院的采购、储存和监控，管理六万余种物品。",
+      "anchor": "I am responsible for purchasing, storing and monitoring over sixty thousand unique items.",
+      "start": 1472,
+      "end": 1561
+    },
+    {
+      "description": "中文：医院内部董事会由四名资深医生组成：Naresh Guleria、Alok Gangadhar、Neelam Bhartiya、Piyush Rajurkar。",
+      "anchor": "an internal board comprising four senior doctors",
+      "start": 2559,
+      "end": 2607
+    },
+    {
+      "description": "中文：Rajurkar 是 Sarla 的雇主。",
+      "anchor": "he was Sarla’s employer",
+      "start": 3709,
+      "end": 3732
+    },
+    {
+      "description": "中文：Rajurkar 是眼科医生。",
+      "anchor": "he’s an eye surgeon",
+      "start": 3739,
+      "end": 3758
+    },
+    {
+      "description": "中文：Rajurkar 是 Dippy Patel 陪侍服务的客户。",
+      "anchor": "he’s a client of Dippy Patel’s escort service",
+      "start": 3767,
+      "end": 3812
+    },
+    {
+      "description": "中文：Rajurkar 是向媒体泄料的 Bhosale 的导师。",
+      "anchor": "he was a mentor to Bhosale, the chap who leaked the story to the press",
+      "start": 3883,
+      "end": 3953
+    },
+    {
+      "description": "中文：Harry Bhavnani 是 Rajurkar 的前妻。",
+      "anchor": "Harry Bhavnani, his ex-wife",
+      "start": 4020,
+      "end": 4047
+    },
+    {
+      "description": "中文：Harry Bhavnani、Tanmoy Adhikari、Rajita Jalan 都曾先后是 Rajurkar 的病人。",
+      "anchor": "all of them were his patients at one time or another",
+      "start": 4079,
+      "end": 4131
+    },
+    {
+      "description": "中文：Rajurkar 与 Harry Bhavnani 用的是同一个兽医。",
+      "anchor": "he uses the same vet as Harry Bhavnani",
+      "start": 4140,
+      "end": 4178
+    }
+  ],
+  "numbers": [
+    {
+      "value": "中文：第 77 章。",
+      "anchor": "Chapter 77",
+      "start": 0,
+      "end": 10
+    },
+    {
+      "value": "中文：六万余种物品。",
+      "anchor": "over sixty thousand unique items",
+      "start": 1528,
+      "end": 1560
+    },
+    {
+      "value": "中文：四名资深医生。",
+      "anchor": "four senior doctors",
+      "start": 2588,
+      "end": 2607
+    },
+    {
+      "value": "中文：上个月做了库存盘点。",
+      "anchor": "last month we did a stock reconciliation",
+      "start": 1703,
+      "end": 1743
+    },
+    {
+      "value": "中文：清查范围是过去三个月进入仓库的人。",
+      "anchor": "the last three months",
+      "start": 3261,
+      "end": 3282
+    },
+    {
+      "value": "中文：九条线索。",
+      "anchor": "Nine. Somehow I don’t think that’s the end of the list.",
+      "start": 4323,
+      "end": 4378
+    },
+    {
+      "value": "中文：仍有一根手指蜷着（暗示清单还没完）。",
+      "anchor": "one finger still folded",
+      "start": 4297,
+      "end": 4320
+    },
+    {
+      "value": "中文：几分钟后两人在食堂喝咖啡。",
+      "anchor": "a few minutes later",
+      "start": 3596,
+      "end": 3615
+    }
+  ]
+}

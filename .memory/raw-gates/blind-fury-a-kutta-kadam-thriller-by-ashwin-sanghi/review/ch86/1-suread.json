@@ -1,0 +1,99 @@
+{
+  "chapter": "ch86",
+  "facts": [
+    {
+      "fact": "Kadam 让 Taloja 监狱的老友狱警破例安排无隔栏探视，与 Bhau Patil 隔着桌子对坐。",
+      "anchor": "The jailer at Taloja was an old friend of Kadam’s and had made an exception at his request.",
+      "start": 256,
+      "end": 347
+    },
+    {
+      "fact": "Patil 咳嗽后朝 Kadam 脸上吐了一口痰，并骂他与情人毁了 Sarla 的人生。",
+      "anchor": "Then he coughed, spat and sent a glob of phlegm flying—right into Kadam’s face.",
+      "start": 1142,
+      "end": 1221
+    },
+    {
+      "fact": "Kadam 不躲不闪，掏出手帕慢慢擦掉脸上的唾沫，把脏手帕丢在两人之间的地上。",
+      "anchor": "He drew out his handkerchief, wiped the spittle from his face unhurriedly and let the soiled cloth drop to the floor between them.",
+      "start": 1536,
+      "end": 1666
+    },
+    {
+      "fact": "Patil 威胁说出狱后要让自己的人轮奸 Kadam。",
+      "anchor": "I’ll have my men gang-rape you.",
+      "start": 1782,
+      "end": 1813
+    },
+    {
+      "fact": "Kadam 回击说 Patil 哪儿也去不了，Subbu Pillai 办的案子无懈可击。",
+      "anchor": "‘Keep dreaming, Bhau. You’re not going anywhere. Subbu Pillai made sure of that. His case against you was airtight.’",
+      "start": 1952,
+      "end": 2068
+    },
+    {
+      "fact": "Patil 说 Pillai 并不像看上去那么干净，手里秘密比停尸房还多，等他开口 Pillai 就完了。",
+      "anchor": "‘Pillai? That bastard’s not as clean as he looks. He’s got more skeletons than the morgue.",
+      "start": 2109,
+      "end": 2199
+    },
+    {
+      "fact": "Patil 对 Kadam 提出的交易大笑，骂他疯了，称宁可烂在这鬼地方也不跟他做交易。",
+      "anchor": "‘You’ll help me?’ Patil burst out laughing. ‘Are you out of your motherfucking mind? I’d rather rot in this shithole than cut a deal with you.",
+      "start": 2976,
+      "end": 3118
+    },
+    {
+      "fact": "Kadam 不再回应，确认 Bhau 手上有 Pillai 的把柄（虽尚不足以当筹码），认定愤怒会让他开口，只需等待。",
+      "anchor": "Because now he knew something for certain—Bhau had dirt on Pillai. Maybe not enough to use as leverage yet, but Bhau was angry … and anger had a way of loosening tongues.\n\n\nAll Kadam had to do was wait.",
+      "start": 3244,
+      "end": 3446
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Bhau Patil 按血缘是 Sarla 的同父/同母兄弟（half-brother），因此法律意义上是 Kadam 的姻亲（brother-in-law）；Sarla 死后他是 Kadam 除 Ketul 外最亲的在世亲属。",
+      "anchor": "was technically his brother-in-law—Sarla’s half-brother—and after her death, his closest living relative apart from Ketul.",
+      "start": 512,
+      "end": 634
+    },
+    {
+      "description": "Taloja 的狱警是 Kadam 的老朋友，应 Kadam 请求破例让他们无隔栏见面。",
+      "anchor": "an old friend of Kadam’s and had made an exception at his request.",
+      "start": 281,
+      "end": 347
+    },
+    {
+      "description": "Subbu Pillai 对 Patil 提起的案子证据无懈可击，是 Patil 出不去的原因。",
+      "anchor": "His case against you was airtight.",
+      "start": 2033,
+      "end": 2067
+    },
+    {
+      "description": "Patil 指 Pillai 表里不一、握有大量不可告人的秘密。",
+      "anchor": "He’s got more skeletons than the morgue.",
+      "start": 2159,
+      "end": 2199
+    },
+    {
+      "description": "Patil 认为 Kadam 和他的年轻情人害死了 Sarla：若没有他们，Sarla 还活着。",
+      "anchor": "She’d still be alive if it weren’t for you and that toy-boy lover of yours.",
+      "start": 1318,
+      "end": 1393
+    }
+  ],
+  "numbers": [
+    {
+      "value": "Chapter 86（章号；下一行正文另标 86）",
+      "anchor": "Chapter 86",
+      "start": 0,
+      "end": 10
+    },
+    {
+      "value": "the months inside（入狱数月，未给出具体月数）",
+      "anchor": "the months inside",
+      "start": 827,
+      "end": 844
+    }
+  ]
+}

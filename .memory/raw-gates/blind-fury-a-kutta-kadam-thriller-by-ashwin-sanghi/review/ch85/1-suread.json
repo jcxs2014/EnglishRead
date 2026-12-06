@@ -1,0 +1,117 @@
+{
+  "chapter": "ch85",
+  "facts": [
+    {
+      "fact": "Shinde 向 Kadam 汇报 Malini 用登机牌造假一事；Kadam 说人们变精明了，他们得保持更敏锐。",
+      "anchor": "‘People are getting smarter. We’ll have to stay sharper,’ said Kadam, staring out the window. Shinde had just filled him in on Malini’s deception with the boarding passes.",
+      "start": 22,
+      "end": 193
+    },
+    {
+      "fact": "Kadam 给 Shinde 看自己潜入 Rajurkar 诊所时拍下的日记照片。",
+      "anchor": "‘Pictures I took of Rajurkar’s diary when I broke into his clinic.’",
+      "start": 725,
+      "end": 792
+    },
+    {
+      "fact": "Kadam 说 Rajurkar 在 Bhavnani 被杀时正在英国参加医学会议，在 Jalan 死时正在 Haridwar 为其兄办丧事，时间线上不像凶手。",
+      "anchor": "Rajurkar was attending a medical conference in the UK when Bhavnani was killed. And he was in Haridwar for his elder brother’s last rites when Jalan died.",
+      "start": 1083,
+      "end": 1237
+    },
+    {
+      "fact": "在兽医诊所，Kadam 当面说出 Harry Bhavnani 和 Dr Piyush Rajurkar 两个名字，观察 Ursekar 的反应。",
+      "anchor": "‘Harry Bhavnani. And Dr Piyush Rajurkar.’",
+      "start": 2145,
+      "end": 2186
+    },
+    {
+      "fact": "Ursekar 镇定地回答：他给 Harry 的拉布拉多 James 看过病，Harry 死后收养了这只狗。",
+      "anchor": "I treated his Labrador, James. I’ve actually adopted the dog after his death.",
+      "start": 2307,
+      "end": 2384
+    },
+    {
+      "fact": "Kadam 走到冷藏药品柜前，指着一瓶药问 Succinylcholine 的用途，Ursekar 答是用于短时制动动物的麻痹剂。",
+      "anchor": "‘What’s Succinylcholine used for?’ he asked, pointing to a bottle.",
+      "start": 2880,
+      "end": 2946
+    },
+    {
+      "fact": "回到车上，Shinde 报告 Kunwar 也被排除：他住店铺楼上，出门必带随从乘黑色丰田 Vellfire，案发日期的 FASTag 通行记录无异常。",
+      "anchor": "We checked the vehicle’s FASTag toll records for the dates of the murders.",
+      "start": 4416,
+      "end": 4490
+    },
+    {
+      "fact": "结尾 Kadam 让 Shinde 把他送到最近的地铁站，说有一件私事要处理，语气低落。",
+      "anchor": "‘Drop me at the nearest metro station,’ Kadam said. His voice had dipped.",
+      "start": 4816,
+      "end": 4889
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Shinde 是 Kadam 的搭档/下属，向 Kadam 汇报 Malini 造假登机牌的情况。",
+      "anchor": "Shinde had just filled him in on Malini’s deception with the boarding passes.",
+      "start": 116,
+      "end": 193
+    },
+    {
+      "description": "Kadam 曾擅自潜入 Rajurkar 的诊所并拍摄其日记。",
+      "anchor": "Pictures I took of Rajurkar’s diary when I broke into his clinic",
+      "start": 726,
+      "end": 790
+    },
+    {
+      "description": "Ursekar 是兽医，曾治疗 Harry Bhavnani 的拉布拉多犬 James，并在 Harry 死后收养了它。",
+      "anchor": "I treated his Labrador, James. I’ve actually adopted the dog after his death.",
+      "start": 2307,
+      "end": 2384
+    },
+    {
+      "description": "Ursekar 也为 Rajurkar 的德国牧羊犬 Sultan 看病，称与 Rajurkar 仅限职业关系。",
+      "anchor": "I treat his German Shepherd, Sultan.",
+      "start": 2418,
+      "end": 2454
+    },
+    {
+      "description": "Rajurkar 有哥哥，哥哥去世后他去 Haridwar 参加葬礼办丧事。",
+      "anchor": "he was in Haridwar for his elder brother’s last rites when Jalan died",
+      "start": 1167,
+      "end": 1236
+    },
+    {
+      "description": "Ursekar 是 Kadam 和 Shinde 上门问询的兽医。",
+      "anchor": "Ursekar was at the sink, washing his hands.",
+      "start": 1758,
+      "end": 1801
+    },
+    {
+      "description": "Kunwar 住在自己的店铺楼上。",
+      "anchor": "He lives right above his shop.",
+      "start": 4253,
+      "end": 4283
+    }
+  ],
+  "numbers": [
+    {
+      "value": "85（章号）",
+      "anchor": "Chapter 85",
+      "start": 0,
+      "end": 10
+    },
+    {
+      "value": "two（两名，指 Harry Bhavnani 与 Rajurkar）",
+      "anchor": "two individuals",
+      "start": 1989,
+      "end": 2004
+    },
+    {
+      "value": "a few minutes（几分钟后）",
+      "anchor": "A few minutes later",
+      "start": 1714,
+      "end": 1733
+    }
+  ]
+}

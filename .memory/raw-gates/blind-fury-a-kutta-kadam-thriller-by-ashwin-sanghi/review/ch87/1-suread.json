@@ -1,0 +1,183 @@
+{
+  "chapter": "ch87",
+  "facts": [
+    {
+      "fact": "Kadam 傍晚回到公寓，Ketul 说他总算没把 Bhau Patil 杀掉，松了口气；她问这趟探监有没有学到有用的东西。",
+      "anchor": "‘Oh good, you made it back without murdering Bhau Patil,’ Ketul said when Kadam walked into the apartment later that evening.",
+      "start": 22,
+      "end": 147
+    },
+    {
+      "fact": "Kadam 提出把全部受害者和嫌疑人列出来、逐一划掉不可能是凶手的人，并问 Ketul 要不要一起做；Ketul 拿起马克笔站到白板边。",
+      "anchor": "‘I’m going to list all the victims and suspects and try knocking off the suspects who can’t possibly be the killers. You in?’",
+      "start": 567,
+      "end": 692
+    },
+    {
+      "fact": "Kadam 按被害顺序报出六名死者的姓名与细节，Ketul 写完，两人一起看写满六名受害者信息的白板。",
+      "anchor": "Kadam listed the names and details of the murder victims, in the sequence in which they had been killed.",
+      "start": 809,
+      "end": 913
+    },
+    {
+      "fact": "Kadam 闭眼报出全部涉案人名单（其中包含他的妻子 Sarla），Ketul 写下最后一行时手抖、眼泪涌出，抹掉并转脸不想让他看见。",
+      "anchor": "Ketul’s hand shook as she wrote the last line. Tears welled up in her eyes, but she brushed them away, turning her face so that Kadam wouldn’t notice.",
+      "start": 3003,
+      "end": 3153
+    },
+    {
+      "fact": "Kadam 逐条排除有不在场证明的人：Kunwar 的 FASTag 记录、Tara Mishra 案发时在医院、Salman Haider 当天在迪拜；每排除一个 Ketul 就划掉一个名字。",
+      "anchor": "‘Kunwar’s FASTag records clear him. Tara Mishra was in the hospital when Dippy Patel was killed. Salman Haider was in Dubai that day.",
+      "start": 3915,
+      "end": 4048
+    },
+    {
+      "fact": "Kadam 用刻意平板的语气说 Sarla 在 Dippy 被杀时正在住院；Ketul 听到这个名字身体一僵，Kadam 道歉说必须这么做。",
+      "anchor": "‘Sarla … was in hospital when Dippy was killed.’",
+      "start": 4549,
+      "end": 4597
+    },
+    {
+      "fact": "Ketul 退开看板，总结说完全没有不在场证明的只剩 Deven Bhoir、Malini Yadav、Subbu Pillai 和 Vasant Ursekar 四人。",
+      "anchor": "‘Basically Deven Bhoir, Malini Yadav, Subbu Pillai and Vasant Ursekar.’",
+      "start": 5003,
+      "end": 5074
+    },
+    {
+      "fact": "Kadam 用 Body Lab 的出勤打印件说明 Bhoir 打卡记录毫无缺口、不可能抽空杀人；随后说不排除 Ursekar，但决定先去会一会这对情侣 Bhoir 和 Malini。",
+      "anchor": "Kadam shook his head. ‘Not yet. But first, I think it’s time we had a chat with the love birds—Bhoir and Malini.’",
+      "start": 6980,
+      "end": 7093
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Oswald Xavier 是 Bhavnani 与 Tara Mishra 的毒品供应者，也给 Coffee Shack 供货，是 Kunwar 的拆家，曾与 Deven Bhoir 打架。",
+      "anchor": "Oswald Xavier: Bhavnani’s and Tara Mishra’s drug supplier; also supplier to Coffee Shack; Kunwar’s pusher; had fight with Deven Bhoir.",
+      "start": 1139,
+      "end": 1273
+    },
+    {
+      "description": "Brijesh Kunwar 是 Bhagalpur 致盲案受害者，通过 Xavier 这类人向上层社会供毒。",
+      "anchor": "Brijesh Kunwar: victim of Bhagalpur Blindings; supplies drugs to high society through Xavier and others like him.",
+      "start": 1275,
+      "end": 1388
+    },
+    {
+      "description": "Deven Bhoir 是 Bhavnani 的教练、Xavier 的仇人、Malini Yadav 的男友。",
+      "anchor": "Deven Bhoir: Bhavnani’s trainer; Xavier’s enemy; boyfriend to Malini Yadav.",
+      "start": 1390,
+      "end": 1465
+    },
+    {
+      "description": "Malini Yadav 是 Bhoir 的女友、Dippy 中介公司的模特兼陪侍，Tanmoy Adhikari 曾是她的客户，与 Bhavnani 关系友好，可能牵涉 Jalan。",
+      "anchor": "Malini Yadav: Bhoir’s girlfriend; model/escort in Dippy’s agency; Tanmoy Adhikari was her client; had been friendly with Bhavnani; possibly Jalan.",
+      "start": 1467,
+      "end": 1613
+    },
+    {
+      "description": "Tara Mishra（又名 Rita Sharma）是塔罗牌师，为 Bhavnani、Natrajan、Jalan 等客户做仪式，是 Yusuf Farooqui 的前任，涉嫌杀害自己的孩子。",
+      "anchor": "Tara Mishra a.k.a. Rita Sharma: tarot card reader; obsessed with eyes; conducts rituals for clients such as Bhavnani, Natrajan and Jalan; Yusuf Farooqui’s ex; suspected of killing her child.",
+      "start": 1615,
+      "end": 1805
+    },
+    {
+      "description": "Salman Haider 是 Yusuf Farooqui 的哈瓦拉（地下汇款）操盘手，是 Kunwar 与 Farooqui 之间的中间人。",
+      "anchor": "Salman Haider: hawala operator for Yusuf Farooqui; intermediary between Kunwar and Farooqui.",
+      "start": 1950,
+      "end": 2042
+    },
+    {
+      "description": "Yusuf Farooqui 是迪拜的黑帮头目、Tara Mishra 的前任，投资 Natrajan、Jalan、Adhikari 的公司以便洗钱或分销毒品。",
+      "anchor": "Yusuf Farooqui: mafia don in Dubai; Tara Mishra’s ex; investor in Natrajan’s, Jalan’s and Adhikari’s companies to use them as laundromats—or possible drug distribution.",
+      "start": 2044,
+      "end": 2212
+    },
+    {
+      "description": "Piyush Rajurkar 是眼科医生，为 Harry Bhavnani、Anjali Shah、Rajita Jalan、Tanmoy Adhikari 看病，能取得眼科手术器械与化学品，也是 Dippy Patel 陪侍公司的客户。",
+      "anchor": "Piyush Rajurkar: eye surgeon; doctor to Harry Bhavnani, Anjali Shah, Rajita Jalan, Tanmoy Adhikari; access to eye surgery tools and chemicals; also a client of Dippy Patel’s escort service.",
+      "start": 2214,
+      "end": 2403
+    },
+    {
+      "description": "Anjali Shah 是 Harry Bhavnani 的前妻，也是受虐者。",
+      "anchor": "Anjali Shah: Harry Bhavnani’s ex-wife; victim of abuse.",
+      "start": 2405,
+      "end": 2460
+    },
+    {
+      "description": "Rajita Jalan 是 K.J. Schools 的董事长、Kailash Jalan 的遗孀，可能知道丈夫的恋童行为。",
+      "anchor": "Rajita Jalan: chairperson, K.J. Schools; widow of Kailash Jalan; possibly knew of her husband’s paedophilia.",
+      "start": 2462,
+      "end": 2570
+    },
+    {
+      "description": "Sejal Savani 是 Coffee Shack 的财务总监、Adhikari 的情人，为 Coffee Shack 从 YFH 筹集资金。",
+      "anchor": "Sejal Savani: CFO, Coffee Shack; Adhikari’s lover; raised money for Coffee Shack from YFH.",
+      "start": 2572,
+      "end": 2662
+    },
+    {
+      "description": "Shrishti Gupta 是学生，是 Kailash Jalan 恋童行为的受害者。",
+      "anchor": "Shrishti Gupta: student; victim of Kailash Jalan’s paedophilia.",
+      "start": 2664,
+      "end": 2727
+    },
+    {
+      "description": "Vasant Ursekar 是兽医，给 Bhavnani 和 Rajurkar 的狗看病，拥有注射棒，存有凶案所用化学品，并收养了 Bhavnani 的狗 James。",
+      "anchor": "Vasant Ursekar: vet; treats Bhavnani’s and Rajurkar’s dogs; owns a jabstick; stocks chemicals that were used in the murders; adopted James, Bhavnani’s dog.",
+      "start": 2729,
+      "end": 2884
+    },
+    {
+      "description": "Sarla（又名 Sarika）是 Kadam 分居的妻子，曾为 Rajurkar 工作，杀了 Momuma 和 Deva，并试图杀 Kadam。",
+      "anchor": "Sarla a.k.a. Sarika: Kadam’s estranged wife; worked for Rajurkar; killed Momuma and Deva; attempted to kill Kadam.",
+      "start": 2886,
+      "end": 3000
+    },
+    {
+      "description": "Subbu Pillai 是公诉检察官，在 Vasai 被监控拍到，手机信号出现在三个地点。",
+      "anchor": "Subbu Pillai: public prosecutor; spotted on CCTV at Vasai; phone pinged at three locations.",
+      "start": 1807,
+      "end": 1898
+    }
+  ],
+  "numbers": [
+    {
+      "value": "章节标题 Chapter 87",
+      "anchor": "Chapter 87",
+      "start": 0,
+      "end": 10
+    },
+    {
+      "value": "六名死者",
+      "anchor": "all six victims",
+      "start": 995,
+      "end": 1010
+    },
+    {
+      "value": "手机信号出现在三个地点",
+      "anchor": "phone pinged at three locations",
+      "start": 1866,
+      "end": 1897
+    },
+    {
+      "value": "Malini 与四名受害者有牵连",
+      "anchor": "She’s tangled up with four of the victims",
+      "start": 6272,
+      "end": 6313
+    },
+    {
+      "value": "Subbu 的手机出现在三处案发地附近",
+      "anchor": "It puts him near three of the scenes—Jalan, Natrajan, Adhikari",
+      "start": 6092,
+      "end": 6154
+    },
+    {
+      "value": "另外三起凶案",
+      "anchor": "But the other three murders?",
+      "start": 6156,
+      "end": 6184
+    }
+  ]
+}

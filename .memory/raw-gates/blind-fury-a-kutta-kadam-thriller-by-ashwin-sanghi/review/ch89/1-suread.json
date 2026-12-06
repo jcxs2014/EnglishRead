@@ -1,0 +1,123 @@
+{
+  "chapter": "ch89",
+  "facts": [
+    {
+      "fact": "Sawant 在犯罪科办公室让键盘前的分局长把屏幕放大，盯住一只眼睛下方的名字，读出后神色一变，随即掏出手机打给 Kadam，说“你需要看看这个”。",
+      "anchor": "Sawant stood, stepped closer to the screen, and read the name under his breath. Something shifted in his expression. Then he pulled out his phone and made a call.",
+      "start": 443,
+      "end": 605
+    },
+    {
+      "fact": "此时距 Rane 在 Lonavala 找到 Kadam 已近六周；Kadam 坐在小餐桌旁陪 Ketul，她的笔记本在跑她训练的 AI 模型，用来找受害者与嫌疑人之间的交叉联系，但结果只有松散的线索和间接重合，不足定罪。",
+      "anchor": "Ketul’s laptop hummed quietly while running the AI model she’d trained to look for cross-links between the victims and suspects. The results so far had been underwhelming—loose threads, circumstantial overlaps; nothing you could hang a conviction on.",
+      "start": 793,
+      "end": 1043
+    },
+    {
+      "fact": "Sawant 报告：Tara Mishra 板上多数名字只是普通客户（塔罗、占星、Abhishek 预约），但他们查到一个名字——Bhau Patil，就刻在一只银眼下方，并向她常去的庙里祭司核实，有人以他的名义做过一场无声张的 pooja。",
+      "anchor": "His name’s on the board—etched right under one of the silver eyes. And we confirmed with the priest at the mandir she uses. A pooja was done in his name. Quiet affair. No paper trail.",
+      "start": 2060,
+      "end": 2243
+    },
+    {
+      "fact": "Sawant 说那场 pooja 是平息 Shani 的 Navagraha 仪式，供油灯、施芝麻等一整套。",
+      "anchor": "‘Shani pacification, apparently. Navagraha ritual, oil diya, sesame daan, the works.’",
+      "start": 2298,
+      "end": 2383
+    },
+    {
+      "fact": "Kadam 挂断与 Sawant 的通话后向 Ketul 简报，骂道 Bhau Patil 到处冒出来，并懊恼自己还傻乎乎地主动联系过他。",
+      "anchor": "Kadam ended the call with Sawant and quickly briefed Ketul. ‘That haraamkhor Bhau Patil turns up everywhere,’ he said. ‘And like a fool, I actually reached out to him!",
+      "start": 2386,
+      "end": 2553
+    },
+    {
+      "fact": "Ketul 反驳说联系过 Tara Mishra 不等于参与谋杀，也许只是运势不顺想改运；Kadam 板脸问她到底站哪一边。",
+      "anchor": "Kadam gave her an appalled look. ‘Whose side are you on? Mine or his?’",
+      "start": 2788,
+      "end": 2858
+    },
+    {
+      "fact": "Kadam 起身踱步，提出那块板可能不是装饰而是有用的东西：一本账、一张仪式地图，每只眼代表她自认为做过能量工作的人；若其中三个名字已死，其余的人可能是目标，也可能是受益者。",
+      "anchor": "‘A ledger. A ritual map. Every eye is someone she believes she’s performed energy work on. And if three of the names ended up dead …’",
+      "start": 3336,
+      "end": 3469
+    },
+    {
+      "fact": "Kadam 再打给 Sawant，要求把板上所有名字（活着与已死的）全部重查：是谁、在哪、自她点灯以来有没有出事；随后他问 Ketul，若有人真相信自己能“祈求”一场谋杀会怎样，Ketul 低声问“像诅咒？”，Kadam 点头。",
+      "anchor": "‘What if someone truly believes they can invoke a murder?’",
+      "start": 3860,
+      "end": 3918
+    }
+  ],
+  "relationships": [
+    {
+      "fact": "Sawant 是 Kadam 的下属，打电话向 Kadam 汇报并说“你需要看看这个”。",
+      "anchor": "‘Sir,’ he said quietly to Kadam. ‘You need to see this.’",
+      "start": 608,
+      "end": 664
+    },
+    {
+      "fact": "Kadam 此前指派 Usgaonkar 追查板上钉着的每一个名字。",
+      "anchor": "‘Well, you’d asked Usgaonkar to follow up on every name pinned on that board.",
+      "start": 1402,
+      "end": 1479
+    },
+    {
+      "fact": "Rane 在 Lonavala 追踪到 Kadam。",
+      "anchor": "almost six weeks after Rane had traced him in Lonavala",
+      "start": 737,
+      "end": 791
+    },
+    {
+      "fact": "Tara Mishra 的板上，Bhau Patil 的名字就刻在一只银眼下方。",
+      "anchor": "His name’s on the board—etched right under one of the silver eyes.",
+      "start": 2060,
+      "end": 2126
+    },
+    {
+      "fact": "Sawant 一方与她常去的庙里祭司核实过。",
+      "anchor": "we confirmed with the priest at the mandir she uses",
+      "start": 2131,
+      "end": 2182
+    },
+    {
+      "fact": "Ketul 叫 Kadam“Baba”，声明自己始终站在他这边。",
+      "anchor": "‘Baba, don’t be ridiculous! You know I’m always on your side.",
+      "start": 2861,
+      "end": 2922
+    },
+    {
+      "fact": "Sawant 让键盘前的分局长移动、放大画面。",
+      "anchor": "The sub-inspector at the keyboard hesitated.",
+      "start": 343,
+      "end": 387
+    }
+  ],
+  "numbers": [
+    {
+      "fact": "第 89 章（章节号原文）",
+      "anchor": "Chapter 89",
+      "start": 0,
+      "end": 10
+    },
+    {
+      "fact": "89（章内页首编号）",
+      "anchor": "\n\n89\n",
+      "start": 15,
+      "end": 20
+    },
+    {
+      "fact": "将近六周（almost six weeks）",
+      "anchor": "almost six weeks",
+      "start": 737,
+      "end": 753
+    },
+    {
+      "fact": "三个名字（三个死者）",
+      "anchor": "three of the names",
+      "start": 3434,
+      "end": 3452
+    }
+  ]
+}

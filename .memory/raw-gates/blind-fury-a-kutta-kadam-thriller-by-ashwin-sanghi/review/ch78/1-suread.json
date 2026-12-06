@@ -1,0 +1,153 @@
+{
+  "chapter": "ch78",
+  "facts": [
+    {
+      "fact": "中文：卡达姆站在昌丹瓦迪电气火葬场的人流中一动不动，盯着萨拉的遗体寻找生命迹象。",
+      "anchor": "He stood still, isolated in the bustle of Chandanwadi Electric Crematorium",
+      "start": 114,
+      "end": 188
+    },
+    {
+      "fact": "中文：凯图尔低声喊“Baba”，卡达姆握住她的手轻轻拍着，却一句话也说不出来。",
+      "anchor": "He clasped Ketul’s hand and gently patted it",
+      "start": 1050,
+      "end": 1094
+    },
+    {
+      "fact": "中文：萨万特告诉卡达姆萨拉是自杀——拉朱尔卡的秘书南希傍晚发现她脸朝下趴在诊所接待处地板上、浸在自己的呕吐物里；她用早上打扫用的钥匙自己开门，打开药柜吞下致命混合药物。",
+      "anchor": "Sawant shook his head. ‘Suicide. Rajurkar’s secretary, Nancy, found her in the evening.",
+      "start": 1860,
+      "end": 1947
+    },
+    {
+      "fact": "中文：萨万特说监控拍到萨拉在午夜前自己进入诊所，从她未洗澡、衣服脏判断她离开医院后一直在躲藏、露宿街头。",
+      "anchor": "CCTV caught her letting herself into the clinic just before midnight.",
+      "start": 2271,
+      "end": 2340
+    },
+    {
+      "fact": "中文：萨万特在申德点头后，把装在证物袋里的遗书交给卡达姆；遗书中萨拉承认自己杀人——趁德瓦睡觉时割开了他的喉咙。",
+      "anchor": "So one night, while he was sleeping, I slit his throat.",
+      "start": 3714,
+      "end": 3769
+    },
+    {
+      "fact": "中文：卡达姆看完遗书后自责，想如果自己没和阿里安一起背叛萨拉，萨拉和阿里安可能都还活着。",
+      "anchor": "If only I hadn’t betrayed her with Aryan.",
+      "start": 5275,
+      "end": 5316
+    },
+    {
+      "fact": "中文：拉内通知可以火化，卡达姆抚摸萨拉的脸道别；凯图尔抱住萨拉的脚不肯放手，遗体随推车滑入炉膛，厚重金属门关上。",
+      "anchor": "as the trolley bearing Sarla’s body glided along its rails into the furnace",
+      "start": 6192,
+      "end": 6267
+    },
+    {
+      "fact": "中文：南希把一条串着单颗玻璃珠（邪恶之眼）的细银手链交给卡达姆，卡达姆把珠子攥进衣袋，决定明天再说。",
+      "anchor": "She handed him a bracelet—a delicate silver chain",
+      "start": 7435,
+      "end": 7484
+    }
+  ],
+  "relationships": [
+    {
+      "description": "中文：凯图尔是萨拉与卡达姆的女儿（遗书称她“我最亲爱的女儿”）。",
+      "anchor": "Goodbye, my dearest daughter.",
+      "start": 4833,
+      "end": 4862
+    },
+    {
+      "description": "中文：萨万特是从巴特那赶来、只早到几小时的警官。",
+      "anchor": "having arrived from Patna just a few hours earlier",
+      "start": 1639,
+      "end": 1689
+    },
+    {
+      "description": "中文：南希是拉朱尔卡医生的秘书。",
+      "anchor": "‘I’m Nancy, Dr Rajurkar’s secretary,’",
+      "start": 7066,
+      "end": 7103
+    },
+    {
+      "description": "中文：萨拉即萨里卡，曾以萨里卡的身份在拉朱尔卡的诊所工作。",
+      "anchor": "Sarika used to work with us … I mean Sarla.",
+      "start": 7115,
+      "end": 7158
+    },
+    {
+      "description": "中文：德瓦起初叫萨拉“didi”，巴乌入狱后转而骚扰、索要好处。",
+      "anchor": "The bastard used to call me ‘didi’ initially.",
+      "start": 3506,
+      "end": 3551
+    },
+    {
+      "description": "中文：卡达姆曾与阿里安一起背叛萨拉。",
+      "anchor": "If only I hadn’t betrayed her with Aryan.",
+      "start": 5275,
+      "end": 5316
+    },
+    {
+      "description": "中文：萨拉最后一天持刀扑向卡达姆，中途力气耗尽，被卡达姆制服。",
+      "anchor": "The fight drained out of me halfway, and that was all he needed to overpower me.",
+      "start": 4427,
+      "end": 4507
+    },
+    {
+      "description": "中文：拉内替卡达姆加急办完尸检并结案，使萨拉当天得以火化。",
+      "anchor": "Thanks for pushing the post-mortem through in record time",
+      "start": 6608,
+      "end": 6665
+    },
+    {
+      "description": "中文：火葬现场除卡达姆与凯图尔外，只有拉内、申德、萨万特、希罗德尔卡和邻居德赛医生。",
+      "anchor": "Rane, Shinde, Sawant, Shirodkar and their neighbour—Dr Desai",
+      "start": 5630,
+      "end": 5690
+    },
+    {
+      "description": "中文：萨拉在遗书中说，有些夜晚她也想杀死丈夫（卡达姆）。",
+      "anchor": "There were nights I wanted your father dead too",
+      "start": 3891,
+      "end": 3938
+    }
+  ],
+  "numbers": [
+    {
+      "value": "中文：不到二十岁（凯图尔被母亲抛下时的年纪）。",
+      "anchor": "barely twenty",
+      "start": 3307,
+      "end": 3320
+    },
+    {
+      "value": "中文：六年（凯图尔没有母亲的年数）。",
+      "anchor": "six years without a mother",
+      "start": 3335,
+      "end": 3361
+    },
+    {
+      "value": "中文：两起谋杀（萨拉自称犯下的）。",
+      "anchor": "two murders",
+      "start": 3453,
+      "end": 3464
+    },
+    {
+      "value": "中文：午夜前（萨拉进入诊所的时间）。",
+      "anchor": "just before midnight",
+      "start": 2319,
+      "end": 2339
+    },
+    {
+      "value": "中文：几小时前（萨万特从巴特那抵达）。",
+      "anchor": "a few hours earlier",
+      "start": 1670,
+      "end": 1689
+    },
+    {
+      "value": "中文：单颗玻璃珠（手链上的）。",
+      "anchor": "a single glass bead",
+      "start": 7528,
+      "end": 7547
+    }
+  ]
+}

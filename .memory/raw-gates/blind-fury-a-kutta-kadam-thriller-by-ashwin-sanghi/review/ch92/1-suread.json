@@ -1,0 +1,117 @@
+{
+  "chapter": "ch92",
+  "facts": [
+    {
+      "fact": "Shinde 走进 Kadam 的公寓，此时 Ketul 刚汇报完 Chandak Chemicals 惨案没多久。",
+      "anchor": "said Shinde, stepping into Kadam’s flat just minutes after Ketul had finished her briefing on the Chandak Chemicals tragedy",
+      "start": 81,
+      "end": 204
+    },
+    {
+      "fact": "Kadam 阴沉地回答自己确实见了鬼，而且确切地说是二十个。",
+      "anchor": "‘I have,’ said Kadam grimly. ‘Twenty of them, to be precise.’",
+      "start": 208,
+      "end": 269
+    },
+    {
+      "fact": "Shinde 说自己主动申请对每个犯罪现场做法医数据基础上的足迹分析。",
+      "anchor": "I requested a footprint analysis for each crime scene, based on the forensic data.",
+      "start": 1077,
+      "end": 1159
+    },
+    {
+      "fact": "Shinde 报告 Dippy Patel 现场因下过小雨、地面松软，找到两组完整脚印和一组不完整脚印。",
+      "anchor": "There had been light rain. The ground was soft. We found two full sets of footprints—and one partial.",
+      "start": 1953,
+      "end": 2054
+    },
+    {
+      "fact": "Kadam 提出工作假设：一组脚印属于 Dippy，另两组可能属于凶手和同伙；让 Shinde 去查 Deven Bhoir 和 Malini Yadav 的鞋码。",
+      "anchor": "Check the shoe sizes of Deven Bhoir and Malini Yadav.",
+      "start": 2625,
+      "end": 2678
+    },
+    {
+      "fact": "Shinde 指出 Malini 身材娇小、脚印却像更重更大的人留下的，Kadam 于是推断可能是另一个男人，并让 Ketul 去找 Subbu Pillai 的网上照片看鞋。",
+      "anchor": "Ketul, can you dig up any online photos of him?",
+      "start": 2972,
+      "end": 3019
+    },
+    {
+      "fact": "Ketul 查到 Bholaram Shetkar 还活着，仍住在 Kharpuda 的老 Chandak Chemicals 工厂附近，开车要两个半小时。",
+      "anchor": "Still living near the old Chandak Chemicals plant in Kharpuda. It’s a two-and-a-half-hour drive to Kharpuda.",
+      "start": 3335,
+      "end": 3443
+    },
+    {
+      "fact": "Kadam 起身要去见 Shetkar，并让 Shinde 通知 Sawant 继续跟进鞋印。",
+      "anchor": "You can tell Sawant to follow up on those shoe prints.",
+      "start": 3541,
+      "end": 3595
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Ketul 起身迎接 Shinde，并说自己刚灌满保温瓶，显示二人是熟悉的同事。",
+      "anchor": "Ketul rose to greet Shinde, managing a tired smile.",
+      "start": 501,
+      "end": 552
+    },
+    {
+      "description": "Shinde 很在意 Kadam 难得的称赞，显示他视 Kadam 为上级或敬重的前辈。",
+      "anchor": "Kadam’s rare praise meant a lot to him.",
+      "start": 1387,
+      "end": 1426
+    },
+    {
+      "description": "Malini 曾告诉 Kadam 他们她在为 Subbu Pillai 工作。",
+      "anchor": "Malini told us she was working for Subbu Pillai.",
+      "start": 2923,
+      "end": 2971
+    },
+    {
+      "description": "Kadam 让 Shinde 转告 Sawant 去跟进鞋印，Sawant 是他们这边的警力。",
+      "anchor": "You can tell Sawant to follow up on those shoe prints.",
+      "start": 3541,
+      "end": 3595
+    },
+    {
+      "description": "Ketul 一直在替 Kadam 查 Bholaram Shetkar 的下落。",
+      "anchor": "I was searching for Bholaram Shetkar.",
+      "start": 3208,
+      "end": 3245
+    },
+    {
+      "description": "Deven Bhoir 和 Malini Yadav 是 Kadam 要核查鞋码的两名对象。",
+      "anchor": "Check the shoe sizes of Deven Bhoir and Malini Yadav.",
+      "start": 2625,
+      "end": 2678
+    }
+  ],
+  "numbers": [
+    {
+      "value": "二十个（鬼）",
+      "anchor": "Twenty of them, to be precise.",
+      "start": 238,
+      "end": 268
+    },
+    {
+      "value": "两杯热茶",
+      "anchor": "two steaming cups of tea",
+      "start": 608,
+      "end": 632
+    },
+    {
+      "value": "两组完整脚印和一组不完整脚印",
+      "anchor": "two full sets of footprints—and one partial",
+      "start": 2010,
+      "end": 2053
+    },
+    {
+      "value": "开车两个半小时到 Kharpuda",
+      "anchor": "two-and-a-half-hour drive to Kharpuda",
+      "start": 3405,
+      "end": 3442
+    }
+  ]
+}

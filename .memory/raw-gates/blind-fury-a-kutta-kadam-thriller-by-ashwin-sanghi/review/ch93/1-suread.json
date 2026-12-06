@@ -1,0 +1,153 @@
+{
+  "chapter": "ch93",
+  "facts": [
+    {
+      "fact": "Shetkar 以讽刺的口吻说，二十二年过去了他们才来问他。",
+      "anchor": "‘Twenty-two years later, you come asking questions. Khupach lavkar athavla tumhala,’ Bholaram Shetkar said, his voice thick with sarcasm.",
+      "start": 22,
+      "end": 159
+    },
+    {
+      "fact": "Kadam 在工厂废墟中认出，这里就是 Deven 和 Malini 童年照片的拍摄背景。",
+      "anchor": "‘This is the backdrop,’ he said. ‘From Deven and Malini’s childhood photo. Right here.’",
+      "start": 2519,
+      "end": 2606
+    },
+    {
+      "fact": "Shetkar 说 Bhau Patil 收了重贿，帮 Kapoor 逃走。",
+      "anchor": "I heard that haraami Bhau Patil helped him escape. Took a fat bribe, no doubt.",
+      "start": 3315,
+      "end": 3393
+    },
+    {
+      "fact": "Shetkar 说 Kapoor 通过一个 hawala 经纪人的后门把钱全部汇往海外，此人叫 Salman Haider。",
+      "anchor": "‘He used some hawala fellow—a backdoor broker. Siphoned every last rupee. Sent it all overseas while we begged for scraps,’ he said bitterly. ‘Salman, I think his name was. Salman Haider.’",
+      "start": 4001,
+      "end": 4189
+    },
+    {
+      "fact": "Ketul 凑近读墙上的死者名单，读到一半呼吸一滞。",
+      "anchor": "She approached the frame, reading it carefully. Her breath caught halfway through.",
+      "start": 6177,
+      "end": 6259
+    },
+    {
+      "fact": "Shinde 指出名单上第 3、6、9 个名字可能是 Deven Bhoir、Malini Yadav 和 Subbu Pillai 的父亲。",
+      "anchor": "‘Numbers 3, 6 and 9 … those names … Could they be the fathers of Deven Bhoir, Malini Yadav and Subbu Pillai?’",
+      "start": 7054,
+      "end": 7163
+    },
+    {
+      "fact": "Ketul 意识到那张合影从未发到网上，所以 AI 扫描没有发现三人的关联。",
+      "anchor": "‘That’s why it never turned up during the AI scans,’ Ketul said, her voice low as understanding dawned.",
+      "start": 8399,
+      "end": 8502
+    },
+    {
+      "fact": "Kadam 决定先去和 Subbu Pillai 谈。",
+      "anchor": "‘But first … it’s time we had a chat with Subbu Pillai.’",
+      "start": 8908,
+      "end": 8964
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Shetkar 曾是 Chandak Chemicals 的工人，化学品在他皮肤上留下痕迹。",
+      "anchor": "the stain of the chemicals he once worked with",
+      "start": 867,
+      "end": 913
+    },
+    {
+      "description": "Ketul 在发现名单异常时喊 Kadam 为“Baba”。",
+      "anchor": "‘Baba!’ she summoned",
+      "start": 6262,
+      "end": 6282
+    },
+    {
+      "description": "Shetkar 的女儿住在孟买。",
+      "anchor": "My daughter lives in Mumbai.",
+      "start": 5763,
+      "end": 5791
+    },
+    {
+      "description": "Shetkar 确认 Deven、Malini 和 Subbu 是三名遇难工人的孩子。",
+      "anchor": "‘They’re the children of three of the victims who died, like you said,’ Shetkar replied simply.",
+      "start": 7284,
+      "end": 7379
+    },
+    {
+      "description": "Bhau Patil 收受贿赂帮 Devkumar Kapoor 逃走。",
+      "anchor": "I heard that haraami Bhau Patil helped him escape.",
+      "start": 3315,
+      "end": 3365
+    },
+    {
+      "description": "那个 hawala 经纪人的名字是 Salman Haider。",
+      "anchor": "‘Salman, I think his name was. Salman Haider.’",
+      "start": 4143,
+      "end": 4189
+    },
+    {
+      "description": "Shetkar 墙上的名单是他的同志，都是死于 Kapoor 贪婪的人。",
+      "anchor": "is a list of my comrades. The men who died because of Kapoor’s greed.",
+      "start": 6000,
+      "end": 6069
+    },
+    {
+      "description": "Ketul 判断 Deven、Malini、Subbu 三人不只是认识，还有旧交。",
+      "anchor": "The three of them don’t just know each other. They have history.",
+      "start": 8536,
+      "end": 8600
+    }
+  ],
+  "numbers": [
+    {
+      "value": "二十二年（Twenty-two years）",
+      "anchor": "Twenty-two years later",
+      "start": 23,
+      "end": 45
+    },
+    {
+      "value": "二十年（Shetkar 说自己在此烂了二十年）",
+      "anchor": "Two decades I’ve been rotting here",
+      "start": 161,
+      "end": 195
+    },
+    {
+      "value": "惨案发生时约四十岁",
+      "anchor": "around forty during the Chandak Chemicals tragedy",
+      "start": 691,
+      "end": 740
+    },
+    {
+      "value": "现在约六十岁，看起来至少八十岁",
+      "anchor": "That meant he was around sixty now, but he looked at least eighty.",
+      "start": 742,
+      "end": 808
+    },
+    {
+      "value": "二十年（法律案件与政治扯皮持续二十年）",
+      "anchor": "twenty years of it",
+      "start": 2901,
+      "end": 2919
+    },
+    {
+      "value": "两年前",
+      "anchor": "Two years ago, I think",
+      "start": 7497,
+      "end": 7519
+    },
+    {
+      "value": "惨案二十周年",
+      "anchor": "the twentieth anniversary of the tragedy",
+      "start": 7558,
+      "end": 7598
+    },
+    {
+      "value": "名单第 3、6、9 号",
+      "anchor": "Numbers 3, 6 and 9",
+      "start": 7055,
+      "end": 7073
+    }
+  ]
+}
