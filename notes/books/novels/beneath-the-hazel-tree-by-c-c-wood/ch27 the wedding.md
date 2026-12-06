@@ -26,7 +26,7 @@ modified: "2026-12-06"
 **中文理解**：一侧摆了几把椅子，给家里的仆人和极少数客人。嗯，主要就多了一位客人——Bereston 前公爵，如今 Blestria 的新国王。
 **关键词**：a few chairs / the staff / one extra guest / the new king
 **为什么这样写**：整段的幽默在 "Well, mainly one extra guest" 这个轻描淡写的转折：一场只有自家人的小婚礼，唯一的外客是刚登基的国王。这句话同时交代了三件事：政变成功了、新王守约来道贺、Ella 的家已经不再是那个谁都能进来的宅子。"former Duke... now the new king" 用同位语完成了全书最大的一次身份更新。
-**读者视角提示**：注意「former」这个词。上一章他还是被追杀的叛党，这一章已经是国王；作者不写政变过程，只写他坐在婚礼的椅子上——这份省略本身就是对那场血腥清算的交代。
+**读者视角提示**：注意「former」这个词。第二十章他还是被追杀的叛党，这一章已经是国王；作者不写政变过程，只写他坐在婚礼的椅子上——这份省略本身就是对那场血腥清算的交代。
 
 > **原句 3:** "I decided to forego the veil because I wanted to see everything as I approached the arch and married the two loves of my life."
 
@@ -47,7 +47,7 @@ modified: "2026-12-06"
 **中文理解**：我看着他的眼睛，看见爱在回望我。我意识到，我其实已经看见它很多年了，只是从没认出来。
 **关键词**：love shining back / seeing it for years / never recognized it
 **为什么这样写**：这句话替全书做了一个总结：Cael 的爱一直在，是她没认出来。注意她把责任放在自己这边——不是「他藏得太好」，是「我不认识那种表情」。这和第三章她写「他的黑眼睛像刀」正好对上：同一双眼睛，当年读成威胁，如今读成爱。作者让这个领悟发生在婚礼上，而不是求婚时，说明她是在仪式里才真正相信的。
-**读者视角提示**：把这句话和第一章「她的目光像刀」放在一起读：这本书里所有的「误读」都在这一句里被清算——不是爱来晚了，是她终于学会了看。
+**读者视角提示**：把这句话和第三章 Cael「像刀一样的目光」放在一起读：这本书里所有的「误读」都在这一句里被清算——不是爱来晚了，是她终于学会了看。
 
 > **原句 6:** "“I’m not, Ella. All I want in this life is for my boys to be happy. And you. You deserve to be as loved and as happy as I was with their father and yours.”"
 

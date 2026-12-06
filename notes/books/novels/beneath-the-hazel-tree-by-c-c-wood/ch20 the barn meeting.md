@@ -26,7 +26,7 @@ modified: "2026-12-06"
 **中文理解**：我再也不想看见她像昨晚那样哭。她的哭声听起来就是彻底的心碎。我的小麻雀永远不该心碎。
 **关键词**：never again / pure heartbreak / should never be heartbroken
 **为什么这样写**：三个句子都在说同一件事，却一层比一层软：先是「不想再看见」，再是回忆她的哭声，最后变成「她不该这样」。注意他从 "I never again wanted" 转到 "should never be"——从自己的愿望滑到对她的判断，这是 Ewan 式的爱：以保护的名义替她定义什么该发生。
-**读者视角提示**：这份心疼是真的，但它仍然是「替她决定」的一种。记住她上一章刚说过「别替我决定人生」——两个男人都在学，也都没学会。
+**读者视角提示**：这份心疼是真的，但它仍然是「替她决定」的一种。记住她第十三章刚说过「别替我决定人生」——两个男人都在学，也都没学会。
 
 > **原句 3:** "“I’ve been betrayed by one of my men,” the duke stated. “My brother is searching for me right now. We must make our move tonight. The final day of the festival will be our only opportunity."
 

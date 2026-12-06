@@ -18,7 +18,7 @@ modified: "2026-12-06"
 
 **中文理解**：Edmund 王子高大宽阔的身影压在我身后，那双冰蓝色的眼睛几乎和我裙子的颜色一模一样，却比刀更冷、更利。
 **关键词**：loomed behind me / icy blue / the exact color of my dress / more cruel and cutting than a knife
-**为什么这样写**：全章最精准的一笔是颜色：他的眼睛和她的裙子同色。第一章她为这双眼睛心跳，第二章 Ewan 说这是凶手的标记，到这一章它成了她身上的一部分——她被自己挑选的颜色围住了。"more cruel and cutting than a knife" 先给出刀的比喻，后面的刀才出现，读者于是知道最锋利的不是他手里的那件。
+**为什么这样写**：全章最精准的一笔是颜色：他的眼睛和她的裙子同色。第一章她为这双眼睛心跳，第二章 Ewan 说这是「最坏的男人」的眼睛，到这一章它成了她身上的一部分——她被自己挑选的颜色围住了。"more cruel and cutting than a knife" 先给出刀的比喻，后面的刀才出现，读者于是知道最锋利的不是他手里的那件。
 **读者视角提示**：注意镜像的构图：她看镜子，他在镜子里。她以为自己在检查头发，其实是在确认自己已经被关进画框。
 
 > **原句 2:** "He pressed on one of the bricks in the wall, and the entire thing swung inward, revealing a dimly lit passageway."

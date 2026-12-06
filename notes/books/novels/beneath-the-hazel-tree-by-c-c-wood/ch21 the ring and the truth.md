@@ -32,8 +32,8 @@ modified: "2026-12-06"
 
 **中文理解**：「你们不能死。」这句话从我嘴里冲出来，又直又尖。「我不能失去你们任何一个。」
 **关键词**：You can’t die / burst out / blunt and shrill / lose either of you
-**为什么这样写**：全章 Ella 唯一一次失控，而且她说的是「不能死」，不是「不要死」——一个命令句，带着她从上一章学来的语气。"blunt and shrill" 两个形容词一个写内容、一个写声音，说明她自己也知道这话说得不好听。"either of you" 是重点：她第一次当着两个人的面，把「你们」并列成自己不能失去的人。
-**读者视角提示**：注意这是她第一次公开承认两个人都重要。上一章她还在问「我能把心交给他们吗」，这一句已经替她答了一半。
+**为什么这样写**：全章 Ella 唯一一次失控，而且她说的是「不能死」，不是「不要死」——一个命令句，带着她从第十七章学来的语气。"blunt and shrill" 两个形容词一个写内容、一个写声音，说明她自己也知道这话说得不好听。"either of you" 是重点：她第一次当着两个人的面，把「你们」并列成自己不能失去的人。
+**读者视角提示**：注意这是她第一次公开承认两个人都重要。第十九章她还在问「我能把心交给他们吗」，这一句已经替她答了一半。
 
 > **原句 4:** "“Please, Ella. Ewan and I will both feel better if you wear this tonight. It shows everyone you’re under our protection, including the king and the prince. It may not be the same as a suit of armor, but it still means something.”"
 
@@ -47,7 +47,7 @@ modified: "2026-12-06"
 **中文理解**：「你也知道，我也爱你。我知道自己不像 Ewan 那样表现出来，不那么坦率、不那么亲热，但这是真的。你是我唯一爱过的女人。」
 **关键词**：I love you, too / don’t show it the way Ewan does / still true / only woman I’ve ever loved
 **为什么这样写**：Cael 的告白带着自我诊断：他知道自己不会表达，先把短板说出来，再给结论。"still true" 三个词是全句的支点——表现方式可以差，事实不变。最后 "the only woman I've ever loved" 是给 Alice 的位置下定义：朋友之爱不算在内。这段话没有修辞，像一份签过字的声明，正合他的性格。
-**读者视角提示**：注意他说「你也知道」，说明他默认她早就感觉得到。这份自信有点傲慢，但也是真的：Ella 在第一章就写过他的目光、他的声音对她的作用。
+**读者视角提示**：注意他说「你也知道」，说明他默认她早就感觉得到。这份自信有点傲慢，但也是真的：Ella 在第三章就写过他的目光、他的声音对她的作用。
 
 > **原句 6:** "As I studied them, I realized they’d intentionally dressed to match me, and my heart warmed at the thought. They wanted others to know that we were a unit—that we belonged together."
 

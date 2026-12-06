@@ -33,7 +33,7 @@ modified: "2026-12-06"
 **中文理解**：「他们永远没法给他娶到妻子。没有哪个贵族敢拿女儿去冒险。自从他有了杀死未婚妻的习惯之后。」
 **关键词**：never be able / risk their daughters / a habit of killing / fiancées
 **为什么这样写**：全章最冷的一句，用一个轻描淡写的 "a habit of"（习惯）形容杀人，语气像在说一个人爱迟到。"None of the nobility will risk their daughters" 把王国贵族的共识写得像一条市场行情——大家都知道，只是没人明说。这句话同时告诉我们：Edmund 杀过不止一个未婚妻，而 Cael 的 Alice 只是其中之一。
-**读者视角提示**：注意「未婚妻们」是复数。上一章 Cael 只说 Alice 一个，这一句把王子的记录扩大了——也解释了为什么他需要一个「必须出席」的节庆来选妃：正常人家不会把女儿送上门。
+**读者视角提示**：注意「未婚妻们」是复数。第八章 Cael 只说 Alice 一个，这一句把王子的记录扩大了——也解释了为什么他需要一个「必须出席」的节庆来选妃：正常人家不会把女儿送上门。
 
 > **原句 4:** "“I… handle certain problems for the crown and a small coterie of nobility whose interests align with the king’s.”"
 
