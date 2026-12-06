@@ -50,8 +50,8 @@
 | 40 | ch40 | Chapter 40 | Li Yen | 745 | 已写 | a014d1b6f |
 | 41 | ch41 | Chapter 41 | Nicole | 580 | 已写 | 1e73944bc |
 | 42 | ch42 | Chapter 42 | Silas | 553 | 已写 | 37e885963 |
-| 43 | ch43 | Chapter 43 | Li Yen | 700 | 已写 | |
-| 44 | ch44 | Chapter 44 | Nicole | 739 | 待写 |  |
+| 43 | ch43 | Chapter 43 | Li Yen | 700 | 已写 | 31aec46ac |
+| 44 | ch44 | Chapter 44 | Nicole | 739 | 已写 | |
 | 45 | ch45 | Chapter 45 | Nicole | 661 | 待写 |  |
 | 46 | ch46 | Chapter 46 | Nicole | 423 | 待写 |  |
 | 47 | ch47 | Chapter 47 | Li Yen | 598 | 待写 |  |
