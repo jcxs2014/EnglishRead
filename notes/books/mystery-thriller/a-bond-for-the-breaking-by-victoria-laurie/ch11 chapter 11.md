@@ -133,7 +133,7 @@ modified: "2026-12-06"
 | drainage pond | 排水塘 | We arrived at a drainage pond just off the highway. |
 | highway | 公路，干道 | We arrived at a drainage pond just off the highway. |
 | crime scene tape | 犯罪现场警戒线 | I opened the folder and took note of a few details, then followed Gib out of the car and walked behind him as he approached the crime scene tape already set up around the area. |
-| champagne | 香槟 | I recognized her. I remembered her from the evening before when I’d gotten the glasses of champagne for Elric and me. |
+| champagne | 香槟 | I recognized the woman. I remembered her from the evening before when I’d gotten the glasses of champagne for Elric and me. |
 | lipstick | 口红 | Frustrated that I couldn’t hear what the men were saying, I reached into my handbag and the satchel at the bottom, which contained the few trinkets that I found useful when conducting investigations, and pulled out a lipstick tube. |
 | crystal ball | 水晶球 | I moved over to one that’d fallen onto the pillow on her bed: a crystal ball made from pearly selenite. |
 | garage | 车库 | Not long afterward, we arrived at Hannah’s, which was little more than a converted apartment above a garage. |

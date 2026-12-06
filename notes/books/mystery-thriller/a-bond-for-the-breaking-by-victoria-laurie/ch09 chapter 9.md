@@ -75,7 +75,7 @@ modified: "2026-12-06"
 
 > **原句 11:** "That means the killer was pulling on the rope from behind Phillipa. It’s my guess that she was jumped from behind, strangled so she couldn’t scream or utter a spell, then stabbed in the heart."
 **中文理解**：Gib 从勒痕位置判断，凶手从背后拉绳；他推测 Phillipa 被从后方扑倒、勒住，无法尖叫或念咒，然后被刺中心脏。
-**关键词**：ligature marks / deepest / from behind / stabbed
+**关键词**：killer / pulling / from behind / stabbed
 **为什么这样写**：从伤口位置反推动作方向，每一步都有物理依据；这让“她没看见凶手”成为合理结论，而不是猜测。
 **读者视角提示**：这段推理直接决定了 Elric 不会浪费复活法器；案件与宫廷算计在此合流。
 
@@ -106,7 +106,7 @@ modified: "2026-12-06"
 | tenuous | 脆弱的，勉强的 | We exist in tenuous cooperation with other courts, but there are no binding truces, agreements, or alliances that cannot be easily broken if feathers are ruffled too far, or territories are infringed upon too much. |
 | infringed | 被侵犯，被侵占 | We exist in tenuous cooperation with other courts, but there are no binding truces, agreements, or alliances that cannot be easily broken if feathers are ruffled too far, or territories are infringed upon too much. |
 | perpetually | 永久地，始终 | “The Court of Dobromila-Ostergaard sits perpetually on the verge of war, Agent Barlow. As do all six courts.” |
-| resurrection | 复活 | Trinkets that could resurrect a dead mystic are exceedingly rare, and their longevity for such tasks is quite fragile. |
+| resurrect | 使复活 | Trinkets that could resurrect a dead mystic are exceedingly rare, and their longevity for such tasks is quite fragile. |
 | resurrecting | 使复活 | Elric is unlikely to expend the energy of such a valuable trinket resurrecting Phillipa if she won’t even be able to identify the mystic that took her life. |
 | obscure | 晦涩的，鲜为人知的 | “Although, there is a somewhat obscure line from one of the scrolls of Merlin the Mystic, written several thousand years before the Mystic Wars, that the Phoenix could be used to enchant various creatures with the ability to heal.” |
 | scrolls | 卷轴 | “Although, there is a somewhat obscure line from one of the scrolls of Merlin the Mystic, written several thousand years before the Mystic Wars, that the Phoenix could be used to enchant various creatures with the ability to heal.” |

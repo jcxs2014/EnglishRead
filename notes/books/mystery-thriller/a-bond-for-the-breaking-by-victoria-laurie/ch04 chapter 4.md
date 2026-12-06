@@ -110,7 +110,7 @@ modified: "2026-12-06"
 | muted | 使声音减弱 | I selected a familiar potato fork, then balanced it on its tines and pushed some essence into it. The noise in the bar immediately muted several decibels. |
 | flustered | 慌乱的，手足无措的 | After getting the kiss, Gert giggled and shooed him away playfully with her bar towel, then hurried off, completely flustered. |
 | limbo | 悬而未决的状态 | Ursula had paid the price of living in the limbo of not knowing which way Dex’s heart really leaned. |
-| pining | 苦苦思念 | He’d spent the early days of his relationship with Ursula playing it cool, keeping her at arm’s length while he’d quite obviously continued to pine away for Esmé. |
+| pine away | 苦苦思念，憔悴 | He’d spent the early days of his relationship with Ursula playing it cool, keeping her at arm’s length while he’d quite obviously continued to pine away for Esmé. |
 | scamp | 淘气鬼 | Sometimes he liked to accompany me, and if he decided he wanted to go where I was going, there was simply no stopping the little teleporting scamp. |
 
 ### ⭐ 常用
