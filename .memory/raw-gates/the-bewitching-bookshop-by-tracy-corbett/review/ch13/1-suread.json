@@ -1,0 +1,73 @@
+{
+  "chapter": "ch13",
+  "text_file": "text/ch13_chapter_12.txt",
+  "facts": [
+    {
+      "summary": "试用期第六天，伊斯拉仍在古董店里撑着：哈德森不停抱怨诺亚，安布罗斯像小狗一样追着她聊摄政时期藏品，塞布夹在中间当和事佬；塞布承认她守时可靠、善于接待，是店里的福星。",
+      "anchor": "It was day six of Isla’s trial period",
+      "start": 52,
+      "end": 89
+    },
+    {
+      "summary": "安布罗斯追问伊斯拉的亲生父母，伊斯拉平静地说母亲在她四岁时去世，所以她从没机会问父亲是谁。",
+      "anchor": "‘My mother died when I was four, so I never got the chance.’",
+      "start": 2797,
+      "end": 2857
+    },
+    {
+      "summary": "安布罗斯直接问诺亚的父亲是谁，塞布斥责他越界；伊斯拉却不介意，坦白自己某夜喝醉做了蠢事，等发现怀孕时已无法追查那个男人，连名字都记不得。",
+      "anchor": "I got very drunk one night and I did something very stupid.",
+      "start": 3620,
+      "end": 3679
+    },
+    {
+      "summary": "塞布在窗边看着哈德森在门外打电话，哈德森对律师强调自己不想停止诉讼、说的正相反；塞布注意到父亲脑震荡已恢复，但上周日晚上的哭泣比发怒更难应付。",
+      "anchor": "I don’t want to stop court action; I said the exact opposite.",
+      "start": 2054,
+      "end": 2115
+    },
+    {
+      "summary": "伊斯拉保证当天关门前会拆箱整理爱德华时代烛台，哈德森本要发作却只挤出一句“谢谢”，众人都愣住了，塞布怀疑父亲脑震荡还没好。",
+      "anchor": "but all that came out was, ‘Thank you.’",
+      "start": 10600,
+      "end": 10639
+    },
+    {
+      "summary": "书店重开活动上，雷米说本周不必还债，哈德森竟说“你这周不用付我任何钱”，雷米和塞布都惊呆了，塞布以为父亲终于讲理、要结束对她的敌意。",
+      "anchor": "‘You don’t need to pay me anything this week.’",
+      "start": 15463,
+      "end": 15509
+    },
+    {
+      "summary": "雷米送给众人的书都系红丝带，给哈德森的却是一本《彭赞斯吝啬鬼》；她想收回已来不及，哈德森拆开丝带读出书名，全场倒吸一口气。",
+      "anchor": "‘The Penzance Penny-Pincher.’",
+      "start": 23761,
+      "end": 23790
+    },
+    {
+      "summary": "雷米情绪波动时魔法外泄，一本书从架上飞起，塞布伸手定住它；哈德森与雷米对视未察觉，弗洛西却看在眼里。最终哈德森大笑，说“干得好，斯塔林小姐，看来你很了解我”。",
+      "anchor": "‘Well done, Miss Starling. It seems you know me well.’",
+      "start": 25174,
+      "end": 25228
+    }
+  ],
+  "relationships": [
+    "哈德森·奈特利是塞布与安布罗斯的父亲，脾气暴躁、好争辩，近日因头部受伤（脑震荡）在家休养。",
+    "塞布与安布罗斯是兄弟：塞布务实护人，安布罗斯天真健谈、痴迷摄政时期。",
+    "伊斯拉·卡森是古董店试用期员工，带着婴儿诺亚；她不知诺亚生父姓名，母亲威尔玛·卡森在她四岁时去世，由寄养家庭养大到十七岁离家。",
+    "塞布对雷米·斯塔林有好感：她戴着他仿她纹身做的耳环，他公开称赞她的书店。",
+    "哈德森与雷米此前结怨（他头部受伤那件事），本章他表面宽免本周债务、接受道歉。",
+    "镇民关系：洛尼（岛上艺术家）、弗洛西、西奥（经营精品店，埃文德在店里顶班）、贝拉（烘焙）都来支持书店重开。"
+  ],
+  "numbers_dates": [
+    "伊斯拉试用期第六天（day six）",
+    "伊斯拉母亲去世时她四岁",
+    "伊斯拉十七岁离开寄养家庭",
+    "上周日晚上（last Sunday evening）哈德森哭泣",
+    "哈德森本周不必还/收债款（this week）",
+    "雷米做彩旗花了将近半宿（nearly half the night）",
+    "彩旗绘有镇上六家店铺（six shops）",
+    "他们一小时后离开古董店（an hour later）",
+    "哈德森提议周一（Monday）再联系律师"
+  ]
+}

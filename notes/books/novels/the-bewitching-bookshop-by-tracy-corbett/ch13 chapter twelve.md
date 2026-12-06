@@ -25,7 +25,17 @@ modified: "2026-12-06"
 
 **读者视角提示**：注意「made of stern stuff」——Isla 的韧性是本章的底色；后文她讲身世时，这份韧性会显得更重。
 
-> **原句 2:** "‘How can you not know who your father is?’ Ambrose obviously felt this was a perfectly reasonable question. ‘Didn’t you ask your mother who he was?’ ‘My mother died when I was four, so I never got the chance.’"
+> **原句 2:** "‘Wait while I head outside; the reception might be better… What? No, that’s not what I said. I don’t want to stop court action; I said the exact opposite.’"
+
+**中文理解**：「等一下，我出去看看，信号可能好点……什么？不，我不是那个意思。我不想停止法律诉讼；我说的正好相反。」
+
+**关键词**：the reception might be better / No, that’s not what I said / stop court action / the exact opposite
+
+**为什么这样写**：Hudson 在电话里和律师争执，嘴上说「不想停止诉讼」，可他的措辞和反应都像在被人推着走。作者没有解释原因，只让读者听见这段错位的对话——这是本章「Hudson 反常」的第一颗钉子。
+
+**读者视角提示**：注意「the exact opposite」——他反复强调自己的立场，反而显得不确定；后文他的软化会让这段电话显得可疑。
+
+> **原句 3:** "‘How can you not know who your father is?’ Ambrose obviously felt this was a perfectly reasonable question. ‘Didn’t you ask your mother who he was?’ ‘My mother died when I was four, so I never got the chance.’"
 
 **中文理解**：「你怎么会不知道自己的父亲是谁？」Ambrose 显然觉得这是个再合理不过的问题，「你没问过你妈妈他是谁吗？」「我妈妈在我四岁时就去世了，所以我没机会问。」
 
@@ -35,7 +45,7 @@ modified: "2026-12-06"
 
 **读者视角提示**：注意「perfectly reasonable question」——在 Ambrose 的世界里没有禁忌；这份直白后文会继续推动剧情。
 
-> **原句 3:** "‘The truth is, Ambrose, I don’t know who the man is. I got very drunk one night and I did something very stupid. By the time I realised I was pregnant, it was too late to track him down or let him know he was going to be a father.’"
+> **原句 4:** "‘The truth is, Ambrose, I don’t know who the man is. I got very drunk one night and I did something very stupid. By the time I realised I was pregnant, it was too late to track him down or let him know he was going to be a father.’"
 
 **中文理解**：「事实是，Ambrose，我不知道那个男人是谁。有天晚上我喝得很醉，做了一件很蠢的事。等我发现自己怀孕时，已经太迟了——找不到他，也没法告诉他他要当爸爸了。」
 
@@ -45,7 +55,7 @@ modified: "2026-12-06"
 
 **读者视角提示**：注意「too late」——她不是不想找，是错过了时机；这份遗憾和 Remy 错过外婆形成一组平行。
 
-> **原句 4:** "‘I don’t have a birth certificate or any formal identification. All I have is that photo. I know my mother’s name was Wilma Carson and she used to live near Tremorlan Cove, but that’s all the information I have.’"
+> **原句 5:** "‘I don’t have a birth certificate or any formal identification. All I have is that photo. I know my mother’s name was Wilma Carson and she used to live near Tremorlan Cove, but that’s all the information I have.’"
 
 **中文理解**：「我没有出生证明，也没有任何正式身份证明。我只有那张照片。我知道我母亲叫 Wilma Carson，以前住在 Tremorlan Cove 附近，这就是我全部的信息。」
 
@@ -54,16 +64,6 @@ modified: "2026-12-06"
 **为什么这样写**：这段话把一个成年人的「无身份」写得具体：没有出生证明、没有 ID，只有一张照片和一个名字。作者用清单式的短句让读者感到她的匮乏，也为后文「寻亲」线埋下明确的线索——Wilma Carson 与 Tremorlan Cove。
 
 **读者视角提示**：记住「Wilma Carson」和「Tremorlan Cove」；这两个信息后文可能会被用上。
-
-> **原句 5:** "‘Wait while I head outside; the reception might be better… What? No, that’s not what I said. I don’t want to stop court action; I said the exact opposite.’"
-
-**中文理解**：「等一下，我出去看看，信号可能好点……什么？不，我不是那个意思。我不想停止法律诉讼；我说的正好相反。」
-
-**关键词**：the reception might be better / No, that’s not what I said / stop court action / the exact opposite
-
-**为什么这样写**：Hudson 在电话里和律师争执，嘴上说「不想停止诉讼」，可他的措辞和反应都像在被人推着走。作者没有解释原因，只让读者听见这段错位的对话——这是本章「Hudson 反常」的第一颗钉子。
-
-**读者视角提示**：注意「the exact opposite」——他反复强调自己的立场，反而显得不确定；后文他的软化会让这段电话显得可疑。
 
 > **原句 6:** "‘So you can attend the bookshop reopening event today.’ He handed his father the flyer, posted through the door that morning. ‘You’ve given Remy a hard time about the shop being closed; I thought you’d be the first through the door congratulating her.’"
 
@@ -135,7 +135,17 @@ modified: "2026-12-06"
 
 **读者视角提示**：注意这本书是 Remy「改变主意」想收回的；她的后悔说明她知道分寸，但 Theo 的好意让事情失控。
 
-> **原句 13:** "Everyone was silent, holding their breath, waiting for the avalanche… so it was something of a shock when Hudson laughed. Well, a kind of laugh. The sound was slightly manic, and with some bite, but it was definitely a laugh. Hudson gave Remy a curt nod. ‘Well done, Miss Starling. It seems you know me well.’"
+> **原句 13:** "Behind her, a book flew off the shelf and Seb shot his arm out to stop it. The book quivered mid-air, flapping its pages like a demented herring gull, before succumbing to Seb’s command and returning to its place in the bookcase."
+
+**中文理解**：她身后，一本书从书架上飞出来，Seb 伸手把它定住。书在半空中发抖，书页像一只发狂的鲱鱼鸥一样扑扇，最后服从 Seb 的指令，回到书架上。
+
+**关键词**：a book flew off the shelf / Seb shot his arm out / flapping its pages / returning to its place
+
+**为什么这样写**：这是 Remy 情绪外泄的第一次「公共」见证：书飞起来，Seb 不得不在店里用魔法把它按回去。作者用「demented herring gull」这个滑稽比喻缓冲紧张，却让 Flossie 看见了他的动作——小镇的秘密第一次在非当事人面前露出破绽。
+
+**读者视角提示**：注意「Flossie’s gaze」——她没有当场揭穿，但读者会记得她看见了；这份把柄后文可能被翻出来。
+
+> **原句 14:** "Everyone was silent, holding their breath, waiting for the avalanche… so it was something of a shock when Hudson laughed. Well, a kind of laugh. The sound was slightly manic, and with some bite, but it was definitely a laugh. Hudson gave Remy a curt nod. ‘Well done, Miss Starling. It seems you know me well.’"
 
 **中文理解**：所有人都沉默着，屏住呼吸，等着雪崩……所以 Hudson 笑出来时，大家都吃了一惊。好吧，算是笑。声音有点狂，带着刺，但确实是笑。Hudson 朝 Remy 简短地点了点头：「干得好，Starling 小姐。看来你很了解我。」
 
