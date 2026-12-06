@@ -1,0 +1,73 @@
+{
+ "book": "birthmark-by-ong-chin-huat",
+ "chapter": "ch45",
+ "text": "notes/books/novels/birthmark-by-ong-chin-huat/text/ch45_chapter_45_nicole.txt",
+ "facts": [
+  {
+   "fact": "By week's end she has convinced herself the emails are background noise, since real threats have demands and deadlines.",
+   "anchor": "By the end of the week, Nicole had largely convinced herself that the threatening emails were nothing more than background noise. Annoying, perhaps, but manageable. Real threats had demands and deadlines. Everything else was just empty.",
+   "start": 22,
+   "end": 258
+  },
+  {
+   "fact": "Mr Fixer messages only a time and reminder, with no greeting; she acknowledges and he does not reply.",
+   "anchor": "That afternoon, Mr Fixer’s message arrived without preamble. A time. A reminder. No greeting. No sign-off.",
+   "start": 399,
+   "end": 505
+  },
+  {
+   "fact": "She prepares something understated, since he dislikes overt effort and prefers casualness and the illusion of normalcy.",
+   "anchor": "She spent the next hour preparing, choosing something understated, careful not to look as though she were trying too hard. Mr Fixer disliked overt effort. He preferred casualness and the illusion of normalcy.",
+   "start": 605,
+   "end": 813
+  },
+  {
+   "fact": "They talk little; what passes between them has long shed any pretence of intimacy.",
+   "anchor": "They did not talk much. What passed between them had long shed the pretence of intimacy.",
+   "start": 1097,
+   "end": 1185
+  },
+  {
+   "fact": "He says another transfer will happen soon and confirms it is the same account.",
+   "anchor": "‘There will be another transfer,’ he said. ‘Soon.’",
+   "start": 1258,
+   "end": 1308
+  },
+  {
+   "fact": "He appraises her: you haven't had any problems. It is not a question, and she answers no quickly.",
+   "anchor": "He turned to look at her then, his gaze sharp and appraising. ‘You haven’t had any problems.’ It was not a question. ‘No,’ she said quickly.",
+   "start": 1353,
+   "end": 1497
+  },
+  {
+   "fact": "She tells herself she is calm and in control, that the system works when everyone plays their part, but even the best plans come undone.",
+   "anchor": "The system worked because everyone played their part. She had been careful. But sometimes, even the best-laid plans come undone.",
+   "start": 1711,
+   "end": 1839
+  },
+  {
+   "fact": "An email hardens in tone: you should stop pretending this does not concern you.",
+   "anchor": "You really should stop pretending this doesn’t concern you.",
+   "start": 1890,
+   "end": 1949
+  },
+  {
+   "fact": "Another line says people are starting to notice patterns, which is how these things begin.",
+   "anchor": "People are starting to notice patterns. That’s how these things begin.",
+   "start": 2032,
+   "end": 2102
+  },
+  {
+   "fact": "A later email says he is not her enemy but will not protect her forever, and she wonders from whom.",
+   "anchor": "I’m not your enemy. But I won’t protect you forever.",
+   "start": 2801,
+   "end": 2853
+  },
+  {
+   "fact": "Asked what he wants, he answers: for now nothing, just do not make things harder than needed.",
+   "anchor": "For now? Nothing. Just don’t make things harder than they need to be.",
+   "start": 3326,
+   "end": 3395
+  }
+ ]
+}
