@@ -1,0 +1,76 @@
+{
+  "book": "beyond-hell-beyond-mordor-by-l-r-wollacott",
+  "chapter": "ch07",
+  "text": "notes/books/novels/beyond-hell-beyond-mordor-by-l-r-wollacott/text/ch07_learning_skii.txt",
+  "facts": [
+    {
+      "fact": "Cappa 学滑雪第五十次摔倒，整队矮人在旁边大笑。",
+      "anchor": "Several hours later, Cappa fell for the fiftieth time, spat out the mouthful of snow and swore profusely that even with the elves’ help this skii was still impossible. On a nearby slope the whole dwarven column was rolling in laughter. They were soon to begin their arduous march to the fort, but while passing those learning skii it was too good a chance for joviality.",
+      "start": 0,
+      "end": 370
+    },
+    {
+      "fact": "约定支援的两百人一半是罗马人、一半是 Boii 人；Cappa 已把 Spartikus 选进自己的 cohort。",
+      "anchor": "So, their agreed commitment of two hundred were half-Roman, half-Boii. Cappa had already seen that they could have their own mini war without the help of Tatrius, dwarves, goblins or orcs. Spartikus had laughed then for the first time and promised they would do their duel to the death later.",
+      "start": 1385,
+      "end": 1677
+    },
+    {
+      "fact": "Tainu 教 Cappa 靠重心左右移动、用板刃加速、把板尾外撇来减速。",
+      "anchor": "Watch as I move from side to side and keep my weight centralised. Use the edges to increase your speed and splay the back of the skii to slow down. Yes, that is it, much better.",
+      "start": 3420,
+      "end": 3597
+    },
+    {
+      "fact": "Aarun 下令带上滑雪板向南方高山冰川行军，再从冰面滑到隧道北口，并允许想退出的人此刻退出。",
+      "anchor": "There is no more time. Bring the skii. We march to the glacier in the high mountains to the south. Then we use the skii to cross the ice to the northern entrance to the tunnel. Any who wish to stand down should do so now. The glacier is no place for pride. Respect the ice and you will survive, and we must if we are to help the dwarves at the fort.",
+      "start": 4110,
+      "end": 4459
+    },
+    {
+      "fact": "Khazumar 说堡垒一陷隧道与祖产即毁、全城将被屠，而所有山口都被雪封死，他们是唯一能赶到的战士。",
+      "anchor": "Once the fort falls, they will destroy the tunnel and our heritage, our honour!” Khazumar added with passion. “Once that is done, they will butcher the city, and you all have family there at this time of year. They cannot even move somewhere else as all the passes are closed with snow. We are the only warriors close enough to make a difference. We thank our friends for their support, both the elves and humans. Now is our time to kill the enemies who have dared to invade our shores. Let the Gods save our King! May the Gods bless our endeavours.",
+      "start": 4464,
+      "end": 5013
+    },
+    {
+      "fact": "Tainu 侦察回报：哥布林斥候一路跟踪，hund 却杀死全部哥布林，事后只远远观望而不袭击他们。",
+      "anchor": "Having found out what they wanted to know they looked to leave the mountains, but the howling was the hunds. Why they have left us alone and attacked the goblins I do not know, my Lord, but leave us alone they have. I followed the tracks into the valley below and noted the hund tracking the enemy. Some goblins sought to escape through us, and we had to engage. My colleagues both fought with distinction. None of the goblins left the valley, all were killed. I checked the tracks several times and saw hunds watching us. Again, I do not know why they did not attack. It defies everything we know of the hunds.",
+      "start": 11605,
+      "end": 12216
+    },
+    {
+      "fact": "hund 咬穿 Cappa 肩头完成血盟，自称 Flumpi，是 hund 女王的女儿、Sadzie 一族。",
+      "anchor": "So, the bond will be made.” At an imperceptible speed, the hund lunged forwards and bit Cappa on his shoulder, just above his armour, drawing a small level of blood that the hund immediately licked clean. “Now our bloods will combine, human called Cappa. I am Flumpi of the Sadzie, Queen’s daughter to the hund. I give my name freely in the hope that we will better understand what your arrival portends for our people. I have said that you should not exist, now I should not exist, as I share your fate.",
+      "start": 19312,
+      "end": 19816
+    },
+    {
+      "fact": "Aarun 警告：矮人恨 hund 已数千年，绝不可告诉 Khazumar 结盟之事。",
+      "anchor": "Yes, we should, but a word of warning, Cappa. The dwarves hate the hund and have done so for thousands of years. They are blamed for every misfortune, and every infant death is put on them. Do not mention to Khazumar or any dwarf that the hund bonded with you, not that we really understand what that means. For now, we simply say that we have permission from them to cross their lands and nothing more, agreed?",
+      "start": 21546,
+      "end": 21957
+    }
+  ],
+  "relations": [
+    "Cappa—Aarun：人类军官与精灵领主，由互相试探转为信任与授业",
+    "Cappa—Tainu：Aarun 近卫中的女精灵，教 Cappa 滑雪并对他说笑",
+    "Cappa—Flumpi：以血盟相连，能远距心灵通话，命运相系",
+    "Flumpi—hund 女王：母女，Flumpi 是女王之女",
+    "Cappa—Khazumar：矮人领主，因 Cappa 的支援姿态而致谢并信任",
+    "Cappa—Spartikus：Boii 首领，被 Cappa 选入 cohort，约定日后再决斗",
+    "Aarun—Tatrius：Aarun 称 Tatrius 的光环是黑色",
+    "Cappa—Hadrian：Cappa 唯一能谈传说与神话的人"
+  ],
+  "numbers": [
+    "fiftieth",
+    "Fifty-one",
+    "two hundred",
+    "two poles",
+    "five hours",
+    "two hundred paces",
+    "thousands of years",
+    "three times his own",
+    "four times that of any wolf"
+  ]
+}
