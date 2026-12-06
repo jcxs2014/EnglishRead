@@ -8,9 +8,9 @@
 
 | 批 | 章 | 原文标题 | POV | 词数 | 状态 | commit |
 |---|---|---|---|---|---|---|
-| 1 | ch01 | Chapter 1 | Siew Kah Lai | 675 | 已写 | 见 git log |
-| 2 | ch02 | Chapter 2 | Cynthia Au Yong | 686 | 待写 |  |
-| 3 | ch03 | Chapter 3 | Kah Lai | 860 | 待写 |  |
+| 1 | ch01 | Chapter 1 | Siew Kah Lai | 675 | 已写 | 06851c46b |
+| 2 | ch02 | Chapter 2 | Cynthia Au Yong | 686 | 已写 | f186042bb |
+| 3 | ch03 | Chapter 3 | Kah Lai | 860 | 已写 | |
 | 4 | ch04 | Chapter 4 | Cynthia | 459 | 待写 |  |
 | 5 | ch05 | Chapter 5 | Kah Lai | 694 | 待写 |  |
 | 6 | ch06 | Chapter 6 | Cynthia | 429 | 待写 |  |
