@@ -1,0 +1,55 @@
+{
+ "book": "blind-fury-a-kutta-kadam-thriller-by-ashwin-sanghi",
+ "chapter": "ch27",
+ "text": "notes/books/mystery-thriller/blind-fury-a-kutta-kadam-thriller-by-ashwin-sanghi/text/ch27_chapter_27.txt",
+ "facts": [
+  {
+   "fact": "简报：Kunwar 六十五岁，是孟买富豪圈首选的毒品供应者；Xavier 最近见过他。",
+   "anchor": "Brijesh Kunwar, sixty-five.",
+   "start": 23,
+   "end": 50
+  },
+  {
+   "fact": "Kunwar 二十一岁时与三十二人一起被比哈尔警察关押，警察用缝麻袋的长针 takwa 刺瞎他的双眼。",
+   "anchor": "The cops took a takwa, a long needle used for stitching gunny bags, and pierced his eyes with it",
+   "start": 665,
+   "end": 761
+  },
+  {
+   "fact": "这就是「Bhagalpur 致盲事件」；Kadam 学生时代在报上读过。",
+   "anchor": "The Bhagalpur Blindings",
+   "start": 933,
+   "end": 956
+  },
+  {
+   "fact": "施暴时酸瓶从警察手中滑落，大量酸液泼到 Kunwar 脸上。",
+   "anchor": "the bottle slipped out of the cop’s hand",
+   "start": 1574,
+   "end": 1614
+  },
+  {
+   "fact": "Kunwar 被叔叔托付给孟买黑帮老大 Babu Bihari 做杂役，后来自立门户，成为孟买最有势力的毒贩。",
+   "anchor": "Kunwar set up his own operation",
+   "start": 2064,
+   "end": 2095
+  },
+  {
+   "fact": "Sawant 推测 Xavier 等人把货卖给富人，Bhoir 与 Xavier 打架可能因为争夺客户。",
+   "anchor": "Maybe that’s why Bhoir and Xavier fought?",
+   "start": 2623,
+   "end": 2664
+  },
+  {
+   "fact": "Ketul 指出：Kunwar 多年前失明，而三起命案的死者都被摘去眼睛，可能是复仇。",
+   "anchor": "in all three of our murder cases, the eyes were removed",
+   "start": 2776,
+   "end": 2831
+  },
+  {
+   "fact": "Kadam 下令查死者背景，看是否有家人在比哈尔当过警察。",
+   "anchor": "Find out if any family members were ever cops in Bihar",
+   "start": 3073,
+   "end": 3127
+  }
+ ]
+}
