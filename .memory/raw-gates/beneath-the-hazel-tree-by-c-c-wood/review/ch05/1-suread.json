@@ -1,0 +1,55 @@
+{
+ "book": "beneath-the-hazel-tree-by-c-c-wood",
+ "chapter": "ch05",
+ "text": "notes/books/novels/beneath-the-hazel-tree-by-c-c-wood/text/ch05_chapter_5.txt",
+ "facts": [
+  {
+   "fact": "她在屋侧晾地毯时，一名来自最近城市王宫、车程三十分钟的传令官从挎包里取出小信封递给她，宣布十天后举行王室庆典，所有适婚女子都被要求出席。",
+   "anchor": "pulling a small envelope from the bag and extending it to me",
+   "start": 1706,
+   "end": 1766
+  },
+  {
+   "fact": "她追问为何所有未婚女子必须出席，传令官答：王子正在寻找新娘。",
+   "anchor": "“The prince is in search of a bride.”",
+   "start": 2099,
+   "end": 2136
+  },
+  {
+   "fact": "她确认屋内无人窥视后背过身拆开蜡封，取出烫金邀请函，函上写明庆典持续三夜、每晚活动不同。",
+   "anchor": "According to the invitation, the festival would last for three nights. Each night, there would be a different event.",
+   "start": 3456,
+   "end": 3572
+  },
+  {
+   "fact": "第一夜是假面舞会，每位适婚男女须戴面具、穿晚礼服，逐一通报入场，王子若想结识谁就安排引见。",
+   "anchor": "The first evening was a masquerade ball. Each eligible woman and man was required to wear a mask and an evening dress.",
+   "start": 3575,
+   "end": 3693
+  },
+  {
+   "fact": "第三夜是不戴面具的舞会，王子当场挑选新娘并立即宣布婚约。",
+   "anchor": "The final night was another ball, this one unmasked. The prince would choose his bride, and the betrothal would be announced immediately.",
+   "start": 4388,
+   "end": 4525
+  },
+  {
+   "fact": "此前数日她清理阁楼时找到母亲的多件上等礼服，进度远超预期，料子无损无污，还找到几副缀羽毛、宝石与镀金的假面。",
+   "anchor": "I’d found several of my mother’s fine gowns while cleaning out the attic over the past days, getting much further along in the project than I expected.",
+   "start": 5396,
+   "end": 5547
+  },
+  {
+   "fact": "长兄凯尔以家主身份多年拒绝她参加舞会：先说她太年幼，费莉西蒂病倒后又坚持要她照料继母，直到继母需要专职护士。",
+   "anchor": "At first, he claimed I was too young. Then, when Felicity fell ill, he was adamant that I tend to her care until she had need of a nurse.",
+   "start": 4677,
+   "end": 4814
+  },
+  {
+   "fact": "再往前两年王子曾与一位公主订婚，却因一场不幸的马车事故失去未婚妻，举国目睹他的悲痛，后又为他另择新娘而欢庆。",
+   "anchor": "The prince had been engaged to a princess two years before that, but lost his fiancée in an unfortunate carriage accident.",
+   "start": 2818,
+   "end": 2940
+  }
+ ]
+}

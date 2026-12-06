@@ -1,0 +1,55 @@
+{
+ "book": "beneath-the-hazel-tree-by-c-c-wood",
+ "chapter": "ch04",
+ "text": "notes/books/novels/beneath-the-hazel-tree-by-c-c-wood/text/ch04_chapter_4.txt",
+ "facts": [
+  {
+   "fact": "卡埃尔（Cael）在埃拉（Ella）擦肩而过时克制住没有伸手，一动不动地等到听见她快步上楼后才放松绷紧的身体。",
+   "anchor": "I waited, motionless, until I heard her rapid footfalls on the stairs.",
+   "start": 317,
+   "end": 387
+  },
+  {
+   "fact": "意识到自己在这个位置能听见埃拉卧室里的哭声后，卡埃尔在一周之内把书房从图书馆一隅搬到了现在的位置。",
+   "anchor": "Within a week, I’d moved my study from a corner of the library to where it was now.",
+   "start": 1417,
+   "end": 1500
+  },
+  {
+   "fact": "埃文（Ewan）闯进上锁的书房质问卡埃尔，说他告知埃德蒙王子的事是要卡埃尔出面干预，而不是伤害埃拉。",
+   "anchor": "“I told you about Edmund so you could intervene, not hurt her.”",
+   "start": 1813,
+   "end": 1876
+  },
+  {
+   "fact": "卡埃尔对埃文承认，他当初向爱丽丝（Alice）求婚是出于身为长子的责任——延续家族姓氏与血脉，而非出于爱情。",
+   "anchor": "As the eldest, it was my duty to carry on the family name and ensure our lineage. That was why I asked her to marry me.",
+   "start": 3334,
+   "end": 3453
+  },
+  {
+   "fact": "卡埃尔当面承认他已经选择放弃延续家族血脉这项责任。",
+   "anchor": "“It is a duty I’ve chosen to abandon,”",
+   "start": 3678,
+   "end": 3716
+  },
+  {
+   "fact": "埃文低声点破：如果卡埃尔得不到埃拉，他就谁也不会要了。",
+   "anchor": "“Because if you cannot have Ella, you’ll have no one,” he murmured.",
+   "start": 3881,
+   "end": 3948
+  },
+  {
+   "fact": "面对埃文“你愿意和我共享她吗”的追问，卡埃尔回答他和埃文共享一切，埃拉也不例外。",
+   "anchor": "“I share everything with you. Why would she be any different?”",
+   "start": 4516,
+   "end": 4578
+  },
+  {
+   "fact": "卡埃尔告诉埃文，他必须先取得一位可信之人的援助，等对方同意后再把自己的计划告诉埃文，并立誓保护埃拉。",
+   "anchor": "“I have to secure aid from someone I trust. Once I have their agreement, I will tell you my plan,”",
+   "start": 4738,
+   "end": 4836
+  }
+ ]
+}

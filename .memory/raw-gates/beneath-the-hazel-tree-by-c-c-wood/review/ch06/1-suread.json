@@ -1,0 +1,55 @@
+{
+ "book": "beneath-the-hazel-tree-by-c-c-wood",
+ "chapter": "ch06",
+ "text": "notes/books/novels/beneath-the-hazel-tree-by-c-c-wood/text/ch06_chapter_6.txt",
+ "facts": [
+  {
+   "fact": "连续五天，Ella 晚饭一结束就上楼回房，深夜门缝仍透出油灯光，Ewan 断定她在撒谎。",
+   "anchor": "for the past five days, she’d taken to going up to her room the moment dinner was over",
+   "start": 315,
+   "end": 401
+  },
+  {
+   "fact": "当天早上国王送来一封密令，给 Ewan 一项他无法拒绝、也不能转派给其他间谍的任务。",
+   "anchor": "A missive from the king arrived this morning. He had a mission for me.",
+   "start": 779,
+   "end": 849
+  },
+  {
+   "fact": "Cael 对 Ewan 的担忧不以为意，说只要 Ella 留在宅子里，他不在乎她如何打发时间。",
+   "anchor": "As long as she remains in the house, I don’t care what Ella does with her time,",
+   "start": 1190,
+   "end": 1269
+  },
+  {
+   "fact": "Ewan 告诉 Ella 自己接下来两周要外出，出发前有话要问她。",
+   "anchor": "I’ll be gone for the next couple of weeks, and I need to ask you something before I leave.",
+   "start": 4732,
+   "end": 4822
+  },
+  {
+   "fact": "Ella 脸红否认，称只是这周睡不好，靠读书或做刺绣放松，以此搪塞。",
+   "anchor": "I’ve just had some difficulty sleeping this week, and I’ve been reading or working on my embroidery in an effort to relax.",
+   "start": 5998,
+   "end": 6120
+  },
+  {
+   "fact": "Ewan 吻她，两步之内把她背抵在榛树干上，用身体重量将她钉住。",
+   "anchor": "In two steps, I had her back pressed against the trunk of the hazel tree, pinning her in place with my weight.",
+   "start": 8882,
+   "end": 8992
+  },
+  {
+   "fact": "有人喊 Ella 名字的声音随风飘来，打断了两人的吻。",
+   "anchor": "Until the sound of her name drifted toward us on the wind.",
+   "start": 10588,
+   "end": 10646
+  },
+  {
+   "fact": "Ewan 放下她后立刻退入树影，Cael 走上山坡时他已藏好，未被撞见。",
+   "anchor": "Then, I released her and slipped into the trees behind her.",
+   "start": 11109,
+   "end": 11168
+  }
+ ]
+}
