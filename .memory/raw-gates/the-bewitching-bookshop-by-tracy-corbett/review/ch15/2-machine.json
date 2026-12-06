@@ -1,0 +1,472 @@
+{
+  "chapter": 15,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/the-bewitching-bookshop-by-tracy-corbett/ch15 chapter fourteen.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/the-bewitching-bookshop-by-tracy-corbett/text/ch15_chapter_14.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "If Seb hoped the elation of yesterday’s entanglement with Remy on the beach would continue today, he’d been wrong. Entan",
+          "ok": true,
+          "pos": 18
+        }
+      ],
+      "words": 38
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "But any hope of picking up where they’d left off disintegrated when he received a call from the mainland saying his fath",
+          "ok": true,
+          "pos": 251
+        }
+      ],
+      "words": 28
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "‘It’s not about what we paid for it,’ Isla cut in, squeezing Ambrose’s hand. ‘It’s about what the chaise longue is worth",
+          "ok": true,
+          "pos": 2444
+        }
+      ],
+      "words": 40
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "‘It’s an ancestry site. Isla and I have submitted our DNA and we are awaiting the results. We’re hoping to find Isla’s r",
+          "ok": true,
+          "pos": 3435
+        }
+      ],
+      "words": 77
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "‘It has been the day from hell.’ Hudson hung up his coat. ‘I travelled all the way to the mainland, only to find the sol",
+          "ok": true,
+          "pos": 4860
+        }
+      ],
+      "words": 58
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "‘I walked around town. That’s when the man spilled his drink over me. I couldn’t go inside anywhere looking such a mess,",
+          "ok": true,
+          "pos": 6278
+        }
+      ],
+      "words": 36
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "‘Fancy making it extraordinary?’ Her smile was dazzling. ‘I thought you’d never ask.’ She grabbed the front of his shirt",
+          "ok": true,
+          "pos": 10052
+        }
+      ],
+      "words": 47
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "Red-hot lust deserted him like a severed artery, replaced by a searing pain that jabbed his skin each time he touched th",
+          "ok": true,
+          "pos": 14363
+        }
+      ],
+      "words": 45
+    },
+    {
+      "block": "原句9",
+      "no": 9,
+      "segments": [
+        {
+          "text": "‘Stop lying to me.’ He climbed to his feet, disorientated and trouserless. ‘This is serious stuff. You don’t know the ra",
+          "ok": true,
+          "pos": 16065
+        }
+      ],
+      "words": 26
+    },
+    {
+      "block": "原句10",
+      "no": 10,
+      "segments": [
+        {
+          "text": "‘Something like",
+          "ok": true,
+          "pos": 17602
+        },
+        {
+          "text": "he might be more understanding if he knew what it was like to lose control over his decisions and have the opposite thin",
+          "ok": true,
+          "pos": 17618
+        }
+      ],
+      "words": 29
+    },
+    {
+      "block": "原句11",
+      "no": 11,
+      "segments": [
+        {
+          "text": "‘The letter is getting warmer.’ She held it away from her. ‘It’s hot now",
+          "ok": true,
+          "pos": 20802
+        },
+        {
+          "text": "too hot.’ The letter burst into flames and disintegrated into ash. Remy ran to the sink and ran her hands beneath cold w",
+          "ok": true,
+          "pos": 20872
+        }
+      ],
+      "words": 37
+    },
+    {
+      "block": "原句12",
+      "no": 12,
+      "segments": [
+        {
+          "text": "‘I don’t know what you did to me,’ his father said to Remy, ‘but thankfully, I’ve come to my senses. I see you for what ",
+          "ok": true,
+          "pos": 23685
+        }
+      ],
+      "words": 34
+    },
+    {
+      "block": "原句13",
+      "no": 13,
+      "segments": [
+        {
+          "text": "‘Because after all you said about believing in me, assuring me I was a good person and I wasn’t really dangerous, when i",
+          "ok": true,
+          "pos": 27309
+        }
+      ],
+      "words": 54
+    },
+    {
+      "block": "原句14",
+      "no": 14,
+      "segments": [
+        {
+          "text": "Written inside the book was an inscription. For Sebastian, I love my earring",
+          "ok": true,
+          "pos": 29763
+        },
+        {
+          "text": "it makes me feel empowered and unique. I no longer feel like a dangerous weirdo. Thank you",
+          "ok": true,
+          "pos": 29841
+        }
+      ],
+      "words": 30
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 57,
+        "关键词": 0,
+        "为什么这样写": 71,
+        "读者视角提示": 26
+      },
+      "cjk_ratio": {
+        "中文理解": 0.7,
+        "关键词": 0.0,
+        "为什么这样写": 0.73,
+        "读者视角提示": 0.58
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 38,
+        "关键词": 0,
+        "为什么这样写": 74,
+        "读者视角提示": 23
+      },
+      "cjk_ratio": {
+        "中文理解": 0.88,
+        "关键词": 0.0,
+        "为什么这样写": 0.69,
+        "读者视角提示": 0.49
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 58,
+        "关键词": 0,
+        "为什么这样写": 68,
+        "读者视角提示": 29
+      },
+      "cjk_ratio": {
+        "中文理解": 0.73,
+        "关键词": 0.0,
+        "为什么这样写": 0.68,
+        "读者视角提示": 0.5
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 100,
+        "关键词": 0,
+        "为什么这样写": 65,
+        "读者视角提示": 17
+      },
+      "cjk_ratio": {
+        "中文理解": 0.66,
+        "关键词": 0.0,
+        "为什么这样写": 0.59,
+        "读者视角提示": 0.39
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 63,
+        "关键词": 0,
+        "为什么这样写": 77,
+        "读者视角提示": 31
+      },
+      "cjk_ratio": {
+        "中文理解": 0.76,
+        "关键词": 0.0,
+        "为什么这样写": 0.81,
+        "读者视角提示": 0.61
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 49,
+        "关键词": 0,
+        "为什么这样写": 78,
+        "读者视角提示": 25
+      },
+      "cjk_ratio": {
+        "中文理解": 0.86,
+        "关键词": 0.0,
+        "为什么这样写": 0.8,
+        "读者视角提示": 0.49
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 64,
+        "关键词": 0,
+        "为什么这样写": 64,
+        "读者视角提示": 28
+      },
+      "cjk_ratio": {
+        "中文理解": 0.84,
+        "关键词": 0.0,
+        "为什么这样写": 0.77,
+        "读者视角提示": 0.44
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 84,
+        "关键词": 0,
+        "为什么这样写": 78,
+        "读者视角提示": 29
+      },
+      "cjk_ratio": {
+        "中文理解": 0.88,
+        "关键词": 0.0,
+        "为什么这样写": 0.82,
+        "读者视角提示": 0.45
+      }
+    },
+    {
+      "block": "原句9",
+      "cjk": {
+        "中文理解": 41,
+        "关键词": 0,
+        "为什么这样写": 72,
+        "读者视角提示": 34
+      },
+      "cjk_ratio": {
+        "中文理解": 0.8,
+        "关键词": 0.0,
+        "为什么这样写": 0.72,
+        "读者视角提示": 0.65
+      }
+    },
+    {
+      "block": "原句10",
+      "cjk": {
+        "中文理解": 38,
+        "关键词": 0,
+        "为什么这样写": 83,
+        "读者视角提示": 33
+      },
+      "cjk_ratio": {
+        "中文理解": 0.84,
+        "关键词": 0.0,
+        "为什么这样写": 0.85,
+        "读者视角提示": 0.46
+      }
+    },
+    {
+      "block": "原句11",
+      "cjk": {
+        "中文理解": 36,
+        "关键词": 0,
+        "为什么这样写": 70,
+        "读者视角提示": 23
+      },
+      "cjk_ratio": {
+        "中文理解": 0.68,
+        "关键词": 0.0,
+        "为什么这样写": 0.74,
+        "读者视角提示": 0.55
+      }
+    },
+    {
+      "block": "原句12",
+      "cjk": {
+        "中文理解": 50,
+        "关键词": 0,
+        "为什么这样写": 68,
+        "读者视角提示": 25
+      },
+      "cjk_ratio": {
+        "中文理解": 0.77,
+        "关键词": 0.0,
+        "为什么这样写": 0.56,
+        "读者视角提示": 0.38
+      }
+    },
+    {
+      "block": "原句13",
+      "cjk": {
+        "中文理解": 73,
+        "关键词": 0,
+        "为什么这样写": 82,
+        "读者视角提示": 32
+      },
+      "cjk_ratio": {
+        "中文理解": 0.88,
+        "关键词": 0.0,
+        "为什么这样写": 0.75,
+        "读者视角提示": 0.58
+      }
+    },
+    {
+      "block": "原句14",
+      "cjk": {
+        "中文理解": 47,
+        "关键词": 0,
+        "为什么这样写": 80,
+        "读者视角提示": 27
+      },
+      "cjk_ratio": {
+        "中文理解": 0.71,
+        "关键词": 0.0,
+        "为什么这样写": 0.77,
+        "读者视角提示": 0.68
+      }
+    }
+  ],
+  "form": {
+    "h1": "15. Chapter Fourteen",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 14,
+    "block_median": 13.0,
+    "block_range": [
+      4,
+      15
+    ],
+    "profile": "novels",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 14,
+    "quote_long": 0,
+    "segments": 17,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 5488,
+    "block_target": [
+      10,
+      15
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 19 章中位 13、最高 15（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

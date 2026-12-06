@@ -1,0 +1,76 @@
+{
+  "chapter": "ch15",
+  "text_file": "text/ch15_chapter_14.txt",
+  "facts": [
+    {
+      "summary": "塞布接到本土（mainland）来电：父亲哈德森因刑事毁坏被警方警告——他踹办公椅，震裂了律师事务所的前窗。",
+      "anchor": "his father had been cautioned for criminal damage",
+      "start": 399,
+      "end": 448
+    },
+    {
+      "summary": "哈德森满身泥污冲回古董店，讲述“地狱般的一天”：专程去本土却发现律师把预约重复安排、人不在，秘书还叫来警察；回到租的车发现罚单且车轮被锁，等四小时才解锁，又因迟还被租车公司罚款；他自称有醉汉从酒馆门里跌出、把啤酒洒在他身上，随后去墓地给亡妻 Mhairi 献花，并站在弟弟 Fabian 的纪念牌前吼他“抛弃了我”；最后说也许该去看医生，塞布表示会替他预约。",
+      "anchor": "only to find the solicitor had double-booked the appointment",
+      "start": 5146,
+      "end": 5206
+    },
+    {
+      "summary": "安布罗斯与伊斯拉在族谱网站上提交了 DNA、等待结果，想借此寻找伊斯拉的亲属；安布罗斯说自己主要是为支持伊斯拉才一起做。",
+      "anchor": "an ancestry site. Isla and I have submitted our DNA and we are awaiting the results",
+      "start": 3571,
+      "end": 3654
+    },
+    {
+      "summary": "塞布到书店找蕾米；蕾米抓住他衬衫前襟把他拉进店里，两人一路亲吻、边脱衣边上螺旋楼梯，蕾米还踢飞靴子（一只落在柜台，一只卡进橡树）。",
+      "anchor": "She grabbed the front of his shirt and pulled him inside the bookshop",
+      "start": 10499,
+      "end": 10568
+    },
+    {
+      "summary": "两人滚下床撞翻床头柜，塞布被一团纸扎到；纸团是他父亲寄给蕾米、威胁起诉的信，信中带黑魔法。塞布质问她是否诅咒了父亲，蕾米否认是故意的，只说可能“抱怨过”希望哈德森体会失控的滋味。",
+      "anchor": "It was the letter his father had sent Remy threatening court action.",
+      "start": 15142,
+      "end": 15210
+    },
+    {
+      "summary": "蕾米在塞布要求下握住信、命令魔法解除对 Hudson Knightley 的诅咒；店内轰鸣、冷气消失，信变热后起火化为灰烬，塞布用魔法探查确认负面气息已消散。",
+      "anchor": "The letter burst into flames and disintegrated into ash.",
+      "start": 21563,
+      "end": 21619
+    },
+    {
+      "summary": "诅咒解除后哈德森立刻冲进书店，骂蕾米是“邪恶女巫”、和她祖母一样，限她一周内离开；他提出免掉她的债务、按市价现金买下书店，两年后再办过户，蕾米同意离开。",
+      "anchor": "You have one week. After that, I expect you gone.",
+      "start": 27711,
+      "end": 27760
+    },
+    {
+      "summary": "蕾米拒绝再谈，指出塞布口口声声相信她却在此事上认定她故意诅咒、把最坏的可能安在她身上，让他离开；塞布回地下室翻开蕾米送他的《Cornwall by Design》，发现书中夹着速写和题词（“I love my earring…”），最后一拳砸在墙上。",
+      "anchor": "when it came to it, you thought the worst of me",
+      "start": 28346,
+      "end": 28393
+    }
+  ],
+  "relationships": [
+    "塞布与蕾米：互有好感的恋人关系，本章由亲密升温转为信任破裂（塞布怀疑她故意诅咒父亲，蕾米指责他把自己想成最坏的人）。",
+    "塞布与哈德森：父子；塞布为父亲收拾烂摊子、替他预约医生，但最终在父亲与蕾米之间选择家人。",
+    "哈德森与蕾米：哈德森视她为危险女巫，宣称自己有责任保护小镇、要她一周内离开，并提出现金买下书店（遗产与遗嘱事务另由律师处理）。",
+    "哈德森与 Mhairi：夫妻，Mhairi 已故；哈德森去墓地给她献花。",
+    "哈德森与 Fabian：兄弟，Fabian 已去世二十五年；哈德森在纪念牌前吼他“抛弃了我”。",
+    "安布罗斯与伊斯拉：情侣/伴侣，共同经营古董店，一起做 DNA 族谱检测寻找伊斯拉的亲人。",
+    "伊斯拉与婴儿诺亚：母子；伊斯拉摇婴儿车哄他。",
+    "蕾米与西奥：西奥送过她黑色蕾丝内衣（她本章穿着）。",
+    "塞布与威尔：朋友；威尔因施诅咒被逐出 Whisper Haven，至今未归（塞布以此说明镇规）。",
+    "蕾米与祖母：祖母留下书店和遗嘱限制（两年内不得出售）。"
+  ],
+  "numbers_dates": [
+    "哈德森被限“一周”（one week）内离开/搬走书店。",
+    "遗嘱条款：蕾米两年内不得出售书店，且期间须住在这里。",
+    "Fabian 已去世二十五年（twenty-five years）。",
+    "两人已是第二次在亲密中途被打断（Twice now）。",
+    "哈德森等拖车/解锁等了四小时（Four hours）。",
+    "伊斯拉与安布罗斯二十分钟后（Twenty minutes later）谈成躺椅生意。",
+    "时间背景：明亮的六月阳光（bright June sunshine）。",
+    "躺椅被安布罗斯称为十九世纪初的古董（early nineteenth century）。"
+  ]
+}

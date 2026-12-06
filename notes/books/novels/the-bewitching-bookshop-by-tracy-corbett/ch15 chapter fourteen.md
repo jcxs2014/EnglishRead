@@ -145,6 +145,16 @@ modified: "2026-12-06"
 
 **读者视角提示**：注意「What chance do I have」——她已经把判决权交给了别人；这句话也为她后面的离开提供了心理逻辑。
 
+> **原句 14:** "Written inside the book was an inscription. For Sebastian, I love my earring… it makes me feel empowered and unique. I no longer feel like a dangerous weirdo. Thank you."
+
+**中文理解**：书里写着一则题词：「给 Sebastian：我爱我的耳环……它让我觉得自己有力量、与众不同。我不再觉得自己是个危险的怪人了。谢谢你。」
+
+**关键词**：Written inside the book / For Sebastian / I love my earring / I no longer feel like a dangerous weirdo
+
+**为什么这样写**：这是 Remy 留给 Seb 的「反向情书」：她不说「我爱你」，而用「你让我不再觉得自己是怪人」来定义这份礼物的分量。作者把题词放在 Seb 砸墙之前，让读者先读到她的感激，再听见他的崩溃——两句话之间隔着一整章的误解。
+
+**读者视角提示**：注意题词以「Thank you」收束，而不是以爱语收束；这份克制让后面的砸墙更疼。
+
 ## 本章词汇
 
 ### ⭐⭐⭐ 高级
