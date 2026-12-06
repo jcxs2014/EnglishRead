@@ -1,0 +1,54 @@
+{
+  "chapter": "ch42",
+  "source": "text/ch42_chapter_41.txt",
+  "facts": [
+    {
+      "fact": "星期日傍晚，Paget 在贝克街 64 号 Maclean 上校的办公室汇报，两人喝着十二年份的斯佩塞单一麦芽威士忌。",
+      "anchor": "twelve-year-old Speyside",
+      "start": 873,
+      "end": 897
+    },
+    {
+      "fact": "Paget 承认若不是 Station X 最后关头交出情报，德国人就从他眼皮底下溜过去了。",
+      "anchor": "Jerry would have slipped right past us",
+      "start": 1280,
+      "end": 1318
+    },
+    {
+      "fact": "Paget 说波兰俘虏当晚天黑后启程去北非，能走的伤员随行，担架伤员留下由 Fitzgerald 看管。",
+      "anchor": "They sail after dark tomorrow for North Africa",
+      "start": 2715,
+      "end": 2761
+    },
+    {
+      "fact": "警方没记录四名被俘飞行员的被捕地点和时间，四人在早上八点前就被移交给了皇家宪兵。",
+      "anchor": "All four were handed over to the RMP by eight this morning",
+      "start": 4639,
+      "end": 4697
+    },
+    {
+      "fact": "Paget 计划天亮飞往 Penrith，因为全英战俘营只有两座、都在西北部。",
+      "anchor": "Fly to Penrith at first light",
+      "start": 4988,
+      "end": 5017
+    },
+    {
+      "fact": "Paget 要带 Third Officer Ormesby 同行做翻译，她以为这只是例行问话、收尾工作。",
+      "anchor": "Third Officer Ormesby and I",
+      "start": 5374,
+      "end": 5401
+    },
+    {
+      "fact": "Paget 的收尾方案是确认目标后把 Ormesby 送回 Bletchley，由 Fitzgerald 和他把人带走继续审问，从此不再放回。",
+      "anchor": "Fitzgerald and I take him off for some further questioning",
+      "start": 5923,
+      "end": 5981
+    },
+    {
+      "fact": "Maclean 转述首相当晚与 Dalton 的谈话：把美国人拉进战争已是头号优先，部长因此害怕行动曝光。",
+      "anchor": "Reeling them in is now the number one priority",
+      "start": 6268,
+      "end": 6314
+    }
+  ]
+}

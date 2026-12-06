@@ -1,0 +1,54 @@
+{
+  "chapter": "ch40",
+  "source": "text/ch40_chapter_39.txt",
+  "facts": [
+    {
+      "fact": "0750 时，在伊普斯威奇拘留所（Ipswich Cage），德国空军中尉 Durkheim 出现在牢房门口，命令特别巡警立刻送来四杯咖啡。",
+      "anchor": "You. Coffee. Four cups. Now.",
+      "start": 960,
+      "end": 988
+    },
+    {
+      "fact": "Durkheim 自报身份为 Leutnant Durkheim，命令三名被俘空军人员逐一作报告。",
+      "anchor": "I am Leutnant Durkheim",
+      "start": 1155,
+      "end": 1177
+    },
+    {
+      "fact": "Mittelsten 军士报出自己隶属第 3 轰炸机联队（Kampfgeschwader 3）第二大队，话没说完就被 Durkheim 用食指压唇制止。",
+      "anchor": "Kampfgeschwader 3, second group",
+      "start": 1293,
+      "end": 1324
+    },
+    {
+      "fact": "Conrad 插话，冒用 Unteroffizier Bauer 的身份，并称自己属于第 5 侦察中队（Staffel 5）、Bohm 少校是他的指挥官。",
+      "anchor": "Unteroffizier Bauer, Herr Leutnant",
+      "start": 2098,
+      "end": 2132
+    },
+    {
+      "fact": "Durkheim 走到 Hartmann 面前，抓住他的头发把脑袋从水桶里拽出来，低声骂他是第三帝国飞行员的耻辱。",
+      "anchor": "grasping him by the hair and dragging his head out of the bucket",
+      "start": 1908,
+      "end": 1972
+    },
+    {
+      "fact": "Durkheim 把第三杯茶递给 Hartmann，等男孩伸手去接时却把整杯茶倒进了水桶。",
+      "anchor": "tipped its contents into the bucket",
+      "start": 3359,
+      "end": 3394
+    },
+    {
+      "fact": "一名格拉斯哥口音的皇家宪兵军官拿着名册走进牢房，舔了舔铅笔尖，开始按名单点名。",
+      "anchor": "Right. Listen in and answer yer names",
+      "start": 3760,
+      "end": 3797
+    },
+    {
+      "fact": "两名特别巡警急于讨好军官，出去时忘了锁上牢门。",
+      "anchor": "they forgot to lock the door",
+      "start": 1122,
+      "end": 1150
+    }
+  ]
+}
