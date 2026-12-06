@@ -1,0 +1,73 @@
+{
+ "book": "the-best-revenge-by-amy-carol-reeves",
+ "chapter": "ch04",
+ "text": "notes/books/novels/the-best-revenge-by-amy-carol-reeves/text/ch04_chapter_4.txt",
+ "facts": [
+  {
+   "fact": "运河边散步时 Chad 冲汉娜说“你不知道全职写作是什么滋味”，她忍住没说：他能全职写，全靠她养。",
+   "anchor": "You don’t know what it’s like to be a full-time writer",
+   "start": 594,
+   "end": 648
+  },
+  {
+   "fact": "Chad 拒绝和姐妹俩去街边 taco 车，说“从卡车里吃东西有点恶心”，Natalie 回敬“嫌那是劳动阶级？”",
+   "anchor": "I don’t do food trucks",
+   "start": 1799,
+   "end": 1821
+  },
+  {
+   "fact": "Natalie 直言汉娜这两年“越来越不像自己”：不上瑜伽和单车课、总是很累、穿得像在刻意扮图书馆员。",
+   "anchor": "You’ve become less of your own person",
+   "start": 2896,
+   "end": 2933
+  },
+  {
+   "fact": "Natalie 当面算账：过去五个月 Chad 对账单贡献是“Nothing”（一分没有）。",
+   "anchor": "how much has he contributed to the bills",
+   "start": 4404,
+   "end": 4444
+  },
+  {
+   "fact": "Natalie 说她全部精力都花在谈他的书、养他写书上，她该有自己的时间与支持；连她的发根都没人管。",
+   "anchor": "You still spend all your energy talking to him about his books",
+   "start": 4850,
+   "end": 4912
+  },
+  {
+   "fact": "Natalie 把两人的对话画成饼图，认定大约九成都在谈 Chad 的书（汉娜自己承认约六成）。",
+   "anchor": "how much has he contributed to the bills in the past five months",
+   "start": 4404,
+   "end": 4468
+  },
+  {
+   "fact": "接下来几周汉娜只剩工作：开衫起球、找不到粘毛滚、发根又长出半英寸、再没时间写作。",
+   "anchor": "self-care goes completely down the drain",
+   "start": 9193,
+   "end": 9233
+  },
+  {
+   "fact": "Chad 声称“写作高峰期”需要有机 tempeh 和炒羽衣甘蓝，汉娜再晚也去买来炒好，自己独自吃通心粉。",
+   "anchor": "organic tempeh and sautéed kale",
+   "start": 9825,
+   "end": 9856
+  },
+  {
+   "fact": "母亲 Louisa 突然上门，直问“这段时间 Chad 为你做了什么”，并说她从没教女儿为了男人丢掉自我。",
+   "anchor": "What is Chad doing for you during this time",
+   "start": 14767,
+   "end": 14810
+  },
+  {
+   "fact": "母亲留下同事 Maura 的心理咨询名片、说这几节免费，因为看出女儿“被磨损”。",
+   "anchor": "lose their sense of self",
+   "start": 16359,
+   "end": 16383
+  },
+  {
+   "fact": "Chad 做完九十分钟按摩回家，自称只是“出去做了一点自我照顾”；母亲冷冷回他一句，转身出门。",
+   "anchor": "Just stepped out for a little bit of self-care",
+   "start": 18157,
+   "end": 18203
+  }
+ ]
+}
