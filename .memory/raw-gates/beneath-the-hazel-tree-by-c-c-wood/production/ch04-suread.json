@@ -4,82 +4,52 @@
  "text": "notes/books/novels/beneath-the-hazel-tree-by-c-c-wood/text/ch04_chapter_4.txt",
  "facts": [
   {
-   "fact": "Cael 看着 Ella 哭，指节作响、指甲在掌心掐出沟，靠自制力才没伸手抓她。",
-   "anchor": "My knuckles cracked, and my fingernails created grooves in my palm as I watched the sheen of tears brighten Ella’s eyes.",
-   "start": 69,
-   "end": 189
+   "fact": "卡埃尔（Cael）在埃拉（Ella）擦肩而过时克制住没有伸手，一动不动地等到听见她快步上楼后才放松绷紧的身体。",
+   "anchor": "I waited, motionless, until I heard her rapid footfalls on the stairs.",
+   "start": 317,
+   "end": 387
   },
   {
-   "fact": "Cael 一周之内就把书房搬到能听见 Ella 卧室动静的位置。",
+   "fact": "意识到自己在这个位置能听见埃拉卧室里的哭声后，卡埃尔在一周之内把书房从图书馆一隅搬到了现在的位置。",
    "anchor": "Within a week, I’d moved my study from a corner of the library to where it was now.",
    "start": 1417,
    "end": 1500
   },
   {
-   "fact": "Ewan 闯进 Cael 锁了门的书房。",
-   "anchor": "“Ewan, I locked that door for a reason.”",
-   "start": 1667,
-   "end": 1707
+   "fact": "埃文（Ewan）闯进上锁的书房质问卡埃尔，说他告知埃德蒙王子的事是要卡埃尔出面干预，而不是伤害埃拉。",
+   "anchor": "“I told you about Edmund so you could intervene, not hurt her.”",
+   "start": 1813,
+   "end": 1876
   },
   {
-   "fact": "Ewan 当面指责 Cael 把 Ella 弄哭了。",
-   "anchor": "“You made her cry.”",
-   "start": 1710,
-   "end": 1729
+   "fact": "卡埃尔对埃文承认，他当初向爱丽丝（Alice）求婚是出于身为长子的责任——延续家族姓氏与血脉，而非出于爱情。",
+   "anchor": "As the eldest, it was my duty to carry on the family name and ensure our lineage. That was why I asked her to marry me.",
+   "start": 3334,
+   "end": 3453
   },
   {
-   "fact": "Cael 辩称自己做的是保护她所必须的事。",
-   "anchor": "“Unfortunately, I’m doing what I must in order to protect her.”",
-   "start": 1895,
-   "end": 1958
-  },
-  {
-   "fact": "Cael 失控，一把把书、纸和沉重的镇纸扫到地上。",
-   "anchor": "The final thread of my control snapped, and my hand shot out to the side, knocking a stack of books, papers, and a heavy crystal paperweight to the floor.",
-   "start": 2124,
-   "end": 2278
-  },
-  {
-   "fact": "Cael 点破 Ewan 想要 Ella，但为时已晚。",
-   "anchor": "“Because you want her, but it’s too late.”",
-   "start": 2752,
-   "end": 2794
-  },
-  {
-   "fact": "Cael 承认自己也想要一个得不到的人。",
-   "anchor": "“You’re not the only one who wants what he can’t have, Ewan.",
-   "start": 2864,
-   "end": 2924
-  },
-  {
-   "fact": "Cael 当年向 Alice 求婚是为家族责任，把她当朋友，觉得她做妻子「可以忍受」。",
-   "anchor": "That was why I asked her to marry me. As my friend, I would have found her tolerable as my wife.",
-   "start": 3416,
-   "end": 3512
-  },
-  {
-   "fact": "Cael 承认自己选择放弃长子延续香火的责任。",
-   "anchor": "“It is a duty I’ve chosen to abandon,” I admitted",
+   "fact": "卡埃尔当面承认他已经选择放弃延续家族血脉这项责任。",
+   "anchor": "“It is a duty I’ve chosen to abandon,”",
    "start": 3678,
-   "end": 3727
+   "end": 3716
   },
   {
-   "fact": "Cael 说他一直把 Ella 想成「我们两个人的」。",
-   "anchor": "“I always thought of her as ours.”",
-   "start": 4390,
-   "end": 4424
+   "fact": "埃文低声点破：如果卡埃尔得不到埃拉，他就谁也不会要了。",
+   "anchor": "“Because if you cannot have Ella, you’ll have no one,” he murmured.",
+   "start": 3881,
+   "end": 3948
   },
   {
-   "fact": "Cael 说他和 Ewan 什么都分享，Ella 也不该例外。",
+   "fact": "面对埃文“你愿意和我共享她吗”的追问，卡埃尔回答他和埃文共享一切，埃拉也不例外。",
    "anchor": "“I share everything with you. Why would she be any different?”",
    "start": 4516,
    "end": 4578
   },
   {
-   "fact": "王子曾害过 Alice；Cael 没救成未婚妻，但发誓要救 Ella。",
-   "anchor": "I would not let Prince Edmund harm my stepsister the way he harmed Alice. I couldn’t save my fiancée, but I would save Ella.",
-   "start": 4894,
-   "end": 5018
+   "fact": "卡埃尔告诉埃文，他必须先取得一位可信之人的援助，等对方同意后再把自己的计划告诉埃文，并立誓保护埃拉。",
+   "anchor": "“I have to secure aid from someone I trust. Once I have their agreement, I will tell you my plan,”",
+   "start": 4738,
+   "end": 4836
   }
  ]
 }

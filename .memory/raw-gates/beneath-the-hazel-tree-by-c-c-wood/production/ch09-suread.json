@@ -4,88 +4,52 @@
  "text": "notes/books/novels/beneath-the-hazel-tree-by-c-c-wood/text/ch09_chapter_9.txt",
  "facts": [
   {
-   "fact": "Ella 花十个夜晚把母亲的三件旧礼服改制得更现代。",
+   "fact": "埃拉用过去十个夜晚缝制、收褶、改缝母亲的三件旧礼服，改造成更时新的款式。",
    "anchor": "I had spent the past ten nights hemming, tucking, and stitching away at three of my mother’s old gowns in order to create a more modern style.",
    "start": 573,
    "end": 715
   },
   {
-   "fact": "穿上礼服、戴上面具后，Ella 觉得自己不再像小麻雀，而像天鹅。",
-   "anchor": "No longer did I resemble a little brown sparrow. Somehow, the dress I wore made me as elegant and regal as a swan.",
-   "start": 837,
-   "end": 951
-  },
-  {
-   "fact": "Ella 觉得自己看起来像常参加舞会的贵妇 Ellandra。",
-   "anchor": "No, I looked like Ellandra, a noblewoman who attended balls and parties regularly.",
-   "start": 1164,
-   "end": 1246
-  },
-  {
-   "fact": "前一天下午，Ella 把镜子和装礼服的箱子藏进谷仓的储藏室。",
-   "anchor": "Yesterday afternoon, I’d tucked the mirror in here, along with a small trunk that held my dresses.",
-   "start": 1420,
-   "end": 1518
-  },
-  {
-   "fact": "Ella 从房间窗户沿棚架爬下楼。",
-   "anchor": "I’d climbed out my window and down the trellis that ran down the side of the house.",
-   "start": 1707,
+   "fact": "晚饭后她带着装有晚宴手袋、香水与舞鞋的小袋，从卧室窗户爬出，顺屋侧格架下到地面。",
+   "anchor": "Then, carrying a small sack that held my evening purse, perfume, and dancing slippers, I’d climbed out my window and down the trellis that ran down the side of the house.",
+   "start": 1620,
    "end": 1790
   },
   {
-   "fact": "Ella 少女时代常这样溜出去。",
-   "anchor": "I used to sneak out this way all the time as an adolescent",
-   "start": 1793,
-   "end": 1851
+   "fact": "她默祷格架能撑住她的体重，撑过节庆剩下的三个夜晚。",
+   "anchor": "it would hold my weight for the next three nights until the festival was over",
+   "start": 1977,
+   "end": 2054
   },
   {
-   "fact": "马车上的女孩说王子极英俊，眼睛像冬天海一样冷蓝。",
-   "anchor": "I’ve heard that he is extremely handsome. And that his eyes are as cold and blue as the winter sea.”",
-   "start": 5101,
-   "end": 5201
+   "fact": "集市广场上的马车每辆坐六人，队伍里至少有五辆、可能更多。",
+   "anchor": "Each one held six people, and there were at least five, maybe more.",
+   "start": 4408,
+   "end": 4475
   },
   {
-   "fact": "Ella 想起几周前在集市撞到的那个男人。",
-   "anchor": "The face of the man I bumped into at the market weeks ago flashed in my mind.",
-   "start": 5204,
-   "end": 5281
-  },
-  {
-   "fact": "宫里逐个通报姓名：来自 Grimhaven 的 Ellandra Spencer 小姐。",
+   "fact": "传令官在舞厅门口高声报出她的化名与籍贯：“格里姆黑文的埃兰德拉·斯宾塞小姐！”",
    "anchor": "“Miss Ellandra Spencer of Grimhaven!”",
    "start": 8404,
    "end": 8441
   },
   {
-   "fact": "Ella 先后与 Henry、George、William、John 跳舞。",
-   "anchor": "I thanked Henry for the dance and found myself in the arms of George. Then, William. Then, John.",
-   "start": 12144,
-   "end": 12240
-  },
-  {
-   "fact": "Ella 回想两个继兄言语冷淡，但行为上在一些小事上对她温和。",
-   "anchor": "For so many years, my brothers seemed so distant and uncaring, yet, if I examined their behavior rather than their words, they were kind to me in small ways.",
-   "start": 13219,
-   "end": 13376
-  },
-  {
-   "fact": "侍从传话说 Edmund 王子想认识她。",
+   "fact": "宫廷侍从走来传达：埃德蒙王子殿下想与她相识。",
    "anchor": "“His Highness, Prince Edmund, would like an introduction.”",
    "start": 13585,
    "end": 13643
   },
   {
-   "fact": "Ella 看到浅蓝色虹膜才认出王子就是两周前集市上的男人。",
-   "anchor": "But it wasn’t until he approached me, and I saw the pale blue color of his irises, that I recognized him. It was the handsome man from the market two weeks ago.",
-   "start": 14123,
+   "fact": "她认出王子正是两周前在小村集市上撞到的那个淡蓝眼睛的英俊男子。",
+   "anchor": "It was the handsome man from the market two weeks ago.",
+   "start": 14229,
    "end": 14283
   },
   {
-   "fact": "被礼数与身份困住，Ella 只能点头，把手交给王子，压下脊背上的不安。",
-   "anchor": "Trapped by manners and his status, I simply nodded and placed my hand in his, trying to ignore the icy fingers of unease trailing down my spine.",
-   "start": 15697,
-   "end": 15841
+   "fact": "王子吻过她手背后，让她直呼其名“埃德蒙”。",
+   "anchor": "“Please, call me Edmund.”",
+   "start": 14865,
+   "end": 14890
   }
  ]
 }

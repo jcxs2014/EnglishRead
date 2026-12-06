@@ -4,88 +4,52 @@
  "text": "notes/books/novels/beneath-the-hazel-tree-by-c-c-wood/text/ch02_chapter_2.txt",
  "facts": [
   {
-   "fact": "Ewan 在集市看见有人盯着 Ella，气得握拳想打人，但不能动手。",
-   "anchor": "My hands clenched into tight fists as I fought the urge to punch something.",
+   "fact": "埃文在集市上攥紧拳头、强忍揍人的冲动，因为那个以赤裸馋意盯着埃拉的男人正是布勒斯特里亚王储；他自知无法近身动手，只能远远看着。",
+   "anchor": "My hands clenched into tight fists as I fought the urge to punch something. Preferably the face of the man who was currently staring at Ella with open hunger.",
    "start": 69,
-   "end": 144
+   "end": 227
   },
   {
-   "fact": "盯着 Ella 的是 Blestria 的王储，身边护卫严密；Ewan 无法近身。",
-   "anchor": "The crown prince of Blestria was well protected, even when he walked among his people in a small village market.",
-   "start": 258,
-   "end": 370
+   "fact": "埃拉把草莓交给厨房的人后走到庄园后方的榛树下，面对两块墓碑，在两者之间跪下，动手拔除墓碑底部花丛里的杂草。",
+   "anchor": "she halted beneath a hazel tree, staring down at two headstones. Smoothing her skirt over her knees, she knelt between them and began to weed the flowers planted around the base of each one.",
+   "start": 2590,
+   "end": 2780
   },
   {
-   "fact": "Ewan 叫 Ella「我的小麻雀」，说她引起王储注意并不意外。",
-   "anchor": "It was no surprise my little sparrow caught his attention.",
-   "start": 451,
-   "end": 509
-  },
-  {
-   "fact": "Ewan 认为王储是王国里最坏的男人。",
-   "anchor": "And now she’d caught the attention of the worst man in the kingdom.",
-   "start": 1175,
-   "end": 1242
-  },
-  {
-   "fact": "Ewan 等 Ella 走出王储视线后，从藏身处跟出集市。",
-   "anchor": "Once I was sure Ella was no longer in the prince’s eyeline, I slipped from the nook where I’d taken position and followed her out of the market.",
-   "start": 1500,
-   "end": 1644
-  },
-  {
-   "fact": "Ewan 跟在 Ella 后面回到宅子，说她习惯一成不变。",
-   "anchor": "She glided through the gate and around the house to the kitchen. My stepsister was predictable in her habits.",
-   "start": 2106,
-   "end": 2215
-  },
-  {
-   "fact": "Ella 在榛树下停住，望着两块墓碑。",
-   "anchor": "Blissfully unaware of my presence, she halted beneath a hazel tree, staring down at two headstones.",
-   "start": 2555,
-   "end": 2654
-  },
-  {
-   "fact": "Ella 向葬在树下的父母问早安。",
-   "anchor": "“Good morning, Mama and Papa,” she said quietly.",
+   "fact": "埃拉对着两块墓碑轻声问候“早安，妈妈、爸爸”，并说今天天气很好——她是在扫父母的墓。",
+   "anchor": "“Good morning, Mama and Papa,” she said quietly. “It’s a beautiful day today.”",
    "start": 2783,
-   "end": 2831
+   "end": 2861
   },
   {
-   "fact": "Ewan 自认年轻时故意对她不好，只为逼她有所反应。",
-   "anchor": "I behaved like an ass, treating her poorly because I needed some sort of reaction from her.",
-   "start": 3320,
-   "end": 3411
+   "fact": "看见埃拉脸上滑下一滴泪，埃文咬牙忍不住迈出一步想把她抱进怀里；埃拉立刻转头望向他藏身的树丛，他靠纹丝不动才没有暴露。",
+   "anchor": "I ground my teeth together as a single tear dripped down her cheek. The urge to go to her and gather her in my arms was so strong that I took a step before I could stop myself.",
+   "start": 4050,
+   "end": 4226
   },
   {
-   "fact": "Ewan 承认自己爱 Ella，但已经把她的信任毁掉。",
-   "anchor": "Now that I was older, I understood I wanted her. That, in my own twisted way, I loved her.",
-   "start": 3462,
-   "end": 3552
-  },
-  {
-   "fact": "Ewan 向兄长 Cael 报告 Ella 早上在集市撞上 Edmund 王子。",
+   "fact": "埃文走进哥哥凯尔的书房报告：埃拉当天早上在集市撞上了埃德蒙王子。",
    "anchor": "“She bumped into Prince Edmund in the market this morning,” I said, crossing an ankle over my knee.",
    "start": 5073,
    "end": 5172
   },
   {
-   "fact": "Cael 说 Ella 必须留在他们家，王子不适合她。",
+   "fact": "埃文说明王子是在埃拉买草莓时看中她，故意让两人真的撞上，并双手搭在她肩上同她说话；他断定王子当晚就会查清埃拉的身份和住处。",
+   "anchor": "He caught sight of her when she was buying strawberries and made sure that they literally walked right into each other. He put his hands on her shoulders and spoke to her. Being a smart girl, she walked away quickly, but he watched her until she was no longer in his eyeline. I saw the way he looked at her. By tonight, he’ll know who she is and where she lives.",
+   "start": 5396,
+   "end": 5758
+  },
+  {
+   "fact": "凯尔向埃文定调：埃拉必须留在他们家，王子配不上她；他承诺由自己处理此事，却拒绝透露办法，只说埃文最好别知道。",
    "anchor": "“We both know that Ella must remain with us. The prince is unsuitable for her.”",
    "start": 5973,
    "end": 6052
   },
   {
-   "fact": "Cael 与 Ewan 是同母异父的兄弟，Cael 一直待他如亲兄弟。",
-   "anchor": "We might have different fathers, but Cael had always treated me as a true brother.",
-   "start": 6684,
-   "end": 6766
-  },
-  {
-   "fact": "Ewan 决定信任 Cael 处理此事，同时准备自己的备用方案。",
-   "anchor": "I would trust Cael to handle this, but it wouldn’t hurt to have a contingency plan in place.",
+   "fact": "被凯尔打发出来后，埃文决定一边信任哥哥处理此事，一边另行准备应急方案——他另有自己的盟友。",
+   "anchor": "I would trust Cael to handle this, but it wouldn’t hurt to have a contingency plan in place. My brother might excel at court politics, but I had allies of my own.",
    "start": 7073,
-   "end": 7165
+   "end": 7235
   }
  ]
 }

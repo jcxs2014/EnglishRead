@@ -4,67 +4,49 @@
  "text": "notes/books/novels/beneath-the-hazel-tree-by-c-c-wood/text/ch01_chapter_1.txt",
  "facts": [
   {
-   "fact": "叙述者 Ellandra（Ella）二十四岁，觉得自己的生活从来不属于自己。",
-   "anchor": "My life was never my own. After twenty-four years, I doubted it ever would be.",
-   "start": 73,
-   "end": 153
-  },
-  {
-   "fact": "继母 Felicity 卧病在床、需要大量照料；儿子们雇了护士，日常琐事仍由 Ella 承担。",
-   "anchor": "I tended to her laundry, brought her food, and cared for her in instances when one of her nurses could not attend to her.",
-   "start": 520,
-   "end": 641
-  },
-  {
-   "fact": "继母食量日减，Ella 知道她不久于人世。",
-   "anchor": "Her appetite grew weaker with each passing day, and I knew she would be gone soon.",
-   "start": 921,
-   "end": 1003
-  },
-  {
-   "fact": "Ella 预想自己将成为没有丈夫孩子、没有前途与财产的老姑娘。",
-   "anchor": "A spinster without a husband or children. A woman without prospects or even property.",
-   "start": 1039,
-   "end": 1124
-  },
-  {
-   "fact": "Ella 的生母在她四岁时去世，她对生母的记忆模糊。",
+   "fact": "叙述者的生母在她四岁时去世，她对生母的记忆已经模糊。",
    "anchor": "The woman who birthed me died when I was four, and my memories of her were fuzzy.",
    "start": 1668,
    "end": 1749
   },
   {
-   "fact": "父亲八年前去世后，继母承担了对 Ella 的照顾。",
+   "fact": "父亲八年前去世后，继母Felicity没有把她送去远亲家，而是继续供她吃住。",
    "anchor": "And she had taken care of me when my father died eight years ago.",
    "start": 1971,
    "end": 2036
   },
   {
-   "fact": "继母只准 Ella 直呼其名 Felicity，不许叫母亲。",
-   "anchor": "The few times I called her “Mother” or “Mama,” she firmly insisted I use her name only.",
-   "start": 3035,
-   "end": 3122
+   "fact": "她替继母管家：安排仆人、定菜单，还亲自做一部分清洁，并照看家里的鸡和几头奶牛。",
+   "anchor": "I organized the staff, planned the menus, and even did some of the cleaning.",
+   "start": 2458,
+   "end": 2534
   },
   {
-   "fact": "Felicity 要 Ella 去村里买草莓，说自己想吃。",
+   "fact": "病中的继母Felicity吩咐她当天进城时买些草莓，说自己想吃。",
    "anchor": "“Ella, when you go into the village today, please purchase some strawberries. I have a taste for them.”",
    "start": 2839,
    "end": 2942
   },
   {
-   "fact": "Ella 离开宅子后肩膀的紧绷感逐步松开，在户外可以假装自由。",
-   "anchor": "The tense muscles of my shoulders eased with each step I took away from the house. Out here, I could pretend I was free.",
-   "start": 4120,
-   "end": 4242
+   "fact": "她在集市上与摊主讨价还价，把草莓价钱压到自己满意的数目，然后继续在市场里闲逛看货。",
+   "anchor": "After haggling over the cost and getting the price I wanted, I wandered through the rest of the market, looking at all the things for sale.",
+   "start": 4641,
+   "end": 4780
   },
   {
-   "fact": "Ella 在集市撞上一名男子，他扶住她的肩；她抬头看见一双极浅极亮的蓝眼睛。",
-   "anchor": "Large hands clasped my shoulders, steadying me. I looked up and straight into the lightest, brightest blue eyes I had ever seen.",
+   "fact": "她走路只顾看摊子，左肩撞上一个男人的手臂，踉跄了一下，差点把挂在左前臂上的篮子摔掉。",
+   "anchor": "My left shoulder clipped a firm bicep, and I stumbled, almost dropping the basket hooked over my left forearm.",
+   "start": 4948,
+   "end": 5058
+  },
+  {
+   "fact": "被撞的男人用双手抓住她的双肩把她扶稳，两人对视了片刻。",
+   "anchor": "Large hands clasped my shoulders, steadying me.",
    "start": 5061,
-   "end": 5189
+   "end": 5108
   },
   {
-   "fact": "Ella 回头看见那男人仍站在原地，蓝眼睛盯着她。",
+   "fact": "她道歉后快步走开，挤出人群回头看时，那男人仍站在原地，一双极蓝的眼睛紧盯着她。",
    "anchor": "The man still stood where I left him, his incredibly blue eyes locked on me.",
    "start": 6584,
    "end": 6660
