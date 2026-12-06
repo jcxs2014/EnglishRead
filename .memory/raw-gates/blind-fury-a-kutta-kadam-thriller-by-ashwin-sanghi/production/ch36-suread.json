@@ -1,0 +1,55 @@
+{
+ "book": "blind-fury-a-kutta-kadam-thriller-by-ashwin-sanghi",
+ "chapter": "ch36",
+ "text": "notes/books/mystery-thriller/blind-fury-a-kutta-kadam-thriller-by-ashwin-sanghi/text/ch36_chapter_36.txt",
+ "facts": [
+  {
+   "fact": "Ketul 下午从 Shedung 医院直接回家，取出 Vikram 给她的打印件，开始查 Tara Mishra。",
+   "anchor": "Ketul had come straight home from Shedung Hospital that afternoon and pulled out the printout Vikram had given her.",
+   "start": 77,
+   "end": 192
+  },
+  {
+   "fact": "Tara Mishra 的银行账户开在 Lalit Natrajan 的机构 Insight Bank。",
+   "anchor": "Unsurprisingly, the account was with Lalit Natrajan’s institution—Insight Bank.",
+   "start": 526,
+   "end": 605
+  },
+  {
+   "fact": "她利用银行 API 的薄弱端点，这个接口不要人脸、指纹或 OTP，只要开户时设的密码。",
+   "anchor": "The API only wanted one thing: the password the account holder had set when the profile was created.",
+   "start": 1192,
+   "end": 1292
+  },
+  {
+   "fact": "她推断 Tara 的真身是 Rita Sharma，连假名都是从真名的节奏与音感里长出来的。",
+   "anchor": "Rita Sharma. The woman had clung to that name so hard that even her fake one was built from its bones",
+   "start": 2383,
+   "end": 2484
+  },
+  {
+   "fact": "账户早期的巨额存款主要来自迪拜实体 Helping Hand。",
+   "anchor": "massive deposits in the account’s early days, mostly from a Dubai-based entity called Helping Hand",
+   "start": 3447,
+   "end": 3545
+  },
+  {
+   "fact": "开户的地址证明、身份证件与收入核验全是倒签的，账户起初只是个空壳。",
+   "anchor": "Key details—proof of address, identification and income verification—had all been backdated.",
+   "start": 4134,
+   "end": 4226
+  },
+  {
+   "fact": "Helping Hand 背后的壳公司，其注册与税务记录最终都指向 Yusuf Farooqui Holdings。",
+   "anchor": "All roads led to a single entity: Yusuf Farooqui Holdings.",
+   "start": 3810,
+   "end": 3868
+  },
+  {
+   "fact": "她由「母亲能否做到这一步」想到自己头也不回离开的母亲，随即压下情绪。",
+   "anchor": "Then she remembered her own mother, who had walked away without looking back.",
+   "start": 5161,
+   "end": 5238
+  }
+ ]
+}

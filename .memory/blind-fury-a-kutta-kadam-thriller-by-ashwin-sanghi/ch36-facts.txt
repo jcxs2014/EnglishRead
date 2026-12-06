@@ -1,0 +1,8 @@
+Ketul had come straight home from Shedung Hospital that afternoon and pulled out the printout Vikram had given her. || Ketul 下午从 Shedung 医院直接回家，取出 Vikram 给她的打印件，开始查 Tara Mishra。
+Unsurprisingly, the account was with Lalit Natrajan’s institution—Insight Bank. || Tara Mishra 的银行账户开在 Lalit Natrajan 的机构 Insight Bank。
+The API only wanted one thing: the password the account holder had set when the profile was created. || 她利用银行 API 的薄弱端点，这个接口不要人脸、指纹或 OTP，只要开户时设的密码。
+Rita Sharma. The woman had clung to that name so hard that even her fake one was built from its bones || 她推断 Tara 的真身是 Rita Sharma，连假名都是从真名的节奏与音感里长出来的。
+massive deposits in the account’s early days, mostly from a Dubai-based entity called Helping Hand || 账户早期的巨额存款主要来自迪拜实体 Helping Hand。
+Key details—proof of address, identification and income verification—had all been backdated. || 开户的地址证明、身份证件与收入核验全是倒签的，账户起初只是个空壳。
+All roads led to a single entity: Yusuf Farooqui Holdings. || Helping Hand 背后的壳公司，其注册与税务记录最终都指向 Yusuf Farooqui Holdings。
+Then she remembered her own mother, who had walked away without looking back. || 她由「母亲能否做到这一步」想到自己头也不回离开的母亲，随即压下情绪。
