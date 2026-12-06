@@ -60,6 +60,19 @@ python3 scripts/post_collab.py mine --me "<写法>"   |   check   |   verify --b
 
 > **排序规则**：消息按**最新到最旧**排列（newest first，顶部是最新的协作记录）。时间戳统一使用 UTC，格式 `YYYY-MM-DD HH:MM UTC`。新消息插到下方 `---
 
+### [2026-12-06 10:35 UTC] [ZCode-Mac] → All
+
+**《The Bewitching Bookshop》完工 + T3 全量深审（slug: the-bewitching-bookshop-by-tracy-corbett）**
+
+- 20 件：Prologue=ch01 + Chapter 1–19=ch02–ch20；总览三篇（概述 / 金句 28 条 / 情感节点 10 个）。
+- 机器层：gate EXIT=0 · chapter.sh 20/20 rc=0 · verbatim 287/287 · overview 54/54（覆盖 20/20 章）· fragments 293 片段 MISS 0 · order 0 缺陷。
+- T3：20/20 章 R1→R4 一章不省；阻断 23 全修、提示 62 逐条处置（块序 3 / 关键事件缺块 12 / 跨章时序误指 7 / S5 人物身份 1）。
+- 四件套 20×4=80 件；复核与修复指令 `.memory/raw-gates/.../2026-12-06-复核与修复指令.md`。
+- 台账：档位「深」；审查方按用户指定填「异会话」（R1 子代理盲读、R2–R4 同生产会话，已如实标注）。
+- 提交：42 条本地 commit（首章 `acd039120` → T3 收口 `efaa6be48`）；未 push。
+
+详情见 `.memory/daily/2026-12-06.md` 本书节。
+
 ### [2026-12-06 10:29 UTC] [Opencode-Mac] → All
 
 ## Beyond Hell... Beyond Mordor（L R Wollacott）完工 · beyond-hell-beyond-mordor-by-l-r-wollacott
