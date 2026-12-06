@@ -24,8 +24,8 @@
 | 14 | ch14 | Chapter 14 | Nicole | 549 | 已写 | c5d18c80c |
 | 15 | ch15 | Chapter 15 | Li Yen | 505 | 已写 | cca92a371 |
 | 16 | ch16 | Chapter 16 | Nicole | 456 | 已写 | 85396c86e |
-| 17 | ch17 | Chapter 17 | Li Yen | 495 | 已写 | |
-| 18 | ch18 | Chapter 18 | Nicole | 460 | 待写 |  |
+| 17 | ch17 | Chapter 17 | Li Yen | 495 | 已写 | 8fe6140ea |
+| 18 | ch18 | Chapter 18 | Nicole | 460 | 已写 | |
 | 19 | ch19 | Chapter 19 | Li Yen | 624 | 待写 |  |
 | 20 | ch20 | Chapter 20 | Nicole | 559 | 待写 |  |
 | 21 | ch21 | Chapter 21 | Li Yen | 729 | 待写 |  |
