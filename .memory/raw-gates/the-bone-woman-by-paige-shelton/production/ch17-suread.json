@@ -1,0 +1,55 @@
+{
+ "book": "the-bone-woman-by-paige-shelton",
+ "chapter": "ch17",
+ "text": "notes/books/mystery-thriller/the-bone-woman-by-paige-shelton/text/ch17_chapter_17.txt",
+ "facts": [
+  {
+   "fact": "Wilmot 出生在 Black Vulture 附近，这是 Minnie 播客第一集讲的往事。",
+   "anchor": "He had been born near Black Vulture.",
+   "start": 407,
+   "end": 443
+  },
+  {
+   "fact": "Calloway 告诉 Hazel，他在 Prescott 查不到 Verro 的记录，因而怀疑 Verro 的身份。",
+   "anchor": "I can’t find record of him in Prescott.",
+   "start": 7345,
+   "end": 7384
+  },
+  {
+   "fact": "Pearly 说两天前的夜里她确信邮局后门有人。",
+   "anchor": "two nights ago I was sure there was someone back there.",
+   "start": 8987,
+   "end": 9042
+  },
+  {
+   "fact": "Jeff 说把那个东西带进工作室的是 Silas，血也是 Silas 带来的，装了一桶。",
+   "anchor": "I figured it was Silas who brought the thing in. It was Silas who brought in the blood too, I’m sure, a bucket of it.",
+   "start": 21899,
+   "end": 22016
+  },
+  {
+   "fact": "Jeff 回忆 Silas 当时说恨他们所有人，要在他们杀他之前先杀了他们。",
+   "anchor": "Silas said something like he hated us all and would kill us before we could kill him.",
+   "start": 29663,
+   "end": 29748
+  },
+  {
+   "fact": "Jeff 告诉 Hazel，Susan Shaw 是她母亲的姐妹。",
+   "anchor": "Susan Shaw. She’s your mom’s sister.",
+   "start": 27621,
+   "end": 27657
+  },
+  {
+   "fact": "Jeff 说图森遇到的流浪汉不是 Wilmot，但长得像成年后的 Silas。",
+   "anchor": "He wasn’t, but he looked like Silas might look like as an adult, sort of like his dad, but still Silas.",
+   "start": 24431,
+   "end": 24534
+  },
+  {
+   "fact": "章末 Hazel 自问父亲如何把这一切瞒了她这么多年。",
+   "anchor": "How had my father kept all of this from me?",
+   "start": 30501,
+   "end": 30544
+  }
+ ]
+}
