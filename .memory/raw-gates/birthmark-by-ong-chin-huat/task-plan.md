@@ -54,8 +54,8 @@
 | 44 | ch44 | Chapter 44 | Nicole | 739 | 已写 | 288a02128 |
 | 45 | ch45 | Chapter 45 | Nicole | 661 | 已写 | 4af64cbe3 |
 | 46 | ch46 | Chapter 46 | Nicole | 423 | 已写 | aaf3c8dc3 |
-| 47 | ch47 | Chapter 47 | Li Yen | 598 | 已写 | |
-| 48 | ch48 | Chapter 48 | Nicole | 508 | 待写 |  |
+| 47 | ch47 | Chapter 47 | Li Yen | 598 | 已写 | 893db1f93 |
+| 48 | ch48 | Chapter 48 | Nicole | 508 | 已写 | |
 | 49 | ch49 | Chapter 49 | Li Yen | 924 | 待写 |  |
 | 50 | ch50 | Chapter 50 | Nicole | 561 | 待写 |  |
 | 51 | ch51 | Chapter 51 | Li Yen | 560 | 待写 |  |
