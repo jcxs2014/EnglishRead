@@ -1,0 +1,55 @@
+{
+ "book": "the-best-revenge-by-amy-carol-reeves",
+ "chapter": "ch28",
+ "text": "notes/books/novels/the-best-revenge-by-amy-carol-reeves/text/ch28_chapter_28.txt",
+ "facts": [
+  {
+   "fact": "周末结束时，James 给 Hannah 发短信，说自己一直在处理 pretty deep shit，下周回来，而且有很多 big decisions ahead。",
+   "anchor": "I’ve been dealing with some pretty deep shit here, best to talk about in person. I’ll be back next week. There’s a lot of big decisions I have ahead.",
+   "start": 138,
+   "end": 287
+  },
+  {
+   "fact": "Hannah 回复 James 的短信，说 I love you. I'm in.，把重大决定称为两人共同的决定；James 则回复 you don't really know what you'll be signing up for. Let's talk when I get back.，没有直接说爱她。",
+   "anchor": "you don’t really know what you’ll be signing up for. Let’s talk when I get back.",
+   "start": 689,
+   "end": 769
+  },
+  {
+   "fact": "Hannah 的 Comeuppance Crew 页面粉丝涨到 6,000，Chad 的 Instagram 有 10,000 粉丝；她登录恶搞账号，把 Chad 的教室自拍转发，配文 Nothing to see here—just me posing after having stolen creative work from the more brilliant women in my life.。",
+   "anchor": "I repost the classroom photo with the caption: Nothing to see here—just me posing after having stolen creative work from the more brilliant women in my life.",
+   "start": 3299,
+   "end": 3456
+  },
+  {
+   "fact": "James 拖着行李箱、浑身湿透回到 Hannah 公寓；Hannah 抱住他后想亲他的嘴，他僵住并拉开，说 Och, I'm getting you all wet.。",
+   "anchor": "I move to kiss his mouth, but he stiffens, pulls away. “Och, I’m getting you all wet.”",
+   "start": 4335,
+   "end": 4421
+  },
+  {
+   "fact": "James 坐在沙发上盯着 Hannah 打开的笔记本电脑，看到 Rebecca 和 Natalie 发来的短信，冷冷问她 You are part of this?，并指出她是 ChadWarwicksLips 账号的幕后；Hannah 低声承认 Yes.。",
+   "anchor": "He gestures to my laptop and phone. “You’re behind the ChadWarwicksLips Instagram account, trolling and harassing him?”",
+   "start": 5394,
+   "end": 5513
+  },
+  {
+   "fact": "Hannah 向 James 解释 Rebecca 是 Chad 关系疏远的姐妹，说她本来在点外卖那晚就要告诉他，但被他打断。",
+   "anchor": "“Rebecca is Chad’s estranged sister. I was going to tell you all about it—that evening I asked you over and ordered takeout, but then you . . .”",
+   "start": 5800,
+   "end": 5944
+  },
+  {
+   "fact": "James 对 Hannah 说 Violet 总想报复别人，并让她看 Violet 如何抹黑 Isobel；Hannah 站起来反击，指责他虚伪，质问他为 Isobel 做了什么、是否任由 Violet 毁了朋友的事业和名声。",
+   "anchor": "Violet was always trying to get revenge on people. You should have seen the way she smeared Isobel.",
+   "start": 6035,
+   "end": 6134
+  },
+  {
+   "fact": "James 以 Hannah 没有坦白为由说 Because you weren't up front with me.，随后说 This is over, Hannah.；Hannah 问 Did you love me?，他答 Yes. And I still do.，然后离开；Hannah 看表，从他进门到结束仅 sixteen minutes。",
+   "anchor": "He’s already putting his coat on. “Because you weren’t up front with me.”",
+   "start": 7907,
+   "end": 7980
+  }
+ ]
+}

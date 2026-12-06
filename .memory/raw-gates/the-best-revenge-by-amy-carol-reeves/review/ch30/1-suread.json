@@ -1,0 +1,55 @@
+{
+ "book": "the-best-revenge-by-amy-carol-reeves",
+ "chapter": "ch30",
+ "text": "notes/books/novels/the-best-revenge-by-amy-carol-reeves/text/ch30_chapter_30.txt",
+ "facts": [
+  {
+   "fact": "Hannah 与妹妹 Natalie 登机飞往 New York 时收到 James 的 James: I'm sorry. I fucked up.；Natalie 对她说 Text him the fuck back. But don't play too nice. He's got to eat a little crow.，要她回短信但别太软。",
+   "anchor": "Text him the fuck back. But don’t play too nice. He’s got to eat a little crow.",
+   "start": 444,
+   "end": 525
+  },
+  {
+   "fact": "Hannah 回短信给 James，说自己也搞砸了，问能否退后几步谈谈，并说 I'm game if you are.。",
+   "anchor": "I fucked up too. Any chance we can take a few steps back and talk? I’m game if you are.",
+   "start": 726,
+   "end": 813
+  },
+  {
+   "fact": "James 回复 Hannah，说本想澄清一切，但请她相信 it's better that you move on.，即最好她往前走。",
+   "anchor": "I’d love nothing more than that. I wanted to clear the air, but—please trust me—it’s better that you move on.",
+   "start": 932,
+   "end": 1041
+  },
+  {
+   "fact": "Trisha 向 Hannah 和 Natalie 解释白色裤装的选择，说 We wanted to exude collective feminist power here.，并称众人要一起对 Chad Warwick 及像他一样的男人表态。",
+   "anchor": "“We wanted to exude collective feminist power here. We’re making our statement about Chad Warwick—and all the men like him—together.",
+   "start": 3264,
+   "end": 3396
+  },
+  {
+   "fact": "Sophie 回答 Natalie 关于 Reagan 去向的问题，说 Reagan 正在北方一所私立男子寄宿学校给 Young Conservatives 团体做演讲，因此不会出席拍摄。",
+   "anchor": "She’s giving a talk to a Young Conservatives group at a private male boarding school up north.",
+   "start": 4147,
+   "end": 4241
+  },
+  {
+   "fact": "拍摄中 Annabelle 流泪，摄影师 Elaine Chapmen 放下相机走到她面前拥抱她，并轻声问 It all feels pretty shitty, doesn't it?。",
+   "anchor": "Leaving her camera, she walks to Annabelle and hugs her. Then she says quietly, gently, “It all feels pretty shitty, doesn’t it?”",
+   "start": 7848,
+   "end": 7977
+  },
+  {
+   "fact": "Sophie 对 Natalie 说，会先刊登 Natalie 与 Hannah 的合影、再登 Hannah 的故事，因为她们是 the two who started it all。",
+   "anchor": "Natalie, we’re going to feature your shot with Hannah and then Hannah’s story first as you’re the two who started it all.",
+   "start": 9968,
+   "end": 10090
+  },
+  {
+   "fact": "Sophie 宣布她会在 tomorrow night 前写完故事，并 by the end of next week 准备好付印。",
+   "anchor": "I’m going to finish the story by tomorrow night, and we should be ready to go to press by the end of next week.",
+   "start": 10091,
+   "end": 10202
+  }
+ ]
+}
