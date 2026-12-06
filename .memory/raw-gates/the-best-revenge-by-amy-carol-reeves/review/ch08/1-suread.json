@@ -1,0 +1,55 @@
+{
+ "book": "the-best-revenge-by-amy-carol-reeves",
+ "chapter": "ch08",
+ "text": "notes/books/novels/the-best-revenge-by-amy-carol-reeves/text/ch08_chapter_8.txt",
+ "facts": [
+  {
+   "fact": "在图书馆里，Hannah 正踩着小折叠踏凳整理玻璃展柜，准备下来时被一声苏格兰口音的 Hullo! 惊得向后踉跄；一名男子说 Whoa there. I've gotcha!，随即伸手接住了她。",
+   "anchor": "“Whoa there. I’ve gotcha!” He catches me, nylon bat wings crunching awkwardly in his arms.",
+   "start": 2378,
+   "end": 2468
+  },
+  {
+   "fact": "Hannah 被这名男子扶进他的办公室（比她的办公室大，墙上挂着 University of Edinburgh 的装裱学位证书），随后得知他不是苏格兰高地农夫兼博主，而是图书馆新来的 publicity events manager，本名 James McDuff。",
+   "anchor": "He’s our new publicity events manager. His name is James McDuff, and not Harris McGallagher.",
+   "start": 3515,
+   "end": 3607
+  },
+  {
+   "fact": "James 对 Hannah 说，他听说她和 Alex 今年秋天办了文学节、办得 pure magic，接着问她今年是否愿意当他的 right-hand lass；Hannah 回答 Right-hand lass at your service!。",
+   "anchor": "“Great! So you’ll be my right-hand lass this year?”",
+   "start": 4950,
+   "end": 5001
+  },
+  {
+   "fact": "Hannah 的爸爸发短信告诉她，Harper 当天早些时候来过，说 Chad 搬走了；Hannah 回复 That's correct. We are not together anymore.，爸爸追问是不是因为猫。",
+   "anchor": "Dad: Harper was here earlier today. She said Chad moved out.",
+   "start": 8061,
+   "end": 8121
+  },
+  {
+   "fact": "Hannah 在 Publishers Weekly 上看到，Chad 和 Everly 连书名都没改，仍是 The Hobby Farm Wars，Chad 的新头像旁标着 Major Deal；她得知这份合约不只为她被盗的那本书，而是一个 three-book series，Chad 已签约在本书之后再写 two more romances。",
+   "anchor": "the deal isn’t just for my stolen book, but for a three-book series",
+   "start": 9030,
+   "end": 9097
+  },
+  {
+   "fact": "Natalie 打电话告诉 Hannah，她已读完 Hannah 寄给她的 three chapters，并说 It's illegal, Hannah. Completely illegal. It was your book.。",
+   "anchor": "“It’s illegal, Hannah. Completely illegal. It was your book.”",
+   "start": 10280,
+   "end": 10341
+  },
+  {
+   "fact": "Natalie 主张对 Chad 采用 Operation-Drew-Crenshaw-Revenge 的做法；她分析说书没写完、Hannah 当时与 Chad 同居，很难证明这本书是 Hannah 独立写的。",
+   "anchor": "I think we should go the Operation-Drew-Crenshaw-Revenge route.",
+   "start": 10918,
+   "end": 10981
+  },
+  {
+   "fact": "Natalie 告诉 Hannah，她当天早上在 NPR 听到 Chad 受访：book proposal 刚卖出，Chad 被当作最新、最热的新人作家邀请上节目，他还在节目里说自己的一切都归功于 Everly。",
+   "anchor": "I heard him on freaking NPR this morning.",
+   "start": 11247,
+   "end": 11288
+  }
+ ]
+}

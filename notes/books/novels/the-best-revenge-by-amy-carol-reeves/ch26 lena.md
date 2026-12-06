@@ -35,19 +35,19 @@ modified: "2026-12-06"
 **为什么这样写**：这句是全书最甜也最危险的一句：她把 James 当成自己写出来的男人——和当初她把 James 认成 Harris McGallagher 是同一个冲动。注意"manifested"这个新时代灵修词，她用得很认真，说明她愿意相信"故事会成真"。
 **读者视角提示**：注意"my own"——她要的不是"一个苏格兰人"，是"属于我的"。
 
-> **原句 4:** "“Then take the risk of being yourself—your whole self.”"
-
-**中文理解**："那就冒一次险，做你自己——完整的自己。"
-**关键词**：take the risk / being yourself / your whole self
-**为什么这样写**：Maura 的建议只有一句，却是全书对汉娜最直接的一次挑战。注意"risk"——她没有说"他会接受你"，她说的是"冒这个险"。这是治疗师的分寸：不保证结果，只指出选择。
-**读者视角提示**：注意"whole"——不是"更好的一面"，是全部，包括复仇那一面。
-
-> **原句 5:** "Still, I’m afraid. In the same way Natalie can’t stand losing control, my worst fear is James finding out about this part of myself and that he’ll decide he doesn’t like it—he’ll decide he doesn’t like me."
+> **原句 4:** "Still, I’m afraid. In the same way Natalie can’t stand losing control, my worst fear is James finding out about this part of myself and that he’ll decide he doesn’t like it—he’ll decide he doesn’t like me."
 
 **中文理解**：可我还是怕。就像 Natalie 受不了失控一样，我最怕的是 James 发现我这一面，然后决定他不喜欢它——决定他不喜欢我。
 **关键词**：worst fear / this part of myself / doesn’t like me
 **为什么这样写**：这句把自己的恐惧和 Natalie 的控制欲并列，姐妹俩的病根是同一个：怕被看见真实的自己。注意她用的是"decide"——她相信"喜欢"是一个判断，不是一个感觉。
 **读者视角提示**：注意破折号后面的重复："doesn't like it—doesn't like me"。她怕的不是行为被否定，是整个人被否定。
+
+> **原句 5:** "“Then take the risk of being yourself—your whole self.”"
+
+**中文理解**："那就冒一次险，做你自己——完整的自己。"
+**关键词**：take the risk / being yourself / your whole self
+**为什么这样写**：Maura 的建议只有一句，却是全书对汉娜最直接的一次挑战。注意"risk"——她没有说"他会接受你"，她说的是"冒这个险"。这是治疗师的分寸：不保证结果，只指出选择。
+**读者视角提示**：注意"whole"——不是"更好的一面"，是全部，包括复仇那一面。
 
 > **原句 6:** "“Tonight. Pour a nice glass of wine, then sit down. ‘James, Scottish love of my life, my BFFs and I are enacting a revenge plot against Chad Warwick, and it’s getting more high profile. You have to accept that I’m not all sugar and spice. I’m a fucking badass warrior, and when I team up with my sister—and Chad Warwick’s sister—bad men get incinerated.’”"
 

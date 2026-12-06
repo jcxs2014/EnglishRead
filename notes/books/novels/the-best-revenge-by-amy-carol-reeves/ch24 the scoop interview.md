@@ -42,19 +42,19 @@ modified: "2026-12-06"
 **为什么这样写**：五个词，第二次拆台。Chad 刚用"二十二岁"处理完第一封邮件，Trisha 立刻用第二封的时间戳把"年轻"作废。注意"only"——她不争论，只报数。
 **读者视角提示**：注意 Chad 的年龄计算：第一封十三年前（他自述当时 22 岁），第二封五年前。两封邮件把他的"年少无知"变成了"一贯如此"。
 
-> **原句 5:** "“Look, do I need to be crasser? My son is on the cusp of a fantastic literary career, and I won’t let you and my overeducated daughter—God, she’s just like her mother—ruin it. What’s your price? I brought my checkbook. Is three thousand enough for you to leave him alone?”"
-
-**中文理解**：参议员说："我儿子正处在辉煌文学生涯的临界点，我不会让你和我那个受过多教育的女儿——天，她跟她妈一模一样——毁掉它。你的价码是多少？我带了支票簿。三千美元够不够让你离他远点？"
-**关键词**：your price / my checkbook / three thousand / leave him alone
-**为什么这样写**：这段把"政治交易"演成了家庭剧：他用支票簿处理丑闻，用"overeducated"贬低自己的女儿，用"just like her mother"把前妻也骂了。"three thousand"这个数字尤其侮辱——他连收买都懒得开高价。
-**读者视角提示**：注意他先摆出礼貌，再掏出支票簿——礼貌在这里是威胁的前奏。
-
-> **原句 6:** "“Because you’re making the same expression I do when I lie.”"
+> **原句 5:** "“Because you’re making the same expression I do when I lie.”"
 
 **中文理解**："因为你现在这个表情，跟我撒谎时一模一样。"
 **关键词**：same expression / when I lie
 **为什么这样写**：这句是全书最妙的一次"反派识破"：他不是靠证据，是靠家族遗传的表情。它同时做了三件事：拆穿汉娜、暴露他自己经常撒谎、暗示父子的相似。汉娜的回击"这大概是你说过最诚实的话"把刀递了回去。
 **读者视角提示**：注意这句之后她仍然否认——被看穿和承认是两回事。
+
+> **原句 6:** "“Look, do I need to be crasser? My son is on the cusp of a fantastic literary career, and I won’t let you and my overeducated daughter—God, she’s just like her mother—ruin it. What’s your price? I brought my checkbook. Is three thousand enough for you to leave him alone?”"
+
+**中文理解**：参议员说："我儿子正处在辉煌文学生涯的临界点，我不会让你和我那个受过多教育的女儿——天，她跟她妈一模一样——毁掉它。你的价码是多少？我带了支票簿。三千美元够不够让你离他远点？"
+**关键词**：your price / my checkbook / three thousand / leave him alone
+**为什么这样写**：这段把"政治交易"演成了家庭剧：他用支票簿处理丑闻，用"overeducated"贬低自己的女儿，用"just like her mother"把前妻也骂了。"three thousand"这个数字尤其侮辱——他连收买都懒得开高价。
+**读者视角提示**：注意他先摆出礼貌，再掏出支票簿——礼貌在这里是威胁的前奏。
 
 > **原句 7:** "But will he still love me knowing two other remarkable women and I can dish out just deserts to a man who has wronged them?"
 

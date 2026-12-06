@@ -49,19 +49,19 @@ modified: "2026-12-06"
 **为什么这样写**：这是全章的喜剧高点，也是全书的道德高点：一个靠偷女性言情小说成名的人，连圣诞故事都记不住，还把圣母的名字、坐骑全说错。错误选得极准——Margaret（普通英文名）、llama（南美动物），说明他对这个故事没有一点真感情，只有表演。
 **读者视角提示**：注意他还说"absolutely inspiring"——空话越大，错得越显眼。
 
-> **原句 6:** "“That’s an easy one, James. The Gremlin Who Stole Christmas.”"
-
-**中文理解**：他说这题太简单了，然后一脸笃定地报出书名：The Gremlin Who Stole Christmas——"偷圣诞的小妖精"。
-**关键词**：The Gremlin Who Stole Christmas / easy one
-**为什么这样写**：这句是上一句的翻版：他先吹"easy one"，再说错书名。Gremlin（小妖精）和 Grinch（绿毛怪）只差几个字母，却足够暴露他从不读书——尤其不读儿童文学。一个自称写"给人温暖的故事"的人，连最著名的圣诞故事都叫不出名字。
-**读者视角提示**：注意 James 只回了一个词"Grinch?"——他不纠正整句，只递一个台阶，让对方自己踩空。
-
-> **原句 7:** "It’s like I never existed, as if I wasn’t the one person who brought him tempeh and worked overtime to pay all the bills and his tuition."
+> **原句 6:** "It’s like I never existed, as if I wasn’t the one person who brought him tempeh and worked overtime to pay all the bills and his tuition."
 
 **中文理解**：就像我从未存在过，好像我不是那个给他送 tempeh、加班付所有账单和学费的人。
 **关键词**：never existed / brought him tempeh / pay all the bills and his tuition
 **为什么这样写**：这段的痛点是"公开抹除"：不是他私下否认她，是在电视上重新讲述自己的人生，把她从他的履历里删掉。三个具体贡献（tempeh、账单、学费）和"never existed"并排，构成全章最锋利的对照。
 **读者视角提示**：注意她一边看一边吃东西——啜冰渣、嚼蛋糕。这个动作让羞辱变得日常，也让读者坐在她旁边。
+
+> **原句 7:** "“That’s an easy one, James. The Gremlin Who Stole Christmas.”"
+
+**中文理解**：他说这题太简单了，然后一脸笃定地报出书名：The Gremlin Who Stole Christmas——"偷圣诞的小妖精"。
+**关键词**：The Gremlin Who Stole Christmas / easy one
+**为什么这样写**：这句是上一句的翻版：他先吹"easy one"，再说错书名。Gremlin（小妖精）和 Grinch（绿毛怪）只差几个字母，却足够暴露他从不读书——尤其不读儿童文学。一个自称写"给人温暖的故事"的人，连最著名的圣诞故事都叫不出名字。
+**读者视角提示**：注意 James 只回了一个词"Grinch?"——他不纠正整句，只递一个台阶，让对方自己踩空。
 
 > **原句 8:** "Caden: 😊 I aimed to please. I finished it yesterday, and he demanded I correct it this morning. I told him we have a new line of product, and it must not take well to his hair. Unfortunately, this morning’s “fix” was even more blue. Oops! #Smurfhair"
 
