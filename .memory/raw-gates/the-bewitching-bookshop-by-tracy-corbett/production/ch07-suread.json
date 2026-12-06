@@ -1,0 +1,55 @@
+{
+ "book": "the-bewitching-bookshop-by-tracy-corbett",
+ "chapter": "ch07",
+ "text": "notes/books/novels/the-bewitching-bookshop-by-tracy-corbett/text/ch07_chapter_6.txt",
+ "facts": [
+  {
+   "fact": "章首：Seb 看着 Remy 转身离开，判定她是危险与负担，自己的不信任与愤怒完全正当，随即下令自己放她走。",
+   "anchor": "Remy Starling was a hazard and a liability, and his distrust and anger were wholly justified.",
+   "start": 238,
+   "end": 331
+  },
+  {
+   "fact": "Seb 追上 Remy，看见她站不稳，右肩插着一块木片。",
+   "anchor": "she had a shard of wood sticking out of her right shoulder",
+   "start": 922,
+   "end": 980
+  },
+  {
+   "fact": "Remy 后退着拒绝去医院，说她自己处理伤口。",
+   "anchor": "‘No hospitals. I’ll deal with it.’",
+   "start": 1827,
+   "end": 1861
+  },
+  {
+   "fact": "Seb 在古董店地下室解开她裙子的拉链，看见她背上的纹身：三条旋线组成长 S 形，缀着十来颗小星和中心一颗大星。",
+   "anchor": "Three swirling lines formed a long S-shape, like a silk scarf blowing in the breeze.",
+   "start": 9948,
+   "end": 10032
+  },
+  {
+   "fact": "Seb 戴上医用手套，双手抓住木片拔出，整块取出；Remy 只缩了一下，没有出声。",
+   "anchor": "It came away in one piece.",
+   "start": 12070,
+   "end": 12096
+  },
+  {
+   "fact": "Seb 准备用消毒湿巾清理时发现伤口已在愈合、结痂，心中起疑。",
+   "anchor": "the wound had already started to heal",
+   "start": 18481,
+   "end": 18518
+  },
+  {
+   "fact": "Seb 回想：大学回来时发现 The Bootiful Boutique 遭大火，朋友 Willard Tremain 因施黑魔法被逐出岛，流放至今有效。",
+   "anchor": "Willard Tremain, had been banished from the island for performing dark magic",
+   "start": 23423,
+   "end": 23499
+  },
+  {
+   "fact": "Ambrose 告诉 Seb：父亲去找律师，想推翻 Celeste 遗嘱的限制条款并对 The Whispering Oak 申请押记，Remy 听完笑消失、当场离开。",
+   "anchor": "He’s gone to speak with the solicitor. He wants to know how to overturn the caveat in Celeste’s will and apply for a charge on The Whispering Oak.",
+   "start": 26676,
+   "end": 26822
+  }
+ ]
+}
