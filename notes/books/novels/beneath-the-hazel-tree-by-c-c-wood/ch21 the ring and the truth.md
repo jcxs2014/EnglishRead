@@ -25,8 +25,8 @@ modified: "2026-12-06"
 
 **中文理解**：国王的弟弟打算夺取王位。而他要做到这一点，唯一的办法就是杀掉国王和他的继承人。
 **关键词**：take the throne / the only way / kill the king / his heirs
-**为什么这样写**：这一段是 Ella 自己推出来的，不是谁告诉她的：她从两个继兄「紧绷的嘴唇和咬紧的下颌」读出答案。句子的结构也很冷——先给目的（夺位），再给唯一手段（弑君与杀继承人），像一条算式；「继承人」三个字把她也绕了进去，因为王子就是继承人之一。全章最重的政治事实，用最平的陈述句交出来，读者和她同时明白：这不是宅斗，是叛国。
-**读者视角提示**：注意她推断的依据是「他们不说话」。这一章两个男人越是沉默，她越明白事情有多大；而她自己已经在帮他们隐瞒了。
+**为什么这样写**：这一段是 Ella 自己推出来的，不是谁告诉她的。句子的结构很冷——先给目的（夺位），再给唯一手段（弑君与杀继承人），像一条算式；「继承人」三个字把她也绕了进去，因为王子就是继承人之一。全章最重的政治事实，用最平的陈述句交出来，读者和她同时明白：这不是宅斗，是叛国。
+**读者视角提示**：注意这一段没有任何人名，只有「国王的弟弟」「国王和他的继承人」——她把一场政变说成一道没有面孔的算式，因为只有这样她才敢想下去。
 
 > **原句 3:** "“Because you caught the prince’s eye, he has chosen you as his next victim. He intended to take you last night, but our arrival at the party stopped him. He already has a plan in place to abduct you from the manor tonight if you do not attend the final ball of the festival. He fully intends to do to you what he did to Alice.”"
 
