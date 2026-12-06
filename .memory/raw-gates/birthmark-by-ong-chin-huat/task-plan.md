@@ -102,4 +102,4 @@
 | 92 | ch92 | Chapter 92 | Li Yen | 487 | 已写 | d5dbd19f2 |
 | 93 | ch93 | Chapter 93 | Li Yen | 639 | 已写 | 2cb4384a0 |
 | 94 | ch94 | Chapter 94 | Li Yen | 611 | 已写 | e86050529 |
-| 95 | ch95 | Chapter 95 | Li Yen | 422 | 已写 | |
+| 95 | ch95 | Chapter 95 | Li Yen | 422 | 已写 | 470ef15e3 |
