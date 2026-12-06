@@ -1,0 +1,61 @@
+{
+ "book": "a-bond-for-the-breaking-by-victoria-laurie",
+ "chapter": "ch12",
+ "text": "notes/books/mystery-thriller/a-bond-for-the-breaking-by-victoria-laurie/text/ch12_chapter_12.txt",
+ "facts": [
+  {
+   "fact": "Dovey 被 Myrtle “法师主使”的说法搅得不安，因为杀 SPL 员工等于自杀。",
+   "anchor": "I was deeply unsettled by Myrtle’s statement",
+   "start": 306,
+   "end": 350
+  },
+  {
+   "fact": "Dovey 说 Elric 的酷刑远超普通痛苦，许多人先被折磨到发疯。",
+   "anchor": "Elric’s form of torture took pain to a whole other echelon",
+   "start": 752,
+   "end": 810
+  },
+  {
+   "fact": "Jacquelyn 给 Dovey 一支指针：粉色代表近期施过法（法师），蓝色代表 unbound。",
+   "anchor": "If the tip of the pointer glows pink",
+   "start": 10659,
+   "end": 10695
+  },
+  {
+   "fact": "Jacquelyn 答应买下 Myrtle 的全部存货，让她有时间哀悼 Hannah。",
+   "anchor": "I’ll personally see to it that we buy out her entire inventory",
+   "start": 12560,
+   "end": 12622
+  },
+  {
+   "fact": "Ursula 承认毒素又蔓延了约一英寸，靠手镯勉强压住。",
+   "anchor": "Only an inch or so",
+   "start": 14262,
+   "end": 14280
+  },
+  {
+   "fact": "法医发现 Hannah 的舌骨承受了百磅以上力道却没断，说明她不是普通 unbound。",
+   "anchor": "The hyoid is quite a fragile bone",
+   "start": 18463,
+   "end": 18496
+  },
+  {
+   "fact": "另一名死者的手里也攥着写有 “Hannah Michaels” 的同笔迹纸条。",
+   "anchor": "another piece of scrap paper with the same handwriting",
+   "start": 19653,
+   "end": 19707
+  },
+  {
+   "fact": "Steel 有晚期肝硬化，另一人有胶质母细胞瘤，两人案发时都已濒死。",
+   "anchor": "Both these men were dying.",
+   "start": 20906,
+   "end": 20932
+  },
+  {
+   "fact": "Dovey 用发夹法器抹去法医对 Hannah 尸体的记忆。",
+   "anchor": "You will remember nothing of this victim",
+   "start": 23222,
+   "end": 23262
+  }
+ ]
+}
