@@ -1,0 +1,55 @@
+{
+ "book": "the-bewitching-bookshop-by-tracy-corbett",
+ "chapter": "ch02",
+ "text": "notes/books/novels/the-bewitching-bookshop-by-tracy-corbett/text/ch02_chapter_1.txt",
+ "facts": [
+  {
+   "fact": "Remy 在 Brighton 的小单间里，房东上门逼迁时她的汤机爆炸",
+   "anchor": "The trouble with living in a tiny studio apartment in the middle of Brighton was there was no escaping the fallout from an exploding soup maker",
+   "start": 51,
+   "end": 194
+  },
+  {
+   "fact": "房东说租约在母亲名下，限她今晚搬走否则报警",
+   "anchor": "Your mother had rights. She was the tenant, not you.",
+   "start": 4234,
+   "end": 4286
+  },
+  {
+   "fact": "来敲门的是遗嘱与遗产认证律师 Reginald Black",
+   "anchor": "I’m a wills and probate solicitor",
+   "start": 7522,
+   "end": 7555
+  },
+  {
+   "fact": "律师转交母亲留下的三件「道歉」遗物：旧塔罗牌、裂水晶球、男人烟斗",
+   "anchor": "Her mother’s worn pack of tarot cards, her cracked crystal ball, and a man’s smoking pipe",
+   "start": 8922,
+   "end": 9011
+  },
+  {
+   "fact": "Remy 得知外婆 Celeste 三年前已去世（心力衰竭）",
+   "anchor": "Three years ago",
+   "start": 12281,
+   "end": 12296
+  },
+  {
+   "fact": "Remy 是外婆遗产的唯一受益人，遗产是 Whisper Haven 上的书店 The Whispering Oak",
+   "anchor": "You are the sole beneficiary of her estate",
+   "start": 13106,
+   "end": 13148
+  },
+  {
+   "fact": "遗嘱附加条件：必须搬去 Whisper Haven 经营书店至少两年，否则房产空置两年后出售捐给慈善",
+   "anchor": "but only if you move to Whisper Haven and manage the shop for a period of at least two years",
+   "start": 15727,
+   "end": 15819
+  },
+  {
+   "fact": "读到外婆的信后 Remy 意识到：母亲骗了她一辈子，外婆也知道她是女巫",
+   "anchor": "Her grandmother had known too.",
+   "start": 18106,
+   "end": 18136
+  }
+ ]
+}
