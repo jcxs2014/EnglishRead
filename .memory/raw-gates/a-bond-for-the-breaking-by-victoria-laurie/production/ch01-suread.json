@@ -1,0 +1,55 @@
+{
+ "book": "a-bond-for-the-breaking-by-victoria-laurie",
+ "chapter": "ch01",
+ "text": "notes/books/mystery-thriller/a-bond-for-the-breaking-by-victoria-laurie/text/ch01_chapter_1.txt",
+ "facts": [
+  {
+   "fact": "Dovey 半夜爬三楼窗户进入老友 Arlo 的家，为 Gib 求一件护身法器。",
+   "anchor": "Climbing in the third-story window of a very old home in the middle of the night isn’t my favorite pastime",
+   "start": 12,
+   "end": 118
+  },
+  {
+   "fact": "Elric 近几个月用海量任务惩罚她，因为她结束了两人近两百年的恋情。",
+   "anchor": "Elric had kept me unreasonably busy",
+   "start": 383,
+   "end": 418
+  },
+  {
+   "fact": "Arlo 追问后，Dovey 承认 Gib 是能隔空唤醒法器的 castor。",
+   "anchor": "He’s a castor.",
+   "start": 6928,
+   "end": 6942
+  },
+  {
+   "fact": "Gib 的天赋：隔几英尺把精华送入法器并激活，无需触碰。",
+   "anchor": "Gib had learned how to send his essence into a trinket from a few feet away and activate it.",
+   "start": 5482,
+   "end": 5574
+  },
+  {
+   "fact": "Arlo 警告：盗贼若能用这项天赋，就能绕过保护咒与伤害。",
+   "anchor": "If a thief could activate a trinket from a safe distance away",
+   "start": 8467,
+   "end": 8528
+  },
+  {
+   "fact": "Arlo 用一对纽扣盖换走复制画笔；纽扣盖能防御并让人隐身消音脱身。",
+   "anchor": "They’re used for defense, obviously, but they also come in quite handy if one needs to make a hasty exit.",
+   "start": 14949,
+   "end": 15054
+  },
+  {
+   "fact": "Elric 在 Dovey 家等她，要求她以女伴身份出席 Veda Akkineni 的接待会。",
+   "anchor": "As my escort,",
+   "start": 28676,
+   "end": 28689
+  },
+  {
+   "fact": "Elric 临走命令 Barlow 必须到场，因为 Barlow 在他领地内。",
+   "anchor": "Tell Barlow his appearance is mandatory.",
+   "start": 30071,
+   "end": 30111
+  }
+ ]
+}
