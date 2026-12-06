@@ -75,7 +75,7 @@ modified: "2026-12-06"
 
 > **原句 11:** "“A snake easily dealt with by a flying die? Of all the trinkets the Falcon is capable of, creating a flying bird of prey from a die isn’t much of a feat. The merlin match was a charade, Dovey."
 **中文理解**：Finn 嗤笑：一条蛇被飞行的骰子轻易解决？以 Falcon 的本事，把骰子变成猛禽根本不算什么；那场 merlin 对决是演戏。
-**关键词**：flying die / not much of a feat / charade
+**关键词**：flying die / isn’t much of a feat / charade
 **为什么这样写**：用反问拆掉 Dovey 对比赛的认知；“charade”一词把整场表演重新定性。
 **读者视角提示**：如果比赛是假的，Falcon 的“输赢”就不能作为判断他实力的依据；他的真正目的在别处。
 
