@@ -1,0 +1,55 @@
+{
+ "book": "the-bone-woman-by-paige-shelton",
+ "chapter": "ch13",
+ "text": "notes/books/mystery-thriller/the-bone-woman-by-paige-shelton/text/ch13_chapter_13.txt",
+ "facts": [
+  {
+   "fact": "Graham 在餐馆告诉 Hazel：第一具骸骨经确认不是她的父亲。",
+   "anchor": "“It’s not your father,” Graham said as he held on to a coffee mug’s handle.",
+   "start": 1283,
+   "end": 1358
+  },
+  {
+   "fact": "图森实验室保存着 Wilmot 失踪时采集的 DNA，用它比对后确认骸骨不是 Wilmot。",
+   "anchor": "the Tucson lab already had some of your dad’s DNA, back from when he disappeared",
+   "start": 2062,
+   "end": 2142
+  },
+  {
+   "fact": "Graham 转述 Minnie Chavez 的说法：Wilmot 教过六个年轻人。",
+   "anchor": "Ms. Chavez, Minnie, claims that your father taught six people.",
+   "start": 5563,
+   "end": 5625
+  },
+  {
+   "fact": "Minnie 不肯交出学生名单，因为学生们发过不说的誓。",
+   "anchor": "She’s not giving them up. They all made some sort of vow not to tell.",
+   "start": 5114,
+   "end": 5183
+  },
+  {
+   "fact": "Minnie 在拖车屋里承认自己也是 Wilmot 的学生。",
+   "anchor": "I was one of your father’s students.",
+   "start": 16599,
+   "end": 16635
+  },
+  {
+   "fact": "Minnie 在第七节课的工作室看到一只前身是鸟、后身是鱼、还长着脚的怪东西。",
+   "anchor": "It was a bird, but only in the front. A fish in the back, and it had … feet.",
+   "start": 19428,
+   "end": 19504
+  },
+  {
+   "fact": "Minnie 说她当年看到的那件东西脖子上也围着一条像是浸过血的红围巾。",
+   "anchor": "there was a red scarf—well, a scarf, I think it was soaked in blood—around its neck",
+   "start": 22621,
+   "end": 22704
+  },
+  {
+   "fact": "面对 Hazel 关于烧烤叉的追问，Minnie 哭着点头，说那是“一条尾巴”。",
+   "anchor": "“A tail,” she managed to whisper the words.",
+   "start": 22925,
+   "end": 22968
+  }
+ ]
+}
