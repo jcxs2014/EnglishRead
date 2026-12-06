@@ -1,0 +1,71 @@
+{
+  "chapter": "ch10",
+  "text_file": "text/ch10_chapter_9.txt",
+  "facts": [
+    {
+      "summary": "夜里反复梦见爆炸与逃跑的画面，惊醒时抓衣服扑打不存在的火；她扔掉 Seb 送的旧衣、收好背包，打算天亮就跑。",
+      "anchor": "she’d rid herself of the clothing Seb had gifted her and packed her rucksack, ready for a quick escape when dawn broke",
+      "start": 1020,
+      "end": 1138
+    },
+    {
+      "summary": "Seb 闯进书店后坦白：他告诉镇上的人爆炸是他自己造成的——他失去平衡拔出煤气管，炉火引燃漏气，才炸了。",
+      "anchor": "I lost my balance and accidentally pulled out the gas pipe, and a flame from the barbeque ignited the leaking gas and that’s what caused the explosion.",
+      "start": 6293,
+      "end": 6444
+    },
+    {
+      "summary": "Seb 说只有几人烧了眉毛、没人受伤，镇上没人怪她；大家以为她跑掉是因为 Hudson 态度恶劣伤了她，都在担心她。",
+      "anchor": "A few singed eyebrows but nothing major. The key point is, no one’s blaming you,",
+      "start": 7165,
+      "end": 7245
+    },
+    {
+      "summary": "她质问下次怎么办，Seb 说要把她的魔法控制住；他声称普通网络搜不到，自己是在暗网找到的资料，随即拉她去上第一堂魔法课。",
+      "anchor": "The stuff I found was on the dark web.",
+      "start": 10148,
+      "end": 10186
+    },
+    {
+      "summary": "他带她到林间悬崖边一处被高大树木围住的空地，让她站到中央的树桩旁，教她双手紧扣成回路，魔法就逃不出身体。",
+      "anchor": "As long as you keep your hands clasped together, the magic can’t escape your body.",
+      "start": 14386,
+      "end": 14468
+    },
+    {
+      "summary": "她把魔法团成球、开口命令它从双手升空散去；一道白色闪电沿身体冲出指尖，她抱头等爆炸，结果什么都没炸。",
+      "anchor": "a surge of white lightning whooshed up her body and exited through her fingertips",
+      "start": 18105,
+      "end": 18186
+    },
+    {
+      "summary": "躺在地上时她问 Celeste 是否也像她一样；Seb 说很可能，Celeste 也会“发光”，让周围变亮，书店自她死后就没那种感觉了。",
+      "anchor": "She glowed, like you do. There was this feeling she radiated that made everything around her feel brighter and better.",
+      "start": 21252,
+      "end": 21370
+    },
+    {
+      "summary": "她坦白书店的书都没有故事、只有一本例外；Seb 推断是她把书名念出声，等于告诉魔法要做什么，故事才回来。",
+      "anchor": "By saying the title out loud, you told your magic what you wanted it to do.",
+      "start": 22711,
+      "end": 22786
+    }
+  ],
+  "relationships": [
+    "Remy 与 Sebastian：他替她背下爆炸的黑锅、坚持不让她逃走，两人在空地上并肩躺着、小指相勾，暧昧张力明显。",
+    "Remy 与 Hudson：Hudson 发现儿子把亡妻衣服送给 Remy 后暴怒，Remy 认为这是爆炸的导火索。",
+    "Sebastian 与 Hudson：父子；Seb 说父亲仍在悲痛中、不会处理悲伤，但骂他是“prick”。",
+    "Remy 与 Celeste（已故）：Seb 认为 Celeste 也是女巫，会“发光”，书店自她死后氛围不再；Remy 从她身上寻找同类认同。",
+    "Remy 与 Nigel：狗在空地陪练、事后蹭她手臂道贺，Seb 借摸狗的动作靠近她。",
+    "Remy 与镇上居民：居民以为爆炸是 Seb 的过失、Remy 因受辱而跑掉，反而担心她。"
+  ],
+  "numbers_dates": [
+    "Chapter 9 / 第 9 章（章首）",
+    "Sunday morning（星期日清晨，镇上空无一人）",
+    "the age of five：Remy 从五岁起扮演母亲的“女巫助手”",
+    "Lesson one：第一堂魔法课（控制力量）",
+    "a few singed eyebrows：只有几人烧了眉毛，无人受伤",
+    "half the town：Remy 原以为炸死了半个镇子",
+    "two options：排出魔法的两种方式——经双脚导入地面，或经双手放出（当天练后者）"
+  ]
+}
