@@ -1,0 +1,61 @@
+{
+ "book": "the-best-revenge-by-amy-carol-reeves",
+ "chapter": "ch07",
+ "text": "notes/books/novels/the-best-revenge-by-amy-carol-reeves/text/ch07_chapter_7.txt",
+ "facts": [
+  {
+   "fact": "汉娜第一次坐上治疗师的沙发（母亲诊所的同事 Maura），一开口就说不出话。",
+   "anchor": "For the first time in decades",
+   "start": 33,
+   "end": 62
+  },
+  {
+   "fact": "她想把两小时的话塞进一小时，却只能挤出“I . . .”，声音发抖。",
+   "anchor": "My voice cracks",
+   "start": 1185,
+   "end": 1200
+  },
+  {
+   "fact": "她终于放声大哭，把这些年付出的一切、以及他“take and take and take”都哭出来。",
+   "anchor": "ugly cry",
+   "start": 1559,
+   "end": 1567
+  },
+  {
+   "fact": "Maura 说 Chad 不在面前无法诊断，但按描述很符合 DSM-5 自恋型人格的不少条目；不过“混蛋”也是个合适的诊断。",
+   "anchor": "DSM-5",
+   "start": 2581,
+   "end": 2586
+  },
+  {
+   "fact": "Maura 说相信她说的每一件事：她被严重利用，遇到一个只在乎自己的人，她有权这样感受。",
+   "anchor": "I believe you",
+   "start": 2778,
+   "end": 2791
+  },
+  {
+   "fact": "母亲在办公室塞给她一张写好的支票，说这够她做一些“自我照顾”。",
+   "anchor": "This should pay for a bit of self-care",
+   "start": 4200,
+   "end": 4238
+  },
+  {
+   "fact": "她预约按摩、找 Caden 染了焦糖色挑染，还买了棕色紧身裤、暖色花衬衫和猫形耳环。",
+   "anchor": "caramel highlights",
+   "start": 4845,
+   "end": 4863
+  },
+  {
+   "fact": "Alex 说 Chad 不只是偷书贼，还是“rat bastard”；对服务员无礼的人也支持削减学校午餐。",
+   "anchor": "rude to the server",
+   "start": 6714,
+   "end": 6732
+  },
+  {
+   "fact": "汉娜问自己为什么这么心碎，Alex 说因为她不是反社会人格，她只是爱了一个不值得的人。",
+   "anchor": "not a sociopath",
+   "start": 7442,
+   "end": 7457
+  }
+ ]
+}
