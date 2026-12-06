@@ -69,8 +69,8 @@
 | 59 | ch59 | Chapter 59 | Nicole | 516 | 已写 | 0c5746528 |
 | 60 | ch60 | Chapter 60 | Li Yen | 376 | 已写 | 782287f00 |
 | 61 | ch61 | Chapter 61 | Nicole | 456 | 已写 | 9239adbac |
-| 62 | ch62 | Chapter 62 | Li Yen | 918 | 已写 | |
-| 63 | ch63 | Chapter 63 | Nicole | 801 | 待写 |  |
+| 62 | ch62 | Chapter 62 | Li Yen | 918 | 已写 | 358bce9b6 |
+| 63 | ch63 | Chapter 63 | Nicole | 801 | 已写 | |
 | 64 | ch64 | Chapter 64 | Li Yen | 390 | 待写 |  |
 | 65 | ch65 | Chapter 65 | Nicole | 580 | 待写 |  |
 | 66 | ch66 | Chapter 66 | Li Yen | 352 | 待写 |  |
