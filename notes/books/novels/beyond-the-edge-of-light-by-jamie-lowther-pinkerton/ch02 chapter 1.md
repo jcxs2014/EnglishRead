@@ -17,7 +17,7 @@ modified: "2026-12-06"
 > **原句 1:** "Though they couldn’t place Missie’s dialect, with its occasional arcane word and strange softening of consonants, Anna and the other German girls thought her one of their own, so perfect was her vocabulary and grammar."
 
 **中文理解**：她们听不出 Missie 的口音出自哪里——她的措辞偶尔古怪，辅音也软得反常——可她的词汇和语法太完美了，Anna 和别的德国姑娘都把她当成自己人。
-**关键词**：couldn’t place her dialect / arcane word / one of their own
+**关键词**：couldn’t place Missie’s dialect / arcane word / one of their own
 **为什么这样写**：开篇第一件事不是介绍她是谁，而是介绍她"被误认成谁"。判断依据被拆成三层：听不出方言、用词古怪、辅音发软——每一条都是破绽，却被"词汇和语法太完美"一句盖住。这正是她后来做情报工作的那个能力：语言先于身份成立。
 **读者视角提示**：注意"thought her one of their own"是别人的判断，不是她的自述。她在这所学校的第一层身份是别人给的。
 
