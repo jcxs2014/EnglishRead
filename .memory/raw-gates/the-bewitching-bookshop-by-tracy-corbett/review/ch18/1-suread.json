@@ -1,0 +1,75 @@
+{
+  "chapter": "ch18",
+  "text_file": "text/ch18_chapter_17.txt",
+  "facts": [
+    {
+      "summary": "Remy 又一次坐在书店地板上、背抵前门，等太阳升起以便逃离 Whisper Haven；她清楚这次没人能再劝她留下。",
+      "anchor": "Once again, Remy found herself sitting on the bookshop floor with her back pressed against the front door, waiting for the sun to rise so she could escape Whisper Haven. Last time, she’d been persuaded to stay. Seb had convinced her she wasn’t a hazard, she had merit, and she should fight for the life she wanted. And she’d believed him. After that day in the woods when he’d shown her how to harness her magic, she’d foolishly imagined a life in Whisper Haven. She’d found a place where she could be accepted, valued, but it was wishful thinking. A pipe dream. A what-might-have-been.",
+      "start": 53,
+      "end": 639
+    },
+    {
+      "summary": "凌晨有人敲门，Remy 开门放六位店主进来：Theo、Evander、Flossie、Bella、Lonnie，最后是 Seb；Seb 的笑容带着不安与悔意。",
+      "anchor": "Remy stepped back to allow them inside. Theo first, followed by Evander, Flossie, Bella, Lonnie, and lastly, Seb. His smile wasn’t as reassuring as the others; it was tinged with trepidation and regret. She knew the feeling. It didn’t stop her hands wanting to reach out and touch him, or her eyes lingering mournfully on his tantalising earlobe, but she feigned disinterest and looked away.",
+      "start": 3248,
+      "end": 3639
+    },
+    {
+      "summary": "Theo 回身闩上门，让 Remy 更加不安；他说他们不是来押她去码头，而是来帮她修书店。",
+      "anchor": "Theo bolted the door. An alarming move that did nothing to ease Remy’s unease. ‘We’re here to help repair the bookshop, love.’",
+      "start": 4883,
+      "end": 5009
+    },
+    {
+      "summary": "Lonnie 承认『我们也有魔力』，Flossie 补充说这力量和她、和她祖母 Celeste 的一样；Remy 起初不肯相信，以为众人在捉弄她。",
+      "anchor": "‘That’s the thing…’ Lonnie glanced at Bella, as if checking he was doing the right thing. ‘We do have powers.’\n\n\n‘Powers like yours,’ Flossie added, although Remy was still clueless as to what was going on. ‘Power like your grandmother had. Celeste.’",
+      "start": 5601,
+      "end": 5851
+    },
+    {
+      "summary": "Lonnie 说这是『Covenment rules』：不许向任何人披露魔法，即使对方可能是同类，所以他们一直瞒着她。",
+      "anchor": "‘Covenment rules.’ Lonnie lifted his shoulders, in a what can you do shrug. ‘We’re not allowed to disclose our magic to anyone, even people we believe are like us.’",
+      "start": 7153,
+      "end": 7317
+    },
+    {
+      "summary": "Evander 敲着镇规小册子说，诅咒他人是最严重的违规，因此无法通融、她必须离开。",
+      "anchor": "‘But cursing someone is as bad as it gets.’ Evander tapped the rule book, shaking his head like a judge sentencing her to the guillotine.",
+      "start": 7870,
+      "end": 8007
+    },
+    {
+      "summary": "店主们先各自施法修复书店（Evander 的 Liquid Repair、Lonnie 的 Combustion Override、Theo 的 Literary Mend、Bella 点灯、Flossie 的 Shatter Reverse、Seb 的 Interior Restoration），随后全员牵手施 Nature Renewal；Remy 被反冲力撞得差点后仰，橡树复活、屋顶合拢。",
+      "anchor": "‘On my count of three.’ Evander counted down. ‘Nature Renewal!’\n\n\nNothing happened.\n\n\n‘Again!’ Evander encouraged with authority. ‘Say it louder!’\n\n\n‘Nature Renewal!’ Remy shouted, almost blown backwards by the sudden force that smacked into her chest. She gripped Seb and Flossie’s hands, her face twisting away from the blinding light, the crackle of energy, heat like a nuclear explosion. Remy’s eyes were scrunched shut; she was too afraid to open them.",
+      "start": 14235,
+      "end": 14692
+    },
+    {
+      "summary": "众人离开后只剩 Remy 与 Seb；Seb 承认自己是女巫、只说『I wasn't allowed』，Remy 拒绝他的解释与触碰，最后说『我本可以爱你』并关上门。",
+      "anchor": "‘You know the absolute worst part?’ When he turned back to look at her, she held his gaze. ‘I could’ve loved you.’",
+      "start": 22654,
+      "end": 22768
+    }
+  ],
+  "relationships": [
+    "Remy 与 Seb：互相吸引的恋人；Seb 是女巫却一直隐瞒，Remy 认为两人的关系建立在谎言上，结尾决裂。",
+    "Remy 与 Celeste：Celeste 是 Remy 的祖母、也是女巫；Remy 从未得到她的教导，而 Celeste 却是 Seb 在岛上的主要导师。",
+    "店主群体 Theo、Evander、Flossie、Bella、Lonnie 都是隐藏身份的女巫/巫师，受 Covenment 规则约束不得对外披露。",
+    "Theo 与 Evander 是兄弟（Goldcrest brothers）。",
+    "Hudson：非魔法者，严格执行镇规，反对 Remy 留下；他曾承诺赔偿书店，店主们要盯着他履约。",
+    "Ambrose：非魔法者（原文未明说与 Seb 的具体亲属关系）；Seb 的母亲也没有魔力。",
+    "Noah：Remy 救过他的命。",
+    "店主们投票让 Remy 留下，但决定必须一致通过，Hudson 投了反对。"
+  ],
+  "numbers_dates": [
+    "4 a.m.——店主们敲门的时间",
+    "three weeks——Remy 爱上 Seb 的时长",
+    "two of them——Remy 触犯的镇规数目（公开施法、诅咒他人）",
+    "first sea taxi——Remy 计划天亮搭乘的离岛船只",
+    "count of three——Evander 施法前的倒数",
+    "three claps——Flossie 施 Shatter Reverse 时击掌三次",
+    "almost midnight——前一晚 Remy 在二楼窗边看到 Seb 站在喷泉旁的时间",
+    "Saturday night——风暴与事发之夜",
+    "one click of her fingers——Bella 点灯的施法动作"
+  ]
+}

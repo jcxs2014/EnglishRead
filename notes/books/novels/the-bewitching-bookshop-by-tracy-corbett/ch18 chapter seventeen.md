@@ -45,27 +45,7 @@ modified: "2026-12-06"
 
 **读者视角提示**：注意「shivering from the rain」——他们不是来审判的，是来帮忙的；这个画面会慢慢融化她的防御。
 
-> **原句 4:** "‘That’s the thing…’ Lonnie glanced at Bella, as if checking he was doing the right thing. ‘We do have powers.’ ‘Powers like yours,’ Flossie added, although Remy was still clueless as to what was going on. ‘Power like your grandmother had. Celeste.’"
-
-**中文理解**：「问题就在这儿……」Lonnie 看了 Bella 一眼，像在确认自己没做错，「我们确实有法力。」「像你一样的法力，」Flossie 补充，尽管 Remy 还没明白发生了什么，「像你外婆 Celeste 那样的法力。」
-
-**关键词**：We do have powers / Powers like yours / Power like your grandmother / Celeste
-
-**为什么这样写**：这是全书最大的世界观揭示，却由一个最害羞的人结结巴巴地说出来。作者用 Lonnie 的犹豫和 Flossie 的补充，让「你并不孤单」这句话有了温度，也让读者和 Remy 一起愣住。
-
-**读者视角提示**：注意「We do have powers」的「do」——这是纠正，也是承认：他们一直在她面前藏着。
-
-> **原句 5:** "‘Covenment rules.’ Lonnie lifted his shoulders, in a what can you do shrug. ‘We’re not allowed to disclose our magic to anyone, even people we believe are like us.’"
-
-**中文理解**：「Covenment 的规定。」Lonnie 耸耸肩，一副「你能怎么办」的样子，「我们不许向任何人透露魔法，即使我们相信对方也是同类。」
-
-**关键词**：Covenment rules / not allowed to disclose / even people we believe / like us
-
-**为什么这样写**：这条规则解释了所有人的沉默，也让 Remy 的愤怒有了对象：不是某个人骗她，是一整套制度让所有人闭嘴。作者用「what can you do」的耸肩写出无奈，读者会同时理解规则的必要与残酷。
-
-**读者视角提示**：记住「Covenment」——这是小镇巫师组织的名字，后文还会出现；它既是保护伞，也是谎言的来源。
-
-> **原句 6:** "‘None of us want that,’ Bella said, rain dripping on her through the gap in the roof. ‘We all voted for you to stay.’ ‘But it has to be a unanimous decision.’ Lonnie ran a hand through his damp hair."
+> **原句 4:** "‘None of us want that,’ Bella said, rain dripping on her through the gap in the roof. ‘We all voted for you to stay.’ ‘But it has to be a unanimous decision.’ Lonnie ran a hand through his damp hair."
 
 **中文理解**：「我们没人想让你走，」Bella 说，雨水从屋顶的破洞滴在她身上，「我们都投票让你留下。」「但这必须是一致的决定。」Lonnie 用手捋了捋湿头发。
 
@@ -75,7 +55,37 @@ modified: "2026-12-06"
 
 **读者视角提示**：注意「unanimous」——这个规则后文会成为破局点；此刻它只是一堵墙。
 
-> **原句 7:** "‘Interior Restoration!’ He said the words with such command, she physically recoiled, shifting again as the walls began to repaint, the bookcases glisten with fresh polish, and the seating around the oak tree stain with oil. He did all that without so much as breaking a sweat?"
+> **原句 5:** "‘That’s the thing…’ Lonnie glanced at Bella, as if checking he was doing the right thing. ‘We do have powers.’ ‘Powers like yours,’ Flossie added, although Remy was still clueless as to what was going on. ‘Power like your grandmother had. Celeste.’"
+
+**中文理解**：「问题就在这儿……」Lonnie 看了 Bella 一眼，像在确认自己没做错，「我们确实有法力。」「像你一样的法力，」Flossie 补充，尽管 Remy 还没明白发生了什么，「像你外婆 Celeste 那样的法力。」
+
+**关键词**：We do have powers / Powers like yours / Power like your grandmother / Celeste
+
+**为什么这样写**：这是全书最大的世界观揭示，却由一个最害羞的人结结巴巴地说出来。作者用 Lonnie 的犹豫和 Flossie 的补充，让「你并不孤单」这句话有了温度，也让读者和 Remy 一起愣住。
+
+**读者视角提示**：注意「We do have powers」的「do」——这是纠正，也是承认：他们一直在她面前藏着。
+
+> **原句 6:** "‘Covenment rules.’ Lonnie lifted his shoulders, in a what can you do shrug. ‘We’re not allowed to disclose our magic to anyone, even people we believe are like us.’"
+
+**中文理解**：「Covenment 的规定。」Lonnie 耸耸肩，一副「你能怎么办」的样子，「我们不许向任何人透露魔法，即使我们相信对方也是同类。」
+
+**关键词**：Covenment rules / not allowed to disclose / even people we believe / like us
+
+**为什么这样写**：这条规则解释了所有人的沉默，也让 Remy 的愤怒有了对象：不是某个人骗她，是一整套制度让所有人闭嘴。作者用「what can you do」的耸肩写出无奈，读者会同时理解规则的必要与残酷。
+
+**读者视角提示**：记住「Covenment」——这是小镇巫师组织的名字，后文还会出现；它既是保护伞，也是谎言的来源。
+
+> **原句 7:** "‘Because we have town rules and you broke two of them.’ Evander produced a small booklet from his jacket pocket. ‘We might’ve been able to persuade Hudson to see reason if it had just been a breach of performing magic in public⁠—’ ‘Especially as you saved Noah’s life.’ Bella gave Remy a thumbs up. ‘But cursing someone is as bad as it gets.’"
+
+**中文理解**：「因为我们有镇规，而你破了两条。」Evander 从口袋里掏出一个小册子。「如果只是公开施法，我们也许还能劝 Hudson 讲道理——」「何况你还救了 Noah 的命。」Bella 朝她竖起大拇指。「但诅咒别人是最严重的。」
+
+**关键词**：town rules / you broke two of them / a breach of performing magic / cursing someone is as bad as it gets
+
+**为什么这样写**：这段话把「为什么非走不可」说清楚了：不是全镇不喜欢她，而是她踩了两条硬规，而诅咒是最重的一条。作者让最温和的 Evander 拿着规则书宣判，读者会感到制度本身的冷酷——连想帮她的人也只能照章办事。
+
+**读者视角提示**：注意 Bella 插的那句「她救了 Noah」——它在规则面前只换来一个 thumbs up，改不了判决；这份无力感是本章的核心。
+
+> **原句 8:** "‘Interior Restoration!’ He said the words with such command, she physically recoiled, shifting again as the walls began to repaint, the bookcases glisten with fresh polish, and the seating around the oak tree stain with oil. He did all that without so much as breaking a sweat?"
 
 **中文理解**：「室内修复！」他念出这几个字时带着命令的力度，她本能地后退；墙壁重新上漆，书柜泛起新打磨的光，橡树周围的座位重新上油。他做这一切，连一滴汗都没出？
 
@@ -85,7 +95,7 @@ modified: "2026-12-06"
 
 **读者视角提示**：注意「she physically recoiled」——她怕的不是魔法，是「我居然不知道他是谁」；这份陌生感是后面争吵的根。
 
-> **原句 8:** "He waited patiently, his eyes on hers, an unreadable message hidden within the deeps of his chocolatey-brown eyes. ‘Trust me,’ he whispered. ‘I’ll never trust you again,’ she whispered back, taking his hand."
+> **原句 9:** "He waited patiently, his eyes on hers, an unreadable message hidden within the deeps of his chocolatey-brown eyes. ‘Trust me,’ he whispered. ‘I’ll never trust you again,’ she whispered back, taking his hand."
 
 **中文理解**：他耐心等着，眼睛看着她的眼睛，那双巧克力棕的眼底藏着读不懂的信息。「相信我，」他低声说。「我再也不会信你了，」她低声回，却还是握住了他的手。
 
@@ -95,7 +105,7 @@ modified: "2026-12-06"
 
 **读者视角提示**：注意「taking his hand」——信任破裂了，连接还在；这份连接后文会被魔法放大。
 
-> **原句 9:** "The shock was like an electric current, instant and commanding. She felt her magic stir and fizz, racing down her arms to greet his magic, the crash of waves nearly uprooting her as their powers collided."
+> **原句 10:** "The shock was like an electric current, instant and commanding. She felt her magic stir and fizz, racing down her arms to greet his magic, the crash of waves nearly uprooting her as their powers collided."
 
 **中文理解**：那冲击像一股电流，瞬间而霸道。她感到自己的魔法翻腾、冒泡，顺着手臂冲出去迎接他的魔法；两股力量相撞时，像海浪拍岸，几乎把她连根拔起。
 
@@ -105,7 +115,7 @@ modified: "2026-12-06"
 
 **读者视角提示**：注意「their powers collided」——魔法先于理智认出了彼此；这为后面「connection」的说法提供了实感。
 
-> **原句 10:** "Remy gasped at the lush green leaves and sturdy branches, the bark no longer charred, the roof sealed around the trunk as it was before, shielding them from the wet sky above. It was overwhelming and implausible, and she choked on a sob."
+> **原句 11:** "Remy gasped at the lush green leaves and sturdy branches, the bark no longer charred, the roof sealed around the trunk as it was before, shielding them from the wet sky above. It was overwhelming and implausible, and she choked on a sob."
 
 **中文理解**：Remy 倒吸一口气：茂密的绿叶、粗壮的枝条，树皮不再焦黑，屋顶重新封住树干，像从前一样替他们挡住湿冷的天空。这一切既震撼又不可思议，她哽咽了。
 
@@ -115,7 +125,7 @@ modified: "2026-12-06"
 
 **读者视角提示**：注意「as it was before」——树回到原样，人却回不去了；这个对照为后面的分离定调。
 
-> **原句 11:** "‘And you didn’t think to tell me this?’ He swallowed before answering; she could see the exaggerated movement in his throat. ‘I wasn’t allowed.’ ‘Right. You weren’t allowed.’ She needed to move before her limbs gave way. ‘So instead, you sat back and laughed at me.’"
+> **原句 12:** "‘And you didn’t think to tell me this?’ He swallowed before answering; she could see the exaggerated movement in his throat. ‘I wasn’t allowed.’ ‘Right. You weren’t allowed.’ She needed to move before her limbs gave way. ‘So instead, you sat back and laughed at me.’"
 
 **中文理解**：「你就没想过告诉我？」他咽了口唾沫才回答，她看得见他喉咙的起伏。「我被禁止说。」「对，你被禁止。」她得动起来，不然腿会软，「所以你就坐在一边看我笑话。」
 
@@ -125,7 +135,7 @@ modified: "2026-12-06"
 
 **读者视角提示**：注意「laughed at me」——这是她的想象，不一定是事实；但被瞒着的人最容易把沉默听成嘲笑。
 
-> **原句 12:** "‘My grandparents.’ His expression softened at the mention of them. ‘And… Celeste. She was my primary mentor on the island.’ Was he kidding her? Remy’s chest twinged again."
+> **原句 13:** "‘My grandparents.’ His expression softened at the mention of them. ‘And… Celeste. She was my primary mentor on the island.’ Was he kidding her? Remy’s chest twinged again."
 
 **中文理解**：「我的祖父母。」提到他们时他的表情柔和下来，「还有……Celeste。她是岛上我的主要导师。」他在开玩笑吗？Remy 的胸口又抽了一下。
 
@@ -135,7 +145,7 @@ modified: "2026-12-06"
 
 **读者视角提示**：注意「primary mentor」——Celeste 在 Seb 的生命里扮演了 Remy 最渴望的角色；这份错位比任何争吵都更伤。
 
-> **原句 13:** "His fingers brushed hers as he exited the bookshop, one last lingering look creating a ball of fire in her stomach so scorching, her magic cried out in anguish, calling for his like lost lovers at sea. ‘You know the absolute worst part?’ When he turned back to look at her, she held his gaze. ‘I could’ve loved you.’"
+> **原句 14:** "His fingers brushed hers as he exited the bookshop, one last lingering look creating a ball of fire in her stomach so scorching, her magic cried out in anguish, calling for his like lost lovers at sea. ‘You know the absolute worst part?’ When he turned back to look at her, she held his gaze. ‘I could’ve loved you.’"
 
 **中文理解**：他走出书店时手指擦过她的；最后那一眼在她胃里点起一团火，烫得她的魔法痛苦地呼喊，像海上失散的恋人一样呼唤他的魔法。「你知道最糟糕的是什么吗？」他回头看她，她迎住他的目光，「我本可以爱上你。」
 
