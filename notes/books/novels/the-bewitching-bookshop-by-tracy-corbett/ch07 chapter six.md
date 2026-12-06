@@ -105,7 +105,17 @@ modified: "2026-12-06"
 
 **读者视角提示**：她叙述时几乎没有怨气，像在讲别人的履历；这种平铺直叙比哭诉更难反驳，因为她把「被赶走」说成了规律。
 
-> **原句 10:** "But he’d never believed anything really bad would befall him. That was, until he’d returned from university to discover The Bootiful Boutique had extensive fire damage and his mate, Willard Tremain, had been banished from the island for performing dark magic. Banishment that held to this day."
+> **原句 10:** "Seb wiped the remaining blood away and opened an antiseptic wipe, ready to clean the wound. He paused because… the wound had already started to heal. Peering closer, he could see signs of clotting and a scab forming."
+
+**中文理解**：Seb 擦掉剩下的血，撕开消毒湿巾准备清理伤口，却停住了——伤口已经开始愈合。凑近看，他能看到凝血和结痂的迹象。
+
+**关键词**：wiped the remaining blood / the wound had already started to heal / signs of clotting / a scab forming
+
+**为什么这样写**：这是 Seb 第一次拿到「她真的是女巫」的物证：不是爆炸、不是悬浮，而是伤口在他眼前自己长好。作者让叙述停在一个没说完的「He paused because…」上，把震惊留给读者；这条愈合能力也为后文她治 Hudson（第 10 章）和救 Noah（第 15 章）埋下最早的一笔。
+
+**读者视角提示**：注意「already」——她愈合得比常人快；Seb 此刻的沉默，比任何追问都更能说明他看见了什么。
+
+> **原句 11:** "But he’d never believed anything really bad would befall him. That was, until he’d returned from university to discover The Bootiful Boutique had extensive fire damage and his mate, Willard Tremain, had been banished from the island for performing dark magic. Banishment that held to this day."
 
 **中文理解**：可他从前从不相信坏事真会落到自己头上。直到他大学回来，发现 The Bootiful Boutique 被烧得面目全非，他的朋友 Willard Tremain 因为施黑魔法被逐出岛。那道流放令至今有效。
 
@@ -115,7 +125,7 @@ modified: "2026-12-06"
 
 **读者视角提示**：记住这个名字。他反对 Remy 留下，怕的不是闲话，而是同一道命令落到自己头上。
 
-> **原句 11:** "So knowing how fastidious the townsfolk were about protecting their legacy, Seb knew keeping Remy’s secret was a disastrous idea. So why did he find himself opening his stupid mouth and saying, ‘Then change their minds.’"
+> **原句 12:** "So knowing how fastidious the townsfolk were about protecting their legacy, Seb knew keeping Remy’s secret was a disastrous idea. So why did he find himself opening his stupid mouth and saying, ‘Then change their minds.’"
 
 **中文理解**：所以，明知镇民在守护祖辈遗产这件事上多么一丝不苟，Seb 也知道替 Remy 保密是个灾难性的主意。那他为什么还是张开自己那张蠢嘴，说出「那就改变他们的想法」？
 
@@ -125,7 +135,7 @@ modified: "2026-12-06"
 
 **读者视角提示**：「Then change their minds」是他这一章第一次站到她那边；说完立刻自嘲的写法，后面还会以「嘴比脑子快」的形式再出现一回。
 
-> **原句 12:** "She laughed. Really laughed, and it was like being faced with an entirely different person. Her face lit up and this big wide smile slid across her face like the sun emerging from behind a cloud."
+> **原句 13:** "She laughed. Really laughed, and it was like being faced with an entirely different person. Her face lit up and this big wide smile slid across her face like the sun emerging from behind a cloud."
 
 **中文理解**：她笑了。真的笑了，像换了一个人站在他面前。她的脸亮起来，一个大大的笑容滑过脸庞，像太阳从云后面出来。
 
@@ -135,7 +145,7 @@ modified: "2026-12-06"
 
 **读者视角提示**：这句的位置很要紧：她刚说完自己一直在逃，他刚说完「至少想一想留下」；她的笑是对留下这个提议的第一个正面回答。
 
-> **原句 13:** "‘He’s gone to speak with the solicitor. He wants to know how to overturn the caveat in Celeste’s will and apply for a charge on The Whispering Oak.’ Seb inwardly cringed as Remy’s smile vanished."
+> **原句 14:** "‘He’s gone to speak with the solicitor. He wants to know how to overturn the caveat in Celeste’s will and apply for a charge on The Whispering Oak.’ Seb inwardly cringed as Remy’s smile vanished."
 
 **中文理解**：「他去找律师了。他想弄清楚怎么推翻 Celeste 遗嘱里的限制条款，再对 The Whispering Oak 申请押记。」Seb 心里一缩，Remy 的笑消失了。
 
@@ -143,9 +153,9 @@ modified: "2026-12-06"
 
 **为什么这样写**：剧情转折由最不看场合的人说出来：Ambrose 只是回答哥哥「父亲在哪」，就把他刚争取到的一点希望拆了。法律词 caveat 与 charge 又冷又硬，跟前面的笑形成硬切。「Seb inwardly cringed」写他立刻明白这话的分量，却来不及拦。
 
-**读者视角提示**：这两个词都是财产法术语——父亲不是在发脾气，是在走程序；程序比吵架难挡，下一章的正面冲突就由这里点火。
+**读者视角提示**：这两个词都是财产法术语——父亲不是在发脾气，是在走程序；程序比吵架难挡，后文的正面冲突就由这里点火。
 
-> **原句 14:** "Her name is Isla Carson and her baby is called Noah Carson. They’re staying at Flossie’s Airbnb over at the florists shop. Isla has retail experience and is available to start immediately."
+> **原句 15:** "Her name is Isla Carson and her baby is called Noah Carson. They’re staying at Flossie’s Airbnb over at the florists shop. Isla has retail experience and is available to start immediately."
 
 **中文理解**：她叫 Isla Carson，她的宝宝叫 Noah Carson。他们住在花店那边 Flossie 的民宿。Isla 有零售经验，可以马上上班。
 
@@ -153,7 +163,7 @@ modified: "2026-12-06"
 
 **为什么这样写**：章末忽然插进一份求职简历，语气平得像在念清单——这正是 Ambrose 的说话方式，也是本书收束情绪的手法：大的感情场面之后，接一件具体的小事。「available to start immediately」既是给 Seb 的实用诱惑，也替下一章递上一个新人物。
 
-**读者视角提示**：记住这对母子的名字和住处；Ambrose 说自己喜欢她，而 Seb 刚刚失去了一个他私下希望留下的人——招不招她，会是下一章的选择题。
+**读者视角提示**：记住这对母子的名字和住处；Ambrose 说自己喜欢她，而 Seb 刚刚失去了一个他私下希望留下的人——招不招她，会是第 8 章花园派对上的选择题。
 
 ## 本章词汇
 

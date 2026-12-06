@@ -1,0 +1,70 @@
+{
+ "chapter": "ch07",
+ "text_file": "text/ch07_chapter_6.txt",
+ "facts": [
+  {
+   "summary": "塞布在爆炸后叫住雷米，发现她右肩插着一块木片；雷米拒绝去医院，说「不用，我自己处理」。",
+   "anchor": "she had a shard of wood sticking out of her right shoulder",
+   "start": 922,
+   "end": 980
+  },
+  {
+   "summary": "雷米再次拒绝就医，说「不去医院，我自己能应付」。",
+   "anchor": "No hospitals. I’ll deal with it.",
+   "start": 1828,
+   "end": 1860
+  },
+  {
+   "summary": "奈杰尔走过来蹭雷米的手像是在劝说；塞布保证「由你掌控」，雷米妥协说了「Fine」，跟他进了古董店。",
+   "anchor": "Nigel trotted over and nudged Remy’s hand",
+   "start": 3799,
+   "end": 3840
+  },
+  {
+   "summary": "在地下室处理伤口时，塞布发现伤口已经开始愈合、结痂，据此断定她确实是女巫。",
+   "anchor": "the wound had already started to heal",
+   "start": 18481,
+   "end": 18518
+  },
+  {
+   "summary": "雷米问起外婆西莱斯特是什么样的人，塞布答她风趣、古怪、永远是场子的中心，并说她是个爱喝啤酒的人。",
+   "anchor": "Celeste was great. Funny, eccentric, and always the centre of everything.",
+   "start": 19117,
+   "end": 19190
+  },
+  {
+   "summary": "塞布向雷米道歉，承认自己误判：她当时是扑上去护住奈杰尔，而不是伤害它。",
+   "anchor": "I realise now you wouldn’t hurt him, you protected him, and I’m sorry for misjudging you.",
+   "start": 21132,
+   "end": 21221
+  },
+  {
+   "summary": "塞布劝雷米别走、留在 Whisper Haven，找办法控制力量；雷米笑着答「也许吧」。",
+   "anchor": "don’t go, okay? Stay in Whisper Haven.",
+   "start": 21969,
+   "end": 22007
+  },
+  {
+   "summary": "安布罗斯说父亲去找律师，想推翻西莱斯特遗嘱里的限制条款并对《低语的橡树》申请抵押权；雷米笑容消失，随即离开。",
+   "anchor": "He’s gone to speak with the solicitor.",
+   "start": 26676,
+   "end": 26714
+  }
+ ],
+ "relationships": [
+  "塞布（Seb）与雷米·斯塔林（Remy Starling）：从敌意/指责转为替她处理伤口、道歉并劝她留下；雷米对外婆西莱斯特（Celeste）是祖孙关系，但生前未照顾她。",
+  "塞布与安布罗斯（Ambrose）是兄弟，同在父亲的古董店 The Old Lantern 工作，父亲是店东/管理者压力的来源。",
+  "西莱斯特（Celeste）曾是塞布的导师与好友，教他悬浮咒与治疗药水；她也是雷米的外婆，遗嘱涉及《低语的橡树》（The Whispering Oak）的限制条款。",
+  "威拉德·特里梅因（Willard Tremain，Will）因施展黑魔法被逐出岛十年，是镇规的活例子；店名 The Bootiful Boutique 曾遭火灾。",
+  "伊斯拉·卡森（Isla Carson）带着婴儿诺亚·卡森（Noah Carson）来店求职，暂住花店楼上弗洛西（Flossie）的 Airbnb。"
+ ],
+ "numbers_dates": [
+  "塞布三十岁（thirty-year-old）",
+  "塞布十一岁时把推倒五岁安布罗斯的男孩推进喷泉，被罚清理西莱斯特的烤箱一整年",
+  "镇子从上次魔法事故中恢复用了十年；威拉德被逐也已是十年之后仍在付代价",
+  "法比安叔叔（Uncle Fabian）二十五年前失踪，摩托车留在 Whisper Haven 悬崖边，尸体未寻获",
+  "雷米母亲几个月前移居国外，此后音讯全无",
+  "塞布十岁懂得隐藏能力，十八岁离家上大学时已完全掌控力量",
+  "地下室没有窗户（no windows in the basement）"
+ ]
+}
