@@ -1,0 +1,55 @@
+{
+ "book": "blind-fury-a-kutta-kadam-thriller-by-ashwin-sanghi",
+ "chapter": "ch46",
+ "text": "notes/books/mystery-thriller/blind-fury-a-kutta-kadam-thriller-by-ashwin-sanghi/text/ch46_chapter_46.txt",
+ "facts": [
+  {
+   "fact": "Kadam 从打印件上读到：Pillai 在谋杀案发生当天出现在案发现场附近，他认定这案子不可能有巧合。",
+   "anchor": "Pillai had been near a crime scene on the day of a murder.",
+   "start": 69,
+   "end": 127
+  },
+  {
+   "fact": "Sawant 打电话请 Kadam 去网络犯罪科：他们已破解从 Jalan 笔记本电脑里取出的加密文件夹，并说要让 Shinde 也看看。",
+   "anchor": "We’ve managed to crack open the encrypted folders we pulled from Jalan’s laptop",
+   "start": 571,
+   "end": 650
+  },
+  {
+   "fact": "加密文件夹里是一张张照片，主角是十二到十五岁、身穿 K.J. Schools 校服的年轻女孩。",
+   "anchor": "Photo after photo opened, each featuring young girls, no older than twelve or fifteen dressed in school uniforms",
+   "start": 1308,
+   "end": 1420
+  },
+  {
+   "fact": "照片里 Jalan 与女孩们贴得很近，有些照片中他的手臂搭在女孩的肩膀或腰上。",
+   "anchor": "In some pictures, his arm rested casually on a girl’s shoulder or waist.",
+   "start": 1691,
+   "end": 1763
+  },
+  {
+   "fact": "Shinde 说这些照片严格从法律上讲无可诉之处，只能算学校创办人对学生过分亲昵。",
+   "anchor": "but strictly legally, there’s nothing actionable here",
+   "start": 2174,
+   "end": 2227
+  },
+  {
+   "fact": "Sawant 推测可能是妻子发现后杀了他，因为她有充分动机，而且现在完全掌管着生意。",
+   "anchor": "She could’ve killed him. She’s now in full command of the business.",
+   "start": 3015,
+   "end": 3082
+  },
+  {
+   "fact": "Kadam 反驳说两名妻子都已有无懈可击的不在场证明，需要新的思路。",
+   "anchor": "We’ve already established that both had airtight alibis.",
+   "start": 3278,
+   "end": 3334
+  },
+  {
+   "fact": "Kadam 决定继续深挖，直到整个案子崩塌，并祈祷不会被它活埋。",
+   "anchor": "We dig until the whole fucking thing collapses",
+   "start": 3767,
+   "end": 3813
+  }
+ ]
+}
