@@ -1,0 +1,75 @@
+{
+  "chapter": "ch09",
+  "text_file": "text/ch09_chapter_8.txt",
+  "facts": [
+    {
+      "summary": "Seb 的魔法贡献是给整场聚会施了一层守护咒（ward spell），让外人看不出异常；此前已交代 Theo 的预知、Evander 改食谱、Lonnie 用招魂术维持烧烤火、Bella 造灯笼光，聚会表面是普通花园派对。",
+      "anchor": "Seb’s contribution to the party was a ward spell that protected the gathering so anyone visiting would be none the wiser.",
+      "start": 1234,
+      "end": 1355
+    },
+    {
+      "summary": "Seb 回忆自己的魔力在四岁生日后的一次家庭晚餐上显现：他把塑料勺掉到桌下，却把勺子从地板召回、飞回胖乎乎的小手里，父亲惊恐、母亲欣喜。",
+      "anchor": "When Seb dropped his plastic spoon under the table, he effortlessly summoned the spoon from the floor and it flew back into his chubby little hand",
+      "start": 2296,
+      "end": 2442
+    },
+    {
+      "summary": "Lonnie 送给 Remy 一个麻布袋，里面是手工刻绘、能自动从 open 翻到 closed 的营业牌，以及写生本和铅笔；Remy 完全察觉不到牌子上的魔法，也不知道怎么操控，令 Lonnie 和 Flossie 面面相觑——她明显是女巫却不会一级咒语。",
+      "anchor": "The sign was enchanted – something any trained witch would sense",
+      "start": 7502,
+      "end": 7566
+    },
+    {
+      "summary": "Seb 对求职的 Isla Carson 说明店里付不起多少钱，但同意让她无薪试工一周，不保证录用；Isla 说这将让她糟糕的一年好过很多。",
+      "anchor": "but I am open to a week’s trial. No promises, though.",
+      "start": 16956,
+      "end": 17009
+    },
+    {
+      "summary": "Hudson 当众质问「试工」之事，强调自己才是 The Old Lantern 的店主、所有财务决定都要经他同意，并斥责 Seb 未经面试和背调就雇一个带婴儿的单身母亲。",
+      "anchor": "I am the owner of The Old Lantern, and all financial decisions should be run by me.",
+      "start": 19664,
+      "end": 19747
+    },
+    {
+      "summary": "在众人追问下，Remy 交代母亲是「某种表演者」：读塔罗牌、办降神会，主要是算命师，自己则当她的助手。",
+      "anchor": "My mother read tarot cards and ran seances",
+      "start": 24648,
+      "end": 24690
+    },
+    {
+      "summary": "Evander 追问母女俩是否假装有魔法，全场静默；Remy 颤抖着说「魔法又不是真的，对吧」，随后改口称母亲是骗子，承认自己一辈子都在假装是女巫，众人以尴尬的强笑化解。",
+      "anchor": "I’ve spent my entire life pretending to be… well, for want of a better word… a witch.",
+      "start": 27209,
+      "end": 27294
+    },
+    {
+      "summary": "Hudson 突然大喊认出 Remy 身上那条裙子，质问 Seb 是否把亡妻 Mhairi 的衣服给了外人；Remy 受惊打翻 Bella 递来的水杯，随即烧烤炉爆炸。",
+      "anchor": "And then his father shouted, ‘I knew I’d seen that dress before!’",
+      "start": 28374,
+      "end": 28439
+    }
+  ],
+  "relationships": [
+    "Seb — Hudson（父子）：Hudson 是 The Old Lantern 的业主，不赞成 Seb 雇 Isla，也不满儿子拥有自己没继承到的魔力；Seb 自母亲去世后接管书店两年。",
+    "Seb — Ambrose（兄弟）：Ambrose 穿摄政时期服装、直言不讳，主动建议雇 Isla 并当众宣布，被父亲斥为胡闹；Seb 护着弟弟。",
+    "Seb — Remy：Seb 自认是她的「wingman」，让她保持礼貌友好；他被她吸引却仍不确定是否喜欢她，并震惊于她没有受过任何魔法训练。",
+    "Remy — 母亲：母亲是算命师/读塔罗、办降神会，Remy 当助手，随马戏团和巡演团体漂泊；母亲几个月前移居海外，Remy 的工作随之结束。",
+    "Remy — Flossie / Lonnie / Bella / Theo / Evander：镇上女巫既欢迎又试探她；Flossie 送花并考问她是否懂药草，Lonnie 送附魔招牌与画具，Bella 拉她去吃东西并邀她参加周五聚会，Theo、Evander 追问她的过往。",
+    "Isla Carson — Seb / Ambrose：Isla 带婴儿 Noah 求职，获一周无薪试工；她与 Ambrose 相处自然，还提出替 Flossie 打扫花店换取优惠房租。",
+    "Hudson — Mhairi（亡妻）：Hudson 认出 Remy 身上是亡妻的衣服，当众发作；妻子死后他一头扎进生意，靠买断转卖物业扩张。",
+    "Nigel — Ambrose / Seb：Ambrose 偷偷喂 Nigel 人类食物（香肠、炸鸡），Seb 禁止并叫狗过去。"
+  ],
+  "numbers_dates": [
+    "Seb 的魔力在四岁生日刚过后的家庭晚餐上显现",
+    "Theo 在 Bella 意识到夹子不见之前三秒就把夹子递给她",
+    "Evander 从四芝士烘蛋里去掉三种芝士以避胆囊疼痛",
+    "Remy 被花香弄得连打七个喷嚏",
+    "Flossie Tremain 八十多岁（late eighties）",
+    "Seb 自母亲去世后接管书店已两年",
+    "Isla 提出无薪试工一周，并说她明天就要离岛",
+    "Hudson 几年前开始做物业买卖，如今在大陆拥有数处物业",
+    "聚会是夏日晚间（warm summer's evening），周五晚有固定聚会（Friday night get-togethers）"
+  ]
+}

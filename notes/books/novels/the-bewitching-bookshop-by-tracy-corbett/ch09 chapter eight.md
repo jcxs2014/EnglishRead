@@ -73,7 +73,7 @@ modified: "2026-12-06"
 
 **为什么这样写**：Flossie 的自我介绍就是她的性格说明书：先送花，再报店名，最后用「extremely vexed」立规矩。作者让这位八十多岁的老太太用一句玩笑完成威严与善意两种功能，读者立刻知道她是那种「嘴上不饶人、行动上照顾人」的角色。
 
-**读者视角提示**：记住 The Enchanted Rose 和 Flossie 的全名；后文她的花店和药草知识还会派上用场。
+**读者视角提示**：记住 The Enchanted Rose 和 Flossie 的全名；后文她的花店还会作为 Isla 的落脚点出现。
 
 > **原句 7:** "‘There are some sketch pads and pencils in there too. Seb mentioned you liked drawing.’ Remy sucked in a breath so sharp, it was audible. She looked between the two men like they’d gifted her a lottery win."
 
