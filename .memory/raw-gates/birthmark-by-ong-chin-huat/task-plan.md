@@ -60,8 +60,8 @@
 | 50 | ch50 | Chapter 50 | Nicole | 561 | 已写 | b577155f3 |
 | 51 | ch51 | Chapter 51 | Li Yen | 560 | 已写 | 4dfec1ed8 |
 | 52 | ch52 | Chapter 52 | Nicole | 1089 | 已写 | ed6112e63 |
-| 53 | ch53 | Chapter 53 | Nicole | 539 | 已写 | |
-| 54 | ch54 | Chapter 54 | Li Yen | 691 | 待写 |  |
+| 53 | ch53 | Chapter 53 | Nicole | 539 | 已写 | b659cea6f |
+| 54 | ch54 | Chapter 54 | Li Yen | 691 | 已写 | |
 | 55 | ch55 | Chapter 55 | Nicole | 571 | 待写 |  |
 | 56 | ch56 | Chapter 56 | Li Yen | 703 | 待写 |  |
 | 57 | ch57 | Chapter 57 | Nicole | 545 | 待写 |  |
