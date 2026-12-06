@@ -86,7 +86,7 @@ modified: "2026-12-06"
 |---|---|---|
 | nightgown | 睡裙 | I vaguely remembered Cael tending to the small cuts I had and the abrasions on my wrists and ankles, before dressing me in a nightgown and tucking me into bed. |
 | whiskey | 威士忌 | There was a glass of whiskey in his hand, though it was only an hour after luncheon. |
-| desk | 书桌 | He was lost in thought when I walked into the room. |
+| desk | 书桌 | It wasn’t until I shut the door behind me and turned the key in the lock that his head lifted from his study of his empty desk. |
 
 ## 一句话总结
 被救回来的日子里，Ella 夜夜睡在两个人中间，却被当成最易碎的玻璃；她于是自己走进 Cael 的书房，锁上门，用一句「我需要你」把主动权拿回来。事后她告诉他，拒绝才是唯一的伤害；也第一次把话说定：嫁给 Cael，也等于嫁给 Ewan，两个人在她心里完全对等。
