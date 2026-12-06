@@ -42,21 +42,28 @@ modified: "2026-12-06"
 **为什么这样写**：整段报告里，这句话被留到最后，前面全是「恶心」「气味」「停下来嗅空气」的铺垫，真正的重击只有两个短句："the bigger creatures ate the smaller ones" 和 "Some were still alive!"。第二句用感叹号收尾，说明连 Porta 这种见惯场面的人都被击穿了。"pits of Tartarus" 则是他给敌人找的唯一解释框架——不是军队，是深渊里的东西。
 **读者视角提示**：注意这句报告改变的不是战术，是士气；后面所有人提出的动摇，都从这顿「饭」开始。
 
-> **原句 5:** "A very palpable tremble ran through his body and for a few seconds Cappa struggled to keep his emotions under control. He did not fear death, only losing his nerve and running, and therefore destroying his honour."
-
-**中文理解**：一阵清晰可感的颤抖传遍他全身，有几秒钟，Cappa 竭力控制住情绪。他不怕死，只怕自己失去勇气转身逃跑，从而毁掉自己的荣誉。
-**关键词**：palpable tremble / did not fear death / losing his nerve / honour
-**为什么这样写**：恐惧被写成生理反应："palpable tremble" 是可以被旁人看见的抖。接着一句把恐惧的对象换掉——不是死，是逃；对罗马军人来说，荣誉比命重，而「逃」是唯一能毁掉荣誉的方式。这句话也解释了他为什么一直硬撑：他怕的不是敌人，是自己。
-**读者视角提示**：记住这个区分；后面 Cappa 每一次站在阵前，都是在跟自己的腿较劲。
-
-> **原句 6:** "“We either join or fight Hades,” Hadrian eventually said. “Even if he is Chaos, it would not aid us to ally with death, Porta. We all want life, and to have that we must fight.”"
+> **原句 5:** "“We either join or fight Hades,” Hadrian eventually said. “Even if he is Chaos, it would not aid us to ally with death, Porta. We all want life, and to have that we must fight.”"
 
 **中文理解**：Hadrian 终于说：我们要么加入 Hades，要么与他作战。就算他真是混沌之神，与死亡结盟也不会对我们有好处，Porta。我们都想活，要活就必须打。
 **关键词**：join or fight / ally with death / We all want life / must fight
 **为什么这样写**：Hadrian 把选择压缩成二选一，再把「投靠」重新定义为「与死亡结盟」——一旦这么命名，选项就不再对等。"We all want life" 是一句几乎不需要论证的前提，用来堵住 Porta 的实用主义：既然都想活，就不能站在死亡那边。这段话的力量不在逻辑，在命名的狠。
 **读者视角提示**：注意说这话的是 Hadrian，不是 Cappa；学者在关键时刻负责给战争一个道德说法。
 
-> **原句 7:** "The pain hit him like a dwarven steel hammer, bending him to his knees in agony. No words were spoken. None were needed. Igluk nodded, and the pain subsided. If he wanted to live, he would need to temper his ambitions… For now."
+> **原句 6:** "A very palpable tremble ran through his body and for a few seconds Cappa struggled to keep his emotions under control. He did not fear death, only losing his nerve and running, and therefore destroying his honour."
+
+**中文理解**：一阵清晰可感的颤抖传遍他全身，有几秒钟，Cappa 竭力控制住情绪。他不怕死，只怕自己失去勇气转身逃跑，从而毁掉自己的荣誉。
+**关键词**：palpable tremble / did not fear death / losing his nerve / honour
+**为什么这样写**：恐惧被写成生理反应："palpable tremble" 是可以被旁人看见的抖。接着一句把恐惧的对象换掉——不是死，是逃；对罗马军人来说，荣誉比命重，而「逃」是唯一能毁掉荣誉的方式。这句话也解释了他为什么一直硬撑：他怕的不是敌人，是自己。
+**读者视角提示**：记住这个区分；后面 Cappa 每一次站在阵前，都是在跟自己的腿较劲。
+
+> **原句 7:** "I am near, I will never allow you to die without me. Fear nothing. The faith you asked the dwarf to have should be yours as well."
+
+**中文理解**：Flumpi 的声音进入他脑中：我在附近，绝不会让你独自死去；什么都别怕；你让矮人拥有的那份信念，你自己也该有。
+**关键词**：I am near / die without me / Fear nothing / faith
+**为什么这样写**：这段把「勇气」从个人意志改成关系：Cappa 不是靠自己稳住，是靠另一个人的承诺。"I will never allow you to die without me" 把同生共死说成一种占有，也把 hund 的战斗位置和 Cappa 绑在一起；"The faith you asked the dwarf to have should be yours as well" 则回指他对 Khazumar 说的「信任」，现在轮到他实践。
+**读者视角提示**：注意这句话之后他才停止颤抖；全章的恐惧曲线在这里转向，但转向的原因不是战术，是一句私人的承诺。
+
+> **原句 8:** "The pain hit him like a dwarven steel hammer, bending him to his knees in agony. No words were spoken. None were needed. Igluk nodded, and the pain subsided. If he wanted to live, he would need to temper his ambitions… For now."
 
 **中文理解**：剧痛像一柄矮人钢锤砸下来，把他打得跪倒在地。没有一句话，也不需要话。Igluk 点了点头，疼痛退去。如果想活，他得收敛自己的野心……暂时。
 **关键词**：dwarven steel hammer / No words were spoken / temper his ambitions / For now

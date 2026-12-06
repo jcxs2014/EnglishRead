@@ -1,0 +1,77 @@
+{
+  "book": "beyond-hell-beyond-mordor-by-l-r-wollacott",
+  "chapter": "ch11",
+  "text": "notes/books/novels/beyond-hell-beyond-mordor-by-l-r-wollacott/text/ch11_the_bridge.txt",
+  "facts": [
+    {
+      "fact": "出发前留下一百五十名矮人战士守要塞，另有五百多名几小时前赶到的农民协防。",
+      "anchor": "One hundred and fifty dwarven warriors were left in the fort along with over five hundred farmers who had arrived to help a few hours earlier.",
+      "start": 144,
+      "end": 286
+    },
+    {
+      "fact": "卡帕清点兵力：阿伦二十名精灵卫队、哈祖玛五百名滑雪下冰川的矮人、自己一百名罗马军团兵、斯巴达克斯一百名战士、科尔四百五十名矮人加一百名归队斥候。",
+      "anchor": "Aarun had his twenty elven guards. Khazumar had the five hundred that had used the skii down the glacier. He directly had one hundred Roman legionaries now armed with dwarven long swords, which made for perfect short gladius, javelins, shields and breastplates with helmets added that very day.",
+      "start": 659,
+      "end": 953
+    },
+    {
+      "fact": "弗伦皮另率至少四百头猎犬（hund）不受直接节制，将从侧翼袭扰、把哥布林斥候引向北面。",
+      "anchor": "Added to this was an unknown quantity led by Flumpi hoped to be at least four hundred hund. She would not be under any direct control and would attack the enemy on their flank with the purpose of drawing the goblin scouts north and keeping them there.",
+      "start": 1246,
+      "end": 1497
+    },
+    {
+      "fact": "阿伦部署阵地：卡帕部守右丘、哈祖玛居中、斯巴达克斯在其后放箭、自己与科尔守左丘。",
+      "anchor": "“Cappa, your people will stand on the right hill behind part of Kol’s command. Khazumar will hold the middle, Spartikus will be behind him to use his arrows effectively. I will stand with Kol on the left hill. We will put your arrival to use at the optimal moment,” Aarun advised.",
+      "start": 3843,
+      "end": 4123
+    },
+    {
+      "fact": "一名矮人队长当面揭穿卡帕等人不是精灵——科尔已告知部众，否则矮人会撤走。",
+      "anchor": "“We are not stupid, human. No elf ever stood the way you and your people do. Lord Kol had no choice but to tell us or we would have withdrawn.",
+      "start": 6578,
+      "end": 6720
+    },
+    {
+      "fact": "波尔塔侦察回报：兽人列队时半数停下来嗅空气，随后内讧，至少一百名兽人被杀，大个子还活吃了小个子。",
+      "anchor": "Then a frenzied confrontation took place that ended with at least one hundred orcs – or rather I assume they were orcs – dead, and… and…",
+      "start": 7703,
+      "end": 7839
+    },
+    {
+      "fact": "伊格鲁克想杀奥尔卡队长却收手，因为队长由哈迪斯亲自选定，杀他等于自杀。",
+      "anchor": "Igluk walked away as he felt the magic surging inside his mind. He so wanted to kill the Orka captain, but as the captain had said, Hades had directly chosen him and so to kill him would mean Igluk’s own death.",
+      "start": 12513,
+      "end": 12723
+    },
+    {
+      "fact": "伊格鲁克因离哈迪斯太远、控制力减弱而心生僭越，随即被无形剧痛击跪，只得收敛野心。",
+      "anchor": "The pain hit him like a dwarven steel hammer, bending him to his knees in agony. No words were spoken. None were needed. Igluk nodded, and the pain subsided.",
+      "start": 14210,
+      "end": 14367
+    }
+  ],
+  "relations": [
+    "Cappa—Aarun：盟友，Aarun 定下四段阵地部署并指挥",
+    "Kol—Khazumar：出战前争论到几乎动手",
+    "Flumpi—Cappa：以心灵之语传话，承诺绝不让他独自死去",
+    "Cappa—Porta：百夫长与首席斥候，Porta 侦察受惊后被令归队",
+    "Cappa—Hadrian：副手，负责备战与后撤收拢死伤者",
+    "Igluk—奥尔卡队长：互相敌视，法师因哈迪斯直接任命而不敢下手"
+  ],
+  "numbers": [
+    "One hundred and fifty dwarven warriors",
+    "over five hundred farmers",
+    "twenty elven guards",
+    "five hundred that had used the skii",
+    "one hundred Roman legionaries",
+    "four hundred and fifty dwarven warriors",
+    "four hundred hund",
+    "ten to one",
+    "five to one",
+    "three to four days",
+    "ten hours",
+    "at least one hundred orcs"
+  ]
+}
