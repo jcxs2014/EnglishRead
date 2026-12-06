@@ -90,8 +90,8 @@
 | 80 | ch80 | Chapter 80 | Li Yen | 824 | 已写 | 4ff871807 |
 | 81 | ch81 | Chapter 81 | Li Yen | 801 | 已写 | d9ca0ef83 |
 | 82 | ch82 | Chapter 82 | Li Yen | 384 | 已写 | 1702030a0 |
-| 83 | ch83 | Chapter 83 | Li Yen | 411 | 已写 | |
-| 84 | ch84 | Chapter 84 | Li Yen | 896 | 待写 |  |
+| 83 | ch83 | Chapter 83 | Li Yen | 411 | 已写 | fbd7fe62b |
+| 84 | ch84 | Chapter 84 | Li Yen | 896 | 已写 | |
 | 85 | ch85 | Chapter 85 | Li Yen | 644 | 待写 |  |
 | 86 | ch86 | Chapter 86 | Li Yen | 1033 | 待写 |  |
 | 87 | ch87 | Chapter 87 | Mun Lee | 447 | 待写 |  |
