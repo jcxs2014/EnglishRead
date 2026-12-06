@@ -1,0 +1,177 @@
+{
+  "chapter": "ch08",
+  "facts": [
+    {
+      "fact": "拉吉塔·贾兰是已故凯拉什·贾兰的遗孀，她在主席办公室里隔着大办公桌怒视卡丹、萨万特和凯图尔。",
+      "anchor": "Rajita Jalan, widow of the late Kailash Jalan, scowled at Kadam, Sawant and Ketul from behind her massive desk in the chairman’s office.",
+      "start": 450,
+      "end": 586
+    },
+    {
+      "fact": "拉吉塔斥责三人：无用的帕鲁尔卡警官折磨了她数月、不让她安宁、毫无结果，如今他们又来揭她的伤疤。",
+      "anchor": "That useless Officer Parulkar chewed up my brain for months. He didn’t even let me grieve in peace. Nothing came of it. And now you’re back again to poke at my wounds?",
+      "start": 677,
+      "end": 844
+    },
+    {
+      "fact": "拉吉塔说丈夫遇害时她在巴厘岛，和大学朋友为其中一人庆祝五十岁生日，并在那里接到丈夫死亡的消息。",
+      "anchor": "gone to Bali with some of my friends from college. One of our gang was turning fifty so we’d all gone there to celebrate. I’ll never forget the moment I got the call about his death from Mumbai.",
+      "start": 3015,
+      "end": 3209
+    },
+    {
+      "fact": "卡丹告诉拉吉塔，他们最近发现凯拉什死当天早晨约了年轻女子玛丽妮一起晨走、吃早餐。",
+      "anchor": "We recently found he was supposed to meet a young woman—er, someone called Malini—for a morning walk and breakfast the day he died.",
+      "start": 3567,
+      "end": 3698
+    },
+    {
+      "fact": "拉吉塔愤怒拍桌，斥责他们抓不到凶手就抹黑她丈夫，并说自己不认识玛丽妮。",
+      "anchor": "Rajita thumped her desk angrily. ‘What rubbish! You can’t catch the killer, so you smear my husband’s name instead? I don’t know anyone called Malini.",
+      "start": 3702,
+      "end": 3852
+    },
+    {
+      "fact": "凯图尔打圆场夸学校，拉吉塔说这是凯拉什的梦想项目，她把他的愿景变成现实作为悼念，而不是消沉。",
+      "anchor": "It was Kailash’s dream project. Instead of moping around, I thought the best tribute to him would be to transform his vision into reality,",
+      "start": 4299,
+      "end": 4437
+    },
+    {
+      "fact": "萨万特说贾兰的笔记本电脑里有加密文件夹，帕鲁尔卡从未理会；他已请网络部门解密。",
+      "anchor": "The laptop has encrypted folders. He never bothered about them. I’ve now asked the team at the cyber wing to decrypt them.",
+      "start": 5850,
+      "end": 5972
+    },
+    {
+      "fact": "卡丹暗自思忖：拉吉塔的新权力究竟是谜案的关键，还是案件日渐变冷中的又一重干扰。",
+      "anchor": "Was Rajita’s newfound power the key to this mystery, or just another distraction in a case growing colder by the day?",
+      "start": 6360,
+      "end": 6477
+    }
+  ],
+  "relationships": [
+    {
+      "description": "拉吉塔·贾兰是凯拉什·贾兰的遗孀。",
+      "anchor": "Rajita Jalan, widow of the late Kailash Jalan",
+      "start": 450,
+      "end": 495
+    },
+    {
+      "description": "凯图尔是卡丹的女儿。",
+      "anchor": "My daughter, the diplomat, thought Kadam",
+      "start": 2663,
+      "end": 2703
+    },
+    {
+      "description": "凯图尔用脚轻碰卡丹的脚。",
+      "anchor": "Ketul gently tapped Kadam’s foot with her own.",
+      "start": 2203,
+      "end": 2249
+    },
+    {
+      "description": "萨万特把卡丹请来重新审查此案。",
+      "anchor": "brought in Kadam sir to review the matter afresh",
+      "start": 1130,
+      "end": 1178
+    },
+    {
+      "description": "萨万特猜想贾兰之死把遗孀推上主席位、她似乎乐在其中，可能有动机。",
+      "anchor": "propelled his widow to the chairmanship. By all indications, she seems to be enjoying the job. Could that be a motive?",
+      "start": 6132,
+      "end": 6250
+    },
+    {
+      "description": "凯拉什据称死前要见年轻女子玛丽妮。",
+      "anchor": "he was supposed to meet a young woman",
+      "start": 3585,
+      "end": 3622
+    },
+    {
+      "description": "拉吉塔否认认识玛丽妮。",
+      "anchor": "know anyone called Malini.",
+      "start": 3826,
+      "end": 3852
+    },
+    {
+      "description": "凯图尔出面缓和卡丹与拉吉塔的对话。",
+      "anchor": "Ketul smoothly intervened.",
+      "start": 2509,
+      "end": 2535
+    },
+    {
+      "description": "卡丹认出等候室里的知名实业家及其妻子（前演员、现为家庭主妇）。",
+      "anchor": "Kadam recognized a prominent industrialist and his wife—a former actress who had become a homemaker.",
+      "start": 4885,
+      "end": 4985
+    }
+  ],
+  "numbers": [
+    {
+      "value": "结婚二十六年（twenty-six years）",
+      "anchor": "married for twenty-six years",
+      "start": 2046,
+      "end": 2074
+    },
+    {
+      "value": "十所学校（ten schools）",
+      "anchor": "owned ten schools across India",
+      "start": 2079,
+      "end": 2109
+    },
+    {
+      "value": "仅一个月前（a month ago）",
+      "anchor": "had opened only a month ago",
+      "start": 2137,
+      "end": 2164
+    },
+    {
+      "value": "五十岁生日（turning fifty）",
+      "anchor": "One of our gang was turning fifty",
+      "start": 3066,
+      "end": 3099
+    },
+    {
+      "value": "至少五年前（at least five years ago）",
+      "anchor": "at least five years ago",
+      "start": 1761,
+      "end": 1784
+    },
+    {
+      "value": "六个月（six months）",
+      "anchor": "six months since Jalan’s death",
+      "start": 5677,
+      "end": 5707
+    },
+    {
+      "value": "两天（a couple of days）",
+      "anchor": "a couple of days",
+      "start": 5645,
+      "end": 5661
+    },
+    {
+      "value": "三对夫妇（three couples）",
+      "anchor": "three couples seated in the waiting room",
+      "start": 4835,
+      "end": 4875
+    },
+    {
+      "value": "第十所（the tenth）",
+      "anchor": "K.J. Memorial, the tenth",
+      "start": 2111,
+      "end": 2135
+    },
+    {
+      "value": "数百公顷（several hundred hectares）",
+      "anchor": "several hundred hectares",
+      "start": 30,
+      "end": 54
+    },
+    {
+      "value": "两张照片（two pictures）",
+      "anchor": "two pictures on the wall behind Rajita",
+      "start": 1599,
+      "end": 1637
+    }
+  ]
+}

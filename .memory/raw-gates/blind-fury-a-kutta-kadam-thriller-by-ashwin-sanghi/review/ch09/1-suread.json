@@ -1,0 +1,141 @@
+{
+  "chapter": "ch09",
+  "facts": [
+    {
+      "fact": "卡达姆在破旧公寓里盯着犯罪现场板，脑中萦绕着被剜掉眼睛、眼窝凝血的死者面孔。",
+      "anchor": "The images of the faces with the eyes ripped out and the sockets with the congealed blood haunted Kadam as he stared at the crime board in his rundown flat.",
+      "start": 20,
+      "end": 176
+    },
+    {
+      "fact": "巴夫纳尼的尸体出现已一周；凯图尔把两名受害者的个人信息、住址、遇害日期，以及剜眼、偏僻地点、琥珀胆碱、氯化钾、手机失踪、两处穿刺痕和 Malini Yadav 等共同特征，都列在照片旁并系统记录。",
+      "anchor": "It had been a week since Bhavnani’s body had turned up. As usual, Ketul had done a thorough job of listing the details for both victims next to their photographs—their personal information, residential addresses and the dates on which they were killed. The common features between the cases—eye removal, remote location, succinylcholine, potassium chloride, missing mobile phones, two puncture marks and Malini Yadav—had all been systematically noted down as well.",
+      "start": 1222,
+      "end": 1686
+    },
+    {
+      "fact": "德赛医生为卡达姆量血压、查脉搏、听呼吸，并用手指按压他的胸背做检查。",
+      "anchor": "Desai took out a BP monitor from his bag and took a reading. He checked Kadam’s pulse and listened to his breathing, instructing him to inhale deeply now and then. Finally, he used his fingers to gently prod Kadam’s chest and back.",
+      "start": 3327,
+      "end": 3558
+    },
+    {
+      "fact": "德赛说卡达姆比上次身体好多了，并问他是否按时服药。",
+      "anchor": "‘All good, Prakash. You’re in much better shape than the last time. Are you taking your meds regularly?’",
+      "start": 3799,
+      "end": 3903
+    },
+    {
+      "fact": "卡达姆说自己是弗兰克·马多克斯的老读者，尤其喜欢《玻璃眼》，并引用说眼睛是灵魂之窗，但有人把百叶窗钉死以在黑暗中犯罪。",
+      "anchor": "‘I used to read a lot of Frank Maddox back in the day—loved his book, The Glass Eye. He said that eyes are windows to the soul but some men bolt the shutters to sin in the dark.’",
+      "start": 4300,
+      "end": 4478
+    },
+    {
+      "fact": "卡达姆复述《基普兄弟》说它约在20世纪初出版，讲两名荷兰水手在南太平洋遇难后被双桅船 James Cook 救起，船长被杀，他们被陷害。",
+      "anchor": "‘I haven’t, but I know about it. It was published in the early 1900s, I think. Two Dutch sailors shipwrecked in the South Pacific are rescued by a brig, the James Cook … the captain is murdered and they’re framed.’",
+      "start": 4719,
+      "end": 4933
+    },
+    {
+      "fact": "德赛解释说，书中兄弟俩最终是靠放大受害者照片、从眼睛里看到真凶面孔而洗清嫌疑；按凡尔纳的说法，临终最后所见会留在视网膜上，他问这能否让调查更容易。",
+      "anchor": "But what I found most fascinating about the book was how the brothers were finally cleared in the end. An enlarged photo of the victim reveals the faces of the true murderers in his eyes. According to Verne, the last thing seen at the moment of death remains imprinted on the retina. Wouldn’t that make your investigation easier?’",
+      "start": 5135,
+      "end": 5465
+    },
+    {
+      "fact": "卡达姆猛地抓起手机起身，对凯图尔说他需要她做件事。",
+      "anchor": "Then, in a quick movement, he grabbed his phone and got to his feet. ‘Ketul, I need you to do something …’",
+      "start": 5816,
+      "end": 5922
+    }
+  ],
+  "relationships": [
+    {
+      "description": "德赛医生是卡达姆的邻居。",
+      "anchor": "It was Kadam’s neighbour, Dr Ravikant Desai.",
+      "start": 1967,
+      "end": 2011
+    },
+    {
+      "description": "上一案中，卡达姆认定德赛是凶手，把他逮捕并审问数小时。",
+      "anchor": "In the last case, Kadam had been dead certain the old man was his killer—certain enough to have him arrested and grilled for hours.",
+      "start": 2840,
+      "end": 2971
+    },
+    {
+      "description": "德赛后来原谅了卡达姆，并在卡达姆心脏衰竭时救了他的命。",
+      "anchor": "Then the doctor had forgiven Kadam—and later saved his life when Kadam’s heart gave out.",
+      "start": 3051,
+      "end": 3139
+    },
+    {
+      "description": "凯图尔管着卡达姆，卡达姆说自己怕她。",
+      "anchor": "Ketul keeps me in line. I’m terrified of her",
+      "start": 3933,
+      "end": 3977
+    },
+    {
+      "description": "凯图尔称卡达姆为“行走的维基百科”。",
+      "anchor": "Ketul called him a walking Wikipedia.",
+      "start": 1064,
+      "end": 1101
+    }
+  ],
+  "numbers": [
+    {
+      "value": "第9章（Chapter 9）",
+      "anchor": "Chapter 9",
+      "start": 0,
+      "end": 9
+    },
+    {
+      "value": "数百本（hundreds of them，指书）",
+      "anchor": "hundreds of them",
+      "start": 651,
+      "end": 667
+    },
+    {
+      "value": "一周（a week）",
+      "anchor": "It had been a week since Bhavnani’s body had turned up.",
+      "start": 1222,
+      "end": 1277
+    },
+    {
+      "value": "两处（two puncture marks，穿刺痕）",
+      "anchor": "two puncture marks",
+      "start": 1603,
+      "end": 1621
+    },
+    {
+      "value": "六十多岁（in his sixties）",
+      "anchor": "in his sixties",
+      "start": 2026,
+      "end": 2040
+    },
+    {
+      "value": "七件（seven different blue Nehru jackets）",
+      "anchor": "seven different blue Nehru jackets",
+      "start": 2236,
+      "end": 2270
+    },
+    {
+      "value": "数小时（grilled for hours）",
+      "anchor": "grilled for hours",
+      "start": 2953,
+      "end": 2970
+    },
+    {
+      "value": "20世纪初（early 1900s）",
+      "anchor": "early 1900s",
+      "start": 4776,
+      "end": 4787
+    },
+    {
+      "value": "两名（Two Dutch sailors）",
+      "anchor": "Two Dutch sailors",
+      "start": 4798,
+      "end": 4815
+    }
+  ]
+}

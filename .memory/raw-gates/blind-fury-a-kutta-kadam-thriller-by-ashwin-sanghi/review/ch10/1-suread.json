@@ -1,0 +1,177 @@
+{
+  "chapter": "ch10",
+  "facts": [
+    {
+      "fact": "卡达姆来到精神科医生桑德拉·戈梅斯的诊所，说自己改抽电子烟代替香烟，肺感觉轻松多了。",
+      "anchor": "I’m vaping instead of smoking and my lungs feel lighter",
+      "start": 353,
+      "end": 408
+    },
+    {
+      "fact": "桑德拉提起卡达姆反复做的噩梦：一个浑身是血的年轻人被绑在椅子上尖叫。",
+      "anchor": "A young man, drenched in blood, tied to a chair, screaming.",
+      "start": 1744,
+      "end": 1803
+    },
+    {
+      "fact": "卡达姆说出梦里被绑在椅子上的人：他队里的新人阿扬·坎布尔，并说这个梦是被扭曲的真实记忆。",
+      "anchor": "The man in the chair … Aryan Kamble. Rookie on my team.",
+      "start": 2573,
+      "end": 2628
+    },
+    {
+      "fact": "卡达姆承认自己曾邀请阿扬到家里喝酒，萨拉提前回家，撞见了他们两人。",
+      "anchor": "Sarla came home early. Saw us.",
+      "start": 3481,
+      "end": 3511
+    },
+    {
+      "fact": "萨拉哭着去找同母异父的哥哥帕蒂尔；帕蒂尔的人抓走阿扬，在屠宰场折磨了他数小时。",
+      "anchor": "Patil’s men took Aryan. Tortured him in an abattoir for hours.",
+      "start": 4045,
+      "end": 4107
+    },
+    {
+      "fact": "卡达姆没有立刻送阿扬去医院，而是先去找帕蒂尔的人报复，用砍刀砍掉了德瓦的手。",
+      "anchor": "I took his hand off with a cleaver.",
+      "start": 4463,
+      "end": 4498
+    },
+    {
+      "fact": "德瓦后来在纳西克被谋杀；警方怀疑萨拉，而萨拉已经失踪八个月。",
+      "anchor": "She was the last person seen with him. But she’s been missing for eight months now.",
+      "start": 7532,
+      "end": 7615
+    },
+    {
+      "fact": "卡达姆嘴上说任萨拉来找他，省得自己去追，但话一出口，他胃里却升起一阵寒意。",
+      "anchor": "But as the words left his mouth, a cold knot twisted in his gut.",
+      "start": 8941,
+      "end": 9005
+    }
+  ],
+  "relationships": [
+    {
+      "description": "桑德拉·戈梅斯是卡达姆的精神科医生。",
+      "anchor": "Sandra Gomes, Kadam’s psychiatrist",
+      "start": 68,
+      "end": 102
+    },
+    {
+      "description": "卡达姆多年前精神崩溃后一直找桑德拉做治疗。",
+      "anchor": "his nervous breakdown some years ago",
+      "start": 174,
+      "end": 210
+    },
+    {
+      "description": "萨拉是卡达姆的妻子，两人仍未离婚。",
+      "anchor": "Technically, we’re still married. We didn’t get a divorce.",
+      "start": 7736,
+      "end": 7794
+    },
+    {
+      "description": "帕蒂尔（Bhau Patil）是萨拉同母异父的哥哥。",
+      "anchor": "her half-brother, Bhau Patil",
+      "start": 3812,
+      "end": 3840
+    },
+    {
+      "description": "帕蒂尔是黑帮大佬（don）。",
+      "anchor": "The don?",
+      "start": 3846,
+      "end": 3854
+    },
+    {
+      "description": "德瓦是帕蒂尔的得力助手。",
+      "anchor": "Deva, Patil’s right-hand man",
+      "start": 4381,
+      "end": 4409
+    },
+    {
+      "description": "德瓦被卡达姆砍掉一只手后被称为 Ekahata（独手者）。",
+      "anchor": "From Deva he became Ekahata. The one-handed.",
+      "start": 4499,
+      "end": 4543
+    },
+    {
+      "description": "阿扬·坎布尔是卡达姆队里的新人。",
+      "anchor": "Rookie on my team.",
+      "start": 2610,
+      "end": 2628
+    },
+    {
+      "description": "卡达姆与阿扬有过一夜关系，那是他第一次与男人。",
+      "anchor": "I’d never done it with a man … before that night.",
+      "start": 3312,
+      "end": 3361
+    },
+    {
+      "description": "苏布·皮莱是知名检察官。",
+      "anchor": "Subbu Pillai, that high-profile prosecutor",
+      "start": 7157,
+      "end": 7199
+    },
+    {
+      "description": "帕蒂尔卷入了假圣人莫穆马的事务。",
+      "anchor": "Patil was entangled in the affairs of a fake godman, Momuma.",
+      "start": 7827,
+      "end": 7887
+    },
+    {
+      "description": "萨拉在审判前刺死莫穆马，并随德瓦消失。",
+      "anchor": "She stabbed Momuma to death before a trial and disappeared with Deva.",
+      "start": 8013,
+      "end": 8082
+    },
+    {
+      "description": "乌尔哈斯·萨万特是与阿扬同批的警察。",
+      "anchor": "ACP Ulhas Sawant—a cop from Aryan’s batch",
+      "start": 5999,
+      "end": 6040
+    },
+    {
+      "description": "萨拉六年前离开卡达姆后，帕蒂尔把她送进莫穆马的教团。",
+      "anchor": "When Sarla left me around six years ago, Patil sent her to Momuma’s commune.",
+      "start": 7888,
+      "end": 7964
+    },
+    {
+      "description": "警方怀疑萨拉与德瓦之死有关：她是最后被见到与德瓦在一起的人。",
+      "anchor": "Sarla. They suspect Sarla. She was the last person seen with him.",
+      "start": 7505,
+      "end": 7570
+    }
+  ],
+  "numbers": [
+    {
+      "value": "ten years（十年：让他显得老了十岁）",
+      "anchor": "added ten years to his appearance",
+      "start": 755,
+      "end": 788
+    },
+    {
+      "value": "four（四拍：吸气数四、屏息四、呼气四）",
+      "anchor": "Inhale for a count of four, hold for four, then exhale for four.",
+      "start": 5274,
+      "end": 5338
+    },
+    {
+      "value": "eight months（八个月：萨拉失踪时长）",
+      "anchor": "missing for eight months",
+      "start": 7586,
+      "end": 7610
+    },
+    {
+      "value": "six years ago（约六年前：萨拉离开卡达姆）",
+      "anchor": "around six years ago",
+      "start": 7907,
+      "end": 7927
+    },
+    {
+      "value": "one night（一晚：卡达姆邀请阿扬来家里）",
+      "anchor": "I invited him over one night.",
+      "start": 2779,
+      "end": 2808
+    }
+  ]
+}

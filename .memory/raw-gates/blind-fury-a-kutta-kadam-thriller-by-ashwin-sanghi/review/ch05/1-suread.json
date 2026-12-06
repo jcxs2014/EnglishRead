@@ -1,0 +1,105 @@
+{
+  "chapter": "ch05",
+  "facts": [
+    {
+      "fact": "希罗德卡在停尸房见到卡达姆带着辛德、萨万特、凯图尔进来，粗声骂了卡达姆，又为没看见凯图尔而道歉。",
+      "anchor": "Shirodkar growled in his raspy voice as he saw Kadam walk into the morgue, followed by Shinde, Sawant and Ketul.",
+      "start": 50,
+      "end": 162
+    },
+    {
+      "fact": "希罗德卡指出巴夫纳尼身上的两处穿刺伤很可能是两次注射：一次用于麻痹，一次用于致死。",
+      "anchor": "Probably two injections. One to paralyse him, and another to kill him.",
+      "start": 1945,
+      "end": 2015
+    },
+    {
+      "fact": "希罗德卡说受害者在被挖去眼睛时还活着。",
+      "anchor": "The poor chodu was alive when his eyes were removed.",
+      "start": 2585,
+      "end": 2637
+    },
+    {
+      "fact": "希罗德卡解释琥珀酰胆碱只让受害者无法动弹，不影响意识和痛觉，受害者全程清醒并能感到疼痛。",
+      "anchor": "They would have been utterly incapacitated, unable to move or communicate, but fully conscious and aware. See, succinylcholine does not affect consciousness or the ability to feel pain; it merely prevents the victim from moving independently.",
+      "start": 2752,
+      "end": 2994
+    },
+    {
+      "fact": "卡达姆用放大镜比对针孔，发现大腿上的针孔比手臂上的更粗。",
+      "anchor": "The puncture on the thigh is thicker than the one on the arm.",
+      "start": 4758,
+      "end": 4819
+    },
+    {
+      "fact": "希罗德卡确认凶手用了两根不同的针头和两种不同的药物，清楚自己在做什么。",
+      "anchor": "Two different needles for two different drugs. The killer knew exactly what he was doing.",
+      "start": 4892,
+      "end": 4981
+    },
+    {
+      "fact": "希罗德卡说巴夫纳尼血中检出 MDMA，即街头所说的摇头丸。",
+      "anchor": "MDMA—the street calls it Ecstasy or Molly",
+      "start": 5285,
+      "end": 5326
+    },
+    {
+      "fact": "卡达姆保证会抓住凶手，心里希望赶在凶手再次作案之前。",
+      "anchor": "I just hope it’s before he does this again.",
+      "start": 5848,
+      "end": 5891
+    }
+  ],
+  "relationships": [
+    {
+      "description": "卡达姆与法医希罗德卡是相识多年的老熟人。",
+      "anchor": "The two had known each other for years.",
+      "start": 655,
+      "end": 694
+    },
+    {
+      "description": "辛德曾奉命把一瓶 Vicks VapoRub 递给卡达姆以掩盖停尸房的气味，目的是让他出丑。",
+      "anchor": "Shinde—under orders to discredit him—had handed him a bottle of Vicks VapoRub to mask the morgue stench.",
+      "start": 1047,
+      "end": 1151
+    },
+    {
+      "description": "卡达姆与辛德因此事动过手。",
+      "anchor": "He and Shinde had come to blows over it.",
+      "start": 1380,
+      "end": 1420
+    },
+    {
+      "description": "卡达姆笑着拍了拍老法医希罗德卡的肩膀。",
+      "anchor": "Kadam laughed and patted the crusty old medical examiner on the shoulder.",
+      "start": 581,
+      "end": 654
+    }
+  ],
+  "numbers": [
+    {
+      "value": "第五章（Chapter 5）",
+      "anchor": "Chapter 5",
+      "start": 0,
+      "end": 9
+    },
+    {
+      "value": "两处穿刺伤（two separate puncture wounds）",
+      "anchor": "two separate puncture wounds",
+      "start": 1840,
+      "end": 1868
+    },
+    {
+      "value": "两次注射（Probably two injections）",
+      "anchor": "Probably two injections",
+      "start": 1945,
+      "end": 1968
+    },
+    {
+      "value": "两根不同的针头、两种不同的药物（Two different needles for two different drugs）",
+      "anchor": "Two different needles for two different drugs",
+      "start": 4892,
+      "end": 4937
+    }
+  ]
+}

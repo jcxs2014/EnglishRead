@@ -1,0 +1,123 @@
+{
+  "chapter": "ch11",
+  "facts": [
+    {
+      "fact": "党高层打电话盛赞 Subbu Pillai 是英雄，Pillai 几乎没听进去，注意力在对面等他挂断电话的女人身上。",
+      "anchor": "Subbu Pillai barely heard a word of it. The voice from the party high command crackled on, drunk on his praises, but Pillai’s mind was three feet away—on the woman across the desk, watching him with tired, furious eyes, waiting for him to finish the call.",
+      "start": 233,
+      "end": 488
+    },
+    {
+      "fact": "Pillai 挂断电话，向 Ms Pandit 道歉，把手机扣在桌上，专心听她说话。",
+      "anchor": "‘My apologies, Ms Pandit.’ He set the phone face-down and gave her his full attention.",
+      "start": 1548,
+      "end": 1634
+    },
+    {
+      "fact": "Tejal Pandit 说 Dippy Patel 是骗子、敲诈者，并承认自己是他的“女孩”之一，模特公司和夜店都是他肮脏勾当的幌子。",
+      "anchor": "‘He’s a con artist. A blackmailer. And worse.’ Her voice shook. ‘The agency, the clubs—it’s all a front for his filth. I should know. I’m one of “his girls”",
+      "start": 2168,
+      "end": 2324
+    },
+    {
+      "fact": "Tejal 讲述：十九岁时 Dippy 以拍照为名接近她，约她吃饭并在酒里下药；她醒来时没穿衣服、手机里全是照片；此后 Dippy 用照片把她送到一个又一个男人面前，持续四年。",
+      "anchor": "‘A few sessions in, he asked me to dinner. I thought it was professional. He spiked my drink. I woke up in a room I didn’t know, with no clothes and a phone full of photographs.’ Her voice dropped to almost nothing. ‘After that, he owned me. He used those pictures to put me in front of other men. One after another. For four years.’",
+      "start": 2713,
+      "end": 3046
+    },
+    {
+      "fact": "Pillai 承认刚才称 Dippy 为“成功商人”是试探，用来验证她的说法；他说相信她说的每一个字，要和她一起扳倒 Dippy，但需要她配合。",
+      "anchor": "‘To see if your story matched what I already knew.’ He leaned forward, elbows on the desk. ‘It does. I believe every word. And we are going to take this creep apart—but I can’t do it without you.’",
+      "start": 4022,
+      "end": 4218
+    },
+    {
+      "fact": "Pillai 要求证据：他的技术团队会联系 Tejal，给她装窃听器并教她使用，录下每次会面和每句话。",
+      "anchor": "‘Evidence. The kind he can’t buy his way out of.’ Pillai’s voice dropped, low and certain. ‘Someone from my tech team will reach you. They’ll fit you with a wire and teach you to use it. Every meeting, every word—I want it all on tape.’",
+      "start": 4296,
+      "end": 4532
+    },
+    {
+      "fact": "Tejal 快走到门口时 Pillai 的手机震动，他脸色骤变，叫住她，问她是否确定没人跟踪她到这里。",
+      "anchor": "Tejal was almost at the door when his phone buzzed.\n\n\nPillai glanced down—and felt the blood cool in his veins.\n\n\n‘Ms Pandit.’ His voice stopped her mid-step. ‘Before you go—are you certain no one followed you here?’",
+      "start": 4773,
+      "end": 4989
+    },
+    {
+      "fact": "Pillai 警告 Tejal：Dippy 的人可能已经在监视她，这比她想得更危险，只要走错一步 Dippy 就会知道她来找过他。",
+      "anchor": "‘Dippy’s people. They may already be watching you.’ He held her gaze. ‘This is more dangerous than you know. One wrong move—one—and he’ll find out you came to me.’",
+      "start": 5154,
+      "end": 5317
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Subbu Pillai 是工厂工人的儿子，靠决心一路向上爬。",
+      "anchor": "Pillai, son of a factory worker, had clawed his way up with a determination that unsettled people.",
+      "start": 715,
+      "end": 813
+    },
+    {
+      "description": "Dippy Patel 的模特经纪公司和夜店是其肮脏勾当的幌子；Tejal Pandit 是他的“女孩”之一。",
+      "anchor": "The agency, the clubs—it’s all a front for his filth. I should know. I’m one of “his girls”",
+      "start": 2233,
+      "end": 2324
+    },
+    {
+      "description": "Dippy 用照片控制 Tejal，把她送到其他男人面前。",
+      "anchor": "He used those pictures to put me in front of other men.",
+      "start": 2955,
+      "end": 3010
+    },
+    {
+      "description": "Tejal 和几十个女孩被成组轮流送到 Dippy 的客户那里。",
+      "anchor": "We get passed around his clients in groups, so we talk.",
+      "start": 3228,
+      "end": 3283
+    },
+    {
+      "description": "Tejal 与 Pillai 握手，接受合作。",
+      "anchor": "Pillai stood and offered his hand. She took it, gripping tight.",
+      "start": 4623,
+      "end": 4686
+    },
+    {
+      "description": "Pillai 提醒 Tejal：Dippy 的人可能已在监视她。",
+      "anchor": "Dippy’s people. They may already be watching you.",
+      "start": 5155,
+      "end": 5204
+    }
+  ],
+  "numbers": [
+    {
+      "value": "三英尺（three feet away，Pillai 的思绪离自己三英尺，落在对面的女人身上）",
+      "anchor": "three feet away",
+      "start": 368,
+      "end": 383
+    },
+    {
+      "value": "二十多岁（mid-twenties，Tejal 的年龄）",
+      "anchor": "mid-twenties",
+      "start": 1989,
+      "end": 2001
+    },
+    {
+      "value": "十九岁（I was nineteen，Tejal 被 Dippy 接触时）",
+      "anchor": "I was nineteen.",
+      "start": 2614,
+      "end": 2629
+    },
+    {
+      "value": "四年（For four years，Tejal 被 Dippy 控制的时间）",
+      "anchor": "For four years.",
+      "start": 3030,
+      "end": 3045
+    },
+    {
+      "value": "几十个（dozens of us，受害女孩数量）",
+      "anchor": "There are dozens of us.",
+      "start": 3204,
+      "end": 3227
+    }
+  ]
+}

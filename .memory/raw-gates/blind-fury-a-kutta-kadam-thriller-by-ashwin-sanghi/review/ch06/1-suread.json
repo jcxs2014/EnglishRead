@@ -1,0 +1,165 @@
+{
+  "chapter": "ch06",
+  "facts": [
+    {
+      "fact": "凯图尔惊叹宅子巨大；卡达姆、萨万特和她从与希罗达卡的会面处来到洛坎德瓦拉富人区的巴瓦尼顶层公寓。",
+      "anchor": "Wow! What a massive place,’ said Ketul, looking around appreciatively as Kadam, Sawant and she entered Bhavani’s penthouse in the swish western suburb of Lokhandwala. They had gone there from their meeting with Shirodkar.",
+      "start": 21,
+      "end": 242
+    },
+    {
+      "fact": "卡达姆问有无私人教练，古杜答德文·博伊尔每周来五天。",
+      "anchor": "Koi personal trainer?’ he asked Guddu.\n\n\n‘Haan, saheb. Week mein five days. Deven Bhoir naam hai uska.",
+      "start": 2064,
+      "end": 2166
+    },
+    {
+      "fact": "古杜说每天下午六点后他和希亚姆就离开大宅，去十分钟路程外租住的单间，因为巴瓦尼夜里想独处以会女友。",
+      "anchor": "6 p.m. ke baad, Shyam and I always leave house and go to rented kholi ten minutes away. Bhavnani saheb want to be akela at night for … for lady friends.",
+      "start": 2880,
+      "end": 3032
+    },
+    {
+      "fact": "萨万特说巴瓦尼去年离婚，婚姻持续了十年。",
+      "anchor": "Happened last year. Marriage lasted a decade.",
+      "start": 3595,
+      "end": 3640
+    },
+    {
+      "fact": "凯图尔问前妻是否可能买凶杀他，并说她显然有动机。",
+      "anchor": "Could she have got him killed?’ asked Ketul. ‘It certainly sounds like she had a motive.",
+      "start": 4517,
+      "end": 4605
+    },
+    {
+      "fact": "萨万特说已查过两案之间的关联，尚未发现任何关联。",
+      "anchor": "I checked for any connections between the two cases. Haven’t found any",
+      "start": 4756,
+      "end": 4826
+    },
+    {
+      "fact": "古杜坚称家里没有电脑、只有 iPad，并发誓所言属实。",
+      "anchor": "Saheb, no computer,’ Guddu interrupted.\n\n\n‘Laptop?’ queried Ketul.\n\n\n‘Nahin.’\n\n\nKadam glared at him. ‘Guddu, I’m going to order a search for akkha house. You’ll be in trouble for theft. Think! Are you sure Harry Bhavnani did not use a computer?’\n\n\nGuddu nodded vigorously. ‘Maa kasam, saheb. iPad only. Promise.",
+      "start": 5576,
+      "end": 5887
+    },
+    {
+      "fact": "卡达姆下令把 iPad 收走做取证分析并决定收工；次日前去第一案发现场 Aarey Milk Colony，萨万特质疑时隔多月难有线索，卡达姆回答有时只需一双新的眼睛。",
+      "anchor": "Chalo, at least we have something to work with. Let’s bag the iPad for forensic analysis,’ said Kadam.\n\n\nHe saw Ketul looking around at the house longingly. ‘If you like it so much, I’ll buy the place for you,’ he joked. ‘We’ll get a brilliant discount too.’\n\n\nKetul laughed. ‘It’s nice, but a little impersonal. Besides, I break my back cleaning just our 1BHK. We’re fine as we are.’\n\n\n‘Don’t say later that I didn’t offer,’ said Kadam. He turned to Sawant. ‘Let’s wrap it up for today. Tomorrow, we’ll visit the first crime scene—Aarey Milk Colony.’\n\n\n‘It’s been many months since Jalan was killed, sir,’ said Sawant. ‘We won’t find any clues there after so long. Are you sure?’\n\n\nKadam nodded. ‘Sometimes a fresh pair of eyes is all it takes.",
+      "start": 5892,
+      "end": 6637
+    }
+  ],
+  "relationships": [
+    {
+      "description": "古杜是巴瓦尼的男仆。",
+      "anchor": "stocky, dark man with a pockmarked face who seemed to be in his mid-thirties—Bhavnani’s manservant, Guddu",
+      "start": 1110,
+      "end": 1215
+    },
+    {
+      "description": "希亚姆是宅中助手，和狗詹姆斯一起散步去了。",
+      "anchor": "Assistant hai—Shyam,’ said Guddu. ‘Woh aur James walk pe gaya hai.",
+      "start": 2342,
+      "end": 2408
+    },
+    {
+      "description": "詹姆斯是巴瓦尼养的拉布拉多犬。",
+      "anchor": "photograph of Bhavnani with a beautiful Labrador",
+      "start": 2499,
+      "end": 2547
+    },
+    {
+      "description": "兽医瓦桑特·乌尔塞卡将收养詹姆斯。",
+      "anchor": "Vet hai—Dr Vasant Ursekar. Woh adopt karega James ko.",
+      "start": 2689,
+      "end": 2742
+    },
+    {
+      "description": "德文·博伊尔是巴瓦尼的私人教练，每周来五天。",
+      "anchor": "Week mein five days. Deven Bhoir naam hai uska.",
+      "start": 2119,
+      "end": 2166
+    },
+    {
+      "description": "凯图尔是卡达姆的女儿。",
+      "anchor": "Ketul saw her father’s jaw tighten.",
+      "start": 3900,
+      "end": 3935
+    },
+    {
+      "description": "萨万特是 ACP，已备好关于巴瓦尼的详尽档案。",
+      "anchor": "The ACP had prepared a comprehensive dossier on Bhavnani",
+      "start": 3060,
+      "end": 3116
+    },
+    {
+      "description": "巴瓦尼的前妻在他还未成名时与他相识相恋并结婚。",
+      "anchor": "he met and courted his wife while he was struggling",
+      "start": 3654,
+      "end": 3705
+    }
+  ],
+  "numbers": [
+    {
+      "value": "三十层高楼（thirty-storey）；占据顶层两层（top two floors）",
+      "anchor": "top two floors of a thirty-storey glass-and-concrete tower",
+      "start": 259,
+      "end": 317
+    },
+    {
+      "value": "三十五六岁（mid-thirties）",
+      "anchor": "in his mid-thirties",
+      "start": 1167,
+      "end": 1186
+    },
+    {
+      "value": "四间卧室：楼上两间、楼下两间（four bedroom, two upar, two neeche）",
+      "anchor": "four bedroom—two upar, two neeche",
+      "start": 1276,
+      "end": 1309
+    },
+    {
+      "value": "每周五天（Week mein five days）",
+      "anchor": "Week mein five days",
+      "start": 2119,
+      "end": 2138
+    },
+    {
+      "value": "下午六点（6 p.m.）",
+      "anchor": "6 p.m.",
+      "start": 2880,
+      "end": 2886
+    },
+    {
+      "value": "十分钟路程（ten minutes away）",
+      "anchor": "ten minutes away",
+      "start": 2950,
+      "end": 2966
+    },
+    {
+      "value": "六个月（six months）",
+      "anchor": "wait six months to strike again",
+      "start": 4878,
+      "end": 4909
+    },
+    {
+      "value": "去年（last year）",
+      "anchor": "Happened last year",
+      "start": 3595,
+      "end": 3613
+    },
+    {
+      "value": "十年（a decade）",
+      "anchor": "Marriage lasted a decade",
+      "start": 3615,
+      "end": 3639
+    },
+    {
+      "value": "一室一厅（1BHK）",
+      "anchor": "just our 1BHK",
+      "start": 6239,
+      "end": 6252
+    }
+  ]
+}
