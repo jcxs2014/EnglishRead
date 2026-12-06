@@ -96,7 +96,7 @@ modified: "2026-12-06"
 **中文理解**：它没有停。它退开了。像一扇门在你和一间喧闹的屋子之间关上时，声音退开的那样。还在。还有几百个。但更远、更低，我能听见自己的呼吸盖过它，还有她的。
 **关键词**：drew back、a door swings to、Still there、my own breath
 **为什么这样写**：共感里的噪音没有消失，只是被“门”隔开——这与第七章“墙”的比喻成对：先是渗漏，现在是可控的隔音。作者拒绝把缓解写成治愈，只写成距离的调整；而“听见她的呼吸”说明两人已经同步到同一间房里。
-**读者视角提示**：注意这个“门”的意象反复出现：本章开头她离城，结尾她心里多了一扇能关上的门。
+**读者视角提示**：注意这个“门”的意象：第七章是渗漏的“墙”，这一章在路上多了一扇能关上的门。
 
 > **原句 13:** "It touched my left side, the side I could still feel, and ran along my ribs and up over my shoulder and was gone past me into the grey on the other side of the road."
 

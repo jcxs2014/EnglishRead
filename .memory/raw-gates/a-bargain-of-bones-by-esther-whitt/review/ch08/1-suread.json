@@ -1,0 +1,55 @@
+{
+ "book": "a-bargain-of-bones-by-esther-whitt",
+ "chapter": "ch08",
+ "text": "notes/books/novels/a-bargain-of-bones-by-esther-whitt/text/ch08_8_seraphina.txt",
+ "facts": [
+  {
+   "fact": "开场寒气自远墙沿屋内石板铺开，Marleaux 盯住地面霜痕判断其蔓延速度与来源。",
+   "anchor": "Frost ran out across the flagstones",
+   "start": 33,
+   "end": 68
+  },
+  {
+   "fact": "Marleaux 一把扯落围裙，抓走深色外套、皮包和一根铜头短杖，说北墙旧门旁的接缝总是最先破。",
+   "anchor": "a short rod capped in brass",
+   "start": 1123,
+   "end": 1150
+  },
+  {
+   "fact": "Ossian 自请去守大门，说明 Warden 正在南墙巡视。",
+   "anchor": "The Warden is walking the south wall",
+   "start": 1623,
+   "end": 1659
+  },
+  {
+   "fact": "叙述者路过餐边柜抓走油布包裹的剑，带扣第三下才穿过孔，剑鞘落回他挂了九年的大腿侧。",
+   "anchor": "I jammed it through on the third try",
+   "start": 3203,
+   "end": 3239
+  },
+  {
+   "fact": "叙述者拔剑仅一寸便引发吸噬，Marleaux 从侧面扑来双手拍在剑柄上，把钢压回鞘。",
+   "anchor": "her hands slammed down on the pommel",
+   "start": 10060,
+   "end": 10096
+  },
+  {
+   "fact": "叙述者从井栏铁环拉出六英尺刻符铁链，抛向断墙旁肩高铁钩，使井与墙铁对铁接通。",
+   "anchor": "six feet of it loose and in my fist",
+   "start": 12901,
+   "end": 12936
+  },
+  {
+   "fact": "Marleaux 说一百英里内每个打开的罗盘都转向此院，并为持针者取得一条方位线。",
+   "anchor": "within a hundred miles of this yard",
+   "start": 19426,
+   "end": 19461
+  },
+  {
+   "fact": "Marleaux 说这座宅子已暗了十年，任何能读取圣光的东西都找不到它，而这一寸光结束了这一切。",
+   "anchor": "Ten years this house has been dark",
+   "start": 19736,
+   "end": 19770
+  }
+ ]
+}

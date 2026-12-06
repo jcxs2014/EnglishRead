@@ -1,0 +1,55 @@
+{
+ "book": "a-bargain-of-bones-by-esther-whitt",
+ "chapter": "ch09",
+ "text": "notes/books/novels/a-bargain-of-bones-by-esther-whitt/text/ch09_9_seraphina.txt",
+ "facts": [
+  {
+   "fact": "Seraphina 用仅剩的左手给右臂缠羊毛绷带，缠到第二次才打成路上不会松的结。",
+   "anchor": "Beaten by a strip of wool and one hand",
+   "start": 416,
+   "end": 454
+  },
+  {
+   "fact": "Seraphina 趁 Marleaux 收拾行装时把她的钥匙从外套口袋取出，挂到自己腰带上。",
+   "anchor": "Marleaux’s keys hung at my belt now",
+   "start": 469,
+   "end": 504
+  },
+  {
+   "fact": "Marleaux 选定经 Ashcroft Road 的路线，说这比她原本想走的路多三天。",
+   "anchor": "Three days longer than I wanted",
+   "start": 5236,
+   "end": 5267
+  },
+  {
+   "fact": "Marleaux 在地窖里跪在亡灵前追问它母亲叫它什么，亡灵最终答出名字 Lissette。",
+   "anchor": "What did your mother call you",
+   "start": 12803,
+   "end": 12832
+  },
+  {
+   "fact": "Ossian 备好九天的给养、最多可撑十二天，并叮嘱 Seraphina 先吃左袋里的干鱼。",
+   "anchor": "Provisions for nine days",
+   "start": 16968,
+   "end": 16992
+  },
+  {
+   "fact": "Ossian 把一把小铁钥匙挂上 Seraphina 的腰带，指明路藏点在桦树林后第四个里程碑东侧缺角平石下。",
+   "anchor": "Fourth milestone past the birch stand",
+   "start": 17824,
+   "end": 17861
+  },
+  {
+   "fact": "Marleaux 告诉 Seraphina 守门的巨人 Warden 已在那门道站了十年，并拉他袖子催他走过。",
+   "anchor": "He’s been standing there ten years",
+   "start": 21060,
+   "end": 21094
+  },
+  {
+   "fact": "结尾 Seraphina 在岭顶回望，Veilhome 已沉入地雾，剑留在鞘中，而雾外某处已开始计数。",
+   "anchor": "the counting had already begun",
+   "start": 30206,
+   "end": 30236
+  }
+ ]
+}

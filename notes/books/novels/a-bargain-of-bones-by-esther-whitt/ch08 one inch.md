@@ -40,7 +40,7 @@ modified: "2026-12-06"
 **中文理解**：左肩在前。身体挡在 Necromancer 和那东西之间。离它十英尺，它身上的空气就够到我，我的下一口气干脆没吸进来。
 **关键词**：Left shoulder forward、Body between、next breath simply didn't come
 **为什么这样写**：三个短句构成一个战术姿势，而最后一个短句让这个姿势失效：她的身体站位正确，生理却先垮了。作者用“正确的动作 + 失败的身体”写出她此刻的全部处境——训练还在，载体不行了。
-**读者视角提示**：这是她第一次为 Marleaux 挡在东西前面。两天前她还想用墨水瓶砸她。
+**读者视角提示**：这是她第一次为 Marleaux 挡在东西前面。几天前她还想用墨水瓶砸她。
 
 > **原句 5:** "Some part of me stood very still behind my own eyes and said don’t, and it was the part that had walked away from the Valdenmere road, and it was not the part that owned my hand. My hand belonged to the drills."
 
@@ -109,7 +109,7 @@ modified: "2026-12-06"
 
 **中文理解**：我吸的那口气进去时是疼的。没有人告诉过我，我扛进四十片火场的那道光，一直都是一堆信号火。每拔一次剑，某处就有一根针停下，有一个人抬起头。唯一让它没有直指这面墙的原因，只是我从未拔过。
 **关键词**：signal fire、every time I drew、a needle went still、I had not drawn
-**为什么这样写**：真相被压缩成三个“that”从句，每一条都比上一条更重：光是信号、每次使用都被记录、十年的安全只是因为没有使用。作者不写愤怒，只写“没人告诉过我”，把责任落在制度的沉默上。
+**为什么这样写**：真相被压缩成三个“that”从句，每一条都比上一条更重：光是信号、每次使用都被记录、九年的安全只是因为没有使用。作者不写愤怒，只写“没人告诉过我”，把责任落在制度的沉默上。
 **读者视角提示**：这一句把前七章的所有净化场景重新着色：她以为在救人的每一次，都在给敌人报坐标。
 
 > **原句 15:** "Now somewhere west of the fog a needle had stopped shivering. Not for long. A heartbeat, maybe two, and then the glass would have gone dead again and the bone would have gone back to its trembling. But for that heartbeat it had been still, and pointed, and whoever held it had lifted their head and looked along the line of it."
