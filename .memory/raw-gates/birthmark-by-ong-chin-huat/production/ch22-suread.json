@@ -1,0 +1,61 @@
+{
+ "book": "birthmark-by-ong-chin-huat",
+ "chapter": "ch22",
+ "text": "notes/books/novels/birthmark-by-ong-chin-huat/text/ch22_chapter_22_nicole.txt",
+ "facts": [
+  {
+   "fact": "She first sees only a broad-shouldered, solid, imposing figure in the low light.",
+   "anchor": "For a brief second, she saw only a figure—broad shoulders, a solid build, and imposing height.",
+   "start": 144,
+   "end": 238
+  },
+  {
+   "fact": "He is taller than expected, silver at his temples, with a square jaw and confident smile.",
+   "anchor": "He was taller than she had expected. The lighting caught the silver at his temples and his square jaw.",
+   "start": 291,
+   "end": 393
+  },
+  {
+   "fact": "She stands too fast and his hands engulf hers; he holds the grip a fraction too long.",
+   "anchor": "His hands engulfed hers. His grip was firm. He held it a fraction longer than necessary before releasing it.",
+   "start": 779,
+   "end": 887
+  },
+  {
+   "fact": "She suddenly feels like a child again.",
+   "anchor": "Suddenly, she felt like a child again.",
+   "start": 890,
+   "end": 928
+  },
+  {
+   "fact": "He orders foie gras, lobster, scallops and chilled rosé, and the waiter knows his order.",
+   "anchor": "Foie gras, lobster, scallops, and a bottle of rosé that arrived chilled in a silver bucket.",
+   "start": 1335,
+   "end": 1426
+  },
+  {
+   "fact": "He reveals little, mentioning property, investments and studying abroad, enough to sketch competence.",
+   "anchor": "He told her little about himself, mainly about his property and investments as well as his years studying abroad.",
+   "start": 2004,
+   "end": 2117
+  },
+  {
+   "fact": "The wine relaxes her and she feels buffered and elevated near him.",
+   "anchor": "In his company, she felt buffered, almost elevated—as if simply being near him changed how people looked at her.",
+   "start": 2399,
+   "end": 2511
+  },
+  {
+   "fact": "When she says she should go, he withdraws his hand at once and says of course.",
+   "anchor": "He withdrew his hand at once, as if granting permission. ‘Of course.’",
+   "start": 3037,
+   "end": 3106
+  },
+  {
+   "fact": "After she leaves, he sits at the bar, checks waiting messages, pauses at a name and types.",
+   "anchor": "Inside, he settled at the bar and ordered a cognac. When the glass arrived, he checked his phone. Several messages waited. He scrolled, paused at a name, and began typing.",
+   "start": 3432,
+   "end": 3603
+  }
+ ]
+}
