@@ -1,0 +1,111 @@
+{
+  "chapter": "ch32",
+  "facts": [
+    {
+      "fact": "拉朱尔卡医生在诊室里闭目深呼吸，这是他手术前的惯常准备。",
+      "anchor": "Rajurkar sat in his cabin, eyes shut, breathing deeply. It was his usual pre-surgery routine.",
+      "start": 257,
+      "end": 350
+    },
+    {
+      "fact": "拉朱尔卡熟练地用匙子摘除病人受损的角膜。",
+      "anchor": "With practised ease, Rajurkar scooped out the damaged cornea",
+      "start": 1178,
+      "end": 1238
+    },
+    {
+      "fact": "拉朱尔卡向助手点头示意手术成功，然后离开手术室。",
+      "anchor": "He nodded to his assistant, signifying success, and left the OT.",
+      "start": 2039,
+      "end": 2103
+    },
+    {
+      "fact": "拉朱尔卡坐进后座，吩咐司机苏克拉姆去诊所。",
+      "anchor": "‘Clinic chalo, Sukhram,’ Rajurkar said, sliding into the back seat.",
+      "start": 2713,
+      "end": 2780
+    },
+    {
+      "fact": "南希电话报告：两名警察来找拉朱尔卡谈一个案子，因他在手术而留下号码。",
+      "anchor": "‘Two policemen came by, sir. They said they needed to speak with you about a case. When I told them you were in surgery, they left their number.’",
+      "start": 3032,
+      "end": 3177
+    },
+    {
+      "fact": "南希说警察对清洁女工萨丽卡很感兴趣，其中一人盯着她，还两次核对她的名字。",
+      "anchor": "Nancy hesitated. ‘They seemed very interested in our cleaning lady, Sarika. One of them kept staring at her … He even checked her name with me—twice, in fact.’",
+      "start": 3208,
+      "end": 3367
+    },
+    {
+      "fact": "萨丽卡一离开南希的视线就跑去卫生间，把午饭剧烈呕吐出来。",
+      "anchor": "The second she was out of Nancy’s line of sight, she ran. She made it to the commode just as the contents of her meagre lunch poured out of her in a violent burst.",
+      "start": 3799,
+      "end": 3962
+    },
+    {
+      "fact": "萨丽卡认定是卡达姆把警察引来的，觉得他永远不会放过她。",
+      "anchor": "It’s that bastard, Kadam. He must have set those cops on me. No matter where I go, he’ll find me. He’s the root of all my problems. He’ll never leave me alone.",
+      "start": 4438,
+      "end": 4597
+    }
+  ],
+  "relationships": [
+    {
+      "description": "南希是拉朱尔卡的秘书。",
+      "anchor": "called his secretary. ‘Good morning, Nancy.",
+      "start": 2806,
+      "end": 2849
+    },
+    {
+      "description": "苏克拉姆是拉朱尔卡的司机（文中拉朱尔卡称其 Sukhram）。",
+      "anchor": "Rajurkar’s driver was chatting with the others, sipping tea.",
+      "start": 2571,
+      "end": 2631
+    },
+    {
+      "description": "萨丽卡是诊所的清洁女工。",
+      "anchor": "They seemed very interested in our cleaning lady, Sarika.",
+      "start": 3226,
+      "end": 3283
+    },
+    {
+      "description": "南希认为萨丽卡诚实勤劳，安慰她警察认错人了。",
+      "anchor": "Don’t worry, Sarika. I know you’re honest and hard-working.",
+      "start": 3593,
+      "end": 3652
+    },
+    {
+      "description": "萨丽卡视卡达姆为自己一切问题的根源。",
+      "anchor": "He’s the root of all my problems.",
+      "start": 4536,
+      "end": 4569
+    }
+  ],
+  "numbers": [
+    {
+      "value": "每周三个早晨（去医院）",
+      "anchor": "he was a consultant at Shedung Hospital near Panvel, where he went three mornings a week",
+      "start": 143,
+      "end": 231
+    },
+    {
+      "value": "二十次（深呼吸）",
+      "anchor": "After twenty such breaths, he felt prepared.",
+      "start": 419,
+      "end": 463
+    },
+    {
+      "value": "两名警察",
+      "anchor": "‘Two policemen came by, sir.",
+      "start": 3032,
+      "end": 3060
+    },
+    {
+      "value": "两次（核对名字）",
+      "anchor": "He even checked her name with me—twice, in fact.",
+      "start": 3318,
+      "end": 3366
+    }
+  ]
+}

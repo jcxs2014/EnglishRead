@@ -1,0 +1,111 @@
+{
+  "chapter": "ch61",
+  "facts": [
+    {
+      "fact": "Kadam 一路抱怨着穿过 Karnala 鸟类保护区，走到 Sawant 和 Shinde 等候的案发现场。",
+      "anchor": "trudged through Karnala Bird Sanctuary towards the crime scene where Sawant and Shinde were waiting",
+      "start": 192,
+      "end": 291
+    },
+    {
+      "fact": "Shirodkar 说明作案手法：可能用琥珀胆碱造成肌肉麻痹、摘除眼球、用氯化钾停住心脏；并说死者是 Dippy Patel，名字是从其信用卡查到的。",
+      "anchor": "Probably succinylcholine to cause muscle paralysis. Extraction of eyes. Potassium chloride—yet to confirm—to stop the heart,’ said Shirodkar. ‘In case you want to know the vic’s name, it’s Dippy Patel. Got that from his credit card.",
+      "start": 827,
+      "end": 1059
+    },
+    {
+      "fact": "Shirodkar 判断死亡时间在早上 6 点到 9 点之间。",
+      "anchor": "Between 6 and 9 a.m.",
+      "start": 1235,
+      "end": 1255
+    },
+    {
+      "fact": "Sawant 报告现场脚印太多：尸体附近有五种以上不同脚印，还有村民摩托车留下的车辙，正由鉴证人员拍照。",
+      "anchor": "More than five distinct foot patterns near the body.",
+      "start": 1625,
+      "end": 1677
+    },
+    {
+      "fact": "Kadam 认为可以排除 Tara Mishra 和 Sarla，因为两人都在住院。",
+      "anchor": "We can safely rule out Tara Mishra and Sarla. Both are in hospital.",
+      "start": 1910,
+      "end": 1977
+    },
+    {
+      "fact": "Kadam 掏出手机想打给 Ketul，但没有信号；他走到主路后才接通。",
+      "anchor": "Pulling out his phone, he tried calling Ketul. There was no mobile signal. He grunted in frustration and walked a few metres to his left. He tried again, without success. He walked further, till the main trail. This time, he got through.",
+      "start": 2085,
+      "end": 2322
+    },
+    {
+      "fact": "Kadam 想起在 Page Three 活动照片里见过 Patel 和一名模特在夜店外，便让 Ketul 去找那张照片，并提到 Juhu 的 Constellation 108。",
+      "anchor": "I saw his picture from a Page Three event recently. He was with some hot model outside a nightclub. I asked Ketul to find the picture. Some place called Constellation 108, in Juhu.",
+      "start": 2492,
+      "end": 2672
+    },
+    {
+      "fact": "Kadam 让团队调取该夜店的监控，以查明为什么会有人想杀 Dippy Patel。",
+      "anchor": "tell your team to get CCTV feeds from that place. Let’s see if we can dig up something more—like why someone would want Dippy Patel dead.",
+      "start": 2827,
+      "end": 2964
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Sawant 和 Shinde 在案发现场等候 Kadam。",
+      "anchor": "Sawant and Shinde were waiting",
+      "start": 261,
+      "end": 291
+    },
+    {
+      "description": "Dippy Patel 是本案死者。",
+      "anchor": "the vic’s name, it’s Dippy Patel",
+      "start": 995,
+      "end": 1027
+    },
+    {
+      "description": "Ketul 受 Kadam 指派去找 Patel 的照片。",
+      "anchor": "I asked Ketul to find the picture.",
+      "start": 2592,
+      "end": 2626
+    },
+    {
+      "description": "Tara Mishra 和 Sarla 都在住院，因而被排除作案。",
+      "anchor": "Both are in hospital.",
+      "start": 1956,
+      "end": 1977
+    },
+    {
+      "description": "Dippy Patel 曾被拍到和一名模特在夜店外。",
+      "anchor": "He was with some hot model outside a nightclub.",
+      "start": 2544,
+      "end": 2591
+    },
+    {
+      "description": "Shinde 向 Kadam 介绍 Constellation 108：很高档、仅限会员或受邀进入、传闻是能弄到各种毒品的地方。",
+      "anchor": "Very posh. Entry for members only or by invitation. Rumoured to be a good place to get all kinds of drugs.",
+      "start": 2710,
+      "end": 2816
+    }
+  ],
+  "numbers": [
+    {
+      "value": "死亡时间：上午 6 点到 9 点",
+      "anchor": "Between 6 and 9 a.m.",
+      "start": 1235,
+      "end": 1255
+    },
+    {
+      "value": "尸体附近五种以上不同脚印",
+      "anchor": "More than five distinct foot patterns",
+      "start": 1625,
+      "end": 1662
+    },
+    {
+      "value": "夜店名中的编号：Constellation 108",
+      "anchor": "Constellation 108",
+      "start": 2645,
+      "end": 2662
+    }
+  ]
+}

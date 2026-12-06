@@ -1,0 +1,129 @@
+{
+  "chapter": "ch75",
+  "facts": [
+    {
+      "fact": "Kadam 午睡时被电话吵醒，看清是 Sawant 从 Patna 打来的 WhatsApp 视频通话后，呻吟着坐起来接听",
+      "anchor": "Then he saw it was a WhatsApp video call from Sawant in Patna. He sat up quickly, groaning, and accepted the call.",
+      "start": 234,
+      "end": 348
+    },
+    {
+      "fact": "Sawant 在视频里介绍身旁的老人 Deviprasad Thakur，称他是最早挖出 Bhagalpur 致盲案报道的记者之一，并跟了几十年",
+      "anchor": "‘Sir, I want you to meet Deviprasad Thakur ji. He was one of the first reporters to unearth the Bhagalpur Blindings story. He followed it closely for decades.’",
+      "start": 922,
+      "end": 1081
+    },
+    {
+      "fact": "Thakur 讲述：警方围捕了 33 名受审嫌犯（无一被定罪），把他们逐个拖进审讯室，将酸液直接注入眼睛",
+      "anchor": "‘They rounded up thirty-three undertrials. All of them were suspects—not a single one had been convicted. One by one, they were dragged into interrogation rooms. And then …’ Thakur paused. ‘Acid. Injected directly into their eyes.’",
+      "start": 1484,
+      "end": 1715
+    },
+    {
+      "fact": "Thakur 说 15 人还活着，每月领 750 卢比养老金",
+      "anchor": "‘Fifteen are still alive. They get a pension—seven hundred and fifty rupees a month. That’s the price we’ve placed on their suffering.’",
+      "start": 1880,
+      "end": 2015
+    },
+    {
+      "fact": "Thakur 说 11 名警官被判罪（有人终身监禁、有人刑期较短），但上诉拖了多年，高等法院以程序瑕疵、证据不足、拖延等为由，最终多数定罪被推翻",
+      "anchor": "Eleven officers were convicted—some got life, others got shorter sentences. But appeals dragged on for years. Higher courts cited procedural lapses, lack of evidence, delays … the usual. In the end, most of the convictions were overturned.",
+      "start": 2219,
+      "end": 2458
+    },
+    {
+      "fact": "Kadam 命 Sawant 拿着资料回 Mumbai，让 Crime Branch 核查名单上的名字并交叉比对每一名受害者，哪怕关联再远也要记录",
+      "anchor": "‘Sawant, take the details and get back to Mumbai,’ Kadam said, his voice sharp with renewed energy. ‘Get Crime Branch to run checks on those names. Cross-reference every single victim. Doesn’t matter how remote the link. Even if two of them sniffed the same fart, I want it logged.’",
+      "start": 2729,
+      "end": 3011
+    },
+    {
+      "fact": "Shinde 转告 Kadam：控制室接到 Shedung Hospital 医疗物资失窃的报告，提议两人一起去查，可能牵出 Rajurkar 的线索",
+      "anchor": "‘Control room got a call from Shedung Hospital. Some medical supplies have gone missing. Might be nothing, but I thought we could check it out together. Might open up some leads into Rajurkar.’",
+      "start": 3170,
+      "end": 3363
+    },
+    {
+      "fact": "陌生号码来电，自称 Sujata Gore 的女人承认之前对 Kadam 不完全坦诚，说有件事他应该知道，请求见面（她人在 Mumbai）",
+      "anchor": "‘I … I wasn’t completely honest with you. There’s something I think you should know. Can we meet? I’m in Mumbai …’",
+      "start": 4122,
+      "end": 4236
+    }
+  ],
+  "relationships": [
+    {
+      "fact": "Ketul 与 Kadam 同住，当时外出追查 Sarla 的线索，不找到她不肯休息",
+      "anchor": "The flat was empty—Ketul was out again, chasing another lead on Sarla, refusing to rest until she found her.",
+      "start": 77,
+      "end": 185
+    },
+    {
+      "fact": "Sawant 之外，Shinde 也在 Kadam 的视频通话中，神情异常专注",
+      "anchor": "To his surprise, it wasn’t just Sawant. Shinde was also looped in, looking unusually focused.",
+      "start": 351,
+      "end": 444
+    },
+    {
+      "fact": "Deviprasad Thakur 是最早报道 Bhagalpur 致盲案的记者之一，跟了几十年",
+      "anchor": "He was one of the first reporters to unearth the Bhagalpur Blindings story. He followed it closely for decades.",
+      "start": 969,
+      "end": 1080
+    },
+    {
+      "fact": "Kunwar 是 Bhagalpur 致盲事件的受害者之一",
+      "anchor": "‘Kunwar was one of them,’ Thakur added quietly.",
+      "start": 1746,
+      "end": 1793
+    },
+    {
+      "fact": "Shinde 已两次提议与 Kadam 一起出警，Kadam 猜他想在 Rane 那里挣表现分",
+      "anchor": "Twice now Shinde had suggested they head out to a scene side by side. Kadam wondered idly what the man’s angle was. Brownie points with Rane?",
+      "start": 3428,
+      "end": 3569
+    },
+    {
+      "fact": "Sujata Gore 是 Dr Rajesh Prasad 的秘书，与 Kadam 在 Pune 见过",
+      "anchor": "‘I’m Sujata Gore. Dr Rajesh Prasad’s secretary. We met in Pune.’",
+      "start": 3996,
+      "end": 4060
+    }
+  ],
+  "numbers": [
+    {
+      "fact": "三十三名受审嫌犯（thirty-three undertrials）",
+      "anchor": "thirty-three undertrials",
+      "start": 1501,
+      "end": 1525
+    },
+    {
+      "fact": "十五名幸存者（Fifteen are still alive）",
+      "anchor": "Fifteen are still alive",
+      "start": 1881,
+      "end": 1904
+    },
+    {
+      "fact": "每月七百五十卢比养老金（seven hundred and fifty rupees a month）",
+      "anchor": "seven hundred and fifty rupees a month",
+      "start": 1925,
+      "end": 1963
+    },
+    {
+      "fact": "十一名被定罪的警官（Eleven officers were convicted）",
+      "anchor": "Eleven officers were convicted",
+      "start": 2219,
+      "end": 2249
+    },
+    {
+      "fact": "Shinde 两次提议一起出警（Twice now）",
+      "anchor": "Twice now",
+      "start": 3428,
+      "end": 3437
+    },
+    {
+      "fact": "Thakur 七十多岁（mid-seventies）",
+      "anchor": "mid-seventies",
+      "start": 723,
+      "end": 736
+    }
+  ]
+}

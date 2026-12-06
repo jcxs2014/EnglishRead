@@ -1,0 +1,117 @@
+{
+  "chapter": "ch79",
+  "facts": [
+    {
+      "fact": "卡达姆在前一夜几乎没合眼，萨拉冰冷的遗体影像一直留在他脑中，挥之不去。",
+      "anchor": "Kadam had barely slept the night before.",
+      "start": 146,
+      "end": 186
+    },
+    {
+      "fact": "卡达姆独自坐在椭圆广场，一边等凯图尔，一边让脑子有事可想；凯图尔正在孟买高等法院图书馆调取案卷。",
+      "anchor": "Now he sat alone in the Oval Maidan, trying to keep his mind occupied while he waited for Ketul, who was inside the Bombay High Court library pulling out case files.",
+      "start": 470,
+      "end": 635
+    },
+    {
+      "fact": "看到蒙眼的正义女神像后，他意识到每一名受害者都是被弄瞎的，而不只是被杀。",
+      "anchor": "Every single victim … had been blinded.",
+      "start": 2043,
+      "end": 2082
+    },
+    {
+      "fact": "他据此判断：这些并不是随机凶杀，而是处决，是出于挫败感的“丛林正义”。",
+      "anchor": "These weren’t random killings. They were executions.",
+      "start": 2785,
+      "end": 2837
+    },
+    {
+      "fact": "凯图尔逐条说出受害者的劣迹：哈里·巴夫纳尼家暴妻子，凯拉什·贾兰是恋童癖，拉利特·纳特拉詹替黑社会洗钱，坦莫伊·阿迪卡里向学童卖派对毒品，迪皮·帕特尔敲诈女性从事色情与陪侍，拉杰什·普拉萨德则活体摘取健康器官出售。",
+      "anchor": "It does make sense. Every one of the victims had skeletons in their closet. Harry Bhavnani was a wife-beater. Kailash Jalan was a paedophile. Lalit Natrajan was laundering money for the underworld. Tanmoy Adhikari was selling party drugs to school kids. Dippy Patel was blackmailing women into pornography and escort work. And Rajesh Prasad was cutting open people to harvest healthy organs for sale.",
+      "start": 3396,
+      "end": 3796
+    },
+    {
+      "fact": "凯图尔在案卷登记册上发现，Subbu Pillai 在她之前调阅了同样一批案卷文件。",
+      "anchor": "Subbu Pillai.",
+      "start": 4314,
+      "end": 4327
+    },
+    {
+      "fact": "卡达姆打电话给 Sawant，要求调取每起凶案发生当晚的通话记录和基站位置数据。",
+      "anchor": "I want his CDRs—call records and tower locations—for the nights of each murder.",
+      "start": 4874,
+      "end": 4953
+    },
+    {
+      "fact": "结尾：卡达姆反问，一个宣誓维护法律的公共检察官真可能在法外行正义吗？他们很快就会知道。",
+      "anchor": "A public prosecutor. A man sworn to uphold the law. Could he really be the one delivering justice outside it?\n\n\nThey’d find out soon enough.",
+      "start": 5524,
+      "end": 5664
+    }
+  ],
+  "relationships": [
+    {
+      "description": "萨拉（Sarla）已死，是卡达姆哀悼的人；她的遗体影像一直缠着他。",
+      "anchor": "Sarla’s lifeless body refused to leave his mind.",
+      "start": 200,
+      "end": 248
+    },
+    {
+      "description": "凯图尔（Ketul）是卡达姆等待的人，当时她在孟买高等法院图书馆查案卷。",
+      "anchor": "Ketul, who was inside the Bombay High Court library pulling out case files.",
+      "start": 560,
+      "end": 635
+    },
+    {
+      "description": "Subbu Pillai 是州检察律师（检方律师）；卡达姆听到后震惊地盯着凯图尔。",
+      "anchor": "He stared at her, stunned. ‘The state’s prosecution lawyer?",
+      "start": 4331,
+      "end": 4390
+    },
+    {
+      "description": "Sawant 是卡达姆一方的警官，可依 BNSS 直接要求电信公司提供通话与基站记录。",
+      "anchor": "I can requisition it from the provider under the BNSS.",
+      "start": 5035,
+      "end": 5089
+    },
+    {
+      "description": "Rane 是 Sawant 需要先取得书面同意的人（上级）；Sawant 想先得到 Rane 的点头再查 Pillai。",
+      "anchor": "Rane’s nod first, in writing",
+      "start": 5328,
+      "end": 5356
+    },
+    {
+      "description": "正义（Justice）与慈悲（Mercy）是孟买高等法院正门两侧的两尊雕像。",
+      "anchor": "Two statues flanked the main entrance—Justice and Mercy.",
+      "start": 976,
+      "end": 1032
+    }
+  ],
+  "numbers": [
+    {
+      "value": "79（章号）",
+      "anchor": "Chapter 79",
+      "start": 0,
+      "end": 10
+    },
+    {
+      "value": "Two（两尊雕像）",
+      "anchor": "Two statues",
+      "start": 976,
+      "end": 987
+    },
+    {
+      "value": "one（一只手：正义一手持剑）",
+      "anchor": "one hand",
+      "start": 1711,
+      "end": 1719
+    },
+    {
+      "value": "a few hours（Sawant 说需要几小时）",
+      "anchor": "Give me a few hours",
+      "start": 5428,
+      "end": 5447
+    }
+  ]
+}

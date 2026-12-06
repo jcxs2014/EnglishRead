@@ -1,0 +1,129 @@
+{
+  "chapter": "ch68",
+  "facts": [
+    {
+      "fact": "凌晨2点，卡达姆来过之后，萨拉在昏暗的病房中醒来，神志从恍惚转为清醒，想起与卡达姆搏斗的情景。",
+      "anchor": "At 2 a.m., some time after Kadam had dropped in, Sarla stirred in her dimly lit room.",
+      "start": 22,
+      "end": 107
+    },
+    {
+      "fact": "萨拉看到床边花束中夹着写有 For Aai 的便条，知道凯图尔来过，悲怒交加，想要离开医院。",
+      "anchor": "A note tucked between the petals caught her eye: For Aai.",
+      "start": 638,
+      "end": 695
+    },
+    {
+      "fact": "萨拉想到自己试图杀害普拉卡什，害怕被警察关押，但一阵眩晕让她又倒回床上。",
+      "anchor": "I tried to kill Prakash.",
+      "start": 871,
+      "end": 895
+    },
+    {
+      "fact": "萨拉拔掉手上的输液套管，第一次站起失败���第二次站稳，换上柜子里自己的旧衣服。",
+      "anchor": "The second attempt was steadier.",
+      "start": 1788,
+      "end": 1820
+    },
+    {
+      "fact": "她悄悄经过打盹的警员，从走廊的医疗推车上抓起一把手术刀。",
+      "anchor": "She grabbed a scalpel, its cold weight reassuring in her hand.",
+      "start": 2633,
+      "end": 2695
+    },
+    {
+      "fact": "护士发现并喝止她，萨拉扑上去，用手术刀抵住护士喉咙，威胁她出声就杀了她。",
+      "anchor": "‘Make a sound, and you’re dead,’ she hissed.",
+      "start": 3218,
+      "end": 3262
+    },
+    {
+      "fact": "萨拉押着护士走到消防出口，在一楼把护士推倒，翻出钱包并拿走现金。",
+      "anchor": "Sarla pocketed the money and dropped the rest.",
+      "start": 4108,
+      "end": 4154
+    },
+    {
+      "fact": "护士哀求说家里有小孩，萨拉用床单和毛巾绑住她手腕脚踝并堵住嘴，然后冲向出口。",
+      "anchor": "Sarla tied her wrists and ankles, then gagged her with a towel.",
+      "start": 4823,
+      "end": 4886
+    }
+  ],
+  "relationships": [
+    {
+      "description": "卡达姆把萨拉打晕后，将她送到了医院。",
+      "anchor": "Kadam must have brought me here after knocking me out.",
+      "start": 528,
+      "end": 582
+    },
+    {
+      "description": "凯图尔在花束便条上写给『Aai』，萨拉由此知道他曾来过。",
+      "anchor": "Ketul had been here.",
+      "start": 698,
+      "end": 718
+    },
+    {
+      "description": "护士已经照料萨拉多日，是她的照护者。",
+      "anchor": "I’ve been taking care of you for days",
+      "start": 3418,
+      "end": 3455
+    },
+    {
+      "description": "萨拉把护士当作人质，转到她身后，用力反扭她的手臂。",
+      "anchor": "She moved behind the nurse, twisting her arm sharply behind her back.",
+      "start": 3581,
+      "end": 3650
+    },
+    {
+      "description": "护士有一个小孩，哭着求萨拉放过她。",
+      "anchor": "I have a small child.",
+      "start": 4345,
+      "end": 4366
+    },
+    {
+      "description": "萨拉担心警察会因她试图杀害普拉卡什而把她关起来。",
+      "anchor": "I can’t let the cops lock me up.",
+      "start": 896,
+      "end": 928
+    }
+  ],
+  "numbers": [
+    {
+      "value": "第68章",
+      "anchor": "Chapter 68",
+      "start": 0,
+      "end": 10
+    },
+    {
+      "value": "凌晨2点",
+      "anchor": "At 2 a.m.",
+      "start": 22,
+      "end": 31
+    },
+    {
+      "value": "约两小时后",
+      "anchor": "A couple of hours later",
+      "start": 1042,
+      "end": 1065
+    },
+    {
+      "value": "第二次尝试",
+      "anchor": "The second attempt was steadier.",
+      "start": 1788,
+      "end": 1820
+    },
+    {
+      "value": "多日",
+      "anchor": "I’ve been taking care of you for days",
+      "start": 3418,
+      "end": 3455
+    },
+    {
+      "value": "几秒钟",
+      "anchor": "for a few seconds it burned straight through the weakness",
+      "start": 2996,
+      "end": 3053
+    }
+  ]
+}

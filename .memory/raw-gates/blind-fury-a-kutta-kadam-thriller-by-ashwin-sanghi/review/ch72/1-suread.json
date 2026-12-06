@@ -1,0 +1,99 @@
+{
+  "chapter": "ch72",
+  "facts": [
+    {
+      "fact": "中文：兽医 Vasant Ursekar 被约克夏梗 Muffin 差点咬到，猛地缩手并咒骂。",
+      "anchor": "Dr Vasant Ursekar cursed as he jerked his hand back.",
+      "start": 37,
+      "end": 89
+    },
+    {
+      "fact": "中文：Muffin 在试图冲过一扇正在关闭的门时伤了左爪，伤势疼痛但不危及生命。",
+      "anchor": "Muffin had injured his left paw while trying to dash through a closing door. The injury was painful, but not life-threatening.",
+      "start": 201,
+      "end": 327
+    },
+    {
+      "fact": "中文：女士的紧张不安反而让狗更害怕，Muffin 在检查台上扭动、颤抖、呜咽。",
+      "anchor": "The problem was her edginess. It was making the animal even more fearful.",
+      "start": 801,
+      "end": 874
+    },
+    {
+      "fact": "中文：Ursekar 再次说明发丝状骨折必须把爪子打上石膏，女士点头却满眼焦虑，他再次伸手抓狗爪又被痛得缩手。",
+      "anchor": "The hairline fracture won’t heal unless I put the paw in plaster,’ Ursekar explained yet again. The woman nodded, but her eyes were wide with anxiety. Ursekar reached for the dog’s paw once more. He jerked back, yelping in pain.",
+      "start": 1005,
+      "end": 1233
+    },
+    {
+      "fact": "中文：Ursekar 不再多言，从托盘上拿起注射器（药瓶标着 Succinylcholine）给 Muffin 注射，狗随即瘫软；他随后利落地给腿打夹板、上石膏、检查脉搏。",
+      "anchor": "Without a word, he turned to the tray and drew up a syringe. The clear vial read ‘Succinylcholine’.\n\n\n‘Wait—what is that?’ the woman asked, alarm creeping into her voice.\n\n\nHe didn’t answer. He knelt beside Muffin again. The terrier let out a startled cry the moment the needle pierced his skin, then his body slackened and his muscles went limp as the drug kicked in.\n\n\nThe woman rushed forward. ‘What have you done? Is he okay?’ Her voice cracked with panic.\n\n\nUrsekar looked up. ‘Relax. The effects are temporary. He’ll be fine.’ His tone was clipped, but not unkind.\n\n\nWith the dog finally still and silent, he worked quickly. Methodically. He splinted the leg, wrapped the cast, checked the pulse.",
+      "start": 1504,
+      "end": 2206
+    },
+    {
+      "fact": "中文：几分钟后，女士抱着昏睡的药效未退的狗连声道谢，离开时再次道谢，Ursekar 只是点头。",
+      "anchor": "Minutes later, the woman was offering profuse thanks as she gathered the groggy, sedated dog in her arms. She paused at the door. ‘Thank you, doctor. Really.’\n\n\nUrsekar responded with a nod.",
+      "start": 2223,
+      "end": 2413
+    },
+    {
+      "fact": "中文：当天还没结束，他还得去赛马场照看一匹冠军纯血马；那匹马体格出众却易惊、脾气大、极难对付。",
+      "anchor": "He still had to get out to the racecourse and see to a champion thoroughbred—a magnificent animal, but skittish and temperamental, and by all accounts a real handful.",
+      "start": 2712,
+      "end": 2878
+    },
+    {
+      "fact": "中文：他打开仪器柜取出可伸缩注射杆，折叠后连同新注射器装进工具包、背在肩上出门，准备到马厩按马匹体重装载 Succinylcholine；他信赖的注射杆还会再次派上用场。",
+      "anchor": "He opened the cupboard behind him, where his instruments were neatly racked, and lifted the jab stick—a long telescopic pole with a holder for a syringe at one end, the kind that kept a handler clear of hooves and teeth. Sedating a half-tonne horse that didn’t want to be sedated was no job to do by hand. He’d load the succinylcholine at the stables, dosed to the animal’s weight; a horse that size would need careful handling. He collapsed the pole down to a fraction of its length, packed it into his kit with a fresh syringe, slung the bag over his shoulder and headed for the door.\n\n\nHis trusted jabstick had come in handy many times. It would do so again.",
+      "start": 2937,
+      "end": 3598
+    }
+  ],
+  "relationships": [
+    {
+      "description": "中文：那位三十多岁、衣着低调昂贵的女士是约克夏梗 Muffin 的人类“家长”，即狗主人。",
+      "anchor": "his parent. She was a woman in her thirties, expensively dressed",
+      "start": 480,
+      "end": 544
+    },
+    {
+      "description": "中文：Ursekar 是负责诊治 Muffin 伤爪的兽医。",
+      "anchor": "Ursekar reached for the dog’s paw once more.",
+      "start": 1156,
+      "end": 1200
+    },
+    {
+      "description": "中文：赛马场的冠军纯血马是 Ursekar 接下来要诊治的对象。",
+      "anchor": "get out to the racecourse and see to a champion thoroughbred",
+      "start": 2728,
+      "end": 2788
+    }
+  ],
+  "numbers": [
+    {
+      "value": "中文：第 72 章",
+      "anchor": "Chapter 72",
+      "start": 0,
+      "end": 10
+    },
+    {
+      "value": "中文：三十多岁（女士的年龄）",
+      "anchor": "a woman in her thirties",
+      "start": 500,
+      "end": 523
+    },
+    {
+      "value": "中文：半吨（马的重量级）",
+      "anchor": "a half-tonne horse",
+      "start": 3167,
+      "end": 3185
+    },
+    {
+      "value": "中文：几分钟后",
+      "anchor": "Minutes later",
+      "start": 2223,
+      "end": 2236
+    }
+  ]
+}

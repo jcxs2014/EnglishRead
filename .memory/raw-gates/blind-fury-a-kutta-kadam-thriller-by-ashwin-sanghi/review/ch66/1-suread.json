@@ -1,0 +1,165 @@
+{
+  "chapter": "ch66",
+  "facts": [
+    {
+      "fact": "夜里 11 点，闯入者从阴影中现身冲向大门，用简单工具撬开锁，溜进拉朱尔卡医生的诊所并轻轻关上门。",
+      "anchor": "He looked at his watch—11 p.m. Emerging from the shadows, he sprinted to the building’s entrance. The lock on the main door had a simple mechanism, nothing a little skill couldn’t handle. Within moments, it clicked open and the intruder slipped inside Dr Rajurkar’s clinic, shutting the door softly behind him.",
+      "start": 84,
+      "end": 394
+    },
+    {
+      "fact": "卡达姆（闯入者）想过：一旦申请搜查令，消息就会传到人脉极广的拉朱尔卡耳中，警察到时诊所早已被清理干净，所以必须先潜入找证据。",
+      "anchor": "The moment a warrant was filed, word would reach Rajurkar. A man that well-connected always had someone in the right office. By the time the police arrived, the clinic would be clean.",
+      "start": 819,
+      "end": 1002
+    },
+    {
+      "fact": "他在拉朱尔卡的办公桌抽屉里发现一张名片：兽医 Dr Vasant Ursekar。",
+      "anchor": "One card stood out—Dr Vasant Ursekar, Veterinary Surgeon.",
+      "start": 1847,
+      "end": 1904
+    },
+    {
+      "fact": "他翻到预约日记里对应的谋杀日期，用手机逐页拍照。",
+      "anchor": "He flipped to the dates of the murders, snapping pictures of each page of the diary with his phone.",
+      "start": 3015,
+      "end": 3114
+    },
+    {
+      "fact": "读到拉朱尔卡的信后，卡达姆认为这封信反而洗清了拉朱尔卡在感染角膜交易中的嫌疑，像是医院在把责任推给他。",
+      "anchor": "This letter seemed to clear Rajurkar of involvement in the infected corneas racket.",
+      "start": 3711,
+      "end": 3794
+    },
+    {
+      "fact": "器械柜里的摘眼球器械品牌型号是 Wells G18-346，与凯图尔从拉朱尔卡处拿走、以及在纳特拉詹尸体附近发现的完全相同。",
+      "anchor": "He picked it up, turning it over. The brand and model were familiar—Wells, G18-346. Same as the one Ketul had taken from Rajurkar. Same as the one found near Natrajan’s body.",
+      "start": 4202,
+      "end": 4376
+    },
+    {
+      "fact": "冰箱里发现红盖小瓶的琥珀酰胆碱注射液，标签为 200 mg/10 ml。",
+      "anchor": "Succinylcholine Chloride Injection, 200 mg/10 ml.",
+      "start": 4939,
+      "end": 4988
+    },
+    {
+      "fact": "结尾：卡达姆回拨 Sawant，Sawant 语气沉重地告诉他有人刚在医院试图杀害 Tara Mishra。",
+      "anchor": "Sawant’s voice was grim. ‘Saheb, someone just tried to kill Tara Mishra in the hospital.’",
+      "start": 5366,
+      "end": 5455
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Kadam 的闯入计划只告诉了 Ketul；Ketul 强烈反对，认为太鲁莽。",
+      "anchor": "This break-in had been days in the making, a plan shared only with Ketul, who had been vehemently against it.",
+      "start": 522,
+      "end": 631
+    },
+    {
+      "description": "Rajurkar 与多名受害者以及 Sarla 都有联系。",
+      "anchor": "Rajurkar’s links to several victims as well as Sarla were more than enough.",
+      "start": 702,
+      "end": 777
+    },
+    {
+      "description": "Rajurkar 的病人包括 Harry Bhavnani、Anjali、Rajita Jalan 和 Tanmoy Adhikari。",
+      "anchor": "Rajurkar’s patients included Harry Bhavnani and Anjali as well as Rajita Jalan and Tanmoy Adhikari.",
+      "start": 2313,
+      "end": 2412
+    },
+    {
+      "description": "Ursekar 是 Harry Bhavnani 的拉布拉多的兽医，并在 Bhavnani 死后提出收养它。",
+      "anchor": "Ursekar was the name of the vet who cared for Harry Bhavnani’s Labrador and had offered to adopt it after Bhavnani’s death.",
+      "start": 2164,
+      "end": 2287
+    },
+    {
+      "description": "Rajurkar 和 Bhavnani 的狗由同一位兽医照看。",
+      "anchor": "he and Bhavnani even shared the same vet for their dogs",
+      "start": 2436,
+      "end": 2491
+    },
+    {
+      "description": "拉朱尔卡写信给 Shedung 医院的行政主任。",
+      "anchor": "It was from Rajurkar to the director of administration at Shedung Hospital",
+      "start": 3240,
+      "end": 3314
+    },
+    {
+      "description": "Ketul 曾从 Rajurkar 处拿走同样的摘眼球器械。",
+      "anchor": "Same as the one Ketul had taken from Rajurkar.",
+      "start": 4286,
+      "end": 4332
+    },
+    {
+      "description": "同样的器械在 Natrajan 的尸体附近被发现。",
+      "anchor": "Same as the one found near Natrajan’s body.",
+      "start": 4333,
+      "end": 4376
+    },
+    {
+      "description": "Sawant 称 Kadam 为 Saheb，向他报告 Tara Mishra 在医院遭人企图杀害。",
+      "anchor": "‘Saheb, someone just tried to kill Tara Mishra in the hospital.’",
+      "start": 5391,
+      "end": 5455
+    }
+  ],
+  "numbers": [
+    {
+      "value": "11 p.m.（夜里 11 点）",
+      "anchor": "He looked at his watch—11 p.m.",
+      "start": 84,
+      "end": 114
+    },
+    {
+      "value": "10 October（Rajesh Prasad 的谋杀日期）",
+      "anchor": "Rajesh Prasad—10 October, Sinhagad Fort, Pune",
+      "start": 2735,
+      "end": 2780
+    },
+    {
+      "value": "3 May（Kailash Jalan 的谋杀日期）",
+      "anchor": "Kailash Jalan—3 May, Aarey Milk Colony",
+      "start": 2783,
+      "end": 2821
+    },
+    {
+      "value": "3 November（Harry Bhavnani 的谋杀日期）",
+      "anchor": "Harry Bhavnani—3 November, Sanjay Gandhi National Park",
+      "start": 2824,
+      "end": 2878
+    },
+    {
+      "value": "15 November（Lalit Natrajan 的谋杀日期）",
+      "anchor": "Lalit Natrajan—15 November, Madh Island",
+      "start": 2881,
+      "end": 2920
+    },
+    {
+      "value": "23 November（Tanmoy Adhikari 的谋杀日期）",
+      "anchor": "Tanmoy Adhikari—23 November, Vasai Fort",
+      "start": 2923,
+      "end": 2962
+    },
+    {
+      "value": "30 November（Dippy Patel 的谋杀日期）",
+      "anchor": "Dippy Patel—30 November, Karnala Bird Sanctuary",
+      "start": 2965,
+      "end": 3012
+    },
+    {
+      "value": "G18-346（Wells 品牌器械型号）",
+      "anchor": "Wells, G18-346",
+      "start": 4270,
+      "end": 4284
+    },
+    {
+      "value": "200 mg/10 ml（琥珀酰胆碱注射液规格）",
+      "anchor": "Succinylcholine Chloride Injection, 200 mg/10 ml.",
+      "start": 4939,
+      "end": 4988
+    }
+  ]
+}

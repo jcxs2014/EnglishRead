@@ -1,0 +1,141 @@
+{
+  "chapter": "ch81",
+  "facts": [
+    {
+      "fact": "卡达姆在房间里来回踱步，焦躁得无法交谈。",
+      "anchor": "Kadam paced the room like a caged animal, too wound up for conversation.",
+      "start": 22,
+      "end": 94
+    },
+    {
+      "fact": "凯图尔蜷在沙发上用笔记本电脑，递给萨万特一罐Parle-G饼干；萨万特摇头说要控制体重，凯图尔打趣他身材好不必紧张。",
+      "anchor": "Ketul, curled up on the sofa with her laptop, sighed and turned to Sawant. She offered him a jar of Parle-G biscuits.\n\n\n‘No thanks,’ he said, shaking his head. ‘I’m trying to watch my weight.’\n\n\nKetul raised an eyebrow, amused. ‘Arrey, why would a fit guy like you even worry about that? Tension kashala ghyaycha?",
+      "start": 228,
+      "end": 541
+    },
+    {
+      "fact": "卡达姆停下脚步，怀疑女儿在跟萨万特调情，并认为这是她在慢慢愈合的迹象。",
+      "anchor": "Kadam paused mid-step. Was his daughter flirting with Sawant? If so, that was a good sign. It meant she was healing—even if just a little.",
+      "start": 545,
+      "end": 683
+    },
+    {
+      "fact": "门铃响后，卡达姆冲去签收快递、抓过牛皮纸包裹并道谢关门，说终于到了，要拿皮莱的手机数据与凶案日期比对。",
+      "anchor": "The doorbell rang.\n\n\nKadam shot forward like a bullet. He scrawled his signature on the delivery slip, snatched the brown-paper package from the courier, and muttered a distracted thanks before shutting the door. ‘At last!’ he said. ‘Let’s get down to it. We need to match Pillai’s phone data with the murder dates.",
+      "start": 686,
+      "end": 1001
+    },
+    {
+      "fact": "凯图尔已把需分析的日期、地点和预计死亡时间整理成打印件，一式三份；卡达姆听她称萨万特「Ulhas ji」，感到暖意，觉得她又在接纳别人。",
+      "anchor": "I’ve already compiled the key dates we need to analyse,’ Ketul said, handing him a printout. ‘While you were stomping the dust out of our living room carpet. All the dates, locations, estimated times of death. Three copies—yours, mine and Ulhas ji’s.’\n\n\nUlhas ji. Kadam caught it—the first name, softened with a ‘ji’. Familiar, but respectful. When had that happened? He said nothing, but a small flicker of warmth stirred in his chest. She was letting someone in again. After everything, that was no small thing.",
+      "start": 1006,
+      "end": 1519
+    },
+    {
+      "fact": "凯图尔把U盘插入笔记本准备查记录，萨万特拿着名单坐到她旁边持笔对照，卡达姆开始逐条念出日期。",
+      "anchor": "She slid the drive into her laptop, fingers poised over the keyboard. Sawant moved with his list to sit beside her, pen ready. Kadam began reading out the dates one by one.",
+      "start": 1657,
+      "end": 1829
+    },
+    {
+      "fact": "萨万特报告三处吻合：皮莱的手机在贾兰、纳特拉詹、阿迪卡里遇害时分别出现在附近；普拉萨德、巴夫纳尼、帕特尔三案无踪迹；卡达姆说这是五五开，够怀疑却不够抓人。",
+      "anchor": "Three hits,’ Sawant said, looking at his sheet. ‘Pillai’s phone was near Aarey when Jalan was killed. On Madh Island when Natrajan was murdered. And at Vasai Fort on the night Adhikari died. That last one we already had from CCTV.’\n\n\n‘And the rest?’\n\n\n‘No trace near Prasad, Bhavnani or Patel. Zilch.’\n\n\nKadam let out a long breath. ‘So, fifty-fifty. Naa itka, na titka. Enough to suspect him, not enough to touch him.",
+      "start": 2284,
+      "end": 2702
+    },
+    {
+      "fact": "卡达姆醒悟一人不可能独自完成这一切，必有同伙：可能皮莱策划、别人动手，或反过来；他要找出第二个人，案子重新裂开。",
+      "anchor": "One man couldn’t have done all this alone—the logistics, the timing across the state. He must have had help. An accomplice.’\n\n\nSawant nodded slowly, rotating the brass disc in his hand. ‘Makes sense, sir. Should we make a list of his friends and close associates?’\n\n\n‘Exactly. It could be that he’s doing the planning while someone else is doing the actual killing. Or the other way around.’ Kadam started pacing again, the gears in his mind now spinning at full speed. ‘That explains the patchy location data. He’s present at one murder, absent at another. He doesn’t have to be there every time. If he’s the brain, someone else is the hand.’ He stopped and looked at both of them. ‘We need to find that second person.’\n\n\nFor the first time that evening, the silence in the room wasn’t heavy—it hummed. The case had just cracked open again.",
+      "start": 3401,
+      "end": 4242
+    }
+  ],
+  "relationships": [
+    {
+      "description": "凯图尔是卡达姆的女儿。",
+      "anchor": "Was his daughter flirting with Sawant?",
+      "start": 568,
+      "end": 606
+    },
+    {
+      "description": "萨万特的名字是乌尔哈斯（Ulhas），凯图尔以「Ulhas ji」称呼他；卡达姆察觉这是熟稔又带敬意的叫法。",
+      "anchor": "Ulhas ji. Kadam caught it—the first name, softened with a ‘ji’. Familiar, but respectful.",
+      "start": 1260,
+      "end": 1349
+    },
+    {
+      "description": "苏布·皮莱（Subbu Pillai）是名声显赫、受人尊敬的大人物，也是本案被怀疑的对象。",
+      "anchor": "And this is Subbu Pillai we’re talking about. Big name. Respected.",
+      "start": 2729,
+      "end": 2795
+    },
+    {
+      "description": "萨万特称卡达姆为「sir」，并提议列出皮莱的朋友和密切关系人名单。",
+      "anchor": "Makes sense, sir.",
+      "start": 3588,
+      "end": 3605
+    }
+  ],
+  "numbers": [
+    {
+      "value": "第五次",
+      "anchor": "for the fifth time",
+      "start": 147,
+      "end": 165
+    },
+    {
+      "value": "三份打印件（卡达姆、凯图尔、乌尔哈斯吉各一份）",
+      "anchor": "Three copies",
+      "start": 1216,
+      "end": 1228
+    },
+    {
+      "value": "10月10日：拉杰什·普拉萨德，辛哈加德堡（浦那）",
+      "anchor": "Rajesh Prasad—10 October, Sinhagad Fort, Pune",
+      "start": 1832,
+      "end": 1877
+    },
+    {
+      "value": "5月3日：凯拉什·贾兰，阿雷乳品农场",
+      "anchor": "Kailash Jalan—3 May, Aarey Milk Colony",
+      "start": 1880,
+      "end": 1918
+    },
+    {
+      "value": "11月3日：哈里·巴夫纳尼，桑贾伊·甘地国家公园",
+      "anchor": "Harry Bhavnani—3 November, Sanjay Gandhi National Park",
+      "start": 1921,
+      "end": 1975
+    },
+    {
+      "value": "11月15日：拉利特·纳特拉詹，马德岛",
+      "anchor": "Lalit Natrajan—15 November, Madh Island",
+      "start": 1978,
+      "end": 2017
+    },
+    {
+      "value": "11月23日：坦莫伊·阿迪卡里，瓦赛堡",
+      "anchor": "Tanmoy Adhikari—23 November, Vasai Fort",
+      "start": 2020,
+      "end": 2059
+    },
+    {
+      "value": "11月30日：迪皮·帕特尔，卡纳拉鸟类保护区",
+      "anchor": "Dippy Patel—30 November, Karnala Bird Sanctuary",
+      "start": 2062,
+      "end": 2109
+    },
+    {
+      "value": "三处吻合（Three hits）",
+      "anchor": "Three hits",
+      "start": 2284,
+      "end": 2294
+    },
+    {
+      "value": "五五开（fifty-fifty）",
+      "anchor": "fifty-fifty",
+      "start": 2622,
+      "end": 2633
+    }
+  ]
+}

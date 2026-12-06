@@ -1,0 +1,123 @@
+{
+  "chapter": "ch71",
+  "facts": [
+    {
+      "fact": "开头：警局里的人慌忙整理制服立正，Rane 带着 Shinde 走进警局。",
+      "anchor": "The previously relaxed cops scrambled, hastily buttoning their shirts and snapping to attention as Rane entered with Shinde at his heels.",
+      "start": 139,
+      "end": 276
+    },
+    {
+      "fact": "Kadam 说自己没事、多亏 Sawant；Rane 担心并想给他派安保，Kadam 笑着婉拒，说自己不会那么容易倒下。",
+      "anchor": "I’m fine, thanks to Sawant here. Nothing to worry about,’ Kadam replied.\n\n\n‘Good work, Sawant,’ Rane said, shaking the ACP’s hand. Then he turned back to Kadam. ‘I’m worried about you, Prakash. Two attacks within twenty-four hours—first Tara Mishra, now you—and with Sarla missing …’ Rane trailed off. ‘Where’s Ketul?’\n\n\n‘Initially at the hospital, then HQ,’ Kadam said, his jaw tight. ‘She’s been chasing every lead on Sarla since she vanished. Won’t rest till she finds her.’ The worry in his voice was plain. ‘I couldn’t stop Ketul even if I tried.’\n\n\nRane nodded, unsurprised, then his frown returned. ‘I don’t like any of this, Prakash. I think I should assign a security detail to you.’\n\n\nKadam chuckled. ‘Relax, Sharad. I’m not going down that easily.",
+      "start": 439,
+      "end": 1197
+    },
+    {
+      "fact": "Sawant 汇报：突袭 Kunwar 住处缴获大量毒品，Kunwar 及手下在押；毒品只卖给富人、经 Xavier 等中介分销，一切追溯到 Farooqui，Kunwar 台前指挥、Farooqui 是幕后老板。",
+      "anchor": "We raided Kunwar’s place and picked up a sizeable stash of drugs. Kunwar himself is in custody, along with some of his men. But this isn’t your usual drug dealer. No street corners, no ordinary pushers. Kunwar deals only with the rich—high-quality product, moved discreetly. Through a network of well-heeled intermediaries—trainers, stylists, party planners, concierges, doctors—like Xavier. Exclusive clientele, fat margins, no mess.’ He let that settle. ‘And here’s the part that matters: it all traces back to Farooqui. Kunwar directs the show but Yusuf Farooqui is the producer.",
+      "start": 1467,
+      "end": 2049
+    },
+    {
+      "fact": "Rane 说突袭后一小时内电话不断、连现任法官都来关心，他最终下定决心继续行动：“We do what we need to.”",
+      "anchor": "He let out a long breath. ‘Fuck it!’ he muttered, more to himself than anyone else. Then louder, with resolve: ‘We do what we need to.’",
+      "start": 2748,
+      "end": 2883
+    },
+    {
+      "fact": "Shinde 出示 Hinduja 医院附近监控照片，指认 Suraj Yadav：来自 Kunwar 老家 Begusarai，是 Kunwar 最信任的人之一，袭击后失踪。",
+      "anchor": "Suraj Yadav. He’s from Begusarai, Kunwar’s home district, and one of Kunwar’s most trusted men. He’s been missing since the attack.",
+      "start": 3572,
+      "end": 3703
+    },
+    {
+      "fact": "Kadam 反复审问 Kunwar，Kunwar 始终坐着不动、毫不畏缩。",
+      "anchor": "Kunwar sat stone-still, unresponsive. Kadam tried again and again, alternating his tone between conversational and threatening, but Kunwar didn’t flinch.",
+      "start": 5095,
+      "end": 5248
+    },
+    {
+      "fact": "Kunwar 突然放声大笑，并说自己在二十一岁时被警察弄瞎，已经下过地狱，Kadam 说什么都吓不倒他。",
+      "anchor": "A sound cut him off. Low at first, a dry rasp deep in Kunwar’s chest—then it built, swelling into full-throated laughter that bounced off the bare walls of the interrogation room. His blind eyes stared at nothing, his head tipped back and still he laughed, a horrible, delighted sound, as though they’d told him the funniest joke he’d heard in years.\n\n\nKadam and Sawant exchanged a glance. The laughter went on a beat too long, then stopped dead. After his prolonged silence, it was the last reaction they had expected.\n\n\n‘What’s so funny?’ Kadam asked.\n\n\nKunwar’s gravelly voice carried a chilling edge. ‘I was just twenty-one when policemen like you blinded me. Do your worst, Kadam saheb. I’ve been to hell and back. There’s nothing you can say or do that will scare me.",
+      "start": 5351,
+      "end": 6124
+    },
+    {
+      "fact": "结尾：Kadam 让 Sawant 查每个受害者的家庭背景，寻找 Bhagalpur 警察与受害者之间的任何联系；Sawant 问若没有联系呢，Kadam 答那就意味着更大的东西在作祟、更危险。",
+      "anchor": "Then we’ll find it. Check the family background of every victim. If there’s even the remotest connection between those Bhagalpur cops and the victims, I want to know.’\n\n\nSawant hesitated before speaking. ‘And if there isn’t?’\n\n\n‘Then something bigger is at play. And that’s even more dangerous.",
+      "start": 6358,
+      "end": 6652
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Shinde 跟随 Rane 一起到场。",
+      "anchor": "Rane entered with Shinde at his heels.",
+      "start": 238,
+      "end": 276
+    },
+    {
+      "description": "Ketul 在 Sarla 失踪后一直追查她的下落。",
+      "anchor": "She’s been chasing every lead on Sarla since she vanished.",
+      "start": 826,
+      "end": 884
+    },
+    {
+      "description": "Sawant 是 ACP，全名 Ulhas Sawant。",
+      "anchor": "with me is ACP Ulhas Sawant",
+      "start": 4731,
+      "end": 4758
+    },
+    {
+      "description": "Suraj Yadav 是 Kunwar 同乡（Begusarai）且是 Kunwar 最信任的人之一。",
+      "anchor": "Suraj Yadav. He’s from Begusarai, Kunwar’s home district, and one of Kunwar’s most trusted men.",
+      "start": 3572,
+      "end": 3667
+    },
+    {
+      "description": "Kunwar 是台前指挥，Yusuf Farooqui 是幕后老板。",
+      "anchor": "Kunwar directs the show but Yusuf Farooqui is the producer.",
+      "start": 1990,
+      "end": 2049
+    },
+    {
+      "description": "Xavier 的毒品来自 Kunwar。",
+      "anchor": "drugs that Xavier got from you",
+      "start": 5034,
+      "end": 5064
+    },
+    {
+      "description": "Shinde 推测可能是 Farooqui 或 Haider 下令、Kunwar 派 Suraj 去行动。",
+      "anchor": "Maybe Farooqui or Haider ordered it, with Kunwar deputing Suraj to act.",
+      "start": 3832,
+      "end": 3903
+    },
+    {
+      "description": "Kunwar 二十一岁时被警察弄瞎。",
+      "anchor": "I was just twenty-one when policemen like you blinded me.",
+      "start": 5957,
+      "end": 6014
+    }
+  ],
+  "numbers": [
+    {
+      "value": "二十四小时（两起袭击的间隔）",
+      "anchor": "Two attacks within twenty-four hours",
+      "start": 633,
+      "end": 669
+    },
+    {
+      "value": "一小时（突袭后电话开始响）",
+      "anchor": "Within an hour of the raid",
+      "start": 2115,
+      "end": 2141
+    },
+    {
+      "value": "二十一岁（Kunwar 被警察弄瞎时的年龄）",
+      "anchor": "just twenty-one",
+      "start": 5963,
+      "end": 5978
+    }
+  ]
+}

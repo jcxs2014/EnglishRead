@@ -1,0 +1,117 @@
+{
+  "chapter": "ch38",
+  "facts": [
+    {
+      "fact": "Kadam 和 Ketul 跟着一名年轻官员穿过执法局（Enforcement Directorate）在 Churchgate 的 Janmabhoomi Chambers 走廊。",
+      "anchor": "Kadam and Ketul followed the young officer through the corridors of the Enforcement Directorate in Janmabhoomi Chambers, Churchgate.",
+      "start": 75,
+      "end": 207
+    },
+    {
+      "fact": "Bhargava 先与 Kadam、再与 Ketul 握手，并说他与 Kadam 有共同朋友 Rane 专员，是 Rane 让他来见他们。",
+      "anchor": "You and I have a mutual friend,’ Bhargava said, reaching out to first shake Kadam’s hand then Ketul’s. ‘Commissioner Rane—he asked me to meet you.",
+      "start": 450,
+      "end": 596
+    },
+    {
+      "fact": "Ketul 从包里取出几张纸，摊在 Bhargava 面前。",
+      "anchor": "From her purse, she took out a few sheets of paper and laid them in front of Bhargava.",
+      "start": 678,
+      "end": 764
+    },
+    {
+      "fact": "Kadam 问 Yusuf Farooqui 是否在他们雷达上；Bhargava 说他们有一份关于他的大档案，并怀疑他是从本地延伸到迪拜的网络的中心蜘蛛。",
+      "anchor": "Yusuf Farooqui. Is he on your radar?’ asked Kadam.\n\n\nBhargava leaned back, a grin creeping across his face. ‘Oh, yes. We’ve got a file on him … a big, fat one. We suspect he’s the spider sitting at the centre of a web that stretches from here to Dubai.",
+      "start": 936,
+      "end": 1188
+    },
+    {
+      "fact": "Bhargava 说 Farooqui 利用 Natrajan 洗钱，并通过银行把钱投入一打不同的生意，包括 Jalan 的学校、连锁健身房、Shringar Ratna 珠宝、Limelight Reverb 活动公司和 Coffee Shack 加盟店；他还说 K.J. Schools 的大部分土地是用现金购置的。",
+      "anchor": "Farooqui used Natrajan to launder cash. Through the bank, he pumps money into a dozen different businesses—Jalan’s schools, a chain of gyms, a jewellery business called Shringar Ratna, an event-management outfit called Limelight Reverb and that Coffee Shack franchise. Cash-heavy operations, all of them. Easy to wash dirty money through. By the way, most of the land for K.J. Schools was acquired with cash—a perfect laundromat for Farooqui.",
+      "start": 1446,
+      "end": 1888
+    },
+    {
+      "fact": "Kadam 问 Farooqui 是否可能让人杀了 Natrajan 和 Jalan；Bhargava 说他干得出来，但反问动机，并指出 Natrajan 和 Jalan 都是 Farooqui 的傀儡。",
+      "anchor": "Kadam nodded slowly, puffing a cheek while stroking his scar with his thumb. ‘Could Farooqui have got Natrajan and Jalan killed?’\n\n\n‘He is capable of it, so it’s possible. But I have a counter-question. Why would he want to? Natrajan was his puppet. So was Jalan.",
+      "start": 1892,
+      "end": 2155
+    },
+    {
+      "fact": "Bhargava 断定杀害 Jalan 和 Natrajan 的不是 Yusuf Farooqui；Kadam 和 Ketul 道谢后离开，Kadam 提议去见处理 Bhavnani 离婚案的律师。",
+      "anchor": "Whoever it was that killed Jalan and Natrajan, it wasn’t Yusuf Farooqui.’\n\n\nKadam and Ketul thanked Bhargava and left his office. ‘What now?’ asked Ketul.\n\n\n‘Let’s meet the lawyer who handled Bhavnani’s divorce,’ said Kadam.",
+      "start": 2572,
+      "end": 2796
+    },
+    {
+      "fact": "Ketul 建议由她来说话；Kadam 打趣地捶了她的手臂，两人打车离开；一名身影从柱子后走出，默默看着那对父女，Sarla 眼中带着仇恨、嫉妒和遗憾。",
+      "anchor": "Maybe you should let me do the talking,’ said Ketul. ‘Since you have such superb diplomatic skills.’\n\n\nKadam punched her playfully on the arm. They hailed a taxi and got in, laughing.\n\n\nA figure, watching father and daughter silently from behind a pillar, stepped out as the cab pulled away. Sarla’s eyes were burning—with hatred and with envy. But there was regret too. For what might have been.",
+      "start": 3064,
+      "end": 3460
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Madhav Bhargava 是特别主管（情报）。",
+      "anchor": "Special Director (Intelligence) Madhav Bhargava",
+      "start": 208,
+      "end": 255
+    },
+    {
+      "description": "Bhargava 与 Kadam 有共同朋友 Rane 专员。",
+      "anchor": "You and I have a mutual friend,’ Bhargava said, reaching out to first shake Kadam’s hand then Ketul’s. ‘Commissioner Rane",
+      "start": 450,
+      "end": 571
+    },
+    {
+      "description": "Lalit Natrajan 的 Insight Bank 是 K.J. Schools 的投资方。",
+      "anchor": "Lalit Natrajan’s Insight Bank as an investor",
+      "start": 820,
+      "end": 864
+    },
+    {
+      "description": "Yusuf Farooqui 的实体投资同一家银行。",
+      "anchor": "Yusuf Farooqui’s entities investing in the same bank.",
+      "start": 879,
+      "end": 932
+    },
+    {
+      "description": "Farooqui 利用 Natrajan 洗钱。",
+      "anchor": "Farooqui used Natrajan to launder cash.",
+      "start": 1446,
+      "end": 1485
+    },
+    {
+      "description": "Natrajan 是 Farooqui 的傀儡。",
+      "anchor": "Natrajan was his puppet.",
+      "start": 2117,
+      "end": 2141
+    },
+    {
+      "description": "Jalan 同样是 Farooqui 的傀儡。",
+      "anchor": "So was Jalan.",
+      "start": 2142,
+      "end": 2155
+    }
+  ],
+  "numbers": [
+    {
+      "value": "38（章号标题）",
+      "anchor": "Chapter 38",
+      "start": 0,
+      "end": 10
+    },
+    {
+      "value": "38（正文中重复的章号）",
+      "anchor": "38\n\n\n‘Bhargava",
+      "start": 17,
+      "end": 31
+    },
+    {
+      "value": "a dozen（一打，即十二）",
+      "anchor": "a dozen different businesses",
+      "start": 1524,
+      "end": 1552
+    }
+  ]
+}

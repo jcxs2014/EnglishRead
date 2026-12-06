@@ -1,0 +1,129 @@
+{
+  "chapter": "ch45",
+  "facts": [
+    {
+      "fact": "Crime Branch 督察 Usgaonkar 见到 Kadam，寒暄后问他要 chai 还是 coffee。",
+      "anchor": "Good to see you again, Kadam sir. Chai ya coffee?",
+      "start": 23,
+      "end": 72
+    },
+    {
+      "fact": "Usgaonkar 指着城区及周边的大地图，报告四名死者的遇害地点：Kailash Jalan 在 Aarey Milk Colony，Harry Bhavnani 在 Sanjay Gandhi National Park，Lalit Natrajan 在 Madh Island，Tanmoy Adhikari 在 Vasai Fort。",
+      "anchor": "Kailash Jalan was killed at Aarey Milk Colony. Harry Bhavnani at Sanjay Gandhi National Park. Lalit Natrajan at Madh Island. And Tanmoy Adhikari at Vasai Fort",
+      "start": 223,
+      "end": 381
+    },
+    {
+      "fact": "警方把搜索范围定在案发地一公里半径内，只找到两台摄像头，分别位于 Aarey Milk Colony 和 Vasai Fort。",
+      "anchor": "So we tried looking for cameras within a radius of one kilometre. We found only two—at Aarey Milk Colony and Vasai Fort.",
+      "start": 588,
+      "end": 708
+    },
+    {
+      "fact": "Aarey 凶案的监控录像已被覆盖，但 Vasai 的录像还在；警方从死亡预估时间前三小时扫到后三小时，画面里多是散步者，没有受害者。",
+      "anchor": "Unfortunately, the CCTV recording has been overwritten. But footage from Vasai is available. We scanned from three hours before estimated window of death to three hours after. Several individuals—mostly walkers—show up, but not the victim.",
+      "start": 941,
+      "end": 1180
+    },
+    {
+      "fact": "Kadam 指出去 Vasai Fort 不只庙前那条路，还可以走 Qila Road，受害者或凶手可能走了那边。",
+      "anchor": "The temple road is not the only way to reach Vasai Fort. You can also take Qila Road.",
+      "start": 1245,
+      "end": 1330
+    },
+    {
+      "fact": "那段时间摄像头拍到五个人。",
+      "anchor": "Five people were seen on camera during that time.",
+      "start": 1507,
+      "end": 1556
+    },
+    {
+      "fact": "Kadam 认不出前四张脸，命人查明这些人的身份，并核对其余凶案发生当天的行踪。",
+      "anchor": "ID them. Check their whereabouts on the days of the other murders",
+      "start": 1742,
+      "end": 1807
+    },
+    {
+      "fact": "看到最后一张照片时 Kadam 僵住：照片上的男人干净无须、卷发、面容稚气，正是他几天前刚见过、名声赫赫的高调检察官 Subbu Pillai。",
+      "anchor": "When he came to the last one, he froze. It was the photograph of a clean-shaven man with curly hair and a cherubic face. Kadam had seen him just a few days ago: the high-profile prosecutor with a formidable reputation.\n\n\nSubbu Pillai.",
+      "start": 1819,
+      "end": 2053
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Usgaonkar 是 Crime Branch 的督察（Inspector），负责向 Kadam 汇报案情。",
+      "anchor": "Crime Branch Inspector Usgaonkar",
+      "start": 80,
+      "end": 112
+    },
+    {
+      "description": "Usgaonkar 把照片摆在 Kadam 与 Shinde 面前，供两人查看。",
+      "anchor": "Usgaonkar placed glossies in front of Kadam and Shinde.",
+      "start": 1611,
+      "end": 1666
+    },
+    {
+      "description": "Subbu Pillai 是高调检察官，名声令人生畏。",
+      "anchor": "the high-profile prosecutor with a formidable reputation",
+      "start": 1980,
+      "end": 2036
+    },
+    {
+      "description": "Kadam 几天前刚见过 Subbu Pillai。",
+      "anchor": "Kadam had seen him just a few days ago",
+      "start": 1940,
+      "end": 1978
+    }
+  ],
+  "numbers": [
+    {
+      "value": "第 45 章（Chapter 45）",
+      "anchor": "Chapter 45",
+      "start": 0,
+      "end": 10
+    },
+    {
+      "value": "一公里（one kilometre）搜索半径",
+      "anchor": "one kilometre",
+      "start": 639,
+      "end": 652
+    },
+    {
+      "value": "两台摄像头（two）",
+      "anchor": "We found only two",
+      "start": 654,
+      "end": 671
+    },
+    {
+      "value": "六个月前（six months ago），指 Aarey 凶案",
+      "anchor": "six months ago",
+      "start": 925,
+      "end": 939
+    },
+    {
+      "value": "死亡预估窗口前三小时到后三小时（three hours before ... three hours after）",
+      "anchor": "three hours before estimated window of death to three hours after",
+      "start": 1050,
+      "end": 1115
+    },
+    {
+      "value": "五个人（Five people）",
+      "anchor": "Five people",
+      "start": 1507,
+      "end": 1518
+    },
+    {
+      "value": "前四张脸（first four faces）",
+      "anchor": "first four faces",
+      "start": 1723,
+      "end": 1739
+    },
+    {
+      "value": "几天前（a few days ago）",
+      "anchor": "a few days ago",
+      "start": 1964,
+      "end": 1978
+    }
+  ]
+}

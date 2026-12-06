@@ -1,0 +1,141 @@
+{
+  "chapter": "ch84",
+  "facts": [
+    {
+      "fact": "Shinde 问在机场部门任职的 Gill 是否能访问 DigiYatra 数据库。",
+      "anchor": "‘You’re in the Airport Sector, right? That means you have access to the DigiYatra database?’ Shinde asked",
+      "start": 492,
+      "end": 597
+    },
+    {
+      "fact": "Shinde 说明 Malini 是 Kailash Jalan 案的相关人物：她出示登机牌，称周一飞德里、周日回孟买，而 Jalan 周四被杀。",
+      "anchor": "She showed us boarding passes—she flew to Delhi on Monday and returned to Mumbai on Sunday. Jalan was murdered on Thursday.",
+      "start": 1155,
+      "end": 1278
+    },
+    {
+      "fact": "Gill 查询后告诉 Shinde：她确实登上了那些航班。",
+      "anchor": "‘Well, she boarded the flights, all right.’",
+      "start": 1898,
+      "end": 1941
+    },
+    {
+      "fact": "Gill 补充：她不是做了一次往返，而是两次。",
+      "anchor": "‘Wait,’ said Gill, holding up a finger. ‘There’s more. She didn’t make one round trip—she made two.’",
+      "start": 2000,
+      "end": 2100
+    },
+    {
+      "fact": "Gill 念出完整行程：她周一飞德里，周三回孟买，周五再飞德里，周日返回。",
+      "anchor": "‘She flew to Delhi on Monday, like she said … but she returned to Mumbai on Wednesday. Then she flew back to Delhi on Friday and returned on Sunday.’",
+      "start": 2206,
+      "end": 2355
+    },
+    {
+      "fact": "Shinde 意识到她周四（Jalan 被杀当天）人在孟买，骂她耍了他们。",
+      "anchor": "That means she was in Mumbai on Thursday—the day Jalan was killed. Madarchod! She played us.",
+      "start": 2497,
+      "end": 2589
+    },
+    {
+      "fact": "Gill 查到 Salman Haider 在 Patel 被杀前一天离开印度，飞往迪拜。",
+      "anchor": "‘Haider left the country the day before Patel was killed. Flew to Dubai.’",
+      "start": 2977,
+      "end": 3050
+    },
+    {
+      "fact": "结尾 Shinde 说“尽管放心”，一边往外走一边伸手去拿手机。",
+      "anchor": "‘Count on it,’ said Shinde, already reaching for his phone on his way out.",
+      "start": 3436,
+      "end": 3510
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Gill 是中央工业安全部队（CISF）的指挥官（commandant），也是 Shinde 的老朋友。",
+      "anchor": "Gill was a commandant in the Central Industrial Security Force—and an old friend of Shinde’s.",
+      "start": 166,
+      "end": 259
+    },
+    {
+      "description": "Malini Yadav 是 Kailash Jalan 案的相关人物（person of interest）。",
+      "anchor": "Malini Yadav is a person of interest in the Kailash Jalan case.",
+      "start": 746,
+      "end": 809
+    },
+    {
+      "description": "Gill 问 Haider 是否是另一名谋杀嫌疑人。",
+      "anchor": "‘Another murder suspect?’",
+      "start": 2740,
+      "end": 2765
+    },
+    {
+      "description": "Shinde 回答 Gill：这是另一个案子，Dippy Patel 的谋杀案。",
+      "anchor": "‘Different case. Dippy Patel’s murder,’ Shinde replied.",
+      "start": 2768,
+      "end": 2823
+    }
+  ],
+  "numbers": [
+    {
+      "value": "第 84 章（章节号）",
+      "anchor": "Chapter 84",
+      "start": 0,
+      "end": 10
+    },
+    {
+      "value": "CISF 成立于 1969 年",
+      "anchor": "established in 1969",
+      "start": 270,
+      "end": 289
+    },
+    {
+      "value": "连续错过两次航班",
+      "anchor": "missing two flights in a row",
+      "start": 1585,
+      "end": 1613
+    },
+    {
+      "value": "她出示的登机牌：周一飞德里、周日回孟买",
+      "anchor": "she flew to Delhi on Monday and returned to Mumbai on Sunday",
+      "start": 1185,
+      "end": 1245
+    },
+    {
+      "value": "两次往返（不是一次）",
+      "anchor": "She didn’t make one round trip—she made two",
+      "start": 2055,
+      "end": 2098
+    },
+    {
+      "value": "周一飞德里",
+      "anchor": "She flew to Delhi on Monday",
+      "start": 2207,
+      "end": 2234
+    },
+    {
+      "value": "周三回孟买",
+      "anchor": "returned to Mumbai on Wednesday",
+      "start": 2260,
+      "end": 2291
+    },
+    {
+      "value": "周五再飞德里",
+      "anchor": "flew back to Delhi on Friday",
+      "start": 2302,
+      "end": 2330
+    },
+    {
+      "value": "周日返回",
+      "anchor": "returned on Sunday",
+      "start": 2335,
+      "end": 2353
+    },
+    {
+      "value": "Patel 被杀前一天",
+      "anchor": "the day before Patel was killed",
+      "start": 3002,
+      "end": 3033
+    }
+  ]
+}

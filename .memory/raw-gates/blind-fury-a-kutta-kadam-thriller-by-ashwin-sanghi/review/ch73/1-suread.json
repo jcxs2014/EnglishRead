@@ -1,0 +1,93 @@
+{
+  "chapter": "ch73",
+  "facts": [
+    {
+      "fact": "Sawant 举起一张在搜查 Adhikari 公寓时从其 Rolodex 里找到的卡片，说 Kadam 可能觉得有意思。",
+      "anchor": "We found this in Adhikari’s Rolodex while searching his flat",
+      "start": 23,
+      "end": 83
+    },
+    {
+      "fact": "那张名片是 Dippy 的：米色厚卡纸，Garamond 字体印着 ‘Dippy’ 和一个电话号码。",
+      "anchor": "The cream-coloured paper was thick, expensive, with a single name printed in Garamond font: ‘Dippy’, followed by a phone number.",
+      "start": 672,
+      "end": 800
+    },
+    {
+      "fact": "Sawant 打过名片上的号码；接电话的女士腔调讲究，冷落了他，拒绝说印地语或马拉地语。",
+      "anchor": "A posh-sounding lady answered. I tried asking about their company, but she snubbed me. Refused to use Hindi or Marathi.",
+      "start": 924,
+      "end": 1043
+    },
+    {
+      "fact": "Kadam 打电话给 Jimmy，寒暄后请他帮忙查一个号码背后的 “Very hi-fi people”。",
+      "anchor": "I need a favour. Sending you a number. Very hi-fi people.",
+      "start": 1427,
+      "end": 1484
+    },
+    {
+      "fact": "Sawant 端茶回来时 Kadam 手机响了，Jimmy 回电；挂断后他发来链接和密码，Kadam 问能否转发到 Sawant 的笔记本。两人打开只有 ‘Clients Only’ 和密码框的黑色网站，输入密码后出现 Models、Air Hostesses、Actresses 分类，点开 Models 是照片、简介和价目。",
+      "anchor": "Sawant returned with the tea just as Kadam’s phone buzzed. Jimmy’s name flashed on the screen. Kadam listened, then hung up. Seconds later, he got a link and a password on his phone. ‘Can I forward this to your laptop?’ he asked. ‘Jimmy said it’s better on a big screen.’\n\n\nMoments later, they found themselves looking at a sleek, black website with silver text on a matte background and a single bold line: ‘Clients Only’. Below it, nothing but a password field. Kadam typed in the string Jimmy had sent. For a moment the screen sat blank. Then it dissolved, and a menu of categories bloomed in its place: Models. Air Hostesses. Actresses. Kadam clicked on Models. A list emerged—photos, descriptions and rates. Many faces were familiar, pulled straight from glossy magazines and billboards.",
+      "start": 2970,
+      "end": 3762
+    },
+    {
+      "fact": "Sawant 扫过名单，指着 Malini Yadav 说按费率看她很抢手。",
+      "anchor": "Sawant scanned the names and pointed to one. ‘Malini Yadav. She’s in high demand, judging by the rate.",
+      "start": 3765,
+      "end": 3867
+    },
+    {
+      "fact": "Sawant 判断这不是模特公司，而是 Dippy 经营的高端陪侍网络。",
+      "anchor": "Sawant nodded grimly. ‘One thing’s clear: this is no modelling agency. Dippy was running a high-end escort ring.",
+      "start": 4414,
+      "end": 4526
+    },
+    {
+      "fact": "Kadam 盯着屏幕说这些女人都有动机，问题是誰最想让他死。",
+      "anchor": "All these women had motive.’ Kadam stared at the screen, the cold light reflecting in his eyes. ‘The question is: Who wanted him dead the most?",
+      "start": 4531,
+      "end": 4674
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Sawant 是警察，他的警察宿舍公寓在 Worli。",
+      "anchor": "police quarters flat in Worli",
+      "start": 278,
+      "end": 307
+    },
+    {
+      "description": "Kadam 称 Dippy Patel 为老熟人。",
+      "anchor": "Our old friend Dippy Patel?",
+      "start": 804,
+      "end": 831
+    },
+    {
+      "description": "Jimmy 是 Kadam 的朋友，老钱出身，交游上流社会，做艺术、珠宝、婚介生意。",
+      "anchor": "Old money. Rubs shoulders with high society. Deals in art, jewellery, matrimonial alliances",
+      "start": 1621,
+      "end": 1712
+    },
+    {
+      "description": "Jimmy 欠 Kadam 人情：Kadam 曾帮他破过一桩艺术诈骗案。",
+      "anchor": "Helped him crack an art fraud case once. He owes me.",
+      "start": 1743,
+      "end": 1795
+    }
+  ],
+  "numbers": [
+    {
+      "value": "三十六小时（Kunwar 与 Xavier 审讯之后）",
+      "anchor": "thirty-six hours",
+      "start": 387,
+      "end": 403
+    },
+    {
+      "value": "章号 73",
+      "anchor": "Chapter 73",
+      "start": 0,
+      "end": 10
+    }
+  ]
+}

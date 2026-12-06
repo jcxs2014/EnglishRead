@@ -1,0 +1,105 @@
+{
+  "chapter": "ch83",
+  "facts": [
+    {
+      "fact": "凯图尔的 AI 是混合体：多个 AI 引擎被整合在一起、互相补盲，并由她自己写的抓取层驱动。",
+      "anchor": "Ketul’s creation was a hybrid: several AI engines harnessed together",
+      "start": 22,
+      "end": 90
+    },
+    {
+      "fact": "这个 AI 像数字猎犬一样闯入互联网，搜寻 Facebook、Instagram、Twitter、LinkedIn 上的每一条线索。",
+      "anchor": "Like a digital bloodhound, it dove into the vast wilderness of the internet, sniffing out every possible clue",
+      "start": 255,
+      "end": 364
+    },
+    {
+      "fact": "名单上的每个人都被逐一剖析，数字生活被分类归档成带标签的文件夹。",
+      "anchor": "One by one, their digital lives were dissected, categorized, archived.",
+      "start": 770,
+      "end": 840
+    },
+    {
+      "fact": "凯图尔想起尼马尔：他用耐心、固执和善意教她编程、组织数据，以及像机器和人一样思考。",
+      "anchor": "With an unexpected mix of patience, stubbornness and kindness, he’d taught her how to code",
+      "start": 1199,
+      "end": 1289
+    },
+    {
+      "fact": "她打开 Deven Bhoir 的文件夹，一张 Instagram 照片显示德文紧搂一名女子，两人脸贴脸、几乎接吻。",
+      "anchor": "She clicked on the next folder: Deven Bhoir.\n\n\nRows of thumbnails filled the screen. One image caught her eye—a candid Instagram photo. Deven stood close to a woman, their faces inches apart, lips puckered in a playful near-kiss.",
+      "start": 2171,
+      "end": 2400
+    },
+    {
+      "fact": "她放大照片后确认，那名女子就是 Malini Yadav。",
+      "anchor": "There was no doubt. It was Malini Yadav.",
+      "start": 2668,
+      "end": 2708
+    },
+    {
+      "fact": "那张照片是不到三周前的帖子，并非旧事。",
+      "anchor": "The photo was from a post that was barely three weeks old.",
+      "start": 2711,
+      "end": 2769
+    },
+    {
+      "fact": "卡达姆分析：马利尼曾与哈里·巴夫纳尼有牵连，博伊尔曾是巴夫纳尼的私人教练，如今她又和博伊尔在一起，因此必须深入调查马利尼。",
+      "anchor": "Malini was involved with Harry Bhavnani. Bhoir was Bhavnani’s personal trainer. And now she’s with Bhoir. Very interesting.",
+      "start": 3330,
+      "end": 3453
+    }
+  ],
+  "relationships": [
+    {
+      "description": "尼马尔（Nirmal）是教会凯图尔（Ketul）编程的人，改变了她的能力。",
+      "anchor": "But Nirmal had changed that. With an unexpected mix of patience, stubbornness and kindness, he’d taught her how to code",
+      "start": 1170,
+      "end": 1289
+    },
+    {
+      "description": "德文·博伊尔（Deven Bhoir）与马利尼·亚达夫（Malini Yadav）有私情。",
+      "anchor": "Deven Bhoir and Malini Yadav—they’re involved.",
+      "start": 3113,
+      "end": 3159
+    },
+    {
+      "description": "马利尼·亚达夫曾与哈里·巴夫纳尼（Harry Bhavnani）有牵连。",
+      "anchor": "Malini was involved with Harry Bhavnani.",
+      "start": 3330,
+      "end": 3370
+    },
+    {
+      "description": "德文·博伊尔曾是哈里·巴夫纳尼的私人教练。",
+      "anchor": "Bhoir was Bhavnani’s personal trainer.",
+      "start": 3371,
+      "end": 3409
+    },
+    {
+      "description": "马利尼现在又与德文·博伊尔在一起。",
+      "anchor": "And now she’s with Bhoir.",
+      "start": 3410,
+      "end": 3435
+    },
+    {
+      "description": "凯图尔发现照片后打电话给卡达姆（Kadam）报告。",
+      "anchor": "She picked up her phone and called Kadam.",
+      "start": 2931,
+      "end": 2972
+    }
+  ],
+  "numbers": [
+    {
+      "value": "章节编号：Chapter 83（第 83 章）",
+      "anchor": "Chapter 83",
+      "start": 0,
+      "end": 10
+    },
+    {
+      "value": "时间：barely three weeks old（不到三周前）",
+      "anchor": "barely three weeks old",
+      "start": 2746,
+      "end": 2768
+    }
+  ]
+}

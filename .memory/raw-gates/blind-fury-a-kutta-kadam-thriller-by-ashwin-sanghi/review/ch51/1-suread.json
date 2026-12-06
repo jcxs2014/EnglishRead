@@ -1,0 +1,135 @@
+{
+  "chapter": "ch51",
+  "facts": [
+    {
+      "fact": "清晨门铃大作，Kadam 猛然惊醒；他戴上眼镜看表，时间是 6 点。",
+      "anchor": "The shrill sound of the doorbell cut through the stillness like a knife. Kadam jerked awake. Pulling on his spectacles, he peered at his watch: 6 a.m.",
+      "start": 22,
+      "end": 172
+    },
+    {
+      "fact": "Sawant 把一份档案交给 Kadam：里面是 Shirodkar 团队一名初级法医签名的完整供状，此人向 News5 泄密，前一晚因嫌疑被带走。",
+      "anchor": "Sawant handed over a file to Kadam. ‘A full signed confession. It was a junior medical examiner in Shirodkar’s team. He leaked to News5. We took him in last evening on suspicion.",
+      "start": 1423,
+      "end": 1601
+    },
+    {
+      "fact": "Sawant 说出泄密者的名字：Satya Bhosale。",
+      "anchor": "‘Satya Bhosale.’",
+      "start": 1942,
+      "end": 1958
+    },
+    {
+      "fact": "Sawant 告诉 Kadam：他的妻子一直在 Rajurkar 的诊所工作，化名 Sarika。",
+      "anchor": "There is something else you should know. Your wife has been working at Rajurkar’s clinic. She’s going by an assumed name—Sarika.",
+      "start": 2223,
+      "end": 2351
+    },
+    {
+      "fact": "Sawant 说 Rajurkar 确认 Harry Bhavnani、Anjali Shah、Rajita Jalan 乃至 Tanmoy Adhikari 都是他的病人；警员也在诊所再次见到 Sarla 并确认是她。",
+      "anchor": "‘Rajurkar confirmed that Harry Bhavnani, Anjali Shah and Rajita Jalan—and even Tanmoy Adhikari—were his patients. That’s when our man saw Sarla again. He’s sure it’s her.’",
+      "start": 3138,
+      "end": 3309
+    },
+    {
+      "fact": "Sawant 表示他们得就 Momuma 的谋杀案把 Sarla 带来，可能还包括 Deva 的案子。",
+      "anchor": "‘We’ll have to bring her in for Momuma’s murder … possibly Deva’s too,’ said Sawant.",
+      "start": 3487,
+      "end": 3571
+    },
+    {
+      "fact": "Sawant 说医院出了丑闻：HIV 阳性患者的角膜被移植给盲人，Rajurkar 被列入诉讼。",
+      "anchor": "‘There’s been a scandal,’ replied Sawant. ‘Corneas from HIV-positive patients were given to blind persons. Rajurkar is named in the litigation.",
+      "start": 4050,
+      "end": 4193
+    },
+    {
+      "fact": "Kadam 看着泪流满面的女儿，把真相咽了回去，决定现在不说，也许永远不说。",
+      "anchor": "Then he looked at his daughter’s tear-streaked face, at the way she was looking at him—like he was the one solid thing left in her world—and he swallowed the truth back down. Not now. Maybe not ever.",
+      "start": 6828,
+      "end": 7027
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Sarla 是 Kadam 的妻子，化名 Sarika 在 Rajurkar 的诊所工作。",
+      "anchor": "Your wife has been working at Rajurkar’s clinic. She’s going by an assumed name—Sarika.",
+      "start": 2264,
+      "end": 2351
+    },
+    {
+      "description": "Ketul 是 Kadam 的女儿，称他 Baba；她说他是她的一切：父亲、母亲、挚友、导师。",
+      "anchor": "‘You’re everything to me, Baba. Father, mother, best friend, mentor.",
+      "start": 7137,
+      "end": 7205
+    },
+    {
+      "description": "Ketul 是 Sarla 的女儿（称她 Aai），她怒斥 Kadam 竟怀疑母亲是连环杀手。",
+      "anchor": "‘Have you lost your mind? You think Aai could be a serial killer? What’s wrong with you?’",
+      "start": 5160,
+      "end": 5249
+    },
+    {
+      "description": "Satya Bhosale 曾在 Shedung 医院与 Piyush Rajurkar 医生实习，两人有师徒渊源。",
+      "anchor": "He interned at Shedung Hospital with Dr Piyush Rajurkar.",
+      "start": 2036,
+      "end": 2092
+    },
+    {
+      "description": "Harry Bhavnani、Anjali Shah、Rajita Jalan 和 Tanmoy Adhikari 都是 Rajurkar 的病人。",
+      "anchor": "Rajurkar confirmed that Harry Bhavnani, Anjali Shah and Rajita Jalan—and even Tanmoy Adhikari—were his patients.",
+      "start": 3139,
+      "end": 3251
+    },
+    {
+      "description": "Sarla 离开 Kadam，是因为她目睹了他做过的事。",
+      "anchor": "She’d left because of what she’d seen. What he’d done.",
+      "start": 6694,
+      "end": 6748
+    },
+    {
+      "description": "Sawant 是向 Kadam 汇报的下属，称他 sir。",
+      "anchor": "‘We’ll look into that, sir. I’d better get going.",
+      "start": 4915,
+      "end": 4964
+    },
+    {
+      "description": "Satya Bhosale 是 Shirodkar 团队的初级法医（上下级关系）。",
+      "anchor": "It was a junior medical examiner in Shirodkar’s team.",
+      "start": 1486,
+      "end": 1539
+    },
+    {
+      "description": "Ketul 的父母是 Kadam 与 Sarla；她曾觉得母亲已死，尽管双亲都还在世。",
+      "anchor": "It had felt like my mother had died, even though both my parents were alive",
+      "start": 7428,
+      "end": 7503
+    }
+  ],
+  "numbers": [
+    {
+      "value": "时间：清晨 6 点（6 a.m.）",
+      "anchor": "he peered at his watch: 6 a.m.",
+      "start": 142,
+      "end": 172
+    },
+    {
+      "value": "时间跨度：六年多（more than six years）",
+      "anchor": "It’s been what, more than six years since she left?",
+      "start": 7563,
+      "end": 7614
+    },
+    {
+      "value": "时长：一瞬（one reckless second）",
+      "anchor": "for one reckless second he almost said them",
+      "start": 6783,
+      "end": 6826
+    },
+    {
+      "value": "时长：接下来几分钟（the next few minutes）",
+      "anchor": "For the next few minutes none of them spoke.",
+      "start": 4562,
+      "end": 4606
+    }
+  ]
+}

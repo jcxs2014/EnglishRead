@@ -1,0 +1,117 @@
+{
+  "chapter": "ch28",
+  "facts": [
+    {
+      "fact": "Kadam 与 Ketul 傍晚回到家；Kadam 踢掉鞋、把衬衫丢成一堆，疲惫地坐下叹气。",
+      "anchor": "said Kadam once he and Ketul reached home that evening. He kicked off his shoes, tossed his shirt in an untidy heap onto the floor and sat down with a weary sigh.",
+      "start": 120,
+      "end": 282
+    },
+    {
+      "fact": "Ketul 提议给 Kadam 泡一杯 kadak chai，然后再继续谈案子。",
+      "anchor": "Let me make you some kadak chai, then we can talk about the case some more.",
+      "start": 443,
+      "end": 518
+    },
+    {
+      "fact": "Ketul 卖关子让 Kadam 猜：还有谁去找 Tara Mishra 看卡算命？",
+      "anchor": "Guess who else was going to Tara Mishra to get his cards read?",
+      "start": 1280,
+      "end": 1342
+    },
+    {
+      "fact": "Kadam 坐直，猜那人是 Natrajan，连称难以置信，并要 Ketul 继续深挖这个女人的背景。",
+      "anchor": "You don’t mean Natrajan? Incredible! What are the odds of that happening? You need to dig deeper into this woman’s background.",
+      "start": 1386,
+      "end": 1512
+    },
+    {
+      "fact": "Ketul 查过：2017 年之前 Tara Mishra 在网络和官方记录中毫无踪迹，仿佛根本不存在。",
+      "anchor": "Before 2017, she had no presence anywhere, online or in official records.",
+      "start": 1595,
+      "end": 1668
+    },
+    {
+      "fact": "Ketul 说她连 PAN、Aadhar、护照和驾照都没有，像凭空出现在世上。",
+      "anchor": "No PAN, no Aadhar, no passport or driving licence … nothing!",
+      "start": 2109,
+      "end": 2169
+    },
+    {
+      "fact": "Ketul 推断 Tara Mishra 2017 年前不存在，是因为她本是另一个人，这名字是假的。",
+      "anchor": "Tara Mishra didn’t exist before 2017 because she was another person. This must be a fake name",
+      "start": 2467,
+      "end": 2560
+    },
+    {
+      "fact": "结尾 Kadam 心想：Tara Mishra 2017 年前是谁？在她秘密揭开前还会有多少人丧命？",
+      "anchor": "Who was Tara Mishra before 2017? And how many more lives would be lost before her secrets came to light?",
+      "start": 2896,
+      "end": 3000
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Kadam 与 Ketul 一起生活，傍晚一同回家。",
+      "anchor": "once he and Ketul reached home that evening",
+      "start": 131,
+      "end": 174
+    },
+    {
+      "description": "Ketul 替 Kadam 把鞋摆到墙边、叠好衬衫，并给他揉肩。",
+      "anchor": "She lined up Kadam’s shoes against the wall, folded his shirt neatly and squeezed his shoulders.",
+      "start": 345,
+      "end": 441
+    },
+    {
+      "description": "Ketul 端着热茶等 Kadam 从浴室出来。",
+      "anchor": "Ketul was waiting with a steaming cup of tea.",
+      "start": 775,
+      "end": 820
+    },
+    {
+      "description": "Kadam 猜那个找 Tara Mishra 看卡的人是 Natrajan。",
+      "anchor": "You don’t mean Natrajan? Incredible!",
+      "start": 1386,
+      "end": 1422
+    },
+    {
+      "description": "Ketul 已经调查过 Tara Mishra 的背景，并掏出笔记本向 Kadam 说明。",
+      "anchor": "said Ketul, pulling out her notebook",
+      "start": 1534,
+      "end": 1570
+    }
+  ],
+  "numbers": [
+    {
+      "value": "2017（Tara Mishra 2017 年之前没有任何网络或官方记录）",
+      "anchor": "Before 2017, she had no presence anywhere, online or in official records.",
+      "start": 1595,
+      "end": 1668
+    },
+    {
+      "value": "2017（Kadam 追问她 2017 年前是否交过税）",
+      "anchor": "She must have paid taxes before 2017, no?",
+      "start": 2041,
+      "end": 2082
+    },
+    {
+      "value": "2018（Facebook 主页 2018 年才上线）",
+      "anchor": "Her Facebook page went live only in 2018.",
+      "start": 1709,
+      "end": 1750
+    },
+    {
+      "value": "2017（Ketul 断定 Tara Mishra 2017 年前并不存在）",
+      "anchor": "Tara Mishra didn’t exist before 2017 because she was another person.",
+      "start": 2467,
+      "end": 2535
+    },
+    {
+      "value": "2017（结尾追问 Tara Mishra 2017 年前是谁）",
+      "anchor": "Who was Tara Mishra before 2017?",
+      "start": 2896,
+      "end": 2928
+    }
+  ]
+}

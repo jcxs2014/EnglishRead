@@ -1,0 +1,111 @@
+{
+  "chapter": "ch65",
+  "facts": [
+    {
+      "fact": "卡达姆向凯图尔说明，他要 VPN 是为了访问在印度打不开的网站，具体就是暗网上的那些。",
+      "anchor": "‘I need to access some websites that aren’t available in India,’ was Kadam’s nonchalant response. ‘Specifically, ones on the dark web.’",
+      "start": 736,
+      "end": 871
+    },
+    {
+      "fact": "凯图尔手指在键盘上飞快敲击，帮他把 VPN 设好。",
+      "anchor": "Her fingers flew over the keyboard as she went about setting up the VPN.",
+      "start": 964,
+      "end": 1036
+    },
+    {
+      "fact": "凯图尔去医院陪萨尔拉，她一走，卡达姆就转向屏幕，脸色沉了下来。",
+      "anchor": "The moment Ketul left for the hospital to sit with Sarla, he turned to his screen, his face hardening.",
+      "start": 1318,
+      "end": 1420
+    },
+    {
+      "fact": "当天早些时候，辛德给他看了迪皮·帕特尔笔记本上的一个文件夹，里面全是帕特尔经纪公司模特的露骨视频。",
+      "anchor": "Earlier that day, Shinde had shown him a folder on Dippy Patel’s laptop that was full of graphic videos starring models from Patel’s agency.",
+      "start": 1479,
+      "end": 1619
+    },
+    {
+      "fact": "卡达姆浏览暗网视频的评论时发现，有些评论是交易性的，用户出巨款购买模特的私人信息。",
+      "anchor": "Some comments were transactional, users offering vast sums for private information on the models.",
+      "start": 2132,
+      "end": 2229
+    },
+    {
+      "fact": "一条评论写道，迪皮·帕特尔毁了她的人生：她以为只是普通广告拍摄，饮料却被下药，醒来时已被人拍了照片。",
+      "anchor": "Dippy Patel, you bastard, you ruined my life. I thought it was just a simple ad shoot. But my drink was spiked, and when I woke up, you had these pictures of me.",
+      "start": 2488,
+      "end": 2649
+    },
+    {
+      "fact": "卡达姆盯着屏幕打电话给萨万特，要求拿到这些视频里每个模特的名字。",
+      "anchor": "He dialled Sawant, his gaze still locked on the screen.",
+      "start": 3338,
+      "end": 3393
+    },
+    {
+      "fact": "萨万特汇报，Coffee Shack 的样本与塔拉·米什拉家中发现的物质含有相同比例的稀释剂——左旋咪唑和咖啡因；卡达姆低声念出“Xavier”。",
+      "anchor": "Both samples have the same diluting chemicals—levamisole and caffeine—in identical proportions.",
+      "start": 4827,
+      "end": 4922
+    }
+  ],
+  "relationships": [
+    {
+      "description": "凯图尔是卡达姆的女儿，她称他为 Baba。",
+      "anchor": "‘A VPN? Why, Baba?’ Ketul asked",
+      "start": 681,
+      "end": 712
+    },
+    {
+      "description": "萨万特是卡达姆的下属，称他 saheb（长官）。",
+      "anchor": "‘I think you’re on to something, saheb.",
+      "start": 4256,
+      "end": 4295
+    },
+    {
+      "description": "塔拉·米什拉早年以丽塔·夏尔马（Rita Sharma）的身份活动。",
+      "anchor": "Tara Mishra, in her earlier avatar as Rita Sharma.",
+      "start": 3285,
+      "end": 3335
+    },
+    {
+      "description": "萨万特认定迪皮·帕特尔在让旗下模特接客，帕特尔是皮条客。",
+      "anchor": "‘So, Patel was pimping his models,’ Sawant said.",
+      "start": 4954,
+      "end": 5002
+    },
+    {
+      "description": "坦莫伊·阿迪卡里与 Malini Yadav 在夜总会一同离开，之后还多次给她打电话。",
+      "anchor": "We’ve got footage of Tanmoy Adhikari leaving with Malini Yadav.",
+      "start": 4446,
+      "end": 4509
+    },
+    {
+      "description": "凯图尔去医院陪萨尔拉。",
+      "anchor": "Ketul left for the hospital to sit with Sarla",
+      "start": 1329,
+      "end": 1374
+    }
+  ],
+  "numbers": [
+    {
+      "description": "中文：第 65 章",
+      "anchor": "Chapter 65",
+      "start": 0,
+      "end": 10
+    },
+    {
+      "description": "中文：108（Constellation 108 夜总会）",
+      "anchor": "Constellation 108",
+      "start": 4333,
+      "end": 4350
+    },
+    {
+      "description": "中文：数十个，然后数百个视频缩略图",
+      "anchor": "Dozens. Then hundreds.",
+      "start": 1798,
+      "end": 1820
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "chapter": "ch50",
+  "facts": [
+    {
+      "fact": "Bhalerao 闯入 Rane 与 Kadam、Ketul、Shinde、Sawant 的会议。",
+      "anchor": "Bhalerao had just barged into his meeting with Kadam, Ketul, Shinde and Sawant.",
+      "start": 65,
+      "end": 144
+    },
+    {
+      "fact": "Bhalerao 拿起遥控器不停换台，最终锁定一个频道。",
+      "anchor": "Bhalerao grabbed the remote and began flicking through channels, finally settling on one.",
+      "start": 209,
+      "end": 298
+    },
+    {
+      "fact": "News5 打出「突发新闻」，记者站在 Harry Bhavnani 的公寓楼外；Kadam 心头一沉。",
+      "anchor": "A ticker flashed ‘Breaking News’ and below it a reporter stood outside a familiar building—Harry Bhavnani’s complex. Kadam’s heart sank.",
+      "start": 470,
+      "end": 606
+    },
+    {
+      "fact": "记者援引调查消息源称，Bhavnani 是同一凶手至少五名受害者之一。",
+      "anchor": "Bhavnani was one of at least five victims of the same killer",
+      "start": 871,
+      "end": 931
+    },
+    {
+      "fact": "Rane 说 News5 早上来电确认报道，他找编辑明确要求压稿，并称报道会引发恐慌。",
+      "anchor": "They called in the morning to confirm the story. I spoke to their editor and specifically asked him to hold the story … said it would cause panic.",
+      "start": 1394,
+      "end": 1540
+    },
+    {
+      "fact": "直播切回演播室，主播请知名检察官 Subbu Pillai 讨论警方是否失职。",
+      "anchor": "To discuss this very disturbing report, we have with us the renowned prosecutor Mr Subbu Pillai.",
+      "start": 1950,
+      "end": 2046
+    },
+    {
+      "fact": "Rane 拍桌，喝令关掉电视。",
+      "anchor": "Rane slammed his hand on the table. ‘Turn it off! I’ve heard enough.’",
+      "start": 2340,
+      "end": 2409
+    },
+    {
+      "fact": "Kadam 离开房间时停下：他一直说凶手是「他」，但开始怀疑也许不是。",
+      "anchor": "Him. Kadam paused at that. He’d been saying ‘him’ all along. But what if it wasn’t?",
+      "start": 3135,
+      "end": 3218
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Bhalerao 是 Rane 的私人助理（P.A.），被 Rane 瞪视。",
+      "anchor": "Rane glared at his P.A.",
+      "start": 39,
+      "end": 62
+    },
+    {
+      "description": "Rane 与 Kadam、Ketul、Shinde、Sawant 同处一场会议。",
+      "anchor": "his meeting with Kadam, Ketul, Shinde and Sawant",
+      "start": 95,
+      "end": 143
+    },
+    {
+      "description": "Harry Bhavnani 是演员兼歌手，三周多前被发现死亡。",
+      "anchor": "When actor and singer Harry Bhavnani was found dead more than three weeks ago",
+      "start": 642,
+      "end": 719
+    },
+    {
+      "description": "Tanmoy Adhikari 是咖啡企业家，也是最近一名遇害者。",
+      "anchor": "coffee entrepreneur Tanmoy Adhikari",
+      "start": 1012,
+      "end": 1047
+    },
+    {
+      "description": "Subbu Pillai 是知名检察官，被请到演播室受访。",
+      "anchor": "we have with us the renowned prosecutor Mr Subbu Pillai",
+      "start": 1990,
+      "end": 2045
+    },
+    {
+      "description": "Shinde 曾泄露过 Kadam 的信息，因而心虚。",
+      "anchor": "remembering how he had leaked info on Kadam previously",
+      "start": 2681,
+      "end": 2735
+    },
+    {
+      "description": "Rane 命 Sawant 组队调查泄密者。",
+      "anchor": "Put a team on this.",
+      "start": 2816,
+      "end": 2835
+    },
+    {
+      "description": "Rane 曾与 News5 编辑通话，要求压下报道。",
+      "anchor": "I spoke to their editor and specifically asked him to hold the story",
+      "start": 1443,
+      "end": 1511
+    }
+  ],
+  "numbers": [
+    {
+      "value": "章节号：50",
+      "anchor": "Chapter 50",
+      "start": 0,
+      "end": 10
+    },
+    {
+      "value": "三周多以前（more than three weeks ago）",
+      "anchor": "more than three weeks ago",
+      "start": 694,
+      "end": 719
+    },
+    {
+      "value": "至少五名受害者",
+      "anchor": "at least five victims",
+      "start": 891,
+      "end": 912
+    },
+    {
+      "value": "四天前在 Vasai Fort 被发现",
+      "anchor": "found just four days ago at Vasai Fort",
+      "start": 1053,
+      "end": 1091
+    },
+    {
+      "value": "五具尸体、一种手法",
+      "anchor": "Five bodies. One method.",
+      "start": 1093,
+      "end": 1117
+    },
+    {
+      "value": "连一份官方声明都没有发布（single official statement）",
+      "anchor": "not released a single official statement",
+      "start": 1167,
+      "end": 1207
+    }
+  ]
+}

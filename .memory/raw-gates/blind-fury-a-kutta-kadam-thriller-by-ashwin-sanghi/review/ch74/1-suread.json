@@ -1,0 +1,99 @@
+{
+  "chapter": "ch74",
+  "facts": [
+    {
+      "fact": "卡达姆坚持要带足人手，一声令下，搜查队破门冲进 DP Representation 的办公室。",
+      "anchor": "At his nod, they burst through the door.",
+      "start": 337,
+      "end": 377
+    },
+    {
+      "fact": "卡达姆把一份折叠的文件拍在桌上，出示搜查令，并表示有理由相信此处正在进行非法活动。",
+      "anchor": "As the officers fanned out behind him, Kadam sauntered up to the man and slapped a folded document on the desk. ‘We do,’ he said coolly. ‘And we have reason to believe illegal activities are being conducted on these premises.’",
+      "start": 805,
+      "end": 1031
+    },
+    {
+      "fact": "被问话的 Arun 结结巴巴，眼神不自觉瞟向紧闭的茶水间门又收回。",
+      "anchor": "Arun’s eyes flicked imperceptibly to the side, towards a closed pantry door, and back.",
+      "start": 1579,
+      "end": 1665
+    },
+    {
+      "fact": "卡达姆打开伪装成冰箱的暗门，露出通往一间隐藏房间的狭窄入口，两名戴耳机、守着笔记本电脑的女性被惊住。",
+      "anchor": "With a mechanical click, the ‘refrigerator’ swung open—to reveal a narrow entrance to a concealed room.",
+      "start": 2388,
+      "end": 2491
+    },
+    {
+      "fact": "卡达姆在‘Platinum Clients’客户资料中发现 Piyush Rajurkar 的名字。",
+      "anchor": "‘Well, well,’ he muttered. ‘Hello, Piyush Rajurkar.’",
+      "start": 3614,
+      "end": 3666
+    },
+    {
+      "fact": "萨万特点头，说会去调查 Dr Rajurkar，但现在必须赶去机场。",
+      "anchor": "Sawant nodded. ‘I’ll dig into him. But right now, I need to head to the airport.’",
+      "start": 3897,
+      "end": 3978
+    },
+    {
+      "fact": "卡达姆最后希望萨万特的线索能查清 Bhagalpur Blindings、让他们更接近凶手，并感叹案子变得更棘手。",
+      "anchor": "‘Let’s hope your lead pans out, Sawant. Because this case just got a whole lot messier.’",
+      "start": 4130,
+      "end": 4218
+    }
+  ],
+  "relationships": [
+    {
+      "description": "卡达姆是搜查队的负责人，向手下下令搜查茶水间。",
+      "anchor": "Kadam turned to his team. ‘Search the pantry.’",
+      "start": 1900,
+      "end": 1946
+    },
+    {
+      "description": "萨万特是卡达姆的同事，守在门口，听到 Dr Rajurkar 的名字后难以置信地走近。",
+      "anchor": "Sawant, who had been standing near the entrance, stepped closer, incredulous.",
+      "start": 3677,
+      "end": 3754
+    },
+    {
+      "description": "卡达姆认为好医生 Rajurkar 还有未揭开的层面，暗示他与案件有关。",
+      "anchor": "‘Looks like there are layers to the good doctor we haven’t uncovered,’",
+      "start": 3781,
+      "end": 3851
+    }
+  ],
+  "numbers": [
+    {
+      "value": "74（第 74 章章号）",
+      "anchor": "Chapter 74",
+      "start": 0,
+      "end": 10
+    },
+    {
+      "value": "四（四张摆放整齐的办公桌）",
+      "anchor": "Four perfectly arranged desks",
+      "start": 538,
+      "end": 567
+    },
+    {
+      "value": "四（四名衣着讲究的男子）",
+      "anchor": "Four sharply dressed men",
+      "start": 619,
+      "end": 643
+    },
+    {
+      "value": "二（并排摆放的两台冰箱）",
+      "anchor": "Two refrigerators stood side by side",
+      "start": 2202,
+      "end": 2238
+    },
+    {
+      "value": "二（隐藏房间里坐在笔记本电脑前的两名女性）",
+      "anchor": "two women sat with laptops",
+      "start": 2552,
+      "end": 2578
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "chapter": "ch37",
+  "facts": [
+    {
+      "fact": "Tara Mishra 把手机调成静音，深吸一口气，盘腿坐在地板上，面对太阳神 Surya 的神像。",
+      "anchor": "Tara Mishra put her phone on silent and inhaled deeply",
+      "start": 22,
+      "end": 76
+    },
+    {
+      "fact": "她合掌俯身叩拜，开始念诵 Surya Beej 咒语。",
+      "anchor": "she began chanting the Surya Beej mantra",
+      "start": 504,
+      "end": 544
+    },
+    {
+      "fact": "她点燃 yajna 火，向火中投入酥油和神圣草药。",
+      "anchor": "Tara lit the yajna fire",
+      "start": 871,
+      "end": 894
+    },
+    {
+      "fact": "她看到桌上的小银盒里放着一对精雕的银色眼睛，把盒子贴到额头默祷。",
+      "anchor": "Inside lay a pair of exquisitely crafted silver eyes.",
+      "start": 1364,
+      "end": 1417
+    },
+    {
+      "fact": "她装饰水罐（kalash），随后举行 Navagraha puja，祈请九位天体神祇。",
+      "anchor": "Tara performed the Navagraha puja",
+      "start": 1907,
+      "end": 1940
+    },
+    {
+      "fact": "她用牛奶与水的混合液仔细清洗银眼。",
+      "anchor": "she washed the silver eyes meticulously in a mixture of milk and water",
+      "start": 2325,
+      "end": 2395
+    },
+    {
+      "fact": "仪式完成后，她颤巍巍站起，洗脸、喝水，瘫倒在沙发上。",
+      "anchor": "Tara staggered to her feet",
+      "start": 2661,
+      "end": 2687
+    },
+    {
+      "fact": "她挂断电话，隔着房间盯着那对银眼。",
+      "anchor": "She ended the call and stared at the silver eyes across the room.",
+      "start": 3193,
+      "end": 3258
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Tara 的祈祷是为了「他」能看见，而非她自己（「他」未点名）。",
+      "anchor": "her prayer was for sight, not her own, but his.",
+      "start": 805,
+      "end": 852
+    },
+    {
+      "description": "Tara 把银眼放在神像脚下供奉。",
+      "anchor": "she placed the eyes at the deity’s feet",
+      "start": 2518,
+      "end": 2557
+    },
+    {
+      "description": "Surya 是九位天体神祇之首。",
+      "anchor": "Surya, the chief among them",
+      "start": 2024,
+      "end": 2051
+    }
+  ],
+  "numbers": [
+    {
+      "value": "第 37 章（Chapter 37）",
+      "anchor": "Chapter 37",
+      "start": 0,
+      "end": 10
+    },
+    {
+      "value": "九位天体神祇（nine celestial deities）",
+      "anchor": "the nine celestial deities",
+      "start": 1968,
+      "end": 1994
+    },
+    {
+      "value": "千倍（a thousand-fold）",
+      "anchor": "a thousand-fold",
+      "start": 2285,
+      "end": 2300
+    },
+    {
+      "value": "数小时（hours of sitting）",
+      "anchor": "hours of sitting",
+      "start": 2708,
+      "end": 2724
+    }
+  ]
+}

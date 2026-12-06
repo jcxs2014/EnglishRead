@@ -1,0 +1,123 @@
+{
+  "chapter": "ch44",
+  "facts": [
+    {
+      "fact": "Kadam 刚开始傍晚散步，Shinde 打来电话。",
+      "anchor": "He had just started his evening walk when Shinde had called.",
+      "start": 95,
+      "end": 155
+    },
+    {
+      "fact": "Shinde 说朋友查了 Thane、Raigad、Pune、Satara、Aurangabad、Ahmednagar、Nashik 的记录，专找瘫痪、摘除眼睛、注射致死，只有一例吻合。",
+      "anchor": "‘My friend checked the records for Thane, Raigad, Pune, Satara, Aurangabad, Ahmednagar and Nashik. He specifically looked for paralysis, removal of eyes and death by lethal injection. Only one case matched.’",
+      "start": 1078,
+      "end": 1285
+    },
+    {
+      "fact": "Shinde 说约一年前，一名著名普通外科医生在 Pune 的 Sinhagad Fort 被杀。",
+      "anchor": "‘About a year ago, in Pune. A well-known general surgeon. Killed at Sinhagad Fort.’",
+      "start": 1329,
+      "end": 1412
+    },
+    {
+      "fact": "Kadam 停下脚步，让 Shinde 再说一遍，声音变了。",
+      "anchor": "Kadam stopped walking. ‘Say that again.’ His voice had changed.",
+      "start": 1636,
+      "end": 1699
+    },
+    {
+      "fact": "Kadam 指出摘眼勺上的部分指纹属于已死一年多的 Rajesh Prasad。",
+      "anchor": "‘That was Rajesh Prasad.’",
+      "start": 2200,
+      "end": 2225
+    },
+    {
+      "fact": "Shinde 说尸检毒物是 succinylcholine，随后是 potassium chloride。",
+      "anchor": "‘The usual—succinylcholine, followed by potassium chloride,’ said Shinde.",
+      "start": 2851,
+      "end": 2924
+    },
+    {
+      "fact": "Kadam 提出：同一把勺子一年后出现在另一现场，凶手可能故意留下无意义的线索来误导调查。",
+      "anchor": "‘Barobar,’ conceded Kadam. ‘But the same spoon conveniently turns up a year later? That too at another crime scene? Maybe the killer deliberately left a clue that makes no sense. He could be trying to throw us off the trail.’",
+      "start": 3419,
+      "end": 3644
+    },
+    {
+      "fact": "Shinde 的手机响了，他简短通话后看向 Kadam。",
+      "anchor": "Shinde’s phone rang. He spoke briefly, then looked at Kadam.",
+      "start": 3647,
+      "end": 3707
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Shinde 向 Kadam 道歉（称他 saheb），并承认是管辖权问题让两案没有串起来。",
+      "anchor": "Shinde looked apologetic. ‘Maaf kara, saheb. You know how it is with jurisdictions.’",
+      "start": 2378,
+      "end": 2462
+    },
+    {
+      "description": "遇害的外科医生 Rajesh Prasad 被病人称作 messiah（救世主）。",
+      "anchor": "His patients called him a messiah.",
+      "start": 2722,
+      "end": 2756
+    },
+    {
+      "description": "那把摘眼勺是在 Lalit Natrajan 的尸体旁发现的。",
+      "anchor": "The one beside Lalit Natrajan’s body.",
+      "start": 1981,
+      "end": 2018
+    },
+    {
+      "description": "Durga 跑过那枚部分指纹的比对，结果令其难以置信。",
+      "anchor": "Durga ran it and couldn’t believe the result.",
+      "start": 2043,
+      "end": 2088
+    },
+    {
+      "description": "Shinde 的朋友替 Shinde 查了 Thane、Raigad、Pune、Satara、Aurangabad、Ahmednagar、Nashik 的案件记录。",
+      "anchor": "My friend checked the records for Thane, Raigad, Pune, Satara, Aurangabad, Ahmednagar and Nashik.",
+      "start": 1079,
+      "end": 1176
+    },
+    {
+      "description": "Shinde 说，检查 CCTV 录像的人已有结果；Vasai Fort 命案后他曾让他们加快进度。",
+      "anchor": "It’s the guys who were examining the CCTV footage. After the Vasai Fort murder, I told them to speed things up. Their findings are ready.",
+      "start": 3709,
+      "end": 3846
+    }
+  ],
+  "numbers": [
+    {
+      "value": "five（Five Gardens＝五座圆形花园）",
+      "anchor": "Five Gardens is a cluster of five circular gardens located in Matunga.",
+      "start": 366,
+      "end": 436
+    },
+    {
+      "value": "About a year ago（约一年前）",
+      "anchor": "About a year ago, in Pune.",
+      "start": 1330,
+      "end": 1356
+    },
+    {
+      "value": "over a year（一年多）",
+      "anchor": "It belonged to a man who’d been dead for over a year.",
+      "start": 2089,
+      "end": 2142
+    },
+    {
+      "value": "hundreds of surgeries（数百台手术）",
+      "anchor": "He performed hundreds of surgeries free of charge.",
+      "start": 2671,
+      "end": 2721
+    },
+    {
+      "value": "a year later（一年后）",
+      "anchor": "But the same spoon conveniently turns up a year later?",
+      "start": 3447,
+      "end": 3501
+    }
+  ]
+}

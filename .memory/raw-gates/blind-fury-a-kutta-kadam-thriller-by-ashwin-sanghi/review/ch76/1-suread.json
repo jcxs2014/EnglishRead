@@ -1,0 +1,99 @@
+{
+  "chapter": "ch76",
+  "facts": [
+    {
+      "fact": "凯图尔从另一个死胡同直接赶来：追查萨尔拉（Sarla）的线索花了无数小时，仍一无所获。",
+      "anchor": "Ketul had come straight from another dead end.",
+      "start": 22,
+      "end": 68
+    },
+    {
+      "fact": "苏佳塔·戈雷说普拉萨德医生出生于比哈尔邦的巴格尔普尔（Bhagalpur）。",
+      "anchor": "Born in Bhagalpur, in Bihar",
+      "start": 1346,
+      "end": 1373
+    },
+    {
+      "fact": "苏佳塔说有一个规律：普拉萨德特别关照的病人通常年轻且相对健康，器官处于最佳状态。",
+      "anchor": "Their organs were in prime condition.",
+      "start": 2893,
+      "end": 2930
+    },
+    {
+      "fact": "苏佳塔在他桌上发现一份付款记录：大额款项存入多个账户，不止他本人，还有与他有关的人。",
+      "anchor": "It was a record of payments. Large amounts. Deposited under various accounts.",
+      "start": 3220,
+      "end": 3297
+    },
+    {
+      "fact": "苏佳塔指控普拉萨德从活着的病人身上摘取器官，直接送入黑市。",
+      "anchor": "‘He was harvesting organs from live patients—feeding them straight into the black market.’",
+      "start": 3594,
+      "end": 3684
+    },
+    {
+      "fact": "苏佳塔解释为何一直沉默：没人会相信她，她的说法敌不过一位德高望重的外科医生，还可能搭上工作和性命。",
+      "anchor": "Who would believe me? It would be my word against that of a highly respected surgeon.",
+      "start": 3859,
+      "end": 3944
+    },
+    {
+      "fact": "卡达姆推断：米斯特里纪念医院的管理层察觉了内情，掌握了足以把他悄悄挤走的把柄，于是编出新医院的说法把他送走。",
+      "anchor": "The administration at Mistry must’ve got wind of something—enough leverage to push him out quietly.",
+      "start": 4892,
+      "end": 4991
+    },
+    {
+      "fact": "卡达姆给萨万特（Sawant）发消息，要他查明普拉萨德在巴格尔普尔的确切出生地和时间，并弄清他的根是否与那桩生意有关。",
+      "anchor": "Prasad was born in Bhagalpur. Find out exactly where. And when. I want to know if his roots run anywhere near that business.",
+      "start": 5649,
+      "end": 5773
+    }
+  ],
+  "relationships": [
+    {
+      "description": "卡达姆和凯图尔交换了一下眼神。",
+      "anchor": "Kadam and Ketul exchanged glances.",
+      "start": 667,
+      "end": 701
+    },
+    {
+      "description": "凯图尔起身坐到苏佳塔身边，轻拍她的背安慰她。",
+      "anchor": "gently patting Sujata’s back",
+      "start": 503,
+      "end": 531
+    },
+    {
+      "description": "普拉萨德的父亲曾在巴格尔普尔的电站工作。",
+      "anchor": "his father worked at the power station there",
+      "start": 1556,
+      "end": 1600
+    },
+    {
+      "description": "大额款项也存入了与他有关的妻子和家人名下。",
+      "anchor": "Wife, family members.",
+      "start": 3338,
+      "end": 3359
+    },
+    {
+      "description": "苏佳塔怀疑普拉萨德是被与他合作、接手器官的人灭口的。",
+      "anchor": "The people he worked with, the ones who contracted the organs? If they’d silenced him",
+      "start": 4114,
+      "end": 4199
+    },
+    {
+      "description": "凯图尔搂住突然大哭的苏佳塔，轻声安抚她。",
+      "anchor": "Ketul put an arm around her and softly shushed her.",
+      "start": 4422,
+      "end": 4473
+    }
+  ],
+  "numbers": [
+    {
+      "value": "第 76 章",
+      "anchor": "Chapter 76",
+      "start": 0,
+      "end": 10
+    }
+  ]
+}

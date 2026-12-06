@@ -1,0 +1,105 @@
+{
+  "chapter": "ch39",
+  "facts": [
+    {
+      "fact": "中文：Kadam 和 Ketul 的笑声在 Sarla 耳中久久不散，他们的出租车已消失在远处。",
+      "anchor": "Kadam and Ketul’s laughter lingered in Sarla’s ears long after their cab had vanished into the distance.",
+      "start": 22,
+      "end": 126
+    },
+    {
+      "fact": "中文：Sarla 回到 Vikhroli 的小 kholi 时双手抖得厉害，钥匙插不进锁孔。",
+      "anchor": "By the time she reached her tiny kholi in Vikhroli, her hands were trembling so much that she couldn’t insert the key into the lock.",
+      "start": 228,
+      "end": 360
+    },
+    {
+      "fact": "中文：她终于开门进屋，先站着不动，随后突然大笑；她捂住嘴也止不住，肩膀剧烈抖动，眼里涌出泪水。",
+      "anchor": "Then she laughed. It burst out of her suddenly, a cracked, uneven sound. She pressed a hand to her mouth, but it kept coming. Her shoulders shook violently. Tears gathered in her eyes without warning.",
+      "start": 860,
+      "end": 1060
+    },
+    {
+      "fact": "中文：她脑中闪过 Kadam 与 Aryan 赤裸在床上热吻、互相探索身体的画面。",
+      "anchor": "Kadam and Aryan lying naked in bed, kissing passionately, frantically exploring each other’s bodies.",
+      "start": 1540,
+      "end": 1640
+    },
+    {
+      "fact": "中文：她回想自己刺伤 Momuma 时他震惊的表情，又想起趁 Ekahata 睡着时割开他喉咙、血涌出来的情形。",
+      "anchor": "The look of shock on Momuma’s face when she stabbed him. The way Ekahata’s skin parted and blood gushed out when she slit his throat while he slept.",
+      "start": 2394,
+      "end": 2542
+    },
+    {
+      "fact": "中文：她想到 Kadam 与 Ketul 打闹说笑、两人已建立稳固关系，认定 Kadam 才是她痛苦的真正根源。",
+      "anchor": "Kadam was the real cause of her misery.",
+      "start": 2847,
+      "end": 2886
+    },
+    {
+      "fact": "中文：她越喊越大声，把一切归咎于「他」，说每一件事都是他的错。",
+      "anchor": "‘It’s all his fault!’ she said, her voice getting louder with every word. ‘Everything! Every fucking thing!’",
+      "start": 3277,
+      "end": 3385
+    },
+    {
+      "fact": "中文：她慢慢直起身，露出没有笑意的微笑，说该把一切纠正过来；最后她的双手完全静止。",
+      "anchor": "Then slowly, she straightened up. Her lips curved into a thin, humourless smile.\n\n\n‘It’s time to make things right,’ she said.\n\n\nAnd finally, her hands were completely still.",
+      "start": 3556,
+      "end": 3730
+    }
+  ],
+  "relationships": [
+    {
+      "description": "中文：Kadam 与 Ketul 已建立起稳固而持久的关系。",
+      "anchor": "They had built a solid, enduring relationship",
+      "start": 2748,
+      "end": 2793
+    },
+    {
+      "description": "中文：Deva 把 Sarla 按在墙上，说自己在从警察手里保护她，并称她欠他、她丈夫也欠他。",
+      "anchor": "Deva pushing her against a wall",
+      "start": 1851,
+      "end": 1882
+    },
+    {
+      "description": "中文：Momuma 把刀抵在 Sarla 的喉咙上，喊「放开我，不然这婊子就死」。",
+      "anchor": "Momuma holding a knife to her throat",
+      "start": 1771,
+      "end": 1807
+    },
+    {
+      "description": "中文：Bhau Patil 满脸怒容，提出替 Sarla 教训那个「chhakka」。",
+      "anchor": "Do you want me to teach this chhakka a lesson?",
+      "start": 1671,
+      "end": 1717
+    },
+    {
+      "description": "中文：Sarla 刺伤了 Momuma。",
+      "anchor": "The look of shock on Momuma’s face when she stabbed him.",
+      "start": 2394,
+      "end": 2450
+    },
+    {
+      "description": "中文：Sarla 趁 Ekahata 熟睡时割开了他的喉咙。",
+      "anchor": "she slit his throat while he slept",
+      "start": 2507,
+      "end": 2541
+    }
+  ],
+  "numbers": [
+    {
+      "value": "中文：第 39 章（章号）",
+      "anchor": "Chapter 39",
+      "start": 0,
+      "end": 10
+    },
+    {
+      "value": "中文：一次、两次（她用手拍自己的额头）",
+      "anchor": "once, twice",
+      "start": 3211,
+      "end": 3222
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "chapter": "ch33",
+  "facts": [
+    {
+      "fact": "开头：凯图尔在 SafeWebber 办公室叹了口气，紧握她戴着的珊瑚吊坠。",
+      "anchor": "Ketul sighed deeply and clutched the coral pendant she was wearing.",
+      "start": 364,
+      "end": 431
+    },
+    {
+      "fact": "维克拉姆·梅塔表示不能直接帮忙，但已经（也真的）把凯图尔的请求转给洛基。",
+      "anchor": "I can—and did—pass on your request to Rocky",
+      "start": 1853,
+      "end": 1896
+    },
+    {
+      "fact": "转折：维克拉姆给凯图尔的纸上，每列都填满 Aadhaar 号、PAN、护照号、银行账号、最后已知地址、选民 ID 和手机号（两列分别是丽塔·夏尔马与塔拉·米什拉）。",
+      "anchor": "Each column was populated with Aadhaar numbers, PANs, passport numbers, bank account numbers, last known addresses, Voter IDs and mobile numbers.",
+      "start": 2114,
+      "end": 2259
+    },
+    {
+      "fact": "凯图尔问该欠洛基什么，维克拉姆摇头说这次免单（on the house），不用担心。",
+      "anchor": "so this one’s on the house",
+      "start": 2469,
+      "end": 2495
+    },
+    {
+      "fact": "维克拉姆说帮助凯图尔是他的职责、是对尼尔马尔的敬意；凯图尔忍泪，想起尼尔马尔死在她怀里，后悔两人浪费的美好时光。",
+      "anchor": "It had taken her months to blunt the memory of Nirmal dying in her arms.",
+      "start": 2726,
+      "end": 2798
+    },
+    {
+      "fact": "凯图尔发问：若丽塔·夏尔马与塔拉·米什拉是同一人、生物识别相同，她怎么会有两张不同的 Aadhaar 卡？",
+      "anchor": "If Rita Sharma and Tara Mishra are the same person, then how could she get two different Aadhaar cards?",
+      "start": 3157,
+      "end": 3260
+    },
+    {
+      "fact": "维克拉姆回答「这里是印度，什么都可能」：政府审计员发现 UIDAI 因重复生物识别不得不注销逾 4.7 lakh 张 Aadhaar 卡。",
+      "anchor": "The government auditor once found that UIDAI had to cancel over 4.7 lakh Aadhaar cards",
+      "start": 3375,
+      "end": 3461
+    },
+    {
+      "fact": "结尾：凯图尔想，若这次绕开体制找凶手的行动奏效，就值得。",
+      "anchor": "If the move paid off, it would be worth it.",
+      "start": 3647,
+      "end": 3690
+    }
+  ],
+  "relationships": [
+    {
+      "description": "维克拉姆·梅塔是尼尔马尔的旧老板。",
+      "anchor": "It was Vikram Mehta, Nirmal’s old boss.",
+      "start": 594,
+      "end": 633
+    },
+    {
+      "description": "尼尔马尔曾勉强称维克拉姆为「chill guy」。",
+      "anchor": "he had once grudgingly called Vikram a ‘chill guy’",
+      "start": 712,
+      "end": 762
+    },
+    {
+      "description": "凯图尔的父亲讨厌她戴的珊瑚吊坠。",
+      "anchor": "She knew her father hated it",
+      "start": 432,
+      "end": 460
+    },
+    {
+      "description": "洛基欠维克拉姆一个人情。",
+      "anchor": "Rocky owed me a favour",
+      "start": 2445,
+      "end": 2467
+    },
+    {
+      "description": "尼尔马尔死在凯图尔怀里。",
+      "anchor": "Nirmal dying in her arms",
+      "start": 2773,
+      "end": 2797
+    },
+    {
+      "description": "凯图尔假设丽塔·夏尔马与塔拉·米什拉是同一人。",
+      "anchor": "If Rita Sharma and Tara Mishra are the same person",
+      "start": 3157,
+      "end": 3207
+    }
+  ],
+  "numbers": [
+    {
+      "value": "两列（two columns）",
+      "anchor": "two columns",
+      "start": 2046,
+      "end": 2057
+    },
+    {
+      "value": "两套身份（two identities）",
+      "anchor": "two identities",
+      "start": 2283,
+      "end": 2297
+    },
+    {
+      "value": "两张不同的 Aadhaar 卡（two different Aadhaar cards）",
+      "anchor": "two different Aadhaar cards",
+      "start": 3232,
+      "end": 3259
+    },
+    {
+      "value": "逾 4.7 lakh（47 万）张 Aadhaar 卡",
+      "anchor": "over 4.7 lakh Aadhaar cards",
+      "start": 3434,
+      "end": 3461
+    }
+  ]
+}

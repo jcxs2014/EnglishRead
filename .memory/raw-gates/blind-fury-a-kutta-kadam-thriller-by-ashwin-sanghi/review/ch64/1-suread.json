@@ -1,0 +1,141 @@
+{
+  "chapter": "ch64",
+  "facts": [
+    {
+      "fact": "Sawant 告诉 Kadam，他们靠 Subbu Pillai 的档案，已从 Jalan 的照片里确认了四个孩子的身份。",
+      "anchor": "‘Remember the kids in Jalan’s pictures? We’ve identified four. Subbu Pillai’s dossier was quite helpful,’ said Sawant.",
+      "start": 22,
+      "end": 140
+    },
+    {
+      "fact": "Sawant 说 Tina Chatterjee 一年前自杀身亡；Kadam 想先找她父母，Sawant 却说她父母已卖掉公寓、离开国家，据说加入了圭亚那的印度教社群，与所有人断绝联系。",
+      "anchor": "Sawant’s face clouded. ‘Tina Chatterjee. She’s dead—a year ago now. Took her own life.’\n\n\nKadam was quiet for a moment. ‘Then her parents are the first people I want to talk to. If anyone knew what Jalan did to that girl—’\n\n\n‘Already tried,’ Sawant said. ‘That’s the thing. They’ve gone. Sold the flat, packed up, left the country. Word is they’ve joined some Hindu commune out in Guyana—cut off from everyone. No phone, no address anyone will share.’",
+      "start": 593,
+      "end": 1044
+    },
+    {
+      "fact": "Kadam 判断剩下能问的是静修处的 Shrishti，决定派 Ketul 去，因为她与女孩年龄更接近，更容易让对方开口。",
+      "anchor": "Kadam exhaled slowly. ‘So they’re beyond reach for the moment.’ He rubbed his scar. ‘Which leaves the meditation girl. Shrishti.’ He considered it. ‘Let Ketul take that one. She’s closer to the girl’s age—more likely to get her to open up.’",
+      "start": 1118,
+      "end": 1358
+    },
+    {
+      "fact": "Shrishti 愤怒地对 Ketul 说，Jalan 被杀的消息才是让她平静的原因，并说那混蛋活该。",
+      "anchor": "‘I’ll tell you what brought me peace,’ said Shrishti, rage flooding her features. ‘The news that Jalan had been murdered. Served the bastard right.’",
+      "start": 2092,
+      "end": 2240
+    },
+    {
+      "fact": "Shrishti 回忆自己十四岁时遭 Jalan 侵害，并说还有其他女孩，他有自己的“类型”。",
+      "anchor": "‘I was fourteen. There were others too. He had a type.’",
+      "start": 3299,
+      "end": 3354
+    },
+    {
+      "fact": "Shrishti 说 Rajita 明明知情却把丑闻压了下来，为保住学校、名声与优裕生活，让这套机器继续运转。",
+      "anchor": "‘So she buried it. Whatever she knew—and she knew—she sat on it. Kept the machine running.",
+      "start": 5070,
+      "end": 5160
+    },
+    {
+      "fact": "Ketul 回来报告说问出很多，骂 Jalan 活该，然后一拳砸在墙上，压抑的怒火爆发。",
+      "anchor": "‘Lots. That sick bastard had it coming.’ She slammed her fist into the wall, her pent-up fury exploding.",
+      "start": 5492,
+      "end": 5596
+    },
+    {
+      "fact": "Kadam 提出疑问：Tina Chatterjee 自杀是因为 Jalan 的事，还是有人逼她跳下去。",
+      "anchor": "‘I wonder … That girl who died by suicide—Tina Chatterjee. Did she kill herself because of the Jalan situation? Or did someone pressurize her to jump?’",
+      "start": 7344,
+      "end": 7495
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Rajita 是 Jalan 的妻子（Ketul 问 Shrishti 她是否知情）。",
+      "anchor": "‘And his wife? Rajita. Did she know?’",
+      "start": 4342,
+      "end": 4379
+    },
+    {
+      "description": "Shrishti 说 Jalan 和 Rajita 互相憎恨，公开的恩爱夫妻形象只是表演。",
+      "anchor": "‘The two of them hated each other—everyone could see it.",
+      "start": 4481,
+      "end": 4537
+    },
+    {
+      "description": "Ketul 抱住痛哭的 Shrishti，安慰她。",
+      "anchor": "Ketul put her arms around the young girl and hugged her as she cried her heart out.",
+      "start": 2325,
+      "end": 2408
+    },
+    {
+      "description": "Sawant 给正在发火的 Ketul 倒了一杯水，小心翼翼地靠近并劝她冷静。",
+      "anchor": "Sawant filled a cup of water from a dispenser and approached the seething Ketul warily.",
+      "start": 6117,
+      "end": 6204
+    },
+    {
+      "description": "Ketul 从 Sawant 手里夺过杯子，一口气喝完。",
+      "anchor": "Ketul snatched the cup from Sawant and drained it in one gulp.",
+      "start": 6415,
+      "end": 6477
+    },
+    {
+      "description": "Ketul 因 Kadam 怀疑 Shrishti 而再次发火，Sawant 不满地看了 Kadam 一眼。",
+      "anchor": "Ketul flared up again much to Sawant’s dismay. He cast Kadam a reproachful look.",
+      "start": 6792,
+      "end": 6872
+    },
+    {
+      "description": "Ketul 恢复镇定后，讲述了整件事的来龙去脉。",
+      "anchor": "Having regained her composure, she narrated the entire sordid saga.",
+      "start": 6546,
+      "end": 6613
+    }
+  ],
+  "numbers": [
+    {
+      "value": "四个（从 Jalan 照片中确认身份的孩子）",
+      "anchor": "We’ve identified four.",
+      "start": 62,
+      "end": 84
+    },
+    {
+      "value": "一年前（Tina Chatterjee 去世）",
+      "anchor": "a year ago now",
+      "start": 645,
+      "end": 659
+    },
+    {
+      "value": "十四岁（Shrishti 被 Jalan 侵害时）",
+      "anchor": "I was fourteen.",
+      "start": 3300,
+      "end": 3315
+    },
+    {
+      "value": "六个人、横跨全州、历时一年（Kadam 所说的凶案规模）",
+      "anchor": "six people across the state over a year",
+      "start": 6990,
+      "end": 7029
+    },
+    {
+      "value": "第四个（孩子）",
+      "anchor": "‘And the fourth?’ asked Kadam.",
+      "start": 560,
+      "end": 590
+    },
+    {
+      "value": "一口（Ketul 把一杯水一饮而尽）",
+      "anchor": "in one gulp",
+      "start": 6465,
+      "end": 6476
+    },
+    {
+      "value": "两次深呼吸（Ketul 冷静下来）",
+      "anchor": "a couple of deep breaths",
+      "start": 6487,
+      "end": 6511
+    }
+  ]
+}

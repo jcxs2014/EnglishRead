@@ -1,0 +1,111 @@
+{
+  "chapter": "ch57",
+  "facts": [
+    {
+      "fact": "中文：医生对 Kadam 说 Tara Mishra 情况已稳定，可以进去见她。",
+      "anchor": "‘She is stable now. You can see her,’ the doctor told Kadam.",
+      "start": 22,
+      "end": 82
+    },
+    {
+      "fact": "中文：Sawant 打电话告知 Kadam 没有真正的眼睛被植入，并说 Kailash Jalan 与 Lalit Natrajan 也出现在标签名单上。",
+      "anchor": "‘There were no real eyes embedded, thank God,’ Sawant said. ‘Incidentally, Kailash Jalan and Lalit Natrajan were also listed in the labels.’",
+      "start": 270,
+      "end": 410
+    },
+    {
+      "fact": "中文：Tara Mishra 见到 Kadam 时往枕头里缩。",
+      "anchor": "She seemed to shrink back into her pillows at the sight of Kadam.",
+      "start": 1056,
+      "end": 1121
+    },
+    {
+      "fact": "中文：Kadam 向 Tara 说出推测：Bhavnani 是她的塔罗客户，把她介绍给供应娱乐性毒品的 Oswald Xavier。",
+      "anchor": "‘Fine. Let me tell you my theory. Bhavnani was your tarot client. He put you in touch with Oswald Xavier, who supplies recreational drugs.’",
+      "start": 1405,
+      "end": 1544
+    },
+    {
+      "fact": "中文：Tara 拧着毯子回答，Chakshumati Puja 又名 Netra Jyoti Seva。",
+      "anchor": "‘Chakshumati Puja is also known as Netra Jyoti Seva,’ replied Tara, twisting her blanket nervously.",
+      "start": 2075,
+      "end": 2174
+    },
+    {
+      "fact": "中文：Tara 反问 Kadam 是否在开玩笑，否认杀了那三人，说他们是她的大金主。",
+      "anchor": "‘You think I killed those three? They were hugely lucrative clients for me!’",
+      "start": 2853,
+      "end": 2929
+    },
+    {
+      "fact": "中文：Kadam 告诉 Tara 门外将 24/7 有警卫，说是为了保护她。",
+      "anchor": "‘By the way, there will be a guard outside your room 24/7. For your protection.’",
+      "start": 3801,
+      "end": 3881
+    },
+    {
+      "fact": "中文：Kadam 离开前转身追问 Tara 与 Yusuf Farooqui、Lalit Natrajan 的关系，并称她为 Ms Rita Sharma。",
+      "anchor": "‘What was your relationship with Yusuf Farooqui and Lalit Natrajan … Ms Rita Sharma?’",
+      "start": 4277,
+      "end": 4362
+    }
+  ],
+  "relationships": [
+    {
+      "description": "中文：Kadam 与 Shinde、Ketul 一同站在 Tara Mishra 病房外。",
+      "anchor": "He was standing with Shinde and Ketul outside Tara Mishra’s room.",
+      "start": 140,
+      "end": 205
+    },
+    {
+      "description": "中文：Bhavnani 是 Tara 的塔罗客户，并把她介绍给供娱乐性毒品的 Oswald Xavier。",
+      "anchor": "Bhavnani was your tarot client. He put you in touch with Oswald Xavier, who supplies recreational drugs.",
+      "start": 1439,
+      "end": 1543
+    },
+    {
+      "description": "中文：提到 Harry Bhavnani、Kailash Jalan、Lalit Natrajan 三对银眼的主人如今都已死亡。",
+      "anchor": "Three pairs mentioned Harry Bhavnani, Kailash Jalan and Lalit Natrajan. All the men are now dead.",
+      "start": 1733,
+      "end": 1830
+    },
+    {
+      "description": "中文：Ketul 称 Kadam 为 Baba，说是护士们把她从病房里赶出来的。",
+      "anchor": "The nurses practically pushed me out, Baba.",
+      "start": 587,
+      "end": 630
+    },
+    {
+      "description": "中文：Kadam 追问 Tara 与 Yusuf Farooqui、Lalit Natrajan 是什么关系，并称她为 Ms Rita Sharma。",
+      "anchor": "‘What was your relationship with Yusuf Farooqui and Lalit Natrajan … Ms Rita Sharma?’",
+      "start": 4277,
+      "end": 4362
+    }
+  ],
+  "numbers": [
+    {
+      "value": "中文：第 57 章",
+      "anchor": "Chapter 57",
+      "start": 0,
+      "end": 10
+    },
+    {
+      "value": "中文：三对（银眼）",
+      "anchor": "Three pairs",
+      "start": 1733,
+      "end": 1744
+    },
+    {
+      "value": "中文：数百只银眼",
+      "anchor": "hundreds of silver eyes",
+      "start": 1656,
+      "end": 1679
+    },
+    {
+      "value": "中文：24/7（全天候警卫）",
+      "anchor": "24/7",
+      "start": 3854,
+      "end": 3858
+    }
+  ]
+}

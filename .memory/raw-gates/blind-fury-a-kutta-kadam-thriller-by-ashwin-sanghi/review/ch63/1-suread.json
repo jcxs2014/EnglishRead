@@ -1,0 +1,111 @@
+{
+  "chapter": "ch63",
+  "facts": [
+    {
+      "fact": "Kadam 在 Coffee Shack 的 Bandra 门店抱怨一杯咖啡要五百卢比。",
+      "anchor": "‘Five hundred rupees for a cup of coffee!’",
+      "start": 22,
+      "end": 64
+    },
+    {
+      "fact": "Kadam 最终妥协，点了 café latte 和一块布朗尼。",
+      "anchor": "‘Fine. I’ll have a café latte and a brownie.",
+      "start": 488,
+      "end": 532
+    },
+    {
+      "fact": "Kadam 注意到一名少年掏出钞票、与服务员握手交易。",
+      "anchor": "one of the teens slide a hand into his pocket and withdraw some notes before shaking hands with the waiter",
+      "start": 1688,
+      "end": 1794
+    },
+    {
+      "fact": "服务员收起现金，警觉地环顾四周，从围裙里取出几小包东西。",
+      "anchor": "The waiter pocketed the cash, glanced around cautiously and retrieved a few sachets from his apron.",
+      "start": 1796,
+      "end": 1895
+    },
+    {
+      "fact": "Kadam 品尝自己的咖啡和布朗尼，没尝出苦味、怪味或可疑余味。",
+      "anchor": "No bitterness, no odd tang, no telltale aftertaste.",
+      "start": 2189,
+      "end": 2240
+    },
+    {
+      "fact": "Kadam 推断这家店是个幌子，另有一份从不写在菜单板上的“第二菜单”，毒品只在对暗号的熟客间手递手流通。",
+      "anchor": "It was a front with a quiet second menu that never made it onto the board.",
+      "start": 2475,
+      "end": 2549
+    },
+    {
+      "fact": "Kadam 打电话告诉 Sawant：服务员就在店内对顾客贩毒，Adhikari 肯定是借此挽回损失。",
+      "anchor": "The waiter was dealing to the customers inside the café. Adhikari was definitely using this to recoup his losses.",
+      "start": 3086,
+      "end": 3199
+    },
+    {
+      "fact": "Sawant 提到 Jalan 那边有动向，Kadam 让他发详情并表示自己马上过去。",
+      "anchor": "‘Send me the details. I’m on my way.’",
+      "start": 3571,
+      "end": 3608
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Kadam 给 Sawant 打电话汇报情况。",
+      "anchor": "he pulled out his phone and called Sawant",
+      "start": 2645,
+      "end": 2686
+    },
+    {
+      "description": "Sawant 称 Kadam 为 saheb，问他发现了什么。",
+      "anchor": "‘Didn’t expect you to be café-hopping, saheb. What did you find?’ Sawant asked.",
+      "start": 2726,
+      "end": 2805
+    },
+    {
+      "description": "服务员把毒品小袋快速交给少年一行人，他们随即离开咖啡店。",
+      "anchor": "These were handed over quickly, and the group left the café.",
+      "start": 1896,
+      "end": 1956
+    },
+    {
+      "description": "Kadam 认为这也解释了 Adhikari 生意的惊人增长。",
+      "anchor": "It also explains his phenomenal growth.",
+      "start": 3200,
+      "end": 3239
+    },
+    {
+      "description": "Kadam 问 Farooqui 是否也可能从中获利。",
+      "anchor": "‘And Farooqui? Could he have been profiting from it too?’",
+      "start": 3243,
+      "end": 3300
+    },
+    {
+      "description": "Kadam 怀疑毒品来源可能与 Xavier 或 Kunwar 有关。",
+      "anchor": "Could Xavier or Kunwar be involved?",
+      "start": 3382,
+      "end": 3417
+    },
+    {
+      "description": "Sawant 告诉 Kadam，Jalan 那条线有新动向，并邀他参与。",
+      "anchor": "There’s some movement on the Jalan front.",
+      "start": 3468,
+      "end": 3509
+    }
+  ],
+  "numbers": [
+    {
+      "value": "章号：第 63 章",
+      "anchor": "Chapter 63",
+      "start": 0,
+      "end": 10
+    },
+    {
+      "value": "一杯咖啡五百卢比",
+      "anchor": "Five hundred rupees",
+      "start": 23,
+      "end": 42
+    }
+  ]
+}

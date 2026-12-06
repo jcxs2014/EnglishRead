@@ -1,0 +1,99 @@
+{
+  "chapter": "ch60",
+  "facts": [
+    {
+      "fact": "一名男子逃进Karnala鸟类保护区的僻静空地，另一名男子紧随追杀。",
+      "anchor": "Moments later, a man crashed into the secluded clearing, running for his life. Another man followed in hot pursuit.",
+      "start": 356,
+      "end": 471
+    },
+    {
+      "fact": "埋伏的第二名猎人暗中伸脚，逃跑者被绊倒，重重摔在地上。",
+      "anchor": "He tripped on the outstretched foot and went sprawling.",
+      "start": 1075,
+      "end": 1130
+    },
+    {
+      "fact": "追兵用膝盖压住受害者后背，双手把他按平在地。",
+      "anchor": "The man felt a knee ram into his back, pinning him. Strong hands gripped his shoulders, forcing him flat.",
+      "start": 1337,
+      "end": 1442
+    },
+    {
+      "fact": "有人用装在杆子末端的钝器猛刺受害者大腿后侧（并非细针），令他一阵恐慌。",
+      "anchor": "Then came a sharp jab in the back of his thigh—not the pinch of a fine needle but something blunter, driven in on the end of a pole.",
+      "start": 1443,
+      "end": 1575
+    },
+    {
+      "fact": "猎人剜出受害者双眼装进塑料袋，交给又敬畏又厌恶的同伙。",
+      "anchor": "Depositing the eyes in a plastic bag, he handed it over to his accomplice who took it with a mix of awe and revulsion.",
+      "start": 2473,
+      "end": 2591
+    },
+    {
+      "fact": "杀手用注射器把氯化钾注入受害者手臂，受害者短暂抽搐后发生大面积心脏骤停。",
+      "anchor": "took out a vial of potassium chloride and filled a syringe with it. Moving with clinical detachment, he plunged the needle into the victim’s arm. The man spasmed briefly as he suffered a massive cardiac arrest.",
+      "start": 2611,
+      "end": 2821
+    },
+    {
+      "fact": "杀手确认受害者脉搏后起身，宣布收工：“又一个倒下了。”",
+      "anchor": "After some time, the killer checked the victim’s pulse. Satisfied, he stood. ‘We’re done here,’ he said. ‘Another one bites the dust.’",
+      "start": 2876,
+      "end": 3010
+    },
+    {
+      "fact": "同伙笑着回应，说还有更多目标等着。",
+      "anchor": "And still many more to go.",
+      "start": 3064,
+      "end": 3090
+    }
+  ],
+  "relationships": [
+    {
+      "description": "埋伏的猎人是追兵的帮手，两人合围目标。",
+      "anchor": "Another hunter had been lying in wait.",
+      "start": 990,
+      "end": 1028
+    },
+    {
+      "description": "追兵对同伙说“干得好”，二人协同施暴。",
+      "anchor": "‘Good work,’ panted his pursuer, coming up from behind.",
+      "start": 1210,
+      "end": 1265
+    },
+    {
+      "description": "猎人跨坐在已瘫痪的受害者身上，开始剜眼。",
+      "anchor": "The hunter straddled the prey and got to work.",
+      "start": 2091,
+      "end": 2137
+    },
+    {
+      "description": "同伙对杀手会心一笑，暗示将继续猎杀。",
+      "anchor": "The accomplice smiled. A wicked glint in his eye.",
+      "start": 3013,
+      "end": 3062
+    }
+  ],
+  "numbers": [
+    {
+      "value": "日期与时间：11月30日 早上6:15（原文 30 November, 6.15 a.m.）",
+      "anchor": "30 November, 6.15 a.m.",
+      "start": 22,
+      "end": 44
+    },
+    {
+      "value": "近两百种本地与迁徙鸟类",
+      "anchor": "nearly two hundred local and migratory species",
+      "start": 166,
+      "end": 212
+    },
+    {
+      "value": "章节编号：第60章",
+      "anchor": "Chapter 60",
+      "start": 0,
+      "end": 10
+    }
+  ]
+}

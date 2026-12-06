@@ -1,0 +1,111 @@
+{
+  "chapter": "ch46",
+  "facts": [
+    {
+      "fact": "卡达姆从打印件上得知皮莱在谋杀案发生当天出现在犯罪现场附近，认为此案没有巧合的余地，把纸折好塞进口袋。",
+      "anchor": "Pillai had been near a crime scene on the day of a murder. His instincts told him there was no room for coincidences in a case this twisted. He folded the paper slowly and slipped it into his pocket.",
+      "start": 69,
+      "end": 268
+    },
+    {
+      "fact": "萨万特打电话给卡达姆，请他到网络犯罪小组，说已破解从贾兰笔记本电脑里提取的加密文件夹，并希望辛德也来看。",
+      "anchor": "Can you come to the cyber cell instead? We’ve managed to crack open the encrypted folders we pulled from Jalan’s laptop",
+      "start": 531,
+      "end": 650
+    },
+    {
+      "fact": "卡达姆逐张点开照片，照片里都是穿着校服、年龄不超过十二到十五岁的女孩。",
+      "anchor": "Photo after photo opened, each featuring young girls, no older than twelve or fifteen dressed in school uniforms",
+      "start": 1308,
+      "end": 1420
+    },
+    {
+      "fact": "照片中凯拉什·贾兰紧挨着女孩们，有时把手臂搭在女孩的肩膀或腰上。",
+      "anchor": "Kailash Jalan, who claimed to champion education for the world’s children, stood close to the girls in the photos, his proximity too intimate to ignore. In some pictures, his arm rested casually on a girl’s shoulder or waist.",
+      "start": 1538,
+      "end": 1763
+    },
+    {
+      "fact": "辛德认为这些照片虽然不合适，但严格从法律上讲没有可起诉的内容。",
+      "anchor": "‘Certainly inappropriate,’ he said carefully, ‘but strictly legally, there’s nothing actionable here.",
+      "start": 2127,
+      "end": 2228
+    },
+    {
+      "fact": "萨万特难以置信地反驳，指出女孩们坐在贾兰腿上、表情痛苦，并质问若没有问题为何要把这些藏在加密文件夹里。",
+      "anchor": "‘Overly affectionate?’ Sawant shot back, incredulous. He tapped the screen. ‘These girls are sitting on his lap! Just look at their expressions! They are clearly miserable. If there was nothing wrong, why the hell did the bastard hide these in encrypted folders?’",
+      "start": 2300,
+      "end": 2563
+    },
+    {
+      "fact": "卡达姆驳回关于妻子的猜测，指出两人都有严密的不在场证明，要求萨万特提出新角度，并说凶手已领先十步。",
+      "anchor": "We’ve already established that both had airtight alibis. We need fresh ideas, Sawant. New angles. Because you can bet your ass the killer is already ten steps ahead.",
+      "start": 3278,
+      "end": 3443
+    },
+    {
+      "fact": "结尾卡达姆决定一挖到底，直到整件事崩塌，并祈祷它不会把他们活埋。",
+      "anchor": "We dig. We dig until the whole fucking thing collapses—and pray it doesn’t bury us alive.",
+      "start": 3759,
+      "end": 3848
+    }
+  ],
+  "relationships": [
+    {
+      "description": "安贾莉·沙阿与拉吉塔·贾兰是贾兰的两个妻子，萨万特怀疑她们可能联手。",
+      "anchor": "maybe the two wives, Anjali Shah and Rajita Jalan, teamed up",
+      "start": 3128,
+      "end": 3188
+    },
+    {
+      "description": "拉吉塔·贾兰如今全面掌管贾兰的生意。",
+      "anchor": "She’s now in full command of the business.",
+      "start": 3040,
+      "end": 3082
+    },
+    {
+      "description": "卡达姆指出两个妻子都有严密的不在场证明。",
+      "anchor": "both had airtight alibis",
+      "start": 3309,
+      "end": 3333
+    },
+    {
+      "description": "萨万特称辛德为「先生」，辛德是更资深的警官。",
+      "anchor": "Shinde sir should see this too.",
+      "start": 653,
+      "end": 684
+    },
+    {
+      "description": "辛德把贾兰称作学校创办人，说他对学生过分亲昵。",
+      "anchor": "It’s just a school founder being overly affectionate with students.",
+      "start": 2229,
+      "end": 2296
+    }
+  ],
+  "numbers": [
+    {
+      "value": "第 46 章",
+      "anchor": "Chapter 46",
+      "start": 0,
+      "end": 10
+    },
+    {
+      "value": "十二到十五岁",
+      "anchor": "no older than twelve or fifteen",
+      "start": 1362,
+      "end": 1393
+    },
+    {
+      "value": "十步（凶手已领先十步）",
+      "anchor": "the killer is already ten steps ahead",
+      "start": 3405,
+      "end": 3442
+    },
+    {
+      "value": "两个妻子",
+      "anchor": "the two wives, Anjali Shah and Rajita Jalan",
+      "start": 3134,
+      "end": 3177
+    }
+  ]
+}

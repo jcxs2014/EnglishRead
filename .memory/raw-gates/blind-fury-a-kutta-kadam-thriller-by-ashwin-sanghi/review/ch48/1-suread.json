@@ -1,0 +1,129 @@
+{
+  "chapter": "ch48",
+  "facts": [
+    {
+      "fact": "Sawant 低声对 Kadam 说 Subbu Pillai 架子大，并指了指他在孟买 Fort 区办公室里挂满与政客、演员、体育明星、商人合影的墙。",
+      "anchor": "‘Big ego, huh,’ Sawant whispered to Kadam, gesturing at the walls of Subbu Pillai’s office in Mumbai’s Fort area.",
+      "start": 22,
+      "end": 135
+    },
+    {
+      "fact": "Kadam 回应说，他见过许多行善者，全都有极大的自我。",
+      "anchor": "‘I’ve known many do-gooders,’ Kadam responded objectively. ‘All have massive egos.",
+      "start": 606,
+      "end": 688
+    },
+    {
+      "fact": "Subbu Pillai 笑着推门走进办公室。",
+      "anchor": "The door opened right then and Subbu Pillai walked in with a big smile.",
+      "start": 844,
+      "end": 915
+    },
+    {
+      "fact": "Kadam 说明警方正在调查 Coffee Shack 首席执行官 Tanmoy Adhikari 之死，并指出监控录像显示 Pillai 当天早晨出现在 Vasai 案发现场附近。",
+      "anchor": "‘Mr Pillai, we’re investigating the death of Tanmoy Adhikari, the CEO of Coffee Shack. The CCTV footage places you near the crime scene in Vasai that morning.",
+      "start": 1492,
+      "end": 1650
+    },
+    {
+      "fact": "Pillai 说他在 Bassein Beach 有周末小屋，用来放松、清晨散步；小屋是买给母亲的，但母亲三年前因脑膜炎去世，从未用上。",
+      "anchor": "I have a small weekend home on Bassein Beach. I use it to recharge, get away from work occasionally. When I’m there, I take early morning walks. Clears the mind. I bought it for my mother, but she never got to use it—died three years ago from meningitis.",
+      "start": 1922,
+      "end": 2176
+    },
+    {
+      "fact": "Pillai 说家长们想要正义但害怕 Jalan 的关系网，他自己则答应先建立无懈可击的案子；Jalan 被杀时他正在整理卷宗。",
+      "anchor": "‘They wanted justice, but they feared Jalan’s connections. Didn’t want to see their kids humiliated in court. I told them I’d build a watertight case before doing anything,’ Pillai said. ‘I was putting together a dossier when Jalan was killed.’",
+      "start": 3080,
+      "end": 3324
+    },
+    {
+      "fact": "Pillai 答应用助手把材料发给警方，并提醒 Jalan 虽已死、学校可能还有其他人要被起诉，要求警方保密。",
+      "anchor": "‘Of course,’ said Pillai. ‘I’ll have my assistant send it to you. Please bear in mind that although Jalan is dead, there could be others in the school who need to be prosecuted, so keep the information to yourselves.’",
+      "start": 3380,
+      "end": 3597
+    },
+    {
+      "fact": "Kadam 问 Sawant 和 Ketul 是否还有问题，两人摇头；Kadam 道谢并与 Pillai 握手告辞。",
+      "anchor": "Kadam nodded. ‘Any questions?’ he asked Sawant and Ketul, who shook their heads. ‘Well, we’ll be off then, Mr Pillai. Thank you for your time,’ he said, shaking the lawyer’s hand.",
+      "start": 3600,
+      "end": 3779
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Subbu Pillai 是律师，曾多次为弱者对抗巨头并胜诉。",
+      "anchor": "In many cases, he had fought for the underdog against giants—and won.",
+      "start": 364,
+      "end": 433
+    },
+    {
+      "description": "Pillai 称 Kadam 是他一些最大胜诉的幕后功臣，让他把 Bhau Patil 绳之以法。",
+      "anchor": "You are behind some of my biggest wins, Kadam ji. Thanks to you, I was able to put away that haraami Bhau Patil.",
+      "start": 1046,
+      "end": 1158
+    },
+    {
+      "description": "Pillai 称赞 ACP Sawant 在饼干有毒化学物案中的侦查。",
+      "anchor": "your probe into toxic chemicals in biscuits was simply brilliant, ACP Sawant.",
+      "start": 1163,
+      "end": 1240
+    },
+    {
+      "description": "Pillai 说他不认识 Kailash Jalan、Harry Bhavnani、Lalit Natrajan、Tanmoy Adhikari，只是听说过他们。",
+      "anchor": "‘Not personally. I’ve heard of them, though.",
+      "start": 2686,
+      "end": 2730
+    },
+    {
+      "description": "K.J. 学校的家长一方面想要正义，一方面害怕 Jalan 的关系网、不愿孩子在法庭上受辱。",
+      "anchor": "They wanted justice, but they feared Jalan’s connections. Didn’t want to see their kids humiliated in court.",
+      "start": 3081,
+      "end": 3189
+    },
+    {
+      "description": "Pillai 答应家长，先建立无懈可击的案子再行动。",
+      "anchor": "I told them I’d build a watertight case before doing anything",
+      "start": 3190,
+      "end": 3251
+    },
+    {
+      "description": "Sawant 对 Pillai 说，法律是地图、正义是目的地，而地图需要像他这样的领航员。",
+      "anchor": "The law is a map; justice is the destination. But the map needs a navigator like you.",
+      "start": 4000,
+      "end": 4085
+    },
+    {
+      "description": "Kadam 打趣说 Sawant 那句是 Frank Maddox 的名言。",
+      "anchor": "Great line from Frank Maddox. I must remember to use it some time",
+      "start": 4090,
+      "end": 4155
+    },
+    {
+      "description": "Pillai 也同 Sawant 握手，并感谢她在饼干案上的工作。",
+      "anchor": "He shook Sawant’s hand too.",
+      "start": 3891,
+      "end": 3918
+    },
+    {
+      "description": "Pillai 的助手将把卷宗材料发给警方。",
+      "anchor": "I’ll have my assistant send it to you.",
+      "start": 3407,
+      "end": 3445
+    }
+  ],
+  "numbers": [
+    {
+      "value": "第 48 章",
+      "anchor": "Chapter 48",
+      "start": 0,
+      "end": 10
+    },
+    {
+      "value": "三年前（Pillai 的母亲因脑膜炎去世）",
+      "anchor": "three years ago",
+      "start": 2144,
+      "end": 2159
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "chapter": "ch52",
+  "facts": [
+    {
+      "fact": "Ketul 叹着气收拾桌上的杯子，说希望这一天剩下的时间能顺利些。",
+      "anchor": "Ketul sighed and began clearing the cups lying on the table.",
+      "start": 22,
+      "end": 82
+    },
+    {
+      "fact": "Kadam 说要去警察总部（Police HQ）查 Sarla 的事，并问 Ketul 要不要一起去。",
+      "anchor": "Kadam nodded. ‘I’m heading to Police HQ to find out more about Sarla. You want to come along?’",
+      "start": 152,
+      "end": 246
+    },
+    {
+      "fact": "Kadam 出门时想起 Sarla 的脸，悔恨如风暴般涌来。",
+      "anchor": "As Kadam stepped out of his society into the morning light, Sarla’s face flashed in his mind, stirring a storm of regret.",
+      "start": 848,
+      "end": 969
+    },
+    {
+      "fact": "锤子没有砸中 Kadam 的头，而是砸中他的脖子和肩膀；剧痛顺脊柱而下，把他打得跪倒，但他仍保持清醒。",
+      "anchor": "Instead of crashing into his head, the attacker’s weapon slammed into his neck and shoulders.",
+      "start": 1475,
+      "end": 1568
+    },
+    {
+      "fact": "袭击者竟是 Sarla：她脸因愤怒而扭曲，手持锤子俯视 Kadam，腕上手镯垂着邪恶眼珠。",
+      "anchor": "Sarla stood over him; her face twisted with fury. She held a hammer in her hand, the evil eye bead on her bracelet dangling from her wrist.",
+      "start": 1717,
+      "end": 1856
+    },
+    {
+      "fact": "Sarla 拔出菜刀扑向 Kadam；Kadam 击中她手腕夺下刀，再用双臂把她钳住，她像野兽一样挣扎着想脱身。",
+      "anchor": "She stepped back, panting, and pulled out a kitchen knife from the waistband of her trousers. The blade glinted menacingly in the morning light as Sarla lunged at him. Kadam managed to disarm her with a sharp blow to her wrist and then caged her with his arms. She thrashed like a wild animal, trying to free herself.",
+      "start": 2212,
+      "end": 2529
+    },
+    {
+      "fact": "Kadam 拼命推开 Sarla；她重重倒地，头撞上水泥路，鲜血立刻从伤口渗出，染红头发并在头边积成血泊。",
+      "anchor": "In desperation, he pushed her hard, trying to put some distance between them. There was a sickening thud as Sarla fell to the ground, her head slamming into the concrete road. Immediately, blood began seeping from the wound, staining her hair and pooling around her head.",
+      "start": 3006,
+      "end": 3277
+    },
+    {
+      "fact": "Kadam 喝令出租车司机放弃警察总部，改去 Hinduja 医院。",
+      "anchor": "‘Forget Police HQ. Take me to Hinduja Hospital,’ Kadam barked.",
+      "start": 4083,
+      "end": 4145
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Ketul 是 Kadam 的女儿；Kadam 想让她振作，却不知如何开口。",
+      "anchor": "wishing he could cheer up his daughter",
+      "start": 595,
+      "end": 633
+    },
+    {
+      "description": "Sarla 袭击 Kadam：她先持锤、后拔菜刀扑向他。",
+      "anchor": "Sarla lunged at him.",
+      "start": 2359,
+      "end": 2379
+    },
+    {
+      "description": "Tara Mishra 曾预言 Kadam 身边有个持刀女人会背叛他、最大的危险近在咫尺；搏斗时这预言在 Kadam 脑中回响。",
+      "anchor": "Tara Mishra’s dark prophecy echoed in Kadam’s mind.",
+      "start": 2638,
+      "end": 2689
+    },
+    {
+      "description": "Kadam 与 Sarla 相伴多年、共历起伏，他此前从未对她动过手，如今却造成她头部流血。",
+      "anchor": "In all the years he and Sarla had spent together, through all their ups and downs, he had never raised his hand against her.",
+      "start": 3390,
+      "end": 3514
+    },
+    {
+      "description": "Kadam 对出租车司机亮出警察身份、挥锤威胁，司机只好放弃拒载。",
+      "anchor": "‘You fucking chutiya, I am the police,’ Kadam growled, picking up the hammer that had been lying on the ground and waving it for emphasis.",
+      "start": 4256,
+      "end": 4394
+    },
+    {
+      "description": "Rane 答应在 Sarla 病房外安排看守，称医院院长欠他人情、会把事压低调。",
+      "anchor": "‘Consider it done,’ Rane replied. ‘The hospital director owes me one; I’ll keep it under the radar.",
+      "start": 4811,
+      "end": 4910
+    },
+    {
+      "description": "Kadam 打电话让女儿 Ketul 立刻到 Hinduja 医院。",
+      "anchor": "Kadam called Ketul. ‘Hinduja Hospital. Now. I’ll explain later.’",
+      "start": 4659,
+      "end": 4723
+    }
+  ],
+  "numbers": [
+    {
+      "value": "第 52 章（Chapter 52）",
+      "anchor": "Chapter 52",
+      "start": 0,
+      "end": 10
+    },
+    {
+      "value": "几秒钟（seconds，搏斗持续的时间）",
+      "anchor": "the struggle was over in seconds",
+      "start": 3839,
+      "end": 3871
+    }
+  ]
+}

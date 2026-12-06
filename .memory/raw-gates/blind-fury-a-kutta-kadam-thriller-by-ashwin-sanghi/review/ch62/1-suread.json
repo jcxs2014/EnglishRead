@@ -1,0 +1,111 @@
+{
+  "chapter": "ch62",
+  "facts": [
+    {
+      "fact": "Ketul 对进门的 Kadam 说杀手又忙起来了，让他等她泡好茶再讲，然后走进厨房。",
+      "anchor": "‘Our killer’s been busy again, huh? Tell me about it after I make us some tea,’ said Ketul, walking into the kitchen.",
+      "start": 22,
+      "end": 139
+    },
+    {
+      "fact": "Kadam 疲惫地叹气，走进公寓踢掉鞋子，像背负着太多尸体一样瘫倒在沙发上，嘟囔自己太老不适合干这行。",
+      "anchor": "Kadam heaved a weary sigh as he stepped into the flat and kicked off his shoes. He slumped onto the couch like a man carrying the weight of too many bodies. ‘I’m getting too old for this shit,’ he muttered.",
+      "start": 142,
+      "end": 348
+    },
+    {
+      "fact": "Kadam 看到信息墙上新增了 Dippy Patel 的照片，沮丧地说如今有六名受害者。",
+      "anchor": "a new photo had joined the grim gallery—Dippy Patel’s. ‘Six victims now,’ he said despondently.",
+      "start": 778,
+      "end": 873
+    },
+    {
+      "fact": "Kadam 让 Ketul 找出六名受害者所有共同点，不只是朋友、熟人或家人，而是每个联系，无论多小。",
+      "anchor": "We need to find everything they had in common. Not just the obvious stuff—friends, acquaintances or family. I’m talking about every connection, no matter how small.",
+      "start": 1233,
+      "end": 1397
+    },
+    {
+      "fact": "Kadam 要求把范围想得更大，提到共同理发师、治疗师、酒店、商店、律师、神庙教堂、爱好等各类可能交集。",
+      "anchor": "Think bigger. Shared hairdressers or therapists. Did they go to the same hotels or spas? Shop at the same stores? Use the same delivery services? Common lawyers, financial advisors, cleaners, dog walkers? Clubs, temples, mosques, churches? Any volunteer work, memberships, hobbies, even obscure ones?",
+      "start": 1652,
+      "end": 1952
+    },
+    {
+      "fact": "Ketul 说如今 AI 承担大部分繁重工作，她只需要访问正确的数据库。",
+      "anchor": "These days AI does most of the heavy lifting. I just need access to the right databases.",
+      "start": 2192,
+      "end": 2280
+    },
+    {
+      "fact": "Kadam 怀疑 AI 是否可信，说它有时会变得很离谱。",
+      "anchor": "‘Are you sure you can trust it? It can go pretty wonky sometimes,’ said Kadam.",
+      "start": 2284,
+      "end": 2362
+    },
+    {
+      "fact": "结尾，Kadam 轻声自语六名受害者，并说外面已经有人在挑第七个了。",
+      "anchor": "‘Six victims,’ he said softly, almost to himself. ‘And someone out there is already picking out the seventh.’",
+      "start": 2833,
+      "end": 2942
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Rajurkar 是部分受害者的共同眼科医生。",
+      "anchor": "Rajurkar was a common eye doctor for some.",
+      "start": 1416,
+      "end": 1458
+    },
+    {
+      "description": "Tara Mishra 是部分受害者的共同灵性导师。",
+      "anchor": "Tara Mishra was a common spiritual advisor for some.",
+      "start": 1459,
+      "end": 1511
+    },
+    {
+      "description": "Yusuf Farooqui 与其中一些受害者有联系。",
+      "anchor": "Yusuf Farooqui was connected to some of them.",
+      "start": 1512,
+      "end": 1557
+    },
+    {
+      "description": "Malini Yadav 被不止一个受害者认识。",
+      "anchor": "Malini Yadav was known to more than one.",
+      "start": 1558,
+      "end": 1598
+    },
+    {
+      "description": "Xavier 和 Bhoir 也同样与多名受害者有联系。",
+      "anchor": "Same goes for Xavier and Bhoir,",
+      "start": 1599,
+      "end": 1630
+    },
+    {
+      "description": "Kadam 以被尊敬的父亲（poojya pitaji）身份反问 Ketul 这一代人怎么跟长辈说话。",
+      "anchor": "Is this how your generation speaks to their poojya pitaji?",
+      "start": 571,
+      "end": 629
+    }
+  ],
+  "numbers": [
+    {
+      "value": "六名受害者（Six victims now）",
+      "anchor": "‘Six victims now,’ he said despondently.",
+      "start": 833,
+      "end": 873
+    },
+    {
+      "value": "六名受害者（Six victims）",
+      "anchor": "‘Six victims,’ he said softly",
+      "start": 2833,
+      "end": 2862
+    },
+    {
+      "value": "第七个（seventh）",
+      "anchor": "already picking out the seventh",
+      "start": 2909,
+      "end": 2940
+    }
+  ]
+}

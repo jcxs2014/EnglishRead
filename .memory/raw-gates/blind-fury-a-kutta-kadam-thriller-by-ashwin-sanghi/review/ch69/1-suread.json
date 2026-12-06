@@ -1,0 +1,117 @@
+{
+  "chapter": "ch69",
+  "facts": [
+    {
+      "fact": "有人怒斥：一夜之间一名病人险遭杀害，另一名病人袭击护士后消失，而两人本该都在看押之下。",
+      "anchor": "On a single night, one patient almost gets killed … and another attacks a nurse and vanishes.",
+      "start": 51,
+      "end": 144
+    },
+    {
+      "fact": "萨万特举手安抚，说已下令停职那名失职者，并已全城搜捕萨尔拉。",
+      "anchor": "I’ve already ordered that idiot’s suspension. We’ve launched a citywide search for Sarla.",
+      "start": 300,
+      "end": 389
+    },
+    {
+      "fact": "卡达姆接到陌生号码来电，挂断后告诉萨万特：是泽维尔，约他在沃里堡见面。",
+      "anchor": "That was Xavier. He wants to meet me at Worli Fort.",
+      "start": 901,
+      "end": 952
+    },
+    {
+      "fact": "泽维尔先否认参与哈里·巴夫纳尼一案，随后承认已给跟踪者安排小事故，今晚不会有人打扰。",
+      "anchor": "I know you think I’m involved in the Harry Bhavnani mess, but I’m not.’\n\n\n‘Why would I suspect you?’ Kadam asked evenly.\n\n\nXavier let out a short, harsh laugh. ‘Your guy’s been tailing me like a damn shadow for days now. I can’t even take a piss without him reaching out to grab my dick. But don’t worry—he won’t bother us tonight. I arranged a little accident. Nothing serious, just enough to keep him busy.",
+      "start": 2847,
+      "end": 3255
+    },
+    {
+      "fact": "泽维尔突然挥拳打中卡达姆的脸，把他打倒在地，并在他想呼喊时双手掐住他的喉咙。",
+      "anchor": "Xavier’s eyes flashed, and suddenly his hand shot out. Before Kadam could react, a meaty fist connected with his face and he staggered back. The world spun violently as he hit the ground hard and the air exploded from his lungs. Xavier loomed over him, his face twisted with rage. Kadam opened his mouth to shout, but the younger man clamped strong hands around his throat.",
+      "start": 3893,
+      "end": 4266
+    },
+    {
+      "fact": "泽维尔的掐握突然松脱，他翻眼瘫倒在卡达姆身上；萨万特倒持手枪、枪托高举，站在两人上方。",
+      "anchor": "All of a sudden, Xavier’s grip slackened, his eyes rolled back and he collapsed on top of Kadam in a heavy heap. Kadam shoved him off and sucked in a ragged breath, coughing violently. As the fog cleared, Sawant came into focus, standing over them with his gun held backwards, the butt still raised.",
+      "start": 4638,
+      "end": 4937
+    },
+    {
+      "fact": "萨万特解释：跟踪泽维尔的警员在沃里纳卡附近被吉普车撞伤、手臂骨折，去波达尔医院前打电话通知他；他知道卡达姆独自会见泽维尔，于是火速赶来，并为迟到道歉。",
+      "anchor": "The guy tailing Xavier got hit by a jeep near Worli Naka,’ Sawant explained grimly. ‘He fractured his arm but he called me before heading to the nearby Poddar Hospital. Since I knew you were meeting Xavier alone, I rushed here as fast as I could. Sorry I was late.",
+      "start": 5123,
+      "end": 5387
+    },
+    {
+      "fact": "卡达姆起身，拍着萨万特的肩表示感谢，说再晚一步自己就是尸体，赞他时机完美。",
+      "anchor": "Kadam rose to his feet, still wheezing. He clapped Sawant on the shoulder, his grip firm with gratitude. ‘Any later, and I’d be a corpse,’ he said. ‘Your timing is fucking perfect.",
+      "start": 5391,
+      "end": 5571
+    }
+  ],
+  "relationships": [
+    {
+      "description": "萨万特称卡达姆为「Sir」，是他的下属／警队同僚。",
+      "anchor": "Sir, I understand your frustration.",
+      "start": 264,
+      "end": 299
+    },
+    {
+      "description": "佩雷拉是 Core Circuit 的经理；泽维尔联系了他，他把卡达姆的号码给了泽维尔。",
+      "anchor": "Xavier called the manager—Pereira—recently, and the guy gave him my number.",
+      "start": 1177,
+      "end": 1252
+    },
+    {
+      "description": "卡达姆当面向泽维尔列举疑点：哈里·巴夫纳尼之死、塔拉·米什拉因他供应的可卡因过量、Coffee Shack 的毒品与塔拉存货含相同比例的左旋咪唑和咖啡因、坦莫伊·阿迪卡里之死。",
+      "anchor": "From where I’m standing,’ Kadam said after a few minutes, ‘you look extremely suspicious. Harry Bhavnani dies. The same day you show up on his home CCTV. Then Tara Mishra ODs on a batch of coke that you supplied. Then my team finds that drugs at Coffee Shack have the same diluting chemicals—levamisole and caffeine—in the same proportions as Tara’s stash. Then Tanmoy Adhikari dies. If you were me, wouldn’t you suspect you?",
+      "start": 3464,
+      "end": 3889
+    },
+    {
+      "description": "泽维尔说卡达姆的人已跟踪他数日。",
+      "anchor": "Your guy’s been tailing me like a damn shadow for days now.",
+      "start": 3008,
+      "end": 3067
+    },
+    {
+      "description": "萨尔拉是全城搜捕的对象；卡达姆对萨万特说她并不认识萨尔拉，而萨尔拉很有一套。",
+      "anchor": "You don’t know her, Sawant. She’s resourceful",
+      "start": 482,
+      "end": 527
+    }
+  ],
+  "numbers": [
+    {
+      "value": "晚上 10 点（泽维尔与卡达姆约定的见面时间）",
+      "anchor": "10 p.m.",
+      "start": 1012,
+      "end": 1019
+    },
+    {
+      "value": "17 世纪（沃里堡的建造年代）",
+      "anchor": "seventeenth-century",
+      "start": 1521,
+      "end": 1540
+    },
+    {
+      "value": "2007 年（沃里堡进行小规模修复）",
+      "anchor": "2007",
+      "start": 1746,
+      "end": 1750
+    },
+    {
+      "value": "数日（卡达姆的人跟踪泽维尔的时长）",
+      "anchor": "for days now",
+      "start": 3054,
+      "end": 3066
+    },
+    {
+      "value": "几分钟（卡达姆抽电子烟、思考对策的时间）",
+      "anchor": "after a few minutes",
+      "start": 3501,
+      "end": 3520
+    }
+  ]
+}

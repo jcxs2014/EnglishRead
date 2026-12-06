@@ -1,0 +1,117 @@
+{
+  "chapter": "ch56",
+  "facts": [
+    {
+      "fact": "卡达姆因得知塔拉·米什拉吸毒过量而赶到欣杜贾医院，待在接待区。",
+      "anchor": "Kadam was in the reception area of Hinduja Hospital.",
+      "start": 107,
+      "end": 159
+    },
+    {
+      "fact": "卡达姆告诉萨万特：妻子仍在昏迷（自昨天早晨起），已从 ICU 转到私人病房，凯图尔正在床边和她说话。",
+      "anchor": "Still in a coma. Since yesterday morning. She’s out of the ICU, though. They’ve put her in a private room. Ketul is there, talking to her.",
+      "start": 338,
+      "end": 476
+    },
+    {
+      "fact": "萨万特转述医生的话：塔拉患严重低体温症，体温降到三十五度以下，心肺功能濒临衰竭，额头还有一道伤口。",
+      "anchor": "Tara had severe hypothermia—her body temperature had dropped below thirty-five degrees. Heart and respiratory system were on the verge of collapse.",
+      "start": 867,
+      "end": 1014
+    },
+    {
+      "fact": "萨万特说明策略：NDPS 罪名站不站得住不重要，只要立案，公寓就成了犯罪现场，他们就能合法地彻底搜查。",
+      "anchor": "The moment there’s a case on paper, her flat becomes a crime scene—and we get to search every inch of it, legally, before anyone can object.",
+      "start": 1744,
+      "end": 1884
+    },
+    {
+      "fact": "两人进入塔拉·米什拉位于达达尔的公寓，卡达姆想起上次来访时她的警告，并因萨万特投来探询目光而假装咳嗽。",
+      "anchor": "As they entered Tara Mishra’s apartment in Dadar, Kadam remembered his last visit and her warning to him.",
+      "start": 1978,
+      "end": 2083
+    },
+    {
+      "fact": "两人合力把书架推到一边，书架顺滑滑开，露出骇人景象。",
+      "anchor": "Together, they pushed the bookcase to the side. It slid away smoothly, leaving behind a macabre sight.",
+      "start": 3261,
+      "end": 3363
+    },
+    {
+      "fact": "书架后的整面墙上覆满数百只眼睛。",
+      "anchor": "The wall was covered with hundreds of eyes.",
+      "start": 3429,
+      "end": 3472
+    },
+    {
+      "fact": "卡达姆让萨万特立刻调一队人来，仔细检查这些银制眼睛中是否嵌有真的眼球。",
+      "anchor": "‘Then you better get a team over pronto.’",
+      "start": 4503,
+      "end": 4544
+    }
+  ],
+  "relationships": [
+    {
+      "description": "萨万特称卡达姆为 saheb（上司），向他询问近况并汇报案情。",
+      "anchor": "‘You’re here again, saheb? Spending a lot of time here, aren’t you?’ asked Sawant.",
+      "start": 22,
+      "end": 104
+    },
+    {
+      "description": "凯图尔在医院守着卡达姆昏迷的妻子，坚持和她说话。",
+      "anchor": "Ketul is there, talking to her.",
+      "start": 445,
+      "end": 476
+    },
+    {
+      "description": "塔拉·米什拉的女佣发现她昏倒在客厅，并把她送到医院。",
+      "anchor": "Her maid found her unconscious in the living room",
+      "start": 705,
+      "end": 754
+    },
+    {
+      "description": "卡达姆与萨万特两人一起逐个搜查塔拉·米什拉书房的抽屉和柜子。",
+      "anchor": "The two men methodically searched the drawers and cabinets in Tara Mishra’s study",
+      "start": 2808,
+      "end": 2889
+    },
+    {
+      "description": "哈里·巴夫纳尼的名字被写在墙上一只眼睛下面的纸条上，卡达姆把它念了出来。",
+      "anchor": "‘Harry Bhavnani,’ he read aloud.",
+      "start": 4041,
+      "end": 4073
+    }
+  ],
+  "numbers": [
+    {
+      "value": "三十五度以下（体温）",
+      "anchor": "her body temperature had dropped below thirty-five degrees",
+      "start": 895,
+      "end": 953
+    },
+    {
+      "value": "数百只（眼睛）",
+      "anchor": "The wall was covered with hundreds of eyes.",
+      "start": 3429,
+      "end": 3472
+    },
+    {
+      "value": "昨天早晨（昏迷起始时间）",
+      "anchor": "Since yesterday morning",
+      "start": 355,
+      "end": 378
+    },
+    {
+      "value": "一周之内（律师可把 NDPS 指控撤掉）",
+      "anchor": "within a week",
+      "start": 1584,
+      "end": 1597
+    },
+    {
+      "value": "可能数百只（若有真的眼球）",
+      "anchor": "there could be hundreds of them",
+      "start": 4467,
+      "end": 4498
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "chapter": "ch67",
+  "facts": [
+    {
+      "fact": "Sawant 报告 Tara 在 ICU，已镇静但情况稳定；并说事发时 Wagle 正在值守。",
+      "anchor": "‘She’s in the ICU. Sedated but stable,’ Sawant reported, fidgeting with his brass token. ‘Wagle here was on guard duty when it happened.’",
+      "start": 22,
+      "end": 159
+    },
+    {
+      "fact": "Wagle 说听到巨响后跑进房间，发现那人正用枕头试图闷死 Tara。",
+      "anchor": "‘Motha awaaz,’ Wagle explained, his words tumbling out in a rush. ‘Big … big noise. I run in … the man was trying to kill Madam with pillow.’",
+      "start": 820,
+      "end": 961
+    },
+    {
+      "fact": "Sawant 说正在检查枕头上的指纹，并分析袭击者从窗台、经未上闩的窗户进入。",
+      "anchor": "‘We’re checking for fingerprints on the pillow,’ Sawant interjected. ‘This building’s old, with plenty of access points. The windows can be opened from outside, and there’s a ledge beneath them. He must have climbed the pipes to the ledge. The window wasn’t latched, so he got in easily.’",
+      "start": 1411,
+      "end": 1699
+    },
+    {
+      "fact": "Kadam 下令把 Tara 转到安全房间、封窗、安排两名守卫，并要求登记所有访客。",
+      "anchor": "‘We can’t rule it out. Move her to a secure room. Seal the windows and post two guards. One stays, even if the other takes a break. And only authorized personnel go in or out. Keep a log of every visitor.’",
+      "start": 1994,
+      "end": 2199
+    },
+    {
+      "fact": "Kadam 认为此事不像连环杀手作案（无化学痕迹、无眼伤），更像一次有预谋的行凶，怀疑是 Yusuf Farooqui 想灭口。",
+      "anchor": "‘Unlikely,’ Kadam replied, his tone grim. ‘The MO doesn’t fit. No chemical traces, no eye injuries. This wasn’t a ritual—it was an attempted hit. My guess? Yusuf Farooqui.",
+      "start": 2269,
+      "end": 2440
+    },
+    {
+      "fact": "Tara 起初不信 Yusuf 要杀她，随后明白自己一落入警方手里就成了必须清除的累赘。",
+      "anchor": "‘It’s because you have me, isn’t it? The moment I ended up in police hands, I became a loose end.’",
+      "start": 3413,
+      "end": 3511
+    },
+    {
+      "fact": "Tara 否认为了 Yusuf 杀害自己的孩子，称那是短路引燃窗帘造成的意外。",
+      "anchor": "But the truth is, it was an accident. A short circuit.",
+      "start": 4067,
+      "end": 4121
+    },
+    {
+      "fact": "Kadam 离开后，Sarla 的脚趾和右手手指动了动，但他陷入沉思没有察觉。",
+      "anchor": "Behind him, Sarla’s big toe twitched, and the fingers on her right hand wriggled slightly. But Kadam, lost in his thoughts, didn’t notice either movement.",
+      "start": 5414,
+      "end": 5568
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Wagle 是案发时守在 Tara 病房外的警员。",
+      "anchor": "Wagle here was on guard duty when it happened.",
+      "start": 112,
+      "end": 158
+    },
+    {
+      "description": "Yusuf 是 Tara 的旧男友，正试图杀她。",
+      "anchor": "your old boyfriend has been trying to kill you",
+      "start": 3037,
+      "end": 3083
+    },
+    {
+      "description": "Yusuf 是 Tara 孩子的父亲。",
+      "anchor": "Yusuf was the father of my child.",
+      "start": 3698,
+      "end": 3731
+    },
+    {
+      "description": "Tara 在与 Dippy Patel 共事时认识 Yusuf。",
+      "anchor": "I met him when I was working with Dippy Patel.",
+      "start": 3589,
+      "end": 3635
+    },
+    {
+      "description": "Tara 承认自己曾给 Yusuf 当情妇，后来两人分开。",
+      "anchor": "Tara nodded. ‘Yes. But we realized we were too different.",
+      "start": 4759,
+      "end": 4816
+    },
+    {
+      "description": "Tara 说 Yusuf 曾保护她，给她新名字和新生活。",
+      "anchor": "Gave me everything—a new name, a new life.",
+      "start": 3302,
+      "end": 3344
+    }
+  ],
+  "numbers": [
+    {
+      "value": "two guards（两名守卫）",
+      "anchor": "post two guards",
+      "start": 2065,
+      "end": 2080
+    },
+    {
+      "value": "one person（医生只允许一人探视）",
+      "anchor": "Only one person",
+      "start": 2657,
+      "end": 2672
+    },
+    {
+      "value": "a week（Tara 原以为只去迪拜访一周）",
+      "anchor": "I had packed only for a week.",
+      "start": 4681,
+      "end": 4710
+    },
+    {
+      "value": "two years（Tara 在迪拜待了两年）",
+      "anchor": "I stayed for two years.",
+      "start": 4711,
+      "end": 4734
+    }
+  ]
+}

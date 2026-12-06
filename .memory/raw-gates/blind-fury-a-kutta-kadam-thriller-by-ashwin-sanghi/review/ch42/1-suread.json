@@ -1,0 +1,141 @@
+{
+  "chapter": "ch42",
+  "facts": [
+    {
+      "fact": "萨万特（Sawant）报告：坦莫伊·阿迪卡里今晨被杀，作案手法相同，两处注射痕、双眼被摘除。",
+      "anchor": "Murdered early this morning. Same MO",
+      "start": 105,
+      "end": 141
+    },
+    {
+      "fact": "卡达姆说，他在执法局（Enforcement Directorate）的消息来源告诉他：纳特拉詹代表优素福·法鲁基投资 Coffee Shack。",
+      "anchor": "My Enforcement Directorate source told me Natrajan had been investing in Coffee Shack on behalf of Yusuf Farooqui",
+      "start": 498,
+      "end": 611
+    },
+    {
+      "fact": "辛德（Shinde）低声说，显然有人是在按名单下手。",
+      "anchor": "working off a list",
+      "start": 883,
+      "end": 901
+    },
+    {
+      "fact": "希罗卡尔（Shirodkar）判断死亡时间在早上 5 点到 8 点之间，并解释海风延缓腐败、胰岛素依赖型糖尿病加速腐败，两者大致抵消。",
+      "anchor": "Between 5 and 8 a.m.",
+      "start": 1341,
+      "end": 1361
+    },
+    {
+      "fact": "卡达姆命萨万特调取死者的通话与短信记录，并排查坦莫伊·阿迪卡里与马利尼·亚达夫、塔拉·米什拉、德文·博伊尔、奥斯瓦尔德·泽维尔等人的关联。",
+      "anchor": "Malini Yadav, Tara Mishra, Deven Bhoir, Oswald Xavier",
+      "start": 2105,
+      "end": 2158
+    },
+    {
+      "fact": "卡达姆得知监控录像仍“在进行中”后斥责团队，并数道：现在已有四起谋杀、四具尸体，仅过去三周就有三起。",
+      "anchor": "four murders now. Four corpses. Three in just the last three weeks",
+      "start": 2874,
+      "end": 2940
+    },
+    {
+      "fact": "卡达姆说，这名凶手很少留下东西：没有指纹、没有 DNA、没有目击者。",
+      "anchor": "No fingerprints. No DNA. No witnesses.",
+      "start": 3382,
+      "end": 3420
+    },
+    {
+      "fact": "卡达姆最后判断：凶手要么是幽灵，要么受过极其狡猾的训练，他们可能根本察觉不到他靠近。",
+      "anchor": "trained so damn cunning that we might not see him coming",
+      "start": 3525,
+      "end": 3581
+    }
+  ],
+  "relationships": [
+    {
+      "description": "坦莫伊·阿迪卡里是 Coffee Shack 的 CEO。",
+      "anchor": "CEO of Coffee Shack",
+      "start": 242,
+      "end": 261
+    },
+    {
+      "description": "纳特拉詹代表优素福·法鲁基投资 Coffee Shack。",
+      "anchor": "Natrajan had been investing in Coffee Shack on behalf of Yusuf Farooqui",
+      "start": 540,
+      "end": 611
+    },
+    {
+      "description": "卡达姆在执法局（Enforcement Directorate）有消息来源。",
+      "anchor": "My Enforcement Directorate source",
+      "start": 498,
+      "end": 531
+    },
+    {
+      "description": "坦莫伊·阿迪卡里通过资金与纳特拉詹、法鲁基有牵连。",
+      "anchor": "he was tied to Natrajan and Farooqui through the money",
+      "start": 2227,
+      "end": 2281
+    },
+    {
+      "description": "卡达姆厉声喝令辛德（Shinde）。",
+      "anchor": "Kadam barked",
+      "start": 2632,
+      "end": 2644
+    },
+    {
+      "description": "辛德在卡达姆的怒视下局促不安。",
+      "anchor": "glare making him squirm",
+      "start": 2594,
+      "end": 2617
+    },
+    {
+      "description": "希罗卡尔（Shirodkar）翻着笔记，回答卡达姆关于死亡时间的问题。",
+      "anchor": "replied Shirodkar, peering into his notes",
+      "start": 1364,
+      "end": 1405
+    }
+  ],
+  "numbers": [
+    {
+      "value": "两处注射痕",
+      "anchor": "two injection marks",
+      "start": 142,
+      "end": 161
+    },
+    {
+      "value": "不到二十四小时",
+      "anchor": "less than twenty-four hours later",
+      "start": 682,
+      "end": 715
+    },
+    {
+      "value": "此前已见过两张类似照片",
+      "anchor": "seen two like it already",
+      "start": 987,
+      "end": 1011
+    },
+    {
+      "value": "死亡时间在早上 5 点到 8 点之间",
+      "anchor": "Between 5 and 8 a.m.",
+      "start": 1341,
+      "end": 1361
+    },
+    {
+      "value": "四起谋杀",
+      "anchor": "four murders now",
+      "start": 2874,
+      "end": 2890
+    },
+    {
+      "value": "四具尸体",
+      "anchor": "Four corpses",
+      "start": 2892,
+      "end": 2904
+    },
+    {
+      "value": "仅过去三周就有三起",
+      "anchor": "Three in just the last three weeks",
+      "start": 2906,
+      "end": 2940
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "chapter": "ch58",
+  "facts": [
+    {
+      "fact": "Shinde 在车上对卡达姆断言：泽维尔和布里杰什·昆瓦尔百分百卷入此案，只是还没找到证据",
+      "anchor": "Xavier and Brijesh Kunwar are one hundred per cent involved in this case",
+      "start": 23,
+      "end": 95
+    },
+    {
+      "fact": "卡达姆思虑后提出策略：既然已有尾巴暗中跟踪泽维尔而对方不知情，就反过来让泽维尔知道自己被盯着，逼他紧张出错、露出破绽",
+      "anchor": "Now we flip it. Make sure Xavier knows he’s being watched. Let him sweat.",
+      "start": 1805,
+      "end": 1878
+    },
+    {
+      "fact": "卡达姆补一句：受惊的人会跑，一跑就会留下踪迹",
+      "anchor": "Spooked people run. And when they run, they leave a trail.",
+      "start": 2152,
+      "end": 2210
+    },
+    {
+      "fact": "卡达姆问 Shinde 有没有查到受害人与巴加尔布尔警察之间的关联",
+      "anchor": "Found any links between the victims and the Bhagalpur cops?",
+      "start": 2432,
+      "end": 2491
+    },
+    {
+      "fact": "Shinde 答目前没有确凿线索：阿迪卡里一家像许多孟加拉家庭一样定居比哈尔，但坦莫伊的父亲是教师而非警察，其他受害人暂无比哈尔关联，调查尚未完成",
+      "anchor": "Tanmoy’s father was a teacher, not a cop.",
+      "start": 2664,
+      "end": 2705
+    },
+    {
+      "fact": "卡达姆让 Shinde 继续挖，说迟早会有东西浮出",
+      "anchor": "Between our shaking and your digging, hopefully something will turn up.",
+      "start": 2835,
+      "end": 2906
+    },
+    {
+      "fact": "结尾卡达姆说：在这行久了会明白，埋下的东西不会永远不见天日，关键是知道往哪里挖",
+      "anchor": "nothing stays buried forever. You just have to know where to dig.",
+      "start": 3113,
+      "end": 3178
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Shinde 是司机，开车送卡达姆回家；卡达姆坐在副驾驶",
+      "anchor": "Shinde was driving them back towards Kadam’s house",
+      "start": 394,
+      "end": 444
+    },
+    {
+      "description": "Ketul 留在医院病房陪萨尔拉，卡达姆与 Shinde 二十分钟前才离开塔拉·米什拉的病房",
+      "anchor": "Ketul staying behind to be with Sarla",
+      "start": 355,
+      "end": 392
+    },
+    {
+      "description": "Shinde 对卡达姆称“saheb”（对上司的敬称）",
+      "anchor": "You should just quit completely, saheb.",
+      "start": 695,
+      "end": 734
+    },
+    {
+      "description": "卡达姆骂 Shinde 为“gaandu”（玩笑口吻）",
+      "anchor": "It’s a muhavara, gaandu",
+      "start": 1350,
+      "end": 1373
+    },
+    {
+      "description": "Shinde 反问卡达姆的“摇树”比喻究竟何意",
+      "anchor": "But seriously, what do you mean by “shake the tree”?",
+      "start": 1626,
+      "end": 1678
+    },
+    {
+      "description": "卡达姆问 Shinde 是否已发现受害人与 Bhagalpur 警察的联系；Shinde 以头摇否定",
+      "anchor": "Shinde shook his head. ‘Nothing concrete so far.",
+      "start": 2537,
+      "end": 2585
+    },
+    {
+      "description": "Shinde 怀疑地问卡达姆是否真相信自己说的话",
+      "anchor": "You sound like you actually believe that.",
+      "start": 2973,
+      "end": 3014
+    }
+  ],
+  "numbers": [
+    {
+      "value": "一百：Shinde 称 Xavier 与 Brijesh Kunwar 百分百涉案（one hundred per cent）",
+      "anchor": "one hundred per cent",
+      "start": 53,
+      "end": 73
+    },
+    {
+      "value": "二十分钟：他们离开 Tara Mishra 的病房已二十分钟",
+      "anchor": "twenty minutes ago",
+      "start": 335,
+      "end": 353
+    },
+    {
+      "value": "第 58 章（章首编号）",
+      "anchor": "Chapter 58",
+      "start": 0,
+      "end": 10
+    }
+  ]
+}

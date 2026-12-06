@@ -1,0 +1,111 @@
+{
+  "chapter": "ch82",
+  "facts": [
+    {
+      "fact": "Kadam 正在吃早餐时，手机亮起 Shirodkar 的来电。",
+      "anchor": "Kadam was halfway through his morning kadak pav and chai when his phone lit up with Shirodkar’s name.",
+      "start": 22,
+      "end": 123
+    },
+    {
+      "fact": "Shirodkar 说两人早前都注意到穿刺伤口因注射部位不同而不同，如今觉得当时有道理，叫 Kadam 过去看。",
+      "anchor": "‘The puncture wounds. We both noticed they looked different depending on where they’d been administered.’",
+      "start": 578,
+      "end": 683
+    },
+    {
+      "fact": "Kadam 到停尸房，Shirodkar 领他径直走到 Dippy Patel 的尸体旁。",
+      "anchor": "At the morgue, Shirodkar was already waiting. He led Kadam straight to Dippy Patel’s body.",
+      "start": 1096,
+      "end": 1186
+    },
+    {
+      "fact": "Shirodkar 让 Kadam 隔着放大镜看右臂的穿刺口：很整齐、窄口径，可能是 22G 针头，直径约 0.7 毫米。",
+      "anchor": "Probably a 22G needle. Diameter’s about 0.7 mm,",
+      "start": 1597,
+      "end": 1644
+    },
+    {
+      "fact": "二人把尸体翻过来，Shirodkar 指着大腿后侧腘绳肌部位的伤口；Shirodkar 说这处更大，可能是 14G、约 2.1 毫米，兽医常用，常配 CATS。",
+      "anchor": "‘Likely a 14G. About 2.1 mm across. Used in veterinary settings—often as part of a CATS.’",
+      "start": 1906,
+      "end": 1995
+    },
+    {
+      "fact": "Shirodkar 说他重查了每份尸检：较大的穿刺多在腹部、大腿、臀部等不需精确的外科部位；他推断凶手先用 jabstick 把受害者电昏，再从容下手，且因作案地点偏僻而无压力、无目击者。",
+      "anchor": "The attacker stuns the victim first using a jabstick. Once they’re down, everything else becomes easy.",
+      "start": 2325,
+      "end": 2427
+    },
+    {
+      "fact": "Kadam 低声纠正“是他们，不是他”，被问时摇头说没什么，但脑中飞转。",
+      "anchor": "‘They, not he,’ he muttered under his breath.",
+      "start": 2550,
+      "end": 2595
+    },
+    {
+      "fact": "Kadam 想到可能是兽医或能接触兽医级设备的人，并自问 Ursekar 是否在跟 Subbu Pillai 合作、为什么。",
+      "anchor": "Could Ursekar be working with Subbu Pillai? If so, why?",
+      "start": 2740,
+      "end": 2795
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Shirodkar 是脾气暴躁的验尸官，Kadam 在 Dippy Patel 的案发现场见过他。",
+      "anchor": "the crabby examiner at Dippy Patel’s crime scene",
+      "start": 212,
+      "end": 260
+    },
+    {
+      "description": "Kadam 早先已让 Ketul 去查嫌疑人与受害者之间（超出显而易见之外的）关联；Ketul 说自己走神了，现在就着手查。",
+      "anchor": "Remember I’d asked you to dig into any possible links between the suspects and victims—beyond the obvious ones?",
+      "start": 847,
+      "end": 958
+    },
+    {
+      "description": "Dippy Patel 没有近亲，没人急着认领他的遗体。",
+      "anchor": "No next of kin.",
+      "start": 1244,
+      "end": 1259
+    },
+    {
+      "description": "Dippy Patel 手下多在对其机构的突袭中被抓。",
+      "anchor": "Most of his crew got picked up in the raid on his agency.",
+      "start": 1260,
+      "end": 1317
+    },
+    {
+      "description": "Kadam 怀疑 Ursekar 可能与 Subbu Pillai 合作。",
+      "anchor": "Could Ursekar be working with Subbu Pillai?",
+      "start": 2740,
+      "end": 2783
+    }
+  ],
+  "numbers": [
+    {
+      "value": "针头规格 22G",
+      "anchor": "22G needle",
+      "start": 1608,
+      "end": 1618
+    },
+    {
+      "value": "直径 0.7 mm",
+      "anchor": "0.7 mm",
+      "start": 1637,
+      "end": 1643
+    },
+    {
+      "value": "针头规格 14G",
+      "anchor": "14G",
+      "start": 1916,
+      "end": 1919
+    },
+    {
+      "value": "直径 2.1 mm",
+      "anchor": "2.1 mm",
+      "start": 1927,
+      "end": 1933
+    }
+  ]
+}

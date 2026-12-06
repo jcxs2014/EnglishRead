@@ -1,0 +1,117 @@
+{
+  "chapter": "ch35",
+  "facts": [
+    {
+      "fact": "Ketul 乘火车抵达 Panvel 县的 Mohape 站，出站后拦下一辆机动三轮车。",
+      "anchor": "The train screeched to a stop at Mohape station in Panvel district.",
+      "start": 22,
+      "end": 89
+    },
+    {
+      "fact": "三轮车司机称计价器坏了并报高价；Ketul 还价到比报价低 25%，司机爽快答应，她随即后悔没砍到低 50%。",
+      "anchor": "The driver claimed his meter wasn’t working and quoted a high fare. Ketul countered with a rate that was twenty-five per cent lower.",
+      "start": 322,
+      "end": 454
+    },
+    {
+      "fact": "三轮车司机说医院很有名、治疗全免费，连手术也不收钱；他母亲的白内障就是那里的医生免费治好的。",
+      "anchor": "My mother had gone almost blind because of cataract. What could a poor man like me have done? But a doctor there fixed her eyes, at no cost to me.",
+      "start": 979,
+      "end": 1125
+    },
+    {
+      "fact": "在医院，Ketul 自称 Sneha Patil，与眼科医生 Piyush Rajurkar 预约就诊。",
+      "anchor": "I’m Sneha Patil. I have an appointment with Dr Piyush Rajurkar.",
+      "start": 1729,
+      "end": 1792
+    },
+    {
+      "fact": "问诊时 Ketul 在托盘里看到一把勺形不锈钢摘眼器械（enucleation spoon）。",
+      "anchor": "Her eyes landed on a polished spoon-shaped steel tool tucked into a tray beside a stack of sealed surgical packs—an enucleation spoon.",
+      "start": 2354,
+      "end": 2488
+    },
+    {
+      "fact": "趁 Rajurkar 转身在翻页板上讲解，Ketul 用前臂挪动托盘、把勺子揣进手提包并扣好包。",
+      "anchor": "Quick as breath, she slipped it in her handbag and snapped it shut.",
+      "start": 2882,
+      "end": 2949
+    },
+    {
+      "fact": "Rajurkar 讲解角膜移植，称供体必须在死亡后六小时内取下角膜。",
+      "anchor": "The only condition is the donor should have died no more than six hours before collection",
+      "start": 3656,
+      "end": 3745
+    },
+    {
+      "fact": "回程三轮车上，Ketul 读出勺子型号 G18-346，惊觉它与 Lalit Natrajan 被残害尸体旁发现的那款相同。",
+      "anchor": "She read the model number: G18-346. Her breath caught. It was the same model that had been found beside Lalit Natrajan’s mutilated body.",
+      "start": 4259,
+      "end": 4395
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Ketul 以 Sneha Patil 为化名，假扮成患者。",
+      "anchor": "I’m Sneha Patil.",
+      "start": 1729,
+      "end": 1745
+    },
+    {
+      "description": "Dr Piyush Rajurkar 是医院的眼科医生，为假扮成 Sneha Patil 的 Ketul 看诊。",
+      "anchor": "I have an appointment with Dr Piyush Rajurkar.",
+      "start": 1746,
+      "end": 1792
+    },
+    {
+      "description": "Ketul 与 Kadam 是同伴，她心想两人都需要运气，且原因与 Rajurkar 所想不同。",
+      "anchor": "She and Kadam needed luck, but not for the reasons Rajurkar thought.",
+      "start": 4114,
+      "end": 4182
+    },
+    {
+      "description": "三轮车司机的母亲是白内障患者，曾被医院医生免费治好眼睛。",
+      "anchor": "My mother had gone almost blind because of cataract.",
+      "start": 979,
+      "end": 1031
+    },
+    {
+      "description": "被偷的勺子与 Lalit Natrajan 被残害的尸体旁发现的器械同型号，暗示二者有关联。",
+      "anchor": "It was the same model that had been found beside Lalit Natrajan’s mutilated body.",
+      "start": 4314,
+      "end": 4395
+    }
+  ],
+  "numbers": [
+    {
+      "value": "还价比司机报价低百分之二十五（twenty-five per cent lower）",
+      "anchor": "twenty-five per cent lower",
+      "start": 427,
+      "end": 453
+    },
+    {
+      "value": "她后悔没有砍到低百分之五十（fifty per cent lower）",
+      "anchor": "fifty per cent lower",
+      "start": 538,
+      "end": 558
+    },
+    {
+      "value": "角膜移植十例中有九例视力完全恢复（nine out of ten cases）",
+      "anchor": "nine out of ten cases",
+      "start": 2268,
+      "end": 2289
+    },
+    {
+      "value": "捐赠者死亡后六小时内必须取角膜（no more than six hours before collection）",
+      "anchor": "no more than six hours before collection",
+      "start": 3705,
+      "end": 3745
+    },
+    {
+      "value": "摘眼勺的型号编号 G18-346",
+      "anchor": "G18-346",
+      "start": 4286,
+      "end": 4293
+    }
+  ]
+}

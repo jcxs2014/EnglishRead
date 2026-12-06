@@ -1,0 +1,165 @@
+{
+  "chapter": "ch30",
+  "facts": [
+    {
+      "fact": "第二天，众人回到 Rane 的办公室，Farooqui 的名字仍悬在彼此之间。",
+      "anchor": "They were back in Rane’s office the next day, Farooqui’s name still hanging between them.",
+      "start": 22,
+      "end": 111
+    },
+    {
+      "fact": "Rane 让 PA Bhalerao 去取 Salman Haider 的档案。",
+      "anchor": "‘Only one name comes to mind. Arrey, Bhalerao! Get Salman Haider’s file,’ he barked to his PA.",
+      "start": 537,
+      "end": 631
+    },
+    {
+      "fact": "Shinde 说 Haider 身上有 Look-Out Circular，不可能逃出国，只能躲在国内。",
+      "anchor": "There’s a Look-Out Circular against him. He can’t have fled the country … must be hiding here only.",
+      "start": 1192,
+      "end": 1291
+    },
+    {
+      "fact": "Kadam 请 Rane 帮忙撤掉 LOC：他需要一根可悬在 Haider 面前的胡萝卜，并希望 Haider 能出行后会去联系 Farooqui。",
+      "anchor": "‘I need a carrot to dangle before him,’ said Kadam. ‘Besides, if Haider can travel again, he’ll probably try to contact Farooqui. That could help us.’",
+      "start": 1590,
+      "end": 1740
+    },
+    {
+      "fact": "Marine Drive 公寓的保安告诉 Kadam，Haider 已几个月不见人，公寓上锁。",
+      "anchor": "‘Haan, but haven’t seen him in months. Flat is locked.’",
+      "start": 2209,
+      "end": 2264
+    },
+    {
+      "fact": "在 Panvel 农舍，一只手的手刀边缘劈在 Kadam 耳下的脖颈上。",
+      "anchor": "The edge of a hand slammed into his neck just below the ear.",
+      "start": 4577,
+      "end": 4637
+    },
+    {
+      "fact": "Haider 用一把快刀割断了 Kadam 的绳索。",
+      "anchor": "He used a sharp knife to cut Kadam’s bonds.",
+      "start": 6500,
+      "end": 6543
+    },
+    {
+      "fact": "Haider 告诉 Kadam：几年前 Natrajan 的银行濒临倒闭，他四处求助无果，最后向 Farooqui 拿钱，但付出了代价。",
+      "anchor": "‘A few years ago, Natrajan’s bank was about to go bust. He went from doorstep to doorstep, begging for help. No luck. Finally, in desperation, he went to Farooqui. He got his money, but at a price.’",
+      "start": 9051,
+      "end": 9249
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Salman Haider 曾是 Farooqui 哈瓦拉网络的一员、其关键人物，但警方从未能证实。",
+      "anchor": "Haider used to be part of Farooqui’s hawala network—one of his key guys, but we could never prove it.",
+      "start": 702,
+      "end": 803
+    },
+    {
+      "description": "Chowpatty 是 Kadam 最信任的线人；除 Ketul 外无人知道这个线人，连 Rane 也不知道。",
+      "anchor": "He phoned his most trusted informant. Apart from Ketul, no one knew about this source, not even Rane.",
+      "start": 2708,
+      "end": 2809
+    },
+    {
+      "description": "Chowpatty 原是孟买黑社会的小角色，Kadam 曾帮他撤掉一桩可能让他长期入狱的案子；他因爱吃 bhelpuri 而得名。",
+      "anchor": "He had been a small timer in Mumbai’s underworld and Kadam had done him a huge favour by getting charges dropped on a case that could have sent him to prison for a long time. They called him Chowpatty on account of his penchant for bhelpuri.",
+      "start": 2810,
+      "end": 3051
+    },
+    {
+      "description": "Haider 认出了 Kadam 就是传说中的「Kutta Kadam」。",
+      "anchor": "The legendary Kutta Kadam himself!",
+      "start": 6233,
+      "end": 6267
+    },
+    {
+      "description": "Salman Haider 坐在另一张扶手椅上抽水烟，Kadam 被绑在对面。",
+      "anchor": "Salman Haider was sitting in the other armchair, smoking a hookah.",
+      "start": 5519,
+      "end": 5585
+    },
+    {
+      "description": "Kadam 的梦里，Aryan 的脸变成了 Sarla 的脸。",
+      "anchor": "Suddenly, Aryan’s face turned into Sarla’s.",
+      "start": 4860,
+      "end": 4903
+    },
+    {
+      "description": "Farooqui 是黑手党与政客存放脏钱的台面，他施压 Natrajan 用其银行洗这些钱。",
+      "anchor": "Farooqui is a front for the mafia and netas who park their dirty cash with him. He began pressuring Natrajan to use his bank to launder this tainted money.",
+      "start": 9309,
+      "end": 9464
+    },
+    {
+      "description": "Kadam 向 Haider 提出交换：他有高层关系，Haider 帮他、他就帮 Haider。",
+      "anchor": "‘I have friends in high places. You help me—I’ll help you,’ said Kadam.",
+      "start": 8642,
+      "end": 8713
+    }
+  ],
+  "numbers": [
+    {
+      "value": "第 30 章（章号）",
+      "anchor": "Chapter 30",
+      "start": 0,
+      "end": 10
+    },
+    {
+      "value": "次日（the next day）",
+      "anchor": "the next day",
+      "start": 54,
+      "end": 66
+    },
+    {
+      "value": "几分钟后（Minutes later）",
+      "anchor": "Minutes later",
+      "start": 634,
+      "end": 647
+    },
+    {
+      "value": "一年（for a year）",
+      "anchor": "for a year",
+      "start": 876,
+      "end": 886
+    },
+    {
+      "value": "一打、约十二处（a dozen places）",
+      "anchor": "A dozen places that we know of",
+      "start": 1798,
+      "end": 1828
+    },
+    {
+      "value": "一小时后（An hour later）",
+      "anchor": "An hour later",
+      "start": 1973,
+      "end": 1986
+    },
+    {
+      "value": "几个月前（a few months ago）",
+      "anchor": "a few months ago",
+      "start": 2378,
+      "end": 2394
+    },
+    {
+      "value": "三天没刮的胡茬（three-day stubble）",
+      "anchor": "three-day stubble",
+      "start": 5625,
+      "end": 5642
+    },
+    {
+      "value": "五十出头（early fifties）",
+      "anchor": "in his early fifties",
+      "start": 5649,
+      "end": 5669
+    },
+    {
+      "value": "几年前（A few years ago）",
+      "anchor": "A few years ago",
+      "start": 9052,
+      "end": 9067
+    }
+  ]
+}

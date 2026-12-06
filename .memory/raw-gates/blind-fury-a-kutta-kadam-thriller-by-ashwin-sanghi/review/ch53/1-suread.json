@@ -1,0 +1,105 @@
+{
+  "chapter": "ch53",
+  "facts": [
+    {
+      "fact": "中文：Kadam 在医院走廊来回踱步，Ketul 坐在长椅上闭眼祈祷，手里紧握吊坠、嘴唇无声地动。",
+      "anchor": "Kadam paced up and down the hospital corridor.",
+      "start": 22,
+      "end": 68
+    },
+    {
+      "fact": "中文：ICU 的 Dr Advani 出来告诉两人：Sarla 已陷入昏迷，何时醒来无法确定；已稳定病情并完成扫描，因损伤在血管本身，手术帮不上，只能支持治疗并等待。",
+      "anchor": "She’s gone into a coma. Can’t say for sure when she’ll come out of it. We’ve stabilized her and run the scans. Surgery won’t help here—the damage is to the vessel itself.",
+      "start": 497,
+      "end": 667
+    },
+    {
+      "fact": "中文：Kadam 问是否头部受击所致；医生回答创伤本身临床意义不大，关键是原先脆弱的血管，钝力在受击处促成了血栓，并称这种血管问题常见于有可卡因使用史的人。",
+      "anchor": "No, the traumatic impact was clinically minor. The underlying issue was a weakened blood vessel, likely due to pre-existing vascular fragility. The blunt force precipitated thrombus formation at the site. Such vascular compromise is frequently observed in individuals with a history of cocaine use",
+      "start": 904,
+      "end": 1201
+    },
+    {
+      "fact": "中文：医生用通俗的话说明：她脑血管本就脆弱，撞到头时形成了血块。",
+      "anchor": "she probably already had a weakened blood vessel in her brain. That seems to have created a clot when she banged her head,",
+      "start": 1299,
+      "end": 1421
+    },
+    {
+      "fact": "中文：医生说明昏迷治疗方案：经 Riles 给予药物和营养、密切监护；若脑肿胀造成进一步压迫，再考虑手术。",
+      "anchor": "We’ll give her medicines and nutrition through Riles and monitor her closely.",
+      "start": 1733,
+      "end": 1810
+    },
+    {
+      "fact": "中文：Kadam 进入 ICU，看到 Sarla 头缠绷带躺在床上，胸口贴着 ECG 电极并连着多参数监护仪、颅内压监测导管和输液泵等设备。",
+      "anchor": "Sarla was lying in bed, her head swathed in bandages.",
+      "start": 2840,
+      "end": 2893
+    },
+    {
+      "fact": "中文：Kadam 含泪离开 ICU，坐到长椅上，捂着脸自责「这都是我的错」。",
+      "anchor": "‘This is all my fault,’ he said bitterly.",
+      "start": 3601,
+      "end": 3642
+    },
+    {
+      "fact": "中文：Kadam 最后的念头：就算她曾试图杀我，我也许活该。",
+      "anchor": "So what if she tried to kill me? I probably deserved it.",
+      "start": 4088,
+      "end": 4144
+    }
+  ],
+  "relationships": [
+    {
+      "description": "中文：Ketul 是 Kadam 的女儿（原文写 her father’s face）。",
+      "anchor": "Ketul saw the guilt and agony on her father’s face.",
+      "start": 2723,
+      "end": 2774
+    },
+    {
+      "description": "中文：Dr Advani 是 Sarla 的主治医生，Kadam 与 Ketul 以病人家属身份向他询问病情。",
+      "anchor": "‘Dr Advani? We’re the patient’s family. How is she now?’ asked Kadam.",
+      "start": 359,
+      "end": 428
+    },
+    {
+      "description": "中文：Kadam 曾推倒 Sarla；他自责若没有推她、她也没有摔倒，血栓就不会形成。",
+      "anchor": "If I hadn’t pushed her and she hadn’t fallen, the clot wouldn’t have formed.",
+      "start": 3790,
+      "end": 3866
+    },
+    {
+      "description": "中文：据 Ketul 说，Sarla 当时试图杀 Kadam，而 Kadam 的行为纯属自卫。",
+      "anchor": "You were acting purely in self-defence. She was the one trying to kill you.",
+      "start": 3900,
+      "end": 3975
+    },
+    {
+      "description": "中文：Ketul 搂住 Kadam 的肩膀安慰他。",
+      "anchor": "Ketul put her arm around his shoulders.",
+      "start": 3645,
+      "end": 3684
+    }
+  ],
+  "numbers": [
+    {
+      "value": "中文：第 53 章（Chapter 53）",
+      "anchor": "Chapter 53",
+      "start": 0,
+      "end": 10
+    },
+    {
+      "value": "中文：一次一人探视（One at a time）",
+      "anchor": "One at a time.",
+      "start": 2539,
+      "end": 2553
+    },
+    {
+      "value": "中文：探视不超过五分钟（Not more than five minutes）",
+      "anchor": "Not more than five minutes",
+      "start": 2554,
+      "end": 2580
+    }
+  ]
+}

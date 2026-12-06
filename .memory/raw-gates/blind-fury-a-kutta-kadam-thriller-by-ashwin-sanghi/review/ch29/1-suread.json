@@ -1,0 +1,117 @@
+{
+  "chapter": "ch29",
+  "facts": [
+    {
+      "fact": "中文：Kadam 在 Police Gymkhana 向食堂服务员 Vishnu 问好，并问他女儿是否考上了 IIT。",
+      "anchor": "‘Tu kasa aahes, Vishnu?’ Kadam greeted the canteen attendant at Police Gymkhana with a warm smile. ‘And how’s that genius daughter of yours? Has she cracked IIT yet?’",
+      "start": 22,
+      "end": 188
+    },
+    {
+      "fact": "中文：Vishnu 说女儿今年将参加考试、但愿能考上，并端上两杯茶和一盘饼干。",
+      "anchor": "She’ll sit for the exam this year. God willing, she’ll make it.’ He set two cups of tea and a plate of biscuits on the table.",
+      "start": 214,
+      "end": 339
+    },
+    {
+      "fact": "中文：Sawant 向 Kadam 透露 Lalit Natrajan 与 Kailash Jalan 有商业往来。",
+      "anchor": "Lalit Natrajan had business dealings with Kailash Jalan",
+      "start": 763,
+      "end": 818
+    },
+    {
+      "fact": "中文：Sawant 说 Jalan 扩张学校生意时遇上新冠疫情，资产负债表转红，家长推迟入学。",
+      "anchor": "Jalan was expanding his school business. But then Covid hit and the balance sheet turned red. Parents deferred admissions",
+      "start": 1014,
+      "end": 1135
+    },
+    {
+      "fact": "中文：Sawant 说 Natrajan 为 Jalan 拉来新一轮投资人，并从皮包里取出向公司注册处提交的表格副本交给 Kadam。",
+      "anchor": "Natrajan arranged a new round of investors for Jalan,’ said Sawant. He reached into his leather bag, pulled out a set of papers and offered it to Kadam. ‘These are copies of forms filed with the Registrar of Companies.’",
+      "start": 1364,
+      "end": 1583
+    },
+    {
+      "fact": "中文：Sawant 指着表格上的条目说，投资方是总部在迪拜的 YFH（Yusuf Farooqui Holdings），Farooqui 是黑帮资金的白手套。",
+      "anchor": "It’s a company called YFH—Yusuf Farooqui Holdings, based out of Dubai. Farooqui was … is a front for mafia money.",
+      "start": 2023,
+      "end": 2136
+    },
+    {
+      "fact": "中文：Kadam 轻声吹口哨，问 Sawant 是否认为 Natrajan 与黑社会有牵连、Jalan 和 Natrajan 的死是被雇凶杀害（hits）。",
+      "anchor": "Kadam whistled softly. ‘Are you saying Natrajan was mixed up with the underworld? You think Jalan’s and Natrajan’s deaths were hits?’",
+      "start": 2140,
+      "end": 2273
+    },
+    {
+      "fact": "中文：Kadam 说必须尽快找到联系，因为此刻外面有人还不知道自己就是下一个目标。",
+      "anchor": "‘Well, we need to find it fast,’ said Kadam. ‘Because right now, someone out there has no idea they’re next.’",
+      "start": 2627,
+      "end": 2736
+    }
+  ],
+  "relationships": [
+    {
+      "description": "中文：Vishnu 是 Police Gymkhana 的食堂服务员，Kadam 向他问好。",
+      "anchor": "Kadam greeted the canteen attendant at Police Gymkhana with a warm smile",
+      "start": 47,
+      "end": 119
+    },
+    {
+      "description": "中文：Sawant 是 ACP（助理警务处长）。",
+      "anchor": "he looked at the ACP over the rim of the saucer",
+      "start": 913,
+      "end": 960
+    },
+    {
+      "description": "中文：Lalit Natrajan 与 Kailash Jalan 有商业往来。",
+      "anchor": "Lalit Natrajan had business dealings with Kailash Jalan",
+      "start": 763,
+      "end": 818
+    },
+    {
+      "description": "中文：Natrajan 为 Jalan 安排了新一轮投资人。",
+      "anchor": "Natrajan arranged a new round of investors for Jalan",
+      "start": 1364,
+      "end": 1416
+    },
+    {
+      "description": "中文：YFH（Yusuf Farooqui Holdings）是 Yusuf Farooqui 名下、总部设在迪拜的公司；Farooqui 是黑帮资金的白手套。",
+      "anchor": "It’s a company called YFH—Yusuf Farooqui Holdings, based out of Dubai. Farooqui was … is a front for mafia money.",
+      "start": 2023,
+      "end": 2136
+    },
+    {
+      "description": "中文：Bhavnani 在宝莱坞工作，Sawant 说黑帮与电影业是老交情。",
+      "anchor": "‘Bhavnani worked in Bollywood. Mafia ani pikcharanche juni maitree aahey,’ said Sawant.",
+      "start": 2442,
+      "end": 2529
+    }
+  ],
+  "numbers": [
+    {
+      "value": "中文：两杯茶和一盘饼干（two cups of tea and a plate of biscuits）",
+      "anchor": "two cups of tea and a plate of biscuits",
+      "start": 286,
+      "end": 325
+    },
+    {
+      "value": "中文：几分钟（a couple of minutes）",
+      "anchor": "chatted for a couple of minutes",
+      "start": 359,
+      "end": 390
+    },
+    {
+      "value": "中文：几分钟（a couple of minutes）",
+      "anchor": "It only takes a couple of minutes",
+      "start": 504,
+      "end": 537
+    },
+    {
+      "value": "中文：今年（this year，女儿参加考试）",
+      "anchor": "sit for the exam this year",
+      "start": 221,
+      "end": 247
+    }
+  ]
+}

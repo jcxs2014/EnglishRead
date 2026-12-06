@@ -1,0 +1,93 @@
+{
+  "chapter": "ch41",
+  "facts": [
+    {
+      "fact": "一对年轻情侣坐在瓦赛堡垒残破的城墙上。",
+      "anchor": "The couple sat on the crumbling ramparts of Vasai Fort",
+      "start": 175,
+      "end": 229
+    },
+    {
+      "fact": "年轻女子假装不情愿地答应只接吻，并让男孩把手放规矩点。",
+      "anchor": "Okay. But only kissing. Keep your hands to yourself.",
+      "start": 119,
+      "end": 171
+    },
+    {
+      "fact": "男孩把手移向女孩胸口，她笑着拍开他。",
+      "anchor": "his hand moved towards her breast. She giggled, swatting him away",
+      "start": 870,
+      "end": 935
+    },
+    {
+      "fact": "微风转向，一股刺鼻而异常的臭味飘来。",
+      "anchor": "A sharp, pungent odour cut through the salty air, acrid and wrong.",
+      "start": 1438,
+      "end": 1504
+    },
+    {
+      "fact": "两人循着臭味绕过苔藓覆盖的墙，夕阳余光照出了臭味来源，女孩惊呼后退。",
+      "anchor": "As they rounded a moss-covered wall, the last light of the day revealed the source of the stench.",
+      "start": 1928,
+      "end": 2025
+    },
+    {
+      "fact": "一具尸体瘫靠在石头上；眼睛已被挖走，只剩空洞的眼窝，边缘结着血痂。",
+      "anchor": "The eyes were gone, replaced by hollow pits that seemed to stare into an endless void.",
+      "start": 2315,
+      "end": 2401
+    },
+    {
+      "fact": "女孩抓着男孩的手臂，声音发颤地问他遭遇了什么。",
+      "anchor": "What … what happened to him?",
+      "start": 2735,
+      "end": 2763
+    },
+    {
+      "fact": "男孩拽着女孩飞速逃离、无视她的抗议，并放声大喊“Run!”。",
+      "anchor": "He sped away, dragging her along, ignoring her protests. ‘Run,’ he yelled at the top of his lungs. ‘Run!’",
+      "start": 3158,
+      "end": 3263
+    }
+  ],
+  "relationships": [
+    {
+      "description": "年轻女子与年轻男子是一对坐在瓦赛堡垒城墙上的情侣。",
+      "anchor": "The couple sat on the crumbling ramparts of Vasai Fort",
+      "start": 175,
+      "end": 229
+    },
+    {
+      "description": "女孩抓着男孩的手臂。",
+      "anchor": "The girl clutched the boy’s arm",
+      "start": 2680,
+      "end": 2711
+    },
+    {
+      "description": "男孩在女孩耳边凑近，轻轻啃咬她的耳垂。",
+      "anchor": "Leaning in, he brought his lips to her ear and began nibbling gently along the lobe.",
+      "start": 988,
+      "end": 1072
+    },
+    {
+      "description": "男孩粗暴地抓住女孩的手。",
+      "anchor": "He roughly grabbed the girl’s hand.",
+      "start": 3057,
+      "end": 3092
+    }
+  ],
+  "numbers": [
+    {
+      "value": "11 月 23 日傍晚 6 点",
+      "anchor": "23 November, 6 p.m.",
+      "start": 22,
+      "end": 41
+    },
+    {
+      "value": "第 41 章",
+      "anchor": "Chapter 41",
+      "start": 0,
+      "end": 10
+    }
+  ]
+}

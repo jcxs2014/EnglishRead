@@ -1,0 +1,141 @@
+{
+  "chapter": "ch47",
+  "facts": [
+    {
+      "fact": "次日早晨，Kadam、Ketul 与 Sawant 来到 Coffee Shack 的 Powai 总部。",
+      "anchor": "The next morning found Kadam, Ketul and Sawant at Coffee Shack’s Powai headquarters.",
+      "start": 22,
+      "end": 106
+    },
+    {
+      "fact": "Sawant 对前台表明孟买警方身份，要求见 Sejal Savani。",
+      "anchor": "‘Mumbai Police. We’re here to meet Sejal Savani,’ said Sawant.",
+      "start": 109,
+      "end": 171
+    },
+    {
+      "fact": "Lata 带三人到装有人脸识别扫描器的玻璃门前；她看向镜头，绿灯一闪，门打开，露出铺地毯的走廊。",
+      "anchor": "Lata led the three of them to a glass door fitted with a facial-recognition scanner. She glanced into the lens, a light blinked green and the door swung open, revealing a plush carpeted corridor.",
+      "start": 1021,
+      "end": 1216
+    },
+    {
+      "fact": "Sejal 否认 Tanmoy 有敌人，称他帮很多人找到第一份工作，员工都很崇敬他。",
+      "anchor": "‘Enemies? Tanmoy? No way. He helped so many people get their first jobs. The staff worshipped him.’",
+      "start": 2316,
+      "end": 2415
+    },
+    {
+      "fact": "提到 Farooqui 的公司时 Sejal 微微失色又迅速恢复；她说董事会成员各有强烈观点，部分人担忧大额外资助需严格政府报备，但 Tanmoy 最终说服了他们。",
+      "anchor": "The mention of Farooqui’s company made Sejal blanch ever so slightly, but she recovered quickly, smoothing her expression. ‘Our board is made up of intelligent people with strong views,’ she said, her tone measured. ‘Yes, some members had concerns. Large amounts of foreign funding require strict government reporting, and not everyone was comfortable with the scrutiny. But you need capital to grow. Tanmoy eventually convinced them.’",
+      "start": 2681,
+      "end": 3116
+    },
+    {
+      "fact": "Kadam 摸着伤疤、直觉她有所隐瞒，以搜查令要求看 Tanmoy 的办公室；Sejal 抓紧扶手、指节发白，随后同意让 Lata 带路，并说自那以后没动过任何东西。",
+      "anchor": "Kadam rubbed his scar, his gut telling him she was holding something back. ‘We’d like to see his office. We have a search warrant.’\n\n\nSejal tensed, her knuckles whitening slightly as she gripped the armrest of her chair. ‘Of course,’ she said after a moment. ‘Lata will show you. We haven’t touched anything since …’ She trailed off, her voice choking. ‘It felt wrong to disturb it.’",
+      "start": 3414,
+      "end": 3797
+    },
+    {
+      "fact": "Ketul 在 Tanmoy 的办公室拿起桌上的银色时钟，翻过来指出刻字；Kadam 读出‘时间宝贵，把握每一秒，爱你的 Sejal’。",
+      "anchor": "‘Maybe more than you think,’ Ketul said, picking up a silver clock from the desk. She turned it over and pointed to an engraving.\n\n\n‘Time is precious. Make every second count. With love, Sejal,’ Kadam read aloud.",
+      "start": 4308,
+      "end": 4520
+    },
+    {
+      "fact": "结尾 Kadam 总结：五名死者是外科医生、学校创办人、演员、银行家和咖啡企业家，表面毫无共同点，但有人非要他们每个人都死并取走眼睛，他仍说不出原因。",
+      "anchor": "Kadam frowned at the clock. ‘Five bodies. A surgeon, a school founder, an actor, a banker and now a coffee entrepreneur. Nothing in common on the surface.’ He shook his head slowly. ‘Except somebody wanted every one of them dead enough to take their eyes. And I still can’t tell you why.’",
+      "start": 5179,
+      "end": 5467
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Lata 是 CFO 的行政助理。",
+      "anchor": "Lata, executive assistant to the CFO",
+      "start": 962,
+      "end": 998
+    },
+    {
+      "description": "Lata 是 Sejal 的助理，随后离开了房间。",
+      "anchor": "Once her assistant had left the room",
+      "start": 2107,
+      "end": 2143
+    },
+    {
+      "description": "Lata 向 Sejal 通报来者是警探 Prakash 与 Ketul Kadam，以及 ACP Sawant。",
+      "anchor": "Detectives Prakash and Ketul Kadam, and ACP Sawant",
+      "start": 1342,
+      "end": 1392
+    },
+    {
+      "description": "Sejal 也在 Tanmoy 团队的漂流合照里，站在 Tanmoy 身旁一起做鬼脸。",
+      "anchor": "Sejal was in the picture too, standing beside him, both making funny faces.",
+      "start": 4077,
+      "end": 4152
+    },
+    {
+      "description": "Sawant 由时钟刻字质疑 Tanmoy 与 Sejal 有婚外情。",
+      "anchor": "‘So much for keeping personal matters out of the office. You think they were having an affair?’",
+      "start": 4601,
+      "end": 4696
+    },
+    {
+      "description": "Sejal 一听到 Farooqui 的公司就微微失色（前文 Sawant 刚提到 YFH 的外资）。",
+      "anchor": "The mention of Farooqui’s company made Sejal blanch ever so slightly",
+      "start": 2681,
+      "end": 2749
+    },
+    {
+      "description": "Sejal 说 Tanmoy 自认与工作结婚、把公司当家人，从不在办公室谈私事。",
+      "anchor": "Tanmoy loved to say he was married to his work,’ she finally said. ‘The company was his family. He never brought personal matters into the office.’",
+      "start": 3264,
+      "end": 3411
+    },
+    {
+      "description": "Kadam 仍未排除 Yusuf Farooqui 的嫌疑。",
+      "anchor": "But I’m not ruling out Yusuf Farooqui yet.",
+      "start": 5013,
+      "end": 5055
+    },
+    {
+      "description": "Sejal 认为警方是为 Tanmoy 的谋杀案而来。",
+      "anchor": "I believe you’re here about Tanmoy’s murder.",
+      "start": 2156,
+      "end": 2200
+    }
+  ],
+  "numbers": [
+    {
+      "value": "五百多家门店（over five hundred）",
+      "anchor": "We have over five hundred",
+      "start": 777,
+      "end": 802
+    },
+    {
+      "value": "一百多种咖啡口味（over a hundred flavours）",
+      "anchor": "over a hundred flavours",
+      "start": 1885,
+      "end": 1908
+    },
+    {
+      "value": "敲了两下门（knocked twice）",
+      "anchor": "knocked twice",
+      "start": 1302,
+      "end": 1315
+    },
+    {
+      "value": "办公室里只有一张私人照片（Only one personal photo）",
+      "anchor": "Only one personal photo",
+      "start": 4204,
+      "end": 4227
+    },
+    {
+      "value": "五名死者：外科医生、学校创办人、演员、银行家、咖啡企业家（Five bodies）",
+      "anchor": "Five bodies. A surgeon, a school founder, an actor, a banker and now a coffee entrepreneur.",
+      "start": 5208,
+      "end": 5299
+    }
+  ]
+}

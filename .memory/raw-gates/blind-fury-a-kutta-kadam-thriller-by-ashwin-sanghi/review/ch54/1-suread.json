@@ -1,0 +1,135 @@
+{
+  "chapter": "ch54",
+  "facts": [
+    {
+      "fact": "Kadam 在印度快餐服务协会（Quick-Service Food Association of India）主席 Varadhan T.S. 的办公室里，努力集中精神听对方讲话。",
+      "anchor": "Kadam struggled to focus as the man seated opposite him droned on. He was in the office of Varadhan T.S., president of the Quick-Service Food Association of India.",
+      "start": 22,
+      "end": 185
+    },
+    {
+      "fact": "Kadam 本不愿离开医院，但 Ketul 坚持让他去处理工作。",
+      "anchor": "Kadam had been reluctant to leave the hospital, but Ketul had insisted.",
+      "start": 188,
+      "end": 259
+    },
+    {
+      "fact": "Kadam 盯着 Varadhan，看出他有所隐瞒，却无法逼问出来，便道谢离开办公室。",
+      "anchor": "Kadam peered at the man intently. It was clear he was holding something back. But there was no way of forcing it out. He thanked Varadhan and left the office.",
+      "start": 2904,
+      "end": 3062
+    },
+    {
+      "fact": "离开时，Varadhan 的秘书以「你掉了笔」为由，把笔塞进 Kadam 手里，并低声让他到外面等。",
+      "anchor": "Mr Kadam, you dropped your pen.’\n\n\nHe turned. It was Varadhan’s secretary. A middle-aged woman dressed in a simple saree with her hair in a bun. She held out a pen.\n\n\n‘This isn’t my—’ Kadam began.\n\n\n‘Wait outside. I won’t be long,’ she hissed, pressing the pen into his hand.",
+      "start": 3117,
+      "end": 3392
+    },
+    {
+      "fact": "Uma 凑近 Kadam 低声说这是 Molly：Adhikari 利用 Coffee Shack 在部分门店推销毒品，甚至把毒品掺进饮料、调料和甜点。",
+      "anchor": "Uma bent her head towards Kadam. ‘It’s Molly. Adhikari was using Coffee Shack to push drugs at some outlets. Was even mixing them into drinks, condiments and desserts.",
+      "start": 4681,
+      "end": 4848
+    },
+    {
+      "fact": "Uma 请 Kadam 不要泄露她的消息来源，眼里满是紧张，担心被牵连而丢工作；Kadam 向她保证没人会知道。",
+      "anchor": "Her eyes were wide and nervous. ‘I can’t be linked with this in any way. I’ll lose my job … or worse.’\n\n\n‘Don’t worry. No one will know,’ Kadam assured her.",
+      "start": 5392,
+      "end": 5548
+    },
+    {
+      "fact": "Sawant 总结出规律：Farooqui 的每门生意都是工具、每个壳子都有用途；Kadam 赞同，并提议再查 Xavier、Kunwar 与 Adhikari 之间是否有关联。",
+      "anchor": "Every business is a tool. Every front does a job.’\n\n\n‘Good point. But let’s also check whether there was any equation between Xavier, Kunwar and Adhikari.",
+      "start": 6225,
+      "end": 6379
+    },
+    {
+      "fact": "挂电话时，Kadam 看着手里的糖包，觉得这个看似无害的小包变沉了——它可能是能揭开一切的小而致命的线索。",
+      "anchor": "The seemingly harmless packet suddenly felt heavier—a tiny, lethal clue that could unravel everything.",
+      "start": 6578,
+      "end": 6680
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Varadhan T.S. 是印度快餐服务协会的主席。",
+      "anchor": "president of the Quick-Service Food Association of India",
+      "start": 128,
+      "end": 184
+    },
+    {
+      "description": "Varadhan 与 Tanmoy Adhikari 相熟：他说大家像失去了家人，自己很了解 Adhikari。",
+      "anchor": "We all feel like we’ve lost a family member. I knew him well.",
+      "start": 974,
+      "end": 1035
+    },
+    {
+      "description": "Uma 是 Varadhan 的秘书。",
+      "anchor": "It was Varadhan’s secretary.",
+      "start": 3163,
+      "end": 3191
+    },
+    {
+      "description": "Uma 的侄女在门店从朋友处收到这包无标识糖包，并把它交给 Uma。",
+      "anchor": "My niece received this at an outlet from a friend and brought it to me.",
+      "start": 4883,
+      "end": 4954
+    },
+    {
+      "description": "Sawant 以「saheb」称呼 Kadam，打趣说他在办公室外安排浪漫约会、女人仍觉得他很性感。",
+      "anchor": "Arrey wah, saheb, setting up romantic trysts outside office!",
+      "start": 3748,
+      "end": 3808
+    },
+    {
+      "description": "Farooqui 资助 Jalan 的学校，并用未申报的现金收购土地。",
+      "anchor": "He funds Jalan’s schools—and buys up land with undeclared cash.",
+      "start": 6023,
+      "end": 6086
+    },
+    {
+      "description": "Farooqui 资助 Natrajan 的银行，并通过它把黑钱洗干净。",
+      "anchor": "He funds Natrajan’s bank—and washes his money clean through it.",
+      "start": 6087,
+      "end": 6150
+    },
+    {
+      "description": "Farooqui 资助 Coffee Shack，并通过数百家门店推销毒品。",
+      "anchor": "He funds Coffee Shack—and pushes his drugs through a few hundred outlets.",
+      "start": 6151,
+      "end": 6224
+    }
+  ],
+  "numbers": [
+    {
+      "value": "印度快餐服务市场规模：260 亿美元（twenty-six billion dollars）",
+      "anchor": "twenty-six billion dollars",
+      "start": 1637,
+      "end": 1663
+    },
+    {
+      "value": "Coffee Shack 加入协会的时长：五年（Five years）",
+      "anchor": "Five years. Almost since it started.",
+      "start": 1263,
+      "end": 1299
+    },
+    {
+      "value": "行业预计年增长：20%（twenty per cent annual growth）",
+      "anchor": "twenty per cent annual growth",
+      "start": 2040,
+      "end": 2069
+    },
+    {
+      "value": "Coffee Shack 年增长：超过 30%（Over thirty per cent every year.）",
+      "anchor": "Over thirty per cent every year.",
+      "start": 2182,
+      "end": 2214
+    },
+    {
+      "value": "毒品流出的门店：数百家（a few hundred outlets）",
+      "anchor": "a few hundred outlets",
+      "start": 6202,
+      "end": 6223
+    }
+  ]
+}

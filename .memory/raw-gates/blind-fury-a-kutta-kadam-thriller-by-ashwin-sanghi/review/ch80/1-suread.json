@@ -1,0 +1,129 @@
+{
+  "chapter": "ch80",
+  "facts": [
+    {
+      "fact": "Kadam 焦躁不安地反复问 Ketul 有没有 Sawant 的消息；两人一小时前刚回到家",
+      "anchor": "‘Any word from Sawant yet?’ Kadam asked, fidgeting restlessly. He and Ketul had got back home just an hour ago, but the waiting was getting to him.",
+      "start": 22,
+      "end": 169
+    },
+    {
+      "fact": "Ketul 拿了钥匙出门散步，临走让 Kadam 别再过度思考",
+      "anchor": "Ketul rolled her eyes. ‘Well, I’m going for a walk. You are driving me up the wall. Want to come? Might do you some good.’",
+      "start": 446,
+      "end": 568
+    },
+    {
+      "fact": "独自在家的 Kadam 打开 YouTube，迎面看到 Subbu Pillai 的缩略图（他此前搜过 Pillai，算法据此推送）",
+      "anchor": "Subbu Pillai’s face stared back at him from a thumbnail.",
+      "start": 953,
+      "end": 1009
+    },
+    {
+      "fact": "Pillai 在视频中引用《薄伽梵歌》，称若法律体系不能伸张正义，就会有人来保护义人、毁灭恶人",
+      "anchor": "‘If the legal system fails to deliver justice, someone else will. Someone who protects the righteous and destroys the wicked.’",
+      "start": 3195,
+      "end": 3321
+    },
+    {
+      "fact": "Kadam 意识到 Pillai 不只是律师，而是有强硬是非观、对体制深感挫败的人，怀疑这种挫败是否把他逼过了界",
+      "anchor": "Could that frustration have pushed him over the edge?",
+      "start": 3549,
+      "end": 3602
+    },
+    {
+      "fact": "Sawant 来电，Kadam 手滑点错图标挂断，赶紧回拨",
+      "anchor": "His phone rang. Sawant. Kadam grabbed it—only to fumble and touch the wrong icon. The call disconnected.",
+      "start": 3605,
+      "end": 3709
+    },
+    {
+      "fact": "Sawant 告知电信公司的联系人已把 Pillai 的通话记录导到 USB，会送到 Kadam 住处，他自己也正赶来一起查看",
+      "anchor": "‘My contact at the telecom company mapped Pillai’s phone activity onto a USB. I’ve arranged to have it hand-delivered to your place—I’m headed to you myself so we can go through it together.’",
+      "start": 3771,
+      "end": 3962
+    },
+    {
+      "fact": "Kadam 说终于来了，准备看看 vakil saheb 到底在搞什么",
+      "anchor": "‘Finally,’ Kadam muttered, already refocusing. ‘About fucking time. Let’s see what vakil saheb has been up to.’",
+      "start": 3965,
+      "end": 4076
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Ketul 与 Kadam 同住，一小时前一起回到家",
+      "anchor": "He and Ketul had got back home just an hour ago",
+      "start": 85,
+      "end": 132
+    },
+    {
+      "description": "Ketul 拿钥匙出门散步，把 Kadam 独自留在家",
+      "anchor": "‘Suit yourself,’ she said, grabbing her keys.",
+      "start": 623,
+      "end": 668
+    },
+    {
+      "description": "Subbu Pillai 是律师（Kadam 觉得他像办案卷一样论证）",
+      "anchor": "No wonder he was a good lawyer.",
+      "start": 1804,
+      "end": 1835
+    },
+    {
+      "description": "前首席大法官在论坛上打断并嘲讽 Pillai",
+      "anchor": "The former chief justice cut in dryly.",
+      "start": 2419,
+      "end": 2457
+    },
+    {
+      "description": "Sawant 来电，并说自己正赶往 Kadam 住处一起查看数据",
+      "anchor": "Sawant picked up.",
+      "start": 3753,
+      "end": 3770
+    },
+    {
+      "description": "Kadam 称 Pillai 为 vakil saheb（律师先生）",
+      "anchor": "Let’s see what vakil saheb has been up to.",
+      "start": 4033,
+      "end": 4075
+    }
+  ],
+  "numbers": [
+    {
+      "value": "第五次；最近五分钟内",
+      "anchor": "the fifth time you’ve asked in the last five minutes",
+      "start": 216,
+      "end": 268
+    },
+    {
+      "value": "三局线上扑克",
+      "anchor": "three rounds of online poker",
+      "start": 375,
+      "end": 403
+    },
+    {
+      "value": "一小时前",
+      "anchor": "just an hour ago",
+      "start": 116,
+      "end": 132
+    },
+    {
+      "value": "超过 4700 万件待审案件",
+      "anchor": "over 47 million",
+      "start": 1596,
+      "end": 1611
+    },
+    {
+      "value": "324 年以上",
+      "anchor": "more than 324 years",
+      "start": 1645,
+      "end": 1664
+    },
+    {
+      "value": "2300 多年前",
+      "anchor": "over 2,300 years ago",
+      "start": 1958,
+      "end": 1978
+    }
+  ]
+}

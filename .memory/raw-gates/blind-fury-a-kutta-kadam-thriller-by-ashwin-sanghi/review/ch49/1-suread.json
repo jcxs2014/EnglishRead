@@ -1,0 +1,153 @@
+{
+  "chapter": "ch49",
+  "facts": [
+    {
+      "fact": "卡达姆用肘部推醒睡着的大万（Sawant），调侃地叫他“睡美人”。",
+      "anchor": "‘Wake up, sleeping beauty.’ Kadam nudged Sawant with his elbow.",
+      "start": 22,
+      "end": 85
+    },
+    {
+      "fact": "在医院院长办公室，卡达姆隔着茶杯审视 Hrishi Vaidya，问他 Rajesh Prasad 医生是否曾在此工作。",
+      "anchor": "Kadam eyed Vaidya thoughtfully over his teacup. ‘Did Dr Rajesh Prasad work here?’",
+      "start": 1984,
+      "end": 2065
+    },
+    {
+      "fact": "Vaidya 说 Prasad 想自建医院，医院虽不舍但双方好聚好散。",
+      "anchor": "‘He wanted to set up his own hospital,’ Vaidya answered. ‘We were sad to see him go, but we parted on good terms.’",
+      "start": 2407,
+      "end": 2521
+    },
+    {
+      "fact": "大万查看手机消息后说 Sejal Savani 已排除嫌疑：Adhikari 遇害当天她在班加罗尔与潜在投资人在 Coffee Shack 吃午餐。",
+      "anchor": "‘Well, Sejal Savani is clear,’ he said after checking his messages. ‘She was in Bengaluru the day Adhikari died. A lunch meeting with potential investors in Coffee Shack.’",
+      "start": 2837,
+      "end": 3008
+    },
+    {
+      "fact": "三人到 Shrikrishna Misal 吃 misal pav，Kadam 还让给司机送了一盘。",
+      "anchor": "A short while later, the three of them were seated inside Shrikrishna Misal. Kadam had a plate sent out for the driver.",
+      "start": 3343,
+      "end": 3462
+    },
+    {
+      "fact": "Prasad 的私人秘书 Sujata Gore 摇头否认他有过开新医院的计划，说她本会知道——与医院 CEO 的说法直接矛盾。",
+      "anchor": "Sujata shook her head. ‘He had no such plans. I would have known.’",
+      "start": 4446,
+      "end": 4512
+    },
+    {
+      "fact": "卡达姆回答大万“百分百”，断定 Sujata 没说实话，决定继续深查 Dr Prasad。",
+      "anchor": "‘Hundred per cent,’ replied Kadam. ‘We need to find out more about Dr Prasad.’",
+      "start": 4994,
+      "end": 5072
+    },
+    {
+      "fact": "结尾卡达姆摆脱不掉一个预感：Prasad 的秘密会变得危险，危及所有相关的人。",
+      "anchor": "he couldn’t shake the feeling that Dr Prasad’s secrets were going to be dangerous—for everyone involved.",
+      "start": 5268,
+      "end": 5372
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Ketul 称 Kadam 为 Baba，关心他是否不舒服。",
+      "anchor": "‘Are you okay, Baba?’ asked Ketul.",
+      "start": 649,
+      "end": 683
+    },
+    {
+      "description": "Hrishi Vaidya 出面接待孟买警方，并要请他们喝茶。",
+      "anchor": "‘Morning. I’m Hrishi Vaidya. You must be from the Mumbai Police. Can I offer you chai? You must be tired after the drive.’",
+      "start": 1412,
+      "end": 1534
+    },
+    {
+      "description": "Mistry Memorial 医院由 Parsi 家族信托运营，属非营利性质。",
+      "anchor": "‘It’s run by a Parsi family trust,’ said Vaidya. ‘Functions on a not-for-profit basis.",
+      "start": 1744,
+      "end": 1830
+    },
+    {
+      "description": "Dr Rajesh Prasad 是 Mistry Memorial 的优秀普外科医生，两年前离开。",
+      "anchor": "Vaidya nodded. ‘Till two years ago. An excellent general surgeon, wonderful person.",
+      "start": 2068,
+      "end": 2151
+    },
+    {
+      "description": "Sujata Gore 是 Prasad 多年的私人秘书。",
+      "anchor": "‘Yes, Sujata Gore,’ Sawant replied. ‘Prasad’s personal secretary for years.",
+      "start": 2629,
+      "end": 2704
+    },
+    {
+      "description": "Kadam 曾建议 Sawant 在浦那读法医课程。",
+      "anchor": "‘Kadam sir had suggested I do the forensics course here.",
+      "start": 3814,
+      "end": 3870
+    },
+    {
+      "description": "Sejal Savani 在 Adhikari 遇害当天人在班加罗尔，有不在场证明。",
+      "anchor": "‘She was in Bengaluru the day Adhikari died.",
+      "start": 2905,
+      "end": 2949
+    },
+    {
+      "description": "Ketul 吩咐司机去找停车位休息。",
+      "anchor": "She turned to the driver. ‘Yala vel lagel. So, please find some parking and relax.’",
+      "start": 807,
+      "end": 890
+    }
+  ],
+  "numbers": [
+    {
+      "value": "第 49 章",
+      "anchor": "Chapter 49",
+      "start": 0,
+      "end": 10
+    },
+    {
+      "value": "四层楼，楼龄近一百年",
+      "anchor": "entered the four-storey structure, which he guessed was almost a hundred years old",
+      "start": 1053,
+      "end": 1135
+    },
+    {
+      "value": "一层（first floor）的大办公室",
+      "anchor": "large office on the first floor",
+      "start": 1273,
+      "end": 1304
+    },
+    {
+      "value": "两年前",
+      "anchor": "Till two years ago",
+      "start": 2084,
+      "end": 2102
+    },
+    {
+      "value": "四十出头",
+      "anchor": "in her early forties",
+      "start": 4068,
+      "end": 4088
+    },
+    {
+      "value": "几分钟",
+      "anchor": "Kadam stretched for a couple of minutes",
+      "start": 893,
+      "end": 932
+    },
+    {
+      "value": "百分之百",
+      "anchor": "‘Hundred per cent,’",
+      "start": 4994,
+      "end": 5013
+    },
+    {
+      "value": "还要再见一个人",
+      "anchor": "‘One more person to meet, right?’",
+      "start": 2524,
+      "end": 2557
+    }
+  ]
+}

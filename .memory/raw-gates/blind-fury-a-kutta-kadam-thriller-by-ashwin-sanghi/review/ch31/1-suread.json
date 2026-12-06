@@ -1,0 +1,135 @@
+{
+  "chapter": "ch31",
+  "facts": [
+    {
+      "fact": "凯图尔来到《孟买论坛报》档案室，向档案负责人祖宾·瓦基尔道谢，获准查阅档案。",
+      "anchor": "Thanks for letting me access your archives, Zubin uncle",
+      "start": 614,
+      "end": 669
+    },
+    {
+      "fact": "凯图尔说明她要找的是名人塔罗占卜师、灵媒塔拉·米什拉，她可能改过身份。",
+      "anchor": "A celeb tarot card reader—a psychic—called Tara Mishra. She might have changed her identity.",
+      "start": 1120,
+      "end": 1212
+    },
+    {
+      "fact": "瓦基尔用能逆向推算面容年龄的 AI 软件检索旧照片，系统随即弹出检索报告。",
+      "anchor": "An AI software that reverse ages faces. If her old picture is in our records, we can try finding it.’ He had barely finished speaking when a notification box popped up.",
+      "start": 1687,
+      "end": 1855
+    },
+    {
+      "fact": "弹出的旧报道标题为《婴儿死于家中火灾，警方怀疑母亲》，配图中的女子正是塔拉·米什拉。",
+      "anchor": "Ketul gasped when she saw the headline. ‘Infant Dies in Home Fire, Police Suspect Mother’. The woman in the picture was Tara Mishra.",
+      "start": 1965,
+      "end": 2097
+    },
+    {
+      "fact": "报道称丽塔·夏尔玛是模特兼未婚妈妈，孩子死于公寓火灾而她却毫发无伤，警方怀疑她点燃婴儿床却无证据。",
+      "anchor": "Rita Sharma was a model and unwed mother. Her child had tragically perished in an apartment fire, but Rita had not even been scratched. The police suspected she had set fire to the crib, but had no evidence.",
+      "start": 2184,
+      "end": 2391
+    },
+    {
+      "fact": "凯图尔检索塔拉·米什拉的文章：她的名字首次出现在丽塔·夏尔玛失踪两年后，被称为新兴的塔罗与神秘学风潮人物。",
+      "anchor": "The first mention of Tara Mishra’s name was two years after Rita Sharma vanished. It described her as a new tarot and mystic sensation.",
+      "start": 2948,
+      "end": 3083
+    },
+    {
+      "fact": "凯图尔发现“Rita Sharma”与“Tara Mishra”只是字母重排，随即打电话把消息告诉卡达姆。",
+      "anchor": "‘Rita Sharma. Tara Mishra. It’s the same name! She’s just rearranged the letters into an anagram.’ She immediately called Kadam with the news.",
+      "start": 3276,
+      "end": 3418
+    },
+    {
+      "fact": "卡达姆想起她生孩子前拍过极具争议的糖果广告；随后他意识到丽塔·夏尔玛消失、塔拉·米什拉出现，思索原因、方式以及她与凶案的关联。",
+      "anchor": "‘I just saw the picture,’ said Kadam. ‘I remember her now. Before she had her kid, she was in a hugely controversial ad. Remember, the infamous one that showed a woman sucking candy popsicles? Grown men lined up to buy that candy!’\n\n\n‘Were you one of them?’ smirked Ketul.\n\n\nKadam gave a short laugh, but his mind was racing. Rita Sharma vanished and Tara Mishra appeared. But why and how? And what was her connection to the murders?",
+      "start": 3797,
+      "end": 4230
+    }
+  ],
+  "relationships": [
+    {
+      "description": "祖宾·瓦基尔是《孟买论坛报》档案负责人。",
+      "anchor": "Zubin Vakil, the man in charge of the archives",
+      "start": 764,
+      "end": 810
+    },
+    {
+      "description": "凯图尔是瓦基尔女儿学生时代的老朋友。",
+      "anchor": "who was an old friend of his daughter from her school days",
+      "start": 836,
+      "end": 894
+    },
+    {
+      "description": "瓦基尔从小认识凯图尔。",
+      "anchor": "He had known Ketul since she was a little girl.",
+      "start": 896,
+      "end": 943
+    },
+    {
+      "description": "丽塔·夏尔玛的孩子在公寓火灾中丧生。",
+      "anchor": "Her child had tragically perished in an apartment fire",
+      "start": 2226,
+      "end": 2280
+    },
+    {
+      "description": "丽塔·夏尔玛与塔拉·米什拉是同一人，塔拉只是丽塔名字的字母重排。",
+      "anchor": "‘Rita Sharma. Tara Mishra. It’s the same name! She’s just rearranged the letters into an anagram.",
+      "start": 3276,
+      "end": 3373
+    },
+    {
+      "description": "凯图尔把消息打电话告诉卡达姆。",
+      "anchor": "She immediately called Kadam with the news.",
+      "start": 3375,
+      "end": 3418
+    },
+    {
+      "description": "卡达姆记得她生孩子前拍过糖果广告。",
+      "anchor": "Before she had her kid, she was in a hugely controversial ad.",
+      "start": 3856,
+      "end": 3917
+    }
+  ],
+  "numbers": [
+    {
+      "value": "1910：报纸由 Sir Jehangir Mehta 创办的年份",
+      "anchor": "established in 1910 by Sir Jehangir Mehta",
+      "start": 154,
+      "end": 195
+    },
+    {
+      "value": "1971：巴基斯坦投降的年份",
+      "anchor": "Pakistan’s surrender in 1971",
+      "start": 500,
+      "end": 528
+    },
+    {
+      "value": "1983：印度夺得世界杯的年份",
+      "anchor": "India’s triumph in the 1983 World Cup",
+      "start": 530,
+      "end": 567
+    },
+    {
+      "value": "约十三年前（thirteen years ago）：瓦基尔记得的旧案时间",
+      "anchor": "It was about thirteen years ago",
+      "start": 2417,
+      "end": 2448
+    },
+    {
+      "value": "两年：警方最终结案的间隔",
+      "anchor": "After two years, the police had finally closed the case.",
+      "start": 2710,
+      "end": 2766
+    },
+    {
+      "value": "两年：塔拉·米什拉名字首次出现距丽塔·夏尔玛失踪的时间",
+      "anchor": "two years after Rita Sharma vanished",
+      "start": 2992,
+      "end": 3028
+    }
+  ]
+}

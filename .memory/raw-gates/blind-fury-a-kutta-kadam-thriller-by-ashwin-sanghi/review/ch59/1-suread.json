@@ -1,0 +1,111 @@
+{
+  "chapter": "ch59",
+  "facts": [
+    {
+      "fact": "萨尔曼·海德尔站在朱美拉棕榈岛最大别墅的客厅里，隔着落地玻璃眺望迪拜天际线，近处是帆船酒店、远处是哈利法塔。",
+      "anchor": "He was standing in the living room of the largest villa in the man-made island of Palm Jumeirah.",
+      "start": 348,
+      "end": 444
+    },
+    {
+      "fact": "优素福·法鲁基身着奶油色定制西装走进客厅，以“As-salamu alaikum”问候。",
+      "anchor": "‘As-salamu alaikum,’ said Yusuf Farooqui as he strode into the room, a picture of elegance.",
+      "start": 1064,
+      "end": 1155
+    },
+    {
+      "fact": "海德尔回答法鲁基关于 LOC 的疑问：卡达姆来找过他之后，情况就变了。",
+      "anchor": "‘There was. But things changed after Kadam paid me a visit.’",
+      "start": 2105,
+      "end": 2165
+    },
+    {
+      "fact": "海德尔透露塔拉·米什拉因吸毒过量住院，据说她正在跟警方谈话。",
+      "anchor": "‘Tara Mishra. She’s in hospital after a drug overdose. I hear she’s been talking to the police.’",
+      "start": 2827,
+      "end": 2923
+    },
+    {
+      "fact": "法鲁基承认自己一度真心爱过塔拉（他口中的 Rita），但说她情绪负担重、时而暴怒，最终觉得不值得。",
+      "anchor": "For a while, I think I was genuinely in love with her",
+      "start": 3489,
+      "end": 3542
+    },
+    {
+      "fact": "法鲁基坐直、神色转冷，命令海德尔找人“清理”这个麻烦，以此证明对他的忠诚。",
+      "anchor": "‘She’s become a problem. Get someone to clean up the mess. This is your chance to show your loyalty to me.",
+      "start": 3898,
+      "end": 4004
+    },
+    {
+      "fact": "法鲁基点头示意后起身，叮嘱海德尔确保这件事追查不到他身上。",
+      "anchor": "Farooqui inclined his head, then stood up. ‘Make sure it can’t be traced back to me.’",
+      "start": 4150,
+      "end": 4235
+    },
+    {
+      "fact": "海德尔面带满意的微笑，看着法鲁基离开房间，认定局势正在变化、自己会占到上风。",
+      "anchor": "Haider had a small, satisfied smile on his face as he watched Farooqui leave the room.",
+      "start": 4373,
+      "end": 4459
+    }
+  ],
+  "relationships": [
+    {
+      "description": "海德尔称法鲁基为 bhaijaan（兄长），匆忙行 adaab 礼问安。",
+      "anchor": "‘Wa alaikum as-salam, bhaijaan. My parched heart fills with happiness to see you.’",
+      "start": 1384,
+      "end": 1466
+    },
+    {
+      "description": "塔拉·米什拉就是法鲁基口中的 Rita，两人曾是情人。",
+      "anchor": "Tara—or Rita as he knew her—had been the ultimate seductress.",
+      "start": 3313,
+      "end": 3374
+    },
+    {
+      "description": "法鲁基认为 Rita 是最会取悦他的女人，没有谁能比。",
+      "anchor": "There had been no woman as skilled at pleasuring him, ever.",
+      "start": 3375,
+      "end": 3434
+    },
+    {
+      "description": "海德尔向法鲁基请示是否动用昆瓦尔（Kunwar）的人手。",
+      "anchor": "Should I use Kunwar’s men?",
+      "start": 4120,
+      "end": 4146
+    },
+    {
+      "description": "海德尔把卡达姆来访的经过讲给法鲁基听。",
+      "anchor": "Haider narrated the details of Kadam’s visit.",
+      "start": 2256,
+      "end": 2301
+    }
+  ],
+  "numbers": [
+    {
+      "value": "章号：第 59 章",
+      "anchor": "Chapter 59",
+      "start": 0,
+      "end": 10
+    },
+    {
+      "value": "两杯黑咖啡",
+      "anchor": "two delicate cups of black coffee",
+      "start": 1684,
+      "end": 1717
+    },
+    {
+      "value": "一对天鹅绒扶手椅",
+      "anchor": "a pair of velvet armchairs",
+      "start": 1575,
+      "end": 1601
+    },
+    {
+      "value": "一分钟（one minute，形容她情绪说变就变）",
+      "anchor": "She’d be fine one minute, then fly into a rage.",
+      "start": 3660,
+      "end": 3707
+    }
+  ]
+}

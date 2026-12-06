@@ -1,0 +1,117 @@
+{
+  "chapter": "ch36",
+  "facts": [
+    {
+      "fact": "凯图尔当天下午从谢东医院直接回家，拿出维克拉姆给她的打印件，开始调查塔拉·米什拉。",
+      "anchor": "Ketul had come straight home from Shedung Hospital that afternoon and pulled out the printout Vikram had given her.",
+      "start": 77,
+      "end": 192
+    },
+    {
+      "fact": "她在各种姓名与日期的密码组合上耗了二十分钟仍一无所获，茶都凉了。",
+      "anchor": "Twenty minutes gone. Her tea had gone cold.",
+      "start": 2195,
+      "end": 2238
+    },
+    {
+      "fact": "她认定塔拉·米什拉的真身是丽塔·夏尔马，假名是从旧名化出来的，并推断她仍会用旧密码。",
+      "anchor": "Rita Sharma. The woman had clung to that name so hard that even her fake one was built from its bones—same rhythm, same soft sounds.",
+      "start": 2383,
+      "end": 2515
+    },
+    {
+      "fact": "试到丽塔相关的密码 Rita@1108# 时，银行 API 解锁，账户数据大量涌入。",
+      "anchor": "Rita@1108#",
+      "start": 3129,
+      "end": 3139
+    },
+    {
+      "fact": "她梳理交易记录，发现账户早期的大额存款大多来自迪拜实体 Helping Hand。",
+      "anchor": "A pattern emerged: massive deposits in the account’s early days, mostly from a Dubai-based entity called Helping Hand.",
+      "start": 3428,
+      "end": 3546
+    },
+    {
+      "fact": "她追查 Helping Hand 的资金来源，发现所有线索都指向同一实体 Yusuf Farooqui Holdings。",
+      "anchor": "All roads led to a single entity: Yusuf Farooqui Holdings.",
+      "start": 3810,
+      "end": 3868
+    },
+    {
+      "fact": "开户日志显示地址、身份与收入证明都是事后倒填，纳特拉詹的名字在审批流程中一再出现。",
+      "anchor": "Natrajan’s name surfaced repeatedly in the approval workflow.",
+      "start": 4310,
+      "end": 4371
+    },
+    {
+      "fact": "她第一次不确定自己是否准备好面对接下来可能查到的东西。",
+      "anchor": "But for the first time, Ketul wasn’t sure she was ready for what she might uncover next.",
+      "start": 5541,
+      "end": 5629
+    }
+  ],
+  "relationships": [
+    {
+      "description": "塔拉·米什拉的账户开在拉利特·纳特拉詹的机构 Insight Bank。",
+      "anchor": "Unsurprisingly, the account was with Lalit Natrajan’s institution—Insight Bank.",
+      "start": 526,
+      "end": 605
+    },
+    {
+      "description": "凯图尔认为纳特拉詹在为塔拉（即丽塔）暗中运作，不只是文书疏漏。",
+      "anchor": "Natrajan was pulling strings for her, Ketul thought.",
+      "start": 4374,
+      "end": 4426
+    },
+    {
+      "description": "凯图尔的母亲当年不回头地离开了她，这段记忆让她走神。",
+      "anchor": "her own mother, who had walked away without looking back",
+      "start": 5181,
+      "end": 5237
+    },
+    {
+      "description": "凯图尔猜测尤素福与丽塔之间可能有感情关系，并想到怀孕会不会让事情复杂。",
+      "anchor": "if Yusuf and Rita were involved romantically, would a pregnancy have complicated things?",
+      "start": 4675,
+      "end": 4763
+    },
+    {
+      "description": "尼尔马尔早先教会了凯图尔如何嗅出这类安全漏洞。",
+      "anchor": "the kind of thing Nirmal had taught her to sniff out ages ago",
+      "start": 913,
+      "end": 974
+    },
+    {
+      "description": "Helping Hand 的资金方大多是空壳公司。",
+      "anchor": "A deeper dive revealed its funders: mostly shell companies.",
+      "start": 3673,
+      "end": 3732
+    }
+  ],
+  "numbers": [
+    {
+      "value": "11 August（8 月 11 日，塔拉的出生日期）",
+      "anchor": "Tara’s birth date was 11 August.",
+      "start": 1650,
+      "end": 1682
+    },
+    {
+      "value": "Twenty minutes（二十分钟过去）",
+      "anchor": "Twenty minutes gone.",
+      "start": 2195,
+      "end": 2215
+    },
+    {
+      "value": "two years（丽塔失踪到塔拉出现之间的两年）",
+      "anchor": "What happened in the two years between Rita Sharma’s disappearance and Tara Mishra’s emergence?",
+      "start": 3968,
+      "end": 4063
+    },
+    {
+      "value": "two years（丽塔失踪了两年）",
+      "anchor": "Rita had disappeared for two years.",
+      "start": 4543,
+      "end": 4578
+    }
+  ]
+}

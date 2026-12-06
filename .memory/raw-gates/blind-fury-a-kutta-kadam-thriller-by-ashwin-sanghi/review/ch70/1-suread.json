@@ -1,0 +1,123 @@
+{
+  "chapter": "ch70",
+  "facts": [
+    {
+      "fact": "开篇：看守警员用警棍精准地击打被铐住的 Oswald Xavier。",
+      "anchor": "He brought down the stick on Oswald Xavier with brutal precision",
+      "start": 156,
+      "end": 220
+    },
+    {
+      "fact": "Xavier 蜷缩成胎儿姿势，戴铐的双手无力护头，默默忍受殴打。",
+      "anchor": "Xavier lay curled in a foetal position, his cuffed hands feebly shielding his head as blows rained down on his bruised body.",
+      "start": 265,
+      "end": 389
+    },
+    {
+      "fact": "Kadam 和 Sawant 进入昏暗的拘留室，警员停止挥棍。",
+      "anchor": "The constable stopped mid-swing as Kadam and Sawant stepped into the dimly lit room.",
+      "start": 466,
+      "end": 550
+    },
+    {
+      "fact": "Kadam 诈称警方也把毒枭 Kunwar 抓进来了，以动摇 Xavier。",
+      "anchor": "We brought him in too.",
+      "start": 1977,
+      "end": 1999
+    },
+    {
+      "fact": "两名警员押着 Brijesh Kunwar 从拘留室外的过道经过，让 Xavier 看见。",
+      "anchor": "two officers led Brijesh Kunwar into the passage outside the lock-up",
+      "start": 2330,
+      "end": 2398
+    },
+    {
+      "fact": "Xavier 交代：给 Bhavnani 主要供类固醇和少量“助兴”货，给 Tara 只供可卡因。",
+      "anchor": "I supplied Bhavnani mostly with steroids—and some fun stuff occasionally when he was having girls over. With Tara, it was only coke",
+      "start": 3160,
+      "end": 3291
+    },
+    {
+      "fact": "Xavier 称案发时自己在果阿，并让警方查手机照片里的登机牌来证明他不在场。",
+      "anchor": "I was in Goa,’ Xavier said. ‘Check the boarding passes in the photos on my phone. They’ll prove I wasn’t here.",
+      "start": 3938,
+      "end": 4048
+    },
+    {
+      "fact": "结尾：Kadam 说要核实不在场证明；若成立，命案就没有证据，只剩贩毒与袭警。",
+      "anchor": "We need to verify his alibis. If they hold up, we’ve got nothing on him for the murders—just drug peddling and assault.",
+      "start": 4626,
+      "end": 4745
+    }
+  ],
+  "relationships": [
+    {
+      "description": "Kadam 对 Xavier 说：Kunwar 那样的毒枭根本不认识你的名字。",
+      "anchor": "A druglord like that doesn’t even know your name.",
+      "start": 1886,
+      "end": 1935
+    },
+    {
+      "description": "Brenda Fernandes 是 Xavier 的女友，住在果阿，号码在他手机里。",
+      "anchor": "Brenda. Brenda Fernandes. Her number’s in my phone.",
+      "start": 4160,
+      "end": 4211
+    },
+    {
+      "description": "Kadam 要 Xavier 交代与 Harry Bhavnani、Tara Mishra 的交易。",
+      "anchor": "your dealings with Harry Bhavnani and Tara Mishra",
+      "start": 3105,
+      "end": 3154
+    },
+    {
+      "description": "Coffee Shack 的几家最大分店由 Xavier 定期供货。",
+      "anchor": "Their biggest branches. I supplied regularly to a few of them.",
+      "start": 3378,
+      "end": 3440
+    },
+    {
+      "description": "Xavier 报出分店名，Sawant 逐一记下。",
+      "anchor": "He rattled off the names, which Sawant noted down.",
+      "start": 3442,
+      "end": 3492
+    },
+    {
+      "description": "Kadam 追问 Tanmoy Adhikari 是否也参与其中。",
+      "anchor": "Tanmoy Adhikari was in on it?",
+      "start": 3496,
+      "end": 3525
+    },
+    {
+      "description": "Kadam 示意把 Kunwar 带近些，好让 Xavier 看清。",
+      "anchor": "Bring him close enough.",
+      "start": 2288,
+      "end": 2311
+    },
+    {
+      "description": "Xavier 看到 Kunwar 后肩膀垮下、逞强瓦解。",
+      "anchor": "Xavier’s shoulders sagged, his defiance crumbling.",
+      "start": 2557,
+      "end": 2607
+    }
+  ],
+  "numbers": [
+    {
+      "value": "第 70 章（Chapter 70）",
+      "anchor": "Chapter 70",
+      "start": 0,
+      "end": 10
+    },
+    {
+      "value": "整夜（an entire night）的殴打",
+      "anchor": "An entire night of calculated beatings with sporadic pauses",
+      "start": 1134,
+      "end": 1193
+    },
+    {
+      "value": "两名警员（two officers）",
+      "anchor": "two officers led Brijesh Kunwar",
+      "start": 2330,
+      "end": 2361
+    }
+  ]
+}
