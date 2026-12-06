@@ -1,0 +1,55 @@
+{
+ "book": "blind-fury-a-kutta-kadam-thriller-by-ashwin-sanghi",
+ "chapter": "ch26",
+ "text": "notes/books/mystery-thriller/blind-fury-a-kutta-kadam-thriller-by-ashwin-sanghi/text/ch26_chapter_26.txt",
+ "facts": [
+  {
+   "fact": "Kadam 在法医实验室主管 Durga Pandey 的办公室门口打招呼，她见到 Kadam、Ketul 与 Sawant 三人来访。",
+   "anchor": "Durga maa ki jai ho",
+   "start": 23,
+   "end": 42
+  },
+  {
+   "fact": "Durga 汇报摘眼勺的检验结果：器械上没有完整指纹。",
+   "anchor": "There were no complete fingerprints.",
+   "start": 809,
+   "end": 845
+  },
+  {
+   "fact": "摘眼勺上的血与受害者吻合。",
+   "anchor": "The blood on the instrument matches that of the victim.",
+   "start": 846,
+   "end": 901
+  },
+  {
+   "fact": "摘眼勺品牌为 Wells，型号 G18-346，可据此查使用该型号的医院或外科医生。",
+   "anchor": "The brand is Wells, model number G18-346.",
+   "start": 902,
+   "end": 943
+  },
+  {
+   "fact": "Durga 说有一条线索却说不通：勺上只有一枚部分指纹。",
+   "anchor": "I have a lead, but it makes no sense.",
+   "start": 1654,
+   "end": 1691
+  },
+  {
+   "fact": "那枚部分指纹属于浦那的 Rajesh Prasad。",
+   "anchor": "It belongs to one Rajesh Prasad from Pune",
+   "start": 1818,
+   "end": 1859
+  },
+  {
+   "fact": "Rajesh Prasad 本人已经死了一年多。",
+   "anchor": "this Rajesh Prasad is dead. Has been for over a year now.",
+   "start": 1890,
+   "end": 1947
+  },
+  {
+   "fact": "之所以能认出 Rajesh Prasad，是因为指纹与他尸检时留下的指纹比中；Durga 坚称自己反复核对过，不会错。",
+   "anchor": "it matched the prints from his autopsy",
+   "start": 2245,
+   "end": 2283
+  }
+ ]
+}
