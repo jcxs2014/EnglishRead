@@ -1,0 +1,54 @@
+{
+  "chapter": "ch02",
+  "source": "text/ch02_chapter_1.txt",
+  "facts": [
+    {
+      "fact": "1938年3月3日，Julia Ormesby（Missie）在瑞士 Rougemont 的 Le Couvent de Rosier 与 Anna Friedrich 一见如故。",
+      "anchor": "from the moment they first met at the start of the spring semester",
+      "start": 93,
+      "end": 159
+    },
+    {
+      "fact": "交护照时 Anna 从她肩后抢走那本印有皇家徽记的深蓝色英国护照，众人才知道 Missie 是英国人。",
+      "anchor": "the midnight blue document with its embossed royal insignia",
+      "start": 936,
+      "end": 995
+    },
+    {
+      "fact": "修道院规定每间卧室住三人：一名德国人、两名说英语者；Missie、Anna 与新奥尔良来的 Kitty Bramson 同住。",
+      "anchor": "allocate three girls to each of the bedrooms",
+      "start": 2719,
+      "end": 2763
+    },
+    {
+      "fact": "开学几周后，守夜人凌晨一点抓到她们翻后墙溜回学校；众人以为是 Kitty 带头，其实不是。",
+      "anchor": "attempting re-entry into Le Rosier via the back wall at one in the morning",
+      "start": 3592,
+      "end": 3666
+    },
+    {
+      "fact": "Missie 在印度西北边境长大，由德国女家教 Frau Schmidt 和父亲旁遮普团的一名 havildar 照料。",
+      "anchor": "her German governess, Frau Schmidt, and her bearer",
+      "start": 4161,
+      "end": 4211
+    },
+    {
+      "fact": "十二岁她被送回英国 Bexhill-on-Sea 的 St John's 寄宿学校，两个月内出逃，先睡在南丘树篱下，再搭货车到维多利亚站。",
+      "anchor": "She had spent the first night under a hedge on the South Downs",
+      "start": 5287,
+      "end": 5349
+    },
+    {
+      "fact": "五年间她辗转 St John's、The Beehive、Winceby House、Effingham 四校；Effingham 因重印 243 份校照、账单 35 英镑而要求开除她。",
+      "anchor": "a bill for thirty-five pounds from the bursar at Effingham House",
+      "start": 7712,
+      "end": 7776
+    },
+    {
+      "fact": "父亲 General 在电话里听她解释后没有责罚，只调侃校长 Miss Marriage 的名字。",
+      "anchor": "Miss Marriage? Fat chance.",
+      "start": 8929,
+      "end": 8955
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "chapter": "ch18",
+  "source": "text/ch18_chapter_17.txt",
+  "facts": [
+    {
+      "fact": "8月18日周日8点，Missie 在 Commander Denniston 办公室等候，却得知他因痔疮住院。",
+      "anchor": "the commander was in hospital having his piles seen to",
+      "start": 2842,
+      "end": 2896
+    },
+    {
+      "fact": "Anderson 带来皇家海军陆战队的 Major Paget，要她就昨晚那份电报接受问话。",
+      "anchor": "‘Major Paget of the Royal Marines,’ Anderson said",
+      "start": 4165,
+      "end": 4214
+    },
+    {
+      "fact": "她说明该电文涉及英格兰的一次地面行动、代号 Rán，是 Luftwaffe 总部发给下属单位的后勤准备指令。",
+      "anchor": "Rán, I think it was called.",
+      "start": 5569,
+      "end": 5596
+    },
+    {
+      "fact": "Paget 交给她一份海军部文件，授予她战地委任，军衔为 WRNS 的三等军官（Third Officer JW Ormesby）。",
+      "anchor": "THIRD OFFICER JW ORMESBY, WRNS.",
+      "start": 6876,
+      "end": 6907
+    },
+    {
+      "fact": "她被命令留在 Station X 做 Anderson 的副手，专门识别并截下所有涉及 Operation Rán 的后续电报，使其不进入翻译流程；知情范围严格限于必要人员，其他值班指挥官已被告知。",
+      "anchor": "any incoming message relating to Operation Rán is to be identified",
+      "start": 7700,
+      "end": 7766
+    },
+    {
+      "fact": "Jeannie 将顶替她在 horseshoe 的位置；Anderson 说 Jeannie 怎么想并不重要。",
+      "anchor": "‘Jeannie will take your place at the horseshoe,’ Anderson said.",
+      "start": 8218,
+      "end": 8281
+    },
+    {
+      "fact": "Paget 另令她在他需要翻译时随行，并要她次日 9 点在 Whitehall 穿军服报到。",
+      "anchor": "You’re to meet me in Whitehall at 0900 hours tomorrow.",
+      "start": 9537,
+      "end": 9591
+    },
+    {
+      "fact": "她到 Shenfield Road Camp 找 Horace 要军服；他改口称她 ma’am，二十分钟后帮她扛上两个 kitbag，她则说不同军阶之间不得 fraternize。",
+      "anchor": "No fraternizing between ranks, Horace.",
+      "start": 12614,
+      "end": 12652
+    }
+  ]
+}

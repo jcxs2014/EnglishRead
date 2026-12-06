@@ -1,0 +1,56 @@
+00_情感节点.md: 26/26 ✅
+00_概述.md: ○ 0 提取（概述类，允许——散文体无编号引语块）
+00_金句精选.md: 14/14 ✅
+ch01 prologue.md: 7/7 ✅
+ch02 chapter 1.md: 7/7 ✅
+ch03 chapter 2.md: 5/5 ✅
+ch04 chapter 3.md: 7/7 ✅
+ch05 chapter 4.md: 7/7 ✅
+ch06 chapter 5.md: 7/7 ✅
+ch07 chapter 6.md: 9/9 ✅
+ch08 chapter 7.md: 9/9 ✅
+ch09 chapter 8.md: 8/8 ✅
+ch10 chapter 9.md: 8/8 ✅
+ch11 chapter 10.md: 9/9 ✅
+ch12 chapter 11.md: 9/9 ✅
+ch13 chapter 12.md: 10/10 ✅
+ch14 chapter 13.md: 9/9 ✅
+ch15 chapter 14.md: 9/9 ✅
+ch16 chapter 15.md: 9/9 ✅
+ch17 chapter 16.md: 9/9 ✅
+ch18 chapter 17.md: 9/9 ✅
+ch19 chapter 18.md: 9/9 ✅
+ch20 chapter 19.md: 9/9 ✅
+ch21 chapter 20.md: 8/8 ✅
+ch22 chapter 21.md: 9/9 ✅
+ch23 chapter 22.md: 9/9 ✅
+ch24 chapter 23.md: 9/9 ✅
+ch25 chapter 24.md: 6/6 ✅
+ch26 chapter 25.md: 8/8 ✅
+ch27 chapter 26.md: 8/8 ✅
+ch28 chapter 27.md: 9/9 ✅
+ch29 chapter 28.md: 8/8 ✅
+ch30 chapter 29.md: 9/9 ✅
+ch31 chapter 30.md: 8/8 ✅
+ch32 chapter 31.md: 8/8 ✅
+ch33 chapter 32.md: 7/7 ✅
+ch34 chapter 33.md: 8/8 ✅
+ch35 chapter 34.md: 8/8 ✅
+ch36 chapter 35.md: 9/9 ✅
+ch37 chapter 36.md: 9/9 ✅
+ch38 chapter 37.md: 8/8 ✅
+ch39 chapter 38.md: 8/8 ✅
+ch40 chapter 39.md: 7/7 ✅
+ch41 chapter 40.md: 8/8 ✅
+ch42 chapter 41.md: 8/8 ✅
+ch43 chapter 42.md: 8/8 ✅
+ch44 chapter 43.md: 8/8 ✅
+ch45 chapter 44.md: 8/8 ✅
+ch46 chapter 45.md: 6/6 ✅
+ch47 chapter 46.md: 9/9 ✅
+ch48 chapter 47.md: 8/8 ✅
+ch49 epilogue.md: 6/6 ✅
+
+○ 概述类 1 个文件 0 提取——按设计允许（散文体，无编号引语块）
+
+=== 总计 437/437 引文可核实（100%）；完全干净文件 51/51；正文章节 0 提取 0；总览 0 提取转交 0；--full 整串取证 0 ===

@@ -1,0 +1,54 @@
+{
+  "chapter": "ch17",
+  "source": "text/ch17_chapter_16.txt",
+  "facts": [
+    {
+      "fact": "8月18日周日凌晨2点，Major Bohm 驾机出发，行动由 von Werra 的战斗机护航。",
+      "anchor": "0200 hours, Sunday, 18 August",
+      "start": 5,
+      "end": 34
+    },
+    {
+      "fact": "Bohm 因机上载有乘客而只能选 Heinkel 111，他本更想要更快的 Ju 88 或 Bf 110。",
+      "anchor": "but he had passengers, and passengers left him no choice but the Heinkel.",
+      "start": 471,
+      "end": 544
+    },
+    {
+      "fact": "Bohm 把轰炸机保持在两万五千英尺高度，航向 5,200 mils，并在 12,000 英尺切换氧气。",
+      "anchor": "levelling out at twenty-five thousand feet.",
+      "start": 1380,
+      "end": 1423
+    },
+    {
+      "fact": "Conrad 原定坐机腹炮位，但因下午演练时无法挤进狭小空间，改由 Hölzer 坐机腹，Conrad 爬到机鼻投弹瞄准位。",
+      "anchor": "He couldn’t fit into the confined space",
+      "start": 4184,
+      "end": 4223
+    },
+    {
+      "fact": "目标定为河口与海交汇处的北岸，高度九千英尺，两分钟后进入。",
+      "anchor": "Target on the nose where river meets sea, north bank.",
+      "start": 5640,
+      "end": 5693
+    },
+    {
+      "fact": "von Werra 先扫射河口炮位引开火力并报告「Panther clear」；Hölzer 观察到沙嘴已被放弃、完全没有防御和观察哨。",
+      "anchor": "They’ve abandoned it. Nothing on the spit at all.",
+      "start": 9939,
+      "end": 9988
+    },
+    {
+      "fact": "一架夜间战斗机从正后方逼近开火，子弹在 Conrad 眼前打穿 Plexiglas；Bohm 急转俯冲，最终钻进云层脱身。",
+      "anchor": "a round punching a hole in the Plexiglas",
+      "start": 10334,
+      "end": 10374
+    },
+    {
+      "fact": "脱险后 Conrad 呕吐。",
+      "anchor": "Conrad threw up.",
+      "start": 12165,
+      "end": 12181
+    }
+  ]
+}

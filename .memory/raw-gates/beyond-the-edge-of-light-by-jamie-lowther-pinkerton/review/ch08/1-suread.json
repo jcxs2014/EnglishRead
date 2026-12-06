@@ -1,0 +1,54 @@
+{
+  "chapter": "ch08",
+  "source": "text/ch08_chapter_7.txt",
+  "facts": [
+    {
+      "fact": "1938年10月2日星期日清晨，康拉德把宝马开进加米施别墅的车库；管家胡贝尔太太已打开百叶窗、生好客厅炉火，卡尔·弗里德里希让他们天亮前离开慕尼黑。",
+      "anchor": "BY THE TIME CONRAD STEERED THE BMW THROUGH THE OPEN doors",
+      "start": 29,
+      "end": 86
+    },
+    {
+      "fact": "在韦特施泰因旅馆，安娜讲述父亲曾让奥组委的里特尔·冯·哈尔特修改跳台规划，命令直接来自希特勒，以免跳台挡住别墅看山的视线。",
+      "anchor": "The order came straight from Herr Hitler.",
+      "start": 3646,
+      "end": 3687
+    },
+    {
+      "fact": "康拉德在旅馆酒吧上方看到“禁止犹太人入内”的牌子；安娜把账单记在父亲账上，三人随即离开。",
+      "anchor": "a sign above the bar that read No Jews Allowed",
+      "start": 5659,
+      "end": 5705
+    },
+    {
+      "fact": "三人躲进电影院看新片《Faded Melody》，米西与康拉德在黑暗中接吻，安娜因苹果酒睡着。",
+      "anchor": "Showing that afternoon was a new release: Faded Melody",
+      "start": 6104,
+      "end": 6158
+    },
+    {
+      "fact": "次日早晨，米西向安娜承认自己可能爱上康拉德，虽然两人认识才三天。",
+      "anchor": "‘But I’ve only known him three days.’",
+      "start": 9470,
+      "end": 9507
+    },
+    {
+      "fact": "康拉德带着绳索和背包回来宣布去攀岩；安娜留下与胡贝尔夫妇结账并商量圣诞节安排，嘱咐他们当晚回慕尼黑，因为米西第二天一早要坐火车。",
+      "anchor": "She has an early train tomorrow",
+      "start": 11760,
+      "end": 11791
+    },
+    {
+      "fact": "从梅岑多夫小教堂出发攀爬后，米西与康拉德比赛跑向岩壁，她在离终点十码处超过康拉德，先到崖底。",
+      "anchor": "She passed him with the grace of a gazelle ten yards short of the finish.",
+      "start": 14968,
+      "end": 15041
+    },
+    {
+      "fact": "在岩壁三百英尺高的草台上，两人发生关系；事后康拉德取出徕卡相机为米西拍照。",
+      "anchor": "He rummaged in the rucksack and pulled out the Leica.",
+      "start": 19339,
+      "end": 19392
+    }
+  ]
+}

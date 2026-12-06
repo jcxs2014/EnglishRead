@@ -1,0 +1,54 @@
+{
+  "chapter": "ch03",
+  "source": "text/ch03_chapter_2.txt",
+  "facts": [
+    {
+      "fact": "1938年7月15日晚十点，BBC 报道 Évian-les-Bains 的犹太难民会议无果而终，只有多米尼加和哥斯达黎加同意接收。",
+      "anchor": "has broken up without agreement",
+      "start": 687,
+      "end": 718
+    },
+    {
+      "fact": "Brigitte 说“没人要他们”，Kitty 举起酒杯骂她“dumb bitch”，Missie 把杯子从她手里拿走。",
+      "anchor": "You mean me, you dumb bitch.",
+      "start": 1122,
+      "end": 1150
+    },
+    {
+      "fact": "一周后 BBC 报道纳粹下令德国犹太人必须携带身份证。",
+      "anchor": "the Nazis had ordered the introduction of identity cards for German Jews",
+      "start": 2619,
+      "end": 2691
+    },
+    {
+      "fact": "庭院里 Anna 说德国“现在有秩序”，并称“不能不打破一些鸡蛋”。",
+      "anchor": "It cannot be done without breaking some of the eggs.",
+      "start": 3177,
+      "end": 3229
+    },
+    {
+      "fact": "Kitty 问 Missie 是跟她还是跟“这位 Fräulein”，Missie 迟疑太久，Kitty 转身走进黑暗。",
+      "anchor": "Are you with me, or with the Fräulein here?",
+      "start": 3865,
+      "end": 3908
+    },
+    {
+      "fact": "Kitty 出示父亲 Nathaniel Bramson 的电报：立即回国，7月31日中午 Imperial Airways 巴塞尔—伦敦，8月3日南安普顿—纽约，不得进入德、奥、意。",
+      "anchor": "PASSAGE BOOKED SOUTHAMPTON-NYC AUG 3",
+      "start": 5120,
+      "end": 5156
+    },
+    {
+      "fact": "Kitty 穿大衣戴贝雷帽、提着行李箱离开，只丢下一句“Get it now?”。",
+      "anchor": "She picked up the case and walked away.",
+      "start": 5276,
+      "end": 5315
+    },
+    {
+      "fact": "Kitty 走后 Missie 成为广播的实时翻译；到9月中旬她开始害怕这份差事，第一次把“war”译成“Krieg”。",
+      "anchor": "The first time she translated ‘war’ into ‘Krieg’",
+      "start": 7356,
+      "end": 7404
+    }
+  ]
+}

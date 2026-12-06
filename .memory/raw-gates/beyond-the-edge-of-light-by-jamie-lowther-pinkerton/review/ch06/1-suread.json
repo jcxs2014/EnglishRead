@@ -1,0 +1,54 @@
+{
+  "chapter": "ch06",
+  "source": "text/ch06_chapter_5.txt",
+  "facts": [
+    {
+      "fact": "《慕尼黑协定》签署十八小时后，弗里德里希一家和两位朋友穿过元首大楼外的人群，工人正卷起红地毯。",
+      "anchor": "Eighteen hours after the signing of the Munich Agreement",
+      "start": 320,
+      "end": 376
+    },
+    {
+      "fact": "弗朗茨拉着米茜挤到桥栏杆边，搂住她的腰、手掌贴在她髋部；米茜认定这是一见钟情。",
+      "anchor": "Franz let go of her hand and slipped his arm around her waist",
+      "start": 2318,
+      "end": 2379
+    },
+    {
+      "fact": "弗朗茨带众人进 Bürgerbräukeller 啤酒馆，告诉米茜 1923 年希特勒就是从这里发动政变。",
+      "anchor": "Nineteen twenty-three. The Führer launched his putsch from here.",
+      "start": 5019,
+      "end": 5083
+    },
+    {
+      "fact": "弗朗茨逼大家喝 Weissbier 并比赛，米茜喝到四升，把男人们都比下去后醉了。",
+      "anchor": "Four litres in, the conversation for Missie merged with the music",
+      "start": 5780,
+      "end": 5845
+    },
+    {
+      "fact": "乐队奏起《霍斯特·威塞尔之歌》，全场起立；康拉德独自坐着不动，弗朗茨低声骂他愚蠢。",
+      "anchor": "Conrad, alone in the hall, remained seated and silent",
+      "start": 7124,
+      "end": 7177
+    },
+    {
+      "fact": "康拉德拒绝道歉，骂米茜是“连酒都端不住的英国傻丫头”，安娜让他别扫兴，他起身离席。",
+      "anchor": "I’m not apologizing to anyone – certainly not a silly little English girl",
+      "start": 8560,
+      "end": 8633
+    },
+    {
+      "fact": "米茜抓起康拉德的空啤酒杯，掀开盖子吐了进去。",
+      "anchor": "Missie grabbed his empty stein, flipped the lid, and threw up into it.",
+      "start": 9028,
+      "end": 9098
+    },
+    {
+      "fact": "回到公寓，弗朗茨在米茜房门口把她按在门框上、用大腿顶住她，她喊“不”；康拉德开门盯着弗朗茨说“晚安，弗朗茨”，弗朗茨才退走。",
+      "anchor": "He pushed her back against the doorframe and thrust a thigh between hers.",
+      "start": 10054,
+      "end": 10127
+    }
+  ]
+}

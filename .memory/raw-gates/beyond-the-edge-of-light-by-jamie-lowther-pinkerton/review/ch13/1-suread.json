@@ -1,0 +1,54 @@
+{
+  "chapter": "ch13",
+  "source": "text/ch13_chapter_12.txt",
+  "facts": [
+    {
+      "fact": "米西次日早晨回到警卫室，前一晚的军士已下班，由一名同龄的哨兵默默护送。",
+      "anchor": "WHEN MISSIE ARRIVED BACK AT THE GUARDROOM THE NEXT morning",
+      "start": 34,
+      "end": 92
+    },
+    {
+      "fact": "湖边穿长外套的男子发现米西看他后，把茶杯和茶碟扔进水里。",
+      "anchor": "tossed the cup and saucer into the water",
+      "start": 926,
+      "end": 966
+    },
+    {
+      "fact": "安德森少校从胸前口袋掏出磨损的身份证给米西看，米西才把信交给他。",
+      "anchor": "The officer took a dog-eared identity card from his breast pocket",
+      "start": 3798,
+      "end": 3863
+    },
+    {
+      "fact": "穿便装者向米西宣读1939年《官方保密法》，要求她签字。",
+      "anchor": "I am now going to read you the Official Secrets Act of 1939",
+      "start": 4497,
+      "end": 4556
+    },
+    {
+      "fact": "安德森说法国战事使每天需翻译的电文超过一千条。",
+      "anchor": "that means over a thousand messages a day",
+      "start": 9293,
+      "end": 9334
+    },
+    {
+      "fact": "安德森问米西的教名，她回答叫朱莉娅（Julia）。",
+      "anchor": "I should have asked. What’s your Christian name?",
+      "start": 7852,
+      "end": 7900
+    },
+    {
+      "fact": "安德森介绍空军顾问邓肯·希尔德与炮兵上尉巴里·詹金斯（绰号Bombie）。",
+      "anchor": "Duncan Heald’ – Anderson indicated the RAF flight lieutenant",
+      "start": 12010,
+      "end": 12070
+    },
+    {
+      "fact": "沃伦军官辛西娅·麦克劳德-韦斯顿在值班室认出米西是旧日同学。",
+      "anchor": "‘Missie?’ The Wren officer gave Missie an equine grin.",
+      "start": 17440,
+      "end": 17494
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "chapter": "ch01",
+  "source": "text/ch01_prologue.txt",
+  "facts": [
+    {
+      "fact": "2019年，除周日全家带她外出吃午饭外，她每天坐在鲑肉粉色扶手椅上看电视。",
+      "anchor": "she sits in her salmon-pink armchair in front of the television",
+      "start": 97,
+      "end": 160
+    },
+    {
+      "fact": "她的丈夫死于癌症、女婿死于车祸，双重打击后三十年，女儿带着一儿一女拍下那张褪色全家照。",
+      "anchor": "losing her husband to cancer and son-in-law in a car smash",
+      "start": 1166,
+      "end": 1224
+    },
+    {
+      "fact": "孙子查理在她衣柜抽屉后面找到一只旧鞋盒，带到客厅放在她膝上。",
+      "anchor": "At the back of the drawer in your wardrobe, Granny.",
+      "start": 5211,
+      "end": 5262
+    },
+    {
+      "fact": "盒中一张海德堡城堡明信片贴着德国航空邮票，邮戳日期为 23.11.38。",
+      "anchor": "The date is just discernible: 23.11.38",
+      "start": 4491,
+      "end": 4529
+    },
+    {
+      "fact": "查理问 Conrad von Echlau 是谁，她说那是战前认识的一位朋友。",
+      "anchor": "Someone I knew before the war. A friend.",
+      "start": 7162,
+      "end": 7202
+    },
+    {
+      "fact": "她从书桌底层抽屉取出文件盒，里面有三四十篇打字稿，最上面一篇标注 3rd March, 1938。",
+      "anchor": "The top one reads 3rd March, 1938.",
+      "start": 8522,
+      "end": 8556
+    },
+    {
+      "fact": "她不许查理带走稿子，要他当场在这里读，并让他答应。",
+      "anchor": "Read it here. Now. Then",
+      "start": 8780,
+      "end": 8803
+    },
+    {
+      "fact": "她最后回答：Conrad von Echlau 战后从未再进入她的生活。",
+      "anchor": "Conrad von Echlau never came back into my life.",
+      "start": 9101,
+      "end": 9148
+    }
+  ]
+}

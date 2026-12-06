@@ -1,0 +1,54 @@
+{
+  "chapter": "ch15",
+  "source": "text/ch15_chapter_14.txt",
+  "facts": [
+    {
+      "fact": "康拉德乘容克机从东普鲁士到柏林朗斯多夫，与上级赫尔策会合后同车抵达卡琳宫。",
+      "anchor": "meeting at last light on the apron at Berlin Rangsdorf",
+      "start": 291,
+      "end": 345
+    },
+    {
+      "fact": "1921年戈林在瑞典遇见卡琳·冯·坎佐，九年后她病逝，卡琳宫成为纪念她的产业。",
+      "anchor": "In 1921 Hermann Göring met Carin von Kantzow",
+      "start": 2458,
+      "end": 2502
+    },
+    {
+      "fact": "赫尔策命令康拉德在帝国元帅面前保持沉默，只有被问才可说话。",
+      "anchor": "‘In the presence of the Reichsmarschall you are to remain silent,’",
+      "start": 5165,
+      "end": 5231
+    },
+    {
+      "fact": "戈林与伞兵之父、少将库尔特·施图登特一同出现，由阿德尔曼上校做简报。",
+      "anchor": "Generalmajor Kurt Student, father of German airborne forces",
+      "start": 8747,
+      "end": 8806
+    },
+    {
+      "fact": "阿德尔曼报告“鹰日”确认击落英机十三架，德军损失四十八架、重创三十九架。",
+      "anchor": "‘Thirteen, Oberst Adelman. Thirteen confirmed kills. And our losses?’",
+      "start": 11513,
+      "end": 11582
+    },
+    {
+      "fact": "“拉恩”行动目标是英格兰东岸的鲍德西庄园雷达站，英南与东岸至少二十座同类站。",
+      "anchor": "Bawdsey is an RDF station. One of at least twenty",
+      "start": 13634,
+      "end": 13683
+    },
+    {
+      "fact": "赫尔策连队为主力、康拉德的工兵排配属，赫尔策统一指挥，因需攻破混凝土设施。",
+      "anchor": "with Echlau’s troop of engineers attached",
+      "start": 18379,
+      "end": 18420
+    },
+    {
+      "fact": "赫尔策质疑空降方案后，戈林威胁换掉他；施图登特会后称海上撤离方案可由他上报。",
+      "anchor": "‘If this is too much for you, I will find another officer",
+      "start": 20704,
+      "end": 20761
+    }
+  ]
+}

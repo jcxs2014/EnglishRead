@@ -1,0 +1,54 @@
+{
+  "chapter": "ch05",
+  "source": "text/ch05_chapter_4.txt",
+  "facts": [
+    {
+      "fact": "慕尼黑副站长带四名铁道警察把下车乘客拦到站台栏杆旁；安娜认出三站台外那列火车是希特勒专列“美利坚号”。",
+      "anchor": "Anna was pointing at the only other train in the station, three platforms away.",
+      "start": 593,
+      "end": 672
+    },
+    {
+      "fact": "安娜认出穿黑衣的党卫军警卫旗队和穿白衣的德语少女联盟，并说自己曾是其中一员、当时很喜欢。",
+      "anchor": "‘The League of German Girls,’ Anna said. ‘I was one once. I loved it.’",
+      "start": 2739,
+      "end": 2809
+    },
+    {
+      "fact": "希特勒从米茜面前经过时抬眼看进她的眼睛。",
+      "anchor": "As he drew level with Missie, he raised his eyes and looked directly into hers.",
+      "start": 5852,
+      "end": 5931
+    },
+    {
+      "fact": "米茜对父亲弗里德里希博士说，希特勒当时离她只有父亲离她那么近，并为此发誓。",
+      "anchor": "‘He was right there. As far as you are from me, Father. I swear it.’",
+      "start": 5934,
+      "end": 6002
+    },
+    {
+      "fact": "卡尔·弗里德里希自称与希特勒是多年朋友、还是邻居，说希特勒就住在同一条街的公寓。",
+      "anchor": "We’ve been friends for many years. Indeed, we are neighbours.",
+      "start": 9707,
+      "end": 9768
+    },
+    {
+      "fact": "弗朗茨穿及踝皮大衣进门，先抱妹妹安娜，再向父母行礼，随后被介绍给米茜并吻她的手。",
+      "anchor": "‘Franz!’ Anna leapt up and threw her arms around him.",
+      "start": 10825,
+      "end": 10878
+    },
+    {
+      "fact": "弗朗茨介绍海德堡同学康拉德·冯·埃希劳男爵；康拉德纠正说男爵是他父亲，不是他。",
+      "anchor": "May I present my Heidelberg classmate, Conrad, Freiherr von Echlau.",
+      "start": 11676,
+      "end": 11743
+    },
+    {
+      "fact": "康拉德说因军事训练缺了海德堡最后六个月课程，因视力不行进了空军伞兵部队，绰号“幽灵”。",
+      "anchor": "I’ve ended up in the Fallschirmjäger with the other blind bats.",
+      "start": 13384,
+      "end": 13447
+    }
+  ]
+}

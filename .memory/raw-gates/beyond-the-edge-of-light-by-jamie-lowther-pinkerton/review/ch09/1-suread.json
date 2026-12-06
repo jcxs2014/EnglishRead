@@ -1,0 +1,54 @@
+{
+  "chapter": "ch09",
+  "source": "text/ch09_chapter_8.txt",
+  "facts": [
+    {
+      "fact": "七个月后的1939年5月5日星期五，米西到巴黎赴约；康拉德的信说军官训练结束后有36小时休假，约她在巴黎见面。",
+      "anchor": "A thirty-six-hour leave pass at the end of officer training",
+      "start": 1973,
+      "end": 2032
+    },
+    {
+      "fact": "在亨利埃特旅馆，老板娘亨利埃特夫人给米西一楼3号房，告知外门午夜上锁；她冷淡地称康拉德为“那个德国人”，拒绝透露他的房号，只答应转告。",
+      "anchor": "the larger for the outside door, which will be locked at midnight",
+      "start": 4961,
+      "end": 5026
+    },
+    {
+      "fact": "康拉德下楼，用生硬的英语称米西“奥姆斯比小姐”并吻她的手；两人走到街上拐角后，他把米西抱起来接吻。",
+      "anchor": "‘Ah, Miss Ormesby, how do you do,’ Conrad said in stilted English.",
+      "start": 6928,
+      "end": 6994
+    },
+    {
+      "fact": "两人选择先去圣母院；在协和广场的卢克索方尖碑和几座纪念碑前，康拉德每次讲解历史，米西就用吻打断他，绕广场走了近四十分钟。",
+      "anchor": "nearly forty minutes to lead Missie around the other monuments",
+      "start": 9454,
+      "end": 9516
+    },
+    {
+      "fact": "在旺多姆圆柱前，康拉德称拿破仑是暴君，并说法国人被他的神话蒙骗，“就像我们被希特勒蒙骗一样”。",
+      "anchor": "Just like we have with Hitler.",
+      "start": 11138,
+      "end": 11168
+    },
+    {
+      "fact": "在丽兹酒吧，康拉德为米西点了著名调酒师弗兰克·迈耶调制的“彩虹”鸡尾酒；他中途拿一张卡片给门房看后离开约十分钟。",
+      "anchor": "mixed by the most famous barman in the world",
+      "start": 11408,
+      "end": 11452
+    },
+    {
+      "fact": "出租车司机费利克斯·尤苏波夫是白俄，自称是刺杀拉斯普京的尤苏波夫亲王的侄子并与他同名，他提出可以带他们进谢赫拉扎德夜总会。",
+      "anchor": "‘Felix. Felix Yusupov, madame.’",
+      "start": 15944,
+      "end": 15975
+    },
+    {
+      "fact": "司机说圣母院塔楼在晚祷后关闭、只剩约十五分钟，提议给他十法郎去贿赂看门人，改在天黑后登塔。",
+      "anchor": "Give me a ten-franc bill and I’ll find out.",
+      "start": 17027,
+      "end": 17070
+    }
+  ]
+}

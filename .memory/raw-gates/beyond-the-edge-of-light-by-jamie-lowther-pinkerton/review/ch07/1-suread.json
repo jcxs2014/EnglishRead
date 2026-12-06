@@ -1,0 +1,54 @@
+{
+  "chapter": "ch07",
+  "source": "text/ch07_chapter_6.txt",
+  "facts": [
+    {
+      "fact": "安娜告诉米西，康拉德在晚宴上对所有人无礼，几乎引发骚乱；弗兰茨为此暴怒，早饭时两人一言不发，他出门躲避康拉德。",
+      "anchor": "He was very rude to you. Actually, he was rude to everyone",
+      "start": 964,
+      "end": 1022
+    },
+    {
+      "fact": "康拉德告诉米西，他原在海德堡学工程、想当工程师；妹妹达莉娅11岁，弟弟赖因哈德17岁，已想加入伞兵部队。",
+      "anchor": "Just my brother, Reinhard. He’s seventeen",
+      "start": 4812,
+      "end": 4853
+    },
+    {
+      "fact": "康拉德为昨晚在啤酒馆的行为向米西道歉，两人握手；随后他带米西到伊萨尔河畔的啤酒花园喝酒，聊了几个小时，双方都承认自己孤独。",
+      "anchor": "It’s me that should be saying sorry. I behaved like a pig.",
+      "start": 5525,
+      "end": 5583
+    },
+    {
+      "fact": "康拉德对米西说，纳粹政权创造的就业是在制造武器——坦克、飞机，以及为它们修公路和机场。",
+      "anchor": "Making weapons, Missie. Tanks and aeroplanes",
+      "start": 8813,
+      "end": 8857
+    },
+    {
+      "fact": "在博根豪森，米西和康拉德看见冲锋队把一户人家的行李从阳台扔下，银烛台和餐具散落街上；外号“牛脖”的冲锋队员一拳打在那家父亲脸上，又把冲过去的儿子踢倒在鹅卵石上。",
+      "anchor": "A couple of silver candlesticks and some cutlery clattered",
+      "start": 14072,
+      "end": 14130
+    },
+    {
+      "fact": "康拉德让米西留在原地，自己冲进人群，用肩膀撞倒一名举棍的冲锋队员；其余冲锋队员围上来，用棍棒和靴子把他打倒在地。",
+      "anchor": "he thrust aside the man holding them back and sprinted",
+      "start": 16544,
+      "end": 16598
+    },
+    {
+      "fact": "米西冲到“牛脖”面前挥舞护照，声称康拉德是她哥哥、他们的父亲是英国首相代表团中的高级将领，迫使对方把康拉德扶起来放行。",
+      "anchor": "Missie halted before him and waved her passport in his face.",
+      "start": 19358,
+      "end": 19418
+    },
+    {
+      "fact": "回到公寓，米西为康拉德擦洗伤口，两人接吻；弗兰茨推开安娜闯进来，卡尔·弗里德里希和安娜随后跟进，指控康拉德打架，安娜提议去加米施的别墅，卡尔·弗里德里希同意让康拉德开车送她们。",
+      "anchor": "She leant forward and kissed his lips.",
+      "start": 22914,
+      "end": 22952
+    }
+  ]
+}

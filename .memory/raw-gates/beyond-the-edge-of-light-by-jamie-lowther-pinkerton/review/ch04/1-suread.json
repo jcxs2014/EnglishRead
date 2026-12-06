@@ -1,0 +1,54 @@
+{
+  "chapter": "ch04",
+  "source": "text/ch04_chapter_3.txt",
+  "facts": [
+    {
+      "fact": "米茜梦见父亲换上军装、扛枪去找弟弟约翰尼叔叔，惊醒后哭着说“约翰尼叔叔已经死了”，安娜抱住她安慰。",
+      "anchor": "her brain rocketing twelve years and four thousand miles",
+      "start": 1785,
+      "end": 1841
+    },
+    {
+      "fact": "安娜向米茜保证不会打仗，并邀她离开勒罗西耶后到慕尼黑住、参加啤酒节。",
+      "anchor": "you’re to come and stay in Munich when we’re finished here",
+      "start": 2419,
+      "end": 2477
+    },
+    {
+      "fact": "勒罗西耶最后两周，女生们每天收听 BBC，为欧洲危机振奋或沮丧。",
+      "anchor": "The last fortnight at Le Rosier coincided with one of bluster",
+      "start": 2922,
+      "end": 2983
+    },
+    {
+      "fact": "米茜的翻译工作从每天一次变成每天两次，午饭后大家涌到公共休息室听广播。",
+      "anchor": "her skills were now required not once but twice a day",
+      "start": 3379,
+      "end": 3432
+    },
+    {
+      "fact": "安娜拒绝相信元首会让她们失望，米茜受她感染，两人与其他女生疏远。",
+      "anchor": "The exception was Anna. She refused to believe the Führer would fail them.",
+      "start": 3543,
+      "end": 3617
+    },
+    {
+      "fact": "安娜问米茜有没有和男人在一起过，米茜只承认吻过一个。",
+      "anchor": "Have you ever been with a man?",
+      "start": 5528,
+      "end": 5558
+    },
+    {
+      "fact": "安娜告诉米茜，男生跟她说话是因为害怕跟米茜说话，并说弗朗茨会爱上米茜。",
+      "anchor": "Franz is going to love you.",
+      "start": 6336,
+      "end": 6363
+    },
+    {
+      "fact": "安娜订好从鲁日蒙到慕尼黑的火车票，在伯尔尼换乘一次，周五清早出发。",
+      "anchor": "Anna booked the tickets from Rougemont to Munich, changing once at Bern",
+      "start": 7371,
+      "end": 7442
+    }
+  ]
+}

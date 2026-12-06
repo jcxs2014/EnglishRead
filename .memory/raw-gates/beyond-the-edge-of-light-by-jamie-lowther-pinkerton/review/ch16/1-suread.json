@@ -1,0 +1,54 @@
+{
+  "chapter": "ch16",
+  "source": "text/ch16_chapter_15.txt",
+  "facts": [
+    {
+      "fact": "8月17日周六傍晚，Missie 与 Evie 坐在红龙酒吧角落的桌旁，酒吧满座。",
+      "anchor": "Missie and Evie sat at a corner table in the saloon.",
+      "start": 170,
+      "end": 222
+    },
+    {
+      "fact": "两名穿军装的男人——军士 Horace Smith 与列兵 Batty（Eddie）——各端一杯啤酒来到桌前并坐下。",
+      "anchor": "Sergeant Horace Smith, at your service. The young pup here’s Private Batty.",
+      "start": 2344,
+      "end": 2419
+    },
+    {
+      "fact": "Horace 点破她在 BP 工作；Missie 回答自己到这儿快三个月了。",
+      "anchor": "‘Nearly three months.’",
+      "start": 3557,
+      "end": 3579
+    },
+    {
+      "fact": "叙述交代：她已一年多没和 Conrad 做爱，Conrad 的面容正开始在她记忆中淡去。",
+      "anchor": "It was over a year since she had made love to Conrad.",
+      "start": 4291,
+      "end": 4344
+    },
+    {
+      "fact": "Horace 问她有没有男友，她承认有，并说对方是空军、做地勤方面的工作。",
+      "anchor": "‘More the ground side of things.’",
+      "start": 5780,
+      "end": 5813
+    },
+    {
+      "fact": "当晚她回到 27 号，看见 Evie 门缝下有灯光，随后听见房里的男人声与床板声。",
+      "anchor": "she saw light beneath Evie’s door.",
+      "start": 7973,
+      "end": 8007
+    },
+    {
+      "fact": "午夜后 Hut 3 异常安静，一小时内只有三封电报归入 pile one；Missie 在 pile four 的一封信号里注意到 Bodentruppen 一词。",
+      "anchor": "in the hour since midnight just three were for pile one",
+      "start": 8557,
+      "end": 8612
+    },
+    {
+      "fact": "她向 Anderson 译出该句为「为地面部队部署提供近距空中支援」，不到三分钟完成校核；Anderson 带译文去 Main House，命她独自在外抽烟、不与人交谈、十分钟内回来。",
+      "anchor": "‘Provision of close air support for the deployment of ground forces.’",
+      "start": 13700,
+      "end": 13769
+    }
+  ]
+}

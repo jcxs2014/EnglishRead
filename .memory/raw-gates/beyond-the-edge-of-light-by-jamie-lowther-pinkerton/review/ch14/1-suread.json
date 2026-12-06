@@ -1,0 +1,54 @@
+{
+  "chapter": "ch14",
+  "source": "text/ch14_chapter_13.txt",
+  "facts": [
+    {
+      "fact": "时间跳到十周后，即8月15日星期四。",
+      "anchor": "Ten weeks later – Thursday, 15 August",
+      "start": 5,
+      "end": 42
+    },
+    {
+      "fact": "妹妹达莉娅说只有英雄才得骑士铁十字勋章，康拉德答自己只是入侵了别人的国家。",
+      "anchor": "Papa says only heroes get the Knight’s Cross.",
+      "start": 1256,
+      "end": 1301
+    },
+    {
+      "fact": "弟弟莱因哈德·冯·埃希劳比康拉德小四岁，穿伞兵制服提前乘马车到家。",
+      "anchor": "Reinhard von Echlau was four years younger than his brother.",
+      "start": 8347,
+      "end": 8407
+    },
+    {
+      "fact": "母亲在晚宴举杯，称三个“小男孩”都回家了。",
+      "anchor": "‘To my little boys – all three of you.’",
+      "start": 12202,
+      "end": 12241
+    },
+    {
+      "fact": "父亲鲁迪男爵称冯·帕本告诉他希特勒与德皇正在谈判，康拉德当面反驳。",
+      "anchor": "‘The Corporal and His Majesty are talking. Von Papen himself told me so.’",
+      "start": 13270,
+      "end": 13343
+    },
+    {
+      "fact": "康拉德在卧室写信，最后一封写给阵亡战友的遗孀韦伯夫人。",
+      "anchor": "He wrote Frau Weber on the envelope",
+      "start": 18802,
+      "end": 18837
+    },
+    {
+      "fact": "母亲交出米西十月托施密特夫人送来的信与Boucheron首饰盒，康拉德拒绝看信。",
+      "anchor": "‘October.’ She couldn’t look him in the eye.",
+      "start": 20627,
+      "end": 20671
+    },
+    {
+      "fact": "康拉德把Boucheron钻石勿忘我胸针送给达莉娅，说它有魔力，想他们时摸一摸即可。",
+      "anchor": "This is for you. It’s a forget-me-not – but you know that already",
+      "start": 23674,
+      "end": 23739
+    }
+  ]
+}
