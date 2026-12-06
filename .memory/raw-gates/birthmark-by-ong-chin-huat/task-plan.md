@@ -83,8 +83,8 @@
 | 73 | ch73 | Chapter 73 | Nicole | 562 | 已写 | 74def4edd |
 | 74 | ch74 | Chapter 74 | Bali | 605 | 已写 | b345324ff |
 | 75 | ch75 | Chapter 75 | Bali | 645 | 已写 | e82b04e58 |
-| 76 | ch76 | Chapter 76 | Bali | 1180 | 已写 | |
-| 77 | ch77 | Chapter 77 | Bali | 833 | 待写 |  |
+| 76 | ch76 | Chapter 76 | Bali | 1180 | 已写 | 7bb5f66c5 |
+| 77 | ch77 | Chapter 77 | Bali | 833 | 已写 | |
 | 78 | ch78 | Chapter 78 | Nusa Penida | 1108 | 待写 |  |
 | 79 | ch79 | Chapter 79 | Li Yen | 725 | 待写 |  |
 | 80 | ch80 | Chapter 80 | Li Yen | 824 | 待写 |  |
