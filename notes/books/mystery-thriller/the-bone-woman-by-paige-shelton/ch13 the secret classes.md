@@ -53,7 +53,7 @@ modified: "2026-12-06"
 **中文理解**：Minnie 说自己没有当个好学生的胆量；父亲其实没做什么，只是先给他们看图片，让他们知道这门手艺大概是怎么回事。课只上了七节；她本来打算第八节之后就不去了，可就在第七节……“天啊”。
 **关键词**：intestinal fortitude / pictures / seven classes / eighth class / seventh / Jesus
 **为什么这样写**：“intestinal fortitude”是自嘲，先把“逃”说成自己胆子小；“only seven classes”把范围缩到极小，紧接着“eighth”和“seventh”的错位暴露了计划被打断。最后的省略号和“oh, Jesus”让她第一次在 Hazel 面前失态，读者知道第七节课出了事，但还不知道是什么。
-**读者视角提示**：注意她先提“第八节”再改口“第七节”，这不是口误式的闲笔，而是说明第七节课后课程就结束了。她脸上的血色变化也为下一段的具体描述做准备。
+**读者视角提示**：注意她先提“第八节”再改口“第七节”，这不是口误式的闲笔，而是说明第七节课后课程就结束了。她在这里第一次失态，下一段的具体描述因此更让人不安。
 
 > **原句 8:** "“Someone had brought in something. It was a bird, but only in the front. A fish in the back, and it had … feet. I didn’t know what animal they came from.”"
 **中文理解**：Minnie 说有人带来了一样东西：正面是鸟，背面是鱼，还长着脚；她不知道那些脚属于什么动物。
@@ -71,13 +71,13 @@ modified: "2026-12-06"
 **中文理解**：Minnie 说她始终没弄清是谁做的；其他孩子后来告诉她课程结束了，而且事情变得更糟，但没人肯多说。他们订过约、发过誓保持沉默，而其他人知道的比她还多，却什么也不肯告诉她。
 **关键词**：never found out / worse / pact / vow of silence / others
 **为什么这样写**：“never found out”先把她的证词封顶：她只是目击者，不是知情者。接着“got even worse”把恐怖推到幕后，读者只知道还有更坏的事。“pact, a vow of silence”解释了她为什么连对警长都不肯交名字；最后“the others know even more”又留下新的缺口，让名单变得更重要。
-**读者视角提示**：这段说明 Minnie 的沉默不是包庇，而是守约；同时提醒读者，她不是唯一的目击者。她越强调“别人知道更多”，Hazel 越有理由追问名单。
+**读者视角提示**：这段说明 Minnie 的沉默不是包庇，而是守约；同时提醒读者，她不是唯一的目击者。她越强调“别人知道更多”，名单就越不可能被一直按住。
 
 > **原句 11:** "“I’ve never told anyone about this part, but on that … thing that I saw, there was a red scarf—well, a scarf, I think it was soaked in blood—around its neck.”"
 **中文理解**：Minnie 说这部分她从没告诉过任何人：她当年看到的那件东西脖子上围着一条红围巾——嗯，一条围巾，她觉得是浸过血的——就绕在脖子上。
 **关键词**：never told anyone / thing / red scarf / soaked in blood / neck
 **为什么这样写**：开头“I’ve never told anyone about this part”先把话的重量加上去；中间的“that … thing”说明她连称呼都迟疑，“well, a scarf, I think”又保留了不确定。最后“soaked in blood”与第一具骨架的红围巾形成直接对应，两条时间线在这一句里接上。
-**读者视角提示**：注意她说的是“一条围巾”，并没有断言就是同一条；但颜色、位置和血的处理方式已经足够让 Hazel 震动。这个细节把二十年前的课堂事件从旧事变成当前案件的预兆。
+**读者视角提示**：注意她说的是“一条围巾”，并没有断言就是同一条；但颜色、位置和血的处理方式已经足够让听者震动。这个细节把二十年前的课堂事件从旧事变成当前案件的预兆。
 
 > **原句 12:** "She gasped and tears filled her eyes as her hand covered her mouth, and she nodded. “A tail,” she managed to whisper the words."
 **中文理解**：她倒吸一口气，眼泪涌上来，手捂住嘴，点了点头。“一条尾巴，”她勉强低声说出这几个字。
@@ -109,7 +109,7 @@ modified: "2026-12-06"
 ### ⭐ 常用
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
-| trailer | 拖车屋；活动房屋 | as I came to a stop outside Minnie’s trailer, I wondered why she hadn’t moved closer to town. |
+| trailer | 拖车屋；活动房屋 | The Jeep took bumps and divots like a pro, but as I came to a stop outside Minnie’s trailer, I wondered why she hadn’t moved closer to town. |
 | firepit | 火坑 | A firepit sat in front of the trailer, its border done in big rocks probably gathered from a nearby riverbed—dry except when it flooded. |
 | satellite | 卫星天线 | You missed the satellite out there? |
 | podcast | 播客 | I still didn’t want to listen to the podcast, but I would. |
