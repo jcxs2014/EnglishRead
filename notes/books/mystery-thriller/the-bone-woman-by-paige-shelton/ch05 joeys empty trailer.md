@@ -6,9 +6,9 @@ modified: "2026-12-06"
 # 05. Chapter 5
 
 ## 本章导航
-- **一句话概括**：Hazel 开车到镇郊的 Smoot 拖车屋找失踪的 Joey：Trisha 的朋友发帖称附近发现“尸体”，实际上只是一具骸骨；拖车屋前门开着却空无一人，她留下字条后查看骨堆，想到 Jerry 有摆骨的技术和耐心，最后与一只郊狼对视后离开。
+- **一句话概括**：Hazel 开车到镇郊的 Smoot 拖车屋找失踪的 Joey：Trisha 的朋友发帖称附近发现尸体，Hazel 指出骸骨并不等于尸体；拖车屋前门开着却空无一人，她留下字条后查看骨堆，想到 Jerry 有摆骨的技术和耐心，最后与一只郊狼对视后离开。
 - **情感弧线位置**：本章在警察局报案之后、调查全面展开之前，是一段向内走的过渡。Hazel 带着此前的伤和疲惫独自出镇，先被“尸体”传闻牵着走，随后在 Jerry 的拖车屋和骨堆之间翻出旧日情谊与怀疑；结尾与郊狼的对峙把情绪落到她对父亲、对杀戮与自我惩罚的思考上。
-- **线索结构**：① “尸体”传闻：Trisha 的朋友发帖称附近发现尸体，Hazel 判断那只是一具骸骨，朋友住处离骸骨约四分之一英里，电话只得到语音信箱已满的提示；② Joey 失联：拖车屋前门开着、屋内无人，Jerry 的电话直接转语音信箱，Hazel 留下字条；③ Jerry Smoot：与 Wilmot 关系亲近，二十年前把 Joey 从女儿处接走，收集并处理兽骨；Hazel 想到他既有摆骨的技术和耐心，也可能知道 extra phalanx 会把 Wilmot 的名字牵出来；④ 郊狼：与 Hazel 对视后自行离开，映出她只做观察者、不做猎人的自我约束。
+- **线索结构**：① “尸体”传闻：Trisha 的朋友发帖称附近发现尸体，Hazel 指出骸骨并不等于尸体，朋友住处离骸骨约四分之一英里，电话只得到语音信箱已满的提示；② Joey 失联：拖车屋前门开着、屋内无人，Jerry 的电话直接转语音信箱，Hazel 留下字条；③ Jerry Smoot：与 Wilmot 关系亲近，二十年前把 Joey 从女儿处接走，收集并处理兽骨；Hazel 想到他既有摆骨的技术和耐心，也可能知道 extra phalanx 会把 Wilmot 的名字牵出来；④ 郊狼：与 Hazel 对视后自行离开，映出她只做观察者、不做猎人的自我约束。
 - **人物弧线**：Hazel：从带伤赶路的疲惫，到在空拖车屋中的警觉，再到把 Jerry 放进嫌疑名单时的情感阻力；她先强迫自己相信 Smoots 一家与此无关，又立刻承认那只是希望，判断与感情互相拉扯。Jerry：遇事会先自己动手的祖父，对骨头有近乎痴迷的耐心；Joey：始终缺席，只在别人的转述里存在。
 - **叙事手法**：第一人称过去时；大量倒叙与家史插叙把拖车屋、Jerry 的骨堆和 Wilmot 的旧事织在一起；用短句停顿制造节拍；结尾以郊狼对峙收束，动作很少而象征很重，把案件调查暂时转成对自我位置的辨认。
 
@@ -16,7 +16,7 @@ modified: "2026-12-06"
 > **原句 1:** "I WAS CAREFUL OF  the injury on my finger, double wrapped in some duct tape I’d found under the Jeep’s back seat to keep the gauze in place. And my lower back twinged on the journey out to Joey’s place along the unpaved roads toward the outskirts of Black Vulture. It was a bumpy ride to say the least."
 **中文理解**：开篇先把此前袭击的后果压回身体：Hazel 用吉普后座找到的强力胶带把受伤的食指缠了两层，固定住纱布，又忍着下背的酸痛，沿通往 Black Vulture 镇郊的未铺路面去 Joey 的住处。她把这段路总结成一句轻描淡写的“颠得厉害”。
 **关键词**：injury / duct tape / lower back / unpaved roads / outskirts
-**为什么这样写**：先写手指的伤，再写胶带和纱布，读者的注意力被按在具体的身体感受上。“double wrapped”与“some duct tape”说明她只能就地凑合包扎，镇上医疗资源稀缺的事实不用额外解释。下背的“twinged”提醒读者，此前的袭击不是纸面情节，疼痛一直跟着她上路；最后用“a bumpy ride to say the least”轻轻收住，把艰难藏在语气里。
+**为什么这样写**：先写手指的伤，再写胶带和纱布，读者的注意力被按在具体的身体感受上。“double wrapped”与“some duct tape”说明她只能就地凑合包扎。下背的“twinged”提醒读者，此前的袭击不是纸面情节，疼痛一直跟着她上路；最后用“a bumpy ride to say the least”轻轻收住，把艰难藏在语气里。
 **读者视角提示**：这层胶带和后背的酸痛会一直跟着她。记住她是在带伤、疲惫的状态下独自出镇，后面每一个判断都带着身体的不便，而不是全知的从容。
 
 > **原句 2:** "I made a disgruntled noise as I went through a rut that would take out a lesser vehicle’s suspension before I stopped, rested my arms on the steering wheel, and squinted at the sight ahead. It was always disturbing, even if you’d seen it before, even if you knew it was simply a part of Black Vulture."
@@ -40,13 +40,13 @@ modified: "2026-12-06"
 > **原句 5:** "Twenty years ago, Jerry Smoot had driven to his meth head daughter’s trailer and gathered Joey. Rumor was that he hadn’t even bothered to explain himself, just took the toddler and brought him back to his place. Further rumors stated that his daughter hadn’t even noticed, never said a word."
 **中文理解**：二十年前，Jerry Smoot 开车到吸毒成瘾的女儿的拖车屋，把 Joey 带了回来。传闻他没有解释，直接把幼儿带走；还有传闻说，他的女儿甚至没注意到，一句话也没说。
 **关键词**：Twenty years ago / meth head daughter / toddler / never said a word
-**为什么这样写**：两个“Rumor”把这段家史标成镇上口耳相传的版本，而不是法庭记录；信息来源不确定，读者只能像 Hazel 一样听故事。“meth head”是刺耳的标签，“never said a word”把母亲的缺席写得冰冷。Jerry 不解释就带走孩子，说明他遇事会先自己动手，不等别人解释或同意，这一点与他对骨头、对家庭的执念连在一起。
+**为什么这样写**：两个“Rumor”把这段家史标成镇上口耳相传的版本，而不是法庭记录；信息来源不确定，读者只能像 Hazel 一样听故事。“meth head”是刺耳的标签，“never said a word”把母亲的缺席写得冰冷。Jerry 不解释就带走孩子，说明他遇事会先自己动手，不等别人解释或同意；这种性格也会成为 Hazel 后来想到他的原因之一。
 **读者视角提示**：这段不是闲笔：Jerry 擅自带走 Joey，说明他相信“该做就做”，不太等官方程序。记住这个性格，后面 Hazel 推理时正好用得上。
 
 > **原句 6:** "Once I could see inside, I could tell that no one, dead or alive, was in living room or small attached kitchen. The space was messy, with a crocheted blanket over the back of the threadbare couch, a few empty beer cans here and there."
 **中文理解**：看清屋内后，Hazel 能确定客厅和小厨房里没有人，死的活的都没有。屋里很乱：一条钩针编织的毯子搭在磨旧的沙发背上，四处散着几个空啤酒罐。
 **关键词**：no one / dead or alive / crocheted blanket / threadbare couch
-**为什么这样写**：“no one, dead or alive”是本章第一次明确把死亡可能性说出口，比单纯说“没人”更冷。“crocheted blanket”和“threadbare couch”把拖车屋写成有人生活的家，而不是废弃空屋；“a few empty beer cans”又添了一点独居的凌乱。日常细节与死亡念头并置，制造出安静的诡异。
+**为什么这样写**：“no one, dead or alive”是本章第一次明确把死亡可能性说出口，比单纯说“没人”更冷。“crocheted blanket”和“threadbare couch”把拖车屋写成有人生活的家，而不是废弃空屋；“a few empty beer cans”又添了一点日常的凌乱。日常细节与死亡念头并置，制造出安静的诡异。
 **读者视角提示**：屋内有人生活的痕迹，却没有人在——这种日常的空缺比任何异常都更让人不安。留意毯子和啤酒罐：它们让屋子保持“有人住”的样子，却和空无一人的事实形成反差。
 
 > **原句 7:** "I didn’t want to include either of them on any list, but Jerry had known Wilmot well. He could have posed the bones into whatever he wanted—he had both the skill and the patience. … He would know how in some way Wilmot’s name would come up because of the extra phalanx."
@@ -69,7 +69,7 @@ modified: "2026-12-06"
 | unconventional | 非传统的；不循常规的 | If anyone understood grief over someone who’d lived with bad or unconventional decisions, it was me. |
 | unsettling | 令人不安的；使人不自在的 | Open doors, though always a little odd, weren’t necessarily as unsettling out here as they might be in a heavily populated suburb. |
 | disappearance | 失踪；消失 | I also wondered about Joey’s seeming disappearance—enough to take a closer look. |
-| suspicious | 可疑的；引起怀疑的 | The piles had grown, but I wasn’t going to take the time to sift through them for anything suspicious. |
+| threadbare | 磨旧的；破旧的 | The space was messy, with a crocheted blanket over the back of the threadbare couch, a few empty beer cans here and there. |
 
 ### ⭐⭐ 进阶
 | 词/短语 | 释义 | 例句 |
@@ -90,4 +90,4 @@ modified: "2026-12-06"
 | jerk | 混蛋；傻瓜 | Joey was probably just somewhere being a jerk. |
 
 ## 一句话总结
-Hazel 到镇郊的 Smoot 拖车屋找失踪的 Joey：Trisha 朋友的帖子把一具骸骨说成尸体；拖车屋门开着却空无一人，她留下字条后查看骨堆，想到 Jerry 有摆骨的技术和耐心，最后与一只郊狼对视后离开。
+Hazel 到镇郊的 Smoot 拖车屋找失踪的 Joey：Trisha 的朋友发帖称发现尸体，Hazel 指出骸骨并不等于尸体；拖车屋门开着却空无一人，她留下字条后查看骨堆，想到 Jerry 有摆骨的技术和耐心，最后与一只郊狼对视后离开。
