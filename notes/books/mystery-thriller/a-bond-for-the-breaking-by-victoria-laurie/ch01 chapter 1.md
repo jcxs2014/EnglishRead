@@ -27,7 +27,7 @@ modified: "2026-12-06"
 
 > **原句 3:** "Why would my boss endeavor to do something so ridiculous, you ask? To punish me, of course. You see I’d dared to end our nearly two-hundred-year-old romance after I’d fallen for another man."
 **中文理解**：她自问老板为何要这样整她，答案只有两个字：惩罚。因为她先结束了两人近两百年的恋情，还爱上了一个 unbound 的普通人。
-**关键词**：endeavor / punish / romance / unbound
+**关键词**：endeavor / punish / romance / another man
 **为什么这样写**：设问加自答，把叙述变成一场当面的控诉；“dared”一词暗示在她所处的权力结构里，分手本身就是僭越。
 **读者视角提示**：这里只给了她的版本；Elric 为何把公事当私刑，后文会用他的登场补上另一半。
 
@@ -39,7 +39,7 @@ modified: "2026-12-06"
 
 > **原句 5:** "“I had no choice,” I insisted. Because I hadn’t. “Anyway, Gib had been under the spell of the Promise at the moment I destroyed it, and all that magic had to go somewhere.”"
 **中文理解**：面对 Arlo 听说她炸毁 Pandora’s Promise，Dovey 先强调自己别无选择，再解释 Gib 因此被溢出的魔法“附带绑定”；一句话把事故、男友的能力来源和后续风险串在一起。
-**关键词**：insisted / Pandora’s Promise / spell / magic
+**关键词**：insisted / Promise / spell / magic
 **为什么这样写**：插入短句“Because I hadn’t.”像心里补刀，表明她至今仍在为自己辩护；对话体让设定说明不显生硬。
 **读者视角提示**：“all that magic had to go somewhere”是全书能力体系的关键规则，后文 Gib 的稀有天赋由此成立。
 
