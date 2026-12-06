@@ -1,0 +1,74 @@
+{
+  "chapter": "ch11",
+  "text_file": "text/ch11_chapter_10.txt",
+  "facts": [
+    {
+      "summary": "魔法练习后，塞布与蕾米并肩躺在长满苔藓的地上；塞布意识到自己正危险地爱上她，慌忙催她回去睡觉。",
+      "anchor": "And Seb was in grave danger of falling for her.",
+      "start": 892,
+      "end": 939
+    },
+    {
+      "summary": "蕾米问起塞布的母亲；塞布回忆母亲米里善良、风趣、厨艺糟糕，喜欢家具抛光剂和安布罗斯头发的味道，并在他十五岁时带他去特雷莫兰湾艺术中心上珠宝制作课。",
+      "anchor": "‘What was your mother like?’",
+      "start": 4932,
+      "end": 4960
+    },
+    {
+      "summary": "蕾米坦白自己的母亲善于操纵、极度自私，用她的不安全感控制她，谎称塞莱斯特不欢迎她，几个月前还抛下她跟一个男人跑了。",
+      "anchor": "She could be manipulative and incredibly selfish at times.",
+      "start": 8337,
+      "end": 8395
+    },
+    {
+      "summary": "哈德森从老灯笼店出来，挥着信封向蕾米下正式通知：十四天内不还债，就向法院申请对房产的抵押权。",
+      "anchor": "This letter serves notice that unless the debt is repaid within fourteen days, I’ll be applying to the court for a charge on the property.",
+      "start": 11357,
+      "end": 11495
+    },
+    {
+      "summary": "哈德森逼问蕾米能否还钱，蕾米答不能；他把信硬塞给她，并斥责她装可怜、操纵塞布。",
+      "anchor": "He thrust the letter at her.",
+      "start": 13059,
+      "end": 13087
+    },
+    {
+      "summary": "蕾米失控，把魔法射向天空却削断书店上方巨橡树的树枝，树枝砸中哈德森将他击倒；塞布探脉确认他还活着。",
+      "anchor": "Hudson Knightley was struck by the falling branch and hit the ground like a felled tree.",
+      "start": 14578,
+      "end": 14666
+    },
+    {
+      "summary": "塞布点破蕾米有治愈能力（此前她肩伤自行愈合被他察觉），引导她把手放在哈德森头两侧施治；哈德森苏醒后仍不领情，扬言要控告蕾米袭击。",
+      "anchor": "you appear to have healing powers",
+      "start": 16414,
+      "end": 16447
+    },
+    {
+      "summary": "塞布回房发现哈德森抱着米里的遗物衣服痛哭，反复说想念她、没有她不知自己是谁；塞布决定先安慰父亲而不是训斥。",
+      "anchor": "I miss you, Mhairi. I can’t do this without you.",
+      "start": 24500,
+      "end": 24548
+    }
+  ],
+  "relationships": [
+    "塞布与蕾米：塞布承认自己正危险地爱上她，却自我说服只做朋友；两人在林中散步、谈及家人，关系明显升温。",
+    "蕾米与她母亲：母亲操纵、控制并最终抛弃她，蕾米对母亲既爱又恨。",
+    "蕾米与塞莱斯特（外祖母）：母亲谎称塞莱斯特不欢迎她，导致蕾米从未探望外祖母。",
+    "哈德森与塞布：父子对立，哈德森指责儿子偏向“敌人”，塞布首次几乎想动手打父亲。",
+    "哈德森与米里（亡妻）：哈德森仍深陷丧妻之痛，私下抱着她的衣物痛哭。",
+    "哈德森与蕾米：债权人与债务人，哈德森下最后通牒并威胁诉讼。",
+    "哈德森与伊斯拉：哈德森反对伊斯拉在店里试用。",
+    "塞布与安布罗斯：兄弟；塞布意识到安布罗斯近来很少笑。",
+    "塞布与奈杰尔：狗兼魔法助手，本章被派去照看蕾米。"
+  ],
+  "numbers_dates": [
+    "十四天（14 days）：还债最后期限，否则申请房产抵押权。",
+    "一周（only been here a week）：哈德森称蕾米来岛仅一周。",
+    "几个月前（a few months ago）：蕾米母亲抛下她跟男人离开。",
+    "十五岁（when I was fifteen）：塞布与母亲在特雷莫兰湾上珠宝制作课。",
+    "周日（Sunday）：海上的士周日开得晚，游客尚未到；当天是周日。",
+    "开店前三十分钟（thirty minutes before opening）：安布罗斯每天站柜台的时间。",
+    "十四个（fourteen days）另见法院通知；哈德森称蕾米开店“什么都没做”。"
+  ]
+}

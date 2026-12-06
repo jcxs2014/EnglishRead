@@ -133,7 +133,7 @@ modified: "2026-12-06"
 
 **为什么这样写**：治愈能力的揭示不是靠设定说明，而是靠 Seb 的观察：他早就看见了，只是没说。这让「魔法」从破坏性的诅咒变成可以救人的天赋，也让 Remy 的价值第一次被正面确认。读者会和她一起愣住：原来她不只是危险。
 
-**读者视角提示**：注意「the other day」——说明 Seb 从第一次见面就在留意她；这份关注从她受伤那次就开始了，比任何告白都早。
+**读者视角提示**：注意「the other day」——说明 Seb 在她受伤那次就留意到了；这份关注比任何告白都早。
 
 > **原句 13:** "Seb helped Remy to her feet. ‘My father’s an ungrateful sod, but I’m not. Thank you for saving him.’ He kissed her cold cheek. He had no idea whether it was appropriate but she looked so shellshocked, he needed to show her how much her actions had meant to him."
 
