@@ -28,28 +28,35 @@ modified: "2026-12-06"
 **为什么这样写**：三个短句，一个动作，节奏快得像连续挨打。"This day was just getting better" 是反话，越轻描淡写越显愤怒；"spat on the ground" 把情绪落回身体。桥是整场战役的支点，作者用一次爆炸就把它抽走，也把 Igluk 的计划打乱。
 **读者视角提示**：注意 Igluk 的第一反应不是下令，而是吐口水；他的权力建立在情绪威慑上，遇到挫折也先用身体发泄。
 
-> **原句 3:** "“I do not see any goblin scouts, mage! You do not know who stands in defiance or how many of us will be in line to slit your throat. Your goblins are away up north making nothing but a fuss hunting hunds, who are not even allied to us. Your control is failing, mage. I laugh at your effort to seek victory.”"
+> **原句 3:** "Igluk began to search his mind and soon found the right spell. As the orc-mage he had the ability to reconstitute the bridge and reverse the explosion for long enough to force a crossing. Then he could fashion a crude crossing for temporary purposes, but this was not what really had his mind racing."
+
+**中文理解**：Igluk 在脑中搜寻，很快找到了那道法术。作为兽人法师，他有能力把桥复原、让爆炸逆转足够久，以便强行过桥；之后他还能搭一个临时的简陋通道——但真正让他心神不宁的并不是这个。
+**关键词**：search his mind / reconstitute the bridge / reverse the explosion / crude crossing
+**为什么这样写**：这段把「法师」的能力具体化：不是召唤风暴，是逆转一次爆炸、把烧毁的桥暂时复原。"for long enough to force a crossing" 说明连他自己也知道这是限时工程；"this was not what really had his mind racing" 则在战术信息后面埋了一个更大的悬念——他闻到的那股气味。能力越大，后面的分心越危险。
+**读者视角提示**：注意「足够久」这个限制；后面精灵的挑衅正是围绕「你能维持多久」做文章。
+
+> **原句 4:** "“I do not see any goblin scouts, mage! You do not know who stands in defiance or how many of us will be in line to slit your throat. Your goblins are away up north making nothing but a fuss hunting hunds, who are not even allied to us. Your control is failing, mage. I laugh at your effort to seek victory.”"
 
 **中文理解**：Aarun 隔河喊道：法师，我一个哥布林斥候都没看见！你根本不知道谁在抵抗你，也不知道有多少人排着队要割你的喉咙。你的哥布林跑到北边去了，除了追着 hund 瞎折腾什么也没干——而 hund 根本不算我们的盟友。你的控制正在失效，法师。你求胜的样子让我发笑。
 **关键词**：goblin scouts / slit your throat / not even allied / your control is failing
 **为什么这样写**：Aarun 的每一句都在戳 Igluk 最怕的地方：情报失灵、控制松动、部下不听话。"who are not even allied to us" 是故意说谎——hund 正是他的底牌；这句谎话既是战术欺骗，也是给读者的反讽。"I laugh at your effort" 把挑衅推到顶点，为后面挨的那道闪电做铺垫。
 **读者视角提示**：记住这句「不是盟友」；它和下一段 Aarun 对矮人说的实话正好相反，说明他对不同的人说不同版本的真话。
 
-> **原句 4:** "Hades alone can control them, but no matter how powerful that is, the orc’s instinct for preservation still exists as well. Now more than ever, the right declaration from Cappa at the right time might distract the mage long enough for my guards to hit home, especially if he is putting all his focus on the bridge."
+> **原句 5:** "Hades alone can control them, but no matter how powerful that is, the orc’s instinct for preservation still exists as well. Now more than ever, the right declaration from Cappa at the right time might distract the mage long enough for my guards to hit home, especially if he is putting all his focus on the bridge."
 
 **中文理解**：Aarun 说：只有 Hades 能控制它们，但无论那股力量多强，兽人求生的本能依然存在。现在比任何时候都更该让 Cappa 在恰当的时机说出一段恰当的话，好分散法师的注意力，让我的卫队射中目标——尤其当他把全部心思都放在桥上的时候。
 **关键词**：Hades alone / instinct for preservation / right declaration / distract the mage
 **为什么这样写**：这段把整个计划拆成两个支点：兽人的求生本能，和 Cappa 的「现身」。"the right declaration" 没有说内容，只强调时机——这是一场靠心理空隙打赢的仗，不是靠兵力。"especially if he is putting all his focus on the bridge" 则把敌人的专注变成可利用的弱点：越专心修桥，越看不见箭。
 **读者视角提示**：注意 Aarun 从头到尾没把 Cappa 当战士用，而是当「信息炸弹」用；这也解释了前面他为什么反对让人类过早暴露。
 
-> **原句 5:** "“Those behind you have chosen loyalty. Shame you did not show this to me, child. You and your followers are banished from the mountains. I will hunt the goblins to the great sea. When we return, we will go to our dens, and you will never set foot near the glacier again. Is this clear?”"
+> **原句 6:** "“Those behind you have chosen loyalty. Shame you did not show this to me, child. You and your followers are banished from the mountains. I will hunt the goblins to the great sea. When we return, we will go to our dens, and you will never set foot near the glacier again. Is this clear?”"
 
 **中文理解**：Sadzie 说：你身后那些选择了忠诚。可惜你没对我表现出这份忠诚，孩子。你和你的人被逐出群山。我会把哥布林一路猎到大海。等我们回来，就回自己的巢穴——而你再也别想踏足冰川附近。听清楚了吗？
 **关键词**：chosen loyalty / banished / the great sea / never set foot
 **为什么这样写**：判决分三步：先承认追随者的忠诚（把女儿孤立出来），再宣布流放，最后划定地理边界（大海、冰川）。"child" 这个称呼在判决里出现了两次，既是母亲的口气，也是权力的口气。"never set foot near the glacier" 是最重的一句——冰川是 hund 的家园，剥夺它等于剥夺归处。
 **读者视角提示**：注意 Sadzie 没有否认女儿做的事有价值，她否认的是程序和权威；这是一场关于「谁有权决定」的审判。
 
-> **原句 6:** "For all her lack of emotional control, Flumpi was standing by her decisions and not begging for forgiveness. Banishment was a devastating penalty, but just. Sadzie felt the ends of her lips curl into a smile. In a few years she could always pardon her."
+> **原句 7:** "For all her lack of emotional control, Flumpi was standing by her decisions and not begging for forgiveness. Banishment was a devastating penalty, but just. Sadzie felt the ends of her lips curl into a smile. In a few years she could always pardon her."
 
 **中文理解**：尽管 Flumpi 情绪控制很差，她仍坚持自己的决定，没有乞求原谅。流放是毁灭性的惩罚，但公正。Sadzie 感到嘴角微微上扬。过几年，她总可以赦免女儿。
 **关键词**：lack of emotional control / devastating penalty / curl into a smile / pardon her

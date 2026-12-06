@@ -1,0 +1,73 @@
+{
+  "book": "beyond-hell-beyond-mordor-by-l-r-wollacott",
+  "chapter": "ch13",
+  "text": "notes/books/novels/beyond-hell-beyond-mordor-by-l-r-wollacott/text/ch13_the_crossing.txt",
+  "facts": [
+    {
+      "fact": "伊格鲁克在斯巴达库斯几小时前经过的林间空地里来回踱步，无法相信自己的耳朵：兽人在一场毫无价值的战斗中折损了大批兵力。",
+      "anchor": "Igluk could not believe his ears. It was some kind of joke, not that an orc was known to laugh at anything other than the death of an enemy. He paced up and down in the clearing passed through by Spartikus hours earlier. They had lost a huge portion of orcs in a battle of no value whatsoever.",
+      "start": 0,
+      "end": 293
+    },
+    {
+      "fact": "一声爆炸响起，他不必等人来报就知道桥已被矮人炸毁，怒而向地上吐口水。",
+      "anchor": "A sudden explosion ripped through the air. He did not need to be told the bridge had been blown up by the dwarves. This day was just getting better. He spat on the ground, furious.",
+      "start": 1214,
+      "end": 1394
+    },
+    {
+      "fact": "他翻检记忆找到那道法术：身为兽人法师，他可以把桥复原、让爆炸逆转足够长的时间以强行过桥。",
+      "anchor": "Igluk began to search his mind and soon found the right spell. As the orc-mage he had the ability to reconstitute the bridge and reverse the explosion for long enough to force a crossing.",
+      "start": 1697,
+      "end": 1884
+    },
+    {
+      "fact": "他走向河边，见桥已烧成焦炭；数箭射来，他挥手让六支箭停在半空落地，一眼认出是精灵卫队的箭。",
+      "anchor": "Turning he began to walk to the river and soon saw the bridge had been reduced to burning tinder. As he watched, several arrows flew in his direction. He waved his hand and all six stopped and fell to the ground. One glance told him it was elven guards",
+      "start": 2234,
+      "end": 2486
+    },
+    {
+      "fact": "精灵指挥官回敬他：就算他能重建桥，还得维持各部族的团结、维持桥面足够久，届时恐怕已无余力对付他们。",
+      "anchor": "You can, mage, but shall we see how your powers stand when keeping unity between your peoples, maintaining the bridge long enough to cross? I doubt you will have much focus left to affect us.",
+      "start": 3222,
+      "end": 3413
+    },
+    {
+      "fact": "阿拉伦向卡祖玛解释：两人四十年来都不算朋友，但 hund 把哥布林引向北面已削弱敌军，兽人会因此怀疑自己还剩几分胜算。",
+      "anchor": "Yes, yes, we are not friends and have not been for forty years, but you fail to see the advantage. With the hund drawing the goblins north, the enemy are reduced in strength, so the orcs will wonder just how much of a chance they still have as regards survival.",
+      "start": 4858,
+      "end": 5119
+    },
+    {
+      "fact": "萨齐当众指责女儿弗伦皮撒谎、未经允许就去援助矮人与人类，并给在场的 hund 一次选择：回归各自家族，或站到弗伦皮一边。",
+      "anchor": "All of you have fought with honour, but my child lied to you. I never gave my permission to move to the aide of the dwarves or humans. So, to you I offer one chance for redemption. Rejoin your familial packs now or stand with Flumpi. Choose now.",
+      "start": 7860,
+      "end": 8105
+    },
+    {
+      "fact": "萨齐把弗伦皮及其追随者逐出山区，令其南下，并宣称自己将把哥布林一路追到大洋。",
+      "anchor": "You and your followers are banished from the mountains. I will hunt the goblins to the great sea. When we return, we will go to our dens, and you will never set foot near the glacier again.",
+      "start": 8920,
+      "end": 9109
+    }
+  ],
+  "relations": [
+    "伊格鲁克—阿拉伦：兽人法师与精灵守将隔桥喊话；阿拉伦故意激怒对方，闪电击出时他已遁走",
+    "阿拉伦—卡祖玛：阿拉伦拍卡祖玛脸颊、口称朋友，卡祖玛回以『闭嘴，精灵』，并强调两人四十年来不是朋友",
+    "萨齐—弗伦皮：母女；萨齐统治兽群数十年，因女儿擅自出兵将其流放，弗伦皮带走约四百名追随者南下",
+    "阿拉伦—卡帕：阿拉伦说当初把卡帕带进林子见 hund 是对的，如今 hund 正为他们战斗、死亡",
+    "卡祖玛—科尔：两名矮人一同质疑阿拉伦的挑衅，由科尔提议让卡祖玛开口发问"
+  ],
+  "numbers": [
+    "twenty-four hours",
+    "forty years",
+    "Of the twenty in the line, ten joined Flumpi",
+    "at least fifty of her people had died fighting the goblins",
+    "at least one hundred more injured",
+    "fifty to the dwarves in the north",
+    "four hundred or so followers",
+    "a few thousand goblins",
+    "all six stopped"
+  ]
+}
