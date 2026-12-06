@@ -1,0 +1,55 @@
+{
+ "book": "a-bond-for-the-breaking-by-victoria-laurie",
+ "chapter": "ch03",
+ "text": "notes/books/mystery-thriller/a-bond-for-the-breaking-by-victoria-laurie/text/ch03_chapter_3.txt",
+ "facts": [
+  {
+   "fact": "Ursula 认定必须先从 Dex 手上取回另一枚戒指，才可能解开自己的。",
+   "anchor": "We have to get the ring back from Dex",
+   "start": 186,
+   "end": 223
+  },
+  {
+   "fact": "Ursula 判断 Falcon 会逼她刺杀某位参加过神秘战争的有权势法师。",
+   "anchor": "He’ll use me to murder someone powerful.",
+   "start": 766,
+   "end": 806
+  },
+  {
+   "fact": "Ursula 的魔力与攻击力平平，但调配魔法药水的能力无人能及。",
+   "anchor": "She was the potion master of potion masters",
+   "start": 1209,
+   "end": 1252
+  },
+  {
+   "fact": "戒指正把一种黑色毒素渗进 Ursula 的手指，她认出那是植物 Assassin’s Whisper。",
+   "anchor": "Assassin’s Whisper",
+   "start": 7218,
+   "end": 7236
+  },
+  {
+   "fact": "只有 Falcon 能解这种毒；八到九级的治疗法器也只能拖延一两天。",
+   "anchor": "The antidote to this toxin can only be created by the Falcon",
+   "start": 7748,
+   "end": 7808
+  },
+  {
+   "fact": "他们不能向 Elric 求援，否则 Elric 会知道 Ursula 也能杀他，从而当场处决她。",
+   "anchor": "he’d know Ursula was capable of assassinating him too",
+   "start": 9405,
+   "end": 9458
+  },
+  {
+   "fact": "送货人 Sinclair 十岁被绑定，表面迷人，却有杀害 unbound 的前科。",
+   "anchor": "Sinclair Beauchamp was only ten when he became a mystic",
+   "start": 11916,
+   "end": 11971
+  },
+  {
+   "fact": "包裹里的木盒与名片印着隼徽，名片上的名字是 Veda Akkineni。",
+   "anchor": "Veda Akkineni",
+   "start": 16957,
+   "end": 16970
+  }
+ ]
+}
