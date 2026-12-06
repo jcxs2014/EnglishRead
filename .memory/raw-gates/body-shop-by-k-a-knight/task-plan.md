@@ -9,22 +9,22 @@
 
 | 章 | 文件名 | 词数 | 内容 | 状态 | commit |
 |---|---|---|---|---|---|
-| ch01 | ch01 the body shop.md | 1408 | 餐厅摊牌/入行五年/大单出发 | 完工 | a04cada01 |
+| ch01 | ch01 the body shop.md | 1406 | 餐厅摊牌/入行五年/大单出发 | 完工 | a04cada01 |
 | ch02 | ch02 the cleaners arrive.md | 1741 | 宅邸清理现场/局长来电/记住名字 | 完工 | ad86f0f82 |
-| ch03 | ch03 shockblade.md | 1548 | 前台调情/派清理衣物/夜战刀场 | 完工 | ad86f0f82 |
+| ch03 | ch03 shockblade.md | 1547 | 前台调情/派清理衣物/夜战刀场 | 完工 | ad86f0f82 |
 | ch04 | ch04 mr vale.md | 1885 | 俱乐部杀 Andre/点名清理/Mr. Vale | 完工 | ad86f0f82 |
-| ch05 | ch05 following her.md | 884 | Alistair 夜跟/送果/拨头发 | 完工 | d9d03f338 |
+| ch05 | ch05 following her.md | 883 | Alistair 夜跟/送果/拨头发 | 完工 | d9d03f338 |
 | ch06 | ch06 the back bay.md | 3191 | Vale 点名赴约/海盗装/黑话拒绝 | 完工 | d9d03f338 |
 | ch07 | ch07 alistair.md | 2745 | 游乐场约会/秋千接住我/街边黑车 | 完工 | d9d03f338 |
 | ch08 | ch08 the photo.md | 1646 | 照片吃醋/会议/开枪护人 | 完工 | d5cd908eb |
-| ch09 | ch09 the hotline.md | 2305 | 花园双尸/一锤/一万二到账 | 完工 | d5cd908eb |
+| ch09 | ch09 the hotline.md | 2302 | 花园双尸/一锤/一万二到账 | 完工 | d5cd908eb |
 | ch10 | ch10 every speed limit.md | 2312 | Alistair 赶到/三人一室/公园对峙 | 完工 | d5cd908eb |
 | ch11 | ch11 find this rug.md | 1820 | 地毯/24h 保护/餐厅告白 | 完工 | 5b9949352 |
 | ch12 | ch12 twenty guests a night.md | 2787 | 二十人餐厅/喝酒游戏/舔酒 | 完工 | 5b9949352 |
 | ch13 | ch13 cameras.md | 737 | 装摄像头/她看镜头/陷阱 | 完工 | 5b9949352 |
-| ch14 | — | 1712 | | 待写 | |
-| ch15 | — | 2191 | | 待写 | |
-| ch16 | — | 2515 | | 待写 | |
+| ch14 | ch14 the room spins.md | 1712 | 宿醉/锁屏照片/雇佣兵钱 | 完工 | ad37436ab |
+| ch15 | ch15 two quiet days.md | 2191 | 仓库十尸/反吓凶手/被跟踪 | 完工 | ad37436ab |
+| ch16 | ch16 stevie disappeared.md | 2515 | 赌约/追踪器/俱乐部 | 完工 | ad37436ab |
 | ch17 | — | 2551 | | 待写 | |
 | ch18 | — | 2945 | | 待写 | |
 | ch19 | — | 1935 | | 待写 | |
@@ -57,7 +57,7 @@
 | ch46 | — | 1514 | | 待写 | |
 | ch47 | — | 2022 | | 待写 | |
 | ch48 | — | 2539 | | 待写 | |
-| ch49 | — | 1867 | | 待写 | |
+| ch49 | — | 1866 | | 待写 | |
 | ch50 | — | 2628 | | 待写 | |
 | ch51 | — | 1720 | | 待写 | |
 | ch52 | — | 1368 | Epilogue | 待写 | |
