@@ -1,0 +1,55 @@
+{
+ "book": "birthmark-by-ong-chin-huat",
+ "chapter": "ch08",
+ "text": "notes/books/novels/birthmark-by-ong-chin-huat/text/ch08_chapter_8_cynthia.txt",
+ "facts": [
+  {
+   "fact": "Back home, Cynthia carries the baby straight to the prepared bedroom.",
+   "anchor": "Upon returning home, Cynthia carried the baby straight to the bedroom that the couple had prepared.",
+   "start": 22,
+   "end": 121
+  },
+  {
+   "fact": "Cynthia once convinced herself that the wall colour shaped Silas's calm temperament.",
+   "anchor": "Cynthia had once convinced herself that the colour had shaped him",
+   "start": 346,
+   "end": 411
+  },
+  {
+   "fact": "Changing the baby, she finds an irregular faint mark on the left above the waist, no bigger than a twenty-cent coin: a birthmark.",
+   "anchor": "Irregular. No larger than a twenty-cent coin. A birthmark.",
+   "start": 731,
+   "end": 789
+  },
+  {
+   "fact": "She feels the mark belonged to another woman first, a symbol inherited from another bloodline.",
+   "anchor": "The mark felt like something that had belonged to another woman first—an inherited symbol from another bloodline.",
+   "start": 844,
+   "end": 957
+  },
+  {
+   "fact": "She bathes and dresses the baby, who does not resist.",
+   "anchor": "The baby did not resist.",
+   "start": 1393,
+   "end": 1417
+  },
+  {
+   "fact": "The baby is named Nicole.",
+   "anchor": "Wrapped in a towel, smelling faintly of milk and soap, Nicole seemed softer",
+   "start": 1420,
+   "end": 1495
+  },
+  {
+   "fact": "After five long years, they are finally a family of four.",
+   "anchor": "Finally, they were four. After five long years.",
+   "start": 2033,
+   "end": 2080
+  },
+  {
+   "fact": "Mun Lee said little on the drive home but wrote the cheque without hesitation.",
+   "anchor": "Mun Lee had said little on the drive home. He had written the cheque without hesitation.",
+   "start": 2313,
+   "end": 2401
+  }
+ ]
+}
