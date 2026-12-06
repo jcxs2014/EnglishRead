@@ -27,8 +27,8 @@
 | 17 | ch17 | Chapter 17 | Li Yen | 495 | 已写 | 8fe6140ea |
 | 18 | ch18 | Chapter 18 | Nicole | 460 | 已写 | f234c76d3 |
 | 19 | ch19 | Chapter 19 | Li Yen | 624 | 已写 | 1badd883c |
-| 20 | ch20 | Chapter 20 | Nicole | 559 | 已写 | |
-| 21 | ch21 | Chapter 21 | Li Yen | 729 | 待写 |  |
+| 20 | ch20 | Chapter 20 | Nicole | 559 | 已写 | 7382485ff |
+| 21 | ch21 | Chapter 21 | Li Yen | 729 | 已写 | |
 | 22 | ch22 | Chapter 22 | Nicole | 606 | 待写 |  |
 | 23 | ch23 | Chapter 23 | Li Yen | 566 | 待写 |  |
 | 24 | ch24 | Chapter 24 | Nicole | 480 | 待写 |  |
