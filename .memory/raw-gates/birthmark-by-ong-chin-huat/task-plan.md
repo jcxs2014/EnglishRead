@@ -15,8 +15,8 @@
 | 5 | ch05 | Chapter 5 | Kah Lai | 694 | 已写 | 15d166856 |
 | 6 | ch06 | Chapter 6 | Cynthia | 429 | 已写 | 4380d1757 |
 | 7 | ch07 | Chapter 7 | Li Yen | 777 | 已写 | 8142bd35c |
-| 8 | ch08 | Chapter 8 | Cynthia | 443 | 已写 | |
-| 9 | ch09 | Chapter 9 | Li Yen | 514 | 待写 |  |
+| 8 | ch08 | Chapter 8 | Cynthia | 443 | 已写 | 0f9dedd17 |
+| 9 | ch09 | Chapter 9 | Li Yen | 514 | 已写 | |
 | 10 | ch10 | Chapter 10 | Nicole | 480 | 待写 |  |
 | 11 | ch11 | Chapter 11 | Nicole | 406 | 待写 |  |
 | 12 | ch12 | Chapter 12 | Li Yen | 445 | 待写 |  |

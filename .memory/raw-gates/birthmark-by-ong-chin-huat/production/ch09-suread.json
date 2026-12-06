@@ -1,0 +1,55 @@
+{
+ "book": "birthmark-by-ong-chin-huat",
+ "chapter": "ch09",
+ "text": "notes/books/novels/birthmark-by-ong-chin-huat/text/ch09_chapter_9_li_yen.txt",
+ "facts": [
+  {
+   "fact": "Li Yen had a sister for two months before becoming an only child.",
+   "anchor": "Li Yen had a sister for two months before circumstances made her an only child.",
+   "start": 21,
+   "end": 100
+  },
+  {
+   "fact": "As a small child she was tied to her mother in a faded wrap while Kah Lai worked at the wet market.",
+   "anchor": "In her first few years, she was tied against her mother’s body in a faded wrap while Kah Lai worked at the wet market.",
+   "start": 194,
+   "end": 312
+  },
+  {
+   "fact": "The market smells of damp leaves, fish scales and melting ice.",
+   "anchor": "The market smelled of damp leaves, fish scales, and melting ice.",
+   "start": 683,
+   "end": 747
+  },
+  {
+   "fact": "She breastfeeds for four months before her strength fails and she must stop.",
+   "anchor": "She breastfed for four months before her strength diminished substantially and she was forced to stop.",
+   "start": 1331,
+   "end": 1433
+  },
+  {
+   "fact": "The adoption money paid three months' rent, a second-hand washing machine and formula.",
+   "anchor": "The money from the adoption had helped; it had paid for three months of rent, a second-hand washing machine, and formula for the months ahead.",
+   "start": 1566,
+   "end": 1708
+  },
+  {
+   "fact": "At night she sometimes reaches for the phone imagining a call she will never make.",
+   "anchor": "There were moments when she reached instinctively for the phone, imagining dialling a call she would never make.",
+   "start": 1958,
+   "end": 2070
+  },
+  {
+   "fact": "At the temple she asks only for protection for both daughters.",
+   "anchor": "She did not ask for wealth or luck. Only for protection—for the daughter who slept beside her, and for the daughter who did not.",
+   "start": 2198,
+   "end": 2326
+  },
+  {
+   "fact": "She studies Li Yen's face and wonders about the child somewhere who looks exactly like her.",
+   "anchor": "Sometimes, during a rare pause, Kah Lai studied her daughter’s face and wondered about the child somewhere out there who looked exactly like her.",
+   "start": 2730,
+   "end": 2875
+  }
+ ]
+}
