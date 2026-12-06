@@ -29,7 +29,7 @@ modified: "2026-12-06"
 **中文理解**：有人又一次用铁丝和木片把骨头摆成一只蝎子，题材一眼就能认出；臂骨被撑起，手骨做成钳子，腿骨弯成六条腿的样子。
 **关键词**：sculpted / wire / scorpion / arm bones / pinchers
 **为什么这样写**：描写顺序像现场笔录：先材料，再整体，再局部。“again obviously”点明这是第二件同手法的作品，读者由此确认它不是偶发；而“The subject matter was immediately recognizable”让恐怖带上一种荒诞的清晰感——越容易认出，越说明制作者在刻意造型。
-**读者视角提示**：蝎子不是随便选的：沙漠、毒针、捕食者，都与本章的蛇和荒野威胁属于同一套意象。注意它只有四根木片补足六条腿，说明材料有限，制作却很花时间。
+**读者视角提示**：蝎子不是随便选的：沙漠、毒针、捕食者，都与本章的蛇和荒野威胁属于同一套意象。注意“again obviously”和“immediately recognizable”这两个词组——制作者追求的正是一眼就能认出的效果。
 
 > **原句 4:** "Though I was sure it had been created by the same person who’d made the first one, these bones were very different than the first set. These were older bones, discolored, not chipped at the joints as if the limbs had been cut from the body. … These were older bones and had been buried, I thought, but the lab would confirm."
 **中文理解**：她确信这和第一件出自同一人之手，但骨头本身很不一样：颜色发暗、关节没有像从身体上切下来那样有缺口；她判断这是年代久远、曾被埋葬的骨头，但要等实验室确认。
@@ -41,13 +41,13 @@ modified: "2026-12-06"
 **中文理解**：Graham 从后袋掏出激光笔，把红点照在前臂——也就是做成钳子的那两根骨头上，说两条手臂的桡骨和尺骨都装反了。
 **关键词**：laser pen / forearms / pinchers / radius / ulna / reversed
 **为什么这样写**：这是全章的“专业眼”时刻：不是靠血腥，而是靠一块骨头的左右位置揭穿制作者。作者让 Graham 用激光笔指给 Hazel 看，读者也跟着红点看见错误；“on both arms”强调这不是偶然，而是系统性的不懂解剖。Hazel 心里承认自己没看出来，这一笔同时写出她的专业自尊和诚实。
-**读者视角提示**：桡骨（radius）和尺骨（ulna）的位置关系是判断懂不懂骨骼的关键；这条线索说明制作者有艺术耐心、懂动物，却没有解剖学训练。记住这个判断，它和“多余指骨”的精确放置形成矛盾——也许不是同一个人完成的全部细节。
+**读者视角提示**：桡骨（radius）和尺骨（ulna）的位置关系是判断懂不懂骨骼的关键；两条前臂都装反，说明制作者没有扎实的解剖学训练。记住这个判断——后文还会出现更精确的多余指骨，两者放在一起值得比较。
 
 > **原句 6:** "Silently, I berated myself for missing the one very obvious thing I should have seen immediately. Stuck between two fingers of a pincher was another extra phalanx."
 **中文理解**：Hazel 突然想起该看钳子的手指，随即在心里骂自己漏掉了最明显的东西：两根手指之间夹着另一根多余的指骨。
 **关键词**：berated / obvious / fingers / pincher / extra phalanx
 **为什么这样写**：这一句用“Silently, I berated myself”把发现变成自责：她不是被凶手提醒，而是被自己的职业记忆刺痛。前面 Graham 刚指出她没看出的桡尺骨错误，这里她又漏掉多余指骨，连续两次“专家失灵”让她更可信，也让“多余指骨”这个签名再次出现时更有分量。末句把恐怖压缩成一个解剖名词。
-**读者视角提示**：“another”是关键词：它把第二具骨雕和第一具直接连起来，说明两件作品共享同一个标记。注意这根骨头更干净、更白，也没有漂白水味，这些差异值得记住。
+**读者视角提示**：“another”是关键词：它把第二具骨雕和第一具直接连起来，说明两件作品共享同一个标记。至于这根骨头与周围骨头的差异，后面还会有更细的检查。
 
 > **原句 7:** "“Nothing is off limits. The key is that it’s a no catch, no kill artform. If animals are used, they must have been found dead. … Rogue taxidermy changed the entire world’s view of what your father used to do.”"
 **中文理解**：Graham 说 rogue taxidermy 什么材料都可以用，核心是“不捕不杀”：用动物就必须是捡到的尸体；这种用自然死亡动物做艺术的方式，改变了世人对 Hazel 父亲那门手艺的看法。
@@ -64,7 +64,7 @@ modified: "2026-12-06"
 > **原句 9:** "“Well. Damn.” My chest hollowed some, but I didn’t get wobbly at the knees. I looked out toward the sun, planning to blame its rays for the tears that would surely come. They didn’t. I didn’t shed even one."
 **中文理解**：Hazel 只说了句“好吧，该死”；胸口空了一块，但膝盖没有发软。她望向太阳，打算把将要流出的眼泪推给阳光——结果眼泪没有来，一滴也没流。
 **关键词**：Well Damn / chest hollowed / wobbly / tears / not one
-**为什么这样写**：全章用最轻的脏话开场，用身体反应收束：不是嚎哭，而是“胸口空了”和“膝盖没软”。她预先为眼泪找好借口（怪阳光），这个细节说明她连悲伤都要先安排一个体面的解释；而“They didn’t. I didn’t shed even one.”两句短句把预期反转成空白，比哭更有力。
+**为什么这样写**：这一块用最轻的脏话开场，用身体反应收束：不是嚎哭，而是“胸口空了”和“膝盖没软”。她预先为眼泪找好借口（怪阳光），这个细节说明她连悲伤都要先安排一个体面的解释；而“They didn’t. I didn’t shed even one.”两句短句把预期反转成空白，比哭更有力。
 **读者视角提示**：不要把她没有眼泪读成不在乎；前一句她“planning to blame its rays”说明她知道自己会哭，只是眼泪没有按计划来。这种压住的反应，往往比当场崩溃更重。
 
 ## 本章词汇
