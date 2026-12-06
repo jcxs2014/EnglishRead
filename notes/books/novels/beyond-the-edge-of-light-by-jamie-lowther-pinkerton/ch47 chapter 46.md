@@ -52,7 +52,7 @@ modified: "2026-12-06"
 > **原句 6:** "‘Bauer. Unteroffizier. Seven-five-eight-three.’ The tone was Mittelsten’s, truculent and uncompromising. ‘Twenty-eighth September, sixteen.’"
 
 **中文理解**："Bauer。下士。七五八三。"那语气是 Mittelsten 的，好斗、不让步。"九月二十八日，一六年。"
-**关键词**：Bauer / seven-five-eight-three / Mittelsten’s tone / truculent
+**关键词**：Bauer / seven-five-eight-three / Mittelsten’s / truculent
 **为什么这样写**：他报出的是 Bauer 的身份，用的却是 Mittelsten 的语气——这是全场最聪明的一次伪装：名字可以对，态度必须换。作者点出"the tone was Mittelsten's"，让读者知道他连声音都在演。
 **读者视角提示**：注意生日"一六年"：他把自己说成二十四岁，比实际年轻，也更像一名下士。
 

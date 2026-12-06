@@ -24,7 +24,7 @@ modified: "2026-12-06"
 > **原句 2:** "The vague misgivings she had felt about the absence of German wounded on the beach, and Paget’s avoidance of her question, had hardened into something more sinister since her discovery of the body – more specifically, Paget’s reaction to her finding it."
 
 **中文理解**：她此前对海滩上没有德国伤员的隐隐不安、以及 Paget 回避她问题的态度，在她发现那具尸体之后——更确切地说，在看见 Paget 对这件事的反应之后——硬化成了某种更阴森的东西。
-**关键词**：vague misgivings / absence of German wounded / hardened / his reaction
+**关键词**：vague misgivings / absence of German wounded / hardened / Paget’s reaction
 **为什么这样写**：一句话把整章的悬念交代清楚：不是她发现了尸体，是她看见了他对尸体的反应。"hardened"（硬化）说明怀疑从情绪变成了结论；"more specifically"是作者的精确，也是她的精确——她抓住了那个让她害怕的细节。
 **读者视角提示**：注意"absence of German wounded"：这个细节来自第 33 章。她的怀疑不是直觉，是拼图。
 

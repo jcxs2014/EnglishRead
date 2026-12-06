@@ -24,7 +24,7 @@ modified: "2026-12-06"
 > **原句 2:** "‘I was only feeling a bit sad about the soldier who died. He was a friend of mine.’ ‘Mama told me about him.’ She took his hand in hers. ‘It wasn’t your fault, Connie.’"
 
 **中文理解**："我只是有点为那个死去的士兵难过。他是我的朋友。""妈妈跟我说过他。"她握住他的手。"那不是你的错，Connie。"
-**关键词**：the soldier who died / a friend of mine / not your fault
+**关键词**：the soldier who died / a friend of mine / your fault
 **为什么这样写**：这段是全书对"幸存者愧疚"最轻的一次处理：由一个孩子说出来，而且说得毫无保留。Conrad 给妹妹的解释是简化过的——"有点难过"——但"a friend of mine"这句短句把分量补上。Daria 的"不是你的错"既是安慰，也是判决：她不知道细节，却已经替他定了罪名的方向。
 **读者视角提示**：记住这个死去的朋友。本章后段那封写给"Frau Weber"的信，就是为这件事写的；而 Conrad 对父亲的自白，也会绕回同一天。
 

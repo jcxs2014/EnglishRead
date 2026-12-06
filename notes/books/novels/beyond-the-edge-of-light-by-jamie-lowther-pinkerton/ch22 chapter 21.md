@@ -31,7 +31,7 @@ modified: "2026-12-06"
 > **原句 3:** "‘Do you think I had authority? I was barely out of Bad Lippspringe – just like you now.’ ‘That was peacetime. This is war. No one had any combat experience back then.’"
 
 **中文理解**："你以为我有威信吗？我刚出 Bad Lippspringe——就跟你现在一样。""那是和平时期。这是战争。那时候谁都没有实战经验。"
-**关键词**：did I have authority / barely out of / that was peacetime
+**关键词**：had authority / barely out of / that was peacetime
 **为什么这样写**：Conrad 用自己作例子，想说服弟弟"资格不是问题"；弟弟用一句更硬的话反驳：时代不同了。两句话之间没有叙述，只有攻防。Reinhard 的逻辑其实更稳——他缺的不是年龄，是这一代人现在都有的东西。
 **读者视角提示**：注意"Bad Lippspringe"这个地名：它是 Conrad 的起点，也是他此刻想给弟弟安排的"安全"去处。弟弟一句话就把这条路堵死。
 

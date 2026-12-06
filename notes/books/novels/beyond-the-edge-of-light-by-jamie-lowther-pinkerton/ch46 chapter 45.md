@@ -45,7 +45,7 @@ modified: "2026-12-06"
 > **原句 5:** "After ten minutes, there was a muffled shout. The military policemen entered the room and hauled Hartmann out. Conrad thought he looked less downcast than before."
 
 **中文理解**：十分钟后，里面传来一声闷闷的叫喊。军警进屋，把 Hartmann 拖了出来。Conrad 觉得他看起来没有之前那么沮丧了。
-**关键词**：a muffled shout / hauled him out / less downcast
+**关键词**：a muffled shout / hauled Hartmann out / less downcast
 **为什么这样写**：三个动作按声音—动作—表情排列：先听见，再看见人被拖出，最后看脸。"muffled"（闷住的）说明门很厚，也说明里面发生了什么他不知道；"less downcast"是最可怕的一句——被审完的人反而轻松，说明他供出了一些东西。
 **读者视角提示**：注意"ten minutes"：上一章 Hartmann 的崩溃占了很长的篇幅，这里只用十分钟和一声喊。视角切换让同一件事变成谜。
 

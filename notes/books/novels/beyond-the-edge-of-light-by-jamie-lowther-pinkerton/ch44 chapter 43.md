@@ -45,7 +45,7 @@ modified: "2026-12-06"
 > **原句 5:** "‘This isn’t some Chandos thriller. No neat plot twists to titillate posh little girls like you. No happy endings. If the Germans win, they enslave us. Simple as that.’"
 
 **中文理解**："这不是什么 Chandos 惊险小说。没有精巧的情节反转来取悦你这种娇生惯养的小姑娘。没有大团圆。如果德国人赢了，我们都会被奴役。就这么简单。"
-**关键词**：a Chandos thriller / titillate / no happy endings / they enslave us
+**关键词**：Chandos thriller / titillate / no happy endings / they enslave us
 **为什么这样写**："Chandos thriller"是 1930 年代英国通俗小说，他把她对战争的理解贬成"看小说"；"posh little girls"是阶级攻击，不是性别攻击。"Simple as that"四个词关闭讨论——他不是在辩论，是在宣判。
 **读者视角提示**：注意"no happy endings"：这句话是对她，也是对他自己。他说这话时已经知道结局不会好。
 

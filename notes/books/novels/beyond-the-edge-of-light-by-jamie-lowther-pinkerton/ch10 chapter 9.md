@@ -38,7 +38,7 @@ modified: "2026-12-06"
 > **原句 4:** "For a moment after they had gone, an awkward silence descended. It was curtailed by June who, realizing she wasn’t going to be asked to dance, reached for the cedarwood cigarette box on the table and selected a Black Sobranie. Conrad lit it for her, earning a smile of thanks and an exhalation of sirenic elegance."
 
 **中文理解**：两人走后，桌边先落下一阵尴尬的沉默。打破它的是 June——她明白不会有人来请她跳舞，便伸手从桌上的雪松木烟盒里取出一支 Black Sobranie。Conrad 替她点上，换来一个道谢的微笑，和一口塞壬似的烟。
-**关键词**：an awkward silence／not asked to dance／sirenic elegance
+**关键词**：an awkward silence／asked to dance／sirenic elegance
 **为什么这样写**：全章写得最细的一支烟。先是一句谁都不会说出口的判断——她"不会被请跳舞"；她的回应不是抱怨，是取烟。sirenic 把吐烟写成诱惑的余韵，也让这个被晾在一边的女人重新拿回一点场面。一支烟的时间，两个落单的人坐到了同一张桌上。
 **读者视角提示**：她和 Conrad 的整段交谈都从这支烟开始。留意谁先开口，谁只在回答。
 
@@ -66,7 +66,7 @@ modified: "2026-12-06"
 > **原句 8:** "She swung her legs off the bed and picked her jacket up off the floor, where she had thrown it down three hours before. She unfastened the brooch from the lapel and knelt before Conrad. She took his hand in hers and placed the forget-me-not in his palm, curling his fingers around it."
 
 **中文理解**：她把腿从床上放下，从地板上捡起三小时前扔在那里的外套。她把胸针从衣领上取下，跪在 Conrad 面前。她握住他的手，把勿忘我放进他掌心，再把他的手指一根根合拢。
-**关键词**：three hours before／unfastened the brooch／curled fingers
+**关键词**：three hours before／unfastened the brooch／curling his fingers
 **为什么这样写**：三个动作依次收束：捡衣、取针、合指。three hours before 把这一夜的长度压进一个状语——三小时前她脱下外套，三小时后她把礼物还回去。knelt 在全章只出现这一次；curling his fingers around it 是替他合手，她没有把东西塞给他，而是让他自己握住。
 **读者视角提示**：还回去的不是一件首饰，是一个句子：勿忘我。她接下来会把这个名字反过来用。
 

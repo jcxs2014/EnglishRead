@@ -45,7 +45,7 @@ modified: "2026-12-06"
 > **原句 5:** "This wasn’t a ditch. It was a vegetable patch. Sunken – he guessed – to protect it from the weather. For an instant, he was back in the kitchen garden at Echlau."
 
 **中文理解**：这不是沟。是一块菜地。他猜，是往下挖的，为了挡风。有一瞬间，他回到了 Echlau 的厨房菜园。
-**关键词**：not a ditch / a vegetable patch / back in the kitchen garden at Echlau
+**关键词**：wasn’t a ditch / a vegetable patch / back in the kitchen garden at Echlau
 **为什么这样写**：三句都在纠正前一句：不是沟，是菜地；不是天然，是挖的；不是战场，是家。最后一句把地理换成了记忆，只用"for an instant"限定，不煽情。战场与家园在同一个坑里重叠，这是全章最安静的一次喘息。
 **读者视角提示**：注意"he guessed"：他连这块地为什么下沉都要猜，说明他已经累到只能靠推断认识周围。
 

@@ -24,7 +24,7 @@ modified: "2026-12-06"
 > **原句 2:** "‘They need to be dealt with separately. Put them together and there’d be a blood bath. You know what Petelicki and his boys think of Nazis.’"
 
 **中文理解**："他们得分开处理。放在一起会出人命的。你知道 Petelicki 和他那帮人怎么看纳粹。"
-**关键词**：dealt with separately / a blood bath / what Petelicki thinks of Nazis
+**关键词**：dealt with separately / a blood bath / think of Nazis
 **为什么这样写**：这句话表面上解释医疗安排，实际上暴露了盟军内部的结构：波兰人和德国俘虏不能放在同一个屋檐下。作者让 Paget 用一个假设句（would be）回避事实，读者能听出他在绕。这句也是全章的政治底色：连救人都要分国籍。
 **读者视角提示**：注意"blood bath"这个词：他刚从一个真正的血场回来，却用它来形容"可能发生"的事。这种轻描淡写是他的习惯。
 

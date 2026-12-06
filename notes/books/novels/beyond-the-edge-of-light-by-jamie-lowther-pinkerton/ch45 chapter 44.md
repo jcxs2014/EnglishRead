@@ -66,7 +66,7 @@ modified: "2026-12-06"
 > **原句 8:** "‘Whatever you’re saying, keep going. I want more tears.’ In that moment Missie hated Paget more than she thought it possible to hate another human being."
 
 **中文理解**："不管你在说什么，继续。我要更多眼泪。"那一刻，Missie 恨 Paget，恨到她以为自己不可能这样恨一个人。
-**关键词**：keep going / I want more tears / hated him more than she thought possible
+**关键词**：keep going / I want more tears / more than she thought possible
 **为什么这样写**：全章最冷的一句引语：他要的不是情报，是情绪——因为崩溃的人会多说。作者让它紧接在男孩哭泣之后，再用一句极端的恨把读者的立场钉住。"more tears"三个词把审讯变成榨取。
 **读者视角提示**：注意"whatever you're saying"：他连内容都不关心，只关心效果。这是这一章对"专业"的最终定义。
 

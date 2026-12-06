@@ -24,7 +24,7 @@ modified: "2026-12-06"
 > **原句 2:** "‘Well, it can’t be Bauer.’ Too quick, too eager. ‘Not with that injured leg. He wouldn’t have made it off the beach. Not possibly.’"
 
 **中文理解**："嗯，不可能是 Bauer。"太快，太急切。"他那条伤腿不行。他不可能从海滩上走出去。绝不可能。"
-**关键词**：too quick, too eager / the injured leg / not possibly
+**关键词**：too quick, too eager / injured leg / not possibly
 **为什么这样写**：作者在引语之间插入叙述者的判断（太快、太急切），等于当场拆穿她的演技。三个否定（can't、wouldn't、not possibly）层层加码，越说越像求人相信。
 **读者视角提示**：注意这些短句的节奏：她不是在陈述，是在堵住对方的下一句话。
 

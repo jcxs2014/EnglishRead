@@ -31,7 +31,7 @@ modified: "2026-12-06"
 > **原句 3:** "Missie caught Paget’s eye, but he looked away. It hurt that he did. Clearly, she wasn’t wanted – intruding on something that she could never be part of."
 
 **中文理解**：Missie 对上 Paget 的目光，可他移开了。这个动作刺痛了她。显然，她不被需要——她闯进了一件自己永远无法参与的事。
-**关键词**：caught his eye / looked away / it hurt / never be part of
+**关键词**：caught Paget’s eye / looked away / it hurt / never be part of
 **为什么这样写**：三个短句写一次被拒绝：对上、移开、疼。作者不写 Paget 为什么移开，只写她的解读——"clearly"这个词是她的判断，不是事实。最后一句"never be part of"把一次目光回避扩大成一种归属的判决。
 **读者视角提示**：注意这是她的视角，不是叙述者的判决。Paget 移开眼睛的原因，本章后段会给另一个答案。
 
