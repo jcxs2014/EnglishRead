@@ -1,0 +1,55 @@
+{
+ "book": "blind-fury-a-kutta-kadam-thriller-by-ashwin-sanghi",
+ "chapter": "ch84",
+ "text": "notes/books/mystery-thriller/blind-fury-a-kutta-kadam-thriller-by-ashwin-sanghi/text/ch84_chapter_84.txt",
+ "facts": [
+  {
+   "fact": "Gill 是中央工业安全部队（CISF）的 commandant，也是 Shinde 的老朋友。",
+   "anchor": "Tejveer Gill quirked an eyebrow as he looked at Shinde. Tall and ruddy-faced, Gill was a commandant in the Central Industrial Security Force—and an old friend of Shinde’s.",
+   "start": 88,
+   "end": 259
+  },
+  {
+   "fact": "CISF 成立于 1969 年，负责守卫政府办公楼、企业园区、议会大厦和印度所有主要机场。",
+   "anchor": "The CISF, established in 1969, was tasked with guarding critical infrastructure across the country: government offices, corporate campuses, the Parliament complex—and every major airport in India, both domestic and international.",
+   "start": 260,
+   "end": 489
+  },
+  {
+   "fact": "Malini Yadav 是 Kailash Jalan 案的关注对象；她本被约在 Jalan 遇害当天早晨一起散步吃早餐。",
+   "anchor": "Malini Yadav is a person of interest in the Kailash Jalan case.",
+   "start": 746,
+   "end": 809
+  },
+  {
+   "fact": "接受问询时 Malini 否认发过那条消息，称有人冒充她；那个号码是一次性号码。",
+   "anchor": "she denied sending the message. Said someone impersonated her. The number was a burner.",
+   "start": 961,
+   "end": 1048
+  },
+  {
+   "fact": "她出示登机牌，自称周一飞德里、周日回孟买，而 Jalan 是在周四被杀。",
+   "anchor": "She showed us boarding passes—she flew to Delhi on Monday and returned to Mumbai on Sunday. Jalan was murdered on Thursday.",
+   "start": 1155,
+   "end": 1278
+  },
+  {
+   "fact": "DigiYatra 数据显示她实际飞了两趟往返：周一去德里、周三回孟买，周五再去、周日回。",
+   "anchor": "She flew to Delhi on Monday, like she said … but she returned to Mumbai on Wednesday. Then she flew back to Delhi on Friday and returned on Sunday.",
+   "start": 2207,
+   "end": 2354
+  },
+  {
+   "fact": "因为中间那趟被隐瞒，Shinde 推断 Jalan 被杀当天（周四）她其实在孟买。",
+   "anchor": "That means she was in Mumbai on Thursday—the day Jalan was killed.",
+   "start": 2497,
+   "end": 2563
+  },
+  {
+   "fact": "Salman Haider 在 Dippy Patel 被杀前一天离境，飞往迪拜。",
+   "anchor": "Haider left the country the day before Patel was killed. Flew to Dubai.",
+   "start": 2978,
+   "end": 3049
+  }
+ ]
+}
