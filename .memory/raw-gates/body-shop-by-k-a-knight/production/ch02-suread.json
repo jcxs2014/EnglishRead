@@ -1,0 +1,73 @@
+{
+ "book": "body-shop-by-k-a-knight",
+ "chapter": "ch02",
+ "text": "notes/books/novels/body-shop-by-k-a-knight/text/ch02_chapter_2.txt",
+ "facts": [
+  {
+   "fact": "Banks 通报清理队到了；Grimm 正用 handkerchief 擦手指上的血渍，并让他把人放进来。",
+   "anchor": "“Sir, cleanup is here,” Banks announces helpfully.",
+   "start": 9,
+   "end": 59
+  },
+  {
+   "fact": "Grimm 命 Banks 放人进来、把其他人挡在外面，理由是「不需要更多老鼠乱说话」。",
+   "anchor": "“Let them in and keep everyone else out",
+   "start": 213,
+   "end": 252
+  },
+  {
+   "fact": "这家清理公司合作多年，但 Jack 最近不再出外勤，只保证团队训练有素、也许比他更好。",
+   "anchor": "Jack recently stopped coming out on jobs though.",
+   "start": 1225,
+   "end": 1273
+  },
+  {
+   "fact": "这行当里外人以为他们自己处理尸体；Grimm 说外包更容易、更干净，出事也问不出弃尸点。",
+   "anchor": "people assume we dispose of our own bodies",
+   "start": 1426,
+   "end": 1468
+  },
+  {
+   "fact": "Stevie 穿粉色连体工装、亮片靴，薰衣草色头发扎成两个丸子，进门先问「餐厅」在哪。",
+   "anchor": "Her boots are bedazzled",
+   "start": 2065,
+   "end": 2088
+  },
+  {
+   "fact": "Henry 被割喉先死；Reg 被绑在餐椅受刑后才死，原文说他 didn’t die quickly。",
+   "anchor": "He died first.",
+   "start": 4058,
+   "end": 4072
+  },
+  {
+   "fact": "桌上那根断指是 Grimm 用披萨刀切的，他承认自己 got creative with my anger。",
+   "anchor": "I did it with a pizza cutter.",
+   "start": 4925,
+   "end": 4954
+  },
+  {
+   "fact": "菜鸟被断指吓得跑出房子呕吐，Riley 说「你又弄坏一个」，并提醒老板不会高兴。",
+   "anchor": "“I see you broke another one,” Riley",
+   "start": 5632,
+   "end": 5668
+  },
+  {
+   "fact": "警察局长来电质问失踪的卧底，Grimm 只回「证明给我看」就挂断电话。",
+   "anchor": "“Prove it.” I chuckle before hanging up",
+   "start": 7450,
+   "end": 7489
+  },
+  {
+   "fact": "Banks 报出她的资料：二十九岁、独居 Eastside、驾照扣六分、只有交通违规前科。",
+   "anchor": "“Stevie Fletcher, twenty-nine.",
+   "start": 7744,
+   "end": 7774
+  },
+  {
+   "fact": "结尾他在窗边看 Stevie 在货车旁跳舞，默念她的名字，希望还能常见到她。",
+   "anchor": "Stevie Fletcher. I savor her name.",
+   "start": 9366,
+   "end": 9400
+  }
+ ]
+}
