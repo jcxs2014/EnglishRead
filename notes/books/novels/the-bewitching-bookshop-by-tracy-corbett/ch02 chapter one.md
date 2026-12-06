@@ -43,7 +43,7 @@ modified: "2026-12-06"
 
 **为什么这样写**：这是全书第一次把「魔法」写成一套有前兆的身体程序：脚趾、胃、耳朵、脸颊的热度，一步步升级。它既让读者理解 Remy 的恐惧是生理性的，也立下规则——魔法在封闭与逼迫中必然爆发，逃跑是她唯一的阀门。
 
-**读者视角提示**：把这套前兆清单记住（脚趾发麻、胃抽紧、耳鸣、脸颊发热）；后文每次事故前，作者都会按同一顺序敲一遍警钟。
+**读者视角提示**：把这套前兆清单记住（脚趾发麻、胃抽紧、耳鸣、脸颊发热）；后文每次事故前，作者都会敲一遍类似的警钟（脚趾/胃/耳朵/脸颊）。
 
 > **原句 4:** "As a child, her accidents would be caused by other children bullying her, singling her out for her white-blonde hair and dark-purpley-blue eyes. As a teenager, the causes would be mother-daughter fights, hormones, and a lack of friends due to their nomad lifestyle. Her only escape had been books."
 
