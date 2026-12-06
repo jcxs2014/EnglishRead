@@ -61,7 +61,7 @@ modified: "2026-12-06"
 ### ⭐⭐⭐ 高级
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
-| propped | 支撑、靠放 | At some point over the past hours she must have struggled up from her chair to prop the worn photograph against the vase – between the shot of his grandfather and the one of them all on holiday together. |
+| prop | 支撑、靠放（propped 为其过去式） | At some point over the past hours she must have struggled up from her chair to prop the worn photograph against the vase – between the shot of his grandfather and the one of them all on holiday together. |
 | stationary | 静止不动的 | Through the leafless branches of the trees outside, he sees the stationary lights of the rush-hour traffic on the autobahn. |
 | leafless | 无叶的、光秃的 | Through the leafless branches of the trees outside, he sees the stationary lights of the rush-hour traffic on the autobahn. |
 | rush-hour | 交通高峰时段 | Through the leafless branches of the trees outside, he sees the stationary lights of the rush-hour traffic on the autobahn. |
