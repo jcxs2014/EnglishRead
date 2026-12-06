@@ -1,0 +1,79 @@
+{
+ "book": "beyond-hell-beyond-mordor-by-l-r-wollacott",
+ "chapter": "ch03",
+ "text": "notes/books/novels/beyond-hell-beyond-mordor-by-l-r-wollacott/text/ch03_part_2.txt",
+ "facts": [
+  {
+   "fact": "十天后罗马人搭起简陋的木栅栏关押蛮族，却仍不知道自己在什么地方、如何取得食物。",
+   "anchor": "having built a rudimentary palisade to keep in the barbarians",
+   "start": 85,
+   "end": 146
+  },
+  {
+   "fact": "蛮族人数远超罗马人，罗马人不足对方的五分之一。",
+   "anchor": "The Romans numbered less than one fifth of their strength.",
+   "start": 386,
+   "end": 444
+  },
+  {
+   "fact": "随军家眷中有一百多名罗马人，其中有五十名妇女和若干工匠，包括五名铁匠。",
+   "anchor": "including five blacksmiths",
+   "start": 660,
+   "end": 686
+  },
+  {
+   "fact": "没有高级将领幸存，只有八名百夫长组成议事会。",
+   "anchor": "Only eight centurions had survived and were formed into a forum.",
+   "start": 1368,
+   "end": 1432
+  },
+  {
+   "fact": "议事会经过一周争论，推举最年长、最有经验的 Tatrius 担任统帅。",
+   "anchor": "Marcellus Tiberius Tatrius would become legate",
+   "start": 1510,
+   "end": 1556
+  },
+  {
+   "fact": "Cappa 对推举 Tatrius 是否正确心存疑虑，但认为必须团结求生。",
+   "anchor": "Cappa had his doubts",
+   "start": 1719,
+   "end": 1739
+  },
+  {
+   "fact": "侦察兵报告一队战士正沿冰冷的溪流逆流而上，逼近高地。",
+   "anchor": "They are walking up through the stream.",
+   "start": 4401,
+   "end": 4440
+  },
+  {
+   "fact": "Hadrian 说来袭者身材矮小、人数与罗马人加蛮族相当，简直像在和孩子打仗。",
+   "anchor": "It seems we are fighting children!",
+   "start": 4783,
+   "end": 4817
+  },
+  {
+   "fact": "Cappa 割断 Spartikus 的绳索，提出以生存为纽带结盟。",
+   "anchor": "Life is our only bond now.",
+   "start": 10470,
+   "end": 10496
+  },
+  {
+   "fact": "Cappa 提议武装 Boii 人、延长防线，并设法把对方唬到谈判桌上。",
+   "anchor": "we will arm you and extend our line",
+   "start": 10670,
+   "end": 10705
+  },
+  {
+   "fact": "Spartikus 说自己的部族能出七百多人，但 Obelix 的部族人数近三倍且不会相助。",
+   "anchor": "Obelix’s people number almost triple mine",
+   "start": 12207,
+   "end": 12248
+  },
+  {
+   "fact": "双方约定若有人毁约，就以单挑决斗了断。",
+   "anchor": "We will settle this as a point of honour in single combat to the death.",
+   "start": 12589,
+   "end": 12660
+  }
+ ]
+}
