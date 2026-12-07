@@ -45,7 +45,7 @@ modified: "2026-12-06"
 
 > **原句 6:** "From a better distance, he hid behind a clutch of cacti and watched as she peered over the wall. When she called out, he wanted to step out and tell her who he was and why he was there, that she was fully in his sights. But he’d kept quiet. It wasn’t time yet."
 **中文理解**：在更远一点的地方，他躲在一丛仙人掌后面，看着 Hazel 从墙头张望。当她朝外喊话时，他真想站出来，告诉她他是谁、为什么在那里，告诉她她完全在他的视线之内。但他保持沉默——还不是时候。
-**关键词**：hid behind a clutch of cacti / who he was / fully in his sights / kept quiet / not time yet
+**关键词**：hid behind a clutch of cacti / who he was / fully in his sights / kept quiet / wasn’t time yet
 **为什么这样写**：全章的视角在这里突然转向“他”。这不是偶然路过的旁观者：他想让 Hazel 知道自己的身份和来意，甚至想让她知道“she was fully in his sights”。这句话把窥视写成一种带宣示意味的掌控；而“But he’d kept quiet”又把冲动压回去。“It wasn’t time yet”只保留时间上的判断，不解释原因，威胁因此更具体，也更难防。
 **读者视角提示**：注意“fully in his sights”的双重意味：他既是在说自己看得见她，也是在说自己把她当成目标。他躲到仙人掌后，认为“还不是时候”——读者应该把这个人记在心里，而不是当成路过的陌生人。
 

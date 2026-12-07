@@ -63,7 +63,7 @@ modified: "2026-12-06"
 
 > **原句 9:** "“Well. Damn.” My chest hollowed some, but I didn’t get wobbly at the knees. I looked out toward the sun, planning to blame its rays for the tears that would surely come. They didn’t. I didn’t shed even one."
 **中文理解**：Hazel 只说了句“好吧，该死”；胸口空了一块，但膝盖没有发软。她望向太阳，打算把将要流出的眼泪推给阳光——结果眼泪没有来，一滴也没流。
-**关键词**：Well Damn / chest hollowed / wobbly / tears / not one
+**关键词**：Well Damn / chest hollowed / wobbly / tears / didn’t shed even one
 **为什么这样写**：这一块用最轻的脏话开场，用身体反应收束：不是嚎哭，而是“胸口空了”和“膝盖没软”。她预先为眼泪找好借口（怪阳光），这个细节说明她连悲伤都要先安排一个体面的解释；而“They didn’t. I didn’t shed even one.”两句短句把预期反转成空白，比哭更有力。
 **读者视角提示**：不要把她没有眼泪读成不在乎；前一句她“planning to blame its rays”说明她知道自己会哭，只是眼泪没有按计划来。这种压住的反应，往往比当场崩溃更重。
 

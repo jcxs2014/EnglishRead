@@ -21,7 +21,7 @@ modified: "2026-12-07"
 
 > **原句 2:** "“Shoot,” I said when I saw that the camera hadn’t picked up any new videos. The battery was fully shot now. Calloway had been holding the phone as we looked at the original three videos that the camera had managed to capture."
 **中文理解**：Hazel 查看摄像头应用，发现没有拍到任何新视频；电池也彻底没电了。之前 Calloway 拿着手机，两人一起看过摄像头拍到的仅有三段原始视频。
-**关键词**：Shoot / no new videos / battery fully shot / original three videos / Calloway
+**关键词**：Shoot / any new videos / battery fully shot / original three videos / Calloway
 **为什么这样写**：“Shoot”是一声轻描淡写的懊恼，和电池彻底没电的实际情况形成落差：她失去了院子的电子眼。交代 Calloway 曾拿着手机看视频，也把前情的调查动作带进这一章。三段视频数量很少，暗示摄像头早已形同虚设，为结尾她只能凭肉眼和听觉判断留下不安。
 **读者视角提示**：注意“original three videos”说明之后没有新增；摄像头已死，Hazel 晚上在露台其实看不见墙外。这个技术缺口会在章末变成心理缺口。
 

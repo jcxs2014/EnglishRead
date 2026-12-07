@@ -15,7 +15,7 @@ modified: "2026-12-07"
 ## 精读
 > **原句 1:** "“Yes, Hazel. It started twelve years after your mother, my sister, died. Wilmot and I had frequently been there for each other. Shoulders to lean upon, ears to bend and such.”"
 **中文理解**：Susan 承认自己与 Wilmot 在一起；这段关系始于 Hazel 的母亲、也就是 Susan 的姐姐去世十二年后。她说两人常常互相陪伴，只是彼此可以依靠的肩膀和可以倾诉的耳朵。
-**关键词**：had been seeing each other / twelve years / your mother, my sister / frequently been there / Shoulders to lean upon
+**关键词**：started twelve years / twelve years / your mother, my sister / frequently been there / Shoulders to lean upon
 **为什么这样写**：这句回答没有铺垫，直接用“Yes”确认了 Hazel 最不愿听到的事。时间点“twelve years after your mother”把这段感情放在姐姐去世很久之后，既说明它不是临时起意，也让 Hazel 意识到自己多年来对姨妈的生活一无所知。“Shoulders to lean upon, ears to bend and such”用家常比喻轻描淡写，听起来像互相照顾，却掩不住这是一段被刻意隐瞒的关系。
 **读者视角提示**：注意说话人是 Susan，她称 Hazel 的母亲为“my sister”，这句话同时确认了她的姨妈身份。十二年是母亲去世后的十二年，不是 Hazel 出生后的十二年；这段关系开始得比 Hazel 想象中晚得多。
 

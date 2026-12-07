@@ -79,29 +79,29 @@ modified: "2026-12-06"
 **为什么这样写**：“never saw him do it”先把目击范围缩小，紧接着用“figured”和“I’m sure”补上判断：他知道自己没看见，却几乎笃定是 Silas。一个“bucket of it”把血的量写得具体，恐怖从形容词变成可以拎在手里的东西。
 **读者视角提示**：注意这是 Jeff 的推断，不是他亲眼所见。读者要分清“我看见的”和“我猜的”。
 
-> **原句 12:** "“Yeah. Silas said something like he hated us all and would kill us before we could kill him. I got out of there. Seeing something like that, with vicious eyes and all that blood. The best word I have for it is ‘scary.’ It was plain old scary."
-**中文理解**：Jeff 说 Silas 当时说他恨他们所有人，还要在他们杀他之前先杀了他们；Jeff 逃了出来。那双恶狠狠的眼睛和满身血，让他只想到一个词——吓人，就是纯粹的吓人。
-**关键词**：hated us all / kill us / vicious eyes / all that blood / scary
-**为什么这样写**：Silas 的话被转述得简短而直接，两个“kill”把恐惧推到顶点；随后 Jeff 用“scary”这个极普通的词收住，反而让一切更像他真正经历过的噩梦。口语的重复“plain old scary”说明他至今找不到更准确的描述。
-**读者视角提示**：注意“I got out of there”——Jeff 选择逃离，而且没有掩饰自己的害怕。Silas 的威胁是转述，不是当场对话，但它的分量足以解释为什么所有人愿意立誓保密。
-
-> **原句 13:** "“Claire and I were in Tucson a few years back. We came upon a homeless man who walked up to us and said he was Wilmot Dylan.” Jeff’s eyes darted to me. “He wasn’t, but he looked like Silas might look like as an adult. … I tried to talk to him, but he ran off, muttering something like ‘sins of the father’ or some such nonsense.”"
+> **原句 12:** "“Claire and I were in Tucson a few years back. We came upon a homeless man who walked up to us and said he was Wilmot Dylan.” Jeff’s eyes darted to me. “He wasn’t, but he looked like Silas might look like as an adult. … I tried to talk to him, but he ran off, muttering something like ‘sins of the father’ or some such nonsense.”"
 **中文理解**：Jeff 说几年前他和 Claire 在图森遇到一个流浪汉，对方走上来称自己是 Wilmot Dylan；Jeff 知道他不是，但那人看起来像成年后的 Silas。他想多谈几句，对方却跑了，嘴里念着“sins of the father”之类的胡话。
 **关键词**：Tucson / homeless man / Wilmot Dylan / Silas / sins of the father
 **为什么这样写**：这段把“过去”突然拉进“现在”：一个自称 Wilmot 的人、一张酷似 Silas 的脸、一句“sins of the father”，三个信息彼此矛盾，却都指向旧案。Jeff 把这句话称作“nonsense”，语气越轻，越显得它在他心里留过痕。
 **读者视角提示**：注意“He wasn’t”——Jeff 明确否定了流浪汉就是 Wilmot。但“looked like Silas might look like as an adult”留下了另一种可能：那个人也许是长大后的 Silas。读者不要把“sins of the father”当成确证，它只是一句被记住的呓语。
 
-> **原句 14:** "Jeff looked at me again. “I saw her not long ago. She’s still around. Wilmot introduced her as his sister-in-law. She was around during the classes. She was … mostly quiet. If I look back on it now, I wonder if Wilmot thought it would be better to have another adult around, so she was there. I don’t know, though.”"
+> **原句 13:** "Jeff looked at me again. “I saw her not long ago. She’s still around. Wilmot introduced her as his sister-in-law. She was around during the classes. She was … mostly quiet. If I look back on it now, I wonder if Wilmot thought it would be better to have another adult around, so she was there. I don’t know, though.”"
 **中文理解**：Jeff 又说前阵子见过她，她还在附近；Wilmot 介绍她是自己的妻妹。上课那段时间她也在，多数时候很安静。现在回头看，Jeff 猜 Wilmot 也许觉得有个成年人在场更好，但他也不确定。
 **关键词**：sister-in-law / around during the classes / mostly quiet / another adult / I don’t know
 **为什么这样写**：“sister-in-law”这个身份是整段的核心，它把 Susan 从陌生人变成 Hazel 的亲戚；而“mostly quiet”和“I don’t know”又把她留在阴影里。Jeff 的猜测没有答案，读者只能和 Hazel 一起追问：她为什么在场、为什么没人提起。
 **读者视角提示**：注意 Jeff 说的是“Wilmot introduced her as his sister-in-law”，这是 Wilmot 的介绍，不是 Jeff 自己确认的亲属关系。Susan 的身份和她在场的原因，都还没有被证实。
 
-> **原句 15:** "How big was this black hole in my memory? I didn’t remember Aunt Susan other than faintly that one time. Had she been hanging around our place when I wasn’t there? Where had she been after Wilmot disappeared?"
+> **原句 14:** "How big was this black hole in my memory? I didn’t remember Aunt Susan other than faintly that one time. Had she been hanging around our place when I wasn’t there? Where had she been after Wilmot disappeared?"
 **中文理解**：Hazel 问自己的记忆里到底有多大的黑洞：她对 Aunt Susan 只有那一次模糊的印象；她有没有在自己不在家时来过？Wilmot 失踪后她又去了哪里？
 **关键词**：black hole / my memory / Aunt Susan / faintly / after Wilmot disappeared
 **为什么这样写**：连续三个问句把震惊转成自我审问：不是“Susan 是谁”，而是“我为什么不知道”。black hole 这个比喻把她自己的记忆写成案发现场，最后一句把时间拉到父亲失踪之后，说明疑问不只关于过去，也关于她自己的来处。
 **读者视角提示**：注意“other than faintly that one time”——她并非完全不记得 Susan，而是只有一点点。这个细节让她怀疑记忆被压抑，而不是单纯没见过这个人。
+
+> **原句 15:** "“Yeah. Silas said something like he hated us all and would kill us before we could kill him. I got out of there. Seeing something like that, with vicious eyes and all that blood. The best word I have for it is ‘scary.’ It was plain old scary."
+**中文理解**：Jeff 说 Silas 当时说他恨他们所有人，还要在他们杀他之前先杀了他们；Jeff 逃了出来。那双恶狠狠的眼睛和满身血，让他只想到一个词——吓人，就是纯粹的吓人。
+**关键词**：hated us all / kill us / vicious eyes / all that blood / scary
+**为什么这样写**：Silas 的话被转述得简短而直接，两个“kill”把恐惧推到顶点；随后 Jeff 用“scary”这个极普通的词收住，反而让一切更像他真正经历过的噩梦。口语的重复“plain old scary”说明他至今找不到更准确的描述。
+**读者视角提示**：注意“I got out of there”——Jeff 选择逃离，而且没有掩饰自己的害怕。Silas 的威胁是转述，不是当场对话，但它的分量足以解释为什么所有人愿意立誓保密。
 
 ## 本章词汇
 ### ⭐⭐⭐ 高级

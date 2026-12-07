@@ -27,7 +27,7 @@ modified: "2026-12-07"
 
 > **原句 3:** "She shook her head. “His phone was off for most of the time, so I didn’t know anything, but when I got the text, I hurried to see where he was. It said he was at his trailer.”"
 **中文理解**：Trisha 摇头说，Joey 的手机大部分时间都关着，所以她之前什么也查不到；可收到短信后她赶紧去看定位，显示手机就在他自己的拖车里。
-**关键词**：shook her head / phone was off / got the text / location / at his trailer
+**关键词**：shook her head / phone was off / got the text / at his trailer
 **为什么这样写**：这段把两个互相打架的信号摆在一起：短信里的地点，定位却说手机在拖车。句子先用 "phone was off" 解释她为什么一直不知道，再用 "but when I got the text" 把转折推出来；读者和她同时意识到，那条短信可能不是从远方发来的。
 **读者视角提示**：注意定位显示的位置与短信说法之间的矛盾。这是 Trisha 不相信短信的全部依据，也是本章最重要的线索之一；后面抽屉里出现手机，正是这条线索的落点。
 

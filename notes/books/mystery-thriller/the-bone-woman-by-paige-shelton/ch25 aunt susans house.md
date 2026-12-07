@@ -51,7 +51,7 @@ modified: "2026-12-07"
 
 > **原句 7:** "“Hello, Hazel,” she said as a single tear rolled down her cheek. “I’ve been wanting to talk to you for so long. I’m glad you found me.” I wanted to say something like “I didn’t know you were lost” or “I haven’t been all that far away” or “Are they keeping you hostage?” but I simply nodded and said, “Nice to meet you.”"
 **中文理解**：Susan 喊了一声“Hello, Hazel”，一滴泪顺着脸颊滑下。她说自己早就想和她谈谈，很高兴她找到了自己。Hazel 本想回一句“我不知道你走丢了”“我住得也没那么远”或者“他们是把你扣作人质了吗”，但最后只是点点头说：“很高兴见到你。”
-**关键词**：single tear / wanted to talk / glad you found me / didn’t know you were lost / haven’t been all that far away / keeping you hostage / nodded / Nice to meet you
+**关键词**：single tear / wanting to talk / glad you found me / didn’t know you were lost / haven’t been all that far away / keeping you hostage / nodded / Nice to meet you
 **为什么这样写**：Susan 的话把重逢说成温情场面，Hazel 的三个备选回答却句句带刺：走丢、住得不远、被扣押，分别指向遗忘、疏远和囚禁。她最终只说“很高兴见到你”，把一整套质问压回喉咙。表面的礼貌与内心的讥讽并排出现，读者能看见她为什么不肯让 Susan 轻易得到一场和解。
 **读者视角提示**：注意“I’m glad you found me”与“I didn’t know you were lost”的对照：在 Susan 的版本里是寻找，在 Hazel 的版本里是走失。她没说出口的那几句，才是她对这段亲缘的真实态度。
 

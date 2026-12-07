@@ -63,7 +63,7 @@ modified: "2026-12-07"
 
 > **原句 9:** "Though some might live in fear of people leaving them after their father disappeared like mine had, instead I’d somehow learned to enjoy what I could of the ride, and not be too worried about when it might change directions. I’d become resilient, I guess, even if I didn’t quite realize it myself."
 **中文理解**：Hazel 说，有些人在父亲像她父亲那样消失之后，可能会一直害怕别人离开；她却不知怎么学会了享受能享受的这一程，不太担心方向什么时候会变。她觉得自己算是变得有韧性了，尽管她自己也没太意识到。
-**关键词**：fear of people leaving / my father disappeared / enjoy what I could of the ride / change directions / resilient / didn’t quite realize it
+**关键词**：fear of people leaving / father disappeared / enjoy what I could of the ride / change directions / resilient / didn’t quite realize it
 **为什么这样写**：这一句把她对 Sonny 的犹豫接到更深的来处：父亲的失踪本可以让她害怕被抛下，她却把结论翻了过来。“enjoy what I could of the ride”是个很轻的比喻，却承担了整章的自我认识；“change directions”既指关系，也指生活。最后“I guess”和“didn’t quite realize”让这份韧性显得不是宣言，而是事后才认出的性格。
 **读者视角提示**：注意“some might”把普遍的恐惧推远，再说“I’d somehow learned”，说明她并不觉得自己特别坚强，只是活成了这样。她把“被抛下”的恐惧说成别人的可能，自己则选择享受当下；这种自我描述比直接说“我很坚强”更有说服力。
 

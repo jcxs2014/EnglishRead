@@ -8,7 +8,7 @@ modified: "2026-12-06"
 ## 本章导航
 - **一句话概括**：Hazel 在带血的梦之后被 Sonny 的敲门声叫醒，半推半就答应与他去餐馆见新警察局长和另一位新警员；她让 Sonny 参观了父亲的标本博物馆，在餐馆安抚担心 Joey 的 Trisha，听 Jenna Griffen 提起关于父亲的猜测与 Minnie Chavez 的播客，最后被 Calloway 一通“又发现一具”的电话叫走。
 - **情感弧线位置**：本章位于袭击之后、正式调查铺开之前的清晨过渡段。Hazel 从带血的梦与对暴力的回想中醒来，面对 Sonny 的接近保持戒备又不失幽默；博物馆一段把她对父亲的愤怒、思念与职业自豪摊开；与 Jenna 的交锋让她从被冒犯转为警觉；章末电话把私人的不安推回案件的紧迫。整体是从疲惫的防御走向被迫应战。
-- **线索结构**：① 调查状态：Calloway 认为袭击者只是不喜欢 Wilmot 的人，且不像制作骸骨雕塑的人，手上没有其他线索；Hazel 没告诉他越墙的石头和去 Smoots 家的事；他约 Hazel 中午到办公室，再一起去 Tucson。② 信息传播：发现骸骨者先发社交媒体后报警，Trisha 的朋友把 skeleton 说成 body。③ 父亲旧事：Jenna 说拿到这份工作后查过 Black Vulture 的资料，父亲被提及，她和局长推测父亲的旧工作与失踪可能和骸骨雕塑有关。④ 播客线：Minnie Chavez 三年前做过关于 Wilmot 的系列播客，Jenna 暗示其中有待补的空白。⑤ 人物线：Jenna 曾在 Oregon 当警察，妻子 Allie 刚在 The Institute 工作；Sonny 到镇上才两周。⑥ 章末：Calloway 说 “We've got another one”，发定位叫 Hazel 立刻过去。
+- **线索结构**：① 调查状态：Calloway 认为袭击者只是不喜欢 Wilmot 的人，且不像制作骸骨雕塑的人，手上没有其他线索；Hazel 没告诉他越墙的石头和去 Smoots 家的事；他约 Hazel 中午到办公室，再一起去 Tucson。② 信息传播：发现骸骨者先发社交媒体后报警，Trisha 的朋友把 skeleton 说成 body。③ 父亲旧事：Jenna 说拿到这份工作后查过 Black Vulture 的资料，父亲被提及，她和局长推测父亲的旧工作与失踪可能和骸骨雕塑有关。④ 播客线：Minnie Chavez 三年前做过关于 Wilmot 的系列播客，Jenna 暗示其中有需要补上的空白。⑤ 人物线：Jenna 曾在 Oregon 当警察，妻子 Allie 刚在 The Institute 工作；Sonny 到镇上才两周。⑥ 章末：Calloway 说 “We've got another one”，发定位叫 Hazel 立刻过去。
 - **人物弧线**：Hazel：对 Sonny 由冷淡到 “less critical eyes”，对父亲的记忆在博物馆里露出愤怒与不舍，对 Jenna 的直率先感到被冒犯、后又暗自认同；她继续对 Calloway 隐瞒石头与 Smoots 之行。Sonny：耐心、好奇、主动，提出参观博物馆并想再来。Jenna Griffen：外表锋利、说话直接，比 Verro 更不留情面；她读过本地旧事，带着自己的判断进入案件。Trisha：因 Joey 失联而恐慌，把新发现的骸骨直接想成 Joey。
 - **叙事手法**：第一人称过去时，以梦境开场、以电话收束，中间用一次清晨的敲门与餐馆场景分段。博物馆展品的描写与父亲的回忆交错，让空间承担人物前史；餐馆对话短促、多人插话，把小镇的日常噪音与案件信息混在一起。Jenna 的审问式对话与 Hazel 的内心反驳形成双声，章末用一句没有宾语的 “another one” 制造断点。
 

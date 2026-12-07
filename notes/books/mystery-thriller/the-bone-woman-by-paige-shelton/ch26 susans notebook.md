@@ -43,17 +43,17 @@ modified: "2026-12-07"
 **为什么这样写**：这段先用“最后一张、最细致”把视觉重心推到页角，让读者以为要揭晓的是 Susan 的才艺；“You are good at self-portraits”正是这个误认。Susan 的回答只有一句，却把整页素描从“旧友合影”变成“家族相册”，也把 Hazel 从未真正认识的母亲放进画面中心。她脚上开始敲动的细节，说明这次纠正对她并不轻松。
 **读者视角提示**：注意 Hazel 的误认：她先入为主地把画中人当成 Susan，说明她对母系家族的了解有多薄。“your mom”之后，Susan 说的每句关于母亲的话都值得留意，因为这是 Hazel 第一次从亲历者口中听到母亲。
 
-> **原句 6:** "“Let me guess the items in the box. A red scarf, a barbeque fork, a gold pendant, and a knife.” Susan shook her head. “No knife, but the other things were Catalina’s.”"
-**中文理解**：Hazel 先猜箱子里装的是红围巾、烧烤叉、金吊坠和刀；Susan 摇头说：“没有刀，但其余东西都是 Catalina 的。”
-**关键词**：Let me guess / red scarf / barbeque fork / gold pendant / knife / No knife / Catalina’s
-**为什么这样写**：Hazel 一口气报出四样东西，说明她心里早有一份清单；Susan 用“No knife”把清单砍掉一项，也把这项猜测直接否掉。“the other things were Catalina’s”则给剩下的三件找到主人，让物证从无主旧物变成母亲的遗物。一个否定、一个归属，两句话就把箱子的性质改了。
-**读者视角提示**：不要只记住“没有刀”这个否定；如果 Susan 的记忆准确，这意味着 Hazel 之前关于刀的推断建立在一个错误前提上。但 Susan 一开始就声明自己的记忆不能完全相信，所以这条更像待核实的线索，而不是定论。她说其余东西属于 Catalina，也让“箱子里的东西”从案件物证变成家族遗物，后面关于母亲的记忆因此更具体。
-
-> **原句 7:** "“You were never around. I can’t remember what you were doing, but your father made sure to hold the classes when you weren’t home. The kids who took the classes did so without parental approval, not that that really mattered until the end anyway. … When the last class happened, you were in Tucson for a workshop.”"
+> **原句 6:** "“You were never around. I can’t remember what you were doing, but your father made sure to hold the classes when you weren’t home. The kids who took the classes did so without parental approval, not that that really mattered until the end anyway. … When the last class happened, you were in Tucson for a workshop.”"
 **中文理解**：Susan 说 Hazel 从不在场：她记不清 Hazel 当时在做什么，但父亲特意把课安排在她不在家的时候；来上课的孩子们没有家长同意。最后一堂课发生时，Hazel 正在 Tucson 参加一个工作坊。
 **关键词**：never around / hold the classes / weren’t home / without parental approval / last class / Tucson / workshop
 **为什么这样写**：这段回答的是 Hazel 最直接的疑问——“我在哪里”。答案不是一句地点，而是一整套安排：父亲刻意避开她、孩子们瞒着家长、最后一课正好落在她去 Tucson 的那一周。三个信息叠在一起，既解释了 Hazel 为什么对父亲的秘密课堂毫无记忆，也让她缺席的那一周变成案件的关键空白。
 **读者视角提示**：注意“you were never around”不是责备，而是 Susan 对记忆的确认方式。记住 Tucson 与 workshop：Hazel 随后会想起那次假考古发掘和她遇到的 Dr. Fulgi，这条线把她的职业道路也接回父亲的课堂。
+
+> **原句 7:** "“Let me guess the items in the box. A red scarf, a barbeque fork, a gold pendant, and a knife.” Susan shook her head. “No knife, but the other things were Catalina’s.”"
+**中文理解**：Hazel 先猜箱子里装的是红围巾、烧烤叉、金吊坠和刀；Susan 摇头说：“没有刀，但其余东西都是 Catalina 的。”
+**关键词**：Let me guess / red scarf / barbeque fork / gold pendant / knife / No knife / Catalina’s
+**为什么这样写**：Hazel 一口气报出四样东西，说明她心里早有一份清单；Susan 用“No knife”把清单砍掉一项，也把这项猜测直接否掉。“the other things were Catalina’s”则给剩下的三件找到主人，让物证从无主旧物变成母亲的遗物。一个否定、一个归属，两句话就把箱子的性质改了。
+**读者视角提示**：不要只记住“没有刀”这个否定；如果 Susan 的记忆准确，这意味着 Hazel 之前关于刀的推断建立在一个错误前提上。但 Susan 一开始就声明自己的记忆不能完全相信，所以这条更像待核实的线索，而不是定论。她说其余东西属于 Catalina，也让“箱子里的东西”从案件物证变成家族遗物，后面关于母亲的记忆因此更具体。
 
 ## 本章词汇
 ### ⭐⭐⭐ 高级

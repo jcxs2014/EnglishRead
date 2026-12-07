@@ -13,7 +13,7 @@ modified: "2026-12-06"
 - **叙事手法**：第一人称过去时。开篇用速度写人：她不肯慢下来，也不爱护车辆。中段几乎全是停在车里的内心独白，荒漠的巨石、仙人掌和酷热成了记忆的背景；对学生的回忆不作统一介绍，而是用丹妮尔、塞拉斯、杰夫、约翰尼的短镜头逐个点过。ATV 的引擎声打断思绪，叙述随即切成短促对话；章末用“I started the Jeep and followed the ATV.”这样的动作句收住，把决定留给下一章。
 
 ## 精读
-> **原句 1:** "I’d taken shortcuts through The Wild lots of times, but I’d never attempted this one, and I should have known better. The straight line I’d hoped to take was more like switchbacks down the side of a mountain though on fairly flat ground. I’d get back to a familiar road… but I was most anxious about not having a cell signal and I kept checking my phone."
+> **原句 1:** "I’d taken shortcuts through The Wild lots of times, but I’d never attempted this one, and I should have known better. The straight line I’d hoped to take was more like switchbacks down the side of a mountain though on fairly flat ground. I’d get back to a familiar road and then town eventually, but I was most anxious about not having a cell signal and I kept checking my phone."
 **中文理解**：Hazel 走过很多次 The Wild 的近路，但这一条从没试过，她本应知道不该走。她以为的直线，在平地上却像山坡上的之字形弯道；她知道最终能回到熟悉的路，但最担心手机没有信号，所以不停查看手机。
 **关键词**：shortcuts / The Wild / switchbacks / cell signal / checking my phone
 **为什么这样写**：先承认“走过很多次”，再把“这一次”单独拎出来，说明冒险不是无知，而是侥幸。把“straight line”比作“switchbacks down the side of a mountain though on fairly flat ground”，形成地图上直、脚下却绕的空间错位；最后落到“cell signal”和“kept checking my phone”，把迷路的抽象风险变成反复看手机的具体动作。
