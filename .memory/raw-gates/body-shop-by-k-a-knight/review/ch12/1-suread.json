@@ -1,0 +1,64 @@
+{
+ "chapter": "ch12",
+ "corpus": "notes/books/novels/body-shop-by-k-a-knight/text/ch12_chapter_12.txt",
+ "source": "生产期素读（写作前只读 text 产出，未看 md）",
+ "facts": [
+  {
+   "fact": "那家悬在高处、每晚只接待二十位客人的新餐厅，端上桌的却是披萨、汉堡、沙拉和配菜。",
+   "anchor": "pizza, burgers, salad, and sides are served to our table",
+   "start": 127,
+   "end": 183,
+   "anchor_verified": true
+  },
+  {
+   "fact": "她提议玩问答游戏：问一个问题，不想回答的人就喝一杯。",
+   "anchor": "If you don’t want to answer, then you drink.",
+   "start": 1824,
+   "end": 1868,
+   "anchor_verified": true
+  },
+  {
+   "fact": "他把酒洒在她手指上，抬起她的手，俯身把酒舔掉。",
+   "anchor": "He lifts my hand, leans over the table, and licks the liquid.",
+   "start": 2127,
+   "end": 2188,
+   "anchor_verified": true
+  },
+  {
+   "fact": "他说自己长期被当成接班人来培养，所以没时间也没心思谈恋爱。",
+   "anchor": "I was groomed for this role for a long time",
+   "start": 5311,
+   "end": 5354,
+   "anchor_verified": true
+  },
+  {
+   "fact": "他醉后让她叫 Banks，她借机用他的手指解锁了手机。",
+   "anchor": "grabbing his phone and unlocking it with his fingers",
+   "start": 9050,
+   "end": 9102,
+   "anchor_verified": true
+  },
+  {
+   "fact": "她一直用来续杯的那瓶其实是水，他那瓶才是酒。",
+   "anchor": "since it was just water",
+   "start": 9876,
+   "end": 9899,
+   "anchor_verified": true
+  },
+  {
+   "fact": "Tiger 说 Keir 平时严格只喝一杯，以免判断力受影响。",
+   "anchor": "He’s strict about only having one drink so his instincts aren’t compromised.",
+   "start": 12398,
+   "end": 12474,
+   "anchor_verified": true
+  },
+  {
+   "fact": "Tiger 直说担心她最终会伤害 Keir。",
+   "anchor": "I’m worried you’re going to hurt him.",
+   "start": 13660,
+   "end": 13697,
+   "anchor_verified": true
+  }
+ ],
+ "numbers_in_text": []
+}

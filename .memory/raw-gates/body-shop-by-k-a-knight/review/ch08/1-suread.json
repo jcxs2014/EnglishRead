@@ -1,0 +1,64 @@
+{
+ "chapter": "ch08",
+ "corpus": "notes/books/novels/body-shop-by-k-a-knight/text/ch08_chapter_8.txt",
+ "source": "生产期素读（写作前只读 text 产出，未看 md）",
+ "facts": [
+  {
+   "fact": "会上有人问要不要继续盯 Stevie 他们，Alistair 答了一个「Yes」，把手机塞了回去。",
+   "anchor": "“Shall I keep surveillance on them?”",
+   "start": 164,
+   "end": 200,
+   "anchor_verified": true
+  },
+  {
+   "fact": "他自己承认 Stevie 和他身边所有人都不同，而他渴求这一点。",
+   "anchor": "Stevie is different from everyone around me, and part of me craves that.",
+   "start": 726,
+   "end": 798,
+   "anchor_verified": true
+  },
+  {
+   "fact": "Tobias 在会上说有人在猎杀他们的人，要查清是谁、为什么。",
+   "anchor": "Someone is killing us, and I want to know why and who.",
+   "start": 1676,
+   "end": 1730,
+   "anchor_verified": true
+  },
+  {
+   "fact": "Tobias 留下的话是：谁先查到底，谁就接他的位。",
+   "anchor": "Whoever gets to the bottom of it will succeed me.",
+   "start": 2327,
+   "end": 2376,
+   "anchor_verified": true
+  },
+  {
+   "fact": "枪响之后他给 Jack 发消息要人清理，特意写明「除了 Stevie 谁都行」。",
+   "anchor": "Me: Jack, need a cleanup, send anyone but Stevie.",
+   "start": 3984,
+   "end": 4033,
+   "anchor_verified": true
+  },
+  {
+   "fact": "Stevie 闯进会议室后他脱口叫出她的名字，随即意识到自己失态。",
+   "anchor": "“Stevie,” I snap before realizing my mistake, something I never do",
+   "start": 5095,
+   "end": 5161,
+   "anchor_verified": true
+  },
+  {
+   "fact": "Toma 伸手时她反手掰住他的手腕，警告他别动手动脚，说自己知道尸体往哪儿藏，还抽走他钱包里的钞票。",
+   "anchor": "I know where to hide bodies",
+   "start": 7418,
+   "end": 7445,
+   "anchor_verified": true
+  },
+  {
+   "fact": "他为她开了一枪，打在她还要再擦一遍的地板上，随后警告所有人别碰他保护的人。",
+   "anchor": "hitting the spot she still needed to clean so she doesn’t have to do it twice",
+   "start": 8237,
+   "end": 8314,
+   "anchor_verified": true
+  }
+ ],
+ "numbers_in_text": []
+}

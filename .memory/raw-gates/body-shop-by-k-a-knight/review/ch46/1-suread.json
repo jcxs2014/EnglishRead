@@ -1,0 +1,85 @@
+{
+ "chapter": "ch46",
+ "corpus": "notes/books/novels/body-shop-by-k-a-knight/text/ch46_chapter_46.txt",
+ "source": "生产期素读（写作前只读 text 产出，未看 md）",
+ "facts": [
+  {
+   "fact": "视角是 Ali：他替 Keir 处理伤口，Keir 也替他收拾身上的伤。",
+   "anchor": "I help Keir dress his wounds, and he aids me in packing mine.",
+   "start": 56,
+   "end": 117,
+   "anchor_verified": true
+  },
+  {
+   "fact": "三人靠特种部队配方的药物撑住痛觉，代价是几天不能睡。",
+   "anchor": "a mix concocted for special forces before being discontinued due to side effects",
+   "start": 212,
+   "end": 292,
+   "anchor_verified": true
+  },
+  {
+   "fact": "Stevie 套上防弹背心，再把连体工装拉好。",
+   "anchor": "Stevie straps on a vest before closing her jumpsuit once more.",
+   "start": 447,
+   "end": 509,
+   "anchor_verified": true
+  },
+  {
+   "fact": "Ali 自己挑的枪是 Sig Sauer MCX Spear，另带两把手枪和一把刀。",
+   "anchor": "I personally chose the Sig Sauer MCX Spear, with two more handguns, and a blade for good measure.",
+   "start": 815,
+   "end": 912,
+   "anchor_verified": true
+  },
+  {
+   "fact": "Keir 腰后塞一把，肋侧枪套里各挂一把。",
+   "anchor": "Keir tucks a pistol in the back of his waistband and adds guns to either side of his ribs in a holster.",
+   "start": 913,
+   "end": 1016,
+   "anchor_verified": true
+  },
+  {
+   "fact": "大门守卫连看都没看就放行，Ali 评价安保太差。",
+   "anchor": "they wave us through without even looking",
+   "start": 1604,
+   "end": 1645,
+   "anchor_verified": true
+  },
+  {
+   "fact": "他把钱存在 Stevie 名下的账户里，自己出事就连同其他资产一起归她。",
+   "anchor": "I don’t tell her that money is in a savings account in her name",
+   "start": 2050,
+   "end": 2113,
+   "anchor_verified": true
+  },
+  {
+   "fact": "Keir 声称握着把柄，其实是虚张声势。",
+   "anchor": "It was a bluff.",
+   "start": 4990,
+   "end": 5005,
+   "anchor_verified": true
+  },
+  {
+   "fact": "Heath 把枪递到 Stevie 手上，要她杀一个人当「诚意」。",
+   "anchor": "He hands her a gun.",
+   "start": 6793,
+   "end": 6812,
+   "anchor_verified": true
+  },
+  {
+   "fact": "交枪时 Ali 把靴子里的手枪留了下来。",
+   "anchor": "I reluctantly do the same, but I keep the concealed pistol I put in my boot.",
+   "start": 5745,
+   "end": 5821,
+   "anchor_verified": true
+  },
+  {
+   "fact": "Ali 跪下，愿意用自己的命换她离复仇近一步。",
+   "anchor": "If dying gets her one step closer to her revenge, then I’ll do it.",
+   "start": 8026,
+   "end": 8092,
+   "anchor_verified": true
+  }
+ ],
+ "numbers_in_text": []
+}

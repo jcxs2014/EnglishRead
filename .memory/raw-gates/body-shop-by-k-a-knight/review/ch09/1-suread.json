@@ -1,0 +1,74 @@
+{
+ "chapter": "ch09",
+ "corpus": "notes/books/novels/body-shop-by-k-a-knight/text/ch09_chapter_9.txt",
+ "source": "生产期素读（写作前只读 text 产出，未看 md）",
+ "facts": [
+  {
+   "fact": "她解释迟到：错把陌生男人的招手当成招呼，尴尬之下举手装成拦车，真拦到一辆，索性让司机 Antoni 带着兜了两小时。",
+   "anchor": "so I ended up driving for two hours because Antoni was such a cool dude",
+   "start": 1739,
+   "end": 1810,
+   "anchor_verified": true
+  },
+  {
+   "fact": "她说 Vale 看她的眼神像在盘算有几种方式上她、或把她当人皮衣服穿，Jack 听得脸涨通红。",
+   "anchor": "or wear me as a skin suit",
+   "start": 2746,
+   "end": 2771,
+   "anchor_verified": true
+  },
+  {
+   "fact": "因电话的事被调离焚尸岗后，她跟 Riley 去一栋带花圃的两层白房子做清理。",
+   "anchor": "heading toward the two-story white house",
+   "start": 3562,
+   "end": 3602,
+   "anchor_verified": true
+  },
+  {
+   "fact": "花园里两具尸体：男人侧倒、背上插着刀，金发女人喉管被割开靠在椅上，桌上是酒、草莓和奶酪。",
+   "anchor": "There’s a pretty blonde woman with her throat slit leaning back in her chair.",
+   "start": 5602,
+   "end": 5679,
+   "anchor_verified": true
+  },
+  {
+   "fact": "她拔刀时男人突然坐起，她一锤砸在他头上，事后反复对自己说没杀他。",
+   "anchor": "I swing the hammer, knocking it right into his head",
+   "start": 6296,
+   "end": 6347,
+   "anchor_verified": true
+  },
+  {
+   "fact": "遗孀哭诉回家撞见丈夫与年轻金发女、眼前一黑醒来就成了这样，Stevie 只追问狗的下落和能不能带走奶酪。",
+   "anchor": "What happened to the dog, and do you mind if I take some of that cheese?",
+   "start": 7566,
+   "end": 7638,
+   "anchor_verified": true
+  },
+  {
+   "fact": "Keir 发短信认真约她，她开价六千，几秒后账户里进了一万二。",
+   "anchor": "see twelve thousand deposited into my account",
+   "start": 9239,
+   "end": 9284,
+   "anchor_verified": true
+  },
+  {
+   "fact": "回家撞见戴面罩的枪手，她用工具袋把人砸倒，最后朝胸口开了两枪让叫声停下。",
+   "anchor": "I wince before firing into his chest",
+   "start": 11056,
+   "end": 11092,
+   "anchor_verified": true
+  },
+  {
+   "fact": "按规矩不得卷入不法之事、Jack 也帮不了她，她想到「某个人」就发出了消息。",
+   "anchor": "Before I can think it through too much, I send off the messages.",
+   "start": 12046,
+   "end": 12110,
+   "anchor_verified": true
+  }
+ ],
+ "numbers_in_text": [
+  "6",
+  "6,000"
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "chapter": "ch11",
+ "corpus": "notes/books/novels/body-shop-by-k-a-knight/text/ch11_chapter_11.txt",
+ "source": "生产期素读（写作前只读 text 产出，未看 md）",
+ "facts": [
+  {
+   "fact": "叙述者是 Keir：他的手下在他回来之前就已清走尸体、擦净地板，他回来就把 Banks 叫到一边。",
+   "anchor": "My team takes care of the body and floor before I even return, and I pull Banks aside.",
+   "start": 12,
+   "end": 98,
+   "anchor_verified": true
+  },
+  {
+   "fact": "他把偷拍的照片给 Banks 看，下令「找到这条地毯」。",
+   "anchor": "“Find this rug.” I show him the picture I managed to sneakily take.",
+   "start": 99,
+   "end": 166,
+   "anchor_verified": true
+  },
+  {
+   "fact": "他派自己人二十四小时守在这套公寓，并要求不能让她察觉。",
+   "anchor": "I want some of our guys on this apartment twenty-four seven, but make sure she doesn’t notice.",
+   "start": 221,
+   "end": 315,
+   "anchor_verified": true
+  },
+  {
+   "fact": "Banks 打趣问他，是不是如今连尸体清运服务商也要保护了。",
+   "anchor": "“Are we protecting disposal service providers now, sir?” he teases.",
+   "start": 319,
+   "end": 386,
+   "anchor_verified": true
+  },
+  {
+   "fact": "Banks 汇报她异常冷静，还反过来教他们该怎样正确处理尸体。",
+   "anchor": "“She’s a weird one, totally calm, and she even told us how to properly dispose of the body",
+   "start": 591,
+   "end": 681,
+   "anchor_verified": true
+  },
+  {
+   "fact": "她端着点心招待他们，理由原话是搬死人这活儿容易饿。",
+   "anchor": "‘Hauling dead people is hungry work.’",
+   "start": 749,
+   "end": 786,
+   "anchor_verified": true
+  },
+  {
+   "fact": "他要 Banks 继续查资金流向，找出是谁下令杀她。",
+   "anchor": "I want to know who ordered the hit on her.",
+   "start": 1769,
+   "end": 1811,
+   "anchor_verified": true
+  },
+  {
+   "fact": "那天夜里收工时，他断定她是全城受保护最严密的人。",
+   "anchor": "She’s the most protected person in the entire city tonight.",
+   "start": 3540,
+   "end": 3599,
+   "anchor_verified": true
+  }
+ ],
+ "numbers_in_text": []
+}

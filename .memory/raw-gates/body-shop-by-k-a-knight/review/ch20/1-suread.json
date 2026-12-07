@@ -1,0 +1,64 @@
+{
+ "chapter": "ch20",
+ "corpus": "notes/books/novels/body-shop-by-k-a-knight/text/ch20_chapter_20.txt",
+ "source": "生产期素读（写作前只读 text 产出，未看 md）",
+ "facts": [
+  {
+   "fact": "昨夜挣扎时她把 GPS 追踪器装到了他身上，入夜后靠它摸进他新搬的那间公寓——就在她家同一条街上。",
+   "anchor": "He thinks he’s so slick, but he didn’t realize that when we struggled last night, I planted a GPS tracker on him. Now, I break into the apartment he’s in down the street from my own, where I know he didn’t live before.",
+   "start": 311,
+   "end": 529,
+   "anchor_verified": true
+  },
+  {
+   "fact": "他背对着门看监控，没料到她在脖子上扎了一针，喊了两声就昏死过去。",
+   "anchor": "What he doesn’t expect, though, is the needle I stick in his neck. He yells and struggles before he’s knocked out cold.",
+   "start": 962,
+   "end": 1081,
+   "anchor_verified": true
+  },
+  {
+   "fact": "他醒来后她开始还礼：一边说「我不过是以其人之道还治其身」，一边沿着他的皮肤走手指，并告诉他「我不属于任何人」。",
+   "anchor": "“I’m all about returning the favor.” I smirk at him as he twists and tugs on the bindings, then I wander around his bed, trailing my fingers along his exposed skin. “You might learn your lesson like this. I belong to no one.”",
+   "start": 2777,
+   "end": 3002,
+   "anchor_verified": true
+  },
+  {
+   "fact": "她笑着把他家门锁上，对着摄像头飞了一个吻（知道他正看着），然后上车去办今晚的第二件事。",
+   "anchor": "Giggling, I lock up his house and blow a kiss into the camera, knowing he’s watching, then I walk to my car. I have other things to take care of tonight.",
+   "start": 3275,
+   "end": 3428,
+   "anchor_verified": true
+  },
+  {
+   "fact": "Vale 从还在开的车上跳下来，她怕他听见实情，于是假作惊恐尖叫，抢先把杀手的喉咙割开，装成自卫。",
+   "anchor": "Vale jumps from the moving car, his gun raised as he stalks toward me. I begin panicking over what he might hear, so I scream in pretend terror and swipe out, cutting the man’s throat as if he were attacking me and I reacted.",
+   "start": 5126,
+   "end": 5351,
+   "anchor_verified": true
+  },
+  {
+   "fact": "她哭着说「我吓坏了，他不知从哪冒出来的」，眼里真的蓄起泪，自己也很得意。",
+   "anchor": "“I was so scared. He came out of nowhere.” I whimper, proud of myself when tears fill my eyes as Banks and the others start to search the man.",
+   "start": 5604,
+   "end": 5746,
+   "anchor_verified": true
+  },
+  {
+   "fact": "Keir 一路把她抱进自己房间放到床上，跪在床前道歉，说这些人是冲他来的，让她先住下。",
+   "anchor": "Keir carries me all the way to his room, depositing me carefully on his bed then kneeling in front of me. “I’m sorry, Stevie. This is all my fault.",
+   "start": 6467,
+   "end": 6614,
+   "anchor_verified": true
+  },
+  {
+   "fact": "末句：她说过自己很会撒谎。",
+   "anchor": "I said I’m a good liar.",
+   "start": 7387,
+   "end": 7410,
+   "anchor_verified": true
+  }
+ ],
+ "numbers_in_text": []
+}

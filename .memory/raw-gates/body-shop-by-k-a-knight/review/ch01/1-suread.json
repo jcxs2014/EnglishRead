@@ -1,0 +1,78 @@
+{
+ "chapter": "ch01",
+ "corpus": "notes/books/novels/body-shop-by-k-a-knight/text/ch01_chapter_1.txt",
+ "source": "生产期素读（写作前只读 text 产出，未看 md）",
+ "facts": [
+  {
+   "fact": "开篇餐厅里男伴 Tedd 当众质问 Stevie 是否睡了他父亲，她承认。",
+   "anchor": "“You fucked my father?”",
+   "start": 7,
+   "end": 30,
+   "anchor_verified": true
+  },
+  {
+   "fact": "Stevie 回称对方父亲四十八岁，并夸他“still got it”。",
+   "anchor": "He’s forty-eight, which you should know since he’s your father",
+   "start": 696,
+   "end": 758,
+   "anchor_verified": true
+  },
+  {
+   "fact": "Tedd 提分手，Stevie 说她根本不知道两人在交往，只是利用他的身体。",
+   "anchor": "“I didn’t even know we were dating,” I admit. “I was just using you for your dick.”",
+   "start": 2297,
+   "end": 2380,
+   "anchor_verified": true
+  },
+  {
+   "fact": "Stevie 把 Tedd 改名 Todd，因为不愿用一个熊的名字叫他。",
+   "anchor": "I renamed you Todd because I couldn’t bring myself to call you after a bear",
+   "start": 2627,
+   "end": 2702,
+   "anchor_verified": true
+  },
+  {
+   "fact": "Stevie 接电话时报出公司名与口号：你们捅，我们装袋。",
+   "anchor": "Body Shop. You stab ‘em, we bag ‘em.",
+   "start": 4577,
+   "end": 4613,
+   "anchor_verified": true
+  },
+  {
+   "fact": "Stevie 在 Body Shop 已工作五年，Jack 却仍说她在培训。",
+   "anchor": "I’ve worked here five years",
+   "start": 4738,
+   "end": 4765,
+   "anchor_verified": true
+  },
+  {
+   "fact": "Jack 罚 Stevie 一周不许接电话。",
+   "anchor": "No phone duty for a week.",
+   "start": 5905,
+   "end": 5930,
+   "anchor_verified": true
+  },
+  {
+   "fact": "Jack 派下大单：私人餐厅、四位客人、现场很乱、要求加急，并让带上菜鸟。",
+   "anchor": "Private dining, four guests, messy table. Wants expedited delivery",
+   "start": 6238,
+   "end": 6304,
+   "anchor_verified": true
+  },
+  {
+   "fact": "Stevie 因超速被拦、车后厢有尸体而被禁止开车，此后都由 Riley 驾驶。",
+   "anchor": "I was banned from driving after we got pulled over with bodies in the back after speeding.",
+   "start": 7196,
+   "end": 7286,
+   "anchor_verified": true
+  },
+  {
+   "fact": "Stevie 第一次出工哭是因为一条看起来很难过的狗。",
+   "anchor": "It was because of the dog. It looked so sad",
+   "start": 6568,
+   "end": 6611,
+   "anchor_verified": true
+  }
+ ],
+ "numbers_in_text": []
+}

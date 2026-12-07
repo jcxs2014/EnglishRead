@@ -1,0 +1,92 @@
+{
+ "chapter": "ch48",
+ "corpus": "notes/books/novels/body-shop-by-k-a-knight/text/ch48_chapter_48.txt",
+ "source": "生产期素读（写作前只读 text 产出，未看 md）",
+ "facts": [
+  {
+   "fact": "开篇：Stevie 以为复仇落幕会带来解脱，世界却照旧运转。",
+   "anchor": "Idon’t know what I expected. Maybe I thought I would feel relief",
+   "start": 17,
+   "end": 81,
+   "anchor_verified": true
+  },
+  {
+   "fact": "Jack 赶到厢车门口，她一下子扑上去哭。",
+   "anchor": "when Jack opens the door with a frantic, worried expression, something inside me wells up",
+   "start": 428,
+   "end": 517,
+   "anchor_verified": true
+  },
+  {
+   "fact": "Riley 多带了两只尸袋，当面问 Jack 要不要拿出来，同时瞪着 Ali 与 Keir。",
+   "anchor": "Boss, do you want me to get the body bags? We have two extra",
+   "start": 712,
+   "end": 772,
+   "anchor_verified": true
+  },
+  {
+   "fact": "事后几天：Keir 在她睡着时买下 Playzone 当作赔罪，因为原店已经保不住。",
+   "anchor": "I learn Keir bought Playzone while I was asleep as an apology, since it couldn’t be saved",
+   "start": 3052,
+   "end": 3141,
+   "anchor_verified": true
+  },
+  {
+   "fact": "所有尸体由 Jack 与 Riley 处理并压平，没有任何报道或警察上门。",
+   "anchor": "Jack and Riley hid all the bodies and somehow, they covered it up",
+   "start": 3143,
+   "end": 3208,
+   "anchor_verified": true
+  },
+  {
+   "fact": "整件事在外部世界像没发生过。",
+   "anchor": "It’s like it never happened.",
+   "start": 3269,
+   "end": 3297,
+   "anchor_verified": true
+  },
+  {
+   "fact": "Jack 坚称自己和 Sharon 已经结婚二十四年。",
+   "anchor": "We have been married twenty-four years.",
+   "start": 5792,
+   "end": 5831,
+   "anchor_verified": true
+  },
+  {
+   "fact": "她不信 Sharon 存在，把 Jack 注册到交友软件上。",
+   "anchor": "so I signed you up for a dating app.",
+   "start": 7639,
+   "end": 7675,
+   "anchor_verified": true
+  },
+  {
+   "fact": "凳子上那袋她爱吃的零食，她断定是 Ali 留下的。",
+   "anchor": "Ali. It has to be.",
+   "start": 9572,
+   "end": 9590,
+   "anchor_verified": true
+  },
+  {
+   "fact": "墓前：她一直不敢来，直到能面对 Jasper。",
+   "anchor": "I couldn’t bring myself to come here until I could face you",
+   "start": 10933,
+   "end": 10992,
+   "anchor_verified": true
+  },
+  {
+   "fact": "Ali 说明两人只是给她空间，其实一直在附近。",
+   "anchor": "We have been giving you space, but we weren’t far.",
+   "start": 12180,
+   "end": 12230,
+   "anchor_verified": true
+  },
+  {
+   "fact": "结尾：她张开手臂抱住两人，提议一起把往后想清楚。",
+   "anchor": "I say we figure it out together.",
+   "start": 13190,
+   "end": 13222,
+   "anchor_verified": true
+  }
+ ],
+ "numbers_in_text": []
+}

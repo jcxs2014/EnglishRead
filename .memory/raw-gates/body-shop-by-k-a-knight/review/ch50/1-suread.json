@@ -1,0 +1,78 @@
+{
+ "chapter": "ch50",
+ "corpus": "notes/books/novels/body-shop-by-k-a-knight/text/ch50_chapter_50.txt",
+ "source": "生产期素读（写作前只读 text 产出，未看 md）",
+ "facts": [
+  {
+   "fact": "视角是 Keir：他没给她换更大的床，而是直接把她搬进自己房间。",
+   "anchor": "My Stevie girl did not, in fact, need a bigger bed. I simply moved her in with me.",
+   "start": 11,
+   "end": 93,
+   "anchor_verified": true
+  },
+  {
+   "fact": "趁她赌气，Keir 让人连夜改了楼上格局，主套房两端开门，通向分列两侧的他与 Ali 的房间。",
+   "anchor": "Now, she has the master suite with doors at either end, so she can enter our rooms, which now bracket hers.",
+   "start": 322,
+   "end": 429,
+   "anchor_verified": true
+  },
+  {
+   "fact": "她的公寓被清空，房东被买通，别处租房的路也被堵掉，她只能住下来。",
+   "anchor": "Ali paid off her landlord and threatened anyone else she might go to for a new apartment.",
+   "start": 621,
+   "end": 710,
+   "anchor_verified": true
+  },
+  {
+   "fact": "Keir 承认与 Ali 做不成朋友，但两人被 Stevie 和过去绑成一个三人组。",
+   "anchor": "We might never be best friends, but we are far worse—we are bonded over her and the past.",
+   "start": 1310,
+   "end": 1399,
+   "anchor_verified": true
+  },
+  {
+   "fact": "车库里的告别礼物是整排《速度与激情》里的车，她原来那辆停在正中。",
+   "anchor": "“Oh my god, is that every car from the Fast & Furious franchise?”",
+   "start": 1750,
+   "end": 1815,
+   "anchor_verified": true
+  },
+  {
+   "fact": "Stevie 一眼看穿礼物的用心：车留在这儿，人也得留在这儿。",
+   "anchor": "“It’s manipulative, and I respect that,”",
+   "start": 2049,
+   "end": 2089,
+   "anchor_verified": true
+  },
+  {
+   "fact": "看她玩车之后 Keir 收起笑，独自去处理 Tobias 死后的残局。",
+   "anchor": "I’m only happy when I’m with her, and right now, I have other things to do to keep her safe.",
+   "start": 2745,
+   "end": 2837,
+   "anchor_verified": true
+  },
+  {
+   "fact": "同一张谈判桌只剩四个人，Tobias 与 Rafiel 的位子空着。",
+   "anchor": "Now, there are four of us and two empty seats.",
+   "start": 2999,
+   "end": 3045,
+   "anchor_verified": true
+  },
+  {
+   "fact": "Jason 直接问谁接主席位，Keir 答「I will」，并把自己空出的位子给 Banks。",
+   "anchor": "“Who takes Tobias’s seat as chair?” Jason voices the question they were both thinking.",
+   "start": 4056,
+   "end": 4142,
+   "anchor_verified": true
+  },
+  {
+   "fact": "Rafiel 的位子不再补人，性交易整个废掉，规矩回到原来那套。",
+   "anchor": "“I hate the sex trade. It will be abolished.",
+   "start": 4735,
+   "end": 4779,
+   "anchor_verified": true
+  }
+ ],
+ "numbers_in_text": []
+}

@@ -1,0 +1,134 @@
+{
+ "chapter": "ch36",
+ "corpus": "notes/books/novels/body-shop-by-k-a-knight/text/ch36_chapter_36.txt",
+ "source": "生产期素读（写作前只读 text 产出，未看 md）",
+ "facts": [
+  {
+   "fact": "回到 Keir 家，Stevie 自豪地宣称她只制造问题、不解决问题，把烂摊子留给他们收拾；Ali 看她一眼，也耸了肩。",
+   "anchor": "“Idon’t solve problems. I just cause them,” Stevie states proudly",
+   "start": 16,
+   "end": 81,
+   "anchor_verified": true
+  },
+  {
+   "fact": "Ali 把善后丢给 Keir，因为那些是 Keir 的人，自己跟着 Stevie 穿过房子，走进一座他不知道存在的玻璃温室。",
+   "anchor": "I leave Keir to it since they are his men",
+   "start": 263,
+   "end": 304,
+   "anchor_verified": true
+  },
+  {
+   "fact": "Stevie 说这座温室是 Banks 为让 Keir 放松而建的，是 Keir 带她来看的；Ali 由此才知道 Keir 还懂园艺。",
+   "anchor": "“Banks made this to get Keir to relax. He showed it to me,” she explains",
+   "start": 834,
+   "end": 906,
+   "anchor_verified": true
+  },
+  {
+   "fact": "Ali 想她今晚多美、多自由，她看见他杀了人却毫不意外，这份希望他知道她会亲手掐灭。",
+   "anchor": "She was so beautiful tonight, so free and happy. She saw me kill, yet she didn’t seem surprised.",
+   "start": 955,
+   "end": 1051,
+   "anchor_verified": true
+  },
+  {
+   "fact": "Keir 处理完后事：警察局长会压下这事，Jack 和 Riley 在清理现场；他脖子上露出白色绷带，自己也受了伤。",
+   "anchor": "“The police commissioner will cover it up, and Jack is cleaning with Riley.”",
+   "start": 1677,
+   "end": 1753,
+   "anchor_verified": true
+  },
+  {
+   "fact": "Keir 无声问「她还好吗」，Stevie 当场接话「她就在这儿」，还说喜欢看他们两个相处得好；Ali 缩了一下。",
+   "anchor": "“She is right here.” I wince as I glance over to see her watching us.",
+   "start": 1871,
+   "end": 1940,
+   "anchor_verified": true
+  },
+  {
+   "fact": "雨点砸在玻璃上，Ali 与 Keir 交换一眼，两人都担心她：袭击若继续，会分散他们的注意力和她的复仇。",
+   "anchor": "If the attacks continue, it will split our concentration and her revenge.",
+   "start": 2142,
+   "end": 2215,
+   "anchor_verified": true
+  },
+  {
+   "fact": "Stevie 说爱雨，说雨像在把世界洗干净，气味和声音都美；Ali 接一句「像你」。",
+   "anchor": "“I love the rain,” she whispers, reaching up like she can touch it.",
+   "start": 2326,
+   "end": 2393,
+   "anchor_verified": true
+  },
+  {
+   "fact": "她评价今晚「很好」，说不是指杀人或食物，而是指三个人配合顺畅、奏效；Keir 嘟囔说没到那一步。",
+   "anchor": "“Food, obviously.” She winks. “No, I mean us working together. It was smooth. It worked well.”",
+   "start": 2659,
+   "end": 2753,
+   "anchor_verified": true
+  },
+  {
+   "fact": "Stevie 命令两人站起、面对面，然后只说一个词「吻」，并说明这是信任的标志。",
+   "anchor": "“Kiss.” My head swivels around, expecting her to be joking, but she’s serious",
+   "start": 3295,
+   "end": 3372,
+   "anchor_verified": true
+  },
+  {
+   "fact": "她说她需要、也想要他们两个，自认自私残忍但绝不放手，要么三个人一起做，要么都不做。",
+   "anchor": "“Because I need both of you. I want both of you. I’m selfish and cruel, but I’m not letting go.”",
+   "start": 4091,
+   "end": 4187,
+   "anchor_verified": true
+  },
+  {
+   "fact": "Keir 替她把话补成「一家人」，她吃了一惊；她重复了这两个字，又说一家人彼此信任。",
+   "anchor": "“A family,” Keir supplies, and she startles.",
+   "start": 4418,
+   "end": 4462,
+   "anchor_verified": true
+  },
+  {
+   "fact": "Ali 扣住 Keir 的脖子把他拉近亲上去，胡子和过硬的胸膛都让他觉得不对；Keir 揪住他衬衫想杀人，他反而吻得更用力。",
+   "anchor": "I press my lips to his. They feel wrong as his beard brushes my skin.",
+   "start": 4907,
+   "end": 4976,
+   "anchor_verified": true
+  },
+  {
+   "fact": "Ali 承认自己不喜欢男人，可眼角看见她的欲望，就吻得更用力；她走近，挤到两人中间。",
+   "anchor": "He’s right. I’m not into men. I don’t want to fuck him, but watching her from the corner of my eye",
+   "start": 5194,
+   "end": 5292,
+   "anchor_verified": true
+  },
+  {
+   "fact": "她低声说「真好看」，两个男人只用眼神交谈，商定了一个计划。",
+   "anchor": "“So pretty,” she whispers as we talk to each other with our eyes, forming a plan.",
+   "start": 5530,
+   "end": 5611,
+   "anchor_verified": true
+  },
+  {
+   "fact": "两人同时转身抓住她一起吻，她叫了一声；Ali 尝到 Stevie 和 Keir 的味道，只要她的甜还在就不介意。",
+   "anchor": "Turning, we grab her in unison, her yelp filling the air as we both kiss her.",
+   "start": 5659,
+   "end": 5736,
+   "anchor_verified": true
+  },
+  {
+   "fact": "Keir 警告她「你是我们的」，说两人都在她体内、就在该在的地方，听话就永远有两个。",
+   "anchor": "“Ours, you’re ours,” Keir warns.",
+   "start": 11699,
+   "end": 11731,
+   "anchor_verified": true
+  },
+  {
+   "fact": "事后三人躺在一起，Ali 感到今晚改变了他们之间的东西，谎言与伪装都没有了，他们成了一体。",
+   "anchor": "Tonight changed something between us. I can feel it, and obviously Keir and Stevie can as well.",
+   "start": 13435,
+   "end": 13530,
+   "anchor_verified": true
+  }
+ ],
+ "numbers_in_text": []
+}

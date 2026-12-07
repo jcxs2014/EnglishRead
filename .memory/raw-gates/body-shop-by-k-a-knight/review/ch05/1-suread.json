@@ -1,0 +1,80 @@
+{
+ "chapter": "ch05",
+ "corpus": "notes/books/novels/body-shop-by-k-a-knight/text/ch05_chapter_5.txt",
+ "source": "生产期素读（写作前只读 text 产出，未看 md）",
+ "facts": [
+  {
+   "fact": "叙述者靠在皮座椅里盯着巷口，等 Stevie 出现。",
+   "anchor": "Relaxing into my leather seat, I keep my eyes on the alley until Stevie finally appears.",
+   "start": 10,
+   "end": 98,
+   "anchor_verified": true
+  },
+  {
+   "fact": "Stevie 把一个很大的袋子搬进货车，关好门，坐进前座。",
+   "anchor": "She hauls a huge bag into the van and shuts the door before climbing into the front",
+   "start": 99,
+   "end": 182,
+   "anchor_verified": true
+  },
+  {
+   "fact": "跟车时他刻意在自己和她的车之间隔三辆车，免得她发现。",
+   "anchor": "I keep three between us so she doesn’t see me and freak out.",
+   "start": 322,
+   "end": 382,
+   "anchor_verified": true
+  },
+  {
+   "fact": "她手机和车上都装了追踪器。",
+   "anchor": "It’s why there are trackers on her phone and car.",
+   "start": 911,
+   "end": 960,
+   "anchor_verified": true
+  },
+  {
+   "fact": "他的工作让他能接触那些设备，也有那套手段。",
+   "anchor": "My job gives me access to those devices and skills.",
+   "start": 961,
+   "end": 1012,
+   "anchor_verified": true
+  },
+  {
+   "fact": "她凌晨四点才关灯，七点整拖着步子出门上车。",
+   "anchor": "Her lights only turned off at 4 AM, and she was shuffling out of her house to her car at seven on the dot.",
+   "start": 2022,
+   "end": 2128,
+   "anchor_verified": true
+  },
+  {
+   "fact": "他带了一袋水果和甜点，希望让她精神一点。",
+   "anchor": "The bag of fruit and sweet treats will hopefully pick her up.",
+   "start": 1960,
+   "end": 2021,
+   "anchor_verified": true
+  },
+  {
+   "fact": "他放轻平时很响的脚步，把袋子放在前台，怕吵醒她。",
+   "anchor": "I silence my usually loud footsteps so as not to wake her and carefully lay the bag on the counter",
+   "start": 2326,
+   "end": 2424,
+   "anchor_verified": true
+  },
+  {
+   "fact": "他忍不住伸手，把她脸上的一缕头发拨开。",
+   "anchor": "Her hair is messy, and I can’t resist reaching out and brushing a strand out of her beautiful face.",
+   "start": 3002,
+   "end": 3101,
+   "anchor_verified": true
+  },
+  {
+   "fact": "他担心这行会把她带到错的人面前，并说这其实已经发生了。",
+   "anchor": "One of these days, this job is going to introduce her to the wrong person, though I suppose it already has.",
+   "start": 4568,
+   "end": 4675,
+   "anchor_verified": true
+  }
+ ],
+ "numbers_in_text": [
+  "4"
+ ]
+}

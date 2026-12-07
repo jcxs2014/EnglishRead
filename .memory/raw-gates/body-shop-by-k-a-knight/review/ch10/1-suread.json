@@ -1,0 +1,64 @@
+{
+ "chapter": "ch10",
+ "corpus": "notes/books/novels/body-shop-by-k-a-knight/text/ch10_chapter_10.txt",
+ "source": "生产期素读（写作前只读 text 产出，未看 md）",
+ "facts": [
+  {
+   "fact": "Alistair 说，唯独这一晚他没守在她住处外面，而她偏偏这一晚需要他。",
+   "anchor": "The one time I’m not outside of her place is the one time she needs me.",
+   "start": 9,
+   "end": 80,
+   "anchor_verified": true
+  },
+  {
+   "fact": "他超速穿过全城、两步并一级上楼，敲门时身后冒出一人，枪口顶住他的头。",
+   "anchor": "I reach her door and bang on it just as someone appears behind me, a gun pressing to my head.",
+   "start": 222,
+   "end": 315,
+   "anchor_verified": true
+  },
+  {
+   "fact": "他被 Stevie 拽进屋，看清客厅中央站着的人时怒火中烧。",
+   "anchor": "Fury consumes me at who I find in the middle of her living room.",
+   "start": 937,
+   "end": 1001,
+   "anchor_verified": true
+  },
+  {
+   "fact": "彩色地毯上躺着一名男子，电钻和工具散在他身上，胸口与颈侧都有血洞。",
+   "anchor": "A drill and tools are scattered across him, and there are bloody holes in his chest and neck.",
+   "start": 1158,
+   "end": 1251,
+   "anchor_verified": true
+  },
+  {
+   "fact": "Stevie 承认人是她杀的，声音发颤。",
+   "anchor": "“The body! I killed someone,” she squeaks.",
+   "start": 2119,
+   "end": 2161,
+   "anchor_verified": true
+  },
+  {
+   "fact": "她嘟囔自己今天杀了两条人命，两个男人停下手里的活盯着她。",
+   "anchor": "“I can’t believe I killed two people today,” she mutters",
+   "start": 5540,
+   "end": 5596,
+   "anchor_verified": true
+  },
+  {
+   "fact": "Vale 的手下查清死者是接单杀人的雇佣杀手，Vale 据此判断雇他的人出价不算高。",
+   "anchor": "The man is a hired mercenary, known for contract kills.",
+   "start": 6956,
+   "end": 7011,
+   "anchor_verified": true
+  },
+  {
+   "fact": "在公园放走蜘蛛后，Vale 举枪对着 Alistair，说自己早就知道他的身份。",
+   "anchor": "“You didn’t think I knew who you were?”",
+   "start": 11039,
+   "end": 11078,
+   "anchor_verified": true
+  }
+ ],
+ "numbers_in_text": []
+}

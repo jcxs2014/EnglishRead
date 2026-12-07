@@ -1,0 +1,78 @@
+{
+ "chapter": "ch42",
+ "corpus": "notes/books/novels/body-shop-by-k-a-knight/text/ch42_chapter_42.txt",
+ "source": "生产期素读（写作前只读 text 产出，未看 md）",
+ "facts": [
+  {
+   "fact": "凯尔的人已经就位；本章视角是凯尔。",
+   "anchor": "My men are prepared.",
+   "start": 167,
+   "end": 187,
+   "anchor_verified": true
+  },
+  {
+   "fact": "高处的伏兵把枪口对着自己人，为了把戏做真。",
+   "anchor": "Some are positioned on the higher areas of the play area, their guns aimed at us.",
+   "start": 188,
+   "end": 269,
+   "anchor_verified": true
+  },
+  {
+   "fact": "这是一场伏击，凯尔自认从不按规矩出牌。",
+   "anchor": "It’s an ambush, but I never play fair.",
+   "start": 329,
+   "end": 367,
+   "anchor_verified": true
+  },
+  {
+   "fact": "托拜厄斯带着精锐护卫到场，人被护在队伍中间。",
+   "anchor": "Tobias’s elite protection squad storms inside, their hands on their guns, and there he is, in their midst.",
+   "start": 701,
+   "end": 807,
+   "anchor_verified": true
+  },
+  {
+   "fact": "阿里斯泰尔以 Outlaw 的身份承认受雇去杀 Jasper，并与 Stevie 并肩。",
+   "anchor": "Alistair announces, propping his head on the desk and leaning into Stevie’s side, presenting a united front.",
+   "start": 2415,
+   "end": 2523,
+   "anchor_verified": true
+  },
+  {
+   "fact": "托拜厄斯唯一的紧张迹象是食指敲拐杖，只有凯尔看得出来。",
+   "anchor": "The only sign of his nervousness is the tapping of his index finger on his cane.",
+   "start": 2750,
+   "end": 2830,
+   "anchor_verified": true
+  },
+  {
+   "fact": "托拜厄斯承认 Jasper 是他下令杀的，理由是弟弟太弱。",
+   "anchor": "“Your brother was weak.",
+   "start": 3360,
+   "end": 3383,
+   "anchor_verified": true
+  },
+  {
+   "fact": "凯尔当面选择站到 Stevie 与 Ali 一边。",
+   "anchor": "“Then I choose them.",
+   "start": 4722,
+   "end": 4742,
+   "anchor_verified": true
+  },
+  {
+   "fact": "托拜厄斯丢下杀令后离场。",
+   "anchor": "“Kill them.”",
+   "start": 5193,
+   "end": 5205,
+   "anchor_verified": true
+  },
+  {
+   "fact": "Stevie 用播放列表把枪战变成计分游戏。",
+   "anchor": "“I made a playlist.",
+   "start": 6458,
+   "end": 6477,
+   "anchor_verified": true
+  }
+ ],
+ "numbers_in_text": []
+}

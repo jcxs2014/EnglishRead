@@ -1,0 +1,71 @@
+{
+ "chapter": "ch04",
+ "corpus": "notes/books/novels/body-shop-by-k-a-knight/text/ch04_chapter_4.txt",
+ "source": "生产期素读（写作前只读 text 产出，未看 md）",
+ "facts": [
+  {
+   "fact": "Keir 白天在自己宅子里清掉残余的人，忙完只觉得烦躁，需要逃离自己的责任，于是去了常去的俱乐部。",
+   "anchor": "spent my day cleaning house and making sure there were no remaining rats",
+   "start": 11,
+   "end": 83,
+   "anchor_verified": true
+  },
+  {
+   "fact": "俱乐部里依旧是同一批权贵在喝酒胡搞，他忽然发现自己无聊透顶，脑子里冒出来的是一声泡泡糖爆响和 Stevie 的坏笑。",
+   "anchor": "A pop of bubblegum fills my head, followed by a mischievous smile",
+   "start": 725,
+   "end": 790,
+   "anchor_verified": true
+  },
+  {
+   "fact": "他认定 Stevie 与别人不同：她看着他的世界并不觉得恶心，处理死亡和他一样顺手。",
+   "anchor": "she looked into my world and didn’t seem disgusted",
+   "start": 899,
+   "end": 949,
+   "anchor_verified": true
+  },
+  {
+   "fact": "他把她与自己并列成同一枚硬币的两面——他杀人，她收尸；却又告诫自己不该动这个现状，因为还需要 Jack 和 Body Shop。",
+   "anchor": "We are two sides of the same coin",
+   "start": 1065,
+   "end": 1098,
+   "anchor_verified": true
+  },
+  {
+   "fact": "一个穿丝裙的女人被同桌的巨人一巴掌扇倒在地，Keir 问 Banks 那人是谁，Banks 答是 Andre Smith，新来镇上、替爱尔兰人做事，升得很快。",
+   "anchor": "new in town and working with the Irish",
+   "start": 1874,
+   "end": 1912,
+   "anchor_verified": true
+  },
+  {
+   "fact": "Keir 让 Banks 去通知爱尔兰人、代他致歉并表示理解，又叫 Jack，点名要「那个女人」，说后厅需要清理。",
+   "anchor": "Ask for the woman. She was adept.",
+   "start": 2087,
+   "end": 2120,
+   "anchor_verified": true
+  },
+  {
+   "fact": "他当众掐住 Andre 的脖子把人从桌边提起来，一路拖进私人包间，满场没人敢拦，连爱尔兰人也没有。",
+   "anchor": "nobody denies me",
+   "start": 2601,
+   "end": 2617,
+   "anchor_verified": true
+  },
+  {
+   "fact": "他躲过子弹、踢飞手枪、拧断对方手腕，最后捡起花瓶碎片把人往死里砍，血溅满墙才割喉收手。",
+   "anchor": "A shard from a vase",
+   "start": 6275,
+   "end": 6294,
+   "anchor_verified": true
+  },
+  {
+   "fact": "Stevie 逼他脱光、嫌他「见过更好的」、拒绝叫他 Keir 而只叫 Mr. Vale，然后扛起尸体和工具袋走人，留他光着身子笑到发狂。",
+   "anchor": "leaving me naked, stunned, and laughing like a maniac",
+   "start": 9844,
+   "end": 9897,
+   "anchor_verified": true
+  }
+ ],
+ "numbers_in_text": []
+}

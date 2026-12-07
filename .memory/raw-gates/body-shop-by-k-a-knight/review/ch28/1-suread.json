@@ -1,0 +1,78 @@
+{
+ "chapter": "ch28",
+ "corpus": "notes/books/novels/body-shop-by-k-a-knight/text/ch28_chapter_28.txt",
+ "source": "生产期素读（写作前只读 text 产出，未看 md）",
+ "facts": [
+  {
+   "fact": "真相摊开之后她反而松了口气，因为假装爱一个人、假装是另一个人太累。",
+   "anchor": "I’m almost relieved the truth is out there.",
+   "start": 18,
+   "end": 61,
+   "anchor_verified": true
+  },
+  {
+   "fact": "她报出真名 Olivia Sutton，说自己是 Keir 弟弟 Jasper 的未婚妻，还叫他一声 brother-in-law。",
+   "anchor": "My real name is Olivia Sutton. I was engaged to your younger brother, Jasper.",
+   "start": 823,
+   "end": 900,
+   "anchor_verified": true
+  },
+  {
+   "fact": "她要的不止 Keir 一条命，还有他下令动手杀 Jasper 的那些人。",
+   "anchor": "I don’t just want you, but also the people you ordered to kill him as well.",
+   "start": 747,
+   "end": 822,
+   "anchor_verified": true
+  },
+  {
+   "fact": "她说没有人像她爱 Jasper 那样爱过一个人。",
+   "anchor": "nobody loved someone as much as I loved Jasper",
+   "start": 1003,
+   "end": 1049,
+   "anchor_verified": true
+  },
+  {
+   "fact": "她承认为了挖线索跟上过三种人：当晚出警的警察、一名律师、以及与本地混混有往来的人。",
+   "anchor": "One was the police officer who responded that night, another was a lawyer, and someone else had dealings with local lowlifes.",
+   "start": 2284,
+   "end": 2409,
+   "anchor_verified": true
+  },
+  {
+   "fact": "她承认跟 Keir 在一起时并不厌恶，甚至享受过，这件事本身让她恶心。",
+   "anchor": "I didn’t hate being with you. I even enjoyed it, and that made me sick.",
+   "start": 2685,
+   "end": 2756,
+   "anchor_verified": true
+  },
+  {
+   "fact": "Keir 否认杀自己亲兄弟，说弟弟的照片还挂在他办公室里。",
+   "anchor": "I would never kill my own blood.",
+   "start": 2984,
+   "end": 3016,
+   "anchor_verified": true
+  },
+  {
+   "fact": "她用枪的套筒砸在他脸上，他没有还手。",
+   "anchor": "His head jerks as I smack the slide into his face",
+   "start": 3038,
+   "end": 3087,
+   "anchor_verified": true
+  },
+  {
+   "fact": "Keir 命令守卫谁也不许碰她，即使她扣下扳机。",
+   "anchor": "No one lays a hand on her, not even if she pulls the trigger",
+   "start": 3636,
+   "end": 3696,
+   "anchor_verified": true
+  },
+  {
+   "fact": "她说从走进家门、踩到 Jasper 的血、倒在他尸体上那一刻起，她的路就已经定了。",
+   "anchor": "My course has been set since the moment I walked through my front door, slipped in Jasper’s blood, and fell on his dead body",
+   "start": 4426,
+   "end": 4550,
+   "anchor_verified": true
+  }
+ ],
+ "numbers_in_text": []
+}

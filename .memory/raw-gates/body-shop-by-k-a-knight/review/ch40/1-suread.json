@@ -1,0 +1,78 @@
+{
+ "chapter": "ch40",
+ "corpus": "notes/books/novels/body-shop-by-k-a-knight/text/ch40_chapter_40.txt",
+ "source": "生产期素读（写作前只读 text 产出，未看 md）",
+ "facts": [
+  {
+   "fact": "Stevie 天亮前从 Keir 床上下来，不理他伸过来的手，套上他的黑衬衫、扣了几颗扣子，赤脚走下楼。",
+   "anchor": "Slipping from the bed, I ignore Keir’s grabbing hand and tug on his black shirt, fastening a few buttons before padding downstairs on bare feet.",
+   "start": 11,
+   "end": 155,
+   "anchor_verified": true
+  },
+  {
+   "fact": "她从没想过这一切结束之后会怎样，但 Keir 显然想过，而且打算把她留在身边。",
+   "anchor": "I never thought about what would come after, but he clearly is and plans to keep me.",
+   "start": 894,
+   "end": 978,
+   "anchor_verified": true
+  },
+  {
+   "fact": "她眼里 Ali 有两副面孔：最好的朋友兼零食供应者，和刚认识的那个杀手。",
+   "anchor": "It’s like there are two sides of him, my best friend and supplier of snacks, and the other one I just got to know—the killer.",
+   "start": 1185,
+   "end": 1310,
+   "anchor_verified": true
+  },
+  {
+   "fact": "Ali 的便条写：监控里 Rafiel 曾跟着 Jasper 进侧房，Rafiel 是五人之一。",
+   "anchor": "I saw Rafiel following Jasper to a side room one night. He’s one of the five.",
+   "start": 2001,
+   "end": 2078,
+   "anchor_verified": true
+  },
+  {
+   "fact": "Keir 确认便条没撒谎，并说 Rafiel 重要，但像个没耐心的孩子。",
+   "anchor": "He’s right. Rafiel is one of the five. He’s important, but an impatient child.",
+   "start": 2858,
+   "end": 2936,
+   "anchor_verified": true
+  },
+  {
+   "fact": "帘子后下了楼梯，地方从老派奢华变成廉价艳舞场兼妓院，正中坐着一个男人。",
+   "anchor": "It changes from wealth and old-school luxury to what I can only describe as burlesque, if it met a tacky, cheap brothel on a budget, and at the heart of it all is one man.",
+   "start": 5191,
+   "end": 5362,
+   "anchor_verified": true
+  },
+  {
+   "fact": "Rafiel 承认想借 Jasper 扳倒自己的父亲，但否认是自己杀他。",
+   "anchor": "“But I didn’t kill your brother. Why would I? I needed him to get rid of my father.",
+   "start": 12277,
+   "end": 12360,
+   "anchor_verified": true
+  },
+  {
+   "fact": "Rafiel 指认下令的是 Keir 的教父 Tobias，理由是 Jasper 做事毛糙。",
+   "anchor": "“Dear old Daddy, your favorite godfather, Tobias. He wouldn’t tolerate someone coming for him, and Jasper was sloppy. It got him killed.",
+   "start": 12664,
+   "end": 12800,
+   "anchor_verified": true
+  },
+  {
+   "fact": "她看着 Keir 把 Rafiel 摔在地上、踩他的手，心里只有痛快。",
+   "anchor": "I watch with satisfaction as Keir throws him onto the floor and stomps on his hand.",
+   "start": 13506,
+   "end": 13589,
+   "anchor_verified": true
+  },
+  {
+   "fact": "她决定把儿子的尸体留下当讯息，让 Tobias 像她当年发现未婚夫那样发现他。",
+   "anchor": "He will find his son the way I found my fiancé and know we are coming for him.",
+   "start": 15794,
+   "end": 15872,
+   "anchor_verified": true
+  }
+ ],
+ "numbers_in_text": []
+}

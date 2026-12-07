@@ -1,0 +1,64 @@
+{
+ "chapter": "ch14",
+ "corpus": "notes/books/novels/body-shop-by-k-a-knight/text/ch14_chapter_14.txt",
+ "source": "生产期素读（写作前只读 text 产出，未看 md）",
+ "facts": [
+  {
+   "fact": "他宿醉醒来，房间转个不停，只能捂着一头冷汗重新躺下压住恶心。",
+   "anchor": "The room will not stop spinning. I have no choice but to lie back down, covering my sweaty forehead as I try to stave off nausea.",
+   "start": 14,
+   "end": 143,
+   "anchor_verified": true
+  },
+  {
+   "fact": "Banks 说他昨晚醉得一塌糊涂，从没见过他醉成那样。",
+   "anchor": "“You were completely wasted. I’ve never seen you that drunk before.”",
+   "start": 260,
+   "end": 328,
+   "anchor_verified": true
+  },
+  {
+   "fact": "Banks 确认是 Stevie 把他送回家，今早还去把车取了回来，并把那段视频留着自己看。",
+   "anchor": "Yup, drunk and all. We retrieved your car this morning, and I saved this clip just for myself.",
+   "start": 751,
+   "end": 845,
+   "anchor_verified": true
+  },
+  {
+   "fact": "他手机锁屏是 Stevie 飞吻的照片，他的外套披在她肩上，说明昨晚被她穿走了。",
+   "anchor": "Stevie is on my lock screen, blowing a kiss. My coat is around her shoulders, so she must have taken it last night.",
+   "start": 1896,
+   "end": 2011,
+   "anchor_verified": true
+  },
+  {
+   "fact": "他承认自己喜欢 Stevie，也喜欢在她身边的那个自己。",
+   "anchor": "I like Stevie, I like who I am around her, and I like that she makes me laugh.",
+   "start": 2456,
+   "end": 2534,
+   "anchor_verified": true
+  },
+  {
+   "fact": "她说等她想赴那场约的时候，会自己来找他。",
+   "anchor": "When I want that date, I’ll come to you.",
+   "start": 4554,
+   "end": 4594,
+   "anchor_verified": true
+  },
+  {
+   "fact": "他们追到了打给那名进过她公寓的雇佣兵的钱。",
+   "anchor": "We managed to trace the money wired to the merc who was in her apartment.",
+   "start": 5370,
+   "end": 5443,
+   "anchor_verified": true
+  },
+  {
+   "fact": "结尾他说，和她在一起像坐一趟疯狂的过山车。",
+   "anchor": "with her, I feel like it will be one hell of a roller coaster.",
+   "start": 9132,
+   "end": 9194,
+   "anchor_verified": true
+  }
+ ],
+ "numbers_in_text": []
+}
