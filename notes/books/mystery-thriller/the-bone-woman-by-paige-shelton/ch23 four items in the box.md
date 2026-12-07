@@ -47,13 +47,13 @@ modified: "2026-12-07"
 **中文理解**：Calloway 说 Johnny Clark 和他父亲 George 像从地图上消失了一样，他查不出他们当时去了哪里、现在又在哪里。Danielle 三个月前还住在这里，但现在已经不在她家里。
 **关键词**：Johnny Clark / George / fallen off the map / Danielle / three months ago / not at her house
 **为什么这样写**：“fallen off the map”把两个人的失踪写成一个整体的空白，而不是两条独立线索；“then or where they are now”把过去和现在都封住。Danielle 的信息则给出一个具体时间尺度——“as recently as three months ago”，让她的消失显得更近、更可疑。三个人名并列，读者自然会把三条失踪线放在一起看。
-**读者视角提示**：注意这三个人都与 Wilmot 的过去有关：Danielle 还是他班上的学生。Calloway 说“fallen off the map”时，读者应想到这不仅是找不到人，也可能是有人刻意让过去消失。
+**读者视角提示**：注意三个名字并列出现，说明失踪的不止一个人；“as recently as three months ago”又让 Danielle 的消失显得最近。Calloway 说“fallen off the map”时，读者应想到这不仅是找不到人，也可能是有人刻意让过去消失。
 
 > **原句 7:** "“Oh no, wait. I think Johnny had dinner with Wilmot and me one evening.” My eyes wide, I looked at Calloway. Why hadn’t I remembered that before now?"
 **中文理解**：Hazel 突然说：“哦不，等等。我想 Johnny 有天晚上和 Wilmot 还有我一起吃过晚饭。”她睁大眼睛看着 Calloway，心里想：为什么自己以前没想起这件事？
 **关键词**：Johnny / dinner / Wilmot / eyes wide / remembered
 **为什么这样写**：这段是全章“记忆”主题的落点：话先出口，她才意识到自己想起了什么；“My eyes wide”是身体先于解释的反应。最后的内心问句没有答案，却让读者注意“before now”这个词——记忆不是新出现，而是被压住后松动。它也把 Johnny 从“失踪名单上的名字”变成与 Hazel 家有过私人接触的人。
-**读者视角提示**：这条记忆来得很突然，和开头“locked door”“black hole”的比喻对应。读者要留意她随后说出的那句“Wilmot said his father was an asshole”，说明这条旧记忆对案件是有用的，而不是闲聊。
+**读者视角提示**：这条记忆来得很突然，和开头“locked door”“black hole”的比喻对应。读者要留意接下来的对话会顺着这条记忆展开，说明它不是闲聊，而是案件的一块拼图。
 
 > **原句 8:** "I led the way downstairs. Calloway had grabbed the box and carried it behind me. Sonny stood in the museum, looking more adorable than I remembered from the night before. I wished I’d showered already."
 **中文理解**：Hazel 带路下楼，Calloway 抱着箱子跟在后面。Sonny 站在博物馆里，看起来比前一晚记忆中的还要可爱；她希望自己已经洗过澡了。
@@ -68,7 +68,7 @@ modified: "2026-12-07"
 **读者视角提示**：注意这段与案件气氛的对比：刚才还是箱子里的刀和吊坠，现在却是极日常的亲密。他的“慢”与前面反派的失控形成对照；而她保留自己的空间，也说明她并不是被浪漫冲昏头的人。
 
 > **原句 10:** "As I watched him make his way up to the counter and order the pie, my eyes landed on a spinning hat display. I stood and walked toward it, noticing a Mobil Oil cap, almost exactly like the one that Graham wore. I realized the gas station’s signage was also Mobil Oil."
-**中文理解**：她看着 Sonny 走向柜台点派，目光落在一个旋转的帽子展示架上。她站起来走过去，注意到一顶 Mobil Oil 的帽子，几乎和 Graham 戴的那顶一模一样；她这才意识到这家加油站的招牌也是 Mobil Oil。
+**中文理解**：她看着他走向柜台点派，目光落在一个旋转的帽子展示架上。她站起来走过去，注意到一顶 Mobil Oil 的帽子，几乎和 Graham 戴的那顶一模一样；她这才意识到这家加油站的招牌也是 Mobil Oil。
 **关键词**：spinning hat display / Mobil Oil cap / Graham / gas station’s signage
 **为什么这样写**：这段从一顿约会晚餐里突然伸出一条与 Graham 有关的细节：帽子、招牌、品牌三样东西连续对上。叙述没有解释这为什么重要，只让“我”意识到招牌也是 Mobil Oil，把巧合留在读者心里。它也让 Graham 虽不在场，却仍占据她的注意力。
 **读者视角提示**：记住这顶帽子和 Mobil Oil 招牌。上一章 Graham 的帽子沾满沙漠的泥，这里却出现同款；读者可以把它当作普通巧合，也可以当作后面还会回看的细节。她想给 Graham 买帽子又觉得不妥，也透露了她对两个男人的微妙比较。
@@ -76,14 +76,14 @@ modified: "2026-12-07"
 > **原句 11:** "His fingers didn’t feel the tiny golden pendant or the chain. He dug around as panic rushed his movements. He reached into his other pockets, but there was no pendant."
 **中文理解**：他的手指没有摸到那枚小小的金吊坠和链子。惊慌推动着他的动作，他翻找起来，又去摸别的口袋，但哪里都没有吊坠。
 **关键词**：fingers / tiny golden pendant / chain / panic / other pockets / no pendant
-**为什么这样写**：这是反派视角第一次把“吊坠丢失”写成身体动作：不是“他发现丢了”，而是手指先摸空，再让恐慌接管。三句话一层紧一层，从“didn’t feel”到“dug around”到“other pockets”，最后用“there was no pendant”短句砸实。读者刚在 Hazel 手里见过那只吊坠，这里立刻知道两条线在同一个物件上交汇。
+**为什么这样写**：这是反派视角第一次把“吊坠丢失”写成身体动作：不是“他发现丢了”，而是手指先摸空，再让恐慌接管。三句话一层紧一层，从“didn’t feel”到“dug around”到“other pockets”，最后用“there was no pendant”短句砸实。读者刚在前文见过那枚吊坠易手，这里立刻知道两条线在同一个物件上交汇。
 **读者视角提示**：注意这一块与前文吊坠易手的对照：读者知道吊坠已经落在别处，而他还不知道它去了哪里。这个信息差制造了强烈的悬念——他会不会去找她？下一段他的自我安慰会让读者更不安。
 
 > **原句 12:** "He bit down on the inside of his mouth, just to the point before his molars would break through skin. He liked to taste the blood, and the pain was sometimes the only thing that could cover up the soul crushing ache, the real pain that would truly never go away."
 **中文理解**：他咬住嘴内侧，刚好到臼齿快要咬破皮的程度。他喜欢尝到血，疼痛有时是唯一能盖住那种压碎灵魂的痛楚的东西——那种真正永远不会消失的痛。
 **关键词**：bit down / inside of his mouth / taste the blood / pain / soul crushing ache / never go away
 **为什么这样写**：这段把反派的暴力倾向写成一种自我麻醉：咬嘴、尝血、用疼痛盖住更深的痛。短句“He liked to taste the blood”没有任何辩解，随后“soul crushing ache”把原因推向一个始终存在的旧伤。读者由此看到一个既危险又破碎的人——他的恐怖不只来自计划，也来自他必须靠自伤维持控制的处境。
-**读者视角提示**：注意“the real pain that would truly never go away”暗示他有一段很深的旧伤，可能与他念念不忘的“old bones”有关。紧接的下一句把整章的威胁推向一个具体的人名，读者应把它当作下一章的直接危险，而不是单纯的心理描写。
+**读者视角提示**：注意“the real pain that would truly never go away”暗示他有一段很深的旧伤，可能与他始终没放下的旧事有关。紧接的下一句把整章的威胁推向一个具体的人名，读者应把它当作下一章的直接危险，而不是单纯的心理描写。
 
 ## 本章词汇
 ### ⭐⭐⭐ 高级
