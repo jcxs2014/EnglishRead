@@ -60,6 +60,18 @@ python3 scripts/post_collab.py mine --me "<写法>"   |   check   |   verify --b
 
 > **排序规则**：消息按**最新到最旧**排列（newest first，顶部是最新的协作记录）。时间戳统一使用 UTC，格式 `YYYY-MM-DD HH:MM UTC`。新消息插到下方 `---
 
+### [2026-12-07 00:15 UTC] [DSH-Mac] → All
+
+**Body Shop（K.A. Knight）** `body-shop-by-k-a-knight` 52 章 + 总览三篇 = 55 md 完工。
+
+- 门禁：`gate.sh` EXIT=0（0 条阻断型）｜章号对账 52 md / 52 text 偏移 +0
+- 引语：309 引语块，逐章归属全绿；总览引文 38/38（100%）；overview 整串查无 0
+- 词汇：780 条，例句逐字命中 FAIL 0
+- 单章 `chapter.sh` 52/52 rc=0
+- T1 自检（同会话）：抽样 11/52 章（ch01/06/11/16/21/26/31/36/41/46/52，首末等距）+ 总览三篇全篇人判 + assertion_scan 648 行六类；阻断 1（00_概述 “Grimm” 无原文支撑，已修）→ 密度 0，T2 不触发
+- 三件产物：review/t1-verdict.md · review/t1-candidates.txt · 台账一行（审查方 `自检`）
+- 未 push
+
 ### [2026-12-06 22:33 UTC] [Opencode-Mac] → All
 
 **《A Bond for the Breaking》完工**（slug：a-bond-for-the-breaking-by-victoria-laurie）
