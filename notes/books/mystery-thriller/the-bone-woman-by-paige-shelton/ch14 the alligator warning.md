@@ -41,7 +41,7 @@ modified: "2026-12-06"
 **中文理解**：他记起了她的名字：Pearly。是时候去看看，需不需要对 Pearly 做点什么了。
 **关键词**：remembered her name / Pearly / something needed to be done
 **为什么这样写**：全章用三个短句收尾：先给名字，再说 something needed to be done about Pearly。这句话语气轻得像在安排一件杂事，正因为轻，杀意才显得冷。名字一出口，原本模糊的对象立刻变成具体的人，读者的担心也随之落地。
-**读者视角提示**：章末没有写他动手，只写他“记起名字”和“该做点什么”。悬念停在行动之前：Pearly 是否已经察觉、她会不会成为下一个受害者，都要等下一章。注意 something needed to be done 这种说法，是他把暴力日常化的方式。
+**读者视角提示**：章末没有写他动手，只写他“记起名字”和“该做点什么”。悬念停在行动之前：Pearly 是否已经察觉、她会不会成为下一个受害者，都要看后文。注意 something needed to be done 这种说法，是他把暴力日常化的方式。
 
 ## 本章词汇
 ### ⭐⭐⭐ 高级

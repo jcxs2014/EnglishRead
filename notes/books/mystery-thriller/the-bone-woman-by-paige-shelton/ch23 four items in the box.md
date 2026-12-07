@@ -71,7 +71,7 @@ modified: "2026-12-07"
 **中文理解**：她看着他走向柜台点派，目光落在一个旋转的帽子展示架上。她站起来走过去，注意到一顶 Mobil Oil 的帽子，几乎和 Graham 戴的那顶一模一样；她这才意识到这家加油站的招牌也是 Mobil Oil。
 **关键词**：spinning hat display / Mobil Oil cap / Graham / gas station’s signage
 **为什么这样写**：这段从一顿约会晚餐里突然伸出一条与 Graham 有关的细节：帽子、招牌、品牌三样东西连续对上。叙述没有解释这为什么重要，只让“我”意识到招牌也是 Mobil Oil，把巧合留在读者心里。它也让 Graham 虽不在场，却仍占据她的注意力。
-**读者视角提示**：记住这顶帽子和 Mobil Oil 招牌。上一章 Graham 的帽子沾满沙漠的泥，这里却出现同款；读者可以把它当作普通巧合，也可以当作后面还会回看的细节。她想给 Graham 买帽子又觉得不妥，也透露了她对两个男人的微妙比较。
+**读者视角提示**：记住这顶帽子和 Mobil Oil 招牌。ch21 救援时 Graham 的帽子沾满沙漠的泥，这里却出现同款；读者可以把它当作普通巧合，也可以当作后面还会回看的细节。她想给 Graham 买帽子又觉得不妥，也透露了她对两个男人的微妙比较。
 
 > **原句 11:** "His fingers didn’t feel the tiny golden pendant or the chain. He dug around as panic rushed his movements. He reached into his other pockets, but there was no pendant."
 **中文理解**：他的手指没有摸到那枚小小的金吊坠和链子。惊慌推动着他的动作，他翻找起来，又去摸别的口袋，但哪里都没有吊坠。
