@@ -26,10 +26,10 @@ modified: "2026-12-07"
 **读者视角提示**：这是 George 第一次把 Johnny 的死直接归到 Hazel 头上。注意他用的是“on your hands”——道德指控，不是法律证据；读者要等后面的叙述才知道他凭什么这样说。
 
 > **原句 3:** "I … he had to be disciplined for stealing, didn’t he? I disciplined him hard. Too hard.” George cried harder now. “He put together that … thing just to prove a point. He thought Silas would like it. He thought Silas would like it!”"
-**中文理解**：George 说 Johnny 偷了盒子，必须为偷窃受到管教；他承认自己罚得太重，说着哭得更厉害。他说 Johnny 拼出那个“东西”只是为了证明一个观点，以为 Silas 会喜欢它——他重复了两遍。
+**中文理解**：George 说偷窃必须受到管教；他承认自己罚得太重，说着哭得更厉害。他说那个孩子拼出那个“东西”只是为了证明一个观点，以为 Silas 会喜欢它——他重复了两遍。
 **关键词**：disciplined for stealing / Too hard / cried harder / that … thing / prove a point / Silas would like it
 **为什么这样写**：这里的停顿和重复比信息更重。“I … he had to be disciplined”是父亲在为自己的严厉找理由，“Too hard”则是他无法回避的自我判决。最后两句原样重复，声音像卡住一样；读者能听出他真正恨的是自己当年的那顿惩罚，而不只是 Hazel 的刀。
-**读者视角提示**：注意“that … thing”没有明说是什么，但从前文可知是 Johnny 做的某种作品。George 把儿子的死因追到一次偷盒子与一顿过重的惩罚，这条因果链里每个人都在往自己身上揽责任。
+**读者视角提示**：注意“that … thing”没有明说是什么，但从前文可知是 Johnny 做的某种作品。George 把儿子的死因追到一次偷窃与一顿过重的惩罚，这条因果链里每个人都在往自己身上揽责任。
 
 > **原句 4:** "“I think I’m going to keep it for a while. You need to grow up a little more before you can have it back.”"
 **中文理解**：父亲说她要把刀收走一阵，等她再长大一点才还给她。
