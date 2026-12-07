@@ -1,0 +1,55 @@
+{
+ "book": "the-bone-woman-by-paige-shelton",
+ "chapter": "ch34",
+ "text": "notes/books/mystery-thriller/the-bone-woman-by-paige-shelton/text/ch34_chapter_34.txt",
+ "facts": [
+  {
+   "fact": "Hazel 醒来时不知过了多久，发现自己和 George 在户外，头顶是布满星星的黑夜；她白天才在墙后探查过，这一天显得格外漫长。",
+   "anchor": "how much time had passed, but when I woke up",
+   "start": 51,
+   "end": 95
+  },
+  {
+   "fact": "George 含泪指责 Hazel：Johnny 的死要算在她和她父亲头上。",
+   "anchor": "Johnny’s death is on your hands, your father’s.",
+   "start": 1060,
+   "end": 1107
+  },
+  {
+   "fact": "George 说 Wilmot 把 Johnny 的死归咎于 Hazel 的刀；Hazel 坚称自己当时根本不在场。",
+   "anchor": "He said it was your knife.",
+   "start": 2441,
+   "end": 2467
+  },
+  {
+   "fact": "Hazel 回想起当年把刀落在博物馆后，父亲说要把刀收走一阵，等她长大些再还给她；此后她再没见过那把刀，直到在母亲遗物的箱子里看到它。",
+   "anchor": "I think I’m going to keep it for a while.",
+   "start": 2733,
+   "end": 2774
+  },
+  {
+   "fact": "George 转述 Wilmot 的话：Silas 在博物馆里找到 Hazel 的刀，用它刺死了 Johnny。",
+   "anchor": "he … stabbed my boy.",
+   "start": 3734,
+   "end": 3754
+  },
+  {
+   "fact": "George 说他们就把 Johnny 埋在附近，Wilmot 断言没人会在这片荒野找到他。",
+   "anchor": "We buried him right over there.",
+   "start": 4299,
+   "end": 4330
+  },
+  {
+   "fact": "追逐中 George 被响尾蛇咬伤；若非 Hazel 按幻听中 Wilmot 的声音向右移动，被咬的本来会是她。",
+   "anchor": "George had been bitten by a rattler",
+   "start": 10814,
+   "end": 10849
+  },
+  {
+   "fact": "Joey 突然出现，提出在 George 喉部开一个气道，并用咬掉笔芯的圆珠笔管为他做了环甲膜切开术。",
+   "anchor": "I can open a pathway in his throat.",
+   "start": 12550,
+   "end": 12585
+  }
+ ]
+}

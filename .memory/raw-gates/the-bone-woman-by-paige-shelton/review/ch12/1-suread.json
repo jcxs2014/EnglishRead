@@ -1,0 +1,55 @@
+{
+ "book": "the-bone-woman-by-paige-shelton",
+ "chapter": "ch12",
+ "text": "notes/books/mystery-thriller/the-bone-woman-by-paige-shelton/text/ch12_chapter_12.txt",
+ "facts": [
+  {
+   "fact": "Hazel 在半夜将近四点时醒来，感觉有人进过她的住处/博物馆。",
+   "anchor": "SOMEONE HAD BEEN in my place.",
+   "start": 36,
+   "end": 65
+  },
+  {
+   "fact": "她前一晚十点从与 Sonny 的“非约会”晚餐回家，心里觉得那像一场约会。",
+   "anchor": "I’d gotten home at ten, fresh from dinner with Sonny. The non-date.",
+   "start": 490,
+   "end": 557
+  },
+  {
+   "fact": "她逐件检查博物馆后，目光最终落到一只沙漠箱龟标本上。",
+   "anchor": "My eyes ultimately landed on a desert box turtle.",
+   "start": 1494,
+   "end": 1543
+  },
+  {
+   "fact": "她在龟标本脚边发现一块骨头，可能是另一节指骨。",
+   "anchor": "possibly another phalanx, a finger bone",
+   "start": 3584,
+   "end": 3623
+  },
+  {
+   "fact": "她同时叫来 Verro 和 Calloway，Verro 先到，Calloway 随即赶到。",
+   "anchor": "Verro was the first to arrive, but Calloway wasn’t far behind.",
+   "start": 3698,
+   "end": 3760
+  },
+  {
+   "fact": "Calloway 说围巾已送到 Tucson，确认与骨雕脖子上的那条完全相同，但还没有进一步答案。",
+   "anchor": "The scarf is up in Tucson, and it has been confirmed to be identical to the one around the sculpture’s neck",
+   "start": 5719,
+   "end": 5826
+  },
+  {
+   "fact": "Hazel 说她在店前装了摄像头，原本是想对着餐馆旁的空地拍围巾和靴子的线索。",
+   "anchor": "I put up a camera.",
+   "start": 6634,
+   "end": 6652
+  },
+  {
+   "fact": "Calloway 在滑动玻璃门上发现一个手印，说那不是 Hazel 的。",
+   "anchor": "But not from this angle. Look at the handprint.",
+   "start": 8561,
+   "end": 8608
+  }
+ ]
+}

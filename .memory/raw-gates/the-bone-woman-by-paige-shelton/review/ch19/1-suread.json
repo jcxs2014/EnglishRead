@@ -1,0 +1,55 @@
+{
+ "book": "the-bone-woman-by-paige-shelton",
+ "chapter": "ch19",
+ "text": "notes/books/mystery-thriller/the-bone-woman-by-paige-shelton/text/ch19_chapter_19.txt",
+ "facts": [
+  {
+   "fact": "Hazel 没被允许去和 Susan 谈话，她告诉 Calloway 不带她去她就自己去。",
+   "anchor": "I WASN’T INVITED TO  talk to Susan.",
+   "start": 36,
+   "end": 71
+  },
+  {
+   "fact": "Calloway 让 Hazel 去 Pearly 那里取箱子。",
+   "anchor": "Go get that box from Pearly.",
+   "start": 664,
+   "end": 692
+  },
+  {
+   "fact": "Hazel 从 Pearly 处取回箱子，Pearly 说 Chris 到楼后看过，什么也没找到。",
+   "anchor": "I picked up the box from Pearly, who mentioned that “that nice boy Chris looked back behind the building and didn’t find anything.”",
+   "start": 2285,
+   "end": 2416
+  },
+  {
+   "fact": "Hazel 在衣柜后角发现三个很久以前塞进去的箱子。",
+   "anchor": "I spotted three boxes that had been tucked back there a long time ago.",
+   "start": 2957,
+   "end": 3027
+  },
+  {
+   "fact": "第一个箱子里是书，Hazel 疑惑即使这些书是母亲的，Wilmot 为什么要把它们留着。",
+   "anchor": "Even if they’d been my mother’s, why had Wilmot wanted to keep them?",
+   "start": 3953,
+   "end": 4021
+  },
+  {
+   "fact": "Hazel 想起六七岁时 Wilmot 拆开小包裹、拿出一件同样印着小蓝花的连衣裙。",
+   "anchor": "Inside the memory, the print was small blue flowers.",
+   "start": 6465,
+   "end": 6517
+  },
+  {
+   "fact": "Hazel 讲完 Grand Canyon 的案子后说，不知道结果才是最糟的。",
+   "anchor": "Not knowing is the worst.",
+   "start": 12309,
+   "end": 12334
+  },
+  {
+   "fact": "Hazel 在夜路上闻到的苦味属于那个把她撞倒的男人。",
+   "anchor": "“I smell that man. The one who knocked me over.”",
+   "start": 19452,
+   "end": 19500
+  }
+ ]
+}

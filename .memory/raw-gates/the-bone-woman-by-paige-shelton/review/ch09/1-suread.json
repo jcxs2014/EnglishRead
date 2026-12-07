@@ -1,0 +1,55 @@
+{
+ "book": "the-bone-woman-by-paige-shelton",
+ "chapter": "ch09",
+ "text": "notes/books/mystery-thriller/the-bone-woman-by-paige-shelton/text/ch09_chapter_9.txt",
+ "facts": [
+  {
+   "fact": "骸骨死亡时的年龄与 Wilmot 的时间线不符。",
+   "anchor": "The age of the skeleton at death did not match Wilmot’s timeline.",
+   "start": 76,
+   "end": 141
+  },
+  {
+   "fact": "Hazel 的父亲身高超过六英尺。",
+   "anchor": "My father had been over six feet.",
+   "start": 142,
+   "end": 175
+  },
+  {
+   "fact": "Wilmot Dylan 的名字与第一副骨骸、袭击 Hazel 的男人，可能还有第二副骨骸有关。",
+   "anchor": "Wilmot Dylan’s name was somehow attached to the first set of bones, the man who attacked me, and probably the second set too.",
+   "start": 2679,
+   "end": 2804
+  },
+  {
+   "fact": "Wilmot 失踪前不久变得越发隐秘，并把工作室的门锁上。",
+   "anchor": "But not too long before he left, Wilmot changed, and he became more secretive, more private about what he was doing. He’d lock the studio door.",
+   "start": 8192,
+   "end": 8335
+  },
+  {
+   "fact": "旧桶里的红围巾与第一件骨雕脖子上的那条一样。",
+   "anchor": "It was a red scarf, just like the one around the first bone sculpture’s neck.",
+   "start": 12657,
+   "end": 12734
+  },
+  {
+   "fact": "桶里有一只旧靴子，被一层硬壳状污膜粘在桶底。",
+   "anchor": "One was an old boot that appeared to be stuck to the bottom by a crusty film that spread side to side.",
+   "start": 12520,
+   "end": 12622
+  },
+  {
+   "fact": "Wilmot 失踪时他的靴子也不见了，大家以为他当时正穿着那双靴子。",
+   "anchor": "when he’d disappeared, so had Wilmont’s boots—everyone assumed he’d been wearing them",
+   "start": 16239,
+   "end": 16324
+  },
+  {
+   "fact": "Hazel 打算把那只靴子捞出来仔细检查。",
+   "anchor": "I was going to fish out that boot and give it a good once-over.",
+   "start": 16429,
+   "end": 16492
+  }
+ ]
+}

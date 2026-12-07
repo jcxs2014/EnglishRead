@@ -55,7 +55,7 @@ modified: "2026-12-06"
 **为什么这样写**：这是本章的推理转折：前面全是回忆和察看，这里第一次把 Jerry 与“摆骨头”直接连起来。“didn’t want to”先交代情感阻力，“but”再把事实推上来；“skill and the patience”是最要命的组合——会摆骨头的人不少，愿意慢慢摆的人少。紧接着的 extra phalanx 又说明 Jerry 清楚哪块骨头会把调查引向 Wilmot，这不是泛泛的怀疑，而是手艺、知识和对旧事的熟悉同时对上了。
 **读者视角提示**：这句话让 Jerry 从“善良的祖父”变成潜在嫌疑人。注意 Hazel 说的是“could have”，不是断言——她只在搭建可能性，别把推断当成结论。
 
-> **原句 8:** "A coyote was making his way around the pile of bones at the end of the trailer. … I thought about the knife in my pocket and that fact that this was one of the reasons so many of us carried one—danger at almost every turn out here. I didn’t reach for it, though, and I lowered the weapon."
+> **原句 8:** "A coyote was making his way around the pile of bones at the end of the trailer. He stopped and stared at me. I thought about the knife in my pocket and that fact that this was one of the reasons so many of us carried one—danger at almost every turn out here. I didn’t reach for it, though, and I lowered the weapon."
 **中文理解**：一只郊狼绕过拖车屋尽头的骨堆。Hazel 想到口袋里的刀，也想到这正是这里许多人随身带刀的原因——在这片地方，危险几乎无处不在。但她没有伸手去拿，反而放下了枪。
 **关键词**：coyote / knife / danger / lowered the weapon
 **为什么这样写**：“danger at almost every turn”把荒野写成随时可能翻脸的地方；可她的反应不是开枪，而是放下武器。这个动作比任何宣言都更能说明她不愿意把“生存”变成“猎杀”。郊狼与她的对峙没有靠动作解决，而是靠克制化解，情绪从紧张转向自我约束。
