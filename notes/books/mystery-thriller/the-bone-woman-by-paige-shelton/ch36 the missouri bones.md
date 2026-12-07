@@ -23,7 +23,7 @@ modified: "2026-12-07"
 **中文理解**：Hazel 说 Sonny 一直很了不起，事事都陪着她。她恢复得很快，可他在医院见到她时，虽然强撑着，仍明显为她伤得这么重而心神不宁。她当时样子很惨，但他见过她最糟的状态，还是留下来尽力帮她。
 **关键词**：Sonny had been amazing / there for me at every turn / healing quickly / visibly distraught / seen me at my worst / stuck around
 **为什么这样写**：先给出一句总评，再倒回医院的那一刻。“keeping it together”和“visibly distraught”并排，写出他努力镇定却藏不住的心疼；“quite the sight”与“my worst”从她的角度自嘲，也把两人关系的起点放在她最不体面的时刻。“stuck around”是最朴素的说法，却比任何情话都更能说明他的选择。
-**读者视角提示**：注意叙述顺序：她先说“he had been amazing”，再补医院细节，说明这段照顾不是客套，而是从她受伤当天延续下来的。她记得的是他“见过最糟还留下”，这份记忆比“帮忙”本身更重。
+**读者视角提示**：注意叙述顺序：她先说“Sonny had been amazing”，再补医院细节，说明这段照顾不是客套，而是从她受伤当天延续下来的。她记得的是他“见过最糟还留下”，这份记忆比“帮忙”本身更重。
 
 > **原句 3:** "Then Sonny made sure I was comfortable in my own bed. He’d proceeded to stock the fridge and clean the whole place, including dusting the mounts in the museum. He slept in the smaller bedroom and made sure I took the prescribed pain pills and antibiotics on time."
 **中文理解**：Sonny 先把她安顿在自己床上，又给冰箱备满食物、把整个住处打扫干净——连博物馆里的标本都掸了灰；他睡在较小的卧室，还按时提醒她吃处方止痛药和抗生素。

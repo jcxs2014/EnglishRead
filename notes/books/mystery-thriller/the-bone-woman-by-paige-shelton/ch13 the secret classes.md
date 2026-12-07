@@ -34,7 +34,7 @@ modified: "2026-12-06"
 > **原句 4:** "Anger simmered through me. It wasn’t valid anger, but it wasn’t frivolous either. I didn’t appreciate Graham as the messenger. I didn’t understand why I had to listen to a whole podcast, like some school assignment, about the man who’d raised me until he was gone."
 **中文理解**：怒火在 Hazel 心里烧起来。她知道这愤怒未必站得住脚，却也并非无理取闹；她不接受 Graham 当传话人，也不明白为什么非得去听一整套关于“养她到大的那个男人”的播客，像完成学校作业一样。
 **关键词**：Anger / valid / frivolous / messenger / school assignment
-**为什么这样写**：先承认“not valid”，再说“not frivolous”，两个否定把她的怒气压在中间：既不能理直气壮，又无法当作没事。“messenger”点明她恼的是传话的人，“like some school assignment”则把被当成小孩、被安排任务的感觉说透。情绪从这里开始压过信息。
+**为什么这样写**：先承认“wasn’t valid”，再说“wasn’t frivolous”，两个否定把她的怒气压在中间：既不能理直气壮，又无法当作没事。“messenger”点明她恼的是传话的人，“like some school assignment”则把被当成小孩、被安排任务的感觉说透。情绪从这里开始压过信息。
 **读者视角提示**：她气的不是“父亲可能有秘密”本身，而是所有人似乎都比她先知道，还要由刚认识的人来通知她。这个区别在后文她自我反省时会再次出现。
 
 > **原句 5:** "Wilmot was my father. Mine. I didn’t want anyone to take away the good things I remembered. I didn’t want to have to explain to anyone the happiness he’d left me with."

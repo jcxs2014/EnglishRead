@@ -29,7 +29,7 @@ modified: "2026-12-06"
 **中文理解**：近三十年过去，那段记忆仍会突然浮现；父亲在她十三岁时失踪——距那次美洲狮标本七年——很可能被“制造他们的东西”吞没，也就是今早警长带她来的这片沙漠。
 **关键词**：thirty years / disappeared / thirteen / the desert / sheriff
 **为什么这样写**：一句话把时间、失踪、地点三条线收紧：父亲的消失被归因于沙漠，而当下她又被警长带回同一片沙漠，过去与现在在同一个地点重叠。破折号后的“the desert”落在句末，像把整段记忆钉在地理坐标上。
-**读者视角提示**：“seven years later”要记住：六岁得股骨，十三岁父亲失踪；这两个年龄后文可能反复被引用。“probably swallowed by the desert”是 Hazel 的推测，不是官方结论。
+**读者视角提示**：“seven years later”要记住：六岁得股骨，十三岁父亲失踪；这两个年龄后文可能反复被引用。“probably swallowed by the thing that had made us”是 Hazel 的推测，不是官方结论。
 
 > **原句 4:** "Used to the occasional middle of the night interruption, either someone with a fresh kill who didn’t know I hadn’t continued my father’s trade or someone wanting to haze me for the same misconception, I’d opened my eyes quickly."
 **中文理解**：Hazel 习惯了半夜被打断：要么有人带着刚猎杀的动物上门，不知道她并没有继承父亲的生意；要么有人因为同样的误会想来捉弄她。所以这次她很快睁开了眼。
@@ -47,7 +47,7 @@ modified: "2026-12-06"
 **中文理解**：Hazel 判断四肢是在浸漂白剂之前被从关节处割下的；骨端有刀痕，但下刀的人尽量保持在关节位置，显得并不急躁。
 **关键词**：disarticulated / bleach / knife knicks / joints / impatient
 **为什么这样写**：这是法医式推理：刀痕落在关节处，透露凶手的技术与耐心——既熟练解剖，也可能有标本制作经验。恐怖从“野蛮”转向“专业”，比单纯的血腥更令人不安。
-**读者视角提示**：“kept it at the joints”与后文“posed like a coyote”共同指向一个懂骨骼结构的人；留意镇上谁具备这种知识。
+**读者视角提示**：“kept it at the joints”与后文“posed to look like a coyote”共同指向一个懂骨骼结构的人；留意镇上谁具备这种知识。
 
 > **原句 7:** "There was something else in Calloway’s tone now. I studied the skeleton again. The pose was familiar—on all fours, the carefully placed arms, the way the finger bones, attached to wires, curled inward, the mouth forced open, making the exposed teeth seem bared in a howl."
 **中文理解**：Calloway 的语气变了；Hazel 重新审视骨架，发现姿态很熟悉——四肢着地、手臂位置讲究、指骨用铁丝缠着向内卷、嘴被撑开，露出的牙齿像在嚎叫。

@@ -22,7 +22,7 @@ modified: "2026-12-06"
 > **原句 2:** "My eyes ultimately landed on a desert box turtle. It hadn’t been hunted but had been found dead on the side of the road—perhaps like the subjects of the artists who did rogue taxidermy. I was only ten or so, but remembered the day an old woman had brought it in, tears streaming down her face."
 **中文理解**：她的目光最后停在一只沙漠箱龟上。这只龟不是被猎杀的，而是死在路边被人捡到——也许正像那些做“rogue taxidermy”的艺术家会用的对象。她当时只有十岁左右，却记得一位老妇人把它送来的那天，眼泪顺着脸往下流。
 **关键词**：desert box turtle / hunted / rogue taxidermy / ten or so / tears
-**为什么这样写**：她的目光最后落到一只不起眼的箱龟，先交代它不是猎物而是路边的死龟，再把它和 rogue taxidermy 的题材并置，暗示这只龟的来历本身就不寻常。“only ten or so”与“remembered... tears streaming down her face”形成私人记忆的锚点：她记住的不只是标本，还有那位妇人的眼泪。
+**为什么这样写**：她的目光最后落到一只不起眼的箱龟，先交代它不是猎物而是路边的死龟，再把它和 rogue taxidermy 的题材并置，暗示这只龟的来历本身就不寻常。“only ten or so”与“tears streaming down her face”形成私人记忆的锚点：她记住的不只是标本，还有那位妇人的眼泪。
 **读者视角提示**：这只龟被注意到，不是因为值钱或稀有，而是因为它让叙述者觉得“有什么不对”。老妇人的眼泪说明她与这只龟的牵连不浅，也让这段记忆多了一层私人的重量。
 
 > **原句 3:** "Verro was the first to arrive, but Calloway wasn’t far behind. For a moment or two as they questioned me, I wished I’d gathered the bone first and looked at it closely, but a sense of responsibility won over and now it was bagged evidence, beyond my grasp. I hadn’t even really gotten a close look at it."

@@ -16,7 +16,7 @@ modified: "2026-12-07"
 > **原句 1:** "I HAD NO IDEA  how much time had passed, but when I woke up, we were outside under a black sky even thicker with stars than the night Sonny had taken me up to the satellites. It had been morning when I’d explored behind the wall. It was night now. A long day."
 **中文理解**：她不知道过了多久；醒来时自己和同伴在户外，头顶的黑夜星星比 Sonny 带她去看卫星的那一夜还密。她白天才在墙后探查过，此刻已经是夜里——漫长的一天。
 **关键词**：how much time had passed / woke up / black sky / even thicker with stars / Sonny / explored behind the wall / night now / A long day
-**为什么这样写**：开篇先写“不知道过了多久”，把读者和 Hazel 一起按进时间断裂后的恍惚；接着用 Sonny 那一夜的星空作参照，让同一片天空从浪漫记忆变成此刻的陌生背景。“It had been morning … It was night now”用两个时间点把白天的坠落和整段昏迷一笔带过，“A long day”是极轻的总结，却压着刚经历的一切。
+**为什么这样写**：开篇先写“不知道过了多久”，把读者和 Hazel 一起按进时间断裂后的恍惚；接着用 Sonny 那一夜的星空作参照，让同一片天空从浪漫记忆变成此刻的陌生背景。“It had been morning when I’d explored behind the wall. It was night now.”用两个时间点把白天的坠落和整段昏迷一笔带过，“A long day”是极轻的总结，却压着刚经历的一切。
 **读者视角提示**：注意她不是自然睡醒，而是从一段空白里醒来——此前她在墙外受伤，这里直接跳到夜晚，说明中间有一大段时间她没有意识。这个空白本身就是信息：她落进仙人掌丛后发生了什么，要等后面 George 的话来补。
 
 > **原句 2:** "George blinked away what I thought might turn into more tears. “Hazel, Johnny’s death is on your hands, your father’s.”"

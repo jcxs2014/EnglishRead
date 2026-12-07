@@ -1,12 +1,11 @@
 
-=== ①相对章号：37 行 ===
+=== ①相对章号：34 行 ===
 00_金句精选.md:44 - **为什么重要**：没有宾语的“another one”把全章从慢节奏一下切断，制造下一章的拉力。
 ch02 pay for the fathers sins.md:12 - **人物弧线**：Hazel 从维持专业距离的鉴骨者，暴露出对父亲下落的执念与对陌生人的高度戒备；她拒绝被同情，也拒绝暴露住处，防卫心比上一章更强。Sonny Riley 衣着整齐、说话礼貌、态度坚持，出现得过分及时；他的可信度只靠自述
 ch07 another skeleton found.md:67 **为什么这样写**：全章用一句没有名词的“another one”收尾：Calloway 不解释是什么，因为两人都明白；接着“I'm dropping a pin”和“Now, please”把早晨的慢节奏一下切断。短句、命令、省略解释，
 ch08 the scorpion sculpture.md:62 **读者视角提示**：Wilmot Dylan 正是第一章交代的 Hazel 父亲的全名；这里的“identified”是牙科记录的匹配，不是 Hazel 的推测。但读者要分清：确认的是第一具骸骨的姓名，不等于确认了死因或全部真相。
 ch10 the old leather boot.md:13 - **叙事手法**：第一人称过去时，章首先用一段内心独白直接接住上一章未完成的行动，再转入 Sonny 的对话；中段靠手套、铲子、桶和靴子这些实物推进调查，动作句短促；结尾用一句日常的“晚饭”提醒把紧张卸下来，与开头的邀约形成回环。
 ch11 the secret dish valley.md:19 **为什么这样写**：开篇先用一句话收束上一章的靴子——“for later contemplation” 把它暂时搁置，也告诉读者调查并没有结束。紧接着 “left the gun and hat at home” 交代她这次出门不带防备
-ch14 the alligator warning.md:44 **读者视角提示**：章末没有写他动手，只写他“记起名字”和“该做点什么”。悬念停在行动之前：Pearly 是否已经察觉、她会不会成为下一个受害者，都要等下一章。注意 something needed to be done 这种说法，是他把
 ch15 the mobile lab.md:13 - **叙事手法**：第一人称过去时。开篇用速度写人：她不肯慢下来，也不爱护车辆。中段几乎全是停在车里的内心独白，荒漠的巨石、仙人掌和酷热成了记忆的背景；对学生的回忆不作统一介绍，而是用丹妮尔、塞拉斯、杰夫、约翰尼的短镜头逐个点过。ATV 
 ch20 joeys phone in the drawer.md:10 - **情感弧线位置**：本章紧接上一章与 Sonny 的夜晚，以 Trisha 一句“walk of shame”的玩笑开场，Hazel 的私人生活还带着余温。进入 Joey 的短信与定位后，情绪转向职业性的警觉：她担心 Jerry，越查
 ch20 joeys phone in the drawer.md:13 - **叙事手法**：第一人称过去时，以对话推进。开场用 Trisha 的玩笑把上一章的约会余温带进来，随后短信内容、定位查询、抽屉里的手机三条线索依次落下，悬念从“人去哪了”变成“谁在用他的手机”。Hazel 的观察段落常用短句和否定式，
@@ -15,7 +14,6 @@ ch20 joeys phone in the drawer.md:56 **读者视角提示**：网格搜索意味
 ch20 joeys phone in the drawer.md:62 **读者视角提示**：注意叙事顺序：先确认同伴安全，再联系帮手。Hazel 不是只顾破案的人，她的谨慎和对人的照顾都在这一个句子里。Graham 的迅速回应把读者的期待带到下一章的野外搜索。
 ch22 the bone hand pendant.md:50 **读者视角提示**：注意“box”不是新的意外，而是她一直知道要处理的东西；本章开头她刚从营救现场回来，结尾却回到私人空间。箱子里可能是答案，也可能是另一层麻烦，读者要留意下一章她打开它时的反应。
 ch23 four items in the box.md:10 - **情感弧线位置**：本章紧接救援之后的喘息，却比上一章更内省。开头是面对最后一只箱子的迟疑与恐惧——她怕箱子里有自己不想面对的东西。打开后，她认出这些东西与沙漠雕塑有关，而“四样里只有三样被找到”的刀又把她自己的童年也牵进来，震动里混
-ch23 four items in the box.md:74 **读者视角提示**：记住这顶帽子和 Mobil Oil 招牌。上一章 Graham 的帽子沾满沙漠的泥，这里却出现同款；读者可以把它当作普通巧合，也可以当作后面还会回看的细节。她想给 Graham 买帽子又觉得不妥，也透露了她对两个男人的
 ch23 four items in the box.md:86 **读者视角提示**：注意“the real pain that would truly never go away”暗示他有一段很深的旧伤，可能与他始终没放下的旧事有关。紧接的下一句把整章的威胁推向一个具体的人名，读者应把它当作下一章的直
 ch24 the empty house.md:13 - **叙事手法**：第一人称过去时，场景按“餐馆问话 → 驱车去 Thalia 家 → 进屋搜查 → 车内对话 → 独自上路”线性推进。对话占大半篇幅，Trisha 的长段解释和 Calloway 的短问句交替，读者跟 Hazel 一起拼
 ch25 aunt susans house.md:62 **读者视角提示**：注意 Hazel 没有准备问题，却还是跟进去了。David 的“Do not upset her”预告这场谈话的雷区；而 Susan 的“confident footsteps”说明她并不只是脆弱的病人。谁的话更可信，
@@ -28,7 +26,6 @@ ch29 the empty grave.md:26 **读者视角提示**：把“red dirt”与上一�
 ch32 the camera in the cactus.md:10 - **情感弧线位置**：本章紧接前一章的坠落，以疼痛中的身体盘点开场：断臂和仙人掌刺之外“别处不太疼”让她暂时维持镇定。随后她的自尊冒头——年轻灵活、不做蠢事、还带着抓取器——与眼前的处境形成自嘲的反差。发现相机、看清被破坏的安装座时，调
 ch32 the camera in the cactus.md:38 **读者视角提示**：注意“Yes, that was it!”的兴奋与“fainted dead away”的落差：她确认了来人是谁，却没有力气让来人确认她。“fainted dead away”是彻底昏过去的口语说法，不是死亡，但在断臂
 ch33 the man in the cave.md:13 - **叙事手法**：第一人称过去时，全章几乎只有一个封闭场景：Vulture Caves 的营火旁。开头用嗅觉、痛觉、视觉的接力把读者直接放进刚清醒的身体里，随后靠对话揭开身份：先是短问句，再是“You?”，最后才由对方自报姓名，信息一层
-ch34 the truth about johnny.md:20 **读者视角提示**：注意她不是自然睡醒，而是从一段空白里醒来——上一章她在墙外受伤，这里直接跳到夜晚，说明中间有一大段时间她没有意识。这个空白本身就是信息：她落进仙人掌丛后发生了什么，要等后面 George 的话来补。
 ch34 the truth about johnny.md:67 **为什么这样写**：这一小段把“失去”与“还有”重新排序：帽子和手机是上一章的遗憾，刀才是这一刻的生存工具。“George hadn’t looked”既解释了她为什么还能藏住武器，也写出 George 的自信——他以为一个受伤的女人构不
 ch35 the debrief station.md:13 - **叙事手法**：全章几乎全部由餐馆里的对话构成，是典型的“结案陈词”式尾声：作者把动作场面留在上一章，这一章只让信息一层层落地。叙事结构是 Hazel 提问、Calloway 回答的问答式，George 的过去以转述（reported
 ch35 the debrief station.md:20 **读者视角提示**：注意这不是普通的伤后恢复：药物同时影响意识和记忆，说明上一章她所经历的一切可能带着一层模糊。她说自己知道发生了什么，但读者要等后面的对话来补全她不知道的部分。
@@ -113,7 +110,7 @@ ch27 johnny clarks bones.md:29 **中文理解**：Calloway 说，他起初以为
 ch27 johnny clarks bones.md:41 **中文理解**：这些骨头曾经属于活人，属于有血肉、有骨骼、也有灵魂的人。Wilmot 甚至在说到动物时也讲过同样的道理。Hazel 一直希望自己能把这层意思讲给那些憎恨他和他的所作所为的人听，可语言总是不够。
 ch27 johnny clarks bones.md:107 Hazel 带着 Susan 的笔记本回到镇上，和 Calloway、Verro、Jenna 花了一个小时拼出一个建立在“填充假设”上的故事；她怀疑 Silas 未必同时带来了那件“可憎之物”和血桶，因为 Jeff 赶到时血已经铺开，课堂的
 ch28 jerry remembers the man.md:13 - **叙事手法**：第一人称过去时，全章几乎都在医院病房与走廊两个空间里，以对话推进。开头用院方的冷淡和 Jerry 的玩笑制造反差；中段把 Jerry 的长段回忆切成短句与停顿，让不可靠记忆本身成为悬念。两次告别结构对称：第一次告别后 
-ch28 jerry remembers the man.md:31 **为什么这样写**：整段用“I think”开头，让最重要的证词从一开始就站不稳。“He had bones”是唯一具体的物证，“not happy to see me”却只是情绪判断；紧接着把“被打”与“自己摔倒”并列，说明 Jerry
+ch28 jerry remembers the man.md:31 **为什么这样写**：整段用“I think”开头，让最重要的证词从一开始就站不稳。“He had bones”是唯一具体的物证，“happy to see me”却只是情绪判断；紧接着把“被打”与“自己摔倒”并列，说明 Jerry 自己也
 ch28 jerry remembers the man.md:55 **为什么这样写**：这个段落用动作演出回忆的过程：闭眼、睁眼、短句报出“Silver”，然后一声比一声急的“No, no, no, wait!”打断自己。银色是唯一确定的细节；“went down”又提前埋下下一段“是被推倒”的更正。反复
 ch30 the man at hazels door.md:47 **中文理解**：Hazel 总是惊讶于听不到猫头鹰拍翅的“呼呼”声，也没有任何预警；Jack 就这么滑翔而来，落在树上，长爪轻松抓住松软的木头，立刻保持平衡。她唯一听到的报信声，是树叶的轻轻抖动。
 ch30 the man at hazels door.md:50 **读者视角提示**：注意“always surprised”说明这不是第一次，Hazel 熟悉他的到来方式。这个安静的出场与章末“墙头一闪”形成对照：同样是无声的移动，前者让她微笑，后者让她僵住。
@@ -129,7 +126,7 @@ ch38 epilogue.md:11 - **线索结构**：① 生死线：Wilmot 活着，住在�
 ch38 epilogue.md:20 **读者视角提示**：看到最后一句才会知道这个“他”的名字。开头这些外貌细节与后文他对女儿的思念放在一起，会让人重新理解“living outside”不是风景，而是长年的自我放逐。注意本章不是第一人称叙述，全书到这里第一次把镜头交给另一个
 ch38 epilogue.md:44 **读者视角提示**：全章一直用“he”，这里第一次出现全名，姓名本身就是揭晓。“smiled”与“fresh tears”同时出现，情绪并不单一；“old phalanx”与 dust devil 让结尾停在动作和风景上，而不是解释上。
 
-=== ③年龄数字：230 行 ===
+=== ③年龄数字：231 行 ===
 00_情感节点.md:3 > 9 个节点，引语逐字取自章节引语块；每个节点为本节点的叙事概括。
 00_情感节点.md:7 Hazel 的童年由沙漠、父亲的标本工作室和一根美洲狮股骨构成。父亲 Wilmot 在她十三岁时消失，二十年后，她被同一片沙漠叫回现场：一具被摆成郊狼姿态的人骨，指间夹着一根多余指骨，像父亲留下的签名。
 00_情感节点.md:55 Hazel 为了够到墙外的小金属盒从梯子上翻落，摔断肱骨；醒来时已在 Vulture Caves 的营火旁，身边的“Graham”其实是 Johnny 的父亲 George Clark。George 说出二十年前的真相，Hazel 用蝙蝠群
@@ -152,7 +149,7 @@ ch01 the desert swallows things.md:13 - **叙事手法**：第一人称过去时
 ch01 the desert swallows things.md:23 **中文理解**：那天有人送来一头美洲狮；父亲把兽体冷藏后，开始为客户制作标本。六岁的 Hazel 看得入迷，还太小，不懂有人对父亲这门营生怀有憎恨与厌恶。
 ch01 the desert swallows things.md:29 **中文理解**：近三十年过去，那段记忆仍会突然浮现；父亲在她十三岁时失踪——距那次美洲狮标本七年——很可能被“制造他们的东西”吞没，也就是今早警长带她来的这片沙漠。
 ch01 the desert swallows things.md:31 **为什么这样写**：一句话把时间、失踪、地点三条线收紧：父亲的消失被归因于沙漠，而当下她又被警长带回同一片沙漠，过去与现在在同一个地点重叠。破折号后的“the desert”落在句末，像把整段记忆钉在地理坐标上。
-ch01 the desert swallows things.md:32 **读者视角提示**：“seven years later”要记住：六岁得股骨，十三岁父亲失踪；这两个年龄后文可能反复被引用。“probably swallowed by the desert”是 Hazel 的推测，不是官方结论。
+ch01 the desert swallows things.md:32 **读者视角提示**：“seven years later”要记住：六岁得股骨，十三岁父亲失踪；这两个年龄后文可能反复被引用。“probably swallowed by the thing that had made us”是 Hazel
 ch01 the desert swallows things.md:56 **读者视角提示**：“familiar”是关键词——Hazel 觉得熟悉，说明她见过类似姿态；后文她提到博物馆里有两只郊狼标本，这条线索会把凶手与她的私人世界连起来。
 ch01 the desert swallows things.md:71 **中文理解**：警长说，Wilmot 生前随身带着这样一根骨头。几十年前，父亲在荒郊发现一具基本完整的人骨；他承认自己忍不住拿走了一根——选中了中指的中节指骨。
 ch01 the desert swallows things.md:101 **中文理解**：但无论如何，他都要完成二十五年前就已启动的事。
@@ -172,7 +169,7 @@ ch06 the watcher in the wild.md:12 - **人物弧线**：Hazel：独自处理旧�
 ch06 the watcher in the wild.md:19 **为什么这样写**：开灯是再普通不过的动作，作者却借它把两个时代叠进同一间房：Wilmot 的旧工作室与 Hazel 现在的实验室。“This place had seen lots of blood but none from my t
 ch06 the watcher in the wild.md:25 **为什么这样写**：这是本章的私人调查线：骨雕把 Hazel 的注意力推回旧记忆，而作者连用“clue or hint”两个近义词，强调她连最模糊的联想都想要。紧接着“But nothing new came to me”把希望截断，“s
 ch06 the watcher in the wild.md:29 **中文理解**：Hazel 不知道这只猫头鹰为什么在一年多前落到那棵树上，也不明白它为什么总回来；她至少每周见它三次，而当她不在露台时，它会鸣叫来引起她的注意。
-ch06 the watcher in the wild.md:31 **为什么这样写**：两个“I had no idea / didn’t understand”先把这段关系写成谜，随后用“at least three times a week”把它落成稳定的日常。野生动物不按人的时间表来访，而 Jack
+ch06 the watcher in the wild.md:31 **为什么这样写**：两个否定“I had no idea”“I didn’t understand”先把这段关系写成谜，随后用“three times a week, at least”把它落成稳定的日常。野生动物不按人的时间表来访，而 
 ch06 the watcher in the wild.md:32 **读者视角提示**：Jack 不是临时出现的道具，它有一年多的来访史和固定频率。留心 Hazel 对它说话的方式：她把它当成能听懂自己的对象，下一块那句低声的问题因此显得自然。
 ch07 another skeleton found.md:11 - **线索结构**：① 调查状态：Calloway 认为袭击者只是不喜欢 Wilmot 的人，且不像制作骸骨雕塑的人，手上没有其他线索；Hazel 没告诉他越墙的石头和去 Smoots 家的事；他约 Hazel 中午到办公室，再一起去 T
 ch07 another skeleton found.md:26 **读者视角提示**：尸骨与尸体的差别关系到能否排除 Joey；注意“hadn't been found in the desert”是 Calloway 的确认，不是 Trisha 的猜测。Hazel 已经对警长隐瞒了两件事：越墙的石头和
@@ -212,7 +209,7 @@ ch13 the secret classes.md:11 - **线索结构**：① 父亲排除线：图森�
 ch13 the secret classes.md:13 - **叙事手法**：第一人称过去时。前半章以餐馆对话传递信息，靠短问短答和 Hazel 的内心独白推进；中段插入公路上的长段自省，把案情信息转成对父亲的私人回忆；后半章切到 Minnie 的拖车屋，用剥落的黄橙漆、冷火坑、墨西哥装饰和亡灵
 ch13 the secret classes.md:29 **中文理解**：Graham 深吸一口气又吐出，放下了咖啡。他说 Minnie Chavez 声称 Hazel 的父亲教过六个人，当时都是青少年；她还说 Wilmot 从没征得这些人的父母同意，那是不对的，课上发生过一些……话到这里断掉。
 ch13 the secret classes.md:31 **为什么这样写**：Graham 的动作先于内容：深呼吸、放下咖啡，说明他要说的不是好消息。两个“claims”把他与消息本身隔开——这是 Minnie 的说法，不是他的判断。最后一个“that were …”故意悬空，既写出他的为难，也
-ch13 the secret classes.md:37 **为什么这样写**：先承认“not valid”，再说“not frivolous”，两个否定把她的怒气压在中间：既不能理直气壮，又无法当作没事。“messenger”点明她恼的是传话的人，“like some school assign
+ch13 the secret classes.md:37 **为什么这样写**：先承认“wasn’t valid”，再说“wasn’t frivolous”，两个否定把她的怒气压在中间：既不能理直气壮，又无法当作没事。“messenger”点明她恼的是传话的人，“like some school 
 ch13 the secret classes.md:43 **为什么这样写**：开头两个短句“Wilmot was my father. Mine.”像在宣示所有权；“Mine.”单独成句，把占有和防卫都推到最前。后面两个“I didn’t want to”重复同一结构，说的是保护记忆，不是否认事
 ch13 the secret classes.md:44 **读者视角提示**：注意时态是“was my father”，不是“is”；这不是疏远，而是父亲已失踪二十年的现实。她怕的未必是父亲有罪，而是别人讲述的版本会覆盖她自己的记忆。
 ch13 the secret classes.md:68 **读者视角提示**：不要把 Minnie 的话读成否定 rogue taxidermy 本身；她否定的是用这门艺术当借口。这个区分很关键，因为它把二十年前的课堂事件和当下的命案连在同一种材料逻辑上。
@@ -283,6 +280,7 @@ ch23 four items in the box.md:31 **为什么这样写**：两个“I said it aga
 ch23 four items in the box.md:47 **中文理解**：Calloway 说 Johnny Clark 和他父亲 George 像从地图上消失了一样，他查不出他们当时去了哪里、现在又在哪里。Danielle 三个月前还住在这里，但现在已经不在她家里。
 ch23 four items in the box.md:49 **为什么这样写**：“fallen off the map”把两个人的失踪写成一个整体的空白，而不是两条独立线索；“then or where they are now”把过去和现在都封住。Danielle 的信息则给出一个具体时间尺度—
 ch23 four items in the box.md:50 **读者视角提示**：注意三个名字并列出现，说明失踪的不止一个人；“as recently as three months ago”又让 Danielle 的消失显得最近。Calloway 说“fallen off the map”时，读者
+ch23 four items in the box.md:74 **读者视角提示**：记住这顶帽子和 Mobil Oil 招牌。ch21 救援时 Graham 的帽子沾满沙漠的泥，这里却出现同款；读者可以把它当作普通巧合，也可以当作后面还会回看的细节。她想给 Graham 买帽子又觉得不妥，也透露了她对
 ch24 the empty house.md:26 **读者视角提示**：注意这段话用的是“work for”，不是“seeing”。但“a lot”和“a couple times”两个频率词叠在一起，读者会自然掂量：这是正常维修，还是借口？
 ch24 the empty house.md:31 **为什么这样写**：这段把“偏执”从一个形容词拆成三个可以模仿的动作：敲门有暗号，开门只开一条缝，视线不断扫向外面。动作越具体，读者越能感到这个人不是单纯不友好，而是真的在防备某个人。句子用“like she thought”转述，又留下
 ch24 the empty house.md:41 **中文理解**：搜完整栋房子感觉过了很久，其实可能不到一分钟；屋里没有人——死的、活的、受伤的都没有。床铺得整整齐齐。
@@ -310,7 +308,7 @@ ch29 the empty grave.md:41 **中文理解**：Hazel 朝 George 和 Johnny Clark 
 ch29 the empty grave.md:43 **为什么这样写**：视线从坑移向旧棚屋，问题也从“谁被埋”变成“尸体怎么到这里”。“a misery of desert landscape”是带着情绪的形容，但紧接着的“impossible to carry a body”把情绪落成实
 ch29 the empty grave.md:44 **读者视角提示**：半英里在这个地形里不是短距离：他们开车都要龟速，抬着尸体走更不可能。注意这个推断把问题从“谁杀”推向“怎么运”——答案可能指向车辆或熟悉地形的人。
 ch29 the empty grave.md:49 **为什么这样写**：Calloway 先顺着前一句回答环境问题，“I think it’s always been like this”把时间问题轻轻接住；随后他叫她的名字，“really”一问，等于把她从沉默里点出来。“killed h
-ch29 the empty grave.md:61 **为什么这样写**：全章用六个词收尾。“Finally”承接上一段漫长的心理准备，“Or mine did”只把前一句的“Johnny’s father”换成“mine”，却把整章的怀疑方向掉转：如果坑里埋过 Johnny，那么动手的也许
+ch29 the empty grave.md:61 **为什么这样写**：全章用三个词收尾。“Finally”承接上一段漫长的心理准备，“Or mine did”只把前一句的“Johnny’s father”换成“mine”，却把整章的怀疑方向掉转：如果坑里埋过 Johnny，那么动手的也许
 ch29 the empty grave.md:99 Hazel 带 Calloway 沿一条难走的小路开到旧棚屋后方约半英里处一块从地面突起的半块巨石；巨石在 Tumacácori 山脉脚下，周围约十英尺的红土被翻动过，像最近刚挖过。石旁有一个不到六英尺、约四英尺深的空坑，里面什么都没有；H
 ch30 the man at hazels door.md:9 - **一句话概括**：洗完澡后，Hazel 给 Sonny 发短信，邀他来露台坐坐；Sonny 回说至少还要在班上待两个小时。她拿着啤酒坐到院子里，盼着猫头鹰 Jack 出现，顺手打开连着摄像头的手机应用，发现没有新视频、电池也已经耗尽。
 ch30 the man at hazels door.md:11 - **线索结构**：① 摄像头线：应用没有拍到新视频，电池彻底耗尽；Calloway 曾拿着手机看摄像头拍下的三段原始视频，画面里有狗跑过、Pearly 离开餐馆去邮局、Trisha 走进餐馆。② 目击线：Trisha 进餐馆前突然一顿，
@@ -328,7 +326,7 @@ ch33 the man in the cave.md:26 **读者视角提示**：刺不见了、手臂被
 ch33 the man in the cave.md:37 **为什么这样写**：她连坐稳都困难，却还是第二次探身去看清那样东西，这个动作说明好奇心压过了疼痛。“Spread open”与“stocked”都带着陈列的意味：刀不是收着的，而是摊开来供取用，像有人在这里长期准备。她怕栽倒又还是试了一次
 ch33 the man in the cave.md:74 **读者视角提示**：“came for you”只是他的说法，原文没有第三个人证实；但摄像头确实是他放的。一个会偷装摄像头的人又救了她，这份矛盾是本章刻意保留的：别急着把他归成纯粹的好人或坏人。
 ch34 the truth about johnny.md:10 - **情感弧线位置**：本章从夜晚醒来的恍惚开始，很快被 George 的指控推入震惊与自责；中段在 Johnny 之死的叙述里，Hazel 的愧疚与 George 的悲痛叠在一起，随后转为对死亡的恐惧和求生本能。蝙蝠、口袋里的刀和响尾蛇
-ch34 the truth about johnny.md:19 **为什么这样写**：开篇先写“不知道过了多久”，把读者和 Hazel 一起按进时间断裂后的恍惚；接着用 Sonny 那一夜的星空作参照，让同一片天空从浪漫记忆变成此刻的陌生背景。“It had been morning … It was 
+ch34 the truth about johnny.md:19 **为什么这样写**：开篇先写“不知道过了多久”，把读者和 Hazel 一起按进时间断裂后的恍惚；接着用 Sonny 那一夜的星空作参照，让同一片天空从浪漫记忆变成此刻的陌生背景。“It had been morning when I’d 
 ch34 the truth about johnny.md:44 **读者视角提示**：注意“your father had accidentally left in there”和“Silas found your knife”——两件本不该相遇的东西被放在同一个房间，才酿成死亡。这不是谁计划好的谋杀，
 ch34 the truth about johnny.md:68 **读者视角提示**：注意这把刀不是当年落在博物馆、被 Silas 用来杀 Johnny 的那一把；文中没有说它是旧刀。此刻她摸到的是自己随身带的防身刀，读者不要把两把刀混为一谈。
 ch35 the debrief station.md:9 - **一句话概括**：距离 The Wild 的劫难三天后，Hazel 在餐馆的卡座与 Calloway 做结案谈话：George Clark 会活下来并将受审入狱，第二具骨骼确认属于 Johnny；George 在科罗拉多被真正的 Gr
@@ -391,7 +389,7 @@ ch25 aunt susans house.md:101 Hazel 到 Danielle Harold 的住处查看，发现
 ch30 the man at hazels door.md:29 **中文理解**：视频里的 Trisha 走路时脚步一顿，注意力被街对面吸引；如果角度没判断错，她看的方向正是 Hazel 的前门。她眯眼看了看什么，然后匆匆走进餐馆。
 ch30 the man at hazels door.md:38 **读者视角提示**：注意“turning the knob”是本章最具体的安全警报。门没开说明当时上了锁，但这个人已经到过门口；记住这个动作，它比长相更有价值。
 ch31 the box beyond the wall.md:17 **中文理解**：和 Sonny 共度的这一夜是完美的分心，但当她站在厨房台边喝下当天第一杯咖啡时，她仍在琢磨昨夜自己以为看见的东西。
-ch36 the missouri bones.md:26 **读者视角提示**：注意叙述顺序：她先说“he had been amazing”，再补医院细节，说明这段照顾不是客套，而是从她受伤当天延续下来的。她记得的是他“见过最糟还留下”，这份记忆比“帮忙”本身更重。
+ch36 the missouri bones.md:26 **读者视角提示**：注意叙述顺序：她先说“Sonny had been amazing”，再补医院细节，说明这段照顾不是客套，而是从她受伤当天延续下来的。她记得的是他“见过最糟还留下”，这份记忆比“帮忙”本身更重。
 ch37 susans confession.md:44 **读者视角提示**：注意时间顺序：Wilmot 是在失踪当天来到 Susan 家，之后才消失的。读者要记住他说的是“run away”，不是出差或临时离开；这使后面的“他答应回家”更像一次没有兑现的承诺。
 
 === ⑤方向施受：55 行 ===
@@ -445,7 +443,7 @@ ch33 the man in the cave.md:80 **读者视角提示**：“tribute or revenge”
 ch34 the truth about johnny.md:43 **为什么这样写**：这段把一场死亡写成意外连锁：一个孩子以为自己的作品会讨人喜欢，另一个孩子被血吓到失控，一把被遗忘的刀恰好在那里。每个环节都没有预谋，却一步步走到“stabbed my boy”。“apparently”提醒读者这是转述
 ch34 the truth about johnny.md:50 **读者视角提示**：原文这里写的是“Johnny nodded”，但 Johnny 已经死了，按对话对象来看点头的应该是 George，这很可能是原文的笔误；引语照原样保留。阅读时把它当作 George 的动作即可，不必因此怀疑整段叙述。
 ch34 the truth about johnny.md:61 **为什么这样写**：“counted on it”写出她在绝境里的冷静计算：她不是等运气，而是拿 George 以前说漏的恐惧做武器。“somehow heard my plea”把偶然写成近乎回应祈祷的奇迹，但她没有停下来解释，紧接着就
-ch35 the debrief station.md:31 **为什么这样写**：这段推翻了“受害者必然希望加害者死”的预期。她先承认自己“本该”恨他，再轻轻说出“但我没有”，把道德义务和真实感受分开；“make amends ... for what my father had done”又把账算
+ch35 the debrief station.md:31 **为什么这样写**：这段推翻了“受害者必然希望加害者死”的预期。她先承认自己“本该”恨他，再轻轻说出“但我没有”，把道德义务和真实感受分开；“make amends to him for what my father had done”又
 ch35 the debrief station.md:55 **为什么这样写**：这句话把谋杀写成一种仪式：剔肉、戴回吊坠、使用“那把刀”，每个动作都在重演旧案的符号。句子在一个省略号处断掉，既是 Calloway 说不下去，也是作者把最刺耳的名字留给下一句。比起完整说出，这种断裂更让人难受。
 ch36 the missouri bones.md:43 **为什么这样写**：推断用“Considering all the clues”开头，把结论和证据链分开；“makeshift hospital”与“Civil War”交代了场景，“cut off”“thrown out a windo
 ch36 the missouri bones.md:68 **读者视角提示**：注意“some might”把普遍的恐惧推远，再说“I’d somehow learned”，说明她并不觉得自己特别坚强，只是活成了这样。她把“被抛下”的恐惧说成别人的可能，自己则选择享受当下；这种自我描述比直接说“我
@@ -639,4 +637,4 @@ ch37 susans confession.md:56 **读者视角提示**：注意“little bit”是�
 ch38 epilogue.md:13 - **叙事手法**：全章改为第三人称限知视角，而且直到最后一句才点出“Wilmot Dylan”的全名；此前只用 he 和 Black Vulture、The Wild、Susan、女儿这些碎片让读者猜。结构按“现状—回忆解释—遇见老人—
 ch38 epilogue.md:31 **为什么这样写**：这句先把旁人的猜测摆出来：孩子出了事，父亲消失，最省事的解释就是他怕承担责任。“But that hadn't been it”立刻把这层解释掀掉，但没有替他开脱，而是给出另一种更沉重的理由：他以为自己离开能让女儿免于
 
-合计 628 行候选 / 41 个文件
+合计 626 行候选 / 41 个文件

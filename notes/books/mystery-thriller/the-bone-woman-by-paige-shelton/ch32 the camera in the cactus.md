@@ -16,7 +16,7 @@ modified: "2026-12-07"
 > **原句 1:** "I REALLY NEEDED TO  get myself up and out of this mess. As I took a quick body inventory, I realized that minus the cactus needles and the broken arm, nothing else was hurting too badly."
 **中文理解**：Hazel 明白自己必须从这片狼藉里爬起来、离开；她快速清点了一遍身体，发现除了满身的仙人掌刺和断掉的手臂，其他地方疼得还不算太厉害。
 **关键词**：I REALLY NEEDED TO / get myself up and out of this mess / quick body inventory / cactus needles / broken arm / nothing else was hurting too badly
-**为什么这样写**：开篇不先喊疼，而把“必须脱身”放在最前面，让意志先于身体行动。“quick body inventory”像清点装备一样清点自己，冷静的比喻反而让断臂和仙人掌刺显得更具体；“minus ... nothing else”是一道自我安慰式的减法，仿佛划掉最坏的两项，剩下的就能忍受。这也定下了她此后反复尝试起身时的基调：她不是不疼，而是先强迫自己把疼放到一边。
+**为什么这样写**：开篇不先喊疼，而把“必须脱身”放在最前面，让意志先于身体行动。“quick body inventory”像清点装备一样清点自己，冷静的比喻反而让断臂和仙人掌刺显得更具体；“minus the cactus needles and the broken arm, nothing else”是一道自我安慰式的减法，仿佛划掉最坏的两项，剩下的就能忍受。这也定下了她此后反复尝试起身时的基调：她不是不疼，而是先强迫自己把疼放到一边。
 **读者视角提示**：注意“nothing else was hurting too badly”说的是疼痛的轻重，不是伤势的轻重。断臂和仙人掌刺被她列成例外，说明这两样已经占满她的注意力；读者应把她接下来的每个动作都看成在这种伤势下的硬撑，而不是恢复。
 
 > **原句 2:** "I found the item next to my head. It was a camera, something like a GoPro. It wasn’t like the camera I’d had. This one was beefier, but it was also probably attached to an app."

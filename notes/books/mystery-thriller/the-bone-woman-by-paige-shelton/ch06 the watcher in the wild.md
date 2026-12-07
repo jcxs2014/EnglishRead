@@ -28,7 +28,7 @@ modified: "2026-12-06"
 > **原句 3:** "I had no idea why he’d landed in that tree just over a year ago, and I didn’t understand why he kept coming back. I saw him three times a week, at least. When I wasn’t out on the patio, he’d hoot to get my attention."
 **中文理解**：Hazel 不知道这只猫头鹰为什么在一年多前落到那棵树上，也不明白它为什么总回来；她至少每周见它三次，而当她不在露台时，它会鸣叫来引起她的注意。
 **关键词**：landed / kept coming back / three times a week / hoot / attention
-**为什么这样写**：两个“I had no idea / didn’t understand”先把这段关系写成谜，随后用“at least three times a week”把它落成稳定的日常。野生动物不按人的时间表来访，而 Jack 的固定出现让 Hazel 的独居生活有了可预期的陪伴；“hoot to get my attention”更把这层亲近写成一个主动的小动作，不需要解释，读者也能感到她正被某个生命惦记着。
+**为什么这样写**：两个否定“I had no idea”“I didn’t understand”先把这段关系写成谜，随后用“three times a week, at least”把它落成稳定的日常。野生动物不按人的时间表来访，而 Jack 的固定出现让 Hazel 的独居生活有了可预期的陪伴；“hoot to get my attention”更把这层亲近写成一个主动的小动作，不需要解释，读者也能感到她正被某个生命惦记着。
 **读者视角提示**：Jack 不是临时出现的道具，它有一年多的来访史和固定频率。留心 Hazel 对它说话的方式：她把它当成能听懂自己的对象，下一块那句低声的问题因此显得自然。
 
 > **原句 4:** "“Seriously, what do you think is going on out there, Jack?” I asked, and then I lowered my voice and whispered the question I always asked him, “Have you seen my father?”"

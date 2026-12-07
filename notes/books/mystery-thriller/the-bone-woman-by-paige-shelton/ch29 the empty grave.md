@@ -52,7 +52,7 @@ modified: "2026-12-07"
 > **原句 7:** "It took some courage to speak the words. I didn’t like the thoughts I was having. I didn’t want them to be true, but we were after the truth, and there was simply no other way to get to it but saying all the words."
 **中文理解**：说出这些话需要一些勇气。Hazel 不喜欢自己正在想的念头；她不愿它们是真的，可他们追寻的是真相，除了把话全部说出来，根本没有别的办法。
 **关键词**：took some courage / didn’t like the thoughts / didn’t want them to be true / after the truth / saying all the words
-**为什么这样写**：这一段全写说出口之前的阻力：“courage”“didn’t like”“didn’t want them to be true”层层加码，说明她要说的不是普通推断，而是会伤到自己的可能。“we were after the truth”把私人恐惧压回调查伦理，“no other way ... but saying all the words”则给出她最终开口的理由。句子节奏从犹豫走向决断，为下一句的短答蓄力。
+**为什么这样写**：这一段全写说出口之前的阻力：“courage”“didn’t like”“didn’t want them to be true”层层加码，说明她要说的不是普通推断，而是会伤到自己的可能。“we were after the truth”把私人恐惧压回调查伦理，“no other way to get to it but saying all the words”则给出她最终开口的理由。句子节奏从犹豫走向决断，为下一句的短答蓄力。
 **读者视角提示**：注意她不是在陈述案情，而是在跟自己的恐惧讨价还价。“didn’t want them to be true”说明她很希望这些念头是假的；记住这份抗拒，下一句才会那么短、那么重。
 
 > **原句 8:** "Finally, I said, “Or mine did.”"

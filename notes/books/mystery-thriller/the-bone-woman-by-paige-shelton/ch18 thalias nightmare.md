@@ -47,7 +47,7 @@ modified: "2026-12-06"
 **中文理解**：她说，是的，那个女人尖叫了，而她们跑不了。“run”这个词是哽咽着说出来的。那扇该死的门锁着，她们也不想翻墙跑进 The Wild。
 **关键词**：she screamed / couldn’t run / choked / door was locked / jump over the wall / The Wild
 **为什么这样写**：引语里保留了一处说话中的停顿，它把 Thalia 拉回当时被锁住的身体感受。门锁和“The Wild”是双重屏障：一边是进不去的屋，一边是不能跑的荒野。一个女人的尖叫被留在屋里，两个孩子被留在门外，这个画面解释了几十年后她为什么还记得每个细节。
-**读者视角提示**：注意她说的是“we couldn’t run”，不是“we didn’t run”；锁门和荒野让逃跑变成不可能。这里的恐惧不是听来的，而是她亲身的记忆。
+**读者视角提示**：注意她说的是“we couldn’t run”，不是相反的说法；锁门和荒野让逃跑变成不可能。这里的恐惧不是听来的，而是她亲身的记忆。
 
 > **原句 7:** "His main target of course had been Hazel Dylan. And he still hadn’t killed her. He could have, but he’d been too curious to get to know her, hoped for more answers before he finished all he needed to do."
 **中文理解**：他当然主要的目标一直是 Hazel Dylan，而他还没有杀她。他本来可以下手，但他太好奇、想先了解她，希望在完成所有事之前得到更多答案。

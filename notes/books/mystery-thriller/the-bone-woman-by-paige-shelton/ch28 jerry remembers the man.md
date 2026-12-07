@@ -22,13 +22,13 @@ modified: "2026-12-07"
 > **原句 2:** "He looked great, back to his normal scruffy self. He didn’t even appear to be as skinny as I thought he’d seemed when we found him. His color was good—that same old leather tan he’d built up over the years was back."
 **中文理解**：Jerry 看起来很好，恢复了平常那副邋遢样子；他不再像刚被发现时那样瘦，脸色也不错——多年晒出来的皮革色又回到他身上。
 **关键词**：looked great / normal scruffy self / skinny / color was good / leather tan / back
-**为什么这样写**：这段全从 Hazel 的眼睛看过去，用“looked great”和“normal”把 Jerry 从受害者还原成她熟悉的那个老人。体重、脸色、晒痕三层对比都围绕“恢复”，尤其“leather tan ... was back”让时间感回到他身上：他不是刚脱险的病人，而是重新长回自己。轻松的笔触也为后面他混乱的证词留出反差。
+**为什么这样写**：这段全从 Hazel 的眼睛看过去，用“looked great”和“normal”把 Jerry 从受害者还原成她熟悉的那个老人。体重、脸色、晒痕三层对比都围绕“恢复”，尤其“leather tan he’d built up over the years was back”让时间感回到他身上：他不是刚脱险的病人，而是重新长回自己。轻松的笔触也为后面他混乱的证词留出反差。
 **读者视角提示**：注意她判断的是外表，不是病情；反复出现的“normal”是她给自己的安慰。记住这份宽慰，章末“如果他没有挺过来”的后怕正从这里反扣回来。
 
 > **原句 3:** "I think I saw a man. He had bones. I don’t think he was happy to see me. He could have hit me, but maybe I tripped and fell as I was walking toward him. That’s all I remember."
 **中文理解**：Jerry 觉得自己好像看见一个男人，那人带着骨头，见到他并不高兴。对方可能打了他，但也可能是他自己走过去时绊倒的；他就只记得这些。
-**关键词**：saw a man / He had bones / not happy to see me / could have hit me / tripped and fell / all I remember
-**为什么这样写**：整段用“I think”开头，让最重要的证词从一开始就站不稳。“He had bones”是唯一具体的物证，“not happy to see me”却只是情绪判断；紧接着把“被打”与“自己摔倒”并列，说明 Jerry 自己也在替对方找解释。读者只能和 Hazel 一起掂量：他见到的是凶手，还是受伤后的幻觉？
+**关键词**：saw a man / He had bones / happy to see me / could have hit me / tripped and fell / all I remember
+**为什么这样写**：整段用“I think”开头，让最重要的证词从一开始就站不稳。“He had bones”是唯一具体的物证，“happy to see me”却只是情绪判断；紧接着把“被打”与“自己摔倒”并列，说明 Jerry 自己也在替对方找解释。读者只能和 Hazel 一起掂量：他见到的是凶手，还是受伤后的幻觉？
 **读者视角提示**：注意“could have hit me, but maybe I tripped”里的让步：他先怀疑别人，马上又怀疑自己。这个摇摆是本章最重要的不确定点，后面所有关于“那个人”的描述都要带着这层折扣来读。
 
 > **原句 4:** "I don’t know. Baseball hat. Sunglasses. Medium build, white. Not even a little bit of a tan. … But I can’t be sure of any of it. Like I said, maybe I dreamed it."

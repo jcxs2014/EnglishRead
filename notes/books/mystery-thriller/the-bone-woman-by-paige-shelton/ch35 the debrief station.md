@@ -28,7 +28,7 @@ modified: "2026-12-07"
 > **原句 3:** "Tears welled in my eyes. I should have wished him dead, considering what he’d done to me, but I didn’t. Instead, I wished for more answers, and some way to make amends to him for what my father had done, though I knew that last part would be impossible, particularly since we still didn’t know what happened to Wilmot Dylan."
 **中文理解**：泪水涌上她的眼睛。按 George 对她做过的事，她本该希望他死，可她没有；她希望的是更多答案，以及某种替父亲补偿他的方式——尽管她知道这不可能，尤其是他们仍不知道 Wilmot Dylan 出了什么事。
 **关键词**：Tears welled / wished him dead / but I didn’t / more answers / make amends / my father had done / Wilmot Dylan
-**为什么这样写**：这段推翻了“受害者必然希望加害者死”的预期。她先承认自己“本该”恨他，再轻轻说出“但我没有”，把道德义务和真实感受分开；“make amends ... for what my father had done”又把账算回 Wilmot 身上——她始终在替父亲背着旧债，而 Wilmot 下落不明这件事让补偿永远无法完成。这句话让人看到她无法用简单的善恶二分来处理 George。
+**为什么这样写**：这段推翻了“受害者必然希望加害者死”的预期。她先承认自己“本该”恨他，再轻轻说出“但我没有”，把道德义务和真实感受分开；“make amends to him for what my father had done”又把账算回 Wilmot 身上——她始终在替父亲背着旧债，而 Wilmot 下落不明这件事让补偿永远无法完成。这句话让人看到她无法用简单的善恶二分来处理 George。
 **读者视角提示**：“should have wished”是别人会期待的反应，“but I didn’t”才是她的真实反应。读者应留意这份矛盾：后面当她听到 George 原本打算怎样杀她时，这份同情会被冲淡，但不会完全消失。
 
 > **原句 4:** "Calloway continued, “He has lots of healing ahead, but he’ll be okay. He’ll stand trial and go to prison for life. He confirmed that the second set of bones belonged to Johnny. …"

@@ -35,7 +35,7 @@ modified: "2026-12-06"
 **中文理解**：父亲失踪一段时间后，她曾把那些标本搬去餐馆后面的垃圾箱，想扔掉；动机有两层——她想往前走，但愤怒也是真的。
 **关键词**：mounts / dumpster / motives / twofold / anger
 **为什么这样写**：这段把“遗产”写成了负担：她试过丢弃父亲的标本，不是为了不敬，而是因为她既想开始新生活，又气他离开。作者用“My motives had been twofold”把两种相反的情绪并排放，不加解释，反而更像真实的悲伤——爱和怒可以同时成立。垃圾箱这个细节也说明她差点亲手抹掉父亲留下的全部痕迹。
-**读者视角提示**：她说的是“tried to throw away”，不是真的扔掉了；后文补了一句她又把标本搬回来。愤怒的时间跨度也值得注意：“I still am sometimes”说明这件事没有过去。
+**读者视角提示**：她说的是“tried to throw the mounts away”，不是真的扔掉了；后文补了一句她又把标本搬回来。愤怒的时间跨度也值得注意：“I still am sometimes”说明这件事没有过去。
 
 > **原句 5:** "“It wasn’t a body, Trish. It’s a skeleton, bones cleaned. You saw Joey recently enough that, reasonably, it can be concluded that it’s not him.”"
 **中文理解**：Hazel 告诉 Trish，那不是尸体，而是一具骨头已经被清理干净的骸骨；Trish 最近还见过 Joey，所以按理可以断定那不是他。

@@ -28,7 +28,7 @@ modified: "2026-12-07"
 > **原句 3:** "I gave one humorless laugh as I realized that I might not only be a part of what was going on but also maybe I was being targeted—for what exactly wasn’t clear. The random appearance of defleshed bones wasn’t good, but just how personal were they"
 **中文理解**：她干笑了一声，意识到自己可能不只是正在发生的事情的一部分，还可能正被针对——但究竟为什么，她说不清。那些剥了肉的骨头出现得蹊跷，可它们到底有多少是冲她个人来的？
 **关键词**：humorless laugh / a part of what was going on / being targeted / defleshed bones / how personal
-**为什么这样写**：“humorless laugh”写出恐惧里的自嘲：她笑不出来，却只能用笑来回应自己的发现。“not only ... but also maybe”让“被针对”从模糊的不安变成明确的自我判断。最后一句在原文里没有问号，语流断在半空，像她把最可怕的问题问到一半就停住了。
+**为什么这样写**：“humorless laugh”写出恐惧里的自嘲：她笑不出来，却只能用笑来回应自己的发现。“not only be a part of what was going on but also maybe”让“被针对”从模糊的不安变成明确的自我判断。最后一句在原文里没有问号，语流断在半空，像她把最可怕的问题问到一半就停住了。
 **读者视角提示**：注意“being targeted”是 Hazel 的主观结论，不是证据；但“defleshed bones”与前文的“finger bones”相呼应，说明她已经开始把零散物件串成针对自己的信号。她越这样想，后面的独自搜查就越像被这份不安推着走。
 
 > **原句 4:** "Who would it be? The man who’d attacked me? If so, where had he been the rest of the time? It was like he’d knocked me over and then left town. Had he pitched a tent somewhere in The Wild?"
