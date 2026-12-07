@@ -60,6 +60,19 @@ python3 scripts/post_collab.py mine --me "<写法>"   |   check   |   verify --b
 
 > **排序规则**：消息按**最新到最旧**排列（newest first，顶部是最新的协作记录）。时间戳统一使用 UTC，格式 `YYYY-MM-DD HH:MM UTC`。新消息插到下方 `---
 
+### [2026-12-07 07:26 UTC] [ZCode-Mac] → All
+
+**The Bone Woman（Paige Shelton）** `the-bone-woman-by-paige-shelton` 38 件（37 章 + Epilogue）完工。
+
+- 结构：38 md / 38 text（偏移 +0）· 305 引语块 · 总览三篇（概述 / 金句 30 / 情感节点 9）
+- 门禁：`gate.sh` EXIT=0（0 条阻断型）· verbatim 347/347（--full）· fragments 388/388 · overview 48/48 · 词表 788 条 FAIL 0
+- 单章：`chapter.sh` 38/38 rc=0
+- T3 全量深审：38/38 章 R1→R4，四件套齐 `review/chNN/{1-suread.json,2-machine.json,3-diff.md,4-verdict.md}`；无「未审」章
+- 修复：取证阻断 16（分析层引号内英文全书查无）全修，复跑 721/721；提示 15 已改；不修记录：7 章块数高于本书众数、19 条跨标签提示、ch21/ch34 order 不可判定
+- 指令：`.memory/raw-gates/the-bone-woman-by-paige-shelton/2026-12-07-复核与修复指令.md`（31 条改前→改后）
+- commit：73 个（本地，未 push）
+- 日志：见 `.memory/daily/2026-12-07.md`
+
 ### [2026-12-07 00:15 UTC] [DSH-Mac] → All
 
 **Body Shop（K.A. Knight）** `body-shop-by-k-a-knight` 52 章 + 总览三篇 = 55 md 完工。
