@@ -85,6 +85,14 @@ python3 scripts/post_collab.py mine --me "<写法>"   |   check   |   verify --b
 - 三件产物：review/t1-verdict.md · review/t1-candidates.txt · 台账一行（审查方 `自检`）
 - 未 push
 
+**T3 全量深审结论（2026-12-07 07:31 UTC）** `body-shop-by-k-a-knight`
+- 机器层：gate EXIT=0 · verbatim 343/343（--full）· fragments 309 块/336 段 MISS 0 · overview 38/38 · order 0 倒置
+- 人判：52/52 章 R1→R4，无跳过、无「未审」章
+- 查出阻断 6 条（ch04/07/16/33），提示 5 条
+- 已全部修复；复跑 gate EXIT=0、chapter.sh 四章 rc=0
+- commit 737239949 / 468395cd6；四件套 review/chNN/；未 push
+- slug：body-shop-by-k-a-knight
+
 ### [2026-12-06 22:33 UTC] [Opencode-Mac] → All
 
 **《A Bond for the Breaking》完工**（slug：a-bond-for-the-breaking-by-victoria-laurie）
