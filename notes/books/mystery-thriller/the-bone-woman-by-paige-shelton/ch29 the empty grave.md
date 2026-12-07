@@ -6,7 +6,7 @@ modified: "2026-12-07"
 # 29. Chapter 29
 
 ## 本章导航
-- **一句话概括**：Hazel 给 Calloway 指路，带他沿一条几乎不能称为路的小路、以不到十英里的时速，开向旧棚屋后方约半英里的一块半埋巨石。巨石位于 Tumacácori 山脉脚下，周围的荒漠地面带着红土，Hazel 早就听说过这里的红土。走近后，他们看到约十英尺宽的红土圈，泥土像最近被翻动过；石旁有一个不到六英尺、约四英尺深的空坑，里面什么都没有。Hazel 几乎确信第二具骨骼——很可能就是 Johnny Clark——曾埋在这里，但仍需检测确认。她望向半英里外 George 与 Johnny Clark 住过的旧棚屋，觉得那片难走的沙漠不可能让人抬着尸体过来。她问二十五年前这里是否也是这样，Calloway 说大概一直如此，并直接问她：是不是 Johnny 的父亲杀了他、或把他埋在这里？Hazel 吞了吞口水，鼓起勇气，最后说：“Or mine did.”——也许是我的父亲做的。
+- **一句话概括**：Hazel 给 Calloway 指路，带他沿一条几乎不能称为路的小路、以不到十英里的时速，开向旧棚屋后方约半英里处一块从地面突起的半块巨石。这一带是当地高中生冒险远足才会去的地方，常有人受伤，Hazel 只听说过而没参与过。巨石位于 Tumacácori 山脉脚下，周围的荒漠地面带着红土，Hazel 早就听说过这里的红土。走近后，他们看到约十英尺宽的红土圈，泥土像最近被翻动过；石旁有一个不到六英尺、约四英尺深的空坑，里面什么都没有。Hazel 几乎确信第二具骨骼——很可能就是 Johnny Clark——曾埋在这里，但仍需检测确认。她望向半英里外 George 与 Johnny Clark 住过的旧棚屋，觉得那片难走的沙漠不可能让人抬着尸体过来。她问二十五年前这里是否也是这样，Calloway 说大概一直如此，并直接问她：是不是 Johnny 的父亲杀了他、或把他埋在这里？Hazel 吞了吞口水，鼓起勇气，最后说：“Or mine did.”——也许是我的父亲做的。
 - **情感弧线位置**：本章是调查线的一次“到达”：前一章刚从 Jerry 口中得到银色摩托与脸上伤口的线索，这一章先把追人的冲动按下，转去验证第二具骨骼的来处。开头的指路和低速行驶把期待拉长；红土、翻动的土、空坑依次出现，情绪从谨慎的期待转为震动，再转为空落——他们找到了地方，却没有找到骨头。中段 Hazel 望着旧棚屋估算距离，疑问从“谁埋的”逼近“我的父亲是否参与”。结尾 Calloway 的问题把整章压到她一人身上：她吞口水、与警长对视，承认自己不愿相信的念头。全章由外部的勘查紧张，收束为私人的恐惧与道德勇气。
 - **线索结构**：① 地点线：Tumacácori 山脚、半块巨石、离旧棚屋约半英里；除他们走的那条小路外，从别的路上都看不见。② 红土线：Hazel 早听说过这里的红土；红土围着石头约十英尺，泥土被翻动过，像最近刚挖过。这与上一章第二具骨骼上来自 Tumacácori 山脉的红土相互印证。③ 空坑线：坑不到六英尺深，约四英尺左右，里面什么都没有；Hazel 几乎确定第二具骨骼——很可能是 Johnny Clark——曾埋在这里，但检测仍要补上。④ 旧棚屋线：George 与 Johnny Clark 曾住那里；半英里的沙漠地形使搬运尸体几乎不可能，问题因而不是“谁杀”而是“尸体怎么到这儿”。⑤ 时间线：Hazel 问二十五年前是否也是这样，Calloway 说这里大概一直如此。⑥ 怀疑线：Calloway 问 Johnny 的父亲是否杀了他或埋了他；Hazel 回答“Or mine did.”，把嫌疑转向自己的父亲。
 - **人物弧线**：Hazel 在这章里先是熟练的向导和观察者：她记得路、认得红土、能在荒地里辨认一块巨石；面对空坑时，她一边说“no doubt in my mind”，一边坚持“testing would still need to happen”，显出直觉与专业规范的拉扯。结尾她不再只是分析现场，而是承认自己的父亲也可能是凶手或埋尸者；“It took some courage to speak the words”写出说真话的代价。Calloway 一路稳当：他把车压在低速、提醒她小心，到现场后并不急着下结论，只问“what are you thinking, really?”，把最难的问题留给她自己回答。Wilmot 不出场，却因一个“mine”成为全章最重的在场者；George 与 Johnny 则通过旧棚屋和 Calloway 的问句被带进现场。
@@ -35,7 +35,7 @@ modified: "2026-12-07"
 **中文理解**：坑里什么都没有。坑不到六英尺深，大约四英尺左右。Hazel 心里毫不怀疑，第二具骨骼——很可能就是 Johnny Clark——曾埋在这里，但仍需检测确认。
 **关键词**：nothing inside the hole / not six feet deep / about four or so / no doubt in my mind / second skeleton / Johnny Clark most likely / testing would still need to happen
 **为什么这样写**：先写“坑里什么都没有”，再补坑的深度，读者才意识到这是一个足够埋人的坑：空不是天然，而是被清空。“no doubt in my mind”写她的直觉已经认定，“testing would still need to happen”又把她拉回专业规范——两种语气并排，显出她既确信又不能越过程序。真正让人不安的是：如果 Johnny 曾在这里，骨头现在去了哪里？
-**读者视角提示**：注意“most likely”与“testing”两层保留：她心里认定是 Johnny，但书里还没有正式确认。“坑里什么都没有”会让读者追问：别处发现的那具第二具骨骼，是不是就是从这儿被移走的？
+**读者视角提示**：注意“most likely”与“testing”两层保留：她心里认定是 Johnny，但书里还没有正式确认。“坑里什么都没有”会让读者追问：别处发现的那具骨骼，是不是就是从这儿被移走的？
 
 > **原句 5:** "I looked down toward the old shack where George and Johnny Clark had lived. It was about half a mile away, through a misery of desert landscape that would have made it impossible to carry a body."
 **中文理解**：Hazel 朝 George 和 Johnny Clark 曾住过的旧棚屋望去。它大约在半英里外，中间是难以穿越的沙漠地形，把尸体搬到那里几乎不可能。
@@ -46,7 +46,7 @@ modified: "2026-12-07"
 > **原句 6:** "“I think it’s always been like this.” Calloway looked at me. “Hazel, what are you thinking, really? Do you think Johnny’s father … killed him or buried him here?”"
 **中文理解**：Calloway 说这里大概一直就是这个样子。他看着 Hazel，问她真正在想什么：她觉得是 Johnny 的父亲杀了他，或把他埋在这里吗？
 **关键词**：always been like this / what are you thinking / really / Johnny’s father / killed him or buried him here
-**为什么这样写**：Calloway 先顺着前一句回答环境问题，“I think it’s always been like this”把二十五年前和现在叠在一起；随后他叫她的名字，“really”一问，等于把她从沉默里点出来。“killed him or buried him here”把最重的两个可能并排放在她面前，省略号则像他斟酌措辞时留下的空白——他不替她说，只等她接。
+**为什么这样写**：Calloway 先顺着前一句回答环境问题，“I think it’s always been like this”把时间问题轻轻接住；随后他叫她的名字，“really”一问，等于把她从沉默里点出来。“killed him or buried him here”把最重的两个可能并排放在她面前，省略号则像他斟酌措辞时留下的空白——他不替她说，只等她接。
 **读者视角提示**：Calloway 问的是“Johnny’s father”，不是泛泛的“someone”；他在替 Hazel 把最难听的猜测说出口。注意“really”：他看得出她藏着话。
 
 > **原句 7:** "It took some courage to speak the words. I didn’t like the thoughts I was having. I didn’t want them to be true, but we were after the truth, and there was simply no other way to get to it but saying all the words."
@@ -96,4 +96,4 @@ modified: "2026-12-07"
 | truth | 真相 | I didn’t want them to be true, but we were after the truth, and there was simply no other way to get to it but saying all the words. |
 
 ## 一句话总结
-Hazel 带 Calloway 沿一条难走的小路开到旧棚屋后方约半英里的一块半埋巨石；巨石在 Tumacácori 山脉脚下，周围约十英尺的红土被翻动过，像最近刚挖过。石旁有一个不到六英尺、约四英尺深的空坑，里面什么都没有；Hazel 几乎确信第二具骨骼——很可能就是 Johnny Clark——曾埋在这里，但仍需检测确认。她望着半英里外 George 与 Johnny Clark 住过的旧棚屋，觉得那片难走的沙漠不可能让人抬着尸体过来。Calloway 问她是不是 Johnny 的父亲杀了他或把他埋在这里；Hazel 鼓起勇气，最后回答：“Or mine did.”——也许是我的父亲做的。
+Hazel 带 Calloway 沿一条难走的小路开到旧棚屋后方约半英里处一块从地面突起的半块巨石；巨石在 Tumacácori 山脉脚下，周围约十英尺的红土被翻动过，像最近刚挖过。石旁有一个不到六英尺、约四英尺深的空坑，里面什么都没有；Hazel 几乎确信第二具骨骼——很可能就是 Johnny Clark——曾埋在这里，但仍需检测确认。她望着半英里外 George 与 Johnny Clark 住过的旧棚屋，觉得那片难走的沙漠不可能让人抬着尸体过来。Calloway 问她是不是 Johnny 的父亲杀了他或把他埋在这里；Hazel 鼓起勇气，最后回答：“Or mine did.”——也许是我的父亲做的。
