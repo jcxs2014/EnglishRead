@@ -95,7 +95,9 @@ modified: "2026-12-09"
 
 **读者视角提示**：这不是无知的甜蜜，是清醒的共谋；后文她会为「不问」付出代价。
 
-> **原句 8:** "Afterward I lie on him because he is the only thing in this house I can put my head on. He is cold and I am hot, and neither of us fixes it. His hand moves in my hair, once."
+> **原句 8:** "Afterward I lie on him because he is the only thing in this house I can put my head on. He is cold and I am hot, and neither of us fixes it.
+>
+> His hand moves in my hair, once."
 
 **中文理解**：事后我躺在他身上，因为在这栋房子里，他是我唯一能把头靠上去的东西。他冷，我热，我们谁也没有去改变它。他的手在我头发里动了一下。
 
@@ -105,7 +107,21 @@ modified: "2026-12-09"
 
 **读者视角提示**：这个「once」在 ch04 出现过（「His hand moves in my hair. Once.」）；作者用它标记「同一件事又发生了一次」。
 
-> **原句 9:** "I lie in a bed in a house on four miles of water, in the dark, with my whole body humming and the smell of rain on stone in the sheets, and I do not say one word out loud. I sleep like a stone."
+> **原句 9:** "“Tell me when to come back,” he says.
+>
+> “In two nights,” I say. “Not tomorrow. The night after.”
+>
+> “And if the bell goes, the bell goes. I’m not an idiot.”"
+
+**中文理解**：「告诉我什么时候回来。」他说。「两夜后，」我说，「不是明天，是后天夜里。」「钟响就响，我不是傻子。」
+
+**关键词**：Tell me when to come back / In two nights / Not tomorrow / if the bell goes
+
+**为什么这样写**：她把下一次的主动权留在自己手里：两夜、不是明天、钟响就响。三句都是短答，却在给这段关系定节奏——她不是被动等召见，她在排班。这也解释了她为什么在 ch11 会为「明天」脱口而出而生气。
+
+**读者视角提示**：这条「两夜后」的约定在 ch11 被她自己打破（她说「明天」），是后文冲突的引线。
+
+> **原句 10:** "I lie in a bed in a house on four miles of water, in the dark, with my whole body humming and the smell of rain on stone in the sheets, and I do not say one word out loud. I sleep like a stone."
 
 **中文理解**：我躺在一栋房子里、躺在四英里的水上，在黑暗里，全身嗡鸣，床单上有雨中石头的气味；我一个字的声都没出。我睡得像块石头。
 

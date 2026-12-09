@@ -4,76 +4,52 @@
  "text": "notes/books/novels/bought-by-the-ankou-by-lia-frost/text/ch09_enora.txt",
  "facts": [
   {
-   "fact": "敲门者不是 Malo（Malo 敲门像在宣布事实）；她已躺黑一小时，毯子还挂在门上，耳朵一直在工作",
-   "anchor": "It is not Malo at my door",
+   "fact": "敲门的不是 Malo——Malo 敲门像在陈述一个事实。",
+   "anchor": "It is not Malo at my door. Malo knocks like a man announcing a fact.",
    "start": 19,
-   "end": 44
+   "end": 87
   },
   {
-   "fact": "门外是金面具、灰外套，堵住走廊；他说「你昨夜没睡」；声音穿过两英尺空气停住，她全身像被踢响的钟",
-   "anchor": "Gold mask. Grey coat. Filling the corridor",
-   "start": 352,
-   "end": 394
-  },
-  {
-   "fact": "她立刻知道是他：在鱼市拍卖台上、在登记处他亲口说「不是」时她就知道",
-   "anchor": "I knew on the fish market floor",
-   "start": 655,
-   "end": 686
-  },
-  {
-   "fact": "她站在门口看着面具，想到说出他名字（Riwal）之后会怎样：他摘下面具",
-   "anchor": "I stand in the doorway with the cold coming up through my feet",
-   "start": 1069,
-   "end": 1131
-  },
-  {
-   "fact": "她定规矩：不提名字、不谈白天发生的事、双方都不许提问；他问「为什么」，她说「那是问题」",
-   "anchor": "No names. Not yours, not mine",
+   "fact": "恩诺拉定下规矩：不许提名字，白天发生的事不许说。",
+   "anchor": "No names. Not yours, not mine. Nothing gets said about what happens in daylight.",
    "start": 1931,
-   "end": 1960
+   "end": 2011
   },
   {
-   "fact": "她把手按在他外套下的胸口，没有心跳，她不在乎；感到他在决定，随后长呼一口气不再问",
-   "anchor": "no heartbeat under it and I do not care",
-   "start": 2218,
-   "end": 2257
+   "fact": "她把手放在他外套下的胸口，底下没有心跳，她不在乎。",
+   "anchor": "I put my hand on his chest, over the coat, and there is no heartbeat under it",
+   "start": 2162,
+   "end": 2239
   },
   {
-   "fact": "脱衣时他身侧那道长接缝仍在；她按上去，他像上次一样迅速抓住她手腕；她说「有几样东西我记得」",
-   "anchor": "the long seam is there on his side",
-   "start": 2947,
-   "end": 2981
+   "fact": "她替他脱靴子，两个人一起弄还翻倒了一阵。",
+   "anchor": "I get his boots off, which takes both of us and a certain amount of falling about",
+   "start": 3753,
+   "end": 3834
   },
   {
-   "fact": "她把手平贴在他嘴上：他不能说话，就不能告诉她真话，她也听不出声调，这样能拥有到天亮",
-   "anchor": "If he cannot talk, he cannot tell me anything true",
-   "start": 3503,
-   "end": 3553
+   "fact": "她说跟他不需要说话的声音，声音是给有人的房间的。",
+   "anchor": "The noise is for rooms with people in them.",
+   "start": 7890,
+   "end": 7933
   },
   {
-   "fact": "事后她躺在他身上；他手在她发间动了一下，和计数室那次一样",
-   "anchor": "His hand moves in my hair, once",
-   "start": 7520,
-   "end": 7551
-  },
-  {
-   "fact": "她说「我不需要跟你说话的那些噪音；噪音是给有人的房间的」",
-   "anchor": "I don’t need the noise with you",
-   "start": 7848,
-   "end": 7879
-  },
-  {
-   "fact": "门口他问「告诉我什么时候回来」；她答「两夜后，不是明天，是后天」；铃响就响，「我不是白痴」",
+   "fact": "他临走停在门口，让她说什么时候再来。",
    "anchor": "Tell me when to come back",
    "start": 8027,
    "end": 8052
   },
   {
-   "fact": "她躺在水中央四英里的房子里，全身嗡鸣，床单上有雨中石头的气味，一字未说，睡得像块石头",
-   "anchor": "the smell of rain on stone in the sheets",
-   "start": 8523,
-   "end": 8563
+   "fact": "她答两夜之后，不是明天，是后天夜里。",
+   "anchor": "Not tomorrow. The night after.",
+   "start": 8304,
+   "end": 8334
+  },
+  {
+   "fact": "她说钟响就响，她不是傻子。",
+   "anchor": "And if the bell goes, the bell goes.",
+   "start": 8360,
+   "end": 8396
   }
  ]
 }

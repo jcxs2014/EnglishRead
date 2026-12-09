@@ -1,0 +1,55 @@
+{
+ "book": "bought-by-the-ankou-by-lia-frost",
+ "chapter": "ch09",
+ "text": "notes/books/novels/bought-by-the-ankou-by-lia-frost/text/ch09_enora.txt",
+ "facts": [
+  {
+   "fact": "敲门的不是 Malo——Malo 敲门像在陈述一个事实。",
+   "anchor": "It is not Malo at my door. Malo knocks like a man announcing a fact.",
+   "start": 19,
+   "end": 87
+  },
+  {
+   "fact": "恩诺拉定下规矩：不许提名字，白天发生的事不许说。",
+   "anchor": "No names. Not yours, not mine. Nothing gets said about what happens in daylight.",
+   "start": 1931,
+   "end": 2011
+  },
+  {
+   "fact": "她把手放在他外套下的胸口，底下没有心跳，她不在乎。",
+   "anchor": "I put my hand on his chest, over the coat, and there is no heartbeat under it",
+   "start": 2162,
+   "end": 2239
+  },
+  {
+   "fact": "她替他脱靴子，两个人一起弄还翻倒了一阵。",
+   "anchor": "I get his boots off, which takes both of us and a certain amount of falling about",
+   "start": 3753,
+   "end": 3834
+  },
+  {
+   "fact": "她说跟他不需要说话的声音，声音是给有人的房间的。",
+   "anchor": "The noise is for rooms with people in them.",
+   "start": 7890,
+   "end": 7933
+  },
+  {
+   "fact": "他临走停在门口，让她说什么时候再来。",
+   "anchor": "Tell me when to come back",
+   "start": 8027,
+   "end": 8052
+  },
+  {
+   "fact": "她答两夜之后，不是明天，是后天夜里。",
+   "anchor": "Not tomorrow. The night after.",
+   "start": 8304,
+   "end": 8334
+  },
+  {
+   "fact": "她说钟响就响，她不是傻子。",
+   "anchor": "And if the bell goes, the bell goes.",
+   "start": 8360,
+   "end": 8396
+  }
+ ]
+}
