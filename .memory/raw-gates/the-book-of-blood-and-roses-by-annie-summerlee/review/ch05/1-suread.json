@@ -1,0 +1,55 @@
+{
+ "book": "the-book-of-blood-and-roses-by-annie-summerlee",
+ "chapter": "ch05",
+ "text": "notes/books/novels/the-book-of-blood-and-roses-by-annie-summerlee/text/ch05_chapter_four.txt",
+ "facts": [
+  {
+   "fact": "Gustavsson 的警告让 Rebecca 一直冒汗；她怀疑他是否看穿自己，但至少确认《The Book of Blood and Roses》不是秘密，可以去 Kinsnet 查资料——只要别再遇到“她”。",
+   "anchor": "Professor Gustavsson’s warning has left me with a layer of sweat that doesn’t dry",
+   "start": 24,
+   "end": 105
+  },
+  {
+   "fact": "隧道里出现一名栗发、暮蓝眼睛、深红嘴唇的吸血鬼，血不在唇上而在手上，掌心与手指布满细小穿刺伤；她甜美嗓音让 Rebecca 立刻认出是图书馆五楼求咬的那个人。",
+   "anchor": "Small puncture wounds litter her palms and fingers.",
+   "start": 1684,
+   "end": 1735
+  },
+  {
+   "fact": "那名吸血鬼说隧道是为吸血鬼躲避阳光而挖，质问 Rebecca 为何在此；Rebecca 辩称有些教室在地下。",
+   "anchor": "These tunnels were carved for vampires to avoid the sun.",
+   "start": 2443,
+   "end": 2499
+  },
+  {
+   "fact": "对方手上的伤口瞬间消失；Rebecca 根据愈合速度推断她最近在喝新鲜血，而非合成血。",
+   "anchor": "I wouldn’t be surprised if she has been drinking fresh blood.",
+   "start": 3717,
+   "end": 3778
+  },
+  {
+   "fact": "Aliz Astra 坐到 Rebecca 对面，用钝铅笔、白衬衫领口敞开、白发凌乱夹着松针；她从包里取出保温瓶用金属吸管喝血，身上气味是苔藓与雨。",
+   "anchor": "she smells like moss and rain",
+   "start": 6829,
+   "end": 6858
+  },
+  {
+   "fact": "Aliz 舔掉手指上的血与 Rebecca 对视，Rebecca 觉得像被 compel；这已是 Aliz 第三次对她笑、她第三次移开目光，她决定不再回避。",
+   "anchor": "That’s the third time she’s smiled at me, and the third time I looked away.",
+   "start": 7886,
+   "end": 7961
+  },
+  {
+   "fact": "Penny 来电：Rebecca 已画了四十条隧道；Penny 说最早在 Callisto 图书馆听到那本书；她派新任务——上周四 Inverness 有一名女孩被发现半血被抽干，只需情报。",
+   "anchor": "A girl was found half drained in Inverness last Thursday",
+   "start": 9169,
+   "end": 9225
+  },
+  {
+   "fact": "她在校园村主街看到一群吸血鬼，穿着单薄西装白衬衫，脖子上系着红丝带。",
+   "anchor": "red ribbons tied around their necks",
+   "start": 9578,
+   "end": 9613
+  }
+ ]
+}

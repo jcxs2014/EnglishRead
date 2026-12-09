@@ -25,13 +25,13 @@ modified: "2026-12-09"
 
 **读者视角提示**：邮件的说法与本书发生的事严重不符；后文若有人相信官方版本，说明信息被控制。
 
-> **原句 2:** "“Why have you been waiting for me?” I ask. “I’d been hoping you’d have come by sooner, considering what happened at that little Halloween party.” ... “By eating a vampire’s heart. Wasn’t particularly tasty, though.”"
+> **原句 2:** "“Why have you been waiting for me?” I ask. “I’d been hoping you’d have come by sooner, considering what happened at that little Halloween party.”"
 
-**中文理解**：「你为什么等我？」Rebecca 问。「我还希望你早点来，考虑到那个小小的万圣节派对发生了什么。」「吃了一颗吸血鬼的心脏。味道不怎么样。」
+**中文理解**：「你为什么等我？」Rebecca 问。「我还希望你早点来，考虑到那个小小的万圣节派对发生了什么。」
 
-**关键词**：waiting for me / little Halloween party / eating a vampire’s heart / Wasn’t particularly tasty
+**关键词**：waiting for me / little Halloween party / hoping you’d have come by sooner
 
-**为什么这样写**：Nocth 把血案叫「little party」，Rebecca 用「味道不怎么样」回应，两人都在用轻描淡写处理创伤；这种冷幽默是本书结尾的基调——活下来的人用玩笑消化恐怖。
+**为什么这样写**：Nocth 把血案叫「little party」，用轻描淡写处理创伤；Rebecca 的问句则把「等待」变成审问——她不再是被动接受安排的人。
 
 **读者视角提示**：Nocth 等她，可能想确认契约/书/她的立场；下一段他会给她离开的选择。
 
@@ -75,13 +75,13 @@ modified: "2026-12-09"
 
 **读者视角提示**：Aliz 的消失不是永别；屋顶重逢会解释她去了匈牙利/手机被收。
 
-> **原句 7:** "“It was you, wasn’t it?” Ife whispers, after looking around the surrounding sofas, ensuring no one can hear her. ... “A few days ago, they had a hearing. Aliz Astra was there. She didn’t say your name, but she did admit to killing Gustavsson to protect a human.”"
+> **原句 7:** "“A few days ago, they had a hearing. Aliz Astra was there. She didn’t say your name, but she did admit to killing Gustavsson to protect a human.”"
 
-**中文理解**：「是你，对吧？」Ife 环顾四周沙发、确认没人听见后低声说。「几天前有一场听证会。Aliz Astra 在场。她没提你的名字，但承认杀 Gustavsson 是为了保护一个人类。」
+**中文理解**：「几天前有一场听证会。Aliz Astra 在场。她没提你的名字，但承认杀 Gustavsson 是为了保护一个人类。」
 
-**关键词**：It was you / a hearing / Aliz Astra was there / protect a human
+**关键词**：a hearing / Aliz Astra was there / didn’t say your name / protect a human
 
-**为什么这样写**：朋友们已经拼出真相，只差她承认；Ife 的「没提你的名字」说明 Aliz 在保护她，即使她还在生气。这个信息让 Rebecca 的愧疚与希望同时上升。
+**为什么这样写**：Ife 带来的消息把 Aliz 的选择摊开：她保护了 Rebecca，却没有说出她的名字；这个「不说」既是愤怒，也是留余地。
 
 **读者视角提示**：Aliz 在听证会上保护她，说明她并没有彻底放弃；屋顶的重逢因此有铺垫。
 
@@ -115,17 +115,27 @@ modified: "2026-12-09"
 
 **读者视角提示**：Aliz 在线可能是在看她的消息/犹豫；屋顶出现会解释这三周。
 
-> **原句 11:** "“I don’t love you,” I whisper. It’s the most honest lie I’ve ever told. ... “I don’t love you, either,” she whispers, between one kiss and the next."
+> **原句 11:** "“I don’t love you,” I whisper. It’s the most honest lie I’ve ever told."
 
-**中文理解**：「我不爱你。」她低声说——这是她说过最诚实的谎。「我也不爱你。」Aliz 在吻与吻之间低声回。
+**中文理解**：「我不爱你。」她低声说——这是她说过最诚实的谎。
 
-**关键词**：I don’t love you / the most honest lie / I don’t love you, either / between one kiss
+**关键词**：I don’t love you / the most honest lie
 
-**为什么这样写**：两人的「不爱」都是反话，但这次没有印记、没有契约，谎言成了调情与确认。重复的结构让读者知道她们终于在同一页上。
+**为什么这样写**：她把「不爱」说成「最诚实的谎」，等于用否认完成告白；这与第一次屋顶上的「我不爱你」形成镜像——那次是保护，这次是回应。
 
 **读者视角提示**：这一次的「不爱」与屋顶第一次的「不爱」形成对照；上次是保护，这次是回应。
 
-> **原句 12:** "“These three weeks have been hell. I didn’t know I was capable of missing someone this much,” she says, running her fingers through my hair. “Of loving someone this much. And it’s so much clearer now, Rebecca.”"
+> **原句 12:** "“I don’t love you, either,” she whispers, between one kiss and the next."
+
+**中文理解**：「我也不爱你。」Aliz 在吻与吻之间低声回。
+
+**关键词**：I don’t love you, either / between one kiss
+
+**为什么这样写**：Aliz 用同样的反话接受告白；「between one kiss and the next」把否认变成亲密动作的一部分。这次没有印记、没有契约，谎言成了两人都懂的暗号。
+
+**读者视角提示**：这句回答把「我不爱你」变成双向的暗号；后文无需再解释。
+
+> **原句 13:** "“These three weeks have been hell. I didn’t know I was capable of missing someone this much,” she says, running her fingers through my hair. “Of loving someone this much. And it’s so much clearer now, Rebecca.”"
 
 **中文理解**：「这三周像地狱。我不知道自己能这么想一个人，」她手指穿过 Rebecca 的头发，「能这么爱一个人。现在清楚多了，Rebecca。」
 
@@ -135,7 +145,7 @@ modified: "2026-12-09"
 
 **读者视角提示**：她说「现在清楚多了」，意味着印记消失后感情仍在；这是全书对「真爱 vs 契约」的最终回答。
 
-> **原句 13:** "“Do you want to be with me?” ... “I guess I can put up with you a little while longer,” I whisper as the wind blows, rustling her moonlit hair. I draw her closer, holding her tight. I’ll protect her. I’ll keep her safe. Safe from Callisto, safe from Penny, safe from the Vassals."
+> **原句 14:** "“Do you want to be with me?” ... “I guess I can put up with you a little while longer,” I whisper as the wind blows, rustling her moonlit hair. I draw her closer, holding her tight. I’ll protect her. I’ll keep her safe. Safe from Callisto, safe from Penny, safe from the Vassals."
 
 **中文理解**：「你想和我在一起吗？」「我想我还能忍受你一阵子。」Rebecca 在风中低声说，风吹动她被月光照亮的头发。她把她拉近、抱紧。我会保护她，让她安全——远离 Callisto、Penny、Vassals。
 

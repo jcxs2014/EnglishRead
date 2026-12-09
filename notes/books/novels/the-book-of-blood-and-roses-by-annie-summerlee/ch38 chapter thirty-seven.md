@@ -95,17 +95,27 @@ modified: "2026-12-09"
 
 **读者视角提示**：木桩留在体内，伤口无法愈合；下一段 Aliz 必须拔出它，才能救她。
 
-> **原句 9:** "“When I moved their bodies into the car, your father was already dead. Yet somehow, your mother—and I’m sure you remember the state in which she was found—she was still breathing. I told her I was a police officer and to squeeze my hand if she could hear me.” ... “She squeezed it, so then I told her what awaited you.”"
+> **原句 9:** "“When I moved their bodies into the car, your father was already dead. Yet somehow, your mother—and I’m sure you remember the state in which she was found—she was still breathing. I told her I was a police officer and to squeeze my hand if she could hear me.”"
 
-**中文理解**：「我把他们搬进车里时，你父亲已经死了。可你母亲——你肯定记得她被找到时的样子——她还在呼吸。我告诉她我是警察，如果能听见就捏我的手。」「她捏了，所以我告诉了她你未来的命运。」
+**中文理解**：「我把他们搬进车里时，你父亲已经死了。可你母亲——你肯定记得她被找到时的样子——她还在呼吸。我告诉她我是警察，如果能听见就捏我的手。」
 
-**关键词**：your father was already dead / still breathing / squeeze my hand / what awaited you
+**关键词**：your father was already dead / still breathing / a police officer / squeeze my hand
 
-**为什么这样写**：母亲「还活着」的细节把死亡从瞬间拉成过程；Gustavsson 假装警察、握手的动作是残忍的安慰。他告诉母亲 Rebecca 会被训练成猎人，等于让她在死前听见女儿的未来。
+**为什么这样写**：母亲「还活着」的细节把死亡从瞬间拉成过程；Gustavsson 假装警察、握手的动作是残忍的安慰。
 
-**读者视角提示**：这段是全书最重的暴行之一；后文 Rebecca 的复仇/原谅都要从这里出发。
+**读者视角提示**：这段是全书最重的暴行之一；下一段他会说出他告诉母亲什么。
 
-> **原句 10:** "Her silver sword cuts through the back of his head, and Gustavsson lets out a growl, eyes wide. And before he can turn into a bat, Aliz plummets the sword down onto his neck, a clean slice through it, so that his head rolls into the rosebush, and his body falls limp beside my own."
+> **原句 10:** "“She squeezed it, so then I told her what awaited you.”"
+
+**中文理解**：「她捏了，所以我告诉了她你未来的命运。」
+
+**关键词**：She squeezed it / told her / what awaited you
+
+**为什么这样写**：母亲在死前捏住陌生人的手，换来的是女儿未来的噩耗；Gustavsson 把这段回忆当成炫耀，说明他的残忍是表演性的。
+
+**读者视角提示**：他告诉母亲的具体内容在下一段；注意「awaited you」把责任推到 Rebecca 的未来上。
+
+> **原句 11:** "Her silver sword cuts through the back of his head, and Gustavsson lets out a growl, eyes wide. And before he can turn into a bat, Aliz plummets the sword down onto his neck, a clean slice through it, so that his head rolls into the rosebush, and his body falls limp beside my own."
 
 **中文理解**：她的银剑劈开他的后脑，Gustavsson 低吼、瞪大眼；他还没来得及变蝙蝠，Aliz 又把剑砍进他的脖子，干净地切断，头滚进玫瑰丛，身体瘫在 Rebecca 旁边。
 
@@ -115,7 +125,7 @@ modified: "2026-12-09"
 
 **读者视角提示**：Aliz 说过她不会杀人，现在她杀了；这个转变是她为 Rebecca 做的选择。
 
-> **原句 11:** "“Forty seconds.” Aliz’s voice is trembling. Her eyes are bright red, and I know, without looking down, that my white dress is soaked in blood."
+> **原句 12:** "“Forty seconds.” Aliz’s voice is trembling. Her eyes are bright red, and I know, without looking down, that my white dress is soaked in blood."
 
 **中文理解**：「四十秒。」Aliz 的声音在抖，眼睛亮红；Rebecca 不用低头就知道，白裙已被血浸透。
 
@@ -125,7 +135,7 @@ modified: "2026-12-09"
 
 **读者视角提示**：四十秒是这场救援的倒计时；后文若有人质疑 Aliz 的动机，这四十秒是她的答案。
 
-> **原句 12:** "“It’s gone!” she says. Aliz tilts my head up, and her eyes are bloodshot, but her irises are black. “We got rid of it, Cassie.”"
+> **原句 13:** "“It’s gone!” she says. Aliz tilts my head up, and her eyes are bloodshot, but her irises are black. “We got rid of it, Cassie.”"
 
 **中文理解**：「没了！」她说。Aliz 抬起她的头，眼睛充血，但虹膜是黑色。「我们摆脱它了，Cassie。」
 
@@ -135,7 +145,7 @@ modified: "2026-12-09"
 
 **读者视角提示**：印记没了，Aliz 的感情会不会也消失？Rebecca 的恐惧会在吻里被暂时压下。
 
-> **原句 13:** "“What’s your name?” she asks, thumb running across my cheek. “Rebecca what?” “Charity,” I reply, before she bends down, pressing her lips to mine."
+> **原句 14:** "“What’s your name?” she asks, thumb running across my cheek. “Rebecca what?” “Charity,” I reply, before she bends down, pressing her lips to mine."
 
 **中文理解**：「你叫什么名字？」她拇指擦过 Rebecca 的脸颊，「Rebecca 什么？」「Charity。」她回答，然后 Aliz 俯身吻她。
 
@@ -145,7 +155,7 @@ modified: "2026-12-09"
 
 **读者视角提示**：Aliz 知道真名后仍吻她，说明她的感情不只靠印记；但 Rebecca 仍怀疑「印记没了感情就会消失」。
 
-> **原句 14:** "Her hands tremble before she slams it down into it, and in an instant, Sven Gustavsson’s rotten existence turns into a cloud of smoke and dust."
+> **原句 15:** "Her hands tremble before she slams it down into it, and in an instant, Sven Gustavsson’s rotten existence turns into a cloud of smoke and dust."
 
 **中文理解**：她的手在发抖，然后把木桩砸进那颗心脏；一瞬间，Sven Gustavsson 腐烂的存在化成一团烟与尘。
 

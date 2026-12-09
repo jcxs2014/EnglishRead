@@ -1,0 +1,49 @@
+{
+ "book": "the-book-of-blood-and-roses-by-annie-summerlee",
+ "chapter": "ch22",
+ "text": "notes/books/novels/the-book-of-blood-and-roses-by-annie-summerlee/text/ch22_chapter_twenty_one.txt",
+ "facts": [
+  {
+   "fact": "她再次梦见 Ada 的宫殿：画中白发女人的眼睛突然转向她，红唇咬破画布、伸手出框；Aliz 在后面追她。",
+   "anchor": "her eyes snap towards mine.",
+   "start": 976,
+   "end": 1003
+  },
+  {
+   "fact": "梦里 Aliz 抓住她、她反复求咬；醒来时她泪湿、心跳、皮肤发烫，羞耻得把脸埋进枕头。",
+   "anchor": "I wake. My eyes are wet with tears",
+   "start": 2304,
+   "end": 2338
+  },
+  {
+   "fact": "她掀开帘子看到 Aliz 坐在盐线外，红眼、表情空白、一动不动地等她醒来；盐线发出蓝光挡住她。",
+   "anchor": "She’s sitting eerily still, legs folded, right at the limit of the saltward.",
+   "start": 3041,
+   "end": 3117
+  },
+  {
+   "fact": "Aliz 说她在睡梦里一直求她咬，自己只想给她想要的；Rebecca 拒绝，让她回棺材，但 Aliz 求“One sip”。",
+   "anchor": "“One sip,” she pleads.",
+   "start": 4702,
+   "end": 4724
+  },
+  {
+   "fact": "Rebecca 用猎人的力量把 Aliz 按倒、压住手腕，命令她不会咬、自己也不会求她咬。",
+   "anchor": "I don’t hide my strength.",
+   "start": 5934,
+   "end": 5959
+  },
+  {
+   "fact": "Rebecca 说“I need you to see me as a person”；Aliz 回答“Of course you’re a person... I’m the monster here, not you”，眼睛恢复黑色。",
+   "anchor": "“I need you to see me as a person,” I say",
+   "start": 7240,
+   "end": 7281
+  },
+  {
+   "fact": "Aliz 说合成血“tastes sour”，喝不下去；Rebecca 打电话给 Nocth，说 Aliz 需要 human blood。",
+   "anchor": "“It tastes sour.”",
+   "start": 8412,
+   "end": 8429
+  }
+ ]
+}

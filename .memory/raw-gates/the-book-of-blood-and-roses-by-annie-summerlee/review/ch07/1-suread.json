@@ -1,0 +1,43 @@
+{
+ "book": "the-book-of-blood-and-roses-by-annie-summerlee",
+ "chapter": "ch07",
+ "text": "notes/books/novels/the-book-of-blood-and-roses-by-annie-summerlee/text/ch07_chapter_six.txt",
+ "facts": [
+  {
+   "fact": "Aliz 说完“Having dinner”后立刻后退，摊手笑着说“Just kidding”；Rebecca 的恐惧转为愤怒，Aliz 把自己的开衫披到她身上，开衫有松针与苔藓的气味。",
+   "anchor": "“Just kidding,” Astra says.",
+   "start": 230,
+   "end": 257
+  },
+  {
+   "fact": "两人交换名字：Rebecca 报“Cassie”，Aliz 报“Aliz”；Aliz 说 Rebecca 每次看她都像想杀她，Rebecca 承认“你说对了”。",
+   "anchor": "“I don’t know your name,” she says.",
+   "start": 2526,
+   "end": 2561
+  },
+  {
+   "fact": "Aliz 提出 Rebecca 明天可搬去 Iolairean Hall，她可以帮忙搬东西、当一切没发生；Rebecca 反问“为什么是我走”，Aliz 说自己在这间房住了五年，不跟人类共享。",
+   "anchor": "I’m not sharing it with a human.",
+   "start": 3615,
+   "end": 3647
+  },
+  {
+   "fact": "Rebecca 问 Aliz 既然拥有 hunting lodge 为何不住那里；Aliz 一时语塞，清嗓子后说“这不关你的事”。",
+   "anchor": "“That’s none of your business.”",
+   "start": 3763,
+   "end": 3794
+  },
+  {
+   "fact": "Rebecca 叫她“princess”，说 Astra 家习惯要什么有什么；Aliz 抓紧纸杯发怒，说“你对我家一无所知，说话小心点”，Rebecca 回“Or what?”",
+   "anchor": "“You know nothing about my family,” she says",
+   "start": 5756,
+   "end": 5800
+  },
+  {
+   "fact": "Aliz 发现 Rebecca 手臂上的咬痕，问“What is that?”；Rebecca 遮住说“不关你的事”；Aliz 把杯里最后几滴血倒进嘴里，低声说“别太自在”，拉上隔开房间的黑帘。",
+   "anchor": "“Don’t get too comfortable,” she finally whispers",
+   "start": 6884,
+   "end": 6933
+  }
+ ]
+}

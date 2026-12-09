@@ -1,0 +1,55 @@
+{
+ "book": "the-book-of-blood-and-roses-by-annie-summerlee",
+ "chapter": "ch16",
+ "text": "notes/books/novels/the-book-of-blood-and-roses-by-annie-summerlee/text/ch16_chapter_fifteen.txt",
+ "facts": [
+  {
+   "fact": "Nocth 读出 Rebecca 的档案：17 March 生于 Wishaw, Lanarkshire，父母 Simon 与 Mairi Charity，四年前 July 被招募，现 rank Cross，Type-S 血。",
+   "anchor": "Daughter of Simon and Mairi Charity.",
+   "start": 841,
+   "end": 877
+  },
+  {
+   "fact": "Nocth 说 Penny 八年前也潜入 Tynahine，本是来杀他，后来发现与他结盟更有利；他因此是 Council 的线人。",
+   "anchor": "Penelope was sent here to kill me, but soon she realised having me as an ally was far more beneficial.",
+   "start": 2188,
+   "end": 2290
+  },
+  {
+   "fact": "他承认安排 Rebecca 与 Aliz 同住是“I couldn’t help myself”；他本人是 Astra，Aliz 的表亲，比她大五个世纪。",
+   "anchor": "Aliz Astra is my cousin, though I’m five centuries her elder.",
+   "start": 4669,
+   "end": 4730
+  },
+  {
+   "fact": "他警告未封的血契也会影响 Aliz，她会变得 erratic；她不需要 compel，Rebecca 会自己求她咬。",
+   "anchor": "She won’t need to compel you. You will ask for it.",
+   "start": 6520,
+   "end": 6570
+  },
+  {
+   "fact": "Rebecca 用银链抵住他脖子；Nocth 把手放在银上，皮肤变红起泡，随即愈合，说“I wouldn’t dream of it.”",
+   "anchor": "His skin turns red before a dozen tiny blisters form around the metal.",
+   "start": 7427,
+   "end": 7497
+  },
+  {
+   "fact": "回程 Aliz 问他说了什么；Rebecca 说“他说你会想咬我，印记会让我求你”，Aliz 回答“即使你求，我也不会。”",
+   "anchor": "“Even if you do, I won’t.”",
+   "start": 8384,
+   "end": 8410
+  },
+  {
+   "fact": "Rebecca 说“我感觉到你的獠牙在我脖子上，我们都知道你想要”；Aliz 脸红承认“是，我想咬你，但现在我知道后果”，伸手抓她的手。",
+   "anchor": "“Yes,” she says. “I wanted to bite you.",
+   "start": 8651,
+   "end": 8690
+  },
+  {
+   "fact": "Rebecca 说“Leave me alone”，并说“We aren’t friends.”；Aliz 这次让她走了。",
+   "anchor": "“We aren’t friends.”",
+   "start": 9005,
+   "end": 9025
+  }
+ ]
+}

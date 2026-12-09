@@ -125,11 +125,11 @@ modified: "2026-12-09"
 
 **读者视角提示**：Elia 要她「离开」，她却要「留下摧毁」；两人的目标一致、路径相反，后文会有冲突。
 
-> **原句 12:** "“My conditions haven’t changed,” Elia says. ... “Once the moon’s in its first quarter, I’ll take you to the library. But if you go back on your word and work for them again, I will kill you.”"
+> **原句 12:** "“Once the moon’s in its first quarter, I’ll take you to the library. But if you go back on your word and work for them again, I will kill you.”"
 
-**中文理解**：「我的条件没变，」Elia 说。「月相上弦时，我会带你去图书馆。但如果你食言、又为他们工作，我会杀了你。」
+**中文理解**：「月相上弦时，我会带你去图书馆。但如果你食言、又为他们工作，我会杀了你。」
 
-**关键词**：conditions haven’t changed / first quarter / go back on your word / I will kill you
+**关键词**：first quarter / take you to the library / go back on your word / I will kill you
 
 **为什么这样写**：Elia 把「帮助」与「威胁」放在同一段：她给钥匙，也给出死刑。这个条件让两人的同盟始终带刺，读者不会忘记她首先是 Ada 的旧爱/图书馆的守护者。
 

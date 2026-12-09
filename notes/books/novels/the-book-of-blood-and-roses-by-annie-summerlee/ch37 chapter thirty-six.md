@@ -105,11 +105,11 @@ modified: "2026-12-09"
 
 **读者视角提示**：Aliz 在关键时刻选择救 Rebecca，尽管她刚知道被骗；这个选择说明她的感情压过愤怒。
 
-> **原句 10:** "“I thought my sister was just trying to get under my skin,” Aliz says, standing over me. ... “But you really did lie about your name.”"
+> **原句 10:** "“I thought my sister was just trying to get under my skin,” Aliz says, standing over me. The silver bullet which moments ago had been burning through her side has fallen to the floor. I can’t make out her expression when I meet her dark gaze. “But you really did lie about your name.”"
 
-**中文理解**：「我以为我姐姐只是想激怒我，」Aliz 站在她上方说，「但你真的连名字都骗了我。」
+**中文理解**：「我以为我姐姐只是想激怒我，」Aliz 站在她上方说。刚才还在灼烧她侧腹的银弹已落在地上；Rebecca 对上她黑暗的目光，看不清她的表情。「但你真的连名字都骗了我。」
 
-**关键词**：get under my skin / lie about your name / standing over me
+**关键词**：get under my skin / the silver bullet / her dark gaze / lie about your name
 
 **为什么这样写**：Aliz 把 Ada 的警告与 Rebecca 的谎言并列：她曾经不信姐姐，现在不得不信。这个醒悟比任何责骂都重，因为她承认自己一直在自欺。
 

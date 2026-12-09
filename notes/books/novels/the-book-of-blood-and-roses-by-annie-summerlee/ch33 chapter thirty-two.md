@@ -45,27 +45,37 @@ modified: "2026-12-09"
 
 **读者视角提示**：Ada 说「我就想」时，指的是 Catherine Lovelace；她的 Familiar 后来杀了她。这个反讽后文会回收。
 
-> **原句 4:** "As soon as I lift it from the shelf, the book crumbles. ... “Those books are as ghostly as I am,” Ada cackles. And when the lights flicker, the endless shelves are suddenly empty, cobwebs replacing their pages."
+> **原句 4:** "“Those books are as ghostly as I am,” Ada cackles. And when the lights flicker, the endless shelves are suddenly empty, cobwebs replacing their pages."
 
-**中文理解**：她一从书架上拿起书，书就碎了。Ada 咯咯笑：「那些书和我一样是鬼魂。」灯光一闪，无尽的书架突然空了，蛛网代替了书页。
+**中文理解**：Ada 咯咯笑：「那些书和我一样是鬼魂。」灯光一闪，无尽的书架突然空了，蛛网代替了书页。
 
-**关键词**：the book crumbles / as ghostly as I am / the endless shelves empty / cobwebs
+**关键词**：as ghostly as I am / the endless shelves empty / cobwebs
 
-**为什么这样写**：书不是被藏起来，而是不存在；「crumbles」把希望变成灰尘。空书架的画面比任何台词都残酷：她们千辛万苦找到的图书馆，只是一个记忆的布景。
+**为什么这样写**：空书架的画面比任何台词都残酷：她们千辛万苦找到的图书馆，只是一个记忆的布景；「ghostly」同时指书和 Ada 自己。
 
 **读者视角提示**：Ada 说「父亲把书都烧了」；后文若书真的存在，可能在别处（她脑子里/别人的收藏）。
 
-> **原句 5:** "“To undo a Familiar’s blood contract, both the recipient and the vampire must drink the blood of an enemy, straight from an eternal fountain, beneath the light of a full moon.” ... “A vampire’s disembodied heart, free of ribs and skin!” she says. “If you both eat a heart beneath the light of a full moon, the Familiar’s contract will be erased.”"
+> **原句 5:** "“To undo a Familiar’s blood contract, both the recipient and the vampire must drink the blood of an enemy, straight from an eternal fountain, beneath the light of a full moon.”"
 
-**中文理解**：「解除 Familiar 血契，接受者与吸血鬼都必须在满月下喝敌人的血，血要来自『永恒之泉』。」「吸血鬼无肉身的心脏，没有肋骨与皮肤！」她说，「如果你们在满月下一起吃一颗心脏，契约就会消失。」
+**中文理解**：「解除 Familiar 血契，接受者与吸血鬼都必须在满月下喝敌人的血，血要来自『永恒之泉』。」
 
-**关键词**：drink the blood of an enemy / an eternal fountain / a vampire’s disembodied heart / eat a heart
+**关键词**：drink the blood of an enemy / an eternal fountain / beneath a full moon
 
-**为什么这样写**：解药被写成一道血腥食谱：敌人的血、永恒之泉、满月、吃心。Ada 的语气越兴奋，读者越毛骨悚然；「eternal fountain」的隐喻被拆成心脏，浪漫词瞬间变成器官。
+**为什么这样写**：解药被写成一道血腥食谱：敌人的血、永恒之泉、满月。Ada 的语气越兴奋，读者越毛骨悚然；「eternal fountain」这个浪漫词暂时还保留着隐喻。
+
+**读者视角提示**：「eternal fountain」是什么？下一段 Ada 会拆开这个隐喻。
+
+> **原句 6:** "“A vampire’s disembodied heart, free of ribs and skin!” she says. “If you both eat a heart beneath the light of a full moon, the Familiar’s contract will be erased.”"
+
+**中文理解**：「吸血鬼无肉身的心脏，没有肋骨与皮肤！」她说，「如果你们在满月下一起吃一颗心脏，契约就会消失。」
+
+**关键词**：a vampire’s disembodied heart / eat a heart / beneath the light of a full moon / erased
+
+**为什么这样写**：「eternal fountain」的隐喻被拆成心脏，浪漫词瞬间变成器官。Rebecca 可以杀吸血鬼取心，但 Aliz 要「吃」——这对她来说是同类相食。
 
 **读者视角提示**：Rebecca 可以杀吸血鬼取心，但 Aliz 要「吃」——这对她来说是同类相食；下一段她的沉默就是答案。
 
-> **原句 6:** "But Aliz is not like me. I wait to hear her protest, ask for a different solution, but she’s gone terribly quiet. ... “You’ve found your answer,” Elia says, the warmth with which she spoke minutes ago missing. She sounds much older for once, two thousand years slipping from her tongue."
+> **原句 7:** "But Aliz is not like me. I wait to hear her protest, ask for a different solution, but she’s gone terribly quiet. ... “You’ve found your answer,” Elia says, the warmth with which she spoke minutes ago missing. She sounds much older for once, two thousand years slipping from her tongue."
 
 **中文理解**：但 Aliz 不像她。她等着 Aliz 抗议、要求别的办法，可 Aliz 安静得可怕。Elia 说：「你们找到答案了。」她几分钟前的温度消失了，听起来老了很多——两千年的分量从舌尖滑出。
 
@@ -75,7 +85,7 @@ modified: "2026-12-09"
 
 **读者视角提示**：Aliz 的沉默是同意还是崩溃？下一章她会给出答案；Rebecca 必须决定是否让她动手。
 
-> **原句 7:** "“Oh, it’s very real,” says Ada Astra, appearing before me in a cloud of blue smoke. “But it’s all in my head.” She steps close, lowering until I feel her ice against my ear. Her voice drops to a whisper. “So you cannot ransack my collection, Blood of Callisto.”"
+> **原句 8:** "“Oh, it’s very real,” says Ada Astra, appearing before me in a cloud of blue smoke. “But it’s all in my head.” She steps close, lowering until I feel her ice against my ear. Her voice drops to a whisper. “So you cannot ransack my collection, Blood of Callisto.”"
 
 **中文理解**：「哦，它非常真实，」Ada 的鬼魂在一团蓝烟中出现，「但它全在我脑子里。」她靠近，低到我感到她耳边的冰。「所以你不能洗劫我的收藏，Callisto 之血。」
 
@@ -85,7 +95,7 @@ modified: "2026-12-09"
 
 **读者视角提示**：Ada 知道 Rebecca 的身份，却没有告诉 Aliz；这个秘密之后可能成为要挟/交易。
 
-> **原句 8:** "Aliz still hasn’t said a word since her sister’s instructions defined our joint fate. I seek out her gaze through the dimly lit tunnel, and she doesn’t meet mine."
+> **原句 9:** "Aliz still hasn’t said a word since her sister’s instructions defined our joint fate. I seek out her gaze through the dimly lit tunnel, and she doesn’t meet mine."
 
 **中文理解**：自从姐姐的话定义了她们的共同命运，Aliz 一个字都没说。Rebecca 在昏暗隧道里找她的目光，她却不肯对上。
 

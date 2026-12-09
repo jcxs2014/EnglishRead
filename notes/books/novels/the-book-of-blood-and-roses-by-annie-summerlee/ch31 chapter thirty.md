@@ -95,13 +95,13 @@ modified: "2026-12-09"
 
 **读者视角提示**：Elia 说「帮你找凶手」有把握吗？她可能知道得比说出来的多。
 
-> **原句 9:** "She’s my family. ... But can I really betray Penny? She gave my life meaning after I lost everything. But that meaning no longer makes sense. I can’t hate vampires the way she wants me to. Not anymore."
+> **原句 9:** "But can I really betray Penny? She gave my life meaning after I lost everything. But that meaning no longer makes sense. I can’t hate vampires the way she wants me to. Not anymore."
 
-**中文理解**：Penny 是她的家人。但她真的能背叛 Penny 吗？在她失去一切后，Penny 给了她生活的意义；可那个意义已经不再成立。她无法再像 Penny 希望的那样恨吸血鬼了。
+**中文理解**：但她真的能背叛 Penny 吗？在她失去一切后，Penny 给了她生活的意义；可那个意义已经不再成立。她无法再像 Penny 希望的那样恨吸血鬼了。
 
-**关键词**：She’s my family / betray Penny / gave my life meaning / can’t hate vampires
+**关键词**：betray Penny / gave my life meaning / can’t hate vampires / Not anymore
 
-**为什么这样写**：Rebecca 把「家人」与「意义」分开：Penny 给了她后者，却要求她维持前者。最后一句「Not anymore」是她对四年信仰的告别，也是她与 Aliz 关系的必然结果。
+**为什么这样写**：Rebecca 把「意义」与「忠诚」分开：Penny 给了她意义，却要求她维持恨意。最后一句「Not anymore」是她对四年信仰的告别，也是她与 Aliz 关系的必然结果。
 
 **读者视角提示**：她还没决定离开，但已经承认「恨不下去」；这比任何行动都更接近背叛。
 
@@ -115,23 +115,23 @@ modified: "2026-12-09"
 
 **读者视角提示**：Julia 怎么会画出 Rebecca 的 prom？下一段的「prom 记忆空白」会给出线索。
 
-> **原句 11:** "And standing by the stage, with a mop of green hair and thick, cartoon tears falling down her cheeks, is my ex-girlfriend, Vicki. ... I’m in the painting, too. I’m right at the centre of the mural, looking up at the stage, holding out my hand to a scrawny man with pale blond hair."
+> **原句 11:** "I’m in the painting, too. I’m right at the centre of the mural, looking up at the stage, holding out my hand to a scrawny man with pale blond hair."
 
-**中文理解**：站在舞台边、顶着一头绿发、脸上挂着夸张卡通泪水的，是她的前女友 Vicki。她也在画里：在壁画正中央，抬头看舞台，向一个瘦削的浅金发男人伸出手。
+**中文理解**：她也在画里：在壁画正中央，抬头看舞台，向一个瘦削的浅金发男人伸出手。
 
-**关键词**：my ex-girlfriend, Vicki / I’m in the painting / holding out my hand / pale blond hair
+**关键词**：I’m in the painting / the centre of the mural / holding out my hand / pale blond hair
 
-**为什么这样写**：Vicki 的绿发与卡通泪把 prom 的私人记忆具体化；「holding out my hand」是 Rebecca 主动伸向那个男人，说明她当时并不完全是被动受害者。这个细节让记忆更复杂。
+**为什么这样写**：「holding out my hand」是 Rebecca 主动伸向那个男人，说明她当时并不完全是被动受害者；浅金发男人的细节也让她后来认出 Gustavsson 成为可能。
 
 **读者视角提示**：那个浅金发男人是谁？下一段 Ife 会说像 Gustavsson；如果真是他，Rebecca 的 prom 之夜就被他盯上了。
 
-> **原句 12:** "“Huh,” Ife says beside me, resting a hand on my shoulder. “That guy looks a little like Professor Gustavsson, doesn’t he?” ... “The bassist,” Ife adds."
+> **原句 12:** "“Huh,” Ife says beside me, resting a hand on my shoulder. “That guy looks a little like Professor Gustavsson, doesn’t he?”"
 
-**中文理解**：「嗯，」Ife 在她身边说，手搭在她肩上，「那个人有点像 Gustavsson 教授，对吧？」「那个贝斯手。」Ife 补充。
+**中文理解**：「嗯，」Ife 在她身边说，手搭在她肩上，「那个人有点像 Gustavsson 教授，对吧？」
 
-**关键词**：looks a little like Gustavsson / The bassist / Ife adds
+**关键词**：looks a little like Gustavsson / Ife says / a hand on my shoulder
 
-**为什么这样写**：Ife 的「有点像」把画中人与现实教授连上；「The bassist」则把她刚才的记忆（prom 乐队）与画中舞台对上。两条信息在别人嘴里说出，比 Rebecca 自己承认更有冲击。
+**为什么这样写**：Ife 的「有点像」把画中人与现实教授连上；她没有说出答案，只给出一个比较，让 Rebecca 自己完成指认。
 
 **读者视角提示**：Ife 只是无意指出，却帮 Rebecca 拼出真相；后文 Gustavsson 的课要小心。
 

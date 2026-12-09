@@ -1,0 +1,504 @@
+{
+  "chapter": 31,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/the-book-of-blood-and-roses-by-annie-summerlee/ch31 chapter thirty.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/the-book-of-blood-and-roses-by-annie-summerlee/text/ch31_chapter_thirty.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "I had sex with a vampire. Willingly. I expect to feel some kind of shame, guilt, anything at all to remind me that we’ve",
+          "ok": true,
+          "pos": 672
+        }
+      ],
+      "words": 31
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "“I really wish you were a vampire,” she adds, finger prying inside me. I stare down at her. “Why?” I ask, trying to keep",
+          "ok": true,
+          "pos": 1765
+        }
+      ],
+      "words": 27
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "“No, I can’t,” she says, voice sharp. “You’re human. You’re considerably weaker than me, Cassie.” “Then at least be a li",
+          "ok": true,
+          "pos": 2310
+        }
+      ],
+      "words": 36
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "“I don’t want Aliz to be roped into this. Having a vampire hunter as a Familiar would be a living nightmare.”",
+          "ok": true,
+          "pos": 4853
+        },
+        {
+          "text": "“But I also won’t let a vampire hunter near a single secret of Ada’s library,” she adds. “Not a whisper. Not through me,",
+          "ok": true,
+          "pos": 5029
+        }
+      ],
+      "words": 55
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "“So",
+          "ok": true,
+          "pos": 726
+        },
+        {
+          "text": "” She ignores my interruption, walking towards me. Her chestnut hair sways, waves like silk. “Leave Callisto.” I stare a",
+          "ok": true,
+          "pos": 5213
+        }
+      ],
+      "words": 50
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "“Callisto is a genocidal cult,” she says. “And while I’m sure you think you’re different, you still report back to other",
+          "ok": true,
+          "pos": 5475
+        }
+      ],
+      "words": 41
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "“I can’t,” I say in a low voice. “I have to find out who killed my parents.” “How long have you been hunting for?” she a",
+          "ok": true,
+          "pos": 5716
+        }
+      ],
+      "words": 57
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "“You can stay here,” she says. “And I’ll help you find whoever killed your parents.”",
+          "ok": true,
+          "pos": 6530
+        },
+        {
+          "text": "“I’m not expecting you to answer right away. But that’s my deal. Agree to leave Callisto, and I’ll let you into the libr",
+          "ok": true,
+          "pos": 6613
+        }
+      ],
+      "words": 39
+    },
+    {
+      "block": "原句9",
+      "no": 9,
+      "segments": [
+        {
+          "text": "But can I really betray Penny? She gave my life meaning after I lost everything. But that meaning no longer makes sense.",
+          "ok": true,
+          "pos": 7881
+        }
+      ],
+      "words": 34
+    },
+    {
+      "block": "原句10",
+      "no": 10,
+      "segments": [
+        {
+          "text": "This one is of a party, just as busy as the coastal scene. The stench of turpentine nips at my nostrils. The party looks",
+          "ok": true,
+          "pos": 10333
+        }
+      ],
+      "words": 47
+    },
+    {
+      "block": "原句11",
+      "no": 11,
+      "segments": [
+        {
+          "text": "I’m in the painting, too. I’m right at the centre of the mural, looking up at the stage, holding out my hand to a scrawn",
+          "ok": true,
+          "pos": 11281
+        }
+      ],
+      "words": 30
+    },
+    {
+      "block": "原句12",
+      "no": 12,
+      "segments": [
+        {
+          "text": "“Huh,” Ife says beside me, resting a hand on my shoulder. “That guy looks a little like Professor Gustavsson, doesn’t he",
+          "ok": true,
+          "pos": 11574
+        }
+      ],
+      "words": 21
+    },
+    {
+      "block": "原句13",
+      "no": 13,
+      "segments": [
+        {
+          "text": "A long inhale as he sniffed my neck. Fear, unlike anything I’d felt before, running up my spine, when his red eyes bored",
+          "ok": true,
+          "pos": 13057
+        },
+        {
+          "text": "“No one posed,” Julia says. “This scene just came to me on our first day of class.”",
+          "ok": true,
+          "pos": 13249
+        }
+      ],
+      "words": 43
+    },
+    {
+      "block": "原句14",
+      "no": 14,
+      "segments": [
+        {
+          "text": "Bile burns the back of my throat, and I finally tear my eyes away from the grotesque painting, but I can’t get it out of",
+          "ok": true,
+          "pos": 13466
+        }
+      ],
+      "words": 40
+    },
+    {
+      "block": "原句15",
+      "no": 15,
+      "segments": [
+        {
+          "text": "“I’m running late,” I say, though I don’t specify for what. I’m not sure if they replied, but I don’t turn back, walking",
+          "ok": true,
+          "pos": 14005
+        }
+      ],
+      "words": 35
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 43,
+        "关键词": 0,
+        "为什么这样写": 46,
+        "读者视角提示": 21
+      },
+      "cjk_ratio": {
+        "中文理解": 0.84,
+        "关键词": 0.0,
+        "为什么这样写": 0.54,
+        "读者视角提示": 0.7
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 33,
+        "关键词": 0,
+        "为什么这样写": 48,
+        "读者视角提示": 33
+      },
+      "cjk_ratio": {
+        "中文理解": 0.66,
+        "关键词": 0.0,
+        "为什么这样写": 0.69,
+        "读者视角提示": 0.79
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 37,
+        "关键词": 0,
+        "为什么这样写": 50,
+        "读者视角提示": 22
+      },
+      "cjk_ratio": {
+        "中文理解": 0.54,
+        "关键词": 0.0,
+        "为什么这样写": 0.71,
+        "读者视角提示": 0.71
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 74,
+        "关键词": 0,
+        "为什么这样写": 44,
+        "读者视角提示": 30
+      },
+      "cjk_ratio": {
+        "中文理解": 0.69,
+        "关键词": 0.0,
+        "为什么这样写": 0.49,
+        "读者视角提示": 0.6
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 51,
+        "关键词": 0,
+        "为什么这样写": 54,
+        "读者视角提示": 24
+      },
+      "cjk_ratio": {
+        "中文理解": 0.57,
+        "关键词": 0.0,
+        "为什么这样写": 0.59,
+        "读者视角提示": 0.6
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 52,
+        "关键词": 0,
+        "为什么这样写": 42,
+        "读者视角提示": 26
+      },
+      "cjk_ratio": {
+        "中文理解": 0.64,
+        "关键词": 0.0,
+        "为什么这样写": 0.54,
+        "读者视角提示": 0.54
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 56,
+        "关键词": 0,
+        "为什么这样写": 56,
+        "读者视角提示": 30
+      },
+      "cjk_ratio": {
+        "中文理解": 0.53,
+        "关键词": 0.0,
+        "为什么这样写": 0.63,
+        "读者视角提示": 0.55
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 49,
+        "关键词": 0,
+        "为什么这样写": 52,
+        "读者视角提示": 22
+      },
+      "cjk_ratio": {
+        "中文理解": 0.7,
+        "关键词": 0.0,
+        "为什么这样写": 0.68,
+        "读者视角提示": 0.73
+      }
+    },
+    {
+      "block": "原句9",
+      "cjk": {
+        "中文理解": 49,
+        "关键词": 0,
+        "为什么这样写": 46,
+        "读者视角提示": 28
+      },
+      "cjk_ratio": {
+        "中文理解": 0.71,
+        "关键词": 0.0,
+        "为什么这样写": 0.55,
+        "读者视角提示": 0.85
+      }
+    },
+    {
+      "block": "原句10",
+      "cjk": {
+        "中文理解": 46,
+        "关键词": 0,
+        "为什么这样写": 46,
+        "读者视角提示": 19
+      },
+      "cjk_ratio": {
+        "中文理解": 0.7,
+        "关键词": 0.0,
+        "为什么这样写": 0.61,
+        "读者视角提示": 0.44
+      }
+    },
+    {
+      "block": "原句11",
+      "cjk": {
+        "中文理解": 30,
+        "关键词": 0,
+        "为什么这样写": 43,
+        "读者视角提示": 29
+      },
+      "cjk_ratio": {
+        "中文理解": 0.88,
+        "关键词": 0.0,
+        "为什么这样写": 0.53,
+        "读者视角提示": 0.51
+      }
+    },
+    {
+      "block": "原句12",
+      "cjk": {
+        "中文理解": 22,
+        "关键词": 0,
+        "为什么这样写": 36,
+        "读者视角提示": 19
+      },
+      "cjk_ratio": {
+        "中文理解": 0.5,
+        "关键词": 0.0,
+        "为什么这样写": 0.69,
+        "读者视角提示": 0.45
+      }
+    },
+    {
+      "block": "原句13",
+      "cjk": {
+        "中文理解": 70,
+        "关键词": 0,
+        "为什么这样写": 63,
+        "读者视角提示": 22
+      },
+      "cjk_ratio": {
+        "中文理解": 0.83,
+        "关键词": 0.0,
+        "为什么这样写": 0.7,
+        "读者视角提示": 0.46
+      }
+    },
+    {
+      "block": "原句14",
+      "cjk": {
+        "中文理解": 50,
+        "关键词": 0,
+        "为什么这样写": 46,
+        "读者视角提示": 25
+      },
+      "cjk_ratio": {
+        "中文理解": 0.75,
+        "关键词": 0.0,
+        "为什么这样写": 0.58,
+        "读者视角提示": 0.66
+      }
+    },
+    {
+      "block": "原句15",
+      "cjk": {
+        "中文理解": 46,
+        "关键词": 0,
+        "为什么这样写": 53,
+        "读者视角提示": 22
+      },
+      "cjk_ratio": {
+        "中文理解": 0.68,
+        "关键词": 0.0,
+        "为什么这样写": 0.68,
+        "读者视角提示": 0.48
+      }
+    }
+  ],
+  "form": {
+    "h1": "31. Chapter Thirty",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 15,
+    "block_median": 12,
+    "block_range": [
+      4,
+      15
+    ],
+    "profile": "novels",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 15,
+    "quote_long": 0,
+    "segments": 19,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 2835,
+    "block_target": [
+      5,
+      9
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 38 章中位 12、最高 15（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

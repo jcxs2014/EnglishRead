@@ -1,0 +1,49 @@
+{
+ "book": "the-book-of-blood-and-roses-by-annie-summerlee",
+ "chapter": "ch10",
+ "text": "notes/books/novels/the-book-of-blood-and-roses-by-annie-summerlee/text/ch10_chapter_nine.txt",
+ "facts": [
+  {
+   "fact": "月经处理是 Penny 没准备的事：Rebecca 怕吸血鬼翻垃圾桶，改用一个全新的月经杯；消毒需要微波炉，而微波炉在 Astra 那半边房间。",
+   "anchor": "The one thing she didn’t prepare me for, was disposal.",
+   "start": 403,
+   "end": 457
+  },
+  {
+   "fact": "微波炉响之前，Astra 的棺材盖升起一英寸；Rebecca 看不见她的眼睛但知道她在看，僵在原地。",
+   "anchor": "Her coffin lid has moved up an inch",
+   "start": 1392,
+   "end": 1427
+  },
+  {
+   "fact": "Astra 用沙哑声音说“Something smells weird”；Rebecca 平静回答“I got my period”，Astra 立刻盖上棺材盖，不再说话。",
+   "anchor": "“I got my period,” I say",
+   "start": 1677,
+   "end": 1701
+  },
+  {
+   "fact": "出来后 Astra 戴着与头发同色的口罩、喷空气清新剂，说自己感官更强，这就是她不想跟人类同住的原因。",
+   "anchor": "This is why I didn’t want a human as my roommate.",
+   "start": 2411,
+   "end": 2460
+  },
+  {
+   "fact": "Astra 说 Rebecca 到达那天身上的“香水”很好闻（Rebecca 知道那是自己晚吃大蒜素的血味），现在却“Too metallic”；她还问何时再喷那香水，Rebecca 回“等你搬出我房间那天”。",
+   "anchor": "Too metallic.",
+   "start": 3389,
+   "end": 3402
+  },
+  {
+   "fact": "Ife 要至少三个名字才能举报 Red Ribbons；Rebecca 去 Kinsnet 档案室找 grimoire，在书架间找到《Beiteag’s Book of Spells》等古籍。",
+   "anchor": "Beiteag’s Book of Spells",
+   "start": 6851,
+   "end": 6875
+  },
+  {
+   "fact": "档案室灯光突然熄灭，书架滑轮与转门声逼近；她看向走廊尽头，黑暗中有一对发亮的红眼。",
+   "anchor": "a pair of deadly red eyes",
+   "start": 7373,
+   "end": 7398
+  }
+ ]
+}

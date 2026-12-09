@@ -65,11 +65,11 @@ modified: "2026-12-09"
 
 **读者视角提示**：Aliz 对「leech」的反应会引出下一场摊牌；这个词之后可能成为两人之间的禁忌。
 
-> **原句 6:** "“Finding The Book of Blood and Roses is still an important mission, but I have not been entirely forthcoming with you, Rebecca.” ... “The main purpose of sending you to Tynahine was to see if you would be able to integrate—meaning work alongside them without losing sight of your mission.”"
+> **原句 6:** "“The main purpose of sending you to Tynahine was to see if you would be able to integrate—meaning work alongside them without losing sight of your mission.”"
 
-**中文理解**：「找《The Book of Blood and Roses》仍是重要任务，但我对你并非完全坦白，Rebecca。」「送你去 Tynahine 的主要目的，是看你能否 integration——也就是与它们共事，同时不忘记任务。」
+**中文理解**：「送你去 Tynahine 的主要目的，是看你能否 integration——也就是与它们共事，同时不忘记任务。」
 
-**关键词**：not been entirely forthcoming / the main purpose / integrate / without losing sight
+**关键词**：the main purpose / integrate / work alongside them / without losing sight
 
 **为什么这样写**：Penny 把「任务」重新定义成「测试」，Rebecca 的四个月变成一场考试；「integrate」是校方的词，被 Penny 拿来当猎人术语，说明她一直在借用敌人的语言。
 

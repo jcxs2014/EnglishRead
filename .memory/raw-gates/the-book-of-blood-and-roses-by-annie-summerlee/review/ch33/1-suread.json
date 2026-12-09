@@ -1,0 +1,43 @@
+{
+ "book": "the-book-of-blood-and-roses-by-annie-summerlee",
+ "chapter": "ch33",
+ "text": "notes/books/novels/the-book-of-blood-and-roses-by-annie-summerlee/text/ch33_chapter_thirty_two.txt",
+ "facts": [
+  {
+   "fact": "Ada 的鬼魂出现，Aliz 惊退、脸色全白；Ada 全身发蓝光，眼睛是刺蓝。",
+   "anchor": "Aliz stumbles back, face losing all colour",
+   "start": 30,
+   "end": 72
+  },
+  {
+   "fact": "Ada 自称 Astra 帝国继承人、“the most powerful vampire to have graced the earth, the Dreamwalker of Rome”；Elia 打断她，提醒她“you are dead.”",
+   "anchor": "“I am the heir to the Astra empire",
+   "start": 1363,
+   "end": 1397
+  },
+  {
+   "fact": "Ada 建议让 Rebecca 做 Aliz 的 Familiar，说她有士兵的眼睛、战争时会替她战斗；Aliz 说“I don’t want a slave.”",
+   "anchor": "She has the eyes of a soldier.",
+   "start": 2982,
+   "end": 3012
+  },
+  {
+   "fact": "图书馆的书是 ghostly；Rebecca 一拿起“Book of Blood—A”就碎成灰；Ada 说父亲把她的研究都烧了。",
+   "anchor": "the book crumbles.",
+   "start": 5698,
+   "end": 5716
+  },
+  {
+   "fact": "Ada 给出解药：双方在满月下喝敌人的血，来自“eternal fountain”；她解释 eternal fountain 是吸血鬼无肉身的心脏，两人吃掉心脏即可解除契约。",
+   "anchor": "To undo a Familiar’s blood contract, both the recipient and the vampire must drink the blood of an enemy",
+   "start": 7794,
+   "end": 7898
+  },
+  {
+   "fact": "Ada 说图书馆“very real”但“all in my head”；她在 Rebecca 耳边低语“Blood of Callisto”，识破她的身份；离开时 Aliz 一言不发。",
+   "anchor": "“But it’s all in my head.”",
+   "start": 9090,
+   "end": 9116
+  }
+ ]
+}
