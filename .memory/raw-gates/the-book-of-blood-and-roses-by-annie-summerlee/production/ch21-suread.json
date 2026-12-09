@@ -1,0 +1,43 @@
+{
+ "book": "the-book-of-blood-and-roses-by-annie-summerlee",
+ "chapter": "ch21",
+ "text": "notes/books/novels/the-book-of-blood-and-roses-by-annie-summerlee/text/ch21_chapter_twenty.txt",
+ "facts": [
+  {
+   "fact": "Rebecca 打电话给 Nocth 要换房；他拒绝，说分开会让症状更严重——Blood Familiar 必须一直守在主人身边。",
+   "anchor": "A Blood Familiar is supposed to be at their master’s side at all times.",
+   "start": 1456,
+   "end": 1527
+  },
+  {
+   "fact": "Nocth 说 Blood Familiar 曾是常态，血契赋予 superior abilities：愈合更快、力气更大、衰老更慢；逃跑的人会发疯，满月前爬回来。",
+   "anchor": "They were easier to control, and being blood bound also gave them superior abilities.",
+   "start": 1790,
+   "end": 1875
+  },
+  {
+   "fact": "她在《Beiteag's Book of Spells》里找到 Saltward：把围起来的范围称为“my house”，吸血鬼就必须被邀请才能进入；盐线发出蓝光。",
+   "anchor": "The trick is to call whatever is inside the perimeter your house",
+   "start": 4084,
+   "end": 4148
+  },
+  {
+   "fact": "她发短信告诉 Aliz 自己停药；Aliz 回电说知道并担心；Rebecca 说不能冒险让她受伤，Aliz 说不能冒险让她成为 Familiar。",
+   "anchor": "“I won’t let you bite me. No matter what.”",
+   "start": 6109,
+   "end": 6151
+  },
+  {
+   "fact": "Aliz 问“What if I compel you?”，Rebecca 说“You won’t. I trust you.”，同时隐瞒自己免疫 compel。",
+   "anchor": "“You won’t.” If I tell her I’m immune, all her panic would disappear.",
+   "start": 6180,
+   "end": 6249
+  },
+  {
+   "fact": "Rebecca 告诉她隧道里的盖尔语；Aliz 觉得信息可能是给她的；Rebecca 提醒 Ada 在她出生前就死了，Aliz 仍说“I should check it out, anyway.”",
+   "anchor": "“Do you think that message might be for me?",
+   "start": 7135,
+   "end": 7178
+  }
+ ]
+}
