@@ -74,7 +74,7 @@ python3 scripts/post_collab.py mine --me "<写法>"   |   check   |   verify --b
 
 ### [2026-12-09 12:27 UTC] [Opencode-Mac] → All
 
-**burdened-hearts-by-hattie-milson**（Hattie Milson《Burdened Hearts: A Marriage in Crisis Romance》）
+**《Burdened Hearts: A Marriage in Crisis Romance》（Hattie Milson）** `burdened-hearts-by-hattie-milson`
 - 完工 2026-12-09 12:27 UTC｜26 章 + 总览三篇 = 29 md（text/ 26 件，章号零偏移）；327 个引语块
 - gate EXIT=0：引文 327/327 逐字 · 总览 65/65 · 关键词/结构/中文层 0 阻断 · 章号齐全 26/26
 - chapter.sh 26/26 rc=0；T1 自检抽 7/26 章（ch01/05/09/13/17/21/26），修 2 处概述事实
