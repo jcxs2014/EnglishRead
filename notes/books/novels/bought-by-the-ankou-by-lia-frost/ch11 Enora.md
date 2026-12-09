@@ -73,7 +73,9 @@ modified: "2026-12-09"
 
 **读者视角提示**：注意「good company in the evenings」与 Riwal 描述的怪物行为完全一致（晚上来访、陪坐、说话）；这不是老人糊涂，是那东西已经进了 Corentin 的家。
 
-> **原句 7:** "On Sunday I was here, four miles into the fen, hanging a burned tapestry. He is confused. Old men go confused, and he is sixty-one and full of physician’s cordial and sleeping fourteen hours a day, and it is the kindest possible explanation and it fits."
+> **原句 7:** "On Sunday I was here, four miles into the fen, hanging a burned tapestry.
+>
+> He is confused. Old men go confused, and he is sixty-one and full of physician’s cordial and sleeping fourteen hours a day, and it is the kindest possible explanation and it fits."
 
 **中文理解**：周日我在这里，在沼泽深处四英里，挂一张烧过的挂毯。他糊涂了。老人会糊涂，他六十一岁，灌满医生的药酒，一天睡十四小时；这是最善意的解释，而且对得上。
 
@@ -121,7 +123,9 @@ modified: "2026-12-09"
 
 **读者视角提示**：「tomorrow」是本章最后一个对话词；下一章她将为这个脱口而出的邀请承担后果。
 
-> **原句 11:** "I did not hear the bell. Only the gate. He has gone out on a night when nothing called him."
+> **原句 11:** "I did not hear the bell. Only the gate.
+>
+> He has gone out on a night when nothing called him."
 
 **中文理解**：我没听见钟。只有大门。他在一个没有任何东西召唤他的夜里出门了。
 

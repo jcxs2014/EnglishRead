@@ -1,0 +1,55 @@
+{
+ "book": "bought-by-the-ankou-by-lia-frost",
+ "chapter": "ch11",
+ "text": "notes/books/novels/bought-by-the-ankou-by-lia-frost/text/ch11_enora.txt",
+ "facts": [
+  {
+   "fact": "他三点带着 fen 的气味进厅，告诉 Enora：fen 各镇有东西在杀人，一点一点吃上几周，一年八个，都由他引渡，他却查不出是什么；Trevern 那个人是第九个，还活着。",
+   "anchor": "Eight in a year. I carry them over, and I cannot tell what did it.",
+   "start": 548,
+   "end": 614
+  },
+  {
+   "fact": "她让他站到长凳边拍一次手：回声回来时缺了一块，绕着他留下一道又湿又冷的凹陷；她说“你顶得上两幅挂毯”。",
+   "anchor": "This clap comes back with a piece missing.",
+   "start": 1234,
+   "end": 1276
+  },
+  {
+   "fact": "她让他说她的名字；他低声说“Enora”，她听出这是计数房里那个声音、只是前面没有面具，脚从梯级上滑下来。",
+   "anchor": "It is the voice from the counting room with no mask on the front of it",
+   "start": 1783,
+   "end": 1853
+  },
+  {
+   "fact": "Malo 说两幅挂毯压不住这个大厅、需要十五幅；她赌九幅就够：赢了 Malo 替她生一周火，输了 她一周不进厨房。",
+   "anchor": "Two hangings will not quiet this hall. It will take fifteen.",
+   "start": 3570,
+   "end": 3630
+  },
+  {
+   "fact": "第二晚他敲门，第二下之前她就开了门；这次在门板和墙上、不是床上，事后她说“再过两晚”。",
+   "anchor": "The next night he knocks, and I have the door open before the second knock.",
+   "start": 4294,
+   "end": 4369
+  },
+  {
+   "fact": "中午她请求去看 Corentin，他连说两次“不行”：那东西就在去他家的路上，他不会离开 fen 三天，也不肯让她独自上路；他说她随时可以走、永远走，但不能走三天。",
+   "anchor": "I will not leave the fen for three days while it is doing that",
+   "start": 7316,
+   "end": 7378
+  },
+  {
+   "fact": "周四 Malo 去 Trevern 接信差，带回两件东西：给 Riwal 的是 Morlac 市场封缄的售契登记册，给她的是 Katell 的亲笔信。",
+   "anchor": "For Riwal, a flat parcel under the Morlac market’s seal: the sale register he ordered",
+   "start": 10448,
+   "end": 10533
+  },
+  {
+   "fact": "Katell 信里说 Corentin 周日讲“你来看过我”；可周日她正在 fen 里挂那幅烧坏的挂毯；她写信追问晚上是谁陪他，用自己四十九枚钱币中的一枚让 Malo 寄出。",
+   "anchor": "He told me on Sunday that you had been by.",
+   "start": 11185,
+   "end": 11227
+  }
+ ]
+}
