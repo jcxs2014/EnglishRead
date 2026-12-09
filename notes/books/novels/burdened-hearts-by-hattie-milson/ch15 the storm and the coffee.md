@@ -75,7 +75,7 @@ modified: "2026-12-09"
 
 > **原句 11:** "I know I hurt you, worse than I can ever make up for. You've built this whole beautiful life without me, and you're happy. But I can't stand here and pretend my feelings have changed because they haven't."
 **中文理解**：他知道自己伤了她，重到无法弥补；她在他不在的情况下建起了这么美好的生活，而且很快乐。但他不能站在这里假装自己的感情变了，因为它没有。
-**关键词**：hurt you / built this life without me / feelings haven't changed
+**关键词**：hurt you / built this life without me / feelings have changed
 **为什么这样写**：他先承认她的生活不需要他，再说明自己的感情——不索取、不辩解，这是他全书最成熟的一次表达。
 **读者视角提示**：注意他没有说「给我一次机会」，只陈述事实；请求被推到下一段，且带着退路。
 

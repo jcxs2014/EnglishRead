@@ -27,7 +27,7 @@ modified: "2026-12-09"
 
 > **原句 3:** "When we were in Minneapolis, the only reason my parents got birthday and anniversary cards was because Jenna sent them. I hadn’t realized how much she did for me—and for them—until I lost her and came back home."
 **中文理解**：在明尼阿波利斯时，他父母能收到生日卡和结婚纪念卡，全靠 Jenna 寄。直到失去她、搬回家，他才明白她为他、也为他们做了多少。
-**关键词**：birthday and anniversary cards / didn't realize / lost her
+**关键词**：birthday and anniversary cards / hadn't realized / lost her
 **为什么这样写**：一张卡片是最不起眼的劳动，也最能说明「情感劳动」如何被当成理所当然；作者用它替整段婚姻做总结。
 **读者视角提示**：他的父母是这条暗线：Jenna 照顾的不只是丈夫，还有他的家人。
 

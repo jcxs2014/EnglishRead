@@ -63,7 +63,7 @@ modified: "2026-12-09"
 
 > **原句 9:** "Moving toward him and dropping my voice, I tell him, "I need some space. Everything's happening so fast. I need time to think, and I can't do that if you're showing up with sandwiches.""
 **中文理解**：她走近他，压低声音说：「我需要一些空间。一切都发生得太快了。我需要时间想清楚，你带着三明治出现在这里，我就没法想。」
-**关键词**：some space / too fast / showing up with sandwiches
+**关键词**：some space / so fast / showing up with sandwiches
 **为什么这样写**：她的拒绝很具体，也很诚实：不是「你别来」，是「我需要能思考的距离」。三明治这个细节让紧张里带一点生活气。
 **读者视角提示**：她说完就准备好被指责「小题大做」——这是过去经验的残留，下一段他的反应正是为了打破这个预期。
 
