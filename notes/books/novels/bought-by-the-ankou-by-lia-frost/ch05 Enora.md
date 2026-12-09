@@ -48,7 +48,17 @@ modified: "2026-12-09"
 
 **读者视角提示**：这是全书对「市场语言」最直接的一次批判；她和 Corentin 的关系没有名分，但下一段 Corentin 说「Come back」，名分之外的东西反而更重。
 
-> **原句 4:** "Half of what is left goes to the Order at thirty a month, and the other half keeps the foundry in peat and bacon. Five hundred buys six months of physicians. Corentin gets to see the spring."
+> **原句 4:** "“Perig Kerneau, glassmaker,” he says, when the auctioneer looks at him. “Two hundred. And I’ll say in front of everyone that the girl would have her own workshop room and Sundays to herself.”"
+
+**中文理解**：「Perig Kerneau，玻璃匠。」他在拍卖师看过来时说，「两百。我要当众说一句：这姑娘会有自己的工坊房间，周日归她自己。」
+
+**关键词**：Perig Kerneau / glassmaker / Two hundred / workshop room / Sundays
+
+**为什么这样写**：全书唯一一个把她当人报价的买家：钱比 Ankou 少得多，但给的是房间、休息日和公开的承诺。正因为他体面，后面「多两个月」的选择才更重。
+
+**读者视角提示**：他最后出到五百；Ankou 的六百一十二只多两个月，但那是 Corentin 的命。
+
+> **原句 5:** "Half of what is left goes to the Order at thirty a month, and the other half keeps the foundry in peat and bacon. Five hundred buys six months of physicians. Corentin gets to see the spring."
 
 **中文理解**：剩下的钱一半按月三十给 Order，另一半给铸坊买泥炭和咸肉。五百能买六个月的医者。Corentin 能活到看见春天。
 
@@ -58,7 +68,7 @@ modified: "2026-12-09"
 
 **读者视角提示**：后文「六百一十二买八个月」是同一算法的升级；她选的不是丈夫，是两个月。
 
-> **原句 5:** "He is tall and he is in grey, bare-headed, his hair black and cut short, and his skin is the color of new tin. The bones of his face are too long for it, the jaw too narrow, the cheekbones standing out, cut and never smoothed, and his eyes are black all the way across, no white in them anywhere."
+> **原句 6:** "He is tall and he is in grey, bare-headed, his hair black and cut short, and his skin is the color of new tin. The bones of his face are too long for it, the jaw too narrow, the cheekbones standing out, cut and never smoothed, and his eyes are black all the way across, no white in them anywhere."
 
 **中文理解**：他很高，穿灰衣，没戴帽子，黑发剪得短，皮肤是新锡的颜色。脸上的骨头长得太长，下颌太窄，颧骨突出，像被削过而从未打磨，两只眼睛整片是黑的，哪儿都没有眼白。
 
@@ -68,7 +78,7 @@ modified: "2026-12-09"
 
 **读者视角提示**：昨夜他戴金面具、穿黑金 coat；今天灰衣、无面具。衣着变了，冷的本质没变——下文她自己会拿「一个人不止一件外套」自嘲。
 
-> **原句 6:** "Coins from the mouths of the dead. Passage-money, paid to the thing that does the carrying, and he has walked in here and put it on a scale to buy a woman with it, and the house cannot refuse it, because it is gold, and the rule is weight."
+> **原句 7:** "Coins from the mouths of the dead. Passage-money, paid to the thing that does the carrying, and he has walked in here and put it on a scale to buy a woman with it, and the house cannot refuse it, because it is gold, and the rule is weight."
 
 **中文理解**：死者嘴里的钱。过路钱，付给那个负责引渡的东西；他走进来，把它放在秤上，用它买一个女人，而市场不能拒收，因为它是金子，规矩是论重量。
 
@@ -78,7 +88,7 @@ modified: "2026-12-09"
 
 **读者视角提示**：「Grave goods」在上文被旁人低声说出；这批钱不是他的财产，是死者的过路钱，他拿来买活人，性质要在后文继续追。
 
-> **原句 7:** "And the Ankou says, “Take your time.”
+> **原句 8:** "And the Ankou says, “Take your time.”
 >
 >
 > Three words, pitched low, and they do not carry. In a hall that throws everything into the roof, they come across four feet of air and stay exactly where they are put, and the back of my neck goes warm from the hairline down, and my body answers as it answered on the table last night, with two hundred people watching."
@@ -93,7 +103,7 @@ modified: "2026-12-09"
 
 **读者视角提示**：这句与 ch03「You have been listening to the room」、ch05「they do not carry」是同一套声音标记；作者用声学一致性代替「原来是他」的直白揭示。
 
-> **原句 8:** "“The Ankou. Him.” And then, under it, for nobody but him and the four feet of air between us: “I know you.”"
+> **原句 9:** "“The Ankou. Him.” And then, under it, for nobody but him and the four feet of air between us: “I know you.”"
 
 **中文理解**：「Ankou。他。」然后，压在这句底下，只说给他和隔着我们四英尺的空气听：「我认识你。」
 
@@ -103,7 +113,7 @@ modified: "2026-12-09"
 
 **读者视角提示**：「I know you」不是「我爱你」，是把选择权从市场手里拿回来的一次私人声明；后文两人的关系都建立在这句上。
 
-> **原句 9:** "I open my mouth, and what comes out is, “Your boots are wet,” because my mouth has never once waited for the rest of me, and he says, “Yes,” and leads me off the floor to the settlement room."
+> **原句 10:** "I open my mouth, and what comes out is, “Your boots are wet,” because my mouth has never once waited for the rest of me, and he says, “Yes,” and leads me off the floor to the settlement room."
 
 **中文理解**：我张开嘴，说出来的却是：「你的靴子湿了。」因为我的嘴从来不等我身体的其他部分；他说：「是。」然后牵着我离开大厅，去结算室。
 

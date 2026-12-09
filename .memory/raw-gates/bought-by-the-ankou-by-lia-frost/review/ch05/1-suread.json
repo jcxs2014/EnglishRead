@@ -1,0 +1,55 @@
+{
+ "book": "bought-by-the-ankou-by-lia-frost",
+ "chapter": "ch05",
+ "text": "notes/books/novels/bought-by-the-ankou-by-lia-frost/text/ch05_enora.txt",
+ "facts": [
+  {
+   "fact": "四个男人用手 sled 把做了一年的大钟运出她的作坊。",
+   "anchor": "watch four men take a year of work out of a building on a hand sled",
+   "start": 116,
+   "end": 183
+  },
+  {
+   "fact": "Corentin 要她三十天后回来。",
+   "anchor": "“Come back in thirty days,” he says.",
+   "start": 1684,
+   "end": 1720
+  },
+  {
+   "fact": "拍卖台有六级，第六级是松的；她上台时那一级塌了一下，身后的人扶住她肘。",
+   "anchor": "The block is six steps up and the sixth one is loose.",
+   "start": 2063,
+   "end": 2116
+  },
+  {
+   "fact": "拍卖员照单念她：铸钟匠学徒、识数、健康、二十六岁、无家人，她站着任由这话成立。",
+   "anchor": "Numerate. Sound health. Twenty-six years.” He checks the sheet. “No family.”",
+   "start": 3986,
+   "end": 4062
+  },
+  {
+   "fact": "Perig Kerneau 出价两百，并当众许诺给她自己的工坊房间和周日休息。",
+   "anchor": "the girl would have her own workshop room and Sundays to herself",
+   "start": 4705,
+   "end": 4769
+  },
+  {
+   "fact": "Ankou 把钱袋放上秤，秤出六百一十二，全是墓里钱币；Perig 坐下。",
+   "anchor": "“Six hundred and twelve,” the assistant says.",
+   "start": 7666,
+   "end": 7711
+  },
+  {
+   "fact": "她算账：行里抽十二分之一，她自留四十九；余款一半按月三十给 Order，五百能买六个月医生。",
+   "anchor": "The house takes its twelfth. I take my forty-nine.",
+   "start": 5023,
+   "end": 5073
+  },
+  {
+   "fact": "她稳稳抬手指着他，当众说出「The Ankou. Him.」。",
+   "anchor": "point, and my arm is steady, and I have no idea who is doing that. “The Ankou. Him.”",
+   "start": 10511,
+   "end": 10595
+  }
+ ]
+}

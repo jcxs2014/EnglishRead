@@ -4,76 +4,52 @@
  "text": "notes/books/novels/bought-by-the-ankou-by-lia-frost/text/ch05_enora.txt",
  "facts": [
   {
-   "fact": "天亮前四人用雪橇把钟运走，钟擦过门槛，Enora 扶住门框，叮嘱别磕钟冠、要橡木箱",
+   "fact": "四个男人用手 sled 把做了一年的大钟运出她的作坊。",
    "anchor": "watch four men take a year of work out of a building on a hand sled",
    "start": 116,
    "end": 183
   },
   {
-   "fact": "Corentin 自己从椅子挪到窗边（自圣罗南节以来第一次），伸手说「三十天后回来」；她说「也许不」；他说「我知道。还是回来」",
-   "anchor": "Come back in thirty days",
-   "start": 1685,
-   "end": 1709
+   "fact": "Corentin 要她三十天后回来。",
+   "anchor": "“Come back in thirty days,” he says.",
+   "start": 1684,
+   "end": 1720
   },
   {
-   "fact": "拍卖台六级台阶，第六级松动；她看见书记员踩上去时翘起，决定记住它",
-   "anchor": "The block is six steps up and the sixth one is loose",
+   "fact": "拍卖台有六级，第六级是松的；她上台时那一级塌了一下，身后的人扶住她肘。",
+   "anchor": "The block is six steps up and the sixth one is loose.",
    "start": 2063,
-   "end": 2115
+   "end": 2116
   },
   {
-   "fact": "早上市场大厅变回鱼市，门口板子上用粉笔写着五十一个拍品",
-   "anchor": "Fifty-one of us",
-   "start": 2515,
-   "end": 2530
+   "fact": "拍卖员照单念她：铸钟匠学徒、识数、健康、二十六岁、无家人，她站着任由这话成立。",
+   "anchor": "Numerate. Sound health. Twenty-six years.” He checks the sheet. “No family.”",
+   "start": 3986,
+   "end": 4062
   },
   {
-   "fact": "四十九号是昨夜那个少女；两个买家（戴戒指的男人要妻子、面容利落的女人要会算账的人出三百）；她看了很久选「她」",
-   "anchor": "the girl looks at the two of them for a long moment and then says",
-   "start": 3430,
-   "end": 3495
+   "fact": "Perig Kerneau 出价两百，并当众许诺给她自己的工坊房间和周日休息。",
+   "anchor": "the girl would have her own workshop room and Sundays to herself",
+   "start": 4705,
+   "end": 4769
   },
   {
-   "fact": "五十一号的介绍词：铸钟匠学徒、会算数、健康、二十六岁、无家人；她让「无家人」成立，因为更正会毁掉拍卖",
-   "anchor": "so the sheet says I have no family",
-   "start": 4168,
-   "end": 4202
+   "fact": "Ankou 把钱袋放上秤，秤出六百一十二，全是墓里钱币；Perig 坐下。",
+   "anchor": "“Six hundred and twelve,” the assistant says.",
+   "start": 7666,
+   "end": 7711
   },
   {
-   "fact": "玻璃匠 Perig Kerneau 出价两百，承诺给侍女自己的工坊房间和周日休息；一路加到五百，耳朵红了",
-   "anchor": "Perig Kerneau, glassmaker",
-   "start": 4581,
-   "end": 4606
+   "fact": "她算账：行里抽十二分之一，她自留四十九；余款一半按月三十给 Order，五百能买六个月医生。",
+   "anchor": "The house takes its twelfth. I take my forty-nine.",
+   "start": 5023,
+   "end": 5073
   },
   {
-   "fact": "算术：行里抽十二分之一，她得四十九；余款一半给 Order 每月三十，一半维持铸坊；五百买六个月医者，六百一十二买八个月",
-   "anchor": "Five hundred buys six months of physicians",
-   "start": 5188,
-   "end": 5230
-  },
-  {
-   "fact": "Ankou 说「慢慢来」；三字不高却传得极准；她后颈发热，身体像昨夜在桌上那样回应",
-   "anchor": "the Ankou says, “Take your time.”",
-   "start": 9145,
-   "end": 9178
-  },
-  {
-   "fact": "他放下的钱袋被称重：钱币边缘青黑、戳记缝里有白膏，是无 ringing 的陪葬钱（Grave goods）——死者口中的过路钱；规则是重量，行里不能拒",
-   "anchor": "Grave goods",
-   "start": 7340,
-   "end": 7351
-  },
-  {
-   "fact": "她说「安静的那个」，然后改口「他。Ankou。他。」并低声说「我认识你」",
-   "anchor": "The quiet one",
-   "start": 10243,
-   "end": 10256
-  },
-  {
-   "fact": "他握住她的手，冷透掌心；他叫她「Enora, of the foundry」；她开口第一句是「你的靴子湿了」",
-   "anchor": "Your boots are wet",
-   "start": 11743,
-   "end": 11761
+   "fact": "她稳稳抬手指着他，当众说出「The Ankou. Him.」。",
+   "anchor": "point, and my arm is steady, and I have no idea who is doing that. “The Ankou. Him.”",
+   "start": 10511,
+   "end": 10595
   }
  ]
 }
