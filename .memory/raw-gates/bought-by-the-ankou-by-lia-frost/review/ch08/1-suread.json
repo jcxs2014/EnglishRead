@@ -1,0 +1,55 @@
+{
+ "book": "bought-by-the-ankou-by-lia-frost",
+ "chapter": "ch08",
+ "text": "notes/books/novels/bought-by-the-ankou-by-lia-frost/text/ch08_riwal.txt",
+ "facts": [
+  {
+   "fact": "Trevern 的女人在四点二十分死去，握着姐妹的手，Riwal 把她带走，她不怕。",
+   "anchor": "The woman in Trevern dies at twenty past four, holding her sister’s hand.",
+   "start": 19,
+   "end": 92
+  },
+  {
+   "fact": "Riwal 面前摊着第四十卷亡者名录，里面是最近四年的记录。",
+   "anchor": "The fortieth is open in front of me. It holds the last four years.",
+   "start": 2726,
+   "end": 2792
+  },
+  {
+   "fact": "去年秋天他在 Plouder 带走一个女人，她身体没有任何毛病，三周里被一点点掏空。",
+   "anchor": "Last autumn I carried a woman at Plouder, and nothing was wrong with her body.",
+   "start": 2885,
+   "end": 2963
+  },
+  {
+   "fact": "他在名录里记下：冬天 Trevern 一个男人、春天两个、五月以来四个。",
+   "anchor": "A man at Trevern in the winter. Two in the spring. Four since May.",
+   "start": 3405,
+   "end": 3471
+  },
+  {
+   "fact": "八户死者中有三户在 Morlac 新娘市场卖过儿子或女儿。",
+   "anchor": "Three of them had sold a son or a daughter at the Morlac bride market.",
+   "start": 4056,
+   "end": 4126
+  },
+  {
+   "fact": "他在六月那页页脚写下 sale register, Morlac, after the ball，随后去舞会却没买登记册。",
+   "anchor": "I wrote it at the foot of the June page, in my own hand: sale register, Morlac, after the ball.",
+   "start": 4348,
+   "end": 4443
+  },
+  {
+   "fact": "Malo 报告恩诺拉走遍北面房间，打开其中四间的百叶窗，在第三间找到旧挂毯。",
+   "anchor": "She has opened the shutters in four of them and found the old tapestry in the third.",
+   "start": 4905,
+   "end": 4989
+  },
+  {
+   "fact": "他戴金面具去 Morlac，是为了买那份售卖登记册而不必清空大厅里的人。",
+   "anchor": "I wore it to Morlac so that I could buy the sale register without emptying the hall.",
+   "start": 8311,
+   "end": 8395
+  }
+ ]
+}

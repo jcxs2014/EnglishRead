@@ -13,11 +13,13 @@ modified: "2026-12-09"
 - **叙事手法**：账册段落用冷硬的登记体（姓名、城镇、日期、死因），与她挂毯段落的对话体交替；结尾把「面具=工作工具」翻转成「面具=求爱工具」。
 
 ## 精读
-> **原句 1:** "Nobody asks that. They ask whether it hurts, or they ask nothing. I have to stand still a moment before I can answer her."
+> **原句 1:** "“Did they know you were coming?”
+>
+> Nobody asks that. They ask whether it hurts, or they ask nothing. I have to stand still a moment before I can answer her."
 
-**中文理解**：没人问过这个。他们问疼不疼，或者什么都不问。我得站住一会儿才能回答她。
+**中文理解**：「他们知道你要来吗？」没人问过这个。他们问疼不疼，或者什么都不问。我得站住一会儿才能回答她。
 
-**关键词**：Nobody asks that / whether it hurts / or they ask nothing / stand still a moment
+**关键词**：Did they know you were coming / Nobody asks that / whether it hurts / stand still a moment
 
 **为什么这样写**：她的问题（他们知道你要来吗）触到了他职业里最没人关心的一面：人们只关心死亡疼不疼。三个短句把「被问住」写成身体反应——一个引渡了四百年的人，需要站住一会儿才能答话。这句话的分量不在问题，在他的停顿。
 
