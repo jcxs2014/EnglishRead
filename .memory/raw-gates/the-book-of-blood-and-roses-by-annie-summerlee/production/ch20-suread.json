@@ -1,0 +1,61 @@
+{
+ "book": "the-book-of-blood-and-roses-by-annie-summerlee",
+ "chapter": "ch20",
+ "text": "notes/books/novels/the-book-of-blood-and-roses-by-annie-summerlee/text/ch20_chapter_nineteen.txt",
+ "facts": [
+  {
+   "fact": "Rebecca 买了一个一次性手机，与 Aliz 互发短信：“Hi, this is Cassie. Cassie Smith.” / “Hi, this is Aliz. Aliz Astra.”；她忍不住笑。",
+   "anchor": "Hi, this is Cassie.",
+   "start": 427,
+   "end": 446
+  },
+  {
+   "fact": "她在隧道里迷路，进入一段异常区域：地面完全平坦、拱顶完美，没有蜿蜒的楼梯与灰尘教室，隧道也没有名字。",
+   "anchor": "that I realise the floor is completely flat.",
+   "start": 2169,
+   "end": 2213
+  },
+  {
+   "fact": "那片区域没有电灯或煤气灯，只有完美壁龛里的蜡烛；所有蜡烛都点着，蜡却像冻在时间里一样不融化。",
+   "anchor": "the wax doesn’t seem to be melting",
+   "start": 2562,
+   "end": 2596
+  },
+  {
+   "fact": "墙上藤蔓、玫瑰与荆棘的浮雕变成文字：A phiuthar ghràdhach, Tha m’ fhuil agad. Ach tha thu fhathast nad chadal.（亲爱的姐姐，你拥有我的血，但你仍在沉睡。）",
+   "anchor": "A phiuthar ghràdhach",
+   "start": 3761,
+   "end": 3781
+  },
+  {
+   "fact": "Julia 在隧道里找到她，闻到她身上的血味（大蒜素已代谢掉），眼睛短暂变红但控制住了；Rebecca 意识到蒜素已离开体内。",
+   "anchor": "“Is that your blood?”",
+   "start": 6134,
+   "end": 6155
+  },
+  {
+   "fact": "Julia 说自己当年差点去 blood party，却被他们转化；她不愿多谈，只说“I’d rather not talk about it.”",
+   "anchor": "But they turned me instead.",
+   "start": 8704,
+   "end": 8731
+  },
+  {
+   "fact": "两人走过繁忙隧道，吸血鬼闻到 Rebecca 的血、眼睛变红；Julia 护着她，并说 Aliz 的气味“all over” Rebecca，问她们是不是不只是室友。",
+   "anchor": "“You’re more than roommates, aren’t you?”",
+   "start": 11633,
+   "end": 11674
+  },
+  {
+   "fact": "Julia 说 Ares Astra 曾进入她的梦，梦很真实、他问问题她答不上来；Rebecca 联想到 Ada“Dreamwalker of Rome”，问 Ares 是否是 Dreamwalker。",
+   "anchor": "“Is Ares Astra a Dreamwalker?”",
+   "start": 13623,
+   "end": 13653
+  },
+  {
+   "fact": "Rebecca 说自己“总是等到太迟”，Julia 把手放在她肩上；Julia 问“Has anyone ever—”，Rebecca 觉得 Julia 比 Penny 更能理解她失去的东西。",
+   "anchor": "“Has anyone ever—”",
+   "start": 15582,
+   "end": 15600
+  }
+ ]
+}
