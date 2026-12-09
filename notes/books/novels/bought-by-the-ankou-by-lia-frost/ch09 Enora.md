@@ -49,7 +49,7 @@ modified: "2026-12-09"
 
 **为什么这样写**：全章的道德抉择压缩成两个短句：说出名字 → 他摘面具。她没有说「我怕知道真相」，而是具体想象一个动作——摘面具——因为那个动作会让「面具下的人」变成「说谎的人」，这一夜就结束了。
 
-**读者视角提示**：她始终没有说出「Riwal」；这个名字在本章只以「his name」存在，下一章才会被真正叫出来。
+**读者视角提示**：她始终没有说出「Riwal」；这个名字在本章只以「his name」存在，直到 ch12 才被真正叫出来。
 
 > **原句 4:** "“No names. Not yours, not mine. Nothing gets said about what happens in daylight. And no questions, not one, not from either side.”"
 
@@ -93,7 +93,7 @@ modified: "2026-12-09"
 
 **为什么这样写**：这场亲密的核心不是情欲，是「封口」：她用手掌阻止他说话，因为一开口就会有真话、有语调、有名字。她明知自己在制造一个信息真空，仍然选择它。「understand what I am doing, and do it anyway」是全章最诚实的一句自我审判。
 
-**读者视角提示**：这不是无知的甜蜜，是清醒的共谋；下一章她会为「不问」付出代价。
+**读者视角提示**：这不是无知的甜蜜，是清醒的共谋；后文她会为「不问」付出代价。
 
 > **原句 8:** "Afterward I lie on him because he is the only thing in this house I can put my head on. He is cold and I am hot, and neither of us fixes it. His hand moves in my hair, once."
 
@@ -113,7 +113,7 @@ modified: "2026-12-09"
 
 **为什么这样写**：收尾把全书的气味母题（rain on stone）放进床单，又把「不说话」坚持到睡前一秒。「sleep like a stone」既呼应他的石头气味，也写她终于获得了不需要言语的安宁——这是她在 Corentin 病后第一次睡沉。
 
-**读者视角提示**：「四英里的水」是 Kerlann 的地理（ch07）；下一章她将开始在这栋房子里过日子，而 Riwal 继续在外面查案。
+**读者视角提示**：「四英里的水」是 Kerlann 的地理（ch07）；ch10 起她在这栋房子里过日子，而 Riwal 继续在外面查案。
 
 ## 本章词汇
 ### ⭐⭐⭐ 高级

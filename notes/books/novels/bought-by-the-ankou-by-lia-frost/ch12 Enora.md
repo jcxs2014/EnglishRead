@@ -47,9 +47,9 @@ modified: "2026-12-09"
 
 **中文理解**：他美得像悬崖那样美。他身上没有一处是为我安排的，而我不想看向别处。
 
-**关键词**：beautiful like a cliff / nothing arranged for me / do not want to look anywhere else
+**关键词**：beautiful like a cliff / nothing about him is arranged for me / do not want to look anywhere else
 
-**为什么这样写**：全书对 Riwal 真脸最重要的审美判断：不是「英俊」，是「悬崖」——危险、不可改动、非为人设。第二句「nothing arranged for me」把「非人」翻译成美学：他不讨好她，她才更想看。这与她铸钟匠的品味一致：她喜欢材料本来的样子。
+**为什么这样写**：全书对 Riwal 真脸最重要的审美判断：不是「英俊」，是「悬崖」——危险、不可改动、非为人设。第二句「nothing about him is arranged for me」把「非人」翻译成美学：他不讨好她，她才更想看。这与她铸钟匠的品味一致：她喜欢材料本来的样子。
 
 **读者视角提示**：这句是她接受他真身的标志；后文她再提他的脸，都用「long jaw」「cheekbones」这些材料词。
 
@@ -81,7 +81,7 @@ modified: "2026-12-09"
 
 **为什么这样写**：三句话把三种情绪并排，不排序、不调和：愤怒、恐惧、欲望。最后一句用「your own face on」把前两项暂时搁置——她不是原谅他，是在不原谅的同时仍然要他。这种不整洁的情感正是本章的成熟之处。
 
-**读者视角提示**：Corentin 的危机没有被解决，只是被暂时放进这段关系里；下一章她会采取行动。
+**读者视角提示**：Corentin 的危机没有被解决，只是被暂时放进这段关系里；ch14 她将采取行动。
 
 > **原句 8:** "I want to be in it,” he says. “With my own face on. I have wanted that since you put your hand over my mouth on the second night, and I did not know how to ask for it without you leaving."
 
@@ -109,19 +109,13 @@ modified: "2026-12-09"
 >
 > “Nothing. I just wanted to say it again.”"
 
-**中文理解**：
->
-> 「Riwal。」
->
-> 「嗯。」
->
-> 「没什么。我只是想再说一次。」
+**中文理解**：「Riwal。」「嗯。」「没什么。我只是想再说一次。」
 
 **为什么这样写**：章末三行，没有任何动作描写。她叫他，他应，她说只是想再叫一次——把「说名字」从禁忌变成日常。全章所有的规则、面具、谎言，最后收在这三个短句里，轻得几乎听不见。
 
 **关键词**：Riwal / Yes / just wanted to say it again
 
-**读者视角提示**：这是她第一次在白天之外反复叫他的名字；下一章起，「Riwal」将取代「the Ankou」「him」成为叙述里的称呼。
+**读者视角提示**：这是她第一次在白天之外反复叫他的名字；从本章起，「Riwal」正式取代「the Ankou」「him」成为两人之间的称呼。
 
 ## 本章词汇
 ### ⭐⭐⭐ 高级

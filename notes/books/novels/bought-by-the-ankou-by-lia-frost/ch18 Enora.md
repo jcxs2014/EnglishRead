@@ -41,7 +41,7 @@ modified: "2026-12-09"
 
 **为什么这样写**：全章最动人的发现：全身冰冷的 Ankou，唯独「门」是暖的——因为那里有死者通过，有生命经过。三个「cold」排比把两周的触觉经验压在一起，最后用「the temperature of a living person」给出对照；她在他身上摸到了他唯一像人的部分。
 
-**读者视角提示**：这道暖线后文会成为两人之间的固定接触点；她的「hand on the warm place」在结尾再次出现。
+**读者视角提示**：这道暖线后文会成为两人之间的固定接触点；她的「the warm place」在结尾再次出现。
 
 > **原句 4:** "“Riwal. It’s warm, you absolute fool. I’ve been sleeping on your chest for a fortnight and you let me think you were cold all the way through.”"
 
@@ -61,7 +61,7 @@ modified: "2026-12-09"
 
 **为什么这样写**：全书第一次「I love you」，却不是甜言蜜语，而是一份权力交接：他把「能不能伤害我」的开关交到她手里，同时说明即使被赶走他也会继续工作。「I love you」放在最后，像结论而不是表白。
 
-**读者视角提示**：她张嘴想回应，却被他「I want to check the downstairs」打断；这句未说出口的回应是下一章的伏笔。
+**读者视角提示**：她张嘴想回应，却被他「I want to check the downstairs」打断；这句未说出口的回应是后文的伏笔。
 
 > **原句 6:** "It isn’t afraid of the bar, Riwal. It’s afraid of you. As long as you’re here, it won’t come."
 

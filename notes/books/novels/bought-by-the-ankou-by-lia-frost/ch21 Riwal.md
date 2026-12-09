@@ -78,7 +78,7 @@ modified: "2026-12-09"
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
 | hearth | 炉边 | I sit down on the hearth with my back against the chimney breast and my hand round my wife’s ankle under three blankets, and I do not sleep, and I think it through. |
-| lane | 车道，小路 | I carry her up the lane, and I read her as I go, because I can. |
+| chimney | 烟囱 | I sit down on the hearth with my back against the chimney breast and my hand round my wife’s ankle under three blankets, and I do not sleep, and I think it through. |
 | chair | 椅子 | I put Enora in the good chair, opposite her master’s, and Katell puts three blankets on her, and Enora gets her hand out from under all of them and finds Corentin’s, and holds it, with her teeth going. |
 
 ## 一句话总结

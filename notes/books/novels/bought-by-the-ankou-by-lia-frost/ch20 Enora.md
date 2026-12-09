@@ -33,13 +33,11 @@ modified: "2026-12-09"
 
 **读者视角提示**：它的承诺建立在「被看见、被欢迎」上（ch13 的机制）；「stop walking up this lane」是要她放弃抵抗，不是要她的命。
 
-> **原句 3:** "Its voice is not echoing.
+> **原句 3:** "Then I notice something. Its voice is not echoing.
 >
-> Every voice in this lane echoes. The hedge is on one side and the wall on the other, and the wall throws every sound back half a beat late."
+> Every voice in this lane echoes. The hedge is on one side and the wall is on the other, and the wall throws every sound back half a beat late. I have sat in that hedge for eight hours listening to it happen. It did it for a cart. It did it for Yannick’s dog. It did it for my own breathing."
 
-**中文理解**：它的声音没有回声。
->
-> 这条车道上的每个声音都有回声。一边是树篱，另一边是田墙，墙把每个声音晚半拍弹回来。
+**中文理解**：然后我注意到一件事：它的声音没有回声。这条车道上的每个声音都有回声——一边是树篱，另一边是田墙，墙把每个声音晚半拍弹回来；我在那树篱里坐了八小时，听它发生。
 
 **关键词**：not echoing / Every voice in this lane / the wall / half a beat late
 
@@ -109,7 +107,7 @@ modified: "2026-12-09"
 
 **关键词**：turns its head / Wait / it is gone
 
-**为什么这样写**：全章最冷的三行：怪物最后的话是「Wait…」——不是威胁、不是诅咒，是求饶。它看着他们两个，先看他再看他，仿佛在确认自己要被谁收走。这个「等等」让它短暂地像一个有恐惧的东西，但没有换来任何宽恕。
+**为什么这样写**：全章最冷的三行：怪物最后的话是「Wait…」——不是威胁、不是诅咒，是求饶。它看着他们两个，先看他再看我，仿佛在确认自己要被谁收走。这个「等等」让它短暂地像一个有恐惧的东西，但没有换来任何宽恕。
 
 **读者视角提示**：它被收进「门」而不是被杀；后文可能会追问它去了哪里，本章不给答案。
 
@@ -119,13 +117,7 @@ modified: "2026-12-09"
 >
 > “Then I’d like to go in now.”"
 
-**中文理解**：
->
-> 「Corentin 还好吗？」
->
-> 「睡着。Katell 看着他。」
->
-> 「那我现在想进去。」
+**中文理解**：「Corentin 还好吗？」「睡着。Katell 看着他。」「那我现在想进去。」
 
 **关键词**：Is Corentin all right / Asleep / I’d like to go in now
 

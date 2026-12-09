@@ -10,7 +10,7 @@ modified: "2026-12-09"
 - **情感弧线位置**：全书最大的牺牲与最温暖的收束——Riwal 用永生换 Corentin 的余年，也换来与 Enora 同步衰老。
 - **Tropes 兑现/反转**：兑现「以命换命」；反转在于换来的不是不死，而是「一起变老」。
 - **人物弧线**：Riwal 从「有全部时间的东西」变成「会被用尽的人」；Enora 从被保护者变成下决定、并在铺子里公开表白的人。
-- **叙事手法**：治疗过程以时间刻度（十一点半、正午、一点、两点）推进；结尾回到第一章的铸坊声学，用一声拍手与一句「I love you」完成首尾呼应。
+- **叙事手法**：治疗过程以时间刻度（十一点半、正午、一点、两点）推进；结尾回到 ch11 的铸坊声学，用一声拍手与一句「I love you」完成首尾呼应。
 
 ## 精读
 > **原句 1:** "He is awake. All the way awake, looking at me, being rude. I have not seen that face since the spring."
@@ -47,7 +47,7 @@ modified: "2026-12-09"
 
 **中文理解**：会有人比原本更早被派来学这份工作。而当你死的时候，Enora，引渡你的不会是我。我会是躺在他旁边的那个人。
 
-**关键词**：someone will be sent / sooner / not the one who carries you / lying next to you
+**关键词**：someone will be sent / sooner / the one who carries you / lying next to you
 
 **为什么这样写**：全章的情感核心：他把「自己会死」说成交易里好的那一半。三个未来时句子依次交代后果：工作有人接手、他不再是引渡她的人、他会躺在她旁边。最后一句把「死亡」翻译成「陪伴」，这是全书对永生最温柔的解构。
 

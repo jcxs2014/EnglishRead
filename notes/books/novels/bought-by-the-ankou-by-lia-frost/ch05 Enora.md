@@ -42,7 +42,7 @@ modified: "2026-12-09"
 
 **中文理解**：Corentin 不是我的父亲，也不是我的丈夫，市场没有一个词能说明他是什么，所以单子上写我没有家人；我站在两百个陌生人面前，让这句话成立，因为更正它就会毁掉这场拍卖。
 
-**关键词**：not my father / not my husband / no word for what he is / no family / cost me the sale
+**关键词**：not my father / not my husband / a word for what he is / no family / cost me the sale
 
 **为什么这样写**：三个否定先排除所有现成关系，再给出结论：制度没有词，所以她是「无家人」。这句话把一个养父女关系被行政语言抹掉的过程写得毫无戏剧性——她不是被抢走身份，是主动让谎言成立。理由只有一句「correcting it would cost me the sale」，冷静得残忍。
 
@@ -54,7 +54,7 @@ modified: "2026-12-09"
 
 **关键词**：the Order / thirty a month / peat and bacon / six months of physicians / see the spring
 
-**为什么这样写**：三段账目一句比一句短，最后落在「看见春天」——不是「治好」，只是「看见春天」。这是全书第一次把爱换算成月份，也是她站在台上真正的计算器。注意她连咸肉都算进去了：这不是牺牲叙事，是家庭预算。
+**为什么这样写**：三段账目一句比一句短，最后落在「看见春天」——不是「治好」，只是「看见春天」。这是全书又一次把爱换算成月份，也是她站在台上真正的计算器。注意她连咸肉都算进去了：这不是牺牲叙事，是家庭预算。
 
 **读者视角提示**：后文「六百一十二买八个月」是同一算法的升级；她选的不是丈夫，是两个月。
 
@@ -62,7 +62,7 @@ modified: "2026-12-09"
 
 **中文理解**：他很高，穿灰衣，没戴帽子，黑发剪得短，皮肤是新锡的颜色。脸上的骨头长得太长，下颌太窄，颧骨突出，像被削过而从未打磨，两只眼睛整片是黑的，哪儿都没有眼白。
 
-**关键词**：in grey / color of new tin / bones too long / eyes black all the way across / no white
+**关键词**：in grey / color of new tin / bones too long / black all the way across / no white
 
 **为什么这样写**：这是 Ankou 的第一次正面描写，全部用材料词：新锡、削、打磨。铸钟匠的眼睛看人，先看金属和做工，因此这张脸被写成一件没完工的铸件。「no white in them anywhere」是最不像人的一笔，却放在最后，让前面的骨骼描写先建立「像人」的错觉。
 
@@ -91,7 +91,7 @@ modified: "2026-12-09"
 
 **为什么这样写**：全章的识别点。「Take your time」在这个一切都要赶时间的拍卖场里是唯一一句给她时间的话，也是唯一一句不扩散的话——声学异常和情感异常同时出现。她的身体先认出他（后颈发热、昨夜的反应），理智还在后面追。
 
-**读者视角提示**：这句与 ch03「You have been listening to the room」、ch04「his voice does not carry」是同一套声音标记；作者用声学一致性代替「原来是他」的直白揭示。
+**读者视角提示**：这句与 ch03「You have been listening to the room」、ch05「they do not carry」是同一套声音标记；作者用声学一致性代替「原来是他」的直白揭示。
 
 > **原句 8:** "“The Ankou. Him.” And then, under it, for nobody but him and the four feet of air between us: “I know you.”"
 
@@ -109,7 +109,7 @@ modified: "2026-12-09"
 
 **关键词**：Your boots are wet / my mouth has never once waited / he says, “Yes,” / settlement room
 
-**为什么这样写**：章末用一句最日常的话消解了全场的恐怖：她注意到的不是黑眼睛、不是陪葬钱，是他的靴子湿了——和普通人一样。他的「Yes」承接了 ch04「Always」式的简短肯定。她的嘴先于理智说话，这个习惯从第一章延续到这里，成了人物最可靠的特征。
+**为什么这样写**：章末用一句最日常的话消解了全场的恐怖：她注意到的不是黑眼睛、不是陪葬钱，是他的靴子湿了——和普通人一样。他的「Yes」承接了 ch04「Always」式的简短肯定。她的嘴先于理智说话，这个习惯从 ch02 延续到这里，成了人物最可靠的特征。
 
 **读者视角提示**：靴子湿说明他是从外面走进来的，不是从地下；「settlement room」是付款交割的地方，下一章的场景从那里开始。
 
@@ -132,7 +132,7 @@ modified: "2026-12-09"
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
 | hall | 大厅 | The hall sounds completely different in daylight. |
-| boots | 靴子 | I am back with an hour to spare and my boots soaked to the ankle. |
+| boots | 靴子 | I open my mouth, and what comes out is, “Your boots are wet,” because my mouth has never once waited for the rest of me, and he says, “Yes,” and leads me off the floor to the settlement room. |
 | window | 窗户 | Corentin is at the window. |
 
 ## 一句话总结
