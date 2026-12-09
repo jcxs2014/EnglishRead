@@ -4,94 +4,52 @@
  "text": "notes/books/novels/bought-by-the-ankou-by-lia-frost/text/ch07_enora.txt",
  "facts": [
   {
-   "fact": "合同副本上她的名字下面有他的签名，字迹像尺子画的一样直；他叫 Riwal；她已取出纸看了四次，还没念出声",
-   "anchor": "It is on my copy of the contract, under mine, in a hand as straight as a ruled line",
+   "fact": "恩诺拉在自己的合同副本上、自己签名下方看到 Ankou 的名字 Riwal，出 Morlac 后已四次取出这张纸来看。",
+   "anchor": "It is on my copy of the contract, under mine, in a hand as straight as a ruled line.",
    "start": 187,
-   "end": 270
+   "end": 271
   },
   {
-   "fact": "他本可以骑马，却坐在对面长凳上，背靠木板、手放膝上，五小时不动；她数他的眨眼，数不下去",
-   "anchor": "he does not fidget in five hours",
-   "start": 572,
-   "end": 604
-  },
-  {
-   "fact": "过了 Trevern 沼泽突然开始：树篱消失、树木退场，只剩芦苇黑水与过多的天空；路变成两侧水面仅一掌深的路堤",
-   "anchor": "The fen starts after Trevern and it starts all at once",
-   "start": 1331,
-   "end": 1385
-  },
-  {
-   "fact": "夕阳从云下照出，整片沼泽像薄金属板发亮，沟渠水道瞬间镀金，芦苇黑黑地立着",
-   "anchor": "the whole fen shines like sheet metal",
-   "start": 1758,
-   "end": 1795
-  },
-  {
-   "fact": "这是她见过最美的东西，且不是人造的；她见过的每件美物都出自模具",
-   "anchor": "It is the most beautiful thing I have ever seen, and nobody made it",
-   "start": 2054,
-   "end": 2121
-  },
-  {
-   "fact": "门上的钟挂在铁件上：铁带、铁钟架、螺栓固定进石头；铁咬住钟冠，钟声变成砰响与涂抹，真音出不来",
-   "anchor": "That is hung on iron",
+   "fact": "恩诺拉一下车就指着门上的钟说它被挂在铁件上。",
+   "anchor": "That is hung on iron.",
    "start": 3002,
-   "end": 3022
+   "end": 3023
   },
   {
-   "fact": "Kerlann 大厅铺石、干净、是她站过最安静的房间，有教堂那么大；自春天起她怕安静的房间",
-   "anchor": "the quietest room I have ever stood in",
-   "start": 4791,
-   "end": 4829
+   "fact": "门口出来一个六十岁的人类男子，外套刷得能看见刷痕，Riwal 随后介绍他叫 Malo。",
+   "anchor": "a human man of sixty in a coat brushed so carefully that I can see the lines of the brush in it",
+   "start": 4077,
+   "end": 4172
   },
   {
-   "fact": "桌上银盘空着，旧得纹样磨软；若卖掉它，能让 Corentin 看医者到九十岁",
-   "anchor": "if I sold it I could keep Corentin in physicians until he was ninety",
-   "start": 5482,
-   "end": 5550
+   "fact": "Malo 说不怕 Ankou 的两个理由是按季付钱、不吼人。",
+   "anchor": "He pays quarterly and he does not shout.",
+   "start": 4462,
+   "end": 4502
   },
   {
-   "fact": "她问能否出门；他说可以，但 MALO 带她认路堤前不能独自进沼泽，否则会淹死：「这不是规矩，是水」",
-   "anchor": "That is not a rule. It is the water",
-   "start": 6486,
-   "end": 6521
+   "fact": "Riwal 说 Trevern 的医生一年来三次，专为 Malo 看病。",
+   "anchor": "The physician from Trevern, for Malo, three times a year.",
+   "start": 5877,
+   "end": 5934
   },
   {
-   "fact": "晚餐她停下话头，他说「继续讲」；他说自己不是客气：独坐此桌比她年龄还久都没事，她停四秒他就不喜欢",
-   "anchor": "you stopped talking for four seconds and I did not like it",
-   "start": 10274,
-   "end": 10332
+   "fact": "Riwal 说 Malo 每周一和周四进城，城里的信由他取回。",
+   "anchor": "Malo goes in on Mondays and Thursdays.",
+   "start": 7064,
+   "end": 7102
   },
   {
-   "fact": "她讲铸钟全过程（烟、颜色、干模敲声、十五英担青铜下浇道的声响），他面无表情听完并问了两个好问题",
-   "anchor": "he listens to every word of it with his face doing nothing at all",
-   "start": 10948,
-   "end": 11013
+   "fact": "Riwal 说门上的钟在他被叫时响，即沼地里有人将死。",
+   "anchor": "The bell over the gate rings when I am wanted",
+   "start": 7638,
+   "end": 7683
   },
   {
-   "fact": "她把床毯挂在门上吸音，又把披肩搭椅背，在房中央拍一次手听回声",
-   "anchor": "because cloth soaks up sound",
-   "start": 11530,
-   "end": 11558
-  },
-  {
-   "fact": "Malo 在走廊逮到她要亚麻布：让她拿灰床单，白床单是给死人铺殓用的",
-   "anchor": "The white ones are for laying out the dead",
-   "start": 12251,
-   "end": 12293
-  },
-  {
-   "fact": "Malo 说前两任管家都没撑过三个月，原因是门钟：任何时辰都会响，每响一次沼泽里就有人快死了",
-   "anchor": "Neither stayed three months. It was the gate bell",
-   "start": 12427,
-   "end": 12476
-  },
-  {
-   "fact": "门钟响起：抓、砰、涂抹，涂抹底下能听出本来的音；随后门开又关，他走进水与黑暗去引渡某人",
-   "anchor": "It grabs and bangs and smears",
-   "start": 13085,
-   "end": 13114
+   "fact": "Malo 说在他之前有两个管家，都没在这宅子待满三个月，原因是门钟夜响。",
+   "anchor": "Two housekeepers kept this house before me, madam. Neither stayed three months.",
+   "start": 12376,
+   "end": 12455
   }
  ]
 }

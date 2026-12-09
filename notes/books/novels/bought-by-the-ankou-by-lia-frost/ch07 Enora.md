@@ -33,11 +33,11 @@ modified: "2026-12-09"
 
 **读者视角提示**：这句是她对沼泽的第一次正面评价，也是全书少见的、不含算计的句子；后文她会在同样的光线下做重要决定。
 
-> **原句 3:** "The strap is iron, the stock is iron, the whole thing is bolted into stone like a door hinge. “Do you know what that does? It grabs the crown and it holds it while she’s trying to sound, so instead of a note you get a bang and a smear.”"
+> **原句 3:** "The strap is iron, the stock is iron, the whole thing is bolted into stone like a door hinge. “Do you know what that does? It grabs the crown and it holds it while she’s trying to sound, so instead of a note you get a bang and a smear. There’s a real note in there and it can’t get out, because you’ve bolted its mouth to a wall.”"
 
-**中文理解**：带子是铁的，钟架是铁的，整口钟像门铰链一样被螺栓固定进石头。「你知道这会造成什么吗？它咬住钟冠，在钟想发声的时候按住它，于是你得到的不是音，是一声砰响和一片涂抹。」
+**中文理解**：带子是铁的，钟架是铁的，整口钟像门铰链一样被螺栓固定进石头。「你知道这会造成什么吗？它咬住钟冠，在钟想发声的时候按住它，于是你得到的不是音，是一声砰响和一片涂抹。里面有一个真正的音，它出不来，因为你把它的嘴钉在了墙上。」
 
-**关键词**：strap is iron / stock is iron / grabs the crown / a bang and a smear
+**关键词**：strap is iron / stock is iron / grabs the crown / a bang and a smear / a real note / bolted its mouth
 
 **为什么这样写**：她进宅子十二秒就开始诊断门钟，用「门铰链」这个最日常的比喻说明错误安装。铁咬钟冠、声变成「bang and smear」——这是全章最专业的段落，也是她夺回主动的方式：在一个她完全陌生的地方，她至少懂钟。
 

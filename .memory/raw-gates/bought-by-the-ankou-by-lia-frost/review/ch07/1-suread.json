@@ -1,0 +1,55 @@
+{
+ "book": "bought-by-the-ankou-by-lia-frost",
+ "chapter": "ch07",
+ "text": "notes/books/novels/bought-by-the-ankou-by-lia-frost/text/ch07_enora.txt",
+ "facts": [
+  {
+   "fact": "恩诺拉在自己的合同副本上、自己签名下方看到 Ankou 的名字 Riwal，出 Morlac 后已四次取出这张纸来看。",
+   "anchor": "It is on my copy of the contract, under mine, in a hand as straight as a ruled line.",
+   "start": 187,
+   "end": 271
+  },
+  {
+   "fact": "恩诺拉一下车就指着门上的钟说它被挂在铁件上。",
+   "anchor": "That is hung on iron.",
+   "start": 3002,
+   "end": 3023
+  },
+  {
+   "fact": "门口出来一个六十岁的人类男子，外套刷得能看见刷痕，Riwal 随后介绍他叫 Malo。",
+   "anchor": "a human man of sixty in a coat brushed so carefully that I can see the lines of the brush in it",
+   "start": 4077,
+   "end": 4172
+  },
+  {
+   "fact": "Malo 说不怕 Ankou 的两个理由是按季付钱、不吼人。",
+   "anchor": "He pays quarterly and he does not shout.",
+   "start": 4462,
+   "end": 4502
+  },
+  {
+   "fact": "Riwal 说 Trevern 的医生一年来三次，专为 Malo 看病。",
+   "anchor": "The physician from Trevern, for Malo, three times a year.",
+   "start": 5877,
+   "end": 5934
+  },
+  {
+   "fact": "Riwal 说 Malo 每周一和周四进城，城里的信由他取回。",
+   "anchor": "Malo goes in on Mondays and Thursdays.",
+   "start": 7064,
+   "end": 7102
+  },
+  {
+   "fact": "Riwal 说门上的钟在他被叫时响，即沼地里有人将死。",
+   "anchor": "The bell over the gate rings when I am wanted",
+   "start": 7638,
+   "end": 7683
+  },
+  {
+   "fact": "Malo 说在他之前有两个管家，都没在这宅子待满三个月，原因是门钟夜响。",
+   "anchor": "Two housekeepers kept this house before me, madam. Neither stayed three months.",
+   "start": 12376,
+   "end": 12455
+  }
+ ]
+}
