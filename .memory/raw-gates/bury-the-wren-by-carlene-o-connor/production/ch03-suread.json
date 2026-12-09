@@ -1,0 +1,61 @@
+{
+ "book": "bury-the-wren-by-carlene-o-connor",
+ "chapter": "ch03",
+ "text": "notes/books/mystery-thriller/bury-the-wren-by-carlene-o-connor/text/ch03_chapter_1.txt",
+ "facts": [
+  {
+   "fact": "Druí-én 站在小丘顶上眺望 Kilmurray Bay",
+   "anchor": "Druí-én planted himself at the top of the small hill",
+   "start": 85,
+   "end": 137
+  },
+  {
+   "fact": "他身旁矗立着 Minard 城堡（克伦威尔军炸过仍不倒）",
+   "anchor": "Minard Castle loomed next to him",
+   "start": 416,
+   "end": 448
+  },
+  {
+   "fact": "他在等迟到了十二分钟的 Rory Bell",
+   "anchor": "Twelve minutes late",
+   "start": 983,
+   "end": 1002
+  },
+  {
+   "fact": "有人发来变声语音，说知道他们干了什么",
+   "anchor": "I know what you lads have done.",
+   "start": 1368,
+   "end": 1399
+  },
+  {
+   "fact": "他怀疑 Rory 把他们的“罗宾汉”勾当泄露了",
+   "anchor": "Rory must have blabbed to someone about their Robin Hood shenanigans",
+   "start": 1617,
+   "end": 1685
+  },
+  {
+   "fact": "他们现在可能面临谋杀未遂的指控",
+   "anchor": "now they could be looking at attempted murder",
+   "start": 1886,
+   "end": 1931
+  },
+  {
+   "fact": "他自称绝不会伤害老人，哪怕是 Lorcan Sweeney 这种怪人",
+   "anchor": "he would never hurt an old man, even a nutter like Lorcan Sweeney",
+   "start": 2011,
+   "end": 2076
+  },
+  {
+   "fact": "附近就是能治头痛的圣约翰井",
+   "anchor": "Saint John’s Well, known to be holy and cure headaches",
+   "start": 2399,
+   "end": 2453
+  },
+  {
+   "fact": "结尾传来欢快的口哨声，Rory 露面",
+   "anchor": "The sound of cheerful whistling burst onto the scene.",
+   "start": 2860,
+   "end": 2913
+  }
+ ]
+}
