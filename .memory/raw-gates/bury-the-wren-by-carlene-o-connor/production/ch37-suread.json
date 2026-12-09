@@ -1,0 +1,49 @@
+{
+ "book": "bury-the-wren-by-carlene-o-connor",
+ "chapter": "ch37",
+ "text": "notes/books/mystery-thriller/bury-the-wren-by-carlene-o-connor/text/ch37_chapter_35.txt",
+ "facts": [
+  {
+   "fact": "Rory 否认推 Lorcan 下海",
+   "anchor": "I didn’t push Lorcan overboard, you eejit.",
+   "start": 23,
+   "end": 65
+  },
+  {
+   "fact": "Rory 说买了戒指，Moira 嫌钻石小",
+   "anchor": "I bought a ring. She turned it down.",
+   "start": 780,
+   "end": 816
+  },
+  {
+   "fact": "Moira 给他最后通牒：新年前夜前求婚",
+   "anchor": "She gave me an ultimatum.",
+   "start": 1880,
+   "end": 1905
+  },
+  {
+   "fact": "Moira 说自己追求者众多",
+   "anchor": "She said she’s bombarded by suitors",
+   "start": 2079,
+   "end": 2114
+  },
+  {
+   "fact": "Druí-én 猜 Moira 知道 Rory 太多秘密",
+   "anchor": "Moira knows too much, doesn’t she?",
+   "start": 2394,
+   "end": 2428
+  },
+  {
+   "fact": "Rory 否认她知道“我们的事”",
+   "anchor": "Not our secret, I swear.",
+   "start": 2599,
+   "end": 2623
+  },
+  {
+   "fact": "结尾 Druí-én 逼问",
+   "anchor": "What other secrets have you been keeping, Rory Bell?",
+   "start": 2748,
+   "end": 2800
+  }
+ ]
+}
