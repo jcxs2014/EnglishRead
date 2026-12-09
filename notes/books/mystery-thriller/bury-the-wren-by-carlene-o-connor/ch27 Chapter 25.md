@@ -18,7 +18,7 @@ modified: "2026-12-09"
 **中文理解**：Aydan 开口先道歉，承认自己漏说了圣诞夜发生的一件事。
 **关键词**：apologizing / left out / Christmas night
 **为什么这样写**：不解释内容，先认错，反而让听者（和读者）立刻竖耳朵；“left out”比“撒谎”轻，却是最刺人的字眼。
-**读者视角提示**：上一章 Nessa 说“必须告诉他”，这里终于落地；但坦白才刚开始。
+**读者视角提示**：Nessa 此前说“必须告诉他”，这里终于落地；但坦白才刚开始。
 
 > **原句 2:** "“Around 9 P.M. Christmas night I received a call from our manager, Tadgh. He’d been alerted that the alarms in the restaurant had gone off, so he went to check it out. When he arrived, he found Rory inside, frantically trying to enter the code to shut it off.”"
 
@@ -31,7 +31,7 @@ modified: "2026-12-09"
 
 **中文理解**：Aydan 说 Rory 打开了办公室的保险箱，想拿走两千欧。
 **关键词**：office safe / two thousand euro
-**为什么这样写**：一个具体数字比“偷钱”更有分量；也解释了前一章里 Rory 为什么急着要钱。
+**为什么这样写**：一个具体数字比“偷钱”更有分量；也解释了 Rory 为什么急着要钱。
 **读者视角提示**：Nessa 随即反问“你还在骗我？”，说明两千欧也不是她听过的最新版本。
 
 > **原句 4:** "Aydan swallowed hard. He closed his eyes. “Yes. But luckily Tadgh recognized him straightaway.”"
@@ -45,7 +45,7 @@ modified: "2026-12-09"
 
 **中文理解**：Brendan 说 Dervla 暗示过自己可能怀孕；Nessa 的声音把所有人吓了一跳，她质问家里是不是每个人都瞒着她。
 **关键词**：Dervla / pregnant / startled / hiding things
-**为什么这样写**：Rory 的秘密刚清完，又来一个更私人的；Nessa 的爆发把“案情”变成“家事”，读者也第一次听见 Dervla 可能怀孕。
+**为什么这样写**：Rory 的秘密刚清完，又来一个更私人的；Nessa 的爆发把“案情”变成“家事”，读者也听见 Dervla 可能怀孕。
 **读者视角提示**：Aydan 的反应是否认：Rory 已经和 Dervla 断了。Brendan 的意思是：他们恐怕没断。
 
 > **原句 6:** "“Are you going to tell everyone that our dead son is a thief?” Nessa said. “Because there’s no proof. Taking money from your parents isn’t a crime.”"

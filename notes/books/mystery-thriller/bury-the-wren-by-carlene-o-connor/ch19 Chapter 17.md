@@ -25,7 +25,7 @@ modified: "2026-12-09"
 **中文理解**：Cormac 报告 Paul 的现场：没有绳子，只有一些细微的不对劲，比如地毯歪了，像是有人把尸体拖进卧室。
 **关键词**：No rope / amiss / Skewed rugs / dragged
 **为什么这样写**：一句话把 Paul 与 Rory 的死法分开（无绳），又不肯轻易收束（地毯像是拖尸痕迹）；“minor signs”是警察的谨慎。
-**读者视角提示**：前一章 Dimpna 已经怀疑地毯；这里由 Cormac 正式把它当成证据线。
+**读者视角提示**：Dimpna 在发现尸体时就怀疑过地毯；这里由 Cormac 正式把它当成证据线。
 
 > **原句 3:** "“Turns out Rory was selling PEDs—performance-enhancing drugs— little vials to other athletes. This was during his senior year. Not sure if he continued doing it in uni—we’ll have to talk to the coach and the entire rugby team.”"
 

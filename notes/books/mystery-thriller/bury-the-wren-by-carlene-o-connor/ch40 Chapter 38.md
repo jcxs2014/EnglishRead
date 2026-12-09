@@ -18,13 +18,13 @@ modified: "2026-12-09"
 **中文理解**：Lennon 弯腰从床下掏出东西，站起身时每只戴手套的手里都托着一样东西；Cormac 张着嘴盯住那两只死鹪鹩。
 **关键词**：underneath the bed / gloved hand / two dead wrens
 **为什么这样写**：三个动作先制造“他要拿出什么”的悬念，最后才把画面落在两只死鸟上；戴手套的手也让物证意识贯穿动作。
-**读者视角提示**：这已经是本案里出现的第五只还是第六只死鹪鹩了？数一数：Dimpna 门口、Rory 胸口、Paul 屋里、床下两只。
+**读者视角提示**：本案至此已出现五只死鹪鹩：Dimpna 门口、Rory 胸口、Paul 屋里、床下两只。
 
 > **原句 2:** "“First of all, Dervla agreed to take a test—she’s not pregnant.” “That’s a relief,” Cormac said."
 
 **中文理解**：Barb 在电话里先说：Dervla 同意做检测，她没有怀孕。Cormac 说那真是松了口气。
 **关键词**：take a test / not pregnant / relief
-**为什么这样写**：上一章的所有猜测被一句医学结果收束；Cormac 的反应也说明他一直把这件事放在心上。
+**为什么这样写**：此前的所有猜测被一句医学结果收束；Cormac 的反应也说明他一直把这件事放在心上。
 **读者视角提示**：注意“我没怀孕”并不会让 Dervla 好过，后文原句还补了一句“即使她自己不这么觉得”。
 
 > **原句 3:** "“There’s more,” Barb said. “She visited Paul on Christmas night.” “She said she was at her house all night.” She lied."
@@ -94,4 +94,4 @@ modified: "2026-12-09"
 | interviews | 访谈；问询 | Police interviews tended to be mood killers. |
 
 ## 一句话总结
-床下的两只死鹪鹩、标本师的话、Mackey 的画和毒理报告把嫌疑人一个个筛掉，最后却在酒馆老板一句“他戴过那个马头”里全部重排——Lorcan 不只是受害者，他还有一台会讲故事的旧道具。
+床下的两只死鹪鹩、标本师的话、Mackey 的画和毒理报告把嫌疑人一个个筛掉，最后却在酒馆老板一句“他戴过那个马头”里全部重排——Lorcan 不只是受害者，他还有一件会讲故事的旧道具。

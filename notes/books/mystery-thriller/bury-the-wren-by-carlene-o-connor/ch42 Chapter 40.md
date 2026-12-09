@@ -46,7 +46,7 @@ modified: "2026-12-09"
 **中文理解**：她承认：是她扮成 Wren Boy 藏在船上，把龙虾笼绳缠在父亲脚上；可他没有死。
 **关键词**：Wren Boy / hid on his boat / lobster pot ropes / didn’t die
 **为什么这样写**：一句话把全书最早的谜（谁袭击了 Lorcan）掀开；“可他没有死”又带着失望，暴露她的动机不是恨父亲，而是恨他挡路。
-**读者视角提示**：她说“我求了他多少次说我是愿意的”，意思是父亲告 Rory 强奸，让她失去了 Rory。
+**读者视角提示**：她后来解释：她告诉过他多少次自己愿意，父亲仍要告 Rory 强奸，让她失去了 Rory。
 
 > **原句 6:** "“After they found Rory, at the parade, he was telling stories to children. I saw it in his eyes when he looked at me. That’s why he’s been bossing me around.”"
 

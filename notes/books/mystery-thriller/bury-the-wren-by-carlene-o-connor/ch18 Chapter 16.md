@@ -57,7 +57,7 @@ modified: "2026-12-09"
 
 > **原句 7:** "But given this had been the last theft as of now, he wondered if that was the reason for the high amount. Maybe the thief knew it was his last hit? Luckily, in addition to insurance, he assumed, the town had rallied around the center and replaced every bit of it and then some."
 
-**中文理解**：但这是目前最后一票，金额又突然翻了倍，他忍不住想：盗贼会不会知道这是最后一次？好在除了保险，他猜镇子也把钱补齐了，甚至多补了一些。
+**中文理解**：但这是目前最后一票，金额又突然涨到三倍多，他忍不住想：盗贼会不会知道这是最后一次？好在除了保险，他猜镇子也把钱补齐了，甚至多补了一些。
 **关键词**：last theft / high amount / last hit / insurance / rallied around
 **为什么这样写**：把“金额异常”写成一条可以推的线索，而不是单纯数字；最后一句又把社区的温度带进来，与盗窃形成对照。
 **读者视角提示**：“最后一票”的假设与凶手是否还在镇上有关；钱被补齐，也意味着现场少了“缺钱”这种动机线索。

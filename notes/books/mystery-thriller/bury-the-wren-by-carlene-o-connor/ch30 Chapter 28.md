@@ -23,7 +23,7 @@ modified: "2026-12-09"
 > **原句 2:** "She didn’t approve. Cormac knew her well enough by now. Was it because Lorcan Sweeney was in a wheelchair? Again, if he could get himself to the parade, he could get to the station."
 **中文理解**：Ann 不赞成让 Lorcan 来警局；Cormac 猜她是在照顾坐轮椅的 Lorcan，但他坚持：既然 Lorcan 能去游行，就能来警局。
 **关键词**：approve / wheelchair / parade
-**为什么这样写**：三个短句里放进沉默的反对、一个反问和一句让步，Cormac 的直脾气与 Ann 不说话的立场形成对照；`Again` 表明这不是第一次为此争论。
+**为什么这样写**：三个短句里放进沉默的反对、一个反问和一句让步，Cormac 的直脾气与 Ann 不说话的立场形成对照；`Again` 表明这话他说过不止一次。
 **读者视角提示**：坐轮椅在这里是人物冲突，不是案情事实；留意 Cormac 的同理心与他的原则哪个先占上风。
 
 > **原句 3:** "This would be his first time leading a briefing. … Lennon had covered nearly every inch of space on it, which was considerable given it took up the entire back wall. He certainly was putting his all into it."
@@ -47,7 +47,7 @@ modified: "2026-12-09"
 > **原句 6:** "Lennon was just doing his job, but Cormac felt blindsided. … Was Dimpna officially a suspect? If so, Cormac would be off this case. Was that Lennon’s ultimate goal? Did he resent that Cormac had been assigned?"
 **中文理解**：Cormac 承认 Lennon 是在履职，却仍觉得自己被蒙在鼓里；他担心 Dimpna 已被正式列为嫌疑人，而那样他就得退出此案，甚至怀疑这是 Lennon 的目的，或 Lennon 本就对自己被指派来此心存不满。
 **关键词**：blindsided / suspect / ultimate goal / assigned
-**为什么这样写**：结尾不写外部动作，只写连续的问句，把职业伦理与私人信任的冲突收进 Cormac 的内心；最后一个问题没有答案，正好留给下一章。
+**为什么这样写**：结尾不写外部动作，只写连续的问句，把职业伦理与私人信任的冲突收进 Cormac 的内心；最后一个问题没有答案，正好留在这里。
 **读者视角提示**：这是 Cormac 的推测，不是证据——Lennon 是否真想挤走他，原文没有回答；读者应把「怀疑」和「事实」分开。
 
 ## 本章词汇

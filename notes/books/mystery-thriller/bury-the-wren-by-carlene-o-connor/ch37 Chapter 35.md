@@ -24,7 +24,7 @@ modified: "2026-12-09"
 
 **中文理解**：Rory 说 Moira 给了他最后通牒：新年前夜前求婚，否则就分手。
 **关键词**：ultimatum / propose / New Year’s Eve / done
-**为什么这样写**：一句话把订婚传闻从“浪漫”翻成“压力”；时间点正好落在 Rory 死后的第二天，动机意味更强。
+**为什么这样写**：一句话把订婚传闻从“浪漫”翻成“压力”；而新年前夜这个期限，恰好在他死后才到来，动机意味更强。
 **读者视角提示**：这与 Moira 后来对 Nessa 说的“他要向我求婚”互为镜像，到底是谁逼谁，值得记下。
 
 > **原句 3:** "“Whatever’s about to come out of your mouth is a damn lie. She knows all your dirty little secrets, doesn’t she?”"
@@ -39,7 +39,7 @@ modified: "2026-12-09"
 **中文理解**：Druí-én 慢条斯理地说：好啊，说说看，你还藏着什么秘密，Rory Bell？
 **关键词**：My, my, my / other secrets / keeping
 **为什么这样写**：三个短句带着猫玩老鼠的从容；“other secrets”暗示他知道的不止一件，而 Rory 已经被逼到墙角。
-**读者视角提示**：本章到此为止，没有任何答案；这种断法把悬念交给下一章。
+**读者视角提示**：本章到此为止，没有答案；这种断法把悬念交给后文。
 
 ## 本章词汇
 ### ⭐⭐⭐ 高级
