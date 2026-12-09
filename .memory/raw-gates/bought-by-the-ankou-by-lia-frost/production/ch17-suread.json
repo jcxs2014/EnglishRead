@@ -4,82 +4,52 @@
  "text": "notes/books/novels/bought-by-the-ankou-by-lia-frost/text/ch17_riwal.txt",
  "facts": [
   {
-   "fact": "四人在客厅定计划，Corentin 的椅子在中央，没人会移动他，他也不肯被移动",
-   "anchor": "We make the plan in the parlor, the four of us",
+   "fact": "四人（Enora、Riwal、Katell、Corentin）在客厅围着 Corentin 的椅子制定计划，没人肯移动他。",
+   "anchor": "We make the plan in the parlor, the four of us, with Corentin’s chair in the middle",
    "start": 20,
-   "end": 66
+   "end": 103
   },
   {
-   "fact": "黄昏落闩；Yannick 的狗留院；Enora 与 Riwal 每夜站在院里 Katell 灯光所及处，让那东西看见它偷来的脸与唯一能带它过门的生物站在一起",
-   "anchor": "inside the reach of Katell’s lamp",
-   "start": 285,
-   "end": 318
+   "fact": "约定：那东西来时由 Enora 对它念祖母的话，趁它不能动时 Riwal 拿下它。",
+   "anchor": "If it comes, Enora says the grandmother’s words to it. While it cannot move, I take it.",
+   "start": 446,
+   "end": 533
   },
   {
-   "fact": "若它来，Enora 对祖母的话；它不能动时 Riwal 拿下它；她问「若祖母说错了呢」；他答「那就是院子里和我在一起的东西，我没遇过带不走的」；她说「你没遇过这个」；他答「没有」",
-   "anchor": "Then it is a thing in a yard with me",
-   "start": 585,
-   "end": 621
+   "fact": "Katell 立下规矩：天黑后不放任何人进来，任何声音叫名字都不许应。",
+   "anchor": "Nobody in after dark. Nobody answered by name, in any voice.",
+   "start": 862,
+   "end": 922
   },
   {
-   "fact": "Corentin 在椅中说「别安排我了，给我点有盐的东西」",
-   "anchor": "Stop arranging me",
-   "start": 710,
-   "end": 727
-  },
-  {
-   "fact": "Katell 自己定规矩：天黑后不许进人、不许用任何声音应答名字；「如果它说它是 Nora，它不是。Nora 在院子里我看得见的地方」",
-   "anchor": "If it says it’s Nora, it isn’t",
+   "fact": "Katell 说若它自称 Nora 就不是 Nora，真 Nora 在她看得见的院子里。",
+   "anchor": "If it says it’s Nora, it isn’t. Nora’s in the yard where I can see her.",
    "start": 924,
-   "end": 954
+   "end": 995
   },
   {
-   "fact": "它从不越过他的就寝时间：黄昏到他打盹，之后到下次之前什么都不来；所以两人守到他睡着，女孩进屋喂他，Riwal 独自站湿地里",
-   "anchor": "Never past his bedtime",
-   "start": 1093,
-   "end": 1115
+   "fact": "Katell 说它只从黄昏待到 Corentin 打瞌睡，之后到下次之前再无动静。",
+   "anchor": "Dusk to when he nodded off, and then nothing till the next time.",
+   "start": 1145,
+   "end": 1209
   },
   {
-   "fact": "周五夜露水透靴；Enora 与他在屋檐下站一小时不说话；她听巷子，他听她听；巷子什么也没有",
-   "anchor": "Nothing comes down it",
-   "start": 1590,
-   "end": 1611
+   "fact": "周六早上 Riwal 又给 Corentin 做了一次检读，结论是与前一天相同。",
+   "anchor": "Saturday morning I read him again.",
+   "start": 1698,
+   "end": 1732
   },
   {
-   "fact": "周六晨他再读 Corentin：同昨日；没被取走、也没还回；伤处老了一天",
-   "anchor": "He is the same as yesterday",
-   "start": 1735,
-   "end": 1762
+   "fact": "Riwal 说追了它一年、从未亲眼见过，只搬运过十个它留下的死者。",
+   "anchor": "I have carried ten of its leavings.",
+   "start": 2348,
+   "end": 2383
   },
   {
-   "fact": "Katell 在门口松口气：这是复活节以来这房子第一个好消息；他没有纠正她，也不知道她是否错了",
-   "anchor": "the first good news this house has had since Easter",
-   "start": 1931,
-   "end": 1982
-  },
-  {
-   "fact": "周六夜灯移近门；每个脚步他们都停下听，全都走过；他承认：追了一年从未见过它，只见过十份遗留；「我站在空地上，用妻子当诱饵，是我把她放那儿的；我生平第一次怕黑」",
-   "anchor": "I am afraid of the dark for the first time in my life",
-   "start": 2645,
-   "end": 2698
-  },
-  {
-   "fact": "她没说话，把手伸进他外套、平贴胸口，留在那里",
-   "anchor": "She puts her hand inside my coat",
-   "start": 2738,
-   "end": 2770
-  },
-  {
-   "fact": "他留在屋檐下；十二英里外有人将死，Kerlann 门上的钟为一个站在院里靴子沾露的人而响；他不用钟也知道——「线」在他身侧；暂不说",
-   "anchor": "The bell is for the house",
-   "start": 3094,
-   "end": 3119
-  },
-  {
-   "fact": "三夜无事；猎人自他们来后一直安静，不知它在做什么；「我知道它没走，也知道我不能永远站在这儿」",
-   "anchor": "I cannot stand here forever",
-   "start": 3329,
-   "end": 3356
+   "fact": "Riwal 感到十二英里外、过了 Morlac 与 Trevern，今晚有人在黑暗中死去，而无人引渡。",
+   "anchor": "Twelve miles off, past Morlac, past Trevern, somebody is dying in the dark tonight",
+   "start": 2862,
+   "end": 2944
   }
  ]
 }

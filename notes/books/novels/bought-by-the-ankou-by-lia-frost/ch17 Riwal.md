@@ -23,7 +23,11 @@ modified: "2026-12-09"
 
 **读者视角提示**：这是全章唯一一次完整说明计划；「take it through a door」指 Ankou 引渡灵魂的能力，后文会用到。
 
-> **原句 2:** "Then it is a thing in a yard with me, and I have never met one I could not carry.” “You’ve never met this one.” “No.”"
+> **原句 2:** "Then it is a thing in a yard with me, and I have never met one I could not carry.”
+>
+> “You’ve never met this one.”
+>
+> “No.”"
 
 **中文理解**：「那它就是院子里和我在一起的一个东西，而我还没遇到过我带不走的东西。」
 >
@@ -37,7 +41,17 @@ modified: "2026-12-09"
 
 **读者视角提示**：这段是计划唯一的「如果失败」讨论；下一段 Corentin 的插话把紧张打散。
 
-> **原句 3:** "This is worse. I am standing in the open with my wife beside me as the lure, and I put you there, and I am afraid of the dark for the first time in my life."
+> **原句 3:** "Nobody answered by name, in any voice. “If it says it’s Nora, it isn’t. Nora’s in the yard where I can see her.”"
+
+**中文理解**：不许用任何声音应答名字。「如果它说它是 Nora，它不是。Nora 在院子里我看得见的地方。」
+
+**关键词**：Nobody answered by name / If it says it’s Nora / in the yard where I can see her
+
+**为什么这样写**：Katell 自己把守夜规则说全：不应名字、只认院子里那个看得见的 Nora。前一句堵住「以声音认亲」，后一句给出唯一合法的辨认标准——眼睛，不是耳朵。
+
+**读者视角提示**：这条规则在 ch20 的关键时刻被 Enora 反过来用：她靠「声音没有回声」而不是名字识破怪物。
+
+> **原句 4:** "This is worse. I am standing in the open with my wife beside me as the lure, and I put you there, and I am afraid of the dark for the first time in my life."
 
 **中文理解**：这更糟。我站在空地上，让妻子在我身边当诱饵——是我把你放在那儿的——而我生平第一次怕黑。
 
@@ -47,7 +61,7 @@ modified: "2026-12-09"
 
 **读者视角提示**：他说「怕黑」不是修辞；Ankou 在黑暗里工作了几百年，这是他第一次在黑暗里失去掌控。
 
-> **原句 4:** "She does not say anything to that. She puts her hand inside my coat, flat on my chest, and leaves it there."
+> **原句 5:** "She does not say anything to that. She puts her hand inside my coat, flat on my chest, and leaves it there."
 
 **中文理解**：她什么也没说。她把手伸进我的外套，平放在我胸口，就那么放着。
 
@@ -57,7 +71,7 @@ modified: "2026-12-09"
 
 **读者视角提示**：这是全书最安静的安慰；没有对话，没有承诺，只有手的重量。
 
-> **原句 5:** "Twelve miles off, past Morlac, past Trevern, somebody is dying in the dark tonight, and the bell over my gate at Kerlann is ringing for a man who is standing in a yard with the dew in his boots.
+> **原句 6:** "Twelve miles off, past Morlac, past Trevern, somebody is dying in the dark tonight, and the bell over my gate at Kerlann is ringing for a man who is standing in a yard with the dew in his boots.
 >
 > I do not need the bell to know it."
 
@@ -71,7 +85,7 @@ modified: "2026-12-09"
 
 **读者视角提示**：「十二英里」是铸坊到 Kerlann 的距离；下一句「The bell is for the house」解释钟只是通知，真正的感知在他身侧的「线」。
 
-> **原句 6:** "The hunter has been quiet since we came, and I do not know what it is doing. I know it is not gone, and I know I cannot stand here forever."
+> **原句 7:** "The hunter has been quiet since we came, and I do not know what it is doing. I know it is not gone, and I know I cannot stand here forever."
 
 **中文理解**：自我们来后，猎手一直安静，我不知道它在做什么。我知道它没有走，也知道我不能永远站在这里。
 

@@ -1,0 +1,55 @@
+{
+ "book": "bought-by-the-ankou-by-lia-frost",
+ "chapter": "ch17",
+ "text": "notes/books/novels/bought-by-the-ankou-by-lia-frost/text/ch17_riwal.txt",
+ "facts": [
+  {
+   "fact": "四人（Enora、Riwal、Katell、Corentin）在客厅围着 Corentin 的椅子制定计划，没人肯移动他。",
+   "anchor": "We make the plan in the parlor, the four of us, with Corentin’s chair in the middle",
+   "start": 20,
+   "end": 103
+  },
+  {
+   "fact": "约定：那东西来时由 Enora 对它念祖母的话，趁它不能动时 Riwal 拿下它。",
+   "anchor": "If it comes, Enora says the grandmother’s words to it. While it cannot move, I take it.",
+   "start": 446,
+   "end": 533
+  },
+  {
+   "fact": "Katell 立下规矩：天黑后不放任何人进来，任何声音叫名字都不许应。",
+   "anchor": "Nobody in after dark. Nobody answered by name, in any voice.",
+   "start": 862,
+   "end": 922
+  },
+  {
+   "fact": "Katell 说若它自称 Nora 就不是 Nora，真 Nora 在她看得见的院子里。",
+   "anchor": "If it says it’s Nora, it isn’t. Nora’s in the yard where I can see her.",
+   "start": 924,
+   "end": 995
+  },
+  {
+   "fact": "Katell 说它只从黄昏待到 Corentin 打瞌睡，之后到下次之前再无动静。",
+   "anchor": "Dusk to when he nodded off, and then nothing till the next time.",
+   "start": 1145,
+   "end": 1209
+  },
+  {
+   "fact": "周六早上 Riwal 又给 Corentin 做了一次检读，结论是与前一天相同。",
+   "anchor": "Saturday morning I read him again.",
+   "start": 1698,
+   "end": 1732
+  },
+  {
+   "fact": "Riwal 说追了它一年、从未亲眼见过，只搬运过十个它留下的死者。",
+   "anchor": "I have carried ten of its leavings.",
+   "start": 2348,
+   "end": 2383
+  },
+  {
+   "fact": "Riwal 感到十二英里外、过了 Morlac 与 Trevern，今晚有人在黑暗中死去，而无人引渡。",
+   "anchor": "Twelve miles off, past Morlac, past Trevern, somebody is dying in the dark tonight",
+   "start": 2862,
+   "end": 2944
+  }
+ ]
+}
