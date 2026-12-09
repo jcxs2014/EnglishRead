@@ -4,52 +4,52 @@
  "text": "notes/books/novels/bought-by-the-ankou-by-lia-frost/text/ch21_riwal.txt",
  "facts": [
   {
-   "fact": "他抱她上车道，边走边读她：冷、力竭、笑底下仍怕；那东西抓她手腕不到一分钟，只取走一周寿命，不多；手臂会疼一个月；她活着",
-   "anchor": "I read her as I go, because I can",
-   "start": 48,
-   "end": 81
+   "fact": "Riwal 把 Enora 抱上巷子，边走边读取她的身体状况。",
+   "anchor": "Icarry her up the lane, and I read her as I go, because I can.",
+   "start": 20,
+   "end": 82
   },
   {
-   "fact": "他松了一口气，不得不停下把她紧紧抱住；她任他抱",
-   "anchor": "I am so relieved",
-   "start": 298,
-   "end": 314
+   "fact": "那东西抓她手腕不到一分钟，只夺走她一周寿命。",
+   "anchor": "The thing had her wrist for less than a minute, and it took a week off her life",
+   "start": 140,
+   "end": 219
   },
   {
-   "fact": "Katell 在门口、门闩已开；她看车道（只有黑）、看 Enora、看他；生平第一次没有指令；然后有四条：毯子、火、脱靴（泥会弄脏地毯）、好椅子不是那条坏腿的",
-   "anchor": "For once in her life Katell has no instruction",
-   "start": 562,
-   "end": 608
+   "fact": "Katell 吩咐拿毯子、生火、把她的靴子脱掉（泥会弄坏地毯）。",
+   "anchor": "Blankets. The fire. Her boots off, the mud will not come out of the rug.",
+   "start": 651,
+   "end": 723
   },
   {
-   "fact": "他把 Enora 放进好椅子、对着师父的椅子；Katell 盖三条毯；Enora 从毯下伸手找到 Corentin 的手握住，牙齿打颤",
-   "anchor": "opposite her master’s",
-   "start": 813,
-   "end": 834
+   "fact": "Riwal 把 Enora 放在好椅子上、面对她师傅的椅子，Katell 给她盖三条毯子。",
+   "anchor": "I put Enora in the good chair, opposite her master’s, and Katell puts three blankets on her",
+   "start": 782,
+   "end": 873
   },
   {
-   "fact": "Corentin 睡着，如她所说整场都没醒",
-   "anchor": "He has slept through it",
-   "start": 1006,
-   "end": 1029
+   "fact": "Enora 从毯子下伸出手，找到 Corentin 的手并握住。",
+   "anchor": "Enora gets her hand out from under all of them and finds Corentin’s, and holds it",
+   "start": 879,
+   "end": 960
   },
   {
-   "fact": "他放手上读：没变化，喂养停了；但被取走的仍缺，没长回；他薄在该厚的地方，全身如此；身体在做人不够时该做的事；杀它没救他",
-   "anchor": "Killing it did not save him",
-   "start": 1480,
-   "end": 1507
+   "fact": "Corentin 一直睡着，像她说的那样全程没醒。",
+   "anchor": "Corentin is asleep. He has slept through it, as she said he would.",
+   "start": 986,
+   "end": 1052
   },
   {
-   "fact": "他收手：羞愧，因为让他们抱了希望；害怕，因为已知道早晨要提出什么；Enora 看着他，他一个字没说",
-   "anchor": "I am ashamed, because I let them hope",
-   "start": 1769,
-   "end": 1806
+   "fact": "Riwal 检查后确认：喂食已停止，但被夺走的部分仍然缺失、没有长回来。",
+   "anchor": "But what the thing took out of him is still gone, and nothing has grown back to fill the place.",
+   "start": 1232,
+   "end": 1327
   },
   {
-   "fact": "他坐在炉边地上、背靠烟囱，手握着三条毯下妻子的脚踝；不睡，把事情想透",
-   "anchor": "my hand round my wife’s ankle",
+   "fact": "Riwal 坐在炉边，手握着毯子下妻子的脚踝，一夜不睡。",
+   "anchor": "my hand round my wife’s ankle under three blankets, and I do not sleep",
    "start": 2016,
-   "end": 2045
+   "end": 2086
   }
  ]
 }

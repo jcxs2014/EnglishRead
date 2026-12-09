@@ -1,0 +1,55 @@
+{
+ "book": "bought-by-the-ankou-by-lia-frost",
+ "chapter": "ch21",
+ "text": "notes/books/novels/bought-by-the-ankou-by-lia-frost/text/ch21_riwal.txt",
+ "facts": [
+  {
+   "fact": "Riwal 把 Enora 抱上巷子，边走边读取她的身体状况。",
+   "anchor": "Icarry her up the lane, and I read her as I go, because I can.",
+   "start": 20,
+   "end": 82
+  },
+  {
+   "fact": "那东西抓她手腕不到一分钟，只夺走她一周寿命。",
+   "anchor": "The thing had her wrist for less than a minute, and it took a week off her life",
+   "start": 140,
+   "end": 219
+  },
+  {
+   "fact": "Katell 吩咐拿毯子、生火、把她的靴子脱掉（泥会弄坏地毯）。",
+   "anchor": "Blankets. The fire. Her boots off, the mud will not come out of the rug.",
+   "start": 651,
+   "end": 723
+  },
+  {
+   "fact": "Riwal 把 Enora 放在好椅子上、面对她师傅的椅子，Katell 给她盖三条毯子。",
+   "anchor": "I put Enora in the good chair, opposite her master’s, and Katell puts three blankets on her",
+   "start": 782,
+   "end": 873
+  },
+  {
+   "fact": "Enora 从毯子下伸出手，找到 Corentin 的手并握住。",
+   "anchor": "Enora gets her hand out from under all of them and finds Corentin’s, and holds it",
+   "start": 879,
+   "end": 960
+  },
+  {
+   "fact": "Corentin 一直睡着，像她说的那样全程没醒。",
+   "anchor": "Corentin is asleep. He has slept through it, as she said he would.",
+   "start": 986,
+   "end": 1052
+  },
+  {
+   "fact": "Riwal 检查后确认：喂食已停止，但被夺走的部分仍然缺失、没有长回来。",
+   "anchor": "But what the thing took out of him is still gone, and nothing has grown back to fill the place.",
+   "start": 1232,
+   "end": 1327
+  },
+  {
+   "fact": "Riwal 坐在炉边，手握着毯子下妻子的脚踝，一夜不睡。",
+   "anchor": "my hand round my wife’s ankle under three blankets, and I do not sleep",
+   "start": 2016,
+   "end": 2086
+  }
+ ]
+}
