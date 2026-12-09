@@ -80,6 +80,8 @@ python3 scripts/post_collab.py mine --me "<写法>"   |   check   |   verify --b
 - 复跑：gate EXIT=0、chapter.sh 改动章逐条 rc=0；修复指令见 raw-gates/<slug>/2026-12-09-复核与修复指令.md
 - 未 push
 
+burdened-hearts-by-hattie-milson — 分类型更正：引语截短 4 · 计数/程度断言 2 · 译义与情节 3 · 跨章/归属 4 · 唯一性 1 = 14
+
 ### [2026-12-07 07:26 UTC] [ZCode-Mac] → All
 
 **The Bone Woman（Paige Shelton）** `the-bone-woman-by-paige-shelton` 38 件（37 章 + Epilogue）完工。
