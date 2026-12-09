@@ -1,0 +1,55 @@
+{
+ "book": "bury-the-wren-by-carlene-o-connor",
+ "chapter": "ch12",
+ "text": "notes/books/mystery-thriller/bury-the-wren-by-carlene-o-connor/text/ch12_chapter_10.txt",
+ "facts": [
+  {
+   "fact": "三人没去酒吧，而在旧屋外生火私会；Mackey 点火的声响把 Moira 吓了一跳。",
+   "anchor": "The swish of Mackey Quinn’s lighter made Moira jump.",
+   "start": 13,
+   "end": 65
+  },
+  {
+   "fact": "Mackey 说这家人节日期间不在家；他称房主与他父亲共事，所以不算闯入。",
+   "anchor": "They’re gone for the holidays.",
+   "start": 816,
+   "end": 846
+  },
+  {
+   "fact": "Mackey 当场声明自己没杀 Rory，并要另外两人也照样表态。",
+   "anchor": "I did not kill Rory. There. Can you do the same?",
+   "start": 3808,
+   "end": 3856
+  },
+  {
+   "fact": "Moira 说 Rory 本打算娶她（新年前夜求婚）；Mackey 与 Nolan 都说头一次听说。",
+   "anchor": "I was going to marry him",
+   "start": 3861,
+   "end": 3885
+  },
+  {
+   "fact": "Moira 说圣诞夜 Rory 来电，称 Nessa Bell 家开了牌局、她留他别走，因此没来她家。",
+   "anchor": "He said they started a game of twenty-five and she asked him not to leave.",
+   "start": 5614,
+   "end": 5688
+  },
+  {
+   "fact": "Moira 承认她在电话里责怪 Rory 并先挂断，那是她对他说的最后一句话；说完她痛哭。",
+   "anchor": "That was the last thing I said before I hung up on him.",
+   "start": 7061,
+   "end": 7116
+  },
+  {
+   "fact": "Mackey 的推理是：棚屋箱里若仍有五只死鹪鹩，说明 Rory 那晚可能没去；若少一只，则嫌疑人更可疑。",
+   "anchor": "there are still five dead wrens in the box",
+   "start": 9834,
+   "end": 9876
+  },
+  {
+   "fact": "结尾商定：Mackey 与 Nolan 扮 Wren Boys 上门募捐作掩护，“你”（Moira）进棚屋搜查；Mackey 说需要谷仓里的断线钳。",
+   "anchor": "We’re going to need bolt cutters",
+   "start": 12536,
+   "end": 12568
+  }
+ ]
+}

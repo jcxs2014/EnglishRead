@@ -32,7 +32,7 @@ modified: "2026-12-09"
 **中文理解**：一位中年妇女推着轮椅上的老人经过，正好挡住 Dimpna 的视线；老人嫌冷，说这种天才该烤火，又怪她不该放 Dervla 跑掉。
 **关键词**：wheelchair / Dervla / complained / view
 **为什么这样写**：先不点名，只让人看到一个脾气坏的老人和无奈的推车女人；他的抱怨比外貌描写更先说明他是谁。
-**读者视角提示**：下一段才揭晓他是 Lorcan Sweeney；先记住他反复念叨的“Dervla”。
+**读者视角提示**：后文才揭晓他是 Lorcan Sweeney；先记住他反复念叨的“Dervla”。
 
 > **原句 4:** "The woman finally began pushing the wheelchair farther down the street. Dimpna agreed with her on one thing—Dervla shouldn’t be her father’s full-time caretaker. She was just seventeen years of age."
 
@@ -60,7 +60,7 @@ modified: "2026-12-09"
 **中文理解**：几个 Wren Boys 在狗面前排成一排，想把它堵住；Dimpna 觉得不妙：狗也会恐慌、幽闭，受惊的狗更容易攻击人。她挤过人群跑到跟前。
 **关键词**：Wren Boys / block him in / panic / claustrophobia / attack
 **为什么这样写**：节日表演者与受惊动物正面相撞，制造出第二条紧张线；Dimpna 的专业判断让她成为全场最冷静的人。
-**读者视角提示**：稻草装在这里第一次从“好看”变成“压迫感”。
+**读者视角提示**：稻草装在这里从“好看”变成“压迫感”。
 
 > **原句 8:** "She didn’t recognize the lad, not when he was in full straw costume, complete with green-painted face and conical hood. But what had everyone staring was the thick rope wrapped around his neck."
 

@@ -1,0 +1,67 @@
+{
+ "book": "bury-the-wren-by-carlene-o-connor",
+ "chapter": "ch25",
+ "text": "notes/books/mystery-thriller/bury-the-wren-by-carlene-o-connor/text/ch25_chapter_23.txt",
+ "facts": [
+  {
+   "fact": "Rory 的卡车被拖走，Darragh 被拘留",
+   "anchor": "Rory’s truck had been towed to the station yard and Darragh Walsh had been taken into custody.",
+   "start": 95,
+   "end": 189
+  },
+  {
+   "fact": "背包找回，内有钱包，无手机",
+   "anchor": "The backpack had been recovered from the press, and Rory’s wallet was inside, but no phone",
+   "start": 292,
+   "end": 382
+  },
+  {
+   "fact": "卡车钥匙还在，驾驶座被推前",
+   "anchor": "The keys were still in the ignition and the driver’s side seat was pushed forward.",
+   "start": 1437,
+   "end": 1519
+  },
+  {
+   "fact": "警局收到匿名线报",
+   "anchor": "The station just received an anonymous tip.",
+   "start": 3089,
+   "end": 3132
+  },
+  {
+   "fact": "圣诞夜十点 Claw Haven 警报响起，有人进去后警报被关掉",
+   "anchor": "alarms went off at Claw Haven",
+   "start": 3170,
+   "end": 3199
+  },
+  {
+   "fact": "目击者说可能是 Tadgh 或 Aydan",
+   "anchor": "possibly the manager, Tadgh Ryan, or Aydan Bell",
+   "start": 3327,
+   "end": 3374
+  },
+  {
+   "fact": "OSP 的 Margaret 请 Cormac 去看初步结果",
+   "anchor": "I have some preliminary findings on Rory Bell and Paul Byrne.",
+   "start": 5537,
+   "end": 5598
+  },
+  {
+   "fact": "Lennon 告知 Bell 家卡车在社区中心谷仓",
+   "anchor": "We found Rory’s truck parked in a barn at the community center.",
+   "start": 6687,
+   "end": 6750
+  },
+  {
+   "fact": "监控拍到一名穿 Wren Boy 装的人",
+   "anchor": "They picked up a man. Dressed as a Wren Boy.",
+   "start": 7534,
+   "end": 7578
+  },
+  {
+   "fact": "结尾 Nessa 说必须告诉 Lennon",
+   "anchor": "We have to tell him",
+   "start": 9762,
+   "end": 9781
+  }
+ ]
+}

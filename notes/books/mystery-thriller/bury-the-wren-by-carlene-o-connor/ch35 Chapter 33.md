@@ -27,7 +27,7 @@ modified: "2026-12-09"
 **为什么这样写**：不在场证明说得随意又具体，像老人回忆一件小事；但“几个小时”也意味着 Dervla 有一阵子无人看管。
 **读者视角提示**：后面 Cormac 会确认：这正好给 Dervla 留出了空档。
 
-> **原句 3:** "“Yes. Anything interesting? Like taxidermy?” Someone was going to start flapping their gums about this line of questioning, but that couldn’t be helped."
+> **原句 3:** "“Anything interesting? Like taxidermy?” Someone was going to start flapping their gums about this line of questioning, but that couldn’t be helped."
 
 **中文理解**：Cormac 顺着“爱好”问：有没有什么有趣的，比如标本制作？他知道这种问法一定会招来闲话，但也顾不得了。
 **关键词**：taxidermy / line of questioning / flapping their gums

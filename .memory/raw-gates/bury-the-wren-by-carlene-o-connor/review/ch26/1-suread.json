@@ -1,0 +1,61 @@
+{
+ "book": "bury-the-wren-by-carlene-o-connor",
+ "chapter": "ch26",
+ "text": "notes/books/mystery-thriller/bury-the-wren-by-carlene-o-connor/text/ch26_chapter_24.txt",
+ "facts": [
+  {
+   "fact": "病理学家 Margaret Flaherty 接待 Cormac",
+   "anchor": "Margaret Flaherty was waiting for Cormac.",
+   "start": 171,
+   "end": 212
+  },
+  {
+   "fact": "Rory 脖子上只有淡淡红痕",
+   "anchor": "There was only a faint red line around the lad’s neck.",
+   "start": 802,
+   "end": 856
+  },
+  {
+   "fact": "结论：绳子是死后放上去的，不是勒死",
+   "anchor": "He was not. The rope must have been placed around his neck after he was dead.",
+   "start": 883,
+   "end": 960
+  },
+  {
+   "fact": "Cormac 说那是渔民的绳子，指向 Lorcan",
+   "anchor": "It’s fisherman’s rope.",
+   "start": 1387,
+   "end": 1409
+  },
+  {
+   "fact": "死因可能是意外过量、蓄意过量或中毒",
+   "anchor": "my guess is that we are either dealing with some kind of accidental overdose, purposeful overdose, or poison",
+   "start": 1962,
+   "end": 2070
+  },
+  {
+   "fact": "尸检显示缺氧与肺水肿",
+   "anchor": "bluish discoloration from respiratory depression leading to hypoxia and pulmonary edema",
+   "start": 2452,
+   "end": 2539
+  },
+  {
+   "fact": "Rory 掌心画着一只鹪鹩",
+   "anchor": "In crude ink, drawn in the center, was a wren.",
+   "start": 4121,
+   "end": 4167
+  },
+  {
+   "fact": "Paul 掌心也有同样的鹪鹩",
+   "anchor": "he had an identical wren drawn in the same black, smeared ink",
+   "start": 4722,
+   "end": 4783
+  },
+  {
+   "fact": "Margaret 判断图案是死后所画",
+   "anchor": "They’re sitting on top of the skin, as opposed to being absorbed",
+   "start": 5019,
+   "end": 5083
+  }
+ ]
+}

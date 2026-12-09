@@ -1,0 +1,61 @@
+{
+ "book": "bury-the-wren-by-carlene-o-connor",
+ "chapter": "ch29",
+ "text": "notes/books/mystery-thriller/bury-the-wren-by-carlene-o-connor/text/ch29_chapter_27.txt",
+ "facts": [
+  {
+   "fact": "她急着看 Paul 的视频",
+   "anchor": "Paul’s video message loomed in her mind. She needed to see it straightaway.",
+   "start": 130,
+   "end": 205
+  },
+  {
+   "fact": "她给 Cormac 留言",
+   "anchor": "I have some news about Paul. I’m actually headed over to his cottage.",
+   "start": 768,
+   "end": 837
+  },
+  {
+   "fact": "Lennon 说 Cormac 去见病理学家",
+   "anchor": "Cormac went to meet with the state pathologist.",
+   "start": 1047,
+   "end": 1094
+  },
+  {
+   "fact": "警方已完成 cottage 取证",
+   "anchor": "We’re finished",
+   "start": 1329,
+   "end": 1343
+  },
+  {
+   "fact": "她坦白见过律师 John Keane",
+   "anchor": "I actually just spoke to him",
+   "start": 1586,
+   "end": 1614
+  },
+  {
+   "fact": "她告诉 Lennon 自己是唯一继承人",
+   "anchor": "I’m the sole beneficiary of Paul’s will.",
+   "start": 2471,
+   "end": 2511
+  },
+  {
+   "fact": "Lennon 语气惊讶又怀疑",
+   "anchor": "He sounded surprised",
+   "start": 2526,
+   "end": 2546
+  },
+  {
+   "fact": "Lennon 说搜查时没看到给她的东西",
+   "anchor": "We did a thorough sweep of his cottage and we didn’t see anything addressed to you.",
+   "start": 3950,
+   "end": 4033
+  },
+  {
+   "fact": "结尾她决定抢先看视频",
+   "anchor": "But only if Cormac gets ahold of me before I get the USB drive into Paul’s laptop",
+   "start": 4265,
+   "end": 4346
+  }
+ ]
+}

@@ -32,7 +32,7 @@ modified: "2026-12-09"
 **中文理解**：Sheila 说，如果查出来 Paul 是被谋杀的，她们俩都会是头号嫌疑人；Dimpna 正喝一口酒，被这话呛得咳起来。
 **关键词**：murdered / top suspects / wrong pipe / coughing fit
 **为什么这样写**：把最重的指控用最平常的语气抛出来，再用呛酒的身体反应写震惊；“我们”两个字才是真正扎人的地方。
-**读者视角提示**：Sheila 不是随口一说，她接着会用“你以后会明白”把话吊着。
+**读者视角提示**：Sheila 不是随口一说，她接着会用 "You’ll find out." 把话吊着。
 
 > **原句 4:** "Whoever the lad was, he was fast. Probably just a teenager. It was difficult to run in the snow, and Dimpna felt as if they were going in slow motion."
 
@@ -46,7 +46,7 @@ modified: "2026-12-09"
 **中文理解**：马头一摘，露出她哥哥 Donnecha 的脸；她喊出他的名字，他倒得意地说“逮到你了吧”。
 **关键词**：horse head / brother / Donnecha / Got ya
 **为什么这样写**：一个“追凶”的紧张段被一句话泄气，显出本书的幽默；也说明马头在街上已经落入旁人手里。
-**读者视角提示**：Donnecha 说“想吓你一下”，可他捡到的是命案现场的东西，这点不会因为好笑就消失。
+**读者视角提示**：Donnecha 捡到的是命案现场的东西，这点不会因为好笑就消失。
 
 > **原句 6:** "“It was lying in the middle of the street.” The lad pulling the cart had simply ditched it and ran. “What do you mean it’s part of a murder probe?”"
 

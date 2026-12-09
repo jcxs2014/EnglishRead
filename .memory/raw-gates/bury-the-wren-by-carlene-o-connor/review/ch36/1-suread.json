@@ -1,0 +1,55 @@
+{
+ "book": "bury-the-wren-by-carlene-o-connor",
+ "chapter": "ch36",
+ "text": "notes/books/mystery-thriller/bury-the-wren-by-carlene-o-connor/text/ch36_chapter_34.txt",
+ "facts": [
+  {
+   "fact": "Cormac 请 Barb 问 Dervla",
+   "anchor": "I would like you to question Dervla.",
+   "start": 206,
+   "end": 242
+  },
+  {
+   "fact": "Lorcan 反对 Dervla 与 Paul 做朋友",
+   "anchor": "A grown man does not have friends who are seventeen years of age.",
+   "start": 1289,
+   "end": 1354
+  },
+  {
+   "fact": "Lorcan 骂女儿并威胁回家用棍子打她",
+   "anchor": "You she-devil!",
+   "start": 2763,
+   "end": 2777
+  },
+  {
+   "fact": "Dervla 当场指控父亲虐待与童工",
+   "anchor": "That’s abuse and child labor!",
+   "start": 3106,
+   "end": 3135
+  },
+  {
+   "fact": "Barb 制止，并安排家政帮助",
+   "anchor": "We don’t hit children with sticks",
+   "start": 3212,
+   "end": 3245
+  },
+  {
+   "fact": "Dervla 坚称她与 Rory 是自愿",
+   "anchor": "It was consensual.",
+   "start": 7345,
+   "end": 7363
+  },
+  {
+   "fact": "她可能怀孕，已停经五天",
+   "anchor": "I’ve missed my period by like five days",
+   "start": 8263,
+   "end": 8302
+  },
+  {
+   "fact": "结尾她说圣诞夜在 Paul 家见过 Rory，而且他不是一个人",
+   "anchor": "I saw Rory on Christmas night. At Paul Byrne’s. And he wasn’t alone.",
+   "start": 10604,
+   "end": 10672
+  }
+ ]
+}

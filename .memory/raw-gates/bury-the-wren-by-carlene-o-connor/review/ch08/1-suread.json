@@ -1,0 +1,55 @@
+{
+ "book": "bury-the-wren-by-carlene-o-connor",
+ "chapter": "ch08",
+ "text": "notes/books/mystery-thriller/bury-the-wren-by-carlene-o-connor/text/ch08_chapter_6.txt",
+ "facts": [
+  {
+   "fact": "Paul 的皮卡停在车道上，人却不见",
+   "anchor": "His pickup truck was in the drive.",
+   "start": 315,
+   "end": 349
+  },
+  {
+   "fact": "Sheila 说与 Paul 这次彻底分手",
+   "anchor": "“We’re done,” Sheila said",
+   "start": 2964,
+   "end": 2989
+  },
+  {
+   "fact": "Sheila 说 Dervla 近来黏着 Paul",
+   "anchor": "Dervla Sweeney hangs out at the community center. She’s become Paul’s little shadow.",
+   "start": 3585,
+   "end": 3669
+  },
+  {
+   "fact": "她在陶瓷青蛙底下找到钥匙",
+   "anchor": "the key to Paul’s cottage was taped beneath it",
+   "start": 6501,
+   "end": 6547
+  },
+  {
+   "fact": "屋内地毯与餐桌歪斜，咖啡机开着，有湿杯印",
+   "anchor": "Usually straight, the rug by the fireplace was turned at an odd angle",
+   "start": 7907,
+   "end": 7976
+  },
+  {
+   "fact": "Paul 死在床边地板上",
+   "anchor": "Paul was lying on the floor at the foot of the bed, directly under his skylight.",
+   "start": 10601,
+   "end": 10681
+  },
+  {
+   "fact": "他已无呼吸，皮肤冰冷发蓝，有尸僵",
+   "anchor": "His chest was not rising.",
+   "start": 10799,
+   "end": 10824
+  },
+  {
+   "fact": "门口地上有第三只死鹪鹩",
+   "anchor": "A third dead wren.",
+   "start": 14396,
+   "end": 14414
+  }
+ ]
+}

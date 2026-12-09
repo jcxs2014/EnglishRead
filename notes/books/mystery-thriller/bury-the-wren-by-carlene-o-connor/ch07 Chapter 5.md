@@ -18,7 +18,7 @@ modified: "2026-12-09"
 **中文理解**：Lorcan 问孩子们是否都听过这个故事，一面望着满屋子入迷的小脸；他们挤在酒吧后厅，靠近炉火。
 **关键词**：captivated / young faces / back room / fire
 **为什么这样写**：先给一个说书人的舞台：火、孩子、期待的脸。读者由此暂时离开犯罪现场，进入口述传说的氛围。
-**读者视角提示**：这是命案当天的另一处场景，注意“ captivated”的孩子与后文不驯的 Dervla 形成对照。
+**读者视角提示**：这是命案当天的另一处场景，注意“captivated”的孩子与后文不驯的 Dervla 形成对照。
 
 > **原句 2:** "For the first time since his accident, he wasn’t being gawked at because of his wheelchair. They wanted a story. And given the shocking events of the morning, the parents were eager to distract their children."
 

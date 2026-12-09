@@ -1,0 +1,55 @@
+{
+ "book": "bury-the-wren-by-carlene-o-connor",
+ "chapter": "ch14",
+ "text": "notes/books/mystery-thriller/bury-the-wren-by-carlene-o-connor/text/ch14_chapter_12.txt",
+ "facts": [
+  {
+   "fact": "Sheila 约 Dimpna 出门散步",
+   "anchor": "Let’s take a walk.",
+   "start": 14,
+   "end": 32
+  },
+  {
+   "fact": "Maeve 在给 Donnecha 读塔罗",
+   "anchor": "Maeve insisted on giving each of her children two readings",
+   "start": 504,
+   "end": 562
+  },
+  {
+   "fact": "Sheila 说她与 Dimpna 都会成头号嫌疑人",
+   "anchor": "If it turns out Paul was murdered, we’ll be the top suspects.",
+   "start": 7239,
+   "end": 7300
+  },
+  {
+   "fact": "Sheila 十天没和 Paul 说话",
+   "anchor": "Ten days ago.",
+   "start": 5795,
+   "end": 5808
+  },
+  {
+   "fact": "马头人是她哥哥 Donnecha",
+   "anchor": "The horse head immediately came off, revealing the face of her brother.",
+   "start": 11486,
+   "end": 11557
+  },
+  {
+   "fact": "Donnecha 说马头是在街中间捡的",
+   "anchor": "It was lying in the middle of the street.",
+   "start": 11765,
+   "end": 11806
+  },
+  {
+   "fact": "酒吧一带停电",
+   "anchor": "Power’s out",
+   "start": 13332,
+   "end": 13343
+  },
+  {
+   "fact": "结尾 Sheila 质疑 Donnecha 为何向她致哀",
+   "anchor": "then why did Donnecha just offer me his condolences?",
+   "start": 16761,
+   "end": 16813
+  }
+ ]
+}

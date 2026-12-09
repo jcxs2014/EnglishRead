@@ -13,8 +13,8 @@ modified: "2026-12-09"
 - **叙事手法**：几乎全用对话推进，夹少量 Dimpna 与 Cormac 的内心观察；暴风雪山庄式的封闭空间，章末用“摄像头被关”完成反转。
 
 ## 精读
-> **原句 1:** "“Sheila, wait up,” Dimpna yelled. “You’re going to fall.” It wasn’t until they had taken several steps forward that Dimpna spotted Cormac. “You’re here,” she said, sounding just as surprised to see him as he was to see her."
-**中文理解**：Dimpna 追着醉酒的 Sheila 喊她慢点、别摔倒；两人往前走了几步，Dimpna 才发现 Cormac 也到了社区中心，而 Cormac 见到她同样意外。
+> **原句 1:** "“You’re going to fall.” It wasn’t until they had taken several steps forward that Dimpna spotted Cormac. “You’re here,” she said, sounding just as surprised to see him as he was to see her."
+**中文理解**：Dimpna 提醒醉酒的 Sheila 当心摔倒；两人往前走了几步，Dimpna 才发现 Cormac 也到了社区中心，而 Cormac 见到她同样意外。
 **关键词**：Dimpna / Sheila / Cormac / spotted
 **为什么这样写**：用 Dimpna 的喊声和她的视角开场，读者跟着她一起“发现”Cormac，而不是先被告知所有人物都已会合；“You’re going to fall”也顺手交代 Sheila 醉得走不稳。
 **读者视角提示**：注意“You’re here”之后的意外感：Sheila 是为 Paul 而来，Dimpna 是陪她而来，Cormac 是办案而来，三种目的马上要撞在一起。

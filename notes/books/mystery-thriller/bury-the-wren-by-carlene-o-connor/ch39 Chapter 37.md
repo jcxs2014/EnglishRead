@@ -39,7 +39,7 @@ modified: "2026-12-09"
 **中文理解**：那剩下就是两个小伙子之一：Mackey Quinn 或 Nolan Gray；他们给她画鹪鹩是巧合，还是凶手的标记？
 **关键词**：Mackey Quinn / Nolan Gray / coincidence / killer’s calling card
 **为什么这样写**：两个问句把家常对话一下拉到命案层；她没有名字证据，只凭“鹪鹩”这个图案，所以只能用问号。
-**读者视角提示**：她随即把母亲画的草图拍照发给 Cormac，这是她第一次主动共享案件线索。
+**读者视角提示**：她随即把母亲画的草图拍照发给 Cormac，这是她主动共享案件线索的一步。
 
 > **原句 5:** "“I don’t know,” Dimpna said as she opened the door. “Because you’re psychic?”"
 

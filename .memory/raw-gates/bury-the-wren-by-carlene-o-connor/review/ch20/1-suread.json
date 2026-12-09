@@ -1,0 +1,55 @@
+{
+ "book": "bury-the-wren-by-carlene-o-connor",
+ "chapter": "ch20",
+ "text": "notes/books/mystery-thriller/bury-the-wren-by-carlene-o-connor/text/ch20_chapter_18.txt",
+ "facts": [
+  {
+   "fact": "停电恢复，街灯照雪",
+   "anchor": "The power had been restored",
+   "start": 13,
+   "end": 40
+  },
+  {
+   "fact": "Tadgh 说 Claw Haven 因 Lorcan 事件陷入财务困境",
+   "anchor": "the restaurant is in financial trouble",
+   "start": 1387,
+   "end": 1425
+  },
+  {
+   "fact": "有顾客因相信 Rory 袭击了 Sweeney 而不去餐馆",
+   "anchor": "some patrons have been steering clear of Claw Haven because they believe Rory is the one who attacked Sweeney",
+   "start": 1637,
+   "end": 1746
+  },
+  {
+   "fact": "Darragh 对 Wren Boys 说中心被他们中的一个偷了",
+   "anchor": "“Sorry, lads, we have no money for you this year. One of you robbed us, remember? It’s you who should be giving us money.”",
+   "start": 3984,
+   "end": 4106
+  },
+  {
+   "fact": "Moira 说 Rory 称 Paul 骚扰他",
+   "anchor": "“Rory said that Paul had been harassing him.”",
+   "start": 7261,
+   "end": 7306
+  },
+  {
+   "fact": "Moira 说 Paul 追问 Lorcan 事故与盗窃案",
+   "anchor": "Asking him all sorts of questions about Lorcan Sweeney’s accident and the thefts",
+   "start": 7596,
+   "end": 7676
+  },
+  {
+   "fact": "Barb 说 Lorcan 是被蓄意袭击",
+   "anchor": "“It wasn’t an accident,” Barb said. “It was a deliberate attack.”",
+   "start": 8626,
+   "end": 8691
+  },
+  {
+   "fact": "结尾 Dimpna 和 Sheila 坐铲雪车到社区中心",
+   "anchor": "Sheila seemed to be stumbling.",
+   "start": 13058,
+   "end": 13088
+  }
+ ]
+}

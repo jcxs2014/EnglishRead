@@ -1,0 +1,55 @@
+{
+ "book": "bury-the-wren-by-carlene-o-connor",
+ "chapter": "ch42",
+ "text": "notes/books/mystery-thriller/bury-the-wren-by-carlene-o-connor/text/ch42_chapter_40.txt",
+ "facts": [
+  {
+   "fact": "她混了父亲的止痛药、肌肉松弛剂、安眠药",
+   "anchor": "Stuff my da had. For pain. Muscle spasms. To sleep.",
+   "start": 1772,
+   "end": 1823
+  },
+  {
+   "fact": "她说杀 Paul 是不想让他受苦",
+   "anchor": "Because I didn’t want him to suffer. He was dying.",
+   "start": 1885,
+   "end": 1935
+  },
+  {
+   "fact": "她说看过 Paul 的视频",
+   "anchor": "So I watched it.",
+   "start": 2244,
+   "end": 2260
+  },
+  {
+   "fact": "她说下毒是为了让 Dimpna 与 King 去陪 Paul",
+   "anchor": "Because Paul wants both of you to be with him.",
+   "start": 2682,
+   "end": 2728
+  },
+  {
+   "fact": "Dervla 承认打扮成 Wren Boy 袭击父亲",
+   "anchor": "So, yes. I dressed as a Wren Boy, hid on his boat, and wrapped the lobster pot ropes around his feet.",
+   "start": 4137,
+   "end": 4238
+  },
+  {
+   "fact": "她说父亲知道是她",
+   "anchor": "The funny thing is—my father knows it was me.",
+   "start": 4602,
+   "end": 4647
+  },
+  {
+   "fact": "她假装怀孕把 Rory 约出来",
+   "anchor": "I texted Rory and told him I was pregnant.",
+   "start": 5045,
+   "end": 5087
+  },
+  {
+   "fact": "Sheila 对 Dervla 说",
+   "anchor": "You were never the wren",
+   "start": 9302,
+   "end": 9325
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "book": "bury-the-wren-by-carlene-o-connor",
+ "chapter": "ch07",
+ "text": "notes/books/mystery-thriller/bury-the-wren-by-carlene-o-connor/text/ch07_chapter_5.txt",
+ "facts": [
+  {
+   "fact": "Lorcan 在酒吧后厅给孩子们讲鹪鹩的故事",
+   "anchor": "Lorcan Sweeney took in the sea of captivated young faces staring at him.",
+   "start": 48,
+   "end": 120
+  },
+  {
+   "fact": "这是他出事以来第一次不因轮椅被围观",
+   "anchor": "For the first time since his accident, he wasn’t being gawked at because of his wheelchair.",
+   "start": 631,
+   "end": 722
+  },
+  {
+   "fact": "他讲鹪鹩藏在鹰翼下、最后飞得最高夺冠",
+   "anchor": "This tiny wren had been hiding beneath the eagle’s wing all along.",
+   "start": 3141,
+   "end": 3207
+  },
+  {
+   "fact": "Dervla 插话说鹪鹩是叛徒",
+   "anchor": "Some say the wren was a traitor.",
+   "start": 3533,
+   "end": 3565
+  },
+  {
+   "fact": "Dervla 讲圣斯蒂芬被追、藏进灌木",
+   "anchor": "Soldiers were chasing St. Stephen so he dove into a furze bush.",
+   "start": 3923,
+   "end": 3986
+  },
+  {
+   "fact": "她讲圣斯蒂芬被石头砸死",
+   "anchor": "he was stoned to death",
+   "start": 4199,
+   "end": 4221
+  },
+  {
+   "fact": "Lorcan 喝止女儿",
+   "anchor": "Dervla Grace Sweeney!",
+   "start": 4289,
+   "end": 4310
+  },
+  {
+   "fact": "结尾他意识到 Dervla 知道某些事",
+   "anchor": "She knows.",
+   "start": 5551,
+   "end": 5561
+  }
+ ]
+}

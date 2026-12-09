@@ -1,0 +1,55 @@
+{
+ "book": "bury-the-wren-by-carlene-o-connor",
+ "chapter": "ch40",
+ "text": "notes/books/mystery-thriller/bury-the-wren-by-carlene-o-connor/text/ch40_chapter_38.txt",
+ "facts": [
+  {
+   "fact": "Rory 床下发现两只死鹪鹩",
+   "anchor": "Cormac stared open-mouthed at the two dead wrens.",
+   "start": 1357,
+   "end": 1406
+  },
+  {
+   "fact": "Barb 来电：Dervla 验孕结果没怀孕",
+   "anchor": "Dervla agreed to take a test—she’s not pregnant.",
+   "start": 2165,
+   "end": 2213
+  },
+  {
+   "fact": "Barb 说 Dervla 圣诞夜去看过 Paul",
+   "anchor": "She visited Paul on Christmas night.",
+   "start": 2316,
+   "end": 2352
+  },
+  {
+   "fact": "她离开时有人来找 Paul",
+   "anchor": "But on her way out, someone else was paying Paul a visit.",
+   "start": 2659,
+   "end": 2716
+  },
+  {
+   "fact": "标本师说这个月已有第二人来问，是 Dingle 的金发姑娘（Moira）",
+   "anchor": "You’re the second inquiry this month.",
+   "start": 5417,
+   "end": 5454
+  },
+  {
+   "fact": "Mackey 画的鹪鹩很好，但粗糙版与凶手的不一样",
+   "anchor": "The wren was beautifully rendered",
+   "start": 6233,
+   "end": 6266
+  },
+  {
+   "fact": "OSP 报出毒理：阿片类、镇静剂、肌肉松弛剂",
+   "anchor": "Opioid, sedative, muscle spasm",
+   "start": 8465,
+   "end": 8495
+  },
+  {
+   "fact": "酒馆老板说 Lorcan 曾戴那个马头讲鹪鹩故事",
+   "anchor": "As a lad I used to listen to Lorcan Sweeney on St. Stephen’s Day.",
+   "start": 11736,
+   "end": 11801
+  }
+ ]
+}

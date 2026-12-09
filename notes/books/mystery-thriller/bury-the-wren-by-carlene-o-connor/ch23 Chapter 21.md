@@ -37,7 +37,7 @@ modified: "2026-12-09"
 
 > **原句 4:** "Aunt Catherine glanced at her brother as if terrified he would wake up. “They don’t know yet if foul play was involved—but they must suspect it if they’re asking for the public’s help.”"
 
-**中文理解**：Aunt Catherine 一边说一边看她的哥哥，怕他醒来；她说警方还不知道有没有 foul play，但既然向公众求助，想必已经怀疑了。
+**中文理解**：Aunt Catherine 一边说一边看她的兄弟，怕他醒来；她说警方还不知道有没有 foul play，但既然向公众求助，想必已经怀疑了。
 **关键词**：foul play / suspect / terrified
 **为什么这样写**：姑姑把官方措辞翻译成自己的判断（they must suspect it），既透露更多、又留有余地；她看哥哥的动作说明这家里连坏消息都要压着声音说。
 **读者视角提示**：foul play was involved 用的是「不知道有没有」的口气，并非警方结论；读者只能确定：警方在向公众求助，而姑姑把这理解为怀疑。

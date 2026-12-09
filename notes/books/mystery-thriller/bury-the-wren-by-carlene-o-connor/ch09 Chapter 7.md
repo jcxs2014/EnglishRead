@@ -25,7 +25,7 @@ modified: "2026-12-09"
 **中文理解**：验尸官说他不动那根绳子，留给 Margaret 自己来；死者嘴唇和指尖发蓝，也可能只是冻的。他得尽快把尸体送太平间并通知州病理办公室。
 **关键词**：rope / Margaret / blue coloration / morgue / OSP
 **为什么这样写**：一句“我不解绳”写出专业边界与对搭档的尊重；蓝紫色既是死亡迹象，又可能被寒冷掩盖，正好留下歧义。
-**读者视角提示**：绳子贯穿全书：它是死因，也是后来 Nessa 联想到“渔民绳”的导火索。
+**读者视角提示**：绳子贯穿全书：它先是看上去的死因，后来被证明是死后放上去的伪装，也是 Nessa 联想到“渔民绳”的导火索。
 
 > **原句 3:** "The distractions were enormous: the crime scene was unknown and could be difficult to trace, anything dropped on the ground around the cart could be a clue, but was most likely something from an innocent paradegoer, and their biggest lead was not only in the wind, he had been wearing a horse head."
 

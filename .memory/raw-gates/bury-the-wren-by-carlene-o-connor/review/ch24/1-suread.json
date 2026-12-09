@@ -1,0 +1,61 @@
+{
+ "book": "bury-the-wren-by-carlene-o-connor",
+ "chapter": "ch24",
+ "text": "notes/books/mystery-thriller/bury-the-wren-by-carlene-o-connor/text/ch24_chapter_22.txt",
+ "facts": [
+  {
+   "fact": "Nessa 不愿被 Brendan 敷衍",
+   "anchor": "Nessa Bell wasn’t going to be brushed off by the only son she had left.",
+   "start": 13,
+   "end": 84
+  },
+  {
+   "fact": "她反复回想圣诞夜 Aydan 的那通电话",
+   "anchor": "She’d gone over and over that phone call in her mind.",
+   "start": 761,
+   "end": 814
+  },
+  {
+   "fact": "她听到 Aydan 说“拦住他”",
+   "anchor": "Stop him. Stop who? Who the hell was he talking to?",
+   "start": 1125,
+   "end": 1176
+  },
+  {
+   "fact": "Aydan 声称餐厅警报响了",
+   "anchor": "he said he received a text that the alarm went off in the restaurant",
+   "start": 2182,
+   "end": 2250
+  },
+  {
+   "fact": "她指出那是电话不是短信",
+   "anchor": "But he didn’t receive a text; it was a phone call.",
+   "start": 2388,
+   "end": 2438
+  },
+  {
+   "fact": "Dervla 来吊唁，Brendan 陪她在外面",
+   "anchor": "She came to give her condolences",
+   "start": 4473,
+   "end": 4505
+  },
+  {
+   "fact": "Dervla 告诉她 Paul 死讯与记者会",
+   "anchor": "Paul Byrne was found dead in his cottage yesterday",
+   "start": 10305,
+   "end": 10355
+  },
+  {
+   "fact": "她当面质问 Aydan",
+   "anchor": "You’re going to tell me about that phone call on Christmas night.",
+   "start": 15732,
+   "end": 15797
+  },
+  {
+   "fact": "结尾 Aydan 说“我当时说的是 Rory”",
+   "anchor": "Aydan stood. “Rory,” he said. “I was talking about Rory.”",
+   "start": 16373,
+   "end": 16430
+  }
+ ]
+}

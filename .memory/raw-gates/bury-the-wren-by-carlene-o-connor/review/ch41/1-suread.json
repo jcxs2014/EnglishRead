@@ -1,0 +1,61 @@
+{
+ "book": "bury-the-wren-by-carlene-o-connor",
+ "chapter": "ch41",
+ "text": "notes/books/mystery-thriller/bury-the-wren-by-carlene-o-connor/text/ch41_chapter_39.txt",
+ "facts": [
+  {
+   "fact": "Tadgh 承认偷了三家，中心是 Rory 干的",
+   "anchor": "I only hit the butcher, the harbor master, and the gift shop. The community center was all Rory.",
+   "start": 1383,
+   "end": 1479
+  },
+  {
+   "fact": "Tadgh 自称 Druí-én，是“德鲁伊”",
+   "anchor": "I’m a Druid at heart. Druí-én I am called.",
+   "start": 1850,
+   "end": 1892
+  },
+  {
+   "fact": "他说每次不超过三千欧",
+   "anchor": "We were never supposed to take more than three thousand euro from each hit",
+   "start": 2162,
+   "end": 2236
+  },
+  {
+   "fact": "Tadgh 把行窃怪到 Moira 头上",
+   "anchor": "You’re the reason he stole. You!",
+   "start": 2488,
+   "end": 2520
+  },
+  {
+   "fact": "Cormac 再问 Moira",
+   "anchor": "Did you see Rory on Christmas night?",
+   "start": 2855,
+   "end": 2891
+  },
+  {
+   "fact": "Tadgh 向 Moira 道歉说没能拦住 Rory",
+   "anchor": "That I couldn’t stop him. I’m sorry I couldn’t stop him.",
+   "start": 4636,
+   "end": 4692
+  },
+  {
+   "fact": "Sheila 说想要 King",
+   "anchor": "I want King.",
+   "start": 9618,
+   "end": 9630
+  },
+  {
+   "fact": "Dimpna 意识到 Dervla 知道 Paul 尸体在卧室",
+   "anchor": "She couldn’t go into Paul’s room. Because that’s where I found his body. But … how did she know?",
+   "start": 10701,
+   "end": 10797
+  },
+  {
+   "fact": "结尾她说自己和 King 中毒了",
+   "anchor": "King and I have just been poisoned.",
+   "start": 11287,
+   "end": 11322
+  }
+ ]
+}

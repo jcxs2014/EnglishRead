@@ -1,0 +1,55 @@
+{
+ "book": "bury-the-wren-by-carlene-o-connor",
+ "chapter": "ch06",
+ "text": "notes/books/mystery-thriller/bury-the-wren-by-carlene-o-connor/text/ch06_chapter_4.txt",
+ "facts": [
+  {
+   "fact": "手推车里有一名男性死者，穿 Wren Boy 装、绿脸彩",
+   "anchor": "We’ve got a deceased male in the cart",
+   "start": 1544,
+   "end": 1581
+  },
+  {
+   "fact": "冲进现场的年轻女子认为死者是 Rory Bell",
+   "anchor": "a young woman who rushed the scene seemed to think it’s Rory Bell",
+   "start": 1760,
+   "end": 1825
+  },
+  {
+   "fact": "死者脖子上缠着绳子，双眼睁着",
+   "anchor": "They both stared at the rope wrapped around the young lad’s neck.",
+   "start": 2473,
+   "end": 2538
+  },
+  {
+   "fact": "该女子是 Dervla Sweeney",
+   "anchor": "“Dervla Sweeney,” he supplied.",
+   "start": 3536,
+   "end": 3566
+  },
+  {
+   "fact": "Lorcan 曾指认 Rory 或其同伴袭击他，但指纹、血迹、目击者全无",
+   "anchor": "Lorcan had blamed Rory Bell, “or one of his mates,” for the attack",
+   "start": 4059,
+   "end": 4125
+  },
+  {
+   "fact": "Rory 与 16 岁的 Dervla 交往，Lorcan 想告强奸，最终未立案但禁止两人见面",
+   "anchor": "Rory was sleeping with Dervla, who was only sixteen at the time",
+   "start": 5674,
+   "end": 5737
+  },
+  {
+   "fact": "拉车人戴马头、穿风衣、戴皮手套，已从现场消失",
+   "anchor": "A lad in a horse head. Trench coat. Leather gloves.",
+   "start": 8119,
+   "end": 8170
+  },
+  {
+   "fact": "两只死鹪鹩：一只在 Dimpna 门口，一只在 Rory 胸前",
+   "anchor": "Two dead wrens—one at Dimpna’s doorstep, the other on Rory’s chest.",
+   "start": 16058,
+   "end": 16125
+  }
+ ]
+}
