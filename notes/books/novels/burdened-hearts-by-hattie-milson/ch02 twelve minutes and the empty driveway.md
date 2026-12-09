@@ -55,7 +55,7 @@ modified: "2026-12-09"
 **为什么这样写**：第一章她花二十分钟做的鱼，这一章由他亲手倒掉——同一条鱼完成从「被忽视」到「被清理」的闭环。找不到洗碗机，是全书对「谁在维持这个家」最省字的回答。
 **读者视角提示**：他倒酒的动作没有犹豫，说明他连「她可能想喝」都没想过；注意力仍然只在自己的流程上。
 
-> **原句 8:** "I reach out and run my fingers along the sleeves, and the faint scent of her rose perfume rises from the fabric, so familiar that my throat closes up."
+> **原句 8:** "Her side of the closet looks exactly as it always does, with her clothes hanging in neat, careful rows. … I reach out and run my fingers along the sleeves, and the faint scent of her rose perfume rises from the fabric, so familiar that my throat closes up."
 **中文理解**：他伸手抚过她衣服的袖子，布料的玫瑰香水味浮起来，熟悉得让他喉咙发紧。
 **关键词**：sleeves / rose perfume / throat
 **为什么这样写**：全章唯一一次身体性的失控发生在一件衣服上，而不是在她的空椅子或空车位前——他要靠气味才能确认她存在过。

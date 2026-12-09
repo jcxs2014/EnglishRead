@@ -1,0 +1,55 @@
+{
+ "book": "burdened-hearts-by-hattie-milson",
+ "chapter": "ch15",
+ "text": "notes/books/novels/burdened-hearts-by-hattie-milson/text/ch15_15_jenna.txt",
+ "facts": [
+  {
+   "fact": "周四午后 Stella 到书店买书时告诉 Jenna：Oliver 昨天飞去了明尼阿波利斯",
+   "anchor": "He flew into Minneapolis yesterday",
+   "start": 274,
+   "end": 308
+  },
+  {
+   "fact": "Jenna 认定他必是接受了 Duncan 的升职与办公室，自嘲差点又给了他一次机会",
+   "anchor": "the man who'd choose dinner with a big client over his wife",
+   "start": 1251,
+   "end": 1310
+  },
+  {
+   "fact": "五点后锁店时暴雨，她的车在路边熄火再也打不着，救援公司说只有一名拖车司机当班，要等两小时",
+   "anchor": "it might be a couple of hours",
+   "start": 2983,
+   "end": 3012
+  },
+  {
+   "fact": "Oliver 冒雨停车、掀引擎盖修了十五分钟无果，判断是发电机，坚持在路边陪着等拖车，随后开车送她回公寓",
+   "anchor": "Then I'll wait with you.",
+   "start": 5123,
+   "end": 5147
+  },
+  {
+   "fact": "她邀浑身湿透的他上楼拿毛巾；公寓里摆着离婚时他挑出、送到她母亲家、舍不得卖掉或送人的她的旧物",
+   "anchor": "Oliver dropped off some things at my mom’s house",
+   "start": 8637,
+   "end": 8685
+  },
+  {
+   "fact": "她提起 Minneapolis 的邀约，他答已拒绝：航班因暴雨取消、手机没电无法通知 Ethan，在机场酒店过夜，当天才飞回",
+   "anchor": "I turned it down, Jenna.",
+   "start": 9831,
+   "end": 9855
+  },
+  {
+   "fact": "他在她公寓告白：放弃那份生活是为了父母、这座小镇和她，说从二十二岁起爱她，至今未变",
+   "anchor": "I've loved you since I was twenty-two",
+   "start": 11437,
+   "end": 11474
+  },
+  {
+   "fact": "她沉默许久，在他转身要走时脱口而出 Coffee，提出找时间一起喝咖啡、只是聊聊",
+   "anchor": "Maybe we could have coffee sometime",
+   "start": 12578,
+   "end": 12613
+  }
+ ]
+}

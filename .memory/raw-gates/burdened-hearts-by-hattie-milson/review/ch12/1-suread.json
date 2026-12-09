@@ -1,0 +1,55 @@
+{
+ "book": "burdened-hearts-by-hattie-milson",
+ "chapter": "ch12",
+ "text": "notes/books/novels/burdened-hearts-by-hattie-milson/text/ch12_12_oliver.txt",
+ "facts": [
+  {
+   "fact": "离婚文件送到当天，奥利弗第一次摘下婚戒，手上留下一圈苍白的戒痕",
+   "anchor": "I take off my wedding ring for the first time",
+   "start": 69,
+   "end": 114
+  },
+  {
+   "fact": "此后几周他签下律师送来的文件，对离婚条件一概不争",
+   "anchor": "I sign the papers my lawyer sends",
+   "start": 339,
+   "end": 372
+  },
+  {
+   "fact": "他让律师转告珍娜，明尼阿波利斯房子的售款和共同账户的钱都归她，而她一分没动",
+   "anchor": "the money is as much hers as mine",
+   "start": 565,
+   "end": 598
+  },
+  {
+   "fact": "律所律师助理瑞秋在休息室约他当晚两人吃饭，他以正在离婚、状态不好为由拒绝",
+   "anchor": "you and I could grab dinner. Just the two of us",
+   "start": 2274,
+   "end": 2321
+  },
+  {
+   "fact": "离过两次婚的朋友杰森在酒吧劝他放手，说珍娜已有住处、工作和新约会",
+   "anchor": "Our friend Jason, who has been divorced twice",
+   "start": 3333,
+   "end": 3378
+  },
+  {
+   "fact": "珍娜的约会对象放她鸽子，她已坐了三十多分钟、发了两条短信；侍者误把奥利弗当约会对象，拉椅让他坐下",
+   "anchor": "sitting here for thirty minutes. I texted him twice",
+   "start": 6852,
+   "end": 6903
+  },
+  {
+   "fact": "两人点餐后聊泰国、书店和电影，坐了将近两小时；奥利弗抢着刷卡付账",
+   "anchor": "I've been sitting here for almost two hours",
+   "start": 12033,
+   "end": 12076
+  },
+  {
+   "fact": "珍娜道晚安开车离开，奥利弗回到住处站在梳妆台前看着婚戒，止不住地笑",
+   "anchor": "looking down at my wedding ring, and I can't stop smiling",
+   "start": 15554,
+   "end": 15611
+  }
+ ]
+}

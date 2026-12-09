@@ -89,10 +89,10 @@ modified: "2026-12-09"
 **中文理解**：他穿海军蓝毛衣和深色牛仔裤，一手拿着啤酒，正被 Greg 的话逗笑；他还没看见她。她僵在客厅中央，手指攥紧香槟杯的杯脚，盯着他。
 **关键词**：navy sweater / hasn't seen me yet / frozen
 **为什么这样写**：她先看见的是「他没有在找她」的状态——那是一个不属于她的 Oliver，轻松、合群。这个画面比任何对话都更能击中她。
-**读者视角提示**：「frozen」与第三章她在旅馆的蜷缩、第十七章开头的躺卧形成一条身体线索：她的恐惧总是先冻住身体。
+**读者视角提示**：「frozen」与第三章她在旅馆的蜷缩、本章开头的躺卧形成一条身体线索：她的恐惧总是先冻住身体。
 
 > **原句 14:** "The kitchen is mercifully empty, and the side door is right in front of me. I reach for the handle, glancing back over my shoulder to make sure no one is watching … And I walk straight into a navy sweater."
-**中文理解**：厨房幸好人不多，侧门就在眼前。她伸手去开门，回头确认没人看见——然后直直撞进一件海军蓝毛衣里。
+**中文理解**：厨房幸而空着，侧门就在眼前。她伸手去开门，回头确认没人看见——然后直直撞进一件海军蓝毛衣里。
 **关键词**：mercifully empty / reach for the handle / walk straight into
 **为什么这样写**：她逃跑的路线设计得越仔细，撞上他的偶然就越有效；「navy sweater」先于「Oliver」出现，说明她是用身体认出他的。
 **读者视角提示**：省略号后的短句是本章的转折：逃跑变成相遇，主动权再次易手。

@@ -1,0 +1,49 @@
+{
+ "book": "burdened-hearts-by-hattie-milson",
+ "chapter": "ch04",
+ "text": "notes/books/novels/burdened-hearts-by-hattie-milson/text/ch04_4_oliver.txt",
+ "facts": [
+  {
+   "fact": "早上 Oliver 先打电话给 Jenna 的母亲，对方也没收到消息；9:47 他的手机才收到 Jenna 的短信",
+   "anchor": "at 9:47, my phone finally lit up",
+   "start": 809,
+   "end": 841
+  },
+  {
+   "fact": "Jenna 在短信里说自己安全、婚姻结束、需要时间重建生活，并要求 Oliver 尊重她的边界",
+   "anchor": "I'm safe. Our marriage is over.",
+   "start": 874,
+   "end": 905
+  },
+  {
+   "fact": "Oliver 反复读短信，认为 Jenna 把十三年的共同生活写得像一份到期合同（logistics 一词最刺他）",
+   "anchor": "thirteen years together were just a contract",
+   "start": 1303,
+   "end": 1347
+  },
+  {
+   "fact": "助理 Isla 来通知 Oliver 员工会议已经开始、众人在等他",
+   "anchor": "my assistant, Isla, leaning in the doorway",
+   "start": 1635,
+   "end": 1677
+  },
+  {
+   "fact": "合伙人 Duncan Ferguson 坐在长桌首位主持十二名合伙人/律师的会议，点名先议 Phillips 案",
+   "anchor": "Duncan Ferguson sits at the head of the table",
+   "start": 2118,
+   "end": 2163
+  },
+  {
+   "fact": "Duncan 关上门告诫 Oliver：Phillips 并购是大案子，家里的事解决或结束，不许影响工作",
+   "anchor": "fix it or end it",
+   "start": 4330,
+   "end": 4346
+  },
+  {
+   "fact": "会议后 Oliver 抓外套离开办公室，经过 Duncan 门口与前台，宁可走楼梯也不等电梯，离开律所去找妻子",
+   "anchor": "I take the stairs instead",
+   "start": 5969,
+   "end": 5994
+  }
+ ]
+}

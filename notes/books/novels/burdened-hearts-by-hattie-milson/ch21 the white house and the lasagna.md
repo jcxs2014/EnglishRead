@@ -65,7 +65,7 @@ modified: "2026-12-09"
 **中文理解**：三十秒内，面粉进了她头发、落满围裙前襟，Oliver 胸口多了个白色手印，两人笑到眼里都是泪。
 **关键词**：flour / handprint / tears
 **为什么这样写**：面粉战把两个人的关系从「道歉—原谅」的严肃结构里解放出来；能一起把厨房弄脏，比能一起吃饭更像生活。
-**读者视角提示**：这是全书她第一次笑到流泪，而不是哭到流泪——同一个身体反应，不同的原因。
+**读者视角提示**：她笑到眼里都是泪——同一个身体反应，这次的原因是快乐；第十六章那段笑到擦眼睛是意外，这一次是两个人一起把厨房弄脏。
 
 > **原句 10:** ""I'm fine." I smile. "It just smells like home." He comes over and wraps his arms around me from behind, resting his chin on my head and holding me."
 **中文理解**：「我没事。」她笑着说，「只是闻起来像家。」他走过来从背后抱住她，下巴搁在她头顶，抱着她。
@@ -100,7 +100,7 @@ modified: "2026-12-09"
 > **原句 15:** "I close my eyes and listen to his heartbeat, and realize that for the first time in years, I'm not lying in bed waiting for him to come home, notice me, or remember that I exist. He's right here, holding me as if I'm the most precious thing in his world."
 **中文理解**：她闭上眼听他的心跳，意识到多年来第一次，她不是在床上等他回家、等他注意她、等他想起她存在。他就在这里，抱着她，像她是世上最珍贵的东西。
 **关键词**：his heartbeat / not waiting / right here
-**为什么这样写**：结尾把第一章的「等待」彻底翻面：同一个动作（躺在床上听房子里的声音），这次身边有人。全书的核心冲突在这里得到情感上的解决。
+**为什么这样写**：结尾把全书反复出现的「等他」彻底翻面：过去她等的人总不在，此刻他就在身边。核心冲突在这里得到情感上的解决。
 **读者视角提示**：「as if I'm the most precious thing」仍然是「as if」——她没有完全确信，但愿意接受，这份保留让结局不虚假。
 
 ## 本章词汇

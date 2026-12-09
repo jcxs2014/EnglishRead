@@ -47,7 +47,7 @@ modified: "2026-12-09"
 **中文理解**：「十三年前我向你求过婚。」他说，「我承诺爱你、珍惜你、永远把你放在第一位。然后我多年里违背了其中每一条。我让你觉得自己隐形，拿走你给的一切，却从没给回去。」
 **关键词**：thirteen years ago / broke every promise / invisible
 **为什么这样写**：他没有跳过失败直接说爱，而是先把誓言与违约并列；求婚因此不是浪漫的重演，是一次带着账目的重新签字。
-**读者视角提示**：「invisible」正是第一章她用的词，作者让他亲口复述，是把指控变成认罪。
+**读者视角提示**：「invisible」这个词第二章就已从他的转述里出现过（他想象报警时说她「觉得自己隐形」），这里他第一次当面对她承认。
 
 > **原句 7:** "“But you gave me another chance anyway. You forgave me when I didn't deserve it. You let me back into your life and your heart, and you've made me happier over the past six months than I ever thought possible. I don't just want to stay married to you, Jenna. I want to stand in front of everyone we love and make those promises all over again, and this time, I want to keep every single one. For the rest of our lives.”"
 **中文理解**：「但你还是又给了我一次机会。你在我配不上原谅的时候原谅了我，让我重新进入你的生活和心里，这六个月你让我比想象中更快乐。我不只是想和你维持婚姻，Jenna；我想站在所有我们爱的人面前，把那些承诺重说一遍，而这次，我要一条一条做到。用我们的余生。」
@@ -71,7 +71,7 @@ modified: "2026-12-09"
 **中文理解**：然后她想到此后发生的一切：雨夜路边他陪她等到拖车，池塘长椅上的热可可，一起做饭时的笑。
 **关键词**：the rainy night / hot chocolate / cooked dinner
 **为什么这样写**：后面的三个画面全是日常：等拖车、喝热可可、做饭。作者用它们对应前面的三个痛处，说明修复不是靠一次盛大事件，是靠这些小事。
-**读者视角提示**：这三件事分别来自第十五、十九、二十一章——她的记忆就是读者刚读完的这段路。
+**读者视角提示**：这三件事分别来自第十五、二十、二十一章——她的记忆就是读者刚读完的这段路。
 
 > **原句 11:** "“Yes,” I say again, louder, laughing through my tears. “Yes, I'll marry you again.” His face breaks into the widest, brightest smile I've ever seen."
 **中文理解**：「愿意。」她又说了一遍，声音更大，含着泪笑，「愿意，我再嫁给你一次。」他的脸绽开她见过的最宽、最亮的笑。

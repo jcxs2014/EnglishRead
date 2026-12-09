@@ -1,0 +1,61 @@
+{
+ "book": "burdened-hearts-by-hattie-milson",
+ "chapter": "ch16",
+ "text": "notes/books/novels/burdened-hearts-by-hattie-milson/text/ch16_16_oliver.txt",
+ "facts": [
+  {
+   "fact": "两人约在两天后到 Jenna 公寓附近的咖啡店见面；Oliver 提前到，坐在靠窗能看到门的位置，Jenna 九点五十八分进门",
+   "anchor": "We agree to meet at the coffee shop near her apartment",
+   "start": 34,
+   "end": 88
+  },
+  {
+   "fact": "Jenna 说车坏的是发电机，修车行说周二能修好；她拒绝了 Oliver 为她租车，改由 Stella 顺路接送她上下班",
+   "anchor": "The mechanic says it should be ready by Tuesday",
+   "start": 1561,
+   "end": 1608
+  },
+  {
+   "fact": "Stella 主动提出在 Jenna 取回车之前送她上班，Jenna 答应了",
+   "anchor": "give me a ride to work until I get my car back",
+   "start": 1787,
+   "end": 1833
+  },
+  {
+   "fact": "露西（Mrs. Douglas）周四为够诗歌书架从踏凳上摔下来，拒绝去看医生，直到 Jenna 威胁要打电话给她在波士顿的女儿",
+   "anchor": "Lucy fell off the step stool on Thursday",
+   "start": 2174,
+   "end": 2214
+  },
+  {
+   "fact": "Oliver 问起 Mrs. Douglas，Jenna 说她七十一岁、完全不怕事",
+   "anchor": "She's seventy-one and completely fearless.",
+   "start": 2367,
+   "end": 2409
+  },
+  {
+   "fact": "Jenna 注意到 Oliver 左手无名指的戒指没了；他说是在离婚文件寄到那天摘下的，戒指现在放在他梳妆台上的碟子里",
+   "anchor": "It's in a dish on my dresser.",
+   "start": 5441,
+   "end": 5470
+  },
+  {
+   "fact": "Oliver 承认自己嫉妒 Leo，问 Jenna 是否还对 Leo 有感情；Jenna 说她和 Leo 想要的不一样",
+   "anchor": "I was jealous of him. Still am, I think.",
+   "start": 6087,
+   "end": 6127
+  },
+  {
+   "fact": "在公园池塘边 Oliver 逐条认错：把她搬到一个人都不认识的城市、让她夜夜独自坐在厨房等他、她想生孩子时他把她的梦想看得比自己的轻",
+   "anchor": "I moved you to a city where you didn't know anyone",
+   "start": 7818,
+   "end": 7868
+  },
+  {
+   "fact": "Jenna 说她怕相信他之后半年或一年他又开始晚归，她会回到原处；Oliver 说一旦他让她有理由怀疑，她可以走开",
+   "anchor": "I'm scared that I'll let myself believe you",
+   "start": 9279,
+   "end": 9322
+  }
+ ]
+}

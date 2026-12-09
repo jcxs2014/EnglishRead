@@ -1,0 +1,55 @@
+{
+ "book": "burdened-hearts-by-hattie-milson",
+ "chapter": "ch08",
+ "text": "notes/books/novels/burdened-hearts-by-hattie-milson/text/ch08_8_oliver.txt",
+ "facts": [
+  {
+   "fact": "奥利弗回阿什菲尔德后，伊桑拉他去打周四晚篮球，赛后还陪他在酒吧听他反复谈詹娜",
+   "anchor": "He dragged me to his Thursday night basketball games",
+   "start": 247,
+   "end": 299
+  },
+  {
+   "fact": "伊桑邀他参加后院烧烤，奥利弗答应了；他并不知道詹娜会来，更不知道她会带那个男人同来",
+   "anchor": "I promised I'd be there.",
+   "start": 479,
+   "end": 503
+  },
+  {
+   "fact": "利奥伸手自我介绍，奥利弗盯着那只手多停了一拍，才在詹娜注视下握上去，并违心地说我也很高兴认识你",
+   "anchor": "I look at it for a second too long.",
+   "start": 1569,
+   "end": 1604
+  },
+  {
+   "fact": "奥利弗松手时发现詹娜正盯着他左手那枚他仍未摘下的婚戒，她脸上掠过一种他辨不清的神情",
+   "anchor": "at the wedding ring I still haven't taken off",
+   "start": 1809,
+   "end": 1854
+  },
+  {
+   "fact": "詹娜问起他搬家的事，他告诉她已辞去事务所；他一度从她眼里的惊讶中生出希望，但随后是长久尴尬的沉默",
+   "anchor": "She asks about my move, and I tell her I quit the firm",
+   "start": 1960,
+   "end": 2014
+  },
+  {
+   "fact": "奥利弗回想几年前在市中心楼顶的募款会上，詹娜穿黑丝裙说冷，他正与可能带来七位数合同的客户谈话，只答给我一分钟，又谈了四十分钟，最后在车里找到抱着胳膊、把暖气开足等他的詹娜",
+   "anchor": "I talked to that client for another forty minutes.",
+   "start": 5712,
+   "end": 5762
+  },
+  {
+   "fact": "七点詹娜和利奥离开，她始终没有回头；奥利弗站在院子边望着侧门，车开走后仍站了很久，随后独自灌酒",
+   "anchor": "I stand there long after the engine fades away",
+   "start": 7322,
+   "end": 7368
+  },
+  {
+   "fact": "伊桑夺下他的酒瓶，说斯黛拉在给他铺沙发，今晚不许他开车；伊桑承认奥利弗错了很多年，但也说他这几个月确实变了",
+   "anchor": "Stella is making up the couch for you.",
+   "start": 8841,
+   "end": 8879
+  }
+ ]
+}

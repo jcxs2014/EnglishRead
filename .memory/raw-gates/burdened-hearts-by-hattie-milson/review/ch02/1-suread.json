@@ -1,0 +1,55 @@
+{
+ "book": "burdened-hearts-by-hattie-milson",
+ "chapter": "ch02",
+ "text": "notes/books/novels/burdened-hearts-by-hattie-milson/text/ch02_2_oliver.txt",
+ "facts": [
+  {
+   "fact": "奥利弗挂掉电话转身，想接着和珍娜谈，厨房里已经没有人",
+   "anchor": "turn around, ready to pick up",
+   "start": 50,
+   "end": 79
+  },
+  {
+   "fact": "他查通话记录，发现那通电话打了十二分钟，而非他以为的五分钟",
+   "anchor": "Twelve minutes.",
+   "start": 1843,
+   "end": 1858
+  },
+  {
+   "fact": "他走到门廊，车道上只剩他的黑色宝马，珍娜的蓝色 Mini 不见了，他才确认她真的走了",
+   "anchor": "Her blue Mini is gone.",
+   "start": 1455,
+   "end": 1477
+  },
+  {
+   "fact": "他在空街上张望，意识到自己不知道她会去哪；在明尼阿波利斯住了七年，他不知道她在这里有哪些朋友",
+   "anchor": "I have no idea where she might go",
+   "start": 2232,
+   "end": 2265
+  },
+  {
+   "fact": "他想到她俄亥俄的发小莉芙·库珀，却没有她的号码，而且莉芙在十小时车程之外",
+   "anchor": "But I don't have her number",
+   "start": 2749,
+   "end": 2776
+  },
+  {
+   "fact": "他打电话给珍娜，直接转语音信箱；他留言求她回电，等五分钟后又反复拨打，始终是无法接通",
+   "anchor": "It goes straight to voicemail.",
+   "start": 3781,
+   "end": 3811
+  },
+  {
+   "fact": "他改发短信：告诉我你安全、你在哪，我很担心你；盯着屏幕等回复的小点，始终没出现",
+   "anchor": "I text her instead.",
+   "start": 4143,
+   "end": 4162
+  },
+  {
+   "fact": "他把冷掉的鲑鱼刮进垃圾桶，把她没喝的红酒倒进水槽，然后找不到洗碗机，花了很久才在柜板后发现",
+   "anchor": "I scrape the cold salmon into the trash",
+   "start": 5578,
+   "end": 5617
+  }
+ ]
+}

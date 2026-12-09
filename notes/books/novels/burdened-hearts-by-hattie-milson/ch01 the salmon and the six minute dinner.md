@@ -23,9 +23,9 @@ modified: "2026-12-09"
 **中文理解**：Oliver 没注意到她，她任由自己的饭凉掉；她把自己比作这个结婚十三年的男人眼里的一件家具；他的叉子机械地切着她花二十分钟做好的鱼。
 **关键词**：furniture / mechanically / perfecting
 **为什么这样写**：「家具」是整章的比喻核心，它把「被忽视」从一种感受挪成一个位置：在场、有用、不发声。十三年、二十分钟、六分钟三个数字随后把她的付出与他的消耗换算成不对称的账。
-**读者视角提示**：留意「let my meal get cold」——她不是忘了吃，是在等他抬头，等到饭凉；被动语态里藏着主动的等待。
+**读者视角提示**：留意「let my meal get cold」——她不是忘了吃，是在等他抬头，等到饭凉；使役结构 let…get cold 里藏着主动的等待。
 
-> **原句 3:** "I remember the exact moment I stopped being a person and became a piece of furniture. It was three years ago at his company's holiday party."
+> **原句 3:** "I remember the exact moment I stopped being a person and became a piece of furniture. It was three years ago at his company's holiday party. Someone asked me what I did, and before I could answer, he wrapped an arm around my waist and said, "She keeps me sane.""
 **中文理解**：她记得自己从一个人变成一件家具的确切时刻：三年前他公司的假日派对。那晚有人问她做什么，他抢在她回答前搂住她的腰，说她「让他保持清醒」。
 **关键词**：exact moment / holiday party / furniture
 **为什么这样写**：这一句把比喻追到源头，也让丈夫的「夸奖」露出副作用——「她让我保持清醒」听起来是赞美，实际是把她的身份定义成对他的功能。她记得「exact moment」，说明这句话被反复回放过。

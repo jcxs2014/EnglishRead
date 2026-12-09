@@ -53,7 +53,7 @@ modified: "2026-12-09"
 **中文理解**：她衬衫上有一小块污渍，大概是果酱；头发挽成乱髻。她四十二岁了，眼角有了五年前没有的细纹，而在他眼里她从没有这么美。
 **关键词**：a smudge / forty-two / never been more beautiful
 **为什么这样写**：美被放在污渍与细纹之后：作者先写不完美，再写「更美」，让这句赞美不空洞。
-**读者视角提示**：这与第一章那个「完美的三文鱼与完美的妆」形成对照：那时的完美没有观众，现在的凌乱有人看。
+**读者视角提示**：这与第一章那桌「完美的三文鱼与烛光」形成对照：那时的完美没有人看，现在的凌乱有人看。
 
 > **原句 8:** "This is our first real vacation as a family of four. We've taken the kids camping and hiking, but Sam has never even seen the ocean."
 **中文理解**：这是四口之家第一次真正的度假。他们带孩子露营、徒步过，但 Sam 还没见过海。

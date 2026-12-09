@@ -41,7 +41,7 @@ modified: "2026-12-09"
 **中文理解**：她话没说完他就站起来了，半杯咖啡留在桌上。Jenna 回来了；四个月之后，她就在几英里外，也许还来得及。
 **关键词**：on my feet / only a few miles away / too late
 **为什么这样写**：整个四个月的自我建设，被一个地名击穿——他立刻回到「追」的模式，说明改变的动机仍然系在她身上。作者用「half-drunk coffee」这个小物件标记他的失控。
-**读者视角提示**：「maybe it isn't too late」在本章出现三次以上，是他给自己的咒语；读到后文会知道，这句话保护的是希望，不是事实。
+**读者视角提示**：「too late」的句式在本章出现两次（「it’s not too late」与「maybe it isn’t too late」），是他给自己的咒语；读到后文会知道，这句话保护的是希望，不是事实。
 
 > **原句 6:** "Jenna is standing near the back porch, barefoot in the grass. I almost don't recognize her. She's tanned and toned in a pink sundress, and her brown hair has grown past her shoulders, falling loose and sun-streaked down her back."
 **中文理解**：Jenna 站在后院门廊边，赤脚踩在草地上。他几乎认不出她：晒成小麦色、身形结实，穿一条粉色太阳裙，棕发长过肩膀，松松散散地披在背上，被阳光晒出浅色条纹。

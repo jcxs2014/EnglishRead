@@ -64,7 +64,7 @@ modified: "2026-12-09"
 > **原句 9:** "I know it is." I look at him across the table, at the cold gray eyes I used to admire so much, and I feel a strange, unexpected calm settle over me. "But I already turned down the opportunity of a lifetime once, Duncan. I don’t intend to make the same mistake twice."
 **中文理解**：「我知道。」他隔着桌子看着那双他曾经那么欣赏的冷灰色眼睛，感到一种奇怪而意外的平静落下来。「可我已经拒绝过一次一生一次的机会了，Duncan。我不打算再犯同样的错。」
 **关键词**：cold gray eyes / calm / the same mistake twice
-**为什么这样写**：这句话的聪明之处在于：他把「一生一次的机会」重新定义成 Jenna，而不是这份工作。同一个词被调换所指，人物的价值观就完成了翻转。
+**为什么这样写**：这句话借用了 Duncan 的词，却把所指换了方向：他说自己已经错过一次「一生一次」，那更像是指与 Jenna 在这座小镇的生活，而不是这份工作。同一个词被调换所指，人物的价值观就完成了翻转。
 **读者视角提示**：「unexpected calm」说明这个决定不是冲动，而是他终于和自己对齐。
 
 > **原句 10:** "Seven years ago, Jenna and I moved to this city, full of dreams for the life we'd build here. I can still remember us standing on the balcony of our Airbnb the night we arrived, looking out at the lights, her hand in mine."

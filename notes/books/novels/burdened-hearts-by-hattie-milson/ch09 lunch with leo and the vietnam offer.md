@@ -14,7 +14,7 @@ modified: "2026-12-09"
 
 ## 精读
 > **原句 1:** "I told myself it was a relief. It probably was. But on the drive home, with Leo's jacket still wrapped around my shoulders and his hand warm in mine, I couldn’t stop thinking about the way Oliver had looked at me across that crowded table when everybody laughed."
-**中文理解**：她告诉自己那是种解脱，也许确实是。可回家的路上，Leo 的外套还披在她肩上、他的手暖在她手心里，她却停不下想 Oliver 在满桌人笑成一片时越过院子看她的那一眼。
+**中文理解**：她告诉自己那是种解脱，也许确实是。可回家的路上，Leo 的外套还披在她肩上、他的手暖在她手心里，她却停不下想 Oliver 在满桌人笑成一片时越过桌子看她的那一眼。
 **关键词**：a relief / Leo's jacket / the way Oliver had looked
 **为什么这样写**：三个「暖」的物件（外套、手、笑声）都在她身上，她的注意力却不在场——作者用这种错位写「放下」的失败，比直接说「我还想他」更可信。
 **读者视角提示**：注意「I told myself」：她需要说服自己，说明事实与愿望不一致。

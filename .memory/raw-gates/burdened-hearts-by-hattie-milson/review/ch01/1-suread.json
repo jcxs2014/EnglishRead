@@ -1,0 +1,55 @@
+{
+ "book": "burdened-hearts-by-hattie-milson",
+ "chapter": "ch01",
+ "text": "notes/books/novels/burdened-hearts-by-hattie-milson/text/ch01_1_jenna.txt",
+ "facts": [
+  {
+   "fact": "珍娜与奥利弗·拉森结婚十三年；她觉得自己在他眼里只是一件家具，晚饭时他一言不发，只顾吃",
+   "anchor": "married to for thirteen years",
+   "start": 336,
+   "end": 365
+  },
+  {
+   "fact": "奥利弗晚上 7:47 才进家门；珍娜以为他又会晚归，7 点才开始做晚饭",
+   "anchor": "walked through the front door at 7:47",
+   "start": 1421,
+   "end": 1458
+  },
+  {
+   "fact": "奥利弗让她在高级家具店随便挑，餐桌花了近一千美元；七年前律所给了他丰厚的搬迁补贴，两人从俄亥俄搬到明尼苏达",
+   "anchor": "It cost nearly a thousand dollars",
+   "start": 1960,
+   "end": 1993
+  },
+  {
+   "fact": "三年前公司节日派对上，有人问珍娜做什么，奥利弗搂住她的腰说她让他保持清醒，她笑着接总得有人",
+   "anchor": "wrapped an arm around my waist",
+   "start": 4130,
+   "end": 4160
+  },
+  {
+   "fact": "珍娜说丈夫已经八个月没问过她今天过得怎样，可能更久，她已不再数",
+   "anchor": "hasn't asked me how my day was in eight months",
+   "start": 4490,
+   "end": 4536
+  },
+  {
+   "fact": "珍娜放下刀叉后对奥利弗说她要离开他；他脸色发白，问是不是自己做了什么",
+   "anchor": "Actually, I'm leaving you.",
+   "start": 6160,
+   "end": 6186
+  },
+  {
+   "fact": "珍娜 36 岁，说想生孩子；奥利弗从不主动提出性事，她一提就被他打发",
+   "anchor": "I’m 36 and want to have children",
+   "start": 6667,
+   "end": 6699
+  },
+  {
+   "fact": "奥利弗求她给五分钟、说接完电话就全是她的，随即接起电话转身；珍娜不再说话，拿外套、手机、运动鞋、钱包和车钥匙出门",
+   "anchor": "grab my coat from the coat closet",
+   "start": 8201,
+   "end": 8234
+  }
+ ]
+}

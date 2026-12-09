@@ -83,7 +83,7 @@ modified: "2026-12-09"
 **中文理解**：她眯起眼睛：「我是认真的，Oliver。你要是再伤我，我就开车撞你。」
 **关键词**：eyes narrow / mean it / hit you with my car
 **为什么这样写**：她用一句粗暴的玩笑替自己立规矩，也替这段关系定了边界：可以试，但代价说在前面。作者让威胁带着笑，是因为两个人已经能一起笑了。
-**读者视角提示**：他的回答是吻她的手背，说「那我活该」——他没有辩解，也没有被冒犯，这正是她敢开玩笑的前提。
+**读者视角提示**：他的回答是吻她的指节，说「那我活该」——他没有辩解，也没有被冒犯，这正是她敢开玩笑的前提。
 
 > **原句 13:** "Outside, the street is dark and quiet. Inside, the coffee is hot and the pie is sweet, and the woman I love is holding my hand."
 **中文理解**：外面街道黑暗安静；里面咖啡是热的、派是甜的，而他爱的女人握着他的手。

@@ -1,0 +1,55 @@
+{
+ "book": "burdened-hearts-by-hattie-milson",
+ "chapter": "ch10",
+ "text": "notes/books/novels/burdened-hearts-by-hattie-milson/text/ch10_10_oliver.txt",
+ "facts": [
+  {
+   "fact": "在超市麦片区，斯特拉推着购物车叫住奥利弗，问他烧烤那晚之后过得怎么样",
+   "anchor": "Stella is pushing a cart toward me",
+   "start": 211,
+   "end": 245
+  },
+  {
+   "fact": "奥利弗把购物篮丢在麦片区跑出超市，把车停进机场短期停车场后冲进出发大厅",
+   "anchor": "After parking my car in the short-term lot",
+   "start": 3867,
+   "end": 3909
+  },
+  {
+   "fact": "珍娜在安检口旁告诉奥利弗，她只是来送利奥登机，并不是自己要飞",
+   "anchor": "I just dropped Leo off for his flight",
+   "start": 6229,
+   "end": 6266
+  },
+  {
+   "fact": "珍娜说她和利奥已经分手，利奥去越南，她留在本地",
+   "anchor": "We're not together anymore. He's going to Vietnam",
+   "start": 6321,
+   "end": 6370
+  },
+  {
+   "fact": "珍娜当面说恨他，因为他总把工作排在她前面，她要孩子时他只让她以后再说",
+   "anchor": "I asked you for a baby, and you told me later",
+   "start": 8156,
+   "end": 8201
+  },
+  {
+   "fact": "珍娜说自己三十六岁，可能永远当不了母亲，因为她把最好的年华给了他",
+   "anchor": "I'm thirty-six years old, Oliver",
+   "start": 8249,
+   "end": 8281
+  },
+  {
+   "fact": "奥利弗四个月来所做的改变是辞掉律所的工作、搬回本地、试着做个更好的人",
+   "anchor": "quitting the firm, moving back here",
+   "start": 10573,
+   "end": 10608
+  },
+  {
+   "fact": "珍娜说完转身穿过人群走出自动门，一次也没回头，奥利弗站在大厅里没动",
+   "anchor": "After parking my car in the short-term lot",
+   "start": 3867,
+   "end": 3909
+  }
+ ]
+}

@@ -17,7 +17,7 @@ modified: "2026-12-09"
 **中文理解**：上班路上他跟着收音机哼歌，从前从不会这样；无论怎么告诉自己停下，都除不掉嘴角那副傻笑，也缓不了脸颊的酸。
 **关键词**：hum along / stupid grin / ache in my cheeks
 **为什么这样写**：全章从一个无法控制的身体反应开始：笑到脸酸。作者不写「我很幸福」，让身体替他说。
-**读者视角提示**：「ache in my cheeks」在第十九章也出现过——那次是她约会回来，这次是他，对称完成。
+**读者视角提示**：「ache in my cheeks」的写法在第二十一章还会出现一次——那次是她笑到脸颊发酸，这次是他；同一具身体的反应，两种幸福。
 
 > **原句 2:** "Still, all I can think about is the hallway outside Jenna's apartment last night: the warmth of her hands sliding around my neck, the soft little sound she made when I kissed her, the way she'd looked up at me afterward with her lips parted and her eyes shining, as though she'd forgotten what it felt like to be kissed like that. I hadn't forgotten. I'd just forgotten how much I'd missed it."
 **中文理解**：可他满脑子还是昨晚 Jenna 公寓门外的走廊：她的手绕上他脖子的温度，他吻她时她发出的那点轻响，她事后抬头看他时微张的唇和发亮的眼睛，像忘了被这样吻是什么感觉。他没有忘，只是忘了自己有多想念。

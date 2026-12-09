@@ -43,7 +43,7 @@ modified: "2026-12-09"
 **为什么这样写**：这是本章的证词：问题不在某一个决定，而在决定的缺席。「autopilot」把他从「坏人」改写成「被习惯接管的人」，也让改变变得具体——要打断的是一套身体记忆。
 **读者视角提示**：西装这个细节很关键：他不是去上班，是自动穿上了「上班的 Oliver」，衣服替他把角色演完了。
 
-> **原句 6:** "I can't pinpoint when putting work ahead of her stopped being a choice I made and became something I did without thinking. For years, I told myself it was all for her, for us, and the future we were building. But that wasn't the truth."
+> **原句 6:** "I can't pinpoint when putting work ahead of her stopped being a choice I made and became something I did without thinking. For years, I told myself it was all for her, for us, and the future we were building. But that wasn't the truth. The truth is that I was chasing something I wanted, and somewhere along the way I started putting it ahead of the woman I love."
 **中文理解**：他指不出从哪一刻起，「把她排在工作的后面」从一次次选择变成了不经思考的习惯。多年来他告诉自己这都是为了她、为了他们、为了正在建的未来，但那不是真话。
 **关键词**：pinpoint / without thinking / wasn't the truth
 **为什么这样写**：这段把自我辩护拆掉：动机的叙事（为家庭奋斗）与真实动机（追逐自己想追的东西）第一次被分开陈述。承认这一点，人物才有资格进入下一章。

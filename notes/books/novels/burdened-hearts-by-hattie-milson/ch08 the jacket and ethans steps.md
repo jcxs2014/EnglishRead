@@ -20,10 +20,10 @@ modified: "2026-12-09"
 **读者视角提示**：这一段的每一个动作都是「接住」：洒出的水被杯子接住，杯子被 Leo 接住，人也是。
 
 > **原句 2:** "Her voice is polite, the way you'd talk to a coworker or an acquaintance. Thirteen years of marriage, and this is where we are."
-**中文理解**：她的声音礼貌得像在跟同事或熟人说话。十三年的婚姻，走到这里。他盯着 Leo 伸出的手，多停了一秒。
-**关键词**：polite / coworker / a second too long
+**中文理解**：她的声音礼貌得像在跟同事或熟人说话。十三年的婚姻，走到这里。
+**关键词**：polite / coworker / where we are
 **为什么这样写**：「同事」这个比喻很伤人，因为那正是他过去对她的态度——把妻子当成日程表上的一个条目。他的手停在半空的那一秒，是他所有不甘的可见形态。
-**读者视角提示**：「I look at it for a second too long」里的 it 是 Leo 的手；他最终握了，因为 Jenna 在看。
+**读者视角提示**：紧接的原文写他「盯着那只手多停了一秒」才握上去，因为 Jenna 在看——这处犹疑不在引语内，但正是这段礼貌对话的底色。
 
 > **原句 3:** "When I let go, I catch Jenna staring at my left hand, at the wedding ring I still haven't taken off. Something crosses her face, there and gone so quickly I can't tell what it was."
 **中文理解**：他松手时发现 Jenna 正盯着他的左手，盯着那枚他还没摘下的婚戒。有什么东西从她脸上一闪而过，快得他辨不出是什么。

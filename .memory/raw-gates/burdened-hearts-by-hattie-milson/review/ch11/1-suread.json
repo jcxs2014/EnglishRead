@@ -1,0 +1,55 @@
+{
+ "book": "burdened-hearts-by-hattie-milson",
+ "chapter": "ch11",
+ "text": "notes/books/novels/burdened-hearts-by-hattie-milson/text/ch11_11_jenna.txt",
+ "facts": [
+  {
+   "fact": "从机场回母亲家的路上，珍娜把车停在停车场哭了很久，保安敲窗问她是否还好，她撒谎说没事",
+   "anchor": "A security guard tapped on my window",
+   "start": 267,
+   "end": 303
+  },
+  {
+   "fact": "第二天早上她打电话给母亲朋友推荐的律师，当天下午在市中心的小办公室签了申请离婚的文件",
+   "anchor": "I call the lawyer my mom’s friend recommended",
+   "start": 3605,
+   "end": 3650
+  },
+  {
+   "fact": "一个月后她搬出母亲家，住进自己租的一居室一卫公寓，有爪脚浴缸和小厨房",
+   "anchor": "A month later, I move out of my mom’s house",
+   "start": 3755,
+   "end": 3798
+  },
+  {
+   "fact": "她和奥利弗合住的房子有五间卧室、四间浴室",
+   "anchor": "had five bedrooms, four bathrooms",
+   "start": 3980,
+   "end": 4013
+  },
+  {
+   "fact": "搬进新家两周后她逛一家书店，店主露西自我介绍，并说店里的销售助理两周前辞职、正缺人",
+   "anchor": "Lucy, the owner who introduced herself",
+   "start": 5601,
+   "end": 5639
+  },
+  {
+   "fact": "她接下书店工作，工资仅略高于最低工资，全天站着拆箱、上架、擦窗台",
+   "anchor": "The pay is barely above minimum wage",
+   "start": 6281,
+   "end": 6317
+  },
+  {
+   "fact": "她在一个月内办起周四晚读书会，第二次聚会来了十二个人",
+   "anchor": "by the second meeting, twelve people show up",
+   "start": 6671,
+   "end": 6715
+  },
+  {
+   "fact": "莉芙劝她重新约会，她按正在离婚、想结婚生子写简介，约了医生皮尔斯和建筑公司老板哈维",
+   "anchor": "Harvey, the construction company owner",
+   "start": 8976,
+   "end": 9014
+  }
+ ]
+}

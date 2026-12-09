@@ -26,7 +26,7 @@ modified: "2026-12-09"
 **读者视角提示**：「I think I bought him years ago」是本章最微妙的一笔：她给他买过衣服，他却几乎没在周末穿过。
 
 > **原句 3:** "I can count on one hand the number of times I saw Oliver on a Saturday morning without his phone in his hand. What is he doing in town, and why was he at my mom’s house?"
-**中文理解**：她一只手就数得过来：她从没见过周六早上的 Oliver 手里不拿手机。他来镇上做什么？为什么会在她妈妈家？
+**中文理解**：她一只手就数得过来：她只见过周六早上的 Oliver 不拿手机几次。他来镇上做什么？为什么会在她妈妈家？
 **关键词**：one hand / without his phone / why
 **为什么这样写**：手机是前三章里「他不在场」的实体化身；这一次手机消失了，她却不敢往下想，只把它当成一个待解的谜。作者用她的疑问代替结论，留出叙事的悬念。
 **读者视角提示**：注意她的问题都是「他在做什么」，没有一个问「他是不是为我回来」——她刻意避开那个方向。

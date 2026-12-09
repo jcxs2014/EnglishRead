@@ -1,0 +1,55 @@
+{
+ "book": "burdened-hearts-by-hattie-milson",
+ "chapter": "ch14",
+ "text": "notes/books/novels/burdened-hearts-by-hattie-milson/text/ch14_14_oliver.txt",
+ "facts": [
+  {
+   "fact": "Oliver 搬回 Ashville 数周后改了作息：五点半下班、晚饭后不看邮件",
+   "anchor": "I still work hard, but I leave at five-thirty",
+   "start": 471,
+   "end": 516
+  },
+  {
+   "fact": "周二傍晚在超市蔬果区看见 Jenna 站在橙子前，他僵在原地，最终推车掉头避开",
+   "anchor": "turn my cart around and head down the next aisle",
+   "start": 1500,
+   "end": 1548
+  },
+  {
+   "fact": "周六下午他在公园看见 Jenna 与 Liv、Stella 在池塘边大橡树下野餐喝酒，他躲在树篱后看了很久，终究没有上前",
+   "anchor": "under the big oak tree by the pond with Liv and Stella",
+   "start": 1844,
+   "end": 1898
+  },
+  {
+   "fact": "前老板 Duncan Ferguson 来电，这是他辞职后第一次联系",
+   "anchor": "I haven't spoken to Duncan since I quit Montgomery & Hayes",
+   "start": 3279,
+   "end": 3337
+  },
+  {
+   "fact": "Duncan 以公司刚拿下大客户、要他领队为由邀他到城里面谈，承诺当天商务舱往返、赶上晚饭",
+   "anchor": "I'll fly you in and out the same day. Business class",
+   "start": 4416,
+   "end": 4468
+  },
+  {
+   "fact": "报价是现收入的五倍多，另有签约金、合伙人股权、信头署名与 44 楼河景办公室",
+   "anchor": "More than five times what I make now",
+   "start": 6238,
+   "end": 6274
+  },
+  {
+   "fact": "他当场把文件夹推回，拒绝邀约，理由是已经拒绝过一次一生难得的机会，不打算再犯同样的错",
+   "anchor": "I close the folder and slide it back across the table",
+   "start": 8020,
+   "end": 8073
+  },
+  {
+   "fact": "雷雨致航班取消，最早航班次日 9:15；他改住机场附近酒店",
+   "anchor": "Your flight has been canceled due to severe weather",
+   "start": 9085,
+   "end": 9136
+  }
+ ]
+}
