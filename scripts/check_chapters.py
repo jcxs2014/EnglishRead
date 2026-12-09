@@ -114,7 +114,7 @@ def main():
     for n, f in sorted(no_text):
         print(f"  ⚠️ 书里 ch{n:02d} 无对应原文（旧书未留语料或提取漏件，不判红）")
 
-    print(f"=== 章号对账：md {len(md)} 章 ｜ text/ {len(tx)} 章 ｜ 偏移 {offset:+d} ｜ "
+    print(f"=== 章号对账：md {len(md_list)} 章 ｜ text/ {len(tx_list)} 章 ｜ 偏移 {offset:+d} ｜ "
           f"少写 {len(missing)} ｜ 短件放过 {len(short)} ｜ 无原文 {len(no_text)} ===")
     if missing:
         print("结论：❌ 有阻断（少写章节）"); return 1
