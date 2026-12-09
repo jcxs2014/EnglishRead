@@ -1,0 +1,67 @@
+{
+ "book": "bury-the-wren-by-carlene-o-connor",
+ "chapter": "ch19",
+ "text": "notes/books/mystery-thriller/bury-the-wren-by-carlene-o-connor/text/ch19_chapter_17.txt",
+ "facts": [
+  {
+   "fact": "风雪里 Cormac 开了很久才到警局",
+   "anchor": "It took Cormac ages to drive from the community center to the Dingle Garda Station.",
+   "start": 13,
+   "end": 96
+  },
+  {
+   "fact": "Lennon 确认 Paul 脖子上没有绳子",
+   "anchor": "No rope around his neck—correct?",
+   "start": 1472,
+   "end": 1504
+  },
+  {
+   "fact": "Lennon 从 Bell 家问出 Rory 卖兴奋剂",
+   "anchor": "Turns out Rory was selling PEDs",
+   "start": 2311,
+   "end": 2342
+  },
+  {
+   "fact": "社区中心清理柜子时发现一个背包，Cormac 拍了照",
+   "anchor": "One was a backpack. I took a photo.",
+   "start": 4352,
+   "end": 4387
+  },
+  {
+   "fact": "Bell 家确认背包像 Rory 的",
+   "anchor": "That looks like his",
+   "start": 6370,
+   "end": 6389
+  },
+  {
+   "fact": "社区中心关门，贴着“几小时后回来”",
+   "anchor": "A sign was posted to the door: BACK IN A FEW HOURS.",
+   "start": 7062,
+   "end": 7113
+  },
+  {
+   "fact": "Moira 说 Rory 准备求婚",
+   "anchor": "He was going to propose",
+   "start": 10349,
+   "end": 10372
+  },
+  {
+   "fact": "Moira 交代去年夏天他们闯进棚屋",
+   "anchor": "Last summer Rory broke into a shed",
+   "start": 19525,
+   "end": 19559
+  },
+  {
+   "fact": "棚屋里有五只死鹪鹩，其中一只有歪掉的玻璃眼",
+   "anchor": "there were five dead wrens",
+   "start": 19763,
+   "end": 19789
+  },
+  {
+   "fact": "结尾 Moira 到棚屋发现里面一片狼藉",
+   "anchor": "Nearly every stuffed creature had been torn apart.",
+   "start": 21176,
+   "end": 21226
+  }
+ ]
+}
