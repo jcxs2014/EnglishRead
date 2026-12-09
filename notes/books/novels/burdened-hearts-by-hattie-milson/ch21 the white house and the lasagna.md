@@ -45,7 +45,7 @@ modified: "2026-12-09"
 
 > **原句 6:** "I wanted tonight to be perfect, and I've ruined it."
 **中文理解**：他本来想让今晚完美，结果把它毁了。
-**关键词**：perfect / ruined it / head into his hands
+**关键词**：perfect / ruined it
 **为什么这样写**：他的挫败来自「完美主义」——正是那个曾经用完美日程压垮婚姻的习惯。作者让他在这里失败一次，是对旧人格的温柔消解。
 **读者视角提示**：他说这话时把头埋进手里，这个姿势与他在餐车下跪前完全不同：这次是羞愧，不是索取。
 
