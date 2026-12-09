@@ -1,0 +1,55 @@
+{
+ "book": "bury-the-wren-by-carlene-o-connor",
+ "chapter": "ch43",
+ "text": "notes/books/mystery-thriller/bury-the-wren-by-carlene-o-connor/text/ch43_chapter_41.txt",
+ "facts": [
+  {
+   "fact": "港口放烟花，全镇为她庆祝",
+   "anchor": "Fireworks rained down over the Dingle Harbor",
+   "start": 13,
+   "end": 57
+  },
+  {
+   "fact": "已是 1 月 3 日",
+   "anchor": "New Year’s Eve had already passed, it was now the third of January",
+   "start": 96,
+   "end": 162
+  },
+  {
+   "fact": "她与 King 都活了下来",
+   "anchor": "She was alive, and King was alive.",
+   "start": 446,
+   "end": 480
+  },
+  {
+   "fact": "Ben 当众向 Willow 求婚",
+   "anchor": "Ben on bended knee in front of her",
+   "start": 928,
+   "end": 962
+  },
+  {
+   "fact": "Ben 宣布要去澳大利亚",
+   "anchor": "We’re moving to Australia",
+   "start": 1191,
+   "end": 1216
+  },
+  {
+   "fact": "Cormac 说不想独自留在 Dublin",
+   "anchor": "I don’t want to stay in Dublin without you.",
+   "start": 1766,
+   "end": 1809
+  },
+  {
+   "fact": "他已申请调回 Killarney，等答复",
+   "anchor": "I’ve already asked",
+   "start": 1911,
+   "end": 1929
+  },
+  {
+   "fact": "他说若调不成可能退休",
+   "anchor": "I might … retire.",
+   "start": 2208,
+   "end": 2225
+  }
+ ]
+}
