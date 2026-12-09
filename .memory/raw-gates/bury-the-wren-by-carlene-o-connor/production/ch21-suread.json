@@ -1,0 +1,55 @@
+{
+ "book": "bury-the-wren-by-carlene-o-connor",
+ "chapter": "ch21",
+ "text": "notes/books/mystery-thriller/bury-the-wren-by-carlene-o-connor/text/ch21_chapter_19.txt",
+ "facts": [
+  {
+   "fact": "Sheila 和 Dimpna 都喝醉了；Cormac 从没见过 Dimpna 喝到这种程度，但觉得今天这样的日子也难怪。",
+   "anchor": "They were both drunk.",
+   "start": 522,
+   "end": 543
+  },
+  {
+   "fact": "Sheila 对 Dimpna 说 Paul 是她的恋人、刚被谋杀，所以新雇员没有选择余地来顶急诊班。",
+   "anchor": "My lover was just murdered.",
+   "start": 4078,
+   "end": 4105
+  },
+  {
+   "fact": "Sheila 的新雇员是刚从都柏林来的 Ned Murphy 医生。",
+   "anchor": "“Doctor Ned Murphy. Fresh out of Dublin.”",
+   "start": 3908,
+   "end": 3949
+  },
+  {
+   "fact": "Dimpna 告诉 Cormac：Donnecha 在街上捡到马头，故意拿来吓她，他并不知道拉车的人戴过它。",
+   "anchor": "“Donnecha. He found the head in the street, then decided to mess with me.",
+   "start": 6341,
+   "end": 6414
+  },
+  {
+   "fact": "Darragh 从储藏谷仓取睡袋回来，发现手推车被人拿走了。",
+   "anchor": "“Someone took the fecking cart.”",
+   "start": 9471,
+   "end": 9503
+  },
+  {
+   "fact": "Lennon 认出谷仓里那辆黑色皮卡是 Rory Bell 的，因为他已对车牌下了 BOLO。",
+   "anchor": "“It’s Rory Bell’s truck.”",
+   "start": 12716,
+   "end": 12741
+  },
+  {
+   "fact": "Darragh 发现谷仓门口的摄像头被人关掉了，绿灯不亮。",
+   "anchor": "“The green light isn’t on. Someone’s turned off the camera.”",
+   "start": 13472,
+   "end": 13532
+  },
+  {
+   "fact": "Darragh 说那辆手推车原属 Paul，数年前捐给中心，用来运柴火或圣诞装饰。",
+   "anchor": "“Belonged to Paul. He donated it several years ago; we use it to haul anything from firewood to Christmas decorations.”",
+   "start": 10873,
+   "end": 10992
+  }
+ ]
+}
