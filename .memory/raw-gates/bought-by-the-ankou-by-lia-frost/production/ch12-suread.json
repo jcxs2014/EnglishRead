@@ -4,106 +4,52 @@
  "text": "notes/books/novels/bought-by-the-ankou-by-lia-frost/text/ch12_enora.txt",
  "facts": [
   {
-   "fact": "第十天：她提前一小时熄烛；他总在烛光灭一小时后才来；婚前十日，还剩二十日",
-   "anchor": "Ten days married. Twenty left",
+   "fact": "第十天她把蜡烛提前一小时吹灭，坐在床沿在黑暗里听自己的房子，试他是不是等烛光灭满一小时才来。",
+   "anchor": "On the tenth day I put the candle out an hour early.",
+   "start": 20,
+   "end": 72
+  },
+  {
+   "fact": "已婚十天、还剩二十天；自从她说了“明天”，他每夜都来，不叫名字、白天的事一句不提；白天她还没原谅他，四天没再提去看 Corentin。",
+   "anchor": "Ten days married. Twenty left.",
    "start": 569,
-   "end": 598
+   "end": 599
   },
   {
-   "fact": "白天她没原谅他：四天前他在火边说不，她没再问；餐桌上有礼但费力",
-   "anchor": "In daylight I have not forgiven him",
-   "start": 689,
-   "end": 724
+   "fact": "他弯腰进门，用手掌把门推上，把面具放在门边箱子上——这动作他三晚前才开始，在黑暗里摘下，用他自己的脸走到她床前。",
+   "anchor": "He started doing that three nights ago.",
+   "start": 1333,
+   "end": 1372
   },
   {
-   "fact": "她不再把面具当他的谎：两人都在说谎，规矩是她定的",
-   "anchor": "We are both telling it, and I am the one who made the rules",
-   "start": 1107,
-   "end": 1166
-  },
-  {
-   "fact": "三夜前起他在黑暗里摘面具，用真脸来她床上；她听见木头碰柜子的声音却不说",
-   "anchor": "He takes it off in the dark, where I cannot see him",
-   "start": 1373,
-   "end": 1424
-  },
-  {
-   "fact": "他求她说点什么；她破例说「告诉我一件真事」；他说「那是问题」，她说「是要求，有区别」",
-   "anchor": "Tell me one true thing",
-   "start": 2318,
-   "end": 2340
-  },
-  {
-   "fact": "他坦白：曾请一个人留下，是第一次为重要的事求人；做得不好，措辞每晚重想仍不改进",
-   "anchor": "I asked someone to stay, once",
+   "fact": "他要她开口说话，她破了“这个房间不说话”的规矩，要他讲一件真事；他说他曾求一个人留下，就在最近，第一次开口求要紧的事，求得很糟。",
+   "anchor": "I asked someone to stay, once.",
    "start": 2592,
-   "end": 2621
+   "end": 2622
   },
   {
-   "fact": "她说「日出再问我」；日出时她走了，走得对；他此后每小时都想再问，第二次也不会更好",
-   "anchor": "She said, ask me at sunrise",
-   "start": 3058,
-   "end": 3085
+   "fact": "她告诉他：Corentin 在她十一岁、还不许碰坩埚时就教她听房间的音，那是 B flat 和北墙的一道裂缝，他还给了她一把自己的木槌。",
+   "anchor": "Corentin taught me the room-note before he let me touch a crucible",
+   "start": 4304,
+   "end": 4370
   },
   {
-   "fact": "她意识到他在说她：说的是她把他留在 Morlac 桌上睡着的那次",
-   "anchor": "He is standing in my room telling me how much it hurt",
-   "start": 3305,
-   "end": 3358
-  },
-  {
-   "fact": "次夜她点烛开门，说「Riwal，摘下来」；他摘下金面具，嘴褪色、下颌变长、眼全黑",
+   "fact": "第二晚她重新点上蜡烛、端着开门，说“Riwal，摘下来”；他抬手摘下金面具，嘴没了血色、下颌拉长、眼睛整片变黑。",
    "anchor": "“Riwal,” I say. “Take it off.”",
    "start": 6567,
    "end": 6597
   },
   {
-   "fact": "木头离开，人也随之离开；剩下的是整个 Morlac 都让开的那个东西，手拿一片镀金站在她走廊",
-   "anchor": "The wood comes away and the man goes with it",
-   "start": 6849,
-   "end": 6893
+   "fact": "他承认在登记室里、登记员坐在远端时对她撒了谎，还猜想她其实早已知道；她笑得肋骨发痛、眼泪直流。",
+   "anchor": "I lied to you. In the settlement room, with the registrar at the far end of it.",
+   "start": 8003,
+   "end": 8082
   },
   {
-   "fact": "他美得像悬崖：没有一点是为她安排的，她不想看别处",
-   "anchor": "He is beautiful like a cliff is beautiful",
-   "start": 7025,
-   "end": 7066
-  },
-  {
-   "fact": "她笑到停不下来：她定不许提名字的规矩，是为了永远不用听他说「是，是我」；他戴面具是为了她不用看他；每天早晨两人同桌递面包",
-   "anchor": "I made a rule against names",
-   "start": 8653,
-   "end": 8680
-  },
-  {
-   "fact": "她说轮到她了：她知道是谁的脸还留他在里面；黑暗里得到想要的，白天又对他刻薄；「我不是被骗，我是同谋」",
-   "anchor": "I was in on it",
-   "start": 9669,
-   "end": 9683
-  },
-  {
-   "fact": "她一次说完：仍气他拒绝去看 Corentin、每小时怕 Corentin 出事、枕下信没用、她要他真脸在这张床上",
-   "anchor": "I want you in this bed with your own face on",
-   "start": 10616,
-   "end": 10660
-  },
-  {
-   "fact": "他说他也想真脸进来；从第二夜她捂住他嘴起就想，只是不知如何开口而不把她吓走",
-   "anchor": "I have wanted that since you put your hand over my mouth",
-   "start": 10817,
-   "end": 10873
-  },
-  {
-   "fact": "他肩膀里说她的名字，她回他的名字；这是他们第一次在这张床上以名字相答；他全身一僵，像被敲后等余音",
-   "anchor": "we have answered each other by name",
-   "start": 11705,
-   "end": 11740
-  },
-  {
-   "fact": "事后两人都没睡；他手在她发间动一下；她叫「Riwal」，他应，她说「没什么，我只想再说一次」",
-   "anchor": "I just wanted to say it again",
-   "start": 12054,
-   "end": 12083
+   "fact": "她承认自己一直知道那是谁的脸、却把他留在面具里；两人各说完自己的部分，他留宿，第一次在这张床上互相用名字应答。",
+   "anchor": "it is the first time we have answered each other by name in this bed",
+   "start": 11684,
+   "end": 11752
   }
  ]
 }

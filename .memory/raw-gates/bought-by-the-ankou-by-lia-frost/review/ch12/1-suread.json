@@ -1,0 +1,55 @@
+{
+ "book": "bought-by-the-ankou-by-lia-frost",
+ "chapter": "ch12",
+ "text": "notes/books/novels/bought-by-the-ankou-by-lia-frost/text/ch12_enora.txt",
+ "facts": [
+  {
+   "fact": "第十天她把蜡烛提前一小时吹灭，坐在床沿在黑暗里听自己的房子，试他是不是等烛光灭满一小时才来。",
+   "anchor": "On the tenth day I put the candle out an hour early.",
+   "start": 20,
+   "end": 72
+  },
+  {
+   "fact": "已婚十天、还剩二十天；自从她说了“明天”，他每夜都来，不叫名字、白天的事一句不提；白天她还没原谅他，四天没再提去看 Corentin。",
+   "anchor": "Ten days married. Twenty left.",
+   "start": 569,
+   "end": 599
+  },
+  {
+   "fact": "他弯腰进门，用手掌把门推上，把面具放在门边箱子上——这动作他三晚前才开始，在黑暗里摘下，用他自己的脸走到她床前。",
+   "anchor": "He started doing that three nights ago.",
+   "start": 1333,
+   "end": 1372
+  },
+  {
+   "fact": "他要她开口说话，她破了“这个房间不说话”的规矩，要他讲一件真事；他说他曾求一个人留下，就在最近，第一次开口求要紧的事，求得很糟。",
+   "anchor": "I asked someone to stay, once.",
+   "start": 2592,
+   "end": 2622
+  },
+  {
+   "fact": "她告诉他：Corentin 在她十一岁、还不许碰坩埚时就教她听房间的音，那是 B flat 和北墙的一道裂缝，他还给了她一把自己的木槌。",
+   "anchor": "Corentin taught me the room-note before he let me touch a crucible",
+   "start": 4304,
+   "end": 4370
+  },
+  {
+   "fact": "第二晚她重新点上蜡烛、端着开门，说“Riwal，摘下来”；他抬手摘下金面具，嘴没了血色、下颌拉长、眼睛整片变黑。",
+   "anchor": "“Riwal,” I say. “Take it off.”",
+   "start": 6567,
+   "end": 6597
+  },
+  {
+   "fact": "他承认在登记室里、登记员坐在远端时对她撒了谎，还猜想她其实早已知道；她笑得肋骨发痛、眼泪直流。",
+   "anchor": "I lied to you. In the settlement room, with the registrar at the far end of it.",
+   "start": 8003,
+   "end": 8082
+  },
+  {
+   "fact": "她承认自己一直知道那是谁的脸、却把他留在面具里；两人各说完自己的部分，他留宿，第一次在这张床上互相用名字应答。",
+   "anchor": "it is the first time we have answered each other by name in this bed",
+   "start": 11684,
+   "end": 11752
+  }
+ ]
+}
