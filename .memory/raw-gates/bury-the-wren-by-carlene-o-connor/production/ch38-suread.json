@@ -1,0 +1,67 @@
+{
+ "book": "bury-the-wren-by-carlene-o-connor",
+ "chapter": "ch38",
+ "text": "notes/books/mystery-thriller/bury-the-wren-by-carlene-o-connor/text/ch38_chapter_36.txt",
+ "facts": [
+  {
+   "fact": "Lennon 把药瓶摆到 Darragh 面前",
+   "anchor": "Lennon plunked the vial on the table in front of Darragh Walsh.",
+   "start": 13,
+   "end": 76
+  },
+  {
+   "fact": "Lennon 开口就问是否杀了 Rory",
+   "anchor": "did you murder Rory Bell?",
+   "start": 774,
+   "end": 799
+  },
+  {
+   "fact": "Cormac 被咖啡呛到离场",
+   "anchor": "He began to cough",
+   "start": 914,
+   "end": 931
+  },
+  {
+   "fact": "Darragh 说药瓶只供研究、不能给人用",
+   "anchor": "It’s for research purposes only. Not for human consumption.",
+   "start": 1724,
+   "end": 1783
+  },
+  {
+   "fact": "他承认替 Rory 订货、Rory 付钱",
+   "anchor": "I pay the supplier, Rory pays me.",
+   "start": 1877,
+   "end": 1910
+  },
+  {
+   "fact": "买了三次，每次二十瓶",
+   "anchor": "Three times. Twenty vials a pop.",
+   "start": 3694,
+   "end": 3726
+  },
+  {
+   "fact": "肉店在 Tadgh 来访后约两周被偷",
+   "anchor": "About a fortnight.",
+   "start": 9071,
+   "end": 9089
+  },
+  {
+   "fact": "港务长说同样的话",
+   "anchor": "It was about two weeks later.",
+   "start": 9663,
+   "end": 9692
+  },
+  {
+   "fact": "珠宝商说 Moira 要至少一万五欧的戒指",
+   "anchor": "She said she wouldn’t marry him unless the ring was at least fifteen thousand euro.",
+   "start": 10410,
+   "end": 10493
+  },
+  {
+   "fact": "结尾 Cormac 怀疑 Tadgh 故意拉响警报",
+   "anchor": "What if Tadgh deliberately set it off?",
+   "start": 12478,
+   "end": 12516
+  }
+ ]
+}
