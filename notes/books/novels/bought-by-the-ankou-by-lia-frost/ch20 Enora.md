@@ -81,7 +81,9 @@ modified: "2026-12-09"
 
 > **原句 7:** "His coat is open and his shirt is open, and the line down him from collarbone to hip has come apart, and what is behind it is not the dark of the lane.
 >
-> The dark of the lane has a hedge in it and a wall and a lamp. This has nothing in it at all."
+> The dark of the lane has a hedge in it and a wall and a lamp.
+>
+> This has nothing in it at all."
 
 **中文理解**：他的外套敞着，衬衫敞着，从锁骨到胯的那条线裂开了，后面不是车道的黑暗。
 >

@@ -4,106 +4,52 @@
  "text": "notes/books/novels/bought-by-the-ankou-by-lia-frost/text/ch20_enora.txt",
  "facts": [
   {
-   "fact": "树篱里八小时；一个女人提灯从 Morlac 那头走来，走得像她：头发在左侧落下、穿她的旅行裙或无法挑剔的复制品，近得能伸手碰到裙摆",
-   "anchor": "She walks as I walk",
-   "start": 908,
-   "end": 927
+   "fact": "一个穿 Enora 旅行裙（或挑不出错的仿制品）的女人提灯从 Morlac 那头走下巷子。",
+   "anchor": "She is in my travelling dress, or in a copy of it I could not fault",
+   "start": 1028,
+   "end": 1095
   },
   {
-   "fact": "它的脸经过时与她的眼睛同高；她双手捂嘴压住尖叫；它有她的脸；她怕，但还是要跟上去",
-   "anchor": "It has my face",
-   "start": 1298,
-   "end": 1312
-  },
-  {
-   "fact": "它到门口敲门：「Katell，是我，天冷」；Katell：我知道天气；「他叫我来」「他睡了」「我回来了」「那你就等」",
-   "anchor": "Katell, through the grille",
+   "fact": "那东西敲门叫 Katell 开门，Katell 隔着栅门回「我知道天气怎样」，不开。",
+   "anchor": "Katell, through the grille: “I know what the weather is.”",
    "start": 1574,
-   "end": 1600
+   "end": 1631
   },
   {
-   "fact": "它有她的脸，没有她的计划；它以为 Riwal 永远离开了她",
-   "anchor": "It has my face. It does not have my plans",
-   "start": 2540,
-   "end": 2581
+   "fact": "它提出交易：能让 Corentin 保持原样多年，只要 Enora 不再走这条巷子。",
+   "anchor": "Corentin. I can keep him exactly as he is.",
+   "start": 2722,
+   "end": 2764
   },
   {
-   "fact": "它提出交易：能让 Corentin 保持现状，不止一周，是数年；它做过，慢慢来，在有它的地方没人着急",
-   "anchor": "I can keep him exactly as he is",
-   "start": 2732,
-   "end": 2763
-  },
-  {
-   "fact": "它描述：他醒来、吃点东西、讲第一口钟、她陪着、炉火点着；每天如此数年；只需 Corentin 高兴见它、她别再走这条车道",
-   "anchor": "All I need is for Corentin to be glad to see me",
-   "start": 3065,
-   "end": 3112
-  },
-  {
-   "fact": "它说「人人都会被用尽」；Corentin 二月葬妻那周就不想吃，她七天里有三天在路上没看见；它给了他一夏天「高兴而非恐惧」",
-   "anchor": "He stopped wanting to eat in February",
+   "fact": "它说 Corentin 二月起就不想吃东西，那一周他把妻子埋了。",
+   "anchor": "He stopped wanting to eat in February, the week he put his wife in the ground",
    "start": 3230,
-   "end": 3267
+   "end": 3307
   },
   {
-   "fact": "她发现它的声音没有回声；这条车道每个声音都被墙晚半拍弹回，车轮、狗、她自己的呼吸都如此",
-   "anchor": "Its voice is not echoing",
-   "start": 3981,
-   "end": 4005
+   "fact": "她在树篱里坐了八小时听巷子的回声，因此发现这东西的声音不返。",
+   "anchor": "I have sat in that hedge for eight hours listening to it happen.",
+   "start": 4152,
+   "end": 4216
   },
   {
-   "fact": "它的声音出去就死掉，像车道空的；因为确实空——一张脸、一个声音、一盏灯，后面没有供墙听见的东西",
-   "anchor": "There is nothing standing in front of me",
-   "start": 4390,
-   "end": 4430
+   "fact": "她反复说「你不是我」，穿她裙子的东西就迈不动脚。",
+   "anchor": "And the thing in my dress stops being able to walk.",
+   "start": 4884,
+   "end": 4935
   },
   {
-   "fact": "她说「你不是我」；灯不动；它叫 Nora；她更大声「你不是我」，自己的话被墙晚半拍弹回（正常）；「那是我的脸，不是你的」",
-   "anchor": "You are not me",
-   "start": 4685,
-   "end": 4699
+   "fact": "一个长着她脸的东西双手抓住她手臂，冷从手臂升进她胸口，她在泥里被吸住。",
+   "anchor": "with a thing wearing my face holding my arm with both hands and a cold going up it",
+   "start": 6366,
+   "end": 6448
   },
   {
-   "fact": "它无法行走：脚落下却不带它走，灯晃，半秒全错，像有裂纹的钟只有敲对了才听得出来；老妇关于穿堂风的故事奏效",
-   "anchor": "like a bell with a crack in it",
-   "start": 5093,
-   "end": 5123
-  },
-  {
-   "fact": "她太靠近；祖母没说手的事；它抓住她手腕，像被放进雪里，半边身体远去，膝盖软，倒在泥里；它不能跑，就进食",
-   "anchor": "It gets my wrist",
-   "start": 6217,
-   "end": 6233
-  },
-  {
-   "fact": "马蹄声；Riwal 未停马就下；先碰它肩又像碰炉子缩回；手在她后颈一息，冷、属于他；然后放在另一个后颈不拿开；「继续说」；「你不是我」「再说」「你不是我」",
-   "anchor": "Keep saying it",
-   "start": 7362,
-   "end": 7376
-  },
-  {
-   "fact": "她躺地看见：他外套敞开、衬衫敞开，锁骨到胯的线裂开，后面不是车道的黑——车道的黑有树篱、墙、灯，这里面什么都没有",
-   "anchor": "The seam opens",
-   "start": 7445,
-   "end": 7459
-  },
-  {
-   "fact": "灯焰向它倾；她手臂的冷松手也流向它；抓她手腕的手不再是手；它转头看他、再看她，低语「等等……」；然后消失",
-   "anchor": "Wait…” it whispers",
-   "start": 8003,
-   "end": 8021
-  },
-  {
-   "fact": "他在她上方：他不喜欢她那种笑声；他怕，一路把马骑得比任何时候都狠，怕了一路；要她停下声音好听见她呼吸",
-   "anchor": "I was afraid",
-   "start": 8447,
-   "end": 8459
-  },
-  {
-   "fact": "她问 Corentin 好吗；他说睡着，Katell 看着；她说那我现在想进去",
-   "anchor": "I’d like to go in now",
-   "start": 8850,
-   "end": 8871
+   "fact": "Riwal 敞开外套和衬衫，从锁骨到胯的接缝裂开。",
+   "anchor": "His coat is open and his shirt is open, and the line down him from collarbone to hip has come apart",
+   "start": 7532,
+   "end": 7631
   }
  ]
 }
