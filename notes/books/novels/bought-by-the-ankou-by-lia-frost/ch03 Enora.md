@@ -43,7 +43,9 @@ modified: "2026-12-09"
 
 **读者视角提示**：这个男人不是买家，也不属于市场的任何一方；他的威慑力后文会有解释，此刻只给结果。
 
-> **原句 4:** "Someone behind me says, “You have been listening to the room since you came in.” The voice does not carry. In a hall that throws every sound up into the rafters, his arrives flat and close and stays where it is put, and the back of my neck goes warm from the hairline down."
+> **原句 4:** "Someone behind me says, “You have been listening to the room since you came in.”
+>
+> The voice does not carry. In a hall that throws every sound up into the rafters, his arrives flat and close and stays where it is put, and the back of my neck goes warm from the hairline down."
 
 **中文理解**：我身后有人说：「你从进来就一直在听这个房间。」这声音不扩散。在一个把每点声响都抛上房梁的大厅里，他的声音平平地、近近地抵达，停在放下的地方，我的后颈从发际线一路热下去。
 
@@ -53,7 +55,7 @@ modified: "2026-12-09"
 
 **读者视角提示**：他的声音「不扩散」和 Enora 判断的「这个厅声音全往上飞」形成对照，是全书反复使用的异常信号。
 
-> **原句 5:** "“Which town each lot came from, who paid, where she went. After tonight’s ball the auctioneer sells copies of the old sales to anyone with coin, and there is always a family who wants to know where a daughter ended up.”"
+> **原句 5:** "Which town each lot came from, who paid, where she went. After tonight’s ball the auctioneer sells copies of the old sales to anyone with coin, and there is always a family who wants to know where a daughter ended up.”"
 
 **中文理解**：「每个拍品来自哪个镇、谁付的钱、她去了哪里。今晚舞会之后，拍卖师会把旧成交记录卖给任何出得起钱的人，总有一家人想知道女儿最后到了哪儿。」
 
@@ -73,7 +75,9 @@ modified: "2026-12-09"
 
 **读者视角提示**：Ankou 在布列塔尼传说里是引魂者；「cold all through」和「rain on stone」是这本书给他的第一次非人标记。
 
-> **原句 7:** "Every man in this hall tonight has looked at the front of this dress, which Katell’s sister filled out better than I ever will, and he is looking at my ear, at the angle I am holding my head, at what I am doing with my attention. In twenty-six years nobody has ever once looked at me listening."
+> **原句 7:** "Every man in this hall tonight has looked at the front of this dress, which Katell’s sister filled out better than I ever will, and he is looking at my ear, at the angle I am holding my head, at what I am doing with my attention.
+>
+> In twenty-six years nobody has ever once looked at me listening."
 
 **中文理解**：今晚这厅里每个男人都在看这条裙子的正面——Katell 的姐姐穿它比我撑得起来——而他看的是我的耳朵、我偏头的角度、我在把注意力放在哪里。二十六年里，从没有人看过「我在听」这件事。
 

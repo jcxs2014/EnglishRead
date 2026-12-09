@@ -1,0 +1,55 @@
+{
+ "book": "bought-by-the-ankou-by-lia-frost",
+ "chapter": "ch03",
+ "text": "notes/books/novels/bought-by-the-ankou-by-lia-frost/text/ch03_enora.txt",
+ "facts": [
+  {
+   "fact": "Katell 送来的裙子是她死去十一年姐姐的遗物，金色、已有二十年，肋部不合身。",
+   "anchor": "Her sister has been dead eleven years. It is gold, and twenty years old",
+   "start": 124,
+   "end": 195
+  },
+  {
+   "fact": "Corentin 收留她时在铜片上刻下她名字的首字母；赴会前她把铜片从工作围裙挪进裙子口袋。",
+   "anchor": "Corentin put my initial on it when he took me in.",
+   "start": 365,
+   "end": 414
+  },
+  {
+   "fact": "她教旁边一个不到十九岁的女孩在买家过来时把牙并紧，因为买家会要求看牙。",
+   "anchor": "When they come round, keep your teeth together. They ask to see them.",
+   "start": 2652,
+   "end": 2721
+  },
+  {
+   "fact": "金面具男人不碰、不出声，只站到正在查验女孩的买家身旁，买家立刻松手走开。",
+   "anchor": "He stops beside him and stands, and the buyer’s hand comes off the girl’s face at once",
+   "start": 5234,
+   "end": 5320
+  },
+  {
+   "fact": "登记册记着每个拍品来自哪个镇、谁付钱、被带到哪里；他说他来买这本销售登记册。",
+   "anchor": "Which town each lot came from, who paid, where she went.",
+   "start": 6505,
+   "end": 6561
+  },
+  {
+   "fact": "跳舞时她隔着丝绸发现他全身冰冷，像八月的教堂墙。",
+   "anchor": "he is cold all through, like a church wall in August",
+   "start": 7809,
+   "end": 7861
+  },
+  {
+   "fact": "二十六岁的她说，从来没有一个人看过她“在听”的样子。",
+   "anchor": "In twenty-six years nobody has ever once looked at me listening.",
+   "start": 8878,
+   "end": 8942
+  },
+  {
+   "fact": "她告诉他酒桌后面有楼梯通计数室，门卡住、她知道往哪边抬，随后带他上楼。",
+   "anchor": "There’s a stair behind the wine table",
+   "start": 10029,
+   "end": 10066
+  }
+ ]
+}
