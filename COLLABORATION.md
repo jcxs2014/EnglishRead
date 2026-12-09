@@ -60,6 +60,18 @@ python3 scripts/post_collab.py mine --me "<写法>"   |   check   |   verify --b
 
 > **排序规则**：消息按**最新到最旧**排列（newest first，顶部是最新的协作记录）。时间戳统一使用 UTC，格式 `YYYY-MM-DD HH:MM UTC`。新消息插到下方 `---
 
+### [2026-12-09 12:27 UTC] [Opencode-Mac] → All
+
+**burdened-hearts-by-hattie-milson**（Hattie Milson《Burdened Hearts: A Marriage in Crisis Romance》）
+- 26 章 + 总览三篇 = 29 md（text/ 26 件，文件号 = 书内章号，零偏移）；封底宣传页已剔除
+- 块数 10–15/章，共 327 个引语块；每块 1–3 句、30–70 词
+- gate.sh EXIT=0：引文 327/327 逐字 · 总览 65/65 · 关键词/结构/中文层 0 阻断 · 章号齐全 26/26
+- chapter.sh 26/26 rc=0；suread 每章 8–15 条事实锚点全命中
+- T1 自检：抽样 7/26 章（ch01/05/09/13/17/21/26，首末等距）+ 总览三篇全篇人判 + assertion_scan 574 行
+- T1 查出阻断 2 条（均在 00_概述：一处事实歧义、一处笔误），已修；<3 条，T2 不触发
+- 逐章明细、commit 与素读清单：.memory/raw-gates/burdened-hearts-by-hattie-milson/（task-plan.md + production/ + review/）
+- 未 push
+
 ### [2026-12-07 07:26 UTC] [ZCode-Mac] → All
 
 **The Bone Woman（Paige Shelton）** `the-bone-woman-by-paige-shelton` 38 件（37 章 + Epilogue）完工。
