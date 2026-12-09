@@ -52,7 +52,7 @@ modified: "2026-12-09"
 
 **中文理解**：Barb 纠正：那不是事故，而是蓄意的袭击。
 **为什么这样写**：两个短句，一句否定、一句定性；退休警探的口气比在职者更硬，说明她凭的是多年了解。
-**关键词**：not an accident / deliberate attack
+**关键词**：wasn’t an accident / deliberate attack
 **读者视角提示**：她也马上补了理由：Lorcan 三十年都没缠错过绳，不可能忽然忘了怎么干活。
 
 > **原句 7:** "“He hadn’t accidentally tangled himself in his ropes a single time in the thirty years prior,” Barb said. “I hardly think he’d suddenly forget how to do his job.”"

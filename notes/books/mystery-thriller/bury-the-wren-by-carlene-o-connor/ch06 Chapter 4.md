@@ -16,7 +16,7 @@ modified: "2026-12-09"
 > **原句 1:** "He stood in the middle of the chaos, scanning left and right with the panicked expression of a child searching for his parents in a crowd. He had never been in charge of a murder probe and it was safe to say he hadn’t expected today of all days to be the exception."
 
 **中文理解**：Garda Barry Lennon 站在混乱中央，左右张望，神情慌张得像在人群中找父母的孩子；他从没负责过谋杀案调查，更没料到偏偏是今天破例。
-**关键词**：Garda Barry Lennon / panicked / murder probe
+**关键词**：chaos / panicked expression / murder probe
 **为什么这样写**：用孩子找父母的比喻写一个警察的失措，既好笑又传达出“这案子超出他资历”的信息；也为后面 Cormac、Barb 的“我们来帮”做铺垫。
 **读者视角提示**：注意节日背景：他刚才还在抱女儿，转眼被推上命案现场，这种落差会贯穿本章。
 

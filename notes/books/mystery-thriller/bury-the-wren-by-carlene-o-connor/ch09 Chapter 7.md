@@ -37,7 +37,7 @@ modified: "2026-12-09"
 > **原句 4:** "Cormac had searched four rubbish bins but nada. A team of guards were searching for the lad, but unless he was still wearing the damn head, they had no way of knowing who he was."
 
 **中文理解**：Cormac 翻了四个垃圾桶，一无所获；一队警员在找那个年轻人，可除非他还戴着那个该死的马头，否则没人知道他是谁。
-**关键词**：rubbish bins / nada / guards / horse head
+**关键词**：rubbish bins / nada / guards / damn head
 **为什么这样写**：两个具体的失败写出搜索的徒劳；“除非他还戴着马头”点出伪装的双刃：显眼，却也因此认不出人。
 **读者视角提示**：如果嫌疑人丢掉马头混入人群，就再也无法辨认，这个困境在餐馆段仍悬着。
 

@@ -16,7 +16,7 @@ modified: "2026-12-09"
 > **原句 1:** "“Stuff my da had. For pain. Muscle spasms. To sleep.” Mixed all together."
 
 **中文理解**：Dervla 轻描淡写地说，那是她父亲吃的药：止痛的、松肌肉的、助眠的，全混在一起。
-**关键词**：my da’s / pain / muscle spasms / sleep / mixed
+**关键词**：my da / pain / muscle spasms / sleep
 **为什么这样写**：最残忍的内容被最日常的清单说出来：药名都不用，只说用途；这种平淡比尖叫更冷。
 **读者视角提示**：这也解释了 OSP 检出的阿片类、镇静剂、肌肉松弛剂，以及 Lorcan 报失的药。
 
