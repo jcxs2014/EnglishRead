@@ -1,0 +1,55 @@
+{
+ "book": "the-book-of-blood-and-roses-by-annie-summerlee",
+ "chapter": "ch04",
+ "text": "notes/books/novels/the-book-of-blood-and-roses-by-annie-summerlee/text/ch04_chapter_three.txt",
+ "facts": [
+  {
+   "fact": "夜里隧道中的 Tynahine 校友几乎不注意 Rebecca：没有回头、没有贴颈嗅血、没有“Is that Type-S?”的低语；她从未在无危险的情况下接近吸血鬼。",
+   "anchor": "But here, they barely even notice me.",
+   "start": 573,
+   "end": 610
+  },
+  {
+   "fact": "她在一间废弃教室/画廊发现落满灰尘的古画与一张干净如丝的桃花心木长桌、红丝绒椅和七臂烛台，说明有人最近用过；地上有一张黄纸写着“Minutes of the Red Ribbon Society”，她收进包里，从未听过这个名字。",
+   "anchor": "Minutes of the Red Ribbon Society.",
+   "start": 3254,
+   "end": 3288
+  },
+  {
+   "fact": "一幅最小的画最精细：白发女人、蕾丝褶领、黑天鹅绒裙；她一瞬间以为是 Aliz Astra，但画中人肤色更白、眼睛是刺蓝而非黑色，铭牌写着“Ada, Dreamwalker of Rome. 1582.”；Astras 是匈牙利人，相似应是巧合。",
+   "anchor": "Ada, Dreamwalker of Rome. 1582.",
+   "start": 3731,
+   "end": 3762
+  },
+  {
+   "fact": "选修课教授 Sven Gustavsson 白发、乳白皮肤、绿眼、红背带；他讲自己 20 岁在斯德哥尔摩成名，被一位不肯露名的伯爵夫人跟踪一年，最后作一首曲子取悦她，换来永生。",
+   "anchor": "He was a well-established cellist in Stockholm at the age of twenty.",
+   "start": 8853,
+   "end": 8921
+  },
+  {
+   "fact": "Gustavsson 提到 Caroline Campbell 的曲子像 The Book of Blood and Roses 一样失传；Ife 解释该书是失传知识汇编，记载杀吸血鬼的方法，已失踪数百年，作者不详，并说“let’s hope it stays that way.”",
+   "anchor": "“Methods,” Ife says slowly, “to kill vampires.”",
+   "start": 11729,
+   "end": 11776
+  },
+  {
+   "fact": "课后 Gustavsson 单独留下她：他两百年前是这里的学生、这是第一次教书；他说她是自己唯一的人类学生，若遇麻烦可去他办公室，那里是人类的安全空间，还提醒 Faust Noch 的项目仍有危险。",
+   "anchor": "My office is a safe space for humans.",
+   "start": 14325,
+   "end": 14362
+  },
+  {
+   "fact": "她问起那本书；Gustavsson 说书中有杀吸血鬼的说明，还有诅咒解药、禁书咒语、西方所有吸血鬼弱点清单，甚至可能有治愈 vampirism、逆转疾病的方法。",
+   "anchor": "“A book of secrets,” he finally says.",
+   "start": 15000,
+   "end": 15037
+  },
+  {
+   "fact": "他警告她别去碰这么危险的书，说她若继续好奇，别人可能把她的好奇心误认为更阴险的东西。",
+   "anchor": "Someone might mistake your curiosity for something a little more…sinister.",
+   "start": 15667,
+   "end": 15741
+  }
+ ]
+}
