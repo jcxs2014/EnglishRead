@@ -1,0 +1,55 @@
+{
+ "book": "bought-by-the-ankou-by-lia-frost",
+ "chapter": "ch18",
+ "text": "notes/books/novels/bought-by-the-ankou-by-lia-frost/text/ch18_enora.txt",
+ "facts": [
+  {
+   "fact": "Enora 用第一盏灯点起第二盏，把两盏都摆到能照向床的位置，让 Riwal 能看清她。",
+   "anchor": "I light the second off the first and set them both where they will throw at the bed.",
+   "start": 310,
+   "end": 394
+  },
+  {
+   "fact": "Riwal 说死者在他引渡时从他左侧那道缝进去，过界时从另一侧出去。",
+   "anchor": "When I carry someone over, they come in there, and they go out at the other side when I cross.",
+   "start": 1649,
+   "end": 1743
+  },
+  {
+   "fact": "Riwal 说那道缝不愈合，因为它不是伤口而是门，是他身上属于这份工作的部分。",
+   "anchor": "It does not heal because it is not a wound. It is a door.",
+   "start": 1800,
+   "end": 1857
+  },
+  {
+   "fact": "Enora 说她在他胸口睡了两周，一直以为他全身都是冷的，只有那道缝是温的。",
+   "anchor": "I’ve been sleeping on your chest for a fortnight and you let me think you were cold",
+   "start": 2695,
+   "end": 2778
+  },
+  {
+   "fact": "Katell 说它上一次来是周三，正是 Enora 与 Riwal 到达的前一夜。",
+   "anchor": "The Wednesday. The night before you two got here.",
+   "start": 6261,
+   "end": 6310
+  },
+  {
+   "fact": "Katell 说此前整个夏天它每周来两次，规律得像运货人。",
+   "anchor": "All summer before that it was twice a week, regular as the carrier.",
+   "start": 6495,
+   "end": 6562
+  },
+  {
+   "fact": "Enora 断定周四以来这屋里唯一的新东西就是 Ankou，它是怕 Riwal 才不来了。",
+   "anchor": "The only new thing in this house since Thursday is the Ankou.",
+   "start": 7366,
+   "end": 7427
+  },
+  {
+   "fact": "Enora 计划中午提篮子大声出门，在车道拐弯处钻进树篱，一直躲到天黑。",
+   "anchor": "At the bend I step into the hedge, and I stay there till dark.",
+   "start": 9065,
+   "end": 9127
+  }
+ ]
+}
