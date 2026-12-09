@@ -20,10 +20,10 @@
 |---|---|---|---|---|---|
 | 01 | Chapter 1 · Jenna | 1559 | ch01 the salmon and the six minute dinner.md | 6db89b6b3 | rc=0 ✅ |
 | 02 | Chapter 2 · Oliver | 1593 | ch02 twelve minutes and the empty driveway.md | fc852f21f | rc=0 ✅ |
-| 03 | Chapter 3 · Jenna | 2324 | | | |
-| 04 | Chapter 4 · Oliver | 1144 | | | |
-| 05 | Chapter 5 · Jenna | 3767 | | | |
-| 06 | Chapter 6 · Oliver | 1544 | | | |
+| 03 | Chapter 3 · Jenna | 2324 | ch03 motel twenty four and the ten hour road.md | 5749bef87 | rc=0 ✅ |
+| 04 | Chapter 4 · Oliver | 1144 | ch04 logistics and the stairs.md | 71c90d490 | rc=0 ✅ |
+| 05 | Chapter 5 · Jenna | 3767 | ch05 porch refusal and thailand.md | 08a3c61fb | rc=0 ✅ |
+| 06 | Chapter 6 · Oliver | 1544 | ch06 the backyard and the bare left hand.md | 658992dbc | rc=0 ✅ |
 | 07 | Chapter 7 · Jenna | 2082 | | | |
 | 08 | Chapter 8 · Oliver | 2120 | | | |
 | 09 | Chapter 9 · Jenna | 1650 | | | |
