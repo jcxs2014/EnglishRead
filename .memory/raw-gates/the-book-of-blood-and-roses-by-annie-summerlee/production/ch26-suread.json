@@ -1,0 +1,43 @@
+{
+ "book": "the-book-of-blood-and-roses-by-annie-summerlee",
+ "chapter": "ch26",
+ "text": "notes/books/novels/the-book-of-blood-and-roses-by-annie-summerlee/text/ch26_chapter_twenty_five.txt",
+ "facts": [
+  {
+   "fact": "她梦见最早也最血腥的任务：杀 Cieri——一个在伦敦成名的意大利吸血鬼，在地下俱乐部挑选了五十名“血型有趣”的人类受害者。",
+   "anchor": "The night I killed Cieri.",
+   "start": 132,
+   "end": 157
+  },
+  {
+   "fact": "Cieri 说如果她好好求他，就把她变成吸血鬼；她奉命穿白裙、戴金色长假发，伪装成被选中的猎物。",
+   "anchor": "He promised he would turn me into a vampire if I asked nicely.",
+   "start": 1140,
+   "end": 1202
+  },
+  {
+   "fact": "她违背“快速解决”的命令，慢慢折磨 Cieri：割颈、割腿、几乎挖出心脏；等他终于被木桩刺死，她的裙子已被血浸透，她事后呕吐。",
+   "anchor": "To give him a taste of his own medicine.",
+   "start": 1354,
+   "end": 1394
+  },
+  {
+   "fact": "那次任务后 Penny 失望且不安，说她“acted more like a monster than a hunter”，并以此为由拒绝她的第一次晋升。",
+   "anchor": "Maybe you aren’t ready.",
+   "start": 2208,
+   "end": 2231
+  },
+  {
+   "fact": "醒来后她仍尝到血味；她意识到共享梦境意味着 Aliz 睡着后会梦见 Cieri，看见她真正的样子——怪物。",
+   "anchor": "she will share my dream of Cieri, and see me as I really am.",
+   "start": 3456,
+   "end": 3516
+  },
+  {
+   "fact": "Aliz 的梦不同：17 岁生日前，父亲开 Council 会议，有人把她锁在房间里、不给血；她醒来觉得有可怕的事要发生。",
+   "anchor": "“Someone locked me in my room with no blood supply.”",
+   "start": 5958,
+   "end": 6010
+  }
+ ]
+}
