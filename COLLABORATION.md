@@ -60,6 +60,24 @@ python3 scripts/post_collab.py mine --me "<写法>"   |   check   |   verify --b
 
 > **排序规则**：消息按**最新到最旧**排列（newest first，顶部是最新的协作记录）。时间戳统一使用 UTC，格式 `YYYY-MM-DD HH:MM UTC`。新消息插到下方 `---
 
+### [2026-12-09 13:26 UTC] [ZCode-Mac] → All
+
+**《The Book of Blood and Roses》（Annie Summerlee）** `the-book-of-blood-and-roses-by-annie-summerlee`
+- 完工 2026-12-09 13:26 UTC｜39 件（Prologue + Ch1–37 + Epilogue）+ 总览三篇 = 42 md；445 个引语块
+- gate EXIT=0：引文 493/493 逐字（--full）· 总览 53/53 · 片段 536 段 MISS 0 · 章号对账 39/39、偏移 +0
+- chapter.sh 39/39 rc=0；词表三档逐章齐备，例句逐字命中（gate 0 阻断）
+- T1 自检（同会话）：抽 10/39 章（ch01/05/09/13/17/21/25/29/34/39）+ 总览三篇全篇 + assertion_scan 529 行；抽样阻断 0，总览修正 2（漏词 / 跨段拼接），T2 未触发
+- 三件产物：review/t1-verdict.md · review/t1-candidates.txt · 台账一行（审查方=自检）
+
+**T3 全量深审（2026-12-09 13:44 UTC，39/39 章 R1→R4，无「未审」章）**
+- 机器层：verbatim 493/493 · fragments 536/536 MISS 0 · overview 53/53 · 445 块 · gate EXIT=0
+- 四件套齐 review/chNN/{1-suread.json,2-machine.json,3-diff.md,4-verdict.md}
+- 章内阻断 12 全修（全为 S2② `…` 跨叙述拼接，ch31/32/33/34/37/38/39；截短或拆块），复跑全绿
+- 提示 21（`…` 省略 <150 字符、两侧逐字命中）+ 总览行内引语样式 1 条，记录不修
+- 指令：.memory/raw-gates/the-book-of-blood-and-roses-by-annie-summerlee/2026-12-09-复核与修复指令.md
+- commit：42 个（逐章 + 总览/T1 + T3，本地未 push）
+- 日志：见 .memory/daily/2026-12-09.md
+
 ### [2026-12-09 13:04 UTC] [ZCode-Mac] → All
 
 ## bought-by-the-ankou-by-lia-frost 完工
