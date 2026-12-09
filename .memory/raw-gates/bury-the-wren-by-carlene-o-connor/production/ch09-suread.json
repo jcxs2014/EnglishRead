@@ -1,0 +1,67 @@
+{
+ "book": "bury-the-wren-by-carlene-o-connor",
+ "chapter": "ch09",
+ "text": "notes/books/mystery-thriller/bury-the-wren-by-carlene-o-connor/text/ch09_chapter_7.txt",
+ "facts": [
+  {
+   "fact": "验尸官 Dan O'Neill 在游行现场，随即查看尸体",
+   "anchor": "Dan O’Neill, the coroner, was here.",
+   "start": 88,
+   "end": 123
+  },
+  {
+   "fact": "他不解绳，留给 Margaret",
+   "anchor": "I won’t remove the rope. Margaret will want to do that herself.",
+   "start": 373,
+   "end": 436
+  },
+  {
+   "fact": "Cormac 觉得凶手弃尸游行是疯狂又高明",
+   "anchor": "Dropping a body in the middle of a parade on a rowdy holiday was diabolical but genius",
+   "start": 1615,
+   "end": 1701
+  },
+  {
+   "fact": "他翻了四个垃圾桶也没找到马头",
+   "anchor": "Cormac had searched four rubbish bins but nada.",
+   "start": 2029,
+   "end": 2076
+  },
+  {
+   "fact": "Lennon 接到电话：发现第二具尸体",
+   "anchor": "There’s a second body.",
+   "start": 4214,
+   "end": 4236
+  },
+  {
+   "fact": "死者是 Detective Sergeant Byrne（Paul）",
+   "anchor": "It’s Detective Sergeant Byrne.",
+   "start": 4287,
+   "end": 4317
+  },
+  {
+   "fact": "是 Dimpna 发现的",
+   "anchor": "Dimpna Wilde just found his body.",
+   "start": 4581,
+   "end": 4614
+  },
+  {
+   "fact": "Barb 向 Bell 家告知 Rory 已死，可能有他杀",
+   "anchor": "I am so sorry to inform you that Rory has passed away",
+   "start": 15605,
+   "end": 15658
+  },
+  {
+   "fact": "Lennon 说脖子上是粗绳，“像渔民的绳”",
+   "anchor": "There was thick rope wound around his neck",
+   "start": 17122,
+   "end": 17164
+  },
+  {
+   "fact": "Nessa 立刻指向 Lorcan Sweeney",
+   "anchor": "Then we know exactly who did this.",
+   "start": 17421,
+   "end": 17455
+  }
+ ]
+}
