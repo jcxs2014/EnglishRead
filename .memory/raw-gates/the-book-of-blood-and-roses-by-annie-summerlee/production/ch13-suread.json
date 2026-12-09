@@ -1,0 +1,43 @@
+{
+ "book": "the-book-of-blood-and-roses-by-annie-summerlee",
+ "chapter": "ch13",
+ "text": "notes/books/novels/the-book-of-blood-and-roses-by-annie-summerlee/text/ch13_chapter_twelve.txt",
+ "facts": [
+  {
+   "fact": "Rebecca 把 Aliz 留在隧道里，原话是“follow me and I’ll pull your fangs out”；她拒绝合作，去 Kinsnet 五楼找 Familiar 相关书籍（那层也是 Aliz 常用来约人的地方）。",
+   "anchor": "follow me and I’ll pull your fangs out.",
+   "start": 87,
+   "end": 126
+  },
+  {
+   "fact": "Aliz 从书架缝隙里出现，说合作才能找到解药；Rebecca 叫她“Piss off”，并威胁再提合作就大声祈祷到她的耳朵流血。",
+   "anchor": "“We’ll find a cure if we work together,” she says.",
+   "start": 939,
+   "end": 989
+  },
+  {
+   "fact": "书上说 Blood Familiars 需为主人服务至少十年才被转化，且受主人言语约束、会做任何被要求的事，就像被 compel 一样。",
+   "anchor": "Blood Familiars are bound to their master’s word and will do whatever is asked of them.",
+   "start": 2402,
+   "end": 2489
+  },
+  {
+   "fact": "她在同一本书里读到“Should either party die, the mark will vanish.”——只要一方死亡，印记就消失。",
+   "anchor": "Should either party die, the mark will vanish.",
+   "start": 3136,
+   "end": 3182
+  },
+  {
+   "fact": "夜里她拿木桩走到 Aliz 的棺材边，手指扣住把手，盖子 squeak 一声被拉开。",
+   "anchor": "I slot my fingers under the handle of her coffin.",
+   "start": 3874,
+   "end": 3923
+  },
+  {
+   "fact": "Aliz 睡得很沉，穿棉背心与内裤、被子被踢开；Rebecca 手抖着把木桩尖对准她心脏，Aliz 毫无反应。",
+   "anchor": "She doesn’t even flinch when the wooden tip rests above her heart.",
+   "start": 4640,
+   "end": 4706
+  }
+ ]
+}
