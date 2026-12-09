@@ -32,13 +32,18 @@ def collect(book):
     for p in os.listdir(book):
         m = re.match(r"^ch(\d+)\s+(.*)\.md$", p)
         if m:
-            md[slug(m.group(2))] = (int(m.group(1)), p)
+            md.setdefault(slug(m.group(2)), []).append((int(m.group(1)), p))
     tdir = os.path.join(book, "text")
     if os.path.isdir(tdir):
         for p in os.listdir(tdir):
             m = re.match(r"^ch(\d+)_(.*)\.txt$", p)
             if m:
-                tx[slug(m.group(2))] = (int(m.group(1)), p)
+                tx.setdefault(slug(m.group(2)), []).append((int(m.group(1)), p))
+    # 同一 slug 可能对应多章（POV 章题如 Enora/Riwal 重复出现）：
+    # 存 list 不覆盖，配对时按同名组内顺序一一对应（2026-12-09 修复 md 只剩 2 章的假红）
+    for d in (md, tx):
+        for k in d:
+            d[k].sort()
     return md, tx, tdir
 
 def words(tdir, fname):
@@ -56,19 +61,32 @@ def main():
         print("❓ 本书没有 ch*.md（旧格式命名）——无法判定")
         return 2
 
-    # 配对策略：优先「章题 slug」（能同时对齐编号与标题）；slug 命中率低时退回「章号 + 偏移」
-    common = [k for k in md if k in tx]
-    overlap = len(common) / max(1, min(len(md), len(tx)))
+    md_list = sorted((n, k, f) for k, v in md.items() for n, f in v)
+    tx_list = sorted((n, k, f) for k, v in tx.items() for n, f in v)
+
+    # 配对策略：优先「章题 slug」（能同时对齐编号与标题）；同名多章按组内顺序配对；
+    # slug 命中率低时退回「章号 + 偏移」
+    common = []
+    for num, k, f in md_list:
+        cands = tx.get(k, [])
+        if len(cands) == 1:
+            common.append((num, cands[0][0]))
+        elif len(cands) > 1:
+            grp = [x for x in md_list if x[1] == k]
+            idx = grp.index((num, k, f))
+            if idx < len(cands):
+                common.append((num, cands[idx][0]))
+    overlap = len(common) / max(1, min(len(md_list), len(tx_list)))
     offset = 0
     if overlap >= 0.5:
-        offset = Counter(tx[k][0] - md[k][0] for k in common).most_common(1)[0][0]
-        md_nums = {n + offset for n, _ in md.values()}
+        offset = Counter(t - m for m, t in common).most_common(1)[0][0]
+        md_nums = {n + offset for n, _, _ in md_list}
     else:
-        md_nums = {n for n, _ in md.values()}
+        md_nums = {n for n, _, _ in md_list}
         best = None
         for k in range(-6, 7):
             shifted = {n + k for n in md_nums}
-            hit = len(shifted & {n for n, _ in tx.values()})
+            hit = len(shifted & {n for n, _, _ in tx_list})
             if best is None or hit > best[0] or (hit == best[0] and abs(k) < abs(best[1])):
                 best = (hit, k)
         offset = best[1]
@@ -77,8 +95,8 @@ def main():
         print(f"  ⚠️ md 与 text/ 章号整体偏移 {offset:+d}"
               f"（text 按 epub 顺序含扉页/目录编号），对齐后判定")
 
-    tx_nums = {n: (n, f) for n, f in tx.values()}
-    md_by_num = {n + offset: (n, f) for n, f in md.values()}
+    tx_nums = {n: (n, f) for n, _, f in tx_list}
+    md_by_num = {n + offset: (n, f) for n, _, f in md_list}
     missing, short, no_text = [], [], []
     for n, (orig, f) in tx_nums.items():
         if n in md_nums:

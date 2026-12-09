@@ -1,0 +1,61 @@
+{
+ "book": "bought-by-the-ankou-by-lia-frost",
+ "chapter": "ch03",
+ "text": "notes/books/novels/bought-by-the-ankou-by-lia-frost/text/ch03_enora.txt",
+ "facts": [
+  {
+   "fact": "舞会礼服是 Katell 已故姐姐的：金色、二十年旧、肋骨处不合身，每次只能吸半口气",
+   "anchor": "The dress was Katell’s sister’s",
+   "start": 19,
+   "end": 50
+  },
+  {
+   "fact": "她把 Corentin 收留她时刻上她名字首字母的青铜圆片从工作围裙移进礼服口袋",
+   "anchor": "Corentin put my initial on it when he took me in",
+   "start": 365,
+   "end": 413
+  },
+  {
+   "fact": "Morlac 市场大厅是石头谷仓，声音全撞上顶棚，四点钟方向没有实体，四百人说话像一千人在谈更糟的事",
+   "anchor": "The market hall at Morlac is a great stone barn and it rings like a bucket",
+   "start": 466,
+   "end": 540
+  },
+  {
+   "fact": "门口发廉价镀金面具给拍品；买家面具更好（羽毛、漆、长喙、带铰颌的银面具），众人把这称作 gracious",
+   "anchor": "The buyers get better masks",
+   "start": 1320,
+   "end": 1347
+  },
+  {
+   "fact": "一个喙面具买家捏住少女的脸转她的头，金面具男人先一步走到旁边站着，买家立刻松手快步离开",
+   "anchor": "The man in the gold mask gets there first",
+   "start": 5124,
+   "end": 5165
+  },
+  {
+   "fact": "金面具男人说他在买拍卖登记册：每次拍卖的记录——哪个镇来的、谁付钱、去了哪里，拍卖会后拍卖师卖旧记录副本",
+   "anchor": "Buying the sale register",
+   "start": 6375,
+   "end": 6399
+  },
+  {
+   "fact": "跳舞时她额头贴到他胸口，发现他全身冰冷如八月的教堂墙，身上是雨中石头的气味",
+   "anchor": "which is how I find out that he is cold all through",
+   "start": 7780,
+   "end": 7831
+  },
+  {
+   "fact": "全场男人都看她的裙子，只有他看她倾听时偏头的角度；二十六年没人这样看过她",
+   "anchor": "In twenty-six years nobody has ever once looked at me listening",
+   "start": 8878,
+   "end": 8941
+  },
+  {
+   "fact": "她带他走酒桌后卡住的门上计数室，因为她从小来这个大厅、好奇、且那里音响最好",
+   "anchor": "Because I’ve been coming into this hall since I was a girl",
+   "start": 10316,
+   "end": 10374
+  }
+ ]
+}

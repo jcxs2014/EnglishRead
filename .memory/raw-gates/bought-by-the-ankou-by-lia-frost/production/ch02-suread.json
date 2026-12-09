@@ -1,0 +1,55 @@
+{
+ "book": "bought-by-the-ankou-by-lia-frost",
+ "chapter": "ch02",
+ "text": "notes/books/novels/bought-by-the-ankou-by-lia-frost/text/ch02_enora.txt",
+ "facts": [
+  {
+   "fact": "开篇：Enora 铸的钟名叫 Anna，比一匹马还重，她要在马车来之前最后听一次钟声",
+   "anchor": "The bell is named Anna, she weighs more than a horse",
+   "start": 19,
+   "end": 71
+  },
+  {
+   "fact": "这只钟是师徒三年最好的作品，天亮就要送去 Morlac 的 chapter house",
+   "anchor": "She is the best thing either of us has made in three years",
+   "start": 1591,
+   "end": 1649
+  },
+  {
+   "fact": "Corentin 病重，皮肤变成蜡烛蜡的颜色，从春天起一路恶化",
+   "anchor": "His skin has gone the color of candle wax",
+   "start": 2701,
+   "end": 2742
+  },
+  {
+   "fact": "Corentin 的妻子 Maela 已葬于二月，此后他一直不好；她的杯子还留在架上",
+   "anchor": "We buried her in February",
+   "start": 3015,
+   "end": 3040
+  },
+  {
+   "fact": "Enora 卖钟付了新娘市场入场费，自己是五十一号拍品，十点开拍",
+   "anchor": "A bell buys weeks. A bride buys a year. I’m entered. Lot fifty-one, ten o’clock",
+   "start": 5480,
+   "end": 5559
+  },
+  {
+   "fact": "拍卖行抽十二分之一，四十九（枚金币）归她本人；钱一半给 Corentin，一半给 Order 请医者每月出诊",
+   "anchor": "The house takes a twelfth of whatever I go for",
+   "start": 5575,
+   "end": 5621
+  },
+  {
+   "fact": "Morlac 规则：三十天内说结束，她保留四十九并回家，买家退回其余钱款",
+   "anchor": "If I say it’s ended inside the month, I keep my forty-nine and I come home",
+   "start": 6775,
+   "end": 6849
+  },
+  {
+   "fact": "Katell 告知：拍卖前夜市场大厅有面具酒会，买家蒙面检视拍品；Enora 决定去",
+   "anchor": "The night before every sale, the house throws one",
+   "start": 9150,
+   "end": 9199
+  }
+ ]
+}
