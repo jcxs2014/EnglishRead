@@ -53,7 +53,17 @@ modified: "2026-12-09"
 
 **读者视角提示**：面具代表 ch09–ch12 的谎言期；她把它放在死者中间，等于把那段时间归入「已结束但真实」。
 
-> **原句 5:** "I have to stop. I have to stop and breathe, with my wife astride me and her hand on the door in my side, because fifty years is a thing I have now, and I have never once had to stop and breathe about anything."
+> **原句 5:** "“Good,” she says, against my throat. “Because I’m going to want somewhere to put my hand for fifty years.”"
+
+**中文理解**：「好。」她贴着我喉咙说，「因为我需要一个放手的地方，放五十年。」
+
+**关键词**：Good / against my throat / somewhere to put my hand / fifty years
+
+**为什么这样写**：全章最轻的告白：她不说「永远」，说「五十年」——一个她认为他们真能拥有的具体数目。这句玩笑是下一段他失控的原因；她把「门」当成可以放手五十年的地方。
+
+**读者视角提示**：他听见的正是这个「五十年」，下一块他因此停下来呼吸；数字对她不是修辞，是预算。
+
+> **原句 6:** "I have to stop. I have to stop and breathe, with my wife astride me and her hand on the door in my side, because fifty years is a thing I have now, and I have never once had to stop and breathe about anything."
 
 **中文理解**：我必须停下。我必须停下呼吸——妻子骑在我身上，她的手放在我身侧的门上——因为「五十年」是我现在拥有的东西，而我从来没有为任何事停下来呼吸过。
 
@@ -63,7 +73,7 @@ modified: "2026-12-09"
 
 **读者视角提示**：「fifty years」来自上一段她的玩笑（「我要放五十年的手」）；他当真了，而且被这个数字击中。
 
-> **原句 6:** "One clean note, out across four miles of standing water, with the whole fen under it. It holds, and holds, and comes back off the house half a beat late, and Corentin puts both hands over his face."
+> **原句 7:** "One clean note, out across four miles of standing water, with the whole fen under it. It holds, and holds, and comes back off the house half a beat late, and Corentin puts both hands over his face."
 
 **中文理解**：一个干净的音，越过四英里的静水，整个沼泽都在它底下。它持续、持续，从房子那边晚半拍弹回；Corentin 双手掩面。
 
@@ -73,7 +83,7 @@ modified: "2026-12-09"
 
 **读者视角提示**：这口钟在 ch07 被她骂「挂铁是犯罪」，ch12 她请求拆下被拒；本章终于修好，是全书最长的一条伏笔。
 
-> **原句 7:** "The market’s letter came up from Trevern with Malo on the Thursday: the term had run, the house would pay out on both signatures, Morlac presented its compliments.
+> **原句 8:** "The market’s letter came up from Trevern with Malo on the Thursday: the term had run, the house would pay out on both signatures, Morlac presented its compliments.
 >
 > That is how I found out what day it had been. Nobody voided anything."
 
@@ -87,7 +97,7 @@ modified: "2026-12-09"
 
 **读者视角提示**：三十天期限来自 ch06 的合同；「Nobody voided」意味着婚姻自动生效、钱款照付。
 
-> **原句 8:** "I stand at the gate with the letter in my hand and the bell humming over me, where she has just rung it again for no reason, and I find I am not surprised. Then I am surprised at that."
+> **原句 9:** "I stand at the gate with the letter in my hand and the bell humming over me, where she has just rung it again for no reason, and I find I am not surprised. Then I am surprised at that."
 
 **中文理解**：我站在门口，手里拿着信，钟在头顶嗡鸣——她刚又毫无理由地敲了一次；我发现自己并不惊讶。然后我对自己的不惊讶感到惊讶。
 

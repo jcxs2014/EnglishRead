@@ -4,94 +4,52 @@
  "text": "notes/books/novels/bought-by-the-ankou-by-lia-frost/text/ch23_riwal.txt",
  "facts": [
   {
-   "fact": "一周过去，他引渡了三人；他现在会睡：夜里几小时、在床上、百叶窗开着以便听见钟；Malo 注意到但没提",
-   "anchor": "I sleep now",
-   "start": 81,
-   "end": 92
+   "fact": "这一周 Riwal 送走了三个人；他如今夜里睡几个小时，开着百叶窗以便听见钟声。",
+   "anchor": "It has been a week, and I have carried three people in it.",
+   "start": 20,
+   "end": 78
   },
   {
-   "fact": "周一 Malo 报：夫人在堤道上，坐车，和铸钟匠一起；他在车停前就到门口——从未为任何事这样",
-   "anchor": "Madam is on the causeway",
-   "start": 315,
-   "end": 339
+   "fact": "周一 Malo 来报夫人坐车、带着铸钟匠到了堤道；Riwal 在车停之前就到了门口，这在他从没为任何事做过。",
+   "anchor": "I am at the gate before the cart has stopped, which I have never done for anything.",
+   "start": 383,
+   "end": 466
   },
   {
-   "fact": "Corentin 躺在干草床上，膝上横一条陈年橡木；先评论路再问好；瘦、六十一岁、坐借来的车进沼泽四英里；先看门钟再看房子",
-   "anchor": "He is sixty-one",
-   "start": 650,
-   "end": 665
+   "fact": "Corentin 很瘦，六十一岁，躺在借来的车后干草上，膝上横着一条陈年橡木。",
+   "anchor": "He is thin. He is sixty-one.",
+   "start": 638,
+   "end": 666
   },
   {
-   "fact": "他说「铁带。她没夸张」；Riwal 答「她从不夸张」",
-   "anchor": "Iron strap",
-   "start": 796,
-   "end": 806
+   "fact": "Enora 说走的那天早上她在厨房里想过烧掉面具，但没有烧。",
+   "anchor": "“I thought about burning it,” Enora says. “In the kitchen, the morning we left. I didn’t.",
+   "start": 1532,
+   "end": 1621
   },
   {
-   "fact": "她把面具面朝下拿进亚麻柜，放在最底层、Malo 每年春天为这房子从未有过的死人换的白床单后面；关柜跪着手贴柜门",
-   "anchor": "puts the mask at the bottom",
-   "start": 1297,
-   "end": 1324
+   "fact": "Enora 说今后五十年她要有个放手的地方；Riwal 不得不停下来喘气，因为五十年是他现在拥有的东西。",
+   "anchor": "Because I’m going to want somewhere to put my hand for fifty years.",
+   "start": 3569,
+   "end": 3636
   },
   {
-   "fact": "她说想过烧掉、没烧；不假装那两周没发生；「我在其中」；让它和死人待在一起；想看时知道在哪",
-   "anchor": "I was in on it",
-   "start": 1696,
-   "end": 1710
+   "fact": "周四他们用四个人、一把借来的梯子和两个小时拆钟，铁箍整条取下仍保持弯度；Riwal 独自把整口钟举起来，如今这让他肩背付出代价。",
+   "anchor": "The iron strap comes off in one piece and keeps its bend.",
+   "start": 5605,
+   "end": 5662
   },
   {
-   "fact": "他不要烧：他戴它去舞会，一个穿死人裙子的女人告诉他大厅全是屋顶没有肚子——他不想烧掉那个",
-   "anchor": "I do not want that burned",
-   "start": 1989,
-   "end": 2014
+   "fact": "Enora 装好钟架、插上销子，拉绳敲响钟；Corentin 双手捂脸。",
+   "anchor": "Then she takes the rope, and she rings my bell.",
+   "start": 5996,
+   "end": 6043
   },
   {
-   "fact": "她手贴暖缝说「暖」「会一直暖」；「好，因为我需要放五十年的手」",
-   "anchor": "for fifty years",
-   "start": 3620,
-   "end": 3635
-  },
-  {
-   "fact": "他不得不停下呼吸：妻子骑在他身上、手放在身侧门上；五十年是他现在拥有的东西；他从未为任何事停下呼吸",
-   "anchor": "I have to stop",
-   "start": 3640,
-   "end": 3654
-  },
-  {
-   "fact": "周四门钟取下：四人、借来的梯子、两小时、妻子骂声比院子听过的都多；铁带整条取下仍保持弯度；橡木装上",
-   "anchor": "It takes the four of us",
-   "start": 5248,
-   "end": 5271
-  },
-  {
-   "fact": "他独自抬起整口钟，因为他能，但现在肩背要付出代价，他感到代价；她看见却没说，他看见她决定不说",
-   "anchor": "it costs me something now",
-   "start": 5734,
-   "end": 5759
-  },
-  {
-   "fact": "她拉绳敲钟：一个干净的音越过四英里静水，整片沼泽在下面；音持续、持续，从房子弹回晚半拍；Corentin 双手掩面",
-   "anchor": "One clean note",
-   "start": 6046,
-   "end": 6060
-  },
-  {
-   "fact": "那个月来了又走：他在 Lannoz 陪将死的孩子和母亲；Enora 睡在窗下床上；Corentin 睡在走廊对面、百叶窗开着想听水；这房子没人数日子",
-   "anchor": "Nobody in this house counted anything",
-   "start": 6483,
-   "end": 6520
-  },
-  {
-   "fact": "周四 Malo 从 Trevern 带回市场的信：期限已过，行里凭双方签名付款，Morlac 致意；他才知道那天是什么日子；没有人宣布作废",
-   "anchor": "Nobody voided anything",
-   "start": 6736,
-   "end": 6758
-  },
-  {
-   "fact": "他站在门口拿信、钟在头上嗡鸣（她刚又无理由敲了一次）；他发现自己不惊讶，然后对自己的不惊讶感到惊讶",
-   "anchor": "Then I am surprised at that",
-   "start": 6918,
-   "end": 6945
+   "fact": "周四 Malo 从 Trevern 带回市场的信：期限已过，房子会按两个签名付钱，Morlac 致意；没有人作废任何东西。",
+   "anchor": "the term had run, the house would pay out on both signatures",
+   "start": 6592,
+   "end": 6652
   }
  ]
 }
