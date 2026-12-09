@@ -4,94 +4,52 @@
  "text": "notes/books/novels/bought-by-the-ankou-by-lia-frost/text/ch14_enora.txt",
  "facts": [
   {
-   "fact": "面具面朝下留在门口柜上，她本可以烧掉，但留着等他们回来",
-   "anchor": "The mask is on the chest by the door where I put it",
+   "fact": "Enora把面具放在门边箱子上（就是她从他脸上摘下的那晚放的位置），天亮时她拿在手里想过丢进火里，最后把它面朝下留在箱子上，等回来再处理。",
+   "anchor": "The mask is on the chest by the door where I put it the night I took it off him.",
    "start": 20,
-   "end": 71
+   "end": 100
   },
   {
-   "fact": "Malo 备一匹灰马、面包奶酪；她说不能穿拖鞋骑 Ankou 的马；Malo 给她一条腿上马",
-   "anchor": "I’m riding to my master on the back of the Ankou’s horse",
-   "start": 644,
-   "end": 700
+   "fact": "Enora承认那封信她拿了将近一周，是在大厅长凳上读的，读完浑身发冷，却把信塞到枕头下，还让Riwal接连几夜进她的床。",
+   "anchor": "I read it on the bench in the hall and went cold all over.",
+   "start": 2774,
+   "end": 2832
   },
   {
-   "fact": "她双臂环住 Riwal：外套透冷、雨打石头的气味；两周来脸贴这胸口都在黑暗里，从未在白天",
-   "anchor": "Cold through the coat. Rain on stone",
-   "start": 1125,
-   "end": 1161
+   "fact": "马在堤道从水里上来、到Trevern的石路上掉了一只掌；Riwal下马抬起前蹄查看，说不能在石头上走，要走进城找蹄铁匠。",
+   "anchor": "The horse throws a shoe on the stones where the causeway comes up off the water at Trevern.",
+   "start": 3339,
+   "end": 3430
   },
   {
-   "fact": "她怪他：她本可以在那栋房子里亲眼看见厨房里坐着什么；Corentin 会说「Nora，你猜谁来过」",
-   "anchor": "I should have been there",
-   "start": 1698,
-   "end": 1722
-  },
-  {
-   "fact": "他承认：沼泽是真的，但不是唯一理由；他怕她不回来；「对不起，这仍然是真的」",
-   "anchor": "I was afraid you would not come back",
-   "start": 2403,
-   "end": 2439
-  },
-  {
-   "fact": "她坦白：信到手近一周，在长凳上读到发冷，却骗自己老人糊涂，把信塞枕下，还让他连续几夜进床",
-   "anchor": "I had that letter nearly a week",
-   "start": 2719,
-   "end": 2750
-  },
-  {
-   "fact": "他说两人各有一半答案却都没说；他不会让她一个人背全部，好让自己的那分轻些",
-   "anchor": "We each had half of the solution",
-   "start": 3022,
-   "end": 3054
-  },
-  {
-   "fact": "马蹄在 Trevern 掉掌；铁匠要两小时；她要求用风箱：十一岁起做青铜，能看火色；铁匠同意",
-   "anchor": "I’ve worked bronze since I was eleven",
+   "fact": "Enora对蹄铁匠说她十一岁起就打青铜，能拉风箱、夹钳子、隔着店看铁色，于是亲手拉风箱帮匠人打新掌；匠人说原本要两个钟头。",
+   "anchor": "I’ve worked bronze since I was eleven.",
    "start": 5043,
-   "end": 5080
+   "end": 5081
   },
   {
-   "fact": "广场人群不 rude，但整片人流像水绕石一样横移十英尺，让出一块没人承认的空地",
-   "anchor": "all of it slides sideways ten feet",
-   "start": 6763,
-   "end": 6797
+   "fact": "广场上一个七十岁、穿黑衣、提篮子的老妇挡在Riwal面前，说“你带走了我的Alan”。",
+   "anchor": "She is seventy, in black, with a basket",
+   "start": 7615,
+   "end": 7654
   },
   {
-   "fact": "七十岁黑衣老妇拦路：「你带走了我的 Alan」；他答二月；「你记得」「我记得所有人」",
-   "anchor": "You took my Alan",
-   "start": 7752,
-   "end": 7768
-  },
-  {
-   "fact": "他跪在泥里：Alan 只害怕了说名字那么久，之后不怕；他陪到最后，那里没有水；「我确定，我抱着他」",
+   "fact": "Riwal在泥里单膝跪下，告诉老妇她儿子只害怕了说清自己名字那么久，之后就不怕了，他陪着到最后、那里没有水。",
    "anchor": "He was only afraid for about as long as it takes to say his own name",
    "start": 8444,
    "end": 8512
   },
   {
-   "fact": "老妇走后，她把缰绳给他、挽住他的手臂，用全身重量，按自己的慢速穿过广场中心",
-   "anchor": "So I give the bridle to him and I take his arm",
-   "start": 9050,
-   "end": 9096
+   "fact": "Enora把缰绳交给Riwal，挽住他的手臂，用自己的步速带他穿过广场中央；人群随即明白她是谁的人，也把避让Riwal的空隙同样让给她。",
+   "anchor": "I give the bridle to him and I take his arm.",
+   "start": 9053,
+   "end": 9097
   },
   {
-   "fact": "全镇明白「她是他的人」；人们像躲他一样躲她，空圈圈住她；四百年来他每天都这样",
-   "anchor": "it is the loneliest ten yards I have ever walked",
-   "start": 10022,
-   "end": 10070
-  },
-  {
-   "fact": "他道谢，她说别谢；他做了她见过最善的事，广场却装作不在场；她要一直挽着他走出广场",
-   "anchor": "You did the kindest thing I have ever watched anybody do",
-   "start": 10593,
-   "end": 10649
-  },
-  {
-   "fact": "他提议绕去 Guillou 家：女儿与那东西同坐五周、给它泡茶，是唯一闩过门又活着的人；二十分钟不改变铸坊什么",
-   "anchor": "The Guillou house is down there",
+   "fact": "Riwal在广场另一头、蜡烛商院子后面的巷口停下，提议去吉卢家问那个曾把东西挡在门外的女儿，说二十分钟不会改变铸造厂那边的事。",
+   "anchor": "The Guillou house is down there.",
    "start": 11230,
-   "end": 11261
+   "end": 11262
   }
  ]
 }

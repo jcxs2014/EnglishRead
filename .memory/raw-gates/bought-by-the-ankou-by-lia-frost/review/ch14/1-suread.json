@@ -1,0 +1,55 @@
+{
+ "book": "bought-by-the-ankou-by-lia-frost",
+ "chapter": "ch14",
+ "text": "notes/books/novels/bought-by-the-ankou-by-lia-frost/text/ch14_enora.txt",
+ "facts": [
+  {
+   "fact": "Enora把面具放在门边箱子上（就是她从他脸上摘下的那晚放的位置），天亮时她拿在手里想过丢进火里，最后把它面朝下留在箱子上，等回来再处理。",
+   "anchor": "The mask is on the chest by the door where I put it the night I took it off him.",
+   "start": 20,
+   "end": 100
+  },
+  {
+   "fact": "Enora承认那封信她拿了将近一周，是在大厅长凳上读的，读完浑身发冷，却把信塞到枕头下，还让Riwal接连几夜进她的床。",
+   "anchor": "I read it on the bench in the hall and went cold all over.",
+   "start": 2774,
+   "end": 2832
+  },
+  {
+   "fact": "马在堤道从水里上来、到Trevern的石路上掉了一只掌；Riwal下马抬起前蹄查看，说不能在石头上走，要走进城找蹄铁匠。",
+   "anchor": "The horse throws a shoe on the stones where the causeway comes up off the water at Trevern.",
+   "start": 3339,
+   "end": 3430
+  },
+  {
+   "fact": "Enora对蹄铁匠说她十一岁起就打青铜，能拉风箱、夹钳子、隔着店看铁色，于是亲手拉风箱帮匠人打新掌；匠人说原本要两个钟头。",
+   "anchor": "I’ve worked bronze since I was eleven.",
+   "start": 5043,
+   "end": 5081
+  },
+  {
+   "fact": "广场上一个七十岁、穿黑衣、提篮子的老妇挡在Riwal面前，说“你带走了我的Alan”。",
+   "anchor": "She is seventy, in black, with a basket",
+   "start": 7615,
+   "end": 7654
+  },
+  {
+   "fact": "Riwal在泥里单膝跪下，告诉老妇她儿子只害怕了说清自己名字那么久，之后就不怕了，他陪着到最后、那里没有水。",
+   "anchor": "He was only afraid for about as long as it takes to say his own name",
+   "start": 8444,
+   "end": 8512
+  },
+  {
+   "fact": "Enora把缰绳交给Riwal，挽住他的手臂，用自己的步速带他穿过广场中央；人群随即明白她是谁的人，也把避让Riwal的空隙同样让给她。",
+   "anchor": "I give the bridle to him and I take his arm.",
+   "start": 9053,
+   "end": 9097
+  },
+  {
+   "fact": "Riwal在广场另一头、蜡烛商院子后面的巷口停下，提议去吉卢家问那个曾把东西挡在门外的女儿，说二十分钟不会改变铸造厂那边的事。",
+   "anchor": "The Guillou house is down there.",
+   "start": 11230,
+   "end": 11262
+  }
+ ]
+}
