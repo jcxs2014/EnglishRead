@@ -1,0 +1,55 @@
+{
+ "book": "bury-the-wren-by-carlene-o-connor",
+ "chapter": "ch23",
+ "text": "notes/books/mystery-thriller/bury-the-wren-by-carlene-o-connor/text/ch23_chapter_21.txt",
+ "facts": [
+  {
+   "fact": "Mackey 在警员来接 Dervla 之前告诉她：Rory 原本打算与 Moira 分手；Dervla 由此认定 Moira 有杀人动机。",
+   "anchor": "Mackey told her that Rory had planned on breaking off his relationship with Moira",
+   "start": 304,
+   "end": 385
+  },
+  {
+   "fact": "电视上 Dingle Garda Station 的警探正在开新闻发布会，征集圣诞节当天见过或与 Paul Byrne 说过话的人；Aunt Catherine 说 Paul 被发现死在家中。",
+   "anchor": "He was found dead in his home.",
+   "start": 3826,
+   "end": 3856
+  },
+  {
+   "fact": "Dervla 告诉 Aunt Catherine：有人扮成 Wren Boy 抢劫本地商户（包括社区中心），前警探 Paul Byrne 一直在查这件事。",
+   "anchor": "Someone dressed as a Wren Boy has been robbing local businesses, including the community center.",
+   "start": 5012,
+   "end": 5108
+  },
+  {
+   "fact": "Aunt Catherine 说 Dervla 的父亲因她提到养老院而暴怒，所以她要离开；Dervla 下跪求她留到新年。",
+   "anchor": "I brought up the subject of a care home.",
+   "start": 7293,
+   "end": 7333
+  },
+  {
+   "fact": "Dervla 对 Aunt Catherine 坚称她与 Rory 相爱，并在心里说自己可能怀着“a Christmas miracle”。",
+   "anchor": "Rory Bell and I were in love",
+   "start": 8478,
+   "end": 8506
+  },
+  {
+   "fact": "Dervla 在 Rory 家门外对 Brendan 说她怀疑 Moira 杀了 Rory；Brendan 大笑并反问她怎么可能杀得动。",
+   "anchor": "You think petite little Moira murdered my athletic brother?",
+   "start": 13880,
+   "end": 13939
+  },
+  {
+   "fact": "Brendan 厉声追问 Rory 说过他什么，Dervla 被逼回答：Rory 说他“憋了很多东西”。",
+   "anchor": "He just said you had a lot bottled up inside you.",
+   "start": 14758,
+   "end": 14807
+  },
+  {
+   "fact": "Moira 从屋里出来后，Dervla 对 Brendan 宣布自己怀孕，孩子是 Rory 的。",
+   "anchor": "I’m pregnant",
+   "start": 15454,
+   "end": 15466
+  }
+ ]
+}
