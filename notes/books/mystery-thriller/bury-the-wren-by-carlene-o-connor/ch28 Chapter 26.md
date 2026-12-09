@@ -41,19 +41,19 @@ modified: "2026-12-09"
 **为什么这样写**：遗嘱里连狗都安排好了，说明 Paul 把谁当作最可信的人；问句末尾的上扬也带出律师的确认意味。
 **读者视角提示**：谁告诉律师 King 在她那儿？Dimpna 立刻想到 Sheila，这也和 Sheila 的愤怒对上。
 
-> **原句 5:** "“Three years ago he changed his will.” Three years. It was a little over three years ago that she moved back to Dingle."
-
-**中文理解**：律师说他是三年前改的遗嘱；三年前，正是她搬回 Dingle 之后不久。
-**关键词**：Three years ago / changed his will / moved back to Dingle
-**为什么这样写**：两个时间点并排出现，不用任何评语就暗示了遗嘱改动的理由；短句“Three years”是 Dimpna 的内心回声。
-**读者视角提示**：这意味着 Paul 的决定早在她与 Cormac 交往之前，也早于当天的死亡。
-
-> **原句 6:** "“It’s all yours.” He dug in his pocket and handed her a set of keys. “This has his cottage, his truck—and I’m not sure what the last one opens—maybe his office?”"
+> **原句 5:** "“It’s all yours.” He dug in his pocket and handed her a set of keys. “This has his cottage, his truck—and I’m not sure what the last one opens—maybe his office?”"
 
 **中文理解**：律师说“全是你的”，从口袋里掏出一串钥匙递给她：这是他的 cottage、卡车的钥匙，最后一把不知开什么，也许是办公室。
 **关键词**：all yours / set of keys / cottage / truck / office
 **为什么这样写**：一句“全是你的”把一堆身后物压成四个字，接着的钥匙是最具体的重量；最后那把不知用途的钥匙留下悬念。
 **读者视角提示**：钥匙里有“不知道开什么”的一把，和 Paul 之死一样，还没被完全打开。
+
+> **原句 6:** "“Three years ago he changed his will.” Three years. It was a little over three years ago that she moved back to Dingle."
+
+**中文理解**：律师说他是三年前改的遗嘱；三年前，正是她搬回 Dingle 之后不久。
+**关键词**：Three years ago / changed his will / moved back to Dingle
+**为什么这样写**：两个时间点并排出现，不用任何评语就暗示了遗嘱改动的理由；短句“Three years”是 Dimpna 的内心回声。
+**读者视角提示**：这意味着 Paul 的决定早在她与 Cormac 交往之前，也早于当天的死亡。
 
 ## 本章词汇
 ### ⭐⭐⭐ 高级
