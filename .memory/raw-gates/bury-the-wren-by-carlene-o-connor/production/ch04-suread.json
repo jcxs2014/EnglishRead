@@ -1,0 +1,61 @@
+{
+ "book": "bury-the-wren-by-carlene-o-connor",
+ "chapter": "ch04",
+ "text": "notes/books/mystery-thriller/bury-the-wren-by-carlene-o-connor/text/ch04_chapter_2.txt",
+ "facts": [
+  {
+   "fact": "Gerry Stout 带着巴吉度犬 Patches 在圣诞夜求诊",
+   "anchor": "Sorry, Doc, I sure didn’t mean to ruin your Christmas.",
+   "start": 29,
+   "end": 83
+  },
+  {
+   "fact": "Dimpna 说他是当天第三位病人（“三个不聪明的人”）",
+   "anchor": "You’re not the first client of the day, so you haven’t ruined a thing.",
+   "start": 328,
+   "end": 398
+  },
+  {
+   "fact": "Gerry 起初以为狗只是胀气",
+   "anchor": "I’d say he’s got a bit of gas.",
+   "start": 1447,
+   "end": 1477
+  },
+  {
+   "fact": "Dimpna 看出狗够不着餐桌，先不训人",
+   "anchor": "There was no way Patches could have reached the seat of a dining chair",
+   "start": 3244,
+   "end": 3314
+  },
+  {
+   "fact": "Patches 要留院至少二十四小时，错过明日游行",
+   "anchor": "I’m afraid he won’t be at the parade tomorrow. We’ll need to keep him at least twenty-four hours.",
+   "start": 3813,
+   "end": 3910
+  },
+  {
+   "fact": "电台预报 St. Stephen’s Day 可能暴雪",
+   "anchor": "We may not have had a white Christmas",
+   "start": 4723,
+   "end": 4760
+  },
+  {
+   "fact": "四起盗窃一周一起，第四起监控拍到 Wren Boy",
+   "anchor": "All four establishments had been hit in the dead of night, one week apart.",
+   "start": 7109,
+   "end": 7183
+  },
+  {
+   "fact": "Lorcan 被龙虾笼绳缠住落水，腰部以下瘫痪",
+   "anchor": "Lorcan Sweeney’s ankles had become entangled in his own lobster pot ropes",
+   "start": 9781,
+   "end": 9854
+  },
+  {
+   "fact": "Rory 与 Lorcan 十六岁的女儿 Dervla 交往，Lorcan 曾扬言告强奸",
+   "anchor": "Rory was knocking boots with the lobsterman’s daughter.",
+   "start": 10328,
+   "end": 10383
+  }
+ ]
+}
