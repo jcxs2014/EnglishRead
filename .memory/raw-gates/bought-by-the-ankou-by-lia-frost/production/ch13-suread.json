@@ -4,148 +4,52 @@
  "text": "notes/books/novels/bought-by-the-ankou-by-lia-frost/text/ch13_riwal.txt",
  "facts": [
   {
-   "fact": "Guillou 周六死了；女儿按他吩咐闩门，但没用——人已被取走太多；他引渡并写下「fed on」，这是第九个",
-   "anchor": "Guillou died on Saturday",
-   "start": 20,
-   "end": 44
+   "fact": "Riwal把吉卢（Guillou）渡过去，在他名字旁写下“fed on”，这是第九个；吉卢周六死了，他女儿闩门也没挡住那个戴着她死去兄弟脸的东西。",
+   "anchor": "I carried him over, and I wrote “fed on” beside his name. That is nine.",
+   "start": 196,
+   "end": 267
   },
   {
-   "fact": "周四夜他无钟可应却离开 Enora 的床骑去 Trevern，在杂货商院子守到天亮盯 Guillou 家门，什么也没来",
-   "anchor": "On Thursday night I left Enora’s bed and rode to Trevern with no bell to call me",
+   "fact": "周四夜里Riwal离开Enora的床，没有钟声召唤就骑马去Trevern，在蜡烛商院子守到天亮盯着吉卢家门，什么也没来。",
+   "anchor": "On Thursday night I left Enora’s bed and rode to Trevern with no bell to call me.",
    "start": 313,
-   "end": 393
+   "end": 394
   },
   {
-   "fact": "周日夜钟把他叫到 Trevern 之外两个村子的 Lannoz；一个女人无烧无伤、身体无损耗地死去；他引渡她，感到同样的「喂养」，这是第十个",
-   "anchor": "the bell called me to Lannoz",
-   "start": 497,
-   "end": 525
+   "fact": "周日夜里钟声把Riwal叫到Trevern之外两个村子的Lannoz，一个女人无烧无伤、身体没有衰竭却在死去，他把她渡过去，这是第十个。",
+   "anchor": "On Sunday night the bell called me to Lannoz, two villages beyond Trevern.",
+   "start": 481,
+   "end": 555
   },
   {
-   "fact": "从尸体读节奏：第一个月每周两次，之后隔夜一次；最后三次贪婪，且贪婪是新的——「在变快」",
-   "anchor": "Twice a week for the first month. Then every second night. The last three visits were greedy",
-   "start": 1972,
-   "end": 2064
+   "fact": "Lannoz那女人的母亲十九年前就死了；丈夫亲手开门让她进来，每周两次，他还为此高兴。",
+   "anchor": "“Nineteen years ago.” His hands do not move off the table.",
+   "start": 2248,
+   "end": 2306
   },
   {
-   "fact": "丈夫说来看她的是她母亲；母亲十九年前就死了；她自儿子走后从未高兴过；是他开的门，每周两次，他自己也高兴",
-   "anchor": "Nineteen years ago.",
-   "start": 2249,
-   "end": 2268
+   "fact": "那家儿子在春季拍卖被卖到Morlac的新娘市场，日期是四月十五日；他把钱寄回家，人再没回来。",
+   "anchor": "Spring. The fifteenth of April.",
+   "start": 2938,
+   "end": 2969
   },
   {
-   "fact": "儿子去了 Morlac，把自己卖了——新娘市场也收男人；钱寄回，人没回来；母亲始终没走出前门关上那一下",
-   "anchor": "Sold himself. Bride market. They take men as well",
-   "start": 2593,
-   "end": 2642
+   "fact": "春天一个货郎在厨房坐了两个晚上，让那女人谈她母亲谈了一个小时；丈夫记不得他的脸。",
+   "anchor": "Sat here two evenings and let her talk. She talked about her mother for an hour",
+   "start": 3417,
+   "end": 3496
   },
   {
-   "fact": "拍卖登记册周四到 Kerlann，他读了两遍：十户中四户在册，六户不在；从来不是市场",
-   "anchor": "Four of my ten houses are in it. Six are not. It was never the market",
-   "start": 3046,
-   "end": 3115
+   "fact": "Enora把Corentin的信放到桌上：Corentin本人没更糟但更瘦、白天大部分时间在睡、性情愉快，还说Riwal曾来过。",
+   "anchor": "Corentin is not worse in himself, but he is thinner, and he sleeps most of the day now.",
+   "start": 7088,
+   "end": 7175
   },
   {
-   "fact": "他问母亲出现前有没有陌生人来；丈夫说春天有个货郎，坐了两个晚上听她讲话；她讲母亲讲了一小时；他想不起货郎的脸",
-   "anchor": "A pedlar,” he says. “In the spring. Sat here two evenings and let her talk",
-   "start": 3381,
-   "end": 3455
-  },
-  {
-   "fact": "它先以陌生人身份坐进厨房——货郎、讨债人——被告知这家缺谁，然后穿成那个人回来",
-   "anchor": "It sits in the kitchen first as a stranger, a pedlar, a man about a debt",
-   "start": 6453,
-   "end": 6525
-  },
-  {
-   "fact": "回程水变灰；四英里水中央、自家东窗有灯；她没睡；昨夜她举烛开门、当面对他说他的名字",
-   "anchor": "with a light in the east window. She has not gone to bed",
-   "start": 4649,
-   "end": 4705
-  },
-  {
-   "fact": "她在长桌上用粉笔画他的门钟：带子、钟架，说这是对钟冠的犯罪",
-   "anchor": "a drawing of my gate bell on the wood",
-   "start": 5114,
-   "end": 5151
-  },
-  {
-   "fact": "他告诉她：它去那种失去某人还在等的房子，以失去者的样子来敲门",
-   "anchor": "A house that has lost somebody and is still waiting for them",
-   "start": 6108,
-   "end": 6168
-  },
-  {
-   "fact": "她递上 Katell 的信：Corentin 更瘦、白天多睡、异常高兴、晚上有好伴；信说他周日来过",
-   "anchor": "He is cheerful, which is the strange thing",
-   "start": 7176,
-   "end": 7218
-  },
-  {
-   "fact": "他说 Guillou 的女儿九天前写过一模一样的话：多睡、高兴、晚上有人陪；她父亲在叫死去的儿子",
-   "anchor": "Sleeps a great deal. Cheerful. Company in the evenings",
-   "start": 8017,
-   "end": 8071
-  },
-  {
-   "fact": "她答 Corentin 春天病倒前家里失去过谁：妻子 Maela，二月下葬",
-   "anchor": "Maela. We buried her in February",
-   "start": 8479,
-   "end": 8511
-  },
-  {
-   "fact": "他推断：它不能扮成她，因为她当时在三十英尺外的铸坊；它穿的脸都属于死人，因为死人不会回家在餐桌边被识破",
-   "anchor": "It could not come as you",
-   "start": 9036,
-   "end": 9060
-  },
-  {
-   "fact": "她去拍卖台后没回家，半个 Morlac 看她站上台说「安静的那个」；她的脸最好学，且它在厨房听了一夏天 Corentin 谈她",
-   "anchor": "Yours is the easiest face in the district to learn",
-   "start": 9436,
-   "end": 9486
-  },
-  {
-   "fact": "她说「它在穿我」；他说相信，这是他知道的第一张活人的脸",
-   "anchor": "It’s wearing me",
-   "start": 9626,
-   "end": 9641
-  },
-  {
-   "fact": "他说自己害怕；记忆中从未怕过任何东西，现在怕了",
-   "anchor": "I am frightened",
-   "start": 9831,
-   "end": 9846
-  },
-  {
-   "fact": "她让他今晚就骑马去；他拒绝：它正穿她的脸，在屋与铸坊之间，她不能留在沼泽",
-   "anchor": "It is wearing your face",
-   "start": 10339,
-   "end": 10362
-  },
-  {
-   "fact": "她恍然：第六天他不是把她关在家里，是把她挡在那条路上",
-   "anchor": "That’s what the sixth day was",
-   "start": 10703,
-   "end": 10732
-  },
-  {
-   "fact": "他承认无权逼她选择；并承诺即使她结束婚姻，Order 的钱由他私囊支付，直到 Corentin 不需要",
-   "anchor": "Staying with him does not end the marriage. Only saying it does",
-   "start": 12450,
-   "end": 12513
-  },
-  {
-   "fact": "她说这是她听过最好的话，也是第四或第五坏的时机；她上楼，门闩没上",
-   "anchor": "the fourth or fifth worst timing I have ever heard",
-   "start": 12829,
-   "end": 12879
-  },
-  {
-   "fact": "午夜他上楼敲门；她坐黑暗里裹毯；「别说话。留下就好」；他穿靴躺下，她把手平放他胸口——那里没有心跳可数",
-   "anchor": "Don’t talk,” she says. “Just stay",
-   "start": 13339,
-   "end": 13372
+   "fact": "Enora告诉Riwal，Corentin的妻子Maela已于二月下葬；Riwal推断那东西可能先以Maela的样子进了Corentin的厨房。",
+   "anchor": "“His wife,” she says. “Maela. We buried her in February.”",
+   "start": 8456,
+   "end": 8513
   }
  ]
 }
