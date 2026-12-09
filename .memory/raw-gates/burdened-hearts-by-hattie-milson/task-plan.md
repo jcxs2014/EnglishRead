@@ -33,14 +33,14 @@
 | 13 | Chapter 13 · Jenna | 1644 | ch13 the call to mom and simon.md | e45375015 | rc=0 ✅ |
 | 14 | Chapter 14 · Oliver | 2136 | ch14 the offer and the storm.md | pending | rc=0 ✅ |
 | 15 | Chapter 15 · Jenna | 2421 | | | |
-| 16 | Chapter 16 · Oliver | 2540 | | | |
-| 17 | Chapter 17 · Jenna | 2080 | | | |
-| 18 | Chapter 18 · Oliver | 1923 | | | |
-| 19 | Chapter 19 · Jenna | 1728 | | | |
-| 20 | Chapter 20 · Oliver | 1908 | | | |
-| 21 | Chapter 21 · Jenna | 2785 | | | |
-| 22 | Chapter 22 · Oliver | 1898 | | | |
-| 23 | Chapter 23 · Jenna | 2139 | | | |
+| 16 | Chapter 16 · Oliver | 2540 | ch16 one step at a time.md | d1dfc791e | rc=0 ✅ |
+| 17 | Chapter 17 · Jenna | 2080 | ch17 the test and veronicas party.md | a3523dcfb | rc=0 ✅ |
+| 18 | Chapter 18 · Oliver | 1923 | ch18 the diner and the second kneeling.md | dcefe1376→(see ch18 commit) | rc=0 ✅ |
+| 19 | Chapter 19 · Jenna | 1752 | ch19 the thai dinner and the first date.md | 93907a188 | rc=0 ✅ |
+| 20 | Chapter 20 · Oliver | 1908 | ch20 two weeks and the motion.md | 9cafe9c48 | rc=0 ✅ |
+| 21 | Chapter 21 · Jenna | 2785 | ch21 the white house and the lasagna.md | 5b3c7a9e0 | rc=0 ✅ |
+| 22 | Chapter 22 · Oliver | 1898 | ch22 the best morning.md | dcefe1376 | rc=0 ✅ |
+| 23 | Chapter 23 · Jenna | 2139 | ch23 the family dinner and the porch.md | see commit | rc=0 ✅ |
 | 24 | Chapter 24 · Oliver | 1576 | | | |
 | 25 | Chapter 25 · Jenna | 2073 | | | |
 | 26 | Epilogue | 1218 | | | |

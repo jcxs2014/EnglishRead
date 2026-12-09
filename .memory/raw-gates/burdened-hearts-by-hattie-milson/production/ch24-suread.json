@@ -1,0 +1,91 @@
+{
+ "book": "burdened-hearts-by-hattie-milson",
+ "chapter": "ch24",
+ "text": "notes/books/novels/burdened-hearts-by-hattie-milson/text/ch24_24_oliver.txt",
+ "facts": [
+  {
+   "fact": "六个月后他每天早上醒来仍会惊讶：Jenna 真的在这里",
+   "anchor": "I still wake up every morning surprised",
+   "start": 52,
+   "end": 91
+  },
+  {
+   "fact": "她三月搬进来；他说「我那儿房间多」，她纠正：是我们的地方",
+   "anchor": "Our place.",
+   "start": 840,
+   "end": 850
+  },
+  {
+   "fact": "小两居塞进两个人的东西有点满，但不觉得挤，像个家",
+   "anchor": "It feels like a home.",
+   "start": 1124,
+   "end": 1145
+  },
+  {
+   "fact": "他们搬进来第一周定下规矩：在家就是在家，工作留在公司，有事先说；六个月没破过一次",
+   "anchor": "Work stays at work.",
+   "start": 2214,
+   "end": 2233
+  },
+  {
+   "fact": "书店生意好起来，Lucy 正式谈退休，想冬天去佛州陪姐姐，把店交给 Jenna，两人在谈入股",
+   "anchor": "buying into the business",
+   "start": 2630,
+   "end": 2654
+  },
+  {
+   "fact": "他还在城里小律所，起草遗嘱、处理遗产和财产纠纷，不体面，但五点半下班、心里干净",
+   "anchor": "I leave at five-thirty every night",
+   "start": 2990,
+   "end": 3024
+  },
+  {
+   "fact": "他们开始谈孩子，发现这房子对一儿一女来说太小，至少得换个大点的院子",
+   "anchor": "this house is probably too small",
+   "start": 3353,
+   "end": 3385
+  },
+  {
+   "fact": "戒指藏在他从不穿的登山袜里，三周前在 Main Street 一家小珠宝店买的",
+   "anchor": "The ring is in my sock drawer",
+   "start": 3651,
+   "end": 3680
+  },
+  {
+   "fact": "戒指是玫瑰金细圈，中间一颗圆钻，花瓣形镶座，小巧、闪、简单",
+   "anchor": "a slender rose-gold band",
+   "start": 4344,
+   "end": 4368
+  },
+  {
+   "fact": "上一次求婚他二十三岁、没钱，紧张得把在浴室镜子前练过的词说砸了",
+   "anchor": "I was twenty-three, broke",
+   "start": 4754,
+   "end": 4779
+  },
+  {
+   "fact": "高级合伙人 Kyle 请他周五加班赶 Hendricks 遗产的文件，他拒绝了",
+   "anchor": "I can't do Friday night.",
+   "start": 6239,
+   "end": 6263
+  },
+  {
+   "fact": "Kyle 说自己和 Ruth 结婚四十二年，最后悔的就是那些在办公室度过的周五夜",
+   "anchor": "forty-two years",
+   "start": 6983,
+   "end": 6998
+  },
+  {
+   "fact": "周五下午四点五十九分他收拾公文包下班，开车回家，一路开窗吹风",
+   "anchor": "at four fifty-nine",
+   "start": 7848,
+   "end": 7866
+  },
+  {
+   "fact": "结尾：他下车、走上台阶、进屋去找他的妻子",
+   "anchor": "go inside to find my wife",
+   "start": 8614,
+   "end": 8639
+  }
+ ]
+}
