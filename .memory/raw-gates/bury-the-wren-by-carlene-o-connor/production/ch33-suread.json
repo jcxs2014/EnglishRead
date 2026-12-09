@@ -1,0 +1,61 @@
+{
+ "book": "bury-the-wren-by-carlene-o-connor",
+ "chapter": "ch33",
+ "text": "notes/books/mystery-thriller/bury-the-wren-by-carlene-o-connor/text/ch33_chapter_31.txt",
+ "facts": [
+  {
+   "fact": "Nessa 当众质问 Dervla 是否怀孕",
+   "anchor": "Are you pregnant?",
+   "start": 138,
+   "end": 155
+  },
+  {
+   "fact": "Cormac 要 Lorcan 放下猎枪",
+   "anchor": "Mr. Sweeney. Put the shotgun down.",
+   "start": 513,
+   "end": 547
+  },
+  {
+   "fact": "Dervla 拿起枪说没上膛",
+   "anchor": "It’s not loaded",
+   "start": 1434,
+   "end": 1449
+  },
+  {
+   "fact": "Dervla 为父亲作不在场证明",
+   "anchor": "He was home all night. We all were. You can ask my aunt Catherine.",
+   "start": 1916,
+   "end": 1982
+  },
+  {
+   "fact": "Nessa 爆出每月付 Lorcan 五百欧",
+   "anchor": "Five hundred euro. Every single month.",
+   "start": 3103,
+   "end": 3141
+  },
+  {
+   "fact": "她说有收据",
+   "anchor": "I have the receipts to prove it.",
+   "start": 3326,
+   "end": 3358
+  },
+  {
+   "fact": "Lorcan 拒绝用自家无障碍车，要求警方提供交通",
+   "anchor": "I’m not obligated to use it. If you want me to come into the station, the burden is on you to provide transportation.",
+   "start": 4294,
+   "end": 4411
+  },
+  {
+   "fact": "Lorcan 说坐轮椅是因为她儿子",
+   "anchor": "I’m in this chair because of your son.",
+   "start": 4999,
+   "end": 5037
+  },
+  {
+   "fact": "Nessa 说 Lorcan 签过保密协议",
+   "anchor": "you signed an NDA!",
+   "start": 5261,
+   "end": 5279
+  }
+ ]
+}
