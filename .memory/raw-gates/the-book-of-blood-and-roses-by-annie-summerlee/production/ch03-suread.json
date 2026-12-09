@@ -1,0 +1,61 @@
+{
+ "book": "the-book-of-blood-and-roses-by-annie-summerlee",
+ "chapter": "ch03",
+ "text": "notes/books/novels/the-book-of-blood-and-roses-by-annie-summerlee/text/ch03_chapter_two.txt",
+ "facts": [
+  {
+   "fact": "904 房床对面是一口漂亮棺材：柜体上方有金色月亮与荆棘藤环装饰；Rebecca 确认室友是吸血鬼，想用银链杀但天已黑、对方可能已醒。",
+   "anchor": "Where there’s a coffin, there’s a vampire.",
+   "start": 259,
+   "end": 301
+  },
+  {
+   "fact": "她做了旧梦：父母葬礼开棺、遗体残破，亲戚只问接待会何时开始、有没有血；cousin 磨獠牙，父母开始复活，父亲对她说“轮到你了，Rebecca”。",
+   "anchor": "“It’s your turn, Rebecca,” my father says, before the nightmare ends.",
+   "start": 2352,
+   "end": 2421
+  },
+  {
+   "fact": "她父母不是被普通吸血鬼袭击、也不是被 compel 去血宴，而是被 parched vampires 杀死——吸血鬼七天不吸血会变成失去人形的野兽。",
+   "anchor": "Instead, they were killed by parched vampires.",
+   "start": 2608,
+   "end": 2654
+  },
+  {
+   "fact": "父母之死不是随机事故：有人安排他们“中奖”去伦敦、住高级酒店，凌晨三点尸体在一辆无牌照车里被发现，血被吸干、撕成碎片。",
+   "anchor": "Someone had calculated it: My parents had won a trip down to London, to dine in a nice restaurant and stay in a fancy hotel.",
+   "start": 2967,
+   "end": 3091
+  },
+  {
+   "fact": "次日早晨她发现室友的牙刷角度从 90 度变成 80 度，说明室友夜里又进来过；室友那侧有假窗（高地阳光图）和一架画家书（Frida Kahlo、Gentileschi、Van Gogh）。",
+   "anchor": "Yesterday it was at a ninety-degree angle over the mouthwash. Now it’s at an eighty-degree angle.",
+   "start": 5673,
+   "end": 5770
+  },
+  {
+   "fact": "Penny 在电话里说她本不该有室友，且不许她申请换房；还警告“Some vampires can be deceivingly friendly.”",
+   "anchor": "“You’re not supposed to have one,” she says.",
+   "start": 7683,
+   "end": 7727
+  },
+  {
+   "fact": "Integration 课上 Cassie 当众质问：Ares Astra 统治旧议会逾千年，换一批人也不能保证改变；Clemence 答他因适应而留任、已“改过自新”。",
+   "anchor": "“The president of the New Council, Ares Astra, governed the old one for over a thousand years, didn’t he?",
+   "start": 13321,
+   "end": 13426
+  },
+  {
+   "fact": "晚餐认识 Julia（Convert 吸血鬼、画家）；Ife 说 Council 董事会没有一名 Convert，Heritage 与 Convert 之间有张力。",
+   "anchor": "“A Convert,” Julia says, her dry voice telling me she isn’t interested in sharing anything else about herself.",
+   "start": 19516,
+   "end": 19626
+  },
+  {
+   "fact": "Aliz Astra 白短发、出现在食堂；Stephan 说她不可能合住、她拥有 hunting lodge（更像 hunting palace）；Julia 说她连挂四科、被称 surprisingly stupid，并警告 Rebecca 别成为她的下一个玩物。",
+   "anchor": "“So, you better hope she doesn’t decide you’re her next plaything.”",
+   "start": 24704,
+   "end": 24771
+  }
+ ]
+}
