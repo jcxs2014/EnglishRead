@@ -1,0 +1,67 @@
+{
+ "book": "the-book-of-blood-and-roses-by-annie-summerlee",
+ "chapter": "ch34",
+ "text": "notes/books/novels/the-book-of-blood-and-roses-by-annie-summerlee/text/ch34_chapter_thirty_three.txt",
+ "facts": [
+  {
+   "fact": "Aliz 不能杀人；Rebecca 说她太善良，无法取别人性命，只能说“We’ll find a way.”",
+   "anchor": "Aliz cannot kill.",
+   "start": 32,
+   "end": 49
+  },
+  {
+   "fact": "Elia 说 Ada 就是图书馆：即使成鬼，她记得读过的每一本书；她死在 Budapest，父亲烧书后以鬼魂回来。",
+   "anchor": "She is the library.",
+   "start": 1251,
+   "end": 1270
+  },
+  {
+   "fact": "Elia 建议在万圣节舞会动手；她说 Gustavsson 是 eternal fountain 的最佳目标。",
+   "anchor": "the Halloween Ball is the ideal place",
+   "start": 2965,
+   "end": 3002
+  },
+  {
+   "fact": "Rebecca 拒绝在知道父母死亡真相前杀 Gustavsson，因为他可能知道 Callisto 与 Vassals 的关系。",
+   "anchor": "I can’t kill him until I know the truth.",
+   "start": 3692,
+   "end": 3732
+  },
+  {
+   "fact": "Penny 来电问“Are you with the leech?”；Aliz 凭吸血鬼听力听见，Rebecca 谎称没找到书。",
+   "anchor": "“Are you with the leech?”",
+   "start": 5083,
+   "end": 5108
+  },
+  {
+   "fact": "Penny 说送 Rebecca 去 Tynahine 是 integration 测试，并升她为 Stake；仍要她找到书，之后告诉她父母之死。",
+   "anchor": "you have officially been ranked as a Stake of Callisto.",
+   "start": 6246,
+   "end": 6301
+  },
+  {
+   "fact": "Aliz 质问 Rebecca 一直撒谎、家族与吸血鬼合作；她问“Do you think I’m a leech?”，Rebecca 说“No.”",
+   "anchor": "“You are always lying!” she says sharply.",
+   "start": 11397,
+   "end": 11438
+  },
+  {
+   "fact": "Aliz 用黑眼 compel 她“Then why don't you trust me?”；Rebecca 发现印记让 Aliz 能控制她；Aliz 命令“Twirl”，她身体转动后逃跑。",
+   "anchor": "“You just compelled me,” I say.",
+   "start": 12373,
+   "end": 12404
+  },
+  {
+   "fact": "Julia 在桥上看到印记；Rebecca 承认是 Aliz 的 Familiar；Julia 提出 sire 她作为解脱，Rebecca 拒绝。",
+   "anchor": "“So if you want, I can sire you, Cassie.”",
+   "start": 16522,
+   "end": 16563
+  },
+  {
+   "fact": "Julia 讲自己被劫持、关笼、断血、朋友破笼救她的经历；Rebecca 说“None of what happened was your fault.”",
+   "anchor": "“None of what happened was your fault.”",
+   "start": 21663,
+   "end": 21702
+  }
+ ]
+}
