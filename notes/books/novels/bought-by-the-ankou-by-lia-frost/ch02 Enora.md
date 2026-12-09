@@ -23,13 +23,15 @@ modified: "2026-12-09"
 
 **读者视角提示**：Anna 是钟的名字，不是人物。后文凡是以「she」指钟的地方都不要误认成人。
 
-> **原句 2:** "She is better than good. She is the best thing either of us has made in three years, and at dawn she goes to the chapter house at Morlac. The chapter’s man came out a fortnight ago to look at her on the frame."
+> **原句 2:** "She is better than good. She is the best thing either of us has made in three years, and at dawn she goes to the chapter house at Morlac.
+>
+> The chapter’s man came out a fortnight ago to look at her on the frame. He walked round her twice with his hands behind his back. Then he looked through the door at Corentin’s bench with the dust on it, and said he’d take her at a lower price, given the circumstances."
 
-**中文理解**：她不只是好，她是我们俩三年里做过最好的东西，而天亮她就要去 Morlac 的 chapter house。chapter 的人两周前来过，在架子上看过她。
+**中文理解**：她不只是好，她是我们俩三年里做过最好的东西，而天亮她就要去 Morlac 的 chapter house。chapter 的人两周前来过，在架子上看过她；他绕着她走了两圈，手背在身后，又看了看 Corentin 那张落满灰尘的工作台，说鉴于此，他愿意低价收下她。
 
-**关键词**：better than good / best thing / at dawn / chapter house / a fortnight ago
+**关键词**：better than good / best thing / at dawn / chapter house / a lower price
 
-**为什么这样写**：先给最高的评价，紧接着给最早的期限（at dawn），落差在两句之间完成。「either of us」把 Corentin 拉进来——这只钟是师徒共同的作品，卖它等于卖掉两个人的手艺。「a fortnight ago」补上交易早已谈妥，今晚只是最后的告别。
+**为什么这样写**：先给最高的评价，紧接着给最早的期限（at dawn），落差在两句之间完成。「either of us」把 Corentin 拉进来——这只钟是师徒共同的作品，卖它等于卖掉两个人的手艺。「a fortnight ago」补上交易早已谈妥；「a lower price, given the circumstances」与落灰的工作台一起说明这不是公平交易，而是趁人之危的压价——「贱卖」二字由此落地。
 
 **读者视角提示**：chapter house 是教会/骑士团的地方机构，不是「章节屋」。这里指买方。
 
@@ -43,7 +45,17 @@ modified: "2026-12-09"
 
 **读者视角提示**：Corentin 的病是全书动机的源头；「candle wax」不是修辞装饰，是病情严重的实证。
 
-> **原句 4:** "“She paid the fee, and she’s kept this house since July. That’s all of her.” The peat has caught at one corner and I watch it instead of him. “A bell buys weeks. A bride buys a year. I’m entered. Lot fifty-one, ten o’clock.”"
+> **原句 4:** "Maela’s cup is still beside his on the shelf. His wife. We buried her in February, and he has not been right since, and I keep washing her cup though nobody uses it, and I have never asked him why he leaves it there."
+
+**中文理解**：Maela 的杯子还在架子上他的杯子旁边。他的妻子。我们二月埋了她，从那以后他就没好过；我一直洗着她的杯子，尽管没人用它，我也从没问过他为什么把它留在那儿。
+
+**关键词**：Maela’s cup / His wife / buried her in February / washing her cup / leaves it there
+
+**为什么这样写**：全章最安静的一段悲伤：一只没人用却一直洗的杯子。前三个短句（杯子、妻子、二月下葬）把 Corentin 的丧妻交代完，最后「I have never asked him」把 Enora 的体贴写成「不问」——这也是她后来对 Corentin 病情「不问」的前奏。
+
+**读者视角提示**：这只杯子在后面的「You sold my bell」一块里再次出现；她看着它来压住眼泪。
+
+> **原句 5:** "“She paid the fee, and she’s kept this house since July. That’s all of her.” The peat has caught at one corner and I watch it instead of him. “A bell buys weeks. A bride buys a year. I’m entered. Lot fifty-one, ten o’clock.”"
 
 **中文理解**：「她付了入场费，从七月起一直撑着这个家。那就是她的全部了。」泥炭有一角烧着了，我盯着火而不是看他。「一口钟买几周。一个新娘买一年。我报名了。五十一号，十点。」
 
@@ -53,17 +65,19 @@ modified: "2026-12-09"
 
 **读者视角提示**：「Lot fifty-one」是她拍卖当天的编号，后文提到号码时指同一件事。注意她说的是「我报名了」，主动语态。
 
-> **原句 5:** "“You sold my bell to sell yourself.” I look at the cup on the shelf, because I am about to cry and I will not do that in front of him."
+> **原句 6:** "“You sold my bell to sell yourself.”
+>
+> I look at the cup on the shelf, because I am about to cry and I will not do that in front of him."
 
 **中文理解**：「你卖了我的钟，来卖你自己。」我看着架上的杯子，因为我快要哭了，而我不会当着他的面哭。
 
 **关键词**：sold my bell / sell yourself / the cup on the shelf / will not do that
 
-**为什么这样写**：Corentin 一句话把两笔交易钉在一起，也把「卖」这个字还给她。Enora 不反驳，只把视线移向架上的杯子——那是死去妻子 Maela 的杯子，上一段刚刚交代过。她选择看一只亡者的杯子来压住眼泪，比任何解释都更能说明这个家还剩什么。
+**为什么这样写**：Corentin 一句话把两笔交易钉在一起，也把「卖」这个字还给她。Enora 不反驳，只把视线移向架上的杯子——那是死去妻子 Maela 的杯子，前文第 4 块已交代。她选择看一只亡者的杯子来压住眼泪，比任何解释都更能说明这个家还剩什么。
 
 **读者视角提示**：架上的杯子是 Maela 的遗物；这个细节在后文还会出现，别当成普通道具。
 
-> **原句 6:** "“I’m frightened,” he says, and he says it in the voice he keeps for true things, flat and unhurried, the one that used to tell me which crucibles were about to fail."
+> **原句 7:** "“I’m frightened,” he says, and he says it in the voice he keeps for true things, flat and unhurried, the one that used to tell me which crucibles were about to fail."
 
 **中文理解**：「我害怕。」他说，用的是他留给真话的那种声音，平板、不急，从前就是这种声音告诉我哪只坩埚要裂了。
 
@@ -73,7 +87,7 @@ modified: "2026-12-09"
 
 **读者视角提示**：这句之后 Enora 才说出「I'm frightened for you」；两人的害怕不是同一件事，别合并理解。
 
-> **原句 7:** "I want it. I want one night with my face covered before I am a number in a book, and I want it so fast and so hard that my feet have turned toward the gate before I have had one thought I could be held responsible for."
+> **原句 8:** "I want it. I want one night with my face covered before I am a number in a book, and I want it so fast and so hard that my feet have turned toward the gate before I have had one thought I could be held responsible for."
 
 **中文理解**：我想要。我想在成为一个册子里的号码之前，要一个蒙着脸的夜晚，这念头来得又快又猛，我的脚已经转向大门，而我还没来得及想出一个能为之负责的念头。
 
@@ -83,7 +97,7 @@ modified: "2026-12-09"
 
 **读者视角提示**：她要去的不是逃跑，是拍卖前夜的面具酒会；「face covered」是面具，不是隐喻。
 
-> **原句 8:** "“There’s wine,” I say, and go back inside to find something to wear, talking the whole way, to her, to the door, to Anna, to nobody, because if I stop talking I will have to hear how quiet this house is going to be without me in it."
+> **原句 9:** "“There’s wine,” I say, and go back inside to find something to wear, talking the whole way, to her, to the door, to Anna, to nobody, because if I stop talking I will have to hear how quiet this house is going to be without me in it."
 
 **中文理解**：「有酒。」我说，然后回屋找衣服穿，一路说个不停——对她说，对门说，对 Anna 说，对谁也不说，因为一旦停下，我就得听见这个家没有我之后有多安静。
 
@@ -116,4 +130,4 @@ modified: "2026-12-09"
 | eyes | 眼睛 | He closes his eyes. |
 
 ## 一句话总结
-Enora 把师徒三年最好的钟贱卖给 chapter house，用这笔钱换来新娘市场的入场资格；她在病重的 Corentin 面前交代卖钟、报名、五十一号与十点的全部账目，又在拍卖前夜决定戴上面具去酒会，把「卖自己」变成一次主动的选择。
+Enora 把师徒三年最好的钟贱卖给 chapter house，用这笔钱换来新娘市场的入场资格；她在病重的 Corentin 面前交代卖钟、报名、五十一号与十点的关键账目，又在拍卖前夜决定戴上面具去酒会，把「卖自己」变成一次主动的选择。

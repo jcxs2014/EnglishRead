@@ -1,0 +1,55 @@
+{
+ "book": "bought-by-the-ankou-by-lia-frost",
+ "chapter": "ch02",
+ "text": "notes/books/novels/bought-by-the-ankou-by-lia-frost/text/ch02_enora.txt",
+ "facts": [
+  {
+   "fact": "Enora 独自用卡住的绞盘把钟 Anna 吊上最后两英尺，并插上销子固定。",
+   "anchor": "I get her up the last two feet and lock the pin.",
+   "start": 1186,
+   "end": 1234
+  },
+  {
+   "fact": "分会的来人到架上验钟后，以“情况如此”为由按更低价格收下这口钟。",
+   "anchor": "said he’d take her at a lower price, given the circumstances.",
+   "start": 1913,
+   "end": 1974
+  },
+  {
+   "fact": "钟 Anna 在天亮时被送往 Morlac 的分会（chapter house）。",
+   "anchor": "at dawn she goes to the chapter house at Morlac.",
+   "start": 1655,
+   "end": 1703
+  },
+  {
+   "fact": "卖钟的钱付了新娘市场入场费；她以第 51 号拍品登记，十点开拍。",
+   "anchor": "A bell buys weeks. A bride buys a year. I’m entered. Lot fifty-one, ten o’clock.",
+   "start": 5480,
+   "end": 5560
+  },
+  {
+   "fact": "拍场抽走成交价的十二分之一，四十九直接到她手里；其余一半给 Corentin，一半给 Order 换城里医生每月出诊。",
+   "anchor": "The house takes a twelfth of whatever I go for. Forty-nine comes to me",
+   "start": 5575,
+   "end": 5645
+  },
+  {
+   "fact": "医师的字条在她围裙口袋里放了两天，她已出声念了十一遍。",
+   "anchor": "It has been there two days and I have read it eleven times, always out loud",
+   "start": 3478,
+   "end": 3553
+  },
+  {
+   "fact": "Corentin 的妻子 Maela 于二月下葬，此后他一直没恢复。",
+   "anchor": "We buried her in February, and he has not been right since",
+   "start": 3015,
+   "end": 3073
+  },
+  {
+   "fact": "Morlac 的规矩是三十天：她若在月内声明结束，就保留四十九并回家，买方拿回余款。",
+   "anchor": "Thirty days. That’s the rule at Morlac. If I say it’s ended inside the month",
+   "start": 6735,
+   "end": 6811
+  }
+ ]
+}
