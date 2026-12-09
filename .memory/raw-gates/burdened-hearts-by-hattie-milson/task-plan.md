@@ -35,7 +35,7 @@
 | 15 | Chapter 15 · Jenna | 2421 | | | |
 | 16 | Chapter 16 · Oliver | 2540 | ch16 one step at a time.md | d1dfc791e | rc=0 ✅ |
 | 17 | Chapter 17 · Jenna | 2080 | ch17 the test and veronicas party.md | a3523dcfb | rc=0 ✅ |
-| 18 | Chapter 18 · Oliver | 1923 | ch18 the diner and the second kneeling.md | dcefe1376→(see ch18 commit) | rc=0 ✅ |
+| 18 | Chapter 18 · Oliver | 1923 | ch18 the diner and the second kneeling.md | ca73806e6 | rc=0 ✅ |
 | 19 | Chapter 19 · Jenna | 1752 | ch19 the thai dinner and the first date.md | 93907a188 | rc=0 ✅ |
 | 20 | Chapter 20 · Oliver | 1908 | ch20 two weeks and the motion.md | 9cafe9c48 | rc=0 ✅ |
 | 21 | Chapter 21 · Jenna | 2785 | ch21 the white house and the lasagna.md | 5b3c7a9e0 | rc=0 ✅ |
@@ -43,11 +43,11 @@
 | 23 | Chapter 23 · Jenna | 2139 | ch23 the family dinner and the porch.md | see commit | rc=0 ✅ |
 | 24 | Chapter 24 · Oliver | 1576 | | | |
 | 25 | Chapter 25 · Jenna | 2073 | | | |
-| 26 | Epilogue | 1218 | | | |
+| 26 | Epilogue | 1218 | ch26 epilogue the sunscreen saturday.md | af0d45b4e | rc=0 ✅ |
 
 ## 2. 完工清单
 
-- [ ] 26 章 md + 总览三篇（00_概述 / 00_金句精选 / 00_情感节点）
-- [ ] `bash scripts/gate.sh` EXIT=0
-- [ ] T1 自检三件产物（t1-verdict.md / t1-candidates.txt / 台账一行，审查方填 `自检`）
+- [x] 26 章 md + 总览三篇（00_概述 / 00_金句精选 / 00_情感节点）
+- [x] `bash scripts/gate.sh` EXIT=0（2026-12-09，引文 327/327 + 总览 65/65）
+- [x] T1 自检三件产物（t1-verdict.md / t1-candidates.txt / 台账一行，审查方填 `自检`）
 - [ ] 协作板 + 工作日志（post_collab.py）
