@@ -1,0 +1,55 @@
+{
+ "book": "bought-by-the-ankou-by-lia-frost",
+ "chapter": "ch15",
+ "text": "notes/books/novels/bought-by-the-ankou-by-lia-frost/text/ch15_riwal.txt",
+ "facts": [
+  {
+   "fact": "女儿开门后Riwal说“我妻子”，Enora没有纠正；这是两人第一次用这个词，彼此都没看对方。",
+   "anchor": "Enora does not correct me. It is the first time either of us has used the word",
+   "start": 395,
+   "end": 473
+  },
+  {
+   "fact": "Anaig说那东西周二来过，用以前的两下加一刮的敲法敲门，说“Anaig，很冷”；她背抵着门坐了一个钟头，没应声。",
+   "anchor": "He knocked the way he used to, two and a scrape, because his hands were always full.",
+   "start": 968,
+   "end": 1052
+  },
+  {
+   "fact": "Anaig说它走后四天她父亲就死了；她不知道当时开门会不会不同，Riwal说不会，只会更快。",
+   "anchor": "my father died four days later",
+   "start": 1260,
+   "end": 1290
+  },
+  {
+   "fact": "Anaig的兄弟Yann九年前淹死；她父亲第一年之后就不再提Yann。",
+   "anchor": "Yann was drowned nine years ago.",
+   "start": 1849,
+   "end": 1881
+  },
+  {
+   "fact": "六月一个补锅的流动匠人来到镇上，待了一两周，和气无事；他在厨房坐过两次，问家里的事，喝了茶。",
+   "anchor": "In June a tinker came through, mending pans.",
+   "start": 1979,
+   "end": 2023
+  },
+  {
+   "fact": "锅补完、匠人走后三个星期，Yann就“回家”了；Anaig说她记不起那匠人的脸，高矮、发色都说不出。",
+   "anchor": "Then the pans were mended, and the tinker went, and three weeks later Yann came home.",
+   "start": 2446,
+   "end": 2531
+  },
+  {
+   "fact": "Anaig说她祖母把门底下的穿堂风说成是Sablenn在作祟，说它戴着失踪者的脸出现。",
+   "anchor": "she said the Sablenn was at it, wearing the face of the lost.",
+   "start": 3538,
+   "end": 3599
+  },
+  {
+   "fact": "Anaig转述祖母的规矩：必须由它戴着的那个人当面告诉它“你不是他”，而且要一直说，它就不能把脚跨过门槛。",
+   "anchor": "you told it to its face that it wasn’t them. You had to be the one it was wearing",
+   "start": 3840,
+   "end": 3921
+  }
+ ]
+}

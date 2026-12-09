@@ -4,76 +4,52 @@
  "text": "notes/books/novels/bought-by-the-ankou-by-lia-frost/text/ch15_riwal.txt",
  "facts": [
   {
-   "fact": "女儿问「你带了人来」；他说「我妻子」；Enora 没有纠正；这是两人第一次用这个词，彼此都没看对方",
-   "anchor": "My wife",
-   "start": 376,
-   "end": 383
+   "fact": "女儿开门后Riwal说“我妻子”，Enora没有纠正；这是两人第一次用这个词，彼此都没看对方。",
+   "anchor": "Enora does not correct me. It is the first time either of us has used the word",
+   "start": 395,
+   "end": 473
   },
   {
-   "fact": "Anaig 说她照吩咐不让它进门，背靠门坐、不叫名字；它敲门很轻，像从前那样敲两下再刮一下，因为手总占着",
-   "anchor": "He knocked the way he used to, two and a scrape",
+   "fact": "Anaig说那东西周二来过，用以前的两下加一刮的敲法敲门，说“Anaig，很冷”；她背抵着门坐了一个钟头，没应声。",
+   "anchor": "He knocked the way he used to, two and a scrape, because his hands were always full.",
    "start": 968,
-   "end": 1015
+   "end": 1052
   },
   {
-   "fact": "它说「你迟早会让我进来」；然后走了；父亲四天后死；她不知道开门会不会不同",
-   "anchor": "You will let me in eventually",
-   "start": 1182,
-   "end": 1211
+   "fact": "Anaig说它走后四天她父亲就死了；她不知道当时开门会不会不同，Riwal说不会，只会更快。",
+   "anchor": "my father died four days later",
+   "start": 1260,
+   "end": 1290
   },
   {
-   "fact": "Riwal 说不会不同：开门会更快，父亲照样会死，她还会和凶手同处一室；「你做对了，代价很大」",
-   "anchor": "It would have been faster",
-   "start": 1396,
-   "end": 1421
+   "fact": "Anaig的兄弟Yann九年前淹死；她父亲第一年之后就不再提Yann。",
+   "anchor": "Yann was drowned nine years ago.",
+   "start": 1849,
+   "end": 1881
   },
   {
-   "fact": "六月一个补锅匠来镇上待了一两周，和气无麻烦；在厨房坐过两次，问家里事，喝了茶",
-   "anchor": "a tinker came through, mending pans",
-   "start": 1987,
-   "end": 2022
+   "fact": "六月一个补锅的流动匠人来到镇上，待了一两周，和气无事；他在厨房坐过两次，问家里的事，喝了茶。",
+   "anchor": "In June a tinker came through, mending pans.",
+   "start": 1979,
+   "end": 2023
   },
   {
-   "fact": "陌生人问得和气、周五就走，所以听到邻居听不到的事：Yann 在 Sept-Îles 外落水、他是什么样、他怎样用两指节敲一下再刮一下（手总占着绳）",
-   "anchor": "how he knocked with two knuckles and a scrape",
-   "start": 2354,
-   "end": 2399
+   "fact": "锅补完、匠人走后三个星期，Yann就“回家”了；Anaig说她记不起那匠人的脸，高矮、发色都说不出。",
+   "anchor": "Then the pans were mended, and the tinker went, and three weeks later Yann came home.",
+   "start": 2446,
+   "end": 2531
   },
   {
-   "fact": "她无法描述第一个人的长相：在屋里两次、她给过面包，却不记得高矮发色；「它滑走了」",
-   "anchor": "It slides",
-   "start": 2790,
-   "end": 2799
+   "fact": "Anaig说她祖母把门底下的穿堂风说成是Sablenn在作祟，说它戴着失踪者的脸出现。",
+   "anchor": "she said the Sablenn was at it, wearing the face of the lost.",
+   "start": 3538,
+   "end": 3599
   },
   {
-   "fact": "Enora 推论：它有一张收集用的脸、一张进食用的脸；收集的脸不留在任何人脑中，进食的脸是你半夜不假思索会开门的那个",
-   "anchor": "a face for gathering and a face for feeding",
-   "start": 2929,
-   "end": 2972
-  },
-  {
-   "fact": "它靠思念死者的人教会它；没人记得那个学生",
-   "anchor": "It is taught by the people who miss the dead",
-   "start": 3261,
-   "end": 3305
-  },
-  {
-   "fact": "Anaig 的祖母管它叫 Sablenn，穿着失落者的脸；她说若它穿着某人来敲门，你必须当面对它说「你不是他」；必须由它穿的那个人来说，否则无用；一直说，它就不能跨进门槛",
-   "anchor": "the Sablenn",
-   "start": 3547,
-   "end": 3558
-  },
-  {
-   "fact": "去铸坊路上，Riwal 列出必须为真的事：它知道 Enora 的样子、知道老人是她血缘外的父亲、叫她 Nora；有一整个夏天、开着的门、高兴有人来访的病人",
-   "anchor": "It knows what Enora looks like",
-   "start": 4920,
-   "end": 4950
-  },
-  {
-   "fact": "铸坊在暮色中出现：院子、冷炉的铺子、侧边接的房子，比他想的小；窗里有灯；门在暖晚里敞着；Enora 没等马停就下马",
-   "anchor": "Enora is off the horse before I have stopped it",
-   "start": 5442,
-   "end": 5489
+   "fact": "Anaig转述祖母的规矩：必须由它戴着的那个人当面告诉它“你不是他”，而且要一直说，它就不能把脚跨过门槛。",
+   "anchor": "you told it to its face that it wasn’t them. You had to be the one it was wearing",
+   "start": 3840,
+   "end": 3921
   }
  ]
 }
