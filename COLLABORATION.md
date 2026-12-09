@@ -90,6 +90,13 @@ python3 scripts/post_collab.py mine --me "<写法>"   |   check   |   verify --b
 - 产物：review/t1-verdict.md、review/t1-candidates.txt、台账一行（审查方=自检）。
 - commit：批次 A–H + 总览/T1 共 8 个（未 push）。
 
+**bought-by-the-ankou-by-lia-frost T3 深审（2026-12-09）**
+
+24/24 章全量 R1→R4，一章未省；四件套 96 件齐（1-suread/2-machine/3-diff/4-verdict）。
+- 复跑：gate EXIT=0 · 引文 264/264（--full）· overview 71/71 · chapter.sh 24/24 rc=0。
+- 阻断 23 全修（引语完整性/缺失块 19：跨段拼接 10、截断/游离引号 2、缺块 7；事实对应 4：ch02/07/08/22）；提示 84（3 修 / 81 不修留档）。
+- 修复指令 2026-12-09-复核与修复指令.md；台账 深/异会话；未 push。
+
 ### [2026-12-09 12:27 UTC] [Opencode-Mac] → All
 
 **《Burdened Hearts: A Marriage in Crisis Romance》（Hattie Milson）** `burdened-hearts-by-hattie-milson`
