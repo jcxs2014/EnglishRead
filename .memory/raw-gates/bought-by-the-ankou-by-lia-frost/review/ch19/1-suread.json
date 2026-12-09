@@ -1,0 +1,55 @@
+{
+ "book": "bought-by-the-ankou-by-lia-frost",
+ "chapter": "ch19",
+ "text": "notes/books/novels/bought-by-the-ankou-by-lia-frost/text/ch19_riwal.txt",
+ "facts": [
+  {
+   "fact": "Riwal 从外套里取出青铜圆牌，放到 Enora 手里。",
+   "anchor": "I take the bronze disc out of my coat and put it in her hand.",
+   "start": 294,
+   "end": 355
+  },
+  {
+   "fact": "Enora 认出那是自己的学徒铜牌，说他从 Morlac 起就拿着它。",
+   "anchor": "“My apprentice token. You’ve had this since Morlac.”",
+   "start": 438,
+   "end": 490
+  },
+  {
+   "fact": "Riwal 说他一直留着铜牌，是因为她问过那件事是不是他做的、他撒了谎。",
+   "anchor": "Then you asked me whether it had been me, and I lied to you",
+   "start": 609,
+   "end": 668
+  },
+  {
+   "fact": "Enora 把铜牌收进围裙，随后把手伸进他外套左侧的暖处。",
+   "anchor": "She puts the token in her apron, and then her hand goes inside my coat",
+   "start": 918,
+   "end": 988
+  },
+  {
+   "fact": "正午 Enora 提着篮子到门口，不笑，命他黄昏必须骑上那匹马。",
+   "anchor": "She does not smile. “Be on that horse at dusk.”",
+   "start": 1278,
+   "end": 1325
+  },
+  {
+   "fact": "Riwal 白天骑马穿过 Morlac，今天的任务是让人看见他离开。",
+   "anchor": "The job today is to be seen leaving.",
+   "start": 1726,
+   "end": 1762
+  },
+  {
+   "fact": "Riwal 站在三天前跪过的白蜡树下，让 Trevern 看他一个小时。",
+   "anchor": "I stand under the ash tree where I knelt in the mud three days ago",
+   "start": 2717,
+   "end": 2783
+  },
+  {
+   "fact": "港边屋里有个六十岁男人躺在拖到窗边的床上，Riwal 在此送终。",
+   "anchor": "A man of sixty on a bed that has been dragged to the window for the air",
+   "start": 2023,
+   "end": 2094
+  }
+ ]
+}
