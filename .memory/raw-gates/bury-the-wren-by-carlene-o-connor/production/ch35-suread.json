@@ -1,0 +1,67 @@
+{
+ "book": "bury-the-wren-by-carlene-o-connor",
+ "chapter": "ch35",
+ "text": "notes/books/mystery-thriller/bury-the-wren-by-carlene-o-connor/text/ch35_chapter_33.txt",
+ "facts": [
+  {
+   "fact": "Lorcan 说女儿威胁自杀，所以收钱",
+   "anchor": "She threatened to kill herself if I reported him for rape.",
+   "start": 1641,
+   "end": 1699
+  },
+  {
+   "fact": "他说圣诞夜与 Catherine 开车看灯",
+   "anchor": "Catherine wanted to drive and see Christmas lights.",
+   "start": 2138,
+   "end": 2189
+  },
+  {
+   "fact": "他们去了 Killarney 看灯",
+   "anchor": "Killarney",
+   "start": 2453,
+   "end": 2462
+  },
+  {
+   "fact": "Cormac 问他是否做过标本",
+   "anchor": "Like taxidermy?",
+   "start": 3228,
+   "end": 3243
+  },
+  {
+   "fact": "他说一个月前有个 Listowel 的标本师来做客座",
+   "anchor": "Some kind of guest visitor a month back. A taxidermist from Listowel.",
+   "start": 4346,
+   "end": 4415
+  },
+  {
+   "fact": "他说药过期被 Catherine 扔了",
+   "anchor": "Apparently, they were expired and Catherine threw them all out.",
+   "start": 5150,
+   "end": 5213
+  },
+  {
+   "fact": "他否认 Dervla 怀孕",
+   "anchor": "My daughter",
+   "start": 5780,
+   "end": 5791
+  },
+  {
+   "fact": "Catherine 说 Lorcan 少年时做猫标本，把猫做成了斗鸡眼",
+   "anchor": "He made her cross-eyed.",
+   "start": 10344,
+   "end": 10367
+  },
+  {
+   "fact": "她说郊狼闯进棚屋把标本撕了",
+   "anchor": "A coyote, or something like it, got into the shed the other day.",
+   "start": 11353,
+   "end": 11417
+  },
+  {
+   "fact": "她说扔的是十年前的药",
+   "anchor": "That medication was from ten years ago, Detective. Ten years!",
+   "start": 12475,
+   "end": 12536
+  }
+ ]
+}
