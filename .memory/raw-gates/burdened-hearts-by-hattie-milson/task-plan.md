@@ -18,8 +18,8 @@
 
 | # | 原文章题 | 词数 | md 文件名 | commit | 状态 |
 |---|---|---|---|---|---|
-| 01 | Chapter 1 · Jenna | 1559 | | | |
-| 02 | Chapter 2 · Oliver | 1593 | | | |
+| 01 | Chapter 1 · Jenna | 1559 | ch01 the salmon and the six minute dinner.md | 6db89b6b3 | rc=0 ✅ |
+| 02 | Chapter 2 · Oliver | 1593 | ch02 twelve minutes and the empty driveway.md | fc852f21f | rc=0 ✅ |
 | 03 | Chapter 3 · Jenna | 2324 | | | |
 | 04 | Chapter 4 · Oliver | 1144 | | | |
 | 05 | Chapter 5 · Jenna | 3767 | | | |
