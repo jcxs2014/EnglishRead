@@ -1,0 +1,85 @@
+{
+ "book": "bought-by-the-ankou-by-lia-frost",
+ "chapter": "ch04",
+ "text": "notes/books/novels/bought-by-the-ankou-by-lia-frost/text/ch04_enora.txt",
+ "facts": [
+  {
+   "fact": "计数室的门因门框下沉而卡住；抬把手一指宽、用胯一顶就开",
+   "anchor": "The counting room door sticks because the frame has dropped",
+   "start": 19,
+   "end": 78
+  },
+  {
+   "fact": "这间房的声学极好：声音贴近温暖地返回，不飞散；她隔十二英尺低语也字字完整",
+   "anchor": "And the room takes my voice and hands it straight back to me, close and warm",
+   "start": 795,
+   "end": 871
+  },
+  {
+   "fact": "她说「我明早就要被卖了」，他答已知：五十一号、十点，他看过板子",
+   "anchor": "Lot fifty-one, ten o’clock. I read the board",
+   "start": 1859,
+   "end": 1903
+  },
+  {
+   "fact": "长答案：回家就是坐在冷铸坊陪她爱的、将死的男人，还得安静；她受不了安静",
+   "anchor": "Because if I go home I’ll sit in a cold shop with a man I love who is dying",
+   "start": 2346,
+   "end": 2421
+  },
+  {
+   "fact": "他说「要一件你能得到的东西」；她要他摘面具，他拒绝：「除了这个都行」",
+   "anchor": "Ask me for something you can have",
+   "start": 2940,
+   "end": 2973
+  },
+  {
+   "fact": "她让他吻她；他的嘴是凉的，被她的吻暖起来",
+   "anchor": "His mouth is cool, and it goes warm from mine",
+   "start": 3458,
+   "end": 3503
+  },
+  {
+   "fact": "他苍白冰冷，身侧一道像铸模接缝的长凸线，不是伤疤；她碰它，他抓住她手腕",
+   "anchor": "a long raised line runs down one side of him, like the seam on a mold",
+   "start": 4641,
+   "end": 4710
+  },
+  {
+   "fact": "他提议带她走：他的房子太安静，她会填满它，她不必早上站上台",
+   "anchor": "I have a house and it is too quiet",
+   "start": 9281,
+   "end": 9315
+  },
+  {
+   "fact": "她拒绝今晚就走：没有拍卖就没有分成、没有医者出诊，Corentin 活不过冬天",
+   "anchor": "No sale, no lot share, no physicians riding out to the foundry",
+   "start": 9697,
+   "end": 9759
+  },
+  {
+   "fact": "她不肯说出口的第二个理由：她留下的好东西总会变坏",
+   "anchor": "Good things go bad when I keep them",
+   "start": 10009,
+   "end": 10044
+  },
+  {
+   "fact": "她几乎掀开他的金面具，最终收手；低声说「如果只有我自己，我会留下」",
+   "anchor": "I’d have stayed",
+   "start": 10962,
+   "end": 10977
+  },
+  {
+   "fact": "回程半路发现礼服口袋空了：她的学徒铜牌——Corentin 收留她那年刻上她名字首字母，陪了她十五年",
+   "anchor": "My apprentice token",
+   "start": 12021,
+   "end": 12040
+  },
+  {
+   "fact": "她继续走，因为 chapter house 天亮来取 Anna，她十点必须上台",
+   "anchor": "I have to be on the block at ten",
+   "start": 12362,
+   "end": 12394
+  }
+ ]
+}
