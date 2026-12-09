@@ -13,13 +13,15 @@ modified: "2026-12-09"
 - **叙事手法**：治疗过程以时间刻度（十一点半、正午、一点、两点）推进；结尾回到 ch11 的铸坊声学，用一声拍手与一句「I love you」完成首尾呼应。
 
 ## 精读
-> **原句 1:** "He is awake. All the way awake, looking at me, being rude. I have not seen that face since the spring."
+> **原句 1:** "“Nora. You’re filthy.”
+>
+> He is awake. All the way awake, looking at me, being rude. I have not seen that face since the spring."
 
-**中文理解**：他醒了。完全醒了，看着我，还很不客气。从春天起我就没见过这张脸。
+**中文理解**：「Nora，你脏透了。」他醒了。完全醒了，看着我，还很不客气。从春天起我就没见过这张脸。
 
 **关键词**：All the way awake / being rude / not seen that face / since the spring
 
-**为什么这样写**：全章的第一个好消息用「没礼貌」来证明：Corentin 会说「你脏透了」，说明他回到了从前。三个短句把「清醒」写成性格的恢复，而不是医学指标；「since the spring」则提醒读者这场病有多长。
+**为什么这样写**：全章的第一个好消息用「没礼貌」来证明：Corentin 一开口就是「你脏透了」，说明他回到了从前。三个短句把「清醒」写成性格的恢复，而不是医学指标；「since the spring」则提醒读者这场病有多长。
 
 **读者视角提示**：他的第一句台词是嫌弃，这是全书对「康复」最暖的写法；下一段她笑到哭。
 
@@ -29,7 +31,7 @@ modified: "2026-12-09"
 
 **关键词**：took out of him / not growing back / where he was on Thursday / still dying
 
-**为什么这样写**：全章最残忍的医学结论，用四个短句说完：取走的没了、不会长回、停在周四、仍在死。每一句都堵死一条希望的路，最后「still dying」只有两个词，却把前面「他醒了」的喜悦全部推翻。
+**为什么这样写**：全章最残忍的医学结论，用四个判断说完：取走的没了、不会长回、停在周四、仍在死。每一句都堵死一条希望的路，最后「still dying」只有两个词，却把前面「他醒了」的喜悦全部推翻。
 
 **读者视角提示**：这是对 ch21 结尾「明早要提出的方案」的铺垫；下一段 Riwal 才给出唯一的出路。
 
@@ -49,7 +51,7 @@ modified: "2026-12-09"
 
 **关键词**：someone will be sent / sooner / the one who carries you / lying next to you
 
-**为什么这样写**：全章的情感核心：他把「自己会死」说成交易里好的那一半。三个未来时句子依次交代后果：工作有人接手、他不再是引渡她的人、他会躺在她旁边。最后一句把「死亡」翻译成「陪伴」，这是全书对永生最温柔的解构。
+**为什么这样写**：全章的情感核心：他把「自己会死」说成交易里好的那一半。三个未来时分句依次交代后果：工作有人接手、他不再是引渡她的人、他会躺在她旁边。最后一句把「死亡」翻译成「陪伴」，这是全书对永生最温柔的解构。
 
 **读者视角提示**：这句之后她说「He has just told me he will die. He has said it as the good half of the bargain.」；他的牺牲不是死了，是终于会死。
 

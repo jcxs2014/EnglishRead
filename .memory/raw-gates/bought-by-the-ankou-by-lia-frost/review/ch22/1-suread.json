@@ -1,0 +1,55 @@
+{
+ "book": "bought-by-the-ankou-by-lia-frost",
+ "chapter": "ch22",
+ "text": "notes/books/novels/bought-by-the-ankou-by-lia-frost/text/ch22_enora.txt",
+ "facts": [
+  {
+   "fact": "Corentin 几个月来第一次真正醒来，看着 Enora 说“Nora，你真脏”。",
+   "anchor": "“Nora. You’re filthy.”",
+   "start": 101,
+   "end": 123
+  },
+  {
+   "fact": "Riwal 说那东西已经死了、不会再吸他，但它从他身上拿走的东西不会长回来；Corentin 仍停在周四的状态，仍在死。",
+   "anchor": "He is where he was on Thursday. He is still dying.",
+   "start": 899,
+   "end": 949
+  },
+  {
+   "fact": "Riwal 说代价是自己会变老，会有人比原本更早被派来学这活；Enora 死时，躺在她身边的人会是他。",
+   "anchor": "I will get old. Someone will be sent to learn the work sooner than they would have been.",
+   "start": 2738,
+   "end": 2826
+  },
+  {
+   "fact": "Corentin 说他想再听见那座炉子，答应接受。",
+   "anchor": "“I want to hear that furnace again,” he says.",
+   "start": 3533,
+   "end": 3578
+  },
+  {
+   "fact": "Enora 坐在地板上，手一直放在 Riwal 膝上，按他的要求每刻钟报一次钟点。",
+   "anchor": "every quarter hour I tell him what the clock says, because he asked me to",
+   "start": 5321,
+   "end": 5394
+  },
+  {
+   "fact": "两点刚过，最后一点过去；Riwal 双膝一软，Enora 接住他。",
+   "anchor": "A little after two the last of it goes through.",
+   "start": 6190,
+   "end": 6237
+  },
+  {
+   "fact": "那晚 Corentin 要面包，Katell 故意切得很厚。",
+   "anchor": "That night Corentin asks for bread.",
+   "start": 7734,
+   "end": 7769
+  },
+  {
+   "fact": "Enora 挺直肩膀，在她最早学会听的房间里用全力说出“我爱你”。",
+   "anchor": "at full volume, in the first room I ever heard",
+   "start": 9284,
+   "end": 9330
+  }
+ ]
+}
