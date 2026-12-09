@@ -1,0 +1,55 @@
+{
+ "book": "bury-the-wren-by-carlene-o-connor",
+ "chapter": "ch05",
+ "text": "notes/books/mystery-thriller/bury-the-wren-by-carlene-o-connor/text/ch05_chapter_3.txt",
+ "facts": [
+  {
+   "fact": "Dimpna 在 Wren Day 清晨于诊所门口发现一只死鸟，认出是鹪鹩（wren）。",
+   "anchor": "It was a dead bird. And not just any bird; it was a wren.",
+   "start": 467,
+   "end": 524
+  },
+  {
+   "fact": "鹪鹩脖子上的卡片诗句出自爱尔兰民歌《Hunting the Wren》。",
+   "anchor": "Dimpna recognized it immediately; it was from an old traditional Irish folk song",
+   "start": 1246,
+   "end": 1326
+  },
+  {
+   "fact": "兽医 Patrick Kelly 即将离开诊所，去 Killarney 经营自己的诊所。",
+   "anchor": "run his own clinic in Killarney",
+   "start": 4632,
+   "end": 4663
+  },
+  {
+   "fact": "游行中 Dimpna 想，Dervla 不该做父亲的专职看护，她才十七岁。",
+   "anchor": "Dimpna agreed with her on one thing—Dervla shouldn’t be her father’s full-time caretaker. She was just seventeen years of age.",
+   "start": 10141,
+   "end": 10267
+  },
+  {
+   "fact": "一条德国牧羊犬拖着牵引绳冲进游行队伍。",
+   "anchor": "It was indeed a dog. A German shepherd to be exact, tearing through the parade, leash dragging behind him.",
+   "start": 11053,
+   "end": 11159
+  },
+  {
+   "fact": "众人盯着马车里的 Wren Boy 脖子上缠着的粗绳。",
+   "anchor": "But what had everyone staring was the thick rope wrapped around his neck.",
+   "start": 15928,
+   "end": 16001
+  },
+  {
+   "fact": "车里的 Wren Boy 不是昏迷，也不是睡着。",
+   "anchor": "The Wren Boy in the cart wasn’t unconscious. He wasn’t sleeping.",
+   "start": 17646,
+   "end": 17710
+  },
+  {
+   "fact": "男孩胸口上放着一只小死鹪鹩，和 Dimpna 门口那只一模一样。",
+   "anchor": "Lying on top of the lad’s chest was a small, dead wren. Just like the one on Dimpna’s doorstep.",
+   "start": 17899,
+   "end": 17994
+  }
+ ]
+}
