@@ -1,0 +1,55 @@
+{
+ "book": "the-book-of-blood-and-roses-by-annie-summerlee",
+ "chapter": "ch36",
+ "text": "notes/books/novels/the-book-of-blood-and-roses-by-annie-summerlee/text/ch36_chapter_thirty_five.txt",
+ "facts": [
+  {
+   "fact": "Rebecca 穿 Cupid 装骑车到 hunting lodge；月亮饱满，要到午夜月食才变红；舞会已开始，走廊都是吸血鬼。",
+   "anchor": "The moon looms full and bloated over the woods.",
+   "start": 323,
+   "end": 370
+  },
+  {
+   "fact": "她嫉妒 Stephan 与 Ife 能公开相爱；Julia 扮成 Frankenstein 的怪物，和她跳华尔兹。",
+   "anchor": "I’ve never felt jealous of them until now",
+   "start": 2400,
+   "end": 2441
+  },
+  {
+   "fact": "Aliz 穿 Catherine Lovelace 的旧制服、扮成吸血鬼猎人；她告诉 Rebecca 已找到 Gustavsson。",
+   "anchor": "This is Catherine Lovelace’s old uniform.",
+   "start": 5048,
+   "end": 5089
+  },
+  {
+   "fact": "Aliz 为血契自责，说若当初停下来想一秒就不会给血；Rebecca 提出用自己的血引 Gustavsson 上楼。",
+   "anchor": "Because this is my fault.",
+   "start": 6049,
+   "end": 6074
+  },
+  {
+   "fact": "Gustavsson 认出 Rebecca、叫她 Rebecca，把她按在镜子上，红眼 compel 她“Kill yourself.”",
+   "anchor": "“Kill yourself.”",
+   "start": 12379,
+   "end": 12395
+  },
+  {
+   "fact": "Aliz 从 Ada 房间冲出；Gustavsson 叫她“the useless heir”并舔 Rebecca 的脸；Rebecca 用银箭射中他腹部。",
+   "anchor": "“The useless heir,” he says",
+   "start": 12616,
+   "end": 12643
+  },
+  {
+   "fact": "Gustavsson 拔出银箭、变蝙蝠逃走；Aliz 对 Rebecca 说“He compelled you to kill yourself.”",
+   "anchor": "“He compelled you to kill yourself,” she says",
+   "start": 13817,
+   "end": 13862
+  },
+  {
+   "fact": "Rebecca 看到 Ada 房间窗口的剪影是 Penny；Penny 用弩对准她们开火。",
+   "anchor": "The woman who taught me how to survive in the shadows.",
+   "start": 14092,
+   "end": 14146
+  }
+ ]
+}
