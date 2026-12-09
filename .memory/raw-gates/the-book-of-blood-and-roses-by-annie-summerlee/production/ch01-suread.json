@@ -1,0 +1,61 @@
+{
+ "book": "the-book-of-blood-and-roses-by-annie-summerlee",
+ "chapter": "ch01",
+ "text": "notes/books/novels/the-book-of-blood-and-roses-by-annie-summerlee/text/ch01_prologue.txt",
+ "facts": [
+  {
+   "fact": "序章开场：叙述者被吸血鬼 Dame Danger 带进一间摆着玫瑰与棺材、点满蜡烛的房间，对方锁住她的眼睛让她先别动，自己翻找抽屉。",
+   "anchor": "She turns to lock her crimson eyes with mine. “Don’t move yet, darling,” she says.",
+   "start": 259,
+   "end": 341
+  },
+  {
+   "fact": "Dame Danger 的红眼能随意扭曲人类意志；她在楼下派对闻到叙述者的气味后立刻让他跟上来，仿佛赶时间、活不久似的。",
+   "anchor": "Her red eyes give her the ability to twist a human’s will however she pleases.",
+   "start": 388,
+   "end": 466
+  },
+  {
+   "fact": "叙述者的血型是 Type-S，极稀有，约每万人一个，仅凭气味就能让吃饱的吸血鬼重新口渴。",
+   "anchor": "My blood, Type-S, is extremely rare, only one in ten thousand humans are said to have it.",
+   "start": 1592,
+   "end": 1681
+  },
+  {
+   "fact": "Dame Danger 命令叙述者“Slit your throat”，叙述者拒绝动手，反而用对方递来的匕首割开她下巴，再以藏在胸衣里的木桩刺穿心脏，吸血鬼化作烟尘。",
+   "anchor": "“I’d rather not,” I say.",
+   "start": 2479,
+   "end": 2503
+  },
+  {
+   "fact": "叙述者通过耳环通讯器向监督人 Penny 报告任务“太简单”，Penny 催她离开，并责怪她从犯罪现场拿走匕首。",
+   "anchor": "“Just get out of there,” Penny, my supervisor, replies.",
+   "start": 3875,
+   "end": 3930
+  },
+  {
+   "fact": "Penny 的基地在伦敦以西一小时车程的废弃修道院，藏于森林半山；二战时大部分被炸毁，只剩食堂与三间窄卧室，Callisto 用作可容纳五名猎人的卫星基地，实际只驻她们两人。",
+   "anchor": "Penny’s base is in an abandoned convent an hour west of the city, halfway up a hill and hidden by a forest.",
+   "start": 4863,
+   "end": 4970
+  },
+  {
+   "fact": "四年前 Penny 招募叙述者时承诺：为我们工作，我就告诉你是谁杀了你父母；但只在“我准备好”时兑现，叙述者至今仍是最低级别 Cross。",
+   "anchor": "Work for us, and I’ll tell you who did it.",
+   "start": 6596,
+   "end": 6638
+  },
+  {
+   "fact": "Penny 给叙述者新身份 Cassie Smith——爱丁堡纺织分销公司继承人，并让她作为 Tynahine 大学首批人类学生去找 The Book of Blood and Roses，成功可升到 Penny 的级别 Stake 并得知父母之死的全部真相。",
+   "anchor": "“Cassie Smith,” Penny says. “Heiress to an Edinburgh-based textile-distribution company.”",
+   "start": 7425,
+   "end": 7514
+  },
+  {
+   "fact": "叙述者不愿回苏格兰：她记得十八岁站在格拉斯哥中央车站湿灰的月台上，那是父母死后她离开苏格兰的最后一天。",
+   "anchor": "I still remember being eighteen, standing on the damp and grey platform of Glasgow Central.",
+   "start": 9990,
+   "end": 10081
+  }
+ ]
+}
