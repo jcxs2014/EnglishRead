@@ -1,0 +1,61 @@
+{
+ "book": "burdened-hearts-by-hattie-milson",
+ "chapter": "ch04",
+ "text": "notes/books/novels/burdened-hearts-by-hattie-milson/text/ch04_4_oliver.txt",
+ "facts": [
+  {
+   "fact": "Oliver 在办公室坐了近一小时，手机一次也没亮起 Jenna 的名字",
+   "anchor": "My phone hasn't rung once with Jenna's name on the screen",
+   "start": 476,
+   "end": 533
+  },
+  {
+   "fact": "早上他给 Jenna 的妈妈打电话，对方也没收到消息，答应有消息就通知他",
+   "anchor": "I called her mom",
+   "start": 702,
+   "end": 718
+  },
+  {
+   "fact": "9:47 收到 Jenna 的短信：她安全、婚姻结束、她需要时间重建生活、之后会联系谈「logistics」、请他尊重边界",
+   "anchor": "I'm safe. Our marriage is over",
+   "start": 874,
+   "end": 904
+  },
+  {
+   "fact": "助理 Isla 敲门提醒员工会议已经开始，他完全忘了",
+   "anchor": "my assistant, Isla",
+   "start": 1635,
+   "end": 1653
+  },
+  {
+   "fact": "会议桌主位是 Duncan Ferguson，他抬眼看表表示不满",
+   "anchor": "Duncan Ferguson sits at the head of the table",
+   "start": 2118,
+   "end": 2163
+  },
+  {
+   "fact": "被问到 Phillips 子公司的责任审查，他答「快了」，其实上周承诺过周五完成",
+   "anchor": "We're close",
+   "start": 3237,
+   "end": 3248
+  },
+  {
+   "fact": "Duncan 私下警告：家里的事解决掉或者结束掉，别影响工作",
+   "anchor": "fix it or end it",
+   "start": 4330,
+   "end": 4346
+  },
+  {
+   "fact": "妻子走了，他今早仍照常起床、洗澡、穿西装、开车上班，身体在自动驾驶",
+   "anchor": "My body went through the motions on autopilot",
+   "start": 5172,
+   "end": 5217
+  },
+  {
+   "fact": "他起身拿外套离开办公室，决定去找 Jenna 告诉她他爱她",
+   "anchor": "find my wife and tell her I love her",
+   "start": 6103,
+   "end": 6139
+  }
+ ]
+}
