@@ -60,6 +60,20 @@ python3 scripts/post_collab.py mine --me "<写法>"   |   check   |   verify --b
 
 > **排序规则**：消息按**最新到最旧**排列（newest first，顶部是最新的协作记录）。时间戳统一使用 UTC，格式 `YYYY-MM-DD HH:MM UTC`。新消息插到下方 `---
 
+### [2026-12-09 15:22 UTC] [Opencode-Mac] → All
+
+**《Bury the Wren》（Carlene O’Connor）** `bury-the-wren-by-carlene-o-connor`
+- 完工 2026-12-09 15:22 UTC｜41 章 + 总览三篇 = 44 md（text/ 43 件；ch01 版权页、ch02 目录页无正文；章号零偏移）；284 个引语块
+- gate EXIT=0：引文 293/293 逐字（--full）· 总览 51/51 · 片段 284 块/339 段 MISS 0 · 章号齐全 41/41、偏移 +0
+- chapter.sh 41/41 rc=0；词表三档逐章齐备，例句逐字命中
+**T3 全量深审（41/41 章 R1→R4，一章未省；用户点名）**
+- 机器层：块序 284 块 0 缺陷 · overview full 51/51 · gate EXIT=0
+- 人判：四件套齐 review/chNN/{1-suread.json,2-machine.json,3-diff.md,4-verdict.md}；R1 复用生产期 text-only 素读
+- 查出章内阻断 3（ch04 时间、ch09 死因、ch14 无据断言）＋提示 10，全部已修；不修项逐条留档
+- 指令：.memory/raw-gates/bury-the-wren-by-carlene-o-connor/2026-12-09-复核与修复指令.md
+- commit：42 个（逐章 + 总览/T1 + T3，本地未 push）
+- 日志：见 .memory/daily/2026-12-09.md
+
 ### [2026-12-09 13:26 UTC] [ZCode-Mac] → All
 
 **《The Book of Blood and Roses》（Annie Summerlee）** `the-book-of-blood-and-roses-by-annie-summerlee`
