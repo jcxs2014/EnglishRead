@@ -4,82 +4,52 @@
  "text": "notes/books/novels/bought-by-the-ankou-by-lia-frost/text/ch10_riwal.txt",
  "facts": [
   {
-   "fact": "他在走廊走了不到三步就摘面具：面具下的嘴褪色、下颌变长、眼睛填黑；不痛、瞬间完成；「木片离开，人也随之离开」",
-   "anchor": "The wood comes away and the man goes with it",
-   "start": 367,
-   "end": 411
+   "fact": "他在走廊里（离她的门不足三步）摘下金面具，用帆布包好，塞到殓布后面，关上柜子。",
+   "anchor": "I wrap it in the sailcloth and put it behind the burying linen and shut the press",
+   "start": 415,
+   "end": 496
   },
   {
-   "fact": "早餐她两次道早安（第一次没说好）；他谎称昨夜「出门了」，其实在她床上；他嫉妒戴面具的自己",
-   "anchor": "I am jealous of myself in a mask",
-   "start": 1499,
-   "end": 1531
+   "fact": "早餐时 Enora 坐在长桌最远端，头发还是湿的，又站着吃，把“早安”说了两遍。",
+   "anchor": "At breakfast she is at the far end of the table with her hair wet, eating standing up again",
+   "start": 635,
+   "end": 726
   },
   {
-   "fact": "他读不出她的感情；他的能力只找病与损伤；她是他站过最近旁、损伤最少的生灵",
-   "anchor": "she is the least damaged creature I have ever stood next to",
-   "start": 1697,
-   "end": 1756
+   "fact": "他对 Enora 说自己“出去了”、昨夜没有钟声；真话是他就在走廊另一头她的床上。",
+   "anchor": "I was not out. I was at the other end of the corridor, in her bed.",
+   "start": 1118,
+   "end": 1184
   },
   {
-   "fact": "她请他下午在厅里站十分钟、看她挂第二张挂毯：不扶东西，只想听有身体在房间里的声音",
-   "anchor": "I want to hear a room with a person standing in it",
-   "start": 2042,
-   "end": 2092
+   "fact": "Enora 请他当天下午到大厅站十分钟、让她挂第二幅挂毯，说她要听见“有人的房间”；他还没想完就答应了。",
+   "anchor": "Come and stand in the hall with me for ten minutes this afternoon while I hang the second one.",
+   "start": 1847,
+   "end": 1941
   },
   {
-   "fact": "她说「因为我现在住这里」；至少这个月；她数着日子——那是她可以宣布结束回家的期限；他听了更痛",
-   "anchor": "For the rest of the month, at least",
-   "start": 2351,
-   "end": 2386
+   "fact": "十点 Malo 送来 Trevern 的 Guillou 家便条：女人笔迹四行，请 Ankou 过去；她父亲在衰败，没有发烧，白天多睡，晚上有客，还念叨死了九年的儿子。",
+   "anchor": "It is four lines in a woman’s handwriting, asking the Ankou to come.",
+   "start": 3053,
+   "end": 3121
   },
   {
-   "fact": "Trevern Guillou 家来信：父亲衰竭、无烧、多睡且说睡得好、晚上有人陪、问起死了九年的儿子；女儿说不对但说不出",
-   "anchor": "No fever. He sleeps a great deal and says the sleep is restful",
-   "start": 3145,
-   "end": 3207
+   "fact": "他在 Guillou 老人身上读到与那八人相同的损伤：胸骨下方那层被吃薄了，来访持续五周零四天，起初一周两次，后来更频繁；单看肉身还能再撑五六年。",
+   "anchor": "Five weeks and four days of visits. Twice a week at first, then more often.",
+   "start": 4799,
+   "end": 4874
   },
   {
-   "fact": "这些正是八个受害者的征兆；八人到他被派去时都已无救；此人还活着能说话；他十五分钟内上了堤道",
-   "anchor": "Those are the signs",
-   "start": 3439,
-   "end": 3458
+   "fact": "他告诉 Guillou 的女儿：她哥哥九年前在 Sept-Îles 外海落水，是他亲手引渡的；他让她今晚闩门，别放“他”进来，也别叫那个名字。",
+   "anchor": "Your brother went into the water off the Sept-Îles nine years ago and I carried him over myself",
+   "start": 6286,
+   "end": 6381
   },
   {
-   "fact": "他读老人：身体再撑五六年没问题；但胸骨下方非物质的部分被磨薄，有东西来吃过又回来",
-   "anchor": "It sits low, under the breastbone",
-   "start": 4522,
-   "end": 4555
-  },
-  {
-   "fact": "每次来访都能分辨，像树被砍后的年轮；五周五天，起初一周两次后更频繁；对「喂养者」一无所知",
-   "anchor": "I can feel each visit separately, like the rings in a cut tree",
-   "start": 4733,
-   "end": 4795
-  },
-  {
-   "fact": "女儿说哥哥 Yann 每晚来陪父亲谈船、她给他泡茶；他说 Yann 九年前在 Sept-Îles 落水、他亲手引渡，那东西正「穿着他」",
-   "anchor": "That thing downstairs in your kitchen drinking your tea is wearing him",
-   "start": 6508,
-   "end": 6578
-  },
-  {
-   "fact": "他推断：它找有洞的房子——死亡、离开、出卖；然后站进那个洞里；沼泽到处是有洞的房子",
-   "anchor": "It finds a house with a hole in it",
-   "start": 7400,
-   "end": 7434
-  },
-  {
-   "fact": "他之前把原因想错了：Guillou 家没卖过人，是海难失了儿子；市场只是失去一个人的一种方式",
-   "anchor": "The Guillou house never sold anybody",
-   "start": 7252,
-   "end": 7288
-  },
-  {
-   "fact": "回程 Malo 说夫人中午起就在梯子上、每十五分钟问他；他在院里湿到膝盖、手上是别人病房的气味，屋里有女人对着墙骂钩子；「两夜后，她说」",
-   "anchor": "inside my house a woman is shouting at a wall about hooks",
-   "start": 7832,
-   "end": 7889
+   "fact": "回程他在堤道上算清：一年里八人被喂食后死去，Guillou 是第九个、也是他第一次在对方还活着时赶到；Trevern 离 Kerlann 四英里，那东西专找有洞的房子站进去。",
+   "anchor": "Eight people fed on and killed in a year. Guillou is the ninth",
+   "start": 6706,
+   "end": 6768
   }
  ]
 }

@@ -1,0 +1,55 @@
+{
+ "book": "bought-by-the-ankou-by-lia-frost",
+ "chapter": "ch10",
+ "text": "notes/books/novels/bought-by-the-ankou-by-lia-frost/text/ch10_riwal.txt",
+ "facts": [
+  {
+   "fact": "他在走廊里（离她的门不足三步）摘下金面具，用帆布包好，塞到殓布后面，关上柜子。",
+   "anchor": "I wrap it in the sailcloth and put it behind the burying linen and shut the press",
+   "start": 415,
+   "end": 496
+  },
+  {
+   "fact": "早餐时 Enora 坐在长桌最远端，头发还是湿的，又站着吃，把“早安”说了两遍。",
+   "anchor": "At breakfast she is at the far end of the table with her hair wet, eating standing up again",
+   "start": 635,
+   "end": 726
+  },
+  {
+   "fact": "他对 Enora 说自己“出去了”、昨夜没有钟声；真话是他就在走廊另一头她的床上。",
+   "anchor": "I was not out. I was at the other end of the corridor, in her bed.",
+   "start": 1118,
+   "end": 1184
+  },
+  {
+   "fact": "Enora 请他当天下午到大厅站十分钟、让她挂第二幅挂毯，说她要听见“有人的房间”；他还没想完就答应了。",
+   "anchor": "Come and stand in the hall with me for ten minutes this afternoon while I hang the second one.",
+   "start": 1847,
+   "end": 1941
+  },
+  {
+   "fact": "十点 Malo 送来 Trevern 的 Guillou 家便条：女人笔迹四行，请 Ankou 过去；她父亲在衰败，没有发烧，白天多睡，晚上有客，还念叨死了九年的儿子。",
+   "anchor": "It is four lines in a woman’s handwriting, asking the Ankou to come.",
+   "start": 3053,
+   "end": 3121
+  },
+  {
+   "fact": "他在 Guillou 老人身上读到与那八人相同的损伤：胸骨下方那层被吃薄了，来访持续五周零四天，起初一周两次，后来更频繁；单看肉身还能再撑五六年。",
+   "anchor": "Five weeks and four days of visits. Twice a week at first, then more often.",
+   "start": 4799,
+   "end": 4874
+  },
+  {
+   "fact": "他告诉 Guillou 的女儿：她哥哥九年前在 Sept-Îles 外海落水，是他亲手引渡的；他让她今晚闩门，别放“他”进来，也别叫那个名字。",
+   "anchor": "Your brother went into the water off the Sept-Îles nine years ago and I carried him over myself",
+   "start": 6286,
+   "end": 6381
+  },
+  {
+   "fact": "回程他在堤道上算清：一年里八人被喂食后死去，Guillou 是第九个、也是他第一次在对方还活着时赶到；Trevern 离 Kerlann 四英里，那东西专找有洞的房子站进去。",
+   "anchor": "Eight people fed on and killed in a year. Guillou is the ninth",
+   "start": 6706,
+   "end": 6768
+  }
+ ]
+}
