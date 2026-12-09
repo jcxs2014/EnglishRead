@@ -93,7 +93,21 @@ modified: "2026-12-09"
 
 **读者视角提示**：这段她「never say out loud」，读者是唯一听众；它与她的实际决定形成双重动机，别只记住药费那一条。
 
-> **原句 9:** "My apprentice token. Bronze, the size of a thumbnail, struck by Corentin with my initial in it the year he took me in. It has lived in my work apron for fifteen years."
+> **原句 9:** "“Ask me at sunrise,” I say.
+>
+> He is quiet for a while.
+>
+> “All right.”"
+
+**中文理解**：她说：「日出再问我。」他沉默了一会儿。「好吧。」
+
+**关键词**：Ask me at sunrise / quiet for a while / All right
+
+**为什么这样写**：全章的决定句：她既不答应也不拒绝，把选择推到日出——这样她既能离开，又不必在夜里把话说死。三行都是短句，最后「All right」只有两个词，把争执停在这里。
+
+**读者视角提示**：ch12 他会一字不差地复述这句「She said, ask me at sunrise」，是她离开后他反复回想的原话。
+
+> **原句 10:** "My apprentice token. Bronze, the size of a thumbnail, struck by Corentin with my initial in it the year he took me in. It has lived in my work apron for fifteen years."
 
 **中文理解**：我的学徒铜牌。青铜的，拇指指甲大小，是 Corentin 收留我那年为我刻上名字首字母的。它在我的工作围裙里待了十五年。
 
@@ -103,7 +117,7 @@ modified: "2026-12-09"
 
 **读者视角提示**：铜牌在 ch03 开头被特意交代过（移进礼服口袋），不是新道具；它的丢失会在后文继续起作用。
 
-> **原句 10:** "Then I keep walking, because the chapter house comes for Anna at dawn, and I have to be on the block at ten."
+> **原句 11:** "Then I keep walking, because the chapter house comes for Anna at dawn, and I have to be on the block at ten."
 
 **中文理解**：然后我继续走，因为 chapter house 天亮就来取 Anna，而我十点必须站上拍卖台。
 

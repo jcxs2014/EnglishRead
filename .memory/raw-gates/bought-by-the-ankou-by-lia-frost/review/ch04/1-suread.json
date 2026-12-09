@@ -1,0 +1,55 @@
+{
+ "book": "bought-by-the-ankou-by-lia-frost",
+ "chapter": "ch04",
+ "text": "notes/books/novels/bought-by-the-ankou-by-lia-frost/text/ch04_enora.txt",
+ "facts": [
+  {
+   "fact": "他说他读过牌子，知道她是五十一号、十点整开卖。",
+   "anchor": "“I know,” he says. “Lot fifty-one, ten o’clock. I read the board.”",
+   "start": 1839,
+   "end": 1905
+  },
+  {
+   "fact": "她要他摘掉面具，他抬手停在她脸前，说别的都可以，这个不行。",
+   "anchor": "His hand comes up and stops short of my face. “Anything but that.”",
+   "start": 3208,
+   "end": 3274
+  },
+  {
+   "fact": "她听见自己开口，要他吻她。",
+   "anchor": "Instead I hear myself say, “Kiss me, then,”",
+   "start": 3309,
+   "end": 3352
+  },
+  {
+   "fact": "他提出让她当晚就跟他走，赶在会场关门前。",
+   "anchor": "Come with me tonight, before the hall shuts.",
+   "start": 9236,
+   "end": 9280
+  },
+  {
+   "fact": "她算清代价：没有买卖就没有份子钱、没有医生骑马去铸钟厂，Corentin 会在冬天死在那把椅子上。",
+   "anchor": "No sale, no lot share, no physicians riding out to the foundry",
+   "start": 9697,
+   "end": 9759
+  },
+  {
+   "fact": "她回答：日出时再问他。",
+   "anchor": "“Ask me at sunrise,” I say.",
+   "start": 10275,
+   "end": 10302
+  },
+  {
+   "fact": "她把手指搭到金面具边缘，最后把手收了回来。",
+   "anchor": "I get my fingers to the edge of it.",
+   "start": 10600,
+   "end": 10635
+  },
+  {
+   "fact": "她的学徒铜牌在围裙里放了十五年，只为这一夜挪了口袋；回程她摸到口袋空了。",
+   "anchor": "It has lived in my work apron for fifteen years. I moved it for one night.",
+   "start": 12140,
+   "end": 12214
+  }
+ ]
+}
