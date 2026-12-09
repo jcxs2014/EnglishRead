@@ -53,25 +53,25 @@ modified: "2026-12-09"
 
 **读者视角提示**：两条路的区别要记清：神庙是「检测—匹配—被拥有」，市场是「付费—拍卖—自己选」。女主角 Enora 属于后一条路。
 
-> **原句 5:** "Monsters bid, but in the end, it is the bride’s choice."
+> **原句 5:** "Monsters bid, but in the end, it is the bride’s choice. Will she go with the highest bidder, or will she choose the less monstrous?"
 
-**中文理解**：怪物们出价，但最终由新娘来选择。
+**中文理解**：怪物们出价，但最终由新娘来选择。她会跟出价最高的人走，还是会选那个不那么像怪物的？
 
-**关键词**：Monsters bid / the bride’s choice
+**关键词**：Monsters bid / the bride’s choice / highest bidder / less monstrous
 
-**为什么这样写**：全书题眼，一句话把「拍卖」的主动权翻了过来。前半句让怪物竞价，后半句把决定权交给被拍卖的女人——买与卖的市场逻辑被保留，但最后一票不在出价最高者手里。这个转折既解释了书名「Bought by the Ankou」（被安库买下），也预告了后文的感情线：选择权在新娘，追求者必须争取她。
+**为什么这样写**：全书题眼，一句话把「拍卖」的主动权翻了过来。前半句让怪物竞价，后半句把决定权交给被拍卖的女人——买与卖的市场逻辑被保留，但最后一票不在出价最高者手里。这个转折既解释了书名「Bought by the Ankou」（被安库买下），也预告了后文的感情线：选择权在新娘，追求者必须争取她。后半句的二选一把「钱」与「恐惧」放在天平两端——没有「不怪物」的选项，只有「没那么怪物」。
 
 **读者视角提示**：「in the end」是限定条件——过程仍由怪物主导，新娘只在最后拍板。别把这句话读成市场是公平的，它只是给了新娘一次说不的机会。
 
-> **原句 6:** "Will she go with the highest bidder, or will she choose the less monstrous? This is Alia Terra. Their world, more than ours."
+> **原句 6:** "This is Alia Terra. Their world, more than ours."
 
-**中文理解**：她会跟出价最高的人走，还是会选那个不那么像怪物的？这就是 Alia Terra。他们的世界，甚于我们的世界。
+**中文理解**：这就是 Alia Terra。他们的世界，甚于我们的世界。
 
-**关键词**：highest bidder / less monstrous / Their world, more than ours
+**关键词**：This is Alia Terra / Their world, more than ours
 
-**为什么这样写**：用一个二选一的反问把读者拉进新娘的位置——「highest bidder」对「less monstrous」，钱与恐惧被放在天平两端。「less monstrous」这个比较级很刻薄：没有「不怪物」的选项，只有「没那么怪物」。「Their world, more than ours」一句把叙述视角从人类的 we 滑到怪物的 their，等于承认这个世界已经不属于人类。
+**为什么这样写**：收尾句把叙述视角从人类的 we 滑到怪物的 their，等于承认这个世界已经不属于人类；「more than ours」是全书对 Alia Terra 的最终定性——它比我们的世界更真实、也更不留情。
 
-**读者视角提示**：末句的「theirs」指怪物。全书的情感张力就建立在「她会选钱还是选不那么可怕的那个」这个问题上；读后文时留意 Enora 的选择标准。
+**读者视角提示**：末句的「theirs」指怪物；「more than ours」把整个世界的归属判给怪物，也为后文「他们的世界」定调。
 
 ## 本章词汇
 ### ⭐⭐⭐ 高级

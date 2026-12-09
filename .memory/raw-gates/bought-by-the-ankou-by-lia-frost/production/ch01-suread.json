@@ -4,46 +4,52 @@
  "text": "notes/books/novels/bought-by-the-ankou-by-lia-frost/text/ch01_welcome_to_the_bride_market_monsters_bid.txt",
  "facts": [
   {
-   "fact": "开篇设定：无人记得 Shift 之前的世界，那是数千年前的事，全部失传遗忘",
-   "anchor": "No one remembers the world before the Shift",
+   "fact": "无人记得 Shift 之前的世界；那是数千年前的事，全部失传、被遗忘。",
+   "anchor": "No one remembers the world before the Shift.",
    "start": 280,
-   "end": 323
+   "end": 324
   },
   {
-   "fact": "本书是 Arranged Monster Mates 的衍生系列，回到 Alia Terra 世界观",
-   "anchor": "This is a spin-off series to Arranged Monster Mates",
-   "start": 68,
-   "end": 119
+   "fact": "科学家与史学家说 Shift 之前世界更好、更明亮，地球属于人类，有自豪的国家与繁忙的城市，技术处于顶峰。",
+   "anchor": "There were proud countries and bustling cities, and technology was at its peak.",
+   "start": 495,
+   "end": 574
   },
   {
-   "fact": "今日 Alia Terra 被随意分割成领地，有城墙城市，穷人住在边缘勉强生存",
-   "anchor": "The land haphazardly divided into territories",
-   "start": 733,
-   "end": 778
+   "fact": "关于 Shift 之前的 Alia Terra，没有证据、没有文字、没有图片。",
+   "anchor": "There is no proof, no written texts, no pictures of Alia Terra before the Shift.",
+   "start": 609,
+   "end": 689
   },
   {
-   "fact": "年轻少女可在神庙做 DNA 检测，与怪物配对；被怪物拥有常是女人自救或让家人不挨饿的唯一办法",
-   "anchor": "The temples where young maidens can take a DNA test",
+   "fact": "土地被随意分成领地，城市筑墙，穷人住在边缘，勉强存活。",
+   "anchor": "the walled cities, the poor living on the fringes, barely surviving",
+   "start": 780,
+   "end": 847
+  },
+  {
+   "fact": "年轻少女可在神庙做 DNA 检测，被匹配给一个怪物。",
+   "anchor": "The temples where young maidens can take a DNA test and be matched to one of them.",
    "start": 867,
-   "end": 918
+   "end": 949
   },
   {
-   "fact": "非少女或血统无匹配者另有一条路：新娘市场",
-   "anchor": "But for women who are not maidens, or whose blood never found a match, there is another path",
-   "start": 1067,
-   "end": 1159
+   "fact": "被怪物占有，常常是女人拯救自己或让家人不挨饿的唯一办法。",
+   "anchor": "Being owned by a monster is often the only way a woman can save herself",
+   "start": 950,
+   "end": 1021
   },
   {
-   "fact": "女人付一小笔钱进入公开拍卖；怪物出价，但最终由新娘选择最高价者或较不骇人的那个",
-   "anchor": "Monsters bid, but in the end, it is the bride’s choice",
-   "start": 1260,
-   "end": 1314
+   "fact": "不是少女、或血液从未匹配的女人另有一条路：新娘市场给出一次绝望的机会。",
+   "anchor": "The bride market offers a desperate chance.",
+   "start": 1161,
+   "end": 1204
   },
   {
-   "fact": "收束句：这是 Alia Terra，他们的世界，甚于我们的世界",
-   "anchor": "This is Alia Terra. Their world, more than ours",
-   "start": 1394,
-   "end": 1441
+   "fact": "女人付一小笔钱进入公开拍卖，怪物出价，但最终由新娘选择。",
+   "anchor": "women pay a small sum to enter a public auction. Monsters bid",
+   "start": 1211,
+   "end": 1272
   }
  ]
 }
