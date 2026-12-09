@@ -4,106 +4,52 @@
  "text": "notes/books/novels/bought-by-the-ankou-by-lia-frost/text/ch16_enora.txt",
  "facts": [
   {
-   "fact": "Enora 冲进门；Katell 举灯；她只说「是他，Ankou，我的人，我挑的」；她要 Katell 在他进来后闩门、先别问原因",
-   "anchor": "Keeping something worse out of this house",
-   "start": 589,
-   "end": 630
+   "fact": "Enora 在过道对 Katell 说门外是她自己挑的 Ankou，并问 Corentin 在哪。",
+   "anchor": "It’s him. The Ankou. He’s mine, I picked him, I’ll explain.",
+   "start": 400,
+   "end": 459
   },
   {
-   "fact": "Corentin 坐在火边椅子上，膝上盖毯，颜色像炉灰；手像别人的手；脸瘦回骨头",
-   "anchor": "he is the color of the ash in the grate",
-   "start": 1067,
-   "end": 1106
+   "fact": "Enora 要 Katell 在 Ankou 进屋后把门闩上，并要她见到 Corentin 前别问原因。",
+   "anchor": "I need you to bar the door behind him when he’s in",
+   "start": 640,
+   "end": 690
   },
   {
-   "fact": "他醒来：「她来了」；她说「我在」；他说她本周来过两次都没喝汤；很高兴",
-   "anchor": "You’ve been and gone twice this week",
-   "start": 1683,
-   "end": 1719
+   "fact": "Riwal 请求 Corentin 允许他把双手放上去做检读。",
+   "anchor": "I would like to put my hands on you.",
+   "start": 2786,
+   "end": 2822
   },
   {
-   "fact": "她介绍 Riwal 是丈夫；Corentin 像看一件没用过的工具那样打量他，只说「安静的那个」；并说母亲用这词骂他别在岸边玩，六十一岁才知道这是份工作",
-   "anchor": "The quiet one",
-   "start": 2516,
-   "end": 2529
-  },
-  {
-   "fact": "Riwal 请求把手放他身上；Corentin 说三个医生都摸过，你不会更差；手臂发抖地抬起来",
-   "anchor": "put my hands on you",
-   "start": 2802,
-   "end": 2821
-  },
-  {
-   "fact": "Riwal 直言：从四月起有东西穿着你爱的人的脸在喂养你；不是病；医生只治可检查的身体；伤在更深处",
-   "anchor": "You have been fed on since April",
+   "fact": "Riwal 说 Corentin 自四月起被一个戴着所爱之人面孔的东西吸食，那不是病。",
+   "anchor": "You have been fed on since April by something that wears the faces of people you love.",
    "start": 3546,
-   "end": 3578
+   "end": 3632
   },
   {
-   "fact": "他补一句：它昨夜就在这里",
-   "anchor": "It was here last night",
-   "start": 3759,
-   "end": 3781
+   "fact": "Corentin 说自己花了六十一年才明白 Ankou 是个职业。",
+   "anchor": "I have been sixty-one years finding out it was a job.",
+   "start": 2691,
+   "end": 2744
   },
   {
-   "fact": "Corentin 说 Maela 四月坐在这里、说担心熔炉；Riwal 答是",
-   "anchor": "Maela,” he says. “In April",
-   "start": 3831,
-   "end": 3857
+   "fact": "Corentin 承认 Katell 黄昏走后，他每次听见敲门都喊 Nora 进来，且每次都高兴。",
+   "anchor": "I’d hear the knock and I’d say come in, Nora, and I was glad every time.",
+   "start": 4303,
+   "end": 4375
   },
   {
-   "fact": "Corentin 自己推出：最近几周它一直假装是 Nora；他说「我把它叫进来的」——Katell 黄昏回家，他听见敲门就说进来吧 Nora，每次都高兴",
-   "anchor": "It’s been pretending to be you",
-   "start": 4131,
-   "end": 4161
+   "fact": "Enora 翻墙去向 Yannick 借狗，Yannick 一言不发把拴着绳的狗交给她。",
+   "anchor": "Then he goes in and comes out with the dogs on a rope and hands me the rope without a word",
+   "start": 5831,
+   "end": 5921
   },
   {
-   "fact": "他问能不能治好；Riwal 说能止住源头，但不知道止住后你是什么样，从没见过有人活过这一关",
-   "anchor": "I can stop what is doing it",
-   "start": 4581,
-   "end": 4608
-  },
-  {
-   "fact": "Katell 挡在门口说「你是她挑的那个」；「我会挑玻璃匠」；Riwal 说「我也会」",
-   "anchor": "I’d have picked the glassmaker",
-   "start": 5090,
-   "end": 5120
-  },
-  {
-   "fact": "Katell 说「骑了这么远，你得喝点热的」，去烧水——这就是她处理人的方式",
-   "anchor": "that is how Katell decides to deal with somebody",
-   "start": 5305,
-   "end": 5353
-  },
-  {
-   "fact": "她翻墙去 Yannick 家借两条狗（一条没用也胜过没有）；Yannick 看墙那边的 Riwal，一句话不问，递绳，回去闩门",
-   "anchor": "I need the dogs",
-   "start": 5658,
-   "end": 5673
-  },
-  {
-   "fact": "她给 Corentin 喂汤，他含着勺子睡着；她坐地板握他的手，门闩上、两条狗在院、Ankou 在屋檐下；「这房子我从没听过这种声音」",
-   "anchor": "It has never once in my life sounded like this",
-   "start": 6658,
-   "end": 6704
-  },
-  {
-   "fact": "她说：它昨夜就在这里，坐我坐的位置、顶着我的脸，而你在你自己桌边说不会牵马；「你选了我而不是他，而它就在这里吃他」",
-   "anchor": "You chose me over him",
-   "start": 7150,
-   "end": 7171
-  },
-  {
-   "fact": "她说不确定自己会不会做同样选择；知道他为什么、不记恨，但仍然生气；要他说一次听她说完",
-   "anchor": "I needed you to hear me say that once",
-   "start": 7521,
-   "end": 7558
-  },
-  {
-   "fact": "他站门口不进来也不走；她坐地板握将死者的手；两人都不睡；没有东西来敲门",
-   "anchor": "nothing comes to the door",
-   "start": 7772,
-   "end": 7797
+   "fact": "Katell 对 Riwal 说骑了那么远该喝点热的，随即去烧水。",
+   "anchor": "You’ll be wanting something hot to drink, after that ride,",
+   "start": 5210,
+   "end": 5268
   }
  ]
 }

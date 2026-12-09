@@ -1,0 +1,55 @@
+{
+ "book": "bought-by-the-ankou-by-lia-frost",
+ "chapter": "ch16",
+ "text": "notes/books/novels/bought-by-the-ankou-by-lia-frost/text/ch16_enora.txt",
+ "facts": [
+  {
+   "fact": "Enora 在过道对 Katell 说门外是她自己挑的 Ankou，并问 Corentin 在哪。",
+   "anchor": "It’s him. The Ankou. He’s mine, I picked him, I’ll explain.",
+   "start": 400,
+   "end": 459
+  },
+  {
+   "fact": "Enora 要 Katell 在 Ankou 进屋后把门闩上，并要她见到 Corentin 前别问原因。",
+   "anchor": "I need you to bar the door behind him when he’s in",
+   "start": 640,
+   "end": 690
+  },
+  {
+   "fact": "Riwal 请求 Corentin 允许他把双手放上去做检读。",
+   "anchor": "I would like to put my hands on you.",
+   "start": 2786,
+   "end": 2822
+  },
+  {
+   "fact": "Riwal 说 Corentin 自四月起被一个戴着所爱之人面孔的东西吸食，那不是病。",
+   "anchor": "You have been fed on since April by something that wears the faces of people you love.",
+   "start": 3546,
+   "end": 3632
+  },
+  {
+   "fact": "Corentin 说自己花了六十一年才明白 Ankou 是个职业。",
+   "anchor": "I have been sixty-one years finding out it was a job.",
+   "start": 2691,
+   "end": 2744
+  },
+  {
+   "fact": "Corentin 承认 Katell 黄昏走后，他每次听见敲门都喊 Nora 进来，且每次都高兴。",
+   "anchor": "I’d hear the knock and I’d say come in, Nora, and I was glad every time.",
+   "start": 4303,
+   "end": 4375
+  },
+  {
+   "fact": "Enora 翻墙去向 Yannick 借狗，Yannick 一言不发把拴着绳的狗交给她。",
+   "anchor": "Then he goes in and comes out with the dogs on a rope and hands me the rope without a word",
+   "start": 5831,
+   "end": 5921
+  },
+  {
+   "fact": "Katell 对 Riwal 说骑了那么远该喝点热的，随即去烧水。",
+   "anchor": "You’ll be wanting something hot to drink, after that ride,",
+   "start": 5210,
+   "end": 5268
+  }
+ ]
+}
