@@ -1,0 +1,61 @@
+{
+ "book": "burdened-hearts-by-hattie-milson",
+ "chapter": "ch02",
+ "text": "notes/books/novels/burdened-hearts-by-hattie-milson/text/ch02_2_oliver.txt",
+ "facts": [
+  {
+   "fact": "Oliver 挂断电话回身，Jenna 已经不在厨房，他握着发热的手机等了两拍",
+   "anchor": "For two beats, I stand with my phone still warm in my hand",
+   "start": 129,
+   "end": 187
+  },
+  {
+   "fact": "他承认自己这些天对她的话只是「隔着一层噪音」听见，因为那通电话更重要",
+   "anchor": "the way I hear most things these days, distantly",
+   "start": 325,
+   "end": 373
+  },
+  {
+   "fact": "蜡烛快烧尽，他才发现她的盘子一口没动——她一直在等他从手机上抬头",
+   "anchor": "her plate is untouched. She didn't take a single bite",
+   "start": 934,
+   "end": 987
+  },
+  {
+   "fact": "车道上只剩他的黑色 BMW，她的蓝色 Mini 不见了，他愣了很久才接受",
+   "anchor": "The driveway is empty except for my black BMW. Her blue Mini is gone.",
+   "start": 1408,
+   "end": 1477
+  },
+  {
+   "fact": "他以为电话只有五分钟，查通话记录却是十二分钟（Jenna 的「五分钟」由此变成反讽）",
+   "anchor": "Twelve minutes.",
+   "start": 1843,
+   "end": 1858
+  },
+  {
+   "fact": "他们在明尼阿波利斯住了七年，他叫不出她在本地任何一个朋友的名字",
+   "anchor": "we’ve been in Minneapolis for seven years, and I don’t know who her friends are here",
+   "start": 2390,
+   "end": 2474
+  },
+  {
+   "fact": "他收拾餐桌，脏盘子拿在手上却找不到洗碗机——这些事一直是 Jenna 在做",
+   "anchor": "with no idea where the dishwasher is",
+   "start": 5717,
+   "end": 5753
+  },
+  {
+   "fact": "他在衣帽间摸她的衣服，闻到熟悉的玫瑰香水味，喉咙发紧",
+   "anchor": "the faint scent of her rose perfume",
+   "start": 7436,
+   "end": 7471
+  },
+  {
+   "fact": "他反复对自己说她会回来、她爱他，以此撑过这个夜晚",
+   "anchor": "She’ll come back. She loves me, and I love her.",
+   "start": 8322,
+   "end": 8369
+  }
+ ]
+}
