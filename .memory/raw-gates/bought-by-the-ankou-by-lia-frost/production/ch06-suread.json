@@ -4,88 +4,52 @@
  "text": "notes/books/novels/bought-by-the-ankou-by-lia-frost/text/ch06_riwal.txt",
  "facts": [
   {
-   "fact": "Riwal POV：登记处门关上时她的手仍在他手里，是暖的；他从未向人渴求过这个，此刻不放",
-   "anchor": "Her hand is still in mine when the registrar’s door shuts",
-   "start": 19,
-   "end": 76
+   "fact": "登记员按六百一十二金币过秤结算，行抽十二分之一，新娘得四十九，余五百一十二。",
+   "anchor": "“Six hundred and twelve, weighed,” she says. “House commission at one twelfth.",
+   "start": 391,
+   "end": 469
   },
   {
-   "fact": "结算室在鱼秤后面，不是为他建的：石头、桌子、三把给人坐的椅子；登记员是拇指沾墨的小个子女人",
-   "anchor": "The settlement room is behind the fish scales and it is not built for me",
-   "start": 171,
-   "end": 243
+   "fact": "登记员写下两边各二百五十六：一半给城里 Third Well 的 Order 用于医生，一半给 Morlac 外的铸钟厂、进她师傅的手。",
+   "anchor": "“Two hundred and fifty-six to each.”",
+   "start": 1214,
+   "end": 1250
   },
   {
-   "fact": "账目：六百一十二称重，行里抽十二分之一，四十九给新娘本人，余五百一十二",
-   "anchor": "Forty-nine gold. The remainder is five hundred and twelve",
-   "start": 544,
-   "end": 601
+   "fact": "婚约三十天，到九月十四日午夜为止，任何一方可当着见证人对另一方说结束，新娘保留自己那份。",
+   "anchor": "Until midnight at the end of the fourteenth of September",
+   "start": 1711,
+   "end": 1767
   },
   {
-   "fact": "余款一半给城中 Third Well 修会（用于医者，不是礼拜堂），一半给 Morlac 外的铸钟坊、交到她师傅手里",
-   "anchor": "half to the Order of the Third Well in the city, for the physicians and not the chapel",
-   "start": 1054,
-   "end": 1140
+   "fact": "他说自己四百年来把脱离躯体的灵魂送过去，不能挑时辰、不能拒绝。",
+   "anchor": "I have done it for four hundred years.",
+   "start": 2914,
+   "end": 2952
   },
   {
-   "fact": "他让登记员把拍卖登记册副本随周四信差送到 Kerlann",
-   "anchor": "Send a copy to Kerlann with the Thursday carrier",
-   "start": 1589,
-   "end": 1637
+   "fact": "她签了字，手在抖，字迹仍端正。",
+   "anchor": "She signs. Her hand shakes and the letters come out fine anyway.",
+   "start": 3860,
+   "end": 3924
   },
   {
-   "fact": "三十个整日：到九月十四日午夜为止，任一方可在见证人前说婚姻结束，无需理由，新娘保留她那分",
-   "anchor": "Thirty clear days",
-   "start": 1692,
-   "end": 1709
-  },
-  {
-   "fact": "他自述：灵魂脱离时由他引渡，做了四百年；不挑选时辰、不制造死亡、不能拒绝",
-   "anchor": "When a soul comes loose, I carry it over",
-   "start": 2872,
-   "end": 2912
-  },
-  {
-   "fact": "钱是沼泽城镇付的、死者嘴里含的过路钱；他带走灵魂时取走",
-   "anchor": "The fen towns pay me in the coin they put in the mouths of their dead",
-   "start": 3069,
-   "end": 3138
-  },
-  {
-   "fact": "他警告：他被召随时出门、夜里更多，回来时是冷的；她将独自住在沼泽深处四英里的房子里，管家是 Malo",
-   "anchor": "You will be alone in a house four miles into the fen, with Malo",
-   "start": 3361,
-   "end": 3424
-  },
-  {
-   "fact": "她说「我本来在你开口前就会签」，他讲的那些对她没多少是新的；她签了，手抖但字迹完好",
-   "anchor": "I’m going to sign it",
-   "start": 3733,
-   "end": 3753
-  },
-  {
-   "fact": "他看见她双手掌上一道道红肿的勒痕（昨日绳伤），一处破了、处理得不好；昨夜没看见，因为他没看她的手",
-   "anchor": "two red weals across both",
-   "start": 4136,
-   "end": 4161
-  },
-  {
-   "fact": "他把手帕叠进伤得较重的那只手里，手帕是冷的，她轻哼一声但没有还给他",
-   "anchor": "I fold my handkerchief into the worse one",
+   "fact": "她掌上两道红肿的勒痕，一道破了、处理得不好；他用手帕包住严重的那只。",
+   "anchor": "I fold my handkerchief into the worse one and close her fingers on it.",
    "start": 4385,
-   "end": 4426
+   "end": 4455
   },
   {
-   "fact": "她问「昨夜是你吗」；他答「不是」，用桌上那种不扩散的声音；她听出来了，却让他保留这个谎",
-   "anchor": "I watch her hear it, and I watch her let me have the lie",
-   "start": 5385,
-   "end": 5441
+   "fact": "她问昨晚是不是他，他答「不」，用的是桌上那种平、低、不传远的嗓音。",
+   "anchor": "It comes out in the voice from the table. Flat, low, no carry.",
+   "start": 5308,
+   "end": 5370
   },
   {
-   "fact": "她的学徒铜牌在他外套里、贴胸，自凌晨四点起；他在她裙子放过的地板上找到，昨夜已从她与柱边少女的对话知道她的名字",
-   "anchor": "Her token is in my coat",
-   "start": 5926,
-   "end": 5949
+   "fact": "她的学徒铜牌一直在他外套里贴胸放着，从凌晨四点起。",
+   "anchor": "where it has been since four o’clock this morning",
+   "start": 5969,
+   "end": 6018
   }
  ]
 }

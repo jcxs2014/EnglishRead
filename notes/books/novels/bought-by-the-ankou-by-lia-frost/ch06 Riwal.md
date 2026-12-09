@@ -13,7 +13,27 @@ modified: "2026-12-09"
 - **叙事手法**：全章用 Riwal 的听觉写人——他听 Enora 如何听声音；坦白与谎言都用「声音是否扩散」来验证，与前三章的女性视角形成镜像。
 
 ## 精读
-> **原句 1:** "When a soul comes loose, I carry it over. I have done it for four hundred years. That is all my work is."
+> **原句 1:** "“Six hundred and twelve, weighed,” she says. “House commission at one twelfth. Lot share to the bride, on the day, in her own hand.”"
+
+**中文理解**：「六百一十二，过秤了。」她说，「行里抽十二分之一。新娘那份当天亲手交给她。」
+
+**关键词**：Six hundred and twelve / one twelfth / Lot share
+
+**为什么这样写**：开场先把钱点清：成交价、抽成、新娘份额一次报完。三句全是行话，没有一句情绪，先把这场婚姻钉在账本上，再让后面的坦白显得更重。
+
+**读者视角提示**：余款五百一十二，随后分成两个二百五十六（一半给 Order 的医者，一半给铸坊）。
+
+> **原句 2:** "“Thirty clear days. Until midnight at the end of the fourteenth of September, either of you may say the marriage is ended. Say it to the other before a witness and send word to this office. No cause needed. The bride keeps her share. After that, the house pays out, and Morlac requires both signatures.”"
+
+**中文理解**：「三十个整日。到九月十四日午夜为止，你们任何一方都可以说婚姻结束。当着见证人对另一方说，再通知本处。不需要理由。新娘保留她那分。之后行里付款，Morlac 要双方签名。」
+
+**关键词**：Thirty clear days / fourteenth of September / before a witness / No cause needed / keeps her share / both signatures
+
+**为什么这样写**：全书倒计时的法源：三十天、九月十四日午夜、见证人，以及「不需要理由」「新娘保留她那分」「双方签名」三条执行细则。六句都是程序语言，却决定了后面每一次「走或留」的选择。
+
+**读者视角提示**：这条规则在 ch11（她要求三天）、ch18（计划）、ch23（期限过去）反复出现。
+
+> **原句 3:** "When a soul comes loose, I carry it over. I have done it for four hundred years. That is all my work is."
 
 **中文理解**：当灵魂松动脱离时，我把它引渡过去。我做了四百年。我的工作就这些。
 
@@ -23,7 +43,7 @@ modified: "2026-12-09"
 
 **读者视角提示**：注意他说的是「carry it over」，不是「kill」；他不制造死亡，只负责搬运。后文所有关于他「带来死亡」的指控都要按这条修正。
 
-> **原句 2:** "I am called out at every hour, and at night more than in daylight. When I am called I go, and I come back cold. You will be alone in a house four miles into the fen, with Malo, who keeps it, and with the thing everyone in Morlac just stepped away from."
+> **原句 4:** "I am called out at every hour, and at night more than in daylight. When I am called I go, and I come back cold. You will be alone in a house four miles into the fen, with Malo, who keeps it, and with the thing everyone in Morlac just stepped away from."
 
 **中文理解**：我每个时辰都可能被叫走，夜里比白天多。被叫就得去，回来时是冷的。你会独自待在一栋沼泽深处四英里外的房子里，管家是 Malo，还要和整个 Morlac 刚刚让开避开的那个东西住在一起。
 
@@ -33,7 +53,7 @@ modified: "2026-12-09"
 
 **读者视角提示**：Malo 是管家，后文会出现；「four miles into the fen」是 Kerlann 的位置，与拍卖登记册寄送的地址一致。
 
-> **原句 3:** "“I’m going to sign it,” she says. “I’d have signed it before you started talking. You’ve no idea how little of that was new.”"
+> **原句 5:** "“I’m going to sign it,” she says. “I’d have signed it before you started talking. You’ve no idea how little of that was new.”"
 
 **中文理解**：「我要签了。」她说，「你开口之前我就会签。你根本不知道你说的那些有多少是新的。」
 
@@ -43,7 +63,7 @@ modified: "2026-12-09"
 
 **读者视角提示**：她「知道」的来源包括本地传说与市场见闻，不是亲眼见过；她此时还不知道他就是昨夜的人（下文才问）。
 
-> **原句 4:** "When she puts the pen down I see what something did to her palms yesterday, two red weals across both, one of them broken open and cleaned badly, and I did not see them last night, because I was not looking at her hands."
+> **原句 6:** "When she puts the pen down I see what something did to her palms yesterday, two red weals across both, one of them broken open and cleaned badly, and I did not see them last night, because I was not looking at her hands."
 
 **中文理解**：她放下笔时，我看见昨天有什么东西在她两手掌上留下的伤：两手各有一道红肿的勒痕，其中一道破了，处理得很糟。昨夜我没看见，因为我没有看她的手。
 
@@ -53,7 +73,9 @@ modified: "2026-12-09"
 
 **读者视角提示**：这两道伤来自她拉绞盘吊钟（ch02），不是新伤；后文他用手帕处理的是「较重的那只」，本段未引。
 
-> **原句 5:** "I watch her hear it, and I watch her let me have the lie. I am ashamed. I would tell it again tomorrow to keep her one more day, and that is worse."
+> **原句 7:** "I watch her hear it, and I watch her let me have the lie.
+>
+> I am ashamed. I would tell it again tomorrow to keep her one more day, and that is worse."
 
 **中文理解**：我看着她听见那句话，也看着她让我保留这个谎。我羞愧。明天我还会再说一次，只为多留她一天——而这更糟。
 
@@ -63,7 +85,7 @@ modified: "2026-12-09"
 
 **读者视角提示**：他回答的是「Was that you last night?」，说的是「No」；本章没有引他的「No」，只引她的反应——这个留白让谎言更响。
 
-> **原句 6:** "Her token is in my coat, against my chest, where it has been since four o’clock this morning.
+> **原句 8:** "Her token is in my coat, against my chest, where it has been since four o’clock this morning.
 >
 >
 > I found it on the floor where her dress had been, when I woke and she was gone. I had her name from the night before; she said it to the girl by the pillar."
@@ -78,13 +100,13 @@ modified: "2026-12-09"
 
 **读者视角提示**：Enora 此时还不知道铜牌在他身上；这个秘密与「昨夜是你吗」的谎叠在一起，构成后文的双重隐瞒。
 
-> **原句 7:** "I take her out through the fish market. I did not come to Morlac expecting to leave with a wife and a bag, so I hire a carrier’s cart at the harbor end and tie the grey behind it, and behind us the hall goes back to what it was doing, and somewhere out in the fen somebody is overdue, and I cannot make myself care."
+> **原句 9:** "I take her out through the fish market. I did not come to Morlac expecting to leave with a wife and a bag, so I hire a carrier’s cart at the harbor end and tie the grey behind it, and behind us the hall goes back to what it was doing, and somewhere out in the fen somebody is overdue, and I cannot make myself care."
 
 **中文理解**：我带她穿过鱼市。我来 Morlac 时并没打算带着一个妻子和一个袋子离开，所以我在港口尽头雇了一辆运货马车，把灰马系在后面；我们身后，大厅恢复它原本的营生，而沼泽某处有人已经过了该被接走的时候——我却没法让自己在意。
 
 **关键词**：a wife and a bag / carrier’s cart / the hall goes back / somebody is overdue / cannot make myself care
 
-**为什么这样写**：收尾用三组对照：他来时的目的（买登记册）与离开时的所得（妻子和袋子）、大厅恢复日常与她被带走、沼泽里逾期未接的灵魂与他的不在意。最后半句是全章最人性的部分——死神第一次失职，原因是她。他没有为此辩解，只陈述「cannot」。
+**为什么这样写**：收尾用三组对照：他来时的预期（一个人来）与离开时的所得（妻子和袋子）、大厅恢复日常与她被带走、沼泽里逾期未接的灵魂与他的不在意。最后半句是全章最人性的部分——死神第一次失职，原因是她。他没有为此辩解，只陈述「cannot」。
 
 **读者视角提示**：「somebody is overdue」暗示有灵魂正等着他引渡；这个失职会在后文变成实际后果，别当成抒情。
 
