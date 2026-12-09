@@ -145,7 +145,7 @@ modified: "2026-12-09"
 
 **读者视角提示**：这个 offer 之后可能再出现；如果她走投无路，会不会回头找 Julia？
 
-> **原句 14:** "“It was three weeks after graduation. I was eighteen,” she starts... “They hijacked the train. No one panicked. They must have compelled us to stay calm, though I don’t remember that.”"
+> **原句 14:** "“It was three weeks after graduation. I was eighteen,” she starts, turning the pages of her sketchbook until she stops on the drawing of the Tube I saw a while back. “I was going to meet my parents in Trafalgar Square. But the train didn’t stop. I honestly don’t know how they did it, exactly. “They hijacked the train. No one panicked. They must have compelled us to stay calm, though I don’t remember that.”"
 
 **中文理解**：「那是毕业三周后，我十八岁。」她开始讲，「他们劫持了火车。没人惊慌——他们一定 compelled 我们保持冷静，虽然我不记得。」
 

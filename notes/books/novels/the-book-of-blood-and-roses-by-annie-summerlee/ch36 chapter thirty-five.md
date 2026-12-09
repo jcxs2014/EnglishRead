@@ -79,7 +79,7 @@ modified: "2026-12-09"
 
 **中文理解**：「我不记得你上次这么有趣，Rebecca！」他喊道——就在她快到走廊尽头、Aliz 藏身处时。她的真名几乎把她击倒；她还没想好怎么回应，他就抓住她的后脑，手指插进编发，把她撞向一面镜子。
 
-**关键词**：this fun last time / Rebecca! / my name / slams me against a mirror
+**关键词**：this fun last time / Rebecca! / my name / slams me against one of the mirrors
 
 **为什么这样写**：「Rebecca」这个真名在舞会上被喊出，等于当众撕掉 Cassie 的伪装；「last time」确认他记得 prom。暴力紧随名字而来，说明他一直在等她自投罗网。
 

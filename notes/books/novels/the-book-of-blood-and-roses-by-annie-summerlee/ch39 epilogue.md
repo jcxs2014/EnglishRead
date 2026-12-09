@@ -29,7 +29,7 @@ modified: "2026-12-09"
 
 **中文理解**：「你为什么等我？」Rebecca 问。「我还希望你早点来，考虑到那个小小的万圣节派对发生了什么。」「吃了一颗吸血鬼的心脏。味道不怎么样。」
 
-**关键词**：waiting for me / little Halloween party / eating a vampire’s heart / not particularly tasty
+**关键词**：waiting for me / little Halloween party / eating a vampire’s heart / Wasn’t particularly tasty
 
 **为什么这样写**：Nocth 把血案叫「little party」，Rebecca 用「味道不怎么样」回应，两人都在用轻描淡写处理创伤；这种冷幽默是本书结尾的基调——活下来的人用玩笑消化恐怖。
 

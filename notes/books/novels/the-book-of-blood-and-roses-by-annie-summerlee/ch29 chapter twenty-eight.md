@@ -119,7 +119,7 @@ modified: "2026-12-09"
 
 **中文理解**：「我喜欢靠近你。」她说，疲惫的目光落在 Rebecca 的手上。Rebecca 希望她别这么说，因为她也喜欢。
 
-**关键词**：I like being close to you / exhausted gaze / I wish she wouldn’t / I like it, too
+**关键词**：I like being close to you / gaze, exhausted / I wish she wouldn’t / I like it, too
 
 **为什么这样写**：Aliz 的告白很轻，没有「爱」字；Rebecca 的内心回应同样轻，却承认了「我也喜欢」。两人都不把话说满，留出退路，也留出想象。
 

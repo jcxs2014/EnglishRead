@@ -35,21 +35,11 @@ modified: "2026-12-09"
 
 **读者视角提示**：血契的「superior abilities」可能是后面战斗的伏笔；Rebecca 若被迫留下，也许会得到这些能力。
 
-> **原句 3:** "I steal a saltshaker from the dining hall, and then set the book open on the ground, reading the instructions twice, to make sure I don’t skip anything. The trick is to call whatever is inside the perimeter your house, because vampires would then require an invitation to step inside."
-
-**中文理解**：她从餐厅偷来盐瓶，把书摊在地上，读了两遍说明，确认没有漏掉步骤。诀窍是把围起来的范围称为「你的房子」，这样吸血鬼就必须被邀请才能踏入。
-
-**关键词**：a saltshaker / reading the instructions twice / your house / require an invitation
-
-**为什么这样写**：把「家」变成法术边界：不是墙，而是命名；盐是日常生活里最普通的防护材料。她读两遍说明，说明她知道一步错就全盘失效。
-
-**读者视角提示**：盐线只防「未被邀请」的进入；如果她自己请 Aliz 进来，法术就无效。后文她的邀请会很重要。
-
 > **原句 3:** "The trick is to call whatever is inside the perimeter your house, because vampires would then require an invitation to step inside. And seemingly, according to the grimoire, so do wolves, goblins, the fae, and more. Whatever more is."
 
 **中文理解**：诀窍是把围起来的范围称为「你的房子」，这样吸血鬼就必须被邀请才能踏入。而且根据这本 grimoire，狼人、哥布林、fae，以及「更多东西」也一样——不管「更多」是什么。
 
-**关键词**：call it your house / require an invitation / wolves, goblins, the fae / Whatever more is
+**关键词**：your house / require an invitation / wolves, goblins, the fae / Whatever more is
 
 **为什么这样写**：把「家」变成一道法术边界：不是墙，而是命名。这个规则既聪明又脆弱——只要她守不住「这是我的房子」这句话，盐线就失效。最后一句自嘲把恐怖稍微放松，也让世界显得比吸血鬼更大。
 

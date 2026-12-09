@@ -89,7 +89,7 @@ modified: "2026-12-09"
 
 **中文理解**：「你死了。」Rebecca 说，Aliz 一僵。「所以我听到的是我的名字。」她说。Rebecca 停止呼吸——她刚才在叫 Aliz 的名字？糟了。「我怎么死的？」「你咬了我。」Aliz 惊骇地退开：「对不起。」仿佛梦里咬人的 Aliz 是她自己。「我不会那么做，我保证。」她把手放在 Rebecca 肩上，「即使木桩抵着我的心。」
 
-**关键词**：You died / saying my name / How did I die? / Even with a stake to my heart
+**关键词**：You died / my name that you were saying / How did I die? / Even with a stake to my heart
 
 **为什么这样写**：Aliz 最在意的不是「我死了」，而是「你在叫我的名字」；这个反应把她的感情放在恐惧之前。她为梦里的自己道歉，又把「不咬」的承诺加到「木桩抵心」的极端，说明她知道 Rebecca 迟早要杀她。
 

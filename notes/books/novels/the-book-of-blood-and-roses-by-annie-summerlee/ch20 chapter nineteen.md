@@ -79,7 +79,7 @@ modified: "2026-12-09"
 
 **中文理解**：「我当年差点去了一场，那时候还是人类。但他们把我转化了。」她语气很轻，可 Rebecca 能感到背后所有碎片。「你是被违背意愿转化的。」Rebecca 说。Julia 回头看她，停顿一下，点头。
 
-**关键词**：almost went to one / they turned me instead / light words / against your will
+**关键词**：almost went to one / they turned me instead / Her words are light / against your will
 
 **为什么这样写**：Julia 用「almost」和「instead」两个词讲完一生：她本来是被吃的对象，却被变成吃人的一方。Rebecca 的复述把模糊的「他们」变成明确的「违背意愿」，也让 Julia 的点头成为一次承认。
 

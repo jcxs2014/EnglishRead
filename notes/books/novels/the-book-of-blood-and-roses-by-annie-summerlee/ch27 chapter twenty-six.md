@@ -29,7 +29,7 @@ modified: "2026-12-09"
 
 **中文理解**：「但我们不该分开。」她走到 Rebecca 身边，手停在她手上，冰凉的手指按着她的皮肤。
 
-**关键词**：not meant to be apart / hand pauses / cool fingers / against my skin
+**关键词**：not meant to be apart / hand pauses / fingers cool / against my skin
 
 **为什么这样写**：Aliz 用「不该」而不是「不想」，把分开写成违反规则；她的手先于语言停在 Rebecca 手上，说明她也在用身体挽留。两人都清楚距离会让印记发作。
 
