@@ -39,7 +39,7 @@ modified: "2026-12-09"
 
 **中文理解**：用来做什么？桌尾地板上有一张发黄的纸，写着「Minutes of the Red Ribbon Society」。她捡起来塞进包里——她从未听过这个组织。
 
-**关键词**：yellowing paper / Minutes of the Red Ribbon Society / tucked into my satchel / never heard
+**关键词**：yellowing paper / Minutes of the Red Ribbon Society / tucking it into my satchel / never heard
 
 **为什么这样写**：一张会议记录把「有人用过」从猜测变成证据；组织名字用红色缎带这种具象物，读者会先记住画面再记住派系。她的「从未听过」是限知视角的提示：这个组织比 Callisto 更隐秘。
 
@@ -79,7 +79,7 @@ modified: "2026-12-09"
 
 **中文理解**：他只说 Caroline Campbell 留下了三首作品；她从不记谱，旋律复杂到无法凭记忆还原。她为人类与吸血鬼的王室演奏，但大部分曲目如今都失传了——和《The Book of Blood and Roses》一样失传。
 
-**关键词**：Caroline Campbell / not writing anything down / lost / The Book of Blood and Roses
+**关键词**：Campbell / not writing anything down / lost / The Book of Blood and Roses
 
 **为什么这样写**：用一位失传的女作曲家做引子，把书名从「传说」降到一个顺口的比喻里；Rebecca 听到书名时的反应因此显得突然。这也是她的调查第一次在课堂上得到外部确认。
 
