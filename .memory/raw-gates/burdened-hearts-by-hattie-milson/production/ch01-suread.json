@@ -1,0 +1,55 @@
+{
+ "book": "burdened-hearts-by-hattie-milson",
+ "chapter": "ch01",
+ "text": "notes/books/novels/burdened-hearts-by-hattie-milson/text/ch01_1_jenna.txt",
+ "facts": [
+  {
+   "fact": "Jenna 做好三文鱼晚餐、点蜡烛，Oliver 全程没看她，她的饭都凉了",
+   "anchor": "Oliver doesn't notice me as I let my meal get cold",
+   "start": 233,
+   "end": 283
+  },
+  {
+   "fact": "两人结婚十三年；七年前他换到大律所、从俄亥俄搬到明尼苏达",
+   "anchor": "the man I’ve been married to for thirteen years",
+   "start": 318,
+   "end": 365
+  },
+  {
+   "fact": "Oliver 晚上 7:47 才进门，Jenna 七点才开始做饭（以为他又要晚归）",
+   "anchor": "He walked through the front door at 7:47",
+   "start": 1418,
+   "end": 1458
+  },
+  {
+   "fact": "Jenna 三十六岁，想要孩子；他从不主动亲近，她一提就被打发",
+   "anchor": "I’m 36 and want to have children, Oliver.",
+   "start": 6667,
+   "end": 6708
+  },
+  {
+   "fact": "三年前的假日派对，别人问她做什么，Oliver 抢答「She keeps me sane」",
+   "anchor": "It was three years ago at his company's holiday party.",
+   "start": 4016,
+   "end": 4070
+  },
+  {
+   "fact": "他已经八个月（或许更久）没问过她今天过得怎样，她已懒得数",
+   "anchor": "hasn't asked me how my day was in eight months",
+   "start": 4490,
+   "end": 4536
+  },
+  {
+   "fact": "她看着桌边的丈夫，说出「其实，我要离开你」，他终于放下叉子正眼看她",
+   "anchor": "Actually, I'm leaving you.",
+   "start": 6160,
+   "end": 6186
+  },
+  {
+   "fact": "他的手机震动，他说等接完这个重要电话再谈，她拎起外套和车钥匙出门",
+   "anchor": "Can we talk about this after I take this call? It’s important.",
+   "start": 7817,
+   "end": 7879
+  }
+ ]
+}

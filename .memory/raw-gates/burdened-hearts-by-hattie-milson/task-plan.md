@@ -1,0 +1,53 @@
+# 任务表 · burdened-hearts-by-hattie-milson
+
+> 《Burdened Hearts: A Marriage in Crisis Romance》Hattie Milson（版权页 "Copyright © 2026 by Hattie Milson"，独立出版）。体裁 `novels`（言情 / 婚姻危机 / 双 POV 交替 / 分离后二次机会）。全书 **25 章 + Epilogue = 26 件正文**。零子代理主会话直写。
+
+## 0. 已完成（开工前置）
+
+- [x] 语料层：`text/` ch01–ch26（**文件号 = 书内章号，零偏移**）
+      - 提取自 `library/Burdened Hearts A Marriage in Crisis Romance (Hattie Milson)….epub`
+      - **装置件处置**：提取首件 `ch01_about.txt` = 封底宣传页（"Thirteen years of marriage…" + "Note: This book does not contain cheating."），**非正文，已移到 `text/../.stage-text/` 不参与精读**；titlepage / Title Page / Copyright / Contents / Content Warning / Also by 均无标签自动跳过
+      - **重排**：原 ch02–ch27 = 第 1–25 章 + Epilogue → 零偏移改名 ch01–ch26（ch26 = Epilogue）
+      - `verify_corpus.py --expect 26 --expect-source 目录页25章+Epilogue --anchors ch01=Jenna;ch02=Oliver --shared Jenna,Oliver` **PASS（FAIL 0 / WARN 0）**
+- [x] 契约：`bookform.py --contract`（novels / 导航 5 项「一句话概括·情感弧线位置·Tropes 兑现/反转·人物弧线·叙事手法」/ 4 子项 / 块数 2–15 / 词表三档表）
+- [x] 任务规划：本表；批次节奏 = 长篇约 1 章/次
+
+## 1. 章节清单（26 件，文件号 = 书内章号，零偏移）
+
+> 原文章题形态：`Chapter N` + 换行 POV 名（`Jenna` / `Oliver`），Epilogue 无编号 ⇒ H1 用 `# NN. Chapter N`（POV 写进文件名与导航），末章 `# 26. Epilogue`。md 文件名 `ch<NN> <keyplot>.md`，写完该章时定名回填。
+
+| # | 原文章题 | 词数 | md 文件名 | commit | 状态 |
+|---|---|---|---|---|---|
+| 01 | Chapter 1 · Jenna | 1559 | | | |
+| 02 | Chapter 2 · Oliver | 1593 | | | |
+| 03 | Chapter 3 · Jenna | 2324 | | | |
+| 04 | Chapter 4 · Oliver | 1144 | | | |
+| 05 | Chapter 5 · Jenna | 3767 | | | |
+| 06 | Chapter 6 · Oliver | 1544 | | | |
+| 07 | Chapter 7 · Jenna | 2082 | | | |
+| 08 | Chapter 8 · Oliver | 2120 | | | |
+| 09 | Chapter 9 · Jenna | 1650 | | | |
+| 10 | Chapter 10 · Oliver | 2021 | | | |
+| 11 | Chapter 11 · Jenna | 1779 | | | |
+| 12 | Chapter 12 · Oliver | 2897 | | | |
+| 13 | Chapter 13 · Jenna | 1644 | | | |
+| 14 | Chapter 14 · Oliver | 2136 | | | |
+| 15 | Chapter 15 · Jenna | 2421 | | | |
+| 16 | Chapter 16 · Oliver | 2540 | | | |
+| 17 | Chapter 17 · Jenna | 2080 | | | |
+| 18 | Chapter 18 · Oliver | 1923 | | | |
+| 19 | Chapter 19 · Jenna | 1728 | | | |
+| 20 | Chapter 20 · Oliver | 1908 | | | |
+| 21 | Chapter 21 · Jenna | 2785 | | | |
+| 22 | Chapter 22 · Oliver | 1898 | | | |
+| 23 | Chapter 23 · Jenna | 2139 | | | |
+| 24 | Chapter 24 · Oliver | 1576 | | | |
+| 25 | Chapter 25 · Jenna | 2073 | | | |
+| 26 | Epilogue | 1218 | | | |
+
+## 2. 完工清单
+
+- [ ] 26 章 md + 总览三篇（00_概述 / 00_金句精选 / 00_情感节点）
+- [ ] `bash scripts/gate.sh` EXIT=0
+- [ ] T1 自检三件产物（t1-verdict.md / t1-candidates.txt / 台账一行，审查方填 `自检`）
+- [ ] 协作板 + 工作日志（post_collab.py）
