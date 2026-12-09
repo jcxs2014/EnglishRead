@@ -1,0 +1,85 @@
+{
+ "book": "bought-by-the-ankou-by-lia-frost",
+ "chapter": "ch19",
+ "text": "notes/books/novels/bought-by-the-ankou-by-lia-frost/text/ch19_riwal.txt",
+ "facts": [
+  {
+   "fact": "正午前她进铺子；他坐在冷炉旁长凳；他从外套取出青铜圆片放进她手里；她不用看光就知道是什么",
+   "anchor": "I take the bronze disc out of my coat",
+   "start": 294,
+   "end": 331
+  },
+  {
+   "fact": "他解释：她把铜牌掉在裙子放过的地板上；他本想在结算桌还她；可她问「昨夜是你吗」、他撒了谎，此后归还必带谎言，所以留着",
+   "anchor": "You left it on the floor where your dress had been",
+   "start": 494,
+   "end": 544
+  },
+  {
+   "fact": "他说她上台时就该带着它，今天也该带着",
+   "anchor": "You should have had it in your pocket on the block",
+   "start": 795,
+   "end": 845
+  },
+  {
+   "fact": "她把铜牌放进围裙，手伸进他外套、贴左侧暖处；他任它放着；两人这样花掉五分钟",
+   "anchor": "her hand goes inside my coat to the warm place",
+   "start": 960,
+   "end": 1006
+  },
+  {
+   "fact": "正午她在门口提篮；他说「沿车道回来，不管里面是什么」；她说「黄昏上马」；他答「我会在马上」",
+   "anchor": "Be on that horse at dusk",
+   "start": 1299,
+   "end": 1323
+  },
+  {
+   "fact": "她像这房子缺失的快乐女孩那样走下车道，篮子晃着，隔墙对 Yannick 大声说蛋价；拐弯处回头举手，然后进树篱；他强迫自己不看",
+   "anchor": "At the bend she turns round and lifts one hand",
+   "start": 1564,
+   "end": 1610
+  },
+  {
+   "fact": "他白天骑马穿过 Morlac：今天的工作是「被看见离开」；从前钟响时他也离开过她，但这是第一次为了让人看见而离开",
+   "anchor": "to be seen leaving",
+   "start": 1743,
+   "end": 1761
+  },
+  {
+   "fact": "Trevern 港边一栋房子：六十岁男人躺在拖到窗边的床上，嘴一边下垂，妻子和两个成年儿子在旁；他放手知道时辰，站着等；时辰到，他引渡",
+   "anchor": "The hour comes. I carry him",
+   "start": 2354,
+   "end": 2381
+  },
+  {
+   "fact": "事后妻子看地板、一个儿子看衣领、较年轻的那个看他脸说「谢谢」——此生约只发生过两次；他说「他不是一个人走的」就离开",
+   "anchor": "He did not go alone",
+   "start": 2644,
+   "end": 2663
+  },
+  {
+   "fact": "他站在三天前跪过的白蜡树下，让全镇看他一小时——今天工作的另一半：被看见在一个不是铸钟匠院子的地方",
+   "anchor": "I let Trevern look at me for an hour",
+   "start": 2819,
+   "end": 2855
+  },
+  {
+   "fact": "他一遍遍回想祖母的话与没说出的部分：她没说它的手",
+   "anchor": "she said nothing about its hands",
+   "start": 3274,
+   "end": 3306
+  },
+  {
+   "fact": "他从不等待：被叫就走，时辰就是时辰；他站在树下等日落，发现自己不擅长等待",
+   "anchor": "I am no good at it",
+   "start": 3476,
+   "end": 3494
+  },
+  {
+   "fact": "黄昏他骑马回程，不催马（跛马会让今晚更糟）；过 Morlac、上铸坊路；Enora 家外的车道还有一英里，「不管里面是什么，都得应付我」",
+   "anchor": "whatever is in it is going to have to deal with me",
+   "start": 3918,
+   "end": 3968
+  }
+ ]
+}
