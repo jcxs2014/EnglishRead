@@ -1,0 +1,55 @@
+{
+ "book": "the-book-of-blood-and-roses-by-annie-summerlee",
+ "chapter": "ch30",
+ "text": "notes/books/novels/the-book-of-blood-and-roses-by-annie-summerlee/text/ch30_chapter_twenty_nine.txt",
+ "facts": [
+  {
+   "fact": "早晨 Rebecca 给 Penny 发“Where are you?”，没有回复但出现两个蓝勾，说明 Penny 还活着（除非手机被没收）。",
+   "anchor": "Where are you?",
+   "start": 772,
+   "end": 786
+  },
+  {
+   "fact": "Aliz 睡梦中抱住 Rebecca、亲她脖子说“Five more minutes”；两人这一夜都没有做噩梦，粘在一起似乎消除了症状。",
+   "anchor": "“Five more minutes,” she mumbles",
+   "start": 1291,
+   "end": 1323
+  },
+  {
+   "fact": "早餐时 Elia 承认自己与 Ada 是断断续续五百年的恋人；Aliz 质问她“You lied to me”，Elia 答“You never asked.”",
+   "anchor": "“We were on and off for half a millennium.”",
+   "start": 2723,
+   "end": 2766
+  },
+  {
+   "fact": "Elia 说 Ada 的图书馆只在月相上弦时开放，也就是一周后；但需要她帮忙才能进去。",
+   "anchor": "the moon is in its first quarter",
+   "start": 3596,
+   "end": 3628
+  },
+  {
+   "fact": "朋友们注意到两人的亲密；Rebecca 说“It’s not what you think”，Aliz 的手缩回去；所有人都在等 Rebecca 承认关系。",
+   "anchor": "“It’s not what you think,” I say",
+   "start": 5060,
+   "end": 5092
+  },
+  {
+   "fact": "夜里 Aliz 约她上屋顶，问“Have you ever been in love?”；Rebecca 提到 Vicki，又回答“What about now?”。",
+   "anchor": "“Have you ever been in love?” she asks",
+   "start": 8554,
+   "end": 8592
+  },
+  {
+   "fact": "Rebecca 说“I don’t love you”（谎言），Aliz 一缩，随后说“Thank you”；Rebecca 认为 Aliz 的爱是印记造成的假象。",
+   "anchor": "“I don’t love you,” I say. Aliz flinches.",
+   "start": 11257,
+   "end": 11298
+  },
+  {
+   "fact": "Aliz 问“Can I kiss you?”；两人在屋顶与公共休息室亲密，Aliz 说“I want to fuck you”，Rebecca 回“That would be a terrible mistake. But you should do it, anyway.”；回房后 Aliz 坚持“I still have free will”，两人发生关系，事后她去热血的眼里闪过红光。",
+   "anchor": "“I still have free will, Cassie.”",
+   "start": 18875,
+   "end": 18908
+  }
+ ]
+}
