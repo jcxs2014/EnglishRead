@@ -1,0 +1,55 @@
+{
+ "book": "the-book-of-blood-and-roses-by-annie-summerlee",
+ "chapter": "ch12",
+ "text": "notes/books/novels/the-book-of-blood-and-roses-by-annie-summerlee/text/ch12_chapter_eleven.txt",
+ "facts": [
+  {
+   "fact": "她脖子上 Jannet 刺伤、Aliz 治愈的位置出现一个黑色小月亮与两根荆棘藤纹身；她随后发现 Aliz 棺材上的金色图案完全相同，只是颜色不同。",
+   "anchor": "is tattooed with a small black moon, two thorny vines surrounding it.",
+   "start": 1173,
+   "end": 1242
+  },
+  {
+   "fact": "Aliz 说那是 Astra 家徽“a moon bound in thorns”；她从没给人类喂过血（Rebecca 是第一个），不知道会留下印记，答应午饭前查清。",
+   "anchor": "“A moon bound in thorns. That’s the Astra crest.”",
+   "start": 3294,
+   "end": 3343
+  },
+  {
+   "fact": "晚餐 Julia 说自己 22 岁、四年前 18 岁被咬；Rebecca 意识到两人同龄，“I could have been in Julia’s shoes.”",
+   "anchor": "“I’m twenty-two,” she says. “Got bitten four years ago.",
+   "start": 6630,
+   "end": 6685
+  },
+  {
+   "fact": "Ife 说 Night Dean 已在查 Red Ribbons，成员都停止系丝带，他已抓了几个人；Rebecca 担心 Jannet 与 Stella 供出自己。",
+   "anchor": "“I spoke to the Night Dean last night.",
+   "start": 7554,
+   "end": 7592
+  },
+  {
+   "fact": "Aliz 在 Ambrose Hall 与历史系之间的秘密隧道（画后的门）约见她，第一句就是“We fucked up.”",
+   "anchor": "“We fucked up.”",
+   "start": 9785,
+   "end": 9800
+  },
+  {
+   "fact": "Aliz 说纹是 Familiar 的印记；昨晚满月下她们无意中完成了某种 blood contract；她说自己不知道会这样，并道歉。",
+   "anchor": "“It’s a Familiar’s mark.”",
+   "start": 10107,
+   "end": 10132
+  },
+  {
+   "fact": "Rebecca 指责 Aliz 早知会这样、昨晚的友善只是为了让她成为 Familiar；Aliz 受伤，几乎要哭，说“I’ll fix this.”",
+   "anchor": "“That’s why you were so friendly last night.",
+   "start": 11222,
+   "end": 11266
+  },
+  {
+   "fact": "Rebecca 拒绝“we”，说“There is no we”，手几乎伸进包里抓木桩；结尾她意识到：a vampire hunter cannot, under any circumstances, be a vampire’s Familiar.",
+   "anchor": "“There is no we,” I hiss",
+   "start": 12271,
+   "end": 12295
+  }
+ ]
+}
