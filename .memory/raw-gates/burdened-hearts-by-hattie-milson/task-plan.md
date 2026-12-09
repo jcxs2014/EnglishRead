@@ -24,14 +24,14 @@
 | 04 | Chapter 4 · Oliver | 1144 | ch04 logistics and the stairs.md | 71c90d490 | rc=0 ✅ |
 | 05 | Chapter 5 · Jenna | 3767 | ch05 porch refusal and thailand.md | 08a3c61fb | rc=0 ✅ |
 | 06 | Chapter 6 · Oliver | 1544 | ch06 the backyard and the bare left hand.md | 658992dbc | rc=0 ✅ |
-| 07 | Chapter 7 · Jenna | 2082 | | | |
-| 08 | Chapter 8 · Oliver | 2120 | | | |
-| 09 | Chapter 9 · Jenna | 1650 | | | |
-| 10 | Chapter 10 · Oliver | 2021 | | | |
-| 11 | Chapter 11 · Jenna | 1779 | | | |
-| 12 | Chapter 12 · Oliver | 2897 | | | |
-| 13 | Chapter 13 · Jenna | 1644 | | | |
-| 14 | Chapter 14 · Oliver | 2136 | | | |
+| 07 | Chapter 7 · Jenna | 2082 | ch07 the barbecue and the ring.md | b0e628304 | rc=0 ✅ |
+| 08 | Chapter 8 · Oliver | 2120 | ch08 the jacket and ethans steps.md | 912bc7047 | rc=0 ✅ |
+| 09 | Chapter 9 · Jenna | 1650 | ch09 lunch with leo and the vietnam offer.md | 6a28e9a45 | rc=0 ✅ |
+| 10 | Chapter 10 · Oliver | 2021 | ch10 the airport and the seven years.md | 0ca04e2a0 | rc=0 ✅ |
+| 11 | Chapter 11 · Jenna | 1779 | ch11 the apartment and the bookstore.md | 202f55bc4 | rc=0 ✅ |
+| 12 | Chapter 12 · Oliver | 2897 | ch12 the accidental dinner at delucas.md | 8f14820c3 | rc=0 ✅ |
+| 13 | Chapter 13 · Jenna | 1644 | ch13 the call to mom and simon.md | e45375015 | rc=0 ✅ |
+| 14 | Chapter 14 · Oliver | 2136 | ch14 the offer and the storm.md | pending | rc=0 ✅ |
 | 15 | Chapter 15 · Jenna | 2421 | | | |
 | 16 | Chapter 16 · Oliver | 2540 | | | |
 | 17 | Chapter 17 · Jenna | 2080 | | | |
