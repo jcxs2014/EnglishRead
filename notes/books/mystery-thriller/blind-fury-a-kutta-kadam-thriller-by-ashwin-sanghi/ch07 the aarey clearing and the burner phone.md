@@ -34,19 +34,19 @@ modified: "2026-12-06"
 **为什么这样写**：先排除、再承认、最后用一句夸张把个案拉成普遍现象。Sawant 的语气是办案者的现实主义：单凭「被甩」不能指认任何人，否则嫌疑人多到办不过来。这句半玩笑的话也让读者看到 Bhavnani 结怨之广。
 **读者视角提示**：别被「dozens of women」逗过去，它的作用是压低这条动机的分量；动机越泛滥，越需要别的东西来锁定人。
 
-> **原句 4:** "‘So someone sent Jalan a message. It wasn’t Malini, but someone who wanted Jalan to think it was her. And that someone is still out there, waiting to strike again.’"
-
-**中文理解**：Kadam 把思路收拢：有人给 Jalan 发了消息；发信的不是 Malini，而是想让 Jalan 以为是 Malini 的人；这个人还在外面，等着再次出手。
-**关键词**：someone sent / wanted Jalan to think / still out there / strike again
-**为什么这样写**：三句步步收紧：先陈述（有人发了消息），再纠正（不是 Malini），最后把目光推向未来（还会再犯）。「still out there」把一章的取证变成一句悬着的警告，读者带走的不是答案，而是不安。
-**读者视角提示**：注意 Kadam 没有解释发信人是谁，只给出两条可观察的特征：冒名、还会再来。把它当作入口而不是结论。
-
-> **原句 5:** "Only Ketul understood that his mind had wandered to her mother, Sarla. She reached out and gently touched his hand, bringing him back to the present. He smiled at her gratefully, then cleared his throat."
+> **原句 4:** "Only Ketul understood that his mind had wandered to her mother, Sarla. She reached out and gently touched his hand, bringing him back to the present. He smiled at her gratefully, then cleared his throat."
 
 **中文理解**：只有 Ketul 明白，他刚才走神是因为想到了她母亲 Sarla。她伸手轻轻碰了碰他的手，把他拉回眼前；他感激地朝她笑笑，清了清嗓子。
 **关键词**：wandered / Sarla / touched his hand / back to the present
 **为什么这样写**：叙述把 Kadam 的走神交给 Ketul 来读：她不需要解释就知道他在想谁。动作都很小（碰手、微笑、清嗓），却完成了从回忆回到办案的过渡；Sarla 这个名字也让 Kadam 的旧伤有了具体的人。
 **读者视角提示**：这是本章唯一一次让私人记忆打断案情的地方。私人记忆在这里不再只是背景，而是有人在场接住的东西。
+
+> **原句 5:** "‘So someone sent Jalan a message. It wasn’t Malini, but someone who wanted Jalan to think it was her. And that someone is still out there, waiting to strike again.’"
+
+**中文理解**：Kadam 把思路收拢：有人给 Jalan 发了消息；发信的不是 Malini，而是想让 Jalan 以为是 Malini 的人；这个人还在外面，等着再次出手。
+**关键词**：someone sent / wanted Jalan to think / still out there / strike again
+**为什么这样写**：三句步步收紧：先陈述（有人发了消息），再纠正（不是 Malini），最后把目光推向未来（还会再犯）。「still out there」把一章的取证变成一句悬着的警告，读者带走的不是答案，而是不安。
+**读者视角提示**：注意 Kadam 没有解释发信人是谁，只给出两条可观察的特征：冒名、还会再来。把它当作入口而不是结论。
 
 ## 本章词汇
 ### ⭐⭐⭐ 高级

@@ -145,17 +145,7 @@ modified: "2026-12-09"
 
 **读者视角提示**：她假设 Callisto 的动机是「解放」，但历史可能有别的版本；后文若 Penny 解释，这个假设会被检验。
 
-> **原句 14:** "“The maze,” I say again, keeping my distance. “It looks like a map.” “A map?” Aliz’s voice is soft. “To what?” “I could be wrong,” I say, pressing my hand to the glass, staring out into the night. “But I think it’s a map to the library.”"
-
-**中文理解**：「迷宫，」Rebecca 又说了一遍，保持距离，「它看起来像一张地图。」「地图？」Aliz 的声音很轻，「通向哪里？」「我可能猜错，」她把手按在玻璃上，望向夜色，「但我觉得它是一张通往图书馆的地图。」
-
-**关键词**：It looks like a map / To what? / pressing my hand to the glass / a map to the library
-
-**为什么这样写**：迷宫与隧道地图重合，把「找书」从盲目搜索变成解谜；「我可能猜错」保留不确定性，也让读者参与推理。手按玻璃的动作把她与外面的迷宫隔开，像在确认它真的存在。
-
-**读者视角提示**：迷宫是圆形、四尊雕像、金月——与梦境完全一致；下一章进入迷宫时，梦里的路线可能就是地图。
-
-> **原句 15:** "“No,” Aliz says, as though she knows exactly what I’m thinking. She stands up, and slowly, the urge leaves me. Shame stings my chest, and I breathe out, unable to look at her. The thought wasn’t my own. And although I should be terrified by what crossed my mind, Aliz was able to control herself. Just as she promised."
+> **原句 14:** "“No,” Aliz says, as though she knows exactly what I’m thinking. She stands up, and slowly, the urge leaves me. Shame stings my chest, and I breathe out, unable to look at her. The thought wasn’t my own. And although I should be terrified by what crossed my mind, Aliz was able to control herself. Just as she promised."
 
 **中文理解**：「不。」Aliz 说，仿佛完全知道她在想什么。她站起来，那股冲动慢慢离开。羞耻刺痛胸口，Rebecca 呼气，不敢看她。那个念头不是她自己的。她本该为自己想到的事害怕，但 Aliz 控制住了自己——正如她承诺的。
 
@@ -164,6 +154,16 @@ modified: "2026-12-09"
 **为什么这样写**：Aliz 用一个「No」同时回答了 Rebecca 没说出口的「Bite me」；Rebecca 把念头归给印记，是为了保住自己的自主叙事。最后一句「just as she promised」把信任交还给她。
 
 **读者视角提示**：「那个念头不是她自己的」可能是真的，也可能是她不愿承认；后文若她在清醒时仍想被咬，这个解释就会破。
+
+> **原句 15:** "“The maze,” I say again, keeping my distance. “It looks like a map.” “A map?” Aliz’s voice is soft. “To what?” “I could be wrong,” I say, pressing my hand to the glass, staring out into the night. “But I think it’s a map to the library.”"
+
+**中文理解**：「迷宫，」Rebecca 又说了一遍，保持距离，「它看起来像一张地图。」「地图？」Aliz 的声音很轻，「通向哪里？」「我可能猜错，」她把手按在玻璃上，望向夜色，「但我觉得它是一张通往图书馆的地图。」
+
+**关键词**：It looks like a map / To what? / pressing my hand to the glass / a map to the library
+
+**为什么这样写**：迷宫与隧道地图重合，把「找书」从盲目搜索变成解谜；「我可能猜错」保留不确定性，也让读者参与推理。手按玻璃的动作把她与外面的迷宫隔开，像在确认它真的存在。
+
+**读者视角提示**：迷宫是圆形、四尊雕像、金月——与梦境完全一致；下一章进入迷宫时，梦里的路线可能就是地图。
 
 ## 本章词汇
 

@@ -20,19 +20,19 @@ modified: "2026-12-06"
 **为什么这样写**：先抛出「anything but」的悬念，再用「She paused」停顿一拍，最后才放出三条硬信息：至少五名、同一凶手、手法一致。数字与手法的并列比形容词更狠，也让「at least」的下限意味保留下来。
 **读者视角提示**：「at least five」是下限，不是定数；「identical fashion」则说明凶手的手法高度稳定、近乎仪式化。这两处都值得记住。
 
-> **原句 2:** "Rane slammed his hand on the table. ‘Turn it off! I’ve heard enough.’ He took a few deep breaths to calm himself. Then he turned to the others. ‘Our job just got harder. There’s a real risk of copycat killings. I want the bastard who leaked this found. How can someone betray his own department?’"
-
-**中文理解**：Rane 一巴掌拍在桌上，喊着关掉电视、他听够了；深吸几口气压住怒火后，他转向众人：活儿更难了，有模仿作案的风险；他要查出泄密者，并质问怎么会有人背叛自己的部门。
-**关键词**：slammed his hand / copycat killings / the bastard who leaked this / betray his own department
-**为什么这样写**：先写动作（拍桌）再写声音（Turn it off），然后停在「深呼吸」上：怒气被压下去，才转成具体命令。最后一句是反问而非陈述，暴露他真正在意的不是报道本身，而是内部有人出卖。
-**读者视角提示**：他先担心的是「copycat killings」（模仿作案），而不是舆论；「betray his own department」一句说明泄密比报道本身更刺痛他。
-
-> **原句 3:** "‘It’s unfortunate that it requires media pressure to get the wheels of justice moving in our country,’ said Pillai smoothly. ‘But I assure you: if the police do their job and provide solid evidence, I will make sure the culprit is punished.’"
+> **原句 2:** "‘It’s unfortunate that it requires media pressure to get the wheels of justice moving in our country,’ said Pillai smoothly. ‘But I assure you: if the police do their job and provide solid evidence, I will make sure the culprit is punished.’"
 
 **中文理解**：Pillai 语气圆滑：不幸的是，在这个国家要靠媒体施压才能让司法的车轮转动；但他保证，只要警方尽责、拿出确凿证据，他一定让凶手受到惩罚。
 **关键词**：media pressure / wheels of justice / solid evidence / the culprit is punished
 **为什么这样写**：他先站在批评体制的一边（media pressure / wheels of justice），再把责任推回警方（do their job and provide solid evidence）；自己只保留「惩罚」这一环。话听起来无懈可击，承诺却只在证据到手之后成立。
 **读者视角提示**：「if」是关键词：他的保证以警方提供 solid evidence 为前提，等于把压力留在警察身上；「smoothly」也说明这番话是打磨过的公开表态。
+
+> **原句 3:** "Rane slammed his hand on the table. ‘Turn it off! I’ve heard enough.’ He took a few deep breaths to calm himself. Then he turned to the others. ‘Our job just got harder. There’s a real risk of copycat killings. I want the bastard who leaked this found. How can someone betray his own department?’"
+
+**中文理解**：Rane 一巴掌拍在桌上，喊着关掉电视、他听够了；深吸几口气压住怒火后，他转向众人：活儿更难了，有模仿作案的风险；他要查出泄密者，并质问怎么会有人背叛自己的部门。
+**关键词**：slammed his hand / copycat killings / the bastard who leaked this / betray his own department
+**为什么这样写**：先写动作（拍桌）再写声音（Turn it off），然后停在「深呼吸」上：怒气被压下去，才转成具体命令。最后一句是反问而非陈述，暴露他真正在意的不是报道本身，而是内部有人出卖。
+**读者视角提示**：他先担心的是「copycat killings」（模仿作案），而不是舆论；「betray his own department」一句说明泄密比报道本身更刺痛他。
 
 > **原句 4:** "The killer’s cases will be public knowledge now. It might make him stop. Or it could make him even more active. Him. Kadam paused at that. He’d been saying ‘him’ all along. But what if it wasn’t?"
 

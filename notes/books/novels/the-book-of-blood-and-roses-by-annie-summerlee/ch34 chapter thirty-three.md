@@ -65,17 +65,7 @@ modified: "2026-12-09"
 
 **读者视角提示**：Aliz 对「leech」的反应会引出下一场摊牌；这个词之后可能成为两人之间的禁忌。
 
-> **原句 6:** "“The main purpose of sending you to Tynahine was to see if you would be able to integrate—meaning work alongside them without losing sight of your mission.”"
-
-**中文理解**：「送你去 Tynahine 的主要目的，是看你能否 integration——也就是与它们共事，同时不忘记任务。」
-
-**关键词**：the main purpose / integrate / work alongside them / without losing sight
-
-**为什么这样写**：Penny 把「任务」重新定义成「测试」，Rebecca 的四个月变成一场考试；「integrate」是校方的词，被 Penny 拿来当猎人术语，说明她一直在借用敌人的语言。
-
-**读者视角提示**：Penny 的坦白可能是真的，也可能是新的操纵；Rebecca 的「I don't buy it」正是读者的怀疑。
-
-> **原句 7:** "“But I’m glad to tell you that you have officially been ranked as a Stake of Callisto. Once you return to London, you’ll receive your new uniform and quarters. Oh, and a raise, of course.”"
+> **原句 6:** "“But I’m glad to tell you that you have officially been ranked as a Stake of Callisto. Once you return to London, you’ll receive your new uniform and quarters. Oh, and a raise, of course.”"
 
 **中文理解**：「但我很高兴告诉你，你已正式升为 Callisto 的 Stake。回伦敦后你会拿到新制服和住处。哦，当然还有加薪。」
 
@@ -84,6 +74,16 @@ modified: "2026-12-09"
 **为什么这样写**：Penny 用「制服、住处、加薪」这些日常奖励来抵消「测试」的羞辱；「a raise」尤其轻飘，像在给一个刚被利用的人发糖。Rebecca 的沉默是对这套话术的回答。
 
 **读者视角提示**：Stake 是她四年的目标；现在得到它，她却不再确定自己想要。这个反讽是人物弧线的核心。
+
+> **原句 7:** "“The main purpose of sending you to Tynahine was to see if you would be able to integrate—meaning work alongside them without losing sight of your mission.”"
+
+**中文理解**：「送你去 Tynahine 的主要目的，是看你能否 integration——也就是与它们共事，同时不忘记任务。」
+
+**关键词**：the main purpose / integrate / work alongside them / without losing sight
+
+**为什么这样写**：Penny 把「任务」重新定义成「测试」，Rebecca 的四个月变成一场考试；「integrate」是校方的词，被 Penny 拿来当猎人术语，说明她一直在借用敌人的语言。
+
+**读者视角提示**：Penny 的坦白可能是真的，也可能是新的操纵；Rebecca 的「I don't buy it」正是读者的怀疑。
 
 > **原句 8:** "“You are always lying!” she says sharply. Whatever expression I make forces a bitter laugh from her. “You think I can’t tell? You lie to me all the time. Right from the moment we first spoke.”"
 

@@ -75,17 +75,7 @@ modified: "2026-12-09"
 
 **读者视角提示**：这些红衣人类里可能有人和她一样是伪装者；后文若出现另一个清醒的人，会是变数。
 
-> **原句 7:** "“We will give the snacks a ten-minute head start—the castle is large enough for the chase to be exciting. We do ask, just to ensure that cleanup is easy in the morning—” There’s laughter, and I stiffen."
-
-**中文理解**：「我们会给这些『零食』十分钟先跑——城堡够大，追逐才刺激。我们只要求，为了方便早上清理——」笑声响起，Rebecca 僵住。
-
-**关键词**：snacks / ten-minute head start / the chase / cleanup is easy
-
-**为什么这样写**：主持人把人类叫「零食」，把屠杀叫「清理」，用礼貌的措辞包装暴行；「笑声」比任何威胁都冷。Rebecca 的僵硬说明她听过类似的话，但从未习惯。
-
-**读者视角提示**：「日出前没被抓就能活」是谎言，因为太阳还有六小时；这个规则本身就是骗局。
-
-> **原句 8:** "She’s wearing a midnight-black gown with a plunging neckline. Her distinctive chestnut hair, which she usually wears in loose waves, is tied up in an intricate bun, ringlets framing her face. She lifts a wineglass, filled with what I’m assuming isn’t synthetic blood, to her lips, and even from this distance, even with my disguise on, when Elia meets my eyes, I know she recognises me. With blood staining her lips crimson, she raises her glass at me."
+> **原句 7:** "She’s wearing a midnight-black gown with a plunging neckline. Her distinctive chestnut hair, which she usually wears in loose waves, is tied up in an intricate bun, ringlets framing her face. She lifts a wineglass, filled with what I’m assuming isn’t synthetic blood, to her lips, and even from this distance, even with my disguise on, when Elia meets my eyes, I know she recognises me. With blood staining her lips crimson, she raises her glass at me."
 
 **中文理解**：她穿午夜黑长裙、深 V 领；标志性的栗色长发平时是松波浪，现在盘成精致的髻，卷发垂在脸侧。她举起一杯——Rebecca 猜不是合成血——送到唇边；隔着距离、带着伪装，Elia 与她对视时，Rebecca 知道她认出了自己。Elia 唇上染着血，举杯向她致意。
 
@@ -94,6 +84,16 @@ modified: "2026-12-09"
 **为什么这样写**：Elia 的礼服与「血染的唇」把她写成血宴的女主人/掠食者；「even with my disguise on」强调她的识别不是靠外貌，而是靠别的（气味/身份）。举杯是挑衅，也是「我看见你了」的宣告。
 
 **读者视角提示**：Elia 为什么在这里？她是客人、主办者，还是 Trellis 的同伙？下一句「she knows what I am」会给出方向。
+
+> **原句 8:** "“We will give the snacks a ten-minute head start—the castle is large enough for the chase to be exciting. We do ask, just to ensure that cleanup is easy in the morning—” There’s laughter, and I stiffen."
+
+**中文理解**：「我们会给这些『零食』十分钟先跑——城堡够大，追逐才刺激。我们只要求，为了方便早上清理——」笑声响起，Rebecca 僵住。
+
+**关键词**：snacks / ten-minute head start / the chase / cleanup is easy
+
+**为什么这样写**：主持人把人类叫「零食」，把屠杀叫「清理」，用礼貌的措辞包装暴行；「笑声」比任何威胁都冷。Rebecca 的僵硬说明她听过类似的话，但从未习惯。
+
+**读者视角提示**：「日出前没被抓就能活」是谎言，因为太阳还有六小时；这个规则本身就是骗局。
 
 > **原句 9:** "I clasp the first wrist I find, pulling a girl my age with me towards the opening. “Run!” I shout, and the word grabs the humans’ attention, making them all turn towards us."
 

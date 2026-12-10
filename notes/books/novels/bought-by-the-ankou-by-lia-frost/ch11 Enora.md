@@ -43,7 +43,17 @@ modified: "2026-12-09"
 
 **读者视角提示**：她此刻几乎要说「It was you」，但忍住了；下一段她用「Good. That sat well」把话题转回工作。
 
-> **原句 4:** "It has killed eight people. It is in the towns you would drive through to get to him. I will not leave the fen for three days while it is doing that, and I will not put you on that road without me."
+> **原句 4:** "The same hands. The man who answers one question in four at a table. That was him."
+
+**中文理解**：同一双手。那个在桌边四问只答一问的人。那就是他。
+
+**关键词**：The same hands / one question in four / That was him
+
+**为什么这样写**：亲密之后的确认，没有用「我认出了他」，而是三个短句：手、习惯、结论。她用「四问答一问」这个日常特征认人，说明她对他的了解已经进入生活细节——这比任何验明正身都更可靠。
+
+**读者视角提示**：她仍然没有当面说破；这个认知只存在于她心里，下一段她继续在早餐桌上讲排水沟。
+
+> **原句 5:** "It has killed eight people. It is in the towns you would drive through to get to him. I will not leave the fen for three days while it is doing that, and I will not put you on that road without me."
 
 **中文理解**：它已经杀了八个人。它就在你去见他必须经过的那些城镇里。在它还在作案的时候，我不会离开沼泽三天，也不会让你独自上那条路。
 
@@ -53,7 +63,7 @@ modified: "2026-12-09"
 
 **读者视角提示**：这是全书第一次出现「Corentin 的路」与「怪物出没的城镇」重合；后文 Katell 的信会证明这条线索。
 
-> **原句 5:** "I’m frightened he’ll die while I’m hanging cloth in your hall, and the one thing you won’t give me is the part you’re not saying. Whatever it is, it wouldn’t survive being said out loud, or you’d have said it."
+> **原句 6:** "I’m frightened he’ll die while I’m hanging cloth in your hall, and the one thing you won’t give me is the part you’re not saying. Whatever it is, it wouldn’t survive being said out loud, or you’d have said it."
 
 **中文理解**：我怕他死的时候我正在你的厅里挂布；而你不肯给我的，正是你没说出来的那部分。不管那是什么，它经不起说出口，否则你早就说了。
 
@@ -63,7 +73,7 @@ modified: "2026-12-09"
 
 **读者视角提示**：他没回答，等于默认；这半句后来与「Corentin 家有人来访」对上。
 
-> **原句 6:** "He says he has had good company in the evenings. He told me on Sunday that you had been by. I did not correct him, because there is no use in it, and he was so pleased that I had not the heart."
+> **原句 7:** "He says he has had good company in the evenings. He told me on Sunday that you had been by. I did not correct him, because there is no use in it, and he was so pleased that I had not the heart."
 
 **中文理解**：他说晚上有好伴。他周日告诉我你来过。我没有纠正他，因为纠正也没用，而且他那么高兴，我狠不下心。
 
@@ -73,7 +83,7 @@ modified: "2026-12-09"
 
 **读者视角提示**：注意「good company in the evenings」与 Riwal 描述的怪物行为完全一致（晚上来访、陪坐、说话）；这不是老人糊涂，是那东西已经进了 Corentin 的家。
 
-> **原句 7:** "On Sunday I was here, four miles into the fen, hanging a burned tapestry.
+> **原句 8:** "On Sunday I was here, four miles into the fen, hanging a burned tapestry.
 >
 > He is confused. Old men go confused, and he is sixty-one and full of physician’s cordial and sleeping fourteen hours a day, and it is the kindest possible explanation and it fits."
 
@@ -85,7 +95,7 @@ modified: "2026-12-09"
 
 **读者视角提示**：Corentin 的年龄（六十一）与睡眠（十四小时）都是新的具体信息；这些和「无烧、多睡、睡得好」的病症描述一致。
 
-> **原句 8:** "He is glad of the visits.
+> **原句 9:** "He is glad of the visits.
 >
 > I hear the physician’s note in Corentin’s voice, over and over.
 >
@@ -102,16 +112,6 @@ modified: "2026-12-09"
 **为什么这样写**：三行逐渐收紧：一句陈述、一句回声、一句追问。「He is glad of the visits」本来是医生写 Corentin 的话（ch02），现在被原样搬到另一个人身上——病症的措辞成了死亡的签名。最后一句只有三个词，却是全书最重要的问题。
 
 **读者视角提示**：ch02 的医生笔记里就有「He is glad of the visits」；这不是巧合，是同一套症状在 Corentin 身上复现。
-
-> **原句 9:** "The same hands. The man who answers one question in four at a table. That was him."
-
-**中文理解**：同一双手。那个在桌边四问只答一问的人。那就是他。
-
-**关键词**：The same hands / one question in four / That was him
-
-**为什么这样写**：亲密之后的确认，没有用「我认出了他」，而是三个短句：手、习惯、结论。她用「四问答一问」这个日常特征认人，说明她对他的了解已经进入生活细节——这比任何验明正身都更可靠。
-
-**读者视角提示**：她仍然没有当面说破；这个认知只存在于她心里，下一段她继续在早餐桌上讲排水沟。
 
 > **原句 10:** "The word is out before I can call it back. I am angry with him and now with myself, because tomorrow is not an answer to anything I asked in daylight."
 

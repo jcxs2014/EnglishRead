@@ -105,17 +105,7 @@ modified: "2026-12-09"
 
 **读者视角提示**：Palau 收藏的炼金术书、血契论文都是她写的；后文进图书馆时，Elia 的知识会成为关键。
 
-> **原句 10:** "“I thought you would have guessed after seeing I’m immune to garlic,” she says. “But I was born in Hispania. Back when old Augustus was emperor.”"
-
-**中文理解**：「我以为你看到我免疫大蒜就该猜到了，」她说，「但我生于 Hispania，奥古斯都当皇帝的时候。」
-
-**关键词**：immune to garlic / born in Hispania / old Augustus / emperor
-
-**为什么这样写**：免疫大蒜是前面埋下的线索，现在被回收；「奥古斯都」把她的年龄直接推到两千年前，比任何数字都具体。她用最轻的语气说出最大的信息。
-
-**读者视角提示**：两千年的寿命意味着她见过条约之前的世界，也知道 Astra 家族的起源；后文她的「旧知识」会不断派上用场。
-
-> **原句 11:** "“There’s a rose down at the library’s entrance,” Elia says, and I drop the makeup wipe, mouth agape. “It shows me if anyone ever gets too close.” She fishes out a small pocket mirror, flicking it open. Inside, I see the reflection of the rose and the candle, and she lifts it up to her nose. “I knew it was you I saw down there the other day. I could smell your blood without even opening the mirror.”"
+> **原句 10:** "“There’s a rose down at the library’s entrance,” Elia says, and I drop the makeup wipe, mouth agape. “It shows me if anyone ever gets too close.” She fishes out a small pocket mirror, flicking it open. Inside, I see the reflection of the rose and the candle, and she lifts it up to her nose. “I knew it was you I saw down there the other day. I could smell your blood without even opening the mirror.”"
 
 **中文理解**：「图书馆入口有一朵玫瑰，」Elia 说，Rebecca 惊得掉了卸妆巾。「它会告诉我有没有人靠得太近。」她掏出一面小镜子打开；里面映着玫瑰与蜡烛，她举到鼻前闻。「我就知道那天在下面的是你。我甚至不用打开镜子就闻到你的血。」
 
@@ -124,6 +114,16 @@ modified: "2026-12-09"
 **为什么这样写**：玫瑰是「监控器」，镜子是「显示屏」——魔法被写成一套安防系统。Elia 早就知道她们在找图书馆，却一直看着，说明她把 Rebecca 当变量观察。
 
 **读者视角提示**：玫瑰/镜子是 Ada 或 Elia 的魔法；后文若玫瑰被破坏，图书馆的入口就会暴露。
+
+> **原句 11:** "“I thought you would have guessed after seeing I’m immune to garlic,” she says. “But I was born in Hispania. Back when old Augustus was emperor.”"
+
+**中文理解**：「我以为你看到我免疫大蒜就该猜到了，」她说，「但我生于 Hispania，奥古斯都当皇帝的时候。」
+
+**关键词**：immune to garlic / born in Hispania / old Augustus / emperor
+
+**为什么这样写**：免疫大蒜是前面埋下的线索，现在被回收；「奥古斯都」把她的年龄直接推到两千年前，比任何数字都具体。她用最轻的语气说出最大的信息。
+
+**读者视角提示**：两千年的寿命意味着她见过条约之前的世界，也知道 Astra 家族的起源；后文她的「旧知识」会不断派上用场。
 
 > **原句 12:** "“And I can’t let a vampire hunter enter Ada’s library. Forget it.” Panic starts to climb up my chest, but Elia doesn’t seem to care. “Aliz must be wondering where you’re hiding,” she says, changing the subject. “Can’t you find the cure for us, then?” I ask. “You know, she hasn’t slept with anyone in over a week.”"
 

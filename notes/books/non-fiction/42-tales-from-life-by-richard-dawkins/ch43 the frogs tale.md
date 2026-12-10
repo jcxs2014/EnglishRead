@@ -45,7 +45,7 @@ modified: "2026-12-05"
 
 ## 选择性精读
 
-> **原句 0:** "A frog is what you get if you take a crawling salamander and rejig it for jumping. … Moving on from the Carboniferous to the Permian, imagine a predatory newt bigger than the largest crocodile. Today’s “giant” salamanders of China and Japan reach “only” 1.5 metres in length."
+> **原句 1:** "A frog is what you get if you take a crawling salamander and rejig it for jumping. … Moving on from the Carboniferous to the Permian, imagine a predatory newt bigger than the largest crocodile. Today’s “giant” salamanders of China and Japan reach “only” 1.5 metres in length."
 
 **中文理解**：青蛙就是“把一只爬行的蝾螈重新改装成跳跃机器”的产物。……从石炭纪走到二叠纪，想象一只比最大鳄鱼还大的掠食性蝾螈；今天中国和日本的“巨型”大鲵“只有”1.5 米长。
 
@@ -57,7 +57,7 @@ modified: "2026-12-05"
 
 **表达方式**：rejig 是“改装、重新安排”，比 modify 更口语；predatory newt 让蝾螈有了掠食者身份；only 加引号，强调 1.5 米在化石巨人面前不算大。
 
-> **原句 1:** "Justifying their class name, the Amphibians’ emancipation from water is incomplete. A minority of species of frog have evolved various techniques for reproducing on land, but the majority lay their eggs in water. The tadpoles swim and feed there – fresh water, never the sea – before metamorphosing into an adult with a very different form, and very different way of life, on land."
+> **原句 2:** "Justifying their class name, the Amphibians’ emancipation from water is incomplete. A minority of species of frog have evolved various techniques for reproducing on land, but the majority lay their eggs in water. The tadpoles swim and feed there – fresh water, never the sea – before metamorphosing into an adult with a very different form, and very different way of life, on land."
 
 **中文理解**：两栖类这个纲名起得有理：它们从水里“解放”得并不彻底。少数蛙演化出在陆地上繁殖的各种办法，但大多数仍把卵产在水里；蝌蚪在淡水中游泳、进食——从不去海里——然后变态成形态与生活方式都完全不同的陆生成体。
 
@@ -177,19 +177,7 @@ modified: "2026-12-05"
 
 **表达方式**：pretty much only 是口语的“几乎只”；relative to their background 让“运动”有参照；starve to death 是最重的后果；surrounded by food 与 don’t move 形成荒诞对照。
 
-> **原句 12:** "They found five different types of ganglion cell in the retina, each reporting a different kind of information. The most interesting of these cells respond only to moving, convexly curved objects. These have been nicknamed “bug detectors”."
-
-**中文理解**：他们在视网膜里发现五种神经节细胞，每种报告不同类型的信息；其中最有趣的一种只对移动的、凸形弯曲的物体反应，被昵称为“虫子检测器”。
-
-**关键词**：five different types / ganglion cell / retina / different kind of information / moving, convexly curved / “bug detectors”
-
-**为什么这样写**：这是“蛙眼自己会算”的证据：视网膜不是被动传像素，而是有专门的“虫子检测器”。作者用“昵称”把专业发现变得亲切，也让读者理解：青蛙不需要大脑先认出虫子，眼睛已经替它认了。
-
-**句子结构**：第一句用 They found... 的主谓，each reporting... 是独立主格；第二句用 The most interesting... respond only to... 的主谓；第三句是主谓被动（have been nicknamed）。
-
-**表达方式**：five different types 给数量；ganglion cell 是神经科学术语；convexly curved 精确描述“虫子”的形状；bug detectors 是昵称，带幽默。
-
-> **原句 13:** "When they later tickled the patch of dark back skin, in its new position on the belly, the frog wiped its back, in the place where the skin would have been if it hadn’t been transplanted. And reciprocally, when they tickled the patch of light-coloured belly skin on the back."
+> **原句 12:** "When they later tickled the patch of dark back skin, in its new position on the belly, the frog wiped its back, in the place where the skin would have been if it hadn’t been transplanted. And reciprocally, when they tickled the patch of light-coloured belly skin on the back."
 
 **中文理解**：后来他们挠那块深色背皮——它已经被移植到腹部的新位置——青蛙却去擦自己的背，擦的是这块皮“本来应该在”的地方；反过来，挠移植到背上的浅色腹皮时，也一样。
 
@@ -200,6 +188,18 @@ modified: "2026-12-05"
 **句子结构**：第一句用 When they later tickled... 的时间从句，the frog wiped its back 是主句，in the place where... 是定语从句，if it hadn’t been transplanted 是虚拟条件；第二句用 And reciprocally 的省略句。
 
 **表达方式**：tickled 让实验像挠痒；patch 让皮肤像补丁；wiped its back 是具体动作；would have been 用虚拟语气写“本来位置”；reciprocally 让对照实验对称。
+
+> **原句 13:** "They found five different types of ganglion cell in the retina, each reporting a different kind of information. The most interesting of these cells respond only to moving, convexly curved objects. These have been nicknamed “bug detectors”."
+
+**中文理解**：他们在视网膜里发现五种神经节细胞，每种报告不同类型的信息；其中最有趣的一种只对移动的、凸形弯曲的物体反应，被昵称为“虫子检测器”。
+
+**关键词**：five different types / ganglion cell / retina / different kind of information / moving, convexly curved / “bug detectors”
+
+**为什么这样写**：这是“蛙眼自己会算”的证据：视网膜不是被动传像素，而是有专门的“虫子检测器”。作者用“昵称”把专业发现变得亲切，也让读者理解：青蛙不需要大脑先认出虫子，眼睛已经替它认了。
+
+**句子结构**：第一句用 They found... 的主谓，each reporting... 是独立主格；第二句用 The most interesting... respond only to... 的主谓；第三句是主谓被动（have been nicknamed）。
+
+**表达方式**：five different types 给数量；ganglion cell 是神经科学术语；convexly curved 精确描述“虫子”的形状；bug detectors 是昵称，带幽默。
 
 > **原句 14:** "Obviously, a vegetarian swimming tadpole with gills, and the insectivorous jumping frog with lungs that it becomes, have the same genome – they’re the same individual. Vegetarian, worm-like caterpillar, and flying, nectar-sucking butterfly have exactly the same genome."
 

@@ -27,19 +27,19 @@ modified: "2026-12-06"
 **为什么这样写**：先用同位语把 API 讲清楚，让不写代码的读者也能跟上；再用「不是 hack，是 loophole」给她的行为定性：她没有砸门，只是发现有一扇门根本没锁。这既保住人物的分寸，也让银行的失守显得更真实。
 **读者视角提示**：注意「never meant for eyes like hers」：她清楚自己看的是不该看的地方；这份清楚让后面的追查更像主动选择。
 
-> **原句 3:** "You could fake a name, a face, a whole history—but almost nobody faked their own birthdate. A made-up date was one more lie to rehearse, one more thing to fumble when someone asked you point-blank at a counter. So people kept the real one and hid it in plain sight."
-
-**中文理解**：她认定生日是真的：名字、脸、整段履历都能造假，唯独生日几乎没人会改。编出来的日期多一条要背的谎，在柜台被人当面问起时也更容易露馅；所以人们索性把真生日藏在明处。
-**关键词**：fake a name / birthdate / made-up date / plain sight
-**为什么这样写**：这一段把「猜密码」从技术活变成人物判断：与其说她在试数字，不如说她在赌人性。三个短句层层递进，最后落到「hid it in plain sight」，也为她随后换一个名字重试提供了理由。
-**读者视角提示**：注意她的思路是「造假的人也有懒得造假的字段」：越是想藏的人，越会保留一个真实的锚点。
-
-> **原句 4:** "Rita Sharma. The woman had clung to that name so hard that even her fake one was built from its bones—same rhythm, same soft sounds. … And not, Ketul would bet, of the one password they’d used since they were nobody."
+> **原句 3:** "Rita Sharma. The woman had clung to that name so hard that even her fake one was built from its bones—same rhythm, same soft sounds. … And not, Ketul would bet, of the one password they’d used since they were nobody."
 
 **中文理解**：她盯着 Rita Sharma 这个名字：这个女人抓得那么紧，连假名都是从真名的骨架里长出来的，同样的节奏、同样柔软的音。这样的人不会放手，不会放下名字，不会放下过去，也不会放下当年还是无名之辈时用的那个密码。
 **关键词**：clung to that name / same rhythm / password
 **为什么这样写**：这是本章的转折：她不再把目标当作一个陌生人，而当作 Rita Sharma 来侧写。句子从名字滑向过去，再滑向密码，推理链读起来像一句咒语，也像她对自己的提醒：人会重复自己。
 **读者视角提示**：她的判断不是证据，而是直觉加经验；紧接着接口解锁，正是这种直觉被验证的时刻。
+
+> **原句 4:** "You could fake a name, a face, a whole history—but almost nobody faked their own birthdate. A made-up date was one more lie to rehearse, one more thing to fumble when someone asked you point-blank at a counter. So people kept the real one and hid it in plain sight."
+
+**中文理解**：她认定生日是真的：名字、脸、整段履历都能造假，唯独生日几乎没人会改。编出来的日期多一条要背的谎，在柜台被人当面问起时也更容易露馅；所以人们索性把真生日藏在明处。
+**关键词**：fake a name / birthdate / made-up date / plain sight
+**为什么这样写**：这一段把「猜密码」从技术活变成人物判断：与其说她在试数字，不如说她在赌人性。三个短句层层递进，最后落到「hid it in plain sight」，也为她随后换一个名字重试提供了理由。
+**读者视角提示**：注意她的思路是「造假的人也有懒得造假的字段」：越是想藏的人，越会保留一个真实的锚点。
 
 > **原句 5:** "A deeper dive revealed its funders: mostly shell companies. Tracking their registrations and tax histories was tedious but illuminating. All roads led to a single entity: Yusuf Farooqui Holdings."
 

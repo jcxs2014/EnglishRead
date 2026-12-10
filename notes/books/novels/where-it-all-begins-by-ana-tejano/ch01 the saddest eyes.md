@@ -50,19 +50,7 @@ modified: "2026-12-05"
 
 ---
 
-> **原句 3:** "“Her boyfriend broke up with her,” Alvin explained without missing a beat. He pulled a drawer open to look for snacks while Nico digested this new information. Alvin continued, “Ask April if you want more details, but I heard he ended it the night before her mission trip.”"
-
-**中文理解**：Alvin 几乎没有停顿地说出"她男朋友跟她分手了"，一边拉开抽屉找零食，一边让 Nico 消化这个消息；他还补了一句：想知道细节去问 April，他听说男方是在她出差前一晚提的分手。
-
-**关键词**：broke up with her / without missing a beat / digested this new information / the night before her mission trip
-
-**为什么这样写**：残酷的信息被放进最日常的动作里——找零食。without missing a beat 和 pulled a drawer open 把八卦的随意感写足，正好反衬 Nico 的消化不良；他不是被话吓到，而是被"出差前一晚"这个时间点刺到。让 Alvin 顺口把 April 推出来，既省掉一段解释，又给下一场戏留了入口。April 这个名字在这里第一次出现，读者会记住她后面还有戏。
-
-**读者视角提示**：注意 Nico 问的不是"她工作怎么样"，而是"她为什么看起来那么难过"——这句回答之所以有效，是因为他在这之前已经先看见了那双眼睛。作者把因果顺序倒过来放，读者接收到的不是八卦，而是他的在意。
-
----
-
-> **原句 4:** "When Nico looked up, he found himself staring…at his face. His photos, actually, from his social media profile, on her computer screen.
+> **原句 3:** "When Nico looked up, he found himself staring…at his face. His photos, actually, from his social media profile, on her computer screen.
 >
 >
 > Huh. She was checking him out."
@@ -77,7 +65,7 @@ modified: "2026-12-05"
 
 ---
 
-> **原句 5:** "Nico couldn’t help it—he cleared his throat, biting back a laugh when she jumped in her seat. Their eyes met. Her face flushed, and he was about to say something to put her at ease, but she closed her laptop with a snap, stammered an excuse, and shot out of the room."
+> **原句 4:** "Nico couldn’t help it—he cleared his throat, biting back a laugh when she jumped in her seat. Their eyes met. Her face flushed, and he was about to say something to put her at ease, but she closed her laptop with a snap, stammered an excuse, and shot out of the room."
 
 **中文理解**：他忍不住清了清嗓子，见她吓得从座位上弹了一下，硬是把笑憋回去；两人对视，她脸红了。他正想开口缓和，她却"啪"地合上电脑，结结巴巴找了个借口，冲出了房间。
 
@@ -86,6 +74,18 @@ modified: "2026-12-05"
 **为什么这样写**：整段是一个加速的连锁反应：咳 → 弹起 → 对视 → 脸红 → 合电脑 → 逃跑，动作一个接一个，中间不给她说话的机会。biting back a laugh 说明他知道此时笑出来会伤人，这个克制是他后面"想保护她"的伏笔。with a snap 是声音，stammered 是语言，shot out 是速度，三种写法把一个落荒而逃写得像喜剧镜头；但读者笑完会记得，她刚才还在为照片的事难过。
 
 **读者视角提示**：别只当这段是搞笑。她逃得越快，越说明她在意被看见——不只是被看见偷看，更是被看见自己还没从分手里出来。
+
+---
+
+> **原句 5:** "“Her boyfriend broke up with her,” Alvin explained without missing a beat. He pulled a drawer open to look for snacks while Nico digested this new information. Alvin continued, “Ask April if you want more details, but I heard he ended it the night before her mission trip.”"
+
+**中文理解**：Alvin 几乎没有停顿地说出"她男朋友跟她分手了"，一边拉开抽屉找零食，一边让 Nico 消化这个消息；他还补了一句：想知道细节去问 April，他听说男方是在她出差前一晚提的分手。
+
+**关键词**：broke up with her / without missing a beat / digested this new information / the night before her mission trip
+
+**为什么这样写**：残酷的信息被放进最日常的动作里——找零食。without missing a beat 和 pulled a drawer open 把八卦的随意感写足，正好反衬 Nico 的消化不良；他不是被话吓到，而是被"出差前一晚"这个时间点刺到。让 Alvin 顺口把 April 推出来，既省掉一段解释，又给下一场戏留了入口。April 这个名字在这里第一次出现，读者会记住她后面还有戏。
+
+**读者视角提示**：注意 Nico 问的不是"她工作怎么样"，而是"她为什么看起来那么难过"——这句回答之所以有效，是因为他在这之前已经先看见了那双眼睛。作者把因果顺序倒过来放，读者接收到的不是八卦，而是他的在意。
 
 ---
 

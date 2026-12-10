@@ -21,19 +21,19 @@ modified: "2026-12-05"
 **为什么这样写**：开场不写战争大事，只写一杯茶和一处壁龛，把「稀缺」落到味觉上。第二句顺势交代地产沿革：1918 年购入、从杜拉尼宅邸搬出，组织的成长用住址的升级来度量，而不是用编制或人数。
 **读者视角提示**：注意「around 1918」这一模糊说法——叙述者对时间只肯给大约数；宅邸是组织的壳，连购入年份都只给大约数。
 
-> **原句 2:** "They didn’t bother with making the outside of the structure look polished and presentable, and they took care to make sure that while the outbuildings were structurally sound, they didn’t look very stable or secure. Appearances could dissuade even the most random social calls, and they took advantage of the worn presentation to add it to their arsenal of protections."
-
-**中文理解**：他们不费心把建筑外观弄得光鲜体面，还特意确保附属建筑虽然结构牢固，看上去却不怎么稳当、不怎么安全。外表能劝退哪怕最随意的串门，他们干脆利用这副破败相，把它算进防护手段里。
-**关键词**：outside、polished and presentable、structurally sound、look very stable or secure、Appearances、arsenal of protections
-**为什么这样写**：这段把「伪装」写成防御工事：不是藏起来，而是主动经营一副不值得闯的样子。两个「看似」形成反差——结构牢固 vs 看上去不稳，功能完好 vs 外观破败；破败本身成了武器。
-**读者视角提示**：这是全章的题眼：「worn presentation」不是疏忽，而是被主动加进「arsenal of protections」的一件武器——外表越糟，里面越安全。
-
-> **原句 3:** "One man, a client of Stabler’s apothecary business, was a Mr. Josiah Weems. He somehow found his way to their suite of rooms and walked in on Jo feeding on Edison."
+> **原句 2:** "One man, a client of Stabler’s apothecary business, was a Mr. Josiah Weems. He somehow found his way to their suite of rooms and walked in on Jo feeding on Edison."
 
 **中文理解**：其中一个是斯塔布勒药铺的顾客，乔赛亚·威姆斯先生。他不知怎么摸到了他们的套房，撞见乔正在吸爱迪生的血。
 **关键词**：Stabler’s apothecary business、Mr. Josiah Weems、suite of rooms、walked in、feeding on Edison
 **为什么这样写**：一次安全事故被写成「不知怎么」的误闯：没有守卫、没有预警，只有一个名字和一间被走错的套房。句子越平，漏洞越明显——当时的住处几乎不设防。
 **读者视角提示**：这一块补上了伪装的反面：外表能挡住随意的目光，却挡不住一个已经走进门的人。注意「Stabler’s apothecary business」——他们的旧住处与斯塔布勒的药铺有关，访客本就混杂。
+
+> **原句 3:** "They didn’t bother with making the outside of the structure look polished and presentable, and they took care to make sure that while the outbuildings were structurally sound, they didn’t look very stable or secure. Appearances could dissuade even the most random social calls, and they took advantage of the worn presentation to add it to their arsenal of protections."
+
+**中文理解**：他们不费心把建筑外观弄得光鲜体面，还特意确保附属建筑虽然结构牢固，看上去却不怎么稳当、不怎么安全。外表能劝退哪怕最随意的串门，他们干脆利用这副破败相，把它算进防护手段里。
+**关键词**：outside、polished and presentable、structurally sound、look very stable or secure、Appearances、arsenal of protections
+**为什么这样写**：这段把「伪装」写成防御工事：不是藏起来，而是主动经营一副不值得闯的样子。两个「看似」形成反差——结构牢固 vs 看上去不稳，功能完好 vs 外观破败；破败本身成了武器。
+**读者视角提示**：这是全章的题眼：「worn presentation」不是疏忽，而是被主动加进「arsenal of protections」的一件武器——外表越糟，里面越安全。
 
 > **原句 4:** "“I was sixteen and near death when I was turned. I wasn’t given a choice, and he kept me with him until I was ready to be on my own. But it was not a pleasant transition and most definitely was not the kind of situation a young girl should be in.”"
 

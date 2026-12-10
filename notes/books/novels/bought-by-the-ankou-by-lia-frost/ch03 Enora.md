@@ -33,17 +33,7 @@ modified: "2026-12-09"
 
 **读者视角提示**：「all top and no body」是铸钟行话式的说法，指只有高音没有共鸣体；后文她开出的药方是挂布吸音。
 
-> **原句 3:** "He does not say a word that I hear. He stops beside him and stands, and the buyer’s hand comes off the girl’s face at once, and he goes off down the hall fast, leaving his drink on the ledge."
-
-**中文理解**：他没有说一句我听得见的话。他走到那个买家旁边站定，买家的手立刻从少女脸上移开，人飞快地往大厅另一头走了，把酒留在窗台上。
-
-**关键词**：does not say a word / stops beside him and stands / hand comes off / leaving his drink
-
-**为什么这样写**：全章最有力的一次权力展示，用的是「什么都不做」：不碰、不说话，只站着。三个连续动作（站定、松手、走开）之间没有因果连接词，读者和金面具男人一样不被告知原因，威慑因此更冷。「leaving his drink on the ledge」是逃跑的物证。
-
-**读者视角提示**：这个男人不是买家，也不属于市场的任何一方；他的威慑力后文会有解释，此刻只给结果。
-
-> **原句 4:** "Someone behind me says, “You have been listening to the room since you came in.”
+> **原句 3:** "Someone behind me says, “You have been listening to the room since you came in.”
 >
 > The voice does not carry. In a hall that throws every sound up into the rafters, his arrives flat and close and stays where it is put, and the back of my neck goes warm from the hairline down."
 
@@ -54,6 +44,16 @@ modified: "2026-12-09"
 **为什么这样写**：第一次见面就让对方说出她的核心特质——不是赞美外貌，是认出她在工作。声音的物理描写（不扩散、贴着原处）既是超自然暗示，也是性格暗示：这个人不受这个空间规则支配。她的身体先于理智反应（后颈发热），与后文「我 annoyed to notice it」连成一条线。
 
 **读者视角提示**：他的声音「不扩散」和 Enora 判断的「这个厅声音全往上飞」形成对照，是全书反复使用的异常信号。
+
+> **原句 4:** "He does not say a word that I hear. He stops beside him and stands, and the buyer’s hand comes off the girl’s face at once, and he goes off down the hall fast, leaving his drink on the ledge."
+
+**中文理解**：他没有说一句我听得见的话。他走到那个买家旁边站定，买家的手立刻从少女脸上移开，人飞快地往大厅另一头走了，把酒留在窗台上。
+
+**关键词**：does not say a word / stops beside him and stands / hand comes off / leaving his drink
+
+**为什么这样写**：全章最有力的一次权力展示，用的是「什么都不做」：不碰、不说话，只站着。三个连续动作（站定、松手、走开）之间没有因果连接词，读者和金面具男人一样不被告知原因，威慑因此更冷。「leaving his drink on the ledge」是逃跑的物证。
+
+**读者视角提示**：这个男人不是买家，也不属于市场的任何一方；他的威慑力后文会有解释，此刻只给结果。
 
 > **原句 5:** "Which town each lot came from, who paid, where she went. After tonight’s ball the auctioneer sells copies of the old sales to anyone with coin, and there is always a family who wants to know where a daughter ended up.”"
 
