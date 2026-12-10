@@ -8,10 +8,10 @@
 模板从 20,817 B 长到 226,721 B，期间文件头写着 9 处「唯一副本」而 4 处已失效。
 **拆分只是把乱麻剪开，不设守卫就会重新缠上。**
 
-三条判据（都是「当场可数」的，不做语义判断）
+判据（都是「当场可数」的，不做语义判断）
 --------------------------------------------
 1. **注入预算**：`AGENTS.md` 字符数必须 ≤ 4,882（三次实测的最小自动注入预算）。
-   超了就等于「有人要背一段看不见的规则」——这是唯一硬指标。
+   超了就等于「有人要背一段看不见的规则」——这是唯一硬指标（注入面）。
 2. **路由可达**：`docs/rules/*.md` 每一份都必须在 `AGENTS.md` 的路由表里出现（按 basename），
    否则它就是一份**没有入口的规则**——写了也没人会读。
 3. **引用不悬空**：`docs/`、`.memory/`、`scripts/` 下的路径引用必须真实存在。
@@ -20,8 +20,12 @@
    书目录 / `docs/` / 根目录**不许出现 .py**（一次性脚本用完进 `scripts/attic/`）。
    2026-10-20 实测：30 天内新增 92 个脚本、`scripts/attic/` 已堆 564 个 ⇒ 不设归口，
    脚本库只会越滚越大，而且没人说得清哪个还在用。
+5. **单份体积**：`docs/rules/*.md` 单份 ≤ 20,000 字符（与 4,882 同口径：字符，不是字节）。
+   量「单份」不量「合计」——AGENTS.md 明写「按任务读一份，不要顺序通读」，风险载体是
+   **单文件读入的上下文**。旧的「`docs/rules/` 合计 ≤40 KB」已废止：出生即 57.4 KB，
+   此后动过 `docs/rules/` 的 106 个提交 **106 个超限**，且从无脚本检查。合计仍打印，只作观测量。
 
-退出码：0 全部通过；1 有阻断（预算超标 / 路由缺失 / 悬空引用）。
+退出码：0 全部通过；1 有阻断（预算超标 / 单份超标 / 路由缺失 / 悬空引用）。
 提示型（硬编码数字）不阻塞，只列出来。
 """
 from __future__ import annotations
@@ -35,6 +39,7 @@ ROOT = Path(__file__).resolve().parent.parent
 AGENTS = ROOT / "AGENTS.md"
 RULES_DIR = ROOT / "docs" / "rules"
 INJECT_BUDGET = 4882  # 字符数，不是字节
+FILE_BUDGET = 20000  # 字符数，与 INJECT_BUDGET 同口径（docs/rules 单份上限）
 
 # 只查这几种前缀，避免把书里的相对路径误判成文档引用
 PATH_RE = re.compile(r"`((?:docs|\.memory|scripts)/[^`\s]+?)(?:#L\d+(?:-L\d+)?)?`")
@@ -190,6 +195,24 @@ def main() -> int:
                 bad.append(f"profile「{k}」对应的体裁目录不存在：notes/books/{k}/")
         if profs and not any(b.startswith("genre-profiles") or b.startswith("profile") for b in bad):
             print(f"✅ 体裁 profile {len([k for k in profs if not k.startswith('_')])} 份，字段齐、目录对得上")
+
+    # —— 7. 单份体积（2026-12-10 立）——
+    # 为什么量「单份」不量「合计」：AGENTS.md §2 明写「按任务读一份，不要顺序通读」，
+    # 风险载体是单文件读入的上下文；量合计会让每次合法新增都必然违反 ⇒ 死条款。
+    # 旧条款「docs/rules/ 合计 ≤40 KB」实证（2026-12-10）：出生即 57.4 KB，此后动过
+    # docs/rules 的 106 个提交 106 个超限（零通过率），grep 不到任何脚本检查它。
+    # 合计仍打印一行（观测量：规则条数膨胀的唯一代理指标），但不判红。
+    md_files = sorted(RULES_DIR.glob("*.md"))
+    sized = [(len(f.read_text(encoding="utf-8")), f.name) for f in md_files]
+    oversize = [(n, nm) for n, nm in sized if n > FILE_BUDGET]
+    if oversize:
+        bad.append(f"docs/rules 单份 > {FILE_BUDGET} 字符（只许先拆再追加）："
+                   + "、".join(f"{nm} {n}（超 {n - FILE_BUDGET}）" for n, nm in oversize))
+    elif sized:
+        tight_n, tight_nm = max(sized)
+        print(f"✅ docs/rules {len(sized)} 份单份均 ≤ {FILE_BUDGET} 字符"
+              f"（最紧 {tight_nm} {tight_n}，余 {FILE_BUDGET - tight_n}）")
+    print(f"ℹ️  docs/rules 合计 {sum(n for n, _ in sized)} 字符（观测量，不判红）")
 
     # —— 提示型：硬编码数字 ——
     for f in [AGENTS, *sorted(RULES_DIR.glob("*.md"))]:
