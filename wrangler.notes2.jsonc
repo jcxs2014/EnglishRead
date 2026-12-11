@@ -2,6 +2,9 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "englishread2",
   "compatibility_date": "2025-08-01",
+  // 只走自定义域名 en2.natoms.dpdns.org；关掉 workers.dev 别名与预览 URL
+  "workers_dev": false,
+  "preview_urls": false,
   "assets": {
     "directory": "./site/public2",
     "not_found_handling": "404-page"
