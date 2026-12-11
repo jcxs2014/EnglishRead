@@ -11,7 +11,7 @@ YAML 真解析由 scripts/_fm_scan_node.js 用 **Quartz 同源的 yaml 库**在�
 （逐文件起 node 进程会慢到跑不动，故批量）。
 
 用法：
-  python3 scripts/check_frontmatter.py                 # 扫 notes/ + notes1/ 全库
+  python3 scripts/check_frontmatter.py                 # 扫 notes/ + notes1/ + notes2/ 全库
   python3 scripts/check_frontmatter.py --dir notes     # 只扫一个根
   python3 scripts/check_frontmatter.py --book "<slug>" # 只扫一本书
 
@@ -111,7 +111,7 @@ def main():
     if args.dir:
         roots = [args.dir]
     else:
-        roots = [d for d in ('notes', 'notes1')
+        roots = [d for d in ('notes', 'notes1', 'notes2')
                  if os.path.isdir(os.path.join(ROOT, d))]
 
     try:

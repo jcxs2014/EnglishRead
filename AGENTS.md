@@ -6,8 +6,8 @@
 
 ## 1. 工作区
 - 根：`~/Documents/Works/EnglishRead/`（所有 md 存于此）
-- 两个书库根：`notes/books/`（主站，`build.sh`）与 `notes1/books/`（分站，`build1.sh` → Worker `englishread1`）
-- **两个根的规则/模板/门禁完全相同**；找书、开新书都要看两个根。分站构建需 `--max-old-space-size=6144`。
+- 三个书库根：`notes/books/`（主站 `build.sh`）、`notes1/books/`（分站 `build1.sh`→`englishread1`）、`notes2/books/`（归档站 `build2.sh`→`englishread2`）
+- **三根规则/模板/门禁完全相同**；找书、开新书都要看三根。分站构建需 `--max-old-space-size=6144`。
 
 ## 2. 开工路由（按任务读一份，别全读）
 | 任务 | 读 |

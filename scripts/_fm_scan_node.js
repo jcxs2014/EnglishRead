@@ -26,7 +26,7 @@ const IGNORE_DIRS = new Set([
 ]);
 
 const roots = process.argv.slice(2);
-if (!roots.length) roots.push(path.join(ROOT, "notes"), path.join(ROOT, "notes1"));
+if (!roots.length) roots.push(path.join(ROOT, "notes"), path.join(ROOT, "notes1"), path.join(ROOT, "notes2"));
 
 const out = [];
 for (const base of roots) {

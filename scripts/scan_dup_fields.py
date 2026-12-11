@@ -45,7 +45,7 @@ def scan_file(path):
 
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
-    roots = args or ["notes/books", "notes1/books"]
+    roots = args or ["notes/books", "notes1/books", "notes2/books"]
     per_book = defaultdict(int)
     per_file = defaultdict(int)
     for root in roots:

@@ -42,7 +42,7 @@ novels 10 / mystery-thriller 3。根因是口径只认 4 个 H2 标题
 ⚠️ **我踩的坑（留作取证反面）**：撞出这个形态时我先断言上面四本「均无 `text/` 也无 epub」，
 复核发现**全错**——它们分别有 10 / 18 / 40 / 43 个 `text/*.txt`（68 万 / 48 万 / 70 万 / 48 万字符），
 错因是我用单一路径 `notes*/books/*/<slug>` 找书，而**体裁目录名不统一**
-（`short-story-anthologies` vs `short-story-antheses`）、且书在 `notes/` 与 `notes1/` 下的归属不同。
+（`short-story-anthologies` vs `short-story-antheses`）、且书在 `notes/`、`notes1/`、`notes2/` 下的归属不同。
 ⇒ **任何「某书没有 X」的全库统计，先把命中路径打出来看**——路径写错时结论会整体反向。
 （顺带暴露第二个形态：`ENT_PAT` 允许连字符，于是中文的「Giles 与 Layla」被粘成
 伪专名 `Giles-Layla`——这类假红已在 `--wide` 说明里标注为已知缺口。）
