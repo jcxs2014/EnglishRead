@@ -3,9 +3,22 @@
 // 输出 NDJSON：每行 {file, ok, err?, type?, scalar?}，由 check_frontmatter.py 汇总。
 const fs = require("fs");
 const path = require("path");
-const ROOT = "/Users/jcxs2014/Documents/Works/EnglishRead";
+// ⚠️ 根目录必须从脚本位置推导，不能写死本机绝对路径（2026-12-11 云构建失败实证：
+//    CI 上仓库在 /opt/buildhome/repo，写死的 /Users/... ⇒ Cannot find module …/site/node_modules/yaml）。
+const ROOT = path.resolve(__dirname, "..");
 const SITE = path.join(ROOT, "site");
-const YAML = require(path.join(SITE, "node_modules/yaml"));
+// yaml 装的是 site/ 的依赖（build.sh 先 `cd site && npm install`），而本脚本在 scripts/，
+// 默认模块解析找不到它 ⇒ 显式按 SITE 解析，最后再兜底一次 Node 常规解析。
+function loadYaml() {
+  const candidates = [path.join(SITE, "node_modules", "yaml"),
+                      path.join(ROOT, "node_modules", "yaml"),
+                      "yaml"];
+  for (const c of candidates) {
+    try { return require(c); } catch (e) { /* 试下一个 */ }
+  }
+  throw new Error("找不到 yaml 解析器：先在 site/ 跑 npm install（试过 " + candidates.join(" / ") + "）");
+}
+const YAML = loadYaml();
 
 const IGNORE_DIRS = new Set([
   "node_modules", "public", "public1", ".git", ".obsidian",
