@@ -66,3 +66,4 @@
 | `../COLLABORATION_ARCHIVE_README.md` | 查历史板 | 归档板的日期索引 |
 | `../COLLABORATION_ARCHIVE_26*.md` | 检索半年前的消息 | 按月归档的协作板（只读） |
 | `AI_2026-11-03_总览轻量体检与金句子项存量.md` | 总览零门禁区；lane ㉑ 判据；9 本存量不回溯的依据 |
+| `AR_2026-12-11_CF构建OOM与三根拆分.md` | 查 CF 构建失败 / 内存上限 / `notes2` 由来 / 部署耗时与自动触发 | 主站 194 MB·14.6k 篇打爆 8 GB 构建机（本地峰值 5.7–5.9 GB，~0.39 GB/千篇）；contentIndex 与 AST 两个假设均已排除；切 273 本到 notes2（133 MB）后 CF 构建 5 分钟；`workers_dev`/`preview_urls` 关闭与 push 自动构建验证 |
