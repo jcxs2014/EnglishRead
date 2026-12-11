@@ -139,6 +139,8 @@ def write_index(path: Path, header: list[str], sections, note_lines: list[str]):
         out.append(line)
     while out and out[-1] == "":
         out.pop()
+    if note_lines:
+        out.append("")
     out.extend(note_lines)
     for title, rows in sections:
         if not rows:
@@ -230,7 +232,12 @@ def main() -> int:
         for r in rows:
             lines.append(f"- {r['slug']} ({r['files']} md)")
         lines.append("")
-    mp.write_text("\n".join(lines), encoding="utf-8")
+    block = "\n".join(lines)
+    if mp.exists():
+        prev = mp.read_text(encoding="utf-8").rstrip()
+        block = (prev + "\n\n## 追加批次（" + __import__('datetime').date.today().isoformat() + "）\n"
+                 + block.split("\n", 1)[1])
+    mp.write_text(block + "\n", encoding="utf-8")
 
     # 书单：主站剔除、分站新建
     main_idx = src_root / "books" / "index.md"
@@ -252,18 +259,24 @@ def main() -> int:
 
     dst_idx = dst_root / "books" / "index.md"
     dst_idx.parent.mkdir(parents=True, exist_ok=True)
+    prev_by_title = {}
+    if dst_idx.exists():
+        _, prev = parse_index(dst_idx)
+        prev_by_title = {t: rows for t, rows in prev}
+    all_sections = [(t, prev_by_title.get(t, []) + rows) for t, rows in moved_sections]
+    total_dst = sum(len(r) for _, r in all_sections)
     dst_header = ["---", f"title: 书单（{args.dest}）", "---", "", "# 书单", "",
-                  f"{args.dest} 分站书籍清单，共 **{sum(len(r) for _, r in moved_sections)}** 本，按体裁分类。",
+                  f"{args.dest} 分站书籍清单，共 **{total_dst}** 本，按体裁分类。",
                   "主站书单见 englishread.jcxs2014.workers.dev。",
                   "每个条目链接到本站对应书籍目录，精读内容以 `ch*.md` 逐章呈现。"]
-    write_index(dst_idx, dst_header, moved_sections, [])
+    write_index(dst_idx, dst_header, all_sections, [])
 
     # 分站首页
-    nav = [f"- [{GENRES[g]}](books/{g}/)（{len([x for x in chosen if x['genre'] == g])} 本）"
-           for g in GENRES if any(x["genre"] == g for x in chosen)]
+    counts = {t: len(rows) for t, rows in all_sections}
+    nav = [f"- [{t}](books/{g}/)（{counts.get(t, 0)} 本）" for g, t in GENRES.items() if counts.get(t)]
     home = ["---", "title: EnglishRead 书籍分站 2", "---", "", f"# EnglishRead 书籍分站（{args.dest}）", "",
             "主站（englishread.jcxs2014.workers.dev）的**整书精读归档分站**。主站保留期刊类与最新在制书目；"
-            f"本站收录第二次滚动切割迁出的 **{len(chosen)} 本**整书精读。", "",
+            f"本站收录滚动切割迁出的 **{total_dst} 本**整书精读。", "",
             "## 分类导航", ""] + nav + ["", "完整书单见 [书单](books/index)。", "", "## 说明", "",
             "- 精读内容以 `ch*.md` 逐章呈现，每本书目录下含 `00_概述` 等概述类文件",
             "- 本站与主站同源仓库、同构 Quartz 构建，由 Cloudflare Workers 独立部署（englishread2）",
