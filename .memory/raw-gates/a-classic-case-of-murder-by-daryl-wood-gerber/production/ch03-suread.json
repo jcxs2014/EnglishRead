@@ -1,0 +1,67 @@
+{
+ "book": "a-classic-case-of-murder-by-daryl-wood-gerber",
+ "chapter": "ch03",
+ "text": "notes/books/mystery-thriller/a-classic-case-of-murder-by-daryl-wood-gerber/text/ch03_chapter_2.txt",
+ "facts": [
+  {
+   "fact": "Allie 到 Amber Lantern，提着 Darcy 和给 Noeline 的礼物下车进门。",
+   "anchor": "lifted Darcy in his cat carrier, and gathered the gift I’d wrapped for Noeline.",
+   "start": 1388,
+   "end": 1467
+  },
+  {
+   "fact": "Noeline 从不撕包装纸，会小心揭开每个胶带和纸。",
+   "anchor": "Noeline was not the kind of person who would tear off wrapping paper. Ever.",
+   "start": 4865,
+   "end": 4940
+  },
+  {
+   "fact": "礼物是 16 英寸玻璃纤维狄更斯胸像，Noeline 高兴得尖叫。",
+   "anchor": "She withdrew a bust of Charles Dickens and hooted.",
+   "start": 5340,
+   "end": 5390
+  },
+  {
+   "fact": "Tegan 说 Scroggie 和他雇的古籍商 Gilbert 正在路上。",
+   "anchor": "Scroggie and the antiquarian he hired are on their way over.",
+   "start": 6451,
+   "end": 6511
+  },
+  {
+   "fact": "Blue Lantern 房间编号，Amber Lantern 房间用花名，Allie 住三楼 Peony。",
+   "anchor": "rooms at the Blue Lantern were designated by numbers. For the Amber Lantern",
+   "start": 6908,
+   "end": 6983
+  },
+  {
+   "fact": "Scroggie 把《圣诞颂歌》初版放在 inn 展示到派对后一天。",
+   "anchor": "It was a first edition of A Christmas Carol, which Scroggie was putting on display at the inn until the day after the party.",
+   "start": 9502,
+   "end": 9626
+  },
+  {
+   "fact": "Noeline 说已雇武装保安 24/7 在现场。",
+   "anchor": "We’ve hired an armed guard to be on-site twenty-four/seven.",
+   "start": 10436,
+   "end": 10495
+  },
+  {
+   "fact": "但 inn 没有任何安防系统，Noeline 拒绝装。",
+   "anchor": "The inn had no security cameras. In fact, it had no security anything.",
+   "start": 10729,
+   "end": 10799
+  },
+  {
+   "fact": "Gilbert 同意鉴定 novella，换免费住一周。",
+   "anchor": "Gilbert had agreed to authenticate the novella and for his services was granted a free week’s stay at the inn.",
+   "start": 9704,
+   "end": 9814
+  },
+  {
+   "fact": "Pippa 撞到餐桌，茶托茶杯饼干盘散落，Allie 感到 doom。",
+   "anchor": "Pippa bumped into the dining table, which sent the tea tray, teacups, and platter of cookies sprawling.",
+   "start": 14490,
+   "end": 14593
+  }
+ ]
+}
