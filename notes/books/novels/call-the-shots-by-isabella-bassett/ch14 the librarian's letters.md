@@ -126,4 +126,4 @@ modified: "2026-12-12"
 | ascribe | 把……归因于，把……说成 | It would be just like Mrs. Tumlin and her daughter to ascribe a sinister meaning to something so innocent. |
 
 ## 一句话总结
-加纳小姐来电告知政府的人带走了 Daley 小姐，全村因此站到牧师一边，对白厅与苏格兰场摆出一堵沉默的墙；Lady Upton 心灰意冷，躲在花园里不接电话，却又想不通官员们为何还留在村里。三天后 Tumlin 太太带着 Gladys 上门，接线女仆交出她一直没敢说的规律：Liverseed 每月往伦敦不同地址寄包裹，再打电话问「你们收到了吗」，而最近几次寄的是大英博物馆。叙述者把这读成「她在寄书稿」，可这次造访已经把她重新拉回了案子。
+加纳小姐来电告知政府的人带走了 Daley 小姐，全村因此站到牧师一边，对白厅与苏格兰场摆出一堵沉默的墙；Lady Upton 心灰意冷，躲在花园里不接电话，却又想不通官员们为何还留在村里。三天后 Tumlin 太太带着 Gladys 上门：Gladys 先承认是自己把 Garner 的话报给了警方、才害 Daley 被捕，随后才交出那条一直没敢说的规律：Liverseed 每月往伦敦不同地址寄包裹，再打电话问「你们收到了吗」，而最近几次寄的是大英博物馆。叙述者把这读成「她在寄书稿」，可这次造访已经把她重新拉回了案子。

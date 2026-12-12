@@ -15,7 +15,7 @@ modified: "2026-12-12"
 ## 精读
 > **原句 1:** "“The girl said she was connecting a man on the telephone here, when he was shot,” the doctor continued uneasily. “She was a bit flustered while she was telling me this. It had taken her a good few minutes to track me down, as I was not at the surgery, but out on a call at the Carthrite farm about a lad with a nasty gash.”"
 
-**中文理解**：「那姑娘说，她当时正把电话接到这儿的一位先生那里，他就在那一刻中了枪，」医生不安地接着说。「她跟我说这事的时候有点慌。她花了好几分钟才找到我，因为我不在诊所，是出诊去了卡特赖特农场，看一个伤口很深的少年。」
+**中文理解**：「那姑娘说，她当时正把电话接到这儿的一位先生那里，他就在那一刻中了枪，」医生不安地接着说。「她跟我说这事的时候有点慌。她花了好几分钟才找到我，因为我不在诊所，是出诊去了卡思赖特农场，看一个伤口很深的少年。」
 
 **关键词**：connecting a man / flustered / track me down / Carthrite farm / nasty gash
 

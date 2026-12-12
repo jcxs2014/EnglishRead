@@ -45,11 +45,11 @@ modified: "2026-12-12"
 
 > **原句 4:** "“I cannot believe that you have engaged Miss Daley as your secretary,” Miss Garner said in a hushed tone, seizing the opportunity afforded by the subject’s having stepped back into the house for a light cardigan to vent her opinion. A woman of strong convictions, Miss Garner rapped her spoon on her saucer to underscore her disapproval."
 
-**中文理解**：「我真不敢相信你竟聘了 Daley 小姐当秘书，」Garner 小姐压低声音说——她趁当事人回屋拿薄开衫的空当，赶紧把意见倒出来。她是个信念坚定的人，用勺子敲着茶碟强调自己的反对。从乡下粗花呢到实用的布洛克鞋，她整个人就是「乡村体面」的化身。
+**中文理解**：「我真不敢相信你竟聘了 Daley 小姐当秘书，」Garner 小姐压低声音说——她趁当事人回屋拿薄开衫的空当，赶紧把意见倒出来。她是个信念坚定的人，用勺子敲着茶碟强调自己的反对。
 
 **关键词**：in a hushed tone / vent her opinion / rapped her spoon / strong convictions / underscore her disapproval
 
-**为什么这样写**：反对的话不是当面说的，要等人走开才说——这一笔比反对本身更能说明村里的规矩。敲茶碟这个动作把「体面」和「失礼」放在同一只手上：她一边维护体面，一边在茶桌上制造响动。粗花呢与布洛克鞋两件行头，替她把阶级和立场都穿在了身上。
+**为什么这样写**：反对的话不是当面说的，要等人走开才说——这一笔比反对本身更能说明村里的规矩。敲茶碟这个动作把「体面」和「失礼」放在同一只手上：她一边维护体面，一边在茶桌上制造响动。敲茶碟这个动作替她把阶级和立场都穿在了身上。
 
 **读者视角提示**：Miss Garner 的哥哥是村里的律师。后文若出现法律事务，多半会经由她这条线。
 

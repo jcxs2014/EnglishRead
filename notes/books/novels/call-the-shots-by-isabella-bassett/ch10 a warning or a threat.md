@@ -61,7 +61,7 @@ modified: "2026-12-12"
 
 **为什么这样写**：sat Miss Daley 用倒装，先把她像一幅画摆进窗框，再补头发与脸色两笔，读者先看到的是一幅肖像，不是一个病人。第二句的动词是 searched——她不是在望，是在搜；而搜出来的只有一点 shadows，这个结果让「告病」这个说法当场失效。作者不点破，只让这次检查落空。
 
-**读者视角提示**：昨天她脸色惨白，今天只剩眼下一点青影。叙述者没下结论，那个 searched 已经替她说完。
+**读者视角提示**：命案当天那次惨白之后，今天只剩眼下一点青影。叙述者没下结论，那个 searched 已经替她说完。
 
 > **原句 6:** "“Ha! Is that what they are telling people?!” Having thus exclaimed, Miss Daley blushed and turned her face to the window, perhaps realizing that she had revealed more than she’d meant."
 
