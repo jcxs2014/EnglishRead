@@ -30,11 +30,11 @@
 | ch18_chapter_16.txt | ch18 virginia sonar novosibirsk.md | Chapter 16 | ✅ rc=0（8块） | dbc1423a8 |
 | ch19_chapter_17.txt | ch19 helsinki chef asset.md | Chapter 17 | ✅ rc=0（8块） | c9cccee0f |
 | ch20_chapter_18.txt | ch20 new york un ambassador pike.md | Chapter 18 | ✅ rc=0（9块） | 09fe0b6bc |
-| ch21_chapter_19.txt | ch21 *.md | Chapter 19 | 进行中 | |
-| ch22_chapter_20.txt | ch22 *.md | Chapter 20 | 未开工 | |
-| ch23_chapter_21.txt | ch23 *.md | Chapter 21 | 未开工 | |
-| ch24_chapter_22.txt | ch24 *.md | Chapter 22 | 未开工 | |
-| ch25_chapter_23.txt | ch25 *.md | Chapter 23 | 未开工 | |
+| ch21_chapter_19.txt | ch21 un security council motion.md | Chapter 19 | ✅ rc=0（9块） | 867b27bb1 |
+| ch22_chapter_20.txt | ch22 finnmark trip wire ridge.md | Chapter 20 | ✅ rc=0（5块） | 2ff4f0442 |
+| ch23_chapter_21.txt | ch23 virginia mysterious machinery sound.md | Chapter 21 | ✅ rc=0（6块） | 9346f7319 |
+| ch24_chapter_22.txt | ch24 oni acoustic report.md | Chapter 22 | ✅ rc=0（6块） | deea87b41 |
+| ch25_chapter_23.txt | ch25 *.md | Chapter 23 | 进行中 | |
 | ch26_chapter_24.txt | ch26 *.md | Chapter 24 | 未开工 | |
 | ch27_chapter_25.txt | ch27 *.md | Chapter 25 | 未开工 | |
 | ch28_chapter_26.txt | ch28 *.md | Chapter 26 | 未开工 | |
