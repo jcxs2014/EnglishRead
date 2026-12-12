@@ -54,7 +54,7 @@ modified: "2026-12-12"
 **中文理解**：看着医护为他处理伤口，Aloysia 满脸愧疚。随后 Mahonia 从身边走过，她缩了一下肩，把头转开。
 **关键词**：stared guiltily、hunched、turned her head
 **为什么这样写**：两个动作说明她在怕谁：伤者的疼让她愧疚，Mahonia 的经过让她躲。作者不看她的心理，只写身体姿态（hunched、turned her head），于是读者能感到她此刻同时被内疚和权威压着。Mahonia 这一章的出场只在这一句里，却已经说明：她仍然在场，而且仍是能让 Aloysia 躲开的人。
-**读者视角提示**：Mahonia 在上一章还护过她；这一章她从她能面对的人变成了她不敢面对的人。
+**读者视角提示**：Mahonia 先前还在议会面前想护住她（ch02 Ulmus 说你再也护不住她了）；这一章她从能面对的人变成了她不敢面对的人。
 
 > **原句 7:** "The Second-Most High Elderly Elder had arrived at the chapel with the watch. Now she was supervising their spreading the tapestry across the snow outside, putting the flames out before the magic’s effects could wear off and the fire could spread again."
 

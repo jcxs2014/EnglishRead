@@ -1,0 +1,541 @@
+
+=== ①相对章号：19 行 ===
+ch02 chapter 1.md:113 **读者视角提示**：这一句在章末，而 Aloysia 已经离开；读者要留到下一章才知道这句宣判落下来之后，她到底面临什么。
+ch03 chapter 2.md:22 **读者视角提示**：Wick 是 Hollis 和 Ivy 对她的昵称；下一章你会看到 Hollis 也这么叫她。
+ch03 chapter 2.md:64 **读者视角提示**：这是本章唯一回指上一章的地方；把 Ulmus 的名字记下来，它后面还会再出现。
+ch03 chapter 2.md:77 **为什么这样写**：Hollis 先用一个词顺着姐姐的玩笑，再一口气甩出四个褒义词，最后收在一句冷静的结论上。作者用同一段对话完成了两件事：把 Ivy 从「女儿若不魔法怎么办」的焦虑里拉出来，同时让读者看到 Hollis 哄人的方式——先
+ch04 chapter 3.md:10 - **情感弧线位置**：事故现场。上一章的「一片白」在这一章变成一场具体的混乱，Aloysia 从旁观者变成唯一能调动魔法的人，Hollis 从调查者变成护她的人。
+ch04 chapter 3.md:63 **为什么这样写**：作者借一个人被允许进门，向读者补出了这套社会的规矩，也顺手承继了上一章的议题：非魔法者被排除在仪式之外。她开始怀疑「这一切是不是梦」时，读者才意识到这处错位有多不合常理。紧接着作者又替她把怀疑解掉，理由不是规矩变了，而
+ch04 chapter 3.md:78 **读者视角提示**：作者在这里正面回应了上一章 Hollis 说的「羽毛对不上」——该来的坏人，被一群胖鸟取代了。
+ch05 chapter 4.md:57 **读者视角提示**：Mahonia 在上一章还护过她；这一章她从她能面对的人变成了她不敢面对的人。
+ch05 chapter 4.md:105 **为什么这样写**：一只猫龙在众人眼里长着两条尾巴，这个场面从上一章的笑点变成了一句需要压低声音说的话。作者用「闭眼再看」表现他的怀疑，用她的低声说出真相，读者便知道这已不是可爱，而是麻烦。前两章她被人围看时的紧张，此刻正式落地。
+ch05 chapter 4.md:120 **读者视角提示**：记住这句话。她此刻确实没有队伍，下一章要看她怎么把这句话变成真的。
+ch06 chapter 5.md:21 **为什么这样写**：这一句话把 Littlewick 出丑的代价落到一群陌生人身上：一个母亲用「它」指一只活物，用「有问题」当隔离的理由。作者不写她们的恐惧，只写动作和一句短话，读者便感到这只多长了一条尾巴的猫龙已经被划进了「不该靠近」的
+ch06 chapter 5.md:64 **读者视角提示**：这个「无魔法季」很可能就是下一章真正的难关；先别当它是闲笔。
+ch07 chapter 6.md:50 **读者视角提示**：这句内心话要连着上一章的“离开”一起读；她走不是任性，是走投无路。
+ch07 chapter 6.md:99 **读者视角提示**：俗名比学名更好记；下一章若再出现海龙，先在脑子里把珍珠光对上。
+ch07 chapter 6.md:119 **为什么这样写**：章末用一个会动的背包收束：里面装着二十三只鸟，它当然想出来。作者把危险写成滑稽的弹跳，读者刚松口气又被提醒：船舱里带着一群不该放出来的鸟。下一章的麻烦，就藏在这只包里。
+ch07 chapter 6.md:120 **读者视角提示**：最后一行是钩子；鸟飞不飞、谁能管住它们，下一章马上要回答。
+ch08 chapter 7.md:21 **为什么这样写**：开场先把危险写成滑稽：不是船矮，是包太活。lifted her off her feet 这个动作让读者立刻明白，包里那二十三只鸟已经不是行李，而是会自己起飞的麻烦。作者借这一下冲突，把上一章的钩子接住了。
+ch08 chapter 7.md:36 **读者视角提示**：回指上一章：Littlewick 被藏在 Shikha 包里，正是为这条规矩。
+ch08 chapter 7.md:92 **读者视角提示**：这句回收了上一章“九成绒羽能挤缝”的说法。
+
+=== ②绝对断言：56 行 ===
+00_情感节点.md:28 **叙事概括**：唯一的地震来自守护龙之死，鸟群由此惊醒；Aloysia 抢下送鸟差事并宣称自己有一支队伍。
+00_金句精选.md:50 **呼应关系**：与⑬ neither 连读：Snowball 的否定回答，是对这一标签的第一次正面拆解。
+00_金句精选.md:71 **呼应关系**：与⑯ Felis clarus 连读：条件在终局被兑现时，答案才第一次以名字形式落地。
+ch01 prologue.md:21 **为什么这样写**：开场先没有神兽，描写的只是一叠纸。手写笔记与书桌抽屉暗示学问是在私底下做的；discovered 把她的丈夫写成只能在她死后才看见这些的人，读者随之得到一条潜台词：作者本人从未打算公布它。seminal work 把这
+ch01 prologue.md:49 **为什么这样写**：全章第一次正面描写这头兽，用的却是「居民讲故事」，而前面刚说过第一手证据无法取得。外形由两样熟悉的动物拼起来，鹿的部分负责「野生、陆地、警觉」，天鹅的部分负责「水面、飞翔、白」，于是这头兽的不可能只在拼合处，不在任何一
+ch01 prologue.md:50 **读者视角提示**：这是全章唯一一派田园的句子；后面三句会一层层给这只鹿加上烧穿常识的属性。
+ch01 prologue.md:56 **为什么这样写**：蓝色和火焰在视觉上互相抵消：蓝是冷的，火是热的，把两者叠在同一张皮毛上，读者反而更想看一眼。without injury 是句中唯一关乎这条兽的属性的词：不是火多漂亮，是它烧过之后毫发无伤。blazing all ov
+ch01 prologue.md:78 **读者视角提示**：这是全章第一次出现「我」；前面全是转述与资料，到这里才是作者自己的判断。
+ch02 chapter 1.md:28 **为什么这样写**：信件体把「请你来帮忙」写成「要求你到场」。essential、required、sharp 三个词把语气推到紧到不能再紧，却又没给 Aloysia 一点商量的余地。前半句给的理由顺带暴露了她被选中的真正原因：她是唯一一
+ch02 chapter 1.md:77 **为什么这样写**：铅笔刚敲完 Ulmus 的头，Ulmus 却把矛头指向唯一手里还拿着魔杖的人：焦点不在谁动了手，而在「谁看起来动了手」——Aloysia 拿着魔杖，就是凶手；Mahonia 把魔杖收进帽带、喝着汤，就是清白的。inno
+ch02 chapter 1.md:92 **读者视角提示**：她留下时没提那场命名礼，而是先想到自己的表现；后面她在雪地里承诺「明天就有一份活」时，也只是 wild guess，Mahonia 从未亲口答应。
+ch03 chapter 2.md:12 - **人物弧线**：Aloysia 从劝慰者变成被围观者，再到第一个把「羽毛」与案件连起来的人；Hollis 的可靠性第一次被写出（调查细节、握住她的手）。
+ch03 chapter 2.md:113 **读者视角提示**：注意牧师是「照规矩」的那一方；本章后面出事时，最先起作用的也是人群而非仪式本身。
+ch03 chapter 2.md:120 **读者视角提示**：她的那几下掌声是这章最让人别扭的一笔；作者用它提醒你，反应总是比事实慢半拍。
+ch04 chapter 3.md:35 **为什么这样写**：猫龙第一次在危险里起作用，动作全在「抓」。indignant parrot 这个比喻把紧张时机灵地化成滑稽：一只被踩了的小兽顾不上体面，只想着爬高。作者随后把镜头转给那个逆流的人，两个动作一前一后，构图就清楚了——所有
+ch04 chapter 3.md:84 **为什么这样写**：Hollis 的出场被他刚捡起的东西写活了：一只卡在斗篷上的泰迪熊，说明他这一路一直在替人捡东西。horror and confusion 两句并列，读者第一次看见这个穿制服的人失去分寸。而 Aloysia 的「还没想
+ch04 chapter 3.md:112 **为什么这样写**：视角只给到头顶——她被人抱着，看不见脸，读者也就先看到一份无言的依靠。squeezing 这个动词不是温柔的，而是用力的，像在确认她还在。作者最后补一句 the second time today，读者需要记起第一次：
+ch04 chapter 3.md:148 命名礼的混乱在礼拜堂里炸开，被当成 Carver 家的闯入者其实是一群粉色羽尖的雪精灵鸟，这个发现在慌乱里把 Aloysia 变成了唯一能抬井灭火的人，而 Hollis 在火光里把她从洒落的液态魔法前撞开。
+ch05 chapter 4.md:28 **为什么这样写**：作者用门窗交代了方向：背后有封好的地窖，也有敞开的大门。这两个口子一个连着鸟群来的地方，一个连着外面的事故现场。她坐在地上、感受到石板的凉，是这一章唯一一处安抚；而「像梦一样」这句让读者知道她的神经还没回过味来。
+ch05 chapter 4.md:50 **读者视角提示**：她抬井灭火的那一下，现在被点明是「冻火」；这是本章的第一次反转。
+ch05 chapter 4.md:77 **为什么这样写**：这一段是全书第一次地理交代，可它的意义不在地理，而在惊讶：人人都知道 Sorcellia，却没人知道它也是猫龙的家乡。作者只用两句填上这个信息缺口，同时把一套藏在世界里的知识体系摆出来：猫龙、雪精灵鸟、魔法，同出于一条
+ch05 chapter 4.md:92 **读者视角提示**：她为什么最先想到地震？因为她出生后经历过的唯一一次地震，正好发生在某个大家都知道的日子。
+ch05 chapter 4.md:98 **为什么这样写**：这句把一个地理事实接上了她的私人经历：那唯一的震动都是她熟识的龙死去时留下的，于是「地震」不再是描述，而是一笔旧账。作者的叙事句号换成省略号，再紧接一句自我判决，中间没有任何过渡，这种突兀正是她此刻的心境：她不是推理出
+ch05 chapter 4.md:99 **读者视角提示**：守护龙之死与她有关，后面会再提；这里是全章第一次把她的错误与一道更早的裂痕接起来。
+ch06 chapter 5.md:12 - **人物弧线**：Aloysia 从等队伍的人，变成懂得把朋友拉进来的人；她第一次把自己家的事和一个更大的世界连在一起。
+ch06 chapter 5.md:36 **读者视角提示**：这是她对感情的第一次开放式解读：她担心自己不值得被想念；这个担心在本章后半段还会延伸到她与整个世界的关系。
+ch06 chapter 5.md:47 **中文理解**：「你要跟我去 Sorcellia？」她的嗓音比平时高，末尾甚至走了调。说好的装淡定呢。「警备队那边怎么办？」她脱口而出，耸耸肩，避开他的眼睛。装出不在意，让她觉得自己像一个她从来没有当过的、闷闷不乐的少女。
+ch06 chapter 5.md:77 **为什么这样写**：这是一段唱歌，作者把它完整地放在正文中间，用四句交代旧谶的结尾。Thistle（蓟）已经在前文被解释成 Aloysia，Snapdragon 则指另一个角色；这一节的功能是把上一部的故事盖上，同时留出一个「还有话没说完
+ch06 chapter 5.md:78 **读者视角提示**：这是全章唯一一次用诗歌推进情节；「Closer」这两个字后面会真的引出下一段。
+ch06 chapter 5.md:98 **为什么这样写**：这是全章唯一一次让两位女巫同时后退。作者不让她们解释，只写身体：血冷了、气屏住了、脚退后了。Hagwort 这个词被单独放在引号里说出口，读者此刻还不知道它是什么，只能从两人的反应里估量它的分量。一个市集的喧闹到这里被
+ch06 chapter 5.md:110 **中文理解**：近一个世纪没人把 hagwort 挂在门口了。它对魔法者从来没有真正的力量，可它的象征意思再清楚不过：Aloysia 这样的人不受欢迎，而且是在她自己的家乡。
+ch07 chapter 6.md:112 **为什么这样写**：这句把 faunaura 的设定落到实处：不是天上掉下来的怪兽，而是孩子们为了不做噩梦造出来的帮手。harmless 一词安抚了前面穿门那一幕的惊悚感，也让读者明白这类生物的善意。作者在这里第一次让“需求造生物”有了具
+ch07 chapter 6.md:154 被 Council 的书面负责、庇护所的忙碌和一连串拒绝卡住之后，Shikha 在厨房收到 Takanashi 教授的收养信，一行人赶着登上星光帆、海龙拖曳的大船，船舱里第一次遇见穿墙吃噩梦的 faunaura，而怀里二十三只鸟的背包已经开
+ch08 chapter 7.md:63 **为什么这样写**：这段把“第一次出远门”的震撼写成认知装不下。theoretically 与 actually 的对照很轻，却点出本地人的天地有多窄。读者跟着她转身看天，会感到这不是观光，是生活圈第一次被撑开。
+ch08 chapter 7.md:113 **读者视角提示**：这只猫龙在这一章不是被藏的宠物，而是唯一能搬运鸟食的帮手。
+ch11 chapter 10.md:33 **中文理解**：她和 Hollis 看着前面的人走进橙光提请求；她这才意识到 Littlewick 是房里唯一的猫龙，怀疑他是否被允许在场，魔法人是否也被允许，好在照料人已经放她进来，现在后退太迟，她只能看别人怎么做然后照做。
+ch12 chapter 11.md:54 **中文理解**：他们接近 Sage City Nature Reserve 的入口；这是他们遇到的最大的 faunaura arch，sea-green and silver 上 finished with white silk；fabr
+ch13 chapter 12.md:43 **读者视角提示**：记住 Snowball 是最先 twitter and struggle 的那一只；后面的整群起飞，起点就在她这只鸟的动作上。
+ch17 chapter 16.md:82 **中文理解**：这位 mycologist 接着说，作为交换，这类真菌会保护树；传说称，与 Nonignis bratus——common name 是 watergill——合作的树，会是野火之后唯一还站着的树。
+ch18 chapter 17.md:105 **为什么这样写**：求救先落到Shikha的身体僵住，再让Lán launched herself成为唯一的移动者；最后一句把后果落在bookcase crashed on top of Lán上，救援动作和代价紧挨在一起。
+ch21 chapter 20.md:60 **中文理解**：Banning 先说 Like when I harvested the ingredients for the next stage of Mr Longcaster’s spell；她 lifted 一只装满 plan
+ch23 chapter 22.md:9 - **一句话概括**：次日清晨，Aloysia 被 scream 惊醒，在 Hollis 的 mattress 旁的地板上醒来后去找 Littlewick，第一次不再是去救别人躲开 Littlewick，而是去救 Littlewick 本
+ch23 chapter 22.md:25 **中文理解**：她走到敞开的门边，感到一阵 relief：几天来第一次，她是去救 Littlewick，而不是把别人从 Littlewick 身边救开。
+ch27 chapter 26.md:13 - **叙事手法**：逃出段以窗边动作、Lán 跑回 entryway 时摔倒与 Shikha 拉她起来推进；上坡段把鞋、停步与 scout 压力并置；进镇段先写日落与 buildings，再给 town 是唯一选项的判断；回想段把 tru
+ch27 chapter 26.md:109 **中文理解**：开头一句把界线收成 you either do or you don’t；Lán 仍是 businesslike 的样子；她说自己认识过许多 nice、attractive 的女性，却从未有过对 Shikha 那样的感受。
+ch30 chapter 29.md:9 - **一句话概括**：众人进入 Gareth 在 fir trees 后宣布的 Blue Peak Sanctuary 后，先看到 paint peeled、vines hung、bare plinth 与 empty fountain 
+ch30 chapter 29.md:11 - **Tropes 兑现/反转**：兑现进入 sanctuary：Gareth 在 fir trees 后宣布后带众人穿过 arch，室内房间与 throne 上的生物出现；反转 Faunaura 与 sanctuary 的现存说法：生物
+ch34 chapter 33.md:109 **中文理解**：Hollis yelled 后 skidded in his tracks，在 Lán overbalanced 并从 Great Bearcat 上 tumbled off 时 caught 她；他 steadied 她
+ch35 chapter 34.md:60 **中文理解**：这段话说人们被告知要 trust magic，但生来能用 magic 的人并不总是用得最好的人；随后写有权势的 witches and wizards 没有以足够 care 对待 magic。
+ch35 chapter 34.md:67 **中文理解**：Lán 张着嘴看着 Shikha，像第一次看见她一样；Aloysia 也察觉局势发生了变化：她们意识到这不是 Shikha 在最近几分钟里临时作出的冲动决定。
+ch35 chapter 34.md:69 **为什么这样写**：前两句先写 Lán 张嘴与像第一次看见一样的神情，第三句才由 Aloysia 的察觉引出变化，并把“不是冲动决定”与“最近几分钟”写在同一句里，时间范围因此被压进这一句。
+ch36 chapter 35.md:9 - **一句话概括**：Aloysia先喊风向标危险，又压低声音建议不如让Shikha带走Great Bearcat，免得在场人全死；Shikha却压过她的话，指责Lán只把自己当小动物般疼爱，从未把她看作平等的人，又说人们被迫绝望、日日忧
+ch36 chapter 35.md:46 **中文理解**：这段话承接关于her的那部分，随后说说话者不知道守护者会是snow monkeys，却知道他们会是magical的，所以他们不会理解说话者正尝试的事；因此说话者需要Aloysia，这人被描述为expert in trees
+ch36 chapter 35.md:74 **中文理解**：Shikha终于hesitated，Aloysia意识到计划里有一部分是Shikha从未确定的；随后这段话说也许她内心有一部分曾希望them告诉她这样做没关系。
+ch36 chapter 35.md:135 Shikha揭露图书馆传奇、跨越海洋的反叛网络、让雪妖精吃干watergill上瘾再毁蘑菇的完整安排，坚持把大兽的魔法分给非魔法者；Lán以灾难史和致死风险警告，又当面问分享能否由个人决定，却在取出祖母绿戒指后拒绝交出、拒绝协助，Shikh
+ch41 chapter 40.md:53 **中文理解**：这段写她继续说他不在身边时自己像少了什么，半被这里的美景分神，她转身想看清每一棵树；她说自己总是更想和他在一起，无论他在哪里，脚都会自己找向他。
+
+=== ③年龄数字：254 行 ===
+00_概述.md:14 **一场命名礼，一片白羽。** Tangleroot 的女巫 Aloysia Papplewick 三十多岁才找到伴生猫龙 Littlewick，且至今未完成 Bond，在魔法界被当作怪人。Zinnia 的命名礼上，她刚替好友 Ivy 缓解
+00_概述.md:16 **一支现凑的队伍，一趟归乡路。** Aloysia 接下送二十三只雪精灵鸟回 Sorcellia 的任务，并当场宣布自己有一支队伍：非魔法巡查 Hollis、动物学家 Shikha Jaadoovaara、精通语言与民俗的女巫 Lán H
+00_概述.md:38 **Hollis Longcaster**：Tangleroot 历史上第一个非魔法 Shepherd（逾千年的第一人），魔法父母的非魔法儿子。他从巡查员、被抱着站稳的狼狈，到主动请缨同行、被 Ivy 托付照看；终局他以公开场合的坦白（被带
+00_概述.md:46 **Banning 与 Maya**：真菌学家母女。Banning 以六岁火灾的家庭创伤为动机研究 watergill 与树，以 theory 换同行资格，最终在水中被 lightning 击成 rigid、hair smoked、unco
+00_金句精选.md:36 **呼应关系**：与⑰ 公开宣告连读：两次都是在无凭据时先命名，再补上事实。
+00_金句精选.md:120 **呼应关系**：与⑰ 公开宣告连读：私下拼字与当众命名是同一行为的两次出现。
+ch01 prologue.md:9 - **一句话概括**：1776 年版《Rahhal's Compendium of the Faunaura》的未收录条目：一头蓝毛、火烧不伤、能随心消失的公鹿状野兽——Rahhal 认定它是 faunaura，却承认所有目击都只是家族传
+ch01 prologue.md:33 **中文理解**：国际自然科学图书馆购入此稿时，研究对象依然无法确认身份，因为它的繁殖周期是三到五百年才有一只后代。
+ch01 prologue.md:35 **为什么这样写**：把「认不出来」归给一个数字。三到五百年出一只后代，意味着在人的一生里几乎不重叠，字面上就预告了全书最重要的限制：这头兽几乎不可能被同一个人见过两次。owing to 是学术腔的因果标记，它让一个极端的生物设定听起来像是
+ch01 prologue.md:40 **中文理解**：此稿于 1759 年从 Rahhal 的鳏夫 Fahim Rahhal 手中购得；1935 年由 Katiba Madibo 为本次借展译出。
+ch01 prologue.md:42 **为什么这样写**：两条题注把人名和年份按文件的格式排到页边。widower 顺手补完了第一节留下的空白：那个翻抽屉的人，最后把笔记卖了出去。两个年份相隔一百七十六年，中间还夹着一个译者，读者由此得到一条漫长的保管链，而原始手稿只是其中第
+ch01 prologue.md:63 **为什么这样写**：前两句已经给足外形，这一句给它加一项与存在证据直接对撞的能力——能证明它存在的，恰恰是让它消失的那道光。at will（随心）把 vanish 从传说写成能力，而不是偶然；紧接着又用一个非常小的比喻（萤火虫）把奇观拉回
+ch01 prologue.md:77 **为什么这样写**：however 一句话把前面八句的壮丽降了级。Rahhal 没有否认故事好看，只否认它是证据：compelling 是让步，handed down 是撤回。family legends 这四个词特别刻薄——同一头兽会变
+ch02 chapter 1.md:9 - **一句话概括**：Aloysia 在 Ivy 的女儿 Zinnia 命名礼的清晨被市政厅一封信叫进 Huldra 雪林，逼她与打伤三名木匠的树精沟通；她读懂树精的「家人」与「死亡？」后才发现它们是在保卫被砍的银落叶松；她顺手提出的组队
+ch02 chapter 1.md:33 **中文理解**：她上一季秋天就和这位议员起过冲突，当时 Aloysia 被指控把整座 Tangleroot 山谷的魔法置于险境。Ulmus 正是负责裁决她命运的三位议员之一——也是那位若能得手就会要她命的人。
+ch02 chapter 1.md:40 **中文理解**：每只猫龙都是它两种祖先的不同组合：有的更偏猫，有的更偏爬行类。Littlewick 属于前者，除了背上的棘刺、毛茸茸的翅膀、两只短粗的角、与角相配的獠牙，以及此刻看不见的分叉舌头之外，几乎完全像猫。
+ch02 chapter 1.md:61 **中文理解**：Aloysia 的胃一紧。她根本算不上专家：她不但将近二十年没想过树精语，实际上也毫无与树精打交道的经验。
+ch02 chapter 1.md:63 **为什么这样写**：Mahonia 刚刚夸她是「专家」，下一句就是她胃里一紧。作者让她用两个否定句自己拆台：没想过、也没有经验。twenty years 一个数字就把她的履历清零。读者由此知道，她被寄予的期望是别人塞给她的，不是她自己挣来
+ch02 chapter 1.md:68 **中文理解**：如果你是专家，可以用两千个代表完整概念的符文与精灵交流，那样效率高得多。另一种办法是四十六个更简单的符号，每个对应一个发音。既然 Aloysia 前者只记得一小撮，她就只能用拼读的办法勉强应付。
+ch02 chapter 1.md:70 **为什么这样写**：这几乎是一段教材，但它出现在 Aloysia 正要在雪地里画字的时候。作者故意先讲清理想做法（两千个表意符文），再讲退而求其次的拼读法，最后才揭穿她只能走后一条路。两千与一小撮、四十余与勉强拼读，落差全在数量上，读者不
+ch02 chapter 1.md:91 **为什么这样写**：三个反问连成一道选择题：走，得罪 Ulmus；留，辜负 Mahonia；而真正让她坐定的是第三个选项——她怀疑这场会面是一次考核。trial 同时有「试炼」与「审讯」两义，这一个词就点破了 Mahonia 那句「专家」
+ch03 chapter 2.md:10 - **情感弧线位置**：开局章的缓冲与提速。前面大半章是熟人间的暖场（闺蜜、恋人、家族偏见），最后四块把暖场直接切进事故现场。
+ch03 chapter 2.md:28 **为什么这样写**：两个 what if 连成一串，正是母亲担心孩子失败时的真实句式。作者让她压低声音说，对外面那间房的喧闹只用一句听觉描述带过，于是读者的处境和 Aloysia 一样：站在门外，听见里面正在准备，却只能陪着一个快要崩溃的
+ch03 chapter 2.md:35 **为什么这样写**：作者用一句话解释了这场仪式的真正功能：它不是祝福，而是宣判。once and for all 把这一天写成不可撤销的裁决；后半句用母亲与父亲的对立把裁决具象成两条路。括号里的「or, rather, roll」是全书惯
+ch03 chapter 2.md:42 **为什么这样写**：叙事者用两个短句把 Kelile 排除在理解之外：他不是、他父母也不是。Try as he might 给了他一分尊重，随即用 couldn’t truly 收回。最后一句是本章的立场分界线——不是谁对谁错，而是「能不
+ch03 chapter 2.md:47 **中文理解**：她原地转身，看见 Hollis——Ivy 的弟弟，也是过去三个月里她一直在交往的男人——正站在门里。他一身藏青，臂下夹着一顶带帽檐的扁蓝帽，那是 Tangleroot 警备队的制服。
+ch03 chapter 2.md:49 **为什么这样写**：作者把三重身份一口气叠进一个破折号：弟弟、三个月来的恋人、穿制服的人。first sight 没有给脸，先给他的衣服，读者看见的是一份职业，而不是一个情人。这种由制服先行、身份后补的顺序解释了 Aloysia 为什么会
+ch03 chapter 2.md:50 **读者视角提示**：留意「三个月」这个时间长度，以及本章后半段她对「这段和以前不一样」的自述——这两句合在一起，才解释了她为什么会在储藏间里做出那样的反应。
+ch03 chapter 2.md:63 **为什么这样写**：一段描写同时给了两个人：Ivy 因为说出「和你的猫龙 Bond」这句禁忌的话而愧疚，Aloysia 则因为这句话被戳中今天刚受的难堪。作者不去解释两人的处境，而是让两只猫龙在她们中间打架——画面越滑稽，气氛越尴尬。Sh
+ch03 chapter 2.md:91 **为什么这样写**：作者先点明这个空间有多不浪漫（储藏间、拖把、水桶），再让吻发生：反差本身就是这段恋情的味道——不是烛光晚餐，而是趁别人忙着的时候偷来的几分钟。soft, and unhurried 把节奏压慢，读者跟着她一起感到时间被
+ch03 chapter 2.md:105 **为什么这样写**：这一段把上一本书里的一件大事压成两句话，作用不是解释，而是提醒读者：这个小镇已经经历过一次「仪式出岔子」。上一季的仪式是主角们自己做的，今天的命名礼由教会主持；两次都是「分享魔法」，两次结果都出乎意料。系列的接续就藏在
+ch03 chapter 2.md:156 在 Zinnia 的命名礼上，Aloysia 一面替好友的家庭与偏见犯愁，一面和穿制服的 Hollis 在储藏间里偷来几分钟；当众魔法井证实 Zinnia 有魔法、全堂欢呼的下一秒，教堂后部喷出一股白羽，她当场想起 Hollis 说的「羽毛
+ch04 chapter 3.md:9 - **一句话概括**：命名礼的混乱在礼拜堂里炸开：人群踩着彼此往侧门挤，冲进来的不是 Carvers 家，而是一整群带粉色羽尖的「雪精灵鸟」；Aloysia 认出 Mr Kingyosō 和他八岁的女儿 Ryūka，在鸟群点燃挂毯后抬井灭
+ch04 chapter 3.md:43 **读者视角提示**：她去找他的理由，是他在帮人；这一点比爱情更重要，后面两次他救人也按这条线写。
+ch04 chapter 3.md:56 **为什么这样写**：这三个信息按由近到远排列：先认出人，再说明他是做什么的，最后补上她对他一直在找的理由。作者把「想问他尾巴的事」写在这句里，于是读者一边跟着混乱跑，一边知道了这个人和 Littlewick 的异常有直接关系。bring…
+ch04 chapter 3.md:71 **读者视角提示**：Ryūka 这个名字在本章被喊了两次；第二次会出现在她被父亲称为「拦不住」之后的那张笑脸上。
+ch04 chapter 3.md:89 **中文理解**：一只鸟撞在石地上弹起，直冲 Aloysia。她胡乱一挥手臂，啪地一声把它踢开。再抬头时，她看见那只高速飞行的鸟撞上了墙边一排高脚火盆之一。燃烧的灯柱斜滑出去，钩住一幅挂毯并把它点着，接着又撞上第二只火盆，同样烧了起来。
+ch04 chapter 3.md:91 **为什么这样写**：整个灾难是球类运动式的：撞、弹、踢、再撞，每一句都以一个物体的运动收尾。作者故意不写心慌，只写事情一个接一个发生，读者跟着她的眼睛看，来不及紧张。从鸟到火盆到挂毯到第二个火盆，这条链子越拉越长，灾难被写成一场多米诺。
+ch04 chapter 3.md:98 **为什么这样写**：这一句把两个空间同时摆出来：她在找水，他在被人群困住，而 Ryūka 的笑没了。作者用 distinctly less cheered 这种轻描淡写的措辞说孩子正在害怕，比直接写「她哭了」更有分寸。水在这里不是背景道具
+ch04 chapter 3.md:105 **为什么这样写**：三个短句把过程拆成三段，节奏像一个人在抬重物：想、做、撑住。作者不赞美她，只写井有多沉，读者因此相信这不是天赋，而是硬撑。swaying dangerously 又把危险留在半空：井里的水随时会洒出来。
+ch04 chapter 3.md:110 **中文理解**：等她终于又能喘上气，低头看撞到她的那个东西，看见了 Hollis 的头顶。他的手臂环着她的腰，紧紧抱着。今天第二次，他在发抖。
+ch05 chapter 4.md:26 **中文理解**：他们四个人和那只猫龙被安顿在长椅后面的地上。已经关上的地窖门——鸟群似乎就是从那里来的——和敞开的大门，都在他们背后。Aloysia 不介意坐在这儿；石板地透过裙料传来的凉意，让她在这个像梦一样的情形里稳住了神。
+ch05 chapter 4.md:35 **为什么这样写**：银毯把善后写成一套流程：有制式，有魔法，有一张毯子。作者让它的声响（crinkled）代替表情，写他两次受惊：醒了，又看见身后。这里的描写很省，却让人感到身边的人比自己看到的更慌。
+ch05 chapter 4.md:42 **为什么这样写**：这是一段慢动作的描写，但写的是「冻结」而非「灭火」：鸟没死，也没被赶走，只是被按下了慢速。作者用了两个极细的词（infinitesimally、unnoticeably）来让读者明白这层危险：它不在眼前爆发，而在缓慢地
+ch05 chapter 4.md:56 **为什么这样写**：两个动作说明她在怕谁：伤者的疼让她愧疚，Mahonia 的经过让她躲。作者不看她的心理，只写身体姿态（hunched、turned her head），于是读者能感到她此刻同时被内疚和权威压着。Mahonia 这一章的
+ch05 chapter 4.md:75 **中文理解**：「嗯，是的。和猫龙一样，它们来自 Sorcellia。」Aloysia 吃了一惊，眨眨眼。她当然知道 Sorcellia，人人都知道。那是个数千里之外的火山山地之国，数千年前由两块陆地在一条魔法断层线上相撞而成。
+ch05 chapter 4.md:85 **读者视角提示**：穴居和冬眠这两条习性，会在下一个问题里直接变成「是谁把它们吵醒的」。
+ch05 chapter 4.md:103 **中文理解**：「我大概是看花了眼。」Kingyosō 在她身旁呻吟着，闭眼再睁开。Aloysia 顺着他的目光看过去。「哦，不是你眼花。」她压低声音，「Littlewick 确实有两条尾巴。」
+ch05 chapter 4.md:119 **为什么这样写**：作者只用了两个动作：挺肩、开口。前一句里 Ulmus 已经把她贬到最低，这一句她不再解释、不再惴惴，只用一个事实回应——她有队伍。这句话在事实上尚未成立，但她说得毫不犹豫，本章因此收在一个她自己决定什么算作「事实」的地
+ch06 chapter 5.md:9 - **一句话概括**：出发前两天，Aloysia 在冬集上与自己的「队伍」会合：动物学家 Shikha Jaadoovaara 和民俗魔法语言学家 Lán Huā；她们在集市里讲清了 Sorcellia 的 faunaura 与「Sine
+ch06 chapter 5.md:11 - **Tropes 兑现/反转**：兑现「招兵买马」「集市闲逛」「好友重逢」；反转「队伍的集结」——两位新成员一个为失去守护者难过、一个在找预言，心思都不只在任务上；反转「热闹的市集」——热闹里挂着逐客的草。
+ch06 chapter 5.md:28 **为什么这样写**：一句轻描淡写的话换来她一整段的失守。作者把两人的表现拉开距离：他连眼睛都没抬，她已经欢喜得猝不及防。offhandedly 与 jolt 这两个词放在同一句里，说明这段关系里主动的不平衡，而这种不平衡正是下一段的由来。
+ch06 chapter 5.md:40 **中文理解**：连她父母也只一年给她写一次信。几天前她收到那份冬节通讯——他们发给所有亲戚的那一封，从她被毁的小屋转寄来的。送信的是一只罕见的金鸽，她就靠这个知道他们一定在 Valrissia。
+ch06 chapter 5.md:42 **为什么这样写**：这一段把「孤独」具体成三件事：一年一信、群发亲属、信要转寄。作者没有写她受了伤，只写她能从鸽子的颜色推断出父母在哪，说明这家人之间的了解薄到只能靠邮差猜。rerouted from her ruined cottage
+ch06 chapter 5.md:99 **读者视角提示**：两位女巫都认得出这株草；先记住她们的共同反应，再看下面 Aloysia 的解释。
+ch06 chapter 5.md:105 **为什么这样写**：三个人各补一句，把一株草的意思讲全了：先是 Aloysia 替 Lán 说完，后是 Shikha 补上下半句——这株草不只针对女巫，还被归到「邪祟」一类。作者让这个词由一个非女巫来说完，读者便明白这不是女巫们的自我感觉
+ch06 chapter 5.md:112 **为什么这样写**：这一句把整章的情绪收束在一件没有魔法作用的草上：它伤不了人，可它说明了一件更伤人的事。作者用「整整一个世纪」强调这种态度已经消失过，如今又回来了，于是那株草成了倒退的证据。最后半句「在他们自己的家里」只有七个单词，却把
+ch06 chapter 5.md:119 **为什么这样写**：全章用了近两千字来让她一次次被留下来、被看着、被误解，最后只用这一句把她推出去。作者不做总结，只让她自己想走：这个「想」是本章真正的结论。more than ever 三个词把前面所有的不快都压成了一份冲动。
+ch06 chapter 5.md:152 出发前两天，Aloysia 在冬集上等来了自己的「队伍」——动物学家 Shikha 与魔法语言学家 Lán，一路听她们讲 Sorcellia 的 faunaura 与无魔法季，也在最后一块摊子上看见挂起的 hagwort，明白自己在家乡已经
+ch07 chapter 6.md:9 - **一句话概括**：登船当天，Sorcellian Council 要求须有常住者书面负责雪精灵鸟，庇护所又在忙 faunaura，于是一行人四处写信求人；Shikha 在厨房熬汤时收到 Sage City 教授 Takanashi 的
+ch07 chapter 6.md:28 **为什么这样写**：Lán 一句话否掉最顺理成章的方案：最专业的机构此刻最忙。prepare 与 return 把庇护所写成在迎接一年一度的归来，鸟群在这里只是小事。作者借这句告诉读者：善意机构也有季节，时机不对等于没有。
+ch07 chapter 6.md:49 **为什么这样写**：holed up 是躲藏的姿势，scour 是翻查的动作，两个动词把她困在书堆里。作者不写她找到答案，只写她心里那个挥之不去的问题：明知难受为何还要查。下一句紧跟的 “I have to. I can’t stay h
+ch07 chapter 6.md:89 **中文理解**：双鹤船头两侧，两条活物在水里蜿蜒，把大船拖进码头；它们被魔法缚在船上。
+ch07 chapter 6.md:91 **为什么这样写**：两条海龙是船的一部分，也是船的动力。tethered by magic 说明它们不是自由游来的，而是被魔法拴着拉船，这个细节把船的“活”写得合乎规矩。作者先写它们拖船，再点名海龙，读者是跟着她的眼睛慢慢认出来的。
+ch07 chapter 6.md:98 **为什么这样写**：名字一出，前面那两条拖船的活物就有了来历。oyster dragons 这个俗名很贴切：无翅、闪着珍珠光，像把牡蛎壳长在了身上。作者借 Shikha 之口补上“只在 Sorcellia”，把这艘船和目的地牢牢绑在一起。
+ch08 chapter 7.md:9 - **一句话概括**：上船检查时 Hollis 假扮新婚藏包过关，水手查清单得知带一只幼年猫龙与二十三只雪精灵鸟，船长 Michishita 点名要见鸟；甲板上 Shikha 吹 waldhorn 失效，鸟群成箭头飞走，Lán 改瞄每只鸟
+ch08 chapter 7.md:42 **为什么这样写**：假新婚是最省事的遮掩：一句解释就把两人抱作一团说成理所当然。purred 与 jolt 一前一后，玩笑里带真心动。作者让这句谎言同时完成两件事：过关，和表白。
+ch08 chapter 7.md:47 **中文理解**：水手查清单时念出「一只幼年猫龙和二十三只雪精灵鸟？是那些肥白鸟对吗」，她点头佩服他的见识。
+ch08 chapter 7.md:82 **中文理解**：waldhorn 与 Shikha 一样非魔法、无需魔法演奏、只靠天赋，世代传在 Shikha 家中近几年才发现能临时驯服魔法生物；诀窍是 heartsong，每种动物一首旋律、不同指令再微调。
+ch08 chapter 7.md:117 **中文理解**：鸟舔 Littlewick 半天，滴着的棕毛渐渐恢复橙色；其余鸟一只只发现自己错过了“饭”，摇摇摆摆过来加入集体清洁。
+ch08 chapter 7.md:120 **读者视角提示**：数齐二十三只需要一句旁白；它放在船长开口要摸鸟之前，刚好把紧张归零。
+ch08 chapter 7.md:154 过关时假扮新婚、清单上申报二十三只鸟，船长 Michishita 点名验看后 heartsong 在甲板失灵，Lán 靠打中腿上纸签逐只落鸟，Littlewick 叼来蘑菇汤引鸟落地，还被鸟群舔得恢复橙毛，最后数齐二十三只，船长开口要摸鸟。
+ch09 chapter 8.md:40 **中文理解**：几小时后，Lán 已把她的理论再验证十几次，Littlewick 昂首在甲板上走，半群雪精灵鸟在它身后摇摆，Aloysia 终于接受鸟不会走而放下了魔杖。
+ch09 chapter 8.md:70 **为什么这样写**：三个身体细节 shoulders low、elbows out、twisting uneasily 排在一起，把 unhappy 写成不用对白也能读出的姿态。最后一句补上 whittling，读者知道他手里缺的不是话，
+ch09 chapter 8.md:75 **中文理解**：她想起十七岁生日那一次家庭会议，父母平静耐心地告诉她，她已是成年 Papplewick，有责任让魔法植物店继续经营，她当时胃部一阵翻涌，像船在脚下晃。
+ch09 chapter 8.md:112 **为什么这样写**：dropped his gaze 与 cleared his throat 是回避的两个小动作，接着却用玩笑句确认任务。So that was why 把他的急着同行重新归因，读者这才发现前面的关心里有一半来自 Ivy
+ch10 chapter 9.md:42 **为什么这样写**：同一只猫龙的同一种颜色，换一个地方就换一种读法。两个地名并排放在同一段对话里，读者不用听大道理也能看见：象征跟着地域走，也跟着人群的惧怕走。
+ch10 chapter 9.md:56 **为什么这样写**：这一段把场面从站立看街推到奔跑追赶，三个人的位置一下分开：前面是猫龙与鸟，中间是 Aloysia 与 Hollis，后面还有听不清话的 Lán。谁先追上还没有看清，耳朵先被海风和喘气堵住，紧张感靠听不见来写。
+ch10 chapter 9.md:75 **中文理解**：Aloysia 猛地回头看他们来时的方向，看见 Lán 所指的东西就在身后不远处：一座海绿色、带着银色斑点的拱门横在那里，三条粗粗的白色丝带像终点线一样横贯拱门中央。
+ch10 chapter 9.md:91 **为什么这样写**：“还在张着嘴”开头，把上一段的惊叫延展成持续的观看。木屋本身已经够大，蛇像又缠上屋顶，两个体量压在一起，读者不用被告知“很壮观”，眼睛先被尺寸和颜色推着走。
+ch11 chapter 10.md:84 **为什么这样写**：瓶子先靠外观分开，再靠标记认出用途：ink 与 raised dots 并存，说明这套东西照顾的不是只会看字的人。耳滴与眼滴一句话分工，听、说、读、写四件事被压进两个小瓶子。
+ch11 chapter 10.md:89 **中文理解**：Aloysia 还在眨眼适应第二个咒语时，一位老妇从旅店里走出来尖叫；她先以为是 Hollis 站在门上举拳欲敲的样子吓到了对方，随后发现老妇 wild-eyed 地看着他们每个人，指着他们喊强盗、小偷，又可疑地打量，最后
+ch11 chapter 10.md:91 **为什么这样写**：先给一个顺理成章的误判：Hollis 举着拳头站在门边，换谁都会吓一跳；再翻转成老妇的指控，场景从尴尬变成误会。三个称呼层层加码，Brigands 与 Thieves 还不够，最后的 Loiterers 反而把凶险降回
+ch12 chapter 11.md:112 **为什么这样写**：froze 先停住全部动作，随后 dropped 与 deposited 两个动作把停住后的后果分开写：一颗 candy 落下，一块 splat 落到 paperwork 上。这段引语本身未写直接原因。
+ch12 chapter 11.md:113 **读者视角提示**：注意 finally caught 与 dropped 的先后；candy 已被 caught 又被 dropped，原文只写这两个动作的顺序。
+ch13 chapter 12.md:13 - **叙事手法**：前半用保护区雪景、魔植物与教授解说交替铺开，中段用起飞、发射、Littlewick 起飞三个动作连续加速，后段用指控、绳索收紧、角色互换问句和几步迟疑收束到逃离。
+ch13 chapter 12.md:28 **为什么这样写**：两个植物名都带着画面：一个写果实落地的动作，一个点到膝盖高度和光下的样子；lagged behind the others 把她写成队伍里往后掉的人，注意力留在植物上，没有跟上前面的人。
+ch13 chapter 12.md:33 **中文理解**：Professor Takanashi 一边走一边解释，这里有些树已有数千年历史，另一些在野外已灭绝；他们必须尽力保护每一个标本、每一根枝条，免受雪的重量和老龄的严酷影响。
+ch13 chapter 12.md:54 **中文理解**：几秒后，Aloysia 和其他人一边喊一边绊跌，试图抓住雪精灵，整群鸟起飞了；Hollis 向前扑去，连抓两次，Snowball 也飞了出去，大声啁啾着追赶其余的鸟。
+ch13 chapter 12.md:56 **为什么这样写**：先写众人留在地面上的喊声和绊跌，再写鸟群起飞，地面努力和空中离开形成对照；snatched, snatched again 重复两次抓取，紧接着 Snowball was off as well，两次抓取都没有留住她。
+ch13 chapter 12.md:57 **读者视角提示**：注意此时离开的是整群鸟，不只是 Snowball 一只；Hollis 扑两次的动作落在整群起飞之后。
+ch13 chapter 12.md:63 **为什么这样写**：winced 在已经发射之前，动作的先后被压缩在一句话里；第二句给出落空的两个条件：标签丢了，鸟也消失进树林，魔法找不到它们。
+ch13 chapter 12.md:85 **读者视角提示**：注意 shouldn't 在这段里出现两次，异常点在不该此时出现、不该长到这个高度；原文没有在此处说明这些异常的原因。
+ch13 chapter 12.md:105 **为什么这样写**：动作链落在 hauled、tightened、choking 三个动词上，绳子收紧和喉咙被勒在同一句里连着发生，不靠旁白另说危险。
+ch14 chapter 13.md:63 **为什么这样写**：同一件事被换了两个名字，一个是联系人的 graverobbing，一个是 Aloysia 的 treasure-hunting；换名本身写出她对 Lán 的宽容，也把灰色地带留在台面上。
+ch14 chapter 13.md:119 **为什么这样写**：安慰不靠保证，靠他们亲眼见过的两件事：阻止 tree surgeon 动手、整体看护得很好；Aloysia 补话换来瞪眼，说明这份判断在场内并不受欢迎。
+ch15 chapter 14.md:9 - **一句话概括**：饭桌上 Lán 说没有够得上线索的东西，最好从找一位真菌学家开始，Shikha 盯着便签念出十八小时并问会面何时安排；Lán 要明天见朋友，今天先向同伙露面，Aloysia 与 Hollis 不被带去，Lán 把一件
+ch15 chapter 14.md:11 - **Tropes 兑现/反转**：兑现「捐赠换庇护」：物件被看护者作为生育象征处理，捐赠换来最好住处和一小时内去卧室的建议，本章明写；反转「客房只有两人」：清晨醒来时 Shikha 睡在毛巾床垫上、Lán 也在场，这是按清晨场景读的反转
+ch15 chapter 14.md:68 **中文理解**：看护者赞许地说，这样的捐赠能让他们住进最好的住处；faunaura 的魔法效力强，但很遗憾不持久，若想提高生孩子的机会，他们应在一小时内去庇护所的一间卧室。
+ch15 chapter 14.md:71 **读者视角提示**：本块没有解释物件为何能换住处，也没有说生孩子建议一定有效；一小时内只是建议的时间，不要写成已经进卧室或已经生孩子。
+ch15 chapter 14.md:96 **中文理解**：在 Lán 身后靠墙的阴影里，一团布料动了动，然后开始打鼾；Aloysia 意识到那是 Shikha，她睡在两条铺成简易床垫的毛巾上面，外面盖着她自己的外套和 Lán 的斗篷。
+ch15 chapter 14.md:105 **为什么这样写**：方向提示不靠直说，靠伞的方向悄悄提示；巡查人员踮脚、越墙和敲棒三个动作叠在一起，把拱门那边的盯防写得具体可感。
+ch17 chapter 16.md:13 - **叙事手法**：鸟盒段先读牌认名、再落到盒中三只小鸟，讲解段把用途落在学生捐赠上；新闻段先呼吁线索与被毁的树、后点名四人；后半用走错路、学生对 Littlewick 笑并环顾写 lozenges 失效，用镜片填满、试管打碎写认出样本，
+ch17 chapter 16.md:26 **中文理解**：他们走近，读到鸟盒侧面小木牌上的银字‘porquillpine’。盒里飞动着三只珠宝色小鸟，Aloysia 曾在 Spring Street Sanctuary 的藤蔓上见过它们啄食浆果。
+ch17 chapter 16.md:28 **为什么这样写**：先让读者读牌认出 porquillpine 这个名字，再把视线落到盒里飞动的三只小鸟；名字与实物挨在一起出现，后面讲捐赠用途时不用再回头找这只鸟盒指的是哪一种对象。
+ch17 chapter 16.md:42 **为什么这样写**：先讲呼吁线索与抓获目标，再点出被毁的树与地点，最后才逐个点名四人；名单落点把前面的事件与四个名字扣在一起，躲藏中的人此刻全被写进新闻里。
+ch17 chapter 16.md:56 **为什么这样写**：楼的难走先用 rabbit warren 定性，再用三个走错的部门名和 lozenges 开始 wear thin 落实代价；学生对 Littlewick 笑又环顾找主人这一笔，把失效写成外人已经能看见 Littlew
+ch17 chapter 16.md:70 **为什么这样写**：认出反应不靠台词解释：眼睛填满镜片、试管打碎、不眨眼三个动作叠在一起把震动写满；名字在追问之后才被说出，‘But it’s so big?’又把异常大小摆到台前，鉴定与疑问同时留下。
+ch17 chapter 16.md:91 **为什么这样写**：对峙不靠争吵：眯眼、睁大、摇头三个小动作轮流出现，台词从疑问 Don’t I know you 变成确信的 I’m sure，气氛一步步收紧；Lán 只回一个 No 和 coolly 的摇头，拒绝解释本身成了回应。
+ch18 chapter 17.md:42 **为什么这样写**：风险先摆成两个选项，再用settled on落到名单上；second dose只落在Aloysia和Lán两个名字后，being non-magical随后解释另外两人为何不服，分工直接写在名单结构里。
+ch18 chapter 17.md:47 **中文理解**：雕塑沿着书架末端的全高弯曲，像在爬树，一只long lithe cat dragon越过自己肩头直接盯着她的眼睛。下一句单独说它有两条尾巴，随后一句说改变计划。
+ch18 chapter 17.md:49 **为什么这样写**：先用Curving around和climbing a tree把雕塑的姿态立住，再让scowled直接对上她的视线；两条尾巴被单独留成一句短句，随后紧跟Change of plan，差异落下后立刻转入改计划。
+ch18 chapter 17.md:50 **读者视角提示**：本块只确认雕塑有两条尾巴，未解释这一特征意味着什么；不要在本块先替雕塑下定义或把它与具体活物等同。
+ch18 chapter 17.md:61 **中文理解**：火焰颜色发生变化被列为一个信号。普通cat dragons的火焰虽然可以有多种色调，却已知终生保持不变；相比之下，Necromalkin的火焰可以多次变色，最常在下方行为出现前的六个月定为typical pink。
+ch18 chapter 17.md:68 **中文理解**：这种动物会费尽心思遮住自己的后半身。原文说，这当然是为了藏起最能说明问题的信号，也就是第二条尾巴的发育已经显示necromalkin transformation开始了。
+ch18 chapter 17.md:70 **为什么这样写**：第一句只写遮挡动作，第二句才把目的conceal和indicator连起来；most telling把被藏起来的第二条尾巴推到信号前列，遮挡行为本身因此成为注意的入口。
+ch18 chapter 17.md:75 **中文理解**：Littlewick学飞时很挣扎。他的火焰是粉色的，而她认识他还不够久，不知道这种颜色已经持续了多久。她说话时他能够理解她。最后还有两条尾巴。
+ch18 chapter 17.md:98 **为什么这样写**：危险先由officers闯入和Littlewick burped落到动作上，下一句立刻转入能否看见与能否感到热的两个问句；hesitated落在问句之后，反应被写成对风险的即时判断。
+ch19 chapter 18.md:42 **为什么这样写**：先写不知道会遇见什么，再落到滑入 chute 的动作：Littlewick 的爪子划过金属、她手脚并用跟进，身体动作把未知感写实；sorting office 与 dead end 两个猜测挨着出现，好与坏两个出口都没
+ch19 chapter 18.md:49 **为什么这样写**：拥抱先写指甲抠进衣服、心跳贴在耳边两个身体细节，再落到那句低声的 too far；亲近的动作与责备的台词挤在同一段里，褒贬不靠解释，前面的紧抱已经把话的分量垫好。
+ch19 chapter 18.md:56 **为什么这样写**：反问先点 Shepherd Hollis 的身份，再把 witch 做不到的那两件事并列摆出：救不了 dragon Guardian、earthquake 放出了 snow fairies；两件旧事压在同一句里，这次质
+ch19 chapter 18.md:57 **读者视角提示**：这是读法：原文在此以反问句式呈现她的说法，没有在本块核实她所说两件事的全部细节；不要把反问直接写成对方已经承认的结论。
+ch19 chapter 18.md:77 **为什么这样写**：信先交代被指控的事，再直接提出请求：present our case 与 beg their support 两个动作连着出现，信的目的不在辩白长文，而在请 Council 出面支持他们回家。
+ch19 chapter 18.md:98 **为什么这样写**：计划先定姿态低头藏身，再点 most likely 会见到的 Takanashi，随后把范围放宽到认得的人和 acting strange 的人；找谁、怎样找、注意谁三件事在同一段里排开，行动的边界由此定下。
+ch20 chapter 19.md:9 - **一句话概括**：众人穿 papier-mâché 的 faunaura costume 参加 Faunaura Parade：真实活着的 faunaura 队伍穿过树林走近，人群向它们抛小物件，父母向 napdragon 恳求更多睡
+ch20 chapter 19.md:55 **为什么这样写**：两组人朝两个目标在同一句分开，下一句立刻用疼痛把其中一组截停；末句把 poultice 是否正当的怀疑压在同段里，分工刚展开就出现身体与药物的双重不稳。
+ch20 chapter 19.md:104 **为什么这样写**：接住的动作还没完成，膝盖撞石的裂响先落下；第二句把他上身的死重压到她身上，倒下不是单人姿势，而是两个人一起被压低的动作。
+ch22 chapter 21.md:18 **中文理解**：深夜时 Lán 说那笔聪明的 gold 仍押在 Takanashi 身上；cottage 主房里五个女人正在吃很晚的晚餐，Aloysia、Lán 与 Shikha 已轮流用过浴室，把 costumes 换回自己的衣服。
+ch22 chapter 21.md:83 **为什么这样写**：先写条件交换，再把保安与 watch 的归属补上，最后用 both incidents 把范围扣回两次事件；推理从一件待交之物跳到现场人员，链条靠归属关系而非新证据推进。
+ch22 chapter 21.md:97 **为什么这样写**：先写看向 mother 与点头，再让多年不信任的说法落下；Lán 的两个问句把 gold 与离开工作连起来，话题从是否可信转到他为何想要钱。
+ch23 chapter 22.md:12 - **人物弧线**：Aloysia 从醒来寻找 Littlewick、质问背包、答应交易、记录 folktale、用 hexoscope 核对痕迹，到坚持查清如何下手并证明；Banning 从拿着 feather duster 出现、承认
+ch23 chapter 22.md:20 **为什么这样写**：顺序先写身体位置与捂耳动作，再写第二反应转向寻找 Littlewick；两个反应排队出现，担心先落在熟睡者身上，搜索随后才展开。
+ch23 chapter 22.md:32 **中文理解**：碰撞声与脏话连成一片时，Littlewick 在 pouffe 上熟睡打鼾；他一动，卷着 Snowball 的两条尾巴露了出来。
+ch23 chapter 22.md:155 次日清晨 Aloysia 被 scream 惊醒后去救熟睡的 Littlewick 而不是救别人躲开它，在厨房混乱中发现 Hollis 的黄色背包被打开，Banning 承认有 theory 并以 watergill 交易换取同行机会，又讲
+ch24 chapter 23.md:10 - **情感弧线位置**：这是读法：从隧道里脚步变慢、脑中父母声音与 faces、害怕圆门后场面，转到想起图书馆谈话与起初期望的旧伤；进门后刀的误会与亲吻暂时把 fear 推开，又因他的 half-smile、她对 forgive 的怀疑而
+ch24 chapter 23.md:13 - **叙事手法**：隧道段先用脚步变慢、心跳与头顶 tingling 定住身体，再让父亲声音、椅子 screech、父母 faces 依次闯入；回忆段用 Faunaura Parade、shady breakfast place、libr
+ch24 chapter 23.md:34 **为什么这样写**：先写她说不清怕的是什么，再用 round door 与 not a family meeting 把怕的对象收窄，最后用 evening before 与 gone to bed 两个时间点证明 Hollis 本身并不
+ch24 chapter 23.md:35 **读者视角提示**：这是读法：本块写她怕圆门后的场面、又写她已经两次见过 Hollis；她具体怕谈话走向还是怕别的，原文在此未明说，不要把 family meeting 写成门后的实际安排。
+ch24 chapter 23.md:41 **为什么这样写**：时间与地点先钉住那次谈话，两个 How 子句再分别落到不信她能离开 library、以及 angry and ashamed 的感受上；谈话内容没有被复述，只有当时的不信与羞怒被拎出来。
+ch24 chapter 23.md:97 **为什么这样写**：gentle 的声音先定住语气，things you’re not telling me 再说出他的感觉，when I ask 与 everything’s fine 并排后，even though I know it
+ch24 chapter 23.md:111 **为什么这样写**：第一句把他的 challenge 姿态先立住，后两句用 kisses traced her jawline 与 lips brushed her neck 把吻的位置往下移，with a jolt 与 with ano
+ch24 chapter 23.md:112 **读者视角提示**：这是读法：结尾只写她在心里闪过两个念头；她之后是否说出口、他是否听见，原文未明说，不要把没有说回去写成已经说出。
+ch25 chapter 24.md:32 **中文理解**：屋子中央坐着 black wolf，叙述里改称 tria wolf，胸口 puffed up，三条尾巴在身后展开；她朝它走近，它盯住她并缓缓闭眼又睁眼，眼神像在说别再靠近。
+ch25 chapter 24.md:90 **为什么这样写**：首句把 everything 三次叠起，再把范围压到 stood in each room 与 took what was hers 两个具体动作；想法太大时，动作只剩逐间屋子拿自己的东西。
+ch26 chapter 25.md:9 - **一句话概括**：离开 Maya’s cottage 数小时后，Aloysia 等人仍在上坡，目的地只知是做答案交易者，Banning 被问起时紧张地提到一位 hateful old woman；一路上 Hollis 说 Comman
+ch26 chapter 25.md:11 - **Tropes 兑现/反转**：兑现「一问一茶」规则：每人限一个问题、茶只答 is 或 will be、喝三口后问心底最困扰的问题，Lán、Shikha、Hollis、Aloysia 依次用 Star’s Eyes、Mirror Ne
+ch26 chapter 25.md:13 - **叙事手法**：上坡段用 had no idea 与 traded in answers 并置未知与目的；入室段把 wash hands、low window、pride、equals、exposed 与爬行动作连成进入条件；茶单段依
+ch26 chapter 25.md:32 **中文理解**：茶只回答现在或将来的事，从不回答过去的事；你要选那种与你的 spirit 说得上话的茶，并且 sip 它三次。
+ch26 chapter 25.md:35 **读者视角提示**：本块只写茶回答的范围、选茶与三口；每种茶分别对应什么问题，本块没有写明，不要在本块先替六种茶补用途。
+ch26 chapter 25.md:39 **中文理解**：几分钟手忙脚乱地摆弄盖子、盯着 caddies 里的东西后，五个人开始互相投去担心的眼神；Aloysia 的 spirit 坚决没有动静，她仍不知道该选哪种茶。
+ch26 chapter 25.md:42 **读者视角提示**：本块只写五个人互相投去 worried glances 与 Aloysia 的 spirit 没有动静；其他人是否已经选定茶，本块没有写明，不要把没有动静写成她已经选好。
+ch26 chapter 25.md:46 **中文理解**：Lán 以很快的速度喝下三口，很可能被烫到了自己，但这没有让她慢下来；她用清楚的声音问，如何找到那只从 Sage City Nature Reserve 释放出来的 magical creature。
+ch26 chapter 25.md:69 **为什么这样写**：离开命令与没有转向先同时出现，未动之后才加出二选一的条件；第二次开口才把独自走或带着同伴走的代价说清，命令的强度因此分两步加上去。
+ch26 chapter 25.md:88 **中文理解**：Banning 低声自语着 The watergill，她的指尖同时擦过两个 caddies；那种东西可以带来许多好处，她又担心找不到更多时怎么办，Aloysia 摇头打断了她的问句，以免 Calendula 把它当作 B
+ch26 chapter 25.md:90 **为什么这样写**：低语与同时擦过两个 caddies 的指尖先落下，能做好事与找不到更多的担心随后出现，摇头打断最后收住问句；犹豫先落在手上，再落到被拦住的话头上。
+ch26 chapter 25.md:91 **读者视角提示**：本块只写她擦过两个 caddies 并担心找不到更多；两个 caddy 各是哪种茶，本块没有写明，不要替她的指尖补上茶名。
+ch26 chapter 25.md:105 **读者视角提示**：本块只写她伸手拿 Mirror Nettle 并原打算问那两位为何这样做；她最终实际问出口的话，本块没有写明，不要把原打算写成已经问出。
+ch26 chapter 25.md:155 离开 Maya’s cottage 数小时后众人仍在上坡去见做答案交易者，到茶室洗手并从低窗放下 pride 爬入屋内，Calendula Grey 定下一人一问、只答现在与将来、喝三口再问的规则；Lán 问如何找到 creature 得到
+ch27 chapter 26.md:9 - **一句话概括**：众人从茶室窗户逃出时，Shikha 说 Commander Anthis 与 Takanashi 带着 Língguī 在外，Língguī 感应到 Lán nearby 就哭喊；Lán 不肯再离开她、往 entry
+ch27 chapter 26.md:10 - **情感弧线位置**：这是读法：逃出茶室时由 Língguī 哭喊与 Commander Anthis 逼近收紧，转为 uphill hike 时对 Calendula 是否帮 Anthis 的担心；进 Golden Ridge 并找 
+ch27 chapter 26.md:35 **读者视角提示**：本块的 Her 与 her 没有点名；不要替这两个指代补姓名。
+ch27 chapter 26.md:39 **中文理解**：除了 Shikha 之外，人人都有鞋穿；她的鞋连同 pack 一起丢在了 Spring Street Sanctuary；Lán 要她穿自己的鞋，但鞋太小；五个人只能时不时停下、frantically 向四周看，Shikh
+ch27 chapter 26.md:67 **中文理解**：还有件事一直困扰着 Aloysia；Calendula 说的不是 someone，而是 some；Littlewick 与 Snowball 都比 Banning 小得多；若他们知道 Littlewick 是什么，想告诉她
+ch27 chapter 26.md:81 **中文理解**：没有时间买 tickets，若买了被认出的风险又太大；五个人、一只鸟和一条 cat dragon 跳上火车，挤进第一个空着的 sleeper compartment。
+ch27 chapter 26.md:83 **为什么这样写**：no time 与 risk of being recognised 先把不能买票的两个原因并排，jumped aboard 随后直接越过买票这一步；five people, one bird and one cat 
+ch27 chapter 26.md:105 **读者视角提示**：本块没有点名 She 与 her friend 的姓名；不要替这两个指代补姓名。
+ch27 chapter 26.md:156 从窗户逃离茶室后，Lán 不肯离开与 Commander Anthis 和 Takanashi 在一起的 Língguī，摔倒后被 Shikha 拉起，Aloysia 说去接 Língguī 并让 Lán 跟其他人走，Calendula 则
+ch28 chapter 27.md:119 **读者视角提示**：本块前半只称 the voice 与 the man，没有写出这名 man 的名字；不要在本块替他补姓名，Shikha 之后的选择也不在本块引语内。
+ch29 chapter 28.md:9 - **一句话概括**：列车停在 Painter’s Bluff 后，魔杖连甩让 Shikha 飞进 train 旁的 snowbank，Aloysia 跳下雪地、挥魔杖关门挡住 conductor，Littlewick 射出的 fireb
+ch29 chapter 28.md:18 **中文理解**：手腕连续甩动两次，魔杖先指向身后、再指向右侧，每个动作只用 split second，随后 Shikha 飞进 train 旁的 snowbank，重重落地并扬起一 puff of powder。
+ch29 chapter 28.md:20 **为什么这样写**：方向变化先连写两次，时间长短随后压到 split second，结果落在 Shikha 的身体位移上；甩腕、转向与落地依次排开，速度感由动作本身给出。
+ch29 chapter 28.md:27 **为什么这样写**：关门动作在前，fireballs 的结果随后分层：多数只 scorched，一颗 melted door to the jamb；同一次阻挡里，程度不同的两个结果连在一起出现。
+ch29 chapter 28.md:60 **中文理解**：他说，这里已经有数百年没有 sanctuary 了；如果他不是在 hunching his shoulders、从眉下 furtively 看着他们时说出这句话，Aloysia 可能就会信他；Shikha 则看起来 str
+ch29 chapter 28.md:67 **中文理解**：下午早些时候，他们在 yet more upland 中 trudged，路段难得 less steep，他 knowledgeably chattered 着 blue jays、otters 与 hellebores，
+ch29 chapter 28.md:91 **读者视角提示**：本块 you 与 they 都没有点名，不要替说话的人和听众补上姓名；本块也没有写这两件事发生的时间与地点，不要补场景细节。
+ch29 chapter 28.md:105 **读者视角提示**：本块 she 没有点名，不要替她补上姓名；两个 thought 的内容本块都没有写明，不要替它们补上具体说法，souvenir merchant 本块也只用这个称呼。
+ch30 chapter 29.md:12 - **人物弧线**：Aloysia 从握住 Hollis 手指、说 It’s a goat、追问 wisest，到池边说出想要对方在场、怕需要太深时对方离开、谈到父母 winter notes 后落泪，再主动吻 Hollis；Hollis
+ch30 chapter 29.md:34 **为什么这样写**：presumably 先标出没说出口的话，but then 转到 Gareth 的歌声；危险判断还没有完整说出，唱歌已经开始，两件事在同一句内相撞。
+ch30 chapter 29.md:53 **中文理解**：说话人说 Mehlinda’s not a faunaura，又说自己确实 try to tell you，这里已经 has no sanctuary 数百年；随后说你们用 deep appreciation for gu
+ch30 chapter 29.md:55 **为什么这样写**：否定生物身份在前，数百年没有 sanctuary 随后，guided tours 的诱惑最后转折进来；说法、时间长度与带路理由依次出现，承认与自我辩解连在一起。
+ch30 chapter 29.md:83 **为什么这样写**：不能离开的动作在前，needy and selfish 的自我判断随后，braver 与 safer 两个感受把需要对方在场的理由写具体，末句再落到事情是否真实发生。
+ch30 chapter 29.md:111 **为什么这样写**：阻挡动作在前，手指握住手臂随后，两个人的静止与气息变化最后并置；接触本身先出现，反应随后分给两个人。
+ch30 chapter 29.md:149 Gareth 带众人穿过破败的 Blue Peak Sanctuary 后承认 Mehlinda 不是 faunaura、这里数百年没有 sanctuary，hot springs 也只剩一处 shallow pool；池边 Aloysia
+ch31 chapter 30.md:41 **为什么这样写**：三个目的以短句连续落下，顺序是 creature、men 与 innocence；句末的 tugging sensation 把回答写成被拉出的过程，而不是从容陈述。
+ch31 chapter 30.md:56 **读者视角提示**：本块 him 与 her 都没有点名，不要替两个指代补上姓名；本块只写她喊 Ask her if she knows what he is，没有写对方是否回答。
+ch32 chapter 31.md:9 - **一句话概括**：mountain king 以 protect、lifegive、responsibility 三句短话（以 past tense）告别后，Littlewick 在云遮太阳时 red eyes 警告 creature
+ch32 chapter 31.md:12 - **人物弧线**：Aloysia 从按住山王的手追问 Protectors，到 red eyes 后喊出 protect us 并定下 stream 计划，冲向树上用 wand 拉下 Littlewick，再与 Lán 争夺 waldh
+ch32 chapter 31.md:13 - **叙事手法**：开场用山王三句碎句 protect、lifegive、responsibility 与 narrated gloss past tense 并置，离别感落在语法时态而非解释句；Littlewick 的警告靠 gaze 
+ch32 chapter 31.md:20 **为什么这样写**：先用 who had asked the mountain king’s permission to eat the persimmons 把这只猴的来历压进前半句，再写 reappeared 与 cooed，最后 t
+ch32 chapter 31.md:27 **为什么这样写**：三句依次写身体位置、视线方向与 sun 被 clouds 遮住时的眼睛变化，sleepwalked 只作 like 的比照，red 出现在最后一句，前面的 unfocused 与后面的 shone red 不是同一状态
+ch32 chapter 31.md:41 **为什么这样写**：Plan A 与 Plan B 用字母并列，A 的动作落在 Shikha 与 waldhorn 上，B 把 herd 与 grab 分给不同的人群，fire 熄灭写在 as soon as its fire’s out
+ch32 chapter 31.md:48 **为什么这样写**：体型先用 large dog 定大小，随后 cross 的比喻把 cat 与 small bear 并置，fur 的颜色与 patches 最后落到 face and paws 两个具体部位，外形信息由整体大小收窄到脸
+ch32 chapter 31.md:55 **为什么这样写**：a third time 先给出计数，grew again 与 enormous ball 把增长写成整体变化，equally huge 的 tail 随后占满画面，lengthened in a jerk 与 sno
+ch32 chapter 31.md:56 **读者视角提示**：本块计数只写 a third time，没有在本块写前两次的次数与情形，不要在本块补前两次的细节。
+ch32 chapter 31.md:69 **为什么这样写**：current 的路径写在 tail 上，Banning 的身体反应紧跟在下一句，Aloysia 的 scream 与 Hollis 双臂的 caught 和 dragged 落在第三句，电流、落水与拉人三个动作依次排
+ch32 chapter 31.md:98 **读者视角提示**：him 在第二句里跟 Commander Anthis 对应，Lán 在第一句里只以 concentration 与 her magic 出现；本块没有写 pulling 之后五名 officers 的状态变化。
+ch32 chapter 31.md:118 **为什么这样写**：shrank back 与 scurried into 用两个方向相反的动作收束同一句，suddenly 把变化写成骤然发生，capable of levelling Sorcellia 的评价压在最后一句，suspe
+ch32 chapter 31.md:119 **读者视角提示**：本块只写 capable of levelling Sorcellia 与 no one would ever suspect，没有在本块写 levelling 是否已经发生，也没有写 suspect 的具体对象，不要
+ch33 chapter 32.md:9 - **一句话概括**：众人被装进 watch wagon，Gareth 已 miserably 在车内，Banning 在后车生死未明。Anthis 追问 waldhorn，Hollis 说本要把 creature 交给 Carnelia
+ch33 chapter 32.md:41 **为什么这样写**：snapped 的语气与 cuffed hands 的手势并排，her 的指向靠 gesturing at Commander Carnelian 在同句落地，hand it in 与 prove innocence 
+ch33 chapter 32.md:48 **为什么这样写**：喊话先出现，跳起、抓杆、摇晃三个动作紧跟其后，screaming 的方向写在 Carnelian’s back 上，最后两句喊话把 power again 与 going to die 并排，身体撞栏与口头警告落在同一
+ch33 chapter 32.md:84 **读者视角提示**：he 与 our little boy 在本块未点名，不要替这两个称呼补上姓名；assessment 只写了 correct 的判断，没有在本块写作出判断依据的细节。
+ch33 chapter 32.md:90 **为什么这样写**：theory 的限定词出现在结论之前而不是之后，prefaced hastily 与 nervous look 把说话姿态写在句子外面，created by a need 的说法由 I think 两次领起，限定与结论
+ch33 chapter 32.md:105 **读者视角提示**：them both 指本块在场的两位 Commander，black shape 在本块未被点名，不要替它补上名称；childish superstition 是 Anthis 的说法，本块没有写这一说法是否成立。
+ch33 chapter 32.md:142 车厢里 Gareth 认出 Great Bearcat 已重新得势并引 stories 说不可杀它，河面 blackened fish 与 scorched earth 把 Sorcellia 推向饥荒风险；Aloysia 的 wirele
+ch34 chapter 33.md:41 **为什么这样写**：Lit by their own wands 先写光来自倒下者自己的 wand，随后 watch officer after watch officer 的重复把数量写成连续发生，could only be 把判断范围
+ch34 chapter 33.md:62 **为什么这样写**：winced 先写 creature 的身体反应，blue light 的消失随后由 filled its eyes 与 danced across its fur 两个位置收束，In pain or surprise
+ch34 chapter 33.md:74 **中文理解**：Aloysia 把 Banning dragged out of sight 后，leg 完全停止 working，她在 pitch-black 里 half-wobbled、half-sank 到地面；她向后倒的时候后背
+ch34 chapter 33.md:104 **为什么这样写**：looked up sharply 先写 Aloysia 视线的转向，Somehow 标记了骑乘方式的意外程度，had mounted 与 riding it away from the watchhouse 的两个时
+ch34 chapter 33.md:111 **为什么这样写**：yelled、skidded 与 caught 三个动作在第一句连续出现，overbalanced and tumbled off the Great Bearcat 写明 Lán 离开背部的方式，第二句把结果落在 A
+ch34 chapter 33.md:118 **为什么这样写**：ran into his place 先写众人接替的位置，looking at the Great Bearcat as if trying to decide 把意图写成观察与判断而非已经攀爬，held up a h
+ch35 chapter 34.md:70 **读者视角提示**：her 在第二句指本块先出现的 Shikha，不要把 her 换成 Lán；本块只写最近几分钟这个时间范围，没有在本块写计划开始的具体时间，不要补日期或时长。
+ch35 chapter 34.md:111 **为什么这样写**：第一个长句用两个条件从句把触及目标与雷击目标并排，第二句直接写防护失效，第三句才把结果落到报复与木造建筑上，后果范围因此扩大。
+ch35 chapter 34.md:149 Shikha以告白和真实自我试图让Lán接受自己争取Great Bearcat的计划，Lán在动摇中两次犹豫，却警告它不能被一人独占；Shikha则以非魔法者受忽视、被迫献出家当求生为据，称旧守护者无自生之力、Great Bearcat可让
+ch36 chapter 35.md:32 **中文理解**：一些watch officers想脱离队伍再次冲向Shikha，一两个人想往commanders那边去；但一个身影从watchhouse跑出来拦住他们，喊出Get them out。
+ch36 chapter 35.md:62 **为什么这样写**：第一句先写smile的自满神情，后两句把dried watergill的来源与One taste、couldn’t get enough写在一起，方法因此不靠长解释，而落在送来与尝过两个动作上。
+ch36 chapter 35.md:90 **为什么这样写**：前两句先写Great Bearcat与Shikha的抗争及防护闪烁，第三句用Aloysia didn’t know把选择拆成save the square与save everywhere else两个方向，危险因此同时
+ch37 chapter 36.md:9 - **一句话概括**：Lán仍在努力与Shikha沟通，wand却被猛夺并扔进阴影，两名女性双手穿过waldhorn拉扯之际，疼痛难支的Aloysia拖行到物品旁，找到Hollis的黄色背包并倒空它；三株植物的用途一时未明，破损的材料使她
+ch37 chapter 36.md:12 - **人物弧线**：Aloysia从在Lán与Shikha拉扯waldhorn时拖行寻包、倒空植物却无计可施，走到看见toothpicks、确认它们来自snake sanctuary且是雪仙子洒落的那些、数清罐外四根、读标签、回想Firs
+ch37 chapter 36.md:25 **中文理解**：Lán的wand被从她手中猛力夺走并扔进阴影；随即，两个女人都把两只手穿过waldhorn，来回拉扯对方。
+ch37 chapter 36.md:34 **为什么这样写**：第一句用短动作先把材料摊开，第二句的三个分句并列三株植物的不同反应，不确定性落在尚未想好用法，而不是落在材料本身消失。
+ch37 chapter 36.md:56 **读者视角提示**：she在本块没有重写姓名，不要替she补上姓名；those things指前两句列出的木物，could与if共同标示来源仍待确认，不要删掉这两个限定。
+ch37 chapter 36.md:62 **为什么这样写**：前两个短片段先落下两件物件，第三个长句才交代拼写信息的方式，并用类比把雪上画符与寄居木物并排，读者先看到物件再看到行动。
+ch37 chapter 36.md:63 **读者视角提示**：前两个片段没有主语，不要替它们补完整句子的施动者；类比中的hamadryads与主行动的they同词出现，但类比对象和主行动对象不要混写。
+ch37 chapter 36.md:83 **为什么这样写**：第一句先确认第四个的终点位置，第二句把鸡皮疙瘩放在开口之前，第三句再追加头发升起，身体反应在声音出口前连续出现。
+ch37 chapter 36.md:104 **为什么这样写**：第一句先定错误的类型，第二句用几乎点燃两个地点把危险落到实处，第三句转到未来仍不确定，过去的事实因此直接压向尚未发生的风险。
+ch38 chapter 37.md:9 - **一句话概括**：Aloysia以为Great Bearcat再次出手，刚说出Name，闪光就淹没广场，光柱来自守卫屋后；大兽抱住钟塔砸向风向标，白球撞上它，风向标带着塔尖倒下，建筑失去防护，其他建筑也变脆弱。白球正是Littlewi
+ch38 chapter 37.md:11 - **Tropes 兑现/反转**：兑现：风向标被砸倒并带走塔尖，建筑轰然变暗、防护消失，其他建筑又随第二声轰鸣变弱，失效落到倒塌和变暗上。兑现：小伙伴白光、第三条蓬尾和拉丁真名前后出现，三条尾巴回应怪兽之说，另一名守卫纠正只有逆毛抚摸才
+ch38 chapter 37.md:12 - **人物弧线**：Aloysia从以为大兽再出手、说出名字，到忘呼吸盯看缠斗、流泪喊话，再到叹息说出拉丁真名；她在人群中找不到失踪者、看见Banning被抬走，又被指控参与夺兽时反驳事先不知情并已阻止对方。她闪过不让他们带走小伙伴的念头
+ch38 chapter 37.md:42 **读者视角提示**：第三句的they指本块先出现的Littlewick和Great Bearcat，不要替they补进第三个对象；creature出现在第三句中段，指第二句已点名的那一个，不要另换对象。
+ch38 chapter 37.md:76 **为什么这样写**：第一句先写powerful enough，再用危险程度把困在树里的时长说出来；第二句把分类问题放在Necromalkin or not开头，问题随即转到放不放；第三句只剩三个名字喊话，语气由陈述转入命令前的点名。
+ch38 chapter 37.md:77 **读者视角提示**：that thing和it没有在本块点名，不要替它们补成某个具体对象；说话的I也没有在本块点名，不要替I补姓名，三个被喊出的名字在本块只作称呼出现。
+ch39 chapter 38.md:9 - **一句话概括**：Aloysia在watchhouse的undercroft牢房养着腿伤，calf上的jagged scar来自她推测的Great Bearcat闪电一击，她像被malice般关到最底层；Takanashi在隔壁道歉，
+ch39 chapter 38.md:11 - **Tropes 兑现/反转**：兑现：传说中absorbing magic的creature与Faunaura of Harmony两节在牢房对话中被接续，Aloysia的relief对应她关于familiar已做之事的判断。兑现：B
+ch39 chapter 38.md:13 - **叙事手法**：这是读法：牢房空间用next to、同牢房、隔栏握小指和站在cell door之间推进关系距离的变化。Lán的感情证据用cape、sofa、bookcase三件具体动作列举，与她自称不擅长big emotional d
+ch39 chapter 38.md:55 **为什么这样写**：短回应先让步，第二句用exactly两次并列把知道的感觉和知道的失去并排，第三句才用When条件把easier than admit写成自我说服的路径，解释落在句子后半。
+ch39 chapter 38.md:95 **中文理解**：silk witch以usual serenity告诉他们还有another way；身后的well正shedding brick dust，使这份serenity somewhat undercut；她伸手进dress，
+ch39 chapter 38.md:97 **为什么这样写**：第一句先给出another way的说法，第二句用well shedding brick dust削弱那份serenity，第三句才把两把木雕拿出来，替代方案先被宣布，实物随后出现。
+ch39 chapter 38.md:135 牢房里的传说确认了他们已阻止Great Bearcat，Lán却因Shikha的背叛整夜崩溃；Banning用slime mould开锁救人，Anthis把罪名推给他们的打算逼得众人逃出watchhouse，最终在well会合后停在silk
+ch40 chapter 39.md:9 - **一句话概括**：Aloysia、Hollis、Lán与Banning在Edge of the Sky甲板看日出，Lán此前已在船边呕吐不止，船长Michishita被水手带上甲板时挑眉看她凭空出现在Cerulean Sea的船上，L
+ch40 chapter 39.md:11 - **Tropes 兑现/反转**：这是读法：兑现：船长喊出的Tangleroot Valley与她判断船已在返回Tangleroot途中、随后命船掉头不再访Sorcellia连成一条返回线。兑现：两个princess persimmon
+ch40 chapter 39.md:21 **读者视角提示**：starlight sails与sky是两个不同主语，不要把melted into view归给sky；本块四人名单一次列齐，后文再出现单个人时不要把名单拆开改指别人。
+ch40 chapter 39.md:41 **为什么这样写**：第一句把能听懂的范围压到包含地名词语这一小块，第二个短句只写视线在船长与Lán之间移动，第三句才展开张臂动作，信息从听见词到看人再到看动作依次出现。
+ch40 chapter 39.md:49 **读者视角提示**：Its owner在本块没有点名，不要替owner补姓名；her eyes与her body里的her仍指刚出现的一个人，不要把两个her拆给不同的人。
+ch40 chapter 39.md:67 **中文理解**：这段话称两个princess persimmons似乎代表The Snapdragon and the Thistle末节所谈的twins；下一句说这首韵文已被证明是Eight Prophecies之一。
+ch40 chapter 39.md:69 **为什么这样写**：第一长句先把两个persimmons与twins并排，第二句只补这首韵文属于Eight Prophecies，预言归属在对应关系之后才出现。
+ch40 chapter 39.md:88 **中文理解**：这段话里说话者自称是Tangleroot历史上首位non-magical Shepherd，时间已逾一千年；每一个那样的年份都是一次机会，魔法之人得到了机会而non-magical之人没有机会。
+ch40 chapter 39.md:90 **为什么这样写**：第一长句先给出首位身份，第二个短句只落到时间长度，第三句才把每个年份拆成机会归属，身份、年限与机会在三句内递进。
+ch40 chapter 39.md:95 **中文理解**：一只hydrake抬起带鳞的下巴向Littlewick咬去；他的火焰在浪中变成雾气，Aloysia的familiar以失望的眼神看向她，三条尾巴垂着。
+ch41 chapter 40.md:9 - **一句话概括**：回到Tangleroot一天后，春意早早降临街巷，Aloysia与Hollis握手穿过绿叶茂盛的街道走向玉米交易所一带；她低声问起Littlewick与Snowball，又为耽搁他在守卫队与年轻牧人处太久而道歉，花瓣
+ch41 chapter 40.md:12 - **人物弧线**：Aloysia从握着Hollis的手问Littlewick与Snowball的去向开始，先为带他离开守卫队与年轻牧人太久而道歉，随后承认自己多年来仍按父母留下的旧模式生活——做个不惹麻烦的好女孩；她在林里坦白他不在时像
+ch41 chapter 40.md:34 **为什么这样写**：对白先用一短句否认指责，再连用两个短句把决定归到自己名下，接着才用较长的句子说出信任的要求，长短句的次序让安慰先落地，要求后跟上。
+ch41 chapter 40.md:88 **中文理解**：这段写Aloysia蹲下来向他张开双臂，他像小兔子一样蹦进她怀里，把头抵在她胸前，三条尾巴的柔软擦过她的下巴。
+ch41 chapter 40.md:97 **为什么这样写**：第一句用长并列一口气点到五个人和兽，节奏是赶到终点后的清点；第二句把视线收窄到Ivy一个人，高兴的动作被惧色截断，团聚的暖意在同一段内急转。
+
+=== ⑥场景方位：17 行 ===
+ch17 chapter 16.md:12 - **人物弧线**：Aloysia 从给 Littlewick 压 lozenge、读鸟盒牌，到在楼里看见 lozenges 失效，再举出 oversized mushroom 求问、最后在门口意识到 Professor Banning 
+ch17 chapter 16.md:57 **读者视角提示**：朋友为何高兴，原文在本块只用 Aloysia 明白朋友为何高兴收束，没有在此段写出她找到的目的地名称；不要提前替这份高兴补上具体门口。
+ch17 chapter 16.md:96 **中文理解**：她举起 0428：一株高大的橙色真菌因震惊而颤动，随即喷出火来；Professor Banning 及时把头向后一仰，火焰舔到了她的镜片。转向门口时，Aloysia 认出了先前困扰她的那件事——这位 mycologist 
+ch17 chapter 16.md:98 **为什么这样写**：结尾先用喷火这个突发动作让 Professor Banning 把头向后一仰，火焰舔到镜片立刻落到脸上；随即视线转到门口，眉毛不见了这一笔把全章对这位 mycologist 的观察收在身体细节上，不多解释一句。
+ch21 chapter 20.md:20 **为什么这样写**：醒来的地点不先给名称，而是依次落下圆屋、树枝墙、尖顶 thatched roof 与裸露横梁，最后用 Something fluttered among the rafters 留一个未被认出的动静；读者先摸到屋子的形
+ch23 chapter 22.md:48 **为什么这样写**：先列家具与杂物让屋子显得拼凑，再用 typical witch’s house 定性，随后转到不为 gold 占据；屋内东西越多，越不像逐金者的住所。
+ch23 chapter 22.md:116 **中文理解**：Maya 说把 creature 带回来不会伤到众人在 Sorcellian Council 那里的地位；她站在门口，又说依她经验，人们很难把 heroes 锁起来。
+ch23 chapter 22.md:118 **为什么这样写**：建议先落在带回 creature 的好处上，再由门口的 Maya 补一句经验判断；地点、说话人与判断同块出现，建议因此有了出处而不只是口号。
+ch24 chapter 23.md:63 **读者视角提示**：本块只写他握住她握刀的手、她因此免于伤到自己；这把刀从哪里拿来、他何时决定上前，原文在此未明说，不要在本块补门口拾刀的经过。
+ch25 chapter 24.md:12 - **人物弧线**：Aloysia 从 kiss 被震动打断、穿过 tunnel，到读报纸、回顾 signs、逐间屋子拿东西、劝 leash 不是 punishment，最后在 garden 前回望；Maya 从指尖触地、声音与 quak
+ch25 chapter 24.md:20 **为什么这样写**：开头先给空屋与开门声，再给两人穿门前冲的动作；thudded 与 every quake 把震动写成反复传到屋内的声响，动作跟着声音走，不先解释震动来源。
+ch26 chapter 25.md:12 - **人物弧线**：Aloysia 从不知道目的地、爬窗入室、选茶无感，到问 Littlewick 的 kind 并支持 Banning 问 watergill；Banning 从紧张提到 hateful old woman、提醒 rul
+ch29 chapter 28.md:10 - **情感弧线位置**：这是读法：原文未明说这些感受的定性。从脱身列车的急促与步行上山的 mundane dangers，转到 Blue Peak 走过头的疲惫、躲进商店怕 Littlewick 被认出的紧绷；sanctuary 被否认后
+ch29 chapter 28.md:48 **为什么这样写**：屋内人声先冲出来，躲进 shop 的动作紧跟在后，心口的 hammered 最后说出原因；躲避动作与被认出的担心在两句内接上。
+ch33 chapter 32.md:18 **中文理解**：Gareth miserably 地问 What are you in for 时，Aloysia 和其他人正被 loaded into the back of a watch wagon；这辆车 essentially 
+ch33 chapter 32.md:21 **读者视角提示**：本块同时出现 Gareth 的名字与 the souvenir merchant 的称呼，不要在本块替后者补上姓名；rectangular 只写 wooden cage 的形状，没有在本块写车里其他人的位置。
+ch40 chapter 39.md:12 - **人物弧线**：Aloysia从看日出、喂Snowball椰奶布丁，到语言失效后尊重私密谈话；她先不确定船的位置，听Tangleroot Valley后判断已在返程，又为Ulmus是否在船上而耸肩环顾；她听Mahonia说明来意，追问
+
+=== ⑤方向施受：160 行 ===
+00_概述.md:28 2. **需求造生物，权力定分配**——faunaura 由人群的需要生成，sanctuaries 为其而建、caretakers 为其服务；可当 Shikha 提出让非魔法者控制 Great Bearcat 类眷属、分享其力量并坐上决策席
+ch02 chapter 1.md:36 **读者视角提示**：这是「上一季」的旧事，不是本章内容；把它当作两人关系的地基，别把它当成今天发生的事。
+ch02 chapter 1.md:49 **为什么这样写**：叙事从「被看作怪人」推进到「被议论」，whispers 与 speculation 把魔法界写成了一个没有墙的广场。真正的信息藏在 although 之后：她已经有伴生，却没绑定。truly bind 三个字把 Bon
+ch02 chapter 1.md:112 **为什么这样写**：这一句把 Ulmus 的定罪写成排比：同类法师、非魔法社群、她自己的魔法，一层层向内收，最后收进她最私人的关系里。why else would they not yet have Bonded 是一个反问，不是疑问——
+ch05 chapter 4.md:43 **读者视角提示**：作者把善后写成一种不完整的状态；真正的后果还没出来。
+ch05 chapter 4.md:70 **为什么这样写**：这一块的重心在那个 wince：她听懂了批评，却不能不承认。Hollis 的安慰并不高尚，它只是把失误说成代价；可由他自己把话说完，读者就能看见这份照应有多直接。最后一句是叙述者插进来的冷话——「一个又惹出新麻烦的动手
+ch06 chapter 5.md:56 **为什么这样写**：四句话拼出一场闹剧：一只紫猫龙站在旁边，一个男孩在喊绑架，而绑他的人正在谈价钱。作者不评价，只让女人把「被抢走」说成「创业」，这个错位让读者知道她的为人——凡事都能谈价，连绑架也能包装成机会。紫猫龙的描写则悄悄告诉读者
+ch07 chapter 6.md:21 **为什么这样写**：开篇就把障碍写成一道文书手续，而不是一场打斗。requires 与 written responsibility 把责任落到纸面：不是“有人愿意养”就够，而是要有人在 Sorcellia 负法律账。读者由此知道，这趟旅
+ch07 chapter 6.md:35 **为什么这样写**：这一段是全章的解题思路，作者把它写成一串制度细节：年报、健康安全、尽力补救、执照。读者由此明白，找一位需要补鸟的非魔法照料者不是求人情，而是一笔合乎制度的互利安排——正因为条件具体，后面找到教授才显得可信。
+ch07 chapter 6.md:56 **为什么这样写**：厨房场面把“喂鸟”写成了大事：Shikha 一边搅锅一边抱怨食材不对。leafhopper soup 这个词组把鸟食写得既具体又荒诞，读者先笑，再明白她不是在乱炖，而是在按鸟的口味做饭。
+ch07 chapter 6.md:64 **读者视角提示**：留意 “think twice” 的玩笑；它把一封正式邀请信写成了怕被鸟粪坏事的玩笑。
+ch07 chapter 6.md:77 **为什么这样写**：作者把“赶时间”写成重复的折腾：取出、按住、绑签、再塞回去。smugly 这个词点出女主人享受的是看她出丑，而不是办手续。读者跟着那串 “What was wrong was…” 的排比一起急，烦躁感便有了来源。
+ch08 chapter 7.md:49 **为什么这样写**：清单把秘密写成了明面上的申报：数量、种类都在纸上。sailor 的专业感让这段没有变成盘问，读者反而松一口气——原来船上早知道。下一句船长要见鸟，也就顺理成章。
+ch09 chapter 8.md:21 **为什么这样写**：前半句先写船长来去不停，后半句才落到一句由 Lán 翻译的许可。come and gone 与 elsewhere on the ship 把他写成随处照看的人，freedom 一词则点明这群鸟在船上不是笼中货。读者会
+ch09 chapter 8.md:26 **中文理解**：他把他们当作同好观鸟者，给他们看 wave warblers、albatrosses 和 chatterfinch；原来他爱鸟，才禁止任何可能伤鸟的动物、哪怕只是玩闹地伤害，也不得上他的甲板。
+ch09 chapter 8.md:28 **为什么这样写**：两种海鸟先铺开他的见识，chatterfinch 那句用 clicking like a tiny, feathered dolphin 把叫声写成可听的画面。随后的 banned 把爱鸟落成船规，连玩闹造成的伤害也算
+ch09 chapter 8.md:35 **为什么这样写**：went without saying 先把一种在场写成不用解释，looked long and hard 再把决定写慢。tail wrap 不是装饰，而是当场被看在眼里的过关凭据；Aloysia 的感激因此落得很实，
+ch09 chapter 8.md:42 **为什么这样写**：a dozen more times 把验证写成已经重复多次，strut up and down 又让 Littlewick 像带队巡游。整句拖到最后才落到 put down her wand，放下魔杖的动作因此像结论
+ch09 chapter 8.md:49 **为什么这样写**：sulked 一个词就定住低气压，后面鞋尖顶进甲板、避开眼睛，把不服写成身体动作。最后一句写 Aloysia 看破了那点嫉妒，读者不用猜酸意从哪里来。逗号停顿之后没有解释长谈，只剩鞋尖和眼神。
+ch09 chapter 8.md:56 **为什么这样写**：chorus 先用声音把她引过去，再揭开 pile of snow fairies 的位置。like a heap of puppies 把鸟群写成软团，squashed 的担心又被 contentment 接住。刚还
+ch09 chapter 8.md:63 **为什么这样写**：tuneful this time 先和此前的别扭拉开距离，thousands 又把声势放大。笑意没有写成大胜，只说 something had gone right，读者会读到这是给 Shikha 的一点回血。原文只
+ch09 chapter 8.md:77 **为什么这样写**：stomach lurch as if the boat had rocked 把旧记忆的冲击写成船在晃，calmly and patiently 又反衬话语的分量。成年与责任在同一句里落下，读者会明白她对他的低落如此
+ch09 chapter 8.md:119 **为什么这样写**：tipped her chin up 与 before they kissed 把安慰的动作直接写成亲密姿势，接着用走完的路作论据。最后一问没有答案，读者会听见她是在给两人壮胆，不是在做旅行判断。
+ch10 chapter 9.md:35 **为什么这样写**：这句把外形偏好写成明确的社会规则，而不是含糊的审美。Lán 先确认她的观察，再把后果说到“不让推荐”这一步，读者能听出当地人把血统外观当作身份来挑选。
+ch10 chapter 9.md:84 **为什么这样写**：捐赠的说明故意停在“那些地方”这个指代上，等众人看见身后两道陡坡、惊叫出声之后，答案才落地。Shikha 的大声咒骂和旁边人的跳起把惊讶写成现场声音，读者跟着这一下才意识到眼前两道陡坡分量不轻。
+ch11 chapter 10.md:49 **为什么这样写**：麻烦的后果写得很具体：罐倒、盖飞、盖弯、关不严，四步全是能看见的损坏。Hollis knelt and cleared up 这个动作把善后写成身体活儿，不靠谁道歉，弯盖留下的洞就是这笔账的形状。
+ch11 chapter 10.md:77 **为什么这样写**：Of course 开头带着自嘲：自己的份额是清新口气，别人的份额是人类生存的要紧事，分量一摆，高兴的原因就不用明说完。Maybe 留了一点余地，把 Lán 的高兴写成她的猜测，而不是断言。
+ch12 chapter 11.md:28 **为什么这样写**：先把 stream 说成 tributary，再用 crossroads 把水流写成一个汇合点，出现地点因而从一条溪边变成一个节点；随后列出 space、time 与人的生活三种过渡，不把出现原因收束到单一解释上。
+ch12 chapter 11.md:42 **为什么这样写**：dwell on the meaning 把追问意义写成停留动作，紧接着用 too long and too beautiful 把注意力推向旅程本身；in all likelihood 保留了不确定的语气，没有把无关
+ch12 chapter 11.md:63 **为什么这样写**：Shikha 的保证与她 crouched 在街中间倒 soup 的动作并置，annoyed looks 与 skirted around them 把旁人的反应写成绕开的动作，而不是由她回应。
+ch12 chapter 11.md:71 **读者视角提示**：记住 chest 这个落点，与 assumed 的 pavement 对照；不要把他的想法写成已明说的事实。
+ch12 chapter 11.md:77 **为什么这样写**：overwhelmed 只写成他努力不显露的样子，glistened 与 pushing furniture aside 把紧张落在额头和手上；accommodate 这个词把挪家具的目的直接说成容纳众人。
+ch12 chapter 11.md:98 **为什么这样写**：先用 blur of wings 写扑下来的速度感，再用 frenzy、ruffling and pecking 把追逐写成连续的小动作；rolling like marbles 把硬糖的滚动写得具体。
+ch13 chapter 12.md:22 **读者视角提示**：注意 less blankets than pillows 是原文的比较说法，读的是厚度，不是字面把雪说成枕头。
+ch13 chapter 12.md:119 **为什么这样写**：只走了几步就迟疑、回头看，把离开写成边走边回望；一名 officer 控制所有绳索，与其余人朝他们逼近的人群，对照出 Língguī 那边和他们这边同时收紧。
+ch14 chapter 13.md:92 **读者视角提示**：bleeding heart 在本段是怕混淆的非魔法亲戚，原文未说两种植物在此处同时出现；不要把误食后果写成已经有人发生。
+ch14 chapter 13.md:99 **读者视角提示**：原文只说 something made them this size，没有说明是什么；不要把原因写成已知的魔法或人为操作。
+ch14 chapter 13.md:105 **为什么这样写**：关系在这一段才被说破：familiar 之外还有 guide cat dragon 这一重身份，缺位因此不只是情感问题，也卡住行动；最后一句又留口子，说怀疑拦不住，把难写成减速而不是终止。
+ch14 chapter 13.md:120 **读者视角提示**：抓人与留人动机是 Aloysia 的 I think，原文未明说；本段也没有点出 him 的姓名，不要把判断写成已证实事实。
+ch15 chapter 14.md:29 **读者视角提示**：解决办法的时间和纸巾上写了什么，本块没有说完；不要把看也不看这几个字写成 Lán 不知道纸巾内容。
+ch15 chapter 14.md:42 **为什么这样写**：明天的会面被拆成今天先露面这一步，条件说得像例行手续；语气词落在结尾，把见朋友前的门槛写成她嫌烦的程序，而不是郑重拜访。
+ch15 chapter 14.md:49 **为什么这样写**：排除理由不靠身份清单，靠一句夸张比喻把生嫩写成外行样；心里一刺没有变成大吵，只写一个小反应，说明这句话扎到了人。
+ch15 chapter 14.md:64 **读者视角提示**：物件的真实含义和石像鬼的模样，本块未说清；摸起来像只是触感，不要把胡萝卜写成物件本身。
+ch15 chapter 14.md:78 **读者视角提示**：本块只有 Aloysia 的疑问和记忆搜寻；Littlewick 是否放火，原文未在本块证实，不要把负责任写成已经定罪。
+ch15 chapter 14.md:85 **读者视角提示**：本块只对上洞口大小与两类生物的通行说法；树被炸的原因和 Littlewick 是否在场，本块未明说，不要把相合写成已查清起火者。
+ch15 chapter 14.md:106 **读者视角提示**：本块只写巡查人员在拱门处盯看被遮住的脸；他是否认出众人、是否已经动手，本块未明说，不要把伞的方向写成他已认人。
+ch16 chapter 15.md:22 **读者视角提示**：这段只写守夜人在拦人盘问，还没写她们被拦下；不要提前写成已经对峙。
+ch16 chapter 15.md:28 **为什么这样写**：镇定只在脚步上，声音来源却从身后压过来；抗议没拦住他这一笔把危险写成持续逼近，而不是一道可绕开的关口。
+ch16 chapter 15.md:35 **为什么这样写**：动作先对准包，包才打开，猫龙才窜出；顺序把救火写成连续手势，茫然四望与再次梦游叠在一起，说明它此时不在清醒状态。
+ch16 chapter 15.md:36 **读者视角提示**：这段只写它梦游窜出，未写它在本段喷火；不要把后面可能发生的火球写成这段已经发生。
+ch16 chapter 15.md:57 **读者视角提示**：Língguī 在这段只是未说出口的下文里的人物，原文未在本段写她此刻在哪；不要把这句写成她已回来帮忙。
+ch16 chapter 15.md:77 **为什么这样写**：同一支烟斗先是被压制之物，再被说成回击之物；中间插入吸一口的动作，把结论从嘴里落到手里的烟斗上。
+ch16 chapter 15.md:78 **读者视角提示**：这段讲的是话里转述的往事，未写在场众人对这套说法如何回应；不要把转述写成已经发生的当下打斗。
+ch16 chapter 15.md:85 **读者视角提示**：这段写砸桌的声音与缺口，未写在场者受伤；不要把砸桌写成已经打中某个人。
+ch17 chapter 16.md:21 **为什么这样写**：遮掩效果先落在身体动作上：压 lozenge、站起来，再写自己含入口中后的视野变化；half-transparent 与 shop window 的比喻把“能看见但不真切”写成具体画面，遮掩是减弱版的可见，不是完全消失
+ch17 chapter 16.md:36 **读者视角提示**：这是读法：原文用 likely 说明建置目的，捐赠是否真能起效本段未明说；不要把“助通过课程”写成已证实结果。
+ch17 chapter 16.md:43 **读者视角提示**：本块只给出新闻里的指控与名单；四人是否做过新闻所说之事，原文在此段未下结论，不要把播报内容直接写成已核事实。
+ch17 chapter 16.md:49 **为什么这样写**：反应不写成长篇心理独白：下巴前顶和 defiant 先把姿态立住，下一句把点名说成 little thing，最后一句把 Língguī 单拎出来放在眼里；三步从动作到态度再到目标，急切有了落点。
+ch17 chapter 16.md:50 **读者视角提示**：这是读法：原文只写眼里 blazed 着 Língguī 一词，没有在本块说明她接下来具体怎么做；不要把这句目光直接写成已定行动方案。
+ch17 chapter 16.md:78 **读者视角提示**：这是读法：后两句在原文里是问题句式，没有在本块给出答案；不要把“它知道离威胁太近”写成真菌已确认的判断或作者定论。
+ch17 chapter 16.md:84 **为什么这样写**：前半句把真菌的保护放在交换框架里，后半句立刻换上 Legends say 的口吻，把野火存留写成传说说法而不是当场验证的结论；两种语气挨在一起，读者要自己分清哪句是陈述、哪句是传说。
+ch17 chapter 16.md:85 **读者视角提示**：这是读法：原文在此用 Legends say 领起野火存留之说，没有在本块给出验证过程；不要把传说存留写成已核实的真菌能力。
+ch18 chapter 17.md:11 - **Tropes 兑现/反转**：兑现遮掩需要补剂：Aloysia与Lán选择second dose，Shikha与Hollis因non-magical只能keep their heads down；反转共同研究目标：原本要一起rese
+ch18 chapter 17.md:21 **为什么这样写**：查信息和拉开距离被放在同一阵匆忙里：hurried写行动速度，only hope把出口方向写成不确定，随后got lost again直接落在结果上，目标与迷路感同时成立。
+ch18 chapter 17.md:22 **读者视角提示**：本块未说明要查的信息具体指什么，也未写出口在哪条走廊尽头；不要先把这条走廊写成已经找到出口。
+ch18 chapter 17.md:29 **读者视角提示**：这是读法：watergill可能是explosive在本块只是if I’m right领起的推测，原文未在此块证实它会爆炸；不要把条件句改写成已验证的结论。
+ch18 chapter 17.md:71 **读者视角提示**：这是书中条目的说法，本块未写任何具体动物正在遮挡后半身；不要把这条信号直接写成已在某只具体动物身上被观察到。
+ch18 chapter 17.md:78 **读者视角提示**：本块逐项列出表现，未在本块给出结论句；不要把逐项对上写成她已经断定他就是某种东西。
+ch18 chapter 17.md:82 **中文理解**：连着的问句问他是不是那种东西、正在成为那种东西，并把对象写成能使死者复起的生物和会长出人肉口味的生物。随后说她曾告诉他，自己爱他现在的样子。
+ch18 chapter 17.md:85 **读者视角提示**：这是读法：本块用问句提出可能，没有断言他已经是或终将成为那种生物；不要把疑问写成已经下定的结论。
+ch18 chapter 17.md:112 **为什么这样写**：爆炸先落到躲低动作和bookcase，再用roiling and spreading写蔓延；Aloysia的台词把后果说成set fire to a library，最后一问把责任问题留回给自己。
+ch18 chapter 17.md:119 **为什么这样写**：自我定位先落在witch和promised上，straightened her back紧跟其后；脚步声逼近时才给出breakfast place的指令，最后一句把分离写成会合安排，而不是逃脱已经完成。
+ch19 chapter 18.md:36 **读者视角提示**：hatch 后面是什么，原文要到 chute 那一段才写；本块只到她打开 hatch，不要把出口写成已确认的去向。
+ch19 chapter 18.md:64 **读者视角提示**：bandages 渗出的 green 是什么、用了哪种 healing spell，原文在此只写 Aloysia 的猜测，未明说；不要把猜测写成已定的治疗方法。
+ch19 chapter 18.md:78 **读者视角提示**：本块只写信中被指控的说法与求助请求；指控是否成立，原文在此未核，不要把信里一方的说法直接写成已核的事实。
+ch19 chapter 18.md:92 **读者视角提示**：这是读法：原文在此写的是 We think 的判断，没有在本块给出那个人已经动手或 watch 已经行动的证据；不要把判断直接写成已发生的袭击。
+ch19 chapter 18.md:99 **读者视角提示**：Takanashi 是否真的会来、他是否就是要找的人，原文在此用 most likely 与 person of interest 留了口子，未明说；不要把最可能写成必定会出现。
+ch20 chapter 19.md:70 **读者视角提示**：本块只写启动设备并希望录下 Takanashi 的话；是否录到关键内容、录音之后怎样，原文在此未明说，不要把希望写成已经录得的结果。
+ch20 chapter 19.md:76 **为什么这样写**：来人先只用头发、步伐与被压住的喊声出现，再由认出过程补上 senior watchman 与 raid 旧事，最后用 must have been hiding 把几英尺外写成推测；身份揭晓与距离感同时收紧。
+ch20 chapter 19.md:77 **读者视角提示**：这是读法：must have been hiding 是句中推测语气，原文没有在本块确认他藏身的准确位置；不要把这几英尺写成已经核定的埋伏点。
+ch20 chapter 19.md:84 **读者视角提示**：这是读法：本块只确认 Takanashi 说树含 immense power，并以在 parade 为由反问；他是否持有那股力量、树为空与否，原文在此未下结论，不要把反问写成清白证明。
+ch20 chapter 19.md:119 **读者视角提示**：这是读法：本块只写这位 woman 声称他们属于她，并写周围物件随声移动；她是谁、要把谁带去哪里，原文在此未明说，不要把这句声称直接写成已经完成的带离。
+ch21 chapter 20.md:49 **读者视角提示**：本块只确认 Aloysia 说 He took another one of your lozenges；He 在本块未点名，lozenges 对身体的具体作用原文在此三句未明说，不要先替 He 补姓名，也不要把这句指
+ch21 chapter 20.md:91 **读者视角提示**：本块只确认检验法是在 dark of night 逆 fur stroking，并说 necromalkin’s skin will glow through the gloom；实际是否 glow、cat in qu
+ch21 chapter 20.md:98 **读者视角提示**：本块以省略号跳过同一自然段内未纳入本引语的句子，she、him 与 you 都不在本引语中点名；被跳过的句子内容与 you 的真实身份，原文在本块选句中未明说，不要先替 she 补姓名，也不要把 I promise 写
+ch22 chapter 21.md:27 **为什么这样写**：座位安排先写成从各房间搬来的 pouffes，空间是临时拼凑的；下一句把留在同屋写成劝说过程，再点出 Maya 在场与真相起作用，信任不是一句话给出的，而是先有同处一室。
+ch22 chapter 21.md:42 **读者视角提示**：这是读法：their people 在本块没有点名，原文只借 Lán 之口提出可能；不要先替这批人补上身份，也不要把不在场写成已经排除牵连。
+ch22 chapter 21.md:63 **读者视角提示**：这是读法：首个问句的说话人在本块未点名，不要替说话人补上姓名；原文没有在此确认 Takanashi 确实如此计划，也不要把 sit on it 写成已经发生的持有状态。
+ch22 chapter 21.md:84 **读者视角提示**：这是读法：本块没有给说话人姓名，几处他与他的指代也未在本块点名；不要替他们补上姓名，也不要把这段推论写成已经查实的责任结论。
+ch22 chapter 21.md:98 **读者视角提示**：这是读法：点头之后那句引语在本块没有明确标出说话人，他也未点名；不要替说话人或他补上姓名，不要把想要 gold 写成已经证实的动机。
+ch22 chapter 21.md:119 **读者视角提示**：这是读法：apprehension 只写成 Aloysia thought 中的一瞥感受，原文未明说两人为何如此对视；silk witch 在本块没有被点名，不要替她补上姓名，也不要把暂时搁置写成问题已经解决。
+ch23 chapter 22.md:21 **读者视角提示**：本块只写她捂住耳朵和寻找 Littlewick；尖叫从何而来、Littlewick 去向何处，原文在此未明说，不要把第二反应写成已经找到他。
+ch23 chapter 22.md:42 **读者视角提示**：本块只确认黄色背包在她入睡后出现在 counter 上；背包何时被放下、由谁放下，原文在此未明说，不要把改口直接写成指认。
+ch23 chapter 22.md:49 **读者视角提示**：这是读法：本块只否定屋子属于 preoccupied with gold 的人；屋里人的真实动机，原文在此未明说，不要先把不逐金写成动机已经查清。
+ch23 chapter 22.md:56 **读者视角提示**：本块的 I、they 与 we 在所选片段内都没有点名；不要替 they 补上姓名，也不要把 bakery 起火写成已经交代了人员结果。
+ch23 chapter 22.md:77 **读者视角提示**：本块的 she 没有点名，检查对象只写为 it 与 claw；不要替 she 补上姓名，也不要把这几下动作写成已经得出物种结论。
+ch23 chapter 22.md:98 **读者视角提示**：本块只写 mycelia 爬满木头与另一容器中的 ash；ash 从何而来，原文在此未明说，不要把并排摆放直接写成已经说明了来源。
+ch23 chapter 22.md:112 **读者视角提示**：这是读法：本块用 watch or tree surgeons 并列保留两种可能，没有在块内单选一方；不要把或写成已经确定由某一方切下，也不要把这段推演写成块外已经复核过的结论。
+ch23 chapter 22.md:119 **读者视角提示**：本块只写 Maya 说带回 creature 不伤 standing，并以 heroes 难以被锁为经验判断；Council 将如何反应，原文在此未明说，不要把这句安慰写成已经生效的结果。
+ch24 chapter 23.md:9 - **一句话概括**：Aloysia 离开还在商量 creature 去向的 Lán、Shikha 与 Banning，拿着已变成 syrup 的 healing spell 去给 Hollis 送药；石隧道里她脚步变慢，父亲的声音、椅子
+ch24 chapter 23.md:21 **读者视角提示**：本块只写三人还在商量 creature 去向、她去给 Hollis 送药；他们商量出了什么结果，原文在此未明说，不要替他们把去向写成已经定下。
+ch25 chapter 24.md:35 **读者视角提示**：这是读法：把慢闭慢开读成劝阻，依据是冒号后的字句；wolf 是否真在说话，原文在此未明说，不要把眼神写成完整台词。
+ch25 chapter 24.md:42 **读者视角提示**：本块开头能看见者的 she 未点名，不要补姓名；Maya 坐姿与 glow 的因果，原文在此未明说，不要把 glow 写成已经解释的来源。
+ch25 chapter 24.md:49 **读者视角提示**：本块的 she 未点名，不要补姓名；voice、contact with the ground 与 both 三种可能，原文在此没有单选，不要把或写成已经定案。
+ch25 chapter 24.md:56 **读者视角提示**：本块只写抬手站起期间没有 ripple；手离开地面是否造成停震，原文在此未明说，不要把先后写成已经证实的因果。
+ch25 chapter 24.md:83 **为什么这样写**：开头先定 part of it，再写 tremors gentler now，末句用 cross this line 与 cross others 把一次越界写成后续越界的门槛；震动变轻与担心加重同块并存。
+ch25 chapter 24.md:119 **读者视角提示**：这是读法：把 flourishing 的花园与 Faunaura of Harvests 的需要相连，依据是末句的 if 条件；本块首句的 she 未点名，不要补姓名，也不要把条件句写成已经发生的后果。
+ch26 chapter 25.md:119 **读者视角提示**：本块只写 rumbling 越来越近并像 lion 的 growl；声音的来源是谁，本块没有写明，不要把像 growl 的声音写成已经确认的吼叫者。
+ch27 chapter 26.md:21 **读者视角提示**：本块的 her 没有点名；不要替她补上姓名，也不要把她要回去找的人写成本块已经确认的人。
+ch27 chapter 26.md:112 **读者视角提示**：本块的 you 没有点名，不要替 you 补姓名；本块只写她对 Shikha 的感受，不要把这句感受改写成已经向 Shikha 说出的告白。
+ch29 chapter 28.md:35 **读者视角提示**：本块只写 Aloysia 越来越确信那名男子是 actual giant，没有确认他的身份；这是读法：原文未明说他就是 giant，不要把她的确信写成已核事实。
+ch29 chapter 28.md:42 **读者视角提示**：本块没有写 sanctuary 的建筑，也没有写村里人是否认得他们；不要把看见村落直接写成已经找到 sanctuary。
+ch29 chapter 28.md:76 **为什么这样写**：原话先完整出现，sincerity 紧跟着落到听者身上，heart quiver 的比喻随后把反应写成身体动作，短句收尾把回应压得很短。
+ch31 chapter 30.md:13 - **叙事手法**：开场以 Crow 的 daily out loud 与 familiar 对照这次 low rumbling voice 的 huffs and puffs，translation poor 与 ear-drop sp
+ch31 chapter 30.md:49 **读者视角提示**：本块最后一句以 It seemed 写 trusted，仍带 seem 的保留，不要把 seemed 写成已确认的信任方式；本块没有写 Snowball 之后如何离开他的手。
+ch31 chapter 30.md:69 **为什么这样写**：must have 先给出推测口吻，didn’t stop them 的实际结果随后跟上；等待穿衣与 move off into the trees above them 把许可写成行进前的停顿，而不是一句承诺。
+ch32 chapter 31.md:34 **为什么这样写**：should 与 where we want 把目标写成预期，But then 的问句马上转到下一步，capable of 只跟 We’ve all seen 的既有经验连在一起，没有在本块展开具体内容，计划的缺口因此
+ch32 chapter 31.md:63 **读者视角提示**：本块 She 没有点名，不要替她补上姓名；lightning 只写 tiny bolts 的大小，不要在本块把它写成已经击中了谁。
+ch32 chapter 31.md:76 **为什么这样写**：rained 的主语是 It，具体落下的是 mushrooms 的 bits，sprang up 的范围扩到 All around Aloysia 的 grass，tried to save itself 把 fung
+ch32 chapter 31.md:90 **为什么这样写**：nameplate 的字样先于动作出现，sized Hollis up 与 tucked into her pockets 把打量写成停顿动作，spat 落在脚边的 grass 上使拒绝不止停在话里，最后一句的 Mr 
+ch32 chapter 31.md:112 **读者视角提示**：本块只用 the beast 称呼它，不要替 beast 补上名称；Aloysia 只在 as long as Aloysia was tall 的长度比较里出现，不要把这句写成她参与了 inhaled 的动作。
+ch32 chapter 31.md:116 **中文理解**：Light returned to the clearing 时，creature shrank suddenly back into a binturong，scurried into the depths of the
+ch33 chapter 32.md:55 **为什么这样写**：stories 的出处先落在 Blue Peak，would tell 把讲述者写成 grandfather，not to kill 的禁令随后落地，sacrificed 的后果压在句尾，警告由出处、讲述者、禁令三步收
+ch33 chapter 32.md:56 **读者视角提示**：本块只写 grandfather would tell 与 lessons 的要点，没有在本块展开其他故事内容；balance will be sacrificed 是 pleaded 话语中的后果，不要在本块把它写成
+ch33 chapter 32.md:62 **为什么这样写**：once 与 now 把前后对照并排，sporadic patches 写出新长之物的零散分布，scorched 单独成句切断画面，最后一句用 If 与 would destroy 把收获时机写成条件句后果，危险落在 
+ch33 chapter 32.md:91 **读者视角提示**：这是读法层面的保留：原文把这段话写成 theory，不要在本块把 need created 写成已证实的事实；her 在 trying not to alarm her 里对应被看的那方，不要替她补反应内容。
+ch34 chapter 33.md:10 - **情感弧线位置**：这是读法：原文未明说这些感受的定性。开头 Aloysia 无法尖叫、呼吸困难，跌倒后双手发抖、哭到满脸都是泪，随后自嘲身为 Aloysia Papplewick 的一切都让人难堪。她对 creature 的恐惧里混
+ch34 chapter 33.md:13 - **叙事手法**：开场用躲开、消失在黑暗与没能及时反应的短句序列定位危险，视线随后落在 injured leg、小石子与火一般的疼痛上，身体部位依次承载恐惧。内心活动多用碎片想法与连续问句呈现，如关于 creature 强弱与已造成死亡
+ch34 chapter 33.md:34 **为什么这样写**：Scrabbling backwards 先写身体姿势，leg protesting 与 uneven ground 把拖行写成持续阻力，cast about for her own wand 的寻找动作落在第一句末尾
+ch34 chapter 33.md:48 **为什么这样写**：another lamppost 先把光源与前文的光区分开，a short way beyond the Great Bearcat 给出她与 creature 的相对位置，laden with the others’
+ch34 chapter 33.md:76 **为什么这样写**：dragged out of sight 先写把人拖离视线，leg stopped working altogether 与 half-wobbled、half-sank 把身体失去支撑写成连续下沉，something
+ch34 chapter 33.md:97 **为什么这样写**：knew Lán was joking 与 made everything feel ten times worse 用 but 对比玩笑与感受，only use their own wand 的规则句随后给出无法借用
+ch35 chapter 34.md:13 - **叙事手法**：这是读法：对话问答靠短句与动作标签推进，如沙哑质问、简短要求、赌气的回话与轻笑，责备和亲昵都落在发声方式上。Shikha谈捐赠时用食物、水、工作等碎片句把基本所需并排，再由信任魔法转到掌权者不善用魔法；乐声多次插入谈话
+ch35 chapter 34.md:20 **为什么这样写**：前两句先把理解的条件写成给对方看，第三句才把结果落在不再隐藏的关系上，读者先看到动作再看到关系变化。
+ch35 chapter 34.md:42 **读者视角提示**：must have been desperate 在本块是推测句式，不要把它写成已经证实的动机；he 指本块第二句的 Guardian，不要替 he 另补一个人物。
+ch35 chapter 34.md:74 **中文理解**：这段话把目标动物写成远更强大、近乎传奇的存在，说它力量完全恢复后，不必再去追猎旧有的魔法，能像呼吸一样自然地使用魔法。
+ch35 chapter 34.md:76 **为什么这样写**：第一句先定等级，第二句写力量恢复后不再追猎旧魔法，第三句用呼吸作比，把使用魔法的容易程度写成日常身体动作。
+ch35 chapter 34.md:98 **读者视角提示**：Her lips 中的 Her 在本块开头没有先行句，不要替 Her 补说话人姓名；本块三句里两句是引号内的话，中间一句是神情描写，不要把三句都写成同一人的直接引语。
+ch35 chapter 34.md:105 **读者视角提示**：本块说话人没有在本块点名，不要替这段话补上说话人姓名；Shikha 在第一句里是称呼对象，不要把她写成这段话的主语。
+ch36 chapter 35.md:20 **为什么这样写**：第一句先给出bad guys的定性，第二句用would have to be desperate把行为改写成被迫处境，第三句把day-to-day worries与my day-to-day worries并排，再落到
+ch36 chapter 35.md:28 **读者视角提示**：him在本块没有点名，不要替him补姓名，也不要把fear写成害怕某个已点名的人；第二句arrived的they没有在本块展开名单，不要替they补同行者。
+ch36 chapter 35.md:34 **为什么这样写**：前两句先把分散冲锋的方向写成两路，第三句用But转折让跑出来的人物拦住他们，冲锋的动量因此在同一段里被截断。
+ch36 chapter 35.md:41 **为什么这样写**：第一句先把creature写成等待被救的对象，第二句用One that把帮助对象落到all non-magical people，第三句才把需要某人定位Second Tree并越过protectors写成条件链，目标与
+ch36 chapter 35.md:76 **为什么这样写**：第一句先停在hesitated上，第二句用Aloysia realised把不确定点到计划的一部分，第三句用Maybe a bit of her把希望得到认可写成内心的一部分而非公开要求，迟疑因此有了对象与方向。
+ch36 chapter 35.md:77 **读者视角提示**：her和them在本块没有点名，不要替her或them补姓名；Aloysia realised是文中写出的意识到，不要把这句写成Shikha亲口承认。
+ch36 chapter 35.md:98 **读者视角提示**：she在本块没有点名，不要替she补姓名；him和his在第一句指Hollis，不要把跟随者写成走在Hollis前面；pack里有什么没有在本块写出，不要在本块补pack的内容。
+ch37 chapter 36.md:13 - **叙事手法**：这是读法：开篇while句把Lán试图说服Shikha与Aloysia寻包并置，wand被夺后的拉扯与背包倒空在同一时段并行；后段Shikha再演奏、刮擦声与下滑的Great Bearcat插入内心权衡，使外部危险与决
+ch37 chapter 36.md:27 **为什么这样写**：第一句先写wand脱手与落入阴影，第二句立刻把双手穿过乐器写成新的争夺方式，第三句再用短句落下来回拉扯，动作的升级没有插入对话。
+ch37 chapter 36.md:69 **为什么这样写**：第一句写开罐与撒圈，第二句先否定堆成一团的预期再写悬空，第三句把下落写成螺旋滑行，动作由人的手转到牙签自身的姿态。
+ch38 chapter 37.md:91 **读者视角提示**：must be made在本块是Aloysia realised带出的判断，不要把它写成已经核实的材质结论；swinging wildly at them里的them没有在本块同分句内明写，不要替them另补对象。
+ch38 chapter 37.md:97 **为什么这样写**：第一句先写仰头示意的动作和正在接近的officers，第二句用unless把lethal force写成条件句收尾，威胁不是直接下令执行，而是把选择压到正在被带走的人面前。
+ch39 chapter 38.md:20 **为什么这样写**：第一句先把检查动作和她的反应放在同一分句，第二句才写掀裙摆后看见scar，第三句用must have been把来源写成推测而非确认，读者先看到伤痕再听到归因。
+ch39 chapter 38.md:21 **读者视角提示**：第三句的It没有在本块另行点名，不要替It补成别的伤处；must have been是推测语气，不要把它改写成已经核实的来源。
+ch40 chapter 39.md:13 - **叙事手法**：这是读法：语言失效先被写成听不懂，再被写成只够听懂Tangleroot Valley，保密决定落在Lán的heartbroken神情上，不靠翻译补全谈话内容。阅读线索另从missive一词推进，Mahonia从信件内容
+ch40 chapter 39.md:28 **读者视角提示**：he指前段被带上甲板的船长；tossed her与into her fur中的her都指Língguī，不要把扔鱼的对象写成Lán；cat dragon在本块是退开的行动者。
+ch40 chapter 39.md:63 **读者视角提示**：Her arms里的her指本块已点名的Lán，不要换人；must have dropped带推测语气，不要把落臂原因写成已经核实的结论。
+ch40 chapter 39.md:77 **读者视角提示**：she在本块没有点名，不要替she补姓名；Captain Michishita只在喊话中作为被称呼者出现，不要把他写成这三句的叙述主语。
+ch40 chapter 39.md:98 **读者视角提示**：两处its都落在hydrake身上，不要把its back写成浪的背；His fire里的His指首句被咬向的Littlewick，不要换给hydrake。
+ch41 chapter 40.md:11 - **Tropes 兑现/反转**：这是读法，逐项按本章原句核对：兑现——早来的spring、花瓣、firedew shrubs与开满blossom的sweetstone-tree grove把告白放在明亮安静的户外，林中totally 
+ch41 chapter 40.md:83 **为什么这样写**：第一句用happened upon把两人和生物的偶遇写成偶然，第二句立刻转折否定自作多情的解释，地点从Sorcellia移到Tangleroot，祝福的说法被她自己先拆掉，神秘感因此没有被她的猜测填满。
+
+=== ④亲属身份：21 行 ===
+ch01 prologue.md:19 **中文理解**：这段文字摘自 Rahhal 生平重要著作《Rahhal's Compendium of the Faunaura》的手写笔记，是她死后不久，被她丈夫在书桌抽屉里找到的。
+ch03 chapter 2.md:21 **为什么这样写**：开头不是介绍场景，而是一个叫错名字的慌张呼唤。desperate 一词把 Ivy 的处境先立起来，读者还没看见她，就知道她快撑不住了。名字认错这件事也很有分量：Ivy 以为来的是丈夫 Kelile，这说明她一个人已经熬
+ch03 chapter 2.md:33 **中文理解**：这场命名礼不止是迎接 Zinnia 来到这个世界。它是一场魔法仪式，将一劳永逸地揭示她是否天生具有魔法天赋。今天之后，Ivy 的小女儿要么走上像母亲那样的女巫之路（说不定还在摇篮里滚着去），要么走上像父亲那样的非魔法者之路
+ch03 chapter 2.md:36 **读者视角提示**：母亲一条路、父亲一条路——这个结构本身就是本章的冲突：Ivy 的焦虑与 Kelile 的处境都在这一句里。
+ch03 chapter 2.md:54 **中文理解**：Hollis Longcaster 是魔法父母生下的非魔法儿子，这件事在 Tangleroot 与周边许多地区至今仍被人压低声音议论。他的命运，与 Zinnia 若命名礼没有照计划进行时将要遭遇的，如出一辙。
+ch03 chapter 2.md:68 **中文理解**：「如果 Zinnia 成了我们中的一个，真有那么可怕吗？」Hollis 低声逗姐姐，指了指 Kelile，又指指自己，「成了『伟大的无魔法者』之一？」
+ch03 chapter 2.md:70 **为什么这样写**：Hollis 没有正面劝姐姐，而是换了提问的角度：如果孩子像我们呢？in a low voice 说明他知道这句话的分量；引号里的 great unmagical 则是在挪用别人给的贬称，把羞辱反着戴在自己头上。作者让
+ch03 chapter 2.md:75 **中文理解**：「太丢人了。」Hollis 郑重其事地点头。看到姐姐眉心一皱，他才冲她笑了：「但你也体贴、善良、宽厚、坚韧。这些正是她需要的。这件事不由你掌控。」
+ch03 chapter 2.md:112 **为什么这样写**：牧师的手是这一段的制动器：母亲想快，仪式要求慢。作者用 everyone here 一句话把满堂宾客都拉进这段对比里——每个人都在同一口井前被托举过，所以此刻的焦虑不只属于 Ivy，也属于所有被这些词命名过的人。twi
+ch04 chapter 3.md:68 **中文理解**：忽然，Aloysia 想起他还有一个女儿，便四下张望起来：「Ryūka？」「我试过拦住她！」他呻吟着说，而 Aloysia 也在这时看清了现场。
+ch04 chapter 3.md:70 **为什么这样写**：这一句让视角从「他是谁」转成「他的孩子在哪儿」。作者用一个名字制造了紧迫感：读者还不知道 Ryūka 多大，只知道她不在父亲身边，而她父亲说拦不住她。took in the scene 是个转折点，从此所有描写都是“她
+ch05 chapter 4.md:21 **为什么这样写**：这一句把父女的处境对调了：醒来的父亲慌了，小孩子却平静。「在另一边」这个位置描绘出两人伤后各自坐着的画面：他在她昏迷之外的恐慌，她在他醒后的不耐。作者还用一句罗马音来表示女儿说日语，下一个从句便给出翻译，这种对照也让这
+ch06 chapter 5.md:19 **中文理解**：就在上周，一位非魔法女人把女儿从他身边拉走，说：「别靠太近，它有问题！」
+ch24 chapter 23.md:11 - **Tropes 兑现/反转**：兑现「门后不是家庭会议，而是 Hollis」：她在门外怕的场面与门内坐起查看旧疤的 Hollis、随后亲吻的动作对上；反转「她准备好迎接被看低与期望落空」：Hollis 先说 ‘I love you.’
+ch24 chapter 23.md:12 - **人物弧线**：Aloysia 从离开众人送 healing spell、在隧道里被父母声音拦住、想起图书馆谈话与起初期望，在亲吻后怀疑一切是否被 forgiven，在 ‘I love you.’ 后否认、争论、追问怎样知道做对，到要
+ch24 chapter 23.md:25 **中文理解**：她父亲的声音在她脑中响起，让她停了下来；她仿佛听见自己拉开厨房餐桌旁椅子时那熟悉的 screech，也看见父母 carefully blank 的脸。
+ch24 chapter 23.md:28 **读者视角提示**：本块只有声音、拉椅动作与父母的脸；父亲当时说了什么、父母为何 blank，原文在此未明说，不要替那段记忆补出台词。
+ch24 chapter 23.md:88 **中文理解**：他说自己不是以爱姐姐的方式爱她；他的眼睛从她的脸移到她的胸口又移回来；那目光简直像是在脱她的衣服。
+ch24 chapter 23.md:90 **为什么这样写**：先用一句否认把姐姐式的爱排除掉，再让 eyes 从 face 到 chest 又移回来，最后用 undressing 的比喻把目光的分量点明；语言上先区分，身体目光随后把区别坐实。
+ch24 chapter 23.md:91 **读者视角提示**：本块只写他否认姐姐式的爱，并用目光与比喻区分两种爱；她听到这句之后如何回应，原文在此未明说，不要替她补出反应。
+ch24 chapter 23.md:149 Aloysia 带着变成 syrup 的 healing spell 去见 Hollis，在隧道里被父亲声音与父母 blank 的脸拦住，害怕圆门后的谈话、想起图书馆谈话中他不信她能离开而让她 angry and ashamed、又为迎接 
+
+合计 527 行候选 / 44 个文件
