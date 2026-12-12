@@ -24,13 +24,13 @@
 | ch12_chapter_10.txt | ch12 kvitoya hunter interrupted.md | Chapter 10 | ✅ rc=0（7块） | e9867fdc5 |
 | ch13_chapter_11.txt | ch13 evenes arctic fury interrupted.md | Chapter 11 | ✅ rc=0（8块） | fd15a8719 |
 | ch14_chapter_12.txt | ch14 nagurskoye weapons free.md | Chapter 12 | ✅ rc=0（4块） | eba1294b5 |
-| ch15_chapter_13.txt | ch15 *.md | Chapter 13 | 进行中 | |
-| ch16_chapter_14.txt | ch16 *.md | Chapter 14 | 未开工 | |
-| ch17_chapter_15.txt | ch17 *.md | Chapter 15 | 未开工 | |
-| ch18_chapter_16.txt | ch18 *.md | Chapter 16 | 未开工 | |
-| ch19_chapter_17.txt | ch19 *.md | Chapter 17 | 未开工 | |
-| ch20_chapter_18.txt | ch20 *.md | Chapter 18 | 未开工 | |
-| ch21_chapter_19.txt | ch21 *.md | Chapter 19 | 未开工 | |
+| ch15_chapter_13.txt | ch15 norad shield one scramble.md | Chapter 13 | ✅ rc=0（8块） | 160227be2 |
+| ch16_chapter_14.txt | ch16 evenes intercept sam egress.md | Chapter 14 | ✅ rc=0（9块） | 2eb847aea |
+| ch17_chapter_15.txt | ch17 white house pdb filitov.md | Chapter 15 | ✅ rc=0（10块） | 152ea40a1 |
+| ch18_chapter_16.txt | ch18 virginia sonar novosibirsk.md | Chapter 16 | ✅ rc=0（8块） | dbc1423a8 |
+| ch19_chapter_17.txt | ch19 helsinki chef asset.md | Chapter 17 | ✅ rc=0（8块） | c9cccee0f |
+| ch20_chapter_18.txt | ch20 new york un ambassador pike.md | Chapter 18 | ✅ rc=0（9块） | 09fe0b6bc |
+| ch21_chapter_19.txt | ch21 *.md | Chapter 19 | 进行中 | |
 | ch22_chapter_20.txt | ch22 *.md | Chapter 20 | 未开工 | |
 | ch23_chapter_21.txt | ch23 *.md | Chapter 21 | 未开工 | |
 | ch24_chapter_22.txt | ch24 *.md | Chapter 22 | 未开工 | |
