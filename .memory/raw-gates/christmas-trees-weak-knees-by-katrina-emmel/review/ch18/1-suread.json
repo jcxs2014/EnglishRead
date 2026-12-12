@@ -1,0 +1,55 @@
+{
+  "chapter": "ch18",
+  "facts": [
+    {
+      "claim": "Paisley 唱得几乎只是耳语，与平日 vibrant 的歌声不同。",
+      "quote": "Paisley, on the other hand, sings in an almost-whisper.",
+      "anchor": "text/ch18_track_16_take_my_hand_two_step.txt:34 900-955",
+      "numbers": []
+    },
+    {
+      "claim": "众人轮到她唱时 chimed in 鼓励，她的 timid 声音渐渐清晰，不再需要 bolstering。",
+      "quote": "People continue to chime in when it’s Paisley’s turn to sing, offering up their own style of encouragement. Soon, Paisley’s voice—while still timid—is clear enough to hear without any bolstering.",
+      "anchor": "text/ch18_track_16_take_my_hand_two_step.txt:58 2584-2779",
+      "numbers": []
+    },
+    {
+      "claim": "她弹下最后一个和弦，掌声里 shoulders droop 松了口气。",
+      "quote": "Paisley strums the last chord to a round of applause. Her shoulders droop with relief when the song is over.",
+      "anchor": "text/ch18_track_16_take_my_hand_two_step.txt:61 3038-3146",
+      "numbers": []
+    },
+    {
+      "claim": "出乎意料，Paisley 提着 banjo 回到台上。",
+      "quote": "And, much to my surprise, Paisley steps back onto the stage with a banjo.",
+      "anchor": "text/ch18_track_16_take_my_hand_two_step.txt:79 4152-4225",
+      "numbers": []
+    },
+    {
+      "claim": "她弹 banjo 时 fingers 飞快，越弹肩越松，甚至闭眼沉浸。",
+      "quote": "Paisley’s fingers fly over the banjo as she picks the notes, and the longer she’s up there, the more the tension drains from her shoulders.",
+      "anchor": "text/ch18_track_16_take_my_hand_two_step.txt:85 4615-4754",
+      "numbers": []
+    },
+    {
+      "claim": "Tim McGraw 的歌起时 Kash  spontaneously 抓起 Paisley 的手说 C’mon。",
+      "quote": "A version of Tim McGraw’s “I Like It, I Love It” starts up and I spontaneously grab Paisley’s hand. “C’mon.”",
+      "anchor": "text/ch18_track_16_take_my_hand_two_step.txt:124 6760-6868",
+      "numbers": []
+    },
+    {
+      "claim": "Paisley 笑着绊进他怀里，额头撞到胸口，他扶住她的腰，她抬眼 dimpled grin。",
+      "quote": "Paisley giggles as she stumbles into me, her forehead bumping into my chest. My hands go to her waist to steady her, and she looks up at me with a dimpled grin.",
+      "anchor": "text/ch18_track_16_take_my_hand_two_step.txt:136 7931-8091",
+      "numbers": []
+    },
+    {
+      "claim": "慢舞时她坦白自己有严重的 performance anxiety，所以刚才上台很难。",
+      "quote": "I have a pretty bad case of performance anxiety, so getting up there…” She looks over at the stage.",
+      "anchor": "text/ch18_track_16_take_my_hand_two_step.txt:154 9222-9321",
+      "numbers": []
+    }
+  ],
+  "relations": [],
+  "numbers": []
+}

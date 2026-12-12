@@ -1,0 +1,295 @@
+{
+  "chapter": 29,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/christmas-trees-weak-knees-by-katrina-emmel/ch29 track 27 cold hard kash.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/christmas-trees-weak-knees-by-katrina-emmel/text/ch29_track_27_cold_hard_kash.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "I yank my lyric notebook from its spot on the bookshelf and pull it open",
+          "ok": true,
+          "pos": 1437
+        }
+      ],
+      "words": 15
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "My hand shakes as I lift the blue pen and try to channel everything I feel in this moment onto the blank page",
+          "ok": true,
+          "pos": 1511
+        }
+      ],
+      "words": 23
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "Cold Hard Kash",
+          "ok": true,
+          "pos": 9
+        }
+      ],
+      "words": 3
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "I stare down at the printer-paper and guitar string wrap job and frown at my name, written in Kash’s now-familiar scrawl",
+          "ok": true,
+          "pos": 7920
+        }
+      ],
+      "words": 21
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "There are things I should have said and done differently. I know I let you down. I’m sorry",
+          "ok": true,
+          "pos": 9253
+        }
+      ],
+      "words": 18
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "I’m not sure if you’ll ever see this, but I hope you do. I’ll give you as much time and space as you need. I’ll wait for",
+          "ok": true,
+          "pos": 10321
+        }
+      ],
+      "words": 33
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "Here I am, the sum of my mistakes",
+          "ok": true,
+          "pos": 11079
+        }
+      ],
+      "words": 8
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "And it’s no longer mine.”",
+          "ok": true,
+          "pos": 11254
+        }
+      ],
+      "words": 5
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 18,
+        "关键词": 0,
+        "为什么这样写": 76,
+        "读者视角提示": 43
+      },
+      "cjk_ratio": {
+        "中文理解": 0.95,
+        "关键词": 0.0,
+        "为什么这样写": 0.57,
+        "读者视角提示": 0.78
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 15,
+        "关键词": 0,
+        "为什么这样写": 68,
+        "读者视角提示": 32
+      },
+      "cjk_ratio": {
+        "中文理解": 0.34,
+        "关键词": 0.0,
+        "为什么这样写": 0.55,
+        "读者视角提示": 0.59
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 15,
+        "关键词": 0,
+        "为什么这样写": 64,
+        "读者视角提示": 43
+      },
+      "cjk_ratio": {
+        "中文理解": 0.83,
+        "关键词": 0.0,
+        "为什么这样写": 0.54,
+        "读者视角提示": 0.78
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 28,
+        "关键词": 0,
+        "为什么这样写": 87,
+        "读者视角提示": 27
+      },
+      "cjk_ratio": {
+        "中文理解": 0.41,
+        "关键词": 0.0,
+        "为什么这样写": 0.64,
+        "读者视角提示": 0.55
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 23,
+        "关键词": 0,
+        "为什么这样写": 78,
+        "读者视角提示": 38
+      },
+      "cjk_ratio": {
+        "中文理解": 0.33,
+        "关键词": 0.0,
+        "为什么这样写": 0.59,
+        "读者视角提示": 0.75
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 41,
+        "关键词": 0,
+        "为什么这样写": 84,
+        "读者视角提示": 31
+      },
+      "cjk_ratio": {
+        "中文理解": 0.87,
+        "关键词": 0.0,
+        "为什么这样写": 0.52,
+        "读者视角提示": 0.62
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 17,
+        "关键词": 0,
+        "为什么这样写": 82,
+        "读者视角提示": 29
+      },
+      "cjk_ratio": {
+        "中文理解": 0.33,
+        "关键词": 0.0,
+        "为什么这样写": 0.49,
+        "读者视角提示": 0.44
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 18,
+        "关键词": 0,
+        "为什么这样写": 76,
+        "读者视角提示": 40
+      },
+      "cjk_ratio": {
+        "中文理解": 0.86,
+        "关键词": 0.0,
+        "为什么这样写": 0.62,
+        "读者视角提示": 0.68
+      }
+    }
+  ],
+  "form": {
+    "h1": "29. Track 27: Cold Hard Kash",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 8,
+    "block_median": 9,
+    "block_range": [
+      2,
+      9
+    ],
+    "profile": "novels",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 8,
+    "quote_long": 0,
+    "segments": 8,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 2225,
+    "block_target": [
+      4,
+      7
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 32 章中位 9、最高 9（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

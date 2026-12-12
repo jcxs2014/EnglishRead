@@ -1,0 +1,61 @@
+{
+  "chapter": "ch15",
+  "facts": [
+    {
+      "claim": "Kash 追来时略喘，grin 一半 contrite 一半 calculating。",
+      "quote": "Slightly out of breath, he flashes me a grin that’s part contrite and part calculating.",
+      "anchor": "text/ch15_track_13_a_plate_full_of_humble_pie.txt:22 219-306",
+      "numbers": []
+    },
+    {
+      "claim": "他说 Because I was wrong，Paisley 这才停下听他道歉。",
+      "quote": "Because I was wrong.",
+      "anchor": "text/ch15_track_13_a_plate_full_of_humble_pie.txt:67 2116-2136",
+      "numbers": []
+    },
+    {
+      "claim": "他承认不该仓促拒绝合作，不该放她鸽子也不该傲慢。",
+      "quote": "I shouldn’t have been so quick to decide not to work with you. I should have shown up to that first session in the studio the morning after I arrived, and I should have made an effort.",
+      "anchor": "text/ch15_track_13_a_plate_full_of_humble_pie.txt:79 2627-2811",
+      "numbers": []
+    },
+    {
+      "claim": "Paisley 摇头不信地约他明早九点到 loft，带吉他和正在写的东西来。",
+      "quote": "Meet me in the loft tomorrow at nine a.m.,” I say, shaking my head in disbelief because I can’t believe the words coming out of my mouth. “Bring your guitar and whatever you’ve been working on.”",
+      "anchor": "text/ch15_track_13_a_plate_full_of_humble_pie.txt:103 4480-4674",
+      "numbers": []
+    },
+    {
+      "claim": "他拉她上 loft 时空气里有 definite charge，她庆幸这里不再堆 hay。",
+      "quote": "There’s a definite charge to the air around us, and for the first time, I’m glad the loft is no longer used to store hay. One spark and it would all go up in flames.",
+      "anchor": "text/ch15_track_13_a_plate_full_of_humble_pie.txt:141 6438-6603",
+      "numbers": []
+    },
+    {
+      "claim": "两人合写时进入 easy back-and-forth，在彼此建议上搭起来。",
+      "quote": "We fall into an easy back-and-forth pattern, building off each other’s suggestions. It’s almost too easy. Still, I don’t hate it.",
+      "anchor": "text/ch15_track_13_a_plate_full_of_humble_pie.txt:174 8100-8229",
+      "numbers": []
+    },
+    {
+      "claim": "Kash 要求她唱 harmony，她绷紧身体说自己不唱歌。",
+      "quote": "I don’t sing,” I say.",
+      "anchor": "text/ch15_track_13_a_plate_full_of_humble_pie.txt:222 10388-10409",
+      "numbers": []
+    },
+    {
+      "claim": "她怕 Kash 一直假装不认识自己在 show 上的失败。",
+      "quote": "Was Kash really pretending this whole time that he didn’t recognize me from the show?",
+      "anchor": "text/ch15_track_13_a_plate_full_of_humble_pie.txt:228 10518-10603",
+      "numbers": []
+    },
+    {
+      "claim": "他说她前几天在 loft 唱过，只是词唱得很糟，却是在唱。",
+      "quote": "Butchered the lyrics something awful. But you were singing.",
+      "anchor": "text/ch15_track_13_a_plate_full_of_humble_pie.txt:231 10673-10732",
+      "numbers": []
+    }
+  ],
+  "relations": [],
+  "numbers": []
+}

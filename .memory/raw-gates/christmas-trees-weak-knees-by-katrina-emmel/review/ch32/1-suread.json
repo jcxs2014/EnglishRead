@@ -1,0 +1,61 @@
+{
+  "chapter": "ch32",
+  "facts": [
+    {
+      "claim": "Kash 满是 post-show endorphins 却 damper 心情，因为没人可分享成功。",
+      "quote": "I’m full of post-show endorphins, but there’s a damper on my mood. I don’t have anyone to celebrate this success with.",
+      "anchor": "text/ch32_track_30_two_for_the_show.txt:22 437-555",
+      "numbers": []
+    },
+    {
+      "claim": "他看表 11:45，距 television debut 只剩十分钟。",
+      "quote": "I glance at my watch: 11:45. I have ten minutes until I make my television debut with “Worth the Wait.”",
+      "anchor": "text/ch32_track_30_two_for_the_show.txt:31 820-923",
+      "numbers": [
+        "11",
+        "45"
+      ]
+    },
+    {
+      "claim": "这几天他改了新 arrangement，但心里仍认定它该是 duet。",
+      "quote": "I’ve spent the past few days working on a new arrangement for “Worth the Wait,” but in my heart, it’s still supposed to be a duet.",
+      "anchor": "text/ch32_track_30_two_for_the_show.txt:58 1868-1998",
+      "numbers": []
+    },
+    {
+      "claim": "Paisley 迟到赶到时 Kash 问她做什么，她答 Singing？并 tuck hair 深呼吸。",
+      "quote": "Singing?” she says. She tucks a strand of hair behind her ear and takes a deep breath.",
+      "anchor": "text/ch32_track_30_two_for_the_show.txt:85 2699-2785",
+      "numbers": []
+    },
+    {
+      "claim": "Paisley 说这本就该是 duet，她来唱了。",
+      "quote": "It’s supposed to be a duet.",
+      "anchor": "text/ch32_track_30_two_for_the_show.txt:91 2851-2878",
+      "numbers": []
+    },
+    {
+      "claim": "她摇头说 I want to see it through，决定留台唱完。",
+      "quote": "I want to see it through.”",
+      "anchor": "text/ch32_track_30_two_for_the_show.txt:181 5565-5591",
+      "numbers": []
+    },
+    {
+      "claim": "倒计时结束后 Paisley cradle his face，把他的 mouth 引向 hers 接吻。",
+      "quote": "I shift my guitar around onto my back, and Paisley reaches up to cradle my face in her hands, guiding my mouth down to hers.",
+      "anchor": "text/ch32_track_30_two_for_the_show.txt:259 6802-6926",
+      "numbers": []
+    },
+    {
+      "claim": "结尾他说 ’Cause you, you’re worth the wait 作收束。",
+      "quote": "’Cause you, you’re worth the wait.”",
+      "anchor": "text/ch32_track_30_two_for_the_show.txt:271 7584-7619",
+      "numbers": []
+    }
+  ],
+  "relations": [],
+  "numbers": [
+    "11",
+    "45"
+  ]
+}

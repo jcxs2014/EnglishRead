@@ -1,0 +1,55 @@
+{
+  "chapter": "ch29",
+  "facts": [
+    {
+      "claim": "Paisley 抽出 lyric notebook 打开，手抖着把感受写进 blank page。",
+      "quote": "I yank my lyric notebook from its spot on the bookshelf and pull it open.",
+      "anchor": "text/ch29_track_27_cold_hard_kash.txt:40 1476-1549",
+      "numbers": []
+    },
+    {
+      "claim": "她 lift blue pen 把此刻感受 channel 进 blank page，不写会 implode。",
+      "quote": "My hand shakes as I lift the blue pen and try to channel everything I feel in this moment onto the blank page.",
+      "anchor": "text/ch29_track_27_cold_hard_kash.txt:40 1550-1660",
+      "numbers": []
+    },
+    {
+      "claim": "她以 Weather/Mood/Theme/Style 条目写成 Cold Hard Kash，主题 Betrayal and Heartbreak。",
+      "quote": "Cold Hard Kash",
+      "anchor": "text/ch29_track_27_cold_hard_kash.txt:4 11-25",
+      "numbers": []
+    },
+    {
+      "claim": "她 untwist guitar string、slide nail 撕开 tape，Inside is a plastic CD jewel case。",
+      "quote": "I untwist the guitar string and set it on my bedside stand. Slide my nail beneath the edge of the paper and tear the tape. Inside is a plastic CD jewel case with a piece of lined notebook paper folded up inside it.",
+      "anchor": "text/ch29_track_27_cold_hard_kash.txt:275 9105-9319",
+      "numbers": []
+    },
+    {
+      "claim": "圣诞早上她盯着 printer-paper 与 guitar string 包起的礼物，看着自己名字。",
+      "quote": "I stare down at the printer-paper and guitar string wrap job and frown at my name, written in Kash’s now-familiar scrawl.",
+      "anchor": "text/ch29_track_27_cold_hard_kash.txt:251 8192-8313",
+      "numbers": []
+    },
+    {
+      "claim": "Kash 字条说有事本该 differently 做，自己 let her down。",
+      "quote": "There are things I should have said and done differently. I know I let you down. I’m sorry.",
+      "anchor": "text/ch29_track_27_cold_hard_kash.txt:284 9560-9651",
+      "numbers": []
+    },
+    {
+      "claim": "视频里他说不确定她会不会看，但他会等，给她足够时间空间。",
+      "quote": "I’m not sure if you’ll ever see this, but I hope you do. I’ll give you as much time and space as you need. I’ll wait for you. As long as it takes.",
+      "anchor": "text/ch29_track_27_cold_hard_kash.txt:299 10643-10789",
+      "numbers": []
+    },
+    {
+      "claim": "歌词里他唱自己是 sum of my mistakes。",
+      "quote": "Here I am, the sum of my mistakes,",
+      "anchor": "text/ch29_track_27_cold_hard_kash.txt:323 11432-11466",
+      "numbers": []
+    }
+  ],
+  "relations": [],
+  "numbers": []
+}

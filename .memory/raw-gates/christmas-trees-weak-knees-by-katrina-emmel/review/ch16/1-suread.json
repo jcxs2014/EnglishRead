@@ -1,0 +1,67 @@
+{
+  "chapter": "ch16",
+  "facts": [
+    {
+      "claim": "两人刚完成 one-take recording，几日前 barely a crumb 的歌如今是 full cake。",
+      "quote": "Even though we’ve just finished our one-take recording of “I Don’t Know How I’ll Make It on My Own,” I still can’t quite believe we did it. A few days ago, this song was barely a crumb, and now it’s a full cake, minus the frosting. It’s a holiday season miracle.",
+      "anchor": "text/ch16_track_14_when_the_odds_are_stacked_again.txt:28 483-745",
+      "numbers": []
+    },
+    {
+      "claim": "现在 10:30，Barry 要 noon 前收到 sample。",
+      "quote": "It’s 10:30 a.m. and Barry wants the sample in his inbox by noon.",
+      "anchor": "text/ch16_track_14_when_the_odds_are_stacked_again.txt:31 800-864",
+      "numbers": [
+        "10",
+        "30"
+      ]
+    },
+    {
+      "claim": "Paisley 闭眼皱眉专注聆听，像在听每一个 individual note。",
+      "quote": "She furrows her brow, eyes closed in concentration, and listens like she’s hearing every individual note.",
+      "anchor": "text/ch16_track_14_when_the_odds_are_stacked_again.txt:52 1796-1901",
+      "numbers": []
+    },
+    {
+      "claim": "混音时的 teasing 让 Kash 觉得 dangerously close to flirting，自己并不介意，还期待下次合写。",
+      "quote": "This feels dangerously close to flirting and…I don’t mind. In fact, I’m already looking forward to our next songwriting session together.",
+      "anchor": "text/ch16_track_14_when_the_odds_are_stacked_again.txt:97 3924-4061",
+      "numbers": []
+    },
+    {
+      "claim": "周末他躲在 Hideaway 想念 Paisley，觉得她在 pine trees 里忙碌，自己却在 pining。",
+      "quote": "She’s out there on the farm, in the pine trees, and here I am, holed up in the Hideaway, pining for her.",
+      "anchor": "text/ch16_track_14_when_the_odds_are_stacked_again.txt:117 5169-5273",
+      "numbers": []
+    },
+    {
+      "claim": "Paisley 指着 fir tree 上的 walnut-sized brown ball 说那是 praying mantis ootheca。",
+      "quote": "That is a praying mantis ootheca,” Paisley says with a frown.",
+      "anchor": "text/ch16_track_14_when_the_odds_are_stacked_again.txt:205 7561-7622",
+      "numbers": []
+    },
+    {
+      "claim": "她问他见过房子里爬满 praying mantis babies 的样子吗，顾客不喜欢这个。",
+      "quote": "Have you ever seen the inside of a house covered in hundreds of tiny praying mantis babies?",
+      "anchor": "text/ch16_track_14_when_the_odds_are_stacked_again.txt:217 7885-7976",
+      "numbers": []
+    },
+    {
+      "claim": "Kash 提议摘 egg sac 比赛，输家要兑现 double-dog dare。",
+      "quote": "Whoever picks the most praying mantis egg sacs has to follow through with the winner’s choice of a double-dog dare.",
+      "anchor": "text/ch16_track_14_when_the_odds_are_stacked_again.txt:262 9813-9928",
+      "numbers": []
+    },
+    {
+      "claim": "Paisley 喊 Readysetgo 就冲去最近的树开始摘。",
+      "quote": "Readysetgo,” she blurts, grabbing a bucket and racing to the closest tree.",
+      "anchor": "text/ch16_track_14_when_the_odds_are_stacked_again.txt:286 10584-10658",
+      "numbers": []
+    }
+  ],
+  "relations": [],
+  "numbers": [
+    "10",
+    "30"
+  ]
+}

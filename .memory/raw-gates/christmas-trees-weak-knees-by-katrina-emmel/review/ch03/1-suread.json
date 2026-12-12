@@ -1,0 +1,55 @@
+{
+  "chapter": "ch03",
+  "facts": [
+    {
+      "claim": "暑假头几周 Paisley 陷入低沉，自嘲这段时期是自己的 Blue Period。",
+      "quote": "The first few weeks of summer break pass in somber tones as I sink into myself. Picasso had his Blue Period. I guess this is mine.",
+      "anchor": "text/ch03_track_1_back_to_my_roots.txt:19 52-182",
+      "numbers": []
+    },
+    {
+      "claim": "舞台崩溃后她带着受伤的自尊回家，灾难性演出的消息传开，人们的议论和拍摄让她难堪。",
+      "quote": "After my onstage meltdown, I returned home with a bruised ego, a broken heart, and only a week left before high school graduation. News of my disastrous performance had spread like wildfire",
+      "anchor": "text/ch03_track_1_back_to_my_roots.txt:22 355-544",
+      "numbers": []
+    },
+    {
+      "claim": "歌词碎片仍会闯入脑中，但她强迫自己把它们赶走，不再写进物理笔记本边页抄进歌词本。",
+      "quote": "words and snippets of nebulous lyrics raced through my mind, but I forced them away.",
+      "anchor": "text/ch03_track_1_back_to_my_roots.txt:25 881-965",
+      "numbers": []
+    },
+    {
+      "claim": "她反复反刍“如果当时没有崩溃、没有缺席毕业、没有推迟 Tennessee State University 入学”的假设，母亲劝她先休整一年。",
+      "quote": "What if I hadn’t deferred my acceptance to Tennessee State University?",
+      "anchor": "text/ch03_track_1_back_to_my_roots.txt:43 1976-2046",
+      "numbers": []
+    },
+    {
+      "claim": "在树林里标记圣诞树时，靴子蹭土的节奏让她的大脑自动补全整首歌，手指不自觉寻找吉他。",
+      "quote": "A bass guitar comes in with a syncopated groove and then a driving riff from a rhythm guitar.",
+      "anchor": "text/ch03_track_1_back_to_my_roots.txt:55 2934-3027",
+      "numbers": []
+    },
+    {
+      "claim": "车间里 Dad 收音机传来 Six String Justice 的歌，她瞬间被拉回舞台闪回，手抓门框到木刺扎进手掌，最后逃回农舍。",
+      "quote": "It’s a Six String Justice song.",
+      "anchor": "text/ch03_track_1_back_to_my_roots.txt:76 4740-4771",
+      "numbers": []
+    },
+    {
+      "claim": "她拿雀斑、彗星名和 Halley 对照，怀疑自己的名字 Paisley 是否注定像 paisley 图案一样充满泪滴与不确定，也想过换成 Athena 或 Cassandra 是否就会勇敢。",
+      "quote": "How would things be if I was named Athena or Cassandra instead? Would I be bold and brave, holding my guitar onstage like a battle-ax?",
+      "anchor": "text/ch03_track_1_back_to_my_roots.txt:112 7101-7235",
+      "numbers": []
+    },
+    {
+      "claim": "Halley 发消息让她拿起吉他为住在 assisted living facility、去年中风的邻居 Karl 弹一首生日歌，她抹开吉他上的灰，以“只弹一首”的口号拿起吉他。",
+      "quote": "It’s just one song. I can strum just one song. Can’t I?",
+      "anchor": "text/ch03_track_1_back_to_my_roots.txt:184 9150-9207",
+      "numbers": []
+    }
+  ],
+  "relations": [],
+  "numbers": []
+}

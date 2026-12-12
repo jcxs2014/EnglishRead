@@ -1,0 +1,43 @@
+{
+  "chapter": "ch17",
+  "facts": [
+    {
+      "claim": "过去一周 Paisley 在农活与写歌间 juggling，忙得像 blur。",
+      "quote": "The past week has been a blur.",
+      "anchor": "text/ch17_track_15_it_makes_me_wonder.txt:19 62-92",
+      "numbers": []
+    },
+    {
+      "claim": "还剩约六周写完剩下五首歌，每晨在 loft 工作数小时。",
+      "quote": "Thankfully, we still have about six weeks to finish the remaining five songs.",
+      "anchor": "text/ch17_track_15_it_makes_me_wonder.txt:25 526-603",
+      "numbers": []
+    },
+    {
+      "claim": "她承认 hate to admit，自己对 Kash Murray 有了 crush。",
+      "quote": "As much as I hate to admit it, I think I’ve developed a crush on Kash Murray.",
+      "anchor": "text/ch17_track_15_it_makes_me_wonder.txt:28 1139-1216",
+      "numbers": []
+    },
+    {
+      "claim": "除最初几次，他一直 respectful kind，让她发笑。",
+      "quote": "Aside from our first few interactions, he’s been respectful and kind.",
+      "anchor": "text/ch17_track_15_it_makes_me_wonder.txt:31 1257-1326",
+      "numbers": []
+    },
+    {
+      "claim": "她合上 lyric notebook 放回架上，因 Kash 也启发她重新写自己的歌。",
+      "quote": "I flip my lyric notebook closed (because Kash has also inspired me to start writing my own stuff again) and slide it back onto the shelf.",
+      "anchor": "text/ch17_track_15_it_makes_me_wonder.txt:34 1455-1592",
+      "numbers": []
+    },
+    {
+      "claim": "Halley 逼她上台时，Kash 附耳说 You got this，肩抵肩给她支持。",
+      "quote": "You got this,” Kash whispers in my ear, pressing his shoulder against mine.",
+      "anchor": "text/ch17_track_15_it_makes_me_wonder.txt:211 10398-10473",
+      "numbers": []
+    }
+  ],
+  "relations": [],
+  "numbers": []
+}

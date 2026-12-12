@@ -1,0 +1,49 @@
+{
+  "chapter": "ch30",
+  "facts": [
+    {
+      "claim": "Nashville 一周 whirlwind：meetings、rehearsals、sound checks 挤满日程。",
+      "quote": "It’s been a whirlwind week in Nashville.",
+      "anchor": "text/ch30_track_28_lonesome_hearts.txt:19 56-96",
+      "numbers": []
+    },
+    {
+      "claim": "即便梦想多年，缺了她的分享仍像 hollow victory。",
+      "quote": "Because even though this is what I’ve been dreaming about for years, it feels like a hollow victory without her to share it with.",
+      "anchor": "text/ch30_track_28_lonesome_hearts.txt:25 524-653",
+      "numbers": []
+    },
+    {
+      "claim": "他意识到自己可能已 outgrown 他们，Justin 的驱逐反而帮了他。",
+      "quote": "It hits me now that maybe I had outgrown them. As much as it hurt at the time, Justin did me a favor.",
+      "anchor": "text/ch30_track_28_lonesome_hearts.txt:43 2105-2206",
+      "numbers": []
+    },
+    {
+      "claim": "他决心 take every opportunity presented，不 piddle around。",
+      "quote": "I’m not going to get anywhere in this business if I don’t take every opportunity presented to me.",
+      "anchor": "text/ch30_track_28_lonesome_hearts.txt:100 4563-4660",
+      "numbers": []
+    },
+    {
+      "claim": "他 announce 自己名字并介绍 Cumberland River Country 作 backing band。",
+      "quote": "My name’s Kash Murray, and backing me up tonight is Cumberland River Country.",
+      "anchor": "text/ch30_track_28_lonesome_hearts.txt:154 7817-7894",
+      "numbers": []
+    },
+    {
+      "claim": "他唱 She's a real country girl 开场，望着观众寻找 Paisley 的脸。",
+      "quote": "She’s a real country girl.",
+      "anchor": "text/ch30_track_28_lonesome_hearts.txt:175 8878-8904",
+      "numbers": []
+    },
+    {
+      "claim": "做 headliner 意味着最后压轴，等待与压力并存，rehearsals 后只能 stressing out。",
+      "quote": "While I’m excited about being the headliner, it also means I’m the last to play.",
+      "anchor": "text/ch30_track_28_lonesome_hearts.txt:76 3427-3507",
+      "numbers": []
+    }
+  ],
+  "relations": [],
+  "numbers": []
+}

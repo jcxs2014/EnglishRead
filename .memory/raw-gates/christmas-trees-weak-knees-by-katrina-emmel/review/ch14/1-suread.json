@@ -1,0 +1,55 @@
+{
+  "chapter": "ch14",
+  "facts": [
+    {
+      "claim": "Paisley 坐在 sleigh 里把 acoustic guitar 当盾牌挡在身前，紧绷防御。",
+      "quote": "She holds her acoustic guitar out in front of her like a shield.",
+      "anchor": "text/ch14_track_12_i_ain_t_got_the_time_or_the_tal.txt:22 212-276",
+      "numbers": []
+    },
+    {
+      "claim": "Kash 承认 Paisley 一个小时改的歌胜过自己三个月成果。",
+      "quote": "Paisley’s done more for my music in less than an hour than I’ve managed to accomplish in over three months.",
+      "anchor": "text/ch14_track_12_i_ain_t_got_the_time_or_the_tal.txt:136 4749-4856",
+      "numbers": []
+    },
+    {
+      "claim": "她撂下明确拒绝：对帮他写歌零兴趣，永远都不会。",
+      "quote": "Just so we’re clear,” she says, fixing me with a stony expression. “I have zero interest in helping you write anything. Ever.",
+      "anchor": "text/ch14_track_12_i_ain_t_got_the_time_or_the_tal.txt:160 5833-5958",
+      "numbers": []
+    },
+    {
+      "claim": "距离六首歌 deadline 只剩五十二天。",
+      "quote": "Fifty-two days left.",
+      "anchor": "text/ch14_track_12_i_ain_t_got_the_time_or_the_tal.txt:49 1784-1804",
+      "numbers": []
+    },
+    {
+      "claim": "他自认没时间也没天赋，若无改变将在五十二天内毁掉音乐生涯。",
+      "quote": "I don’t have the time or the talent. Unless things change, I’m destined to blow my music career to smithereens in fifty-two days.",
+      "anchor": "text/ch14_track_12_i_ain_t_got_the_time_or_the_tal.txt:184 7119-7248",
+      "numbers": []
+    },
+    {
+      "claim": "Barry 短信称两人会是完美 collaborators，与现实的 hostile 形成反差。",
+      "quote": "I just knew you two would be perfect collaborators.",
+      "anchor": "text/ch14_track_12_i_ain_t_got_the_time_or_the_tal.txt:357 9318-9369",
+      "numbers": []
+    },
+    {
+      "claim": "Barry 要求周五中午交 sample，给他施压。",
+      "quote": "I expect the sample in my inbox by noon on Friday.",
+      "anchor": "text/ch14_track_12_i_ain_t_got_the_time_or_the_tal.txt:451 10124-10174",
+      "numbers": []
+    },
+    {
+      "claim": "Barry 以 Good luck, kid! 结尾，Kash 只能苦笑。",
+      "quote": "Good luck, kid!",
+      "anchor": "text/ch14_track_12_i_ain_t_got_the_time_or_the_tal.txt:462 10185-10200",
+      "numbers": []
+    }
+  ],
+  "relations": [],
+  "numbers": []
+}
