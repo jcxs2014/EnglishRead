@@ -1,0 +1,67 @@
+{
+ "book": "the-coldest-war-by-m-p-woodward",
+ "chapter": "ch06",
+ "text": "notes/books/novels/the-coldest-war-by-m-p-woodward/text/ch06_chapter_4.txt",
+ "facts": [
+  {
+   "fact": "感恩节傍晚，远在另一半世界的 Ryan 家里，总统 Jack Ryan 正专注于家里的一盘棋局游戏。",
+   "anchor": "Half a world away, President Jack Ryan was concentrating on an entirely different game.",
+   "start": 92,
+   "end": 179
+  },
+  {
+   "fact": "Katie 的男友 Dennis Knepper 也在游戏桌上，他曾是 USS Washington 的 XO，如今在 Harvard Kennedy School。",
+   "anchor": "Dennis Knepper grinned, shaking the dice cup.",
+   "start": 1716,
+   "end": 1761
+  },
+  {
+   "fact": "Jack 抱着哭泣的孙女 Evie 摇着哄睡，回到婴儿床。",
+   "anchor": "Ryan swiveled back and forth in a gentle rocking motion",
+   "start": 3740,
+   "end": 3795
+  },
+  {
+   "fact": "Sally 端来开胃菜和冷啤酒，Jack 坚守两杯啤酒的规矩。",
+   "anchor": "Two-beer rule: ironclad, even on holidays.",
+   "start": 6595,
+   "end": 6637
+  },
+  {
+   "fact": "百年前的老棋盘上 Ukraine 仍然醒目地大，Jack 拿它开麦金德地缘理论的玩笑。",
+   "anchor": "Look how Ukraine is still the key, oversized even.",
+   "start": 6859,
+   "end": 6909
+  },
+  {
+   "fact": "Jack 的目光停在地图的极地空白上，想起一周前审过的北极 NATO 行动计划。",
+   "anchor": "his gaze lingering on the blank polar space, thinking of the Arctic Ocean and the NATO operational plan he’d reviewed a week ago.",
+   "start": 7304,
+   "end": 7433
+  },
+  {
+   "fact": "Mary Pat 来电：芬兰反情报行动出了岔子，动了枪。",
+   "anchor": "The Finnish counterintelligence op went sideways, kinetic.",
+   "start": 9053,
+   "end": 9111
+  },
+  {
+   "fact": "团队安全，Clark 无恙；但内线已倒，交出了什么仍不清楚。",
+   "anchor": "Our team is okay,” she replied instantly. “All of them, including our good friend.",
+   "start": 9200,
+   "end": 9282
+  },
+  {
+   "fact": "一架 C-17 正在挪威降落，载着第十一空降师的一个骑兵营。",
+   "anchor": "There’s a C-17 touching down in Norway as we speak with a cavalry battalion from the Eleventh Airborne.",
+   "start": 9840,
+   "end": 9943
+  },
+  {
+   "fact": "Ryan 拒绝取消 ARCTIC FURY：不因 Yermilov 集结部队就从北极撤退。",
+   "anchor": "We’re not going to turn tail in the Arctic just because Yermilov is massing troops.",
+   "start": 10588,
+   "end": 10671
+  }
+ ]
+}

@@ -11,11 +11,11 @@
 | text | 精读 md | 内容 | 状态 | commit |
 |---|---|---|---|---|
 | ch01_principal_characters.txt | （无，人物表参考） | Principal Characters | 参考 | — |
-| ch02_prologue.txt | ch02 prologue.md | Prologue | 进行中 | |
-| ch03_chapter_1.txt | ch03 *.md | Chapter 1 | 未开工 | |
-| ch04_chapter_2.txt | ch04 *.md | Chapter 2 | 未开工 | |
-| ch05_chapter_3.txt | ch05 *.md | Chapter 3 | 未开工 | |
-| ch06_chapter_4.txt | ch06 *.md | Chapter 4 | 未开工 | |
+| ch02_prologue.txt | ch02 prologue.md | Prologue | ✅ rc=0（11块） | 2642f4b69 |
+| ch03_chapter_1.txt | ch03 drago sees impossible wake.md | Chapter 1 | ✅ rc=0（7块） | 6aa88d475 |
+| ch04_chapter_2.txt | ch04 frost festival brush pass.md | Chapter 2 | ✅ rc=0（9块） | abc8c40cb + a349bc245 |
+| ch05_chapter_3.txt | ch05 avrora chess game.md | Chapter 3 | ✅ rc=0（10块） | f6590c5a1 |
+| ch06_chapter_4.txt | ch06 *.md | Chapter 4 | 进行中 | |
 | ch07_chapter_5.txt | ch07 *.md | Chapter 5 | 未开工 | |
 | ch08_chapter_6.txt | ch08 *.md | Chapter 6 | 未开工 | |
 | ch09_chapter_7.txt | ch09 *.md | Chapter 7 | 未开工 | |
