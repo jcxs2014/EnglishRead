@@ -41,7 +41,7 @@ modified: "2026-12-12"
 
 > **原句 3:** "Reindeer footprint casts are particularly popular at the gift shop."
 
-**中文理解**：驯鹿 footprints 的石膏 casts 在 gift shop 特别受欢迎。
+**中文理解**：驯鹿脚印的石膏模型在礼品店特别受欢迎。
 
 **关键词**：footprint casts / particularly popular
 
@@ -89,7 +89,7 @@ modified: "2026-12-12"
 
 > **原句 7:** "It’s time to deliver Mrs. Larson’s tree."
 
-**中文理解**：到了送 Mrs. Larson 的树的时候。
+**中文理解**：到了去送 Larson 太太那棵树的时候。
 
 **关键词**：deliver Mrs. Larson’s tree
 

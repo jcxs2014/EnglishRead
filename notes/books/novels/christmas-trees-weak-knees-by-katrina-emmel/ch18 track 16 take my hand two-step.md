@@ -17,7 +17,7 @@ modified: "2026-12-12"
 
 > **原句 1:** "Paisley, on the other hand, sings in an almost-whisper."
 
-**中文理解**：Paisley 这边却是 almost-whisper（几乎耳语）地唱。
+**中文理解**：Paisley 这边却是几乎耳语地唱。
 
 **关键词**：almost-whisper / on the other hand
 

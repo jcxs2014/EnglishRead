@@ -17,7 +17,7 @@ modified: "2026-12-12"
 
 > **原句 1:** "Kissing Paisley is like diving into a cold creek on a hot summer day."
 
-**中文理解**：吻 Paisley 像在炎热夏天跳进一条 cold creek（冷溪）。
+**中文理解**：吻 Paisley 像在炎热夏天跳进一条冷溪。
 
 **关键词**：diving into a cold creek / hot summer day
 

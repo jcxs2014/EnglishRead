@@ -77,7 +77,7 @@ modified: "2026-12-12"
 
 > **原句 6:** "My set was an absolute train wreck."
 
-**中文理解**：她的演出是一场 absolute train wreck（彻底的火车相撞式灾难）。
+**中文理解**：她的演出是一场彻底的火车相撞式灾难。
 
 **关键词**：absolute train wreck
 

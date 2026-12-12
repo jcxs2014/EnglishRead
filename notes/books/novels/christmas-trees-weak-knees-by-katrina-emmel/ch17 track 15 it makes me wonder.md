@@ -89,7 +89,7 @@ modified: "2026-12-12"
 
 > **原句 7:** "Of course she goes and picks a call-and-answer duet for us to sing."
 
-**中文理解**：Halley 当然挑了一首 call-and-answer（你一句我一句）的 duet 让她们合唱。
+**中文理解**：Halley 当然挑了一首你一句我一句的对唱合唱。
 
 **关键词**：call-and-answer duet
 
