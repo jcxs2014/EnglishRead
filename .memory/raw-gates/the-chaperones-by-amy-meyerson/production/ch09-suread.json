@@ -1,0 +1,55 @@
+{
+ "book": "the-chaperones-by-amy-meyerson",
+ "chapter": "ch09",
+ "text": "notes/books/mystery-thriller/the-chaperones-by-amy-meyerson/text/ch09_that_night_2_21_a_m.txt",
+ "facts": [
+  {
+   "fact": "敲击声把 Ranger Emmy 从无梦的睡眠中惊醒，她还没确认敲门是真的，就已知道事情严重不对劲",
+   "anchor": "A banging jolts Ranger Emmy awake from a dreamless sleep",
+   "start": 34,
+   "end": 90
+  },
+  {
+   "fact": "她在舱屋灯光下看清台阶下站着两名男子，他们穿着 Chester School 组的双色蓝抓绒夹克，她并不认识他们",
+   "anchor": "she discerns two men standing at the base of her steps",
+   "start": 549,
+   "end": 603
+  },
+  {
+   "fact": "一名父亲说，两个男孩离开了营地，他们也不知道男孩去了哪里",
+   "anchor": "Two boys. They left the camp. We don’t know where they went",
+   "start": 876,
+   "end": 935
+  },
+  {
+   "fact": "Emmy 打开无线电呼叫 Sam，告诉他两位父亲说孩子离营、她要去查看情况，并拒绝 Sam 同行，只让他保持待命",
+   "anchor": "Emmy turns on her radio to call Sam",
+   "start": 1633,
+   "end": 1668
+  },
+  {
+   "fact": "赶往营地的路上，父亲们说一位母亲醒来发现儿子不在帐篷里，他的朋友也失踪了，家长们正在找他们",
+   "anchor": "A mother woke up and her son wasn’t in the tent",
+   "start": 2271,
+   "end": 2318
+  },
+  {
+   "fact": "Emmy 先在 kayak center 查看设备棚，她推测男孩可能在那里用公司的 Wi-Fi 看 YouTube",
+   "anchor": "The boys are probably watching YouTube on the kayak company’s Wi-Fi",
+   "start": 3694,
+   "end": 3761
+  },
+  {
+   "fact": "到 lower loop 后，她看见手电光四处照射、帐篷门开着却没有露营者，进而感到家长们已经把其他露营者卷入了寻找",
+   "anchor": "The parents have involved the other campers",
+   "start": 4125,
+   "end": 4168
+  },
+  {
+   "fact": "结尾时她在脑中快速做 SAR-GAR 风险判断，确信会有人受伤，并认为这将成为公园历史上最糟糕的一夜",
+   "anchor": "already certain that someone is going to get hurt",
+   "start": 4468,
+   "end": 4517
+  }
+ ]
+}
