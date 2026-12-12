@@ -1,0 +1,484 @@
+{
+  "chapter": 25,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/cat-dragon-and-the-snow-fairies-by-samantha-birch/ch25 chapter 24.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/cat-dragon-and-the-snow-fairies-by-samantha-birch/text/ch25_chapter_24.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "The living room and kitchen were empty, but an open door behind the sofa thudded against the arm with every quake. Aloys",
+          "ok": true,
+          "pos": 553
+        }
+      ],
+      "words": 33
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "As Aloysia’s eyes took in yet another round room, this time with a notable absence of clutter, she saw Shikha and Lán ag",
+          "ok": true,
+          "pos": 888
+        }
+      ],
+      "words": 37
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "In the middle of the room, the black wolf – or tria wolf, Aloysia supposed she should call it – sat with its chest puffe",
+          "ok": true,
+          "pos": 1211
+        }
+      ],
+      "words": 58
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "From here, she could see behind the tria wolf, to where Maya was sitting, with the canine as her guard. Her legs were fo",
+          "ok": true,
+          "pos": 1606
+        }
+      ],
+      "words": 43
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "Something in her voice or her contact with the ground – or both – was behind the quakes. ‘It is as I feared,’ she told B",
+          "ok": true,
+          "pos": 2142
+        }
+      ],
+      "words": 31
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "Maya lifted her hands from the stone floor and held them out in front of her. She stood, slowly. In all the time it took",
+          "ok": true,
+          "pos": 3125
+        }
+      ],
+      "words": 30
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "There was a ruffle of feathers from behind the silk witch, and a long-legged bird with a yellow beak and white feathers ",
+          "ok": true,
+          "pos": 3499
+        }
+      ],
+      "words": 39
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "‘When people are this afraid,’ she said, ‘having a true answer matters less than having an immediate one. Your familiar ",
+          "ok": true,
+          "pos": 4917
+        }
+      ],
+      "words": 37
+    },
+    {
+      "block": "原句9",
+      "no": 9,
+      "segments": [
+        {
+          "text": "There had been signs that Littlewick wasn’t a necromalkin. But she had ignored them. Because, on some level, it had felt",
+          "ok": true,
+          "pos": 5312
+        }
+      ],
+      "words": 39
+    },
+    {
+      "block": "原句10",
+      "no": 10,
+      "segments": [
+        {
+          "text": "‘I believe that is part of it.’ The tremors went on, but they were gentler now. ‘But I fear that if they are allowed to ",
+          "ok": true,
+          "pos": 5840
+        }
+      ],
+      "words": 36
+    },
+    {
+      "block": "原句11",
+      "no": 11,
+      "segments": [
+        {
+          "text": "Thinking about everything they needed, and everything they were trying to do, and everyone who had been mobilised agains",
+          "ok": true,
+          "pos": 7202
+        }
+      ],
+      "words": 43
+    },
+    {
+      "block": "原句12",
+      "no": 12,
+      "segments": [
+        {
+          "text": "He beat his wings and lifted off the floor. Just as Aloysia felt a stab of panic that he’d flap wonkily into one of Maya",
+          "ok": true,
+          "pos": 7831
+        }
+      ],
+      "words": 42
+    },
+    {
+      "block": "原句13",
+      "no": 13,
+      "segments": [
+        {
+          "text": "‘We all know you didn’t do anything wrong.’ She looked at the others pointedly, and they nodded. ‘But we won’t be able t",
+          "ok": true,
+          "pos": 9095
+        }
+      ],
+      "words": 31
+    },
+    {
+      "block": "原句14",
+      "no": 14,
+      "segments": [
+        {
+          "text": "Of course the plants in Maya’s garden were thriving out of season. And of course she’d been at the Faunaura Parade. The ",
+          "ok": true,
+          "pos": 10888
+        }
+      ],
+      "words": 36
+    },
+    {
+      "block": "原句15",
+      "no": 15,
+      "segments": [
+        {
+          "text": "She turned at the top of the rise and looked down at Maya’s garden of flowers and vegetables, flourishing among the snow",
+          "ok": true,
+          "pos": 11432
+        }
+      ],
+      "words": 42
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 35,
+        "关键词": 0,
+        "为什么这样写": 51,
+        "读者视角提示": 45
+      },
+      "cjk_ratio": {
+        "中文理解": 0.61,
+        "关键词": 0.0,
+        "为什么这样写": 0.7,
+        "读者视角提示": 0.88
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 38,
+        "关键词": 0,
+        "为什么这样写": 33,
+        "读者视角提示": 43
+      },
+      "cjk_ratio": {
+        "中文理解": 0.41,
+        "关键词": 0.0,
+        "为什么这样写": 0.49,
+        "读者视角提示": 0.66
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 48,
+        "关键词": 0,
+        "为什么这样写": 46,
+        "读者视角提示": 46
+      },
+      "cjk_ratio": {
+        "中文理解": 0.6,
+        "关键词": 0.0,
+        "为什么这样写": 0.82,
+        "读者视角提示": 0.82
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 40,
+        "关键词": 0,
+        "为什么这样写": 29,
+        "读者视角提示": 42
+      },
+      "cjk_ratio": {
+        "中文理解": 0.48,
+        "关键词": 0.0,
+        "为什么这样写": 0.47,
+        "读者视角提示": 0.68
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 39,
+        "关键词": 0,
+        "为什么这样写": 33,
+        "读者视角提示": 34
+      },
+      "cjk_ratio": {
+        "中文理解": 0.47,
+        "关键词": 0.0,
+        "为什么这样写": 0.43,
+        "读者视角提示": 0.47
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 28,
+        "关键词": 0,
+        "为什么这样写": 50,
+        "读者视角提示": 44
+      },
+      "cjk_ratio": {
+        "中文理解": 0.53,
+        "关键词": 0.0,
+        "为什么这样写": 0.81,
+        "读者视角提示": 0.81
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 32,
+        "关键词": 0,
+        "为什么这样写": 40,
+        "读者视角提示": 36
+      },
+      "cjk_ratio": {
+        "中文理解": 0.39,
+        "关键词": 0.0,
+        "为什么这样写": 0.44,
+        "读者视角提示": 0.54
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 31,
+        "关键词": 0,
+        "为什么这样写": 32,
+        "读者视角提示": 42
+      },
+      "cjk_ratio": {
+        "中文理解": 0.34,
+        "关键词": 0.0,
+        "为什么这样写": 0.31,
+        "读者视角提示": 0.51
+      }
+    },
+    {
+      "block": "原句9",
+      "cjk": {
+        "中文理解": 42,
+        "关键词": 0,
+        "为什么这样写": 35,
+        "读者视角提示": 36
+      },
+      "cjk_ratio": {
+        "中文理解": 0.51,
+        "关键词": 0.0,
+        "为什么这样写": 0.49,
+        "读者视角提示": 0.73
+      }
+    },
+    {
+      "block": "原句10",
+      "cjk": {
+        "中文理解": 49,
+        "关键词": 0,
+        "为什么这样写": 37,
+        "读者视角提示": 37
+      },
+      "cjk_ratio": {
+        "中文理解": 0.78,
+        "关键词": 0.0,
+        "为什么这样写": 0.41,
+        "读者视角提示": 0.74
+      }
+    },
+    {
+      "block": "原句11",
+      "cjk": {
+        "中文理解": 46,
+        "关键词": 0,
+        "为什么这样写": 39,
+        "读者视角提示": 39
+      },
+      "cjk_ratio": {
+        "中文理解": 0.54,
+        "关键词": 0.0,
+        "为什么这样写": 0.47,
+        "读者视角提示": 0.81
+      }
+    },
+    {
+      "block": "原句12",
+      "cjk": {
+        "中文理解": 43,
+        "关键词": 0,
+        "为什么这样写": 26,
+        "读者视角提示": 39
+      },
+      "cjk_ratio": {
+        "中文理解": 0.58,
+        "关键词": 0.0,
+        "为什么这样写": 0.23,
+        "读者视角提示": 0.71
+      }
+    },
+    {
+      "block": "原句13",
+      "cjk": {
+        "中文理解": 39,
+        "关键词": 0,
+        "为什么这样写": 44,
+        "读者视角提示": 44
+      },
+      "cjk_ratio": {
+        "中文理解": 0.75,
+        "关键词": 0.0,
+        "为什么这样写": 0.54,
+        "读者视角提示": 0.76
+      }
+    },
+    {
+      "block": "原句14",
+      "cjk": {
+        "中文理解": 34,
+        "关键词": 0,
+        "为什么这样写": 34,
+        "读者视角提示": 46
+      },
+      "cjk_ratio": {
+        "中文理解": 0.37,
+        "关键词": 0.0,
+        "为什么这样写": 0.39,
+        "读者视角提示": 0.55
+      }
+    },
+    {
+      "block": "原句15",
+      "cjk": {
+        "中文理解": 41,
+        "关键词": 0,
+        "为什么这样写": 33,
+        "读者视角提示": 51
+      },
+      "cjk_ratio": {
+        "中文理解": 0.43,
+        "关键词": 0.0,
+        "为什么这样写": 0.32,
+        "读者视角提示": 0.56
+      }
+    }
+  ],
+  "form": {
+    "h1": "25. Chapter 24",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 15,
+    "block_median": 15,
+    "block_range": [
+      10,
+      15
+    ],
+    "profile": "novels",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 15,
+    "quote_long": 0,
+    "segments": 15,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 2081,
+    "block_target": [
+      4,
+      7
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 40 章中位 15、最高 15（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}
