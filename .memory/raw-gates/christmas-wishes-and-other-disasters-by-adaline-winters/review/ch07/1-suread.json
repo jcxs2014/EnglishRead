@@ -1,0 +1,78 @@
+{
+  "chapter": "ch07",
+  "facts": [
+    {
+      "text": "邻里群 Barbara 求助猫又卡树上；Marjorie 打趣聪明姑娘知道让帅男人跑来",
+      "anchor": "HELP! Miss Charlotte is stuck in the tree again!",
+      "start": 105,
+      "end": 153
+    },
+    {
+      "text": "Luke 架梯救猫，叮嘱别玩猫体操；猫抓其手臂下树",
+      "anchor": "Come on, trouble.",
+      "start": 2014,
+      "end": 2031
+    },
+    {
+      "text": "这是四周第四次出警，Luke 说 Hollywick 人古怪但不想他们变",
+      "anchor": "That was right… Miss Charlotte the cat.",
+      "start": 1333,
+      "end": 1372
+    },
+    {
+      "text": "快午时他回屋，Clara 瞪冰箱门如被冒犯",
+      "anchor": "It was almost lunchtime when I walked into Hawthorn House to find Clara glaring at the refrigerator door",
+      "start": 3093,
+      "end": 3197
+    },
+    {
+      "text": "他推 Josie 三明治给不情愿室友作求和",
+      "anchor": "Peace offering.",
+      "start": 3777,
+      "end": 3792
+    },
+    {
+      "text": "她咬三明治呻吟如高潮夹面包；他心想只是一个三明治",
+      "anchor": "This is like an orgasm served between two pieces of bread.",
+      "start": 4348,
+      "end": 4406
+    },
+    {
+      "text": "她话松肩僵消，像大城市的壳被剥掉",
+      "anchor": "She was loose-tongued today, and some of the stiffness had left her shoulders.",
+      "start": 4794,
+      "end": 4872
+    },
+    {
+      "text": "冰箱上心愿清单是最后一张；往年隔年回顾",
+      "anchor": "“It was the last one we ever made,” she murmured.",
+      "start": 5219,
+      "end": 5268
+    },
+    {
+      "text": "她承认不记得愿望是否成真",
+      "anchor": "I don’t remember.",
+      "start": 5854,
+      "end": 5871
+    },
+    {
+      "text": "她接受重做但要求他也写愿望，保留旧单共十二愿",
+      "anchor": "But you’ll need to add your own wishes.",
+      "start": 6341,
+      "end": 6380
+    },
+    {
+      "text": "屋仍冷，他提让暖房，她拒，多袜多毯即可；Bennett 女人固执又体贴",
+      "anchor": "That’s ridiculous. You can’t sleep in a room with no heat.",
+      "start": 7786,
+      "end": 7844
+    }
+  ],
+  "relations": [
+    "Luke 与 Clara 在日常互助中靠近"
+  ],
+  "numbers": [
+    "第四次",
+    "三明治午餐"
+  ]
+}

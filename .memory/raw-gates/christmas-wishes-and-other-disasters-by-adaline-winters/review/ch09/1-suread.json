@@ -1,0 +1,78 @@
+{
+  "chapter": "ch09",
+  "facts": [
+    {
+      "text": "群聊 Marjorie 替 Clara 报饼干交换两打，Luke 提醒先问她",
+      "anchor": "I’ve put her down for two dozen.",
+      "start": 590,
+      "end": 622
+    },
+    {
+      "text": "睡梦 Clara 问关派对吗，指有茄子的那个；几小时前聊从飞船偷棉花糖",
+      "anchor": "“Did you close the party?” Clara murmurs.",
+      "start": 942,
+      "end": 983
+    },
+    {
+      "text": "还剩二十三天，他知镇装不下她却盼 Hollywick 足够",
+      "anchor": "Time was short. Twenty-three days, to be exact.",
+      "start": 1710,
+      "end": 1757
+    },
+    {
+      "text": "她翻身腿搭他腰，他盯天花板觉受考验",
+      "anchor": "She huffed and fought a battle with the comforter before twisting and throwing her leg over my waist.",
+      "start": 1902,
+      "end": 2003
+    },
+    {
+      "text": "她醒来质问为何碰她；膝盖擦过晨间反应，她滚下床",
+      "anchor": "Her head shot up, eyes open, mouth parted.",
+      "start": 2678,
+      "end": 2720
+    },
+    {
+      "text": "他说今天别冒险用他的浴室，他有时间弄水电，其实没有但会腾",
+      "anchor": "“Don’t risk it. Use mine today.",
+      "start": 4120,
+      "end": 4151
+    },
+    {
+      "text": "地下室暖闷，他闻花香脱口 Dot？随即说是残留香水",
+      "anchor": "Warmth swirled around me, and for a beat, I thought I smelled a distinct yet subtle floral scent.",
+      "start": 5079,
+      "end": 5176
+    },
+    {
+      "text": "早餐 Clara 说前夫 Nate 要见面，分开以来第一次，不见不签字",
+      "anchor": "“He wants a meeting.” Clara rolled her eyes.",
+      "start": 6259,
+      "end": 6303
+    },
+    {
+      "text": "他问婚前协议，她说覆盖婚前财产与父母家族资产，祖母房不在其中",
+      "anchor": "“Do you have a prenup?”",
+      "start": 6628,
+      "end": 6651
+    },
+    {
+      "text": "她欲去城里，Luke 提醒漏夜违规，提议先问 Rob 变通",
+      "anchor": "“But you’ll miss a night here.”",
+      "start": 7354,
+      "end": 7385
+    },
+    {
+      "text": "她点头好，他承认或许从未停爱 Clara",
+      "anchor": "Maybe, just maybe, I never stopped loving Clara Bennett.",
+      "start": 8780,
+      "end": 8836
+    }
+  ],
+  "relations": [
+    "Clara 与 Luke 关系被 Nate/遗嘱条件牵制"
+  ],
+  "numbers": [
+    "二十三天",
+    "二十五天契约剩"
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "chapter": "ch08",
+  "facts": [
+    {
+      "text": "群聊 Clara 说工作理顺但圣诞才能回家，继承房如刑期；好友预言感情",
+      "anchor": "Apparently, inheriting a house comes with a custodial sentence.",
+      "start": 247,
+      "end": 310
+    },
+    {
+      "text": "主卧新深毯，猜 Luke 放；掀开见已开电热毯",
+      "anchor": "I spotted the new dark blanket spread out across the bed and frowned.",
+      "start": 1767,
+      "end": 1836
+    },
+    {
+      "text": "她自认那刻 Luke 缠住她心，但拒绝依赖因有到期日",
+      "anchor": "That was the exact moment Luke Mercer wound a little piece of his magic around my heart.",
+      "start": 2725,
+      "end": 2813
+    },
+    {
+      "text": "响声惊醒，灯不亮屋冷，拿手机下地下室",
+      "anchor": "Apop woke me with a start.",
+      "start": 3328,
+      "end": 3354
+    },
+    {
+      "text": "保险丝一个没跳，屋里却停电；Luke 出声吓得她尖叫丢手机",
+      "anchor": "I reached the fuse box and shone my light across the switches. Not a single one had tripped.",
+      "start": 5212,
+      "end": 5304
+    },
+    {
+      "text": "Luke 说今晚不修明早看；坚持她睡自己房，被拒后直接抱她上楼",
+      "anchor": "“Not tonight. I’ll have a look in the morning.”",
+      "start": 6993,
+      "end": 7040
+    },
+    {
+      "text": "她怕他闪腰，他说靠搬木材吃饭；她问被比作木板，他笑否认",
+      "anchor": "“Clara, I carry lumber for a living.”",
+      "start": 10279,
+      "end": 10316
+    },
+    {
+      "text": "到暖房她抓腕说不用睡楼下，一床够大都是成年人",
+      "anchor": "“You don’t have to sleep downstairs,” I said.",
+      "start": 11694,
+      "end": 11739
+    },
+    {
+      "text": "她立同床规矩：各边、手脚不动、不搂不裸睡；他撩 T 恤被拦",
+      "anchor": "“Ground rules,” I announced.",
+      "start": 12584,
+      "end": 12612
+    },
+    {
+      "text": "夜谈祖母房子知何时有人需要帮助，Luke 说记得",
+      "anchor": "She used to tell me Hawthorn House knew when someone needed a little help.",
+      "start": 16778,
+      "end": 16852
+    },
+    {
+      "text": "他说留下不等于原地不动；她刺痛",
+      "anchor": "Clara, not everyone sees staying in the same place as standing still.",
+      "start": 18999,
+      "end": 19068
+    },
+    {
+      "text": "抢被枕头边界掉床，她说算了，第一次在 Hollywick 不孤单",
+      "anchor": "“No,” I whispered. “Leave it.”",
+      "start": 21335,
+      "end": 21365
+    }
+  ],
+  "relations": [
+    "Clara 与 Luke 同床首夜、界线松动"
+  ],
+  "numbers": [
+    "二十三夜剩",
+    "十一时"
+  ]
+}
