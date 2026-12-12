@@ -14,19 +14,19 @@ modified: "2026-12-12"
 - **叙事手法**：三段式（校门口—车里—公园长椅），对话推进；内心评注密集，用他人身体反照她自己对身体的控制。
 
 ## 精读
-> **原句 1:** "But Martha must serve fiercely to survive. She still stops traffic, watching men’s heads follow her 180 degrees as she struts past. She considers her body to be her life’s greatest work, the thing she’s poured the most time, money, and a whole lot of pain into—carving a gorgeous woman from the marble of a boy. While she hasn’t been under the knife in a decade, now the upkeep is all on her—diet, exercise, pluck, dye, wax, laser, inject."
-
-**中文理解**：但玛莎必须拼命维持，才能活下去。她走过时仍能让男人齐刷刷转头；她把自己身体视为一生最伟大的作品，投入了最多时间、金钱和痛苦——从男孩的大理石里雕出一个美丽女人。十年没再动刀，如今的维护全落在她身上：节食、运动、拔毛、染发、蜜蜡、激光、注射。
-**关键词**：serve fiercely / stops traffic / life’s greatest work / marble of a boy / upkeep
-**为什么这样写**：这一段把「美」写成一份必须持续交租的产业：天赋只是原料，之后全靠维护。marble of a boy 是全章最重的一笔，它把她的性别历史压进一个雕刻的比喻里，不说破，也不允许读者忽略。最后那串动词没有形容词，读起来像一张护理清单，越是琐碎越显得无法停下。
-**读者视角提示**：注意她用的是「作品」而不是「自己」；这解释了她为什么能对身体下那么重的手，也解释了她看别人时为什么先看缺陷。
-
-> **原句 2:** "When Martha looks at other women, she decides what work they should have done, sculpting them like clay. Emma needs a retinoid heavy skincare routine, a Brazilian blowout, a Fraxel laser treatment, a deep plane face lift, and full-body contouring liposuction. It’s become a  self-soothing mind game, working through a puzzle to make the world more beautiful. And Martha’s secretly jealous of those dowdy dames. She’d give anything to be completely content wrinkled like a walrus, bramble bush tangled mane, flab flying wildly in the wind."
+> **原句 1:** "When Martha looks at other women, she decides what work they should have done, sculpting them like clay. Emma needs a retinoid heavy skincare routine, a Brazilian blowout, a Fraxel laser treatment, a deep plane face lift, and full-body contouring liposuction. It’s become a  self-soothing mind game, working through a puzzle to make the world more beautiful. And Martha’s secretly jealous of those dowdy dames. She’d give anything to be completely content wrinkled like a walrus, bramble bush tangled mane, flab flying wildly in the wind."
 
 **中文理解**：玛莎看别的女人时，会替她们决定该做什么医美，像捏泥人一样替她们塑形：艾玛需要含维 A 的护肤、巴西顺发、Fraxel 激光、深层拉皮和全身抽脂。这已经成了一种自我安抚的脑筋游戏，像解一道让世界更美的谜题。可她暗地里嫉妒那些不修边幅的女人——她愿意付出一切，换来能像海象一样满脸皱纹、头发乱成一团、赘肉在风里乱甩也全然满足。
 **关键词**：sculpting them like clay / retinoid / self-soothing / dowdy dames / jealous
 **为什么这样写**：前一半是刻薄，后一半是自供。她替所有人开处方，说明她看人的方式已经被医美语言占满；而「自我安抚」四个字一出来，刻薄就变成了焦虑的出口。最后一句把「不修边幅」写成一种她买不起的自由——她越能改造身体，越知道自己停不下来。
 **读者视角提示**：她嫉妒的不是年轻或漂亮，是「content」——满足。这个词比她列出的所有项目都贵。
+
+> **原句 2:** "But Martha must serve fiercely to survive. She still stops traffic, watching men’s heads follow her 180 degrees as she struts past. She considers her body to be her life’s greatest work, the thing she’s poured the most time, money, and a whole lot of pain into—carving a gorgeous woman from the marble of a boy. While she hasn’t been under the knife in a decade, now the upkeep is all on her—diet, exercise, pluck, dye, wax, laser, inject."
+
+**中文理解**：但玛莎必须拼命维持，才能活下去。她走过时仍能让男人齐刷刷转头；她把自己身体视为一生最伟大的作品，投入了最多时间、金钱和痛苦——从男孩的大理石里雕出一个美丽女人。十年没再动刀，如今的维护全落在她身上：节食、运动、拔毛、染发、蜜蜡、激光、注射。
+**关键词**：serve fiercely / stops traffic / life’s greatest work / marble of a boy / upkeep
+**为什么这样写**：这一段把「美」写成一份必须持续交租的产业：天赋只是原料，之后全靠维护。marble of a boy 是全章最重的一笔，它把她的性别历史压进一个雕刻的比喻里，不说破，也不允许读者忽略。最后那串动词没有形容词，读起来像一张护理清单，越是琐碎越显得无法停下。
+**读者视角提示**：注意她用的是「作品」而不是「自己」；这解释了她为什么能对身体下那么重的手，也解释了她看别人时为什么先看缺陷。
 
 > **原句 3:** "Enid is a little bigger than the other girls. Obviously, Martha was only going to have a kids’ scoop of vegan ice cream, but she wishes her stepdaughter didn’t care about things like saturated fat and calories at such a young age."
 
