@@ -1,0 +1,128 @@
+=== lane ===
+完整 lane（有 epub）
+
+=== ① verify_quotes（引语逐字，对 epub；--full 关闭 52 字符指纹盲区）===
+○ 总览三篇 1 个文件 0 提取——**本工具不判红**（总览引语主管门禁是 verify_overview_quotes）
+    · 00_情感节点.md  → 须由 verify_overview_quotes 覆盖；若它也 0 提取则该文件引语确实无人核实
+
+=== 总计 283/283 引文可核实（100%）；完全干净文件 35/35；正文章节 0 提取 0；总览 0 提取转交 1；--full 整串取证 0 ===
+
+=== ② check_vocab（词汇真实性/例句/分档）===
+词条行合计: 2006
+--- FAIL (0) ---
+--- WARN (2) ---
+
+=== ③ check_entities（梗概实体一致性）===
+=== 实体一致性检测：33 个梗概段 / 0 个文件存在未知实体 ===
+
+=== ④ corruption_scan（编辑损坏，进门禁）===
+  ✅ FAIL 0 处（U+FFFD / 双句号）
+  报告 1 处（中文重复片段 / 句中插入 / 占位崩坏）——**不判红，需人工判**
+
+=== ⑤ sweep_full（引语整串 flat）===
+  ✅ 本章命中 259 ｜ ⚠️ 跨章 0 ｜ 🔶 跨标签拼接 0 ｜ ❌ 全书查无 0
+
+=== ⑥ check_short_quotes（<20 字符短引语兜底）===
+  ✅ 命中 13 ｜ ⚠️ 在别的章 0 ｜ 🔶 跨标签拼接 0 ｜ 🔧 B类语料缺 0 ｜ ❌ 全书查无 0
+  口径：正文章节按本章核；总览文件（00_*）按全书核
+
+=== ⑦ 逐章归属 check_chapter_quotes（不降级）===
+ch01 a side intro dust and tears.md            ch01 a side intro dust and tears.md: 9/9 in ch01 text
+ch02 b side intro rest stop ruin.md            ch02 b side intro rest stop ruin.md: 9/9 in ch02 text
+ch03 track 1 back to my roots.md               ch03 track 1 back to my roots.md: 8/8 in ch03 text
+ch04 track 2 ode to oak street.md              ch04 track 2 ode to oak street.md: 8/8 in ch04 text（另有 1 条短引语未校验）
+ch05 track 3 feelings to fall into.md          ch05 track 3 feelings to fall into.md: 9/9 in ch05 text
+ch06 track 4 blank page malady.md              ch06 track 4 blank page malady.md: 8/8 in ch06 text（另有 1 条短引语未校验）
+ch07 track 5 imperfect strangers.md            ch07 track 5 imperfect strangers.md: 8/8 in ch07 text
+ch08 track 6 five miles has never felt so far.md ch08 track 6 five miles has never felt so far.md: 7/7 in ch08 text
+ch09 track 7 i aint waitin around for you.md   ch09 track 7 i aint waitin around for you.md: 9/9 in ch09 text
+ch10 track 8 take a pic itll last longer.md    ch10 track 8 take a pic itll last longer.md: 9/9 in ch10 text
+ch11 track 9 i wish i could forget you like youve forgotten me.md ch11 track 9 i wish i could forget you like youve forgotten me.md: 9/9 in ch11 text
+ch12 track 10 i dont know how ill make it on my own.md ch12 track 10 i dont know how ill make it on my own.md: 9/9 in ch12 text
+ch13 track 11 things i didnt know.md           ch13 track 11 things i didnt know.md: 9/9 in ch13 text
+ch14 track 12 i aint got the time or the talent.md ch14 track 12 i aint got the time or the talent.md: 6/6 in ch14 text（另有 1 条短引语未校验）
+ch15 track 13 a plate full of humble pie.md    ch15 track 13 a plate full of humble pie.md: 7/7 in ch15 text（另有 2 条短引语未校验）
+ch16 track 14 when the odds are stacked against you.md ch16 track 14 when the odds are stacked against you.md: 9/9 in ch16 text
+ch17 track 15 it makes me wonder.md            ch17 track 15 it makes me wonder.md: 8/8 in ch17 text（另有 1 条短引语未校验）
+ch18 track 16 take my hand two-step.md         ch18 track 16 take my hand two-step.md: 9/9 in ch18 text
+ch19 track 17 i really want to kiss you right now.md ch19 track 17 i really want to kiss you right now.md: 9/9 in ch19 text
+ch20 track 18 i could need someone like you baby.md ch20 track 18 i could need someone like you baby.md: 9/9 in ch20 text
+ch21 track 19 its just not christmas for me without a spruce tree.md ch21 track 19 its just not christmas for me without a spruce tree.md: 8/8 in ch21 text
+ch22 track 20 in the blink of an eye.md        ch22 track 20 in the blink of an eye.md: 9/9 in ch22 text
+ch23 track 21 christmas trees weak knees.md    ch23 track 21 christmas trees weak knees.md: 7/7 in ch23 text（另有 1 条短引语未校验）
+ch24 track 22 worth the wait.md                ch24 track 22 worth the wait.md: 8/8 in ch24 text
+ch25 track 23 laying down tracks.md            ch25 track 23 laying down tracks.md: 8/8 in ch25 text
+ch26 track 24 good news has me singing the blues.md ch26 track 24 good news has me singing the blues.md: 7/7 in ch26 text（另有 1 条短引语未校验）
+ch27 track 25 it was an honest mistake.md      ch27 track 25 it was an honest mistake.md: 9/9 in ch27 text
+ch28 track 26 all my mistakes.md               ch28 track 26 all my mistakes.md: 5/5 in ch28 text（另有 1 条短引语未校验）
+ch29 track 27 cold hard kash.md                ch29 track 27 cold hard kash.md: 6/6 in ch29 text（另有 2 条短引语未校验）
+ch30 track 28 lonesome hearts.md               ch30 track 28 lonesome hearts.md: 7/7 in ch30 text
+ch31 track 29 no matter what i do i just cant get over you.md ch31 track 29 no matter what i do i just cant get over you.md: 8/8 in ch31 text
+ch32 track 30 two for the show.md              ch32 track 30 two for the show.md: 7/7 in ch32 text（另有 1 条短引语未校验）
+ch33 outro.md                                  ch33 outro.md: 2/2 in ch33 text
+（逐章归属：全部 X/X in 本章 text）
+
+=== ⑧ 块覆盖对账（每块都进 verify_quotes）===
+✅ 块覆盖对账：33 个文件，每块都进了 verify_quotes 校验
+
+=== ⑨ 导航/总结层英文核对（六道门禁盲区）===
+  ℹ️ epub 二级参考集：Christmas trees  weak knees (Katrina Emmel) (z-library.sk, 1lib.sk, z-lib.sk).epub（299477 flat 字符）　—— text/ 查无而 epub 命中将判**提示型**不判红
+  
+  === 导航/总结层英文核对：❌ 0 ｜ ⚠️ 0 ===
+
+=== ⑩ sweep_analysis_inline（分析层行内英文）===
+=== 分析层行内英文逐字核查（christmas-trees-weak-knees-by-katrina-emmel）===
+  ✅ 逐字 2577 ｜ ⚠️ 跨章 2 ｜ 🔶 拼接 5 ｜ 🟠 部分命中 75 ｜ 🟡 词形 0 ｜ ⚪ 术语 0 ｜ 🔧B类语料缺 0 ｜ ❌ 零命中 0 ｜ 跳过 317
+
+=== ⑪ structure.py audit（结构；子项检查是假阴性高发点，0 不等于齐）===
+  本书主流子项（自推断，不套外部模板）：中文理解、为什么这样写、关键词、读者视角提示 ｜ 引语众数 9
+  ❌ 结构缺陷 0 ｜ ⚠️ 提示 1 ｜ 🔀 映射不一致 0
+
+=== ⑫ structure.py anchor（关键词锚定）===
+  ❌ 凭空造词 0 处（词全书查无）
+  ⚠️ 松散关键词 0 处（词在全书内、只是不在本引语块——多半是中译英或章内他处）
+
+=== ⑬ 空段扫描（必备章节标题在 ≠ 内容在）===
+=== 空段扫描：0 处 ===
+
+=== ⑭ verify_overview_quotes（总览三篇引语；有 00_* 才跑）===
+00_情感节点.md: 18/18 ✅
+00_概述.md: 12/12 ✅
+00_金句精选.md: ⚠️ 行内引语 25 行（已核，但建议迁为 `> "…"（chNN）` 引用块）
+00_金句精选.md: 25/25 ✅
+
+=== 总览引文 55/55 可核实（100%）；完全干净文件 3/3；已核覆盖 3/3 篇（无引语 0 · 口径外 0）；🔶 跨缝隙拼接 0 条（提示，不判红）===
+
+=== ⑮ check_overview_full（章节标签对账 + H1 语义；条件性）===
+  ⚠️ 00_金句精选.md:148  同一句在 2 章出现（ch1,ch31），章节标注有歧义：What would Carole King do?
+
+=== ⑯ check_xref_chapter（分析层跨章指认；❌阻断 / ⚠️须人工读行）===
+=== 分析层跨章指认核对（christmas-trees-weak-knees-by-katrina-emmel）===
+  参照集：text/（33 个提取件） + epub 交叉验证 ；只认「chNN 后 20 字符内、且不跨中文分句标点」的反引号片段
+  ✅ 归章正确 0 ｜ ❌ 伪造（全书查无）0 ｜ ⚠️ 移章（不在被引章）0
+
+=== ⑰ check_quote_blocks（引语块结构：前缀/编号/孤儿/泄漏）===
+=== 引语块结构对账（christmas-trees-weak-knees-by-katrina-emmel）===
+  带前缀的 `> **原句 N:**` 行：33 个文件共 271 行
+  ✅ 前缀完整 · 编号连续无撞车 · 无孤儿分析 · 无自查泄漏（E/F）
+
+=== ⑱ structure.py keywords（块覆盖度 / 关键词锚定 / 拼接红线）===
+=== 引语块覆盖度：33 个 md，阻断型 0 处 ／ 提示型 22 处 ===
+
+=== ⑲ check_chinese_layer（中文层：分析字段必须是中文、不能是空话）===
+=== 汇总：271 个引语块 | 合格分析密度 100% | 整层夹杂率 0% | 阻断型 0 | 提示型 109 ===
+=== 结论：无阻断型 ===
+
+=== ⑳ 整书体检（bookform --all，判据与 chapter.sh 相同）===
+  整书体检 33 章（与 `chapter.sh` 同一实现；只报其他 lane 不查的维度）
+  汇总：空引号 0 章 ｜ 模板套话 0 章 ｜ 残句 0 章 ｜ 块数越界 0 章 ｜ 形态偏离 0 章 ｜ 无法判定 0 章（引语/子项/关键词/中文密度另有 lane，本项不重复计）
+
+=== ㉑ 总览轻量体检 ===
+⚠️  00_金句精选.md：19 行带行内英文引语（按 d2 须独立成引用块），例：① "As I stand in the Omni Theater’s wings, hidden behind a t
+总览轻量体检：3 篇 · 阻断 0 · 提示 1
+
+=== ㉒ 章号对账（md ↔ text）===
+=== 章号对账：md 33 章 ｜ text/ 33 章 ｜ 偏移 +0 ｜ 少写 0 ｜ 短件放过 0 ｜ 无原文 0 ===
+结论：✅ 章号齐全
+   （rc 层覆盖 ②③⑦⑧⑲⑳㉑㉒ 八个 lane；其余 13 个仍由文本层 ❌ 计数兜底）
+══ 正门结论：0 条阻断型（⚠️/❓ 不阻塞；退出码 0）══
