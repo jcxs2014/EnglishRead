@@ -14,7 +14,16 @@ modified: "2026-12-12"
 - **叙事手法**：诊室密闭空间、双人对峙；粗口和医学术语交替，最后用莱昂的拥抱把紧张压回日常。
 
 ## 精读
-> **原句 1:** "He wheels his chair suddenly towards her. “What the actual fuck. No seriously. What. The. Fuck!?”
+> **原句 1:** "“It appears to be at seven weeks.”
+>
+> Roger replies factually, concealing his shock well. “The embryo is 9.93mm, the limb buds are starting to form, the nerve cells are developing into the brain and spinal cord. We may be able to hear the heartbeat as early as next week.”"
+
+**中文理解**：罗杰说看起来是七周。他语气客观，很好地掩住震惊：「胚胎 9.93 毫米，肢芽开始形成，神经细胞正在发育成大脑和脊髓。下周也许就能听到心跳。」
+**关键词**：seven weeks / 9.93mm / limb buds / nerve cells / heartbeat
+**为什么这样写**：罗杰用一串精确数字把不可能的事说成病历：七周、9.93 毫米、肢芽、神经细胞。越像医学报告，越说明它真的在发生；他的冷静是职业训练，也是最后的防御。
+**读者视角提示**：注意「下周也许能听到心跳」——从这一句起，孩子不再是一个概念，而是一个会发出声音的生命。
+
+> **原句 2:** "He wheels his chair suddenly towards her. “What the actual fuck. No seriously. What. The. Fuck!?”
 >
 > He grabs her by the shoulders and whisper-screams into her face, “I don’t know what the fuck I’m seeing, but it looks an awful lot like you have ovaries and a uterus and a fucking fetus. How the fuck did that get there!?” He wipes his face with his hands in pure exasperation. He looks back up at her, “Say something.”"
 
@@ -23,7 +32,7 @@ modified: "2026-12-12"
 **为什么这样写**：先崩溃的是医生，不是病人——这一下把权威关系翻过来。他的粗口和 whisper-scream 说明医学框架已经失效；而玛莎的沉默让他的恐慌更响。
 **读者视角提示**：注意他问的是「怎么进去的」，不是「你怎么想」；他还在找机制，她已经进入了另一个世界。
 
-> **原句 2:** "She lays a hand gently on her lower abdomen and looks at him. She whispers softly, “I am so cunt.”
+> **原句 3:** "She lays a hand gently on her lower abdomen and looks at him. She whispers softly, “I am so cunt.”
 >
 > “Martha—”
 >
@@ -38,14 +47,14 @@ modified: "2026-12-12"
 **为什么这样写**：她把一个侮辱词改写成最高级：不是「我像个女人」，而是「我 cunt 到成为统计异常」。sample size 把她的身体变成概率问题，也把她自己变成奇迹的证据。重复三次，每次都更平静，像在给自己施洗。
 **读者视角提示**：注意她先摸小腹再说话——身体已经先于语言接受了这个孩子。
 
-> **原句 3:** "“This baby could kill you. In a regular pregnancy, a baby can easily kill you. And this time, we wouldn’t even know what to look for. We have no idea how this could affect you or what kind of fetus would develop from this. This could be a death sentence. You could be growing some monstrous freakazoid infant, with claws and wings and a tail.”"
+> **原句 4:** "“This baby could kill you. In a regular pregnancy, a baby can easily kill you. And this time, we wouldn’t even know what to look for. We have no idea how this could affect you or what kind of fetus would develop from this. This could be a death sentence. You could be growing some monstrous freakazoid infant, with claws and wings and a tail.”"
 
 **中文理解**：罗杰说这个孩子可能杀死她。普通怀孕都可能轻易要命，而这次他们连该观察什么都不知道；他们不知道这会怎么影响她，也不知道会发育出什么样的胎儿。这可能是死刑；她体内可能长着一个有爪子、翅膀和尾巴的怪物婴儿。
 **关键词**：could kill you / wouldn’t even know / death sentence / monstrous freakazoid / claws and wings
 **为什么这样写**：罗杰把恐怖具体化成身体：爪子、翅膀、尾巴。这不是医学预测，是恐惧的想象，但它正好说出了这本书的标题焦虑——她怀的可能是怪物。玛莎接下来的回答把这种恐惧降级成「任何怀孕都一样」。
 **读者视角提示**：注意「monstrous freakazoid」是罗杰的用词，不是叙述者的判断；读者要自己决定这是警告还是偏见。
 
-> **原句 4:** "She holds his hands firmly. “This is all I’ve ever wanted: to do this thing that other women get to do, and I’ve had to accept that it would never be me. You know I’ve had to fake it. And it hurt. It really hurt doing that. But now, by some actual miracle, I get to do this for real. I can’t let this go. I am having a baby with the man I love.”
+> **原句 5:** "She holds his hands firmly. “This is all I’ve ever wanted: to do this thing that other women get to do, and I’ve had to accept that it would never be me. You know I’ve had to fake it. And it hurt. It really hurt doing that. But now, by some actual miracle, I get to do this for real. I can’t let this go. I am having a baby with the man I love.”
 >
 > He looks into her eyes, twinkling with hope. She has faked a lot of things, but this is very real."
 
@@ -54,7 +63,7 @@ modified: "2026-12-12"
 **为什么这样写**：这是全书最完整的一次真话：她承认伪造，承认痛，然后要求被允许拥有这一次真实。very real 是关键词——她一辈子都在制造真实感，这一次不用制造。
 **读者视角提示**：注意她说的不是「我想要一个孩子」，而是「我想做其他女人能做的事」；她要的是被包括进那个类别。
 
-> **原句 5:** "“No experts.” She shakes her head. “Don’t you think Leon is going to notice if all these doctors fly in to monitor me all the time?”
+> **原句 6:** "“No experts.” She shakes her head. “Don’t you think Leon is going to notice if all these doctors fly in to monitor me all the time?”
 >
 > Roger stands up, looking furious. “This is the biggest medical case of the millennium. We can’t brush it under the rug. I refuse to do that. It would be unethical.”
 >
