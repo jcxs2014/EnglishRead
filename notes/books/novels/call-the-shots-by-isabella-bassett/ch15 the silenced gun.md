@@ -79,7 +79,7 @@ modified: "2026-12-12"
 
 **关键词**：what effect / among the general populace / The Worker’s Life
 
-**为什么这样写**：The Worker’s Life 是当时英国共产党机关报的名字，作者借探长之口把它当作「民众会信的东西」的代名词。imagine 与 might just 都是软化词，但意思很清楚：政府封消息，不是怕凶手，是怕舆论。
+**为什么这样写**：The Worker’s Life 是书里工人们传看的一份亲共报纸（第十二章 Miss Ogden 由它联想到 Communist Party 集会），作者借探长之口把它当作「民众会信的东西」的代名词。imagine 与 might just 都是软化词，但意思很清楚：政府封消息，不是怕凶手，是怕舆论。
 
 **读者视角提示**：这句话把案子的政治面挑明了。后面 Daley 的间谍罪名、村里的沉默，都与「民众会信什么」有关。
 
