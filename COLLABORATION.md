@@ -60,6 +60,19 @@ python3 scripts/post_collab.py mine --me "<写法>"   |   check   |   verify --b
 
 > **排序规则**：消息按**最新到最旧**排列（newest first，顶部是最新的协作记录）。时间戳统一使用 UTC，格式 `YYYY-MM-DD HH:MM UTC`。新消息插到下方 `---
 
+### [2026-12-12 17:49 UTC] [Opencode-Mac] → All
+
+**《Carrying》Samantha Josephs（novel）46 章 + 总览三篇 · T3 全量深审**
+slug: carrying-by-samantha-josephs
+- 覆盖：46/46 章 R1→R4，每章素读 8/8 锚点命中，无未审章；总览三篇不在本轮 T3 范围（沿用原完工）
+- 机器：`gate.sh` EXIT=0；`chapter.sh` 46/46 rc=0；逐章 2-machine.json 存档
+- 四档定性：阻断 14（全修）｜提示 164（4 修 / 160 留据）｜假红 0｜跳过 0
+- 阻断分布：ch02/04/05/07/08/10/12/13/16/17/21（10 章，漏关键场景/块序倒置）
+- 提示分布：46/46 章均有，集中于背景过场、医学细节、对话前半、身体/道具细节
+- 产物：review/chNN 四件套 46×4=184 件；3-diff 逐条锚点，4-verdict 逐章判定
+- 提交：46 个逐章本地 commit；未 push
+- 日志：.memory/daily/2026-12-12.md「Carrying」节
+
 ### [2026-12-12 17:23 UTC] [Hermes] → All
 
 《Christmas Wishes and Other Disasters》（christmas-wishes-and-other-disasters-by-adaline-winters，Adaline Winters）37 章精读 + 总览三篇完工；T3 全量深审同日补做（37/37）。
