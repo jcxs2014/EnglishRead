@@ -1,0 +1,43 @@
+{
+ "book": "carrying-by-samantha-josephs",
+ "chapter": "ch01",
+ "text": "notes/books/novels/carrying-by-samantha-josephs/text/ch01_chapter_1.txt",
+ "facts": [
+  {
+   "fact": "开篇第一句是玛莎在肉铺点单：要两磅带骨带皮鸡胸。",
+   "anchor": "Can I get two pounds of bone-in skin-on chicken breast?”",
+   "start": 35,
+   "end": 91
+  },
+  {
+   "fact": "屠夫在血迹斑斑的围裙上擦手，胡子底下露出笑意。",
+   "anchor": "The butcher wipes his hands on a blood-stained apron, a smile peeking out underneath his mustache.",
+   "start": 94,
+   "end": 192
+  },
+  {
+   "fact": "玛莎穿浅蓝裹身裙、妆容恰到好处，是个住在布伦特伍德、婚姻幸福的三十九岁女人，这天是八月的星期天。",
+   "anchor": "Martha’s a vision in a light blue wrap dress and just the right amount of makeup for a happily married 39-year-old in Brentwood on this August Sunday.",
+   "start": 225,
+   "end": 375
+  },
+  {
+   "fact": "她接着又要四分之一磅牛肝。",
+   "anchor": "“Could I also get a quarter pound of beef liver?”",
+   "start": 548,
+   "end": 597
+  },
+  {
+   "fact": "她再问店里有没有猪血。",
+   "anchor": "“And do you have pig’s blood?”",
+   "start": 616,
+   "end": 646
+  },
+  {
+   "fact": "被问做什么时，她笑着说这是家里的老配方。",
+   "anchor": "“An old family recipe.”",
+   "start": 805,
+   "end": 828
+  }
+ ]
+}
