@@ -55,7 +55,7 @@ modified: "2026-12-12"
 **为什么这样写**："jumped or was thrown"用一对主动与被动并列，把"自己跳"和"被人扔"放在同一句里，谁也不比谁更可疑；地点又精确到"塔顶的窗户"，等于先把密室的边界画出来。
 **读者视角提示**：这是本章的题眼。读者从此刻起要自己判断哪一种；注意"window at the top of the tower"——本章还没有人说过那是怎样一扇窗。
 
-> **原句 7:** "“They don’t have inquests in Scotland. In the event of a suspicious death, they have what is called a ‘public inquiry,’ under the direction of a man named the Procurator Fiscal. But if they think it’s murder, they don’t hold the public inquiry at all.”"
+> **原句 8:** "“They don’t have inquests in Scotland. In the event of a suspicious death, they have what is called a ‘public inquiry,’ under the direction of a man named the Procurator Fiscal. But if they think it’s murder, they don’t hold the public inquiry at all.”"
 **中文理解**：苏格兰不举行死因审讯；可疑死亡由 Procurator Fiscal 主持一种叫"public inquiry"的调查；可一旦当局认定是谋杀，反而根本不举行这种公开调查。
 **关键词**：inquests / suspicious death / public inquiry / Procurator Fiscal
 **为什么这样写**：把一条冷僻的苏格兰法律程序讲清楚，等于送给读者一把尺子：没有公开调查的报道，既可能意味着案子被当成谋杀在秘密侦办，也可能什么都不意味着。Kathryn 自己补的那句"不一定说明什么"，把这个空档又推开一寸。
@@ -67,7 +67,7 @@ modified: "2026-12-12"
 **为什么这样写**：这是全书对"论战"最狠的一次拆解：她的立场不是研究结论，而是对他的反应。两人争了两个月，争的其实不是同一个东西——他要的是史实，她要的是对手。
 **读者视角提示**：这一句让前面所有书评引文的分量都变了：她的"错误"可能根本是她自己也不信的立场。后文再出现她的学术判断，读者得先问一句这是研究还是赌气。
 
-> **原句 9:** "They were rushing through a dead world, pitch-black except where, along a purple horizon, moved a maze of searchlights. Jack’s beanstalk went no higher than these white beams. The white lines shuttled back and forth, in unison, like dancers."
+> **原句 10:** "They were rushing through a dead world, pitch-black except where, along a purple horizon, moved a maze of searchlights. Jack’s beanstalk went no higher than these white beams. The white lines shuttled back and forth, in unison, like dancers."
 **中文理解**：列车冲过一片死寂的黑；只有地平线一带，探照灯织成的网在移动，白色光柱像舞者一样整齐地来回穿梭。
 **关键词**：dead world / searchlights / beanstalk / shuttled
 **为什么这样写**：全章关在一间包厢里吵了三十页，最后把窗打开——外面是战争的黑夜和光的舞蹈。"Jack's beanstalk went no higher"把民间故事的向上生长改成对光柱高度的丈量，儿童故事与防空火力并置，浪漫感和恐怖感同时成立。

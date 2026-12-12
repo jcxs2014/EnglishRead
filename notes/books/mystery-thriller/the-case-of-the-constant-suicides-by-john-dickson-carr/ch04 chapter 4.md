@@ -63,7 +63,7 @@ modified: "2026-12-12"
 
 > **原句 9:** "“That’s the situation. If Angus was murdered, by Alec Forbes or anybody else, or if he fell out of that window by accident, then Elspat and I are rich. Elspat and a hard-working, stonybroke G.P. are both rich. But if Angus committed suicide, I tell you straight we haven’t got a penny to bless our names.”"
 **中文理解**：Colin 把局面挑明：如果 Angus 是被 Alec Forbes 或任何人谋杀，或者是意外坠窗，那么他和 Elspat 就发财了——一个穷医生和一个老太太都会变成有钱人；可要是自杀，两人一个铜板也拿不到。
-**关键词**：murdered / accident / rich / committed suicide / not a penny
+**关键词**：murdered / accident / rich / committed suicide / a penny
 **为什么这样写**：全章的落点是一道冷酷的算术：死亡方式决定谁拿钱。作者让最可能的嫌疑人自己把动机讲得清清楚楚，反而制造出一种"他说得这么直，总不会是凶手"的错觉。
 **读者视角提示**："Alec Forbes"这个名字第一次出现，还没有任何解释；而"suicide = 一分钱没有"意味着这家人有充分理由把自杀改写成他杀或意外。
 

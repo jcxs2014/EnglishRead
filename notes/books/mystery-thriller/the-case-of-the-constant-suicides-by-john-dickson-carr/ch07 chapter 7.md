@@ -45,7 +45,7 @@ modified: "2026-12-12"
 
 > **原句 6:** "It was about the size of a large suitcase, though somewhat wider in box shape. Made of dark-brown leather, it had a handle like a suitcase, but two metal clasps on the upper side. An oblong grating of wire at one end had been inset for the purpose of giving air to whatever pet might be carried."
 **中文理解**：箱子约有一只大行李箱那么大，但更方；深棕色皮革，提手像行李箱，上侧有两个金属搭扣，一端嵌着一块长方形铁丝网，用来给里面装的"宠物"透气。
-**关键词**：dark-brown leather / two metal clasps / wire grating / whatever pet
+**关键词**：dark-brown leather / two metal clasps / grating / whatever pet
 **为什么这样写**：作者把这只箱子写得越像普通行李，最后那句"whatever pet"就越冷：它提醒读者，箱子的用途是装活物。整章的恐怖不靠形容词，靠一个介词短语。
 **读者视角提示**：记住两个搭扣的位置——在上侧；后文关于"箱子怎么被扣上"的争论，全靠这个细节成立。
 
