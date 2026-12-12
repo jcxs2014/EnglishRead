@@ -1,0 +1,67 @@
+{
+ "book": "the-case-of-the-constant-suicides-by-john-dickson-carr",
+ "chapter": "ch15",
+ "text": "notes/books/mystery-thriller/the-case-of-the-constant-suicides-by-john-dickson-carr/text/ch15_chapter_15.txt",
+ "facts": [
+  {
+   "fact": "Forbes 打字机上的\"遗书\"开头把发现者称作豺狼",
+   "anchor": "To any jackal who finds this",
+   "start": 4781,
+   "end": 4809
+  },
+  {
+   "fact": "Fell 指出吊绳是软绳，还用几块手帕垫着，不像仓促自杀",
+   "anchor": "padded that with handkerchiefs",
+   "start": 2909,
+   "end": 2939
+  },
+  {
+   "fact": "Fell 私下说他打算骗过保险公司，让 Colin 后半生有钱",
+   "anchor": "swindle the insurance companies",
+   "start": 7009,
+   "end": 7040
+  },
+  {
+   "fact": "干冰就是固态二氧化碳",
+   "anchor": "Carbon dioxide",
+   "start": 11109,
+   "end": 11123
+  },
+  {
+   "fact": "干冰融化释放的是碳酸气，最致命最快的气体之一",
+   "anchor": "Carbonic acid gas",
+   "start": 11668,
+   "end": 11685
+  },
+  {
+   "fact": "受害者若睡着，会直接在床上中毒死去",
+   "anchor": "will die in his bed",
+   "start": 12181,
+   "end": 12200
+  },
+  {
+   "fact": "若醒来得早，四肢发软，扑向低窗时就会跌出去",
+   "anchor": "so weak on the legs",
+   "start": 12579,
+   "end": 12598
+  },
+  {
+   "fact": "Fell 称为百万分之一的意外：既没毒死，也没当场摔死",
+   "anchor": "the million-to-one chance",
+   "start": 13996,
+   "end": 14021
+  },
+  {
+   "fact": "Fell 说日记里\"淡淡的霉味\"一句本身就不通",
+   "anchor": "that’s rubbish on the face of it",
+   "start": 15341,
+   "end": 15373
+  },
+  {
+   "fact": "Fell 结论：Angus 自杀，则 Forbes 没杀人，也就没理由认罪——遗书是伪造的",
+   "anchor": "the suicide note is a fake",
+   "start": 16004,
+   "end": 16030
+  }
+ ]
+}
