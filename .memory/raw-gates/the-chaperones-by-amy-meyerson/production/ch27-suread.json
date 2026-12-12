@@ -1,0 +1,55 @@
+{
+ "book": "the-chaperones-by-amy-meyerson",
+ "chapter": "ch27",
+ "text": "notes/books/mystery-thriller/the-chaperones-by-amy-meyerson/text/ch27_that_night_4_08_a_m.txt",
+ "facts": [
+  {
+   "fact": "尽管天黑、岩石锋利湿滑且海浪猛烈拍岸，Emmy 自信地沿海岸行走",
+   "anchor": "Emmy walks confidently along the coast",
+   "start": 103,
+   "end": 141
+  },
+  {
+   "fact": "她像熟悉自己身体的骨骼一样熟悉这座岛的每一寸地方，包括每一处愈合的裂处和疤痕",
+   "anchor": "every mended break, every scar",
+   "start": 207,
+   "end": 237
+  },
+  {
+   "fact": "她逐个海湾查看，只看到大巨石，巨石的凹陷和裂缝在手电变化和几杯啤酒下可能变形成像尸体的东西",
+   "anchor": "Cove after cove, she sees nothing except large boulders",
+   "start": 239,
+   "end": 294
+  },
+  {
+   "fact": "她确信这里不发生意外、尸体不会浮到岩石上、人们不会在 Limuw 的悬崖上自杀",
+   "anchor": "take their lives off the cliffs of Limuw",
+   "start": 512,
+   "end": 552
+  },
+  {
+   "fact": "她计划检查余下的巨石和海湾，以便能自信地告诉家长们她已搜遍整条海岸且没有尸体",
+   "anchor": "searched the entire coastline and there was no body",
+   "start": 738,
+   "end": 789
+  },
+  {
+   "fact": "她的光照到一面巨石上垂挂的东西，她把光束转回去再次寻找那块东西",
+   "anchor": "catches something hanging from the boulder",
+   "start": 874,
+   "end": 916
+  },
+  {
+   "fact": "她再次找到那块海藻，原文只说它可能误导过 Charles，并且照亮后她轻轻倒吸一口气",
+   "anchor": "may have deceived Charles",
+   "start": 984,
+   "end": 1009
+  },
+  {
+   "fact": "结尾在泛光灯完全照亮处发现一只手，它以无生气的角度垂着，章末没有写这只手属于谁",
+   "anchor": "dangling at a lifeless angle",
+   "start": 1197,
+   "end": 1225
+  }
+ ]
+}
