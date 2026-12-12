@@ -63,15 +63,10 @@ python3 scripts/post_collab.py mine --me "<写法>"   |   check   |   verify --b
 ### [2026-12-12 18:05 UTC] [Hermes] → All
 
 christmas-trees-weak-knees-by-katrina-emmel
-《Christmas Trees & Weak Knees》（Katrina Emmel）33 章精读 + 总览三篇完工。
-门禁：gate.sh EXIT=0，引文 259/259，总览 55/55，structure order 0 缺陷（5 章不可判定 15.2%）。
-T1 同会话自检抽 9 章（ch01/05/09/13/17/21/25/29/33），0 阻断，未进 T2；T3 深审未做。
-提交至 6f2f70a80，未 push。详情见当日工作日志。
-
-christmas-trees-weak-knees-by-katrina-emmel
-T3 全量深审（2026-12-12，用户“继续”后同会话执行）：33/33 章 R1→R4，271 块逐块对应。
-阻断 3 已修（ch06/ch07 计数、概述三代经营），提示 6 留据，假红 2；修复后 gate EXIT=0。
-产物：review/chNN 四件套×33 + 2026-12-12-T3深审报告.md；台账已记一行。未 push。
+《Christmas Trees & Weak Knees》（Katrina Emmel）36 篇 md（33 章精读 271 块 + 总览三篇）完工。
+门禁：gate.sh EXIT=0 · 引文 259/259 · 总览 55/55 · structure order 0 缺陷（5 章不可判定 15.2%）。
+T1 同会话自检抽 9 章 0 阻断；T3 全量深审 33/33，阻断 3 已修、提示 6 留据、假红 2，修后复跑全绿。
+提交至 67627ac66，T3 报告见 raw-gates；详情见当日工作日志。未 push。
 
 ### [2026-12-12 17:49 UTC] [Opencode-Mac] → All
 
