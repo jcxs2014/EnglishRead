@@ -1,11 +1,17 @@
-# ch11 R3 对账三单（T3 深审）
-素读依据：1-suread.json 8条。机器层 verdict=ok（11块）。
+# ch11 R3 漏/编/错三单 — ch11 christmas morning cab.md
 
-## 编
-- 无阻断编。块4 date not sleep原文块内；块6 pack and run原文 @6272块内；块9拼接fury/hero/一生之爱（省略Brandon童年叙述属块内省略，不判错）；块10 Now I'm staying/not forever原文 @18784块内。
+- text: notes/books/novels/the-christmas-cab-by-teagan-hunter/text/ch11_chapter_11.txt
+- R1 素读：review/ch11/1-suread.json（11 块对照面）
+- 机器层：review/ch11/2-machine.json
 
-## 错
-- 无施事反转。导航「pity date误读」定性正确：pity date为Juniper内心词 @4260，Jonah否认 @8745 "It wasn't a pity date"；块10理解「回加州收拾行囊」原文指向pack up stuff方向对。
+## 漏（R1 有、md 无）
+- 无（见 4-verdict 已核实为正确）
 
-## 漏
-无阻断漏。Frost Feast晨/护照撞破/拖箱出走/屋外拦停/追出告白/留下兜风均覆盖。
+## 编 / 错（候选，定档见 4-verdict）
+- 无候选
+
+## 错（施事/数字/指代）
+- 无候选阻断
+
+## 总览波及（仅 ch03/ch04/ch08 相关时列）
+- 无总览波及项

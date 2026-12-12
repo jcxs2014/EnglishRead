@@ -1,0 +1,55 @@
+{
+ "book": "the-christmas-cab-by-teagan-hunter",
+ "chapter": "ch04",
+ "text": "notes/books/novels/the-christmas-cab-by-teagan-hunter/text/ch04_chapter_4.txt",
+ "facts": [
+  {
+   "fact": "Felix盯着Juniper，只想知道她是否还有薄荷味",
+   "anchor": "Does she still taste like peppermint?",
+   "start": 27,
+   "end": 64
+  },
+  {
+   "fact": "Mrs. Kringle隔街盯着Felix，怕他砸了Christmas Cab的名声",
+   "anchor": "tarnish the Christmas Cab reputation",
+   "start": 991,
+   "end": 1027
+  },
+  {
+   "fact": "Juniper离家近一千一百天，Felix说自己喜欢这个新版本的她",
+   "anchor": "nearly eleven hundred days",
+   "start": 3279,
+   "end": 3305
+  },
+  {
+   "fact": "Juniper和Jonah紧紧相拥，Felix旁观落差",
+   "anchor": "hugging each other fiercely",
+   "start": 5879,
+   "end": 5906
+  },
+  {
+   "fact": "Juniper热爱艺术，连行李箱都是自己画的",
+   "anchor": "Juniper loves art so much",
+   "start": 7712,
+   "end": 7737
+  },
+  {
+   "fact": "Felix在Juniper房间认出墙上素描画的是自己",
+   "anchor": "It’s me.",
+   "start": 9522,
+   "end": 9530
+  },
+  {
+   "fact": "Felix承认当年是故意拒绝Juniper，因为更担心Jonah发现",
+   "anchor": "did mean to reject her",
+   "start": 11349,
+   "end": 11371
+  },
+  {
+   "fact": "Felix吻Juniper，她尝起来仍是记忆中的薄荷甜味",
+   "anchor": "sweet and pepperminty",
+   "start": 14052,
+   "end": 14073
+  }
+ ]
+}

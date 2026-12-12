@@ -1,58 +1,86 @@
-[
-  {
-    "fact": "Juniper 与 Cindy 在父母地下室看圣诞电影马拉松，Cindy 调侃她两次与穿精灵装的 Felix 接吻",
-    "span": [
-      93,
-      156
-    ],
-    "quote": "made out with Felix Bailey twice while he was dressed as an elf"
-  },
-  {
-    "fact": "Juniper 回想昨晚再次和 Felix 接吻，而且并非只有她主动，Felix 也在吻她",
-    "span": [
-      2550,
-      2566
-    ],
-    "quote": "it was Felix too"
-  },
-  {
-    "fact": "Cindy 点破 Juniper 害怕这段关系短暂、不认真；两人尚未谈过三年前与昨晚的事",
-    "span": [
-      4046,
-      4132
-    ],
-    "quote": "We still haven’t even talked about what happened three years ago, let alone last night"
-  },
-  {
-    "fact": "Juniper 暗下决心婚礼后再找 Felix 谈",
-    "span": [
-      5104,
-      5139
-    ],
-    "quote": "After the wedding, I promise myself"
-  },
-  {
-    "fact": "Manny 来电承认开除 Juniper 是错误，想请她回公司",
-    "span": [
-      7123,
-      7154
-    ],
-    "quote": "We made a mistake in firing you"
-  },
-  {
-    "fact": "Juniper 只答应在网上指导 Manny 在这周和下周给员工发薪，未承诺回任",
-    "span": [
-      10160,
-      10229
-    ],
-    "quote": "I’ll walk you through how to get everyone paid for this week and next"
-  },
-  {
-    "fact": "Jonah 认为 Juniper 必定回去，Juniper 则因想到 Felix 而难以开口接受",
-    "span": [
-      12605,
-      12654
-    ],
-    "quote": "With a paycheck like that, she’d be a fool not to"
-  }
-]
+{
+  "chapter": "ch07",
+  "text_file": "notes/books/novels/the-christmas-cab-by-teagan-hunter/text/ch07_chapter_7.txt",
+  "facts": [
+    {
+      "fact": "Juniper 抓起身边的枕头，朝 Cindy 的头扔过去。",
+      "quote": "I grab the pillow beside me and launch it right at Cindy’s head.",
+      "span": [
+        224,
+        288
+      ]
+    },
+    {
+      "fact": "Juniper 的父母一直在匹配 Cindy 和 Jonah 的房租并存起来，作为婚礼礼物帮他们付首付，Cindy 和 Jonah 还不知道。",
+      "quote": "What they don’t know is my parents have been matching their rent and setting it aside as a wedding gift to help with their down payment.",
+      "span": [
+        548,
+        684
+      ]
+    },
+    {
+      "fact": "Cindy 说 Juniper 曾两次在 Felix Bailey 穿精灵装时与他接吻。",
+      "quote": "Do I think that, because you made out with Felix Bailey twice while he was dressed as an elf, you have a fetish for Santa’s little helpers? Yes, absolutely.",
+      "span": [
+        64,
+        220
+      ]
+    },
+    {
+      "fact": "Manny 在电话里说他们错在开除 Juniper，想把她的工作还给她。",
+      "quote": "We made a mistake in firing you. We’d…I would like to offer your job back to you, Juniper. I would…",
+      "span": [
+        7123,
+        7222
+      ]
+    },
+    {
+      "fact": "Juniper 答应十分钟后进入虚拟会议室，带他们走完本周和下周的工资发放流程。",
+      "quote": "Give me ten minutes, and I’ll hop into the virtual meeting room. I’ll walk you through how to get everyone paid for this week and next.",
+      "span": [
+        10095,
+        10230
+      ]
+    },
+    {
+      "fact": "Juniper 告诉 Manny，她不确定是否接下这份工作，只能帮这周和下周，之后不确定。",
+      "quote": "I don’t know about the job. I can only give him this week and next. After that, I’m not sure. I tell him as such.",
+      "span": [
+        10410,
+        10523
+      ]
+    },
+    {
+      "fact": "Juniper 心里承诺婚礼之后再和 Felix 谈话。",
+      "quote": "After the wedding, I promise myself. Let’s get through that first, then Felix and I can talk.",
+      "span": [
+        5104,
+        5197
+      ]
+    }
+  ],
+  "relations": [
+    "Jonah 是 Juniper 的哥哥（my brother）",
+    "Cindy 是 Jonah 的未婚妻（his fiancée），三天后结婚",
+    "Felix Bailey 是 Jonah 的好朋友（his best friend）；Juniper 被称为他的好朋友的小妹妹（his best friend’s little sister）",
+    "Manny 是 Juniper 的前老板（He’s no longer my boss）",
+    "Juniper 的父母收留 Cindy 和 Jonah 住在自家地下室，并暗中为他们攒房租",
+    "Cindy 和 Jonah 是订婚伴侣，共同生活在 Juniper 父母家地下室"
+  ],
+  "numbers": [
+    "twice",
+    "five or so years",
+    "three short days",
+    "Home Alone 2",
+    "three years ago",
+    "decade",
+    "two weeks ago",
+    "two weeks later",
+    "ten minutes",
+    "a few weeks ago",
+    "this week and next",
+    "next three days",
+    "another three years",
+    "several times"
+  ]
+}

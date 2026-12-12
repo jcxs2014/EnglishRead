@@ -1,15 +1,20 @@
-# ch03 R3 对账三单（T3 深审）
-素读依据：1-suread.json 8条。机器层 chapter.sh rc=0（块数6）。
+# ch03 R3 漏/编/错三单 — ch03 the long ride home.md
 
-## 漏
-- 【提示】素读"Shouldn't you be watching the road? / following traffic laws"对答在块2-3斗嘴链中被概括为"斗嘴"，块3引语从 "Mhmm. So big on it…" 起，未含前置traffic laws原句。非事实漏（反击对象可溯），不判阻断。
+- text: notes/books/novels/the-christmas-cab-by-teagan-hunter/text/ch03_chapter_3.txt
+- R1 素读：review/ch03/1-suread.json（6 块对照面）
+- 机器层：review/ch03/2-machine.json
 
-## 编
-- 【已排除疑似编·有据】块6理解"四个字像冰水澡…和三年前那句太像"：原文（text/ch03_chapter_3.txt L196后段）""We should go inside." The four words are like an ice bath…far too similar to the ones he spoke three years ago: "You shouldn't have done that, Juniper.""" 四个字 = We should go inside（4词）逐字对。四字无虚构，不判阻断。
-- 【提示】块1理解"精灵装开雪橇级出租车"：原文 "cab that could rival Santa's sleigh" 支持比喻，非编。
-- 【提示】块4理解"在California得不到这种感觉"：原文 "I don't get that back in California. It's changing daily." 支持。
+## 漏（R1 有、md 无）
+- 无（见 4-verdict 已核实为正确）
 
-## 错
-- 无施事反转：块5 "He catches me effortlessly, his arm wrapping around my waist as he tugs me to safety" [8990,9046] 与素读一致；块2 "drag my pencil across my sketch pad" [427,464] 一致。
-- 时间线：块6"三年前那句"与块2"avoiding for the last three years"互证，未混版。
-- 数字核：half an hour / six-foot-three / two speeding tickets / six months / sixteen 均在引语或词汇直查。
+## 编 / 错（候选，定档见 4-verdict）
+- [提示] 块3理解首分句「他自称多重视安全」指代在块外前句
+  - 证据：notes/books/novels/the-christmas-cab-by-teagan-hunter/ch03 the long ride home.md:30；块外前文 notes/books/novels/the-christmas-cab-by-teagan-hunter/text/ch03_chapter_3.txt:28 “I am very big on safety.” 属问答上文，理解复述有据但块界外。提示级，建议理解首句改为「她反唇相讥：两张罚单、停车场绕圈」删前提。
+- [提示] 块6为什么「含糊的四个字」与四个字实际内容对应待核
+  - 证据：notes/books/novels/the-christmas-cab-by-teagan-hunter/ch03 the long ride home.md:50；四个字指 notes/books/novels/the-christmas-cab-by-teagan-hunter/text/ch03_chapter_3.txt:202 “We should go inside.”——四词无误。「含糊」为分析判断，无原文需证；此处记提示：建议为什么补明 We should go inside 四词，避免读者误认指代三年前长句。
+
+## 错（施事/数字/指代）
+- 无候选阻断
+
+## 总览波及（仅 ch03/ch04/ch08 相关时列）
+- 金句⑤、情感节点引语（ch03 句）截短，见 00 级条目（本章 4-verdict 末「总览」节）。

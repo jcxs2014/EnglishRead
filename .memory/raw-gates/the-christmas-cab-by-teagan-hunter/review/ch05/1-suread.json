@@ -1,66 +1,91 @@
-[
-  {
-    "fact": "Juniper（现在·Juniper叙述版）把手掌拍到Cindy张开的嘴上",
-    "span": [
-      144,
-      183
-    ],
-    "quote": "slap my hand across Cindy’s agape mouth"
-  },
-  {
-    "fact": "Juniper与Cindy（回忆·高中时期·Juniper自述版）每周三放学后来到店里",
-    "span": [
-      843,
-      887
-    ],
-    "quote": "every Wednesday after school, we’d come here"
-  },
-  {
-    "fact": "Juniper（回忆·昨晚·Juniper向Cindy转述版）在three AM左右睡着",
-    "span": [
-      2560,
-      2587
-    ],
-    "quote": "fell asleep around three AM"
-  },
-  {
-    "fact": "Juniper（回忆·第一次接吻之后·Juniper自述版）在初吻后跑开",
-    "span": [
-      3296,
-      3323
-    ],
-    "quote": "I ran after our first kiss."
-  },
-  {
-    "fact": "Nat（现在·当天稍早·Juniper叙述版）把绘画课课表递给Juniper并把钥匙扔给Juniper",
-    "span": [
-      9388,
-      9443
-    ],
-    "quote": "hand me a painting class schedule, and toss me the keys"
-  },
-  {
-    "fact": "Felix（现在·Felix对Juniper说）告诉Juniper卫生巾是给Ember的",
-    "span": [
-      13725,
-      13743
-    ],
-    "quote": "They’re for Ember."
-  },
-  {
-    "fact": "Juniper（现在·Juniper叙述版）把一袋巧克力豆递给Felix",
-    "span": [
-      18183,
-      18218
-    ],
-    "quote": "I hand him a bag of chocolate chips"
-  },
-  {
-    "fact": "Felix（现在·Juniper叙述版）在Juniper家门前吻了Juniper",
-    "span": [
-      20914,
-      20942
-    ],
-    "quote": "his lips land softly on mine"
-  }
-]
+{
+  "chapter": 5,
+  "text_file": "text/ch05_chapter_5.txt",
+  "facts": [
+    {
+      "fact": "Juniper 伸手越过桌子，用手掌捂住 Cindy 张开的嘴。",
+      "quote": "Never in my life have I moved faster than I do right now as I reach over the table and slap my hand across Cindy’s agape mouth.",
+      "span": [
+        57,
+        184
+      ]
+    },
+    {
+      "fact": "Juniper 对 Cindy 说，问她能不能不要向整个餐馆宣布这件事。",
+      "quote": "“What the hell is wrong with you?” I hiss. “Can you not announce that to the entire diner?”",
+      "span": [
+        187,
+        278
+      ]
+    },
+    {
+      "fact": "Juniper 把她在 Felix 离开房间后发生的一切都告诉了 Cindy。",
+      "quote": "I tell her everything that happened after she walked out of my room.",
+      "span": [
+        2269,
+        2337
+      ]
+    },
+    {
+      "fact": "Juniper 按下手机侧键，无视了那通电话。",
+      "quote": "I click the side button, ignoring the call.",
+      "span": [
+        6597,
+        6640
+      ]
+    },
+    {
+      "fact": "Juniper 对 Cindy 说，她考虑去一趟艺术用品店。",
+      "quote": "“I’m thinking…maybe I’ll stop by the art store.”",
+      "span": [
+        8851,
+        8899
+      ]
+    },
+    {
+      "fact": "Nat 把 Juniper 拉到柜台后面，递给她一份绘画课课程表，又把钥匙扔给她，然后自己走出了店门。",
+      "quote": "I didn’t expect her to drag me behind the counter, hand me a painting class schedule, and toss me the keys before waltzing out the door, but that’s exactly what happened.",
+      "span": [
+        9337,
+        9507
+      ]
+    },
+    {
+      "fact": "Juniper 把钥匙扔进包里，留待以后处理。",
+      "quote": "Nat didn’t say what to do with the key after I was done, so I toss it into my bag to deal with later, then tug my jacket tighter around me as I trek up the street to the grocery store to pick up chocolate chips, as my mother requested several hours ago.",
+      "span": [
+        11464,
+        11717
+      ]
+    },
+    {
+      "fact": "Felix 把 Juniper 的手握住，手指穿过她的手指，两人牵手。",
+      "quote": "Finally, he threads his fingers through mine, and we hold hands.",
+      "span": [
+        19307,
+        19371
+      ]
+    }
+  ],
+  "relations": [
+    "Cindy 和 Jonah 在高中时第一次在一起",
+    "Juniper 的哥哥是 Jonah",
+    "Felix 是 Jonah 的 best friend",
+    "Cindy 下周要嫁给 Jonah",
+    "Ember 是 Felix 的 youngest sister",
+    "Stella 是 Felix 家的人（与 bakery 相关）",
+    "Mr. Dickens 是 corner store 的店主"
+  ],
+  "numbers": [
+    "next week",
+    "ten years together",
+    "three AM",
+    "two hours ago",
+    "sixteen-year-old",
+    "twenty-four hours",
+    "three years ago",
+    "Thursday night",
+    "for a month",
+    "every Wednesday"
+  ]
+}

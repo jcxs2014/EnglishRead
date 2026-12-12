@@ -1,21 +1,14 @@
-# ch05 R4 逐块裁定（T3 深审）
+# ch05 R4 逐块判定 — ch05 the dasher diner confession.md
 
-| 块 | 断言 | 证据 | 结论 | 档位 |
-|---|---|---|---|---|
-| 1 | 捂Cindy嘴别喊 | [144,183] "slap my hand across Cindy's agape mouth" | 一致 | 无 |
-| 2 | 全告诉Cindy、walked out细节 | "after she walked out of my room…heart climbed into my throat" | 直证 | 无 |
-| 3 | 一句喜欢画我不够、自我泼冷水 | 引语同段 | 一致 | 无 |
-| 4 | 三年前/昨晚双失误、非仅此而已 | "lapse in judgment three years ago…last night" | 双层未混 | 无 |
-| 5 | 加州vs回镇、永远不成 | 引语同段 | 一致 | 无 |
-| 6 | 没想教却爱上 | "hadn't thought about teaching…kind of loving it" | 一致 | 无 |
-| 7 | 卫生巾追问女友、怕出轨 | [13725,13743] "They're for Ember." + "never cheating type" | 直证 | 无 |
-| 8 | 别做梦被Please打败 | 引语同段 | 一致 | 无 |
-| 9 | 手碰十指相扣 | 引语同段 hand against mine…again and again | 一致 | 无 |
-| 10 | 慢吻晚安Junie | [20914,20942] "his lips land softly on mine" | 方向对 | 无 |
+- 对照 text: notes/books/novels/the-christmas-cab-by-teagan-hunter/text/ch05_chapter_5.txt
+- 方法：R1 素读先行（review/ch05/1-suread.json），后逐块 施事三问（谁做的/谁的/谁说的）+ 关键词在块内 + 为什么指代在块内。
+
+## 判定
+- 无问题块：逐块对应成立（见下方已核实为正确）。
 
 ## 已核实为正确
-- "slap my hand across Cindy's agape mouth"（[144,183]）↔ 块1 一致。
-- "I tell her everything that happened after she walked out of my room." ↔ 块2 一致（总览同句此前误写 after the kiss 已在此章内正确）。
-- "fell asleep around three AM"（[2560,2587]）↔ 块2三点睡着 一致。
-- "They're for Ember."（[13725,13743]）↔ 块7卫生巾归属 一致。
-判定计数：阻断 0；提示 0。
+- 10 块施事归属与原文一致；导航未见编造事件；数字回原文可核（见 1-suread.json numbers）。
+- 词汇例句逐字：机器层 2-machine.json 已覆盖（check_vocab），本轮 R4 未发现词条张冠李戴。
+
+## 总览（本章相关）
+- 无总览波及。

@@ -1,0 +1,49 @@
+{
+ "book": "the-christmas-cab-by-teagan-hunter",
+ "chapter": "ch03",
+ "text": "notes/books/novels/the-christmas-cab-by-teagan-hunter/text/ch03_chapter_3.txt",
+ "facts": [
+  {
+   "fact": "Juniper 半小时没和 Felix Bailey 说话",
+   "anchor": "We’re half an hour from Thistle Ridge, and I haven’t said a single word to Felix Bailey",
+   "start": 29,
+   "end": 116
+  },
+  {
+   "fact": "Felix 穿精灵装开着能比圣诞雪橇的出租车",
+   "anchor": "a six-foot-three man wearing an elf costume and driving around in a cab that could rival Santa’s sleigh",
+   "start": 268,
+   "end": 371
+  },
+  {
+   "fact": "她与躲了三年的一个人独处一车",
+   "anchor": "I’m alone in a car with the one man I’ve been avoiding for the last three years",
+   "start": 545,
+   "end": 624
+  },
+  {
+   "fact": "Felix 十六岁刚满半年就有两张超速罚单",
+   "anchor": "you got two speeding tickets within six months of turning sixteen",
+   "start": 1027,
+   "end": 1092
+  },
+  {
+   "fact": "在 California 得不到不变感，那边每天都在变",
+   "anchor": "I don’t get that back in California. It’s changing daily",
+   "start": 3789,
+   "end": 3845
+  },
+  {
+   "fact": "Felix 接住她滑倒，手臂环腰把她拉进怀里",
+   "anchor": "He catches me effortlessly, his arm wrapping around my waist as he tugs me to safety…which happens to be in his embrace",
+   "start": 8962,
+   "end": 9081
+  },
+  {
+   "fact": "现在的话和三年前那句太像",
+   "anchor": "They’re far too similar to the ones he spoke three years ago: “You shouldn’t have done that, Juniper.”",
+   "start": 9692,
+   "end": 9794
+  }
+ ]
+}

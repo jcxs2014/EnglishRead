@@ -1,13 +1,14 @@
-# ch11 R4 逐块裁定（T3 深审）
+# ch11 R4 逐块判定 — ch11 christmas morning cab.md
 
-| 块 | 断言 | 证据 | 结论 | 档位 |
-|---|---|---|---|---|
-| 1-2 | 晨醒冷、Frost Feast做早餐 | @532 | 一致 | 无 |
-| 3-4 | 护照撞破、只让请女伴别上床 | @12260/@3754 | 一致 | 无 |
-| 5-6 | pity date误读、pack and run | @4260/@6272 | 一致 | 无 |
-| 7-8 | Jonah拦停道歉否认pity | @8745 | 一致 | 无 |
-| 9 | Felix追出童年嫉妒告白 | 块内 | 一致（省略不判） | 无 |
-| 10 | Now I'm staying/非永远/回去收拾 | @18784 | 一致 | 无 |
-| 11 | heat早餐/Cab兜风收束 | 块内 | 一致 | 无 |
+- 对照 text: notes/books/novels/the-christmas-cab-by-teagan-hunter/text/ch11_chapter_11.txt
+- 方法：R1 素读先行（review/ch11/1-suread.json），后逐块 施事三问（谁做的/谁的/谁说的）+ 关键词在块内 + 为什么指代在块内。
 
-判定计数：阻断 0；提示 0。
+## 判定
+- 无问题块：逐块对应成立（见下方已核实为正确）。
+
+## 已核实为正确
+- 11 块施事归属与原文一致；导航未见编造事件；数字回原文可核（见 1-suread.json numbers）。
+- 词汇例句逐字：机器层 2-machine.json 已覆盖（check_vocab），本轮 R4 未发现词条张冠李戴。
+
+## 总览（本章相关）
+- 无总览波及。

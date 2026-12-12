@@ -1,17 +1,15 @@
-# ch09 R4 逐块裁定（T3 深审）
+# ch09 R4 逐块判定 — ch09 a date at my brother wedding.md
 
-| 块 | 断言 | 证据 | 结论 | 档位 |
-|---|---|---|---|---|
-| 1 | 扫装饰找Felix、吻过牵手裹怀 | 块内清单 | 一致 | 无 |
-| 2 | 复杂：加州/本地人/哥哥不知 | 块内 | 一致 | 无 |
-| 3 | 母亲追问、Too quickly自爆 | 块内 | 一致 | 无 |
-| 4 | 三年前坦白、母亲补后果 | 块内 | 一致 | 无 |
-| 5 | 保护反问两版本 | @5141 | 一致 | 无 |
-| 6 | offer只答会考虑 | @6815 | 一致 | 无 |
-| 7 | 舞池问什么、Yes带走 | @10916-10957 | 一致 | 无 |
-| 8 | 厨房这里跌入爱 | @14011 | 一致 | 无 |
+- 对照 text: notes/books/novels/the-christmas-cab-by-teagan-hunter/text/ch09_chapter_9.txt
+- 方法：R1 素读先行（review/ch09/1-suread.json），后逐块 施事三问（谁做的/谁的/谁说的）+ 关键词在块内 + 为什么指代在块内。
+
+## 判定
+- 无问题块：逐块对应成立（见下方已核实为正确）。
 
 ## 已核实为正确
-- "Did you consider that maybe Felix pushed you away to protect you?" ↔ 块5一致。
-- "[cheek pressed against his chest] What are we doing" ↔ ⑯引语一致（总览组复核）。
-判定计数：阻断 0；提示 0。
+- 8 块施事归属与原文一致；导航未见编造事件；数字回原文可核（见 1-suread.json numbers）。
+- 词汇例句逐字：机器层 2-machine.json 已覆盖（check_vocab），本轮 R4 未发现词条张冠李戴。
+- 情感节点七定位弱仅总览级（见下），章内块4-5 施事与 text09:85 及块6 一致，不波及本章判定。
+
+## 总览（本章相关）
+- 情感节点七 Cab 夜路表述见 O-4。

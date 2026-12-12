@@ -1,58 +1,85 @@
-[
-  {
-    "fact": "Jonah 在 Felix 的卡车里大谈结婚好处，他自向 Cindy 求婚后一直咧嘴笑",
-    "span": [
-      27,
-      70
-    ],
-    "quote": "“I can’t recommend getting married enough.”"
-  },
-  {
-    "fact": "Jonah 漏嘴说 Juniper 自十四岁起就暗恋 Felix，随即要求他装作没听见",
-    "span": [
-      3402,
-      3463
-    ],
-    "quote": "She’s had a crush on you since she was fourteen or something."
-  },
-  {
-    "fact": "Felix 因 Jonah 的话三次把卡车偏出车道，他自陈清醒、只是太心不在焉",
-    "span": [
-      3703,
-      3742
-    ],
-    "quote": "I’m just that damn distracted by Jonah."
-  },
-  {
-    "fact": "Felix 在停车处答应请 Juniper 做婚礼女伴，Jonah 说宁可是他也不愿是别的混蛋",
-    "span": [
-      5334,
-      5387
-    ],
-    "quote": "“Good. I’d rather it be you than some other asshole.”"
-  },
-  {
-    "fact": "在山丘等滑雪时 Felix 放下雪橇、脱下外套把发冷的 Juniper 拉进怀里取暖",
-    "span": [
-      10539,
-      10620
-    ],
-    "quote": "I drop our sled and unzip my coat, tugging her into my arms without another word."
-  },
-  {
-    "fact": "Juniper 说画店工作只是暂时的，婚礼后要回加州，老板已提出让她复职，此事令 Felix 震惊",
-    "span": [
-      11770,
-      11879
-    ],
-    "quote": "“Because it’s temporary. I’m going back to California after the wedding. My boss… He offered me my job back.”"
-  },
-  {
-    "fact": "Felix 请 Juniper 正式做他的婚礼女伴——牵她的手、把慢舞都留给他，Juniper 点头答应",
-    "span": [
-      14833,
-      14881
-    ],
-    "quote": "“Yes. I’ll be your date for the wedding, Felix.”"
-  }
-]
+{
+  "chapter": "ch08",
+  "text_file": "notes/books/novels/the-christmas-cab-by-teagan-hunter/text/ch08_chapter_8.txt",
+  "facts": [
+    {
+      "fact": "Jonah 在卡车上告诉 Felix，Juniper 自十四岁起就暗恋他。",
+      "quote": "She’s had a crush on you since she was fourteen or something.",
+      "span": [
+        3402,
+        3463
+      ]
+    },
+    {
+      "fact": "Felix 听到 Jonah 问他是否要去问 Juniper 做婚礼约会后，答应会去问她。",
+      "quote": "Are you going to ask her to the wedding? Juniper, I mean.",
+      "span": [
+        5066,
+        5123
+      ]
+    },
+    {
+      "fact": "Felix 把拖雪橇放下，解开外套拉链，把 Juniper 拉进怀里抱住她取暖。",
+      "quote": "I drop our sled and unzip my coat, tugging her into my arms without another word.",
+      "span": [
+        10539,
+        10620
+      ]
+    },
+    {
+      "fact": "Juniper 告诉 Felix，她的老板给她提供了原来的工作，她可能会回去。",
+      "quote": "Because it’s temporary. I’m going back to California after the wedding. My boss… He offered me my job back.",
+      "span": [
+        11771,
+        11878
+      ]
+    },
+    {
+      "fact": "Juniper 说她还不确定是否回加州，因为租约还有几个月到期，她想换个节奏。",
+      "quote": "I’m actually not sure,” she finally says. “My lease is up in a few months, and honestly, I could use a change of pace.",
+      "span": [
+        13465,
+        13583
+      ]
+    },
+    {
+      "fact": "Felix 请 Juniper 做他的婚礼约会，正式地当约会对象。",
+      "quote": "Be my date to the wedding. Let me hold your hand and tell you how gorgeous you look. Save all your slow dances for me. Just…be my date.",
+      "span": [
+        14292,
+        14427
+      ]
+    },
+    {
+      "fact": "Juniper 点头答应做 Felix 的婚礼约会。",
+      "quote": "Yes. I’ll be your date for the wedding, Felix.",
+      "span": [
+        14834,
+        14880
+      ]
+    }
+  ],
+  "relations": [
+    "Felix 是 Jonah 的好朋友（my best friend）",
+    "Jonah 是 Juniper 的哥哥，Felix 称他为最好的朋友",
+    "Stella 是 Felix 的妹妹（my sister）",
+    "Crosby 是 Felix 的另一个好朋友（my other best friend）",
+    "Stella 和 Crosby 在伴郎团里有长期矛盾（long-standing feud），从青少年时期开始",
+    "Felix 和 Juniper 是婚礼的伴郎和伴娘（best man and maid of honor）",
+    "Jonah 和 Cindy 明天结婚（getting married tomorrow）"
+  ],
+  "numbers": [
+    "many, many times",
+    "three years now",
+    "fourteen",
+    "days",
+    "a few days",
+    "few months",
+    "Three years",
+    "tomorrow",
+    "one jacket",
+    "at least two",
+    "third time",
+    "several minutes"
+  ]
+}

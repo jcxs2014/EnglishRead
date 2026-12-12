@@ -1,66 +1,90 @@
-[
-  {
-    "fact": "Felix 从碗里摘了一块姜饼面团并放进嘴里",
-    "span": [
-      81,
-      132
-    ],
-    "quote": "plucking a chunk of gingerbread dough from the bowl"
-  },
-  {
-    "fact": "Stella 对妈妈喊 Felix 正在吃所有饼干面团",
-    "span": [
-      186,
-      228
-    ],
-    "quote": "Mom! Felix is eating all the cookie dough!"
-  },
-  {
-    "fact": "Felix 的母亲对 Felix 喊话叫他停止惹妹妹并停止吃她的面团",
-    "span": [
-      331,
-      388
-    ],
-    "quote": "Quit annoying your sister! And stop eating my damn dough!"
-  },
-  {
-    "fact": "Felix 把几美元扔到钢桌上",
-    "span": [
-      687,
-      726
-    ],
-    "quote": "I toss a few bucks onto the steel table"
-  },
-  {
-    "fact": "Felix 自 Wednesday night 送 Juniper 回家后没有见过她",
-    "span": [
-      2162,
-      2220
-    ],
-    "quote": "I haven’t seen her since I walked her home Wednesday night"
-  },
-  {
-    "fact": "Juniper 坐进出租车副驾驶座",
-    "span": [
-      10066,
-      10096
-    ],
-    "quote": "slides into the passenger seat"
-  },
-  {
-    "fact": "Felix 把车停在山顶的小停车场",
-    "span": [
-      11648,
-      11694
-    ],
-    "quote": "I park in the small lot on top of the mountain"
-  },
-  {
-    "fact": "Juniper 把嘴唇贴到 Felix 的嘴唇上",
-    "span": [
-      13864,
-      13892
-    ],
-    "quote": "she presses her lips to mine"
-  }
-]
+{
+  "chapter": 6,
+  "text_file": "text/ch06_chapter_6.txt",
+  "facts": [
+    {
+      "fact": "Felix 从姜饼面团里捏了一块，塞进自己嘴里。",
+      "quote": "“No,” I tell her again, plucking a chunk of gingerbread dough from the bowl and popping it straight into my mouth.",
+      "span": [
+        57,
+        171
+      ]
+    },
+    {
+      "fact": "Felix 从后兜里掏出钱包，把几美元扔在钢桌上。",
+      "quote": "I try not to cringe at the old nickname and shove off the counter, reach into my back pocket, and pull out my wallet. I toss a few bucks onto the steel table, then resume my spot and immediately stick my finger back into the dough.",
+      "span": [
+        569,
+        800
+      ]
+    },
+    {
+      "fact": "Stella 把湿的、沾满面粉的洗碗布扔到 Felix 头上。",
+      "quote": "Stella glares at me, then lobs a disgusting, wet, and flour-covered dishtowel at my head.",
+      "span": [
+        846,
+        935
+      ]
+    },
+    {
+      "fact": "Stella 用手拍开 Felix 伸向面糊的手。",
+      "quote": "She smacks my hand away when I go for another swipe of the delicious batter, and it actually hurts a little when she makes contact, not that I’d tell her that.",
+      "span": [
+        3083,
+        3242
+      ]
+    },
+    {
+      "fact": "Felix 吻了母亲的脸颊。",
+      "quote": "I stop at the coffee machine, pouring myself a big to-go cup of peppermint, then press a kiss to my mother’s cheek.",
+      "span": [
+        6344,
+        6459
+      ]
+    },
+    {
+      "fact": "Juniper 绕过车头，滑进乘客座位。",
+      "quote": "Apparently, Juniper decides it is too, because she rounds the front of the car and slides into the passenger seat.",
+      "span": [
+        9983,
+        10097
+      ]
+    },
+    {
+      "fact": "Juniper 把嘴唇压到 Felix 的嘴唇上。",
+      "quote": "But my words are cut off as she does the last thing I’m expecting her to—she presses her lips to mine.",
+      "span": [
+        13791,
+        13893
+      ]
+    },
+    {
+      "fact": "Juniper 从 Felix 身上滑下来，坐回乘客座位，扣好安全带。",
+      "quote": "But then Juniper slides off me, tucking herself back into the passenger spot, and clicks her seat belt back into place.",
+      "span": [
+        17817,
+        17936
+      ]
+    }
+  ],
+  "relations": [
+    "Stella 是 Felix 的 younger sister",
+    "Ember 是 Felix 的妹妹，正在镇上",
+    "Felix 的母亲经营 Bailey’s Bakeshop",
+    "Crosby Snow 是 Felix 的 one of my best friends，经营 Snow’s Sweets，与 Bailey’s Bakeshop 是竞争关系",
+    "Crosby 的祖母与他一起在 Snow’s Sweets 工作",
+    "Juniper 是 Felix 的 best friend Jonah 的妹妹"
+  ],
+  "numbers": [
+    "ten degrees outside with the wind chill",
+    "another two hours or so",
+    "Wednesday night",
+    "Saturday",
+    "One. Two.",
+    "since I was ten and she was eight",
+    "three years ago",
+    "over a foot of snow",
+    "hundreds of times",
+    "only twice"
+  ]
+}
