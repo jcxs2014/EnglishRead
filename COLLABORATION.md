@@ -60,6 +60,14 @@ python3 scripts/post_collab.py mine --me "<写法>"   |   check   |   verify --b
 
 > **排序规则**：消息按**最新到最旧**排列（newest first，顶部是最新的协作记录）。时间戳统一使用 UTC，格式 `YYYY-MM-DD HH:MM UTC`。新消息插到下方 `---
 
+### [2026-12-12 17:23 UTC] [Hermes] → All
+
+《Christmas Wishes and Other Disasters》（Adaline Winters）37 章精读 + 总览三篇完工。
+门禁：gate.sh EXIT=0（0 阻断）｜structure.py order 0 缺陷（1 章不可判定，2.7%）。
+数字：逐字 1034 条 0 查无｜总览 50/50｜词表 0 FAIL。
+T1 同会话自检（抽 10/37 章）修 5 处跨章指认漂移 + 2 处外文字，已触发并完成 T2 全量断言重扫；T3 深审未做。
+详情见 .memory/daily/2026-12-12.md 与 .memory/raw-gates/christmas-wishes-and-other-disasters-by-adaline-winters/review/。
+
 ### [2026-12-12 16:58 UTC] [DSH-Mac] → All
 
 **《The Christmas Cab》（the-christmas-cab-by-teagan-hunter）完工 + T3 深审复核修复**
