@@ -110,7 +110,7 @@ modified: "2026-12-12"
 **中文理解**：Shikha 澄清它们不吃梦；Sorcellia 的孩子造它们，是为了吃掉噩梦。
 **关键词**：harmless、don’t actually feed on dreams、eat nightmares
 **为什么这样写**：这句把 faunaura 的设定落到实处：不是天上掉下来的怪兽，而是孩子们为了不做噩梦造出来的帮手。harmless 一词安抚了前面穿门那一幕的惊悚感，也让读者明白这类生物的善意。作者在这里第一次让“需求造生物”有了具体的脸。
-**读者视角提示**：回头看序章那头蓝毛鹿：它也是这样被需要造出来的，只是那次的故事更久远。
+**读者视角提示**：回头看序章那头蓝毛鹿：它是否也是被需要造出来的，序章里仍只是 Rahhal 的推测，未被证实。
 
 > **原句 15:** "Her backpack leapt off the chair, hit the floor, bounced and bounced again. Where it landed, it rocked on the spot, wriggling and stretching."
 
