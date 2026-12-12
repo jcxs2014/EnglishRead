@@ -78,7 +78,7 @@ modified: "2026-12-12"
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
 | insidious | 阴险的、不知不觉害人的 | Alan darling, we’ve got to get out of this insidious country. |
-| entr’acte | 幕间休息、间奏 | So our holiday is a kind of entr’acte. |
+| entr’acte | 幕间休息、间奏 | is a kind of entr’acte. |
 | criminological | 犯罪学的 | if you will study the best criminological authorities |
 | supplication | 恳求、哀求 | Duncan stretched out his hands as though in supplication. |
 | preposterous | 荒谬的、荒唐的 | Your suggestion is preposterous! |
@@ -94,7 +94,7 @@ modified: "2026-12-12"
 | stuffed shirt | 自命不凡的守旧派 | there never was such a stuffed shirt as you who ever lived |
 | a bull’s-eye | 正中靶心 | I loosed off blindly, and got a bull’s-eye with the second barrel. |
 | A.R.P. | 防空民防（Air Raid Precautions） | From my holiday. By the college. A.R.P. |
-| entr’acte | 幕间 | a kind of entr’acte |
+| entr’acte | 幕间 | is a kind of entr’acte. |
 | knuckle | 指关节 | Alan could hear the knuckle joints crack as he pressed them. |
 
 ### ⭐ 常用
@@ -103,7 +103,7 @@ modified: "2026-12-12"
 | bagpipes | 风笛 | the noise of bagpipes |
 | rocking chair | 摇椅 | a vision of Elspat swinging back and forth beatifically in a rocking chair |
 | saucer | 茶碟 | The cup rattled and clicked on its saucer. |
-| shotgun | 霰弹枪 | never ran so fast even on the Monday night |
+| shotgun | 霰弹枪 | seen the moonlight on the shotgun |
 | wail | 哀号 | Her voice became a wail. |
 | brief case | 公文包 | He wore a soft hat and carried a brief case. |
 | knuckles | 指关节 | rapping his knuckles on the table |
