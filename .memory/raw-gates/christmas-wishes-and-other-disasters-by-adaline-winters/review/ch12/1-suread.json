@@ -1,0 +1,78 @@
+{
+  "chapter": "ch12",
+  "facts": [
+    {
+      "text": "群里 Barbara 问爬窗挑战，Frank 才知 Luke 是木匠",
+      "anchor": "Barbara Holt: IMPORTANT QUESTION.",
+      "start": 92,
+      "end": 125
+    },
+    {
+      "text": "路上她指左他偏右不减速，争路线；她搬卫星他搬2019开过",
+      "anchor": "Left,” I instructed, pointing at the approaching junction.",
+      "start": 1109,
+      "end": 1167
+    },
+    {
+      "text": "服务站十分变二十分，买软糖牛肉干互拆台；他记得她看雪花球四十分钟",
+      "anchor": "You once spent forty minutes examining snow globes.",
+      "start": 4281,
+      "end": 4332
+    },
+    {
+      "text": "她问陌生女员工允不允许车里吃牛肉干，女说丈夫吃水煮蛋；四包软糖换安静",
+      "anchor": "“My husband eats boiled eggs when we travel.”",
+      "start": 7346,
+      "end": 7391
+    },
+    {
+      "text": "她说要听摇滚抒情，他居然喜欢；法兰绒下欣赏 power ballad",
+      "anchor": "No. It’s…” Surprising.",
+      "start": 9849,
+      "end": 9871
+    },
+    {
+      "text": "车上重写十二心愿各六个，她先开始",
+      "anchor": "The wish list. We could do it now, while we’re stuck in the car. Twelve wishes, six each. You start.",
+      "start": 13165,
+      "end": 13265
+    },
+    {
+      "text": "他愿与所爱者吃圣诞晚餐，她手指停住",
+      "anchor": "Have Christmas dinner with the people I love,” he said.",
+      "start": 14500,
+      "end": 14555
+    },
+    {
+      "text": "她要祖母姜饼配方，他说 Dot 几年前给他，还打趣多出力",
+      "anchor": "Dot gave it to me a few years ago. She said that if I was going to keep turning up for Christmas dinner, I needed to learn how to contribute more than an appetite.",
+      "start": 15806,
+      "end": 15969
+    },
+    {
+      "text": "她最后愿望是找到留下理由，不肯示人；他也保密，quid pro quo",
+      "anchor": "Find a reason to stay.",
+      "start": 20764,
+      "end": 20786
+    },
+    {
+      "text": "到公寓她立规矩；他问睡哪边她说左边他说正好睡右边",
+      "anchor": "Where am I sleeping?",
+      "start": 28205,
+      "end": 28225
+    },
+    {
+      "text": "她威胁闷枕头，他回我也爱你 Bennett；她少女时代一直想听此句",
+      "anchor": "“Love you too, Bennett.”",
+      "start": 28727,
+      "end": 28751
+    }
+  ],
+  "relations": [
+    "Clara 与 Luke 旅途默契升温"
+  ],
+  "numbers": [
+    "十二愿",
+    "二十五天变三十一夜延 line553"
+  ]
+}

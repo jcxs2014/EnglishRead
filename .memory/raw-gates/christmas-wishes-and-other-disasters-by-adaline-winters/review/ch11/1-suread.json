@@ -1,0 +1,83 @@
+{
+  "chapter": "ch11",
+  "facts": [
+    {
+      "text": "群聊 Clara 说要回波士顿，Luke 开车；好友起哄伐木工肯",
+      "anchor": "Clara: No, Luke’s driving.",
+      "start": 459,
+      "end": 485
+    },
+    {
+      "text": "Marjorie 交备用钥匙叮嘱雪将至别耽搁",
+      "anchor": "“Of course, my love,” Majorie replied, clasping the spare key to Hawthorn House in her fist.",
+      "start": 1561,
+      "end": 1653
+    },
+    {
+      "text": "Clara 穿黑紧身裤套他高中毛衣下楼，他心想一半衣服永不洗",
+      "anchor": "She jogged down the stairs, dressed in black leggings and bundled in my Hollywick High sweater.",
+      "start": 2543,
+      "end": 2638
+    },
+    {
+      "text": "车钥匙从木碗消失，只剩硬币纽扣薄荷糖",
+      "anchor": "I reached for the keys in the wooden bowl beside the front door",
+      "start": 3135,
+      "end": 3198
+    },
+    {
+      "text": "众人找后钥匙在水果盘里，他坚称刚查过",
+      "anchor": "Why are your keys in the fruit bowl?",
+      "start": 5595,
+      "end": 5631
+    },
+    {
+      "text": "前门锁可开门打不开；后门、窗亦卡",
+      "anchor": "I reached for the front door, turned the handle, and pulled. Nothing.",
+      "start": 6794,
+      "end": 6863
+    },
+    {
+      "text": "Clara 咬牙说祖母知一人活不下来才留给两人",
+      "anchor": "And I’m beginning to understand why Gran left it to both of us",
+      "start": 7470,
+      "end": 7532
+    },
+    {
+      "text": "Walter 说她又来了；Marjorie 说 Dot 以前遇灯坏电视换台也这么说",
+      "anchor": "“She’s at it again,” he repeated.",
+      "start": 11994,
+      "end": 12027
+    },
+    {
+      "text": "客厅凸窗轻易开，她准备爬窗，他先查看",
+      "anchor": "She crossed to the bay window and released the catch.",
+      "start": 12849,
+      "end": 12902
+    },
+    {
+      "text": "他跨窗台时她夸屁股，说评估牛仔裤完整性",
+      "anchor": "“Your ass looks great from this angle.”",
+      "start": 14004,
+      "end": 14043
+    },
+    {
+      "text": "Barbara 从前门进来问为何爬窗，门此时能开",
+      "anchor": "“Luke?” Barbara called from the hallway.",
+      "start": 14536,
+      "end": 14576
+    },
+    {
+      "text": "Clara 说恨房，Luke 说有性格，她说有人格障碍",
+      "anchor": "I hate this house.",
+      "start": 15346,
+      "end": 15364
+    }
+  ],
+  "relations": [
+    "Hawthorn House 被叙述为有意志"
+  ],
+  "numbers": [
+    "十五分钟"
+  ]
+}
