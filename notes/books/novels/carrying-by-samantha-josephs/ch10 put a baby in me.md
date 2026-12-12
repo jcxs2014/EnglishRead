@@ -32,7 +32,7 @@ modified: "2026-12-12"
 
 **中文理解**：玛莎轻声逗他，格罗弗咯咯笑，发出最漂亮的小颤音。这感觉太对了，对得让她疼。她咒骂残忍的上帝，让一个轻浮女人轻易生出这么纯净、神奇、充满爱的生命，而她自己的身体只产出黏液和粪便。
 **关键词**：coos / trill / feels so right / floozy / mucus and feces
-**为什么这样写**：这是全书最直接的一次悲痛。她咒骂一个自己并不信的上帝，把凯拉叫 floozy，用轻蔑来抵挡嫉妒；最后半句把「纯洁的婴儿」和「黏液与粪便」放在同一个句子里，自我厌弃到了极点。
+**为什么这样写**：这是全书最直接的一次悲痛。她咒骂一个残忍的上帝，把凯拉叫 floozy，用轻蔑来抵挡嫉妒；最后半句把「纯洁的婴儿」和「黏液与粪便」放在同一个句子里，自我厌弃到了极点。
 **读者视角提示**：这一段之后，她所有的刻薄都有了出处；但注意她伤害的是自己，不是凯拉。
 
 > **原句 4:** "Kayla bites her lip like she’s about to say something really bad: “The pregnancy was so easy, I barely showed. The nurse said Grover literally slid out of me. He makes me want baby number two.”"
@@ -42,23 +42,30 @@ modified: "2026-12-12"
 **为什么这样写**：凯拉说的是自己身体的顺利，听在玛莎耳里却是每一项她做不到的事：轻松怀上、轻松生下、身体迅速恢复。凯拉咬唇的动作像是在预告坏消息，结果说出口的却是好消息——这种错位让玛莎的嫉妒无处安放。
 **读者视角提示**：凯拉不知道玛莎的身份，所以这句话不是炫耀，是无知；无知有时比恶意更伤人。
 
-> **原句 5:** "It must be the lack of sleep, because she feels loose, wild, unfiltered: “Put a baby in me.”
+> **原句 5:** "Enid didn’t even bring a bathing suit. She hasn’t had her period yet, but she wears a training bra. She’s already so aware that her body looks different from her friends. Martha wishes she could give the girl the confidence, but she would feel like a total hypocrite, only comfortable with herself after intensive plastic surgery and a Spartan workout routine. It’s hard being a pudgy middle school girl anywhere, but LA must be a particular hell."
+
+**中文理解**：恩迪连泳衣都没带。她还没来月经，却已经戴训练胸罩；她已经很清楚自己的身材和朋友不一样。玛莎希望能给女孩自信，可她觉得自己是个彻头彻尾的伪君子——她自己也是靠密集整形和斯巴达式锻炼才对自己满意。胖胖的初中女生在哪里都难，在洛杉矶尤其像地狱。
+**关键词**：bathing suit / training bra / body looks different / total hypocrite / plastic surgery / particular hell
+**为什么这样写**：这一块把「身体焦虑」从玛莎自己扩展到继女：恩迪已经开始用别人的身体量自己，而玛莎的自信是买来的，所以她没法把自信传给女孩。total hypocrite 是她对自己最准确的一次判断；LA 的「地狱」则把这种焦虑写成环境，而不是个人缺陷。
+**读者视角提示**：注意恩迪还没来月经——她的身体焦虑先于生理发育到来，这正是玛莎最熟悉的那种提前到来的羞耻。
+
+> **原句 6:** "It must be the lack of sleep, because she feels loose, wild, unfiltered: “Put a baby in me.”
 >
 > He thrusts deeply three more times and then grunts. His cock throbs inside her, filling her with his semen. She gasps, about to cum, staring at herself in the mirror."
 
 **中文理解**：大概是缺觉，她觉得自己松脱、狂野、毫无过滤，脱口说出「给我一个孩子」。他又深深顶了三次，闷哼一声，阴茎在她体内跳动，把精液灌进去。她喘着气，快要到了，盯着镜子里的自己。
 **关键词**：lack of sleep / loose, wild, unfiltered / Put a baby in me / filling her / mirror
-**为什么这样写**：这句话是她第一次在床上说真话，也是她身体最不可能执行的请求。精液被写成「填满」，可她体内没有能接住它的器官；越具体的身体描写，越显出这个请求的荒诞。她盯着镜子，是在确认自己仍在扮演那个能被填满的女人。
+**为什么这样写**：这句话是她在床上少有的、未经设计的真话，也是她身体最不可能执行的请求。精液被写成「填满」，可她体内没有能接住它的器官；越具体的身体描写，越显出这个请求的荒诞。她盯着镜子，是在确认自己仍在扮演那个能被填满的女人。
 **读者视角提示**：记住「unfiltered」——她说这话时没有设计；这是她全章唯一一次不算计的表达。
 
-> **原句 6:** "The migraine strikes her head, a brick to the skull. She sees her and Leon intertwined in multiples, the world spinning around her. A beast with a million backs, too many to count."
+> **原句 7:** "The migraine strikes her head, a brick to the skull. She sees her and Leon intertwined in multiples, the world spinning around her. A beast with a million backs, too many to count."
 
 **中文理解**：偏头痛像砖头砸在头骨上。她看见自己和莱昂交缠成许多重影，世界旋转，像一头有百万个背的巨兽，数不清。
 **关键词**：brick to the skull / intertwined in multiples / spinning / million backs
 **为什么这样写**：疼痛在她最想要的那一刻到来，像身体对欲望的惩罚。multiples 和 million backs 延续了上一章车祸时的重影，但这次是性爱中的分裂，怪物感更强；她的身体不再只是失灵，而是变成了她认不出的东西。
 **读者视角提示**：这是本书第一次把「身体反叛」和「性」放在同一个画面里；记住这个组合，后面还会回来。
 
-> **原句 7:** "She nods. He grabs her arms, helping her stand. In only her panties, she sees herself in the mirror, mascara smudged. She looks down to find her once-pink sundress now soaked to a red, swimming in the toilet bowl."
+> **原句 8:** "She nods. He grabs her arms, helping her stand. In only her panties, she sees herself in the mirror, mascara smudged. She looks down to find her once-pink sundress now soaked to a red, swimming in the toilet bowl."
 
 **中文理解**：她点头。他抓住她的手臂扶她站起来。她只穿着内裤，在镜子里看见自己，睫毛膏糊了。她低头发现原本粉色的太阳裙湿成深红，漂在马桶里。
 **关键词**：only her panties / mascara smudged / once-pink sundress / soaked to a red / toilet bowl
