@@ -41,7 +41,7 @@ modified: "2026-12-12"
 
 > **原句 3:** "Kash really wasn’t pressuring me to sing a duet."
 
-**中文理解**：Kash 真的没有 pressuring 她去唱 duet。
+**中文理解**：卡什真的没有逼她去唱二重唱。
 
 **关键词**：really wasn’t pressuring
 
