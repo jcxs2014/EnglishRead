@@ -1,0 +1,55 @@
+{
+ "book": "the-chaperones-by-amy-meyerson",
+ "chapter": "ch34",
+ "text": "notes/books/mystery-thriller/the-chaperones-by-amy-meyerson/text/ch34_emmy_the_park_ranger.txt",
+ "facts": [
+  {
+   "fact": "Emmy 说岛上没有正式工时，职责一般在晚饭时结束；她做最后一轮巡查，确保营员返回并知道如何使用营灶",
+   "anchor": "our responsibilities generally end with dinner",
+   "start": 92,
+   "end": 138
+  },
+  {
+   "fact": "Raymond 在厨房搅大锅汤，说半小时就能好；Emmy 说自己累了、要回小屋吃冷冻意面，但 Raymond 笑说她改主意可开车来端一碗带回去",
+   "anchor": "Soup will be ready in a half hour",
+   "start": 448,
+   "end": 481
+  },
+  {
+   "fact": "家长聚处已堆起酒瓶和啤酒罐，美术老师在桉树旁带一圈孩子，并用眼神向 Emmy 保证会看顾所有人，Emmy 低头无声致谢",
+   "anchor": "the art teacher sits on the ground with a circle of children",
+   "start": 2122,
+   "end": 2182
+  },
+  {
+   "fact": "Emmy 巡到第十一号营位，见 John Smith 蹲在蓝色帐篷后，随后才明白那是唯一能挡风用灶的位置",
+   "anchor": "John Smith is crouched behind his blue tent",
+   "start": 2790,
+   "end": 2833
+  },
+  {
+   "fact": "Emmy 离开后自认 John Smith 只是怪人，她的经验是有魅力型比粗鲁的独行者更危险，而这个人只想独处，于是她放他一个人",
+   "anchor": "it’s the charismatic types, not the rude loners, who are the greatest threat",
+   "start": 3411,
+   "end": 3487
+  },
+  {
+   "fact": "几周前在床上，Joaquin 一边梳 Emmy 的头发一边低语有人一定严重伤过她；Emmy 先惊吓、后难过，认定自己的伤疤藏不住，也认定不会让自己爱这个温柔安全的男人",
+   "anchor": "Someone must have really hurt you",
+   "start": 5040,
+   "end": 5073
+  },
+  {
+   "fact": "Emmy 对 Joaquin 说到明早营员不再是自己的问题是假话；她每晚锁枪并关掉随身摄录机与电台，却没有忘记自己仍在岗、是岛上唯一的急救员",
+   "anchor": "I’m the only EMT on the island",
+   "start": 6074,
+   "end": 6104
+  },
+  {
+   "fact": "Emmy 回小屋锁枪、给随身摄录机充电，在门廊吃加热食品看晚光散尽；即将到来的暴风雨使接下来二十四小时岛上无人能援",
+   "anchor": "for the next twenty-four hours, we are entirely alone",
+   "start": 8001,
+   "end": 8054
+  }
+ ]
+}
