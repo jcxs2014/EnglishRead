@@ -17,7 +17,7 @@ modified: "2026-12-12"
 
 > **原句 1:** "The oil-clumped kitty litter and glass ping against the sides of the trashcan as I dump it inside."
 
-**中文理解**：沾油的 kitty litter 与碎玻璃在她倒入 trashcan 时叮当作响。
+**中文理解**：沾了油的猫砂与碎玻璃被她倒进垃圾桶时叮当作响。
 
 **关键词**：oil-clumped kitty litter / trashcan / dump it inside
 
