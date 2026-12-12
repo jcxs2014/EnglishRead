@@ -1,0 +1,55 @@
+{
+  "book": "carrying-by-samantha-josephs",
+  "chapter": "ch11",
+  "text": "notes/books/novels/carrying-by-samantha-josephs/text/ch11_chapter_11.txt",
+  "facts": [
+    {
+      "fact": "玛莎因泳池派对上的偏头痛提前离场，穿着克里斯汀的旧T恤和运动裤回家，其他妈妈因此更确信她酗酒嗑药。",
+      "anchor": "She had to leave the party early in Christine’s old t-shirt and sweatpants.",
+      "start": 118,
+      "end": 193
+    },
+    {
+      "fact": "莱昂不许她开车，她只好和恩迪德一起叫Uber上学；她清楚这笔开销迟早会超过自己对他的价值。",
+      "anchor": "She goes with Enid in Ubers to school. A total waste of money, but Leon will take no risks with her driving.",
+      "start": 423,
+      "end": 531
+    },
+    {
+      "fact": "医生开的药压不住偏头痛与视力模糊，舒马曲坦（Sumatriptan）也无效，她开始怀疑医生无能。",
+      "anchor": "Sumatriptan doesn’t work.",
+      "start": 1574,
+      "end": 1599
+    },
+    {
+      "fact": "她在与克里斯汀上Power Sculpt课时，于战士二式动作中突发偏头痛，看到瑜伽垫重影，只能趴成婴儿式直到下课。",
+      "anchor": "The migraine strikes her in Warrior Two, her knees at a ninety-degree angle and her arms spread apart.",
+      "start": 873,
+      "end": 975
+    },
+    {
+      "fact": "她在做晚饭时偏头痛发作，烤焦了 grilled cheese 三明治，此后全家改叫外卖；她尝一口外卖肋排仍只尝到腐味。",
+      "anchor": "She burns the grilled cheese.",
+      "start": 2092,
+      "end": 2121
+    },
+    {
+      "fact": "婆婆艾米在冰箱里翻出灰绿长霉的猪排，当场训斥玛莎；玛莎拿着腐肉在垃圾桶上方迟疑，觉得自己和这块肉一样已经腐坏。",
+      "anchor": "Martha finds her health inspector in the kitchen, jaw agape, face furrowed in disgust, holding a package of pork chops, mottled with gray and green, little white tufts of mold.",
+      "start": 3861,
+      "end": 4037
+    },
+    {
+      "fact": "玛莎与莱昂签过婚前协议，莱昂称是律师为保护恩迪德而要求；这意味着若被离婚她拿不到他的财产。",
+      "anchor": "They signed a prenup. Leon said it was what his lawyers told him to do to protect Enid.",
+      "start": 8268,
+      "end": 8355
+    },
+    {
+      "fact": "十月第一个周二，她遭遇迄今最剧烈的头痛，瘫在积灰的硬木地板上；多年未出现的自杀念头重新找上门。",
+      "anchor": "One the first Tuesday in October, a headache shatters through her skull in the middle of the day, the worst she’s felt thus far.",
+      "start": 9291,
+      "end": 9419
+    }
+  ]
+}
