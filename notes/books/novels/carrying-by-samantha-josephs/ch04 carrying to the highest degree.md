@@ -84,7 +84,7 @@ modified: "2026-12-12"
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
 | cackles | 咯咯大笑、尖声笑 | Girl, I fucking sold it!” she cackles. |
-| relents | 让步、松口 | Roger relents. “Tell Leon it was a complete miscarriage. |
+| relents | 让步、松口 | Tell Leon it was a complete miscarriage. |
 | infertile | 不孕的 | And if I said I was infertile this whole time, he would get rid of me. |
 | scheme | 计谋、算计 | Roger sighs. He does not approve of her schemes. |
 | disapproval | 不赞成、不满 | Roger doesn’t even try to hide the disapproval in his voice: “How did Leon take it?” |
