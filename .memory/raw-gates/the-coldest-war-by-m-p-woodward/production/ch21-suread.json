@@ -1,0 +1,67 @@
+{
+ "book": "the-coldest-war-by-m-p-woodward",
+ "chapter": "ch21",
+ "text": "notes/books/novels/the-coldest-war-by-m-p-woodward/text/ch21_chapter_19.txt",
+ "facts": [
+  {
+   "fact": "安理会上俄大使开场主张：美英挪潜艇在其专属经济区活动侵犯主权，主权包括水面、其上到 Kármán 线的空气、其下到海床与矿物的水柱。",
+   "anchor": "the sovereignty of which, as we all know, includes not only the surface, but the air above it to the Kármán line and the column of water below it that extends to the seabed and the minerals farther down.",
+   "start": 1777,
+   "end": 1980
+  },
+  {
+   "fact": "俄方指控美军在挪威芬兰本土驻扎、建营房、计划入侵，距圣彼得堡很近。",
+   "anchor": "we see that American troops are basing themselves directly on Norwegian and Finnish soil, building up garrisons, planning invasions of Russia, close to our second largest city, St. Petersburg.",
+   "start": 3238,
+   "end": 3430
+  },
+  {
+   "fact": "Jeff 耳麦问询时 Ngo 按 OPLAN 8050 交底：真增援会激活联合部队指挥部、第二海军远征队北上、第十一空降师飞挪威、首要任务夺 Svalbard——但现在只有一个骑兵营。",
+   "anchor": "We would activate a NATO Joint Force Command structure. The Second Marine Expeditionary Force would surge north from North Carolina. The Eleventh Airborne would fly into Norway from Alaska. A primary mission would be to take the Svalbard Islands.",
+   "start": 3940,
+   "end": 4186
+  },
+  {
+   "fact": "Katie 向 Ngo 解释：UNCLOS 1994 年签，美国没签，因为它自己执法。",
+   "anchor": "UNCLOS is a treaty governing freedom of the seas, signed in 1994. The U.S., as the actual guarantor of the free seas, hasn’t signed it.",
+   "start": 5187,
+   "end": 5322
+  },
+  {
+   "fact": "俄方动议宣称：海底地质抬升赋予主权，北纬八十度以北、Franz Josef Land 到西伯利亚东端是其主权经济排他区，立即撤出 Svalbard 附近全部力量。",
+   "anchor": "we declare the sovereign economic exclusion zone north of the eightieth parallel from Franz Josef Land in the west to the tip of Siberia in the east.",
+   "start": 7363,
+   "end": 7512
+  },
+  {
+   "fact": "表决：美法英三票反对，中国支持，轮值十国里九国跟俄方站在一起。",
+   "anchor": "There were three nays from the United States, France, and the United Kingdom. The People’s Republic of China supported it. Nine out of the ten countries in the rotating Security Council body also voted with the Russians.",
+   "start": 7584,
+   "end": 7804
+  },
+  {
+   "fact": "Pike 反驳 geological shifts 自动授予主权是 creative sea lawyering，国际法不是扑克牌局。",
+   "anchor": "That’s creative sea lawyering, I’ll give you that. But international law doesn’t work like a poker game, where you draw a lucky card and claim half the pot.",
+   "start": 8481,
+   "end": 8637
+  },
+  {
+   "fact": "Pike 把俄方动议定性为 dressed up as science 的资源攫取，像中国在南海造堡垒。",
+   "anchor": "a resource grab dressed up as science. You’re trying to do to the Arctic what China did to the South China Sea—build a fortress on a sandbar and call it sovereign soil.",
+   "start": 9016,
+   "end": 9184
+  },
+  {
+   "fact": "白宫椭圆办公室小餐厅里 Adler 对 Ryan 说：俄联邦刚刚把半个北冰洋划成主权领土。",
+   "anchor": "The Russian Federation has just claimed more than half the Arctic Ocean as sovereign territory.",
+   "start": 9963,
+   "end": 10058
+  },
+  {
+   "fact": "Adler 判断这不是虚张声势，是铺垫法理，并建议阿拉斯加部队保持高度戒备。",
+   "anchor": "They’re setting groundwork, not bluffing. I’d keep our Alaska units at a high state of readiness—just in case they decide to ‘enforce’ this sovereignty claim with boots on the ice.",
+   "start": 10848,
+   "end": 11028
+  }
+ ]
+}
