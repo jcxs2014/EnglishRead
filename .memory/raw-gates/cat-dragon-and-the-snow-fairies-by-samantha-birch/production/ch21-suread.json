@@ -1,0 +1,55 @@
+{
+ "book": "cat-dragon-and-the-snow-fairies-by-samantha-birch",
+ "chapter": "ch21",
+ "text": "notes/books/novels/cat-dragon-and-the-snow-fairies-by-samantha-birch/text/ch21_chapter_20.txt",
+ "facts": [
+  {
+   "fact": "Aloysia 在树枝墙的 cramped round room 里醒来，屋顶是 thatched roof",
+   "anchor": "Aloysia came to in a cramped round room, its walls made of tree branches",
+   "start": 54,
+   "end": 126
+  },
+  {
+   "fact": "tokens 是多年前由一位 dear friend 为 witch craft 的，不是 witch 本人 handiwork",
+   "anchor": "These tokens were crafted for me by a dear friend, many years ago",
+   "start": 4249,
+   "end": 4314
+  },
+  {
+   "fact": "Aloysia 对 Lán 说他又服了她的一片 lozenges",
+   "anchor": "He took another one of your lozenges",
+   "start": 6342,
+   "end": 6378
+  },
+  {
+   "fact": "Banning 说她请 Maya Kamal 把众人带来这里，而不是让 watch 把众人押走",
+   "anchor": "I asked Maya Kamal to bring you here instead of letting the watch cart you off",
+   "start": 9955,
+   "end": 10033
+  },
+  {
+   "fact": "Maya tenderly 捧着 Banning 的脸，Aloysia 能看见她眼里的 affection",
+   "anchor": "cupping Banning’s face tenderly; Aloysia could see the affection in her eyes",
+   "start": 11778,
+   "end": 11854
+  },
+  {
+   "fact": "Maya 说她说不出他是什么，因为她自己也不知道",
+   "anchor": "I cannot tell you what he is, for I do not know myself",
+   "start": 13362,
+   "end": 13416
+  },
+  {
+   "fact": "Maya 给出检验法：在 dark of night 把 cat in question 的 fur 逆着 grain stroking",
+   "anchor": "In the dark of night, stroke the cat in question’s fur against the grain",
+   "start": 16992,
+   "end": 17064
+  },
+  {
+   "fact": "Aloysia 抱住他，mumbled 说她本不该怀疑他",
+   "anchor": "I never should have doubted you",
+   "start": 17923,
+   "end": 17954
+  }
+ ]
+}
