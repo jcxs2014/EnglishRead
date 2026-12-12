@@ -1,0 +1,73 @@
+{
+ "book": "a-classic-case-of-murder-by-daryl-wood-gerber",
+ "chapter": "ch04",
+ "text": "notes/books/mystery-thriller/a-classic-case-of-murder-by-daryl-wood-gerber/text/ch04_chapter_3.txt",
+ "facts": [
+  {
+   "fact": "Helga 拿来扫帚簸箕清理 Pippa 撞翻的茶具，低声安抚侄女。",
+   "anchor": "Helga hurried out of the room and returned with a broom and dustpan.",
+   "start": 369,
+   "end": 437
+  },
+  {
+   "fact": "Lillian 有服装店 Puttin’ on the Glitz，六点带服装来。",
+   "anchor": "Lillian Bellingham owned a fabulous dress shop named Puttin’ on the Glitz.",
+   "start": 1240,
+   "end": 1314
+  },
+  {
+   "fact": "Allie 与 Zach Armstrong 认识不久、进展慢，他是 Bramblewood 警局 detective，妻子死于 COPD。",
+   "anchor": "We hadn’t known each other long, and we were taking our relationship slowly",
+   "start": 2603,
+   "end": 2678
+  },
+  {
+   "fact": "Scroggie 声称祖先启发 Dickens 取名 Scrooge，Tegan 以 scrouge 词源反驳。",
+   "anchor": "Scroggie leaned in but didn’t lower his voice. “Some say it was my ancestor who inspired Dickens to come up with the name Scrooge.”",
+   "start": 3999,
+   "end": 4130
+  },
+  {
+   "fact": "Tegan 买了 airtight 玻璃展盒放在 pedestal 上，guard 坐在旁边。",
+   "anchor": "I purchased a glass showbox. It’s airtight.",
+   "start": 4723,
+   "end": 4766
+  },
+  {
+   "fact": "Allie 担心 guard 去洗手间时无人替班，Noeline 有无后备计划。",
+   "anchor": "Except when taking a bathroom break, I mused. Did Noeline have a backup plan in that instance?",
+   "start": 4989,
+   "end": 5083
+  },
+  {
+   "fact": "Scroggie 说看重 sentimental value 不看重数字估值。",
+   "anchor": "“It’s not the number that matters to me, man.” Scroggie placed a hand over his heart. “It’s the sentimental value.”",
+   "start": 6091,
+   "end": 6206
+  },
+  {
+   "fact": "检查入住时方脸男人质问 Freddy 是否操纵 staycation。",
+   "anchor": "Did you game the system? Did you stack the odds against the other employees? Did your uncle play favorites?",
+   "start": 12573,
+   "end": 12680
+  },
+  {
+   "fact": "Ozzie 说 Freddy 讨好 Scroggie，并指其 rigged staycation。",
+   "anchor": "He’s only showing interest in the novella because he’s vying for Uncle Scroggie’s affection.",
+   "start": 18157,
+   "end": 18249
+  },
+  {
+   "fact": "Ozzie 称自己查过 novella 确有价值，提醒 inn 买足够保险。",
+   "anchor": "It’s got value all right. I checked.",
+   "start": 19843,
+   "end": 19879
+  },
+  {
+   "fact": "Tegan 说若这是谋杀小说开头，Ozzie 会是受害者。",
+   "anchor": "“If this was the beginning of a murder mystery, he would wind up the victim.”",
+   "start": 20300,
+   "end": 20377
+  }
+ ]
+}
