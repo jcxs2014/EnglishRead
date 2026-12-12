@@ -40,7 +40,7 @@ modified: "2026-12-12"
 **中文理解**：连她父母也只一年给她写一次信。几天前她收到那份冬节通讯——他们发给所有亲戚的那一封，从她被毁的小屋转寄来的。送信的是一只罕见的金鸽，她就靠这个知道他们一定在 Valrissia。
 **关键词**：once a year、all their relatives、a rare golden pigeon、Valrissia
 **为什么这样写**：这一段把「孤独」具体成三件事：一年一信、群发亲属、信要转寄。作者没有写她受了伤，只写她能从鸽子的颜色推断出父母在哪，说明这家人之间的了解薄到只能靠邮差猜。rerouted from her ruined cottage 更是一个小小的刺：那封信是从她已经毁掉的家里转发过来的。
-**读者视角提示**：她至今没告诉父母房子的事；这条线后面是否还要处理，值得留意。
+**读者视角提示**：这封通讯是寄到她那间已毁的小屋再转寄到她手里的；她与父母的联系只剩每年一封群发给亲戚的通讯。
 
 > **原句 5:** "‘You want to come to Sorcellia?’ Her voice was higher than usual. It actually squeaked at the end. So much for acting casual. ‘What about the watch?’ she blurted, shrugging and avoiding eye contact. Feigning disinterest made her feel like the sulky teenager she’d never been."
 
@@ -82,14 +82,14 @@ modified: "2026-12-12"
 **中文理解**：「现在是冬节，也就意味着那边正过『Sinemagia』——没有魔法的季节。」此外，Aloysia 还没遇到过 Lán 说不出的一种语言。
 **关键词**：wintertide、Sinemagia、the season without magic
 **为什么这样写**：Sorcellia 偏偏在冬天没有魔法，这层设定把「出发」变成了一个笑话：一群靠魔法生活的人，要去的是一块魔法休止的地方。最后一句补上 Lán 的能力，顺带为后面她替大家开口、听声音、找路埋下伏笔。作者用大气和幽默把这条设定轻轻带过，读者不会觉得被灌了一课。
-**读者视角提示**：这个「无魔法季」很可能就是下一章真正的难关；先别当它是闲笔。
+**读者视角提示**：这个「无魔法季」先记住；它在 Sorcellia 究竟如何发作，本章不下结论，先别把它当闲笔。
 
 > **原句 11:** "‘They’re called “faunaura”,’ she went on, shouldering her pack again and moving off. ‘Powerful magical creatures that are created from the needs of the Sorcellian people.’ ‘Created from them?’ Aloysia pulled a face. ‘How?’"
 
 **中文理解**：「它们叫 faunaura，」她背上包继续走，「是强大的魔法生物，由 Sorcellian 人的需要创造出来。」「由他们的需要创造？」Aloysia 做了个鬼脸，「怎么造？」
 **关键词**：faunaura、created from the needs、pulled a face
 **为什么这样写**：序章里 Rahhal 写过 faunaura，这里终于有人说明它是什么：由人的需要生出来的生物。作者让 Aloysia 做了个鬼脸，这个反应同读者一样——「需要」这个词太抽象，不能回答「长什么样」。她追问的那句「怎么造？」把读者想问的也问了：只是一个词，还远远不够。
-**读者视角提示**：序章里那头蓝毛鹿，正属于这一类；等你看完本章对 faunaura 的说明，可以回头再读一遍序章。
+**读者视角提示**：序章那头蓝毛鹿被 Rahhal 猜测属于这一类——注意那仍是她的推测，未被证实；等你看完本章对 faunaura 的说明，可以回头再读一遍序章。
 
 > **原句 12:** "When Aloysia did, her blood ran cold. ‘Hagwort,’ she breathed, dread in her voice. ‘No kidding?’ Lán said beside her, and she took an involuntary step back."
 
@@ -109,7 +109,7 @@ modified: "2026-12-12"
 
 **中文理解**：近一个世纪没人把 hagwort 挂在门口了。它对魔法者从来没有真正的力量，可它的象征意思再清楚不过：Aloysia 这样的人不受欢迎，而且是在她自己的家乡。
 **关键词**：almost a century、never had any real power、weren’t welcome、in their own home
-**为什么这样写**：这一句把整章的情绪收束在一件没有魔法作用的草上：它伤不了人，可它说明了一件更伤人的事。作者用「整整一个世纪」强调这种态度已经消失过，如今又回来了，于是那株草成了倒退的证据。最后半句「在他们自己的家里」只有七个单词，却把地点和身份对调了。
+**为什么这样写**：这一句把整章的情绪收束在一件没有魔法作用的草上：它伤不了人，可它说明了一件更伤人的事。作者用「整整一个世纪」强调这种态度已经消失过，如今又回来了，于是那株草成了倒退的证据。最后半句「在他们自己的家里」只有四个单词，却把地点和身份对调了。
 **读者视角提示**：这一句没有写谁挂的、为什么挂；作者刻意不解释，读者只能感到那种无名的、日常的排斥。
 
 > **原句 15:** "Aloysia felt the need to get out of Tangleroot more than ever."
