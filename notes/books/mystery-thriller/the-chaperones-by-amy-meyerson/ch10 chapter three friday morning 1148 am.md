@@ -32,14 +32,14 @@ modified: "2026-12-12"
 > **原句 3:** "I need to talk to Cassie. I don’t have any experience with this sort of situation. … He teases me endlessly, and I pretend to get offended by it, but our relationship is at a place where it’s easy to keep the small promises we make to each other."
 
 - **中文理解**：我需要和 Cassie 谈谈。我没有处理这类情况的经验。……他总是没完没了地逗我，我假装被逗得生气，但我们的关系已经到了能轻松守住彼此小承诺的地步。
-- **关键词**：talk to Cassie——和 Cassie 谈；experience with this sort of situation——处理这类情况的经验；teases me endlessly——没完没了地逗我；get offended——假装生气；small promises——小承诺
+- **关键词**：need——需要；experience with this sort of situation——处理这类情况的经验；teases me endlessly——没完没了地逗我；get offended——假装生气；small promises——小承诺
 - **为什么这样写**：谈话的必要性先被说清，紧接着就承认没有处理经验，说明她找 Cassie 谈不是因为有把握，而是因为这件事已经绕不开；后半段转到他逗她、她假装生气，写出两人关系里轻松的一面，与前面没有经验的紧张形成对照。
 - **读者视角提示**：先分开两层：和 Cassie 谈是她要做的事，没有经验是她的短板；他逗她则是她熟悉的关系样子。不要把后半段的轻松读成她已经准备好谈前半段的事，因为原文只写了轻松相处，没有写她准备好了。这块里逗她的人只以代词出现，回原文前文才知道是谁。
 
 > **原句 4:** "A tent is already set up beside him, and Cassie fans out the fabric square of another, which I assume is the one that belongs to me and Javi. The blood rushes to my head as Cassie’s eyes find me across the open field and she smiles, eager for me to join them."
 
 - **中文理解**：一顶帐篷已经在旁边搭好，Cassie 展开另一顶帐篷的布面，我猜那是我和 Javi 的那顶。Cassie 的目光穿过空地找到我，她笑着，急切地盼我过去。
-- **关键词**：already set up——已经搭好；fans out——展开；I assume——我猜；belongs to me and Javi——属于我和 Javi；eager for me to join them——急切地盼我加入他们
+- **关键词**：already set up——已经搭好；fans out——展开；I assume——我猜；smiles——微笑；eager for me to join them——急切地盼我加入他们
 - **为什么这样写**：先写一顶已搭好、一顶正在展开，用两个状态显示这处位置已有人在打理；随后 Cassie 的目光和笑意越过空地落到叙述者身上，把欢迎写成对方主动迎接，而不是叙述者自己找位置。
 - **读者视角提示**：记住哪顶帐篷属于谁在引语里只是叙述者的猜测，原文把这层猜测标了出来，不要当成已经确认的分配。能确认的只有两点：旁边一顶已搭好，Cassie 笑着盼她过去。
 
@@ -53,7 +53,7 @@ modified: "2026-12-12"
 > **原句 6:** "Yet, as I watch Cassie with my son, how she bops him on the head with the inflated pillow, I know it comes from Cassie. For the first time, I realize there’s something about Cassie I don’t trust. That I’ve never really trusted her, not completely."
 
 - **中文理解**：我看着 Cassie 和我儿子在一起，她用充气的枕头轻轻敲他的头，我认定那件事来自 Cassie。第一次，我意识到 Cassie 身上有让我不信任的东西。我对她的信任从来没有完全过。
-- **关键词**：with my son——和我儿子在一起；inflated pillow——充气的枕头；comes from Cassie——来自 Cassie；something about Cassie I don’t trust——Cassie 身上有让我不信任的东西；not completely——不完全
+- **关键词**：with my son——和我儿子在一起；inflated pillow——充气的枕头；comes from Cassie——来自 Cassie；trust——信任；not completely——不完全
 - **为什么这样写**：前半写 Cassie 用枕头敲孩子头这个亲昵动作，后半立刻落到不信任的判断，亲昵和不信任贴在一起出现；而且叙述者写的是自己第一次意识到，又补一句从来没有完全信任过，在引语里这是她内心的判断，没有写成她对 Cassie 说出口的台词。
 - **读者视角提示**：记住这块能确认的是叙述者自己的不信任感，至于她认定的那件事在引语里只用一个代词带过，没有在这里明说是什么。不要把她的认定直接读成原文已经证实的结论。
 
