@@ -16,7 +16,7 @@ modified: "2026-12-12"
 
 > **原句 1:** "It took me two seconds to realize what that would mean—seeing her. Juniper Frost, Jonah’s younger sister. … The same one I haven’t seen in three years after she kissed me out of the blue."
 **中文理解**：两秒之内，叙述者就反应过来：Jonah 的婚礼意味着要见到 Juniper Frost。她是 Jonah 的妹妹，是他从小一起长大的女孩，如今已经长成女人；三年前她突然吻了他，此后他再没见过她。
-**关键词**：two seconds; Juniper Frost; younger sister; grew up; full-blown woman; haven’t seen in three years; kissed me out of the blue
+**关键词**：two seconds; Juniper Frost; younger sister; haven’t seen in three years; kissed me out of the blue
 **为什么这样写**：写法是先给反应时间，再层层报身份：两秒后先点名 Juniper Frost，再用妹妹、从小一起长大、成年女人三层把她从熟人推到无法回避的人，最后才落到那次突然的吻与三年未见。因果顺序很紧：不是先讲旧事，而是先让读者看到他为什么在婚礼消息一来就先想到她。
 **读者视角提示**：留意“out of the blue”：这里只给出突然发生的事实，没有解释她当时为何吻他。这个缺口要到后面的回忆才补上，前三年的缺席感先由“三年未见”撑住。
 

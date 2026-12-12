@@ -14,7 +14,7 @@ modified: "2026-12-12"
 
 ## 精读
 
-> **原句 1:** "c2B 1 JUNIPER “We are terminating your position, effective immediately.” Those aren’t the words you want to hear a week and some change before Christmas. In fact, those aren’t words you want to hear at all, even if they rescue you from a job you’ve come to loathe, a job that was sucking away your very soul in sunny Southern California."
+> **原句 1:** "“We are terminating your position, effective immediately.” Those aren’t the words you want to hear a week and some change before Christmas. In fact, those aren’t words you want to hear at all, even if they rescue you from a job you’ve come to loathe, a job that was sucking away your very soul in sunny Southern California."
 **中文理解**：公司以终止职位的方式当场解雇叙述者，时间点卡在圣诞前一周多；这话最难听，却又把她从一份吸干灵魂的工作里救出来。
 **关键词**：terminating your position; effective immediately; a week and some change; loathe; sucking away
 **为什么这样写**：开头先甩出公司原话，再用第二人称把读者拽进来：先给难听程度，再给时间压力，最后才说这份工作本身也让人厌恶。顺序是先疼、再急、后解脱，三拍把失业这件事的复杂心情一次交代完。
@@ -52,7 +52,7 @@ modified: "2026-12-12"
 
 > **原句 7:** "I sigh, tapping on the Uber icon on my phone and mentally preparing myself for the giant fare I’m about to rack up when I hear it—the unmistakable sound of “Jingle Bell Rock.” I whip my head up just as the Christmas Cab comes roaring to a stop, barely missing the curb in front of me in Blitz’s haste."
 **中文理解**：她在手机上点开 Uber，正为即将付出的巨额车费做心理准备时，圣诞歌曲响起，Christmas Cab 咆哮着刹在路边，差点撞上路缘，司机 Blitz 的冲劲吓得她倒退一步。
-**关键词**：Uber icon; Jingle Bell Rock; Christmas Cab; roaring to a stop; gasp
+**关键词**：Uber icon; Jingle Bell Rock; Christmas Cab; roaring to a stop
 **为什么这样写**：先写最坏打算（打 Uber 付天价），再用声音先到、车后到制造反转；一句差点撞上路缘，把这个小镇的热情写成近乎莽撞的登场方式。
 **读者视角提示**：这辆车的名字出现得很晚才算正式认领：前面叙述者一直拿它当负担，此刻车声先到，等于小镇用最吵的方式把人接住。
 
