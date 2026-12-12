@@ -1,0 +1,67 @@
+{
+ "book": "the-case-of-the-constant-suicides-by-john-dickson-carr",
+ "chapter": "ch04",
+ "text": "notes/books/mystery-thriller/the-case-of-the-constant-suicides-by-john-dickson-carr/text/ch04_chapter_4.txt",
+ "facts": [
+  {
+   "fact": "司机的正职是开灵车，他把送葬说得颇为得意",
+   "anchor": "His usual work, he said, was driving a hearse.",
+   "start": 1412,
+   "end": 1458
+  },
+  {
+   "fact": "指南书说 Shira 的圆塔高六十二英尺",
+   "anchor": "This tower, sixty-two feet high",
+   "start": 4103,
+   "end": 4134
+  },
+  {
+   "fact": "传说 1692 年 Glencoe 屠杀后，Ian Campbell 从塔顶窗跳下自尽",
+   "anchor": "Ian Campbell, a soldier in the troop of Campbell of Glenlyon, was so embittered by remorse that he committed suicide by leaping from the topmost window of the tower",
+   "start": 5961,
+   "end": 6125
+  },
+  {
+   "fact": "塔朝湖的一面只有一扇窗",
+   "anchor": "On the side facing the loch it appeared to have only one window.",
+   "start": 10914,
+   "end": 10978
+  },
+  {
+   "fact": "Swan 自称是应 Elspat Campbell 小姐之邀而来",
+   "anchor": "at the request of Miss Elspat Campbell",
+   "start": 13397,
+   "end": 13435
+  },
+  {
+   "fact": "Kathryn 意识到 Swan 是记者",
+   "anchor": "You’re not a reporter?",
+   "start": 14164,
+   "end": 14186
+  },
+  {
+   "fact": "Colin 说 Elspat 做了 Angus 四十年的情妇，如今有习惯法妻子的身份",
+   "anchor": "in spite of being Angus’s mistress for forty years",
+   "start": 15473,
+   "end": 15523
+  },
+  {
+   "fact": "Colin 交底：他杀或意外，他与 Elspat 继承；自杀则一无所有",
+   "anchor": "If Angus was murdered, by Alec Forbes or anybody else, or if he fell out of that window by accident, then Elspat and I are rich.",
+   "start": 16188,
+   "end": 16316
+  },
+  {
+   "fact": "司机昨天载过 Colin Campbell 去 Shira",
+   "anchor": "I drove one of ’em yesterday",
+   "start": 2732,
+   "end": 2760
+  },
+  {
+   "fact": "司机一听葬礼就问是不是 Shira 的老 Campbell",
+   "anchor": "That’d be auld Campbell of Shira",
+   "start": 2292,
+   "end": 2324
+  }
+ ]
+}
