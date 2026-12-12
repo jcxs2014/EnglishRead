@@ -11,9 +11,9 @@
 | 章 | 词数 | 节标题（text/ 首题） | 状态 | commit |
 |---|---|---|---|---|
 | ch01 | 1328 | That night, 2:03 a.m. | 试产完工（4 块，chapter.sh rc=0） | a70034472 |
-| ch02 | 1351 | Chapter One: Friday Morning, 7:00 a.m., nineteen hours earlier | 待写 | |
-| ch03 | 1811 | Sofía, the single mom | 待写 | |
-| ch04 | 3475 | Charles, the stay-at-home dad | 待写 | |
+| ch02 | 1351 | Chapter One: Friday Morning, 7:00 a.m., nineteen hours earlier | 完工（4 块，chapter.sh rc=0） | 47df70940 |
+| ch03 | 1811 | Sofía, the single mom | 完工（6 块，chapter.sh rc=0） | 3f352418b |
+| ch04 | 3475 | Charles, the stay-at-home dad | 完工（6 块，chapter.sh rc=0） | ea1ca30c0 |
 | ch05 | 3321 | Mona, the PTA mom | 待写 | |
 | ch06 | 3108 | Emmy, the park ranger | 待写 | |
 | ch07 | 638 | That night, 2:17 a.m. | 待写 | |
