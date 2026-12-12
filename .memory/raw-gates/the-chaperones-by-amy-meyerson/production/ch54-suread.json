@@ -1,0 +1,55 @@
+{
+ "book": "the-chaperones-by-amy-meyerson",
+ "chapter": "ch54",
+ "text": "notes/books/mystery-thriller/the-chaperones-by-amy-meyerson/text/ch54_that_night_4_40_a_m.txt",
+ "facts": [
+  {
+   "fact": "Sofía 下令数到三后把她翻身上板，Sam 和两名医生就位，Dave 留在后面照光",
+   "anchor": "Sofía instructs as Sam and the two doctors crouch into position",
+   "start": 115,
+   "end": 178
+  },
+  {
+   "fact": "Sofía 调整托在 Cassie 脖子下的手臂，让脖子保持不动以便翻身",
+   "anchor": "Sofía readjusts her arm beneath Cassie’s neck to keep it immobilized as they flip her",
+   "start": 335,
+   "end": 420
+  },
+  {
+   "fact": "数一二三时 Dave 稳住灯光，即使有手电和医生头灯，Cassie 仍罩在黑暗中",
+   "anchor": "Cassie continues to be cloaked in darkness",
+   "start": 571,
+   "end": 613
+  },
+  {
+   "fact": "搬到离水几英尺处时 Sofía 喊停，要先建立呼吸并扶直她的手臂再继续搬",
+   "anchor": "Let me establish a breath and straighten her arm before we take her any farther",
+   "start": 848,
+   "end": 927
+  },
+  {
+   "fact": "Sofía 跪下照光查气道是否堵塞、是否需要托下颌，头发裹住 Cassie 的面孔且沾满血、不再是栗色",
+   "anchor": "Hair mummies Cassie’s features",
+   "start": 1133,
+   "end": 1163
+  },
+  {
+   "fact": "Cassie 前额渗血、裂开伤口并随血液失热，Sofía 先专注处理气道和呼吸",
+   "anchor": "blood starts to seep from Cassie’s forehead",
+   "start": 1384,
+   "end": 1427
+  },
+  {
+   "fact": "几名男子安静等在 Sofía 周围，她拨开最后一缕头发后默默祈祷嘴部露出后呼吸能恢复",
+   "anchor": "she silently prays, now that Cassie’s mouth is unobscured, her breath will recover",
+   "start": 1809,
+   "end": 1891
+  },
+  {
+   "fact": "Sofía 用手电照清满是血、变形的整张脸后倒吸一口气，说这不是 Cassie",
+   "anchor": "It’s not Cassie",
+   "start": 2169,
+   "end": 2184
+  }
+ ]
+}
