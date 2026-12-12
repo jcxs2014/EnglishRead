@@ -53,7 +53,7 @@ modified: "2026-12-12"
 
 > **原句 4:** "Apparently, my secret superpower is sensing when Kash is nearby."
 
-**中文理解**：看来她的 secret superpower 就是感应到 Kash 在附近。
+**中文理解**：看来她有一种秘密超能力，能感应到 Kash 在附近。
 
 **关键词**：secret superpower / sensing when Kash is nearby
 
@@ -113,7 +113,7 @@ modified: "2026-12-12"
 
 > **原句 9:** "What Kash needs is a song with power chords."
 
-**中文理解**：Kash 需要的是一首带 power chords 的歌。
+**中文理解**：Kash 需要的是一首带强力和弦的歌。
 
 **关键词**：power chords
 
