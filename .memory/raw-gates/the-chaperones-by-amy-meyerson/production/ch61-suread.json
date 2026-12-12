@@ -1,0 +1,49 @@
+{
+ "book": "the-chaperones-by-amy-meyerson",
+ "chapter": "ch61",
+ "text": "notes/books/mystery-thriller/the-chaperones-by-amy-meyerson/text/ch61_mona_the_pta_mom.txt",
+ "facts": [
+  {
+   "fact": "风让人沉默前行，数百英尺前方有一块红色金属路标，标出两人所走的 Smuggler's Road 和穿过 Delphine's Grove 的捷径。",
+   "anchor": "A few hundred feet ahead, I see a reddish metal sign.",
+   "start": 131,
+   "end": 184
+  },
+  {
+   "fact": "Cassie 带叙述者走进树林小径并说这条路能少走三分之一英里、能躲避风，叙述者说需要留在主路上，争辩时已被带向旁边一小簇树。",
+   "anchor": "It will cut a third of a mile off.",
+   "start": 439,
+   "end": 473
+  },
+  {
+   "fact": "靠近几棵大树、绕过第一棵树时，两人都感到另一个人的存在，Cassie 喊了 Javi 和 Lei 的名字但无人回应。",
+   "anchor": "The presence of another person.",
+   "start": 854,
+   "end": 885
+  },
+  {
+   "fact": "两人又走几步，看见有人蜷缩在树枝下成团，前方一名穿巡林员夹克、头发松松挽起的女子小心沿路搜寻树干后；叙述者推断她应是 Emmy Carter，岛上本周末唯一在岗的女性巡林员，她腰上有枪套、手悬在枪上方。",
+   "anchor": "This must be Emmy Carter.",
+   "start": 1199,
+   "end": 1224
+  },
+  {
+   "fact": "地上男子抬头盯着她们并把食指压到嘴唇上要求安静，Cassie 低声说出 Travis 的名字，并看向被写成她 brother 的这个男子。",
+   "anchor": "Travis,” Cassie whispers.",
+   "start": 1514,
+   "end": 1539
+  },
+  {
+   "fact": "Travis 绕到树后躲开 Emmy 的视线并低声叫 Cassie；叙述者念头是本可告诉 Emmy Travis 在哪里却决定不介入，并判断无论 Travis 做了什么、Emmy 为何持枪追他，他都逃不掉。",
+   "anchor": "he’s not going to get away with it.",
+   "start": 2241,
+   "end": 2276
+  },
+  {
+   "fact": "枯枝声响惊到众人，Emmy 拔枪对准枯树堆并把身体挡在叙述者、Cassie 与 Travis 之间，最后命令那位先生现在出来。",
+   "anchor": "Sir, please come out now.",
+   "start": 2945,
+   "end": 2970
+  }
+ ]
+}
