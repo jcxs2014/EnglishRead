@@ -105,7 +105,14 @@ modified: "2026-12-12"
 **为什么这样写**：三个短句把过程拆成三段，节奏像一个人在抬重物：想、做、撑住。作者不赞美她，只写井有多沉，读者因此相信这不是天赋，而是硬撑。swaying dangerously 又把危险留在半空：井里的水随时会洒出来。
 **读者视角提示**：这口井是代替广场真井的复制品；她能举起它，靠的正是「魔杖只能用在无生命之物上」这条规矩。
 
-> **原句 14:** "When she could finally catch her breath again, she looked down at the source of the collision, and saw the top of Hollis’s head. His arms were wrapped around her middle and squeezing her. For the second time today, he was shaking."
+> **原句 14:** "Hollis immediately ran to the girl and without missing a beat, swept her up in his arms and marched her into the aisle. Then he went back and hoisted her unconscious father onto his shoulder and out of harm’s way, too."
+
+**中文理解**：Hollis 立刻跑向那个女孩，毫不耽搁地把她抱进怀里、送进通道；随后他又返回，把她失去意识的父亲扛上肩，带出危险。
+**关键词**：immediately ran to the girl、swept her up in his arms、hoisted her unconscious father onto his shoulder、out of harm’s way
+**为什么这样写**：动作分两趟：先救孩子，再回头救父亲。immediately 与 without missing a beat 把速度写在词面上，swept 与 hoisted 两个动词的受力不同——前者是抱，后者是扛上肩，体力代价在动词上递增。父亲的 unconscious 不解释来历，只写结果：他已在倒地中失去意识，救援因此必须分两趟完成。
+**读者视角提示**：本块只写到把父女带出危险为止，没有在本块写 Aloysia 随后往挂毯上泼水灭火；父亲为何失去意识，要回本章前文 Kingyosō 绊倒撞地的那一段。
+
+> **原句 15:** "When she could finally catch her breath again, she looked down at the source of the collision, and saw the top of Hollis’s head. His arms were wrapped around her middle and squeezing her. For the second time today, he was shaking."
 
 **中文理解**：等她终于又能喘上气，低头看撞到她的那个东西，看见了 Hollis 的头顶。他的手臂环着她的腰，紧紧抱着。今天第二次，他在发抖。
 **关键词**：the top of Hollis’s head、squeezing her、the second time today
