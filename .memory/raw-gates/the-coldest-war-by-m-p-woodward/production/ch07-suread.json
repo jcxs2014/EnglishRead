@@ -1,0 +1,61 @@
+{
+ "book": "the-coldest-war-by-m-p-woodward",
+ "chapter": "ch07",
+ "text": "notes/books/novels/the-coldest-war-by-m-p-woodward/text/ch07_chapter_5.txt",
+ "facts": [
+  {
+   "fact": "11月30日0720，Drago 在 Baikonur 发射场二层窗口前看草原与 Kosmira 新火箭。",
+   "anchor": "Colonel General Yevgeny Drago stood with his hands clasped behind his back and stared across the vast desert steppe.",
+   "start": 81,
+   "end": 197
+  },
+  {
+   "fact": "这枚火箭里装着三十二颗低轨卫星，Penskyy 称它们是 barn swallows。",
+   "anchor": "thirty-two low-earth birds.",
+   "start": 1704,
+   "end": 1731
+  },
+  {
+   "fact": "每颗 200 公斤，500 公里高度、98 度倾角，极地覆盖完整。",
+   "anchor": "Two hundred kilograms apiece, sun-tracking arrays like gossamer wings, five hundred kilometers, ninety-eight degrees inclination.",
+   "start": 1775,
+   "end": 1904
+  },
+  {
+   "fact": "Drago 称把卫星加进 Kosmira 的 LiveWire 全球通信网的掩护很完美。",
+   "anchor": "Adding to Kosmira’s LiveWire global communications network is perfect.",
+   "start": 3205,
+   "end": 3275
+  },
+  {
+   "fact": "Drago 心里清楚，管 SSD 靠的不是秘密特工，而是赶猫群、要预算、安抚自尊。",
+   "anchor": "Drago knew the truth—it was all about herding cats, begging for budgets, soothing egos",
+   "start": 4971,
+   "end": 5057
+  },
+  {
+   "fact": "Drago 准 Penskyy 像平时一样发推，帮掩护故事卖相。",
+   "anchor": "It will help sell the cover story,” Drago conceded. “Post as you normally would.",
+   "start": 7133,
+   "end": 7213
+  },
+  {
+   "fact": "Yermilov 公开夸 Kosmira，私下把 Penskyy 及其粉丝看成政治毒药。",
+   "anchor": "Yermilov hated Penskyy.",
+   "start": 7899,
+   "end": 7922
+  },
+  {
+   "fact": "发射时火箭在半公里外震颤后轰鸣升空。",
+   "anchor": "Half a kilometer away, the rocket shuddered, then roared",
+   "start": 9369,
+   "end": 9425
+  },
+  {
+   "fact": "Penskyy 说 AVRORA 这个代号选得对，就是新黎明。",
+   "anchor": "What is that if not a new dawn?",
+   "start": 10201,
+   "end": 10232
+  }
+ ]
+}
