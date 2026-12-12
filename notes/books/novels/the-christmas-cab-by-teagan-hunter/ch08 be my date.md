@@ -32,17 +32,17 @@ modified: "2026-12-12"
 **为什么这样写**：先用 rocket 把回想写成撞击，再用三句短句逐层收紧：约过、留不住、没感觉；最后半句把她那晚单独拎出来作对照。Felix 的单身不是没机会，而是机会全被这一晚压过去了，时间尺度也在“那之后”里悄悄拉长。
 **读者视角提示**：注意“厨房那一晚”的指向：这是三年前那次吻的夜晚。Felix 后面所有的心不在焉都有源头——不是这周才起的心，是三年都没散的心。
 
-> **原句 4:** "“You should ask her,” he continues as if I’m not having an internal war with myself. “I’m sure she’d say yes. She’s had a crush on you since she was fourteen or something. I—what the fuck, Felix?”"
-**中文理解**：Jonah 继续说，好像没看见 Felix 正在内心打仗：你该请她去婚礼，她肯定会答应；她从十四岁左右就暗恋你了——话没说完，他就冲 Felix 喊了起来。
-**关键词**：You should ask her; internal war with myself; she’d say yes; crush on you since she was fourteen; what the fuck, Felix
-**为什么这样写**：先让 Jonah 无视 Felix 的内心乱局、径直把“请她”与“她会答应”连说；再把十四岁暗恋这句当泄密一样甩出来；最后用一句粗口和对卡车的惊叫把泄密现场炸开。信息、许可与失误挤在同一段里，读者一次拿到三样东西。
-**读者视角提示**：这句是全章引爆点：暗恋的起点被哥哥亲口说出。Felix 后面的狂喜和山丘上的正式邀请，都建立在“十四岁”这个数字上——哥哥以为说漏嘴，Felix 听成定心丸。
-
-> **原句 5:** "Honestly, that thought depresses me more than it should because I want to date Juniper Frost. Not just date her—I want to be with her. Want to laugh at nothing funny at all. Hold hands when everyone is looking. Snuggle together on cold nights like these."
+> **原句 4:** "Honestly, that thought depresses me more than it should because I want to date Juniper Frost. Not just date her—I want to be with her. Want to laugh at nothing funny at all. Hold hands when everyone is looking. Snuggle together on cold nights like these."
 **中文理解**：说实话，哥哥只许“一晚约会”的想法让他比应有的更沮丧，因为他想和 Juniper Frost 约会——不只是约会，他想和她在一起；想一起笑那些根本不好笑的事，想在众人注视下牵手，想在这样的冷夜里依偎。
 **关键词**：thought depresses me more than it should; I want to date Juniper Frost; Not just date her—I want to be with her; laugh at nothing funny at all; Hold hands when everyone is looking; Snuggle together on cold nights like these
 **为什么这样写**：先承认沮丧程度超出预期，再把愿望拆成三件小事——一起笑、牵手、取暖——一件比一件具体；没有大词，只用日常动作把“想要长久”写实。哥哥许可的范围越小，他清单的范围越大，反差就是本段的力气所在。
 **读者视角提示**：注意这里的“约会”与“在一起”被他亲手分开：date 只是门票，他要的是门里的生活。山丘上“做我的女伴”那句，原文用的正是这一清单的语言——牵手、慢舞、一起回家。
+
+> **原句 5:** "“You should ask her,” he continues as if I’m not having an internal war with myself. “I’m sure she’d say yes. She’s had a crush on you since she was fourteen or something. I—what the fuck, Felix?”"
+**中文理解**：Jonah 继续说，好像没看见 Felix 正在内心打仗：你该请她去婚礼，她肯定会答应；她从十四岁左右就暗恋你了——话没说完，他就冲 Felix 喊了起来。
+**关键词**：You should ask her; internal war with myself; she’d say yes; crush on you since she was fourteen; what the fuck, Felix
+**为什么这样写**：先让 Jonah 无视 Felix 的内心乱局、径直把“请她”与“她会答应”连说；再把十四岁暗恋这句当泄密一样甩出来；最后用一句粗口和对卡车的惊叫把泄密现场炸开。信息、许可与失误挤在同一段里，读者一次拿到三样东西。
+**读者视角提示**：这句是全章引爆点：暗恋的起点被哥哥亲口说出。Felix 后面的狂喜和山丘上的正式邀请，都建立在“十四岁”这个数字上——哥哥以为说漏嘴，Felix 听成定心丸。
 
 > **原句 6:** "He closes his eyes briefly. “Pretend I didn’t say that, okay? She’d kill me, and I kind of really want to marry my girl before I die.” Given our history, I shouldn’t be surprised, and maybe I’m not. Maybe I’m just happy because it’s real confirmation."
 **中文理解**：Jonah 闭了闭眼，说你就当我没说过这话好不好？她会杀了我的，我还挺想在死之前娶我家姑娘的；以两人的交情，Felix 本不该惊讶，也许并不惊讶——他只是高兴，因为这是实实在在的确认。
