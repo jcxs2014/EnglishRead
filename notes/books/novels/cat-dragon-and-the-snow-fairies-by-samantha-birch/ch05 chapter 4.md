@@ -18,14 +18,14 @@ modified: "2026-12-12"
 
 **中文理解**：「Ryūka！」Kingyosō 先生一醒过气就喊。「爸爸，我在这儿（koko ni iru yo），」Ryūka 在他另一边若无其事地说。
 **关键词**：gasped、came to、casually
-**为什么这样写**：这一句把父女的处境对调了：醒来的父亲慌了，小孩子却平静。「在另一边」这个位置描绘出两人伤后各自坐着的画面：他在她昏迷之外的恐慌，她在他醒后的不耐。作者还用一句罗马音来表示女儿说日语，下一个从句便给出翻译，这种对照也让这家人有一层外来者的身份——他们在 Sorcellia 长大，口音与现实都留在了别处。
-**读者视角提示**：Ryūka 用的是日语，并非魔法语言；这是这一家来自 Sorcellia 的最早线索。
+**为什么这样写**：这一句把父女的处境对调了：醒来的父亲慌了，小孩子却平静。「在另一边」这个位置描绘出两人伤后各自坐着的画面：他一醒来先喊女儿的名字，她却若无其事地答话。作者还用一句罗马音来表示女儿说日语，下一个从句便给出翻译，这种对照也让这家人有一层外来者的身份——他们在 Sorcellia 长大，口音与现实都留在了别处。
+**读者视角提示**：Ryūka 用的是日语，并非魔法语言；这一家是外来者——日语与姓氏都指向异乡来历，后文会说 Kingyosō 幼年移居 Sorcellia。
 
 > **原句 2:** "The four of them and the cat dragon were arranged on the floor behind the pews. The now closed cellar door – where the birds seemed to have come from – and the open main doors were at their backs. Aloysia didn’t mind sitting here. Something about the coolness of the flagstones through the fabric of her dress grounded her in a situation that felt unreal."
 
 **中文理解**：他们四个人和那只猫龙被安顿在长椅后面的地上。已经关上的地窖门——鸟群似乎就是从那里来的——和敞开的大门，都在他们背后。Aloysia 不介意坐在这儿；石板地透过裙料传来的凉意，让她在这个像梦一样的情形里稳住了神。
 **关键词**：the cellar door、the open main doors、grounded her、unreal
-**为什么这样写**：作者用门窗交代了方向：背后有封好的地窖，也有敞开的大门。这两个口子一个连着鸟群来的地方，一个连着外面的事故现场。她坐在地上、感受到石板的凉，是这一章唯一一处安抚；而「像梦一样」这句让读者知道她的神经还没回过味来。
+**为什么这样写**：作者用门窗交代了方向：背后有封好的地窖，也有敞开的大门。这两个口子一个连着鸟群来的地方，一个连着外面的事故现场。她坐在地上、感受到石板的凉，是她此刻难得的一处安稳；而「像梦一样」这句让读者知道她的神经还没回过味来。
 **读者视角提示**：这一章几乎全部发生在原地，读者也和他们一起坐在这片地上；留意这个视角有多么局限。
 
 > **原句 3:** "Before carefully moving him out of the aisle, the magical watch medics had wrapped Mr Kingyosō in a regulation, enchanted silver blanket. He crinkled as he sat up. And again as he jumped at the sight of what was happening behind them."
@@ -53,14 +53,14 @@ modified: "2026-12-12"
 
 **中文理解**：看着医护为他处理伤口，Aloysia 满脸愧疚。随后 Mahonia 从身边走过，她缩了一下肩，把头转开。
 **关键词**：stared guiltily、hunched、turned her head
-**为什么这样写**：两个动作说明她在怕谁：伤者的疼让她愧疚，Mahonia 的经过让她躲。作者不看她的心理，只写身体姿态（hunched、turned her head），于是读者能感到她此刻同时被内疚和权威压着。Mahonia 这一章的出场只在这一句里，却已经说明：她仍然在场，而且仍是能让 Aloysia 躲开的人。
+**为什么这样写**：两个动作说明她在怕谁：伤者的疼让她愧疚，Mahonia 的经过让她躲。作者不看她的心理，只写身体姿态（hunched、turned her head），于是读者能感到她此刻同时被内疚和权威压着。Mahonia 在这一段没有与她说话，只以走过、监督雪地摊毯的动作出现，却已说明：她仍然在场，而且仍是能让 Aloysia 躲开的人。
 **读者视角提示**：Mahonia 先前还在议会面前想护住她（ch02 Ulmus 说你再也护不住她了）；这一章她从能面对的人变成了她不敢面对的人。
 
 > **原句 7:** "The Second-Most High Elderly Elder had arrived at the chapel with the watch. Now she was supervising their spreading the tapestry across the snow outside, putting the flames out before the magic’s effects could wear off and the fire could spread again."
 
 **中文理解**：第二高阶长老议员是和警备队一起到的。此刻她正监督他们把挂毯摊在教堂外的雪地上，抢在魔法的效力消失、火势再次蔓延之前把火扑灭。
 **关键词**：with the watch、supervising、before the magic’s effects could wear off
-**为什么这样写**：作者用一句「和警备队一起到」交代了权力关系：她能指挥他们，而 Aloysia 不能。前面 Kingyosō 问的那句「你们干嘛不用雪」，就在这里被兑现了——Mahonia 正是用雪来了事。这句里没有评价，只有布置，读者却会自然地想起 Aloysia 在慌乱时的困窘。
+**为什么这样写**：作者用一句「和警备队一起到」交代了权力关系：她能指挥他们，而 Aloysia 不能。紧接着 Kingyosō 那句「你们干嘛不用雪」，正与此处 Mahonia 用雪摊毯相对——她用的是最显而易见的办法。这句里没有评价，只有布置，读者却会自然地想起 Aloysia 在慌乱时的困窘。
 **读者视角提示**：这不是她会救火，而是她想到了「用雪」这个显而易见的办法；记住这一反差，它是 Aloysia 后面那句「我本可以想到」的来由。
 
 > **原句 8:** "‘Couldn’t you have used the snow?’ Mr Kingyosō asked vaguely, and Aloysia winced. ‘Well I know that now,’ she muttered, pulling her ceremonial cloak around herself. ‘I didn’t think of it at the time…’ ‘None of us thought of it,’ Hollis reassured her. ‘At least you did something.’ Something that caused new problems. As ever."
