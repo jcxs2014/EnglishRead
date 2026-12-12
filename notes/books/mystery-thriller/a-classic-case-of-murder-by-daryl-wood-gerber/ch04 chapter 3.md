@@ -59,13 +59,13 @@ modified: "2026-12-12"
 
 > **原句 8:** "“Vanna, honestly? You have to get with the program.” I ticked items off on my fingertips. “We’ll need turkey, geese, game, poultry, brawn, great joints of meat, sucking pigs.” “Sucking pigs? No way.” I didn’t let her deter me. I’d memorized the book passage, having salivated through the entire reading. “Long wreaths of sausages, mince pies, plum puddings, barrels of oysters, red-hot chestnuts, cherry-cheeked apples, juicy oranges, luscious pears, twelfth-cakes, and—” “Stop. Go back. What is brawn?” “Boar’s head.”"
 **中文理解**：Allie 听 Vanna 说还没读过书，斥她得跟上进度，掰着指头数需要 turkey、geese、game、poultry、brawn、great joints of meat、sucking pigs，又背出 sausages、mince pies、plum puddings、oysters、chestnuts 一长串；Vanna 让她停下回问 brawn 是什么，答 boar’s head，于是她断然拒绝。
-**关键词**：get with the program, fixings, ticked items, memorized, salivated, brawn, boar’s head
+**关键词**：get with the program, ticked items, memorized, salivated, brawn, boar’s head
 **为什么这样写**：掰指头与一口气背出长长菜单，把 Allie 的 Dickens 食单功力演出来；brawn 在清单里体面地排着，被一句 boar’s head 揭底后立刻被否，厨房斗嘴的喜剧落点就在这一问一答。
 **读者视角提示**：菜单斗嘴是厨房权力分配的序幕。谁掌勺、谁定菜，后面 Helga 与 Pippa 的上岗都从这张单子开始谈。
 
 > **原句 9:** "“I didn’t say that.” “Oho. Vanna has a boyfriend.” I made eye contact with Helga and Pippa. “Should I tell Tegan?” “Do not dare,” Vanna ordered. “What I meant to say was this man I know—” “Who is not a boy,” I quipped. “This man I know,” she repeated stubbornly, “said I’m the most fun person he’s ever known.”"
 **中文理解**：Allie 抓住 Vanna 的 slip 追问 yesterday my boy 是不是 boyfriend，Vanna 否认又改口说 this man I know 说她是他认识的最 fun 的人。
-**关键词**：halted abruptly, teased, dare, stubbornly
+**关键词**：dare, stubbornly
 **为什么这样写**：boy 一词被否认、改口、重复，语言越描越黑；从 boy 到 man 的改口，把她想掩饰的往来亲手摆到台面上。
 **读者视角提示**：Vanna 的 boy/man 先只留一个口子：只知她与某个 man 有往来，姓名职业都不给。读者别替她补，后面她会自己漏更多。
 

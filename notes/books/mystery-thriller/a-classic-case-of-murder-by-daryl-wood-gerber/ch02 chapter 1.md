@@ -71,13 +71,13 @@ modified: "2026-12-12"
 
 > **原句 10:** "Years ago, Noeline had purchased the Blue Lantern in nearby Montford, which was now a premier bed-and-breakfast. Two months ago, she’d considered investing in a second inn in Montford. When that sale didn’t come to fruition and while she was still eager to own two properties, she’d bought this inn, located in Bramblewood, not far from the lake."
 **中文理解**：Noeline 多年前买下 Montford 的 Blue Lantern 做成顶级 bed-and-breakfast；两个月前想在 Montford 再买第二家没成，就买了 Bramblewood 湖边这家，女儿们当时都反对。
-**关键词**：purchased, Blue Lantern, premier bed-and-breakfast, sale didn’t come to fruition, against the purchase
+**关键词**：purchased, Blue Lantern, premier bed-and-breakfast, sale didn’t come to fruition
 **为什么这样写**：两家按同一设计建、同平面布局，名字 Amber 与 Blue 成对；但买湖边这家是她先斩后奏，女儿反对与母亲很有主见并置，埋下这家 inn 的归属张力。
 **读者视角提示**：记住顺序：Blue Lantern 是旧店，Amber Lantern 是新买的。后面两家店名混读时，靠这段分清。
 
 > **原句 11:** "I was immediately greeted by a festive atmosphere. An elegant Christmas tree stood in the corner, festooned with shimmering gold and silver ornaments, twinkling white lights, and a star perched on top. Around the base of the tree sat gifts wrapped in gold and silver metallic paper. The reception desk held an arrangement of red poinsettias in a gold vase and flickering LED candles."
 **中文理解**：Allie 到 Legal Eagles，迎面是圣诞树、金银礼物、桌上 poinsettias 与 LED 蜡烛，肉桂与 pine 的气味留在空气里，背景是轻柔的 holiday music。
-**关键词**：immediately, festooned, poinsettias, flickering, lingered, serene
+**关键词**：immediately, festooned, poinsettias, flickering
 **为什么这样写**：一整段全是可摸可闻的圣诞摆设：看、闻、听层层铺满，把律所写得像节日晚会现场，和后面碎杯的突兀安静形成反差。
 **读者视角提示**：这段的热闹不是闲笔，它把 Felicity 进场时的 surprise 衬得更满，热闹到什么程度，后面的 silence 就有多刺耳。
 

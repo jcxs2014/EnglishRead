@@ -35,7 +35,7 @@ modified: "2026-12-12"
 
 > **原句 4:** "We didn’t finish each other’s sentences, but we were bonded in lots of ways. We loved to read and eat. We laughed easily. And we were darned good at pranking one another, though she was definitely better in that regard."
 **中文理解**：Allie 与 Tegan 认识二十一年多，幼儿园时认识，不会接彼此的句子却在很多方面 bonded；两人爱读书爱吃、容易笑、都擅长整蛊，Tegan 在这方面更胜一筹。
-**关键词**：over twenty-one years, kindergartners, bonded, pranking
+**关键词**：bonded, pranking
 **为什么这样写**：didn’t finish each other 的否定先划清两人不是心灵感应型闺蜜，再用 bonded 与 pranking 把关系落到具体习惯上，比泛泛的 best friend 更可信。
 **读者视角提示**：Tegan 的整蛊本领是后面派对恶作剧的预警。读者记住这条，后面她再捉弄人就不会突兀。
 
@@ -71,7 +71,7 @@ modified: "2026-12-12"
 
 > **原句 10:** "We’ve hired an armed guard to be on-site twenty-four/seven.” Tegan had arranged that. “Hmph.” Scroggie murmured. “At home, it sits within a weight-sensitive, fully alarmed case, and I have CCTV.” “Yes, I know.” Noeline clasped his elbow. “But you can rest assured it’ll be safe here."
 **中文理解**：Noeline 说已雇 armed guard 24/7 在现场保书，Scroggie 却说在家它锁在 weight-sensitive、fully alarmed 的柜里，还有 CCTV；inn 里却没有 security cameras，事实上什么安防都没有，Noeline 在她眼里 Bramblewood 是全世界最安全的地方。
-**关键词**：armed guard, on-site, weight-sensitive, fully alarmed, CCTV, security cameras
+**关键词**：armed guard, on-site, weight-sensitive, fully alarmed, CCTV
 **为什么这样写**：guard 的保证与家里的多重安防摆在一起，落差立刻显形；叙述者随即点破 inn 毫无安防，把 Noeline 的 rest assured 写成一厢情愿。
 **读者视角提示**：这是本章最该圈出的矛盾：人人都在说安全，制度却一片空白。锁着的书进了一栋没有锁的房子，危险从这句开始。
 
