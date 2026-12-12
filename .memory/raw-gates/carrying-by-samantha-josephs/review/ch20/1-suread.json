@@ -1,0 +1,55 @@
+{
+  "book": "carrying-by-samantha-josephs",
+  "chapter": "ch20",
+  "text": "notes/books/novels/carrying-by-samantha-josephs/text/ch20_chapter_20.txt",
+  "facts": [
+    {
+      "fact": "玛莎把车开到停车楼顶层，在车里撕开第一包牛排生吃；标签写着牛里脊西冷每磅 11.99 美元，保质期已过三天。",
+      "anchor": "The label says beef loin top sirloin: $11.99 per pound. The Use By date was three days ago.",
+      "start": 432,
+      "end": 523
+    },
+    {
+      "fact": "几个抽大麻的少年在车里盯着她吃生肉，玛莎举起牛排向他们致意，开车的男孩举起大麻烟回应。",
+      "anchor": "Polite, she raises her steak to them, like a toast. The boy in the driver seat raises the blunt to her.",
+      "start": 1725,
+      "end": 1828
+    },
+    {
+      "fact": "回到家，玛莎打开车库冰柜，随即意识到放冰柜里肉不会腐烂。",
+      "anchor": "She opens the garage freezer—that’s where she stores meat and Leon never looks in there—but then she realizes the obvious: it won’t rot.",
+      "start": 2400,
+      "end": 2536
+    },
+    {
+      "fact": "玛莎在杂物间翻箱子时找到一本相册，里面是莱昂第一任妻子从求婚、蜜月到怀孕生女、一家三口在屋前的照片。",
+      "anchor": "Martha opens the photo album and there she is, smiling brightly on her wedding day—the first wife.",
+      "start": 3321,
+      "end": 3419
+    },
+    {
+      "fact": "玛莎和莱昂在法院办婚礼，只有伊妮德、艾米和罗杰出席，省下的钱用于去安圭拉度蜜月。",
+      "anchor": "Leon and Martha had a courthouse wedding, with only Enid, Amy, and Roger in attendance.",
+      "start": 4002,
+      "end": 4089
+    },
+    {
+      "fact": "玛莎把腐肉装进托特包放到箱底，用被子盖住，再喷 Febreze 掩盖气味。",
+      "anchor": "She places her decomposing ambrosia in its tote bag at the bottom of the box, placing the comforters over it.",
+      "start": 5352,
+      "end": 5461
+    },
+    {
+      "fact": "伊妮德因肚子痛被基拉的母亲提前送回家，撞见玛莎在藏肉箱；她按住下腹，说自己好像来月经了。",
+      "anchor": "“It’s more like a cramp.” Enid puts her hand on her lower abdomen. She looks pained, almost wincing. Then she looks shocked. “I think I got my period.”",
+      "start": 6572,
+      "end": 6723
+    },
+    {
+      "fact": "伊妮德说给玛莎发过短信但没得到回复，所以由基拉的母亲开车送她回家。",
+      "anchor": "“I called to tell you that my stomach hurts. I texted. You didn’t answer so Keira’s mom drove me home.”",
+      "start": 6093,
+      "end": 6196
+    }
+  ]
+}
