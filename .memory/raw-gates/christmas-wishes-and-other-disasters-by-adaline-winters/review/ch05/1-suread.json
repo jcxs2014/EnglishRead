@@ -1,0 +1,66 @@
+{
+  "chapter": "ch05",
+  "facts": [
+    {
+      "text": "好友问圣诞囚禁生活，Clara 答冷，Henry 问情感还是字面，她说两者",
+      "anchor": "How’s life in Christmas captivity?",
+      "start": 109,
+      "end": 143
+    },
+    {
+      "text": "Rachel 截图，说等她决定留在圣诞镇和伐木工肯在一起；Clara 辩解他不是伐木工",
+      "anchor": "Screenshotting this for when you inevitably decide you belong in Christmas Town with Lumberjack Ken.",
+      "start": 623,
+      "end": 723
+    },
+    {
+      "text": "去超市路上 Luke 问她近况，澄清问的是丧祖母；她说尚未真正消化",
+      "anchor": "“I meant losing your gran, Clara.”",
+      "start": 1813,
+      "end": 1847
+    },
+    {
+      "text": "Luke 指面包店门上花环等实物，说 Dorothy 活在镇上",
+      "anchor": "“Dorothy isn’t gone,” he said as we turned onto Main Street.",
+      "start": 2313,
+      "end": 2373
+    },
+    {
+      "text": "他劝她花时间融入 Hollywick，问有什么可失去",
+      "anchor": "You might feel a little more connected if you took the time to immerse yourself in Hollywick",
+      "start": 3140,
+      "end": 3232
+    },
+    {
+      "text": "超市遇 Marjorie，她像被时间冻住，说需要帮忙尽管开口，对 Dot 的善意延到她身上",
+      "anchor": "Majorie Henderson was one of those women who appeared to have been frozen in time.",
+      "start": 4546,
+      "end": 4628
+    },
+    {
+      "text": "至少十二人停下问候致哀；Clara 讨厌被看见，城市的优点是可消失",
+      "anchor": "People from all over the store waved and said hello.",
+      "start": 5552,
+      "end": 5604
+    },
+    {
+      "text": "他把盐醋薯片等放进车里：她爱的咖啡、少女时挚爱的巧克力",
+      "anchor": "He offered a lopsided smile. “A bit of comfort food.”",
+      "start": 6133,
+      "end": 6186
+    },
+    {
+      "text": "收银 Carol 问今年是否参加橱窗布置，她说绝对不，Luke 同时说百分之百，并先刷卡付账",
+      "anchor": "“So, are you planning on entering the Christmas window dressing this year",
+      "start": 7434,
+      "end": 7507
+    }
+  ],
+  "relations": [
+    "Clara 与 Luke 在小镇被围观与照顾之间摇摆"
+  ],
+  "numbers": [
+    "十二人",
+    "二十四天"
+  ]
+}

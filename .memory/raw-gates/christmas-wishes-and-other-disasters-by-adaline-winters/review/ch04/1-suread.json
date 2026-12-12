@@ -1,0 +1,74 @@
+{
+  "chapter": "ch04",
+  "facts": [
+    {
+      "text": "Marjorie 把 Clara 拉进邻里群；Clara 说只住到圣诞，大家回意味深长的 Of course，她退群又被拉回",
+      "anchor": "MARJORIE HENDERSON added CLARA BENNETT to the group.",
+      "start": 89,
+      "end": 141
+    },
+    {
+      "text": "Luke 数着二十五天、二十四夜，四小时盯天花板，满脑黑丝睡衣",
+      "anchor": "Clara Bennett, under the same roof, breathing the same air as me for no fewer than twenty-five days",
+      "start": 957,
+      "end": 1056
+    },
+    {
+      "text": "尖叫传来，他从淋浴冲出裹浴巾撞开主卧门，看见 Clara 裹浴巾湿发发抖",
+      "anchor": "A scream tore through the house. Again.",
+      "start": 2293,
+      "end": 2332
+    },
+    {
+      "text": "Clara 说淋浴成北极，因他同时开热水抢走热水",
+      "anchor": "“My shower turned into the Arctic.”",
+      "start": 2935,
+      "end": 2970
+    },
+    {
+      "text": "他查恒温器 68 度、供暖标志亮、无管道声；锅炉压力正常无故障码，全屋却冷",
+      "anchor": "I went to the thermostat. Sixty-eight, exactly where I’d left it.",
+      "start": 5457,
+      "end": 5522
+    },
+    {
+      "text": "两人都说老房子，楼上地板又响",
+      "anchor": "The floor creaked somewhere above us.",
+      "start": 7406,
+      "end": 7443
+    },
+    {
+      "text": "她提协调洗澡，他玩笑一起洗，她瞪眼，他说玩笑",
+      "anchor": "“Or do it together,” I offered.",
+      "start": 7624,
+      "end": 7655
+    },
+    {
+      "text": "冰箱易腐品已清空，他提议去镇上买，她坚持自己去",
+      "anchor": "everything perishable was cleaned out to avoid the smell",
+      "start": 7937,
+      "end": 7993
+    },
+    {
+      "text": "Clara 的车四个轮胎全瘪，他检查无钉无破口",
+      "anchor": "She pointed at the rear. “They are all flat.”",
+      "start": 9931,
+      "end": 9976
+    },
+    {
+      "text": "九点门廊灯自己亮，他称房子对合理解释的定义不同",
+      "anchor": "Behind me, the porch light flicked on. It was nine in the morning.",
+      "start": 11347,
+      "end": 11413
+    }
+  ],
+  "relations": [
+    "Luke 与 Clara 同住首日早晨",
+    "邻里群为小镇信息网"
+  ],
+  "numbers": [
+    "68 度",
+    "九点",
+    "二十四天"
+  ]
+}
