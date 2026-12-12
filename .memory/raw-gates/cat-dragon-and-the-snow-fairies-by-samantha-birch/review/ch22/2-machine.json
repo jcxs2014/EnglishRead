@@ -1,0 +1,489 @@
+{
+  "chapter": 22,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/cat-dragon-and-the-snow-fairies-by-samantha-birch/ch22 chapter 21.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/cat-dragon-and-the-snow-fairies-by-samantha-birch/text/ch22_chapter_21.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "‘The smart gold’s still on Takanashi,’ Lán said a short time later, in the dead of night. The five women were in the mai",
+          "ok": true,
+          "pos": 22
+        }
+      ],
+      "words": 50
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "Now, they were variously arranged on the sofa, the armchair and a couple of fat pouffes that Banning had brought in from",
+          "ok": true,
+          "pos": 367
+        }
+      ],
+      "words": 58
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "That’s when Aloysia realised she hadn’t told any of them what she and Hollis had overheard. She set the yammerphone in t",
+          "ok": true,
+          "pos": 1251
+        }
+      ],
+      "words": 41
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "‘Neither of them was there when the sanctuary was set on fire,’ Banning said thoughtfully. ‘That doesn’t mean their peop",
+          "ok": true,
+          "pos": 1494
+        }
+      ],
+      "words": 43
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "When she re-emerged, she saw Snowball perched on Lán’s hand, nibbling the chicken. Aloysia’s heart throbbed with relief ",
+          "ok": true,
+          "pos": 2059
+        }
+      ],
+      "words": 43
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "‘And Commander Anthis thought Takanashi was putting on an act, he doesn’t trust him,’ Shikha added. ‘Whatever was in the",
+          "ok": true,
+          "pos": 2301
+        }
+      ],
+      "words": 50
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "‘Takanashi’s plan was to destroy the tree and blame us, then while the watch were distracted, take what was in there and",
+          "ok": true,
+          "pos": 2709
+        }
+      ],
+      "words": 40
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "‘It was important enough that the Sorcellian Council was paying the nature reserve, ad infinitum, to keep it in that tre",
+          "ok": true,
+          "pos": 3096
+        }
+      ],
+      "words": 40
+    },
+    {
+      "block": "原句9",
+      "no": 9,
+      "segments": [
+        {
+          "text": "‘I don’t think so,’ Lán argued. ‘I think that was the plan, but something went wrong. Like he said, why would he go to t",
+          "ok": true,
+          "pos": 3540
+        }
+      ],
+      "words": 33
+    },
+    {
+      "block": "原句10",
+      "no": 10,
+      "segments": [
+        {
+          "text": "And when he couldn’t, he offered to overlook what Takanashi’s done if he gave him something else he needed. You said you",
+          "ok": true,
+          "pos": 4223
+        }
+      ],
+      "words": 43
+    },
+    {
+      "block": "原句11",
+      "no": 11,
+      "segments": [
+        {
+          "text": "‘I think he was responsible for both explosions,’ Banning said matter-of-factly. ‘And I don’t think he’s in this to do h",
+          "ok": true,
+          "pos": 4736
+        }
+      ],
+      "words": 39
+    },
+    {
+      "block": "原句12",
+      "no": 12,
+      "segments": [
+        {
+          "text": "Banning looked to her mother, who inclined her head. ‘Non-magical people have mistrusted Commander Anthis for years.’ ‘S",
+          "ok": true,
+          "pos": 4961
+        }
+      ],
+      "words": 41
+    },
+    {
+      "block": "原句13",
+      "no": 13,
+      "segments": [
+        {
+          "text": "‘Or gold has nothing to do with it",
+          "ok": true,
+          "pos": 5418
+        },
+        {
+          "text": "’ Aloysia said slowly. Even saying the words felt horrible, as if she was setting something in motion. ‘Takanashi did ca",
+          "ok": true,
+          "pos": 5453
+        }
+      ],
+      "words": 45
+    },
+    {
+      "block": "原句14",
+      "no": 14,
+      "segments": [
+        {
+          "text": "It was broken when the snout of the black wolf nudged Aloysia’s arm and she yelped. She tossed it a chunk of chicken. ‘T",
+          "ok": true,
+          "pos": 5691
+        }
+      ],
+      "words": 34
+    },
+    {
+      "block": "原句15",
+      "no": 15,
+      "segments": [
+        {
+          "text": "But Aloysia thought there was a trace of apprehension in the look that passed between Banning and Maya then. ‘Tomorrow i",
+          "ok": true,
+          "pos": 6145
+        }
+      ],
+      "words": 41
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 45,
+        "关键词": 0,
+        "为什么这样写": 60,
+        "读者视角提示": 44
+      },
+      "cjk_ratio": {
+        "中文理解": 0.46,
+        "关键词": 0.0,
+        "为什么这样写": 0.79,
+        "读者视角提示": 0.77
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 59,
+        "关键词": 0,
+        "为什么这样写": 65,
+        "读者视角提示": 42
+      },
+      "cjk_ratio": {
+        "中文理解": 0.45,
+        "关键词": 0.0,
+        "为什么这样写": 0.79,
+        "读者视角提示": 0.59
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 38,
+        "关键词": 0,
+        "为什么这样写": 56,
+        "读者视角提示": 44
+      },
+      "cjk_ratio": {
+        "中文理解": 0.37,
+        "关键词": 0.0,
+        "为什么这样写": 0.8,
+        "读者视角提示": 0.66
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 40,
+        "关键词": 0,
+        "为什么这样写": 63,
+        "读者视角提示": 47
+      },
+      "cjk_ratio": {
+        "中文理解": 0.47,
+        "关键词": 0.0,
+        "为什么这样写": 0.73,
+        "读者视角提示": 0.71
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 49,
+        "关键词": 0,
+        "为什么这样写": 55,
+        "读者视角提示": 43
+      },
+      "cjk_ratio": {
+        "中文理解": 0.56,
+        "关键词": 0.0,
+        "为什么这样写": 0.75,
+        "读者视角提示": 0.6
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 41,
+        "关键词": 0,
+        "为什么这样写": 50,
+        "读者视角提示": 50
+      },
+      "cjk_ratio": {
+        "中文理解": 0.37,
+        "关键词": 0.0,
+        "为什么这样写": 0.58,
+        "读者视角提示": 0.81
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 47,
+        "关键词": 0,
+        "为什么这样写": 47,
+        "读者视角提示": 57
+      },
+      "cjk_ratio": {
+        "中文理解": 0.63,
+        "关键词": 0.0,
+        "为什么这样写": 0.82,
+        "读者视角提示": 0.73
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 40,
+        "关键词": 0,
+        "为什么这样写": 37,
+        "读者视角提示": 54
+      },
+      "cjk_ratio": {
+        "中文理解": 0.46,
+        "关键词": 0.0,
+        "为什么这样写": 0.51,
+        "读者视角提示": 0.81
+      }
+    },
+    {
+      "block": "原句9",
+      "cjk": {
+        "中文理解": 40,
+        "关键词": 0,
+        "为什么这样写": 51,
+        "读者视角提示": 49
+      },
+      "cjk_ratio": {
+        "中文理解": 0.68,
+        "关键词": 0.0,
+        "为什么这样写": 0.67,
+        "读者视角提示": 0.77
+      }
+    },
+    {
+      "block": "原句10",
+      "cjk": {
+        "中文理解": 69,
+        "关键词": 0,
+        "为什么这样写": 57,
+        "读者视角提示": 57
+      },
+      "cjk_ratio": {
+        "中文理解": 0.78,
+        "关键词": 0.0,
+        "为什么这样写": 0.71,
+        "读者视角提示": 0.92
+      }
+    },
+    {
+      "block": "原句11",
+      "cjk": {
+        "中文理解": 44,
+        "关键词": 0,
+        "为什么这样写": 53,
+        "读者视角提示": 48
+      },
+      "cjk_ratio": {
+        "中文理解": 0.51,
+        "关键词": 0.0,
+        "为什么这样写": 0.72,
+        "读者视角提示": 0.65
+      }
+    },
+    {
+      "block": "原句12",
+      "cjk": {
+        "中文理解": 53,
+        "关键词": 0,
+        "为什么这样写": 48,
+        "读者视角提示": 55
+      },
+      "cjk_ratio": {
+        "中文理解": 0.47,
+        "关键词": 0.0,
+        "为什么这样写": 0.74,
+        "读者视角提示": 0.86
+      }
+    },
+    {
+      "block": "原句13",
+      "cjk": {
+        "中文理解": 53,
+        "关键词": 0,
+        "为什么这样写": 45,
+        "读者视角提示": 44
+      },
+      "cjk_ratio": {
+        "中文理解": 0.54,
+        "关键词": 0.0,
+        "为什么这样写": 0.68,
+        "读者视角提示": 0.61
+      }
+    },
+    {
+      "block": "原句14",
+      "cjk": {
+        "中文理解": 30,
+        "关键词": 0,
+        "为什么这样写": 48,
+        "读者视角提示": 43
+      },
+      "cjk_ratio": {
+        "中文理解": 0.57,
+        "关键词": 0.0,
+        "为什么这样写": 0.74,
+        "读者视角提示": 0.74
+      }
+    },
+    {
+      "block": "原句15",
+      "cjk": {
+        "中文理解": 29,
+        "关键词": 0,
+        "为什么这样写": 45,
+        "读者视角提示": 58
+      },
+      "cjk_ratio": {
+        "中文理解": 0.36,
+        "关键词": 0.0,
+        "为什么这样写": 0.74,
+        "读者视角提示": 0.59
+      }
+    }
+  ],
+  "form": {
+    "h1": "22. Chapter 21",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 15,
+    "block_median": 15,
+    "block_range": [
+      10,
+      15
+    ],
+    "profile": "novels",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 15,
+    "quote_long": 0,
+    "segments": 16,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 1175,
+    "block_target": [
+      2,
+      4
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 40 章中位 15、最高 15（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

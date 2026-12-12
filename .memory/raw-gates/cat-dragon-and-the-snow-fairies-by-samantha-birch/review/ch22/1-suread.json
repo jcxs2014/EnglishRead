@@ -1,0 +1,49 @@
+{
+ "book": "cat-dragon-and-the-snow-fairies-by-samantha-birch",
+ "chapter": "ch22",
+ "text": "notes/books/novels/cat-dragon-and-the-snow-fairies-by-samantha-birch/text/ch22_chapter_21.txt",
+ "facts": [
+  {
+   "fact": "五个女人在小屋的主房间吃一顿很晚的晚餐。",
+   "anchor": "The five women were in the main room of the cottage, eating a very late dinner.",
+   "start": 146,
+   "end": 225
+  },
+  {
+   "fact": "Aloysia、Lán 和 Shikha 在轮流使用浴室后换回了自己的衣服。",
+   "anchor": "Aloysia, Lán and Shikha had swapped their costumes for their clothes after taking turns in the bathroom.",
+   "start": 226,
+   "end": 330
+  },
+  {
+   "fact": "Aloysia 把 yammerphone 放在地毯中间，播放了 Takanashi 与 Commander Anthis 的对话给她们听。",
+   "anchor": "She set the yammerphone in the middle of the rug and played the conversation between Takanashi and Commander Anthis for them.",
+   "start": 1403,
+   "end": 1528
+  },
+  {
+   "fact": "Snowball 栖在 Lán 的手上啄食鸡肉。",
+   "anchor": "Snowball perched on Lán’s hand, nibbling the chicken.",
+   "start": 2166,
+   "end": 2219
+  },
+  {
+   "fact": "Banning 看向她的母亲，她的母亲点了点头。",
+   "anchor": "Banning looked to her mother, who inclined her head.",
+   "start": 5140,
+   "end": 5192
+  },
+  {
+   "fact": "Banning 说 Commander Anthis 想要 Takanashi 把树里的东西带给他。",
+   "anchor": "He wanted Takanashi to bring him whatever’s in the tree.",
+   "start": 4320,
+   "end": 4376
+  },
+  {
+   "fact": "silk witch 起身用魔杖把沾有酱汁的餐具送进了厨房。",
+   "anchor": "The silk witch rose and used her wand to send their sauce-smeared crockery dancing into the kitchen.",
+   "start": 6497,
+   "end": 6597
+  }
+ ]
+}
