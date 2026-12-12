@@ -1,0 +1,67 @@
+{
+ "book": "the-case-of-the-constant-suicides-by-john-dickson-carr",
+ "chapter": "ch14",
+ "text": "notes/books/mystery-thriller/the-case-of-the-constant-suicides-by-john-dickson-carr/text/ch14_chapter_14.txt",
+ "facts": [
+  {
+   "fact": "Fell 说 Angus 已彻底破产，宏大计划一个也实现不了",
+   "anchor": "He is now broke, stony broke.",
+   "start": 660,
+   "end": 689
+  },
+  {
+   "fact": "Angus 把自己看作无用累赘，\"除了死之外对谁都没用\"",
+   "anchor": "Good to nobody—except dead.",
+   "start": 1003,
+   "end": 1030
+  },
+  {
+   "fact": "涉及三万五千英镑保险金，公司个个疑心重重",
+   "anchor": "thirty-five thousand pounds",
+   "start": 1438,
+   "end": 1465
+  },
+  {
+   "fact": "Kathryn 总结：Angus 打算自杀并栽赃 Forbes",
+   "anchor": "frame Alec Forbes for the job",
+   "start": 3260,
+   "end": 3289
+  },
+  {
+   "fact": "Fell：唯一能证明 Forbes 带箱子的人就是 Angus 自己",
+   "anchor": "Who is the only witness to the suitcase?",
+   "start": 3839,
+   "end": 3879
+  },
+  {
+   "fact": "Fell 重建：Angus 自己下楼取箱、塞床下，再重新锁门闩门",
+   "anchor": "re-locked and re-bolted his door",
+   "start": 5909,
+   "end": 5941
+  },
+  {
+   "fact": "Elspat 若说出真相就一分钱拿不到",
+   "anchor": "she loses every penny",
+   "start": 7815,
+   "end": 7836
+  },
+  {
+   "fact": "Fell 提醒：仍有人在装鬼、想害死 Colin",
+   "anchor": "Who impersonated the ghostly Highlander",
+   "start": 9058,
+   "end": 9097
+  },
+  {
+   "fact": "Forbes 吊在钩上，脚跟离地约两英尺",
+   "anchor": "His heels swung some two feet off the floor",
+   "start": 15231,
+   "end": 15274
+  },
+  {
+   "fact": "Fell 看着 Forbes 的尸体说：\"又是一桩自杀。\"",
+   "anchor": "Another suicide.",
+   "start": 15655,
+   "end": 15671
+  }
+ ]
+}
