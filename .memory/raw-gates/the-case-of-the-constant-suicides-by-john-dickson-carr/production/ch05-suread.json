@@ -1,0 +1,67 @@
+{
+ "book": "the-case-of-the-constant-suicides-by-john-dickson-carr",
+ "chapter": "ch05",
+ "text": "notes/books/mystery-thriller/the-case-of-the-constant-suicides-by-john-dickson-carr/text/ch05_chapter_5.txt",
+ "facts": [
+  {
+   "fact": "Colin 挖苦 Angus 把钱投进冰淇淋、拖拉机、德雷克黄金这类荒唐生意",
+   "anchor": "“Ice cream!” he said. “Tractors! Drake’s gold!",
+   "start": 203,
+   "end": 249
+  },
+  {
+   "fact": "Colin 评价 Angus：是个混蛋，但是个还算体面的混蛋",
+   "anchor": "He was a swine, but a decent sort of swine",
+   "start": 369,
+   "end": 411
+  },
+  {
+   "fact": "Alan 对 Kathryn 说唯一遗憾的是\"同住\"不是真的",
+   "anchor": "My only regret is that it isn’t true.",
+   "start": 3509,
+   "end": 3546
+  },
+  {
+   "fact": "Duncan 算出一共约三万五千英镑保险",
+   "anchor": "made a grand total of some thirty-five thousand pounds in insurance",
+   "start": 6810,
+   "end": 6877
+  },
+  {
+   "fact": "Duncan 断定是谋杀，凶手很可能是 Alec Forbes",
+   "anchor": "“Murder,” replied the law agent promptly. “And probably by Alec Forbes.",
+   "start": 7522,
+   "end": 7593
+  },
+  {
+   "fact": "死者十点上床，从里面锁门并插上门闩",
+   "anchor": "locking and bolting the door on the inside",
+   "start": 8426,
+   "end": 8468
+  },
+  {
+   "fact": "Chapman 说那扇窗离地 58.25 英尺，该侧塔身无别的窗",
+   "anchor": "That window is fifty-eight and a quarter feet up from the ground.",
+   "start": 9100,
+   "end": 9165
+  },
+  {
+   "fact": "次日破门后床下发现一只带铁丝网的皮箱，像运狗的箱子",
+   "anchor": "there was found under the bed a leather and metal object like a large suitcase",
+   "start": 10736,
+   "end": 10814
+  },
+  {
+   "fact": "Elspat 与女仆 Kirstie 都发誓前一夜床下没有这只箱子",
+   "anchor": "Both women swear that this case was not under the bed",
+   "start": 10928,
+   "end": 10981
+  },
+  {
+   "fact": "Kathryn 总结：他不可能是自杀，却又不可能被谋杀",
+   "anchor": "He wouldn’t have committed suicide, and yet he couldn’t have been murdered.",
+   "start": 13654,
+   "end": 13729
+  }
+ ]
+}
