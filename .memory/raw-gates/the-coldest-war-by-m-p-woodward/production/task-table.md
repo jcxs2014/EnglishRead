@@ -15,14 +15,14 @@
 | ch03_chapter_1.txt | ch03 drago sees impossible wake.md | Chapter 1 | ✅ rc=0（7块） | 6aa88d475 |
 | ch04_chapter_2.txt | ch04 frost festival brush pass.md | Chapter 2 | ✅ rc=0（9块） | abc8c40cb + a349bc245 |
 | ch05_chapter_3.txt | ch05 avrora chess game.md | Chapter 3 | ✅ rc=0（10块） | f6590c5a1 |
-| ch06_chapter_4.txt | ch06 *.md | Chapter 4 | 进行中 | |
-| ch07_chapter_5.txt | ch07 *.md | Chapter 5 | 未开工 | |
-| ch08_chapter_6.txt | ch08 *.md | Chapter 6 | 未开工 | |
-| ch09_chapter_7.txt | ch09 *.md | Chapter 7 | 未开工 | |
-| ch10_chapter_8.txt | ch10 *.md | Chapter 8 | 未开工 | |
-| ch11_chapter_9.txt | ch11 *.md | Chapter 9 | 未开工 | |
-| ch12_chapter_10.txt | ch12 *.md | Chapter 10 | 未开工 | |
-| ch13_chapter_11.txt | ch13 *.md | Chapter 11 | 未开工 | |
+| ch06_chapter_4.txt | ch06 thanksgiving family game.md | Chapter 4 | ✅ rc=0（8块） | c9b980128 |
+| ch07_chapter_5.txt | ch07 baikonur satellite launch.md | Chapter 5 | ✅ rc=0（7块） | 70713e8c2 |
+| ch08_chapter_6.txt | ch08 seattle aurora blackout arc.md | Chapter 6 | ✅ rc=0（8块） | 9070d7505 |
+| ch09_chapter_7.txt | ch09 pentagon icebreaker indicator.md | Chapter 7 | ✅ rc=0（9块） | 09a340602 |
+| ch10_chapter_8.txt | ch10 kremlin avrora approved.md | Chapter 8 | ✅ rc=0（8块） | 41bb51b73 |
+| ch11_chapter_9.txt | ch11 helsinki transactional asset.md | Chapter 9 | ✅ rc=0（7块） | 642ab9a7b |
+| ch12_chapter_10.txt | ch12 kvitoya hunter interrupted.md | Chapter 10 | ✅ rc=0（7块） | e9867fdc5 |
+| ch13_chapter_11.txt | ch13 *.md | Chapter 11 | 进行中 | |
 | ch14_chapter_12.txt | ch14 *.md | Chapter 12 | 未开工 | |
 | ch15_chapter_13.txt | ch15 *.md | Chapter 13 | 未开工 | |
 | ch16_chapter_14.txt | ch16 *.md | Chapter 14 | 未开工 | |
