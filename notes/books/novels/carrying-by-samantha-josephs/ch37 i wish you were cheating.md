@@ -94,7 +94,7 @@ modified: "2026-12-12"
 
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
-| bathtub | 浴缸 | on her back in the bathtub |
+| tub | 浴缸 | She steps out of the tub. |
 | toilet | 马桶 | kneeling before the toilet |
 | robe | 浴袍 | slips on the robe |
 

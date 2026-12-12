@@ -42,7 +42,7 @@ modified: "2026-12-12"
 > **原句 4:** "But dating straight men as a woman, those priorities shifted. Heterosexuality has a different premise, an ancient one—men are from Mars and women are from Venus, beings from two different planets who could never truly comprehend the other, but who must create a partnership, build a home, continue the species. She didn’t need someone to understand her soul, but a man who would hunt beasts in the wilderness for her to cook in their hand-sawed Lincoln Log house."
 
 **中文理解**：但作为女人和直男约会，优先级变了。异性恋有一个不同的前提，一个古老的前提——男人来自火星，女人来自金星，两种永远无法真正理解对方的生物，却必须建立伴侣关系、建一个家、延续物种。她不需要一个懂她灵魂的人，而需要一个能在荒野里为她猎兽、让她在手工锯木小屋里做饭的男人。
-**关键词**：priorities shifted / ancient premise / two different planets / continue the species / hunt beasts
+**关键词**：priorities shifted / an ancient one / two different planets / continue the species / hunt beasts
 **为什么这样写**：她把爱情分成两种模式：gay 爱情是找同类，异性恋婚姻是分工。火星/金星的陈词滥调被她当成现实描述，说明她已经接受了「不被完全理解」作为婚姻的条件。
 **读者视角提示**：注意 hunt beasts 和 Lincoln Log house 的画面——她想要的不是灵魂伴侣，是一个能提供生存资源的「猎人」，这和她对 Leon 的选择完全对上。
 

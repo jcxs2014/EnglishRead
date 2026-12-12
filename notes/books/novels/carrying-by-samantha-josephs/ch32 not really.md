@@ -62,7 +62,7 @@ modified: "2026-12-12"
 | crescendo | 渐强、高潮 | Her pleasure crescendos quickly. |
 | petroleum | 石油制品 | After wiping off her petroleum ejaculate |
 | deviant | 反常的、越轨的 | irritable, horny, deviant |
-| psych ward | 精神病房 | I don’t want to end up in the psych ward |
+| psych ward | 精神病房 | she doesn’t want to end up in the psych ward |
 | serviced | 被服务 | purely serviced by a man. |
 
 ### ⭐⭐ 进阶

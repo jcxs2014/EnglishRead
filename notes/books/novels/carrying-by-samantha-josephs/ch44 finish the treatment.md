@@ -50,7 +50,7 @@ modified: "2026-12-12"
 
 > **原句 5:** "With all her might, she charges at him, knocking him over.
 >
-> He yelps as her massive body falls onto him. She winces as she hears the distinct crack of his skull slamming against the concrete. He looks at her with bloodshot vacant eyes, dark red pooling out of his skull and onto the concrete. He barely manages to mutter, “Baby.”"
+> He yelps as her massive body falls onto him. She winces as she hears the distinct crack of his skull slamming against the concrete. She rolls over, panting heavily. He looks at her with bloodshot vacant eyes, dark red pooling out of his skull and onto the concrete. He barely manages to mutter, “Baby.”"
 
 **中文理解**：她用尽全力冲向他，把他撞倒。他尖叫，她巨大的身体压在他身上。她皱眉听见他的头骨撞在水泥地上的清晰裂响。他用充血空洞的眼睛看她，深红的血从头部流到水泥地上。他勉强嘟囔出：「宝贝。」
 **关键词**：charges / knocking him over / crack of his skull / bloodshot vacant eyes / dark red / Baby
@@ -74,7 +74,7 @@ modified: "2026-12-12"
 |---|---|---|
 | convulses | 抽搐 | convulses on a table |
 | perverted | 变态的 | some perverted Frankenstein’s monster |
-| rhinoplasty | 鼻整形 | rhinoplasty |
+| rhinoplasty | 鼻整形 | a brow shave, rhinoplasty, chin reduction |
 | tracheal | 气管的 | tracheal shave |
 | depravity | 堕落、邪恶 | the depth of her depravity |
 

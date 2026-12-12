@@ -17,7 +17,7 @@ modified: "2026-12-12"
 > **原句 1:** "“Pregnancy induced gingivitis,” Dr. Folstein explains, a gloved finger poking around Martha’s mouth. “Swelling and inflammation of the gums. Like any other part of your body, pregnancy can make your gums swell. That leads to a rapid increase in decay and gum disease. Combined with the fact that your bones and ligaments get a little weaker, it resulted in the loss of your tooth. It’s not common, but I’ve seen it before. You should see a dentist to prevent further loss, but there’s no specific treatment besides heightened dental care.”"
 
 **中文理解**：福尔斯坦医生戴着医用手套的手指在玛莎嘴里探查，解释这是妊娠期牙龈炎，牙龈肿胀发炎。怀孕会让牙龈像身体其他部位一样肿胀，导致快速蛀牙和牙龈病；再加上骨骼和韧带变弱，结果就是她掉了一颗牙。这不常见，但她见过；她该去看牙医防止更多脱落，除了加强口腔护理没有特效治疗。
-**关键词**：gingivitis / gums swell / decay / weaker bones / loss of your tooth / dentist
+**关键词**：gingivitis / gums swell / decay / a little weaker / loss of your tooth / dentist
 **为什么这样写**：医生把掉牙解释成孕期常见并发症，语气平静；越平静越可怕，因为她的身体正被正常化地拆掉。没有人问那颗牙为什么这么容易掉，只有「加强护理」。
 **读者视角提示**：注意 not common, but I’ve seen it before——这句话既是安慰，也是判决：她是那少数。
 

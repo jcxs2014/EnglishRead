@@ -72,7 +72,7 @@ modified: "2026-12-12"
 > **原句 8:** "She got the police to open it, finding the girl’s throat slit, face nearly unrecognizable, lying on the floor with half-crusted blood and flies feasting on her corpse, presumably brutalized and slain by some disgruntled boyfriend or client, never caught. Martha went to the burial, sitting in the back with the other women from the meeting. The dead girl’s parents buried her in a suit. Martha did not want to go to anymore funerals."
 
 **中文理解**：她让警察打开门，发现那女孩喉咙被割开，脸几乎认不出，躺在地上，半干的血上苍蝇聚餐；大概是被某个不满的男友或客人奸杀，凶手从未抓到。玛莎去了葬礼，和会上其他女人坐在后排。死者的父母给她穿西装下葬。玛莎不想再参加任何葬礼。
-**关键词**：throat slit / never caught / back of the burial / buried her in a suit / no more funerals
+**关键词**：throat slit / never caught / sitting in the back / buried her in a suit / no more funerals
 **为什么这样写**：朋友被杀是 stealth 逻辑最黑暗的证据；父母用西装埋葬她，連死后都不承认她的性别。玛莎坐在后排，既是哀悼，也是恐惧——她不想成为下一张照片。
 **读者视角提示**：注意 buried her in a suit 这个细节：暴力夺走生命，家庭夺走身份；两层否定叠在一起。
 

@@ -53,7 +53,7 @@ modified: "2026-12-12"
 > **原句 5:** "Enid pushes off the sink and into her stepmother, wrapping her arms around her, her face pressed snugly against Martha’s stomach, just below her breasts. Martha hugs her back tightly. Still squished against Martha, her voice squeaks out, “Should we eat ice cream and watch romcoms like they do in the movies?”"
 
 **中文理解**：恩迪离开水槽，扑进继母怀里，双臂环住她，脸紧贴着她胸口下方的肚子。玛莎紧紧回抱。恩迪仍贴着她，声音闷闷地挤出来：「我们要不要吃冰淇淋、看浪漫喜剧，就像电影里那样？」
-**关键词**：pushes off the sink / wraps her arms / pressed against Martha’s stomach / hugs her back / ice cream and romcoms
+**关键词**：pushes off the sink / wrapping her arms / pressed against Martha’s stomach / hugs her back / ice cream and romcoms
 **为什么这样写**：恩迪的脸贴着的正是她怀孕的肚子——这个拥抱同时抱住继母和未出生的孩子。最后一句是标准的少女请求，把一场关于血、母亲和身份的谈话落回日常。
 **读者视角提示**：注意她的脸在肚子下方，不是胸口；她抱住的既是玛莎，也是那个孩子。
 

@@ -26,7 +26,7 @@ modified: "2026-12-12"
 > **原句 2:** "Finally, her face, her gorgeous face. She’s nearly unrecognizable, so puffy, disfigured. The eyelid of her left eye is so inflamed that she cannot open it. Rimmed by crusting oozing sores, her lips bulge out, unable to fully close, her throat always dry. Without her dentures, her gums are crimson, sickly, hanging on to a few straggling teeth. A trail of dribble slips out of her mouth onto her chin."
 
 **中文理解**：最后是她的脸，她那张美丽的脸。她几乎认不出来了，浮肿、变形。左眼睑肿得睁不开，周围是结痂流脓的疮；嘴唇肿得合不拢，喉咙总是干。没有假牙，牙龈深红病态，只剩几颗零落的牙。一缕口水从嘴角滑到下巴。
-**关键词**：her gorgeous face / unrecognizable / inflamed / oozing sores / crimson gums / straggling teeth / dribble
+**关键词**：her gorgeous face / unrecognizable / inflamed / oozing sores / gums are crimson / straggling teeth / dribble
 **为什么这样写**：叙述从脚一路扫到脸，像在验尸；「her gorgeous face」是反讽，也是她仍在用的旧标签。身体的每一处都在叛变，最惨的是她曾最骄傲的地方。
 **读者视角提示**：注意叙述者没有同情，只有清单；这种冷静让恐怖更重。
 

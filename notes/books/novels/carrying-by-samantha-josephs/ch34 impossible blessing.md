@@ -34,7 +34,9 @@ modified: "2026-12-12"
 >
 > “Don’t you, don’t you touch me. That is my husband out there.”
 >
-> She wags her finger in his face. “I don’t know what you think this is, what we are, but this is not some horny little game to me. This is my life. And I will do anything, I will end you to protect it.”"
+> She wags her finger in his face. “I don’t know what you think this is, what we are, but
+>
+> this is not some horny little game to me. This is my life. And I will do anything, I will end you to protect it.”"
 
 **中文理解**：她低声咆哮：「你不能这样对我，你这冷笑的小混蛋。」Bruce 转身，毫不在意地走近：「没想到在这儿见到你。」她说：「别，别碰我。我丈夫就在外面。」她在他脸前晃手指：「我不知道你以为这是什么、我们算什么，但对我来说这不是什么发情的小游戏。这是我的生活。我会做任何事，我会毁了你来保护它。」
 **关键词**：sneering little shit / didn’t expect / touch me / my husband / this is my life / end you
