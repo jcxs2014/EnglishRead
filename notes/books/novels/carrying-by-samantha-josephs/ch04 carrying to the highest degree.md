@@ -58,7 +58,21 @@ modified: "2026-12-12"
 **为什么这样写**：书名在这里落地：carry 既是「携带」，也是舞会俚语里的「压倒全场」。叙述者先用一整句解释这个词的来历，再把 Martha is a trans woman 放进同一段——她的性别身份和她的表演天赋被同一个词统起来。stealth 不是躲藏，是让所有人看见一个完美版本，却不知道版本从哪来。
 **读者视角提示**：这一句之前，读者只知道她在骗丈夫；这一句之后，整本书的「怀孕」都换了重量。回头看她买的牛肝和猪血，那不只是一场戏的道具。
 
-> **原句 5:** "“This is the home stretch,” she whispers. “No more lies. Or no more new lies, just the old ones settling in. Nice and cozy.” She grabs his arm and gives his bicep a squeeze, pretending to be impressed. “How do you have the time to look this handsome?”
+> **原句 5:** "Roger relents. “Tell Leon it was a complete miscarriage. The bleeding has completely stopped, and all of the pregnancy tissue has been expelled. And that you need to wait to try again until you get your next period, so a month. Or whenever you decide that is.”"
+
+**中文理解**：罗杰让步，教她告诉莱昂这是一次完全流产：出血已经完全停止，妊娠组织已全部排出；还要说下次月经来之前不能重试，也就是一个月，或者由她决定什么时候。
+**关键词**：relents / complete miscarriage / tissue has been expelled / next period / whenever you decide
+**为什么这样写**：医生替她把谎话写成了病历：出血、组织、时间表，每一项都像临床结论。最后一句「或者由你决定」把时间控制权交回她手里——他不仅提供了说辞，还替她保留了随时改期的余地。
+**读者视角提示**：这套说辞是她接下来对莱昂的官方版本；注意它有多具体，越具体越难被戳穿。
+
+> **原句 6:** "She starts peeling off the Estratab label. He refuses to relabel it for her as that would be illegal. He hasn’t done anything entirely unethical yet, always voicing his concern. He can’t stop her from relabeling it herself when she gets in the car. Leon doesn’t see estrogen in his medicine cabinet, but levocetirizine, her supposed allergy prescription. She puts the pill bottle in her purse. “The good stuff.”"
+
+**中文理解**：她开始撕掉 Estratab 的标签。罗杰拒绝替她重贴，因为那是违法的；他还没做过完全越界的事，总在表达担忧。但他拦不住她上车后自己贴。莱昂在药柜里看到的不是雌激素，而是 levocetirizine——她所谓的抗过敏药。她把药瓶放进包里，说「好东西」。
+**关键词**：Estratab label / illegal / medicine cabinet / levocetirizine / allergy prescription / good stuff
+**为什么这样写**：她的隐身不靠手术，靠一张药瓶标签：把雌激素写成抗过敏药，把每天的激素变成家常药。罗杰的「违法」挡不住她，因为他只能拒绝动手，不能阻止她；「好东西」是她对整套骗局的昵称。
+**读者视角提示**：注意莱昂看到的是标签，不是药；这个家的信任建立在贴纸上。
+
+> **原句 7:** "“This is the home stretch,” she whispers. “No more lies. Or no more new lies, just the old ones settling in. Nice and cozy.” She grabs his arm and gives his bicep a squeeze, pretending to be impressed. “How do you have the time to look this handsome?”
 >
 > He can never stay mad at mother."
 
