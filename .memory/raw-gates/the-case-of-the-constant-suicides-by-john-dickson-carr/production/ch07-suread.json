@@ -1,0 +1,61 @@
+{
+ "book": "the-case-of-the-constant-suicides-by-john-dickson-carr",
+ "chapter": "ch07",
+ "text": "notes/books/mystery-thriller/the-case-of-the-constant-suicides-by-john-dickson-carr/text/ch07_chapter_7.txt",
+ "facts": [
+  {
+   "fact": "塔顶房间唯一的门，锁被从门框上撬掉，门闩座也被扭脱",
+   "anchor": "had its lock torn out from the frame",
+   "start": 949,
+   "end": 985
+  },
+  {
+   "fact": "那扇朝湖的窗是后来加大的现代改装，双开如法国窗",
+   "anchor": "It was clearly a modern addition",
+   "start": 1350,
+   "end": 1382
+  },
+  {
+   "fact": "Chapman 指出墙厚三英尺，不可能探身取帘时失足",
+   "anchor": "It’s three feet thick: good old feudal wall.",
+   "start": 5510,
+   "end": 5554
+  },
+  {
+   "fact": "窗扣上只有死者本人的指纹",
+   "anchor": "only Mr. Campbell’s fingerprints, on the catch of the window",
+   "start": 6983,
+   "end": 7043
+  },
+  {
+   "fact": "运狗箱次日被发现时两只搭扣都扣着",
+   "anchor": "Both clasps on that thing were found fastened on the following morning.",
+   "start": 12076,
+   "end": 12147
+  },
+  {
+   "fact": "Alan 设想箱里装的是毒蛇或大蜘蛛",
+   "anchor": "a big spider, or a poisonous snake of some kind",
+   "start": 10207,
+   "end": 10254
+  },
+  {
+   "fact": "箱子一端嵌着一块长方形铁丝网，用来透气",
+   "anchor": "An oblong grating of wire at one end",
+   "start": 8782,
+   "end": 8818
+  },
+  {
+   "fact": "Chapman 重建：他起身走到窗边，开窗，故意跳下",
+   "anchor": "deliberately threw himself out",
+   "start": 7545,
+   "end": 7575
+  },
+  {
+   "fact": "Duncan 说 Alec Forbes 找不到人",
+   "anchor": "Alec Forbes can’t be found.",
+   "start": 14656,
+   "end": 14683
+  }
+ ]
+}
