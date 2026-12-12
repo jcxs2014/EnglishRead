@@ -1,0 +1,73 @@
+{
+ "book": "the-coldest-war-by-m-p-woodward",
+ "chapter": "ch10",
+ "text": "notes/books/novels/the-coldest-war-by-m-p-woodward/text/ch10_chapter_8.txt",
+ "facts": [
+  {
+   "fact": "克里姆林宫会议，Drago 向总统 Yermilov 汇报 AVRORA 一小时。",
+   "anchor": "Wearing his best charcoal suit, Colonel General Yevgeny Drago sat with his president, among the crystal carafes and folders stamped with the imperial crest.",
+   "start": 680,
+   "end": 836
+  },
+  {
+   "fact": "Volnar Energiya 的 Sidorov 管线被 Zorya Null 炸毁，他的收入预测只有去年不到一成。",
+   "anchor": "Sergei Sidorov, the chief executive of Volnar Energiya, the Russian gas behemoth that had operated the Siberian pipeline blown to bits by the Zorya Null.",
+   "start": 1039,
+   "end": 1192
+  },
+  {
+   "fact": "Yermilov 追问收入预测，Sidorov 说这还是乐观估计。",
+   "anchor": "Your revenue projection is less than ten percent of last year’s.",
+   "start": 1376,
+   "end": 1440
+  },
+  {
+   "fact": "气运不出去就停液化、封存油井，天然气只能内部消化、压低国内价格。",
+   "anchor": "No point liquefying gas we cannot store or ship.",
+   "start": 1909,
+   "end": 1957
+  },
+  {
+   "fact": "总参谋长 Popov 支持 AVRORA：没有硬通货就维持不了乌克兰行动和国防生产，只能现在动手。",
+   "anchor": "I support AVRORA,” Popov said",
+   "start": 2449,
+   "end": 2478
+  },
+  {
+   "fact": "两艘导弹潜艇已从 Petropavlovsk 开往 Murmansk，Novosibirsk 载 Kalibr 高超音速导弹。",
+   "anchor": "Two missile subs have already sailed from Petropavlovsk to Murmansk.",
+   "start": 3400,
+   "end": 3468
+  },
+  {
+   "fact": "美方通常会在 Barents 与 GIUK 海峡布监听，但水面舰跟不进冰层、空域也会关闭。",
+   "anchor": "their surface ships won’t be able to follow us into the ice—and the airspace will be closed to them.",
+   "start": 4063,
+   "end": 4163
+  },
+  {
+   "fact": "Yermilov 指出反制 NATO 全靠卫星，单点故障在 Penskyy。",
+   "anchor": "A single source of failure depending on Penskyy.",
+   "start": 5697,
+   "end": 5745
+  },
+  {
+   "fact": "Drago 回应 Kosmira 已有多个星座，32 颗刚入轨，与另外五百颗汇合，干扰系统测试通过。",
+   "anchor": "thirty-two satellites, which are now in low-earth orbit, joining five hundred others.",
+   "start": 6090,
+   "end": 6175
+  },
+  {
+   "fact": "Belkin 报 Mendeleev Ridge 基地：地幔羽流六个月抬升四十米，再加填料五十米，共九十米。",
+   "anchor": "Total elevation gain: ninety meters.",
+   "start": 7589,
+   "end": 7625
+  },
+  {
+   "fact": "Yermilov 终于点头放行 AVRORA：冰上行动、导弹工事与 maskirovka 一起启动。",
+   "anchor": "Da. We proceed,” he said flatly. “AVRORA moves now—the ice operation, the missile fortifications, the maskirovka.",
+   "start": 8375,
+   "end": 8488
+  }
+ ]
+}
