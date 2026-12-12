@@ -1,0 +1,403 @@
+{
+  "chapter": 39,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/cat-dragon-and-the-snow-fairies-by-samantha-birch/ch39 chapter 38.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/cat-dragon-and-the-snow-fairies-by-samantha-birch/text/ch39_chapter_38.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "Aloysia winced and sucked in air as the watch medic examined her left leg. She’d lifted the hem of her skirt, as instruc",
+          "ok": true,
+          "pos": 22
+        }
+      ],
+      "words": 50
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "Or your familiar,’ Takanashi volunteered abruptly, and Aloysia got the sense that he’d been working up to it. His voice ",
+          "ok": true,
+          "pos": 1970
+        }
+      ],
+      "words": 45
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "‘The legends say that the Great Bearcat could only be stopped by a creature of greater power. That this creature would a",
+          "ok": true,
+          "pos": 3167
+        }
+      ],
+      "words": 50
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "Aloysia turned and saw that Lán was being led into the undercroft by a female officer with shocking-pink hair. The woman",
+          "ok": true,
+          "pos": 4323
+        }
+      ],
+      "words": 40
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "‘I just can’t stop thinking about how she planned all this from the start,’ she blurted. ‘When we stayed up at the corn ",
+          "ok": true,
+          "pos": 6862
+        }
+      ],
+      "words": 52
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "‘It’s possible,’ Aloysia conceded. ‘But I think it’s more likely she knew exactly how you felt about her, and exactly wh",
+          "ok": true,
+          "pos": 7992
+        }
+      ],
+      "words": 70
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "She thought of the man who had been waiting for them there. Who had hidden his face under a blood-red hood and attacked ",
+          "ok": true,
+          "pos": 14237
+        }
+      ],
+      "words": 33
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "That was too much. Aloysia’s mind flooded with connections and theories that she needed him to understand, and she desce",
+          "ok": true,
+          "pos": 14925
+        }
+      ],
+      "words": 65
+    },
+    {
+      "block": "原句9",
+      "no": 9,
+      "segments": [
+        {
+          "text": "The slime mould Aloysia had last noticed at Maya’s cottage slithered towards the padlock. Its shiny green body hung out ",
+          "ok": true,
+          "pos": 19069
+        }
+      ],
+      "words": 46
+    },
+    {
+      "block": "原句10",
+      "no": 10,
+      "segments": [
+        {
+          "text": "‘Commander Anthis is willing to say you did everything Shikha did,’ Banning said matter-of-factly, as the slime mould re",
+          "ok": true,
+          "pos": 19839
+        }
+      ],
+      "words": 33
+    },
+    {
+      "block": "原句11",
+      "no": 11,
+      "segments": [
+        {
+          "text": "From all sides, watch officers were trying to make their way into the centre of the room, where Maya stood in her white ",
+          "ok": true,
+          "pos": 21122
+        }
+      ],
+      "words": 49
+    },
+    {
+      "block": "原句12",
+      "no": 12,
+      "segments": [
+        {
+          "text": "‘There is another way,’ the silk witch told them with her usual serenity. It was somewhat undercut by the well behind he",
+          "ok": true,
+          "pos": 22553
+        }
+      ],
+      "words": 39
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 39,
+        "关键词": 0,
+        "为什么这样写": 58,
+        "读者视角提示": 41
+      },
+      "cjk_ratio": {
+        "中文理解": 0.33,
+        "关键词": 0.0,
+        "为什么这样写": 0.74,
+        "读者视角提示": 0.67
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 40,
+        "关键词": 0,
+        "为什么这样写": 46,
+        "读者视角提示": 43
+      },
+      "cjk_ratio": {
+        "中文理解": 0.34,
+        "关键词": 0.0,
+        "为什么这样写": 0.61,
+        "读者视角提示": 0.52
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 42,
+        "关键词": 0,
+        "为什么这样写": 46,
+        "读者视角提示": 24
+      },
+      "cjk_ratio": {
+        "中文理解": 0.36,
+        "关键词": 0.0,
+        "为什么这样写": 0.61,
+        "读者视角提示": 0.32
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 26,
+        "关键词": 0,
+        "为什么这样写": 50,
+        "读者视角提示": 35
+      },
+      "cjk_ratio": {
+        "中文理解": 0.22,
+        "关键词": 0.0,
+        "为什么这样写": 0.62,
+        "读者视角提示": 0.55
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 59,
+        "关键词": 0,
+        "为什么这样写": 42,
+        "读者视角提示": 38
+      },
+      "cjk_ratio": {
+        "中文理解": 0.48,
+        "关键词": 0.0,
+        "为什么这样写": 0.38,
+        "读者视角提示": 0.58
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 82,
+        "关键词": 0,
+        "为什么这样写": 53,
+        "读者视角提示": 41
+      },
+      "cjk_ratio": {
+        "中文理解": 0.68,
+        "关键词": 0.0,
+        "为什么这样写": 0.64,
+        "读者视角提示": 0.54
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 39,
+        "关键词": 0,
+        "为什么这样写": 43,
+        "读者视角提示": 38
+      },
+      "cjk_ratio": {
+        "中文理解": 0.53,
+        "关键词": 0.0,
+        "为什么这样写": 0.51,
+        "读者视角提示": 0.59
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 43,
+        "关键词": 0,
+        "为什么这样写": 57,
+        "读者视角提示": 34
+      },
+      "cjk_ratio": {
+        "中文理解": 0.21,
+        "关键词": 0.0,
+        "为什么这样写": 0.59,
+        "读者视角提示": 0.47
+      }
+    },
+    {
+      "block": "原句9",
+      "cjk": {
+        "中文理解": 30,
+        "关键词": 0,
+        "为什么这样写": 47,
+        "读者视角提示": 36
+      },
+      "cjk_ratio": {
+        "中文理解": 0.23,
+        "关键词": 0.0,
+        "为什么这样写": 0.47,
+        "读者视角提示": 0.49
+      }
+    },
+    {
+      "block": "原句10",
+      "cjk": {
+        "中文理解": 44,
+        "关键词": 0,
+        "为什么这样写": 49,
+        "读者视角提示": 37
+      },
+      "cjk_ratio": {
+        "中文理解": 0.27,
+        "关键词": 0.0,
+        "为什么这样写": 0.49,
+        "读者视角提示": 0.73
+      }
+    },
+    {
+      "block": "原句11",
+      "cjk": {
+        "中文理解": 38,
+        "关键词": 0,
+        "为什么这样写": 54,
+        "读者视角提示": 27
+      },
+      "cjk_ratio": {
+        "中文理解": 0.29,
+        "关键词": 0.0,
+        "为什么这样写": 0.59,
+        "读者视角提示": 0.4
+      }
+    },
+    {
+      "block": "原句12",
+      "cjk": {
+        "中文理解": 22,
+        "关键词": 0,
+        "为什么这样写": 43,
+        "读者视角提示": 46
+      },
+      "cjk_ratio": {
+        "中文理解": 0.17,
+        "关键词": 0.0,
+        "为什么这样写": 0.49,
+        "读者视角提示": 0.48
+      }
+    }
+  ],
+  "form": {
+    "h1": "39. Chapter 38",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 12,
+    "block_median": 15,
+    "block_range": [
+      10,
+      15
+    ],
+    "profile": "novels",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 12,
+    "quote_long": 0,
+    "segments": 12,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 4150,
+    "block_target": [
+      8,
+      13
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 40 章中位 15、最高 15（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}
