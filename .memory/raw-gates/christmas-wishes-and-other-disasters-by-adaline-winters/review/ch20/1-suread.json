@@ -1,0 +1,84 @@
+{
+  "chapter": "ch20",
+  "facts": [
+    {
+      "text": "群里 Barbara 提醒爱护公共道具，Frank 指她弄丢手铐钥匙，她说只是放错",
+      "anchor": "You lost the key to a pair of handcuffs, Barbara.",
+      "start": 273,
+      "end": 322
+    },
+    {
+      "text": "他撞见 Clara 开电话会同时给 Walter 喂饼干运作人质供餐",
+      "anchor": "What I hadn’t expected was to find Clara Bennett negotiating what appeared to be a multimillion-dollar business deal while simultaneously operating a hostage-feeding programme for an African gray parrot.",
+      "start": 1548,
+      "end": 1751
+    },
+    {
+      "text": "她说羽毛怪物劫持职业生涯，嘴空骂客户，已喂四十分钟",
+      "anchor": "Luke, this feathered little freak is holding my entire professional life hostage.”",
+      "start": 3315,
+      "end": 3397
+    },
+    {
+      "text": "他问麦是否静音，她扑键盘庆幸客户未闻",
+      "anchor": "Is your microphone still muted?",
+      "start": 4399,
+      "end": 4430
+    },
+    {
+      "text": "他看桌上文件、祖母马克杯、拖鞋、毯子，心想她属于这里",
+      "anchor": "She belonged here.",
+      "start": 5446,
+      "end": 5464
+    },
+    {
+      "text": "备战问答：答格纹非颜色，她说穿那么多算；中间名猜 Chad/Brad/Hunter 答 Thomas",
+      "anchor": "What’s my favourite color?” I asked.",
+      "start": 6697,
+      "end": 6733
+    },
+    {
+      "text": "她最爱圣诞甜点是祖母姜饼蛋糕带黏顶与酱汁，每年圣诞前夜做，她偷抠边角祖母推老鼠",
+      "anchor": "Gran’s gingerbread cake.” She glanced toward the kitchen.",
+      "start": 7559,
+      "end": 7616
+    },
+    {
+      "text": "他提议厨房一边做姜饼一边练问答",
+      "anchor": "Kitchen. We can make gingerbread and practice our questions at the same time.”",
+      "start": 8153,
+      "end": 8231
+    },
+    {
+      "text": "他找到配方铁盒举高卡片，先答题才给",
+      "anchor": "Here we go. Dorothy Bennett’s famous gingerbread cake.” Clara reached for it, but I held it above my head. “First question.”",
+      "start": 9922,
+      "end": 10046
+    },
+    {
+      "text": "问什么会让她最快乐，他答找到属于你的地方，她笑淡说太严肃",
+      "anchor": "Finding somewhere you belong.”",
+      "start": 16865,
+      "end": 16895
+    },
+    {
+      "text": "刚出炉蛋糕她尝后说像圣诞与童年，几乎闻祖母叫别偷吃",
+      "anchor": "It tastes like Christmas and childhood.”",
+      "start": 17928,
+      "end": 17968
+    },
+    {
+      "text": "冰箱上他写的心愿被金线整齐划掉，她否认动清单，烤箱计时自响",
+      "anchor": "A neat golden line ran straight through the words of the wish I made.",
+      "start": 20042,
+      "end": 20111
+    }
+  ],
+  "relations": [
+    "Clara 与 Luke 以问答与做蛋糕推进亲密"
+  ],
+  "numbers": [
+    "今晚测验",
+    "四十分钟喂鸟"
+  ]
+}

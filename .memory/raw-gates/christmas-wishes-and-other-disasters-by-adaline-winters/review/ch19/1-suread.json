@@ -1,0 +1,84 @@
+{
+  "chapter": "ch19",
+  "facts": [
+    {
+      "text": "群聊好友追问昨夜照片与接吻视频，Clara 否认只是冷了在庆祝",
+      "anchor": "RACHEL:",
+      "start": 102,
+      "end": 109
+    },
+    {
+      "text": "她睡得死沉，连续第四早在 Luke 身边醒来",
+      "anchor": "Islept like a log and for the fourth morning in a row, woke up next to Luke.",
+      "start": 976,
+      "end": 1052
+    },
+    {
+      "text": "他说她沙发上睡着，暖气仍坏，他抱她进房不让冻",
+      "anchor": "You fell asleep on the couch, practically mid-sentence. The heat is still misbehaving, so I brought you in here.",
+      "start": 1543,
+      "end": 1655
+    },
+    {
+      "text": "他递咖啡她夸男人中的神，他回别小看其才能",
+      "anchor": "You are a god among men, Mercer,” I uttered as I took a sip",
+      "start": 2399,
+      "end": 2458
+    },
+    {
+      "text": "他说若无感觉重复吻亦无损；她定赌约：今晚赢就吻他",
+      "anchor": "If you felt nothing, you have nothing to lose.”",
+      "start": 4299,
+      "end": 4346
+    },
+    {
+      "text": "晚间堆雪人宣布 Hollywick 转折，掏手铐",
+      "anchor": "our couples shall build a snowman. But as with all these challenges, we need to give them a little Hollywick twist.”",
+      "start": 5224,
+      "end": 5340
+    },
+    {
+      "text": "Marjorie 沿线铐每对，到 Luke 与 Clara 笑如魔鬼",
+      "anchor": "Going down the line, she handcuffed each couple as they presented their wrists",
+      "start": 5660,
+      "end": 5738
+    },
+    {
+      "text": "十五分钟铐在一起堆，轮流摔倒笑成一团，雪人垮",
+      "anchor": "It was uncoordinated at best.",
+      "start": 7111,
+      "end": 7140
+    },
+    {
+      "text": "评判要解铐，Marjorie 说钥匙弄丢翻口袋无",
+      "anchor": "Oh, I seem to have misplaced it.”",
+      "start": 9119,
+      "end": 9152
+    },
+    {
+      "text": "她慌挖雪，他说回家有工具剪开，她镇定",
+      "anchor": "“Clara, stop,” Luke instructed. “I have tools at Hawthorn House. Let’s go home, and I can cut us free.",
+      "start": 9703,
+      "end": 9805
+    },
+    {
+      "text": "到家门口她雪砸他脸，他低吼扑她进雪堆打雪仗至冷",
+      "anchor": "Several seconds passed before he growled and tackled me into a fluffy mound of snow.",
+      "start": 10805,
+      "end": 10889
+    },
+    {
+      "text": "心愿清单又两条被划：堆雪人、打雪仗",
+      "anchor": "Two more lines were drawn through two more wishes. Build a snowman and snowball fight.",
+      "start": 12165,
+      "end": 12251
+    }
+  ],
+  "relations": [
+    "Clara 与 Luke 赌约与雪地亲密"
+  ],
+  "numbers": [
+    "第四早晨",
+    "十五分钟"
+  ]
+}
