@@ -77,7 +77,7 @@ modified: "2026-12-12"
 
 > **原句 6:** "And apparently, Live, from Nashville! loved it, too."
 
-**中文理解**：Barry 和 Live, from Nashville! apparently 都爱上了这首 duet 版。
+**中文理解**：Barry 和那档纳什维尔直播节目显然都爱上了这首二重唱版。
 
 **关键词**：apparently / Live, from Nashville!
 

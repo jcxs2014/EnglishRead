@@ -29,7 +29,7 @@ modified: "2026-12-12"
 
 > **原句 2:** "I’m finally living my dream of being a working songwriter."
 
-**中文理解**：她终于living着自己成为 working songwriter 的梦想。
+**中文理解**：她终于过上了成为职业词曲作者的梦想生活。
 
 **关键词**：finally living my dream / working songwriter
 
@@ -41,7 +41,7 @@ modified: "2026-12-12"
 
 > **原句 3:** "I feel like I’m being pulled in a million different directions."
 
-**中文理解**：她感觉自己被拉向 million different directions（上百万个不同方向）。
+**中文理解**：她感觉自己被拉向成千上万个不同方向。
 
 **关键词**：pulled in a million different directions / drop the ball
 
