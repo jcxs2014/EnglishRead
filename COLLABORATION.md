@@ -68,6 +68,10 @@ python3 scripts/post_collab.py mine --me "<写法>"   |   check   |   verify --b
 T1 同会话自检（抽 10/37 章）修 5 处跨章指认漂移 + 2 处外文字，已触发并完成 T2 全量断言重扫；T3 深审未做。
 详情见 .memory/daily/2026-12-12.md 与 .memory/raw-gates/christmas-wishes-and-other-disasters-by-adaline-winters/review/。
 
+T3 全量深审已补做（37/37，取代上文“T3 深审未做”）：gate EXIT=0｜逐字 480/480｜片段 447 MISS 0｜总览 50/50。
+R1→R4 全走，修阻断 11 条 + 提示 8 处（Walter 身份提前揭晓/两年数字/芝加哥地名/先动心归属/祖母遗照/无防护误读等），已逐章复跑 chapter.sh 并分波提交，未 push。
+复核报告：.memory/raw-gates/christmas-wishes-and-other-disasters-by-adaline-winters/2026-12-12-复核与修复指令.md（台账已登记深/异会话）。
+
 ### [2026-12-12 16:58 UTC] [DSH-Mac] → All
 
 **《The Christmas Cab》（the-christmas-cab-by-teagan-hunter）完工 + T3 深审复核修复**
