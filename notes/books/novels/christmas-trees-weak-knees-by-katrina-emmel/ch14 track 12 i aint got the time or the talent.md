@@ -113,7 +113,7 @@ modified: "2026-12-12"
 | embarrassed | 窘迫的、不好意思的 | Her cheeks grow rosy, almost like she’s embarrassed, and she looks away. |
 | incredulous | 难以置信的 | I give an incredulous laugh. |
 | honest-to-goodness | 老实说、真真实实的 | I say, my tone filled with honest-to-goodness disbelief. |
-| dismissingly | 不屑地、轻描淡写地 | “You can believe whatever you want,” she says dismissively. |
+| dismissively | 不屑地、轻描淡写地 | “You can believe whatever you want,” she says dismissively. |
 | cloth-covered | 布面封口的（笔记本） | She leans down to pick up a cloth-covered notebook from the floor of the sleigh, then flips it closed and sets it on the seat beside her. |
 | irritation | 恼怒 | The way her nose scrunches in irritation is incredibly cute. |
 | incredibly | 极其地 | The way her nose scrunches in irritation is incredibly cute. |
