@@ -20,7 +20,7 @@ modified: "2026-12-12"
 
 **中文理解**：肉铺里，玛莎开口要两磅带骨带皮的鸡胸；屠夫在沾血的围裙上擦手，从胡子底下露出笑，回她一句「马上好，美人。」
 **关键词**：bone-in / blood-stained apron / mustache / beautiful
-**为什么这样写**：开篇不写她是谁、在哪、为什么买，只给一张点单和一张笑脸；「血渍围裙」在肉铺里再正常不过，却先把「血」放进了读者的视野。屠夫叫她 beautiful，说明她在这里是熟客、是被看得顺眼的女人——这一层体面，和她买的东西形成落差。
+**为什么这样写**：开篇不写她是谁、在哪、为什么买，只给一张点单和一张笑脸；「血渍围裙」在肉铺里再正常不过，却先把「血」放进了读者的视野。屠夫叫她 beautiful，说明她在这里是被看得顺眼的女人——这一层体面，和她买的东西形成落差。
 **读者视角提示**：注意她买的是带骨带皮的整块鸡胸，不是现成肉馅；这个细节说明她要自己处理，而不是随便做顿饭。
 
 > **原句 2:** "Martha’s a vision in a light blue wrap dress and just the right amount of makeup for a happily married 39-year-old in Brentwood on this August Sunday. She carries herself like a ‘50s housewife, except for the Apple Watch and the tasteful hint of Botox."
@@ -28,7 +28,7 @@ modified: "2026-12-12"
 **中文理解**：她穿浅蓝裹身裙，妆容不多不少，正是一个住在布伦特伍德的三十九岁幸福已婚女人在八月星期天该有的样子。她举手投足像五十年代的主妇，只差一块 Apple Watch 和一点恰到好处的肉毒。
 **关键词**：vision / wrap dress / happily married / ‘50s housewife / Botox
 **为什么这样写**：这一句把「完美妻子」从头到脚量了一遍：颜色、年龄、住址、婚姻状态，甚至星期几。‘50s housewife 与 Apple Watch、Botox 并置，说明这份古典主妇形象是花钱和科技维持出来的；叙述者越是精确地报出这些标签，越像在展示一件陈列品。
-**读者视角提示**：注意「恰到好处」在全章出现两次（just the right amount / tasteful hint）——她的世界由「刚刚好」构成，多一点少一点都不行。
+**读者视角提示**：注意「恰到好处」的语义在全章出现两次（just the right amount / tasteful hint）——她的世界由「刚刚好」构成，多一点少一点都不行。
 
 > **原句 3:** "“Could I also get a quarter pound of beef liver?”
 >
@@ -39,7 +39,7 @@ modified: "2026-12-12"
 **中文理解**：她再要四分之一磅牛肝，屠夫应一声「好嘞」；紧接着她问店里有没有猪血。
 **关键词**：beef liver / quarter pound / pig’s blood
 **为什么这样写**：牛肝的分量被压到四分之一磅，猪血则用问句轻轻带出，像在问有没有某种不常见的调料。两样东西都不属于一顿家常晚餐的常规采购，但她的语气和买鸡胸时一模一样——异常被放进了日常的节奏里，反而更扎眼。
-**读者视角提示**：牛肝和猪血是后面那场戏的道具；留意她买的分量都很小，说明用途不是吃。
+**读者视角提示**：牛肝只要四分之一磅，猪血也只问有没有；这些分量不像一顿家常晚餐，用途不是吃。
 
 > **原句 4:** "“We might have some frozen in the back. What are you making? Blood sausage?”
 >
