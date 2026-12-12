@@ -17,7 +17,7 @@ modified: "2026-12-12"
 
 > **原句 1:** "But sending the wrong file was just the inciting incident."
 
-**中文理解**：但发错文件只是 inciting incident（引发事件）。
+**中文理解**：但发错文件只是引发整场风波的事件。
 
 **关键词**：sending the wrong file / inciting incident
 
@@ -98,7 +98,7 @@ modified: "2026-12-12"
 | off-kilter | 不平衡的、失常的 | Thinking on my feet has never been my strong suit, and talking with Barry always throws me off-kilter. |
 | overlooking | 忽视 | She’s right to feel let down and overlooked. |
 | meaningful | 有意义的 | I have to do something meaningful to show her just how much she means to me and how sorry I truly am. |
-| memorizing | 记住 | I want to watch her favorite movies together. Memorize her go-to coffee order. |
+| hollow | 空洞的 | Somehow, the space seems hollow without her. |
 | constructive | 有建设性的 | I might as well do something constructive with my time while I wait. |
 | melancholy | 忧郁 | The sky is a wintery gray, perfect for my current mood: cloudy with a side of melancholy. |
 | sunglasses | 太阳镜 | It’s the kind of day when you can’t really decide if sunglasses are beneficial or not. |

@@ -17,7 +17,7 @@ modified: "2026-12-12"
 
 > **原句 1:** "I yank my lyric notebook from its spot on the bookshelf and pull it open."
 
-**中文理解**：她从架子上 yank（猛地拽）出 lyric notebook 并拉开它。
+**中文理解**：她从架子上猛地拽出歌词笔记本并拉开它。
 
 **关键词**：yank my lyric notebook / pull it open
 
@@ -41,7 +41,7 @@ modified: "2026-12-12"
 
 > **原句 3:** "Cold Hard Kash"
 
-**中文理解**：她把这首歌命名为 Cold Hard Kash（冷酷无情的 Kash）。
+**中文理解**：她把这首歌命名为《冷酷无情的卡什》。
 
 **关键词**：Cold Hard Kash
 

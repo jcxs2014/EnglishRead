@@ -17,7 +17,7 @@ modified: "2026-12-12"
 
 > **原句 1:** "It’s been a whirlwind week in Nashville."
 
-**中文理解**：Nashville 的这一周是 whirlwind（旋风般）的一周。
+**中文理解**：纳什维尔的这一周是旋风般的一周。
 
 **关键词**：whirlwind week / Nashville
 
