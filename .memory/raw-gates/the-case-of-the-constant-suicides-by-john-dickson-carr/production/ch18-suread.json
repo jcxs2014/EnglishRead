@@ -1,0 +1,67 @@
+{
+ "book": "the-case-of-the-constant-suicides-by-john-dickson-carr",
+ "chapter": "ch18",
+ "text": "notes/books/mystery-thriller/the-case-of-the-constant-suicides-by-john-dickson-carr/text/ch18_chapter_18.txt",
+ "facts": [
+  {
+   "fact": "Colin 举枪，从枪管里看 Kathryn 的脸",
+   "anchor": "holding up the gun so that he could look at her through one of the barrels",
+   "start": 98,
+   "end": 172
+  },
+  {
+   "fact": "Colin 一听自己中毒，就明白与 Angus 用的是同一种干冰",
+   "anchor": "Artificial ice. Same as Angus.",
+   "start": 1038,
+   "end": 1068
+  },
+  {
+   "fact": "Swan 辩解：报道里必须加\"性\"的角度",
+   "anchor": "I had to get the sex angle into the story",
+   "start": 3749,
+   "end": 3790
+  },
+  {
+   "fact": "Alan 当着众人正式求婚",
+   "anchor": "will you do me the honor of becoming my wife",
+   "start": 4391,
+   "end": 4435
+  },
+  {
+   "fact": "Kathryn 哭着怪他为什么不体面地求婚，非要靠胁迫",
+   "anchor": "why couldn’t you do it decently",
+   "start": 4550,
+   "end": 4581
+  },
+  {
+   "fact": "Elspat 自嘲是个\"老掉牙的老太婆\"，仍愿给两人祝福",
+   "anchor": "If the blessin’ of an auld snaggletooth body’s",
+   "start": 7550,
+   "end": 7596
+  },
+  {
+   "fact": "Elspat 当众说出真相：Angus 是自杀",
+   "anchor": "Angus had killed himself",
+   "start": 9643,
+   "end": 9667
+  },
+  {
+   "fact": "Swan 说 Forbes 留下字条承认杀了 Angus",
+   "anchor": "left a note admitting he killed Mr. Campbell",
+   "start": 10550,
+   "end": 10594
+  },
+  {
+   "fact": "旁白：一个活生生的、受伤的人从 Elspat 愤怒的泥壳后面露出来",
+   "anchor": "emerged from behind the angry clay",
+   "start": 10908,
+   "end": 10942
+  },
+  {
+   "fact": "Alan 说必须让 Elspat 继续相信这个版本",
+   "anchor": "that’s what Elspat has got to go on believing",
+   "start": 12388,
+   "end": 12433
+  }
+ ]
+}
