@@ -1,0 +1,67 @@
+{
+ "book": "a-classic-case-of-murder-by-daryl-wood-gerber",
+ "chapter": "ch05",
+ "text": "notes/books/mystery-thriller/a-classic-case-of-murder-by-daryl-wood-gerber/text/ch05_chapter_4.txt",
+ "facts": [
+  {
+   "fact": "六点 Lillian 带祖母 Magda 和一车 costume choices 到 inn，Evelyn 提供了服装。",
+   "anchor": "My grandmother Magda is with me. Evelyn came through with a wealth of costume choices.",
+   "start": 918,
+   "end": 1004
+  },
+  {
+   "fact": "三分钟内衣架被推进门，客人们围看 top hats、bonnets 等服装并在不到一小时内定好。",
+   "anchor": "Three minutes later, Lillian and the men wheeled in the racks.",
+   "start": 2344,
+   "end": 2406
+  },
+  {
+   "fact": "Gilbert 说 novella 是 remarkable specimen、gilt edges pristine、worth a pretty penny，但须与 Miss Blair 商量估值。",
+   "anchor": "Indeed. The novella is a remarkable specimen.",
+   "start": 6854,
+   "end": 6899
+  },
+  {
+   "fact": "Ozzie 说 Scroggie 不会卖、会攥着宝贝进坟墓，甚至换金币陪葬。",
+   "anchor": "I wouldn’t be surprised if, in the end, he doesn’t cash it all in for gold coins and surround himself with them in his grave.",
+   "start": 7479,
+   "end": 7604
+  },
+  {
+   "fact": "Yale 说 Freddy 拿到 law school 全额奖学金，自己嫉妒，想当律师却毕业即须工作，如今做 process server。",
+   "anchor": "he got a full scholarship to law school",
+   "start": 10699,
+   "end": 10738
+  },
+  {
+   "fact": "晚饭后 Tegan 宣布去 parlor 揭幕 novella，每人赠一册皮面《A Christmas Carol》。",
+   "anchor": "Allie will remove the drape hiding the novella so you can take a peek.",
+   "start": 12104,
+   "end": 12174
+  },
+  {
+   "fact": "Dalton 自称 historian、Dickens 粉丝、British Museum trustee、Knight Bachelor，专程为初版揭幕而来。",
+   "anchor": "I’m a scholar, if you will, a historian, and a particular fan of Dickens’s work.",
+   "start": 15433,
+   "end": 15513
+  },
+  {
+   "fact": "Xenia 指出展盒没锁、没焊在 pedestal 上，小偷会整盒搬走。",
+   "anchor": "A thief would take the entire box should they want to steal it.",
+   "start": 18590,
+   "end": 18653
+  },
+  {
+   "fact": "Felicity 低声对 Freddy 说他叔叔不会 bail out 他们，须找 lender。",
+   "anchor": "Your uncle will not bail us out. We need to find a lender.",
+   "start": 20310,
+   "end": 20368
+  },
+  {
+   "fact": "Ozzie 靠墙偷听这对夫妻，malicious gaze fixed 在他们身上假装看手机。",
+   "anchor": "Ozzie, who had positioned himself near the paneled wall, was craning an ear.",
+   "start": 20431,
+   "end": 20507
+  }
+ ]
+}
