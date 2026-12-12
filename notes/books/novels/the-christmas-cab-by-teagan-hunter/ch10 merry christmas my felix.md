@@ -6,9 +6,9 @@ modified: "2026-12-12"
 # 10. Chapter 10
 
 ## 本章导航
-- **一句话概括**：Felix 视角：表白摊牌后 Juniper 笑着承认自己浪费了三年、十四岁起就喜欢他，两人第一次真正上床；凌晨三点二十一分他在厨房穿着衬衫的她身边醒来再亲热，无套时她抓住他说没事，他说三年没被检查是因为没必要碰别人，章末抱她回床入睡。
+- **一句话概括**：Felix 视角：表白摊牌后 Juniper 笑着承认自己浪费了三年、十四岁起就喜欢他，两人第一次真正上床；凌晨三点二十一分他醒来发现床空、确认她还在屋里，后在厨房再亲热，无套时她抓住他说没事，他说三年没被检查是因为没必要碰别人，章末抱她回床入睡。
 - **情感弧线位置**：前半是摊牌后的松动：她不逃、主动说上楼，把三年前的醉吻与逃走说成共同浪费的时间；中段是身体确认后的安静“谢谢你，如我所盼”；后半凌晨厨房再转亲密，最后落回“下周她回加州、得找 Jonah 解释”的悬置，甜里带着期限。
-- **Tropes 兑现/反转**：兑现“青梅竹马迟到告白”：十四岁邮箱、十五岁打架、十七岁生日赶回三段旧事翻出，她说 My Felix 时他回“你他妈的是我的”并吻她；反转在“准备”——床上他备了套、她问是不是 always prepared，厨房里却没套、她主动喊停不住的他继续，作者用备与不备对照两个阶段的安全感。
+- **Tropes 兑现/反转**：兑现“青梅竹马迟到告白”：十四岁邮箱、十五岁打架、十七岁生日赶回三段旧事翻出，她说 My Felix 时他回“你说得对极了”（You’re damn right I am.）并吻她；反转在“准备”——床上他备了套、她问是不是 always prepared，厨房里却没套、她主动喊停不住的他继续，作者用备与不备对照两个阶段的安全感。
 - **人物弧线**：Felix 从“说完就认了、哪怕吓跑她”到“不想再坐着让期限溜走”，第一次不再因三年前的逃走而自责退场；Juniper 从 fling 式的吻转为明言需要与想要的区别，并能在无套时自己拍板说 We’re good。两人不再只靠吻躲话，事后也谈了谢谢与第二轮。
 - **叙事手法**：Felix 第一人称独白撑满全章：摊牌后的反复 At least now 三连、Need. Not want. 的单句分行、凌晨时间戳 3:21 AM 的硬切；性爱段用“慢亲—珍惜—她拉他进入”的节奏写同意，用“我还没被检查”的信息差把三年空窗写成忠诚证据。
 
@@ -36,7 +36,7 @@ modified: "2026-12-12"
 **中文理解**：她说她从十四岁就喜欢他：那年他告诉所有人是他开车毁了 Carol 先生的邮箱，明明知道是她骑自行车干的；十五岁冬天舞会那场风波后他为她打了 Philip Burr，她对他陷得更深。
 **关键词**：since I was fourteen; ruined Mr. Carol’s mailbox; with my bike; fell even harder; fifteen; beat up Philip Burr; winter formal fiasco
 **为什么这样写**：她不说抽象的“喜欢很久”，而是连摆两件可核查的旧事：替她顶罪与为她出头。十四岁的顶包写保护，十五岁的打架写偏爱，两段都发生在友情壳子之内，所以告白不是突袭，而是把旧账翻到台面结清。
-**读者视角提示**：注意四岁与十五岁的间隔制造了“早就开始”的证据链：先是替她担责，再是为她动手。后面十七岁生日那段在本章后半被她继续说完，这里先记住顺序—— mailbox 在前，Philip Burr 在后，别把两件事的话题混成一句。
+**读者视角提示**：注意十四岁与十五岁这组年龄差制造了“早就开始”的证据链：先是替她担责，再是为她动手。后面十七岁生日那段在本章后半被她继续说完，这里先记住顺序—— mailbox 在前，Philip Burr 在后，别把两件事的话题混成一句。
 
 > **原句 5:** "“Upstairs,” she murmurs, breathless. “What?” “Upstairs,” she repeats. She grabs my hand, pulling me through the kitchen and the living room, and I let her. I let her take me into her room, following behind her and watching the sway of her hips and how the satin moves at her waist."
 **中文理解**：她喘着气低声说“上楼”，他问什么，她重复一遍上楼；她抓住他的手把他拉过厨房和客厅，他任她拉着自己进房间，跟在她身后看她的臀部摇动与腰间缎面料的移动。
@@ -47,7 +47,7 @@ modified: "2026-12-12"
 > **原句 6:** "I pause, glancing up at her, and I hate that I can tell right away she’s not joking. Her bottom lip is trapped between her teeth, her eyes soft and unsure. “I had every intention of taking you home tonight, Juniper.”"
 **中文理解**：他停下瞥向她，立刻看出她不是在开玩笑，他讨厌自己看得这么准；她的下唇被咬在齿间，眼神柔软而不确定；他说自己今晚本来就打算送她回家，Juniper。
 **关键词**：glancing up at her; not joking; bottom lip is trapped between her teeth; soft and unsure; every intention of taking you home
-**为什么这样写**：停顿与咬唇两个小动作先把“玩笑感”抽走，再用一句直白的话把意图钉死。作者没有让他解释套的事，而是先回答她真正的担心：他带套不是临时起意，而是今晚送她回家时就已打算好。
+**为什么这样写**：停顿与咬唇两个小动作先把“玩笑感”抽走，再用一句直白的话把意图钉死——他先回答她真正的担心（今晚送她回家时就已打算好），套的事留到后文取套段再正面处理。
 **读者视角提示**：注意 not joking 的核查者仍是 Felix 本人：他从她的唇与眼神读出不安，再补一句意图。读者要分清，她的试探问句与他的回答之间隔着一层他的解读——这正是后半无套段他也要先核查她是否真心的前置练习。
 
 > **原句 7:** "“Felix,” she whispers as she hooks her leg around me, pulling me down, my cock slipping into her just a little. “I need you.” Need. Not want. I need her, too."

@@ -27,7 +27,7 @@ modified: "2026-12-12"
 **读者视角提示**：别把涂鸦读成闲笔：本章后半她还硬撑着不理他的提问，same 的防御方式从这里就开始了——手边只要有东西可躲，她就不开口。
 
 > **原句 3:** "“Mhmm. So big on it that you got two speeding tickets within six months of turning sixteen? Or how about that careless and imprudent driving you did when doing donuts in the Blizzard Inn parking lot?”"
-**中文理解**：她反唇相讥：他自称多重视安全，可十六岁刚满半年就收了两张超速罚单，还在 Blizzard Inn 停车场甩尾绕圈，开得又鲁莽又不审慎。
+**中文理解**：她反唇相讥：十六岁刚满半年就收了两张超速罚单，还在 Blizzard Inn 停车场甩尾绕圈，开得又鲁莽又不审慎。
 **关键词**：speeding tickets; within six months of turning sixteen; careless and imprudent driving; Blizzard Inn parking lot
 **为什么这样写**：两个追问一前一后砸过去，数字先行、画面补刀：先给两张罚单和半年期限，再用停车场绕圈把他的黑历史具象化。她反击的快与准，说明这段旧账她记得比谁都清。
 **读者视角提示**：“Mhmm”这个拖长鼻音是信号：她其实在认真拆台，而非随口接话；越熟的人越斗得开心，斗嘴在这里已经不是纯粹的拒绝。
@@ -47,7 +47,7 @@ modified: "2026-12-12"
 > **原句 6:** "The four words are like an ice bath, much colder than the wind at the airport earlier. They’re far too similar to the ones he spoke three years ago: “You shouldn’t have done that, Juniper.”"
 **中文理解**：那四个字像冰水澡，比先前在机场吹到的风还要冷；它们和三年前他说的话太像了——那句是“You shouldn’t have done that, Juniper.”，直译就是你不该那么做，Juniper。
 **关键词**：ice bath; three years ago; You shouldn’t have done that, Juniper
-**为什么这样写**：先用体感把降温写满，再把三年前的原句整句搬回来对位：过去是明确的拒绝，现在是含糊的四个字，效果却一样冷。读者不需要解释就明白，她的身体先于头脑把这两句连在了一起。
+**为什么这样写**：先用体感把降温写满，再把三年前的原句整句搬回来对位：过去是明确的拒绝，现在是 “We should go inside.” 这四个字，效果却一样冷。读者不需要解释就明白，她的身体先于头脑把这两句连在了一起。
 **读者视角提示**：留意“far too similar”的分寸：原文没有说两句完全相同，只是太像——像到她立刻把现在这句听成了三年前那句，这正是她心结未解的证据。
 
 ## 本章词汇

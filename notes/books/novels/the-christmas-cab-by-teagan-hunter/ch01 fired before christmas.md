@@ -45,25 +45,25 @@ modified: "2026-12-12"
 **读者视角提示**：“fifth”这个数字别读漏：满一周五次求助，说明她走前的工作分量，比她被开时公司承认的要大得多。
 
 > **原句 6:** "When I started to put my résumé in at a few other places with open accounting positions, I couldn’t make myself press send. It was like something was telling me no, saying that while I need money to pay my bills, it wasn’t the right path for me. So I just…didn’t. … Thanks to my frugal spending and squirreling away money from every paycheck, I’ll be okay for at least the next six months."
-**中文理解**：她投了几家会计岗却按不下发送键；靠节俭攒下的钱，接下来六个月不用为生计发愁，之后能不能靠圣诞的余韵熬过去，再看。
+**中文理解**：她投了几家会计岗却按不下发送键；靠节俭攒下的钱，接下来六个月不用为生计发愁。
 **关键词**：put my résumé in; press send; frugal spending; squirreling away; six months
 **为什么这样写**：先写动作卡住（按不下去），再写钱能撑多久：一个是态度，一个是退路。顺序保证读者先理解她为何不急着找工，再理解她凭什么敢不急。
 **读者视角提示**：“press send”按不下去不是懒：前文老公司五次求助已经暗示她不缺被需要感，卡住的其实是她对会计这条路本身的抗拒。
 
 > **原句 7:** "I sigh, tapping on the Uber icon on my phone and mentally preparing myself for the giant fare I’m about to rack up when I hear it—the unmistakable sound of “Jingle Bell Rock.” I whip my head up just as the Christmas Cab comes roaring to a stop, barely missing the curb in front of me in Blitz’s haste."
-**中文理解**：她在手机上点开 Uber，正为即将付出的巨额车费做心理准备时，圣诞歌曲响起，Christmas Cab 咆哮着刹在路边，差点撞上路缘，司机 Blitz 的冲劲吓得她倒退一步。
+**中文理解**：她在手机上点开 Uber，正为即将付出的巨额车费做心理准备时，圣诞歌曲响起，Christmas Cab 咆哮着刹在路边，差点撞上路缘。
 **关键词**：Uber icon; Jingle Bell Rock; Christmas Cab; roaring to a stop
 **为什么这样写**：先写最坏打算（打 Uber 付天价），再用声音先到、车后到制造反转；一句差点撞上路缘，把这个小镇的热情写成近乎莽撞的登场方式。
 **读者视角提示**：这辆车的名字出现得很晚才算正式认领：前面叙述者一直拿它当负担，此刻车声先到，等于小镇用最吵的方式把人接住。
 
 > **原句 8:** "“I know, I know, I’m late. Traffic on 405 was horrendous, and then I had to stop for coffee because there was no way I was making it another two hours without it. Well, would you believe those bastards gave me the wrong order?"
-**中文理解**：司机开口连认迟到：405 高速堵得糟透了，又去买了咖啡撑不住下一程；结果咖啡店还给了错单，他又回去重做。
+**中文理解**：司机开口连认迟到：405 高速堵得糟透了，又去买了咖啡撑不住下一程；结果咖啡店还给了错单。
 **关键词**：Traffic on 405; horrendous; coffee; wrong order
 **为什么这样写**：借口一串接一串，节奏越来越快：堵车、咖啡、错单、重做。读者在笑他啰嗦时其实在建立判断——这个人话多、实在、不太会藏着掖着。
 **读者视角提示**：别把这段当纯搞笑垫场：他把迟到原因全说完之前，叙述者还没认出他是谁，认出与否的落差正在这里蓄力。
 
 > **原句 9:** "It was a whole thing.” He waves one hand, clad in a bright white glove. “But I’m here now. Let’s get you loaded and on the way to Thistle Ridge. I…” The words die on his tongue as he looks up. He stands there with his mouth hanging open, an amber gaze that’s all too familiar trained on me as he takes me in for the first time in three years."
-**中文理解**：他说着把东西往后备箱推，手上戴着亮白手套；话说到一半卡住，抬头盯着她看，琥珀色的眼神认熟了一般——正是三年没见的那张脸。
+**中文理解**：他戴着亮白手套挥手，说一切都处理完了、上车去 Thistle Ridge；话说到一半卡住，抬头盯着她看，琥珀色的眼神认熟了一般——正是三年没见的那张脸。
 **关键词**：whole thing; white glove; tongue; amber gaze
 **为什么这样写**：前半句还在忙着安顿行李和道歉，后半句突然静止：话卡在舌头上。动静一停一顿，读者立刻知道认出了眼前的人。
 **读者视角提示**：白手套是正在进行中的接人装束：装扮说明他是来接人的小镇志愿者式人物，认出她之后的停顿才是真正的戏。

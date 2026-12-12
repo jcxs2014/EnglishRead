@@ -33,7 +33,7 @@ modified: "2026-12-12"
 **读者视角提示**：注意“厨房那一晚”的指向：这是三年前那次吻的夜晚。Felix 后面所有的心不在焉都有源头——不是这周才起的心，是三年都没散的心。
 
 > **原句 4:** "Honestly, that thought depresses me more than it should because I want to date Juniper Frost. Not just date her—I want to be with her. Want to laugh at nothing funny at all. Hold hands when everyone is looking. Snuggle together on cold nights like these."
-**中文理解**：说实话，哥哥只许“一晚约会”的想法让他比应有的更沮丧，因为他想和 Juniper Frost 约会——不只是约会，他想和她在一起；想一起笑那些根本不好笑的事，想在众人注视下牵手，想在这样的冷夜里依偎。
+**中文理解**：说实话，这个想法让他比应有的更沮丧，因为他想和 Juniper Frost 约会——不只是约会，他想和她在一起；想一起笑那些根本不好笑的事，想在众人注视下牵手，想在这样的冷夜里依偎。
 **关键词**：thought depresses me more than it should; I want to date Juniper Frost; Not just date her—I want to be with her; laugh at nothing funny at all; Hold hands when everyone is looking; Snuggle together on cold nights like these
 **为什么这样写**：先承认沮丧程度超出预期，再把愿望拆成三件小事——一起笑、牵手、取暖——一件比一件具体；没有大词，只用日常动作把“想要长久”写实。哥哥许可的范围越小，他清单的范围越大，反差就是本段的力气所在。
 **读者视角提示**：注意这里的“约会”与“在一起”被他亲手分开：date 只是门票，他要的是门里的生活。山丘上“做我的女伴”那句，原文用的正是这一清单的语言——牵手、慢舞、一起回家。
