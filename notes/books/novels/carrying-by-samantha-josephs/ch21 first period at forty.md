@@ -14,14 +14,21 @@ modified: "2026-12-12"
 - **叙事手法**：浴室对话为主，穿插伪造月经的工序回忆；结尾用生理知识完成情感转折。
 
 ## 精读
-> **原句 1:** "She bought a box of pads, the very box that Enid is currently using. She has to be very careful about maintaining a proper vaginal biome; given hers was manmade, she couldn’t go shoving tampons in there all willy-nilly. So she did what any woman would do—she’d prick her finger with a needle and squeeze out the blood onto the pads. She’d hock a loogie and schmear it in for the discharge, then wrap the pad in toilet paper, entirely covering her masterpiece."
+> **原句 1:** "“Take the adhesive wings of the pad and wrap those around your underwear, so they stick. You need to check every few hours to see if you need a new one,” Martha explains. Right after her vaginoplasty, she used pads as a bandage, absorbing her bloody discharge. When it got really bad, she used adult diapers too, but the pads made her feel less infantile, maybe not a full-grown woman, but at least a teenager."
+
+**中文理解**：玛莎教恩迪把卫生巾的护翼贴在内裤上，让她每隔几小时检查一次。叙述接着交代：阴道成形术后，玛莎自己用卫生巾当敷料，吸收带血的分泌物；更严重时还用成人纸尿裤，但卫生巾让她觉得自己没那么像婴儿——也许还不是成熟女人，至少是个少女。
+**关键词**：adhesive wings / check every few hours / vaginoplasty / bloody discharge / adult diapers / at least a teenager
+**为什么这样写**：同一片卫生巾，在恩迪身上是初潮，在玛莎身上是术后敷料；她教得越熟练，越说明她对这个产品的经验来自手术而不是月经。最后那句「至少是个少女」把她的自我评价量成了阶段：她连做女人都要从 teenager 开始补。
+**读者视角提示**：注意恩迪说「我做对了」、拒绝检查——女孩要独立，玛莎却还想确认；这场母女课从一开始就是两种身体经验的错位。
+
+> **原句 2:** "She bought a box of pads, the very box that Enid is currently using. She has to be very careful about maintaining a proper vaginal biome; given hers was manmade, she couldn’t go shoving tampons in there all willy-nilly. So she did what any woman would do—she’d prick her finger with a needle and squeeze out the blood onto the pads. She’d hock a loogie and schmear it in for the discharge, then wrap the pad in toilet paper, entirely covering her masterpiece."
 
 **中文理解**：她买了一盒卫生巾，正是恩迪现在用的那盒。她必须小心维持阴道菌群，因为那是人造的，不能随便往里塞棉条。所以她做了任何女人都会做的事：用针扎手指，把血挤到卫生巾上；再咳一口唾沫抹上去当分泌物，然后用卫生纸把卫生巾包好，完全盖住她的「杰作」。
 **关键词**：pads / vaginal biome / manmade / prick her finger / hock a loogie / masterpiece
 **为什么这样写**：伪造月经被写成一套完整的手工流程：针、血、唾沫、卫生纸。每个步骤都具体得令人不适，最后用 masterpiece 自嘲——她把维持「真实」当成一门手艺。越精细，越说明她为此付出过多少。
 **读者视角提示**：注意 the very box that Enid is currently using——她用来造假的工具，现在服务一个真的女孩；同一盒卫生巾把两条身体线接在一起。
 
-> **原句 2:** "“Am I supposed to feel some big thing? I feel, I don’t know, achy. Am I supposed to feel like a woman now? How do I know if I feel like a woman?”
+> **原句 3:** "“Am I supposed to feel some big thing? I feel, I don’t know, achy. Am I supposed to feel like a woman now? How do I know if I feel like a woman?”
 >
 > A question Martha also asked herself during puberty. One she didn’t think she was allowed to ask. “Whatever you feel, that’s what a woman feels like.”"
 
@@ -30,7 +37,7 @@ modified: "2026-12-12"
 **为什么这样写**：恩迪问出了玛莎当年不敢问的问题；玛莎的回答既是对继女的许可，也是对自己迟到的许可。这句话把「女人」从身体标准改写成感受标准——全书对性别最温柔的一次定义。
 **读者视角提示**：注意 One she didn’t think she was allowed to ask——她把自己被剥夺的提问权，补给了恩迪。
 
-> **原句 3:** "“Did your mom help you with your first period?”
+> **原句 4:** "“Did your mom help you with your first period?”
 >
 > Martha lies through her teeth: “A camp counselor helped me actually. I got it in the middle of a kickball tournament, so embarrassing. A boy pointed out the stain in the back of my shorts and the counselor had to help me in the nurse’s office. You’re lucky you got it at home.”"
 
@@ -39,7 +46,7 @@ modified: "2026-12-12"
 **为什么这样写**：她宁可编一个夏令营故事，也不肯给母亲任何功劳；谎言里藏着她对母亲的恨。最后一句「You're lucky」是真心的——恩迪至少有一个愿意帮她的继母。
 **读者视角提示**：注意她 never went to camp（叙述后面会说）；这个谎很小，但动机很旧——她连在虚构里都不让母亲靠近。
 
-> **原句 4:** "She has a sudden realization, so powerful it brings tears to her eyes. If she has ovaries, after the baby is born, she will have a period—her first period at forty.
+> **原句 5:** "She has a sudden realization, so powerful it brings tears to her eyes. If she has ovaries, after the baby is born, she will have a period—her first period at forty.
 >
 > “You’re crying,” Enid says.
 >
@@ -50,7 +57,7 @@ modified: "2026-12-12"
 **为什么这样写**：她伪造了多年月经，现在身体真的会给她一次；「四十岁的第一次」把喜悦和迟到放在同一个短语里。她哭的不只是自己，还有恩迪、两个母亲——所有被血缘和身体连在一起的女人。
 **读者视角提示**：注意 tears 被解释为 hormonal，也被解释为 emotional；两种解释都对，这正是这一章的写法。
 
-> **原句 5:** "Enid pushes off the sink and into her stepmother, wrapping her arms around her, her face pressed snugly against Martha’s stomach, just below her breasts. Martha hugs her back tightly. Still squished against Martha, her voice squeaks out, “Should we eat ice cream and watch romcoms like they do in the movies?”"
+> **原句 6:** "Enid pushes off the sink and into her stepmother, wrapping her arms around her, her face pressed snugly against Martha’s stomach, just below her breasts. Martha hugs her back tightly. Still squished against Martha, her voice squeaks out, “Should we eat ice cream and watch romcoms like they do in the movies?”"
 
 **中文理解**：恩迪离开水槽，扑进继母怀里，双臂环住她，脸紧贴着她胸口下方的肚子。玛莎紧紧回抱。恩迪仍贴着她，声音闷闷地挤出来：「我们要不要吃冰淇淋、看浪漫喜剧，就像电影里那样？」
 **关键词**：pushes off the sink / wrapping her arms / pressed against Martha’s stomach / hugs her back / ice cream and romcoms
