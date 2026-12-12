@@ -1,0 +1,9 @@
+Instead of peering through a glass combiner, Laurent saw a panoramic overlay of flight data, weapons, and navigational information projected onto his visor via the HMD. || 0515，Major John Laurent 从 Evenes 驾驶 F-35A 升空，头盔显示器把数据叠在面罩上，他感觉自己成了机器的一部分。
+Using his suite of onboard sensors to correlate the bullseye cut, and aided by the AWACS Link 16 integration, Laurent could see that the Russian MiGs were two hundred nautical miles off his nose, just under ten minutes to intercept. || Godfather 给出 bullseye 025、300 英里、两万五千英尺、hot、bandit，机载传感器加 Link 16 显示俄 MiG 在两百海里外、不到十分钟接敌。
+Two-ship group, bullseye, three-six-zero, two hundred miles, angels two-five, hot, hostile. Recommend commit. || Godfather 改口 hostile，建议 commit——这不再是演习，继续接近就要开火。
+was going for presence. The MiG-31 was a pure interceptor built to kill bombers, not duel fifth-gen fighters—if it really came to blows, Laurent would kill those things without breaking a sweat. || Laurent 开雷达不是求隐身而是求存在感：MiG-31 是杀轰炸机的纯拦截机，不是五代机对手。
+Grave Stone radar. S-400 Triumf, NATO code name SA-21 GROWLER, fifty miles out, forward-deployed on the ice, a ship, or a rock. || 两架 MiG 硬转弯撤退时，Laurent 头盔亮起地对空导弹威胁环：Grave Stone 雷达的 S-400，五十英里外。
+All stations assume defensive CAP. Back off, threat radars off. || 四千五百英里外的 Cheyenne Mountain，Torch 在火箭发射误报中先下令全员防御性 CAP、后撤、关威胁雷达。
+rocket is a non-ballistic profile. Assess civilian Tyuratam Five, Baikonur Cosmodrome, Kazakhstan. || Lt Cmdr Blount 报告：火箭是非弹道轨迹，评估为民用 Tyuratam Five，Baikonur 发射场。
+Tonight, the Russians were poking at the line while testing NATO’s global reaction to a possible ICBM launch. || Torch 判断俄方在试探 NATO 对可能洲际导弹发射的全球反应，她拒绝给这场 Russian roulette 满足感。
+new passive gear Drago had picked up through the gray market—buying German equipment through the same Austrian middleman bank they’d used back in the KGB days. || Drago 在莫斯科指挥所看 Penskyy 卫星与 Bear 上的德国灰市被动装备数据，美方反应与 OPLAN 8050 预期完全一致。
