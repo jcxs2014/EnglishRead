@@ -10,7 +10,7 @@
 
 | 章 | 词数 | 节标题（text/ 首题） | 状态 | commit |
 |---|---|---|---|---|
-| ch01 | 1328 | That night, 2:03 a.m. | 试产中 | |
+| ch01 | 1328 | That night, 2:03 a.m. | 试产完工（4 块，chapter.sh rc=0） | a70034472 |
 | ch02 | 1351 | Chapter One: Friday Morning, 7:00 a.m., nineteen hours earlier | 待写 | |
 | ch03 | 1811 | Sofía, the single mom | 待写 | |
 | ch04 | 3475 | Charles, the stay-at-home dad | 待写 | |
