@@ -22,8 +22,8 @@
 | ch10_chapter_8.txt | ch10 kremlin avrora approved.md | Chapter 8 | ✅ rc=0（8块） | 41bb51b73 |
 | ch11_chapter_9.txt | ch11 helsinki transactional asset.md | Chapter 9 | ✅ rc=0（7块） | 642ab9a7b |
 | ch12_chapter_10.txt | ch12 kvitoya hunter interrupted.md | Chapter 10 | ✅ rc=0（7块） | e9867fdc5 |
-| ch13_chapter_11.txt | ch13 *.md | Chapter 11 | 进行中 | |
-| ch14_chapter_12.txt | ch14 *.md | Chapter 12 | 未开工 | |
+| ch13_chapter_11.txt | ch13 evenes arctic fury interrupted.md | Chapter 11 | ✅ rc=0（8块） | fd15a8719 |
+| ch14_chapter_12.txt | ch14 *.md | Chapter 12 | 进行中 | |
 | ch15_chapter_13.txt | ch15 *.md | Chapter 13 | 未开工 | |
 | ch16_chapter_14.txt | ch16 *.md | Chapter 14 | 未开工 | |
 | ch17_chapter_15.txt | ch17 *.md | Chapter 15 | 未开工 | |
