@@ -56,7 +56,7 @@ modified: "2026-12-12"
 **读者视角提示**：句子以省略号收尾，没有说"会怎样"；作者在暗示 Colin 今晚的赌注不是勇气，是命。
 
 > **原句 8:** "“I believe that Jock Fleming saw what he says he saw. I do not necessarily believe in a ghost. After all, such a piece of trickery, in the moonlight and from a distance of sixty feet up in a tower, wouldn’t be very difficult. An old bonnet and plaid, a little make-up——”"
-**中文理解**：Fell 说他相信 Fleming 看见了他说看见的东西，但不一定相信那是鬼；在月光下、从六十英尺高的塔上，这种把戏并不难：一顶旧帽子、一条旧披肩、一点化妆。
+**中文理解**：Fell 说他相信 Fleming 看见了他说看见的东西，但不一定相信那是鬼；在月光下、从六十英尺高的塔上，这种把戏并不难：一顶旧圆帽、一条旧披肩、一点化妆。
 **关键词**：saw what he says he saw / trickery / sixty feet / old bonnet and plaid
 **为什么这样写**：Fell 把"鬼"降格为"道具"：帽、披肩、化妆。这一句既拆了超自然，也留下一个问题——谁有这些东西、谁有理由在深夜演这出戏。
 **读者视角提示**："sixty feet"与第七章窗户离地五十八又四分之一英尺的数字对得上；从地面往上看，看不清脸，所以"caved in"和"one eye"都可能是化妆。

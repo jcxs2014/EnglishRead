@@ -23,7 +23,7 @@ modified: "2026-12-12"
 **中文理解**：Swan 的打扮很古怪：他穿着 Colin 的衬衫，肩宽身长都太大，袖子却短得离谱；下半身因为宅子里找不到合身的裤子，只好穿一条格子呢短裙。
 **关键词**：Colin’s shirts / too short in the sleeves / no pair of trousers / a kilt
 **为什么这样写**：一个加拿大记者被水浇透后，穿着不合身的衬衫和苏格兰短裙坐在城堡餐桌旁——这是全章最好笑的画面，也是"外来者被这个地方改造"的隐喻。他越滑稽，越显得这家人已经把他当自己人。
-**读者视角提示**：这条短裙不是随便的道具：后面若有人穿着"高地装束"出现在塔窗，Swan 的这身衣服就是现成的嫌疑或解释。
+**读者视角提示**：这条短裙不是随便的道具：宅子里存着现成的高地衣物，塔窗里的"高地人"所需的东西，这里就有。
 
 > **原句 3:** "“Oh, you will! They all do. What do you think of our friend Swan’s getup? Neat, eh? I fished it out of a chest in the best bedroom. The original tartan of the Clan MacHolster.”"
 **中文理解**：Colin 说 Alan 迟早也会喝；又问大家觉得 Swan 这身行头如何，说那是他从主卧的箱子里翻出来的，"MacHolster 氏族的正宗格子呢"。
@@ -32,7 +32,7 @@ modified: "2026-12-12"
 **读者视角提示**："fished it out of a chest in the best bedroom"说明这宅子里存着旧衣物；塔窗里的"高地人"所需的东西，这里就有。
 
 > **原句 4:** "“Now, if anything should by any chance happen to you,” pursued Dr. Fell, while Colin stirred, “what becomes of your share of the thirty-five thousand pounds? Does it revert to Elspat Campbell, for instance?” “No, certainly not. It’s kept in the family. It goes to Robert. Or to Robert’s heirs if he’s not alive.”"
-**中文理解**：Fell 追问：万一你出了什么事，你那三分之一万五千镑归谁？会回到 Elspat 手里吗？Colin 说不会，钱留在家族里，归 Robert；Robert 若不在，就归他的继承人。
+**中文理解**：Fell 追问：万一你出了什么事，你那三万五千镑里的一份归谁？会回到 Elspat 手里吗？Colin 说不会，钱留在家族里，归 Robert；Robert 若不在，就归他的继承人。
 **关键词**：your share / revert / kept in the family / Robert’s heirs
 **为什么这样写**：这一问把"死亡"从悲剧变成一张继承表。Fell 不是在关心 Colin 的安全，而是在算：如果他死了，谁得利——答案指向一个此前从未出场的人。
 **读者视角提示**：Robert 这个名字第一次出现，而他的"继承人"是复数；记住这条线，后文若有陌生人出现，先比对年龄与家世。

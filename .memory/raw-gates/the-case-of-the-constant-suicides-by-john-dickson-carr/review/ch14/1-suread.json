@@ -1,0 +1,53 @@
+{
+ "chapter": "ch14",
+ "facts": [
+  {
+   "fact": "Fell 推断：Angus 已一文不名、成了累赘，因此打算伪装成被谋杀后自杀。",
+   "anchor": "He is now broke, stony broke.",
+   "start": 660,
+   "end": 689
+  },
+  {
+   "fact": "Angus 计划让家人领取三万五千英镑保险金，而保险金分属多家疑心重的保险公司。",
+   "anchor": "thirty-five thousand pounds",
+   "start": 1438,
+   "end": 1465
+  },
+  {
+   "fact": "Fell 说若不是那个百万分之一概率的意外，Forbes 此刻本会在监狱里。",
+   "anchor": "a million to one against it",
+   "start": 2822,
+   "end": 2849
+  },
+  {
+   "fact": "Angus 在十点把女人们打发走，随后自己下楼取来箱子，塞到床下再重新锁门。",
+   "anchor": "got rid of the women at ten o’clock",
+   "start": 5793,
+   "end": 5828
+  },
+  {
+   "fact": "Elspat 与 Angus 共同生活了四十年，因此一眼看穿他的手法。",
+   "anchor": "with Angus Campbell for forty years",
+   "start": 7189,
+   "end": 7224
+  },
+  {
+   "fact": "Elspat 自己发现并拿走了 Angus 留在塔楼房间的日记。",
+   "anchor": "Elspat finds it herself",
+   "start": 6493,
+   "end": 6516
+  },
+  {
+   "fact": "Elspat 认定 Forbes 是凶手，于是给《每日探照灯报》写信告发他。",
+   "anchor": "writes to the Daily Floodlight",
+   "start": 6798,
+   "end": 6828
+  },
+  {
+   "fact": "他们在 Glencoe 的小屋里发现 Forbes 吊死，脚跟离地约两英尺，下方滚着一只空威士忌桶。",
+   "anchor": "some two feet off the floor",
+   "start": 15247,
+   "end": 15274
+  }
+ ]
+}

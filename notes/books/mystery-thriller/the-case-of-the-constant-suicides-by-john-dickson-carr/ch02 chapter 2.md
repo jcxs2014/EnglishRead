@@ -20,13 +20,13 @@ modified: "2026-12-12"
 **读者视角提示**：这段是 Kathryn 的第一次正面出场，她的愤怒里带着表演成分；"You've got that, though"是她自己先笑场的裂缝，后面那阵大笑由此埋下。
 
 > **原句 2:** "“I’m sorry, ma’am,” said the attendant, worriedly consulting his list, “I’m sorry, sir: but there seems to have been a mistake somewhere. There’s only one Campbell down here, without even a ‘Miss’ or a ‘Mr.’ I don’t know what to say.”"
-**中文理解**：列车员拿着名单左右为难：下铺名单上只写了一个 Campbell，连"先生"或"小姐"都没标，他没法判定这铺位归谁。
+**中文理解**：列车员拿着名单左右为难：名单上只写了一个 Campbell，连"先生"或"小姐"都没标，他没法判定这铺位归谁。
 **关键词**：attendant / consulting his list / mistake / without even
 **为什么这样写**：冲突的根源被压缩成一个行政疏漏——同姓、无称谓，系统就分不出两个人。这个细节既解释了争执的由来，也预先演示了全书的核心：同名的两个 Campbell 在一切记录里都会被弄混。
 **读者视角提示**：注意"without even a 'Miss' or a 'Mr.'"——不是有人撒谎，是记录本身残缺；后文凡是出现名单、署名、笔迹，都值得用这个标准去核对。
 
 > **原句 3:** "“All the way to Glasgow? You can’t do that. Don’t be silly.” She sat down on the edge of the berth. “There’s only one thing we can possibly do,” she added. “We’ll share this compartment, and sit up all night.”"
-**中文理解**：听说他要站一整夜走廊，她立刻改口，坐回铺边，提出唯一可行的办法：两人同厢，坐着过夜。
+**中文理解**：听说他要一路站到格拉斯哥，她立刻改口，坐回铺边，提出唯一可行的办法：两人同厢，坐着过夜。
 **关键词**：all the way / silly / share / sit up all night
 **为什么这样写**：转折点放在她身上而不是他身上——前一秒还在互相驱逐，下一秒是她先撤步；"Don't be silly"用责备的语气表达让步，既保住了她的强硬，也让读者看见她的实际判断力。
 **读者视角提示**：这一句之后，两人的关系从"争夺铺位"变成"共处一室"；本章余下的所有对话都发生在这个被迫共享的空间里。
@@ -64,7 +64,7 @@ modified: "2026-12-12"
 > **原句 9:** "“But I understood, Miss Campbell, that you were the lady’s particular champion. For nearly two and a half months you’ve been vilifying my character because you said I vilified hers.” “Oh, well. You seemed to have a down on her. So I had to take the other side, hadn’t I?”"
 **中文理解**：他指出她两个半月来为那位夫人辩护、把他骂得一文不值；她却轻描淡写地说，只因他似乎对那女人有偏见，她就非得站到对面去。
 **关键词**：particular champion / vilifying / a down on her / the other side
-**为什么这样写**：这是全书对"论战"最狠的一次拆解：她的立场不是研究结论，而是对他的反应。两人争了两个月，争的其实不是同一个东西——他要的是史实，她要的是对手。
+**为什么这样写**：这是全书对"论战"最狠的一次拆解：她的立场不是研究结论，而是对他的反应。两人争了两个半月，争的其实不是同一个东西——他要的是史实，她要的是对手。
 **读者视角提示**：这一句让前面所有书评引文的分量都变了：她的"错误"可能根本是她自己也不信的立场。后文再出现她的学术判断，读者得先问一句这是研究还是赌气。
 
 > **原句 10:** "They were rushing through a dead world, pitch-black except where, along a purple horizon, moved a maze of searchlights. Jack’s beanstalk went no higher than these white beams. The white lines shuttled back and forth, in unison, like dancers."
@@ -113,4 +113,4 @@ modified: "2026-12-12"
 | loch | （苏格兰的）湖 | It stands at the entrance to Glen Shira, a little way off from Inveraray by the edge of the loch. |
 
 ## 一句话总结
-被迫同厢的一夜，把两个隔两代的 Campbell 从笔战对手变成同车旅伴；Kathryn 说出老 Angus 从 Shira 城堡塔顶坠落、"跳下或被扔下"的两种说法，而苏格兰不设死因审讯，使这条死讯连一份公开调查记录都没有。
+被迫同厢的一夜，把两个隔两代的 Campbell 从笔战对手变成同车旅伴；Kathryn 说出老 Angus 从 Shira 城堡塔顶坠落、"跳下或被扔下"的两种说法；苏格兰不设死因审讯，她一周来在报上也没等到公开调查的消息。

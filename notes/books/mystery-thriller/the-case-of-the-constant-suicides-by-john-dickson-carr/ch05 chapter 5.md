@@ -9,14 +9,14 @@ modified: "2026-12-12"
 - **一句话概括**：在客厅里，Alan 与 Kathryn 半开玩笑地越过了同事的界线；隔着一道半开的门，他们偷听到保险调查员与律师的对质——三万五千英镑保险附有自杀条款，而死者死前三天刚加保，绝不可能自杀；可塔顶房间从里面闩死、窗下是无处落脚的滑石墙，谋杀也同样说不通。
 - **情感弧线位置**：暧昧升温章。两人第一次以"如果不是真的就好了"的方式试探彼此；同时，案件的"不可能"在他俩背后被完整论证出来。
 - **线索结构**：Angus 的荒唐投资 → 三份保单与自杀条款 → 死前三天的新保单 → Forbes 的争吵与被逐 → 十点闩门 → 床下多出来的运狗箱 → 失踪的日记。
-- **人物弧线**：Alan 从端着的学者变成会调情、会自称"老浪子"的人；Kathryn 从纠正他称呼，改口直接叫"Alan"。
+- **人物弧线**：Alan 从端着的学者变成会调情、会自称"老浪子"的人；Kathryn 从纠正他称呼，到被他一句调情弄得接不上话。
 - **叙事手法**：偷听戏。作者把最关键的案情交给两个"不该在场"的人转述给读者，既保持悬念，又让读者与他们同步获得信息——这是古典推理最经济的一种交代法。
 
 ## 精读
 > **原句 1:** "“You understood the old skinflint was rich? Yes! So did everybody else. But it’s the same old story.” Colin’s next remarks were darkly mysterious. “Ice cream!” he said. “Tractors! Drake’s gold! Trust a skinflint to be a simpleton when he thinks he can get richer."
 **中文理解**：Colin 说，谁都以为这个老吝啬鬼有钱，可还是那个老故事：他神秘兮兮地念出"冰淇淋！拖拉机！德雷克的金子！"——一个人一旦以为自己能更富，吝啬鬼也会变成傻子。
 **关键词**：skinflint / Ice cream / Tractors / Drake’s gold / simpleton
-**为什么这样写**：三个名词像三记闷棍，把死者生前的投资史压缩成笑话：冰淇淋、拖拉机、海盗宝藏，一个比一个荒唐。这既是人物速写，也在悄悄解释他为何只剩保险金——钱都被这类"买卖"吃掉了。
+**为什么这样写**：三个名词像三记闷棍，把死者生前的投资史压缩成笑话：冰淇淋、拖拉机、德雷克的黄金，一个比一个荒唐。这既是人物速写，也在悄悄解释他为何只剩保险金——钱都被这类"买卖"吃掉了。
 **读者视角提示**：记住"Trust a skinflint..."这句判断：一个连小钱都舍不得的人，会在死前三天掏钱加保，这个反差正是律师后面论证的支点。
 
 > **原句 2:** "“Not that Angus was exactly a skinflint, mind. He was a swine, but a decent sort of swine, if you know what I mean. He helped me when I needed it, and he’d have helped our other brother too, if anybody’d known where to find the bounder after he got into trouble.”"
@@ -71,7 +71,7 @@ modified: "2026-12-12"
 **中文理解**：Kathryn 把刚才偷听到的论证浓缩成一句悖论：他不可能是自杀，却又不可能被谋杀。
 **关键词**：wouldn’t have / couldn’t have
 **为什么这样写**：两个情态动词一正一反，把整本书的谜面写成一句口诀。"wouldn't"讲动机，"couldn't"讲物理，两边都堵死，剩下的只能是第三种解释——而这句话从 Kathryn 嘴里说出来，等于让读者与她同时抵达谜题的核心。
-**读者视角提示**：她的句子被 Swan 的进门打断，没有说完；这句没说完的话，就是下一章要接着讲的东西。
+**读者视角提示**：她的句子被 Swan 的进门打断，没有说完；这句没说完的话，就是后文反复要回到的谜面。
 
 ## 本章词汇
 ### ⭐⭐⭐ 高级

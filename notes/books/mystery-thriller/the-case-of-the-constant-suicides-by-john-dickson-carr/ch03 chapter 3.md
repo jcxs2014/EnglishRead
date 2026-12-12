@@ -9,15 +9,15 @@ modified: "2026-12-12"
 - **一句话概括**：次日午后两人抵达 Dunoon，与同去 Shira 的加拿大人 Charles E. Swan 拼车；Swan 在杂货铺坚持要买根本不存在的"MacHolster 氏族"格子呢，又在街上追问夜里听见的"克利夫兰女人"争吵，把 Alan 与 Kathryn 的学术对骂当成夫妻反目。
 - **情感弧线位置**：旅途缓冲章，喜剧为主。两人的关系靠"被第三者听见"推进：共同的尴尬代替了任何表白。
 - **线索结构**：拼车人 Swan（假氏族、打探 Elspat）→ 继承人 Colin Campbell → 来历不明的 Aunt Elspat → Swan 在隔壁听到的争吵（读者已知那就是他们两个）。
-- **人物弧线**：Alan 第一次承认自己喜欢这种冒险，书斋气松了一格；Kathryn 被 Swan 当成已婚妇人，从强势变成窘迫，只能反复搬出职称自证。
+- **人物弧线**：Alan 第一次承认自己喜欢这种冒险，书斋气松了一格；Kathryn 被 Swan 误认为与 Alan 有私情，从强势变成窘迫，只能反复搬出职称自证。
 - **叙事手法**：方言与错位喜剧。苏格兰店主的土语、加拿大人的"笑话观"、Swan 的误会层层叠加；Swan 实际上替读者说出了"这俩人像夫妻"的观感。
 
 ## 精读
 > **原句 1:** "But, once he had collected his scattered wits, he decided that he loved it. A sense of adventure was winging straight into his stodgy soul, and making him drunk. There is nothing like spending the night with a girl, even platonically, to remove a sense of constraint."
 **中文理解**：他醒过神来之后，反倒喜欢上了这个早晨：冒险感钻进他那颗沉闷的灵魂，把他灌得微醺；他还补了一句经验之谈——和一个姑娘同宿一夜，哪怕是纯聊天，也会消掉人与人之间的拘束。
 **关键词**：scattered wits / stodgy soul / platonically / constraint
-**为什么这样写**：上一章他还是那个被人一句"不懂女人"就跳脚的教授，这里他主动承认"loved it"，而且用"even platonically"给自己留足体面。这句旁白把一夜的争吵改写成一桩艳遇式的冒险，读者也就跟着他放松下来。
-**读者视角提示**："even platonically"是他在替自己解释，不是事实陈述；这一夜究竟发生了什么，下一章 Swan 的证词会给出第三种版本。
+**为什么这样写**：第一章他还是那个被人一句"不懂女人"就跳脚的教授，这里他主动承认"loved it"，而且用"even platonically"给自己留足体面。这句旁白把一夜的争吵改写成一桩艳遇式的冒险，读者也就跟着他放松下来。
+**读者视角提示**："even platonically"是他在替自己解释，不是事实陈述；这一夜究竟发生了什么，本章稍后 Swan 的转述会给出第三种版本。
 
 > **原句 2:** "They washed and dressed, these two roaring innocents, to the accompaniment of a stern debate—carried on through a closed door and above the splash of running water—about the Earl of Danby’s financial reconstruction policy of 1679. They concealed their hunger well, even in the train to Gourock."
 **中文理解**：这一对"吵吵闹闹的活宝"隔着一扇门、就着水声，一本正经地争论 1679 年 Danby 伯爵的财政重建政策；连去 Gourock 的车上都忍着饿，把体面撑住。
@@ -29,7 +29,7 @@ modified: "2026-12-12"
 **中文理解**：旅游社里没精打采的职员听说他们要去 Shira，意味深长地说那地方最近"挺热门"，又给了他们一个 Alan 日后会想起来的古怪眼神，然后提议与另一位客人拼车省钱。
 **关键词**：dispirited-looking / popular place / queer look / sharing the car
 **为什么这样写**："which Alan was afterwards to remember"是侦探小说里最典型的记号：当下无人追问，事后才知分量。职员的多嘴同时完成三件事——介绍 Swan、暗示 Shira 近来不寻常、把两个陌生人塞进同一辆车。
-**读者视角提示**：那句"Getting to be quite a popular place"是本章第一处不祥；记住这个眼神，等真相揭开时它会被重新解释。
+**读者视角提示**：那句"Getting to be quite a popular place"是本章第一处不祥；记住这个眼神：它是本章第一处让人不安的细节，但后文再没有解释。
 
 > **原句 4:** "“Never heard of him.” Alan looked at Kathryn. “That’s not the heir to the estate, by any chance?” “Nonsense!” Kathryn. “The heir is Dr. Colin Campbell, Angus’s first brother.”"
 **中文理解**：Alan 没听过 Swan 这个名字，顺口猜他是不是产业继承人；Kathryn 立刻纠正：继承人是 Colin Campbell 博士，Angus 的兄弟。
@@ -47,7 +47,7 @@ modified: "2026-12-12"
 **中文理解**：女店主反复说没有这个氏族；Swan 摊开双手哀求：苏格兰那么多氏族，总该有一个吧？店主冷冷回了一句：可以有 MacHitler 氏族，但就是没有 MacHolster。
 **关键词**：there isna / pleaded / Clan MacHitler
 **为什么这样写**：店主这句回击是本章最好的一记冷幽默：用一个显然不可能存在的名字（MacHitler）作类比，把 Swan 的"总该有"逻辑一次打穿。她的土语拼写"isna"与他的标准英语并置，谁在本地、谁是外人一目了然。
-**读者视角提示**：这位店主是本章唯一不被 Swan 说服的人；她那句"没有的东西就是没有"，后来被证明比游客的想象可靠得多。
+**读者视角提示**：本章没有人被 Swan 说服，只有她直接顶了回去；那句"没有的东西就是没有"，比游客的想象可靠得多。
 
 > **原句 7:** "“Aunt Elspat,” replied Kathryn, “isn’t really an aunt, and her name isn’t Campbell, though they all call her that. Nobody quite knows who she is or where she came from. She just walked in one day, forty years or so ago, and she’s been there ever since.”"
 **中文理解**：Kathryn 解释：Aunt Elspat 并不是真的姑婆，本名也不姓 Campbell，只是大家都这么叫；没人清楚她是谁、从哪来——大约四十年前她某天自己走进来，从此就住下了。
@@ -65,7 +65,7 @@ modified: "2026-12-12"
 **中文理解**：Swan 惊问"是你们？"，在暖洋洋的街上停住脚；他的目光落在 Kathryn 没有戒指的左手上，像是在登记什么，像把它记下来。
 **关键词**：stopped short / ringless left hand / registering / writing it down
 **为什么这样写**：全章的笑点收在一个动作上：他不问、不道歉，先看手。戒指的有无在他眼里是判断关系的凭据，而"as though writing it down"暗示这个加拿大人习惯把观察存档——一个爱打听、爱记录的外人。
-**读者视角提示**：Swan 的目光比他的嘴更值得注意；本章他记下的是"未婚"，后面他还会拿这双眼睛去记别的事。
+**读者视角提示**：Swan 的目光比他的嘴更值得注意；本章他记下的是"没戴戒指"，后面他还会拿这双眼睛去记别的事。
 
 ## 本章词汇
 ### ⭐⭐⭐ 高级

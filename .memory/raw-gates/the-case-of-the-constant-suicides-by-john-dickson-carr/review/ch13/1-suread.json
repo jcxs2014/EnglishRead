@@ -1,0 +1,53 @@
+{
+ "chapter": "ch13",
+ "facts": [
+  {
+   "fact": "Alan 告诉 Swan：Colin 没死，两条腿和髋骨骨折，Grant 医生还对另一件事很兴奋。",
+   "anchor": "two broken legs and a broken hipbone",
+   "start": 2022,
+   "end": 2058
+  },
+  {
+   "fact": "Alan 按 Fell 的吩咐从床下拖出装过「占用者」的皮革狗笼，打开后证实里面是空的。",
+   "anchor": "drew out the leather dog carrier",
+   "start": 3531,
+   "end": 3563
+  },
+  {
+   "fact": "Alan 在卷盖书桌上发现一本袖珍皮面日记，封面烫金印着 Diary, 1940。",
+   "anchor": "a small leather book of pocket size",
+   "start": 4550,
+   "end": 4585
+  },
+  {
+   "fact": "日记最后一则写于 Angus 死当晚，也就是八月二十四日星期六。",
+   "anchor": "Saturday the twenty-fourth of August",
+   "start": 5396,
+   "end": 5432
+  },
+  {
+   "fact": "Kathryn 坚持同行，并抱怨 Elspat 在病房里发号施令，让人难以忍受。",
+   "anchor": "You don’t go without me",
+   "start": 8952,
+   "end": 8975
+  },
+  {
+   "fact": "Fell 已打电话到 Inveraray 叫车，要赶在包括警察在内的其他人之前到 Glencoe 找到 Forbes。",
+   "anchor": "phoned through to Inveraray for a car",
+   "start": 8128,
+   "end": 8165
+  },
+  {
+   "fact": "Fell 断定是 Elspat 偷了日记、撕掉一页后又把它放回原处。",
+   "anchor": "It was Elspat who stole this.",
+   "start": 10330,
+   "end": 10359
+  },
+  {
+   "fact": "Fell 最后告诉 Alan：Angus Campbell 确实是自杀。",
+   "anchor": "really committed suicide after all",
+   "start": 13325,
+   "end": 13359
+  }
+ ]
+}

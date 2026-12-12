@@ -1,0 +1,53 @@
+{
+ "chapter": "ch08",
+ "facts": [
+  {
+   "fact": "Colin 不让众人空谈，宣布自己已经派人去请 Gideon Fell。",
+   "anchor": "I’ve sent for Gideon Fell.",
+   "start": 1730,
+   "end": 1756
+  },
+  {
+   "fact": "Colin 说 Fell 明天就到，因此今晚无须议定任何事。",
+   "anchor": "Gideon Fell’ll be here tomorrow.",
+   "start": 7465,
+   "end": 7497
+  },
+  {
+   "fact": "Duncan 拒绝把苏格兰场召到苏格兰来办此案，称苏格兰法律自有其程序。",
+   "anchor": "Scots law has a procedure all its own.",
+   "start": 1199,
+   "end": 1237
+  },
+  {
+   "fact": "Duncan 对 Colin 说，四十二年来他一直听候这个家族的差遣，两人当场闹翻。",
+   "anchor": "forty-two years I’ve been at the beck",
+   "start": 3132,
+   "end": 3169
+  },
+  {
+   "fact": "Elspat 淡然说 Duncan 一周前也向她递过辞呈，这已不是头一回。",
+   "anchor": "He gie’d me notice tu, a week syne.",
+   "start": 5385,
+   "end": 5420
+  },
+  {
+   "fact": "Colin 说 Angus 每年写一本日记，到年末就烧掉，免得别人知道他真实的想法。",
+   "anchor": "He carefully kept one every year",
+   "start": 9256,
+   "end": 9288
+  },
+  {
+   "fact": "Colin 说日记本该第二天早上还在书桌上，却不见了。",
+   "anchor": "The diary wasn’t there, was it?",
+   "start": 9708,
+   "end": 9739
+  },
+  {
+   "fact": "Alan 自称在禁酒时期的美国待过三年，不怕烈酒；Colin 遂让 Elspat 取出「Doom of the Campbells」。",
+   "anchor": "I spent three years in the United States",
+   "start": 10949,
+   "end": 10989
+  }
+ ]
+}

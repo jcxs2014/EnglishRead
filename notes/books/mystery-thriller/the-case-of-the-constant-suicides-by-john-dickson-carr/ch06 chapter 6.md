@@ -23,7 +23,7 @@ modified: "2026-12-12"
 **中文理解**：她断定两人从不去教堂，声音发颤，随即火气上来，骂出"教皇制的破布"，要 Alan 为自己、为亲族羞愧——竟在"猩红女人"的屋子里与罪恶淫欲厮混。
 **关键词**：the kirk / Rags o’ Popery / kith and kin / Scairlet Woman
 **为什么这样写**：她把自己的宗教愤怒直接砸向两个刚进门的客人，连"猩红女人"（《启示录》里的巴比伦大淫妇）这种词都用上了；这段方言独白既是喜剧，也交代了她的道德尺度——一个把体面看得比命重的人。
-**读者视角提示**："the Scairlet Woman"在她口中指的不是 Kathryn，而是这座宅子或某个女人；先记住这个骂法，后文她的"体面"执念会反复出现。
+**读者视角提示**："the Scairlet Woman"是《启示录》里的"巴比伦大淫妇"，她用它给这栋房子里的行为定性；先记住这个骂法，后文她的"体面"执念会反复出现。
 
 > **原句 3:** "“Yes, Miss Campbell,” he said patiently. “You don’t need to tell me. I know. I’ve heard all about your brother Angus, who wouldn’t even give the bloodhounds a penny.”"
 **中文理解**：Swan 耐心地接话，说不用她讲，他早知道"你那位连一个便士都不肯给猎狗"的 Angus 兄弟的笑话。
@@ -35,7 +35,7 @@ modified: "2026-12-12"
 **中文理解**：她抖着报纸追问：Pip Emma 是谁？原来你连这个也不知道——连自己报纸上写专栏的那个姑娘都不认识！
 **关键词**：Pip Emma / flourishing the paper / the column
 **为什么这样写**：一个"她是本报读者"的老太太，用本报专栏作者的名字把记者问倒，这是全章最漂亮的反转：被审问的不是乡下人，而是来自伦敦的"消息灵通人士"。
-**读者视角提示**："Pip Emma"是笔名，Elspat 能背出它，说明她读报细到作者署名；这份细心与她掌握的秘密是同一件事。
+**读者视角提示**："Pip Emma"是那个专栏作者的名字，Elspat 能背出来，说明她读报细到作者署名；这份细心与她掌握的秘密是同一件事。
 
 > **原句 5:** "“I think you’re a very silly old woman, that’s what I think. Now throw me out too.” To Alan’s surprise, Aunt Elspat smiled. “Maybe no sae daft, ma dear,” she said complacently, and smoothed her skirt."
 **中文理解**：Kathryn 直接说她是个很蠢的老太太，还叫她把自己也赶出去；没想到 Elspat 笑了，得意地说"也许没那么糊涂，亲爱的"，顺手理了理裙子。
@@ -47,12 +47,12 @@ modified: "2026-12-12"
 **中文理解**：Colin 抱怨总有人不关这两扇木门，而且挂锁居然装在门外，简直难以相信。
 **关键词**：doors open / Padlock on the outside / if you can believe that
 **为什么这样写**：一句家常抱怨把密室的"后门"暴露出来：塔底的门可以从外面锁，也可以被人留着不锁。作者把它放在登塔之前，等于先递给读者一把钥匙，再看看读者会不会用。
-**读者视角提示**：门朝南、通院子、锁在门外——这三点请记住；后文讨论"没人能进出"时，这三条会被重新提起。
+**读者视角提示**：门通院子、锁在门外——这两点请记住；后文讨论"没人能进出"时，它们会被重新提起。
 
 > **原句 7:** "“Slip of the tongue. She’ll never put in a claim to be his common-law wife: you can bet your boots on that. The old girl’s passion for respectability verges on the morbid.”"
 **中文理解**：Colin 说漏了嘴又赶紧收回：她绝不会以习惯法妻子的身份去主张权利，她的体面癖已经到了病态的地步。
 **关键词**：Slip of the tongue / common-law wife / respectability / morbid
-**为什么这样写**：这一句把 Elspat 的动机写透了：她要的不是钱，是名声；宁可放弃一半遗产，也不肯承认与 Angus 的关系。一个人的体面癖越重，能被要挟的地方就越多。
+**为什么这样写**：这一句把 Elspat 的动机写透了：她要的不是钱，是名声；宁可不要"妻子"的名分，也不肯承认与 Angus 的关系。一个人的体面癖越重，能被要挟的地方就越多。
 **读者视角提示**：既然她不肯承认妻子身份，那么"她与 Angus 四十年"这件事就只有家里人知道；这份秘密本身就是筹码。
 
 > **原句 8:** "“Oh, some bloke who came and settled here, and drinks too much, and thinks he’s an inventor too, in a small way. He and Angus collaborated on one idea. With the result usual to collaboration: bust-up. He said Angus cheated him. Probably Angus did.”"
@@ -70,7 +70,7 @@ modified: "2026-12-12"
 > **原句 10:** "“Because he was in his nightshirt when they found him. And the bed was rumpled. And he’d put out the light and taken down the blackout from the window.”"
 **中文理解**：Colin 用几件事证明老人已经上床：他穿着睡衣、床是乱的、灯已熄、窗上的遮光帘也取了下来。
 **关键词**：nightshirt / bed was rumpled / put out the light / blackout
-**为什么这样写**：三个细节都指向"他已经准备睡了"，而一个准备睡的人为什么又走到窗边？这条矛盾没有解释，只被Colin当作家常说出来，正是古典推理把线索藏在闲话里的写法。
+**为什么这样写**：几处细节都指向"他已经准备睡了"，而一个准备睡的人为什么又走到窗边？这条矛盾没有解释，只被Colin当作家常说出来，正是古典推理把线索藏在闲话里的写法。
 **读者视角提示**："taken down the blackout"说明他需要看窗外，或者需要让窗开着；在一座连楼梯窗都不遮光的宅子里，这个动作本身就不寻常。
 
 ## 本章词汇

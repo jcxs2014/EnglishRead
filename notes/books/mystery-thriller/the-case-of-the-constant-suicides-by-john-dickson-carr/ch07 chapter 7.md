@@ -25,7 +25,7 @@ modified: "2026-12-12"
 **中文理解**：这扇窗比从地面看上去大得多：两扇向外开，像法国式落地窗，玻璃是菱形铅条格；它显然是后来加装、把原窗扩大的产物，而且低得危险。
 **关键词**：two leaves / leaded-glass / modern addition / dangerously low
 **为什么这样写**：先纠正"远看很小"的印象，再点明它是改装——不是十七世纪的原物。作者用"dangerously low"把安全判断交给 Alan 的直觉，既不下结论，又让读者开始怀疑这扇窗本身有问题。
-**读者视角提示**："modern addition"意味着这扇窗的历史比塔短；塔顶死过人的传说属于旧窗，而这次坠落属于新窗。两者被混为一谈，是本章最大的误导。
+**读者视角提示**："modern addition"意味着这是把原有窗洞扩大后加装的；1692 年的传说与这次坠落用的是同一个窗洞。
 
 > **原句 3:** "“Look at the thickness of the wall,” suggested the man from the insurance company. “It’s three feet thick: good old feudal wall. No. He couldn’t possibly have done that unless he were staggering drunk or drugged or overcome in some way; and the post-mortem examination proved, as even Mr. Duncan will admit——”"
 **中文理解**：保险员让他看墙有多厚：三英尺，正宗的老封建墙；除非死者醉得站不稳、被下药或以别的方式失去知觉，否则不可能在摘遮光帘时失足跌出去——而尸检已经排除了这些。
@@ -54,7 +54,7 @@ modified: "2026-12-12"
 > **原句 7:** "“Suppose Alec Forbes brought that box along with him when he came here. It’d look like an ordinary suitcase. Suppose he came here deliberately, pretending to want to ‘have it out’ with Angus, but really to leave the box behind. He distracts Angus’s attention, and shoves the box under the bed. In the row Angus doesn’t remember the suitcase afterwards. But in the middle of the night something gets out of the box…”"
 **中文理解**：Alan 假设 Forbes 带着这只箱子来，看上去就像普通行李；他假装要跟 Angus 摊牌，真正目的是把箱子留下，趁乱塞到床下；争吵中老人没记住箱子；到了半夜，箱子里的东西爬了出来。
 **关键词**：ordinary suitcase / leave the box behind / shoves the box under the bed / something gets out
-**为什么这样写**：这是全书第一个由"局外人"提出的完整作案模型，而且它同时解释了三个疑点：箱子怎么进来、为什么没人看见、老人为什么半夜起身。作者让 Alan 用"suppose"连说三次，提醒读者这仍是假说。
+**为什么这样写**：这是全书第一个由"局外人"提出的完整作案模型，而且它同时解释了三个疑点：箱子怎么进来、为什么没人看见、老人为什么半夜起身。作者让 Alan 用两个"suppose"起句，提醒读者这仍是假说。
 **读者视角提示**："something gets out of the box"后面是省略号；这个句子没有宾语，正因为没有宾语才可怕。但下一段 Chapman 会用搭扣反驳它。
 
 > **原句 8:** "“I don’t want you to laugh. But what I was actually thinking about was—well, a big spider, or a poisonous snake of some kind. It would have been bright moonlight that night, remember.”"
@@ -73,7 +73,7 @@ modified: "2026-12-12"
 **中文理解**：Duncan 说，这也是件怪事：连 Chapman 都得承认 Forbes 的行为有点可疑——因为 Forbes 找不到了。
 **关键词**：extraordinary / suspicious / a trifle / can’t be found
 **为什么这样写**：全章以一个人的失踪收尾。前面所有物证都在房间里，最后一条线索却在房间之外：唯一能解释箱子的人不见了。作者用"a trifle suspicious"这种轻描淡写，把最大的疑点放在句末。
-**读者视角提示**：Forbes 失踪可能是逃跑，也可能是被处理掉了；下一章会给出他"在哪里"的答案，届时再回头看这句。
+**读者视角提示**：Forbes 失踪可能是逃跑，也可能是被处理掉了；后文才会给出他"在哪里"的答案，届时再回头看这句。
 
 ## 本章词汇
 ### ⭐⭐⭐ 高级

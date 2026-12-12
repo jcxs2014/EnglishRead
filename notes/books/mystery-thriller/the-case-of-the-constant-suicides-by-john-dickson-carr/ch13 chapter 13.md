@@ -38,7 +38,7 @@ modified: "2026-12-12"
 **读者视角提示**：枕头上的凹痕与 Angus 那晚"床是乱的"是同一种证据；两桩案子都从"他确实睡了"开始，再问"为什么又起来"。
 
 > **原句 5:** "On the edge of the desk, half hidden by papers but in a place where it certainly had not been the day before, lay a small leather book of pocket size, on whose cover was stamped, in gilt letters, Diary, 1940."
-**中文理解**：书桌边、半掩在纸堆下——一个昨天肯定没有东西的位置——放着一本小皮面日记，封面烫金印着"Diary, 1940"。
+**中文理解**：书桌边、半掩在纸堆下——一个它昨天肯定不在的位置——放着一本小皮面日记，封面烫金印着"Diary, 1940"。
 **关键词**：edge of the desk / not been the day before / gilt letters / Diary, 1940
 **为什么这样写**：日记不是被藏起来，而是被"放"在一个显眼的位置。这个动作说明拿走它的人已经读完了，而且希望它被找到。
 **读者视角提示**："in a place where it certainly had not been the day before"是作者给的排除法：不是原来就有的，是有人放回来的。

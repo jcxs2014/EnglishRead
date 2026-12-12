@@ -25,7 +25,7 @@ modified: "2026-12-12"
 **中文理解**：书架最上层放着一台没有罩子的便携打字机，滚筒上还夹着一张纸，上面用淡蓝墨水打了几行字：致发现此物的任何豺狼——我用他们骗我的同一样东西杀了 Angus 和 Colin Campbell。你现在打算怎么办？
 **关键词**：portable typewriter / pale blue ink / jackal / the same thing
 **为什么这样写**："To any jackal"这种称呼不是遗书的语气，而是挑衅；真正的自杀者不会在最后一行向发现者叫阵。作者让认罪书自己露出破绽，读者却往往被"遗书"两个字骗过去。
-**读者视角提示**：注意"the same thing they used to swindle me"——这句话预设了"同一样东西"是双方都知道的；凶手若不在场，怎么知道 Forbes 会这样写？
+**读者视角提示**：注意"the same thing they used to swindle me"——这句话预设了"同一样东西"是双方都知道的；Forbes 若真是自尽，不必向"豺狼"解释这一层。
 
 > **原句 3:** "“My record,” he confided, “is an extremely black one. Harrumph. I have on several occasions flummoxed the evidence so that a murderer should go free. Not many years ago I outdid myself by setting a house on fire. My present purpose (between ourselves) is to swindle the insurance companies so that Colin Campbell can bask in good cigars and fire water for the rest of his life…”"
 **中文理解**：Fell 推心置腹地说，自己的履历黑得很：他好几次把证据搅乱，让凶手逍遥法外；几年前还放火烧过一栋房子；眼下的打算（只在他们之间说）是骗过保险公司，让 Colin 后半辈子抽好雪茄、喝好酒。
@@ -49,7 +49,7 @@ modified: "2026-12-12"
 **中文理解**：他也许根本走不到窗边；就算走到了，腿也软得撑不住；而如果这扇窗很低，正好卡在膝盖上方，又是两扇向外开的窗叶，他一扑上去——
 **关键词**：weak on the legs / low window / just above the knees / two leaves
 **为什么这样写**：三个"if"把塔顶那扇窗的每一处尺寸都变成杀人装置的一部分：低、双开、无横档。第七章那段"危险的窗"到这里才显出用途。
-**读者视角提示**：这不是意外，是设计：窗的高度与开法早在建塔时就被定下，而 Angus 选这间房睡了几十年。
+**读者视角提示**：这不是意外，是设计：这扇窗是后来加装的，低的开口与双开窗叶都不是十七世纪的原物，而 Angus 偏偏睡在这间房里。
 
 > **原句 7:** "“Therein, my boy, lies the million-to-one chance I spoke of. It was a million to one that either (a) the gas would kill him, or (b) the fall would kill him instantly as he plunged out face forwards. But neither of these things happened. He was mortally injured; yet he did not immediately die. Remember?”"
 **中文理解**：Fell 说，百万分之一的意外就在这里：要么毒气毒死他，要么他脸朝下摔出去当场死亡；可两样都没发生——他受了致命伤，却没有立刻死。
@@ -96,7 +96,6 @@ modified: "2026-12-12"
 | cater-cornered | 斜对角放置的 | The bookstand was placed cater-cornered in the angle beside the fireplace. |
 | flue | 烟道 | finding to his disgust that the flue was too narrow and soot-choked to admit any person |
 | creel | 鱼篓 | stood an angler’s creel and some salmon flies |
-| Socratic | 苏格拉底式的 | I will now drop the Socratic method |
 | hocusing | 施障眼法、做手脚 | I know something about hocusing doors or windows. |
 
 ### ⭐ 常用

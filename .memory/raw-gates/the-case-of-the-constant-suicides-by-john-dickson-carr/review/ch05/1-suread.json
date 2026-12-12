@@ -1,0 +1,53 @@
+{
+ "chapter": "ch05",
+ "facts": [
+  {
+   "fact": "Colin 是死者 Angus 的兄弟；他承认 Angus 曾在自己困难时出手相助，也愿意帮另一个惹上麻烦后失联的兄弟。",
+   "anchor": "He helped me when I needed it",
+   "start": 438,
+   "end": 467
+  },
+  {
+   "fact": "Alistair Duncan 是律师事务所的代理人（Writer to the Signet），他告诉保险公司的 Walter Chapman：死者除 Hercules 外还持有 Gibraltar 与 Planet 两家公司的大额保单。",
+   "anchor": "large policies with the Gibraltar",
+   "start": 5969,
+   "end": 6002
+  },
+  {
+   "fact": "Angus 死前三天又向 Hercules 保险公司加买了一份三千英镑的保单。",
+   "anchor": "took out still another policy",
+   "start": 6448,
+   "end": 6477
+  },
+  {
+   "fact": "死者的保单总额合计约三万五千英镑，且每份都含自杀条款。",
+   "anchor": "thirty-five thousand pounds in insurance",
+   "start": 6837,
+   "end": 6877
+  },
+  {
+   "fact": "Chapman 说，出事房间的窗户离地五十八又四分之一英尺，窗下是光滑石墙、窗上是易滑的石板顶，从格拉斯哥请来的 steeple jack 愿作证无人能攀上或爬下。",
+   "anchor": "fifty-eight and a quarter feet",
+   "start": 9115,
+   "end": 9145
+  },
+  {
+   "fact": "Duncan 断定这是谋杀，并把嫌疑指向 Alec Forbes，理由包括两人此前的争吵、Forbes 在死亡当夜九点半强行闯入宅邸并进入死者卧室。",
+   "anchor": "a violent quarrel with Alec Forbes",
+   "start": 10054,
+   "end": 10088
+  },
+  {
+   "fact": "次日清晨破门后，人们在床下发现一只带铁丝网开口的皮革金属大箱，也就是装狗用的旅行箱；而前夜 Elspat Campbell 与女仆 Kirstie MacTavish 搜查时床下空无一物。",
+   "anchor": "with a wire grating at one end",
+   "start": 10816,
+   "end": 10846
+  },
+  {
+   "fact": "Alan 对 Kathryn 坦言，关于两人关系的传闻，他唯一的遗憾是它并非事实。",
+   "anchor": "My only regret is that it isn’t true.",
+   "start": 3509,
+   "end": 3546
+  }
+ ]
+}

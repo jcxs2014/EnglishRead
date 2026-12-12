@@ -1,0 +1,53 @@
+{
+ "chapter": "ch03",
+ "facts": [
+  {
+   "fact": "下午三点，Kathryn 与 Alan Campbell 走在 Dunoon（Argyllshire）唯一的主街上。",
+   "anchor": "one main street in Dunoon, Argyllshire",
+   "start": 185,
+   "end": 223
+  },
+  {
+   "fact": "火车本该早上六点半到格拉斯哥，实际下午一点左右才到，两人一路没吃上午饭。",
+   "anchor": "actually got there toward one o’clock",
+   "start": 292,
+   "end": 329
+  },
+  {
+   "fact": "他们把箱子寄存在码头，到旅行社订车去 Shira。",
+   "anchor": "Leaving their suitcases at the pier",
+   "start": 2569,
+   "end": 2604
+  },
+  {
+   "fact": "Kathryn 纠正说遗产继承人是 Angus 的兄弟 Dr. Colin Campbell，不是 Swan。",
+   "anchor": "The heir is Dr. Colin Campbell",
+   "start": 3487,
+   "end": 3517
+  },
+  {
+   "fact": "Swan 在针织店非要买「MacHolster 氏族」的领带，店主说没有该氏族、他可能属 MacQueens，他仍按三先令六便士一条要了一打。",
+   "anchor": "They’re three-and-saxpence each?",
+   "start": 7350,
+   "end": 7382
+  },
+  {
+   "fact": "Aunt Elspat 并非真姑妈、也不姓 Campbell，约四十年前自己走进 Shira 便留下，快九十岁，据说是那里的女主人兼「恐怖人物」。",
+   "anchor": "She must be nearly ninety",
+   "start": 10930,
+   "end": 10955
+  },
+  {
+   "fact": "Swan 说自己是当天早上坐伦敦的火车到的，几小时内已被四个人用同一个「Angus 连猎犬都不肯给一分钱」的笑话搭话。",
+   "anchor": "got in by the London train this morning",
+   "start": 8061,
+   "end": 8100
+  },
+  {
+   "fact": "Swan 抱怨昨夜邻隔间一对夫妻为「克利夫兰来的女人」大吵、他几乎没合眼，后来才知那对「夫妻」就是 Campbell 二人。",
+   "anchor": "a married couple in the next compartment",
+   "start": 11636,
+   "end": 11676
+  }
+ ]
+}

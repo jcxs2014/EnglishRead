@@ -19,7 +19,7 @@ modified: "2026-12-12"
 **中文理解**：司机只看见那东西的上半身；他说它看上去已经朽坏，像被虫蛀过，而且只有一只眼睛。
 **关键词**：upper half / decayed / moths / only one eye
 **为什么这样写**：三个细节全指向"旧物"而不是"活人"：朽坏、虫蛀、独眼。鬼在这里不是透明的幽灵，而是一件被虫吃过的旧衣服似的东西——这为后文的"伪装"留下了物理空间。
-**读者视角提示**："as though the moths had got at it"是本章最怪的一句；虫蛀的是布料，不是脸。如果那是一件从箱子里拿出来的旧高地装束，这句话就说得通了。
+**读者视角提示**："as though the moths had got at it"是本章最怪的一句；虫蛀的是布料，不是脸。如果那是一套旧高地装束而不是鬼，这句话就说得通了。
 
 > **原句 2:** "“Ice cream. They were going to make it by a new process, in great quantity. And it was to be colored in different tartan patterns. No, I’m perfectly serious! That’s the sort of idea Angus was always getting. They built a laboratory, and used artificial ice—that chemical stuff that’s so expensive—and ran up bills and raised merry blazes.”"
 **中文理解**：Colin 说闹翻的起因是冰淇淋：两人要用新工艺大批量生产，还按不同格子呢花纹染色；他再三声明自己是认真的——这正是 Angus 一贯的点子，他们建了实验室，用昂贵的化学人造冰，账单堆成山，闹得鸡飞狗跳。
@@ -48,8 +48,8 @@ modified: "2026-12-12"
 > **原句 6:** "“Elspat Campbell, listen to me. You said there was nothing there.” “I said there was nae suitcase there. I didna say aboot the ither thing.”"
 **中文理解**：Duncan 厉声提醒她：你当时说那儿什么都没有。Elspat 分辩：我说的是没有"手提箱"，可没说没有"另一样东西"。
 **关键词**：nothing there / nae suitcase / the ither thing
-**为什么这样写**：全章最关键的一次语义翻转：她从头到尾只否认过"手提箱"，而警察问的是"有没有东西"。一个不识字的老太太用词比律师还精确，这一句既是狡辩，也暴露她一直在保护某样东西。
-**读者视角提示**：她为什么要把"运狗箱"和"手提箱"分开？如果箱里装的是她认识的东西，这个区分就很合理；记住她说完就借口摆餐具走了。
+**为什么这样写**：全章最关键的一次语义翻转：她从头到尾只否认过"手提箱"，而警察问的是"有没有东西"。一个乡下老太太用词比律师还精确，这一句既是狡辩，也暴露她一直在保护某样东西。
+**读者视角提示**：她为什么要把"运狗箱"和"手提箱"分开？如果她认识那只箱子、知道它的用途，这个区分就很合理；记住她说完就借口摆餐具走了。
 
 > **原句 7:** "“20. The door was still locked and bolted on the inside. Since the bolt was rusty, difficult to draw and firmly shot in its socket, this rules out any possibility of tampering with it.”"
 **中文理解**：第二十条：门仍从里面锁着、闩着；门闩锈得难拉动、死死卡在座里，因此排除了被人做手脚的可能。

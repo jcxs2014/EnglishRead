@@ -1,0 +1,53 @@
+{
+ "chapter": "ch11",
+ "facts": [
+  {
+   "fact": "记者 Swan 向 Alan 提议：只要随时把这里的事告知他，他就忘掉 Alan 与 Miss Campbell 的事，也不再追究 Colin 的袭击。",
+   "anchor": "Just keep me posted, that’s all.",
+   "start": 3828,
+   "end": 3860
+  },
+  {
+   "fact": "Colin 承认自己当时喝醉了，并向 Swan 道歉。",
+   "anchor": "I was tight and I apologize.",
+   "start": 4569,
+   "end": 4597
+  },
+  {
+   "fact": "Aunt Elspat 从窗口先倒一桶水、又倒第二桶水，浇在 Swan 头上，把他的新西装泡黑。",
+   "anchor": "the malignant face of Aunt Elspat",
+   "start": 5579,
+   "end": 5612
+  },
+  {
+   "fact": "Alan 转述 Colin 的话：验尸官无法确定死亡时间，Angus 并非当场毙命，可能昏迷后还活了一小会儿。",
+   "anchor": "Angus hadn’t died instantly",
+   "start": 10316,
+   "end": 10343
+  },
+  {
+   "fact": "Dr. Fell 指出 Elspat 改了证词，如今坚称狗笼在房间上锁前已放在床下。",
+   "anchor": "the dog carrier was under the bed",
+   "start": 9408,
+   "end": 9441
+  },
+  {
+   "fact": "Kathryn 推断是 Elspat 偷了日记，Dr. Fell 称赞并确认这一判断。",
+   "anchor": "Elspat stole it, of course.",
+   "start": 13099,
+   "end": 13126
+  },
+  {
+   "fact": "Angus 死前三天又买了一份保险，以便身后照顾旧情人。",
+   "anchor": "Three days before his death",
+   "start": 14179,
+   "end": 14206
+  },
+  {
+   "fact": "Kathryn 提到三万五千英镑悬而未决，而 Elspat 不肯去申领。",
+   "anchor": "Thirty-five thousand pounds",
+   "start": 16294,
+   "end": 16321
+  }
+ ]
+}

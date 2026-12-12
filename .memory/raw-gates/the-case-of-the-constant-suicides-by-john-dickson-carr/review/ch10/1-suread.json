@@ -1,0 +1,53 @@
+{
+ "chapter": "ch10",
+ "facts": [
+  {
+   "fact": "女仆 Kirstie 把律师 Duncan 和保险公司的 Chapman 领进屋里，Duncan 随即告知：可能已经在 Glencoe 附近找到了 Alec Forbes。",
+   "anchor": "ushered in by the maid Kirstie",
+   "start": 2621,
+   "end": 2651
+  },
+  {
+   "fact": "Elspat 当众坚称：她和 Kirstie 查看时，运狗箱已经在 Angus 床底下，这与先前「床下什么都没有」的说法矛盾。",
+   "anchor": "the box tae carry the dog wasna",
+   "start": 9782,
+   "end": 9813
+  },
+  {
+   "fact": "Duncan 追问之下，Elspat 改口辩称自己当时只说了没有手提箱，没提别的东西。",
+   "anchor": "I said there was nae suitcase there",
+   "start": 10112,
+   "end": 10147
+  },
+  {
+   "fact": "送奶工在早上六点于塔底发现 Angus 的尸体。",
+   "anchor": "found by the milkman at six o’clock",
+   "start": 11336,
+   "end": 11371
+  },
+  {
+   "fact": "验尸认定死亡发生在晚上十点至凌晨一点之间。",
+   "anchor": "between ten p.m. and one a.m.",
+   "start": 11506,
+   "end": 11535
+  },
+  {
+   "fact": "Forbes 与 Angus 反目的起因是冰淇淋生意，他们打算按不同格子呢图案给冰淇淋上色。",
+   "anchor": "colored in different tartan patterns",
+   "start": 5319,
+   "end": 5355
+  },
+  {
+   "fact": "Forbes 被报称出现在 Glencoe 附近的一间佃农小屋里。",
+   "anchor": "at a crofter’s cottage near Glencoe",
+   "start": 3706,
+   "end": 3741
+  },
+  {
+   "fact": "Dr. Fell 把案子归结为两种可能：要么 Angus 蓄意自杀，要么箱中之物逼他跳窗逃命坠亡。",
+   "anchor": "deliberately committed suicide",
+   "start": 13215,
+   "end": 13245
+  }
+ ]
+}

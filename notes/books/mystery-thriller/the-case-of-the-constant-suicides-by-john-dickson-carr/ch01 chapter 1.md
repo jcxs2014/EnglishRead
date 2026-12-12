@@ -14,7 +14,7 @@ modified: "2026-12-12"
 
 ## 精读
 > **原句 1:** "A milling, jostling, swearing crowd, mainly in khaki, groped about the platform, its shins and knuckles barked by kit and luggage, its hearing deadened by the iron coughing of engines. Lost in it was a youngish professor of history, who was trying to find his sleeping compartment on the Glasgow train."
-**中文理解**：开篇先给一整片黑暗中的站台：熄灯、军人、行李磕碰、引擎轰鸣，所有感官都被压暗；然后才从人堆里拎出一个正在找卧铺车厢的年轻历史教授。
+**中文理解**：开篇先给一整片挤攘的站台：军人、行李磕碰、引擎轰鸣，所有感官都被压暗；然后才从人堆里拎出一个正在找卧铺车厢的年轻历史教授。
 **关键词**：milling / khaki / groped / deadened / sleeping compartment
 **为什么这样写**：由群体落到个人，用"Lost in it"完成镜头的推近。军装与灯火管制先把战争摆成背景板，再让一个只关心自己铺位的人走进来——外部世界在打仗，他却要赶去处理一桩家务式的丧事，这种错位从第一段就定下了全书的调子。
 **读者视角提示**："youngish professor"是旁白给的印象，下一段才补上确切年龄；这批穿卡其布的人不会再出现，他们只是 1940 年 9 月的布景。
@@ -28,20 +28,20 @@ modified: "2026-12-12"
 > **原句 3:** "This, he thought, was really first-rate in the way of comfort. The compartment was a tiny metal room, green-painted, with a single berth, nickel washbasin, and a long mirror on the door communicating with the next compartment. Its blackout consisted of a sliding shutter which sealed the window."
 **中文理解**：他认定这间包厢舒适得很：一间漆成绿色的小铁屋，一张铺位、一个镍制洗脸盆、门上一面长镜，镜子那头的门通向隔壁包厢；遮光则靠一块能把窗户封死的滑动板。
 **关键词**：first-rate / berth / nickel washbasin / mirror / sliding shutter
-**为什么这样写**：这段像一份物件清单，把床、水盆、镜门、遮光板、通风口逐件点过。密室故事必须先交代清楚空间的边界，日后才谈得上"不可能"；读者此刻读到的是舒适，日后回看会发现读到的是一张出入口清单。
+**为什么这样写**：这段像一份物件清单，把床、水盆、镜门、遮光板逐件点过。密室故事必须先交代清楚空间的边界，日后才谈得上"不可能"；读者此刻读到的是舒适，日后回看会发现读到的是一张出入口清单。
 **读者视角提示**：值得记住的是那扇"communicating with the next compartment"的镜门和那块"sealed the window"的滑动板——本章稍后有人闯进这间包厢，读者可以先用这几件东西自己推一遍。
 
 > **原句 4:** "Alan Campbell was a Scot who had never in his life set foot in Scotland. For that matter, except for his years at the American Cambridge and a few visits to the Continent, he had never been out of England. He was thirty-five: bookish, serious-minded though not without humor, well-enough looking but perhaps already inclined toward stodginess."
 **中文理解**：他是苏格兰人，却一辈子没踏上过苏格兰；除在美式剑桥（哈佛）读过几年书、去过几趟欧洲大陆，他没离开过英格兰。三十五岁，书斋气重，严肃但不乏幽默，相貌尚可，只是已经有点发福守旧。
 **关键词**：set foot / bookish / serious-minded / stodginess
 **为什么这样写**：三句话把籍贯、履历、年龄、性格一并交代，最后落在"perhaps already inclined toward stodginess"——一个"perhaps"保留了旁白的距离感，也提前解释了他为何会在车厢里被一句话噎得说不出话。
-**读者视角提示**："a Scot who had never in his life set foot in Scotland"是全章最漂亮的钩子：他此行的目的地正是苏格兰，而他对那里的全部想象来自司各特与巴肯的小说。
+**读者视角提示**："a Scot who had never in his life set foot in Scotland"是全章最漂亮的钩子：他此行的目的地正是苏格兰，而他对那里的认识只来自书本。
 
 > **原句 5:** "The other Campbell lived in a sinister lair at Harpenden, Herts. Alan had never set eyes on him, and did not even know who he was. Yet he disliked him very cordially indeed."
 **中文理解**：另一个 Campbell 住在赫特福德郡哈彭登一处"阴森的巢穴"；Alan 从没见过他，连他是谁都不清楚，却恨得十分真诚。
 **关键词**：sinister lair / set eyes on / cordially
 **为什么这样写**：把一场报刊笔战写成哥特小说里的宿敌与巢穴，用词夸张到滑稽，正好衬出 Alan 的学者身份——他给人写书评时的分寸，与私下咒骂时的用词完全不成比例。"never set eyes on him"提前排除了私人恩怨：这份恨完全由文字生产出来。
-**读者视角提示**：两个 Campbell 同姓是全书第一个巧合，而"不是亲戚"只是 Alan 的"hoped and believed"，还不是事实。
+**读者视角提示**：两个 Campbell 同姓是全书第一个巧合；而两人是否真的没有血缘，本章没有给出任何证据。
 
 > **原句 6:** "It cannot be said that Mr. Campbell’s book throws any fresh light on the subject; and it is not, indeed, free from minor blemishes. Mr. Campbell surely cannot believe that Lord William Russell was ignorant of the Rye House Plot. Barbara Villiers, Lady Castlemaine, was created Duchess of Cleveland in 1670: not, as the printer has it, 1680."
 **中文理解**：书评原文照登：这本书没有提供新见解，也谈不上没有小错；作者总不至于相信 William Russell 勋爵不知道 Rye House 阴谋；Barbara Villiers 受封 Cleveland 公爵夫人是在 1670 年，而不是印错的 1680 年。

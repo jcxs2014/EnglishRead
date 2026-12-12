@@ -1,0 +1,53 @@
+{
+ "chapter": "ch02",
+ "facts": [
+  {
+   "fact": "Alan 自报是海格特大学学院的 A.D. Campbell，Kathryn 由此认出他就是书评作者。",
+   "anchor": "A.D. Campbell, of University College",
+   "start": 734,
+   "end": 770
+  },
+  {
+   "fact": "两人是隔了两代的远房堂亲。",
+   "anchor": "We’re second cousins twice removed.",
+   "start": 1326,
+   "end": 1361
+  },
+  {
+   "fact": "Kathryn 在哈彭登女子学院历史系任教，身高五英尺二英寸。",
+   "anchor": "the Harpenden College for Women",
+   "start": 3589,
+   "end": 3620
+  },
+  {
+   "fact": "Alan 收到律师 Duncan（Writer to the Signet）的信：老 Angus 一周前去世，邀他去 Inveraray 的 Shira 城堡参加家族会议，信中明说与继承无关。",
+   "anchor": "old Angus Campbell had died a week ago",
+   "start": 7938,
+   "end": 7976
+  },
+  {
+   "fact": "Kathryn 说 Angus 是从塔顶窗口跳下或被人扔下去的。",
+   "anchor": "jumped or was thrown from a window",
+   "start": 10677,
+   "end": 10711
+  },
+  {
+   "fact": "苏格兰没有死因审讯，可疑死亡由 Procurator Fiscal 主持 public inquiry；若认定谋杀，反而不举行公开调查。Kathryn 一周盯 Glasgow Herald 未见报道。",
+   "anchor": "They don’t have inquests in Scotland.",
+   "start": 10800,
+   "end": 10837
+  },
+  {
+   "fact": "车上只有一个“Campbell”的订票记录，全车无卧铺也无座位，两人只能同厢坐着过夜。",
+   "anchor": "There’s only one Campbell down here",
+   "start": 4382,
+   "end": 4417
+  },
+  {
+   "fact": "两人已为克利夫兰公爵夫人一事在报上互攻近两个半月，Kathryn 承认自己只是故意唱反调。",
+   "anchor": "For nearly two and a half months",
+   "start": 11864,
+   "end": 11896
+  }
+ ]
+}

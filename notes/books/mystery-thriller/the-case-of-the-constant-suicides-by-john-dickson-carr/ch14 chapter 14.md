@@ -59,13 +59,13 @@ modified: "2026-12-12"
 **中文理解**：Fell 让他们换个问题问：是谁扮成那个高地鬼魂，为什么？是谁想要 Colin 的命，为什么？记住：若不是运气，Colin 此刻已经死了。
 **关键词**：impersonated / ghostly Highlander / sought the death / lucky chance
 **为什么这样写**：在"自杀"的大答案之后，作者立刻抛出两个新的"谁"。这是双线结构的关键：Angus 的谜解开了，Colin 的谜还在；读者的注意力被重新拉回活人中间。
-**读者视角提示**：装鬼的人与想杀 Colin 的人可能是同一个；这条线要等到塔顶的第二次坠落才收束。
+**读者视角提示**：装鬼的人与想杀 Colin 的人可能是同一个；这条线要到最后一章才收束。
 
 > **原句 9:** "The dead man wore a long, grimy dressing gown. The rope, which had formed the plaited cord of his dressing gown, had been shaped at one end into a running noose, and the other tied tightly round the hook in the ceiling. His heels swung some two feet off the floor as he hung there. An empty keg, evidently of whisky, had rolled away from under him."
 **中文理解**：死者穿着一件又长又脏的晨衣；晨衣的编织腰带一端被做成活结，另一端牢牢系在天花板的铁钩上；他吊在那里，脚跟离地约两英尺；一只空酒桶显然是从他脚下滚开的。
 **关键词**：grimy dressing gown / running noose / hook / two feet / empty keg
 **为什么这样写**：现场被写得像一次笨拙的自缢：用晨衣带子、踩酒桶、桶滚开。细节越具体，越像自杀；但"脚跟离地两英尺"这个数字，又让人想到塔窗那六十英尺——两处死亡都靠高度完成。
-**读者视角提示**："new, tight bolt"（门内新装的闩）与"grated window"（窗内钉铁网）说明这间屋子是被人从内部封死的；他是在防什么，还是在关什么？
+**读者视角提示**：前文交代过门内新装的闩与窗内钉死的铁网，说明这间屋子是被人从内部封死的；他是在防什么，还是在关什么？
 
 > **原句 10:** "“Oh, yes,” he said. “Another suicide.”"
 **中文理解**：Fell 看了看被踢坏的门闩，又看了看装了铁网的窗，声音在这间臭气熏人的屋里显得很沉：哦，是。又是一桩自杀。

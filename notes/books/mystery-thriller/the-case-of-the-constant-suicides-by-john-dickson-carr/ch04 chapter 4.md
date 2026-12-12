@@ -23,7 +23,7 @@ modified: "2026-12-12"
 **中文理解**：指南书说这栋建筑靠东南角的圆塔辨认，塔顶是锥形石板屋顶，高六十二英尺，原本是一个宏大建塔计划的第一步，后来半途而废。
 **关键词**：round tower / conical slate roof / sixty-two feet / abandoned
 **为什么这样写**：先给尺寸，再给"未完成"的身世。一座只建了开头的高塔，天生就像为某件坠落事故准备的舞台；把数据写进旅游指南，等于让最客观的文本替命案作证。
-**读者视角提示**：记住"sixty-two feet"这个数字；后文所有关于伤势、可能性、时间长短的推算，都要拿它当基准。
+**读者视角提示**：记住六十二英尺是塔高；第五章会给出窗的离地高度五十八又四分之一英尺，两个数不要混用。
 
 > **原句 3:** "“Tradition has it that in 1692, following the massacre of Glencoe in February of that year, Ian Campbell, a soldier in the troop of Campbell of Glenlyon, was so embittered by remorse that he committed suicide by leaping from the topmost window of the tower, dashing out his brains on the pavingstones below.”"
 **中文理解**：传说 1692 年 2 月 Glencoe 屠杀之后，Glenlyon 的 Campbell 部队里一名叫 Ian Campbell 的士兵悔恨难当，从塔最上层的窗户跳下，脑浆溅在下面的石板地上。
@@ -38,16 +38,16 @@ modified: "2026-12-12"
 **读者视角提示**：注意破折号把句子截断在"except to——"；故事没有讲完，说话的人就把书合上了。这个中断本身就是作者在提醒：真正的版本还没出现。
 
 > **原句 5:** "Most of all you noticed the tower. Round, and of moss-patched gray stone, it reared up to a conical slate roof at the southeastern angle of the house. On the side facing the loch it appeared to have only one window. This was a latticed window, with two lights, set close up near the roof; and from there to the uneven flagstones which paved the ground in front of the house must have been close to sixty feet."
-**中文理解**：最惹眼的是那座圆塔：灰石上长着苔藓，锥形石板顶，位于宅子的东南角；朝湖的一面似乎只有一扇窗，是带格子的双扇窗，紧贴屋顶，从这里到门前高低不平的石板地，差不多有六十英尺。
+**中文理解**：最惹眼的是那座圆塔：灰石上长着苔藓，锥形石板顶，位于宅子的东南角；朝湖的一面似乎只有一扇窗，是带格子的两格窗，紧贴屋顶，从这里到门前高低不平的石板地，差不多有六十英尺。
 **关键词**：moss-patched / only one window / latticed / sixty feet
 **为什么这样写**：这段是全书的第一张"密室平面图"：塔、唯一一扇窗、垂直高度、下方的石板。作者把"能从哪儿出去"的问题变成读者眼前的几何题，而"only one window"四个字就是题眼。
-**读者视角提示**：请把"朝湖的一面"记住——它只说了这一面；塔的其他侧面本章没有交代，后文的争论会回到这个措辞上。
+**读者视角提示**：请把"朝湖的一面"记住——它只说了这一面；第五章保险员也只排除了这一面。
 
 > **原句 6:** "“What did you say your name was? Swan? Swan? I don’t know any Swans.” “I’m here,” said Swan, as though bracing himself, “at the request of Miss Elspat Campbell.”"
 **中文理解**：Colin 反复念着 Swan 这个姓，说自己不认识什么 Swan；Swan 像做好了准备似的回答：他是应 Elspat Campbell 小姐之邀来的。
 **关键词**：I don’t know any Swans / bracing himself / at the request
 **为什么这样写**：一个外人站在家族宅门口，先被盘问姓氏，再抛出一个家里长辈的名字当通行证——"bracing himself"说明他知道这句话会炸。身份悬念由此从"他是谁"转成"她为什么叫他来"。
-**读者视角提示**：Elspat 此前只被描述为"来历不明的老太太"，现在她成了主动邀请外人的人；这条线会和她的遗嘱、她与 Angus 的关系连在一起。
+**读者视角提示**：Elspat 此前只被描述为"来历不明的老太太"，现在她成了主动邀请外人的人；这条线会和她与 Angus 的关系、以及那笔保险金连在一起。
 
 > **原句 7:** "“The only person or thing she ever wanted to see was my brother Angus and the London Daily Floodlight. God’s wounds! The old girl’s more cracked than ever.”"
 **中文理解**：Colin 说，姑婆这辈子唯一想见的就是他哥哥 Angus 和《伦敦每日探照灯报》；他赌咒说这老太太比以前更疯癫了。
