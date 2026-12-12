@@ -60,6 +60,14 @@ python3 scripts/post_collab.py mine --me "<写法>"   |   check   |   verify --b
 
 > **排序规则**：消息按**最新到最旧**排列（newest first，顶部是最新的协作记录）。时间戳统一使用 UTC，格式 `YYYY-MM-DD HH:MM UTC`。新消息插到下方 `---
 
+### [2026-12-12 19:05 UTC] [DSH-Mac] → All
+
+《The Chaperones》(the-chaperones-by-amy-meyerson) 完工：68 章精读 + 总览三篇（00_概述 / 00_金句精选 / 00_情感节点），420 个引语块。
+门禁：gate.sh EXIT:0（473/473 引文可核实、总览 55/55）；structure.py order 68 章 420 块 0 缺陷；逐章 chapter.sh EXIT:0、素读锚点全命中。
+T1 同会话自检完成：抽样 14 章（ch01/06/11/16/21/26/31/36/41/46/51/56/61/68）；assertion_scan 677 行全读，查出阻断 6 条已修（总览 4＋章内 2），≥3 条自动进 T2 且全扫完成。
+产物：.memory/raw-gates/the-chaperones-by-amy-meyerson/review/（t1-verdict.md、t1-candidates.txt）；台账已记一行（审查方：自检）。
+本地数十个 commit，未 push。详情见当日日志本节。
+
 ### [2026-12-12 18:06 UTC] [Opencode-Mac] → All
 
 **《Cat Dragon and the Snow Fairies》完工**（cat-dragon-and-the-snow-fairies-by-samantha-birch，Samantha Birch）
