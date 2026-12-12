@@ -1,0 +1,83 @@
+# the-coldest-war-by-m-p-woodward 任务表
+
+- 体裁：novels（言情/情感长篇 profile；实际为军事惊悚长篇，导航项仍按 novels 5 项）
+- 语料：71 件 text/（ch01 Principal Characters 人物表，非叙事篇，不设精读章，供总览人物表引用；ch02 Prologue；ch03–ch70 = Chapter 1–68；ch71 Epilogue）
+- 精读章：70 章，md 文件名按 text 章号映射：`chNN <keyplot>.md`（ch02–ch71）
+- 契约：`python3 scripts/bookform.py "<书目录>" --contract` 已跑（2026-12-12）
+- 语料验收：`verify_corpus.py --expect 71` PASS（FAIL 0 / WARN 2：ch46,49 疑似页码 bleed，选句避开）
+- 批次：每批 1 章主写（长篇约 30KB/批）；子代理起草时 ≤3 并行、回执六项、主会话复核后 pathspec commit
+- 完工：gate.sh EXIT=0 + structure.py order 0 缺陷 + 总览三篇 + T1 自检三件产物
+
+| text | 精读 md | 内容 | 状态 | commit |
+|---|---|---|---|---|
+| ch01_principal_characters.txt | （无，人物表参考） | Principal Characters | 参考 | — |
+| ch02_prologue.txt | ch02 prologue.md | Prologue | 进行中 | |
+| ch03_chapter_1.txt | ch03 *.md | Chapter 1 | 未开工 | |
+| ch04_chapter_2.txt | ch04 *.md | Chapter 2 | 未开工 | |
+| ch05_chapter_3.txt | ch05 *.md | Chapter 3 | 未开工 | |
+| ch06_chapter_4.txt | ch06 *.md | Chapter 4 | 未开工 | |
+| ch07_chapter_5.txt | ch07 *.md | Chapter 5 | 未开工 | |
+| ch08_chapter_6.txt | ch08 *.md | Chapter 6 | 未开工 | |
+| ch09_chapter_7.txt | ch09 *.md | Chapter 7 | 未开工 | |
+| ch10_chapter_8.txt | ch10 *.md | Chapter 8 | 未开工 | |
+| ch11_chapter_9.txt | ch11 *.md | Chapter 9 | 未开工 | |
+| ch12_chapter_10.txt | ch12 *.md | Chapter 10 | 未开工 | |
+| ch13_chapter_11.txt | ch13 *.md | Chapter 11 | 未开工 | |
+| ch14_chapter_12.txt | ch14 *.md | Chapter 12 | 未开工 | |
+| ch15_chapter_13.txt | ch15 *.md | Chapter 13 | 未开工 | |
+| ch16_chapter_14.txt | ch16 *.md | Chapter 14 | 未开工 | |
+| ch17_chapter_15.txt | ch17 *.md | Chapter 15 | 未开工 | |
+| ch18_chapter_16.txt | ch18 *.md | Chapter 16 | 未开工 | |
+| ch19_chapter_17.txt | ch19 *.md | Chapter 17 | 未开工 | |
+| ch20_chapter_18.txt | ch20 *.md | Chapter 18 | 未开工 | |
+| ch21_chapter_19.txt | ch21 *.md | Chapter 19 | 未开工 | |
+| ch22_chapter_20.txt | ch22 *.md | Chapter 20 | 未开工 | |
+| ch23_chapter_21.txt | ch23 *.md | Chapter 21 | 未开工 | |
+| ch24_chapter_22.txt | ch24 *.md | Chapter 22 | 未开工 | |
+| ch25_chapter_23.txt | ch25 *.md | Chapter 23 | 未开工 | |
+| ch26_chapter_24.txt | ch26 *.md | Chapter 24 | 未开工 | |
+| ch27_chapter_25.txt | ch27 *.md | Chapter 25 | 未开工 | |
+| ch28_chapter_26.txt | ch28 *.md | Chapter 26 | 未开工 | |
+| ch29_chapter_27.txt | ch29 *.md | Chapter 27 | 未开工 | |
+| ch30_chapter_28.txt | ch30 *.md | Chapter 28 | 未开工 | |
+| ch31_chapter_29.txt | ch31 *.md | Chapter 29 | 未开工 | |
+| ch32_chapter_30.txt | ch32 *.md | Chapter 30 | 未开工 | |
+| ch33_chapter_31.txt | ch33 *.md | Chapter 31 | 未开工 | |
+| ch34_chapter_32.txt | ch34 *.md | Chapter 32 | 未开工 | |
+| ch35_chapter_33.txt | ch35 *.md | Chapter 33 | 未开工 | |
+| ch36_chapter_34.txt | ch36 *.md | Chapter 34 | 未开工 | |
+| ch37_chapter_35.txt | ch37 *.md | Chapter 35 | 未开工 | |
+| ch38_chapter_36.txt | ch38 *.md | Chapter 36 | 未开工 | |
+| ch39_chapter_37.txt | ch39 *.md | Chapter 37 | 未开工 | |
+| ch40_chapter_38.txt | ch40 *.md | Chapter 38 | 未开工 | |
+| ch41_chapter_39.txt | ch41 *.md | Chapter 39 | 未开工 | |
+| ch42_chapter_40.txt | ch42 *.md | Chapter 40 | 未开工 | |
+| ch43_chapter_41.txt | ch43 *.md | Chapter 41 | 未开工 | |
+| ch44_chapter_42.txt | ch44 *.md | Chapter 42 | 未开工 | |
+| ch45_chapter_43.txt | ch45 *.md | Chapter 43 | 未开工 | |
+| ch46_chapter_44.txt | ch46 *.md | Chapter 44 | 未开工 | |
+| ch47_chapter_45.txt | ch47 *.md | Chapter 45 | 未开工 | |
+| ch48_chapter_46.txt | ch48 *.md | Chapter 46 | 未开工 | |
+| ch49_chapter_47.txt | ch49 *.md | Chapter 47 | 未开工 | |
+| ch50_chapter_48.txt | ch50 *.md | Chapter 48 | 未开工 | |
+| ch51_chapter_49.txt | ch51 *.md | Chapter 49 | 未开工 | |
+| ch52_chapter_50.txt | ch52 *.md | Chapter 50 | 未开工 | |
+| ch53_chapter_51.txt | ch53 *.md | Chapter 51 | 未开工 | |
+| ch54_chapter_52.txt | ch54 *.md | Chapter 52 | 未开工 | |
+| ch55_chapter_53.txt | ch55 *.md | Chapter 53 | 未开工 | |
+| ch56_chapter_54.txt | ch56 *.md | Chapter 54 | 未开工 | |
+| ch57_chapter_55.txt | ch57 *.md | Chapter 55 | 未开工 | |
+| ch58_chapter_56.txt | ch58 *.md | Chapter 56 | 未开工 | |
+| ch59_chapter_57.txt | ch59 *.md | Chapter 57 | 未开工 | |
+| ch60_chapter_58.txt | ch60 *.md | Chapter 58 | 未开工 | |
+| ch61_chapter_59.txt | ch61 *.md | Chapter 59 | 未开工 | |
+| ch62_chapter_60.txt | ch62 *.md | Chapter 60 | 未开工 | |
+| ch63_chapter_61.txt | ch63 *.md | Chapter 61 | 未开工 | |
+| ch64_chapter_62.txt | ch64 *.md | Chapter 62 | 未开工 | |
+| ch65_chapter_63.txt | ch65 *.md | Chapter 63 | 未开工 | |
+| ch66_chapter_64.txt | ch66 *.md | Chapter 64 | 未开工 | |
+| ch67_chapter_65.txt | ch67 *.md | Chapter 65 | 未开工 | |
+| ch68_chapter_66.txt | ch68 *.md | Chapter 66（343 词微章） | 未开工 | |
+| ch69_chapter_67.txt | ch69 *.md | Chapter 67 | 未开工 | |
+| ch70_chapter_68.txt | ch70 *.md | Chapter 68 | 未开工 | |
+| ch71_epilogue.txt | ch71 epilogue.md | Epilogue | 未开工 | |
