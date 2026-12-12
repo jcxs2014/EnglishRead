@@ -103,7 +103,7 @@ modified: "2026-12-12"
 
 **中文理解**：歌词收尾：他的心给了她，已经不再是他的了。
 
-**关键词**：given my heart to you / no longer mine
+**关键词**：it’s no longer mine
 
 **为什么这样写**：given 与 no longer 的所有权转移，把道歉从求原谅改写为已交付：心不在他手里，等待因此不是讨价还价，而是守候已送出的东西。ache for Kash and for what we had 的听者独白紧随其后，写出她的心疼不是被感动，而是为失去的可能而痛。
 

@@ -27,7 +27,19 @@ modified: "2026-12-12"
 
 ---
 
-> **原句 2:** "Paisley’s done more for my music in less than an hour than I’ve managed to accomplish in over three months."
+> **原句 2:** "Fifty-two days left."
+
+**中文理解**：还剩五十二天。
+
+**关键词**：Fifty-two days left
+
+**为什么这样写**：四个词单独立段，是全章的节拍器。它出现在阁楼对峙中段，像背景里一直响的倒计时。fifty-two 的具体数字（不是“两个月”）写出 deadline 的真实压迫：六首歌、五十多天，平均每首歌不到十天。后面他反复数这个数字，从 thirty-one 的歌词困境走到 smithereens 的自我判决，倒计时成为他独处段落的骨架。
+
+**读者视角提示**：读这里时注意数字的重复：fifty-two 出现四次，每一次都更冷；重复本身就是压力的写法。
+
+---
+
+> **原句 3:** "Paisley’s done more for my music in less than an hour than I’ve managed to accomplish in over three months."
 
 **中文理解**：Paisley 不到一小时为他的音乐做的事，胜过他三个多月自己完成的所有成果。
 
@@ -39,7 +51,7 @@ modified: "2026-12-12"
 
 ---
 
-> **原句 3:** "Just so we’re clear,” she says, fixing me with a stony expression. “I have zero interest in helping you write anything. Ever."
+> **原句 4:** "Just so we’re clear,” she says, fixing me with a stony expression. “I have zero interest in helping you write anything. Ever."
 
 **中文理解**：她用 stone 一样的表情盯着他，说：“先说清楚，我对帮你写任何东西零兴趣，永远都不会。”
 
@@ -48,18 +60,6 @@ modified: "2026-12-12"
 **为什么这样写**：stony 把表情写成石墙，zero interest 把态度写成数字，Ever 把时长写成永恒：三个绝绝子词合起来，是她的完整防御工事。她不是说现在没空，而是把门焊死；这也让 Kash 的 internal monologue（plenty of other things we could do to get better acquainted）显得更加不合时宜，浪漫幻想与当面拒绝在同一阁楼里对撞。
 
 **读者视角提示**：注意这句拒绝的完整性：她明确到没有留口子，却也因此让读者看见她在用力过猛——越是划清，越说明她在意这条线。
-
----
-
-> **原句 4:** "Fifty-two days left."
-
-**中文理解**：还剩五十二天。
-
-**关键词**：Fifty-two days left
-
-**为什么这样写**：四个词单独立段，是全章的节拍器。它出现在阁楼对峙中段，像背景里一直响的倒计时。fifty-two 的具体数字（不是“两个月”）写出 deadline 的真实压迫：六首歌、五十多天，平均每首歌不到十天。后面他反复数这个数字，从 thirty-one 的歌词困境走到 smithereens 的自我判决，倒计时成为他独处段落的骨架。
-
-**读者视角提示**：读这里时注意数字的重复：fifty-two 出现四次，每一次都更冷；重复本身就是压力的写法。
 
 ---
 

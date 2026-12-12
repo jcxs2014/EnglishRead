@@ -87,19 +87,7 @@ modified: "2026-12-12"
 
 ---
 
-> **原句 7:** "Of course she goes and picks a call-and-answer duet for us to sing."
-
-**中文理解**：Halley 当然挑了一首你一句我一句的对唱合唱。
-
-**关键词**：call-and-answer duet
-
-**为什么这样写**：这句是 Sister Song 段落的苦笑点：Paisley 盼着只弹 rhythm guitar 的好运落空，Halley 直接选了最需要开口唱的对唱形式。call-and-answer 的一问一答结构，与她和 mockingbird 的口哨应答呼应：私下练过的形式被搬上公开舞台，难度因此翻倍。抱怨的语气把恐惧写成对姐姐的恼怒，而不是对自己的怀疑。
-
-**读者视角提示**：注意她选的 Mockingbird 是 Carly Simon 与 James Taylor 风格的经典对唱；曲风本身就是“两人对话”，身体力行地把姐妹关系唱出来。
-
----
-
-> **原句 8:** "If I’m lucky, she’ll pick a song with an arrangement that doesn’t require anything more from me than rhythm guitar."
+> **原句 7:** "If I’m lucky, she’ll pick a song with an arrangement that doesn’t require anything more from me than rhythm guitar."
 
 **中文理解**：如果她走运，Halley 会选一首只需要她弹 rhythm guitar 的编曲。
 
@@ -108,6 +96,18 @@ modified: "2026-12-12"
 **为什么这样写**：这是她在台上的最后谈判：用编曲要求给自己找台阶。arrangement 的专业词写出她在恐惧中仍在算技术活：只要不唱，只弹节奏，她就能撑过去。紧接着的 “I’m not lucky.” 一句判语，把谈判彻底关上；下一句的 call-and-answer 因此显得残酷而好笑。
 
 **读者视角提示**：读这里把 praying 式的侥幸连起来：她不是不想唱，而是在找一个不必开口的合理位置；当这个位置被否决时，勇气只能硬上。
+
+---
+
+> **原句 8:** "Of course she goes and picks a call-and-answer duet for us to sing."
+
+**中文理解**：Halley 当然挑了一首你一句我一句的对唱合唱。
+
+**关键词**：call-and-answer duet
+
+**为什么这样写**：这句是 Sister Song 段落的苦笑点：Paisley 盼着只弹 rhythm guitar 的好运落空，Halley 直接选了最需要开口唱的对唱形式。call-and-answer 的一问一答结构，与她和 mockingbird 的口哨应答呼应：私下练过的形式被搬上公开舞台，难度因此翻倍。抱怨的语气把恐惧写成对姐姐的恼怒，而不是对自己的怀疑。
+
+**读者视角提示**：注意她选的 Mockingbird 是 Carly Simon 与 James Taylor 风格的经典对唱；曲风本身就是“两人对话”，身体力行地把姐妹关系唱出来。
 
 ---
 

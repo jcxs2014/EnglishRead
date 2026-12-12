@@ -43,7 +43,7 @@ modified: "2026-12-12"
 
 **中文理解**：她觉得被辜负和 overlooked（被忽视）是对的；他承诺支持她、关注她，第一次证明的机会却失败了。
 
-**关键词**：let down and overlooked / promised to support her / first chance I failed
+**关键词**：let down and overlooked / I promised / first chance I failed
 
 **为什么这样写**：overlooked 把她的怒火命名为“被看见的缺失”，而非单纯的舞台恐惧。promised 的回指紧扣 ch20 的承诺：support、seen、your call 都在这一句里被判为 failed。actively choosing my career over hers 的自问，则把他的动机写成自私的可能，让愧疚显得诚实而非表演。
 

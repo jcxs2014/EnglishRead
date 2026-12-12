@@ -27,7 +27,19 @@ modified: "2026-12-12"
 
 ---
 
-> **原句 2:** "Thing is, I accidentally sent the wrong file,” he says, his words muffled."
+> **原句 2:** "And apparently, Live, from Nashville! loved it, too."
+
+**中文理解**：Barry 和那档纳什维尔直播节目显然都爱上了这首二重唱版。
+
+**关键词**：apparently / Live, from Nashville!
+
+**为什么这样写**：apparently 的副词写出消息的二手感：他转述 Barry 的话时，自己也还没消化。loved it, too 的 too 字，把 label 与电视台的双重肯定并列，写出好消息的传染性。紧接着的 steamroller 比喻，则把这种肯定写成不可阻挡的碾压：他想解释，Barry 根本不听。
+
+**读者视角提示**：读这里把 headliners 的定性连起来：loved it 不是闲聊，而是直接兑换成除夕压轴的位置，机会因此变成义务。
+
+---
+
+> **原句 3:** "Thing is, I accidentally sent the wrong file,” he says, his words muffled."
 
 **中文理解**：他 muffled（含糊压低嗓子）地说：“问题是，我 accidentally 发错了文件。”
 
@@ -39,7 +51,7 @@ modified: "2026-12-12"
 
 ---
 
-> **原句 3:** "I sent Barry the practice file."
+> **原句 4:** "I sent Barry the practice file."
 
 **中文理解**：他说：“我把 practice file 发给了 Barry。”
 
@@ -51,7 +63,7 @@ modified: "2026-12-12"
 
 ---
 
-> **原句 4:** "Oh, it was mixed all right. It was just…it was the duet version."
+> **原句 5:** "Oh, it was mixed all right. It was just…it was the duet version."
 
 **中文理解**：Paisley 追问混音版是否发错，他说混音没错，只是发的是 duet version。
 
@@ -63,7 +75,7 @@ modified: "2026-12-12"
 
 ---
 
-> **原句 5:** "That’s definitely not great,” I say. “I can see why you referred to it as ‘less-good’ news."
+> **原句 6:** "That’s definitely not great,” I say. “I can see why you referred to it as ‘less-good’ news."
 
 **中文理解**：她说：“那 definitely 不太好。”她说能理解他为何称之为 less-good news。
 
@@ -72,18 +84,6 @@ modified: "2026-12-12"
 **为什么这样写**：understatement 的语气是她在惊慌中保持礼貌的方式：definitely not great 比直接骂人更冷静，也更刺人。couldn't possibly have heard correctly 的耳鸣感紧随其后，说明这句平静的话底下是身体的失控。她用称呼 less-good 回指他的委婉词，等于把他的包装拆开平摊在桌上。
 
 **读者视角提示**：注意这句的节奏：先短句定性，再长句回指；礼貌的外壳里藏着控诉的锋芒。
-
----
-
-> **原句 6:** "And apparently, Live, from Nashville! loved it, too."
-
-**中文理解**：Barry 和那档纳什维尔直播节目显然都爱上了这首二重唱版。
-
-**关键词**：apparently / Live, from Nashville!
-
-**为什么这样写**：apparently 的副词写出消息的二手感：他转述 Barry 的话时，自己也还没消化。loved it, too 的 too 字，把 label 与电视台的双重肯定并列，写出好消息的传染性。紧接着的 steamroller 比喻，则把这种肯定写成不可阻挡的碾压：他想解释，Barry 根本不听。
-
-**读者视角提示**：读这里把 headliners 的定性连起来：loved it 不是闲聊，而是直接兑换成除夕压轴的位置，机会因此变成义务。
 
 ---
 
