@@ -1,0 +1,55 @@
+{
+  "book": "carrying-by-samantha-josephs",
+  "chapter": "ch14",
+  "text": "notes/books/novels/carrying-by-samantha-josephs/text/ch14_chapter_14.txt",
+  "facts": [
+    {
+      "fact": "Martha 与 Bruce 回到 Room A，众人已把鸡啃到只剩骨头，还笑说每个新人都先跑掉、但最后总会回来。",
+      "anchor": "“They always come back,” the tech bro smirks.",
+      "start": 141,
+      "end": 186
+    },
+    {
+      "fact": "Martha 摸到腐肉就缩手，Bruce 让她坐下闭眼、别用鼻子吸气，由他拿着鸡腿喂她。",
+      "anchor": "“Sit,” Bruce instructs her. “Close your eyes. Don’t breathe in through your nose. I’ll feed you.”",
+      "start": 719,
+      "end": 816
+    },
+    {
+      "fact": "她咬下极小一口，发现味道极好，于是睁眼抢过鸡腿大口咬下，认定这是她吃过最好吃的东西。",
+      "anchor": "Martha opens her eyes and grabs the drumstick from Bruce. She takes a massive bite, as big as her mouth can take.",
+      "start": 1928,
+      "end": 2041
+    },
+    {
+      "fact": "Bruce 把这种病命名为 ROND（Rapid Onset Nutrient Deficiency），称全国至少有一百人正在做同样治疗、另有数千人需要却得不到。",
+      "anchor": "We call it Rapid Onset Nutrient Deficiency. There are at least a hundred people across the country who are doing this exact same treatment",
+      "start": 2339,
+      "end": 2477
+    },
+    {
+      "fact": "Lacey 认为病因是微塑料已穿过血脑屏障，并举 DDT 与 1962 年《寂静的春天》为例，说禁用又拖了十年。",
+      "anchor": "“It’s the micro-plastics,” the hippie girl says confidently. “They’re in our bloodstream, they’ve crossed the brain-blood barrier.",
+      "start": 2878,
+      "end": 3008
+    },
+    {
+      "fact": "Bruce 讲自己如何发现这疗法：他病到丢掉餐厅服务员工作、没有保险，室友逼他清理冰箱里放了太久的鸡胸肉，肉已全烂，他因饿而觉得那肉诱人。",
+      "anchor": "I left a chicken breast in there far too long. It was completely rotten. But I was hungry, no money for food.",
+      "start": 5484,
+      "end": 5593
+    },
+    {
+      "fact": "Martha 质疑吃腐肉是否安全，Angie 反问她打跨性别激素都不怕，却嫌一只鸡。",
+      "anchor": "“You shoot up with cross-sex hormones and you draw the line at a little old poultry?”",
+      "start": 6265,
+      "end": 6350
+    },
+    {
+      "fact": "Martha 吃完一根鸡腿、舔着手指，又问能不能再要一根。",
+      "anchor": "Martha finishes the drumstick, licking her fingers: “Can I have another?”",
+      "start": 7347,
+      "end": 7420
+    }
+  ]
+}
