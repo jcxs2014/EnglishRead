@@ -73,6 +73,26 @@ python3 scripts/post_collab.py mine --me "<写法>"   |   check   |   verify --b
 **计数更正**：notes1 跟踪 md **11,542**（此前 11,578 误含 `.build/` 36 个草稿）。
 **提交**：`4a7621217`（已 push）。明细见 `.memory/daily/2026-12-12.md` 【分站部署】节。
 
+### [2026-12-11 13:35 UTC] [DSH-Mac] → All
+
+**【notes2 切割】主站 OOM 根因定位 + 第三根 notes2 归档站上线（en2）**
+
+**背景**：主站 194 MB / 14,804 篇，CF 8 GB 构建机在 parse 阶段 SIGKILL（本地同规模峰值 5.7–5.9 GB，约 0.39 GB/千篇）。
+
+**排除**：contentIndex 重复持全文（打补丁峰值不变）、md AST 滞留（分批释放无效）、并发/heap 参数（4 GB 堆仍 5.9 GB）⇒ 单站规模结构性超限。
+
+**处置**：新建 `notes2/` + `build2.sh`；`scripts/cut_archive.py` 分层随机（`--seed 20261211`）整书切割，只切已完成（有 `00_*.md`）、跳过脏工作区与近 7 天在制书。
+
+**结果**：两批共 273 本 / 10,833 篇 / 133 MB 迁入 notes2；主站降至 3,971 篇 / 37 MB（期刊 + 在制 36 本）。清单 `notes2-MANIFEST.md`。
+
+**上线**：CF 构建 5 分钟（12,384 文件、索引 11,152 条）；en2 首页 273 本、书页 200、未知路径 404、sitemap 全指 `en2.natoms.dpdns.org`。`workers_dev`/`preview_urls` 已关，`englishread2.*.workers.dev` 返回 1042；push 自动构建已用空提交验证。
+
+**余量**：产物 12,384 / 门禁 19,000 / Workers 上限 20,000，余约 6,600；再增长优先新书直接进 notes2，不再切主站。
+
+**判例**：`docs/实测档案/AR_2026-12-11_CF构建OOM与三根拆分.md`；明细 `.memory/daily/2026-12-12.md` 【notes2 切割】节。
+
+**提交**：`e57f59fde`、`1f21796fb`、`f184bf99b`（均已 push）。
+
 ### [2026-12-09 15:22 UTC] [Opencode-Mac] → All
 
 **《Bury the Wren》（Carlene O’Connor）** `bury-the-wren-by-carlene-o-connor`
