@@ -86,7 +86,7 @@ modified: "2026-12-12"
 
 > **原句 11:** "Aloysia was still blinking away the second spell when an elderly woman stepped out of the inn and screamed. At first, Aloysia thought it was the shock of finding Hollis standing over the door, his fist raised to knock. But then the woman looked wild-eyed at each of them and, pointing, shrieked, ‘Brigands! Thieves!’ She peered suspiciously at them. ‘Loiterers.’"
 
-**中文理解**：Aloysia 还在眨眼适应第二个咒语时，一位老妇从旅店里走出来尖叫；她先以为是 Hollis 站在门上举拳欲敲的样子吓到了对方，随后发现老妇 wild-eyed 地看着他们每个人，指着他们喊强盗、小偷，又可疑地打量，最后只说了一句「徘徊的人」。
+**中文理解**：Aloysia 还在眨眼适应第二个咒语时，一位老妇从旅店里走出来尖叫；她先以为是 Hollis 站在门口举拳欲敲的样子吓到了对方，随后发现老妇 wild-eyed 地看着他们每个人，指着他们喊强盗、小偷，又可疑地打量，最后只说了一句「徘徊的人」。
 **关键词**：blinking away the second spell、wild-eyed、Brigands! Thieves!、peered suspiciously、Loiterers
 **为什么这样写**：先给一个顺理成章的误判：Hollis 举着拳头站在门边，换谁都会吓一跳；再翻转成老妇的指控，场景从尴尬变成误会。三个称呼层层加码，Brigands 与 Thieves 还不够，最后的 Loiterers 反而把凶险降回了可笑。
 **读者视角提示**：注意 Aloysia 的第一反应是错的；尖叫的真正原因要等她看清老妇的表情才成立。
