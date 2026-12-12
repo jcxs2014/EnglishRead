@@ -1,0 +1,55 @@
+{
+ "book": "the-chaperones-by-amy-meyerson",
+ "chapter": "ch55",
+ "text": "notes/books/mystery-thriller/the-chaperones-by-amy-meyerson/text/ch55_chapter_thirteen_saturday_morning_1_47_a.txt",
+ "facts": [
+  {
+   "fact": "叙述者盯着天空等待另一道闪电和倾盆大雨，但第二场风暴没有来；全身肌肉无法把叙述者抬起、更无法再支撑走一步，最后任由长期抗争的疲惫把自己吞没",
+   "anchor": "waiting for another flash of lightning",
+   "start": 133,
+   "end": 171
+  },
+  {
+   "fact": "叙述者不知道过去了多久，某样东西刺到眼睛并戳弄眼睛，睁开一只眼时被亮光刺得睁不开，很快又变黑、再变亮，最后重新陷入黑暗",
+   "anchor": "something pings my eyes",
+   "start": 438,
+   "end": 461
+  },
+  {
+   "fact": "叙述者出声询问，听见不是自己脑中声音的一名女子在呼喊却听不清词句；亮光扫过后认出那是手电，光点开始变小、声音也变弱",
+   "anchor": "It starts to grow smaller, the voice fainter",
+   "start": 942,
+   "end": 986
+  },
+  {
+   "fact": "疲惫之中叙述者开始恐慌，用双手强迫身体离开地面，脸上垫着的草潮湿黏稠，推测鼻子又开始流血但没时间去想；光照向另一片灌木，那名女子正在退去，叙述者必须阻止她",
+   "anchor": "force my body off the ground",
+   "start": 1061,
+   "end": 1089
+  },
+  {
+   "fact": "叙述者坐起时眩晕得倒回地面，在倒下之前喊出自己在这里",
+   "anchor": "so dizzy that I fall back to the ground",
+   "start": 1348,
+   "end": 1387
+  },
+  {
+   "fact": "叙述者隔着距离听见有人喊 Mona 并询问能否听见，低声回应后对方说感谢上帝并问能否坐起",
+   "anchor": "can you hear me",
+   "start": 1590,
+   "end": 1605
+  },
+  {
+   "fact": "叙述者的躯干被抬离地面却软弱无力无法帮忙；随后坐起、闭着眼、头部向后垂落，眼看又要倒下时被对方接住",
+   "anchor": "too limp to help",
+   "start": 1714,
+   "end": 1730
+  },
+  {
+   "fact": "叙述者睁开眼睛，不敢相信正在救自己的人是她",
+   "anchor": "saving me",
+   "start": 1886,
+   "end": 1895
+  }
+ ]
+}
