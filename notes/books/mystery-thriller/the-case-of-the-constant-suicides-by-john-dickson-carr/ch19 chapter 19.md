@@ -39,14 +39,14 @@ modified: "2026-12-12"
 
 > **原句 5:** "“From my holiday. By the college. A.R.P. I also saw this morning’s Scottish Daily Express. It looks as though the real bombing is going to begin.”"
 **中文理解**：她说学院把她从假期召回，因为防空民防（A.R.P.）；她今早还看了《苏格兰每日快报》，看样子真正的大轰炸要开始了。
-**关键词**：recalled / A.R.P. / the real bombing
+**关键词**：A.R.P. / the real bombing
 **为什么这样写**：一句公事把私人剧情截断：不管城堡里死了几个人，外面的战争正在升级。作者用"A.R.P."这种干巴巴的缩写提醒读者，1940 年的秋天不会等他们把谜解完。
 **读者视角提示**：Kathryn 的离开不是感情问题，是时代问题；这也解释了为什么全书必须在几天内收束。
 
 > **原句 6:** "“So our holiday,” he said, “is a kind of entr’acte.” “Yes,” said Kathryn, without turning round. “Alan, do you love me?” “You know I do.” “Then do we care?” “No.”"
 **中文理解**：Alan 说他们的假期像一出戏的幕间休息；Kathryn 背对着他答"是"，随即问：Alan，你爱我吗？他说你知道我爱你。她问：那我们在乎吗？他说不在乎。
 **关键词**：entr’acte / do you love me / do we care / No
-**为什么这样写**：四个短句组成一次完整的告白与盟约，没有一个形容词。"entr'acte"既是假期的性质，也是他们关系的性质：一段插在战争与责任之间的幕间曲，随时会结束。
+**为什么这样写**：几句短对白组成一次完整的告白与盟约，没有一个形容词。"entr'acte"既是假期的性质，也是他们关系的性质：一段插在战争与责任之间的幕间曲，随时会结束。
 **读者视角提示**：这段对话发生在案件尚未解决时；"do we care"问的不只是名声，也是他们要不要为彼此的过去负责。
 
 > **原句 7:** "“I now have the instrument with which, in a sense, Alec Forbes was murdered.”"

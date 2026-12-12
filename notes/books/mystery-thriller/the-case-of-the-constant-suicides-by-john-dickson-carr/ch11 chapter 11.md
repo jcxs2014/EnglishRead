@@ -45,7 +45,7 @@ modified: "2026-12-12"
 
 > **原句 6:** "“Well, if you insist on a shade of accuracy, Angus didn’t meet an instant death. At least, so Colin told me. The police surgeon wouldn’t be definite about the time of death. He said Angus hadn’t died instantly, but had probably been alive though unconscious for a little while before he died.”"
 **中文理解**：Alan 纠正说，若讲究准确，Angus 并非当场死亡；至少 Colin 是这么告诉他的——法医说不准死亡时间，只说他没有立刻死，可能昏迷着活了一阵才断气。
-**关键词**：a shade of accuracy / instant death / not definite / unconscious
+**关键词**：a shade of accuracy / instant death / definite / unconscious
 **为什么这样写**：一个"不准确"的纠正，把整个案子的时间结构改了：如果他没有立刻死，那么坠楼之后还有一段时间，有人可以下楼、可以进房间、可以做很多事。
 **读者视角提示**：这段是本章最重要的技术信息；"alive though unconscious for a little while"意味着"坠落"不等于"死亡"，中间那段空白才是案子的核心。
 

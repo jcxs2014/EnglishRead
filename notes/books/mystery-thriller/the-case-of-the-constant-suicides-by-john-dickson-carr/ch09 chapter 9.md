@@ -65,7 +65,7 @@ modified: "2026-12-12"
 **中文理解**：Fell 说这才是他最想问的：昨夜你们中间，有没有人在任何时候上过塔？任何一个人，任何时候？
 **关键词**：most seriously / go up into the tower / at any time
 **为什么这样写**：他连问两遍，第二遍把"any of you"和"at any time"拆开重复，语气从询问变成排查。全章的喜剧到这里戛然而止，读者才意识到他一直在等一个否定的答案。
-**读者视角提示**：三个人的"no"来得太整齐；Fell 追问"quite sure?"时，答案就已经不重要了——他要的是他们意识到自己答不出。
+**读者视角提示**：三个人的否认来得太整齐；Fell 追问"quite sure?"时，答案就已经不重要了——他要的是他们意识到自己答不出。
 
 > **原句 10:** "“Fleming,” he went on, “swears he saw something in Highland costume, with half its face shot away, looking down at him.”"
 **中文理解**：Fell 接着说：Fleming 发誓，他看见一个穿高地服装、半边脸被打飞的东西，正从上面俯视他。

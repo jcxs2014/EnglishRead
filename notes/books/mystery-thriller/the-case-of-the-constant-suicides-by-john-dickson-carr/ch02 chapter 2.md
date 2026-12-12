@@ -70,7 +70,7 @@ modified: "2026-12-12"
 > **原句 10:** "They were rushing through a dead world, pitch-black except where, along a purple horizon, moved a maze of searchlights. Jack’s beanstalk went no higher than these white beams. The white lines shuttled back and forth, in unison, like dancers."
 **中文理解**：列车冲过一片死寂的黑；只有地平线一带，探照灯织成的网在移动，白色光柱像舞者一样整齐地来回穿梭。
 **关键词**：dead world / searchlights / beanstalk / shuttled
-**为什么这样写**：全章关在一间包厢里吵了三十页，最后把窗打开——外面是战争的黑夜和光的舞蹈。"Jack's beanstalk went no higher"把民间故事的向上生长改成对光柱高度的丈量，儿童故事与防空火力并置，浪漫感和恐怖感同时成立。
+**为什么这样写**：全章关在一间包厢里吵了大半章，最后把窗打开——外面是战争的黑夜和光的舞蹈。"Jack's beanstalk went no higher"把民间故事的向上生长改成对光柱高度的丈量，儿童故事与防空火力并置，浪漫感和恐怖感同时成立。
 **读者视角提示**：他们拉开遮光板看的是"有没有飞机跟着火车"；这一夜的亲密感建立在一个共同的危险上，而不是任何告白。章末两人同时开口，说的却还是公爵夫人与 Lord William Russell。
 
 ## 本章词汇

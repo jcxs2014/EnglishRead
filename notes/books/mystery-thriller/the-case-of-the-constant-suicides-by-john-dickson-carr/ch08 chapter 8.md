@@ -40,7 +40,7 @@ modified: "2026-12-12"
 > **原句 5:** "“A while ago this gentleman,”—he nodded toward Alan—“asked why this ‘family conference’ had been summoned. I’ll tell you. If the insurance companies refuse to pay up, proceedings must be instituted. Those proceedings may be expensive.”"
 **中文理解**：Duncan 转向 Alan 解释：之前这位先生问过"家族会议"是为什么召开的；答案就是——如果保险公司拒赔，就得打官司，而官司很花钱。
 **关键词**：family conference / refuse to pay up / proceedings / expensive
-**为什么这样写**：上一章那个含糊的"family conference"到这里才露出真面目：不是告别，不是分遗产，是募款。作者把最世俗的动机留到第八章才说，让读者和 Alan 一起有被利用的感觉。
+**为什么这样写**：前文那个含糊的"family conference"到这里才露出真面目：不是告别，不是分遗产，是募款。作者把最世俗的动机留到第八章才说，让读者和 Alan 一起有被利用的感觉。
 **读者视角提示**："proceedings"指的是民事诉讼，不是刑事追诉；这也解释了为什么律师比谁都急着证明"谋杀"——只有他杀，保险才赔。
 
 > **原句 6:** "“Do you mean to say,” said Colin, his eyes starting out of their sockets, “that you brought those two kids clear up from London just in the hope they’d contribute to the basket? God’s wounds, do you want your ruddy neck wrung?”"

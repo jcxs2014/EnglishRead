@@ -6,7 +6,7 @@ modified: "2026-12-12"
 # 15. Chapter XV
 
 ## 本章导航
-- **一句话概括**：Forbes 死了，打字机上有认罪书，房内门闩窗网，看起来天衣无缝。Fell 却从"软绳垫手帕"和一本讲化学的书推出：凶器是干冰——固态二氧化碳，放在床下融化，或在睡梦中毒死，或逼人扑向低窗坠楼。Angus 本想死在床上、让验尸报告替他坐实 Forbe 的谋杀，却因恐慌跳窗，毒气散尽，才留下一个"自杀"的假象。
+- **一句话概括**：Forbes 死了，打字机上有认罪书，房内门闩窗网，看起来天衣无缝。Fell 却从"软绳垫手帕"和一本讲化学的书推出：凶器是干冰——固态二氧化碳，放在床下融化，或在睡梦中毒死，或逼人扑向低窗坠楼。Angus 本想死在床上、让验尸报告替他坐实 Forbes 的谋杀，却因恐慌跳窗，毒气散尽，才留下一个"自杀"的假象。
 - **情感弧线位置**：解法章。前一章的动机解开，这一章给出"如何做"；侦探的智力高峰与道德妥协同时出现。
 - **线索结构**：遗书 → 软绳与手帕 → 门闩窗网 → 化学书与自行车零件 → 干冰 → 二氧化碳 → 两种死法 → 百万分之一的意外 → 真假遗书。
 - **人物弧线**：Fell 承认自己会为 Colin 欺骗保险公司，也承认"我只想知道真相"；Alan 从质疑者变成被说服的人。
@@ -61,7 +61,7 @@ modified: "2026-12-12"
 **中文理解**：Fell 说到最后一点：Angus 在日记里特意写下"房里有一股淡淡的霉味"；这话本身就不通——如果他真闻到了毒气，根本不可能写完日记再上床。那只是又一处用来吊死 Forbes 的"艺术加工"。
 **关键词**：faint musty smell / rubbish on the face of it / artistic touch / hang Alec Forbes
 **为什么这样写**：一句日记里的气味描写，被拆成"伪造证据"：写它的人知道后来会有人读，所以提前留下"他闻到了怪味"的伏笔。日记从私人记录变成了呈堂证供。
-**读者视角提示**：这也解释了第五章那句"funny musty smell"为何让我们印象深——它本来就是写给我们看的。
+**读者视角提示**：这也解释了第十三章那句"funny musty smell"为何让我们印象深——它本来就是写给我们看的。
 
 > **原句 9:** "“The only possible explanation of the foregoing facts,” insisted Dr. Fell, “is that Angus killed himself. If Angus killed himself, then Alec Forbes didn’t kill him. And if Alec Forbes didn’t kill him, Alec had no reason to say he did. Therefore the suicide note is a fake.”"
 **中文理解**：Fell 坚持说，上述事实的唯一解释是 Angus 自杀；若 Angus 自杀，Forbes 就没有杀他；若 Forbes 没杀他，就没有理由承认自己杀了——所以那封遗书是假的。

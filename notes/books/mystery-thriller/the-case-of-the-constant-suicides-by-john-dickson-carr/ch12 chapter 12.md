@@ -57,7 +57,7 @@ modified: "2026-12-12"
 
 > **原句 8:** "“I know what was in that box,” said Dr. Fell. “I know how the trick was worked. I know what set on Angus Campbell.”"
 **中文理解**：Fell 说：我知道箱子里是什么，知道那套把戏怎么做的，也知道是什么扑向了 Angus。
-**关键词**：what was in that box / how the trick was worked / set on / get Colin out
+**关键词**：what was in that box / how the trick was worked / set on / Angus Campbell
 **为什么这样写**：三个"I know"排成一列，却一个答案都不给——作者故意让侦探在最高潮处闭嘴，把解释推迟到下一章。读者被吊在半空，只能跟着 Alan 去爬塔。
 **读者视角提示**："set on"这个动词很关键：它暗示箱里的东西是主动扑向人的，而不是被放出来吓人；但本章仍不说是何物。
 

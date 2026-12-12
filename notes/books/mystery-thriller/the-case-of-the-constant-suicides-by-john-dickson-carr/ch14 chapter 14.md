@@ -63,7 +63,7 @@ modified: "2026-12-12"
 
 > **原句 9:** "The dead man wore a long, grimy dressing gown. The rope, which had formed the plaited cord of his dressing gown, had been shaped at one end into a running noose, and the other tied tightly round the hook in the ceiling. His heels swung some two feet off the floor as he hung there. An empty keg, evidently of whisky, had rolled away from under him."
 **中文理解**：死者穿着一件又长又脏的晨衣；晨衣的编织腰带一端被做成活结，另一端牢牢系在天花板的铁钩上；他吊在那里，脚跟离地约两英尺；一只空酒桶显然是从他脚下滚开的。
-**关键词**：grimy dressing gown / running noose / iron hook / two feet / empty keg
+**关键词**：grimy dressing gown / running noose / hook / two feet / empty keg
 **为什么这样写**：现场被写得像一次笨拙的自缢：用晨衣带子、踩酒桶、桶滚开。细节越具体，越像自杀；但"脚跟离地两英尺"这个数字，又让人想到塔窗那六十英尺——两处死亡都靠高度完成。
 **读者视角提示**："new, tight bolt"（门内新装的闩）与"grated window"（窗内钉铁网）说明这间屋子是被人从内部封死的；他是在防什么，还是在关什么？
 

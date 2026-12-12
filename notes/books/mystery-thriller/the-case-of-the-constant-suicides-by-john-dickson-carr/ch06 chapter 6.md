@@ -16,8 +16,8 @@ modified: "2026-12-12"
 > **原句 1:** "Aunt Elspat was seventy, and a well-preserved seventy at that. She had very sharp, very restless and penetrating black eyes. She carried a copy of the Daily Floodlight under her arm, and her dress rustled as she walked."
 **中文理解**：Elspat 姑婆其实七十岁，而且保养得很好；她有一双极锐利、不停转动的黑眼睛，腋下夹着一份《每日探照灯》，走路时裙子沙沙响。
 **关键词**：well-preserved / penetrating / Daily Floodlight / rustled
-**为什么这样写**：三句话纠正了上一章"快九十"的传闻，也把她的权力来源写清楚：不是年纪，是那双眼睛和那份报纸。她身体硬朗、消息灵通，这个老太太不是被供养的摆设。
-**读者视角提示**：Kathryn 上一章说她"nearly ninety"，这一章被旁白直接纠正；凡是人物转述的年龄、数字，都要留一层怀疑。
+**为什么这样写**：三句话纠正了第三章"快九十"的传闻，也把她的权力来源写清楚：不是年纪，是那双眼睛和那份报纸。她身体硬朗、消息灵通，这个老太太不是被供养的摆设。
+**读者视角提示**：Kathryn 在第三章说她"nearly ninety"，这一章被旁白直接纠正；凡是人物转述的年龄、数字，都要留一层怀疑。
 
 > **原句 2:** "“Ye dinna gang tae the kirk. I kenned it.” She said this in a shivering kind of voice, and suddenly got steam up. “Rags o’ Popery!” she said. “Think shame tae yereself, Alan Campbell, think shame and sorrow tae yere ain kith and kin, that wad dally wi’ sin and lechery i’ the hoose of the Scairlet Woman!”"
 **中文理解**：她断定两人从不去教堂，声音发颤，随即火气上来，骂出"教皇制的破布"，要 Alan 为自己、为亲族羞愧——竟在"猩红女人"的屋子里与罪恶淫欲厮混。
@@ -40,7 +40,7 @@ modified: "2026-12-12"
 > **原句 5:** "“I think you’re a very silly old woman, that’s what I think. Now throw me out too.” To Alan’s surprise, Aunt Elspat smiled. “Maybe no sae daft, ma dear,” she said complacently, and smoothed her skirt."
 **中文理解**：Kathryn 直接说她是个很蠢的老太太，还叫她把自己也赶出去；没想到 Elspat 笑了，得意地说"也许没那么糊涂，亲爱的"，顺手理了理裙子。
 **关键词**：silly old woman / throw me out / Maybe no sae daft / complacently
-**为什么这样写**：全章唯一能降住 Elspat 的办法是当面顶撞。她欣赏的不是顺从，是胆量；这一笑也让读者看到，她的"疯"是有选择地装出来的。
+**为什么这样写**：能降住 Elspat 的办法是当面顶撞。她欣赏的不是顺从，是胆量；这一笑也让读者看到，她的"疯"是有选择地装出来的。
 **读者视角提示**："Maybe no sae daft"是她的自我评价，也是作者给读者的提示：她后面所有支支吾吾，都可能是策略，而不是老糊涂。
 
 > **原句 6:** "“Somebody’s always leaving these doors open,” growled Colin. “Padlock on the outside, too, if you can believe that!”"
@@ -68,7 +68,7 @@ modified: "2026-12-12"
 **读者视角提示**：记住"not earlier than ten"——十点这个点来自"最后一次被看见"，不是来自尸体；谁看见的、看见的是什么，值得追问。
 
 > **原句 10:** "“Because he was in his nightshirt when they found him. And the bed was rumpled. And he’d put out the light and taken down the blackout from the window.”"
-**中文理解**：Colin 用三件事证明老人已经上床：他穿着睡衣、床是乱的、灯已熄、窗上的遮光帘也取了下来。
+**中文理解**：Colin 用几件事证明老人已经上床：他穿着睡衣、床是乱的、灯已熄、窗上的遮光帘也取了下来。
 **关键词**：nightshirt / bed was rumpled / put out the light / blackout
 **为什么这样写**：三个细节都指向"他已经准备睡了"，而一个准备睡的人为什么又走到窗边？这条矛盾没有解释，只被Colin当作家常说出来，正是古典推理把线索藏在闲话里的写法。
 **读者视角提示**："taken down the blackout"说明他需要看窗外，或者需要让窗开着；在一座连楼梯窗都不遮光的宅子里，这个动作本身就不寻常。

@@ -47,7 +47,7 @@ modified: "2026-12-12"
 **中文理解**：八月二十四日星期六：银行支票已清算；Elspat 又不舒服，记下要买无花果糖浆；给 Colin 写了信；今晚 A. Forbes 来过，说我骗了他——哈哈哈——叫他别再来了；他说不必再来；今晚房里有一股奇怪的霉味；记下要给陆军部写信谈拖拉机，可用于军队，明天办。
 **关键词**：Forbes here tonight / Claims I cheated him / Funny musty smell / War Office / tractor
 **为什么这样写**：整段是流水账：支票、糖浆、信、吵架、霉味、拖拉机，五件事挤在一起，没有一件像遗言。正因为它太日常，最后那句"musty smell"才格外刺眼——一个将死的人把霉味当成小事记下。
-**读者视角提示**：请把这六件事分开记：Forbes 来过、他说"不必再来"、霉味、拖拉机的军方用途。后文每一条都会被重新解释。
+**读者视角提示**：请把这几个细节分开记：Forbes 来过、他说"不必再来"、霉味、拖拉机的军方用途。后文每一条都会被重新解释。
 
 > **原句 7:** "“Look here.” He pointed to the place where a page had been torn out. “The entry before that, at the foot of the preceding page, reads, ‘Elspat says Janet G.’—whoever she may be—’godless and lecherous. In Elspat’s younger days—’ There it breaks off."
 **中文理解**：Fell 指着被撕掉的一页说：前一页末尾那句是"Elspat 说 Janet G.（不管她是谁）不敬神、淫荡。在 Elspat 年轻时——"，到这里就断了。

@@ -47,7 +47,7 @@ modified: "2026-12-12"
 **中文理解**：女店主反复说没有这个氏族；Swan 摊开双手哀求：苏格兰那么多氏族，总该有一个吧？店主冷冷回了一句：可以有 MacHitler 氏族，但就是没有 MacHolster。
 **关键词**：there isna / pleaded / Clan MacHitler
 **为什么这样写**：店主这句回击是本章最好的一记冷幽默：用一个显然不可能存在的名字（MacHitler）作类比，把 Swan 的"总该有"逻辑一次打穿。她的土语拼写"isna"与他的标准英语并置，谁在本地、谁是外人一目了然。
-**读者视角提示**：这位店主是本章唯一不被 Swan 说服的人；她的判断力后面还会被证明是对的——至少在"没有的东西就是没有"这一点上。
+**读者视角提示**：这位店主是本章唯一不被 Swan 说服的人；她那句"没有的东西就是没有"，后来被证明比游客的想象可靠得多。
 
 > **原句 7:** "“Aunt Elspat,” replied Kathryn, “isn’t really an aunt, and her name isn’t Campbell, though they all call her that. Nobody quite knows who she is or where she came from. She just walked in one day, forty years or so ago, and she’s been there ever since.”"
 **中文理解**：Kathryn 解释：Aunt Elspat 并不是真的姑婆，本名也不姓 Campbell，只是大家都这么叫；没人清楚她是谁、从哪来——大约四十年前她某天自己走进来，从此就住下了。
