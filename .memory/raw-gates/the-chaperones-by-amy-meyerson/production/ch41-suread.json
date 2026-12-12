@@ -1,0 +1,49 @@
+{
+ "book": "the-chaperones-by-amy-meyerson",
+ "chapter": "ch41",
+ "text": "notes/books/mystery-thriller/the-chaperones-by-amy-meyerson/text/ch41_mona_the_pta_mom.txt",
+ "facts": [
+  {
+   "fact": "天完全黑下来，叙述者听到脚下芦苇碎裂声，意识到偏离小路，折向另一边又修正方向，靠集中注意保持在小路上走得头疼",
+   "anchor": "completely dark now",
+   "start": 36,
+   "end": 55
+  },
+  {
+   "fact": "叙述者抬头看到星空，用北极星、北斗和手辨真北，确认自己向东朝大陆走，心里安稳些",
+   "anchor": "North Star",
+   "start": 662,
+   "end": 672
+  },
+  {
+   "fact": "远处出现大陆街道灯光，二十英里外的女子朝灯光方向走，自从到达圣克鲁兹岛后第一次感到希望",
+   "anchor": "twenty miles away",
+   "start": 1099,
+   "end": 1116
+  },
+  {
+   "fact": "叙述者闭眼继续走，膝盖、大腿、尾骨开始疼，其他感官变强，能闻到周围野花香",
+   "anchor": "wildflowers",
+   "start": 1576,
+   "end": 1587
+  },
+  {
+   "fact": "双腿疲惫发力后叙述者突然腾空，短暂像在飞，随即脸朝地撞上地面",
+   "anchor": "face first",
+   "start": 1759,
+   "end": 1769
+  },
+  {
+   "fact": "鼻子流出带铁锈味的血，叙述者坐下捏住鼻孔等血凝固，感到鼻骨已经断裂",
+   "anchor": "nose is broken",
+   "start": 2236,
+   "end": 2250
+  },
+  {
+   "fact": "叙述者站起踉跄前行，闪电雷声后大雨落下，叙述者拉开外套罩住头，决心在暴雨中继续走",
+   "anchor": "downpour",
+   "start": 3241,
+   "end": 3249
+  }
+ ]
+}
