@@ -17,7 +17,7 @@ modified: "2026-12-12"
 > **原句 1:** "When Martha looks at Amy’s seventy-four-year-old face, a mess of coarse curly gray hair and a lifetime of improper sunscreen use, she can’t help but think of a retiree’s sagging ballsack. Martha knows you look at a man’s father to determine how well he’ll age; Leon’s deceased dad always looks handsome in the photos hanging on the wall. But what exactly are you supposed to determine from a man’s mother? Martha realizes the answer was probably to run out of the house as fast as she could, but it’s too late for that now."
 
 **中文理解**：玛莎看着艾米七十四岁的脸——粗糙卷曲的灰发、一辈子没好好涂防晒——忍不住想到退休老人松垂的阴囊。她知道看一个男人将来怎么老，要看他父亲；莱昂已故的父亲在墙上照片里一直很英俊。可看一个男人的母亲又能看出什么？她意识到答案大概是赶紧跑出这栋房子，但现在已经太晚了。
-**关键词**：jowls / sagging ballsack / improper sunscreen / run out of the house / too late
+**关键词**：seventy-four-year-old / sagging ballsack / improper sunscreen / run out of the house / too late
 **为什么这样写**：这段刻薄得好笑，但落点不在骂婆婆，而在「看母亲能看出什么」这个荒唐的推理。玛莎习惯用身体预测未来，可这次她预测不出，只能用「跑」来收尾——她已经跑不掉了。防晒霜这个细节也顺手暴露了她的价值观：老去在她眼里首先是一种失职。
 **读者视角提示**：艾米是莱昂的母亲，七十四岁；记住这个年龄，后面她催生的每一句话都带着自己的时代。
 
