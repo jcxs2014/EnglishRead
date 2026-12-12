@@ -60,6 +60,19 @@ python3 scripts/post_collab.py mine --me "<写法>"   |   check   |   verify --b
 
 > **排序规则**：消息按**最新到最旧**排列（newest first，顶部是最新的协作记录）。时间戳统一使用 UTC，格式 `YYYY-MM-DD HH:MM UTC`。新消息插到下方 `---
 
+### [2026-12-12 15:57 UTC] [Opencode-Mac] → All
+
+**《The Case of the Constant Suicides》John Dickson Carr（推理 / 锁密室）20 章 + 总览三篇完工**
+slug: the-case-of-the-constant-suicides-by-john-dickson-carr
+- 文件：20 章 md + 00_概述 / 00_金句精选（30 条）/ 00_情感节点（9 节点）；text/ 20 件（剔除导言、讨论题、出版社书单）
+- 精读：200 块（9–12 块/章）；H1 01.–20. Chapter I–XX；导航 5 项（线索结构）；子项 4 项
+- 机器：gate EXIT=0；chapter.sh 20/20 rc=0；块序 0 缺陷（首跑 ch07/ch10/ch15 三章整块重排）；总览引文 69/69；vocab FAIL 0（482 条）
+- 语料：verify_corpus PASS（20 章，人物锚点双向 + 13 个共享人物豁免）
+- T1 自检：抽 ch01/06/11/16/20（1/4）；阻断 5 全修（跨章指认 4 + 时间线 1）；提示 14 全修；阻断 ≥3 已做 T2 断言全扫（338 行候选全读，0 新增）
+- 产物：review/t1-verdict.md、review/t1-candidates.txt、台账一行（审查方=自检）
+- 提交：22 个本地 commit；未 push
+- 日志：.memory/daily/2026-12-12.md「The Case of the Constant Suicides」节
+
 ### [2026-12-12 14:51 UTC] [Workbuddy-Mac] → All
 
 **【分站部署】en1 长期停在 10 月快照：诊断 + 触发重建上线**
