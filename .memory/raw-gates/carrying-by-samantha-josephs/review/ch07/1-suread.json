@@ -1,0 +1,55 @@
+{
+  "book": "carrying-by-samantha-josephs",
+  "chapter": "ch07",
+  "text": "notes/books/novels/carrying-by-samantha-josephs/text/ch07_chapter_7.txt",
+  "facts": [
+    {
+      "fact": "Martha早晨倒了一杯Leon现磨现煮的浅烘Arabica（她送他的四十三岁生日礼物Moccamaster煮的），喝一口觉得味道像化学药剂、难以下咽，吐在厨房台面上。",
+      "anchor": "She spits it onto the counter, gagging, wondering for half a second if Leon is playing some practical joke on her, but he’s not the type.",
+      "start": 658,
+      "end": 795
+    },
+    {
+      "fact": "十一岁的继女Enid进厨房等早餐（cereal），Martha告诉她“爸爸把咖啡弄坏了”，转身去给她拿麦片。",
+      "anchor": "“What are you doing?” Enid asks, entering the kitchen expecting her breakfast.",
+      "start": 1119,
+      "end": 1197
+    },
+    {
+      "fact": "Martha当晚要与Roger吃饭，仍先给Leon和Enid做好烤三文鱼、胡萝卜、土豆、芝麻菜沙拉和柠檬龙蒿酸奶酱，并自己清理厨房；她提到女佣每周三来干重活。",
+      "anchor": "She prepares her family roasted salmon, carrots, potatoes, an arugula salad, and a lemon tarragon yogurt sauce.",
+      "start": 1979,
+      "end": 2090
+    },
+    {
+      "fact": "她的经历：communications 州立大学毕业后搬到洛杉矶；到洛杉矶第一晚走出Union Station，第一次在现实中见到跨性别女性（the dolls），意识到自己童年的愿望不是幻想。",
+      "anchor": "It was her first night in the city, leaving Union Station, when she saw them for the first time in the flesh: the dolls, trans women.",
+      "start": 3276,
+      "end": 3409
+    },
+    {
+      "fact": "餐厅里Roger已喝到第三杯dirty martini，抱怨被禁止参加侄女在Fresno的洗礼（原文提到一百零四度高温）；他给母亲打电话，被骂“groomer”后挂断。",
+      "anchor": "She was screeching, saying that I’m a groomer so I hung up the phone before she could get to any other choice words.",
+      "start": 4982,
+      "end": 5098
+    },
+    {
+      "fact": "Martha直接要求当医生的Roger帮她“假装做IVF”：用Leon的精子、假装植入注定失败的胚胎；Roger拒绝，说会丢执照、涉欺诈与医疗事故，甚至可能坐牢。",
+      "anchor": "You want me to risk my whole life, my whole career, maybe even jail time—",
+      "start": 7536,
+      "end": 7609
+    },
+    {
+      "fact": "Martha向Roger承认自己从未告诉Leon自己是跨性别者，并说一旦被知道，Leon就再也不会把她当女人看，所以她绝不坦白。",
+      "anchor": "I’d forever be some demotion, some sick deviation from the real deal. He’s the man who matters most to me in the world.",
+      "start": 9463,
+      "end": 9582
+    },
+    {
+      "fact": "她的牛排也尝起来腐烂，Roger尝同一块却说很好，判断为dysgeusia（味觉异常），列举可能原因（新药、牙齿问题、头部受伤、感冒或鼻窦感染），建议她另找医生；两人互换餐盘。",
+      "anchor": "“Dysgeusia. That’s what it’s called. Can be caused by new medication, dental problems, head injuries, even a cold or sinus infection.”",
+      "start": 11305,
+      "end": 11439
+    }
+  ]
+}

@@ -39,28 +39,35 @@ modified: "2026-12-12"
 **为什么这样写**：她把跨性别的愿望写成童年唯一的野心，又用「独角兽」把它归入神话；这不是轻描淡写，而是承认她从小就不相信自己能活成想要的样子。与上一段「人生顶峰」并置，读者能看到她如今的满足是从多深的否定里长出来的。
 **读者视角提示**：独角兽的比喻后面还会回来——她终于变成女人之后，新的独角兽是「被一个男人真正看见」。
 
-> **原句 4:** "“I already said I froze my eggs, so we just need Leon’s sperm in a cup, which he’ll be more than happy to provide. Then you pretend to squirt the embryos up my noo-noo. It’s not that much really. The embryos will fail, don’t worry. I won’t fake another pregnancy. And hey, as a treat, you can guzzle Leon’s leftover jizz!”"
+> **原句 4:** "It was her first night in the city, leaving Union Station, when she saw them for the first time in the flesh: the dolls, trans women. With their bright lips, big hair, and firm breasts, Martha realized her deepest juvenile wish was no impossible fantasy. It would be painful, expensive, and lonely, but unicorns were real, even if they needed a team of doctors to get the horn to stay on."
+
+**中文理解**：她到洛杉矶的第一晚，走出联合车站，第一次在现实中看见「the dolls」——跨性别女性。亮唇、大头发、挺拔的胸，让她意识到自己童年最深的愿望不是不可能的幻想。那会痛苦、昂贵、孤独，但独角兽是真的，哪怕需要一队医生才能把角固定住。
+**关键词**：Union Station / the dolls / no impossible fantasy / painful, expensive, lonely / unicorns were real
+**为什么这样写**：上一块把愿望比作猎独角兽，这一块让独角兽真的出现在车站门口；比喻从「不可能」翻成「可以，但要付代价」。最后一句把性别过渡写成一场需要医疗团队维护的工程，既浪漫又冷静。
+**读者视角提示**：注意代价清单——痛苦、昂贵、孤独——正是她后来全部生活的预算。
+
+> **原句 5:** "“I already said I froze my eggs, so we just need Leon’s sperm in a cup, which he’ll be more than happy to provide. Then you pretend to squirt the embryos up my noo-noo. It’s not that much really. The embryos will fail, don’t worry. I won’t fake another pregnancy. And hey, as a treat, you can guzzle Leon’s leftover jizz!”"
 
 **中文理解**：她说自己已经声称冻了卵，只需要莱昂的精子进杯子，他肯定乐意；然后罗杰假装把胚胎射进她的「妹妹」；其实没多少事，胚胎会失败，别担心，她不会再假怀孕；作为奖励，罗杰可以喝掉莱昂剩下的精液。
 **关键词**：sperm in a cup / pretend / embryos will fail / fake another pregnancy / as a treat
 **为什么这样写**：这段粗俗得好笑，因为她把一场医疗欺诈讲成闺蜜玩笑，越具体越显得她真算过步骤。她甚至替罗杰安排「奖励」，把丈夫的体液当成可以分配的喜剧道具；笑点越密，罗杰的拒绝越难出口。
 **读者视角提示**：注意她说「胚胎会失败，别担心」——她已经把结果写好了；这不是求医，是求一个配合她剧本的演员。
 
-> **原句 5:** "He hardens again, his eyes rolling back, unable to bite his tongue anymore. “Honey, if he really was so special, if he actually was this dream man you act like he is, he would accept you. And if he doesn’t, you’re not giving up all that much. It’s not like that man really understands you. He loves a cardboard cutout of you.”"
+> **原句 6:** "He hardens again, his eyes rolling back, unable to bite his tongue anymore. “Honey, if he really was so special, if he actually was this dream man you act like he is, he would accept you. And if he doesn’t, you’re not giving up all that much. It’s not like that man really understands you. He loves a cardboard cutout of you.”"
 
 **中文理解**：他又硬起心肠，翻了个白眼，忍不住了：亲爱的，如果莱昂真有你说的那么特别，真像你演的那么理想，他会接受你；如果不能，你也没放弃多少。那男人根本不真正懂你，他爱的是一个纸板剪影。
 **关键词**：dream man / accept you / not giving up all that much / cardboard cutout
 **为什么这样写**：这是全章最狠的一句，而且出自爱她的人。罗杰把她的婚姻说成一场单人表演：丈夫爱的是她做出来的形状，不是她。这句话之所以有效，是因为它和她自己的恐惧完全重合——她反驳不了，只能换话题。
-**读者视角提示**：cardboard cutout 和上一章「monument」是同一组比喻：一个是她给自己立的像，一个是别人爱上的像。
+**读者视角提示**：cardboard cutout 和 ch05「monument」是同一组比喻：一个是她给自己立的像，一个是别人爱上的像。
 
-> **原句 6:** "He would never see me as a woman again. Even if he somehow didn’t kill me, didn’t hurt me, didn’t kick me out of his life, even if he got over the deception and against all odds wanted to stay together, he would never see me as a woman again. I’d forever be some demotion, some sick deviation from the real deal. He’s the man who matters most to me in the world. Not telling him is the only way Leon loves me for who I am, with nothing else between us."
+> **原句 7:** "He would never see me as a woman again. Even if he somehow didn’t kill me, didn’t hurt me, didn’t kick me out of his life, even if he got over the deception and against all odds wanted to stay together, he would never see me as a woman again. I’d forever be some demotion, some sick deviation from the real deal. He’s the man who matters most to me in the world. Not telling him is the only way Leon loves me for who I am, with nothing else between us."
 
 **中文理解**：她说，一旦莱昂知道，他再也不会把她当女人看。就算他不杀她、不伤害她、不把她赶出生活，就算他熬过这场欺骗、不顾一切还想在一起，他也再不会把她当女人。她会永远是个降级品，一个病态的偏差，离「真货」很远。他是世上最重要的男人；不告诉他，是莱昂还能爱「她本人」的唯一办法，两人之间再没有别的东西。
 **关键词**：never see me as a woman / demotion / sick deviation / man who matters most / nothing else between us
 **为什么这样写**：这段话把 passing 的代价说透了：她要的不是被原谅，是被当成女人；而一旦说破，原谅也救不回那个身份。她用 nothing else between us 形容谎言，等于承认谎言就是他们之间唯一的透明。
 **读者视角提示**：注意她把「不告诉」说成爱的条件，而不是欺骗；这是她全书最强的自我辩护，也是最脆弱的一句。
 
-> **原句 7:** "“I think something is wrong with me,” she sighs, disappointed that it wasn’t Amy’s cooking after all. “Food has been tasting really off for me.”
+> **原句 8:** "“I think something is wrong with me,” she sighs, disappointed that it wasn’t Amy’s cooking after all. “Food has been tasting really off for me.”
 >
 > “Off how?”
 >
