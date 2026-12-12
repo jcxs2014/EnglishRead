@@ -1,0 +1,55 @@
+{
+ "book": "christmas-trees-weak-knees-by-katrina-emmel",
+ "chapter": "ch24",
+ "text": "notes/books/novels/christmas-trees-weak-knees-by-katrina-emmel/text/ch24_track_22_worth_the_wait.txt",
+ "facts": [
+  {
+   "fact": "Kash 对 Paisley 点头 reassuring，说 You’ve got this。",
+   "anchor": "I give Paisley a reassuring nod. “You’ve got this.”",
+   "start": 55,
+   "end": 106
+  },
+  {
+   "fact": "他把人群分成 even-numbered day 跟 Paisley 唱、其余跟他唱，让假唱不那么明显。",
+   "anchor": "If you were born on an even-numbered day, sing with Paisley. Everyone else, sing with me.",
+   "start": 597,
+   "end": 686
+  },
+  {
+   "fact": "两人同时 realize 这首 duet 传统上 female singer 先唱，Paisley 的压力点被点破。",
+   "anchor": "Traditionally, for this duet, the female singer goes first.",
+   "start": 1238,
+   "end": 1297
+  },
+  {
+   "fact": "他坚持她从 lip-synching 转到真唱需要 courage，她本不必做。",
+   "anchor": "It took courage to stop lip-synching and start singing,” I insist. “You didn’t have to.",
+   "start": 3327,
+   "end": 3414
+  },
+  {
+   "fact": "她说自己 truly never want 再上 stage，那不属于她。",
+   "anchor": "I truly never want to set foot on a stage again. It’s just not for me.",
+   "start": 4134,
+   "end": 4204
+  },
+  {
+   "fact": "Paisley 说需要的不是 inspiration，而是 perspiration（汗水）。",
+   "anchor": "What we need is a little perspiration.”",
+   "start": 6645,
+   "end": 6684
+  },
+  {
+   "fact": "Paisley 选预录鼓点 MIDI 文件试节奏。",
+   "anchor": "There are some pre-recorded drum beats that came with the mixing program,” she explains, selecting a MIDI file.",
+   "start": 9484,
+   "end": 9595
+  },
+  {
+   "fact": "Kash 说 You’re worth the wait 的瞬间 BAM 触灵感，像 lightning strike。",
+   "anchor": "You’re worth the wait,” I say. And BAM. It hits me like a bolt of lightning. I have an idea for a song.",
+   "start": 11391,
+   "end": 11494
+  }
+ ]
+}
