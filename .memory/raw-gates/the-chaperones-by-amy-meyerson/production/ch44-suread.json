@@ -1,0 +1,55 @@
+{
+ "book": "the-chaperones-by-amy-meyerson",
+ "chapter": "ch44",
+ "text": "notes/books/mystery-thriller/the-chaperones-by-amy-meyerson/text/ch44_chapter_ten_saturday_morning_1_15_a_m_fo.txt",
+ "facts": [
+  {
+   "fact": "叙述者被某种动静惊醒",
+   "anchor": "Something startles me awake",
+   "start": 107,
+   "end": 134
+  },
+  {
+   "fact": "雨不再敲打帐篷的顶棚",
+   "anchor": "The rain no longer patters against the roof of the tent",
+   "start": 136,
+   "end": 191
+  },
+  {
+   "fact": "叙述者摸索着伸手，摸到身旁的 Javi",
+   "anchor": "I reach my arm out, fumbling, until my fingers feel Javi beside me",
+   "start": 323,
+   "end": 389
+  },
+  {
+   "fact": "叙述者把头靠在 Javi 身旁，感受他的身体随平稳呼吸起伏",
+   "anchor": "I rest my head beside his, feeling his body rise and fall with his steady breath",
+   "start": 488,
+   "end": 568
+  },
+  {
+   "fact": "叙述者轻声说对不起，却不确定自己在为什么道歉",
+   "anchor": "“Lo siento,” I whisper, unsure what I’m apologizing for",
+   "start": 572,
+   "end": 627
+  },
+  {
+   "fact": "叙述者为把儿子暴露给 Lily、这些家庭和这所学校而道歉",
+   "anchor": "I’m sorry for exposing him to Lily, to these families, and to this school",
+   "start": 662,
+   "end": 735
+  },
+  {
+   "fact": "叙述者说要离开这座岛并再不回头",
+   "anchor": "“We’ll leave this island and never look back.”",
+   "start": 803,
+   "end": 849
+  },
+  {
+   "fact": "叙述者说离开这座岛之后一切都会改变",
+   "anchor": "When we get off this island, everything will change",
+   "start": 973,
+   "end": 1024
+  }
+ ]
+}
