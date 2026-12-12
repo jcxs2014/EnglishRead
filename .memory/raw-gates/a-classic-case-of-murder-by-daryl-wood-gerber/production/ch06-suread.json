@@ -1,0 +1,73 @@
+{
+ "book": "a-classic-case-of-murder-by-daryl-wood-gerber",
+ "chapter": "ch06",
+ "text": "notes/books/mystery-thriller/a-classic-case-of-murder-by-daryl-wood-gerber/text/ch06_chapter_5.txt",
+ "facts": [
+  {
+   "fact": "夜里 Tegan 说 Ozzie 与 Freddy 显然 not pals，Dalton 表现 standoffish，Allie 觉得他像在 hiding something。",
+   "anchor": "Did you see Ozzie Crockett staring daggers at his cousin?",
+   "start": 1060,
+   "end": 1117
+  },
+  {
+   "fact": "Sally 往睡袋灌 slime 整蛊，后来做 cybersecurity；Allie 想到 Yale 本可进 technical field 却做 process server。",
+   "anchor": "Someone that clever could figure out how to hack into systems.",
+   "start": 2791,
+   "end": 2853
+  },
+  {
+   "fact": "Kiki 在 Zach 母亲的 Jukebox Joint 做了几周，Yale 说下周向她求婚，她吃得极少。",
+   "anchor": "She started a couple of weeks ago.",
+   "start": 4135,
+   "end": 4169
+  },
+  {
+   "fact": "Helga 早上来收茶具在 parlor 发现 Gilbert 趴在地上已死，血从后脑渗出。",
+   "anchor": "I came in to collect the tea and coffee items and found Mr. Quackenbush like this. He’s … he’s dead.",
+   "start": 7105,
+   "end": 7205
+  },
+  {
+   "fact": "Allie 摸 Gilbert 手腕无脉搏、皮肤冰冷，判断死了好一会。",
+   "anchor": "His skin was cold, suggesting he’d been dead quite a while.",
+   "start": 7528,
+   "end": 7587
+  },
+  {
+   "fact": "尖叫没吵醒 guard Smith，他 slumped 在椅中呼吸存在，Allie 怀疑他 faking 或被下药。",
+   "anchor": "Mr. Smith is sound asleep.",
+   "start": 7591,
+   "end": 7617
+  },
+  {
+   "fact": "Kiki 指出 showbox 空了，初版 novella 失窃。",
+   "anchor": "The novella,” Kiki cried and pointed. “It’s gone.",
+   "start": 10446,
+   "end": 10495
+  },
+  {
+   "fact": "guard 杯中是 wintergreen tea，而客人茶是 Earl Grey，Noeline 昨晚给他沏了 herbal 茶。",
+   "anchor": "The guard drank wintergreen tea.",
+   "start": 11470,
+   "end": 11502
+  },
+  {
+   "fact": "Smith 声称从未睡着值班、能 48 小时不睡、是 avid reader 与 bibliophile。",
+   "anchor": "I’m as solid as a rock. Reliable. Why, I can stay awake for forty-eight hours if I need to.",
+   "start": 11932,
+   "end": 12023
+  },
+  {
+   "fact": "EMT 判断 blunt force trauma，死亡时间约午夜到凌晨一点。",
+   "anchor": "Appears to be blunt force trauma. Been dead awhile. His body is cold to the touch. I’m no coroner, but my guess is he was killed somewhere between midnight and one a.m.",
+   "start": 18208,
+   "end": 18376
+  },
+  {
+   "fact": "Helga 尖叫发生在凌晨四点刚过，Allie 拿 umbrella 冲下楼。",
+   "anchor": "A few minutes after four a.m.",
+   "start": 20494,
+   "end": 20523
+  }
+ ]
+}
