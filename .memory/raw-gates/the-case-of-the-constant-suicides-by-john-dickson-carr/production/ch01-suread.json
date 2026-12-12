@@ -1,0 +1,73 @@
+{
+ "book": "the-case-of-the-constant-suicides-by-john-dickson-carr",
+ "chapter": "ch01",
+ "text": "notes/books/mystery-thriller/the-case-of-the-constant-suicides-by-john-dickson-carr/text/ch01_chapter_1.txt",
+ "facts": [
+  {
+   "fact": "开篇：9:15 开往格拉斯哥的夜车在警报解除前半小时才驶出尤斯顿站",
+   "anchor": "THE 9:15 train for Glasgow pulled out of Euston half an hour late that night",
+   "start": 22,
+   "end": 98
+  },
+  {
+   "fact": "主人公 Alan Campbell 是历史学教授，牛津硕士、哈佛博士",
+   "anchor": "the professor of history, Alan Campbell (M.A., Oxon.; Ph.D., Harvard)",
+   "start": 823,
+   "end": 892
+  },
+  {
+   "fact": "他是苏格兰人，却从未踏足苏格兰；三十五岁，书斋气",
+   "anchor": "Alan Campbell was a Scot who had never in his life set foot in Scotland.",
+   "start": 2464,
+   "end": 2536
+  },
+  {
+   "fact": "他的死对头是同名的 K.I. Campbell，住在赫特福德郡 Harpenden",
+   "anchor": "The other Campbell lived in a sinister lair at Harpenden, Herts.",
+   "start": 5124,
+   "end": 5188
+  },
+  {
+   "fact": "论战起于他给 K.I. Campbell 的《查理二世最后的日子》写书评",
+   "anchor": "a book called, The Last Days of Charles the Second",
+   "start": 6585,
+   "end": 6635
+  },
+  {
+   "fact": "书评里挑错：Barbara Villiers 受封 Cleveland 公爵夫人应为 1670 年而非 1680 年",
+   "anchor": "Barbara Villiers, Lady Castlemaine, was created Duchess of Cleveland in 1670",
+   "start": 7087,
+   "end": 7163
+  },
+  {
+   "fact": "论战后期 Gideon Fell 博士加入，故意把两个 Campbell 搅混",
+   "anchor": "another savant named Dr. Gideon Fell, who seemed to take a malicious delight in confusing the two Campbells",
+   "start": 10143,
+   "end": 10250
+  },
+  {
+   "fact": "K.I. Campbell 的回信暗示 Alan 不懂女人，这才是真正刺中他的地方",
+   "anchor": "It was not the slur on his historical knowledge that he minded: it was the implication that he knew nothing about women",
+   "start": 8970,
+   "end": 9089
+  },
+  {
+   "fact": "他回到包厢，床上摊着一只不属于他的女式行李箱",
+   "anchor": "An open suitcase, not his own, lay on the berth. It contained female wearing apparel.",
+   "start": 12514,
+   "end": 12599
+  },
+  {
+   "fact": "箱子上的白漆小字正是死对头的名字与地址",
+   "anchor": "K.I. Campbell. Harpenden.",
+   "start": 14260,
+   "end": 14285
+  },
+  {
+   "fact": "苏格兰来信邀他去阿盖尔郡 Loch Fyne 畔的 Shira 城堡",
+   "anchor": "The Castle of Shira, at Inveraray, on Loch Fyne.",
+   "start": 12334,
+   "end": 12382
+  }
+ ]
+}
