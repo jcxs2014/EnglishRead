@@ -18,7 +18,7 @@ modified: "2026-12-12"
 
 **中文理解**：「Holly？」Aloysia 推开 Tangleroot 教堂后门时，迎上来的声音是绝望的。它属于她最好的朋友 Ivy Longcaster。「哦，Wick——是你！」
 **关键词**：shoved open、desperate、best friend
-**为什么这样写**：开头不是介绍场景，而是一个叫错名字的慌张呼唤。desperate 一词把 Ivy 的处境先立起来，读者还没看见她，就知道她快撑不住了。名字认错这件事也很有分量：Ivy 以为来的是丈夫 Kelile，这说明她一个人已经熬了一阵子；而迅速改口的「Oh, Wick – it’s you!」又把松了口气写了出来。作者让朋友之间的昵称先于介绍出现，读者立刻就进入了这对闺蜜的私密关系。
+**为什么这样写**：开头不是介绍场景，而是一个叫错名字的慌张呼唤。desperate 一词把 Ivy 的处境先立起来，读者还没看见她，就知道她快撑不住了。名字认错这件事也很有分量：Ivy 先喊「Holly？」——以为来的是弟弟 Hollis，看清是 Wick 才改口，那声改口把松了口气写了出来；紧接着她抱住 Aloysia 说「你不在时我以为……」，是怕好友出了意外。作者让朋友之间的昵称先于介绍出现，读者立刻就进入了这对闺蜜的私密关系。
 **读者视角提示**：Wick 是 Hollis 和 Ivy 对她的昵称；下一章你会看到 Hollis 也这么叫她。
 
 > **原句 2:** "‘I can’t take much more of this,’ Ivy whispered, changing the subject. She flicked her gaze in the direction of the room beyond this one, from which Aloysia could hear the rector addressing the guests for the Naming. ‘What if Zinnia hasn’t inherited my magic? What if the ritual doesn’t take?’"
@@ -47,7 +47,7 @@ modified: "2026-12-12"
 **中文理解**：Ivy 的目光被几尺外的 Littlewick 牵住：他正扑打她自己那只成年猫龙——金毛的 Hedera——的尾巴。Ivy 满脸愧疚与惊恐地望向 Aloysia。而 Aloysia 则努力藏起自己脸上的抽搐，想到今天因为没和 Littlewick 完成 Bond 已经付出了什么。
 **关键词**：snagged、guilty horror、wince、cost her today
 **为什么这样写**：一段描写同时给了两个人：Ivy 因为说出「和你的猫龙 Bond」这句禁忌的话而愧疚，Aloysia 则因为这句话被戳中今天刚受的难堪。作者不去解释两人的处境，而是让两只猫龙在她们中间打架——画面越滑稽，气氛越尴尬。She tried to hide a wince 是全章最短的一次情绪泄露，读者由此知道她今天早上经历了什么。
-**读者视角提示**：这是本章唯一回指上一章的地方；把 Ulmus 的名字记下来，它后面还会再出现。
+**读者视角提示**：这是本章最直接回指上一章议会后果的一处（紧邻下文写她把 Ulmus 和 Mahonia 推出脑海）；把 Ulmus 的名字记下来，它后面还会再出现。
 
 > **原句 6:** "She turned on the spot to see Hollis – Ivy’s brother, and the man who Aloysia had been seeing for the last three months – standing just inside the doorway. He was dressed all in navy, a flat blue hat with a visor under his arm. The uniform of the Tangleroot Watch."
 
