@@ -43,7 +43,18 @@ modified: "2026-12-12"
 **为什么这样写**：叙述跟着她的视觉一起故障，duplicate、cloned 这些词让读者也失去焦点。她最后的念头不是恩迪，而是莱昂的丧妻史：她怕自己成为第二场同样的悲剧。这个念头既像爱，也像她对「位置」的占有欲。
 **读者视角提示**：another wife 说明莱昂的前妻死于车祸；这个信息她一直知道，却到快死时才想起来。
 
-> **原句 4:** "Martha’s airbag goes off. She prays that her breast implants don’t pop as she falls into it. Enid yelps as her seatbelt stiffens across her chest, knocking the air out of her.
+> **原句 4:** "Metal clangs against metal as a speeding car nicks into the side of theirs, sending them spinning around, the whole world swirling in flashes of honking cars, asphalt, blue sky, and palm trees in the distance.
+>
+> “WHAT THE FUCK!?” Enid shrieks with all the might of her terrified little lungs.
+>
+> Tossed around like a sock in the dryer, breathless, Martha loses any last shred of control, closing her eyes to try to block out the chaos. The only thing she can think to do: she stomps her foot on the brakes. The car collides with the barrier on the side of the freeway, an awful shriek of crunching steel into concrete, violently throwing the girls forward."
+
+**中文理解**：金属撞金属，一辆疾驰的车擦过他们车身侧面，把车撞得像烘干机里的袜子一样旋转；玛莎喘不上气，彻底失去控制，闭上眼想挡住混乱。她唯一能想到的是猛踩刹车。车撞上高速路边的隔离墙，钢撞混凝土发出可怕的尖叫，把两个女孩猛烈向前抛。
+**关键词**：Metal clangs / spinning / sock in the dryer / stomps her foot / collides with the barrier / throwing the girls forward
+**为什么这样写**：视觉故障最终变成物理失控：她看不见，所以只能踩刹车；车旋转、撞墙、把人向前抛，动作一个接一个，没有解释的余地。烘干机里的袜子这个比喻既滑稽又无助，正好是她在车里的状态。
+**读者视角提示**：注意她闭上眼——一个靠观察别人活下来的人，在最后一刻放弃了看。
+
+> **原句 5:** "Martha’s airbag goes off. She prays that her breast implants don’t pop as she falls into it. Enid yelps as her seatbelt stiffens across her chest, knocking the air out of her.
 >
 > Martha pants heavily, shocked to still be alive. With her eyes closed, she tamps down the airbag. “Enid, tell me you’re okay.”"
 
