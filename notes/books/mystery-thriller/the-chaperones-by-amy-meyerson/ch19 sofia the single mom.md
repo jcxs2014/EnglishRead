@@ -7,7 +7,7 @@ modified: "2026-12-12"
 
 ## 本章导航
 
-- **一句话概括**：叙述者在小道下拦住 Cassie，想在怨气固化前说出 Javi 转述的 Lily 问他是否合法、又说没人欢迎他的事；Cassie 先把责任推给别人，再反问 Javi 是否编造，叙述者回帐篷想离开却因儿子想去皮划艇留下，最终判断 Cassie Bent 不再是她们生活的一部分。
+- **一句话概括**：叙述者在小道下拦住 Cassie，想在怨气固化前说出 Javi 转述的 Lily 问他是否合法、又说没人欢迎他的事；Cassie 先把责任推给别人，再反问 Javi 是否编造，叙述者回帐篷想离开却因儿子想去皮划艇留下，最终判断 Cassie Bent 不再是母子俩生活的一部分。
 - **情感弧线位置**：开头是想确认 Cassie 好不好却先压住冲动，中段谈到留言来源时紧张，转到被反问编造时关系骤冷；回帐篷后是逼仄的逃离冲动，被儿子一句话拉回，最后落在走向皮划艇棚时的冷静断裂。
 - **线索结构**：先由小道拦截和必须开口的理由起步，经 Javi 转述的原话与随后的刺伤句落到指控面，再经 Cassie 的推责与反问落到否认面；帐篷关门、收拾行李和儿子的皮划艇请求把冲突推向离开还是留下，最后以走向小道的步行收束为关系结束的判断。
 - **人物弧线**：叙述者从想做 Cassie 的朋友、主动开口，转为在否认后想带儿子离开，再到停下脚步按儿子的意愿去皮划艇；Cassie 从挽着手臂同行转为推责和质疑 Javi，Javi 从被刺伤的孩子转为当面喊出想去皮划艇的人。
@@ -45,14 +45,14 @@ modified: "2026-12-12"
 
 > **原句 5:** "I need some distance from Cassie, but our tent is right behind where she sits. I go inside, zip up the door and the window that faces her tent. The small, enclosed space immediately grows claustrophobic."
 
-- **中文理解**：叙述者需要和 Cassie 拉开距离，但她们的帐篷就在 Cassie 坐的地方后面；她走进帐篷，拉上门和朝向 Cassie 帐篷的窗户，小小的封闭空间立刻变得逼仄难受。
+- **中文理解**：叙述者需要和 Cassie 拉开距离，但母子俩的帐篷就在 Cassie 坐的地方后面；她走进帐篷，拉上门和朝向 Cassie 帐篷的窗户，小小的封闭空间立刻变得逼仄难受。
 - **关键词**：distance / enclosed / claustrophobic
 - **为什么这样写**：需要距离开头就被帐篷的位置顶住，拉开距离的办法写成关门窗，空间却随即变闷。身体上的逼仄先到，逃开的念头还没有变成已收拾好的决定，读者先感到关在里面的难受。
 - **读者视角提示**：本块只写关门窗和空间变闷，没有写她收拾行李或决定离开；需要距离是她当下的感受，不能把后文的动作提前算进这三句。
 
 > **原句 6:** "“Let’s go,” I say, putting my hand on Javi’s shoulder as we head toward the path that leads to the kayak huts. We walk away from our tent, the one Cassie gave us, and it feels like we’re walking away from something bigger. Cassie Bent will no longer be a part of our lives."
 
-- **中文理解**：叙述者把手放在 Javi 的肩上说我们走，两人往通向皮划艇棚的小道去；走开 Cassie 给她们的那顶帐篷时，她感觉走开的不只是这顶帐篷；最后她判断，Cassie Bent 不再是她们生活的一部分。
+- **中文理解**：叙述者把手放在 Javi 的肩上说我们走，两人往通向皮划艇棚的小道去；走开 Cassie 给母子俩的那顶帐篷时，她感觉走开的不只是这顶帐篷；最后她判断，Cassie Bent 不再是母子俩生活的一部分。
 - **关键词**：shoulder / bigger / longer
 - **为什么这样写**：开头是手放在肩上领着人走的实动作，随后走开的范围从帐篷扩到更大的东西。最后一句用不再的说法把脚步落点转成关系判断，离开这顶帐篷和离开这段关系在同一段步行里重合。
 - **读者视角提示**：最后一句是叙述者当下的判断，不是 Cassie 说出口的告别；手放在肩上和走向小道是已发生的动作，本块没有写两人再开口谈这件事，也没有写 Cassie 怎样回应。
@@ -91,4 +91,4 @@ modified: "2026-12-12"
 
 ## 一句话总结
 
-叙述者拦住 Cassie 说出 Javi 转述的伤人留言，被反问是否编造后回帐篷想离开，却因 Javi 想去皮划艇而留下，并判断 Cassie Bent 从此不再属于她们的生活。
+叙述者拦住 Cassie 说出 Javi 转述的伤人留言，被反问是否编造后回帐篷想离开，却因 Javi 想去皮划艇而留下，并判断 Cassie Bent 从此不再属于母子俩的生活。
