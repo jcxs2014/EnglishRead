@@ -1,0 +1,67 @@
+{
+ "book": "the-coldest-war-by-m-p-woodward",
+ "chapter": "ch11",
+ "text": "notes/books/novels/the-coldest-war-by-m-p-woodward/text/ch11_chapter_9.txt",
+ "facts": [
+  {
+   "fact": "Helsinki 安全屋里，Mary Pat 与 Clark 视频通话：有事在酝酿。",
+   "anchor": "Something’s brewing,” Mary Pat Foley said flatly. “We know that much.",
+   "start": 43,
+   "end": 112
+  },
+  {
+   "fact": "Moscow Station 今早来电：克里姆林宫开了国安要员会，Popov、Sidorov、GRU 高层进出，Penskyy 迟到。",
+   "anchor": "Kremlin meeting with all the big guns—national security principals. Popov was there. Sergei Sidorov. GRU brass in and out. Lev Penskyy showed up late.",
+   "start": 910,
+   "end": 1060
+  },
+  {
+   "fact": "对 Yermilov 的未遂政变后，FSB 一个接一个端掉美方网络，Moscow Station 在流血。",
+   "anchor": "Since the coup attempt against Yermilov, FSB has rolled up one network after another.",
+   "start": 2619,
+   "end": 2704
+  },
+  {
+   "fact": "DIA 与 ONI 注意到俄军异常：Delta IV 导弹艇西移、破冰船行为异常、乌克兰部队进营房、坦克装火车向西北、战斗机前部署到 Franz Josef Land。",
+   "anchor": "units in Ukraine are moving into garrison—some tanks loaded on trains, headed northwest.",
+   "start": 5195,
+   "end": 5283
+  },
+  {
+   "fact": "反情报头子 Smoltz 与芬兰 Supo、德国 BND、挪威 E-tjenesten 结论一致：Niemi 间谍的余波未定，风险高。",
+   "anchor": "fallout from Niemi’s espionage is undetermined, high risk.",
+   "start": 6246,
+   "end": 6304
+  },
+  {
+   "fact": "Niemi 能接触 NATO 作战计划与人员名单，他们不知道他偷了什么，只知他能偷什么。",
+   "anchor": "Jukka Niemi had access to NATO war plans. Plus personnel rosters.",
+   "start": 6336,
+   "end": 6401
+  },
+  {
+   "fact": "Mary Pat 要求 Clark 强行发展一个交易型资产，不要战略型的，在北边局势失控前拿到。",
+   "anchor": "We need a transactional asset, not a strategic one—before these military moves up north spin out of control.",
+   "start": 8872,
+   "end": 8980
+  },
+  {
+   "fact": "Clark 说冷战结束了，Mary Pat 回答：它只是暂停了一下而已。",
+   "anchor": "I think it took a time-out, that’s all.",
+   "start": 9091,
+   "end": 9130
+  },
+  {
+   "fact": "Grace 是行动的唯一 Agency 联络线，美方英国表亲 MI6 在北欧可提供账外规划资源。",
+   "anchor": "Grace Donovan can act as your lifeline for Agency support. She’s the only one inside this box.",
+   "start": 9210,
+   "end": 9304
+  },
+  {
+   "fact": "Mary Pat 承诺尽量让他们圣诞前回来。",
+   "anchor": "I’ll try to get you back by Christmas.",
+   "start": 10014,
+   "end": 10052
+  }
+ ]
+}
