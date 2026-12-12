@@ -1,0 +1,43 @@
+{
+ "book": "the-coldest-war-by-m-p-woodward",
+ "chapter": "ch24",
+ "text": "notes/books/novels/the-coldest-war-by-m-p-woodward/text/ch24_chapter_22.txt",
+ "facts": [
+  {
+   "fact": "0515 在 Suitland 的 ONI，Katie 凌晨回到办公室，把 NOAA 环境面板与 ONI 潜艇档案拼起来，Keoni 的浮标网是她的生命线。",
+   "anchor": "Dr. Keoni Kaimana’s name glowed on half a dozen data reports—she hadn’t met him, but his reputation preceded him. The man was a wizard with ocean telemetry, and his buoy network of information from across the Arctic was her lifeline.",
+   "start": 1211,
+   "end": 1444
+  },
+  {
+   "fact": "Pettigrew 带来挪威摘要：几艘破冰船堆在 Litskaya 港，潜艇基地用不着它们，Murmansk 水温也不至于需要。",
+   "anchor": "Well, the Norwegians thought that the ones in Litskaya were funny as a three-legged elk.",
+   "start": 3904,
+   "end": 3992
+  },
+  {
+   "fact": "Katie 不买账：NOAA 北极浮标显示那里有多年冰九英尺厚。",
+   "anchor": "NOAA’s Arctic buoys show nine feet of multiyear ice up there.",
+   "start": 4257,
+   "end": 4318
+  },
+  {
+   "fact": "Pettigrew 递上 USS Virginia 的闪电报文：低到中频异常声学信号、未知型水下机械、方位 020、估距 300 海里以上，可能与 K-573 Novosibirsk 有关。",
+   "anchor": "Anomalous acoustic signaling low to mid freq bands unk type subsea machinery. Vector 020 est range 300nm+. Packet upload sublant. Poss related hull K573 Novosibirsk SSGN track.",
+   "start": 4953,
+   "end": 5129
+  },
+  {
+   "fact": "SUBLANT 的分析员认可 Virginia 的距离方位，声源正落在多年冰中央——没有船，连核破冰船都会被弹开。",
+   "anchor": "Context, ma’am. Chief agreed with the Virginia’s range and bearing readings. That puts the source smack in the middle of multiyear pack ice. Ain’t no ship out there—not even those Russian nuke-powered ’breakers.",
+   "start": 6208,
+   "end": 6419
+  },
+  {
+   "fact": "Katie 说要向 Bosco 与 Lind 建议调动所有北部情报单位侦察这个声音，Delta IV 都在 Bear Gap 附近爬，优先级最高。",
+   "anchor": "we’ll recommend to General Lind on the Joint Staff that we task all northern intel units to recon this sound.",
+   "start": 7483,
+   "end": 7592
+  }
+ ]
+}
