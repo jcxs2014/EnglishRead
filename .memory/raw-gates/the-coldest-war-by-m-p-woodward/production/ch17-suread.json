@@ -1,0 +1,67 @@
+{
+ "book": "the-coldest-war-by-m-p-woodward",
+ "chapter": "ch17",
+ "text": "notes/books/novels/the-coldest-war-by-m-p-woodward/text/ch17_chapter_15.txt",
+ "facts": [
+  {
+   "fact": "12月5日0730 白宫，Ryan 的日常从民调与信息口径开始，他刚听 Arnie 谈 messaging。",
+   "anchor": "Perception beats policy. Polls are gospel.",
+   "start": 4235,
+   "end": 4277
+  },
+  {
+   "fact": "PDB 上 Kim Ngo 复盘西伯利亚管线爆炸：Zorya Null 用 SCADA 协议超压，毁掉 200 英里、通往中国的管段。",
+   "anchor": "They pushed SCADA protocols over the industrial network to overpressure the pipeline, effectively destroying a two-hundred-mile section of it, shattering the leg that feeds China.",
+   "start": 7951,
+   "end": 8130
+  },
+  {
+   "fact": "CIA 预测俄失业率攀升超过 25%，卢布走弱、利率上行。",
+   "anchor": "CIA estimates their unemployment rates are climbing beyond twenty-five percent.",
+   "start": 10871,
+   "end": 10950
+  },
+  {
+   "fact": "Burgess 汇报 ARCTIC FURY 后俄方多次闯入挪威 ADIZ 甚至阿拉斯加，规模令人质疑真实动机。",
+   "anchor": "they’ve sent several air incursions into the Norwegian ADIZ, even some into Alaska—likely in reaction to our own force structure.",
+   "start": 11873,
+   "end": 12002
+  },
+  {
+   "fact": "Mary Pat 判断俄方偏好灰色地带：经济扰乱、网络打击、巨魔农场挑动舆论，以夺回收入、惩罚制裁。",
+   "anchor": "Yermilov’s preferred offensive tactic has been to stay in the gray zone—economic disruption, cyber strikes, sowing chaos in social media with troll farms",
+   "start": 13612,
+   "end": 13765
+  },
+  {
+   "fact": "Adler 指出若海岭是火山的，俄方把它当西伯利亚大陆架延伸的主权主张会被动摇，他们正改口锁定专属经济区。",
+   "anchor": "if the ridge is volcanic, it undermines Russia’s claim that the Mendeleev Ridge is an extension of the Siberian continental shelf.",
+   "start": 15841,
+   "end": 15971
+  },
+  {
+   "fact": "Mary Pat 定性：管线收入没了、制裁紧逼，他们将转向北极油气，军事动作是夺取北极领土的前奏。",
+   "anchor": "They’ll pivot to Arctic hydrocarbons and they’ll dare us to stop them. These military moves are most likely a prelude to a territory grab in the Arctic Ocean.",
+   "start": 16353,
+   "end": 16511
+  },
+  {
+   "fact": "Mary Pat 提醒：俄间谍可能在 NATO 系统里留在漏洞利用（数字鼹鼠），常规招募渠道不可靠。",
+   "anchor": "the Russian spy may have left an exploit, a digital mole, in NATO systems that could compromise communications.",
+   "start": 18884,
+   "end": 18995
+  },
+  {
+   "fact": "Penskyy 有四千万粉丝，多是俄公民，以新面孔对抗严肃的 Yermilov。",
+   "anchor": "Penskyy has forty million followers, most of them Russian citizens.",
+   "start": 20502,
+   "end": 20569
+  },
+  {
+   "fact": "Ryan 下令：弄一个 Filitov 级别的克里姆林宫内线，昨天就要，精神头用上。",
+   "anchor": "get us a spy inside the Kremlin, Filitov quality. Yesterday.",
+   "start": 21581,
+   "end": 21641
+  }
+ ]
+}
