@@ -1,0 +1,67 @@
+{
+ "book": "carrying-by-samantha-josephs",
+ "chapter": "ch12",
+ "text": "notes/books/novels/carrying-by-samantha-josephs/text/ch12_chapter_12.txt",
+ "facts": [
+  {
+   "fact": "莱昂开灯说快五点了，显然不在乎她正在休息；他说她显然没看他的短信和来电。",
+   "anchor": "“It’s nearly five,” Leon says as he flicks on the light. He clearly doesn’t care that Martha was getting some rest. “You obviously didn’t see my texts. Or calls.”",
+   "start": 334,
+   "end": 496
+  },
+  {
+   "fact": "莱昂说基拉妈妈临时有事不能接恩迪，他打电话让她叫优步去接，她没接，恩迪在学校等了好几个小时。",
+   "anchor": "“Keira’s mom had a work thing come up so she couldn’t take Enid home today. I called you to see if you could Uber to her, but you didn’t answer so Enid had to wait hours at the school until I could get her.”",
+   "start": 634,
+   "end": 841
+  },
+  {
+   "fact": "他问她今天到底醒过没有；以前这句话是关心的，现在是指控。",
+   "anchor": "“Did you even wake up today?” Before, he would’ve asked this sympathetically, but now it’s an accusation.",
+   "start": 1161,
+   "end": 1266
+  },
+  {
+   "fact": "他问罗杰有没有查过子宫内膜异位或多囊卵巢，说这些会导致很混乱的症状。",
+   "anchor": "“Has Roger checked you for endometriosis? Or PCOS? Those can cause very confusing symptoms.”",
+   "start": 1880,
+   "end": 1972
+  },
+  {
+   "fact": "他说确诊子宫内膜异位只能靠手术，而且这种病常被漏诊。",
+   "anchor": "“The only way to really confirm endometriosis is with surgery. It’s under-diagnosed.”",
+   "start": 2051,
+   "end": 2136
+  },
+  {
+   "fact": "他说已经给她约了费尔法克斯一位评价很高的妇科医生。",
+   "anchor": "“I’ve booked you an appointment with another gynecologist. In Fairfax, she’s very highly rated.”",
+   "start": 2659,
+   "end": 2755
+  },
+  {
+   "fact": "玛莎说流产后她就再没来过月经。",
+   "anchor": "“I haven’t even had my period since the miscarriage.”",
+   "start": 3295,
+   "end": 3348
+  },
+  {
+   "fact": "她说也许是更年期开始了。",
+   "anchor": "“It might be the start of menopause.”",
+   "start": 3510,
+   "end": 3547
+  },
+  {
+   "fact": "视频里的男人说她可能患的是 ROND，快速发作性营养缺乏。",
+   "anchor": "“I believe you may be suffering from ROND. Rapid Onset Nutrient Deficiency.”",
+   "start": 5704,
+   "end": 5780
+  },
+  {
+   "fact": "她从没做过像点开别人简介链接这么疯狂、荒唐、愚蠢的事，但她确实说过愿意做任何事。",
+   "anchor": "She’s never done something as completely unhinged, ludicrous, and downright brainless as clicking the link in anyone’s bio, but she did say would do anything.",
+   "start": 6095,
+   "end": 6253
+  }
+ ]
+}
