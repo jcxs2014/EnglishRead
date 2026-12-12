@@ -1,0 +1,95 @@
+{
+  "chapter": "ch22",
+  "facts": [
+    {
+      "text": "群聊 Barbara 听说 Clara 今天滑冰，Marjorie 说 Luke 买姜时提到",
+      "anchor": "I hear that Clara is going ice skating today. How lovely!",
+      "start": 108,
+      "end": 165
+    },
+    {
+      "text": "Luke 独醒：肋间无肘、胯上无腿，Clara 昨夜 Rob 来访后回主卧，他听近一小时脚步",
+      "anchor": "There was a distinct lack of elbows in my ribs and legs slung across my hips when I woke",
+      "start": 1088,
+      "end": 1176
+    },
+    {
+      "text": "他提议滑冰兑现愿望，她拒绝说情感胁迫答应",
+      "anchor": "She grimaced. “Absolutely not.”",
+      "start": 6112,
+      "end": 6143
+    },
+    {
+      "text": "临时冰场在 Main Street 后旧游乐场，灯串音乐热巧克力摊",
+      "anchor": "Hollywick’s temporary ice rink occupied the old recreation ground behind Main Street.",
+      "start": 6910,
+      "end": 6995
+    },
+    {
+      "text": "租鞋问有无刹车即防死装置，店员说无，她嘟囔商业模式糟",
+      "anchor": "Yes. You know, a mechanism designed to prevent death.”",
+      "start": 7578,
+      "end": 7632
+    },
+    {
+      "text": "她系第二鞋手指冻僵，他跪下替系并问脚趾能否动",
+      "anchor": "Here.” I moved off the bench and knelt in front of her. “Let me.”",
+      "start": 8283,
+      "end": 8348
+    },
+    {
+      "text": "他教屈膝，她曲如用看不见马桶，他说没说蹲",
+      "anchor": "She bent them until she resembled a woman attempting to use an invisible toilet.",
+      "start": 9641,
+      "end": 9721
+    },
+    {
+      "text": "她失衡他拦腰扶住，她手落他胸口对视，她说谢谢后扶围栏走开",
+      "anchor": "I caught her around the waist before she hit the ice, and her hands landed against my chest.",
+      "start": 10688,
+      "end": 10780
+    },
+    {
+      "text": "她看见儿童塑料企鹅辅助器要一个，理由身高劣势；他要来一只，她取名 Phil",
+      "anchor": "“I want one.”",
+      "start": 11703,
+      "end": 11716
+    },
+    {
+      "text": "第二圈半她松手自己滑出，如童年喜悦",
+      "anchor": "Then, halfway around our second circuit, she let go of my hand.",
+      "start": 14038,
+      "end": 14101
+    },
+    {
+      "text": "她冲太快撞他，两人摔成堆引半场笑，她伏颈边一起笑",
+      "anchor": "I landed on my back with Clara sprawled across me, her arms wrapped around my shoulders and her face buried against my neck.",
+      "start": 14993,
+      "end": 15117
+    },
+    {
+      "text": "热可可桌他问是否要他停，说可停吻不知如何停在乎，她说不想你停",
+      "anchor": "Because I can stop kissing you, Bennett, but I don’t know how to stop caring about you.”",
+      "start": 18650,
+      "end": 18738
+    },
+    {
+      "text": "她担心 Nate 拿镇上接吻视频做文章，他说 Nate 无权决定关心谁、来往与两人事",
+      "anchor": "Nate doesn’t get to decide who I care about.",
+      "start": 20069,
+      "end": 20113
+    },
+    {
+      "text": "回家清单教 Clara 滑冰被细金线划掉，同姜饼后那道",
+      "anchor": "There, running through the words Teach Clara to ice-skate, was a thin gold line.",
+      "start": 23313,
+      "end": 23393
+    }
+  ],
+  "relations": [
+    "Luke 与 Clara 在冰场亲密、Nate 阴影下立界"
+  ],
+  "numbers": [
+    "2022 Gerald 摔手腕三肋"
+  ]
+}
