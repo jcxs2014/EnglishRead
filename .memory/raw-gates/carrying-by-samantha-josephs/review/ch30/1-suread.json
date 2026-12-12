@@ -1,0 +1,55 @@
+{
+  "book": "carrying-by-samantha-josephs",
+  "chapter": "ch30",
+  "text": "notes/books/novels/carrying-by-samantha-josephs/text/ch30_chapter_30.txt",
+  "facts": [
+    {
+      "fact": "羊膜穿刺前一晚，Martha 问 Leon 是否该重新去看心理医生或吃药；Leon 承认自己当天在电话里确实像在哭，并说“也许我该再去见见人”。",
+      "anchor": "“Maybe I should see someone again.”",
+      "start": 726,
+      "end": 761
+    },
+    {
+      "fact": "Martha 感到腹中像气泡爆开般的胎动，让 Leon 摸她的肚子，但 Leon 什么也摸不到；他说十五周还太早，可能还要再等一个月。",
+      "anchor": "“I think it’s too early for me to feel it. Fifteen weeks. I think we need to wait another month or so.”",
+      "start": 2006,
+      "end": 2109
+    },
+    {
+      "fact": "Leon 发现 Martha 的车“漏油”：没人开过，油表却少五到十英里；他把车送去店里检查，技师说油表完全正常。",
+      "anchor": "the next time I get in, the fuel gauge says there’s fewer miles left. It’s not like hundreds of miles or anything, but like five or ten.",
+      "start": 3267,
+      "end": 3403
+    },
+    {
+      "fact": "Martha 决定以后每次虹吸汽油后都把油箱加回原量，并暂时不再去仓库，以免被 Leon 发现。",
+      "anchor": "She needs to refill the tank whenever she siphons it. She probably needs to stay away from the warehouse for a while, just to be safe.",
+      "start": 4766,
+      "end": 4900
+    },
+    {
+      "fact": "羊膜穿刺当天，Roger 先用黄褐色碘酒涂满 Martha 的腹部，再用超声确认胎儿位置；屏幕上胎儿已能看出头、手指，像真正的人形。",
+      "anchor": "Roger paints Martha’s stomach with yellow-brown iodine, a nauseating color, to prepare her for the needle.",
+      "start": 4907,
+      "end": 5013
+    },
+    {
+      "fact": "护士先给 Martha 打利多卡因，Roger 在超声引导下把长针插入腹部抽取羊水；Martha 看到抽出的液体基本清澈、微黄，觉得像汽油。",
+      "anchor": "She’s surprised to see that the fluid is basically clear, with a faint hint of yellow, almost like gasoline.",
+      "start": 6053,
+      "end": 6161
+    },
+    {
+      "fact": "Roger 说明羊膜穿刺可筛查唐氏、爱德华兹、帕陶综合征，以及镰状细胞、囊性纤维化、无脑畸形等，但不能排除失明、失聪、腭裂和认知障碍。",
+      "anchor": "The amniocentesis tests for things like Down, Edwards, or Patau’s syndrome.",
+      "start": 6520,
+      "end": 6595
+    },
+    {
+      "fact": "Leon 对 Roger 说“抱最好的希望，做最坏的打算”，并称自己以前经历过这一切。",
+      "anchor": "“We hope for the best, prepare for the worst. I’ve been through this before.”",
+      "start": 7239,
+      "end": 7316
+    }
+  ]
+}
