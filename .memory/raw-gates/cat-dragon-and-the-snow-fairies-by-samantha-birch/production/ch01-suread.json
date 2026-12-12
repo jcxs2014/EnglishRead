@@ -1,0 +1,67 @@
+{
+ "book": "cat-dragon-and-the-snow-fairies-by-samantha-birch",
+ "chapter": "ch01",
+ "text": "notes/books/novels/cat-dragon-and-the-snow-fairies-by-samantha-birch/text/ch01_prologue.txt",
+ "facts": [
+  {
+   "fact": "Rahhal 的手稿在她死后不久被丈夫在书桌抽屉里发现",
+   "anchor": "discovered in a drawer of her desk by her husband shortly after her death",
+   "start": 213,
+   "end": 286
+  },
+  {
+   "fact": "手稿于 1759 年从她的鳏夫 Fahim Rahhal 处购入",
+   "anchor": "Purchased from Rahhal’s widower, Fahim Rahhal, 1759.",
+   "start": 705,
+   "end": 757
+  },
+  {
+   "fact": "该条目未收入成书，因为所描述的动物被认为在生物学上不可能",
+   "anchor": "considered so incredible as to be biologically impossible",
+   "start": 370,
+   "end": 427
+  },
+  {
+   "fact": "繁殖周期为每三到五百年才有一只后代",
+   "anchor": "a reproductive cycle of one offspring in every three to five-hundred years",
+   "start": 548,
+   "end": 622
+  },
+  {
+   "fact": "Sorcellia 居民传说有一种像公鹿、却长着天鹅翅膀的野兽",
+   "anchor": "a beast similar in appearance to a stag, yet bearing the wings of a swan",
+   "start": 870,
+   "end": 942
+  },
+  {
+   "fact": "这野兽有蓝色皮毛，能全身燃烧而不受伤",
+   "anchor": "blue fur and to be capable of igniting its entire body without injury",
+   "start": 977,
+   "end": 1046
+  },
+  {
+   "fact": "它能随心消失，闪光被比作一群萤火虫",
+   "anchor": "able to vanish at will, with a shimmer that many of the people here compare to a host of fireflies",
+   "start": 1137,
+   "end": 1235
+  },
+  {
+   "fact": "初判它属于 faunaura，由 Sorcellian 人与岛屿魔法的关系生成",
+   "anchor": "one of the faunaura, and therefore manifested by the relationship between the Sorcellian people and the island’s magic",
+   "start": 1293,
+   "end": 1411
+  },
+  {
+   "fact": "Rahhal 发现许多报告来自世代相传的家族传说",
+   "anchor": "many of them are based in family legends handed down over generations",
+   "start": 1478,
+   "end": 1547
+  },
+  {
+   "fact": "此次借展译文由 Katiba Madibo 于 1935 年完成",
+   "anchor": "Translated for the purposes of this loan by Katiba Madibo, 1935.",
+   "start": 760,
+   "end": 824
+  }
+ ]
+}
