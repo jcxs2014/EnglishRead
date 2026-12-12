@@ -1,0 +1,55 @@
+{
+  "book": "carrying-by-samantha-josephs",
+  "chapter": "ch38",
+  "text": "notes/books/novels/carrying-by-samantha-josephs/text/ch38_chapter_38.txt",
+  "facts": [
+    {
+      "fact": "玛莎被软禁在家，和全职看守她的婆婆艾米（Amy）坐在沙发上；艾米边织毛衣边看电视，玛莎整日盘算怎么弄到吃的。",
+      "anchor": "Martha sits on the couch with Amy, her new full-time warden. The old woman knits, watching TV, while Martha spends every waking moment thinking about how to get her fill.",
+      "start": 35,
+      "end": 205
+    },
+    {
+      "fact": "玛莎以同意把家变成“精神病院”为条件换得不进精神病院：行动受监视、手机和电脑由利昂控制，并要换掉没能发现问题的罗杰医生。",
+      "anchor": "Martha negotiated staying out of the psych ward by letting Leon turn their home into one—her freedom supervised, her phone and computer controlled by him, and finding a new doctor as Roger must surely be incompetent to not notice this.",
+      "start": 1206,
+      "end": 1441
+    },
+    {
+      "fact": "利昂提着食品杂货进门，让母亲帮忙收；他用手遮住门边新装的密码键盘输入密码，不让玛莎看到，警报随即启动。",
+      "anchor": "He puts the bags on the floor. Martha glares at him as he uses one hand to cover the keypad he installed next to the door.",
+      "start": 2982,
+      "end": 3104
+    },
+    {
+      "fact": "利昂告诉玛莎，克里斯汀（Christine）发短信问她为什么没去学校，他已代她回复说她身体又不舒服、需要空间，让她别担心。",
+      "anchor": "“Christine texted you asking why you weren’t at school, but I told her that you haven’t been feeling well again and need some space. I said not to worry.”",
+      "start": 3642,
+      "end": 3796
+    },
+    {
+      "fact": "玛莎在厨房切洋葱，第二刀时故意切破自己的手指，借流血支开艾米去浴室拿创可贴。",
+      "anchor": "On her second cut, she purposefully nicks her finger. “Ow,” she yelps.",
+      "start": 4903,
+      "end": 4973
+    },
+    {
+      "fact": "趁艾米离开，玛莎用没流血的那只手从购物袋里偷出一包猪肉，塞进裤腰、用上衣遮住，再走到水槽边冲手指。",
+      "anchor": "Martha quickly uses her non-bleeding hand to reach into the grocery bag. She grabs one of the packages of pork and shoves it into her pants, securing it into her waistband.",
+      "start": 5221,
+      "end": 5393
+    },
+    {
+      "fact": "玛莎躲进浴室咬了一口偷来的猪肉，发现还没变质，便把整包藏进马桶水箱、架在水面之上。",
+      "anchor": "She lifts the cover off the tank and places the package of pork inside, positioned above the water.",
+      "start": 7776,
+      "end": 7875
+    },
+    {
+      "fact": "夜里玛莎从水箱取出猪排偷吃，利昂开灯抓到她并拽走猪排；她咬住不放，口中遭强烈电击，随后跪倒在地，吐出血和一颗牙。",
+      "anchor": "She tries to hold on with her teeth, but a powerful jolt of electricity bursts through her incisors.",
+      "start": 10042,
+      "end": 10142
+    }
+  ]
+}
