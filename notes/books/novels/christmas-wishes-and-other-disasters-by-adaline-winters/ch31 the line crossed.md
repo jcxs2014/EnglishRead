@@ -53,7 +53,7 @@ modified: "2026-12-12"
 
 > **原句 4:** "“If you don’t start undressing me, Mercer,” she murmured as she kissed my jaw. “I’m going to assume I need to take care of myself.” There was a thought that wouldn’t disappear for eternity."
 
-**中文理解**：她吻着他的下颌嘟囔：你要是不开始脱我的衣服，我就当自己得���己动手了。他心想，这个念头恐怕永远也不会消失。
+**中文理解**：她吻着他的下颌嘟囔：你要是不开始脱我的衣服，我就当自己得自己动手了。他心想，这个念头恐怕永远也不会消失。
 
 **关键词**：undressing me / kissed my jaw / take care of myself / wouldn’t disappear for eternity
 

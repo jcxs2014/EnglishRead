@@ -179,7 +179,7 @@ modified: "2026-12-12"
 | melodramatic | 夸张的、戏剧化的 | It sounded melodramatic, but it was true. |
 | blindsided | 被猝不及防地击中 | the worst thought, the one that blindsided me |
 | bide | 等待（时机） | Now, I just needed to bide my time. |
-| impulsive | 冲动的 | hmm |
+| erupted | 爆发 | A roar of laughter erupted from the crowd. |
 
 ### ⭐ 常用
 

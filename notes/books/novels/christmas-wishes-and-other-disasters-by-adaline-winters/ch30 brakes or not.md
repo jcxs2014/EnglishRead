@@ -103,7 +103,7 @@ modified: "2026-12-12"
 
 **中文理解**：他说她整个月都在事事自己扛，让人抱她二十英尺算是安全的例外；她纠正不止二十英尺；他笑问要不要量一量。
 
-**为什么这样写**：他既体贴，又用她的较真反将一军：她连被抱的距离都要核对，正说明她有多抗拒“被照顾”。这句话是他少有的直接评价，把她的独立说成习惯而非necessity。
+**为什么这样写**：他既体贴，又用她的较真反将一军：她连被抱的距离都要核对，正说明她有多抗拒“被照顾”。这句话是他少有的直接评价，把她的独立说成习惯而非必要。
 
 **关键词**：entire month / everything yourself / safe exception / more than twenty feet / measure it
 
@@ -149,7 +149,7 @@ modified: "2026-12-12"
 
 > **原句 12:** "“Except I already know what I want.” Luke stilled. I raised my gaze to his face, taking in the green eyes that had been the subject of far too many inappropriate thoughts over the past few weeks. “I want you.”"
 
-**中文理解**：她说“可我已经知道我想要什么”；Luke 僵住；她抬眼看他，看见那双过去几周让她想过太多不合宜之事���绿眼睛，说“我想要你”。
+**中文理解**：她说“可我已经知道我想要什么”；Luke 僵住；她抬眼看他，看见那双过去几周让她想过太多不合宜之事的绿眼睛，说“我想要你”。
 
 **关键词**：already know what I want / stilled / green eyes / inappropriate thoughts / I want you
 
@@ -190,7 +190,7 @@ modified: "2026-12-12"
 | socks | 袜子 | I’m wearing socks. I’ll survive. |
 | radiator | 暖气片 | I glanced at the useless radiator. |
 | hallway | 走廊 | He laughed and carried me down the hallway. |
-| comforter | 厚被子 | He pulled the comforter over me and straightened. |
+| comforter | 厚被子 | Luke pulled the comforter over me and straightened. |
 
 ## 一句话总结
 冷房间里她一遍遍说服自己要保持距离，Luke 却把她抱回暖屋；她提议踩刹车，他答应得太快，反让她看清自己真正想要的是他。

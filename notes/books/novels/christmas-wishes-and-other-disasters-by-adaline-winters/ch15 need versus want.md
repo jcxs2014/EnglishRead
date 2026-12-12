@@ -69,7 +69,7 @@ modified: "2026-12-12"
 
 **关键词**：fell in love / blindness / paused her stalking / Love?
 
-**为什么这样写**：他把她“判断失误”重新命名为“恋爱”，这是本章的转折：她一直在骂自己蠢，他却说那是正常的。她的反问带着更大的慌乱，因为 if it was love, then she didn't fail at judging, she just loved someone who changed. 一个词就把她的自我审判改写成人的处境。
+**为什么这样写**：他把她“判断失误”重新命名为“恋爱”，这是本章的转折：她一直在骂自己蠢，他却说那是正常的。她的反问带着更大的慌乱，因为若那真是爱，她就没有“看错人”，只是爱过一个后来变样的人。 一个词就把她的自我审判改写成人的处境。
 
 **读者视角提示**：她的反问后面还有更大的问题：那她为什么并不心碎。
 
@@ -151,7 +151,7 @@ modified: "2026-12-12"
 
 **中文理解**：她的手指在他胸口蜷成拳，他抱着她，任她哭。没有什么聪明话能修补，也没有什么东西是他能造、能修、能复原的；于是他只做了一件事：留下。
 
-**关键词**：fingers curled into a fist / held her / nothing clever / build, repair / I stayed
+**关键词**：fingers curled into a fist / held her / wasn’t anything clever / build, repair / I stayed
 
 **为什么这样写**：对一个以“修东西”定义自己的人（房子、锅炉、门窗），承认“没东西可修”是一次自我超越；最后两句都只有几个词，停顿就是行动。这也是她被允许脆弱、他被允许无能的唯一一晚。
 

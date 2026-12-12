@@ -129,7 +129,7 @@ modified: "2026-12-12"
 
 **为什么这样写**：她的道歉没有辩解，这是她书中第一次真正认错；他的惊讶说明他原本准备了一场争执，结果一拳打在棉花上。最后那句俗语带着她的性格，不使这场道歉变成软弱。
 
-**关键词**：not your decision to make alone / You’re right / That’s it / agreeing with me / Don’t get used to it
+**关键词**：wasn’t your decision to make alone / You’re right / That’s it / agreeing with me / Don’t get used to it
 
 **读者视角提示**：她接着解释自己为何习惯一个人扛。
 

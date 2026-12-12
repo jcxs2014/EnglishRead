@@ -87,19 +87,7 @@ modified: "2026-12-12"
 
 ---
 
-> **原句 7:** "“She’s at it again,” Walter added. I raised a brow and glanced over my shoulder at the feathered gremlin. “Who exactly?” “The overlord.” He squawked after his little bomb-drop."
-
-**中文理解**：Walter 又补一句“她又来了”；她挑眉，回头看向那只“羽毛小妖精”，追问到底是谁，它丢下“霸主”这个炸弹，然后尖叫走开。
-
-**关键词**：She’s at it again / feathered gremlin / Who exactly / The overlord / squawked
-
-**为什么这样写**：上一章 Marjorie 才说过这是 Dot 的口头禅，现在鹦鹉给出一个更具体的称呼：overlord（霸主）。作者让一只鸟拥有最完整的线索，既是喜剧，也是悬疑的机制：真相由一个最不可靠的证人保管。gremlin 这个绰号也写出 Clara 对它的复杂感情。
-
-**读者视角提示**：这是全章第三条金线：储藏室、金色墨迹、霸主，全都指向同一个“她”。
-
----
-
-> **原句 8:** "The house creaked as the heating system kicked on, and I stared at the radiator for a minute, noticing the warm air. What in the Christmas spirit chaos was happening?"
+> **原句 7:** "The house creaked as the heating system kicked on, and I stared at the radiator for a minute, noticing the warm air. What in the Christmas spirit chaos was happening?"
 
 **中文理解**：供暖系统启动，房子吱呀一响；她盯着暖气片看了片刻，感到暖风吹来，心里想：这“圣诞精神”式的混乱到底怎么回事？
 
@@ -108,6 +96,18 @@ modified: "2026-12-12"
 **为什么这样写**：暖气忽然好了，而这栋房子的暖气此前一直毛病百出；她没有庆祝，只是盯着看，说明她已不再相信“正常”。作者把她一贯的挖苦口吻（“这圣诞精神式的混乱”）放在一句真正的疑问里，幽默和不安同时出现。
 
 **读者视角提示**：这栋房子可能正在“帮忙”，而她对此还没有立场。
+
+---
+
+> **原句 8:** "“She’s at it again,” Walter added. I raised a brow and glanced over my shoulder at the feathered gremlin. “Who exactly?” “The overlord.” He squawked after his little bomb-drop."
+
+**中文理解**：Walter 又补一句“她又来了”；她挑眉，回头看向那只“羽毛小妖精”，追问到底是谁，它丢下“霸主”这个炸弹，然后尖叫走开。
+
+**关键词**：She’s at it again / feathered gremlin / Who exactly / The overlord / squawked
+
+**为什么这样写**：第十一章里 Marjorie 才说过这是 Dot 的口头禅，现在鹦鹉给出一个更具体的称呼：overlord（霸主）。作者让一只鸟拥有最完整的线索，既是喜剧，也是悬疑的机制：真相由一个最不可靠的证人保管。gremlin 这个绰号也写出 Clara 对它的复杂感情。
+
+**读者视角提示**：这是全章第三条金线：储藏室、金色墨迹、霸主，全都指向同一个“她”。
 
 ---
 
@@ -154,7 +154,7 @@ modified: "2026-12-12"
 | pantry | 食品储藏间 | “Pantry’s different. No more junk food.” |
 | pinecones | 松果 | a cinnamon smell oozing from the pinecones dotted through it. |
 | reindeer | 驯鹿 | shifting a reindeer slightly to the left. |
-| fuzzy | 毛茸茸的 | I ran my fingers over the fake, fluffy snow |
+| fluffy | 蓬松的、毛茸茸的 | I ran my fingers over the fake, fluffy snow, a cinnamon smell oozing from the pinecones dotted through it. |
 
 ## 一句话总结
 雪后的 Hollywick 让 Clara 第一次希望这里真是家；晚上的情侣奥运会令人头疼，而旧心愿清单上一个被金色墨水划掉的愿望和 Walter 的“霸主”一词，让这栋房子的谜又深了一层。

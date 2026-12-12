@@ -127,7 +127,7 @@ modified: "2026-12-12"
 
 **中文理解**：他爱过祖母：在他人生不顺时，她给了他一处归属，从没让他觉得自己是闯入者。现在，Clara 站在她的厨房里，和 Marjorie 说笑，而 Walter 正打算偷自助餐台上的一块奶酪。
 
-**关键词**：loved that woman / place to belong / not intruding / Clara standing in her kitchen / laughing
+**关键词**：loved that woman / place to belong / was intruding / Clara standing in her kitchen / laughing
 
 **为什么这样写**：前半是悼词，后半是现场，两者之间只隔一个 Now，说明“归属”被传下去了：从 Dot 传给了 Clara，也传给了他自己。偷奶酪的鹦鹉把气氛拉回生活，避免这段变成煽情。
 

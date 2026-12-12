@@ -79,9 +79,9 @@ modified: "2026-12-12"
 
 **中文理解**：他说她当时还有整个人生在前面，而且为此兴奋；他不想成为那个让她因为想离开这个小镇而内疚的人。
 
-**关键词**：whole life ahead / excited / not going to be the guy / guilty / something beyond this town
+**关键词**：whole life ahead / excited / wasn’t going to be the guy / guilty / something beyond this town
 
-**为什么这样写**：这和第一章祖母的“放手”安排是同一个逻辑：爱一个人，就是不要用自己的需要绑住她。他说得平静，但这一句话解释了他十年的沉默，也让 Clara 的心结松开。
+**为什么这样写**：这和第二章祖母的“放手”安排是同一个逻辑：爱一个人，就是不要用自己的需要绑住她。他说得平静，但这一句话解释了他十年的沉默，也让 Clara 的心结松开。
 
 **读者视角提示**：她的回应是“你本来可以只请我跳一支舞”，他道歉。
 
@@ -176,7 +176,6 @@ modified: "2026-12-12"
 |---|---|---|
 | tinsel | 金属丝彩条 | I examined a particularly interesting piece of tinsel above her head. |
 | congestion | 拥堵 | Terrible congestion |
-| bottle | 压抑、憋着 | Further proof that you might want to actually say something instead of bottling it up. |
 | cha-cha | 恰恰舞 | watching Frank Miller attempt the cha-cha. |
 | shawl | 披肩 | I helped Marjorie retrieve her shawl. |
 | gazebo | 凉亭 | I could make out the familiar shape of the gazebo. |

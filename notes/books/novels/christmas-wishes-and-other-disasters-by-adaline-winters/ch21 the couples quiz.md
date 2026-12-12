@@ -190,8 +190,8 @@ modified: "2026-12-12"
 | cooed | 轻声细语地说 | Marjorie Henderson cooed from the front row. |
 | scribbled | 潦草地写 | Luke scribbled his answer. |
 | gracious | 有风度、宽厚的 | I’m being gracious. |
-| dignity | 尊严、体面 | I accepted mine with the dignity of an Olympic champion. |
-| withered | 蔫了、萎缩 | I stared at him, then at the golden nutcracker in my hand. |
+
+| letterhead | 信头、印有抬头的信纸 | I looked down at the letterhead, at Nate’s name printed beneath the words our client, and pressed my thumbnail into the edge of the paper. |
 
 ### ⭐ 常用
 

@@ -187,7 +187,7 @@ modified: "2026-12-12"
 |---|---|---|
 | parcel | 包裹 | Wasn’t that the delivery driver bringing your parcel? |
 | porch | 门廊 | I remember her chasing an insurance salesman off the porch with a wooden spoon. |
-| suitcase | 行李箱 | He grabbed his suitcase |
+| suitcase | 行李箱 | Nate scoffed and grabbed the handle of his suitcase. |
 | stairs | 楼梯 | As Nate dislodged his foot, Walter flew past the stairs |
 | fist | 拳头 | Luke still held his fist clenched tight |
 | wall | 墙壁 | Nate stumbled, barely correcting himself before he smashed into the wall. |

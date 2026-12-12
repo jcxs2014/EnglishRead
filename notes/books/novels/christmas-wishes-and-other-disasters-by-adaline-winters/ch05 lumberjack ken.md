@@ -153,8 +153,8 @@ modified: "2026-12-12"
 | conveyor | （超市收银台的）传送带 | Luke began to unload the food onto the conveyor. |
 | carton | 一盒、一纸盒 | Luke grabbed two cartons of eggs. |
 | beamed | 笑逐颜开 | She beamed. “Well, hey there, stranger.” |
-| hefty | 大量的、可观的 | I eat a hearty breakfast. |
-| staredown | 对视不放的僵持 | We had a stare-off, then he whipped out his wallet and waved his card over the machine before I could protest. |
+| hearty | 丰盛的、大量的 | I eat a hearty breakfast. What can I say? |
+| stare-off | 对视不放的僵持 | We had a stare-off, then he whipped out his wallet and waved his card over the machine before I could protest. |
 
 ## 一句话总结
 去超市买菜的半天里，Luke 用镇上的一件件实物证明祖母还在，又悄悄买下她少年时爱吃的东西；她第一次觉得被看见也许不坏，而他抢着替她报名了圣诞橱窗比赛。

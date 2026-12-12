@@ -141,7 +141,7 @@ modified: "2026-12-12"
 |---|---|---|
 | ingrained | 根深蒂固、深入肌理的 | Christmas traditions were ingrained in the fabric of Hollywick |
 | burgundy | 深酒红色 | This one was different, written in burgundy ink and two types of handwriting. |
-| provocation | 刺激、挑衅 | I pulled out a shoebox next, hoping to find something less provoking. |
+| fountain pen | 钢笔 | Twelve items dated eighteen years ago were listed using my gran’s signature fountain pen. |
 | malice | 恶意 | There was never any malice. |
 | naïve | 天真的、不谙世事的 | I was naïve and a dreamer back then. |
 | manifesting | 显化（把愿望想成现实） | We chose six each and sent them out into the universe, manifesting before it became a buzzword. |

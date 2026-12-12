@@ -179,7 +179,7 @@ modified: "2026-12-12"
 | secure | 锁好、确保牢固 | making sure the door was secure before heading back to Hawthorn House. |
 | polished | 打磨光亮的 | staring at the polished wood. |
 | resistance | 阻力 | The handle moved when I tested it, and the door opened without resistance. |
-| impatient | 不耐烦的 | hmm |
+| stubborn | 倔强的 | My beautiful, stubborn Clara had given me her grandmother’s home, and then she’d left. |
 
 ### ⭐ 常用
 

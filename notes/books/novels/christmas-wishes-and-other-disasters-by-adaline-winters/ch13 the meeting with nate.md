@@ -111,19 +111,7 @@ modified: "2026-12-12"
 
 ---
 
-> **原句 9:** "Nate leaned over the table. “If that’s the case, then leave, and you forfeit your half to her.” “And leave you to come in and take command of a house that’s not yours?” I answered. I kept my words calm and relaxed. The more riled up he got, the more chilled I became."
-
-**中文理解**：Nate 俯身越过桌面说：若真是如此，那你就退出，把你那一半让给她；Luke 回答：好让你进来接管一栋不属于你的房子吗？他语气平静放松：对方越躁，他越冷。
-
-**关键词**：forfeit your half / take command / not yours / calm and relaxed / more chilled
-
-**为什么这样写**：Nate 的建议看似替 Clara 着想，其实是想把 Luke 挤出去，好让他自己进来；Luke 的反问一语双关：房子不属于 Nate，而 Nate 却想“指挥”它。最后一句写他的战术：不是提高嗓门，而是降温，这是他在小镇多年对人的经验。
-
-**读者视角提示**：他把沉着当武器，下一句就转向 Dot 为什么信任他。
-
----
-
-> **原句 10:** "“Because Dot trusted me.” “With her house?” he snapped. “No, with her granddaughter.” Clara sucked in a breath and swung her head toward me."
+> **原句 9:** "“Because Dot trusted me.” “With her house?” he snapped. “No, with her granddaughter.” Clara sucked in a breath and swung her head toward me."
 
 **中文理解**：他说 Dot 信任自己；Nate 逼问：信任你管她的房子？他答：不，信任我照料她的孙女；Clara 倒吸一口气，转头看他。
 
@@ -132,6 +120,18 @@ modified: "2026-12-12"
 **为什么这样写**：这是 Luke 全章最越界、也最坦白的一句：他在法律场合、在 Nate 面前，把信任的对象从财产换成她本人。她的反应不是赞同也不是反驳，而是猛地吸气、转头，说明这句话对她是意外的冲击；作者不写她的想法，只写身体，留到后面的章节处理。
 
 **读者视角提示**：Nate 马上用这句话反过来做文章。
+
+---
+
+> **原句 10:** "Nate leaned over the table. “If that’s the case, then leave, and you forfeit your half to her.” “And leave you to come in and take command of a house that’s not yours?” I answered. I kept my words calm and relaxed. The more riled up he got, the more chilled I became."
+
+**中文理解**：Nate 俯身越过桌面说：若真是如此，那你就退出，把你那一半让给她；Luke 回答：好让你进来接管一栋不属于你的房子吗？他语气平静放松：对方越躁，他越冷。
+
+**关键词**：forfeit your half / take command / not yours / calm and relaxed / more chilled
+
+**为什么这样写**：Nate 的建议看似替 Clara 着想，其实是想把 Luke 挤出去，好让他自己进来；Luke 的反问一语双关：房子不属于 Nate，而 Nate 却想“指挥”它。最后一句写他的战术：不是提高嗓门，而是降温，这是他在小镇多年对人的经验。
+
+**读者视角提示**：他把沉着当武器，下一句就转向 Dot 为什么信任他。
 
 ---
 

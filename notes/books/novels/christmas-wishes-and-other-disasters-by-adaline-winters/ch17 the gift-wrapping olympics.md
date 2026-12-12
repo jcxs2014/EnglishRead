@@ -79,7 +79,7 @@ modified: "2026-12-12"
 
 **中文理解**：那姑且算是一座奖杯：有人把一只塑料驯鹿喷成金色，钉在木座上，脖子上系了红丝带；一只角明显比另一只短，两只眼睛还朝着完全不同的方向。
 
-**关键词**：a trophy. Technically / spray-painted / plastic reindeer / shorter antler / different directions
+**关键词**：a trophy. Technically / spray-painted / plastic reindeer / noticeably shorter / different directions
 
 **为什么这样写**：Technically 单独成句，是整段的判词：它勉强算奖杯。三个具体缺陷（短角、斜眼、塑料）连在一起，把“荣誉”写成了笑话，也正因为丑，后面她“非要赢它”才有喜感。
 

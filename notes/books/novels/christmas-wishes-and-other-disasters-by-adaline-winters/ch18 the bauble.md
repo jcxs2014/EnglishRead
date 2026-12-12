@@ -79,7 +79,7 @@ modified: "2026-12-12"
 
 **中文理解**：Walter 飞进来落在 Dot 的椅子背上，大叫“热腾腾的屁股！热屁股！”Clara 哼笑出声，把杯子递给他，解释说那不是屁股，是热可可，只是这鸟似乎认为只有屁股才会“热”。
 
-**关键词**：Hot, steaming ass / landed on the back / snorted out a laugh / hot chocolate / only thinks asses can be hot
+**关键词**：Hot, steaming ass / landing on the back / snorted out a laugh / hot chocolate / only thinks asses can be hot
 
 **为什么这样写**：这只鸟总能打断最要紧的时刻，而它的脏话恰好来自这个镇最体面的老太太们。作者让 Clara 主动解释、还替鸟辩护，说明她已经把这里当日常了；笑是本章的主调，也替两人遮住了刚才的靠近。
 
