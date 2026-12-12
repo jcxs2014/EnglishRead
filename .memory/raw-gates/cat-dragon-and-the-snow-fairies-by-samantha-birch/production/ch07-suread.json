@@ -1,0 +1,223 @@
+{
+ "book": "cat-dragon-and-the-snow-fairies-by-samantha-birch",
+ "chapter": "ch07",
+ "text": "notes/books/novels/cat-dragon-and-the-snow-fairies-by-samantha-birch/text/ch07_chapter_6.txt",
+ "facts": [
+  {
+   "fact": "Aloysia 和 Lán 背包下楼，原以为能登上去 Sorcellia 的船，却被告知当天不能登船",
+   "anchor": "Aloysia and Lán came down from their rooms the next day with their packs shouldered and ready, only to be told they couldn’t board that day’s boat to Sorcellia",
+   "start": 52,
+   "end": 211
+  },
+  {
+   "fact": "Sorcellian Council 要求有在当地常住的人书面负责雪精灵鸟",
+   "anchor": "The Sorcellian Council requires that you have someone resident in the country to take written responsibility for the snow fairies",
+   "start": 216,
+   "end": 345
+  },
+  {
+   "fact": "Aloysia 提议把鸟托给 faunaura 庇护所",
+   "anchor": "‘What about one of the sanctuaries?’ Aloysia suggested",
+   "start": 622,
+   "end": 676
+  },
+  {
+   "fact": "Lán 说庇护所正忙着准备迎接 faunaura 回来，鸟无人理会",
+   "anchor": "They’re all busy preparing for the return of their faunaura. The snow fairies wouldn’t get a second thought",
+   "start": 825,
+   "end": 932
+  },
+  {
+   "fact": "Lán 说最好找一位非魔法者，因为他们在 Sorcellia 照料魔法动物要交年检、雇主执照才保得住",
+   "anchor": "Someone non-magical would be best",
+   "start": 984,
+   "end": 1017
+  },
+  {
+   "fact": "写信求情的消息接连被拒",
+   "anchor": "Refusals streamed in",
+   "start": 2191,
+   "end": 2211
+  },
+  {
+   "fact": "她的施法订单跌至历史最低",
+   "anchor": "spell orders were at an all-time low",
+   "start": 2267,
+   "end": 2303
+  },
+  {
+   "fact": "流言说入室案由不属于此地的鸟造成",
+   "anchor": "Rumour had spread that the recent rash of break-ins had been caused by birds who didn’t belong here",
+   "start": 2305,
+   "end": 2404
+  },
+  {
+   "fact": "她成了「把山谷第一个守护者弄倒的女巫」",
+   "anchor": "the same witch who had brought down the valley’s first Guardian",
+   "start": 2448,
+   "end": 2511
+  },
+  {
+   "fact": "她躲进图书馆角落",
+   "anchor": "Aloysia holed up in a corner of the library",
+   "start": 2683,
+   "end": 2726
+  },
+  {
+   "fact": "她翻所有书找双尾的解释",
+   "anchor": "for any hint at an explanation for her cat dragon’s twin tails",
+   "start": 2803,
+   "end": 2865
+  },
+  {
+   "fact": "她被 Ivy 叫去厨房的长低房间",
+   "anchor": "Aloysia rushed blearily into the long, low room",
+   "start": 3195,
+   "end": 3242
+  },
+  {
+   "fact": "Shikha 在厨房熬蘑菇汤，说本来该是 Sorcellian leafhopper 汤，是鸟的最爱",
+   "anchor": "‘It’s just a little mushroom soup! It would’ve been Sorcellian leafhopper soup, of course – they’re their favourites",
+   "start": 3894,
+   "end": 4010
+  },
+  {
+   "fact": "Shikha 说 Aloysia 要是懂喂鸟，鸟就不会随地拉绿色小粒",
+   "anchor": "If you did, they wouldn’t be pooping grassy little nuggets!",
+   "start": 4413,
+   "end": 4472
+  },
+  {
+   "fact": "她指着台子上刚从信筒里取出的、卷边的信",
+   "anchor": "It was still curled at one end where it had been recently removed from a message canister",
+   "start": 4766,
+   "end": 4855
+  },
+  {
+   "fact": "信上说雪精灵鸟正适合加入他们自然保护区，本地鸟群近月数量下降",
+   "anchor": "The snow fairies will be a perfect addition to our nature reserve, where our own flock’s numbers have fallen in recent months",
+   "start": 5147,
+   "end": 5272
+  },
+  {
+   "fact": "教授说 31 号前恭候，而他 Sinemagia 期间要回乡",
+   "anchor": "I humbly look forward to receiving you by the 31st, after which I will be travelling to visit family for the Sinemagia season",
+   "start": 5276,
+   "end": 5401
+  },
+  {
+   "fact": "来信人是 Sage City Nature Reserve 的 Haruki Takanashi 教授",
+   "anchor": "Professor Haruki Takanashi Sage City Nature Reserve",
+   "start": 5409,
+   "end": 5462
+  },
+  {
+   "fact": "赶船时港务女主人逼她把鸟一只只取出、逐条绑纸签",
+   "anchor": "What was wrong was that they were going to miss the boat. What was wrong was that the harbourmistress had made her take the snow fairies out of her pack",
+   "start": 6010,
+   "end": 6162
+  },
+  {
+   "fact": "船帆由星光织成，蓝黑底洒银斑",
+   "anchor": "The ship’s sails were made of starlight: midnight blue-black scattered with flecks of silver",
+   "start": 7339,
+   "end": 7431
+  },
+  {
+   "fact": "船头红白双鹤两侧，有两条活物蜿蜒拖船入港",
+   "anchor": "Flanking the cranes, two living, breathing creatures moved sinuously through the water",
+   "start": 7776,
+   "end": 7862
+  },
+  {
+   "fact": "两条海龙被魔法缚在船上",
+   "anchor": "They must have been tethered by magic to the great ship",
+   "start": 7864,
+   "end": 7919
+  },
+  {
+   "fact": "那是海龙",
+   "anchor": "Sea dragons",
+   "start": 7975,
+   "end": 7986
+  },
+  {
+   "fact": "Shikha 说它们是 Eastern White Hydra，又名 oyster dragons（牡蛎龙）",
+   "anchor": "‘Eastern White Hydrakes!’ Shikha laughed as the salty spray",
+   "start": 8795,
+   "end": 8854
+  },
+  {
+   "fact": "它们只在 Sorcellia 有",
+   "anchor": "‘Found only in Sorcellia.’",
+   "start": 9047,
+   "end": 9073
+  },
+  {
+   "fact": "它们在岛出现之前就存在了",
+   "anchor": "These guys were around long before the island appeared",
+   "start": 9190,
+   "end": 9244
+  },
+  {
+   "fact": "她在船肚子里看见第一只 faunaura",
+   "anchor": "Aloysia saw her first faunaura in the bowels of the ship",
+   "start": 9954,
+   "end": 10010
+  },
+  {
+   "fact": "门上木牌刻着一个熟睡的人像，头顶有一朵云",
+   "anchor": "It was engraved with the image of a sleeping figure. To begin with",
+   "start": 10296,
+   "end": 10362
+  },
+  {
+   "fact": "有东西从关着的红门穿入",
+   "anchor": "something slipped through one of the doors in front of them",
+   "start": 10109,
+   "end": 10168
+  },
+  {
+   "fact": "Lán 说它以想法、梦为食",
+   "anchor": "It feeds on … ideas? Dreams?",
+   "start": 11392,
+   "end": 11420
+  },
+  {
+   "fact": "Shikha 澄清：Sorcellia 的孩子造它们来吃噩梦",
+   "anchor": "The children of Sorcellia created them to eat nightmares",
+   "start": 11726,
+   "end": 11782
+  },
+  {
+   "fact": "灵牌像是迎客信物，没有它 phanteater 进不了房",
+   "anchor": "That looks like a welcoming token. The phanteater won’t be able to get in without it",
+   "start": 14057,
+   "end": 14141
+  },
+  {
+   "fact": "Hollis 问难道该信任这玩意儿保护她",
+   "anchor": "So I’m supposed to just trust this thing’s magic to keep you safe?",
+   "start": 14199,
+   "end": 14265
+  },
+  {
+   "fact": "她的背包从椅子上跳起、落地又弹",
+   "anchor": "Her backpack leapt off the chair, hit the floor, bounced and bounced again",
+   "start": 15400,
+   "end": 15474
+  },
+  {
+   "fact": "Aldysia 说背包以前没装过二十三只鸟",
+   "anchor": "‘But it hasn’t had twenty-three birds in it before.’",
+   "start": 16005,
+   "end": 16057
+  },
+  {
+   "fact": "他们决定去甲板看看鸟飞不飞",
+   "anchor": "Let’s find out.",
+   "start": 16651,
+   "end": 16666
+  }
+ ]
+}
