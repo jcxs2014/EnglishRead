@@ -1,0 +1,49 @@
+{
+ "book": "the-coldest-war-by-m-p-woodward",
+ "chapter": "ch23",
+ "text": "notes/books/novels/the-coldest-war-by-m-p-woodward/text/ch23_chapter_21.txt",
+ "facts": [
+  {
+   "fact": "12月10日0132，Holloway 在 USS Virginia 舱室里整理铺位，军校养成的习惯二十年没变：床单拉紧、蓝盖折下、枕头拍到边角如刀刃。",
+   "anchor": "a squared-away rack was the mark of a squared-away midshipman. Two decades on, in the shoebox that served as his stateroom, he still tightened the sheets, folded down the ribbed light blue cover, and fluffed the pillows until the corners were knife-sharp.",
+   "start": 153,
+   "end": 408
+  },
+  {
+   "fact": "部署拖过计划时长，食物靠配给；还剩三板鸡蛋、每板三十六个，但要敲开五个才能找到一个没烂的。",
+   "anchor": "there remained three flats of eggs at thirty-six eggs per flat. But every skipper knew you had to crack open five to find one that hadn’t yet rotted.",
+   "start": 1741,
+   "end": 1890
+  },
+  {
+   "fact": "半夜声呐发现低频段奇怪信号，Holloway 戴耳机听到咚咚声接一声轻啸，与屏幕尖峰严丝合缝。",
+   "anchor": "In the muffled hush, he heard a sequence of thumps followed by a faint squeak—each perfectly matching a spike on the screen.",
+   "start": 3957,
+   "end": 4081
+  },
+  {
+   "fact": "Gaines 判断：三百英里外的信号经怪异波导传来，那个方位是多年冰，船不可能在那里。",
+   "anchor": "Three hundred miles or more—caught through a freak wave pattern. And on that bearing, we’re talking multiyear pack ice. Can’t be a ship.",
+   "start": 4281,
+   "end": 4417
+  },
+  {
+   "fact": "大屏叠上地形，声源点在 Mendeleev Ridge——向南伸向 Laptev Sea 的海底山链，SUBLANT 说那里有地震、构造移位、可能火山。",
+   "anchor": "an undersea mountain chain extending south toward the Laptev Sea.",
+   "start": 5002,
+   "end": 5067
+  },
+  {
+   "fact": "电脑判不出，Holloway 听完说人耳朵能认出这是机械声，不是地质声。",
+   "anchor": "Our million-dollar analytical system is clueless. But our dumb human ears can recognize the sound of machinery.",
+   "start": 5335,
+   "end": 5446
+  },
+  {
+   "fact": "决定脱离接触找冰缝、升桅杆发报，把准确位置报上去，看 Master Six 是否继续朝声源去。",
+   "anchor": "We break contact again, find a lead in the ice so we don’t make noise, and get the mast up for a transmission.",
+   "start": 5536,
+   "end": 5646
+  }
+ ]
+}
