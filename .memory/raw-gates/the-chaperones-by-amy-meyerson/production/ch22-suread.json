@@ -1,0 +1,43 @@
+{
+ "book": "the-chaperones-by-amy-meyerson",
+ "chapter": "ch22",
+ "text": "notes/books/mystery-thriller/the-chaperones-by-amy-meyerson/text/ch22_chapter_five_friday_afternoon_2_54_p_m_e.txt",
+ "facts": [
+  {
+   "fact": "Yoo-Jin 拿着夹板念名单，把众人分成六人一组",
+   "anchor": "Yoo-Jin reads names from her clipboard, separating us into six-person groups",
+   "start": 102,
+   "end": 178
+  },
+  {
+   "fact": "最后一组是叙述者与 Javi、Charles 与 Lei、Dave 与 Lily，共六人",
+   "anchor": "The last group. Me and Javi. Charles and Lei. And Dave and Lily",
+   "start": 1020,
+   "end": 1083
+  },
+  {
+   "fact": "叙述者对 Lily 的恼怒冒出把她扔进冷海的念头",
+   "anchor": "I want to throw her into the cold ocean",
+   "start": 2034,
+   "end": 2073
+  },
+  {
+   "fact": "叙述者划桨带起的水把 Lily 浇透",
+   "anchor": "My oar cuts through the surface, pulling up water that soaks Lily",
+   "start": 5900,
+   "end": 5965
+  },
+  {
+   "fact": "Charles 查看带同心纹的陌生皮物后把它扔回海里",
+   "anchor": "Charles inspects the strange skin, its concentric rings like lifelines on a tree, then tosses it back into the sea",
+   "start": 9210,
+   "end": 9324
+  },
+  {
+   "fact": "结尾叙述者意识到自己只是选错了朋友",
+   "anchor": "I simply chose the wrong friend",
+   "start": 9796,
+   "end": 9827
+  }
+ ]
+}
