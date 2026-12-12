@@ -1,0 +1,55 @@
+{
+ "book": "call-the-shots-by-isabella-bassett",
+ "chapter": "ch01",
+ "text": "notes/books/novels/call-the-shots-by-isabella-bassett/text/ch01_chapter_1.txt",
+ "facts": [
+  {
+   "fact": "叙事者是厄普顿夫人（Lady Upton，名 Lavinia）；Mrs. Caruthers 死后，村里各委员会的活都落到她这个庄园女主人头上。",
+   "anchor": "which, as I was married to Lord Upton, was unfortunately me.",
+   "start": 2001,
+   "end": 2061
+  },
+  {
+   "fact": "丈夫 John（Lord Upton）正与 Sir Anselm Peveril 在地界上「打界」——用土地测量图、军械测量地图和测链代替树枝，互相盯着对方有没越界。",
+   "anchor": "Instead of undertaking the ceremonial beating of the land with a twig to mark the boundary of the estate, each man was positioned at the frontier with a copy of his land survey",
+   "start": 4560,
+   "end": 4736
+  },
+  {
+   "fact": "茶会上 Miss Garner 压低声音反对：不能相信你竟雇了 Miss Daley 当秘书（她刚回屋拿开衫）。",
+   "anchor": "“I cannot believe that you have engaged Miss Daley as your secretary,” Miss Garner said",
+   "start": 5106,
+   "end": 5193
+  },
+  {
+   "fact": "叙述者为丈夫辩护：John 唯一的真爱是书房里那具埃及木乃伊棺（据说是大英博物馆「不幸木乃伊」的姐妹）。",
+   "anchor": "He had only one true love, and she was sitting in an Egyptian mummy casket in his study",
+   "start": 8481,
+   "end": 8568
+  },
+  {
+   "fact": "Miss Ogden 一眼看穿真正用意：把 Miss Daley 放在家里，好让她与 Lady Upton 的儿子 Richard 自然遇上。",
+   "anchor": "By having Miss Daley at home, she is bound to cross paths with Lady Upton’s son, Richard, quite naturally.",
+   "start": 10093,
+   "end": 10199
+  },
+  {
+   "fact": "叙述者自认的择媳计划：Richard 完全不会自己找合适的妻子，还带回过一个矫揉造作的姑娘，于是她决定出手。",
+   "anchor": "The preceding weeks had proven to me that Richard was absolutely incapable of finding himself a suitable wife.",
+   "start": 10657,
+   "end": 10767
+  },
+  {
+   "fact": "远处一声枪响后，Miss Hopkins 脱口而出普希金《叶甫盖尼·奥涅金》的诗句：两位朋友将在晨光中、在张开的坟墓上方决斗。",
+   "anchor": "“The two friends with morning’s light, above the yawning grave would fight,” said Miss Hopkins",
+   "start": 12459,
+   "end": 12553
+  },
+  {
+   "fact": "Lady Peveril 解释这句引文的出处与含义（决斗），随即惊慌：怕两位「打界」的爵士中有人带了枪。",
+   "anchor": "“Two friends settle an argument with a duel.”",
+   "start": 13224,
+   "end": 13269
+  }
+ ]
+}
