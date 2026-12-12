@@ -1,0 +1,49 @@
+{
+ "book": "cat-dragon-and-the-snow-fairies-by-samantha-birch",
+ "chapter": "ch08",
+ "text": "notes/books/novels/cat-dragon-and-the-snow-fairies-by-samantha-birch/text/ch08_chapter_7.txt",
+ "facts": [
+  {
+   "fact": "Hollis 从 Aloysia 身后抱住她的腰，阻止她的背包把她带离地面。",
+   "anchor": "Hollis’s arms wrapped around her middle from behind",
+   "start": 368,
+   "end": 419
+  },
+  {
+   "fact": "水手查看 passenger manifest 后指出清单上写有 twenty-three snow fairies，并问 Aloysia 确认那些 fat, white birds 就是 snow fairies。",
+   "anchor": "twenty-three snow fairies? They’re the fat, white birds, correct?",
+   "start": 3473,
+   "end": 3538
+  },
+  {
+   "fact": "一名男子向 Aloysia 和 Hollis 自报姓名是 Captain Michishita。",
+   "anchor": "Then I am Captain Michishita",
+   "start": 7035,
+   "end": 7063
+  },
+  {
+   "fact": "Lán 是唯一被允许带着 cat dragon 上甲板的人，Língguī 是 Lán 的 guide cat dragon。",
+   "anchor": "she was the only person who’d been allowed on deck with her cat dragon",
+   "start": 5714,
+   "end": 5784
+  },
+  {
+   "fact": "Lán 的魔杖首先命中一只 snow fairy 身上的 tag，使那只鸟被 tag 卡住停在空中。",
+   "anchor": "Lán’s wand was the first to find its target",
+   "start": 11429,
+   "end": 11472
+  },
+  {
+   "fact": "Littlewick 从 Shikha 的 pack 里叼出一只装有 Shikha 的 mushroom soup 的thin metal flask，并递给 Shikha。",
+   "anchor": "a thin metal flask of Shikha’s mushroom soup in his jaws",
+   "start": 13416,
+   "end": 13472
+  },
+  {
+   "fact": "Aloysia 点数后确认重新抓回的 snow fairies 总数达到 twenty-three 只。",
+   "anchor": "Aloysia’s headcount reached the full twenty-three",
+   "start": 16221,
+   "end": 16270
+  }
+ ]
+}

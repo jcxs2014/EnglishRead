@@ -89,7 +89,7 @@ modified: "2026-12-12"
 **中文理解**：包一开，一只圆白羽球欢叫着射出，它逃出了笼子—— watch  eventually 给的笼栏到底还是不够窄。
 **关键词**：fully opened it、ball of feathers、escaped its cage、narrow enough
 **为什么这样写**：开包瞬间把前面藏包的紧张一次性放掉：第一只鸟带头冲出，笼栏的空隙成了笑料也是伏笔。作者不写它飞多高，只写它先逃出来，读者就知道后面全群会跟上。
-**读者视角提示**：这句回收了上一章“九成绒羽能挤缝”的说法。
+**读者视角提示**：这句回收了 ch05 里 Kingyosō 说的「九成绒羽、能挤过缝隙」。
 
 > **原句 12:** "Catching up to each other, the snow fairies formed a flock in the shape of an arrowhead, and moved together in perfect synchronisation, rippling higher and higher. Aloysia looked sharply at Shikha. She was still playing the waldhorn, but the look on her face was one of panic."
 
@@ -110,7 +110,7 @@ modified: "2026-12-12"
 **中文理解**：Littlewick 从 Shikha 包里钻出，嘴里叼着蘑菇汤的薄金属壶；它先拖另一只容器，结果容器爆了，浑身滴着棕色汤渣。
 **关键词**：struggling out of the pack、metal flask、brown sludge
 **为什么这样写**：Littlewick 的出场把局面从“抓鸟”变成“喂鸟”。它浑身汤渣的滑稽样子说明它干了不止一次，作者用 dripping with brown sludge 把它的努力写在身上。下一段它再叼碗来，读者就知道它想干什么了。
-**读者视角提示**：这只猫龙在这一章不是被藏的宠物，而是唯一能搬运鸟食的帮手。
+**读者视角提示**：这只猫龙在这一章不是被藏的宠物，而是能搬运鸟食的帮手。
 
 > **原句 15:** "As Aloysia reached him, she saw that Littlewick’s dripping brown fur was beginning to return to orange. The bird was licking him clean. One by one, the rest of the flock noticed that they were missing out on the meal. They waddled over to Littlewick, their downy white bodies bobbing from side to side on their tiny legs, and joined in the communal cleaning."
 
