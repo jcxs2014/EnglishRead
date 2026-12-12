@@ -69,19 +69,19 @@ modified: "2026-12-12"
 **为什么这样写**：less steep 与 yet more 并置，路变缓但仍要走；chatter 的内容随后被 not all around them 拆穿，句末落到 oxen 的页面上，无关信息因此有具体落点。
 **读者视角提示**：本块的 he 没有点名，不要替聊天的人补上姓名；原文只写所说的东西不在周围，没有在本块写明他是否故意说错。
 
-> **原句 9:** "‘Sometimes I can’t believe this is real life,’ he said, in an undertone, and with a sincerity that caught her off guard. She felt her heart quiver like a frightened bird. I know what you mean."
-
-**中文理解**：他用 undertone 说 Sometimes I can’t believe this is real life，那份 sincerity 让她 caught off guard；她的心 quiver 得像 frightened bird；随后的话是 I know what you mean。
-**关键词**：Sometimes I can’t believe、in an undertone、caught her off guard、heart quiver like a frightened bird、I know what you mean
-**为什么这样写**：原话先完整出现，sincerity 紧跟着落到听者身上，heart quiver 的比喻随后把反应写成身体动作，短句收尾把回应压得很短。
-**读者视角提示**：本块 he 与 she 都没有点名，不要替两人补上姓名；本块也没有写这段话之前发生了什么动作，不要在本块先补前因。
-
-> **原句 10:** "She looked down at a small wooden carving. It was roughly the size of a large pebble. He had whittled it into a familiar shape: a cat dragon with two tails."
+> **原句 9:** "She looked down at a small wooden carving. It was roughly the size of a large pebble. He had whittled it into a familiar shape: a cat dragon with two tails."
 
 **中文理解**：她低头看一件 small wooden carving，它 roughly 是 large pebble 的大小；他把 carving whittled 成 familiar shape，也就是长着 two tails 的 cat dragon。
 **关键词**：small wooden carving、roughly the size of、whittled it into a familiar shape、a cat dragon with two tails
 **为什么这样写**：大小先写清，形状随后才落到 familiar shape，two tails 的数量压在末尾；读者先量出物件大小，再看清它刻成了什么。
 **读者视角提示**：本块 She 与 He 都没有点名，不要替两人补上姓名；familiar 只说明形状熟悉，本块没有写熟悉者是谁。
+
+> **原句 10:** "‘Sometimes I can’t believe this is real life,’ he said, in an undertone, and with a sincerity that caught her off guard. She felt her heart quiver like a frightened bird. I know what you mean."
+
+**中文理解**：他用 undertone 说 Sometimes I can’t believe this is real life，那份 sincerity 让她 caught off guard；她的心 quiver 得像 frightened bird；随后的话是 I know what you mean。
+**关键词**：Sometimes I can’t believe、in an undertone、caught her off guard、heart quiver like a frightened bird、I know what you mean
+**为什么这样写**：原话先完整出现，sincerity 紧跟着落到听者身上，heart quiver 的比喻随后把反应写成身体动作，短句收尾把回应压得很短。
+**读者视角提示**：本块 he 与 she 都没有点名，不要替两人补上姓名；本块也没有写这段话之前发生了什么动作，不要在本块先补前因。
 
 > **原句 11:** "They haven’t heard the excitement in your voice when you wake them up to tell them a new fact you just read about quintpetals. Or seen how you take care of sick plants by singing to them until they decide it would be better for their hearing if they got well immediately."
 

@@ -42,33 +42,33 @@ modified: "2026-12-12"
 **为什么这样写**：叙事者用两个短句把 Kelile 排除在理解之外：他不是、他父母也不是。Try as he might 给了他一分尊重，随即用 couldn’t truly 收回。最后一句是本章的立场分界线——不是谁对谁错，而是「能不能懂」，而 Aloysia 恰好站在这条线的里面。作者让 Kelile 的善良与他的局限同时出现，于是读者既同情他，又不得不接受 Ivy 真的需要一个同类的朋友。
 **读者视角提示**：这段是把 Kelile 放在旁观位置；留意后文他是怎么被 Hollis 用「我们这些没魔法的」接回来的。
 
-> **原句 5:** "She turned on the spot to see Hollis – Ivy’s brother, and the man who Aloysia had been seeing for the last three months – standing just inside the doorway. He was dressed all in navy, a flat blue hat with a visor under his arm. The uniform of the Tangleroot Watch."
-
-**中文理解**：她原地转身，看见 Hollis——Ivy 的弟弟，也是过去三个月里她一直在交往的男人——正站在门里。他一身藏青，臂下夹着一顶带帽檐的扁蓝帽，那是 Tangleroot 警备队的制服。
-**关键词**：three months、all in navy、the uniform of the Tangleroot Watch
-**为什么这样写**：作者把三重身份一口气叠进一个破折号：弟弟、三个月来的恋人、穿制服的人。first sight 没有给脸，先给他的衣服，读者看见的是一份职业，而不是一个情人。这种由制服先行、身份后补的顺序解释了 Aloysia 为什么会「脊背一凉」——她意识到自己的私生活和工作之间有一道门，而那个人刚穿过这道门。
-**读者视角提示**：留意「三个月」这个时间长度，以及本章后半段她对「这段和以前不一样」的自述——这两句合在一起，才解释了她为什么会在储藏间里做出那样的反应。
-
-> **原句 6:** "Hollis Longcaster was the non-magical son of magical parents, something that was still spoken about in hushed tones in Tangleroot and many of the surrounding regions. His fate was similar to what would befall Zinnia if the Naming didn’t go to plan."
-
-**中文理解**：Hollis Longcaster 是魔法父母生下的非魔法儿子，这件事在 Tangleroot 与周边许多地区至今仍被人压低声音议论。他的命运，与 Zinnia 若命名礼没有照计划进行时将要遭遇的，如出一辙。
-**关键词**：non-magical son、spoken about in hushed tones、befall
-**为什么这样写**：这一句把 Hollis 从情人的位置挪到了 Zinnia 命运的预告位置上。hushed tones 一句就把整个山谷对非魔法者的态度写清：不是恨，是不愿大声说。作者让读者在气氛最暖的时刻提前知道：如果仪式失败，等着这个孩子的不是一家人，而是这些耳语。
-**读者视角提示**：这里说的「如果他/她运气不好」会在最后一节被证明不只是比喻——今天 Zinnia 的命运刚被决定，事故就落下来了。
-
-> **原句 7:** "Ivy’s gaze had snagged on Littlewick, a few feet away. He was swatting at the tail of her own, fully grown cat dragon, the golden-furred Hedera. Ivy gaped at Aloysia in guilty horror. For her part, Aloysia tried to hide a wince at the thought of what not Bonding with Littlewick had already cost her today."
+> **原句 5:** "Ivy’s gaze had snagged on Littlewick, a few feet away. He was swatting at the tail of her own, fully grown cat dragon, the golden-furred Hedera. Ivy gaped at Aloysia in guilty horror. For her part, Aloysia tried to hide a wince at the thought of what not Bonding with Littlewick had already cost her today."
 
 **中文理解**：Ivy 的目光被几尺外的 Littlewick 牵住：他正扑打她自己那只成年猫龙——金毛的 Hedera——的尾巴。Ivy 满脸愧疚与惊恐地望向 Aloysia。而 Aloysia 则努力藏起自己脸上的抽搐，想到今天因为没和 Littlewick 完成 Bond 已经付出了什么。
 **关键词**：snagged、guilty horror、wince、cost her today
 **为什么这样写**：一段描写同时给了两个人：Ivy 因为说出「和你的猫龙 Bond」这句禁忌的话而愧疚，Aloysia 则因为这句话被戳中今天刚受的难堪。作者不去解释两人的处境，而是让两只猫龙在她们中间打架——画面越滑稽，气氛越尴尬。She tried to hide a wince 是全章最短的一次情绪泄露，读者由此知道她今天早上经历了什么。
 **读者视角提示**：这是本章唯一回指上一章的地方；把 Ulmus 的名字记下来，它后面还会再出现。
 
-> **原句 8:** "‘Would it be so terrible if Zinnia was one of us?’ Hollis teased his sister, in a low voice. He indicated Kelile, then himself. ‘One of the “great unmagical”?’"
+> **原句 6:** "She turned on the spot to see Hollis – Ivy’s brother, and the man who Aloysia had been seeing for the last three months – standing just inside the doorway. He was dressed all in navy, a flat blue hat with a visor under his arm. The uniform of the Tangleroot Watch."
+
+**中文理解**：她原地转身，看见 Hollis——Ivy 的弟弟，也是过去三个月里她一直在交往的男人——正站在门里。他一身藏青，臂下夹着一顶带帽檐的扁蓝帽，那是 Tangleroot 警备队的制服。
+**关键词**：three months、all in navy、the uniform of the Tangleroot Watch
+**为什么这样写**：作者把三重身份一口气叠进一个破折号：弟弟、三个月来的恋人、穿制服的人。first sight 没有给脸，先给他的衣服，读者看见的是一份职业，而不是一个情人。这种由制服先行、身份后补的顺序解释了 Aloysia 为什么会「脊背一凉」——她意识到自己的私生活和工作之间有一道门，而那个人刚穿过这道门。
+**读者视角提示**：留意「三个月」这个时间长度，以及本章后半段她对「这段和以前不一样」的自述——这两句合在一起，才解释了她为什么会在储藏间里做出那样的反应。
+
+> **原句 7:** "‘Would it be so terrible if Zinnia was one of us?’ Hollis teased his sister, in a low voice. He indicated Kelile, then himself. ‘One of the “great unmagical”?’"
 
 **中文理解**：「如果 Zinnia 成了我们中的一个，真有那么可怕吗？」Hollis 低声逗姐姐，指了指 Kelile，又指指自己，「成了『伟大的无魔法者』之一？」
 **关键词**：one of us、in a low voice、great unmagical
 **为什么这样写**：Hollis 没有正面劝姐姐，而是换了提问的角度：如果孩子像我们呢？in a low voice 说明他知道这句话的分量；引号里的 great unmagical 则是在挪用别人给的贬称，把羞辱反着戴在自己头上。作者让这一家的笑点都出于自嘲，于是读者看到的不是对立，而是同一家人如何消化同一件难堪的事。
 **读者视角提示**：这句「我们」把 Kelile 重新拉回来了一点，也提前替本章那个关于命运的主题铺了底。
+
+> **原句 8:** "Hollis Longcaster was the non-magical son of magical parents, something that was still spoken about in hushed tones in Tangleroot and many of the surrounding regions. His fate was similar to what would befall Zinnia if the Naming didn’t go to plan."
+
+**中文理解**：Hollis Longcaster 是魔法父母生下的非魔法儿子，这件事在 Tangleroot 与周边许多地区至今仍被人压低声音议论。他的命运，与 Zinnia 若命名礼没有照计划进行时将要遭遇的，如出一辙。
+**关键词**：non-magical son、spoken about in hushed tones、befall
+**为什么这样写**：这一句把 Hollis 从情人的位置挪到了 Zinnia 命运的预告位置上。hushed tones 一句就把整个山谷对非魔法者的态度写清：不是恨，是不愿大声说。作者让读者在气氛最暖的时刻提前知道：如果仪式失败，等着这个孩子的不是一家人，而是这些耳语。
+**读者视角提示**：这里说的「如果他/她运气不好」会在最后一节被证明不只是比喻——今天 Zinnia 的命运刚被决定，事故就落下来了。
 
 > **原句 9:** "‘Humiliating.’ Hollis nodded sombrely. When her brow knitted, he flashed his sister a grin. ‘But thoughtful. And kind. And gracious. And tough. Those are the things she needs from you. This is not in your control.’"
 
@@ -77,26 +77,26 @@ modified: "2026-12-12"
 **为什么这样写**：Hollis 先用一个词顺着姐姐的玩笑，再一口气甩出四个褒义词，最后收在一句冷静的结论上。作者用同一段对话完成了两件事：把 Ivy 从「女儿若不魔法怎么办」的焦虑里拉出来，同时让读者看到 Hollis 哄人的方式——先陪她自嘲，再替她把话说清。This is not in your control 是本章「不由己」主题的第一次出现，与上一章 Ulmus 的强制形成回响。
 **读者视角提示**：留心的不是这句话有多温柔，而是它对 Ivy 意味着什么：接下来的一切确实不在她手里，但方向和她的恐惧正好相反。
 
-> **原句 10:** "‘But if you ask me, the feathers don’t fit. Wick—’ he urged, using his and Ivy’s nickname for her. She smiled to herself at the pleasant familiarity of it. ‘Some of them had pink wingtips.’"
-
-**中文理解**：「但依我看，这羽毛对不上。Wick——」他催促道，用的是他和 Ivy 对她的昵称。她心里因这份熟稔的亲切笑了笑。「有些羽毛的羽尖是粉色的。」
-**关键词**：the feathers don’t fit、nickname、pink wingtips
-**为什么这样写**：Hollis 把一件差事讲成了推理：问题不在有没有人闯进来，而在于现场留下了不认识的东西。the feathers don’t fit 是本章最像侦探剧的一句，稍微提前揭了案件的一角；紧接着那个昵称又把他拉回生活里。作者故意让推理和亲昵同处一句，这正是两人的相处方式——一个在说案子，一个在偷笑。
-**读者视角提示**：pink wingtips 是本作给读者留下的第一枚物证；结尾喷出来的白羽，正好与它对上。
-
-> **原句 11:** "As far from romantic as it was, the moment the door closed behind them, Hollis leant down and kissed Aloysia. It was soft, and unhurried. And the warmth of it shot straight to her heart."
+> **原句 10:** "As far from romantic as it was, the moment the door closed behind them, Hollis leant down and kissed Aloysia. It was soft, and unhurried. And the warmth of it shot straight to her heart."
 
 **中文理解**：这地方离浪漫远得很，但门一在他们身后关上，Hollis 就俯身吻了 Aloysia。那是一个轻柔、从容的吻，暖意直接窜到她心口。
 **关键词**：As far from romantic as it was、leant down、soft, and unhurried
 **为什么这样写**：作者先点明这个空间有多不浪漫（储藏间、拖把、水桶），再让吻发生：反差本身就是这段恋情的味道——不是烛光晚餐，而是趁别人忙着的时候偷来的几分钟。soft, and unhurried 把节奏压慢，读者跟着她一起感到时间被拉长，也就更能体会后面那声敲门打断时的仓促。门在这一段里出现了两次；它每次关上或被打开，都把情节推进一格。
 **读者视角提示**：这一吻发生在最不适合谈情的地方；作者要的就是这种不合时宜，它让下面的每一次「我们该走了」都更有分量。
 
-> **原句 12:** "No one had ever looked at her the way he was now. Never held her up to the light and, seeing all the facets, gazed like she was a crystal spinning rainbows."
+> **原句 11:** "No one had ever looked at her the way he was now. Never held her up to the light and, seeing all the facets, gazed like she was a crystal spinning rainbows."
 
 **中文理解**：从没有人像他此刻这样看过她。从没有人把她举到光下，看见所有切面，还像看一枚旋转着彩虹的水晶那样凝望她。
 **关键词**：ever、held her up to the light、all the facets、crystal spinning rainbows
 **为什么这样写**：这句话从「看」变成了「鉴定」：held up to the light 和 facets 用的是珠宝师的手法，可被看的人没有因此被物化，反而被完整地读懂了。作者没有直接写「被爱」，只做了一个视觉动作，让读者跟着她的视角，看见自己被举到光下的那一刻。crystal spinning rainbows 与本章收尾那片白光形成对照，读者要到后面才明白，光亮的意象在这一章里先甜后险。
 **读者视角提示**：记住「被光笼罩」这个意象；它会在结尾的魔法井与白羽里以另一种形式重现。
+
+> **原句 12:** "‘But if you ask me, the feathers don’t fit. Wick—’ he urged, using his and Ivy’s nickname for her. She smiled to herself at the pleasant familiarity of it. ‘Some of them had pink wingtips.’"
+
+**中文理解**：「但依我看，这羽毛对不上。Wick——」他催促道，用的是他和 Ivy 对她的昵称。她心里因这份熟稔的亲切笑了笑。「有些羽毛的羽尖是粉色的。」
+**关键词**：the feathers don’t fit、nickname、pink wingtips
+**为什么这样写**：Hollis 把一件差事讲成了推理：问题不在有没有人闯进来，而在于现场留下了不认识的东西。the feathers don’t fit 是本章最像侦探剧的一句，稍微提前揭了案件的一角；紧接着那个昵称又把他拉回生活里。作者故意让推理和亲昵同处一句，这正是两人的相处方式——一个在说案子，一个在偷笑。
+**读者视角提示**：pink wingtips 是本作给读者留下的第一枚物证；结尾喷出来的白羽，正好与它对上。
 
 > **原句 13:** "It had happened the season before, when on its deathbed, the great dragon Guardian of Tangleroot had insisted she and her friends find ‘the new Guardian’, its child. Through a series of misunderstandings, they’d come to believe that Littlewick was the child, and had performed a ceremony to share their magic with him and help him to transform."
 

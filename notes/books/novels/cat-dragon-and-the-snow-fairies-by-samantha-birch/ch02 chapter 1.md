@@ -91,26 +91,26 @@ modified: "2026-12-12"
 **为什么这样写**：三个反问连成一道选择题：走，得罪 Ulmus；留，辜负 Mahonia；而真正让她坐定的是第三个选项——她怀疑这场会面是一次考核。trial 同时有「试炼」与「审讯」两义，这一个词就点破了 Mahonia 那句「专家」的用意：夸奖是任务的包装纸。她此时要证明的不只是能不能翻译，而是值不值得被信任。
 **读者视角提示**：她留下时没提那场命名礼，而是先想到自己的表现；后面她在雪地里承诺「明天就有一份活」时，也只是 wild guess，Mahonia 从未亲口答应。
 
-> **原句 12:** "There was a long pause. ‘No,’ Mahonia admitted. Just like that, Aloysia’s hopes were dashed."
+> **原句 12:** "‘Sanctions!’ Ulmus proclaimed, pointing a thick finger at Aloysia. She whipped round and addressed Mahonia. ‘I know your game, but you can’t protect her any longer. Witch Papplewick has repeatedly shown a disregard for her fellow magic-users. For the non-magical community who depend on us. Even for her own magic! It’s so obvious that her familiar senses it – why else would they not yet have Bonded?’"
+
+**中文理解**：「制裁！」Ulmus 宣布，一根粗指头直指 Aloysia。她猛地转身对 Mahonia 说：「我知道你的把戏，但你再也护不住她了。Papplewick 女巫已屡次表现出对同类法师的漠视——对依赖我们的非魔法社群、甚至对她自己的魔法！她的伴生显然也察觉到了这一点，不然还会为什么迟迟没有 Bond？」
+**关键词**：Sanctions、disregard、Even for her own magic、why else
+**为什么这样写**：这一句把 Ulmus 的定罪写成排比：同类法师、非魔法社群、她自己的魔法，一层层向内收，最后收进她最私人的关系里。why else would they not yet have Bonded 是一个反问，不是疑问——它已经把「没绑成」当成罪证。作者让她说「我知道你的把戏」，把 Mahonia 也一并拖上台，于是这场审判的对象从一个人扩成一桩交易。
+**读者视角提示**：这一句在章末，而 Aloysia 已经离开；读者要留到下一章才知道这句宣判落下来之后，她到底面临什么。
+
+> **原句 13:** "There was a long pause. ‘No,’ Mahonia admitted. Just like that, Aloysia’s hopes were dashed."
 
 **中文理解**：沉默了很久。「不。」Mahonia 承认了。就这样，Aloysia 的希望被砸得粉碎。
 **关键词**：long pause、‘No’、admitted、dashed
 **为什么这样写**：这几句短得异常。前一段 Mahonia 还在长篇堆砌她的功绩，这里只剩一个 No，且用 admitted，像招供；作者不让她解释，也不让 Aloysia 辩论，直接用一个单词切断所有可能。长停顿放在前面，正是为了让读者听见那个 No 落下的声音。
 **读者视角提示**：这个 No 否掉的不是 Aloysia 本人，而是「她带队比集体施法更高效」这个说法；这个区别在后面 Ulmus 定罪时还会被用上。
 
-> **原句 13:** "She hadn’t Bonded with Littlewick. She’d given him her wand before breakfast that morning, and it still hadn’t shifted colours to confirm their connection. That meant she had nothing to offer a team using collective magic."
+> **原句 14:** "She hadn’t Bonded with Littlewick. She’d given him her wand before breakfast that morning, and it still hadn’t shifted colours to confirm their connection. That meant she had nothing to offer a team using collective magic."
 
 **中文理解**：她确实没有和 Littlewick 完成 Bond。今天早上早饭前她把魔杖交给了他，它至今没有变色，来确认他们之间的联系。也就是说，她没有任何东西能给一支靠集体施法运作的队伍。
 **关键词**：hadn’t Bonded、shifted colours、nothing to offer、collective magic
 **为什么这样写**：这一句把读者放到与 Aloysia 同样的位置：她想替自己辩护，却发现连反驳的材料都没有。作者用日常细节作证——早饭前交出去、到现在没变色——毫无神秘色彩，只有一场考试的失败记录。shifted colours 把 Bond 从「感情」变成「看得见的证据」，而这件证据正是 Ulmus 判她的依据；末句又把私人失败换算成公共价值，让「不够格」有了价钱。
 **读者视角提示**：交魔杖、看变色，与前面那根铅笔是同一条推理线：在魔法世界里，有没有资格，全靠一件能被当场看见的东西。
-
-> **原句 14:** "‘Sanctions!’ Ulmus proclaimed, pointing a thick finger at Aloysia. She whipped round and addressed Mahonia. ‘I know your game, but you can’t protect her any longer. Witch Papplewick has repeatedly shown a disregard for her fellow magic-users. For the non-magical community who depend on us. Even for her own magic! It’s so obvious that her familiar senses it – why else would they not yet have Bonded?’"
-
-**中文理解**：「制裁！」Ulmus 宣布，一根粗指头直指 Aloysia。她猛地转身对 Mahonia 说：「我知道你的把戏，但你再也护不住她了。Papplewick 女巫已屡次表现出对同类法师的漠视——对依赖我们的非魔法社群、甚至对她自己的魔法！她的伴生显然也察觉到了这一点，不然还会为什么迟迟没有 Bond？」
-**关键词**：Sanctions、disregard、Even for her own magic、why else
-**为什么这样写**：这一句把 Ulmus 的定罪写成排比：同类法师、非魔法社群、她自己的魔法，一层层向内收，最后收进她最私人的关系里。why else would they not yet have Bonded 是一个反问，不是疑问——它已经把「没绑成」当成罪证。作者让她说「我知道你的把戏」，把 Mahonia 也一并拖上台，于是这场审判的对象从一个人扩成一桩交易。
-**读者视角提示**：这一句在章末，而 Aloysia 已经离开；读者要留到下一章才知道这句宣判落下来之后，她到底面临什么。
 
 ## 本章词汇
 

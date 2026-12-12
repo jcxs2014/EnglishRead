@@ -56,40 +56,40 @@ modified: "2026-12-12"
 **为什么这样写**：四句话拼出一场闹剧：一只紫猫龙站在旁边，一个男孩在喊绑架，而绑他的人正在谈价钱。作者不评价，只让女人把「被抢走」说成「创业」，这个错位让读者知道她的为人——凡事都能谈价，连绑架也能包装成机会。紫猫龙的描写则悄悄告诉读者：这里正走进另一个女巫的世界。
 **读者视角提示**：这女人马上就会报出自己的名字；男孩的控诉在本章里其实半真半假。
 
-> **原句 7:** "‘It’s wintertide. Which means over there it’s “Sinemagia”: the season without magic.’ That, and Aloysia hadn’t yet met a language that Lán couldn’t speak."
-
-**中文理解**：「现在是冬节，也就意味着那边正过『Sinemagia』——没有魔法的季节。」此外，Aloysia 还没遇到过 Lán 说不出的一种语言。
-**关键词**：wintertide、Sinemagia、the season without magic
-**为什么这样写**：Sorcellia 偏偏在冬天没有魔法，这层设定把「出发」变成了一个笑话：一群靠魔法生活的人，要去的是一块魔法休止的地方。最后一句补上 Lán 的能力，顺带为后面她替大家开口、听声音、找路埋下伏笔。作者用大气和幽默把这条设定轻轻带过，读者不会觉得被灌了一课。
-**读者视角提示**：这个「无魔法季」很可能就是下一章真正的难关；先别当它是闲笔。
-
-> **原句 8:** "‘They’re called “faunaura”,’ she went on, shouldering her pack again and moving off. ‘Powerful magical creatures that are created from the needs of the Sorcellian people.’ ‘Created from them?’ Aloysia pulled a face. ‘How?’"
-
-**中文理解**：「它们叫 faunaura，」她背上包继续走，「是强大的魔法生物，由 Sorcellian 人的需要创造出来。」「由他们的需要创造？」Aloysia 做了个鬼脸，「怎么造？」
-**关键词**：faunaura、created from the needs、pulled a face
-**为什么这样写**：序章里 Rahhal 写过 faunaura，这里终于有人说明它是什么：由人的需要生出来的生物。作者让 Aloysia 做了个鬼脸，这个反应同读者一样——「需要」这个词太抽象，不能回答「长什么样」。她追问的那句「怎么造？」把读者想问的也问了：只是一个词，还远远不够。
-**读者视角提示**：序章里那头蓝毛鹿，正属于这一类；等你看完本章对 faunaura 的说明，可以回头再读一遍序章。
-
-> **原句 9:** "Laid thou hast and heard our tale of queens and of kings; Of Thistle and of Snapdragon who flies on petalled wings; But there’s more to say, my dears. Closer—on she sings."
+> **原句 7:** "Laid thou hast and heard our tale of queens and of kings; Of Thistle and of Snapdragon who flies on petalled wings; But there’s more to say, my dears. Closer—on she sings."
 
 **中文理解**：你已躺下、听过我们的故事，讲王与后；讲蓟草与金鱼草，那位乘花瓣之翼飞行的；可要说的还多呢，孩子们。凑近些——她还在唱。
 **关键词**：queens and of kings、Thistle and of Snapdragon、Closer—on she sings
 **为什么这样写**：这是一段唱歌，作者把它完整地放在正文中间，用四句交代旧谶的结尾。Thistle（蓟）已经在前文被解释成 Aloysia，Snapdragon 则指另一个角色；这一节的功能是把上一部的故事盖上，同时留出一个「还有话没说完」的口子。Closer—on she sings 是唯一一句直呼读者的话，读者会觉得自己被拉近了半步。
 **读者视角提示**：这是全章唯一一次用诗歌推进情节；「Closer」这两个字后面会真的引出下一段。
 
-> **原句 10:** "Unless the royal twins should be parted and unmoor’d; Then would come a time, sweet babes —No! Don’t ask me more."
+> **原句 8:** "Unless the royal twins should be parted and unmoor’d; Then would come a time, sweet babes —No! Don’t ask me more."
 
 **中文理解**：除非那对王家双胞胎被拆散、断了系缆；那时便会来一个时刻，温柔的孩子们——不！别再问我了。
 **关键词**：royal twins、parted and unmoor’d、—No!
 **为什么这样写**：这是预言里真正的威胁，作者用半句把话说死，再用破折号把它掐断。「被拆散、断了缆绳」是航海的意象，与「放在摇篮里睡觉」的语境形成反差——一个孩子最安全的地方，正是这段预言里最危险的条件。歌声骤停，读者和听众一起被吊在那里。
 **读者视角提示**：Gipfelburg 有一对双胞胎女孩；这个条件一旦满足，就不仅是一次家庭分离。
 
-> **原句 11:** "Tangleroot and its neighbouring states had no royal family. But at the top of the mountain, Gipfelburg had a king and queen who were parents to young twins. Aloysia’s friend Eckhardt was there now, working for the royal family, and had promised to let Aloysia and the others know if the ‘royal twins’ were ever going to be ‘parted and unmoor’d’."
+> **原句 9:** "Tangleroot and its neighbouring states had no royal family. But at the top of the mountain, Gipfelburg had a king and queen who were parents to young twins. Aloysia’s friend Eckhardt was there now, working for the royal family, and had promised to let Aloysia and the others know if the ‘royal twins’ were ever going to be ‘parted and unmoor’d’."
 
 **中文理解**：Tangleroot 与邻邦都没有王室。可山顶的 Gipfelburg 有一对王与后，他们育有一对年幼的双胞胎。Aloysia 的朋友 Eckhardt 眼下就在那里为王族做事，还答应过，一旦「王家双胞胎」要被「拆散、断缆」，就通知她和伙伴们。
 **关键词**：no royal family、a king and queen、Eckhardt、had promised to let Aloysia
 **为什么这样写**：这一句把预言的威胁接到底图上一个真实存在的地方：不在「别处」，就在山顶。作者用「Tangleroot 没有王室」先给读者一个「不会发生在我们身上」的假安慰，再指出邻邦有。最后半句提到 Eckhardt 的承诺，则让读者知道这不是无人看守的悬念——有人会来报信。
 **读者视角提示**：这是本章埋得最深的一根线；后面如果 Eckhardt 的名字再出现，请把它和这段预言连起来看。
+
+> **原句 10:** "‘It’s wintertide. Which means over there it’s “Sinemagia”: the season without magic.’ That, and Aloysia hadn’t yet met a language that Lán couldn’t speak."
+
+**中文理解**：「现在是冬节，也就意味着那边正过『Sinemagia』——没有魔法的季节。」此外，Aloysia 还没遇到过 Lán 说不出的一种语言。
+**关键词**：wintertide、Sinemagia、the season without magic
+**为什么这样写**：Sorcellia 偏偏在冬天没有魔法，这层设定把「出发」变成了一个笑话：一群靠魔法生活的人，要去的是一块魔法休止的地方。最后一句补上 Lán 的能力，顺带为后面她替大家开口、听声音、找路埋下伏笔。作者用大气和幽默把这条设定轻轻带过，读者不会觉得被灌了一课。
+**读者视角提示**：这个「无魔法季」很可能就是下一章真正的难关；先别当它是闲笔。
+
+> **原句 11:** "‘They’re called “faunaura”,’ she went on, shouldering her pack again and moving off. ‘Powerful magical creatures that are created from the needs of the Sorcellian people.’ ‘Created from them?’ Aloysia pulled a face. ‘How?’"
+
+**中文理解**：「它们叫 faunaura，」她背上包继续走，「是强大的魔法生物，由 Sorcellian 人的需要创造出来。」「由他们的需要创造？」Aloysia 做了个鬼脸，「怎么造？」
+**关键词**：faunaura、created from the needs、pulled a face
+**为什么这样写**：序章里 Rahhal 写过 faunaura，这里终于有人说明它是什么：由人的需要生出来的生物。作者让 Aloysia 做了个鬼脸，这个反应同读者一样——「需要」这个词太抽象，不能回答「长什么样」。她追问的那句「怎么造？」把读者想问的也问了：只是一个词，还远远不够。
+**读者视角提示**：序章里那头蓝毛鹿，正属于这一类；等你看完本章对 faunaura 的说明，可以回头再读一遍序章。
 
 > **原句 12:** "When Aloysia did, her blood ran cold. ‘Hagwort,’ she breathed, dread in her voice. ‘No kidding?’ Lán said beside her, and she took an involuntary step back."
 
