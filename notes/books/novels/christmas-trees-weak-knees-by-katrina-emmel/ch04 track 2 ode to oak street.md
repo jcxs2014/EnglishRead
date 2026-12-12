@@ -33,7 +33,7 @@ modified: "2026-12-12"
 
 **关键词**：band / idea
 
-**为什么这样写**：data = short，却是凯旋幻影破灭后最锋利的一句自责。它承接 packed auditoriums、sold-out gigs 与 studio 的幻想，再切到简单事实：Six String Justice 的起源是他邀请伙伴们去老房子后面的棚屋 jam。由此他也开始反复问：自己本来是否应该更强硬一点，是否应该先把 Justin 踢出去、是否应该……
+**为什么这样写**：句子虽短，却是凯旋幻影破灭后最锋利的一句自责。它承接前面 packed auditoriums、sold-out gigs 与 studio 的幻想，再切到简单事实：Six String Justice 的起源是他邀请伙伴们去老房子后面的棚屋 jam。由此他也开始反复问：自己本来是否应该更强硬一点，是否应该先把 Justin 踢出去、是否应该……
 
 **读者视角提示**：这句的力量在于后面跟的并非理由，而是无数个 maybe。如果乐队是他的idea，那么被逐出就不只是工作变动，而近似于被自己创立的家赶出去。
 
@@ -45,7 +45,7 @@ modified: "2026-12-12"
 
 **关键词**：good enough for me / ratty guitar case / worn-out boots / twenty bucks
 
-**为什么这样写**：这段 monologue 是典型的自尊修补：先否定自己的不足，再把标准反转为 “they’re not good enough for me”。casual list 用一串低价值物品（ratty case、worn-out boots、twenty bucks）暴露实际窘迫，与 “I’ll show them / I’ll show everyone.” 的誓言形成反差。随后 righteous fire 在 Granddad 的门廊台阶上迅速熄灭，说明他嘴上的强硬还没有落到现实。
+**为什么这样写**：这段独白是典型的自尊修补：先否定自己的不足，再把标准反转成“是他们不够格配我”。随口列举的一串低价值物品（破旧吉他盒、磨坏的靴子、钱包里仅剩的二十美元）暴露实际窘迫，和“我要让他们看看、让所有人看看”的誓言形成反差。随后那股正义感在 Granddad 门廊台阶上迅速熄灭，说明嘴上的强硬还没有落到现实。
 
 **读者视角提示**：好笑之处和心酸处是同一处：名单越穷，他的豪言越要用力。读这三句时，不要急着相信他真的不需要乐队——这更像他在给镜子里的自己打气。
 
@@ -69,13 +69,13 @@ modified: "2026-12-12"
 
 **关键词**：sided with my parents / stable job / corporate accounting / early retirement
 
-**为什么这样写**：这段在敲门前先给 Granddad 的立场打了预防针：他曾是父母阵营的一员，支持 corporate accounting 这类稳定职业。但 “forced into early retirement” 与 “cross-country transfers” 又立刻动摇了“稳定”的神话：金融工作同样会把人调去 Austin、提前退休。所谓稳定，不再是牢不可破的安全感。
+**为什么这样写**：这段在敲门前先给 Granddad 的立场打了预防针：他曾是父母阵营的一员，支持公司会计这类稳定职业。但“被迫提前退休”和“横跨全国的调动”又立刻动摇了“稳定”的神话：金融工作同样会把人调去 Austin、提前退休。所谓稳定，不再是牢不可破的安全感。
 
 **读者视角提示**：Granddad 的复杂性来自这里：他不是突然成为 Kash 的盟友，而是一个经历过职业不稳定的人。后面他问 passion 还是 outlet，比直接鼓励更可信。
 
 ---
 
-> **原句 6:** "I’m not prepared for the grief that kicks me in the gut. Granny’s been gone for years, but with everything else going on with me, the loss feels as fresh as if it were yesterday."
+> **原句 6:** "The large multipaned window overlooks a small backyard where Granny used to grow roses before dementia took her away. The garden is wild now, reclaimed by nature, but still full of lush green plants dotted with bright pops of color. I’m not prepared for the grief that kicks me in the gut. Granny’s been gone for years, but with everything else going on with me, the loss feels as fresh as if it were yesterday."
 
 **中文理解**：看到 Granny 曾经种玫瑰、如今被野草收回的后院时，悲伤一脚踢中他的胃；Granny 已经去世多年，可叠加眼下的种种失去，丧亲之痛像昨天才发生。
 
@@ -117,9 +117,9 @@ modified: "2026-12-12"
 
 **关键词**：passion / creative outlet / pastime / whatever it takes
 
-**为什么这样写**：Granddad 把章题的真正问题抛出来：不是“音乐 vs 会计”谁对谁错，而是音乐在 Kash 的生活里到底是什么。他先把手举起来表示不强迫，又承认 hobbies are important，避免把选择说成非黑即白。紧接着的 if music’s more than a pastime，把子句逐层升级：从 outlet 到 working musician。结尾的 MoonPie 作为 old-fashioned 安慰把沉重谈话揉软，也呼应“先吃点东西，再想路”的照护逻辑。
+**为什么这样写**：Granddad 把本章真正的问题抛出来：不是“音乐 versus 会计”谁对谁错，而是音乐在 Kash 的生活里到底是什么。他先把手举起来表示不强迫，又承认业余爱好同样重要，避免把选择说成非黑即白。紧接着的“如果音乐不只是消遣”把问题逐层升级：从发泄出口到职业乐手。结尾的 MoonPie 作为老式的安慰把沉重谈话揉软，也呼应“先吃点东西，再想路”的照护逻辑。
 
-**读者视角提示**：读这句时留意双重门：Granddad 允许 Kash 选择 outlet，也允许他选择把音乐当职业；但他不允许 Kash 用“被乐队踢了”当最终答案。Life’s too short for what-ifs 这句收尾，回扣前文无数个 maybe。
+**读者视角提示**：读这句时留意双重门：Granddad 允许 Kash 选择把音乐当作发泄出口，也允许他选择把音乐当职业；但他不允许 Kash 用“被乐队踢了”当最终答案。“人生苦短，别总想着如果当初”这句收尾，回扣前文无数个“也许”。
 
 ---
 
@@ -171,7 +171,7 @@ modified: "2026-12-12"
 | dementia | 痴呆、老人痴呆 | The large multipaned window overlooks a small backyard where Granny used to grow roses before dementia took her away. |
 | overlooks | 俯瞰；望向 | The large multipaned window overlooks a small backyard where Granny used to grow roses before dementia took her away. |
 | practical | 实际的、实用的（practically） | This is practically five-star cuisine, as far as I’m concerned. |
-| bitterness | 苦味、怨气（bitter taste） | I cringe as a bitter taste fills my mouth. |
+| bitter taste | 苦味；怨恨的口感 | I cringe as a bitter taste fills my mouth. |
 | career | 职业、事业 | Music is a creative outlet, not a career. |
 | creative outlet | 创意出口、发泄兴趣 | Music is a creative outlet, not a career. |
 
