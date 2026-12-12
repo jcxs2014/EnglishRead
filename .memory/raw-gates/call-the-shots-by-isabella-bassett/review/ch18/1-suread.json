@@ -1,0 +1,78 @@
+{
+  "chapter": "ch18",
+  "facts": [
+    {
+      "claim": "晚宴进行到一半，康斯特布尔·弗卢埃特的脑袋从落地窗探进来，向 Inspector Mayhall 报告“抓到人了”，随即缩回去——屋外的伦敦来员抓住了凯林。",
+      "quote": "the head of Constable Flewett popped through the French doors with a clatter",
+      "anchor": "text/ch18_chapter_18.txt:65 5012-5088",
+      "numbers": []
+    },
+    {
+      "claim": "加纳律师当众宣读从利弗西德小姐小屋起获的遗嘱附条，确认汤姆·韦德把全部未申请专利的发明留给了她，并担保文书真实无误。",
+      "quote": "Tom Wade left all his un-patented inventions to her",
+      "anchor": "text/ch18_chapter_18.txt:44 2602-2653",
+      "numbers": []
+    },
+    {
+      "claim": "玛丽向全桌解释“无人听见致命枪声”的谜底：凶手用的枪装了消音器，因此那一枪几乎没声音。",
+      "quote": "But soon we discovered why no one had heard the shot, the gun used had been silenced.",
+      "anchor": "text/ch18_chapter_18.txt:83 6597-6682",
+      "numbers": []
+    },
+    {
+      "claim": "玛丽指出四点过后那一声枪是凯林放的信号枪，凯林痛快承认，因为那枪不是致命的一枪、且他在命案时刻有不在场证明。",
+      "quote": "It was Mr. Keeling who fired that shot. He admitted to it quite readily",
+      "anchor": "text/ch18_chapter_18.txt:125 9330-9401",
+      "numbers": [
+        "four"
+      ]
+    },
+    {
+      "claim": "玛丽当众断言霍普金斯小姐与凯林是同谋：凯林用那声枪响给她发动手信号，两人是合谋而非偶然。",
+      "quote": "you and Mr. Keeling were in this together, and he was giving you a signal",
+      "anchor": "text/ch18_chapter_18.txt:131 10111-10184",
+      "numbers": []
+    },
+    {
+      "claim": "玛丽复原作案过程：霍普金斯约 4:10 已潜到小屋，藏在灌木后等奈杰尔走到临窗的电话旁，然后窜出开枪，再把枪丢进灌木丛。",
+      "quote": "you snuck out from behind the bushes and shot him. Then you dropped the gun in the bushes.",
+      "anchor": "text/ch18_chapter_18.txt:146 12338-12428",
+      "numbers": [
+        "4:10"
+      ]
+    },
+    {
+      "claim": "Inspector Mayhall 起身走到霍普金斯小姐身边，她没有反抗，任他把自己带离餐厅。",
+      "quote": "Inspector Mayhall rose and went to Miss Hopkins. She let him lead her away without resistance.",
+      "anchor": "text/ch18_chapter_18.txt:188 15337-15431",
+      "numbers": []
+    },
+    {
+      "claim": "约翰转述 RAF 高层布赖特勋爵的说法：布尔什维克最想要的图纸是无线电遥控飞机，RAF 工程师判定完全不实用。",
+      "quote": "the plans the Bolsheviks were most likely after were for a radio-controlled airplane",
+      "anchor": "text/ch18_chapter_18.txt:212 16686-16770",
+      "numbers": []
+    }
+  ],
+  "relations": [
+    "玛丽·厄普顿夫人（叙述者 Lady Upton）与约翰·厄普顿爵士：夫妻，约翰为晚宴主人兼旁证者",
+    "玛丽与 Inspector Mayhall：共同侦办奈杰尔命案，玛丽负责推理、督察负责执法",
+    "霍普金斯小姐与凯林先生（苏联特工）：表面互相厌恶，实为秘密同谋，凯林以枪声发信号并供给她苏联手枪",
+    "霍普金斯小姐与贝拉米先生：表面恋人，霍普金斯利用他获取奈杰尔 4:15 通电话的行程并制造不在场证明",
+    "加纳律师与利弗西德小姐：加纳确认遗嘱附条，使利弗西德成为汤姆·韦德非专利发明的唯一受益人",
+    "利弗西德小姐与汤姆·韦德：韦德生前将全部未申请专利的发明遗赠给她",
+    "奈杰尔爵士与戴利小姐：玛丽怀疑奈杰尔实为德国特工，须待戴利小姐开口方能证实",
+    "佩弗里尔夫人、安塞尔姆爵士、奥格登小姐、加纳小姐：晚宴宾客，充当听众与质疑者"
+  ],
+  "numbers": [
+    "Chapter 18",
+    "4:15",
+    "five minutes",
+    "five o’clock",
+    "just after four",
+    "4:10",
+    "4:25",
+    "last September",
+    "a minute before or a minute after 4:15"
+  ]
+}

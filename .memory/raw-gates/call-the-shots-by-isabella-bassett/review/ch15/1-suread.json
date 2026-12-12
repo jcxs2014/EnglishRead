@@ -1,0 +1,67 @@
+{
+  "chapter": "ch15",
+  "facts": [
+    {
+      "claim": "梅休督察在午饭前由汉伯里引进门拜访厄普顿夫人，说明自己是因追查她提供的基林持枪线索才来的。",
+      "quote": "I followed your tip about Mr. Keeling’s gun. That’s why I’m here, actually.",
+      "anchor": "text/ch15_chapter_15.txt:44 2773-2848",
+      "numbers": []
+    },
+    {
+      "claim": "梅休告诉厄普顿夫人：基林确实有枪且新近开过火，但口径完全不同，不是杀死奈杰尔爵士的那把枪，因此基林被排除。",
+      "quote": "It was not the gun that killed Sir Nigel. It’s not the same bullet. Different caliber entirely.",
+      "anchor": "text/ch15_chapter_15.txt:56 3037-3132",
+      "numbers": []
+    },
+    {
+      "claim": "基林起初不肯承认，后来供认自己朝空中开了一枪示警，因为他觉得在树林里走路时被人跟踪。",
+      "quote": "he had fired it as a warning, because he thought someone was following him",
+      "anchor": "text/ch15_chapter_15.txt:86 5265-5339",
+      "numbers": []
+    },
+    {
+      "claim": "梅休揭出凶枪装有消音器，并带着得意神情看厄普顿夫人的反应。",
+      "quote": "“The gun was silenced,” he said with a smug smile.",
+      "anchor": "text/ch15_chapter_15.txt:104 6588-6638",
+      "numbers": []
+    },
+    {
+      "claim": "梅休说明枪被弃在灌木丛里：它已达成目的，凶手不再需要，带在身上反而会暴露。",
+      "quote": "Because it had served its purpose, and the killer had no further use for it",
+      "anchor": "text/ch15_chapter_15.txt:128 7276-7351",
+      "numbers": []
+    },
+    {
+      "claim": "梅休说这把枪是俄国的：比利时制造、原为俄罗斯帝国所造，如今这类武器落在苏维埃手里，警方因此封锁消息。",
+      "quote": "Made in Belgium, originally for the Russian Empire, but of course now these weapons are in the hands of the Soviets.",
+      "anchor": "text/ch15_chapter_15.txt:158 8974-9090",
+      "numbers": []
+    },
+    {
+      "claim": "梅休判断凶手只开一枪、极其精准、距离较近，不是从丁香花丛后面射击的。",
+      "quote": "A single shot, very precise. At relatively close range.",
+      "anchor": "text/ch15_chapter_15.txt:170 9659-9714",
+      "numbers": []
+    },
+    {
+      "claim": "梅休仍认定贝拉米是凶手，解释其出门迎上霍普金斯小姐是为了把她带离小屋，免得她看见尸体。",
+      "quote": "It’s interesting that you say that, because I still think Bellamy is the killer.",
+      "anchor": "text/ch15_chapter_15.txt:200 10904-10984",
+      "numbers": []
+    }
+  ],
+  "relations": [
+    "厄普顿夫人（叙述者）—梅休督察：她因达尔小姐被捕而对他带刺，他仍主动上门把查案内情透露给她；她以柠檬水相待并承诺请他吃午饭。",
+    "梅休督察—基林先生：梅休核查了基林的枪并当面验枪，最终告诉他基林已洗清嫌疑（in the clear）。",
+    "梅休督察—贝拉米先生：梅休始终怀疑贝拉米是枪杀奈杰尔爵士的凶手，认为他出门迎霍普金斯小姐是为把她带离小屋。",
+    "厄普顿夫人—奥格登小姐：奥格登在村里告诉梅休夫人不见客；叙述者提到她时感到一阵内疚。",
+    "厄普顿夫人—达尔小姐：夫人开始怀疑达尔小姐的过去与说法，疑心她可能是被安插的间谍。",
+    "霍普金斯小姐—贝拉米先生：霍普金斯跑来小屋、贝拉米出门相迎，成为警方推演凶手行动时间的关键。",
+    "厄普顿夫人—利弗西德小姐：章末夫人决定去图书馆找利弗西德小姐（她怀疑对方曾在林中跟踪基林）。"
+  ],
+  "numbers": [
+    "15",
+    "4:15",
+    "4:15"
+  ]
+}

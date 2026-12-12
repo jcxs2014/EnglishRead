@@ -1,0 +1,86 @@
+{
+  "chapter": "ch14",
+  "facts": [
+    {
+      "claim": "电话里 Miss Garner 向 Lady Upton 报告：她看见一辆黑色政府车停在牧师宅（The Vicarage），几名男子敲门进去，不久就把 Miss Daley 带走了。",
+      "quote": "The Vicarage, Lady Upton! The men knocked, went in, and not too long after they left with Miss Daley!",
+      "numbers": [],
+      "anchor": "text/ch14_chapter_14.txt:29 1612-1713"
+    },
+    {
+      "claim": "Miss Garner 转述村里的说法，称逮捕 Miss Daley 的理由是「她就是那个间谍」，并抱怨政府不该在公开场合这样抓牧师的妹妹。",
+      "quote": "On the grounds that she’s the spy. But regardless, it was very wrong of them to arrest her in such a public manner.",
+      "numbers": [],
+      "anchor": "text/ch14_chapter_14.txt:50 2699-2814"
+    },
+    {
+      "claim": "Miss Daley 被捕后村里风向逆转：村民转而把逮捕牧师的妹妹视为对牧师名声的冒犯，Home Office 与 Scotland Yard 的人一进酒馆就被一堵沉默的墙对待。",
+      "quote": "whenever the Home Office men, or the chaps from Scotland Yard, entered the pub, they were met by a wall of silence.",
+      "numbers": [],
+      "anchor": "text/ch14_chapter_14.txt:62 4604-4719"
+    },
+    {
+      "claim": "Lady Upton 因认定政府无凭据抓人而对案件彻底失去兴趣，此后每当 Garner 与 Ogden 两位小姐打电话来，她就设法躲在花园里忙活。",
+      "quote": "whenever the Misses Garner and Ogden telephoned, I contrived to be busy in the garden.",
+      "numbers": [],
+      "anchor": "text/ch14_chapter_14.txt:68 5265-5351"
+    },
+    {
+      "claim": "三天后的早晨，Mrs. Tumlin 带着女儿 Gladys 主动上门，抢在警察之前把消息告诉 Lady Upton。",
+      "quote": "that Mrs. Tumlin turned up at my door three mornings later, with her Gladys in tow.",
+      "numbers": [
+        "three mornings later"
+      ],
+      "anchor": "text/ch14_chapter_14.txt:77 6083-6166"
+    },
+    {
+      "claim": "Gladys 向 Lady Upton 承认：她把偷听到的 Miss Garner 在电话里对 Miss Daley 的指控报告给了警察，本以为是在帮忙，结果导致 Miss Daley 被捕。",
+      "quote": "Yes, I heard what Miss Garner said about Miss Daley, and told the police, thinking I was being helpful. But then, look what happened.",
+      "numbers": [],
+      "anchor": "text/ch14_chapter_14.txt:113 9775-9908"
+    },
+    {
+      "claim": "Gladys 讲出她注意到的规律：图书管理员 Miss Liverseed 约每月一次打伦敦的电话，每次号码都不同，每次都问「你们收到了吗」，一两周后再打一次追问一个包裹。",
+      "quote": "About once a month, she calls a number in London, always a different one, and every time she asks, “Have you received it?”",
+      "numbers": [
+        "once a month",
+        "a week or two later"
+      ],
+      "anchor": "text/ch14_chapter_14.txt:125 10742-10864"
+    },
+    {
+      "claim": "Gladys 想起 Miss Liverseed 最近几次打去伦敦其实都是打给大英博物馆——正是 Sir Nigel 中枪当天打电话去的地方；Mrs. Tumlin 补充说她昨天还来寄了一封寄往大英博物馆的信。",
+      "quote": "she was actually calling the British Museum. The same place Sir Nigel called on the day he was shot.",
+      "numbers": [
+        "the last few times"
+      ],
+      "anchor": "text/ch14_chapter_14.txt:155 13321-13421"
+    }
+  ],
+  "relations": [
+    "Lady Upton（叙述者，Lord Upton 之妻）——本村乡绅一方，被村民视为可托付消息的人",
+    "Miss Garner——Lady Upton 的邻友/通话者，曾在电话里指控 Miss Daley，自觉对被捕负有责任",
+    "Miss Ogden——与 Miss Garner 并列的电话常客，本章仅被提及",
+    "Miss Daley——牧师的妹妹，被 Home Office 人员从牧师宅带走",
+    "the Vicar——Miss Daley 的哥哥，村民因其羞怯安静而敬重他",
+    "Mrs. Cooper——村里小店/杂货商之妻，Miss Daley 兄妹最激烈的辩护者",
+    "Mrs. Tumlin——邮政局长，Gladys 的母亲，带女儿上门告密并主张远离政府",
+    "Gladys——Mrs. Tumlin 之女，电话接线员，受政府指派窃听电话",
+    "Miss Liverseed——村图书管理员，被怀疑向伦敦寄稿件/包裹，家人自 Doomsday Book 起就在此",
+    "Sir Nigel——已死的政府人员，死前当天曾打电话给大英博物馆",
+    "Peter——Lord Upton 家中的仆役/下人，向 Lady Upton 转述村里情绪",
+    "Mr. Polsen——成衣/缝纫用品商，村民赊账对象"
+  ],
+  "numbers": [
+    "Chapter 14",
+    "a day or two",
+    "three mornings later",
+    "once a month",
+    "a week or two later",
+    "a month or so",
+    "one visit",
+    "every day since the murder",
+    "the last few times",
+    "Doomsday Book"
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "chapter": "ch05",
+  "facts": [
+    {
+      "claim": "莱迪·佩弗里尔当着众人的面说，她宁愿奈杰尔爵士的死因是私生活（如被心怀不满的情人枪杀），也不愿它是政治刺杀，以免拖累丈夫安塞尔姆的仕途。",
+      "quote": "Is it awful of me to hope that the murder was connected to something in Sir Nigel’s personal life?",
+      "anchor": "text/ch05_chapter_5.txt:26 113-211",
+      "numbers": [
+        "one"
+      ]
+    },
+    {
+      "claim": "梅霍尔督察进门后当面警告四位女士不要凭好奇心自行查案，说这桩死亡可能带政治性质、苏格兰场或将介入，调查应交警方。",
+      "quote": "I must ask you not to act on these impulses. The investigation is best left to the police.",
+      "anchor": "text/ch05_chapter_5.txt:77 373-463",
+      "numbers": []
+    },
+    {
+      "claim": "被督察挡回后，女士们只对警长做了最低限度的口供，没有吐露她们已经推断出的一两点。",
+      "quote": "we naturally gave the bare minimum of testimony to the sergeant, without much enthusiasm",
+      "anchor": "text/ch05_chapter_5.txt:80 15-103",
+      "numbers": [
+        "one or two things"
+      ]
+    },
+    {
+      "claim": "回莱顿修道院的路上，约翰承认他与安塞尔姆爵士在屋里几乎没交谈，只是喝着威士忌等督察来，还说威士忌让贝拉米缓过一点。",
+      "quote": "We didn’t really speak at all. We just sat drinking the drams Anselm offered and waited for the inspector to come.",
+      "anchor": "text/ch05_chapter_5.txt:98 33-147",
+      "numbers": []
+    },
+    {
+      "claim": "厄普顿夫人本想告诉约翰：奈杰尔爵士中枪时正在给大英博物馆埃及学部打电话，但想到约翰收藏的埃及神像刚失窃，怕他乱联想，最终决定不说。",
+      "quote": "I toyed for a moment with the idea of telling John that Sir Nigel had been calling the Egyptology Department of the British Museum",
+      "anchor": "text/ch05_chapter_5.txt:110 0-130",
+      "numbers": []
+    },
+    {
+      "claim": "约翰提出奈杰尔爵士正在写回忆录，并说他官至内政部高位，必定积下不少政治秘密、踩着人上位。",
+      "quote": "I’m sure he’d amassed plenty of political secrets during his career. You don’t attain a position as high as his at the Home Office",
+      "anchor": "text/ch05_chapter_5.txt:122 15-145",
+      "numbers": []
+    },
+    {
+      "claim": "戴利小姐在露台拦住归来的厄普顿夫妇，说她也听见了那声枪响，还好奇地出去查看，两人大概是错过了。",
+      "quote": "Oh, I heard the shot as well. I was curious and went to see what it was. We must have missed each other.",
+      "anchor": "text/ch05_chapter_5.txt:161 21-125",
+      "numbers": []
+    },
+    {
+      "claim": "厄普顿夫人告知死者是奈杰尔·特鲁比爵士后，戴利小姐惊叫，并第二次当场面无人色。",
+      "quote": "For the second time that day, I saw someone go ghostly pale upon discovering that Sir Nigel was dead.",
+      "anchor": "text/ch05_chapter_5.txt:188 0-101",
+      "numbers": [
+        "the second time"
+      ]
+    }
+  ],
+  "relations": [
+    "厄普顿夫人（第一人称叙述者，Lady Upton）— 约翰·厄普顿之妻；约翰痴迷埃及学，对村中命案漠不关心。",
+    "莱迪·佩弗里尔（Lady Peveril，前演员）与丈夫安塞尔姆爵士（Sir Anselm Peveril，政客）— 命案发生在他们的小屋，她担心政治丑闻毁掉丈夫仕途。",
+    "梅霍尔督察（Inspector Mayhall）— 上次案件获女士们协助，这次明令她们不要插手，并预计苏格兰场介入。",
+    "加纳小姐（Miss Garner）与奥格登小姐（Miss Ogden）— 同村的两位老小姐，与厄普顿夫人一同听枪声、见尸体、做口供。",
+    "贝尔先生（Mr. Bellamy）— 奈杰尔爵士的秘书，案发后留在小屋，被视为最可能嫌疑人，但众人觉得他不像凶手。",
+    "奈杰尔·特鲁比爵士（Sir Nigel Trewby）— 死者，内政部高位官员，在村中写回忆录，每日晨间散步、与村民寒暄。",
+    "戴利小姐（Miss Daley）— 借住厄普顿家的客人，牧师的妹妹；独自听见枪声外出查看，回来追问厄普顿夫人。"
+  ],
+  "numbers": [
+    "Chapter 5",
+    "last month",
+    "almost daily",
+    "hours before he actually opened",
+    "one or two things",
+    "For the second time that day",
+    "close to dinnertime"
+  ]
+}

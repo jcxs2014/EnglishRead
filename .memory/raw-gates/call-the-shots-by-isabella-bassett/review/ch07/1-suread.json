@@ -1,0 +1,87 @@
+{
+  "chapter": "ch07",
+  "facts": [
+    {
+      "claim": "约翰在晚饭后向叙述者承认：安塞姆爵士听到枪声、怀疑是偷猎者后离场去找，离开的时间足够他跑到小屋再回来。",
+      "quote": "John had admitted that Sir Anselm had been gone long enough to have had time to nip to the cottage and back.",
+      "anchor": "text/ch07_chapter_7.txt:11 352-460",
+      "numbers": []
+    },
+    {
+      "claim": "萨尔特博士告诉叙述者：奈杰尔爵士对考古有兴趣，曾好几个早晨从村里回来时顺路到发掘现场停留，还懂些坟丘知识、知道厄普顿勋爵失窃的神像。",
+      "quote": "He stopped by on several mornings, on his way back from the village.",
+      "anchor": "text/ch07_chapter_7.txt:38 3569-3637",
+      "numbers": [
+        "several mornings"
+      ]
+    },
+    {
+      "claim": "萨尔特博士说，他某次看见女教师霍普金斯小姐跑着穿过田野。",
+      "quote": "Well, at one point I saw the schoolmistress, Miss Hopkins, running across the field,",
+      "anchor": "text/ch07_chapter_7.txt:53 4734-4818",
+      "numbers": []
+    },
+    {
+      "claim": "彼得说，吉林先生假装成观鸟人、带着望远镜，其实是拿手枪进树林打鸟。",
+      "quote": "But I think he likes shooting at birds instead. Otherwise, why does he carry a pistol into the woods?",
+      "anchor": "text/ch07_chapter_7.txt:98 7392-7493",
+      "numbers": []
+    },
+    {
+      "claim": "彼得作证：吉林四点一刻前就已经在发掘现场，他听见教堂钟敲了一刻钟。",
+      "quote": "He was here already at quarter past four,” Peter said. “I heard the church clock chime the quarter hour.",
+      "anchor": "text/ch07_chapter_7.txt:128 8479-8583",
+      "numbers": [
+        "quarter past four",
+        "the quarter hour"
+      ]
+    },
+    {
+      "claim": "萨尔特博士说警方关心的是 4:15 那声枪响（多丽丝说那人中枪的时间），而叙述者问的是 4:05-4:10；发掘队这一端喧闹，没听见枪声。",
+      "quote": "But I was under the impression that the shot they were interested in was at 4:15.",
+      "anchor": "text/ch07_chapter_7.txt:116 8036-8117",
+      "numbers": [
+        "4:15"
+      ]
+    },
+    {
+      "claim": "叙述者据此推断：若吉林在奈杰尔爵士中枪时已在发掘现场，他就不可能是开枪者；除非奈杰尔爵士是更早中枪的。",
+      "quote": "he could not have been the one who’d killed him. Unless...unless Sir Nigel was shot earlier!",
+      "anchor": "text/ch07_chapter_7.txt:224 12444-12536",
+      "numbers": []
+    },
+    {
+      "claim": "管家汉伯里告知：梅霍尔督察正在与厄普顿勋爵闭门会谈，叙述者要他在谈完后把人带到画室。",
+      "quote": "but I thought you should know that Inspector Mayhall is currently in conference with Lord Upton.",
+      "anchor": "text/ch07_chapter_7.txt:233 12983-13079",
+      "numbers": []
+    }
+  ],
+  "relations": [
+    "叙述者＝莱顿夫人（Lady Leighton），本村乡绅夫人，业余查案；丈夫约翰即厄普顿勋爵（Lord Upton）。",
+    "安塞姆爵士（Sir Anselm）：本选区议员（local MP），与厄普顿家相邻，枪响后离场去找偷猎者，时间足以往返小屋——叙述者唯一没告诉朋友们的嫌疑人。",
+    "奈杰尔爵士（Sir Nigel）：被枪击者，政府官员，对考古与失窃神像有兴趣，曾致电大英博物馆埃及部。",
+    "萨尔特博士（Dr. Salter）：剑桥考古队成员，瘦高，新近加入并有新妻多丽丝（Doris，本村人）；与叙述者交好。",
+    "彼得（Peter）：十一岁工地男孩，耳力好、观察细；曾协助破过另一桩村中谜案；喜欢霍普金斯小姐。",
+    "霍普金斯小姐（Miss Hopkins）：本村女教师，案发下午跑过田野；被吉林追求；梅加纳小姐曾怀疑她。",
+    "吉林先生（Mr. Keeling，又作 Keeling）：剑桥来客，住进刚死的汤姆·韦德（Tom Wade）的小屋（遗嘱认证未结，让他喂猫），被彼得指为带手枪、跟踪霍普金斯。",
+    "利弗西德小姐（Miss Liverseed）：图书管理员，彼得说她暗恋吉林、夜里烧东西；叙述者一行案发当天在林中见过她。",
+    "戴利小姐（Miss Daley）：叙述者想查证的人物，彼得与萨尔特均未在田野见到她。",
+    "梅霍尔督察（Inspector Mayhall）：警方负责人，案发后突然到访、与厄普顿勋爵闭门会谈。",
+    "汉伯里（Hanbury）：管家，通报督察到访；斯科特太太（Mrs. Scott）：厨房管事。",
+    "理查德（Richard）：叙述者长子，叙述者为引他常回家才促成发掘。"
+  ],
+  "numbers": [
+    "Chapter 7",
+    "a few minutes",
+    "several mornings",
+    "4:05-4:10",
+    "4:15",
+    "quarter past four",
+    "the quarter hour",
+    "the half-past bells",
+    "eleven-year-old",
+    "about a month ago",
+    "May Day"
+  ]
+}

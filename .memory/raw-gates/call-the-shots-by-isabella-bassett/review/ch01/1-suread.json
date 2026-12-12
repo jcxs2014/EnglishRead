@@ -1,0 +1,79 @@
+{
+  "chapter": "ch01",
+  "facts": [
+    {
+      "claim": "Mrs. Caruthers 死后，原本由她承担的一堆村务落到庄园女主人、即嫁给 Lord Upton 的“我”（Lavinia）头上。",
+      "quote": "many of the jobs now fell on the lady of the manor house, which, as I was married to Lord Upton, was unfortunately me.",
+      "anchor": "text/ch01_chapter_1.txt:24 1943-2061",
+      "numbers": []
+    },
+    {
+      "claim": "“我”请协助筹备五月节的友人与一位热心志愿者到 Leighton Abbey 花园喝下午茶，特意叮嘱大家三点半到，趁天暖逛园子。",
+      "quote": "I’d encouraged everyone to come at half-past three, for a stroll through the gardens that were just beginning to bloom",
+      "anchor": "text/ch01_chapter_1.txt:27 2266-2384",
+      "numbers": [
+        "half-past three"
+      ]
+    },
+    {
+      "claim": "丈夫 John（Lord Upton）与 Sir Anselm 各自带着地界测量图、Ordnance Survey 地图和测链，在两家庄园交界的 Old Oak 一带来回丈量，履行“打地界”的春日惯例。",
+      "quote": "each man was positioned at the frontier with a copy of his land survey, an Ordnance Survey map, and a measuring chain",
+      "anchor": "text/ch01_chapter_1.txt:33 4666-4783",
+      "numbers": []
+    },
+    {
+      "claim": "Miss Garner 压低声音当面反对“我”聘 Miss Daley 做秘书，还用勺子在茶碟上敲了一下以示不赞同。",
+      "quote": "“I cannot believe that you have engaged Miss Daley as your secretary,” Miss Garner said in a hushed tone",
+      "anchor": "text/ch01_chapter_1.txt:39 5106-5210",
+      "numbers": []
+    },
+    {
+      "claim": "Miss Ogden 笑着点破“我”的真实盘算：把 Miss Daley 安置在家里，好让她自然与“我”的儿子 Richard 相遇。",
+      "quote": "By having Miss Daley at home, she is bound to cross paths with Lady Upton’s son, Richard, quite naturally.",
+      "anchor": "text/ch01_chapter_1.txt:72 10093-10199",
+      "numbers": []
+    },
+    {
+      "claim": "远处传来一声枪响；Miss Garner 指出，若是偷猎者或打斑鸠，绝不会只开一枪，众人因此静听第二声而不得。",
+      "quote": "If this was a poacher or someone taking shots at wood pigeons, there would surely be more than one shot.",
+      "anchor": "text/ch01_chapter_1.txt:96 12310-12414",
+      "numbers": [
+        "more than one shot"
+      ]
+    },
+    {
+      "claim": "Miss Hopkins 脱口吟出普希金《叶甫盖尼·奥涅金》中两位友人决斗的诗句，并解释是枪声让她想到自己正在读的这出戏。",
+      "quote": "The shot made me think of a play I’m reading by Alexander Pushkin.",
+      "anchor": "text/ch01_chapter_1.txt:108 12774-12840",
+      "numbers": []
+    },
+    {
+      "claim": "Lady Peveril 认定两位丈夫中有人带枪出事，众人起身要去查看，Miss Hopkins 于是往村子方向去找 Dr. Bryce。",
+      "quote": "“I’ll fetch Dr. Bryce, just in case!” Miss Hopkins said, as though reading our thoughts",
+      "anchor": "text/ch01_chapter_1.txt:141 14262-14349",
+      "numbers": []
+    }
+  ],
+  "relations": [
+    "Lavinia（Lady Upton，“我”）是 Leighton Abbey 的女主人、Lord Upton（John）的妻子、Richard 的母亲。",
+    "Lord Upton（John）是 Lavinia 的丈夫，痴迷于书房里那具埃及木乃伊棺。",
+    "Richard 是 Lavinia 与 Lord Upton 的儿子，被母亲认为不会自己找合适的妻子。",
+    "Miss Daley 是 Lavinia 新聘的秘书，曾为伦敦的“Government”工作（村中传言），现住在哥哥（本村牧师 Vicar）家。",
+    "Miss Garner 是村中事务律师（solicitor）的妹妹，替哥哥管家；五月节委员会主席是 Lavinia，她则是实际推动者。",
+    "Lady Peveril 是本地议员 Sir Anselm Peveril 的妻子（Sir Anselm 是她的第三任丈夫），曾是舞台女演员。",
+    "Miss Hopkins 是本村学校的女教师，负责组织五月节的游戏与赛跑。",
+    "Miss Ogden 是一位富有的老小姐（spinster），看穿了 Lavinia 的撮合计划。",
+    "Mrs. Bryce 是医生的妻子，因诊所忙碌未赴下午茶；Dr. Bryce 是村中医生。",
+    "Sir Nigel Trewby 是来访本地的知名政治家，作客于 Sir Anselm Peveril 家；Sir Anselm 是本地 Member of Parliament。"
+  ],
+  "numbers": [
+    "1927",
+    "Chapter 1",
+    "half-past three",
+    "forty-odd",
+    "third husband",
+    "single shot",
+    "a second shot",
+    "more than one shot"
+  ]
+}

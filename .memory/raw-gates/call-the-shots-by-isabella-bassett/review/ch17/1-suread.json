@@ -1,0 +1,72 @@
+{
+  "chapter": "ch17",
+  "facts": [
+    {
+      "claim": "Lavinia 与 John 在早餐桌上谈妥分工：John 以“谈谈失窃小雕像/艺术盗窃团伙”为借口请 Roger Bellamy，Lavinia 自己则用别的理由请 Hopkins，以免暴露真实目的（盘问凶案）。",
+      "quote": "You’ll invite Mr. Bellamy on the pretext that you want to speak to him about the art-theft ring.",
+      "anchor": "text/ch17_chapter_17.txt:59 3303-3399",
+      "numbers": []
+    },
+    {
+      "claim": "晚宴上 Lavinia 追问 Tom Wade 的文件，冒名 Keeling 回答说他把文件翻过一遍，但“最重要的几份”仍然不见，暗示他还没拿到想要的东西。",
+      "quote": "But I’ve gone through them, and the most important ones still appear to be missing.",
+      "anchor": "text/ch17_chapter_17.txt:164 9800-9883",
+      "numbers": []
+    },
+    {
+      "claim": "被 Lavinia 追问“除你之外还有谁听到我在图书馆对 Miss Liverseed 说的话”时，Bellamy 先看了 Hopkins 一眼，然后承认他把那次谈话内容告诉了 Hopkins——把线索引向她。",
+      "quote": "He glanced at Miss Hopkins. Things were about to come to light. “I told Miss Hopkins,” he said.",
+      "anchor": "text/ch17_chapter_17.txt:215 12509-12604",
+      "numbers": []
+    },
+    {
+      "claim": "Hopkins 当场反驳，说自己当晚一直在家，并提出房东 Mrs. Relish 可作证：两人同在她家客厅，她读书、Relish 缝补。",
+      "quote": "You can ask Mrs. Relish. She keeps a rather close eye on her lodgers. We were in the parlor.",
+      "anchor": "text/ch17_chapter_17.txt:224 12831-12923",
+      "numbers": []
+    },
+    {
+      "claim": "Lavinia 在餐桌上当众指认“Mr. Keeling”并非 Tom Wade 的外甥，而是苏联特工，众人匙子落进汤里。",
+      "quote": "I’m saying that you are not Mr. Keeling, but a Soviet agent,” I said calmly.",
+      "anchor": "text/ch17_chapter_17.txt:233 13176-13252",
+      "numbers": []
+    },
+    {
+      "claim": "Lavinia 揭出作案手法：真 Keeling 在剑桥被杀，凶手把尸体从楼上抛下以毁坏面容、在身上放苏联证件与假身份文件，再冒名来村里继承遗产和文件。",
+      "quote": "they would discover that he is the actual Mr. Keeling. You murdered him, dropping his dead body off a building",
+      "anchor": "text/ch17_chapter_17.txt:248 13919-14029",
+      "numbers": []
+    },
+    {
+      "claim": "Lavinia 用“集市”记忆设套：她说自己从未见过他、他母亲也从未带他来村里，因此他不可能记得那场集市；他只能改口称可能记错成另一场集市。",
+      "quote": "I’ve never met you in my life. Your mother never came here with you. You couldn’t have remembered the fair,",
+      "anchor": "text/ch17_chapter_17.txt:260 14832-14939",
+      "numbers": []
+    },
+    {
+      "claim": "冒名 Keeling 起身告辞，从餐厅落地窗走入夜色；Lavinia 以“Sir Nigel 的凶手就这样被同伙撇下”作结，暗示幕后还有指使者，Inspector Mayhall 只是颔首放行。",
+      "quote": "Oh, dear. How awkward for Sir Nigel’s killer to be thus abandoned,” I said as the ersatz Mr. Keeling left by the French doors",
+      "anchor": "text/ch17_chapter_17.txt:296 16345-16470",
+      "numbers": []
+    }
+  ],
+  "relations": [
+    "Lavinia（Lady Upton）—John Upton 夫妇：她主导设局，John 不情愿但配合，始终相信失窃艺术品团伙存在。",
+    "Lavinia—Miss Hopkins：校长，被 Lavinia 以“奖学金”名义请来；与 Bellamy 是恋人。",
+    "Lavinia—Roger Bellamy：警方前首要嫌疑人，被 Lavinia 以失窃小雕像为由请来；他供出曾把图书馆对话告诉 Hopkins。",
+    "Roger Bellamy—Miss Hopkins：恋人关系，本章显示二人席间疏离、彼此试探，Bellamy 把责任推给 Hopkins。",
+    "Miss Hopkins—Mrs. Relish：房东与房客，Relish 作证 Hopkins 案发当晚在客厅。",
+    "冒名“Mr. Keeling”—Tom Wade：假冒其外甥，为夺取 Wade 的文件与设计而来；真 Keeling 已被其杀害。",
+    "Lavinia—Inspector Mayhall：她视其为朋友，他提前到场表示不赞成这场晚宴，最后默许冒名者离开。",
+    "冒名“Mr. Keeling”—Miss Hopkins：邻里，Hopkins 明显厌恶、回避他（身体别开、不正眼看他）。",
+    "Sir Nigel—文件：因文件被枪杀；Lavinia 推断若文件已毁，他的死便毫无意义。"
+  ],
+  "numbers": [
+    "Chapter 17",
+    "part0020",
+    "that very morning",
+    "the following evening",
+    "all evening",
+    "late into the night"
+  ]
+}

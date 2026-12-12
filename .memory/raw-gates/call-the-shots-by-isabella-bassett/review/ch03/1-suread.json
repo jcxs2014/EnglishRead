@@ -1,0 +1,78 @@
+{
+  "chapter": "ch03",
+  "facts": [
+    {
+      "claim": "布莱斯医生向众人转述格拉迪丝的来电说法：她当时正在给庄园里的一位男士接通电话，那人就在通话中中枪了。",
+      "quote": "The girl said she was connecting a man on the telephone here, when he was shot",
+      "anchor": "text/ch03_chapter_3.txt:26 725-803",
+      "numbers": []
+    },
+    {
+      "claim": "佩弗里尔夫人猛然惊起，喊出“奈杰尔爵士在小屋里”，随即沿草坪奔向小屋，众人随后跟上。",
+      "quote": "Sir Nigel is in the cottage!” She was already running down the lawn",
+      "anchor": "text/ch03_chapter_3.txt:41 1742-1809",
+      "numbers": []
+    },
+    {
+      "claim": "众人推开小屋门，发现奈杰尔爵士倒在前室地板上；布莱斯医生越过安塞尔姆爵士跪下去，摸过他的脖颈后回头对众人摇头。",
+      "quote": "Dr. Bryce moved nimbly past Sir Anselm and kneeled down. He touched the man’s neck, then looked back at us, shaking his head.",
+      "anchor": "text/ch03_chapter_3.txt:56 2981-3106",
+      "numbers": []
+    },
+    {
+      "claim": "布莱斯医生站起身宣布：奈杰尔爵士背部中弹，中弹时背对着开枪的人，必须叫警察。",
+      "quote": "He was shot in the back,” Dr. Bryce said, standing up. “He was facing away from whoever shot him.",
+      "anchor": "text/ch03_chapter_3.txt:65 3896-3993",
+      "numbers": []
+    },
+    {
+      "claim": "安塞尔姆爵士厉声追问罗杰·贝拉米在哪，年轻秘书端着茶盘从后屋走进来，一眼看到众人便停住脚步、托盘上的杯子开始作响。",
+      "quote": "In his shirtsleeves, rolled up, he was carrying a tray. He halted the moment he spotted us.",
+      "anchor": "text/ch03_chapter_3.txt:71 4578-4669",
+      "numbers": []
+    },
+    {
+      "claim": "安塞尔姆爵士沉下脸，直接告诉年轻秘书：奈杰尔爵士已被枪杀。",
+      "quote": "Sir Anselm frowned. “Sir Nigel has been shot dead.”",
+      "anchor": "text/ch03_chapter_3.txt:83 5401-5452",
+      "numbers": []
+    },
+    {
+      "claim": "尤普顿夫人取回听筒，格拉迪丝在电话里答话：奈杰尔爵士是四点一刻（4:15）中枪的，但她没听见枪响，只听见他说自己中枪、听见他倒下；这次通话是他前一天约好的，要接去伦敦的大英博物馆埃及部。",
+      "quote": "Quarter past four. But I didn’t hear a shot. I only heard him say that he’d been shot.",
+      "anchor": "text/ch03_chapter_3.txt:128 7931-8017",
+      "numbers": [
+        "Quarter past four",
+        "4:15"
+      ]
+    },
+    {
+      "claim": "贝拉米反驳说，他无法确定准确时间，但他听到的那一枪更接近整点而不是四点一刻，而且来自小屋后方、不是前方。",
+      "quote": "the shot I heard was closer to the hour than a quarter past. It came from somewhere behind the cottage, not the front",
+      "anchor": "text/ch03_chapter_3.txt:149 9796-9913",
+      "numbers": [
+        "4:15"
+      ]
+    }
+  ],
+  "relations": [
+    "罗杰·贝拉米（Roger Bellamy，文中称 Young Bellamy）是奈杰尔·佩弗里尔爵士的私人秘书，晚宴上已被介绍给叙述者（原文：\"I’d met Sir Nigel’s private secretary at dinner.\"）",
+    "佩弗里尔夫人（Lady Peveril）是安塞尔姆爵士（Sir Anselm）的妻子，听到“小屋的电话分机”后第一个冲向小屋",
+    "格拉迪丝（Gladys）是电话交换台的接线员，习惯偷听用户通话，负责把奈杰尔爵士的 4:15 通话接去伦敦",
+    "布莱斯医生（Dr. Bryce）是本地医生，其妻看管诊所（surgery）；他出诊时被格拉迪丝找来",
+    "艾尔西（Elsie）是主宅的女仆，案发时在后门送三明治与司康饼",
+    "叙述者是尤普顿夫人（Lady Upton），格拉迪丝在电话里这样称呼她；她与约翰（John）同行，借用他的手帕取下听筒",
+    "奈杰尔·佩弗里尔爵士（Sir Nigel）是安塞尔姆爵士的亲属，被发现死于小屋，死因为背部枪伤"
+  ],
+  "numbers": [
+    "Chapter 3",
+    "4:15",
+    "4:15",
+    "4:15",
+    "Quarter past four",
+    "ten to five",
+    "five o’clock",
+    "four",
+    "one shot"
+  ]
+}

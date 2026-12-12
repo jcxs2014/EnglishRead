@@ -1,0 +1,76 @@
+{
+  "ch": 19,
+  "facts": [
+    {
+      "claim": "达尔西小姐回到村里，与叙述者在花园老椴树下喝茶，随后推测 Sir Nigel 战时是双面间谍、可能仍在为德国人办事（因为英国政府其实对那些图纸没兴趣）。",
+      "quote": "since the British Government was not actually interested in those plans, and since he was a double agent during the war",
+      "anchor": "text/ch19_chapter_19.txt:17 297-416",
+      "in": true
+    },
+    {
+      "claim": "达尔西小姐说明政府人员并没有真的逮捕她，而是让她配合演这出戏，好让真正的外国特工放松警惕。",
+      "quote": "We simply decided to play along with it. The Home Office chaps were very concerned about Sir Nigel’s murder",
+      "anchor": "text/ch19_chapter_19.txt:32 1594-1701",
+      "in": true
+    },
+    {
+      "claim": "莉弗西德小姐转述 Tom Wade 选她做发明与图纸监护人的理由：她一向对他很不友好。",
+      "quote": "He told me he’d chosen me to be the guardian of his inventions and designs because I’ve always been so unfriendly to him.",
+      "anchor": "text/ch19_chapter_19.txt:68 3886-4007",
+      "in": true
+    },
+    {
+      "claim": "Wade 还立了遗嘱附件（codicil），使这些图纸在法律上归她所有，旁人无从主张。",
+      "quote": "He even wrote a codicil to make it official, so that the papers would be legally mine",
+      "anchor": "text/ch19_chapter_19.txt:74 4206-4291",
+      "in": true
+    },
+    {
+      "claim": "她把重要图纸混在寄给伦敦出版商的书稿里寄往大英博物馆，托一位在馆内当门厅服务员的亲戚保管。",
+      "quote": "I started mailing things to the Museum instead. I really do have a relative who works there as a hall attendant.",
+      "anchor": "text/ch19_chapter_19.txt:92 5128-5240",
+      "in": true
+    },
+    {
+      "claim": "约翰读报：政府突袭了 Hampstead 的全俄合作协会（ARCOS），在其地下室查获大量敏感的英国政府与军方文件以及密码发报机。",
+      "quote": "The Government has raided the offices of the All Russian Co-operative Society in Hampstead, a Soviet organization meant to promote business ties with Britain.",
+      "anchor": "text/ch19_chapter_19.txt:113 6362-6520",
+      "in": true
+    },
+    {
+      "claim": "工地挖出的“金色之物”并非约翰苦寻的埃及神像，而是一枚精美细致的盎格鲁-撒克逊别针，约翰当场就迷上了它。",
+      "quote": "it turned out that it wasn’t his idol. Rather, it was a beautiful, detailed Anglo-Saxon pin",
+      "anchor": "text/ch19_chapter_19.txt:125 7506-7597",
+      "in": true
+    },
+    {
+      "claim": "这枚别针（不同于失踪的埃及神像）上了所有报纸，理查德因此发来电报——他要回家了。",
+      "quote": "News of the pin, because unlike the missing Egyptian idol, this artifact made all the newspapers, brought a telegram from Richard. He was coming home.",
+      "anchor": "text/ch19_chapter_19.txt:131 8183-8333",
+      "in": true
+    }
+  ],
+  "relations": [
+    "叙述者 Lady Caroline：约翰之妻（仆人称她 Miss / Your Ladyship），本章主要与达尔西小姐对话、去医院听莉弗西德小姐讲述。",
+    "约翰（John）：卡罗琳的丈夫，热衷考古发掘与上议院政治，想借 ARCOS 事件打击 Sir Anselm。",
+    "达尔西小姐（Miss Daley）：与卡罗琳亦师亦友，曾警告她别插手此事（“leave the matter alone”），与 Sir Nigel 旧识且互相提防，战后回村。",
+    "莉弗西德小姐（Miss Liverseed）：村图书馆员，Tom Wade 生前指定的图纸监护人、遗嘱附件受益人；被政府“假逮捕”以掩护行动，住院后向卡罗琳讲述经过。",
+    "Tom Wade：已故发明家，Mr. Keeling 的叔父；生前多疑，把全部图纸交给莉弗西德小姐保管。",
+    "Mr. Keeling：自称 Tom Wade 的侄子，莉弗西德小姐觉得他“有些不对劲”，怀疑并非真正的侄子。",
+    "Sir Nigel：已被谋杀的情报人员，战时双面间谍，可能仍在为德国人做事；与 Sir Anselm 对立。",
+    "彼得（Peter）：工地工人，曾是莉弗西德小姐的学生（“his favorite schoolmistress”），对老师杀人一事并不在意。",
+    "理查德（Richard）：因别针上报纸而发电报说要回家；卡罗琳还需设法让达尔西小姐接受他（具体亲属关系本章未明说）。",
+    "霍普金斯小姐（Miss Hopkins）：Tom Wade 的邻居，卡罗琳推测她是没能得手的外国特工（受房东 Relish 太太紧盯）。",
+    "格拉迪斯（Gladys）与加纳小姐（Miss Garner）：格拉迪斯在电话里听到加纳小姐谈论达尔西小姐，政府人员据此来找达尔西小姐配合演戏。"
+  ],
+  "numbers": [
+    "Chapter 19",
+    "part0022",
+    "a few days later",
+    "a few more days",
+    "May of 1927",
+    "the 1920s",
+    "book 2",
+    "for years"
+  ]
+}

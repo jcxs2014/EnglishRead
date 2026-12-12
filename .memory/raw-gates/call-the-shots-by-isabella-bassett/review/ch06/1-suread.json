@@ -1,0 +1,77 @@
+{
+  "chapter": "ch06",
+  "facts": [
+    {
+      "claim": "戴利小姐听到奈杰尔爵士死讯后不久便告辞离开，明显心神不宁却不肯说明原因，夫人没有追问，只把自己的车和司机派去送她回家。",
+      "quote": "She had been visibly upset, but had not told me why.",
+      "anchor": "text/ch06_chapter_6.txt:11 59-111",
+      "numbers": []
+    },
+    {
+      "claim": "夫人从戴利的反应推断她与奈杰尔爵士相当熟识，并回想戴利曾在伦敦白厅替政府里的某位要人当秘书，怀疑那人就是奈杰尔爵士。",
+      "quote": "I could guess from her reaction that she had known Sir Nigel quite well.",
+      "anchor": "text/ch06_chapter_6.txt:17 490-562",
+      "numbers": []
+    },
+    {
+      "claim": "夫人夜里复盘时间线，想起当天下午在林中遇到本地图书管理员利弗西德小姐，按她估算已过 4:15，且对方正是从小屋方向走来。",
+      "quote": "By my estimation, it had been after 4:15, and she’d been coming from the right direction.",
+      "anchor": "text/ch06_chapter_6.txt:38 4603-4692",
+      "numbers": [
+        "4:15"
+      ]
+    },
+    {
+      "claim": "次日早晨牧师打电话来替妹妹告病，戴利小姐因此没来上班；夫人不信这套说辞，怀疑戴利是在躲她。",
+      "quote": "the Vicar telephoned to inform me that his sister was indisposed.",
+      "anchor": "text/ch06_chapter_6.txt:41 4842-4907",
+      "numbers": []
+    },
+    {
+      "claim": "加纳与奥格登两位小姐登门报信：村里来了政府人员，一辆黑车停在邮局前，三名穿深色西装的男人把邮局里的人全请出去，专门盘问格拉迪斯。",
+      "quote": "They went to speak to Gladys. I saw a black car pull up to the Post Office and three men in dark suits come out.",
+      "anchor": "text/ch06_chapter_6.txt:80 6386-6498",
+      "numbers": [
+        "three"
+      ]
+    },
+    {
+      "claim": "加纳小姐当面把嫌疑指向戴利小姐，理由是她曾替政府里的男人做事，并追问夫人有没有问过戴利案发时人在哪里；夫人当场替戴利辩白遮掩。",
+      "quote": "Forgive me, Lady Upton, I know how fond you are of the girl, but I was referring to Miss Daley.",
+      "anchor": "text/ch06_chapter_6.txt:110 8164-8259",
+      "numbers": []
+    },
+    {
+      "claim": "众人坐下来核对时间线，夫人引格拉迪斯的证词，把奈杰尔爵士中枪的时刻钉死在 4:15。",
+      "quote": "And we know from Gladys’ evidence that Sir Nigel was shot at 4:15.",
+      "anchor": "text/ch06_chapter_6.txt:167 13149-13215",
+      "numbers": [
+        "4:15"
+      ]
+    },
+    {
+      "claim": "奥格登小姐提出他们听到的那声枪响“几乎像是警告枪”，夫人随即主张必须查出是谁开了这一枪，因为开枪者可能看见了凶手。",
+      "quote": "Now that I think about it,” Miss Ogden said, “it almost sounded like a warning shot.",
+      "anchor": "text/ch06_chapter_6.txt:194 14544-14628",
+      "numbers": []
+    }
+  ],
+  "relations": [
+    "厄普顿夫人（叙述者）与戴利小姐：主雇关系；夫人一面替她挡下加纳的怀疑，一面暗查她的行踪与旧关系。",
+    "戴利小姐与奈杰尔爵士：伦敦旧识（可能为白厅同僚或更亲密关系），五月节庆典上却互不搭理；爵士死后她失态，次日称病缺席。",
+    "加纳小姐与奥格登小姐：结伴串门、共同查案的乡邻；加纳尖锐多疑，奥格登温和、负责打圆场。",
+    "加纳小姐把利弗西德小姐、霍普金斯小姐、戴利小姐三人并列为嫌犯，理由是案发时她们都在林中且尚无动机可排除。",
+    "格拉迪斯是图姆林太太的女儿、最先报案者；政府人员到邮局盘问她，另一批人上了博蒙特庄园。",
+    "夫人与丈夫约翰：她认定与约翰商量无用，遂把对戴利的猜疑全部藏在心里。"
+  ],
+  "numbers": [
+    "6",
+    "4:15",
+    "4:05",
+    "4:10",
+    "4:30",
+    "ten minutes",
+    "fifteen minutes",
+    "three"
+  ]
+}

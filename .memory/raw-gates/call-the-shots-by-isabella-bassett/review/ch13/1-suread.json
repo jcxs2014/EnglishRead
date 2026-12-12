@@ -1,0 +1,77 @@
+{
+  "chapter": "ch13",
+  "facts": [
+    {
+      "claim": "离开前，Lady Upton 要求 Mrs. Salter 谨慎，除了丈夫之外不要把听到的内容告诉任何人；Mrs. Salter 答应保持沉默。",
+      "quote": "Before she left, I asked Mrs. Salter to be careful and not talk about what she’d heard to anyone, except perhaps her husband.",
+      "anchor": "notes/books/novels/call-the-shots-by-isabella-bassett/text/ch13_chapter_13.txt:11 28-153",
+      "numbers": []
+    },
+    {
+      "claim": "Mrs. Salter 走后，Miss Ogden 改口：年轻人出现在集会并不等于他是共产党，她推测他若为 Sir Nigel 工作，更可能是去侦察。",
+      "quote": "I’ve reconsidered—just because the young man was at the rally doesn’t mean he’s a Communist.",
+      "anchor": "notes/books/novels/call-the-shots-by-isabella-bassett/text/ch13_chapter_13.txt:17 493-585",
+      "numbers": []
+    },
+    {
+      "claim": "Lady Upton 向在场的老小姐们提出另一种可能：Mr. Bellamy 为保护英国利益枪杀 Sir Nigel，阻止他把机密卖给德国人。",
+      "quote": "Maybe Mr. Bellamy shot Sir Nigel to protect British interests, to prevent him from selling secrets to the Germans.",
+      "anchor": "notes/books/novels/call-the-shots-by-isabella-bassett/text/ch13_chapter_13.txt:32 1280-1394",
+      "numbers": []
+    },
+    {
+      "claim": "Miss Ogden 提议 Miss Hopkins 的角色是为 Mr. Bellamy 提供不在场证明；Lady Upton 认为两人的会面看起来不像事先安排。",
+      "quote": "“To provide an alibi for Mr. Bellamy?” suggested Miss Ogden.",
+      "anchor": "notes/books/novels/call-the-shots-by-isabella-bassett/text/ch13_chapter_13.txt:47 2218-2278",
+      "numbers": []
+    },
+    {
+      "claim": "Lady Upton 推出悖论：唯一不可能开枪的时点正是 4:15，因为在此前后几分钟内，Bellamy 或 Hopkins 必有一人会听到枪声。",
+      "quote": "But it seems like the only time he could not actually have been shot was at 4:15.",
+      "anchor": "notes/books/novels/call-the-shots-by-isabella-bassett/text/ch13_chapter_13.txt:56 3461-3542",
+      "numbers": [
+        "4:15"
+      ]
+    },
+    {
+      "claim": "Miss Garner 提醒众人还有 Mr. Keeling 也在找舅舅的文件，且文件的存在正是他先提起的；Lady Upton 追问办公室被闯入是在 Keeling 翻检遗产之前还是之后，得知是之后，遂排除外甥闯入行窃。",
+      "quote": "I meant that he is also looking for his uncle’s papers",
+      "anchor": "notes/books/novels/call-the-shots-by-isabella-bassett/text/ch13_chapter_13.txt:110 6348-6402",
+      "numbers": []
+    },
+    {
+      "claim": "Lady Upton 问起 Sir Anselm 战时的生意；Miss Garner 回忆他投资的公司向瑞士运送大量货物，被怀疑最终运往德国，但此事从未被证实。",
+      "quote": "A company he’d invested in was shipping a lot of goods to Switzerland.",
+      "anchor": "notes/books/novels/call-the-shots-by-isabella-bassett/text/ch13_chapter_13.txt:149 8607-8677",
+      "numbers": []
+    },
+    {
+      "claim": "当晚 Miss Garner 打电话怀疑 Miss Daley 是苏联间谍；Lady Upton 反驳说 Trinity College 属于剑桥大学，与牧师的妹妹无关，但两人都忘了政府对 Gladys 的指示，在电话里说得太随意。",
+      "quote": "I know you don’t want to consider it, not with any sincerity, but what if Miss Daley is involved?",
+      "anchor": "notes/books/novels/call-the-shots-by-isabella-bassett/text/ch13_chapter_13.txt:188 11958-12055",
+      "numbers": []
+    }
+  ],
+  "relations": [
+    "Mrs. Salter：乡村医生的妻子，向 Lady Upton 转述村里传闻（剑桥招募苏联间谍），并承诺除丈夫外不外传。",
+    "Miss Ogden 与 Miss Garner：Lady Upton 的茶客与推理同伴；Ogden 倾向善意解释，Garner 多疑且不断抛出新的怀疑对象。",
+    "Mr. Bellamy：Sir Nigel 的秘书，案发时在 Peveril 小屋，被怀疑与 Miss Hopkins 串供。",
+    "Miss Hopkins：为 Bellamy 提供不在场证明的女子，其与 Bellamy 的会面被 Lady Upton 认为不像预谋。",
+    "Mr. Keeling：Tom Wade 的外甥，正在寻找舅舅失踪的文件，并先向众人提起这批文件。",
+    "Miss Daley：牧师的妹妹，被 Miss Garner 怀疑为苏联招募的间谍；Lady Upton 为其辩护。",
+    "Sir Anselm：与 Sir Nigel 同姓的乡绅，战时投资的公司被查向瑞士运送可疑货物（本章未说明其与 Sir Nigel 的亲属关系）。",
+    "John：Lady Upton 的丈夫，此前向她提出“秘密发明与图纸”的思路，她此刻开始怀疑他判断有误。"
+  ],
+  "numbers": [
+    "13",
+    "4:15",
+    "two people",
+    "one of two reasons",
+    "a third possibility",
+    "a few minutes before or a few minutes after",
+    "for hours",
+    "a few years back",
+    "the entire afternoon",
+    "one of the other Cambridge men"
+  ]
+}
