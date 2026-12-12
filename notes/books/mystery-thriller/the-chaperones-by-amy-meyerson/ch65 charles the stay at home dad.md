@@ -26,8 +26,8 @@ modified: "2026-12-12"
 
 - **中文理解**：叙述者坐在野餐桌旁，离其他家长远远的，责备自己对不起 Stella、对不起 Ray，错误多到数不清。叙述者从昨晚起没有吃软糖，头痛得也许再吃一颗就能缓解。
 - **关键词**：distance / berating / gummy
-- **为什么这样写**：先写坐得离人群远，再写自责对象并列出 Stella 和 Ray，最后写停吃软糖后头痛；距离和忍住不吃的动作先出现，自责的原因随后点名，头痛把忍耐写成身体代价。
-- **读者视角提示**：本块写了叙述者停吃软糖后头痛，也没有写头痛最后怎样缓解；自责只点名 Stella 和 Ray，本块没有展开每一件错事的经过。
+- **为什么这样写**：先写坐得离人群远，再写自责对象并列出 Stella 和 Ray，最后写自昨晚没吃软糖后头痛；距离和忍住不吃的动作先出现，自责的原因随后点名，头痛把忍耐写成身体代价。
+- **读者视角提示**：本块写了叙述者自昨晚没吃软糖后头痛，也没有写头痛最后怎样缓解；自责只点名 Stella 和 Ray，本块没有展开每一件错事的经过。
 
 > **原句 3:** "Since I’m the only person in earshot, it appears he’s also saying this to me. “Mona, she said she was going home to get a bag . . . she’s left me. She’s really left me.”"
 
