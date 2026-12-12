@@ -49,14 +49,25 @@ modified: "2026-12-12"
 **为什么这样写**：「帮忙」在这里等于接管；他替她安排身体，等于替她安排真相。她的愤怒和出汗说明她第一次遇到一个不能靠表演糊弄的对手——一个真的会陪她进诊室的人。
 **读者视角提示**：注意 He’s never been so involved——他越参与，她越危险；这也是他爱她的方式，所以没法简单拒绝。
 
-> **原句 4:** "“I believe you may be suffering from ROND. Rapid Onset Nutrient Deficiency.” ROND. That perks her attention. Something with a real name, something so real that it has an acronym. “For those of us in the Los Angeles area with severe symptoms who feel like we’re out of options, we meet at 3:30. AM. Yes, we know that you’ve become a night owl. Fill out the form in my bio for the address.”"
+> **原句 4:** "Not knowing what else to do, she goes for a frantic Hail Mary: “I haven’t even had my period since the miscarriage.”
+>
+> “You haven’t?” He looks very concerned. No period means she’s officially infertile. “I’m glad I got you the new doctor, Roger’s clearly not on top of this.”
+>
+> “It might be the start of menopause.”"
+
+**中文理解**：不知道还能怎么办，她抛出一个绝望的「万福玛利亚」：「我流产后就再没来过月经。」Leon 问「真的？」他非常担心；没有月经意味着她正式不孕了，他说幸好给她约了新医生，Roger 显然没抓住重点。她接着说：「也许是更年期的开始。」
+**关键词**：frantic Hail Mary / haven’t even had my period / officially infertile / new doctor / start of menopause
+**为什么这样写**：一个谎需要下一个谎来堵：她先说自己流产后没来月经，再把它升级成更年期。Leon 听到的是「不孕」，于是更坚定地要换医生；她越解释，越把自己推进医学检查。
+**读者视角提示**：注意她这辈子从未来过月经——「流产后没来」是双重谎言；这句话同时骗过了丈夫和医学常识。
+
+> **原句 5:** "“I believe you may be suffering from ROND. Rapid Onset Nutrient Deficiency.” ROND. That perks her attention. Something with a real name, something so real that it has an acronym. “For those of us in the Los Angeles area with severe symptoms who feel like we’re out of options, we meet at 3:30. AM. Yes, we know that you’ve become a night owl. Fill out the form in my bio for the address.”"
 
 **中文理解**：视频里的男人说她可能患的是 ROND，快速发作性营养缺乏。ROND。这个词让她竖起耳朵：一个有真名字的东西，真到有缩写。他接着说，洛杉矶地区症状严重、觉得无路可走的人，凌晨三点半见面；他们知道她已经成了夜猫子；填简介里的表格拿地址。
 **关键词**：ROND / perks her attention / real name / acronym / night owl
 **为什么这样写**：这个视频集齐了她此刻最需要的三样东西：一个名字、一个群体、一个时间。ROND 是否真实不重要，重要的是它有缩写；她的世界已经被医学名词折磨，现在她抓住另一个名词当救生圈。凌晨三点半正好匹配她的夜行生活，骗局和解决方案在同一个时间点重合。
 **读者视角提示**：注意 something so real that it has an acronym——她被「像真的」说服，而不是被「是真的」说服；这正是她一生做事的方式。
 
-> **原句 5:** "She’s never done something as completely unhinged, ludicrous, and downright brainless as clicking the link in anyone’s bio, but she did say would do anything."
+> **原句 6:** "She’s never done something as completely unhinged, ludicrous, and downright brainless as clicking the link in anyone’s bio, but she did say would do anything."
 
 **中文理解**：她从没做过像点开别人简介链接这么疯狂、荒唐、愚蠢的事，但她确实说过自己愿意做任何事。
 **关键词**：unhinged / ludicrous / brainless / clicking the link / would do anything

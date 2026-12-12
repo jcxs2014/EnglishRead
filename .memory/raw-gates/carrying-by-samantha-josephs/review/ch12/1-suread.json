@@ -1,0 +1,55 @@
+{
+  "book": "carrying-by-samantha-josephs",
+  "chapter": "ch12",
+  "text": "notes/books/novels/carrying-by-samantha-josephs/text/ch12_chapter_12.txt",
+  "facts": [
+    {
+      "fact": "下午近五点莱昂开灯叫醒玛莎，责问她没看短信和电话；因为基拉的母亲临时有工作，恩迪德放学后在学校干等了几个小时才被莱昂接走。",
+      "anchor": "“Keira’s mom had a work thing come up so she couldn’t take Enid home today. I called you to see if you could Uber to her, but you didn’t answer so Enid had to wait hours at the school until I could get her.”",
+      "start": 634,
+      "end": 841
+    },
+    {
+      "fact": "莱昂说她「几乎昼伏夜出」，要她去看睡眠专科医生，语气已从关心变成指责。",
+      "anchor": "“You need a sleep specialist. You’re nearly nocturnal now.”",
+      "start": 1371,
+      "end": 1430
+    },
+    {
+      "fact": "莱昂追问她的月经与子宫内膜异位、多囊卵巢，并擅自替她预约了费尔法克斯一位评价很高的妇科医生，还要陪她进诊室。",
+      "anchor": "“I’ve booked you an appointment with another gynecologist. In Fairfax, she’s very highly rated.”",
+      "start": 2659,
+      "end": 2755
+    },
+    {
+      "fact": "玛莎为阻止检查，谎称自己流产后就再没来过月经。",
+      "anchor": "“I haven’t even had my period since the miscarriage.”",
+      "start": 3295,
+      "end": 3348
+    },
+    {
+      "fact": "她进一步把停经解释为可能提前进入更年期，称有5%的女性在45岁前绝经。",
+      "anchor": "“Five percent of women have it before forty-five. Maybe all the health stuff triggered it early.”",
+      "start": 3631,
+      "end": 3728
+    },
+    {
+      "fact": "当晚她想到妇科检查会导致离婚、失去金钱与爱情，便到客厅沙发上一面吃薯片一面刷TikTok。",
+      "anchor": "She goes to the living room couch to munch on potato chips while scrolling through TikToks.",
+      "start": 4820,
+      "end": 4911
+    },
+    {
+      "fact": "她刷到一个只有12个赞、无话题标签的视频，邋遢男子自述有相同症状并称她可能患的是ROND——快速发作性营养缺乏症。",
+      "anchor": "“I believe you may be suffering from ROND. Rapid Onset Nutrient Deficiency.”",
+      "start": 5704,
+      "end": 5780
+    },
+    {
+      "fact": "视频称洛杉矶地区症状严重者可于凌晨3:30聚会，地址填在主页链接的表单里；从未点过别人主页链接的玛莎点了进去。",
+      "anchor": "She’s never done something as completely unhinged, ludicrous, and downright brainless as clicking the link in anyone’s bio, but she did say would do anything.",
+      "start": 6095,
+      "end": 6253
+    }
+  ]
+}
