@@ -1,0 +1,49 @@
+{
+ "book": "the-chaperones-by-amy-meyerson",
+ "chapter": "ch65",
+ "text": "notes/books/mystery-thriller/the-chaperones-by-amy-meyerson/text/ch65_charles_the_stay_at_home_dad.txt",
+ "facts": [
+  {
+   "fact": "叙述者回到营地时仍不知道雷在哪里，担心他出事",
+   "anchor": "I still have no idea where Ray is",
+   "start": 43,
+   "end": 76
+  },
+  {
+   "fact": "叙述者自昨晚起没有吃软糖，尽管头痛仍不想在此时处于迷幻状态",
+   "anchor": "had a gummy since last night",
+   "start": 1092,
+   "end": 1120
+  },
+  {
+   "fact": "众人认为没有索菲亚斯特拉就活不下来了，并希望直升机能及时赶到",
+   "anchor": "Now we have to hope that a helicopter can get here in time",
+   "start": 2085,
+   "end": 2143
+  },
+  {
+   "fact": "清晨雾中远处出现身影，后来发现是叙述者的丈夫雷回来了",
+   "anchor": "In the distance, a figure materializes in the morning haze",
+   "start": 5194,
+   "end": 5252
+  },
+  {
+   "fact": "叙述者对雷坦言自己对事业不满，又因是雷蒙德·赵的丈夫而感到压力",
+   "anchor": "being Raymond Zhao",
+   "start": 8810,
+   "end": 8828
+  },
+  {
+   "fact": "雷也向叙述者道歉，说自己不该和詹姆斯上床，是自己先犯的错",
+   "anchor": "I never should have slept with James",
+   "start": 8490,
+   "end": 8526
+  },
+  {
+   "fact": "结尾一家三口相拥时听到树林里传来爆裂声，像是枪声，随后又一声",
+   "anchor": "It sounded like a gunshot",
+   "start": 12884,
+   "end": 12909
+  }
+ ]
+}
