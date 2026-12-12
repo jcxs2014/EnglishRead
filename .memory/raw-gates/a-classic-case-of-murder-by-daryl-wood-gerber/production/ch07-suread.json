@@ -1,0 +1,67 @@
+{
+ "book": "a-classic-case-of-murder-by-daryl-wood-gerber",
+ "chapter": "ch07",
+ "text": "notes/books/mystery-thriller/a-classic-case-of-murder-by-daryl-wood-gerber/text/ch07_chapter_6.txt",
+ "facts": [
+  {
+   "fact": "EMT 说 guard 被下了 sleeping potion，猜是 benzo 类药物。",
+   "anchor": "He was given a sleeping potion for sure. A benzo is my bet.",
+   "start": 3226,
+   "end": 3285
+  },
+  {
+   "fact": "Kiki 说午夜听见 noise 起床，看见 Freddy 在院子里 creeping。",
+   "anchor": "I heard a noise at midnight and got out of bed. That’s when I saw him",
+   "start": 5830,
+   "end": 5899
+  },
+  {
+   "fact": "Freddy 说 restless 出去透气，约十五分钟后回房，妻子当时在 snoring。",
+   "anchor": "I came inside about fifteen minutes later and went to bed",
+   "start": 6322,
+   "end": 6379
+  },
+  {
+   "fact": "Xenia 称午夜到两点在与德国客户 Zoom 通话。",
+   "anchor": "I was on a Zoom call,” Xenia said",
+   "start": 5629,
+   "end": 5662
+  },
+  {
+   "fact": "Ozzie 称午夜去镇上 liquor store 买酒抽烟，想喝一口 belt。",
+   "anchor": "I went to a liquor store in town.",
+   "start": 7675,
+   "end": 7708
+  },
+  {
+   "fact": "Xenia 与 Gilbert 讨论估值，eBay 约一万八到两万美元。",
+   "anchor": "On eBay it draws around eighteen to twenty thousand.",
+   "start": 9057,
+   "end": 9109
+  },
+  {
+   "fact": "Freddy 说 novella 保了 half a million，被 Ozzie 质疑。",
+   "anchor": "Yes it is,” Freddy stated. “For half a million.",
+   "start": 9411,
+   "end": 9458
+  },
+  {
+   "fact": "Bates 说在 Bobb 房找到无标签 vial，diazepam 被磨碎下进 guard 杯中，溶后只有一点 mint 味。",
+   "anchor": "No label on the vial. We believe the thief ground up the medicine and slipped it into the guard’s mug",
+   "start": 14607,
+   "end": 14708
+  },
+  {
+   "fact": "vial 指纹被擦除，但 Zach 指出 Freddy 深陷债务，有盗书出售的动机。",
+   "anchor": "Fingerprints have been wiped off the vial",
+   "start": 15903,
+   "end": 15944
+  },
+  {
+   "fact": "Freddy 承认女儿 severe asthma、一直还逾期账单，但否认杀人，称被 framed。",
+   "anchor": "Yes, she has severe asthma.” Freddy sagged. “I’ve been paying off past-due bills",
+   "start": 16483,
+   "end": 16563
+  }
+ ]
+}
