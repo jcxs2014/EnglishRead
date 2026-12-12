@@ -60,7 +60,7 @@ modified: "2026-12-12"
 **中文理解**：但有东西抓住了那把 knife；她的呼吸变成短促的 shallow gasps；她意识到救下她的是他站起来握住了她握着刀刃的手。
 **关键词**：something had caught the knife、quick、shallow gasps、what had saved her from herself、wrapped his hand around hers、held on to the blade
 **为什么这样写**：knife 被抓住的结果先落地，呼吸急促随后补出身体反应，冒号后才揭开是他站起身握住她的手；先写险情解除，再写出手的人，读者跟着她的意识一步步确认。
-**读者视角提示**：本块只写他握住她握刀的手、她因此免于伤到自己；这把刀从哪里拿来、他何时决定上前，原文在此未明说，不要在本块补门口拾刀的经过。
+**读者视角提示**：本块只写他握住她握刀的手、她因此免于伤到自己；这把刀是她途经 Maya 厨房时拾起的削皮刀（本章前文已写明），他何时决定上前原文在此未明说，不要补门口拾刀的经过。
 
 > **原句 8:** "No sooner were her hands free than they were travelling up his neck, tangling in his hair. He pulled her against him, and she let out a small, involuntarily sound that somehow held everything she wasn’t able to say."
 
