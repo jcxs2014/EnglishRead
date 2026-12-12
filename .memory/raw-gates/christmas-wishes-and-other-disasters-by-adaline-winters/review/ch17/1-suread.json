@@ -1,0 +1,72 @@
+{
+  "chapter": "ch17",
+  "facts": [
+    {
+      "text": "群里 Frank 问保险是否覆盖，说去年被承诺欢乐夜结果急诊",
+      "anchor": "Has anyone checked whether our insurance covers this year",
+      "start": 324,
+      "end": 381
+    },
+    {
+      "text": "Clara 红毛衣裙黑过膝麂皮靴下楼，他评致命",
+      "anchor": "Clara in a red sweater dress and thigh-high black suede boots? Devastating.",
+      "start": 2188,
+      "end": 2263
+    },
+    {
+      "text": "前门顺滑不卡，他拿外套指尖擦她皮肤",
+      "anchor": "When I swung open the front door, the very well-fitting, well-oiled door didn’t stick in the slightest.",
+      "start": 2925,
+      "end": 3028
+    },
+    {
+      "text": "Barbara 介绍 Clara 与我们都爱的 Luke，几百人",
+      "anchor": "Joining us this year is our late Dot’s beautiful granddaughter",
+      "start": 4216,
+      "end": 4278
+    },
+    {
+      "text": "宣布包装礼物比赛转折：包装对象是搭档",
+      "anchor": "Your present will be your partner.",
+      "start": 5776,
+      "end": 5810
+    },
+    {
+      "text": "奖品金驯鹿：喷金塑料钉木座红带，一角短两眼异向；Frank 自制",
+      "anchor": "It was a trophy. Technically.",
+      "start": 7673,
+      "end": 7702
+    },
+    {
+      "text": "五分钟包装她穿纸擦过他那里，两人对视她挑嘴角问有问题吗",
+      "anchor": "She reached between my legs to pull the paper through, and the back of her hand brushed against my groin.",
+      "start": 10439,
+      "end": 10544
+    },
+    {
+      "text": "蝴蝶结散开她问介意钉耳朵否，为结构完整性，他拒",
+      "anchor": "Quick question. Are you particularly averse to having your ear stapled?",
+      "start": 13332,
+      "end": 13403
+    },
+    {
+      "text": "倒计时她把蝴蝶结塞进他嘴，他咬至哨响",
+      "anchor": "She winked and slapped the bow between my teeth.",
+      "start": 14315,
+      "end": 14363
+    },
+    {
+      "text": "评判设计经典圣诞加当代转折；她撕他发上胶带道歉，他说值得为那个笑容",
+      "anchor": "“For that smile.”",
+      "start": 16875,
+      "end": 16892
+    }
+  ],
+  "relations": [
+    "Clara 与 Luke 在全镇见证下亲密"
+  ],
+  "numbers": [
+    "五分钟",
+    "六点开始"
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "chapter": "ch18",
+  "facts": [
+    {
+      "text": "群里赌谁赢；Frank 押 Webbs 三十八年婚姻，Clara 说认识 Luke 二十一年",
+      "anchor": "Luke and I have known each other for twenty-one years.",
+      "start": 809,
+      "end": 863
+    },
+    {
+      "text": "雪中她转圈举臂对夜空说我们是被挑战的那对",
+      "anchor": "Clara spun in a circle and raised her arms in the air.",
+      "start": 1326,
+      "end": 1380
+    },
+    {
+      "text": "他让她臂下转圈像做过千百次；同床三夜后今夜寂寞",
+      "anchor": "I reached out and grabbed her hand, spinning her under my arm like we’d done this a thousand times.",
+      "start": 1843,
+      "end": 1942
+    },
+    {
+      "text": "楼梯口他帮脱靴，本意正经念头不正经",
+      "anchor": "I bent and helped slide it off her long leg. My intention was innocent enough, but my thoughts were anything but.",
+      "start": 2969,
+      "end": 3082
+    },
+    {
+      "text": "她近身说他是好礼物，他说包装的人最好",
+      "anchor": "“You made an excellent present,” she murmured.",
+      "start": 3467,
+      "end": 3513
+    },
+    {
+      "text": "她笑说有话题，他说不需鼓励；Walter 插嘴寂寞转客厅",
+      "anchor": "It’ll give the town something to talk about.”",
+      "start": 4005,
+      "end": 4050
+    },
+    {
+      "text": "他抹脸冷静：接下来数周检验是否误读她心意，在壁炉生火",
+      "anchor": "I swiped a hand down my face and tried to cool my blood.",
+      "start": 4448,
+      "end": 4504
+    },
+    {
+      "text": "Walter 飞入大叫热屁股，她笑翻解释热可可是 hot chocolate",
+      "anchor": "“Hot, steaming ass!” Walter flew into the room, landing on the back of Dot’s chair.",
+      "start": 5188,
+      "end": 5271
+    },
+    {
+      "text": "她捧杯说很久没这样开心，旧圣诞做作因工作说服买不需要的",
+      "anchor": "I haven’t had this much fun at Christmas in a long time.",
+      "start": 6221,
+      "end": 6277
+    },
+    {
+      "text": "她摘小球说本在主卧心愿盒、最近才上树，两人未添过",
+      "anchor": "She plucked a bauble from a branch and frowned. “Luke?”",
+      "start": 6999,
+      "end": 7054
+    },
+    {
+      "text": "她掰开小球弹开露暗格纸条落他腿上，Dot 笔迹：有些东西值得第二次机会",
+      "anchor": "She pried the seam apart, and the bauble popped open to reveal a hidden compartment and a piece of paper that fluttered onto my lap.",
+      "start": 7672,
+      "end": 7804
+    },
+    {
+      "text": "他读后树响咔，全灯灭只剩挂球处金灯；他低声我知道，闪后熄",
+      "anchor": "A soft click came from inside the branches. Every light on the tree went out, except one.",
+      "start": 9628,
+      "end": 9717
+    }
+  ],
+  "relations": [
+    "Clara 与 Luke 收到 Dot 的直接信息"
+  ],
+  "numbers": [
+    "二十一年",
+    "三夜"
+  ]
+}
