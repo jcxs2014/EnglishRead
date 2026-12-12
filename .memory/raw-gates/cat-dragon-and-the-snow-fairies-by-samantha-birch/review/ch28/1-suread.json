@@ -1,0 +1,55 @@
+{
+ "book": "cat-dragon-and-the-snow-fairies-by-samantha-birch",
+ "chapter": "ch28",
+ "text": "notes/books/novels/cat-dragon-and-the-snow-fairies-by-samantha-birch/text/ch28_chapter_27.txt",
+ "facts": [
+  {
+   "fact": "Hollis pressed his finger to Aloysia's lips after Aloysia woke in the bunk.",
+   "anchor": "he pressed his finger to her lips",
+   "start": 249,
+   "end": 282
+  },
+  {
+   "fact": "Lán and Shikha bickered in whispers about who would wake Banning.",
+   "anchor": "Lán and Shikha were already there, bickering in whispers about who would wake Banning",
+   "start": 715,
+   "end": 800
+  },
+  {
+   "fact": "Shikha turned a hefty, circular handle between carriages and the door fell open.",
+   "anchor": "Shikha had turned a hefty, circular handle between carriages",
+   "start": 3131,
+   "end": 3191
+  },
+  {
+   "fact": "Lán dangled the scout by the collar after her magic caught him by the lapel of his watch uniform.",
+   "anchor": "Lán dangled him by the collar",
+   "start": 4378,
+   "end": 4407
+  },
+  {
+   "fact": "The conductor told Aloysia that all he wanted was the necromalkin and offered her a First-Class compartment until her destination.",
+   "anchor": "All I want is the necromalkin",
+   "start": 3496,
+   "end": 3525
+  },
+  {
+   "fact": "The conductor reached for Littlewick and said a finger or two would be a small price to pay.",
+   "anchor": "A finger or two would be a small price to pay",
+   "start": 5132,
+   "end": 5177
+  },
+  {
+   "fact": "Aloysia twitched her wand and flung the conductor into the man in the doorway.",
+   "anchor": "Aloysia twitched her wand, flinging the conductor into the man in the doorway",
+   "start": 6931,
+   "end": 7008
+  },
+  {
+   "fact": "Shikha looked out at Hollis, the train lurched, and Shikha fell out of the carriage.",
+   "anchor": "Shikha looked out at Hollis. The icy wind whipped her hair around her. The train gave a lurch beneath them, and Shikha fell out of the carriage",
+   "start": 8605,
+   "end": 8748
+  }
+ ]
+}
