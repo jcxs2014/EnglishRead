@@ -1,0 +1,268 @@
+{
+  "chapter": 13,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/mystery-thriller/the-chaperones-by-amy-meyerson/ch13 stella the art teacher.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/mystery-thriller/the-chaperones-by-amy-meyerson/text/ch13_stella_the_art_teacher.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "The girls stop scaling trees. Even the two older sisters, who graduated elementary school before my time, make their way",
+          "ok": true,
+          "pos": 175
+        }
+      ],
+      "words": 48
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "It comes to me in a painting, a girl trying not to cry overlaid in thick layers of blue until she’s nearly invisible ben",
+          "ok": true,
+          "pos": 2665
+        }
+      ],
+      "words": 66
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "And if the ocean is as rocky as the kayak guides claim it will be, she won’t be coming tomorrow either. I can’t help but",
+          "ok": true,
+          "pos": 3156
+        }
+      ],
+      "words": 52
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "“Guys, stop,” I shout. “Don’t go where I can’t see you. And don’t leave the campsite.” They race down the path toward th",
+          "ok": true,
+          "pos": 5066
+        }
+      ],
+      "words": 51
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "“I hope you know this isn’t your job,” Cassie interjects before I’ve decided what to say to her. “But we wouldn’t be abl",
+          "ok": true,
+          "pos": 8148
+        }
+      ],
+      "words": 45
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "“Sawyer told me there’s a hunter from a thousand years ago who steals boys when they sleep. I saw him. When we looked fo",
+          "ok": true,
+          "pos": 11104
+        }
+      ],
+      "words": 47
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "I grab my plate from Raymond, knowing I’m too nervous and excited to take more than a few bites. This is really happenin",
+          "ok": true,
+          "pos": 13191
+        }
+      ],
+      "words": 30
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 64,
+        "关键词": 10,
+        "为什么这样写": 71,
+        "读者视角提示": 57
+      },
+      "cjk_ratio": {
+        "中文理解": 0.93,
+        "关键词": 0.16,
+        "为什么这样写": 0.95,
+        "读者视角提示": 0.92
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 72,
+        "关键词": 10,
+        "为什么这样写": 74,
+        "读者视角提示": 60
+      },
+      "cjk_ratio": {
+        "中文理解": 0.94,
+        "关键词": 0.15,
+        "为什么这样写": 0.94,
+        "读者视角提示": 0.94
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 59,
+        "关键词": 17,
+        "为什么这样写": 56,
+        "读者视角提示": 53
+      },
+      "cjk_ratio": {
+        "中文理解": 0.87,
+        "关键词": 0.22,
+        "为什么这样写": 0.92,
+        "读者视角提示": 0.84
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 52,
+        "关键词": 12,
+        "为什么这样写": 57,
+        "读者视角提示": 55
+      },
+      "cjk_ratio": {
+        "中文理解": 0.91,
+        "关键词": 0.16,
+        "为什么这样写": 0.9,
+        "读者视角提示": 0.93
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 56,
+        "关键词": 10,
+        "为什么这样写": 59,
+        "读者视角提示": 54
+      },
+      "cjk_ratio": {
+        "中文理解": 0.78,
+        "关键词": 0.16,
+        "为什么这样写": 0.94,
+        "读者视角提示": 0.84
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 60,
+        "关键词": 12,
+        "为什么这样写": 62,
+        "读者视角提示": 60
+      },
+      "cjk_ratio": {
+        "中文理解": 0.83,
+        "关键词": 0.2,
+        "为什么这样写": 0.85,
+        "读者视角提示": 0.94
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 38,
+        "关键词": 14,
+        "为什么这样写": 51,
+        "读者视角提示": 46
+      },
+      "cjk_ratio": {
+        "中文理解": 0.69,
+        "关键词": 0.21,
+        "为什么这样写": 0.91,
+        "读者视角提示": 0.74
+      }
+    }
+  ],
+  "form": {
+    "h1": "13. Stella, the art teacher",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 7,
+    "block_median": 6.0,
+    "block_range": [
+      4,
+      9
+    ],
+    "profile": "mystery-thriller",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 7,
+    "quote_long": 0,
+    "segments": 7,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 2494,
+    "block_target": [
+      5,
+      8
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 67 章中位 6、最高 9（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

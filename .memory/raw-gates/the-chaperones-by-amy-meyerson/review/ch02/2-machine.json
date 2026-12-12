@@ -1,0 +1,197 @@
+{
+  "chapter": 2,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/mystery-thriller/the-chaperones-by-amy-meyerson/ch02 chapter one friday morning 700 am.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/mystery-thriller/the-chaperones-by-amy-meyerson/text/ch02_chapter_one_friday_morning_7_00_a_m_nine.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "I weave around the near-empty lot at Ventura Harbor and park along the crystalline water that glitters to the horizon",
+          "ok": true,
+          "pos": 90
+        },
+        {
+          "text": "Monet could have painted it, although part of me had hoped today would be more like The Great Wave off Kanagawa, waters ",
+          "ok": true,
+          "pos": 341
+        }
+      ],
+      "words": 56
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "Despite my reservations about being the sole school representative on this trip, I know this weekend is an opportunity f",
+          "ok": true,
+          "pos": 766
+        }
+      ],
+      "words": 45
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "My boyfriend, on the other hand, isn’t so thrilled about it. He kept trying to convince me not to go",
+          "ok": true,
+          "pos": 1782
+        },
+        {
+          "text": "By the time we board the boat back to Ventura, Sneakergate—as the moms have taken to calling it—will be the furthest thi",
+          "ok": true,
+          "pos": 2374
+        }
+      ],
+      "words": 46
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "This weekend, I will confess to Cassie what’s been going on. Because she’s going to find out eventually. When she thinks",
+          "ok": true,
+          "pos": 7193
+        }
+      ],
+      "words": 39
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 77,
+        "关键词": 17,
+        "为什么这样写": 80,
+        "读者视角提示": 53
+      },
+      "cjk_ratio": {
+        "中文理解": 0.73,
+        "关键词": 0.2,
+        "为什么这样写": 0.94,
+        "读者视角提示": 0.93
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 80,
+        "关键词": 20,
+        "为什么这样写": 87,
+        "读者视角提示": 49
+      },
+      "cjk_ratio": {
+        "中文理解": 0.93,
+        "关键词": 0.2,
+        "为什么这样写": 0.92,
+        "读者视角提示": 0.91
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 54,
+        "关键词": 26,
+        "为什么这样写": 91,
+        "读者视角提示": 48
+      },
+      "cjk_ratio": {
+        "中文理解": 0.69,
+        "关键词": 0.25,
+        "为什么这样写": 0.83,
+        "读者视角提示": 0.76
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 55,
+        "关键词": 16,
+        "为什么这样写": 77,
+        "读者视角提示": 57
+      },
+      "cjk_ratio": {
+        "中文理解": 0.83,
+        "关键词": 0.26,
+        "为什么这样写": 0.86,
+        "读者视角提示": 0.84
+      }
+    }
+  ],
+  "form": {
+    "h1": "02. Chapter One: Friday Morning, 7:00 a.m., nineteen hours earlier",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 4,
+    "block_median": 6.0,
+    "block_range": [
+      4,
+      9
+    ],
+    "profile": "mystery-thriller",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 4,
+    "quote_long": 0,
+    "segments": 6,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 1351,
+    "block_target": [
+      2,
+      4
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 67 章中位 6、最高 9（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

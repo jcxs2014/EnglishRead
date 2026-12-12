@@ -1,0 +1,40 @@
+{
+  "chapter": "ch40",
+  "facts": [
+    {
+      "fact": "Emmy 在 common hut 打开桌面电脑，睡前查看电子邮件。",
+      "chars": "35-113",
+      "anchor": "I turn on the desktop"
+    },
+    {
+      "fact": "Emmy 取回柜台上正在冲泡的茶，并加入足够多的蜂蜜，甜到刺痛牙齿。",
+      "chars": "260-369",
+      "anchor": "I retrieve my tea brewing"
+    },
+    {
+      "fact": "Emmy 写信告诉朋友 “I’ll be there”。",
+      "chars": "747-781",
+      "anchor": "I’ll be there, I write"
+    },
+    {
+      "fact": "Emmy 每晚在离岛时都给母亲发邮件。",
+      "chars": "1031-1087",
+      "anchor": "Then I email my mother"
+    },
+    {
+      "fact": "Emmy 写下有个男人让她不舒服后，在写下句号前就把那句话删掉。",
+      "chars": "2214-2424",
+      "anchor": "I’m already erasing it"
+    },
+    {
+      "fact": "Emmy 把邮件主题改为 “You’ll Never Guess Who Cooked Me Lunch Today”，并在正文给出 three clues，最后一条线索是对方在做 hand-pulled noodles。",
+      "chars": "2799-3106",
+      "anchor": "You’ll Never Guess Who Cooked"
+    },
+    {
+      "fact": "Emmy 在 hut 里确认 firearm 已 double-locked 在 safe 中、radio 和 body cam 正在充电，然后倒在床上入睡，外面开始下雨。",
+      "chars": "3968-4168",
+      "anchor": "my firearm is double-locked"
+    }
+  ]
+}

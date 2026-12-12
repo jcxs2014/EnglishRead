@@ -1,0 +1,45 @@
+{
+  "chapter": "ch10",
+  "facts": [
+    {
+      "fact": "Sofía 和 Javi 坐在原木上看海浪撞击岩石海岸，其他家庭已提前赶往营地，Javi 仍脸色苍白。",
+      "chars": "103-126",
+      "anchor": "Javi and I sit on a log"
+    },
+    {
+      "fact": "Sofía 把 Javi 扶下原木，两人抓起背包沿路朝其他人去的方向走，Dave 已把他们的装备带到前面。",
+      "chars": "2208-2231",
+      "anchor": "I help him off the log."
+    },
+    {
+      "fact": "小亭处一名男子告诉 Sofía，他们的营地在 upper loop，要沿这条路经过洗手间和 lower loop 继续走。",
+      "chars": "2886-2916",
+      "anchor": "You all are at the upper loop."
+    },
+    {
+      "fact": "PO moms 已在左侧扎下 four tents，那里有一棵横向生长的树。",
+      "chars": "4713-4741",
+      "anchor": "their four tents to the left"
+    },
+    {
+      "fact": "Charles 背着太多袋子走过来，Sofía 从他肩上取下帐篷并把它扔到自己肩上。",
+      "chars": "6792-6822",
+      "anchor": "take the tent off his shoulder"
+    },
+    {
+      "fact": "Dave 跳起来帮 Charles，把杆子从帐篷上分开并开始展开帐篷，让 Charles 抓住其中一角。",
+      "chars": "10582-10601",
+      "anchor": "separates the poles"
+    },
+    {
+      "fact": "Cassie 把他们的睡袋扔进帐篷，然后走过来抱住 Sofía 的肩膀。",
+      "chars": "11341-11370",
+      "anchor": "tosses our sleeping bags into"
+    },
+    {
+      "fact": "Cassie 走到 Javi 身边，教他吹起他的露营枕头。",
+      "chars": "12408-12434",
+      "anchor": "blow up his camping pillow"
+    }
+  ]
+}

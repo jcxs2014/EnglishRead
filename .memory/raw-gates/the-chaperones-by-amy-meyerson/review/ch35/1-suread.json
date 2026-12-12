@@ -1,0 +1,40 @@
+{
+  "chapter": "ch35",
+  "facts": [
+    {
+      "fact": "Stella 想着自己很快就能偷偷溜走去见 Travis。",
+      "chars": "100-123",
+      "anchor": "sneak off to see Travis"
+    },
+    {
+      "fact": "Cassie 一直在跟踪 Stella 的动向，Stella 过了一会儿才意识到这一点。",
+      "chars": "1119-1146",
+      "anchor": "she was keeping track of me"
+    },
+    {
+      "fact": "晚饭后 Yoo-Jin 把一个垃圾袋递给 Stella，尽管 Stella 今晚不负责清理工作。",
+      "chars": "2474-2502",
+      "anchor": "Yoo-Jin hands me a trash bag"
+    },
+    {
+      "fact": "Cassie 叫女儿 Lily，命令她听 Ms. Stella 的话去参加清理。",
+      "chars": "4142-4167",
+      "anchor": "You heard Ms. Stella. Go."
+    },
+    {
+      "fact": "Dave 宣布 talent show 将在 fifteen minutes 后开始。",
+      "chars": "4789-4816",
+      "anchor": "commence in fifteen minutes"
+    },
+    {
+      "fact": "Stella 从 Charles 手里拿了 two 颗 gummies，放进自己的后侧口袋留待之后和 Travis 一起吃。",
+      "chars": "5813-5837",
+      "anchor": "I take two from his hand"
+    },
+    {
+      "fact": "Stella 不假装去洗手间或 Visitor Center 打电话，直接沿着小路走下去，不回头看。",
+      "chars": "6093-6118",
+      "anchor": "I just walk down the path"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "chapter": "ch25",
+  "facts": [
+    {
+      "fact": "Emmy 从 UTV 上跳下来。",
+      "chars": "204-230",
+      "anchor": "Emmy bounds out of the UTV"
+    },
+    {
+      "fact": "Emmy 请所有人留在 truck 里等她回来。",
+      "chars": "722-746",
+      "anchor": "Please stay in the truck"
+    },
+    {
+      "fact": "Ranger Sam 通过无线电告诉 Emmy，他已把所有人集中到 upper loop。",
+      "chars": "1482-1510",
+      "anchor": "rounded up at the upper loop"
+    },
+    {
+      "fact": "Emmy 通过无线电告诉 Ranger Sam，跟她在一起的两名成人都已经确认是医生。",
+      "chars": "1829-1849",
+      "anchor": "They’re both doctors"
+    },
+    {
+      "fact": "Ranger Sam 通过无线电告诉 Emmy，情况是 Six missing。",
+      "chars": "2129-2140",
+      "anchor": "Six missing"
+    },
+    {
+      "fact": "Emmy 把身体拖过第一块大圆石，进入第一个暗海湾。",
+      "chars": "2804-2830",
+      "anchor": "She hauls her body over it"
+    },
+    {
+      "fact": "Emmy 确认那团隆起是一块覆着 hairlike kelp 的岩石。",
+      "chars": "3631-3658",
+      "anchor": "a rock, covered in hairlike"
+    },
+    {
+      "fact": "Emmy 决定走到海岸消失入海、水接管海岸的点，以确切确认没有尸体。",
+      "chars": "4549-4575",
+      "anchor": "where the water takes over"
+    }
+  ]
+}

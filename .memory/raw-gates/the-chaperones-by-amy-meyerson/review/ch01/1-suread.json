@@ -1,0 +1,45 @@
+{
+  "chapter": "ch01",
+  "facts": [
+    {
+      "fact": "Sofía 把手伸向身旁睡袋确认儿子是否受惊，拍摸后发现 no body beneath；她拉起 LED lantern 照亮帐篷，确认自己 alone 在帐篷里、Javi is gone。",
+      "chars": "263-964",
+      "anchor": "no body beneath"
+    },
+    {
+      "fact": "Sofía 冲向 only a few feet away 的 Berg-Zhaos 帐篷，在门口弯腰打开帐篷门。",
+      "chars": "1121-1408",
+      "anchor": "only a few feet away"
+    },
+    {
+      "fact": "Sofía 数了 four sleeping bags，其中 two 是空的；两个有身体的睡袋一个是 large adult、另一个小的就是 Kai，Lei 不在自己的帐篷里。",
+      "chars": "1457-1709",
+      "anchor": "counts four sleeping bags"
+    },
+    {
+      "fact": "Sofía 对 Charles 说 The boys are missing，并问男孩们是否与 Raymond 在一起；Charles 说 Raymond never came，probably stayed with his guys by the kitchen。",
+      "chars": "2160-2419",
+      "anchor": "with his guys by the kitchen"
+    },
+    {
+      "fact": "Charles 把头探进 cooks 的帐篷，Sofía 从他肩后看到 two men lie motionless 在睡袋里，Ray 不在那里，男孩们也不在那里。",
+      "chars": "3901-4069",
+      "anchor": "two men lie motionless"
+    },
+    {
+      "fact": "Sofía 问厨师 Have you seen Ray，Evan 承认自 storm 开始以来他们就没有见过 Ray。",
+      "chars": "4514-5041",
+      "anchor": "since the storm started"
+    },
+    {
+      "fact": "Stefan 提议男孩 went to the bathroom，Sofía 随后打开 one latrine door 又打开下一个，在里面没有找到男孩，确认男孩们不是和 Raymond 在一起。",
+      "chars": "5094-5264",
+      "anchor": "opens one latrine door"
+    },
+    {
+      "fact": "家长们在 common area 聚集后，Sofía 带着家长们朝 toward the lower loop 出发寻找男孩，Charles races after them 追了上来。",
+      "chars": "5787-7284",
+      "anchor": "toward the lower loop"
+    }
+  ]
+}

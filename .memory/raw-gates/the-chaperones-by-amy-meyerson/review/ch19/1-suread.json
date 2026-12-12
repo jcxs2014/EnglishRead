@@ -1,0 +1,40 @@
+{
+  "chapter": "ch19",
+  "facts": [
+    {
+      "fact": "Sofía 让 Javi 跟 Lei 和 Charles 先去 kayak center, 说自己 in a few minutes 后会在那里会合, 不会错过船。",
+      "chars": "406-562",
+      "anchor": "head up to the kayak center"
+    },
+    {
+      "fact": "Cassie 从 hike 下来的 path 走到 trail 底部时差点撞上 Sofía, 把手按在胸口说 Sofía 吓到了她。",
+      "chars": "807-877",
+      "anchor": "She nearly runs into me"
+    },
+    {
+      "fact": "Sofía 把 Javi 转述的话告诉 Cassie: Lily 曾问 Javi 他是否 legal。",
+      "chars": "3993-4022",
+      "anchor": "She asked him if he was legal"
+    },
+    {
+      "fact": "Sofía 告诉 Cassie 这件事发生在 Google Classroom 上, Sawyer 不在他们 project 里, project 里只有 Javi, Lily 和 River。",
+      "chars": "5968-6083",
+      "anchor": "just Javi, Lily, and River"
+    },
+    {
+      "fact": "Cassie 问 Sofía 有没有想过 Javi 把这件事编造了出来。",
+      "chars": "6963-7010",
+      "anchor": "Javi made it up"
+    },
+    {
+      "fact": "Sofía 把 Cassie 给的 clothes 和 hiking boots 塞进 backpack, 并让 Javi 收拾行李说他们要离开。",
+      "chars": "8715-9083",
+      "anchor": "start shoving clothes into it"
+    },
+    {
+      "fact": "Sofía 把手放在 Javi 肩上, 带他朝通往 kayak huts 的路径走去, 离开 Cassie 给他们的 tent。",
+      "chars": "11233-11375",
+      "anchor": "leads to the kayak huts"
+    }
+  ]
+}

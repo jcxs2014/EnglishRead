@@ -1,0 +1,261 @@
+{
+  "chapter": 12,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/mystery-thriller/the-chaperones-by-amy-meyerson/ch12 mona the pta mom.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/mystery-thriller/the-chaperones-by-amy-meyerson/text/ch12_mona_the_pta_mom.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "The sun kisses my cheeks as I step toward the bow of the boat and take in Prisoner’s Harbor",
+          "ok": true,
+          "pos": 22
+        },
+        {
+          "text": "But we’re here now, and it’s so beautiful, it fills me with a sense of promise. My plan is in motion, if a little improv",
+          "ok": true,
+          "pos": 273
+        }
+      ],
+      "words": 45
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "Throughout the two-hour boat ride, my mind kept drifting to him",
+          "ok": true,
+          "pos": 472
+        },
+        {
+          "text": "I check my phone. There’s no service. I can’t warn Brady again, can’t know if he got my earlier message. I have no clue ",
+          "ok": true,
+          "pos": 698
+        }
+      ],
+      "words": 43
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "In the privacy of my own home, where I could curse and pace and openly panic, I did a thorough audit of the books. That’",
+          "ok": true,
+          "pos": 5153
+        },
+        {
+          "text": "And while the signature was a convincing approximation of my own, the handwriting on the pay-to-the-order-of line wasn’t",
+          "ok": true,
+          "pos": 5665
+        }
+      ],
+      "words": 64
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "I knew we were paying for Brady’s dad’s around-the-clock, in-home care. I knew that didn’t come cheap. I just didn’t rea",
+          "ok": true,
+          "pos": 7958
+        }
+      ],
+      "words": 42
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "We had a plan, one that would take some time but would have gone off without a hitch—if Cassie hadn’t decided that the b",
+          "ok": true,
+          "pos": 11330
+        }
+      ],
+      "words": 33
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "At this rate, it will be another six hours before I get to the campground, almost nightfall",
+          "ok": true,
+          "pos": 11620
+        },
+        {
+          "text": "I try to catch myself by hopping up, only, as I do, my left foot bends at an odd angle. Then I feel my ankle pop",
+          "ok": true,
+          "pos": 11997
+        }
+      ],
+      "words": 44
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 51,
+        "关键词": 13,
+        "为什么这样写": 74,
+        "读者视角提示": 69
+      },
+      "cjk_ratio": {
+        "中文理解": 0.68,
+        "关键词": 0.25,
+        "为什么这样写": 0.94,
+        "读者视角提示": 0.76
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 72,
+        "关键词": 10,
+        "为什么这样写": 87,
+        "读者视角提示": 76
+      },
+      "cjk_ratio": {
+        "中文理解": 0.83,
+        "关键词": 0.22,
+        "为什么这样写": 0.93,
+        "读者视角提示": 0.84
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 89,
+        "关键词": 12,
+        "为什么这样写": 77,
+        "读者视角提示": 74
+      },
+      "cjk_ratio": {
+        "中文理解": 0.9,
+        "关键词": 0.18,
+        "为什么这样写": 0.92,
+        "读者视角提示": 0.94
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 68,
+        "关键词": 9,
+        "为什么这样写": 72,
+        "读者视角提示": 73
+      },
+      "cjk_ratio": {
+        "中文理解": 0.82,
+        "关键词": 0.19,
+        "为什么这样写": 0.94,
+        "读者视角提示": 0.92
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 46,
+        "关键词": 8,
+        "为什么这样写": 79,
+        "读者视角提示": 96
+      },
+      "cjk_ratio": {
+        "中文理解": 0.81,
+        "关键词": 0.2,
+        "为什么这样写": 0.87,
+        "读者视角提示": 0.84
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 65,
+        "关键词": 10,
+        "为什么这样写": 100,
+        "读者视角提示": 90
+      },
+      "cjk_ratio": {
+        "中文理解": 0.88,
+        "关键词": 0.2,
+        "为什么这样写": 0.93,
+        "读者视角提示": 0.93
+      }
+    }
+  ],
+  "form": {
+    "h1": "12. Mona, the PTA mom",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 6,
+    "block_median": 6.0,
+    "block_range": [
+      4,
+      9
+    ],
+    "profile": "mystery-thriller",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 6,
+    "quote_long": 0,
+    "segments": 10,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 2268,
+    "block_target": [
+      4,
+      7
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 67 章中位 6、最高 9（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

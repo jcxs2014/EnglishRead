@@ -1,0 +1,45 @@
+{
+  "chapter": "ch04",
+  "facts": [
+    {
+      "fact": "他们在顶层甲板的前排抢占三个金属座位。",
+      "chars": "612-634",
+      "anchor": "snag three metal seats"
+    },
+    {
+      "fact": "Charles 服下一颗 gummy，想以 THC 的持续微醺撑过这个周末。",
+      "chars": "2315-2328",
+      "anchor": "I pop a gummy"
+    },
+    {
+      "fact": "Charles 把 Kai 抱到自己腿上，让 Javi 坐下。",
+      "chars": "4234-4255",
+      "anchor": "I lug Kai onto my lap"
+    },
+    {
+      "fact": "Sofía 点头后，三个男孩跟随 Charles 走向楼梯。",
+      "chars": "9439-9459",
+      "anchor": "three boys follow me"
+    },
+    {
+      "fact": "Javi 的呕吐物弄脏 Charles 的新 Off-White sneakers。",
+      "chars": "13183-13199",
+      "anchor": "hurls at my feet"
+    },
+    {
+      "fact": "Ray 倚着栏杆猛烈呕吐。",
+      "chars": "14400-14415",
+      "anchor": "spews violently"
+    },
+    {
+      "fact": "Ray 把手臂揽住 Charles，低声说 “Sorry.”",
+      "chars": "18534-18556",
+      "anchor": "puts his arm around me"
+    },
+    {
+      "fact": "Charles 决定在这个周末结束与 Cassie 的关系。",
+      "chars": "19302-19324",
+      "anchor": "end things with Cassie"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "chapter": "ch17",
+  "facts": [
+    {
+      "fact": "Charles把垃圾袋顶部拧紧并放进指定垃圾柜，一餐后该柜子几乎满了。",
+      "chars": "43-185",
+      "anchor": "twist the top of a garbage bag"
+    },
+    {
+      "fact": "Brady向Charles借手机，Charles从后兜掏出手机并递给他。",
+      "chars": "721-921",
+      "anchor": "Mind if I borrow your phone?"
+    },
+    {
+      "fact": "Ray拉着Charles的手把他带到厨房区附近一棵树后并用力亲他。",
+      "chars": "4275-4402",
+      "anchor": "pulls me behind a tree"
+    },
+    {
+      "fact": "Ray告诉Charles，投资公司联系他的经纪人，带来一处SoHo的thirty-thousand square feet空间，开Pan-Asian版Eataly。",
+      "chars": "9195-9355",
+      "anchor": "thirty-thousand square feet"
+    },
+    {
+      "fact": "Charles说出他以为的LA地点Century City，Ray回答说计划一直是New York first。",
+      "chars": "9810-10122",
+      "anchor": "plan has always been New York"
+    },
+    {
+      "fact": "Brady把Charles的手机递还给他，说打给Mona时直接转到了voicemail。",
+      "chars": "13336-13542",
+      "anchor": "Straight to voicemail"
+    },
+    {
+      "fact": "Charles朝营地对面的浴室向Cassie示意，Cassie点头、捏了丈夫的肩膀后走向厕位并排队。",
+      "chars": "14169-14401",
+      "anchor": "gesture with my head toward"
+    },
+    {
+      "fact": "Cassie说这个下午Dave带Lily去kayaking，之后两人在Visitor Center见面。",
+      "chars": "14827-15130",
+      "anchor": "meet at the Visitor Center"
+    }
+  ]
+}

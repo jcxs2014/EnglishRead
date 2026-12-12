@@ -1,0 +1,45 @@
+{
+  "chapter": "ch16",
+  "facts": [
+    {
+      "fact": "Mona 坐在地上，转动自己的脚来检查脚踝。",
+      "chars": "78-155",
+      "anchor": "Mona, the PTA mom"
+    },
+    {
+      "fact": "男孩们赶到 Mona 身边，其中一人怀疑地看着她肿胀的脚。",
+      "chars": "476-536",
+      "anchor": "The boys reach me, and on"
+    },
+    {
+      "fact": "Mona 用左脚迈了一步，脚踝立刻弯折失力。",
+      "chars": "618-682",
+      "anchor": "I take a step on my left"
+    },
+    {
+      "fact": "一名男孩说 boat 可能还没离开，提出跑回去让他们等 Mona，并建议她回 mainland 检查脚踝。",
+      "chars": "685-863",
+      "anchor": "“I don’t think the boat has"
+    },
+    {
+      "fact": "男孩把绷带缠在 Mona 的脚踝上，并用 clips 把绷带固定住。",
+      "chars": "1245-1627",
+      "anchor": "As my aspiring doctor winds"
+    },
+    {
+      "fact": "Two 名男孩把 Mona 扶了起来。",
+      "chars": "2409-2435",
+      "anchor": "Two of the boys help me up"
+    },
+    {
+      "fact": "男孩们看了 Mona 一分钟，然后继续向前赶路。",
+      "chars": "2861-2913",
+      "anchor": "The boys watch me for a m"
+    },
+    {
+      "fact": "Mona 一直跛行着走，决心在天黑前赶到家人身边。",
+      "chars": "3220-3290",
+      "anchor": "I keep limping along,"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "chapter": "ch12",
+  "facts": [
+    {
+      "fact": "Mona 挤过一对夫妇，成为第一个下船的人。",
+      "chars": "888-907",
+      "anchor": "scoot past a couple"
+    },
+    {
+      "fact": "Mona 按指示牌走 Del Norte Road，因为它比 Navy Road 明显更短（尽管更费体力）。",
+      "chars": "1718-1741",
+      "anchor": "signs to Del Norte Road"
+    },
+    {
+      "fact": "Mona 停下来喝水，一次喝掉半瓶水，她还有 another liter。",
+      "chars": "2285-2304",
+      "anchor": "drink half a bottle"
+    },
+    {
+      "fact": "Mona 在家里彻底审计账本，发现缺失的支票和她从未见过的付款记录。",
+      "chars": "5315-5342",
+      "anchor": "thorough audit of the books"
+    },
+    {
+      "fact": "Mona 在发现 Brady 偷钱的那晚，给每个孩子喂了 a melatonin gummy 并让他们早点上床。",
+      "chars": "6236-6253",
+      "anchor": "a melatonin gummy"
+    },
+    {
+      "fact": "Mona 的丈夫 Brady 从 PO 偷了 three hundred thousand dollars。",
+      "chars": "6344-6372",
+      "anchor": "stole three hundred thousand"
+    },
+    {
+      "fact": "Mona 和 Brady 花了接下来几个小时定计划，预算从把 Brady 的父亲送进养老院开始，到把每一分钱还给 Parents Organization 结束。",
+      "chars": "10030-10051",
+      "anchor": "coming up with a plan"
+    },
+    {
+      "fact": "Mona 脚下松土打滑，左脚以怪异角度弯曲，然后感觉脚踝弹响。",
+      "chars": "12294-12306",
+      "anchor": "my ankle pop"
+    }
+  ]
+}

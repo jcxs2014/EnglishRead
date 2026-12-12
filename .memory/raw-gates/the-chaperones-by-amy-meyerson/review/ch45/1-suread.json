@@ -1,0 +1,40 @@
+{
+  "chapter": "ch45",
+  "facts": [
+    {
+      "fact": "叙述者 Mona 在倾盆大雨中一步步继续往前走，即使全身都在疼、步速几乎只是挪步。",
+      "chars": "102-131",
+      "anchor": "keep walking, step after step"
+    },
+    {
+      "fact": "雨势减弱成 light drizzle 后，叙述者 Mona 把 fleece 从头上拉下并裹住身体。",
+      "chars": "692-714",
+      "anchor": "wrap it around my body"
+    },
+    {
+      "fact": "叙述者 Mona 打开背包检查，发现背包里面干燥、里面的 files 未受损，并把背包抱到胸前继续走。",
+      "chars": "953-982",
+      "anchor": "inside of the backpack is dry"
+    },
+    {
+      "fact": "叙述者 Mona 的脚在 slick mud 上打滑，脸颊撞到硬地面，然后滚到仰面朝上。",
+      "chars": "1187-1217",
+      "anchor": "My foot slips on the slick mud"
+    },
+    {
+      "fact": "叙述者 Mona 侧身用胳膊把上身撑起，站在右腿上、尽量不让左腿承重，并念出 Wyatt、Sawyer 的名字。",
+      "chars": "1606-1627",
+      "anchor": "stand on my right leg"
+    },
+    {
+      "fact": "在今年的 fall carnival 期间，Sawyer 问叙述者 Mona 她能不能去 Lily 家游泳，Mona 因为很忙而 dismissively 地答应了。",
+      "chars": "3826-3853",
+      "anchor": "could go swimming at Lily’s"
+    },
+    {
+      "fact": "叙述者 Mona 说 Cassie 在任何事情发生前就知道 Travis 是什么样的人，并牺牲了她的女儿来保护 Travis。",
+      "chars": "5034-5056",
+      "anchor": "sacrificed my daughter"
+    }
+  ]
+}

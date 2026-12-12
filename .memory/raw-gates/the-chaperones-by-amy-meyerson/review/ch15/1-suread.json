@@ -1,0 +1,40 @@
+{
+  "chapter": "ch15",
+  "facts": [
+    {
+      "fact": "That night, 2:41 a.m.，Sofía 跑向 Ranger Emmy 刚在 lower loop 停下的 UTV，问 Emmy 是否找到了她的儿子。",
+      "chars": "11-352",
+      "anchor": "Sofía runs over to the UTV"
+    },
+    {
+      "fact": "Sofía 对 Emmy 说，她醒来时儿子不在帐篷里，这事发生在 An hour ago，之后 Sofía 跪倒在地哭着喊 Javi。",
+      "chars": "428-695",
+      "anchor": "wasn’t in the tent"
+    },
+    {
+      "fact": "Lei 告诉母亲们，他走出帐篷去小便时看到一只狐狸，于是叫上 Javi 跟着狐狸走，后来开始下雨，两人不知身在何处。",
+      "chars": "1953-2116",
+      "anchor": "I got Javi and we followed"
+    },
+    {
+      "fact": "Sofía 爬进陌生人的帐篷，Javi 独自坐在帐篷里，周围有一叠面朝下的牌，并说自己在玩 poker。",
+      "chars": "2595-2846",
+      "anchor": "crawls into the strangers’"
+    },
+    {
+      "fact": "一名男子告诉 Sofía：雨下得很大，两个男孩很害怕，他们把男孩带进帐篷躲雨并玩牌，没有意识到风暴已经停了。",
+      "chars": "3504-3684",
+      "anchor": "brought them into the tent"
+    },
+    {
+      "fact": "Emmy 让所有人回各自的帐篷，以便确认还有没有人失踪，露营者随后走回自己的帐篷。",
+      "chars": "4856-5066",
+      "anchor": "go back to their tents"
+    },
+    {
+      "fact": "Emmy 冲向一个满脸是血、穿着 school fleece 的男子，后来确认他是 Charles；Charles 说海滩岩石边有一具尸体，并说自己认为他们已经死了，Lei 跑去抱住父亲 Charles 的腿。",
+      "chars": "5730-6889",
+      "anchor": "their face covered in blood"
+    }
+  ]
+}

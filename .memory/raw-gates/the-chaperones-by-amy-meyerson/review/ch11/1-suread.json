@@ -1,0 +1,45 @@
+{
+  "chapter": "ch11",
+  "facts": [
+    {
+      "fact": "Dave 把 Charles 和 Ray 的帐篷支了起来，Charles 站在一旁看着。",
+      "chars": "67-191",
+      "anchor": "Dave sets up our tent"
+    },
+    {
+      "fact": "Stella 拿出 camp jobs 的报名表，要求每个人 sign up for two slots，因为有很多 cleanup 要做。",
+      "chars": "1643-1755",
+      "anchor": "sign up for two slots"
+    },
+    {
+      "fact": "Charles 把 Lei 和自己报名参加 kayaking，并替自己报了 twice the required amount 的 cleanup spots，因为他知道 Ray 不会帮忙。",
+      "chars": "2169-2253",
+      "anchor": "Lei and me up for kayaking"
+    },
+    {
+      "fact": "Charles 与 Cassie 的这段关系已 going on for three months，自从 Charles 和 Ray 在自家办 spring dinner at our house 那晚起，Cassie 在 wine cellar 里亲了 Charles。",
+      "chars": "4764-4967",
+      "anchor": "going on for three months"
+    },
+    {
+      "fact": "Ray 对 Charles 说 Sorry I was being a dick earlier，向他道歉。",
+      "chars": "8655-8686",
+      "anchor": "being a dick earlier"
+    },
+    {
+      "fact": "Charles 在 Stella 的帐篷后面的灌木里看到两个黑点像 binoculars，他告诉 Ray 有人在看着他们，Ray 转了 ninety degrees 面向那片斜坡。",
+      "chars": "11561-11823",
+      "anchor": "two black orbs"
+    },
+    {
+      "fact": "Cassie 把受伤的 Kai 抱坐在自己腿上并 clamps his nostrils shut，Kai 是 Charles 的 five-year-old son，被 Frisbee 打到了鼻子。",
+      "chars": "12272-12840",
+      "anchor": "clamps his nostrils shut"
+    },
+    {
+      "fact": "Charles 抱着儿子看着 Ray 和 Cassie 一起走开，他决定在 first chance I get 时就告诉 Cassie 他们已经结束了。",
+      "chars": "14076-14132",
+      "anchor": "over, the first chance I get"
+    }
+  ]
+}
