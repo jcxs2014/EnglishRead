@@ -1,0 +1,49 @@
+{
+ "book": "cat-dragon-and-the-snow-fairies-by-samantha-birch",
+ "chapter": "ch02",
+ "text": "notes/books/novels/cat-dragon-and-the-snow-fairies-by-samantha-birch/text/ch02_chapter_1.txt",
+ "facts": [
+  {
+   "fact": "Councillor Ulmus required Witch Aloysia Papplewick to be present at the tree spirits’ residence in the Huldra Wood today at 9 a.m. sharp.",
+   "anchor": "your presence is required at the tree spirits’ residence in the Huldra Wood, today at 9 a.m. sharp",
+   "start": 1635,
+   "end": 1733
+  },
+  {
+   "fact": "Sylvanic has over two thousand written runes, most of which needed to be learnt by rote.",
+   "anchor": "having over two thousand written runes, most of which needed to be learnt by rote",
+   "start": 742,
+   "end": 823
+  },
+  {
+   "fact": "Aloysia found her cat dragon familiar well into her thirties, whereas most magic-users found theirs at eight years old.",
+   "anchor": "well into her thirties before she found her cat dragon familiar (something most magic-users did at eight years old)",
+   "start": 3808,
+   "end": 3923
+  },
+  {
+   "fact": "Ulmus was one of three Councillors charged with deciding Aloysia’s fate.",
+   "anchor": "Ulmus had been one of three Councillors charged with deciding her fate",
+   "start": 2357,
+   "end": 2427
+  },
+  {
+   "fact": "Sylvanic had forty-six simpler symbols, each of which represented a different spoken sound.",
+   "anchor": "there were forty-six simpler symbols, each of which represented a different spoken sound",
+   "start": 10323,
+   "end": 10411
+  },
+  {
+   "fact": "Aloysia bent down and used her wand like a stick in the snow.",
+   "anchor": "she bent down and used her wand like a stick in the snow",
+   "start": 9531,
+   "end": 9587
+  },
+  {
+   "fact": "Aloysia set her wand to alert her when she had five minutes to make her excuses and go.",
+   "anchor": "to alert her when she had five minutes to make her excuses and go",
+   "start": 21047,
+   "end": 21112
+  }
+ ]
+}

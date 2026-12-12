@@ -18,7 +18,7 @@ modified: "2026-12-12"
 
 **中文理解**：无论 Papplewick 女巫怎么想，似乎都找不到一种礼貌的说法，去问「你为什么要攻击那么多人？」
 **关键词**：polite way、thought about it、Why did you attack all those people
-**为什么这样写**：全书第一句就是一句说不出口的提问。作者没有先介绍 Aloysia，而是把她放在一个社交难题里：她天生不擅长与人打交道，连一次礼貌的质问都要反复斟酌。而「攻击了那么多人」这个说法，一上来就把她摆在了要替受害者讨说法的一边，读者也顺带知道了这趟差事不轻松。
+**为什么这样写**：全书第一句就是一句说不出口的提问。作者没有先介绍 Aloysia，而是把她放在一个社交难题里：她对怎么开口问毫无把握，连一句礼貌的质问都要反复斟酌。而「攻击了那么多人」这个说法，一上来就把她摆在了要替受害者讨说法的一边，读者也顺带知道了这趟差事不轻松。
 **读者视角提示**：记住这句话的假设——她认定树精是先动手的一方；本章结尾会把这个假设倒过来。
 
 > **原句 2:** "It is essential that we interview them on this matter with haste. As every other qualified user of Sylvanic is engaged elsewhere, and the property at the centre of this matter is in your care, your presence is required at the tree spirits’ residence in the Huldra Wood, today at 9 a.m. sharp."
@@ -77,35 +77,42 @@ modified: "2026-12-12"
 **为什么这样写**：铅笔刚敲完 Ulmus 的头，Ulmus 却把矛头指向唯一手里还拿着魔杖的人：焦点不在谁动了手，而在「谁看起来动了手」——Aloysia 拿着魔杖，就是凶手；Mahonia 把魔杖收进帽带、喝着汤，就是清白的。innocently 让读者比 Aloysia 早一步看清这场误会的来源：证据可以被摆布，而摆布它的人正是站在一旁喝汤的那位。
 **读者视角提示**：注意「无辜」是叙述者给的词，不是 Mahonia 自称；这一章后面她还有几次微笑，读的时候可以对照看。
 
-> **原句 10:** "Aloysia’s wand fought back. In her hand, through the folds of her cloak, she could feel it straining against her. It bucked, jerking her hand free, and let out a shrill jingle. Time to go. Ulmus shot her a sharp look. ‘Somewhere more important to be, Witch Papplewick?’"
+> **原句 10:** "A pair of skinny cinder oaks behind Ulmus bent aside, and Aloysia caught her breath as she saw the trail of destruction leading deep into the forest. Flowers and leaves had been torn from plants. Trees had been razed to stumps."
+
+**中文理解**：Ulmus 身后有两棵细瘦的栎树向旁弯开，Aloysia 看见一条破坏痕迹一直延伸进林子深处，吃了一惊：花叶被撕下，树被齐根伐成树桩。
+**关键词**：bent aside、caught her breath、trail of destruction、razed to stumps
+**为什么这样写**：视角先从 Ulmus 身后两棵树的弯折落到她本人，再沿痕迹推进林子：bent aside 是入口，trail 把视线带远，最后 razed to stumps 把破坏落到树桩这个具体结果。Aloysia 的吃惊（caught her breath）夹在中间，说明「树精为什么攻击」到这一刻才第一次有了可见证据，而不是她的猜测。
+**读者视角提示**：本块只写到树桩为止，没有在本块写她随后如何把这条痕迹与树精的 family/death 符文连起来；银落叶松在这段原文后续才被点名，不要在本块提前补树种。
+
+> **原句 11:** "Aloysia’s wand fought back. In her hand, through the folds of her cloak, she could feel it straining against her. It bucked, jerking her hand free, and let out a shrill jingle. Time to go. Ulmus shot her a sharp look. ‘Somewhere more important to be, Witch Papplewick?’"
 
 **中文理解**：Aloysia 的魔杖反抗起来。隔着斗篷的褶子，她在手里感到它 straining 着顶住自己。它猛地一挣，把她的手弹开，发出一声尖细的铃响。该走了。Ulmus 狠狠瞪了她一眼，「是有更重要的地方要去吗，Papplewick 女巫？」
 **关键词**：fought back、Time to go、sharp look、Somewhere more important
 **为什么这样写**：这一整段全是搏斗，而对手是她自己的魔杖。它被设置成提醒赴宴，此刻却成了出卖她的东西：走的时候到了，正是她最不能走的时候。作者没有让她宣布要走，而是让魔杖替她说出，再把 Ulmus 的一句讥刺接上。「是不是有更重要的地方」表面上只是嘲讽，其实在暗示这趟差事又一次被当成不值得她认真对待的事。
 **读者视角提示**：她的走与留是本章的主线；注意每次她想开口，作者都让她被别人的声音打断。
 
-> **原句 11:** "Now that it was actually happening, though, she wasn’t sure how she’d ever thought that would be possible. How was she supposed to say ‘no’ to a glaring Ulmus? And a disappointed Mahonia was even worse, somehow. Not only that – but if her instincts were right, leaving early would mean failing whatever kind of trial this was."
+> **原句 12:** "Now that it was actually happening, though, she wasn’t sure how she’d ever thought that would be possible. How was she supposed to say ‘no’ to a glaring Ulmus? And a disappointed Mahonia was even worse, somehow. Not only that – but if her instincts were right, leaving early would mean failing whatever kind of trial this was."
 
 **中文理解**：可真到了这一刻，她又不确定自己当初怎么会以为那做得到。对着瞪眼的 Ulmus，要怎么说「不」？而 Mahonia 的失望，不知怎么更糟。不止如此——如果她的直觉没错，提早离开就等于没通过这场不知是什么性质的试炼。
 **关键词**：a glaring Ulmus、a disappointed Mahonia、failing、trial
 **为什么这样写**：三个反问连成一道选择题：走，得罪 Ulmus；留，辜负 Mahonia；而真正让她坐定的是第三个选项——她怀疑这场会面是一次考核。trial 同时有「试炼」与「审讯」两义，这一个词就点破了 Mahonia 那句「专家」的用意：夸奖是任务的包装纸。她此时要证明的不只是能不能翻译，而是值不值得被信任。
-**读者视角提示**：她留下时没提那场命名礼，而是先想到自己的表现；后面她在雪地里承诺「明天就有一份活」时，也只是 wild guess，Mahonia 从未亲口答应。
+**读者视角提示**：她留下时没提那场命名礼，而是先想到自己的表现；后面她心里猜测「做好今天，明天就有活」时，也只是 wild guess，Mahonia 从未亲口答应。
 
-> **原句 12:** "‘Sanctions!’ Ulmus proclaimed, pointing a thick finger at Aloysia. She whipped round and addressed Mahonia. ‘I know your game, but you can’t protect her any longer. Witch Papplewick has repeatedly shown a disregard for her fellow magic-users. For the non-magical community who depend on us. Even for her own magic! It’s so obvious that her familiar senses it – why else would they not yet have Bonded?’"
+> **原句 13:** "‘Sanctions!’ Ulmus proclaimed, pointing a thick finger at Aloysia. She whipped round and addressed Mahonia. ‘I know your game, but you can’t protect her any longer. Witch Papplewick has repeatedly shown a disregard for her fellow magic-users. For the non-magical community who depend on us. Even for her own magic! It’s so obvious that her familiar senses it – why else would they not yet have Bonded?’"
 
 **中文理解**：「制裁！」Ulmus 宣布，一根粗指头直指 Aloysia。她猛地转身对 Mahonia 说：「我知道你的把戏，但你再也护不住她了。Papplewick 女巫已屡次表现出对同类法师的漠视——对依赖我们的非魔法社群、甚至对她自己的魔法！她的伴生显然也察觉到了这一点，不然还会为什么迟迟没有 Bond？」
 **关键词**：Sanctions、disregard、Even for her own magic、why else
 **为什么这样写**：这一句把 Ulmus 的定罪写成排比：同类法师、非魔法社群、她自己的魔法，一层层向内收，最后收进她最私人的关系里。why else would they not yet have Bonded 是一个反问，不是疑问——它已经把「没绑成」当成罪证。作者让她说「我知道你的把戏」，把 Mahonia 也一并拖上台，于是这场审判的对象从一个人扩成一桩交易。
 **读者视角提示**：这一句在章末，而 Aloysia 已经离开；读者要留到下一章才知道这句宣判落下来之后，她到底面临什么。
 
-> **原句 13:** "There was a long pause. ‘No,’ Mahonia admitted. Just like that, Aloysia’s hopes were dashed."
+> **原句 14:** "There was a long pause. ‘No,’ Mahonia admitted. Just like that, Aloysia’s hopes were dashed."
 
 **中文理解**：沉默了很久。「不。」Mahonia 承认了。就这样，Aloysia 的希望被砸得粉碎。
 **关键词**：long pause、‘No’、admitted、dashed
 **为什么这样写**：这几句短得异常。前一段 Mahonia 还在长篇堆砌她的功绩，这里只剩一个 No，且用 admitted，像招供；作者不让她解释，也不让 Aloysia 辩论，直接用一个单词切断所有可能。长停顿放在前面，正是为了让读者听见那个 No 落下的声音。
 **读者视角提示**：这个 No 否掉的不是 Aloysia 本人，而是「她带队比集体施法更高效」这个说法；这个区别在后面 Ulmus 定罪时还会被用上。
 
-> **原句 14:** "She hadn’t Bonded with Littlewick. She’d given him her wand before breakfast that morning, and it still hadn’t shifted colours to confirm their connection. That meant she had nothing to offer a team using collective magic."
+> **原句 15:** "She hadn’t Bonded with Littlewick. She’d given him her wand before breakfast that morning, and it still hadn’t shifted colours to confirm their connection. That meant she had nothing to offer a team using collective magic."
 
 **中文理解**：她确实没有和 Littlewick 完成 Bond。今天早上早饭前她把魔杖交给了他，它至今没有变色，来确认他们之间的联系。也就是说，她没有任何东西能给一支靠集体施法运作的队伍。
 **关键词**：hadn’t Bonded、shifted colours、nothing to offer、collective magic
