@@ -2,6 +2,7 @@
 
 - 体裁：novels（言情 / 身体恐怖长篇，单 POV 第三人称，聚焦 Martha）
 - 结构：epub 45 章 + Epilogue；`text/` 46 件（ch01–ch46，ch46 = Epilogue）；Acknowledgements 已剔
+- 进度：ch01–ch04 完工（2026-12-12）
 - 语料：`verify_corpus PASS`（expect 46；FAIL 0 / WARN 2：ch28 疑似页码 bleed；未给 anchors）
 - H1：`# NN. Chapter N`（ch46 用 `# 46. Epilogue`）；导航 5 项 / 精读 4 子项（novels profile）
 - 批次节奏：1 章/次起草；每章 `chapter.sh` rc=0 后立刻 pathspec commit；每批前 `gate.sh`
@@ -11,8 +12,8 @@
 |---|---|---|---|---|
 | ch01 | 142 | 肉铺采买 | 完工 | eb9196472 |
 | ch02 | 1613 | 伪造流产 | 完工 | 4f2a16015 |
-| ch03 | 1002 | | 待写 | |
-| ch04 | 1298 | | 待写 | |
+| ch03 | 1002 | 床边善后/不孕底牌 | 完工 | 7b061d352 |
+| ch04 | 1298 | 诊室复盘/跨性别身份揭示 | 完工 | PENDING |
 | ch05 | 1289 | | 待写 | |
 | ch06 | 2500 | | 待写 | |
 | ch07 | 2147 | | 待写 | |
