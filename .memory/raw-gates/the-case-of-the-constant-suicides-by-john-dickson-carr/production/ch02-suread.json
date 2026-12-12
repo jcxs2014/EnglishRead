@@ -1,0 +1,79 @@
+{
+ "book": "the-case-of-the-constant-suicides-by-john-dickson-carr",
+ "chapter": "ch02",
+ "text": "notes/books/mystery-thriller/the-case-of-the-constant-suicides-by-john-dickson-carr/text/ch02_chapter_2.txt",
+ "facts": [
+  {
+   "fact": "论敌 K.I. Campbell 的真名是 Kathryn Irene",
+   "anchor": "“Kathryn Irene, of course. My first names.",
+   "start": 216,
+   "end": 258
+  },
+  {
+   "fact": "两人是隔两代的远房堂亲，她原以为他蓄长须",
+   "anchor": "We’re second cousins twice removed. But you haven’t got a beard!",
+   "start": 1326,
+   "end": 1390
+  },
+  {
+   "fact": "她在哈彭登女子学院历史系任教",
+   "anchor": "I am a member of the department of history at the Harpenden College for Women",
+   "start": 3543,
+   "end": 3620
+  },
+  {
+   "fact": "卧铺名单上只有一个 Campbell，服务员分不清男女",
+   "anchor": "There’s only one Campbell down here, without even a ‘Miss’ or a ‘Mr.’",
+   "start": 4382,
+   "end": 4451
+  },
+  {
+   "fact": "全车无空铺也无空座，两人只能同厢过夜",
+   "anchor": "There’s not a sleeper to be had on the whole train.",
+   "start": 4912,
+   "end": 4963
+  },
+  {
+   "fact": "Alan 收到律师 Duncan（Writer to the Signet）的来信",
+   "anchor": "I got a letter from a man named Duncan, who bears the impressive title of Writer to the Signet.",
+   "start": 7474,
+   "end": 7569
+  },
+  {
+   "fact": "老 Angus Campbell 一周前去世，家族被召去 Shira 城堡开会",
+   "anchor": "old Angus Campbell had died a week ago",
+   "start": 7938,
+   "end": 7976
+  },
+  {
+   "fact": "去城堡的路线：格拉斯哥—Gourock—渡船到 Dunoon—汽车绕 Loch Fyne",
+   "anchor": "At Glasgow, you take a train to Gourock.",
+   "start": 8777,
+   "end": 8817
+  },
+  {
+   "fact": "城堡在 Glen Shira 入口、Inveraray 城外的湖边",
+   "anchor": "It stands at the entrance to Glen Shira, a little way off from Inveraray by the edge of the loch.",
+   "start": 9894,
+   "end": 9991
+  },
+  {
+   "fact": "Angus 是从塔顶的窗户跳下或被人扔下的",
+   "anchor": "Angus Campbell jumped or was thrown from a window at the top of the tower.",
+   "start": 10662,
+   "end": 10736
+  },
+  {
+   "fact": "苏格兰不设死因审讯，改用 Procurator Fiscal 主持的 public inquiry",
+   "anchor": "They don’t have inquests in Scotland.",
+   "start": 10800,
+   "end": 10837
+  },
+  {
+   "fact": "Kathryn 承认自己写反调只是为跟他唱对台",
+   "anchor": "So I had to take the other side, hadn’t I?",
+   "start": 12014,
+   "end": 12056
+  }
+ ]
+}
