@@ -78,7 +78,7 @@ modified: "2026-12-12"
 | staccato | 断断续续的、一顿一顿的 | Roger says in staccato beats |
 | exasperation | 恼怒、无可奈何 | He wipes his face with his hands in pure exasperation. |
 | viable | 能存活的、可发育成活的 | if this baby will be viable or healthy or— |
-| termination | 终止妊娠 | we must prepare to terminate the pregnancy to protect your life. |
+| terminate | 终止、结束 | we must prepare to terminate the pregnancy to protect your life. |
 | intersex | 间性的、双性特征的 | this is really just a unique intersex condition. |
 
 ### ⭐⭐ 进阶

@@ -54,7 +54,7 @@ modified: "2026-12-12"
 **为什么这样写**：这是她第一次向读者完整交代第一次怀孕怎么造假：不是高科技，是一支粉色马克笔。越简单越可怕，因为它说明这个骗局只需要一个愿意相信的丈夫。
 **读者视角提示**：注意 You’d have to be pretty insane to accuse your wife——她赌的是礼貌，不是证据。
 
-> **原句 5:** "He’s surprised to see Leon with a beaming smile. He grabs her by the shoulders and squeals, “Your rabbit is ding-dong-dead!”"
+> **原句 5:** "She’s surprised to see Leon with a beaming smile. He grabs her by the shoulders and squeals, “Your rabbit is ding-dong-dead!”"
 
 **中文理解**：她惊讶地看见莱昂满脸喜色。他抓住她的肩膀尖叫：「你的兔子死翘翘了！」
 **关键词**：beaming smile / grabs her by the shoulders / squeals / rabbit / ding-dong-dead

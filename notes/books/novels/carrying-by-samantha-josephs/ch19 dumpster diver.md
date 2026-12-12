@@ -23,7 +23,7 @@ modified: "2026-12-12"
 **中文理解**：玛莎笑得很灿烂，说有个有点奇怪的请求，装作头痛没有加重。屠夫问：「比猪血还奇怪？」她受宠若惊，屠夫竟记得几个月前的订单；但她也记下一件事：他可能是那场假流产唯一的书面线索。她笑着说：「是，比猪血还奇怪。你们有腐肉吗？完全坏掉的那种？我知道听起来很疯，但我女儿做科学实验需要。」
 **关键词**：strange request / pig blood / paper trail / rotten meat / science experiment
 **为什么这样写**：她先用女儿做挡箭牌，再顺手把屠夫记进「证据清单」；一个买腐肉的主妇，同时是杀人犯式的风险管理者。屠夫记得猪血，说明她的第一次骗局留下了人证——她自己也意识到了。
-**读者视角提示**：注意 she makes a mental note——她连一个肉铺老板都当成潜在证据；这种警觉后面会救她，也会让她更孤独。
+**读者视角提示**：注意她在心里记下这一笔——她连一个肉铺老板都当成潜在证据；这种警觉后面会救她，也会让她更孤独。
 
 > **原句 2:** "The sun beats hard on the back of her neck. The dumpster emanates a heat like a living, breathing thing. Not a sentient creature exactly, but a massive organ, as though she’s rifling through the innards of some primordial underworld behemoth.
 >

@@ -31,7 +31,7 @@ modified: "2026-12-12"
 > **原句 3:** "Her heart breaks for him. She doesn’t do all of this to be sadistic. She hates how broken he’s going to be when they get the inevitable news. Those faulty ones at home gave him false hope. The disappointment that is sure to follow will push him closer to the Imaginary Fertile Woman."
 
 **中文理解**：她为他心碎。她做这些不是为了虐待他；她讨厌想到他拿到那个必然结果时会有多崩溃。家里那些坏掉的试纸给了他虚假的希望；随之而来的失望会把他推得离「想象中的生育女人」更近。
-**关键词**：heart breaks / not sadistic / inevitable news / false hope / Imaginary Fertile Woman
+**关键词**：heart breaks / sadistic / inevitable news / false hope / Imaginary Fertile Woman
 **为什么这样写**：她的愧疚是具体的：不是为撒谎，而是为「先给希望再拿走」这件事。她把这和第一次假流产比较——那次有筹划、有艺术性；这次只是残忍。她的道德线很奇怪，但确实存在。
 **读者视角提示**：注意她说「inevitable news」——她仍然确信结果是阴性；读者已经可以怀疑她的确信。
 
