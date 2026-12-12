@@ -1,0 +1,67 @@
+{
+ "book": "the-case-of-the-constant-suicides-by-john-dickson-carr",
+ "chapter": "ch11",
+ "text": "notes/books/mystery-thriller/the-case-of-the-constant-suicides-by-john-dickson-carr/text/ch11_chapter_11.txt",
+ "facts": [
+  {
+   "fact": "Swan 开条件：只要让他随时知道案情进展",
+   "anchor": "Just keep me posted, that’s all.",
+   "start": 3828,
+   "end": 3860
+  },
+  {
+   "fact": "Elspat 从窗口把整桶水照准 Swan 头顶浇下",
+   "anchor": "descended in a solid, glistening sheet over Swan’s head",
+   "start": 5436,
+   "end": 5491
+  },
+  {
+   "fact": "Elspat 说再给他一桶\"添头\"，又倒了一次",
+   "anchor": "Here’s for guid measure.",
+   "start": 5715,
+   "end": 5739
+  },
+  {
+   "fact": "Swan 的新西装被水浸成黑色，帽子像湿透的吸水纸",
+   "anchor": "His new suit was slowly turning black.",
+   "start": 5963,
+   "end": 6001
+  },
+  {
+   "fact": "Fell 说他怀疑事实\"过于简单\"，简单里藏着陷阱",
+   "anchor": "I distrust their simplicity.",
+   "start": 9230,
+   "end": 9258
+  },
+  {
+   "fact": "Fell 强调死者半夜起身时没穿拖鞋",
+   "anchor": "without his slippers",
+   "start": 9932,
+   "end": 9952
+  },
+  {
+   "fact": "Alan 纠正：法医说 Angus 不是当场死亡，可能昏迷一阵才死",
+   "anchor": "hadn’t died instantly",
+   "start": 10322,
+   "end": 10343
+  },
+  {
+   "fact": "Fell 认为塔窗里的\"鬼\"可能只是旧帽旧披肩加点化妆",
+   "anchor": "such a piece of trickery",
+   "start": 12350,
+   "end": 12374
+  },
+  {
+   "fact": "Fell 说关键不是超自然与否，而是\"为什么要做这件事\"",
+   "anchor": "why it was done at all",
+   "start": 12756,
+   "end": 12778
+  },
+  {
+   "fact": "Kathryn 推断日记是 Elspat 偷的",
+   "anchor": "Elspat stole the diary",
+   "start": 14509,
+   "end": 14531
+  }
+ ]
+}
