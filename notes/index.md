@@ -14,11 +14,19 @@ title: EnglishRead 精读
 - **Brain Pickings / The Marginalian** — 人文思考，科学·思想·随笔
 - **Granta** — 当代文学
 - **Literary Hub** — 书评与文学
-- **books/** — 整本书/短篇合集精读库（言情/悬疑/恐怖/奇幻短篇 + 长篇 + 非虚构论述），与期刊类并列，同一 `notes/` 根；另有 302 本整书精读迁至[书籍分站](https://en1.natoms.dpdns.org)
+- **books/** — 整本书/短篇合集精读库（言情/悬疑/恐怖/奇幻短篇 + 长篇 + 非虚构论述），与期刊类并列，同一 `notes/` 根；另有 302 本迁至[分站 en1](https://en1.natoms.dpdns.org)、273 本迁至[归档站 en2](https://en2.natoms.dpdns.org)
 
-## 书籍分站（en1）
+## 整书分站
 
-整书精读库太大后做了滚动切割：**302 本**整书精读（长篇小说 201 / 推理悬疑 37 / 非虚构 43 / 短篇合集 21）迁至独立分站 **[en1.natoms.dpdns.org](https://en1.natoms.dpdns.org)**，与本站同构部署（Quartz + Cloudflare Workers）、独立书单与搜索索引。本站保留期刊类与 185 本书籍，完整书单见[书单](books/index)。
+整书精读库两次滚动切割后分三处存放。三站同源仓库、同构部署（Quartz + Cloudflare Workers），各自独立书单与搜索索引：
+
+| 站点 | 定位 | 书籍 |
+|---|---|---|
+| **本站** | 期刊 + 本地书目 | 期刊 717 篇、书籍 249 本 |
+| [en1.natoms.dpdns.org](https://en1.natoms.dpdns.org) | 第一次切割（2026-10-14） | 302 本：长篇 201 / 推理悬疑 37 / 非虚构 43 / 短篇合集 21 |
+| [en2.natoms.dpdns.org](https://en2.natoms.dpdns.org) | 第二次切割（2026-12-11）归档 | 273 本：长篇 182 / 推理悬疑 37 / 非虚构 27 / 短篇合集 27 |
+
+本站书籍的完整清单见[书单](books/)，两个分站各自有独立书单。切割是为了绕开单站构建的规模上限，书的内容与精读规则三站完全一致。
 
 ## 每日工作流
 

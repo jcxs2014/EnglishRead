@@ -4,7 +4,7 @@ title: 书单（notes1）
 
 # 书单
 
-notes1 分站书籍清单，共 **302** 本，按体裁分类。主站书单见 englishread.jcxs2014.workers.dev。
+notes1 分站书籍清单，共 **302** 本，按体裁分类。其他站点：[主站书单](https://englishread.jcxs2014.workers.dev/books/) · [en2 归档站书单](https://en2.natoms.dpdns.org/books/)。
 每个条目链接到本站对应书籍目录，精读内容以 `ch*.md` 逐章呈现。
 
 ## 长篇小说

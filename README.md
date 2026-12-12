@@ -44,6 +44,9 @@
 ├── notes1/                  ← 整书精读**第二个根**（2026-10-14 从 notes/books 切出，302 本）
 │   ├── index.md
 │   └── books/               ← 与 notes/books/ 同构；**独立分站**（build1.sh → Worker englishread1）
+├── notes2/                  ← 整书精读**第三个根**（2026-12-11 切出，273 本；归档站）
+│   ├── index.md
+│   └── books/               ← 同构；**归档分站**（build2.sh → Worker englishread2）
 ├── scripts/                 ← 工具脚本（个数以 ls 为准）
 │   ├── gate.sh                ★ 一键跑本书全部门禁：bash scripts/gate.sh "<书目录>"
 │   ├── verify_corpus.py       语料层验收（开工第 1 步，先于一切以 text/ 为真值的门禁）
@@ -54,16 +57,22 @@
 │   ├── fetch_*.py             四个 RSS 源的抓文脚本（在 scripts/，不在来源目录）
 │   └── attic/                 一次性脚本区（gitignore，**不在门禁内**）
 ├── site/                    ← Quartz 项目（配置入 git；public / node_modules 忽略）
-├── build.sh                 ← CF 构建脚本（NODE_OPTIONS 调堆 + contentIndex 瘦身）
-└── wrangler.jsonc           ← 部署配置
+├── build.sh                 ← 主站 CF 构建脚本（NODE_OPTIONS 调堆 + contentIndex 瘦身）
+├── build1.sh · build2.sh    ← en1 / en2 分站构建脚本（前置 frontmatter 门禁 + 文件数阈值）
+├── wrangler.jsonc           ← 主站部署配置
+└── wrangler.notes1.jsonc · wrangler.notes2.jsonc   ← 分站部署配置（workers_dev 关闭）
 ```
 
 **关键点**
-- **两个内容源、两个站**：主站 `notes/`（`npx quartz build -d ../notes` → `public/`）；
-  分站 `notes1/`（`./build1.sh` → `public1/`，Worker `englishread1`，仅 `notes1/**` 变动才构建）
-- **精读根有两个**：`notes/books/`（主站）与 `notes1/books/`（分站）——归档/开工规则
-  对两者**完全相同**，按「是不是逐章精读」分档，**不按在哪个根**（见 `AGENTS.md`「工作区信息」）
-- 切割记录与回档方式：`notes1-MANIFEST.md`，回档 tag `pre-notes1-cut`（=`19fd709bf`）
+- **三个内容源、三个站**：主站 `notes/`（`build.sh` → `public/`，Worker `englishread`）；
+  en1 `notes1/`（`build1.sh` → `public1/`，Worker `englishread1`，`en1.natoms.dpdns.org`）；
+  en2 `notes2/`（`build2.sh` → `public2/`，Worker `englishread2`，`en2.natoms.dpdns.org`）
+- **三站同构**：Quartz + Cloudflare Workers，各自 `baseUrl`、独立书单与搜索索引；分站构建必须
+  `--max-old-space-size=6144`（已在脚本内），产物文件数受 Workers 20,000 上限约束（门禁 19,000）
+- **精读根有三个**：`notes/books/`（主站）、`notes1/books/`（分站）、`notes2/books/`（归档站）
+  ——归档/开工规则对三者**完全相同**，按「是不是逐章精读」分档，**不按在哪个根**（见 `AGENTS.md`「工作区信息」）
+- 切割记录与回档方式：`notes1-MANIFEST.md`（回档 tag `pre-notes1-cut` = `19fd709bf`）、
+  `notes2-MANIFEST.md`（seed `20261211`）
 - 原文 `.src.md`（不入 git、不上站）；精读 `.md`（无后缀）
 - **命名两侧不同，勿按文件名比对**：精读 md 用**单空格**（`ch01 rita meets lily.md`），
   `text/` 提取件与总览三篇用 **`_`**（`ch01_rita_meets_lily.txt`、`00_概述.md`）——
