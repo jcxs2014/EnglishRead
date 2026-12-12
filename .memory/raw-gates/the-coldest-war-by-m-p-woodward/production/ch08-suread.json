@@ -1,0 +1,67 @@
+{
+ "book": "the-coldest-war-by-m-p-woodward",
+ "chapter": "ch08",
+ "text": "notes/books/novels/the-coldest-war-by-m-p-woodward/text/ch08_chapter_6.txt",
+ "facts": [
+  {
+   "fact": "11月30日2127，NOAA Seattle 的 Keoni 一边盯遥测一边看窗外，雨终于停了。",
+   "anchor": "Dr. Keoni Alika Kaimana kept one eye on the telemetry scrolling across his monitor and the other on the window, where the rain had finally quit hammering the glass.",
+   "start": 124,
+   "end": 288
+  },
+  {
+   "fact": "Keoni 是火山学出身，Hawaii 大学博士，本想与妻子回 Big Island 退休定居。",
+   "anchor": "His profession was volcanology, his education a doctorate at the University of Hawaii.",
+   "start": 856,
+   "end": 942
+  },
+  {
+   "fact": "他拉 Ivy 出门去码头看极光，NOAA 调查船 Rainier 系泊在旁。",
+   "anchor": "Outside, the wind sailed past the old hangars, whistling through steel struts.",
+   "start": 3870,
+   "end": 3948
+  },
+  {
+   "fact": "手机屏上极光爆开成洋红缎带，在这么南的位置罕见。",
+   "anchor": "On her screen, the aurora flared—a magenta ribbon twisting like vapor, a rare sight this far south.",
+   "start": 5147,
+   "end": 5246
+  },
+  {
+   "fact": "回办公室查数据：太阳耀斑被记录，空中传感器的质子通量冲高，辐射计数升了三成。",
+   "anchor": "The flare registered. Proton flux spiked on the air sensors—radiation counts up by thirty percent.",
+   "start": 7265,
+   "end": 7363
+  },
+  {
+   "fact": "Ivy 发现辐射水平向东攀升，越靠东的浮标读数越高。",
+   "anchor": "Radiation levels are climbing as you move east.",
+   "start": 7742,
+   "end": 7789
+  },
+  {
+   "fact": "Keoni 的趋势图时间戳不对劲，浮标已经停止传输。",
+   "anchor": "time stamps are stale.",
+   "start": 9495,
+   "end": 9517
+  },
+  {
+   "fact": "实时图上浮标数据在极点附近冻结，黑屏弧从 Svalbard 到白令海峡。",
+   "anchor": "a blackout arc stretching from the Svalbard Archipelago north of the Norwegian coast to the Bering Strait.",
+   "start": 10013,
+   "end": 10119
+  },
+  {
+   "fact": "浮标为极地设计，却整齐死掉，太干净、太均匀，不像故障。",
+   "anchor": "these buoys are built for hell—wind turbines, wave converters, lithium packs rated for minus forty.",
+   "start": 10520,
+   "end": 10619
+  },
+  {
+   "fact": "诊断显示这次中断持续约 131 分钟后恢复上线。",
+   "anchor": "the overall outage was around one hundred and thirty-one minutes.",
+   "start": 11088,
+   "end": 11153
+  }
+ ]
+}
