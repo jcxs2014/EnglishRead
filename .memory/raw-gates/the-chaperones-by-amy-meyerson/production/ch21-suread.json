@@ -1,0 +1,55 @@
+{
+ "book": "the-chaperones-by-amy-meyerson",
+ "chapter": "ch21",
+ "text": "notes/books/mystery-thriller/the-chaperones-by-amy-meyerson/text/ch21_that_night_3_14_a_m.txt",
+ "facts": [
+  {
+   "fact": "凌晨那夜露营者围住流血发晕的 Charles，手电照着他，他被自己在海滩上看见的东西吓住。",
+   "anchor": "The campers crowd around Charles, bloody and dazed",
+   "start": 35,
+   "end": 85
+  },
+  {
+   "fact": "Sofía 按住 Charles 的伤口时，他重复那套单薄说法：搜寻儿子时每个海湾没找到就继续走，走到岩石处看见一团东西，还没看清就知道那不是男孩中的一员。",
+   "anchor": "As Sofía holds pressure to his wound, Charles repeats the same thin story",
+   "start": 2279,
+   "end": 2352
+  },
+  {
+   "fact": "Emmy 列举海岸边许多像尸体的东西如岩石、海带、影子、睡着的海狮，但“手”这个细节具体到让她不安。",
+   "anchor": "specific enough to make Emmy uneasy",
+   "start": 2982,
+   "end": 3017
+  },
+  {
+   "fact": "Emmy 推断临海悬崖上的小路离边缘足够远、不会误踩摔落，若有人落在下方岩石只能是故意跳下，摔落是唯一合理解释。",
+   "anchor": "that you couldn’t trip and fall",
+   "start": 3951,
+   "end": 3982
+  },
+  {
+   "fact": "Emmy 与 Sam 商定由 Emmy 去海滩查看尸体（如果真有尸体），Sam 核对露营者名单看谁还在外面找孩子。",
+   "anchor": "Emmy will head to the beach to inspect the body, if there even is a body",
+   "start": 5443,
+   "end": 5515
+  },
+  {
+   "fact": "两名医生争着跟去时 Sofía 从后面开口称自己有更多急救训练，脸上坚决；Emmy 诚实承认自己需要帮助。",
+   "anchor": "Sofía’s face is resolute",
+   "start": 6754,
+   "end": 6778
+  },
+  {
+   "fact": "Emmy 看表已近四点，Charles 说自己在海滩右转、朝 Little Scorp 方向走去；潮水将比一小时前 Charles 在岩石处时更低。",
+   "anchor": "It’s nearing four",
+   "start": 8444,
+   "end": 8461
+  },
+  {
+   "fact": "结尾 Emmy 驾车冲向海滩，两名医生和 Sofía 已在 UTV 边等候；众人盯着前方一线灯光，关注光线之外可能存在的尸体。",
+   "anchor": "the possibility of a body beyond",
+   "start": 9387,
+   "end": 9419
+  }
+ ]
+}
