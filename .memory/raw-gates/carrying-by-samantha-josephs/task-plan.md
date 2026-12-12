@@ -2,9 +2,9 @@
 
 - 体裁：novels（言情 / 身体恐怖长篇，单 POV 第三人称，聚焦 Martha）
 - 结构：epub 45 章 + Epilogue；`text/` 46 件（ch01–ch46，ch46 = Epilogue）；Acknowledgements 已剔
-- 进度：ch01–ch04 完工（2026-12-12）
+- 进度：ch01–ch46 + 总览三篇 全部完工（2026-12-12）；gate.sh rc=0（0 阻断）
 - 语料：`verify_corpus PASS`（expect 46；FAIL 0 / WARN 2：ch28 疑似页码 bleed；未给 anchors）
-- H1：`# NN. Chapter N`（ch46 用 `# 46. Epilogue`）；导航 5 项 / 精读 4 子项（novels profile）
+- H1：`# NN. Chapter N`（ch46 用 `# Epilogue`，chapter.sh 已接受）；导航 5 项 / 精读 4 子项（novels profile）
 - 批次节奏：1 章/次起草；每章 `chapter.sh` rc=0 后立刻 pathspec commit；每批前 `gate.sh`
 - 块数：按 chapter.sh 建议区间（约每 1,000 词 2–4 块），硬限 2–15；引语 1–3 句 / 30–70 词
 
@@ -56,3 +56,6 @@
 | ch44 | 1647 | 停车场坦白/撞死 Leon | 完工 | c9039309e |
 | ch45 | 864 | 停车场生产/女儿 | 完工 | c2297d1fe |
 | ch46 | 1171 | 尾声/墨西哥/Janine | 完工 | 2a5b5871a |
+| 00_概述 | — | 全书梗概/三主题/人物弧光 | 完工 | faf313d1c |
+| 00_情感节点 | — | 11 节点 | 完工 | faf313d1c |
+| 00_金句精选 | — | 11 条 | 完工 | faf313d1c |
