@@ -91,4 +91,4 @@ modified: "2026-12-12"
 | toboggan | 雪橇 | He was young and towing a toddler in a toboggan. |
 
 ## 一句话总结
-Clark 在芬兰 Frost Festival 公开抓捕已完成交接的 Niemi，Nie­mi 被狙手击杀，Clark 靠 Niemi 的冰洞躲过子弹、由 Grace 拖出冰面，Ding 驾雪地车将其接走。
+Clark 在芬兰 Frost Festival 公开抓捕已完成交接的 Niemi，Niemi 被狙手击杀，Clark 靠 Niemi 的冰洞躲过子弹、由 Grace 拖出冰面，Ding 驾雪地车将其接走。
