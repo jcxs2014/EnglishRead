@@ -42,21 +42,32 @@ modified: "2026-12-12"
 **为什么这样写**：她把「厌恶」分配给了完全相反的对象：血不脏，脏的是毁掉一条裙子。这个顺序一出来，人物的价值表就清楚了——身体可以牺牲，体面不行。Cavalli 与 thrifted 并置，也说明她的讲究是算计过的讲究。
 **读者视角提示**：前一句「必须弄脏」和后一句「再也找不到」之间的停顿，是她整章唯一一次真正的肉痛。
 
-> **原句 5:** "She closes the door, but not entirely; she wants him to see her through the crack. Setting the scene, she throws herself on the ground against the sink. She spreads her legs and pulls up the dress so that he’ll see a hint of the bloody portrait painted on her crotch."
+> **原句 5:** "Martha yelps, her ankle twisting. She falls forward, right onto her hands, dropping the garbage bag beside her. “Goddammit, Leon.”
+>
+> She quickly pulls herself up and looks down to see the cause of her stumble—her husband’s toolbox on the floor. She huffs and picks it up, returning it to the worktable where it belongs, which she has told him countless times.
+>
+> The garage door roars to life."
+
+**中文理解**：她提着垃圾袋进车库，被 Leon 的工具箱绊倒，脚踝一扭，垃圾袋掉在地上，她骂了一句「该死的，Leon」。她爬起来，把工具箱放回工作台——她跟他说过无数次了——这时车库门轰然升起。
+**关键词**：ankle twisting / toolbox / worktable / garage door roars
+**为什么这样写**：这是全章唯一一次计划外的失误：她算好了血、肝、裙子、门缝，却没算到丈夫的工具箱。车库门升起把她从「导演」打回「赶时间的人」；她连发火都不能，只能把工具箱放回去，继续跑。
+**读者视角提示**：注意她骂的是 Leon 的粗心，不是自己的计划；她的控制欲连摔倒都要找一个责任人。
+
+> **原句 6:** "She closes the door, but not entirely; she wants him to see her through the crack. Setting the scene, she throws herself on the ground against the sink. She spreads her legs and pulls up the dress so that he’ll see a hint of the bloody portrait painted on her crotch."
 
 **中文理解**：她关上门，却故意留一道缝，让他能看见自己；然后扑倒在水槽边，叉开腿，拉起裙子，让他瞥见画在裆部的血痕。
 **关键词**：not entirely / through the crack / throws herself / bloody portrait
 **为什么这样写**：这是全章的舞台调度：门缝是取景框，地面是舞台，裙摆的角度要刚好露出「一点」。她连自己倒下的姿势都先算好，读者看到的不是崩溃，而是一场排练过的崩溃。
 **读者视角提示**：她之前修肝、调血、摆内裤，都是在为这一秒的构图服务；读到这里可以把前面那些「多余」的细节重新连起来。
 
-> **原句 6:** "He lowers himself to the floor and puts his arm around her. The smoke detector still blaring loudly from the other room, he coos, “My baby, my baby.” She isn’t sure if he’s talking about her or the thing going down the sewer pipe."
+> **原句 7:** "He lowers himself to the floor and puts his arm around her. The smoke detector still blaring loudly from the other room, he coos, “My baby, my baby.” She isn’t sure if he’s talking about her or the thing going down the sewer pipe."
 
 **中文理解**：莱昂坐到地上搂住她，在烟雾报警器的鸣叫里轻声哄「我的宝贝，我的宝贝」；她不确定他指的是她，还是那个正被冲进下水道的东西。
 **关键词**：coos / My baby / isn’t sure / sewer pipe
 **为什么这样写**：他的安慰是真诚的，正因为真诚才可笑：他抱着妻子，哀悼的却可能是那块肝。叙述者把最后一句留给她心里的疑问，不解释、不点破，让读者和她一起卡在这个歧义里。
 **读者视角提示**：「my baby」在这本书里会反复出现；记住第一次说出它时，说话人自己都分不清对象。
 
-> **原句 7:** "Naked, she pulls back the shower curtain with a woosh. She steps into the cool porcelain and turns on the water, extra hot. She stands under the stream, wetting her hair, face, perky breasts, slender waist, firm ass. The blood washes from her thighs, swirling into the drain.
+> **原句 8:** "Naked, she pulls back the shower curtain with a woosh. She steps into the cool porcelain and turns on the water, extra hot. She stands under the stream, wetting her hair, face, perky breasts, slender waist, firm ass. The blood washes from her thighs, swirling into the drain.
 >
 > The smoke detector finally stops.
 >

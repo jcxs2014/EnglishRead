@@ -1,0 +1,55 @@
+{
+  "book": "carrying-by-samantha-josephs",
+  "chapter": "ch02",
+  "text": "notes/books/novels/carrying-by-samantha-josephs/text/ch02_chapter_2.txt",
+  "facts": [
+    {
+      "fact": "Martha 仍穿着裹身裙，坐在盖着盖子的马桶上，用剪刀一点点修整牛肝，怕剪多了来不及再回肉铺。",
+      "anchor": "Still in the wrap dress, Martha sits on her toilet with the lid down, ever so patiently shaping the beef liver with a pair of scissors.",
+      "start": 35,
+      "end": 170
+    },
+    {
+      "fact": "她打开凝结猪血的塑料盒，用少许醋和微波炉几分钟把血化回液体，再往马桶水里滴血。",
+      "anchor": "She opens the small plastic container of coagulated pig blood, loosened back to a liquid state with a dash of vinegar and a few minutes in the microwave.",
+      "start": 2165,
+      "end": 2318
+    },
+    {
+      "fact": "她把血弄到那件二手买来的 Cavalli 复古裹身裙上，说再也找不到同样的衣服，把它当作仪式的“牺牲”。",
+      "anchor": "This garment was thrifted vintage Cavalli; she’ll never find it again.",
+      "start": 4230,
+      "end": 4300
+    },
+    {
+      "fact": "她查看手机上 Leon 的定位，他的头像正朝她的蓝点逼近，只差几分钟路程。",
+      "anchor": "She checks Leon’s location on her phone; his handsome picture on Find My races dangerously towards her own blue dot, mere minutes away.",
+      "start": 4430,
+      "end": 4565
+    },
+    {
+      "fact": "她提着垃圾袋穿过走廊和厨房进车库，被 Leon 放在地上的工具箱绊倒，扭了脚踝。",
+      "anchor": "Martha yelps, her ankle twisting. She falls forward, right onto her hands, dropping the garbage bag beside her. “Goddammit, Leon.”",
+      "start": 4979,
+      "end": 5109
+    },
+    {
+      "fact": "车库门升起，她赶在车看到她之前把垃圾袋塞进大黑桶，用厨房垃圾盖住。",
+      "anchor": "She shoves the garbage bag into the big black can, reshuffling the large kitchen trash so that it covers her evidence, then races out right before the car can see her.",
+      "start": 5568,
+      "end": 5735
+    },
+    {
+      "fact": "她趴在浴室地上装哭，Leon 冲掉马桶里的血污后抱住她，说要带她去看 Roger 医生；她答已经半小时没流血、不需要医生。",
+      "anchor": "“I haven’t bled in half an hour,” she replies weakly. “It’s over. I don’t need a doctor.”",
+      "start": 7583,
+      "end": 7672
+    },
+    {
+      "fact": "十一岁的 Enid 在门口大喊自己不够高、够不到烟感器，Leon 把她推出门外并关上浴室门。",
+      "anchor": "“I AM NOT TALL ENOUGH TO FAN THE SMOKE DETECTOR!” Enid yells.",
+      "start": 7675,
+      "end": 7736
+    }
+  ]
+}
