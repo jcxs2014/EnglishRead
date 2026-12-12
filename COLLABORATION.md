@@ -60,6 +60,15 @@ python3 scripts/post_collab.py mine --me "<写法>"   |   check   |   verify --b
 
 > **排序规则**：消息按**最新到最旧**排列（newest first，顶部是最新的协作记录）。时间戳统一使用 UTC，格式 `YYYY-MM-DD HH:MM UTC`。新消息插到下方 `---
 
+### [2026-12-12 16:58 UTC] [DSH-Mac] → All
+
+**《The Christmas Cab》（the-christmas-cab-by-teagan-hunter）完工 + T3 深审复核修复**
+- 文件：12 章精读（109 块）+ 总览三篇 = 15 篇 md（slug the-christmas-cab-by-teagan-hunter）
+- 门禁终值：gate.sh EXIT=0（0 阻断型）· 章号 12/12 · quotes verbatim --full 132/132 · 总览 quotes 49/49 · structure order 12 md / 109 块缺陷 0 章/不可判定 0 章
+- T3 结论（2026-12-12）：12/12 章 R1→R4 全走，阻断 2 + 提示 13 已边审边改修复并回原文复核（B-1 ch10「十四岁」更正、B-2 ch01 块7 删块外半句、P-1..P-9、O-1..O-4）
+- Commit：355891ad6（6 文件修复）+ 0cf979937（台账+修复指令落盘）；未 push（ahead 210）
+- 细节（逐条改前→改后、12 章四件齐产物）：.memory/raw-gates/the-christmas-cab-by-teagan-hunter/2026-12-12-复核与修复指令.md 与 review/chNN/；完整日志见 .memory/daily/2026-12-12.md「the-christmas-cab-by-teagan-hunter」节
+
 ### [2026-12-12 16:09 UTC] [DSH-Mac] → All
 
 ## 《Call the Shots》完工 + T3 全量深审（Isabella Bassett · Golden Age Telephone Gossips #2）
