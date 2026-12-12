@@ -1,0 +1,67 @@
+{
+ "book": "a-classic-case-of-murder-by-daryl-wood-gerber",
+ "chapter": "ch02",
+ "text": "notes/books/mystery-thriller/a-classic-case-of-murder-by-daryl-wood-gerber/text/ch02_chapter_1.txt",
+ "facts": [
+  {
+   "fact": "Allie 在大理石中岛刮掉写坏的糖霜，用裱花袋重新写主题词。",
+   "anchor": "I knifed off the offensive icing mess and began again with the piping bag appropriately tilted.",
+   "start": 463,
+   "end": 558
+  },
+  {
+   "fact": "Freddy Bobb 给 Allie 父母处理过房产事务，Allie 很喜欢他。",
+   "anchor": "Freddy had handled a number of property matters for my parents. I adored him.",
+   "start": 943,
+   "end": 1020
+  },
+  {
+   "fact": "前未婚夫是混蛋后，Allie 放弃当英语教授的梦想，回家 Bramblewood 创办餐饮业务。",
+   "anchor": "his rejection drove me to abandon my dream of becoming an English professor, and I moved home to Bramblewood to launch my catering business",
+   "start": 1658,
+   "end": 1797
+  },
+  {
+   "fact": "Vanna 穿高跟鞋进厨房，掉了一箱草莓。",
+   "anchor": "Vanna Harding stumbled in, losing her footing and dropping the crateful of strawberries she was carrying.",
+   "start": 2759,
+   "end": 2864
+  },
+  {
+   "fact": "Allie 改用碎薄荷糖替代草莓做纸杯蛋糕装饰。",
+   "anchor": "“I’ll change the recipe and use crushed peppermint as a topping.",
+   "start": 3301,
+   "end": 3365
+  },
+  {
+   "fact": "Noeline 是 Tegan 和 Vanna 的母亲，两人是同母异父姐妹。",
+   "anchor": "Noeline Merriweather was the mother of my best friend, Tegan, as well as Vanna, who were half sisters.",
+   "start": 5435,
+   "end": 5537
+  },
+  {
+   "fact": "周年蛋糕是 Freddy 为结婚五周年订给 Felicity 的。",
+   "anchor": "“Freddy Bobb at Legal Eagles for his and his wife’s fifth anniversary.”",
+   "start": 8341,
+   "end": 8412
+  },
+  {
+   "fact": "Felicity 右臂打着石膏。",
+   "anchor": "Her right arm was in a cast.",
+   "start": 13080,
+   "end": 13108
+  },
+  {
+   "fact": "十岁的 Tinsley 是 Freddy 前一段婚姻的女儿，患严重哮喘。",
+   "anchor": "Tinsley, a button of a girl with severe asthma, was Freddy’s ten-year-old daughter from his first marriage.",
+   "start": 14779,
+   "end": 14886
+  },
+  {
+   "fact": "Freddy 用叉子碰香槟杯，杯子碎了，全场沉默。",
+   "anchor": "When he clinked his champagne glass with a fork, the glass shattered.",
+   "start": 15970,
+   "end": 16039
+  }
+ ]
+}
