@@ -1,0 +1,128 @@
+{
+  "chapter": "ch34",
+  "facts": [
+    {
+      "text": "Clara 走后三天房子一切正常，他想破坏水管解闷",
+      "anchor": "Hawthorn House hadn’t given me a single problem in three days",
+      "start": 1243,
+      "end": 1304
+    },
+    {
+      "text": "恒温七十度从独醒沙发晨开始，他想撕恒温器",
+      "anchor": "seventy degrees since the morning I’d woken alone on the sofa",
+      "start": 1782,
+      "end": 1843
+    },
+    {
+      "text": "三晨为两人做咖啡三晨倒掉 Clara 那杯，第一晨最惨读信多遍",
+      "anchor": "For three mornings, I’d made enough coffee for two people, and for three mornings, I’d poured Clara’s down the sink.",
+      "start": 2303,
+      "end": 2419
+    },
+    {
+      "text": "Rob 确认 Clara 放弃份额整屋归他待手续，她给他祖母的家后离开",
+      "anchor": "Clara had forfeited her entitlement to Hawthorn House. The entire property was due to pass to me under Dot’s will",
+      "start": 3005,
+      "end": 3118
+    },
+    {
+      "text": "信首段照顾她别让任何人带走，我知你会像 Gran 爱她",
+      "anchor": "Take care of her for me.",
+      "start": 3372,
+      "end": 3396
+    },
+    {
+      "text": "他打问圣诞回家删掉，因她要他信任而试着信任",
+      "anchor": "Are you coming home for Christmas?",
+      "start": 5227,
+      "end": 5261
+    },
+    {
+      "text": "与 Clara 约定愿望，温室待修玫瑰与她监工吃橡皮糖画面",
+      "anchor": "Restore Dot’s greenhouse.",
+      "start": 5821,
+      "end": 5846
+    },
+    {
+      "text": "Marjorie 送篮：Carol 砂锅、短饼、Frank 波本，警告别再借修理逃避",
+      "anchor": "Carol’s made you a casserole, I’ve brought shortbread, and Frank insisted I include a bottle of bourbon.",
+      "start": 8620,
+      "end": 8724
+    },
+    {
+      "text": "Marjorie 读他三天没睡没吃样，说无人管太久",
+      "anchor": "The look of a man who’s been left to his own devices for too long.”",
+      "start": 8383,
+      "end": 8450
+    },
+    {
+      "text": "他怕 Clara 改主意回波士顿，Marjorie 反问为何替她决定",
+      "anchor": "Then why are you deciding for her?",
+      "start": 10689,
+      "end": 10723
+    },
+    {
+      "text": "他承认爱她，Marjorie 说早等他承认自她进门；Dot 喜爱两人故意把房一起留",
+      "anchor": "I’m in love with her.”",
+      "start": 11896,
+      "end": 11918
+    },
+    {
+      "text": "他说不要无 Clara 的整屋",
+      "anchor": "But I don’t want it without Clara.”",
+      "start": 12626,
+      "end": 12661
+    },
+    {
+      "text": "Marjorie 留话：Dot 写遗嘱前久已信任他最珍贵之物即 Clara",
+      "anchor": "Dorothy trusted you with her most treasured possession long before she wrote that will.”",
+      "start": 13450,
+      "end": 13538
+    },
+    {
+      "text": "群里 Carol 问今晚颂歌停不停 Hawthorn，他答欢迎；Frank 要两位，Marjorie 给两位",
+      "anchor": "Luke, are we stopping at Hawthorn House",
+      "start": 823,
+      "end": 862
+    },
+    {
+      "text": "圣诞树下他购礼给 Marjorie/Frank 与家人，尤其 Clara 金纸小盒：雪球小火车村庄，如少年陪她挑一小时款",
+      "anchor": "one from me to Marjorie",
+      "start": 14451,
+      "end": 14474
+    },
+    {
+      "text": "两点四十三他决定开卡车去波士顿，门却打不开后门窗亦卡",
+      "anchor": "I reached for the door and turned the handle. Nothing happened.",
+      "start": 16302,
+      "end": 16365
+    },
+    {
+      "text": "他对 Dot 照片质问不让找 Clara 是否想要的，灯闪回应",
+      "anchor": "She’s gone, Dot. Clara’s gone, and I’m trying to get her back. Isn’t that what you wanted?",
+      "start": 17169,
+      "end": 17259
+    },
+    {
+      "text": "他悟自己也如 Nate 父母替 Clara 决定，决定留守信任，门随即开",
+      "anchor": "I’m doing it too, aren’t I?",
+      "start": 19430,
+      "end": 19457
+    },
+    {
+      "text": "他把信放金礼旁关门等，低语回家吧",
+      "anchor": "Come home, Bennett,” I whispered.",
+      "start": 21234,
+      "end": 21267
+    }
+  ],
+  "relations": [
+    "Luke 学会信任等待 Clara 自行回来"
+  ],
+  "numbers": [
+    "三天",
+    "七十度",
+    "两点四十三",
+    "十年"
+  ]
+}

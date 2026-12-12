@@ -1,0 +1,102 @@
+{
+  "chapter": "ch35",
+  "facts": [
+    {
+      "text": "群里 Sophie 问律师处理？Clara 说今日签财务和解后 Nate 不再干扰",
+      "anchor": "Please tell me your attorney is handling everything.",
+      "start": 531,
+      "end": 583
+    },
+    {
+      "text": "祖母教导抬下巴挺肩不行就坚定自欺；她说或许不再需要撒谎部分",
+      "anchor": "Chin up, shoulders back, and if all else fails, lie to yourself with conviction.",
+      "start": 853,
+      "end": 933
+    },
+    {
+      "text": "平安夜在律师办公室等 Nate 签结束婚姻文件，反觉最好圣诞礼",
+      "anchor": "I’d spend Christmas Eve sitting in my attorney’s office, waiting for my husband to sign the paperwork ending our marriage",
+      "start": 1141,
+      "end": 1262
+    },
+    {
+      "text": "律师审查 Nate 指控，证据：重联时点、葬礼通信、同屋情形，无婚内情多年未通话",
+      "anchor": "He’d also examined Nate’s accusations regarding Luke.",
+      "start": 3087,
+      "end": 3140
+    },
+    {
+      "text": "她没全解释因 Luke 会阻止，律师确认放弃价值不撤销",
+      "anchor": "Because if I’d told him what I was planning, he’d have tried to stop me.”",
+      "start": 3917,
+      "end": 3990
+    },
+    {
+      "text": "律师问懂 Luke 独有权，她笑这就是目的",
+      "anchor": "That’s the point.”",
+      "start": 4497,
+      "end": 4515
+    },
+    {
+      "text": "条款：联名账分、租约义务处理，Nate 放弃 Hawthorn 主张，花五分钟争小额",
+      "anchor": "Our joint accounts had been divided, the apartment lease and remaining shared obligations addressed",
+      "start": 5873,
+      "end": 5972
+    },
+    {
+      "text": "Nate 不解放弃财富，她答没放弃是保护；律师称未满足条件非赠与",
+      "anchor": "I haven’t. I protected it.”",
+      "start": 7325,
+      "end": 7352
+    },
+    {
+      "text": "Nate 贬 carpenter，她纠名 Luke；他指控数月交往，她以擅闯拍照与证据驳",
+      "anchor": "His name is Luke,” I said.",
+      "start": 9084,
+      "end": 9110
+    },
+    {
+      "text": "她揭 Nate 缺席葬礼连电话都没有只为西装短信；那天是 Luke 陪吃助葬",
+      "anchor": "You didn’t come to her funeral, Nate.”",
+      "start": 12356,
+      "end": 12394
+    },
+    {
+      "text": "她列朋友、记住咖啡者、镇上归属、爱她不求改变的男人",
+      "anchor": "What have you got, Clara?",
+      "start": 13939,
+      "end": 13964
+    },
+    {
+      "text": "财富在所爱之人与自己，不在银行律师会计估值",
+      "anchor": "the wealth I have is in here, Nate.",
+      "start": 14839,
+      "end": 14874
+    },
+    {
+      "text": "她说曾爱他但灵魂内外丑，钱衣成功改不了",
+      "anchor": "your soul is ugly. Inside and out.",
+      "start": 15727,
+      "end": 15761
+    },
+    {
+      "text": "Nate 说为他，她答为我；为房非为他",
+      "anchor": "For me.”",
+      "start": 11802,
+      "end": 11810
+    },
+    {
+      "text": "签完无悲，律师说余流程待法院，她电梯答我回家了",
+      "anchor": "I’m going home.”",
+      "start": 17838,
+      "end": 17854
+    }
+  ],
+  "relations": [
+    "Clara 在签字桌完成与 Nate 切割"
+  ],
+  "numbers": [
+    "两点十分",
+    "五分钟"
+  ]
+}
