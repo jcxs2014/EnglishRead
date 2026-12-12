@@ -68,7 +68,7 @@ modified: "2026-12-12"
 **中文理解**：Hollis 追上带头的雪精灵鸟扑过去抓它圆圆的小身体，却只抓住了它腿上还系着的纸签；他被鸟爪划了一下咒骂一声，随后把她拉进胸口紧紧按住。
 **关键词**：ringleader snow fairy、tag、nicked by a talon、held her against him
 **为什么这样写**：抓身体没有成功，抓到纸签反而成了着力点。鸟爪划伤留下一个小代价，读者才会相信他抱住它不是轻轻拎起，而是真付出了一点狼狈才稳住局面。
-**读者视角提示**：记住纸签还在腿上；它在这一段里既是把手，也是他之后能稳住这只鸟的依靠。
+**读者视角提示**：记住纸签还在腿上；它在这一段里是他抓到这只鸟的着力点，随后稳住靠的是把鸟拉进胸口按住。
 
 > **原句 9:** "Aloysia’s head whipped back to look the way they’d come, and she saw what Lán must have meant. Just behind them was a sea-green archway, flecked with silver. Three thick, horizontal ribbons of white silk were ranged across the centre, like finish lines."
 
