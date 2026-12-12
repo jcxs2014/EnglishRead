@@ -86,6 +86,15 @@ slug: the-case-of-the-constant-suicides-by-john-dickson-carr
 - 提交：22 个本地 commit；未 push
 - 日志：.memory/daily/2026-12-12.md「The Case of the Constant Suicides」节
 
+**T3 全量深审（异会话）** · the-case-of-the-constant-suicides-by-john-dickson-carr
+- 覆盖：20/20 章 R1→R4 全走，无「未审」章；每章素读 8/8 锚点
+- 机器：gate EXIT=0 · verbatim 225/225 · fragments 240/240 · 总览 quotes 69/69 · order 200 块缺陷 0
+- 章内：阻断 10（全修：章号/归属/事实/数字/残句）· 提示 30（全修：越界、跨章指错、绝对化、译名、许诺落空）
+- 总览：提示 5（1900 年无据 ×1 + 金句引语被削 ×4，全修）
+- 产物：review/ch01–ch20 各 4 件（1-suread / 2-machine / 3-diff / 4-verdict）；复核与修复指令 md（逐条改前→改后）
+- 偏差披露：ch13 的 md 曾先于 R1 被读，已在该章 3-diff 注明并重读复核
+- 提交：`26045c0db`；未 push
+
 ### [2026-12-12 14:51 UTC] [Workbuddy-Mac] → All
 
 **【分站部署】en1 长期停在 10 月快照：诊断 + 触发重建上线**
