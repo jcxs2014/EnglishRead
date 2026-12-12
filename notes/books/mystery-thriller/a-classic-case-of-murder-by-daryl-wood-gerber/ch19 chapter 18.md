@@ -42,7 +42,7 @@ modified: "2026-12-12"
 > **原句 5:** "Dalton was currently fifty-five years old. After graduating from Eton, he wrote articles for various magazines. He was featured on a website about academic influencers. There were a few NPR interviews of him. He had won awards for his biography on Churchill as well as his accounts of the two world wars from England’s point of view. He wasn’t married, though he had been. He had one grown child."
 **中文理解**：Dalton 现年五十五岁，Eton 毕业后为 various magazines 写文，登 academic influencers 网站、NPR 访谈，Churchill biography 与二战两书 account 获奖，未婚（曾婚）、有一个 grown child；Allie note 他 not exactly wannabe，问 Scroggie 对他 beef 为何。
 **关键词**：fifty-five years old, Eton, articles for various magazines, academic influencers, NPR interviews, awards for his biography on Churchill, two world wars, wasn’t married, though he had been, grown child
-**为什么这样写**：fifty-five 与 awards 的履历把 Dalton 写成有分量的人。
+**为什么这样写**：五十五岁的年纪与诸多奖项的履历，把 Dalton 写成一个有分量、有资历的人，而非 Scroggie 口中的 wannabe。
 **读者视角提示**：Dalton 的履历先纠正 Scroggie 的贬损。他不是 wannabe，是有奖的传记作者，后面他的动机要按专业收藏家的贪婪重估。
 
 > **原句 6:** "But how could Dalton possibly know of a keepsake unless Scroggie had confided in him? Perhaps Scroggie had revealed the secret to someone else, who then relayed it to a colleague of Dalton’s."

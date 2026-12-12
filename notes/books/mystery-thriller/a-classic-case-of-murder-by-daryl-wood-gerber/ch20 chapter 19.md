@@ -113,7 +113,7 @@ modified: "2026-12-12"
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
 | Dickensian | 狄更斯式的 | tall and lean actor in Dickensian gear |
-| tongue in cheek | 开玩笑地 | tongue in cheek |
+| tongue in cheek | 开玩笑地 | He said it tongue in cheek, slipped his thumbs beneath the lapel of his waistcoat, and grinned. |
 | spiel | 整套说辞 | listen to my spiel |
 | nonrefundable | 不可退款的 | requesting all of their nonrefundable deposits back |
 | lackadaisical | 漫不经心的 | the police are lackadaisical or sloppy. |

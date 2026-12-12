@@ -60,7 +60,7 @@ modified: "2026-12-12"
 > **原句 8:** "With a wry smirk she added, “You didn’t learn to cook from your mother. She couldn’t even make a proper piece of toast.” “Like me,” Lillian quipped. “Your ineptness in the kitchen was not my fault, darling Lillian,” Magda said. “I tried to teach you, but you were more interested in sewing.” She eyed each of the guests. “Ask the girl to make a dress for her dolly? Done in a flash. But help with dinner?” She clucked her tongue. “She was running for the hills.”"
 **中文理解**：Evelyn wry smirk 说 Allie 没跟母亲学做饭、母亲连 proper piece of toast 都不会，Lillian 接 like me；Magda 说你的 inept kitchen 不是我 fault、我试着教你但你忙着 sewing，ask girl 做 dolly dress 是 done in a flash、help with dinner 却 running for the hills，随后说母亲一月教会她 buttonholes 与 wraparound skirts、她一直 sense of style。
 **关键词**：wry smirk, proper piece of toast, ineptness in the kitchen, not my fault, sewing, make a dress for her dolly, Done in a flash, help with dinner, running for the hills
-**为什么这样写**：done in a flash 与 running for the hills 的速度对照把 Lillian 的童年专长写成逃避家务的本能，
+**为什么这样写**：done in a flash 与 running for the hills 的速度对照把 Lillian 的童年专长写成逃避家务的本能，缝娃娃衣快如闪电、帮做晚饭却逃之夭夭的对照，正是她成年后请 Allie 做 catering 的根源。
 **读者视角提示**：Lillian 的手艺根源先记：sewing 是她从小就会的，cooking 是她逃掉的。后面她请 Allie catering 正是这条分工的延续。
 
 > **原句 9:** "Stella guffawed. “Don’t be coy. What happened to Gilbert Quackenbush? I mean, I know what happened. He died. He was in the wrong place at the wrong time, and he was murdered. But tell us more.” Candace froze. Vanna cleared her throat. Tegan cocked her head, curious how I’d respond. “C’mon. You always have theories,” Stella went on. “You’re observant. Tell us what you noticed.” “I shouldn’t talk about any of it,” I replied judiciously. “Zach will expect everyone who was there to keep quiet until he determines who the killer is.”"
@@ -70,7 +70,7 @@ modified: "2026-12-12"
 **读者视角提示**：Allie 在 party 上被公开点名有 crew。她挡话的谨慎与 Stella 的 persistent 对撞，后面 Xenia 的话题由此被引出。
 
 > **原句 10:** "Is it possible she felt the same about Dickens’s novella?” Evelyn asked. “To have and to hold from this day forward for her own personal enjoyment?”"
-**中文理解**：Evelyn 问 Xenia 是否对 Dickens novella 同样 to have and to hold 当个人享受。
+**中文理解**：Evelyn 反问 Xenia 是否对 Dickens 的中篇也有同样的占有欲，像婚礼誓言那样把它占为己有、只供自己私下享用。
 **关键词**：felt the same, Dickens’s novella, to have and to hold, personal enjoyment
 **为什么这样写**：to have and to hold 的婚誓句式被借来形容盗书动机，玩笑的仪式感正对着严肃的指控，Xenia 的占有欲由此被推到台前。
 **读者视角提示**：Xenia 的爱书成癖先累积到顶点。后面若她被指盗书，motivation 不是钱而是占有，读者已有铺垫。

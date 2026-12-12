@@ -92,8 +92,8 @@ modified: "2026-12-12"
 | glowered | 怒视 | Tegan glowered at me as if urging me to tell them about the dog-eared page |
 | insufferable | 难以忍受的 | Some of my acquaintances probably thought I was insufferable at times. |
 | self-sufficient | 自立的 | They want me to be self-sufficient. |
-| missive | 信件，函件 | {'s': 'found a missive in your room, sent to you from Gilbert Quackenbush', 'e': 'from Gilbert Quackenbush'} |
-| confer | 商议 | {'s': 'He couldn’t wait to confer with you this evening.”', 'e': 'confer with you this evening.”'} |
+| missive | 信件，函件 | found a missive in your room, sent to you from Gilbert Quackenbush |
+| confer | 商议 | He couldn’t wait to confer with you this evening.” |
 
 ### ⭐⭐ 进阶
 
@@ -101,10 +101,10 @@ modified: "2026-12-12"
 |---|---|---|
 | muted | 低声的，压抑的 | Chatter began in earnest, but it was muted, as if no one wanted to increase the volume |
 | swooned | 陶醉得晕过去 | I took a sip and swooned. |
-| curtly | 简短粗鲁地 | {'s': '“Yes,” he said curtly, “it was me she heard', 'e': 'it was me she heard'} |
+| curtly | 简短粗鲁地 | “Yes,” he said curtly, “it was me she heard |
 | obscure | 含糊的，隐晦的 | To be obscure, obviously. |
-| thwart | 挫败，阻止 | {'s': 'tried to thwart her, only to meet his own demise', 'e': 'only to meet his own demise'} |
-| snazzy | 时髦的 | {'s': 'The sparkly sweater, the snazzy boots?', 'e': 'the snazzy boots?'} |
+| thwart | 挫败，阻止 | tried to thwart her, only to meet his own demise |
+| snazzy | 时髦的 | The sparkly sweater, the snazzy boots? |
 
 ### ⭐ 常用
 
@@ -112,7 +112,7 @@ modified: "2026-12-12"
 |---|---|---|
 | dinner | 晚餐 | tell us what else you did today, once the police cleared you.” |
 | soup | 汤 | I nearly choked on my soup. |
-| hushed | 使安静，制止 | {'s': 'It was in a state of disarray,” Pippa said. Helga hushed her.', 'e': 'Helga hushed her.'} |
+| hushed | 使安静，制止 | It was in a state of disarray,” Pippa said. Helga hushed her. |
 | punch | 潘趣酒 | cradling a decanter of the punch. |
 | again | 再次 | looking forward to seeing you again.” |
 | tonight | 今晚 | He couldn’t wait to confer with you this evening.” |
