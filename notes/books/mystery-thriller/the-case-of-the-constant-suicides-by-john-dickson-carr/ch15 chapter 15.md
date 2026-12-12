@@ -13,21 +13,23 @@ modified: "2026-12-12"
 - **叙事手法**：苏格拉底式问答——Fell 一步步逼 Alan 自己说出"carbon dioxide"，读者跟着被点名。真相用一种近乎课堂的方式展开，最后的道德宣告又把他拉回一个老练的共谋者。
 
 ## 精读
-> **原句 1:** "On the top row of books stood a portable typewriter, its cover missing and a sheet of paper projecting from the carriage. On it a few words were typed in pale blue ink. To any jackal who finds this: I killed Angus and Colin Campbell with the same thing they used to swindle me. What are you going to do about it now?"
-**中文理解**：书架最上层放着一台没有罩子的便携打字机，滚筒上还夹着一张纸，上面用淡蓝墨水打了几行字：致发现此物的任何豺狼——我用他们骗我的同一样东西杀了 Angus 和 Colin Campbell。你现在打算怎么办？
-**关键词**：portable typewriter / pale blue ink / jackal / the same thing
-**为什么这样写**："To any jackal"这种称呼不是遗书的语气，而是挑衅；真正的自杀者不会在最后一行向发现者叫阵。作者让认罪书自己露出破绽，读者却往往被"遗书"两个字骗过去。
-**读者视角提示**：注意"the same thing they used to swindle me"——这句话预设了"同一样东西"是双方都知道的；凶手若不在场，怎么知道 Forbes 会这样写？
 
-> **原句 2:** "“It’s a curious thing,” he went on, scowling. “The genuine suicide invariably takes the most elaborate pains to guard himself against the least discomfort. If he hangs himself, for instance, he will never use a wire or chain: something that is likely to cut or chafe his neck. If he uses a rope, he will often pad it against chafing. Look there! Alec Forbes has used a soft rope, and padded that with handkerchiefs. The authentic touch of suicide, or——”"
+
+> **原句 1:** "“It’s a curious thing,” he went on, scowling. “The genuine suicide invariably takes the most elaborate pains to guard himself against the least discomfort. If he hangs himself, for instance, he will never use a wire or chain: something that is likely to cut or chafe his neck. If he uses a rope, he will often pad it against chafing. Look there! Alec Forbes has used a soft rope, and padded that with handkerchiefs. The authentic touch of suicide, or——”"
 **中文理解**：Fell 皱眉说这很奇怪：真正自杀的人总会费尽心思避免一点不适；上吊绝不用铁丝或铁链，因为会割伤、磨伤脖子；用绳子也常垫上东西防磨。看那儿——Forbes 用了软绳，还垫了手帕。这是自杀的"真迹"，或者——
 **关键词**：genuine suicide / elaborate pains / pad it against chafing / authentic touch
 **为什么这样写**：Fell 先说这是"authentic touch"，把读者引向自杀，再用一个"or——"把话截断。这个停顿是全章的方向盘：他真正想说的是后半句"或者是谋杀的天才"。
 **读者视角提示**：垫手帕既可能是自杀者的体贴，也可能是凶手模仿自杀者的体贴；两种解释都成立，区别只在"谁知道这个习惯"。
 
+> **原句 2:** "On the top row of books stood a portable typewriter, its cover missing and a sheet of paper projecting from the carriage. On it a few words were typed in pale blue ink. To any jackal who finds this: I killed Angus and Colin Campbell with the same thing they used to swindle me. What are you going to do about it now?"
+**中文理解**：书架最上层放着一台没有罩子的便携打字机，滚筒上还夹着一张纸，上面用淡蓝墨水打了几行字：致发现此物的任何豺狼——我用他们骗我的同一样东西杀了 Angus 和 Colin Campbell。你现在打算怎么办？
+**关键词**：portable typewriter / pale blue ink / jackal / the same thing
+**为什么这样写**："To any jackal"这种称呼不是遗书的语气，而是挑衅；真正的自杀者不会在最后一行向发现者叫阵。作者让认罪书自己露出破绽，读者却往往被"遗书"两个字骗过去。
+**读者视角提示**：注意"the same thing they used to swindle me"——这句话预设了"同一样东西"是双方都知道的；凶手若不在场，怎么知道 Forbes 会这样写？
+
 > **原句 3:** "“My record,” he confided, “is an extremely black one. Harrumph. I have on several occasions flummoxed the evidence so that a murderer should go free. Not many years ago I outdid myself by setting a house on fire. My present purpose (between ourselves) is to swindle the insurance companies so that Colin Campbell can bask in good cigars and fire water for the rest of his life…”"
 **中文理解**：Fell 推心置腹地说，自己的履历黑得很：他好几次把证据搅乱，让凶手逍遥法外；几年前还放火烧过一栋房子；眼下的打算（只在他们之间说）是骗过保险公司，让 Colin 后半辈子抽好雪茄、喝好酒。
-**关键词**：black record / flummoxed the evidence / setting a house on fire / swindle the insurance companies
+**关键词**：black one / flummoxed the evidence / setting a house on fire / swindle the insurance companies
 **为什么这样写**：这是全书第一次让侦探公开承认自己会违法。他既不神圣也不中立：他站在这家人一边，愿意为朋友骗钱。作者用这种"黑履历"把侦探从道德高台上拉下来。
 **读者视角提示**："between ourselves"是条件：这套打算不能进笔录。后面无论他做什么，都要记住他不是在替法律办事，而是在替 Colin 办事。
 

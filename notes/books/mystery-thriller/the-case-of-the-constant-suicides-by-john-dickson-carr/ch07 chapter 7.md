@@ -13,17 +13,19 @@ modified: "2026-12-12"
 - **叙事手法**：物证陈列＋当场辩论，几乎不用叙述者判断；"Dr. Fu Manchu"这样的流行文化玩笑冲淡恐怖，也让读者在笑声里接受一个荒唐假设。
 
 ## 精读
-> **原句 1:** "It was larger than it had seemed from the ground. It consisted of two leaves, opening out like little doors after the fashion of windows in France, and of leaded-glass panes in diamond shapes. It was clearly a modern addition, the original window having been enlarged; and was, Alan thought, dangerously low."
-**中文理解**：这扇窗比从地面看上去大得多：两扇向外开，像法国式落地窗，玻璃是菱形铅条格；它显然是后来加装、把原窗扩大的产物，而且低得危险。
-**关键词**：two leaves / leaded-glass / modern addition / dangerously low
-**为什么这样写**：先纠正"远看很小"的印象，再点明它是改装——不是十七世纪的原物。作者用"dangerously low"把安全判断交给 Alan 的直觉，既不下结论，又让读者开始怀疑这扇窗本身有问题。
-**读者视角提示**："modern addition"意味着这扇窗的历史比塔短；塔顶死过人的传说属于旧窗，而这次坠落属于新窗。两者被混为一谈，是本章最大的误导。
 
-> **原句 2:** "Its one door, which opened in from a little landing, had its lock torn out from the frame; and the staple of the bolt, still rustily embedded round the bolt, was also wrenched loose."
+
+> **原句 1:** "Its one door, which opened in from a little landing, had its lock torn out from the frame; and the staple of the bolt, still rustily embedded round the bolt, was also wrenched loose."
 **中文理解**：房间唯一的门开向一个小平台，锁已经从门框上被撬掉；门闩的扣环连同锈死的螺栓一起被扭脱。
 **关键词**：lock torn out / staple of the bolt / wrenched loose
 **为什么这样写**：这扇门是被外面强行破开的——不是凶手留下的痕迹，而是发现尸体时的破坏。作者如实写出，等于提醒读者：门在案发时是完好的，破门发生在第二天早上。
 **读者视角提示**：不要把这处破坏当成"有人闯进去"的证据；动词的时态和"still rustily embedded"都在说，它是后来才被弄坏的。
+
+> **原句 2:** "It was larger than it had seemed from the ground. It consisted of two leaves, opening out like little doors after the fashion of windows in France, and of leaded-glass panes in diamond shapes. It was clearly a modern addition, the original window having been enlarged; and was, Alan thought, dangerously low."
+**中文理解**：这扇窗比从地面看上去大得多：两扇向外开，像法国式落地窗，玻璃是菱形铅条格；它显然是后来加装、把原窗扩大的产物，而且低得危险。
+**关键词**：two leaves / leaded-glass / modern addition / dangerously low
+**为什么这样写**：先纠正"远看很小"的印象，再点明它是改装——不是十七世纪的原物。作者用"dangerously low"把安全判断交给 Alan 的直觉，既不下结论，又让读者开始怀疑这扇窗本身有问题。
+**读者视角提示**："modern addition"意味着这扇窗的历史比塔短；塔顶死过人的传说属于旧窗，而这次坠落属于新窗。两者被混为一谈，是本章最大的误导。
 
 > **原句 3:** "“Look at the thickness of the wall,” suggested the man from the insurance company. “It’s three feet thick: good old feudal wall. No. He couldn’t possibly have done that unless he were staggering drunk or drugged or overcome in some way; and the post-mortem examination proved, as even Mr. Duncan will admit——”"
 **中文理解**：保险员让他看墙有多厚：三英尺，正宗的老封建墙；除非死者醉得站不稳、被下药或以别的方式失去知觉，否则不可能在摘遮光帘时失足跌出去——而尸检已经排除了这些。
@@ -31,17 +33,17 @@ modified: "2026-12-12"
 **为什么这样写**：这是全章最实的一记反驳：窗台离床有整整三英尺的墙，正常人弯腰够窗也掉不出去。作者用建筑尺寸否定一个最自然的解释，把"意外"这条退路先封死。
 **读者视角提示**："three feet"这个数字请记住；它同时否定了"失足"和"被人一把推出去"——除非推的人也跟着探出半个身子。
 
-> **原句 4:** "“At some time between then and one o’clock in the morning he got up, walked to the window, opened it, and deliberately threw himself out. “Hang it all, I appeal to Mr. Campbell’s brother! My firm want to do the right thing. I want to do the right thing.”"
-**中文理解**：Chapman 重建现场：在十点到凌晨一点之间，老人起床、走到窗边、打开窗、故意跳了下去；随即又转向 Colin 陈情，说公司和他本人都想秉公办理。
-**关键词**：got up / walked to the window / deliberately threw himself out / do the right thing
-**为什么这样写**：四个连续动词把自杀说成一串平稳的动作，没有挣扎、没有犹豫；而紧跟的"do the right thing"又暴露他并不享受这个结论——他在为一个自己也不喜欢的判断找道德台阶。
-**读者视角提示**：这套重建依赖一个前提：老人"睡觉从不开窗"。这个习惯是 Colin 亲口承认的，但"那天晚上"是否照旧，只有窗扣上的指纹作证。
-
-> **原句 5:** "“When Mr. Campbell went to bed that night, this window was closed and its catch locked as usual. Miss Campbell and Kirstie MacTavish admit that. Later the police found Mr. Campbell’s fingerprints, and only Mr. Campbell’s fingerprints, on the catch of the window.”"
+> **原句 4:** "“When Mr. Campbell went to bed that night, this window was closed and its catch locked as usual. Miss Campbell and Kirstie MacTavish admit that. Later the police found Mr. Campbell’s fingerprints, and only Mr. Campbell’s fingerprints, on the catch of the window.”"
 **中文理解**：那晚老人上床时，窗是关着的、窗扣照常扣好，Elspat 与女仆 Kirstie 都承认这一点；后来警方在窗扣上只找到死者本人的指纹。
 **关键词**：catch locked as usual / admit that / only Mr. Campbell’s fingerprints
 **为什么这样写**：两个女人的证词加上指纹，看起来是天衣无缝的双保险。但"only his fingerprints"只证明没人碰过窗扣，不证明开窗的人是他——戴手套、用手帕、或从外面推窗，都不会留下指纹。
 **读者视角提示**：这是全章最容易被读者当成铁证的一句；请把它和"窗是后来加装的"放在一起想。
+
+> **原句 5:** "“At some time between then and one o’clock in the morning he got up, walked to the window, opened it, and deliberately threw himself out. “Hang it all, I appeal to Mr. Campbell’s brother! My firm want to do the right thing. I want to do the right thing.”"
+**中文理解**：Chapman 重建现场：在十点到凌晨一点之间，老人起床、走到窗边、打开窗、故意跳了下去；随即又转向 Colin 陈情，说公司和他本人都想秉公办理。
+**关键词**：got up / walked to the window / deliberately threw himself out / do the right thing
+**为什么这样写**：四个连续动词把自杀说成一串平稳的动作，没有挣扎、没有犹豫；而紧跟的"do the right thing"又暴露他并不享受这个结论——他在为一个自己也不喜欢的判断找道德台阶。
+**读者视角提示**：这套重建依赖一个前提：老人"睡觉从不开窗"。这个习惯是 Colin 亲口承认的，但"那天晚上"是否照旧，只有窗扣上的指纹作证。
 
 > **原句 6:** "It was about the size of a large suitcase, though somewhat wider in box shape. Made of dark-brown leather, it had a handle like a suitcase, but two metal clasps on the upper side. An oblong grating of wire at one end had been inset for the purpose of giving air to whatever pet might be carried."
 **中文理解**：箱子约有一只大行李箱那么大，但更方；深棕色皮革，提手像行李箱，上侧有两个金属搭扣，一端嵌着一块长方形铁丝网，用来给里面装的"宠物"透气。
