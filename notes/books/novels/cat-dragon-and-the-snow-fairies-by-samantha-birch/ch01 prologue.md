@@ -25,7 +25,7 @@ modified: "2026-12-12"
 
 **中文理解**：这一条目没有收进成书，因为其中描述的动物被认为过于离奇，在生物学上根本不可能存在。
 **关键词**：not included in the final text、so incredible、biologically impossible
-**为什么这样写**：此句是全章的判词。incredible 与 impossible 用 so…as to 连成一条推理的链子：从难以置信推到不可能存在，而中间隔着的那一步是「considered」——被谁认定，没有点名。这句既是出版时的审查，也是一种预告：读者会在正文里遇见那头被判定不可能存在的兽，接下来 41 章都在处理这个否定的判断。
+**为什么这样写**：此句是全章的判词。incredible 与 impossible 用 so…as to 连成一条推理的链子：从难以置信推到不可能存在，而中间隔着的那一步是「considered」——被谁认定，没有点名。这句既是出版时的审查，也是一种预告：读者会在正文里遇见那头被判定不可能存在的兽，整本书（序章加正文四十章）都在处理这个否定的判断。
 **读者视角提示**：把「considered」的主语空着这件事放在心上；这是一部虚构小说的序章，谁在认定、凭什么认定，最终决定这头兽是传说还是事实。
 
 > **原句 3:** "At the time of purchase by the International Library of Natural Sciences, the subject was still unidentified, owing to a reproductive cycle of one offspring in every three to five-hundred years."
@@ -33,7 +33,7 @@ modified: "2026-12-12"
 **中文理解**：国际自然科学图书馆购入此稿时，研究对象依然无法确认身份，因为它的繁殖周期是三到五百年才有一只后代。
 **关键词**：unidentified、owing to、one offspring in every three to five-hundred years
 **为什么这样写**：把「认不出来」归给一个数字。三到五百年出一只后代，意味着在人的一生里几乎不重叠，字面上就预告了全书最重要的限制：这头兽几乎不可能被同一个人见过两次。owing to 是学术腔的因果标记，它让一个极端的生物设定听起来像是注释而不是奇观。
-**读者视角提示**：这个繁殖周期后面还会被提起；现在只需要记住它解释了为什么目击者稀少。
+**读者视角提示**：这个繁殖周期在正文里不再出现；这里只需要记住它解释了为什么目击者稀少。
 
 > **原句 4:** "Purchased from Rahhal’s widower, Fahim Rahhal, 1759. Translated for the purposes of this loan by Katiba Madibo, 1935."
 
@@ -53,7 +53,7 @@ modified: "2026-12-12"
 
 **中文理解**：据说这动物有蓝色皮毛，能点燃整个身体而不受伤，浑身燃着一片蔚蓝的火焰。
 **关键词**：blue fur、igniting its entire body、without injury、azure flame
-**为什么这样写**：蓝色和火焰在视觉上互相抵消：蓝是冷的，火是热的，把两者叠在同一张皮毛上，读者反而更想看一眼。without injury 是句中唯一关乎这条兽的属性的词：不是火多漂亮，是它烧过之后毫发无伤。blazing all over 把形容词铺满全身，和本句前面的 blue fur 共用同一个颜色词 azure，形成一个冷色系的奇观。
+**为什么这样写**：蓝色和火焰在视觉上互相抵消：蓝是冷的，火是热的，把两者叠在同一张皮毛上，读者反而更想看一眼。without injury 是全句的免责条件：火多漂亮还在其次，重要的是它烧过之后毫发无伤。blazing all over 把形容词铺满全身，和本句前面的 blue fur 共用同一个颜色词 azure，形成一个冷色系的奇观。
 **读者视角提示**：注意叙事者没有说目击者看到了火，只说「is said」；这头兽在序章里始终隔着人的转述。
 
 > **原句 7:** "Furthermore, reports indicate that the creature is able to vanish at will, with a shimmer that many of the people here compare to a host of fireflies."
