@@ -1,0 +1,55 @@
+{
+ "book": "christmas-wishes-and-other-disasters-by-adaline-winters",
+ "chapter": "ch02",
+ "text": "notes/books/novels/christmas-wishes-and-other-disasters-by-adaline-winters/text/ch02_2_luke.txt",
+ "facts": [
+  {
+   "fact": "镇上的邻里群聊里，Barbara Holt 发现 Hawthorn House 外停着 Clara Bennett 的车，Marjorie 回“她回家了”，Frank 认出马萨诸塞州车牌，Carol 说 Luke 的卡车也在。",
+   "anchor": "Is that Clara Bennett’s car outside Hawthorn House?",
+   "start": 105,
+   "end": 156
+  },
+  {
+   "fact": "叙述者 Luke 回忆葬礼上只见 Clara 匆匆来去：一切由她和家人付钱，却没人留下送 Dot 最后一程。",
+   "anchor": "Apparently, distance didn’t make the heart grow fonder; it made the girl with caramel eyes grow more beautiful.",
+   "start": 519,
+   "end": 630
+  },
+  {
+   "fact": "Walter 是 Dot 养的灰毛鹦鹉，从厨房趾高气扬地走出来打招呼，会说“She’s here”和“Get naked”。",
+   "anchor": "Walter strutted from the kitchen like a gray, feathered, judgmental sentinel.",
+   "start": 1159,
+   "end": 1236
+  },
+  {
+   "fact": "Luke 这两年在 Dot 最后的日子里常来：修水龙头、搬装饰箱、买菜、铲雪、吃饭，从帮邻居变成照顾所爱的人。",
+   "anchor": "Somewhere along the way, helping the woman who lived down the street had turned into looking after someone I loved.",
+   "start": 3598,
+   "end": 3713
+  },
+  {
+   "fact": "午夜整点，律师 Rob 播放祖母事先录好的视频，Dot 在镜头里凑得太近，先只看得见鼻子。",
+   "anchor": "Rob tapped the play icon at exactly midnight, and Dot shifted on the screen",
+   "start": 4075,
+   "end": 4150
+  },
+  {
+   "fact": "Dot 宣布把房子留给 Clara 和 Luke 两人平分。",
+   "anchor": "“So, I decided to leave my home in the care of both of you. Even split, my loves.”",
+   "start": 6743,
+   "end": 6825
+  },
+  {
+   "fact": "附带的条件是：两人必须在 Hawthorn House 连续住满二十五天，每晚不落，在这里吃住、互相了解。",
+   "anchor": "“You must both spend the next twenty-five days at Hawthorn House without skipping a night. You have to sleep and eat here, get to know each other.”",
+   "start": 7095,
+   "end": 7242
+  },
+  {
+   "fact": "Dot 还分别对两人说话：对 Clara 说别困在旧生活里、去争取属于自己的幸福，对 Luke 说别再只把心交给将死之人；随后视频结束。",
+   "anchor": "Dot nodded once before leaning forward toward the camera, muttering something about turning the damn thing off. Then the clip ended.",
+   "start": 8996,
+   "end": 9128
+  }
+ ]
+}
