@@ -35,7 +35,7 @@ modified: "2026-12-12"
 **中文理解**：她说 Swan 一定听见窗子推开、看见月光照在枪管上；他只回头看了一眼，就跑得比周一晚上还快。她跟 Colin 说"让我来一枪"，Colin 说好，但让他跑出一段"合乎运动道德"的距离，别真伤着他。
 **关键词**：moonlight on the shotgun / never ran so fast / let me have a go / a sporting distance
 **为什么这样写**："a sporting distance"是全书最荒诞的绅士风度：一边开枪，一边讲究不伤人的距离。作者用这个词把一场枪击写成打猎游戏，也让读者明白这家人对暴力的态度有多随意。
-**读者视角提示**：这段是 Kathryn 的版本；Swan 若在下一章讲述同一夜，细节可能不同——注意"第二枪才打中"这个说法。
+**读者视角提示**：这段是 Kathryn 的版本；Swan 在正式场合只会说"她朝我开枪"，细节未必相同——注意"第二枪才打中"这个说法。
 
 > **原句 5:** "“From my holiday. By the college. A.R.P. I also saw this morning’s Scottish Daily Express. It looks as though the real bombing is going to begin.”"
 **中文理解**：她说学院把她从假期召回，因为防空民防（A.R.P.）；她今早还看了《苏格兰每日快报》，看样子真正的大轰炸要开始了。
@@ -59,7 +59,7 @@ modified: "2026-12-12"
 **中文理解**：Fell 让 Duncan 去查最好的犯罪学著作，说它们在一个问题上是一致的：最难判断的，是一个人究竟是被吊死的，还是先被勒死、再吊起来伪装自缢——而 Forbes 正是后者。
 **关键词**：criminological authorities / strangled / hung up / simulate hanging
 **为什么这样写**：这一句把"自杀"的技术根基抽掉：绳子的勒痕可以伪造，关键在顺序。作者用一个法医学常识完成逆转，也让前面所有"软绳垫手帕"的描写有了第二种解释。
-**读者视角提示**：如果 Forbes 是被勒死的，那么"遗书"必然也是伪造的；这条推理链在后面会被用来要挟保险公司。
+**读者视角提示**：如果 Forbes 是被勒死的，那么"遗书"必然也是伪造的；这条推理链在后面既用来要挟 Chapman，也用来让保险公司结案。
 
 > **原句 9:** "“As a matter of fact,” replied Dr. Fell, “I think the murderer is in the house now, and should be with us at any minute.”"
 **中文理解**：Fell 说，事实上他认为凶手此刻就在这栋宅子里，随时会到他们这儿来。

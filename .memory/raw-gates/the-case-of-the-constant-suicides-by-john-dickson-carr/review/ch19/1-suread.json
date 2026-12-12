@@ -1,0 +1,53 @@
+{
+ "chapter": "ch19",
+ "facts": [
+  {
+   "fact": "Kathryn 给宿醉的 Alan 端来两杯黑咖啡，还埋怨他睡过了中午。",
+   "anchor": "not one cup of black coffee, but two",
+   "start": 1736,
+   "end": 1772
+  },
+  {
+   "fact": "Colin 喝了大约十五杯他称为 Doom 的酒，Swan 则拿出自己写的报纸文章。",
+   "anchor": "about his fifteenth Doom",
+   "start": 3298,
+   "end": 3322
+  },
+  {
+   "fact": "Kathryn 承认开枪打 Swan 的人是她，她闭着眼乱放，第二枪正中目标。",
+   "anchor": "I loosed off blindly",
+   "start": 5524,
+   "end": 5544
+  },
+  {
+   "fact": "Kathryn 被学院以 A.R.P. 为由召回，当晚就得离开，两人的假期成了幕间休息。",
+   "anchor": "From my holiday. By the college. A.R.P.",
+   "start": 6556,
+   "end": 6595
+  },
+  {
+   "fact": "Fell 宣称他已拿到那件「某种意义上」谋杀 Alec Forbes 的工具。",
+   "anchor": "in a sense, Alec Forbes was murdered",
+   "start": 12357,
+   "end": 12393
+  },
+  {
+   "fact": "Fell 说 Forbes 是被人从背后勒死、之后又被吊起来伪装成上吊自杀。",
+   "anchor": "taken from behind and strangled",
+   "start": 16969,
+   "end": 17000
+  },
+  {
+   "fact": "Fell 当着律师 Duncan 的面说，凶手此刻就在这座宅子里，随时会到。",
+   "anchor": "I think the murderer is in the house now",
+   "start": 18462,
+   "end": 18502
+  },
+  {
+   "fact": "门开后，Fell 指着赫拉克勒斯保险公司的 Walter Chapman，说这就是凶手。",
+   "anchor": "Mr. Walter Chapman",
+   "start": 19660,
+   "end": 19678
+  }
+ ]
+}

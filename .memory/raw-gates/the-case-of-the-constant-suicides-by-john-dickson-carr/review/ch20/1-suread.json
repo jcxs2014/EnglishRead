@@ -1,0 +1,53 @@
+{
+ "chapter": "ch20",
+ "facts": [
+  {
+   "fact": "Fell 当面点破 Chapman 其实姓 Campbell，问他「你的真名是 Campbell 吧」。",
+   "anchor": "Your real name is Campbell, isn’t it?",
+   "start": 475,
+   "end": 512
+  },
+  {
+   "fact": "他真名 Walter Chapman Campbell，八年前从伊丽莎白港来到英国，父亲 Robert Campbell 仍在世但病重。",
+   "anchor": "Eight years ago you came to England",
+   "start": 3339,
+   "end": 3374
+  },
+  {
+   "fact": "Fell 指控他协助 Angus 策划自杀、试图杀害 Colin、并且谋杀了 Alec Forbes。",
+   "anchor": "you murdered Alec Forbes",
+   "start": 4738,
+   "end": 4762
+  },
+  {
+   "fact": "动机：Angus 与 Colin 都死后，近一万八千镑遗产先归他病重的父亲，最终归他。",
+   "anchor": "nearly eighteen thousand pounds",
+   "start": 6111,
+   "end": 6142
+  },
+  {
+   "fact": "车号 MGM 1911 的车在凌晨两点到三点之间停在 Forbes 小屋对面，被一名 Home Guard 成员看见。",
+   "anchor": "A car bearing the number MGM 1911",
+   "start": 12553,
+   "end": 12586
+  },
+  {
+   "fact": "凶器是拆成数段的钓竿，握把刻着 A.M.F.，卷线器上没有鱼线，竿尖用铁丝绑着一枚小鱼钩。",
+   "anchor": "the disjointed sections of a fishing rod",
+   "start": 15823,
+   "end": 15863
+  },
+  {
+   "fact": "Forbes 先被从背后勒死，再被吊起伪装成自杀，灯油被倒掉、遮光帘被取下。",
+   "anchor": "The murderer strangled Forbes",
+   "start": 16177,
+   "end": 16206
+  },
+  {
+   "fact": "Fell 以扣留认罪书四十八小时、让他来得及逃走为条件，逼他签字认罪。",
+   "anchor": "in time for you to make a getaway",
+   "start": 20924,
+   "end": 20957
+  }
+ ]
+}

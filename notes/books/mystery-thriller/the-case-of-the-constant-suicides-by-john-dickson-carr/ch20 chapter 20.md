@@ -32,7 +32,7 @@ modified: "2026-12-12"
 **读者视角提示**：护照号与港口都是可以查证的细节；记住"Port Elizabeth"与"Robert 病重"，它们决定了凶手的动机与退路。
 
 > **原句 4:** "“There was every inducement for you to help Angus. He could point out to you that you were only helping your own family. That, with himself dead, only a sixty-five-year-old Colin stood between an inheritance of nearly eighteen thousand pounds to your own father; and ultimately, of course, to you. He could appeal to your family loyalty, which was Angus’s only blind fetish.”"
-**中文理解**：Fell 说 Angus 有一切理由拉他帮忙：可以说这是帮自己家；只要 Angus 死了，挡在近一万八千镑遗产前面的只有一个六十五岁的 Colin，而那笔钱最终会落到他父亲、再到他手里；Angus 还能拿"家族忠诚"来打动他——那是 Angus 唯一盲信的的东西。
+**中文理解**：Fell 说 Angus 有一切理由拉他帮忙：可以说这是帮自己家；只要 Angus 死了，挡在近一万八千镑遗产前面的只有一个六十五岁的 Colin，而那笔钱最终会落到他父亲、再到他手里；Angus 还能拿"家族忠诚"来打动他——那是 Angus 唯一盲信的东西。
 **关键词**：every inducement / inheritance / eighteen thousand pounds / family loyalty / blind fetish
 **为什么这样写**：这一段把"帮凶"与"主谋"之间的那道线写清楚：Angus 以为自己在利用侄子，侄子却在算继承顺序。两个人的动机叠在同一笔钱上，谁先动手谁就赢。
 **读者视角提示**："Angus's only blind fetish"是作者对死者的判词：他信家族，别人不信；这份盲信既是他设计的动力，也是他被反噬的原因。
@@ -40,7 +40,7 @@ modified: "2026-12-12"
 > **原句 5:** "“The Masquerade wasn’t difficult to carry out. This tower here is an isolated part of the house. It has a ground-floor entrance to the outside court, so that an outsider can come and go at will. That entrance is usually open; and, even if it isn’t, an ordinary padlock key will do the trick. With the assistance of a plaid, a bonnet, a little wax and paint, the ghost ‘appeared’ to Jock Fleming. If Jock hadn’t been there, anybody else would have done as well.”"
 **中文理解**：Fell 说这场假面戏不难：塔是宅子里独立的一部分，底层有一道通院子的门，外面的人可以随意进出；那门通常开着，就算锁了，一把普通挂锁钥匙也能解决；一条披肩、一顶圆帽、一点蜡和颜料，就让"鬼"在 Jock Fleming 眼前出现了——就算 Jock 不在，换谁都一样。
 **关键词**：Masquerade / ground-floor entrance / padlock key / plaid, a bonnet / wax and paint
-**为什么这样写**：第六章 Colin 抱怨"总有人不关这两扇门、挂锁装在门外"时，读者以为只是家常；到这里才知道那是凶手进出的通道。作者把最关键的线索藏在一句牢骚里，隔了十四章才回收。
+**为什么这样写**：第六章 Colin 抱怨"总有人不关这两扇门、挂锁装在门外"时，读者以为只是家常；到这里才知道那是凶手进出的通道。作者把最关键的线索藏在一句牢骚里，隔了十多章才回收。
 **读者视角提示**："If Jock hadn't been there, anybody else would have done as well"说明这场鬼戏不是为了吓 Jock，而是为了制造目击者；目击者的存在本身就是计划的一部分。
 
 > **原句 6:** "“What was the remark which made Colin go off the deep end? What was the remark which made Colin say, ‘That’s torn it,’ and swear his oath to sleep in the tower? It was Mr. Chapman’s shy, sly little series of observations ending, ‘This is a funny country and a funny house; and I tell you I shouldn’t care to spend a night up in that room.’”"
@@ -58,7 +58,7 @@ modified: "2026-12-12"
 > **原句 8:** "Inside lay, piecemeal, the disjointed sections of a fishing rod, black metal with a nickel-and-cork grip into which were cut the initials, ‘A.M.F.’ But no line was wound round the reel. Instead, to the metal eyelet on what would have been the end or tip of the joined rod, had been fastened tightly with wire a small fishing hook."
 **中文理解**：箱里是一根拆散的钓竿，黑色金属，镍与软木手柄上刻着"A.M.F."三个字母；卷线器上没绕钓线，倒是竿尖的金属环上用铁丝紧紧绑着一只小钓钩。
 **关键词**：disjointed sections / initials ‘A.M.F.’ / no line / a small fishing hook
-**为什么这样写**：一根没有钓线的钓竿，是全书最漂亮的"不合理之物"：它不为钓鱼，只为够到门闩。作者把答案摆在读者面前——A.M.F. 正是 Alec M. Forbes 的缩写——却等到下一段才说用途。
+**为什么这样写**：一根没有钓线的钓竿，是全书最漂亮的"不合理之物"：它不为钓鱼，只为够到门闩。作者把答案摆在读者面前——A.M.F. 正是 Forbes 姓名首字母——却等到下一段才说用途。
 **读者视角提示**："A.M.F."说明这根竿是 Forbes 自己的；凶手用被害人的工具去锁上凶案现场的门，这是全书最冷的一处对称。
 
 > **原句 9:** "“He went round to the window. Pushing the rod through the mesh of the grating—there was plenty of room for it, since I myself could easily get my forefinger through those meshes—he stretched out the rod in a diagonal line, from the window to the door. “With this hook fastened to the tip of the rod, he caught the knob of the bolt, and pulled toward him.”"

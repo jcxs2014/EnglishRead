@@ -59,7 +59,7 @@ modified: "2026-12-12"
 **中文理解**：Fell 反问 Duncan 是不是忘了：她其实看见了，后来也这么说了；Elspat 的头脑字面得像个德国人——你问她那儿有没有"手提箱"，她说没有，仅此而已。
 **关键词**：as literal as a German’s / a suitcase / said no
 **为什么这样写**："as literal as a German's"是一句刻板印象式的玩笑，但用在这里很准：她不是撒谎，是逐字回答。这个解释既救了 Elspat，也替 Duncan 的"结案"补上了最后一块。
-**读者视角提示**：Fell 明明知道她在撒谎（他先前说过第一版才是真的），却用"字面理解"替她圆场；这是他第一次公开为这家人做伪证。
+**读者视角提示**：Fell 显然知道她在改口（上一章他还问过她为什么改证词），却用"字面理解"替她圆场；这是他第一次公开为这家人做伪证。
 
 > **原句 9:** "“I knew him as a young man.” He shot Dr. Fell a quick glance. “Robert, if I may say so, was by far the cleverest and brainiest of his family. But he had a streak of bad blood: which, fortunately, missed both Angus and Colin. He had trouble at the bank where he worked. Then there was a shooting affray over a barmaid.”"
 **中文理解**：Duncan 说他年轻时认识 Robert：那是三兄弟里最聪明、最有脑子的一个，但身上有一股坏血统——幸好 Angus 与 Colin 都没沾上；他在银行出过事，后来又为一名酒吧女侍卷入一场枪击。

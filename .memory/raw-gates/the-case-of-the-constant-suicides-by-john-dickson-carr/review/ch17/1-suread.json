@@ -1,0 +1,53 @@
+{
+ "chapter": "ch17",
+ "facts": [
+  {
+   "fact": "Kathryn 推断 Alec Forbes 不可能知道 Colin 临时决定睡塔楼房间，所以 Forbes 不可能是想害 Colin 的人。",
+   "anchor": "couldn’t have known Colin was sleeping",
+   "start": 2597,
+   "end": 2635
+  },
+  {
+   "fact": "旅店老板娘作证：Forbes 当天下午一直在旅馆酒吧待到打烊。",
+   "anchor": "Forbes was in the bar of the hotel",
+   "start": 2769,
+   "end": 2803
+  },
+  {
+   "fact": "Alan 推断杀 Forbes 的动机是把两桩罪都栽给他，以坐实 Angus 死于谋杀并拿到保险金。",
+   "anchor": "to saddle Forbes with both crimes",
+   "start": 3945,
+   "end": 3978
+  },
+  {
+   "fact": "Fell 认为 Angus 是自杀。",
+   "anchor": "he thinks Angus committed suicide",
+   "start": 3269,
+   "end": 3302
+  },
+  {
+   "fact": "相册中一张约 1906 年的浅发浓须男子照，背面写着 Robert Campbell, July, ‘05。",
+   "anchor": "Robert Campbell, July, ‘05",
+   "start": 6353,
+   "end": 6379
+  },
+  {
+   "fact": "Swan 抱怨 Elspat 把两桶水浇在他身上，而他那套新西装是在 Austin Reed’s 花十基尼买的。",
+   "anchor": "empties two buckets of water over me",
+   "start": 10933,
+   "end": 10969
+  },
+  {
+   "fact": "女仆 Kirstie 传话 Colin 要见三人；Colin 半躺在床上喝威士忌，正擦一把轻便的 20 号口径猎枪。",
+   "anchor": "a very light 20-bore shotgun",
+   "start": 14499,
+   "end": 14527
+  },
+  {
+   "fact": "Alan 笑着对 Kathryn 说她终究得嫁给他。",
+   "anchor": "you’ll have to marry me after all",
+   "start": 11272,
+   "end": 11305
+  }
+ ]
+}
