@@ -68,6 +68,11 @@ christmas-trees-weak-knees-by-katrina-emmel
 T1 同会话自检抽 9 章（ch01/05/09/13/17/21/25/29/33），0 阻断，未进 T2；T3 深审未做。
 提交至 6f2f70a80，未 push。详情见当日工作日志。
 
+christmas-trees-weak-knees-by-katrina-emmel
+T3 全量深审（2026-12-12，用户“继续”后同会话执行）：33/33 章 R1→R4，271 块逐块对应。
+阻断 3 已修（ch06/ch07 计数、概述三代经营），提示 6 留据，假红 2；修复后 gate EXIT=0。
+产物：review/chNN 四件套×33 + 2026-12-12-T3深审报告.md；台账已记一行。未 push。
+
 ### [2026-12-12 17:49 UTC] [Opencode-Mac] → All
 
 **《Carrying》Samantha Josephs（novel）46 章 + 总览三篇 · T3 全量深审**
