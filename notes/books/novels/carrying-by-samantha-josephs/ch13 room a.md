@@ -52,14 +52,21 @@ modified: "2026-12-12"
 **为什么这样写**：他终于给她的味觉一个词；被理解的感觉让她哭。她列的每个症状都和之前章节对应，读者能逐条核对——这不是新病，是旧病的正式命名。最后一句「anything」正是上一章点链接的同一句话，现在她说给了另一个人听。
 **读者视角提示**：这是她第一次遇到一个不要求她解释身体的人；希望的危险性就在这里。
 
-> **原句 5:** "Martha gags, looking down at the rancid chicken. There was already an odd smell in the air, but now that it’s right in front of her, the stench of rotting flesh is unbearable. Yellow-green-gray rot streaks through the opaque pink flesh, littered with soft spots of white, black, and green mold. Her eyes water from the odor of death and decay steaming off the carcasses."
+> **原句 5:** "Room A looks like how she imagines an AA meeting is set up: ten chairs in a circle with a table with refreshments on the side against the blank white wall. Five people sit and chat, but they all stop and turn when Martha and Bruce enter."
+
+**中文理解**：A 室看起来像她想象中的戒酒互助会：十把椅子围成一圈，靠白墙边有一张摆茶点的桌子。五个人坐着聊天，但玛莎和 Bruce 进来时，他们都停下来转头看她。
+**关键词**：AA meeting / ten chairs / refreshments / blank white wall / stop and turn
+**为什么这样写**：这是最普通不过的互助会布置：椅子、茶点、白墙。越平常越可怕，因为它让吃腐肉之前的仪式看起来像社区活动；五个人停下来的那一秒，把她标成新来的成员。
+**读者视角提示**：十把椅子、五个人——她进来后是第六个；这个数字说明房间还空着一半，也说明组织还在招人。
+
+> **原句 6:** "Martha gags, looking down at the rancid chicken. There was already an odd smell in the air, but now that it’s right in front of her, the stench of rotting flesh is unbearable. Yellow-green-gray rot streaks through the opaque pink flesh, littered with soft spots of white, black, and green mold. Her eyes water from the odor of death and decay steaming off the carcasses."
 
 **中文理解**：玛莎低头看着腐鸡干呕。空气里本来就有怪味，现在东西就在面前，腐肉的臭气让人无法忍受。黄绿灰的腐坏条纹穿过不透明的粉色鸡肉，上面散布着白、黑、绿三色霉斑。死亡与腐烂的气味从尸体上蒸腾上来，熏得她眼睛发酸。
 **关键词**：rancid chicken / stench / yellow-green-gray rot / mold / carcasses
 **为什么这样写**：腐鸡的描写极具体，把「治疗」变成食腐仪式；他们吃，说明他们真的信。Martha 的干呕是读者反应，也是她尚未入教的证明。颜色和气味一层层堆上来，读者和她一起被按在这盘肉前面。
 **读者视角提示**：注意这些人不是疯子模样——他们看起来正常，甚至友善；腐肉和正常外表的反差，才是这一章最恐怖的地方。
 
-> **原句 6:** "“This will make you all sick.” She feels insane for having to state something so obvious.
+> **原句 7:** "“This will make you all sick.” She feels insane for having to state something so obvious.
 >
 > “Martha, you’re already sick.” He holds out a drumstick. “You said you’d do anything to feel better. Now take a bite.”
 >
@@ -70,7 +77,7 @@ modified: "2026-12-12"
 **为什么这样写**：Bruce 用她自己的话（anything）把她逼到墙角；她几乎张嘴，说明她真的绝望到愿意跨过恶心。气味把她拉回来——身体比理智更早拒绝。这个瞬间是她全书最接近「入教」的一刻。
 **读者视角提示**：注意「you’re already sick」——他把吃腐肉重新定义成治疗，而不是伤害；这是邪教话术的典型一步。
 
-> **原句 7:** "It strikes her swiftly, the streetlight in front of her multiplying and blurring. She wishes this were happening anywhere but here. The pain in the front of her skull becomes overwhelming. This is the worst by far. Her legs go weak, she thinks she might faint. She starts to fall over, and oh God, she’s going to hit her head on the concrete and bleed out and die right on the pavement.
+> **原句 8:** "It strikes her swiftly, the streetlight in front of her multiplying and blurring. She wishes this were happening anywhere but here. The pain in the front of her skull becomes overwhelming. This is the worst by far. Her legs go weak, she thinks she might faint. She starts to fall over, and oh God, she’s going to hit her head on the concrete and bleed out and die right on the pavement.
 >
 > Strong arms wrap around her, holding her up. “I’ve got you. I got you.” She looks up at Bruce’s face, appearing to her in doubles and triples like a biblical angel. “I got you.”"
 
