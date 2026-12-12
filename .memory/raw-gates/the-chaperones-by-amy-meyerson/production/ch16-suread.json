@@ -1,0 +1,49 @@
+{
+ "book": "the-chaperones-by-amy-meyerson",
+ "chapter": "ch16",
+ "text": "notes/books/mystery-thriller/the-chaperones-by-amy-meyerson/text/ch16_chapter_four_friday_afternoon_2_02_p_m_t.txt",
+ "facts": [
+  {
+   "fact": "叙述者坐在地上转动脚检查脚踝，每转一次疼痛从关节向上蔓延到小腿，脚踝已经肿胀。",
+   "anchor": "I sit on the ground, rolling my foot to inspect my ankle.",
+   "start": 98,
+   "end": 155
+  },
+  {
+   "fact": "男孩们跑来问她是否还好，她忍着跳痛说没什么，只是轻微扭伤。",
+   "anchor": "A light sprain.",
+   "start": 457,
+   "end": 472
+  },
+  {
+   "fact": "她扶着好脚踝站立说没事，但左脚一迈步，脚踝立刻垮掉，站不稳。",
+   "anchor": "I take a step on my left foot, and my ankle immediately buckles.",
+   "start": 618,
+   "end": 682
+  },
+  {
+   "fact": "一个男孩说船可能还没走，自己可以跑回去让船等她，建议她回大陆去检查脚踝。",
+   "anchor": "I don’t think the boat has left",
+   "start": 686,
+   "end": 717
+  },
+  {
+   "fact": "另一个男孩提出至少帮她包扎，并说明自己是南加大医学院预科学生。",
+   "anchor": "He explains that he’s a premed student at USC.",
+   "start": 1092,
+   "end": 1138
+  },
+  {
+   "fact": "她意识到自己编出来回家借口的急救包，此刻正好能用上；若布雷迪把她的托特包收进后备箱，她本该在和友人喝酒，而不是拖着扭伤的脚去面对卡西。",
+   "anchor": "The first aid kit I’d invented as an excuse to go home is one I could use now.",
+   "start": 1861,
+   "end": 1939
+  },
+  {
+   "fact": "男孩们用绷带包扎后离开，她找到能少压左脚踝的步伐，缓慢跛行，要在天黑前赶到家人身边。",
+   "anchor": "I keep limping along, determined to get to my family before nightfall.",
+   "start": 3220,
+   "end": 3290
+  }
+ ]
+}
