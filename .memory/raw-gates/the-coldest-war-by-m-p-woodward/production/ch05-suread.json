@@ -1,0 +1,79 @@
+{
+ "book": "the-coldest-war-by-m-p-woodward",
+ "chapter": "ch05",
+ "text": "notes/books/novels/the-coldest-war-by-m-p-woodward/text/ch05_chapter_3.txt",
+ "facts": [
+  {
+   "fact": "Drago 仍随身带 KGB 的 sword-and-shield 徽章，边角磨光，是已逝帝国的护身符。",
+   "anchor": "He still carried that badge, worn smooth at the edges, a talisman of a vanished empire.",
+   "start": 674,
+   "end": 761
+  },
+  {
+   "fact": "Drago 在 Imperial Chess Club 门口停住，棋在他看来只讲位置即权力、耐心胜过速度。",
+   "anchor": "Chess was the one game that told the truth: position was power, and patience killed faster than speed.",
+   "start": 1754,
+   "end": 1856
+  },
+  {
+   "fact": "Oleg Taranov 是北方舰队副司令，也是 Drago 的姻亲兄弟。",
+   "anchor": "Deputy commander of the Northern Fleet, brother-in-law by marriage, Oleg had loosened his tie",
+   "start": 2076,
+   "end": 2169
+  },
+  {
+   "fact": "Drago 向 Oleg 透露浮动核电站 Lomonosov 已到位，三艘船破开两米多年海冰。",
+   "anchor": "floating nuclear power plant barge, Lomonosov, is in place",
+   "start": 4309,
+   "end": 4367
+  },
+  {
+   "fact": "Drago 说要在冰上开运河，两侧冰面足够部署导弹，是 High North 版苏伊士运河、俄方专属地盘。",
+   "anchor": "We’ll make a canal through a frozen desert. Suez, High North version…and our exclusive domain.",
+   "start": 5442,
+   "end": 5536
+  },
+  {
+   "fact": "Drago 说 AVRORA 还没获批但一定会批，会改变欧洲权力结构、把 NATO 逼退。",
+   "anchor": "It will change the entire power structure of Europe, and put NATO back on its heels.",
+   "start": 7426,
+   "end": 7510
+  },
+  {
+   "fact": "Drago 的论证是极地冰盖缩小必引争夺，他们要把航道做成领海，世界明白时已成既成事实。",
+   "anchor": "By the time the world understands, it will be a fait accompli.",
+   "start": 8293,
+   "end": 8355
+  },
+  {
+   "fact": "Drago 说 Penskyy 的卫星是计划一部分，本周在测试干扰软件。",
+   "anchor": "His satellites are part of the plan, of course. We are testing the jamming software this week.",
+   "start": 10889,
+   "end": 10983
+  },
+  {
+   "fact": "Irina 告诉 Drago，Niemi 已被她下令击杀。",
+   "anchor": "He was killed. My team took him out.",
+   "start": 14232,
+   "end": 14268
+  },
+  {
+   "fact": "Irina 解释交接后 Niemi 已暴露，为保网络下令射杀。",
+   "anchor": "I ordered him shot.",
+   "start": 14636,
+   "end": 14655
+  },
+  {
+   "fact": "Irina 交出 Niemi 的最后一批情报：NATO 夺取 Svalbard 岛、控制 High North 的计划全套。",
+   "anchor": "The NATO plan to take the Svalbard Islands and secure the High North.",
+   "start": 15165,
+   "end": 15234
+  },
+  {
+   "fact": "Drago 回棋桌宣布三步将死，眼里还有一张只有他能看见的北极地图。",
+   "anchor": "Mate in three",
+   "start": 17154,
+   "end": 17167
+  }
+ ]
+}
