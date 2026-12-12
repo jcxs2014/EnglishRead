@@ -18,7 +18,7 @@ title: EnglishRead 书籍分站
 ## 说明
 
 - 精读内容以 `ch*.md` 逐章呈现，每本书目录下含 `00_概述` 等概述类文件
-- 本站与主站同源仓库、同构 Quartz 构建，由 Cloudflare Workers 独立部署（englishread1）
+- 本站与主站同源仓库、同构 Quartz 构建，由 Cloudflare Workers 独立部署，对外域名 [en1.natoms.dpdns.org](https://en1.natoms.dpdns.org)
 - 主站与分站的搜索索引、书单各自独立维护
 
 ## 其他站点
