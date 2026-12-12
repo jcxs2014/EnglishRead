@@ -1,0 +1,55 @@
+{
+ "book": "the-chaperones-by-amy-meyerson",
+ "chapter": "ch50",
+ "text": "notes/books/mystery-thriller/the-chaperones-by-amy-meyerson/text/ch50_stella_the_art_teacher.txt",
+ "facts": [
+  {
+   "fact": "Travis 摇晃身体说今晚要谈往事",
+   "anchor": "Travis says as he rocks his body",
+   "start": 70,
+   "end": 102
+  },
+  {
+   "fact": "叙述者把手放在 Travis 背上再移到头发上，叫他可以告诉她",
+   "anchor": "I rest my hand on Travis",
+   "start": 138,
+   "end": 162
+  },
+  {
+   "fact": "Travis 说二十岁时以为要结婚生孩子、经营农场，但从没上过农场",
+   "anchor": "I thought we were going to get married",
+   "start": 467,
+   "end": 505
+  },
+  {
+   "fact": "Travis 说女方父母不喜欢他，想送女儿去哈佛，他是辍学生且大四岁",
+   "anchor": "She was their golden child",
+   "start": 758,
+   "end": 784
+  },
+  {
+   "fact": "Travis 紧紧拥抱叙述者到她几乎喘不过气",
+   "anchor": "He hugs me so hard",
+   "start": 1597,
+   "end": 1615
+  },
+  {
+   "fact": "Travis 说女方父母逼她报警称被强奸，他用继承金付钱后对方撤诉",
+   "anchor": "They made her go to the police",
+   "start": 1781,
+   "end": 1811
+  },
+  {
+   "fact": "Travis 执意往下亲吻时叙述者喊停，他松开她，她拉上外套抱住双腿",
+   "anchor": "Travis, stop",
+   "start": 3451,
+   "end": 3463
+  },
+  {
+   "fact": "叙述者认定 Cassie 不是要吓走她，而是在保护她",
+   "anchor": "She was trying to protect me",
+   "start": 4238,
+   "end": 4266
+  }
+ ]
+}
