@@ -1,0 +1,55 @@
+{
+  "book": "carrying-by-samantha-josephs",
+  "chapter": "ch09",
+  "text": "notes/books/novels/carrying-by-samantha-josephs/text/ch09_chapter_9.txt",
+  "facts": [
+    {
+      "fact": "Enid打电话后Leon立刻离开公司，坚持把Enid和Martha都送到医院检查；周三上午医院不忙，医生确认两人无伤，只建议Martha去看偏头痛专科；午饭后他们把Enid送回学校上下午的课。",
+      "anchor": "He left work as soon as Enid called. He insisted on taking her and Martha to the hospital to get them checked out",
+      "start": 485,
+      "end": 598
+    },
+    {
+      "fact": "回家路上Leon压住恐慌，建议Martha暂时别开车、由Uber代步直到查清原因。",
+      "anchor": "“Maybe it’s best if you take a break from driving for a bit.”",
+      "start": 1256,
+      "end": 1317
+    },
+    {
+      "fact": "Leon的前妻死于车祸：医院打电话说情况危急，他赶到医院前她已死亡；此后他一度服用抗焦虑药，半夜要冲进Enid房间确认她还呼吸，是Amy逼他去看心理医生和 psychiatrist。",
+      "anchor": "The hospital called him and said that his wife had been in a crash and that it was dire. She was dead before he even arrived at the hospital.",
+      "start": 2307,
+      "end": 2448
+    },
+    {
+      "fact": "交往近一年、她搬进来之前，Leon在浴室药柜拿牙线时发现Martha在看他的Xanax，第一次向她讲述前妻之死；他大哭，Martha抱住他，并预感他会求婚。",
+      "anchor": "Nearly a year into dating, right before she moved in, Leon reached into the medicine cabinet in his bathroom for some dental floss and noticed Martha looking at the Xanax.",
+      "start": 2558,
+      "end": 2729
+    },
+    {
+      "fact": "Martha借这次健康问题对Leon说，不知多久才能再尝试怀孕（自然方式或IVF），以此拖延时间；Leon脸色沉下但没说话。",
+      "anchor": "“But now with all of this health stuff, whatever it’s from, I don’t know how soon I’ll be ready to try again. The natural way or IVF.”",
+      "start": 3791,
+      "end": 3925
+    },
+    {
+      "fact": "她怕说过头，立刻收回，改口说这周就去看专科、把身体调好回到正轨；Leon说下午他去接Enid，下车前吻她头顶并说“I want you healthy.”",
+      "anchor": "“I’ll see a specialist this week. Try to get my health in order so that we can get back on track.”",
+      "start": 7683,
+      "end": 7781
+    },
+    {
+      "fact": "专科医生Dr. Gina Listero（学校一位妈妈推荐、不收保险、咨询费两千美元）说她各项检查基本正常，只有CRP轻度升高提示炎症，开了治偏头痛的Sumatriptan。",
+      "anchor": "“We don’t see anything obviously wrong with you,” Dr. Listero starts.",
+      "start": 8367,
+      "end": 8436
+    },
+    {
+      "fact": "医生问Martha用了多久激素替代疗法，Martha答“大约二十年”；医生称长期跨性别女性激素治疗缺乏研究，又暗示症状可能是心身性的，并用“parent”而非“mother”称呼她。",
+      "anchor": "She hasn’t had to discuss her transsexuality with anyone besides Roger in a long time, since before she met Leon.",
+      "start": 9580,
+      "end": 9693
+    }
+  ]
+}

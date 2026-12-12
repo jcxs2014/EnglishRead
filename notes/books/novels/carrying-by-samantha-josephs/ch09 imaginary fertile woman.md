@@ -22,7 +22,7 @@ modified: "2026-12-12"
 
 **中文理解**：她能感到丈夫在竭力掩饰彻底的恐慌，却仍给出冷静合理的建议：也许她该暂时别开车。她说好主意，并在后视镜里查看鼻梁上被气囊压出的红痕。他又说，在弄清楚情况之前，他们负担得起让她叫优步。
 **关键词**：conceal his total panic / calm, reasonable advice / red bruise / Uber
-**为什么这样写**：他的恐慌越被压住，越显得可怕；他用「Uber」和「we can afford」把一场可能的灾难翻译成家庭预算问题。玛莎在后视镜里看伤，和上一章她看恩迪用的是同一面镜子——她习惯从镜子里检查自己，而不是正面面对。
+**为什么这样写**：他的恐慌越被压住，越显得可怕；他用「Uber」和「we can afford」把一场可能的灾难翻译成家庭预算问题。玛莎在后视镜里看伤，和 ch08 她看恩迪用的是同一面镜子——她习惯从镜子里检查自己，而不是正面面对。
 **读者视角提示**：注意「conceal his total panic」——莱昂的恐惧不是为她，也是为他自己；下一段会解释他为什么怕成这样做。
 
 > **原句 2:** "She knows that when Leon closes his eyes, he sees his family’s bloody bodies, mangled on the freeway. He admitted that he used to be on anti-anxiety medication after his wife died. He would wake up in the middle of the night and have to run into Enid’s room and wake her up, worried she’d stop breathing in her sleep."
@@ -30,7 +30,7 @@ modified: "2026-12-12"
 **中文理解**：她知道莱昂一闭眼就看见家人血肉模糊地躺在高速上。他承认第一任妻子死后他曾服用抗焦虑药，半夜醒来必须冲进恩迪房间把她叫醒，怕她睡梦中停止呼吸。
 **关键词**：bloody bodies / mangled / anti-anxiety medication / stop breathing
 **为什么这样写**：这段把他的恐惧具体化成画面和行动：不是「难过」，是半夜跑进女儿房间确认呼吸。玛莎知道这些，却仍然让他再经历一次同样的恐惧——读者因此没法把她当成单纯的受害者，也没法把莱昂当成单纯的傻子。
-**读者视角提示**：记住「another wife」在前一章出现过；这里补上了前妻的死法，也补上了莱昂为什么对车祸反应这么大。
+**读者视角提示**：记住「another wife」在 ch08 出现过；这里补上了前妻的死法，也补上了莱昂为什么对车祸反应这么大。
 
 > **原句 3:** "While Leon sees carnage when he closes his eyes, Martha imagines a different sort of doom: a woman with a flourishing fertile womb. Her greatest enemy is this Imaginary Fertile Woman. She fantasizes about this female in many different forms. Sometimes she is young, gorgeous, undeniable, with pouty pliable lips, and milkable breasts in tight-fitting crop tops."
 
