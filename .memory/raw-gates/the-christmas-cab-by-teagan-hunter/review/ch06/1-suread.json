@@ -1,0 +1,66 @@
+[
+  {
+    "fact": "Felix 从碗里摘了一块姜饼面团并放进嘴里",
+    "span": [
+      81,
+      132
+    ],
+    "quote": "plucking a chunk of gingerbread dough from the bowl"
+  },
+  {
+    "fact": "Stella 对妈妈喊 Felix 正在吃所有饼干面团",
+    "span": [
+      186,
+      228
+    ],
+    "quote": "Mom! Felix is eating all the cookie dough!"
+  },
+  {
+    "fact": "Felix 的母亲对 Felix 喊话叫他停止惹妹妹并停止吃她的面团",
+    "span": [
+      331,
+      388
+    ],
+    "quote": "Quit annoying your sister! And stop eating my damn dough!"
+  },
+  {
+    "fact": "Felix 把几美元扔到钢桌上",
+    "span": [
+      687,
+      726
+    ],
+    "quote": "I toss a few bucks onto the steel table"
+  },
+  {
+    "fact": "Felix 自 Wednesday night 送 Juniper 回家后没有见过她",
+    "span": [
+      2162,
+      2220
+    ],
+    "quote": "I haven’t seen her since I walked her home Wednesday night"
+  },
+  {
+    "fact": "Juniper 坐进出租车副驾驶座",
+    "span": [
+      10066,
+      10096
+    ],
+    "quote": "slides into the passenger seat"
+  },
+  {
+    "fact": "Felix 把车停在山顶的小停车场",
+    "span": [
+      11648,
+      11694
+    ],
+    "quote": "I park in the small lot on top of the mountain"
+  },
+  {
+    "fact": "Juniper 把嘴唇贴到 Felix 的嘴唇上",
+    "span": [
+      13864,
+      13892
+    ],
+    "quote": "she presses her lips to mine"
+  }
+]

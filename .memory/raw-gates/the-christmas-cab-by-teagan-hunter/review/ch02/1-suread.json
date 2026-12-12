@@ -1,0 +1,66 @@
+[
+  {
+    "fact": "【现在·他说的】Jonah打电话告诉Felix他正在向Cindy求婚",
+    "span": [
+      118,
+      171
+    ],
+    "quote": "Jonah called to tell me he was finally putting a ring"
+  },
+  {
+    "fact": "【现在·他说的】Jonah和Cindy将在Christmas Eve结婚",
+    "span": [
+      218,
+      263
+    ],
+    "quote": "they would be tying the knot on Christmas Eve"
+  },
+  {
+    "fact": "【回忆·他说的】Felix在Juniper吻了他之后三年没有见过Juniper",
+    "span": [
+      525,
+      574
+    ],
+    "quote": "I haven’t seen in three years after she kissed me"
+  },
+  {
+    "fact": "【回忆·他说的】Juniper把嘴唇贴到Felix的嘴唇上，Felix允许了那个吻",
+    "span": [
+      3479,
+      3531
+    ],
+    "quote": "when she pressed her lips against mine, I allowed it"
+  },
+  {
+    "fact": "【回忆·他说的】Felix推开Juniper并告诉她他们不能接吻",
+    "span": [
+      4591,
+      4633
+    ],
+    "quote": "I pushed her away and told her we couldn’t"
+  },
+  {
+    "fact": "【现在·他说的】Felix暂时接替Blitz的出租车驾驶工作",
+    "span": [
+      5313,
+      5361
+    ],
+    "quote": "I have temporarily taken over cab duties for him"
+  },
+  {
+    "fact": "【现在·她说的】Juniper对Felix说她要自己留着那个包，因为里面有她的sketch pad",
+    "span": [
+      7592,
+      7640
+    ],
+    "quote": "I’ll keep this one. It’s got my sketch pad in it"
+  },
+  {
+    "fact": "【现在·他说的】Juniper拉开出租车门并滑进后座",
+    "span": [
+      9368,
+      9424
+    ],
+    "quote": "pulling the cab door open and sliding into the back seat"
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "fact": "Jonah 在 Felix 的卡车里大谈结婚好处，他自向 Cindy 求婚后一直咧嘴笑",
+    "span": [
+      27,
+      70
+    ],
+    "quote": "“I can’t recommend getting married enough.”"
+  },
+  {
+    "fact": "Jonah 漏嘴说 Juniper 自十四岁起就暗恋 Felix，随即要求他装作没听见",
+    "span": [
+      3402,
+      3463
+    ],
+    "quote": "She’s had a crush on you since she was fourteen or something."
+  },
+  {
+    "fact": "Felix 因 Jonah 的话三次把卡车偏出车道，他自陈清醒、只是太心不在焉",
+    "span": [
+      3703,
+      3742
+    ],
+    "quote": "I’m just that damn distracted by Jonah."
+  },
+  {
+    "fact": "Felix 在停车处答应请 Juniper 做婚礼女伴，Jonah 说宁可是他也不愿是别的混蛋",
+    "span": [
+      5334,
+      5387
+    ],
+    "quote": "“Good. I’d rather it be you than some other asshole.”"
+  },
+  {
+    "fact": "在山丘等滑雪时 Felix 放下雪橇、脱下外套把发冷的 Juniper 拉进怀里取暖",
+    "span": [
+      10539,
+      10620
+    ],
+    "quote": "I drop our sled and unzip my coat, tugging her into my arms without another word."
+  },
+  {
+    "fact": "Juniper 说画店工作只是暂时的，婚礼后要回加州，老板已提出让她复职，此事令 Felix 震惊",
+    "span": [
+      11770,
+      11879
+    ],
+    "quote": "“Because it’s temporary. I’m going back to California after the wedding. My boss… He offered me my job back.”"
+  },
+  {
+    "fact": "Felix 请 Juniper 正式做他的婚礼女伴——牵她的手、把慢舞都留给他，Juniper 点头答应",
+    "span": [
+      14833,
+      14881
+    ],
+    "quote": "“Yes. I’ll be your date for the wedding, Felix.”"
+  }
+]
