@@ -44,7 +44,7 @@ modified: "2026-12-12"
 > **原句 5:** "She lifted the jar, turned it and read the handwritten label. The four loose toothpicks didn’t take kindly to that, and she took a few irritated pokes to the back of the hand before she read, ‘“Finest quality toothpicks. One hundred per cent princess persimmon for your hygienic convenience”.’"
 
 **中文理解**：她拿起罐子、转动它并读手写标签；四根松散的牙签对此并不领情，她手背被戳了几下后，才读到标签称其为百分之百的princess persimmon牙签并提到卫生便利。
-**关键词**：lifted the jar、read the handwritten label、four loose toothpicks、took kindly to that、irritated pokes、princess persimmon
+**关键词**：lifted the jar、read the handwritten label、four loose toothpicks、didn’t take kindly to that、irritated pokes、princess persimmon
 **为什么这样写**：第一句先写拿起与读标签的动作，第二句中段插入被戳手背的反应，最后一部分才给出标签文字，关键材质信息因此在阻力之后才出现。
 **读者视角提示**：本块用she承接动作但没有重写姓名，不要替she补上姓名；four loose toothpicks在本块才被这样称呼，数量依据在本块句内，不要另数罐内部分。
 
