@@ -169,4 +169,4 @@ modified: "2026-12-12"
 | pantry | 食品储藏间 | the packets of cocoa mix were still in the pantry. |
 
 ## 一句话总结
-第一夜同住：Clara 在群聊里吐槽、在楼梯和主卧里被回忆击中，半夜煮可可时被 Walter 吓得尖叫，又撞见识穿睡裤的 Luke，两人谁也没先开口。
+第一夜同住：Clara 在群聊里吐槽、在楼梯和主卧里被回忆击中，半夜煮可可时被 Walter 吓得尖叫，又撞见只穿睡裤的 Luke，两人谁也没先开口。

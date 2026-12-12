@@ -1,0 +1,54 @@
+{
+  "chapter": "ch03",
+  "facts": [
+    {
+      "text": "Clara 在群聊宣布要与 Luke 同住至圣诞，二十五天",
+      "anchor": "Gran’s will says Luke and I have to live at Hawthorn House together until Christmas.",
+      "start": 806,
+      "end": 890
+    },
+    {
+      "text": "她说原计划只待一两晚被死者搅乱，挪工作预约",
+      "anchor": "Did nothing change around here but me?",
+      "start": 1711,
+      "end": 1749
+    },
+    {
+      "text": "她盘算二十五天后去向，怕房子落给陌生人",
+      "anchor": "Just twenty-five days. Then what?",
+      "start": 1952,
+      "end": 1985
+    },
+    {
+      "text": "楼梯不再吱呀，Luke 说几个月前修好",
+      "anchor": "They don’t creak.",
+      "start": 4440,
+      "end": 4457
+    },
+    {
+      "text": "客房里有男人衣物，Luke 解释以为她要住主卧",
+      "anchor": "I figured you’d want to stay in the master bedroom.",
+      "start": 5755,
+      "end": 5806
+    },
+    {
+      "text": "主卧尚有祖母气味，首饰衣物已消失",
+      "anchor": "It still smelled like her",
+      "start": 6256,
+      "end": 6281
+    },
+    {
+      "text": "Walter 飞过吓她尖叫，Luke 只穿睡裤冲进厨房",
+      "anchor": "“What happened?” Luke growled as he flew into the kitchen",
+      "start": 8511,
+      "end": 8568
+    }
+  ],
+  "relations": [
+    "Clara 与 Luke 同住契约生效首夜"
+  ],
+  "numbers": [
+    "二十五天",
+    "三小时失眠"
+  ]
+}
