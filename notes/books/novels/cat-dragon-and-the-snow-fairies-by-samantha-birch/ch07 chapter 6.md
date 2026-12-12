@@ -101,7 +101,7 @@ modified: "2026-12-12"
 > **原句 13:** "The smoke-coloured animal emerged nose first, the long snout of an aardvark appearing directly through the woodwork and feeling searchingly. It must have found a tiny insect that Aloysia couldn’t see, because its long, thin tongue emerged and slurped the doorframe, oddly silently."
 
 **中文理解**：烟色动物先探出食蚁兽长嘴、长舌无声舔门框，挤进来的是象耳、河狸蹼足与卷尾猕猴尾的拼凑体，像反射一样半透明。
-**关键词**：smoke-coloured、aardvark、slurped、insubstantial
+**关键词**：smoke-coloured、aardvark、slurped、oddly silently
 **为什么这样写**：这是她在船上见到的第一只 faunaura，作者先写它怎么穿门，再写它由什么部件拼成。像水面倒影一样没有实体，却有木烟、麝香和泪水的咸味，细节把“幻影”写得既怪又真。读者会先被它的拼凑感逗住，再被它消失的速度惊到。
 **读者视角提示**：记住它的气味；这只动物靠味道而不是靠外形被记住。
 

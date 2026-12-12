@@ -87,7 +87,7 @@ modified: "2026-12-12"
 > **原句 11:** "Tangleroot and its neighbouring states had no royal family. But at the top of the mountain, Gipfelburg had a king and queen who were parents to young twins. Aloysia’s friend Eckhardt was there now, working for the royal family, and had promised to let Aloysia and the others know if the ‘royal twins’ were ever going to be ‘parted and unmoor’d’."
 
 **中文理解**：Tangleroot 与邻邦都没有王室。可山顶的 Gipfelburg 有一对王与后，他们育有一对年幼的双胞胎。Aloysia 的朋友 Eckhardt 眼下就在那里为王族做事，还答应过，一旦「王家双胞胎」要被「拆散、断缆」，就通知她和伙伴们。
-**关键词**：no royal family、a king and queen、Eckhardt、promised to let them know
+**关键词**：no royal family、a king and queen、Eckhardt、had promised to let Aloysia
 **为什么这样写**：这一句把预言的威胁接到底图上一个真实存在的地方：不在「别处」，就在山顶。作者用「Tangleroot 没有王室」先给读者一个「不会发生在我们身上」的假安慰，再指出邻邦有。最后半句提到 Eckhardt 的承诺，则让读者知道这不是无人看守的悬念——有人会来报信。
 **读者视角提示**：这是本章埋得最深的一根线；后面如果 Eckhardt 的名字再出现，请把它和这段预言连起来看。
 

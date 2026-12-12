@@ -66,7 +66,7 @@ modified: "2026-12-12"
 > **原句 8:** "He wore a double-breasted uniform, but where Aloysia had expected to see him display medals, there were instead what could only be described as mementoes: safety pins decorated with ribbons, commemorative pins and bottle caps jimmied from bottles of beer and sake. There was even something dangling from a loop that looked like the skull of a tiny bird, cast in gold."
 
 **中文理解**：他的双排扣制服上没有勋章，只有安全别针、纪念徽、啤酒与清酒瓶盖，甚至一个金色小鸟头骨。
-**关键词**：broad, imposing、fluorescent pink hair、mementoes、skull of a tiny bird
+**关键词**：double-breasted uniform、mementoes、skull of a tiny bird、cast in gold
 **为什么这样写**：船长的制服本该挂勋章，挂的却是酒盖和鸟头骨，威严与怪异就此绑在了一起。作者用 mementoes 代替勋章，读者会猜这人航行过很多地方，也认识很多鸟。金头骨那一句尤其扎眼，为下一句的寒意做了铺垫。
 **读者视角提示**：先记住他的打扮；鸟头骨不是装饰那么简单，后面他对鸟的态度会解释它。
 
