@@ -39,7 +39,7 @@ modified: "2026-12-12"
 
 **关键词**：I remember that particular death / more animated / front-page news in The Cambridge Chronicle / a questioning glance
 
-**为什么这样写**：一句话就把她从「僵硬的管理员」变成活人：more animated 是她整章唯一一次情绪上扬，而且是被一桩命案点着的。作者还让她把报纸的位置交代清楚——就在阅读桌后面、还没挪到后头归档的那一堆，这是给读者画地图，因为叙述者待会儿要从那堆纸里翻出日期。
+**为什么这样写**：一句话就把她从「僵硬的管理员」变成活人：more animated 是她整章里少有的一次情绪上扬，而且是被一桩命案点着的。作者还让她把报纸的位置交代清楚——就在阅读桌后面、还没挪到后头归档的那一堆，这是给读者画地图，因为叙述者待会儿要从那堆纸里翻出日期。
 
 **读者视角提示**：她记得的是「头版」，也就是一份地方报把它当成大事。记住这个分量：同一件事到了伦敦报馆，只值一句「剑桥又出共产党新闻」。
 
@@ -73,17 +73,7 @@ modified: "2026-12-12"
 
 **读者视角提示**：这句话把「文件」顶到了案子中央。谁的文件、从谁手里护住——「他」指谁，下一章非答不可。
 
-> **原句 7:** "“Papers that appear to belong to Tom Wade,” the Vicar said, his voice heavy with concern. “The police came, of course, and they looked through them, and so did Mr. Keeling. He said those were some of the papers missing from his uncle’s estate."
-
-**中文理解**：「一些看上去属于 Tom Wade 的文件，」牧师说，声音里压着担忧。「警察当然来了，翻过一遍，Keeling 先生也翻了。他说那是他叔叔产业里丢失的那批文件中的一部分。」
-
-**关键词**：appear to belong to Tom Wade / heavy with concern / so did Mr. Keeling / missing from his uncle’s estate
-
-**为什么这样写**：牧师先说的是「看上去属于」，把归属留了个口子；接着把警察和 Keeling 并排放进同一句——两个人都翻过这些纸，而其中一个是死者的侄子。作者让全村最不愿说人坏话的人来讲这段，heavy with concern 是他替整章定的调子：他宁可自己没看见。
-
-**读者视角提示**：Keeling 是 Tom Wade 的侄子，这层关系第 7 章就交代过；「他叔叔产业里丢的文件」因此不是抽象名词——东西本来就在他自己家里。
-
-> **原句 8:** "“Yes. There is a lane that runs behind Miss Liverseed’s cottage. People use it on their way back from the pub, and that was where Mr. Keeling was coming from when he heard her cry out. He found her on the kitchen floor, with a pretty bad gash on her head."
+> **原句 7:** "“Yes. There is a lane that runs behind Miss Liverseed’s cottage. People use it on their way back from the pub, and that was where Mr. Keeling was coming from when he heard her cry out. He found her on the kitchen floor, with a pretty bad gash on her head."
 
 **中文理解**：「是的。Liverseed 小姐屋后有条小巷，人们从酒馆回来都走那儿，Keeling 先生就是从酒馆回来经过时听见她喊叫的。他发现她倒在厨房地板上，头上有一道很深的伤口。」
 
@@ -92,6 +82,16 @@ modified: "2026-12-12"
 **为什么这样写**：牧师一路把地点报下来：小巷、酒馆、厨房地板。三个地点连成一条时间线，读者自己就能算出「她遇袭的那一刻他正好经过」有多巧。a pretty bad gash 是全章唯一具体的伤情——比「袭击」两个字重得多，也让「她会长命」这句安慰有了代价。
 
 **读者视角提示**：上一章 Keeling 自己说，近来散步总觉得有人跟在身后。这一章他半夜从酒馆回来，救下了另一个被袭击的人。他两次都「恰好在场」，值得记一笔。
+
+> **原句 8:** "“Papers that appear to belong to Tom Wade,” the Vicar said, his voice heavy with concern. “The police came, of course, and they looked through them, and so did Mr. Keeling. He said those were some of the papers missing from his uncle’s estate."
+
+**中文理解**：「一些看上去属于 Tom Wade 的文件，」牧师说，声音里压着担忧。「警察当然来了，翻过一遍，Keeling 先生也翻了。他说那是他叔叔产业里丢失的那批文件中的一部分。」
+
+**关键词**：appear to belong to Tom Wade / heavy with concern / so did Mr. Keeling / missing from his uncle’s estate
+
+**为什么这样写**：牧师先说的是「看上去属于」，把归属留了个口子；接着把警察和 Keeling 并排放进同一句——两个人都翻过这些纸，而其中一个是死者的侄子。作者让全村最不愿说人坏话的人来讲这段，heavy with concern 是他替整章定的调子：他宁可自己没看见。
+
+**读者视角提示**：Keeling 是 Tom Wade 的侄子，这层关系第 7 章就交代过；「他叔叔产业里丢的文件」因此不是抽象名词——东西本来就在他自己家里。
 
 ## 本章词汇
 ### ⭐⭐⭐ 高级
