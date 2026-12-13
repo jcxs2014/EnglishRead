@@ -60,9 +60,9 @@
 | ch48_chapter_46.txt | ch48 kremlin hotline defcon two.md | Chapter 46 | ✅ rc=0（9块） | 784a80057 |
 | ch49_chapter_47.txt | ch49 melkefoss btr maskirovka.md | Chapter 47 | ✅ rc=0（9块） | 21ed7ea6f |
 | ch50_chapter_48.txt | ch50 virginia ice surface katie.md | Chapter 48 | ✅ rc=0（9块） | 4ee733c43 |
-| ch51_chapter_49.txt | ch51 *.md | Chapter 49 | 进行中 | |
-| ch52_chapter_50.txt | ch52 *.md | Chapter 50 | 未开工 | |
-| ch53_chapter_51.txt | ch53 *.md | Chapter 51 | 未开工 | |
+| ch51_chapter_49.txt | ch51 melkefoss ding escape.md | Chapter 49 | ✅ rc=0（8块） | 732fd593c |
+| ch52_chapter_50.txt | ch52 pulkovo irina dietrich.md | Chapter 50 | ✅ rc=0（8块） | edddba22b |
+| ch53_chapter_51.txt | ch53 *.md | Chapter 51 | 进行中 | |
 | ch54_chapter_52.txt | ch54 *.md | Chapter 52 | 未开工 | |
 | ch55_chapter_53.txt | ch55 *.md | Chapter 53 | 未开工 | |
 | ch56_chapter_54.txt | ch56 *.md | Chapter 54 | 未开工 | |
