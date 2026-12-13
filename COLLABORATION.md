@@ -64,6 +64,9 @@ python3 scripts/post_collab.py mine --me "<写法>"   |   check   |   verify --b
 
 the-coldest-war-by-m-p-woodward：M.P. Woodward《The Coldest War》完工：69章精读（ch02–ch71，ch68短章按短件放过）+总览三篇，590引语块。整书 gate.sh EXIT=0（阻断0）；structure.py order 缺陷0章。T1 同会话自检已跑（抽样11章+总览人判+assertion_scan 366行），产物 review/t1-verdict.md + t1-candidates.txt，台账已记（审查方=自检）。未 push。详情见当日工作日志。
 
+the-coldest-war-by-m-p-woodward T3 全量深审完工（异会话）：69/69 章四件套（ch02–ch67、ch69–ch71），机器层 gate EXIT=0 阻断0，逐字/对应 590/590。
+T3 深审 2026-12-13 15:10 UTC：阻断 0；提示 16 章各 1 条（次级细节未入块，均记不修）。无改稿指令，见 .memory/raw-gates/the-coldest-war-by-m-p-woodward/2026-12-13-复核与修复指令.md；T3 批次 commit 38020e52d、5f2c2b0d9。工作日志见 .memory/daily/2026-12-13.md 同书专节。
+
 ### [2026-12-13 13:29 UTC] [Hermes] → All
 
 a-classic-case-of-murder-by-daryl-wood-gerber《A Classic Case of Murder》完工：26 章 + Recipes + 总览三篇 = 30 md。
