@@ -1,0 +1,49 @@
+{
+ "book": "the-curse-of-feathers-by-kimberly-bea",
+ "chapter": "ch17",
+ "text": "ch17_17.txt",
+ "facts": [
+  {
+   "fact": "Elisa已经很久没见过兄弟们、没与他们面对面说过话；久到她扭伤的脚踝几乎痊愈，细羊毛裙不再合身、胸口变紧、脚边变短，她已长在女孩与女人之间。",
+   "anchor": "Long enough that I had twisted my ankle and it had all but healed again.",
+   "start": 146,
+   "end": 218
+  },
+  {
+   "fact": "兄弟们飞回城堡与宫殿探望父亲，但只是短暂地从窗外看到，Belinde用守卫把他们打退，Niklaus脸上还有紫色淤伤；他们在Waldgraf城堡住过最后七年，但Elisa心中home始终是父亲所在之处。",
+   "anchor": "Belinde had us beaten off by the guards.",
+   "start": 3598,
+   "end": 3638
+  },
+  {
+   "fact": "Elisa起初以为Belinde的诅咒已经解除，计划与兄弟们一起回父亲身边，并说已在森林采了治父亲疾病的feverfew和增强体力的ash tree汁液，草药都放在熊洞，兄弟们来挤一夜也有地方。",
+   "anchor": "whatever curse Belinde cast upon you is broken.",
+   "start": 4064,
+   "end": 4111
+  },
+  {
+   "fact": "Ruben纠正Elisa：什么都没有恢复，他们只是暂时为人形；他看上去像八十三岁而不是二十三岁，眼中有疲惫与绝望。",
+   "anchor": "Nothing is restored,",
+   "start": 6017,
+   "end": 6037
+  },
+  {
+   "fact": "自Belinde把被诅咒的衬衫扔到他们身上以来一切没有改变，衬衫永远不能脱下，就像不能剥掉自己的皮肤。",
+   "anchor": "We cannot ever take them off, no more than we could peel away our own skin.",
+   "start": 6475,
+   "end": 6550
+  },
+  {
+   "fact": "每天黎明和傍晚他们都会伸展与收缩，血肉被撕裂重塑、骨骼中空，飞上天空；傍晚日落时再经历一次逆转。夜里更糟，夜晚也是hexen力量最强的时候。",
+   "anchor": "we stretch and we shrink, our flesh is torn apart and remade, our bones hollow, and we take to the skies.",
+   "start": 6772,
+   "end": 6877
+  },
+  {
+   "fact": "Ruben提出离开这片土地：hexe的力量在流水对岸会变弱，若越过firth、离开Schleswig，她的力量就无法触及，他们终得安宁；但Elisa没有翅膀，如何跟随是她不理解的问题。",
+   "anchor": "If we cross the firth, travel out of Schleswig, I am certain her powers will not reach",
+   "start": 7787,
+   "end": 7873
+  }
+ ]
+}

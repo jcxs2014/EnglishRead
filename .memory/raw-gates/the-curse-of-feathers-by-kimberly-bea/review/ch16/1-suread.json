@@ -1,0 +1,55 @@
+{
+  "book": "the-curse-of-feathers-by-kimberly-bea",
+  "chapter": "ch16",
+  "text": "ch16_16.txt",
+  "facts": [
+    {
+      "fact": "我休息我的腿，把荨麻纤维纺成线，并把它们缝进我的围巾。",
+      "anchor": "I rested my leg. I spun fibers out of nettles and I stitched them into my scarf.",
+      "start": 25,
+      "end": 105
+    },
+    {
+      "fact": "Nuve每次从漫游回来时采荨麻、遛Blitz，并用一根短得多的手杖替换我的拐杖。",
+      "anchor": "gathering nettles, walking Blitz, and replacing my crutch with a much shorter cane",
+      "start": 730,
+      "end": 812
+    },
+    {
+      "fact": "我在背面把围巾缝成旅行兜帽，恰在late summer让位给更短的白昼和秋天的金色树木时完成。",
+      "anchor": "I stitched my scarf together at the back, making a traveling hood, which I finished just as late summer gave way to shorter days and the autumn gilding of the trees.",
+      "start": 918,
+      "end": 1083
+    },
+    {
+      "fact": "即使洗澡时我也没有摘下脖子周围的羽毛护身符，因为它曾保护我免于Belinde的魔法。",
+      "anchor": "Yet even when I bathed I did not remove the amulet of feathers around my throat, not after it had protected me from Belinde’s enchantment.",
+      "start": 2047,
+      "end": 2185
+    },
+    {
+      "fact": "我的腿已好到走路时不需要Nuve、拐杖，甚至不需要手杖。",
+      "anchor": "My leg was well enough; I needed neither Nuve, nor the crutch, nor even a cane to walk upon it.",
+      "start": 2386,
+      "end": 2481
+    },
+    {
+      "fact": "我看到天鹅编队，共六只，在将逝的太阳光中洁白完美。",
+      "anchor": "A formation of swans, six in total, gleaming white and perfect in the light of the dying sun.",
+      "start": 4765,
+      "end": 4858
+    },
+    {
+      "fact": "在原处放着一件做工不错的长裙，像贵族少女若与六个兄弟在森林里生活七年会穿的那种衣裙。",
+      "anchor": "In its place lay a gown, well made but not the finest, the sort of gown a noble maiden might have worn if she were relegated to living in the forest with her six brothers for seven years.",
+      "start": 6482,
+      "end": 6669
+    },
+    {
+      "fact": "最后他们头上长出头发，我看到他们每人都只穿着一件洁白的长袍，像天使的衣袍。",
+      "anchor": "At last hair grew on their heads, and I saw each one of them wore only a pristine white tunic, glimmering like an angel’s robes.",
+      "start": 7720,
+      "end": 7848
+    }
+  ]
+}

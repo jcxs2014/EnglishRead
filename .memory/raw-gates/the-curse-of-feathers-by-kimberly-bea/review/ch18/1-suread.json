@@ -1,0 +1,55 @@
+{
+  "book": "the-curse-of-feathers-by-kimberly-bea",
+  "chapter": "ch18",
+  "text": "ch18_18.txt",
+  "facts": [
+    {
+      "fact": "Ulrich 拿起 Elisa 的 nalbinding，眼含泪，想起母亲曾教她这门手艺。",
+      "anchor": "Ulrich picked up my nalbinding, tears in his eyes, no doubt remembering our mother who had taught it to me.",
+      "start": 211,
+      "end": 318
+    },
+    {
+      "fact": "夜里相拥入睡时，Elisa 在盐水与泥气之下闻到 aconite、hellebore 与烧发气味，兄弟仍带着诅咒的气味。",
+      "anchor": "but beneath it, aconite, hellebore, and the aroma of burning hair. My brothers still smelled like curse.",
+      "start": 611,
+      "end": 715
+    },
+    {
+      "fact": "黎明时分，兄弟们的手臂伸长、骨骼移位、筋腱收缩，痛苦地裂响着完成变形。",
+      "anchor": "For their arms elongated, their bones shifted, and sinews shrank, cracking painfully as they did.",
+      "start": 1247,
+      "end": 1344
+    },
+    {
+      "fact": "Niklaus 变身时，Elisa 在他的蓝眼睛里看到年少时在宫殿花园追蜥蜴、玩捉迷藏般的青春喜悦。",
+      "anchor": "I saw the same youthful joy as when we ran around the palace garden in our younger years, chasing lizards and playing tag.",
+      "start": 2168,
+      "end": 2290
+    },
+    {
+      "fact": "Ruben 承诺夜幕降临时回来，但在白天别无选择，必须飞走。",
+      "anchor": "We will return to you come nightfall,” Ruben had promised, and I believed him. “We will find a way to take you with us. But in the daylight, sister dear, there is no choice. We must fly.",
+      "start": 3030,
+      "end": 3216
+    },
+    {
+      "fact": "Nuve 面露邪决，抓住自己的手腕并用力拉扯。",
+      "anchor": "But Nuve’s face gleamed with wicked resolution. She grabbed hold of her own wrist, and she pulled.",
+      "start": 7045,
+      "end": 7143
+    },
+    {
+      "fact": "Nuve 已经把自己的一条手臂生生拽了下来。",
+      "anchor": "Nuve had pulled off her own arm.",
+      "start": 7370,
+      "end": 7402
+    },
+    {
+      "fact": "那截断臂在 Nuve 的话语中增大并中空成形，成为一艘真正的 einbaum，形如她所说的种子荚。",
+      "anchor": "The branch increased in size and began to hollow itself out. A true einbaum, which looked like a seed pod as she had said.",
+      "start": 9954,
+      "end": 10076
+    }
+  ]
+}
