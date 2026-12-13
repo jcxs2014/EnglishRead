@@ -78,6 +78,9 @@
 | ch66_chapter_64.txt | ch66 zubr penskyy betrayed.md | Chapter 64 | ✅ rc=0（11块） | 16144e24b |
 | ch67_chapter_65.txt | ch67 lawn penskyy stand down.md | Chapter 65 | ✅ rc=0（10块） | a88985914 |
 | ch68_chapter_66.txt | —（343词短章，整书门禁未列入expected） | Chapter 66 | 跳过（gate expected 69不含ch68） | |
-| ch69_chapter_67.txt | ch69 *.md | Chapter 67 | 进行中 | |
-| ch70_chapter_68.txt | ch70 *.md | Chapter 68 | 未开工 | |
-| ch71_epilogue.txt | ch71 epilogue.md | Epilogue | 未开工 | |
+| ch69_chapter_67.txt | ch69 gauntlet zubr inbound.md | Chapter 67 | ✅ rc=0（11块） | d9bcac8e1 |
+| ch70_chapter_68.txt | ch70 mordoviya f35 zubr destroyed.md | Chapter 68 | ✅ rc=0（10块） | 382eaa0c4 |
+| ch71_epilogue.txt | ch71 epilogue drago ruthenium.md | Epilogue | ✅ rc=0（14块） | d1bfecfab |
+| 00_概述/情感节点/金句精选 | 00_*.md | 总览三篇 | ✅ gate ㉑ 通过（提示1） | 88d3c24b2 |
+| 整书 gate | scripts/gate.sh | — | ✅ rc=0（590块阻断0） | 88d3c24b2 |
+| T1 自检 | review/t1-verdict.md + t1-candidates.txt + 台账 | — | ✅ 三件齐（同会话自检） | |

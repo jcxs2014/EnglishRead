@@ -19,18 +19,18 @@ modified: "2026-12-12"
 **关键词**：Fifth Squadron / First Cavalry / every bulb would be dead
 **为什么这样写**：kill the lights 的命令在前文已下，这里把理由补上：If this were real 是虚拟语气，演习的真实性标准由此定下。Maine 冬季的经验让他不怕黑暗。
 **读者视角提示**：他和父亲同款 Timex 的细节在前一句里，军人世家的身份只用一只表带过。
-> **原句 2:** "The floodlights died, leaving the airfield to the moon—a thin, cold light spilling across snow and concrete. His XO was efficient. Rourke smiled, eyes adjusting to this bluish moonlit world."
-
-**中文理解**：泛光灯熄灭后，机场只剩下月亮，冷薄的光洒在雪与混凝土上；他的 XO 效率很高，Rourke 的眼睛慢慢适应这片蓝色的月光世界。
-**关键词**：floodlights died / moonlit world / adjusting
-**为什么这样写**：短段收束开场：灯灭的声音不在场上，只有光的变化。eyes adjusting 写出适应过程，军人把黑暗当工作环境。
-**读者视角提示**：这段之后涡轮声切入，F-35 的画面会把气氛从地面抬到空中。
-> **原句 3:** "Until now, Rourke had considered his team the best Arctic recon fighters in the world, but doubts were creeping in. The Norwegian warriors of the Finnmark Brigade and the Finnish ski-borne Jaegers who’d come north to join the exercise were top notch, maybe better, if he were honest with himself."
+> **原句 2:** "Until now, Rourke had considered his team the best Arctic recon fighters in the world, but doubts were creeping in. The Norwegian warriors of the Finnmark Brigade and the Finnish ski-borne Jaegers who’d come north to join the exercise were top notch, maybe better, if he were honest with himself."
 
 **中文理解**：此前 Rourke 一直认为自己的部队是世界最好的北极侦察兵，但怀疑在 creeping in：来参加演习的挪威 Finnmark Brigade 与芬兰滑雪 Jaegers 都是顶尖水平，老实说可能比他还强。
 **关键词**：best Arctic recon / Finnmark Brigade / Jaegers
 **为什么这样写**：doubts were creeping in 与 maybe better 两处让步把自负写成诚实。ARCTIC FURY 的意义随后被他自己说破：best practices 的交换。
 **读者视角提示**：他的部队称号 Blackhawks 与 Arctic Angels 在前段交代，这里是他第一次拿盟友当尺子。
+> **原句 3:** "The floodlights died, leaving the airfield to the moon—a thin, cold light spilling across snow and concrete. His XO was efficient. Rourke smiled, eyes adjusting to this bluish moonlit world."
+
+**中文理解**：泛光灯熄灭后，机场只剩下月亮，冷薄的光洒在雪与混凝土上；他的 XO 效率很高，Rourke 的眼睛慢慢适应这片蓝色的月光世界。
+**关键词**：floodlights died / moonlit world / adjusting
+**为什么这样写**：短段收束开场：灯灭的声音不在场上，只有光的变化。eyes adjusting 写出适应过程，军人把黑暗当工作环境。
+**读者视角提示**：这段之后涡轮声切入，F-35 的画面会把气氛从地面抬到空中。
 > **原句 4:** "The American F-35s sat exposed on the hardstand; the Norwegian versions of the same aircraft were buried in hardened revetments nearby. Living year-round beside Russia’s back door demanded protection, and the Norwegians had mastered it."
 
 **中文理解**：美国的 F-35 停在露天硬面上，挪威的同型机却埋在加固掩体里；长年住在俄国后门边，挪威人把保护练熟了。
