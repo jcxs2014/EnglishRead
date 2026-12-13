@@ -34,13 +34,13 @@
 | ch22_chapter_20.txt | ch22 finnmark trip wire ridge.md | Chapter 20 | ✅ rc=0（5块） | 2ff4f0442 |
 | ch23_chapter_21.txt | ch23 virginia mysterious machinery sound.md | Chapter 21 | ✅ rc=0（6块） | 9346f7319 |
 | ch24_chapter_22.txt | ch24 oni acoustic report.md | Chapter 22 | ✅ rc=0（6块） | deea87b41 |
-| ch25_chapter_23.txt | ch25 *.md | Chapter 23 | 进行中 | |
-| ch26_chapter_24.txt | ch26 *.md | Chapter 24 | 未开工 | |
-| ch27_chapter_25.txt | ch27 *.md | Chapter 25 | 未开工 | |
-| ch28_chapter_26.txt | ch28 *.md | Chapter 26 | 未开工 | |
-| ch29_chapter_27.txt | ch29 *.md | Chapter 27 | 未开工 | |
-| ch30_chapter_28.txt | ch30 *.md | Chapter 28 | 未开工 | |
-| ch31_chapter_29.txt | ch31 *.md | Chapter 29 | 未开工 | |
+| ch25_chapter_23.txt | ch25 st albans hunter delta.md | Chapter 23 | ✅ rc=0（7块） | 4612ee03f |
+| ch26_chapter_24.txt | ch26 misty twelve collision.md | Chapter 24 | ✅ rc=0（9块） | bc8afe980 |
+| ch27_chapter_25.txt | ch27 air force one defcon three.md | Chapter 25 | ✅ rc=0（9块） | 221235ac1 |
+| ch28_chapter_26.txt | ch28 cia crib jamming.md | Chapter 26 | ✅ rc=0（9块） | f9953f957 |
+| ch29_chapter_27.txt | ch29 severny bastion dredging.md | Chapter 27 | ✅ rc=0（8块） | ac5813b1c |
+| ch30_chapter_28.txt | ch30 st petersburg chef contact.md | Chapter 28 | ✅ rc=0（8块） | 22e323e22 |
+| ch31_chapter_29.txt | ch31 *.md | Chapter 29 | 进行中 | |
 | ch32_chapter_30.txt | ch32 *.md | Chapter 30 | 未开工 | |
 | ch33_chapter_31.txt | ch33 *.md | Chapter 31 | 未开工 | |
 | ch34_chapter_32.txt | ch34 *.md | Chapter 32 | 未开工 | |
