@@ -1,0 +1,55 @@
+{
+  "book": "the-curse-of-feathers-by-kimberly-bea",
+  "chapter": "ch29",
+  "text": "ch29_29.txt",
+  "facts": [
+    {
+      "fact": "Richter和Kaspar留在后面，在天黑前尽可能搜集现场证据。",
+      "anchor": "Richter and Kaspar lingered behind, combing the scene for as much evidence as they could find before dusk.",
+      "start": 254,
+      "end": 360
+    },
+    {
+      "fact": "Elisa担忧Niklaus找不到其他兄弟，受伤迷失在森林里，不知去哪里找亲人。",
+      "anchor": "What if he does not find the others? I swallowed down the image of him lying wounded in the forest, disoriented, confused, with no idea where to find his kin.",
+      "start": 606,
+      "end": 764
+    },
+    {
+      "fact": "Aksel轻触Elisa的手臂，低声说一切最终都会好起来。",
+      "anchor": "It will all be all right in the end.",
+      "start": 1093,
+      "end": 1129
+    },
+    {
+      "fact": "Elisa不敢坦白真相，怕兄弟们像Jakob一样被烧死，成为Belinde魔法与她自身力量相争的牺牲品。",
+      "anchor": "If I revealed any of what had taken place, my brothers would all burn as Jakob had, victims of a fight between Belinde’s magic and my own.",
+      "start": 3133,
+      "end": 3271
+    },
+    {
+      "fact": "Aksel说Elisa的清白完好，要把她安置在Vestergaard神父家里以确保这一点。",
+      "anchor": "Your virtue remains intact. We shall install you at the house of Father Vestergaard to make sure it remains so.",
+      "start": 3771,
+      "end": 3882
+    },
+    {
+      "fact": "须发蓬乱的小旋风Blitz突然冲进队伍来到Elisa身边。",
+      "anchor": "All at once, a whiskery little whirlwind hurled himself into our presence.",
+      "start": 6329,
+      "end": 6403
+    },
+    {
+      "fact": "Aksel允许把Blitz带上，至少带到众人分开的公共屋为止，怕猎犬会伤害它。",
+      "anchor": "If only until we part ways at the common house. I fear the hounds will menace him else.",
+      "start": 7479,
+      "end": 7566
+    },
+    {
+      "fact": "Elisa在教堂墓地发现了荨麻这一新来源，确信这是上帝的恩赐，她还能完成兄弟们的衬衫。",
+      "anchor": "This was just what I needed: another source of nettles! What I had badly feared I lost when I left the forest! Surely, this was a sign of God’s munificence, and that I was not so vile a sinner as to be completely forsaken. I could finish my brothers’ shirts after all.",
+      "start": 16445,
+      "end": 16713
+    }
+  ]
+}
