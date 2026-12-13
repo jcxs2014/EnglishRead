@@ -47,12 +47,12 @@
 | ch35_chapter_33.txt | ch35 svalbard landing link16.md | Chapter 33 | ✅ rc=0（8块） | 1418e59a6 |
 | ch36_chapter_34.txt | ch36 st albans wardroom.md | Chapter 34 | ✅ rc=0（8块） | 5585b479b |
 | ch37_chapter_35.txt | ch37 tonopah ghosthawk volunteer.md | Chapter 35 | ✅ rc=0（8块） | dd224b204 |
-| ch38_chapter_36.txt | ch38 *.md | Chapter 36 | 进行中 | |
-| ch39_chapter_37.txt | ch39 *.md | Chapter 37 | 未开工 | |
-| ch40_chapter_38.txt | ch40 *.md | Chapter 38 | 未开工 | |
-| ch41_chapter_39.txt | ch41 *.md | Chapter 39 | 未开工 | |
-| ch42_chapter_40.txt | ch42 *.md | Chapter 40 | 未开工 | |
-| ch43_chapter_41.txt | ch43 *.md | Chapter 41 | 未开工 | |
+| ch38_chapter_36.txt | ch38 dacha bug exposed.md | Chapter 36 | ✅ rc=0（8块） | 4cdefa1e6 |
+| ch39_chapter_37.txt | ch39 dacha escape ambush.md | Chapter 37 | ✅ rc=0（8块） | f1fe40e00 |
+| ch40_chapter_38.txt | ch40 white house excomm defcon.md | Chapter 38 | ✅ rc=0（9块） | 85a14bd09 |
+| ch41_chapter_39.txt | ch41 peresvet zubr convoy.md | Chapter 39 | ✅ rc=0（8块） | a7f0f7cfa |
+| ch42_chapter_40.txt | ch42 kvitoya hunter last breath.md | Chapter 40 | ✅ rc=0（7块） | 4a378b905 |
+| ch43_chapter_41.txt | ch43 *.md | Chapter 41 | 进行中 | |
 | ch44_chapter_42.txt | ch44 *.md | Chapter 42 | 未开工 | |
 | ch45_chapter_43.txt | ch45 *.md | Chapter 43 | 未开工 | |
 | ch46_chapter_44.txt | ch46 *.md | Chapter 44 | 未开工 | |
