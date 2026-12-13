@@ -1,0 +1,56 @@
+{
+ "chapter": "ch29",
+ "source": "notes/books/non-fiction/daddy-issues-by-sofia-franklyn/text/ch29_chapter_twenty_eight.txt",
+ "method": "R1 只读 text/ 素读（子代理产出，主会话程序化复核 anchor 区间）",
+ "facts": [
+  {
+   "fact": "Sofia 通过在国际婚介服务工作的朋友 Sarah 认识一名男子，并勉强同意与该男子首次约会。",
+   "anchor": "I meet a man through my friend Sarah, who works for an international matchmaking service",
+   "start": 26,
+   "end": 114
+  },
+  {
+   "fact": "Sofia 与该男子在 Tribeca 的 Fouquet’s 见面，该男子住在欧洲、来自美国，在金融业工作。",
+   "anchor": "He lives in Europe but is from America; he works in finance",
+   "start": 211,
+   "end": 270
+  },
+  {
+   "fact": "该男子几天后发短信说有乔迁礼物，坚持说他只停两秒把礼物给 Sofia，或把礼物留给门卫。",
+   "anchor": "just stop by for two seconds and give it to you",
+   "start": 811,
+   "end": 858
+  },
+  {
+   "fact": "Sofia 已把豪华高层住宅换成一间 prewar co-op。",
+   "anchor": "traded the luxury high-rise for a prewar co-op",
+   "start": 674,
+   "end": 720
+  },
+  {
+   "fact": "Sofia 与该男子在公交站坐着交谈，公交车一辆接一辆到站放下乘客后两人仍继续谈话。",
+   "anchor": "Bus after bus, we keep talking.",
+   "start": 1588,
+   "end": 1619
+  },
+  {
+   "fact": "该男子送给 Sofia 她童年最喜欢的书 The Missing Piece Meets the Big O（Shel Silverstein 著）的第一版，该书 Sofia 的母亲曾几乎每天读给她听。",
+   "anchor": "a first-edition copy of my favorite childhood book, The Missing Piece Meets the Big O by Shel Silverstein",
+   "start": 1865,
+   "end": 1970
+  },
+  {
+   "fact": "Sofia 与该男子拥抱告别后不久，该男子已发短信附上 ChatGPT 分析链接，问女孩谈到她最喜欢的童年书意味着什么。",
+   "anchor": "link to a ChatGPT analysis",
+   "start": 2983,
+   "end": 3009
+  },
+  {
+   "fact": "Sofia 在三十二岁时第一次真正坠入爱河。",
+   "anchor": "When I fall in love for real for the first time at thirty-two",
+   "start": 3082,
+   "end": 3143
+  }
+ ],
+ "check": "anchor[start:end]==anchor 逐条通过"
+}
