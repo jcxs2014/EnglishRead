@@ -37,17 +37,17 @@ modified: "2026-12-13"
 **为什么这样写**：能量流动的方向被双向写出：取予并存，扎根不是单向汲取而是互相维持——这正是后文 Deep Speak 交流得以成立的物理前提。
 **读者视角提示**：「Comfort. Safety. Home.」三词紧随其后出现，埃莉萨对森林的向往在此获得身体证据，不再只是记忆。
 
-> **原句 5:** "I held this back. I too was terrible when I was sad, when I was grieving, when I was hurt. I saw Nuve as if looking through a moss-covered mirror at myself."
-**中文理解**：埃莉萨忍住没有回嘴：她自己在伤心、在哀悼、在受伤时也糟糕得很；她看 Nuve，仿佛透过一面苔藓覆盖的镜子看自己。
-**关键词**：held this back / terrible when sad / moss-covered mirror
-**为什么这样写**：被拒的刺痛被叙述者自己按下，镜像的比喻把 Nuve 的排斥重读为同类的自保——理解的转折发生在不回嘴的瞬间。
-**读者视角提示**：这一句把两人的关系从「异类与人类」改写为「同一种孤独的两个版本」，后文互教之约的根基在此。
-
-> **原句 6:** "Against it all stood the girl who was almost tree but not quite, and while the ash trees clustered around us in a protective circle, they were empty, not her kind."
+> **原句 5:** "Against it all stood the girl who was almost tree but not quite, and while the ash trees clustered around us in a protective circle, they were empty, not her kind."
 **中文理解**：在这 一切面前站着那个几乎是树却又不完全是树的女孩；梣树在她们周围围成保护性的圆圈，但那些树是空的，不是她的同类。
 **关键词**：almost tree but not quite / protective circle / empty / not her kind
 **为什么这样写**：保护圈的空在场制造孤独的峰值：森林围着她，却没有一个同类回应——「全森林只有她一个」的处境被压缩在一句话里。
 **读者视角提示**：紧接着的「The askefrue was all alone.」是这句的判语，埃莉萨随后伸手又被拒，叙述的节奏先给结论再给动作。
+
+> **原句 6:** "I held this back. I too was terrible when I was sad, when I was grieving, when I was hurt. I saw Nuve as if looking through a moss-covered mirror at myself."
+**中文理解**：埃莉萨忍住没有回嘴：她自己在伤心、在哀悼、在受伤时也糟糕得很；她看 Nuve，仿佛透过一面苔藓覆盖的镜子看自己。
+**关键词**：held this back / terrible when sad / moss-covered mirror
+**为什么这样写**：被拒的刺痛被叙述者自己按下，镜像的比喻把 Nuve 的排斥重读为同类的自保——理解的转折发生在不回嘴的瞬间。
+**读者视角提示**：这一句把两人的关系从「异类与人类」改写为「同一种孤独的两个版本」，后文互教之约的根基在此。
 
 > **原句 7:** "I wanted to feel less alone, and I wanted this forest maid to help me. I chewed on my lips and did not quite meet her eyes."
 **中文理解**：埃莉萨想感觉不那么孤独，也想这位森林少女帮助她；她咬着嘴唇，没有完全迎上 Nuve 的视线。

@@ -19,17 +19,17 @@ modified: "2026-12-13"
 **为什么这样写**：两句平行的成长陈述把整章的时间跨度一次交代：城堡六年不是等待，而是所有人被迫长大的六年。
 **读者视角提示**：后续每个兄弟的近况都挂在这句的「长成男人」之下，逐一检视成长的代价。
 
-> **原句 2:** "His usual threat of “Wait until Father gets here” had lost its potency. None of us believed Father would ever come."
-**中文理解**：鲁本惯常的威胁「等父亲来了再说」已经失去了威力；他们没有一个人相信父亲还会回来。
-**关键词**：usual threat / lost its potency / None of us believed
-**为什么这样写**：一句话判了鲁本管教权威的死刑：父亲的缺席太久，威胁的支点消失，长兄的秩序随之空转。
-**读者视角提示**：紧接着父亲归来的消息传来，鲁本的喊声与此句的「没人相信」形成反讽式的回响。
-
-> **原句 3:** "So, I continued to ask, listen, learn, and work hard at whatever the ash-maid asked me to do."
+> **原句 2:** "So, I continued to ask, listen, learn, and work hard at whatever the ash-maid asked me to do."
 **中文理解**：于是她继续提问、倾听、学习，努力做 Nuve 要求她做的每一件事。
 **关键词**：ask / listen / learn / work hard
 **为什么这样写**：三动词排比回收 Nuve 的教学纲领，并与母亲「Silence has its power」的回声相连——学习方法在两代人之间传承。
 **读者视角提示**：留意「continued」一词：这不是一时兴起，而是六年日常的节拍。
+
+> **原句 3:** "His usual threat of “Wait until Father gets here” had lost its potency. None of us believed Father would ever come."
+**中文理解**：鲁本惯常的威胁「等父亲来了再说」已经失去了威力；他们没有一个人相信父亲还会回来。
+**关键词**：usual threat / lost its potency / None of us believed
+**为什么这样写**：一句话判了鲁本管教权威的死刑：父亲的缺席太久，威胁的支点消失，长兄的秩序随之空转。
+**读者视角提示**：紧接着父亲归来的消息传来，鲁本的喊声与此句的「没人相信」形成反讽式的回响。
 
 > **原句 4:** "And as he turned around, I had to stifle a gasp. Father’s eyes had misted over, their stormy blue turning milky gray."
 **中文理解**：父亲转过身时，埃莉萨不得不忍住倒吸一口气；父亲的眼睛蒙上了雾，风暴般的蓝变成了乳灰色。

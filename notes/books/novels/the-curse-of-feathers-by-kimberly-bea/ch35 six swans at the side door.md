@@ -55,17 +55,17 @@ modified: "2026-12-13"
 **为什么这样写**：他开口先用一个词把她这几个月的变化说完：transformed。接着把变化的两头并排摆出来——小 Elisa 对成年女人、bailiff 夫人。第二句把罪名落到实处：她住在别人的名字底下。最后一问没有给台阶：被发现是迟早的事，问题只是哪一天。
 **读者视角提示**：读者跟着 Jakob 把「小 Elisa」和「bailiff 夫人」并排看一遍，会先替她被这一句戳中；再听见他问何时被发现，读者也就知道，他难受的不止是她嫁人了，是她这副新身份随时会在这条街上当众碎掉。
 
-> **原句 8:** "“I will not lie to you, Elisa. It is a rough life we live now. We sleep on the docks most nights. We fish when we can and find what work we can in the village after nightfall, as watchmen, porters—there isn’t much."
-**中文理解**：Ruben 说：「我不骗你，Elisa。我们现在过的日子很苦。大多数夜晚我们就睡在码头上。能捕鱼的时候我们就捕鱼，天黑以后在村里找些活儿干，当守夜人、当搬运工——也没多少活。」
-**关键词**：rough life we live now / sleep on the docks most nights / find what work we can
-**为什么这样写**：他先把话说死：不骗你。接着一句「日子很苦」定下底色，然后把苦处一件件摆出来：睡码头、捕鱼、夜里找零工。守夜人和搬运工的名字报出来，活儿有多零碎也就明白了，句尾那一句「也没多少」把前面所有的奔波都收回了空处。
-**读者视角提示**：读者听见 Ruben 把睡觉的地方都说成码头，会先把这几个衣着光亮的兄弟看小一截；再听他报出守夜人和搬运工那些零工，读者也就明白，她刚才比划着替他们向 Aksel 讨工作，不是客气，是他们夜里真的在为一口饭找活。
-
-> **原句 9:** "I was not fourteen any longer. I did not need his defense. I took Jakob’s shirt and pressed it against his chest, forcing him to take it. I made it for you."
+> **原句 8:** "I was not fourteen any longer. I did not need his defense. I took Jakob’s shirt and pressed it against his chest, forcing him to take it. I made it for you."
 **中文理解**：她不再是十四岁了。她不需要他出面替她辩护。她拿起 Jakob 的衬衫，把它压到他的胸前，逼他接过去。她为他做了这件衬衫。
 **关键词**：not fourteen any longer / did not need his defense / pressed it against his chest
 **为什么这样写**：第一句先把年龄摆出来：她不再是十四岁，前文 Jakob 的那番话她自己能接。第二句把「不需要辩护」说出口，她接的不是 Ruben 的圆场，是 Jakob 的质问本身。第三句落到手上：她把衬衫压到他胸前，逼他接。最后一句最短，也最直接——这件衣裳是为他做的，话用不着绕。
 **读者视角提示**：读者看她把衬衫往 Jakob 胸前一压，会先替她捏一把汗：他刚才才说过不穿。再看她把「I made it for you」补在最后，读者也就明白，她逼他收下的不只是一件衣裳，是要他先认下她做的这件东西，再谈别的。
+
+> **原句 9:** "“I will not lie to you, Elisa. It is a rough life we live now. We sleep on the docks most nights. We fish when we can and find what work we can in the village after nightfall, as watchmen, porters—there isn’t much."
+**中文理解**：Ruben 说：「我不骗你，Elisa。我们现在过的日子很苦。大多数夜晚我们就睡在码头上。能捕鱼的时候我们就捕鱼，天黑以后在村里找些活儿干，当守夜人、当搬运工——也没多少活。」
+**关键词**：rough life we live now / sleep on the docks most nights / find what work we can
+**为什么这样写**：他先把话说死：不骗你。接着一句「日子很苦」定下底色，然后把苦处一件件摆出来：睡码头、捕鱼、夜里找零工。守夜人和搬运工的名字报出来，活儿有多零碎也就明白了，句尾那一句「也没多少」把前面所有的奔波都收回了空处。
+**读者视角提示**：读者听见 Ruben 把睡觉的地方都说成码头，会先把这几个衣着光亮的兄弟看小一截；再听他报出守夜人和搬运工那些零工，读者也就明白，她刚才比划着替他们向 Aksel 讨工作，不是客气，是他们夜里真的在为一口饭找活。
 
 > **原句 10:** "Yet his fingers curled around the shirt, taking it from me at last. “I mislike having anything to do with such witchery,” he said, “much as I dislike the lie she now lives.”"
 **中文理解**：他的手指终于卷住那件衬衫，从她手里把它接了过来。他说：「我不喜欢和这样的巫术沾上任何关系——就像我不喜欢她现在活在这场谎言里一样。」

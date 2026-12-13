@@ -92,10 +92,10 @@ modified: "2026-12-13"
 **读者视角提示**：读者先跟着她的眼睛看石墙，会以为只是牢房里的发呆；再看石墙变成树干、气味换成森林，读者就明白她是在用针眼找 Nuve，牢房的墙在这一刻被视线穿过去了。
 
 > **原句 14:** "—‍Johan baptized,— I tried to say. It came out something like —‍He put water on he head.— Nuve looked dubious, uncertain how that might help. —‍Hexe want baby to say her own.—"
-**中文理解**：—Johan 受过洗了，—她试着说。说出来近似于—他在他头上洒了水—。Nuve 看起来怀疑，不确定这能帮上什么忙。—女巫想要孩子叫她自己的。—
+**中文理解**：她试着说 Johan 受过洗。话出来却像说他在他头上洒水。Nuve 看起来怀疑，拿不准这有什么用，然后说女巫想让孩子认她为母。
 **关键词**：Johan baptized / water on he head / dubious / Hexe want baby
-**为什么这样写**：受洗这一点被她郑重说出，洒水二字在她口中变成自创的说法。Nuve 的怀疑紧跟其后，不确定有用与否，最后女巫要孩子认她做母亲的推测收尾，这条线索悬在半空。
-**读者视角提示**：读者先把受洗当作护身的凭据，会以为孩子因此安全；再看 Nuve 怀疑这能帮上忙，读者就留心女巫要孩子认母的目的，受洗这点未必拦得住。
+**为什么这样写**：她郑重说出受洗，出口却成了洒水。Nuve 怀疑此举有用与否。最后一句点出女巫目的：要孩子认她为母，线索悬在半空。
+**读者视角提示**：读者先把受洗当作护身凭据，会以为孩子因此安全；再看 Nuve 怀疑此举，读者留心认母目的，受洗未必拦得住。
 
 > **原句 15:** "—‍Hmm.— Like a bird hovering or a fish floating, a sound that simply held a place. —‍Use much magic for these. Not much left. How many shirts you make?— —‍Five. Almost done with six.— So dire was my predicament, I could not even take pride in it as I had once. Nuve cocked her head. —‍Power weakened. You break curse, you break power, I know.—"
 **中文理解**：—唔。—像鸟悬停或鱼浮游，那声音只是占着一个位置。—用这些花了许多魔力。所剩不多。你做了几件衬衫？— —五件。第六件几乎做完。—处境如此绝望，她甚至无法像从前那样为此自豪。Nuve 歪着头。—力量削弱了。你打破诅咒，你就打破力量，我知道。—

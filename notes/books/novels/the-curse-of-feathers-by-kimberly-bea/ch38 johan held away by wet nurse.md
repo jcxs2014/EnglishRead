@@ -51,7 +51,7 @@ modified: "2026-12-13"
 
 > **原句 7:** "The midwife had been prepared to do so, in the event he did not make it through, but to all appearances he was a healthy lad, for all he still resembled a shriveled little elf. So, in order that all might know the bailiff had fathered a healthy baby boy, the baptism would not take place at the house and in the birthing chamber, but in the Saint George Chapel, with Pastor Vestergaard presiding."
 **中文理解**：接生婆原本已准备好实施洗礼，以防孩子熬不过去；但孩子看起来是个健康的男娃，尽管仍像个皱巴巴的小精灵。因此为了让所有人都知道执政官生了个健康的男婴，洗礼不在家里分娩室里举行，而在圣乔治礼拜堂，由 Vestergaard 牧师主持。
-**关键词**：prepared to do so / make it through / healthy lad / baptized / Saint George Chapel / presiding
+**关键词**：prepared to do so / make it through / healthy lad / baptism / Saint George Chapel / presiding
 **为什么这样写**：先把可能夭折的应急洗礼摆出来，再转到孩子健康这面。洗礼地点的更换紧跟着“让所有人都知道”这一句，私下保命的仪式被改成公开宣告父亲有了健康男婴的场合。
 **读者视角提示**：读者先看应急洗礼会替孩子捏一把汗；再看地点换到礼拜堂，读者就明白这场洗礼要展示的首先是父亲的体面，而不是母亲与孩子的那点私事。
 

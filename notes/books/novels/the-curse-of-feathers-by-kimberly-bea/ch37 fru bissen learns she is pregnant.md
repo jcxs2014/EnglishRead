@@ -39,7 +39,7 @@ modified: "2026-12-13"
 
 > **原句 5:** "“The master will expect you to rest, yes. Your duties around the townhouse—scant as they are—will be modified, as well. Consider yourself fortunate that you are allowed such leisure. I for one would embrace the opportunity to take some time off my feet.” I sat up, folded my hands in prayer position while I gave Bissen my most beseeching look, then held up a single finger. “One week?” she guessed. I nodded. She sighed deeply. “I suppose a week before we tell him will not hurt.”"
 **中文理解**：主人会希望你休息，这是肯定的。你在镇上房子里那些差事——本来就少得很——也会相应调整。你该庆幸能有这样的闲暇。她自己就乐意抓这个机会，让双脚歇一歇。她坐起来，双手合十做祈祷的样子，给了 Bissen 一个最恳求的眼神，然后举起一根手指。她猜：一个星期？她点头。老仆人深深叹了口气：我想，告诉他之前瞒一个星期，应该不会出事。
-**关键词**：duties around the townhouse / modified / beseeching look / One week / take over the mending
+**关键词**：duties around the townhouse / modified / beseeching look / One week
 **为什么这样写**：老仆人把休息说成幸运，她却用合十和一根手指讨价还价，一个星期这个数字在猜与点头之间落定。叹气随后跟上，同意里带着不情愿，期限双方都认了。
 **读者视角提示**：读者先看老仆人把少休息当成好事，会以为她这话是在安慰；再看她用一根手指换来一周，读者就明白这一周不是她的假期，是她还能出门采荨麻的最后窗口。
 

@@ -37,23 +37,23 @@ modified: "2026-12-13"
 **为什么这样写**：抱臂的失败把他的天鹅之身摆在眼前，滑稽与痛苦同框。问题随即落到时机上：趁丈夫不在这一问，直接戳中了她包装的破绽。
 **读者视角提示**：读者注意他问的是时机而非去向——他已经看出这趟行程不能见丈夫，这正是她要藏起来的那一层。
 
-> **原句 5:** "I place a hand on Niklaus’s arm. I want to tell him of the night before he left, how my husband seemed almost to encourage my departure. But this also seems an intimate matter between husband and wife. With all the sorrow I soon may cause him, I do not wish to violate Aksel’s trust."
+> **原句 5:** "It is not pain I want. It is power."
+**中文理解**：她想要的不是疼痛。是力量。
+**关键词**：pain / power
+**为什么这样写**：两个短句把全章的动机钉死。前文她反复说起荨麻刺痛、沉默的代价，到这里一句话收束：她留恋的不是受苦，是受苦换来的力量。
+**读者视角提示**：读者记住这一句，后面她说还没有完成魔法时就有了出处：力量是她不肯放手的东西，不是苦难本身。
+
+> **原句 6:** "I place a hand on Niklaus’s arm. I want to tell him of the night before he left, how my husband seemed almost to encourage my departure. But this also seems an intimate matter between husband and wife. With all the sorrow I soon may cause him, I do not wish to violate Aksel’s trust."
 **中文理解**：她把手放在 Niklaus 的手臂上。她想告诉他丈夫离开前那夜的事，丈夫如何几乎鼓励她离开。但这也像夫妻间私密的事。想到她即将带给 Aksel 的许多悲伤，她不想违背他的信任。
 **关键词**：encourage my departure / intimate matter / violate Aksel’s trust
 **为什么这样写**：想说与不能说在同一段里对峙：丈夫的暗示是她敢走的凭据，却又是夫妻私事，说出来就等于把丈夫也拖进密谋。她最终选择不说，把凭据藏在心里。
 **读者视角提示**：读者先记住这个未说出口的凭据：Aksel 的暗示是真实的，但她没有拿它说服 Niklaus，她靠的是后面的真话。
 
-> **原句 6:** "We are not free. I cannot forget my suffering, the hatred of our stepmother, or my husband’s distrust. But neither can I forget my strength. I have endured far more than most women, and that endurance has taught me this: I can do impossible things."
+> **原句 7:** "We are not free. I cannot forget my suffering, the hatred of our stepmother, or my husband’s distrust. But neither can I forget my strength. I have endured far more than most women, and that endurance has taught me this: I can do impossible things."
 **中文理解**：他们不自由。她不能忘记自己的苦难、继母的仇恨，或丈夫的不信任。但她同样不能忘记自己的力量。她经受的远比大多数女人多，这份忍耐教会她：她能做不可能的事。
 **关键词**：not free / cannot forget / my strength / impossible things
 **为什么这样写**：先把三件不能忘记的苦摆出来，再把力量摆在同一架天平上。忍耐的结论不是认命，而是能力：她列举苦难是为了证明自己有资格去做这件冒险的事。
 **读者视角提示**：读者先分清她列苦不是在诉苦：苦是她的资格证明，力量才是她要带去森林的东西。
-
-> **原句 7:** "It is not pain I want. It is power."
-**中文理解**：她想要的不是疼痛。是力量。
-**关键词**：pain / power
-**为什么这样写**：两个短句把全章的动机钉死。前文她反复说起荨麻刺痛、沉默的代价，到这里一句话收束：她留恋的不是受苦，是受苦换来的力量。
-**读者视角提示**：读者记住这一句，后面她说还没有完成魔法时就有了出处：力量是她不肯放手的东西，不是苦难本身。
 
 > **原句 8:** "“I have to go home.” “That can wait for Aksel—” “No.” I lower my head, twist my now smooth hands in my full skirts. “I have to find her.” My voice goes soft, like autumn leaves falling to the ground. “In the forest, our forest. I had a friend.”"
 **中文理解**：她说她必须回家。Niklaus 说那可以等 Aksel 回来。她说不。她低下头，在宽大的裙子里绞着已经光滑的手。她说她必须找到她。声音变轻，像秋叶落在地上。她说在森林里，我们的森林，我有一个朋友。
