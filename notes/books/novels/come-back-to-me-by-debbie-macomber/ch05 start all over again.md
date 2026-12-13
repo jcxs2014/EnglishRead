@@ -83,7 +83,7 @@ modified: "2026-12-13"
 **中文理解**：父亲请求只等两周就好，她回家才不久，他不想让她立刻又搬走；她答应两周，先不搬，陪家人走走聊聊再开始找公寓。
 **关键词**：couple of weeks / move away just yet / looking for an apartment
 **为什么这样写**：a couple of weeks（两周）是父亲从「别去」退到的底线：他的让步幅度精确到周。promised reluctantly（勉强答应）写出她的被迫——她拒绝不了父亲，这个「拒绝不了」在后面门廊戏里会升级成立场问题。look for an apartment（找公寓）被推迟到两周之后，等于她的独立计划被父亲按了暂停键。
-**读者视角提示**：读者看见父女谈判的均衡点：他要时间，她要自由，两周是双方都能下台的价；这份妥协的脆弱，会在她第二天就想逃去波特兰时露出来。
+**读者视角提示**：读者看见父女谈判的均衡点：他要时间，她要自由，两周是双方都能下台的价；这份妥协的脆弱，会在她后来提前去波特兰时露出来。
 
 > **原句 11:** "Why, Princess, he’s loved you for years, only I was too blind to notice. I guess I had my head in the clouds, because it’s as clear as rainwater to me now. Soon after you left for Italy, he started coming around, asking about you. Only…he was so subtle about it I didn’t realize what he was doing until I saw the two of you together last night.”"
 

@@ -33,7 +33,7 @@ modified: "2026-12-13"
 
 **中文理解**：几周后她终于见到他本人，当时她震惊得几乎说不出两个词；她想告诉他自己多喜欢他的专栏，话到舌尖却扭成生硬古怪的句子，像学龄前儿童会说的话。
 **关键词**：dumbstruck / barely put two words together / enjoyed his editor’s column / jerky and odd
-**为什么这样写**：dumbstruck（惊得说不出话）与 jerky（生硬断续）是一组身体反应：不是没话，是话在舌尖打结。preschooler 把二十一岁的她打回小孩，与他后面「nice kid」的判词遥相呼应——她在第一次见面就已预演了被当成孩子的全过程。
+**为什么这样写**：dumbstruck（惊得说不出话）与 jerky（生硬断续）是一组身体反应：不是没话，是话在舌尖打结。preschooler 把她打回小孩，与他后面「nice kid」的判词遥相呼应——她在第一次见面就已预演了被当成孩子的全过程。
 **读者视角提示**：读者第一次看见她的丢脸现场：不是害羞，是语言系统当机；这解释了她后来为何用写信和送点子代替当面说话。
 
 > **原句 4:** "It wasn’t just the fact that he was in his late twenties—and not his fifties—that had taken Steffie by surprise. Nor was it the fact that he was strikingly handsome, although he was. What struck Steffie like a fist to the stomach was the instant and powerful attraction she felt for him."
