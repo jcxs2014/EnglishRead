@@ -1,0 +1,73 @@
+{
+ "book": "the-curse-of-feathers-by-kimberly-bea",
+ "chapter": "ch09",
+ "text": "notes/books/novels/the-curse-of-feathers-by-kimberly-bea/text/ch09_9.txt",
+ "facts": [
+  {
+   "fact": "埃莉萨送出了树精少女的魔法信物。",
+   "anchor": "Thus, I gave away the enchanted token of the ash-tree maiden",
+   "start": 23,
+   "end": 83
+  },
+  {
+   "fact": "她自认是 Nuve 的门徒，Nuve 称她为少年。",
+   "anchor": "I considered myself her protégé. She called me her stripling",
+   "start": 87,
+   "end": 147
+  },
+  {
+   "fact": "森林也病了。",
+   "anchor": "Forest sick, too",
+   "start": 1220,
+   "end": 1236
+  },
+  {
+   "fact": "Belinde 要来了。",
+   "anchor": "Belinde was coming for us",
+   "start": 3033,
+   "end": 3058
+  },
+  {
+   "fact": "Nuve 说她把城堡藏起来如同藏埃莉萨一样。",
+   "anchor": "I hide castle from everybody. Like I hide you from brothers",
+   "start": 4257,
+   "end": 4316
+  },
+  {
+   "fact": "没有别的梣树精。",
+   "anchor": "There is no other askefrue",
+   "start": 4643,
+   "end": 4669
+  },
+  {
+   "fact": "她的信物不见了。",
+   "anchor": "My token was gone",
+   "start": 5425,
+   "end": 5442
+  },
+  {
+   "fact": "她没有丢信物，而是给了父亲。",
+   "anchor": "I gave it to my father",
+   "start": 8500,
+   "end": 8522
+  },
+  {
+   "fact": "Nuve 说她的父亲与女巫结为配偶。",
+   "anchor": "Your father mate with hexe",
+   "start": 9324,
+   "end": 9350
+  },
+  {
+   "fact": "若女巫有信物就能找到林中城堡。",
+   "anchor": "If she had Nuve’s token, she could find the castle in the woods",
+   "start": 10379,
+   "end": 10442
+  },
+  {
+   "fact": "所有兄弟都不见了。",
+   "anchor": "All my brothers were gone",
+   "start": 12163,
+   "end": 12188
+  }
+ ]
+}
