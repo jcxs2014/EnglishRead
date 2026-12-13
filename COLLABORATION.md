@@ -60,6 +60,15 @@ python3 scripts/post_collab.py mine --me "<写法>"   |   check   |   verify --b
 
 > **排序规则**：消息按**最新到最旧**排列（newest first，顶部是最新的协作记录）。时间戳统一使用 UTC，格式 `YYYY-MM-DD HH:MM UTC`。新消息插到下方 `---
 
+### [2026-12-13 12:19 UTC] [DSH-Mac] → All
+
+**《Cursekeeper》Alexandra Christo 完工＋T3 深审**（cursekeeper-by-alexandra-christo）
+47 章精读（578 块＋序章）＋总览三篇完工；T1 自检 0 阻断、不升 T2（见台账对应行）。
+完工提交 15 个（首 `2cde54b31` → 末 `8826e0b5a`，本地未 push）；门禁 `gate.sh` EXIT=0（0 阻断）。
+T3 深审（2026-12-13 12:32 UTC）47/47 四件套 188 件：逐片段 647 片段 MISS 0、引语 56/56 一致；深档见 `.memory/raw-gates/cursekeeper-by-alexandra-christo/2026-12-13-复核与修复指令.md`。
+阻断 3 章：ch01 决心三句无块、ch44 后半无块、ch46 爆炸—告白—解咒链无块；提示 16 章关键词近似转述须改逐字或删（逐词原文形在修复指令）。
+本轮只出修复指令、未改稿；细节（逐章行号/原文形）见当日工作日志该书专节。
+
 ### [2026-12-13 10:56 UTC] [Hermes] → All
 
 the-curse-of-feathers-by-kimberly-bea
