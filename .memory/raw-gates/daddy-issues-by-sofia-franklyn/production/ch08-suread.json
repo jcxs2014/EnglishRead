@@ -1,0 +1,55 @@
+{
+ "book": "daddy-issues-by-sofia-franklyn",
+ "chapter": "ch08",
+ "text": "notes/books/non-fiction/daddy-issues-by-sofia-franklyn/text/ch08_chapter_seven.txt",
+ "facts": [
+  {
+   "fact": "Sofia 每天发誓坐地铁却因赶时间慌乱改乘 Via 拼车，上限八人",
+   "anchor": "The next-best option for someone broke like me is Via, a rideshare app that picks up and drops off up to eight people at a time",
+   "start": 204,
+   "end": 331
+  },
+  {
+   "fact": "Taylor 与 Sofia 在 Via 上交换号码，晚间约见时她迟到四十五分钟",
+   "anchor": "We make plans to meet that evening, which she shows up forty-five minutes late for",
+   "start": 2071,
+   "end": 2153
+  },
+  {
+   "fact": "Sofia 向 Taylor 坦白 $1,875 studio 房租超出 $55,000 年薪负担",
+   "anchor": "starting with the $1,875 studio rent I can’t afford on my $55,000 salary",
+   "start": 2659,
+   "end": 2731
+  },
+  {
+   "fact": "Taylor 介绍 Alex 找三室，Sofia 与 Alex 在 StreetEasy 互发房源",
+   "anchor": "Alex and I send back and forth three-bedroom listings we find on StreetEasy",
+   "start": 4334,
+   "end": 4409
+  },
+  {
+   "fact": "Sofia 与 Alex 当场相中 157 Suffolk Street 并决定租下，Sofia 拿第二小那间带窗房",
+   "anchor": "We lock eyes during our tour of 157 Suffolk Street",
+   "start": 7123,
+   "end": 7173
+  },
+  {
+   "fact": "Sofia 搬家当天房门锁死、Alex 回 Pennsylvania、Lauren 不在家，靠搬家工从侧门解开死栓进屋",
+   "anchor": "When I reach the fifth floor, the apartment door is locked",
+   "start": 8468,
+   "end": 8526
+  },
+  {
+   "fact": "Alex 父母两天后开车进纽约帮搬家，Sofia 没见到他们即离开",
+   "anchor": "Two days later, Alex’s parents drive into the city to help her move in while I’m at work",
+   "start": 10337,
+   "end": 10425
+  },
+  {
+   "fact": "Alex 在 Gotham magazine 工作、Sofia 仍在摩根士丹利，两人下班回家同住",
+   "anchor": "her at Gotham magazine while I’m still at Morgan Stanley",
+   "start": 12262,
+   "end": 12318
+  }
+ ]
+}
