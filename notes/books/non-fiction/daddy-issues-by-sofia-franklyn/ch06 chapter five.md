@@ -10,8 +10,8 @@ modified: "2026-12-13"
 - **出处**：Sofia Franklyn，*Daddy Issues: A Memoir*（Simon & Schuster，2026），Chapter Five
 - **作者**：Sofia Franklyn，播客 *Call Her Daddy* 的共同创办者与主持人之一
 - **章节定位**：Part I（Chapter One–Five）末章，书内标为 Chapter Five；承接前章高中与派对的失控脚本，进入毕业后失业、与 Jax 的放纵关系、Morgan Stanley 工作，再以暴力冲突与离乡收束
-- **字符数**：7,449（text/ 提取件，1363 词）
-- **选块**：1364 词按 chapter.sh 建议 3–5 块偏少，profile 基线为 5–10 块且本书既有章为 6–8 块，故取 8 块覆盖失业—关系—工作—暴力逃离全弧
+- **字符数**：7,287（text/ 提取件，1,363 词）
+- **选块**：1363 词按 chapter.sh 建议 3–5 块偏少，profile 基线为 5–10 块且本书既有章为 6–8 块，故取 8 块覆盖失业—关系—工作—暴力逃离全弧
 - **一句话主旨**：毕业落空的 Sofia 用一个四十岁放纵者的陪伴填补失业空虚，在获得体面工作后仍被格子间压制，直到暴力冲突爆发才靠妈妈的贷款订下单程票离开
 
 ## 论证结构
@@ -53,7 +53,7 @@ modified: "2026-12-13"
 
 **关键词**：Within an hour / wasn’t the intention / welcome distraction / I clock / conventionally attractive / twenty-three and he’s forty
 
-**为什么这样写**：这一段把向身体寻求慰藉的逻辑写得赤裸：不是被爱情吸引，也不是被计划推着走，失业与迷失直接兑换成性与酒。两个括号里的 great 与 not great 是叙述者事后加的批注，用清单口吻把欢愉和年龄差并排结算，17 岁的差距在最亲密的时刻被当场算清，读者还没看清这段关系，就已经看清了它的不对等。
+**为什么这样写**：这一段把向身体寻求慰藉的逻辑写得赤裸：不是被爱情吸引，也不是被计划推着走，失业与迷失直接兑换成性与酒。两个括号里的 great 与 not great 是叙述者当下的批注（清单式结算，原文无时点说明），用清单口吻把欢愉和年龄差并排结算，17 岁的年龄差距在最亲密的时刻被当场算清，读者还没看清这段关系，就已经看清了它的不对等。
 
 **句子结构**：首句是长流水句，Within an hour 给速度，which wasn’t the intention 先否认意图，but 后面用 lost 与 unemployed 两个短语给出真实原因，so 引出结论。次句 During the sex itself 给场景，I clock 带出编号清单 1 与 2，括号批注各跟一句。末句独立成段式收束，年龄数字短促落地，把清单的账算到底。
 
