@@ -31,26 +31,26 @@ modified: "2026-12-13"
 **关键词**：stepped forward、shifting wall、Do not、prove weakness、leaving my arm limp
 **为什么这样写**：To my left 先定方位，stepped forward 与 Both at once 把两人的上前写成同步动作，like a shifting wall 以墙作比收束；Do not 与 stilling them in place 一喊一停，把制止落在原地不动上；would only prove weakness 给出他不让干预的理由，So they watched instead 以 instead 转到旁观，sliced through 与 leaving my arm limp 把代价落在肩膀与手臂上。
 **读者视角提示**：先把因果听清：喊 Do not 是他的决定，prove weakness 是他给出的理由，arm limp 是 flame 命中的直接结果；本块没有写 Thalia 或 Oriel 对此的口头回应。
-> **原句 5:** "Cirro had forgotten who I was. He’d forgotten that I had once slipped into this very castle—this very room—with no magic at all and come so close to killing our father. Closer than anyone since Malev. He’d forgotten, amid all his showy magic, to read my mind."
-**中文理解**：Cirro had forgotten who 他是。他忘了他 once slipped into this very castle、this very room，是在 no magic at all 时，还 come so close to killing our father。还写比 Malev 以来任何人都要 Closer。他在 amid all his showy magic 里，忘了 to read my mind。
-**关键词**：had forgotten who I was、slipped into this very room、with no magic at all、come so close、since Malev
-**为什么这样写**：had forgotten who I was 先总括遗忘，this very castle 与 this very room 两次 very 把地点钉回当下房间；with no magic at all 与 come so close to killing our father 前后相接，把无魔潜入与接近成功并排，Closer than anyone since Malev 再以时间参照收紧；amid all his showy magic 与 to read my mind 的对照，把遗忘的动作落在没有读心上。
-**读者视角提示**：先把层级听清：had forgotten 是 Soren 对 Cirro 内心状态的叙述定性，他曾无魔潜入差点杀父是本块的过去陈述；本块没有写 Cirro 是否在心里意识到这段往事。
-> **原句 6:** "Cirro took a step closer to me and it was all I needed. I reached for his neck and pulled him forward to smash his head into the mirror behind us."
-**中文理解**：Cirro 向他 took a step closer，这正是 all I needed。他 reached for his neck、pulled him forward，把他的 head smash 进 behind us 的 mirror。
-**关键词**：step closer to me、pulled him forward、smash his head
-**为什么这样写**：took a step closer 与 all I needed 先把距离写成恰到好处的出手时机；reached for his neck 与 pulled him forward 两个动作把抓颈拉近写成连续过程，smash his head into the mirror 则把落点钉在镜面上。
-**读者视角提示**：先把动作听清：Cirro 靠近与 Soren 抓颈拉镜是本块的连续动作；本块没有写撞镜后的即时伤情，lack of magic 与以兄为盾留到下一块处理。
-> **原句 7:** "I grabbed my brother and the glass sliced through his cheeks, then his lip. His entire face shredded as I yanked his hair back and crushed his head into the glass again. And again. Cirro’s arm flailed behind his back, lunging out to swipe at me. I twisted easily to avoid it, the action like a dance as I pulled my brother’s undrawn sword from its hilt."
-**中文理解**：他 grabbed 住 brother，glass sliced through 他的 cheeks，再 sliced through 他的 lip。他的 entire face shredded，他 yanked 其头发往后，又 crushed 其 head into glass again。And again 独句重复。Cirro 的 arm 在身后 flailed，lunging out 向他 swipe。他 twisted easily 躲开，action like a dance，然后从 hilt 里 pulled 出 brother 的 undrawn sword。
-**关键词**：glass sliced through、entire face shredded、flailed behind his back、like a dance、undrawn sword
-**为什么这样写**：grabbed my brother 与 sliced through his cheeks、then his lip 把伤口推进写成部位依次；entire face shredded 后接 yanked 与 crushed 以及 And again 的重复，把连撞写成计数式重复；flailed 与 lunging out to swipe 写对方背后的反扑，twisted easily 与 like a dance 把闪避写轻，undrawn sword 点出剑尚未出鞘即被夺走。
-**读者视角提示**：先把动作听清：撞镜、反扑、闪避、夺剑依次发生，dance 是他对闪避动作的比喻；本块没有写这把剑此后刺向哪里，那留到下一块处理。
-> **原句 8:** "He neared, close enough that I could see every pinch in his brow. “You were never smart enough to expect anything you weren’t ordered to, Cirro.” My brother scowled, fire burning at his fingertips. Yet still he was too much of a fool to draw his sword. He relied only on magic, as so many of our siblings did."
+> **原句 5:** "He neared, close enough that I could see every pinch in his brow. “You were never smart enough to expect anything you weren’t ordered to, Cirro.” My brother scowled, fire burning at his fingertips. Yet still he was too much of a fool to draw his sword. He relied only on magic, as so many of our siblings did."
 **中文理解**：Cirro neared，近到能看见他 brow 上的 every pinch。他说你 never smart enough 去 expect 任何不是被 ordered 的东西，Cirro。brother scowled，指尖的 fire 还在 burning。可他 still 太 foolish 而没有 draw his sword。他 relied only on magic，就像 so many of our siblings 那样。
 **关键词**：every pinch in his brow、never smart enough、too much of a fool、draw his sword、relied only on magic
 **为什么这样写**：close enough that I could see 以可见距离起手，every pinch in his brow 把距离收在眉纹细节上；never smart enough to expect 与 weren’t ordered to 两层否定相接，把期待能力与服从命令写成同一句；scowled 与 fire burning at his fingertips 写表情与指尖火焰并存，Yet still he was too much of a fool 转折到没有抽剑，relied only on magic 给出省略长剑的原因。
 **读者视角提示**：先把评价层听清：never smart 与 too much of a fool 都是 Soren 对 Cirro 的叙述评价，relied only on magic 是他归纳的作战方式；本块没有写 Cirro 对这句评价的口头反驳。
+> **原句 6:** "Cirro had forgotten who I was. He’d forgotten that I had once slipped into this very castle—this very room—with no magic at all and come so close to killing our father. Closer than anyone since Malev. He’d forgotten, amid all his showy magic, to read my mind."
+**中文理解**：Cirro had forgotten who 他是。他忘了他 once slipped into this very castle、this very room，是在 no magic at all 时，还 come so close to killing our father。还写比 Malev 以来任何人都要 Closer。他在 amid all his showy magic 里，忘了 to read my mind。
+**关键词**：had forgotten who I was、slipped into this very room、with no magic at all、come so close、since Malev
+**为什么这样写**：had forgotten who I was 先总括遗忘，this very castle 与 this very room 两次 very 把地点钉回当下房间；with no magic at all 与 come so close to killing our father 前后相接，把无魔潜入与接近成功并排，Closer than anyone since Malev 再以时间参照收紧；amid all his showy magic 与 to read my mind 的对照，把遗忘的动作落在没有读心上。
+**读者视角提示**：先把层级听清：had forgotten 是 Soren 对 Cirro 内心状态的叙述定性，他曾无魔潜入差点杀父是本块的过去陈述；本块没有写 Cirro 是否在心里意识到这段往事。
+> **原句 7:** "Cirro took a step closer to me and it was all I needed. I reached for his neck and pulled him forward to smash his head into the mirror behind us."
+**中文理解**：Cirro 向他 took a step closer，这正是 all I needed。他 reached for his neck、pulled him forward，把他的 head smash 进 behind us 的 mirror。
+**关键词**：step closer to me、pulled him forward、smash his head
+**为什么这样写**：took a step closer 与 all I needed 先把距离写成恰到好处的出手时机；reached for his neck 与 pulled him forward 两个动作把抓颈拉近写成连续过程，smash his head into the mirror 则把落点钉在镜面上。
+**读者视角提示**：先把动作听清：Cirro 靠近与 Soren 抓颈拉镜是本块的连续动作；本块没有写撞镜后的即时伤情，lack of magic 与以兄为盾留到下一块处理。
+> **原句 8:** "I grabbed my brother and the glass sliced through his cheeks, then his lip. His entire face shredded as I yanked his hair back and crushed his head into the glass again. And again. Cirro’s arm flailed behind his back, lunging out to swipe at me. I twisted easily to avoid it, the action like a dance as I pulled my brother’s undrawn sword from its hilt."
+**中文理解**：他 grabbed 住 brother，glass sliced through 他的 cheeks，再 sliced through 他的 lip。他的 entire face shredded，他 yanked 其头发往后，又 crushed 其 head into glass again。And again 独句重复。Cirro 的 arm 在身后 flailed，lunging out 向他 swipe。他 twisted easily 躲开，action like a dance，然后从 hilt 里 pulled 出 brother 的 undrawn sword。
+**关键词**：glass sliced through、entire face shredded、flailed behind his back、like a dance、undrawn sword
+**为什么这样写**：grabbed my brother 与 sliced through his cheeks、then his lip 把伤口推进写成部位依次；entire face shredded 后接 yanked 与 crushed 以及 And again 的重复，把连撞写成计数式重复；flailed 与 lunging out to swipe 写对方背后的反扑，twisted easily 与 like a dance 把闪避写轻，undrawn sword 点出剑尚未出鞘即被夺走。
+**读者视角提示**：先把动作听清：撞镜、反扑、闪避、夺剑依次发生，dance 是他对闪避动作的比喻；本块没有写这把剑此后刺向哪里，那留到下一块处理。
 > **原句 9:** "I stabbed the blade straight into his back and out through his stomach. Cirro fell to his knees, his head dropping against the broken mirror. “Soren!” Thalia yelled. Her knife, iron-forged, flew toward me. I snatched it out of the air with a hiss, my flesh burning at the contact."
 **中文理解**：他把 blade stabbed straight into 他的 back，并 out through 他的 stomach。Cirro fell to his knees，head dropping against broken mirror。Thalia yelled Soren。她那把 iron-forged knife 向他 flew toward me。他 snatched it out of the air，发出 hiss，contact 处 flesh burning。
 **关键词**：stabbed the blade straight、out through his stomach、fell to his knees、iron-forged、flesh burning at the contact

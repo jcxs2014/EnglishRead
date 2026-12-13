@@ -49,56 +49,56 @@ modified: "2026-12-13"
 **为什么这样写**：`most loved to tell tales about`（最爱讲故事）先点破这类传闻的成因是人爱听，不是真发生。`like they were the ones who’d invented it`（像自己发明的）把传谣写成占有欲：故事传一遍就成自己的功绩。`dreamed doom`（做梦梦见的末日）四字收尾，恐惧的料是自己脑补的，脸上的强硬也是装的。
 **读者视角提示**：Thalia 的拆穿方式是拿自己的守夜经验当尺子——真有袭击她必知。这一块立住了她的职业权威，也立住了这座城白天没事、夜里靠传闻吓自己的样子。
 
-> **原句 7:** "I’d seen him all over Dorian Crow a few months back, but it had been a while. Evren tended to jump from one rendezvous to the next quicker than I could keep track."
+> **原句 6:** "I’d seen him all over Dorian Crow a few months back, but it had been a while. Evren tended to jump from one rendezvous to the next quicker than I could keep track."
 
 **中文理解**：她几个月前见过 Evren 满脑子都是 Dorian Crow，但那已经过去一阵了。Evren 总是从一段约会跳到下一段，快得她跟不上。
 **关键词**：Dorian Crow / rendezvous / keep track
 **为什么这样写**：`a few months back`（几个月前）先给旧情定时间，`but it had been a while`（但已经过去一阵）立刻收束，说明今晚他等的人不是 Dorian。`jump from one rendezvous to the next`（从一段约会跳到下一段）写 Evren 的感情是移动的，`quicker than I could keep track`（快过我能跟上）把 Thalia 写成旁观的记账人——她数不清，才有后面替他收拾残局的自认。
 **读者视角提示**：这里只交代 Evren 的换人速度，不交代今晚他在等谁。神秘人到底是谁，要等他那张发呆的脸和没碰的酒一起读才有味道。
 
-> **原句 8:** "It was Fae wine, I realized, and their drinks were always laced with something. Pure, unbridled feeling. Fae could extract any emotion from humans, placating us if need be, and along the way they’d figured out how to serve it all back in pretty little glasses."
+> **原句 7:** "It was Fae wine, I realized, and their drinks were always laced with something. Pure, unbridled feeling. Fae could extract any emotion from humans, placating us if need be, and along the way they’d figured out how to serve it all back in pretty little glasses."
 
 **中文理解**：她意识到这是 Fae 的酒，他们的饮料总掺着点什么。纯粹的、不受约束的感受。Fae 能从人类身上抽走任何情绪，需要时安抚我们，顺手学会把情绪装在漂亮小杯里端回来卖。
 **关键词**：Fae wine / extract / placating
 **为什么这样写**：`laced with something`（掺了点什么）先含糊，再用`extract any emotion`（抽走任何情绪）点破机制：Fae 不是给酒加味道，是给酒加人本身的感受。`placating us if need be`（需要时安抚我们）把这买卖写成双向生意——先从你身上拿，再哄着卖回给你。`pretty little glasses`（漂亮小杯）越精致，越显得这交易体面得可疑。
 **读者视角提示**：到这里 Thalia 已经上头：房间在转、头的旋律还在。这块酒的机制读懂了，后面她故意不扣好 locket 的那一笔才成立——她不是不知道危险，是今晚不想挡。
 
-> **原句 9:** "His face was only half illuminated by the flashing lights that cut over his cheeks like razors. He placed his drink down on the bar beside him and then disappeared."
+> **原句 8:** "His face was only half illuminated by the flashing lights that cut over his cheeks like razors. He placed his drink down on the bar beside him and then disappeared."
 
 **中文理解**：他的脸只被闪烁的灯照亮了一半，灯光像剃刀一样切过他的脸颊。他把酒杯放在旁边的吧台上，然后消失了。
 **关键词**：illuminated / cut like razors / disappeared
 **为什么这样写**：`only half illuminated`（只照亮一半）先给画面留一半黑，`like razors`（像剃刀）把灯光写成带刃的东西——照亮和割伤在同一动作里完成。`placed his drink down … and then disappeared`（放下酒杯然后消失）两步连得极快：一件日常动作紧跟一件不可能动作，越平静越显出这人来去不走寻常路。
 **读者视角提示**：消失不是离开，是位移。下一拍他已经在房间另一头——这一块只让读者先记住这张半明半暗的脸和他不合常理的走法，别急着认他是谁。
 
-> **原句 10:** "When he stopped in front of me, I bit down on my lip. His hair was a thick, dark black that swept in waves toward his ears, skin ashen like a dusk-bitten sky."
+> **原句 9:** "When he stopped in front of me, I bit down on my lip. His hair was a thick, dark black that swept in waves toward his ears, skin ashen like a dusk-bitten sky."
 
 **中文理解**：他停在她面前时，她咬住了嘴唇。他的头发浓密漆黑，波浪般扫向耳边，皮肤灰白得像黄昏咬过的天空。
 **关键词**：bit down on my lip / swept in waves / ashen
 **为什么这样写**：`bit down on my lip`（咬住嘴唇）是她身体先于语言的反应，紧张藏在嘴上。`swept in waves`（如波浪扫过）写发丝的走势是柔顺的，`skin ashen like a dusk-bitten sky`（皮肤灰白如被黄昏咬过的天）把肤色写成天光将暗未暗的残色——好看，但好看得不像活人该有的血色。
 **读者视角提示**：这一块是纯粹的外形特写，还没开口。把`ashen`和下一块的`void of color`连起来读，陌生男子的非人感是靠颜色一寸寸抽走堆出来的。
 
-> **原句 11:** "He was a statue and not a man, a shadow in all black. Even his hooded eyes were void of color, silver like the last breaths of moonlight. His lips curved into a tilted smile. Inhuman. He looked entirely inhuman."
+> **原句 10:** "He was a statue and not a man, a shadow in all black. Even his hooded eyes were void of color, silver like the last breaths of moonlight. His lips curved into a tilted smile. Inhuman. He looked entirely inhuman."
 
 **中文理解**：他像一尊雕像而不是一个人，一团全黑的影子。就连他半阖的双眼也没了颜色，银色像月光最后的几口气。他的嘴唇弯成一个歪斜的微笑。非人的。他看起来完全非人。
 **关键词**：statue / void of color / moonlight
 **为什么这样写**：`statue and not a man`（雕像而非男人）先把他从人类分类里摘出去，`a shadow in all black`（一身黑的影子）再补上材质感：他不是穿黑衣，是整个人就是影子本身。`void of color`（无色）落在眼睛上，`silver like the last breaths of moonlight`（银如月光最后的呼吸）把银色写成将熄的光——美丽，但美丽正在消散。
 **读者视角提示**：到这里她还没认出种族，只认出“不human（非人）”。下一拍`Fae`的判断才落地——外形铺垫够了，身份才收得住。
 
-> **原句 12:** "Eyeing him, I rose. I wanted to be on even footing for this little back-and-forth, but as I stood opposite, I realized he nearly towered over me. I wasn’t short, but I barely reached above his chest, my eyes parallel to his throat."
+> **原句 11:** "Eyeing him, I rose. I wanted to be on even footing for this little back-and-forth, but as I stood opposite, I realized he nearly towered over me. I wasn’t short, but I barely reached above his chest, my eyes parallel to his throat."
 
 **中文理解**：她盯着他站起来，想在这场你来我往里站到平等的位置，可一站到他对面才发现他几乎高出她一头。她不矮，却只够到他胸口上方，视线正对他的喉咙。
 **关键词**：even footing / towered over / parallel to his throat
 **为什么这样写**：`on even footing`（平等立足点）是她给自己定的目标，`nearly towered over me`（几乎罩住她）当场把目标打碎：体型差先于语言定输赢。`my eyes parallel to his throat`（视线与喉咙平行）这一笔最冷——她盯着的位置正好是她最想下手的位置，平视变瞄准，读者能同时读出对峙和杀意。
 **读者视角提示**：这一块解释了她后面为什么手一直摸向腰后的 dagger。她站不平，就只能在心里找补；真要动手，她的第一刀会切哪里，这句已经写好了。
 
-> **原句 13:** "They were hard to track and harder still to kill, only identifiable by the curse mark on their arms, but I’d hunted down five myself and killed two. The first catch was a requirement for a Scion to receive their Investiture and leave the Forge."
+> **原句 12:** "They were hard to track and harder still to kill, only identifiable by the curse mark on their arms, but I’d hunted down five myself and killed two. The first catch was a requirement for a Scion to receive their Investiture and leave the Forge."
 
 **中文理解**：Fallen 难追踪、更难杀，只能靠胳膊上的咒印辨认，但她亲手猎过五个、杀了两个。第一只猎物是 Scion 通过 Investiture 离开 Forge 的必要条件。
 **关键词**：curse mark / hunted down / Investiture
 **为什么这样写**：`harder still to kill`（更难杀）用递进先抬难度，再以`only identifiable by the curse mark`（只能靠咒印辨认）给出唯一的破法——猎人的眼睛只认印记，不认脸。`hunted down five myself and killed two`（亲手猎五杀二）数字落定时，下一句`requirement`（硬性要求）把成绩翻成制度：第一杀不是炫耀，是毕业证；多杀的两只才是她在母亲名号之外挣名字的部分。
 **读者视角提示**：这块是 Thalia 的履历表。记住“五个猎、两个杀”：陌生男子后面说能闻到她身上的血味，靠的就是这份履历——他不必问，她的战绩摆在身上。
 
-> **原句 14:** "He leaned in, voice hot on my neck. “So, what makes you better than us? What makes mortals such moral killers?” I had no answer for that. Because my King said so seemed a little childish. At my silence, I felt the satisfied breath of his smile. And then a sharp pain pierced my temple as an impossibly loud siren splintered through my mind. It was so sudden and violent that I stumbled backward, falling onto the sofa."
+> **原句 13:** "He leaned in, voice hot on my neck. “So, what makes you better than us? What makes mortals such moral killers?” I had no answer for that. Because my King said so seemed a little childish. At my silence, I felt the satisfied breath of his smile. And then a sharp pain pierced my temple as an impossibly loud siren splintered through my mind. It was so sudden and violent that I stumbled backward, falling onto the sofa."
 
 **中文理解**：他俯近身来，声音烫在她脖子上。“那你凭什么比我们高尚？什么让凡人成了道德杀手？”她答不上来，觉得“因为我的王说的”似乎有点幼稚。沉默里，她感到他微笑满足的呼吸。然后一阵尖痛刺穿太阳穴，像大得不可能的警笛在她脑子里炸开，她向后踉跄，摔回沙发上。
 **关键词**：moral killers / satisfied breath / splintered

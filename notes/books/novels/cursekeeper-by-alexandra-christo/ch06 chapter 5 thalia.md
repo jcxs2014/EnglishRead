@@ -28,19 +28,19 @@ modified: "2026-12-13"
 **为什么这样写**：`locket`（挂饰）被 `gripped tightly`（紧紧握住）和 `drenched`（浸透）连着写，物件的分量先到掌心；`spot`（那块地方）是空的，`sparkling floor`（发亮的地板）却在 King Alto 脚边亮着，他 robe 的 red velvet（红丝绒）蹭过地板，统治者的体面和 Thalia 手里的血证在同一帧对峙。
 **读者视角提示**：这一块把 Evren 的 locket 定为她的随身证物。后面她说 clutched it like a lifeline 时，先认的是掌心这枚挂饰，而不是国王的宣告。
 
-> **原句 3:** "It is a tragedy, what happened to the Library,” he said. Not to Evren, or to sixteen-year-old Tren who died with his insides strewn beside him, or to any of the Scions who were slaughtered where we now gathered. But to the Library."
-
-**中文理解**：“这是场 tragedy，落到 Library 头上了，”他说。不是对 Evren，不是说 sixteen-year-old Tren 内脏散在身旁而死，也不是说那些如今被 slaughtered 在我们聚集之地的 Scions。是对 Library。
-**关键词**：tragedy / slaughtered / strewn
-**为什么这样写**：`tragedy`（悲剧）被 King Alto 安在 Library 上，紧接着的 `Not to... But to...` 把 Evren、Tren 与 Scions 逐个排除；`slaughtered`（被屠杀）落在同一聚集地，`strewn`（散落）落在 Tren 身旁，死者的具体形态与国王抽象的悼词并排，刺眼处不在措辞，而在悼念对象错位。
-**读者视角提示**：读这一块时盯住被排除的名字。国王每排除一个死者，就多确认一次他的关切不在人身上，后文 Thalia 压住 rage 才有落点。
-
-> **原句 4:** "With Tomin still in the Healers’ Guild, there was no middleman to her order. No high-ranking Scions here left to be her envoy. I was the last Scion of the Library."
+> **原句 3:** "With Tomin still in the Healers’ Guild, there was no middleman to her order. No high-ranking Scions here left to be her envoy. I was the last Scion of the Library."
 
 **中文理解**：Tomin 还在 Healers’ Guild，于是她的命令没有 middleman 可以转达。这里也没有 high-ranking Scions 还能当她的 envoy 了。我是 Library 最后的 Scion。
 **关键词**：middleman / envoy / last Scion
 **为什么这样写**：`middleman`（中间传话人）缺位先把传令链条断开的后果说清，Tomin 的位置由不在场交代；`envoy`（使节、信使）一词落空后，`last Scion`（最后的 Scion）独立成句，继承关系不是荣誉，而是职责无处可转的硬事实。
 **读者视角提示**：记住 Minva 的命令只能直达 Thalia。后面她让 Thalia rise 时，每一声命令都找不到别人分担，这是被迫独当一面的原因。
+
+> **原句 4:** "It is a tragedy, what happened to the Library,” he said. Not to Evren, or to sixteen-year-old Tren who died with his insides strewn beside him, or to any of the Scions who were slaughtered where we now gathered. But to the Library."
+
+**中文理解**：“这是场 tragedy，落到 Library 头上了，”他说。不是对 Evren，不是说 sixteen-year-old Tren 内脏散在身旁而死，也不是说那些如今被 slaughtered 在我们聚集之地的 Scions。是对 Library。
+**关键词**：tragedy / slaughtered / strewn
+**为什么这样写**：`tragedy`（悲剧）被 King Alto 安在 Library 上，紧接着的 `Not to... But to...` 把 Evren、Tren 与 Scions 逐个排除；`slaughtered`（被屠杀）落在同一聚集地，`strewn`（散落）落在 Tren 身旁，死者的具体形态与国王抽象的悼词并排，刺眼处不在措辞，而在悼念对象错位。
+**读者视角提示**：读这一块时盯住被排除的名字。国王每排除一个死者，就多确认一次他的关切不在人身上，后文 Thalia 压住 rage 才有落点。
 
 > **原句 5:** "I told them it wasn’t a demon, but a Fallen, as they burned my skin with steaming water. As they polished and preened and dressed me up in a new uniform, whispering about how the King was coming."
 
