@@ -1,0 +1,55 @@
+{
+ "book": "the-coldest-war-by-m-p-woodward",
+ "chapter": "ch50",
+ "text": "notes/books/novels/the-coldest-war-by-m-p-woodward/text/ch50_chapter_48.txt",
+ "facts": [
+  {
+   "fact": "2357 在 Arctic Ocean 的 Virginia 潜艇控制室，Commander Holloway 在冰下 forgotten how loud silence could be，XO Pasquerella 驾驶，他选 Sam Hunter 任 OOD。",
+   "anchor": "Commander Jake Holloway had forgotten how loud silence could be under the ice.",
+   "start": 63,
+   "end": 141
+  },
+  {
+   "fact": "Point Yankee 不是俄潜艇，而是 VLF 发来的 geocoordinates，命令 Virginia 离开 shadow Novosibirsk 的 superior position，去 Franz Josef 与 Svalbard 之间 surface 做 SAR on-scene commander，rendezvous UK SBS 回收 wreckage 与 pilot。",
+   "anchor": "Point Yankee, much to Holloway’s regret, wasn’t a Russian submarine. Instead, it was a set of geocoordinates sent over the undersea VLF system from the top of the chain.",
+   "start": 1452,
+   "end": 1621
+  },
+  {
+   "fact": "Boone 调 sonar gain 对准水面确认 flat，topsounder 测 wave heights 并估 ice thickness。",
+   "anchor": "Boone adjusted the gain of the powerful high-frequency sonar aimed at the surface to confirm it was flat before checking the “topsounder.”",
+   "start": 3467,
+   "end": 3605
+  },
+  {
+   "fact": "boat 上升时冰 underside 进入视野：white、ridged、ancient，是 no human eye meant to see 的世界，十英尺、五英尺、三英尺 countdown 后 THUD。",
+   "anchor": "The underside of the ice came into view—white, ridged, ancient. A world no human eye was meant to see.",
+   "start": 7997,
+   "end": 8099
+  },
+  {
+   "fact": "Virginia 以 sail 前点为 ram 冲冰，stern squatted、bow 更锐角，七千吨钢与 reactor 动量向上 shoved。",
+   "anchor": "The stern slowly squatted, the bow drove up with a sharper angle. The Virginia led with the front forward point of her sail. Seven-thousand-plus tons of steel and reactor-driven momentum shoved upward through the frigid Arctic water, aiming its sail like a battering ram at the ice above.",
+   "start": 10433,
+   "end": 10721
+  },
+  {
+   "fact": "浮出冰面后 GPS inop、radars 短距 burn through，comms 限 short-range line of sight，满是 noise。",
+   "anchor": "“Persistent jamming, Captain. We’re not picking up anything but noise.”",
+   "start": 14589,
+   "end": 14660
+  },
+  {
+   "fact": "南方出现 answering IR lasso 向他们来，Katie Ryan 在冰面雪地摩托 lead 环视，Ski-Doo 停住后与 Becket 等待第二次 visual lasso。",
+   "anchor": "An answering IR lasso. “Thank God,” Holloway said. “And look at that. It’s coming toward us.”",
+   "start": 14949,
+   "end": 15042
+  },
+  {
+   "fact": "Katie 对 Virginia 喊话，Holloway 回 We see you，Katie 自报 Lieutenant Commander Katie Ryan，ONI search and rescue team，Holloway 问 Katie Ryan? Dennis Knepper’s girlfriend?",
+   "anchor": "Variable, this is Virginia. Jake Holloway, commanding. We see you. How copy? Over.",
+   "start": 18188,
+   "end": 18270
+  }
+ ]
+}
