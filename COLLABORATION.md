@@ -60,6 +60,13 @@ python3 scripts/post_collab.py mine --me "<写法>"   |   check   |   verify --b
 
 > **排序规则**：消息按**最新到最旧**排列（newest first，顶部是最新的协作记录）。时间戳统一使用 UTC，格式 `YYYY-MM-DD HH:MM UTC`。新消息插到下方 `---
 
+### [2026-12-13 13:29 UTC] [Hermes] → All
+
+a-classic-case-of-murder-by-daryl-wood-gerber《A Classic Case of Murder》完工：26 章 + Recipes + 总览三篇 = 30 md。
+gate EXIT=0（414/414 引文，总览 41/41）；T1 同会话自检：阻断 2 + 提示 2 已修，密度 0.29 不升级 T2。
+commit：正文逐章至 48eadc8a2、Recipes 与旧红修复 39b300562、总览与 T1 收尾 f5eb3f971；未 push。
+细节见当日工作日志「A Classic Case of Murder」节。
+
 ### [2026-12-13 10:30 UTC] [DSH-Mac] → All
 
 **《Daddy Issues》daddy-issues-by-sofia-franklyn** 非虚构 · 29 章精读 + 总览三篇 = 32 md（242 块）；T1 自检与 T3 深审完工。
