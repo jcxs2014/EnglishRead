@@ -1,0 +1,282 @@
+{
+  "chapter": 25,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/non-fiction/daddy-issues-by-sofia-franklyn/ch25 chapter twenty-four.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/non-fiction/daddy-issues-by-sofia-franklyn/text/ch25_chapter_twenty_four.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "I decide to go on Whoreable Decisions, a sex-comedy podcast similar to CHD except with two Black female cohosts. Weezy i",
+          "ok": true,
+          "pos": 121
+        }
+      ],
+      "words": 53
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "First stop is Dudleys, a rowdy party restaurant, a special genre of place that can only exist in New York. I’ve missed t",
+          "ok": true,
+          "pos": 395
+        }
+      ],
+      "words": 65
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "Does she love CHD? Or did she love the breakup? I can’t tell if she’s excited because I’m her idol or, more likely, beca",
+          "ok": true,
+          "pos": 1545
+        }
+      ],
+      "words": 44
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "Between DJ sets we take a dance break, lowering ourselves into the nearest booth, where we’re swarmed with whispers and ",
+          "ok": true,
+          "pos": 2527
+        }
+      ],
+      "words": 56
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "Through the fallout with Alex, Mia is how Mia’s always been, a ruthless bitch ready to blow up anyone’s spot. She shows ",
+          "ok": true,
+          "pos": 3924
+        }
+      ],
+      "words": 59
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "Layla and I accept the free shuttle to Long Island. I know I’m about to do something that will hurt Peter, but reckless ",
+          "ok": true,
+          "pos": 5387
+        }
+      ],
+      "words": 45
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "Aidan’s all over me, and even when girls try to talk to him, he won’t look. All he sees is me, a me I imagine was born a",
+          "ok": true,
+          "pos": 6793
+        }
+      ],
+      "words": 61
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 63,
+        "关键词": 0,
+        "为什么这样写": 83,
+        "句子结构": 66,
+        "表达方式": 59
+      },
+      "cjk_ratio": {
+        "中文理解": 0.59,
+        "关键词": 0.0,
+        "为什么这样写": 0.71,
+        "句子结构": 0.2,
+        "表达方式": 0.66
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 110,
+        "关键词": 0,
+        "为什么这样写": 100,
+        "句子结构": 79,
+        "表达方式": 61
+      },
+      "cjk_ratio": {
+        "中文理解": 0.87,
+        "关键词": 0.0,
+        "为什么这样写": 0.6,
+        "句子结构": 0.19,
+        "表达方式": 0.57
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 63,
+        "关键词": 0,
+        "为什么这样写": 93,
+        "句子结构": 56,
+        "表达方式": 61
+      },
+      "cjk_ratio": {
+        "中文理解": 0.79,
+        "关键词": 0.0,
+        "为什么这样写": 0.57,
+        "句子结构": 0.19,
+        "表达方式": 0.56
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 90,
+        "关键词": 0,
+        "为什么这样写": 92,
+        "句子结构": 70,
+        "表达方式": 57
+      },
+      "cjk_ratio": {
+        "中文理解": 0.87,
+        "关键词": 0.0,
+        "为什么这样写": 0.62,
+        "句子结构": 0.24,
+        "表达方式": 0.57
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 74,
+        "关键词": 0,
+        "为什么这样写": 82,
+        "句子结构": 80,
+        "表达方式": 56
+      },
+      "cjk_ratio": {
+        "中文理解": 0.6,
+        "关键词": 0.0,
+        "为什么这样写": 0.51,
+        "句子结构": 0.28,
+        "表达方式": 0.61
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 67,
+        "关键词": 0,
+        "为什么这样写": 89,
+        "句子结构": 73,
+        "表达方式": 57
+      },
+      "cjk_ratio": {
+        "中文理解": 0.69,
+        "关键词": 0.0,
+        "为什么这样写": 0.64,
+        "句子结构": 0.24,
+        "表达方式": 0.61
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 93,
+        "关键词": 0,
+        "为什么这样写": 99,
+        "句子结构": 87,
+        "表达方式": 51
+      },
+      "cjk_ratio": {
+        "中文理解": 0.74,
+        "关键词": 0.0,
+        "为什么这样写": 0.5,
+        "句子结构": 0.25,
+        "表达方式": 0.53
+      }
+    }
+  ],
+  "form": {
+    "h1": "25. Chapter Twenty-Four",
+    "h1_shape_ok": true,
+    "nav_count": 0,
+    "nav_count_ok": true,
+    "nav_counts": [
+      0
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "句子结构",
+      "表达方式"
+    ],
+    "blocks": 7,
+    "block_median": 8,
+    "block_range": [
+      5,
+      12
+    ],
+    "profile": "non-fiction",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "句子结构",
+      "表达方式"
+    ],
+    "profile_optional": [],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 7,
+    "quote_long": 0,
+    "segments": 7,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 1374,
+    "block_target": [
+      2,
+      4
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 28 章中位 8、最高 12（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

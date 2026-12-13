@@ -1,0 +1,56 @@
+{
+ "chapter": "ch25",
+ "source": "notes/books/non-fiction/daddy-issues-by-sofia-franklyn/text/ch25_chapter_twenty_four.txt",
+ "method": "R1 只读 text/ 素读（两版子代理稿合并定版：以 suread-25-27b 版锚点/顺序为底，纳入旧版经原文核对的细节，主会话程序化复核 anchor 区间）",
+ "facts": [
+  {
+   "fact": "Sofia（朋友）在COVID限制放松后回纽约住了几天，正好赶上朋友Mia的生日派对。",
+   "anchor": "I spend a few days back in New York when COVID regulations relax, just in time for Mia",
+   "start": 25,
+   "end": 111
+  },
+  {
+   "fact": "Sofia决定登上播客《Whoreable Decisions》，该节目与CHD类似，但由两名黑人女性联合主持。",
+   "anchor": "I decide to go on Whoreable Decisions, a sex-comedy podcast similar to CHD except with two Black female cohosts.",
+   "start": 132,
+   "end": 244
+  },
+  {
+   "fact": "餐厅服务员免费送了三轮饮料，并在众人吃完食物后拒绝收Sofia的卡。",
+   "anchor": "Our waiter comps three rounds of drinks, and starts to drop off shots when we finish our food.",
+   "start": 774,
+   "end": 868
+  },
+  {
+   "fact": "一名穿紧身电光蓝连衣裙和Vans的褐发女孩把饮料倒在Sofia背上，并竖中指，另一只手还拿着空杯子，随后一群女孩跟着竖中指。",
+   "anchor": "until I feel a drink rush down my back. I whip around to see a brunette girl in a tight electric-blue dress and Vans giving me the middle finger, empty glass in her other hand.",
+   "start": 2712,
+   "end": 2888
+  },
+  {
+   "fact": "Sofia的朋友Mia在公开Instagram快拍中宣称她从未喜欢Alex，并长文指责Alex对Sofia阴损而占有欲强。",
+   "anchor": "posting on her public Instagram story that she NEVER LIKED THAT BITCH",
+   "start": 4170,
+   "end": 4239
+  },
+  {
+   "fact": "Aidan第一个回复Sofia发给纽约男性的群发短信，提出派车接她到他家；Sofia和Layla接受了去长岛的免费接送。",
+   "anchor": "I turn him down at least five times verbally, and even more physically",
+   "start": 4736,
+   "end": 4806
+  },
+  {
+   "fact": "Sofia和Layla在Aidan位于长岛家中的童年卧室地板上吸毒五个小时，躲避着他母亲。",
+   "anchor": "We spend the next five hours railing lines on the floor of Aidan",
+   "start": 5737,
+   "end": 5801
+  },
+  {
+   "fact": "狂欢进行到第48小时时，Aidan为Sofia一行在Soho Grand订了房间。",
+   "anchor": "He books us a room at the Soho Grand.",
+   "start": 6200,
+   "end": 6237
+  }
+ ],
+ "check": "anchor[start:end]==anchor 逐条通过"
+}
