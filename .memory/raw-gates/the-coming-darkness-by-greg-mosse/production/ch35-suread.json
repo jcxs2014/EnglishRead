@@ -1,0 +1,55 @@
+{
+ "book": "the-coming-darkness-by-greg-mosse",
+ "chapter": "ch35",
+ "text": "notes/books/novels/the-coming-darkness-by-greg-mosse/text/ch35_35.txt",
+ "facts": [
+  {
+   "fact": "月亮几乎正悬在头顶上方，月光与火焰照亮了残破的中庭。",
+   "anchor": "The moon was almost directly overhead.",
+   "start": 20,
+   "end": 58
+  },
+  {
+   "fact": "Alex看见阳台上的枪手惊讶转身面对下方半蹲的身影，这正是他的机会。",
+   "anchor": "Alex saw the shooter on the balcony turn in surprise to face the crouching figure.",
+   "start": 137,
+   "end": 219
+  },
+  {
+   "fact": "Alex开了四枪分成两组双击，前两发打碎了阳台枪手的头部。",
+   "anchor": "Alex fired four shots, two double-taps. The first two took apart the shooter’s head.",
+   "start": 243,
+   "end": 327
+  },
+  {
+   "fact": "Alex以为一发子弹擦中另一名男子的手臂，该男子武器脱手掉落穿过栏杆坠入中庭残骸。",
+   "anchor": "Alex thought one of the shots caught the man’s arm. In any case, his weapon fell from his hands and clattered through the balustrade, down into the wreckage of the atrium.",
+   "start": 457,
+   "end": 628
+  },
+  {
+   "fact": "Alex立刻意识到自己犯了错误，却不知道自己为何知道。",
+   "anchor": "Instantly, Alex knew – without knowing how he knew – that he had made a mistake.",
+   "start": 631,
+   "end": 711
+  },
+  {
+   "fact": "他收回注意力专注于下一项任务，朝着安全屋的门靠拢。",
+   "anchor": "He refocused on his next task, edging forward towards the safe room door",
+   "start": 803,
+   "end": 875
+  },
+  {
+   "fact": "Alex报出了三词代码，原文随后给出这三个词。",
+   "anchor": "Alex gave the three-word code.",
+   "start": 1021,
+   "end": 1051
+  },
+  {
+   "fact": "总理把加固的门拉得更开，认出他后碰了碰他胸前的随身摄像头并要求他丢掉它。",
+   "anchor": "The prime minister pulled the reinforced door wider.",
+   "start": 1086,
+   "end": 1138
+  }
+ ]
+}

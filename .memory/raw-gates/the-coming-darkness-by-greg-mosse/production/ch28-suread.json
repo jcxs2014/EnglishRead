@@ -1,0 +1,37 @@
+{
+ "book": "the-coming-darkness-by-greg-mosse",
+ "chapter": "ch28",
+ "text": "notes/books/novels/the-coming-darkness-by-greg-mosse/text/ch28_28.txt",
+ "facts": [
+  {
+   "fact": "即使在蜂窝墙内，Mourad感到安全屋震动，钢筋门紧闭，尘云从门底裂缝挤入落在雪松地板上。",
+   "anchor": "Even inside the cellular walls and ceiling, Prime Minister Mourad felt the safe room shake. The reinforced door stayed shut, but a cloud of dust was forced through the crack at the bottom and settled on the polished cedarwood floorboards.",
+   "start": 20,
+   "end": 258
+  },
+  {
+   "fact": "Mourad走到角落控制台，四块连内部摄像头的屏幕全死了。",
+   "anchor": "Mourad walked to a console in the corner of the room. It had four screens connected to internal cameras. She needed to know what was going on outside but all four were dead.",
+   "start": 261,
+   "end": 434
+  },
+  {
+   "fact": "门左侧头高处钢框照片是她首次当选纪念，22岁模样；相框左铰链打开后墙里有猫眼。",
+   "anchor": "She crossed the room, past the corpse of the staff officer slumped in the blood-stained chair. To the left of the door, at head height, was a small photographic print in",
+   "start": 437,
+   "end": 606
+  },
+  {
+   "fact": "她贴宽角镜头看大厅，视野被模糊障碍遮住，能认出外面有火在烧。",
+   "anchor": "She put her eye to the wide-angle lens, expecting to see the whole atrium lobby, but her field of view was obscured by some indistinct obstruction. Beyond it, she could make out that a fire was raging.",
+   "start": 866,
+   "end": 1067
+  },
+  {
+   "fact": "她 hurried回 desk拿起连门卫指挥所的有线电话。",
+   "anchor": "She hurried back to her desk, and picked up the hard-wired telephone connecting her to the command post at the gatehouse.",
+   "start": 1070,
+   "end": 1191
+  }
+ ]
+}

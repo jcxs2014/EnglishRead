@@ -1,0 +1,55 @@
+{
+ "book": "the-coming-darkness-by-greg-mosse",
+ "chapter": "ch23",
+ "text": "notes/books/novels/the-coming-darkness-by-greg-mosse/text/ch23_23.txt",
+ "facts": [
+  {
+   "fact": "Amaury听见起义轻武器攻击议会大院时电视信号正好中断。",
+   "anchor": "Amaury heard the insurrection’s small-arms attacks on the parliamentary compound just as the TV signal failed.",
+   "start": 20,
+   "end": 130
+  },
+  {
+   "fact": "Weasel蹲保险箱转密码盘开门，右拇指按安全垫启动笨手机，屏幕绿光却无信号。",
+   "anchor": "Weasel crouched down in front of the safe and spun the dial back and forth. After a moment, the door swung open. He picked up the phone and pressed his right thumb to the",
+   "start": 610,
+   "end": 780
+  },
+  {
+   "fact": "Amaury鞋舌藏几厘米见方定位器，网络断了没法定位通话对方。",
+   "anchor": "Shame, thought Amaury, relaxing. He had a cute piece of kit concealed in the tongue of one of his shoes – a few centimetres square and little thicker than a cre",
+   "start": 909,
+   "end": 1069
+  },
+  {
+   "fact": "Weasel决定出去从鼠洞爬出去杀进议会大楼杀了她。",
+   "anchor": "‘We go out,’ decided Weasel. ‘We climb out of this hole where we hide like rats, and we fight our way into the parliament building. And we kill her.’",
+   "start": 1244,
+   "end": 1393
+  },
+  {
+   "fact": "地下室灯灭，无窗房间陷入黑暗。",
+   "anchor": "At that moment, the lights in the basement went out, plunging the windowless room into darkness.",
+   "start": 1857,
+   "end": 1953
+  },
+  {
+   "fact": "地面层园丁餐具仓促遗弃，200米外俄制Sprut系列轻型坦克向周界爬行。",
+   "anchor": "They groped their way upstairs. On the ground floor, they found the gardeners’ dirty cutlery and plates on a communal table that appeared to have been rapidly abandoned.",
+   "start": 2150,
+   "end": 2319
+  },
+  {
+   "fact": "Amaury说安全屋太坚固，迫击炮直击也攻不破。",
+   "anchor": "Amaury gave him a level look. ‘The safe room will be too strong for mortar attack, even if we make a direct hit.’",
+   "start": 3002,
+   "end": 3115
+  },
+  {
+   "fact": "Amaury主张最佳时机是撤离队把她带出安全屋、无保护时下手。",
+   "anchor": "‘No.’ Amaury’s tone was steady. ‘The best moment is when they try to get her out of the building. When she leaves the safe room and is unprotected, that will be our chance.’",
+   "start": 3420,
+   "end": 3593
+  }
+ ]
+}

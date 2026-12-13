@@ -1,0 +1,55 @@
+{
+ "book": "the-coming-darkness-by-greg-mosse",
+ "chapter": "ch44",
+ "text": "notes/books/novels/the-coming-darkness-by-greg-mosse/text/ch44_44.txt",
+ "facts": [
+  {
+   "fact": "Alex沿河右岸慢跑回家，经过船闸上方小屋的守卫，沿石阶下到水边，在宵禁开始时抵达住船。",
+   "anchor": "Alex jogged back home, running along the right bank of the river",
+   "start": 20,
+   "end": 84
+  },
+  {
+   "fact": "Alex在全息屏上搜索缩写UDSMC，想弄清手指纹身的含义。",
+   "anchor": "Open quotes, U D S M C, close quotes",
+   "start": 1291,
+   "end": 1327
+  },
+  {
+   "fact": "Alex原以为会搜出一堆帮派指代、这最可能解释手指纹身，改搜葡萄牙语结果仍无所得。",
+   "anchor": "He’d expected to turn up a stack of gang references. Surely that was the most likely explanation for the finger tattoos? He tried the search again, specifying Portuguese results.",
+   "start": 1632,
+   "end": 1810
+  },
+  {
+   "fact": "Alex不确定Luís是否在桥上喊过口号、政治归属能否定其重要性，也不确定河巡是否在等着打捞他的遗体。",
+   "anchor": "Was he certain that Luís had been shouting a slogan on the bridge? A political affiliation would help to identify his importance. And was the river patrol there for a reason, waiting to retrieve his body?",
+   "start": 1906,
+   "end": 2110
+  },
+  {
+   "fact": "Alex梦见自己坠入冰下，被冰冷黑暗吞没，永远无人相伴地冻在那里。",
+   "anchor": "he would remain there for ever in the frigid darkness, friendless and frozen",
+   "start": 4460,
+   "end": 4536
+  },
+  {
+   "fact": "深夜爬上船体的人摘下深色面罩，是Mariam。",
+   "anchor": "Mariam pulled the dark balaclava from her head",
+   "start": 6759,
+   "end": 6805
+  },
+  {
+   "fact": "Alex说若不照Poiret的要求做，母亲得不到最好的治疗，还可能因未申报病情被起诉。",
+   "anchor": "because if I don’t do what Poiret asks my mother won’t get the best possible treatment and may even be prosecuted for non-notification of illness",
+   "start": 7737,
+   "end": 7882
+  },
+  {
+   "fact": "两人交换信息：他讲了Luís投河、被打捞与蒙马特住所，调查当天两点开场；她讲了教堂里的Tabula Rasa演讲者和老人分享的两个视频。",
+   "anchor": "She told him about the Tabula Rasa speaker in the church, the two videos the old man had shared with her",
+   "start": 10469,
+   "end": 10573
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "book": "the-coming-darkness-by-greg-mosse",
+ "chapter": "ch46",
+ "text": "notes/books/novels/the-coming-darkness-by-greg-mosse/text/ch46_46.txt",
+ "facts": [
+  {
+   "fact": "Alex赶到蒙马特时发现遗体已被移走、母亲死在血浸床垫上",
+   "anchor": "But he arrived to find Luís’s body gone and his mother dead, lying on a blood-soaked mattress in the little bedroom above the parlour.",
+   "start": 176,
+   "end": 310
+  },
+  {
+   "fact": "面包房女人称母亲用湿脏的代金券换了三瓶酒且不找零",
+   "anchor": "‘No, three bottles for dirty voucher and no change.’",
+   "start": 1680,
+   "end": 1732
+  },
+  {
+   "fact": "女人称她的摄像头只有直播中继、没有录像可调取",
+   "anchor": "‘No recordings. Live camera relay,’ she said.",
+   "start": 2211,
+   "end": 2256
+  },
+  {
+   "fact": "女人看见两个男人乘黑色运尸车来过，一个年轻高胖、一个年老矮瘦",
+   "anchor": "‘Two men, young one tall and fat, old one and short and thin. In black car, one car for dead bodies.’",
+   "start": 2350,
+   "end": 2451
+  },
+  {
+   "fact": "回到小屋门口，十几枝百合被踩碎，旁有一只带血痕的面具",
+   "anchor": "A dozen lilies lay crushed on the step next to a mask with what he thought was blood on it",
+   "start": 3527,
+   "end": 3617
+  },
+  {
+   "fact": "卧室地上有她买的三瓶酒，两瓶已空、第三瓶未开封",
+   "anchor": "The three wine bottles the boulangère had sold her were on the floor. Two were empty but the third hadn’t been needed and remained unopened.",
+   "start": 4067,
+   "end": 4207
+  },
+  {
+   "fact": "母亲双腕被依次割开，念珠垂在死去的手指间",
+   "anchor": "She’d slashed both wrists, one after the other. The rosary trailed from her dead fingers.",
+   "start": 4351,
+   "end": 4440
+  },
+  {
+   "fact": "Alex向监控控制中心请求算法识别灵车并追踪其离开该区域的路线",
+   "anchor": "a request to Camera Control for the algorithm to identify the hearse and track it away from the area",
+   "start": 4996,
+   "end": 5096
+  }
+ ]
+}

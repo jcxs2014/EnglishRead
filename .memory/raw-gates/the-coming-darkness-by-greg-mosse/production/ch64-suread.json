@@ -1,0 +1,55 @@
+{
+ "book": "the-coming-darkness-by-greg-mosse",
+ "chapter": "ch64",
+ "text": "notes/books/novels/the-coming-darkness-by-greg-mosse/text/ch64_64.txt",
+ "facts": [
+  {
+   "fact": "Alex次日醒晚后想起Poiret安全官的来访，致电Rothschild Institute诊所。",
+   "anchor": "Remembering the visit of Poiret’s security officer, he called the clinic at the Rothschild Institute.",
+   "start": 110,
+   "end": 211
+  },
+  {
+   "fact": "他判断自己处于监视之下，经电子方式所做所说都可能被截获，Mariam最近的消息也不像出自她本人。",
+   "anchor": "Anything he did or said through electronic means could be intercepted.",
+   "start": 1014,
+   "end": 1084
+  },
+  {
+   "fact": "Labeur说Gloria已插管，不能进食。",
+   "anchor": "‘She’s intubated. She can’t eat.’",
+   "start": 1984,
+   "end": 2017
+  },
+  {
+   "fact": "Labeur说有效治疗需要从遗传层面理解病情，Alex由此找到一直寻找的关联。",
+   "anchor": "‘A truly effective treatment will require understanding at the genetic level.’",
+   "start": 3033,
+   "end": 3111
+  },
+  {
+   "fact": "Alex推断有人利用他从实验室窃得的信息合成新型病原体，出于他尚不完全理解的原因故意感染了他的母亲。",
+   "anchor": "Surely someone had used the information he’d stolen from the lab to synthesise a novel pathogen",
+   "start": 3465,
+   "end": 3560
+  },
+  {
+   "fact": "Alex推断同一病原体也可能对付Fayard，Fayard表现出相同症状但程度较轻，因为他此前感染正在接受治疗。",
+   "anchor": "He displayed the same symptoms of compromised breathing, nausea and sensitivity to light",
+   "start": 3771,
+   "end": 3859
+  },
+  {
+   "fact": "Alex说他认为病原体源自GFU实验室，并问医生它是否可能被用来感染公共供水。",
+   "anchor": "do you think it could be used to infect a public water supply?",
+   "start": 4948,
+   "end": 5010
+  },
+  {
+   "fact": "Alex借医生平板给Paul Sanchez署名Lamarque发讯：无论如何不要离开BA 117，准备Falcon。",
+   "anchor": "Whatever happens, do not leave BA 117. Prepare the Falcon. Lamarque.",
+   "start": 5563,
+   "end": 5631
+  }
+ ]
+}

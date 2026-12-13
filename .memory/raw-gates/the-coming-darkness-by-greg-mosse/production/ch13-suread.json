@@ -1,0 +1,55 @@
+{
+ "book": "the-coming-darkness-by-greg-mosse",
+ "chapter": "ch13",
+ "text": "notes/books/novels/the-coming-darkness-by-greg-mosse/text/ch13_13.txt",
+ "facts": [
+  {
+   "fact": "Alex提前到外务部总部，在地下一层楼的隔音工位写完塞浦路斯Kofinou之行报告，并回想Philippou区分目的性恐怖与虚无暴力",
+   "anchor": "finish his report on the Kofinou trip",
+   "start": 357,
+   "end": 394
+  },
+  {
+   "fact": "电子记录称当地警察提出第三名参与者利用两名学生并唆使他们制送炸弹，证据是两人都死了以及小巷尽头剪开的围栏",
+   "anchor": "a local police officer had floated the idea of a third participant",
+   "start": 671,
+   "end": 737
+  },
+  {
+   "fact": "Alex核查事件顺序，发现尸体从犯罪现场到停尸车、验尸、私人存放再签出处置，签名是Charles de Gaulle，尸体已被处置以掩盖某事",
+   "anchor": "He checked the sequence of events",
+   "start": 1401,
+   "end": 1434
+  },
+  {
+   "fact": "Poiret在简报中说Cyrenia是新国家，当下有古老根基但地位脆弱，源于混乱又可能滑回混乱，新病原体使Cyrene City医院挤满人",
+   "anchor": "Cyrenia is a new nation with profound classical-era roots",
+   "start": 3615,
+   "end": 3672
+  },
+  {
+   "fact": "Chambon回答总统委员会不同于传统顾问机构，因为他们自己作行政决定，实际上就是总统",
+   "anchor": "They take executive decisions themselves",
+   "start": 7576,
+   "end": 7616
+  },
+  {
+   "fact": "Poiret说总统委员会的表面权威是危险虚构，除Mourad魅力外真权力在军方两位将军Al-Fathi与Bader手中",
+   "anchor": "The supposed authority of the presidential council is a dangerous fiction",
+   "start": 7979,
+   "end": 8052
+  },
+  {
+   "fact": "Alex当众追问是否要派外务部到外国主权土地介入，Poiret只说尚未收到正式请求、会随时待命",
+   "anchor": "you intend to ask the DGES to step in on sovereign foreign soil?",
+   "start": 9246,
+   "end": 9310
+  },
+  {
+   "fact": "Poiret在车内谈Alex母亲是信徒、未求医便活动，并提罗斯柴尔德研究所实验治疗可帮助Gloria，最后说这不是她想要而是Alex的过去回来纠缠他",
+   "anchor": "Are you aware of the Rothschild Institute?",
+   "start": 14851,
+   "end": 14893
+  }
+ ]
+}

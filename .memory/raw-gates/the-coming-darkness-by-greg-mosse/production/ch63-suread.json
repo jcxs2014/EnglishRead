@@ -1,0 +1,55 @@
+{
+ "book": "the-coming-darkness-by-greg-mosse",
+ "chapter": "ch63",
+ "text": "notes/books/novels/the-coming-darkness-by-greg-mosse/text/ch63_63.txt",
+ "facts": [
+  {
+   "fact": "红点从Boulevard Henri IV的六层townhouse一路到Church of Saint Helen后熄灭，表明指挥者Nelinha Costa已死，他在巴黎地图上全程看着。",
+   "anchor": "Then the dot had blinked out, indicating that Nelinha Costa was dead.",
+   "start": 602,
+   "end": 671
+  },
+  {
+   "fact": "他注意到Mariam Jordane两天几乎没用个人登录并记下此事，想到她常用老人私人住所里Sabie完全无法访问的那台终端。",
+   "anchor": "He was interested – even surprised – to see that Mariam Jordane had barely used her personal login for a couple of days.",
+   "start": 682,
+   "end": 802
+  },
+  {
+   "fact": "Sabie已向控制Calais供水的夫妇施压并送达后续最后通牒，为保住剩下孩子他们会照做任何事。",
+   "anchor": "To protect their remaining child, they would do anything they were told.",
+   "start": 3130,
+   "end": 3202
+  },
+  {
+   "fact": "Bader的参谋把新型病原引入Cyrene City边缘难民营并助推暴动，Nelinha Costa感染了Lamarque的母亲，他又感染了Fayard。",
+   "anchor": "Nelinha Costa had infected Lamarque’s mother. He had infected Fayard.",
+   "start": 6618,
+   "end": 6687
+  },
+  {
+   "fact": "Al-Jaghar的火箭发射将把十万块高速金属送入通信卫星星座，引发连锁破坏并形成封住地球的碎片场。",
+   "anchor": "sending 100,000 fast-moving pieces of metal into the midst of the constellations of communications satellites",
+   "start": 7018,
+   "end": 7127
+  },
+  {
+   "fact": "加密USB是后门，Sabie借此接管Lamarque的全部生活连拇指纹在内，并撤销其访问Gloria Lamarque云存储的权限、自建一套假feed让他以为仍与外界相连。",
+   "anchor": "It was the encrypted USB stick that had provided a back door through which Sabie had taken possession of Lamarque’s whole life, even including his thumbprint.",
+   "start": 8428,
+   "end": 8586
+  },
+  {
+   "fact": "被截获的Calais勒索消息显示对方儿子已被杀作警告、女儿若不放陌生人进供水系统将被带走，Sabie的特工mortuary attendant正在准备，病原首波约感染法国北部120万人、六个月或扩至2500万、死亡率可能高达三分之二。",
+   "anchor": "Within six months it would propagate to a likely 25 million.",
+   "start": 10986,
+   "end": 11046
+  },
+  {
+   "fact": "Latifah Bader回复最早约二十四小时稍多，Sabie据此把发动时刻定在八月四日清晨这个2020年贝鲁特爆炸的纪念日。",
+   "anchor": "Twenty-four hours, perhaps a little more.",
+   "start": 12452,
+   "end": 12493
+  }
+ ]
+}

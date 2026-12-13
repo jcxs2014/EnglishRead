@@ -1,0 +1,55 @@
+{
+ "book": "the-coming-darkness-by-greg-mosse",
+ "chapter": "ch36",
+ "text": "notes/books/novels/the-coming-darkness-by-greg-mosse/text/ch36_36.txt",
+ "facts": [
+  {
+   "fact": "二十五分钟后两人登上运输机，距Alex为跳伞醒来才四十分钟。",
+   "anchor": "Twenty-five minutes later, they were both on board the transport plane. Only forty minutes had passed since Alex had woken for the drop.",
+   "start": 20,
+   "end": 156
+  },
+  {
+   "fact": "医护警告Amaury失血多已被镇静，Alex轻碰其脸颊，他未醒转头。",
+   "anchor": "‘Careful,’ warned the medic. ‘He’s lost a lot of blood. He’s sedated.’ Alex reached out, putting a gentle hand on the man’s cheek. Without waking, Amaury turned his head – square features, dark brows, low forehead.",
+   "start": 352,
+   "end": 568
+  },
+  {
+   "fact": "Alex问伤多重，医护看向Amaury右前臂垫布绷带（本该是手的位置）反问这不明吗。",
+   "anchor": "‘How bad is it?’ Alex asked. The medic glanced at the padded bandaging round Amaury’s right forearm, where his hand should be. ‘Isn’t it obvious?’",
+   "start": 571,
+   "end": 719
+  },
+  {
+   "fact": "友好火力须调查、规程禁与受害者交谈，Alex称识十二年一起毕业是朋友自知徒劳，Amaury仍未醒。",
+   "anchor": "‘There will have to be an inquiry.’ The medic’s voice was firm but not unsympathetic. ‘It’s protocol in the event of friendly fire. You may not talk with the victim.’ ‘I’ve known him for twelve years,’ Alex explained, aware that this was futile but unable to stop himself. ‘We graduated together. We’re… friends.’ But the medic was unmoved. It didn’t matter anyway. Amaury did not wake.",
+   "start": 913,
+   "end": 1303
+  },
+  {
+   "fact": "经飞机转运到巴黎117空军基地乘车回市中心，午后抵达。",
+   "anchor": "The BWB deposited Alex at Base Aérienne 117, the Paris military airport, and he was given a car for the journey into the city centre. He arrived just after lunch.",
+   "start": 2252,
+   "end": 2416
+  },
+  {
+   "fact": "他睡不着先口述报告初稿赶在调查前，只写事实保持冷静，不道歉不过度解释、不谈感受。",
+   "anchor": "He should sleep, but he still felt wired. If there was to be an inquiry, he wanted to get ahead of it. He dictated a first draft of his report via voice-recognition software. He kept it factual, unemotional. He didn’t apologise or overexplain. He didn’t talk about how it had felt.",
+   "start": 3133,
+   "end": 3414
+  },
+  {
+   "fact": "他细看袭击Bunker Martha两名学生照片（面色灰、手臂软垂、手指半蜷），送DGES技术员求放大增强找线索。",
+   "anchor": "He retrieved the photographs of the two students who attacked Bunker Martha and studied them closely – the greyish tinge to their faces, the flaccid arms, the fingers of each hand lying half-curled on the wipe-clean mattresses. He sent the photos on to a DGES technician to see if enlargement and enhancement could provide any more clues.",
+   "start": 3655,
+   "end": 3993
+  },
+  {
+   "fact": "谈调查，她说不是他的错、是“他们”把Amaury没加防护送进去、不能让他背锅，他答背锅不必但责任要担、自认做了该做的事。",
+   "anchor": "‘There will be an inquiry,’ he said, ‘an investigation.’ ‘But it wasn’t your fault. You didn’t send Amaury in there unprotected. They did. They can’t make you take the blame.’ ‘Blame no. Responsibility, yes.’ He sighed. ‘I did what I was supposed to do.’",
+   "start": 5741,
+   "end": 5999
+  }
+ ]
+}

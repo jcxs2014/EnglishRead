@@ -1,0 +1,49 @@
+{
+ "book": "the-coming-darkness-by-greg-mosse",
+ "chapter": "ch06",
+ "text": "notes/books/novels/the-coming-darkness-by-greg-mosse/text/ch06_6.txt",
+ "facts": [
+  {
+   "fact": "两天后巴黎，Mariam Jordane开Fayard的官方车送他到内安全局总部，扶他上电梯进私人套间。",
+   "anchor": "Two days later, in Paris, Mariam Jordane parked Professor Fayard’s official car in the basement of the headquarters of the Directorate-General for Internal Secu",
+   "start": 18,
+   "end": 178
+  },
+  {
+   "fact": "Mariam在这份工作近七年，从未对任何人包括Alex谈过，只知她是保镖兼司机做短任务。",
+   "anchor": "During that time, she had never spoken about it to anyone. Even Alex. He knew she was a combination of bodyguard and driver, that occasionally she wou",
+   "start": 1263,
+   "end": 1413
+  },
+  {
+   "fact": "Fayard让Mariam看三天前实习生发现的教会录像并给直接反应。",
+   "anchor": "‘I want you to watch this. The footage was discovered three days ago by a trainee. Will you give me a spontaneous reaction?’",
+   "start": 2424,
+   "end": 2548
+  },
+  {
+   "fact": "录像似在上周日拍摄，相机数据可能伪造。",
+   "anchor": "‘Camera data can be falsified but, it seems, last Sunday.’",
+   "start": 6317,
+   "end": 6375
+  },
+  {
+   "fact": "Sabie报告：视频出自相信圣经末世解读的聊天室，谈Admonition与Tribulation。",
+   "anchor": "Fayard opened the digital file and skimmed the text. It was from the chatroom of a group that believed in an apocalyptic interpretation of the Christian Bible and the ‘en",
+   "start": 9010,
+   "end": 9180
+  },
+  {
+   "fact": "Fayard认为缺的是直觉这种在混沌中找模式的能力，Alexandre Lamarque能提供。",
+   "anchor": "The missing piece was intuition. The ability to find the pattern concealed by apparent chaos. That was something he believed Alexandre Lamarque could provide.",
+   "start": 11301,
+   "end": 11459
+  },
+  {
+   "fact": "Lamarque在平行对外安全局工作且已拒绝过Fayard一次。",
+   "anchor": "But Lamarque worked for the parallel External Security service and had already rejected him once.",
+   "start": 11539,
+   "end": 11636
+  }
+ ]
+}

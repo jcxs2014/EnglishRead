@@ -1,0 +1,55 @@
+{
+ "book": "the-coming-darkness-by-greg-mosse",
+ "chapter": "ch18",
+ "text": "notes/books/novels/the-coming-darkness-by-greg-mosse/text/ch18_18.txt",
+ "facts": [
+  {
+   "fact": "他过塞纳河桥时见两名官员在Saint Genevieve雕像阴影下架起临时帐篷，水中被发现的人身份未明。",
+   "anchor": "Passing a bridge over the River Seine, he noticed two officers in hi-vis jackets erecting a temporary tent-like shelter in the shadow of the statue of Saint Genevieve, patron and defender of the city.",
+   "start": 718,
+   "end": 918
+  },
+  {
+   "fact": "他看到Tours与Lyon另有两起儿童谋杀，发生在远程监控视野内，像是故意表演，无已知动机。",
+   "anchor": "Following link after link, he came across street camera footage of two more recent child murders, one in Tours on the Loire and another in Lyon on the Rhône. They had taken place in full view of remote surveillance, as if they wanted to be seen, like some kind of performance.",
+   "start": 6677,
+   "end": 6953
+  },
+  {
+   "fact": "他想起从挪威回来时运河水池里的尸体，当时未查明，如今确认那具打捞上来的遗体也是儿童。",
+   "anchor": "Then it came back to him – the corpse in the water of the canal basin when he returned from Norway. He hadn’t remembered to find out what that was about. It took him no time to at all. The body retrieved from the canal basin was also a child.",
+   "start": 7598,
+   "end": 7840
+  },
+  {
+   "fact": "同一时间巴黎轨道高速以西一栋楼地下室上锁房间里，有人清点桶与箱、连接电线，计算爆炸冲击、影响区范围与死亡人数。",
+   "anchor": "At the same time, in Paris, in a locked room in the basement of a building just to the west of the orbital motorway, someone was counting barrels and boxes, running wires between them, calculating the likely impact of the explosion, anticipating the extent of the impact zone, estimating the loss of life.",
+   "start": 8200,
+   "end": 8505
+  },
+  {
+   "fact": "他摘下VR头盔，记下向总理确认自己身份的三词代码constant–certain–connu。",
+   "anchor": "He took off the VR headset, committing to memory the three-word code he would use to confirm his identity to the prime minister, a classic alliterative trio: ‘constant – certain – connu.’",
+   "start": 9154,
+   "end": 9341
+  },
+  {
+   "fact": "门户私信说总理Mourad尚未同意撤离行动。",
+   "anchor": "A private message through the portal informed him that Prime Minister Mourad had not yet agreed to the extraction.",
+   "start": 9372,
+   "end": 9486
+  },
+  {
+   "fact": "穿深灰西装的男人提公文包与大文件袋坐前座，Poiret坐后座，车驶向控制塔。",
+   "anchor": "The man went ahead, carrying a briefcase and a large document wallet. He got into the front seat of a waiting car. Poiret got in the back and they pulled away, heading for the control tower.",
+   "start": 11150,
+   "end": 11340
+  },
+  {
+   "fact": "Alex决定再复看一次任务参数，并把VR设为夜间模式。",
+   "anchor": "Alex decided to revisit the mission parameters one more time, setting the VR to ‘night’.",
+   "start": 12668,
+   "end": 12756
+  }
+ ]
+}

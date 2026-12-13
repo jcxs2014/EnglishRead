@@ -1,0 +1,55 @@
+{
+ "book": "the-coming-darkness-by-greg-mosse",
+ "chapter": "ch16",
+ "text": "notes/books/novels/the-coming-darkness-by-greg-mosse/text/ch16_16.txt",
+ "facts": [
+  {
+   "fact": "Sabie在六楼会议室为上司Fayard准备简报",
+   "anchor": "Administrator Sabie had prepared a briefing for his boss, Professor Fayard",
+   "start": 224,
+   "end": 298
+  },
+  {
+   "fact": "Sabie称灾难既是损失也是机会时刻",
+   "anchor": "moments of opportunity as well as loss",
+   "start": 1106,
+   "end": 1144
+  },
+  {
+   "fact": "Fayard问Sabie是否判断爆炸是人为制造以恶化Cyrenia政治局势",
+   "anchor": "explosion was contrived as a way to worsen the dangerous political situation in Cyrenia",
+   "start": 1724,
+   "end": 1811
+  },
+  {
+   "fact": "Poiret已派Alexandre Lamarque执行撤离任务",
+   "anchor": "She has assigned Alexandre Lamarque to the extraction mission",
+   "start": 2015,
+   "end": 2076
+  },
+  {
+   "fact": "Fayard说撤离成功则Mourad将成为他们的客人",
+   "anchor": "If the extraction is successful, Prime Minister Mourad will become our guest",
+   "start": 2193,
+   "end": 2269
+  },
+  {
+   "fact": "Sabie童年时曾坐在这同一棵雪松树下",
+   "anchor": "He had sat beneath that same tree when he was a child",
+   "start": 4448,
+   "end": 4501
+  },
+  {
+   "fact": "分析员称硝酸铵有三千吨",
+   "anchor": "The analyst says three thousand tonnes",
+   "start": 4783,
+   "end": 4821
+  },
+  {
+   "fact": "已正式向总理Mourad提出撤离邀请但她是否接受仍不确定",
+   "anchor": "Extraction had officially been offered to Prime Minister Mourad",
+   "start": 6492,
+   "end": 6555
+  }
+ ]
+}
