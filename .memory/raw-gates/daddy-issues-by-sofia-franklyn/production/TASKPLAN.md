@@ -26,9 +26,9 @@
 | ch14 | Chapter Thirteen | ch14_chapter_thirteen.txt | Part II | 已写 | 8164f3e07 | |
 | ch15 | Chapter Fourteen | ch15_chapter_fourteen.txt | Part II | 已写 | 8164f3e07 | |
 | ch16 | Chapter Fifteen | ch16_chapter_fifteen.txt | Part II | 已写 | 8164f3e07 | |
-| ch17 | Chapter Sixteen | ch17_chapter_sixteen.txt | Part II | 未写 | | |
-| ch18 | Chapter Seventeen | ch18_chapter_seventeen.txt | Part II | 未写 | | |
-| ch19 | Chapter Eighteen | ch19_chapter_eighteen.txt | Part II | 未写 | | |
+| ch17 | Chapter Sixteen | ch17_chapter_sixteen.txt | Part II | 已写 | 9ff1f90df | |
+| ch18 | Chapter Seventeen | ch18_chapter_seventeen.txt | Part II | 已写 | 9ff1f90df | |
+| ch19 | Chapter Eighteen | ch19_chapter_eighteen.txt | Part II | 已写 | 9ff1f90df | |
 | ch20 | Chapter Nineteen | ch20_chapter_nineteen.txt | Part II | 未写 | | |
 | ch21 | Chapter Twenty | ch21_chapter_twenty.txt | Part II | 未写 | | |
 | ch22 | Chapter Twenty-One | ch22_chapter_twenty_one.txt | Part III | 未写 | | |
