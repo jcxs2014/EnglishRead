@@ -1,0 +1,55 @@
+{
+  "book": "the-curse-of-feathers-by-kimberly-bea",
+  "chapter": "ch27",
+  "text": "ch27_27.txt",
+  "facts": [
+    {
+      "fact": "Elisa担忧穿着发光白衬衫的Jakob和Niklaus会把众人带偏。",
+      "anchor": "I hoped desperately that, unlike those uncanny lights, the wearers of those shirts—Jakob and Niklaus—would not lead us astray.",
+      "start": 293,
+      "end": 419
+    },
+    {
+      "fact": "Ruben说绝不会让强盗找到Elisa；去Sonderborg必经出事地点，但不会久留。",
+      "anchor": "We will not let the brigands find you, sister, never fear. We must pass the site on our way to Sonderborg, but we will not tarry overlong.",
+      "start": 1694,
+      "end": 1832
+    },
+    {
+      "fact": "只有Jakob和Niklaus在变成天鹅时半哭半鸣地痛苦呼号。",
+      "anchor": "only two of the brothers half-cried, half-trumpeted in pain: Jakob and Niklaus, wrenched into forms they were never meant to bear.",
+      "start": 3655,
+      "end": 3785
+    },
+    {
+      "fact": "路边躺着侧翻在一旁的精美马车残骸，像Niklaus的旧玩具。",
+      "anchor": "There lay the remnants of a fine carriage, turned over on its side like one of Niklaus’s old toys.",
+      "start": 4921,
+      "end": 5019
+    },
+    {
+      "fact": "Elisa自母亲去世以来没有见过死人。",
+      "anchor": "I had not seen a dead body since my mother’s death.",
+      "start": 5894,
+      "end": 5945
+    },
+    {
+      "fact": "尸体中没有另一名女子的身体；一串小如Elisa自己的脚印从马车离开。",
+      "anchor": "I saw no other woman’s body among the corpses, and footprints, small as my own, led away from the carriage.",
+      "start": 8304,
+      "end": 8411
+    },
+    {
+      "fact": "强盗们已经回来了。",
+      "anchor": "The robbers had returned.",
+      "start": 8857,
+      "end": 8882
+    },
+    {
+      "fact": "梣树的枝条似乎在Elisa周围增厚、变得浓密多叶。",
+      "anchor": "And so, the branches of the ash tree seemed to move, to thicken around me and grow dense with leaves.",
+      "start": 11704,
+      "end": 11805
+    }
+  ]
+}

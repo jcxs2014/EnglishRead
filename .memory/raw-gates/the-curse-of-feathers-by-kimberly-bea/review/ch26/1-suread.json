@@ -1,0 +1,55 @@
+{
+  "book": "the-curse-of-feathers-by-kimberly-bea",
+  "chapter": "ch26",
+  "text": "ch26_26.txt",
+  "facts": [
+    {
+      "fact": "Elisa在春夏采荨麻、沤制捣碎并纺成纱，为每个兄弟做衬衫。",
+      "anchor": "In the spring and summer, I gathered nettles, retted and broke them, and spun them into yarn.",
+      "start": 77,
+      "end": 170
+    },
+    {
+      "fact": "缝制时力量贯穿衣物，温暖从手指蔓延到手臂与心脏；她自觉在破咒，把人类与野性的魔法缝合在一起。",
+      "anchor": "Power pulsed through the garments as I stitched them, and a warmth that spread to my fingers, radiating up my arms to settle in my heart.",
+      "start": 947,
+      "end": 1084
+    },
+    {
+      "fact": "做衬衫满四年后，兄弟们第一次三整天没有回家。",
+      "anchor": "four years after I had begun making the shirts, the time came when my brothers stayed away for three full days.",
+      "start": 1791,
+      "end": 1902
+    },
+    {
+      "fact": "第二夜她惊慌确信兄弟们出事了，整夜绝望缝制。",
+      "anchor": "certain something awful had happened to my brothers",
+      "start": 3528,
+      "end": 3579
+    },
+    {
+      "fact": "归来时Ulrich在太阳尚在地平线上时就变回人形，成了二十四岁；这是咒语因她的努力逐渐消退的证明。",
+      "anchor": "And the sun still hung above the horizon. Ulrich had regained his true form, and it was not yet night.",
+      "start": 7213,
+      "end": 7315
+    },
+    {
+      "fact": "Ulrich腿上的血不是兄弟们的伤，而是被盗匪杀害的陌生人的血；森林家园不再是避难所。",
+      "anchor": "The blood is of strangers, men slain by bandits as they traversed the woods.",
+      "start": 8265,
+      "end": 8341
+    },
+    {
+      "fact": "Ruben承认是他坚持外出寻找新家，并决定必须尽快离开森林。",
+      "anchor": "It was I who insisted we stay away so long. We were seeking out a new place to call home.",
+      "start": 10809,
+      "end": 10898
+    },
+    {
+      "fact": "她内心坚持只差两件衬衫咒语就能破除，不愿在Sonderborg停下做衬衫。",
+      "anchor": "Only two shirts more, and the curse will be broken.",
+      "start": 12639,
+      "end": 12690
+    }
+  ]
+}
