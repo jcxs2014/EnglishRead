@@ -19,41 +19,41 @@ modified: "2026-12-13"
 **为什么这样写**：hell 的定性先行，重要一课的解释是制度语言；两句并置把仪式的官方意义与她的真实感受对上。
 **读者视角提示**：批评日的流程是圈坐、逐件点评、写反馈单；后面 Frederick 的冷笑与 Eric 的敷衍都发生在这个流程里。
 
-> **原句 2:** "Heart in my shoes, I unzip the case and remove my completed painting, setting it carefully on the easel beside me. It turned out well, at least."
-**中文理解**：她心提到嗓子眼，拉开包取出完成的画小心放在画架上；至少画出来效果不错。
-**关键词**：Heart in my shoes / completed painting / easel
-**为什么这样写**：heart in shoes 的俗语写紧张到极点；at least 的转折是她给自己的唯一肯定。
-**读者视角提示**：画的是隔壁楼的水手而非 Leo；这个替换决定在下一段交代。
-
-> **原句 3:** "They don’t keep it constructive. At some point, I feel myself shut down, retreating internally from the onslaught of underhanded animosity."
-**中文理解**：他们没有保持建设性；某个时刻她感觉自己关机了，向内撤退，躲开阴损恶意的围攻。
-**关键词**：keep it constructive / shut down / retreating internally / underhanded animosity
-**为什么这样写**：They don’t 一句独立成段先下判决；shut down 的机器关机比喻是她应对策略的自我命名。
-**读者视角提示**：下段她用 Leo 墙上挂画的记忆盖过恶意；关机不是认输，是她的自救方式。
-
-> **原句 4:** "The memory of turning that corner to find my paintings hanging on Leo’s wall. It’s good enough to drown out the bad I feel now."
-**中文理解**：她想起转过街角发现自己画挂在 Leo 墙上的那一幕；这足够盖过她此刻的难受。
-**关键词**：turning that corner / paintings hanging on Leo’s wall / drown out the bad
-**为什么这样写**：记忆的画面被写成可以淹没情绪的实体；drown out 的声学动词把回忆处理成噪音对噪音的对抗。
-**读者视角提示**：这段与 ch07 门口发现直接呼应，是她在最难时调用的唯一正面证据。
-
-> **原句 5:** "Maybe it’s my imagination, but the atmosphere seems to have darkened in the time it takes me to find my seat, fiddling with the zipper of the case containing my latest painting."
+> **原句 2:** "Maybe it’s my imagination, but the atmosphere seems to have darkened in the time it takes me to find my seat, fiddling with the zipper of the case containing my latest painting."
 **中文理解**：也许是错觉，但她坐下摆弄画包拉链这段时间里，屋里空气似乎暗了下来。
 **关键词**：atmosphere seems to have darkened / fiddling with the zipper
 **为什么这样写**：darkened 的感官描述来自她的紧张滤镜；fiddling 的小动作是她紧张的身体信号。
 **读者视角提示**：这句是批评日开场前的预感句，与她后段在楼梯间的崩溃相连。
 
-> **原句 6:** "“Going to take it out?” asks Frederick from one of the places across from me, eyeing my unopened carrying case with a smile that looks more like a sneer."
+> **原句 3:** "“Going to take it out?” asks Frederick from one of the places across from me, eyeing my unopened carrying case with a smile that looks more like a sneer."
 **中文理解**：Frederick 跨过圈子问她要拿出来吗，盯着她未开的包，笑意更像冷笑。
 **关键词**：unopened carrying case / sneer
 **为什么这样写**：sneer 一词在开场就把同学的敌意定性；还没展示作品，评判已先到位。
 **读者视角提示**：Frederick 是本章同学敌意的代表人物，他在后文的 Typical 嘀咕还会出现。
 
-> **原句 7:** "She, like the rest of my silent, resentful classmates, probably doesn’t think I need any extra encouragement. Especially when Eric—kind, well-meaning, sometimes oblivious Eric—gets back to his feet, moving in front of me for an unobstructed view of my painting."
+> **原句 4:** "Heart in my shoes, I unzip the case and remove my completed painting, setting it carefully on the easel beside me. It turned out well, at least."
+**中文理解**：她心提到嗓子眼，拉开包取出完成的画小心放在画架上；至少画出来效果不错。
+**关键词**：Heart in my shoes / completed painting / easel
+**为什么这样写**：heart in shoes 的俗语写紧张到极点；at least 的转折是她给自己的唯一肯定。
+**读者视角提示**：画的是隔壁楼的水手而非 Leo；这个替换决定在下一段交代。
+
+> **原句 5:** "She, like the rest of my silent, resentful classmates, probably doesn’t think I need any extra encouragement. Especially when Eric—kind, well-meaning, sometimes oblivious Eric—gets back to his feet, moving in front of me for an unobstructed view of my painting."
 **中文理解**：她和其余沉默又 resentful 的同学一样，大概认为她不需要额外鼓励；尤其 Eric——善良热心但有时迟钝——站起来挡住她看画。
 **关键词**：silent, resentful classmates / extra encouragement / unobstructed view
 **为什么这样写**：oblivious 的补注刺了一下 Eric 的迟钝；resentful 把同学群体定性为记恨而非单纯竞争。
 **读者视角提示**：Eric 的偏袒在后文会显形为敷衍的批评句；这里先埋他“好心却帮倒忙”的伏笔。
+
+> **原句 6:** "They don’t keep it constructive. At some point, I feel myself shut down, retreating internally from the onslaught of underhanded animosity."
+**中文理解**：他们没有保持建设性；某个时刻她感觉自己关机了，向内撤退，躲开阴损恶意的围攻。
+**关键词**：keep it constructive / shut down / retreating internally / underhanded animosity
+**为什么这样写**：They don’t 一句独立成段先下判决；shut down 的机器关机比喻是她应对策略的自我命名。
+**读者视角提示**：下段她用 Leo 墙上挂画的记忆盖过恶意；关机不是认输，是她的自救方式。
+
+> **原句 7:** "The memory of turning that corner to find my paintings hanging on Leo’s wall. It’s good enough to drown out the bad I feel now."
+**中文理解**：她想起转过街角发现自己画挂在 Leo 墙上的那一幕；这足够盖过她此刻的难受。
+**关键词**：turning that corner / paintings hanging on Leo’s wall / drown out the bad
+**为什么这样写**：记忆的画面被写成可以淹没情绪的实体；drown out 的声学动词把回忆处理成噪音对噪音的对抗。
+**读者视角提示**：这段与 ch07 门口发现直接呼应，是她在最难时调用的唯一正面证据。
 
 > **原句 8:** "If my mom was here, she would hug me and tell me that Frederick, Diana, and the rest of them are just jealous that I have something they don’t. She’d tell me to keep my chin up and remember where I came from."
 **中文理解**：妈妈若在会抱住她，说 Frederick、Diana 他们只是嫉妒她有他们没有的东西；会让她抬起下巴记住来处。

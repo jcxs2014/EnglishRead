@@ -43,53 +43,53 @@ modified: "2026-12-13"
 **为什么这样写**：短句独立成段是决心的标点；Ever 的绝对化把一夜留宿升级为长期意图。
 **读者视角提示**：这句在本段晚餐提案之前出现，是他决心的预告；提案是决心的制度化版本。
 
-> **原句 6:** "I believe, quite firmly, that if given the proper support, you have the potential to be one of the most brilliant painters of your generation."
-**中文理解**：他坚定地说，若得到 proper support，她有潜力成为同代最 brilliant 的画家之一。
-**关键词**：quite firmly / proper support / potential to be one of the most brilliant painters of your generation
-**为什么这样写**：quite firmly 的副词强调不是客套；support 一词把后文的同住提案提前定义为支持行为。
-**读者视角提示**：这句是晚餐提案的论据开头；他随后以专家身份自证判断，此处先给结论。
+> **原句 6:** "Botticelli’s The Birth of Venus comes instantly to mind."
+**中文理解**：她躺在床上熟睡时，Botticelli 的《维纳斯的诞生》立刻浮上心头。
+**关键词**：Birth of Venus / comes instantly to mind
+**为什么这样写**：美术史参照把私人的凝视升格为审美经验；instantly 的即时性说明他几乎无法控制自己去看。
+**读者视角提示**：这一幕与第 6 章他看她的手画形成对照：画里的手的原主此刻在客房里睡着。
 
-> **原句 7:** "Stay here.” Even the steam rising from the food between us seems to slow in the wake of those words."
-**中文理解**：他只说两个词——留下来；连桌上食物的蒸汽都似乎在话音后慢了下来。
-**关键词**：Stay here / steam rising / seems to slow
-**为什么这样写**：提案的极简形式与环境细节的停滞感互相放大；slow 一词把时间感写进他的主观体验。
-**读者视角提示**：这两词是全章最有分量的台词；下段他会把 Stay here 展开为完整方案。
-
-> **原句 8:** "Stay here. In this house. It is safe and clean, and there is space for you to work. Now, I know this is a rather unconventional solution to the problem at hand."
-**中文理解**：他展开：住这儿，在这房子里；安全干净，有作画空间；这方案对当前问题而言 quite unconventional。
-**关键词**：In this house / safe and clean / space for you to work / unconventional solution
-**为什么这样写**：三句短句先给承诺后给自我定性；unconventional 一词提前承认方案的越界，降低她的防御。
-**读者视角提示**：安全、干净、作画空间三项对应她公寓的三缺：不安全、条件差、无画室；这是全部提案的卖点清单。
-
-> **原句 9:** "What if we consider it a wager?” I pose thoughtfully. “If I’m right and you become wildly successful, paying me back for a few months of rent won’t be an issue. If you don’t, I’ll have no one to blame but myself."
-**中文理解**：他提议把租金当赌约：若他判断对、她大获成功，几个月租金不算问题；若她不成功，他只能怪自己。
-**关键词**：wager / wildly successful / paying me back / blame but myself
-**为什么这样写**：赌约结构把施舍改写为双向押注，尊严问题被交易框架化解；blame but myself 是他承担风险的明示。
-**读者视角提示**：这句是说服她的关键设计；她拒绝的若是免费住，赌约版让她保留偿还路径。
-
-> **原句 10:** "I swear to you, Summer. You will be safe here."
-**中文理解**：他向她发誓：你在这儿会安全。
-**关键词**：swear to you / You will be safe here
-**为什么这样写**：swear 的动词强度是全场承诺的顶点；safe 一词回扣她公寓的不安全现状。
-**读者视角提示**：这是他晚餐提案的最后一句；她的回答不在本章展开，悬念留到下一章。
-
-> **原句 11:** "I need to protect her but not possess her. To help her but not have her. To keep her close but not allow her too close."
-**中文理解**：他需要保护她而不占有，帮助她而不拥有，让她靠近但不许太靠近。
-**关键词**：protect her but not possess her / help her but not have her / keep her close but not allow her too close
-**为什么这样写**：三组对偶排比把界限写成自我规训的格言；动词的进退对照是他全部行为的分寸表。
-**读者视角提示**：这三句是他的内心宪法；后文他每次越界都要对照这三组词读。
-
-> **原句 12:** "I am coming undone, and for the first time in my life, I wish I could blame it on my mental illness."
+> **原句 7:** "I am coming undone, and for the first time in my life, I wish I could blame it on my mental illness."
 **中文理解**：他在崩解，且第一次希望能把原因归于 mental illness。
 **关键词**：coming undone / wish I could blame it / mental illness
 **为什么这样写**：coming undone 的进行式把失控写成不可逆过程；blame it on 的愿望显示他希望这不是自己的选择。
 **读者视角提示**：这句与他随后服药的动作连读；药物在此是他的自我管理工具，不是剧情谜底。
 
-> **原句 13:** "Botticelli’s The Birth of Venus comes instantly to mind."
-**中文理解**：她躺在床上熟睡时，Botticelli 的《维纳斯的诞生》立刻浮上心头。
-**关键词**：Birth of Venus / comes instantly to mind
-**为什么这样写**：美术史参照把私人的凝视升格为审美经验；instantly 的即时性说明他几乎无法控制自己去看。
-**读者视角提示**：这一幕与第 6 章他看她的手画形成对照：画里的手的原主此刻在客房里睡着。
+> **原句 8:** "I need to protect her but not possess her. To help her but not have her. To keep her close but not allow her too close."
+**中文理解**：他需要保护她而不占有，帮助她而不拥有，让她靠近但不许太靠近。
+**关键词**：protect her but not possess her / help her but not have her / keep her close but not allow her too close
+**为什么这样写**：三组对偶排比把界限写成自我规训的格言；动词的进退对照是他全部行为的分寸表。
+**读者视角提示**：这三句是他的内心宪法；后文他每次越界都要对照这三组词读。
+
+> **原句 9:** "I believe, quite firmly, that if given the proper support, you have the potential to be one of the most brilliant painters of your generation."
+**中文理解**：他坚定地说，若得到 proper support，她有潜力成为同代最 brilliant 的画家之一。
+**关键词**：quite firmly / proper support / potential to be one of the most brilliant painters of your generation
+**为什么这样写**：quite firmly 的副词强调不是客套；support 一词把后文的同住提案提前定义为支持行为。
+**读者视角提示**：这句是晚餐提案的论据开头；他随后以专家身份自证判断，此处先给结论。
+
+> **原句 10:** "Stay here.” Even the steam rising from the food between us seems to slow in the wake of those words."
+**中文理解**：他只说两个词——留下来；连桌上食物的蒸汽都似乎在话音后慢了下来。
+**关键词**：Stay here / steam rising / seems to slow
+**为什么这样写**：提案的极简形式与环境细节的停滞感互相放大；slow 一词把时间感写进他的主观体验。
+**读者视角提示**：这两词是全章最有分量的台词；下段他会把 Stay here 展开为完整方案。
+
+> **原句 11:** "Stay here. In this house. It is safe and clean, and there is space for you to work. Now, I know this is a rather unconventional solution to the problem at hand."
+**中文理解**：他展开：住这儿，在这房子里；安全干净，有作画空间；这方案对当前问题而言 quite unconventional。
+**关键词**：In this house / safe and clean / space for you to work / unconventional solution
+**为什么这样写**：三句短句先给承诺后给自我定性；unconventional 一词提前承认方案的越界，降低她的防御。
+**读者视角提示**：安全、干净、作画空间三项对应她公寓的三缺：不安全、条件差、无画室；这是全部提案的卖点清单。
+
+> **原句 12:** "What if we consider it a wager?” I pose thoughtfully. “If I’m right and you become wildly successful, paying me back for a few months of rent won’t be an issue. If you don’t, I’ll have no one to blame but myself."
+**中文理解**：他提议把租金当赌约：若他判断对、她大获成功，几个月租金不算问题；若她不成功，他只能怪自己。
+**关键词**：wager / wildly successful / paying me back / blame but myself
+**为什么这样写**：赌约结构把施舍改写为双向押注，尊严问题被交易框架化解；blame but myself 是他承担风险的明示。
+**读者视角提示**：这句是说服她的关键设计；她拒绝的若是免费住，赌约版让她保留偿还路径。
+
+> **原句 13:** "I swear to you, Summer. You will be safe here."
+**中文理解**：他向她发誓：你在这儿会安全。
+**关键词**：swear to you / You will be safe here
+**为什么这样写**：swear 的动词强度是全场承诺的顶点；safe 一词回扣她公寓的不安全现状。
+**读者视角提示**：这是他晚餐提案的最后一句；她的回答不在本章展开，悬念留到下一章。
 
 ## 本章词汇
 ### ⭐⭐⭐ 高级

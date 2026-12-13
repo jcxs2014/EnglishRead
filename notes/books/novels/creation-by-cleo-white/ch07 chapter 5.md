@@ -31,17 +31,17 @@ modified: "2026-12-13"
 **为什么这样写**：studio space 占了卧室大半的说明先定空间局促，tarp、easel、supplies 三件物把“画室”还原成地毯上的临街摊位；second cheapest 是全段最锋利的细节——阔气的方式只是买第二便宜的颜料。
 **读者视角提示**：把这段与 ch05 的 cramped bedroom、cracked laptop 对照，那是同一空间在拮据时的版本；现在条件只是从“刮颜料管”升级到“买二线品牌”，落差本身就是信息。
 
-> **原句 4:** "The constant ache of loneliness and missing my parents and sisters have been the hardest parts of living in Stelland. Sometimes, when I’m busy, I can forget about it, but then at moments like this, homesickness will sneak up out of nowhere and crack me over the head."
-**中文理解**：持续的孤独酸楚和对父母姐妹的想念一直是住在 Stelland 最难的部分；有时忙起来我能忘掉，但像这样的时候，想家会从不知何处偷袭出来，劈头盖脸打我一下。
-**关键词**：constant ache of loneliness / hardest parts / homesickness / sneak up out of nowhere / crack me over the head
-**为什么这样写**：ache 与 crack 两个身体化动词一个持续、一个突袭，把想家写成两种发作模式；hardest parts 的最高级定性说明这不是偶尔的情绪，是常驻成本——唯一的解法是忙碌。
-**读者视角提示**：下一段圣诞视频的细节是这句的证据；hardest parts 不是抱怨国外生活，而是距离的后勤成本，三 a.m. 起床对面时间差才是真正的量尺。
-
-> **原句 5:** "“Really? Is that right? Aw, honey, I’m so proud of you.” She sniffs, and I know she means it. My mother is always proud of us. She’s the most relentlessly supportive person I know, and the participation trophy from my sixth-grade soccer stint is still sitting proudly on her mantel to prove it."
+> **原句 4:** "“Really? Is that right? Aw, honey, I’m so proud of you.” She sniffs, and I know she means it. My mother is always proud of us. She’s the most relentlessly supportive person I know, and the participation trophy from my sixth-grade soccer stint is still sitting proudly on her mantel to prove it."
 **中文理解**：母亲说：“真的吗？是吗？啊，宝贝，我为你骄傲。”她抽了下鼻子，我知道这是真心的；我妈妈一直为我们骄傲；她是我认识的最坚定支持他人的人，我小学六年级足球短暂经历的那座参与奖奖杯还摆在她的壁炉台面上证明着这一点。
 **关键词**：I’m so proud of you / sniffs / relentlessly supportive / participation trophy / mantel
 **为什么这样写**：sniffs 的小动作让骄傲落到身体上，participation trophy 与 mantel 的组合把母亲的支持写成多年陈列的实物证据；六年级的旧奖杯被保留至今，与 Summer 此刻的卖画消息在同一句话里完成时间的纵贯。
 **读者视角提示**：母亲的性格在本章后半决定了对话走向——她会拒绝女儿的钱；这段先把“无条件的支持者”形象钉死，后文的拒绝才不是客套。
+
+> **原句 5:** "The constant ache of loneliness and missing my parents and sisters have been the hardest parts of living in Stelland. Sometimes, when I’m busy, I can forget about it, but then at moments like this, homesickness will sneak up out of nowhere and crack me over the head."
+**中文理解**：持续的孤独酸楚和对父母姐妹的想念一直是住在 Stelland 最难的部分；有时忙起来我能忘掉，但像这样的时候，想家会从不知何处偷袭出来，劈头盖脸打我一下。
+**关键词**：constant ache of loneliness / hardest parts / homesickness / sneak up out of nowhere / crack me over the head
+**为什么这样写**：ache 与 crack 两个身体化动词一个持续、一个突袭，把想家写成两种发作模式；hardest parts 的最高级定性说明这不是偶尔的情绪，是常驻成本——唯一的解法是忙碌。
+**读者视角提示**：下一段圣诞视频的细节是这句的证据；hardest parts 不是抱怨国外生活，而是距离的后勤成本，三 a.m. 起床对面时间差才是真正的量尺。
 
 > **原句 6:** "His truck didn’t fare so well, though. Totaled. My stomach drops as it registers why she’s suddenly filling me in on all this. “Ivy’s trip?” I hate to even ask because our parents have worked their tails off our whole lives to give us everything, and I know they hate not being able to do more."
 **中文理解**：但他的卡车没那么走运；报废了；我胃部一沉，这才意识到她为什么突然把这些都告诉我；“Ivy 的旅行？”我甚至不想问，因为父母一辈子拼尽全力只为给我们一切，我知道他们讨厌自己做不到更多。

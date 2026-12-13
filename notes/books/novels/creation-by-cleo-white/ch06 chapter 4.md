@@ -73,17 +73,17 @@ modified: "2026-12-13"
 **为什么这样写**：Caravaggio 的参照先给美术史坐标，再以 less dramatic 自我修正；veins、knuckles 与颜色变化三项特写逐项对应 Eric 说的“细节注意力”，技术评价在此第一次落到画面实物上。
 **读者视角提示**：这段是他作为修复师的专业眼力第一次完整展示——光线、静脉、指节与色彩变化都对应他平时处理古画的观察项；Eric 的推荐语到这里被画面本身证实。
 
-> **原句 11:** "I am in love. The sentiment is so sudden and bizarre, it almost makes me laugh out loud. I’m not sure I’ve ever been struck by that particular combination of words, even directed toward a person, but as I stare at the paintings I discovered in the corner of this shitty student gallery, they’re the ones that come to mind."
-**中文理解**：我坠入爱河了；这种感觉如此突然又如此怪异，几乎让我笑出声来；我不确定自己是否曾被那组特定的词击中过，哪怕是对着一个人说，但当我盯着在简陋学生画廊角落里发现的这些画时，那几个词就出现了。
-**关键词**：I am in love / sudden and bizarre / laugh out loud / shitty student gallery
-**为什么这样写**：I am in love 独立成句、先于解释出现；作者随即用 sudden and bizarre 与 laugh out loud 自我解嘲，把“爱上画作”写成连他自己都觉得荒谬的即时反应，shitty student gallery 的贬词反衬出画与环境的落差。
-**读者视角提示**：这里的爱指向画（paintings），不是画家本人——他到此刻还不知道画家是谁；下文认出署名后，情绪才完成转移。
-
-> **原句 12:** "Bemused, I lift my hands and stare down at them. They’re very like the ones portrayed before me, and yet it’s as though the artist has managed to discern an underlying elegance that I can’t see with my own two eyes."
+> **原句 11:** "Bemused, I lift my hands and stare down at them. They’re very like the ones portrayed before me, and yet it’s as though the artist has managed to discern an underlying elegance that I can’t see with my own two eyes."
 **中文理解**：困惑间，我抬起手盯着看；它们非常像我面前画里的那双手，可又仿佛艺术家已经洞悉了一种我用自己眼睛看不见的潜在优雅。
 **关键词**：Bemused / lift my hands and stare down at them / underlying elegance / discern
 **为什么这样写**：观察者把自己的手举起来与画作对照，观看者自己变成被观看者；underlying elegance 一词落在看不见的东西上——双手习作的吸引力不在形似，而在画家看见了优雅的底层结构。
 **读者视角提示**：他认出自己的手与画中手相似，却仍不知道画家是谁；身份的揭晓要等到下一块署名与 initials 的审视。
+
+> **原句 12:** "I am in love. The sentiment is so sudden and bizarre, it almost makes me laugh out loud. I’m not sure I’ve ever been struck by that particular combination of words, even directed toward a person, but as I stare at the paintings I discovered in the corner of this shitty student gallery, they’re the ones that come to mind."
+**中文理解**：我坠入爱河了；这种感觉如此突然又如此怪异，几乎让我笑出声来；我不确定自己是否曾被那组特定的词击中过，哪怕是对着一个人说，但当我盯着在简陋学生画廊角落里发现的这些画时，那几个词就出现了。
+**关键词**：I am in love / sudden and bizarre / laugh out loud / shitty student gallery
+**为什么这样写**：I am in love 独立成句、先于解释出现；作者随即用 sudden and bizarre 与 laugh out loud 自我解嘲，把“爱上画作”写成连他自己都觉得荒谬的即时反应，shitty student gallery 的贬词反衬出画与环境的落差。
+**读者视角提示**：这里的爱指向画（paintings），不是画家本人——他到此刻还不知道画家是谁；下文认出署名后，情绪才完成转移。
 
 > **原句 13:** "“All.” I sip my coffee. “I’d like to buy them all.” He drifts off, leaving me alone with the paintings. I step closer, my head tilting to the side as I examine the initials painted in elegant sweeping lines at the bottom corner of each piece"
 **中文理解**：我答：“全部。”喝了口咖啡，“我想把它们全买下。”他走开了，留下我独自对着这些画；我走近一步，侧着头审视每幅作品右下角以优雅流畅线条画着的缩写字母。

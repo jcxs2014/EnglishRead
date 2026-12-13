@@ -49,23 +49,23 @@ modified: "2026-12-13"
 **为什么这样写**：perfect 一词前加 heart-achingly 的痛感限定，说明这份祝福带着伤口；reminder 与 years of love 把那幅十五仙女画的功能说透。
 **读者视角提示**：这是他对 Summer 画作构思的评价句之一；它与他下一段的胸口发紧共同说明，他被打动的不只是画技。
 
-> **原句 7:** "A little later, I divert from the main road entirely, adding another twenty minutes to our drive just so she can see the remains of an old monastery visible on a distant hillside."
+> **原句 7:** "I don’t believe I’ve ever consciously attempted to impress anyone before, not as an adult anyway, and it’s a deeply embarrassing predicament to find myself in now."
+**中文理解**：成年后他从未有意识地试图给任何人留下印象，如今陷在这种 embarrassing 处境里让他难堪。
+**关键词**：consciously attempted to impress anyone / predicament
+**为什么这样写**：成年以来的例外被他自己点破，embarrassing 的自知感与前文绕道行为形成闭环；这句是本章自我意识最强的一句。
+**读者视角提示**：这段与原句7的绕道是同一行为的动作与自省两面；读时把两块并排，效果最完整。
+
+> **原句 8:** "A little later, I divert from the main road entirely, adding another twenty minutes to our drive just so she can see the remains of an old monastery visible on a distant hillside."
 **中文理解**：稍后他完全偏离主路，多开二十分钟，只为让她看到远山坡上的一座古修道院遗迹。
 **关键词**：divert from the main road / adding another twenty minutes / old monastery / distant hillside
 **为什么这样写**：公事行程里私自加二十分钟是全章第一次明确的越界行为；just so she can see 把动机写到明面，没有公务借口。
 **读者视角提示**：修道院遗迹与前面瞭望塔、羊谷并列，是他为她规划的三个停留点；数这三处能看出他的主动程度递进。
 
-> **原句 8:** "After decades in the classroom, I’ve learned to discern genuine interest from obligatory engagement. Students nod in the appropriate places, ask questions they think they’re supposed to ask, and offer just enough enthusiasm to stroke their professor’s ego. Summer has never struck me as particularly interested in performing for anyone."
+> **原句 9:** "After decades in the classroom, I’ve learned to discern genuine interest from obligatory engagement. Students nod in the appropriate places, ask questions they think they’re supposed to ask, and offer just enough enthusiasm to stroke their professor’s ego. Summer has never struck me as particularly interested in performing for anyone."
 **中文理解**：教了几十年书，他学会分辨真兴趣与应付式参与；学生只在该点头处点头、问该问的问题、给恰够的热情抚慰教授自尊；而 Summer 从不像是对表演感兴趣的人。
 **关键词**：discern genuine interest / obligatory engagement / stroke their professor’s ego / performing for anyone
 **为什么这样写**：三项学生应付动作排成清单，与 Summer 的反面共性对照；performing 一词把她的真实性立成全班唯一的例外。
 **读者视角提示**：这段是他对她的核心评价的来源之一；后文他承认喜欢她的全神贯注时，依据就是这里的区分标准。
-
-> **原句 9:** "I don’t believe I’ve ever consciously attempted to impress anyone before, not as an adult anyway, and it’s a deeply embarrassing predicament to find myself in now."
-**中文理解**：成年后他从未有意识地试图给任何人留下印象，如今陷在这种 embarrassing 处境里让他难堪。
-**关键词**：consciously attempted to impress anyone / predicament
-**为什么这样写**：成年以来的例外被他自己点破，embarrassing 的自知感与前文绕道行为形成闭环；这句是本章自我意识最强的一句。
-**读者视角提示**：这段与原句7的绕道是同一行为的动作与自省两面；读时把两块并排，效果最完整。
 
 > **原句 10:** "I realize—as Summer clasps her hands to her mouth, her eyes round and shining—that there is something uniquely beautiful about witnessing another person’s wonder."
 **中文理解**：她双手捂嘴、圆眼睛发亮时，他意识到见证另一个人的惊叹有种独特的美。

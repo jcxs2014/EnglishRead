@@ -79,17 +79,17 @@ modified: "2026-12-13"
 **为什么这样写**：她的 offended 转嫁到南瓜派上，替他卸下了刚才的失言；unrepentant 与 eyes sparkling 的描写让道歉变成打趣，两人的分寸感在此确立。
 **读者视角提示**：这句是他对前段 insensitive 提问的正式回收；她没有真正生气，他也没有道歉到底，这场小插曲在玩笑中清零。
 
-> **原句 12:** "“You said my housekeeper wanted to move her usual times to—ah. No, I’m afraid that won’t work, I’m sometimes at home. You said you had other cleaners available? All right, then. Thank you for letting me know.”"
-**中文理解**：他接电话说：你说我的女佣想改她平常的时间？啊，不，我恐怕那不行，我有时候在家；你说还有别的清洁工？那好吧，谢谢告知。
-**关键词**：housekeeper wanted to move / won’t work / sometimes at home / other cleaners available
-**为什么这样写**：he calls her housekeeper、谈的却是她的班表，Summer 听在耳里等于听见自己被当成陌生员工谈论；sometimes at home 四个词是他拒绝改期的全部理由，分量却重。
-**读者视角提示**：这通电话是 Dana 询问结果的回电，Leopold 那边的说法是保留原时间（won't work）；对 Summer 而言可能意味着改做夜间办公室客户，章末的沉默电话是回声。
-
-> **原句 13:** "We weren’t flirting. That’s not what that was. Obviously. Still, there’s warmth glowing in my chest at just how easy it is to talk to him. I never expected that."
+> **原句 12:** "We weren’t flirting. That’s not what that was. Obviously. Still, there’s warmth glowing in my chest at just how easy it is to talk to him. I never expected that."
 **中文理解**：我们不是在调情；当然不是；然而胸口有一股 warmth 在 glow着，只因为跟他说话这么容易；我从没料到会如此。
 **关键词**：weren’t flirting / warmth glowing / easy to talk to him / never expected
 **为什么这样写**：连续否定句（not what that was、Obviously）先否认再承认 warmth，否定的力度随句子变短而加强；easy to talk to him 是她对刚才整段闲聊的总结，也是她不愿承认喜欢的侧面证据。
 **读者视角提示**：这是章末的情绪落点：玩笑之后是她自己的判词；下一章电话与改期的后果会在此基础上展开。
+
+> **原句 13:** "“You said my housekeeper wanted to move her usual times to—ah. No, I’m afraid that won’t work, I’m sometimes at home. You said you had other cleaners available? All right, then. Thank you for letting me know.”"
+**中文理解**：他接电话说：你说我的女佣想改她平常的时间？啊，不，我恐怕那不行，我有时候在家；你说还有别的清洁工？那好吧，谢谢告知。
+**关键词**：housekeeper wanted to move / won’t work / sometimes at home / other cleaners available
+**为什么这样写**：he calls her housekeeper、谈的却是她的班表，Summer 听在耳里等于听见自己被当成陌生员工谈论；sometimes at home 四个词是他拒绝改期的全部理由，分量却重。
+**读者视角提示**：这通电话是 Dana 询问结果的回电，Leopold 那边的说法是保留原时间（won't work）；对 Summer 而言可能意味着改做夜间办公室客户，章末的沉默电话是回声。
 
 > **原句 14:** "I already know who it is and what she’s about to tell me."
 **中文理解**：我已经知道是谁、她将要告诉我什么了——Dana 的来电不需要接就知道内容。

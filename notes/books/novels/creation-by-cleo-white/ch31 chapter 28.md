@@ -37,17 +37,17 @@ modified: "2026-12-13"
 **为什么这样写**：三句递进先给能力判断、再给经济原因、最后给替补人；口吃 n-not 在第一句内出现。
 **读者视角提示**：这段在出租车上谈到；她下一句以 livestream 观看作答。
 
-> **原句 5:** "The conference had livestreams of all the talks up on their website,” Summer explains gently, obviously trying to gauge whether I’m displeased. “You did great, Leo. Really. It was informative and very interesting."
-**中文理解**：她温和解释大会官网有全部演讲 livestream；他讲得 great，informative 又 interesting。
-**关键词**：livestreams / did great / informative and very interesting
-**为什么这样写**：证据来源先交代，评价后跟；gently 的语气显示她在试探他的反应。
-**读者视角提示**：她看的是回放直播，这解释了她中午未在场却能评价细节的原因。
-
-> **原句 6:** "“It went better than expected,” I admit after catching her hand to prevent her from poking me again."
+> **原句 5:** "“It went better than expected,” I admit after catching her hand to prevent her from poking me again."
 **中文理解**：他承认演讲比预期好，抓住她的手阻止她再戳他。
 **关键词**：better than expected / catching her hand
 **为什么这样写**：admit 的动词带出他勉强接受好结果；distracted 一词双关：既是亲密之事，也是演讲状态的缓冲。
 **读者视角提示**：这句与她随后点名的 approvals process 段落相连；他对 rushed 的自我批评在下段展开。
+
+> **原句 6:** "The conference had livestreams of all the talks up on their website,” Summer explains gently, obviously trying to gauge whether I’m displeased. “You did great, Leo. Really. It was informative and very interesting."
+**中文理解**：她温和解释大会官网有全部演讲 livestream；他讲得 great，informative 又 interesting。
+**关键词**：livestreams / did great / informative and very interesting
+**为什么这样写**：证据来源先交代，评价后跟；gently 的语气显示她在试探他的反应。
+**读者视角提示**：她看的是回放直播，这解释了她中午未在场却能评价细节的原因。
 
 > **原句 7:** "Far be it for me t-to advocate for the advancement of bureaucracy, but it’s ludicrous there isn’t a governing body which oversees conservation of historic artwork in so many countries."
 **中文理解**：他说他并不倡导 bureaucracy 扩张，但许多国家没有 governing body 监管历史艺术品修复，这很荒唐。

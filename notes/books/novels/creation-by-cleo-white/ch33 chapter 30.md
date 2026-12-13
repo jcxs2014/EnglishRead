@@ -55,17 +55,17 @@ modified: "2026-12-13"
 **为什么这样写**：confirmation 一词把速写本翻检写成取证行动；now 的时点是看到疤痕特写的瞬间。
 **读者视角提示**：这句紧接上段的疤痕描述；下段他以 treasure 总结数月注视，属同一证据链。
 
-> **原句 8:** "Over months and months, as I was looking at the ground, Summer was gathering glimpses of me like treasure. She saw me, but I never saw her."
-**中文理解**：数月里他一直低头看地面，Summer 像收集 treasure 一样收集他的片段；她看见了他，他却从未看见她。
-**关键词**：looking at the ground / gathering glimpses of me like treasure / She saw me, but I never saw her
-**为什么这样写**：looking at the ground 回扣他长年的回避姿势；treasure 的比喻把单向注视写成收藏行为。
-**读者视角提示**：这段是对前文所有“他从未看她”细节的总账；下段的 lens 段落是他的自我归因。
-
-> **原句 9:** "Because, as sure as I am that the couple in this sketch is us, I am equally sure that the man’s hands—my hands—are a match for the many others I’ve seen in her work."
+> **原句 8:** "Because, as sure as I am that the couple in this sketch is us, I am equally sure that the man’s hands—my hands—are a match for the many others I’ve seen in her work."
 **中文理解**：他确信速写里的情侣就是他们二人，也确信画中男人的手与他多年来在她作品里见过的许多手完全 match。
 **关键词**：couple in this sketch is us / man’s hands—my hands—are a match
 **为什么这样写**：双确信句式把身份确认推到无可辩驳；match 一词把手部细节的鉴别写成取证语言。
 **读者视角提示**：这句在原文中与其前段的 I needed confirmation 连读；叙事在此完成证据闭合。
+
+> **原句 9:** "Over months and months, as I was looking at the ground, Summer was gathering glimpses of me like treasure. She saw me, but I never saw her."
+**中文理解**：数月里他一直低头看地面，Summer 像收集 treasure 一样收集他的片段；她看见了他，他却从未看见她。
+**关键词**：looking at the ground / gathering glimpses of me like treasure / She saw me, but I never saw her
+**为什么这样写**：looking at the ground 回扣他长年的回避姿势；treasure 的比喻把单向注视写成收藏行为。
+**读者视角提示**：这段是对前文所有“他从未看她”细节的总账；下段的 lens 段落是他的自我归因。
 
 > **原句 10:** "Ours is the kind of love that has inspired masterpieces. It is the kind of love that is written into the lyrics of classic songs and the pages of stories which have been read for generations."
 **中文理解**：他们的爱是那种启发过 masterpieces 的爱，也写进经典歌词与世代传诵的故事里。

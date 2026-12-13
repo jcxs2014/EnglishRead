@@ -67,17 +67,17 @@ modified: "2026-12-13"
 **为什么这样写**：三连形容词列出她与他的契合项；fall in line 把心动解释为从众压力，自我分析的诚实度是本段最锋利处。
 **读者视角提示**：这段独白是下一段冷淡行为的直接动因；读他回程话语时要记得他刚做完这次自我剖析。
 
-> **原句 10:** "“It’s been a long day,” I tell the woman beside me, my tone cool and detached, inviting no further conversation. “We don’t need to make conversation for the sake of it.”"
-**中文理解**：他冷淡疏离地说今天很漫长，不必为了聊天而聊天，明确拒谈。
-**关键词**：long day / cool and detached / for the sake of it
-**为什么这样写**：cool and detached 是他刻意设定的语气标签；for the sake of it 的修辞把闲聊定性为无谓，筑墙意图写在台词上。
-**读者视角提示**：Summer 的沉默回应在下段；他的筑墙在此后被公寓实景逐步拆解。
-
-> **原句 11:** "Nothing has happened, and nothing will happen. Summer is my student—my twenty-three-year-old student—and it’s about time I started treating her that way."
+> **原句 10:** "Nothing has happened, and nothing will happen. Summer is my student—my twenty-three-year-old student—and it’s about time I started treating her that way."
 **中文理解**：他对自己说没发生过任何事、也不会发生；她是我的学生，我二十三岁的学生，该按那样对待她了。
 **关键词**：Nothing has happened / nothing will happen / twenty-three-year-old student / treating her that way
 **为什么这样写**：双重否定是自我催眠的句式；年龄修饰语把师生边界量化到可核对的数字。
 **读者视角提示**：这句是他在回程前的最后自律宣言；与章末“would have been safer in darkness”的担忧对读，效果是自律系统全面失守。
+
+> **原句 11:** "“It’s been a long day,” I tell the woman beside me, my tone cool and detached, inviting no further conversation. “We don’t need to make conversation for the sake of it.”"
+**中文理解**：他冷淡疏离地说今天很漫长，不必为了聊天而聊天，明确拒谈。
+**关键词**：long day / cool and detached / for the sake of it
+**为什么这样写**：cool and detached 是他刻意设定的语气标签；for the sake of it 的修辞把闲聊定性为无谓，筑墙意图写在台词上。
+**读者视角提示**：Summer 的沉默回应在下段；他的筑墙在此后被公寓实景逐步拆解。
 
 > **原句 12:** "“That isn’t necessary. It’s close. I walk home later all the time."
 **中文理解**：回程下车后他坚持要送她回家，她说不必、很近、自己老是走回去。
@@ -85,13 +85,13 @@ modified: "2026-12-13"
 **为什么这样写**：两个短句先拒好意再给理由；all the time 的日常化口吻显示她对夜路的习以为常，正是他担忧的来源。
 **读者视角提示**：这是送人回家冲突的起点；下段她的长段账目独白会把拒绝升格为尊严问题。
 
-> **原句 14:** "“My family struggles just to make ends meet,” she explains, speaking very slowly. “Me getting this scholarship and having the chance to pursue my art without taking on a mountain of debt was a miracle. On top of the conservation job, I clean an office at night so I can afford to eat."
+> **原句 13:** "“My family struggles just to make ends meet,” she explains, speaking very slowly. “Me getting this scholarship and having the chance to pursue my art without taking on a mountain of debt was a miracle. On top of the conservation job, I clean an office at night so I can afford to eat."
 **中文理解**：她缓慢地解释：家人只求收支平衡；她得奖学金免债学艺术是奇迹；在实验室工作之外，她夜里还打扫办公室才能吃饭。
 **关键词**：make ends meet / mountain of debt / clean an office at night / afford to eat
 **为什么这样写**：slowly 的语速标记她在压住情绪；miracle 一词把奖学金写成不可浪费的幸运，正是她拒绝同情的底气。
 **读者视角提示**：这段账目是全章最长的独白；与他随后“increase secondary staffing budget”的提议形成对照，他试图用钱解决问题，她拒绝被定价。
 
-> **原句 15:** "Despite living only a mile away, I have never ventured into this part of town. I’m instantly on guard as I pull into the parking lot, easing the van over potholes and rough patches in the asphalt."
+> **原句 14:** "Despite living only a mile away, I have never ventured into this part of town. I’m instantly on guard as I pull into the parking lot, easing the van over potholes and rough patches in the asphalt."
 **中文理解**：公寓离 Orwick 只一英里，他从未到过这片城区；车开进停车场时立刻警戒，在坑洼路面上小心绕行。
 **关键词**：only a mile away / never ventured / instantly on guard / potholes
 **为什么这样写**：mile 与 never 的对比把地理邻近与认知空白并置；potholes 的路况细节让“不安全”落到轮胎上。

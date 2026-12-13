@@ -13,17 +13,17 @@ modified: "2026-12-13"
 - **叙事手法**：暴洪预警作为封闭空间的理由，速写本认人作中段，亲吻以四词问句引爆。
 
 ## 精读
-> **原句 1:** "I anticipated that having her here would be difficult, but not as difficult as her not being here. It was a calculated attempt to stem my obsession, which was rapidly spiraling out of control, and it half worked."
-**中文理解**：他原以为她在这里会难，结果她不在更难；刻意拉开距离想遏制迅速失控的执念，只成了一半。
-**关键词**：anticipated / calculated attempt / stem my obsession / spiraling out of control / half worked
-**为什么这样写**：预期与结果的双重落空先给判断；half worked 的保留显示策略的部分有效性只在安全层面。
-**读者视角提示**：这一结论是本章的总前提；后面他的限时相处、夜探画室都从这里出发。
-
-> **原句 2:** "While Summer has been living under my roof for a few days now, the time we’ve actually spent together has been minimal."
+> **原句 1:** "While Summer has been living under my roof for a few days now, the time we’ve actually spent together has been minimal."
 **中文理解**：她住进他屋檐下数日，两人实际相处时间极少。
 **关键词**：living under my roof / a few days / minimal
 **为什么这样写**：同住与相处时间的反差是本章的核心张力；minimal 一词的量化感为后文的记忆细节作铺垫。
 **读者视角提示**：这句与下段他记忆她的脚步声、白描咖啡香气互为因果：相处少，记忆反而更深。
+
+> **原句 2:** "I anticipated that having her here would be difficult, but not as difficult as her not being here. It was a calculated attempt to stem my obsession, which was rapidly spiraling out of control, and it half worked."
+**中文理解**：他原以为她在这里会难，结果她不在更难；刻意拉开距离想遏制迅速失控的执念，只成了一半。
+**关键词**：anticipated / calculated attempt / stem my obsession / spiraling out of control / half worked
+**为什么这样写**：预期与结果的双重落空先给判断；half worked 的保留显示策略的部分有效性只在安全层面。
+**读者视角提示**：这一结论是本章的总前提；后面他的限时相处、夜探画室都从这里出发。
 
 > **原句 3:** "Flash Flood Warning: All classes canceled, all nonessential campus facilities closed, all faculty, staff, and students are instructed to shelter in place until 4 p.m. today unless otherwise notified."
 **中文理解**：暴洪预警原文：所有课程取消，非必要校园场所关闭，师生员工下午四点前就地避险，除非另行通知。

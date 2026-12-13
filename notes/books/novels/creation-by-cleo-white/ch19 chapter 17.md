@@ -37,23 +37,23 @@ modified: "2026-12-13"
 **为什么这样写**：物件清单按画家的工作流排列，space heater 的细节说明他考虑了季节与习惯；brand-new 的全新感与顶级颜料段呼应。
 **读者视角提示**：这一间原是日光室兼 Leo 的家庭修复帐篷所在地；改画室的改造在本章内完成，没有施工描写。
 
-> **原句 5:** "Even if my insecurities say otherwise, in my heart, I know Leo wouldn’t have done something of this magnitude unless he cares about me. Deeply."
+> **原句 5:** "Neither of us has acknowledged the undercurrent of something deeper between us, but it’s there. I feel it. Every time I look at him, speak to him, or even sit in the same room as him, it’s there."
+**中文理解**：两人都未承认彼此间更深的 undercurrent，但它在；她感觉得到，每次看他、跟他说话、甚至同处一室，它都在。
+**关键词**：acknowledged / undercurrent / I feel it / same room as him
+**为什么这样写**：三项触发场景排比把 undercurrent 写成环境变量；it’s there 的重复是她确定性累积的方式。
+**读者视角提示**：这一段与下章的互表心意可在叙事上呼应；本章只命名存在，不命名内容。
+
+> **原句 6:** "Even if my insecurities say otherwise, in my heart, I know Leo wouldn’t have done something of this magnitude unless he cares about me. Deeply."
 **中文理解**：即便她的不安全感唱反调，她心里知道 Leo 不会做这么大的事除非他在乎她，很深地在乎。
 **关键词**：insecurities / something of this magnitude / cares about me / Deeply
 **为什么这样写**：Deeply 独立成句加深程度；magnitude 的分量词把画室与后勤一并纳入证据链。
 **读者视角提示**：这句是她对画室规模的情感结算；下段的 fairy tale 反思紧接其后。
 
-> **原句 6:** "Fairy tale or not, it doesn’t mean there will be any happily-ever-afters in our future. It’s clear Leo is trying to deny it, trying to pretend this isn’t happening. He’s trying to push me away while keeping me safe at the same time, and I can’t fault him for it."
+> **原句 7:** "Fairy tale or not, it doesn’t mean there will be any happily-ever-afters in our future. It’s clear Leo is trying to deny it, trying to pretend this isn’t happening. He’s trying to push me away while keeping me safe at the same time, and I can’t fault him for it."
 **中文理解**：不管是不是童话，未来也未必有 happily-ever-afters；Leo 显然在否认、假装此事不存在，一边推开她一边保她安全，她不怪他。
 **关键词**：Fairy tale or not / happily-ever-afters / push me away while keeping me safe
 **为什么这样写**：push away 与 keeping safe 的并置是整段的张力公式；can’t fault 的宽容是她对他否认行为的定性。
 **读者视角提示**：这段是她对两人关系的最大胆的命名；将其与 ch10 的 Leo 自我约束宪法对照读。
-
-> **原句 7:** "Neither of us has acknowledged the undercurrent of something deeper between us, but it’s there. I feel it. Every time I look at him, speak to him, or even sit in the same room as him, it’s there."
-**中文理解**：两人都未承认彼此间更深的 undercurrent，但它在；她感觉得到，每次看他、跟他说话、甚至同处一室，它都在。
-**关键词**：acknowledged / undercurrent / I feel it / same room as him
-**为什么这样写**：三项触发场景排比把 undercurrent 写成环境变量；it’s there 的重复是她确定性累积的方式。
-**读者视角提示**：这一段与下章的互表心意可在叙事上呼应；本章只命名存在，不命名内容。
 
 > **原句 8:** "I thought you were all sophisticated and cultured, Prince Leopold. Don’t you know pumpkin pie when you see it?"
 **中文理解**：她端出南瓜派调侃：我以为你 sophisticated 又 cultured，Leopold 王子；你认不出南瓜派吗？

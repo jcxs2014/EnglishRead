@@ -25,17 +25,17 @@ modified: "2026-12-13"
 **为什么这样写**：identified only 强调信息极少；三项协定并列说明这是一次正规交易而非玩笑。
 **读者视角提示**：Mr. Benedict 的姓氏与国王 Benedict 相同，本章不点破；读者按文本理解即可，不需在此猜测买家。
 
-> **原句 3:** "What if it all works out?"
-**中文理解**：在归因轮番灾难假设后，她转念：万一一切顺利呢？
-**关键词**：What if it all works out
-**为什么这样写**：极短问句与前三句 What if 的连排形成反转；works out 把希望写成可计算的选项。
-**读者视角提示**：这是她在结账冻结时的自我说服方式；她最终刷卡买下所有画材。
-
-> **原句 4:** "After crying a bit, I called my mother. Then Blair. Then both of my sisters. Then my grandmother. Then my mother again."
+> **原句 3:** "After crying a bit, I called my mother. Then Blair. Then both of my sisters. Then my grandmother. Then my mother again."
 **中文理解**：哭了一会儿后，她依次打给妈妈、Blair、两个妹妹、祖母、又打回妈妈那里。
 **关键词**：called my mother / Then Blair / Then my grandmother / Then my mother again
 **为什么这样写**：名单式排比把狂喜的传播路径写成可数的电话顺序；again 的重复显示她的兴奋程度不减反增。
 **读者视角提示**：这串名单是她的支持网全图；二度打给妈妈与后文她阻止家人还旅费的模式一致。
+
+> **原句 4:** "What if it all works out?"
+**中文理解**：在归因轮番灾难假设后，她转念：万一一切顺利呢？
+**关键词**：What if it all works out
+**为什么这样写**：极短问句与前三句 What if 的连排形成反转；works out 把希望写成可计算的选项。
+**读者视角提示**：这是她在结账冻结时的自我说服方式；她最终刷卡买下所有画材。
 
 > **原句 5:** "A gash several inches long is sliced right down the center of my palm."
 **中文理解**：手掌正中央被划出一道几英寸长的深口。
