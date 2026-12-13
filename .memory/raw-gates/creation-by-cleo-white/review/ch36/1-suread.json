@@ -1,0 +1,67 @@
+{
+ "book": "creation-by-cleo-white",
+ "chapter": "ch36",
+ "text": "notes/books/novels/creation-by-cleo-white/text/ch36_chapter_33.txt",
+ "facts": [
+  {
+   "fact": "Eric问她是否参加Rosander揭幕。",
+   "anchor": "Will you be at the unveiling of the Rosander?”",
+   "start": 1209,
+   "end": 1255
+  },
+  {
+   "fact": "她说航班平安夜起飞。",
+   "anchor": "My flight leaves on Christmas Eve.",
+   "start": 1436,
+   "end": 1470
+  },
+  {
+   "fact": "Eric问是否因为Leopold。",
+   "anchor": "Is it because of Leopold?”",
+   "start": 1665,
+   "end": 1691
+  },
+  {
+   "fact": "她说该回家了。",
+   "anchor": "I think it’s time for me to go home.”",
+   "start": 4684,
+   "end": 4721
+  },
+  {
+   "fact": "Eric临别说他是个绝对的傻瓜。",
+   "anchor": "He’s an absolute idiot.",
+   "start": 6139,
+   "end": 6162
+  },
+  {
+   "fact": "国家美术馆来信：她无题作品入选冬季展。",
+   "anchor": "We are pleased to inform you that your untitled submission has been selected to appear in this year’s Winter Exhibition, which is dedicated to honoring Europe’s most promising artists across all fine art mediums.",
+   "start": 10003,
+   "end": 10215
+  },
+  {
+   "fact": "三千多投稿只收二十件。",
+   "anchor": "The committee received over three thousand submissions this year, of which we were only able to accept twenty.",
+   "start": 10216,
+   "end": 10326
+  },
+  {
+   "fact": "她说自己没投稿。",
+   "anchor": "I didn’t submit anything.",
+   "start": 12017,
+   "end": 12042
+  },
+  {
+   "fact": "信箱刻着两人的名字。",
+   "anchor": "L. Ashwell & S. Johnson.",
+   "start": 17248,
+   "end": 17272
+  },
+  {
+   "fact": "信封里纸条写Come in。",
+   "anchor": "Come in.",
+   "start": 17696,
+   "end": 17704
+  }
+ ]
+}

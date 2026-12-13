@@ -88,7 +88,7 @@ modified: "2026-12-13"
 > **原句 13:** "Something shifts inside me, an instinctive desire to please coupled with the need to prove him wrong. Before I can stop myself or think better of it, I’m speaking aloud, my words ringing in the stillness of the room. “Because perfection was boring.”"
 **中文理解**：我体内有什么 shifting 了，一种想要讨好他的本能欲望，加上想要证明他错了的需要；还没等我拦住自己或想清楚，我就开口说话了，话语在房间的静默里回响：“因为完美很无聊。”
 **关键词**：instinctive desire to please / prove him wrong / Before I can stop myself / Because perfection was boring
-**为什么这样写**：desire to please 与 prove him wrong 两个动机并存，把答题写成她的本能而非理性选择；Before I can stop myself 的失控节奏与一句斩钉截铁的短答形成爆点，perfection was boring 六个词是本章最锋利的一句台词。
+**为什么这样写**：desire to please 与 prove him wrong 两个动机并存，把答题写成她的本能而非理性选择；Before I can stop myself 的失控节奏与一句斩钉截铁的短答形成爆点，perfection was boring 四个词是本章最锋利的一句台词。
 **读者视角提示**：这句话之后 Leopold 只回了一个词 Continue；记住她的答案是即兴的，后文展开的长段论述是被逼出来的，不是事先准备好的发言。
 
 > **原句 14:** "“Mannerism is what resulted from artists beginning to rebel against those principles,” I continue, a little more confident now. “They exaggerated things on purpose and deliberately composed paintings to feel off-balance. Figures were too long, poses too unnatural… they broke the principles expected of art at that time. It wasn’t that they weren’t capable of realism; they just chose to deviate from it.”"

@@ -68,7 +68,7 @@ modified: "2026-12-13"
 **读者视角提示**：这句之后他面临 fence 上的选择（向前或向后）；亲吻是他向前一步的选择。
 
 > **原句 10:** "It’s the faintest ghost of a kiss, hardly anything at all. It’s still enough."
-**中文理解**：那是最 faint 的 ghost 之吻，几乎什么都不是；但已经足够了。
+**中文理解**：那是最轻微的一吻，几乎什么都不是；但已经足够了。
 **关键词**：faintest ghost of a kiss / hardly anything at all / still enough
 **为什么这样写**：ghost 的轻盈与 enough 的满足并置，把强度写成主观门槛的下降；短句独立是叙述的停顿点。
 **读者视角提示**：此吻是她主动踮脚完成的第一吻；下段他的回吻才是全章真正的接吻主段。

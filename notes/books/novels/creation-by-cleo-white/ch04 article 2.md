@@ -9,7 +9,7 @@ modified: "2026-12-13"
 - **一句话概括**：第二篇虚构报纸报道 Rosander 失落巨作在教堂义卖中被发现、周一 NAHPC 听报告、周三获批，将于一月在 Wyngate 国家美术馆揭幕。
 - **情感弧线位置**：公共叙事章——把 ch03 的私人 funding 秘密与画作来历，翻译成报纸上人人可见的官方版本。
 - **Tropes 兑现/反转**：兑现 Article 1 预告的“名人婚姻后全球目光”；本章明牌 Prince Leopold 身份与十年任教经历。
-- **人物弧线**：Leopold 在公共报道里是幕后技术骨干（highly technical），与他本人避开 presenting 的选择彼此印证。
+- **人物弧线**：Leopold 在公共报道里是幕后技术骨干（highly technical），与他本人避开亲自上台的选择彼此印证。
 - **叙事手法**：新闻腔长句 + “Until now.” 独立断句转折 + 星期推进（Monday→Wednesday）的时间线收束。
 
 ## 精读
@@ -46,14 +46,14 @@ modified: "2026-12-13"
 > **原句 6:** "On Monday, members of Stelland’s National Arts and Humanities Preservation Commission (NAHPC) gathered to hear a formal presentation outlining a proposed conservation plan for Rosander’s lost masterpiece by renowned art historian and conservator Kian Gilles-McCauliffe, whose work in the field of historic restoration has earned international recognition."
 **中文理解**：周一，Stelland 国家艺术与人文保护委员会（NAHPC）的成员们汇聚一堂，听取由著名艺术史学家兼修复师 Kian Gilles-McCauliffe 做的一场正式报告，报告勾勒了 Rosander 失落巨作的拟议修复计划；他在历史修复领域的工作赢得了国际声誉。
 **关键词**：National Arts and Humanities Preservation Commission / formal presentation / proposed conservation plan / lost masterpiece / international recognition
-**为什么这样写**：机构全名与缩写 NAHPC 一次交代，Monday 把官方程序钉在星期上；renowned 与 international recognition 双重修饰 Kian，让 presenting 者在公共报道中获得正式头衔。
+**为什么这样写**：机构全名与缩写 NAHPC 一次交代，Monday 把官方程序钉在星期上；renowned 与 international recognition 双重修饰 Kian，让上台演讲者在公共报道中获得正式头衔。
 **读者视角提示**：Monday 与 Wednesday 是本章的日历骨架；ch03 里“meeting is in two hours”说的是同一场周一的会——报纸版把它补上了星期。
 
 > **原句 7:** "To further emphasize the cultural importance of the project, Gilles-McCauliffe was joined by a very notable collaborator, His Royal Highness Prince Leopold. The king’s younger brother is famously private and rarely participates in public royal engagements."
 **中文理解**：为进一步强调该项目的文化重要性，Gilles-McCauliffe 得到一位非常显赫的合作者加入——His Royal Highness Prince Leopold；国王的弟弟以为人低调闻名，很少参与公共王室活动。
 **关键词**：cultural importance / notable collaborator / His Royal Highness / famously private / rarely participates
 **为什么这样写**：further emphasize 是官方口径的自我说明——王子的出现被明确写成造势手段；famously private 与 rarely participates 两词反手把他的低调写成新闻价值，越不露面、露面越有分量。
-**读者视角提示**：与 ch03 对照看：Leopold 在私人场合拒绝 presenting，公共报道却把他列为 collaborator；两种叙述并不矛盾，差异在“谁站上讲台”与“谁在项目里挂名”。
+**读者视角提示**：与 ch03 对照看：Leopold 在私人场合拒绝亲自上台演讲，公共报道却把他列为 collaborator；两种叙述并不矛盾，差异在“谁站上讲台”与“谁在项目里挂名”。
 
 > **原句 8:** "For more than a decade, he has worked at Orwick University as a professor of art history and a conservation specialist. Trained in the handling, preservation, and restoration of historic artworks, the prince has developed considerable expertise within the field and has contributed to several notable conservation projects throughout his academic career."
 **中文理解**：十多年来，他在 Orwick University 任艺术史教授兼修复专家；他受过历史艺术品的搬运、保存与修复训练，在该领域练就了相当的专长，并在学术生涯中参与了多个重要的修复项目。
