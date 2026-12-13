@@ -62,7 +62,7 @@ modified: "2026-12-13"
 **中文理解**：她重复一遍「出版人」这个词；他的笑能点亮圣诞树，说：我的宝贝 Stephanie，意思是说，我现在拥有了 Orchard Valley Clarion。
 **关键词**：Publisher / lit up a Christmas tree / own the Orchard Valley Clarion
 **为什么这样写**：Publisher（出版人）一词从页眉上被她拎出来单独重复：这是新头衔，也是新身份。lit up a Christmas tree（点亮圣诞树）把他的得意写成节日灯火：不是自满，是孩子炫耀新玩具的亮度。own the Clarion（拥有 Clarion）四个字把资产与梦想一起交出——他买的不是报纸，是他要守一辈子的地方。
-**读者视角提示**：读者把这份得意与他的谨慎并排看：他藏了这么久的秘密，在办公室当众揭开；这一刻他交给她的，不只是喜讯，是他三年没说出口的计划。
+**读者视角提示**：读者把这份得意与他的谨慎并排看：他藏了这么久的秘密，在办公室当众揭开；这一刻他交给她的，不只是喜讯，是他一直被禁止说出口的收购计划。
 
 > **原句 8:** "“My dream’s got a mortgage attached,” he told her wryly. “A lot of folks think I’m an idiot to risk so much of my future on a medium that’s said to be dying. Newspapers are folding all over the country.”"
 
