@@ -1,0 +1,55 @@
+{
+  "book": "the-curse-of-feathers-by-kimberly-bea",
+  "chapter": "ch22",
+  "text": "text/ch22_22.txt",
+  "facts": [
+    {
+      "fact": "叙述者一家在有破洞屋顶、门脱铰的渔 hut 只停留了一夜（数量逐字：one night；关系：叙述者与兄弟们同行）。",
+      "anchor": "We spent but one night in that fishing hut",
+      "start": 25,
+      "end": 67
+    },
+    {
+      "fact": "叙述者切开熊皮，为全家做粗手套，并在靴子里塞皮作衬里御寒（关系：叙述者照料兄弟们）。",
+      "anchor": "I cut up the bearskin and fashioned rough mittens for us all and lining to stick inside our boots.",
+      "start": 482,
+      "end": 580
+    },
+    {
+      "fact": "Jakob 因脚上水泡咒骂（动作：swore；对象：脚上的水泡；关系：Jakob 为兄弟之一）。",
+      "anchor": "Jakob swore at the blisters on his feet.",
+      "start": 1544,
+      "end": 1584
+    },
+    {
+      "fact": "Ulrich 把叙述者的手从自己下巴上拿开并捏了一下手，虚弱地笑着（动作：took my hand off his chin and squeezed it once；关系：兄妹）。",
+      "anchor": "Ulrich took my hand off his chin and squeezed it once, smiling weakly.",
+      "start": 3092,
+      "end": 3162
+    },
+    {
+      "fact": "众人最终在 Grasten 附近林中选定猎人小屋定居，该小屋离 Slotssoen Lake 不远（地点逐字：outside of Grasten, not far from the Slotssoen Lake）。",
+      "anchor": "in the forest outside of Grasten, not far from the Slotssoen Lake",
+      "start": 4879,
+      "end": 4944
+    },
+    {
+      "fact": "每天太阳升起时，兄弟们都变成鸟并飞走（频率/时点逐字：Every morning when the sun came up；关系：叙述者的兄弟们）。",
+      "anchor": "Every morning when the sun came up, the boys became birds and the birds flew away.",
+      "start": 5365,
+      "end": 5447
+    },
+    {
+      "fact": "Niklaus 说他们天鹅形态时以蛙、虫和沼泽草为食（食物清单逐字：frogs, worms, and marsh grass）。",
+      "anchor": "In swan form, we feast on frogs, worms, and marsh grass.",
+      "start": 6752,
+      "end": 6808
+    },
+    {
+      "fact": "Niklaus 作势要把炖菜碗扔向叙述者时，Ruben 用一只手（single hand）制止两人（动作：stopped us；关系：兄弟间拦阻）。",
+      "anchor": "Ruben stopped us with a single hand.",
+      "start": 7246,
+      "end": 7282
+    }
+  ]
+}
