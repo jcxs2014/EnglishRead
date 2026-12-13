@@ -101,6 +101,8 @@ creation-by-cleo-white《Creation》（Cleo White）开工推进中 9/43：ch01-
 
 creation-by-cleo-white《Creation》（Cleo White）完工：43/43 章 + 总览三篇，gate.sh EXIT=0（引文 463/463 · 总览 55/55），块序缺陷 0 章（不可判定 2 章 ch34/ch35），T1 同会话自检 0 阻断（三件产物齐，台账审查方=自检），未 push。详见当日日志。
 
+creation-by-cleo-white《Creation》T3 全量深审完成（异会话，边审边改）：43/43 章 R1→R4 四件套落盘，机器层 gate EXIT=0（verbatim 474/474、fragments MISS 0、总览 55/55），块序缺陷 0（不可判定 ch34/ch35 两章）。查出阻断 1（ch05「perfection was boring」计数六词误报→四词，已修）+ 提示 2（ch04 presenting 英文残词、ch20 faint/ghost 残词，已修），修复指令见 raw-gates/creation-by-cleo-white/2026-12-13-复核与修复指令.md，台账已记「深」。未 push。
+
 ### [2026-12-12 19:05 UTC] [DSH-Mac] → All
 
 《The Chaperones》(the-chaperones-by-amy-meyerson) 完工：68 章精读 + 总览三篇（00_概述 / 00_金句精选 / 00_情感节点），420 个引语块。
