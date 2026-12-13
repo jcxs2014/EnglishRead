@@ -1,0 +1,55 @@
+{
+  "book": "the-coldest-war-by-m-p-woodward",
+  "chapter": "ch47",
+  "text": "ch47_chapter_45.txt",
+  "facts": [
+    {
+      "fact": "幕僚长 Arnie van Damm 在总统专车内倾斜 iPad 让总统 Jack Ryan 看头条新闻，并逐条翻过一连串尖锐的封面标题。",
+      "anchor": "Arnie van Damm angled the iPad so Jack Ryan could see the headlines, then flicked through one brutal cover line after another.",
+      "start": 79,
+      "end": 205
+    },
+    {
+      "fact": "Jack Ryan 拒绝立即召开记者会，称现在不能谈，以免影响其思考。",
+      "anchor": "We’re not talking to the press,” Ryan said. “Not yet. I can’t let that cloud my thinking.",
+      "start": 2839,
+      "end": 2928
+    },
+    {
+      "fact": "Jack Ryan 指示让 MacLennan、Fingleton 和 Dickinson 出镜商业与一般新闻网，避开党派节目，聚焦经济议题。",
+      "anchor": "MacLennan, Fingleton, and Dickinson out there on the networks—business and general news. Stay off the partisan shows. Let’s keep the focus on economics.",
+      "start": 3948,
+      "end": 4100
+    },
+    {
+      "fact": "General Gill 告诉 Jack Ryan，美俄双方翻译已待命，Yermilov 已就位等待热线通话。",
+      "anchor": "Our interpreters and theirs are standing by, Mr. President. Yermilov is on deck.",
+      "start": 6006,
+      "end": 6086
+    },
+    {
+      "fact": "General Gill 转述 Cheyenne Mountain 的确认：失联侦察机最后一个确认事件是白令海上空加油，之后进入 EMCON 且从未打开应答机。",
+      "anchor": "Cheyenne Mountain confirms the last positive event: tanker refuel over the Bering, then she went EMCON—emissions control—and never lit a transponder.",
+      "start": 6771,
+      "end": 6920
+    },
+    {
+      "fact": "Gill 称搜索框正在划定，飞机最可能坠落在 Svalbards 与俄罗斯 Franz Josef 之间，团队将在一小时内拿出结果。",
+      "anchor": "We’re assembling a search box. Most likely went down somewhere between the Svalbards and Russian Franz Josef. The team will have something for you within an hour.",
+      "start": 7657,
+      "end": 7819
+    },
+    {
+      "fact": "Bob Burgess 称针对俄方星座的网络工具还需要一周，才能获得更坚实的访问权限。",
+      "anchor": "Give us a week and we’ll have firmer access.",
+      "start": 11132,
+      "end": 11176
+    },
+    {
+      "fact": "Bob Burgess 向总统 Jack Ryan 建议将 Eleventh Airborne 和 Second Marines 前移，趁现在加强部署。",
+      "anchor": "Mr. President, I recommend we move the Eleventh Airborne and Second Marines forward. We need to bulk up now while we can.",
+      "start": 14679,
+      "end": 14800
+    }
+  ]
+}

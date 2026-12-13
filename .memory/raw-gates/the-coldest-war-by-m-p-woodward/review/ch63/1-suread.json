@@ -1,0 +1,55 @@
+{
+  "book": "the-coldest-war-by-m-p-woodward",
+  "chapter": "ch63",
+  "text": "ch63_chapter_61.txt",
+  "facts": [
+    {
+      "fact": "Katie查看油量时仅剩四分之一箱（A quarter tank），所有备用油罐已丢弃，她不确定这点燃油是否足够。",
+      "anchor": "A quarter tank. She wasn’t sure it would be enough. All the spare cans had been jettisoned.",
+      "start": 1527,
+      "end": 1618
+    },
+    {
+      "fact": "Becket下令散开警戒：Corbyn负责右侧扇区（right arc），Healey负责左侧，高低空域都要监视，预料旋翼气流或运行灯光接近。",
+      "anchor": "Corbyn, right arc! Healey, left! Eyes high and low—expect rotor wash or running lights.",
+      "start": 2659,
+      "end": 2746
+    },
+    {
+      "fact": "Katie把Ski-Doo轻轻开进粉雪堆，用手套铲雪覆盖发动机罩，以消除热信号。",
+      "anchor": "Katie kicked the throttle lightly, nosing the machine into a drift of powder, then began shoveling snow over the engine housing with her gloves.",
+      "start": 2900,
+      "end": 3044
+    },
+    {
+      "fact": "Becket把IR单筒递给Katie，认出接近的车辆是BV206s、属挪威部队，是友军。",
+      "anchor": "He handed her the IR monocular with a smile. “BV206s. Norwegian. Those are the good guys.”",
+      "start": 3775,
+      "end": 3865
+    },
+    {
+      "fact": "因双方无无线电联络且要避免误伤，Becket和部下向空中发射了three枚照明弹。",
+      "anchor": "With no radio comms between them and wanting to avoid a blue-on-blue disaster, Becket and his men fired three flares into the air.",
+      "start": 3962,
+      "end": 4092
+    },
+    {
+      "fact": "Katie和Becket会合了主力部队，约有a hundred and fifty名士兵，美军与挪威军在雪地迷彩中混杂得难以分辨。",
+      "anchor": "Maybe a hundred and fifty soldiers—Americans and Norwegians mingled so thoroughly in their snow camo it was impossible to tell them apart.",
+      "start": 5202,
+      "end": 5340
+    },
+    {
+      "fact": "Rourke展示地图称部队命令是组建阻滞部队（blocking force）：俄军正从northeast方向移动，其目标将是Svalbards，他们是挡在路上的减速带。",
+      "anchor": "Rourke nodded and brought up a map—featureless except for their position dot and the direction of approach. “Orders are to form a blocking force. Russians are moving from the northeast—we think there’s a forward base somewhere on the ice. Their objective will be the Svalbards. We’re the speed bump.”",
+      "start": 6898,
+      "end": 7198
+    },
+    {
+      "fact": "Rourke追问来袭物时，报告者答道是多架俄罗斯直升机来袭。",
+      "anchor": "Helicopters. Russian. Multiple.",
+      "start": 8116,
+      "end": 8147
+    }
+  ]
+}

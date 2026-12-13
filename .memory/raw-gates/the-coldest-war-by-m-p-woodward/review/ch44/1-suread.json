@@ -1,0 +1,55 @@
+{
+  "book": "the-coldest-war-by-m-p-woodward",
+  "chapter": "ch44",
+  "text": "ch44_chapter_42.txt",
+  "facts": [
+    {
+      "fact": "特工叫醒Ryan总统：Liberty Crossing和五角大楼要求他接入保密线路。",
+      "anchor": "Liberty Crossing and the Pentagon request your presence on the wire.",
+      "start": 396,
+      "end": 464
+    },
+    {
+      "fact": "Kim Ngo向Ryan汇报：回收北极浮标数据显示2.75 MeV和1.37 MeV两条尖锐伽马线，共同指向sodium-24。",
+      "anchor": "The buoy data shows two sharp gamma lines, 2.75 MeV and 1.37 MeV. Together they fingerprint sodium-24.",
+      "start": 4021,
+      "end": 4123
+    },
+    {
+      "fact": "Kim Ngo判断：这是海水持续中子活化的证据，而非受损反应堆泄漏。",
+      "anchor": "This is evidence of ongoing neutron activation of seawater, not a bruised reactor bleeding out.",
+      "start": 4362,
+      "end": 4457
+    },
+    {
+      "fact": "Mary Pat Foley汇报：隔夜俄军向芬兰边境方向出现新的部队调动。",
+      "anchor": "Overnight we saw new force movements toward the Finnish line.",
+      "start": 5796,
+      "end": 5857
+    },
+    {
+      "fact": "Kim Ngo评估：干扰将至少两周内持续构成障碍。",
+      "anchor": "Our best assessment is that jamming will remain a barrier for at least two weeks.",
+      "start": 6805,
+      "end": 6886
+    },
+    {
+      "fact": "Burgess与Gill建议：派Nimitz及其余Carrier Strike Group Three进入Bering海峡。",
+      "anchor": "send her and the rest of Carrier Strike Group Three into the Bering choke",
+      "start": 8811,
+      "end": 8884
+    },
+    {
+      "fact": "Ryan回应：同意派Nimitz，但拒绝升至DEFCON Two。",
+      "anchor": "Yes to the Nimitz,” he said. “No to DEFCON Two.",
+      "start": 9219,
+      "end": 9266
+    },
+    {
+      "fact": "Delaney介绍GhostHawk飞行员：Sarah Tucker是空军少校，且各方面表现都显示她非常出色。",
+      "anchor": "Sarah Tucker, Air Force major. Everything we know about her suggests she’s very good.",
+      "start": 11396,
+      "end": 11481
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "book": "the-coldest-war-by-m-p-woodward",
+  "chapter": "ch64",
+  "text": "ch64_chapter_62.txt",
+  "facts": [
+    {
+      "fact": "另有两艘Zubr气垫登陆舰在旗舰后three hundred meters处跟进。",
+      "anchor": "Two additional Zubrs were flying—is that what this should be called?—three hundred meters behind this, the flagship.",
+      "start": 381,
+      "end": 497
+    },
+    {
+      "fact": "货舱甲板上的BTR-80步兵战车被锁链固定成two rows，在红色灯光下呈幽灵般的绿色车体。",
+      "anchor": "BTR-80 infantry fighting vehicles were chained down in two rows, their green hulls ghostly under red lamps.",
+      "start": 1114,
+      "end": 1221
+    },
+    {
+      "fact": "干扰屏障就位后，NATO不会察觉俄方到来。",
+      "anchor": "With the jamming curtain in place, NATO would never see them coming.",
+      "start": 1423,
+      "end": 1491
+    },
+    {
+      "fact": "Taranov任命Panarin担任此次任务的commodore。",
+      "anchor": "Taranov had appointed him as the commodore for this mission.",
+      "start": 1610,
+      "end": 1670
+    },
+    {
+      "fact": "Taranov的brother-in-law亲自向Taranov通报了被盗的NATO OPLAN。",
+      "anchor": "Taranov’s brother-in-law had briefed him personally on the purloined NATO OPLAN.",
+      "start": 2377,
+      "end": 2457
+    },
+    {
+      "fact": "Kolibri One报告热成像接触到约thirty vehicles的轻步兵与Arctic mobility部队。",
+      "anchor": "Approximately thirty vehicles. Light infantry. Arctic mobility.",
+      "start": 4330,
+      "end": 4393
+    },
+    {
+      "fact": "Taranov当场许可Kolibri开火，命令他们攻击NATO阵地并在分散前摧毁他们。",
+      "anchor": "You are cleared to engage. Attack the NATO position. Destroy them before they scatter.",
+      "start": 4750,
+      "end": 4836
+    },
+    {
+      "fact": "Taranov命令Panarin调整航向，让整个分队包抄敌军侧翼，并收拾任何幸存者。",
+      "anchor": "Adjust course. Bring us onto their flank, the whole squadron. We will mop up any survivors.",
+      "start": 5071,
+      "end": 5162
+    }
+  ]
+}

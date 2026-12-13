@@ -1,0 +1,55 @@
+{
+  "book": "the-coldest-war-by-m-p-woodward",
+  "chapter": "ch60",
+  "text": "ch60_chapter_58.txt",
+  "facts": [
+    {
+      "fact": "Drago向总统Yermilov说明Penskyy在Helsinki securing微芯片且 acting under my direct orders",
+      "anchor": "Penskyy is back in Helsinki, securing the microchips needed for the next satellite tranche.",
+      "start": 652,
+      "end": 743
+    },
+    {
+      "fact": "Yermilov质问Arkhangelsk辐射病：last forty-eight hours内有ten hospital cases",
+      "anchor": "there were ten hospital cases in the last forty-eight hours",
+      "start": 1920,
+      "end": 1979
+    },
+    {
+      "fact": "Drago示意Volnar Energiya CEO Sidorov并称LNG carrier Svyatogor正approaching the Bering Strait",
+      "anchor": "The LNG carrier Svyatogor is approaching the Bering Strait now",
+      "start": 2614,
+      "end": 2676
+    },
+    {
+      "fact": "Drago称Severny Bastion疏浚ahead of schedule且exposed ground size为three soccer fields",
+      "anchor": "We now have exposed ground the size of three soccer fields above the ice.",
+      "start": 3061,
+      "end": 3134
+    },
+    {
+      "fact": "Popov称俄air defense crews已击落美方exclusion zone内的illegal reconnaissance aircraft并搜寻残骸",
+      "anchor": "Our air defense crews shot down their illegal reconnaissance aircraft over our exclusion zone.",
+      "start": 3753,
+      "end": 3847
+    },
+    {
+      "fact": "Drago称disinformation package将经Penskyy的LiveWire platform发出并回响TikTok、X和WeChat掩盖辐射扩散",
+      "anchor": "A disinformation package is being prepared. It will go out through Penskyy’s LiveWire platform.",
+      "start": 4688,
+      "end": 4783
+    },
+    {
+      "fact": "GRU信息称HOSTILE NATO RECOVERY TEAM击落naval infantry helicopter，坐标82 51 15 N/ 34 12 20 E",
+      "anchor": "HOSTILE NATO RECOVERY TEAM SHOT DOWN NAVAL INFANTRY HELICOPTER.",
+      "start": 5780,
+      "end": 5843
+    },
+    {
+      "fact": "Drago给brother-in-law Oleg回信下令FIND THEM. ELIMINATE THEM. DEPLOY MARINES. NO SURVIVORS. DRAGO.",
+      "anchor": "OLEG, FIND THEM. ELIMINATE THEM. DEPLOY MARINES. NO SURVIVORS. DRAGO.",
+      "start": 6163,
+      "end": 6232
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "book": "the-coldest-war-by-m-p-woodward",
+  "chapter": "ch62",
+  "text": "ch62_chapter_60.txt",
+  "facts": [
+    {
+      "fact": "Gideon Pike通过视频连线告知总统Ryan：俄方将在两小时后的安理会会议上宣布新的北极海洋岛屿",
+      "anchor": "going to announce their new Arctic Ocean island at the Security Council meeting in two hours,” Gideon Pike said over the video link.",
+      "start": 80,
+      "end": 212
+    },
+    {
+      "fact": "地图在Mendeleev Ridge远端标出红色三角点Severny Bastion，为俄方声称的北极延伸位置",
+      "anchor": "an extrapolation to a point with an angular red triangle labeled: Severny Bastion.",
+      "start": 635,
+      "end": 717
+    },
+    {
+      "fact": "NSA局长向总统Ryan报告克里姆林宫总参谋部发往北极部队的拦截通讯，出现新加密密钥但路由模式与以往重大演习前的行动命令吻合且更短",
+      "anchor": "Orders from the Kremlin General Staff. Directed at Arctic units. New encryption keys, but the routing patterns and meta-data match action orders. Same as before major exercises—only…shorter",
+      "start": 2764,
+      "end": 2953
+    },
+    {
+      "fact": "国防部长Burgess建议立即把Eleventh Airborne送上冰面，称芬兰和挪威已动员预备役、部队态势增长30倍且二者将守住边境，Svalbard是关键",
+      "anchor": "Finns and Norwegians have mobilized reserves—thirtyfold increases in their force posture. They’ll hold their borders. But Svalbard is the keystone. We need to get the Eleventh on the ice now.",
+      "start": 3196,
+      "end": 3387
+    },
+    {
+      "fact": "参联会主席Gill提醒Ryan：Eleventh的步兵营已随挪威部队部署在冰面构成阻滞力量，命令是守线；若俄军进入挪威领土则开火",
+      "anchor": "we already have a blocking force on the ice. Eleventh’s infantry battalion deployed with the Norwegians. Comms relays via the Virginia are faint but steady. Their orders stand: hold the line. If Russian units cross into Norwegian territory, they fire.",
+      "start": 4015,
+      "end": 4266
+    },
+    {
+      "fact": "Burgess警告Ryan：若俄军有Arkhangelsk部队和来自Petropavlovsk的水面单位支援，冰面美军将被以10对1、可能15对1的优势压倒",
+      "anchor": "those men are outnumbered ten, maybe fifteen to one.",
+      "start": 4410,
+      "end": 4462
+    },
+    {
+      "fact": "总统Ryan下令：45分钟后、整点时若俄方态势不变且频谱拒绝持续，Eleventh将发射出动，并立即向所有支援部队发出战备警告令",
+      "anchor": "Forty-five minutes,” he said quietly. “At the top of the hour, if Russian posture doesn’t change, if spectrum denial persists, the Eleventh launches.",
+      "start": 4826,
+      "end": 4975
+    },
+    {
+      "fact": "Ryan指示Gill确保Eleventh阻滞部队的交战规则明确：俄军越过冰面才能开火，在此之前不得开火",
+      "anchor": "the blocking force holds. If Russian units cross that ice, they fire, but not before. Make sure the ROE is clear.",
+      "start": 5082,
+      "end": 5195
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "book": "the-coldest-war-by-m-p-woodward",
+  "chapter": "ch61",
+  "text": "ch61_chapter_59.txt",
+  "facts": [
+    {
+      "fact": "Air National Guard 的 Lieutenant Colonel Bill “Reaper” Dye 推 yoke 驾驶飞机，飞机在极地气流中颤动 responsive。",
+      "anchor": "Lieutenant Colonel Bill “Reaper” Dye, Air National Guard, nudged the yoke and felt the big bird answer, her control surfaces trembling in the swirling polar air.",
+      "start": 78,
+      "end": 239
+    },
+    {
+      "fact": "Reaper 看到地平线上的矩形，Thirty seconds later 该矩形变成 submarine sail。",
+      "anchor": "He spotted a rectangle on the horizon. Thirty seconds later, the rectangle turned into a submarine sail.",
+      "start": 1267,
+      "end": 1371
+    },
+    {
+      "fact": "Skier Two-One 向 Virginia 呼叫，报告 preparing for overflight 并请求确认 Copy。",
+      "anchor": "“Virginia, this is Skier Two-One with you, preparing for overflight. Copy?”",
+      "start": 1500,
+      "end": 1575
+    },
+    {
+      "fact": "Virginia 回信称选址在 two nautical miles 外、bearing three-four-zero，推荐 heading zero-three-zero 作为最佳进场。",
+      "anchor": "“Selected site is two nautical miles from us, bearing three-four-zero. Best approach assessed as heading zero-three-zero.”",
+      "start": 1756,
+      "end": 1878
+    },
+    {
+      "fact": "Reaper 货舱中有 forty American cavalry scouts 和 thirty-five Norwegians from a Porsanger infantry battalion，装备 eight snowmobiles 和 a pair of BV206 articulated carriers。",
+      "anchor": "Behind Reaper in the cargo hold were forty American cavalry scouts and thirty-five Norwegians from a Porsanger infantry battalion. Their equipment consisted of eight snowmobiles and a pair of BV206 articulated carriers lashed to the deck.",
+      "start": 2930,
+      "end": 3168
+    },
+    {
+      "fact": "备降冰面 thick Ninety-four centimeters、solid，并用 auger 取了 core sample。",
+      "anchor": "“Ninety-four centimeters thick. Solid as she gets out here. Took a core sample with the auger.”",
+      "start": 4626,
+      "end": 4721
+    },
+    {
+      "fact": "Rourke 说明 aircraft commander 不出来，必须快速清理 LZ：Second bird 在 six minutes 后 final，停留太久 skis 会 freeze up。",
+      "anchor": "“Negative. He said we’d need to clear this LZ fast,” Rourke told him. “Second bird is on final in six minutes and if they stay still too long, the skis’ll freeze up. We safe to unload here?”",
+      "start": 7449,
+      "end": 7639
+    },
+    {
+      "fact": "Rourke 的 orders 是在冰上建立 blocking force 以 deter the Russians，情报称 Russians 北方有 heavy vehicles。",
+      "anchor": "“My orders are to set up a blocking force to deter the Russians from doing anything nasty over the ice. There was intelligence that they have some heavy vehicles up north.”",
+      "start": 8625,
+      "end": 8797
+    }
+  ]
+}

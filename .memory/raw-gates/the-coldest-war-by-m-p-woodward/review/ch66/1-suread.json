@@ -1,0 +1,55 @@
+{
+  "book": "the-coldest-war-by-m-p-woodward",
+  "chapter": "ch66",
+  "text": "ch66_chapter_64.txt",
+  "facts": [
+    {
+      "fact": "Katie Ryan 与 Tom Becket 一同扑向一道斜倚的压力脊并滑行着地，那道蓝冰折脊半埋在被风吹积的粉雪之下。",
+      "anchor": "Katie Ryan and Tom Becket dove toward a slanted pressure ridge—a jagged fold of blue ice half-buried under windblown powder.",
+      "start": 80,
+      "end": 204
+    },
+    {
+      "fact": "David Rourke 通过无线电下令迫击炮组在 Grid Seven Charlie 放烟、IR flares 实施射击、MANPADS 自由开火。",
+      "anchor": "David Rourke’s voice cracked through the static—cold, clipped, utterly in control. “Mortar teams—pop smoke on Grid Seven Charlie. IR flares—fire for effect. MANPADS—free fire on—”",
+      "start": 354,
+      "end": 533
+    },
+    {
+      "fact": "Katie 看到来袭导弹如白色长矛向下穿过并留下水汽尾迹，她数到 seven 枚。",
+      "anchor": "The incoming missiles were impossible to miss now—white spears cutting downward, leaving whisps of vapor behind them. She counted seven.",
+      "start": 785,
+      "end": 921
+    },
+    {
+      "fact": "俄军 Vikhr 导弹冲入烟幕且速度过快，Becket 随即高喊 Down! 命令众人卧倒。",
+      "anchor": "The Russian Vikhr missiles charged into the smoke, streaking in fast. Too fast. “Down!” Becket yelled.",
+      "start": 1561,
+      "end": 1663
+    },
+    {
+      "fact": "无人机确认敌方有 three 艘 Zubr-class LCACs，距 Katie 等人位置 eight kilometers，正在停下并卸载大量步兵与装甲。",
+      "anchor": "Blackhawk Six, Porsanger Actual—drone confirms three hovercraft. Repeat, three Zubr-class LCACs, eight kilometers off your position. They’re stopping…unloading infantry, armor. Lots of it.",
+      "start": 3642,
+      "end": 3830
+    },
+    {
+      "fact": "负责进攻部队的海军步兵上校向 Admiral 报告 troops 已部署完毕，并请求许可开始 assault。",
+      "anchor": "Troops deployed and ready to push, Admiral. Column leaders request permission to begin the assault.",
+      "start": 5167,
+      "end": 5266
+    },
+    {
+      "fact": "Panarin 向 Taranov 报告 ESM 侦测到 clean、无 jamming 的 NATO emissions，方位 Bearing three-six-two，距离 seven-point-nine kilometers。",
+      "anchor": "Admiral—something on the ESM rig. NATO emissions. Clean. No jamming. Bearing three-six-two, seven-point-nine kilometers.",
+      "start": 6080,
+      "end": 6200
+    },
+    {
+      "fact": "Drago 的消息称 Penskyy betrayed us，并命令现在进攻、夺取并守住 Svalbard Airfield。",
+      "anchor": "From Drago: Penskyy betrayed us. Attack now. Take Svalbard Airfield and hold it.",
+      "start": 6812,
+      "end": 6892
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "book": "the-coldest-war-by-m-p-woodward",
+  "chapter": "ch65",
+  "text": "ch65_chapter_63.txt",
+  "facts": [
+    {
+      "fact": "准将 Tessa “Torch” Malloy 在 NORAD Combat Operations Center 上层栏杆处站立，副手 Colonel Sam Jones 拿着平板匆匆过来报告",
+      "anchor": "Brigadier General Tessa “Torch” Malloy stood at the upper rail, one hand gripping the steel edge as her deputy hustled over with a tablet pressed to his chest.",
+      "start": 86,
+      "end": 245
+    },
+    {
+      "fact": "Colonel Sam Jones 念出 National Military Command Center 的 warning order：Eielson’s 355th Fighter Squadron 进入 fifteen-minute alert，Three AWACS airborne，Fourth aircraft 在 Keflavik 待命，NMCC circuit 须全程保持 open",
+      "anchor": "Jones read it with gravity, crisp and steady, eyes down: “Eielson’s 355th Fighter Squadron on fifteen-minute alert. Canadian Forces Four Wing at Cold Lake shifted north for CAP coverage. NATO forward interceptors standing by at Evenes. Three AWACS airborne—Godfather, Sentinel, and Watchman. Fourth aircraft on reserve at Keflavik. We’re to coordinate air intercepts, weapons-free. NATO air ops in Norway are to coordinate air-to-ground close-air support on the Norwegian and Finnish borders. We’ve also got the usual directives on missile alert—except they want the NMCC circuit open the whole time.”",
+      "start": 552,
+      "end": 1153
+    },
+    {
+      "fact": "Malloy 命令 Sam 打开电路，并命令 base operations 关闭 blast doors",
+      "anchor": "“Open the circuit, Sam.” She sat in her central-watch chair, her eyes running over the various phone handsets, display switches, and intercom toggles. She lifted the yellow handset that would connect her to base operations. “Close the blast doors,” she ordered. “Now.”",
+      "start": 1748,
+      "end": 2016
+    },
+    {
+      "fact": "USS Virginia (SSN-774) 的 Holloway 读到 National Command Authority 经 VLF 发来的讯息，命令 Virginia 保持水面位置并为区域内 blue forces 做 comms relay and coordination",
+      "anchor": "Holloway couldn’t wait for the printout. He hurried to the radio stack, placed a hand on the back of the chair, and leaned over the petty officer to read it directly from the screen. Three lines of text that told him the American submarine fleet was now on a war footing. The last line was for the Virginia specifically: Maintain surface position and perform comms relay and coordination for blue forces in area of operations.",
+      "start": 2291,
+      "end": 2717
+    },
+    {
+      "fact": "Holloway 通过 1MC 向全艇宣布 warning order，rules of engagement 立即提升至 Weapons Tight，全艇remain at general quarters",
+      "anchor": "“This is the captain. National Command Authority has issued a warning order. Effective immediately, rules of engagement raised to Weapons Tight. We remain at general quarters.” With the lever still squashed under his thumb, he shoved his ball cap back on his head, wondering what else he should say, picturing all the other American submarine captains across the oceans right now, gaping at similar orders.",
+      "start": 2884,
+      "end": 3290
+    },
+    {
+      "fact": "Holloway 命令 fire control 的 Chief 让 tubes one through four 待命，核验 weapons package，并使 torpedoes and Tomahawks 呈 green board",
+      "anchor": "“Chief, tubes one through four—stand by. Verify your weapons package. I want a green board on torpedoes and Tomahawks. If we get tasking, I don’t want a ten-minute warm-up, I want it ready.”",
+      "start": 4425,
+      "end": 4615
+    },
+    {
+      "fact": "Major John Laurent 在 Evenes 的战机按 Air Tasking Order 装载 GBU-54 Laser JDAMs，并配一 pair of AIM-9X heat-seekers，主要任务为 close air support 待命",
+      "anchor": "Per the Air Tasking Order, his jet and the others standing alert were loaded up with GBU-54 Laser JDAMs. There were a pair of AIM-9X heat-seekers for air-to-air combat, but given the JDAMs, it was pretty clear that their primary mission was to stand by for close air support.",
+      "start": 5568,
+      "end": 5843
+    },
+    {
+      "fact": "Seven Russian missiles 正 inbound，目标为 Rourke and Kaspersen 的 cavalry battalion 中心，Katie 与 Tom Becket 在冰面跑向 pressure ridge 掩护",
+      "anchor": "Seven Russian missiles were inbound, aimed at the center of Rourke and Kaspersen’s cavalry battalion.",
+      "start": 6963,
+      "end": 7064
+    }
+  ]
+}

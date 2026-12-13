@@ -1,0 +1,55 @@
+{
+  "book": "the-coldest-war-by-m-p-woodward",
+  "chapter": "ch53",
+  "text": "ch53_chapter_51.txt",
+  "facts": [
+    {
+      "fact": "1510当地时间，Major Sarah Tucker身处Svalbard群岛东北、北极冰盖一带行动。",
+      "anchor": "1510 local time",
+      "start": 58,
+      "end": 73
+    },
+    {
+      "fact": "Sarah Tucker已向南（她自以为是南方）行进了数小时之久，时间感因月亮、星辰与天上绿光而变得模糊。",
+      "anchor": "She had been moving south—she thought it was south—for hours now, maybe longer.",
+      "start": 327,
+      "end": 406
+    },
+    {
+      "fact": "Sarah Tucker从弹射座椅上取下数据模块并随身携带，模块内封存着她记录的异常放射性读数、穿越实冰海面的船只以及击落她的冻结军事基地等信息；若俄方得到将抹除真相，若北约得到或许能理解莫斯科在高北极地区的所作所为。",
+      "anchor": "the data module she’d pulled from the ejection seat",
+      "start": 1576,
+      "end": 1627
+    },
+    {
+      "fact": "Sarah Tucker第三次寻找藏身处，发现右侧一百步外的压力脊，走到那里后在背风侧挖出一个凹洞作小洞穴避身。",
+      "anchor": "She spotted a pressure ridge a hundred steps to her right",
+      "start": 2944,
+      "end": 3001
+    },
+    {
+      "fact": "Sarah Tucker取出生存背心口袋中的小防水袋，里面有一根ferro rod、一个striker和两条卫生棉条；其在阿拉斯加的SERE教官曾强调极端情况下卫生棉条是密封防潮的完美生火燃料，比能用的无线电更可靠地救命。",
+      "anchor": "Inside: a ferro rod, a striker, two tampons.",
+      "start": 3834,
+      "end": 3878
+    },
+    {
+      "fact": "Sarah Tucker第三次刮擦引火器时火星迸溅到棉花上燃起颤动的橙色火焰，她又喂入从弹射座椅坐垫上搜集并一直携带作背心下垫子的泡沫作为燃料。",
+      "anchor": "Third time—sparks showered, catching on the cotton and blooming into a trembling orange flame.",
+      "start": 4774,
+      "end": 4868
+    },
+    {
+      "fact": "Sarah Tucker把从弹射座椅撬下的窄金属翼梁绑到无线电天线顶端自制天线，粗略定向增益或许有seven or eight decibels，以增强功率试图穿透卫星干扰。",
+      "anchor": "maybe seven or eight decibels if she was lucky",
+      "start": 5666,
+      "end": 5712
+    },
+    {
+      "fact": "Sarah Tucker将天线指向西南，朝向她希望海军P-8巡逻机或驱逐舰可能巡弋的方向发出求救；随后她听到俄语搜寻队通联声并关断无线电、取出电池藏于臂下保暖。",
+      "anchor": "She pointed it toward the southwest—toward where she hoped Navy P-8 patrol planes or destroyers might be loitering.",
+      "start": 5838,
+      "end": 5953
+    }
+  ]
+}

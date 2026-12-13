@@ -1,0 +1,55 @@
+{
+  "book": "the-coldest-war-by-m-p-woodward",
+  "chapter": "ch58",
+  "text": "ch58_chapter_56.txt",
+  "facts": [
+    {
+      "fact": "Clark和Donovan在Penskyy办公室外坐在Danish Modern皮椅上，喝着当时唯一供应的热绿茶等候。",
+      "anchor": "He and Donovan sat in a pair of Danish Modern leather chairs outside Penskyy’s office, sipping the only thing hot on offer: green tea.",
+      "start": 248,
+      "end": 382
+    },
+    {
+      "fact": "Penskyy办公室的墙壁和天花板覆盖anechoic wedge tiles，以waffle纹理排列，吞没声音和无线电波。",
+      "anchor": "The walls and ceiling were covered in anechoic wedge tiles, arranged in a textured waffle pattern that swallowed sound and radio waves alike.",
+      "start": 1520,
+      "end": 1661
+    },
+    {
+      "fact": "Penskyy指责Clark和Donovan买走了全部可得的Nextrema D-14芯片。",
+      "anchor": "“So,” he said, “you’re the people who scooped up all the available Nextrema D-14 chips.”",
+      "start": 3974,
+      "end": 4062
+    },
+    {
+      "fact": "Clark要求单独谈条件后，Rehn犹豫、点头离开，并密封了身后的门。",
+      "anchor": "Rehn hesitated, then nodded and left without a word, sealing the door behind him.",
+      "start": 5062,
+      "end": 5143
+    },
+    {
+      "fact": "Donovan自报两人是美国特使，自己是CIA在芬兰行动的负责人，Mr. Dietrich是来自Washington的访客。",
+      "anchor": "“Special envoys from the United States. The Russian government knows who I am—head of CIA operations in Finland. Mr. Dietrich is a visitor from Washington.”",
+      "start": 5793,
+      "end": 5949
+    },
+    {
+      "fact": "Donovan对Penskyy说，他在LiveWire上有nearly forty million followers。",
+      "anchor": "“You have nearly forty million followers on LiveWire.",
+      "start": 8689,
+      "end": 8742
+    },
+    {
+      "fact": "Clark给Penskyy six hours考虑，jamming停止就表示他的回答是yes。",
+      "anchor": "“You have six hours. We’ll know if it’s a yes when the jamming stops.”",
+      "start": 9712,
+      "end": 9782
+    },
+    {
+      "fact": "Clark对Penskyy说，若他的回答是no，两人就去开战。",
+      "anchor": "“Easy answer,” he said. “You say no, Lev—and we go to war.”",
+      "start": 10208,
+      "end": 10267
+    }
+  ]
+}

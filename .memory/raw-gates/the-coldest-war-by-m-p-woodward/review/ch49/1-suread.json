@@ -1,0 +1,55 @@
+{
+  "book": "the-coldest-war-by-m-p-woodward",
+  "chapter": "ch49",
+  "text": "ch49_chapter_47.txt",
+  "facts": [
+    {
+      "fact": "芬兰猎兵上尉用雪地摩托再改滑雪把他们带到此处，举起戴手套的拳头聆听示意停下，Ding 在其身后凝固不动",
+      "anchor": "The Finnish Jaeger captain who’d brought them here by snowmobile and then skis raised a gloved fist and listened, body angled like a tuning fork.",
+      "start": 126,
+      "end": 271
+    },
+    {
+      "fact": "Tiia Turunen 用红外光学瞄具扫过树林后低声报告河远侧有 Russian BTRs，并招手让 Ding 凑近看",
+      "anchor": "Russian BTRs on the far side of the river,” she whispered.",
+      "start": 1506,
+      "end": 1564
+    },
+    {
+      "fact": "Clark 事先告诉 Ding 和 Midas：若俄军进攻，他们将从 Norway、Finland 和 Russia 交汇处推进",
+      "anchor": "If the Russians attack, they’ll push here—where Norway, Finland, and Russia converge.",
+      "start": 2668,
+      "end": 2753
+    },
+    {
+      "fact": "Pasi Kraatari 举起热成像瞄具报告 Two hundred meters 外至少有一个 hot shape",
+      "anchor": "Two hundred meters. At least one hot shape.",
+      "start": 4462,
+      "end": 4505
+    },
+    {
+      "fact": "Midas 对 Ding 说这种条件下部队不会长时间不怠速，认为冷车的 BTR 阵是 bullshit",
+      "anchor": "You’d never go too long without idling in these conditions,” Midas said.",
+      "start": 5162,
+      "end": 5234
+    },
+    {
+      "fact": "Ding 向 Midas 说明计划：他独自越过河面、爬上远岸、绕树线做一次 lateral look 后返回",
+      "anchor": "I go alone, get across, crawl up the far bank, skirt the tree line, grab a lateral look, and get back.",
+      "start": 7109,
+      "end": 7211
+    },
+    {
+      "fact": "Ding 越境后看到 Seven BTRs 在前线呈角度列阵，面向 creek 像准备冲锋",
+      "anchor": "Seven BTRs on the front line, arrayed at angles, facing over the creek as if ready to charge forward.",
+      "start": 9766,
+      "end": 9867
+    },
+    {
+      "fact": "Six men 散开脱下滑雪板、无声陷进雪地，组成发现 Ding 行踪的反侦察小队",
+      "anchor": "Six men, fanning out, skis off, boots sinking silently.",
+      "start": 13956,
+      "end": 14011
+    }
+  ]
+}

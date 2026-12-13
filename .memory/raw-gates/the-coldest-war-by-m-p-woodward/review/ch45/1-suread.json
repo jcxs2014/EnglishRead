@@ -1,0 +1,55 @@
+{
+  "book": "the-coldest-war-by-m-p-woodward",
+  "chapter": "ch45",
+  "text": "ch45_chapter_43.txt",
+  "facts": [
+    {
+      "fact": "Sarah Tucker曾在加州Beale Air Force Base担任U-2飞行员，并意识到那些mini-birds远超其时代、有人侦察即将成为过去。",
+      "anchor": "Later, as a U-2 pilot at Beale Air Force Base, California, she’d seen the writing on the wall, realizing those mini-birds were well ahead of their time.",
+      "start": 919,
+      "end": 1071
+    },
+    {
+      "fact": "Sarah Tucker离开Tonopah后保持无线电静默，以Mach zero point eight、Sixty thousand feet飞行，HMD显示加油机在two hundred miles外。",
+      "anchor": "She’d been at radio silence since leaving the Tonopah tower behind and mentally ticked through her stats. Mach zero point eight. Sixty thousand feet. Skin temp well below threshold. The telemetry in her HMD said the tanker was two hundred miles away.",
+      "start": 2148,
+      "end": 2398
+    },
+    {
+      "fact": "Max Weis上尉坐在KC-46A加油机左座，位于美国ADIZ内a dozen miles处，沿美国与俄罗斯空域的缝隙飞越白令海峡。",
+      "anchor": "He was in the left seat of a KC-46A tanker cockpit, a dozen miles inside the American ADIZ, riding the seam between U.S. and Russian airspace over the Bering Strait.",
+      "start": 2631,
+      "end": 2796
+    },
+    {
+      "fact": "加油机操作员将fly-by-wire boom插入GhostHawk驾驶舱罩后的梯形受油口，为Sarah Tucker的X-19加油。",
+      "anchor": "the boom operator eased the fly-by-wire boom into the small, trapezoidal refueling receptacle just aft of the GhostHawk’s cockpit canopy",
+      "start": 3318,
+      "end": 3454
+    },
+    {
+      "fact": "Max Weis向确认有U-2飞行小时的Sarah Tucker打听Horny Hornbuckle；Weis欠这位旧飞行教官人情。",
+      "anchor": "Know a guy named Horny Hornbuckle?",
+      "start": 4217,
+      "end": 4251
+    },
+    {
+      "fact": "Max Weis告知Sarah Tucker本次脱离加油时卸载量为eighteen K off-load。",
+      "anchor": "Copy disconnect. That was eighteen K off-load.",
+      "start": 4626,
+      "end": 4672
+    },
+    {
+      "fact": "Sarah Tucker驾驶的GhostHawk无武装；必要时她可启用高马赫助推模式冲向太空边缘，速度超过Mach 5。",
+      "anchor": "If necessary, she could bring the high-Mach booster mode online and sprint toward the edge of space at over Mach 5.",
+      "start": 5327,
+      "end": 5442
+    },
+    {
+      "fact": "在首次目标通过时，Sarah Tucker的HMD闪现远程红外能量探测，提示她在世界顶端发现了异常信号。",
+      "anchor": "The HMD flashed with a detection—remote infrared energy, faint, but utterly out of place here at the top of the world.",
+      "start": 5996,
+      "end": 6114
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "book": "the-coldest-war-by-m-p-woodward",
+  "chapter": "ch51",
+  "text": "ch51_chapter_49.txt",
+  "facts": [
+    {
+      "fact": "December 18、0012 local time、Near Melkefoss, Norway，Ding在俄边境云杉枝下保持静止，俄反侦察队按当前速度 less than a minute 就会踩到他",
+      "anchor": "Ding remained frozen under the sagging spruce branches, breath thin, heartbeat hammering in his throat.",
+      "start": 86,
+      "end": 189
+    },
+    {
+      "fact": "Tiia此前给Ding four packs化学热包，Ding将其作IR诱饵，In another ten seconds会烧出human-shaped smear on IR",
+      "anchor": "In another ten seconds, the bundle would burn a bright, human-shaped smear on IR.",
+      "start": 1043,
+      "end": 1124
+    },
+    {
+      "fact": "Ding向远离溪流的右侧林带低而宽地掷出一块圆石作声响诱饵，Three rifles snapped toward the thrown sound",
+      "anchor": "Three rifles snapped toward the thrown sound.",
+      "start": 1333,
+      "end": 1378
+    },
+    {
+      "fact": "Ding借热迹与声响掩护滑入浅溪床，cascading nine feet 落地后摊平身体并沿冰面控制滑行逃离",
+      "anchor": "He slid like an Olympic luge racer into the shallow creek bed, cascading nine feet.",
+      "start": 1734,
+      "end": 1817
+    },
+    {
+      "fact": "Ding已先 invaded their side first，俄追兵在挪威一侧仍以 Hot pursuit 追击并可能向他开火",
+      "anchor": "invaded their side first. Hot pursuit.",
+      "start": 2802,
+      "end": 2840
+    },
+    {
+      "fact": "Ding举起芬兰步枪瞄准树间身影但尚未开火时，远处传来短促枪声将该俄兵击倒，Ding认定是My team",
+      "anchor": "But before he fired, he heard the staccato crack of a distant rifle. The man went down.",
+      "start": 3680,
+      "end": 3767
+    },
+    {
+      "fact": "溪边爆炸后Midas对Ding说 You flew ten feet，Tiia确认The mines took care of them，Midas并说地雷几乎也杀了Ding",
+      "anchor": "You flew ten feet.",
+      "start": 5705,
+      "end": 5723
+    },
+    {
+      "fact": "脱险后Ding对Tiia说 I owe you one，Tiia回应两人已约莫扯平，确认热包与救援之情的互欠关系",
+      "anchor": "I owe you one.",
+      "start": 6752,
+      "end": 6766
+    }
+  ]
+}
