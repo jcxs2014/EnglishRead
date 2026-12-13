@@ -42,9 +42,9 @@
 | ch30_chapter_28.txt | ch30 st petersburg chef contact.md | Chapter 28 | ✅ rc=0（8块） | 22e323e22 |
 | ch31_chapter_29.txt | ch31 oni maskirovka request.md | Chapter 29 | ✅ rc=0（8块） | 1d13e502c |
 | ch32_chapter_30.txt | ch32 st petersburg chef recruited.md | Chapter 30 | ✅ rc=0（8块） | 502d5106b |
-| ch33_chapter_31.txt | ch33 *.md | Chapter 31 | 进行中 | |
-| ch34_chapter_32.txt | ch34 *.md | Chapter 32 | 未开工 | |
-| ch35_chapter_33.txt | ch35 *.md | Chapter 33 | 未开工 | |
+| ch33_chapter_31.txt | ch33 pasvik border patrol.md | Chapter 31 | ✅ rc=0（6块） | 93b60606b |
+| ch34_chapter_32.txt | ch34 gorshkov lng convoy.md | Chapter 32 | ✅ rc=0（8块） | 1bc1ae156 |
+| ch35_chapter_33.txt | ch35 *.md | Chapter 33 | 进行中 | |
 | ch36_chapter_34.txt | ch36 *.md | Chapter 34 | 未开工 | |
 | ch37_chapter_35.txt | ch37 *.md | Chapter 35 | 未开工 | |
 | ch38_chapter_36.txt | ch38 *.md | Chapter 36 | 未开工 | |
