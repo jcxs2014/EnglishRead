@@ -1,0 +1,56 @@
+{
+ "chapter": "ch16",
+ "source": "notes/books/non-fiction/daddy-issues-by-sofia-franklyn/text/ch16_chapter_fifteen.txt",
+ "method": "R1 只读 text/ 素读（子代理产出，主会话程序化复核 anchor 区间）",
+ "facts": [
+  {
+   "fact": "Sofia 回到公寓后向 Alex 复述她与 Peter 约会的经过，包括去了哪里、做了什么和说了什么。",
+   "anchor": "giving Alex the rundown—where we went, what we did, what was said",
+   "start": 97,
+   "end": 162
+  },
+  {
+   "fact": "Sofia 说她仍是 28 岁。",
+   "anchor": "I’m still twenty-eight",
+   "start": 228,
+   "end": 250
+  },
+  {
+   "fact": "Peter 告诉 Sofia，一个叫 Sami 的女孩曾是瑜伽教练，正因公司创始人或老板性骚扰她而起诉公司。",
+   "anchor": "Sami, and she was a yoga instructor at a studio but is suing the company for sexual harassment",
+   "start": 626,
+   "end": 720
+  },
+  {
+   "fact": "Peter 告诉 Sofia，他和 Sami 从未正式约会，只是勾搭了几个月。",
+   "anchor": "never dated, just hooked up for a couple months",
+   "start": 1500,
+   "end": 1547
+  },
+  {
+   "fact": "Sofia 向 Alex 转述 Sami 发给 Peter 的短信，短信大意是祝他和新女友好运、他迟早会回来。",
+   "anchor": "Good luck with your new girl, assuming that’s why you ghosted me",
+   "start": 1215,
+   "end": 1279
+  },
+  {
+   "fact": "Sofia 和 Alex 等到情人节节目才首次公开 Peter 的化名介绍。",
+   "anchor": "We wait for our Valentine’s Day episode to hard-launch his alias",
+   "start": 2480,
+   "end": 2544
+  },
+  {
+   "fact": "Alex 在节目中说 Sofia 是在约会应用上认识 Suitman 的。",
+   "anchor": "Sofia met SUITMAN on a dating app",
+   "start": 2652,
+   "end": 2685
+  },
+  {
+   "fact": "Peter 邀请 Sofia 到 upstate 与他共度周末，这是两人第一次一起旅行。",
+   "anchor": "When Peter invites me to spend the weekend with him upstate",
+   "start": 3119,
+   "end": 3178
+  }
+ ],
+ "check": "anchor[start:end]==anchor 逐条通过"
+}

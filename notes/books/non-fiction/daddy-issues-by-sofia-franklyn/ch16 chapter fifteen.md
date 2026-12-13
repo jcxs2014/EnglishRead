@@ -10,9 +10,9 @@ modified: "2026-12-13"
 - **出处**：Sofia Franklyn，*Daddy Issues: A Memoir*（Simon & Schuster，2026），Chapter Fifteen
 - **作者**：Sofia Franklyn，播客 *Call Her Daddy* 的共同创办者与主持人之一
 - **章节定位**：Part II 续篇，书内标为 Chapter Fifteen；紧接上一章在 Raya 遇见 Peter 之后，写 Sofia 回公寓向 Alex 汇报约会、两人合谋审讯以 Sami 为首的前任线索、把短信素材改成节目环节并决定用化名正式推出 Peter，再转入 Peter 邀她周末去州北部旅行时她对 Alex 的愧疚与不合程序的例外收束
-- **字符数**：约 4,215（text/ 提取件，约 765 词）
+- **字符数**：4,215（text/ 提取件，766 词）
 - **一句话主旨**：新恋情一回来就被两人先当成侦查材料审问、再当成节目素材加工，亲密关系只有被改名上台才算数，直到周末同行邀约逼出对搭档的愧疚，并以一句 Peter 不合程序承认例外
-- **块数取舍**：本章约 765 词，落在篇幅档建议 2–3 块内，但全章骨架实为五拍（回公寓的疏离汇报、农贸市场索看短信、当场改名定环节、周末邀约的愧疚、男生程序的判词），2–3 块必然漏掉其中一两个转折；取 5 块仍在 2–15 硬门内、各块 32–47 词合规，且不跨段缝合，故略超篇幅建议并在此写明理由
+- **块数取舍**：本章 766 词，落在篇幅档建议 2–3 块内，但全章骨架实为五拍（回公寓的疏离汇报、农贸市场索看短信、当场改名定环节、周末邀约的愧疚、男生程序的判词），2–3 块必然漏掉其中一两个转折；取 5 块仍在 2–15 硬门内、各块 32–48 词合规，且原句 3 三处省略均为同段内连续省略，故略超篇幅建议并在此写明理由
 
 ## 论证结构
 
@@ -117,15 +117,11 @@ modified: "2026-12-13"
 
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
-| mentioned | 提到 | Alex asks, after I tell her about a girl Peter mentioned in passing last night. |
 | assuming | 假设、想当然地认为 | “She texted him, Good luck with your new girl, assuming that’s why you ghosted me, you’ll be back soon enough.” |
 | thoughts | 想法、思路 | I pull up my MacBook and jot down my thoughts for the episode—What is the cringiest thing you’ve ever done to try and make a guy jealous? |
 | cringiest | 最令人尴尬的（口语最高级） | I pull up my MacBook and jot down my thoughts for the episode—What is the cringiest thing you’ve ever done to try and make a guy jealous? |
 | verbatim | 逐字地、原样地 | I’m gonna just tell the story and read the texts she sent to Peter verbatim. |
-| Valentine | 情人节（相关） | We wait for our Valentine’s Day episode to hard-launch his alias on the show. |
-| character | 人物角色 | This time with a new character to add to the show’s growing cast of anonymous mystery men. |
-| anonymous | 匿名的 | This time with a new character to add to the show’s growing cast of anonymous mystery men. |
-| underwear | 内衣 | I grab my leather duffel bag out from under my bed and sporadically fill it with underwear and socks. |
+| underwear | 内裤 | I grab my leather duffel bag out from under my bed and sporadically fill it with underwear and socks. |
 | together | 一起 | It’ll be our first-ever trip together, which is big. |
 | business | 生意、合伙事业 | It’s an ongoing joke we make on and off the show, that getting into business together means we can never have boyfriends. |
 
@@ -138,6 +134,7 @@ modified: "2026-12-13"
 | antichrist | 敌基督者（喻极端邪恶者） | At best they’re manipulative, covert brainwashers; at worst they’re the antichrist. |
 | first-ever trip | 第一次旅行 | It’ll be our first-ever trip together, which is big. |
 | leather duffel | 皮质行李袋 | I grab my leather duffel bag out from under my bed and sporadically fill it with underwear and socks. |
+| mentioned | 提到 | Alex asks, after I tell her about a girl Peter mentioned in passing last night. |
 | ongoing joke | 长期玩笑、老梗 | It’s an ongoing joke we make on and off the show, that getting into business together means we can never have boyfriends. |
 | option | 选项、选择 | “He tried not to at first but knew that wasn’t an option.” |
 | segment | 节目环节 | “We HAVE to make that a segment, like teach girls how and how NOT to make a dude jealous.” |
