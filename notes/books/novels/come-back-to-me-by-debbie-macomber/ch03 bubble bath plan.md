@@ -18,7 +18,7 @@ modified: "2026-12-13"
 > **原句 1:** "She couldn’t sleep because her thoughts wouldn’t leave her alone. The memory of what a fool she’d made of herself with Charles hounded her until she wanted to scream."
 
 **中文理解**：她睡不着，因为思绪不肯放过她；自己在 Charles 面前出丑的那段记忆一直纠缠她，直到她想尖叫。
-**关键词**：thoughts wouldn’t leave her alone / made a fool of herself / hounded her / wanted to scream
+**关键词**：thoughts wouldn’t leave her alone / a fool she’d made of herself / hounded her / wanted to scream
 **为什么这样写**：thoughts wouldn’t leave her alone（思绪不肯放过她）把失眠写成被缠住的状态，不是身体累不累的问题。hounded（纠缠、紧追不放）把回忆写成追赶她的猎手，scream 是最后的出口——她不是在想 Charles，是在被「想 Charles 这件事」追赶。
 **读者视角提示**：读者被这句「不肯放过」钉在失眠的夜里：接下来的整段回忆不是风景，是她躺不住的原因；读完回忆，就会明白她为什么会在清晨去书房翻诗集。
 
