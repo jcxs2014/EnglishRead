@@ -70,10 +70,10 @@
 | ch58_chapter_56.txt | ch58 penskyy deal six hours.md | Chapter 56 | ✅ rc=0（12块） | 5a401b60d |
 | ch59_chapter_57.txt | ch59 ice starstreak gunship.md | Chapter 57 | ✅ rc=0（10块） | e5dbd9541 |
 | ch60_chapter_58.txt | ch60 kremlin drago no survivors.md | Chapter 58 | ✅ rc=0（10块） | 60d14087e |
-| ch61_chapter_59.txt | ch61 *.md | Chapter 59 | 进行中 | |
-| ch62_chapter_60.txt | ch62 *.md | Chapter 60 | 未开工 | |
-| ch63_chapter_61.txt | ch63 *.md | Chapter 61 | 未开工 | |
-| ch64_chapter_62.txt | ch64 *.md | Chapter 62 | 未开工 | |
+| ch61_chapter_59.txt | ch61 skiway lc130 landing.md | Chapter 59 | ✅ rc=0（11块） | 4f6870707 |
+| ch62_chapter_60.txt | ch62 situation room forty five.md | Chapter 60 | ✅ rc=0（10块） | 690016e84 |
+| ch63_chapter_61.txt | ch63 ice bv206 wolf lair.md | Chapter 61 | ✅ rc=0（11块） | f1a641f31 |
+| ch64_chapter_62.txt | ch64 *.md | Chapter 62 | 进行中 | |
 | ch65_chapter_63.txt | ch65 *.md | Chapter 63 | 未开工 | |
 | ch66_chapter_64.txt | ch66 *.md | Chapter 64 | 未开工 | |
 | ch67_chapter_65.txt | ch67 *.md | Chapter 65 | 未开工 | |
