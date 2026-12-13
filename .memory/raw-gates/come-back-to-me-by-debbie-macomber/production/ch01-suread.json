@@ -1,0 +1,55 @@
+{
+ "book": "come-back-to-me-by-debbie-macomber",
+ "chapter": "ch01",
+ "text": "notes/books/novels/come-back-to-me-by-debbie-macomber/text/ch01_chapter_one.txt",
+ "facts": [
+  {
+   "fact": "Stephanie 拖着行李箱回到 Orchard Valley 的白色大屋，父亲心脏病发一周后才赶回家。",
+   "anchor": "Stephanie Bloomfield lugged her heavy suitcase up the porch steps",
+   "start": 50,
+   "end": 115
+  },
+  {
+   "fact": "小妹妹 Norah 约一周前在意大利打电话告诉她父亲心脏病发，Steffie 在意大利三个机场罢工中挣扎回国。",
+   "anchor": "Norah, her younger sister, had managed to call her in Italy nearly a week ago about their father’s heart attack",
+   "start": 469,
+   "end": 580
+  },
+  {
+   "fact": "父亲做手术时有濒死经历，声称与已故母亲 Grace 交谈过。",
+   "anchor": "Apparently Dad had a near-death experience",
+   "start": 8359,
+   "end": 8401
+  },
+  {
+   "fact": "父亲声称知道三姐妹各自要嫁的人，还说几年内会有满屋孙辈。",
+   "anchor": "he claims to know who we’re going to marry",
+   "start": 10154,
+   "end": 10196
+  },
+  {
+   "fact": "父亲说母亲告诉他，三个女儿将让他当十二次祖父。",
+   "anchor": "An even dozen.",
+   "start": 19383,
+   "end": 19397
+  },
+  {
+   "fact": "Steffie 在报纸上看到 Charles Tomaselli 照片后认定自己已不再爱他，却也恨不起来。",
+   "anchor": "She didn’t love him anymore. That was over, finished.",
+   "start": 14452,
+   "end": 14505
+  },
+  {
+   "fact": "Steffie 认定 Charles 刊登的移民工人报道发表日与父亲心脏病发同日，冲到报社质问并扬言请 Joan Lind 起诉。",
+   "anchor": "It’s the same day as my father’s heart attack.",
+   "start": 28117,
+   "end": 28163
+  },
+  {
+   "fact": "Charles 冷冷指出 Joan Lind 已于去年退休，Steffie 摔门离开且未解气。",
+   "anchor": "Joan Lind retired last year.",
+   "start": 28591,
+   "end": 28619
+  }
+ ]
+}
