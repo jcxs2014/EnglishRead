@@ -1,0 +1,55 @@
+{
+  "book": "the-curse-of-feathers-by-kimberly-bea",
+  "chapter": "ch42",
+  "text": "text/ch42_42.txt",
+  "facts": [
+    {
+      "fact": "叙述者在牢中缝制 Niklaus 的衬衫，已接近下摆，只剩袖子未完成。",
+      "anchor": "I was nearing the bottom of Niklaus’s shirt and had only the sleeves to go.",
+      "start": 638,
+      "end": 713
+    },
+    {
+      "fact": "Pastor Vestergaard 说叙述者曾向他们求助，却被他们喂给了狮子。",
+      "anchor": "You came to us for help, and we fed you to the lions.",
+      "start": 1507,
+      "end": 1560
+    },
+    {
+      "fact": "Vestergaard 说 Aksel 是城镇执达员，有严令必须起诉女巫，无论是否相信她无辜。",
+      "anchor": "Aksel is the town bailiff. He is under strict orders to prosecute any witches.",
+      "start": 2125,
+      "end": 2203
+    },
+    {
+      "fact": "Vestergaard 低声说他相信叙述者是无辜的。",
+      "anchor": "I believe you innocent, my child.",
+      "start": 2298,
+      "end": 2331
+    },
+    {
+      "fact": "Vestergaard 说他拒绝参与对叙述者的起诉，但他原本要负责她的最后忏悔。",
+      "anchor": "I refused to have anything to do with your prosecution.",
+      "start": 2981,
+      "end": 3036
+    },
+    {
+      "fact": "城里和森林里都未找到婴儿，只见许多天鹅飞过并停落在执达员家上空，却没有孩子。",
+      "anchor": "But nothing has been found. Many swans, particularly flying over the bailiff’s house, alighting with slow and mournful grace, but no child.",
+      "start": 4019,
+      "end": 4158
+    },
+    {
+      "fact": "Vestergaard 说自己不会以更大的罪行谋杀来叠加她的欺骗小过，若她被送上火刑柱那无疑是谋杀。",
+      "anchor": "I would not compound a small transgression—deception—with a larger one, murder. And that is certainly what it would be, do you go to the stake.",
+      "start": 4812,
+      "end": 4955
+    },
+    {
+      "fact": "夜里叙述者听见窗外有翅膀扑动，但那只是乌鸦，并非其他。",
+      "anchor": "In the night, I heard wings fluttering at my window, but it was just a raven, nothing more.",
+      "start": 5252,
+      "end": 5343
+    }
+  ]
+}
