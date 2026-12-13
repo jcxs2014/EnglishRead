@@ -15,17 +15,17 @@ modified: "2026-12-12"
 
 ## 精读
 
-> **原句 1:** "I mustered some courage and texted him my observation regarding the Great Expectations dog-eared page. I asked if he’d questioned the guard further. In addition, I mentioned the theory that one of the guests might have had an accomplice waiting outside in a getaway car to receive the novella. Three dancing dots materialized on the screen. I stared at them for a long minute. When no text followed, I decided it was time for bed. Zach was mulling over his response. Hopefully, he would reach out tomorrow."
-**中文理解**：Allie mustered courage 发去折页观察，问是否 further questioned guard，还提 guest 可能有 accomplice 在 getaway car 外接应 novella；three dancing dots 出现后没 text 跟进，她决定睡了，希望他明天 reach out。
-**关键词**：mustered some courage, dog-eared page, questioned the guard further, accomplice, getaway car, dancing dots, mulling over
-**为什么这样写**：mustered some courage 把发短信写成克服怯场，accomplice 与 getaway car 则是她主动递出的新推论；dancing dots 的输入状态停在半空，沉默本身成为 Zach 的回答。
-**读者视角提示**：折页线索终于递出去了。Allie 的主动越界与 Zach 的沉默并置，后面他不回信的冷处理会成为关系张力。
-
-> **原句 2:** "My home—I liked to call it a cabin—was located at the end of a cul-de-sac about a mile from the center of town. It boasted skylights that allowed in natural light, a cozy stone fireplace, and a small but very functional state-of-the-art kitchen."
+> **原句 1:** "My home—I liked to call it a cabin—was located at the end of a cul-de-sac about a mile from the center of town. It boasted skylights that allowed in natural light, a cozy stone fireplace, and a small but very functional state-of-the-art kitchen."
 **中文理解**：Allie 的家是向父母租的 cabin，在 cul-de-sac 尽头、离镇中心约一英里，有 skylights 引自然光、stone fireplace 与小而全能的 state-of-the-art kitchen。
 **关键词**：cul-de-sac, about a mile, skylights, natural light, stone fireplace, state-of-the-art kitchen
 **为什么这样写**：cabin 的昵称与 cul-de-sac 的尽头位置把家写成退隐角落，skylights 与 stone fireplace 则显示这份退隐是布置过的生活。
 **读者视角提示**：家是 Allie 的基线：父母周游世界、她独居工作。后面的烘焙与推理都从这间小屋出发，读者先记住它的位置。
+
+> **原句 2:** "I mustered some courage and texted him my observation regarding the Great Expectations dog-eared page. I asked if he’d questioned the guard further. In addition, I mentioned the theory that one of the guests might have had an accomplice waiting outside in a getaway car to receive the novella. Three dancing dots materialized on the screen. I stared at them for a long minute. When no text followed, I decided it was time for bed. Zach was mulling over his response. Hopefully, he would reach out tomorrow."
+**中文理解**：Allie mustered courage 发去折页观察，问是否 further questioned guard，还提 guest 可能有 accomplice 在 getaway car 外接应 novella；three dancing dots 出现后没 text 跟进，她决定睡了，希望他明天 reach out。
+**关键词**：mustered some courage, dog-eared page, questioned the guard further, accomplice, getaway car, dancing dots, mulling over
+**为什么这样写**：mustered some courage 把发短信写成克服怯场，accomplice 与 getaway car 则是她主动递出的新推论；dancing dots 的输入状态停在半空，沉默本身成为 Zach 的回答。
+**读者视角提示**：折页线索终于递出去了。Allie 的主动越界与 Zach 的沉默并置，后面他不回信的冷处理会成为关系张力。
 
 > **原句 3:** "Sheepishly, she worked her lower lip between her teeth. “I apologize for my comment at dinner last night. I really enjoy partnering with you, and it was rude of me to suggest otherwise. And when I took over the questioning from mother to steer the conversation? Gack. What was I thinking? I mean, sure, I was being protective of her. She is exhausted from the ordeal. But after reviewing my actions, I realized I was beyond selfish.” Huh. Perhaps therapy was working for her. She’d been going for a month."
 **中文理解**：Vanna sheepishly 道歉晚餐发言 rude、说 enjoy partnering，承认抢 mother 的 questioning 是 beyond selfish、是出于 protective exhausted 的母亲；Allie 心想 therapy 做了月余、或许起效了。
