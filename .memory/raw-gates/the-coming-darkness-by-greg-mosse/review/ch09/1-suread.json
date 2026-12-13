@@ -1,0 +1,71 @@
+{
+ "chapter": "ch09",
+ "source": "text/ch09_9.txt",
+ "facts": [
+  {
+   "span": [
+    18,
+    68
+   ],
+   "text": "母亲来电将Alex从船舱睡眠惊醒",
+   "note": "his mother's voice; six o'clock the following morning"
+  },
+  {
+   "span": [
+    1802,
+    1934
+   ],
+   "text": "Alex到Gloria Lamarque住处前戴mask与latex gloves，在前门keypad输入code",
+   "note": "a pair of latex gloves"
+  },
+  {
+   "span": [
+    3268,
+    3377
+   ],
+   "text": "Alex拉开drapes光进入，Gloria随即winced",
+   "note": ""
+  },
+  {
+   "span": [
+    4109,
+    4155
+   ],
+   "text": "Alex问不适持续多久，Gloria答不是Weeks而是Days. One or two days.",
+   "note": "One or two days"
+  },
+  {
+   "span": [
+    6683,
+    6708
+   ],
+   "text": "Alex反驳Gloria只提Nelinha与Monsieur Labidie，指出楼内共有五套公寓",
+   "note": "five apartments"
+  },
+  {
+   "span": [
+    9007,
+    9194
+   ],
+   "text": "Alex读出Gloria的home-diag结果：sensitivity to light、fever、raised blood pressure、ophthalmic evidence of infection、impeded breath sounds",
+   "note": "Symptom one至five"
+  },
+  {
+   "span": [
+    10098,
+    10245
+   ],
+   "text": "Gloria请Alex读新paper并在shared drive搜Gerboise Bleue，回来吃晚饭带Mariam与Amaury Barra",
+   "note": "I want to meet her again; You used to be close"
+  },
+  {
+   "span": [
+    14210,
+    14252
+   ],
+   "text": "Nelinha答应照看Gloria",
+   "note": "concierge的女儿、比Alex大two years older;forty-eight hours"
+  }
+ ],
+ "turning_point": "Gloria的home-diag列出五项症状并将上传医疗中心后，Alex因工作离开，照看责任转给Nelinha，并可能面临quarantine。"
+}

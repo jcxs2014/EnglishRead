@@ -1,0 +1,63 @@
+{
+ "chapter": "ch64",
+ "source": "text/ch64_64.txt",
+ "facts": [
+  {
+   "span": [
+    279,
+    302
+   ],
+   "text": "次晨Alex比预期晚醒，记起Poiret security officer的visit，致电Rothschild Institute；行政称其三十分钟前已responding问他是否收到message，Alex看comm-watch pattern confirmed答Never mind；问今晨能否探视、Labeur医生可安排，问病情答administrative不给clinical information。",
+   "note": "数字：30分钟前"
+  },
+  {
+   "span": [
+    1115,
+    1153
+   ],
+   "text": "Alex淋浴前发消息Fayard未回；权衡原应去DGIS Forum（Fayard邀Sabie期望到场），不去惹疑且他尚不知足以承受，显然受某种surveillance电子往来可截，Mariam最近messages听着不像她所发；决定compromise：先fly visit Rothschild见Poiret security officer提及资深临床医生再迟到Forum。",
+   "note": ""
+  },
+  {
+   "span": [
+    1429,
+    1477
+   ],
+   "text": "为速Alex从Bastille北侧automated stand租electric mobike，十二分钟后到hospital（late-19th-century建筑+20/21世纪additions如tumour sprout粗混凝土廉价红砖），至rehabilitation department找Labeur被引至overlooking shaded courtyard sleek office见bright white coat close-cropped grey hair男在untidy mahogany desk后。",
+   "note": "数字：12分钟"
+  },
+  {
+   "span": [
+    3075,
+    3109
+   ],
+   "text": "Labeur言她doing reasonably well，Alex问吃否答intubated can't eat，Alex闭眼称transfer时sedated；Labeur称Poiret欲他移动前亲自谈但unavailable，Alex称connectivity problems；问为何在rehabilitation dept，Labeur称specialist physical therapy centre；Alex打断请show her，Labeur刷tablet调出，转tablet glare下camera quality见Gloria tiny于wide hospital bed regulation blankets下mask面连ventilator管中Alex看其呼吸；问how worried应，Labeur慎辞truly effective treatment require understanding at genetic level后excuse接电话。",
+   "note": ""
+  },
+  {
+   "span": [
+    3607,
+    3639
+   ],
+   "text": "Alex回味genetic level顿悟：Fayard并未either accident or design感染Gloria，Alex自己亦未从Norway genetics lab意外带回novel pathogen；必是有人用他从lab偷得信息synthesise novel pathogen并为未全懂原因deliberately infected母亲，odds better than six-to-five against；同病原亦可能用于Fayard（同症状呼吸受损恶心畏光但因prior infection治疗较轻，记其DGIS暗化plate-glass、Palace要求调低灯光，as Fayard always said no coincidence），下手者须immediate access to data与Alex comms与Mariam comms，仅一candidate却不知如何找proof曝光。",
+   "note": "数字：六比五以上"
+  },
+  {
+   "span": [
+    4964,
+    5009
+   ],
+   "text": "Labeur回Alex leaning forward坦白身份并clearly succinctly述感染起源信念，Labeur称若对将改变一切；Alex凭memory在notepad写Genmis details称须联系此人，医生挑眉称well-placed friends；Alex称believe pathogen originated in GFU lab问能否infect public water supply，医生horrified答Yes但who would do such thing impact would——Alex接Devastating I know。",
+   "note": ""
+  },
+  {
+   "span": [
+    5602,
+    5631
+   ],
+   "text": "Labeur dictation personal introduction to Genmis urgent call时Alex借医生tablet（自知devices可截）给Paul Sanchez发Whatever happens, do not leave BA 117. Prepare the Falcon. Lamarque.；另思biological attack外与Al-Jaghar airbase关联同样catastrophic。",
+   "note": ""
+  }
+ ],
+ "turning_point": "Labeur genetic level一语点醒Alex：Fayard未感染、Norway病原非意外带回，而是有人用被盗数据合成病原故意感染Gloria（可能同源Fayard症状）。"
+}

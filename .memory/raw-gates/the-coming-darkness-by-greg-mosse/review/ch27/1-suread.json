@@ -1,0 +1,71 @@
+{
+ "chapter": "ch27",
+ "source": "text/ch27_27.txt",
+ "facts": [
+  {
+   "span": [
+    143,
+    178
+   ],
+   "text": "Weasel告诉Amaury他missed，并指出只剩two bombs可用",
+   "note": "two bombs"
+  },
+  {
+   "span": [
+    467,
+    593
+   ],
+   "text": "Amaury向Weasel解释second mortar bomb性能可能不同于first，因为它们made fifteen years ago",
+   "note": "second/first; fifteen years ago"
+  },
+  {
+   "span": [
+    1467,
+    1546
+   ],
+   "text": "Amaury把固定用的two knives从地里拔出，像tent pegs一样拉起",
+   "note": "two knives"
+  },
+  {
+   "span": [
+    1972,
+    2106
+   ],
+   "text": "Amaury说有fighter support，并说transport降到about two hundred metres时they'll jump",
+   "note": "about two hundred metres"
+  },
+  {
+   "span": [
+    2280,
+    2576
+   ],
+   "text": "Amaury判断自己能把second – and final – mortar bomb送入parliament chamber，但若落入atrium可能堵住safe room的exit",
+   "note": "second – and final –; parliament chamber unlikely occupied; atrium beside"
+  },
+  {
+   "span": [
+    3135,
+    3196
+   ],
+   "text": "Amaury看见five parachutes在dusty air中飘",
+   "note": "five parachutes"
+  },
+  {
+   "span": [
+    3241,
+    3297
+   ],
+   "text": "Weasel拿起shell并把它dropped into tube",
+   "note": "施事Weasel受事shell/tube"
+  },
+  {
+   "span": [
+    3500,
+    3599
+   ],
+   "text": "mortar bomb穿过glass atrium飞入building内并爆炸，out of sight but audible",
+   "note": "glass atrium/inside building"
+  }
+ ],
+ "turning_point": "转折点：second – and final – mortar bomb没有落入unlikely occupied的parliament chamber，而是穿过glass atrium爆炸火焰自shattered roof升起；Amaury随即拿起rifle拍Weasel肩催趁paratroopers空中时行动。"
+}

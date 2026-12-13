@@ -1,0 +1,71 @@
+{
+ "chapter": "ch06",
+ "source": "text/ch06_6.txt",
+ "facts": [
+  {
+   "span": [
+    299,
+    330
+   ],
+   "text": "Mariam Jordane停好Fayard官车，扶其拄银头拐杖进电梯上六楼穿会议室进私人套间；Fayard坐下摸银盒吞两粒胶囊自称becoming useless。",
+   "note": "数字：两粒胶囊、近七年工作"
+  },
+  {
+   "span": [
+    1074,
+    1128
+   ],
+   "text": "Mariam为Fayard专设职位留巴黎照料姐妹，七年来从未向任何人包括Alex提过此工作与同何人共事，生活完全分隔。",
+   "note": "数字：nearly seven years"
+  },
+  {
+   "span": [
+    2451,
+    2492
+   ],
+   "text": "Fayard说prophylactic treatment使他虽更糟仍可继续工作，带Mariam到三屏桌前让她看三天前trainee发现的录像并要即时反应。",
+   "note": "数字：三天前发现"
+  },
+  {
+   "span": [
+    5820,
+    5852
+   ],
+   "text": "录像中教堂讲坛上戴黑眼镜厚粉底红唇、整齐金发bob（可能是假发）的女子演讲：权利被剥夺、存在主义危机、精英 lies、forces ranged vast、only response inhumanity、Tabula Rasa必须从头再来。",
+   "note": ""
+  },
+  {
+   "span": [
+    6152,
+    6200
+   ],
+   "text": "Mariam问女子身份，Fayard说Sabie在跑voice recognition但教堂回响使识别困难；录像时间据称上周日（摄像头数据可伪造）。",
+   "note": "数字：last Sunday"
+  },
+  {
+   "span": [
+    6614,
+    6642
+   ],
+   "text": "Mariam问Tabula Rasa是否被禁组织，Fayard说 barely an organisation, more a set of ideas；她要简报Sabie是否发她，他迟疑后只说I'll make sure you get the information。",
+   "note": ""
+  },
+  {
+   "span": [
+    7033,
+    7058
+   ],
+   "text": "周日保镖Sébastien Ménard迟到，Mariam得以在场；他到后Fayard让Mariam离开并说暂不需要自己。",
+   "note": ""
+  },
+  {
+   "span": [
+    7959,
+    8012
+   ],
+   "text": "独处房间内Fayard以拇指纹激活全息屏调Camera Control找Mariam，见其穿行Panthéon前广场、进Boulevard Saint-Michel法式糕点店一分钟后提盒出来南行过Luxembourg Gardens往Observatory。",
+   "note": ""
+  }
+ ],
+ "turning_point": "Fayard让Mariam即时看Tabula Rasa演讲录像并问她要简报，随后独自调Camera Control追踪Mariam——信任与监视在同段并置。"
+}

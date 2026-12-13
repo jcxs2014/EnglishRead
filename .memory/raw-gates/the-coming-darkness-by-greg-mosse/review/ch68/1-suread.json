@@ -1,0 +1,71 @@
+{
+ "chapter": "ch68",
+ "source": "text/ch68_68.txt",
+ "facts": [
+  {
+   "span": [
+    74,
+    125
+   ],
+   "text": "Alex在Val-de-Grâce Hospital附近quiet street遇到Claudine Poiret的security officer；officer打开灰色车门称change of plan Poiret坐后座 Alex说I'm being observed后上车因officer称camera shadow",
+   "note": "Claudine Poiret's security officer"
+  },
+  {
+   "span": [
+    617,
+    676
+   ],
+   "text": "PM Mourad在Val-de-Grâce Hospital courtyard收到Al-Fathi死亡消息由Cyrenian ambassador to Paris亲自带来",
+   "note": "Cyrenian ambassador to Paris"
+  },
+  {
+   "span": [
+    1043,
+    1090
+   ],
+   "text": "Mourad问How do we know this ambassador答消息came through analogue radio transmission并说必须准备返回",
+   "note": ""
+  },
+  {
+   "span": [
+    1507,
+    1567
+   ],
+   "text": "Mourad问若让ambassador选择谁会被预期背叛她背叛Cyrenia ambassador答Bader并称Al-Fathi更impulsively",
+   "note": "背叛对象Mourad本人与Cyrenia; Bader"
+  },
+  {
+   "span": [
+    1651,
+    1732
+   ],
+   "text": "ambassador告诉Mourad Latifah虽exemplary career但年轻时总是unstable不应获权力Bader并非exactly unstable但definitely under her influence",
+   "note": "Bader's sister Latifah"
+  },
+  {
+   "span": [
+    2708,
+    2749
+   ],
+   "text": "Sabie登录building services smart controls接入lifts与sixth floor power lighting后对Fayard房间initiated lock-down切断全部电力magnetic catches锁门emergency supply不释放因building以为quarantining infectious disease",
+   "note": "Fayard's room sixth floor"
+  },
+  {
+   "span": [
+    3122,
+    3191
+   ],
+   "text": "Fayard被mag-locks clunk惊醒时已following evening therapeutic chair按键无响应hauled over armrest落地板走到藏bookshelves门前发现locked solid like wall",
+   "note": ""
+  },
+  {
+   "span": [
+    4050,
+    4071
+   ],
+   "text": "Fayard检查light switch cooler-cupboard desk screens shelves仍cold无灯screens均dead无power迹象判断without power被隔离执行者在building内知如何断private quarters与backup generators回忆Sabie对话后Finally he knew who enemy was but too late",
+   "note": ""
+  }
+ ],
+ "turning_point": "Sabie对Fayard房间lock-down切断电力后Fayard醒来发现门锁死屏幕无电隔离，最终意识到敌人是谁但已太迟。"
+}

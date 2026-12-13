@@ -1,0 +1,71 @@
+{
+ "chapter": "ch23",
+ "source": "text/ch23_23.txt",
+ "facts": [
+  {
+   "span": [
+    20,
+    193
+   ],
+   "text": "Amaury听见起义者对议会大院发动小武器攻击同时电视信号中断；Weasel说有人禁用了发射器",
+   "note": "Amaury、Weasel、Tariq三人在场商议"
+  },
+  {
+   "span": [
+    610,
+    906
+   ],
+   "text": "Weasel蹲到保险箱前转动拨盘打开保险箱拿起电话用右手拇指按安全垫；电话开机显示无信号",
+   "note": "right thumb"
+  },
+  {
+   "span": [
+    942,
+    1191
+   ],
+   "text": "Amaury说明自己鞋舌内藏有定位装置本可定位通话另一端的人，但移动网络中断使装置无法使用",
+   "note": "a few centimetres square and little thicker than a credit card"
+  },
+  {
+   "span": [
+    1244,
+    1392
+   ],
+   "text": "Weasel决定三人离开藏身处fighting进入议会大楼并杀死her",
+   "note": "We climb out of this hole where we hide like rats, and we fight our way into the parliament building. And we kill her."
+  },
+  {
+   "span": [
+    1857,
+    2577
+   ],
+   "text": "地下室灯光熄灭三人摸黑上楼；Amaury打开窗板向外看，看见一辆俄制轻型坦克向外围爬行",
+   "note": "Two hundred metres away, a Russian-made lightweight tank from the ageing Sprut series was crawling towards the perimeter."
+  },
+  {
+   "span": [
+    2978,
+    3115
+   ],
+   "text": "Tariq提出用迫击炮攻击安全屋；Amaury回应即使直接命中安全屋也强到无法被迫击炮攻破",
+   "note": "We fire the mortar.; too strong for mortar attack, even if we make a direct hit"
+  },
+  {
+   "span": [
+    3220,
+    3592
+   ],
+   "text": "Amaury说Paris会派队撤出她，主张最佳时机是对方试图带她离开大楼、她离开安全屋失去保护时",
+   "note": "Paris will send a team to extract her.; When she leaves the safe room and is unprotected, that will be our chance."
+  },
+  {
+   "span": [
+    3718,
+    3798
+   ],
+   "text": "Weasel在Amaury回复前抢先决定用迫击炮把她逼出并开火；Amaury判断这是另一个问题",
+   "note": "We drive her out. We bring down fire.; Another problem."
+  }
+ ],
+ "turning_point": "转折点：外围坦克逼近后Amaury转为等待Paris撤离队行动时机，却被Weasel以用迫击炮把她逼出的决定改写计划。"
+}

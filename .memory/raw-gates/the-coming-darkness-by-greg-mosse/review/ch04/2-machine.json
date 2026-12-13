@@ -1,0 +1,241 @@
+{
+  "chapter": 4,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/the-coming-darkness-by-greg-mosse/ch04 balloon carries stolen database.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/the-coming-darkness-by-greg-mosse/text/ch04_4.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "On his way out, Alex insisted on the standard security controls. As expected, neither the full-body screening device nor",
+          "ok": true,
+          "pos": 1000
+        }
+      ],
+      "words": 50
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "Crouching down, he rotated the heel of his left boot and removed the tiny data drive on which he had copied the lab’s en",
+          "ok": true,
+          "pos": 1969
+        }
+      ],
+      "words": 59
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "Alex soothed him with a lie. ‘Your data was encrypted with software provided by Breach Detection & Recovery. The encrypt",
+          "ok": true,
+          "pos": 4857
+        }
+      ],
+      "words": 30
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "‘I’ve set a trojan loose on an honest scientific research establishment – a good set of people doing good work on transg",
+          "ok": true,
+          "pos": 6765
+        }
+      ],
+      "words": 35
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "At the same time in a nondescript suburb of northern Paris, the two men who had delivered the fake boxes of ‘comestibles",
+          "ok": true,
+          "pos": 9009
+        }
+      ],
+      "words": 65
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "He looked out of one of the small windows. About fifteen metres from the moorings, out in the sludge-green water, two of",
+          "ok": true,
+          "pos": 10810
+        }
+      ],
+      "words": 58
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 62,
+        "关键词": 18,
+        "为什么这样写": 56,
+        "读者视角提示": 26
+      },
+      "cjk_ratio": {
+        "中文理解": 0.9,
+        "关键词": 0.17,
+        "为什么这样写": 0.9,
+        "读者视角提示": 0.67
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 74,
+        "关键词": 21,
+        "为什么这样写": 50,
+        "读者视角提示": 35
+      },
+      "cjk_ratio": {
+        "中文理解": 0.91,
+        "关键词": 0.19,
+        "为什么这样写": 0.6,
+        "读者视角提示": 0.88
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 41,
+        "关键词": 23,
+        "为什么这样写": 61,
+        "读者视角提示": 30
+      },
+      "cjk_ratio": {
+        "中文理解": 0.57,
+        "关键词": 0.21,
+        "为什么这样写": 0.9,
+        "读者视角提示": 0.75
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 53,
+        "关键词": 20,
+        "为什么这样写": 41,
+        "读者视角提示": 41
+      },
+      "cjk_ratio": {
+        "中文理解": 0.93,
+        "关键词": 0.16,
+        "为什么这样写": 0.54,
+        "读者视角提示": 0.93
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 96,
+        "关键词": 32,
+        "为什么这样写": 44,
+        "读者视角提示": 38
+      },
+      "cjk_ratio": {
+        "中文理解": 0.89,
+        "关键词": 0.18,
+        "为什么这样写": 0.57,
+        "读者视角提示": 0.72
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 73,
+        "关键词": 28,
+        "为什么这样写": 49,
+        "读者视角提示": 31
+      },
+      "cjk_ratio": {
+        "中文理解": 0.92,
+        "关键词": 0.19,
+        "为什么这样写": 0.92,
+        "读者视角提示": 0.63
+      }
+    }
+  ],
+  "form": {
+    "h1": "04. Chapter 4",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 6,
+    "block_median": 6.0,
+    "block_range": [
+      3,
+      7
+    ],
+    "profile": "novels",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 6,
+    "quote_long": 0,
+    "segments": 6,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 1966,
+    "block_target": [
+      4,
+      6
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 73 章中位 6、最高 7（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

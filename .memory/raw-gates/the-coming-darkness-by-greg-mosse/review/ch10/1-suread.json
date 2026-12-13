@@ -1,0 +1,55 @@
+{
+ "chapter": "ch10",
+ "source": "text/ch10_10.txt",
+ "facts": [
+  {
+   "span": [
+    316,
+    370
+   ],
+   "text": "Alex离母亲楼回船读Poiret团队发的数据与能源业文件，傍晚抵Cyprus，用旧身份Maurice Panhard（风投分析师）调研。",
+   "note": ""
+  },
+  {
+   "span": [
+    1064,
+    1100
+   ],
+   "text": "Alex在mediocre isolation hotel住一夜后被带到Kofinou国际能源-数据中继站，经理Tani Sakelliou带他详细参观，他坐控制室看全息图。",
+   "note": ""
+  },
+  {
+   "span": [
+    1661,
+    1702
+   ],
+   "text": "图谱显示在建海缆：Bunker Martha向东南经Corsica再1,500公里不间断到Cyrenia，另一线连Cyrenia与Kofinou；Alex滑看西非海岸至好望角、印度洋、新加坡枢纽、南太平洋Tahiti。",
+   "note": "数字：1,500公里"
+  },
+  {
+   "span": [
+    3201,
+    3227
+   ],
+   "text": "Alex挂念Gloria：已从飞机satlink建议她搬船上（太阳能电池可供数日），她拒绝舍不得家具书；搬走还会使Nelinha更难照看她；Alex担心Paris热浪断电使她失去空调。",
+   "note": "数字：数日备用电"
+  },
+  {
+   "span": [
+    5234,
+    5275
+   ],
+   "text": "Tani归来道歉迟到，引Director Philippou语：for each of us, one day will be shorter than all the rest，称是中世纪谚语。",
+   "note": ""
+  },
+  {
+   "span": [
+    6433,
+    6478
+   ],
+   "text": "Tani问Alex是否因新Cyrenia连接而来（法国融资太阳能计划），Alex笑答I can't say；叙述注：无真可藏时谎话易 convincing。",
+   "note": ""
+  }
+ ],
+ "turning_point": "Tani转述Philippou的「one day will be shorter」谚语时，Alex尚未意识到这正是后来三组刺青的含义——谬种以日常对话形式首次出现。"
+}

@@ -1,0 +1,71 @@
+{
+ "chapter": "ch37",
+ "source": "text/ch37_37.txt",
+ "facts": [
+  {
+   "span": [
+    20,
+    92
+   ],
+   "text": "Alex发现自己已被置于compulsory leave脱离全部DGES operations",
+   "note": "the next morning; compulsory leave from all DGES operations"
+  },
+  {
+   "span": [
+    133,
+    255
+   ],
+   "text": "Alex以假身份Maurice Panhard致电Kofinou data centre要求与Tani Sakelliou通话",
+   "note": "Maurice Panhard false identity"
+  },
+  {
+   "span": [
+    1009,
+    1207
+   ],
+   "text": "Alex请求新探视预约并收到Gloria转往Rothschild Institute的transfer已获批准通知",
+   "note": "Gloria's condition slightly improved; transfer approved"
+  },
+  {
+   "span": [
+    1536,
+    1720
+   ],
+   "text": "Alex前往Levallois-Perret的Internal Security headquarters被命令在sixth-floor lobby等待",
+   "note": "sixth-floor"
+  },
+  {
+   "span": [
+    2316,
+    2414
+   ],
+   "text": "3-D avatar向Alex播报Cyrenia最新消息：Mourad流亡General Al-Fathi声明局势缓和停火宵禁",
+   "note": "Mourad's exile; statement from General Al-Fathi; ceasefire, curfew"
+  },
+  {
+   "span": [
+    3855,
+    3930
+   ],
+   "text": "管理员Sabie同步翻阅两本manuals并向Alex指出DGES与DGIS在regulations and practice上的差异",
+   "note": "DGES/DGIS"
+  },
+  {
+   "span": [
+    4986,
+    5601
+   ],
+   "text": "Sabie用scanner采集Alex right thumb与left thumb指纹将USB drive按thumbprints生物编码，drive inactive超过十五秒后要求重新验证thumbprint",
+   "note": "more than fifteen seconds"
+  },
+  {
+   "span": [
+    6182,
+    6391
+   ],
+   "text": "Sabie告知Alex第二场会议将由Professor Fayard最终决定transfer是否批准Alex在教授另行宣布前保持probation",
+   "note": "remain on probation until professor says you are not"
+  }
+ ],
+ "turning_point": "转折点：Sabie宣布第二场会议由Fayard最终决定Alex的transfer，Alex自今日后进入probation直至教授另行宣布。"
+}

@@ -1,0 +1,71 @@
+{
+ "chapter": "ch16",
+ "source": "text/ch16_16.txt",
+ "facts": [
+  {
+   "span": [
+    1006,
+    1042
+   ],
+   "text": "Sabie在DGIS六楼会议室向Fayard简报，Fayard打断回忆Tianjin（2015年爆炸如小地震）与Beirut（2020年8月），问Sabie为何研究灾难，Sabie答moments of opportunity as well as loss。",
+   "note": "数字：2015、2020年8月"
+  },
+  {
+   "span": [
+    1416,
+    1441
+   ],
+   "text": "Fayard问水灭火是否加剧conflagration，Sabie说活性成分硝酸铵时水contra-indicated；问是否自燃，Sabie说有助燃剂等条件下可能；Fayard判爆炸系人为以恶化Cyrenia政治局势，Sabie确认I do。",
+   "note": ""
+  },
+  {
+   "span": [
+    2015,
+    2076
+   ],
+   "text": "Fayard问我方是否卷入、External是否单方行动，Sabie称有Poiret保证相反且已派Alex执行撤离；Fayard说暂非我方事务但将成、成功则Mourad成我方客人，facility已选；又定归来后给Lamarque standard induction。",
+   "note": ""
+  },
+  {
+   "span": [
+    3135,
+    3163
+   ],
+   "text": "Sabie看目击视频：新娘下马车拥抱长者上登记处台阶，小女孩拉裙摆，送信鸽马受惊、画面摇向屋顶尘云，摄像机沿街奔跑入公园至rose garden高点定格，见码头烟柱、双扭曲吊车间火焰、数十建筑夷平焦毁。",
+   "note": "数字：二十秒奔跑画面"
+  },
+  {
+   "span": [
+    4233,
+    4296
+   ],
+   "text": "画面左是约六米宽、四百年树龄的雪松，Sabie认出自己童年时曾在该树下坐过（家庭在内战混乱中逃亡前），Fayard脸出现在角落通话。",
+   "note": "数字：六米、四百年"
+  },
+  {
+   "span": [
+    4800,
+    4821
+   ],
+   "text": "Fayard问硝酸铵数量，Sabie转述分析师称三千吨，该物用作化肥也是矿业炸药主成分，大量经Cyrenia陆运往南马里锂矿；污染物将较快消散；Sabie判起义不可避免，Fayard断线。",
+   "note": "数字：3000吨"
+  },
+  {
+   "span": [
+    5838,
+    5900
+   ],
+   "text": "Sabie回地库办公室七屏：中屏1947 Texas City Disaster报告（500人死、五米潮浪），另两屏Tianjin与Beirut图像，墙上海报式原子爆炸蘑菇云缓慢升起；电子日历两个日期加粗——Beirut爆炸周年与Hiroshima原子弹周年，临近。",
+   "note": "数字：1947、500人、五米"
+  },
+  {
+   "span": [
+    6492,
+    6555
+   ],
+   "text": "Foreign Ministry speakerbot弹出3D全息：Mourad撤离已被正式提出，接受与否未定；Sabie决定不离开DGES总部直到结束，因Fayard可能需要他、他可能须亲自行动。",
+   "note": ""
+  }
+ ],
+ "turning_point": "Sabie在雪松画面前意识到自己童年曾在树下坐过（家庭流亡前），随后判起义不可避免并回地库在两周年纪念日期间计数——个人过往与行动时点在此合流。"
+}

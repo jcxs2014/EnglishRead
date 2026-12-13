@@ -1,0 +1,55 @@
+{
+ "chapter": "ch15",
+ "source": "text/ch15_15.txt",
+ "facts": [
+  {
+   "span": [
+    429,
+    443
+   ],
+   "text": "周日上午Alex去med-centre探视，仍怒Poiret操纵他也怒自己允许被操纵；虚拟探视室屏幕上母亲在暗影中，护士说房间灯光压低因sensitivity to light。",
+   "note": "数字：周日上午"
+  },
+  {
+   "span": [
+    829,
+    856
+   ],
+   "text": "Alex请护士调亮屏幕，震惊母亲shrunken sleeping form；护士说她昨夜睡不好、吃得很少、throat constricted；Alex追问母亲只去教堂商店如何感染novel infection、为何需extreme isolation。",
+   "note": ""
+  },
+  {
+   "span": [
+    1731,
+    1750
+   ],
+   "text": "探视五十分钟结束，母亲几乎没动，Alex当作至少安静休息的好兆头；出门再问护士若是其母亲是否会moving/experimental programme，护士回避，Alex请supervising doctor回电（可能非今日明日）。",
+   "note": "数字：50分钟"
+  },
+  {
+   "span": [
+    3245,
+    3287
+   ],
+   "text": "Poiret在办公室接André Chambon视频：Cyrene City码头vast explosion、huge perimeter成rubble、casualties thousands at least；Poiret命其备preliminary briefing note并送Fayard一份。",
+   "note": "数字：thousands casualties"
+  },
+  {
+   "span": [
+    3750,
+    3776
+   ],
+   "text": "Alex回母亲公寓四楼遇hygiene team deep-cleaning下楼，Nelinha给他咖啡请在庭院等；Alex权衡Poiret条件：由External转Internal、必要时领导Mourad撤离，换取母亲未报告病情不追责并转Rothschild。",
+   "note": ""
+  },
+  {
+   "span": [
+    5199,
+    5213
+   ],
+   "text": "Alex对comm-watch说Call Claudine Poiret，在Nelinha走出庭院时竖指噤声，答应deal；Poiret得意说细节后议，叙述断言There was no going back。",
+   "note": ""
+  }
+ ],
+ "turning_point": "Alex当场答应Poiret的交易（转岗Internal+领Mourad撤离换母亲转Rothschild与免责），叙述以There was no going back收束。"
+}

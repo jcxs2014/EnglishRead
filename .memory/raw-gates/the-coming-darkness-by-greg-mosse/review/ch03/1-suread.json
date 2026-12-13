@@ -1,0 +1,71 @@
+{
+ "chapter": "ch03",
+ "source": "text/ch03_3.txt",
+ "facts": [
+  {
+   "span": [
+    18,
+    195
+   ],
+   "text": "Alex在July北极圈已持续二十七小时未睡仍在行动",
+   "note": "twenty-seven hours; in July in the Arctic Circle"
+  },
+  {
+   "span": [
+    835,
+    996
+   ],
+   "text": "叙述交代Alex出生年份与北极圈挪威人口变化",
+   "note": "In 2005, when Alex was born; 400,000 people; in 2037 almost double"
+  },
+  {
+   "span": [
+    2627,
+    2974
+   ],
+   "text": "Genmis的安全主管凌晨四点致电，此时攻击已锁定全部网络设备，Genmis告知Alex受影响文件量",
+   "note": "called me at four in the morning; every networked server...; Hundreds of thousands. Several vast databases."
+  },
+  {
+   "span": [
+    3419,
+    3968
+   ],
+   "text": "勒索信息作者称已将文件编码关入TEMPORARY PRISON，威胁重置或用其解密软件以外解密将DELETE",
+   "note": "Greetings, FRIENDS!; strongest known algorithms; they will DELETE."
+  },
+  {
+   "span": [
+    4325,
+    4471
+   ],
+   "text": "Alex向Director Genmis宣布三条规则：不付赎金、只向support求助、向外界公开并分享所学；Alex自称support",
+   "note": "Rule one: no ransom; speak to support – that's me; tell the world and share what you learn."
+  },
+  {
+   "span": [
+    4814,
+    4848
+   ],
+   "text": "Alex要求Genmis立即启动备份发电机",
+   "note": "activate your backup generator now；施事Genmis"
+  },
+  {
+   "span": [
+    5820,
+    5976
+   ],
+   "text": "Alex告知隔离重启全部网络模块逐台物理隔离清除trojan所需时间",
+   "note": "Thirty-six hours."
+  },
+  {
+   "span": [
+    7399,
+    8870
+   ],
+   "text": "Alex计算已达未睡时长后休息，醒后赶截止前恢复厨房等后勤，但安防电路保持离线到最后才逐台清除",
+   "note": "thirty-two hours without sleep; woke four hours later; deadline was one o'clock; keep the security circuits offline until the end"
+  }
+ ],
+ "turning_point": "转折点：Alex要求Genmis立即activate backup generator，打破全停摆僵局使设备逐台隔离清除重启。"
+}

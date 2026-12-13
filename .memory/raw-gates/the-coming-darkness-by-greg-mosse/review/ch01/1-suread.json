@@ -1,0 +1,71 @@
+{
+ "chapter": "ch01",
+ "source": "text/ch01_1.txt",
+ "facts": [
+  {
+   "span": [
+    18,
+    222
+   ],
+   "text": "dark shift在Bunker Martha内值班，事件发生于Marseille宵禁、brown-out数分钟前",
+   "note": "2037; a little before one o'clock"
+  },
+  {
+   "span": [
+    225,
+    510
+   ],
+   "text": "Alexandre Lamarque携带Heckler & Koch .45-calibre后代型号手枪和sonic immobiliser",
+   "note": "手枪训练第一天配发 twelve years before；immobiliser当天早些从gendarmerie armoury取出"
+  },
+  {
+   "span": [
+    605,
+    875
+   ],
+   "text": "Alex站在巷子深影中，距converted U-boat base后部约五十米，该建筑现为housing servers等设备的international data centre",
+   "note": "about fifty metres; World War II codename"
+  },
+  {
+   "span": [
+    2570,
+    2903
+   ],
+   "text": "Alex认出两名身影是Marseille University international students；Amaury Barra向Alex提供planned attack的tip-off，称嫌疑人几乎只是孩子且几乎肯定被操纵",
+   "note": "the colleague; little more than children"
+  },
+  {
+   "span": [
+    2985,
+    3172
+   ],
+   "text": "Alex决定alone、without backup面对两名学生，给pull back、walk away、resume a normal life机会",
+   "note": "施事Alex受事两名学生"
+  },
+  {
+   "span": [
+    4003,
+    5015
+   ],
+   "text": "两人携带glowing发光小绿方重物穿行至data centre后墙，触碰泵站门时门打开，将设备置于墙上",
+   "note": "three seconds; a little less than twenty-five metres"
+  },
+  {
+   "span": [
+    5039,
+    6183
+   ],
+   "text": "Alex上前喊停，男人扑向Alex，Alex用sonic immobiliser击中其胸部使其倒地；女人躲至管道后探身向stunned companion开两枪，再向Alex开五枪",
+   "note": "three long strides; five short words; two rapid shots; five shots"
+  },
+  {
+   "span": [
+    6357,
+    7416
+   ],
+   "text": "Alex拆下IED的receiver-detonator；女人喊出same five words后将枪口置于下巴下向自己脑部开枪",
+   "note": ".45; the same five words"
+  }
+ ],
+ "turning_point": "转折点[5859-5933]：女人向已被击倒的companion连开two rapid shots，男人由被制服变为头部重伤死亡。"
+}

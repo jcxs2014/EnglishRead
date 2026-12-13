@@ -1,0 +1,63 @@
+{
+ "chapter": "ch26",
+ "source": "text/ch26_26.txt",
+ "facts": [
+  {
+   "span": "发动机音调变化惊醒浅睡的Alex，Sanchez隔舱打five-minute signal并指示已摆好的kit——降落伞与两件武器，Alex走过去检查。",
+   "text": [
+    150,
+    179
+   ],
+   "note": "数字：五分钟"
+  },
+  {
+   "span": "Hécate III重近十四公斤（不带瞄具）射程1,800米；Alex选第二支FR-F2（十发可拆弹匣、仅五公斤）作快速机动渗透用。",
+   "text": [
+    332,
+    365
+   ],
+   "note": "数字：14公斤/1800米/5公斤/10发"
+  },
+  {
+   "span": "Alex在fatigues口袋装两匣弹（另有一匣已在枪内），Sanchez帮其穿伞检查free bag/bridle/bungee，两人满意后Alex找窗外望：向东逆太阳飞、黄昏变夜、小型机伴飞fighter support。",
+   "text": [
+    620,
+    654
+   ],
+   "note": ""
+  },
+  {
+   "span": "四名paratroopers已stand by，Alex借屏幕satlink看起义进展更新，读后想Worse Definitely worse；再触图标bezels scanner读拇指纹连上信息，Poiret如约发来一则消息。",
+   "text": [
+    1319,
+    1335
+   ],
+   "note": ""
+  },
+  {
+   "span": "附件图像缓慢渲染出mole的脸——可能已死、可能使局势危险、或可能自己寻求撤离——Amaury Barra。",
+   "text": [
+    1726,
+    1739
+   ],
+   "note": ""
+  },
+  {
+   "span": "paratroopers已扣carabiners接release lines到rail，Alex加入站threshold边心跳攀升，Sanchez手按door release；五名paratroopers（含Alex）启动胸前cameras，tiny red tell-tales亮两秒后转暗不做目标。",
+   "text": [
+    2265,
+    2289
+   ],
+   "note": "数字：五人/两秒"
+  },
+  {
+   "span": "Sanchez开hatch，夜风灌入，Alex闻到dust/smoke/heat，Sanchez拍肩举一指；舱外世界摇晃，运输机banking做final approach，下方城市十余处燃烧，flames照亮martyred highways与rubble街道；议会大院blacked-out perimeter中瞥见atrium roof深色玻璃上moon反光 fleeting，随即explosion火焰窜上议会大楼墙，Alex想perimeter supposed secure这火哪来。",
+   "text": [
+    3134,
+    3167
+   ],
+   "note": "数字：一打处燃烧"
+  }
+ ],
+ "turning_point": "转折点：Poiret发来的附件图像缓慢渲染出Amaury Barra的脸——mole正是Alex的搭档，机舱内时间耗尽，跳伞在即。"
+}

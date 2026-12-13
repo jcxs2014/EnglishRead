@@ -1,0 +1,71 @@
+{
+ "chapter": "ch02",
+ "source": "text/ch02_2.txt",
+ "facts": [
+  {
+   "span": [
+    18,
+    195
+   ],
+   "text": "Gloria Lamarque 住在 Boulevard Henri IV 一栋 noble townhouse 的四楼，并与 Alex 有同样的高额头和坚毅下颌",
+   "note": "关系：Gloria为Alex母亲；fourth floor"
+  },
+  {
+   "span": [
+    391,
+    520
+   ],
+   "text": "Alex自离开Marseille后两天里几乎没睡觉，耸肩说自己不知道",
+   "note": "in the two days since he left Marseille"
+  },
+  {
+   "span": [
+    1465,
+    1506
+   ],
+   "text": "Alex回想那个女人向她的伙伴头部开了两枪",
+   "note": "her partner; two bullets"
+  },
+  {
+   "span": [
+    2858,
+    2984
+   ],
+   "text": "Alex回答母亲自己看见的是 a nothing",
+   "note": "对话对象为Alex母亲"
+  },
+  {
+   "span": [
+    3898,
+    3990
+   ],
+   "text": "Alex瞥见母亲手稿标题页，武器试验场位于二十世纪殖民地领土并延续到2030年代",
+   "note": "twentieth-century; into the 2030s"
+  },
+  {
+   "span": [
+    4599,
+    4782
+   ],
+   "text": "Alex不愿告诉母亲Amaury Barra给过他不完整情报，母亲说Alex与Amaury一起毕业",
+   "note": "You graduated together"
+  },
+  {
+   "span": [
+    5086,
+    5346
+   ],
+   "text": "两名穿深色西装男子在城市西部绕城高速附近交付十六个重箱子，标作内部餐饮comestibles但实际不是食品",
+   "note": "sixteen heavy boxes"
+  },
+  {
+   "span": [
+    5367,
+    5668
+   ],
+   "text": "手背纹有五个字母序列的男子乘小型电动面包车离开国际旅行航站楼，前往maritime port附近半官方难民营地，遇见眼睛狂野被药物弄浑浊的英国男子",
+   "note": "five letters"
+  }
+ ],
+ "turning_point": "[5086-5346] 两名男子交付标作comestibles的十六个重箱子但实际不是食品，局面由谈论Marseille失败转为另一场行动同时进行。"
+}

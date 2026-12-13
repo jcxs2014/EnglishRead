@@ -1,0 +1,71 @@
+{
+ "chapter": "ch24",
+ "source": "text/ch24_24.txt",
+ "facts": [
+  {
+   "span": [
+    20,
+    455
+   ],
+   "text": "Mourad通过硬连线联系command post的Al-Fathi和Bader，坐在皮扶手椅查看打印intelligence report同时观察staff officer为她制茶",
+   "note": "safe room didn't allow wireless comms; hard-wired contact"
+  },
+  {
+   "span": [
+    613,
+    716
+   ],
+   "text": "staff officer把茶放到Mourad面前坐到第二张扶手椅边缘",
+   "note": "the very edge of the second armchair"
+  },
+  {
+   "span": [
+    954,
+    1072
+   ],
+   "text": "Mourad把bag放腿上解开金色搭扣把two sweeteners放进茶杯慢慢搅拌",
+   "note": "two sweeteners"
+  },
+  {
+   "span": [
+    2857,
+    3828
+   ],
+   "text": "Mourad取出枪向staff officer讲述Victor Hugo在Guernsey岛房屋布置镜子序列，称自己坐在只有她习惯坐的椅子上可以在镜子看到房间每个角落，随后质问为何想让她喝下毒药",
+   "note": "in a mirror, or in two mirrors, or in three mirrors; island of Guernsey"
+  },
+  {
+   "span": [
+    4958,
+    5460
+   ],
+   "text": "Mourad询问谁在port遇袭事件背后追问袭击是否旨在引发革命；staff officer答Of course并称docks爆炸唤醒民众",
+   "note": "who was behind the attack on the port?; explosion at docks has woken people from apathy"
+  },
+  {
+   "span": [
+    6299,
+    6655
+   ],
+   "text": "staff officer作势起身Mourad伸臂向其双眼间连开两枪第一颗掀掉头部顶部大部分第二颗嵌进椅子头枕",
+   "note": "shot her twice; two or three seconds"
+  },
+  {
+   "span": [
+    6683,
+    6965
+   ],
+   "text": "Mourad拿起连接main gatehouse command position电话；generals无法接听comms officer报告令人满意电话中报告transport和fighter support正在inbound",
+   "note": "generals were not available; command position at main gatehouse"
+  },
+  {
+   "span": [
+    7255,
+    7335
+   ],
+   "text": "Mourad向前迈一步向已死女子的心脏再射两颗子弹",
+   "note": "two more bullets; the dead woman"
+  }
+ ],
+ "turning_point": "Mourad取出枪质问为何想毒杀，staff officer作势起身时Mourad向其连射两枪。"
+}

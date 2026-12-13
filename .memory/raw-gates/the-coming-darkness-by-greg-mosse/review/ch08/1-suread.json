@@ -1,0 +1,63 @@
+{
+ "chapter": "ch08",
+ "source": "text/ch08_8.txt",
+ "facts": [
+  {
+   "span": [
+    18,
+    144
+   ],
+   "text": "Alex在周二上午身处Ministry for Foreign Affairs一位极高级公务员办公室",
+   "note": "extremely senior civil servant at the Ministry for Foreign Affairs"
+  },
+  {
+   "span": [
+    668,
+    945
+   ],
+   "text": "Alex在黎明后不久发正式邮件表明辞职意向；Poiret立即派官方车接他来办公室",
+   "note": "four hours; Claudine Poiret对External Security有direct authority"
+  },
+  {
+   "span": [
+    1120,
+    1276
+   ],
+   "text": "Poiret询问Alex当前tour of duty剩余时间及之后打算，Alex拒绝回答之后打算",
+   "note": "You have two months left in your current tour of duty?; that's my business"
+  },
+  {
+   "span": [
+    1825,
+    2104
+   ],
+   "text": "Alex询问Iran轰炸Haifa是否符合national interest，提醒France曾公开谴责Israel以获取政治优势，后果可能已是nuclear conflict",
+   "note": "When Iran bombed Haifa in 2024; national interest"
+  },
+  {
+   "span": [
+    2394,
+    2769
+   ],
+   "text": "Poiret询问Alex年龄、Haifa为何进入脑中；Alex称加入service时写过Israel–Iran War相关study；Poiret称Fayard读过其档案要求他加入diplomatic service但他拒绝",
+   "note": "I am thirty-two; You were nineteen years old in 2024"
+  },
+  {
+   "span": [
+    3087,
+    3265
+   ],
+   "text": "Alex告诉Poiret自己童年时便已失去信念，并称当前路径黑暗",
+   "note": "I lost faith when I was a child; On our current path? Dark."
+  },
+  {
+   "span": [
+    3810,
+    4410
+   ],
+   "text": "Alex否认有special skills；Poiret激活holoscreen展示documents并引用其commendations；Poiret提出redeployment，Alex询问为何应同意，Poiret拒绝说明理由",
+   "note": "extraordinary intuitive understanding; exceptional ability to foresee outcomes; Monsieur Lamarque"
+  }
+ ],
+ "turning_point": "转折点：Poiret关闭holoscreen后将方案从劝阻辞职转为提出redeployment，并称you must allow me some secrets。"
+}
