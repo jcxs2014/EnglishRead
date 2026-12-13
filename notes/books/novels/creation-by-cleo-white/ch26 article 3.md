@@ -39,7 +39,7 @@ modified: "2026-12-13"
 
 > **原句 5:** "While no one at Ashwell Palace has ever offered an explanation as to why Leopold was never given a formal royal role, many have long speculated that his noticeable speech impediment and rumored mental health struggles may have been deciding factors."
 **中文理解**：宫方从未解释他为何没被授予正式王室角色；外界长期猜测，或许是他 noticeable 的 speech impediment 与 rumored 的心理健康 struggles 决定了此事。
-**关键词**：never offered an explanation / noticeable speech impediment / rumored mental health struggles / deciding factors
+**关键词**：has ever offered an explanation / noticeable speech impediment / rumored mental health struggles / deciding factors
 **为什么这样写**：speculated 的措辞保留猜测性质，noticeable 与 rumored 分别标出可见与传闻两类依据；deciding factors 把猜测写成因果判断。
 **读者视角提示**：这段是外界对他的公开定性；不要把猜测写成宫方确认，原文结构正相反。
 

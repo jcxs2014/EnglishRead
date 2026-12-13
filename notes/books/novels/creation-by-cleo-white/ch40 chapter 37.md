@@ -51,7 +51,7 @@ modified: "2026-12-13"
 
 > **原句 7:** "I love you too,” I whisper, lowering my eyes to wipe a bit of my lipstick off his mouth, “but I don’t know that I’m ready to be convinced of anything just yet. The past few weeks have been really hard. Can we just… keep trying?"
 **中文理解**：她轻声回我也爱你，但还没准备好被说服任何事；过去几周很难，能否继续尝试？
-**关键词**：I love you too / not ready to be convinced / keep trying
+**关键词**：I love you too / ready to be convinced of anything / keep trying
 **为什么这样写**：回应以接受爱意开头、条件收尾；keep trying 一词回扣她在争执中立下的标准。
 **读者视角提示**：这一句是全章的协商结论；下一段他的释然与再吻显示接受。
 

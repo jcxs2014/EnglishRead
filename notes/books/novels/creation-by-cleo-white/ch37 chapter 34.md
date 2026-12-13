@@ -104,7 +104,7 @@ modified: "2026-12-13"
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
 | judgment | 判断 | I put my entire trust in Summer’s abilities, and when I saw the list of finalists on the museum’s website this morning, my heart stopped. |
-| home | 家 | Pennsylvania is her home, of course. |
+| future | 未来 | There is no future in Port Briar for Summer and me. |
 | letter | 信 | You can read it later if you like, but in summary, it is a copy of my resignation letter from Orwick. |
 
 ## 一句话总结

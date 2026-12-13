@@ -104,7 +104,7 @@ modified: "2026-12-13"
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
 | laugh | 笑；大笑 | Like full-body, throw-your-head-back, tears-streaming-down-your-face kind of laugh. |
-| dinner | 晚餐 | Would you like any actual dinner, or will we exclusively be eating pie this evening? |
+| dinner | 晚餐 | When dinner arrives, we sit side by side on the couch, talking as we eat our way through a staggering array of dumplings spread out on the coffee table. |
 | tonight | 今晚 | Tonight, I’d like you to call me Professor Ashwell when I’m making you come. |
 
 ## 一句话总结

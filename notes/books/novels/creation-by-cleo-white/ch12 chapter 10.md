@@ -93,7 +93,7 @@ modified: "2026-12-13"
 
 > **原句 14:** "In the end, our journey to Wyngate, which ought to have only taken an hour and a half, ends up lasting closer to three."
 **中文理解**：最终去 Wyngate 的旅程本应一小时半，最后走了将近三小时。
-**关键词**：hour and a half / should have only taken / closer to three
+**关键词**：hour and a half / ought to have only taken / closer to three
 **为什么这样写**：时长对照是全章的量尺，ought to have 的虚拟语气强调这是他主动偏离的结果；数字收束不带悔意。
 **读者视角提示**：这句与下一章她在美术馆的体验衔接；迟到两小时的账，在两人关系里不算损失。
 
@@ -121,8 +121,8 @@ modified: "2026-12-13"
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
 | journey | 旅程 | In the end, our journey to Wyngate, which ought to have only taken an hour and a half, ends up lasting closer to three. |
-| museum | 博物馆 | We’ll go to the museum first, but afterward, I’m afraid I have family business to attend to, which will take up most of the day. |
-| enjoy | 享受 | He enjoys it far more than her being intimidated or—as has more often been the case—looking to gain something from me. |
+| museum | 博物馆 | “Come on. We should hurry if we want to make it to the museum before they open for the day.” |
+| enjoy | 享受；乐在其中 | I enjoy it far more than her being intimidated or—as has more often been the case—looking to gain something from me. |
 
 ## 一句话总结
 Kian 临时退出变成两人独行，他绕道看风景、请她吃早餐，本应一小时半的路走了三小时，而他对时间的超支毫无悔意。

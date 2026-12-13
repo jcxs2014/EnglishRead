@@ -74,7 +74,7 @@ modified: "2026-12-13"
 **读者视角提示**：这是 Ben 本章最重的一段；下文 Damien 的补充以 get off your ass and fix it 收束。
 
 > **原句 11:** "Could I possibly get a plus-one to the conservancy dinner?"
-**中文理解**：他问 Zelda 能否要一个 conservancy dinner 的 plus-one 名额。
+**中文理解**：他轻声问王后能否给他一个慈善晚宴的额外席位名额，以便带她一起出席。
 **关键词**：plus-one to the conservancy dinner
 **为什么这样写**：全章最后一句的请求以礼貌措辞提出，plus-one 的轻描淡写与前文的坦承形成温差；这个名额是他行动的起点。
 **读者视角提示**：这一问由他对 Zelda 说出；下章的行动以此为开关，公开场合的邀约是他改变的第一次现实动作。

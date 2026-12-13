@@ -95,12 +95,12 @@ modified: "2026-12-13"
 ### ⭐⭐⭐ 高级
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
-| pronouncement | 宣布 | More unsettled than I’d like to admit by this pronouncement, I set down the article I’ve been reading to give my friend my full attention. |
+| conversation | 对话；谈话 | Shaking myself from the shock at the unexpected turn this conversation has taken, I attempt to brush it off. |
 | rationally | 理性地 | But I cannot rationalize it, because I did not behave rationally. |
 | reestablish | 重建；恢复 | I intended to reestablish boundaries between us, and I got what I wanted. |
 | boundaries | 界限 | I intended to reestablish boundaries between us, and I got what I wanted. |
 | apologetic | 道歉的；充满歉意的 | His shoulders sag, and he straightens up, offering me a wary, apologetic look. |
-| unfortunately | 不幸的是 | I sigh because—most unfortunately—he’s right. |
+| unexpected | 出乎意料的 | Shaking myself from the shock at the unexpected turn this conversation has taken, I attempt to brush it off. |
 
 ### ⭐⭐ 进阶
 | 词/短语 | 释义 | 例句 |

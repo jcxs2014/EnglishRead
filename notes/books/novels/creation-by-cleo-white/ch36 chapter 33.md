@@ -14,7 +14,7 @@ modified: "2026-12-13"
 
 ## 精读
 > **原句 1:** "Will you be at the unveiling of the Rosander?"
-**中文理解**：Eric 问她会不会出席 Rosander 揭幕。
+**中文理解**：Eric 问她会不会出席那幅油画的揭幕式，言语里带着试探的关心。
 **关键词**：unveiling of the Rosander
 **为什么这样写**：问句以工作节点试探她的去留；下一段她的 flight 回答直接给出离境日期。
 **读者视角提示**：Rosander 揭幕在一月（ch04 预告），她平安夜已飞回美国，时间上冲突。
