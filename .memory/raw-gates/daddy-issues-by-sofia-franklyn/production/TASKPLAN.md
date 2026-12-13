@@ -14,9 +14,9 @@
 | ch02 | Chapter One | ch02_chapter_one.txt | Part I | 已写 | 9163fac38 | 6块 rc=0 |
 | ch03 | Chapter Two | ch03_chapter_two.txt | Part I | 已写 | 9163fac38 | 8块 rc=0 |
 | ch04 | Chapter Three | ch04_chapter_three.txt | Part I | 已写 | 9163fac38 | 6块 rc=0 |
-| ch05 | Chapter Four | ch05_chapter_four.txt | Part I | 未写 | | |
-| ch06 | Chapter Five | ch06_chapter_five.txt | Part I | 未写 | | |
-| ch07 | Chapter Six | ch07_chapter_six.txt | Part II | 未写 | | |
+| ch05 | Chapter Four | ch05_chapter_four.txt | Part I | 已写 | 51f5a4b10 | |
+| ch06 | Chapter Five | ch06_chapter_five.txt | Part I | 已写 | 51f5a4b10 | |
+| ch07 | Chapter Six | ch07_chapter_six.txt | Part II | 已写 | 51f5a4b10 | |
 | ch08 | Chapter Seven | ch08_chapter_seven.txt | Part II | 已写 | 见最新提交 | |
 | ch09 | Chapter Eight | ch09_chapter_eight.txt | Part II | 已写 | 见最新提交 | |
 | ch10 | Chapter Nine | ch10_chapter_nine.txt | Part II | 已写 | 见最新提交 | |
@@ -29,9 +29,9 @@
 | ch17 | Chapter Sixteen | ch17_chapter_sixteen.txt | Part II | 已写 | 9ff1f90df | |
 | ch18 | Chapter Seventeen | ch18_chapter_seventeen.txt | Part II | 已写 | 9ff1f90df | |
 | ch19 | Chapter Eighteen | ch19_chapter_eighteen.txt | Part II | 已写 | 9ff1f90df | |
-| ch20 | Chapter Nineteen | ch20_chapter_nineteen.txt | Part II | 未写 | | |
-| ch21 | Chapter Twenty | ch21_chapter_twenty.txt | Part II | 未写 | | |
-| ch22 | Chapter Twenty-One | ch22_chapter_twenty_one.txt | Part III | 未写 | | |
+| ch20 | Chapter Nineteen | ch20_chapter_nineteen.txt | Part II | 已写 | 0ca0ad549 | |
+| ch21 | Chapter Twenty | ch21_chapter_twenty.txt | Part II | 已写 | 0ca0ad549 | |
+| ch22 | Chapter Twenty-One | ch22_chapter_twenty_one.txt | Part III | 已写 | 0ca0ad549 | |
 | ch23 | Chapter Twenty-Two | ch23_chapter_twenty_two.txt | Part III | 已写 | 2a5e2c907 | |
 | ch24 | Chapter Twenty-Three | ch24_chapter_twenty_three.txt | Part III | 已写 | 2a5e2c907 | |
 | ch25 | Chapter Twenty-Four | ch25_chapter_twenty_four.txt | Part III | 已写 | 2a5e2c907 | |
