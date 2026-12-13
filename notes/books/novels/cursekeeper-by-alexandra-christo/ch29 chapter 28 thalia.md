@@ -102,7 +102,6 @@ modified: "2026-12-13"
 | clutched | 紧抱、抓紧 | The books clutched in the Lighteater’s hands came into view—one black, and two a shining silver. |
 | grinning with excitement | 兴奋地咧嘴笑 | There were too many millions to cross-reference,” I said, grinning with excitement. |
 | revelry | 狂欢、纵情享乐 | I could see why humans got addicted to this: the glamours, the revelry Fae-kind commanded as they sank themselves into you. |
-| addiction / addicted | 上瘾、沉迷 | I could see why humans got addicted to this: the glamours, the revelry Fae-kind commanded as they sank themselves into you. |
 | connection snapped | 连接骤然断开 | The connection snapped, the thread between us cut sharply enough to send me whirling. |
 
 ### ⭐ 常用

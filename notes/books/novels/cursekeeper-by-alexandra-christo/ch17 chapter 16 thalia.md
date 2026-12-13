@@ -92,10 +92,10 @@ modified: "2026-12-13"
 **读者视角提示**：数钉穿的落点：门板是固定的，碎片是从各个角度来的——这块的冷不在温度，在速度；她那句「Go right ahead」是在这块之前出口的。
 
 > **原句 14:** "I blanched as huge shadows approached, the thud of their heavy claws shaking the walls as they bared their fangs and growled. Unguibus. The three wolflike demons towered nearly seven feet tall on their hind legs, with claws as long as daggers."
-**中文理解**：我脸色发白，巨大的影子逼近，沉重利爪的 thud 震得墙壁发颤，它们龇着獠牙咆哮；Unguibus 登场——三只狼形恶魔用后腿站立，高近七英尺，爪子有匕首那么长，唾液在 snarling jaws 之间拉成丝；Sanguis 说他们不是独自在此，是对的；这里有一支 army，正直冲我们而来。
-**关键词**：nearly seven feet tall、claws as long as daggers、weren’t alone、army
-**为什么这样写**：先写影子与爪声的听觉逼近，再用 Unguibus 单词句点名；七英尺与匕首长的爪子把体量写成可比的尺度；最后一句把 Sanguis 的 not alone 与眼前的 army 对账，前面耳语的预言在此落地。
-**读者视角提示**：读结尾先听声音再看体量：thud、growled 逐层加压，Unguibus 单词句点名；七英尺与匕首长的爪子把体量写成可比的尺度，下一块再听唾液与那句 not alone 的对账。
+**中文理解**：我脸色发白，巨大的影子逼近，沉重利爪的 thud 震得墙壁发颤，它们龇着獠牙咆哮；Unguibus 登场——三只狼形恶魔用后腿站立，高近七英尺，爪子有匕首那么长。
+**关键词**：huge shadows approached、heavy claws shaking、nearly seven feet tall
+**为什么这样写**：先写影子与爪声的听觉逼近，再用 Unguibus 单词句点名；七英尺与匕首长的爪子把体量写成可比的尺度。
+**读者视角提示**：读结尾先听声音再看体量：thud、growled 逐层加压，Unguibus 单词句点名；七英尺与匕首长的爪子把体量写成可比的尺度。
 
 > **原句 15:** "The saliva stretched between their snarling jaws. The Sanguis said they weren’t alone, and they were right. There was an army down here and it was coming straight for us."
 **中文理解**：唾液在龇牙咧嘴的颚间拉成丝；Sanguis 说的他们不是独自在此，是对的；这里有一支 army，正直冲我们而来。

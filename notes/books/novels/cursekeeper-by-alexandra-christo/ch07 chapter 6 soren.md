@@ -45,7 +45,7 @@ modified: "2026-12-13"
 
 > **原句 6:** "It was like second nature for me once, to reach inside someone, touch their very essence, and turn it to cold, hard ice. At Oberon’s will, I’d watch the fear descend over them as their limbs froze. Then I’d shatter them piece by piece, finger by finger, kneecap by kneecap, their eyes exploding in agony before they turned to dust."
 **中文理解**：Soren 从前本能地就会伸手进人体内触碰其本质，把它变成冰冷坚硬的冰；奉 Oberon 之命时，他看着恐惧降临在对方身上，四肢冻住，再一块块、指头指头、膝盖膝盖地把人击碎，眼球在痛苦中爆开，最后化为尘土。
-**关键词**：reach inside someone、turn it to cold, hard ice、pieces, finger by finger
+**关键词**：reach inside someone、turn it to cold, hard ice、piece by piece
 **为什么这样写**：用“像本能一样”起笔，把杀人写成习惯动作；`piece by piece, finger by finger, kneecap by kneecap` 的重复节奏把过程拉长，让读者跟着数完才落到爆眼与化尘。
 **读者视角提示**：这是 Soren 的旧战绩清单，不是威胁台词；理解他为何称号为 Blood Bane，从这段的冷静语气入手最准。
 

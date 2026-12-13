@@ -74,9 +74,9 @@ modified: "2026-12-13"
 **读者视角提示**：把 General 听成对 fighting skills 的回溯解释，不要在本块内追问 Fallen 的成因：原文只给出曾经的职位，没有给出堕落的原因链。
 
 > **原句 11:** "At that, a slow, wayward smile curved his beautiful mouth. “Well, since you asked so nicely…” He stretched out a hand, his fingers beckoning me forward. Be careful what you wish for, his eyes seemed to say. But his lips, daring and wicked, parted in a taunt. “Let us dance, little Goddess.”"
-**中文理解**：Thalia 说 We go again，Soren 缩起缓慢而任性的笑意，说你既然如此客气地要求了，便伸出手以指尖招她向前；他的眼神仿佛在说小心你所愿的，唇间带着挑衅邀她跳舞。
-**关键词**：We go again、slow, wayward smile、beckoning me forward、Let us dance
-**为什么这样写**：重复的再来一次先由她发出，笑意与招手再由他接住，邀请便从她的要求变成了他的回应；舞步的说法把切磋重新命名，眼神的警告与唇上的挑衅同时在场，既是同意也是危险预告，结尾因此落在未打的下一回合上。
+**中文理解**：Soren 缓慢而任性地笑开，说你既然如此客气地要求了，便伸出手以指尖招她向前；他的眼神仿佛在说小心你所愿的，唇间带着挑衅邀她跳舞。
+**关键词**：Be careful what you wish for、daring and wicked、Let us dance、little Goddess
+**为什么这样写**：笑意与招手接住这句要求，邀请便从她的要求变成了他的回应；舞步的说法把切磋重新命名，眼神的警告与唇上的挑衅同时在场，既是同意也是危险预告，结尾因此落在未打的下一回合上。
 **读者视角提示**：注意结尾没有写下一回合胜负：读者应把 Let us dance 读作继续训练的邀约，而不是已经分出高下的和解。
 
 ## 本章词汇
