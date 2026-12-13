@@ -10,13 +10,13 @@ modified: "2026-12-13"
 - **出处**：Sofia Franklyn，*Daddy Issues: A Memoir*（Simon & Schuster，2026），Chapter Ten
 - **作者**：Sofia Franklyn，播客 *Call Her Daddy* 的共同创办者与主持人之一
 - **章节定位**：Part II 续章，书内标为 Chapter Ten；承接上一章衬衫翻面定名与两场录音后，叙述者先写母亲来电与第三期数据翻三倍，再写 Mike 的无薪合同僵局与 Dave Portnoy 私信，随后用 Barstool 面谈、三年合约与辞职信把逃离摩根士丹利写成既成事实
-- **字符数**：约 13,239（text/ 提取件，约 2,339 词）
-- **一句话主旨**：涨粉三倍压过母亲恐慌、Mike 的无薪合同撑不住 Barstool 的明码标价，而归属全拿与工资差价又说服 Sofia 签字：她真正逃离的不是一家公司，而是那个有 Ben、有 HR、少一万五千美元的格子间
-- **块数取舍**：本章约 2,339 词，chapter.sh 与创建卡按 2,400 词分档建议 4–6 块；任务更宽口径 4–8 块。取 6 块居中：一条数据起势、一条合同对照、一条薪资结构、一条 IP 归属、一条工资差价说服、一条尖叫收束，覆盖从三倍到辞职信的完整弧线，不按对话段落逐句拆分
+- **字符数**：13,239（text/ 提取件，2,333 词）
+- **一句话主旨**：涨粉三倍压过母亲恐慌、Mike 的无薪合同撑不住 Barstool 的明码标价，而归属全拿与工资差价又说服 Sofia 签字：她真正逃离的不是一家公司，而是那个有 Ben、有 HR、少赚一万到一万五千美元的格子间
+- **块数取舍**：本章 2,333 词，chapter.sh 与创建卡按 2,400 词分档建议 4–6 块；任务更宽口径 4–8 块。取 6 块居中：一条数据起势、一条合同对照、一条尖叫、一条薪资结构、一条 IP 归属、一条工资差价说服，覆盖从三倍到辞职信的完整弧线，不按对话段落逐句拆分
 
 ## 论证结构
 
-**核心论点**：本章把签约写成三重替换。第一重是市场信号替换：第三期上线 datum 翻三倍，先让母亲从删帖恐慌转到只封 Utah，节目存在感第一次有了数字背书。第二重是合同结构替换：Mike 一方只有百分比分成与九页社媒义务，Barstool 一方直接给出三年薪资与下载奖金，含糊的 hypotheticals 被明码标价压过。第三重是个人账替换：IP 全归 Barstool 的代价，被 Morgan Stanley 低薪、Ben 骚扰与 HR 拖延三笔账抵消，Sofia 不再讨论抽象的归属，而是比较两份具体日子哪份更难熬。
+**核心论点**：本章把签约写成三重替换。第一重是市场信号替换：第三期上线后数据翻三倍，母亲先让步到只封 Utah，节目存在感第一次有了数字背书。第二重是合同结构替换：Mike 一方只有百分比分成与九页社媒义务，Barstool 一方直接给出三年薪资与下载奖金，含糊的 hypotheticals 被明码标价压过。第三重是个人账替换：IP 全归 Barstool 的代价，被 Morgan Stanley 低薪、Ben 骚扰与 HR 拖延三笔账抵消，Sofia 不再讨论抽象的归属，而是比较两份具体日子哪份更难熬。
 
 | 证据 | 类型 | 支撑什么 |
 |---|---|---|
@@ -26,12 +26,12 @@ modified: "2026-12-13"
 | 律师只挑出 IP 条款：无分成协议，Barstool 拥有 CHD 百分之百，却仍在谈 | 案例（律师转述） | 归属代价被点名却未被解决，代价真实存在 |
 | Sofia 向母亲算账：继续留在摩根士丹利忍受 Ben 骚扰，还少赚一万到一万五千美元 | 案例（母女对话转述） | 留下公司的成本被算成可比数字，签约从冲动变成比较 |
 
-**论证脉络**：引入（母亲来电恐慌、删帖与封人命令）→ 数据反转（三倍增长让 Alex 更积极追广告，母亲退到封 Utah 人士）→ 合同僵局（Mike 无登录、无美元数、九页义务条款迟迟未签）→ 机会挤入（Dave Portnoy 私信、Barstool 面谈两道压力考题）→ 明码替换（Barstool 三年薪资与奖金对阵 Mike 的百分比）→ 代价落地（IP 全归、工资差价与 Ben 骚扰共同算入签字理由）→ 落点（电梯尖叫收束兴奋，辞职信收束逃离）
+**论证脉络**：引入（母亲来电恐慌、删帖与封人命令）→ 数据反转（三倍增长让 Alex 更积极追广告，母亲退到封 Utah 人士）→ 合同僵局（Mike 无登录、无美元数、九页义务条款迟迟未签）→ 机会挤入（Dave Portnoy 私信、Barstool 面谈两道压力考题）→ 明码替换（Barstool 三年薪资与奖金对阵 Mike 的百分比）→ 代价落地（IP 全归、工资差价与 Ben 骚扰共同算入签字理由）→ 落点（走出大楼后的尖叫收束兴奋，辞职信收束逃离）
 
 **可质疑处**：
 1. 数据锚点全部单方给出：三倍增长没有基数、没有播放绝对值，也没有广告到账证据，母亲与 Alex 的信心都建立在这条未经外部核对的倍数之上。
 2. 两份合同的比较并不对等：Mike 一侧只写了 Sofia 未签的草案条款，Barstool 一侧是正式三年的薪资表，拿未签草案对正式 offer 比高下，结论对 Barstool 先天有利。
-3. IP 全归条款是本章唯一被律师点名反对的条款，原文写律师正在处理之后再无下文，Sofia 签字理由写成与 Alex 抢时间，归属争议被工资差价盖过而非解决。
+3. IP 全归条款是本章唯一被律师点名反对的条款，原文只写律师正在处理，其后由 Sofia 与母亲通话收束，归属争议被工资差价盖过而非解决。
 
 ## 选择性精读
 
@@ -41,9 +41,9 @@ modified: "2026-12-13"
 
 **关键词**：listenership / triple / episode three / bullish / pursuit of advertisers / login to Podbean / while I’m at work
 
-**为什么这样写**：全章的第一笔数字不落在收视排行榜上，而是落在两人追广告的姿态上。triple 一词先把成绩说满，bullish 一词紧接着把成绩换成行动：Alex 不是躺在数字上高兴，而是拿着数字去追钱。前面母亲要求删帖封人的恐慌正因为这句得以降温，节目第一次不是丑闻，而是能拿去谈生意的资产。紧随其后的一条短信把热度立刻拉回地面：数据再涨，平台登录权还卡在 Mike 手里，Alex 的抱怨第一次点名了下一场合同僵局的症结。
+**为什么这样写**：全章的第一笔数字不落在收视排行榜上，而是落在两人追广告的姿态上。triple 一词先把成绩说满，bullish 一词紧接着把成绩换成行动：Alex 不是躺在数字上高兴，而是拿着数字去追钱。前面母亲要求删帖封人的恐慌正因为这句得以降温，节目第一次不是丑闻，而是能拿去谈生意的资产。紧随其后的一条短信把热度立刻拉回地面：数据再涨，平台登录权还卡在 Mike 手里，Alex 的抱怨点名了下一场合同僵局的症结。
 
-**句子结构**：主干 Our listenership and Instagram engagement triple 用复数主语领起，when episode three goes live 用时间从句把三倍钉在第三期上线时刻；后半句 which makes Alex even more bullish in her pursuit of advertisers 以 which 非限制性从句接住，makes 句型把数据直接转成劲头，in her pursuit of advertisers 的介词短语交代劲头花在何处。新增句 I don’t get why Mike won’t give us the login to Podbean 用 why 宾语从句装下困惑，Alex texts me while I’m at work 以直接引语交代来源，while 从句把短信时刻钉在上班时间里。
+**句子结构**：主干 Our listenership and Instagram engagement triple 用复数主语领起，when episode three goes live 用时间从句把三倍钉在第三期上线时刻；后半句 which makes Alex even more bullish in her pursuit of advertisers 以 which 非限制性从句接住，makes 句型把数据直接转成劲头，in her pursuit of advertisers 的介词短语交代劲头花在何处。后一句 I don’t get why Mike won’t give us the login to Podbean 用 why 宾语从句装下困惑，Alex texts me while I’m at work 以直接引语交代来源，while 从句把短信时刻钉在上班时间里。
 
 **表达方式**：triple 是三倍的动词，把增长写成一次性跳变；bullish 借股市看涨词形容人，把追广告写成押注行情；listenership 与 engagement 并列，前者是收听基数、后者是互动热度，两路一起翻才撑起后文 Barstool 眼里的节目。login 与 why 从句把后台权限写成具体卡点，口头抱怨因此有了下一块合同戏的引线。
 
@@ -65,7 +65,7 @@ modified: "2026-12-13"
 
 **关键词**：keep our cool / make it outside / let out our screams / jaded New Yorkers / stop their marching to glare / get off on each other’s rush / amplifying every burst of excitement
 
-**为什么这样写**：cool 的憋与 scream 的放构成一呼一吸：屋内守住体面，屋外彻底失控。so loud that… 的结果句故意找最不为所动的旁观者来量音量，jaded New Yorkers 见多识广还被震到停步，兴奋的刻度因此有了城市标尺。新增的 get off on each other’s rush 直接点名燃料来源：不是单人庆祝，而是两人互相点火，共享本身成了放大器。这块放在签约与辞职之间，尖叫先于签字生效，情绪的既成事实早于合同手续完成。
+**为什么这样写**：cool 的憋与 scream 的放构成一呼一吸：屋内守住体面，屋外彻底失控。so loud that… 的结果句故意找最不为所动的旁观者来量音量，jaded New Yorkers 见多识广还被震到停步，兴奋的刻度因此有了城市标尺。get off on each other’s rush 直接点名燃料来源：不是单人庆祝，而是两人互相点火，共享本身成了放大器。这块按原文排在面谈之后、正式 offer 之前，尖叫发生在签约之前，情绪的既成事实早于合同手续完成。
 
 **句子结构**：第一句 We keep our cool until we make it outside 用 keep our cool 习语领起，until 从句把释放时刻钉在走出大楼之后；第二句 We let out our screams 主干后接 so loud that even jaded New Yorkers stop their marching to glare 结果从句，that 从句层层加码，to glare 不定式把目光的方向收在瞪视上；第三句 We get off on each other’s rush 以 get off on 领起，分号后 the fact that we are sharing this is amplifying every burst of excitement 用 fact that 从句作主语，amplifying 现在分词把共享写成持续放大的动作。
 
@@ -77,11 +77,11 @@ modified: "2026-12-13"
 
 **关键词**：officially / three-year deal / clear pay structure / bonuses / downloads
 
-**为什么这样写**：叙述故意先给正式收到，再把对比对象点名 Podible 与 Mike Lappin，上一块的无金额草案与这一块的逐年数字正面相撞。分号排开的三年薪资像工资条，clear 一词把可读性本身写成卖点：她们不用再猜 hypotheticals，钱从哪年开始、涨多少都有行号。这块是全章的秤，Mike 的百分比在它面前第一次显形为轻。
+**为什么这样写**：叙述故意先给正式收到，再把对比对象点名 Podible 与 Mike Lappin，上一块的无金额草案与这一块的逐年数字正面相撞。分号排开的三年薪资像工资条，clear 一词把可读性本身写成卖点：她们不用再猜 hypotheticals，钱从哪年开始、涨多少都有明文。这块是全章的秤，Mike 的百分比在它面前显形为轻。
 
 **句子结构**：第一句 The next day we officially get offered a three-year deal with Barstool 用被动结构交代正式 offer 到手，officially 强调程序完成；第二句 Unlike the Podible contract with Mike Lappin, here there’s a clear pay structure 以 there be 句立论，破折号后 year 1 至 year 3 用分号并列排开，with $2,500 bonuses for every 10 percent increase in downloads 以 with 短语收尾，奖金规则挂在薪资表之后。
 
-**表达方式**：officially 是正式程序词，与上一块拖了多日未签的草案拉开距离；clear pay structure 的 clear 把透明本身定价；bonuses 与 increase 并列，把努力与奖金绑成同一张表，表演越多、奖金越近。
+**表达方式**：officially 是正式程序词，与上一块拖了多日未签的草案拉开距离；clear pay structure 的 clear 把透明本身定价；bonuses 与 downloads-increase 并列，把下载增长与奖金绑成同一张表，下载涨、奖金近。
 
 > **原句 5:** "We don’t really have one, but Alex’s attorney friend is down to review it for free. “He said everything was fine but the IP part.” No split, Barstool owns CHD 100 percent."
 
@@ -97,13 +97,13 @@ modified: "2026-12-13"
 
 > **原句 6:** "“I mean, really what it boils down to is, what is my other alternative? Keep working at Morgan Stanley while Ben harasses me all day? … NOT TO MENTION for ten, fifteen K less?” … “Yes, if you’re making more money, then go for it.” As soon as I hit Send on the Docusign, I receive an email from Erika Nardini with the subject line: LFGO WELCOME TO BARSTOOL."
 
-**中文理解**：Sofia 说，归根结底她的其他选择是什么？继续在摩根士丹利工作、任由 Ben 整天骚扰她吗？她恨透这里的工作，母亲知道这点！更不用说还少赚一万到一万五千美元！ 对方追问别家出价更高怎么办后应允签字；她一在 Docusign 上点了发送，就收到 Erika Nardini 的欢迎邮件。
+**中文理解**：Sofia 说，归根结底她的其他选择是什么？继续在摩根士丹利工作、任由 Ben 整天骚扰她吗？她恨透这里的工作，母亲知道这点！更不用说还少赚一万到一万五千美元！母亲追问别家若出价更高怎么办，Sofia 反驳自己不会去兜售 offer、Alex 已备好今天签字，母亲才应允：既然多赚钱就签吧；她在 Docusign 上一点击发送，就收到 Erika Nardini 的欢迎邮件。
 
 **关键词**：boils down to / alternative / Keep working / harasses me all day / NOT TO MENTION / ten, fifteen K less / go for it / hit Send on the Docusign / LFGO WELCOME TO BARSTOOL
 
-**为什么这样写**：问句先把选择缩到只剩两条：签 Barstool，或者留下。第二个问句 Keep working… while Ben harasses me all day 把留下的代价写成持续性骚扰，而不是抽象的忍耐。小钱一笔 ten, fifteen K less 压在最尾，NOT TO MENTION 的大写像拍桌子，把薪资差摆在感情账之后、签字理由之前。她不是在为节目辩护，是在算继续上班的账单。 句尾的欢迎邮件把争论的落点钉在手续完成上，LFGO WELCOME TO BARSTOOL 的标题式口吻与前文的犹豫形成反差。
+**为什么这样写**：问句先把选择缩到只剩两条：签 Barstool，或者留下。第二个问句 Keep working… while Ben harasses me all day 把留下的代价写成持续性骚扰，而不是抽象的忍耐。ten, fifteen K less 压在最尾，NOT TO MENTION 的大写像拍桌子，把薪资差摆在感情账之后、签字理由之前。她不是在为节目辩护，是在算继续上班的账单。 句尾的欢迎邮件把争论的落点钉在手续完成上，LFGO WELCOME TO BARSTOOL 的标题式口吻与前文的犹豫形成反差。
 
-**句子结构**：首句 I mean 起口语头，really what it boils down to is what is my other alternative 用 boils down to 习语领起，宾语从句把问题说成归根结底；其后 Keep working at Morgan Stanley while Ben harasses me all day 以动名词短语作候选答案，while 从句让骚扰与工作同步发生；末句 I fucking hate working here, you know that 插入语补感情账，NOT TO MENTION for ten, fifteen K less 以省略式补句收尾，工资差被放在句尾当最后一击。 省略号后 “Yes, if you’re making more money, then go for it.” 以对方许可收束对话，As soon as I hit Send on the Docusign 以时间从句把签字与欢迎邮件接成同一动作链。
+**句子结构**：首句 I mean 起口语头，really what it boils down to is what is my other alternative 用 boils down to 习语领起，宾语从句把问题说成归根结底；其后 Keep working at Morgan Stanley while Ben harasses me all day 以动名词短语作候选答案，while 从句让骚扰与工作同步发生；末句 I fucking hate working here, you know that 插入语补感情账，NOT TO MENTION for ten, fifteen K less 以省略式补句收尾，工资差被放在句尾当最后一击。 省略号后母亲许可 “Yes, if you’re making more money, then go for it.” 收束对话，As soon as I hit Send on the Docusign 以时间从句把签字与欢迎邮件接成同一动作链。
 
 **表达方式**：boils down to 是收束到本质的习语，把长篇纠结压成一句选择题；harasses me all day 的 all day 把骚扰写成日程表里的固定项目；ten, fifteen K less 的 K 是千美元缩略，两数并列留了浮动区间，钱的差价因此显得像是随口一算却又足够具体。
 
@@ -161,4 +161,4 @@ modified: "2026-12-13"
 
 ## 一句话总结
 
-本章以母亲来电恐慌开场、第三期三倍数据收尾镇压：妈妈从要求删帖封人退到只封 Utah，Mike 的无薪九页合同在 Barstool 三年明码薪资前失了秤，IP 全归的代价又被 Ben 骚扰与少赚一万五千美元抵消，Sofia 签字后电梯里与 Alex 尖叫到纽约人都停步瞪人，最终以一封干净利落的辞职信离开摩根士丹利：她逃离的从来不是一份工作，而是一间让她数着百分比、忍着骚扰、还得感谢流程漫长的格子间。
+本章以母亲来电恐慌开场、第三期三倍数据及时镇住恐慌：妈妈从要求删帖封人退到只封 Utah，Mike 的无薪九页合同在 Barstool 三年明码薪资前失了秤，IP 全归的代价又被 Ben 骚扰与少赚一万到一万五千美元抵消，走出大楼后与 Alex 的尖叫早于签约，Sofia 签字后以一封辞职信离开摩根士丹利：她逃离的从来不是一份工作，而是一间让她数着百分比、忍着骚扰、还得等流程漫长的格子间。
