@@ -1,0 +1,50 @@
+{
+ "chapter": "ch23",
+ "source": "notes/books/non-fiction/daddy-issues-by-sofia-franklyn/text/ch23_chapter_twenty_two.txt",
+ "method": "R1 只读 text/ 素读（子代理产出，主会话程序化复核 anchor 区间）",
+ "facts": [
+  {
+   "fact": "Alex 在 Call Her Daddy 频道发布题为 The Truth About Call Her Daddy 的视频，时长五十二分钟。",
+   "anchor": "Fifty-two minutes long.",
+   "start": 117,
+   "end": 140
+  },
+  {
+   "fact": "Alex 的视频上线首二十四小时获得两百万次观看。",
+   "anchor": "gets two million views in the first twenty-four hours",
+   "start": 4616,
+   "end": 4669
+  },
+  {
+   "fact": "#TeamAlex 与 #CancelSuitman 在 Twitter 上爆发，纽约时报、The Cut、纽约邮报等报道了这对搭档的分手。",
+   "anchor": "#TeamAlex and #CancelSuitman explode on Twitter.",
+   "start": 5338,
+   "end": 5386
+  },
+  {
+   "fact": "Sofia 怀疑母亲在拍她，给母亲三天冷战，不与母亲说话。",
+   "anchor": "spend the next three days giving her the silent treatment",
+   "start": 9941,
+   "end": 9998
+  },
+  {
+   "fact": "Peter 为 Sofia 与自己预订了 Amangiri 三晚住宿，每晚五千美元，位于犹他与亚利桑那边境。",
+   "anchor": "Peter books us three nights at Amangiri",
+   "start": 10873,
+   "end": 10912
+  },
+  {
+   "fact": "Peter 在路边停下后告诉 Sofia，他老板 Mathew 在电话里说公司裁员、要让他走。",
+   "anchor": "They’re doing a bunch of layoffs and they’re letting me go.",
+   "start": 11414,
+   "end": 11473
+  },
+  {
+   "fact": "Sofia 从 Peter 手里接过车钥匙，以每小时九十英里的速度在高速公路上开车。",
+   "anchor": "I drive ninety miles per hour down the highway",
+   "start": 12512,
+   "end": 12558
+  }
+ ],
+ "check": "anchor[start:end]==anchor 逐条通过"
+}
