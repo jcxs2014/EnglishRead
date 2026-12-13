@@ -1,0 +1,55 @@
+{
+  "book": "the-curse-of-feathers-by-kimberly-bea",
+  "chapter": "ch01",
+  "text": "ch01_1.txt",
+  "facts": [
+    {
+      "fact": "母亲教叙述者：静止中有魔力（母亲是叙述者的母亲）。",
+      "anchor": "There is a magic in stillness. My mother taught me that.",
+      "start": 23,
+      "end": 79
+    },
+    {
+      "fact": "母亲梳掉叙述者头发里的结，梳子勾住缠结时叙述者喊疼并说母亲拉到了。",
+      "anchor": "while my mother combed the knots out of my hair",
+      "start": 632,
+      "end": 679
+    },
+    {
+      "fact": "叙述者是 seven 个孩子中最小的，也是唯一的女孩。",
+      "anchor": "the youngest of seven children and the only girl",
+      "start": 2444,
+      "end": 2492
+    },
+    {
+      "fact": "叙述者扑进灌木与藤蔓的缠结，向篱笆另一侧的森林方向翻找前进。",
+      "anchor": "I dove into the tangle of brush and vine",
+      "start": 3149,
+      "end": 3189
+    },
+    {
+      "fact": "在篱笆中途，叙述者直接盯进一双眼睛，对方回望她，那双眼睛又大又绿，脸和叙述者本人一样年轻。",
+      "anchor": "They looked back at me, large and green in a face as young as my own",
+      "start": 3750,
+      "end": 3818
+    },
+    {
+      "fact": "叙述者把对方命名为 Askefrue，即灰树女人（ash-tree woman），或如有些人所说、恶魔。",
+      "anchor": "I named her, the ash-tree woman",
+      "start": 4572,
+      "end": 4603
+    },
+    {
+      "fact": "对方女孩慢慢把一根手指放到嘴唇上，示意不要说。",
+      "anchor": "Slowly the girl brought a finger to her lips.",
+      "start": 4635,
+      "end": 4680
+    },
+    {
+      "fact": "母亲把叙述者抱进怀里，并亲了她的脸颊。",
+      "anchor": "She lifted me into her arms and kissed me on the cheek.",
+      "start": 5789,
+      "end": 5844
+    }
+  ]
+}

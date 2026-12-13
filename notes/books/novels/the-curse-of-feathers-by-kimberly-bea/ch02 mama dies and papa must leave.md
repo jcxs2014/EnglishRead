@@ -32,7 +32,7 @@ modified: "2026-12-13"
 **读者视角提示**：这句话在 ch04 被父亲的订婚回响——「better to marry than to be lost forever」——到那一章再回看此处。
 
 > **原句 4:** "I could not shuck off who I was like an uncomfortable garment and run like a gazelle into the woods. My grief hampered my every move and anchored me in place. I could not free myself of it, however hard I tried."
-**中文理解**：埃莉萨做不到像脱掉不舒服的衣服那样甩掉自己的身份，像 gazelle 一样跑进树林；悲伤妨碍她的每一个动作，把她锚在原地，无论她多努力都无法解脱。
+**中文理解**：埃莉萨做不到像脱掉不舒服的衣服那样甩掉自己的身份，像羚羊一样跑进树林；悲伤妨碍她的每一个动作，把她锚在原地，无论她多努力都无法解脱。
 **关键词**：shuck off / uncomfortable garment / gazelle / anchored me in place
 **为什么这样写**：自由的向往先被写成想逃进花园的冲动，再以「脱不下身份」的比喻收回——森林的自由与宫廷的束缚在此分开。
 **读者视角提示**：注意「elf-wild」的别称紧接在前文，自由的诱惑与无法自由的现实同时在场。
