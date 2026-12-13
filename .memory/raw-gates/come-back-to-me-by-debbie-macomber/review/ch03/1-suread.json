@@ -1,0 +1,49 @@
+{
+ "book": "come-back-to-me-by-debbie-macomber",
+ "chapter": "ch03",
+ "text": "notes/books/novels/come-back-to-me-by-debbie-macomber/text/ch03_chapter_three.txt",
+ "facts": [
+  {
+   "fact": "Steffie 虽然疲惫却无法入睡。",
+   "anchor": "Although she was exhausted, Steffie couldn’t sleep.",
+   "start": 46,
+   "end": 97
+  },
+  {
+   "fact": "Charles 二十七岁，Steffie 是大学三年级学生。",
+   "anchor": "He was older—twenty-seven, she discovered—amazingly mature and sophisticated, while she was an inexperienced third-year college student.",
+   "start": 3287,
+   "end": 3423
+  },
+  {
+   "fact": "Charles 没有刊登 Steffie 的信，也没有回复她。",
+   "anchor": "Charles hadn’t printed her letter and didn’t respond, either.",
+   "start": 6068,
+   "end": 6129
+  },
+  {
+   "fact": "Steffie 向报社提出了 150 个故事建议。",
+   "anchor": "she’d managed to come up with 150 such ideas.",
+   "start": 6283,
+   "end": 6328
+  },
+  {
+   "fact": "父亲当天从 Surgical Intensive Care Unit 转到外科病房。",
+   "anchor": "It was the day he was being transferred out of the Surgical Intensive Care Unit and onto the surgical ward.",
+   "start": 13682,
+   "end": 13789
+  },
+  {
+   "fact": "父亲在 SICU 只待了四天。",
+   "anchor": "His time in the SICU was only four days, his recovery nothing short of remarkable.",
+   "start": 13790,
+   "end": 13872
+  },
+  {
+   "fact": "Charles 开车送 Steffie 回家，十英里路程通常十五分钟。",
+   "anchor": "The ten-mile drive to the house generally took fifteen minutes.",
+   "start": 23346,
+   "end": 23409
+  }
+ ]
+}
