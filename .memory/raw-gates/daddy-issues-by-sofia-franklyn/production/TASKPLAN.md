@@ -17,9 +17,9 @@
 | ch05 | Chapter Four | ch05_chapter_four.txt | Part I | 未写 | | |
 | ch06 | Chapter Five | ch06_chapter_five.txt | Part I | 未写 | | |
 | ch07 | Chapter Six | ch07_chapter_six.txt | Part II | 未写 | | |
-| ch08 | Chapter Seven | ch08_chapter_seven.txt | Part II | 未写 | | |
-| ch09 | Chapter Eight | ch09_chapter_eight.txt | Part II | 未写 | | |
-| ch10 | Chapter Nine | ch10_chapter_nine.txt | Part II | 未写 | | |
+| ch08 | Chapter Seven | ch08_chapter_seven.txt | Part II | 已写 | 见最新提交 | |
+| ch09 | Chapter Eight | ch09_chapter_eight.txt | Part II | 已写 | 见最新提交 | |
+| ch10 | Chapter Nine | ch10_chapter_nine.txt | Part II | 已写 | 见最新提交 | |
 | ch11 | Chapter Ten | ch11_chapter_ten.txt | Part II | 未写 | | |
 | ch12 | Chapter Eleven | ch12_chapter_eleven.txt | Part II | 未写 | | |
 | ch13 | Chapter Twelve | ch13_chapter_twelve.txt | Part II | 未写 | | |
