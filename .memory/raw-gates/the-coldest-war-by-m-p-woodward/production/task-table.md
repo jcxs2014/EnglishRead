@@ -44,9 +44,9 @@
 | ch32_chapter_30.txt | ch32 st petersburg chef recruited.md | Chapter 30 | ✅ rc=0（8块） | 502d5106b |
 | ch33_chapter_31.txt | ch33 pasvik border patrol.md | Chapter 31 | ✅ rc=0（6块） | 93b60606b |
 | ch34_chapter_32.txt | ch34 gorshkov lng convoy.md | Chapter 32 | ✅ rc=0（8块） | 1bc1ae156 |
-| ch35_chapter_33.txt | ch35 *.md | Chapter 33 | 进行中 | |
-| ch36_chapter_34.txt | ch36 *.md | Chapter 34 | 未开工 | |
-| ch37_chapter_35.txt | ch37 *.md | Chapter 35 | 未开工 | |
+| ch35_chapter_33.txt | ch35 svalbard landing link16.md | Chapter 33 | ✅ rc=0（8块） | 1418e59a6 |
+| ch36_chapter_34.txt | ch36 st albans wardroom.md | Chapter 34 | ✅ rc=0（8块） | 5585b479b |
+| ch37_chapter_35.txt | ch37 *.md | Chapter 35 | 进行中 | |
 | ch38_chapter_36.txt | ch38 *.md | Chapter 36 | 未开工 | |
 | ch39_chapter_37.txt | ch39 *.md | Chapter 37 | 未开工 | |
 | ch40_chapter_38.txt | ch40 *.md | Chapter 38 | 未开工 | |
