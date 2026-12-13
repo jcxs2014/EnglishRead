@@ -1,0 +1,73 @@
+{
+  "book": "the-curse-of-feathers-by-kimberly-bea",
+  "chapter": "ch47",
+  "text": "text/ch47_47.txt",
+  "facts": [
+    {
+      "fact": "次日清晨，Niklaus 说这件事是蠢事。",
+      "anchor": "Niklaus says the following morning",
+      "start": 42,
+      "end": 76
+    },
+    {
+      "fact": "她与 Niklaus 单独坐在客厅，没有仆人也没有丈夫，Johan 坐在她膝上。",
+      "anchor": "Johan sits on my lap",
+      "start": 150,
+      "end": 170
+    },
+    {
+      "fact": "Niklaus 明确拒绝从 Aksel 屋檐下绑走她和她的孩子。",
+      "anchor": "I cannot abduct you and your child",
+      "start": 730,
+      "end": 764
+    },
+    {
+      "fact": "她坚持这不是绑架，只是回家。",
+      "anchor": "This is only going home.",
+      "start": 888,
+      "end": 912
+    },
+    {
+      "fact": "丈夫已离开三天，这期间她与 Niklaus 交谈、陪 Johan 玩并在夏日花园散步。",
+      "anchor": "My husband has been gone three days.",
+      "start": 1444,
+      "end": 1480
+    },
+    {
+      "fact": "她明确说自己想要的不是痛苦，而是力量。",
+      "anchor": "It is not pain I want.",
+      "start": 2404,
+      "end": 2426
+    },
+    {
+      "fact": "她说自己承受远胜大多数女性，这份忍耐使她明白自己能做到不可能之事。",
+      "anchor": "I have endured far more than most women",
+      "start": 3198,
+      "end": 3237
+    },
+    {
+      "fact": "她说自己必须去找森林里的那位朋友。",
+      "anchor": "I have to find her.",
+      "start": 4013,
+      "end": 4032
+    },
+    {
+      "fact": "Niklaus 承认曾试图跟随她，却见森林在她身后合拢遮住她，只听见她的笑声。",
+      "anchor": "the forest seemed to close behind you",
+      "start": 4999,
+      "end": 5036
+    },
+    {
+      "fact": "Niklaus 说他体内的天鹅听见了 Nuve 对他们说话，如同听见她一样。",
+      "anchor": "The swan in me heard her",
+      "start": 5189,
+      "end": 5213
+    },
+    {
+      "fact": "次日晚间仆人入睡后，他们偷偷离开。",
+      "anchor": "when the servants have gone to bed, we steal away",
+      "start": 6147,
+      "end": 6196
+    }
+  ]
+}

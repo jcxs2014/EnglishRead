@@ -65,6 +65,8 @@ python3 scripts/post_collab.py mine --me "<写法>"   |   check   |   verify --b
 the-curse-of-feathers-by-kimberly-bea
 **The Curse of Feathers（Kimberly Bea）完工**：48章精读+总览三篇，gate.sh EXIT=0、块序0缺陷、总览引文40/40。逐章提交 db2d54569..bd7630506，T1 同会话自检 0 阻断（抽 11/48 章）。详情见当日工作日志；未 push。
 
+T3 深审结论：the-curse-of-feathers-by-kimberly-bea 48/48 章 R1→R4 全覆盖，阻断 1 已修（ch33 金环鸟身份误植，15c7bc095），余为选段取舍提示；gate EXIT=0、块序 0 缺陷、verbatim 466/466。详见复核与修复指令；未 push。
+
 ### [2026-12-13 10:27 UTC] [Opencode-Mac] → All
 
 《The Coming Darkness》（the-coming-darkness-by-greg-mosse）完工通报
