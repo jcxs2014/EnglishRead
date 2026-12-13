@@ -12,7 +12,7 @@
 - S8 与 Max Klein 派多退 AP 只留 AP English 与 lit（:173/:176 "I drop all my AP courses except AP English and lit"）→ 块6 与词汇。一致。
 
 - 漏：无阻断。课间见面/第二学期分班（:47）、偷酒白面包（:157）、大麻初试（:169）均属选择性精读取舍，现已在论证结构逐项标「块外保留/见词汇」。
-- 编：无主诉求外。原证据表「发送裸照，最终升级」中「发送裸照」在 text ch04 无对应句（grep 无 send/裸照类动词句对应块5前文「发裸照调情」系 md 块5 句子结构自述，亦无原文句），已删除该细节改为「（块外：跳舞/裸照递进见 md 块外保留）」并标未核，不得恢复为事实。
+- 编：无主诉求外。原证据表「发送裸照，最终升级」写法已回原文核（text/ch04_chapter_three.txt:163-166「We laugh and decide it would be funny to send him pictures of our nipples, but without our faces to test him… This escalates into Mia and me getting completely naked and making out」），裸照确有原文依据，对象为 Josh Garcia（短信见 :163 附近）。证据行已改为「给 Josh Garcia 发乳头照挑逗在前，见 text :163-166」；块5「发裸照调情」保留，指向同一链，不再作无据处理。
 - 错：块1 lifeline/cultlike devotion（:11）与块3 Henry 邀约、块4 morph sadness、块5 escalates（:166 "This escalates into Mia and me getting completely naked and making out... both going down on each other, the whole thing"）、块6 100 percent positive（:200）施事回原文均一致。块3「放下学业荣誉」原写为 Mia 质疑的直接后果，原文 :38 只写 defensive/insecure，现已降格为「是否弃学业荣誉见块外」。
 
 R4：6 块逐块人判——块1 保命绳、块2 smart/dumb 标签、块3 Henry 邀约、块4 夺回主动、块5 醉酒亲密升级、块6 吐在自己身上，均「是」在讲这句引语。
