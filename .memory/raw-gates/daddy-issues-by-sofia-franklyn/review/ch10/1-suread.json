@@ -1,0 +1,56 @@
+{
+ "chapter": "ch10",
+ "source": "notes/books/non-fiction/daddy-issues-by-sofia-franklyn/text/ch10_chapter_nine.txt",
+ "method": "R1 只读 text/ 素读（子代理产出，主会话程序化复核 anchor 区间）",
+ "facts": [
+  {
+   "fact": "Alex 回到 Pennsylvania 的家里。",
+   "anchor": "Alex is back home again in Pennsylvania",
+   "start": 17,
+   "end": 56
+  },
+  {
+   "fact": "Lauren 告诉 Sofia，Adam 不喜欢 Alex。",
+   "anchor": "and Adam hates Alex",
+   "start": 1750,
+   "end": 1769
+  },
+  {
+   "fact": "Lauren 说 Adam 认为 Alex 是 social climber。",
+   "anchor": "He just thinks she’s a social climber",
+   "start": 2359,
+   "end": 2396
+  },
+  {
+   "fact": "Alex 把 Sofia 的 Instagram 往下翻到她 2012 年最早的帖子。",
+   "anchor": "She scrolls all the way down to my first-ever posts from 2012",
+   "start": 5524,
+   "end": 5585
+  },
+  {
+   "fact": "Alex 被 Gotham magazine 解雇。",
+   "anchor": "Alex is laid off from her job at Gotham magazine",
+   "start": 8366,
+   "end": 8414
+  },
+  {
+   "fact": "Ben 常在楼下的 Starbucks 等 Sofia，六名同事向她提起此事。",
+   "anchor": "Waiting for me in the Starbucks downstairs (trying to catch me on my way to the train) so often that SIX co-workers bring it up to me",
+   "start": 10420,
+   "end": 10553
+  },
+  {
+   "fact": "Sofia 与 Alex 的第一次录音定在周一晚上 7:00。",
+   "anchor": "Our first recording is set for Monday at 7:00 p.m.",
+   "start": 13508,
+   "end": 13558
+  },
+  {
+   "fact": "Sofia 与 Alex 把节目名从 Call Him Daddy 翻转为 Call Her Daddy。",
+   "anchor": "So we flip it: Call Her Daddy.",
+   "start": 16058,
+   "end": 16088
+  }
+ ],
+ "check": "anchor[start:end]==anchor 逐条通过"
+}
