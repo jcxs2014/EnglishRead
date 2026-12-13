@@ -1,0 +1,55 @@
+{
+  "book": "the-coldest-war-by-m-p-woodward",
+  "chapter": "ch40",
+  "text": "ch40_chapter_38.txt",
+  "facts": [
+    {
+      "fact": "总统召集临时决策组ExComm处理当前危机，入组者须亲自出席情况室会议",
+      "anchor": "The President had convened an ad hoc decision group—officially named the Executive Committee of the National Security Council, ExComm for short—and those read into it were required to attend in person.",
+      "start": 240,
+      "end": 441
+    },
+    {
+      "fact": "Gill按OPLAN 8050计划将Second MEF突增至挪威、降落北部Lakselv机场",
+      "anchor": "Per OPLAN 8050, we would surge the Second MEF into Norway, landing at Lakselv Airport in the north.",
+      "start": 1077,
+      "end": 1176
+    },
+    {
+      "fact": "Ryan宣布休会通风、thirty分钟后复会",
+      "anchor": "Let’s air this place out and reconvene in thirty.",
+      "start": 4968,
+      "end": 5017
+    },
+    {
+      "fact": "Kosmira的低轨卫星在another three weeks左右后将无法继续维持极地干扰",
+      "anchor": "Their low-earth-orbit birds won’t be able to continue jamming after another three weeks or so.",
+      "start": 8667,
+      "end": 8761
+    },
+    {
+      "fact": "Ngo称CIA数周前组建空壳公司买断供应、导致Penskyy缺芯片无法造干扰硬件",
+      "anchor": "the reason Lev Penskyy can’t get enough chips is because the CIA formed a shell company to buy up all the supply a few weeks ago.",
+      "start": 11642,
+      "end": 11771
+    },
+    {
+      "fact": "Ryan决定建议Burgess将Second MEF与Eleventh Airborne置于警戒待命但暂不行动",
+      "anchor": "I’m going to advise Burgess to put the Second MEF and Eleventh Airborne on alert, ready to move—but hold back for now.",
+      "start": 14880,
+      "end": 14998
+    },
+    {
+      "fact": "Mary Pat称飞行员Major Sarah Tucker确信有人驾驶版GhostHawk已就绪",
+      "anchor": "The pilot, Major Sarah Tucker, is confident the manned version of the GhostHawk aircraft is ready.",
+      "start": 17818,
+      "end": 17916
+    },
+    {
+      "fact": "Ryan离场时对Mary Pat下令执行全部方案：Do it，All of it",
+      "anchor": "Do it,” he said to Mary Pat as the West Wing elevator doors closed. “All of it.",
+      "start": 20282,
+      "end": 20361
+    }
+  ]
+}

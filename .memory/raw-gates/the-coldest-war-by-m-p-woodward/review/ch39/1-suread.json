@@ -1,0 +1,55 @@
+{
+  "book": "the-coldest-war-by-m-p-woodward",
+  "chapter": "ch39",
+  "text": "ch39_chapter_37.txt",
+  "facts": [
+    {
+      "fact": "Midas Jankowski在Grace Donovan的耳机中听见Clark的声音，Grace与Midas同车接收Clark的通讯。",
+      "anchor": "Midas Jankowski heard Clark in Grace Donovan’s earpiece.",
+      "start": 5,
+      "end": 61
+    },
+    {
+      "fact": "Grace驾车撤离后，Less than a mile之外，three辆G-Wagons开着头灯反向驶过他们。",
+      "anchor": "Less than a mile later, three G-Wagons blew past them, headlights spearing the night, headed the other way.",
+      "start": 1402,
+      "end": 1509
+    },
+    {
+      "fact": "Clark对Ding（Domingo）说先等待，利用snow overhead、good concealment和NODs隐蔽，太阳要到noon才升起，并叫Ding保暖。",
+      "anchor": "“For now, we wait,” Clark said. “We’ve got snow overhead, good concealment, and NODs. Sun won’t think about rising till—hell, noon. Tuck in, Domingo. Save heat.”",
+      "start": 2028,
+      "end": 2189
+    },
+    {
+      "fact": "Clark告诉Ding俄军正在setting a perimeter，并推断他们已判断ankle transmitter是line-of-sight，正throwing a ring包围。",
+      "anchor": "“They’re setting a perimeter,” he said. “They figured the ankle transmitter was line-of-sight. They’re throwing a ring.”",
+      "start": 3074,
+      "end": 3194
+    },
+    {
+      "fact": "Clark对Ding说只有一种打法——Hit ’em in an ambush，命令Ding Gear up并跟随自己On me。",
+      "anchor": "“Hit ’em in an ambush. Gear up. On me.”",
+      "start": 4819,
+      "end": 4858
+    },
+    {
+      "fact": "Clark指向下坡点，提出从此处下去，再行a hundred yards到creek crossing，与quads race for the X。",
+      "anchor": "We drop here. Then a hundred yards to where this crosses the creek. Race the quads for the X.",
+      "start": 5943,
+      "end": 6036
+    },
+    {
+      "fact": "第二辆rig出现后，Clark瞄准骑手的neck开枪，骑手folded sideways并消失。",
+      "anchor": "The second rig appeared, rider in an over-ear helmet, NODs tipped down over his eyes. Clark centered on the man’s neck and pressed. The rider folded sideways and vanished.",
+      "start": 7780,
+      "end": 7951
+    },
+    {
+      "fact": "Clark对Grace说需要Mrs. Foley介入且要Fast，理由是The Russians are cooking up something big。",
+      "anchor": "“We need Mrs. Foley on this. Fast,” he said. “The Russians are cooking up something big.”",
+      "start": 10854,
+      "end": 10943
+    }
+  ]
+}
