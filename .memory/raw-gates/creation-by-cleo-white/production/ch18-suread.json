@@ -1,0 +1,67 @@
+{
+ "book": "creation-by-cleo-white",
+ "chapter": "ch18",
+ "text": "notes/books/novels/creation-by-cleo-white/text/ch18_chapter_16.txt",
+ "facts": [
+  {
+   "fact": "他让她今晚留宿客房。",
+   "anchor": "You can’t get a proper night’s sleep at that apartment,” I tell her quietly. “Stay here, just for the night. I have a guest room. You’ll be more comfortable.”",
+   "start": 1523,
+   "end": 1681
+  },
+  {
+   "fact": "她问留下来会让他开心吗，他说会。",
+   "anchor": "If I stay, will it make you happy?”",
+   "start": 1811,
+   "end": 1846
+  },
+  {
+   "fact": "他称员工手册没有禁止帮助受伤学生。",
+   "anchor": "there is nothing in the employee handbook which forbids us from helping an injured student.",
+   "start": 3637,
+   "end": 3728
+  },
+  {
+   "fact": "他决心不让她再回那公寓。",
+   "anchor": "She isn’t going back there. Ever, if I can help it.",
+   "start": 4082,
+   "end": 4133
+  },
+  {
+   "fact": "他坚信给她支持她能成同代最伟大画家之一。",
+   "anchor": "I believe, quite firmly, that if given the proper support, you have the potential to be one of the most brilliant painters of your generation.",
+   "start": 11557,
+   "end": 11699
+  },
+  {
+   "fact": "他邀她住下。",
+   "anchor": "Stay here.",
+   "start": 13016,
+   "end": 13026
+  },
+  {
+   "fact": "他说明房子安全干净、有作画空间。",
+   "anchor": "Stay here. In this house. It is safe and clean, and there is space for you to work.",
+   "start": 13215,
+   "end": 13298
+  },
+  {
+   "fact": "他提议把房租当赌约。",
+   "anchor": "What if we consider it a wager?",
+   "start": 16101,
+   "end": 16132
+  },
+  {
+   "fact": "成功后还租金，不成功他自认倒霉。",
+   "anchor": "If I’m right and you become wildly successful, paying me back for a few months of rent won’t be an issue. If you don’t, I’ll have no one to blame but myself.",
+   "start": 16156,
+   "end": 16313
+  },
+  {
+   "fact": "他保证她在这儿安全。",
+   "anchor": "I swear to you, Summer. You will be safe here.",
+   "start": 18593,
+   "end": 18639
+  }
+ ]
+}
