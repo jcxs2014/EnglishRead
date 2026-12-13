@@ -1,0 +1,55 @@
+{
+ "book": "the-coldest-war-by-m-p-woodward",
+ "chapter": "ch45",
+ "text": "notes/books/novels/the-coldest-war-by-m-p-woodward/text/ch45_chapter_43.txt",
+ "facts": [
+  {
+   "fact": "1930 在 Bering Strait 上空，Major Sarah Tucker 出身陆军家庭，在 Tucson 基地看飞机长大，Davis-Monthan 的 boneyard 里曾见过像缩小 SR-71 的 D-21 无人侦察机。",
+   "anchor": "there was a section of that boneyard where discarded airframes that looked like miniature SR-71s were arranged like black arrowheads, never to fly again. They were D-21s—autonomous Mach 3 reconnaissance drones, exotic relics of a short-lived CIA program.",
+   "start": 535,
+   "end": 789
+  },
+  {
+   "fact": "后来她在 Beale 当 U-2 飞行员时意识到那些 mini-birds 超前太多，有人侦察将成过去——讽刺的是她的一次贡献是把 X-19 GhostHawk 项目送上天。",
+   "anchor": "Later, as a U-2 pilot at Beale Air Force Base, California, she’d seen the writing on the wall, realizing those mini-birds were well ahead of their time. Manned reconnaissance would soon be a thing of the past.",
+   "start": 919,
+   "end": 1128
+  },
+  {
+   "fact": "她自 Tonopah 起全程无线电静默，以 0.8 马赫、六万英尺巡航，蒙皮温度远低于阈值，油箱加油点在两百英里外。",
+   "anchor": "She’d been at radio silence since leaving the Tonopah tower behind and mentally ticked through her stats. Mach zero point eight. Sixty thousand feet. Skin temp well below threshold.",
+   "start": 2148,
+   "end": 2329
+  },
+  {
+   "fact": "头盔显示器出现 boxed diamond 符号，标示预置加油轨道——横穿北极作战区前最后一次 sip gas。",
+   "anchor": "A new symbol, a boxed diamond, emerged in the HMD, indicating the prepositioned tanker orbit—a last sip of gas before hitting the initial point for her medium-altitude dash across the Arctic Area of Operations.",
+   "start": 1935,
+   "end": 2145
+  },
+  {
+   "fact": "KC-46A 加油机 Captain Max Weis 在 Bering Strait 接缝上等她，保密协议不许谈此任务，他的副驾驶 whistled：怎么把飞行员 squeeze 进那东西里。",
+   "anchor": "The nondisclosure agreement he’d signed during the flight brief had said they were never to speak of this mission—but he could still look, couldn’t he?",
+   "start": 2965,
+   "end": 3116
+  },
+  {
+   "fact": "加油完成，装载十八千磅，Sarah 说 thanks for the drink，Weis 回 Godspeed，她 click-click 脱离。",
+   "anchor": "That was eighteen K off-load.",
+   "start": 4643,
+   "end": 4672
+  },
+  {
+   "fact": "首次目标 pass 开始：GhostHawk 无武装，防卫靠 stealth 与速度，必要时 booster 可冲五马赫以上，任务是部署被动放射性阵列、跟着传感器线索抓影像与数据，再南下格陵兰 Pituffik 交货。",
+   "anchor": "The GhostHawk was unarmed. Her defense was stealth and speed. If necessary, she could bring the high-Mach booster mode online and sprint toward the edge of space at over Mach 5.",
+   "start": 5265,
+   "end": 5442
+  },
+  {
+   "fact": "头盔显示里出现 detection：远红外能量，faint，却在这个世界顶端 utterly out of place，Sarah 推杆 Got you。",
+   "anchor": "a detection—remote infrared energy, faint, but utterly out of place here at the top of the world. Got you.",
+   "start": 6017,
+   "end": 6125
+  }
+ ]
+}
