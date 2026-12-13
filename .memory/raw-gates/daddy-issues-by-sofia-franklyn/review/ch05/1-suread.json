@@ -1,0 +1,56 @@
+{
+ "chapter": "ch05",
+ "source": "notes/books/non-fiction/daddy-issues-by-sofia-franklyn/text/ch05_chapter_four.txt",
+ "method": "R1 只读 text/ 素读（子代理产出，主会话程序化复核 anchor 区间）",
+ "facts": [
+  {
+   "fact": "Sofia 于 2010 年勉强高中毕业，并决定去加州大卫城外的私立 Saint Mary’s College of California 就读，但其母亲在金融危机最坏年份负担不起费用。",
+   "anchor": "I barely graduate high school in 2010 and decide to go to Saint Mary’s College of California",
+   "start": 17,
+   "end": 109
+  },
+  {
+   "fact": "Sofia 转入社区学院，并搬回与母亲及七岁的弟弟 Lucas 同住。",
+   "anchor": "I enroll in community college and move back in with my mom and my little brother, Lucas, who",
+   "start": 607,
+   "end": 699
+  },
+  {
+   "fact": "Sofia 的母亲告诉 Sofia，她与 Tom 正在离婚。",
+   "anchor": "my mom tells me she and Tom are getting a divorce",
+   "start": 761,
+   "end": 810
+  },
+  {
+   "fact": "Tom 在圣诞节来到家中接 Lucas 时，Sofia 确认他正在吸甲基苯丙胺。",
+   "anchor": "on meth when he shows up at our house on Christmas to pick up Lucas.",
+   "start": 1533,
+   "end": 1601
+  },
+  {
+   "fact": "Sofia 的母亲叫来房屋检查员，检查员判定 Tom 居住的旧屋因甲基苯丙胺含量高而不安全居住。",
+   "anchor": "unsafe for inhabitants due to high levels of methamphetamine",
+   "start": 3061,
+   "end": 3121
+  },
+  {
+   "fact": "Tom 向 Sofia 坦白自己一直以女性的身份 Vida 生活。",
+   "anchor": "living my life as a woman.",
+   "start": 3964,
+   "end": 3990
+  },
+  {
+   "fact": "Sofia 的第三次被捕是在 Park City 的一次 DJ 演出上因未成年饮酒被捕。",
+   "anchor": "The third arrest is for underage drinking at a Park City DJ set",
+   "start": 8445,
+   "end": 8508
+  },
+  {
+   "fact": "Sofia 在监狱的 48 小时内错过了在 Tsunami 的班次，可能因此被开除。",
+   "anchor": "I miss my shift at Tsunami during the forty-eight hours I’m in jail",
+   "start": 11694,
+   "end": 11761
+  }
+ ],
+ "check": "anchor[start:end]==anchor 逐条通过"
+}
