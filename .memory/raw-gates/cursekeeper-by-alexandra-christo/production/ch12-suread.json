@@ -1,0 +1,55 @@
+{
+ "book": "cursekeeper-by-alexandra-christo",
+ "chapter": "ch12",
+ "text": "notes/books/novels/cursekeeper-by-alexandra-christo/text/ch12_chapter_11_thalia.txt",
+ "facts": [
+  {
+   "fact": "Thalia 与同伴几分钟内离开 Healers’ Guild，未见 Prince of High Spring",
+   "anchor": "We were out of the Healers’ Guild in minutes",
+   "start": 40,
+   "end": 84
+  },
+  {
+   "fact": "叙述认定叛徒是最严重的罪犯",
+   "anchor": "traitors were the worst criminals",
+   "start": 545,
+   "end": 578
+  },
+  {
+   "fact": "袭击者称受人所托给 Thalia 带口信",
+   "anchor": "“I’ve been asked to give you a message,”",
+   "start": 1360,
+   "end": 1400
+  },
+  {
+   "fact": "袭击者颈后插有几乎与手臂同宽的冰刺并已死去",
+   "anchor": "a shard of ice nearly the same width as my arm",
+   "start": 5055,
+   "end": 5101
+  },
+  {
+   "fact": "Soren 称自 Library 袭击以来怀疑有 Fallen 按自己议程行事但尚未查明",
+   "anchor": "I’ve suspected one of us may be acting on their own agenda since the Library attack",
+   "start": 6855,
+   "end": 6938
+  },
+  {
+   "fact": "Soren 提醒自己不能撒谎",
+   "anchor": "“I cannot lie,”",
+   "start": 7025,
+   "end": 7040
+  },
+  {
+   "fact": "Soren 自称曾率 Winter armies",
+   "anchor": "I led the Winter armies",
+   "start": 16811,
+   "end": 16834
+  },
+  {
+   "fact": "Soren 以 Let us dance 邀请 Thalia 继续切磋",
+   "anchor": "Let us dance, little Goddess",
+   "start": 18645,
+   "end": 18673
+  }
+ ]
+}

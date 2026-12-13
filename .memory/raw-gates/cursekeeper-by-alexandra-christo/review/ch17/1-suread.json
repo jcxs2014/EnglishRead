@@ -1,0 +1,40 @@
+{
+  "chapter": "ch17",
+  "source": "text/ch17_chapter_16_thalia.txt",
+  "facts": [
+    {"who": "female Sanguis", "did": "隔着铁 bars 告诉 Soren 和 Thalia，凡人想利用 demons 推翻 Oberon", "anchor": "topple Oberon once and for all", "line": 118},
+    {"who": "female Sanguis", "did": "摇晃头部变身成与 Thalia 一模一样的外貌和声音", "anchor": "perfect mirror image of myself", "line": 226},
+    {"who": "female Sanguis", "did": "伸手穿过牢笼抓住 Thalia 的手把她拉进 bars", "anchor": "grabbing my hand and pulling me", "line": 247},
+    {"who": "female Sanguis", "did": "掐住 Thalia 的脖子并夺走她手中的 blade", "anchor": "holding me by the neck with one hand", "line": 250},
+    {"who": "Thalia", "did": "从脚踝 strap 抽出 blade 刺进伪装成自己的恶魔手臂", "anchor": "blade from my ankle strap", "line": 274},
+    {"who": "Thalia", "did": "把恶魔的手砸向 cage bars 并把 oak blade 刺穿其胸膛杀死它", "anchor": "oak blade clear through her chest", "line": 277},
+    {"who": "Soren", "did": "双手射出 shards of pure ice 刺穿试图杀 Thalia 的宫殿 guard 并将其钉在门上", "anchor": "pure ice erupted", "line": 349},
+    {"who": "Unguibus", "did": "三只狼形恶魔的 huge shadows 从通道深处逼近 Thalia 和 Soren", "anchor": "huge shadows approached", "line": 373}
+  ],
+  "relations": [
+    "Sanguis 称 Soren 为 Blood Bane：依据短语 'come into the light, Blood Bane?'（第52行）",
+    "笼中一男一女 Sanguis 是搭档：依据短语 'said to his partner'（第100行）",
+    "Sanguis 所说的 leader 是 the Lighteater：依据短语 'He is the Lighteater'（第196行）",
+    "前来杀 Thalia 的 guard 是 Scion：依据短语 'familiar mark on his inner wrist'（第316行）与 'He was a fucking Scion'（第319行）"
+  ],
+  "numbers": [
+    "16",
+    "The first thing any Scion learned",
+    "The first way to identify them",
+    "no one",
+    "The second was when they tried",
+    "the first demon said",
+    "one of his arms",
+    "a liter of Fae wine",
+    "The first Sanguis sighed",
+    "one in the cage",
+    "one man to carry",
+    "one step forward",
+    "with one hand",
+    "Those born first shall fall",
+    "the first thing about me",
+    "without a second look",
+    "The three wolflike demons",
+    "nearly seven feet tall"
+  ]
+}

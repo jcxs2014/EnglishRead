@@ -1,0 +1,67 @@
+{
+ "book": "cursekeeper-by-alexandra-christo",
+ "chapter": "ch06",
+ "text": "notes/books/novels/cursekeeper-by-alexandra-christo/text/ch06_chapter_5_thalia.txt",
+ "facts": [
+  {
+   "fact": "Thalia回到Library时血已被拖干净、书归位，但她仍能闻到尸体和灰烬味",
+   "anchor": "Someone had mopped the blood off the floors.",
+   "start": 38,
+   "end": 82
+  },
+  {
+   "fact": "Thalia盯着Evren流血的地板位置，手里紧握Evren染血的locket",
+   "anchor": "I stared at the spot on the floor where his blood had been",
+   "start": 390,
+   "end": 448
+  },
+  {
+   "fact": "Tomin仍在Healers Guild、无中层传话，Thalia是Library最后的Scion",
+   "anchor": "I was the last Scion of the Library",
+   "start": 1850,
+   "end": 1885
+  },
+  {
+   "fact": "三本典籍下落不明，含参考代码的Library地图也被拿走",
+   "anchor": "three tomes were unaccounted for and the Library maps containing their reference codes were missing",
+   "start": 5843,
+   "end": 5942
+  },
+  {
+   "fact": "Thalia向审讯她的人描述闯入者不是恶魔而是Fallen，并交代面具、站姿、技法",
+   "anchor": "I told them it wasn’t a demon, but a Fallen",
+   "start": 4989,
+   "end": 5032
+  },
+  {
+   "fact": "King Alto只悼Library而非Evren、Tren或被屠Scions，激起Thalia怒意",
+   "anchor": "It is a tragedy, what happened to the Library",
+   "start": 3287,
+   "end": 3332
+  },
+  {
+   "fact": "Prince Oriel是High Spring王子、Fae使节，受Oberon之命调查",
+   "anchor": "Prince of High Spring and Emissary of the Fae",
+   "start": 7253,
+   "end": 7298
+  },
+  {
+   "fact": "Thalia接受King Alto委托：追回被盗诅咒，同时为Evren之死讨说法",
+   "anchor": "I accept",
+   "start": 12799,
+   "end": 12807
+  },
+  {
+   "fact": "King Alto宣布十天后举办面具舞会，向Thalia下达十天内查明并汇报的期限",
+   "anchor": "I am throwing a masked ball in ten days",
+   "start": 13009,
+   "end": 13048
+  },
+  {
+   "fact": "Thalia母亲曾为讨好Fallen情人杀死老女王，如今Thalia被视为叛徒之女",
+   "anchor": "She had killed the old Queen to appease her Fallen lover",
+   "start": 9949,
+   "end": 10005
+  }
+ ]
+}

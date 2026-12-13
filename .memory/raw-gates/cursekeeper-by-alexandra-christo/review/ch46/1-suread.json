@@ -1,0 +1,65 @@
+{
+  "chapter": "ch46",
+  "source": "text/ch46_chapter_45_soren.txt",
+  "facts": [
+    {
+      "who": "Soren",
+      "did": "Thalia倒下前接住她，避免其头部撞地",
+      "anchor": "I caught Thalia just",
+      "line": 19
+    },
+    {
+      "who": "Soren",
+      "did": "未能控制从体内爆发的力量，丰收宫殿连同Ignis与Sanguis一同爆炸",
+      "anchor": "entire Palace of Harvest",
+      "line": 31
+    },
+    {
+      "who": "Soren",
+      "did": "向已无生气的Thalia说出爱意",
+      "anchor": "“I love you,” I said.",
+      "line": 76
+    },
+    {
+      "who": "Soren",
+      "did": "用悬浮的橡木门残件重击试图起身的Astir并将其打碎",
+      "anchor": "It slammed into Astir",
+      "line": 139
+    },
+    {
+      "who": "Soren及兄弟姐妹",
+      "did": "放弃独自杀死Astir，众人联手形成魔力之墙剥夺其力量",
+      "anchor": "forming a wall of magic",
+      "line": 295
+    },
+    {
+      "who": "众Fae",
+      "did": "解除日食并撤销Malev的诅咒",
+      "anchor": "The eclipse was lifted",
+      "line": 325
+    },
+    {
+      "who": "Astir",
+      "did": "在力量被剥夺后跳跃逃离，Soren得以活着离开",
+      "anchor": "And then he vaulted.",
+      "line": 346
+    },
+    {
+      "who": "Oberon",
+      "did": "提出Soren可把永生灌入Thalia以买时间，并以债务为条件救她",
+      "anchor": "Share your life force",
+      "line": 451
+    }
+  ],
+  "relations": [
+    "Soren-Thalia：Soren为救Thalia向Oberon许诺交换自身并灌注永生（L91,451,472）",
+    "Soren-Astir：兄弟对战，Soren停手改由众siblings剥夺其力量，关系决裂（L130,292-304）",
+    "Oriel-Kalis：Kalis已死，Oriel悲恸仍先阻止Soren行凶（L265,220）",
+    "Oberon-Soren：父子交易，救Thalia的代价是Soren归属Oberon（L397,457）"
+  ],
+  "numbers": [
+    "half a second",
+    "five times",
+    "fifth crack"
+  ]
+}

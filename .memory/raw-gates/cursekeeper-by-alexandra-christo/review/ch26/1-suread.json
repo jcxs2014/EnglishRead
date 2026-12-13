@@ -1,0 +1,64 @@
+{
+  "chapter": "ch26",
+  "source": "text/ch26_chapter_25_soren.txt",
+  "facts": [
+    {
+      "who": "Astir",
+      "did": "手碰酒杯等所欲之物即化灰（turning to ashes at his touch），诅咒令其所欲皆成烬",
+      "anchor": "turning to ashes",
+      "line": 40
+    },
+    {
+      "who": "Soren",
+      "did": "自述当年 had waged a war against Oberon 以 Lianna 之名，跟随者因此被诅咒",
+      "anchor": "war against Oberon",
+      "line": 85
+    },
+    {
+      "who": "Astir",
+      "did": "自 Battle of Bloods 以来 three decades 从未对 Soren 动手或背弃（never once tried），兄弟信任未断",
+      "anchor": "never once tried",
+      "line": 103
+    },
+    {
+      "who": "Astir",
+      "did": "向 Soren 说：'You and I, Ren. It's always us against the world.'（兄弟同盟誓言）",
+      "anchor": "us against the world",
+      "line": 109
+    },
+    {
+      "who": "Soren",
+      "did": "回思亲吻 Thalia 并 letting myself get so carried away touching her，视为错误与失守",
+      "anchor": "let myself get so",
+      "line": 169
+    },
+    {
+      "who": "Soren",
+      "did": "解释真正能力是 mirror the fear of others back to them，诅咒后镜面转向自身露出恐惧",
+      "anchor": "mirror the fear of others",
+      "line": 181
+    },
+    {
+      "who": "Soren",
+      "did": "因镜面风险而 wore the gloves 并避免触碰他人，除非必要",
+      "anchor": "wore the gloves",
+      "line": 181
+    },
+    {
+      "who": "Soren",
+      "did": "以三连收束：Death for Lianna / 跟随者 / Thalia（Death for Thalia, if she got too close.）断言亲近即致死",
+      "anchor": "Death for Thalia",
+      "line": 277
+    }
+  ],
+  "relations": [
+    "Soren 与 Astir 兄弟情深且互信：Astir 三十年来从未责怪/报复 Soren（L103 'never once tried... wouldn't turn his back on me'），Soren 却自认愧疚（L82 'still my fault'、L88 'My wrath was their doom'）。",
+    "Soren 无法回应 Astir 的 'I love you'（L124-127）且回避道歉，以行动补救替代言语（L52 'actions were what Astir needed'）。",
+    "Soren 对 Thalia 既渴望触碰又恐惧失控：因她的触碰曾让他的恐惧镜像裂开令她窥见（L184 'letting Thalia see straight into my fears'），但仍 craved to touch her again（L187）。",
+    "Astir 对 Thalia 能否守约持怀疑，Soren 则 certainty 相信她：依据 L148-151 'She will, I replied, certain of it' 与 L154 Astir 'can't seem to put my faith in her'、L160-163 Soren 承认 truly trust her。"
+  ],
+  "numbers": [
+    "three decades",
+    "only cursed one"
+  ]
+}

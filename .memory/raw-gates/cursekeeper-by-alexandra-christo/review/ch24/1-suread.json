@@ -1,0 +1,72 @@
+{
+  "chapter": "ch24",
+  "source": "text/ch24_chapter_23_thalia.txt",
+  "facts": [
+    {
+      "who": "Soren",
+      "did": "飞行带回Thalia到Watermill后她膝盖复痛并昏睡醒在陌生红房",
+      "anchor": "scent of jasmine",
+      "line": 22
+    },
+    {
+      "who": "Soren",
+      "did": "揭开glamour展示被藏于Delfs之内的Oaisis国中之国与霜宫",
+      "anchor": "This is Oaisis",
+      "line": 169
+    },
+    {
+      "who": "Soren",
+      "did": "解释Battle of Bloods后以超强glamour分段藏起街道宫殿且难以维持",
+      "anchor": "really fucking strong",
+      "line": 214
+    },
+    {
+      "who": "Kalis",
+      "did": "以Fae治愈力修复Thalia碎膝与断指使其能下床行走",
+      "anchor": "indeed a miracle worker",
+      "line": 193
+    },
+    {
+      "who": "Thalia Morrow",
+      "did": "昏迷三天后醒来并确认被Soren从地牢救出于Oaisis休养",
+      "anchor": "Three days",
+      "line": 274
+    },
+    {
+      "who": "Thalia Morrow",
+      "did": "向Soren坦白Minva放Lighteater进Library且刑讯逼问他身份、自己未供出",
+      "anchor": "into the Library",
+      "line": 331
+    },
+    {
+      "who": "Soren",
+      "did": "自述Fae皇族由Oberon骨与女神血造就并非生育、且孪生妹Lianna被Oberon杀死",
+      "anchor": "piece of Oberon’s bone",
+      "line": 568
+    },
+    {
+      "who": "Soren",
+      "did": "叙述因Lianna被杀而谋杀Oberon失败被诅咒、其后与Thalia亲吻越界又叫停",
+      "anchor": "he killed Lianna",
+      "line": 613
+    },
+    {
+      "who": "Thalia Morrow",
+      "did": "触碰Soren裸露皮肤时如潮涌看到其记忆闪回并被他警告不得再碰",
+      "anchor": "images washed over me",
+      "line": 931
+    }
+  ],
+  "relations": [
+    "Thalia 与 Soren 救命者/被救者转亲密又戒断：Soren救她、治她、吻她后因记忆共享惊怒叫停并警告勿碰（331,613,931,988行）",
+    "Soren 与 Oberon/Lianna：Oberon造其为Winter之主、杀其双胞胎妹Lianna，Soren谋杀Oberon失败被诅咒（568,613行）",
+    "Fallen 与 Delfs 人间：Oaisis以glamour藏于Delfs内、Lost Palace为入口且难以长期维持（214行）"
+  ],
+  "numbers": [
+    "two days",
+    "Three days",
+    "thirty years ago",
+    "Three brothers and three sisters",
+    "twice as brutal"
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "chapter": "ch25",
+  "source": "text/ch25_chapter_24_thalia.txt",
+  "facts": [
+    {
+      "who": "Kalis",
+      "did": "在 Thalia 门口迎接她并带她游览 Oaisis 宫殿，担任导游/陪伴者",
+      "anchor": "Kalis was at my door.",
+      "line": 13
+    },
+    {
+      "who": "Kalis",
+      "did": "Thalia 确认曾由 Kalis 救命并用 forty-six hours 治愈她到恢复",
+      "anchor": "You saved my life.",
+      "line": 34
+    },
+    {
+      "who": "Oriel",
+      "did": "以 Fae 使者身份已 requested an audience with him 即 King Alto，条件是帮忙处理 Delfs 的恶魔",
+      "anchor": "an audience with him",
+      "line": 232
+    },
+    {
+      "who": "Soren",
+      "did": "表示将合流并告知：I'll meet you outside；在门外等我，我五分钟内带 spare blades",
+      "anchor": "Give me five minutes",
+      "line": 298
+    },
+    {
+      "who": "Thalia",
+      "did": "在 Lost Palace 前收齐 blades 并滑入靴中：That made six.（承载六把刀）",
+      "anchor": "That made six.",
+      "line": 355
+    },
+    {
+      "who": "Thalia",
+      "did": "进入 Delfs 后发现空无一人：Delfs had become a ghost kingdom.",
+      "anchor": "become a ghost kingdom",
+      "line": 380
+    },
+    {
+      "who": "Thalia",
+      "did": "在王座室指认 Alto：'You planned this,' 并断定袭击是 assassination（针对其他君主）",
+      "anchor": "You planned this,",
+      "line": 491
+    },
+    {
+      "who": "Oriel",
+      "did": "离开王宫后揭示 Lighteater 目标：Your world is collateral，欲成为 Tírna 新 High King 而非灭绝 Fae",
+      "anchor": "world is collateral",
+      "line": 632
+    }
+  ],
+  "relations": [
+    "Kalis 与 Astir/ Soren 自战前便同住并互为家人、非臣属：依据 L46 'Astir and I... main residence is the Palace of Harvest' 及 L55 'they had known each other long before... friends, regardless of rank'。",
+    "Oriel 曾在 Battle of Bloods 与 Ren/Astir 为敌，现仍为 Oberon 工作却秘密与叛徒联络并渴望与他们共处：依据 L187 'Oriel had been enemies with them in the Battle of Bloods'、L193 'still very much working for Oberon, he was also now liaising with traitors'、L181 嫉妒语气。",
+    "Thalia 与 Oriel 搭档赴 Delfs 劝说 Alto（Only Alto's word 可证清白）：依据 L232 Oriel 说明请求 audience，Thalia L268 承诺 guard Oriel。",
+    "Soren 与 Thalia 刚有亲密接触后互相试探保持平静：依据 L241 'kissed me like both our lives depended on it' 与 L352 Soren 告诫 be careful 时 teasing smile fading。",
+    "Alto 与 Lighteater/Minva 交易：Alto 以放恶魔、谋杀他君换取独揽三域统治，Minva 执行其令：依据 L515 'You told Minva to let the demons into the Library'、L530 'in exchange Alto got to be ruler of the entire realm'。"
+  ],
+  "numbers": [
+    "forty-six hours",
+    "a dozen bedrooms",
+    "five minutes",
+    "That made six.",
+    "six",
+    "four"
+  ]
+}

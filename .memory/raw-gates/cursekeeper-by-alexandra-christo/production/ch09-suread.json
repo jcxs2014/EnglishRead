@@ -1,0 +1,49 @@
+{
+ "book": "cursekeeper-by-alexandra-christo",
+ "chapter": "ch09",
+ "text": "notes/books/novels/cursekeeper-by-alexandra-christo/text/ch09_chapter_8_thalia.txt",
+ "facts": [
+  {
+   "fact": "Thalia 靠残留血腥味在 Chaos District 追踪入侵者",
+   "anchor": "The intruder had erased his trail from the districts surrounding the Library carefully enough, but the Chaos District was still tinged ever so slightly with the smell of his blood",
+   "start": 38,
+   "end": 217
+  },
+  {
+   "fact": "Thalia 摸向已丢失的吊坠，站在老 Watermill 窗外",
+   "anchor": "My hand reached for my missing locket as I stood outside the window to the old Watermill",
+   "start": 319,
+   "end": 407
+  },
+  {
+   "fact": "Fallen 男人举起琥珀色酒杯喝酒",
+   "anchor": "He brought the glass to his lips.",
+   "start": 1753,
+   "end": 1786
+  },
+  {
+   "fact": "Fallen 命令手下不要攻击",
+   "anchor": "“Do not attack,” he ordered whoever approached.",
+   "start": 1900,
+   "end": 1947
+  },
+  {
+   "fact": "Fallen 放下酒杯，否认自己袭击了 Scion 的族人",
+   "anchor": "He set his drink down on the mantel. “You won’t get your vengeance because I’m not the one who attacked your people.”",
+   "start": 3558,
+   "end": 3675
+  },
+  {
+   "fact": "Fallen 声称 Fae 不能说谎",
+   "anchor": "A Fae cannot lie",
+   "start": 4740,
+   "end": 4756
+  },
+  {
+   "fact": "Fallen 自报名字 Soren",
+   "anchor": "“You can call me Soren.”",
+   "start": 11108,
+   "end": 11132
+  }
+ ]
+}

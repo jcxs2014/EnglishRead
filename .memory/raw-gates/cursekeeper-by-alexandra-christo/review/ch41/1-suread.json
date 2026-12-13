@@ -1,0 +1,25 @@
+{
+  "chapter": "ch41",
+  "source": "text/ch41_chapter_40_soren.txt",
+  "facts": [
+    {"who": "Soren", "did": "魔力被封、伤口不愈的情况下仍拒绝投降继续迎战 Cirro", "anchor": "My powers were bound", "line": 22},
+    {"who": "Soren", "did": "近身后抓住 Cirro 把他头砸向身后镜面，连砸多次", "anchor": "head into the mirror", "line": 79},
+    {"who": "Soren", "did": "扭身抽出 Cirro 未拔之剑，刺入其背穿透腹部", "anchor": "into his back and out", "line": 100},
+    {"who": "Thalia", "did": "掷出铁刃匕首给 Soren，他空中接住（触铁灼手）", "anchor": "knife, iron-forged, flew", "line": 109},
+    {"who": "Soren", "did": "持铁刃抵住 Cirro 咽喉令其停用魔法把戏", "anchor": "blade to his throat", "line": 115},
+    {"who": "Soren", "did": "松开 Cirro 并将铁刃掷到 Oberon 脚前，拒绝再失一兄弟", "anchor": "threw the iron blade at", "line": 145},
+    {"who": "Soren", "did": "当众拒绝再以 Oberon 之名杀戮，挑衅其放下自尊结盟", "anchor": "done killing in your name", "line": 148},
+    {"who": "Oberon", "did": "踢回铁刃并下令集结 Fallen Court 共同迎战 Astir", "anchor": "Gather your Fallen Court", "line": 184}
+  ],
+  "relations": [
+    "Soren–Cirro 兄弟对决：Cirro 靠火魔与读心，Soren 靠无魔近战反制（73 曾无魔潜入同室刺父未遂）",
+    "Oberon–Cirro 宠子：Cirro 魔力独存被 Oberon 称最信任之子（ch40:621），败后仍被 Oberon 命令杀他证效忠",
+    "Soren–Oberon 父子决裂：Soren 拒杀 Cirro（145 松手掷刃），Oberon 转而同意集结 Fallen Court 结盟（184）",
+    "Thalia–Soren 信任：Thalia 掷铁刃 Soren 空手接住（109-112），Soren 事后在 ch42 归还并致谢"
+  ],
+  "numbers": [
+    "once slipped into this very castle (73)",
+    "a half-hearted flame (115)",
+    "get one over on me (160)"
+  ]
+}

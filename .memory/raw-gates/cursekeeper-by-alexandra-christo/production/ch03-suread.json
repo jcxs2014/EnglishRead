@@ -1,0 +1,55 @@
+{
+ "book": "cursekeeper-by-alexandra-christo",
+ "chapter": "ch03",
+ "text": "notes/books/novels/cursekeeper-by-alexandra-christo/text/ch03_chapter_2_thalia.txt",
+ "facts": [
+  {
+   "fact": "Thalia与Evren在Lower District的Moon’s Sanctum酒吧,名不副实最不神圣",
+   "anchor": "Despite the name, the Moon’s Sanctum was the least sacred place I’d ever stepped foot in",
+   "start": 38,
+   "end": 126
+  },
+  {
+   "fact": "Thalia摸不到locket惊慌,Evren在她面前晃出locket",
+   "anchor": "A brief panic bubbled up inside my chest before Evren dangled it in front of my face",
+   "start": 792,
+   "end": 876
+  },
+  {
+   "fact": "两人同款locket装Rowan Tree bark,Investiture互赠礼物防mind-magic",
+   "anchor": "An identical one hung around his neck, both of them filled with Rowan Tree bark",
+   "start": 967,
+   "end": 1046
+  },
+  {
+   "fact": "邻座情侣拿Unguibus满月袭击泡妞,Thalia不信",
+   "anchor": "The Shadow War may be over, but if there are Unguibus attacks every full moon, nobody is safe!",
+   "start": 2270,
+   "end": 2364
+  },
+  {
+   "fact": "Evren等神秘人,Thalia提几月前与Dorian Crow的旧情",
+   "anchor": "I’d seen him all over Dorian Crow a few months back, but it had been a while",
+   "start": 3359,
+   "end": 3435
+  },
+  {
+   "fact": "Fae酒从人类抽情绪再卖回,laced with feeling",
+   "anchor": "Fae could extract any emotion from humans, placating us if need be, and along the way they’d figured out how to serve it all back in pretty little glasses",
+   "start": 4817,
+   "end": 4971
+  },
+  {
+   "fact": "Fallen靠咒印辨认,Thalia猎过五只杀两只",
+   "anchor": "only identifiable by the curse mark on their arms, but I’d hunted down five myself and killed two",
+   "start": 10630,
+   "end": 10727
+  },
+  {
+   "fact": "章末Library在脑中尖叫求救,Thalia冲出酒吧去找Evren",
+   "anchor": "The Library was under attack",
+   "start": 13884,
+   "end": 13912
+  }
+ ]
+}

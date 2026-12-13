@@ -1,0 +1,55 @@
+{
+ "book": "cursekeeper-by-alexandra-christo",
+ "chapter": "ch08",
+ "text": "notes/books/novels/cursekeeper-by-alexandra-christo/text/ch08_chapter_7_thalia.txt",
+ "facts": [
+  {
+   "fact": "Thalia 认为并未找到尸体，Evren 失踪不等于已死",
+   "anchor": "They hadn’t found a body.",
+   "start": 424,
+   "end": 449
+  },
+  {
+   "fact": "Thalia 从未在没有 Evren 的情况下到过 Moon’s Sanctum",
+   "anchor": "I’d never been here without Evren.",
+   "start": 950,
+   "end": 984
+  },
+  {
+   "fact": "三十多年没有下过雪，霜也落不下来",
+   "anchor": "Except for winter. We hadn’t had snow in over thirty years and it never quite got cold enough for that first frost to settle.",
+   "start": 2406,
+   "end": 2531
+  },
+  {
+   "fact": "Thalia 抓住守卫后脑撞向吧台将其放倒",
+   "anchor": "His yelp was quickly silenced when I grabbed the back of his head and slammed it into the bar.",
+   "start": 3100,
+   "end": 3194
+  },
+  {
+   "fact": "两夜前图书馆遭 Fallen 袭击",
+   "anchor": "“Two nights ago, the Library was attacked,” I said. “By a Fallen.”",
+   "start": 3930,
+   "end": 3996
+  },
+  {
+   "fact": "Thalia 在 Healer 颈上划出一线血",
+   "anchor": "I drew a thin line of blood across her neck.",
+   "start": 4800,
+   "end": 4844
+  },
+  {
+   "fact": "Healer 在逼迫下喊出 the Blood Bane",
+   "anchor": "“The Blood Bane!” she quickly blurted.",
+   "start": 5496,
+   "end": 5534
+  },
+  {
+   "fact": "Thalia 跨过昏迷守卫后前往 Chaos District",
+   "anchor": "Then I turned, stepping over the still-unconscious body of the guard as I made my way toward Chaos.",
+   "start": 7170,
+   "end": 7269
+  }
+ ]
+}

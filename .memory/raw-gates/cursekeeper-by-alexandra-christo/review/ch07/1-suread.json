@@ -1,0 +1,36 @@
+{
+  "chapter": "ch07",
+  "source": "text/ch07_chapter_6_soren.txt",
+  "facts": [
+    {"who": "Soren", "did": "放走刺伤他的Scion，没有趁她倒在书架下时杀她", "anchor": "I had let her go", "line": 19},
+    {"who": "Oriel", "did": "出现在Soren的门口，登场到场", "anchor": "appeared in my doorway", "line": 59},
+    {"who": "Astir", "did": "slam上前门", "anchor": "slamming the front door", "line": 86},
+    {"who": "Oriel", "did": "用魔法冻住Astir的骨头，水泥般固定住他", "anchor": "cementing his bones", "line": 146},
+    {"who": "Oriel", "did": "警告Soren，High King Oberon知道他们在做的事", "anchor": "The High King knows", "line": 191},
+    {"who": "Soren", "did": "向Oriel否认偷书，说自己没有偷任何书", "anchor": "I did not steal any books", "line": 224},
+    {"who": "Astir", "did": "终于收剑入鞘", "anchor": "finally sheathed his blade", "line": 263},
+    {"who": "Oriel", "did": "警告Soren，Scion会来找他，会掏开他", "anchor": "She’ll be coming, Ren", "line": 335}
+  ],
+  "relations": [
+    "Soren与Oriel称兄弟（brother），依据短语：a warning, brother / Not a message, but a warning, brother",
+    "Soren是Oberon的General of War（曾为High King's General），依据短语：His General of War / From the High King’s General of War",
+    "Soren有一位孪生姐姐Lianna，依据短语：a twin sister / My sister Lianna was dead",
+    "Oriel是Soren/Oberon一方的父亲之子，Oriel称Father，Soren纠正：Your father, not mine"
+  ],
+  "numbers": [
+    "one day",
+    "Two nights passed",
+    "in years",
+    "for a few days",
+    "all three mortal territories",
+    "only one sibling",
+    "two courts",
+    "yet existed as a single one",
+    "a few days back",
+    "More than one",
+    "many decades",
+    "planned to steal one",
+    "in the first place",
+    "just one plan"
+  ]
+}

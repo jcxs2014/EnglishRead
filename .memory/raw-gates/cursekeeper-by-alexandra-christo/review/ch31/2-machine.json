@@ -1,0 +1,414 @@
+{
+  "chapter": 31,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/cursekeeper-by-alexandra-christo/ch31 chapter 30 thalia.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/cursekeeper-by-alexandra-christo/text/ch31_chapter_30_thalia.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "Soren’s mouth crashed against mine, fierce and unrelenting. The need burst inside me like a dam as he spun us to pin me ",
+          "ok": true,
+          "pos": 29
+        }
+      ],
+      "words": 68
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "“I wish I could read your mind,” I whispered, breathless, between the kisses. Perhaps more to myself than to him. I want",
+          "ok": true,
+          "pos": 1279
+        }
+      ],
+      "words": 44
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "“Typical book girl,” he said, lifting his head to look at me. “Always focused on the reading.” He lowered his brow. “Tho",
+          "ok": true,
+          "pos": 1576
+        }
+      ],
+      "words": 45
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "“But if what you desire most is to first know the inner workings of my mind,” Soren said, ripping off his gloves and thr",
+          "ok": true,
+          "pos": 2510
+        }
+      ],
+      "words": 45
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "“Letting my mind’s defenses down,” he answered, before I had the chance to finish. “With great difficulty, might I add, ",
+          "ok": true,
+          "pos": 2854
+        }
+      ],
+      "words": 52
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "It was unlike anything, even the snapshot I had when I accidentally grabbed him after those stolen minutes of ecstasy. T",
+          "ok": true,
+          "pos": 3648
+        }
+      ],
+      "words": 39
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "Soren’s fears drifted over to me as if they were whispers on the wind. The worry he would never lift his curse and free ",
+          "ok": true,
+          "pos": 3868
+        }
+      ],
+      "words": 36
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "And then my face, asleep on the sofa. I’ll fail to unite her family, just as I failed to unite my own",
+          "ok": true,
+          "pos": 4315
+        }
+      ],
+      "words": 22
+    },
+    {
+      "block": "原句9",
+      "no": 9,
+      "segments": [
+        {
+          "text": "“My curse has affected my powers so my own fears are mirrored with a simple touch if I don’t have my guard up,” he said.",
+          "ok": true,
+          "pos": 4815
+        }
+      ],
+      "words": 43
+    },
+    {
+      "block": "原句10",
+      "no": 10,
+      "segments": [
+        {
+          "text": "“Touch me,” I said. Touch me everywhere, I wanted to scream. “And what you promised?” he asked, eyes grazing over me. It",
+          "ok": true,
+          "pos": 5834
+        }
+      ],
+      "words": 50
+    },
+    {
+      "block": "原句11",
+      "no": 11,
+      "segments": [
+        {
+          "text": "I reached out, tugging his tunic over his head. Soren stayed quiet as I pressed my hands to his chest, just as I had don",
+          "ok": true,
+          "pos": 8134
+        }
+      ],
+      "words": 58
+    },
+    {
+      "block": "原句12",
+      "no": 12,
+      "segments": [
+        {
+          "text": "Soren climbed onto the bed next to me, tilting my chin to meet his gaze. He placed a kiss to my lips, gentle. Almost ten",
+          "ok": true,
+          "pos": 13901
+        }
+      ],
+      "words": 58
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 46,
+        "关键词": 0,
+        "为什么这样写": 65,
+        "读者视角提示": 45
+      },
+      "cjk_ratio": {
+        "中文理解": 0.41,
+        "关键词": 0.0,
+        "为什么这样写": 0.31,
+        "读者视角提示": 0.39
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 50,
+        "关键词": 0,
+        "为什么这样写": 63,
+        "读者视角提示": 47
+      },
+      "cjk_ratio": {
+        "中文理解": 0.43,
+        "关键词": 0.0,
+        "为什么这样写": 0.31,
+        "读者视角提示": 0.48
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 25,
+        "关键词": 0,
+        "为什么这样写": 55,
+        "读者视角提示": 42
+      },
+      "cjk_ratio": {
+        "中文理解": 0.21,
+        "关键词": 0.0,
+        "为什么这样写": 0.28,
+        "读者视角提示": 0.33
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 33,
+        "关键词": 0,
+        "为什么这样写": 57,
+        "读者视角提示": 42
+      },
+      "cjk_ratio": {
+        "中文理解": 0.27,
+        "关键词": 0.0,
+        "为什么这样写": 0.32,
+        "读者视角提示": 0.64
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 32,
+        "关键词": 0,
+        "为什么这样写": 60,
+        "读者视角提示": 43
+      },
+      "cjk_ratio": {
+        "中文理解": 0.27,
+        "关键词": 0.0,
+        "为什么这样写": 0.31,
+        "读者视角提示": 0.47
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 36,
+        "关键词": 0,
+        "为什么这样写": 71,
+        "读者视角提示": 40
+      },
+      "cjk_ratio": {
+        "中文理解": 0.27,
+        "关键词": 0.0,
+        "为什么这样写": 0.44,
+        "读者视角提示": 0.49
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 35,
+        "关键词": 0,
+        "为什么这样写": 66,
+        "读者视角提示": 60
+      },
+      "cjk_ratio": {
+        "中文理解": 0.31,
+        "关键词": 0.0,
+        "为什么这样写": 0.34,
+        "读者视角提示": 0.51
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 20,
+        "关键词": 0,
+        "为什么这样写": 67,
+        "读者视角提示": 59
+      },
+      "cjk_ratio": {
+        "中文理解": 0.3,
+        "关键词": 0.0,
+        "为什么这样写": 0.36,
+        "读者视角提示": 0.48
+      }
+    },
+    {
+      "block": "原句9",
+      "cjk": {
+        "中文理解": 34,
+        "关键词": 0,
+        "为什么这样写": 49,
+        "读者视角提示": 35
+      },
+      "cjk_ratio": {
+        "中文理解": 0.3,
+        "关键词": 0.0,
+        "为什么这样写": 0.31,
+        "读者视角提示": 0.42
+      }
+    },
+    {
+      "block": "原句10",
+      "cjk": {
+        "中文理解": 25,
+        "关键词": 0,
+        "为什么这样写": 57,
+        "读者视角提示": 43
+      },
+      "cjk_ratio": {
+        "中文理解": 0.15,
+        "关键词": 0.0,
+        "为什么这样写": 0.33,
+        "读者视角提示": 0.43
+      }
+    },
+    {
+      "block": "原句11",
+      "cjk": {
+        "中文理解": 43,
+        "关键词": 0,
+        "为什么这样写": 57,
+        "读者视角提示": 45
+      },
+      "cjk_ratio": {
+        "中文理解": 0.29,
+        "关键词": 0.0,
+        "为什么这样写": 0.28,
+        "读者视角提示": 0.49
+      }
+    },
+    {
+      "block": "原句12",
+      "cjk": {
+        "中文理解": 26,
+        "关键词": 0,
+        "为什么这样写": 47,
+        "读者视角提示": 53
+      },
+      "cjk_ratio": {
+        "中文理解": 0.17,
+        "关键词": 0.0,
+        "为什么这样写": 0.27,
+        "读者视角提示": 0.55
+      }
+    }
+  ],
+  "form": {
+    "h1": "30. Chapter 30: Thalia",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 12,
+    "block_median": 13,
+    "block_range": [
+      4,
+      16
+    ],
+    "profile": "novels",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 12,
+    "quote_long": 0,
+    "segments": 12,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 2,
+    "hole": 0,
+    "block_count": 0,
+    "words": 4158,
+    "block_target": [
+      8,
+      13
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 16,
+    "basis": "本书 46 章中位 13、最高 16（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [
+      {
+        "block": "原句5",
+        "kw": "be quiet or I won’t be able to focus",
+        "words": 9
+      },
+      {
+        "block": "原句9",
+        "kw": "impossible to always have my guard up near you",
+        "words": 9
+      }
+    ],
+    "hole": [],
+    "block_count": []
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "chapter": "ch06",
+  "source": "text/ch06_chapter_5_thalia.txt",
+  "facts": [
+    {"who": "Unknown people (someone)", "did": "把 Library 地上的血拖干净、把 books 放回书架并整理整齐", "anchor": "Someone had mopped the blood off the floors", "line": 13},
+    {"who": "Thalia", "did": "仍坐在 iron spiral staircase 上，手里紧握 Evren 的 locket", "anchor": "his locket that I now gripped tightly in my palm", "line": 22},
+    {"who": "Minva Hages", "did": "命令 Thalia 为 King 起立，Thalia 没有动", "anchor": "Rise for the King", "line": 58},
+    {"who": "King Alto", "did": "问 Thalia 是否只有一个 attacker，Thalia 点头确认", "anchor": "You say it was just the one attacker?", "line": 94},
+    {"who": "Library staff / investigators", "did": "告诉 Thalia 有 books missing；every text 回位后仍有 three tomes 无下落、含 reference codes 的 Library maps 也missing", "anchor": "three tomes were unaccounted for", "line": 148},
+    {"who": "King Alto", "did": "请求 Thalia 领导夺回 missing curses，同时 Oriel 展开 investigation", "anchor": "lead the charge for us in recovering the missing curses", "line": 190},
+    {"who": "Thalia", "did": "接受该 duty 并站起来把手按在心口致意", "anchor": "I accept", "line": 283},
+    {"who": "King Alto", "did": "宣布 ten days 后举行 masked ball，要求 Thalia 届时报告已查到的全部情况", "anchor": "masked ball in ten days’ time", "line": 292}
+  ],
+  "relations": [
+    "Thalia 是 traitor 的女儿，其母杀死 old Queen — 依据短语: always be the daughter of a traitor",
+    "Minva Hages 曾主导逮捕并处决 Thalia 的母亲，几乎把 Thalia 养大 — 依据短语: She had all but raised me",
+    "Thalia 是 Library 最后一名 Scion — 依据短语: I was the last Scion of the Library",
+    "Oriel 是 High Spring 的 Prince、Fae Emissary，代表 Fae High King Oberon — 依据短语: Prince of High Spring and Emissary of the Fae"
+  ],
+  "numbers": [
+    "more than twice my age",
+    "ten years my senior",
+    "sixteen-year-old Tren",
+    "one of the three chosen",
+    "three tomes were unaccounted for",
+    "millions of curses in the Library",
+    "three human royal families",
+    "masked ball in ten days’ time",
+    "one hundred years since the end of the Shadow War"
+  ]
+}

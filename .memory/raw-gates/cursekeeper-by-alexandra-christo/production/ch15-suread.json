@@ -1,0 +1,55 @@
+{
+ "book": "cursekeeper-by-alexandra-christo",
+ "chapter": "ch15",
+ "text": "notes/books/novels/cursekeeper-by-alexandra-christo/text/ch15_chapter_14_thalia.txt",
+ "facts": [
+  {
+   "fact": "Thalia 与 Soren 步行前往宫殿，宫殿距 Ignisian Stronghold 只有一小段路。",
+   "anchor": "The palace was only a short walk from the Ignisian Stronghold.",
+   "start": 40,
+   "end": 102
+  },
+  {
+   "fact": "Soren 说明所有 Fae 都有速度、力量与不朽，不同宫廷有各自专长。",
+   "anchor": "All Fae have speed, strength, immortality, but different courts have specialities",
+   "start": 859,
+   "end": 940
+  },
+  {
+   "fact": "Soren 说 Summer Fae 始终是最好的骑手。",
+   "anchor": "Summer Fae were always the best riders.",
+   "start": 1617,
+   "end": 1656
+  },
+  {
+   "fact": "Soren 纠正说龙不是被需要的工具，而是同伴。",
+   "anchor": "They were companions.",
+   "start": 1377,
+   "end": 1398
+  },
+  {
+   "fact": "Thalia 说自己在 Library 里被书包围时无须证明什么。",
+   "anchor": "I’ve got nothing to prove when I’m there, surrounded by books.",
+   "start": 2519,
+   "end": 2581
+  },
+  {
+   "fact": "Soren 一言不发解下斗篷递给 Thalia。",
+   "anchor": "Without a word, Soren unclipped his cloak and handed it to me.",
+   "start": 3140,
+   "end": 3202
+  },
+  {
+   "fact": "Soren 说明只有 Fae 王室成员有翅膀。",
+   "anchor": "Only Fae royalty have wings",
+   "start": 3493,
+   "end": 3520
+  },
+  {
+   "fact": "结尾宫殿大门打开，Thalia 与 Soren 一起走进室内。",
+   "anchor": "The doors pulled open and together we stepped inside.",
+   "start": 8611,
+   "end": 8664
+  }
+ ]
+}

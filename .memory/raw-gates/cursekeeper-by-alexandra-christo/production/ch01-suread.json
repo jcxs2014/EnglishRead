@@ -1,0 +1,55 @@
+{
+ "book": "cursekeeper-by-alexandra-christo",
+ "chapter": "ch01",
+ "text": "notes/books/novels/cursekeeper-by-alexandra-christo/text/ch01_prologue.txt",
+ "facts": [
+  {
+   "fact": "窥者先听后见,雾贴窗如蛛网,闻笑声烟味",
+   "anchor": "The fog clung to the windows of the Library like a giant cobweb",
+   "start": 29,
+   "end": 92
+  },
+  {
+   "fact": "红发女人坐窗台背对窥者大笑",
+   "anchor": "She sat on the ledge, her back to him, long hair swinging wildly as she spoke",
+   "start": 428,
+   "end": 505
+  },
+  {
+   "fact": "雨中街灯下窥者不避雨",
+   "anchor": "The rain puddled at his feet. He did not make for shelter",
+   "start": 594,
+   "end": 651
+  },
+  {
+   "fact": "顶层守卫配刀靴中或藏刃",
+   "anchor": "they had blades strapped to their sides. In their boots, too, perhaps",
+   "start": 916,
+   "end": 985
+  },
+  {
+   "fact": "窥者曾做过架上恐怖之事不愿 recount",
+   "anchor": "things so dreadful he’d be reluctant to recount them",
+   "start": 1103,
+   "end": 1155
+  },
+  {
+   "fact": "渴望之书缝着其生命之线",
+   "anchor": "he would get the book he thirsted for, from which the very threads of his life were sewn",
+   "start": 1539,
+   "end": 1627
+  },
+  {
+   "fact": "权衡以残存 charm 诱惑凡人",
+   "anchor": "If he searched deep for what remained of his charms, he could bargain with the mortals",
+   "start": 1713,
+   "end": 1799
+  },
+  {
+   "fact": "决意杀光守卫看世界化灰",
+   "anchor": "He would see the world turn to ash, starting with them",
+   "start": 2167,
+   "end": 2221
+  }
+ ]
+}

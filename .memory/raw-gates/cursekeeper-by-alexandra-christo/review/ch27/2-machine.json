@@ -1,0 +1,409 @@
+{
+  "chapter": 27,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/cursekeeper-by-alexandra-christo/ch27 chapter 26 thalia.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/cursekeeper-by-alexandra-christo/text/ch27_chapter_26_thalia.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "It was said that whoever controlled Tírna controlled magic itself. They commanded nature and its bounties, including the",
+          "ok": true,
+          "pos": 29
+        }
+      ],
+      "words": 59
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "“He wouldn’t just have an army of Fae to do his bidding. He’d control the Faeries and their nature magic,” he said. “He ",
+          "ok": true,
+          "pos": 1388
+        }
+      ],
+      "words": 56
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "This was about more than just finding a handful of stolen curses. It was about more than just Evren. We had to take down",
+          "ok": true,
+          "pos": 1714
+        }
+      ],
+      "words": 36
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "“The Library massacre was just the beginning, Goddess,” Soren said. The pit in my stomach grew. “And when Alto’s quest f",
+          "ok": true,
+          "pos": 2263
+        }
+      ],
+      "words": 36
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "I chose the room I was healed in, with the deep-red walls that warmed my bones. Which room Soren slept in, I didn’t know",
+          "ok": true,
+          "pos": 2844
+        }
+      ],
+      "words": 59
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "Their haunts rarely saw a demon prowling the border, but the Lower Districts of Chaos and Revelry, the Makers’ District ",
+          "ok": true,
+          "pos": 4299
+        }
+      ],
+      "words": 67
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "Alto had set a curfew, but even in the hours before it, people only ventured out in pairs, and only ever to grab essenti",
+          "ok": true,
+          "pos": 6096
+        }
+      ],
+      "words": 55
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "“Many of our kind believe when a Fae is born, their soul splits in two,” he explained. “Destiny works to ensure those tw",
+          "ok": true,
+          "pos": 7947
+        }
+      ],
+      "words": 58
+    },
+    {
+      "block": "原句9",
+      "no": 9,
+      "segments": [
+        {
+          "text": "“I don’t believe in the mythology,” he corrected. “Fate and destiny are terms people use to make themselves feel better ",
+          "ok": true,
+          "pos": 8296
+        }
+      ],
+      "words": 47
+    },
+    {
+      "block": "原句10",
+      "no": 10,
+      "segments": [
+        {
+          "text": "“Well, Oriel can ally with us in secret all he wants, but he would never truly go against our father.” Even I couldn’t c",
+          "ok": true,
+          "pos": 10266
+        }
+      ],
+      "words": 55
+    },
+    {
+      "block": "原句11",
+      "no": 11,
+      "segments": [
+        {
+          "text": "Fire was the only thing capable of destroying a cursebook. It was one thing to open its pages and unleash whatever was i",
+          "ok": true,
+          "pos": 11956
+        }
+      ],
+      "words": 60
+    },
+    {
+      "block": "原句12",
+      "no": 12,
+      "segments": [
+        {
+          "text": "Of all the demons that existed, none was more horrific to look upon than a Spiritus. Its ribs poked out from its dirt-so",
+          "ok": true,
+          "pos": 13058
+        }
+      ],
+      "words": 50
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 84,
+        "关键词": 0,
+        "为什么这样写": 84,
+        "读者视角提示": 55
+      },
+      "cjk_ratio": {
+        "中文理解": 0.53,
+        "关键词": 0.0,
+        "为什么这样写": 0.36,
+        "读者视角提示": 0.42
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 65,
+        "关键词": 0,
+        "为什么这样写": 46,
+        "读者视角提示": 45
+      },
+      "cjk_ratio": {
+        "中文理解": 0.41,
+        "关键词": 0.0,
+        "为什么这样写": 0.2,
+        "读者视角提示": 0.44
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 45,
+        "关键词": 0,
+        "为什么这样写": 62,
+        "读者视角提示": 47
+      },
+      "cjk_ratio": {
+        "中文理解": 0.6,
+        "关键词": 0.0,
+        "为什么这样写": 0.42,
+        "读者视角提示": 0.41
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 32,
+        "关键词": 0,
+        "为什么这样写": 57,
+        "读者视角提示": 41
+      },
+      "cjk_ratio": {
+        "中文理解": 0.31,
+        "关键词": 0.0,
+        "为什么这样写": 0.31,
+        "读者视角提示": 0.37
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 73,
+        "关键词": 0,
+        "为什么这样写": 61,
+        "读者视角提示": 63
+      },
+      "cjk_ratio": {
+        "中文理解": 0.61,
+        "关键词": 0.0,
+        "为什么这样写": 0.24,
+        "读者视角提示": 0.6
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 60,
+        "关键词": 0,
+        "为什么这样写": 74,
+        "读者视角提示": 53
+      },
+      "cjk_ratio": {
+        "中文理解": 0.29,
+        "关键词": 0.0,
+        "为什么这样写": 0.32,
+        "读者视角提示": 0.52
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 54,
+        "关键词": 0,
+        "为什么这样写": 57,
+        "读者视角提示": 56
+      },
+      "cjk_ratio": {
+        "中文理解": 0.41,
+        "关键词": 0.0,
+        "为什么这样写": 0.24,
+        "读者视角提示": 0.47
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 64,
+        "关键词": 0,
+        "为什么这样写": 76,
+        "读者视角提示": 43
+      },
+      "cjk_ratio": {
+        "中文理解": 0.48,
+        "关键词": 0.0,
+        "为什么这样写": 0.4,
+        "读者视角提示": 0.36
+      }
+    },
+    {
+      "block": "原句9",
+      "cjk": {
+        "中文理解": 51,
+        "关键词": 0,
+        "为什么这样写": 48,
+        "读者视角提示": 41
+      },
+      "cjk_ratio": {
+        "中文理解": 0.46,
+        "关键词": 0.0,
+        "为什么这样写": 0.24,
+        "读者视角提示": 0.4
+      }
+    },
+    {
+      "block": "原句10",
+      "cjk": {
+        "中文理解": 44,
+        "关键词": 0,
+        "为什么这样写": 56,
+        "读者视角提示": 44
+      },
+      "cjk_ratio": {
+        "中文理解": 0.3,
+        "关键词": 0.0,
+        "为什么这样写": 0.27,
+        "读者视角提示": 0.48
+      }
+    },
+    {
+      "block": "原句11",
+      "cjk": {
+        "中文理解": 52,
+        "关键词": 0,
+        "为什么这样写": 57,
+        "读者视角提示": 57
+      },
+      "cjk_ratio": {
+        "中文理解": 0.31,
+        "关键词": 0.0,
+        "为什么这样写": 0.29,
+        "读者视角提示": 0.46
+      }
+    },
+    {
+      "block": "原句12",
+      "cjk": {
+        "中文理解": 44,
+        "关键词": 0,
+        "为什么这样写": 57,
+        "读者视角提示": 53
+      },
+      "cjk_ratio": {
+        "中文理解": 0.31,
+        "关键词": 0.0,
+        "为什么这样写": 0.39,
+        "读者视角提示": 0.49
+      }
+    }
+  ],
+  "form": {
+    "h1": "26. Chapter 26: Thalia",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 12,
+    "block_median": 13,
+    "block_range": [
+      4,
+      16
+    ],
+    "profile": "novels",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 12,
+    "quote_long": 0,
+    "segments": 12,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 1,
+    "hole": 0,
+    "block_count": 0,
+    "words": 2947,
+    "block_target": [
+      5,
+      9
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 16,
+    "basis": "本书 46 章中位 13、最高 16（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [
+      {
+        "block": "原句3",
+        "kw": "more than just finding a handful of stolen curses",
+        "words": 9
+      }
+    ],
+    "hole": [],
+    "block_count": []
+  }
+}

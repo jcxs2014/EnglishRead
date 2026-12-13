@@ -1,0 +1,55 @@
+{
+ "book": "cursekeeper-by-alexandra-christo",
+ "chapter": "ch05",
+ "text": "notes/books/novels/cursekeeper-by-alexandra-christo/text/ch05_chapter_4_soren.txt",
+ "facts": [
+  {
+   "fact": "Soren 被 mortal 击败后在街上流血，感到羞辱",
+   "anchor": "It was one thing to be bested by a fucking mortal",
+   "start": 36,
+   "end": 85
+  },
+  {
+   "fact": "他按住胸口，血是浓黑的，铁在快速要他的命",
+   "anchor": "The blood was a thick, dark black, the iron making quick work of trying to kill me",
+   "start": 184,
+   "end": 266
+  },
+  {
+   "fact": "他怀疑 Oberon 在 Tírna 王座上看着他受苦",
+   "anchor": "Perhaps Oberon was watching from his throne in the Fae realm of Tírna",
+   "start": 543,
+   "end": 612
+  },
+  {
+   "fact": "他原以为 Library 只是被守卫，没想到自己到之前已成屠杀",
+   "anchor": "I’d expected the Library to be guarded, but I hadn’t expected it to be a massacre before I’d even arrived",
+   "start": 1093,
+   "end": 1198
+  },
+  {
+   "fact": "熟悉身影靠在门框上用 pocketknife 挑指甲里的泥",
+   "anchor": "Leaning against my doorframe, a familiar figure picked the dirt from under his nails with a pocketknife",
+   "start": 2585,
+   "end": 2688
+  },
+  {
+   "fact": "Scion 把刀刃碎片折断留在他体内",
+   "anchor": "Not just stabbed, but nearly gutted. The Scion had snapped a piece of the blade off inside of me, cackling wildly as she did, her forest eyes alight as embers",
+   "start": 3874,
+   "end": 4032
+  },
+  {
+   "fact": "Fallen 是过去自我的回声，如今只能靠 feeding from mortals 修补 Fall 留下的 broken magic",
+   "anchor": "They were echoes of their past selves, the glow of their skin as muted as the joy inside the bottle I clung to. Once, they may have brought kingdoms to their knees, but now they existed only as hungry shadows, feeding from mortals to patch the broken magic the Fall had left inside them",
+   "start": 6174,
+   "end": 6460
+  },
+  {
+   "fact": "他再次失败了",
+   "anchor": "And, not for the first time, I had failed",
+   "start": 7285,
+   "end": 7326
+  }
+ ]
+}

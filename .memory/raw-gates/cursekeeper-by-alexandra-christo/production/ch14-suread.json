@@ -1,0 +1,55 @@
+{
+ "book": "cursekeeper-by-alexandra-christo",
+ "chapter": "ch14",
+ "text": "notes/books/novels/cursekeeper-by-alexandra-christo/text/ch14_chapter_13_thalia.txt",
+ "facts": [
+  {
+   "fact": "梦中 Evren 的吊坠坠落在倒下的人群之间",
+   "anchor": "Evren’s locket crashes to the floor among the slumped bodies.",
+   "start": 40,
+   "end": 101
+  },
+  {
+   "fact": "Thalia 没有一夜不梦见 Evren 的脸",
+   "anchor": "I hadn’t gone a single night without seeing Evren’s face in my dreams.",
+   "start": 500,
+   "end": 570
+  },
+  {
+   "fact": "Thalia 对 Soren 说不记得邀请他进自己房间",
+   "anchor": "“I don’t recall inviting you into my chambers,” I said roughly.",
+   "start": 1204,
+   "end": 1267
+  },
+  {
+   "fact": "Thalia 说袭击那晚丢了一条项链",
+   "anchor": "I lost a necklace the night of the attack.",
+   "start": 2449,
+   "end": 2491
+  },
+  {
+   "fact": "King Alto 今晚为 Spring Equinox 办假面舞会，三位统治者都将出席",
+   "anchor": "King Alto is throwing a masked ball for the Spring Equinox tonight. All three rulers of the realm will be attending.",
+   "start": 6854,
+   "end": 6970
+  },
+  {
+   "fact": "Thalia 认为舞会是审问被囚恶魔的好机会",
+   "anchor": "It’s the perfect opportunity to question the demon he’s captured",
+   "start": 7005,
+   "end": 7069
+  },
+  {
+   "fact": "Thalia 知道花楸树皮能阻止精灵的迷惑",
+   "anchor": "I knew well the power of Rowan Tree bark and its ability to stop a Fae’s bewitchments.",
+   "start": 11606,
+   "end": 11692
+  },
+  {
+   "fact": "Soren 说这件武器今晚过后要收回",
+   "anchor": "“I want it back after tonight,” he said firmly.",
+   "start": 11775,
+   "end": 11822
+  }
+ ]
+}

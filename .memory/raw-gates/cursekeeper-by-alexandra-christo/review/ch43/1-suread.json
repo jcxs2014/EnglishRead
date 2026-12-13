@@ -1,0 +1,69 @@
+{
+  "chapter": "ch43",
+  "source": "text/ch43_chapter_42_thalia.txt",
+  "facts": [
+    {
+      "who": "Oberon及Winter Court",
+      "did": "vaulted to the gates of Tírna，千名Fallen士兵立于城门前准备防御，Surviving ruler of Firely的Queen Toula随行",
+      "anchor": "vaulted to the gates of",
+      "line": 13
+    },
+    {
+      "who": "Thalia",
+      "did": "向Toula解释Prince of High Autumn已 unleashed two curses，第一夺走sun让demons rise，第二杀死thousands包括King Marx，之后将Plague of Delirium、Decimation of Agriculture，终局使Astir resurrect Malev",
+      "anchor": "including King Marx",
+      "line": 79
+    },
+    {
+      "who": "Soren",
+      "did": "提出计划：leave the magical barriers of Tírna open to lure Astir，在他conjure Malev前引诱其提前进攻",
+      "anchor": "open to lure Astir",
+      "line": 94
+    },
+    {
+      "who": "Soren",
+      "did": "说明Astir只有barely five hundred Fallen soldiers会保全，mortal armies是Toula的double，待其出动时己方vault in from the left, flanking them with Fae",
+      "anchor": "flanking them with Fae",
+      "line": 112
+    },
+    {
+      "who": "Briar",
+      "did": "对Soren表示Fine，High Spring将volunteer，称All of Spring will stage the attack，不让Oriel独占glory",
+      "anchor": "All of Spring will stage",
+      "line": 142
+    },
+    {
+      "who": "Cirro",
+      "did": "询问是否要从空中assault，提出Every Fae royal参与空中作战的方案讨论",
+      "anchor": "assault from the air",
+      "line": 169
+    },
+    {
+      "who": "Evren",
+      "did": "对Thalia说自己想回家，称I want us to go home，并警告Soren的curse将决定她的命运",
+      "anchor": "I want us to go home",
+      "line": 253
+    },
+    {
+      "who": "未知士兵",
+      "did": "在营地夜里大喊They’re at the gates，示战争已到城门，Thalia握紧sword，原文收束War was here",
+      "anchor": "They’re at the gates",
+      "line": 407
+    }
+  ],
+  "relations": [
+    "Thalia与Soren为恋人并互诉爱意：Thalia在前夜对Soren说爱他并见过其wings（依据L205），Soren在训练时要求谈此事并说I can’t stay away from you, Thalia（L377）。",
+    "Evren与Thalia为兄妹，Evren主张回家避战、担忧Soren的Fae curse（依据L247-L253 evren称Fae have always decided our fates，L253 I want us to go home）。",
+    "Toula与Oberon/Soren为盟友共商战局：Toula在round table左侧与Oberon议事，Soren向其布置mortal army at the gates（L94-L97）。",
+    "Briar与Oriel同属Spring并共同承担伏击：Oriel称High Spring will carry out the ambush，Briar继而称All of Spring will stage the attack（L133-L142）。",
+    "Cirro与Odette为siblings：Cirro称Odette为dear sister，Odette回应刺杀戏言（L88-L91）。"
+  ],
+  "numbers": [
+    "A thousand",
+    "five hundred",
+    "double",
+    "six times more Fae",
+    "at least a thousand",
+    "a dozen or so"
+  ]
+}

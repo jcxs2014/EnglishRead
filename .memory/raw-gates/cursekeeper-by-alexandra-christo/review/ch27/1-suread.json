@@ -1,0 +1,65 @@
+{
+  "chapter": "ch27",
+  "source": "text/ch27_chapter_26_thalia.txt",
+  "facts": [
+    {
+      "who": "Soren",
+      "did": "解释 Faeries 分四类：air sylphs, water sprites, fire wraiths, forest dryads，藏于 mortal 之外",
+      "anchor": "air sylphs, water sprites",
+      "line": 25
+    },
+    {
+      "who": "Soren",
+      "did": "警告若 Lighteater 得 Tírna 则 He'd control the Faeries and their nature magic，进而控 Goddesses 并扰动世界",
+      "anchor": "control the Faeries",
+      "line": 49
+    },
+    {
+      "who": "Thalia（梦境）",
+      "did": "梦中 Lighteater 一手拉 Evren、一手 grasping three cursebooks 并称 He is mine",
+      "anchor": "grasping three cursebooks",
+      "line": 89
+    },
+    {
+      "who": "Soren",
+      "did": "向 Thalia 揭示 Oriel and Kalis are Bonded（灵魂两半相逢之 devotion）",
+      "anchor": "and Kalis are Bonded",
+      "line": 186
+    },
+    {
+      "who": "Soren",
+      "did": "补充二人 They fell in love and were to be wed，却因 Kalis 随叛军而 Oriel 拒绝跟随而互相 begrudge",
+      "anchor": "fell in love and were",
+      "line": 237
+    },
+    {
+      "who": "Thalia",
+      "did": "报告：Rowan Tree charm is 破 glamour 进展但仍看不清 Lighteater 的脸，并描述梦中 fire 如 furnace",
+      "anchor": "Rowan Tree charm is",
+      "line": 270
+    },
+    {
+      "who": "Soren",
+      "did": "在 Revelry 广场与 Spiritus 交手：cut his sword through its stomach, cleaving the demon in two",
+      "anchor": "cleaving the demon in two",
+      "line": 342
+    },
+    {
+      "who": "Thalia",
+      "did": "补刀：两刃各刺一目 They landed in one eye each，恶魔化尘后说 Rest now，并当夜又杀三魔",
+      "anchor": "in one eye each",
+      "line": 354
+    }
+  ],
+  "relations": [
+    "Soren 视 Oriel/Kalis 为 Bonded 却不可调和：Kalis 无法重回 Oberon 统治，Oriel 绝不真正违抗父亲——依据 L249 'Kalis can never go back... Oriel... would never truly go against our father'。",
+    "Soren 与 Thalia 的 Bonded 为 Lianna 而非 Thalia：依据 L222 'With Lianna,' 及 L225 'Soren believed his sister was the other half of his soul'。",
+    "Oriel 助叛军源于想念兄弟：Thalia L252 'Oriel is helping us because he misses you'，Soren 回应只是 temporary reprieve（L255）。",
+    "Thalia 与 Soren 在巡逻中形成默契搭档：Soren 劈开 Spiritus 后 Thalia 双刃补眼、Soren 代收尸合眼（L342/L354/L366-369 Rest now）。"
+  ],
+  "numbers": [
+    "three cursebooks",
+    "A week passed",
+    "three more"
+  ]
+}

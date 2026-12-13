@@ -1,0 +1,34 @@
+{
+  "chapter": "ch13",
+  "source": "text/ch13_chapter_12_thalia.txt",
+  "facts": [
+    {"who": "Thalia", "did": "回到 Harbor District 后爬进 Evren 的床休息", "anchor": "I crawled into his bed", "line": 28},
+    {"who": "Evren", "did": "在梦中警告 Thalia 他的王冠由影子制成、世界将变成影子", "anchor": "His crown is made from shadow", "line": 58},
+    {"who": "Thalia", "did": "在 Library 的小桌前坐下并堆起一 pile books 研究恶魔种类", "anchor": "I sat down and soon the pile of books", "line": 104},
+    {"who": "Thalia", "did": "读到 Sanguis 须用 metal-edged oak blade 刺心才能杀死并记录弱点", "anchor": "a metal-edged oak blade to the heart was the only way to kill them", "line": 113},
+    {"who": "Thalia", "did": "Dorian 接近时把手伸向腰间刀并随后合上书", "anchor": "I slammed the book closed", "line": 185},
+    {"who": "Dorian Crow", "did": "被 Master Council 从 Armory 调来守卫 Library", "anchor": "he’d been promoted to Sword Wielder at the Armory", "line": 143},
+    {"who": "Oriel", "did": "在 Library 询问 Thalia 的调查进展并要求分享信息", "anchor": "It would be useful if you shared any information you have with us", "line": 239},
+    {"who": "Thalia", "did": "决定在 masquerade ball 掩护下闯入 King's dungeons 并与被追捕的 Fallen 合作", "anchor": "I was going to have to break into the King’s dungeons", "line": 347}
+  ],
+  "relations": [
+    "Evren 与 Thalia 同住 Ignisian Stronghold、共度 Seven years（依据：“Evren and I had lived in the Ignisian Stronghold ever since our Investiture. Seven years”）",
+    "Thalia 与 Evren 是兄妹（依据：原文称 “my brother” 指 Evren）",
+    "Dorian Crow 曾多次从 Evren 的卧室 sneaking out（依据：I’d seen him sneaking out of Evren’s bedroom）",
+    "Oriel 自称 worth at least ten Fae 并与 Thalia 交谈调查（依据：I’m worth at least ten Fae）"
+  ],
+  "numbers": [
+    "Seven years",
+    "A week",
+    "two hundred",
+    "a dozen Scions",
+    "Only one every hour",
+    "couple of weeks",
+    "One True God",
+    "the one apparently in King Alto’s dungeons",
+    "at least ten Fae",
+    "just a few days ago",
+    "two days’ time",
+    "both of their eyes"
+  ]
+}

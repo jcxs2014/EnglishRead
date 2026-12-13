@@ -1,0 +1,32 @@
+{
+  "chapter": "ch14",
+  "source": "text/ch14_chapter_13_thalia.txt",
+  "facts": [
+    {"who": "Evren's locket", "did": "在梦中同 slumped bodies 一起 crash 到地板上", "anchor": "Evren’s locket crashes to the floor", "line": 13},
+    {"who": "Soren", "did": "lean against doorway 出现在 Thalia 房门口", "anchor": "Soren leaned against the doorway", "line": 47},
+    {"who": "Thalia", "did": "告诉 Soren 她在袭击当晚丢失了 necklace", "anchor": "I lost a necklace the night of the attack", "line": 110},
+    {"who": "Soren", "did": "将 Rowan Tree bark 做成木币并称其由 bark 而生可阻挡 bewitchments", "anchor": "The coin is born from its bark", "line": 375},
+    {"who": "Thalia", "did": "向 Soren 提议今晚 King Alto 的 masked ball 是闯 dungeon 的机会", "anchor": "King Alto is throwing a masked ball", "line": 242},
+    {"who": "Thalia", "did": "请 Soren 做她的 date 一同破宫寻找 demon", "anchor": "Actually, I’m asking you to be my date", "line": 272},
+    {"who": "Soren", "did": "把 braided black-leather cord bracelet 绕在 Thalia 手腕上作为临时武器", "anchor": "wrapped a strip of material around my wrist", "line": 351},
+    {"who": "Thalia", "did": "明确意识到朋友指的是 Tomin 且 Soren 想灭口", "anchor": "he meant Tomin", "line": 149}
+  ],
+  "relations": [
+    "Thalia 与 Evren 是兄妹，她在梦中追逐 Evren（依据：The shadows swallow my brother whole）",
+    "Soren 认出 Thalia 丢失的 locket 为 Rowan Tree bark（依据：Rowan Tree bark 及其意义）",
+    "Thalia 称 Tomin 为 friend 并保证他不会向 Alto 告密（依据：he meant Tomin 及 No，他知道 King wants that information a secret）",
+    "Soren 将 Rowan 木币 bracelet 借给 Thalia 并要求 tonight 后归还（依据：I want it back after tonight）"
+  ],
+  "numbers": [
+    "a few days",
+    "months",
+    "All three rulers",
+    "one of my own",
+    "mere hours later",
+    "Half of my curls",
+    "one for each kind of demon",
+    "the two corded ends",
+    "a single night",
+    "after tonight"
+  ]
+}

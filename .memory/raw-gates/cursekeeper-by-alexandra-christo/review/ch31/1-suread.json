@@ -1,0 +1,62 @@
+{
+  "chapter": "ch31",
+  "source": "text/ch31_chapter_30_thalia.txt",
+  "facts": [
+    {
+      "who": "Soren与Thalia",
+      "did": "在书房接吻抵住书架，书掉落二人不在乎",
+      "anchor": "mouth crashed against",
+      "line": 13
+    },
+    {
+      "who": "Soren",
+      "did": "扯下手套丢地，放下心防让Thalia完整读心",
+      "anchor": "ripping off his gloves",
+      "line": 67
+    },
+    {
+      "who": "Soren",
+      "did": "其恐惧如风声传入Thalia脑中",
+      "anchor": "fears drifted over to me",
+      "line": 97
+    },
+    {
+      "who": "Soren",
+      "did": "解释诅咒使无防备时触碰会镜像自身恐惧故常戴手套",
+      "anchor": "my own fears are mirrored",
+      "line": 136
+    },
+    {
+      "who": "Thalia",
+      "did": "承诺绝不爱上Soren，仅以身体欲望回应",
+      "anchor": "won’t fall in love",
+      "line": 193
+    },
+    {
+      "who": "Soren",
+      "did": "进入Thalia体内，二人同时释放",
+      "anchor": "buried himself inside me",
+      "line": 499
+    },
+    {
+      "who": "Soren",
+      "did": "誓言将来帮Thalia毁掉每个伤她的人",
+      "anchor": "destroy every last person",
+      "line": 622
+    },
+    {
+      "who": "Thalia",
+      "did": "决意事后取其诅咒书撕碎每一页",
+      "anchor": "tear every single page",
+      "line": 631
+    }
+  ],
+  "relations": [
+    "Soren-Feuer：Soren主动放下心防让Thalia读其恐惧与对她欲望，证信任与渴望同在（L67/L136/L148一带）",
+    "Thalia-Soren：Thalia以情欲回应但立誓不爱，关系定位为仅肉体（L193）"
+  ],
+  "numbers": [
+    "two months",
+    "Nearly three"
+  ]
+}

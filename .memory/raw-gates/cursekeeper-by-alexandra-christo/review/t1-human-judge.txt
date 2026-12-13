@@ -1,0 +1,314 @@
+== ch01 prologue.md
+9: - **一句话概括**：雨夜雾中，一名窥者在图书馆外街灯下偷听顶层笑声，认出守书人皆配刀，并盘算抢夺那本缝着自己生命线的书。
+10: - **情感弧线位置**：全书序幕、反派视角先行。读者先认识一个在雾雨里站着不动的偷窥者，再跟着他的算计一步步收紧。
+11: - **Tropes 兑现/反转**：兑现"神秘窥者开场"——先只给视线和欲望，不给姓名；反转在于顶层的欢笑不是不知危险，而是守书人故意放出的轻松假象。
+12: - **人物弧线**：窥者从"看"走到"算"再走到"杀"：先是听笑声、看红发女人，再掂量刀刃与自己的残存魅力，最后把世界化灰的念头扣在守书人头上。
+13: - **叙事手法**：第三人称限知贴着窥者走，感官顺序是先闻后见；用"守卫不是聚集"的一字之差点破欢笑的伪装，结尾单句成段收束。
+21: **为什么这样写**：先给遮挡再给听觉，读者的眼睛和窥者一起被雾挡住，只能先听。`clung`（紧贴不放）写雾像有重量地压在窗上，`like a giant cobweb`（像巨网）把图书馆先框成一张捕猎网，而里面的笑声和酒杯声偏偏从网里传出来——守卫和猎物在同一画面里，危险还没动手就已经成立。
+22: **读者视角提示**：记住这股烟味是从顶层飘下来的。后面他说守卫"Guarded"（守着）而不是"gathered"（聚着），靠的就是这层先听到的假轻松。
+28: **为什么这样写**：`damp window`（潮湿的窗）先把外面的雨气送进屋里，`letting the cool night air rush in`（让凉夜空气涌入）让密闭的顶层第一次和街上的他接通。女人`her back to him`（背对他）坐着说话，长发`swinging wildly`（wild地甩）——画面越松弛，笑声顺着`trailed`（拖尾飘下）落到`broken streetlight`（坏路灯）旁的他耳边时，反差越刺人：上面的人在笑，下面的人在记。
+29: **读者视角提示**：只看这三句，背对窗台的女人还只是个笑声来源。下一块他才把她和刀、和守卫放在一起读，轻松立刻变质。
+35: **为什么这样写**：前半句是热闹的看，后半句立刻转入算计，中间只用一个`and thought about`（并想着）接上。`thirsted for`（渴望得像渴水）把偷书写成生理需求，`threads of his life were sewn`（生命的丝线被缝进书里）把书和命绑死一处——他要的不是一本书，而是把自己的命从别人手里拿回来。女人仰头大笑的松弛，和他这句冷静的盘算并排放在同一句里，一边越亮另一边越暗。
+36: **读者视角提示**：到这里窥者的目的已经明牌：书即命。后面几段他掂量杀人与诱惑，只是在这本"缝命之书"面前选手段。
+42: **为什么这样写**：`remained`（还剩下）先把魅力写成存货：不是有没有，而是还剩多少。`naivety to be exploited`（可被利用的天真）把凡人定性成一群好哄的人，`bargain with the mortals`（和凡人交易）听着是谈判，其实是哄骗的委婉说法。紧接着他自问`It was possible, wasn’t it?`（可能吧，不是吗？），又补一句`To bring them over to him`（把他们拉到自己这边）——问句连着意图，诱惑路线在这里被他轻描淡写地放过；魅力已污是他随后单独一句的冷处理。
+43: **读者视角提示**：这一块是他最后一次考虑"好好说话"。魅力一节被他自己否掉，后面只剩杀戮一条路，看着顺其实是被逼的。
+
+== ch05 chapter 4 soren.md
+9: - **一句话概括**：败给凡人的 Soren 负伤回到 Watermill，被 Astir 接住后当着一众 Fallen 的面剖胸取刃，最后承认自己并非第一次失败。
+10: - **情感弧线位置**：反派视角章。上一章守书人在图书馆里杀出血路，这一章把镜头扣到被刺伤的闯入者身上，从街头的耻辱一路收紧到巢穴里众目睽睽的取刃与失败。
+11: - **Tropes 兑现/反转**：兑现“反派负伤归巢”的狼狈开场——先给血和铁，不给威风；反转在于他以为自己是来偷书的主谋，被人当梯子踩了一脚：屠杀来得太准，还顺手把他当成了诱饵。
+12: - **人物弧线**：Soren 从街上流血的失势者，走到门口被接住的伤患，再到当众挨刀也不喊疼的领袖，最后在众人等着问的那句没问出口的话里认输。
+13: - **叙事手法**：第一人称贴身跟拍：血的黑、铁的毒、雨洗掉的血迹，感官先行；用众 Fallen 围观的静默把失败压到最后一句短的认输上。
+21: **为什么这样写**：`bested`（被击败）先把结果说死，接着`bleeding on the streets for all to see`（在街上流血、给所有人看）才把真正的刺痛推出来——伤不疼，疼的是被看见。一句话分两个台阶：输可以认，丢人不能认。紧接着他按住胸口，`The blood was a thick, dark black`（血是浓稠的黑）把羞耻落到颜色上：凡人的血该是红的，他的血黑得不像人。`the iron making quick work of trying to kill me`（铁正忙着杀他）说明伤口不是钝刀，是带毒在推进的铁——开场就把这位领袖钉在耻辱位上，后面他咬着舌头当众挨刀也不喊疼，靠的就是这条体面线。
+22: **读者视角提示**：注意这里的恼怒对象不是伤口本身，而是“for all to see”。他越在乎体面，后面死咬住不叫才越能读出那股硬撑。
+28: **为什么这样写**：`attempts to vault back home`（试图 vault 回家）先给一个本该瞬间的退路，结果`were met with silence`（只换来沉默）——退路哑了。紧接着`As the wound took hold, my magic only wilted further`（伤口发作，魔力只会更枯萎）把原因说清：不是走不动，是力气在漏。最后落到`I pictured the High King’s satisfied smile`（想象 High King 得意的笑）——受伤的当口他先想到的是谁在看、谁会乐。这位 High King 与他的确切关系本章未明示，本章只到“爱看他受苦”为止，别往上加。
+29: **读者视角提示**：读这一块时先记住退路是哑的。他不是不想瞬间回去，是回不去——后面只能一步步走回 Watermill，靠的不是魔法，是脚。
+35: **为什么这样写**：`expected the Library to be guarded`（以为只是有人守着）先给一个低估，`but I hadn’t expected it to be a massacre`（没想到已成屠杀）直接翻盘。`Scions scattered like bloody little diamonds`（Scions 像血淋淋的小钻石一样散落）把尸体写成闪亮的碎片——反派看屠杀现场的第一眼不是悲悯，是估价。`their screams slick on the air`（惨叫滑腻地挂在空中）把声音写成了触感，现场的血腥连空气都黏了。
+36: **读者视角提示**：先把“他到之前就杀完了”钉住。这一块还没说谁干的，只说时间点卡得太准——下一拍他判断自己被当了诱饵，靠的就是这个时间差。
+42: **为什么这样写**：`used me as a distraction`（把我当诱饵用）一句就把他从主谋降成道具——他流血在街上当幌子，别人趁机下手。`a damn traitor in my ranks`（队伍里有个该死的叛徒）紧跟着定性：能算到他的时间点、能把他当梯子踩的，只能是内部的人。`piggyback off my plan`（蹭着我的计划）这词写得最狠：对方不是另起炉灶，是搭他的车，还`fuck the whole thing up`（把整件事搞砸）。叛徒身份本章未明示，别把后面 Astir 的出现直接读成嫌疑。
+43: **读者视角提示**：注意“叛徒”在本章没有落点——他只断定队伍里有人，本章未点名是谁，时间点准与否由他自己推断。把这句读成他的判断，不要读成已查明的事实。
+49: **为什么这样写**：`built on rivers and canals`（建在河流运河上）先把城的地基交给水，`its nine sprawling districts`（九个 sprawling 城区）紧跟着把版图铺开，水道`meandered in and out`（蜿蜒穿行）在 taverns 和小巷之间钻——这座城是被水切开的。接着`under King Alto’s rule`（归 King Alto 统治）与`of the three mortal kingdoms, it was the most grand`（三 mortal 王国里最宏伟）把管辖和排序钉死，最后`A strange halfling, gold-rimmed and as shiny as a mir
+50: **读者视角提示**：地貌块读两件事实：九个城区归 King Alto、Delfs 是三 mortal 王国里最宏伟的。后面讲 Chaos District 时，不要把“最宏伟”和“最混乱”对起来读——这两句是分开的，本章把宏伟给了城，把混乱给了区。
+56: **为什么这样写**：`Not just stabbed, but nearly gutted`（不只是刺，是差点开膛）先把伤势往上抬一格，再用`snapped a piece of the blade off inside of me`（把一片刀刃折断留在我体内）点破麻烦的根源：断刃卡在肉里，才需要后面剖胸去取。`cackling wildly`（狂笑着）连到那双`forest eyes alight as embers`（林子般的眼睛亮得像余烬）上——重伤之下他记得的不是疼，是对方下手时那副兴奋样子。最后一句`her poison was in me, drifting through my blood`（她的毒在我体内流窜）把伤口从刃变成毒，疼的形状从此带毒。
+57: **读者视角提示**：这一块只负责交代刃和毒的去向：断片留在体内、毒在血里。后面剖胸取刃、众人围观，都是为这一片刃和这股毒服务的。别把这里的 Scion 和开场街上的 mortal 直接等同——本章在这里用的是 Scion 这个称呼。
+63: **为什么这样写**：`bit down on my tongue`（咬住舌头）先把疼憋在自己身体里，接着`I couldn’t let them see me falter`（不能让他们看见我动摇）把理由说清：这刀不是治伤给他一个人的，是当着一众 Fallen 演的。后面`tore apart skin, pushed aside bone, digging his way into my flesh to cleave out the shard`（撕开皮、推开骨头、挖进肉里 cleave 出 shard）把动作写到最狠的一格——皮、骨、肉、刃，一层层进去，他一层层忍住，忍住本身就是给围观者看的。
+64: **读者视角提示**：这一块没有写认输，只写忍住。读的时候注意视角：咬舌头是他的选择，不是医生的要求——取刃可以疼，露怯不行。这条体面线从开场“被看见”一路收紧到这里。
+70: **为什么这样写**：先用`not the right question, nor the true question`（不是对的问题，也不是真问题）把 Astir 那句“What the fuck happened?”降级成过场——众人都知道他真正想问什么。真问题以`Where is it?`（东西在哪？）的形式出现，被写成`the whispered thoughts of the Fallen`（Fallen 们心里的低语），不是谁开口，是满屋子的沉默在问。接着`The book. The curse.`（那本书。那道诅咒。）两个片段各自成句，把“东西”拆成书和诅咒，最后`The one thing that would help free them all from this fat
+71: **读者视角提示**：这一块是全章的落点。前面众人的等待本章未写成问题、只写成沉默的围观，这里由叙述者把那句没出口的问题说出来，再以认输收束——别往下添那件东西的名字，原文只说到 book / curse。
+
+== ch10 chapter 9 thalia.md
+9: - **一句话概括**：Thalia 回到 Forge 训练场，回忆自己十岁起为摆脱母亲的耻名拼命训练、与天性松弛的 Evren 结为“另一半”却并不相同；Minva 告知 Firely 的 Queen Toula 与 Tepstone 的 King Marx 将调派 Scions 补 Library 空缺并把 Juniors 磨成战士，随后以夸奖转盘问，掌掴并警告欺瞒的后果是印记被烧、能力被抹；Thalia 坚称要找回诅咒并追查入侵者，傍晚在 Moon’s Sanctum 试图以放纵遗忘愤怒未果，雨中走到 Soren 的 Watermill 附近，抬起下巴说知道要去哪里。Evren 去向本章未明示：Minva 以过去式谈他（第130、136行）、Thalia 记恨那个 was（第133行）
+10: - **情感弧线位置**：从走进 Forge 时的童年回潮起步，经母亲耻名与兄妹差异的旧伤，转入训练场残酷示范与书房盘问的高压对峙；掌掴后转为命运是否被抹除的恐慌，再以 King’s District 的铭牌追问、Moon’s Sanctum 的放纵与雨夜重逢收束，愤怒未被消解，而是转化为下一步行动。
+11: - **Tropes 兑现/反转**：兑现严格导师型——Minva 先以 bright student 式夸奖拉近距离，再突然翻脸盘问并掌掴；反转在于最怕被指认为叛徒之女的 Thalia 恰恰在隐瞒与 Fallen 结盟的事实，她以追查诅咒来自证忠诚；训练场的塑形与密封语言把保护者的培养反转成把人做成物件的意象。
+12: - **人物弧线**：Thalia 从自我证明型学员的回忆，到被盘问时守口如瓶，再到雨夜主动向 Soren 表明知道目的地，主动性从守成转为出击；Minva 从夸奖者转为审问者与掌掴者，最后以叹息与转述 Tomin 的话收回部分信任；Evren 全章以回忆与缺席在场，生死未明示。
+13: - **叙事手法**：第一人称内心独白与场景描写交替：Forge 建筑意象、受伤学员的静默、书房茶与掌掴的身体感、King’s District 铭牌追问、雨中湿衣与 Soren 干衣的对照；多处用对 was 一词的在意把语言细节变成关系裂缝的证据。
+19: **为什么这样写**：建筑先被写成士兵再写成身体部位，童年记忆与军事规训在同一意象里重合；钟声按时响起把时间纪律提前摆在读者面前，平台高于王国也预示这里的一切都在注视之下。
+20: **读者视角提示**：先把 Forge 听成童年本身的形状，再看后面的训练与掌掴：读者不要把建筑描写当背景，它在定性整章的压迫来源。
+25: **为什么这样写**：三句依次写来历、成绩与习惯动作，escape the shame 把努力动机点明为洗刷母亲的罪名；第一个举手的动作把好胜写成条件反射，而不是泛泛的聪明。
+26: **读者视角提示**：读到母亲时先记住耻辱一词，后面 Minva 质疑她时，读者会明白这不是普通挨训，而是旧羞的回潮。
+31: **为什么这样写**：三句把两个女人与兄妹关系并排放在同一段：Lilia 的死亡是 Evren 松弛的来历，Anika 的罪名是 Thalia 拼命的来历；一句转折把亲密与差异同时钉住。
+32: **读者视角提示**：把 Lilia 与 Anika 当作两人的出生注脚来读：一个带来不必拼命的许可，一个带来必须证明自己的债。
+37: **为什么这样写**：plug the holes 把人员调派写成补洞工程，空缺不再是抽象损失；先降预期再用 vulnerable 的防御理由抬高紧迫感，调派因此更像止血而非升级。
+38: **读者视角提示**：把补洞听出管理层的焦虑：人手先到位，能力后补；这解释了为何后面的盘问段讲的是信任与忠诚，而不只是任务进度。
+43: **为什么这样写**：Shaped and polished 先写成器物加工，信封再把人写成可封存的物件，brand 把血统变成封口印；最后一问把没有教导的恐惧留在句子里，不给答案。
+44: **读者视角提示**：读到信封时停一下：这里的危险不是打骂，而是把人做成标准件；后面 Thalia 担心被抹掉的，恰恰是这种标准件之外的自我。
+49: **为什么这样写**：三句把亲情、职责与身份叠在同一段：想要拿回诅咒的语气像谈失物，碎片的说法又把书页写成身体的一部分；想要哥哥与想要诅咒并列，说明两者在她心里同等真实。
+50: **读者视角提示**：这里的家不是房子而是书堆；记住这层关系，后面任何威胁到 Library 的话，都会被 Thalia 听成对她本人的威胁。
+55: **为什么这样写**：先把欺骗定性为危险，再用你知道后果的说法把后果推给对方自己补全；三字短答把漫长威胁压缩成一句事实，语气越平越显出这不是比喻。
+56: **读者视角提示**：注意回答没有辩解，只报出了结果；把 burn 听成制度程序，而不是情绪狠话，下一块的印记解释会把这句短答展开。
+61: **为什么这样写**：三句从惩罚动作走到力量来源再落回执行者，钥匙的说法把印记写成开关；随之被抹去的表述让烧掉不只是皮肤受伤，而是能力存档被删除。
+62: **读者视角提示**：把这段与上一块的短答对着读：上一块只给出 burn 的结果，这一块给出具体含义——失去的不是伤疤，而是整个 Scion 身份的工具箱。
+67: **为什么这样写**：三句从推测对方对伤痕的熟悉，推到他成为 Fallen 之前必有上级，再推到忠诚的代价；像 Minva 那样的说法把两个世界的人物并置，让纪律与战场服从在同一根逻辑线上相遇。
+68: **读者视角提示**：这段是她的推测，不是对方的自述；读时把想象与一定听成不确定标记，她在用 Minva 理解 Soren，也在用 Soren 反照自己。
+
+== ch15 chapter 14 thalia.md
+9: - **一句话概括**：Thalia 与 Soren 步行前往宫殿，夜风刺骨、她露出很多皮肤；她说自己始终知道归属在 Library，在那里被书包围、无须证明什么；Soren 说明只有 Fae 王室有翅膀、且只有宫廷与最信任的亲信圈能看见，她叹气说飞不到宫殿；她承认自己渴望像 Evren 那样与人连结却做不到，Evren 是她唯一在乎、唯一真正交谈过的人；最后她挽住 Soren 的手臂，两人一起走进宫殿大门。Evren 去向本章未明示，推断依据是本章只把他写成她唯一在乎的人，没有一句说明他的生死。
+10: - **情感弧线位置**：从步行路上的刺骨夜风与暴露皮肤的别扭起步，转入谈起 Library 时被书包围的安稳；谈王室翅膀规则时被叹气与玩笑带回同行关系，再沉入渴望连结却做不到的自省，最终在挽臂进门处收束。
+11: - **Tropes 兑现/反转**：兑现同行入场型：她挽住 Soren 的手臂一起进门；反转在于飞行的设想被一句只有王室有翅膀当场关闭，两人只能步行抵达，超自然交通的便利感被规则收回。
+12: - **人物弧线**：Thalia 从步行中的寒意与别扭，到言明 Library 是家，再到承认渴望连结却做不到，自我说明层层落定；Soren 从回答翅膀问题到伸出手臂，稳定的同行者位置在最后一块落在挽臂动作上。
+13: - **叙事手法**：对话与心理自省交替推进，步行中的问答负责交代设定，自省段负责交代兄妹差异；结尾把准备二字落到挽住手臂的身体动作上，再用大门拉开的共同步伐收束。
+19: **为什么这样写**：距离先说得很近，紧接着用刺骨夜风与暴露皮肤把近路写成长；手套爬到肘部说明她已经做了遮挡，却仍挡不住冷，寒意因此有了身体刻度。
+20: **读者视角提示**：先把这段近路读成不舒服的步行：她不是盛装从容到场的人，身体的别扭会一路带着她走到宫殿门口。
+25: **为什么这样写**：前半句先承认在世上无处安放，后半句立刻把 Library 钉成确定的归属；无须证明与 surrounded by books 并置，把安全感写成被书围住的状态，最后一句把归属收进身体里。
+26: **读者视角提示**：把这段听成她全章最直白的一次自我说明：后面谈到与人连结时，读者会听出这份家先于社交被她放在前面。
+31: **为什么这样写**：规则先被说完整——谁有、谁能看、靠什么维系；她的叹气把规则立刻翻译成今晚的后果，再用 Oriel 开一句玩笑，把设定落回同行关系上。
+32: **读者视角提示**：把这段听成交通方案的关闭：飞行的设想被规则否掉，接下来两人只能一步步走到宫殿。
+37: **为什么这样写**：渴望与做不到同框出现，先把短板说成意愿问题；长项一词把差异归到能力范围，而非道德高低；唯一在乎与唯一交谈连着落下，把她的社交圈收窄到兄妹二人。
+38: **读者视角提示**：把这段听成她给自己立的边界：后面她与 Soren 一起进门时，读者会记得这份边界此刻还没有被写成朋友关系。
+43: **为什么这样写**：提问先行，动作随后，用挽住手臂的动作把准备二字落到身体上；大门拉开与一起走进并置，把两人的同行关系收束成一个共同的入门动作。
+44: **读者视角提示**：把这句收束听成正式入场：步行的寒意、Library 的归属与翅膀的规则都已说完，接下来才是宫殿内部的场面。
+
+== ch20 chapter 19 thalia.md
+7: - **一句话概括**：Thalia 在治疗时被 Kalis 按压肋骨至 flinched，指尖泛起 halo of light，随后黑色瘀伤消失、深呼吸几乎不疼；Oriel 代 brother 来接她，Kalis 当场 froze 又怒红；办公室里 Soren 以 arrangement 次序回应 Astir 关于 curses 的坚持，定下先解决 Library 与 Malev 再谈各自诅咒的次序，又被 Astir 以族人 withering 争 priority（原文 “The priority should be our curses”）；送行路上 Astir 因 Rowan Tree bracelet 警告并与她以 word 握手结盟，Soren 以 “just until we 
+8: - **情感弧线位置**：从被按压肋骨至 flinched 的疼，到瘀伤消失的释然，再经 Kalis 与 Oriel 的怒火对顶、办公室里诅咒优先之争的紧绷，收在 Astir 握手的不情愿和解与 Soren softly 关门的温柔上，结尾是累到不脱衣直接入睡。
+9: - **Tropes 兑现/反转**：兑现敌人变盟友的握手戏——Astir 从因 bracelet 质问转为握手收下 word，落点 “Hunter to hunter”；反转在于 Soren 藏印于手套与 Astir 露印当 badge 并置，同一烙印两种姿势。Evren 去向本章未明示，推断依据为仅有缺席表述，没有其生死结论。
+10: - **人物弧线**：Thalia 从被按压肋骨至 flinched，到在办公室被问哪三项诅咒时以地图与 codes 被盗作答，再到伸手与 Astir 立约；Soren 从 calmly 打断并坚持 arrangement 次序，转为借出 bracelet（只借到查出 traitor 为止），她最终爬进 his bed 入睡。
+11: - **叙事手法**：身体感受分段：pressed/flinched → halo of light → bruise gone/barely a twinge，三步标治疗进度；办公室用 arrangement、priority、distraction 三个词把交易、排序、嫌疑逐个钉住；结尾以 “Sweet dreams, little Goddess” 对句、softly 关门与爬进 his bed 入睡收束。
+16: **为什么这样写**：前半用 eyed、spiked outward、cut off at the shoulder 把烙印从衣服里翻出来，badge of honor 把耻辱当场翻意；后半 As opposed to 起手对照，always covered 与 never on show 是绝对化措辞，再落到 beneath his gloves 的具体位置。
+17: **读者视角提示**：先认 brand 再认人，两兄弟处理记号的姿势正好相反——一个露成徽章、一个藏进手套；读者要把这组对照留到后面看 Soren 藏印的场面。
+21: **为什么这样写**：pressed 与 deepening 是持续加压，flinched 才是疼的落点；gritted teeth 把回答写成从牙缝里挤出；halo of light 与 channeled 通过把治疗写成发光的能量输送，疼与治在同一动作里并行。
+22: **读者视角提示**：先听 flinched 再听 halo：前半段还是疼，后半段才进光；读者要分清哪一句是受刑、哪一句是治疗已经开始。
+26: **为什么这样写**：was now gone 与 faded to nothing 两个消失句关账；lightly punched during a sparring session 把致命伤降格成日常训练伤，not thrown into a stone wall by a seven-foot wolf 再把原伤重量补回来，对比之下才显治疗之强。
+27: **读者视角提示**：把 sparring 听成轻描淡写：她自己拿训练场比这次逃亡，说明疼的原文已经被治疗改写；读者要同时记住石墙那一下有多重。
+31: **为什么这样写**：It made sense 先给解释开场，再用 could not only 与 but also 把抽与喂写成同一种能力的两面；It also meant 把能力解释顺手变成阵营判断，治疗手法直接指认了归属。
+32: **读者视角提示**：先认能力再认阵营：能喂能量不证明她是好人，只证明她在 Autumn 这边；读者要把手法和站队分开听。
+36: **为什么这样写**：strolling 与 froze 是松紧对照，fetch 的差事腔刚出口听者就僵住；blushing 的误读被 pure fury 纠正，情绪从暧昧改判为怒意，称呼也从名字升格为 High Spring Prince。
+37: **读者视角提示**：把 froze 听成旧账信号：Oriel 一进门治疗室的气氛就变了；读者要把脸红那一下听成愤怒，后面两人的针锋相对才有来历。
+41: **为什么这样写**：wanted it easy 先点动机，再用 offered protection 与 without it 两句把阳光写成唯一屏障；prowl 与 walk among us 逐步升级，最后一句 Without the sun 把结论钉死在街道归属上。
+42: **读者视角提示**：把 vulnerable 听成全城级的词：不是某人受伤，是整个 realm 没了屏障；读者要意识到今晚出门等于把街道让出去。
+46: **为什么这样写**：Shouldn’t you know which three 把责任推给她，再用 also stolen 对冲：图也丢了，codes 也没了，impossible 的措辞层层加码；问句与答句对顶，信息缺口被钉在 maps 没了这件事上。
+47: **读者视角提示**：把 maps 听成钥匙：没有图她什么都找不到，读者要记住缺口不在她懒，在于 Library 的索引被搬走了。
+51: **为什么这样写**：interrupted calmly 把抢话写成冷静控场；once we solve 与 too 两次延期搭桥，把私人诅咒挂到 Library 事件上；最后一句 live in this world now 把 Fallen 的命运从私事改写成共存问题。
+52: **读者视角提示**：把 arrangement 听成交易日期：她的 curse 不是白给，要等 Library 先结案；读者要分清谁在拖、谁在被要求等。
+56: **为什么这样写**：三方 allying 先把联盟名单摆全，再用 when I did 与 use me as a distraction 把时机知情者收窄到内部；army 与 opening the doors 两个角色分工，Fallen himself 是从分工推出来的结论句。
+57: **读者视角提示**：先听 distraction 再听推论：Soren 自己也被当饵，读者的注意力要从谁是内鬼转到谁最懂他的打法。
+61: **为什么这样写**：priority 一词先抢排序，再用 withering 与 can’t sustain 把地下宫的损耗量化成撑不久；desperation almost made me recoil 让听者身体先退，最后一句 who remained 把私人焦虑对齐成两个阵营相同的职责。
+62: **读者视角提示**：把 withering 听成倒计时：不是抽象难过，是人数在地下宫持续减少；读者要同时听见他要先救人、她要先守 Library 的排序冲突。
+66: **为什么这样写**：He nodded to the bracelet 把视线钉在手腕，问句从 spill 秘密转到 when did you get that，怀疑焦点立刻从人转到物证；matching one 的玩笑先把质问顶回去。
+67: **读者视角提示**：先盯 bracelet 再听台词：他问来历不问人，说明这件东西在他那里有固定主人；玩笑被挡回之后物证的追问还会继续。
+71: **为什么这样写**：didn’t seem to find that amusing 先把玩笑挡下，Ren shouldn’t have given it 把责任钉在赠予者身上；recognize it anywhere 与 precious 两句把借来的手环定性为不可外借的私物。
+72: **读者视角提示**：他认物比认人快：precious 这一句要听成占有欲不是夸奖，后面借环的期限之争从这句开始算。
+76: **为什么这样写**：held out my hand 把抽象承诺变成可见动作，offer of peace 与 hunts our kind 两词对顶：一个讲和、一个点名身份；dry laugh 先卸一点敌意再握手，落点 Hunter to hunter 把敌人身份改写成同行身份。
+77: **读者视角提示**：把 word 听成合同：她不是道歉，是把承诺 extend 给他；读者要听见猎手之间握手的别扭，这段信任本身就是交换来的。
+81: **为什么这样写**：until we find the traitor 把借期绑到查案进度；compromised 一词把手环从礼物改写成安全装备；她抢着说完 Loan 与 Temporary，两个短词把珍贵感当场贬回借用品。
+82: **读者视角提示**：把 Loan 听成她自己贴的标签：明明是 precious 她偏说借的，读者要听见她在用玩笑挡住收礼的重量。
+86: **为什么这样写**：good night 与 sweet dreams 对句收束，再用 softly 关门把告别写轻；didn’t even bother stripping off clothes 与 let sleep overtake 用两个放弃动作写累到极点，床是他的这一事实在最后半句才落定。
+87: **读者视角提示**：把 overtake 听成被动投降：她不是选择休息，是累得直接被睡眠接管；读者要记住这一章的最后一个位置是他的床。
+
+== ch25 chapter 24 thalia.md
+7: - **一句话概括**：Thalia 在 Oaisis 被 Kalis 陪护并记得不碰 Fae wine；Oriel 借同行申请面见 King Alto，却发现 Alto 已把 armies 送入 Tepstone 边境，并当场揭露红色 robe 下贴着铁甲的铁证；Oriel 最后说明 Lighteater 的真实目标是成为 Tírna 新 High King，人类世界只是 collateral。Evren 去向本章未明示：原文只有 Thalia 的 brother 指控句“我负责 whatever happened to my brother”与 Alto 的“I don’t care to know”，没有生死或下落结论，不作死活断言。
+8: - **情感弧线位置**：从 Kalis 门口出现时的“你不是我 expected 的那个人”起步，到她记得不碰 Fae wine 以清醒见人时的自控，再到她在自控辩解里把欲望推给 elixir 与 Kalis’s magic，最后在 Alto 揭开 robe 露出贴胸铁甲处收紧。松弛在前，紧绷在后。
+9: - **Tropes 兑现/反转**：导师即叛徒的旧指控被推翻重写：Thalia 原本认定 Minva 是 traitor，本章她对 Alto说出“You planned this”，并推断 Minva hadn’t betrayed the King，而是 following orders；Oriel 补充 Lighteater 的目标不是 kill Fae 而是 rule Fae，成为 Tírna 新 High King。Evren 去向本章未明示，brother 一句只停在指控层。
+10: - **人物弧线**：Thalia 从被 Kalis playful shove 后“你救了我的命”的感激，到不碰 wine 时强行自控只想盯住 Soren 的眼，再到当庭拔出 twin daggers 指控 Alto；Kalis 从 Healer 的 blood and mayhem 里借着当 guide 喘气，转为陪她歇脚、只说 keep you company 的陪护者；Oriel 从申请面见 Alto 的 Emissary，转为被铁甲逼退后说明 Lighteater 真正想要 Oberon 的位置。
+11: - **叙事手法**：开头用对话开场把陌生感推到最前——“You’re not who I expected”立刻建立错位；中段用不碰 wine 与 fireplace 边 licking sugar 的小动作把自控写实；再用红 robe 下的 iron armor 与金色水道把王宫的奢华翻成陷阱。
+17: **为什么这样写**：第一句就交代 Kalis was at my door，第二句立刻用 expected 与 exceeding expectations 把主角的错位预期点出来；pointed ears 与 sunlit hair 两个外观细节把 Kalis 的 Fae 身份写在动作里，tucked behind ears 的小动作比直接介绍更贴身。后面她用血腥词 blood and mayhem 说当 guide 是休息，对照开场的名字错位，读者先记住她是个 Healer 再听导览。
+18: **读者视角提示**：先把 expected 与 exceeding expectations 听成一组对句：她没猜中来人，Kalis 却把猜错变成自己的招牌；blood and mayhem 这一对词要先记住，Healer 的日常在这里被她说成需要喘气的事，后面 fireplace 边的松弛才有重量。
+22: **为什么这样写**：她先把 blood being mine 的玩笑顶出来，Kalis 接一句 The mayhem, too 把话头抢回去；playful shove 这个身体动作把两人关系写成不设防，tortured 一词被她用 Who among us hasn’t been tortured 的口吻说轻，后面 saved my life 又把感激补回来——玩笑与救命在同一段 dialogue 里并排。
+23: **读者视角提示**：先听 mayhem, too 这一记回球：Kalis 不让感激停在谢谢上，立刻用玩笑把气氛弹开；saved my life 请整句记住，后面她陪护歇脚的松弛都从这句感激长出来。
+27: **为什么这样写**：We…? 一句问号把 pronouns 的归属先掀开，Astir and I 立刻补上同住名单；Technically 与 main residence 对比 Palace of Harvest 把正式住所与实际落脚点分开，gaudy 一词写出 Ren 对那座宫殿的态度。后面 rickety spiral staircase 与 skipped down the last step 的下楼动作把这段对话的脚步感落住，We’re not used to being apart 一句把三人同住的状态钉住。
+28: **读者视角提示**：先把 We…? 听成追问 pronouns：谁算在这里的 we，要跟着 Kalis 的 Astir and I 走；main residence 与 keep bedrooms 的差别要分清，前者是名义上的 Palace of Harvest，后者是这条走廊的实际卧室。
+32: **为什么这样写**：她先用 sparring equipment 与 work out some of your aggression 把陪练提议摆出来，Thalia 用 jump at the chance 的否定句把提议压下去；sour your stamina 是 Kalis 对 tortured 后遗症的说法，That was one way of putting it 一句内心话把拒绝写轻。put your feet up 的新提议到此落定，休息代替陪练。
+33: **读者视角提示**：先把 put your feet up 的建议听清：Kalis 不催她练，只让她歇着；That was one way of putting it 要记住是 Thalia 的内心接话，后面两人在壁炉边歇脚的松弛都从陪着歇脚开始算。
+37: **为什么这样写**：suspicious eye 与 guide or my jailer 的对问先把陪护逼成看守的边界询问，raised her hands 的投降手势把紧张弹开；Ren just said to keep you company 的回答把意图钉回陪伴，spent days healing you back to health 又补一句她自己也想歇着，看守与陪护的差别在一问一答里落地。
+38: **读者视角提示**：把 guide or my jailer 这一问原样记住：她在问自己是被陪着还是被看着；keep you company 要连着 Ren just said 读，守在场的是 Kalis，她把陪护说成顺便歇脚，后面壁炉边的闲坐从这句开始算。
+42: **为什么这样写**：didn’t touch the wine 是这段的第一个动作，decanters 位置写在 dining room center 把拒绝写进场景；effects of Fae wine 与 right mind 两句把原因连着写出——她记得酒的后果，所以要清醒见人。look him in the eye 的对视要求把下一句骂话的底气钉住，Tell him that I didn’t want to touch him again anyway 的 anyway 把欲望否认拖到句尾。
+43: **读者视角提示**：先把 didn’t touch 听成主动拒绝：这不是不渴，是要清醒；right mind 要和 effects 连着读，后面她把欲望归给 elixir 与 Kalis’s magic 的内心辩解，都从这瓶没碰的 wine 开始。
+47: **为什么这样写**：她用 elixir and Kalis’s magic 把欲望的来源钉在药物与魔法上，settled back by the fire 与 licking the sugar from our fingers 的火边动作把这句决定写在日常里；hateful lie 一句把 Minva 的教学定性为欺骗，world being turned upside down 的 shock 给出崩塌的原因。最后一句否定 tousled hair 与 feverish way 把 Soren 的外貌从欲望清单里划掉，否认本身却把画面留了下来。
+48: **读者视角提示**：把 elixir and Kalis’s magic 听成她给自己找的归因：want 被她推给药与魔法，不推给 Soren 本人；licking sugar 的火边小动作先记牢，后面她见到 Soren 时的 crease in his brow 与 level voice，对照的就是这里的自我辩解。
+52: **为什么这样写**：Oriel 先开出 Only Alto’s word can convince 的唯一性条件，再用 Emissary of the Fae 身份把请求合法化；Demons are crawling all over Delfs 一句给出 Alto 需要帮助的由头，This was my condition 把见面写成交易而非求见。末句 Besides 把 Thalia 自己的愿望接进来，chance 一词把这次觐见定成她开口的机会。
+53: **读者视角提示**：把 innocence and Minva’s guilt 听成一对要提交的结论：Oriel 申请见 Alto 是为了给 Master Council 递这对结论；This was my condition 要记住是交易，后面 Alto 的 armies 与铁甲揭露都建立在他们以为能谈判的误判上。
+57: **为什么这样写**：nearly mauled to death 与 leaving Tepstone vulnerable 两句先把 Marx 的重伤与 Tepstone 的空位摆上桌，take charge until he recovers 把 Alto 的接管写成临时安排；not without protection 的双重否定把接管合理化，fluttered his hand dismissively 的手势把 Thalia 的来意直接扫成 nonsense——接管的理由与轻蔑的态度在同一句里完成。
+58: **读者视角提示**：把 take charge until he recovers 听成临时接管的说法：Alto 先给接管找了合法理由；vulnerable 与 not without protection 连起来读，后面 armies 已入边境的坦白会把 until he recovers 的临时性直接拆掉。
+62: **为什么这样写**：My armies are already within its borders 是这段的第一句坦白，already 一词把入境写成已完成事实；Firely couldn’t do it 排除另一王室接管的可能，safe haven 与 decimating 的对照把 Delfs 的安全与 Firely 的被毁并置。ready to crumble 的判断把 Toula 的处境钉成无力自保，接管的合理性在这里被 Alto 说满。
+63: **读者视角提示**：先把 already 听重：armies 不是将要去，是已经在 Tepstone 边境里；safe haven 与 decimating 的对照要分开记，前者是 Alto 对 Delfs 的自我描述，后者是他对 Firely 的灾情通报，两句的性质不同。
+67: **为什么这样写**：You planned this 一句先把指控钉在 Alto 身上，后面 Minva hadn’t betrayed 的内心修正立刻改写前章的 traitor 结论；following orders 四个词把 Minva 的行为归因改成执行命令，seizing the opportunity 的 seize 动作把 Alto 的接管写成主动抓住战机。末句 wasn’t worried about Alto learning 回扣 Minva 当时的坦然，推断链在这里闭合。
+68: **读者视角提示**：把 following orders 听成改判的关键：Minva 不是叛徒，是执行者，这句推断只来自 Thalia 的内心推理，原文是 I could see that now 的观察句，不是全知通报；seizing the opportunity 要连着 demon attacks 读，战机在这里不是天灾，是被利用的入口。
+72: **为什么这样写**：let those demons loose 与 take out the other royals 两句先把放魔铲除王室的动作写实，unshakable King 的 look like 对照把 Alto 的人设写成表演；creating a fucking dictatorship 与 forcing people to stay inside their homes 把管制推进 homes 的逻辑钉住，a threat that doesn’t even exist 一句把管制借口点破。
+73: **读者视角提示**：先把 let those demons loose 的主语听清：Thalia 指控放魔者是 Alto，这是她的当面指控不是法庭认定；doesn’t even exist 要连着 forcing people 读，管制在这里建立在一个不存在的威胁上。
+77: **为什么这样写**：let the demons into the Library 与 kill everyone 两句把指控从放魔收束到 Library 一处，对象从王室收窄到 Minva 与在场者；whatever happened to my brother 只落成追责，没有给出下落结论。smile was slow 与 gripped my daggers 的对置把冷嘲与杀意并排，下一句追问才有火药味。
+78: **读者视角提示**：把 whatever happened to my brother 听成指控的落点而不是事实通报：这是 Thalia 当面对 Alto 的追责句，本章只到这句为止，Evren 去向本章未明示，不要把这句读成他的生死或下落结论。
+82: **为什么这样写**：didn’t look scared 先把 Alto 的镇定留住，threw aside the red robe 的动作把遮挡掀开，Beneath it 一词直接引到贴胸的 glimmering wall of armor；Iron 独立成句把材质钉死，Oriel hissed 的身体反应紧跟着落下。后面 snapped a finger 后 waters turned from gold to silver，flecks became laden with iron 把王宫水景写成武器，Curse magics 一句由 Oriel 说出定性。
+83: **读者视角提示**：先听 Iron 独立成句的顿点：红 robe 下贴着铁甲，象征王权的金色水道在这里翻成银色带铁；turned from gold to silver 要连着 curse magics 读，Oriel 被逼退的物理原因只写到这里，不越过这句替他补打斗结果。
+90: **为什么这样写**：Your world is collateral 一句先把人类世界的定位写成代价，pure anger in his eyes 的神情描写把这句的重量压在 Oriel 身上；finish what Ren and Astir started 把 Lighteater 的目标接到两人历史，new High King of Tírna 给目标定名。后面 planning to kill the Fae 与 planning to rule us 的对照把杀戮计划翻成统治计划，instead of Oberon’s 一词点明要替换的对象。
+92: **读者视角提示**：先把 rule us 不是 kill Fae 这一翻转听清：Lighteater 要的不是灭 Fae，是接管 Fae；collateral 要和 new High King 连着读，人类世界在这里只是达成统治的代价，后面 Oberon 是否会被引出王都的局都从这一句开始。
+
+== ch30 chapter 29 thalia.md
+7: - **一句话概括**：Thalia、Soren 与 Astir 在 Palace of Frost 深处的 dungeons 里审讯被紫色 wolfsbane 花瓣圈困住的 Sanguis：它已经三天只会尖叫，Thalia 吹一片花瓣到它脸上逼它退开，它咒 death 并骂 pitiful coward，Astir 警告它注意说话对象后进圈，把亮紫液体注射进它的左眼；它的脸开始 morph，sandy hair 与 darkening 的 skin 出现，她 whisper 出 Evren 的名字，Soren 当即拽她离开并说 that was not your brother；她承认只是想看 Evren 一眼、他被掳已 months、没有他时 felt so alone。Soren 随后
+8: - **情感弧线位置**：从审讯只能换来尖叫的僵局起，到吹瓣、咒骂与注射步步加压，再到 morph 时她的 winced 与 whisper、被拽离现场后的失控；床边自述 months 与 alone 把想念摊开，curse 公开与 cannot fall in love 把亲密推回承诺的边界，最后以三番承诺攻破 resolve、thread 断裂的吻收住。
+9: - **Tropes 兑现/反转**：审讯的刑讯没有换来供词，反被 Sanguis 用 face morph 与身后的声音反将一军；Soren 的拽离与 was not your brother 把守护写成对她 hope 的否认；curse 的公开没有终结这段关系，反而以两人都不 fall in love 的承诺换来吻。Evren 的面孔只在 mimic 层面出现，他本人下落本章未明示。
+10: - **人物弧线**：Thalia 从吹 petal 主动试探，到 winced、whisper Evren、被拽走时仍 look with such hope，再到自述 months 与 alone；Soren 从点头准许注射，到 flared eyes 否认那是她 brother，再到说出 curse 与 I cannot fall in love with you；Astir 从擦 knuckles 上的血、警告 how you speak to my brother，到 without hesitation 进圈注射。
+11: - **叙事手法**：Thalia 第一人称视角；审讯段以短对白往返与身体细节推进（recoiled、bristled、winced、flinched），morph 与声音段把威胁写进面孔变化与 echo；后段用 curse 的正文句与反复出现的 won't fall in love with you 收束到吻。
+17: **为什么这样写**：开头先给时间与结果，审讯的僵局不用解释就站住。 wolfsbane 圈把囚禁写成毒与 barrier，creature 一靠近就 recoiled，边界感先立住，本场后面的动作都从这个圈出发。
+18: **读者视角提示**：先把 three days 听成这场审讯已经耗了三天，耐心快到头。本块只写僵局与牢笼：三天只换来尖叫，花瓣圈让它连靠近 barrier 都做不到。
+22: **为什么这样写**：plucking 与 not breaking the circle 两处把动作写细，取瓣的她没有破坏圈的完整，吹瓣的她立刻把毒送到对面脸上。Sanguis 的 jumped backward 是身体先退，嘴上的狠话随后跟上，怕与狠落在同一拍里。
+23: **读者视角提示**：先把花瓣沾脸后的反应看谁先动：退开的动作比骂人的话更诚实。它的狠话拿 Lighteater 当靠山，本块没有写 Lighteater 真的出现。
+27: **为什么这样写**：bristled 先把它的受刺写在身体上，death awaits 与 pitiful coward 把狠话升级到咒死与羞辱。Astir 的 pushed violently away 把回应写成离开墙体压近，它退到 circle 边缘为止。最后一句 cautioned 把警告收成护短的划线，火力对准说话的对象。
+28: **读者视角提示**：先把 my brother 听成 Astir 当场划下的线：被警告的是说话的对象。本块只写它退到圈边停住，没有写它开口求饶或交代什么。
+32: **为什么这样写**：glanced 与 nodded 两个小动作先把许可写完，without hesitation 把进圈写成不犹豫的一步。needle plunged 与 injecting the bright-purple liquid inside 把刑讯写成眼部的具体操作，Pure wolfsbane 单独成句把毒性钉死。
+33: **读者视角提示**：先把顺序听清：点头在前，进圈在后，注射在最后。本块只写这一针的落点与液体颜色，没有写它因此开口交代什么。
+37: **为什么这样写**：winced 是她的身体先于判断的反应，snapped in my direction 把它的注意写成猛转。morph 与 slipping into something new 把变化写成进行时，boy 的样子正在滑走；Sandy hair、skin darkening、Blue eyes slipped to brown 与 pleading 落细节，变化写到全身都在变。
+38: **读者视角提示**：先看变化发生在哪张脸上：young boy 的样子在她眼前 morph 成别样。本块没有给出这张脸是谁的结论，只写外貌细节逐项变样。
+42: **为什么这样写**：snatched 与 yanked 两个动词把拖离写得很急，called out 与 Help me 给出声音的求助内容。echoed after us 把声音留在身后，人被拖走，声音还在追。
+43: **读者视角提示**：引语用 my brother 与 Evren's voice 写这道声音，那是她听见时的记法。本块只写拖离的动作与身后的声音，声音的主人是谁，引语在此没有定性。
+48: **为什么这样写**：flared 把他的怒写在眼睛上，pointing at nothing 把手指的落点写空，他指的 door 已经封住现场。was not your brother 是当场给出的判断，hope 一词被他拿来反问，把她的眼神写成追问的靶心，本块停在反问这里。
+49: **读者视角提示**：先分清两句话的性质：was not your brother 是 Soren 给出的判断，look with such hope 是他对她眼神的追问。本块没有写那张脸的真正主人是谁，只写否认与追问僵在原地。
+53: **为什么这样写**：set it free 先把指控挡回去，voice breaking 把挡回去的底气写虚。wearing Evren's face 把她怕的东西点名，怕的不是放走它，是它穿着那张脸。just wanted to see him 把要求收小到看一眼，months since Evren was taken 把想念坐实成时间。
+54: **读者视角提示**：先把 just wanted to see him 听清：她要的是看一眼，不是放它走。本块只写她自述的理由与 months 的时间，没有写 Evren 的下落。
+58: **为什么这样写**：Every good memory 与 Every moment 的重复把 brother 写成她全部好日子的来源，felt so alone without him 把陪伴的缺口说到最直。flinched at that last part 是他身体先动，嘴上仍只说 I know。最后一句 ripped away 把他的失去与她的失去并排，Lianna 是他那一份。
+59: **读者视角提示**：先把 alone 听成她当场说出口的话，flinched 是他听见之后的身体反应。本块没有写他如何安慰，只写 I know 与那句并排的失去。
+63: **为什么这样写**：waged war because of my love 先把 curse 的前因摆出，爱招来的报复是这场封口的来由。never able to feel like that again 把惩罚写成感受的封口。never love or be loved 是 curse 的正文，each word a bite 把说出这句话的痛写在节奏上，Not without the other person dying 把代价补到对方的死。
+64: **读者视角提示**：先把 curse 听成两半：never love 是他不能爱，never be loved 是他不会被爱，dying 是两半共同的代价。本块只写他说出口的规则，没有写他对她的心意如何。
+68: **为什么这样写**：cannot fall in love with you 把拒绝写明到名字，beneath that fire 与 resolve 把平静的外表拆开，pain 与 fear 并列出现。would've done anything to quell it 是她这边的回应，想压下他的痛，她的办法是接下那句 So, don't。
+69: **读者视角提示**：先把 So, don't 听成她的接话：把他的 cannot 接成两人都不 fall 的约定。本块只写她说出这句，没有写他是否接受。
+73: **为什么这样写**：won't fall in love with you 重复出现，承诺说到第三遍才起作用。Kiss me 只在心里，I swear it 说出口，默念与出口的顺序把她的意图写在明处。broke through the resolve、tightened、snapped 三个动词连排，thread 的收紧到断裂与吻落在同一句里完成。
+74: **读者视角提示**：先把 Then you win 听成认输句：他是被她的话攻破才吻的。本块只写到他吻了她为止，吻之后没有再写两人如何算账。
+
+== ch35 chapter 34 thalia.md
+7: - **一句话概括**：Thalia 视角：她回想 Ignis 战中 Astir 的箭 inexplicably missed、被 flung away 直到 creature 已死才回来；Oriel 盯着 Kalis 问她是否参与此事，Kalis 自称一直是 Autumn Court，Oriel 要她 Change your court；Evren 一句 sorry 把她带进 Library 的 memory，demons 在里面 crashing、Spiritus 进食、Sanguis 舔血，Astir 掐住她的脖子把她 lifted 离地，Evren 抓住他的手臂喊 Not her 并提醒 You swore；回到墓室对峙后她指 Astir glamoured 并 fed on 她、还
+8: - **情感弧线位置**：以回想旧战的箭 inexplicably missed 开场，情绪从被 Did I 拆穿的错愕转入 Oriel 与 Kalis 对质时站位分明的心疼，再被 Library memory 里掐脖与 Evren 拉臂的 whimper 推到窒息感顶峰；回到墓室后她以 glamoured 与 fed on 两句指控顶回去，Evren 一句 I’m awake 把她的不忍推到最沉处，随后 shadows 如 wild dogs 的扑击把紧张推满整间屋子，最后收在 dagger 落下的骤然静默里。
+9: - **Tropes 兑现/反转**：读者预期的 Astir 帮忙杀 Ignis 没有兑现，原文只给她回想的箭 inexplicably missed 与被 flung away，直到 creature 已死才回来；Evren 的 I’m awake 也没有兑现为清醒脱困，而是紧接着被 dagger 刺入 ribs 收尾，Did I 的反问把 prior help 的说法当场拆掉。
+10: - **人物弧线**：Thalia 从回想旧战、被带入 memory 的人，转为指明 Astir glamoured 并 fed on 她、拒绝以旁观屠杀换取 peace 的人；Evren 从抓住 Astir 手臂喊 Not her 的人，转为持 locket 自辩 I’m awake、最后被刺的人；Oriel 从盯着 Kalis 问话的人，转为要她 Change your court 并斥 Astir 已 mad 的人；Soren 从 eyes flared 旁观反应，转为拦住 shadows 又说出 wanted curses destroyed, not the world 立界的人。
+11: - **叙事手法**：第一人称体内叙述用 flashback 把 Library 段整体插入当下墓室对峙，memory 以 blood 气味与 bones 里的 reverberation 切入、以掐脖的窒息感停在拉臂喊话处；对峙段靠短回合对话推进，Thalia 的推断句与原文实证句分开收束，结尾单句落到 dagger puncture。
+17: **为什么这样写**：recalling the battle 把视角从当下切回旧战，inexplicably missed 一词先把箭的失准写成无从解释；flung him away 与 out of sight 两连动把他的缺席写成可核的动作链，until the creature was already dead 收在时间点上，不给帮忙留下空位。
+18: **读者视角提示**：先把 already dead 听成时间分界：这块只写她回忆中的箭与归队时点，没有写 Astir 当时心里想的是什么，那部分不在本块的观察范围内。
+22: **为什么这样写**：Tell me you didn’t 的恳求句先行，把质问压成请求；I am Autumn Court 与 have always been Autumn Court 两句并排，一句是当下站位，一句是回溯定性。would not look at him directly 与 have always been 同段对照，把回答的硬与眼神的躲放在同一画面里，Change your court 收在换 court 的命令上。
+23: **读者视角提示**：听身份句再看动作：I am Autumn Court 是语言层面的立场，would not look at him directly 是身体层面的回避，两者在同一段同时出现，不要只取其中一句就给她定性。
+27: **为什么这样写**：crashing 与 tearing 两个连续动词把闯入写成破坏现场，cackling 再补上声音；后两句各用一个现在分词 feeding 与 lapping 并列，把两种 demon 的进食写成同场动作，不写先后次序。
+28: **读者视角提示**：这块只写 Library 内的三方动作，Astir 与 Evren 在下一段才出场，不要在本块提前替他们补站位。
+32: **为什么这样写**：In a blink 先压缩时间，fingers around my throat 紧接着给出接触点；like I weigh nothing 与 Like I mean nothing 两句并列，重量与意义被同等抹平。NO 一字喊出后紧跟 grabs his arm 的动作，语言与身体同报；Not her 与 I won’t let that happen 把拒绝拆成对象与结果，You swore 点出 prior promise。
+33: **读者视角提示**：先把 Like I mean nothing 听成她的感受词：原文写的是 lifting 的物理轻易与她此刻的体感，没有写 Astir 的内心判断；You swore 指两人先前的约定，原文在此没有写约定全文。
+37: **为什么这样写**：glamoured me 与 fed on me 两句并排，一句点幻术，一句点进食，seethed 把两句的怒意统摄；set the demons free 紧接着把 ball 那夜的事点名，nearly got Ren killed 再补上差点致命的后果。Astir 先 flinched 再 firmly 否认，mortal royals who had to die 把死亡写成让路的必然。
+38: **读者视角提示**：先分清谁在说什么：glamoured 与 fed on 是她当下的指控，nearly got Ren killed 是 Oriel 的说法，mortal royals who had to die 是 Astir 的回答措辞，三者的立场不要混在一起读。
+42: **为什么这样写**：scattered and well hidden 与 easy to find 两组并列，把其他 pieces 与 heart 分开；thumped with the promise of resurrection 收在心跳与复活承诺上。pressing his hand to his stomach 把手按在腹部的动作写在两句自述之间，lives inside me now 与 oldest、strongest 三句递进，把 harness shadows 的来源压成体内现居的自陈。
+43: **读者视角提示**：先把 lives inside me now 听成他的说法：这块写的是他声称 Malev 的一部分在他体内，没有写她亲眼看见 heart 的一段画面；pressing his hand to his stomach 是他说话时的动作，不是她看见的证据记录。
+47: **为什么这样写**：You’ve gone mad 先给判定，To go to such lengths 再补上对程度的惊异；reclaim what is mine 以回呛句顶回去，把 lengths 的程度写成不设上限。lured you away from your armies 把布局写成已发生的动作，at your weakest 与 at my strongest 两句对照，把地点与强弱绑在一起。
+48: **读者视角提示**：先分清对话的指向：gone mad 是 Oriel 对 Astir 的判定，lured away 与 weakest、strongest 是 Astir 对 Ren 说的话；这块没有写 Ren 在此句后的回答，只写 Astir 把计划说出口。
+52: **为什么这样写**：necessary to kill Oberon 先把 Malev 与 demons 写成工具句，Astir told us 把来源点名到 Astir 的讲述；his father killed his sister 一句被破折号截断，把话停在未说完处。eyes snapped 与 took pause 两动词紧接着同段出现，把 Soren 的反应与 Evren 的停顿并排在截断之后。
+53: **读者视角提示**：先把 told us 听成转述标记：his father killed his sister 在此处以 Evren 转述 Astir 的话出现，不在本块以旁白句核证；eyes snapped 只是他的反应，不要把截断之后未说出口的内容补进本块。
+57: **为什么这样写**：目光的猛转先落到 Astir 身上，twin 与 Bond 两词连写把 Lianna 的分量钉住，再说她被用来 justify 这件事，把怒意落到借口上；连 Evren 都停顿的旁证把这一下的猛烈写成可见反应。
+58: **读者视角提示**：本块只写目光转向与怒意的原因，没有写 Soren 随后对 Astir 做了什么，不要替原文补动作；Lianna 与他的关系以 twin 与 Bond 两词为准，不要延伸。
+62: **为什么这样写**：You’re not wearing it 先给可观察的缺席，He’s glamoured you 紧接着给出她的解释句；only thing that made sense 把这句解释标成她眼中唯一说得通的可能。I’m not glamoured 与 with absolute certainty 并排，把否认与语气一起钉死；I’m awake 再收一记，Those words were the most horrible 与 simply 的 No，把她的拒绝压成两记短句。
+63: **读者视角提示**：先分清哪句是她的解释、哪句是他的自称：He’s glamoured you 与 only thing that made sense 是她的判断措辞，I’m awake 是他的自称句，两者在同段相对出现，不要把她的解释读成旁白已证实的事实。
+67: **为什么这样写**：三句对照排布：not glamoured 先自证，not being used as food 紧接着把自己与 Evren 的处境分开；stood by and watched the slaughter 与 like you have for Astir 把对照落到观看屠杀的动作上，收句 wouldn’t have fucking asked me to 把 trust 写成不被要求去旁观。
+68: **读者视角提示**：先把 like you have for Astir 听成她的对照句：原文在此写她对 Evren 的说法，把两人的处境分开，没有写 Evren 对这三句的当场回答，他的姿态在本块之外续写。
+72: **为什么这样写**：sprang from him like wild dogs 先给爆发形态，leaping across the room 把运动写满空间；sharp teeth made from night 把齿写成夜的材质，moved into the path 与 skidded to a halt 前后对照，把拦截写成急刹。
+73: **读者视角提示**：这块只写 shadows 的扑向与急停，原文在此没有写 Soren 出手的方式，只写他 moved into the path；急停的理由在本块没有给出，不要替原文补上他停手的原因。
+77: **为什么这样写**：curses destroyed 与 not the world 对照立界，voice low over the sound of my racing heart 把他的低声与她的心跳同场并置；后半 never went through with partnership 一句把界限落实到从未合作的行动上，voice low 与 racing heart 的对比把他的 calm 写成可听见的压低。
+78: **读者视角提示**：先把 not the world 听成他的界限句：这块写的是他口中的 wanted 与 never went through，是他的自述；原文没有写他随后如何证明 never，只写他说出这句立界的话。
+82: **为什么这样写**：how to find 与 how to open 两组对照把告诉与没告诉分开，already on 与 only the sacred word 把已有条件写清；didn’t reveal to him 与 real key 收在未说出的事实上，信息差在同段内完成。
+83: **读者视角提示**：先把 didn’t tell 与 didn’t reveal 听成 Thalia 的叙述句：原文在此写 Evren 没有告诉的范围是 find 与 open 两件事，没有写他是出于哪种动机没说。
+87: **为什么这样写**：my sister would be safe 先把 Evren 的提醒写成原话，reached out a hand to stroke 把安抚写成身体动作；I wouldn’t dream of depriving you of your only sister 收成保证句，紧接着 relief only lasted a moment 与 dagger slipped 两连动把刺的动作写成滑出到刺入，单段内完成保证与背刺的对照。
+88: **读者视角提示**：这块只写 dagger 如何 slipped 与 plunged，原文没有写 Evren 在此之后是否开口或倒下；relief 与刺击在同段内转折，读者不要在本块之外补后续动作。
+
+== ch40 chapter 39 thalia.md
+7: - **一句话概括**：Thalia 视角从卧室的礼物开始：Soren 送出一把 silver point 混 black flame 的 dagger，实为铁刃、perfectly weighted 且 specially made，替换她 stabbing me in the heart 时损坏的那把，他口头认下 I owed you；他始终不肯说出那句话，Thalia 以为他怕 words alone would activate his curse，并决意在事成前 burn his curse。Oriel 敲门宣布 agreed to speak with you、We leave for Tírna，但 No Winter Fallen were allowed through t
+8: - **情感弧线位置**：以卧室礼物的亲密开场，在他不肯开口而她repeatedly想烧掉诅咒的内在坚持里收紧；随后经 Oriel 敲门召唤与独自被 outnumbered 的赴约，落入镜面剥力后十五年训练成空的无力感，末段在 Oberon 的血价条件与 Cirro 突袭火球处骤然抬升为生死对决。
+9: - **Tropes 兑现/反转**：铁刃本是对 Fae 有害的武器，却由身为 Fae 的 Soren 亲手 specially made 赠出，礼物兑现为可对付赠礼者本人之物；觐见者的镜面没有暴露 lies，而是剥夺 powers，让 guests 以无魔状态 laid bare，反转了通常的入城甄别。
+10: - **人物弧线**：Thalia 从收下铁刃、决意先烧掉他的 curse，到披上标记 she is his 的 cloak、藏好匕首准备越线即杀，再到被镜面剥去力量后回想十五年训练并质疑自己是否 taken my strength for granted；Soren 从以 specially made 铁刃还债的人，转为被单独允许入城、自陈 wants me outnumbered 的人，最后被 Oberon 要求亲手 Kill him 并遭到 Cirro 火球击中；Evren 从 packed at least five iron blades 的备战者，转为被 Oberon 当面称为 treacherous leech 时 hand shook 却不丢面上 bravado 的人。
+11: - **叙事手法**：第一人称体内叙述把卧室赠刃、敲门召唤、镜面剥力与王座对质连成一线，用 popped the lid、perfectly weighted、laid bare 与 crashing against 的可见动作和身体反馈承载信息，Oberon 的出身论与条件交换全部放在他的直接话语里，Thalia 的判断则以 as if 与 perhaps 等限定词留痕。
+17: **为什么这样写**：popped the lid 先给开盒动作，most beautiful 把第一眼的好看顶在句首；silver point 与 swirl of black flame 一明一暗交叠，so similar to my Summer Scion mark 把纹样和她身上的标记拉到同一视觉系统，then back again to silver 写出颜色来回，like their own language 则把纹样收在不可读的比喻上，不在块内点破材质。
+18: **读者视角提示**：先把颜色顺序听准：silver point 先 seeping into 黑焰，再 back again to silver 到 hilt；her own language 是 like 比喻收束，本块只写她看见的样貌，没有写这把 dagger 的材质结论。
+22: **为什么这样写**：You got me an iron blade 先由她点破材质，Not exactly pleasant for me 把铁对他的不适放在还债理由之前；But I owed you 与 Since you broke the last one 两处因果连写，把损坏来源钉在她刺他心脏那一次；plucked 与 feeling the grip 把验刃落到手上，perfectly weighted 给出手感结论，hadn’t just bought 与 specially made 的对照则把心意放在制作方式上。
+23: **读者视角提示**：先把两层分开：iron 与 owed 是两人当场说出的内容，specially made 是她在握刃后作出的判断；本块没有写这把刀是否已试过对 Fae 的实际效果。
+27: **为什么这样写**：Yet 与 wouldn’t say it 先立住一个没说出口的缺口，Not even when I dared him 用旧事补上她逼问过的背景；He was afraid 后跟 as if 的限定，把怕话语触发 curse 写成她的推测而非他的自陈，every line we toed 的对照则把界限划在言语与行动之间。
+28: **读者视角提示**：先把层级听清：他不肯说 it 是叙述里可见的事实，他害怕话语 activate curse 是 Thalia 以 as if 作出的推断，Soren 本块没有自陈这个原因；burn 与 destroy 都是她对自己说的话，没有写成他人的承诺。
+32: **为什么这样写**：Grab your stuff 与 It’s time 把召唤写成立刻收拾的命令，I paused 与 shirt in hand 以一个停顿动作插入命令之间，让出发打断正在进行的场面；has agreed to speak 把父亲的同意写成已发生的谈话安排，bar Soren 用例外词把禁入名单收紧，Oberon wants me outnumbered 是 Soren 对此安排的解释，放在句尾定性整段赴约。
+33: **读者视角提示**：先把归属听清：Father agreed 与 leave for Tírna 是 Oriel 说出的消息，wants me outnumbered 是 Soren 的解释用语；本块没有写 Oberon 本人此刻是否已在门后等待。
+37: **为什么这样写**：would not risk any of his fears 先把他赴约前的自我遮掩写成不愿承担的风险；too drunk on grief 用醉意比喻写她父亲的缺席，born from indifference 把伤害来源定为冷漠；whereas 一词转到 Oberon，fangs sunk deep 的捕食意象与 didn’t plan on letting go 的否定将来形成对照，两种父亲伤害的性质由此分开。
+38: **读者视角提示**：先把对照听准：neglectful 与 indifference 是她对自己父亲的定性，fangs 与 letting go 是她对 Oberon 关系的叙述；本块没有写 Soren 当场是否承认这份 fears。
+42: **为什么这样写**：mark me as his 先把标记的含义直说，he meant 一词标出这层意思来自他的用意；protect me from Oberon’s wrath 给出目的，claiming me as one of his own 给出手段，两句把用途排成因果；swept 与 securing 两个动作把 cloak 的披挂写实，snug to my throat 则把贴身程度落在喉咙位置。
+43: **读者视角提示**：先把意思层听清：protect 与 claiming 是叙述里点明的用意，不是她当场抗辩的台词；本块只写她被披上 cloak，没有写她是否开口接受这一安排。
+47: **为什么这样写**：at least five 先把数量写成下限不写上限，I didn’t blame him 短句跟在后面，把多带铁刃的合理性压在她这边；kept close to my chest 与 veiled by my cloak 两处藏法把匕首从可见转为遮蔽；The moment anyone 用无论何人的范围词把触发条件放满，no matter who 与 stepped out of line 连写后，would kill them 才落下结论。
+48: **读者视角提示**：先把打算听准：packed 是 Evren 的实际准备，kill them 是她设定的条件反应，两者同块出现但不是同一人的动作；本块没有写任何人此刻被杀，也没有写他们是否当场使用这些 blades。
+52: **为什么这样写**：Only the Demon Lord Malev 用唯一限定先立住能破界者的名单，slash through 与 breach 两个动词把破开世界之膜写成切割动作；which explained 一词把 Astir 的迫切动机挂在前面这条能力上，technically knew where 与 would never be able to enter 的对照则拆开知道位置与能够进入的差别，sealed against 与 lock 的意象把封锁写成逐扇门上锁。
+53: **读者视角提示**：先把叙述层听清：Malev 能 breach 与 Astir 迫切 resurrect 的因果是 Thalia 叙述里的解释，Soren 知道位置但进不去是她交代的处境；本块没有写此刻是谁为他们打开了进入的条件。
+57: **为什么这样写**：far more insidious 先由 Oriel 定性这面镜子不止于揭谎，as if to tap 与 sank straight through 一前一后把试探与结果连写；It strips away our powers 用 strips away 写出剥离动作，must do so without magic 把条件说满，laid bare before him as a sign of fealty 再把无魔状态定性为效忠的礼仪；It ensures 与 even if Tírna were ravaged 则把这道剥力转向城防用途，At least not with magic 在末尾收窄保证范围。
+58: **读者视角提示**：先把说明层听清：insidious 与 strips away powers 都是 Oriel 现场解说的话，fealty 是他给出的定性；本块没有写 Thalia 触镜后的身体反应，那留到下一块由她自述。
+62: **为什么这样写**：It had been fifteen years 先把时间长度钉死，since the mark of Sali appeared, branding me as a Scion 把这段岁月挂到标记出现的一刻；not a day went by 的全称否定配 worked every muscle、excelling at any challenge 与 training my abilities 三连，把不间断训练写满每一天；Now 一词转到当下，maybe 与 taken for granted 把反思落在似乎而非定论上。
+63: **读者视角提示**：先把时态听清：前半是十五年来持续训练的 habitual 陈述，后半 Now I felt like 是失去力量之后才出现的当下感受；本块没有写她是否决定放弃原有训练方式，只写回望时的一种感觉。
+67: **为什么这样写**：small hmm sound 以极小声音起手，随后 You misunderstand 与 was not speaking of 的否定，把刚才的 Scion 所指先撤回一半；great and mighty defender of the Library 的称号堆叠立住被排除的一人，deathly stare now focusing on Evren 才把所指转到另一人身上，of the treacherous leech 以残句收束完成改指；hand shook in mine 把身体反应落到两人相握的手上，didn’t lose the bravado 则放在同一句后段做对照。
+68: **读者视角提示**：先把两层分开：treacherous leech 是 Oberon 选取的称呼，hand shook 是可见的身体反应，bravado 是留在脸上的表象；本块没有写 Evren 开口回应这称呼，也没有写他内心的自陈。
+72: **为什么这样写**：But your dirty, thieving little race 以三个贬义限定词开句，seized it for themselves 把夺取写成自用；group of magic wielders 与 the last of their kind 两句把夺取者写成最后的一群，stole it and declared themselves holy 把盗取与自封神圣连成动作链；So, the lie grew 以结果句收束，does not exist 的断言摆在末尾，不在本块留出反驳的余地。
+73: **读者视角提示**：先把话语归属听清：这一整段出身论都是 Oberon 在王座上说出的话，本块写的是他主张的版本；Thalia 对此的回应不在本块之内。
+77: **为什么这样写**：Kill him 以动词命令开句，短促地把条件说满；and we’ll protect 的交换紧跟其后，protect Tírna 与 secret home I know 前后并列，把保护对象从都城扩到他藏起的家；will be allowed back 的被动将来把准入写成由他给予，be whole once more 则把交换的完整结局收在情绪词上。
+78: **读者视角提示**：先把条件听清：Kill him 中的 him 指 Oberon 刚唤上前的人，protect 与 allowed back 都是他开出的交换条件；本块没有写 Soren 是否当场接受这条件。
+82: **为什么这样写**：deep breath shook 先以呼吸的震动写出拒绝在他身上的回响，Let me make this clear 把语气转为警告句；Either you……or she does 的二选句把承担者压到 a person 与 her 两人之间，to the death 把代价定到终局；His eyes cut toward me 以视线动作点出 she 的所指，mark this union with blood 与 one way or the other 两句把结果收在无论哪方动手都要见血上。
+83: **读者视角提示**：先把条件听清：Either……or 的两端分别是 Soren 出手与她出手，mark with blood 是 Oberon 的单方宣告；本块没有写在场众人对此的当场反应。
+87: **为什么这样写**：one more thing 以追加语把最后一条信息压到决斗开始前，Though your powers have been temporarily stripped 的让步句先立起规则，Cirro’s remain in place 的转折把例外点名；most abiding and trusted son 的 superlative 称号把例外包装成恩赐；I paled 以脸色变化落在她身上，随后 barely had time to register 与 shot、slammed into、sending crashing 三个连续动词把火球的来袭与撞墙写成没有缓冲的过程。
+88: **读者视角提示**：先把顺序听清：remain in place 的例外先被说出，火球在她 barely register 之后才真正命中；本块收在 Soren crashing against the glass walls，没有写撞墙后的伤情或胜负结论。
+
+== ch44 chapter 43 thalia.md
+7: - **一句话概括**：承接线为「ch42 Thalia 视角：Oberon 抬起 Tírna magical barriers，Soren powers 暂被剥、伤口不愈，Cirro powers remain；本章只按本章 text 已发生之事写，前章未在本章明示的处置不得预设；涉及 Oberon 主张与人物推断须标明层级，未明示处写未明示。」本章 Thalia 视角写 Tírna 门前战：Astir laying siege，Minva 与 King of Delfs 在门对面备战；Thalia 提出上高点 scout 二人，搜寻无果后看见 Toula 冲出人群斩敌；她推断 Alto 军队只是 weaken 防线的 ploy，好让 monsters 入场；Briar 的水云在 Sore
+8: - **情感弧线位置**：以门震而不破、敌方当面备战的紧迫开场，在搜寻不到 Minva、目睹 Toula 冲阵与己方藤蔓、水云转冰的配合中短暂稳住，随后在抽取 King 能量使其跪倒、Sanguis 身份认出与 Minva 的女王自述里持续收紧，末段由 demon 威胁母亲、Minva 掷刃转到死者复起与 Astir 的烧城威胁，停在未开的结果上。
+9: - **Tropes 兑现/反转**：本应是敌方先锋的 Alto 军队被 Thalia 看作引怪的 ploy；被当作国王的人反转为穿着面孔的 Sanguis，eclipse 不是政变而是 swap 的 perfect cover；Minva 则把栽赃框架反说成她登位的正当理由。
+10: - **人物弧线**：Minva 从门对面的 Head of the Forge，转为揭露替换、宣称自己做 ruler 的说话者；Thalia 从提出 scout 目标的人，转为认出 Sanguis 的人；Toula 从冲出人群的 warrior queen，停在本块斩敌的画面上；Astir 从 laying siege 的围攻者，转为当面放出 burn Tírna 威胁的说话者。
+11: - **叙事手法**：第一人称体内叙述用 would soon 与使役判断标出推演层，用对话回合承载揭露与自述，用身体动作（tensed、跪倒、掷刃）承载节奏，末段以狼群咆哮声与复起的身体收束，本章块内不给出胜负结论。
+17: **为什么这样写**：shuddered 与 but didn’t buckle 一前一后，先写震动再写未破；hadn’t been invaded since 与 but now 两段对照，把长久的未入侵翻成当下的围攻；snarled 落在看见对面两人的瞬间，standing next to 与 readying to kill 把两人的站位与意图并在一起。
+18: **读者视角提示**：先把在场听清：本块写 Astir laying siege，并没有写 Astir 本人站在画面里；门对面被点名的是 Minva 与 King of Delfs。本块也没有写 gates 的防御还能撑多久。
+22: **为什么这样写**：said quickly 把提议压成急促的一句，better vantage point 先定高度需求；scout for 与 They were the key 连写，把侦察对象抬成全场关键；If we took them down 的条件句随后把收益说清，curses on his side 的措辞把二人写成 Astir 那一边的咒术来源。
+23: **读者视角提示**：先把层级听清：key to all of this 与 take them down 的收益都是 Thalia 当场给出的判断；本块只定下侦察目标，没有写登塔之后是否已经找到二人。
+27: **为什么这样写**：searched 与 but nowhere to be seen 一句之内先找后失；crumpled、disappearing 与 swallowed 三个动词连排，把倒地、消失与被吞写成连续的三步；The moment anyone fell 的即时句把倒地与吞没压进同一刻，没有留下中间的停顿。
+28: **读者视角提示**：先把未知听清：本块只写找不到 Minva，没有写她去了哪里；被吞的范围写成 anyone fell 的倒地者，本块没有写伤者是否也被吞。
+32: **为什么这样写**：sucked in a breath 先把观看者的身体反应放在句首，shot out 写 Toula 的冲出；A warrior queen 的短句单独成行式落下，先给身份定性；didn’t pause to weep 与 but brought her sword 的转折对照，把停留哀悼与连续斩击分开，clean 与 calculated 两词则落在刀法的干净与算计上。
+33: **读者视角提示**：先把归属听清：warrior queen 是叙述里给 Toula 的定性，本块没有写 Toula 本人对战局的任何发言；本块也没有写她是否负伤，只写斩击仍在继续。
+37: **为什么这样写**：But there wasn’t time 以短句截断上一段的迟疑，fewer soldiers spawned 先给出可见的数量变化；which meant 把观察接成 running low 的推断，would soon 则把 demons 的登场留在将来；just a ploy 给 Alto 军队定性，to weaken 与 so the monsters could 两处目的句把削弱防线与引怪入场连成一条链。
+38: **读者视角提示**：先把层级听清：running low 是从数量变化读出的推断，Astir would soon send 与 just a ploy 都是 Thalia 的判断说法；本块没有写 demons 是否已经出现。
+42: **为什么这样写**：Then Oriel’s magic 与 Briar’s 两碎句先把归属记账，Great vines tangled 与 squeezing the life 两词把藤蔓的缠绕与收紧连写；circled 在 Briar 的手与水云身上重复出现，动作与召唤同形；Under Soren’s gaze 把水转冰压在注视之下，slamming down to flatten 再以落下的重力收束，藤绞、水聚、冰落三步分开。
+43: **读者视角提示**：先把归属听清：Briar’s 一句把藤蔓放在 Briar 一侧的魔法账上，后两句 Briar 召水、Soren 注视转冰的分工写明；本块没有写每一侧魔法各自的具体招式。
+47: **为什么这样写**：just as much 先把两人被养大的程度拉平，Though 一转又把待遇分开；afraid of my mother’s blood 给出保持距离的理由，groomed into 与 perfect little soldier 则把 Evren 这边写成被塑造成形的一侧；Years and years 的重复把时长度量拉长，was absolute 落在句尾作收束。
+48: **读者视角提示**：先把层级听清：保持距离的理由与 grooming 的分工都是叙述里交代的过往，本块没有写 Evren 当场对这番交代的答复。
+52: **为什么这样写**：cracked、fell 与 siphoned 三个动词连排，把歪头、跪倒与抽取压进一句的连续动作里；such a stark difference 与 from her healing powers 明写与治愈力量的对照，almost didn’t know what to do 则把观看者的停顿写在抽取进行之中。
+53: **读者视角提示**：先把边界听清：本块写能量的抽取与跪倒，没有解释 King 此刻的身份问题，也没有写抽取之后他的答复；shaking 只作抽取伴随的身体状态呈现。
+57: **为什么这样写**：首句以短碎句先认出对象，very same 把同一性顶到明处；too damn stupid 的自责转向她自己的判断，kill and replace 两词把手段说成杀死与替换的一对动作。
+58: **读者视角提示**：先把归属听清：同一性与 kill and replace 的认定出自 Thalia 认出之后的叙述；本块没有写替换发生的时点与地点，未明示处按原文口径保留。
+62: **为什么这样写**：perfect cover for a swap 先给冒充定性，getting too close 紧跟着给出替换的动机；Now 与 thanks to my little friend 把指控的传播压到当下，will think 的将来式随后以 seize、declared、teamed up 三个动词把舆论版本一并摆出。
+63: **读者视角提示**：先把层级听清：大家会如何想是 Minva 的预判说法，seize Tepstone 与 declared war 是她归给 King 的指控版本；本块没有写任何人当场接受这套说法的反应。
+67: **为什么这样写**：righteous indignation 先标出说话时的义愤语气，I will unite 以将来式宣示目标，prepared to do what must be done 把决心压在句中；are the true guardians 的定义句随后把 Scions 的位置定下，Maybe even create new ones 留下余地，没有把话说死。
+68: **读者视角提示**：先把层级听清：unite kingdoms 与 true guardians 都是 Minva 的自述主张；本块没有写在场其他人是否接受这套定义。
+72: **为什么这样写**：You’ll die just as she did 以威胁句开场，but before I could respond 紧跟着把回击截断；I turned to see 引出视线转向，elbowed 与 grabbed 两动词连排把夺刃写成连续动作；but not toward me 的反转落在句尾，把刃的去向先悬住。
+73: **读者视角提示**：先把未明示处听清：You’ll die just as she did 中 she 指谁，本块没有明说；blade 的落点在本块只写 not toward me，落向何处未明示，不预设。
+77: **为什么这样写**：snarled 与 just as 两句并置，把狼群在外与 Fae 出城压进同一时刻；toward the 的破折号截断后接 Shit 的惊呼，把认出 Spiritus 的瞬间顶出来；thought had been dissolved 与 now rising 的对照随后把消散与复起分开，animated by 落在句尾交代复起的方式。
+78: **读者视角提示**：先把边界听清：本块只给出 Spiritus 的名称与 animated 的结果，没有展开其规则；复起的是哪些 bodies，本块没有点名，不预设为哪一位人物。
+82: **为什么这样写**：I will burn 以将来式把威胁顶在最前，before I see 把条件压在后半句；破折号中间插入 looked between 的视线动作，把 two of them 的指向落在 Soren 与 gates、castle 的方位上，join hands 的短尾则点明他所反对的那一幕。
+83: **读者视角提示**：先把未明示处听清：two of them 的第二人由视线方位暗示，原句没有直接点名，未明示处按原文口径保留；Oberon waiting in his castle 只写位置，本块没有写他是否参战。
+
+== ch47 chapter 46 thalia.md
+7: - **一句话概括**：本章以叙述者看见眼中银环、体内深处的魔力需 outlet，而耳朵、步态与 posture 都不是 Fae 的自我辨认开场，随后以 fracture 与 in-between 两短句收束身份未定；Oberon 当众宣布 Winter Court 恢复昔日荣耀，与人类 realm 中 Fae 被标作 traitors、条约消失、正式开战并置。Oriel 因她已逝而成为 shell 一样沉默，gold chain 的 weighted ring 把 Soren 拉至跪地。末段只写两人以 grip 与 pain 相互稳住，并把处境写成 willing prisoners；strength 的出口、诅咒能否解除均未明示。
+8: - **情感弧线位置**：从镜前辨认银环与体内魔力的陌生感起步，在当众宣示与 valley 听众中形成公开秩序，随后转入人类 realm 的通缉与开战消息，再落到 Oriel 的空壳状态与 gold chain 压倒的跪地，最后收在 willing prisoners 的沉重句上。
+9: - **Tropes 兑现/反转**：恢复荣耀的公开宣示随即被 gold chain 与跪地一周改写为受制场面，台上宣示与 valley 听众分层并存，而非单面一致。
+10: - **人物弧线**：叙述者从瞥见银环的自我辨认，转为在末段以 grip 与 pain 稳住两人的陈述者；Soren 从被宣示恢复荣耀的对象，转为被 gold chain 拉倒后仍被写成 grip 用力的一方；Oriel 从不回应，转为被写成 shell 一样沉默的一方；Oberon 从宣示者转为以 chain 与 ring 当场施压的一方。
+11: - **叙事手法**：第一人称体内叙述把镜面自照、王座室宣示、人类 realm 消息与颈部 chain 的当场成形连成一线，用 valley 与 listened 标出远处听众；凡 strength 出口、诅咒解除等未明示处只按本块原话呈现，不替人物补出结果。
+17: **为什么这样写**：首句用 circle of silver 把变化收进眼睛这一处可见位置，又用 somewhere deep 与 needing an outlet 把同一股力量推回体内深处；后一句以 ears、gait、posture 三个并列否定逐项去掉 Fae 外形特征，体内有 magic 与外形仍非 Fae 因此在同段内分层并存。
+18: **读者视角提示**：先把层级听清：银环能在镜中被看见，strength 需要的 outlet 是什么、能否找到，本块没有明示；她不是 Fae 的说法只落在耳朵、步态与 posture 三项上，没有写旁人当场如何辨认她。
+22: **为什么这样写**：前两句先用 part 与 fracture 两个短句给出 Soren 的说法，第三句用 but 与 hadn’t been able to tell me 把这句说法立刻标成未解释完的话；not Fae 与 wasn’t quite human 以双重否定夹出中间位置，more in-between than ever before 又用比较级把变化写成加深而非定性，末句 neither of us knew 则把未知状态落在两人身上。
+23: **读者视角提示**：先把归属听清：fracture 是 Soren 当时给出的描述，not Fae 与 in-between 是叙述者随后的自我陈述；本块没有明示这种中间状态会被命名为什么，也没有写它对 Soren 一方意味着什么。
+27: **为什么这样写**：shall be reinstated 以公开宣示口吻把恢复写成决定，former glory 则把目标时间压回过去的荣耀状态；By some magic 一句把声音能抵达 valley 写成场内手段，carried down 与 listened 把发声者与远处听众的距离写清；末句 In recognition for their defense of Tírna 以简短理由收束，把恢复与先前的保卫动作挂在一起。
+28: **读者视角提示**：先把范围听清：这一段是 Oberon 当众宣布的说法，声音抵达谁、听众如何回应，本块只写到 valley 与正在 listened 的 Fae；各 court 是否接受这项恢复，本块没有明示。
+32: **为什么这样写**：branded 与 wanted 把标签和通缉写成已经发生的处置，stealing curses 与 allowed the demons to rise 则把通缉理由压成一句因果；treaty was gone 与 Peace was over 用两个短句连续删去旧秩序，officially at war 以副词收尾，把状态变化写成正式生效而非气氛判断。
+33: **读者视角提示**：先把消息层听清：traitors 与 wanted 都是本块叙述里已经成立的处置，treaty 消失与开战只按这段四句的顺序呈现；本块没有写通缉的发布方式、执行者或任何人当场的反应。
+37: **为什么这样写**：saved us 与 now she was gone 用同句的前后对照把救援与失去压在一起，felt hollow 紧跟着把胜利的感受抽空；been a shell ever since 以持续状态收束 Oriel 的变化，constantly reeked 与 teetered between glazed and barren 两句继续用气味与声音的摇摆写他的状态，而不是用一句总括带过。
+38: **读者视角提示**：先把指称听清：本块以 she 指她、两人仍活着且她的救援是原因是叙述者的陈述；本块没有明示她如何救人、Oriel 何时开始饮酒，也没有写他对任何人的当场回应。
+42: **为什么这样写**：let out a sharp gasp 先以叙述者的反应标出变故的时刻，thin gold chain formed 与 ring dangling from it 两个动作用可见物件把变化写成当场成形；similar to the one Oriel always wore 与 show his royal status 先给出参照物，Only 随后用 seemed weighted 与 pulling 把同一物件的重量感与拉倒动作说清，两句因此在同段内形成对照。
+43: **读者视角提示**：先把层级听清：chain 的成形与 ring 的显现写在叙述层，weighted 是 seemed 限定的观察说法；本块没有明示这条链由谁操控、能持续多久，也没有写 valley 上的 onlookers 如何解读这一幕。
+47: **为什么这样写**：grip 与 fingers digging 先以身体接触收束前文的对峙，pain steadying us both 把 pain 的作用落在两人身上；not a deal 与 not a choice 用三重否定排除交易读法，Yet 转折后以 keeping 与 breaking 两个动名词并列希望内容，only hope 的重复又把 Soren 一方的安全、他的 curse 与叙述者活命三项压在同一句里，末尾 willing prisoners 则把自愿词与俘虏词放在一起。
+48: **读者视角提示**：先把口径听清：这一段是叙述者对处境的陈述，willing prisoners 只说明她眼中的唯一希望写法；本块没有明示这份希望何时能兑现，curse 能否 breaking、Soren 的 people 能否 safe 均未明示。

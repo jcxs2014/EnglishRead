@@ -1,0 +1,28 @@
+{
+  "chapter": "ch40",
+  "source": "text/ch40_chapter_39_thalia.txt",
+  "facts": [
+    {"who": "Soren", "did": "从床下取出小木盒并送 Thalia 一把铁刃匕首作补偿", "anchor": "You got me an iron blade", "line": 64},
+    {"who": "Oriel", "did": "敲门通报 Oberon 同意接见，命 Soren 与 Thalia 前往 Tírna", "anchor": "Father has agreed", "line": 133},
+    {"who": "Thalia and Evren", "did": "携铁刃（Evren 至少五把）vault 前往 Tírna 大门", "anchor": "We vaulted to the gates", "line": 207},
+    {"who": "Oberon（经镜屏）", "did": "镜子剥夺所有觐见者魔力，要求无魔面见以示臣服", "anchor": "It strips away our powers", "line": 303},
+    {"who": "Oberon", "did": "当众宣称 Scion 应当死，随即指 Evren 为叛徒水蛭", "anchor": "The Scion should die", "line": 420},
+    {"who": "Oberon", "did": "提出条件：Soren 必须击败兄弟 Cirro 才谈结盟", "anchor": "Defeat your brother, boy", "line": 543},
+    {"who": "Oberon", "did": "宣布己方魔力被剥、Cirro 魔力独存的差待遇", "anchor": "Cirro’s remain in place", "line": 621},
+    {"who": "Thalia", "did": "把 Soren 赠的铁刃藏于斗篷下贴身携带作防身", "anchor": "the one Soren gave me", "line": 200}
+  ],
+  "relations": [
+    "Soren–Thalia 恋人/保护者：Soren 赠定作铁刃（64「You got me an iron blade」）并以斗篷与 Rowan Tree charm 标记其归属（173-179）",
+    "Oberon–Soren 父子压迫：Oberon 以杀 Cirro 作结盟门槛，Soren 拒绝再做其傀儡（594「I won’t kill him」）",
+    "Oriel–Soren 兄弟盟友：Oriel 传话并随行护送、提醒休战之约（531「Father,” Oriel said. “You promised”」）",
+    "Thalia–Evren 姐弟：Evren 自认曾背叛 Oberon 而被召见，Thalia 条件反射挡在他身前（465-474）"
+  ],
+  "numbers": [
+    "fifteen years (318) — Sali 之印十五年",
+    "five iron blades (200) — Evren 至少五把铁刃",
+    "one more night (19) — 一夜之约",
+    "three paths veered to our right and four to our left (285)",
+    "Less than an hour into the journey (285)",
+    "four Fae I assumed were Soren’s siblings (366)"
+  ]
+}

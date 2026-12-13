@@ -1,0 +1,21 @@
+{
+  "chapter": "ch36",
+  "source": "text/ch36_chapter_35_thalia.txt",
+  "facts": [
+    {"who": "Thalia", "did": "向Astir掷出匕首，划过他的耳朵", "anchor": "sliced through his ear", "line": 25},
+    {"who": "Oriel", "did": "释放藤蔓缠紧一批影犬的脖子，为众人开出通道", "anchor": "wave of vines around", "line": 52},
+    {"who": "Oriel", "did": "纵身挡在扑向Soren的影犬之前，将它抓下滚倒在地", "anchor": "dive in front of a hound", "line": 88},
+    {"who": "Astir", "did": "挟持Oriel并把刺伤Evren的同一把铁刃刀抵上他的脖子", "anchor": "put a knife to his neck", "line": 94},
+    {"who": "Astir", "did": "在Soren拒绝后，恶意地将铁刃划过Oriel的喉咙", "anchor": "blade spitefully across", "line": 214},
+    {"who": "Thalia", "did": "冲上前把自己的刀直刺进Astir的背", "anchor": "plunging my own blade", "line": 217},
+    {"who": "Astir", "did": "念出圣词后发现自己的诅咒书页拒绝打开（未能开启）", "anchor": "The sacred word", "line": 235},
+    {"who": "Astir", "did": "在Soren的寒霜追上之前纵身逃出厅堂，并带走了唯一的Healer Kalis", "anchor": "taking our only Healer", "line": 274}
+  ],
+  "relations": [
+    "Astir与Soren：Thalia点明Astir的弱点就是Soren——他需要向兄长证明自己、不愿杀他（行148-160），Astir以Oriel性命逼Soren选边、被拒后割喉（行202-214），兄弟之情是整段挟持的杠杆",
+    "Kalis与Oriel：她此前站在Astir一边，但看着刀锋滋滋作响与Oriel被割喉时哀求放人（行100-106/178/214），她的Bond本能与阵营立场正面冲突，章末被Astir挟走而非奔向Oriel",
+    "Thalia与Soren：Astir重击Thalia后Soren以死亡威胁回应、霜纹爬满墙面逼近Astir（行247-256），他声明Astir再碰她即是最后一次，保护关系升级为公开的生死宣战",
+    "Thalia与Evren：Evren靠在她身边催她逃跑、抓她的手摇头（行64/124），她拒绝离开并守在他身边直至他失去力气（行187/196），姐弟关系在垂死之际仍以守护相连"
+  ],
+  "numbers": ["one too many times"]
+}

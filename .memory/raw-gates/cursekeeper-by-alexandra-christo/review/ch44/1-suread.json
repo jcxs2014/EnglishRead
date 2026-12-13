@@ -1,0 +1,68 @@
+{
+  "chapter": "ch44",
+  "source": "text/ch44_chapter_43_thalia.txt",
+  "facts": [
+    {
+      "who": "Thalia",
+      "did": "在gates危机时大喊Fall to rank，命令Toula的army就位并remember the plan",
+      "anchor": "Fall to rank",
+      "line": 31
+    },
+    {
+      "who": "Minva",
+      "did": "发现Thalia后下令Again，再度指挥archers射击，Thalia心中默念I’m coming for you准备猎杀她",
+      "anchor": "I’m coming for you",
+      "line": 70
+    },
+    {
+      "who": "Minva",
+      "did": "喝令Leave them，让围攻Thalia与Evren的soldiers撤走，称They’re mine，自己亲自对付兄妹",
+      "anchor": "Leave them!",
+      "line": 151
+    },
+    {
+      "who": "Kalis",
+      "did": "locked eyes with Thalia，grabbed Minva’s hair将其从Evren身上拽开并推向Thalia，说I believe this is yours",
+      "anchor": "Kalis locked eyes",
+      "line": 229
+    },
+    {
+      "who": "Ignis",
+      "did": "从上方swooped down喷火，针对Toula和soldiers，Over two-thirds of our human army, gone",
+      "anchor": "of our human army, gone",
+      "line": 334
+    },
+    {
+      "who": "Thalia",
+      "did": "识破真相：对Alto说You’re a demon，并由Sanguis自认已杀真王Alto并冒名",
+      "anchor": "You’re a demon",
+      "line": 412
+    },
+    {
+      "who": "Minva",
+      "did": "杀掉无用Sanguis，称You’re of no use to me now，掷oak blade入其chest后自己消失于mist",
+      "anchor": "You’re of no use to me",
+      "line": 502
+    },
+    {
+      "who": "Soren/Astir/Thalia",
+      "did": "Soren的wings sprang from his back与siblings一同围攻Astir及Ignis，Thalia射箭伤翼，最终被Astir抓住手vault带走",
+      "anchor": "pull inside my stomach",
+      "line": 679
+    }
+  ],
+  "relations": [
+    "Minva与Evren-Thalia为Forge师长与受训者关系的对立：Minva dramatic称Evren disappointing，Thalia识破其当年将Evren交给Astir（L160, L37）。",
+    "Kalis曾背弃战场今归队救Evren：她自承Back in the tomb Astir promised it wouldn’t be like this，Thalia指控We could’ve died because of you（L280-L292）。",
+    "Soren与Thalia为恋人战友：Soren在tower上让二人去猎Minva/Alto并吻别说Be careful（L82-L88）。",
+    "Minva与冒名Alto的Sanguis为合作后弃置：Minva曾借其swap杀Alto framing war，事后以oak blade将其刺杀（L451, L496-L502）。",
+    "Toula与Thalia并肩：Toula冲锋斩敌，Thalia大喊Fall to rank命令其army（L31, L64）。"
+  ],
+  "numbers": [
+    "four Unguibus",
+    "Over two-thirds",
+    "thirty years ago",
+    "over twice our age",
+    "few hundred"
+  ]
+}

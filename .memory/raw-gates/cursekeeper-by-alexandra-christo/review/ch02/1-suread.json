@@ -1,0 +1,83 @@
+{
+  "chapter": "ch02",
+  "source": "text/ch02_chapter_1_thalia.txt",
+  "facts": [
+    {
+      "who": "Thalia",
+      "did": "spun sideways and cracked her elbow into the cheek of the girl Junior intruder",
+      "anchor": "cracking my elbow into the cheek of the girl",
+      "line": 44
+    },
+    {
+      "who": "Thalia",
+      "did": "swiped the legs out from the charging boy",
+      "anchor": "swiped the legs out from the charging boy",
+      "line": 56
+    },
+    {
+      "who": "Thalia",
+      "did": "kicked the stammering second boy square in the face",
+      "anchor": "I kicked him square in the face",
+      "line": 62
+    },
+    {
+      "who": "Thalia",
+      "did": "slammed her knee into the boy's groin",
+      "anchor": "slammed my knee into his groin",
+      "line": 71
+    },
+    {
+      "who": "Evren",
+      "did": "led the fellow Scions out from behind the pillars with a long, slow clap",
+      "anchor": "Evren led them with a long, slow clap",
+      "line": 80
+    },
+    {
+      "who": "Thalia (Tren 对练)",
+      "did": "grabbed the blade from her boot and threw it straight at Tren",
+      "anchor": "grabbed the blade from my boot, throwing it straight at him",
+      "line": 185
+    },
+    {
+      "who": "Thalia",
+      "did": "brought her foot down hard on Tren's hand and pressed down with her boot until he yielded",
+      "anchor": "brought my foot down on his hand, hard",
+      "line": 203
+    },
+    {
+      "who": "Evren",
+      "did": "dragged Thalia from the Library into the depths of the realm's districts for the night off",
+      "anchor": "he dragged me from the Library",
+      "line": 482
+    }
+  ],
+  "relations": [
+    "Evren 是 Thalia 的哥哥/兄长：依据 'My brother blew a strand of sandy-brown hair' 及 'That’s what big brothers are for'",
+    "Evren 与 Thalia 同父异母（different mothers）：依据 'our differing mothers meant he wasn’t sullied by traitor’s blood'",
+    "Evren 是 Juniors 的新 Training Supervisor，负责训练这批学徒：依据 'As their new Training Supervisor'",
+    "Tomin Rhodes 是 Library Overseer，在 Minva 手下做事，比 Evren 高一级：依据 'working directly under her as Library Overseer for a year now' 与 'barely one rank above him'",
+    "Minva 是 Forge 的 Head，训练 Scions 防守 human realm 与 Library：依据 'Minva, Head of the Forge'"
+  ],
+  "numbers": [
+    "two of the three",
+    "A dozen of my fellow Scions",
+    "for centuries",
+    "the past two decades",
+    "more than sixteen",
+    "six Juniors",
+    "one of the two open spots",
+    "the three human rulers",
+    "a million worlds",
+    "at twenty-five",
+    "a hundred years ago",
+    "a few decades ago",
+    "only a few hundred of us existed",
+    "for a year now",
+    "a week later",
+    "barely one rank above him",
+    "just ten",
+    "his fourteenth birthday",
+    "in ten seconds",
+    "a century since the end of the Shadow War"
+  ]
+}

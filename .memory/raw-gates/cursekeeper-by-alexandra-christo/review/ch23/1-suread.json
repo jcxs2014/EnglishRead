@@ -1,0 +1,66 @@
+{
+  "chapter": "ch23",
+  "source": "text/ch23_chapter_22_thalia.txt",
+  "facts": [
+    {
+      "who": "Thalia Morrow",
+      "did": "在Master Council地牢醒来、被铁链锁于潮湿石地并看见刑具墙",
+      "anchor": "Master Council’s dungeons",
+      "line": 22
+    },
+    {
+      "who": "Minva",
+      "did": "承认策划Library袭击、原想拉拢Thalia后改主意杀她并借舞会灭口",
+      "anchor": "planned for the attack",
+      "line": 109
+    },
+    {
+      "who": "Thalia Morrow",
+      "did": "质问Minva是否认为自己被glamour抹掉记忆以忘记Lighteater",
+      "anchor": "glamoured to forget him",
+      "line": 157
+    },
+    {
+      "who": "Minva",
+      "did": "用钉头锤砸碎Thalia膝盖开始刑讯逼问Fallen身份",
+      "anchor": "down onto my knee",
+      "line": 202
+    },
+    {
+      "who": "Minva",
+      "did": "以拇指螺丝逐根折断已折九根手指并用水刑续逼供",
+      "anchor": "Nine fingers broken",
+      "line": 282
+    },
+    {
+      "who": "Tomin",
+      "did": "冲入地牢报告据点正遭袭、众人被杀，Minva误认是恶魔遂逃走留他守人",
+      "anchor": "We’re under attack",
+      "line": 408
+    },
+    {
+      "who": "Soren",
+      "did": "现身地牢徒手以霜冻爆碎Tomin头颅将其杀死",
+      "anchor": "crack across his skull",
+      "line": 498
+    },
+    {
+      "who": "Soren",
+      "did": "给Thalia喂Fae灵药缓解剧痛并将她抱出地牢救援",
+      "anchor": "getting you out of here",
+      "line": 528
+    }
+  ],
+  "relations": [
+    "Thalia 与 Minva 审讯者/受刑者：Minva以锤、拇指螺丝、水刑逼问Soren身份与Lighteater脸（109,282行）",
+    "Tomin 与 Minva 主从转弃：Tomin先助拳看刑，后被Minva留守送死、再被Soren杀死（408,498行）",
+    "Thalia 与 Soren 救援关系：Soren杀Tomin后喂药并抱走Thalia，Thalia全程拒绝供出其名（498,528行）"
+  ],
+  "numbers": [
+    "Ten seconds… twenty…",
+    "Nine fingers broken",
+    "first hour",
+    "Nine fingers broken already",
+    "about five seconds"
+  ]
+}

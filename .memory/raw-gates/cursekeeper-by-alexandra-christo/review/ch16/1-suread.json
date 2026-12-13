@@ -1,0 +1,37 @@
+{
+  "chapter": "ch16",
+  "source": "text/ch16_chapter_15_thalia.txt",
+  "facts": [
+    {"who": "Thalia", "did": "在舞会人群中发现并盯住 Minva，意识到自己与 Soren 同在会被 Minva 看见", "anchor": "as I spotted Minva", "line": 85},
+    {"who": "Soren", "did": "从喷泉边抽出 Thalia 的手臂，提议一起跳舞以掩饰身份", "anchor": "he extracted my arm from the fountain", "line": 109},
+    {"who": "Minva", "did": "在舞池边注视 Thalia 与 Soren 跳舞，Thalia 全程放不下她的目光", "anchor": "Minva watched", "line": 148},
+    {"who": "Thalia", "did": "带 Soren 穿过最右侧拱门进入私人房间通往的隔间", "anchor": "I led Soren toward the archway", "line": 301},
+    {"who": "Thalia", "did": "把 Soren 推入空房间并开始在书架上翻找书卷", "anchor": "I shoved Soren inside", "line": 304},
+    {"who": "Thalia", "did": "拉动书架上最后一本书，使书柜向后弹开露出密门", "anchor": "the case flung backward", "line": 322},
+    {"who": "Soren", "did": "在黑暗隧道里打响指召唤蓝色火焰点亮通道天花板", "anchor": "Soren clicked his fingers", "line": 340},
+    {"who": "Thalia", "did": "按住最突出的石块推开墙壁，两人走入地牢并撞见两名 Sanguis 恶魔", "anchor": "The wall slid back", "line": 358}
+  ],
+  "relations": [
+    "Minva 是 Thalia 的 mentor：依据短语 'But my mentor was hardly a snake'（第166行）",
+    "Minva 几乎抚养 Thalia 长大：依据短语 'woman who had practically raised me'（第100行）",
+    "Thalia 与 Soren 是同盟并假装约会掩护：依据短语 'convince her that I’m just your date'（第181行）及 'Such secrets between allies'（第211行）",
+    "Soren 被 Thalia 称为 Winter 的将军：依据短语 'great General of Winter'（第250行）"
+  ],
+  "numbers": [
+    "15",
+    "four corners",
+    "half unbuttoned",
+    "three blindfolded prisoners",
+    "three thrones",
+    "one for each royal",
+    "stroke of midnight",
+    "in decades",
+    "three humans",
+    "the only one I know",
+    "One True God",
+    "one of them",
+    "the one book that remained",
+    "not one, but two Sanguis demons",
+    "The first scraped her fangs"
+  ]
+}

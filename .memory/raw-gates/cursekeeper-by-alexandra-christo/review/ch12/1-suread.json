@@ -1,0 +1,68 @@
+{
+  "chapter": "ch12",
+  "source": "text/ch12_chapter_11_thalia.txt",
+  "facts": [
+    {
+      "who": "Thalia",
+      "did": "在 alley 里躲开飞来的 dagger 并站起来迎战",
+      "anchor": "I dived, escaping the blade’s path just in time",
+      "line": 52
+    },
+    {
+      "who": "Thalia",
+      "did": "用刀刺进 attacker 的大腿",
+      "anchor": "I thrust my blade deep into his thigh",
+      "line": 109
+    },
+    {
+      "who": "Soren",
+      "did": "用 ice shard 从 attacker 后颈刺穿将其杀死",
+      "anchor": "In the back of his neck was a shard of ice",
+      "line": 166
+    },
+    {
+      "who": "Soren",
+      "did": "为 Thalia 包扎 side 的伤口",
+      "anchor": "Soren bandaged my side",
+      "line": 194
+    },
+    {
+      "who": "Thalia",
+      "did": "骑在 Soren 身上把刀抵在他喉咙上",
+      "anchor": "I straddled him, snatched the blade, and pressed it to his throat",
+      "line": 449
+    },
+    {
+      "who": "Soren",
+      "did": "告诉 Thalia 自己曾带领 Winter armies",
+      "anchor": "I led the Winter armies",
+      "line": 488
+    },
+    {
+      "who": "Soren",
+      "did": "告诉 Thalia 自己曾是 Oberon 的 General of War",
+      "anchor": "I was Oberon’s General of War, once",
+      "line": 488
+    },
+    {
+      "who": "Thalia",
+      "did": "要求 Soren 再次陪练并说要学他的全部招式",
+      "anchor": "I want you to show me all of your tricks",
+      "line": 530
+    }
+  ],
+  "relations": [
+    "Thalia 与 Soren 是 allies，依据短语 \"Soren and I were allies, but that was all\"（line 434）",
+    "Soren 曾是 Oberon 的 General of War，依据短语 \"I was Oberon’s General of War, once\"（line 488）",
+    "Thalia 的母亲与她命运相连，Thalia 称自己是 \"My mother’s fucking daughter\"（line 28），并说 Evren 与 Library 是她仅能依靠的，依据短语 \"the only things I could cling to were Evren and the Library\"（line 233）"
+  ],
+  "numbers": [
+    "three times what I did (line 103, attacker weight)",
+    "six-foot-something (line 188)",
+    "Six (blades, line 329)",
+    "two, one in each hand (line 335)",
+    "another two blades (line 380)",
+    "one hidden dagger (line 151)",
+    "One inch and I’d be dead (line 470)"
+  ]
+}

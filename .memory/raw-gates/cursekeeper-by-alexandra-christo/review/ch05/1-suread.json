@@ -1,0 +1,27 @@
+{
+  "chapter": "ch05",
+  "source": "text/ch05_chapter_4_soren.txt",
+  "facts": [
+    {"who": "Soren", "did": "在街上流着黑血，用手按住被 iron blade 刺伤的胸口", "anchor": "I pressed a hand to my chest", "line": 16},
+    {"who": "Soren", "did": "意识到自己被当成 distraction，他 ranks 里有 traitor 借他的计划行动", "anchor": "They’d even used me as a distraction", "line": 49},
+    {"who": "Astir", "did": "上前接住 stagger 的 Soren 并把他手臂搭到自己脖子上", "anchor": "Astir stepping forward to catch me", "line": 91},
+    {"who": "Soren", "did": "当场昏过去倒在地上", "anchor": "thud of my own body hitting the floor", "line": 130},
+    {"who": "Astir", "did": "把一瓶 wine 直接塞到 Soren 手里，说这是 joy，能让他忘掉接下来取铁的疼", "anchor": "Astir shoved a bottle of wine straight into my hands", "line": 133},
+    {"who": "Astir", "did": "当着至少 a dozen Fallen 用 blade 划开 Soren 胸口取出 iron shard", "anchor": "Astir took a blade to my chest", "line": 172},
+    {"who": "Soren", "did": "在 Fallen 等他拿出 book/curse 解脱他们的注视下承认自己再次失败", "anchor": "I had failed", "line": 217}
+  ],
+  "relations": [
+    "Astir 是在场的亲近同伴，扶住并替 Soren 取铁 — 依据短语: Astir stepping forward to catch me",
+    "Kalis 是 Fallen 中的 best Healer — 依据短语: Kalis, our best Healer",
+    "Soren 是 Fallen 注视和询问的目标，被称为 Soren the Blood Bane — 依据短语: posing Soren the Blood Bane",
+    "Fallen 曾跟随 princes 参战而受罚 — 依据短语: punishment for following the princes into war"
+  ],
+  "numbers": [
+    "a good mile away from home",
+    "nine sprawling districts",
+    "three mortal kingdoms",
+    "a couple of issues",
+    "At least a dozen other Fallen",
+    "The one thing that would help free them all"
+  ]
+}
