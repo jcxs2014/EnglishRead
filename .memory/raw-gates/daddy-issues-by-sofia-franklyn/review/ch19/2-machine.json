@@ -1,0 +1,340 @@
+{
+  "chapter": 19,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/non-fiction/daddy-issues-by-sofia-franklyn/ch19 chapter eighteen.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/non-fiction/daddy-issues-by-sofia-franklyn/text/ch19_chapter_eighteen.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "While we’re certainly proud of what we’ve accomplished and enjoy being part of the Barstool family, we can’t help but fe",
+          "ok": true,
+          "pos": 451
+        }
+      ],
+      "words": 57
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "Dave and Erika spend weeks refusing to set up a negotiation meeting—though they have no problem hitting us up for countl",
+          "ok": true,
+          "pos": 1643
+        }
+      ],
+      "words": 38
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "Five months after sending our initial email, and there’s still no sign of cooperation or recognition from Barstool. Alex",
+          "ok": true,
+          "pos": 2974
+        }
+      ],
+      "words": 42
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "Publishing episodes that we make a fraction on becomes too excruciating to bear. Why are we contributing quality content",
+          "ok": true,
+          "pos": 3602
+        }
+      ],
+      "words": 30
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "Ascending to Dave’s building’s rooftop, he makes a comment to Alex like she knows her way around, confirming my suspicio",
+          "ok": true,
+          "pos": 4742
+        }
+      ],
+      "words": 45
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "“Okay, so, nothing’s different,” Bruce confirms. He sees what I do—the offer to “own our IP after a year” isn’t really a",
+          "ok": true,
+          "pos": 5446
+        }
+      ],
+      "words": 59
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "He got the message, which was that as much as I need his support, I also need independence and freedom to voice my own c",
+          "ok": true,
+          "pos": 6627
+        }
+      ],
+      "words": 47
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "I think CHD can be re-created under a different name and network. To me, the value is in the talent (us) and the creativ",
+          "ok": true,
+          "pos": 7934
+        }
+      ],
+      "words": 51
+    },
+    {
+      "block": "原句9",
+      "no": 9,
+      "segments": [
+        {
+          "text": "I ask Alex to FaceTime me while I’m at Peter’s and remind myself to be nice. I tell her we can stay: “I can’t do this an",
+          "ok": true,
+          "pos": 9426
+        }
+      ],
+      "words": 38
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 70,
+        "关键词": 0,
+        "为什么这样写": 84,
+        "句子结构": 43,
+        "表达方式": 48
+      },
+      "cjk_ratio": {
+        "中文理解": 0.83,
+        "关键词": 0.0,
+        "为什么这样写": 0.91,
+        "句子结构": 0.21,
+        "表达方式": 0.47
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 65,
+        "关键词": 0,
+        "为什么这样写": 81,
+        "句子结构": 30,
+        "表达方式": 56
+      },
+      "cjk_ratio": {
+        "中文理解": 0.74,
+        "关键词": 0.0,
+        "为什么这样写": 0.91,
+        "句子结构": 0.14,
+        "表达方式": 0.56
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 71,
+        "关键词": 0,
+        "为什么这样写": 76,
+        "句子结构": 36,
+        "表达方式": 48
+      },
+      "cjk_ratio": {
+        "中文理解": 0.76,
+        "关键词": 0.0,
+        "为什么这样写": 0.92,
+        "句子结构": 0.17,
+        "表达方式": 0.56
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 51,
+        "关键词": 0,
+        "为什么这样写": 65,
+        "句子结构": 52,
+        "表达方式": 47
+      },
+      "cjk_ratio": {
+        "中文理解": 0.96,
+        "关键词": 0.0,
+        "为什么这样写": 0.73,
+        "句子结构": 0.21,
+        "表达方式": 0.51
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 78,
+        "关键词": 0,
+        "为什么这样写": 91,
+        "句子结构": 43,
+        "表达方式": 52
+      },
+      "cjk_ratio": {
+        "中文理解": 0.79,
+        "关键词": 0.0,
+        "为什么这样写": 0.92,
+        "句子结构": 0.16,
+        "表达方式": 0.52
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 101,
+        "关键词": 0,
+        "为什么这样写": 86,
+        "句子结构": 51,
+        "表达方式": 48
+      },
+      "cjk_ratio": {
+        "中文理解": 0.83,
+        "关键词": 0.0,
+        "为什么这样写": 0.92,
+        "句子结构": 0.19,
+        "表达方式": 0.48
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 63,
+        "关键词": 0,
+        "为什么这样写": 80,
+        "句子结构": 43,
+        "表达方式": 55
+      },
+      "cjk_ratio": {
+        "中文理解": 0.88,
+        "关键词": 0.0,
+        "为什么这样写": 0.88,
+        "句子结构": 0.18,
+        "表达方式": 0.47
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 101,
+        "关键词": 0,
+        "为什么这样写": 96,
+        "句子结构": 67,
+        "表达方式": 56
+      },
+      "cjk_ratio": {
+        "中文理解": 0.78,
+        "关键词": 0.0,
+        "为什么这样写": 0.92,
+        "句子结构": 0.22,
+        "表达方式": 0.55
+      }
+    },
+    {
+      "block": "原句9",
+      "cjk": {
+        "中文理解": 50,
+        "关键词": 0,
+        "为什么这样写": 86,
+        "句子结构": 49,
+        "表达方式": 55
+      },
+      "cjk_ratio": {
+        "中文理解": 0.74,
+        "关键词": 0.0,
+        "为什么这样写": 0.93,
+        "句子结构": 0.24,
+        "表达方式": 0.57
+      }
+    }
+  ],
+  "form": {
+    "h1": "19. Chapter Eighteen",
+    "h1_shape_ok": true,
+    "nav_count": 0,
+    "nav_count_ok": true,
+    "nav_counts": [
+      0
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "句子结构",
+      "表达方式"
+    ],
+    "blocks": 9,
+    "block_median": 8,
+    "block_range": [
+      5,
+      12
+    ],
+    "profile": "non-fiction",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "句子结构",
+      "表达方式"
+    ],
+    "profile_optional": [],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 9,
+    "quote_long": 0,
+    "segments": 9,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 1756,
+    "block_target": [
+      3,
+      5
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 28 章中位 8、最高 12（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

@@ -9,14 +9,14 @@ modified: "2026-12-13"
 
 - **出处**：Sofia Franklyn，*Daddy Issues: A Memoir*（Simon & Schuster，2026），Chapter Eighteen
 - **作者**：Sofia Franklyn，播客 *Call Her Daddy* 的共同创办者与主持人之一
-- **章节定位**：Part II 续篇，书内标为 Chapter Eighteen；写 Sofia 与 Alex 正式发信要求重谈与 Barstool 的交易结构，遭 Dave 与 Erika 数周至数月冷处理后转而以收入数据改写目标、用停更逼回谈判桌，再在 Dave 公寓会议上拆解低价所有权方案，并因留守与独立之争滑向对彼此的倦怠与让步
-- **字符数**：约 9,922（text/ 提取件，约 1,756 词）
+- **章节定位**：Part II 续篇，书内标为 Chapter Eighteen；写 Sofia 与 Alex 正式发信要求重谈与 Barstool 的交易结构，遭 Dave 与 Erika 数周至数月冷处理后转而以收入数据改写目标、用停更逼回谈判桌，再在 Dave 高楼公寓会议上拆解低价所有权方案，并因留守与独立之争滑向对彼此的倦怠与让步
+- **字符数**：9,922（text/ 提取件，1,756 词）
 - **一句话主旨**：重谈请求被拖延成消耗战，数据只能改变己方目标而换不来对方让步，最终连「我们是节目本身」也压不住两人对留守与独立的对立
-- **块数取舍**：本章约 1,756 词，篇幅建议约 4–7 块，本书已提交章中位 8 块、范围 5–12 块；谈判链有九个不可合并的转折（发信定性、拖延索取、五月数据、为无所有权节目供稿、公寓低价条件、所有权解码、伴侣划界、重建论、留守让步），取 9 块略超篇幅建议但仍在本书分布内，各块同段 30–59 词且不跨段缝合，故在此写明理由
+- **块数取舍**：本章 1,756 词，篇幅建议约 4–7 块，本书已提交章中位 8 块、范围 5–12 块；谈判链有九个不可合并的转折（发信定性、拖延索取、五月数据、为无所有权节目供稿、公寓低价条件、所有权解码、伴侣划界、重建论、留守让步），取 9 块略超篇幅建议但仍在本书分布内，各块同段 30–59 词且不跨段缝合，故在此写明理由
 
 ## 论证结构
 
-**核心论点**：本章把一次合同重谈写成消耗战的升级史。开头发信先用感激与遗憾把要求包装成结构问题，随后对方不接谈判却照收两人为 Barstool 做的内容交付，拖延本身成为对方的武器，期限前的重谈要求被无限期搁置。五个月无果后，Alex 的母亲算出 2018 年至少三百八十万美元的收入数据，目标随之从重谈条款改成理想离场：节目资产与社交账号归两人、双方互不以诽谤相胁。节目结尾借 Kesha 的 *Praying* 停更施压，Dave 才愿意在 Meatpacking 公寓见面，却只给出每人五十万美元、酒类权利不归两人、一年后才谈节目资产的条件，图穷匕见在于续约之后对方仍能永久从两人的名字与周边生意收费。Bruce 一句没有区别把这套方案定性为旧困局的变奏。谈判由此渗入 Peter 与 Sofia 的日常，再渗入 Sofia 与 Alex 之间，留守一派与独立一派互相证明对方在证明自己，友情被对立观点磨损，最后以 Sofia 在视频通话里同意留下、但拒绝在所有要点上让步作不彻底的收束。
+**核心论点**：本章把一次合同重谈写成消耗战的升级史。开头发信先用感激与遗憾把要求包装成结构问题，随后对方不接谈判却照收两人为 Barstool 做的内容交付，拖延本身成为对方的武器，期限前的重谈要求被搁置。五个月无果后，Alex 的母亲算出 2018 年至少三百八十万美元的收入数据，目标随之从重谈条款改成理想离场：节目资产与社交账号归两人、双方互不以诽谤相胁。节目结尾借 Kesha 的 *Praying* 停更施压，Dave 才愿意在 Meatpacking 高楼公寓见面，却只给出每人五十万美元、酒类权利不归两人、再留一年才给节目资产的条件，图穷匕见在于续约之后对方仍能永久从两人的名字与周边生意收费。Bruce 一句没有区别把这套方案定性为旧困局的变奏。谈判由此渗入 Peter 与 Sofia 的日常，再渗入 Sofia 与 Alex 之间，留守一派与独立一派互不相让地各自证明己方观点，友情被对立观点磨损，最后以 Sofia 在视频通话里同意留下、但拒绝在所有要点上让步作不彻底的收束。
 
 | 证据 | 类型 | 支撑什么 |
 |---|---|---|
@@ -24,10 +24,10 @@ modified: "2026-12-13"
 | 数周不设谈判会却照常索要与节目无关的发布与推广交付，只能改以邮件发出新条款 | 案例（叙述者自述） | 对方拖延与索取并行，邮件成为被迫的谈判渠道 |
 | 五个月后仍无合作迹象，Alex 母亲算出仅 2018 年至少三百八十万美元收入 | 案例（家庭测算） | 数据改变己方置信度与目标，但未带来对方回应 |
 | 为自己无所有权的节目资产每周供稿的痛苦，直言只赚零头难以忍受 | 案例（心理自述） | 停更施压的动机是供稿与所有权的落差 |
-| Meatpacking 公寓给出每人五十万美元、酒类权利不归两人、续约后多年才谈资产的条件 | 案例（会议转述） | 让步方案保留对方对未来收益的永久收取权 |
+| Meatpacking 高楼公寓给出每人五十万美元、酒类权利不归两人、再留一年才给资产的条件 | 案例（会议转述） | 让步方案保留对方对未来收益的永久收取权 |
 | Bruce 断言所谓一年后拥有节目资产与旧困局没有区别，续约仍永久收取周边与酒类收益 | 案例（第三方复核） | 所有权让步被解码为旧安排的变奏 |
 
-**论证脉络**：引入（回城二人如同一队、数月打磨草稿后按下发送）→ 定性请求（自豪与感激垫底，要求重看结构、多好的代表本可避免走样）→ 冷处理（Dave 只在直播里点名表收到不批准，Erika 以和善空话回避要点）→ 拖延索取（数周不设会议却照收非节目交付，转而以邮件提出自由做书与影视、五五分成、保底与酒类自由四项）→ 无果升级（律师只谈期限未到，两人认定对方怕付更多钱、怕被 Penn Entertainment 收购时丢掉最大节目）→ 数据改目标（五个月无回应，母亲算出八位数级收入，目标改为带走全部节目资产与账号、和平离场互不诽谤）→ 停更施压（借 Kesha 之歌收尾后停更，Dave 才邀见面）→ 低价拆解（公寓条件保留永久收取权，Bruce 定性为没有区别）→ 关系渗入（Peter 六小时会议中收声、划界退出，谈判成为三人的日常独白）→ 对立耗损（重建论对留守论互不相让，友情被磨穿）→ 落点（视频通话同意留下，但不肯在所有要点上屈服）
+**论证脉络**：引入（回城二人如同一队、数月打磨草稿后按下发送）→ 定性请求（自豪与感激垫底，要求重看结构、若当年更有经验的代表本可避免走样）→ 冷处理（Dave 只在直播里点名表收到不批准，Erika 以和善空话回避要点）→ 拖延索取（数周不设会议却照收非节目交付，转而以邮件提出自由做书与影视、五五分成、每人每年 100 万美元保底与酒类自由四项）→ 无果升级（律师只谈期限未到，两人认定对方怕付更多钱、怕被 Penn Entertainment 收购时丢掉最大节目）→ 数据改目标（五个月无回应，母亲算出仅 2018 年至少三百八十万美元收入，目标改为带走全部节目资产与账号、和平离场互不诽谤）→ 停更施压（借 Kesha 之歌收尾后停更，Dave 才邀见面）→ 低价拆解（公寓条件保留永久收取权，Bruce 定性为没有区别）→ 关系渗入（近六小时会议中 Peter 收声、划界退出，谈判成为 Sofia 头脑中的日常独白）→ 对立耗损（重建论对留守论互不相让，友情被磨穿）→ 落点（视频通话同意留下，但不肯在所有要点上屈服）
 
 **可质疑处**：
 1. 对方动机全是己方推断：怕多付钱、怕 Penn 收购谈判期间丢节目，都只经两人转述与律师转达，没有 Barstool 一方的直接文本，推断写得笃定，证据一侧单薄。
@@ -78,7 +78,7 @@ modified: "2026-12-13"
 
 **关键词**：fraction / excruciating to bear / contributing / week after week / ownership
 
-**为什么这样写**：两句之间从陈述滑向质问，忍耐的语法先断，供稿的理由随即被追问。fraction 把收益写成零头，ownership 缺席使每周的劳动失去终点。质问没有答案，停更的决定因此不是策略而是生理反应。
+**为什么这样写**：两句之间从陈述滑向质问，忍耐的语法先断，供稿的理由随即被追问。fraction 把收益写成零头，ownership 缺席使每周的劳动失去终点。质问没有答案，停更的念头由此被推到台前。
 
 **句子结构**：首句 Publishing episodes that we make a fraction on becomes too excruciating to bear，主语动名词后接定语从句限定节目，becomes too excruciating to bear 给出承受极限。第二句 Why are we contributing quality content, week after week, to an IP we have no ownership over? 反问句收尾，介词短语 week after week 插入频率，末尾定语从句点出所有权缺口。
 
@@ -86,11 +86,11 @@ modified: "2026-12-13"
 
 > **原句 5:** "Ascending to Dave’s building’s rooftop, he makes a comment to Alex like she knows her way around, confirming my suspicion. I don’t have time to process anything further before Dave starts the “meeting” with a lowball offer—$500,000 each with no alcohol ownership rights in perpetuity."
 
-**中文理解**：上到 Dave 大楼的顶层时，他对 Alex 说了句好像她很熟门熟路的话，印证了叙述者的猜测。她还没来得及细想，Dave 就以一份低价条件开启了这场「会议」，每人五十万美元，不附带任何永久有效的酒类所有权。
+**中文理解**：登上 Dave 大楼的天台时，他对 Alex 说了句好像她很熟门熟路的话，印证了叙述者的猜测。她还没来得及细想，Dave 就以一份低价条件开启了这场「会议」，每人五十万美元，不附带任何永久期限内的酒类所有权。
 
 **关键词**：knows her way around / confirming my suspicion / lowball offer / $500,000 each / alcohol ownership rights / perpetuity
 
-**为什么这样写**：上楼途中一句闲话先埋下两人关系的暗线，叙述者还没消化，低价条件已经砸下，流程感被写成突袭。会议一词带上引号，正式程序被写成包装。五十万美元与永不给酒类权利并置，报价的寒酸与条件的永久在一句内对撞。
+**为什么这样写**：上楼途中一句闲话先埋下两人关系的暗线，叙述者还没消化，低价条件已经砸下，流程感被写成突袭。会议一词带上引号，正式程序被写成包装。五十万美元与酒类权利永久不归并置，报价的寒酸与条件的永久在一句内对撞。
 
 **句子结构**：首句分词短语 Ascending to Dave’s building’s rooftop 前置伴随，主句 he makes a comment to Alex like she knows her way around 以比喻从句收尾，confirming my suspicion 分词给出印证。第二句 I don’t have time to process anything further before Dave starts the “meeting” 以时间从句衔接，破折号后 $500,000 each with no alcohol ownership rights in perpetuity 列出条件。
 
@@ -128,7 +128,7 @@ modified: "2026-12-13"
 
 **为什么这样写**：三句步步收紧，从可重建的断言落到价值归属的括号注释，括号里重复两遍的 us 把抽象的才华与创意钉回两个具体的人。对资产主张的让步紧接着以将来的重建抵消，失去名称被写成可以重新发明名称，已经做过很多次成为兜底证据。
 
-**句子结构**：首句 I think CHD can be re-created under a different name and network 主观判断引出重建可能，介词短语 under… 给出换名换网两项。第二句 To me, the value is in the talent (us) and the creative (us) 判定句以括号同位语重复锁定价值归属。第三句 Any phrases we popularize, like “unwell”—which Barstool has claim to—we will re-create and iterate… 名词从句作主语，破折号插入主张让步，just as we have already done many times before 类比收尾。
+**句子结构**：首句 I think CHD can be re-created under a different name and network 主观判断引出重建可能，介词短语 under… 给出换名换网两项。第二句 To me, the value is in the talent (us) and the creative (us) 判定句以括号同位语重复锁定价值归属。第三句 Any phrases we popularize, like “unwell”—which Barstool has claim to—we will re-create and iterate… 名词短语作主语，破折号插入主张让步，just as we have already done many times before 类比收尾。
 
 **表达方式**：re-created 是重造词，节目被写成可以重新长出来的东西；talent (us) 与 creative (us) 是同位括号词，抽象资产被当场翻译成两个人；iterate 是迭代词，口头禅的再生被写成节目工艺。
 
@@ -142,7 +142,7 @@ modified: "2026-12-13"
 
 **句子结构**：首句 I ask Alex to FaceTime me while I’m at Peter’s and remind myself to be nice 双动词并列，while 时间从句给出地点，to be nice 不定式给出自律目标。第二句 I tell her we can stay: 冒号引出引语，引语内 “I can’t do this anymore.” 短句收束耗竭，I just don’t want to roll over on all the points. 以否定收尾划界。
 
-**表达方式**：FaceTime 是视频通话词，谈判被写成隔着屏幕的疲惫交涉；remind myself to be nice 是自我提醒词，善意被写成需要刻意调用的资源；roll over 是翻身屈服词，让步被写成身体姿势，拒绝被写成不倒下。
+**表达方式**：FaceTime 是视频通话词，谈判被写成隔着屏幕的疲惫交涉；remind myself to be nice 是自我提醒词，善意被写成需要刻意调用的资源；roll over 是翻身屈服词，让步被写成身体姿势。
 
 ## 本章词汇
 
@@ -190,4 +190,4 @@ modified: "2026-12-13"
 
 ## 一句话总结
 
-本章从两人在凌晨以爱意互勉随后于上午十点向 Dave 与 Erika 发出结构重谈信起步，经数周不设会议却照收非节目交付的冷处理、律师以尚未到期为由的挡回、Alex 母亲算出 2018 年至少三百八十万美元收入后转谈理想离场，再以 Kesha 之歌收尾停更逼回谈判，终在 Meatpacking 公寓里看清五十万美元与永久酒类权利的低价方案不过是旧局变奏，最终因重建与留守之争在 FaceTime 里以可以留下但不全面让步收束。
+本章从两人在前一晚以爱意互勉、随后于次日上午十点向 Dave 与 Erika 发出结构重谈信起步，经数周不设会议却照收非节目交付的冷处理、律师以尚未到期为由的挡回、Alex 母亲算出 2018 年至少三百八十万美元收入后转谈理想离场，再以 Kesha 之歌收尾停更逼回谈判，终在 Meatpacking 高楼公寓里看清五十万美元与永久酒类权利的低价方案不过是旧局变奏，最终因重建与留守之争在 FaceTime 里以可以留下但不全面让步收束。
