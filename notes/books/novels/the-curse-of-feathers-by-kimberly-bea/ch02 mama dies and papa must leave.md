@@ -73,3 +73,6 @@ modified: "2026-12-13"
 | overhead | 在头顶上 | When Mama died, the sun ceased to shine overhead. |
 | shout | 喊叫 | There was no singing, no shouting, no chasing each other about the palace grounds. |
 | cushions | 坐垫 | The food we ate tasted like dust; the stools we sat upon, no matter how soft the velvet cushions, felt like stones beneath our flesh. |
+
+## 一句话总结
+母亲去世后七个孩子在众人注视下守丧，父亲被牧师的续弦提议催促，又宣布必须赶赴迪特马申，埃莉萨在幻象中看见他失去母亲的红围巾、被巨大阴影笼罩。
