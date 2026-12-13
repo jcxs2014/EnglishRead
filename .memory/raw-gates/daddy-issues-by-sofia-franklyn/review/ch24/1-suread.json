@@ -1,0 +1,56 @@
+{
+ "chapter": "ch24",
+ "source": "notes/books/non-fiction/daddy-issues-by-sofia-franklyn/text/ch24_chapter_twenty_three.txt",
+ "method": "R1 只读 text/ 素读（子代理产出，主会话程序化复核 anchor 区间）",
+ "facts": [
+  {
+   "fact": "Sofia 聘请了一位年轻的公关，她的客户包括 Emma Stone 等名人。",
+   "anchor": "I hire a publicist who’s young but has celebrity clientele like Emma Stone.",
+   "start": 323,
+   "end": 398
+  },
+  {
+   "fact": "Cadence13 与 Sofia 签约两年，保底五十万零一美元，比 Alex 在 Barstool 的新单人薪水多正好一美元。",
+   "anchor": "They agree to a two-year deal with a minimum guarantee of $500,001.",
+   "start": 3899,
+   "end": 3966
+  },
+  {
+   "fact": "Sofia 在 Park City 租了 Airbnb，当作写作修行兼内容闭关，没有第一集准备好无人离开。",
+   "anchor": "I’ll rent an Airbnb in Park City",
+   "start": 5571,
+   "end": 5603
+  },
+  {
+   "fact": "Sofia 在机场接上 Muji 和他的女友 Layla。",
+   "anchor": "At the airport, I pick up Muji and his girlfriend, Layla",
+   "start": 5719,
+   "end": 5775
+  },
+  {
+   "fact": "Sofia 为同一段开场录了八十七遍，却把每一遍都报废了。",
+   "anchor": "recording eighty-seven takes of the same intro only to scrap every single one",
+   "start": 4919,
+   "end": 4996
+  },
+  {
+   "fact": "Sofia 把自己的新节目命名为 Sofia with an F。",
+   "anchor": "I name it Sofia with an F",
+   "start": 14876,
+   "end": 14901
+  },
+  {
+   "fact": "Alex 把 Call Her Daddy 的官方名称改为 Alex Cooper’s Call Her Daddy。",
+   "anchor": "Alex changes the official name of Call Her Daddy to Alex Cooper’s Call Her Daddy.",
+   "start": 14983,
+   "end": 15064
+  },
+  {
+   "fact": "Ben 告诉 Sofia，Alex 与 Spotify 签了历史性的三年独家协议，价值六千万美元。",
+   "anchor": "a historic three-year exclusive for $60 million.",
+   "start": 18781,
+   "end": 18829
+  }
+ ],
+ "check": "anchor[start:end]==anchor 逐条通过"
+}
