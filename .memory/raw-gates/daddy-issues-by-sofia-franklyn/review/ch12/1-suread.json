@@ -1,0 +1,50 @@
+{
+ "chapter": "ch12",
+ "source": "notes/books/non-fiction/daddy-issues-by-sofia-franklyn/text/ch12_chapter_eleven.txt",
+ "method": "R1 只读 text/ 素读（子代理产出，主会话程序化复核 anchor 区间）",
+ "facts": [
+  {
+   "fact": "Alex 与 Sofia 决定早上 9:00 到 Barstool 办公室，并于早上 7:00 起床。",
+   "anchor": "Alex and I decide 9:00 a.m. is neutral ground, so we get up at 7:00 a.m.",
+   "start": 261,
+   "end": 333
+  },
+  {
+   "fact": "Alex 向同事介绍 Sofia Franklyn 是她最好的朋友。",
+   "anchor": "This is my best friend, Sofia Franklyn.",
+   "start": 1459,
+   "end": 1498
+  },
+  {
+   "fact": "五分钟后，Dave 带着自己的摄像人员出现在 Sofia 与 Alex 面前。",
+   "anchor": "After five minutes dipping in and out of vlogs, Dave appears with his own camera guy",
+   "start": 1502,
+   "end": 1586
+  },
+  {
+   "fact": "Sofia 告诉采访者她上的是 University of Utah。",
+   "anchor": "The University of Utah.",
+   "start": 2720,
+   "end": 2743
+  },
+  {
+   "fact": "Sofia 说她自己不是 Mormon，但她的家人是 Mormon。",
+   "anchor": "No, but my family is.",
+   "start": 2946,
+   "end": 2967
+  },
+  {
+   "fact": "Gaz 让一个叫 Tommy Smokes 的小伙子挪开，给 Sofia 与 Alex 腾地方。",
+   "anchor": "Gaz tells a kid named Tommy Smokes to move over and make room for us.",
+   "start": 4336,
+   "end": 4405
+  },
+  {
+   "fact": "Sofia 与 Alex 签署了 talent employment agreement。",
+   "anchor": "signing a talent employment agreement",
+   "start": 5819,
+   "end": 5856
+  }
+ ],
+ "check": "anchor[start:end]==anchor 逐条通过"
+}

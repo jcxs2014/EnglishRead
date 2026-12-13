@@ -10,9 +10,9 @@ modified: "2026-12-13"
 - **出处**：Sofia Franklyn，*Daddy Issues: A Memoir*（Simon & Schuster，2026），Chapter Eleven
 - **作者**：Sofia Franklyn，播客 *Call Her Daddy* 的共同创办者与主持人之一
 - **章节定位**：书内标为 Chapter Eleven；承接上一章定名 *Call Her Daddy* 并完成两场录音后，叙述者写自己与 Alex 首入 Barstool 办公室的第一天：被全屋围观拍摄、被拦访盘问、找不到座位、靠同事让位挤出工位、听满屋行话，最终在唯一正式事务里签下艺人雇佣协议
-- **字符数**：约 6,222（text/ 提取件，约 1,100 词）
+- **字符数**：6,222（text/ 提取件，1,100 词）
 - **一句话主旨**：入职第一天没有流程只有镜头：电梯开门满屋男人、绿幕前有人在拍、全屋目光先盯上来，Alex 把笑声音量和身体全放大，Sofia 却在镜头前问自己不好看会不会被开除；采访追到家人是否支持、摩门与 soaking 只挤出几句短答，找座位靠 Tommy Smokes 让位、找话题靠偷听调侃，整天非正式到最后只剩一张协议最正式，接受露骨言行的条款在草草签名里落定
-- **块数取舍**：本章约 1,100 词按篇幅档仅建议 2–4 块，但对话段极碎、一句一段无法跨段合并，且入场、表演差、找位、安顿、签字五环缺一环就断链，故按本书中位 8 块附近取 9 块覆盖全章，其中采访盘问与行话清单压进证据表转述，未为凑数逐句切块
+- **块数取舍**：本章 1,100 词按篇幅档仅建议 2–4 块，但对话段极碎、一句一段无法跨段合并，且入场、表演差、找位、安顿、签字五环缺一环就断链，故按本书中位 8 块附近取 9 块覆盖全章，其中采访盘问与行话清单压进证据表转述，未为凑数逐句切块
 
 ## 论证结构
 
@@ -22,9 +22,9 @@ modified: "2026-12-13"
 |---|---|---|
 | Dave 只说周一来、不给时间，两人定 9:00 a.m. 为 neutral ground、7:00 起床化妆对镜 | 案例（入场准备） | 入职无流程表，只有两人自定的报到时间和起床时间 |
 | 电梯开门满屋男人、绿幕女孩被聚光灯与提词器围拍；Sofia 感到 room stare、对视怕、低头怕显弱；Sofia 自我介绍被 Alex 接管成 best friend | 案例（现场） | 进门即入镜，注视先于欢迎，身份由同伴代报 |
-| Alex 放大 smile、laugh、volume、hand motions 与 maaaybe 的耸肩甩发，Sofia 却命令自己 act normal 并担心不好看被开除 | 案例（对照） | 同一镜头前一人在加码表演、一人在担心饭碗 |
-| 采访追 finance、学校、Utah 与 Mormon 家人，Sofia 答 family 支持、否认自己是信徒并补 only 说 not into soaking，笑声后注意力回到 Dave 身上 | 案例（原话） | 身份被当场盘问，短答与玩笑救场仍显紧张 |
-| 无座位可坐、后墙也无空位，Erika 让 Gaz 带下楼，Tommy Smokes 让位、Gaz 拖来椅子；两人不好意思问 Wi-Fi 密码只能聊下期内容，办公室语言从 swearing 到 brick by brick、content brain 列满 sports 俚语 | 案例（安顿） | 工位与行话都要现场挤、现场听，融入靠让位与偷听 |
+| Alex 放大 smile、laugh、volume、hand motions 与 maaaybe 的转肩甩发，Sofia 却命令自己 act normal 并担心不好看被开除 | 案例（对照） | 同一镜头前一人在加码表演、一人在担心饭碗 |
+| 采访追 finance、学校、Utah 与 Mormon 家人，Sofia 答 family 支持、否认自己是信徒并接着说 not into soaking，笑声后注意力回到 Dave 身上 | 案例（原话） | 身份被当场盘问，短答与玩笑救场仍显紧张 |
+| 无座位可坐、连能靠的空墙也不剩，Erika 让 Gaz 带下楼，Tommy Smokes 让位、Gaz 拖来椅子；两人不好意思问 Wi-Fi 密码只能聊下期内容，办公室语言从 swearing 到 brick by brick、content brain 列满 sports 俚语 | 案例（安顿） | 工位与行话都要现场挤、现场听，融入靠让位与偷听 |
 | 唯一正式事务是签 talent employment agreement，条款写明接受 sex、gender、race 等话题的露骨言行；Sofia 没时间细想就落下 sloppy signature，Bring it on, I guess | 案例（文件） | 荒诞一天以条款落定，入职等于接受被拍与被骂的日常 |
 
 **论证脉络**：引入（Dave 只给周一、不给时间，9:00 定为 neutral ground、7:00 起床）→ 入场（电梯男人海、绿幕拍摄、全屋注视、被拦自我介绍）→ 表演差（Alex 放大体量对 Sofia 怕不好看被开除）→ 盘问（finance、学校、Mormon 家人、soaking 短答）→ 悬置（访谈后无处可去、无座位可坐、连厕所都怕被拍）→ 安顿（Gaz 绕圈、Tommy 让位、拖椅、Wi-Fi 密码、偷听 roasting 话题、行话清单）→ 落点（签协议、草草落笔收尾）
@@ -42,7 +42,7 @@ modified: "2026-12-13"
 
 **关键词**：come in on Monday / give a time / neutral ground / get up at 7:00 a.m. / not rushed
 
-**为什么这样写**：老板只给日期、不给时间，两人把九点谈成 neutral ground：早到显献媚、迟到显失礼，中间点最安全。七点起床的决定把两小时先花给化妆收拾，焦虑还没进办公室就已经在对镜找位置。入职的不确定被一句时间协商说清，这也为后文全天无流程定调：时间靠猜，工位靠挤，规矩靠现场听。
+**为什么这样写**：老板只给日期、不给时间，两人把九点谈成 neutral ground：不早不晚，先避开显眼的报到时间。七点起床只为不匆忙，先对镜化妆收拾，焦虑还没进办公室就已经在对镜找位置。入职的不确定被一句时间协商说清，这也为后文全天无流程定调：时间靠猜，工位靠挤，规矩靠现场听。
 
 **句子结构**：首句 Dave tells us to come in on Monday 主干后接 but 转折，doesn’t give a time or any other details 双宾语否定把信息缺口列满；次句 Alex and I decide 后接 9:00 a.m. is neutral ground 同位句定性，so 因果连用，we get up at 7:00 a.m. so we’re not rushed 一句里起床与不匆忙互为因果。
 
@@ -50,7 +50,7 @@ modified: "2026-12-13"
 
 > **原句 2:** "The elevator opens up to a sea of dudes. There’s one girl sitting in front of a green screen illuminated by a huge spotlight, directed by two cameramen and a teleprompter."
 
-**中文理解**：电梯门开开，满眼是男人。其中一个女孩坐在绿幕前，被巨大的聚光灯照着，两名摄像师和一台提词器对着她。
+**中文理解**：电梯门一开，满眼是男人。其中一个女孩坐在绿幕前，被巨大的聚光灯照着，两名摄像师和一台提词器对着她。
 
 **关键词**：sea of dudes / green screen / illuminated / spotlight / teleprompter
 
@@ -74,11 +74,11 @@ modified: "2026-12-13"
 
 > **原句 4:** "She’s not saying anything out of the ordinary, but she’s making everything about her bigger. Her smile, her laugh, her volume, her hand motions. She jerks her body around, exaggerating her delivery of everything, even a word like maaaybe, pairing it with a little shoulder roll and hair flip."
 
-**中文理解**：Alex 说的没什么出格，但她把关于自己的一切都放大：笑容、笑声、音量、手势。她猛地扭动身体，夸张地表达每一句话，连 maaaybe 一个词都配上小小的耸肩和甩发。
+**中文理解**：Alex 说的没什么出格，但她把关于自己的一切都放大：笑容、笑声、音量、手势。她猛地扭动身体，夸张地表达每一句话，连 maaaybe 一个词都配上小小的转肩和甩发。
 
 **关键词**：out of the ordinary / bigger / volume / hand motions / jerks her body around / maaaybe
 
-**为什么这样写**：内容和表演被切成两句：话不特别，体量特别大。清单从笑容排到手势，全是镜头能直接收进去的东西，说明 Alex 在镜头前先调身体、再说话。连 maaaybe 都要配耸肩甩发，节目含量靠肢体先行，这与叙述者随后担心自己不好看会不会被开除形成同场对照。
+**为什么这样写**：内容和表演被切成两句：话不特别，体量特别大。清单从笑容排到手势，全是镜头能直接收进去的东西，说明 Alex 在镜头前先调身体、再说话。连 maaaybe 都要配转肩甩发，节目含量靠肢体先行，这与叙述者随后担心自己不好看会不会被开除形成同场对照。
 
 **句子结构**：首句 She’s not saying anything out of the ordinary, but she’s making everything about her bigger 双现在时转折，内容与体量相对；次句 Her smile, her laugh, her volume, her hand motions 名词碎片四连、无谓语，靠标点并列堆量；末句 She jerks her body around 主干后接 exaggerating 分词，even 短语逐步加码，like maaaybe 举例，再以 pairing it with a little shoulder roll and hair flip 分词收尾。
 
@@ -92,7 +92,7 @@ modified: "2026-12-13"
 
 **为什么这样写**：三连问从模仿、到理解、到后果步步升级，落点在 get fired 上，把镜头焦虑推到饭碗。entertaining to watch 把工作标准说成好不好看，不谈能力、只谈可看性，首日观察就此被翻译成生存问题。like 插入词暴露她连担心都说得磕巴，问句越短，怕得越直。
 
-**句子结构**：首二句并排写镜头效果：Her blond hair looks lighter on camera 以 looks 系表加比较级 lighter 定性，Her whole face, actually, is lit up 用 actually 插入语与被动式补亮度；后三问收束：首问 Am I supposed to be doing the same thing 用 supposed to 接进行时不定式，问是否跟做；次问 What is this? 短句停顿换气；末问 Do I, like, get fired if I’m not entertaining to watch 条件从句接后果，like 插入破折代替，问句在被开除上落地。
+**句子结构**：首二句并排写镜头效果：Her blond hair looks lighter on camera 以 looks 系表加比较级 lighter 定性，Her whole face, actually, is lit up 用 actually 插入语与被动式补亮度；后三问收束：首问 Am I supposed to be doing the same thing 用 supposed to 接进行时不定式，问是否跟做；次问 What is this? 短句停顿换气；末问 Do I, like, get fired if I’m not entertaining to watch 条件从句接后果，like 作插入语，问句在被开除上落地。
 
 **表达方式**：lighter on camera 把发色变化写成镜头功劳，不是染发而是灯光；lit up 的被动式把整张脸写成被点亮的屏幕，Alex 在镜头里自带发亮；supposed to 是应该类词，模仿有了义务感，像漏了一项作业；entertaining to watch 的不定式短语把好看当岗位要求，不写为什么好看，只写不好看的代价；get fired 直白口语与前两问的犹豫对照，怕字在最后一问落地。
 
@@ -102,7 +102,7 @@ modified: "2026-12-13"
 
 **关键词**：not a single / empty / sitting on the floor / backs against the wall / open wall
 
-**为什么这样写**：手续还没办，空间先满员：椅子、沙发、地板、墙面逐层清点全部占满，新人连落脚的地方都要等。地板上背靠墙的人说明拥挤不是针对新人，而是全屋常态，老员工也坐在地上办公。稀缺感在这一段里有了具体清单，后文让位才有分量。
+**为什么这样写**：手续还没办，空间先满员：椅子、沙发、地板、墙面逐层清点全部占满，新人连落脚的地方都要等。地板上背靠墙的人说明拥挤不是针对新人，而是全屋常态，其他男同事也坐在地板上。稀缺感在这一段里有了具体清单，后文让位才有分量。
 
 **句子结构**：首句 Not a single chair or sofa is empty 否定量词句，数到零；次句 Other guys are sitting on the floor with their backs against the wall 现在进行加 with 短语补姿势；末句 There’s not even any more open wall to lean on 以 even 加 more 层层否定，to lean on 不定式收尾，靠墙也算资源。
 
@@ -110,7 +110,7 @@ modified: "2026-12-13"
 
 > **原句 7:** "She instructs Gaz to take us back downstairs and find us a place to work. After circling around for the second time, Gaz tells a kid named Tommy Smokes to move over and make room for us."
 
-**中文理解**：Erika 让 Gaz 带她们下楼，找个地方工作。绕了第二圈之后，Gaz 让一个叫 Tommy Smokes 的小孩挪开地方，给她们腾位。
+**中文理解**：Erika 让 Gaz 带她们下楼，找个地方工作。绕了第二圈之后，Gaz 让一个叫 Tommy Smokes 的小伙子挪开地方，给她们腾位。
 
 **关键词**：instructs / back downstairs / circling around / second time / move over / make room
 
@@ -122,7 +122,7 @@ modified: "2026-12-13"
 
 > **原句 8:** "We open our laptops, but are too shy to ask for the Wi-Fi password, so we start talking about the content for next week’s episode. I hear a kid near us say something about Amy Schumer roasting Tom Brady."
 
-**中文理解**：她们打开笔记本，却不好意思问 Wi-Fi 密码，于是开始聊下期节目内容。听见旁边一个小孩说 Amy Schumer 调侃 Tom Brady 的事。
+**中文理解**：她们打开笔记本，却不好意思问 Wi-Fi 密码，于是开始聊下期节目内容。听见旁边一个小伙子说 Amy Schumer 调侃 Tom Brady 的事。
 
 **关键词**：too shy to ask / Wi-Fi password / next week’s episode / roasting
 
