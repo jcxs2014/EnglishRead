@@ -1,0 +1,56 @@
+{
+ "chapter": "ch08",
+ "source": "notes/books/non-fiction/daddy-issues-by-sofia-franklyn/text/ch08_chapter_seven.txt",
+ "method": "R1 只读 text/ 素读（子代理产出，主会话程序化复核 anchor 区间）",
+ "facts": [
+  {
+   "fact": "Sofia 与 Taylor 约好当晚见面，Taylor 晚到了四十五分钟。",
+   "anchor": "We make plans to meet that evening, which she shows up forty-five minutes late for.",
+   "start": 2071,
+   "end": 2154
+  },
+  {
+   "fact": "Sofia 向 Taylor 倾诉自己的 $1,875 单间房租在她的 $55,000 年薪面前难以负担。",
+   "anchor": "starting with the $1,875 studio rent I can’t afford on my $55,000 salary.",
+   "start": 2659,
+   "end": 2732
+  },
+  {
+   "fact": "Taylor 在一周后给 Sofia 发短信提议合租，称她的朋友 Alex 正在找第三位室友。",
+   "anchor": "my friend alex is looking for a third roommate",
+   "start": 3746,
+   "end": 3792
+  },
+  {
+   "fact": "Sofia 与 Alex 互相发了两周消息后，约好实地看房，并连排预订了三处看房。",
+   "anchor": "After two weeks of spamming each other, we finally make a plan to tour places and book three in-person showings back-to-back.",
+   "start": 4720,
+   "end": 4845
+  },
+  {
+   "fact": "Sofia 与 Alex 看房至 157 Suffolk Street 时对视，Alex 说应该租下这套。",
+   "anchor": "We lock eyes during our tour of 157 Suffolk Street.",
+   "start": 7123,
+   "end": 7174
+  },
+  {
+   "fact": "Sofia 打电话告诉妈妈她租下了那套公寓里第二小的房间；该房略大于 Alex 的房间且有窗。",
+   "anchor": "I call my mom and tell her the news—I’m taking the second-smallest room",
+   "start": 7315,
+   "end": 7386
+  },
+  {
+   "fact": "Sofia 在搬家日带着一张床垫、一个床架和两袋枕头与被褥到达公寓。",
+   "anchor": "I show up on move-in day with a mattress, a bed frame, and two garbage bags stuffed with my pillows and comforter.",
+   "start": 8353,
+   "end": 8467
+  },
+  {
+   "fact": "Alex 在 Gotham 杂志工作、Sofia 仍在 Morgan Stanley，两人工作时间表相似、下班后互相陪伴。",
+   "anchor": "Alex and I work similar schedules, her at Gotham magazine while I’m still at Morgan Stanley.",
+   "start": 12227,
+   "end": 12319
+  }
+ ],
+ "check": "anchor[start:end]==anchor 逐条通过"
+}

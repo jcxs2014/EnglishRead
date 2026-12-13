@@ -10,7 +10,7 @@ modified: "2026-12-13"
 - **出处**：Sofia Franklyn，*Daddy Issues: A Memoir*（Simon & Schuster，2026），Chapter Seven
 - **作者**：Sofia Franklyn，播客 *Call Her Daddy* 的共同创办者与主持人之一
 - **章节定位**：Part II 纽约落脚段，书内标为 Chapter Seven；承接上一章在摩根士丹利入职、受 Ben Parker 纠缠的处境，转向 Via 拼车上认识 Taylor，进而经 Taylor 介绍认识 Alex、两人合租 157 Suffolk Street，完成从 $1,875 单间到三人合租第一间房的搬迁
-- **字符数**：约 12,462（text/ 提取件，约 2,257 词）
+- **字符数**：12,462（text/ 提取件，2,257 词）
 - **一句话主旨**：Sofia 在纽约的落脚不再靠仓库而靠合租：Via 车上与同为宿醉的 Taylor 互加号码，孤独地抓住新朋友，再经 Taylor 牵线与 Alex 两周文本互撸、一天看房当天定房，搬家当天却被锁在门外，最后在「The 301」与下班后回家相对中把纽约从需要逃离之地写成 shared center
 
 ## 论证结构
@@ -24,7 +24,7 @@ modified: "2026-12-13"
 | Taylor 迟到四十五分钟、称与 HR 谈话不便细说，却掏出 Daily Mail 关于性骚扰诉讼的头条给她看；Sofia 坦白 $1,875 房租超出 $55,000 年薪、怕讨饭或搬回家 | 案例（晚间约见与坦白） | 新朋友的「mess」被写成可互相倾倒的容器，金钱窟窿与孤独被摆到同一层级，crave a friend 压过 purpose |
 | Taylor 介绍 Alex 找第三个室友，Sofia 与 Alex 两周在 StreetEasy 互发三居房源，面谈当天填满闲聊并决定租下 157 Suffolk Street，Sofia 拿第二小带窗房 | 案例（牵线、文本与定房） | 合租动机同时算孤立风险与租金账，关系先在文本里排练亲密，定房速度本身即信任证据 |
 | 搬家当天 Sofia 带床垫到五楼却被锁门外，Alex 回 Pennsylvania、Lauren 不在城，靠搬家工从侧门解开死栓 | 案例（搬家事故） | 临时同盟的后勤缝隙立刻显形：人到了，门没开，两个室友都够不着 |
-| Alex 父母两天后开车进城帮搬却提前三十分钟离开、未与 Sofia 见面；此后公寓命名 The 301、卧室门敞开到睡前，Lauren 多睡男友处少露面 | 案例（入住余波） | 归属感靠两人内部的开门与玩笑维持，第三人 Lauren 与 Alex 原生家庭都被隔离在共同中心之外 |
+| Alex 父母两天后开车进城帮搬、提前三十分钟离开、未与 Sofia 见面；此后公寓命名 The 301、卧室门敞开到睡前，Lauren 多睡男友处少露面 | 案例（入住余波） | 归属感靠两人内部的开门与玩笑维持，第三人 Lauren 与 Alex 原生家庭都被隔离在共同中心之外 |
 
 **论证脉络**：引入（每晚发誓坐地铁、早上慌乱改乘 Via，拼车八人同行）→ 车厢初遇（宿醉、靠鼻呼吸的窘迫，与同龄 corporate girl 因同在 Midtown、同为 hungover 而尖叫共鸣，递手机存号码）→ 晚间兑现（Taylor 迟到四十五分钟、HR 字样不便说，掏出 Daily Mail 性骚扰诉讼头条，Sofia 摊开 $1,875 房租与 $55,000 薪水的差额与 crave a friend）→ 牵线（Taylor 文本提议、Sofia 权衡 two-against-one 与三人分摊租金，Alex 现身为 Mets 球员前女友、IG 走红）→ 文本排练（两周 !!! 与 -ily 互染、StreetEasy 互发房源、背对背约三场看房）→ 面谈定房（Lower East Side 见面即 familiar、坦白恨工作与妈妈断供，157 Suffolk Street 当场拍板，Sofia 拿第二小带窗房、最大房留给未见面的 Lauren）→ 落点（搬家锁门靠侧门死栓破局，Alex 父母提前离场，公寓命名 The 301 成为两人中心，Lauren 缺席，结尾以两人同为 corporate desk、下班回家相对收束）
 
