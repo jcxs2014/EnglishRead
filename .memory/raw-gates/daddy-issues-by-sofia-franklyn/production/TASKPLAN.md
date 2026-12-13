@@ -32,9 +32,9 @@
 | ch20 | Chapter Nineteen | ch20_chapter_nineteen.txt | Part II | 未写 | | |
 | ch21 | Chapter Twenty | ch21_chapter_twenty.txt | Part II | 未写 | | |
 | ch22 | Chapter Twenty-One | ch22_chapter_twenty_one.txt | Part III | 未写 | | |
-| ch23 | Chapter Twenty-Two | ch23_chapter_twenty_two.txt | Part III | 未写 | | |
-| ch24 | Chapter Twenty-Three | ch24_chapter_twenty_three.txt | Part III | 未写 | | |
-| ch25 | Chapter Twenty-Four | ch25_chapter_twenty_four.txt | Part III | 未写 | | |
+| ch23 | Chapter Twenty-Two | ch23_chapter_twenty_two.txt | Part III | 已写 | 2a5e2c907 | |
+| ch24 | Chapter Twenty-Three | ch24_chapter_twenty_three.txt | Part III | 已写 | 2a5e2c907 | |
+| ch25 | Chapter Twenty-Four | ch25_chapter_twenty_four.txt | Part III | 已写 | 2a5e2c907 | |
 | ch26 | Chapter Twenty-Five | ch26_chapter_twenty_five.txt | Part III | 未写 | | |
 | ch27 | Chapter Twenty-Six | ch27_chapter_twenty_six.txt | Part III | 未写 | | |
 | ch28 | Chapter Twenty-Seven | ch28_chapter_twenty_seven.txt | Part III | 未写 | | |
