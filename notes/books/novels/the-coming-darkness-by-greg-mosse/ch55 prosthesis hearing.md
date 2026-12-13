@@ -21,7 +21,7 @@ modified: "2026-12-13"
 
 > **原句 2:** "Amaury lifted his arm onto the desk and pulled back his right sleeve, revealing an ugly rubber prosthesis. ‘This is the result of those shots,’ he said quietly."
 **中文理解**：Amaury把手臂抬到桌上，拉回右袖，露出一只丑陋的橡胶义肢；他安静地说，这就是那些子弹的结果。
-**关键词**：prosthesis / revealed / result of those shots
+**关键词**：prosthesis / revealing / result of those shots
 **为什么这样写**：证物先于证词出现，安静的语气与露出的义肢形成强度差；一句话把第35章的四枪落点直接钉到听证桌上。
 **读者视角提示**：注意他此刻还没有摘下义肢亮残端——那在后文Delta弃权之后才发生，两次展示的强度不同。
 
@@ -67,9 +67,9 @@ modified: "2026-12-13"
 ### ⭐ 常用
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
-| inquiry | 调查、讯问 | Let us proceed to the direct evidence. |
+| inquiry | 调查、讯问 | the inquiry is void or, at the very least, moot. |
 | abstain | 弃权、回避 | ‘We will abstain from judgement.’ |
-| evidence | 证据 | Let us proceed to the direct evidence. |
+| evidence | 证据 | ‘Wait for the end of the evidence,’ the assessor told him sharply. |
 
 ## 一句话总结
 听证播放随身录像并当庭亮出义肢残端，Fayard与Delta以管辖权与 inactive 状态质疑调查效力而Amaury当面对质规划疏忽，Fayard以二十厘米容差辩护后仅定七日再审、Alex断言太晚。

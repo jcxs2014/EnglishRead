@@ -61,7 +61,7 @@ modified: "2026-12-13"
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
 | plausible | 说得过去的、可信的 | If challenged, he could find a plausible explanation for Al-Fathi’s disappearance. |
-| disposal | 处置、处理 | the disposal of Al-Fathi’s body. |
+| evidence | 证据 | By now, there would be no evidence of the crime. |
 | suppressor | 消音器 | equipped with a sound suppressor on its threaded barrel. |
 
 ### ⭐ 常用

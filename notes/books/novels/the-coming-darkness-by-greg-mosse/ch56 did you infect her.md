@@ -67,7 +67,7 @@ modified: "2026-12-13"
 ### ⭐ 常用
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
-| inquiry | 调查、询问 | the inquiry is void or, at the very least, moot. |
+| inquiry | 调查、询问 | Alex waited for him, and picked up the conversation that had been interrupted by the resumption of the inquiry. |
 | evidence | 证据 | What if Fayard challenged him to provide this evidence? |
 | six-to-five | 六比五（赔率） | Without Fayard’s support, the odds were six-to-five against, as always. |
 

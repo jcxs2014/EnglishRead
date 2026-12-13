@@ -68,7 +68,7 @@ modified: "2026-12-13"
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
 | extension | 扩建、延伸 | They were on their way to Al-Jaghar to speak at the official opening of the extension to the solar array. |
-| ceremony | 仪式、典礼 | The Mayor of Benghazi regrets that he is unable to attend the ceremony at Tahadath ’ila Al-Nujum. |
+| ceremony | 仪式、典礼 | ‘The Mayor of Benghazi regrets,’ said Staff Officer Noori, ‘that he is unable to attend the ceremony at Tahadath ’ila Al-Nujum.’ |
 | banquet | 宴会 | ‘The banquet will begin at the conclusion of your speeches celebrating the extension to the Great Solar Array.’ |
 
 ## 一句话总结

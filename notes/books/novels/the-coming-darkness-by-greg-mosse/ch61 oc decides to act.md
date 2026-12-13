@@ -61,7 +61,7 @@ modified: "2026-12-13"
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
 | secession | 脱离、独立 | Since the secession of Cyrenia, Egypt had no longer had to cope with a conflagration on its western border. |
-| detention | 拘留、扣留 | But the frontier guards had responded by putting her in detention with a jug of water and a loaf of stale bread. |
+| analogue | 模拟的（非数字的） | He didn’t know it, but the fact he was speaking over analogue radio was important. |
 | improvised | 临时制作的、凑合的 | The man swung his improvised crutch at her head. |
 
 ### ⭐ 常用
