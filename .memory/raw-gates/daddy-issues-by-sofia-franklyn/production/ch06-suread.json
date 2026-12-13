@@ -1,0 +1,61 @@
+{
+ "book": "daddy-issues-by-sofia-franklyn",
+ "chapter": "ch06",
+ "text": "notes/books/non-fiction/daddy-issues-by-sofia-franklyn/text/ch06_chapter_five.txt",
+ "facts": [
+  {
+   "fact": "Sofia 失业后拼命找工作、群发求职短信给包括 Jax 在内的联系人",
+   "anchor": "I’m desperate to get a real job",
+   "start": 17,
+   "end": 48
+  },
+  {
+   "fact": "她自称金融系毕业生，其实差三学分没毕业",
+   "anchor": "given I fell three credits short of actually graduating college",
+   "start": 369,
+   "end": 432
+  },
+  {
+   "fact": "Sofia 二十三岁、Jax 四十岁",
+   "anchor": "I am twenty-three and he’s forty (not great)",
+   "start": 877,
+   "end": 921
+  },
+  {
+   "fact": "Jax 的女友突然闯入，撞见两人在床上",
+   "anchor": "I’m his girlfriend!!!",
+   "start": 1492,
+   "end": 1513
+  },
+  {
+   "fact": "她找的不是男友，而是放纵型的看护",
+   "anchor": "I’m looking less for a real boyfriend and more for an inappropriate enabling babysitter",
+   "start": 2654,
+   "end": 2741
+  },
+  {
+   "fact": "四人局后她说不信任 Jax，但信任 Mia",
+   "anchor": "I don’t trust Jax, but I trust her",
+   "start": 4351,
+   "end": 4385
+  },
+  {
+   "fact": "Morgan Stanley 的工作不需要实际金融技能，只有可感的悲伤",
+   "anchor": "soaking in everyone’s palpable sadness",
+   "start": 5025,
+   "end": 5063
+  },
+  {
+   "fact": "Jax 拽下卧室门、用膝盖反复折断木门",
+   "anchor": "allowing him to break the wood over his knee repeatedly like he’s the Incredible Hulk",
+   "start": 6029,
+   "end": 6114
+  },
+  {
+   "fact": "妈妈给两万美元让她离开 Jax、订单程票去纽约",
+   "anchor": "she gives me a $20,000 loan to get out",
+   "start": 7191,
+   "end": 7229
+  }
+ ]
+}

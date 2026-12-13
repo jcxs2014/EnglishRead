@@ -26,7 +26,7 @@ modified: "2026-12-13"
 | Zoe 在咖啡店帮她遮挡后厨摄像头并让她从得来速窗口卖可卡因，她三次被捕、第三次在 Park City 未成年饮酒后被关四十八小时，Tsunami 经理把她的 mugshot 复印贴满店 | 案例链（工作协助＋被捕递进＋店内羞辱） | 女儿的失控有同谋、有记录、有公开羞耻：监狱里她第一次觉得不再有趣，却仍在出狱后保留贴照片的工作 |
 | Alique 从窗口毒品递到锡箔追龙再递海洛因作 comedown，她在药劲里追逐每一缕烟、拒绝海洛因后冲回车，僵坐在加油站 | 递进目击 | 本章顶点不是被捕而是药物等级跃迁：她能拒绝下一级，却已被上一级改写身体节奏 |
 
-**论证脉络**：引入（2010 年毕业、付不起私立学费、贷款与前台工作撑不住，感恩节回不去才认清无未来）→ 返家与离婚（回社区大学与母亲、七岁 Lucas 同住，Tom 在戒毒所进出，儿时“生病”解释复盘）→ 身体证据（圣诞夜面部抽搐连环再现，母亲得知旧屋成冰毒窝并经检查员判定）→ 父亲出柜（Vida 照片与视频在女儿房间播放，Sofia 在支持口吻与药物拷问之间摇摆）→ 女儿失控升级（Zoe 掩护卖毒，三次被捕、Park City 入狱四十八小时、回店 mugshot 贴满）→ 药物顶点与落点（Alique 处追龙数小时不肯停，海洛因递到眼前她回 Kart 逃出，残余药劲耗尽后僵坐车中只剩可怕念头）
+**论证脉络**：引入（2010 年毕业、付不起私立学费、贷款与前台工作撑不住，感恩节回不去才认清无未来）→ 返家与离婚（回社区大学与母亲、七岁 Lucas 同住，Tom 在戒毒所进出，儿时“生病”解释复盘）→ 身体证据（圣诞夜面部抽搐连环再现，母亲得知旧屋成冰毒窝并经检查员判定）→ 父亲出柜（Vida 照片与视频在女儿房间播放，Sofia 在支持口吻与药物拷问之间摇摆）→ 女儿失控升级（Zoe 掩护卖毒，三次被捕、Park City 入狱四十八小时、回店 mugshot 贴满）→ 药物顶点与落点（Alique 处追龙数小时不肯停，海洛因递到眼前她逃出，残余药劲耗尽后僵坐车中只剩可怕念头）
 
 **可质疑处**：
 1. Tom 的 Vida 身份是否长期存在，只能凭他的自述与一册照片视频核对；Sofia 把揭露与一个月前的 tweaking 并置来质疑药物作用，但这段时间关联不能证明性别认同由药物造成，本章也没有 Tom 在清醒状态下的长谈或后续生活作对照，读者只能看到女儿的悬置判断。
@@ -105,7 +105,7 @@ modified: "2026-12-13"
 
 **句子结构**：首句 I weigh all of his answers against the fact… 用 weigh against 的称重动词开场，宾语从句 the fact I saw him… 把时间钉在一个月前；后两个问句用 Do…? Or are…? 的二选一结构对开，前问把十九岁的女儿设为承受者，后问把 motels 与 true self 并置，问号即句末裁决的缺席。
 
-**表达方式**：.AccountNumberweigh 一词把倾听写成过秤动作，感情问题被处理成可比重量。tweaking 是瘾君子发作的俚语，放在天平另一端就有临床冷感。true self 与 cross-dresser 两个词分属两套话语：前者是身份解放话术，后者是旧式标签词，Sofia 用旧词问新身份，词与词之间的摩擦就是本段的真实位置。
+**表达方式**：weigh 一词把倾听写成过秤动作，感情问题被处理成可比重量。tweaking 是瘾君子发作的俚语，放在天平另一端就有临床冷感。true self 与 cross-dresser 两个词分属两套话语：前者是身份解放话术，后者是旧式标签词，Sofia 用旧词问新身份，词与词之间的摩擦就是本段的真实位置。
 
 > **原句 7:** "She covers for me when I get caught shoplifting tampons and eyelash curlers at the grocery store across the parking lot, and lets me sell coke to friends out the drive-through window. I weigh my bags on the scale we use to weigh the coffee beans while she pretends to rearrange pastries, obscuring the backroom camera."
 
@@ -117,7 +117,7 @@ modified: "2026-12-13"
 
 **句子结构**：首句长并列：She covers for me when… 的 when 从句交代被抓地点，主句 and lets me sell coke… out… 续接卖毒动作；次句 I weigh my bags on the scale… while she pretends to… 用 while 同步两条线，后半 obscuring… 的分词收尾，把遮挡摄像头写成自然结果，问句式诡计藏在一个普通从句里。
 
-**表达方式**：covers for me 是替人顶罪的口头动词，zimbra 与卖毒共用同一个动词，量级差异被她故意压平。weigh my bags 与 weigh the coffee beans 同一个 weigh 动词重复，两种称重在同一把秤上完成，合法劳动与非法交易的边界被秤称没了。obscuring 的遮挡词把 Zoe 的整理糕点升格为专业掩护。
+**表达方式**：covers for me 是替人顶罪的口头动词，偷小物与卖毒共用同一个动词，量级差异被她故意压平。weigh my bags 与 weigh the coffee beans 同一个 weigh 动词重复，两种称重在同一把秤上完成，合法劳动与非法交易的边界被秤称没了。obscuring 的遮挡词把 Zoe 的整理糕点升格为专业掩护。
 
 > **原句 8:** "If the asshole officer put me in here to scare me straight, it’s working. It’s not funny or cute anymore, the getting-in-trouble stuff. I want to prove to myself I can survive the impossible life I’ve created. But none of this feels like survival."
 
