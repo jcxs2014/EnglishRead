@@ -1,0 +1,55 @@
+{
+ "book": "daddy-issues-by-sofia-franklyn",
+ "chapter": "ch24",
+ "text": "notes/books/non-fiction/daddy-issues-by-sofia-franklyn/text/ch24_chapter_twenty_three.txt",
+ "facts": [
+  {
+   "fact": "Sofia 说已无创作意愿，但播客是她的生计，必须靠铁板团队才找得到工作",
+   "anchor": "podcasting is my livelihood",
+   "start": 215,
+   "end": 242
+  },
+  {
+   "fact": "她意识到先讲故事的人掌控叙事，Alex 的版本已先入为主",
+   "anchor": "Whoever tells the story first controls the narrative",
+   "start": 657,
+   "end": 709
+  },
+  {
+   "fact": "Barstool 以嘲笑、奚落、激愤的帖子让她声明视频瞬间病毒式传播、被埋没",
+   "anchor": "mockery, ridicule, outrage",
+   "start": 1350,
+   "end": 1376
+  },
+  {
+   "fact": "Cadence13 给她两年合约、最低保障 500,001 美元，正比 Alex 单飞薪资多一美元",
+   "anchor": "minimum guarantee of $500,001",
+   "start": 3936,
+   "end": 3965
+  },
+  {
+   "fact": "她租 Park City 的 Airbnb 闭关录首集，首集就绪前无人离开",
+   "anchor": "No one leaves till the first episode is ready to go live",
+   "start": 5659,
+   "end": 5715
+  },
+  {
+   "fact": "她的新节目首集登上所有排行榜第一",
+   "anchor": "goes number one on all the charts",
+   "start": 10658,
+   "end": 10691
+  },
+  {
+   "fact": "Ben 通报 Alex 与 Spotify 签下 6000 万美元三年独家约",
+   "anchor": "historic three-year exclusive for $60 million",
+   "start": 18783,
+   "end": 18828
+  },
+  {
+   "fact": "Dave 性爱录像带泄漏后，她的私信涌入女性控诉与 Dave 不愉快经历的消息",
+   "anchor": "landing page for women sharing their upsetting sexual experiences",
+   "start": 20884,
+   "end": 20949
+  }
+ ]
+}
