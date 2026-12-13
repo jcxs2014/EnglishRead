@@ -68,7 +68,7 @@ modified: "2026-12-13"
 
 **中文理解**：他说，这一切加起来只有一件事；她抱着胳膊问，是什么？他说，你又在玩游戏了。
 **关键词**：adds up to one thing / playing games again
-**为什么这样写**：adds up to（总计是）是算账的动词：他把前面五条证据加总，得出一个结论。playing games again（又在玩游戏了）里的 again（又）是判词的刺：不是第一次了——三年前的追逐、浴缸、干草堆，在他这里全是同一套游戏的续集。
+**为什么这样写**：adds up to（总计是）是算账的动词：他把前面几条证据（盯梢、扭脚、晚餐）加总，得出一个结论。playing games again（又在玩游戏了）里的 again（又）是判词的刺：不是第一次了——三年前的追逐、浴缸、干草堆，在他这里全是同一套游戏的续集。
 **读者视角提示**：读者听见这句总账：他不是在气她撒谎，是在气她重施故技；这份「又」字，是他三年旧账的总根源。
 
 > **原句 9:** "“Fine, if you must know. Once I got you to the point of proposing—” she paused dramatically “—I was going to laugh and reject you. It seems only fair after the way you humiliated me. You laughed at me, Charles, and it was going to be my turn to laugh at you. Only you found me out first….”"
