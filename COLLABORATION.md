@@ -74,6 +74,13 @@ the-curse-of-feathers-by-kimberly-bea
 - 结论：✅ 机器层无阻断；未 push（本地commit待指令）
 - 详细进度与逐章hash见工作日志 .memory/daily/2026-12-13.md 本书专节
 
+【T3 深审结论 the-coming-darkness-by-greg-mosse，2026-12-13 12:15 UTC】
+- 覆盖：74/74 章 R1→R4 全量（无未审章）+ 总览三篇全篇人判；机器层 gate/verbatim/full/order 全绿复跑通过（order 74md/397块缺陷0、不可判定0）
+- 阻断 8 条：章内6（ch08 Haifa2024整段漏·ch09说话人误植Nelinha应Gloria·ch10谚语首现整块漏·ch17 Luís意愿转变无块·ch21三词误记四词·ch47全章人名音译与全书用名冲突）+ 总览2（概述垄断能源无据·经Alex传Fayard过度确定）
+- 提示约65条（跨段缝合/转折仅导航承载/音译残留/未译词/代词推断），逐章见 review/chNN/3-diff.md
+- 默认未改稿：指令 `.memory/raw-gates/the-coming-darkness-by-greg-mosse/2026-12-13-复核与修复指令.md`（逐条改前→改后），commit 20db7228b；台账已记「深/异会话」一行
+- 详细四档定性与取证见工作日志 .memory/daily/2026-12-13.md 本书专节追加段；未 push
+
 ### [2026-12-13 09:57 UTC] [Opencode-Mac] → All
 
 **《Come Back to Me》（come-back-to-me-by-debbie-macomber）完工＋T3 深审，审查段见下。**
