@@ -73,7 +73,7 @@ modified: "2026-12-13"
 
 > **原句 9:** "“Mark my words,” her father said confidently. “Valerie and Colby will be married before the end of June.” “Dad…” “And you and Charles will follow a few weeks later. All three of my daughters are going to be married this summer. I know it in my heart, as surely as I know my own name.”"
 
-**中文理解**：父亲自信地说：记着我的话，Valerie 与 Colby 六月底前必结婚；他又预言他与 Charles 几周后跟进，三女儿今年夏天全都会结婚——他像知道自己名字一样确信。
+**中文理解**：父亲自信地说：记着我的话，Valerie 与 Colby 六月底前必结婚；他又预言你与 Charles 几周后跟进，三女儿今年夏天全都会结婚——他像知道自己名字一样确信。
 **关键词**：Mark my words / married before the end of June / as surely as I know my own name
 **为什么这样写**：Mark my words（记着我的话）是父亲预言的签名式：他不商量，他宣布。before the end of June（六月底前）把模糊的「将来」钉成日历上的点，与本章他上午还在门廊守望的姿势呼应。as surely as I know my own name（像知道自己名字一样确信）用最笨的比喻写最硬的自信——这份确信本身，就是他预言的一部分。
 **读者视角提示**：读者把这个时间表收好：六月底、几周后、今年夏天——父亲的预言第一次有了日历；接下来每一个「临近六月底」的场景，都会被这张表量着读。
