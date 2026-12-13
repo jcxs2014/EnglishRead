@@ -10,7 +10,7 @@ modified: "2026-12-13"
 - **出处**：Sofia Franklyn，*Daddy Issues: A Memoir*（Simon & Schuster，2026），Chapter Nineteen
 - **作者**：Sofia Franklyn，播客 *Call Her Daddy* 的共同创办者与主持人之一
 - **章节定位**：Part II 续篇，书内标为 Chapter Nineteen；写 Bruce 来电告知 Alex 要求单独代理，复核合同时点破 Alex 薪酬更高且从未向 Sofia 提过，Sofia 在 Peter 家陷入恐慌与回忆自查，随后转而求助被 Alex 解雇的 Muji，从他口中得知加薪、试图开除与历年台词删改的旧账，关系在结尾落入无路可走的震惊
-- **字符数**：约 8,556（text/ 提取件，约 1,595 词）
+- **字符数**：8,556（text/ 提取件，1,596 词）
 - **一句话主旨**：联合代理被单方面拆分只是引线，薪酬差异点燃对整段友情的回溯质疑，而给出答案的 Muji 本人带着被解雇的私怨，真相与报复在同一通电话里难分
 - **块数取舍**：本章约 1,595 词，篇幅建议约 4–7 块，本书已提交章中位 8 块、范围 5–12 块；全章对话碎句多、单段常不足 30 词（开场通话逐句往返、Muji 电话以短问短答推进），按原文句界同段取 8 块而非跨段缝合凑数：拆分代理的规则解释、合同复核点破差异、同住同行的生活实证、六个月公平薪酬之争的追问、信任破裂仍求解释的自制、向 Muji 道歉并自划第三轮、圣诞派对后开除计划换加薪的揭露、早期台词被拿走删改的旧账，块数略超篇幅建议但仍在本书分布内，各块 30–53 词且不跨段，故在此写明理由
 
@@ -34,7 +34,7 @@ modified: "2026-12-13"
 **可质疑处**：
 1. 开除计划与加薪因果只经 Muji 一人口述：圣诞派对后那场会谈没有 Dave、Erika 或 Alex 的直接文本，Dave 与 Erika 也在 Muji 转述里，Sofia 全程未向 Alex 当面对质，揭露的强度与证据的单薄不成比例。
 2. Muji 的可信度被叙述者自己拆台：他是被 Alex 解雇的一方，Sofia 亦想到他可能是 vengeful ex（报复前任），近期 Alex 又招他回锅当制作人遭拒，他在电话里自居为劝阻者与见证者，动机混杂却仍是全章真相的唯一来源。
-3. Bruce 的中立同样可疑：他先以 unwavering neutrality 显得冷淡，又把盒子先收起的建议推给 Sofia，点破薪酬差异后并未解释 basis，他究竟是无意泄密还是有意提醒，原文未给判断，叙述者也只好把问题搁置。
+3. Bruce 的中立同样可疑：Sofia 对他的 unwavering neutrality 感到不适，又说会把问题先放进盒子里、稍后才想，点破薪酬差异后他并未解释 basis，他究竟是无意泄密还是有意提醒，原文未给判断，叙述者也只好把问题搁置。
 
 ## 选择性精读
 
@@ -100,7 +100,7 @@ modified: "2026-12-13"
 
 > **原句 6:** "“I guess what I’m trying to say is I’m sorry, but Alex is the one who owed you something. I was the third wheel. You and Alex worked on the show long before you and I even met.”"
 
-**中文理解**：Sofia 试着说明自己很抱歉，但欠 Muji 的是 Alex，自己只是第三轮，你和 Alex 在认识我很久之前就一起做这个节目了。
+**中文理解**：Sofia 试着说明自己很抱歉，但欠 Muji 的是 Alex，自己只是第三轮，你和 Alex 在我认识你们之前很久就一起做这个节目了。
 
 **关键词**：I’m sorry / owed you something / third wheel / long before
 
