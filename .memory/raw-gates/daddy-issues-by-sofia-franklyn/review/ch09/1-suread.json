@@ -1,0 +1,56 @@
+{
+ "chapter": "ch09",
+ "source": "notes/books/non-fiction/daddy-issues-by-sofia-franklyn/text/ch09_chapter_eight.txt",
+ "method": "R1 只读 text/ 素读（子代理产出，主会话程序化复核 anchor 区间）",
+ "facts": [
+  {
+   "fact": "Sofia 与 Alex 每周末在客厅预热（跳同步舞、喝 Tito's 至微醺）后，去 Beauty & Essex 或 Mr. Purple 等推广人指定的场所夜出。",
+   "anchor": "Once we’re buzzed off Tito’s, we hit Beauty & Essex or Mr. Purple or anywhere else promoters tell us to go.",
+   "start": 625,
+   "end": 732
+  },
+  {
+   "fact": "Alex 与 Sofia 决定去 SXSW，因为 Alex 正在谈的一个男生邀请她们住在他那里。",
+   "anchor": "Alex and I decide to go to SXSW after a boy Alex is talking to invites us to stay with him.",
+   "start": 7857,
+   "end": 7948
+  },
+  {
+   "fact": "Sofia 喝醉的次日早上，Alex 告诉 Sofia 她昨夜曾试图给 Jax 打电话，Alex 不得不把她的手机拿走。",
+   "anchor": "In the morning Alex tells me some variation of the night where I was super drunk, tried to call Jax, and she had to take my phone away from me.",
+   "start": 1044,
+   "end": 1187
+  },
+  {
+   "fact": "Alex 与 Sofia 制造假 Instagram 账号，跟踪 Noah 与其朋友圈的整个生态（谁被标记、动态、新增关注的女生等）。",
+   "anchor": "Alex and I make fake Instagram accounts to stalk the entire ecosystem of their friend group.",
+   "start": 2149,
+   "end": 2241
+  },
+  {
+   "fact": "Alex 与 Noah 在 Lure Fishbar 吃饭期间，Sofia 在 Mercer Street 外潜伏，等 Alex 发信号表示两人已落座待拍。",
+   "anchor": "While I lurk on Mercer Street outside of the restaurant, waiting for Alex to give me the signal that she and Noah are seated and ready for their shot",
+   "start": 3465,
+   "end": 3614
+  },
+  {
+   "fact": "Sofia 拍下的那张 Alex 与 Noah 的照片最终被刊登在 BustedCoverage.com——一个报道与半知名运动员相关女性的 Z 级体育八卦网站。",
+   "anchor": "The picture eventually makes it on a site called BustedCoverage.com, a Z-list sports gossip site that covers women linked to semi-famous athletes.",
+   "start": 5746,
+   "end": 5892
+  },
+  {
+   "fact": "Alex 把 Muji 称为她高中的最好朋友，他是 Alex 唯一会关上门私下长时间通话的人。",
+   "anchor": "His name is Muji, and she refers to him as her best friend from high school",
+   "start": 6670,
+   "end": 6745
+  },
+  {
+   "fact": "Alex 向 Sofia 提问：愿不愿与她一起创办一个 YouTube 频道。",
+   "anchor": "Would you start a YouTube channel with me?",
+   "start": 12267,
+   "end": 12309
+  }
+ ],
+ "check": "anchor[start:end]==anchor 逐条通过"
+}

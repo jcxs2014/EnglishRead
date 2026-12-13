@@ -10,7 +10,7 @@ modified: "2026-12-13"
 - **出处**：Sofia Franklyn，*Daddy Issues: A Memoir*（Simon & Schuster，2026），Chapter Eight
 - **作者**：Sofia Franklyn，播客 *Call Her Daddy* 的共同创办者与主持人之一
 - **章节定位**：Part II 续篇，书内标为 Chapter Eight；承接上一章在摩根士丹利受骚扰的困局，叙述者转入与 Alex 共居纽约的生活：两人以免费夜生活、跟踪前任、为 Alex 偷拍 Noah、赴洛杉矶与奥斯汀旅行，逐步显影彼此的秘密边界与表演冲动
-- **字符数**：约 12,400（text/ 提取件，约 2297 词）
+- **字符数**：12,440（text/ 提取件，2,297 词）
 - **一句话主旨**：Sofia 与 Alex 的双人世界被写成一部表演史——拒绝三人局、共奉「男人不靠谱」的信条、为爱偷拍证据、赴两趟旅行讨目光，直到 Muji 这处不共享的私密裂缝提醒读者：再亲密的搭档也各留一扇关着的门，结尾「Would you start a YouTube channel with me?」便把表演升格为事业
 
 ## 论证结构
