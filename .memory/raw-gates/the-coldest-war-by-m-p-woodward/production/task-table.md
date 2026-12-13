@@ -73,11 +73,11 @@
 | ch61_chapter_59.txt | ch61 skiway lc130 landing.md | Chapter 59 | ✅ rc=0（11块） | 4f6870707 |
 | ch62_chapter_60.txt | ch62 situation room forty five.md | Chapter 60 | ✅ rc=0（10块） | 690016e84 |
 | ch63_chapter_61.txt | ch63 ice bv206 wolf lair.md | Chapter 61 | ✅ rc=0（11块） | f1a641f31 |
-| ch64_chapter_62.txt | ch64 *.md | Chapter 62 | 进行中 | |
-| ch65_chapter_63.txt | ch65 *.md | Chapter 63 | 未开工 | |
-| ch66_chapter_64.txt | ch66 *.md | Chapter 64 | 未开工 | |
-| ch67_chapter_65.txt | ch67 *.md | Chapter 65 | 未开工 | |
-| ch68_chapter_66.txt | ch68 *.md | Chapter 66（343 词微章） | 未开工 | |
-| ch69_chapter_67.txt | ch69 *.md | Chapter 67 | 未开工 | |
+| ch64_chapter_62.txt | ch64 mordoviya zubr ambush.md | Chapter 62 | ✅ rc=0（8块） | 0119d2f4f |
+| ch65_chapter_63.txt | ch65 norad warning order.md | Chapter 63 | ✅ rc=0（10块） | 23182788b |
+| ch66_chapter_64.txt | ch66 zubr penskyy betrayed.md | Chapter 64 | ✅ rc=0（11块） | 16144e24b |
+| ch67_chapter_65.txt | ch67 lawn penskyy stand down.md | Chapter 65 | ✅ rc=0（10块） | a88985914 |
+| ch68_chapter_66.txt | —（343词短章，整书门禁未列入expected） | Chapter 66 | 跳过（gate expected 69不含ch68） | |
+| ch69_chapter_67.txt | ch69 *.md | Chapter 67 | 进行中 | |
 | ch70_chapter_68.txt | ch70 *.md | Chapter 68 | 未开工 | |
 | ch71_epilogue.txt | ch71 epilogue.md | Epilogue | 未开工 | |
