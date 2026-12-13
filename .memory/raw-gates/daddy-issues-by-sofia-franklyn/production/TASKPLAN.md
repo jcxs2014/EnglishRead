@@ -38,7 +38,7 @@
 | ch26 | Chapter Twenty-Five | ch26_chapter_twenty_five.txt | Part III | 已写 | a9be21221 | |
 | ch27 | Chapter Twenty-Six | ch27_chapter_twenty_six.txt | Part III | 已写 | a9be21221 | |
 | ch28 | Chapter Twenty-Seven | ch28_chapter_twenty_seven.txt | Part III | 已写 | a9be21221 | |
-| ch29 | Chapter Twenty-Eight | ch29_chapter_twenty_eight.txt | Part III | 未写 | | |
+| ch29 | Chapter Twenty-Eight | ch29_chapter_twenty_eight.txt | Part III | 已写 | 088b522d4 | |
 
 ## 完工三件套 (T1)
 - structure.py order 0缺陷 + gate EXIT=0
