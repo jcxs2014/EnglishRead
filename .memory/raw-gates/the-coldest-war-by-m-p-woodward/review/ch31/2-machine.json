@@ -1,0 +1,295 @@
+{
+  "chapter": 31,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/the-coldest-war-by-m-p-woodward/ch31 oni maskirovka request.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/the-coldest-war-by-m-p-woodward/text/ch31_chapter_29.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "Facts were for lawyers and accountants. Indicators—the subtle ones, the noisy ones, the ones pretending not to be anythi",
+          "ok": true,
+          "pos": 79
+        }
+      ],
+      "words": 31
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "“All five Delta IV boomers sailed. Initial contact from HMS St. Albans before the Rivet Joint incident forced her off.”",
+          "ok": true,
+          "pos": 2511
+        }
+      ],
+      "words": 20
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "That leaves the Novosibirsk, transferred from Petropavlovsk to the Arctic AO. The Virginia reported her heading north, p",
+          "ok": true,
+          "pos": 3198
+        }
+      ],
+      "words": 32
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "“Did we see them,” Katie asked quietly, “or were we shown them? Maskirovka is meant to be seen.”",
+          "ok": true,
+          "pos": 5283
+        }
+      ],
+      "words": 18
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "The UN sovereignty play is the pretext. The real prize is whatever’s on that ridge.”",
+          "ok": true,
+          "pos": 5859
+        }
+      ],
+      "words": 15
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "“If he wants justification, our DEFCON Three does the job nicely. He calls us the aggressor. Uses it to rationalize blin",
+          "ok": true,
+          "pos": 6398
+        }
+      ],
+      "words": 41
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "“Dr. Keoni Kaimana is our Arctic atmosphere SME. We normally monitor the region via buoy array. Russia blocked the comms",
+          "ok": true,
+          "pos": 7531
+        }
+      ],
+      "words": 43
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "“Your name is Ryan, isn’t it?”",
+          "ok": true,
+          "pos": 8133
+        }
+      ],
+      "words": 6
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 21,
+        "关键词": 0,
+        "为什么这样写": 32,
+        "读者视角提示": 13
+      },
+      "cjk_ratio": {
+        "中文理解": 0.25,
+        "关键词": 0.0,
+        "为什么这样写": 0.52,
+        "读者视角提示": 0.3
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 24,
+        "关键词": 0,
+        "为什么这样写": 32,
+        "读者视角提示": 11
+      },
+      "cjk_ratio": {
+        "中文理解": 0.32,
+        "关键词": 0.0,
+        "为什么这样写": 0.52,
+        "读者视角提示": 0.31
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 25,
+        "关键词": 0,
+        "为什么这样写": 30,
+        "读者视角提示": 5
+      },
+      "cjk_ratio": {
+        "中文理解": 0.21,
+        "关键词": 0.0,
+        "为什么这样写": 0.41,
+        "读者视角提示": 0.12
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 28,
+        "关键词": 0,
+        "为什么这样写": 36,
+        "读者视角提示": 17
+      },
+      "cjk_ratio": {
+        "中文理解": 0.6,
+        "关键词": 0.0,
+        "为什么这样写": 0.65,
+        "读者视角提示": 0.49
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 35,
+        "关键词": 0,
+        "为什么这样写": 29,
+        "读者视角提示": 21
+      },
+      "cjk_ratio": {
+        "中文理解": 0.5,
+        "关键词": 0.0,
+        "为什么这样写": 0.51,
+        "读者视角提示": 0.36
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 50,
+        "关键词": 0,
+        "为什么这样写": 28,
+        "读者视角提示": 3
+      },
+      "cjk_ratio": {
+        "中文理解": 0.44,
+        "关键词": 0.0,
+        "为什么这样写": 0.54,
+        "读者视角提示": 0.06
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 64,
+        "关键词": 0,
+        "为什么这样写": 29,
+        "读者视角提示": 12
+      },
+      "cjk_ratio": {
+        "中文理解": 0.48,
+        "关键词": 0.0,
+        "为什么这样写": 0.46,
+        "读者视角提示": 0.31
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 14,
+        "关键词": 0,
+        "为什么这样写": 26,
+        "读者视角提示": 18
+      },
+      "cjk_ratio": {
+        "中文理解": 0.5,
+        "关键词": 0.0,
+        "为什么这样写": 0.57,
+        "读者视角提示": 0.45
+      }
+    }
+  ],
+  "form": {
+    "h1": "31. Chapter 29",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 8,
+    "block_median": 8,
+    "block_range": [
+      4,
+      14
+    ],
+    "profile": "novels",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 8,
+    "quote_long": 0,
+    "segments": 8,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 1369,
+    "block_target": [
+      2,
+      4
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 68 章中位 8、最高 14（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

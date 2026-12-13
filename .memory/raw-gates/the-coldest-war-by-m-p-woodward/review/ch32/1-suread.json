@@ -1,0 +1,55 @@
+{
+  "book": "the-coldest-war-by-m-p-woodward",
+  "chapter": "ch32",
+  "text": "ch32_chapter_30.txt",
+  "facts": [
+    {
+      "fact": "场景时间为圣彼得堡当地时间1553",
+      "anchor": "St. Petersburg, Russia\n\n\n1553 local time",
+      "start": 5,
+      "end": 45
+    },
+    {
+      "fact": "Pavel Ovechkin是Colonel General Drago的厨师",
+      "anchor": "Pavel Ovechkin. Chef to Colonel General Drago.",
+      "start": 860,
+      "end": 906
+    },
+    {
+      "fact": "Clark向Ovechkin出示带FSB徽章的钱包，自称第一总局反间谍人员",
+      "anchor": "FSB. First Service Directorate, counterintelligence.",
+      "start": 1435,
+      "end": 1487
+    },
+    {
+      "fact": "Clark要求Ovechkin通报Drago的行踪、接听电话，并称已窃听其电话",
+      "anchor": "Keep us apprised of his whereabouts. Answer the phone when we call. We have already tapped your phone, of course.",
+      "start": 3004,
+      "end": 3117
+    },
+    {
+      "fact": "Domingo Chavez在Corinthia Hotel二楼俯卧，用长焦镜头监视咖啡店会面",
+      "anchor": "On the second floor of the Corinthia Hotel, Domingo Chavez lay prone on a table, a telephoto lens peeking through a break in the curtains.",
+      "start": 3981,
+      "end": 4119
+    },
+    {
+      "fact": "Clark拿出鼓胀的厚信封，里面装着百欧元面额钞票，滑给Ovechkin作酬劳",
+      "anchor": "produced a thick envelope, bulging with hundred-euro notes",
+      "start": 4584,
+      "end": 4642
+    },
+    {
+      "fact": "Clark要求Ovechkin当晚（Twenty o'clock）上线报到",
+      "anchor": "Yes. Check in tonight. Twenty o’clock.",
+      "start": 5269,
+      "end": 5307
+    },
+    {
+      "fact": "Clark在LiveWire消息中揭露自己并非FSB而是美国中央情报局，要求Ovechkin听令为其工作",
+      "anchor": "No. We are from the American Central Intelligence Agency. Stand by for your instructions. You now work for us.",
+      "start": 6303,
+      "end": 6413
+    }
+  ]
+}

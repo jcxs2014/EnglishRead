@@ -1,0 +1,295 @@
+{
+  "chapter": 34,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/the-coldest-war-by-m-p-woodward/ch34 gorshkov lng convoy.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/the-coldest-war-by-m-p-woodward/text/ch34_chapter_32.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "His brother-in-law, Colonel General Yevgeny Aleksandrovich Drago, had done it—made the multiyear sea ice of the High Nor",
+          "ok": true,
+          "pos": 1231
+        }
+      ],
+      "words": 27
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "water beneath the keel was nearly fifteen degrees Celsius—almost swimmable. Yevgeny had told him that men had swum off l",
+          "ok": true,
+          "pos": 2146
+        }
+      ],
+      "words": 36
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "The captain’s gaze shifted to the liquefied natural gas carrier Svyatogor, pride of the merchant fleet of Sidorov’s comp",
+          "ok": true,
+          "pos": 2973
+        }
+      ],
+      "words": 49
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "“Electronic signal monitoring clear. Except, of course, for our jamming radiation.”",
+          "ok": true,
+          "pos": 4114
+        }
+      ],
+      "words": 11
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "“Within two hundred klicks of the Bering Strait,” Taranov answered, quoting what his brother-in-law had told him. “Capta",
+          "ok": true,
+          "pos": 4446
+        }
+      ],
+      "words": 26
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "“But if they launched a patrol to this area, they could see us. We can do nothing to prohibit a visual, other than hide ",
+          "ok": true,
+          "pos": 5376
+        }
+      ],
+      "words": 28
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "If one came close enough, Taranov had secret orders permitting him to sink it",
+          "ok": true,
+          "pos": 5997
+        }
+      ],
+      "words": 14
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "Our cargo will make it through to the Bering Strait, then on to Shanghai. No need to worry, Major.”",
+          "ok": true,
+          "pos": 6232
+        }
+      ],
+      "words": 19
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 27,
+        "关键词": 0,
+        "为什么这样写": 26,
+        "读者视角提示": 20
+      },
+      "cjk_ratio": {
+        "中文理解": 0.3,
+        "关键词": 0.0,
+        "为什么这样写": 0.34,
+        "读者视角提示": 0.49
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 53,
+        "关键词": 0,
+        "为什么这样写": 36,
+        "读者视角提示": 20
+      },
+      "cjk_ratio": {
+        "中文理解": 0.63,
+        "关键词": 0.0,
+        "为什么这样写": 0.47,
+        "读者视角提示": 0.67
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 48,
+        "关键词": 0,
+        "为什么这样写": 22,
+        "读者视角提示": 19
+      },
+      "cjk_ratio": {
+        "中文理解": 0.46,
+        "关键词": 0.0,
+        "为什么这样写": 0.3,
+        "读者视角提示": 0.73
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 24,
+        "关键词": 0,
+        "为什么这样写": 33,
+        "读者视角提示": 12
+      },
+      "cjk_ratio": {
+        "中文理解": 0.89,
+        "关键词": 0.0,
+        "为什么这样写": 0.5,
+        "读者视角提示": 0.16
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 21,
+        "关键词": 0,
+        "为什么这样写": 28,
+        "读者视角提示": 12
+      },
+      "cjk_ratio": {
+        "中文理解": 0.26,
+        "关键词": 0.0,
+        "为什么这样写": 0.48,
+        "读者视角提示": 0.26
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 33,
+        "关键词": 0,
+        "为什么这样写": 26,
+        "读者视角提示": 13
+      },
+      "cjk_ratio": {
+        "中文理解": 0.54,
+        "关键词": 0.0,
+        "为什么这样写": 0.36,
+        "读者视角提示": 0.43
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 38,
+        "关键词": 0,
+        "为什么这样写": 28,
+        "读者视角提示": 17
+      },
+      "cjk_ratio": {
+        "中文理解": 0.51,
+        "关键词": 0.0,
+        "为什么这样写": 0.38,
+        "读者视角提示": 0.39
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 16,
+        "关键词": 0,
+        "为什么这样写": 25,
+        "读者视角提示": 8
+      },
+      "cjk_ratio": {
+        "中文理解": 0.26,
+        "关键词": 0.0,
+        "为什么这样写": 0.42,
+        "读者视角提示": 0.19
+      }
+    }
+  ],
+  "form": {
+    "h1": "34. Chapter 32",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 8,
+    "block_median": 8,
+    "block_range": [
+      4,
+      14
+    ],
+    "profile": "novels",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 8,
+    "quote_long": 0,
+    "segments": 8,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 1086,
+    "block_target": [
+      2,
+      3
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 68 章中位 8、最高 14（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

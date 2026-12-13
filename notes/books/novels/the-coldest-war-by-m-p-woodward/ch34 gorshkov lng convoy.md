@@ -51,7 +51,7 @@ modified: "2026-12-12"
 **读者视角提示**：Krokhmal 答通常他们飞得更靠 Barents，这片更北。
 > **原句 7:** "If one came close enough, Taranov had secret orders permitting him to sink it."
 
-**中文理解**：美国潜艇更可能blow 他们的 gambit，所以俄驱逐舰在猎潜；如果一艘美潜艇靠得足够近，Taranov 有 secret orders 允许他把它 sunk 掉。
+**中文理解**：美国潜艇更可能搅乱他们的赌局，所以俄驱逐舰在猎潜；如果一艘美潜艇靠得足够近，塔拉诺夫有秘密命令允许他把它击沉。
 **关键词**：secret orders / sink it / gambit
 **为什么这样写**：secret orders 一词把护航舰的任务写成可开火。far more likely to blow their gambit 的判断在前句，潜艇比飞机更危险。
 **读者视角提示**：Abrosimov 随即从舱门跟进来，political officer 的在场本身就是监视。

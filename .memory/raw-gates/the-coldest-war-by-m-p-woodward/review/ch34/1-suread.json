@@ -1,0 +1,55 @@
+{
+  "book": "the-coldest-war-by-m-p-woodward",
+  "chapter": "ch34",
+  "text": "ch34_chapter_32.txt",
+  "facts": [
+    {
+      "fact": "海军中将奥列格·塔拉诺夫握住救生索，俄军护卫舰Admiral Gorshkov穿过冰碎向前涌进。",
+      "anchor": "Vice Admiral Oleg Taranov gripped the lifeline as the Russian frigate Admiral Gorshkov surged forward through ice debris.",
+      "start": 57,
+      "end": 178
+    },
+    {
+      "fact": "塔拉诺夫的妻弟、陆军上将叶夫根尼·亚历山德罗维奇·德拉戈让高北多年海冰变得可通行，开辟了一条原本不存在的水道。",
+      "anchor": "His brother-in-law, Colonel General Yevgeny Aleksandrovich Drago, had done it—made the multiyear sea ice of the High North passable, created a waterway where none had existed before.",
+      "start": 1250,
+      "end": 1432
+    },
+    {
+      "fact": "塔拉诺夫想到冰面可步行，但龙骨下的水温nearly fifteen degrees Celsius，几乎可以游泳。",
+      "anchor": "and yet the water beneath the keel was nearly fifteen degrees Celsius—almost swimmable.",
+      "start": 2161,
+      "end": 2248
+    },
+    {
+      "fact": "一级舰长米哈伊尔·克罗赫马尔与奥列格曾在俄航空母舰Kuznetsov上同为少尉军官一起服役。",
+      "anchor": "Captain First Rank Mikhail Krokhmal and Oleg had served together as junior officers aboard the Russian carrier Kuznetsov.",
+      "start": 2734,
+      "end": 2855
+    },
+    {
+      "fact": "舰长把目光转向液化天然气运输船Svyatogor，它是西多罗夫公司Volnar Energiya商船队的骄傲。",
+      "anchor": "The captain’s gaze shifted to the liquefied natural gas carrier Svyatogor, pride of the merchant fleet of Sidorov’s company, Volnar Energiya.",
+      "start": 3016,
+      "end": 3157
+    },
+    {
+      "fact": "塔拉诺夫引用其妻弟德拉戈的话说，干扰范围Within two hundred klicks of the Bering Strait。",
+      "anchor": "Within two hundred klicks of the Bering Strait,” Taranov answered, quoting what his brother-in-law had told him.",
+      "start": 4526,
+      "end": 4638
+    },
+    {
+      "fact": "Every ninety seconds，一次声呐Ping以深沉的共鸣闷响滚过船体。",
+      "anchor": "Every ninety seconds, a sonar ping rolled through the hull—a deep, resonant thud.",
+      "start": 4886,
+      "end": 4967
+    },
+    {
+      "fact": "若目标接近到足够距离，塔拉诺夫握有可将其击沉的秘密命令。",
+      "anchor": "If one came close enough, Taranov had secret orders permitting him to sink it.",
+      "start": 6113,
+      "end": 6191
+    }
+  ]
+}
