@@ -1,0 +1,56 @@
+{
+ "chapter": "ch18",
+ "source": "notes/books/non-fiction/daddy-issues-by-sofia-franklyn/text/ch18_chapter_seventeen.txt",
+ "method": "R1 只读 text/ 素读（子代理产出，主会话程序化复核 anchor 区间）",
+ "facts": [
+  {
+   "fact": "Barstool 靠 UNWELL 连帽衫赚了 100 万美元，Sofia 和 Alex 只分到 5% 的奖金。",
+   "anchor": "Barstool makes a million dollars off the hoodie, while we take home a bonus of 5 percent, split two ways",
+   "start": 303,
+   "end": 407
+  },
+  {
+   "fact": "Sofia 和 Alex 的基本年薪从 75,000 美元涨到 100,000 美元。",
+   "anchor": "Our $75,000 base salary has been increased to $100,000",
+   "start": 409,
+   "end": 463
+  },
+  {
+   "fact": "Ohio State 出价 50,000 美元邀请 Sofia 和 Alex 去演讲，但她们的 Barstool 合同不允许她们接这类活动。",
+   "anchor": "we’ve already been offered $50,000 from Ohio State",
+   "start": 2153,
+   "end": 2203
+  },
+  {
+   "fact": "Simon & Schuster 出价 400,000 美元向 Sofia 和 Alex 买书，但她们的合同不允许她们接洽这笔交易。",
+   "anchor": "a book deal offer we get from Simon & Schuster for $400,000",
+   "start": 2337,
+   "end": 2396
+  },
+  {
+   "fact": "Bruce 是 LeBron James 法律团队的成员，被 Sofia 和 Alex 聘为律师。",
+   "anchor": "He’s on LeBron James’s legal team",
+   "start": 3740,
+   "end": 3773
+  },
+  {
+   "fact": "Peter 为 Sofia 和 Alex 打印了一份来自两位 Harvard 毕业生创始人的问题资料包，供两人 founders retreat 时讨论。",
+   "anchor": "a packet Peter printed out for us from two Harvard grad founders",
+   "start": 5344,
+   "end": 5408
+  },
+  {
+   "fact": "Alex 告诉 Sofia，她的父亲在经济衰退期间失去了 hockey 电视制片人的工作。",
+   "anchor": "her dad losing his job as a hockey TV producer during the recession",
+   "start": 7768,
+   "end": 7835
+  },
+  {
+   "fact": "Alex 和 Sofia 选定 Crompton 作为两人的安全词，这个名字来自她们一年半前相遇当天签下租约后去的酒吧。",
+   "anchor": "Crompton,” she says",
+   "start": 12782,
+   "end": 12801
+  }
+ ],
+ "check": "anchor[start:end]==anchor 逐条通过"
+}

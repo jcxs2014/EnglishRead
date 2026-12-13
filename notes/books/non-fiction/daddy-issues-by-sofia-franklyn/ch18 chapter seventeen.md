@@ -9,10 +9,10 @@ modified: "2026-12-13"
 
 - **出处**：Sofia Franklyn，*Daddy Issues: A Memoir*（Simon & Schuster，2026），Chapter Seventeen
 - **作者**：Sofia Franklyn，播客 *Call Her Daddy* 的共同创办者与主持人之一
-- **章节定位**：Part II 后段，紧接上一章在 Raya 遇见 Peter 并已决定用化名正式推出之后，转入两人被 Barstool 以低薪高产压榨、决定重谈合同并租车去州北部 Airbnb 模拟 founders retreat，过程中翻到 Alex 父亲衰退期失业的家庭往事，又在 Reddit snark 与删号里暴露合伙裂缝，最终以安全词收束
-- **字符数**：约 12,827（text/ 提取件，约 2,257 词）
+- **章节定位**：Part II 后段，紧接上一章搬入 Tribeca 新公寓后决定开除 Muji 之后（Peter 线已在更早章节经 Raya 相识与用化名推出落地），转入两人被 Barstool 以低薪高产压榨、决定重谈合同并租车去州北部 Airbnb 模拟 founders retreat，过程中翻到 Alex 父亲衰退期失业的家庭往事，又在 Reddit snark 与删号里暴露合伙裂缝，最终以安全词收束
+- **字符数**：12,827（text/ 提取件，2,257 词）
 - **一句话主旨**：节目已成行业级企业而两人仍被旧合同锁死在低薪与禁业里，于是她们决定以全面战争姿态重谈合同并用合伙人退营修复关系，退营问答逼出 Alex 罕见的家庭坦白，恶评与粉丝站队则从外部打开裂缝，结尾用 Crompton 安全词把忠诚落成可复用的信号
-- **块数取舍**：本章约 2,257 词，落在篇幅档建议 4–6 块上缘，但骨架实为五拍（钱与合同双重锁死、律师选型、退营问答与 Alex 家庭坦白、恶评站队与删号裂缝、姐妹画与安全词收束），且对话单行不足 30 词无法成块、长段须按句界拆分，取 11 块仍在 2–15 硬门与本书块数中位 8 邻域内、各块 32–61 词合规且不跨段缝合，故略超篇幅建议并在此写明理由
+- **块数取舍**：本章 2,257 词，落在篇幅档建议 4–6 块上缘，但骨架实为五拍（钱与合同双重锁死、律师选型、退营问答与 Alex 家庭坦白、恶评站队与删号裂缝、姐妹画与安全词收束），且对话单行不足 30 词无法成块、长段须按句界拆分，取 11 块仍在 2–15 硬门与本书块数中位 8 邻域内、各块 32–61 词合规且不跨段缝合，故略超篇幅建议并在此写明理由
 
 ## 论证结构
 
@@ -135,7 +135,7 @@ modified: "2026-12-13"
 
 > **原句 9:** "Even though I’m changing for the better, I can sense a shift in Alex, her anxiety over losing my singular devotion to our friendship; the loss of the persona she and Muji crafted. It doesn’t help that the fans are piling on."
 
-**中文理解**：尽管我变得更好了，我仍能感到 Alex 有了变化，她焦虑于失去我对她们友谊的独占奉献，人格形象随之流失，而那形象是她和 Muji 一起塑造的。粉丝的围攻也没有帮忙。
+**中文理解**：尽管我变得更好了，我仍能感到 Alex 有了变化，她焦虑于失去我对我们友谊的独占奉献，人格形象随之流失，而那形象是她和 Muji 一起塑造的。粉丝的围攻也没有帮忙。
 
 **关键词**：changing for the better / sense a shift / singular devotion / losing / fans are piling on
 
