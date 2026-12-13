@@ -1,0 +1,46 @@
+# Creation by Cleo White 任务表 (43件: Article1-4 + Chapter1-38 + Epilogue; novels体裁; 每章2-15块/句级引语30-70词)
+批次按产出体量(~30KB/次, 长篇约1章/次), 每章chapter.sh rc=0即pathspec提交, 每批gate.sh
+| text | 内容 | 词数 | 状态 |
+| ch01_article_1.txt | |      457 | ☐ |
+| ch02_chapter_1.txt | |     2494 | ☐ |
+| ch03_chapter_2.txt | |     2899 | ☐ |
+| ch04_article_2.txt | |      737 | ☐ |
+| ch05_chapter_3.txt | |     4365 | ☐ |
+| ch06_chapter_4.txt | |     2900 | ☐ |
+| ch07_chapter_5.txt | |     2585 | ☐ |
+| ch08_chapter_6.txt | |     2958 | ☐ |
+| ch09_chapter_7.txt | |     3587 | ☐ |
+| ch10_chapter_8.txt | |     4261 | ☐ |
+| ch11_chapter_9.txt | |     3277 | ☐ |
+| ch12_chapter_10.txt | |     3574 | ☐ |
+| ch13_chapter_11.txt | |     3408 | ☐ |
+| ch14_chapter_12.txt | |     3877 | ☐ |
+| ch15_chapter_13.txt | |     2849 | ☐ |
+| ch16_chapter_14.txt | |     4172 | ☐ |
+| ch17_chapter_15.txt | |     4163 | ☐ |
+| ch18_chapter_16.txt | |     3410 | ☐ |
+| ch19_chapter_17.txt | |     4347 | ☐ |
+| ch20_chapter_18.txt | |     3178 | ☐ |
+| ch21_chapter_19.txt | |     4273 | ☐ |
+| ch22_chapter_20.txt | |     2358 | ☐ |
+| ch23_chapter_21.txt | |     3767 | ☐ |
+| ch24_chapter_22.txt | |     3299 | ☐ |
+| ch25_chapter_23.txt | |     2137 | ☐ |
+| ch26_article_3.txt | |      852 | ☐ |
+| ch27_chapter_24.txt | |     1998 | ☐ |
+| ch28_chapter_25.txt | |     4436 | ☐ |
+| ch29_chapter_26.txt | |     3223 | ☐ |
+| ch30_chapter_27.txt | |     3044 | ☐ |
+| ch31_chapter_28.txt | |     2424 | ☐ |
+| ch32_chapter_29.txt | |     2359 | ☐ |
+| ch33_chapter_30.txt | |     2611 | ☐ |
+| ch34_chapter_31.txt | |     2352 | ☐ |
+| ch35_chapter_32.txt | |     4404 | ☐ |
+| ch36_chapter_33.txt | |     3244 | ☐ |
+| ch37_chapter_34.txt | |     3393 | ☐ |
+| ch38_chapter_35.txt | |     3095 | ☐ |
+| ch39_chapter_36.txt | |     2915 | ☐ |
+| ch40_chapter_37.txt | |     2433 | ☐ |
+| ch41_chapter_38.txt | |     1175 | ☐ |
+| ch42_article_4.txt | |     1149 | ☐ |
+| ch43_epilogue.txt | |     2201 | ☐ |

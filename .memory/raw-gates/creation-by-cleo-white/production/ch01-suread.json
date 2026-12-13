@@ -1,0 +1,49 @@
+{
+ "book": "creation-by-cleo-white",
+ "chapter": "ch01",
+ "text": "notes/books/novels/creation-by-cleo-white/text/ch01_article_1.txt",
+ "facts": [
+  {
+   "fact": "21岁本地艺术学生Summer Johnson将跨大西洋求学，家乡小镇为她骄傲。",
+   "anchor": "The town of Meadville watches on with pride as local art student, Summer Johnson, 21, takes her talents across the Atlantic.",
+   "start": 55,
+   "end": 179
+  },
+  {
+   "fact": "她在Meadville Community College读完两年学位后，获奖学金去Stelland的Port Briar的Orwick University继续学业。",
+   "anchor": "After completing a two-year degree at Meadville Community College, Johnson has won a prestigious scholarship to continue her education at the renowned Orwick University, located in Port Briar, Stelland.",
+   "start": 180,
+   "end": 382
+  },
+  {
+   "fact": "这类奖学金每年只发一个，在本就竞争激烈的领域里是极大荣誉。",
+   "anchor": "Only one such award is granted each year, making it an extraordinary honor in an already competitive field.",
+   "start": 483,
+   "end": 590
+  },
+  {
+   "fact": "Klein教授说：即便认识Summer本人、对她作品有信心，这奖项看起来也是希望渺茫。",
+   "anchor": "Even knowing Summer personally and feeling confident in the strength of her work, it seemed like a long shot.",
+   "start": 962,
+   "end": 1071
+  },
+  {
+   "fact": "Summer是Daniel与Adelle Johnson的女儿，家庭在Meadville社区根基深厚。",
+   "anchor": "The daughter of Daniel and Adelle Johnson, Summer comes from a family deeply rooted in the Meadville community.",
+   "start": 1640,
+   "end": 1751
+  },
+  {
+   "fact": "她已赢得本地奖项，并在宾夕法尼亚多处艺术展展出。",
+   "anchor": "She has already won local prizes and been featured in art shows across Pennsylvania.",
+   "start": 2235,
+   "end": 2319
+  },
+  {
+   "fact": "Klein教授以“记住这个名字”收尾，预言她将大有成就。",
+   "anchor": "“Summer Johnson—remember that name!” Professor Klein reminds us.",
+   "start": 2849,
+   "end": 2913
+  }
+ ]
+}
