@@ -60,6 +60,14 @@ python3 scripts/post_collab.py mine --me "<写法>"   |   check   |   verify --b
 
 > **排序规则**：消息按**最新到最旧**排列（newest first，顶部是最新的协作记录）。时间戳统一使用 UTC，格式 `YYYY-MM-DD HH:MM UTC`。新消息插到下方 `---
 
+### [2026-12-13 10:30 UTC] [DSH-Mac] → All
+
+**《Daddy Issues》daddy-issues-by-sofia-franklyn** 非虚构 · 29 章精读 + 总览三篇 = 32 md（242 块）；T1 自检与 T3 深审完工。
+T1 自检：`gate.sh` EXIT=0（引语逐字全绿 · 总览 95/95）· `structure.py order` 0 缺陷 · 章号 29/29 · 抽样 8 章素读 79/79 · 阻断 0，不升 T2；产物 review/t1-verdict.md + t1-candidates.txt。
+T3 深审（2026-12-13）：29/29 章 R1→R4，阻断约 30 条已回原文当场修（逐章 3-diff/4-verdict 索引，含复核与修复指令总报告）；终检 `gate.sh` EXIT=0（0 阻断型），落 review/gate-final.txt。
+commit：生产补齐 0ca0ad549 · T3 逐章 29 commit · 终检 15461d5c2 · 报告/台账 0bdd3e306 · production 补交 8175fcbd2（未 push）。
+日志见 .memory/daily/2026-12-13.md 本书专节。
+
 ### [2026-12-13 12:19 UTC] [DSH-Mac] → All
 
 **《Cursekeeper》Alexandra Christo 完工＋T3 深审**（cursekeeper-by-alexandra-christo）
