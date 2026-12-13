@@ -1,0 +1,67 @@
+{
+ "book": "the-coldest-war-by-m-p-woodward",
+ "chapter": "ch40",
+ "text": "notes/books/novels/the-coldest-war-by-m-p-woodward/text/ch40_chapter_38.txt",
+ "facts": [
+  {
+   "fact": "1939 在白宫 Situation Room 的 ExComm 会议上，Mary Pat 私下通报 Ryan：Clark 窃听到 Rehn 给 Drago 的坏消息——Kosmira 低轨卫星在三周左右后无法继续干扰，星座太小撑不住当前强度。",
+   "anchor": "Their low-earth-orbit birds won’t be able to continue jamming after another three weeks or so. The constellation is too limited to maintain the current OPTEMPO.",
+   "start": 8667,
+   "end": 8827
+  },
+  {
+   "fact": "Clark 最想传达的是：这是 SSD 主导的北极行动，俄方时间紧迫；SSD 的性质说明是冷战战术，不是热战。",
+   "anchor": "That this is an SSD-led operation in the Arctic that is now highly time sensitive from the Russian perspective. The fact that it’s SSD suggests this is a cold war tactic, not a hot one.",
+   "start": 9052,
+   "end": 9237
+  },
+  {
+   "fact": "Penskyy 缺芯片是因为台湾的 Nextrema 供应被卡，造干扰用计算硬件需要它。",
+   "anchor": "Penskyy can’t get enough of the Nextrema chips he needs out of Taiwan to build the computing hardware required for jamming.",
+   "start": 11238,
+   "end": 11361
+  },
+  {
+   "fact": "Kim Ngo 揭底：CIA 几周前成立空壳公司买断了全部供应，才让 Penskyy 搞不到芯片。",
+   "anchor": "the reason Lev Penskyy can’t get enough chips is because the CIA formed a shell company to buy up all the supply a few weeks ago.",
+   "start": 11642,
+   "end": 11771
+  },
+  {
+   "fact": "空壳公司的负责人将是 Clark，Penskyy 是他下一个 HUMINT 目标，能给我们一个进 SSD 行动的直接窗口。",
+   "anchor": "Penskyy is Clark’s next HUMINT target. That will give us a direct window into the SSD op.",
+   "start": 12044,
+   "end": 12133
+  },
+  {
+   "fact": "Kim 的 SNIE 团队指出元数据不支持大规模入侵：Murmansk 租住供应充足、西北粮食库存无压力、能耗在标准差内，这场 buildup 不是板上钉钉。",
+   "anchor": "more pedestrian metadata like the availability of rental units in the Murmansk area, a lack of pressure on food stocks in the Russian northwest, energy consumption that appears within the standard deviation of the population on the Kola Peninsula this time of year. That tells me that this Russian buildup is not a slam dunk.",
+   "start": 13078,
+   "end": 13403
+  },
+  {
+   "fact": "Ryan 决定让第二海军远征队与第十一空降师戒备待命但暂不增兵，别落入 maskirovka 把我们引到 UN 叙事里。",
+   "anchor": "I’m going to advise Burgess to put the Second MEF and Eleventh Airborne on alert, ready to move—but hold back for now. The Russians would love to lure us into something like this, solidifying their BS claims at the UN.",
+   "start": 14880,
+   "end": 15098
+  },
+  {
+   "fact": "Mary Pat 说试飞员 Sarah Tucker 少校确信有人版 GhostHawk 已准备好，Ryan 质疑这是军人自信，Mary Pat 说我们都确信。",
+   "anchor": "The pilot, Major Sarah Tucker, is confident the manned version of the GhostHawk aircraft is ready.",
+   "start": 17818,
+   "end": 17916
+  },
+  {
+   "fact": "Virginia 的异常声学情报被分析团队判定为机械而非海军噪声，给出了方位与距离，可供 GhostHawk 任务定目标。",
+   "anchor": "Anomalous acoustic intelligence from the USS Virginia. Our analytical teams insist the noise is mechanical, but not naval. That has provided an azimuth and distance to target the GhostHawk mission.",
+   "start": 18411,
+   "end": 18608
+  },
+  {
+   "fact": "Ryan 最后下令：干吧，全部照办。",
+   "anchor": "Do it,” he said to Mary Pat as the West Wing elevator doors closed. “All of it.",
+   "start": 20282,
+   "end": 20361
+  }
+ ]
+}
