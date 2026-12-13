@@ -1,0 +1,56 @@
+{
+ "chapter": "ch03",
+ "source": "notes/books/non-fiction/daddy-issues-by-sofia-franklyn/text/ch03_chapter_two.txt",
+ "method": "R1 只读 text/ 素读（子代理产出，主会话程序化复核 anchor 区间）",
+ "facts": [
+  {
+   "fact": "Sofia、妈妈和 Tom 搬到一起住。",
+   "anchor": "me, my mom, and Tom move in together",
+   "start": 40,
+   "end": 76
+  },
+  {
+   "fact": "Tom 来自 New Zealand，口音和冲浪造型让 Utah 的女性倾倒；他和 Sofia 的妈妈相爱，并把 Sofia 当女儿对待。",
+   "anchor": "from New Zealand with an accent and surfer look to prove it, which makes the women of Utah melt. He and my mom are in love and he treats me like his daughter",
+   "start": 128,
+   "end": 285
+  },
+  {
+   "fact": "Tom 一次把 Sofia 的整盘食物扔进垃圾桶，另一次在水槽里打碎盘子。",
+   "anchor": "One time he throws my entire plate in the garbage; another time he breaks it in the sink",
+   "start": 1394,
+   "end": 1482
+  },
+  {
+   "fact": "Tom 开车到电影院后突然调转车头开回家。",
+   "anchor": "he gets all the way to the theater only to suddenly whip the car around and speed back in the opposite direction toward home",
+   "start": 1603,
+   "end": 1727
+  },
+  {
+   "fact": "Sofia 持续催吐几个月，直到妈妈在浴室撞见她。",
+   "anchor": "I continue the habit for a couple months until my mom walks in on me in the bathroom",
+   "start": 5604,
+   "end": 5688
+  },
+  {
+   "fact": "星期二电影夜，Sofia 的妈妈怀孕四个月留在家里，Sofia 和 Tom 去 7-Eleven 从 Redbox 租 The Lord of the Rings。",
+   "anchor": "my mom and Tom decide to do movie night on a Tuesday. My mom is four months pregnant, so she stays home while Tom and I drive to the 7-Eleven and rent The Lord of the Rings from Redbox",
+   "start": 6032,
+   "end": 6216
+  },
+  {
+   "fact": "Sofia 十三岁时，妈妈在与治疗师 Charlotte 的治疗环节提出让 Sofia 见亲生父亲。",
+   "anchor": "My mom brings up the potential to meet my real dad during a therapy session with me and my therapist, Charlotte. I’m thirteen",
+   "start": 8112,
+   "end": 8237
+  },
+  {
+   "fact": "Sofia 在 Happy Sumo 与亲生父亲 Joaquin 对面而坐，妈妈在场担任翻译，Joaquin 来自西班牙且不会英语。",
+   "anchor": "We meet at Happy Sumo, my favorite sushi restaurant at the Gateway mall in downtown Salt Lake City. I sit across from him and my mom, who is there as both a member of the family and a translator, as Joaquin is from Spain and speaks no English",
+   "start": 8862,
+   "end": 9104
+  }
+ ],
+ "check": "anchor[start:end]==anchor 逐条通过"
+}

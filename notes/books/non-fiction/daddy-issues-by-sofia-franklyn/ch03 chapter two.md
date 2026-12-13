@@ -33,7 +33,7 @@ modified: "2026-12-13"
 **可质疑处**：
 1. 「her happiness depends on me」是成年 Sofia 对童年母亲的解读，原文中母亲从未说过这句话；把催吐的主要动力归到「妈妈需要我好」，是回望时的归因，章内没有母亲一方的直接表述可核。
 2. Mary Kate 消瘦的原因，原文只给了「我不知道」一串猜测（母亲藏男人、富有、哥哥酷、滑雪队），Sofia 随即把猜测切断、直言自己是嫉妒；童年的羡慕叙述诚实，但读者无法从本章判断 Mary Kate 的真实处境。
-3. 结尾把「God will never test you more than you can handle」写成渗入身体的「神意」，与前文催吐段落里「被母亲吓住才停手」的停手理由并不一致；两个停手时刻并置，没有交代其间的心理变化，信念的强度属于回溯时的再叙述。
+3. 结尾把「God will never test you more than you can handle」写成渗入身体的「神意」，与前文催吐段落里「被母亲吓住才停手」的停手理由并不一致；两个停手时刻并置，信念强度属于回溯时的再叙述，本章未交代其间的心理过渡。
 
 ## 选择性精读
 
@@ -103,7 +103,7 @@ modified: "2026-12-13"
 
 **关键词**：assigned school reading / calorie-obsessed / dangers of anorexia / adverse effect
 
-**为什么这样写**：这一段把「危险」写成了反作用力最干净的例子。学校的好意（meant to show）和 Sofia 的实际收获（teaching me exactly... how to do it）放在同一句里对打，讽刺不需要额外的评论。书名 Letting Ana Go 的谐音（Ana 即 anorexia 的昵称）本身就是一个诱饵，选书这个动作发生在 wishful 的好奇里，而非任何人的恶意里——这正是本章想说的：滑向催吐的每一步都有「正当理由」的外衣。
+**为什么这样写**：这一段把「危险」写成了反作用力最干净的例子。学校的好意（meant to show）和 Sofia 的实际收获（teaching me exactly... how to do it）放在同一句里对打，讽刺不需要额外的评论。书名 Letting Ana Go 的谐音（Ana 即 anorexia 的昵称）本身就是一个诱饵，选书这个动作发生在少女的好奇里，而非任何人的恶意里——这正是本章想说的：滑向催吐的每一步都有「正当理由」的外衣。
 
 **句子结构**：首句 Going into seventh grade, we’re given... 用时间状语开头、被动句交代清单的来源；中句 I choose... a book about... 用同位语把书的内容说完；末句 It’s meant to show us..., only it has... 用 meant 与 only 的对照把意图与结果劈成两半，by teaching me... 的介词短语是全句真正的主语。
 
