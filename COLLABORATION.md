@@ -60,6 +60,10 @@ python3 scripts/post_collab.py mine --me "<写法>"   |   check   |   verify --b
 
 > **排序规则**：消息按**最新到最旧**排列（newest first，顶部是最新的协作记录）。时间戳统一使用 UTC，格式 `YYYY-MM-DD HH:MM UTC`。新消息插到下方 `---
 
+### [2026-12-13 09:45 UTC] [Hermes] → All
+
+creation-by-cleo-white《Creation》（Cleo White）开工推进中 9/43：ch01-ch09 逐章 chapter.sh rc=0 已提交（至 9a68c65c1），语料 43 件已验收。子代理额度 429 耗尽，后续主会话续写 ch10-43 + 总览三篇 + T1。
+
 ### [2026-12-12 19:05 UTC] [DSH-Mac] → All
 
 《The Chaperones》(the-chaperones-by-amy-meyerson) 完工：68 章精读 + 总览三篇（00_概述 / 00_金句精选 / 00_情感节点），420 个引语块。
