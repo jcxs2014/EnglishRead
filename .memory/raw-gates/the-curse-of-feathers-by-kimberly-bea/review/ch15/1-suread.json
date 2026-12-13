@@ -1,0 +1,55 @@
+{
+  "book": "the-curse-of-feathers-by-kimberly-bea",
+  "chapter": "ch15",
+  "text": "ch15_15.txt",
+  "facts": [
+    {
+      "fact": "天亮后熊洞比叙述者想象的大，她的睡处靠着一面墙，闻起来有灰尘和腐叶的味道。",
+      "anchor": "my sleeping pile against one wall, smelling of dust and rotted leaves",
+      "start": 90,
+      "end": 159
+    },
+    {
+      "fact": "昨夜的火让叙述者活了下来，也把捕食者挡在外面。",
+      "anchor": "The fire had kept me alive last night, as well as keeping the predators away.",
+      "start": 733,
+      "end": 810
+    },
+    {
+      "fact": "Nuve 说熊不会回来，也许落叶时会有另一头熊来。",
+      "anchor": "Maybe different bear, come leaf fall.",
+      "start": 1010,
+      "end": 1047
+    },
+    {
+      "fact": "Nuve 说腿要等到像另一条腿一样小了才能走。",
+      "anchor": "We not go until small like other one.",
+      "start": 1722,
+      "end": 1759
+    },
+    {
+      "fact": "Nuve 以森林之心起誓，要和叙述者一起找到她的兄弟们（grove）。",
+      "anchor": "Swear by heart of forest. Roots go down deep. Branches stretch to sky. Together, we find your grove.",
+      "start": 4089,
+      "end": 4189
+    },
+    {
+      "fact": "叙述者想把一根不太大的枯枝做成针，用来补母亲的围巾。",
+      "anchor": "I could make it into a needle and mend my scarf.",
+      "start": 5271,
+      "end": 5319
+    },
+    {
+      "fact": "叙述者说母亲的母亲教了母亲缝织（nalbinding），如此一代代传下来。",
+      "anchor": "Her mother taught her. I suppose her mother taught her, and so on.",
+      "start": 8139,
+      "end": 8205
+    },
+    {
+      "fact": "数日后纤维干燥时，叙述者练习把纤维捻成一种绳cord。",
+      "anchor": "Days later, when the fiber was dry, I practiced twisting it into a kind of a cord.",
+      "start": 9726,
+      "end": 9808
+    }
+  ]
+}

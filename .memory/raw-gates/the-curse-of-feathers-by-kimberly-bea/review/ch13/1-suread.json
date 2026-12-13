@@ -1,0 +1,49 @@
+{
+  "book": "the-curse-of-feathers-by-kimberly-bea",
+  "chapter": "ch13",
+  "text": "ch13_13.txt",
+  "facts": [
+    {
+      "fact": "Elisa（叙述者）在垃圾堆旁从烂泥中爬起，撕掉外层衣物（partlet、French hood、kirtle）丢在废物中，因裙装沾染气味令她作呕。",
+      "anchor": "I scrambled to my feet and ripped off my outer layers",
+      "start": 1950,
+      "end": 2003
+    },
+    {
+      "fact": "Elisa保留了她的红色围巾并爱抚它；围巾是母亲nalbinding所织，她抚摸时感到母亲之爱如力量在指间，围巾变暖、闻起来更干净如阳光与青草，颜色在她眼中显得被洁净如新。",
+      "anchor": "But the red scarf I kept, stroked lovingly",
+      "start": 2518,
+      "end": 2560
+    },
+    {
+      "fact": "Elisa用废弃裙布包住手，从midden heap中摘出无柄但锋利的刀，并用裙布残片裹住它以便日后做proper handle，认为在树林里可能需要它。",
+      "anchor": "I wrapped it in my scrap of skirt until I could make a proper handle",
+      "start": 4594,
+      "end": 4662
+    },
+    {
+      "fact": "Elisa对狗Blitz说话，断言Niklaus不会把Blitz留下，称Niklaus爱Blitz如爱他们任何一人，有时甚至胜过Ruben或她自己（兄弟/家人关系与数字程度）。",
+      "anchor": "Niklaus would not have left you behind",
+      "start": 4822,
+      "end": 4860
+    },
+    {
+      "fact": "Elisa穿着母亲的围巾、脚穿袜子跑入森林，Blitz在她脚跟兴奋吠叫；她虽感到石头硌脚却没有停滞或滑倒。",
+      "anchor": "I did not falter or slip as I ran into the forest, Blitz barking excitedly at my heels",
+      "start": 6229,
+      "end": 6315
+    },
+    {
+      "fact": "Elisa托着护身符观察羽毛颜色差异：Two羽毛有红黑滴点如溅漆，One更灰、Another尖端卷曲如男孩乱发（数字Two逐字）。",
+      "anchor": "Two had drops of red and black, almost like spattered paint",
+      "start": 10466,
+      "end": 10525
+    },
+    {
+      "fact": "Elisa小心解下颈间的羽毛束并递向Nuve；她此前自制该护身符从未摘下，材料是她在兄弟们常去处发现的羽毛。",
+      "anchor": "Carefully I untied the feathers from around my neck and passed the collection towards her",
+      "start": 11251,
+      "end": 11340
+    }
+  ]
+}
