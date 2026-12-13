@@ -1,0 +1,55 @@
+{
+ "book": "the-curse-of-feathers-by-kimberly-bea",
+ "chapter": "ch10",
+ "text": "notes/books/novels/the-curse-of-feathers-by-kimberly-bea/text/ch10_10.txt",
+ "facts": [
+  {
+   "fact": "埃莉萨冲进鲁本充作办公室的前厅，人不在，桌上摊着父亲打算抽干沼泽的地图",
+   "anchor": "I ran into the antechamber he had claimed as his office",
+   "start": 120,
+   "end": 175
+  },
+  {
+   "fact": "她想到沼泽一旦被抽干，绒鸭与天鹅将无处栖身",
+   "anchor": "The waterfowl, the eider and swans will have no place to live.",
+   "start": 529,
+   "end": 591
+  },
+  {
+   "fact": "瞭望塔里摊着乌尔里希的星图与笔记，人却不在",
+   "anchor": "In this barest of rooms, furnished for sentries and not nobility",
+   "start": 1692,
+   "end": 1756
+  },
+  {
+   "fact": "尼可劳斯的狗布利茨从马厩出来舔她的脸",
+   "anchor": "Blitz, Niklaus’s dog, was licking my face.",
+   "start": 5367,
+   "end": 5409
+  },
+  {
+   "fact": "布利茨项圈后的毛里夹着一根洁白的羽毛",
+   "anchor": "Caught in the fur behind his collar—something white? Long and soft. A feather.",
+   "start": 6416,
+   "end": 6494
+  },
+  {
+   "fact": "六只天鹅排成队从上空飞过",
+   "anchor": "six of them, shining as pale as new fallen snow",
+   "start": 6800,
+   "end": 6847
+  },
+  {
+   "fact": "鲁本桌上躺着第六根羽毛，她剪下发辫把六根羽毛绑成护符",
+   "anchor": "was the last of the six feathers",
+   "start": 9029,
+   "end": 9061
+  },
+  {
+   "fact": "继母手里握着绿色线球，站在她的房间里",
+   "anchor": "holding a green ball of twine in her hand",
+   "start": 9952,
+   "end": 9993
+  }
+ ]
+}
