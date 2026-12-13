@@ -1,0 +1,55 @@
+{
+  "book": "the-curse-of-feathers-by-kimberly-bea",
+  "chapter": "ch11",
+  "text": "ch11_11.txt",
+  "facts": [
+    {
+      "fact": "叙述者几乎认不出房里的 Belinde 就是她在林中见过的那个女人。",
+      "anchor": "I would not have recognized Belinde as the woman I had seen in the woods.",
+      "start": 605,
+      "end": 678
+    },
+    {
+      "fact": "Belinde 自称是 Elisa 的继母。",
+      "anchor": "And I am your stepmother, Belinde.",
+      "start": 1616,
+      "end": 1650
+    },
+    {
+      "fact": "Belinde 说她并未见过 Elisa 的母亲，只看过她的肖像。",
+      "anchor": "I had not the pleasure. But I have seen her portraits.",
+      "start": 2898,
+      "end": 2952
+    },
+    {
+      "fact": "Belinde 的女儿只活了几个月便生病去世。",
+      "anchor": "She lived only a few months before she took ill and died.",
+      "start": 4235,
+      "end": 4292
+    },
+    {
+      "fact": "askefrue 因 Belinde 之故而失去母亲、成为无母之人。",
+      "anchor": "The askefrue lives motherless because of her.",
+      "start": 4668,
+      "end": 4713
+    },
+    {
+      "fact": "Belinde 向 Elisa 说她将要回家。",
+      "anchor": "Elisa, you are going home.",
+      "start": 7325,
+      "end": 7351
+    },
+    {
+      "fact": "Elisa 说她想听“回家”这个词已近七年之久。",
+      "anchor": "I had longed to hear that word for nearly seven years now.",
+      "start": 7365,
+      "end": 7423
+    },
+    {
+      "fact": "Elisa 弹开唇上的青蛙后，第三朵罂粟花飘落到地上。",
+      "anchor": "Down fluttered a third poppy to the floor.",
+      "start": 12377,
+      "end": 12419
+    }
+  ]
+}

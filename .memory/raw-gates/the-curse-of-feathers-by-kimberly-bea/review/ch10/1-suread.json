@@ -1,0 +1,49 @@
+{
+  "book": "the-curse-of-feathers-by-kimberly-bea",
+  "chapter": "ch10",
+  "text": "ch10_10.txt",
+  "facts": [
+    {
+      "fact": "Elisa跑进哥哥Ruben声称作办公室的前厅寻找Ruben，兄妹关系，动作是跑进前厅。",
+      "anchor": "I ran into the antechamber he had claimed as his office",
+      "start": 120,
+      "end": 175
+    },
+    {
+      "fact": "Elisa发现Ruben桌上的蜡烛刚熄灭，但Ruben不见踪影，随后她逐间搜寻兄弟皆落空。",
+      "anchor": "My brother was nowhere to be seen.",
+      "start": 704,
+      "end": 738
+    },
+    {
+      "fact": "临时画廊里属于父亲的肖像只有一幅，Elisa在那里寻找Jan和Bruno未果。",
+      "anchor": "consisting of a single portrait of our father",
+      "start": 856,
+      "end": 901
+    },
+    {
+      "fact": "Elisa抬头看见一队六只天鹅从头顶飞过（数字six），她用眼睛追随它们并试图寻找联系。",
+      "anchor": "a formation of swans flying overhead, six of them",
+      "start": 6762,
+      "end": 6811
+    },
+    {
+      "fact": "Elisa在画廊发现两根羽毛吹进未干的油画中，一根沾红色污渍，另一根沾黑色污渍。",
+      "anchor": "One was stained with a blot of red, and the other a blot of black.",
+      "start": 8240,
+      "end": 8306
+    },
+    {
+      "fact": "Elisa在Ruben办公室用Ruben的裁纸刀剪下自己的一绺棕发发辫，逐根把羽毛用发辫结系起来作护符。",
+      "anchor": "snipped off the braid, knotting it around each of the feathers in turn",
+      "start": 9193,
+      "end": 9263
+    },
+    {
+      "fact": "Elisa打开自己卧室的门发现有人站在那里，一个女子手中拿着一团绿色麻绳球。",
+      "anchor": "holding a green ball of twine in her hand",
+      "start": 9952,
+      "end": 9993
+    }
+  ]
+}
