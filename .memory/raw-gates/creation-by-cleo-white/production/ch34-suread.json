@@ -1,0 +1,61 @@
+{
+ "book": "creation-by-cleo-white",
+ "chapter": "ch34",
+ "text": "notes/books/novels/creation-by-cleo-white/text/ch34_chapter_31.txt",
+ "facts": [
+  {
+   "fact": "Leo举着速写本说画里是他。",
+   "anchor": "It’s me you’ve been drawing.",
+   "start": 1252,
+   "end": 1280
+  },
+  {
+   "fact": "她画他数年了。",
+   "anchor": "A few years.",
+   "start": 1515,
+   "end": 1527
+  },
+  {
+   "fact": "她最初工作之一是每周两次打扫他家近两年。",
+   "anchor": "One of the first jobs I had was cleaning this house—your house—twice a week, for nearly two years.",
+   "start": 2338,
+   "end": 2436
+  },
+  {
+   "fact": "他问自己是否开除了她（改期电话）。",
+   "anchor": "Are you telling me that I fired you?”",
+   "start": 3305,
+   "end": 3342
+  },
+  {
+   "fact": "他坦承自己是双相情感障碍。",
+   "anchor": "I am bipolar, Summer.",
+   "start": 4931,
+   "end": 4952
+  },
+  {
+   "fact": "二十岁确诊，药物目前有效但不会永远。",
+   "anchor": "I was diagnosed when I was twenty years old,” he continues, his voice determinately calm. “My medication is effective for the time being, but that won’t always be the case.",
+   "start": 5056,
+   "end": 5228
+  },
+  {
+   "fact": "她反问：若换成我呢。",
+   "anchor": "What if it was me?”",
+   "start": 8046,
+   "end": 8065
+  },
+  {
+   "fact": "她说爱一个人没有理想条件，没有完美平衡公平的关系。",
+   "anchor": "Ideal conditions for loving someone don’t exist, Leopold Ashwell. There is no such thing as a perfectly balanced, perfectly fair relationship.",
+   "start": 8525,
+   "end": 8667
+  },
+  {
+   "fact": "结尾她说自己也不再完整无疤了，是他造成的。",
+   "anchor": "I’m not whole and perfect and unscarred anymore, am I, Leopold Ashwell? You saw to that.",
+   "start": 12452,
+   "end": 12540
+  }
+ ]
+}
