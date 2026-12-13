@@ -1,0 +1,55 @@
+{
+ "book": "daddy-issues-by-sofia-franklyn",
+ "chapter": "ch16",
+ "text": "notes/books/non-fiction/daddy-issues-by-sofia-franklyn/text/ch16_chapter_fifteen.txt",
+ "facts": [
+  {
+   "fact": "回公寓向 Alex 汇报与 Peter 的约会细节，表面疏离实为侦查旧习",
+   "anchor": "giving Alex the rundown",
+   "start": 97,
+   "end": 120
+  },
+  {
+   "fact": "Peter 在农贸市场坦承女生来信，Sofia 要求他当场出示手机",
+   "anchor": "Thanks for telling me, now show me",
+   "start": 1011,
+   "end": 1045
+  },
+  {
+   "fact": "决定在节目里逐字朗读 Sami 发给 Peter 的短信，只改名脱敏",
+   "anchor": "read the texts she sent to Peter verbatim",
+   "start": 2281,
+   "end": 2322
+  },
+  {
+   "fact": "等情人节一集正式推出 Peter 的节目化名",
+   "anchor": "hard-launch his alias on the show",
+   "start": 2523,
+   "end": 2556
+  },
+  {
+   "fact": "回溯在盐湖城与母亲坐沙发时通过约会软件遇见 Peter",
+   "anchor": "sitting on the couch next to my mom",
+   "start": 2840,
+   "end": 2875
+  },
+  {
+   "fact": "Peter 邀 Sofia 周末去州北部，Sofia 收拾行李并焦虑如何告诉 Alex",
+   "anchor": "spend the weekend with him upstate",
+   "start": 3144,
+   "end": 3178
+  },
+  {
+   "fact": "两人自嘲合伙做节目意味着永远不能有男友，男生只配被怀疑",
+   "anchor": "we can never have boyfriends",
+   "start": 3962,
+   "end": 3990
+  },
+  {
+   "fact": "结尾判语：Peter 不合两人的既定程序",
+   "anchor": "But Peter doesn’t fit this program",
+   "start": 4179,
+   "end": 4213
+  }
+ ]
+}

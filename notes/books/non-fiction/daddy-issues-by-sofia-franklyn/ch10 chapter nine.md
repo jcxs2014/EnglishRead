@@ -212,7 +212,6 @@ modified: "2026-12-13"
 |---|---|---|
 | eavesdrop | 偷听 | I don’t want to eavesdrop, but I’m too tired to announce myself. |
 | genuinely | 真心地、确实地 | I say, genuinely surprised. |
-| satisfied | 满足的（此处指知足于现状） | I’m satisfied with just the sex and the stories. |
 | intimate | 亲密的、私密的 | In all the months of knowing each other, this is our first intimate conversation. |
 | confront | 直面、面对 | There’s no need for us to confront the past when everything is forward motion. |
 | defensive | 防卫的、为对方辩护的 | I suddenly feel very defensive of her. |
