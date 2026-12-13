@@ -63,10 +63,10 @@
 | ch51_chapter_49.txt | ch51 melkefoss ding escape.md | Chapter 49 | ✅ rc=0（8块） | 732fd593c |
 | ch52_chapter_50.txt | ch52 pulkovo irina dietrich.md | Chapter 50 | ✅ rc=0（8块） | edddba22b |
 | ch53_chapter_51.txt | ch53 svalbard tucker survival.md | Chapter 51 | ✅ rc=0（10块） | fd47eb076 |
-| ch54_chapter_52.txt | ch54 *.md | Chapter 52 | 进行中 | |
-| ch55_chapter_53.txt | ch55 *.md | Chapter 53 | 未开工 | |
-| ch56_chapter_54.txt | ch56 *.md | Chapter 54 | 未开工 | |
-| ch57_chapter_55.txt | ch57 *.md | Chapter 55 | 未开工 | |
+| ch54_chapter_52.txt | ch54 st albans peregrine mayday.md | Chapter 52 | ✅ rc=0（8块） | 12b746b3d |
+| ch55_chapter_53.txt | ch55 espoo irina penskyy.md | Chapter 53 | ✅ rc=0（9块） | 632328910 |
+| ch56_chapter_54.txt | ch56 white house sleepless humint.md | Chapter 54 | ✅ rc=0（8块） | 337165514 |
+| ch57_chapter_55.txt | ch57 *.md | Chapter 55 | 进行中 | |
 | ch58_chapter_56.txt | ch58 *.md | Chapter 56 | 未开工 | |
 | ch59_chapter_57.txt | ch59 *.md | Chapter 57 | 未开工 | |
 | ch60_chapter_58.txt | ch60 *.md | Chapter 58 | 未开工 | |
