@@ -53,8 +53,8 @@
 | ch41_chapter_39.txt | ch41 peresvet zubr convoy.md | Chapter 39 | ✅ rc=0（8块） | a7f0f7cfa |
 | ch42_chapter_40.txt | ch42 kvitoya hunter last breath.md | Chapter 40 | ✅ rc=0（7块） | 4a378b905 |
 | ch43_chapter_41.txt | ch43 ice buoy sodium24.md | Chapter 41 | ✅ rc=0（8块） | f9ca11a32 |
-| ch44_chapter_42.txt | ch44 *.md | Chapter 42 | 进行中 | |
-| ch45_chapter_43.txt | ch45 *.md | Chapter 43 | 未开工 | |
+| ch44_chapter_42.txt | ch44 pfister hotel ghosthawk order.md | Chapter 42 | ✅ rc=0（8块） | 174a3c51e |
+| ch45_chapter_43.txt | ch45 *.md | Chapter 43 | 进行中 | |
 | ch46_chapter_44.txt | ch46 *.md | Chapter 44 | 未开工 | |
 | ch47_chapter_45.txt | ch47 *.md | Chapter 45 | 未开工 | |
 | ch48_chapter_46.txt | ch48 *.md | Chapter 46 | 未开工 | |
