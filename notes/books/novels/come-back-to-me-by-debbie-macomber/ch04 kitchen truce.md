@@ -54,7 +54,7 @@ modified: "2026-12-13"
 
 **中文理解**：直到他摔上前门，她才明白自己说的话本来就是侮辱；他是改主意了，重新考虑过，看穿了她的小表演，认定她根本不是成年人，仍然是个傻乎乎、不成熟的女孩。
 **关键词**：slammed the front door / been meant as an insult / seen through her little dramatization / silly, immature girl
-**为什么这样写**：slammed（摔上）是全段唯一的响声：前面全是对话的细碎，门一响，所有表演的支撑都塌了。dramatization（小表演）是他给她行为的定性词，他看穿的不是谎言本身，是她把自己当大人的努力方式。immature 与 adult 的对位，把第二章那句「nice kid」原样还给了她。
+**为什么这样写**：slammed（摔上）是全段唯一的响声：前面全是对话的细碎，门一响，所有表演的支撑都塌了。dramatization（小表演）是他给她行为的定性词，他看穿的不是谎言本身，是她把自己当大人的努力方式。immature 与 adult 的对位，把第三章咖啡约会那句「nice kid」原样还给了她。
 **读者视角提示**：读者听见门响就知道这场戏演砸了：她最怕的判决（还不成熟）再次成立，而且这一次是她自己递刀的——她用夸口把证据送到他手里。
 
 > **原句 7:** "Norah’s words struck a chord in Steffie. She knew exactly what Valerie was doing, because she was guilty of the same thing herself. She hadn’t seen Charles since the day he’d driven her home from the hospital. They were obviously taking pains to avoid each other—just like Valerie and Dr. Winston."
