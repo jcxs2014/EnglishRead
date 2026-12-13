@@ -40,9 +40,9 @@
 | ch28_chapter_26.txt | ch28 cia crib jamming.md | Chapter 26 | ✅ rc=0（9块） | f9953f957 |
 | ch29_chapter_27.txt | ch29 severny bastion dredging.md | Chapter 27 | ✅ rc=0（8块） | ac5813b1c |
 | ch30_chapter_28.txt | ch30 st petersburg chef contact.md | Chapter 28 | ✅ rc=0（8块） | 22e323e22 |
-| ch31_chapter_29.txt | ch31 *.md | Chapter 29 | 进行中 | |
-| ch32_chapter_30.txt | ch32 *.md | Chapter 30 | 未开工 | |
-| ch33_chapter_31.txt | ch33 *.md | Chapter 31 | 未开工 | |
+| ch31_chapter_29.txt | ch31 oni maskirovka request.md | Chapter 29 | ✅ rc=0（8块） | 1d13e502c |
+| ch32_chapter_30.txt | ch32 st petersburg chef recruited.md | Chapter 30 | ✅ rc=0（8块） | 502d5106b |
+| ch33_chapter_31.txt | ch33 *.md | Chapter 31 | 进行中 | |
 | ch34_chapter_32.txt | ch34 *.md | Chapter 32 | 未开工 | |
 | ch35_chapter_33.txt | ch35 *.md | Chapter 33 | 未开工 | |
 | ch36_chapter_34.txt | ch36 *.md | Chapter 34 | 未开工 | |
