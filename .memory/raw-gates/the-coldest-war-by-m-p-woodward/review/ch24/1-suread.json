@@ -1,0 +1,55 @@
+{
+  "book": "the-coldest-war-by-m-p-woodward",
+  "chapter": "ch24",
+  "text": "ch24_chapter_22.txt",
+  "facts": [
+    {
+      "fact": "凯蒂·瑞安在黎明前穿过安检上楼到她的办公室，HVAC以twenty-four seven运转维持服务器温度。",
+      "anchor": "When Katie Ryan passed through security and climbed the stairs to her office in the predawn darkness, she was comforted by the whirring HVAC, working hard twenty-four seven to keep the servers at just the right temperature.",
+      "start": 81,
+      "end": 304
+    },
+    {
+      "fact": "凯蒂开工Ten minutes内，超宽显示器上堆满图表、表格与原始遥测数据组成的拼贴。",
+      "anchor": "Ten minutes in, reams of data were sprawled across her ultrawide monitor, a mosaic of graphs, tables, and raw telemetry feeds.",
+      "start": 698,
+      "end": 824
+    },
+    {
+      "fact": "佩蒂格鲁转述挪威人的判断：Litskaya的那些破冰船funny as a three-legged elk，不对劲。",
+      "anchor": "the Norwegians thought that the ones in Litskaya were funny as a three-legged elk.",
+      "start": 3910,
+      "end": 3992
+    },
+    {
+      "fact": "凯蒂以NOAA北极浮标数据反驳：那里有nine feet多年冰。",
+      "anchor": "NOAA’s Arctic buoys show nine feet of multiyear ice up there.",
+      "start": 4257,
+      "end": 4318
+    },
+    {
+      "fact": "USS Virginia报低至中频异常水下机械声学信号，Vector 020、est range 300nm+，可能关联K573 Novosibirsk SSGN track。",
+      "anchor": "Anomalous acoustic signaling low to mid freq bands unk type subsea machinery. Vector 020 est range 300nm+. Packet upload sublant. Poss related hull K573 Novosibirsk SSGN track.",
+      "start": 4953,
+      "end": 5129
+    },
+    {
+      "fact": "凯蒂点开WAV文件旁的SUBLANT短分析注：unknown origin，不太可能匹配任何舰船或潜艇。",
+      "anchor": "There it was: the WAV file and a short SUBLANT analysis note—unknown origin, unlikely to match any ship or submarine.",
+      "start": 5586,
+      "end": 5703
+    },
+    {
+      "fact": "凯蒂命令佩蒂格鲁拉取该扇区每份环境报告，包括Arctic buoys、hydrophone feeds与recon units。",
+      "anchor": "pull every environmental report you can from that sector. Arctic buoys, hydrophone feeds, recon units—everything.",
+      "start": 6864,
+      "end": 6977
+    },
+    {
+      "fact": "凯蒂主张task all northern intel units侦察该声音，需要完整画面，尤其Delta IVs在Bear Gap周围活动。",
+      "anchor": "task all northern intel units to recon this sound. With the sub activity up there, we need a full picture. Especially with those Delta IVs creeping around the Bear Gap.",
+      "start": 7542,
+      "end": 7710
+    }
+  ]
+}

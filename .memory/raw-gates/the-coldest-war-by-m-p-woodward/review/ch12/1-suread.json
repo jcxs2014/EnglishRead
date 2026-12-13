@@ -1,0 +1,55 @@
+{
+  "book": "the-coldest-war-by-m-p-woodward",
+  "chapter": "ch12",
+  "text": "ch12_chapter_10.txt",
+  "facts": [
+    {
+      "fact": "12月4日0245基维托亚岛",
+      "anchor": "Kvitøya Island\n\n\nSvalbard archipelago, Norway\n\n\nDecember 4\n\n\n0245 local time",
+      "start": 5,
+      "end": 81
+    },
+    {
+      "fact": "芬兰裔萨米人、祖父母1930年代末因俄入侵逃往斯瓦尔巴",
+      "anchor": "Technically a Finn, Ailu was a member of the Indigenous Sami people. His grandparents had fled the Kola Peninsula for Svalbard in the late thirties, when the Russians invaded.",
+      "start": 697,
+      "end": 872
+    },
+    {
+      "fact": "为备猎已过度喂食两星期，并分食犬粮与干海豹肉令犬兴奋",
+      "anchor": "He’d been overfeeding them for two weeks, priming them for the hunt. He doled out bowls of kibble and strips of dried seal meat, sending them into a frenzy.",
+      "start": 2060,
+      "end": 2216
+    },
+    {
+      "fact": "第二间木屋备.308步枪、绳索与pemmican咖啡包",
+      "anchor": "Inside a second clapboard hut, Ailu’s headlamp projected a sterile glow over his tools: a Lapua .308 rifle with good optics, a coil of rope, and a pack stuffed with pemmican and coffee.",
+      "start": 2219,
+      "end": 2404
+    },
+    {
+      "fact": "子女已赴奥斯陆服兵役、Ailu近65岁少睡",
+      "anchor": "Their children had long since gone south to Oslo, working through their military conscriptions, leaving this frozen edge of the world to the old ways. Nearing sixty-five, Ailu slept less than Elle.",
+      "start": 1370,
+      "end": 1567
+    },
+    {
+      "fact": "猎海豹以备冬季肉食与贸易",
+      "anchor": "His quarry was seal. This time of year, the sea ice around this northeastern reach of the Svalbards had thickened enough to carry him east over the frozen sea, toward the scattered islets, where the animals hauled out to rest.",
+      "start": 3671,
+      "end": 3897
+    },
+    {
+      "fact": "四头幼豹三头母豹一头公豹瞄母豹等幼豹移开",
+      "anchor": "Four calves, three cows, and a bull sprawled on the ice, slick pelts gleaming under moonlight. He raised the .308, settling the crosshairs on a cow. He would wait until the calf shifted clear. A headshot meant a clean hide, and Ailu wanted it perfect.",
+      "start": 8114,
+      "end": 8365
+    },
+    {
+      "fact": "两架飞机低空轰鸣惊走海豹、Ailu断定俄人再闹",
+      "anchor": "Two aircraft knifing through the polar night, afterburners flaring like twin suns, low enough that he could have hit them with his .308.",
+      "start": 8923,
+      "end": 9059
+    }
+  ]
+}

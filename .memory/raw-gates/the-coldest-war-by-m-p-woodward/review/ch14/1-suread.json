@@ -1,0 +1,55 @@
+{
+  "book": "the-coldest-war-by-m-p-woodward",
+  "chapter": "ch14",
+  "text": "ch14_chapter_12.txt",
+  "facts": [
+    {
+      "fact": "克留科夫的MiG-31米格-31装备Zaslon相控阵雷达可扫描两百公里天空，并为机腹下的四枚R-33远程导弹提供目标数据。",
+      "anchor": "its Zaslon phased-array radar scanned the sky for two hundred kilometers, providing targeting data to the four R-33 long-range missiles under its belly.",
+      "start": 1619,
+      "end": 1771
+    },
+    {
+      "fact": "克留科夫全推力起飞时双发动机排出三万二千公斤推力，战机冲至每小时三百公里时他拉杆升空。",
+      "anchor": "Lit with a thunderclap, twin plumes carved fire behind him, ejecting thirty-two thousand kilograms of thrust. The Foxhound lunged forward, slamming him into the seat. At three hundred kilometers per hour, he eased back on the stick.",
+      "start": 2634,
+      "end": 2866
+    },
+    {
+      "fact": "克留科夫升空后，僚机在强制性的十秒等待窗口过后、待喷气流飘散，跟随其后升空。",
+      "anchor": "After the mandatory ten-second window to let the jet wash drift off, his wingman followed his lead.",
+      "start": 2948,
+      "end": 3047
+    },
+    {
+      "fact": "克留科夫迅速爬升至一千米、三千米、五千米高度，接近Mach 1时改平。",
+      "anchor": "Altitude wound up fast—one thousand meters, three, five. Kryukov leveled, nearing Mach 1, the Arctic sprawling beneath as a black void.",
+      "start": 3050,
+      "end": 3185
+    },
+    {
+      "fact": "A-50 Mainstay预警机管制员命令克留科夫沿二五五航向飞行、速度Mach一·二，即two-five-five、Mach one-point-two。",
+      "anchor": "Another voice cut in, clipped and cool: “Sleduyte vector dva pyat’ pyat’, Mach odin tochka dva.” Follow vector two-five-five, Mach one-point-two.",
+      "start": 3956,
+      "end": 4101
+    },
+    {
+      "fact": "克留科夫以全加力飞行时战机每分钟烧掉两百二十公斤燃油，三十秒后他收油门以保留速度与燃油储备。",
+      "anchor": "His Foxhound whipped through the night, burning through two hundred twenty kilos of fuel per minute on full burner. At this rate, he had minutes before bleeding the tanks dry. After thirty seconds, he notched the throttles back, keeping some speed and fuel in reserve.",
+      "start": 4469,
+      "end": 4737
+    },
+    {
+      "fact": "Mainstay通报“Medved-odin v vozdukhe”，即Bear One一号熊式Tu-95轰炸机已升空。",
+      "anchor": "Another voice from the Mainstay: “Medved-odin v vozdukhe.” Bear One is airborne.",
+      "start": 4845,
+      "end": 4925
+    },
+    {
+      "fact": "随后Mainstay下达“Ogon’ po resheniyu”，即Weapons free开火许可。",
+      "anchor": "Then the kicker: “Ogon’ po resheniyu.” Weapons free.",
+      "start": 5297,
+      "end": 5349
+    }
+  ]
+}

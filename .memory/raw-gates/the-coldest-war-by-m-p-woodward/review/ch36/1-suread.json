@@ -1,0 +1,55 @@
+{
+  "book": "the-coldest-war-by-m-p-woodward",
+  "chapter": "ch36",
+  "text": "ch36_chapter_34.txt",
+  "facts": [
+    {
+      "fact": "Katie Ryan乘AgustaWestland Merlin HM.2飞行，Bubba Pettigrew在Svalbard起飞后fifteen minutes内睡着。",
+      "anchor": "Bubba Pettigrew had his head down, asleep within fifteen minutes of lifting off from Svalbard.",
+      "start": 377,
+      "end": 471
+    },
+    {
+      "fact": "Katie Ryan登上HMS St. Albans后，XO把她介绍给该舰舰长Commander James Hargreaves。",
+      "anchor": "Lieutenant Commander Ryan, U.S. Navy, meet Commander James Hargreaves, skipper of His Majesty’s Ship St. Albans.",
+      "start": 4164,
+      "end": 4276
+    },
+    {
+      "fact": "Hargreaves告诉Katie，St. Albans参加了Exercise ARCTIC FURY，并带four-man Special Boat Service detachment做over-ice search and rescue。",
+      "anchor": "the St. Albans participated in Exercise ARCTIC FURY. Over-ice search and rescue with a four-man Special Boat Service detachment.",
+      "start": 7677,
+      "end": 7805
+    },
+    {
+      "fact": "Katie问是否探测到Delta IV missile boat，Hargreaves回答探测到Two艘。",
+      "anchor": "Two, in fact.",
+      "start": 8040,
+      "end": 8053
+    },
+    {
+      "fact": "Hargreaves断定撞落RAF Rivet Joint的是Nagurskoye, Franz Josef Land起飞的MiG-31，并称其做One straight suicide pass。",
+      "anchor": "A MiG-31 out of Nagurskoye, Franz Josef Land. No typical ADIZ dance. One straight suicide pass.",
+      "start": 8596,
+      "end": 8691
+    },
+    {
+      "fact": "Hargreaves说美国已进入DEFCON Three，且是nine eleven以来First time。",
+      "anchor": "America’s gone to DEFCON Three. First time since nine eleven.",
+      "start": 9607,
+      "end": 9668
+    },
+    {
+      "fact": "Katie向Hargreaves提出任务：需把Dr. Kaimana送到ice buoys分析environmental take。",
+      "anchor": "we need to get Dr. Kaimana out to the ice buoys to analyze the environmental take.",
+      "start": 13677,
+      "end": 13759
+    },
+    {
+      "fact": "Katie指出全部seventy艘Russian nuclear icebreakers从homeports消失，仅Ten艘在Murmansk附近重现。",
+      "anchor": "all seventy Russian nuclear icebreakers vanished from their homeports. Ten reappeared near Murmansk.",
+      "start": 14748,
+      "end": 14848
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "book": "the-coldest-war-by-m-p-woodward",
+  "chapter": "ch27",
+  "text": "ch27_chapter_25.txt",
+  "facts": [
+    {
+      "fact": "俄方越过一条红线，撞上一架执行联合北约任务的英国侦察机。",
+      "anchor": "The Russians had crossed a red line, running into a British reconnaissance plane on a joint NATO mission.",
+      "start": 1579,
+      "end": 1684
+    },
+    {
+      "fact": "Twenty-three（23）名英国皇家空军机组人员在该次飞行中死亡。",
+      "anchor": "Twenty-three RAF crewmen had died on the flight.",
+      "start": 2120,
+      "end": 2168
+    },
+    {
+      "fact": "少将Philip Whitaker向Ryan报告，Global Ops Center处于峰值人力配置，当前为DEFCON Four。",
+      "anchor": "Major General Philip Whitaker, lean and stiff, briefed efficiently. “Sir—Global Ops Center is at peak manning, currently DEFCON Four.",
+      "start": 8434,
+      "end": 8567
+    },
+    {
+      "fact": "Ryan在核认证流程中随机挑选了一个打击方案包。",
+      "anchor": "Ryan picked a strike package at random.",
+      "start": 10232,
+      "end": 10271
+    },
+    {
+      "fact": "Pike转述其前能源行业同僚之言：世界约one-third（三分子一）的未开发天然气位于北极海底之下。",
+      "anchor": "My former colleagues tell me that something like one-third of the world’s untapped gas is under the Arctic seafloor.",
+      "start": 14662,
+      "end": 14778
+    },
+    {
+      "fact": "Gill称Nimitz航母打击群可自Bremerton出航、在阿留申群岛附近游弋以保护Bering通道，且不到一周即可就位。",
+      "anchor": "the Nimitz strike group can sortie out of Bremerton and loiter near the Aleutians to protect the Bering approach,” Gill said. “Less than a week before she’d be on station.",
+      "start": 20112,
+      "end": 20283
+    },
+    {
+      "fact": "Ryan在会议结束时下令进入DEFCON Three。",
+      "anchor": "We go to DEFCON Three.",
+      "start": 21537,
+      "end": 21559
+    },
+    {
+      "fact": "Mary Pat Foley回复Ryan称Clark正在处理人力情报进展，给他3 days（三天）时间。",
+      "anchor": "Clark is on it. Give him 3 days.",
+      "start": 21938,
+      "end": 21970
+    }
+  ]
+}

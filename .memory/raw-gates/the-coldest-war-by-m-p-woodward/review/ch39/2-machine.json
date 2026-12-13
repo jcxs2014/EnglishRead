@@ -1,0 +1,295 @@
+{
+  "chapter": 39,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/the-coldest-war-by-m-p-woodward/ch39 dacha escape ambush.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/the-coldest-war-by-m-p-woodward/text/ch39_chapter_37.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "“We’re burned. Emergency egress.”",
+          "ok": true,
+          "pos": 59
+        }
+      ],
+      "words": 4
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "“Grace, two ways this goes bad,” Midas said, voice flat. “One, Clark and Ding get grabbed. Two, they find us first and w",
+          "ok": true,
+          "pos": 969
+        }
+      ],
+      "words": 50
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "“For now, we wait,” Clark said. “We’ve got snow overhead, good concealment, and NODs. Sun won’t think about rising till—",
+          "ok": true,
+          "pos": 1946
+        }
+      ],
+      "words": 26
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "“They’re setting a perimeter,” he said. “They figured the ankle transmitter was line-of-sight. They’re throwing a ring.”",
+          "ok": true,
+          "pos": 2959
+        }
+      ],
+      "words": 17
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "Outward sweep, he thought. Clockwise, beginning with the house. Dogs and drones pointing the way. Soviet fundamentals wi",
+          "ok": true,
+          "pos": 5048
+        }
+      ],
+      "words": 21
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "The second rig appeared, rider in an over-ear helmet, NODs tipped down over his eyes. Clark centered on the man’s neck a",
+          "ok": true,
+          "pos": 7508
+        }
+      ],
+      "words": 39
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "“Get them buried,” Clark said, gesturing to the dead men. “If the drone paints this lane, I don’t want silhouettes.”",
+          "ok": true,
+          "pos": 8116
+        }
+      ],
+      "words": 20
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "“We need Mrs. Foley on this. Fast,” he said. “The Russians are cooking up something big.”",
+          "ok": true,
+          "pos": 10486
+        }
+      ],
+      "words": 16
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 14,
+        "关键词": 0,
+        "为什么这样写": 29,
+        "读者视角提示": 15
+      },
+      "cjk_ratio": {
+        "中文理解": 0.64,
+        "关键词": 0.0,
+        "为什么这样写": 0.41,
+        "读者视角提示": 0.56
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 46,
+        "关键词": 0,
+        "为什么这样写": 30,
+        "读者视角提示": 10
+      },
+      "cjk_ratio": {
+        "中文理解": 0.45,
+        "关键词": 0.0,
+        "为什么这样写": 0.6,
+        "读者视角提示": 0.19
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 28,
+        "关键词": 0,
+        "为什么这样写": 22,
+        "读者视角提示": 8
+      },
+      "cjk_ratio": {
+        "中文理解": 0.4,
+        "关键词": 0.0,
+        "为什么这样写": 0.35,
+        "读者视角提示": 0.19
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 20,
+        "关键词": 0,
+        "为什么这样写": 38,
+        "读者视角提示": 24
+      },
+      "cjk_ratio": {
+        "中文理解": 0.28,
+        "关键词": 0.0,
+        "为什么这样写": 0.56,
+        "读者视角提示": 0.92
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 24,
+        "关键词": 0,
+        "为什么这样写": 27,
+        "读者视角提示": 13
+      },
+      "cjk_ratio": {
+        "中文理解": 0.39,
+        "关键词": 0.0,
+        "为什么这样写": 0.32,
+        "读者视角提示": 0.42
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 28,
+        "关键词": 0,
+        "为什么这样写": 20,
+        "读者视角提示": 10
+      },
+      "cjk_ratio": {
+        "中文理解": 0.29,
+        "关键词": 0.0,
+        "为什么这样写": 0.31,
+        "读者视角提示": 0.21
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 22,
+        "关键词": 0,
+        "为什么这样写": 39,
+        "读者视角提示": 18
+      },
+      "cjk_ratio": {
+        "中文理解": 0.43,
+        "关键词": 0.0,
+        "为什么这样写": 0.66,
+        "读者视角提示": 0.75
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 15,
+        "关键词": 0,
+        "为什么这样写": 35,
+        "读者视角提示": 16
+      },
+      "cjk_ratio": {
+        "中文理解": 0.31,
+        "关键词": 0.0,
+        "为什么这样写": 0.51,
+        "读者视角提示": 0.26
+      }
+    }
+  ],
+  "form": {
+    "h1": "39. Chapter 37",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 8,
+    "block_median": 8,
+    "block_range": [
+      4,
+      14
+    ],
+    "profile": "novels",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 8,
+    "quote_long": 0,
+    "segments": 8,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 1844,
+    "block_target": [
+      3,
+      6
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 68 章中位 8、最高 14（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

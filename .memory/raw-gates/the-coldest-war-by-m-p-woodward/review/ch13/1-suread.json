@@ -1,0 +1,55 @@
+{
+  "book": "the-coldest-war-by-m-p-woodward",
+  "chapter": "ch13",
+  "text": "ch13_chapter_11.txt",
+  "facts": [
+    {
+      "fact": "Rourke的副手Major Caleb Hughes向他报告：挪威营长称CV90s已就绪",
+      "anchor": "Norwegian battalion CO says the CV90s are ready, sir.",
+      "start": 514,
+      "end": 567
+    },
+    {
+      "fact": "Hughes向Rourke报告装甲后援在Twenty klicks south，挪威的两辆Leopards已加油并预热完毕",
+      "anchor": "Twenty klicks south. Norwegians say their two Leopards are fueled and warm.",
+      "start": 652,
+      "end": 727
+    },
+    {
+      "fact": "Rourke是Eleventh Airborne Division下First Cavalry Regiment的Fifth Squadron的commanding officer",
+      "anchor": "commanding officer of the Fifth Squadron of the First Cavalry Regiment of the Eleventh Airborne Division",
+      "start": 1296,
+      "end": 1400
+    },
+    {
+      "fact": "Rourke命令Hughes熄灭全部灯光，强调演习须尽可能真实",
+      "anchor": "I mean all of them. This exercise needs to be as real-world as possible.",
+      "start": 1605,
+      "end": 1677
+    },
+    {
+      "fact": "停机坪上有four架F-35A，隶属U.S. Air Force 355th Fighter Squadron，自Alaska前沿部署至此",
+      "anchor": "four of them from the U.S. Air Force 355th Fighter Squadron, forward-deployed out of Alaska.",
+      "start": 3194,
+      "end": 3286
+    },
+    {
+      "fact": "\"Mr. Bean\"在简报中称，两架F-35（一架美国、一架挪威）将建立barrier combat air patrol并飞CAP",
+      "anchor": "Two F-35s, one American, one Norwegian will fly the CAP.",
+      "start": 6706,
+      "end": 6762
+    },
+    {
+      "fact": "通讯专家闯入帐篷报告真实事件（非演习）：至少two个bogeys inbound，是Svalbard以东的MiG-31s，可能还有更多来自Franz Josef",
+      "anchor": "At least two bogeys inbound. Fast movers, MiG-31s east of Svalbard, more might come out of Franz Josef.",
+      "start": 7668,
+      "end": 7771
+    },
+    {
+      "fact": "Link 16画面显示一对俄罗斯Foxhounds从Franz Josef Land的Nagurskoye Arctic base向西南高速飞来，该地在Svalbard以东",
+      "anchor": "A pair of Russian Foxhounds screaming southwest from their Arctic base at Nagurskoye, Franz Josef Land, an island east of Svalbard.",
+      "start": 8173,
+      "end": 8304
+    }
+  ]
+}

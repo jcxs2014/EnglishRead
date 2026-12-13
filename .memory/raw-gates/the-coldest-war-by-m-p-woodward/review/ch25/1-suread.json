@@ -1,0 +1,55 @@
+{
+  "book": "the-coldest-war-by-m-p-woodward",
+  "chapter": "ch25",
+  "text": "ch25_chapter_23.txt",
+  "facts": [
+    {
+      "fact": "Commander James Hargreaves握住binnacle，望向漫过舰首炮的灰白浪沫。",
+      "anchor": "Commander James Hargreaves, Royal Navy, clutched the binnacle and stared out at the gray, foaming spray misting over the forward bow gun.",
+      "start": 56,
+      "end": 193
+    },
+    {
+      "fact": "O’Dea命令engine order telegraph旁的人“Back it now, power down”，并调节了Rolls-Royce燃气轮机。",
+      "anchor": "“Back it now, power down,” O’Dea ordered the man at the engine order telegraph, throttling the ship’s massive Rolls-Royce gas turbine",
+      "start": 956,
+      "end": 1089
+    },
+    {
+      "fact": "Hargreaves担心船尾的towed array sonar，那是一根five-hundred-meter cable，上面装有hydrophones。",
+      "anchor": "a five-hundred-meter cable studded with hydrophones",
+      "start": 2387,
+      "end": 2438
+    },
+    {
+      "fact": "Navy Command HQ最新电文报告Poss contact D4 in bg，最后位置为74°30′n, 19°00′e。",
+      "anchor": "Poss contact D4 in bg. LAST pos 74°30′n, 19°00′e.",
+      "start": 3899,
+      "end": 3948
+    },
+    {
+      "fact": "D4指俄罗斯Delta IV SSBN，即一艘携带sixteen枚核弹头导弹的boomer submarine。",
+      "anchor": "D4 meant a Russian Delta IV SSBN—a boomer submarine with sixteen nuclear-tipped missiles.",
+      "start": 3978,
+      "end": 4067
+    },
+    {
+      "fact": "SBS的Becket率领其部队C Squadron的一支four-man patrol detachment。",
+      "anchor": "The SBS man led a four-man patrol detachment from his troop’s C Squadron",
+      "start": 6241,
+      "end": 6313
+    },
+    {
+      "fact": "Ops报告Sonar contact：Faint tonals为three hertz、maybe four，Bearing zero-eight-five，range thirty thousand meters，正在分类。",
+      "anchor": "“Sonar contact. Faint tonals—three hertz, maybe four. Bearing zero-eight-five, range thirty thousand meters. Classifying now.”",
+      "start": 8114,
+      "end": 8240
+    },
+    {
+      "fact": "Ops转达CRITIC message：Russian interceptor aircraft自Franz Josef向南移动，接近呼号Misty Twelve的RAF reconnaissance flight。",
+      "anchor": "Russian interceptor aircraft moving south out of Franz Josef. Approaching RAF reconnaissance flight, call sign Misty Twelve.",
+      "start": 8935,
+      "end": 9059
+    }
+  ]
+}

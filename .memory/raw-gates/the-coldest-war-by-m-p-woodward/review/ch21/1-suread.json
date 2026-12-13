@@ -1,0 +1,49 @@
+{
+  "book": "the-coldest-war-by-m-p-woodward",
+  "chapter": "ch21",
+  "text": "ch21_chapter_19.txt",
+  "facts": [
+    {
+      "fact": "Katie和Kim在玻璃墙前落座，位置有6张椅子，像冰球场包厢一样俯看安理会会场。",
+      "anchor": "Katie and Kim settled into what felt like a box seat at a hockey rink—six chairs fronted by a glass wall.",
+      "start": 5,
+      "end": 110
+    },
+    {
+      "fact": "俄罗斯大使代表俄罗斯联邦就其北部海岸巴伦支海的安全局势向安理会提出严重关切。",
+      "anchor": "it is the wish of the Russian Federation to raise an issue of dire concern with respect to the security situation along Russia’s northern coast, in the Barents Sea.",
+      "start": 1366,
+      "end": 1530
+    },
+    {
+      "fact": "Kim Ngo向Jeff确认，美方在挪威只有1个single U.S. Army battalion，别无其他。",
+      "anchor": "we have a single U.S. Army battalion in Norway. That’s it.",
+      "start": 3570,
+      "end": 3628
+    },
+    {
+      "fact": "Kim Ngo说明若增援边境，美方将启动NATO Joint Force Command，Second Marine Expeditionary Force自North Carolina北上、Eleventh Airborne自Alaska飞入挪威，主要任务之一是夺取Svalbard Islands。",
+      "anchor": "We would activate a NATO Joint Force Command structure. The Second Marine Expeditionary Force would surge north from North Carolina. The Eleventh Airborne would fly into Norway from Alaska. A primary mission would be to take the Svalbard Islands.",
+      "start": 3940,
+      "end": 4186
+    },
+    {
+      "fact": "俄罗斯动议表决时美国、法国、英国3票反对，中国支持，轮值安理会成员中有9个（9 out of the ten）随俄罗斯投票。",
+      "anchor": "There were three nays from the United States, France, and the United Kingdom. The People’s Republic of China supported it. Nine out of the ten countries in the rotating Security Council body also voted with the Russians.",
+      "start": 7584,
+      "end": 7804
+    },
+    {
+      "fact": "Gideon Pike代表美国表示，美国将对俄罗斯动议行使veto power。",
+      "anchor": "in conclusion, the United States would like to exercise its veto power on the proposed Russian motion…",
+      "start": 9632,
+      "end": 9734
+    },
+    {
+      "fact": "Ryan总统命人立即传唤Bob Burgess和Gill将军到椭圆形办公室。",
+      "anchor": "Call Bob Burgess and General Gill at the Pentagon. Tell them I want them in the Oval, ASAP.",
+      "start": 11330,
+      "end": 11421
+    }
+  ]
+}

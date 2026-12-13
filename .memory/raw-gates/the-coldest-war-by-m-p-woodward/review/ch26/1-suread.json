@@ -1,0 +1,55 @@
+{
+  "book": "the-coldest-war-by-m-p-woodward",
+  "chapter": "ch26",
+  "text": "ch26_chapter_24.txt",
+  "facts": [
+    {
+      "fact": "Lieutenant Commander Carlton “Mel” Blount 在 NORAD Combat Operations Center 值班 one hour and fifty minutes 后接到 ops floor 的电话。",
+      "anchor": "Lieutenant Commander Carlton “Mel” Blount was one hour and fifty minutes into his watch section at the intelligence center when the call came from the operations floor.",
+      "start": 76,
+      "end": 244
+    },
+    {
+      "fact": "Mel 向 Colonel Sam Jones 汇报：Misty Twelve 是从 RAF base Waddington 起飞的 British Rivet Joint—RC-135W，two hours ago 从 Evenes 出动，执行 Svalbard 以东北 far northeast 的新航迹任务。",
+      "anchor": "“Misty Twelve is a British Rivet Joint—RC-135W—up from RAF base Waddington,” Mel said. “Sortied out of Evenes two hours ago, new track we haven’t used before, farther northeast of Svalbard.",
+      "start": 2184,
+      "end": 2373
+    },
+    {
+      "fact": "Captain Bogdan Kryukov 以 Mach 1.7 领衔 four-ship MiG-31 formation，重复 Volk lider 指令后切换到 encrypted squadron net。",
+      "anchor": "Hurtling at Mach 1.7 in the lead of a four-ship MiG-31 formation, cockpit instruments glowing faint crimson, Captain Bogdan Kryukov repeated the command, then switched to his encrypted squadron net.",
+      "start": 3443,
+      "end": 3641
+    },
+    {
+      "fact": "Kryukov 起飞前已收到 squadron commander 和 a colonel general from the GRU 当面交付的 unusual special instructions。",
+      "anchor": "Before takeoff, he’d received special instructions—unusual ones—delivered in person by his squadron commander and a colonel general from the GRU.",
+      "start": 3855,
+      "end": 4000
+    },
+    {
+      "fact": "Kryukov 命令其 wing 上 tightly formed 的 three aircraft 在 Contact one hundred fifty kilometers 后编队，以 Zelny maneuvers 将目标逼离航迹。",
+      "anchor": "“Contact one hundred fifty kilometers, form up, and force it off track with Zelny maneuvers,” he said to the three aircraft tightly formed on his wing, a diamond formation.",
+      "start": 4227,
+      "end": 4399
+    },
+    {
+      "fact": "Misty Twelve 机上 Twenty specialists 在后舱控制台操作，在 Norwegian ADIZ edge 的 new track 上收集 Russian emissions 并送入 NATO 系统。",
+      "anchor": "Twenty specialists worked the consoles behind them, hoovering Russian emissions into NATO’s veins on this new track at the edge of the Norwegian ADIZ.",
+      "start": 5498,
+      "end": 5648
+    },
+    {
+      "fact": "Vauxhall 试图 rolled 转弯但为时已晚，Russian MiG-31 deliberate midair collision 擦过 British aircraft outer starboard wing，tearing away the tip 并使其 sideways pitching。",
+      "anchor": "Vauxhall rolled—but the turn was too late. The Russian MiG-31 cut across the British aircraft’s outer starboard wing, tearing away the tip in a deliberate midair collision and pitching the plane sideways.",
+      "start": 11949,
+      "end": 12153
+    },
+    {
+      "fact": "Ailu Raste 已在 ice 上 out for six days，他目睹 twin fireballs 划过 polar dark 后目睹坠落。",
+      "anchor": "Ailu Raste had been out on the ice for six days.",
+      "start": 12724,
+      "end": 12772
+    }
+  ]
+}

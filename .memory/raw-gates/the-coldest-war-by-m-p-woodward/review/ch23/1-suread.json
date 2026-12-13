@@ -1,0 +1,55 @@
+{
+  "book": "the-coldest-war-by-m-p-woodward",
+  "chapter": "ch23",
+  "text": "ch23_chapter_21.txt",
+  "facts": [
+    {
+      "fact": "Holloway今晨的任务是配给食物，因这次部署已远超计划时长。",
+      "anchor": "This morning’s task had been dull but vital: apportioning food for a deployment now well past its planned length.",
+      "start": 1071,
+      "end": 1184
+    },
+    {
+      "fact": "Virginia号在巡逻顶峰时发现Novosibirsk正向北行驶。",
+      "anchor": "The Virginia had been at the apex of her patrol when they discovered the Novosibirsk heading north.",
+      "start": 1187,
+      "end": 1286
+    },
+    {
+      "fact": "船上剩 three flats 鸡蛋，每 flat thirty-six eggs；船长须 crack open five 个才能找到 one 个尚未腐烂的鸡蛋。",
+      "anchor": "there remained three flats of eggs at thirty-six eggs per flat. But every skipper knew you had to crack open five to find one that hadn’t yet rotted.",
+      "start": 1741,
+      "end": 1890
+    },
+    {
+      "fact": "Peche向Holloway报告：Depth six-five-zero，heading zero-two-zero，Master Six在右舷艏 bearing zero-two-five、twenty thousand yards，速度 nine knots。",
+      "anchor": "Depth six-five-zero, heading zero-two-zero. Master Six on the starboard bow, bearing zero-two-five, twenty thousand yards. Speed nine knots.",
+      "start": 2803,
+      "end": 2943
+    },
+    {
+      "fact": "Gaines判断声源距离 Three hundred miles or more，该方位是多年冰层，不可能是船只。",
+      "anchor": "Three hundred miles or more—caught through a freak wave pattern. And on that bearing, we’re talking multiyear pack ice. Can’t be a ship.",
+      "start": 4281,
+      "end": 4417
+    },
+    {
+      "fact": "Pasquerella指出Novosibirsk正向这个未知声源移动。",
+      "anchor": "the Novosibirsk is moving toward it",
+      "start": 4616,
+      "end": 4651
+    },
+    {
+      "fact": "地图显示声源位于Mendeleev Ridge，这条海底山链向南延伸至Laptev Sea。",
+      "anchor": "the map revealed the Mendeleev Ridge—an undersea mountain chain extending south toward the Laptev Sea.",
+      "start": 4965,
+      "end": 5067
+    },
+    {
+      "fact": "Holloway决定再次脱离接触、寻找冰裂以降低噪音，并升起桅杆发送传输。",
+      "anchor": "We break contact again, find a lead in the ice so we don’t make noise, and get the mast up for a transmission.",
+      "start": 5536,
+      "end": 5646
+    }
+  ]
+}

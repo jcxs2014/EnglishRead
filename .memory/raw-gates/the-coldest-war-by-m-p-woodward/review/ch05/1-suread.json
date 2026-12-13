@@ -1,0 +1,55 @@
+{
+  "book": "the-coldest-war-by-m-p-woodward",
+  "chapter": "ch05",
+  "text": "ch05_chapter_3.txt",
+  "facts": [
+    {
+      "fact": "Drago上将1752 local time在St. Petersburg下车，司机驾驶German sedan将他送到帝国国际象棋俱乐部一带。",
+      "anchor": "Colonel General Yevgeny Drago stepped from his chauffeured German sedan into the damp cold",
+      "start": 348,
+      "end": 438
+    },
+    {
+      "fact": "Drago如今每次晨跑five kilometers并做forty push-ups，相比过去是eight kilometers和two hundred push-ups，年龄成为因素。",
+      "anchor": "Now it was five kilometers and forty push-ups",
+      "start": 853,
+      "end": 898
+    },
+    {
+      "fact": "Vice Admiral Oleg Taranov是Deputy commander of the Northern Fleet，也是Drago的brother-in-law by marriage，正在角落棋桌等他并已先行开局。",
+      "anchor": "Deputy commander of the Northern Fleet, brother-in-law by marriage, Oleg had loosened his tie",
+      "start": 2076,
+      "end": 2169
+    },
+    {
+      "fact": "Drago告诉Taranov他刚从冰上environmental research base回来，arrays正在工作，floating nuclear power plant barge Lomonosov已就位，并以three ships破开Two meters of multiyear sea ice，现进行dredging operation。",
+      "anchor": "Two meters of multiyear sea ice broken with three ships.",
+      "start": 4369,
+      "end": 4425
+    },
+    {
+      "fact": "Drago对Taranov说Yermilov尚未批准他的initiative，但他将会批准，因为此举将改变欧洲权力结构并让NATO陷入被动。",
+      "anchor": "Not yet. But he will.",
+      "start": 7404,
+      "end": 7425
+    },
+    {
+      "fact": "Drago向姻亲Taranov承诺，when I move up，他将让Taranov出任Northern Fleet commander，甚至可能成为admiral of the fleet，尤其在Taranov担任冰上高级军事指挥官之后。",
+      "anchor": "when I move up, I will make you Northern Fleet commander.",
+      "start": 11636,
+      "end": 11693
+    },
+    {
+      "fact": "Irina Volkov报告其asset Jukka Niemi已被芬兰counterintelligence盯上，她为不暴露网络下令射杀Niemi，称Helsinki将此事按hunting accident处理。",
+      "anchor": "Rather than expose our network, I ordered him shot.",
+      "start": 14604,
+      "end": 14655
+    },
+    {
+      "fact": "Irina称已核验U盘情报无误，内容是The NATO plan to take the Svalbard Islands and secure the High North，包括logistics、orders、dispositions及侦察机程序，Niemi虽死但Drago已不再需要他。",
+      "anchor": "The NATO plan to take the Svalbard Islands and secure the High North.",
+      "start": 15165,
+      "end": 15234
+    }
+  ]
+}

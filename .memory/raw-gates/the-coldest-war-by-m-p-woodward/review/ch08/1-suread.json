@@ -1,0 +1,49 @@
+{
+  "book": "the-coldest-war-by-m-p-woodward",
+  "chapter": "ch08",
+  "text": "ch08_chapter_6.txt",
+  "facts": [
+    {
+      "fact": "Keoni Alika Kaimana博士在NOAA办公室值班，一只眼盯着监控屏上滚动的遥测，另一只眼望向窗外",
+      "anchor": "Dr. Keoni Alika Kaimana kept one eye on the telemetry scrolling across his monitor and the other on the window",
+      "start": 124,
+      "end": 234
+    },
+    {
+      "fact": "Ivy Cunningham关注太阳耀斑是否触动复活岛数据，称海表温度哪怕上升十分之一度（a tenth of a degree）也惊人",
+      "anchor": "even a tenth of a degree in sea-surface temperatures would be wild",
+      "start": 6070,
+      "end": 6136
+    },
+    {
+      "fact": "Keoni点击图表称耀斑已被登记，空气传感器质子通量尖峰、辐射计数上升 thirty percent（百分之三十）",
+      "anchor": "radiation counts up by thirty percent",
+      "start": 7325,
+      "end": 7362
+    },
+    {
+      "fact": "Keoni注意到遥测滞后异常，出现 checksum errors across three nodes（三个节点校验错误）",
+      "anchor": "checksum errors across three nodes",
+      "start": 7471,
+      "end": 7505
+    },
+    {
+      "fact": "Keoni已追踪北极冰下海底震颤六个月（For six months），并与Ivy讨论门捷列夫海脊火山干扰的可能",
+      "anchor": "For six months, Keoni had been tracking subsea tremors under the Arctic ice.",
+      "start": 8873,
+      "end": 8949
+    },
+    {
+      "fact": "Keoni拉取卫星实时图发现黑障弧从挪威海岸北部的斯瓦尔巴群岛（Svalbard Archipelago）延伸至白令海峡（Bering Strait）",
+      "anchor": "a blackout arc stretching from the Svalbard Archipelago north of the Norwegian coast to the Bering Strait",
+      "start": 10013,
+      "end": 10118
+    },
+    {
+      "fact": "Keoni打开卫星诊断窗确认链路恢复，称总体中断约 one hundred and thirty-one minutes（一百三十一分钟），Ivy猜测是Iridium卫星故障",
+      "anchor": "the overall outage was around one hundred and thirty-one minutes",
+      "start": 11088,
+      "end": 11152
+    }
+  ]
+}

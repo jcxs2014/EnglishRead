@@ -1,0 +1,49 @@
+{
+  "book": "the-coldest-war-by-m-p-woodward",
+  "chapter": "ch18",
+  "text": "ch18_chapter_16.txt",
+  "facts": [
+    {
+      "fact": "值班联系官 Lieutenant Sam Hunter向舰长 Jake Holloway报告 Master Six 已标定为 SEVERODVINSK，方位 zero-eight-seven、距离 twenty-two thousand yards、航向 zero-three-five、航速 ten knots",
+      "anchor": "Solution update on Master Six, SEVERODVINSK. Bearing zero-eight-seven, range twenty-two thousand yards, course zero-three-five, speed ten knots.",
+      "start": 954,
+      "end": 1098
+    },
+    {
+      "fact": "声呐员 STS1 Boone触碰航迹后向 Holloway鉴定该接触为 Yasen 级 hull K-573、北约代号 SEVERODVINSK，具体为 Novosibirsk 艇",
+      "anchor": "Acoustic characteristics point to Yasen-class hull K-573, sir, NATO nomenclature SEVERODVINSK. Not just any SEV, either. She’s the Novosibirsk.",
+      "start": 4613,
+      "end": 4756
+    },
+    {
+      "fact": "ACINT 主管 Sonar Tech Chief Gaines支持 Boone判断，称 half hour ago 双方在 six miles 内时捕获到被评估为反应堆相关的 stray sound vibration",
+      "anchor": "A half hour ago, we were within six miles and caught a stray sound vibration assessed as reactor-related, probably a hiccup in her piping or something.",
+      "start": 5044,
+      "end": 5195
+    },
+    {
+      "fact": "Boone向 Holloway报告上方冰情：顶部测深仪显示舰上方有 eighteen inches of ice，侧扫声呐显示冰间裂缝越来越少",
+      "anchor": "Our top sounder says there’s eighteen inches of ice above us, if you believe it, and side-scan sonar suggests wide leads between the ice, but they’re getting few and far between.",
+      "start": 8969,
+      "end": 9147
+    },
+    {
+      "fact": "叙述对比破冰能力：Virginia 级设计可穿透 two feet solid ice，L.A. 级可穿透 three，Seawolf 级可穿透 six feet of sea ice，海狼级最适合北极水下作业",
+      "anchor": "They were designed to penetrate two feet of solid ice, whereas the L.A. class could penetrate three. The Seawolf was the best for Arctic conditions, capable of a mighty punch through six feet of sea ice.",
+      "start": 9771,
+      "end": 9974
+    },
+    {
+      "fact": "Chief Gaines向 Holloway确认复核结果：ninety-nine percent sure 该接触是 Novosibirsk，配备最新高超音速武器且能进行冰下作业",
+      "anchor": "Rock solid, Captain, ninety-nine percent sure,” the chief said. “She’s the Novosibirsk. Armed with the latest hypersonics, equipped for under-ice operations. She’s a killer.",
+      "start": 12003,
+      "end": 12176
+    },
+    {
+      "fact": "Holloway命 OOD 将航速降至 two knots，让已完全指纹化的 Master Six 拉开距离并寻找冰间裂隙，同时通报 SUBLANT：Novosibirsk 正驶向极地冰盖",
+      "anchor": "Officer of the Deck, make turns for two knots. With Master Six fully fingerprinted, she’ll be easier to pick up later. For now, we’ll let her open up on us and look for a lead in the ice. SUBLANT needs to know the Novosibirsk is headed for the polar ice cap.",
+      "start": 13526,
+      "end": 13784
+    }
+  ]
+}

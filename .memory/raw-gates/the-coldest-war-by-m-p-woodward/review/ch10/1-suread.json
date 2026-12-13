@@ -1,0 +1,55 @@
+{
+  "book": "the-coldest-war-by-m-p-woodward",
+  "chapter": "ch10",
+  "text": "ch10_chapter_8.txt",
+  "facts": [
+    {
+      "fact": "Drago此前一小时向总统Yermilov汇报AVRORA计划，Yermilov沉默抽烟、审阅文件并权衡推进风险",
+      "anchor": "Yermilov smoked in silence, blue eyes narrowed on the papers, calculating the risks of moving forward with the plan Drago had presented over the previous hour, AVRORA.",
+      "start": 837,
+      "end": 1004
+    },
+    {
+      "fact": "Volnar Energiya首席执行官Sidorov对总统Yermilov当面表示同意AVRORA计划",
+      "anchor": "“I agree with it, Nikita Viktorovich,” Sidorov said to his president.",
+      "start": 1303,
+      "end": 1372
+    },
+    {
+      "fact": "Yermilov指出Sidorov的营收预测less than ten percent of last year’s（不足去年一成）",
+      "anchor": "“Your revenue projection is less than ten percent of last year’s.”",
+      "start": 1375,
+      "end": 1441
+    },
+    {
+      "fact": "总参谋长Popov警告：无硬通货支付征兵奖金、购买朝鲜或伊朗无人机及新舰艇，就无法维持在乌克兰的现有行动水平",
+      "anchor": "Without the hard currency to pay conscript bonuses, buy up North Korean or Iranian drones, or pay for new ships, I must tell you, Gospodin President, we will not be able to maintain our current level of operations in Ukraine.",
+      "start": 2582,
+      "end": 2807
+    },
+    {
+      "fact": "海军上将Taranov报告：Two missile subs已从Petropavlovsk驶往Murmansk，其余待命；Novosibirsk搭载Kalibr高超音速武器可打击接近High North的美国航母编队",
+      "anchor": "Two missile subs have already sailed from Petropavlovsk to Murmansk. Others await your word. Conventional and nuclear assets. The Novosibirsk carries Kalibr hypersonics—enough to gut an American carrier group should it get anywhere near the High North.",
+      "start": 3400,
+      "end": 3652
+    },
+    {
+      "fact": "Drago亲自赴Kazakhstan监督Kosmira设施，目睹一枚塞满thirty-two satellites的火箭升空，这些卫星进入低轨加入five hundred others",
+      "anchor": "I went to Kazakhstan myself to ensure the Kosmira facility can support this operation and watched a rocket stuffed with thirty-two satellites, which are now in low-earth orbit, joining five hundred others.",
+      "start": 5970,
+      "end": 6175
+    },
+    {
+      "fact": "Belkin援引地质学家结论：门捷列夫海岭地幔羽流触发构造隆起，forty meters in six months",
+      "anchor": "According to the geologists, mantle plumes under the ridge triggered tectonic uplift—forty meters in six months.",
+      "start": 7218,
+      "end": 7330
+    },
+    {
+      "fact": "Yermilov最终点头批准，下令AVRORA立即推进，包括冰面行动、导弹工事与maskirovka，以“自由海域”反制NATO",
+      "anchor": "“Da. We proceed,” he said flatly. “AVRORA moves now—the ice operation, the missile fortifications, the maskirovka. Let NATO choke on its own word: deterrence. Let them feel the weight of their so-called free seas.”",
+      "start": 8374,
+      "end": 8588
+    }
+  ]
+}

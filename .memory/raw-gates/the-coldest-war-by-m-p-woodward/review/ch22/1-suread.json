@@ -1,0 +1,55 @@
+{
+  "book": "the-coldest-war-by-m-p-woodward",
+  "chapter": "ch22",
+  "text": "ch22_chapter_20.txt",
+  "facts": [
+    {
+      "fact": "场景时间为12月9日2122当地时间，地点在挪威芬马克",
+      "anchor": "Finnmark\n\n\nNorway\n\n\nDecember 9\n\n\n2122 local time",
+      "start": 5,
+      "end": 53
+    },
+    {
+      "fact": "挪威中校Andre Kaspersen说加油完成后将在此处包抄敌人",
+      "anchor": "As soon as we are done refueling, we will flank the enemy here,” Lieutenant Colonel Andre Kaspersen said",
+      "start": 57,
+      "end": 161
+    },
+    {
+      "fact": "Kaspersen计划四辆CV90沿山脊展开，并询问David Rourke是否同意",
+      "anchor": "Four CV90s will spread along this ridge, here through here. Do you agree, David?",
+      "start": 368,
+      "end": 448
+    },
+    {
+      "fact": "该山脊距俄罗斯边境十二英里，是俄军若扫入时首先碰到的障碍",
+      "anchor": "twelve miles from the Russian border, the first obstacle the Russians would hit if they came sweeping in",
+      "start": 591,
+      "end": 695
+    },
+    {
+      "fact": "Rourke接到命令与芬马克盟军对应方合作设立阻击部队，且不提供额外可见火力支援",
+      "anchor": "work with his allied Finnmark counterpart to set up a blocking force for this area of operations—without additional visible fire support",
+      "start": 762,
+      "end": 898
+    },
+    {
+      "fact": "CV90配有三十毫米Bushmaster II链炮，装在稳定炮塔内",
+      "anchor": "A thirty-millimeter Bushmaster II chain gun sat in a stabilized turret",
+      "start": 1592,
+      "end": 1662
+    },
+    {
+      "fact": "CV90后部载八名士兵，随时下车作战",
+      "anchor": "eight troops crammed in the rear, ready to spill out and fight",
+      "start": 1878,
+      "end": 1940
+    },
+    {
+      "fact": "阿拉斯加的指挥将领命令Rourke充当绊线并留在嵌入位置",
+      "anchor": "You’re our trip wire, Rourke. Stay embedded.",
+      "start": 4118,
+      "end": 4162
+    }
+  ]
+}

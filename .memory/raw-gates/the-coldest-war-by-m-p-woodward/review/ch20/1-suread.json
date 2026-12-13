@@ -1,0 +1,55 @@
+{
+  "book": "the-coldest-war-by-m-p-woodward",
+  "chapter": "ch20",
+  "text": "ch20_chapter_18.txt",
+  "facts": [
+    {
+      "fact": "Katie在剑桥与Dennis的访问被Kim Ngo的紧急信息打断，她因此赶往纽约见面",
+      "anchor": "cut short by the urgent message from Kim Ngo to meet in the Big Apple",
+      "start": 241,
+      "end": 310
+    },
+    {
+      "fact": "Katie上车后系好安全带，坐在71岁的联合国大使Pike身旁",
+      "anchor": "Katie was soon buckling her seat belt next to the seventy-one-year-old Pike.",
+      "start": 2584,
+      "end": 2660
+    },
+    {
+      "fact": "Kim Ngo说Director Foley派她陪Pike为俄方代表团请求的联合国安理会紧急会议做准备，并请海军专家Katie参加",
+      "anchor": "Director Foley asked me to join Ambassador Pike today to help him prep for an emergency meeting of the UN Security Council that the Russian delegation has requested.",
+      "start": 3229,
+      "end": 3394
+    },
+    {
+      "fact": "Katie告诉Pike，Novosibirsk携带射程超过一千英里的高超音速导弹，能威胁海面与陆地目标",
+      "anchor": "The Novosibirsk carries hypersonic missiles with ranges in excess of a thousand miles.",
+      "start": 5833,
+      "end": 5919
+    },
+    {
+      "fact": "Pike指图称各国获标准两百海里海岸限制，俄方长期主张若得逞将拥有半个北冰洋",
+      "anchor": "are allowed the standard two-hundred-nautical-mile limit from their coast. With the claims they’ve long been making to extend their reach, they’d own half the Arctic Ocean.",
+      "start": 8234,
+      "end": 8406
+    },
+    {
+      "fact": "Katie指出Kola半岛上的Murmansk是俄罗斯北方舰队主基地，停放构成海基核威慑骨干的弹道导弹潜艇",
+      "anchor": "here, on the Kola Peninsula, is Murmansk, the main base of the Russian Northern Fleet.",
+      "start": 8983,
+      "end": 9069
+    },
+    {
+      "fact": "Ngo转述NSA报告：俄罗斯陆军与海军步兵单位在Murmansk及挪威、芬兰边境附近可能已接到命令",
+      "anchor": "The NSA has reported likely orders coming through to Russian army and naval infantry units near Murmansk and along the Norwegian and Finnish borders.",
+      "start": 10720,
+      "end": 10869
+    },
+    {
+      "fact": "Ngo称总统要求美国在挪威保留一支空降骑兵营与挪威军队共驻，作为回应俄方的信号",
+      "anchor": "The President requested we keep a U.S. Airborne cavalry battalion in country with the Norwegians as a signal back to the Russians.",
+      "start": 11649,
+      "end": 11779
+    }
+  ]
+}

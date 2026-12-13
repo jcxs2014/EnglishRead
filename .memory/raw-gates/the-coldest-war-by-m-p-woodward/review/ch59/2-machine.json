@@ -1,0 +1,349 @@
+{
+  "chapter": 59,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/the-coldest-war-by-m-p-woodward/ch59 ice starstreak gunship.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/novels/the-coldest-war-by-m-p-woodward/text/ch59_chapter_57.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "Lieutenant Commander Katie Ryan leaned low over the Ski-Doo’s handlebars, her NODs glowing ghost-green. She traveled at ",
+          "ok": true,
+          "pos": 72
+        }
+      ],
+      "words": 37
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "Seventy miles to the Virginia, safety. Seventy miles before the Arctic killed them—or the Russians did",
+          "ok": true,
+          "pos": 778
+        }
+      ],
+      "words": 16
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "Not a star. A heat mark. Something moving",
+          "ok": true,
+          "pos": 1558
+        }
+      ],
+      "words": 8
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "The shape sharpened. Wing pods. A nose droop. A telltale curve bleeding into the fuselage. “No. Russian gunship. Mi-24 v",
+          "ok": true,
+          "pos": 2121
+        }
+      ],
+      "words": 20
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "A Russian rocket hit behind them with a thundering WHUMP, detonating upward in a geyser of pulverized ice. A shock wave ",
+          "ok": true,
+          "pos": 2924
+        }
+      ],
+      "words": 27
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "Knowing she was the biggest IR signature, she throttled forward again, the sled whipping behind her. She swerved, skidde",
+          "ok": true,
+          "pos": 3580
+        }
+      ],
+      "words": 69
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "Working exactly as the British defense contractor Thales had designed it, the shoulder-fired, laser-guided Starstreak’s ",
+          "ok": true,
+          "pos": 4706
+        }
+      ],
+      "words": 27
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "A white flash—a rolling BOOM that rattled the ice—and then a blossom of flame as the tail rotor peeled off in a spinning",
+          "ok": true,
+          "pos": 5044
+        }
+      ],
+      "words": 24
+    },
+    {
+      "block": "原句9",
+      "no": 9,
+      "segments": [
+        {
+          "text": "The gunship cartwheeled through the night, shedding parts like burning confetti, and plowed into the ice with a gut-wren",
+          "ok": true,
+          "pos": 5170
+        }
+      ],
+      "words": 30
+    },
+    {
+      "block": "原句10",
+      "no": 10,
+      "segments": [
+        {
+          "text": "Oh God. We just shot down a Russian aircraft. This is how wars start",
+          "ok": true,
+          "pos": 5463
+        }
+      ],
+      "words": 14
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 17,
+        "关键词": 0,
+        "为什么这样写": 26,
+        "读者视角提示": 9
+      },
+      "cjk_ratio": {
+        "中文理解": 0.11,
+        "关键词": 0.0,
+        "为什么这样写": 0.54,
+        "读者视角提示": 0.17
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 10,
+        "关键词": 0,
+        "为什么这样写": 27,
+        "读者视角提示": 14
+      },
+      "cjk_ratio": {
+        "中文理解": 0.12,
+        "关键词": 0.0,
+        "为什么这样写": 0.66,
+        "读者视角提示": 0.21
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 15,
+        "关键词": 0,
+        "为什么这样写": 29,
+        "读者视角提示": 15
+      },
+      "cjk_ratio": {
+        "中文理解": 0.83,
+        "关键词": 0.0,
+        "为什么这样写": 0.67,
+        "读者视角提示": 0.29
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 45,
+        "关键词": 0,
+        "为什么这样写": 28,
+        "读者视角提示": 9
+      },
+      "cjk_ratio": {
+        "中文理解": 0.87,
+        "关键词": 0.0,
+        "为什么这样写": 0.6,
+        "读者视角提示": 0.26
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 15,
+        "关键词": 0,
+        "为什么这样写": 25,
+        "读者视角提示": 13
+      },
+      "cjk_ratio": {
+        "中文理解": 0.09,
+        "关键词": 0.0,
+        "为什么这样写": 0.66,
+        "读者视角提示": 0.18
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 22,
+        "关键词": 0,
+        "为什么这样写": 29,
+        "读者视角提示": 12
+      },
+      "cjk_ratio": {
+        "中文理解": 0.08,
+        "关键词": 0.0,
+        "为什么这样写": 0.44,
+        "读者视角提示": 0.24
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 14,
+        "关键词": 0,
+        "为什么这样写": 32,
+        "读者视角提示": 7
+      },
+      "cjk_ratio": {
+        "中文理解": 0.09,
+        "关键词": 0.0,
+        "为什么这样写": 0.51,
+        "读者视角提示": 0.12
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 40,
+        "关键词": 0,
+        "为什么这样写": 37,
+        "读者视角提示": 6
+      },
+      "cjk_ratio": {
+        "中文理解": 0.91,
+        "关键词": 0.0,
+        "为什么这样写": 0.6,
+        "读者视角提示": 0.15
+      }
+    },
+    {
+      "block": "原句9",
+      "cjk": {
+        "中文理解": 7,
+        "关键词": 0,
+        "为什么这样写": 34,
+        "读者视角提示": 10
+      },
+      "cjk_ratio": {
+        "中文理解": 0.05,
+        "关键词": 0.0,
+        "为什么这样写": 0.55,
+        "读者视角提示": 0.21
+      }
+    },
+    {
+      "block": "原句10",
+      "cjk": {
+        "中文理解": 25,
+        "关键词": 0,
+        "为什么这样写": 32,
+        "读者视角提示": 11
+      },
+      "cjk_ratio": {
+        "中文理解": 0.89,
+        "关键词": 0.0,
+        "为什么这样写": 0.64,
+        "读者视角提示": 0.16
+      }
+    }
+  ],
+  "form": {
+    "h1": "59. Chapter 57",
+    "h1_shape_ok": true,
+    "nav_count": 5,
+    "nav_count_ok": true,
+    "nav_counts": [
+      5
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "blocks": 10,
+    "block_median": 8,
+    "block_range": [
+      4,
+      14
+    ],
+    "profile": "novels",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "读者视角提示"
+    ],
+    "profile_optional": [
+      "句子结构"
+    ],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 10,
+    "quote_long": 0,
+    "segments": 10,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 1031,
+    "block_target": [
+      2,
+      3
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 68 章中位 8、最高 14（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}
