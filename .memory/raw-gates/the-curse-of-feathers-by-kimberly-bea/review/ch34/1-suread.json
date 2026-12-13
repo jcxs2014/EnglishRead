@@ -1,0 +1,55 @@
+{
+  "book": "the-curse-of-feathers-by-kimberly-bea",
+  "chapter": "ch34",
+  "text": "text/ch34_34.txt",
+  "facts": [
+    {
+      "fact": "清晨有人来取走带血的被褥（原文 'they' 指来取的人），作为 Aksel 已尽丈夫职责的证据，而叙述者怀上孩子的真正证据还要等数月",
+      "anchor": "In the morning, just as Aksel promised, they came to take the bloodied bedclothes away. Proof that Aksel had done his duty, and that I had, though the truest proof of it would come when I quickened with child. That was months away, or so Marta and the midwife told me, if it happened at all.",
+      "start": 25,
+      "end": 316
+    },
+    {
+      "fact": "Aksel 每天黎明被唤醒后会自己穿衣、七点前下到办公室工作数小时，然后才进早餐；叙述者则可留在床上",
+      "anchor": "Aksel would dress himself and be down in his office by seven, where he would work for several hours before breaking his fast.",
+      "start": 1489,
+      "end": 1614
+    },
+    {
+      "fact": "此后叙述者让仆人给她穿 chemise and kirtle、gown、partlet 和 ruff，多层衣服穿很久",
+      "anchor": "I would have the servants dress me: chemise and kirtle, gown, partlet, and ruff.",
+      "start": 1919,
+      "end": 1999
+    },
+    {
+      "fact": "Aksel 对 Fru Bissen 说叙述者还不会写字（yet）但会画图，让 Bissen 在她学会之前替她记录",
+      "anchor": "“She cannot write yet,” said Aksel, favoring me with a pointed glance, “but she does draw pictures, and you can write things down for her until she learns.”",
+      "start": 4439,
+      "end": 4595
+    },
+    {
+      "fact": "叙述者想起 Alderman Buchwald 是婚礼上的人、有 bandy legs 和 peculiar walk，并穿着裙子 wide-legged 蹒跚模仿他的走路，直到 Aksel 笑出声",
+      "anchor": "I thought I remembered Buchwald from the wedding ceremony. He had bandy legs and a peculiar walk. I demonstrated it, stepping wide legged under my skirts and listing from one leg to the other, until Aksel laughed.",
+      "start": 5061,
+      "end": 5274
+    },
+    {
+      "fact": "叙述者在过去六年里几乎没吃过面包（past six years），如今面包成为她饮食的巨大主食",
+      "anchor": "I had barely even eaten bread in the past six years",
+      "start": 6281,
+      "end": 6332
+    },
+    {
+      "fact": "镇长妻子和女儿们来参加 spinnstube 时，她们的丈夫在邻镇开会，要到第二天才回家",
+      "anchor": "Our husbands had a meeting the next town over and would not be home until the following day.",
+      "start": 7335,
+      "end": 7427
+    },
+    {
+      "fact": "Fru Bissen 推门进来关上门时头发从 mob cap 里散出、白羽毛沾在 kirtle 和 apron 上，并说 Swans 是 vicious birds；Bissen 确认有六只后，叙述者推开她走向前门，六个兄弟在门外等候",
+      "anchor": "pushing her way inside and closing the door behind her. Her hair fuzzed out of her mob cap, and white feathers clung to her kirtle and apron. “The place for you lot is outside.”\n\n\nShe noticed me then, staring in wonder at her bedraggled state. She smoothed the front of her skirts and tucked strands of hair back into her cap. “Never mind, milady. Swans are such vicious birds, however graceful they appear.”\n\n\nSwans. My heart thudded, fast and heavy in my breast. I held up six fingers.\n\n\nBissen frowned. “Yes, there are six of them. How did you know?”\n\n\nI did not even try to answer but pushed past her towards the front door.\n\n\nMy six brothers were waiting outside.",
+      "start": 9881,
+      "end": 10549
+    }
+  ]
+}

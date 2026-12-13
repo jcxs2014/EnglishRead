@@ -1,0 +1,61 @@
+{
+  "book": "the-curse-of-feathers-by-kimberly-bea",
+  "chapter": "ch35",
+  "text": "ch35_35.txt",
+  "facts": [
+    {
+      "fact": "Fru Bissen 说这些鸟凶恶，若 Elisa 被攻击，Herr Fogt 不会放过她。",
+      "anchor": "Herr Fogt will never let me hear the end of it if you are attacked.",
+      "start": 99,
+      "end": 166
+    },
+    {
+      "fact": "门外有六只白鸟，体型差异比以前小，兄弟们都已长大。",
+      "anchor": "Six of them, ranging less in size than they had before",
+      "start": 488,
+      "end": 542
+    },
+    {
+      "fact": "太阳将落到山丘之后，Elisa 的兄弟们即将不再是天鹅。",
+      "anchor": "Soon my brothers would be swans no longer",
+      "start": 761,
+      "end": 802
+    },
+    {
+      "fact": "四位兄弟穿着如熟麦般映着暖阳光的束腰外衣，两位穿着如冷月般清冷发光的束腰外衣。",
+      "anchor": "Four of my brothers were in tunics with the warm glow of sun across ripening wheat",
+      "start": 3754,
+      "end": 3836
+    },
+    {
+      "fact": "Niklaus 狼吞虎咽地吃炖菜。",
+      "anchor": "Niklaus ravenously gulped down the stew",
+      "start": 4595,
+      "end": 4634
+    },
+    {
+      "fact": "Ruben 说他先在码头听说 bailiff 的未婚妻在林中被强盗拦路。",
+      "anchor": "I first heard it on the docks",
+      "start": 6402,
+      "end": 6431
+    },
+    {
+      "fact": "Ruben 说他们如今大多夜里睡在码头。",
+      "anchor": "We sleep on the docks most nights.",
+      "start": 10288,
+      "end": 10322
+    },
+    {
+      "fact": "Jakob 最终还是伸手接过了 Elisa 为他做的衬衫。",
+      "anchor": "Yet his fingers curled around the shirt, taking it from me at last.",
+      "start": 11149,
+      "end": 11216
+    },
+    {
+      "fact": "Fru Bissen 回来时，兄弟们已经消失。",
+      "anchor": "By the time Fru Bissen returned, my brothers had vanished",
+      "start": 12817,
+      "end": 12874
+    }
+  ]
+}
