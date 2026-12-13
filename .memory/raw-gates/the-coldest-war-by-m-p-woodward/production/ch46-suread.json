@@ -1,0 +1,49 @@
+{
+ "book": "the-coldest-war-by-m-p-woodward",
+ "chapter": "ch46",
+ "text": "notes/books/novels/the-coldest-war-by-m-p-woodward/text/ch46_chapter_44.txt",
+ "facts": [
+  {
+   "fact": "0917 在 Arctic ice cap 的俄前沿基地，Drago 帐篷外围着履带 2S38 防空炮（贫铀穿甲弹）与地平线边的 S-400 四车组，LNG 船 Svyatogor 已过运河西二十公里，向白令海峡推进。",
+   "anchor": "Ringing the camp were the tracked 2S38 Derivatsiya-PVO air-defense guns, loaded with 3UBR8 armor-piercing depleted-uranium rounds—dense penetrators meant to gut an incoming missile should the Yankees try anything. And beyond them, visible as dots at the edge of the horizon, the four vehicles of the S-400 Triumf battery.",
+   "start": 2082,
+   "end": 2403
+  },
+  {
+   "fact": "Drago 盘算：Severny Bastion 疏浚已破面堆成小山，货船将从 Arkhangelsk 运打桩机、一百公里钢筋与一百万方水泥，明年这里将是守住俄主权的 outpost。",
+   "anchor": "Soon enough, cargo ships would set out from Arkhangelsk, bearing pile drivers, a hundred kilometers’ worth of rebar, and a million cubic meters of cement.",
+   "start": 3091,
+   "end": 3245
+  },
+  {
+   "fact": "Sarah 的三传感器包里新的是 DOE 与 CIA 反扩散中心做的 gamma-neutron spectrometer，原为无人机探伊朗空域而造，如今在冰上。",
+   "anchor": "The Department of Energy had built it with the CIA’s Counterproliferation Center to sniff out illicit nuclear material. Designed originally for the next-generation autonomous drones that had probed Iranian airspace ahead of a strike package, now it was over the ice.",
+   "start": 4663,
+   "end": 4929
+  },
+  {
+   "fact": "低音触发后，她点开诊断盒：1.37 与 2.75 MeV 微弱伽马峰，方位 020 度，信号随方位加强，不是误报。",
+   "anchor": "a diagnostics box opened, showing faint gamma peaks at 1.37 MeV and 2.75 MeV, bearing 020 degrees.",
+   "start": 6694,
+   "end": 6792
+  },
+  {
+   "fact": "她降至一万八千英尺看到十数艘亮灯船队在冰中穿行，地图显示距极点约一百英里、任何船都不可达——而它们就在这里。",
+   "anchor": "A procession of well-lit ships, ten or twelve, churning through the ice. Her mission map said she was roughly a hundred miles south of the pole—impassable to any ship. And yet, here they were.",
+   "start": 8778,
+   "end": 8970
+  },
+  {
+   "fact": "右屏亮起警告：Sa-21 Growler 搜索雷达在扫，只是 sweep 没有 lock——她决定冲云下再看一眼这个冰上基地。",
+   "anchor": "Her right screen and HMD lit with a warning: Sa-21 Growler Search Radar. No lock—just the sweep.",
+   "start": 10875,
+   "end": 10971
+  },
+  {
+   "fact": "她冲破云层看到巨型气垫艇、成排营帐、SAM 发射架如矛指向天，以为隐身皮肤能保她安全，随后四声 percussive thumps 把 GhostHawk 踢横。",
+   "anchor": "hulking hovercraft, rows of tents enough for a battalion, SAM launchers bristling like spears aimed at heaven. She almost smiled. Her invisible skin would keep her safe.",
+   "start": 12626,
+   "end": 12795
+  }
+ ]
+}
