@@ -82,7 +82,7 @@ modified: "2026-12-13"
 
 **中文理解**：Steffie 笑着重复 Mario 这个名字，说自己确实爱他；他皱眉问发生了什么；她笑着说，年龄上有点小小的差距——她大二十多岁。
 **关键词**：did adore him / slight discrepancy in our ages / more than twenty years older
-**为什么这样写**：did adore him（确实爱他）一词在她嘴里带着笑：这是全章唯一一次她主动承认「爱」这个词，用在了一个四岁孩子身上。slight discrepancy（小小的差距）是她的玩笑修辞：二十多年被她说成「一点点」，笑点在轻描淡写里。
+**为什么这样写**：did adore him（确实爱他）一词在她嘴里带着笑：她主动承认「爱」这个词，只是先用在了一个四岁孩子身上。slight discrepancy（小小的差距）是她的玩笑修辞：二十多年被她说成「一点点」，笑点在轻描淡写里。
 **读者视角提示**：读者把这份笑声收好：困扰 Charles 三年的幽灵，在一句话里变成了一个孩子；这场误会的解除方式，是喜剧的，不是悲剧的——这正是本书的语气。
 
 > **原句 11:** "“A man prefers to propose himself,” Charles offered as a simple explanation. “I don’t think I could’ve made my intentions any plainer if I’d hired a skywriter. Then to have first your father and then you—”"
