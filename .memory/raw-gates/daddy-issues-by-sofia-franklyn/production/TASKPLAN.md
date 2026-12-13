@@ -1,0 +1,48 @@
+# 任务表 — Daddy Issues (Sofia Franklyn) 精读进度
+
+> 压缩恢复入口：先读本表 + docs/rules/创建卡.md，不要重读启动模板。
+> 书目录: notes/books/non-fiction/daddy-issues-by-sofia-franklyn/
+> 语料: text/ 29 件（Prologue + Chapter One–Twenty-Eight; Part I=ch02–06, Part II=ch07–21, Part III=ch22–29）
+> verify_corpus: 29==toc.ncx PASS (FAIL0/WARN0, anchors ch01=Matt Kaplan; ch07=Fabiana; ch22=Peter)
+> 体裁: non-fiction profile 概览/论证结构/选择性精读/本章词汇/一句话总结 + 5子项; 标题用本章词汇(契约)非词汇分级,待用户验收。
+> 已完成: ch01 eea4f90ad; ch02-ch04 9163fac38 (+素读件751a7f597)。ch02原句2/4省略号须写「 … 」两侧空格(354写法),已修。
+> 批次: 约1章/次, suread→写作→chapter.sh rc=0→pathspec commit(含facts+suread.json); 每批commit前gate+corruption+structure order。
+
+| 章号 | 书内章 | text文件 | Part | 状态 | commit | 备注 |
+|---|---|---|---|---|---|---|
+| ch01 | Prologue | ch01_prologue.txt | Prologue | 已写 | eea4f90ad | 6块 rc=0 |
+| ch02 | Chapter One | ch02_chapter_one.txt | Part I | 已写 | 9163fac38 | 6块 rc=0 |
+| ch03 | Chapter Two | ch03_chapter_two.txt | Part I | 已写 | 9163fac38 | 8块 rc=0 |
+| ch04 | Chapter Three | ch04_chapter_three.txt | Part I | 已写 | 9163fac38 | 6块 rc=0 |
+| ch05 | Chapter Four | ch05_chapter_four.txt | Part I | 未写 | | |
+| ch06 | Chapter Five | ch06_chapter_five.txt | Part I | 未写 | | |
+| ch07 | Chapter Six | ch07_chapter_six.txt | Part II | 未写 | | |
+| ch08 | Chapter Seven | ch08_chapter_seven.txt | Part II | 未写 | | |
+| ch09 | Chapter Eight | ch09_chapter_eight.txt | Part II | 未写 | | |
+| ch10 | Chapter Nine | ch10_chapter_nine.txt | Part II | 未写 | | |
+| ch11 | Chapter Ten | ch11_chapter_ten.txt | Part II | 未写 | | |
+| ch12 | Chapter Eleven | ch12_chapter_eleven.txt | Part II | 未写 | | |
+| ch13 | Chapter Twelve | ch13_chapter_twelve.txt | Part II | 未写 | | |
+| ch14 | Chapter Thirteen | ch14_chapter_thirteen.txt | Part II | 未写 | | |
+| ch15 | Chapter Fourteen | ch15_chapter_fourteen.txt | Part II | 未写 | | |
+| ch16 | Chapter Fifteen | ch16_chapter_fifteen.txt | Part II | 未写 | | |
+| ch17 | Chapter Sixteen | ch17_chapter_sixteen.txt | Part II | 未写 | | |
+| ch18 | Chapter Seventeen | ch18_chapter_seventeen.txt | Part II | 未写 | | |
+| ch19 | Chapter Eighteen | ch19_chapter_eighteen.txt | Part II | 未写 | | |
+| ch20 | Chapter Nineteen | ch20_chapter_nineteen.txt | Part II | 未写 | | |
+| ch21 | Chapter Twenty | ch21_chapter_twenty.txt | Part II | 未写 | | |
+| ch22 | Chapter Twenty-One | ch22_chapter_twenty_one.txt | Part III | 未写 | | |
+| ch23 | Chapter Twenty-Two | ch23_chapter_twenty_two.txt | Part III | 未写 | | |
+| ch24 | Chapter Twenty-Three | ch24_chapter_twenty_three.txt | Part III | 未写 | | |
+| ch25 | Chapter Twenty-Four | ch25_chapter_twenty_four.txt | Part III | 未写 | | |
+| ch26 | Chapter Twenty-Five | ch26_chapter_twenty_five.txt | Part III | 未写 | | |
+| ch27 | Chapter Twenty-Six | ch27_chapter_twenty_six.txt | Part III | 未写 | | |
+| ch28 | Chapter Twenty-Seven | ch28_chapter_twenty_seven.txt | Part III | 未写 | | |
+| ch29 | Chapter Twenty-Eight | ch29_chapter_twenty_eight.txt | Part III | 未写 | | |
+
+## 完工三件套 (T1)
+- structure.py order 0缺陷 + gate EXIT=0
+- review/t1-verdict.md (29章 1/4≈8章含首末, 第一行先写章号)
+- review/t1-candidates.txt (assertion_scan原始输出)
+- .memory/review-ledger.md 一行 审查方=自检
+- 总览三篇 00_概述/00_金句精选/00_情感节点
