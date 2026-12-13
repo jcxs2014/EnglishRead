@@ -52,8 +52,8 @@
 | ch40_chapter_38.txt | ch40 white house excomm defcon.md | Chapter 38 | ✅ rc=0（9块） | 85a14bd09 |
 | ch41_chapter_39.txt | ch41 peresvet zubr convoy.md | Chapter 39 | ✅ rc=0（8块） | a7f0f7cfa |
 | ch42_chapter_40.txt | ch42 kvitoya hunter last breath.md | Chapter 40 | ✅ rc=0（7块） | 4a378b905 |
-| ch43_chapter_41.txt | ch43 *.md | Chapter 41 | 进行中 | |
-| ch44_chapter_42.txt | ch44 *.md | Chapter 42 | 未开工 | |
+| ch43_chapter_41.txt | ch43 ice buoy sodium24.md | Chapter 41 | ✅ rc=0（8块） | f9ca11a32 |
+| ch44_chapter_42.txt | ch44 *.md | Chapter 42 | 进行中 | |
 | ch45_chapter_43.txt | ch45 *.md | Chapter 43 | 未开工 | |
 | ch46_chapter_44.txt | ch46 *.md | Chapter 44 | 未开工 | |
 | ch47_chapter_45.txt | ch47 *.md | Chapter 45 | 未开工 | |
