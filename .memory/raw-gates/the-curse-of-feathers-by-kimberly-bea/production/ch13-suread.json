@@ -1,0 +1,55 @@
+{
+ "book": "the-curse-of-feathers-by-kimberly-bea",
+ "chapter": "ch13",
+ "text": "notes/books/novels/the-curse-of-feathers-by-kimberly-bea/text/ch13_13.txt",
+ "facts": [
+  {
+   "fact": "她躺在城堡外的垃圾堆上醒来，发现世界并没有随她的家一起终结。",
+   "anchor": "The world did not end. Somehow.",
+   "start": 25,
+   "end": 56
+  },
+  {
+   "fact": "她想起父亲倒下时抓胸口的样子，并联想到当年那位此后再未出现的大臣。",
+   "anchor": "to clutch at his heart . . .",
+   "start": 160,
+   "end": 188
+  },
+  {
+   "fact": "她擦掉脸上的铅白与朱红，剥掉整套借来的华服，只留下被撕短的衬裙与袜子。",
+   "anchor": "I wiped off the ceruse, the vermilion from my cheeks",
+   "start": 2118,
+   "end": 2170
+  },
+  {
+   "fact": "她唯独留下母亲织的红围巾，抚摸时围巾变暖、气味变干净。",
+   "anchor": "But the red scarf I kept, stroked lovingly",
+   "start": 2518,
+   "end": 2560
+  },
+  {
+   "fact": "她从垃圾堆里捡起一把没有柄的刀，用裙布裹出握柄。",
+   "anchor": "It was a knife, handleless and discarded, but still sharp.",
+   "start": 4535,
+   "end": 4593
+  },
+  {
+   "fact": "她认定只有灰树少女努芙知道兄弟的下落，带着狗进森林。",
+   "anchor": "We must go to the forest. Nuve will know what to do.",
+   "start": 5374,
+   "end": 5426
+  },
+  {
+   "fact": "努芙一见面就说她身上带着女巫的气味。",
+   "anchor": "You stink of hexe.",
+   "start": 8384,
+   "end": 8402
+  },
+  {
+   "fact": "努芙认定这束羽毛不只是羽毛，里面还有别的东西，接着让狗嗅出方向带路。",
+   "anchor": "Nuve shook her head.",
+   "start": 10241,
+   "end": 10261
+  }
+ ]
+}
