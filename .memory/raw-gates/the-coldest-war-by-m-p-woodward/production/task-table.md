@@ -55,12 +55,12 @@
 | ch43_chapter_41.txt | ch43 ice buoy sodium24.md | Chapter 41 | ✅ rc=0（8块） | f9ca11a32 |
 | ch44_chapter_42.txt | ch44 pfister hotel ghosthawk order.md | Chapter 42 | ✅ rc=0（8块） | 174a3c51e |
 | ch45_chapter_43.txt | ch45 bering ghosthawk first hit.md | Chapter 43 | ✅ rc=0（6块） | 885fce702 |
-| ch46_chapter_44.txt | ch46 *.md | Chapter 44 | 进行中 | |
-| ch47_chapter_45.txt | ch47 *.md | Chapter 45 | 未开工 | |
-| ch48_chapter_46.txt | ch48 *.md | Chapter 46 | 未开工 | |
-| ch49_chapter_47.txt | ch49 *.md | Chapter 47 | 未开工 | |
-| ch50_chapter_48.txt | ch50 *.md | Chapter 48 | 未开工 | |
-| ch51_chapter_49.txt | ch51 *.md | Chapter 49 | 未开工 | |
+| ch46_chapter_44.txt | ch46 ice base ghosthawk hit.md | Chapter 44 | ✅ rc=0（8块） | 2b797a589 |
+| ch47_chapter_45.txt | ch47 beast hotline yermilov.md | Chapter 45 | ✅ rc=0（10块） | 5ebeb296b |
+| ch48_chapter_46.txt | ch48 kremlin hotline defcon two.md | Chapter 46 | ✅ rc=0（9块） | 784a80057 |
+| ch49_chapter_47.txt | ch49 melkefoss btr maskirovka.md | Chapter 47 | ✅ rc=0（9块） | 21ed7ea6f |
+| ch50_chapter_48.txt | ch50 virginia ice surface katie.md | Chapter 48 | ✅ rc=0（9块） | 4ee733c43 |
+| ch51_chapter_49.txt | ch51 *.md | Chapter 49 | 进行中 | |
 | ch52_chapter_50.txt | ch52 *.md | Chapter 50 | 未开工 | |
 | ch53_chapter_51.txt | ch53 *.md | Chapter 51 | 未开工 | |
 | ch54_chapter_52.txt | ch54 *.md | Chapter 52 | 未开工 | |
