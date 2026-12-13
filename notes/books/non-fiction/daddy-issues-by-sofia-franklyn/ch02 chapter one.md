@@ -22,7 +22,7 @@ modified: "2026-12-13"
 | 母亲与两个姨妈抢浴室镜子；Mia 教她穿衣、陪听 Britney Spears 的 CD；两个想象中的法国朋友 John 与 Johnny | 回忆 | 「我不需要爸爸」的底气来自现成的女性与朋友圈，不是口号 |
 | 外婆厨房的 Yellow Pages、妈妈给的假名、找不到名字后的哭泣与「How can I miss something that I’ve never had?」 | 对话与回忆 | 父亲议题是 Sofia 主动提起又被轻轻挡回；难过对象是妈妈，不是缺父本身 |
 | 妈妈从阿根廷移民、20 岁在 San Francisco 怀孕、生下她后搬回外婆家；用男孩蓝衣与玩具卡车打扮她 | 回忆 | 母亲仍是孩子、却把女儿带大；性别打扮的分歧在这里第一次出现 |
-| 犹他大学上学、YWCA 收容所当老师，每周几晚与女儿睡在收容所；Choices 课与家暴妇女小组 | 案例（回忆） | 母亲的世界不只有家：她在帮助别的女性生存，女儿从小在这种现场里长大 |
+| 犹他大学上学、YWCA 收容所当老师，每周几晚与女儿睡在收容所；Choices 课与家暴妇女小组 | 案例（回忆） | 母亲在犹他大学上课、带 Sofia 去 YWCA 收容所帮忙，几晚母女俩就住在那儿；Choices 课与家暴小组在正文有交代（md 块外保留，见可质疑处 3） |
 | 收容所夜里有人找女性、反复按门铃、女人们透过窗认影子、妈妈守在前门；「Men are scary」 | 回忆 | 「男人」第一次以威胁的姿态进入童年记忆，与后文 Tom 的温和入场形成对照 |
 | 二年级转入 St. Vincent de Paul Parish School，像被绑架一样告别蒙台梭利与海豚；外公（虔诚的摩门教徒）对此发怒 | 回忆 | 家庭内部的宗教与教育拉扯，为 Mia 姐妹式亲密与「只认识女性」的日常补上环境 |
 
@@ -31,7 +31,7 @@ modified: "2026-12-13"
 **可质疑处**：
 1. 本章对父亲的全部信息只有「妈妈给了像是假名的名字」与 Sofia 的猜测；父亲是谁、为何不在场，本章「未核」——「How can I miss something that I’ve never had?」是儿童的逻辑判断，不是事实结论，读者不应据此推定父亲的全部情况。
 2. 「Men are scary」由收容所一夜的恐惧直接推广到所有男性；紧接着的 Tom 一节又给出反例，说明这句判断更像童年视角的即时定性，而非作者成年后的最终论断。
-3. 母亲在收容所讲 Choices、带几色避孕套、领家暴小组等细节均是成年 Sofia 的回溯转述；本章未给档案或他人证词，细节的准确度只能按回忆录的叙述可信度接受。
+3. 「Choices 课、带各色避孕套、领家暴小组」在 text/ch02_chapter_one.txt:42 起几段有交代，但本章块外（本章为选择性精读，块数取舍见概览）；年份与档案均「未核」，只按回忆录叙述接受。
 
 ## 选择性精读
 
@@ -73,25 +73,25 @@ modified: "2026-12-13"
 
 > **原句 4:** "I hear whispers that someone’s trying to find one of the women here … When I open my eyes, I see women peering out the window trying to identify the shadow, while my mom stays on guard at the front door. Men are scary."
 
-**中文理解**：Sofia 听见有人在耳语，说有人正试图找到这里的一位女性。她睁开眼，看见女人们从窗户往外窥探，想认出那个影子，而妈妈守在前门。男人很可怕。
+**中文理解**：Sofia 听见有人耳语，说有人正试图找到这里的一位女性，她猜那很糟，跑到自己的小床上，怕他们会为他开门。那人一次又一次按门铃。Sofia 睁开眼，看见女人们从窗户往外窥探，想认出那个影子，而妈妈守在正门戒备。男人很可怕。
 
 **关键词**：whispers / trying to find / peering out / identify the shadow / stays on guard / Men are scary
 
-**为什么这样写**：收容所前面几段是「像爱一样的能量」，这一夜忽然翻面。危险不写暴力本身，只写声音（耳语、反复的门铃）与姿态（透窗认影、守在前门）——威胁全在门外，恐惧全在门内。Men are scary 四个词单独成句，是全章唯一一次把男性作整体定性；它紧接在母亲守门的画面之后，定性来自现场而非抽象立场。
+**为什么这样写**：前几段是庇护所「像爱一样的能量」，这一夜忽然翻面。危险不写暴力本身，只写声音（耳语、反复的门铃）与姿态（透窗认影、守在前门）——威胁全在门外，恐惧全在门内。Men are scary 四个词单独成句，是全章唯一一次把男性作整体定性；它紧接在母亲守门的画面之后，定性来自现场而非抽象立场。
 
-**句子结构**：首句 hearing 从句引出传闻；省略号跳过的中间句是关门与害怕；后半句用 while 把两个空间并置（窗口的窥探 / 前门的守卫），末句短句收尾，从具体夜晚忽然放大到一般判断。
+**句子结构**：首句从句引出传闻；省略号跳过「跑到小床怕开门、反复按门铃；睁开眼」三句（同一段内，句界保留）；后半句用 while 把两个空间并置（透窗认影 / 前门戒备），末句短句收尾，从具体夜晚忽然放大到一般判断。
 
 **表达方式**：identify the shadow 把危险写成一个还没确认的影子，恐惧停留在「可能」阶段；stays on guard 四个词把母亲写成守门的人，呼应前面她在收容所带课、睡觉的日常；Men are scary 的直白像孩子的结论，与全章其余句子的成人回溯语气形成错位。
 
 > **原句 5:** "Being transferred to St. Vincent de Paul Parish School in second grade feels like being kidnapped. I trade circle time and dolphins for collared uniforms and long lines of desks where I sit all day, waiting for the prison bell to ring. My grandpa, a kind and devout Mormon, was irate when he found out my mom had put me in Catholic school."
 
-**中文理解**：二年级转到 St. Vincent de Paul 天主教堂学校，感觉像被绑架。她用圈圈时间和海豚换来了带衣领的制服和长长的课桌排，整天坐着等「监狱铃」响。外公是个善良又虔诚的摩门教徒，当他知道妈妈把 Sofia 放进天主教学校时非常愤怒。
+**中文理解**：二年级转到 St. Vincent de Paul Parish School，感觉像被绑架。她以前的圈圈时间与海豚换成了带衣领的制服和一排排长桌，整天坐着等「监狱铃」响。外公是个善良又虔诚的摩门教徒，当他知道妈妈把 Sofia 放进天主教学校时非常生气。
 
 **关键词**：transferred / feels like being kidnapped / trade / circle time / prison bell / devout Mormon / irate
 
 **为什么这样写**：转学在儿童视角里不是教育选择，而是被带走。用 trade 把蒙台梭利的自由（圈圈时间、海豚愿望）与新学校的制服、课桌逐项对账，再用 prison bell 把铃声定性——失落有了计量单位。外公发怒这一句同时补上家庭内部的分裂：摩门教外公与天主教学校，母亲的决定在两边都有回声。
 
-**句子结构**：首句主干极短（transferred ... feels），比喻把整句拎起来；第二句 trade ... for ... 的替换结构一口气列完两组名词，where 从句把身体困在课桌上；第三句同位语插入（a kind and devout Mormon）先给外公定性，再用 when 从句交代愤怒的触发点。
+**句子结构**：首句主干极短（being transferred … feels like），比喻把整句拎起来；第二句 trade … for … 的替换结构一口气列完两组名词，where 从句把身体困在课桌上；第三句同位语插入（a kind and devout Mormon）先给外公定性，再用 when 从句交代愤怒的触发点。
 
 **表达方式**：kidnapped 把转学写成受害事件，强度远超「不适应」；prison bell 把上课铃改名为放行信号，孩子的比喻直接改写了学校的声音；devout 与 irate 并置，虔诚与愤怒落在同一个人身上，写出信仰摩擦的具体质地。
 
