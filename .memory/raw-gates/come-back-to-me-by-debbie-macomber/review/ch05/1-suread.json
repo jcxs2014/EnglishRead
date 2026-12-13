@@ -1,0 +1,55 @@
+{
+ "book": "come-back-to-me-by-debbie-macomber",
+ "chapter": "ch05",
+ "text": "notes/books/novels/come-back-to-me-by-debbie-macomber/text/ch05_chapter_five.txt",
+ "facts": [
+  {
+   "fact": "Charles 说他是给 Stephanie 带来那盆杜鹃花的，并指向那盆杜鹃花。",
+   "anchor": "brought that for Stephanie,” he said and pointed in the direction of the potted azalea.",
+   "start": 1773,
+   "end": 1860
+  },
+  {
+   "fact": "Steffie 与 Charles 在周边驱车约两个小时。",
+   "anchor": "They’d spent nearly two hours driving around the area.",
+   "start": 10076,
+   "end": 10130
+  },
+  {
+   "fact": "他们回到房子后又在车里谈了三十分钟，Steffie 才进屋。",
+   "anchor": "they sat in the car for another thirty minutes, talking, before Steffie went inside.",
+   "start": 10682,
+   "end": 10766
+  },
+  {
+   "fact": "Charles 带 Steffie 看了最近建成的六影厅电影院、一个新的住房区和城外的一个全新商场。",
+   "anchor": "He’d shown her the recently constructed six-plex movie theater, a new housing complex and a brand-new mall on the outskirts of town.",
+   "start": 10244,
+   "end": 10376
+  },
+  {
+   "fact": "Steffie 说到了申请博士学位和大学兼职教学职位的时候了。",
+   "anchor": "I thought it was time I applied for my doctorate and a part-time teaching position at the university.",
+   "start": 11710,
+   "end": 11811
+  },
+  {
+   "fact": "Steffie 不情愿地答应了两周时间，称先一起相处、叙旧和做计划，之后再开始找公寓。",
+   "anchor": "“Two weeks,” she promised reluctantly. “We’ll visit, catch up, make some plans. Then I’ll start looking for an apartment.”",
+   "start": 16825,
+   "end": 16947
+  },
+  {
+   "fact": "David 说 Charles 拒绝了几份工作邀约。",
+   "anchor": "He’s turned down several job offers.",
+   "start": 17735,
+   "end": 17771
+  },
+  {
+   "fact": "在 Steffie 的回忆中，她掉进了 Charles 的怀里。",
+   "anchor": "she dropped into Charles’s arms.",
+   "start": 21584,
+   "end": 21616
+  }
+ ]
+}
