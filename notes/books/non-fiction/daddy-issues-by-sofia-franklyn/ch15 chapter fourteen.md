@@ -9,30 +9,30 @@ modified: "2026-12-13"
 
 - **出处**：Sofia Franklyn，*Daddy Issues: A Memoir*（Simon & Schuster，2026），Chapter Fourteen
 - **作者**：Sofia Franklyn，播客 *Call Her Daddy* 的共同创办者与主持人之一
-- **章节定位**：书内标为 Chapter Fourteen；承接上一章圣诞派对后的焦虑与失控，写节日假期里在 Raya 上遇见 Peter：资料清醒纯素先入眼、母亲代发第一条消息、正式约会改掉一位、哈佛与 HBO 履历与同龄感、两周后牙刷确认关系，收束于开始爱上他
-- **字符数**：约 4,715（text/ 提取件，约 869 词）
-- **一句话主旨**：派对后靠每日纳曲酮维持清醒的 Sofia，第一次走正式约会路线认识比自己大十岁、履历横跨画廊新闻与 HBO 的 Peter：两人同为自己不属于的世界里的主要角色，于是年龄差被同龄感抵消，采访式提问被读成看见核心，牙刷落进对方浴室时关系正式落地
-- **块数取舍**：本章约 869 词，篇幅档本身仅建议 2–3 块，但单块 30–70 词硬顶下，遇见、清醒决心、履历入迷、今昔同位、车宿到代笔、 grit 与 polish 对比、双世界三环缺一环便断链，且业界跻身段与牙刷结尾各带落点不能只进证据表，故取 8 块贴近本书中位 8 块；超篇幅建议处在此写明理由：869 词章五环叙事若压缩到三块，必在履历链或双世界落点上跨段缝合或超长
+- **章节定位**：书内标为 Chapter Fourteen；节日派对后（本章开篇仅点 holiday party，未明言圣诞），写节日假期里在 Raya 上遇见 Peter：资料清醒纯素先入眼、母亲代发第一条消息、正式约会成新尝试、哈佛与 HBO 履历与同龄感、两周后牙刷确认关系，收束于开始爱上他
+- **字符数**：4,715（text/ 提取件，869 词）
+- **一句话主旨**：派对后靠每日纳曲酮维持清醒的 Sofia，以少见的正式约会路线认识比自己大十岁、履历横跨画廊新闻与 HBO 的 Peter：两人同为不完全属于自己所处场景的主要角色，于是年龄差被同龄感抵消，采访式提问被读成看见核心，牙刷经小盒便条放入对方公寓、关系正式化时爱意初起
+- **块数取舍**：本章 869 词，篇幅档本身仅建议 2–3 块，但单块 30–70 词硬顶下，遇见、清醒决心、履历入迷、今昔同位、车宿到代笔、grit 与 polish 对比、双世界三环缺一环便断链，且业界跻身的双世界段与牙刷结尾各带落点不能只进证据表，故取 8 块贴近本书中位 8 块；超篇幅建议处在此写明理由：869 词章五环叙事若压缩到三块，必在履历链或双世界落点上跨段缝合或超长
 
 ## 论证结构
 
-**核心论点**：本章把遇见 Peter 写成清醒转向的第一次正式落地：派对后的每日服药与不再断片先把约会前提改掉，正式晚餐、少见面安排与晚到穿着都成为新生活方式的现场练习；吸引靠的不是外貌确认——母亲那句好看只作入口——而是履历堆叠与同龄互认，哈佛、画廊、记者、菲律宾、HBO 高管逐层加码，两人镜像互认后，车宿低点与名人代笔把可望而不可即的履历落到可触的 grit 上；结尾双世界与牙刷把新名气圈子与名人圈子的 toggling 写成被追求的证据，爱意在小盒打开时落地。清醒没有写成戒酒故事，而是写成约会方式、提问感受与身份切换三处同时改版。
+**核心论点**：本章把遇见 Peter 写成清醒转向的正式约会落地：派对后的每日服药与不再断片先把约会前提改掉，正式晚餐、少有安排的约会（原文 "I rarely go on planned dates like this"）与晚到穿着都成为新生活方式的现场练习；吸引靠的不是外貌确认——母亲那句好看只作入口——而是履历堆叠与同龄互认，哈佛、画廊、记者、菲律宾、HBO 高管逐层加码，两人镜像互认后，车宿低点与名人代笔把履历落到可触的 grit 上；结尾双世界与牙刷把新名气圈子与名人圈子的 toggling 写成切换不适与被追求不适，爱意在小盒打开时落地。清醒没有写成戒酒故事，而是写成约会方式、提问感受与身份切换三处同时改版。
 
 | 证据 | 类型 | 支撑什么 |
 |---|---|---|
-| 节日假期在 Raya 匹配 Peter，资料写清醒、纯素、爱徒步，母亲评为可能的好看清醒网红 | 案例（遇见自述） | 入口靠资料与母亲背书，外貌判断先由母亲给出 |
-| 圣诞派对后每日服用 Naltrexone，决心保持清醒、不再与 Alex 断片式大醉 | 案例（决心自述） | 清醒以每日服药为据，约会前提由上章派对直接改写 |
+| 节日假期在 Raya 匹配 Peter，资料写清醒、纯素、爱徒步，母亲觉得他真的很帅、可能很适合做清醒网红 | 案例（遇见自述） | 入口靠资料与母亲背书，外貌判断先由母亲给出 |
+| 节日派对后每日服用 Naltrexone，决心保持清醒、不再与 Alex 断片式大醉 | 案例（决心自述） | 清醒以每日服药为据，约会前提由派对后改写 |
 | 初见晚餐点茶问酒被 Sofia 读作试探而婉拒，迟到穿紧身牛仔与蛇皮靴到场 | 案例（初见现场） | 正式约会与旧夜生活习惯同场，清醒试探当场可见 |
 | 哈佛校友、Lampoon 写手，画廊实习弃艺、转做记者赴菲律宾，后任 HBO Sports 高管 | 案例（履历自述） | 魅力靠履历清单加码，听者自述如渗入哈佛教育 |
 | 两人互为外来者：他是艺术圈出身的体育娱乐高管，她是不爱体育却为体育媒体赚钱的人 | 案例（互认自述） | 同龄感建立在错位身份上，与年龄差同段并置 |
 | 曾在比弗利希尔酒店外车宿，后获杂志刊文、遇见 Freddie Roach 并为其代笔自传 | 案例（低点转折） | 低点到代笔的链条把履历压到 grit 与 polish 的对比上 |
-| 第二次约会芭蕾晚会需两小时试衣借裙，第四次约会去《权力的游戏》首映会并认出 Dave Chappelle | 案例（约会推进） | 升级速度以场合与名人出现计时，两次约会原句未成块而进本表 |
+| 第二次约会芭蕾晚会需两小时试衣借裙，第四次约会去《权力的游戏》首映会并认出 Dave Chappelle | 案例（约会推进） | 升级速度以场合与名人出现计时，原文同页两次约会原句未成块而进本表 |
 | 两周后小盒内牙刷加确认关系纸条，Sofia 自认开始爱上他 | 案例（收束） | 关系确认物先于表白，爱意落在物件之后 |
 
-**论证脉络**：引入（Raya 匹配、资料三项、母亲两句评语）→ 清醒前提（派对后每日服药、不再断片）→ 方式改版（正式晚餐、少约会、lesbian 玩笑、清醒后时间创新与茶酒试探）→ 履历入迷（哈佛、画廊弃艺、记者赴菲律宾、HBO 高管）→ 同位互认（两人互不属于对方圈子却同为主要角色，年龄差与同龄感同段）→ 低点落锤（酒店外车宿、刊文、Roach 代笔）→ 吸引命名（fascinated 与 turned on 逐字分开，grit 与 polish 对比，提问压力点与 DNA）→ 双世界落点（网红圈与名人圈切换、被追求旧习惯缺位）→ 物件收束（两周小盒、牙刷纸条、开始爱上他）
+**论证脉络**：引入（Raya 匹配、资料三项、母亲两句评语）→ 清醒前提（派对后每日服药、不再断片）→ 方式改版（正式晚餐、少有的计划式约会、lesbian 玩笑、清醒后时间创新与茶酒试探）→ 履历入迷（哈佛、画廊弃艺、记者赴菲律宾、HBO 高管）→ 同位互认（两人同为不完全属于自己所处场景的主要角色，年龄差与同龄感同段）→ 低点落锤（酒店外车宿、刊文、Roach 代笔）→ 吸引命名（fascinated 与 turned on 逐字分开，grit 与 polish 对比，提问压力点与 DNA）→ 双世界落点（网红圈与名人圈切换、被这样追求的双重不适）→ 物件收束（两周小盒、牙刷纸条、开始爱上他）
 
 **可质疑处**：
-1. 履历全经单方转述：哈佛、Lampoon、Gagosian、菲律宾、HBO 高管、Roach 自传与 Atlantic City 百万现金赌注均由 Sofia 叙述，原文没有 Peter 自述原话、简历或第三方核对材料，魅力加码的硬度建立在听者记述之上。
+1. 履历未经第三方核对：哈佛、Lampoon、Gagosian、菲律宾、HBO 高管、Roach 自传与 Atlantic City 百万现金赌注均由 Sofia 转述 Peter 的故事，原文没有简历或第三方核对材料，魅力加码的硬度建立在听者记述之上。（注：原文另有 Peter 现场对白 "So you like sports?" / "No"，见 text:32-38，不属本条履历指涉）
 2. 母亲代发与母亲评语没有回声：Ur hot 由母亲代发、really handsome 与 good sober influencer 由母亲评出，原文没有 Peter 对首条消息来源的回应，也没有母亲再对清醒后约会的说法，入口判断停在 Sofia 一侧。
 3. 清醒效果只给决心不给过程：每日服药、不再断片、茶前婉拒三处均写意愿与当场动作，原文没有服药时长、复发与否或 Alex 对此的看法，转向的稳定性无法从本章判断。
 
@@ -52,11 +52,11 @@ modified: "2026-12-13"
 
 > **原句 2:** "Ever since the holiday party, I’ve taken Naltrexone every day and am dedicated to staying sober for the foreseeable future and, most importantly, never getting blackout drunk with Alex again."
 
-**中文理解**：自从圣诞派对以来，Sofia 每天都服用纳曲酮，决心在可预见的将来保持清醒，最重要的是再也不要和 Alex 醉到断片。
+**中文理解**：自从节日派对以来，Sofia 每天都服用纳曲酮，决心在可预见的将来保持清醒，最重要的是再也不要和 Alex 醉到断片。
 
 **关键词**：Ever since the holiday party / Naltrexone / every day / staying sober / foreseeable future / blackout drunk with Alex again
 
-**为什么这样写**：清醒在开篇不写感受、先写药名与频率：ever since 把起点钉到上一章派对，every day 把决心压成日常动作。foreseeable future 故意不打包票，语气是先稳住再说；most importantly 后把落点从自己清醒移到不与 Alex 断片，原句把戒断写成关系隔离，派对代价由此既在药片里也在同伴距离里被结清。
+**为什么这样写**：清醒在开篇不写感受、先写药名与频率：ever since 把起点钉到节日派对，every day 把决心压成日常动作。foreseeable future 故意不打包票，语气是先稳住再说；most importantly 后把落点从自己清醒移到不与 Alex 断片，原句把戒断写成不再同醉的同伴选择，派对代价由此既在药片里也在同伴距离里被结清。
 
 **句子结构**：首句 Ever since the holiday party 时间从句领起，主句 I’ve taken Naltrexone every day 与 am dedicated to staying sober 并列双谓语，dedicated to 接动名词表决心。for the foreseeable future 限定清醒期限，and most importantly 插入语抬升末项，never getting blackout drunk with Alex again 以动名词收尾，again 把旧行为标回派对之后。
 
@@ -88,23 +88,23 @@ modified: "2026-12-13"
 
 > **原句 5:** "We both laugh; him an esoteric art head turned sports entertainment exec, me an anything-but-sports girl turned top earner for a sports media empire. We feel like equals in this way, both major players in scenes not entirely (or at all) our own."
 
-**中文理解**：两人一起笑了起来：他是从深奥艺术圈转到体育娱乐公司做高管的人，她是不爱体育、却成了体育媒体帝国头号赚钱者的人。这样两人感觉是平等的，都是在根本不属于自己的圈子里的重要角色。
+**中文理解**：两人一起笑了起来：他是从深奥艺术圈转到体育娱乐公司做高管的人，她是不爱体育、却成了体育媒体帝国头号赚钱者的人。这样两人感觉是平等的，都是在不完全属于自己的场景里的主要角色。
 
 **关键词**：We both laugh / esoteric art head / turned sports entertainment exec / anything-but-sports girl / top earner / feel like equals / major players / not entirely (or at all) our own
 
 **为什么这样写**：前文履历单向倾倒到此句被改写成镜像：分号两边各放一人，him 与 me 对置，turned 两次扣住转行身份。体育从他的现职变成她的反面标签，top earner 再把她的不爱体育改写成赚钱事实。equals 一词落在中段，后半 major players 把平等给出理由：重要角色却不在自己主场，平等的底色是共同的错位而非共同的阶层。
 
-**句子结构**：首句 We both laugh 分号领起短句后 him an esoteric art head turned sports entertainment exec 与 me an anything-but-sports girl turned top earner 省略系词的双名词短语对置，turned 分词同时修饰两边。次句 We feel like equals in this way 主干后接 both major players 同位语，in scenes not entirely (or at all) our own 以插入限定收尾，否定层层加深到根本不是自己的场。
+**句子结构**：首句 We both laugh 分号领起短句后 him an esoteric art head turned sports entertainment exec 与 me an anything-but-sports girl turned top earner 省略系词的双名词短语对置，turned 分词同时修饰两边。次句 We feel like equals in this way 主干后接 both major players 同位语，in scenes not entirely (or at all) our own 以插入限定收尾，否定从“不完全”加深到“根本不是”，落点为并非自己的场景。
 
 **表达方式**：art head 是圈内人称谓词，esoteric 把他的旧圈子写成难懂的深水区；anything-but-sports 的 anything-but 是全然不是的口语强调，讨厌体育写成身份标签；top earner 把赚钱写成体育媒体里的座次，共同错位因此能落到收入上核对。
 
 > **原句 6:** "He tells me about sleeping in his car outside the Beverly Hills Hotel when he was trying to make it as a journalist. Over the next few years he was able to get some writing published in various magazines, which led to him meeting Freddie Roach, the Hall of Fame boxing coach for the likes of Mike Tyson. Roach loved Peter and hired him to write his autobiography."
 
-**中文理解**：他讲起自己想以记者出道时睡在比弗利希尔酒店外车里的往事。接下来几年他把文章发到各家杂志，由此认识了名人堂拳击教练 Freddie Roach——Mike Tyson 这类拳手的教练。Roach 很喜欢 Peter，请他代笔写自传。
+**中文理解**：他讲起自己想以记者出道时睡在比弗利希尔酒店外车里的往事。接下来几年他有些文章在各家杂志发表，由此认识了名人堂拳击教练 Freddie Roach——Mike Tyson 这类拳手的教练。Roach 很喜欢 Peter，请他代笔写自传。
 
 **关键词**：sleeping in his car / Beverly Hills Hotel / trying to make it as a journalist / published in various magazines / Freddie Roach / Hall of Fame boxing coach / hired him to write his autobiography
 
-**为什么这样写**：履历的低点先给具体睡处：酒店就在眼前、自己睡在车里，豪华地标与车宿同框，落差不靠形容词。刊文、遇见教练、受邀代笔三步逐级抬身：杂志发表是入行门票，Roach 的身份由 Mike Tyson 链条背书，loved 与 hired 两动词把赏识写成雇佣。车宿在这一句里不再是苦难修辞，而是 HBO 职位的起点站，听者随之从听故事转到算来路。
+**为什么这样写**：履历的低点先给具体睡处：酒店就在眼前、自己睡在车里，豪华地标与车宿同框，落差不靠形容词。刊文、遇见教练、受邀代笔三步逐级抬身：杂志发表是入行门票，Roach 的身份由 Mike Tyson 链条背书，loved 与 hired 两动词把赏识写成雇佣。车宿在这一句里不再是苦难修辞，而是后续履历的起点，听者随之从听故事转到算来路。
 
 **句子结构**：首句 He tells me about sleeping in his car outside the Beverly Hills Hotel，tells about 接动名词，outside 状语钉住睡处，when he was trying to make it as a journalist 时间从句补时期。次句 Over the next few years 时间状语领起，he was able to get some writing published 主干带结果补语，which led to him meeting 从句带出 Freddie Roach，the Hall of Fame boxing coach 同位语与 for the likes of Mike Tyson 举例背书。末句 Roach loved Peter and hired him to write his autobiography 双谓语收尾，hire 后接不定式点出代笔任务。
 
@@ -128,7 +128,7 @@ modified: "2026-12-13"
 
 **关键词**：straddling two worlds / feels surreal / internet-celebrity era / dictated by views and engagement / A-list establishment / toggling between these two circles / being courted like this, period
 
-**为什么这样写**：落点先给姿势再给两边清单：straddling 的跨坐写出身体在两边各占一脚，surreal 把不真实感钉在感觉上。两边世界用 vs. 对置：一边是 views 与 engagement 的计数游戏，一边是 Peter inhabits 的名人圈子， inhabits 一字的居住感把他与圈子的关系写成入住而非进入。末句 Not only 双重不习惯把问题分开：切换不熟、被追求更不熟，period 的断言收尾时把旧约会习惯的缺位明说成新处境，牙刷落点因此有了双世界的前账。
+**为什么这样写**：落点先给姿势再给两边清单：straddling 的跨坐写出身体在两边各占一脚，surreal 把不真实感钉在感觉上。两边世界用 vs. 对置：一边是 views 与 engagement 的计数游戏，一边是 Peter inhabits 的名人圈子， inhabits 一字的居住感把他与圈子的关系写成入住而非进入。末句 Not only 双重不习惯把问题分开：切换不习惯、被这样追求也不习惯，period 的断言收尾时把新处境明说到底，牙刷落点因此有了双世界的前账。
 
 **句子结构**：首句 I’m straddling two worlds, and it feels surreal 双分句并列，straddling 现在分词作表语补跨姿势，feels 系表收不真实感。次句 The new internet-celebrity era… dictated by views and engagement, vs. the A-list establishment that Peter inhabits 无谓语名词块对置，dictated by 被动分词补主导方式，that 从句交代 Peter 与圈子的关系。末句 Not only am I not used to toggling between these two circles 倒装领起，I’m not used to being courted like this, period 双 not used 并列，period 独立断言收尾。
 
@@ -186,7 +186,7 @@ modified: "2026-12-13"
 
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
-| apartment countertop | 厨房台面 | After two weeks of dating, Peter leaves a small box for me on his apartment countertop. |
+| apartment countertop | 公寓台面 | After two weeks of dating, Peter leaves a small box for me on his apartment countertop. |
 | holidays | 节日假期 | I match with a guy named Peter on Raya over the holidays. |
 | journalist | 记者 | He tells me about sleeping in his car outside the Beverly Hills Hotel when he was trying to make it as a journalist. |
 | man | 男人、家伙 | Fast-forward a few years and Peter is named the man negotiating pay-per-view boxing matches for HBO. |
@@ -201,4 +201,4 @@ modified: "2026-12-13"
 
 ## 一句话总结
 
-本章以节日期间在 Raya 上匹配到清醒纯素的 Peter 开篇，母亲的两句评语与派对后每日服用纳曲酮的决心先把见面理由和清醒前提立住，再经正式晚餐里的茶酒试探、哈佛与 HBO 高管的履历入迷、两人在彼此不属于的世界里互认平等、车宿低点到 Roach 代笔的落锤，一路写到 grit 与 polish 的对比命名和网红圈与名人圈的双世界切换，最终落在两周后小盒里的牙刷与确认关系纸条、以及 Sofia 自认开始爱上他的结尾：在派对失控之后，清醒生活第一次以正式约会与新关系的形式落地。
+本章以节日期间在 Raya 上匹配到清醒纯素的 Peter 开篇，母亲的两句评语与派对后每日服用纳曲酮的决心先把见面理由和清醒前提立住，再经正式晚餐里的茶酒试探、哈佛与 HBO 高管的履历入迷、两人在彼此不属于的世界里互认平等、车宿低点到 Roach 代笔的落锤，一路写到 grit 与 polish 的对比命名和网红圈与名人圈的双世界切换，最终落在两周后小盒里的牙刷与确认关系纸条、以及 Sofia 自认开始爱上他的结尾：在节日派对之后，清醒生活以正式约会与新关系的形式落地。
