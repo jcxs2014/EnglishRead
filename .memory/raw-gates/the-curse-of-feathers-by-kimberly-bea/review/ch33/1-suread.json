@@ -1,0 +1,55 @@
+{
+  "book": "the-curse-of-feathers-by-kimberly-bea",
+  "chapter": "ch33",
+  "text": "ch33_33.txt",
+  "facts": [
+    {
+      "fact": "订婚四十天后，在圣莫滕节那天，Elisa 与 Aksel 成婚。",
+      "anchor": "Forty days after our betrothal, on the feast of Saint Morten, Aksel and I were wed.",
+      "start": 25,
+      "end": 108
+    },
+    {
+      "fact": "Elisa 担心若身份被揭露，路德派可以离婚、天主教也可能宣告婚姻无效。",
+      "anchor": "Lutherans could divorce, and even Catholics would permit an annulment under such circumstances as this.",
+      "start": 979,
+      "end": 1082
+    },
+    {
+      "fact": "Elisa 看见六只优雅长颈鸟在天空中绕圈飞翔。",
+      "anchor": "saw the figures of six graceful, long-necked birds",
+      "start": 4481,
+      "end": 4531
+    },
+    {
+      "fact": "戴金环、体型第二大的那只天鹅低飞，几乎像在向 Elisa 点头致意。",
+      "anchor": "And the second largest, he with the golden ring around his throat, dipped low in flight, almost as if he nodded.",
+      "start": 5246,
+      "end": 5358
+    },
+    {
+      "fact": "Elisa 的随身物品不多，只有 Aksel 已为她买的和强盗留下的 Alicia 遗物。",
+      "anchor": "I had not many belongings, only what Aksel had already purchased for me and what the bandits had left of Alicia’s possessions.",
+      "start": 6137,
+      "end": 6263
+    },
+    {
+      "fact": "Elisa 直说自己永远不会爱 Aksel 的镇上宅邸。",
+      "anchor": "I will never love this house.",
+      "start": 6902,
+      "end": 6931
+    },
+    {
+      "fact": "婚宴桌心摆着两只天鹅颈缠成爱心形的糖雕。",
+      "anchor": "At the center of the table was a sugar sculpture of two swans, with their necks entwined to form a heart.",
+      "start": 8805,
+      "end": 8910
+    },
+    {
+      "fact": "Aksel 说 Elisa 在害怕，并坐到床边表示他从不想让她害怕他。",
+      "anchor": "“You are frightened,” he said, and sat beside me on the bed.",
+      "start": 13203,
+      "end": 13263
+    }
+  ]
+}
