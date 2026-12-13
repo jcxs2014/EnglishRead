@@ -34,7 +34,7 @@ modified: "2026-12-12"
 > **原句 4:** "Our most recent assessment is of an illegal gas-drilling operation on the seafloor in that area. One theory is that all this Mendeleev sovereignty talk is basically a land grab for a major gas deposit.”"
 
 **中文理解**：Ngo 说我们最近的评估是那片海域可能有非法海底钻气作业；一个理论是这整套 Mendeleev 主权话术其实是抢一大片天然气藏的 land grab，而俄已 claimed 那里是 sovereign territory。
-**关键词**：illegal gas-drilling / land grab / sovereign territory
+**关键词**：illegal gas-drilling / land grab
 **为什么这样写**：illegal 一词先定性，再用 Basically a land grab 收紧。assessment 与 theory 的分级写在措辞里。
 **读者视角提示**：Salcido 追问为什么不直接 redirect 资产去看，Ngo 答只有方位、没有 pinpoint，声音在水下传播野蛮。
 > **原句 5:** "“Because from December to April, even the nuclear breakers can’t punch through multiyear ice,” Katie explained. “My guess? The machine sound, the volcano, the naval moves, and the icebreakers are all related to the same event. We just don’t know what that is.”"

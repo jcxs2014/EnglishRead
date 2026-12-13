@@ -46,7 +46,7 @@ modified: "2026-12-12"
 > **原句 6:** "Before Becket could answer, the recon drone operator’s voice cut in—urgent, tight, unmistakably alarmed. “Blackhawk Six, Porsanger Actual—drone confirms three hovercraft. Repeat, three Zubr-class LCACs, eight kilometers off your position."
 
 **中文理解**：Becket 还没回答，recon drone operator 的声音 cut in——urgent、tight、unmistakably alarmed；Blackhawk Six，Porsanger Actual——drone confirms three hovercraft；Repeat，three Zubr-class LCACs，在你们 position 外 eight kilometers；They're stopping……unloading infantry、armor；Lots of it。
-**关键词**：cut in / confirms / unloading
+**关键词**：cut in / confirms
 **为什么这样写**：confirms 的确认词让无人机先于人眼定性敌军。Lots of it 的口语收尾比数字更沉。
 **读者视角提示**：Katie felt the cold sink deeper into her bones 的预感随后，battle had been joined 的判词接上。
 > **原句 7:** "The Zubr-class hovercraft slowed over the frozen plain in a roar of turbines, its massive skirt throwing up a rolling wall of snow and pulverized ice as it yawed into position."

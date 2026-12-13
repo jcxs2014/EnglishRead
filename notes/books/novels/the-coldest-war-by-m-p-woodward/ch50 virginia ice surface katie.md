@@ -52,7 +52,7 @@ modified: "2026-12-12"
 > **原句 7:** "An answering IR lasso. “Thank God,” Holloway said. “And look at that. It’s coming toward us.”"
 
 **中文理解**：一个 answering IR lasso；Thank God，Holloway 说 And look at that；它正 toward us 来。
-**关键词**：IR lasso / visual reply
+**关键词**：IR lasso
 **为什么这样写**：answering 的应答词把光信号写成回话。coming toward us 的方向感让等待有了终点。
 **读者视角提示**：Katie 在冰面 lead 着雪地摩托，Becket 的 rear operator 第二发 lasso 随后送出。
 > **原句 8:** "“Variable, this is Virginia. Jake Holloway, commanding. We see you. How copy? Over.”"

@@ -28,7 +28,7 @@ modified: "2026-12-12"
 > **原句 3:** "“Viking One, Godfather. Two-ship group, bullseye, three-six-zero, two hundred miles, angels two-five, hot, hostile. Recommend commit.”"
 
 **中文理解**：Godfather 再喊：Viking One，两机组，bullseye 三六零，两百英里，两万五千英尺，hot、hostile，建议 commit。
-**关键词**：hostile / Recommend commit / no longer a drill
+**关键词**：hostile / Recommend commit
 **为什么这样写**：从 bandit 到 hostile 只隔一句话，定性升级写在口令里。commit 在下一段被 Laurent 以平静语气复诵：他拒绝让兴奋泄进回复。
 **读者视角提示**：如果俄机继续来，命令就是击落——这层意思由叙述点破，不靠对白。
 > **原句 4:** "was going for presence. The MiG-31 was a pure interceptor built to kill bombers, not duel fifth-gen fighters—if it really came to blows, Laurent would kill those things without breaking a sweat."

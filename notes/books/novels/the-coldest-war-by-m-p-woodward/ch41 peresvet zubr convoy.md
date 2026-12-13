@@ -46,7 +46,7 @@ modified: "2026-12-12"
 > **原句 6:** "“The sail of the submarine K-573 Novosibirsk,” Taranov said. “Yasen-M class. The Pantsirs on board will shield us from above. The Novosibirsk will shield us from below. And out here—without thermo pulse—there is little the American Navy can do to touch us.”"
 
 **中文理解**：Taranov 指着冰面伸出的 fin 说：那是潜艇 K-573 Novosibirsk 的帆，Yasen-M 级；艇上的 Pantsirs 会从上方 shield 我们，Novosibirsk 会从下方 shield；在这里——没有 thermo pulse——美国海军几乎碰不到我们。
-**关键词**：submarine sail / Yasen-M / shield
+**关键词**：Yasen-M / shield
 **为什么这样写**：sail 与 shield 两词构成上下夹击的防御结构。little the American Navy can do 的轻描提醒读者这是自信的另一面。
 **读者视角提示**：Drago 的 he grinned. 他没有。两人的反应差是本段的落点。
 > **原句 7:** "But the sensors are catching…something. Vibrations above the ice. When I tripled back on the database query and isolated the sound, it said they were propellers.”"

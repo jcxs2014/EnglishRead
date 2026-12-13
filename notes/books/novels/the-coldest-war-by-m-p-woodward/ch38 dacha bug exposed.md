@@ -22,7 +22,7 @@ modified: "2026-12-12"
 > **原句 2:** "Sidorov lifted his glass. “We leave the grapes on the vine until the first deep freeze. The water inside becomes ice. When we press them, the useless ice stays behind and we take only the essence.”"
 
 **中文理解**：Eiswein 倒毕，Sidorov 举杯说：我们把葡萄留在藤上，直到第一次 deep freeze；里面的水变成冰；压榨时 useless ice 留下，我们只取 essence。
-**关键词**：deep freeze / essence / Eiswein
+**关键词**：deep freeze / essence
 **为什么这样写**：制冰酒的工序被讲成社交表演，Drago 的内心却是太甜、对 glucose dangerous。essence 一词与后面的 essence of the operation 在结构上呼应。
 **读者视角提示**：Rehn 是 Penskyy 派来的 messenger，Drago 在意的是这次 affront。
 > **原句 3:** "“We’re short on the Nextrema chips for your payloads. That’s the delay. Rockets aren’t the bottleneck.”"

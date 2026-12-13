@@ -34,13 +34,13 @@ modified: "2026-12-12"
 > **原句 4:** "“Electronic signal monitoring clear. Except, of course, for our jamming radiation.”"
 
 **中文理解**：舰长说电子信号监视干净，当然，除了我们自己的干扰辐射。
-**关键词**：ESM / jamming radiation / clear
+**关键词**：jamming radiation / clear
 **为什么这样写**：clear 的结论被 except 一词留出自己人的噪声。Penskyy 的 LEO 卫星在极地上空 crisscross 电磁干扰这一层随后补上。
 **读者视角提示**：Until we’re out of the jamming window, we should be clear above the surface 紧随其后，窗口概念由此建立。
 > **原句 5:** "“Within two hundred klicks of the Bering Strait,” Taranov answered, quoting what his brother-in-law had told him. “Captain, let’s complete this in the combat information center.”"
 
 **中文理解**：Taranov 回答说距 Bering Strait 两百公里内，引 brother-in-law 的话；他让舰长到 combat information center 完成汇报。
-**关键词**：two hundred klicks / jamming window / Bering Strait
+**关键词**：two hundred klicks / Bering Strait
 **为什么这样写**：引用 Drago 的原话让窗口范围有了出处。combat information center 的转移把对话从桥翼移到作战室。
 **读者视角提示**：ESM 显示屏上 spectral lines crawling，每九十秒 sonar ping 滚过船体。
 > **原句 6:** "“But if they launched a patrol to this area, they could see us. We can do nothing to prohibit a visual, other than hide beneath our steam clouds.”"

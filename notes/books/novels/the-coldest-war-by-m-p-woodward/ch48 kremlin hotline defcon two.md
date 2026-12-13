@@ -46,7 +46,7 @@ modified: "2026-12-12"
 > **原句 6:** "Ryan typed: We have no desire to upset the status quo. We respect the established borders of Russia, Norway, and Finland in the high north. We respect the free seas of the arctic. Your denial of radio spectrum goes beyond the status quo and has forced us to consider active security measures."
 
 **中文理解**：Ryan 打字：我们 no desire upset status quo；我们尊重 Russia、Norway、Finland 在 high north 的 established borders；我们尊重 arctic 的 free seas；你们 denial of radio spectrum 超出了 status quo，迫使我们考虑 active security measures。
-**关键词**：status quo / free seas / radio spectrum denial
+**关键词**：status quo / free seas
 **为什么这样写**：status quo 三次重复把克制作成外交语法。denial 一词把干扰定性为越界行为而非技术现象。
 **读者视角提示**：Yermilov 的 secure text 拒视频被 Mary Pat 读作信号：he’s showing you he means business。
 > **原句 7:** "Who is courting disaster here, President Ryan? You have flown spy aircraft into Russian territory…moved your strategic missile forces to defcon 3…conducted invasion rehearsals…you are courting war. As victims of your aggression, we have no choice but to respond."

@@ -28,13 +28,13 @@ modified: "2026-12-12"
 > **原句 3:** "Cathy basted the turkey while Sally’s husband, Davi, chopped vegetables. The roasted skin gleamed under a sheen of butter, bronzed and crisp. Sally, their oldest child, scribbled her mom’s tips in a notebook, her hand occasionally swiping loose hair from her brow, a gesture that reminded Jack of Cathy. Sally had also gone into medicine, like her mother, completing her degree at Johns Hopkins and residency at Walter Reed. Now she was a mother herself."
 
 **中文理解**：Cathy 给火鸡刷油，Sally 的丈夫 Davi 切菜，烤皮在黄油光下发亮；Sally 拿着笔记本记妈妈的窍门，头发从眉边滑落的动作像极了 Cathy。她学医、在 Johns Hopkins 和 Walter Reed 完成训练，如今自己也当了母亲。
-**关键词**：basted the turkey / bronzed and crisp / thermometer
+**关键词**：basted the turkey / bronzed and crisp
 **为什么这样写**：厨房段用家务动作立人物：刷油、切菜、记笔记、拨头发，每一句都落在手上。One sixty-five internal temp 的精确数字在下一段出现，这里先写质感 bronzed and crisp。
 **读者视角提示**：这一块没有一句关于国事的话，家庭的完整感正是后面的电话要打破的东西。
 > **原句 4:** "Ryan swiveled back and forth in a gentle rocking motion, hearing the storm outside and the workings of the kitchen behind him. The baby’s breath grew steadier. Ryan continued the rocking motion and noticed how still little Evie had become. He laid her gently back on the crib mattress."
 
 **中文理解**：Jack 在客房里抱着孙女 Evie 轻轻摇着，听着外面的风暴声和厨房的动静；婴儿的呼吸平稳下来，他把 Evie 轻轻放回婴儿床垫上。
-**关键词**：rocking motion / baby monitor / crib mattress
+**关键词**：rocking motion / crib mattress
 **为什么这样写**：摇椅动作写了两遍：swiveled back and forth 与 continued the rocking motion，重复本身就是哄孩子的节奏。Still haven’t lost my touch 是他心里的一句自夸，难得的父亲时刻。
 **读者视角提示**：这段的安静和电话那段的 kinetic 形成全章的温度差。
 > **原句 5:** "“Look how Ukraine is still the key, oversized even. Somewhere in the spirit world, Mackinder, the original geopolitical thinker whose theories the game designers used, is probably taking a bow.”"
@@ -52,7 +52,7 @@ modified: "2026-12-12"
 > **原句 7:** "She exhaled sharply, a hiss in Ryan’s earpiece. “The leak is plugged, though the damage is unclear. For now, you might consider calling off the NATO exercise, maybe notch back our Rivet Joint reconnaissance flights. There’s a C-17 touching down in Norway as we speak with a cavalry battalion from the Eleventh Airborne. The Russians are bulking up forces in response.”"
 
 **中文理解**：Mary Pat 说漏损已堵住，但损害不明；她建议考虑取消 NATO 演习或收窄 Rivet Joint 侦察飞行——此时一架 C-17 正载着第十一空降师的一个骑兵营在挪威降落，俄方也在增兵回应。
-**关键词**：kinetic / in the dark / cavalry battalion
+**关键词**：cavalry battalion
 **为什么这样写**：建议的清单很具体：kill FURY、notch back 侦察、cool things off，三步都是降温动作。C-17 与 cavalry battalion 的实数把建议压在现实之上，说明取消演习不是一句表态。
 **读者视角提示**：Ryan 的回答会否掉这一整套建议，理由在下一块。
 > **原句 8:** "“Mary Pat, we both know the Russians—especially Yermilov—only understand one thing: force. He needs to see us integrating with our new NATO partners in the High North.”"

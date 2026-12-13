@@ -22,7 +22,7 @@ modified: "2026-12-12"
 > **原句 2:** "The Zubr-class was built for this kind of assault. Steel, rubber, and specialized Arctic filters retrofitted by Atomflot engineers."
 
 **中文理解**：Zubr 级就是为这种 assault 而建的；steel、rubber 与 Atomflot engineers retrofitted 的 specialized Arctic filters；三艇编队几乎 frictionless glide 穿越 sea ice，如 ground effect 中的 predators。
-**关键词**：assault / retrofitted / ground effect
+**关键词**：assault / retrofitted
 **为什么这样写**：built for 的用途词把舰艇定性为为今夜而生的兵器。predators 的猎手词让滑行有了捕食的意图。
 **读者视角提示**：They were blind, and so was the enemy 的互盲写在下一段 bridge 的红光里。
 > **原句 3:** "On the starboard display bank, a closed-circuit camera showed the cargo deck: BTR-80 infantry fighting vehicles were chained down in two rows, their green hulls ghostly under red lamps."

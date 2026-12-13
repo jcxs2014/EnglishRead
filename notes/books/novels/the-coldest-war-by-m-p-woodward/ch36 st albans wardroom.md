@@ -16,7 +16,7 @@ modified: "2026-12-12"
 > **原句 1:** "Katie could do none of those things. Her mind kept circling back to her father’s crash when he’d been a Marine officer, the helicopter downing that broke his back—a story President Jack Ryan refused to talk about, but that the press had documented in painful detail. Her older brother, Jack, Jr., had also gone down in a helicopter—a restored Huey in the Vietnamese highlands not long ago, the victim of sabotage. What unsettled her most as she stared out the small window at the black featureless void was the realization that neither flight sounded as dangerous as this one."
 
 **中文理解**：Katie 什么都做不了；她的思绪绕回父亲当海军陆战队员时的 crash——那次直升机事故弄断了他的 back，总统 Jack Ryan 拒绝谈论，press 却记下了 painful detail；哥哥 Jack Jr. 不久前也在越南高地的 Huey 里栽过，victim of sabotage；她盯着小窗外 black featureless void 时最 unsettling 的发现是：两趟都没有这趟 dangerous。
-**关键词**：father’s crash / saboteur / black featureless void
+**关键词**：father’s crash / black featureless void
 **为什么这样写**：family history 用两代 crash 做这趟飞行的背景。neither flight sounded as dangerous as this one 一句把恐惧定级到具体。
 **读者视角提示**：Conza 的 gin rummy 与 Kaimana 的 Scientific American 在同一舱里淡定，Katie 的 calculator watch 显示近午夜。
 > **原句 2:** "“Yes. We were the closest NATO asset with anti-submarine warfare capability to the Bear Gap. We moved to patrol—towed array, occasional active pings.”"

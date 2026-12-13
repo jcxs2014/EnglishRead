@@ -9,7 +9,7 @@ modified: "2026-12-12"
 - **一句话概括**：1008 在 THE BEAST 防弹车上，Ryan 拒看 Arnie 的 iPad 头条、拒绝 presser；在五角大楼 NMCC 的 ExComm 会上，Gill 汇报 GhostHawk 仅剩格陵兰传感器的大气扰动信号、俄核潜艇全数出海与 cheget 玩家进克里姆林宫，Ryan 否决动能反卫星与前推陆军方案，决定亲自打热线问 Yermilov。
 - **情感弧线位置**：全书第四十五章。车厢里的媒体围攻 → 会议桌的失联机情报 → 挪威边境的战争推演 → 热线接通的最后一刻。
 - **Tropes 兑现/反转**：兑现危机内阁的例行汇报戏（Gill、Lind、Mary Pat 轮流）；反转在最关键的情报缺口来自一架失联的飞机与一组传感器参数调整，而不是卫星。
-- **人物弧线**：Ryan 从被民调与捐助者包围的总统变成否决升级、亲自上热线的人；Burgess 从推 DEWCON 的鹰派变成被 Kessler 综合征挡住的人。
+- **人物弧线**：Ryan 从被民调与捐助者包围的总统变成否决升级、亲自上热线的人；Burgess 从推 DEFCON 的鹰派变成被 Kessler 综合征挡住的人。
 - **叙事手法**：防弹车厢的生活细节（iPad、低灰天、脏雪）与 NMCC 的图板指针交替，GhostHawk 的消失用 friction heat 一词写成陨落。
 
 ## 精读
@@ -70,7 +70,7 @@ modified: "2026-12-12"
 > **原句 10:** "“Well. Then there’s only one way to know what they’re doing,” he said. “I ask Yermilov. Is the hotline ready?”"
 
 **中文理解**：Ryan 说 Well，那就只有一种知道他们在干什么的办法了，我问 Yermilov；热线 ready 吗？Gill 查了手机说 Russians are on the line，我们会 take 你过去。
-**关键词**：hotline / on deck / Russians are on the line
+**关键词**：hotline / on deck
 **为什么这样写**：only one way 的收束把前面所有情报缺口推向通话。on deck 与 on the line 的口语让外交在几秒内接通。
 **读者视角提示**：全章以 Ryan 起立 Thank you everyone 收尾，Mary Pat 被点名随行。
 

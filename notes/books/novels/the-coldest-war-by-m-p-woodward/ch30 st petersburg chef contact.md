@@ -22,7 +22,7 @@ modified: "2026-12-12"
 > **原句 2:** "“Probably two months rent for that guy.” “Whatever it takes,” Clark said."
 
 **中文理解**：Midas 在驾驶舱门口会合 Clark 说：这笔钱大概够那小子两个月房租了；Clark 说 Whatever it takes，拧动点火钥匙，柴油咳了几声 settle 成 steady rhythm。
-**关键词**：two months rent / Whatever it takes / ignition
+**关键词**：two months rent / Whatever it takes
 **为什么这样写**：数字把贿赂写成日常开销。steady rhythm 一句让船从检查场景切回航行场景。
 **读者视角提示**：Of the four of them, Clark was the only one with big-boat experience，这层分工在前段。
 > **原句 3:** "The nameless CIA officer—for his own safety, none of them wanted to know it—had the narrow blue eyes and pale coloring of a native Russian. Donovan had shared that the American spy lived in this apartment and held a day job as an architectural draftsman, and that the cover gave him freedom to roam St. Petersburg. All of that was perfect for the task at hand: surveillance of Pavel Ovechkin—Drago’s personal chef."
@@ -34,7 +34,7 @@ modified: "2026-12-12"
 > **原句 4:** "SURVEIL AND REPORT ON RUSSIAN NATIONAL PAVEL OVECHKIN. MEET INBOUND TEAM AT PORT MORSKOY VOKZAL. VESSEL: FINNISH-FLAGGED M/V POHJÄN TAHTI. INSTALL WATCHGUARD FIREWALL AND MICROSOFT XBOX PER COMMS PROTOCOL. VACATE SAFE HOUSE 72 HOURS MIN. EQUIP TEAM PER OPORD ALPHA."
 
 **中文理解**：电文写明：监视并报告俄籍 Pavel Ovechkin；在港口 Morskoy Vokzal 接应入境团队；船只芬兰籍 M/V POHJAN TAHTI；按通信协议安装 WatchGuard 防火墙与 Microsoft Xbox；至少七十二小时腾空安全屋；按 OPORD ALPHA 装备团队。
-**关键词**：SURVEIL AND REPORT / POHJAN TAHTI / VACATE SAFE HOUSE
+**关键词**：SURVEIL AND REPORT / VACATE SAFE HOUSE
 **为什么这样写**：电报体的全大写把命令写成清单：对象、地点、船只、设备、时限、装备依据各一行。72 HOURS MIN 的下限让任务时长有了硬约束。
 **读者视角提示**：NOC 在客厅里指出墙里装好的 WatchGuard，设备先行核验。
 > **原句 5:** "“Memorize your covers,” Grace said, handing them out. “First names only unless pressed. We didn’t have time to develop proper legends.”"

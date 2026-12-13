@@ -58,7 +58,7 @@ modified: "2026-12-12"
 > **原句 8:** "“She’s a dog on a bone. She’s gonna get that pilot no matter how many Russkies are running around on that ice.”"
 
 **中文理解**：她是 dog on a bone；她 gonna 得到那个 pilot，不论多少 Russkies 在冰上 running around。
-**关键词**：dog on a bone / dedicated professional
+**关键词**：dog on a bone
 **为什么这样写**：dog on a bone 的俗谚把决心写成咬住不放。no matter how many 的无条件句封死退路。
 **读者视角提示**：全章以 Pettigrew 的预言收尾，CSAR 的路程从这里开始丈量。
 

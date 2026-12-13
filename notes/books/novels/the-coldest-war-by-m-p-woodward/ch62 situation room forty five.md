@@ -16,7 +16,7 @@ modified: "2026-12-12"
 > **原句 1:** "“They’re going to announce their new Arctic Ocean island at the Security Council meeting in two hours,”"
 
 **中文理解**：他们将在两小时后的 Security Council 会议上宣布他们的北极新岛，Gideon Pike 通过视频连线说。
-**关键词**：announce / Security Council / video link
+**关键词**：announce / Security Council
 **为什么这样写**：announce 的宣布词把造岛从工程变成外交表演。in two hours 的时限让全场会议有了倒计时。
 **读者视角提示**：What are they calling it again 的追问随后，Severny Bastion、Northern Fortress 的命名被当场确认。
 > **原句 2:** "“Don’t mind telegraphing their punches, do they?” Ryan said, settling at the head of the table. “Do we know where it is yet?”"

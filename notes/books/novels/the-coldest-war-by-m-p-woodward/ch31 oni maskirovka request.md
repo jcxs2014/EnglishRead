@@ -16,7 +16,7 @@ modified: "2026-12-12"
 > **原句 1:** "Facts were for lawyers and accountants. Indicators—the subtle ones, the noisy ones, the ones pretending not to be anything at all—were Katie Ryan’s stock-in-trade here at the Office of Naval Intelligence."
 
 **中文理解**：Facts 是给 lawyers 与 accountants 的；Indicators——细微的、嘈杂的、假装什么都不是的——是 Katie 在 ONI 的 stock-in-trade。
-**关键词**：Indicators / pretended / stock-in-trade
+**关键词**：Indicators / stock-in-trade
 **为什么这样写**：开篇一句话定职业：她猎的不是事实，是指标。pretending not to be anything 的三重修饰把工作对象写得狡猾。
 **读者视角提示**：DEFCON 3 让大楼像 carrier general quarters 一样运转，这层在下段。
 > **原句 2:** "“All five Delta IV boomers sailed. Initial contact from HMS St. Albans before the Rivet Joint incident forced her off.”"

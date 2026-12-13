@@ -58,7 +58,7 @@ modified: "2026-12-12"
 > **原句 8:** "“Hell yes. This whole thing is bullshit. The lines here are a feint. He was right.”"
 
 **中文理解**：Hell yes；这整件事是 bullshit；这里的 lines 是 feint；他是对的。
-**关键词**：bullshit / feint / commander
+**关键词**：bullshit / feint
 **为什么这样写**：feint 一词把整个边境布防定性为佯攻。He was right 的收束把 Clark 的判断从简报变成现场结论。
 **读者视角提示**：Tiia 松手后 Ding 向她说 I owe you one，她回 I’d say we’re about even。
 

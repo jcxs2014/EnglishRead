@@ -46,7 +46,7 @@ modified: "2026-12-12"
 > **原句 6:** "Tonight, those codes were flashing amber, edging toward red."
 
 **中文理解**：拦截到的俄军命令现在由 SIGINT 算法解密，显示成快速意图代码：用颜色标记告诉指挥官莫斯科在发什么信号；今晚这些代码闪着琥珀色，向红色边缘逼近。
-**关键词**：intent codes / flashing amber / edging toward red
+**关键词**：flashing amber / edging toward red
 **为什么这样写**：从语言学家在机舱实时转述，到算法解密成色码，情报处理的速度感被写出来。amber 与 red 的渐变是全章的温度计。
 **读者视角提示**：Torch 在听这些代码的同时还在 demanding one view here, another there，指挥的节奏就是读代码的节奏。
 > **原句 7:** "“Eielson, Elmendorf—scramble two additional birds each. We’ll need another tanker out of Goose Bay. Godfather, maintain orbit and feed geometry to Evenes.”"

@@ -22,7 +22,7 @@ modified: "2026-12-12"
 > **原句 2:** "Somehow, surprisingly, there remained three flats of eggs at thirty-six eggs per flat. But every skipper knew you had to crack open five to find one that hadn’t yet rotted."
 
 **中文理解**：不知怎的、令人意外，还剩三板鸡蛋，每板三十六个；但每个 skipper 都知道，要敲开五个才能找到一个还没烂的；老厨师管这叫 five-egg day，Holloway 当时还不懂。
-**关键词**：flats of eggs / thirty-six / five-egg day
+**关键词**：flats of eggs / thirty-six
 **为什么这样写**：数字先给希望，five-egg 的经验随后泼冷水。rotted 与 crack open 的动作把配给账算成日常损耗。
 **读者视角提示**：morale、reactor、food、water 都要过他的手，他是 warrior 也是 micro city-state mayor。
 > **原句 3:** "In the muffled hush, he heard a sequence of thumps followed by a faint squeak—each perfectly matching a spike on the screen. He let it loop four times."

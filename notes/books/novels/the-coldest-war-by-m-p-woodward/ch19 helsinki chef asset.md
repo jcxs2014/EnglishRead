@@ -40,7 +40,7 @@ modified: "2026-12-12"
 > **原句 5:** "“Yevgeny Aleksandrovich Drago—former KGB, FSB, then switched teams to the GRU and angled for the top job. Ambitious. We don’t know much about him. Not sure he should be the primary target, however. The odds that we could turn him are about zero. His OPSEC is going to be tight.”"
 
 **中文理解**：Grace 念对话框：Yevgeny Aleksandrovich Drago——前 KGB、FSB，后来转投 GRU 并争取最高位；野心勃勃；我们对他知道不多；不确定他该不该是主要目标；翻转他的概率大约零，OPSEC 会很紧。
-**关键词**：switching teams / turn him / OPSEC
+**关键词**：turn him / OPSEC
 **为什么这样写**：履历三跳把他的机构忠诚写成可迁移的。odds about zero 与 OPSEC tight 两句把高价值与高难度并排。
 **读者视角提示**：Clark 问他是否正式宣誓，确认他是 Suez 事故后 SSD 的新头。
 > **原句 6:** "“Lives in Rublyovka near Moscow, but travels frequently to St. Petersburg. That’s where he’s from. By the way, his sister is married to the deputy commander of the Northern Fleet—also a guy from St. Petersburg, as is Lev Penskyy.”"
@@ -58,7 +58,7 @@ modified: "2026-12-12"
 > **原句 8:** "Clark zoomed in on the chef’s face. “That’s right. Which is why we’re going to make one.”"
 
 **中文理解**：Clark 放大厨师的脸：没错，所以我们要造一个资产出来。
-**关键词**：zoomed in / make one / asset
+**关键词**：zoomed in / make one
 **为什么这样写**：短句收束全章：没有好资产，那就制造一个。zoomed in 的动作从监视转成招募，厨师的脸成为方案的入口。
 **读者视角提示**：方案在下一章展开，本章只到决定。
 

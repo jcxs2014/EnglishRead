@@ -40,7 +40,7 @@ modified: "2026-12-12"
 > **原句 5:** "“The drone’s AI software isn’t ready. If you roll the mission tape from what I just flew, you’ll see that.”"
 
 **中文理解**：Sarah snort 一声说无人机 AI 软件还没 ready；回放这次飞行的 mission tape 就能看出来。
-**关键词**：AI software / roll the mission tape / ready for prime time
+**关键词**：AI software / roll the mission tape
 **为什么这样写**：roll the mission tape 的说法把判断交给录像，不靠争论。isn’t ready 的直言与 Ngo 的 no bullshit 要求呼应。
 **读者视角提示**：manual mode 的追问紧随其后：manual 版 herself 飞的那架没问题，pleasure to fly。
 > **原句 6:** "“I’m more interested in you and your piloted variant,” Delaney replied. “We have a vital need for intelligence up there and we can’t think of another way to get it—except for you.”"

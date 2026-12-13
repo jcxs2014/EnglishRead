@@ -55,9 +55,10 @@ modified: "2026-12-12"
 **关键词**：verge / breakthrough / gently
 **为什么这样写**：gently 的柔声与 verge 的边缘词把劝阻写成临界点等待。breakthrough 的破壁词预告下午的会面。
 **读者视角提示**：Clark 见 Penskyy、bluebird asset 说他可能 flip 的情报随后，八小时的 hold off 由此换得。
+
 > **原句 8:** "“He said he’s going to make Penskyy an offer he can’t refuse.”"
 
-**中文理解**：他说他要给 Penskyy 一个 offer he can’t refuse。
+**中文理解**：他说他要给彭斯基一个无法拒绝的提议。
 **关键词**：offer he can’t refuse
 **为什么这样写**：can’t refuse 的绝对词借《教父》典故把谈判写成已决定的交易。faint exhale 的电话气声让这句承诺有了疲惫的重量。
 **读者视角提示**：全章以这句收束，八小时等待从凌晨三点的 Oval 开始计时。

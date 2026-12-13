@@ -16,7 +16,7 @@ modified: "2026-12-12"
 > **原句 1:** "If his answer matched what the war room held on its end, the machinery of deterrence would lurch to life. He would select a strike option from the so-called Black Book inside the football. STRATCOM would translate that into an Emergency Action Message, the digital death warrant flashed to launch crews in silos, aboard submarines, and in cockpits."
 
 **中文理解**：如果他的回答与 war room 那头一致，威慑机器就会动起来；他会从 football 里的 Black Book 选一个打击选项；STRATCOM 会把它译成 Emergency Action Message——闪给 silos、潜艇与驾驶舱发射 crews 的数字死亡令。
-**关键词**：deterrence machinery / Black Book / Emergency Action Message
+**关键词**：Black Book / Emergency Action Message
 **为什么这样写**：协议写得很直白：回码、选方案、发令，三步无刹车。digital death warrant 把核命令的性质说透，不是比喻夸张。
 **读者视角提示**：Once authenticated, there were no brakes 在前段，这个细节是 COGEX 最吓人的部分。
 > **原句 2:** "“Sir—Global Ops Center is at peak manning, currently DEFCON Four. We’re harvesting inputs from NORAD and the NMCC. If required, we can flow orders instantly to all triad nodes, with airborne backstops already generated.”"
@@ -46,7 +46,7 @@ modified: "2026-12-12"
 > **原句 6:** "“All right,” Ryan said. “We’ve got too many unknowns here. As of today, I want a clandestine Special National Intelligence Estimate worked up to figure out what the Russians are doing. I want to know the scope of their military moves, their intent, and the likelihood that they will do something besides file briefs at the UN. We can’t let Svalbard be the next Crimea.”"
 
 **中文理解**：Ryan 说：未知太多；从今天起要一份机密的 Special National Intelligence Estimate，搞清俄方军事动作的 scope、意图，以及他们在联合国递文之外真的做某事的可能性；我们不能让 Svalbard 成下一个 Crimea。
-**关键词**：unknowns / SNIE / scope of their military moves
+**关键词**：unknowns / scope of their military moves
 **为什么这样写**：too many unknowns 是下令的理由：从 signals 升级到意图评估。next Crimea 一词把地理类比压成时间压力。
 **读者视角提示**：他随即指定 Kim Ngo 牵头组队，军情、CIA、State、environment 全部拉进来。
 > **原句 7:** "It’s a Cold War thing—military deception, in a nutshell. My guess is that Yermilov wants us to bulk up so he can say we’re the ones militarizing the Arctic. I could see him conducting a false-flag op in some Finnish border town to justify an invasion. That was Stalin’s play in ’thirty-nine and we’ve seen the Russians try it as recently as Ukraine. Let’s not fall for it. We wait this out a little longer. We’ll keep the units we have up there as the trip wire. When they see something, the OPLAN rolls.”"

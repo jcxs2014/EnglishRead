@@ -28,7 +28,7 @@ modified: "2026-12-12"
 > **原句 3:** "“We’re set,” he began. “Rourke and his cavalry elements are spread in the rear."
 
 **中文理解**：We're set，他开始；Rourke 与他的 cavalry elements spread 在 rear；Charlie 设在我们 west；Delta 会 take main body 的 dismounts。
-**关键词**：set / spread in the rear / Charlie
+**关键词**：set / spread in the rear
 **为什么这样写**：set 的就绪词把伏击写成已完成的布棋。spread in the rear 的后方展开词让骑兵成了二线。
 **读者视角提示**：rapid Norwegian 交谈 covering finer details 的雨点随后，ambush 的细节在外语里加速。
 > **原句 4:** "“They will try. But the Russians will expect a linear defense, not a gauntlet. My long-range recon troops have already skied to sniping positions, ensuring the main force stays between these pressure ridges. The goal is to force dismounts, then hit them in the open. That’s where your rifles come in, part of our enfilading fire as Captain Berggrav instructed. Understand?”"
@@ -46,7 +46,7 @@ modified: "2026-12-12"
 > **原句 6:** "The target ranges were coded as Budweiser, Michelob, and Coors. Once inside Coors, the enemy would be too close for the mortars."
 
 **中文理解**：Target ranges 编码为 Budweiser、Michelob 与 Coors；Once inside Coors，enemy 太近，mortars 不行了。
-**关键词**：coded / aimpoint / Budweiser
+**关键词**：coded / Budweiser
 **为什么这样写**：啤酒品牌的代号词把射程命名写成酒吧点单，紧张中透着军人的黑色幽默。too close for the mortars 的距离词让安全圈只剩步枪的射程。
 **读者视角提示**：fifteen seconds it took for winged bombs to fall 的漫长随后，BV206 on fire 的确认接上。
 > **原句 7:** "An urgent voice over the radio, Captain Berggrav reporting the effect: “Two vehicles hit at Budweiser. Five stopped and dismounting. Enemy ski troops moving south. Delta first and second squads in pursuit and—”"

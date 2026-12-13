@@ -28,7 +28,7 @@ modified: "2026-12-12"
 > **原句 3:** "Ivy stopped. “Whoa.” On her screen, the aurora flared—a magenta ribbon twisting like vapor, a rare sight this far south."
 
 **中文理解**：Ivy 停住，手机屏上极光爆开：一道洋红色缎带像水汽一样扭曲，在这么靠南的地方出现极其罕见。
-**关键词**：aurora flared / magenta ribbon / twisted
+**关键词**：aurora flared / magenta ribbon
 **为什么这样写**：Whoa 一个词先声夺人，再才是画面的长句。rare sight this far south 的地理判断让这一幕不只是好看，而是数据异常的征兆。
 **读者视角提示**：肉眼看到的只是飘动的薄雾，亮度在屏幕上才完整，这层延迟后面会成为线索。
 > **原句 4:** "“Yeah—sort of.” Keoni tapped a graph. “The flare registered. Proton flux spiked on the air sensors—radiation counts up by thirty percent.”"

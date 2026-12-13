@@ -34,7 +34,7 @@ modified: "2026-12-12"
 > **原句 4:** "“To answer your question…We didn’t come here to kill Penskyy,” Clark said. “We came to see if he would act as an emissary to President Yermilov, act as a back channel."
 
 **中文理解**：为了回答你的问题……我们不是来 kill Penskyy 的，Clark 说；我们是来看他是否会 act as an emissary to President Yermilov，act as a back channel；我们觉得在 multiple levels 建立 contacts 重要；两国总统的 hotline call……well，有点 hot 了。
-**关键词**：emissary / back channel / hotline
+**关键词**：emissary / back channel
 **为什么这样写**：emissary 与 back channel 的双词把来意从交易升格为外交。Got a little hot 的口语让热线危机有了体感。
 **读者视角提示**：DEFCON Two 的指控随即被 Irina 以 you've moved to DEFCON Two 回敬。
 > **原句 5:** "“Under Drago, the SSD has developed a nuclear technology that is able to melt temporary channels for Arctic shipping. The intent is to create a canal through the ice for exclusive Russian use. Drago’s initiative is called AVRORA."
