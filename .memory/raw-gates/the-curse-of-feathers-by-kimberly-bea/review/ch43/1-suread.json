@@ -1,0 +1,55 @@
+{
+  "book": "the-curse-of-feathers-by-kimberly-bea",
+  "chapter": 43,
+  "text": "text/ch43_43.txt",
+  "facts": [
+    {
+      "fact": "Aksel, Elisa's husband and town bailiff, placed his hands upon Elisa's head and held her responsible for assuming the identity of the murdered Alicia Gyldenstierna, for entering into marriage under false pretenses, and for the disappearance, possible consumption, and death of Johan Fogt, son of Aksel Fogt, town bailiff.",
+      "anchor": "Aksel placed his hands upon my head and held me responsible",
+      "start": 1117,
+      "end": 1176
+    },
+    {
+      "fact": "The Skovsrider presented evidence testifying that the hounds fell silent and attacked Elisa not, however startled they were when she fell out of the tree.",
+      "anchor": "They fell silent and attacked her not, however startled they were when she fell out of the tree",
+      "start": 2673,
+      "end": 2768
+    },
+    {
+      "fact": "Pastor Vestergaard testified that Elisa gave no sign of being discomfited by the cross and walked among the gravestones without harm, caused no harm in Sonderborg, helped with tending the churchyard, and worked tirelessly at her needlework.",
+      "anchor": "walked among the gravestones without harm",
+      "start": 2829,
+      "end": 2870
+    },
+    {
+      "fact": "Fru Bissen testified that Elisa does not speak, nor can she read, which hindered her duties as housewife, and that Elisa asked her to conceal her indelicate state for several weeks longer than is customary.",
+      "anchor": "She does not speak, nor can she read",
+      "start": 3342,
+      "end": 3378
+    },
+    {
+      "fact": "The magistrate testified that Elisa has lived the past two years under false pretenses, which alone should speak to a fault in her character.",
+      "anchor": "She has lived the past two years under false pretenses",
+      "start": 3754,
+      "end": 3808
+    },
+    {
+      "fact": "The midwife testified that she could verify Elisa was a virgin as of the wedding, and that this much was not pretense.",
+      "anchor": "she was a virgin as of the wedding",
+      "start": 4079,
+      "end": 4113
+    },
+    {
+      "fact": "On the day of Elisa's execution, the last shirt still lacked a single sleeve, with five shirts and three quarters done.",
+      "anchor": "The last shirt still lacked a single sleeve",
+      "start": 4873,
+      "end": 4916
+    },
+    {
+      "fact": "The guards attempted to take the needle from Elisa, but she would not let go; one guard said they would have to break her fingers, while his comrade said the bailiff said no torture and to let her keep it.",
+      "anchor": "The guards attempted to take the needle from me, but I would not let go",
+      "start": 5108,
+      "end": 5179
+    }
+  ]
+}

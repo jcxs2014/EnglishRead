@@ -1,0 +1,61 @@
+{
+  "book": "the-curse-of-feathers-by-kimberly-bea",
+  "chapter": "ch44",
+  "text": "text/ch44_44.txt",
+  "facts": [
+    {
+      "fact": "行刑日是晴朗美丽的一天，叙述者称之为适合死亡的日子。",
+      "anchor": "It was a beautiful day to die.",
+      "start": 25,
+      "end": 55
+    },
+    {
+      "fact": "叙述者抱着 Niklaus 的衬衫一路缝制，衬衫已几乎完成，只剩一只袖子。",
+      "anchor": "I held Niklaus’s shirt in my arms, stitching here and there whenever I could, for it was all but finished, save that one pesky sleeve.",
+      "start": 945,
+      "end": 1079
+    },
+    {
+      "fact": "火刑柱的柴堆和柱子本身都是白蜡木，叙述者由此想起由白蜡木构成的朋友。",
+      "anchor": "Ash wood was piled at its base, and I noted the stake itself was ash as well.",
+      "start": 1844,
+      "end": 1921
+    },
+    {
+      "fact": "湿柴冒烟不燃，Pastor Vestergaard 高声说这是她无辜的征兆。",
+      "anchor": "This is a sign of her innocence!",
+      "start": 4768,
+      "end": 4800
+    },
+    {
+      "fact": "天鹅们飞来，金颈环的鸟最先落地变成 Ruben。",
+      "anchor": "The bird with the golden band around his throat came first, landing in front of the crowd of onlookers, dangerously close to the flames.",
+      "start": 5868,
+      "end": 6004
+    },
+    {
+      "fact": "最后最大的鸟衔着襁褓中的婴儿飞来，落地后露出孩子面孔。",
+      "anchor": "Bringing up the rear was the largest of the birds, a ferocious giant bearing a wriggling and cooing bundle in his beak.",
+      "start": 6333,
+      "end": 6452
+    },
+    {
+      "fact": "Niklaus 穿上衬衫变回人形，但一条手臂仍是翅膀。",
+      "anchor": "With a single wing for an arm.",
+      "start": 7975,
+      "end": 8005
+    },
+    {
+      "fact": "叙述者指认 Belinde 并说真正的母亲不是她，是她带走了 Aksel 的孩子。",
+      "anchor": "She is not your mother, Aksel!",
+      "start": 8551,
+      "end": 8581
+    },
+    {
+      "fact": "叙述者说完后原站 Belinde 处只剩一圈灰烬。",
+      "anchor": "I looked again where Belinde had once stood, but all that remained there was a circle of ash.",
+      "start": 9695,
+      "end": 9788
+    }
+  ]
+}
