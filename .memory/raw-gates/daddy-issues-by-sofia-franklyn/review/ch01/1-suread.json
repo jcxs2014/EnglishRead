@@ -1,0 +1,56 @@
+{
+ "chapter": "ch01",
+ "source": "notes/books/non-fiction/daddy-issues-by-sofia-franklyn/text/ch01_prologue.txt",
+ "method": "R1 只读 text/ 素读（子代理产出，主会话程序化复核 anchor 区间）",
+ "facts": [
+  {
+   "fact": "Sofia 的航班在一小时后起飞。",
+   "anchor": "My flight is in an hour",
+   "start": 216,
+   "end": 239
+  },
+  {
+   "fact": "Sofia 的经纪人告诉 Sofia，Matt Kaplan 打电话过来。",
+   "anchor": "Matt Kaplan called",
+   "start": 104,
+   "end": 122
+  },
+  {
+   "fact": "Matt Kaplan 告诉经纪人，Alex 要起诉 Sofia。",
+   "anchor": "Alex is going to sue you",
+   "start": 568,
+   "end": 592
+  },
+  {
+   "fact": "Matt Kaplan 和 Alex 读了 Sofia 的书提案，并称 Sofia 是骗子、所说内容不真实。",
+   "anchor": "Matt got a hold of my book proposal and that he and Alex read it. That I am a liar. That it was all untrue.",
+   "start": 679,
+   "end": 786
+  },
+  {
+   "fact": "Sofia 六年来第一次听到 Alex 的消息。",
+   "anchor": "heard from Alex in six years",
+   "start": 910,
+   "end": 938
+  },
+  {
+   "fact": "Matt 是 Alex 的丈夫，替 Alex 发言。",
+   "anchor": "her husband, Matt, talking for her",
+   "start": 1050,
+   "end": 1084
+  },
+  {
+   "fact": "Sofia 的经纪人告诉 Sofia，机构支持 Sofia。",
+   "anchor": "we are standing by you",
+   "start": 1394,
+   "end": 1416
+  },
+  {
+   "fact": "Sofia 对经纪人说她不需要律师。",
+   "anchor": "need counsel",
+   "start": 1696,
+   "end": 1708
+  }
+ ],
+ "check": "anchor[start:end]==anchor 逐条通过"
+}

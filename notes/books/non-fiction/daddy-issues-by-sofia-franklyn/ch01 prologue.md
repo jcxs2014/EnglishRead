@@ -55,7 +55,7 @@ modified: "2026-12-13"
 
 **句子结构**：对话与内心独白交替（threatening / Shit / two-second / flight / Wait / actually said / hell nah / THAT ALEX），句长从一词的感叹（Shit）拉到大写问句，节奏先收紧再爆开；What he actually said was 用 actually 把传话的准确性顶到台前，暗示后文都要在这条转述链上打转。
 
-**表达方式**：two-second phone call 把预期时长压到最短，与随后整章的篇幅形成反讽；nothing 大写化的 DEFAMATION 是口语里的失声，不像在引用法条，倒像在复述一个荒谬的罪名；Oh, hell nah 的口语粗口与全大写的问句连用，把「不敢信」写成了身体反应。
+**表达方式**：two-second phone call 把预期时长压到最短，与随后整章的篇幅形成反讽；全大写化的 DEFAMATION 是口语里的失声，不像在引用法条，倒像在复述一个荒谬的罪名；Oh, hell nah 的口语粗口与全大写的问句连用，把「不敢信」写成了身体反应。
 
 > **原句 3:** "She tells me Matt got a hold of my book proposal and that he and Alex read it. That I am a liar. That it was all untrue. That no one should take me seriously, including the agency. That no one will. He’ll make sure of it."
 
