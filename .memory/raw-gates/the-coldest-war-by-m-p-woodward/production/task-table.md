@@ -66,8 +66,8 @@
 | ch54_chapter_52.txt | ch54 st albans peregrine mayday.md | Chapter 52 | ✅ rc=0（8块） | 12b746b3d |
 | ch55_chapter_53.txt | ch55 espoo irina penskyy.md | Chapter 53 | ✅ rc=0（9块） | 632328910 |
 | ch56_chapter_54.txt | ch56 white house sleepless humint.md | Chapter 54 | ✅ rc=0（8块） | 337165514 |
-| ch57_chapter_55.txt | ch57 *.md | Chapter 55 | 进行中 | |
-| ch58_chapter_56.txt | ch58 *.md | Chapter 56 | 未开工 | |
+| ch57_chapter_55.txt | ch57 katie tucker found.md | Chapter 55 | ✅ rc=0（9块） | 04e800c6e |
+| ch58_chapter_56.txt | ch58 *.md | Chapter 56 | 进行中 | |
 | ch59_chapter_57.txt | ch59 *.md | Chapter 57 | 未开工 | |
 | ch60_chapter_58.txt | ch60 *.md | Chapter 58 | 未开工 | |
 | ch61_chapter_59.txt | ch61 *.md | Chapter 59 | 未开工 | |
