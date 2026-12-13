@@ -62,8 +62,8 @@
 | ch50_chapter_48.txt | ch50 virginia ice surface katie.md | Chapter 48 | ✅ rc=0（9块） | 4ee733c43 |
 | ch51_chapter_49.txt | ch51 melkefoss ding escape.md | Chapter 49 | ✅ rc=0（8块） | 732fd593c |
 | ch52_chapter_50.txt | ch52 pulkovo irina dietrich.md | Chapter 50 | ✅ rc=0（8块） | edddba22b |
-| ch53_chapter_51.txt | ch53 *.md | Chapter 51 | 进行中 | |
-| ch54_chapter_52.txt | ch54 *.md | Chapter 52 | 未开工 | |
+| ch53_chapter_51.txt | ch53 svalbard tucker survival.md | Chapter 51 | ✅ rc=0（10块） | fd47eb076 |
+| ch54_chapter_52.txt | ch54 *.md | Chapter 52 | 进行中 | |
 | ch55_chapter_53.txt | ch55 *.md | Chapter 53 | 未开工 | |
 | ch56_chapter_54.txt | ch56 *.md | Chapter 54 | 未开工 | |
 | ch57_chapter_55.txt | ch57 *.md | Chapter 55 | 未开工 | |
