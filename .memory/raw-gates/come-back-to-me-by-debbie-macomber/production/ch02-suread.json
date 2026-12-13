@@ -1,0 +1,55 @@
+{
+ "book": "come-back-to-me-by-debbie-macomber",
+ "chapter": "ch02",
+ "text": "notes/books/novels/come-back-to-me-by-debbie-macomber/text/ch02_chapter_two.txt",
+ "facts": [
+  {
+   "fact": "Steffie 认定 Charles 怀恨在心、不肯饶人，并想起三年前他笑她那天。",
+   "anchor": "Charles was both vindictive and unforgiving",
+   "start": 520,
+   "end": 563
+  },
+  {
+   "fact": "回忆交代：母亲去世数月后 Steffie 在波特兰大学上学，每天通勤五十英里，只为多见 Charles。",
+   "anchor": "She’d been attending the University of Portland, making the fifty-mile commute",
+   "start": 1147,
+   "end": 1225
+  },
+  {
+   "fact": "三年在意大利疗伤却像不存在，她在他面前依然脆弱。",
+   "anchor": "The time she’d spent away from home, the time she’d given herself to heal, might never have existed",
+   "start": 864,
+   "end": 963
+  },
+  {
+   "fact": "家里马厩六个马位空了四个，只剩 Fury 与 Princess 两匹马。",
+   "anchor": "The stable held six stalls, four of them empty",
+   "start": 3298,
+   "end": 3344
+  },
+  {
+   "fact": "Steffie 在悬崖上读完文章才知父亲被正面引用、果园被树为模范，自己误判了 Charles。",
+   "anchor": "She’d impressed him, all right, by making an even bigger fool of herself",
+   "start": 23226,
+   "end": 23298
+  },
+  {
+   "fact": "Norah 说 Dr. Colby Winston 是传统男人，想要 1950 年代式的妻子，而 Valerie 的归宿是会议室不是厨房。",
+   "anchor": "Norah’s smile was sad and a bit hesitant.",
+   "start": 21576,
+   "end": 21617
+  },
+  {
+   "fact": "父亲预言分配：Norah 六个、Steffie 三个、Valerie 三个，合共十二个孙辈。",
+   "anchor": "Dad claims I’m going to present him with six grandchildren",
+   "start": 24042,
+   "end": 24100
+  },
+  {
+   "fact": "章末 Steffie 不信自己也能有同样的圆满结局。",
+   "anchor": "But for her? She found she couldn’t believe in the same kind of happy ending.",
+   "start": 26129,
+   "end": 26206
+  }
+ ]
+}
