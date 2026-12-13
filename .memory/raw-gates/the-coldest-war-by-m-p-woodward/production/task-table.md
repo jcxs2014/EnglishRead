@@ -46,8 +46,8 @@
 | ch34_chapter_32.txt | ch34 gorshkov lng convoy.md | Chapter 32 | ✅ rc=0（8块） | 1bc1ae156 |
 | ch35_chapter_33.txt | ch35 svalbard landing link16.md | Chapter 33 | ✅ rc=0（8块） | 1418e59a6 |
 | ch36_chapter_34.txt | ch36 st albans wardroom.md | Chapter 34 | ✅ rc=0（8块） | 5585b479b |
-| ch37_chapter_35.txt | ch37 *.md | Chapter 35 | 进行中 | |
-| ch38_chapter_36.txt | ch38 *.md | Chapter 36 | 未开工 | |
+| ch37_chapter_35.txt | ch37 tonopah ghosthawk volunteer.md | Chapter 35 | ✅ rc=0（8块） | dd224b204 |
+| ch38_chapter_36.txt | ch38 *.md | Chapter 36 | 进行中 | |
 | ch39_chapter_37.txt | ch39 *.md | Chapter 37 | 未开工 | |
 | ch40_chapter_38.txt | ch40 *.md | Chapter 38 | 未开工 | |
 | ch41_chapter_39.txt | ch41 *.md | Chapter 39 | 未开工 | |
