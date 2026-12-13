@@ -1,0 +1,55 @@
+{
+ "book": "the-curse-of-feathers-by-kimberly-bea",
+ "chapter": "ch23",
+ "text": "notes/books/novels/the-curse-of-feathers-by-kimberly-bea/text/ch23_23.txt",
+ "facts": [
+  {
+   "fact": "她喉间羽饰曾短暂变成发束，戴荨麻围巾时发生",
+   "anchor": "an amulet of feathers that had briefly become locks of hair",
+   "start": 191,
+   "end": 250
+  },
+  {
+   "fact": "她本可用手套防荨麻疹，却因觉得不对而不肯戴",
+   "anchor": "I might use gloves to prevent the rash when I gathered the nettles",
+   "start": 1460,
+   "end": 1526
+  },
+  {
+   "fact": "次日晚天鹅归来时，金环羽那只衔着梳齿梳，灰羽那只挂着纺锤",
+   "anchor": "the next evening when the swans came home from their daily wanderings",
+   "start": 4531,
+   "end": 4600
+  },
+  {
+   "fact": "Jakob 说白衫不沾污、防水保暖且穿上就脱不下",
+   "anchor": "The ones we wear do not stain or soil. They repel the water and keep us warm as fluffed-up feathers",
+   "start": 6712,
+   "end": 6811
+  },
+  {
+   "fact": "Nuve 在深语中提醒她也必须作出牺牲",
+   "anchor": "But you must sacrifice, too.",
+   "start": 11993,
+   "end": 12021
+  },
+  {
+   "fact": "荨麻衫泛着柔光",
+   "anchor": "A soft glow emanated from the fabric of the half-finished shirt",
+   "start": 15530,
+   "end": 15593
+  },
+  {
+   "fact": "荨麻衫伤了 Jakob，荨麻撕裂缠绕，白衫如蜡黏着灼烧",
+   "anchor": "Jakob was bleeding. Nettles tore and raveled around him",
+   "start": 17386,
+   "end": 17441
+  },
+  {
+   "fact": "荨麻纤维烧成灰，Jakob 只剩白衫与脸喉上的疤",
+   "anchor": "The nettle fiber shriveled into dust.",
+   "start": 18086,
+   "end": 18123
+  }
+ ]
+}
