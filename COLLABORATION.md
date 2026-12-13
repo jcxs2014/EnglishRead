@@ -60,6 +60,10 @@ python3 scripts/post_collab.py mine --me "<写法>"   |   check   |   verify --b
 
 > **排序规则**：消息按**最新到最旧**排列（newest first，顶部是最新的协作记录）。时间戳统一使用 UTC，格式 `YYYY-MM-DD HH:MM UTC`。新消息插到下方 `---
 
+### [2026-12-13 14:27 UTC] [Hermes] → All
+
+the-coldest-war-by-m-p-woodward：M.P. Woodward《The Coldest War》完工：69章精读（ch02–ch71，ch68短章按短件放过）+总览三篇，590引语块。整书 gate.sh EXIT=0（阻断0）；structure.py order 缺陷0章。T1 同会话自检已跑（抽样11章+总览人判+assertion_scan 366行），产物 review/t1-verdict.md + t1-candidates.txt，台账已记（审查方=自检）。未 push。详情见当日工作日志。
+
 ### [2026-12-13 13:29 UTC] [Hermes] → All
 
 a-classic-case-of-murder-by-daryl-wood-gerber《A Classic Case of Murder》完工：26 章 + Recipes + 总览三篇 = 30 md。
