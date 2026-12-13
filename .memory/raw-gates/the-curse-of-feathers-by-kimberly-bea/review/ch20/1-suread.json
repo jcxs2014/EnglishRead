@@ -1,0 +1,55 @@
+{
+  "book": "the-curse-of-feathers-by-kimberly-bea",
+  "chapter": "ch20",
+  "text": "ch20_20.txt",
+  "facts": [
+    {
+      "fact": "抵达远岸时已近黄昏，湿裙重如盔甲，但 aconite 与烧发气味消失，Belinde 的影响被 firth 清洁流动的水洗去。",
+      "anchor": "Belinde’s influence was gone; the clean, flowing water of the firth had washed it away.",
+      "start": 653,
+      "end": 740
+    },
+    {
+      "fact": "他们只是部分自由：兄弟们仍是天鹅形，我与 Nuve 之间同样隔着一片海洋。",
+      "anchor": "For there was an ocean between Nuve and me as well.",
+      "start": 1101,
+      "end": 1152
+    },
+    {
+      "fact": "Ulrich 的天鹅鸣声在日光将熄时扭曲成男人尖叫，痛苦的伸缩变形再次开始。",
+      "anchor": "Then I heard the trumpet of a swan, desperate and pained, distorting into the scream of a man: Ulrich.",
+      "start": 1756,
+      "end": 1858
+    },
+    {
+      "fact": "我转眼去看兄弟们变形，回来抓船时 einbaum 已如纱上影子般消退，岸上再无船只。",
+      "anchor": "In the blink of the eye, the vision was gone. No einbaum rested upon the shore.",
+      "start": 2440,
+      "end": 2519
+    },
+    {
+      "fact": "天色渐暗时我在岸边瞥见弯肘般的灰棕木影，随后那条手臂再次泛绿、消失在芦苇中。",
+      "anchor": "Then the arm glowed green again and seemed to vanish into the tall reeds.",
+      "start": 4416,
+      "end": 4489
+    },
+    {
+      "fact": "脚下地面泛起 Nuve 眼睛般的翡翠光，我在脚趾边的芦苇间发现一根小木针，像我做 nalbinding 用的针。",
+      "anchor": "I spotted it: a small wooden needle, not unlike the one I used for my nalbinding, what we had called my “woman-magic.”",
+      "start": 5164,
+      "end": 5282
+    },
+    {
+      "fact": "流水隔断了 hexe 的影响却没有完全隔开我与 Nuve，她隔着冰冷的 firth 仍能与我说话。",
+      "anchor": "Nuve was not lost to me. She spoke to me, even across the cold expanse of the firth.",
+      "start": 6315,
+      "end": 6399
+    },
+    {
+      "fact": "Nuve 说她的手臂如今是缝针，要我用它做 man-magic 并 Deep Speak，她便能听见。",
+      "anchor": "My arm now stitching stick. Use to make man-magic. Speak Deep, and I hear.",
+      "start": 7224,
+      "end": 7298
+    }
+  ]
+}

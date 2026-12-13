@@ -1,0 +1,55 @@
+{
+  "book": "the-curse-of-feathers-by-kimberly-bea",
+  "chapter": "ch21",
+  "text": "ch21_21.txt",
+  "facts": [
+    {
+      "fact": "傍晚的海风吹来，穿着沉重湿裙的叙述者被冻得透骨、牙齿打颤。",
+      "anchor": "chilling me to the bone in my heavy, wet gown",
+      "start": 64,
+      "end": 109
+    },
+    {
+      "fact": "两个最小的弟弟Ulrich和Niklaus一左一右搂着叙述者走路，身体的热气使她暖和。",
+      "anchor": "My two youngest brothers flanked me as I walked, Ulrich on my right, Niklaus on my left",
+      "start": 608,
+      "end": 695
+    },
+    {
+      "fact": "高大的Jakob把叙述者从其他兄弟中间抱走，搂进强壮的怀里。",
+      "anchor": "Big, tall Jakob broke me apart from the other boys and swept me into his strong arms.",
+      "start": 1482,
+      "end": 1567
+    },
+    {
+      "fact": "他们找到一间茅草屋顶塌陷、留下一个明显大洞的木屋。",
+      "anchor": "the thatching had collapsed inward, leaving a pronounced hole",
+      "start": 2333,
+      "end": 2394
+    },
+    {
+      "fact": "Ruben竟向叙述者征询意见，如同对待平等的伙伴而非需要他保护的小妹妹。",
+      "anchor": "Ruben asked me. My eldest brother consulted me.",
+      "start": 3906,
+      "end": 3953
+    },
+    {
+      "fact": "项链上的羽毛变成了一绺金色的头发，叙述者确认那是Niklaus的头发。",
+      "anchor": "It was no feather. It had become a golden curl of hair.",
+      "start": 5969,
+      "end": 6024
+    },
+    {
+      "fact": "叙述者脖子上挂着六绺头发——羽毛在她戴上母亲围巾做的兜帽之后变回了头发。",
+      "anchor": "Hanging now around my throat were six locks of hair",
+      "start": 6582,
+      "end": 6633
+    },
+    {
+      "fact": "到第二天早晨，叙述者脖子上那串头发又变回了羽毛。",
+      "anchor": "By morning, the locks of hair strung round my neck had turned into feathers once again.",
+      "start": 9986,
+      "end": 10073
+    }
+  ]
+}
