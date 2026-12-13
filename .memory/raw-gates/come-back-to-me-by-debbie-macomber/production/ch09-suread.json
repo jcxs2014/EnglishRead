@@ -1,0 +1,67 @@
+{
+ "book": "come-back-to-me-by-debbie-macomber",
+ "chapter": "ch09",
+ "text": "notes/books/novels/come-back-to-me-by-debbie-macomber/text/ch09_chapter_nine.txt",
+ "facts": [
+  {
+   "fact": "Steffie 逼问父亲对 Charles 说了什么：父亲承认下午谈过她、直问 Charles 意图，还说她一直在盼求婚。",
+   "anchor": "You breached a trust!",
+   "start": 2015,
+   "end": 2036
+  },
+  {
+   "fact": "父亲辩解自己从未真正承诺不谈，只是考虑过；他没有告诉 Charles 母亲的谈话与三个孩子。",
+   "anchor": "I took it under consideration, but not once did I actually say I wouldn’t discuss this with Charles.",
+   "start": 3746,
+   "end": 3846
+  },
+  {
+   "fact": "父亲告诉 Charles：她在等你求婚，我也在等你求婚——比说梦更糟。",
+   "anchor": "I told him you were anticipating a proposal of marriage, and for that matter so was I.",
+   "start": 5073,
+   "end": 5159
+  },
+  {
+   "fact": "Charles 在客厅当面指控：停车在报社盯看、扭脚、送晚餐都是 Steffie 设计的游戏。",
+   "anchor": "You’ve been spying on me for weeks, haven’t you?",
+   "start": 9180,
+   "end": 9228
+  },
+  {
+   "fact": "Steffie 反讽升级：谎称自己要等他求婚后大笑拒绝他，以报复他当年的嘲笑，结果他信了。",
+   "anchor": "Once I got you to the point of proposing—” she paused dramatically “—I was going to laugh and reject you.",
+   "start": 11552,
+   "end": 11657
+  },
+  {
+   "fact": "摔门离开后她在车里抖着插不上钥匙，才意识到用谎言激他是错的——但更难过的是他居然全信了。",
+   "anchor": "she knew—had known all along—that it was a mistake to goad him with all those ridiculous lies.",
+   "start": 13241,
+   "end": 13335
+  },
+  {
+   "fact": "与 Charles 大吵当晚她告诉 Norah：周一去 Portland 看博士申请、找公寓，违背了对父亲两周的承诺。",
+   "anchor": "I’m going to Portland to see about my application at the university and to find an apartment.",
+   "start": 16399,
+   "end": 16492
+  },
+  {
+   "fact": "次日清晨父亲问 Charles 下午几点来骑马，她说他大概不会来了，两人的事似乎已结束。",
+   "anchor": "I thought the two of you were going horseback riding this afternoon.",
+   "start": 17936,
+   "end": 18004
+  },
+  {
+   "fact": "次日 Charles 来到家里等她，又在厨房说自己整夜没睡、反复想父亲与她的话，得出一个结论。",
+   "anchor": "I couldn’t sleep last night.",
+   "start": 22574,
+   "end": 22602
+  },
+  {
+   "fact": "章末 Charles 说：既然父亲急着嫁女儿、她也显得急迫，他愿意把她从父亲手里接走。",
+   "anchor": "I’m willing to take you off his hands.",
+   "start": 23371,
+   "end": 23409
+  }
+ ]
+}
