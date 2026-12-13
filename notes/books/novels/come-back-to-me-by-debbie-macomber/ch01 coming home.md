@@ -47,7 +47,7 @@ modified: "2026-12-13"
 
 **中文理解**：她迟早会被迫与 Charles 客套寒暄，于是打定主意装作不记得他是谁，把他当成只是泛泛之交的人，而不是那个伤了她心的人。
 **关键词**：pretend she had trouble remembering / casual acquaintance / broken her heart
-**为什么这样写**：pretend 一词拆穿整段计划：不是真忘了，是演给对方看的。casual acquaintance 与 broken her heart 并排放，量级差就是她要维持的体面——越是心碎的人，越要把对方说得无关紧要。句子以「as though」开头，把「装作」写成整场重逢的预演脚本。
+**为什么这样写**：pretend 一词拆穿整段计划：不是真忘了，是演给对方看的。casual acquaintance 与 broken her heart 并排放，量级差就是她要维持的体面——越是心碎的人，越要把对方说得无关紧要。后半句用「as though」把「装作」写成整场重逢的预演脚本。
 **读者视角提示**：读者已经知道这场装不记得的戏演不了多久：本章后半她确实一步冲进报社去质问。装出来的体面与真实的怒气之间的落差，就是本章要看的戏。
 
 > **原句 6:** "“I am, too,” Valerie said with an uncharacteristic display of emotion, wiping the tears from her cheeks. Normally Valerie was a model of restraint. Seeing her this shaken revealed, more plainly than anything she could’ve said, how desperately ill their father was."
