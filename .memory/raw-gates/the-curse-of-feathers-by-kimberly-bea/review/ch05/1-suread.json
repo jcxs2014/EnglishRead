@@ -1,0 +1,55 @@
+{
+  "book": "the-curse-of-feathers-by-kimberly-bea",
+  "chapter": "ch05",
+  "text": "ch05_5.txt",
+  "facts": [
+    {
+      "fact": "家人正在收拾行李，准备搬往远古的瓦尔德格拉夫城堡；他曾照看森林、守护国王的鹿。",
+      "anchor": "for transport to the ancient castle of the Waldgraf, he who once tended the forest and guarded the king’s deer.",
+      "start": 278,
+      "end": 389
+    },
+    {
+      "fact": "玩偶 Margarethe 的礼服虽精美，却已是十年前的款式。",
+      "anchor": "Margarethe’s face was flat, embroidered taffeta, the gown fine but ten years out of date.",
+      "start": 873,
+      "end": 962
+    },
+    {
+      "fact": "Elisa 年纪不够、也不是男孩，不能像 Ruben 和 Jakob 那样随父亲去打猎。",
+      "anchor": "I was not old enough or boy enough to go hunting with my father, like Ruben and Jakob did.",
+      "start": 5626,
+      "end": 5716
+    },
+    {
+      "fact": "白蜡树女 Nuve 出现在 Elisa 面前，身高与 Elisa 相当或略高；白蜡树本身很高。",
+      "anchor": "Now she stood before me, my height or a little taller, which was not surprising, for the ash is a very tall tree.",
+      "start": 3496,
+      "end": 3609
+    },
+    {
+      "fact": "巨大的白蜡树已被剥去枝条、树皮满是病斑，树干有一道大到可供爬过的裂口。",
+      "anchor": "Her limbs had been stripped, her bark was pockmarked and diseased, and an enormous cleft severed her trunk, large enough for me to crawl through, had I so desired.",
+      "start": 10620,
+      "end": 10783
+    },
+    {
+      "fact": "Elisa 摸过裂口后判断，那是刀刃的杰作，不是闪电或疾病所致。",
+      "anchor": "I noted how sharp it was, how perfect, the work of a blade, not lightning or disease.",
+      "start": 11375,
+      "end": 11460
+    },
+    {
+      "fact": "围着火焰的三个身影先后投入一只缀珠拖鞋、一绺亚麻色长发和一只像是小猫的死去生物。",
+      "anchor": "One figure tossed in a slipper, with beads twinkling in the dim firelight. Another dropped in a long braid of flaxen hair. The third threw in what appeared to be a dead creature, small, a kitten perhaps.",
+      "start": 13446,
+      "end": 13649
+    },
+    {
+      "fact": "Nuve 凭空取出一团奇怪的绳球送给 Elisa。",
+      "anchor": "From out of nowhere, she procured a strange ball of twine.",
+      "start": 16995,
+      "end": 17053
+    }
+  ]
+}

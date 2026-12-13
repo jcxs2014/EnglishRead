@@ -1,0 +1,55 @@
+{
+  "book": "the-curse-of-feathers-by-kimberly-bea",
+  "chapter": "ch06",
+  "text": "ch06_6.txt",
+  "facts": [
+    {
+      "fact": "一家逃到 Waldgraf 的破旧城堡，那里已逾两百年无人居住。",
+      "anchor": "no one had lived in over two hundred years",
+      "start": 172,
+      "end": 214
+    },
+    {
+      "fact": "留下的骨干仆役只用既不懂 Plattdeutsch 也不懂 Danish 的人，且父亲给他们的信息少之又少。",
+      "anchor": "the skeleton staff consisting only of those who spoke neither Plattdeutsch nor Danish, and who had been given as little information about us as Father could possibly give",
+      "start": 250,
+      "end": 420
+    },
+    {
+      "fact": "叙述者的女家庭教师离别时痛哭，叙述者却从未学过她的名字。",
+      "anchor": "I had never even learned her name.",
+      "start": 1153,
+      "end": 1187
+    },
+    {
+      "fact": "只有叙述者见过继母 Belinde 在灰树林前跳舞，围着母亲的深红围巾缠在她白皙的喉咙上。",
+      "anchor": "I alone had seen her dancing before the ash grove, Mother’s crimson scarf wrapped around her white throat.",
+      "start": 1701,
+      "end": 1807
+    },
+    {
+      "fact": "父亲谎称要把叙述者送到生了新生儿的姨妈那里学照料婴儿，尽管她还不到七岁。",
+      "anchor": "not yet seven years old",
+      "start": 2716,
+      "end": 2739
+    },
+    {
+      "fact": "父亲编造了一千个故事，是一千个谎言。",
+      "anchor": "One thousand stories Father told, one thousand lies.",
+      "start": 2843,
+      "end": 2895
+    },
+    {
+      "fact": "叙述者哭母亲，是因为失去母亲还不到一年。",
+      "anchor": "less than a year since we lost her",
+      "start": 6820,
+      "end": 6854
+    },
+    {
+      "fact": "Ruben 走进叙述者的房间，说她已经三天没有离开房间了。",
+      "anchor": "You have not left your room in three days",
+      "start": 7831,
+      "end": 7872
+    }
+  ]
+}

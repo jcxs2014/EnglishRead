@@ -1,0 +1,55 @@
+{
+  "book": "the-curse-of-feathers-by-kimberly-bea",
+  "chapter": "ch04",
+  "text": "ch04_4.txt",
+  "facts": [
+    {
+      "fact": "叙述者坐在长脚沙发上 Niklaus（弟弟）身边，Ruben（哥哥）在壁炉前不耐烦地踱步。",
+      "anchor": "I sat beside Niklaus on the long-footed couch. Ruben paced impatiently before the hearth.",
+      "start": 178,
+      "end": 267
+    },
+    {
+      "fact": "Niklaus 跳起来质问为什么要离开，尽管站直下巴，他仍只有八岁。",
+      "anchor": "though he stood tall and set his chin, he was still only eight years old.",
+      "start": 2543,
+      "end": 2616
+    },
+    {
+      "fact": "父亲 Papa 离家已近半年。",
+      "anchor": "Papa had been gone nearly half a year.",
+      "start": 3351,
+      "end": 3389
+    },
+    {
+      "fact": "父亲在母亲的乡下住了两个月，与母亲的亲族一起哀悼、宴饮、追忆。",
+      "anchor": "I stayed in the country for two months, while your mother’s kin and I mourned together",
+      "start": 3393,
+      "end": 3479
+    },
+    {
+      "fact": "父亲说到 Dithmarschen（母亲的家）通常只需一周马程，天气不好时约两周。",
+      "anchor": "it is a mere week’s ride to Dithmarschen, your mother’s home. Two perhaps, when the weather is poor.",
+      "start": 2997,
+      "end": 3097
+    },
+    {
+      "fact": "父亲在接近仲夏时离开祖父母家，祖父为他们备足了给养。",
+      "anchor": "’Twas approaching midsummer when I left your grandparents’ home. Your grandfather provisioned us well",
+      "start": 3818,
+      "end": 3919
+    },
+    {
+      "fact": "少女要求父亲按她们族人的方式娶她、承诺只爱她一人，她便指给他出林之路。",
+      "anchor": "Marry me, in the ways of our people, promise to love me as you have no other, and I will show you the way out of the woods.",
+      "start": 9267,
+      "end": 9390
+    },
+    {
+      "fact": "父亲以继母指代该少女，低语说她绝不能得知孩子们任何事。",
+      "anchor": "She must never learn about any of you.",
+      "start": 11385,
+      "end": 11423
+    }
+  ]
+}
