@@ -10,9 +10,9 @@ modified: "2026-12-13"
 - **出处**：Sofia Franklyn，*Daddy Issues: A Memoir*（Simon & Schuster，2026），Chapter Twenty-Five
 - **作者**：Sofia Franklyn，播客 *Call Her Daddy* 的共同创办者与主持人之一
 - **章节定位**：Part III 续章；写 Sofia 回到犹他妈妈家的地下室与 Peter 同床却几乎不说话，在录音室与车道上偷偷维系与 Aidan 的电话关系，被 Peter 当场撞见「I love you」，Peter 去南加州参加 ayahuasca 仪式回来后一度添了镇定新面，Instagram 截图与 Reddit 帖子引爆出轨摊牌，她先承诺独处又同意情侣咨询，最终在「break up」三字出口后拒绝复合
-- **字符数**：约 7,795（text/ 提取件，约 1,466 词）
+- **字符数**：7,795（text/ 提取件，1,468 词）
 - **一句话主旨**：犹他地下室里她和 Peter 只剩同床异梦，录音室关门与车道踱步成了她藏 Aidan 的两处掩护，撞见、仪式、截图三连击把 phone relationship 推成公开摊牌，她用坦白、独处承诺和同意咨询拖出缓冲，最后仍只剩一句没说出口的「I want to be with you」
-- **块数取舍**：本章约 1,466 词，按每千词 2–4 块的建议取 6–7 块；全章对话碎片多为独立短段且不足三十词，不跨段缝合，故只取八个完整句群（同床异梦、录音室掩护、电话关系、车道踱步、Peter 的仪式、焦虑循环、说出 break up、头也不回离开），电话对白、Reddit 帖子标题与 therapist 名单等同样要紧的段落因句数或字数不足三十词未入选，相关事实在概览与论证结构中交代
+- **块数取舍**：本章 1,468 词，按每千词 2–4 块的建议取 6–7 块；全章对话碎片多为独立短段且不足三十词，不跨段缝合，故只取八个完整句群（同床异梦、录音室掩护、电话关系、车道踱步、Peter 的仪式、焦虑循环、说出 break up、头也不回离开），电话对白、Reddit 帖子标题与 therapist 名单等同样要紧的段落因句数或字数不足三十词未入选，相关事实在概览与论证结构中交代
 
 ## 论证结构
 
@@ -25,7 +25,7 @@ modified: "2026-12-13"
 | Aidan 的电话关系让她分心于与 Peter 的 dead end，她在车道大圈踱步盼走动避开偷听 | 案例（自述与场景） | 第三者关系被写成转移注意的工具，用身体移动对抗被听见 |
 | Peter 赴南加州参加 ayahuasca 仪式，按 Liam 建议，听过 Chris Rock 笑七小时后回来步态与神情都有新 composure 并落泪讲述纳粹德国幻象 | 案例（转述与目击） | 对手的改变来得比她先，仪式叙述点燃她的退意 |
 | 她自述越焦虑越 reckless，越危险越盼事情自己 explode，以失序换短暂控制与欣快风险 | 案例（自我供述） | 失控被追认为策略，而非意外，循环是她最熟的路 |
-| 长岛过夜、喝多补偿焦虑、Instagram 自拍向 Aidan 证明，Peter 凭 Reddit 截图得知出轨后她坦白承认数月婚外情 | 案例（社交媒体转述） | 隐瞒靠截图当场击穿，坦白是被抓获后的选择 |
+| 长岛过夜、喝多补偿焦虑、Instagram 自拍向 Aidan 证明，Peter 凭 Reddit 截图得知出轨后她坦白承认数月关系 | 案例（社交媒体转述） | 隐瞒靠截图当场击穿，坦白是被抓获后的选择 |
 | 挂断后承诺 leave him alone、两天不理 Aidan，又接 Peter 给的四位 therapist 名单并口头同意情侣咨询 | 案例（通信记录转述） | 分手第一轮以承诺与咨询名单收场，缓冲靠书面安排维持 |
 | 见面说出 break up 后 Peter 崩溃痛哭，她只重复 love and care 却不说 I want to be with you，数小时后他走出门头也不回 | 案例（收束自述） | 真正的分手点不在坦白日，而在她拒绝说愿留下的那句 |
 
@@ -40,7 +40,7 @@ modified: "2026-12-13"
 
 > **原句 1:** "Back in Utah, I feel bad getting in bed with Peter and avoid having sex with him, which isn’t hard. We barely speak. We’re just trying to stay afloat, separately."
 
-**中文理解**：回到犹他，她因与 Peter 同床而感到内疚，回避与他发生性关系，这并不难，因为两人几乎不说话。她们只是在各自地努力求生，彼此分开地撑着。
+**中文理解**：回到犹他，她因与 Peter 同床而感到内疚，回避与他发生性关系，这并不难，因为两人几乎不说话。两人只是在各自地努力求生，彼此分开地撑着。
 
 **关键词**：Back in Utah / avoid having sex / barely speak / stay afloat / separately
 
@@ -48,7 +48,7 @@ modified: "2026-12-13"
 
 **句子结构**：首句 Back in Utah, I feel bad getting in bed with Peter and avoid having sex with him, which isn’t hard 以地点状语开头，主干是 feel bad getting in bed 与 avoid having sex 的并列动词短语，getting 分词给出内疚对象，which 非限制性定语从句收束评价。第二句 We barely speak 主语加状语极短。第三句 We’re just trying to stay afloat, separately 以进行时主干 trying to stay afloat 给出求生动作，separately 副词落在句尾点破分开的诀窍。
 
-**表达方式**：stay afloat 是浮住词，婚姻被写成沉船边缘的求生；separately 是分开地词，同床被写成各划各船的姿势；barely speak 是几乎不说话词，沉默被写成对话的直接停火。
+**表达方式**：stay afloat 是浮住词，这段关系被写成沉船边缘的求生；separately 是分开地词，同床被写成各划各船的姿势；barely speak 是几乎不说话词，沉默被写成对话的直接停火。
 
 > **原句 2:** "I know when I close the door behind me in the studio, I’m safe from everyone. It’s not actually soundproof, despite the foam panels I’ve had drilled into the walls to help with audio, but still, privacy is respected here. I could be recording, after all."
 
@@ -58,7 +58,7 @@ modified: "2026-12-13"
 
 **为什么这样写**：close the door behind me 的关门动作被写成安全开关，safe from everyone 把录音室写成与世隔绝的保险箱。紧接着的 It’s not actually soundproof 立刻拆穿保险箱，foam panels 的存在只是为了录音效果，隐私靠的不是材质而是大家默认她在工作。could be recording 的借口句压在段尾，把偷懒读短信写成自带正当理由的职业掩护。
 
-**句子结构**：首句 I know when I close the door behind me in the studio, I’m safe from everyone 以 know 从句作主语，when 时间从句交代关门时机，close the door behind me 的 behind 短语给出关门的完整动作，主句 I’m safe from everyone 以系表收束。第二句 It’s not actually soundproof 主干否定判断，despite the foam panels 让步短语前置被拆成事实，I’ve had drilled 的使役结构交代钉板动作，but still 转折后 privacy is respected here 以被动收束。第三句 I could be recording, after all 以情态加正在进行时给出借口，after all 插入语压定语气。
+**句子结构**：首句 I know when I close the door behind me in the studio, I’m safe from everyone 以 know 从句作宾语，when 时间从句交代关门时机，close the door behind me 的 behind 短语给出关门的完整动作，主句 I’m safe from everyone 以系表收束。第二句 It’s not actually soundproof 主干否定判断，despite the foam panels 让步短语前置被拆成事实，I’ve had drilled 的使役结构交代钉板动作，but still 转折后 privacy is respected here 以被动收束。第三句 I could be recording, after all 以情态加正在进行时给出借口，after all 插入语压定语气。
 
 **表达方式**：soundproof 是隔音词，安全感被写成材质的承诺又被当场拆穿；foam panels 是泡沫板词，墙面被写成职业的伪装层；safe from everyone 是对所有人都安全词，关门被写成与全世界断联的开关。
 
@@ -72,7 +72,7 @@ modified: "2026-12-13"
 
 **句子结构**：首句 Entertaining whatever this phone relationship is with Aidan helps distract me from the dead end of me and Peter 以动名词短语作主语，whatever 从句作宾语给出未定关系，helps distract me 是谓语加宾语，from the dead end of me and Peter 给出分心对象。第二句 When Aidan calls me, I keep him on the phone while I slip my UGGs on and step outside 时间从句前置，主句 keep him on the phone 给出留线动作，while 同步动作后接 slip 穿鞋与 step outside 出门并列。
 
-**表达方式**：phone relationship 是电话关系词，亲密被写成只存在于通话里的状态；dead end 是死胡同词，婚姻被写成没有出口的路；distract 是分心词，出轨被写成注意力管理而非欲望。
+**表达方式**：phone relationship 是电话关系词，亲密被写成只存在于通话里的状态；dead end 是死胡同词，这段关系被写成没有出口的路；distract 是分心词，出轨被写成注意力管理而非欲望。
 
 > **原句 4:** "I walk up and down the driveway, in large loops, on the phone with Aidan. Maybe if I stay in motion, no one will be able to hear what I’m saying for long enough to have any idea what’s going on."
 
@@ -94,13 +94,13 @@ modified: "2026-12-13"
 
 **为什么这样写**：remote 一词先把地点写成世外桃源，ayahuasca ceremony 把仪式名词化为异国疗程。Liam 的身份是 longtime industry friend，出身背书让邀请显得可靠。Chris Rock 与 seven hours straight 是名人轶事，笑七小时的夸张细节把仪式的猛烈程度写成可转述的战绩，对手的改变因此有了先行者的证据。
 
-**句子结构**：首句 Peter tells me he’s going to a remote location in Southern California for an ayahuasca ceremony 以 tells 宾语从句完整，going to 地点状语加 for 目的收束。第二句 He’s following the advice of Liam 进行时主干，逗号后的同位语 a longtime industry friend 给 Liam 定性。第三句 Peter tells me that the last time Liam did it, he took Chris Rock, who laughed for seven hours straight 以 that 从句嵌套上次时间，he took Chris Rock 为宾语，who 非限制定语从句以 laughs 七小时的时长收束轶事。
+**句子结构**：首句 Peter tells me he’s going to a remote location in Southern California for an ayahuasca ceremony 以 tells 宾语从句完整，going to 地点状语加 for 目的收束。第二句 He’s following the advice of Liam 进行时主干，逗号后的同位语 a longtime industry friend 给 Liam 定性。第三句 Peter tells me that the last time Liam did it, he took Chris Rock, who laughed for seven hours straight 以 that 从句嵌套上次时间，he took Chris Rock 为宾语，who 非限制定语从句以 laughed 七小时的时长收束轶事。
 
 **表达方式**：remote location 是偏远地点词，疗愈被写成要离人烟的旅程；longtime industry friend 是老行业朋友词，介绍人被写成圈内可信的引荐；seven hours straight 是连着七小时词，笑被写成马拉松式的失控证明。
 
 > **原句 6:** "Chronic anxiety follows me everywhere while I try to keep Aidan a secret from Peter. The more anxiety I feel, the more reckless I behave. The more dangerous my behavior, the more likely everything will explode on its own. Then I never have to face Peter myself."
 
-**中文理解**：慢性焦虑处处跟着她，而她正努力对 Peter 保守与 Aidan 的秘密。她越焦虑，行为就越reckless。她行为越危险，一切就越可能自己爆炸。那她就永远不必亲自去面对 Peter。
+**中文理解**：慢性焦虑处处跟着她，而她正努力对 Peter 保守与 Aidan 的秘密。她越焦虑，行为就越发鲁莽。她行为越危险，一切就越可能自己爆炸。那她就永远不必亲自去面对 Peter。
 
 **关键词**：Chronic anxiety / follows me everywhere / keep Aidan a secret / the more reckless I behave / explode on its own / face Peter
 
@@ -124,7 +124,7 @@ modified: "2026-12-13"
 
 > **原句 8:** "He’s inconsolable now, going between the couch and the door in hysterics. I just wait, watching him go through the motions, unable to truly leave, until, hours later, he manages to walk out the door without looking back."
 
-**中文理解**：他现在无法被安慰，在沙发和门口之间歇斯底里地来回走。她只是等着，看着他做出那些动作，自己也无法真正离开，直到几小时后，他终于设法 walk 出门，头也不回。
+**中文理解**：他现在无法被安慰，在沙发和门口之间歇斯底里地来回走。她只是等着，看着他做出那些动作，自己也无法真正离开，直到几小时后，他终于设法走出门，头也不回。
 
 **关键词**：inconsolable now / couch and the door / in hysterics / go through the motions / unable to truly leave / without looking back
 
@@ -166,7 +166,7 @@ modified: "2026-12-13"
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
 | recording | 录音、录制 | I could be recording, after all. |
-| immediate | 立即的、即时的 | I can count on an immediate text back. |
+| immediate | 立即的、即时的 | No matter the time of day or night, I can count on an immediate text back, which makes the twelve-hour studio days less excruciating. |
 | daunting | 令人却步的、艰巨的 | Even when Peter and I have the energy to connect, it’s too daunting. |
 | distract | 分心、转移注意 | Entertaining whatever this phone relationship is with Aidan helps distract me from the dead end of me and Peter. |
 | concrete | 混凝土（地面） | After an hour I get tired of pacing on concrete and take the call to the basement. |
@@ -206,4 +206,3 @@ modified: "2026-12-13"
 ## 一句话总结
 
 回犹他后 Sofia 与 Peter 同床异梦、几乎不再说话，她靠录音室关门与车道大圈踱步藏起与 Aidan 的 phone relationship，却被 Peter 推门撞见「I love you」并编出 gay podcast 嘉宾的谎话；Peter 去南加州参加 ayahuasca 仪式回来添了新 composure 和纳粹德国幻象的落泪讲述，她却在自承的 anxiety-reckless-explode 循环里越陷越深，长岛自拍被 Reddit 截图当场击穿后坦白数月出轨，先承诺独处、再接四位 therapist 名单同意情侣咨询，最终在见面说出「break up」时只重复爱与在乎、拒绝说想留下，Peter 崩溃数小时后头也不回走出门。
-

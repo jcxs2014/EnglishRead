@@ -1,0 +1,56 @@
+{
+ "chapter": "ch26",
+ "source": "notes/books/non-fiction/daddy-issues-by-sofia-franklyn/text/ch26_chapter_twenty_five.txt",
+ "method": "R1 只读 text/ 素读（两版子代理稿合并定版：以 suread-25-27b 版锚点/顺序为底，纳入旧版经原文核对的细节，主会话程序化复核 anchor 区间）",
+ "facts": [
+  {
+   "fact": "在母亲家的地下室，Sofia多数夜晚到2:00或3:00才上床，Peter已睡了数小时；回到犹他后两人基本不说话。",
+   "anchor": "Most nights, by the time I come to bed (still in the basement of my mom’s house) it’s 2:00 or 3:00 a.m., and Peter’s been asleep for hours.",
+   "start": 188,
+   "end": 327
+  },
+  {
+   "fact": "Sofia对电话里的Aidan说“Baby, I love you!”后，Peter推开门站在录音室门口，重复这句话质问她刚才在跟谁说话。",
+   "anchor": "Baby, I love you!",
+   "start": 1702,
+   "end": 1719
+  },
+  {
+   "fact": "两周后，Sofia在未实地看房的情况下签下了位于Two Bridges的新公寓租约。",
+   "anchor": "I sign the lease on a new apartment in Two Bridges two weeks later, sight unseen.",
+   "start": 2869,
+   "end": 2950
+  },
+  {
+   "fact": "Peter按老朋友Liam的建议去南加州参加阿亚瓦斯卡仪式，三天后返回，Sofia和她妈妈在前厅等他回来。",
+   "anchor": "Peter tells me he’s going to a remote location in Southern California for an ayahuasca ceremony.",
+   "start": 2954,
+   "end": 3050
+  },
+  {
+   "fact": "为了向Aidan证明自己，Sofia打开Instagram，拍下自己坐在Aidan腿上的照片发出去。",
+   "anchor": "I open Instagram and snap a pic of me sitting on Aidan’s lap.",
+   "start": 5104,
+   "end": 5165
+  },
+  {
+   "fact": "三天后，Peter给Sofia发短信称他知道她出轨了，并附上标题为“Suitman and Sofia broke up? Is this her new man?”的Reddit帖子和她与Aidan的Instagram截图。",
+   "anchor": "I get a text from Peter three days later.",
+   "start": 5236,
+   "end": 5277
+  },
+  {
+   "fact": "Peter在电话中追问时，Sofia承认她只出轨了一个人、确实与他睡过，已持续几个月。",
+   "anchor": "How many guys have you cheated on me with? Just the one. Did you sleep with him? Yes. How long has it been going on? A couple months.",
+   "start": 5543,
+   "end": 5676
+  },
+  {
+   "fact": "两天后，Peter给Sofia发来四名治疗师的联系方式，称是他朋友推荐的、看起来都很好的人。",
+   "anchor": "Two days later, Peter texts me the contact information of four therapists, saying that his friend recommended them and they all seem very good.",
+   "start": 6161,
+   "end": 6304
+  }
+ ],
+ "check": "anchor[start:end]==anchor 逐条通过"
+}

@@ -1,0 +1,30 @@
+# ch26 R3 对账
+
+素读 8 条复验全命中（anchor[start:end]==anchor，见 1-suread.json check 行）。逐条对 md：
+
+- S1 多数夜晚到 2:00/3:00 才上床、Peter 已睡数小时、两人基本不说话（text/ch26_chapter_twenty_five.txt:11 "Most nights, by the time I come to bed (still in the basement of my mom’s house) it’s 2:00 or 3:00 a.m., and Peter’s been asleep for hours."；同行 "We barely speak."）→ 原句1 + 论证结构引入行。一致（时间与「已睡数小时」原文同句，md 块外转述正确）。
+- S2 对 Aidan 说 "Baby, I love you!" 后 Peter 推门质问（:53 "“Baby, I love you!” I say."；:56 "Before I can hang up, the door swings open."；:59 "Peter’s standing in the doorway."；:62 "“‘Baby, I love you’??” he repeats back to me."）→ 论证脉络撞见危机行。一致（说话人：I say 对 Aidan、he repeats 指 Peter，md「被 Peter 推门撞见」归属正确）。
+- S3 两周后未看房签 Two Bridges 租约（:123 "I sign the lease on a new apartment in Two Bridges two weeks later, sight unseen."）→ 论证脉络加速撤离行。一致（施事 I sign、地点 Two Bridges、时间 two weeks later 三项齐）。
+- S4 Peter 按 Liam 建议赴南加州仪式、三天后返回、前厅等候（:127 "Peter tells me he’s going to a remote location in Southern California for an ayahuasca ceremony."；:130 "He returns three days later. My mom and I wait in the front room to receive him"）→ 原句5 + 证据表仪式行。一致（he 对应 Peter、Liam 为 longtime industry friend，md 同向）。
+- S5 为证明自己拍坐在 Aidan 腿上照片（:179 "I open Instagram and snap a pic of me sitting on Aidan’s lap."）→ 证据表长岛行。一致（snap 施事 I、lap 所属 Aidan’s，md「向 Aidan 证明」正确）。
+- S6 三天后 Peter 短信称知出轨、附 Reddit 帖与 Instagram 截图（:188 "I get a text from Peter three days later."；:191 "I know you’ve been cheating on me, with a Reddit link."；:194 "“Suitman and Sofia broke up? Is this her new man?” with a screenshot of my Instagram story with Aidan."）→ 证据表长岛行。一致（发信人 Peter、帖题逐字、截图对象 my Instagram story with Aidan，md 无置换）。
+- S7 电话追问下承认只一个、已睡过、几月（:200 "How many guys have you cheated on me with? Just the one. Did you sleep with him? Yes. How long has it been going on? A couple months."）→ 证据表长岛行「坦白承认数月」+ 可质疑处3。一致（问方 Peter、答方 Sofia，md 方向正确；「数月」对应 a couple months，非编造月数）。
+- S8 两天后发四位治疗师联系方式、朋友推荐（:212 "Two days later, Peter texts me the contact information of four therapists, saying that his friend recommended them and they all seem very good."）→ 证据表缓冲行。一致（Peter texts、four therapists、his friend recommended 三项齐；后文 :218 查明名单用途为 couples counseling，md「情侣咨询」对应原文，非把个人治疗写成情侣治疗）。
+
+- 漏：无阻断。块外保留均已账面化：电话对白链（:38-53 "Hold on one second"… "Do you love me?"）、撞见谎话链（:80 "This random guy I’m trying to get on the podcast."；:89 "Yes, he’s a weirdo, but I’m pretty sure he’s gay."；:95 "if I have to flirt to do it, so be it"）、拥抱触感（:116 "feels brand new"）、due-not-face 句（:157 "How the fuck am I going to go through with this?"）、仪式目击（:136 "You’re even walking different, Peter!"；:148 "he turned into a flower"；:151 纳粹德国幻象）、长岛细节（:164 "palatial mansion … private dock and boat"；:170 "begging me to leave Peter to be with him"）、坦白收尾（:203 装袋、:206 "cry myself to sleep"）、承诺与名单（:209、:212）、咨询澄清（:215 Trudy、:218 "we actually didn’t break up"、:221 "he’s excited to see me when he’s back in town"）、缓冲细节（:224 "frozen on my couch"、:227 "Checking in once or twice a day."）、亲吻被拒（:233 身体放软、:236 "leans in to kiss me"、:239 "I jump away from him"）均在概览/论证结构/论证脉络转述，未逐句切块（概览块数取舍已明示对话碎片未入选）。承接语「上一章回纽约狂欢的确认存在」（md 核心论点开头）回 ch25 尾段核得原文支撑（狂欢第三夜接吻收尾），非本章凭空情节，不构成漏/编。
+- 编：查出阻断 1 处（身份外推）：证据表长岛行「数月婚外情」与原句1/原句3 表达方式两处「婚姻」把关系写成已婚。本章 text 全文无 marri 词形（取证见 4-verdict），仅有 "cheating on me"（:191）、"full-blown affair"（:227）、"ve been … for months"（:227）等恋爱出轨表述；「婚外」是原文没有的身份断言，属编。已改：婚外情→数月关系、婚姻→两人关系／这段关系（见下修正 2）。余「上一章回纽约狂欢」系跨章承接（ch25 尾段原文在案），「Part III 续章」（概览章节定位）与 ch25/ch27 同书用法一致、本章 text 无 Part 扉页可核，记提示级未决不改，不得删承接。余时序（同床→录音室→短信→电话→车道→撞见→签约→仪式→长岛自拍→截图摊牌→承诺名单→口头同意→见面分手）与原文叙述序同向（签约 :123 在仪式 :127 之前，md 脉络同序，不倒置因果）。
+- 错：无施事反转类阻断。逐项回原文——feel bad getting in bed 主语 I、宾语 Peter（:11，md 块1 正确）；close the door 主语 I、safe from everyone 主语 I（:14，md 块2 正确）；Entertaining … helps distract me 施事动名词短语、受事 me（:29，md 块3 正确）；stay in motion 主语 I（:32，md 块4 正确）；tells me 宾语从句主语 Peter（:127，md 块5 正确，但句子结构 L97「以 laughs 七小时」时态误写，见修正 3 提示级）；follows me 主语 Chronic anxiety、受事 me（:161，md 块6 正确）；bursts into tears 主语 he=Peter（:230 引语块7，md 正确）；inconsolable 主语 He’s=Peter、unable to truly leave 主语 I（:242，md 块8 正确）。坦白问答方向（Peter 问、Sofia 答）、snap 归属（Sofia 拍）、texts 归属（Peter 发 four therapists）三项归属均与原文 by/to/from 方向一致，无反转。另查出措辞级错误（见下修正 1、3–8），均已就地改，不构成归属反转。
+
+修正（就地已改，均为原文有据）：
+1. 概览字符数与块数取舍：原「约 7,795（text/ 提取件，约 1,466 词）」及「约 1,466 词」→现「7,795（text/ 提取件，1,468 词）」与「1,468 词」（真值 len=7,795、split=1,468，python 实测；原 1,466 为剔除页首标记 c1VM 与章题 TWENTY-FIVE 后的正文词数，与全书概览 split 口径不一致）；提示级，已修。
+2. 身份外推：证据表「数月婚外情」→「数月关系」；原句1表达方式「婚姻被写成沉船」→「这段关系被写成沉船」；原句3表达方式「婚姻被写成没有出口的路」→「这段关系被写成没有出口的路」（text 无 marriage/wife/husband 词形，仅 cheating/affair 表述）；阻断级，已修。
+3. 原句5句子结构时态：原「以 laughs 七小时的时长收束」→现「以 laughed 七小时的时长收束」（text:127 "who laughed for seven hours straight"，原文过去时 laughed）；提示级，已修。
+4. 原句1中文理解指代：原「她们只是在各自地努力求生」→现「两人只是在各自地努力求生」（原文 :11 "We’re just trying to stay afloat, separately." 主语 We 指 Sofia 与 Peter，非女性复数「她们」；同段证据表已用「两人」，此处统一）；提示级，已修。
+5. 原句2句子结构语法标注误置：原「以 know 从句作主语」→现「以 know 从句作宾语」（text:14 "I know when I close the door…"，know 从句为宾语非主语，主语是 I）；提示级，已修（md 块2 对应不受影响：关门主语仍是 I）。
+6. 原句6中文理解英文残词：原「行为就越reckless」→现「行为就越发鲁莽」（与块6 表达方式 reckless 释义统一）；提示级，已修。
+7. 原句8中文理解英文残词：原「设法 walk 出门」→现「设法走出门」（与原文 :242 "he manages to walk out the door" 对应）；提示级，已修。
+8. 词汇表 immediate 例句截断加句号：原「I can count on an immediate text back.」→现完整原句「No matter the time of day or night, I can count on an immediate text back, which makes the twelve-hour studio days less excruciating.」（text:23，截断版句号为原文没有的标点；改后词汇表 52 条例句逐字命中 52/52）；提示级，已修。
+
+R4：8 块逐块人判——块1 Back in Utah 内疚回避、块2 关门安全与泡沫板拆穿、块3 phone relationship 分心、块4 车道大圈避偷听、块5 Liam 建议与 Chris Rock 七小时、块6 焦虑循环与 explode、块7 break up 出口与缺句、块8 无法安慰与头也不回离开，均「是」在讲这句引语；逐块追问动词主语/受事（feel bad 主语 I／宾语 getting in bed with Peter、close 主语 I、Entertaining 施事／distract 受事 me、stay in motion 主语 I、tells 主语 Peter／took 宾语 Chris Rock、follows 主语 anxiety／受事 me、bursts 主语 he、inconsolable 主语 He’s／unable 主语 I），与原文一致。块6 中文理解原 reckless 残词已修，不影响对应判定。块数 8 在本书 [5,12] 内、子项同众数，篇幅档 3–5 块属对话碎段例外（概览已明示）。
+
+结论：阻断 1（婚外/婚姻身份外推，3 处文字）；提示 6（字数约数与口径 2 处、laughed 时态、她们指代、know 从句标注、reckless 残词、walk 残词）。改后 bash scripts/chapter.sh EXIT=0。
