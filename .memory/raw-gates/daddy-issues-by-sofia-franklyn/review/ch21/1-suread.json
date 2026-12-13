@@ -1,0 +1,44 @@
+{
+ "chapter": "ch21",
+ "source": "notes/books/non-fiction/daddy-issues-by-sofia-franklyn/text/ch21_chapter_twenty.txt",
+ "method": "R1 只读 text/ 素读（子代理产出，主会话程序化复核 anchor 区间）",
+ "facts": [
+  {
+   "fact": "Sofia texted Alex asking whether Alex had been making more money than Sofia.",
+   "anchor": "You’ve been making more money than me?",
+   "start": 20,
+   "end": 58
+  },
+  {
+   "fact": "Alex packed all her possessions and left their New York apartment for Pennsylvania after receiving the citywide text about NYC's COVID-19 State of Emergency.",
+   "anchor": "Alex packed all her shit and left for Pennsylvania after getting the citywide text:",
+   "start": 134,
+   "end": 217
+  },
+  {
+   "fact": "Sofia packed her largest checked bag and prepared to fly back to Utah with Peter.",
+   "anchor": "before my and Peter’s flight back to Utah.",
+   "start": 359,
+   "end": 401
+  },
+  {
+   "fact": "Alex repeatedly asked Sofia on the phone whether Alex does more work than Sofia.",
+   "anchor": "“Do I do more work?” she drones on.",
+   "start": 897,
+   "end": 932
+  },
+  {
+   "fact": "Alex asked Sofia if she could have the word UNWELL.",
+   "anchor": "she asks if she can have it. HAVE WHAT? The word UNWELL??",
+   "start": 1942,
+   "end": 1999
+  },
+  {
+   "fact": "Six days after their phone call, Sofia texted Alex accusing her of lying relentlessly for 14 months about a side deal with Barstool to Sofia, others, and their own attorney.",
+   "anchor": "you’ve lied relentlessly for 14 months about a side deal you did behind my back with Barstool to me and others (including our own attorney)",
+   "start": 2303,
+   "end": 2442
+  }
+ ],
+ "check": "anchor[start:end]==anchor 逐条通过"
+}

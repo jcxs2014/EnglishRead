@@ -1,0 +1,27 @@
+# ch21 判定表
+
+| 断言 | 证据（章:行+逐字） | 结论 | 档位 |
+|---|---|---|---|
+| 开篇短信问收入、Alex 答 Yeah 故作轻松（概览已补，块外） | text/ch21_chapter_twenty.txt:11 "You’ve been making more money than me?"；:26 "Yeah, she replies, trying to make it sound chill." | 原漏记，已补入章节定位 | 阻断已修 |
+| Alex 打包离开去 Pennsylvania、全市紧急短信（块外） | text/ch21_chapter_twenty.txt:14 "Alex packed all her shit and left for Pennsylvania after getting the citywide text:"；:17 "NYC has declared a State of Emergency to address COVID-19." | 一致 | 阻断0 |
+| Sofia 打包最大托运行李箱、备与 Peter 飞 Utah（块外） | text/ch21_chapter_twenty.txt:20 "I’m doing the same, shoving everything I might need in my largest checked bag before my and Peter’s flight back to Utah." | 一致 | 阻断0 |
+| 原句1 Alex 反复追问是否工作更多、侦探逼供、单调重复（块1） | text/ch21_chapter_twenty.txt:32 "She repeatedly asks me if I think she does more work than me in a maniacal voice that sounds unnatural for her/any normal human being on a phone call. When I ask her to clarify, she just keeps repeating the point, like she’s a detective, poking me till she can extract a confession she can use in court. “Do I do more work?” she drones on." | 一致（asks/drones 主语 She=Alex，extract 施事为 Alex 侦探比喻） | 阻断0 |
+| 原句2 承认 Alex 在 Adobe 剪辑、谨慎防断章取义、自问多疑（块2） | text/ch21_chapter_twenty.txt:38 "“You edit in Adobe,” I reply, careful not to say anything that could be used out of context. But what context would she try to use this in? Am I just being paranoid?" | 一致（edit 主语 You=Alex） | 阻断0 |
+| 原句3 社交账号、逐字求助、Genius Bar 自学与脱口秀课反讽（块3） | text/ch21_chapter_twenty.txt:41 "She says something about running the social accounts. I remind her that, like the editing, I asked her verbatim if we could get more help, either from me or someone at Barstool. I would’ve taken a class at the Genius Bar. Maybe then she could take a stand-up comedy class, I think." | 原「她本可以去 Genius Bar」施事误植 Sofia→Alex，已改「自己本可以去」 | 阻断已修 |
+| 原句4 硬拐到在乎与否、像对幼儿解释给想象中的听众（块4） | text/ch21_chapter_twenty.txt:44 "She makes a hard left, saying I don’t care about the show and everything we’ve done. Is there a question here? I tell her I care and try to explain it like she’s a toddler, which I imagine will be helpful to whoever she plans on playing this for." | 一致（makes 主语 She=Alex；重字「一切一切」已删） | 阻断0/提示已修 |
+| 原句5 第无数次重申不担忧、我们即娱乐、UNWELL 能否归她（块5） | text/ch21_chapter_twenty.txt:53 "For the hundredth time I tell her I’m NOT worried because we’re the entertainment and can make new shit popular. As if she’s heard nothing I’ve said, she asks if she can have it. HAVE WHAT? The word UNWELL??" | 一致（宾语 it=UNWELL；「口头禅」无据已删） | 阻断0/提示已修 |
+| 原句6 十四个月说谎、私下交易含律师、历年失友（块6） | text/ch21_chapter_twenty.txt:71 "That you’ve lied relentlessly for 14 months about a side deal you did behind my back with Barstool to me and others (including our own attorney) is exactly the type of behavior that has cost you your best friends, one after the other over the years." | 一致（lied 主语 you=Alex，方向 to me/others/attorney 未反转；缺字已补） | 阻断0/提示已修 |
+| 原句7 防御预判、创造力超全部剪辑工时、价值超五成、技能与幽默对照（块7） | text/ch21_chapter_twenty.txt:74 "You will probably be too defensive to hear this but I’m going to say it anyways. I add more value through my creativity than all your editing hours combined. My value is more than 50%. Your skills are menial. Mine are intangible. Your humor is written by others you betray like your supposed best friend Muji. My humor is my own." | 一致（add 主语 I=Sofia） | 阻断0 |
+| 原句8 计量主张为笑话、才华不安全感归因（块8） | text/ch21_chapter_twenty.txt:77 "To say you do more than me is a fucking joke. And that you are so insecure about your talent that you want to measure yourself in editing hours and social media posts would be laughable if I didn’t find it so pathetic." | 一致（measure 主语 you=Alex） | 阻断0 |
+| 结尾不在乎钱在乎谎言、可能成最后一根钉子（块外） | text/ch21_chapter_twenty.txt:80 "I don’t care about the money. I care about the lying. And that’s where you and I differ."；:83 "Maybe this will be the nail in the coffin for me and Alex. Maybe I’m fine with that." | 一致（六天后短信在 :68 "Six days later, I text her."） | 阻断0 |
+
+取证命令：/usr/bin/grep -n -E "making more money|packed all her|Pennsylvania|checked bag|rehearsed this exact|Do I do more work|must be recording|edit in Adobe|Genius Bar|hard left|hundredth time|can have it|Six days later|14 months|more than 50|nail in the coffin|don.t care about the money|care about the lying" "notes/books/non-fiction/daddy-issues-by-sofia-franklyn/text/ch21_chapter_twenty.txt" → :11/:14/:20/:29/:32/:35/:38/:41/:44/:53/:68/:71/:74/:80/:83 命中，退出码 0；字符真值 python len=3,279 split=613。
+
+逐字：8 块 segment_miss 0（2-machine.json verdict ok）。对应：8/8 块「是」在讲本块引语，动词主语/受事与原文一致（原句3 施事反转已修）。形态：non-fiction 画像合（H1「21. Chapter Twenty」、8 块在本书 [5,12] 内、子项同众数：中文理解/关键词/为什么这样写/句子结构/表达方式；613 词篇幅档建议 2–2 块属对话碎段例外，概览「块数取舍」已明示取 8 个连续长段的理由）。断言：阻断 2 条（原句3 Genius Bar 施事误植；开篇短信+Yeah 漏记）已修；提示 6 项（字数约数 2 处、UNWELL 归属措辞、重字、口头禅无据、缺字、imagined 残词）已修；未决项 1（可质疑处2「幽默借人」本章无节目文本可核，标未核不改）。
+
+## 已核实为正确
+- 「You edit in Adobe」承认 Alex 剪辑劳动（原文 :38 "“You edit in Adobe,” I reply"），md 原句2 主语 You=Alex 正确；不得把施事改成 Sofia 自剪或删去承认语气。
+- 「I would’ve taken a class at the Genius Bar」施事 Sofia 与「Maybe then she could take a stand-up comedy class」施事 Alex 对照（同在 :41），现 md「自己本可以去 Genius Bar／她就能去上脱口秀课」正确；不得改回「她本可以去 Genius Bar」。
+- 「she asks if she can have it」中 it 指 UNWELL（:53 "HAVE WHAT? The word UNWELL??" 紧接拆解），现 md「UNWELL 该归谁」正确；不得改回「归两人所有」共同归属读法。
+- 「My value is more than 50%」主体为 Sofia（:74 "My value is more than 50%."），md 原句7「我的价值超过五成」归属正确；不得误植为 Alex 价值或二人合计。
+- 字数真值：len=3,279、split=613（python 实测）；概览现写 3,279（text/ 提取件，613 词）正确，块数取舍行「本章 613 词」正确。
