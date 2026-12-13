@@ -10,7 +10,7 @@ modified: "2026-12-13"
 - **出处**：Sofia Franklyn，*Daddy Issues: A Memoir*（Simon & Schuster，2026），Chapter Six
 - **作者**：Sofia Franklyn，播客 *Call Her Daddy* 的共同创办者与主持人之一
 - **章节定位**：Part II 开篇，书内标为 Chapter Six；承接 Part I 高中记忆后跳到成年：Sofia 借住姑姑 Fabiana 家、行李寄存对街仓库，并在 Drew 的酒店酒局断片后连夜逃回纽约生活
-- **字符数**：约 9,300（text/ 提取件，约 1716 词）
+- **字符数**：9,090（text/ 提取件，1,714 词）
 - **一句话主旨**：在纽约站稳脚跟被写成一套黑色生存术——姑姑不留行李、仓库当梳妆台、断片后逃单回出租车、闯入摩根士丹利办公室，直到 Ben Parker 的越界纠缠把「This is my chance」兑换成了另一场无路可退的困局
 
 ## 论证结构
@@ -25,7 +25,7 @@ modified: "2026-12-13"
 | 在 Hudson 河边长椅哭过后拦出租车跳车逃单，认出 Spring Street 与深夜 7-Eleven 后跳下车逃跑 | 案例（连续动作） | 没钱没手机时不求助而是逃单，主动权靠身体夺回而非靠规则 |
 | 334 E. 53rd Street 二层 walk-up 月租 $1,875，仅比仓库大一点，却被她骄傲地认定为「It’s all mine」 | 案例（空间对比） | 成就感的标尺是拥有而非体量，墓碑投票的羞辱被一句粗口回敬 |
 | 入职首周在 FA 办公室外看到 Forbes TOP WOMEN WEALTH ADVISORS plaque，「This is the New York I signed up for」 | 案例（场景认领） | 她亲手把办公室符号认领为理想纽约，为后半的纠缠落差埋下刻度 |
-| Ben Parker 从夸头发头发、别头发到下班后刷屏、堵电梯与守洗手间、翻抽屉换名片，最后掀桌尖叫 | 案例（升级链） | 骚扰不是单点事件，而是从赞美物理升级到占领桌面与身体周边的全套控制 |
+| Ben Parker 从夸头发、别头发到下班后刷屏、堵电梯与守洗手间、翻抽屉换名片，最后掀桌尖叫 | 案例（升级链） | 骚扰不是单点事件，而是从赞美物理升级到占领桌面与身体周边的全套控制 |
 | 向两位经理求助被回「take it up with Ben directly」，设边界后他仍索要个人号码并称随时可达是工作一部分 | 案例（制度回应） | 组织把保护责任推回受害者，边界被工作话术合法化绕开 |
 
 **论证脉络**：引入（开篇「This is my chance」落到借住姑姑家，人可留、包必须去对街仓库）→ 降格生存（$300 库位、地下仓库梳妆、靠 Instagram 与 dating apps 的陌生人社交接到 Drew 私信）→ 失控与自救（prosecco 加 coke 后在陌生空房间醒来、无手机无钱、向酒店与 TAO 求助无果，哭后拦车、认出地标后跳车逃单回家）→ 微小落脚（拿到 334 E. 53rd Street 的小 studio、回敬高中投票羞辱，再进入摩根士丹利纽约总部）→ 认领与反转（plaque 与笑容认领理想纽约，转头被做 glorified assistant；Ben Parker 从赞美、触碰、刷屏、守候、翻抽屉到掀桌）→ 落点（经理把问题推回她本人，终幕是他尖叫、同事沉默，只剩一句「It’s stressful being an FA」合理化）
