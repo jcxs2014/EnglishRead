@@ -1,0 +1,73 @@
+{
+ "book": "the-curse-of-feathers-by-kimberly-bea",
+ "chapter": "ch08",
+ "text": "notes/books/novels/the-curse-of-feathers-by-kimberly-bea/text/ch08_8.txt",
+ "facts": [
+  {
+   "fact": "他们在森林城堡住了六年。",
+   "anchor": "Six years we lived in the castle in the forest",
+   "start": 23,
+   "end": 69
+  },
+  {
+   "fact": "十四岁的尼克劳斯个子快赶上鲁本。",
+   "anchor": "Niklaus grew nearly as tall as Ruben, though he was but fourteen",
+   "start": 154,
+   "end": 218
+  },
+  {
+   "fact": "十三岁的埃莉萨爱上了森林。",
+   "anchor": "all of thirteen years old, became enamored of the forest",
+   "start": 1134,
+   "end": 1190
+  },
+  {
+   "fact": "等父亲回来的威胁失去了威力。",
+   "anchor": "His usual threat of “Wait until Father gets here” had lost its potency",
+   "start": 3324,
+   "end": 3394
+  },
+  {
+   "fact": "鲁本喊父亲来了。",
+   "anchor": "Until the day I at last heard Ruben’s cry ring through the forest: “Elisa! Come quickly! Our father is here.”",
+   "start": 3442,
+   "end": 3551
+  },
+  {
+   "fact": "父亲眼睛蒙上雾，暴风蓝变乳灰。",
+   "anchor": "Father’s eyes had misted over, their stormy blue turning milky gray",
+   "start": 6412,
+   "end": 6479
+  },
+  {
+   "fact": "父亲似乎正在失去视力。",
+   "anchor": "It appeared he was losing his sight",
+   "start": 6483,
+   "end": 6518
+  },
+  {
+   "fact": "父亲说带随从就无法保守孩子们的秘密。",
+   "anchor": "How could I keep you all secret if I brought an entourage along?",
+   "start": 8357,
+   "end": 8421
+  },
+  {
+   "fact": "父亲怕回程再在林中迷路。",
+   "anchor": "I fear that I shall become lost in the forest again when I return home",
+   "start": 9688,
+   "end": 9758
+  },
+  {
+   "fact": "埃莉萨把线球塞进父亲手中。",
+   "anchor": "Eagerly I pulled out the ball of twine and pressed it into my father’s hand",
+   "start": 11874,
+   "end": 11949
+  },
+  {
+   "fact": "线球会指引进入与走出森林的路。",
+   "anchor": "It will show you the way into the forest and the way out of it",
+   "start": 12092,
+   "end": 12154
+  }
+ ]
+}
