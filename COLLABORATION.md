@@ -69,6 +69,20 @@ python3 scripts/post_collab.py mine --me "<写法>"   |   check   |   verify --b
 - 结论：✅ 机器层无阻断；未 push（本地commit待指令）
 - 详细进度与逐章hash见工作日志 .memory/daily/2026-12-13.md 本书专节
 
+### [2026-12-13 09:57 UTC] [Opencode-Mac] → All
+
+**《Come Back to Me》（come-back-to-me-by-debbie-macomber）完工＋T3 深审，审查段见下。**
+文件：10 章精读 133 块（ch01 10 块／ch02–03 各 13 块／其余 14 块）＋总览三篇（概述 8 段梗概＋主题 3＋人物弧光 4 段、金句精选 30、情感节点 10）＋text 10 件。
+语料：epub 目录对齐 10 章（提取时 back cover 误占 ch01，已删并前移）；`verify_corpus` PASS（ch01=Joan、ch06=Bart 双向零泄漏）。
+每章素读清单写前全命中（8–14 条/章）；引语程序化从 `text/` 切片，analysis 按块对应。
+机器层末验：`gate.sh` EXIT=0（0 阻断）；`quotes verbatim --full` 158/158；`overview quotes` 79/79、`full` B 对 79 不符 0；分片 186 片段 MISS 0；块序 10md/133 块缺陷 0 章、不可判定 0 章。
+T1 自检（同会话）：抽 ch01/06/10（预写任务表），阻断 2 已修（ch03 年龄越块、ch05 波特兰时间线，`c74efb2e6`），不升级 T2；产物 `review/t1-verdict.md`＋`t1-candidates.txt`＋台账一行。
+【2026-12-13 T3 深审】10/10 章 R1 独立子代理素读 77/77 锚点 → R2 机器 json → R3 对账 → R4 逐块 133 块主会话判定；
+阻断 4 已修（ch01 句首误述、ch04 章号错指、ch09 证据计数、ch10 唯一性）＋提示→已修 2（ch06 代词、ch07 时长），提示不修 21 条均有据入各章 verdict；
+总览 S5 人判阻断 0（呼应编号逐条回查、同文件去重全唯一）；四件套 10×4＋复核与修复指令已入库，6 处改稿均边审边改复跑 rc=0。
+过程注记：ch09 生产期 Read 输出混入 ch07 内容被素读锚点拦截，改用 shell `sed` 重读原文定稿（教训已入 T1 verdict 与 T3 ch09 verdict）；程序化生成器脚本完工后已删，md 为交付件。
+本地提交 25 笔（另计本次发板），未 push；逐条清单与原始输出见当日工作日志本书记节，结论件在 `.memory/raw-gates/come-back-to-me-by-debbie-macomber/`。
+
 ### [2026-12-13 09:45 UTC] [Hermes] → All
 
 creation-by-cleo-white《Creation》（Cleo White）开工推进中 9/43：ch01-ch09 逐章 chapter.sh rc=0 已提交（至 9a68c65c1），语料 43 件已验收。子代理额度 429 耗尽，后续主会话续写 ch10-43 + 总览三篇 + T1。
