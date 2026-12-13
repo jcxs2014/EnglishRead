@@ -1,0 +1,427 @@
+{
+  "chapter": 13,
+  "md": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/non-fiction/daddy-issues-by-sofia-franklyn/ch13 chapter twelve.md",
+  "corpus": "/Users/jcxs2014/Documents/Works/EnglishRead/notes/books/non-fiction/daddy-issues-by-sofia-franklyn/text/ch13_chapter_twelve.txt",
+  "verdict": "ok",
+  "quotes": [
+    {
+      "block": "原句1",
+      "no": 1,
+      "segments": [
+        {
+          "text": "It’s not only that we’re new. We’re also female and talk about sex—“5 or 6 die for that dick,” “nudes never die,” “small",
+          "ok": true,
+          "pos": 12
+        }
+      ],
+      "words": 38
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "After naming the athlete in our episode, Dave calls us into his office to say he thinks we should edit out the name-drop",
+          "ok": true,
+          "pos": 557
+        }
+      ],
+      "words": 41
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
+          "text": "We get shit on at the office for wanting to do all the editing ourselves, but it’s a core part of the show—the jump cuts",
+          "ok": true,
+          "pos": 1075
+        }
+      ],
+      "words": 60
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
+          "text": "Our editing sessions take 12–18 hours on average. The second we’re done recording and receive the audio and video files,",
+          "ok": true,
+          "pos": 2109
+        }
+      ],
+      "words": 43
+    },
+    {
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "We pour as much thought into marketing as we do our content. We are ruthless with our social strategy and obsessively tr",
+          "ok": true,
+          "pos": 3652
+        }
+      ],
+      "words": 46
+    },
+    {
+      "block": "原句6",
+      "no": 6,
+      "segments": [
+        {
+          "text": "Alex and I look at each other wide-eyed walking back to the elevator. It’s the first time we have real numbers, and the ",
+          "ok": true,
+          "pos": 5645
+        }
+      ],
+      "words": 36
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "After Erika signals to us we can be better, we’re even more laser focused on being great. The goal hasn’t changed, and n",
+          "ok": true,
+          "pos": 6472
+        }
+      ],
+      "words": 38
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "We make merch with my old prison mugshot on it. I want to use the one I look prettier in, but Alex swears the ugly one i",
+          "ok": true,
+          "pos": 9024
+        }
+      ],
+      "words": 62
+    },
+    {
+      "block": "原句9",
+      "no": 9,
+      "segments": [
+        {
+          "text": "It means everything, hearing this from her, a rare sentimental moment amid the chatter and whiplash of our existence tog",
+          "ok": true,
+          "pos": 9967
+        }
+      ],
+      "words": 33
+    },
+    {
+      "block": "原句10",
+      "no": 10,
+      "segments": [
+        {
+          "text": "We tell Dave we’re done with doing various company deliverables, like the Snapchat show with Kayce and coming into the o",
+          "ok": true,
+          "pos": 11337
+        }
+      ],
+      "words": 33
+    },
+    {
+      "block": "原句11",
+      "no": 11,
+      "segments": [
+        {
+          "text": "Publicly, we’re lauded for reclaiming taboo topics from a female perspective, but behind the scenes, Muji, and by proxy ",
+          "ok": true,
+          "pos": 15235
+        }
+      ],
+      "words": 42
+    },
+    {
+      "block": "原句12",
+      "no": 12,
+      "segments": [
+        {
+          "text": "It’s impossible to fully internalize what this actually means. The internet is Alex’s playground and her excitement is a",
+          "ok": true,
+          "pos": 17584
+        }
+      ],
+      "words": 35
+    }
+  ],
+  "blocks": [
+    {
+      "block": "原句1",
+      "cjk": {
+        "中文理解": 49,
+        "关键词": 0,
+        "为什么这样写": 102,
+        "句子结构": 57,
+        "表达方式": 61
+      },
+      "cjk_ratio": {
+        "中文理解": 0.91,
+        "关键词": 0.0,
+        "为什么这样写": 0.78,
+        "句子结构": 0.35,
+        "表达方式": 0.68
+      }
+    },
+    {
+      "block": "原句2",
+      "cjk": {
+        "中文理解": 62,
+        "关键词": 0,
+        "为什么这样写": 98,
+        "句子结构": 53,
+        "表达方式": 67
+      },
+      "cjk_ratio": {
+        "中文理解": 0.82,
+        "关键词": 0.0,
+        "为什么这样写": 0.85,
+        "句子结构": 0.26,
+        "表达方式": 0.71
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
+        "中文理解": 93,
+        "关键词": 0,
+        "为什么这样写": 103,
+        "句子结构": 55,
+        "表达方式": 56
+      },
+      "cjk_ratio": {
+        "中文理解": 0.93,
+        "关键词": 0.0,
+        "为什么这样写": 0.73,
+        "句子结构": 0.31,
+        "表达方式": 0.55
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
+        "中文理解": 69,
+        "关键词": 0,
+        "为什么这样写": 94,
+        "句子结构": 48,
+        "表达方式": 63
+      },
+      "cjk_ratio": {
+        "中文理解": 0.92,
+        "关键词": 0.0,
+        "为什么这样写": 0.79,
+        "句子结构": 0.18,
+        "表达方式": 0.52
+      }
+    },
+    {
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 81,
+        "关键词": 0,
+        "为什么这样写": 96,
+        "句子结构": 33,
+        "表达方式": 52
+      },
+      "cjk_ratio": {
+        "中文理解": 0.92,
+        "关键词": 0.0,
+        "为什么这样写": 0.84,
+        "句子结构": 0.13,
+        "表达方式": 0.47
+      }
+    },
+    {
+      "block": "原句6",
+      "cjk": {
+        "中文理解": 58,
+        "关键词": 0,
+        "为什么这样写": 90,
+        "句子结构": 24,
+        "表达方式": 61
+      },
+      "cjk_ratio": {
+        "中文理解": 0.94,
+        "关键词": 0.0,
+        "为什么这样写": 0.62,
+        "句子结构": 0.1,
+        "表达方式": 0.47
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 64,
+        "关键词": 0,
+        "为什么这样写": 87,
+        "句子结构": 48,
+        "表达方式": 60
+      },
+      "cjk_ratio": {
+        "中文理解": 0.93,
+        "关键词": 0.0,
+        "为什么这样写": 0.7,
+        "句子结构": 0.18,
+        "表达方式": 0.49
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 75,
+        "关键词": 0,
+        "为什么这样写": 102,
+        "句子结构": 48,
+        "表达方式": 52
+      },
+      "cjk_ratio": {
+        "中文理解": 0.91,
+        "关键词": 0.0,
+        "为什么这样写": 0.84,
+        "句子结构": 0.2,
+        "表达方式": 0.65
+      }
+    },
+    {
+      "block": "原句9",
+      "cjk": {
+        "中文理解": 69,
+        "关键词": 0,
+        "为什么这样写": 95,
+        "句子结构": 42,
+        "表达方式": 67
+      },
+      "cjk_ratio": {
+        "中文理解": 0.9,
+        "关键词": 0.0,
+        "为什么这样写": 0.67,
+        "句子结构": 0.22,
+        "表达方式": 0.66
+      }
+    },
+    {
+      "block": "原句10",
+      "cjk": {
+        "中文理解": 61,
+        "关键词": 0,
+        "为什么这样写": 78,
+        "句子结构": 40,
+        "表达方式": 58
+      },
+      "cjk_ratio": {
+        "中文理解": 0.87,
+        "关键词": 0.0,
+        "为什么这样写": 0.48,
+        "句子结构": 0.23,
+        "表达方式": 0.53
+      }
+    },
+    {
+      "block": "原句11",
+      "cjk": {
+        "中文理解": 68,
+        "关键词": 0,
+        "为什么这样写": 116,
+        "句子结构": 81,
+        "表达方式": 60
+      },
+      "cjk_ratio": {
+        "中文理解": 0.83,
+        "关键词": 0.0,
+        "为什么这样写": 0.68,
+        "句子结构": 0.22,
+        "表达方式": 0.53
+      }
+    },
+    {
+      "block": "原句12",
+      "cjk": {
+        "中文理解": 67,
+        "关键词": 0,
+        "为什么这样写": 89,
+        "句子结构": 47,
+        "表达方式": 54
+      },
+      "cjk_ratio": {
+        "中文理解": 0.93,
+        "关键词": 0.0,
+        "为什么这样写": 0.73,
+        "句子结构": 0.19,
+        "表达方式": 0.55
+      }
+    }
+  ],
+  "form": {
+    "h1": "13. Chapter Twelve",
+    "h1_shape_ok": true,
+    "nav_count": 0,
+    "nav_count_ok": true,
+    "nav_counts": [
+      0
+    ],
+    "nav_missing": [],
+    "subitems_modal": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "句子结构",
+      "表达方式"
+    ],
+    "blocks": 12,
+    "block_median": 8,
+    "block_range": [
+      5,
+      12
+    ],
+    "profile": "non-fiction",
+    "profile_subitems": [
+      "中文理解",
+      "关键词",
+      "为什么这样写",
+      "句子结构",
+      "表达方式"
+    ],
+    "profile_optional": [],
+    "baseline": "book"
+  },
+  "counts": {
+    "blocks": 12,
+    "quote_long": 0,
+    "segments": 12,
+    "segment_miss": 0,
+    "struct_bad": 0,
+    "empty_quote": 0,
+    "keyword_bad": 0,
+    "cjk_low": 0,
+    "template": 0,
+    "keyword_long": 0,
+    "hole": 0,
+    "block_count": 0,
+    "words": 3229,
+    "block_target": [
+      6,
+      10
+    ],
+    "block_hint": ""
+  },
+  "block_limit": {
+    "lo": 2,
+    "hi": 15,
+    "basis": "本书 28 章中位 8、最高 12（同类书按本书分布判）"
+  },
+  "issues": {
+    "struct": [],
+    "empty_quote": [],
+    "keyword": [],
+    "cjk": [],
+    "quote_long": [],
+    "template": [],
+    "keyword_long": [],
+    "hole": [],
+    "block_count": []
+  }
+}

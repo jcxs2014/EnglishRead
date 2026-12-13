@@ -10,9 +10,9 @@ modified: "2026-12-13"
 - **出处**：Sofia Franklyn，*Daddy Issues: A Memoir*（Simon & Schuster，2026），Chapter Twelve
 - **作者**：Sofia Franklyn，播客 *Call Her Daddy* 的共同创办者与主持人之一
 - **章节定位**：Part II 续篇，书内标为 Chapter Twelve；紧接上一章双人套餐与频道定名之后，写节目进入 Barstool 后的办公室处境：点名运动员引发的删留之争、自营剪辑的工时、季度评审的下载数字、周边走红与公司派活的拒绝，再收束于幕后写手 Muji（Milfhunter）对女性视角的实际代笔与结尾的出圈自述
-- **字符数**：约 18,796（text/ 提取件，约 3,229 词）
+- **字符数**：18,286（text/ 提取件，3,229 词）
 - **一句话主旨**：新入行的女性谈性节目在公司里先被当成移动靶子，再被剪辑工时、下载数字与周边销量逐项验证价值，最终却在承认幕后男性声音遍布素材时收尾：台前越红，台后的署名越模糊
-- **块数取舍**：本章约 3,229 词，按篇幅档在建议 6–12 块内取 12 块上限，覆盖移动靶子、删留之争、自营剪辑、工时流程、营销数据、评审数字、执念转向、证件照周边、搭档肯定、拒绝派活、男声代笔与结尾九环，贴近本书中位 8 块之上沿而未超 15 块硬门
+- **块数取舍**：本章 3,229 词，按篇幅档在建议 6–12 块内取 12 块上限，覆盖移动靶子、删留之争、自营剪辑、工时流程、营销数据、评审数字、执念转向、证件照周边、搭档肯定、拒绝派活、男声代笔与结尾十二环，贴近本书中位 8 块之上沿而未超 15 块硬门
 
 ## 论证结构
 
@@ -31,7 +31,7 @@ modified: "2026-12-13"
 
 **可质疑处**：
 1. 数据口径全为叙述者转述：十五 K、目标四十至七十 K、一百 K 为 sweet spot、两个月两百万下载等数字均经两人之口或回忆写出，原文没有评审表、后台截图或第三方核对材料，量化评价的硬度建立在单方记述之上。
-2. Muji 的借用指控没有对质：说 Alex 的笑话抄自 Black Twitter、台词由 Muji 逐字编写，都由 Sofia 单方判断，原文没有 Muji 的说法，也没有节目文稿可比对，代笔结论停在叙述者一侧。
+2. Muji 的借用指控没有对质：其中「 Gluck Gluck」自述与台词编写出自 Muji 自口（:236 "tells me that he wrote the “Gluck Gluck 9000” joke for Alex and basically pulled it fully from Black Twitter"），推及 Alex 其它笑话的出处（:239 "could not have come from the mind of a white, blond college athlete"）则由 Sofia 单方判断；原文没有 Muji 对推广部分的说法或节目文稿可比对。
 3. 走红叙述缺少反方声音：管理层对拒绝派活只以广播骂名一节带过，办公室 vlogger 的拦截也只写成骚扰背景，节目成功与拒绝的正当性没有经过对立方陈述的检验。
 
 ## 选择性精读
@@ -102,7 +102,7 @@ modified: "2026-12-13"
 
 **关键词**：wide-eyed / real numbers / quantifiable performance / office drama or politics
 
-**为什么这样写**：评审会上的目标数字在前文已经给出，这里不重复数字，只写身体反应与评价方式的换挡。wide-eyed 的睁眼对视先行，real numbers 随后定性：数字此前从未存在，存在之后评价标准随之改写。not office drama or politics 一句把旧规则点名，政治让位于曲线，叙述在这一刻完成权重转移。
+**为什么这样写**：评审会上的目标数字在前文已经给出，这里不重复数字，只写身体反应与评价方式的换挡。wide-eyed 的睁眼对视先行，real numbers 随后定性：数字在此前未曾出现，之后评价标准随之改写。not office drama or politics 一句把旧规则点名，政治让位于曲线，权重在这一刻转移。
 
 **句子结构**：第一句 Alex and I look at each other wide-eyed walking back to the elevator，look at each other 接 wide-eyed 补语，walking 分词交代回程动作。第二句 It’s the first time we have real numbers, and the first time we’re being evaluated on… 双 the first time 并列，on quantifiable performance 对照 not office drama or politics 收尾。
 
@@ -122,11 +122,11 @@ modified: "2026-12-13"
 
 > **原句 8:** "We make merch with my old prison mugshot on it. I want to use the one I look prettier in, but Alex swears the ugly one is better because you can see my orange jumpsuit. We host a giveaway (we’ve learned this is the single best way to drive sales, people LOVE free shit) and sales skyrocket, especially from our male demographic."
 
-**中文理解**：两人用叙述者旧时的监狱证件照做周边。她想用自己看起来更漂亮的那张，搭档却坚持难看的那张更好，因为能看见橙色囚服。两人搞了次赠送活动，又学到这是拉动销量最好的办法，销量随之猛涨，尤其来自男性听众。
+**中文理解**：两人用叙述者旧时的监狱证件照做周边。她想用自己看起来更漂亮的那张，搭档却坚持难看的那张更好，因为能看见橙色囚服。两人搞了次赠送活动，销量随之猛涨，尤其来自男性听众。
 
 **关键词**：prison mugshot / prettier / orange jumpsuit / giveaway / skyrocket
 
-**为什么这样写**：三句走完污点变商品的完整链条：照片来源、选图争论、销量结果。好看与难看的取舍由搭档拍板，橙色囚服成为售卖理由，羞耻在此被明说为卖点。括号里的赠送诀窍把营销知识顺手交出，skyrocket 收尾时把前文的数字执念兑现成销量，男性听众的占比也被点出。
+**为什么这样写**：三句走完污点变商品的完整链条：照片来源、选图争论、销量结果。好看与难看的取舍上，搭档以发誓口吻坚持难看的那张更好，橙色囚服成为售卖理由，羞耻在此成为卖点。括号里的赠送诀窍把营销知识顺手交出，skyrocket 收尾时把前文的数字执念兑现成销量。
 
 **句子结构**：第一句 We make merch with my old prison mugshot on it 动词 make 带 with 短语交代印图。第二句 I want to use the one I look prettier in, but Alex swears the ugly one is better 主句转折，because 从句给出囚服理由。第三句 We host a giveaway…and sales skyrocket，括号插入语交代经验，and 后结果句以 especially from our male demographic 限定来源。
 
@@ -150,9 +150,9 @@ modified: "2026-12-13"
 
 **关键词**：done with / deliverables / Snapchat show / normal expectations
 
-**为什么这样写**：拒绝的动作先说，例子随后：短视频节目与回办公室助宣，都是借节目热度派的活。末句 These aren’t normal expectations 把拒绝改写成规则问题，辞令从个人意愿升到雇佣常态。热度被明说为派活的资本，拒绝的口气因此不是闹性子而是划界。
+**为什么这样写**：拒绝的动作先说，例子随后：短视频节目与回办公室助宣，都是公司派的活。末句 These aren’t normal expectations 把拒绝改写成规则问题，辞令从个人意愿升到雇佣常态。后续叙述才点明派活的原因（:199 "because of how many eyes (and dollars) we bring"），拒绝不是闹性子而是划界。
 
-**句子结构**：第一句 We tell Dave we’re done with doing various company deliverables，tell 后接宾语从句，done with 接动名词，like 短语列举两项派活。第二句 These aren’t normal expectations for employees 短句收尾，主系表定性，for employees 限定比较对象。
+**句子结构**：第一句 We tell Dave we’re done with doing various company deliverables，tell 后接宾语从句，done with 接 doing 的动名词，like 短语列举两项派活。第二句 These aren’t normal expectations for employees 短句收尾，主系表定性，for employees 限定比较对象。
 
 **表达方式**：deliverables 是交付物、派活任务的职场词，节目热度被写成可分派的产出；done with 是了断口吻词，拒绝不留商量余地；normal expectations 的 normal 把派活写成越界，划界理由落在常态二字上。
 
@@ -176,7 +176,7 @@ modified: "2026-12-13"
 
 **为什么这样写**：结尾三句先认消化不能，再把不能消化的部分外包给搭档的兴奋，最后落到个人确认。playground 与 barometer 一对量具把走红写成可读仪表：别人的情绪成为传播刻度。made it 的口语收束故意平淡，宏大场面之后只剩一句成了，余味在轻描淡写里。
 
-**句子结构**：第一句 It’s impossible to fully internalize what this actually means，形式主语后接不定式，what 从句作宾语。第二句 The internet is Alex’s playground and her excitement is a barometer for our virality 与并列系表句。第三句 But being in this upper echelon feels like assurance I made it，转折后动名词主语，feels like 接从句收尾。
+**句子结构**：第一句 It’s impossible to fully internalize what this actually means，形式主语后接不定式，what 从句作宾语。第二句 The internet is Alex’s playground and her excitement is a barometer for our virality 用 and 连接两个并列系表小句。第三句 But being in this upper echelon feels like assurance I made it，转折后动名词主语，feels like 接从句收尾。
 
 **表达方式**：internalize 是内化吸收的词，消化不了被写成心理处理失败；barometer 是气压计词，兴奋被写成可读的传播天气；upper echelon 的 echelon 是层级词，圈层位置被写成军阶式高度。
 
@@ -236,4 +236,4 @@ modified: "2026-12-13"
 
 ## 一句话总结
 
-本章以新、女性、谈性三重标记把两人推成办公室移动靶子开篇，经点名运动员的删留商量、自营剪辑的十二到十八小时与毫秒标准、季度评审里十五 K 到一百 K 的数字刻度，一路写到听见数据后动力转为执念、旧监狱证件照周边热卖、拒绝公司派活，最终在承认公开的女性视角背后遍布幕后男性写手与男性凝视、互联网只是搭档的游乐场而兴奋只是传播晴雨表时收束：节目先红，利润计算随后，署名的裂缝留到最后才被点破。
+本章以新、女性、谈性三重标记把两人推成办公室移动靶子开篇，经点名运动员的删留商量、自营剪辑的十二到十八小时与毫秒标准、季度评审里十五 K 到一百 K 的数字刻度，一路写到听见数据后动力转为执念、旧监狱证件照周边热卖、拒绝公司派活，最终在承认公开的女性视角背后遍布幕后男性写手与男性凝视、互联网只是搭档的游乐场而兴奋只是传播晴雨表时收束：节目先红，数字与销量的验证随后，署名的裂缝留到最后才被点破。
