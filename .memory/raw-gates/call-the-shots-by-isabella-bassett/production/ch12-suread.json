@@ -1,0 +1,55 @@
+{
+ "book": "call-the-shots-by-isabella-bassett",
+ "chapter": "ch12",
+ "text": "notes/books/novels/call-the-shots-by-isabella-bassett/text/ch12_chapter_12.txt",
+ "facts": [
+  {
+   "fact": "午餐时 Lady Upton 向 John 打听 Tom Wade，John 说此人古怪，但自己很喜欢与他作伴。",
+   "anchor": "Strange fellow. I enjoyed his company.",
+   "start": 179,
+   "end": 217
+  },
+  {
+   "fact": "战时一名带德国口音的漂亮女人在实验室递给 Tom Wade 一支烟，事后检出烟里浸过士的宁。",
+   "anchor": "It was laced with strychnine.",
+   "start": 1040,
+   "end": 1069
+  },
+  {
+   "fact": "战后皇家空军认为 Tom Wade 的构想一文不值、是疯子的幻想，于是允许他保留自己的图纸。",
+   "anchor": "they thought his ideas were worthless, the fantasies of a madman",
+   "start": 2319,
+   "end": 2383
+  },
+  {
+   "fact": "Keeling 告诉 Lady Upton，他叔父 Tom Wade 的一部分文件不见了。",
+   "anchor": "some of his uncle’s papers are missing",
+   "start": 2551,
+   "end": 2589
+  },
+  {
+   "fact": "下午茶上 Lady Upton 把连日来的新发现都讲给 Garner 与 Ogden 两位小姐，唯独隐瞒了 Lady Peveril 对丈夫的疑虑。",
+   "anchor": "The only thing I did not share with the two women was Lady Peveril’s misgivings",
+   "start": 4128,
+   "end": 4207
+  },
+  {
+   "fact": "Doris Salter 冒雨从花园法式门进来，送来一份《The Worker's Life!》，说报纸是工地工人丢弃的。",
+   "anchor": "I found it discarded earlier by some of the workers on the dig site",
+   "start": 6595,
+   "end": 6662
+  },
+  {
+   "fact": "该报称英国政府忧虑苏联在英国的影响，Sir Nigel 追查的是把英国军政机密送给苏联的间谍网。",
+   "anchor": "the influence the Soviet Government is having in Britain",
+   "start": 8432,
+   "end": 8488
+  },
+  {
+   "fact": "Miss Ogden 认出 Bellamy 曾出现在 Market Leighton 的共产党集会上。",
+   "anchor": "He was at the Communist rally in Market Leighton",
+   "start": 12501,
+   "end": 12549
+  }
+ ]
+}

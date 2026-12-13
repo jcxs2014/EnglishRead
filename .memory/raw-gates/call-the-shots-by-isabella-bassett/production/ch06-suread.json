@@ -1,0 +1,55 @@
+{
+ "book": "call-the-shots-by-isabella-bassett",
+ "chapter": "ch06",
+ "text": "notes/books/novels/call-the-shots-by-isabella-bassett/text/ch06_chapter_6.txt",
+ "facts": [
+  {
+   "fact": "叙事者夜里猜：Miss Daley 曾在白厅给某位政府要员当秘书，那个人会不会就是 Sir Nigel。",
+   "anchor": "Could it have been Sir Nigel?",
+   "start": 735,
+   "end": 764
+  },
+  {
+   "fact": "Daley 与 Sir Nigel 在五月节上互不理睬，叙事者据此追问：若早相识，为什么要装作不认识。",
+   "anchor": "They had not spoken to each other during the May Day celebration.",
+   "start": 1142,
+   "end": 1207
+  },
+  {
+   "fact": "叙事者最不安的猜想：Daley 会不会早知有人要杀 Sir Nigel，所以听见枪声后才担心它的含义。",
+   "anchor": "had she been worried that someone would shoot Sir Nigel?",
+   "start": 2373,
+   "end": 2429
+  },
+  {
+   "fact": "次日清晨牧师来电说妹妹身体不适不能来上班，叙事者怀疑这是借口、是 Daley 在回避她。",
+   "anchor": "the Vicar telephoned to inform me that his sister was indisposed",
+   "start": 4842,
+   "end": 4906
+  },
+  {
+   "fact": "另一批政府的人去了 Beaumont House——Sir Nigel 中枪的地方就在那里。",
+   "anchor": "That, also, is only to be expected, since that’s where the man was shot",
+   "start": 7346,
+   "end": 7417
+  },
+  {
+   "fact": "众人对时间线：4:05–4:10 听见枪声，走到 Old Oak 约十分钟，再走十分钟到小屋（约 4:30 见医生出来），Gladys 证词说 Sir Nigel 在 4:15 中枪。",
+   "anchor": "we know from Gladys’ evidence that Sir Nigel was shot at 4:15",
+   "start": 13153,
+   "end": 13214
+  },
+  {
+   "fact": "Miss Ogden 指出疑点：Bellamy 在厨房听收音机，却没听见枪声；Gladys 也没听见，只因 Sir Nigel 说「我中枪了」才去请医生。",
+   "anchor": "It is rather strange that young Mr. Bellamy did not hear a shot",
+   "start": 13545,
+   "end": 13608
+  },
+  {
+   "fact": "Miss Ogden 说她们听见的那一枪像是警告射击；众人决定先查出是谁开的这一枪。",
+   "anchor": "it almost sounded like a warning shot",
+   "start": 14590,
+   "end": 14627
+  }
+ ]
+}

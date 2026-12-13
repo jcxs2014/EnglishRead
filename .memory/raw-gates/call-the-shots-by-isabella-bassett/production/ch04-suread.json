@@ -1,0 +1,55 @@
+{
+ "book": "call-the-shots-by-isabella-bassett",
+ "chapter": "ch04",
+ "text": "notes/books/novels/call-the-shots-by-isabella-bassett/text/ch04_chapter_4.txt",
+ "facts": [
+  {
+   "fact": "厄普顿夫人在奈杰尔爵士小屋前的花园小径上停步，沿花坛外的草地寻找脚印",
+   "anchor": "I paused to inspect the grass beyond the flower borders for footprints",
+   "start": 89,
+   "end": 159
+  },
+  {
+   "fact": "加纳小姐认定奈杰尔爵士的秘书贝拉米就是凶手",
+   "anchor": "I just know he killed Sir Nigel",
+   "start": 464,
+   "end": 495
+  },
+  {
+   "fact": "厄普顿夫人推断：站在丁香花丛后，从枝条空隙能透过敞开的窗直看到房里的电话",
+   "anchor": "a straight view into the room through the open window",
+   "start": 930,
+   "end": 983
+  },
+  {
+   "fact": "奥格登小姐指出，那么小的手枪，枪声本该只在近处听得见",
+   "anchor": "should have been heard only in the immediate vicinity",
+   "start": 4479,
+   "end": 4532
+  },
+  {
+   "fact": "奥格登小姐由此断定众人在佩弗里尔家的花园里不该听见那声枪响",
+   "anchor": "We should not have heard it in your garden, Lady Upton",
+   "start": 4709,
+   "end": 4763
+  },
+  {
+   "fact": "女仆艾尔西说她四点从佩弗里尔家这边的厨房出发去小屋送茶点",
+   "anchor": "I left the kitchens here at four",
+   "start": 7035,
+   "end": 7067
+  },
+  {
+   "fact": "厄普顿夫人提出，众人听见的枪声应来自与花园、老橡树、小屋距离相等的地点",
+   "anchor": "must have come from somewhere equidistant to all of those places",
+   "start": 10037,
+   "end": 10101
+  },
+  {
+   "fact": "厄普顿夫人以伤口的血还在流，证明众人赶到时奈杰尔爵士刚死不久",
+   "anchor": "The blood from the wound was still spreading when we found him",
+   "start": 11385,
+   "end": 11447
+  }
+ ]
+}

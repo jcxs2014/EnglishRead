@@ -1,0 +1,55 @@
+{
+ "book": "call-the-shots-by-isabella-bassett",
+ "chapter": "ch02",
+ "text": "notes/books/novels/call-the-shots-by-isabella-bassett/text/ch02_chapter_2.txt",
+ "facts": [
+  {
+   "fact": "Miss Hopkins 一转眼就跑得没影，她五月节赢过很多比赛。",
+   "anchor": "She’d sprinted away like a young lamb, demonstrating once again why she had won so many of the games on May Day.",
+   "start": 166,
+   "end": 278
+  },
+  {
+   "fact": "Lavinia 绕到修道院画室找秘书 Daley 小姐，无人应答。",
+   "anchor": "“Miss Daley?” I called. There was no reply.",
+   "start": 1098,
+   "end": 1141
+  },
+  {
+   "fact": "Miss Garner 纠正她：那不是猎枪，是手枪。",
+   "anchor": "“Oh, Lady Upton,” said Miss Garner, a note of censure in her voice, “that was no hunting rifle. It was a handgun.”",
+   "start": 2437,
+   "end": 2551
+  },
+  {
+   "fact": "图书管理员 Liverseed 说不知道是谁开的枪，随即匆匆走进树林。",
+   "anchor": "“I don’t. Excuse me. Good day, Lady Upton. Ladies.” And with that, she hurried off into the woods.",
+   "start": 4381,
+   "end": 4479
+  },
+  {
+   "fact": "老橡树下，两个男人分躺在树的两侧。",
+   "anchor": "And there, among the tall grass, I saw them both, lying down, each on one side of the ancient tree.",
+   "start": 4747,
+   "end": 4846
+  },
+  {
+   "fact": "Sir Anselm 坐起来，第一句话是问是不是到晚饭时间了。",
+   "anchor": "“Yes, dear? Is it dinnertime already? You could have sent one of the servants to fetch me,” he added brightly.",
+   "start": 5267,
+   "end": 5377
+  },
+  {
+   "fact": "John 解释他们趴下是因为以为有人朝他们开枪。",
+   "anchor": "“We thought it might be someone trying to shoot at us, so we took cover,” said John, brushing grass off his trousers.",
+   "start": 7135,
+   "end": 7252
+  },
+  {
+   "fact": "医生 Bryce 说 Gladys 告诉他有人中枪了。",
+   "anchor": "“Why, Gladys told me that someone has been shot,” he said, sounding both surprised and indignant.",
+   "start": 12471,
+   "end": 12568
+  }
+ ]
+}

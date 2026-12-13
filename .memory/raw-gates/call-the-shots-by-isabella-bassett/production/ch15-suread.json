@@ -1,0 +1,139 @@
+{
+ "book": "call-the-shots-by-isabella-bassett",
+ "chapter": "ch15",
+ "text": "notes/books/novels/call-the-shots-by-isabella-bassett/text/ch15_chapter_15.txt",
+ "facts": [
+  {
+   "fact": "探长午饭前来访",
+   "anchor": "Inspector Mayhall said as Hanbury showed him in just before lunch",
+   "start": 65,
+   "end": 130
+  },
+  {
+   "fact": "他从 Ogden 处得知她闭门谢客",
+   "anchor": "I met Miss Ogden in the village, who told me you were not inclined to receive guests on account of Miss Daley",
+   "start": 193,
+   "end": 302
+  },
+  {
+   "fact": "叙述者因迁怒 Ogden 而愧疚",
+   "anchor": "a quick stab of guilt passed through me at the mention of Miss Ogden",
+   "start": 554,
+   "end": 622
+  },
+  {
+   "fact": "探长撇清抓 Daley 与己无关",
+   "anchor": "I was not privy to Scotland Yard’s thinking",
+   "start": 847,
+   "end": 890
+  },
+  {
+   "fact": "是政府的人提议抓人，不是苏格兰场",
+   "anchor": "it was the Government men who suggested it, not the Yard",
+   "start": 926,
+   "end": 982
+  },
+  {
+   "fact": "他被贬去查失窃艺术品",
+   "anchor": "I’ve been relegated to looking for looted art and artifacts",
+   "start": 1965,
+   "end": 2024
+  },
+  {
+   "fact": "本区几乎没有艺术品盗窃",
+   "anchor": "there is very little art-related theft in the neighborhood",
+   "start": 2381,
+   "end": 2439
+  },
+  {
+   "fact": "他追查了 Keeling 的枪",
+   "anchor": "I followed your tip about Mr. Keeling’s gun",
+   "start": 2773,
+   "end": 2816
+  },
+  {
+   "fact": "Keeling 的枪口径与凶弹不同",
+   "anchor": "It was not the gun that killed Sir Nigel. It’s not the same bullet. Different caliber entirely",
+   "start": 3037,
+   "end": 3131
+  },
+  {
+   "fact": "Keeling 说听见身后脚步声、以为有人跟踪",
+   "anchor": "He said he heard footsteps behind him and became uneasy",
+   "start": 5523,
+   "end": 5578
+  },
+  {
+   "fact": "他朝空放枪只是示警",
+   "anchor": "He only made the shot as a warning, to scare the person away",
+   "start": 5729,
+   "end": 5789
+  },
+  {
+   "fact": "他那把韦伯利枪声很响",
+   "anchor": "His gun, the Webley, makes quite a loud bang when fired",
+   "start": 5840,
+   "end": 5895
+  },
+  {
+   "fact": "凶枪装了消音器",
+   "anchor": "The gun was silenced",
+   "start": 6589,
+   "end": 6609
+  },
+  {
+   "fact": "凶枪被丢在灌木丛里",
+   "anchor": "It was just in the bushes, discarded",
+   "start": 7091,
+   "end": 7127
+  },
+  {
+   "fact": "凶枪是俄制的",
+   "anchor": "The gun is Russian",
+   "start": 8413,
+   "end": 8431
+  },
+  {
+   "fact": "凶手一枪命中、距离很近",
+   "anchor": "A single shot, very precise. At relatively close range",
+   "start": 9659,
+   "end": 9713
+  },
+  {
+   "fact": "丁香丛后的草为何被踩倒",
+   "anchor": "So why was the grass behind the lilacs trampled?",
+   "start": 9878,
+   "end": 9926
+  },
+  {
+   "fact": "探长仍认为 Bellamy 是凶手",
+   "anchor": "I still think Bellamy is the killer",
+   "start": 10948,
+   "end": 10983
+  },
+  {
+   "fact": "Bellamy 带 Hopkins 沿巷子散步",
+   "anchor": "He even took Miss Hopkins for a short walk down the lane",
+   "start": 11336,
+   "end": 11392
+  },
+  {
+   "fact": "被抓后政府与苏格兰场仍不走",
+   "anchor": "If Miss Daley has already been arrested, why are the Government men and Scotland Yard still here",
+   "start": 13045,
+   "end": 13141
+  },
+  {
+   "fact": "她猜他们要找的东西早已不在",
+   "anchor": "I now suspected that what they were looking for was long gone",
+   "start": 13222,
+   "end": 13283
+  },
+  {
+   "fact": "她决定去图书馆找 Liverseed",
+   "anchor": "For now, I needed to visit Miss Liverseed at the library",
+   "start": 13467,
+   "end": 13523
+  }
+ ]
+}

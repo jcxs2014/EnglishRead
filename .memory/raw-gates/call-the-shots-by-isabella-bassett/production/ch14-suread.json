@@ -1,0 +1,55 @@
+{
+ "book": "call-the-shots-by-isabella-bassett",
+ "chapter": "ch14",
+ "text": "notes/books/novels/call-the-shots-by-isabella-bassett/text/ch14_chapter_14.txt",
+ "facts": [
+  {
+   "fact": "加纳小姐从楼上窗里看见政府黑车停在牧师住宅，男人进去，不久便带着 Daley 小姐离开",
+   "anchor": "not too long after they left with Miss Daley",
+   "start": 1668,
+   "end": 1712
+  },
+  {
+   "fact": "Mrs. Cooper 传来的说法：牧师的妹妹被逮捕了，理由是她是间谍",
+   "anchor": "the Vicar’s sister has been arrested",
+   "start": 2609,
+   "end": 2645
+  },
+  {
+   "fact": "村子对政府的不满：酒馆里白厅来的人与苏格兰场的人一进门，就撞上一堵沉默的墙",
+   "anchor": "they were met by a wall of silence",
+   "start": 4684,
+   "end": 4718
+  },
+  {
+   "fact": "Gladys 供出规律：Liverseed 每月一次往伦敦打电话，号码每次不同",
+   "anchor": "About once a month, she calls a number in London",
+   "start": 10742,
+   "end": 10790
+  },
+  {
+   "fact": "Liverseed 打电话只问「你们收到了吗」，随后再问一次包裹、对方总答以书面回复",
+   "anchor": "Have you received it?",
+   "start": 10842,
+   "end": 10863
+  },
+  {
+   "fact": "今早这通电话提醒 Gladys：Liverseed 前几次打的其实都是大英博物馆，正是 Sir Nigel 中枪那天打的地方",
+   "anchor": "she was actually calling the British Museum",
+   "start": 13321,
+   "end": 13364
+  },
+  {
+   "fact": "Tumlin 太太说 Liverseed 昨天交信时回头看，像怕被人跟踪",
+   "anchor": "Looked over her shoulder, like",
+   "start": 14535,
+   "end": 14565
+  },
+  {
+   "fact": "Tumlin 太太强调 Liverseed 家的祖上自《末日审判书》起就在此，和她们家、勋爵家一样",
+   "anchor": "whose family has been here since the Doomsday Book",
+   "start": 15023,
+   "end": 15073
+  }
+ ]
+}
