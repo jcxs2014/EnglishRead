@@ -46,7 +46,7 @@ modified: "2026-12-18"
 > **原句 6:** "We set off for the main entrance, just to the right of which was a large bronze nameplate with the following written in bold lettering: Inspiration Incorporated And then, underneath, in smaller letters: Creativity Is a Circular Economy"
 **中文理解**：她们走向正门，门右侧一块大铜牌上用粗体字写着 "Inspiration Incorporated"，下方较小的字写着："Creativity Is a Circular Economy"。
 **关键词**：bronze nameplate / Inspiration Incorporated / bold lettering / Creativity Is a Circular Economy
-**为什么这样写**：上一段 Aornis 才说过"灵感是循环经济"，这里大楼的标牌一字不差地照写，把她的理论变成了官方口号；把"灵感"注册成公司名，也暗示 Muse 的运作已经被体制化、企业化，这与大堂接待与访客牌的官僚流程正好相配。
+**为什么这样写**：在另一段 Chapter 13 里，Aornis 才说过"灵感是循环经济"，这里大楼的标牌一字不差地照写，把她的理论变成了官方口号；把"灵感"注册成公司名，也暗示 Muse 的运作已经被体制化、企业化，这与大堂接待与访客牌的官僚流程正好相配。
 **读者视角提示**：这栋楼把 Muse 的灵感生意写成一家公司；进去以后一切按前台和访客证制度运转，也就意味着她们要靠身份伪装才能接近 Queen Calliope。
 
 > **原句 7:** "“How did you manage that?” asked Young Thursday, staring out of the rear screen at an empty road, and then: “What now?” “We try again,” I said. “Watch this.”"
