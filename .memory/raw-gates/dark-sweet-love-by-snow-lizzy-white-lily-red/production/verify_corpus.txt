@@ -1,0 +1,93 @@
+=== 语料层验收（P0-0）: dark-sweet-love-by-snow-lizzy-white-lily-red ===
+text/ 件数: 28
+  [1] 件数 28 == 预期 28  OK
+  [4] 无字面转义符 / LaTeX 命令  OK
+  [2] 人物锚点双向：本篇 27 组 / 互查 702 组（共享人物 6 个已豁免）  OK
+  [3] 首末句抽印（人工过目：抓"从句中间开始/句中间结束"的边界错位）
+    ch01 (18 句)
+      首| Regolamento  della George Ariot School
+      末| Regola aggiuntiva per l’anno 2026: a seguito di una scomparsa recente, è severamente vietato add
+    ch02 (54 句)
+      首| Prologo
+      末| Lettore, continua a leggere a tuo rischio e pericolo…
+    ch03 (412 句)
+      首| Capitolo 1  Il Natale non perdona
+      末| E mi sta guardando.
+    ch04 (392 句)
+      首| Capitolo 2  Natale non è per tutti,  specialmente non ...
+      末| Perché quello era il fiocco che Ellie indossava sempre.
+    ch05 (400 句)
+      首| Capitolo 3  Natale senza via d’uscita
+      末| L’accendino appartiene a Scott Tavez.
+    ch06 (555 句)
+      首| Capitolo 4  Il mio ex come regalo di Natale?
+      末| Qualcuno era lì, nell’ombra, e mi stava spiando.
+    ch07 (397 句)
+      首| Capitolo 5  L’amore non basta a Natale
+      末| E resto senza fiato quando sfoggia quel sorriso che non vedevo da moltissimo tempo.
+    ch08 (310 句)
+      首| Capitolo 6  La sbronza più bella di tutti i Natali
+      末| Solo un coglione innamorato perso e ancora ubriaco avrebbe potuto dire una cosa del genere.
+    ch09 (439 句)
+      首| Capitolo 7  Il prezzo del Natale
+      末| Mezzanotte.
+    ch10 (369 句)
+      首| Capitolo 8  Natale al cimitero, che bel pensiero
+      末| Il conto da pagare inizia stanotte.
+    ch11 (567 句)
+      首| Capitolo 9  La voce del Natale passato
+      末| Lo stesso passato che ora è venuto a bussare alle nostre porte.
+    ch12 (410 句)
+      首| Capitolo 10  Lo spirito del Natale passato
+      末| forse avevano ragione».
+    ch13 (410 句)
+      首| Capitolo 11  Fantasmi di Natale alla George Ariot
+      末| Ellie fosse ancora viva?».
+    ch14 (367 句)
+      首| Capitolo 12  Natale in trappola
+      末| io sono stato il re dei vigliacchi con te».
+    ch15 (403 句)
+      首| Capitolo 13  Il canto di Natale
+      末| «Ray?».
+    ch16 (402 句)
+      首| Capitolo 14  La resa dei conti di Natale
+      末| «Perché se non lo fai, ti giuro che vedrai la parte peggiore di me».
+    ch17 (497 句)
+      首| Capitolo 15  Le ombre del Natale presente
+      末| Non so se me lo sia soltanto immaginato ma sono convinta di aver visto una sagoma davanti alla l
+    ch18 (482 句)
+      首| Capitolo 16  Lo Spettro del Natale presente
+      末| Mai».
+    ch19 (430 句)
+      首| Capitolo 17  Il Natale delle bugie
+      末| Non riesco a vedere il volto del mio aggressore perché precipito giù per la scalinata.
+    ch20 (426 句)
+      首| Capitolo 18  Come innamorarsi di nuovo del proprio ...
+      末| Tutti e quattro».
+    ch21 (330 句)
+      首| Capitolo 19  Confessioni di Natale
+      末| È lui».
+    ch22 (210 句)
+      首| Capitolo 20  Dicevano: il Natale più tranquillo di ...
+      末| E deve per forza essere uno dei nostri compagni rimasti bloccati.
+    ch23 (409 句)
+      首| Capitolo 21  Un dolce Natale
+      末| Noi ci ameremo esattamente come ora e in questi otto anni.
+    ch24 (387 句)
+      首| Capitolo 22  Natale sotto la luna
+      末| E parla di un cielo oscuro che invece la amava più di ogni altra cosa al mondo, tanto da restarl
+    ch25 (377 句)
+      首| Capitolo 23  Il ricordo del Natale passato
+      末| «Adam?».
+    ch26 (675 句)
+      首| Capitolo 24  Lo Spettro del Natale futuro
+      末| è soltanto l’inizio e la storia è destinata a ripetersi.
+    ch27 (160 句)
+      首| Epilogo 1
+      末| Io sono ancora qui, assassini».
+    ch28 (333 句)
+      首| Epilogo 2
+      末| Di nuovo.
+
+
+=== P0-0 语料验收: PASS（FAIL 0 / WARN 0）===
