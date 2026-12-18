@@ -47,7 +47,7 @@
 | ch33 | Chapter 13: The Church at Capel-y-ffin | 7 | ✅ rc=0 | see git log |
 | ch34 | Chapter 13: Mount Pleasant | | ⏳ | |
 | ch35 | Chapter 13: Reservoir near the Church of St. Stephen | 2 | ✅ rc=0 | see git log |
-| ch36 | Chapter 13: Milton | | ⏳ | |
+| ch36 | Chapter 13: Milton | 6 | ✅ rc=0 | see git log |
 | ch37 | Chapter 13: Cross Lewis Number | | ⏳ | |
 | ch38 | Chapter 13: 14th May 1931 | 7 | ✅ rc=0 | see git log |
 | ch39 | Chapter 13: A Penguin | | ⏳ | |
