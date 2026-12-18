@@ -24,7 +24,7 @@
 | ch10 | Chapter 8: Norman Johnson | 10 | ✅ rc=0 | see git log |
 | ch11 | Previously, on Dark Reading Matter | 2 | ✅ rc=0 | see git log |
 | ch12 | Chapter 8: Norman Johnson (2) | 7 | ✅ rc=0 | see git log |
-| ch13 | Chapter 9: The Wingco | | ⏳ | |
+| ch13 | Chapter 9: The Wingco | 10 | ✅ rc=0 | see git log |
 | ch14 | Chapter 10: Ashes | | ⏳ | |
 | ch15 | Chapter 11: Wantage Bound | | ⏳ | |
 | ch16 | Chapter 12: Shakesmania | | ⏳ | |
