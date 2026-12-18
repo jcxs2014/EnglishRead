@@ -28,14 +28,14 @@
 | ch14 | Chapter 10: Ashes | 12 | ✅ rc=0 | see git log |
 | ch15 | Chapter 11: Wantage Bound | 14 | ✅ rc=0 | see git log |
 | ch16 | Chapter 12: Shakesmania | 12 | ✅ rc=0 | see git log |
-| ch17 | Chapter 14: Substation Hotel | | ⏳ | |
-| ch18 | Chapter 15: Married Before | | ⏳ | |
-| ch19 | Chapter 16: Roger Thatt | | ⏳ | |
+| ch17 | Chapter 14: Substation Hotel | 11 | ✅ rc=0 | see git log |
+| ch18 | Chapter 15: Married Before | 8 | ✅ rc=0 | see git log |
+| ch19 | Chapter 16: Roger Thatt | 8 | ✅ rc=0 | see git log |
 | ch20 | Chapter 17: Arctic Roll | | ⏳ | |
 | ch21 | Chapter 18: Lola Resurget | | ⏳ | |
 | ch22 | Chapter 19: Model Village | 6 | ✅ rc=0 | see git log |
 | ch23 | Chapter 20: Philaticide | | ⏳ | |
-| ch24 | Chapter 21: End of Watch | | ⏳ | |
+| ch24 | Chapter 21: End of Watch | 12 | ✅ rc=0 | see git log |
 | ch25 | Email | 4 | ✅ rc=0 | see git log |
 | ch26 | Sunday 16th February 2025 | | ⏳ | |
 | ch27 | Chapter 18: Goliath Resurget | | ⏳ | |
