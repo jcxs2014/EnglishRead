@@ -41,7 +41,7 @@
 | ch27 | Chapter 18: Goliath Resurget | | ⏳ | |
 | ch28 | Chapter 19: The CEO | | ⏳ | |
 | ch29 | Dark Reading Matter Playlist | 2 | ✅ rc=0 | see git log |
-| ch30 | God I love you | | ⏳ | |
+| ch30 | God I love you | 6 | ✅ rc=0 | see git log |
 | ch31 | Chapter 20: Thornfield Hall | | ⏳ | |
 | ch32 | Chapter 21: Being Landen | | ⏳ | |
 | ch33 | Chapter 13: The Church at Capel-y-ffin | | ⏳ | |
