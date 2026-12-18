@@ -19,9 +19,9 @@
 | 03 | ch03_capitolo_1_il_natale_non_perdona.txt | ch03 christmas does not forgive.md | 03. Capitolo 1 — Il Natale non perdona | ✅ chapter.sh rc=0（14 块） | 83a1e526d |
 | 04 | ch04_capitolo_2_natale_non_per_tutti_specialm.txt | ch04 christmas is not for everyone.md | 04. Capitolo 2 — Natale non è per tutti, specialmente non per me | ✅ chapter.sh rc=0（11 块） | 83a1e526d |
 | 05 | ch05_capitolo_3_natale_senza_via_d_uscita.txt | ch05 no way out at christmas.md | 05. Capitolo 3 — Natale senza via d’uscita | ✅ chapter.sh rc=0（12 块） | 83a1e526d |
-| 06 | ch06_capitolo_4_il_mio_ex_come_regalo_di_nata.txt | ch06 my ex as a christmas gift.md | 06. Capitolo 4 — Il mio ex come regalo di Natale? Avrei preferito di no, grazie | ⏳ | |
-| 07 | ch07_capitolo_5_l_amore_non_basta_a_natale.txt | ch07 love is not enough at christmas.md | 07. Capitolo 5 — L’amore non basta a Natale | ⏳ | |
-| 08 | ch08_capitolo_6_la_sbronza_pi_bella_di_tutti_.txt | ch08 best drunken christmas.md | 08. Capitolo 6 — La sbronza più bella di tutti i Natali | ⏳ | |
+| 06 | ch06_capitolo_4_il_mio_ex_come_regalo_di_nata.txt | ch06 my ex as a christmas gift.md | 06. Capitolo 4 — Il mio ex come regalo di Natale? Avrei preferito di no, grazie | ✅ chapter.sh rc=0（14 块） | fbdc91493 |
+| 07 | ch07_capitolo_5_l_amore_non_basta_a_natale.txt | ch07 love is not enough at christmas.md | 07. Capitolo 5 — L’amore non basta a Natale | ✅ chapter.sh rc=0（11 块） | fbdc91493 |
+| 08 | ch08_capitolo_6_la_sbronza_pi_bella_di_tutti_.txt | ch08 best drunken christmas.md | 08. Capitolo 6 — La sbronza più bella di tutti i Natali | ✅ chapter.sh rc=0（10 块） | fbdc91493 |
 | 09 | ch09_capitolo_7_il_prezzo_del_natale.txt | ch09 the price of christmas.md | 09. Capitolo 7 — Il prezzo del Natale | ⏳ | |
 | 10 | ch10_capitolo_8_natale_al_cimitero_che_bel_pe.txt | ch10 christmas at the cemetery.md | 10. Capitolo 8 — Natale al cimitero, che bel pensiero | ⏳ | |
 | 11 | ch11_capitolo_9_la_voce_del_natale_passato.txt | ch11 voice of christmas past.md | 11. Capitolo 9 — La voce del Natale passato | ⏳ | |
