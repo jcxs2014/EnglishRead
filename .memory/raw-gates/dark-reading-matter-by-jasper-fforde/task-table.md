@@ -44,7 +44,7 @@
 | ch30 | God I love you | 6 | ✅ rc=0 | see git log |
 | ch31 | Chapter 20: Thornfield Hall | | ⏳ | |
 | ch32 | Chapter 21: Being Landen | | ⏳ | |
-| ch33 | Chapter 13: The Church at Capel-y-ffin | | ⏳ | |
+| ch33 | Chapter 13: The Church at Capel-y-ffin | 7 | ✅ rc=0 | see git log |
 | ch34 | Chapter 13: Mount Pleasant | | ⏳ | |
 | ch35 | Chapter 13: Reservoir near the Church of St. Stephen | 2 | ✅ rc=0 | see git log |
 | ch36 | Chapter 13: Milton | | ⏳ | |
