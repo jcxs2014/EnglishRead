@@ -29,14 +29,18 @@ modified: "2026-12-18"
 ### ⭐⭐⭐ 高级
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
+| Playlist | 曲目单、播放列表 | Dark Reading Matter Playlist |
 
 ### ⭐⭐ 进阶
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
+| Remix | 混音版本、混音版 | AKA: The 4th Wall Remix |
 
 ### ⭐ 基础
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
+| Bottle | 瓶子 | “Time in a Bottle” - Jim Croce |
+| Bumper | （汽车的）保险杠 | “Pull Up to the Bumper” - Grace Jones |
 
 ## 一句话总结
 这份副题为 "The 4th Wall Remix" 的配套歌单把 Puccini 的序曲、电影插曲、电子舞曲和复古流行歌混排成二十三首，从 Preludio Sinfonico 排到 Suzanne，其中 Pump Up the Jam 与 ch04 里 Mycroft 的台词遥相呼应。

@@ -93,7 +93,7 @@ modified: "2026-12-18"
 
 > **原句 14:** "“I don’t have much time,” he said in a breathless near-the-end sort of voice, “the Fighting Machines have broken into our last holdout. I fear this is the end of humankind. With myself gone, the last human defender will be dead and the entire planet fallen prey to the Martians.”"
 **中文理解**：那人声音急促、像临近尾声一样说时间不多：战斗机器已经攻破他们最后的据点，他担心这是人类的末日；一旦他也消失，最后一个人类守卫就会死去，整个星球都会落入火星人手中。
-**关键词**：not much time / Fighting Machines / last holdout / end of humankind / Martians
+**关键词**：much time / Fighting Machines / last holdout / end of humankind / Martians
 **为什么这样写**：让 Narrator 用一连串短句报出败局，首先营造倒计时感；“最后一个人类守卫”这个说法把他个人的消失和整颗星球的陷落绑在一起，求情因此有了分量。
 **读者视角提示**：说话的人就是章节标题里的 Narrator；他求的是改变结局，但接下来叙述者会说明这件事为什么办不到。
 

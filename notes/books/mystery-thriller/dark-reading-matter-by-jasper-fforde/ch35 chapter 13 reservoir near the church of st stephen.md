@@ -26,20 +26,12 @@ modified: "2026-12-18"
 **读者视角提示**：末尾的出处标签说明这段文字被设定为从《The Well of Lost Plots》里失落的一章；理解本书后面一系列 Chapter 13 时，可以把它当成一条注脚。
 
 ## 本章词汇
-### ⭐⭐⭐ 高级
-| 词/短语 | 释义 | 例句 |
-|---|---|---|
-
 ### ⭐⭐ 进阶
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
 | Reservoir | 水库、蓄水池 | Chapter 13: Reservoir near the Church of St. Stephen |
 | existence | 存在 | Its existence is all that was relevant. |
 | relevant | 相关的、要紧的 | Its existence is all that was relevant. |
-
-### ⭐ 基础
-| 词/短语 | 释义 | 例句 |
-|---|---|---|
 
 ## 一句话总结
 一则自称出自《The Well of Lost Plots》"缺失章节"的题记：没人说得清 Chapter 13 为何叫"圣史蒂芬教堂附近的水库"，但当时和现在都不重要，唯一要紧的是这一章存在过。
