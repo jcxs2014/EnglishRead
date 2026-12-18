@@ -1,0 +1,55 @@
+{
+ "book": "dark-reading-matter-by-jasper-fforde",
+ "chapter": "ch12",
+ "text": "notes/books/mystery-thriller/dark-reading-matter-by-jasper-fforde/text/ch12_chapter_8_norman_johnson.txt",
+ "facts": [
+  {
+   "fact": "题记作者 Commander Bradshaw 交代 Mrs. Danvers 的克隆体是 BookWorld 的无人机（苦力）",
+   "anchor": "Danvers clones were the drones of the BookWorld.",
+   "start": 61,
+   "end": 109
+  },
+  {
+   "fact": "一名持 vortex canon 的陌生女子把 Mrs. Danvers 从驾驶座轰飞出去",
+   "anchor": "Danvers was quite literally blasted out of the driver’s seat",
+   "start": 1281,
+   "end": 1341
+  },
+  {
+   "fact": "自称 Jonesy 的救援者用浓重威尔士口音叫 Thursday 跟她走，并说两人是远亲",
+   "anchor": "Welsh accent so strong I could barely understand her",
+   "start": 2120,
+   "end": 2172
+  },
+  {
+   "fact": "牛头人 Mr. Johnson 现身后，Jonesy 在约十英尺外开枪把他打成碎肉",
+   "anchor": "Jonesy fired the weapon at a range of about ten feet",
+   "start": 3334,
+   "end": 3386
+  },
+  {
+   "fact": "Jonesy 告诉 Thursday：是皇帝为了保全她而让时间闪回，代价是被 Muses 将他的系列绝版",
+   "anchor": "The Emperor had to Flashback you.",
+   "start": 3749,
+   "end": 3782
+  },
+  {
+   "fact": "Thursday 检查 Mrs. Danvers 后颈的编号，发现是较早的一批 894 号",
+   "anchor": "It was 894, an early one.",
+   "start": 7804,
+   "end": 7829
+  },
+  {
+   "fact": "Thursday 打开后备箱，找到被关在里面的司机 Lucy 并把她放出来",
+   "anchor": "found Lucy, the driver, whom I soon released",
+   "start": 7898,
+   "end": 7942
+  },
+  {
+   "fact": "众人围观牛头人残骸时，他的身体慢慢变回文字，Thursday 说还会出现别的",
+   "anchor": "he was slowly turning back into text.",
+   "start": 9314,
+   "end": 9351
+  }
+ ]
+}
