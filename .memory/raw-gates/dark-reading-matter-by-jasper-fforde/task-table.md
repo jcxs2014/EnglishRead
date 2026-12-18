@@ -16,8 +16,8 @@
 | ch02 | Novel kick | 2 | ✅ rc=0 | see git log |
 | ch03 | Chapter 1: I'm Back | 12 | ✅ rc=0 | see git log |
 | ch04 | Chapter 2: Breakfast & Narrator | 15 | ✅ rc=0 | see git log |
-| ch05 | Chapter 3: Day Player | | ⏳ | |
-| ch06 | Chapter 4: Jenny | | ⏳ | |
+| ch05 | Chapter 3: Day Player | 12 | ✅ rc=0 | see git log |
+| ch06 | Chapter 4: Jenny | 14 | ✅ rc=0 | see git log |
 | ch07 | Chapter 5: Friday on Remand | | ⏳ | |
 | ch08 | Chapter 6: Library | | ⏳ | |
 | ch09 | Chapter 7: Spike | | ⏳ | |
