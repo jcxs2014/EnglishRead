@@ -39,7 +39,7 @@
 | ch25 | Email | 4 | ✅ rc=0 | see git log |
 | ch26 | Sunday 16th February 2025 | | ⏳ | |
 | ch27 | Chapter 18: Goliath Resurget | 10 | ✅ rc=0 | see git log |
-| ch28 | Chapter 19: The CEO | | ⏳ | |
+| ch28 | Chapter 19: The CEO | 11 | ✅ rc=0 | see git log |
 | ch29 | Dark Reading Matter Playlist | 2 | ✅ rc=0 | see git log |
 | ch30 | God I love you | 6 | ✅ rc=0 | see git log |
 | ch31 | Chapter 20: Thornfield Hall | 11 | ✅ rc=0 | see git log |
