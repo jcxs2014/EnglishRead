@@ -33,7 +33,7 @@
 | ch19 | Chapter 16: Roger Thatt | | ⏳ | |
 | ch20 | Chapter 17: Arctic Roll | | ⏳ | |
 | ch21 | Chapter 18: Lola Resurget | | ⏳ | |
-| ch22 | Chapter 19: Model Village | | ⏳ | |
+| ch22 | Chapter 19: Model Village | 6 | ✅ rc=0 | see git log |
 | ch23 | Chapter 20: Philaticide | | ⏳ | |
 | ch24 | Chapter 21: End of Watch | | ⏳ | |
 | ch25 | Email | 4 | ✅ rc=0 | see git log |
