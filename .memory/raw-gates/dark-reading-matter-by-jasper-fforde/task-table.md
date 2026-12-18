@@ -15,7 +15,7 @@
 | ch01 | Important note from the author | 4 | ✅ rc=0 | 57ebd36c8 |
 | ch02 | Novel kick | 2 | ✅ rc=0 | see git log |
 | ch03 | Chapter 1: I'm Back | | ⏳ | |
-| ch04 | Chapter 2: Breakfast & Narrator | | ⏳ | |
+| ch04 | Chapter 2: Breakfast & Narrator | 15 | ✅ rc=0 | see git log |
 | ch05 | Chapter 3: Day Player | | ⏳ | |
 | ch06 | Chapter 4: Jenny | | ⏳ | |
 | ch07 | Chapter 5: Friday on Remand | | ⏳ | |

@@ -1,0 +1,55 @@
+{
+ "book": "dark-reading-matter-by-jasper-fforde",
+ "chapter": "ch04",
+ "text": "notes/books/mystery-thriller/dark-reading-matter-by-jasper-fforde/text/ch04_chapter_2_breakfast_narrator.txt",
+ "facts": [
+  {
+   "fact": "叙述者介绍“the Wingco”：一位典型的二战 RAF 军官",
+   "anchor": "He was a stereotypical wartime RAF officer.",
+   "start": 457,
+   "end": 500
+  },
+  {
+   "fact": "Wingco 听到订酒店的需求后，劝他们别选 Wantage Excelsior",
+   "anchor": "he cautioned against the Wantage Excelsior",
+   "start": 2001,
+   "end": 2043
+  },
+  {
+   "fact": "叙述者交代 Wingco 的渡渡鸟脑扫描研究为何停滞：脑组织过度刺激会剧烈幻觉",
+   "anchor": "dodo brains hallucinate wildly when overstimulated",
+   "start": 1572,
+   "end": 1622
+  },
+  {
+   "fact": "叙述者说明 Millon de Floss 身兼传记作者与官方跟踪者",
+   "anchor": "Millon de Floss was my biographer, official stalker",
+   "start": 4512,
+   "end": 4563
+  },
+  {
+   "fact": "Thursday 嘴上把疼痛说成五分，心里知道实际至少九分",
+   "anchor": "only it wasn’t, it was at least a nine",
+   "start": 6416,
+   "end": 6454
+  },
+  {
+   "fact": "Tuesday 走向一台外形像迪斯科舞池的大型装置",
+   "anchor": "a large device that looked like a disco floor",
+   "start": 11165,
+   "end": 11210
+  },
+  {
+   "fact": "Narrator 的影像在舞池装置上消失，叙述者确认他走了",
+   "anchor": "The Narrator was gone, the image died on the disco floor",
+   "start": 30788,
+   "end": 30844
+  },
+  {
+   "fact": "Thursday 告诉 Landen 这部三部曲要到 2016 年才进入公有领域",
+   "anchor": "The War of the Worlds won’t become public domain until 2016",
+   "start": 32759,
+   "end": 32818
+  }
+ ]
+}
