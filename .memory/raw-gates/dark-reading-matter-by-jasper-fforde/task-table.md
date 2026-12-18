@@ -25,9 +25,9 @@
 | ch11 | Previously, on Dark Reading Matter | 2 | ✅ rc=0 | see git log |
 | ch12 | Chapter 8: Norman Johnson (2) | 7 | ✅ rc=0 | see git log |
 | ch13 | Chapter 9: The Wingco | 10 | ✅ rc=0 | see git log |
-| ch14 | Chapter 10: Ashes | | ⏳ | |
-| ch15 | Chapter 11: Wantage Bound | | ⏳ | |
-| ch16 | Chapter 12: Shakesmania | | ⏳ | |
+| ch14 | Chapter 10: Ashes | 12 | ✅ rc=0 | see git log |
+| ch15 | Chapter 11: Wantage Bound | 14 | ✅ rc=0 | see git log |
+| ch16 | Chapter 12: Shakesmania | 12 | ✅ rc=0 | see git log |
 | ch17 | Chapter 14: Substation Hotel | | ⏳ | |
 | ch18 | Chapter 15: Married Before | | ⏳ | |
 | ch19 | Chapter 16: Roger Thatt | | ⏳ | |
@@ -52,7 +52,7 @@
 | ch38 | Chapter 13: 14th May 1931 | 7 | ✅ rc=0 | see git log |
 | ch39 | Chapter 13: A Penguin | | ⏳ | |
 | ch40 | Chapter 13: Thatt Man Out | 4 | ✅ rc=0 | see git log |
-| ch41 | Chapter 13: Game Over | | ⏳ | |
+| ch41 | Chapter 13: Game Over | 9 | ✅ rc=0 | see git log |
 | ch42 | Chapter 22: Wantage Has Fallen | | ⏳ | |
 | ch43 | Chapter 23: Gods from the Machine | | ⏳ | |
 | ch44 | Chapter 28: Gone Girl | | ⏳ | |
