@@ -1,0 +1,55 @@
+{
+ "book": "dark-reading-matter-by-jasper-fforde",
+ "chapter": "ch02",
+ "text": "notes/books/mystery-thriller/dark-reading-matter-by-jasper-fforde/text/ch02_novel_kick.txt",
+ "facts": [
+  {
+   "fact": "作者要求读者亲自参与，这本书才会真正“带劲”",
+   "anchor": "To really make this novel kick, you’re going to have to join in.",
+   "start": 16,
+   "end": 82
+  },
+  {
+   "fact": "朗读字体用 “Read aloud now.” 作示例",
+   "anchor": "The read-aloud font looks like this: Read aloud now.",
+   "start": 85,
+   "end": 139
+  },
+  {
+   "fact": "无论在公交、床上、咖啡馆还是火车上，读者都必须照做",
+   "anchor": "Wherever you are, you have to comply. Bus, bed, coffee shop, train.",
+   "start": 142,
+   "end": 209
+  },
+  {
+   "fact": "第一次朗读练习的内容是“天哪，他们踩到了长臂猿”",
+   "anchor": "READ ALOUD: OH MY GOODNESS, THEY’VE TRODDEN ON THE GIBBON.",
+   "start": 298,
+   "end": 356
+  },
+  {
+   "fact": "作者嫌第一次朗读不够带劲",
+   "anchor": "Okay, that was a little lacklustre.",
+   "start": 359,
+   "end": 394
+  },
+  {
+   "fact": "第二次朗读练习称黑线鳕正在回归",
+   "anchor": "READ ALOUD: I THINK HADDOCK’S MAKING A COMEBACK.",
+   "start": 414,
+   "end": 462
+  },
+  {
+   "fact": "作者认可第二次朗读并宣布开始",
+   "anchor": "Much better. Let’s get stuck in . . .",
+   "start": 465,
+   "end": 502
+  },
+  {
+   "fact": "落款 Jasper Fforde，2026 年 2 月",
+   "anchor": "Jasper Fforde Feb 2026",
+   "start": 505,
+   "end": 529
+  }
+ ]
+}
