@@ -49,7 +49,7 @@ modified: "2026-12-18"
 **为什么这样写**：这里交代了进入暗读物质的方法论，也说明 Thursday 并非临时起意——她多年前就为此布局；"handwritten short story" 与后面"只此一份、没被读过"的细节一起，把进入条件说成墓碑式的伏笔，强化她做事滴水不漏的性格。
 **读者视角提示**：进入暗读物质要满足"唯一版本、无人读过、作者已故"这类条件；她读入后还让 Landen 毁掉唯一副本。
 
-> **原句 7:** "It was Jenny, the daughter I’d lost but also the one I’d never had. Here in the Dark Reading Matter my memory seemed clearer. “What are you doing here?” she asked. “I’m looking for someone.” “You won’t find them here,” she said. “You need to learn how to surf the DRM, to use it to its advantage and not cower under the mass of forgotten alternatives.” “How do I do that?” “Think of only exists down here.”"
+> **原句 7:** "It was Jenny, the daughter I’d lost but also the one I’d never had. Here in the Dark Reading Matter my memory seemed clearer. “What are you doing here?” she asked. “I’m looking for someone.” “You won’t find them here,” she said. “You need to learn how to surf the DRM, to use it to its advantage and not cower under the mass of forgotten alternatives.” “How do I do that?” “Think of a part of you that only exists down here.”"
 **中文理解**：那是 Jenny——她失去过、却从未真正拥有过的女儿；在暗读物质里她的记忆反倒更清晰了。Jenny 问她来做什么，她说在找人；Jenny 说这里找不到，得学会"冲浪"式地使用 DRM，善用它而不是蜷缩在遗忘的替代物堆积之下；怎么做到？"想想你身上只有在这里才存在的那一部分。"
 **关键词**：Jenny / the daughter I’d lost / never had / memory seemed clearer / surf the DRM / forgotten alternatives / only exists down here
 **为什么这样写**：把 Jenny 那句"失去过又从未拥有"的残酷定义轻轻放回，却用"记忆更清晰"给她的出现涂上一点温柔；随后让这个孩子模样的"女儿"说出操作用语"surf the DRM"，像向导又像谜语，把接下来真正的解题钥匙藏在一句"只有在这里才存在的那部分自己"里。
