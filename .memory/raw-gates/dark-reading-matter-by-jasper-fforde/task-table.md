@@ -37,7 +37,7 @@
 | ch23 | Chapter 20: Philaticide | 10 | ✅ rc=0 | see git log |
 | ch24 | Chapter 21: End of Watch | 12 | ✅ rc=0 | see git log |
 | ch25 | Email | 4 | ✅ rc=0 | see git log |
-| ch26 | Sunday 16th February 2025 | | ⏳ | |
+| ch26 | Sunday 16th February 2025 | 15 | ✅ rc=0 | see git log |
 | ch27 | Chapter 18: Goliath Resurget | 10 | ✅ rc=0 | see git log |
 | ch28 | Chapter 19: The CEO | 11 | ✅ rc=0 | see git log |
 | ch29 | Dark Reading Matter Playlist | 2 | ✅ rc=0 | see git log |
