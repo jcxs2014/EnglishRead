@@ -6,7 +6,7 @@ modified: "2026-12-18"
 # 36. Chapter 13: Milton
 
 ## 本章导航
-- **一句话概括**：第七段 Chapter 13：Thursday 的 Day Player 只剩六小时二十一分、左臂已不能弯，且还剩四个 Chapter 13 没走；她乘飞机到被 Goliath 控制的 Goliathopolis，利用章节间隙和"定向预期"造出一片整齐的树林，遇到自称 Colins 的同时性工人的群体。她假称在给 Thalia 拍纪录片，套出他们负责把 Muse 的灵感打包送到 Topside、灵感来自 Field of Memories；随后回到豪车驶向《Something Rotten》的第十四章。
+- **一句话概括**：Chapter 13 系列的一段：Thursday 的 Day Player 只剩六小时二十一分、左臂已不能弯，且还剩四个 Chapter 13 没走；她乘飞机到被 Goliath 控制的 Goliathopolis，利用章节间隙和"定向预期"造出一片整齐的树林，遇到自称 Colins 的同时性工人的群体。她假称在给 Thalia 拍纪录片，套出他们负责把 Muse 的灵感打包送到 Topside、灵感来自 Field of Memories；随后回到豪车驶向《Something Rotten》的第十四章。
 - **情感弧线位置**：身体损耗与进度告急的压力开场，转成逐渐摸清暗读物质规则的冷静；与 Colins 的访谈有滑稽也有收获，结尾带着新情报赶向下一章。
 - **线索结构**：三条并进：Day Player 衰竭（六小时二十一分、左臂残废、陆续弹出警告与 "Master Alarm"）；只剩四个 Chapter 13、尚未见过任何 Muse；Goliathopolis 与 Colins 的运作——从 Muses 那里收灵感、打包送到 Topside，来源是 Field of Memories。
 - **人物弧线**：Thursday 学会用 targeted expectation 塑造想去的地方，临场假扮纪录片制作人套取情报，还拿旧情 Thalia 当挡箭牌；Colins 从怀疑她是检查员到热情配合，显出同时性工人集体的一致与天真。
@@ -74,4 +74,4 @@ modified: "2026-12-18"
 | deep breath | 深吸一口气 | I took a deep breath and moved into the fifth Thirteenth. |
 
 ## 一句话总结
-第七段 Chapter 13：Day Player 只剩六小时二十一分、左臂报废且只剩四个 Chapter 13 的 Thursday 来到 Goliathopolis，在章节间隙塑造出整齐树林并遇见同时性的 Colins；她假称拍摄纪录片，套出 Muse 的灵感经由 Colins 打包分发、源头是 Field of Memories，随后赶回豪车奔向《Something Rotten》的下一章。
+Chapter 13 系列的一段：Day Player 只剩六小时二十一分、左臂报废且只剩四个 Chapter 13 的 Thursday 来到 Goliathopolis，在章节间隙塑造出整齐树林并遇见同时性的 Colins；她假称拍摄纪录片，套出 Muse 的灵感经由 Colins 打包分发、源头是 Field of Memories，随后赶回豪车奔向《Something Rotten》的下一章。

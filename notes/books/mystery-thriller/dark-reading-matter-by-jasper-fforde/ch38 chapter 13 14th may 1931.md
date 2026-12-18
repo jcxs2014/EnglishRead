@@ -6,8 +6,8 @@ modified: "2026-12-18"
 # 38. Chapter 13: 14th May 1931
 
 ## 本章导航
-- **一句话概括**：第八段 Chapter 13 里，Frog Footman 带 Thursday 走在《Sense and Sensibility》中 Norland Park 的后台故事里；Young Thursday 把她拉上一辆 TransGenre Taxi，来到挂着 "Inspiration Incorporated / Creativity Is a Circular Economy" 门牌的装饰艺术大楼。Thursday 以 "Mr. Pipeline" 的身份求见 Queen Calliope，前台与她在假名拼写上绕晕；大厅里的 Scouts 却凭通缉令认出"父女"就是 Thursday 和她的"丈夫"，把她们送回 Norland Park；Thursday 说："我们再试一次，看着吧。"
-- **情感弧线位置**：第八段 Chapter 13。开场在旧作背景里迷茫，接着因 improvisation 规则与通缉新闻紧张起来，大堂扯谎是一段滑稽插曲，最后被识破打回原处，停在不甘心的再战宣言上。
+- **一句话概括**：Chapter 13 系列的一段里，Frog Footman 带 Thursday 走在《Sense and Sensibility》中 Norland Park 的后台故事里；Young Thursday 把她拉上一辆 TransGenre Taxi，来到挂着 "Inspiration Incorporated / Creativity Is a Circular Economy" 门牌的装饰艺术大楼。Thursday 以 "Mr. Pipeline" 的身份求见 Queen Calliope，前台与她在假名拼写上绕晕；大厅里的 Scouts 却凭通缉令认出"父女"就是 Thursday 和她的"丈夫"，把她们送回 Norland Park；Thursday 说："我们再试一次，看着吧。"
+- **情感弧线位置**：Chapter 13 系列的一段。开场在旧作背景里迷茫，接着因 improvisation 规则与通缉新闻紧张起来，大堂扯谎是一段滑稽插曲，最后被识破打回原处，停在不甘心的再战宣言上。
 - **线索结构**：三条并行：Day Player 只剩三小时二十六分，若搞砸这次 Reset 就只剩一个 Chapter 13；报纸头版通缉"Thursday"并追查"她的丈夫"；Inspiration Incorporated 与 Queen Calliope 的九点半之约，以及 Scouts 与通缉令的拦截。
 - **人物弧线**：Thursday 对旧作情节只有模糊印象，却靠临场编造推进，假名与拼写越描越离谱；Young Thursday 用小孩身份圆场；接待员一本正经地被绕晕；Scout 一眼识破伪装。
 - **叙事手法**：题记仍以旧作的 Missing Chapter 形式吐槽日期；正文把即兴表演规则、假名拼写笑话和大楼标牌"灵感是循环经济"当成推进手段，结尾用一句短台词把失败转成下一次行动的钩子。
@@ -81,4 +81,4 @@ modified: "2026-12-18"
 | relief | 如释重负、宽慰 | “That’s a relief,” said the receptionist, who I didn’t think was that smart. |
 
 ## 一句话总结
-第八段 Chapter 13：在《Sense and Sensibility》的 Norland Park 后台，Young Thursday 把 Thursday 带往 Inspiration Incorporated 求见 Queen Calliope；她们用假名与即兴表演闯前台，却被大厅里拿通缉令的 Scouts 识破，送回原处，Thursday 只说："我们再试一次，看着吧。"
+Chapter 13 系列的一段：在《Sense and Sensibility》的 Norland Park 后台，Young Thursday 把 Thursday 带往 Inspiration Incorporated 求见 Queen Calliope；她们用假名与即兴表演闯前台，却被大厅里拿通缉令的 Scouts 识破，送回原处，Thursday 只说："我们再试一次，看着吧。"

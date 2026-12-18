@@ -50,7 +50,7 @@
 | ch36 | Chapter 13: Milton | 6 | ✅ rc=0 | see git log |
 | ch37 | Chapter 13: Cross Lewis Number | 9 | ✅ rc=0 | see git log |
 | ch38 | Chapter 13: 14th May 1931 | 7 | ✅ rc=0 | see git log |
-| ch39 | Chapter 13: A Penguin | | ⏳ | |
+| ch39 | Chapter 13: A Penguin | 11 | ✅ rc=0 | see git log |
 | ch40 | Chapter 13: Thatt Man Out | 4 | ✅ rc=0 | see git log |
 | ch41 | Chapter 13: Game Over | 9 | ✅ rc=0 | see git log |
 | ch42 | Chapter 22: Wantage Has Fallen | | ⏳ | |

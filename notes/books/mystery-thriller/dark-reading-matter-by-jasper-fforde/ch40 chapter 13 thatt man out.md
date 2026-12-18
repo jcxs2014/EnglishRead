@@ -6,8 +6,8 @@ modified: "2026-12-18"
 # 40. Chapter 13: Thatt Man Out
 
 ## 本章导航
-- **一句话概括**：第九段 Chapter 13 里，Thursday 被"Reset"耗得力竭，与 Young Thursday 躲在约五十码外的墓碑后面，偷看 Antikytheria 和 Roger Thatt；她意识到自己算错了——包括本书在内她的书有八本，因此该有九个 Chapter 13。Young Thursday 报告上传还剩 1 分 37 秒，Roger 让 Antikytheria 再杀一次以绝后患；Thursday 握紧 Young Thursday 的手准备最后一跳，却明白下一名 Thursday Next 可能就是最后一个。
-- **情感弧线位置**：九段 Chapter 13 的最后一段，把最疲惫的谷底、被围杀的绝境与最后一搏的决绝叠在一起，收在"下一名 Thursday Next 可能是最后一名"的悲壮悬念上。
+- **一句话概括**：Chapter 13 系列的一段里，Thursday 被"Reset"耗得力竭，与 Young Thursday 躲在约五十码外的墓碑后面，偷看 Antikytheria 和 Roger Thatt；她意识到自己算错了——包括本书在内她的书有八本，因此该有九个 Chapter 13。Young Thursday 报告上传还剩 1 分 37 秒，Roger 让 Antikytheria 再杀一次以绝后患；Thursday 握紧 Young Thursday 的手准备最后一跳，却明白下一名 Thursday Next 可能就是最后一个。
+- **情感弧线位置**：Chapter 13 系列的一段，把最疲惫的谷底、被围杀的绝境与最后一搏的决绝叠在一起，收在"下一名 Thursday Next 可能是最后一名"的悲壮悬念上。
 - **线索结构**：核心是 Chapter 13 的计数：她误以为有七本书，其实有八本，该有九个 Chapter 13；Roger 却笃定"不再有 Thirteens"。另两条是 1 分 37 秒的上传倒计时与 Day Player 只剩 Glucosate 蒸汽的衰竭。
 - **人物弧线**：Thursday 承认数错、身体将尽，仍准备执行最后一跳；Roger Thatt 居高临下、下令不留活口；Young Thursday 负责报时与示警。
 - **叙事手法**：题记用"Missing Chapter"先给规则，正文让 Thursday 亲自点数章节；结尾用近乎绕口令的同词重复把"最后一名 Thursday"的命运悬在句子里。
@@ -60,4 +60,4 @@ modified: "2026-12-18"
 | wife | 妻子 | Give my best to your wife. |
 
 ## 一句话总结
-第九段 Chapter 13：Thursday 发现自己的书有八本、Chapter 13 实为九个，和 Young Thursday 躲着偷听 Antikytheria 与 Roger Thatt 时被发现，Roger 下令再下杀手；她握紧同伴的手准备最后一跳，却清楚自己和 Day Player 都已逼近极限，下一名 Thursday Next 可能就是最后一个。
+Chapter 13 系列的一段：Thursday 发现自己的书有八本、Chapter 13 实为九个，和 Young Thursday 躲着偷听 Antikytheria 与 Roger Thatt 时被发现，Roger 下令再下杀手；她握紧同伴的手准备最后一跳，却清楚自己和 Day Player 都已逼近极限，下一名 Thursday Next 可能就是最后一个。

@@ -6,8 +6,8 @@ modified: "2026-12-18"
 # 34. Chapter 13: Mount Pleasant
 
 ## 本章导航
-- **一句话概括**：第六段 Chapter 13：Thursday 开车送 Pickwick 和它的蛋，场景切到 Swindon 另一时段；她在温室里记起 Day Player 没有嗅觉，只靠视觉模拟，并提醒自己已走完两个 Chapter 13、还剩五个且尚未见到 Muse 或 Thatt。林间试枪后她遇到一位原型送餐人——被删改的 Walter de la Mare《The Listeners》初稿旅人；他解释这里叫 WATFORD（糟糕初稿与改写稿存放地），并说约百分之五的失传作品最近消失，疑与 Bottom Trawler 有关；他出示通缉 Thursday 的海报，Scouts 逼近，Thursday 想起失传的 Cardenio，急忙发动汽车，下一段 Chapter 13 随即到来。
-- **情感弧线位置**：第六段 Chapter 13。以怀旧与疲惫的途中插曲开始，进入超现实的温室与林地，在与送餐人的荒诞闲谈里得到重要情报，最后因 Scouts 逼近而紧急转场。
+- **一句话概括**：Chapter 13 系列的一段：Thursday 开车送 Pickwick 和它的蛋，场景切到 Swindon 另一时段；她在温室里记起 Day Player 没有嗅觉，只靠视觉模拟，并提醒自己已走完两个 Chapter 13、还剩五个且尚未见到 Muse 或 Thatt。林间试枪后她遇到一位原型送餐人——被删改的 Walter de la Mare《The Listeners》初稿旅人；他解释这里叫 WATFORD（糟糕初稿与改写稿存放地），并说约百分之五的失传作品最近消失，疑与 Bottom Trawler 有关；他出示通缉 Thursday 的海报，Scouts 逼近，Thursday 想起失传的 Cardenio，急忙发动汽车，下一段 Chapter 13 随即到来。
+- **情感弧线位置**：Chapter 13 系列的一段。以怀旧与疲惫的途中插曲开始，进入超现实的温室与林地，在与送餐人的荒诞闲谈里得到重要情报，最后因 Scouts 逼近而紧急转场。
 - **线索结构**：三条并进：Day Player 的剩余任务（还剩五个 Chapter 13、Aornis 已不在、还没找到 Muse 与 Thatt）；WATFORD 里文学废稿的名单与 Trawling 的设定（Bottom Trawler 与超大吸尘器式的掠夺，失传作品消失约百分之五）；通缉海报与 Scouts 追捕，以及被想起的莎士比亚失传剧作 Cardenio。
 - **人物弧线**：Thursday 在怀念 Pickwick 的温情与任务压力之间摆荡，对送餐人从好奇到套话，危险来时果断离开；送餐人（被删的原稿旅人）从抱怨无法投递的送餐员变成解释 WATFORD 规则的向导。
 - **叙事手法**：以 TN-2 的 Missing Chapter 题记戏谑"Mount Pleasant"这个地名；正文把《The Listeners》原诗改写成送餐人敲门的荒诞场景，又借 WATFORD 缩写与废稿展览铺开世界观，末尾用 Cardenio 的念头连接下一个 Chapter 13。
@@ -86,4 +86,4 @@ modified: "2026-12-18"
 | lonely traveller | 孤独的旅人 | “A lonely traveller like yourself,” I said. |
 
 ## 一句话总结
-第六段 Chapter 13：Thursday 带着 Pickwick 在 Swindon 的另一时段入园，发现 Day Player 只有视觉模拟的嗅觉且任务只剩五段十三；她在 WATFORD 遇到被删改的送餐人初稿，得知约 5% 的失传作品正被 Bottom Trawling 掠走，Scouts 逼近时她想到失传的 Cardenio，匆忙开车，下一段 Chapter 13 转瞬即至。
+Chapter 13 系列的一段：Thursday 带着 Pickwick 在 Swindon 的另一时段入园，发现 Day Player 只有视觉模拟的嗅觉且任务只剩五段十三；她在 WATFORD 遇到被删改的送餐人初稿，得知约 5% 的失传作品正被 Bottom Trawling 掠走，Scouts 逼近时她想到失传的 Cardenio，匆忙开车，下一段 Chapter 13 转瞬即至。

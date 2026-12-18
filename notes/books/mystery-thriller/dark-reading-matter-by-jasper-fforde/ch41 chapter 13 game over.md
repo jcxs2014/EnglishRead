@@ -6,8 +6,8 @@ modified: "2026-12-18"
 # 41. Chapter 13: Game Over
 
 ## 本章导航
-- **一句话概括**：最后一段 Chapter 13：Thursday 与 Young Thursday 被上传倒计时逼到只剩五十八秒，用"Subplot Resolve"情节榴弹召来 Wingco 的 Lancaster 轰炸机；Roger Thatt 与叛变的 Muse Antikytheria 在计时器剩八秒时被炸弹正面命中、化为原子。Thursday 目送 Wingco 与 Gavin 返航"中立 Wales"，Calliope 与 Thalia 现身致谢，宣布把 Antikytheria 从文学史中追溯删除，并以《第五号屠宰场》级别的灵感酬谢 Thursday——她报出的真名是 Landen Parke-Laine，最后要求带一样东西出去。
-- **情感弧线位置**：九段 Chapter 13 的终章。从濒死、视线模糊的绝望，到轰炸机出现与炸弹命中的逆转，再到 Muses 致谢时的温暖，收在一句未说出口的请求上。
+- **一句话概括**：Chapter 13 系列的一段：Thursday 与 Young Thursday 被上传倒计时逼到只剩五十八秒，用"Subplot Resolve"情节榴弹召来 Wingco 的 Lancaster 轰炸机；Roger Thatt 与叛变的 Muse Antikytheria 在计时器剩八秒时被炸弹正面命中、化为原子。Thursday 目送 Wingco 与 Gavin 返航"中立 Wales"，Calliope 与 Thalia 现身致谢，宣布把 Antikytheria 从文学史中追溯删除，并以《第五号屠宰场》级别的灵感酬谢 Thursday——她报出的真名是 Landen Parke-Laine，最后要求带一样东西出去。
+- **情感弧线位置**：Chapter 13 系列的终章。从濒死、视线模糊的绝望，到轰炸机出现与炸弹命中的逆转，再到 Muses 致谢时的温暖，收在一句未说出口的请求上。
 - **线索结构**：三条汇总：五十八秒到八秒的上传倒计时；Wingco 与机组驾机归来（三号引擎冒烟、Gavin 坐机枪塔）并炸毁 Trawlers；Muses 的认可与酬谢——以及 Thursday 用 Landen 的名字领赏的伏笔与"带走一样东西"的请求。
 - **人物弧线**：Thursday 在身体衰竭中保持清醒，最后以丈夫的名字应答；Young Thursday 用遗忘唤回她记忆里的武器并果断扔出；Wingco 与 Gavin 自空中完成"最重要的任务"；Calliope 与 Thalia 放下身段道谢，Terpsichore 还在抱怨。
 - **叙事手法**：题记这次出自《The Great Samuel Pepys Fiasco》的 Missing Chapter，解释"有九本书"；正文用支离破碎的感官描写写濒死，用"dark confetti"与"homesick moles"等比喻写轰炸，结尾以省略号托出没说出的请求。
@@ -92,4 +92,4 @@ modified: "2026-12-18"
 | mammoth win | 巨大的胜利 | This is a mammoth win and you will not find me ungrateful. |
 
 ## 一句话总结
-最后一段 Chapter 13：倒计时只剩五十八秒时，Young Thursday 用遗忘唤回 Thursday 记忆里的"Subplot Resolve"榴弹，召来 Wingco 的轰炸机在八秒的瞬间炸死 Roger Thatt 与叛变 Muse；Wingco 和 Gavin 完成轰炸后飞向中立 Wales，Calliope 与 Thalia 致谢并许以《第五号屠宰场》级别的灵感，Thursday 却报出 Landen Parke-Laine 的名字，最后提出"想带一样东西出去"。
+Chapter 13 系列的一段：倒计时只剩五十八秒时，Young Thursday 用遗忘唤回 Thursday 记忆里的"Subplot Resolve"榴弹，召来 Wingco 的轰炸机在八秒的瞬间炸死 Roger Thatt 与叛变 Muse；Wingco 和 Gavin 完成轰炸后飞向中立 Wales，Calliope 与 Thalia 致谢并许以《第五号屠宰场》级别的灵感，Thursday 却报出 Landen Parke-Laine 的名字，最后提出"想带一样东西出去"。

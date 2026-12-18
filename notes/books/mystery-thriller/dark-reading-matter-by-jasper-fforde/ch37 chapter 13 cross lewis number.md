@@ -6,8 +6,8 @@ modified: "2026-12-18"
 # 37. Chapter 13: Cross Lewis Number
 
 ## 本章导航
-- **一句话概括**：第五段 Chapter 13：Thursday 与 Landen、Friday 一同出现在开往 ChronoGuard 地区办公室的 16 号电车上，她解释自己只是暂借 Landen 外形的 Day Player。下车后她来到 Field of Memories，看到无数墓碑与多台巨大的 Trawler 正在刮取被遗忘的记忆；她确认存在抵抗却没见到 Muse 或 Thatt。她试着"像 Landen 那样想"，引来了年幼的 Thursday Next 并证明两人是同一个人的两半；Young Thursday 告诉她下一步是 "Lap of the Gods"，并说 Roger Thatt 背后有 Rogue Muse、另有友好 Muse 想阻止他们，答应同行。Thursday 回到电车，Friday 祝她成功。
-- **情感弧线位置**：第五段 Chapter 13。从回到旧日的家庭温情与性别错位笑料开场，转为目睹 Trawler 的震动和自我怀疑，在与年幼自己的相认中到达情感高点，最后以家人的鼓励与电车启程收束。
+- **一句话概括**：Chapter 13 系列的一段：Thursday 与 Landen、Friday 一同出现在开往 ChronoGuard 地区办公室的 16 号电车上，她解释自己只是暂借 Landen 外形的 Day Player。下车后她来到 Field of Memories，看到无数墓碑与多台巨大的 Trawler 正在刮取被遗忘的记忆；她确认存在抵抗却没见到 Muse 或 Thatt。她试着"像 Landen 那样想"，引来了年幼的 Thursday Next 并证明两人是同一个人的两半；Young Thursday 告诉她下一步是 "Lap of the Gods"，并说 Roger Thatt 背后有 Rogue Muse、另有友好 Muse 想阻止他们，答应同行。Thursday 回到电车，Friday 祝她成功。
+- **情感弧线位置**：Chapter 13 系列的一段。从回到旧日的家庭温情与性别错位笑料开场，转为目睹 Trawler 的震动和自我怀疑，在与年幼自己的相认中到达情感高点，最后以家人的鼓励与电车启程收束。
 - **线索结构**：三条并行：Field of Memories 的墓碑景观与 Trawler 的掠夺（表盘半满、骑兵巡逻、残存的抵抗）；Young Thursday 作为 Thursday 丢失的童年与成年记忆，两人各持一半互补；Roger Thatt 背后有 Rogue Muse 与 Topside 科技公司联手，另有友好的 Muse 想要阻止，而那天赋被通过"不会写作"的骗局驯服。
 - **人物弧线**：Thursday 从被误认作 Landen 的尴尬转为主动借他的视角思考；Young Thursday 自信、机敏而带点淘气，先考验再相认；Friday 一句"你会搞定"显出少年对母亲的体贴。
 - **叙事手法**：题记继续拿标题开玩笑；正文先用家庭对话和"低沉男声"制造身份喜剧，再把 Field of Memories 写成无边墓园与机械收割的视觉化画面，最后用记忆问答（Prudence 与另外五只小狗的名字）做成一场身份认证仪式，收束回电车日常。
@@ -92,4 +92,4 @@ modified: "2026-12-18"
 | chapter titles | 章节标题 | The chapter titles get odder and odder. |
 
 ## 一句话总结
-第五段 Chapter 13：Thursday 借 Landen 的外形和 Landen、Friday 同乘 16 号电车，在 Field of Memories 见到 Trawler 刮取失落记忆；她借着"像 Landen 那样想"召来年幼的自己，用 Prudence 等小狗名字验证彼此是同一人，得知 Roger Thatt 背后有 Rogue Muse 和 Topside 科技公司掠夺灵感，告别时 Friday 对她说"妈，你会搞定的"。
+Chapter 13 系列的一段：Thursday 借 Landen 的外形和 Landen、Friday 同乘 16 号电车，在 Field of Memories 见到 Trawler 刮取失落记忆；她借着"像 Landen 那样想"召来年幼的自己，用 Prudence 等小狗名字验证彼此是同一人，得知 Roger Thatt 背后有 Rogue Muse 和 Topside 科技公司掠夺灵感，告别时 Friday 对她说"妈，你会搞定的"。
