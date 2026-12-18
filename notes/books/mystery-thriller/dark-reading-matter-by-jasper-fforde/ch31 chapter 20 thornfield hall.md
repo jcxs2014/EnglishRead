@@ -13,23 +13,23 @@ modified: "2026-12-18"
 - **叙事手法**：用对话交代设定与战况，用 Geordie 方言拼写做喜剧调剂，以精确时间点与动作细节推进潜入；屋顶对峙靠短句与信息反转加速，结尾以跳楼和 Heat-Ray 的火光留悬念。
 
 ## 精读
-> **原句 1:** "An inactive Day Player blinked their eyes once every minute and did most of the basic facial expressions every half hour. On the hour they recited the Goliath Employee’s Declaration of Conformity and every twenty-four hours shivered violently for eight minutes. All of this was part of their internal self-maintenance regime, something that made them seem alive, something they could never be."
-**中文理解**：待机状态的 Day Player 每分钟眨一次眼，每半小时做出大部分基本表情；每到整点就背诵 Goliath 员工的《遵约宣言》，每二十四小时还要剧烈颤抖八分钟。这些都是它们内部自我维护程序的一部分，让它们看起来像活着，而它们永远不可能真正活着。
-**关键词**：inactive Day Player / blinked their eyes / Declaration of Conformity / shivered violently / self-maintenance regime / seem alive
-**为什么这样写**：把仿生替代品的“日常动作”排成一张精确时刻表，每分钟、每半小时、整点、每二十四小时，机械规律反而暴露它们没有生命；末句用两个 something 的重复，把拟人外观与空洞内核并置，冷幽默里带着凉意。
-**读者视角提示**：记住这套待机程序：会眨眼、会背书、会发抖，却只是内部维护；“看起来活着”与“永远不能活着”之间的落差是这段的核心。
-
-> **原句 2:** "“We could have them killed,” said Mr. Pipsqueak in all seriousness, “very quietly with none of it ever coming back to us. They’d die in their sleep of an undiagnosed heart condition.”"
+> **原句 1:** "“We could have them killed,” said Mr. Pipsqueak in all seriousness, “very quietly with none of it ever coming back to us. They’d die in their sleep of an undiagnosed heart condition.”"
 **中文理解**：Pipsqueak 先生一本正经地提议，干脆把那些人杀掉，做得非常安静、永远不牵连到 Goliath；让他们在睡梦中死于未确诊的心脏病。
 **关键词**：have them killed / in all seriousness / very quietly / undiagnosed heart condition
 **为什么这样写**：用“in all seriousness”点亮整句，荒唐的暗杀方案被当成严肃业务提议；“very quietly”和“none of it ever coming back to us”像在核算风险与成本，杀人被降格成一项流程选项，黑色幽默因此显得冷。
 **读者视角提示**：留意他提议时的口吻；一个把暗杀说得像在谈采购的人，接下来怎样处理“不做了”的指令也值得看。
 
-> **原句 3:** "“No . . . more . . . corporate-sanctioned murder,” he muttered as he wrote it down in the same manner one might if switching from skimmed to semi-skimmed milk. “What about non-lethal coercive beatings to ensure compliance?”"
+> **原句 2:** "“No . . . more . . . corporate-sanctioned murder,” he muttered as he wrote it down in the same manner one might if switching from skimmed to semi-skimmed milk. “What about non-lethal coercive beatings to ensure compliance?”"
 **中文理解**：Pipsqueak 一边嘟囔“不再……有……公司批准的谋杀”，一边把这句话记进随身笔记本，写字的语气就像从半脱脂牛奶换成全脱脂牛奶那样寻常；紧接着他问，那“非致命胁迫性殴打”还要不要保留，用来确保服从？
 **关键词**：corporate-sanctioned murder / muttered / skimmed to semi-skimmed milk / non-lethal coercive beatings
 **为什么这样写**：把取消谋杀与更换牛奶放在同一句里比较，日常消费选择的平淡语气取消了杀人的重量，这是冷面黑色幽默最锋利的一笔；“No . . . more . . .”的停顿假装他在克制，实际只是机械记录。
 **读者视角提示**：重点看他记完以后马上追问的那句“非致命胁迫性殴打”——取消谋杀并没有改变他的思路。
+
+> **原句 3:** "An inactive Day Player blinked their eyes once every minute and did most of the basic facial expressions every half hour. On the hour they recited the Goliath Employee’s Declaration of Conformity and every twenty-four hours shivered violently for eight minutes. All of this was part of their internal self-maintenance regime, something that made them seem alive, something they could never be."
+**中文理解**：待机状态的 Day Player 每分钟眨一次眼，每半小时做出大部分基本表情；每到整点就背诵 Goliath 员工的《遵约宣言》，每二十四小时还要剧烈颤抖八分钟。这些都是它们内部自我维护程序的一部分，让它们看起来像活着，而它们永远不可能真正活着。
+**关键词**：inactive Day Player / blinked their eyes / Declaration of Conformity / shivered violently / self-maintenance regime / seem alive
+**为什么这样写**：把仿生替代品的“日常动作”排成一张精确时刻表，每分钟、每半小时、整点、每二十四小时，机械规律反而暴露它们没有生命；末句用两个 something 的重复，把拟人外观与空洞内核并置，冷幽默里带着凉意。
+**读者视角提示**：记住这套待机程序：会眨眼、会背书、会发抖，却只是内部维护；“看起来活着”与“永远不能活着”之间的落差是这段的核心。
 
 > **原句 4:** "“It’s very odd,” he said after a moment’s thought, “but I won’t mind the fifty percent reduction when all this is over. I felt complete then and I know I will again.”"
 **中文理解**：他想了想说，这种感觉很奇怪，但他不介意等一切结束后再减掉那百分之五十；那时候他觉得自己是完整的，也知道自己还会再次完整。
