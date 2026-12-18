@@ -48,7 +48,7 @@
 | ch34 | Chapter 13: Mount Pleasant | 8 | ✅ rc=0 | see git log |
 | ch35 | Chapter 13: Reservoir near the Church of St. Stephen | 2 | ✅ rc=0 | see git log |
 | ch36 | Chapter 13: Milton | 6 | ✅ rc=0 | see git log |
-| ch37 | Chapter 13: Cross Lewis Number | | ⏳ | |
+| ch37 | Chapter 13: Cross Lewis Number | 9 | ✅ rc=0 | see git log |
 | ch38 | Chapter 13: 14th May 1931 | 7 | ✅ rc=0 | see git log |
 | ch39 | Chapter 13: A Penguin | | ⏳ | |
 | ch40 | Chapter 13: Thatt Man Out | 4 | ✅ rc=0 | see git log |
