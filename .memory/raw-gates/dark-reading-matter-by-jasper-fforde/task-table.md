@@ -34,7 +34,7 @@
 | ch20 | Chapter 17: Arctic Roll | | ⏳ | |
 | ch21 | Chapter 18: Lola Resurget | | ⏳ | |
 | ch22 | Chapter 19: Model Village | 6 | ✅ rc=0 | see git log |
-| ch23 | Chapter 20: Philaticide | | ⏳ | |
+| ch23 | Chapter 20: Philaticide | 10 | ✅ rc=0 | see git log |
 | ch24 | Chapter 21: End of Watch | 12 | ✅ rc=0 | see git log |
 | ch25 | Email | 4 | ✅ rc=0 | see git log |
 | ch26 | Sunday 16th February 2025 | | ⏳ | |
@@ -53,7 +53,7 @@
 | ch39 | Chapter 13: A Penguin | 11 | ✅ rc=0 | see git log |
 | ch40 | Chapter 13: Thatt Man Out | 4 | ✅ rc=0 | see git log |
 | ch41 | Chapter 13: Game Over | 9 | ✅ rc=0 | see git log |
-| ch42 | Chapter 22: Wantage Has Fallen | | ⏳ | |
+| ch42 | Chapter 22: Wantage Has Fallen | 11 | ✅ rc=0 | see git log |
 | ch43 | Chapter 23: Gods from the Machine | 8 | ✅ rc=0 | see git log |
 | ch44 | Chapter 28: Gone Girl | | ⏳ | |
 | 00_ 三篇 | — | | ⏳ | |

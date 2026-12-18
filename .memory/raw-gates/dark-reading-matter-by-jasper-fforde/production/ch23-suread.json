@@ -1,0 +1,55 @@
+{
+ "book": "dark-reading-matter-by-jasper-fforde",
+ "chapter": "ch23",
+ "text": "notes/books/mystery-thriller/dark-reading-matter-by-jasper-fforde/text/ch23_chapter_20_philaticide.txt",
+ "facts": [
+  {
+   "fact": "题记说集邮曾被视为最文雅的消遣，并拿 Al Capone 与 1867 年邮票扯上关系",
+   "anchor": "Stamp collecting was considered the most polite of pastimes",
+   "start": 57,
+   "end": 116
+  },
+  {
+   "fact": "去 Phlegethon 家的路上先经过被记者占据的 Shakesmania",
+   "anchor": "The route to Phlegethon’s house took us past Shakesmania",
+   "start": 428,
+   "end": 484
+  },
+  {
+   "fact": "门柱上有一块铜牌，标明 Phlegethon Hades 是集邮家",
+   "anchor": "There was even a brass plaque on one of the gate posts",
+   "start": 959,
+   "end": 1013
+  },
+  {
+   "fact": "Thursday 进到门厅首先注意到的是数量多得反常的镜子",
+   "anchor": "the first thing I noticed was the overabundance of mirrors.",
+   "start": 3016,
+   "end": 3075
+  },
+  {
+   "fact": "镜子上用反写字迹刻着 today everything comes to an end",
+   "anchor": "Scratched on the mirror in reverse writing were the words",
+   "start": 5777,
+   "end": 5834
+  },
+  {
+   "fact": "Thursday 把手伸进镜中旅馆浴室，取回了 Landen 的发刷",
+   "anchor": "I grew bolder, picked up Landen’s hairbrush",
+   "start": 6378,
+   "end": 6421
+  },
+  {
+   "fact": "厨房地板上的尸体确认是 Phlegethon，已死约一周",
+   "anchor": "It was Phlegethon, and he had been dead for the best part of perhaps a week.",
+   "start": 10243,
+   "end": 10319
+  },
+  {
+   "fact": "Thursday 说他们追错了 Hades，真正的幕后是 Acheron",
+   "anchor": "We’ve been chasing the wrong Hades.",
+   "start": 10928,
+   "end": 10963
+  }
+ ]
+}
