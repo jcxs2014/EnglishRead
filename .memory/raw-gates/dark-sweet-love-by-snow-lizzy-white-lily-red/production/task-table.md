@@ -25,7 +25,7 @@
 | 09 | ch09_capitolo_7_il_prezzo_del_natale.txt | ch09 the price of christmas.md | 09. Capitolo 7 — Il prezzo del Natale | ✅ chapter.sh rc=0（10 块） | 968dab96c |
 | 10 | ch10_capitolo_8_natale_al_cimitero_che_bel_pe.txt | ch10 christmas at the cemetery.md | 10. Capitolo 8 — Natale al cimitero, che bel pensiero | ✅ chapter.sh rc=0（10 块） | 968dab96c |
 | 11 | ch11_capitolo_9_la_voce_del_natale_passato.txt | ch11 voice of christmas past.md | 11. Capitolo 9 — La voce del Natale passato | ✅ chapter.sh rc=0（10 块） | 968dab96c |
-| 12 | ch12_capitolo_10_lo_spirito_del_natale_passat.txt | ch12 spirit of christmas past.md | 12. Capitolo 10 — Lo spirito del Natale passato | ⏳ | |
+| 12 | ch12_capitolo_10_lo_spirito_del_natale_passat.txt | ch12 spirit of christmas past.md | 12. Capitolo 10 — Lo spirito del Natale passato | ✅ chapter.sh rc=0（10 块） | 421c5a928 |
 | 13 | ch13_capitolo_11_fantasmi_di_natale_alla_geor.txt | ch13 christmas ghosts at george ariot.md | 13. Capitolo 11 — Fantasmi di Natale alla George Ariot | ⏳ | |
 | 14 | ch14_capitolo_12_natale_in_trappola.txt | ch14 christmas in a trap.md | 14. Capitolo 12 — Natale in trappola | ⏳ | |
 | 15 | ch15_capitolo_13_il_canto_di_natale.txt | ch15 the christmas carol.md | 15. Capitolo 13 — Il canto di Natale | ⏳ | |
