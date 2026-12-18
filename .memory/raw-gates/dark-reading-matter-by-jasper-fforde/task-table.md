@@ -36,7 +36,7 @@
 | ch22 | Chapter 19: Model Village | | ⏳ | |
 | ch23 | Chapter 20: Philaticide | | ⏳ | |
 | ch24 | Chapter 21: End of Watch | | ⏳ | |
-| ch25 | Email | | ⏳ | |
+| ch25 | Email | 4 | ✅ rc=0 | see git log |
 | ch26 | Sunday 16th February 2025 | | ⏳ | |
 | ch27 | Chapter 18: Goliath Resurget | | ⏳ | |
 | ch28 | Chapter 19: The CEO | | ⏳ | |

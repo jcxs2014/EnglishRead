@@ -1,0 +1,55 @@
+{
+ "book": "dark-reading-matter-by-jasper-fforde",
+ "chapter": "ch25",
+ "text": "notes/books/mystery-thriller/dark-reading-matter-by-jasper-fforde/text/ch25_email.txt",
+ "facts": [
+  {
+   "fact": "这封邮件由 Janklow and Nesbit 的 Will Francis 发出",
+   "anchor": "From: Will Francis, Janklow and Nesbit",
+   "start": 11,
+   "end": 49
+  },
+  {
+   "fact": "邮件发送时间为 2025 年 1 月 13 日星期一 12:01",
+   "anchor": "Sent: Monday, January 13, 2025 12:01 PM",
+   "start": 52,
+   "end": 91
+  },
+  {
+   "fact": "Will 说没把 Jasper 想弃坑的“绝对化”态度原样转达给 Jo 和 Juliet",
+   "anchor": "but I did not share with them your sense of “absolutism”",
+   "start": 274,
+   "end": 330
+  },
+  {
+   "fact": "Will 由此想起《Early Riser》也曾被搁置后最终完成",
+   "anchor": "I’m reminded of “Early Riser” in this respect",
+   "start": 448,
+   "end": 493
+  },
+  {
+   "fact": "Hodder 与 Soho Press 表示愿意“无论多久都等”",
+   "anchor": "they tell me they are very much of the “however long it takes” school of mind",
+   "start": 586,
+   "end": 663
+  },
+  {
+   "fact": "Will 建议 Jasper 先休息一个月再重新评估",
+   "anchor": "why not take a month off and see how things are looking then?",
+   "start": 968,
+   "end": 1029
+  },
+  {
+   "fact": "Will 提议先读 Jasper 已写的部分再商量",
+   "anchor": "If you like I can have a read of what you’ve done so far and we can discuss?",
+   "start": 1098,
+   "end": 1174
+  },
+  {
+   "fact": "Will 询问 Mari 是否读过以及她的看法",
+   "anchor": "Has Mari read it? What does she think?",
+   "start": 1177,
+   "end": 1215
+  }
+ ]
+}
