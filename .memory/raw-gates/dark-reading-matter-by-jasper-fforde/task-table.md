@@ -31,7 +31,7 @@
 | ch17 | Chapter 14: Substation Hotel | 11 | ✅ rc=0 | see git log |
 | ch18 | Chapter 15: Married Before | 8 | ✅ rc=0 | see git log |
 | ch19 | Chapter 16: Roger Thatt | 8 | ✅ rc=0 | see git log |
-| ch20 | Chapter 17: Arctic Roll | | ⏳ | |
+| ch20 | Chapter 17: Arctic Roll | 11 | ✅ rc=0 | see git log |
 | ch21 | Chapter 18: Lola Resurget | 9 | ✅ rc=0 | see git log |
 | ch22 | Chapter 19: Model Village | 6 | ✅ rc=0 | see git log |
 | ch23 | Chapter 20: Philaticide | 10 | ✅ rc=0 | see git log |
