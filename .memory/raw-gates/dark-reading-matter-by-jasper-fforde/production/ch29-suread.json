@@ -1,0 +1,55 @@
+{
+ "book": "dark-reading-matter-by-jasper-fforde",
+ "chapter": "ch29",
+ "text": "notes/books/mystery-thriller/dark-reading-matter-by-jasper-fforde/text/ch29_chap29.txt",
+ "facts": [
+  {
+   "fact": "篇题是 Dark Reading Matter Playlist",
+   "anchor": "Dark Reading Matter Playlist",
+   "start": 0,
+   "end": 28
+  },
+  {
+   "fact": "副标题为 AKA: The 4th Wall Remix",
+   "anchor": "AKA: The 4th Wall Remix",
+   "start": 65,
+   "end": 88
+  },
+  {
+   "fact": "第一首是 Puccini 的 Preludio Sinfonico",
+   "anchor": "Preludio Sinfonico - Puccini",
+   "start": 91,
+   "end": 119
+  },
+  {
+   "fact": "第二首是 De-Phazz 的 The Mambo Craze",
+   "anchor": "“The Mambo Craze” - De-Phazz",
+   "start": 122,
+   "end": 150
+  },
+  {
+   "fact": "列表中部有 Enigma 的 Sadeness (Part 1)",
+   "anchor": "“Sadeness (Part 1)” - Enigma",
+   "start": 282,
+   "end": 310
+  },
+  {
+   "fact": "靠后出现 Pump Up the Jam",
+   "anchor": "“Pump Up the Jam” - Felly and Technotronic",
+   "start": 586,
+   "end": 628
+  },
+  {
+   "fact": "有 Black Eyed Peas 的 Where Is the Love?",
+   "anchor": "“Where Is the Love?” - Black Eyed Peas",
+   "start": 692,
+   "end": 730
+  },
+  {
+   "fact": "最后一首是 Mark Ronson and Raye 的 Suzanne",
+   "anchor": "“Suzanne” - Mark Ronson and Raye",
+   "start": 892,
+   "end": 924
+  }
+ ]
+}
