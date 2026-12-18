@@ -51,7 +51,7 @@
 | ch37 | Chapter 13: Cross Lewis Number | | ⏳ | |
 | ch38 | Chapter 13: 14th May 1931 | | ⏳ | |
 | ch39 | Chapter 13: A Penguin | | ⏳ | |
-| ch40 | Chapter 13: Thatt Man Out | | ⏳ | |
+| ch40 | Chapter 13: Thatt Man Out | 4 | ✅ rc=0 | see git log |
 | ch41 | Chapter 13: Game Over | | ⏳ | |
 | ch42 | Chapter 22: Wantage Has Fallen | | ⏳ | |
 | ch43 | Chapter 23: Gods from the Machine | | ⏳ | |
