@@ -45,7 +45,7 @@
 | ch31 | Chapter 20: Thornfield Hall | | ⏳ | |
 | ch32 | Chapter 21: Being Landen | | ⏳ | |
 | ch33 | Chapter 13: The Church at Capel-y-ffin | 7 | ✅ rc=0 | see git log |
-| ch34 | Chapter 13: Mount Pleasant | | ⏳ | |
+| ch34 | Chapter 13: Mount Pleasant | 8 | ✅ rc=0 | see git log |
 | ch35 | Chapter 13: Reservoir near the Church of St. Stephen | 2 | ✅ rc=0 | see git log |
 | ch36 | Chapter 13: Milton | 6 | ✅ rc=0 | see git log |
 | ch37 | Chapter 13: Cross Lewis Number | | ⏳ | |
