@@ -1,0 +1,55 @@
+{
+ "book": "dark-sweet-love-by-snow-lizzy-white-lily-red",
+ "chapter": "ch05",
+ "text": "notes/books/novels/dark-sweet-love-by-snow-lizzy-white-lily-red/text/ch05_capitolo_3_natale_senza_via_d_uscita.txt",
+ "facts": [
+  {
+   "fact": "日期是 12 月 19 日，距圣诞节还有六天，Ava 在日记体叙述里报时。",
+   "anchor": "Sei giorni al Natale",
+   "start": 790,
+   "end": 810
+  },
+  {
+   "fact": "Ava 昨天去了墓碑（本章未点名墓主），她认定 Nathan 因此在她桌上放了恐吓纸条。",
+   "anchor": "ieri sono andata alla lapide",
+   "start": 1088,
+   "end": 1116
+  },
+  {
+   "fact": "当天暴风雪压过全岛，电力与供暖在昨晚已恢复。",
+   "anchor": "la bufera di neve ha preso il sopravvento sull’intera isola oggi",
+   "start": 2060,
+   "end": 2124
+  },
+  {
+   "fact": "多年来没人敢竞选学生会代表去取代 Nathan，所以 Jamie 的参选只是打发无聊的玩笑。",
+   "anchor": "nessuno si è mai azzardato a candidarsi per prendere il posto di Nathan",
+   "start": 4984,
+   "end": 5055
+  },
+  {
+   "fact": "Ray 的父母每年圣诞都在墓地安排一顿令她厌烦的午餐；四人因此聊到今年只能困在学校过圣诞。",
+   "anchor": "I miei genitori a ogni Natale organizzano quel fastidioso pranzo al cimitero",
+   "start": 7078,
+   "end": 7154
+  },
+  {
+   "fact": "去年圣诞整周，Ava、Nathan、Damien、Esme 四人待在空无一人的三楼。",
+   "anchor": "Io, Nathan, Damien ed Esme abbiamo trascorso tutta la settimana qui sopra",
+   "start": 11696,
+   "end": 11769
+  },
+  {
+   "fact": "一向开朗的 Scott 反常紧张，手指不停摆弄一只银色 Zippo 打火机。",
+   "anchor": "sta giocherellando nervosamente con uno zippo argentato",
+   "start": 10239,
+   "end": 10294
+  },
+  {
+   "fact": "走廊红地毯上捡到的、刻着 S.T. 的银色 Zippo 属于 Scott Tavez。",
+   "anchor": "L’accendino appartiene a Scott Tavez.",
+   "start": 23822,
+   "end": 23859
+  }
+ ]
+}
