@@ -65,7 +65,7 @@ modified: "2026-12-18"
 **读者视角提示**：注意这是我在用话刺他，而不是在交代事实。听到“polizia”时别急着认定她真握有把柄，但她敢当面提警察，说明两人之间横着一件谁都不肯说破的事。
 > **原句 11:** "Alzo la testa e mi trovo davanti l’inserviente della scuola. Gavin Murray presta servizio alla George Ariot School da oltre dieci anni. Sulla sessantina, con la barba accennata sulle guance e sul mento, gli occhi di un marrone scuro e i capelli raccolti in un codino, da cui schizzano alcune ciocche che gli ricadono ai lati, è un uomo che trasuda grande forza."
 **中文理解**：我抬头撞见学校校工 Gavin Murray：他在 George Ariot School 干了十多年，六十岁上下，络腮胡，深褐色眼睛，头发扎成马尾、几缕散在脸侧，整个人透着股大力气。
-**关键词**：inserviente / Gavin Murray / oltre dieci anni / sessantina / codino
+**关键词**：l’inserviente / Gavin Murray / oltre dieci anni / sessantina / codino
 **为什么这样写**：一个刚碰撞的人被从左到右逐项写清：姓名、工龄、年龄、胡须、马尾、力气。超过十年的工龄与“trasuda grande forza”并列，让读者相信这个校工熟悉学校和这岛上的一切。
 **读者视角提示**：把“oltre dieci anni”记住——他比学生更久地待在这座学校，又是刚被我撞见的人；他后面提到的渡轮与天气，值得当成线索听。
 > **原句 12:** "Le stanze di noi borsisti, però, raccontano una storia del tutto diversa. La mia, per esempio, ospita solo un minuscolo letto con lenzuola bianche che devo lavare io stessa, in lavanderia. Non come quelli dei piani alti che hanno del personale apposito che fa il lavoro sporco al posto loro."

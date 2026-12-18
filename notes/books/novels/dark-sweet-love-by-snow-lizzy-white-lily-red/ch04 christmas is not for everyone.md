@@ -39,7 +39,7 @@ modified: "2026-12-18"
 
 **中文理解**：这段炫耀家世的训话搬出“我们”有几百年历史，说“你”不过是暴发户、家里的钱是“前天”才赚来的，永远攀不上他们的层次，还叫“你”把这句塞进空脑袋。
 
-**关键词**：secoli di storia / arricchita / livello / testa vuota
+**关键词**：secoli di storia / un’arricchita / livello / testa vuota
 
 **为什么这样写**：“secoli di storia” 与 “l’altro ieri” 的时间落差制造了生来高贵的感觉，把霸凌讲成阶层秩序；“la figlia di qualcuno” 把身份绑到“qualcuno”的钱上，“testa vuota” 收尾，争的成了血统与智力。
 
