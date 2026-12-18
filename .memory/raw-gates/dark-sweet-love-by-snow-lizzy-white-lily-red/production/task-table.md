@@ -32,9 +32,9 @@
 | 16 | ch16_capitolo_14_la_resa_dei_conti_di_natale.txt | ch16 christmas reckoning.md | 16. Capitolo 14 — La resa dei conti di Natale | ✅ chapter.sh rc=0（13 块） | 3c0c7a390 |
 | 17 | ch17_capitolo_15_le_ombre_del_natale_presente.txt | ch17 shadows of christmas present.md | 17. Capitolo 15 — Le ombre del Natale presente | ✅ chapter.sh rc=0（14 块） | 3c0c7a390 |
 | 18 | ch18_capitolo_16_lo_spettro_del_natale_presen.txt | ch18 spectre of christmas present.md | 18. Capitolo 16 — Lo Spettro del Natale presente | ✅ chapter.sh rc=0（10 块） | 3c0c7a390 |
-| 19 | ch19_capitolo_17_il_natale_delle_bugie.txt | ch19 the christmas of lies.md | 19. Capitolo 17 — Il Natale delle bugie | ⏳ | |
-| 20 | ch20_capitolo_18_come_innamorarsi_di_nuovo_de.txt | ch20 falling for my ex again at christmas.md | 20. Capitolo 18 — Come innamorarsi di nuovo del proprio ex a Natale solo perché ti salva la vita | ⏳ | |
-| 21 | ch21_capitolo_19_confessioni_di_natale.txt | ch21 christmas confessions.md | 21. Capitolo 19 — Confessioni di Natale | ⏳ | |
+| 19 | ch19_capitolo_17_il_natale_delle_bugie.txt | ch19 the christmas of lies.md | 19. Capitolo 17 — Il Natale delle bugie | ✅ chapter.sh rc=0（13 块） | e40707110 |
+| 20 | ch20_capitolo_18_come_innamorarsi_di_nuovo_de.txt | ch20 falling for my ex again at christmas.md | 20. Capitolo 18 — Come innamorarsi di nuovo del proprio ex a Natale solo perché ti salva la vita | ✅ chapter.sh rc=0（10 块） | e40707110 |
+| 21 | ch21_capitolo_19_confessioni_di_natale.txt | ch21 christmas confessions.md | 21. Capitolo 19 — Confessioni di Natale | ✅ chapter.sh rc=0（10 块） | e40707110 |
 | 22 | ch22_capitolo_20_dicevano_il_natale_pi_tranqu.txt | ch22 the quietest christmas ever.md | 22. Capitolo 20 — Dicevano: il Natale più tranquillo di sempre | ⏳ | |
 | 23 | ch23_capitolo_21_un_dolce_natale.txt | ch23 a sweet christmas.md | 23. Capitolo 21 — Un dolce Natale | ⏳ | |
 | 24 | ch24_capitolo_22_natale_sotto_la_luna.txt | ch24 christmas under the moon.md | 24. Capitolo 22 — Natale sotto la luna | ⏳ | |
