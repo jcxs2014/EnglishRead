@@ -21,9 +21,9 @@
 | ch07 | Chapter 5: Friday on Remand | 14 | ✅ rc=0 | see git log |
 | ch08 | Chapter 6: Library | 14 | ✅ rc=0 | see git log |
 | ch09 | Chapter 7: Spike | 14 | ✅ rc=0 | see git log |
-| ch10 | Chapter 8: Norman Johnson | | ⏳ | |
+| ch10 | Chapter 8: Norman Johnson | 10 | ✅ rc=0 | see git log |
 | ch11 | Previously, on Dark Reading Matter | 2 | ✅ rc=0 | see git log |
-| ch12 | Chapter 8: Norman Johnson (2) | | ⏳ | |
+| ch12 | Chapter 8: Norman Johnson (2) | 7 | ✅ rc=0 | see git log |
 | ch13 | Chapter 9: The Wingco | | ⏳ | |
 | ch14 | Chapter 10: Ashes | | ⏳ | |
 | ch15 | Chapter 11: Wantage Bound | | ⏳ | |
@@ -49,7 +49,7 @@
 | ch35 | Chapter 13: Reservoir near the Church of St. Stephen | 2 | ✅ rc=0 | see git log |
 | ch36 | Chapter 13: Milton | | ⏳ | |
 | ch37 | Chapter 13: Cross Lewis Number | | ⏳ | |
-| ch38 | Chapter 13: 14th May 1931 | | ⏳ | |
+| ch38 | Chapter 13: 14th May 1931 | 7 | ✅ rc=0 | see git log |
 | ch39 | Chapter 13: A Penguin | | ⏳ | |
 | ch40 | Chapter 13: Thatt Man Out | 4 | ✅ rc=0 | see git log |
 | ch41 | Chapter 13: Game Over | | ⏳ | |

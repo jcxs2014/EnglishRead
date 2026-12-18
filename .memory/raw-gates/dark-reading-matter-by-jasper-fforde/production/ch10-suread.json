@@ -1,0 +1,55 @@
+{
+ "book": "dark-reading-matter-by-jasper-fforde",
+ "chapter": "ch10",
+ "text": "notes/books/mystery-thriller/dark-reading-matter-by-jasper-fforde/text/ch10_chapter_8_norman_johnson.txt",
+ "facts": [
+  {
+   "fact": "Mrs. Danvers 卸下 Thursday 手枪的弹匣并检查枪膛，把枪扔进脚坑",
+   "anchor": "Mrs. Danvers dropped the magazine from my weapon",
+   "start": 1356,
+   "end": 1404
+  },
+  {
+   "fact": "坐进车里的来客是曾经追杀 Thursday 的 Minotaur",
+   "anchor": "The visitor was the Minotaur",
+   "start": 2077,
+   "end": 2105
+  },
+  {
+   "fact": "Minotaur 把一枚 Jurisfiction 徽章扔到 Thursday 面前",
+   "anchor": "he tossed his badge on the seat in front of me",
+   "start": 3689,
+   "end": 3735
+  },
+  {
+   "fact": "Minotaur 声称 Jurisfiction 管理层已换人、在职探员被重新分配",
+   "anchor": "been a change of management since you were there",
+   "start": 4106,
+   "end": 4154
+  },
+  {
+   "fact": "Minotaur 说开枪就开枪，一枪打中 Thursday 的大腿",
+   "anchor": "And that’s when he shot me, as he’d promised.",
+   "start": 6968,
+   "end": 7013
+  },
+  {
+   "fact": "Zhark 用 Zorch Death Ray 把 Minotaur 打成一团文本碎屑",
+   "anchor": "half-man-half-bull love child of King Minos and Pasiphae",
+   "start": 9765,
+   "end": 9821
+  },
+  {
+   "fact": "Princess 接过 Zorch 枪朝围上来的 Danvers 克隆人开火",
+   "anchor": "The Princess took the fifties-looking SF weapon",
+   "start": 12222,
+   "end": 12269
+  },
+  {
+   "fact": "光景淡去后 Thursday 发现自己回到 Uffington 与 Landen、孩子野餐的草地",
+   "anchor": "I was on the grass at Uffington",
+   "start": 15357,
+   "end": 15388
+  }
+ ]
+}
