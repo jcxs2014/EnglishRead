@@ -55,8 +55,6 @@ modified: "2026-12-18"
 **为什么这样写**：把商业请求写成一口气的长句：前半是要现金，后半是改造目标，既要替培根争名分，又把莎士比亚踩成卖纪念品的门面；“bagged commodities in Stratford”拿斯特拉特福的莎翁旅游商品开玩笑，显出宣传话术里刻薄的一面。
 **读者视角提示**：注意“credibility it requires”这个说法——先有想要说服别人的结论，再倒过来找设施和钱撑起它；这与前文认真做学问的旧标准正好相反。
 
-Wait: typo "a seriously attempt" should be "a serious attempt". Fix. Also "反过来" maybe. I'll fix now: "这与前文认真做学问的旧标准正好相反。" Good and avoid English typo.
-
 > **原句 8:** "“I’m sorry,” I said with considerable restraint, “I’m really not interested.”"
 **中文理解**：叙述者压着脾气，只回了一句“我不感兴趣”，拒绝了为公园写公关声明的请求。
 **关键词**：considerable restraint / really not interested
