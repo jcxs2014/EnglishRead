@@ -1,0 +1,55 @@
+{
+ "book": "dark-sweet-love-by-snow-lizzy-white-lily-red",
+ "chapter": "ch02",
+ "text": "notes/books/novels/dark-sweet-love-by-snow-lizzy-white-lily-red/text/ch02_prologo.txt",
+ "facts": [
+  {
+   "fact": "乔治·阿里奥特学校藏在苏格兰一座被遗忘的岛上。",
+   "anchor": "C’era una volta la George Ariot School, un collegio nascosto su un’isola dimenticata della Scozia.",
+   "start": 820,
+   "end": 918
+  },
+  {
+   "fact": "年学费约五万英镑，号称提供卓越课程。",
+   "anchor": "La retta annuale si aggirava sulle cinquantamila sterline",
+   "start": 1063,
+   "end": 1120
+  },
+  {
+   "fact": "学院用三个明显楼层强化阶级：底层奖学金生、中层新富、顶层贵族。",
+   "anchor": "Il collegio in sé era stato progettato per rimarcare le diverse classi sociali, con una divisione strutturale feroce su tre piani ben distinti.",
+   "start": 1294,
+   "end": 1437
+  },
+  {
+   "fact": "那年的暴风雪把圣诞假期变成冰雪监狱，一些学生被困且无路可逃。",
+   "anchor": "Quell’anno, una bufera trasformò le vacanze di Natale in una prigione di neve ghiacciata.",
+   "start": 2152,
+   "end": 2241
+  },
+  {
+   "fact": "三年前赢得该校奖学金的 Ellie Wallace 失踪，遗体从未找到。",
+   "anchor": "Una ragazza era scomparsa in quel luogo spaventoso. Il suo nome era Ellie Wallace e tre anni prima aveva vinto una borsa di studio per quella scuola maledetta.",
+   "start": 3780,
+   "end": 3939
+  },
+  {
+   "fact": "可是 Ellie 失踪的那晚并非独自一人，有谁和她在一起。",
+   "anchor": "Eppure, la sera della sua sparizione, Ellie non era sola: c’era qualcuno con lei.",
+   "start": 4039,
+   "end": 4120
+  },
+  {
+   "fact": "整整一年，所有人都对当局说没看见、没听见任何事。",
+   "anchor": "Nonostante ciò, per un anno intero, tutti avevano dichiarato alle autorità di non aver visto né sentito nulla.",
+   "start": 4121,
+   "end": 4231
+  },
+  {
+   "fact": "Ellie 以幽灵形态回来，敲响那些犯过自私与冷漠之人的门，给他们最后一次赎罪机会。",
+   "anchor": "È per tale ragione che Ellie tornò sotto forma di fantasma, bussando alle porte di coloro che avevano peccato di egoismo e indifferenza.",
+   "start": 4234,
+   "end": 4370
+  }
+ ]
+}
