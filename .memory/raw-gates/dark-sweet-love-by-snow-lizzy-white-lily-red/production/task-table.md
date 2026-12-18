@@ -15,7 +15,7 @@
 | ch | text | 精读 md | H1 | 状态 | commit |
 |---|---|---|---|---|---|
 | 01 | ch01_regolamento_della_george_ariot_school.txt | ch01 school rules.md | 01. Regolamento della George Ariot School | ✅ chapter.sh rc=0（2 块） | 591c4d0a3 |
-| 02 | ch02_prologo.txt | ch02 prologue.md | 02. Prologo | ✅ chapter.sh rc=0（4 块；建议 2–2 的 ⚠️偏离，非阻断） | PENDING |
+| 02 | ch02_prologo.txt | ch02 prologue.md | 02. Prologo | ✅ chapter.sh rc=0（4 块；建议 2–2 的 ⚠️偏离，非阻断） | 542208342 |
 | 03 | ch03_capitolo_1_il_natale_non_perdona.txt | ch03 christmas does not forgive.md | 03. Capitolo 1 — Il Natale non perdona | ⏳ | |
 | 04 | ch04_capitolo_2_natale_non_per_tutti_specialm.txt | ch04 christmas is not for everyone.md | 04. Capitolo 2 — Natale non è per tutti, specialmente non per me | ⏳ | |
 | 05 | ch05_capitolo_3_natale_senza_via_d_uscita.txt | ch05 no way out at christmas.md | 05. Capitolo 3 — Natale senza via d’uscita | ⏳ | |
