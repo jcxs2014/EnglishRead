@@ -45,7 +45,7 @@ modified: "2026-12-18"
 
 > **原句 6:** "Without them we’d just be . . . inky squiggles on a page. But just because we’re being written, it doesn’t necessarily follow we’re being read. It’s reading, not writing, that gives us life."
 **中文理解**：说话人解释读者才是真正施展魔法的人：读者诠释文字，把人物、深度、质感与情感灌进书里；没有读者，书页上只剩墨迹般的扭曲线条；但被写出来不等于被读，是阅读而非写作给了作品生命。
-**关键词**：Readers / interpret the prose / inky squiggles / being written / being read / gives us life
+**关键词**：inky squiggles / being written / being read / gives us life
 **为什么这样写**：这段把作者与读者的关系当作设定来讲道理，先把书写贬成 inky squiggles，再抬高阅读，为后面那场我们是否正被读的测试提供原理；It’s reading, not writing, that gives us life 用对照句式收束，把整段道理压成一句可记住的判词。
 **读者视角提示**：这段话把读者的作用抬到高于作者的位置；后面的剧情里，每当角色追问自己是否被读，都是在追问自己是否还活着。
 
@@ -63,7 +63,7 @@ modified: "2026-12-18"
 
 > **原句 9:** "The voice spoke again, only it wasn’t one voice, it was thousands—not all speaking at the same time, but at the same place, down the years and from every-where—whispered in libraries, out loud on buses, even in the street and coffee houses. Some in 2027, some in 2054 and one, the furthest we could hear, all the way from 2123 and on Mars."
 **中文理解**：那个声音又响起来，却不止一个声音，而是成千上万个声音：它们不约而同地在同一个地方、跨越岁月响起，从图书馆里的低语、公交车上的出声朗读，到街头与咖啡馆；有的来自 2027 年，有的来自 2054 年，最远的一个来自 2123 年的火星。
-**关键词**：not one voice / thousands / down the years / libraries / buses / coffee houses / 2123 / on Mars
+**关键词**：wasn’t one voice / thousands / down the years / libraries / buses / coffee houses / 2123 / on Mars
 **为什么这样写**：把朗读声具象成横跨几十上百年、散落在公交与咖啡馆里的声音，用时间与地点清单让跨越岁月的意象变得可听；把未来和火星写进同一口气里，荒诞感与壮阔感一起到位。
 **读者视角提示**：这串年份说明朗读声来自很远的未来；听到来自 2123 年火星的声音时，读者会意识到这些声音并不受当前时空限制。
 
