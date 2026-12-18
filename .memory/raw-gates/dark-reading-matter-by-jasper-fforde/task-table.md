@@ -55,6 +55,6 @@
 | ch41 | Chapter 13: Game Over | 9 | ✅ rc=0 | see git log |
 | ch42 | Chapter 22: Wantage Has Fallen | 11 | ✅ rc=0 | see git log |
 | ch43 | Chapter 23: Gods from the Machine | 8 | ✅ rc=0 | see git log |
-| ch44 | Chapter 28: Gone Girl | | ⏳ | |
+| ch44 | Chapter 28: Gone Girl | 15 | ✅ rc=0 | see git log |
 | 00_ 三篇 | — | | ⏳ | |
 | T1 自检 | — | | ⏳ | |
