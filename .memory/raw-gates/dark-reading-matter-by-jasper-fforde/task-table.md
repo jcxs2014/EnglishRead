@@ -46,7 +46,7 @@
 | ch32 | Chapter 21: Being Landen | | ⏳ | |
 | ch33 | Chapter 13: The Church at Capel-y-ffin | | ⏳ | |
 | ch34 | Chapter 13: Mount Pleasant | | ⏳ | |
-| ch35 | Chapter 13: Reservoir near the Church of St. Stephen | | ⏳ | |
+| ch35 | Chapter 13: Reservoir near the Church of St. Stephen | 2 | ✅ rc=0 | see git log |
 | ch36 | Chapter 13: Milton | | ⏳ | |
 | ch37 | Chapter 13: Cross Lewis Number | | ⏳ | |
 | ch38 | Chapter 13: 14th May 1931 | | ⏳ | |
