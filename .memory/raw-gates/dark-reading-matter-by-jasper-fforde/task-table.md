@@ -22,7 +22,7 @@
 | ch08 | Chapter 6: Library | | ⏳ | |
 | ch09 | Chapter 7: Spike | | ⏳ | |
 | ch10 | Chapter 8: Norman Johnson | | ⏳ | |
-| ch11 | Previously, on Dark Reading Matter | | ⏳ | |
+| ch11 | Previously, on Dark Reading Matter | 2 | ✅ rc=0 | see git log |
 | ch12 | Chapter 8: Norman Johnson (2) | | ⏳ | |
 | ch13 | Chapter 9: The Wingco | | ⏳ | |
 | ch14 | Chapter 10: Ashes | | ⏳ | |
