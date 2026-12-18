@@ -1,0 +1,55 @@
+{
+ "book": "dark-reading-matter-by-jasper-fforde",
+ "chapter": "ch09",
+ "text": "notes/books/mystery-thriller/dark-reading-matter-by-jasper-fforde/text/ch09_chapter_7_spike.txt",
+ "facts": [
+  {
+   "fact": "纳撒尼尔·“斯派克”·斯托克曾执掌 SpecOps-17 小队",
+   "anchor": "Stoker had once headed up the team at SpecOps-17",
+   "start": 464,
+   "end": 512
+  },
+  {
+   "fact": "斯蒂格把工具包放在台面上，用锯在护墙板上开洞",
+   "anchor": "Stig laid his tool bag on the counter",
+   "start": 9393,
+   "end": 9430
+  },
+  {
+   "fact": "斯派克小心取出一只红蜡封口的玻璃罐",
+   "anchor": "Spike gingerly withdrew a glass jar, sealed tightly with red wax",
+   "start": 11288,
+   "end": 11352
+  },
+  {
+   "fact": "斯派克选了一支音叉，在大腿上敲响后贴上罐口",
+   "anchor": "He selected one, whacked it on his thigh",
+   "start": 11596,
+   "end": 11636
+  },
+  {
+   "fact": "星期四告诉斯派克，星期五一周后上法庭",
+   "anchor": "He’ll be going to court in a week.",
+   "start": 10303,
+   "end": 10337
+  },
+  {
+   "fact": "斯派克从公文包递给星期四一盒子弹",
+   "anchor": "He handed me a box of cartridges from his briefcase",
+   "start": 23064,
+   "end": 23115
+  },
+  {
+   "fact": "房主说他们家没有也从未有过狗",
+   "anchor": "We don’t have a dog. We’ve never had a dog.",
+   "start": 24415,
+   "end": 24458
+  },
+  {
+   "fact": "星期四向斯派克坦白，弗列格顿·哈迪斯想杀她",
+   "anchor": "I think Phlegethon Hades is trying to kill me.",
+   "start": 21447,
+   "end": 21493
+  }
+ ]
+}

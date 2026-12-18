@@ -20,7 +20,7 @@
 | ch06 | Chapter 4: Jenny | 14 | ✅ rc=0 | see git log |
 | ch07 | Chapter 5: Friday on Remand | | ⏳ | |
 | ch08 | Chapter 6: Library | 14 | ✅ rc=0 | see git log |
-| ch09 | Chapter 7: Spike | | ⏳ | |
+| ch09 | Chapter 7: Spike | 14 | ✅ rc=0 | see git log |
 | ch10 | Chapter 8: Norman Johnson | | ⏳ | |
 | ch11 | Previously, on Dark Reading Matter | 2 | ✅ rc=0 | see git log |
 | ch12 | Chapter 8: Norman Johnson (2) | | ⏳ | |
