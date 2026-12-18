@@ -25,17 +25,17 @@ modified: "2026-12-18"
 **为什么这样写**：把一座住人的房子写成靠妄想和甲虫壳黏住的堆砌物，几个材料名词一口气排开，再配上"mostly rainproof"这种含糊说法，幽默来自夸张的精确，读者对"家"的想象立刻带上荒诞色彩。
 **读者视角提示**：这座宅子随时会出毛病，记住这一点，后面屋里发生的怪事就有了荒诞的土壤。
 
-> **原句 3:** "“The foetus would have a hard time finding somewhere to gestate,” I replied, “so no.” I paused, jamming my tongue into a hole in my jaw. “It’s this: I think I’ve lost a tooth.”"
-**中文理解**：对方猜她是不是怀孕了，她先回一句"胎儿恐怕很难找到地方着床"，所以不是；停顿间把舌头伸进牙床的空洞，才说出真正想讲的事：她觉得自己掉了一颗牙。
-**关键词**：foetus / gestate / jamming my tongue / lost a tooth
-**为什么这样写**：掉牙这种日常小插曲被放在一句夸张的生理玩笑之后，先岔开话题再落到正题；中间"用舌头顶住牙床空洞"的动作把发现变成可感的身体细节，读者的注意力跟着停在那道缺口上。
-**读者视角提示**：开头那句"so no"是顺着对方的猜测在打趣；她真正要宣布的是掉牙这件事。
-
-> **原句 4:** "Landen was my husband and father of my children, my best friend and confidant all rolled into one. I couldn’t imagine life without him, so never did. He was ex-military like me and still very occasionally a writer."
+> **原句 3:** "Landen was my husband and father of my children, my best friend and confidant all rolled into one. I couldn’t imagine life without him, so never did. He was ex-military like me and still very occasionally a writer."
 **中文理解**：叙述者介绍 Landen：他是她的丈夫、孩子们的父亲，也是她最好的朋友和倾诉对象；她无法想象没有他的生活，所以干脆从不去想。他曾和她一样是军人出身，如今偶尔还写写东西。
 **关键词**：my husband / father of my children / confidant / ex-military / occasionally a writer
 **为什么这样写**：几个身份一口气叠在一起，再用"从不去想"轻轻带过失去他的假设，亲密关系不靠抒情而靠这种回避来确认；补上军人履历和"偶尔写东西"，这个丈夫的形象便带着一点自嘲的松散。
 **读者视角提示**：Landen 不是过场人物，他既是配偶也是战友和倾听者；后面的早餐、掷镖和最后订酒店都有他出场。
+
+> **原句 4:** "“The foetus would have a hard time finding somewhere to gestate,” I replied, “so no.” I paused, jamming my tongue into a hole in my jaw. “It’s this: I think I’ve lost a tooth.”"
+**中文理解**：对方猜她是不是怀孕了，她先回一句"胎儿恐怕很难找到地方着床"，所以不是；停顿间把舌头伸进牙床的空洞，才说出真正想讲的事：她觉得自己掉了一颗牙。
+**关键词**：foetus / gestate / jamming my tongue / lost a tooth
+**为什么这样写**：掉牙这种日常小插曲被放在一句夸张的生理玩笑之后，先岔开话题再落到正题；中间"用舌头顶住牙床空洞"的动作把发现变成可感的身体细节，读者的注意力跟着停在那道缺口上。
+**读者视角提示**：开头那句"so no"是顺着对方的猜测在打趣；她真正要宣布的是掉牙这件事。
 
 > **原句 5:** "The entire property was surrounded by a high wall and security cameras, mostly to protect our daughter Tuesday’s intellectual property. She, like her great-uncle Mycroft Next, was one of the planet’s true geniuses and was always working on some exciting invention of dubious relevance but unassailable brilliance."
 **中文理解**：整处宅院被高墙和监控摄像头围起来，主要是为了保护女儿 Tuesday 的知识产权。她和叔公 Mycroft Next 一样是真正的天才，总在鼓捣一些关联不大但才华无可置疑的发明。

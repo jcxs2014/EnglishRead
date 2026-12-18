@@ -79,23 +79,23 @@ modified: "2026-12-18"
 **为什么这样写**：一句威胁连带着一个文学篡改清单，把私人仇怨升级成角色对"作者权限"的集体反抗；末尾的 "We have decided it" 用的是一群人的集体口吻，暗示背后还有同伙。
 **读者视角提示**：St. John Rivers 开出的和平条件是"恢复原版《简·爱》"，而 Thursday 如今已无法进入书里，这个矛盾将在他的决心与她的无力之间继续拉扯。
 
-> **原句 12:** "He picked up the pliers, took out his handkerchief and wiped the jaws, then showed me what he’d found—dried blood. “Okay, weird,” I said, “actually more than weird—but why the face?” He didn’t need to say anything as I suddenly knew where he was going with this. I probed the gap in my jaw with my tongue."
+> **原句 12:** "We stood in silence for a while, thoughtful. READ ALOUD: Hey, bozo in the uniform, tell her to keep Pickwick. “This might seem inappropriate,” said one of the other officers, “but is Pickwick in your next book? My husband is very fond of her.”"
+**中文理解**：大家安静地想了一会儿；这时脑中的朗读字体响起：喂，穿制服的笨蛋，告诉她别丢掉 Pickwick。另一名警官说这话也许不合时宜，但还是问 Pickwick 会不会出现在下一本书里，因为他丈夫非常喜欢她。
+**关键词**：READ ALOUD / bozo in the uniform / keep Pickwick / next book / very fond of her
+**为什么这样写**：先用片刻沉默喘口气，再让全大写的朗读指令和警员的问题前后呼应：声音要求保住 Pickwick，警员又替读者表达对它的喜爱。这把"读者的意愿"写成可以插进对话的力量，也提前解释 Thursday 为什么后来改了主意。
+**读者视角提示**：朗读指令这次说得非常具体——让 Pickwick 留下；警员的问题和 Millon 之前的提醒指向同一件事。
+
+> **原句 13:** "He picked up the pliers, took out his handkerchief and wiped the jaws, then showed me what he’d found—dried blood. “Okay, weird,” I said, “actually more than weird—but why the face?” He didn’t need to say anything as I suddenly knew where he was going with this. I probed the gap in my jaw with my tongue."
 **中文理解**：Landen 捡起钳子，掏出手帕擦净钳口，然后把发现的东西给 Thursday 看：干涸的血迹。她嘴硬说这很怪，甚至比怪还怪，接着问 Landen 为什么脸色不对；他没开口，她却突然明白他想说什么，用舌头探了探自己的牙床空洞。
 **关键词**：pliers / handkerchief / wiped the jaws / dried blood / gap in my jaw
 **为什么这样写**：作者先只给一件普通工具（钳子）和一小块干血，不直接说结论，让读者跟着 Thursday 一起从"东西上的血"联想到"我掉的那颗牙"；最后用舌尖探查牙洞的动作把两段线索接上，恐怖感来自日常物件。
 **读者视角提示**：这把钳子上有干血，而 Thursday 早上刚发现掉牙；虽然现在还不能确认两件事有关，但她的反应已经说明她在往那个方向想。
 
-> **原句 13:** "“I don’t think so,” he said and showed me a tiny piece of tooth enamel he’d found stuck to the pliers. “And these are Friday’s—he always engraves his initials onto his tools.”"
+> **原句 14:** "“I don’t think so,” he said and showed me a tiny piece of tooth enamel he’d found stuck to the pliers. “And these are Friday’s—he always engraves his initials onto his tools.”"
 **中文理解**：Landen 说不必怀疑，他指着钳子上粘着的一小块牙釉质给 Thursday 看；又说这钳子是 Friday 的——Friday 总会在自己的工具上刻上姓名缩写。
 **关键词**：tooth enamel / stuck to the pliers / Friday’s / engraves his initials / tools
 **为什么这样写**：牙釉质把"被偷牙"从猜想变成了物证，而钳子属于 Friday 又把嫌疑引向家里的人或能进 workshop 的人；两句话把家庭日常物件变成案件线索，读者开始替他们排查谁动过钳子。
 **读者视角提示**：牙釉质来自人的牙齿，钳子是 Friday 的；但这只能说明钳子从哪里来，不能直接说明是谁用了它。
-
-> **原句 14:** "We stood in silence for a while, thoughtful. READ ALOUD: Hey, bozo in the uniform, tell her to keep Pickwick. “This might seem inappropriate,” said one of the other officers, “but is Pickwick in your next book? My husband is very fond of her.”"
-**中文理解**：大家安静地想了一会儿；这时脑中的朗读字体响起：喂，穿制服的笨蛋，告诉她别丢掉 Pickwick。另一名警官说这话也许不合时宜，但还是问 Pickwick 会不会出现在下一本书里，因为他丈夫非常喜欢她。
-**关键词**：READ ALOUD / bozo in the uniform / keep Pickwick / next book / very fond of her
-**为什么这样写**：先用片刻沉默喘口气，再让全大写的朗读指令和警员的问题前后呼应：声音要求保住 Pickwick，警员又替读者表达对它的喜爱。这把"读者的意愿"写成可以插进对话的力量，也提前解释 Thursday 为什么后来改了主意。
-**读者视角提示**：朗读指令这次说得非常具体——让 Pickwick 留下；警员的问题和 Millon 之前的提醒指向同一件事。
 
 ## 本章词汇
 ### ⭐⭐⭐ 高级
