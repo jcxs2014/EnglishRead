@@ -1,0 +1,76 @@
+{
+  "chapter": "ch02",
+  "source": "text/ch02_novel_kick.txt",
+  "facts": [
+    {
+      "who": "Jasper Fforde（作者/叙述者）",
+      "did": "要求读者加入进来，才能让这部小说真正带劲",
+      "relations": "作者对读者直接发话",
+      "numbers_dates": "",
+      "anchor": "To really make this novel kick,",
+      "start": 16,
+      "end": 47
+    },
+    {
+      "who": "Jasper Fforde（作者/叙述者）",
+      "did": "说明朗读字体的样式，并要求读者无论身在公交、床上、咖啡馆还是火车上都立即朗读",
+      "relations": "作者向读者下达朗读指令",
+      "numbers_dates": "",
+      "anchor": "Wherever you are, you have to comply. Bus, bed, coffee shop, train.",
+      "start": 142,
+      "end": 209
+    },
+    {
+      "who": "Jasper Fforde（作者/叙述者）",
+      "did": "认定忠实读者会照做，并给出第一句朗读文本",
+      "relations": "作者称读者为忠实读者",
+      "numbers_dates": "",
+      "anchor": "READ ALOUD: OH MY GOODNESS, THEY’VE TRODDEN ON THE GIBBON.",
+      "start": 298,
+      "end": 356
+    },
+    {
+      "who": "Jasper Fforde（作者/叙述者）",
+      "did": "评价第一次朗读略显平淡，要求再试一次",
+      "relations": "作者对读者的朗读表现作出评价",
+      "numbers_dates": "",
+      "anchor": "Okay, that was a little lacklustre. Let’s try again:",
+      "start": 359,
+      "end": 411
+    },
+    {
+      "who": "Jasper Fforde（作者/叙述者）",
+      "did": "给出第二句朗读文本",
+      "relations": "作者继续引导读者朗读",
+      "numbers_dates": "",
+      "anchor": "READ ALOUD: I THINK HADDOCK’S MAKING A COMEBACK.",
+      "start": 414,
+      "end": 462
+    },
+    {
+      "who": "Jasper Fforde（作者/叙述者）",
+      "did": "称赞第二次朗读好多了，并号召正式开始",
+      "relations": "作者认可读者的朗读",
+      "numbers_dates": "",
+      "anchor": "Much better. Let’s get stuck in . . .",
+      "start": 465,
+      "end": 502
+    },
+    {
+      "who": "Jasper Fforde",
+      "did": "在文末署名",
+      "relations": "作者落款",
+      "numbers_dates": "Feb 2026",
+      "anchor": "Jasper Fforde",
+      "start": 505,
+      "end": 518
+    }
+  ],
+  "relations": [
+    "Jasper Fforde（叙述者/作者）—读者：直接对话，要求读者参与并大声朗读，评价其朗读表现，称其为忠实读者",
+    "Jasper Fforde—小说文本：以签名和日期落款，作为本书附加章节的作者"
+  ],
+  "numbers_dates": [
+    "Feb 2026"
+  ]
+}
