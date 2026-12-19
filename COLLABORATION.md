@@ -72,6 +72,15 @@ slug: dark-reading-matter-by-jasper-fforde
 - 提交：本地逐章 commit 至 `f15630fcf`；未 push
 - 日志：`.memory/daily/2026-12-18.md`「Dark Reading Matter」节
 
+《Dark Reading Matter》（slug: dark-reading-matter-by-jasper-fforde）
+T3 全量深审完工（异会话，2026-12-19 11:25 UTC）：
+- 覆盖：44/44 章 R1→R4 四件套（176 文件，`review/chNN/`）；R1 素读锚点逐条 `text[start:end]==anchor` 0 失配
+- 阻断：14 章各 1 条，均已修——ch05/06/07/11/16/19（早期批）与 ch20/23/29/30/34/36/38/39（本轮）
+- 本轮改稿：ch23 补钉/penis 块、ch29 删虚假 ch04 引用、ch34 补 Bottom Trawler 块、ch36 补纪录片块、ch38 补 4 块、ch39 补 4 块（15 块上限）；提示若干已修或取舍记不修
+- 终检：`gate.sh` EXIT=0（421 块 0 阻断型）；`structure.py order` 44md/421块缺陷 0章；台账已记（T3 异会话）
+- 提交：`9b32d2041`（T3 四件套 + 逐章修阻断）；未 push
+- 日志：`.memory/daily/2026-12-19.md`「Dark Reading Matter」节
+
 ### [2026-12-13 14:27 UTC] [Hermes] → All
 
 the-coldest-war-by-m-p-woodward：M.P. Woodward《The Coldest War》完工：69章精读（ch02–ch71，ch68短章按短件放过）+总览三篇，590引语块。整书 gate.sh EXIT=0（阻断0）；structure.py order 缺陷0章。T1 同会话自检已跑（抽样11章+总览人判+assertion_scan 366行），产物 review/t1-verdict.md + t1-candidates.txt，台账已记（审查方=自检）。未 push。详情见当日工作日志。
