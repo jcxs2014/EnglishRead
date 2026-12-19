@@ -21,40 +21,92 @@
       "no": 2,
       "segments": [
         {
-          "text": "Ieri sera mi ha detto di non preoccuparmi, mentre mi struggevo tra le sue braccia. Le sue dita che mi accarezzavano i ca",
+          "text": "Credo sia tutta opera di Nathan. Stamattina si è alzato all’alba, l’ho sentito. Deve aver preso tutto lui. Il problema è",
           "ok": true,
-          "pos": 1421
+          "pos": 1011
+        },
+        {
+          "text": "L’ho cercato per tutto il primo piano, setacciando ogni angolo nascosto",
+          "ok": true,
+          "pos": 1149
         }
       ],
-      "words": 40
+      "words": 37
     },
     {
       "block": "原句3",
       "no": 3,
       "segments": [
         {
-          "text": "Dopo gli eventi di ieri sera, sono scossa. Parecchio. Non riesco a togliermi dalla testa la voce di Ellie e tutto quello",
+          "text": "«Che cosa c’è tra voi?», chiede in un bisbiglio Ray",
           "ok": true,
-          "pos": 7348
+          "pos": 3737
+        },
+        {
+          "text": "Scrollo le spalle. «Niente»",
+          "ok": true,
+          "pos": 3789
+        },
+        {
+          "text": "«È sceso solo per assicurarsi che non facciamo niente di stupido», dico seria e sperando che il resto dei miei amici mi ",
+          "ok": true,
+          "pos": 3968
         }
       ],
-      "words": 32
+      "words": 39
     },
     {
       "block": "原句4",
       "no": 4,
       "segments": [
         {
-          "text": "E allora perché fatico a credere che abbia una cotta per me? Cioè, è assurdo pensare che sia così. Un ragazzo del suo ra",
+          "text": "Tutti si girano a osservare Scott che ha la testa china e si limita a mangiare la sua zuppa calda",
           "ok": true,
-          "pos": 9797
+          "pos": 5829
+        },
+        {
+          "text": "Scott è stato pagato per spiarci. Va avanti da mesi. Né io né Nathan ce ne siamo mai resi conto, come diavolo è possibil",
+          "ok": true,
+          "pos": 6020
         }
       ],
-      "words": 38
+      "words": 45
     },
     {
       "block": "原句5",
       "no": 5,
+      "segments": [
+        {
+          "text": "«Facciamo così, andiamo a farci una passeggiata e cominciamo a raccogliere dei ceppi per Natale. Che ne dici?»",
+          "ok": true,
+          "pos": 7920
+        },
+        {
+          "text": "Annuisco subito",
+          "ok": true,
+          "pos": 8032
+        },
+        {
+          "text": "Io e Ray usciamo dalla scuola, per fortuna le temperature si sono alzate rispetto agli altri giorni ma ammetto che fa co",
+          "ok": true,
+          "pos": 8223
+        },
+        {
+          "text": "Sfilo il cellulare dalla tasca per controllare se è tornata la connessione ma",
+          "ok": true,
+          "pos": 8358
+        },
+        {
+          "text": "niente",
+          "ok": true,
+          "pos": 3809
+        }
+      ],
+      "words": 60
+    },
+    {
+      "block": "原句6",
+      "no": 6,
       "segments": [
         {
           "text": "Qualche anno fa, un gruppo di studenti si è recato nel bosco per cercare della legna da gettare nel falò di fine anno ch",
@@ -65,20 +117,52 @@
       "words": 51
     },
     {
-      "block": "原句6",
-      "no": 6,
+      "block": "原句7",
+      "no": 7,
       "segments": [
         {
-          "text": "Raccolgo il fiocco rosso da terra e me lo infilo nella tasca della felpa. Con il corpo indolenzito dal freddo polare che",
+          "text": "È un fiocco. Rosso. Di velluto",
+          "ok": true,
+          "pos": 11484
+        },
+        {
+          "text": "«È il fiocco di Ellie», sussurro piano",
+          "ok": true,
+          "pos": 11516
+        },
+        {
+          "text": "È proprio il suo fiocco. Lo riconosco subito. È l’unica in tutta la scuola che portava sempre quel fiocco rosso tra i ca",
+          "ok": true,
+          "pos": 11556
+        }
+      ],
+      "words": 49
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "Il fiocco non è ricoperto di neve, però. Questo vuol dire che è qui da poche ore, o la neve lo avrebbe già nascosto",
+          "ok": true,
+          "pos": 11973
+        },
+        {
+          "text": "Cazzo, sicuramente si è spaventata ed è corsa via",
+          "ok": true,
+          "pos": 12183
+        },
+        {
+          "text": "Raccolgo il fiocco rosso da terra e me lo infilo nella tasca della felpa",
           "ok": true,
           "pos": 12263
         }
       ],
-      "words": 32
+      "words": 49
     },
     {
-      "block": "原句7",
-      "no": 7,
+      "block": "原句9",
+      "no": 9,
       "segments": [
         {
           "text": "Mentre sono sul punto di andare via, un rumore attira la mia attenzione. Somiglia al suono di un ramoscello che è stato ",
@@ -89,40 +173,196 @@
       "words": 33
     },
     {
-      "block": "原句8",
-      "no": 8,
-      "segments": [
-        {
-          "text": "Nathan si pizzica il ponte del naso con le dita. «C’è un maledetto psicopatico lì fuori, Ava, e tu te ne vai a passeggia",
-          "ok": true,
-          "pos": 19597
-        }
-      ],
-      "words": 30
-    },
-    {
-      "block": "原句9",
-      "no": 9,
-      "segments": [
-        {
-          "text": "Nathan butta fuori un sospiro profondo e mi si avvicina. Avverto il suo respiro che mi soffia sulle ciglia, percepisco p",
-          "ok": true,
-          "pos": 20621
-        }
-      ],
-      "words": 32
-    },
-    {
       "block": "原句10",
       "no": 10,
       "segments": [
         {
-          "text": "Annuisco e ignoro la sensazione che sento al centro del mio stomaco per il modo in cui mi sta guardando. Mi giro e recup",
+          "text": "Afferro la lampada, la spina che si stacca per l’irruenza del mio gesto",
           "ok": true,
-          "pos": 21865
+          "pos": 14956
+        },
+        {
+          "text": "La maniglia della porta si muove con uno scatto. Io faccio un balzo in avanti, pronta a colpire",
+          "ok": true,
+          "pos": 15631
+        },
+        {
+          "text": "Ma appena i miei occhi incrociano quelli della persona che appare sulla soglia, mi fermo",
+          "ok": true,
+          "pos": 15728
+        },
+        {
+          "text": "«Ava",
+          "ok": true,
+          "pos": 11165
+        },
+        {
+          "text": "ma che cazzo fai?», la voce di Nathan mi tranquillizza",
+          "ok": true,
+          "pos": 15906
         }
       ],
-      "words": 46
+      "words": 60
+    },
+    {
+      "block": "原句11",
+      "no": 11,
+      "segments": [
+        {
+          "text": "Comincio a sentire un senso di nausea e mi metto la mano sulla bocca. Corro fuori dalla porta, spintonando Nathan",
+          "ok": true,
+          "pos": 16242
+        },
+        {
+          "text": "Apro la prima porta che mi capita davanti, mi inginocchio davanti alla tazza e rigetto tutto, o meglio il nulla",
+          "ok": true,
+          "pos": 16399
+        },
+        {
+          "text": "Nathan mi aiuta, raccogliendo tutti i miei capelli in una coda",
+          "ok": true,
+          "pos": 16861
+        },
+        {
+          "text": "Lui mi sorregge da sotto le ascelle, aiutandomi a uscire dal bagno",
+          "ok": true,
+          "pos": 16998
+        }
+      ],
+      "words": 66
+    },
+    {
+      "block": "原句12",
+      "no": 12,
+      "segments": [
+        {
+          "text": "«Dove sei stato?», gli chiedo in un sussurro mentre mi asciugo il volto con un piccolo panno che tengo sempre nella poch",
+          "ok": true,
+          "pos": 17961
+        },
+        {
+          "text": "«C’è stato un problema al terzo piano. Sono dovuto salire per controllare»",
+          "ok": true,
+          "pos": 18139
+        },
+        {
+          "text": "«Damien è fuori controllo», sospira profondamente",
+          "ok": true,
+          "pos": 18581
+        }
+      ],
+      "words": 42
+    },
+    {
+      "block": "原句13",
+      "no": 13,
+      "segments": [
+        {
+          "text": "Le labbra cominciano a tremarmi dal nervoso e mi avvicino, puntandogli l’indice contro il petto. «Mi hai lasciata sola, ",
+          "ok": true,
+          "pos": 19828
+        },
+        {
+          "text": "Sono stata tutto il giorno chiusa dentro questa stanza, sperando che tornassi»",
+          "ok": true,
+          "pos": 19951
+        },
+        {
+          "text": "«Damien aveva bisogno di me», controbatte",
+          "ok": true,
+          "pos": 20031
+        },
+        {
+          "text": "Nathan, in tutti questi mesi, ha sempre dato retta a Damien e alle sue cazzate",
+          "ok": true,
+          "pos": 20334
+        },
+        {
+          "text": "Farebbe di tutto per lui",
+          "ok": true,
+          "pos": 20463
+        }
+      ],
+      "words": 61
+    },
+    {
+      "block": "原句14",
+      "no": 14,
+      "segments": [
+        {
+          "text": "Lo mostro a Nathan che abbassa la testa per analizzare l’oggetto che tengo nel palmo della mano",
+          "ok": true,
+          "pos": 22022
+        },
+        {
+          "text": "«È il fiocco di Ellie»",
+          "ok": true,
+          "pos": 11516
+        },
+        {
+          "text": "«È un fiocco qualsiasi, Ava», ribatte lui",
+          "ok": true,
+          "pos": 22142
+        },
+        {
+          "text": "«È suo, fidati di me»",
+          "ok": true,
+          "pos": 22202
+        },
+        {
+          "text": "«Magari, quello squilibrato l’ha messo lì per spaventarci e farci sapere che sa tutto. Non credi?», dice come se fosse o",
+          "ok": true,
+          "pos": 22575
+        }
+      ],
+      "words": 59
+    },
+    {
+      "block": "原句15",
+      "no": 15,
+      "segments": [
+        {
+          "text": "«O magari ce l’ha messo Ray",
+          "ok": true,
+          "pos": 22753
+        },
+        {
+          "text": "hai detto che era lì con te»",
+          "ok": true,
+          "pos": 22781
+        },
+        {
+          "text": "Scuoto la testa. «Appunto. Eravamo insieme, l’avrei vista»",
+          "ok": true,
+          "pos": 22811
+        },
+        {
+          "text": "«O magari",
+          "ok": true,
+          "pos": 22753
+        },
+        {
+          "text": "ce l’ha messo qualcun altro»",
+          "ok": true,
+          "pos": 22993
+        },
+        {
+          "text": "«E se ce l’avesse messo lei?»",
+          "ok": true,
+          "pos": 23088
+        },
+        {
+          "text": "«E se",
+          "ok": true,
+          "pos": 23088
+        },
+        {
+          "text": "Ellie fosse ancora viva?»",
+          "ok": true,
+          "pos": 23300
+        }
+      ],
+      "words": 44
     }
   ],
   "blocks": [
@@ -144,50 +384,65 @@
     {
       "block": "原句2",
       "cjk": {
-        "中文理解": 52,
+        "中文理解": 65,
         "关键词": 0,
-        "为什么这样写": 67,
-        "读者视角提示": 61
+        "为什么这样写": 87,
+        "读者视角提示": 65
       },
       "cjk_ratio": {
-        "中文理解": 0.9,
+        "中文理解": 0.83,
         "关键词": 0.0,
-        "为什么这样写": 0.61,
-        "读者视角提示": 0.86
+        "为什么这样写": 0.65,
+        "读者视角提示": 0.71
       }
     },
     {
       "block": "原句3",
       "cjk": {
-        "中文理解": 51,
+        "中文理解": 48,
         "关键词": 0,
-        "为什么这样写": 81,
-        "读者视角提示": 59
+        "为什么这样写": 105,
+        "读者视角提示": 70
       },
       "cjk_ratio": {
-        "中文理解": 0.84,
+        "中文理解": 0.71,
         "关键词": 0.0,
-        "为什么这样写": 0.76,
-        "读者视角提示": 0.83
+        "为什么这样写": 0.83,
+        "读者视角提示": 0.79
       }
     },
     {
       "block": "原句4",
       "cjk": {
-        "中文理解": 50,
+        "中文理解": 48,
         "关键词": 0,
-        "为什么这样写": 79,
-        "读者视角提示": 57
+        "为什么这样写": 77,
+        "读者视角提示": 56
       },
       "cjk_ratio": {
-        "中文理解": 0.93,
+        "中文理解": 0.63,
         "关键词": 0.0,
-        "为什么这样写": 0.77,
-        "读者视角提示": 0.65
+        "为什么这样写": 0.8,
+        "读者视角提示": 0.64
       }
     },
     {
       "block": "原句5",
+      "cjk": {
+        "中文理解": 57,
+        "关键词": 0,
+        "为什么这样写": 85,
+        "读者视角提示": 59
+      },
+      "cjk_ratio": {
+        "中文理解": 0.83,
+        "关键词": 0.0,
+        "为什么这样写": 0.76,
+        "读者视角提示": 0.54
+      }
+    },
+    {
+      "block": "原句6",
       "cjk": {
         "中文理解": 57,
         "关键词": 0,
@@ -202,22 +457,37 @@
       }
     },
     {
-      "block": "原句6",
+      "block": "原句7",
       "cjk": {
-        "中文理解": 45,
+        "中文理解": 70,
         "关键词": 0,
-        "为什么这样写": 98,
-        "读者视角提示": 77
+        "为什么这样写": 91,
+        "读者视角提示": 72
       },
       "cjk_ratio": {
-        "中文理解": 0.9,
+        "中文理解": 0.74,
         "关键词": 0.0,
-        "为什么这样写": 0.8,
-        "读者视角提示": 0.88
+        "为什么这样写": 0.63,
+        "读者视角提示": 0.68
       }
     },
     {
-      "block": "原句7",
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 51,
+        "关键词": 0,
+        "为什么这样写": 82,
+        "读者视角提示": 63
+      },
+      "cjk_ratio": {
+        "中文理解": 0.78,
+        "关键词": 0.0,
+        "为什么这样写": 0.77,
+        "读者视角提示": 0.76
+      }
+    },
+    {
+      "block": "原句9",
       "cjk": {
         "中文理解": 45,
         "关键词": 0,
@@ -232,48 +502,93 @@
       }
     },
     {
-      "block": "原句8",
+      "block": "原句10",
       "cjk": {
-        "中文理解": 31,
+        "中文理解": 67,
         "关键词": 0,
-        "为什么这样写": 98,
-        "读者视角提示": 63
+        "为什么这样写": 92,
+        "读者视角提示": 88
       },
       "cjk_ratio": {
-        "中文理解": 0.66,
+        "中文理解": 0.74,
         "关键词": 0.0,
-        "为什么这样写": 0.84,
-        "读者视角提示": 0.67
+        "为什么这样写": 0.67,
+        "读者视角提示": 0.91
       }
     },
     {
-      "block": "原句9",
+      "block": "原句11",
       "cjk": {
-        "中文理解": 34,
+        "中文理解": 60,
         "关键词": 0,
-        "为什么这样写": 97,
-        "读者视角提示": 53
+        "为什么这样写": 73,
+        "读者视角提示": 70
+      },
+      "cjk_ratio": {
+        "中文理解": 0.75,
+        "关键词": 0.0,
+        "为什么这样写": 0.53,
+        "读者视角提示": 0.7
+      }
+    },
+    {
+      "block": "原句12",
+      "cjk": {
+        "中文理解": 45,
+        "关键词": 0,
+        "为什么这样写": 74,
+        "读者视角提示": 63
+      },
+      "cjk_ratio": {
+        "中文理解": 0.68,
+        "关键词": 0.0,
+        "为什么这样写": 0.58,
+        "读者视角提示": 0.59
+      }
+    },
+    {
+      "block": "原句13",
+      "cjk": {
+        "中文理解": 72,
+        "关键词": 0,
+        "为什么这样写": 75,
+        "读者视角提示": 72
+      },
+      "cjk_ratio": {
+        "中文理解": 0.69,
+        "关键词": 0.0,
+        "为什么这样写": 0.5,
+        "读者视角提示": 0.55
+      }
+    },
+    {
+      "block": "原句14",
+      "cjk": {
+        "中文理解": 79,
+        "关键词": 0,
+        "为什么这样写": 91,
+        "读者视角提示": 67
       },
       "cjk_ratio": {
         "中文理解": 0.77,
         "关键词": 0.0,
-        "为什么这样写": 0.89,
-        "读者视角提示": 0.84
+        "为什么这样写": 0.65,
+        "读者视角提示": 0.59
       }
     },
     {
-      "block": "原句10",
+      "block": "原句15",
       "cjk": {
-        "中文理解": 54,
+        "中文理解": 60,
         "关键词": 0,
-        "为什么这样写": 103,
-        "读者视角提示": 58
+        "为什么这样写": 101,
+        "读者视角提示": 70
       },
       "cjk_ratio": {
-        "中文理解": 0.89,
+        "中文理解": 0.63,
         "关键词": 0.0,
-        "为什么这样写": 0.8,
-        "读者视角提示": 0.76
+        "为什么这样写": 0.74,
+        "读者视角提示": 0.52
       }
     }
   ],
@@ -292,8 +607,8 @@
       "为什么这样写",
       "读者视角提示"
     ],
-    "blocks": 10,
-    "block_median": 10.5,
+    "blocks": 15,
+    "block_median": 13.0,
     "block_range": [
       2,
       15
@@ -311,9 +626,9 @@
     "baseline": "book"
   },
   "counts": {
-    "blocks": 10,
+    "blocks": 15,
     "quote_long": 0,
-    "segments": 10,
+    "segments": 51,
     "segment_miss": 0,
     "struct_bad": 0,
     "empty_quote": 0,
@@ -333,7 +648,7 @@
   "block_limit": {
     "lo": 2,
     "hi": 15,
-    "basis": "本书 27 章中位 11、最高 15（同类书按本书分布判）"
+    "basis": "本书 27 章中位 13、最高 15（同类书按本书分布判）"
   },
   "issues": {
     "struct": [],
