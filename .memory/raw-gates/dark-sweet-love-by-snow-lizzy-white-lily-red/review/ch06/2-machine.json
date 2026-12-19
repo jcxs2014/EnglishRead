@@ -45,12 +45,27 @@
       "no": 4,
       "segments": [
         {
-          "text": "La porta, però, si spalanca di colpo, sbattendo con violenza contro la parete. Sobbalzo, colta del tutto alla sprovvista",
+          "text": "Damien è già dentro la stanza; con un piede si richiude la porta alle spalle senza mai smettere di fissarmi. «Io e te do",
           "ok": true,
-          "pos": 3021
+          "pos": 3215
+        },
+        {
+          "text": "«Esci subito!»",
+          "ok": true,
+          "pos": 3445
+        },
+        {
+          "text": "«È del tutto inutile che ti nascondi. Non c’è un solo centimetro della tua pelle che io non abbia visto e rivisto un cen",
+          "ok": true,
+          "pos": 3539
+        },
+        {
+          "text": "»",
+          "ok": true,
+          "pos": 147
         }
       ],
-      "words": 30
+      "words": 67
     },
     {
       "block": "原句5",
@@ -98,6 +113,23 @@
       "no": 8,
       "segments": [
         {
+          "text": "Fa un passo verso di me, lasciando cadere il vischio sul mio letto. «E per la cronaca, né io né Nathan c’entriamo con qu",
+          "ok": true,
+          "pos": 5823
+        },
+        {
+          "text": "». Ne estrae qualcosa e me lo porge. Resto senza fiato. È un altro rametto di vischio, con un fiocco identico al mio e l",
+          "ok": true,
+          "pos": 6007
+        }
+      ],
+      "words": 59
+    },
+    {
+      "block": "原句9",
+      "no": 9,
+      "segments": [
+        {
           "text": "Se la verità su quello che è successo lo scorso Natale dovesse venire a galla, la mia vita sarebbe rovinata. Non solo la",
           "ok": true,
           "pos": 8234
@@ -106,8 +138,8 @@
       "words": 33
     },
     {
-      "block": "原句9",
-      "no": 9,
+      "block": "原句10",
+      "no": 10,
       "segments": [
         {
           "text": "«Perché il tuo volto è inflessibile come il marmo, mentre il tuo cuore scalpita così forte da sembrare sul punto di sfon",
@@ -118,8 +150,8 @@
       "words": 30
     },
     {
-      "block": "原句10",
-      "no": 10,
+      "block": "原句11",
+      "no": 11,
       "segments": [
         {
           "text": "Perché, anche se mi ostino a negarlo, un anno intero non è bastato a cambiare quello che provo per te. Perché è assurdo,",
@@ -130,8 +162,8 @@
       "words": 46
     },
     {
-      "block": "原句11",
-      "no": 11,
+      "block": "原句12",
+      "no": 12,
       "segments": [
         {
           "text": "Aggrotto la fronte, incrociando le braccia al petto per scacciare il freddo pungente che sembra trasudare dalle mura. Ne",
@@ -142,8 +174,8 @@
       "words": 58
     },
     {
-      "block": "原句12",
-      "no": 12,
+      "block": "原句13",
+      "no": 13,
       "segments": [
         {
           "text": "Mi volto di scatto con la mano sul petto, pronta a fuggire, ma l’adrenalina scende di colpo non appena riconosco il volt",
@@ -154,8 +186,8 @@
       "words": 51
     },
     {
-      "block": "原句13",
-      "no": 13,
+      "block": "原句14",
+      "no": 14,
       "segments": [
         {
           "text": "Lui mi fissa con curiosità. Non ha la minima idea di chi io sia, e la cosa non mi sorprende. Della mia relazione clandes",
@@ -166,8 +198,8 @@
       "words": 33
     },
     {
-      "block": "原句14",
-      "no": 14,
+      "block": "原句15",
+      "no": 15,
       "segments": [
         {
           "text": "In fondo al corridoio, una figura scura e indistinta se ne sta ferma quasi fusa con la parete. Il cuore mi fa un balzo i",
@@ -227,16 +259,16 @@
     {
       "block": "原句4",
       "cjk": {
-        "中文理解": 34,
+        "中文理解": 96,
         "关键词": 0,
-        "为什么这样写": 88,
-        "读者视角提示": 61
+        "为什么这样写": 124,
+        "读者视角提示": 74
       },
       "cjk_ratio": {
-        "中文理解": 0.87,
+        "中文理解": 0.77,
         "关键词": 0.0,
-        "为什么这样写": 0.7,
-        "读者视角提示": 0.87
+        "为什么这样写": 0.69,
+        "读者视角提示": 0.65
       }
     },
     {
@@ -287,6 +319,21 @@
     {
       "block": "原句8",
       "cjk": {
+        "中文理解": 60,
+        "关键词": 0,
+        "为什么这样写": 80,
+        "读者视角提示": 69
+      },
+      "cjk_ratio": {
+        "中文理解": 0.75,
+        "关键词": 0.0,
+        "为什么这样写": 0.39,
+        "读者视角提示": 0.88
+      }
+    },
+    {
+      "block": "原句9",
+      "cjk": {
         "中文理解": 40,
         "关键词": 0,
         "为什么这样写": 71,
@@ -300,7 +347,7 @@
       }
     },
     {
-      "block": "原句9",
+      "block": "原句10",
       "cjk": {
         "中文理解": 44,
         "关键词": 0,
@@ -315,7 +362,7 @@
       }
     },
     {
-      "block": "原句10",
+      "block": "原句11",
       "cjk": {
         "中文理解": 62,
         "关键词": 0,
@@ -330,7 +377,7 @@
       }
     },
     {
-      "block": "原句11",
+      "block": "原句12",
       "cjk": {
         "中文理解": 56,
         "关键词": 0,
@@ -345,7 +392,7 @@
       }
     },
     {
-      "block": "原句12",
+      "block": "原句13",
       "cjk": {
         "中文理解": 52,
         "关键词": 0,
@@ -360,7 +407,7 @@
       }
     },
     {
-      "block": "原句13",
+      "block": "原句14",
       "cjk": {
         "中文理解": 37,
         "关键词": 0,
@@ -375,7 +422,7 @@
       }
     },
     {
-      "block": "原句14",
+      "block": "原句15",
       "cjk": {
         "中文理解": 61,
         "关键词": 0,
@@ -405,7 +452,7 @@
       "为什么这样写",
       "读者视角提示"
     ],
-    "blocks": 14,
+    "blocks": 15,
     "block_median": 10.5,
     "block_range": [
       2,
@@ -424,9 +471,9 @@
     "baseline": "book"
   },
   "counts": {
-    "blocks": 14,
+    "blocks": 15,
     "quote_long": 0,
-    "segments": 15,
+    "segments": 20,
     "segment_miss": 0,
     "struct_bad": 0,
     "empty_quote": 0,
