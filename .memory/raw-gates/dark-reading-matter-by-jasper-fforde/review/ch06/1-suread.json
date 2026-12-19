@@ -1,0 +1,112 @@
+{
+  "chapter": "ch06",
+  "source": "text/ch06_chapter_4_jenny.txt",
+  "facts": [
+    {
+      "who": "Thursday Next and Landen",
+      "did": "Visit Jenny's grave and find a brand-new headstone with freshly disturbed soil, unlike the two-year-old weathered stone they remembered.",
+      "relations": "Thursday and Landen are husband and wife; both mourn Jenny as their daughter.",
+      "numbers_dates": "two-year-old stone; less than a week ago",
+      "anchor": "The memorial was not the two-year-old stone we remembered",
+      "start": 2042,
+      "end": 2099
+    },
+    {
+      "who": "Thursday Next and Landen",
+      "did": "Recall that Jenny was never their real daughter but a mindworm planted by Aornis Hades, and that they chose to keep the memory after killing Aornis.",
+      "relations": "Aornis Hades was Jenny's real mother and planted the false memories; Thursday and Landen chose to keep Jenny as their remembered daughter.",
+      "numbers_dates": "two years ago",
+      "anchor": "she’d been a mindworm foisted upon us all by Aornis Hades",
+      "start": 2431,
+      "end": 2488
+    },
+    {
+      "who": "Landen",
+      "did": "Explains that of the six Hades siblings only Phlegethon remains, and that he became a leading philatelist linked to murders for rare stamps.",
+      "relations": "Phlegethon Hades is the surviving sibling of Aornis, Acheron, Styx, Cocytus and Lethe; Landen is Thursday's husband explaining the threat.",
+      "numbers_dates": "six siblings; In 1967; Over the past thirty-five years; eighteen unexplained murders",
+      "anchor": "he had risen to become one of the world’s leading philatelists",
+      "start": 4466,
+      "end": 4528
+    },
+    {
+      "who": "An unseen sniper",
+      "did": "After a donkey brays, fires shots at Thursday and Landen in the graveyard, hitting the ground and grazing Thursday's cap and heel as they take cover.",
+      "relations": "Thursday and Landen are the targets; they shelter behind headstones and return fire.",
+      "numbers_dates": "two more shots; five shots",
+      "anchor": "the very familiar and hugely unwelcome sound of a speeding bullet zipped past my left ear",
+      "start": 7799,
+      "end": 7888
+    },
+    {
+      "who": "Landen",
+      "did": "Outflanks and captures the assailant alive in an armlock; the man is revealed to be St. John Rivers from Jane Eyre.",
+      "relations": "Landen captures St. John Rivers; Rivers is a fictional character from Jane Eyre confronting Thursday.",
+      "numbers_dates": "two headstones away",
+      "anchor": "When he called me over, he had our assailant in an armlock, captured with no loss of life",
+      "start": 8772,
+      "end": 8861
+    },
+    {
+      "who": "St. John Rivers",
+      "did": "Demands Thursday restore the original ending of Jane Eyre, threatens to come for her again, then vanishes back to the BookWorld.",
+      "relations": "Rivers blames Thursday for changing Jane Eyre's ending, which prevented his marriage to Jane; Thursday says she can no longer enter books.",
+      "numbers_dates": "",
+      "anchor": "You will change the ending back, Miss Next, or I will come for you again.",
+      "start": 10100,
+      "end": 10173
+    },
+    {
+      "who": "DS Tozer and police",
+      "did": "Arrive after neighbors report gunshots and take the weapon into evidence; Tozer identifies this as Thursday's seventh assassination attempt that year.",
+      "relations": "DS Tozer's father was the NCO in Thursday's platoon and saved her life twice.",
+      "numbers_dates": "twenty minutes; Sixth; Seventh",
+      "anchor": "Sixth assassination attempt this year?",
+      "start": 11464,
+      "end": 11502
+    },
+    {
+      "who": "Thursday Next, Landen and Millon",
+      "did": "Find pliers on the Speedster marked FN with dried blood and a bit of tooth enamel; suspect Phlegethon, and Thursday calls Millon to review house security footage.",
+      "relations": "FN are Friday's initials; Millon is the Dodo subplot writer/contact; Phlegethon is suspected of staging the tooth theft.",
+      "numbers_dates": "1956; nineteen; 587/2; twenty-seven; six times",
+      "anchor": "showed me a tiny piece of tooth enamel he’d found stuck to the pliers",
+      "start": 13897,
+      "end": 13966
+    }
+  ],
+  "relations": [
+    "Thursday Next and Landen are married; they mourn Jenny together.",
+    "Jenny was a false daughter/mindworm created by Aornis Hades, not the real child of Thursday and Landen.",
+    "Phlegethon Hades is the surviving Hades sibling and suspected mastermind; Aornis was Jenny's real mother.",
+    "St. John Rivers is a character from Jane Eyre who blames Thursday for altering the novel's ending.",
+    "DS Tozer is a police officer whose father served with and saved Thursday twice.",
+    "Millon is the writer of the Dodo subplot whom Thursday calls to review security footage.",
+    "Friday Next is Thursday and Landen's son, owner of the engraved pliers marked FN."
+  ],
+  "numbers_dates": [
+    "two years ago",
+    "two-year-old stone",
+    "less than a week ago",
+    "In 1967",
+    "fourpence Gabon Orange inverted",
+    "Over the past thirty-five years",
+    "eighteen unexplained murders",
+    "thirty-six Nexts",
+    "seven graves for my father",
+    "forty years",
+    "twenty minutes",
+    "Sixth",
+    "Seventh",
+    "second time in a fortnight",
+    "1956",
+    "nineteen",
+    "587/2 vertical shaft engine",
+    "twenty-seven",
+    "six times",
+    "seventeen years before",
+    "FN",
+    "in three",
+    "five shots"
+  ]
+}

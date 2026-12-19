@@ -83,7 +83,7 @@ modified: "2026-12-18"
 **中文理解**：大家安静地想了一会儿；这时脑中的朗读字体响起：喂，穿制服的笨蛋，告诉她别丢掉 Pickwick。另一名警官说这话也许不合时宜，但还是问 Pickwick 会不会出现在下一本书里，因为他丈夫非常喜欢她。
 **关键词**：READ ALOUD / bozo in the uniform / keep Pickwick / next book / very fond of her
 **为什么这样写**：先用片刻沉默喘口气，再让全大写的朗读指令和警员的问题前后呼应：声音要求保住 Pickwick，警员又替读者表达对它的喜爱。这把"读者的意愿"写成可以插进对话的力量，也提前解释 Thursday 为什么后来改了主意。
-**读者视角提示**：朗读指令这次说得非常具体——让 Pickwick 留下；警员的问题和 Millon 之前的提醒指向同一件事。
+**读者视角提示**：朗读指令这次说得非常具体——让 Pickwick 留下；警员的问题和此前脑中 READ ALOUD 的提醒（ch05）指向同一件事。
 
 > **原句 13:** "He picked up the pliers, took out his handkerchief and wiped the jaws, then showed me what he’d found—dried blood. “Okay, weird,” I said, “actually more than weird—but why the face?” He didn’t need to say anything as I suddenly knew where he was going with this. I probed the gap in my jaw with my tongue."
 **中文理解**：Landen 捡起钳子，掏出手帕擦净钳口，然后把发现的东西给 Thursday 看：干涸的血迹。她嘴硬说这很怪，甚至比怪还怪，接着问 Landen 为什么脸色不对；他没开口，她却突然明白他想说什么，用舌头探了探自己的牙床空洞。
