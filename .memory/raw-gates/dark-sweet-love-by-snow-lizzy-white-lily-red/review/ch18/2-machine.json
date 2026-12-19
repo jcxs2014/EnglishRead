@@ -9,136 +9,536 @@
       "no": 1,
       "segments": [
         {
-          "text": "Esme non risponde e per qualche minuto non ci diciamo più niente. Camminiamo fianco a fianco; provo a tirare fuori un ar",
+          "text": "23 dicembre, ore 23:40",
           "ok": true,
-          "pos": 1362
+          "pos": 475
+        },
+        {
+          "text": "«Nessuna traccia di Sophia?», mi domanda Esme, affrettando il passo al mio fianco mentre le faccio strada tra gli alberi",
+          "ok": true,
+          "pos": 519
+        },
+        {
+          "text": "«Niente da fare, sembra svanita nel nulla»",
+          "ok": true,
+          "pos": 679
         }
       ],
-      "words": 34
+      "words": 40
     },
     {
       "block": "原句2",
       "no": 2,
       "segments": [
         {
-          "text": "Mi volto a osservare la sua reazione e la trovo con gli occhi spalancati e persi. Il bagliore di quelle minuscole creatu",
+          "text": "Esme si stringe nel cappotto, esitante",
           "ok": true,
-          "pos": 3196
+          "pos": 994
+        },
+        {
+          "text": "«Continuiamo a dare per scontato che sia lei, ma in realtà non abbiamo una prova schiacciante che ci sia Sophia dietro t",
+          "ok": true,
+          "pos": 1034
+        },
+        {
+          "text": "»",
+          "ok": true,
+          "pos": 93
+        },
+        {
+          "text": "La guardo incredulo",
+          "ok": true,
+          "pos": 1169
+        },
+        {
+          "text": "«Mi sembra abbastanza ovvio",
+          "ok": true,
+          "pos": 1190
+        },
+        {
+          "text": "Ha costretto quel codardo di Logan a infilarti il biglietto in tasca",
+          "ok": true,
+          "pos": 1219
         }
       ],
-      "words": 68
+      "words": 52
     },
     {
       "block": "原句3",
       "no": 3,
       "segments": [
         {
-          "text": "Nemmeno le lucciole riescono a catturare la mia attenzione, non quando lei è al mio fianco. La luce soffusa di quelle cr",
+          "text": "Mi chino su di lei e sfioro la sua bocca con la mia",
           "ok": true,
-          "pos": 3651
+          "pos": 6567
+        },
+        {
+          "text": "Come risvegliata di colpo da un torpore, Esme sussulta e urta il bordo del tavolo nel tentativo di ritrarsi",
+          "ok": true,
+          "pos": 6710
+        },
+        {
+          "text": "Cerca una via di fuga spingendomi via con entrambe le mani",
+          "ok": true,
+          "pos": 6819
+        },
+        {
+          "text": "«Non ci posso credere",
+          "ok": true,
+          "pos": 6879
+        },
+        {
+          "text": "hai bevuto», mormora, il tono sorpreso che si trasforma in delusione",
+          "ok": true,
+          "pos": 6902
         }
       ],
-      "words": 52
+      "words": 61
     },
     {
       "block": "原句4",
       "no": 4,
       "segments": [
         {
-          "text": "Come risvegliata di colpo da un torpore, Esme sussulta e urta il bordo del tavolo nel tentativo di ritrarsi. Cerca una v",
+          "text": "«Il tuo alito sa di alcol",
           "ok": true,
-          "pos": 6710
+          "pos": 7040
+        },
+        {
+          "text": "Non ci posso credere",
+          "ok": true,
+          "pos": 6880
+        },
+        {
+          "text": "», ripete, facendo un altro passo indietro",
+          "ok": true,
+          "pos": 7088
+        },
+        {
+          "text": "«Che cosa",
+          "ok": true,
+          "pos": 7132
+        },
+        {
+          "text": "Non penserai davvero che ti baci soltanto perché ho bevuto», protesto",
+          "ok": true,
+          "pos": 7143
+        },
+        {
+          "text": "«E comunque non sono ubriaco",
+          "ok": true,
+          "pos": 7214
+        },
+        {
+          "text": "Io bevo tutti i giorni ormai»",
+          "ok": true,
+          "pos": 7244
         }
       ],
-      "words": 30
+      "words": 45
     },
     {
       "block": "原句5",
       "no": 5,
       "segments": [
         {
-          "text": "I suoi muscoli, tesi sotto le mie mani, cedono lentamente. Il respiro le si spezza e invece di allontanarsi Esme rimane ",
+          "text": "«Non esiste nessun noi",
           "ok": true,
-          "pos": 9706
+          "pos": 8013
+        },
+        {
+          "text": "Quello che è successo prima",
+          "ok": true,
+          "pos": 8037
+        },
+        {
+          "text": "è stato solo un errore»",
+          "ok": true,
+          "pos": 8066
+        },
+        {
+          "text": "«Per me non lo è stato affatto, Esme»",
+          "ok": true,
+          "pos": 8091
+        },
+        {
+          "text": "«L’anno scorso",
+          "ok": true,
+          "pos": 8130
+        },
+        {
+          "text": "le cose che mi hai detto",
+          "ok": true,
+          "pos": 8145
+        },
+        {
+          "text": "per te ero soltanto un corpo da usare»",
+          "ok": true,
+          "pos": 8171
         }
       ],
-      "words": 40
+      "words": 41
     },
     {
       "block": "原句6",
       "no": 6,
       "segments": [
         {
-          "text": "«Tuo padre ha saputo di noi, non è vero?». Il suo tono non è più un’accusa, ma una presa d’atto. «E come per ogni altra ",
+          "text": "Un secondo prima che riesca a toccare la maniglia e varcare la soglia, le afferro il polso",
           "ok": true,
-          "pos": 12385
+          "pos": 9125
+        },
+        {
+          "text": "La tiro a me con forza, bloccandole ogni via di fuga, e la bacio prima che possa trovare il fiato per protestare",
+          "ok": true,
+          "pos": 9217
+        },
+        {
+          "text": "Il suo profumo di biancospino mi travolge all’istante, così familiare e così suo da farmi perdere per un secondo qualsia",
+          "ok": true,
+          "pos": 9331
         }
       ],
-      "words": 36
+      "words": 64
     },
     {
       "block": "原句7",
       "no": 7,
       "segments": [
         {
-          "text": "Una parte di me sussurra che non è un problema mio. Perché dovrebbe importarmi di una persona che mi ha rovinato la vita",
+          "text": "I suoi muscoli, tesi sotto le mie mani, cedono lentamente",
           "ok": true,
-          "pos": 18424
+          "pos": 9706
+        },
+        {
+          "text": "Il respiro le si spezza e invece di allontanarsi Esme rimane lì",
+          "ok": true,
+          "pos": 9765
+        },
+        {
+          "text": "Le sue labbra si muovono contro le mie e mi cercano con una brama da togliermi il fiato",
+          "ok": true,
+          "pos": 9830
+        },
+        {
+          "text": "Mi sta ricambiando",
+          "ok": true,
+          "pos": 9919
         }
       ],
-      "words": 40
+      "words": 46
     },
     {
       "block": "原句8",
       "no": 8,
       "segments": [
         {
-          "text": "Quando Damien finalmente riappare, il suo volto è una maschera di concentrazione. Senza dire una parola si avvicina e mi",
+          "text": "«Perché ero un vigliacco, ecco perché!»",
           "ok": true,
-          "pos": 20550
+          "pos": 11620
+        },
+        {
+          "text": "«Ero terrorizzato da mio padre, Esme»",
+          "ok": true,
+          "pos": 11806
+        },
+        {
+          "text": "«Tuo padre ha saputo di noi, non è vero?»",
+          "ok": true,
+          "pos": 12385
+        },
+        {
+          "text": "Ti ha detto di lasciarmi e tu l’hai fatto",
+          "ok": true,
+          "pos": 12667
+        },
+        {
+          "text": "Senza darmi la possibilità di capire cosa fosse successo",
+          "ok": true,
+          "pos": 12709
         }
       ],
-      "words": 59
+      "words": 43
     },
     {
       "block": "原句9",
       "no": 9,
       "segments": [
         {
-          "text": "Il dolore che provo quando vengo sommersa dall’acqua nera è pari a centinaia di aghi che mi squarciano la carne. L’aria ",
+          "text": "«E come per ogni altra cosa della tua vita, ha deciso lui per te», sorride, amareggiata",
           "ok": true,
-          "pos": 23872
+          "pos": 12480
+        },
+        {
+          "text": "Ha minacciato di distruggere te",
+          "ok": true,
+          "pos": 13130
+        },
+        {
+          "text": "Stava minacciando te",
+          "ok": true,
+          "pos": 13564
+        },
+        {
+          "text": "Ma non esce nessun suono dalle mie labbra",
+          "ok": true,
+          "pos": 13586
+        },
+        {
+          "text": "Poi, la sveglia del mio telefono distrugge l’unico istante in cui avrei potuto vuotare il sacco",
+          "ok": true,
+          "pos": 13629
+        },
+        {
+          "text": "Mezzanotte",
+          "ok": true,
+          "pos": 2330
         }
       ],
-      "words": 39
+      "words": 54
     },
     {
       "block": "原句10",
       "no": 10,
       "segments": [
         {
-          "text": "Come se avesse aspettato solo quelle parole per crollare, lui si allunga verso di me e mi avvolge tra le sue braccia. È ",
+          "text": "«Sul ghiaccio vi attende colei che vi ha ferito», ripeto, scandendo ogni sillaba",
           "ok": true,
-          "pos": 28045
+          "pos": 15848
+        },
+        {
+          "text": "«Il laghetto",
+          "ok": true,
+          "pos": 16085
+        },
+        {
+          "text": "Quello al centro del bosco",
+          "ok": true,
+          "pos": 16099
+        },
+        {
+          "text": "In questo periodo dell’anno è sempre ghiacciato»",
+          "ok": true,
+          "pos": 16127
+        },
+        {
+          "text": "Non finisce nemmeno la frase che scatta prima di me, partendo di corsa",
+          "ok": true,
+          "pos": 16364
+        },
+        {
+          "text": "C’è qualcuno al centro, sdraiato per terra",
+          "ok": true,
+          "pos": 16849
+        },
+        {
+          "text": "«Sophia», conclude Damien",
+          "ok": true,
+          "pos": 16920
+        },
+        {
+          "text": "«Mi sembra di vedere il suo petto alzarsi e abbassarsi",
+          "ok": true,
+          "pos": 16975
         }
       ],
-      "words": 47
+      "words": 67
+    },
+    {
+      "block": "原句11",
+      "no": 11,
+      "segments": [
+        {
+          "text": "Nessun altro morirà davanti a me",
+          "ok": true,
+          "pos": 17522
+        },
+        {
+          "text": "Non una seconda volta», Damien va verso il laghetto, all’ultimo si volta e mi guarda",
+          "ok": true,
+          "pos": 17556
+        },
+        {
+          "text": "«Tu resta qui, okay?»",
+          "ok": true,
+          "pos": 17641
+        },
+        {
+          "text": "Una parte di me sussurra che non è un problema mio",
+          "ok": true,
+          "pos": 18424
+        },
+        {
+          "text": "Perché dovrebbe importarmi di una persona che mi ha rovinato la vita senza pietà",
+          "ok": true,
+          "pos": 18476
+        },
+        {
+          "text": "Se il ghiaccio dovesse cedere non sarebbe solo il karma che le presenta il conto",
+          "ok": true,
+          "pos": 18558
+        }
+      ],
+      "words": 70
+    },
+    {
+      "block": "原句12",
+      "no": 12,
+      "segments": [
+        {
+          "text": "Allungo un braccio tremante, le dita protese verso la giacca di Sophia",
+          "ok": true,
+          "pos": 22464
+        },
+        {
+          "text": "Sotto di noi la superficie si lascia andare all’improvviso",
+          "ok": true,
+          "pos": 23670
+        },
+        {
+          "text": "Il ghiaccio cede di schianto",
+          "ok": true,
+          "pos": 23842
+        },
+        {
+          "text": "Il dolore che provo quando vengo sommersa dall’acqua nera è pari a centinaia di aghi che mi squarciano la carne",
+          "ok": true,
+          "pos": 23872
+        },
+        {
+          "text": "Sprofondiamo sott’acqua",
+          "ok": true,
+          "pos": 24090
+        },
+        {
+          "text": "Ma le mie dita rimangono incastrate nella giacca di Sophia",
+          "ok": true,
+          "pos": 24114
+        },
+        {
+          "text": "Non la lascio andare",
+          "ok": true,
+          "pos": 24189
+        }
+      ],
+      "words": 68
+    },
+    {
+      "block": "原句13",
+      "no": 13,
+      "segments": [
+        {
+          "text": "Dalla riva Damien punta i piedi nell’erba, usando tutta la sua forza per riportarci alla luce",
+          "ok": true,
+          "pos": 24236
+        },
+        {
+          "text": "La tensione brutale della corda mi stringe le costole mentre contrasta il peso dell’acqua e ci trascina verso l’alto",
+          "ok": true,
+          "pos": 24330
+        },
+        {
+          "text": "Si sfila la giacca in un gesto frenetico e me la avvolge attorno alle spalle, poi mi afferra il viso tra le mani calde c",
+          "ok": true,
+          "pos": 25129
+        },
+        {
+          "text": "«Esme, respira",
+          "ok": true,
+          "pos": 25288
+        }
+      ],
+      "words": 69
+    },
+    {
+      "block": "原句14",
+      "no": 14,
+      "segments": [
+        {
+          "text": "«L’ho portata da Logan che mi ha aiutato a sistemarla a letto",
+          "ok": true,
+          "pos": 25889
+        },
+        {
+          "text": "Non sembrava in condizioni critiche ma dopo l’ipotermia che ha rischiato, domani si sveglierà con una febbre da cavallo»",
+          "ok": true,
+          "pos": 25951
+        },
+        {
+          "text": "Damien scuote il capo, l’ombra del dubbio stampata sul volto",
+          "ok": true,
+          "pos": 26113
+        },
+        {
+          "text": "«No, è ancora incosciente",
+          "ok": true,
+          "pos": 26174
+        },
+        {
+          "text": "Tra l’altro ho trovato una boccetta di sonniferi vuota sul suo comodino»",
+          "ok": true,
+          "pos": 26201
+        },
+        {
+          "text": "Qualcuno l’ha drogata e trascinata fin laggiù»",
+          "ok": true,
+          "pos": 26900
+        }
+      ],
+      "words": 69
+    },
+    {
+      "block": "原句15",
+      "no": 15,
+      "segments": [
+        {
+          "text": "«Domani parlo con Nathan",
+          "ok": true,
+          "pos": 27192
+        },
+        {
+          "text": "«Grazie, Damien», sussurro con la voce incrinata dall’emozione",
+          "ok": true,
+          "pos": 27929
+        },
+        {
+          "text": "«Per non aver mollato la presa, per avermi salvata»",
+          "ok": true,
+          "pos": 27992
+        },
+        {
+          "text": "Come se avesse aspettato solo quelle parole per crollare, lui si allunga verso di me e mi avvolge tra le sue braccia",
+          "ok": true,
+          "pos": 28045
+        },
+        {
+          "text": "Non ho mai avuto così tanta paura di perdere qualcuno in tutta la mia vita, Esme",
+          "ok": true,
+          "pos": 28629
+        },
+        {
+          "text": "Mai»",
+          "ok": true,
+          "pos": 7269
+        }
+      ],
+      "words": 65
     }
   ],
   "blocks": [
     {
       "block": "原句1",
       "cjk": {
-        "中文理解": 41,
+        "中文理解": 39,
         "关键词": 0,
-        "为什么这样写": 76,
-        "读者视角提示": 57
+        "为什么这样写": 61,
+        "读者视角提示": 40
       },
       "cjk_ratio": {
-        "中文理解": 0.72,
+        "中文理解": 0.53,
         "关键词": 0.0,
-        "为什么这样写": 0.67,
-        "读者视角提示": 0.83
+        "为什么这样写": 0.6,
+        "读者视角提示": 0.65
       }
     },
     {
@@ -146,89 +546,89 @@
       "cjk": {
         "中文理解": 68,
         "关键词": 0,
-        "为什么这样写": 101,
-        "读者视角提示": 66
+        "为什么这样写": 66,
+        "读者视角提示": 55
       },
       "cjk_ratio": {
-        "中文理解": 0.91,
+        "中文理解": 0.68,
         "关键词": 0.0,
-        "为什么这样写": 0.85,
-        "读者视角提示": 0.75
+        "为什么这样写": 0.54,
+        "读者视角提示": 0.64
       }
     },
     {
       "block": "原句3",
       "cjk": {
-        "中文理解": 61,
+        "中文理解": 55,
         "关键词": 0,
-        "为什么这样写": 84,
-        "读者视角提示": 57
+        "为什么这样写": 51,
+        "读者视角提示": 62
       },
       "cjk_ratio": {
-        "中文理解": 0.9,
+        "中文理解": 0.79,
         "关键词": 0.0,
-        "为什么这样写": 0.72,
-        "读者视角提示": 0.61
+        "为什么这样写": 0.33,
+        "读者视角提示": 0.87
       }
     },
     {
       "block": "原句4",
       "cjk": {
-        "中文理解": 33,
+        "中文理解": 52,
         "关键词": 0,
-        "为什么这样写": 93,
-        "读者视角提示": 70
+        "为什么这样写": 72,
+        "读者视角提示": 60
       },
       "cjk_ratio": {
-        "中文理解": 0.79,
+        "中文理解": 0.75,
         "关键词": 0.0,
-        "为什么这样写": 0.78,
-        "读者视角提示": 0.72
+        "为什么这样写": 0.71,
+        "读者视角提示": 0.63
       }
     },
     {
       "block": "原句5",
       "cjk": {
-        "中文理解": 57,
+        "中文理解": 60,
         "关键词": 0,
-        "为什么这样写": 83,
+        "为什么这样写": 62,
         "读者视角提示": 51
       },
       "cjk_ratio": {
-        "中文理解": 0.9,
+        "中文理解": 0.74,
         "关键词": 0.0,
-        "为什么这样写": 0.58,
-        "读者视角提示": 0.49
+        "为什么这样写": 0.52,
+        "读者视角提示": 0.38
       }
     },
     {
       "block": "原句6",
       "cjk": {
-        "中文理解": 59,
+        "中文理解": 74,
         "关键词": 0,
-        "为什么这样写": 87,
-        "读者视角提示": 54
+        "为什么这样写": 82,
+        "读者视角提示": 71
       },
       "cjk_ratio": {
         "中文理解": 0.84,
         "关键词": 0.0,
-        "为什么这样写": 0.66,
-        "读者视角提示": 0.45
+        "为什么这样写": 0.87,
+        "读者视角提示": 0.84
       }
     },
     {
       "block": "原句7",
       "cjk": {
-        "中文理解": 50,
+        "中文理解": 66,
         "关键词": 0,
-        "为什么这样写": 82,
-        "读者视角提示": 56
+        "为什么这样写": 84,
+        "读者视角提示": 61
       },
       "cjk_ratio": {
-        "中文理解": 0.91,
+        "中文理解": 0.87,
         "关键词": 0.0,
-        "为什么这样写": 0.6,
-        "读者视角提示": 0.46
+        "为什么这样写": 0.68,
+        "读者视角提示": 0.56
       }
     },
     {
@@ -236,44 +636,119 @@
       "cjk": {
         "中文理解": 64,
         "关键词": 0,
-        "为什么这样写": 96,
-        "读者视角提示": 87
+        "为什么这样写": 56,
+        "读者视角提示": 64
       },
       "cjk_ratio": {
-        "中文理解": 0.82,
+        "中文理解": 0.78,
         "关键词": 0.0,
-        "为什么这样写": 0.63,
-        "读者视角提示": 0.84
+        "为什么这样写": 0.51,
+        "读者视角提示": 0.61
       }
     },
     {
       "block": "原句9",
       "cjk": {
-        "中文理解": 43,
+        "中文理解": 87,
         "关键词": 0,
-        "为什么这样写": 91,
+        "为什么这样写": 65,
         "读者视角提示": 67
       },
       "cjk_ratio": {
-        "中文理解": 0.91,
+        "中文理解": 0.79,
         "关键词": 0.0,
-        "为什么这样写": 0.59,
-        "读者视角提示": 0.61
+        "为什么这样写": 0.41,
+        "读者视角提示": 0.51
       }
     },
     {
       "block": "原句10",
       "cjk": {
-        "中文理解": 58,
+        "中文理解": 85,
         "关键词": 0,
-        "为什么这样写": 99,
-        "读者视角提示": 60
+        "为什么这样写": 58,
+        "读者视角提示": 57
       },
       "cjk_ratio": {
-        "中文理解": 0.89,
+        "中文理解": 0.72,
         "关键词": 0.0,
-        "为什么这样写": 0.58,
-        "读者视角提示": 0.54
+        "为什么这样写": 0.33,
+        "读者视角提示": 0.48
+      }
+    },
+    {
+      "block": "原句11",
+      "cjk": {
+        "中文理解": 79,
+        "关键词": 0,
+        "为什么这样写": 63,
+        "读者视角提示": 61
+      },
+      "cjk_ratio": {
+        "中文理解": 0.79,
+        "关键词": 0.0,
+        "为什么这样写": 0.42,
+        "读者视角提示": 0.7
+      }
+    },
+    {
+      "block": "原句12",
+      "cjk": {
+        "中文理解": 77,
+        "关键词": 0,
+        "为什么这样写": 70,
+        "读者视角提示": 59
+      },
+      "cjk_ratio": {
+        "中文理解": 0.82,
+        "关键词": 0.0,
+        "为什么这样写": 0.65,
+        "读者视角提示": 0.63
+      }
+    },
+    {
+      "block": "原句13",
+      "cjk": {
+        "中文理解": 72,
+        "关键词": 0,
+        "为什么这样写": 81,
+        "读者视角提示": 59
+      },
+      "cjk_ratio": {
+        "中文理解": 0.76,
+        "关键词": 0.0,
+        "为什么这样写": 0.8,
+        "读者视角提示": 0.73
+      }
+    },
+    {
+      "block": "原句14",
+      "cjk": {
+        "中文理解": 76,
+        "关键词": 0,
+        "为什么这样写": 69,
+        "读者视角提示": 72
+      },
+      "cjk_ratio": {
+        "中文理解": 0.69,
+        "关键词": 0.0,
+        "为什么这样写": 0.46,
+        "读者视角提示": 0.83
+      }
+    },
+    {
+      "block": "原句15",
+      "cjk": {
+        "中文理解": 68,
+        "关键词": 0,
+        "为什么这样写": 74,
+        "读者视角提示": 68
+      },
+      "cjk_ratio": {
+        "中文理解": 0.71,
+        "关键词": 0.0,
+        "为什么这样写": 0.53,
+        "读者视角提示": 0.76
       }
     }
   ],
@@ -292,8 +767,8 @@
       "为什么这样写",
       "读者视角提示"
     ],
-    "blocks": 10,
-    "block_median": 10.5,
+    "blocks": 15,
+    "block_median": 15.0,
     "block_range": [
       2,
       15
@@ -311,9 +786,9 @@
     "baseline": "book"
   },
   "counts": {
-    "blocks": 10,
+    "blocks": 15,
     "quote_long": 0,
-    "segments": 10,
+    "segments": 83,
     "segment_miss": 0,
     "struct_bad": 0,
     "empty_quote": 0,
@@ -333,7 +808,7 @@
   "block_limit": {
     "lo": 2,
     "hi": 15,
-    "basis": "本书 27 章中位 11、最高 15（同类书按本书分布判）"
+    "basis": "本书 27 章中位 15、最高 15（同类书按本书分布判）"
   },
   "issues": {
     "struct": [],
