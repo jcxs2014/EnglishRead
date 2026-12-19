@@ -1,0 +1,92 @@
+{
+  "chapter": "ch28",
+  "text": "ch28_epilogo_2.txt",
+  "facts": [
+    {
+      "fact": "一年后，Nathan自述：他们的恶行在曾永远改变他们人生的那件可怕事情过去一年后仍未受到惩罚。",
+      "anchor": "Le nostre cattive azioni sono rimaste impunite a distanza di un anno da quel terribile fatto che ha segnato le nostre vite per sempre.",
+      "start": 631,
+      "end": 765
+    },
+    {
+      "fact": "作为George Ariot School的学生代表，Nathan通过麦克风向全校广播：任何有Adam Forbes悲剧性失踪消息的人，须立即前往校长Osborn的办公室。",
+      "anchor": "«Salve studenti della George Ariot School, sono Nathan Monroe, il rappresentante degli studenti e ho un appello importante da fare. Chiunque abbia notizie sulla tragica scomparsa di Adam Forbes, è pregato di recarsi immediatamente nell’ufficio del preside Osborn.",
+      "start": 2881,
+      "end": 3144
+    },
+    {
+      "fact": "Adam Forbes在节日后几个月被宣布失踪：家人说暴风雪使他没回家过圣诞，此后几个月也没露面；警方搜了树林、墓地，还派潜水员搜索湖。",
+      "anchor": "Adam Forbes è stato dichiarato scomparso qualche mese dopo le feste. La sua famiglia ha detto che non era tornato a casa per Natale per via della bufera e che non si è fatto vedere neanche per i mesi successivi. La polizia è venuta a dare un’occhiata e ha perlustrato ovunque; bosco, cimitero e persino il lago, grazie a dei sommozzatori.",
+      "start": 3505,
+      "end": 3843
+    },
+    {
+      "fact": "学校勤杂工Gavin Murray之死被确认为悲剧性意外：他上屋顶清雪时从护栏滑倒坠落，警方在Osborn校长的影响下很快信了该说法。",
+      "anchor": "Per quanto riguarda il povero inserviente, Gavin Murray, la sua morte è stata confermata come un tragico incidente. Gavin era salito per pulire il tetto dalla neve ed è scivolato sul parapetto, cadendo di sotto. La polizia ci ha creduto subito, soprattutto grazie all’influenza del preside Osborn.",
+      "start": 4438,
+      "end": 4735
+    },
+    {
+      "fact": "Bret Kandiski在走廊抓住Nathan的手臂，先叫他“幽灵”，随后又低声说出“悬崖上的幽灵”；Nathan事后还想Bret九成九的时候都疯了。",
+      "anchor": "«Fantasma sulla scogliera», sussurra piano.",
+      "start": 6450,
+      "end": 6493
+    },
+    {
+      "fact": "Ava在一楼图书馆兴奋地告诉Nathan她通过了警队性向测试；她等满18岁才申请、随后去Glasgow参加警队考试，梦想成为侦探，还需通过体能测试。",
+      "anchor": "«Ho superato i test attitudinali!», dice con un’allegria che non le avevo mai visto.",
+      "start": 11491,
+      "end": 11575
+    },
+    {
+      "fact": "在一楼图书馆紧闭的门前，Ava与Nathan发现一只白色封口信：正面右侧贴着红蝴蝶结，左侧粘着一小枝槲寄生。",
+      "anchor": "Rabbrividisco perché sul pavimento c’è una busta chiusa, bianca. Incollato sul davanti, nel lato destro, c’è un fiocco rosso, mentre sul lato sinistro c’è un rametto di vischio.",
+      "start": 23038,
+      "end": 23215
+    },
+    {
+      "fact": "两人拆开信封，看到白厚纸上的红笔字写着：“我还在这里，杀人犯们。”故事结尾宣告这个故事还没结束，又有人知道去年圣诞节发生的事。",
+      "anchor": "Io sono ancora qui, assassini.",
+      "start": 23624,
+      "end": 23654
+    }
+  ],
+  "relationships": [
+    "Nathan与Ava：已公开的情侣，两人都百分之百确定对彼此的感情；他是三楼的毕业班学生代表，她住一楼，按校规跨楼层来往被严格禁止，但校长Osborn为两人破了例；他称她“raggio di sole”（小太阳），她叫他“Nat”“Monroe”“rappresentante”（学生代表）；他们与同伴对警方统一口径，Ava把这种误导称为“depistaggio alla polizia”。",
+    "Ava Clark：Nathan的女友，红发绿眼，住一楼；她在图书馆告诉Nathan自己通过了警队性向测试、想当侦探；她满18岁后去Glasgow参加考试，仍需通过体能测试；Nathan曾给她送去她最喜欢的白玫瑰和祝福字条。",
+    "Osborn校长：对Nathan与Ava的跨楼层关系破例；被Nathan以撤回Monroe家族对学校的资助相威胁；拒绝取消楼层分级，但同意翻修一楼宿舍；Gavin之死被警方迅速认定为意外，也有他的影响力；Nathan说他仍对自己施压。",
+    "Damien与Esme：Nathan的表兄弟（cugino）Damien与Esme是稳固的一对；Damien一直爱Esme，为她与整个家族对立、气疯父亲并断绝往来；他给Nathan发短信提醒快上课。",
+    "Adam Forbes与Ellie：两人都是失踪的学生；Adam在节日后几个月被报失踪、始终没找到，家人正考虑宣布其死亡，警察仍在找他；Ellie与Adam同一天失踪，学生们因此传言学校受诅咒；Nathan和Ava仍为去年圣诞的事内疚，说他们为阻止Adam向Damien开枪而做了当时必须做的事。",
+    "Gavin Murray：学校的勤杂工（inserviente）；其死被认定为清雪时从屋顶护栏滑落的意外，警方在Osborn的影响下很快接受。",
+    "Bret Kandiski：Nathan眼中偏执的“见鬼”同学；他抓住Nathan的手臂叫“幽灵”，又低声说“悬崖上的幽灵”后笑着离开；Nathan随后想他99%的时候都疯了。",
+    "Candle教授：George Ariot School的体育老师，前奥运选手；Nathan打算付钱请他给Ava做体能私教，开价每节课一千英镑。",
+    "Nathan的父母与Ava家：Nathan的父母得知两人恋情后很高兴并认可，因为认识Ava已久、也信任Ava和她的家人。",
+    "同学与校务：Miray向Nathan点头，Scott勉强微笑，Jamie与Nathan互不理睬；Nathan是学生代表，最后一年要组织毕业舞会、考前集会和补课，还要向各楼层传达通知。"
+  ],
+  "numbers": [
+    "Epilogo 2 — 尾声2（章节标题）",
+    "Un anno dopo — 一年后（本章开篇的时间跳转）",
+    "a distanza di un anno — 距那件改变他们一生的事已一年",
+    "il mio ultimo anno — 我在George Ariot School的最后一年",
+    "qualche mese dopo le feste — 节日后几个月（Adam被宣布失踪）",
+    "terza ora — 第三节课（Ava的苏格兰历史测验）",
+    "primo piano — 一楼（Ava所住楼层、公共图书馆）",
+    "terzo piano — 三楼（Osborn的私人办公室、Nathan所在楼层）",
+    "Due scomparse in soli due anni, due corpi mai ritrovati e una morte “accidentale” — 仅两年间两起失踪、两具从未找到的遗体、一起“意外”死亡",
+    "novantanove per cento — 99%（Nathan说Bret几乎总是疯疯癫癫）",
+    "diciotto anni — 18岁（Ava申请警队的年龄门槛）",
+    "centro per cento — 100%（两人对彼此感情的确信）",
+    "otto lunghissimi anni — 八年（Nathan梦想这一刻的时长）",
+    "cinquemila sterline — 五千英镑（教师月薪的估计）",
+    "Mille sterline — 一千英镑（Nathan为私教开出的价码）",
+    "vent’anni — 二十年（Ava还清私教费至少需要的年数）",
+    "un secondo — 不到一秒（接吻时舌尖交缠）",
+    "tutta la notte — 整夜（Ava为考试复习）",
+    "ieri notte — 昨晚（Nathan留在房间里学习）",
+    "un mazzo di rose bianche — 一束白玫瑰（Ava最喜欢的花）",
+    "Decine di scaffali — 几十排书架",
+    "non so quante migliaia di libri — 不知几千/上万本书",
+    "non so quanti minuti — 不知多少分钟（两人额头相抵停留；读信后呆立）",
+    "un solo sguardo — 一个眼神（两人读信后无需交谈）"
+  ]
+}
