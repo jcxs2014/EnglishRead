@@ -1,0 +1,81 @@
+{
+  "chapter": "ch06",
+  "text": "ch06_capitolo_4_il_mio_ex_come_regalo_di_nata.txt",
+  "facts": [
+    {
+      "fact": "Damien闯进Esme的房间，用脚关上门说两人必须谈谈；Esme命令他马上出去，他却说自己早已把她的全身看了上百遍，还摸过、舔过。",
+      "anchor": "Damien è già dentro la stanza; con un piede si richiude la porta alle spalle senza mai smettere di fissarmi.\n\n\n«Io e te dobbiamo parlare».\n\n\nIncrocio le braccia al petto per coprirmi mentre un calore improvviso mi incendia le guance.\n\n\n«Esci subito!».\n\n\nDamien inarca un sopracciglio, il suo sguardo mi scannerizza da capo a piedi. «È del tutto inutile che ti nascondi. Non c’è un solo centimetro della tua pelle che io non abbia visto e rivisto un centinaio di volte. E non mi sono certo limitato a guardare. Ho toccato, leccato e…».",
+      "start": 3273,
+      "end": 3807
+    },
+    {
+      "fact": "Esme发现衣柜里的槲寄生、红蝴蝶结和卡片后，扯下蝴蝶结连同槲寄生用力砸向Damien，指责他和Nathan搞了这个无聊恶作剧。",
+      "anchor": "Allungo il braccio, strappo con foga il fiocco legato al vischio e glieli scaglio addosso.\n\n\nIl rametto impatta contro il suo petto per poi scivolare a terra, ai suoi piedi.\n\n\n«Questo scherzo stupido non fa ridere per niente», sibilo. «So che siete stati tu e Nathan, vi consiglio di piantarla».",
+      "start": 4263,
+      "end": 4558
+    },
+    {
+      "fact": "Damien否认自己和Nathan参与这件事，并从制服口袋取出另一枝带相同蝴蝶结和同样卡片的槲寄生递给她。",
+      "anchor": "Fa un passo verso di me, lasciando cadere il vischio sul mio letto. «E per la cronaca, né io né Nathan c’entriamo con questa stronzata».\n\n\nInfila una mano nella tasca della divisa.\n\n\n«Anzi…».\n\n\nNe estrae qualcosa e me lo porge.\n\n\nResto senza fiato.\n\n\nÈ un altro rametto di vischio, con un fiocco identico al mio e lo stesso biglietto.",
+      "start": 5930,
+      "end": 6264
+    },
+    {
+      "fact": "Damien告诉Esme，Nathan昨天在墓碑前找到了Ava。",
+      "anchor": "«Nathan mi ha detto che ieri ha trovato Ava davanti alla lapide».",
+      "start": 7057,
+      "end": 7122
+    },
+    {
+      "fact": "Damien说Nathan正在处理此事，会留在primo piano陪着Ava、盯着她，并提醒她若管不住嘴会冒什么风险。",
+      "anchor": "«Nathan se ne sta occupando, non hai nulla da temere. Starà al primo piano con lei per tenerla d’occhio e soprattutto per ricordarle cosa rischia se non tiene la bocca chiusa».",
+      "start": 8183,
+      "end": 8359
+    },
+    {
+      "fact": "校工Gavin Murray低声笑着向Esme解释，因暴风雪和学校半空他才想讲幽灵故事吓她，并说夜里的响声只是旧楼管道而已。",
+      "anchor": "L’inserviente scoppia in una risata bassa. «Perdonami. Con questa bufera e la scuola semideserta mi è venuta voglia di raccontare una storia di fantasmi, ma puoi star tranquilla. Questo è un vecchio edificio, di notte tutto scricchiola e le tubature fanno un baccano infernale. Tutto qui».",
+      "start": 17429,
+      "end": 17718
+    },
+    {
+      "fact": "Damien的好友Aiden拦住Esme，称她为Lady Dracula，扣下她掉落的水瓶当“人质”，并要她做自己的朋友。",
+      "anchor": "«Lady Dracula… non puoi proprio andartene».\n\n\nMi volto a fissarlo con la mia migliore espressione di disapprovazione, che nel mio caso equivale a non avere alcuna espressione. «E perché mai? E soprattutto… non chiamarmi Lady Dracula!».\n\n\nAiden non si scompone e solleva qualcosa a mezza altezza. «Be’, perché io… ho la tua borraccia in ostaggio».",
+      "start": 23700,
+      "end": 24046
+    },
+    {
+      "fact": "Esme在走廊尽头看见一个几乎与墙壁融为一体的黑影，尚未来得及看清对方面目，它就拐过墙角，只留下急促远去的脚步声；她意识到有人一直在暗处监视她。",
+      "anchor": "In fondo al corridoio, una figura scura e indistinta se ne sta ferma quasi fusa con la parete. Il cuore mi fa un balzo in gola ma non ho nemmeno il tempo di mettere a fuoco i contorni di quella sagoma che la figura svanisce dietro l’angolo, lasciando dietro di sé soltanto il rimbombo di passi rapidi che si allontanano in fretta lungo il corridoio.",
+      "start": 31594,
+      "end": 31943
+    }
+  ],
+  "relationships": [
+    "Esme与Damien曾秘密交往；知道这段关系的只有Nathan和Ava。Damien叫她“Luna”，说那是相识当天在墓地因她银发红眼起的绰号。",
+    "Damien与Nathan是堂/表兄弟（原文“mio cugino”“tuo cugino”）；Esme说他们两人总是不管怎样都互相维护。",
+    "Esme、Damien、Nathan和Ava四人是去年圣诞夜那件事的知情者；Esme说若真相曝光，不只她的人生、他们四个人的人生都会被毁。他们曾约定永不再回那个墓地，Esme已一年没和Ava说话。",
+    "Damien说Ava那晚想把一切说出来；Esme认为Ava不会搞这种恶作剧，Damien则反问Esme已一年没和Ava交谈。Nathan昨天在墓碑前找到Ava，如今留在primo piano陪着她并警告她闭嘴。",
+    "Aiden是Damien最亲密的朋友之一，也是Nathan和Damien会拿来说笑的“没耐心让大脑先接上线就开口”的人；Aiden不认识Esme，也不知道她与Damien的地下恋情。",
+    "Aiden称自己的母亲为“Contessa Dittatrice”，Damien向Esme解释那是Aiden的母亲；Aiden还声称自己有十只猫。",
+    "Gavin Murray是学校校工；他警告Esme别独自在夜里走动、若听到有人叫她名字不要答应，说学校据传曾住着三个从未离开的幽灵，并叫她午夜前回房。",
+    "Esme家靠苏格兰威士忌生意在几年内致富，她被称为“figlia di arricchiti”；父母为她能进这所学校极力炫耀，她则谎称自己天天与真正的贵族子弟来往。Logan和Sophia来自顶层，看不起并欺负Esme。",
+    "Damien替Esme把扣错的衬衫纽扣从最上面重新耐心扣好，问她为何脸像大理石、心跳却响得仿佛要冲出胸膛；Esme承认一年过去仍没放下他，但记得他曾说两人只是玩玩、不过是偶尔上床，于是躲进浴室。"
+  ],
+  "numbers": [
+    "19 dicembre — Esme日记的日期；紧接“Sei giorni al Natale”（离圣诞节还有六天）。",
+    "un centinaio di volte — Damien声称Esme身上没有一厘米是他没看过、重温过上百遍的。",
+    "un anno / nell’ultimo anno — Esme已一年没和Ava说话；她的持续恐惧也在去年圣诞假期后突然爆发。",
+    "un anno intero — Esme承认整整一年都不足以改变她对Damien的感情。",
+    "tre fantasmi — 校工Gavin Murray说学校据传曾住着三个幽灵，而且它们从未离开。",
+    "prima di mezzanotte — Murray告诫Esme若要离开房间，务必在午夜之前。",
+    "in cinque / quattro — Murray说三楼只剩五个人；Esme算出Damien、Nathan、Logan和Sophia共四人，不知道第五人是谁。",
+    "un’ottava — Damien说话的声音压低了一个八度。",
+    "trenta secondi — Aiden问要不要做朋友时，Esme说两人才认识三十秒。",
+    "cinque secondi / Tre. Tre piccolissimi secondi — Aiden先要五秒检查她的牙齿，随后减到三秒。",
+    "trentadue denti — Aiden露出三十二颗牙齿笑，说Esme的星期三·亚当斯外表下藏着正常人。",
+    "dieci gatti — Aiden被Damien拽着领带时说自己若有遗嘱，会把全部财产留给十只猫；猫的名字叫Uno、Due、Tre、Quattro……（他解释是在说名字，不是数数）。",
+    "primo piano / secondo piano / ultimo piano — 奖学金生被编到primo piano，Esme住secondo piano，Logan和Sophia来自ultimo piano；Murray说三楼只剩五人。",
+    "un anno — Esme说Ava已一年没和她说话；原文问答“Le hai rivolto parola nell’ultimo anno?”"
+  ]
+}

@@ -7,7 +7,7 @@ modified: "2026-12-18"
 
 ## 本章导航
 - **一句话概括**：圣诞前一周，奖学金生 Ava 在雪中擦净 Ellie Wallace 的墓碑后回到停课的乔治·阿里奥特学校，与旧友兼旧怨 Nathan 在黑暗的楼梯间对峙；她回到宿舍，发现槲寄生枝上的字条写着“我知道去年圣诞发生了什么”，而窗外有人在看着她。
-- **情感弧线位置**：正文第一章的当下线：从 Ava 在 Ellie 墓前的悼念与戒备起笔，转入她与 Nathan 的雪夜重逢（旧情与旧怨一起被点着），再在宿舍里摔落成恐惧。全章是“悼念—对峙—受威胁”的递进，为下文的困局按下开关。
+- **情感弧线位置**：正文第一章的当下线：从 Ava 在 Ellie 墓前的悼念与戒备起笔，转入她与 Nathan 的雪夜重逢（旧情与旧怨一起被点着；他说外面是地狱、两人只能“在一起”留下，她问渡轮，他答一班也没有；停电后他说要下楼启动应急发电机，又警告她别再上墓碑，她回嘴“你不是我父亲”，他抓住了她的手臂），再在宿舍里摔落成恐惧。全章是“悼念—对峙—受威胁”的递进，为下文的困局按下开关。
 - **Tropes 兑现/反转**：兑现雪夜孤岛 / 封闭学校与 enemies-to-lovers 的旧友重逢；反转在槲寄生这一圣诞亲吻的符号——它不带来约会，而带来一张写着“So cosa è successo il Natale scorso”的匿名字条。
 - **人物弧线**：Ava 的执拗与警察梦被点明：她每周仍去 Ellie 的墓碑，面对 Nathan 时嘴硬却不自觉地心软；Nathan 从“冷漠的三楼少爷”露出旧友的关切，也露出威胁者的阴影；校工 Gavin Murray 以十年以上的工龄和可靠的长相作为新面孔进场。
 - **叙事手法**：Ava 的第一人称现在时内心独白；用“Qui è morta una persona”的复沓和“Di nuovo”的指回串联场景，用楼层与宿舍的落差写阶级，对话短兵相接，末句“C’è qualcuno lì fuori”把惊吓停在一瞬。
@@ -63,22 +63,27 @@ modified: "2026-12-18"
 **关键词**：rappresentante / spifferare tutto / polizia / minacciata
 **为什么这样写**：对话只亮出威胁的一角：“vada a spifferare tutto alla polizia”说明有件事不能见警察，“mi hai minacciata”又坐实他确实威胁过；却偏偏不说是哪件事——这口空白正是读者往后读的钩子。
 **读者视角提示**：注意这是我在用话刺他，而不是在交代事实。听到“polizia”时别急着认定她真握有把柄，但她敢当面提警察，说明两人之间横着一件谁都不肯说破的事。
-> **原句 11:** "Alzo la testa e mi trovo davanti l’inserviente della scuola. Gavin Murray presta servizio alla George Ariot School da oltre dieci anni. Sulla sessantina, con la barba accennata sulle guance e sul mento, gli occhi di un marrone scuro e i capelli raccolti in un codino, da cui schizzano alcune ciocche che gli ricadono ai lati, è un uomo che trasuda grande forza."
-**中文理解**：我抬头撞见学校校工 Gavin Murray：他在 George Ariot School 干了十多年，六十岁上下，络腮胡，深褐色眼睛，头发扎成马尾、几缕散在脸侧，整个人透着股大力气。
+> **原句 11:** "«L’ho fatto per noi, ricordatelo», la voce bassa, appena udibile. Un impeto di rabbia manda in tilt tutto il mio corpo. Volto la testa e lo guardo con gli occhi colmi di angoscia e repulsione. «No. L’hai fatto solo per te stesso, Nathan»."
+**中文理解**：他低声说“我是为了我们才这么做的，记住”；一股怒火让我整个人失控，我转过头，用充满惊惧和厌恶的眼睛看着他，回一句“不，你只为你自己，Nathan”。
+**关键词**：per noi / ricordatelo / impeto di rabbia / angoscia e repulsione / solo per te stesso
+**为什么这样写**：他先把这件事说成“per noi”，又用低到几乎听不见的声音补上“ricordatelo”，像在叮嘱共同承担；她先让怒火把身体掀翻（impeto di rabbia、manda in tilt tutto il mio corpo），再回过头用“solo per te stesso”把那个“我们”拆回“你自己”。他给定性，她当场改判。
+**读者视角提示**：注意“ricordatelo”——他要她记住的不是道歉，而是两个人共同的一笔账；“per noi”也被她当场驳回。这个“我们”到这一句被她拆成了“你自己”。
+> **原句 12:** "Alzo la testa e mi trovo davanti l’inserviente della scuola. Gavin Murray presta servizio alla George Ariot School da oltre dieci anni. Sulla sessantina, con la barba accennata sulle guance e sul mento, gli occhi di un marrone scuro e i capelli raccolti in un codino, da cui schizzano alcune ciocche che gli ricadono ai lati, è un uomo che trasuda grande forza."
+**中文理解**：我抬头撞见学校校工 Gavin Murray：他在 George Ariot School 干了十多年，六十岁上下，脸颊和下巴冒出一层淡胡茬，深褐色眼睛，头发扎成马尾、几缕散在脸侧，整个人透着股大力气。
 **关键词**：l’inserviente / Gavin Murray / oltre dieci anni / sessantina / codino
 **为什么这样写**：一个刚碰撞的人被从左到右逐项写清：姓名、工龄、年龄、胡须、马尾、力气。超过十年的工龄与“trasuda grande forza”并列，让读者相信这个校工熟悉学校和这岛上的一切。
 **读者视角提示**：把“oltre dieci anni”记住——他比学生更久地待在这座学校，又是刚被我撞见的人；他后面提到的渡轮与天气，值得当成线索听。
-> **原句 12:** "Le stanze di noi borsisti, però, raccontano una storia del tutto diversa. La mia, per esempio, ospita solo un minuscolo letto con lenzuola bianche che devo lavare io stessa, in lavanderia. Non come quelli dei piani alti che hanno del personale apposito che fa il lavoro sporco al posto loro."
+> **原句 13:** "Le stanze di noi borsisti, però, raccontano una storia del tutto diversa. La mia, per esempio, ospita solo un minuscolo letto con lenzuola bianche che devo lavare io stessa, in lavanderia. Non come quelli dei piani alti che hanno del personale apposito che fa il lavoro sporco al posto loro."
 **中文理解**：奖学金生的宿舍“完全是另一回事”：我的房间里只有小床和白床单，洗衣服要自己去洗衣房；楼上的人则有专人替他们干脏活。
 **关键词**：borsisti / minuscolo letto / lavare io stessa / piani alti / personale
 **为什么这样写**：从床铺和洗衣两件小事落阶层：一句“devo lavare io stessa”与一句“personale apposito”对打，把前面的楼层秩序落成看得见的劳务差别，读者不需要任何数字也明白了。
 **读者视角提示**：注意“Non come quelli dei piani alti”——她比的是干活的人是谁。这里的冷不是气温，而是有人替别人做脏活的安排；接下来她独自待在房里，这份冷会变成恐惧的底色。
-> **原句 13:** "Con le mani che mi tremano, afferro il rametto di vischio. Attorno, stretto con un fiocco rosso di velluto, c’è un bigliettino arrotolato."
+> **原句 14:** "Con le mani che mi tremano, afferro il rametto di vischio. Attorno, stretto con un fiocco rosso di velluto, c’è un bigliettino arrotolato."
 **中文理解**：我的手抖着，抓起一小枝槲寄生：枝上系着红丝绒蝴蝶结，扎着一张卷起的小字条。
 **关键词**：tremano / rametto di vischio / fiocco rosso di velluto / bigliettino
 **为什么这样写**：两种东西被捆在一句里：vischio 和 fiocco rosso di velluto 是圣诞节“亲吻、装饰”的甜符号，配上“mani che mi tremano”与匿名的“bigliettino”，节日的包装立刻变味；精致与发抖互为注脚。
 **读者视角提示**：槲寄生本来是要亲吻时才用的东西，此刻却是让她手抖的东西。先把这层反差记住：送来的不是礼物，而是一份威胁的包装。
-> **原句 14:** "C’è qualcuno lì fuori. E mi sta guardando."
+> **原句 15:** "C’è qualcuno lì fuori. E mi sta guardando."
 **中文理解**：我终于意识到：外面站着一个人，而且正望着她。
 **关键词**：qualcuno / fuori / guardando
 **为什么这样写**：全章结在两句极短的陈述上：先确认“外面有人”，再补上“正看着我”。把“有人存在”推到“被注视”，威胁的最后一步才落地；句子越短，停住的空白越长。

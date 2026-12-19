@@ -1,0 +1,87 @@
+{
+  "chapter": "ch02",
+  "text": "ch02_prologo.txt",
+  "facts": [
+    {
+      "fact": "幽灵对斯克鲁奇说，没有那三位幽灵的来访，他无法指望避开幽灵正走的路，并叫他等第一个明天钟敲一点。",
+      "anchor": "«Senza la loro visita», disse lo Spettro, «non puoi sperare di evitare la strada che sto percorrendo io. Aspetta il primo domani, quando l’orologio suonerà l’una».",
+      "start": 268,
+      "end": 431
+    },
+    {
+      "fact": "George Ariot School按社会阶层把学生分住三层楼：最底层是奖学金生，第二层是暴发户、工业家和新富的子女，最高层是贵族。",
+      "anchor": "Al primo piano, il più basso, strisciavano i borsisti. Al secondo piano, alloggiavano gli arricchiti, i figli degli industriali e dei nuovi ricchi. All’ultimo piano, il più alto, dominavano sovrani i nobili.",
+      "start": 1438,
+      "end": 1645
+    },
+    {
+      "fact": "那年的暴风雪把圣诞假期变成冰封的雪牢，使一些学生被困在学校无路可逃；被困者中有四人绝非无辜。",
+      "anchor": "Quell’anno, una bufera trasformò le vacanze di Natale in una prigione di neve ghiacciata. E alcuni studenti rimasero bloccati in quel collegio, senza via di fuga. Tra loro ce n’erano quattro che di innocente non avevano assolutamente nulla.",
+      "start": 2152,
+      "end": 2392
+    },
+    {
+      "fact": "两个男生是极古老贵族家庭的后裔，财富不可估量，从小被灌输自己凌驾于一切规则之上，是傲慢且全无道德的毒瘤。",
+      "anchor": "I due ragazzi erano la perfetta incarnazione dell’arroganza e della totale mancanza di morale. Discendenti di antichissime famiglie nobili, guardavano il resto del mondo dall’alto in basso. La loro ricchezza era smisurata ed erano due elementi tossici a cui era stato fatto credere, fin dall’infanzia, di essere al di sopra di ogni regola.",
+      "start": 2395,
+      "end": 2734
+    },
+    {
+      "fact": "第一个女孩是商人之女，没有贵族头衔；财富与教育没有开阔她的心智，反令她变得自私，父母灌输的公众形象执念让她不断渴望在世人眼里完美无缺。",
+      "anchor": "La prima era la figlia di un uomo d’affari. Non possedeva titoli nobiliari, ma la sua ricchezza e la sua educazione, anziché aprirle la mente, l’avevano trasformata in una giovane donna egoista. L’ossessiva cura della propria immagine pubblica, inculcatale dai genitori, l’aveva intrappolata nel costante bisogno di apparire impeccabile agli occhi della società.",
+      "start": 2856,
+      "end": 3218
+    },
+    {
+      "fact": "第二个女孩是女佣之女，初看像是故事里唯一的好人，但假笑背后藏着报复心；多年受特权世界屈辱，而那个世界正从内部吞噬她。",
+      "anchor": "La seconda ragazza, invece, era la figlia di una domestica. A prima vista sembrava l’unica nota positiva di questa storia, l’unica persona di buon cuore rimasta. Ma le apparenze ingannano. Dietro quel sorriso di facciata si nascondeva uno spirito vendicativo, alimentato da anni di umiliazioni subite da quel mondo di privilegiati che la stava letteralmente consumando dall’interno.",
+      "start": 3219,
+      "end": 3601
+    },
+    {
+      "fact": "Ellie Wallace三年前赢得该校奖学金，后来在那个可怕的地方失踪，遗体始终未被找到；她失踪当晚并非独自一人，但整整一年众人都向当局声称没看见也没听见什么。",
+      "anchor": "Una ragazza era scomparsa in quel luogo spaventoso. Il suo nome era Ellie Wallace e tre anni prima aveva vinto una borsa di studio per quella scuola maledetta. La ragazza, però, non era più stata ritrovata, così come il suo corpo non era mai stato rinvenuto. Eppure, la sera della sua sparizione, Ellie non era sola: c’era qualcuno con lei. Nonostante ciò, per un anno intero, tutti avevano dichiarato alle autorità di non aver visto né sentito nulla.",
+      "start": 3780,
+      "end": 4231
+    },
+    {
+      "fact": "Ellie以幽灵之身回来，身缠锁链，敲响那些犯过自私与冷漠之人的门，给他们最后一次赎罪机会；唯有如此，她才能从束缚她的地方之折磨中解脱。",
+      "anchor": "È per tale ragione che Ellie tornò sotto forma di fantasma, bussando alle porte di coloro che avevano peccato di egoismo e indifferenza. Avvolta da catene che la tenevano intrappolata al suo passato, Ellie diede loro un’ultima possibilità per redimersi. Solo così, Ellie avrebbe potuto liberarsi dal tormento di quel luogo che la teneva intrappolata.",
+      "start": 4234,
+      "end": 4584
+    }
+  ],
+  "relationships": [
+    "斯克鲁奇—Jacob（幽灵/Spettro）：斯克鲁奇称对方为Jacob；幽灵告知他‘Sarai visitato da tre Spiriti’，并警告没有这次来访他无法指望避开幽灵正走的路。",
+    "两名男生—极古老贵族家庭：他们是‘Discendenti di antichissime famiglie nobili’，财富不可估量，自小被灌输自己凌驾于一切规则之上。",
+    "两名女生—不同社会阶层：她们‘Diverse per classe sociale’，却‘tragicamente unite da una profonda oscurità interiore’。",
+    "第一名女生—商人之父：她是‘figlia di un uomo d’affari’，无贵族头衔；父母向她灌输了对自己公众形象的执念。",
+    "第二名女生—女佣之母：她是‘figlia di una domestica’，表面是唯一有善心的人，笑容背后却藏着报复心。",
+    "四名被困学生—自身道德与前一年圣诞的悲剧：‘I quattro ragazzi dovevano fare i conti con il peso della propria morale e con il tragico evento accaduto il Natale dell’anno precedente’。",
+    "Ellie Wallace—George Ariot School：三年前赢得该校奖学金，后来在此失踪；失踪当晚她并非独自一人（‘c’era qualcuno con lei’），但整整一年所有人都对当局说没看见、没听见。",
+    "Ellie—犯下自私与冷漠之罪的人：她以幽灵形态回来，敲他们的门，给他们最后一次赎罪机会，也借此让自己摆脱那个地方的折磨。"
+  ],
+  "numbers": [
+    "tre Spiriti — 三位幽灵（将访问斯克鲁奇）",
+    "primo domani — 第一个明天（第一位幽灵来访的时间）",
+    "l’una — 一点钟（时钟敲响之时）",
+    "secondo — 第二个（第二夜，在同一时刻）",
+    "terzo — 第三个（第三夜，十二点的最后一声钟响停止震颤时）",
+    "dodici — 十二点（钟声）",
+    "cinquantamila sterline — 五万英镑（年度学费约为这个数目）",
+    "tre piani — 三层（按社会阶级作结构划分）",
+    "primo piano — 第一层/最底层（奖学金生）",
+    "secondo piano — 第二层（暴发户、工业家和新富的子女）",
+    "ultimo piano — 最高层（贵族）",
+    "due torri — 两座塔（高耸于古墓周围）",
+    "quattro — 四人（被困学生中绝非无辜者的人数）",
+    "due ragazzi — 两名男生（古代贵族家庭的后裔）",
+    "due ragazze — 两名女生（阶级不同）",
+    "prima — 第一个/第一个女生（商人之女）",
+    "seconda — 第二个/第二个女生（女佣之女）",
+    "Natale dell’anno precedente — 前一年的圣诞节（悲剧事件发生的时间）",
+    "tre anni prima — 三年前（Ellie Wallace赢得奖学金的时间）",
+    "un anno intero — 整整一年（所有人向当局声称没看见、没听见的时长）",
+    "un’ultima possibilità — 最后一次机会（Ellie给那些人的赎罪机会）"
+  ]
+}
