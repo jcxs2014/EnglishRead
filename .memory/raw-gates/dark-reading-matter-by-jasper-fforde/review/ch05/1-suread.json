@@ -1,0 +1,108 @@
+{
+  "chapter": "ch05",
+  "source": "text/ch05_chapter_3_day_player.txt",
+  "facts": [
+    {
+      "who": "Thursday Next / Millon de Floss",
+      "did": "Thursday found Millon and the two walked out toward the stable block, where Friday's workshop and the last remaining Day Player were kept; Millon had wanted to talk to her for weeks.",
+      "relations": "Thursday 与 Millon 是多年好友；Friday 在 stable block 有 workshop。",
+      "numbers_dates": "",
+      "anchor": "I went and found Millon and we both walked out toward the stable block.",
+      "start": 530,
+      "end": 601
+    },
+    {
+      "who": "Thursday Next（回顾）",
+      "did": "Years earlier Thursday had recklessly sold the rights to her name and life; she negotiated an eight-book deal, the first four written by a ghostwriter and the second set of four by Millon; because book five The Great Samuel Pepys Fiasco was deleted inside the Dark Reading Matter, one extra book remained to be written.",
+      "relations": "Millon 是 Thursday 回忆录后四本的代笔人；出版社是她的出版商。",
+      "numbers_dates": "eight-book deal; first four books; second set of four; Book five, The Great Samuel Pepys Fiasco",
+      "anchor": "I had recklessly sold the rights to my name and life and adventures, and had regretted it ever since.",
+      "start": 2610,
+      "end": 2711
+    },
+    {
+      "who": "Thursday Next / Millon de Floss",
+      "did": "Thursday asked Millon to kill her off in the last book; Millon advised against it and proposed a Lazarus-style fake death with a return ten pages later involving poet e e cummings.",
+      "relations": "Millon 作为代笔人与 Thursday 商讨最后一本书的情节。",
+      "numbers_dates": "ten or so pages later",
+      "anchor": "I was hoping you could kill me off somehow in this book.",
+      "start": 4290,
+      "end": 4346
+    },
+    {
+      "who": "Millon de Floss / Thursday Next",
+      "did": "Millon pitched a serial-killer-of-poets idea called a SocioPlath, which Thursday rejected; Thursday instead suggested the title Does Reading Matter? and a treatise-like book about the value of reading.",
+      "relations": "Millon 向 Thursday 提出点子并被否决。",
+      "numbers_dates": "",
+      "anchor": "how do you like the idea of a serial killer of poets known as a SocioPlath?",
+      "start": 5069,
+      "end": 5144
+    },
+    {
+      "who": "Millon de Floss",
+      "did": "Millon asked to write about Goliath, Asteroid HR-6948, the Day Players and Jack Schitt's death in the pillar of fire, noting it had been twelve years and he might do a refresher.",
+      "relations": "Goliath Corporation 是 Thursday 的宿敌；Jack Schitt 死于火柱。",
+      "numbers_dates": "twelve years; Asteroid HR-6948",
+      "anchor": "Can I write about Goliath, Asteroid HR-6948 and the Day Players and how Jack Schitt was killed in the all-consuming pillar of fire",
+      "start": 6146,
+      "end": 6276
+    },
+    {
+      "who": "Thursday Next / Millon de Floss",
+      "did": "Thursday told Millon to drop her pet dodo Pickwick; she heard 'READ ALOUD' voices about keeping Pickwick, then suggested adding a hint in the paperback of The Woman Who Died a Lot that Pickwick is in the Dark Reading Matter.",
+      "relations": "Millon 记录 Thursday 的要求；Pickwick 是 Thursday 书中的宠物 dodo。",
+      "numbers_dates": "The Woman Who Died a Lot",
+      "anchor": "Then add some suggestion that Pickwick is in the Dark Reading Matter or something.",
+      "start": 8374,
+      "end": 8456
+    },
+    {
+      "who": "Thursday Next / Millon de Floss",
+      "did": "Inside the climate-controlled outhouse they found the last Day Player dead in her Tupperware sarcophagus, the panel flashing red instead of green with a sickly-sweet smell; Millon suggested the Tupperware seal had split.",
+      "relations": "Millon 检查 sarcophagus 并判断封口裂开；Day Player 是 Goliath 制造的合成人。",
+      "numbers_dates": "",
+      "anchor": "Disturbingly, the small light on the panel was flashing red and not steady green",
+      "start": 10766,
+      "end": 10846
+    },
+    {
+      "who": "Thursday Next（叙述）/ Millon de Floss",
+      "did": "Thursday realized that with the last Day Player dead, entry to both the Dark Reading Matter and the BookWorld was no longer possible; the narrative explains Neural Swap Day Players were needed for transit to the DRM.",
+      "relations": "Neural Swap Day Players 是 Goliath 的 Mk VIII 型号；Millon 向 Thursday 道歉。",
+      "numbers_dates": "Mk VIII; twenty-four hours or so",
+      "anchor": "With the last Day Player dead, both entry to the DRM and the BookWorld were no longer possible.",
+      "start": 12881,
+      "end": 12976
+    }
+  ],
+  "relations": [
+    "Thursday Next（叙述者）与 Millon de Floss：多年好友，因共同憎恨 Goliath Corporation 结缘；Millon 曾是 Conspiracy Theorist 杂志主编，现为 Thursday 回忆录后四本的代笔人。",
+    "Millon de Floss 曾任 Conspiracy Theorist 杂志主编。",
+    "Thursday 与 Landen：结尾 Thursday 在前门与 Landen 会合，两人乘她的 Speedster 离开。",
+    "Friday 在 stable block 有一间 workshop。",
+    "Wingco：Millon 询问他是否会消逝；按 Thursday 的解释，进入 Dark Reading Matter 等于永不返回。",
+    "Goliath Corporation：曾用 Day Players 尝试进入 Dark Reading Matter；是 Thursday 的宿敌。",
+    "Jack Schitt：三个月前被神圣火柱意外杀死。",
+    "Tuesday：把 Thursday 的 Speedster 改装为自动挡（含 sentient nano-particles 的齿轮油）。"
+  ],
+  "numbers_dates": [
+    "twenty-four-hour single-use human",
+    "March 1984",
+    "eight-book deal",
+    "first four books",
+    "second set of four",
+    "Book five, The Great Samuel Pepys Fiasco",
+    "books six and seven",
+    "ten or so pages later",
+    "twelve years",
+    "Asteroid HR-6948",
+    "2034",
+    "2.7 percent",
+    "three months ago",
+    "A4 sheet",
+    "Mk VIII",
+    "twenty-four hours or so",
+    "Chapter Thirteens",
+    "Tuesday"
+  ]
+}

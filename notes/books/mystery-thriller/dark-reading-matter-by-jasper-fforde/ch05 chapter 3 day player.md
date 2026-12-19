@@ -26,7 +26,7 @@ modified: "2026-12-18"
 **读者视角提示**：留意"最后一个 Day Player"被放在马厩里，和暖库、工作间混在一起，这种把要紧物件当杂物存放的说法值得记住。
 
 > **原句 3:** "Millon de Floss was a squat individual about as wide as he was tall and I think somewhere in his sixth decade. We’d known each other for years and had bonded over a shared hatred for the Goliath Corporation, something that featured more often than was comfortable within the pages of Conspiracy Theorist…"
-**中文理解**：Millon de Floss 矮胖得几乎和身高一样宽，年龄大概六十多岁；两人认识多年，因共同讨厌歌利亚公司而结缘，这个话题在《Conspiracy Theorist》杂志上出现得过分频繁。
+**中文理解**：Millon de Floss 矮胖得几乎和身高一样宽，年龄大概五十多岁（in his sixth decade）；两人认识多年，因共同讨厌歌利亚公司而结缘，这个话题在《Conspiracy Theorist》杂志上出现得过分频繁。
 **关键词**：Millon de Floss / squat individual / sixth decade / Goliath Corporation / Conspiracy Theorist
 **为什么这样写**：外貌只给一句方块式比喻，马上转到立场与共同刊物，让轮廓和关系一起立住；"as wide as he was tall"比堆叠形容词更省力，也带出人物间的老交情。
 **读者视角提示**：记住 Millon 与叙述者的交情建立在共同厌恶歌利亚公司上，而《Conspiracy Theorist》是他们共同话题的载体。
