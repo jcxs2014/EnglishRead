@@ -44,7 +44,7 @@ modified: "2026-12-18"
 **读者视角提示**："一切只是梦"是通俗剧常用的圆场话，可这里包确实在柜台上，所以她只能回答"算是"；可以继续留意 Zhark 的包和其中的东西。
 
 > **原句 6:** "“Am I now married to the most powerful woman on the planet?” I’d not thought about this but I suppose I was—and the wealthiest. “I guess you are, hon.” “Hmm,” he said, “that is very exciting. Do you fancy a tumble?” I looked at him and our hands instinctively clasped, fingers entwined instantly. He smiled and I smiled and for two people getting older and really not in the best of shape, it was actually pretty okay."
-**中文理解**：Landen 问自己现在是不是娶了地球上最有权势的女人；Thursday 原本没想过，但想来确实如此，而且她还是最富的，于是答"我想是吧，亲爱的"。Landen"嗯"了一声，说这可真刺激，问她要不要亲热一下。她看着他，两人的手本能地握在一起、手指立刻交缠；他笑了，她也笑了，对两个逐渐老去、身材也实在不走样的人来说，这样其实挺好的。
+**中文理解**：Landen 问自己现在是不是娶了地球上最有权势的女人；Thursday 原本没想过，但想来确实如此，而且她还是最富的，于是答"我想是吧，亲爱的"。Landen"嗯"了一声，说这可真刺激，问她要不要亲热一下。她看着他，两人的手本能地握在一起、手指立刻交缠；他笑了，她也笑了，对两个逐渐老去、身材也实在不怎么样的人来说，这样其实挺好的。
 **关键词**：most powerful woman / wealthiest / I guess you are / tumble / hands instinctively clasped / pretty okay
 **为什么这样写**：把"最有权势"紧接一句"最富的"拿来打趣，权力话题立刻降格成夫妻间的调情；结尾不写宏大的爱情宣言，只用握手、笑容和"pretty okay"三个平淡字眼，反而把中年伴侣的亲密写得实在可爱。
 **读者视角提示**：注意这里问句里称她是"地球上最有权势的女人"，与前面 Daisy 称她为 Goliath CEO 呼应；而她的回应不铺张，只确认事实并接住丈夫的玩笑。

@@ -1,0 +1,107 @@
+{
+  "chapter": "ch20",
+  "source": "text/ch20_chapter_17_arctic_roll.txt",
+  "facts": [
+    {
+      "who": "Thursday Next",
+      "did": "按Bowden给的地址去找未来出版商将设办公室的地方，什么也没找到",
+      "relations": "Bowden提供地址；Thursday是叙述者",
+      "numbers_dates": "",
+      "anchor": "the address Bowden had given me where the future publishers would eventually have an office. I didn’t expect to find anything and I didn’t.",
+      "start": 564,
+      "end": 703
+    },
+    {
+      "who": "三位Lola粉丝与Thursday",
+      "did": "在酒吧谈论Lola Vavoom的婚姻，透露最短的一段是嫁给Phlegethon Hades（179天，1974-07-07至1975-01-11），在Wantage结婚，Hades仍住在Nelson对面；Thursday请粉丝把地址写在啤酒杯垫上",
+      "relations": "Lola粉丝；Phlegethon Hades是Lola第四任丈夫",
+      "numbers_dates": "one hundred and seventy-nine days; July seventh, 1974, and January eleventh, 1975; twenty grand; fourth husband",
+      "anchor": "“The shortest was to Phlegethon Hades,” said Lola #2 in a breezy tone, “one hundred and seventy-nine days.”",
+      "start": 4458,
+      "end": 4565
+    },
+    {
+      "who": "Thursday与Landen",
+      "did": "Thursday告知Landen遇见Roger的事：Roger想让她帮忙进入Dark Reading Matter，声称能影响事件、捏造她的第一次婚姻；她说除非Roger能让Lola Vavoom复活否则不信，而Lola仍死着",
+      "relations": "Landen是Thursday的丈夫；Roger Thatt是可疑人物",
+      "numbers_dates": "",
+      "anchor": "“Weird. There’s something very odd and unworldly about him.”",
+      "start": 5923,
+      "end": 5983
+    },
+    {
+      "who": "Thursday与Landen",
+      "did": "在New Wave Rooms吃七十年代风晚餐，讨论世界是否是被写的模拟、Millon de Floss是否是作者；Landen指出《Jane Eyre》冒险是Thursday首次登场，系列有七本、传闻有第八本",
+      "relations": "Millon de Floss被推测为虚构作者；Thursday是系列主角",
+      "numbers_dates": "seven in the series and talk of an eighth",
+      "anchor": "“Let’s go back to the beginning,” said Landen. “The Jane Eyre adventure was the first time you gained prominence in the public eye.",
+      "start": 10280,
+      "end": 10411
+    },
+    {
+      "who": "Thursday",
+      "did": "突然想到第八本正在写，所以她才处于最大危险、很脆弱；且因系列第八本要求整体一致性与可预测性，不合身的东西（如她有一段前婚和一个孩子）会被立即排斥",
+      "relations": "Creator被指为操纵者",
+      "numbers_dates": "Book eight",
+      "anchor": "“Book eight is being written right now.",
+      "start": 10768,
+      "end": 10807
+    },
+    {
+      "who": "Thursday与Landen",
+      "did": "约10点外出散步，看见流星，讨论Perseids和叙事地平线（Narrative Horizon）以及模拟中角色能否感知叙事",
+      "relations": "夫妻",
+      "numbers_dates": "about 10:00; Perseids",
+      "anchor": "“The Perseids have been impressive this year,” murmured Landen, “but quite late.”",
+      "start": 11999,
+      "end": 12080
+    },
+    {
+      "who": "Landen",
+      "did": "推断火星人害怕Thursday，所以选择在她不在场的二十年后入侵BookWorld；Thursday认同",
+      "relations": "Landen为Thursday丈夫；火星人为入侵者",
+      "numbers_dates": "twenty years into the future",
+      "anchor": "“I think the Martians are frightened of you, too. That’s why they’re invading the BookWorld twenty years into the future—to be sure you’re not there to oppose them.”",
+      "start": 14439,
+      "end": 14604
+    },
+    {
+      "who": "电视新闻/Thursday与Landen",
+      "did": "回房检查刺客后，开电视看Toad Late Show：主新闻是Cerberus和可能是Lucifer者的出现，讨论“why now?”与“why Wantage?”，随后播Lydia片段、Shakesmania报道、BUF火炬游行场面及Lola致敬回顾和65, Walrus Street重播；Thursday看困后睡去",
+      "relations": "Lydia、BUF、Blyton Modernists被提及",
+      "numbers_dates": "ten thousand torch-bearing adherents; 65, Walrus Street",
+      "anchor": "I switched on the TV, which was showing the Toad Late Show, where the main story was the appearance of Cerberus and someone who might or might not have been Lucifer",
+      "start": 16594,
+      "end": 16758
+    }
+  ],
+  "relations": [
+    "Thursday Next是本章第一人称叙述者",
+    "Landen是Thursday的丈夫",
+    "Phlegethon Hades是Lola Vavoom的第四任丈夫，住在Wantage Nelson对面",
+    "Lola Vavoom已死（多楼层停车场车祸），Roger Thatt声称能操纵事件",
+    "Millon de Floss被猜测为模拟内的虚构作者",
+    "Bowden给了Thursday一个地址",
+    "Roger Thatt想让Thursday帮他进入Dark Reading Matter"
+  ],
+  "numbers_dates": [
+    "Chapter 17",
+    "1983",
+    "1989",
+    "one hundred and seventy-nine days",
+    "July seventh, 1974",
+    "January eleventh, 1975",
+    "twenty grand",
+    "one year and 56 days",
+    "three years and 321 days",
+    "fourth husband",
+    "seven in the series and talk of an eighth",
+    "15th/3rd/7th husband (Lord Spongg was her third, seventh and fifteenth husband)",
+    "about 10:00",
+    "twenty years into the future",
+    "ten thousand torch-bearing adherents",
+    "65, Walrus Street",
+    "Liebfraumilch ’76",
+    "sixteen"
+  ]
+}

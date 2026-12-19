@@ -65,9 +65,7 @@ modified: "2026-12-18"
 **中文理解**：说话人认为机器做不到：一个 Word Engine 只能吸收人类描述经验的方式，得不到经验本身；它不能亲眼见证那些经验，不能做出把人引向经验的判断与错误，也没有让人赖以存活或从中学习的狡猾与直觉。它能模仿二手材料，却不能亲眼见证。
 **关键词**：A Word Engine / describe our experiences / witness firsthand / decisions and errors / guile / intuitive behaviour / emulate secondhand
 **为什么这样写**：用一串“nor could it…”的排比把“描述经验”与“拥有经验”拆开，连续列出机器缺的见证、判断与犯错、狡猾、直觉四样东西；末句“emulate secondhand but not witness firsthand”用对偶把整段论点压成一句。
-**读者视角提示**：这段把“机器能否写书”的讨论落到“亲历”二字；它与 Shakesmania 的龙门阵是两回事，不要把它读成对恶魔现身的解释。
-
-Hmm "龙门阵" odd; "它对 Shakesmania 的现场事件另有看法" no. Simpler: "这是两人在午餐时谈的另一个话题，别把它当成对恶魔现身的解释。" Good.
+**读者视角提示**：这段把“机器能否写书”的讨论落到“亲历”二字；这是两人在午餐时谈的另一个话题，别把它当成对恶魔现身的解释。
 
 > **原句 10:** "“This is Lydia Startright reporting for Toad News in the small market town of Wantage,” she said in a low, breathless voice which sounded both calm and professional, “bringing you live coverage of the entrance to the Underworld, where Mephistopheles, in his first televised appearance, has just pressed his cloven hoof upon the Earth. As the sun sets here over the small market town of Wantage, a hush has fallen amongst . . .”"
 **中文理解**：Lydia Startright 为 Toad News 从 Wantage 小镇直播，嗓音低而急促，听着既冷静又职业；她说 Mephistopheles 第一次上电视，刚把偶蹄踏到地面，太阳正落在 Wantage 上空，四周忽然一片寂静……

@@ -49,25 +49,31 @@ modified: "2026-12-18"
 **为什么这样写**：用短短几句对话完成嫌疑人的大反转，前面所有指向 Phlegethon 的线索在这里被重新归类；"没杀她是因为要复仇"让敌人从贪财的集邮狂变成耐心的影子，也把 Thursday 的旧账翻出来，危机从外部追捕转向自身历史。
 **读者视角提示**：Acheron 这个名字和"偷牙"的旧事在这里被抛出；此后读到任何"Hades"，都要先分清指的是哪一个 Hades。
 
-> **原句 7:** "Landen felt it, too, hurriedly got to his feet, drew his pistol and stepped back so he could cover the doorway. “We’re in deep shit,” he said, with genuine concern in his voice. “If you once had Plot Armour, you don’t now. Your creator is no longer in control.”"
+> **原句 7:** "I pulled back the rest of the sheet and counted at least sixteen nails driven through the body. The blood was now brown and congealed. “That’s nasty,” said Landen. “Acheron drove one of the nails through his brother’s penis.” I felt my blood turn to ice as Landen said it. He didn’t need to have said it. It was unnecessary detail. The statement changed everything."
+**中文理解**：Thursday 掀开剩余的床单，数出尸体上至少钉着十六根钉子，血已发褐凝固；Landen 说“真恶心”，指出 Acheron 把其中一根钉子钉进了兄弟的阴茎。听到这句话，Thursday 的血都凉了：他本不必说，这是多余的细节，而这句话改变了一切。
+**关键词**：sixteen nails / blood brown and congealed / driven through his brother’s penis / blood turn to ice / unnecessary detail / changed everything
+**为什么这样写**：先给钉子数量和血的状貌，再让 Landen 说出一个超出叙事必要的残忍细节；Thursday 的反应不是厌恶而是“这个细节本不必有”，暗示台词并非自然生成，而是被外来写作者塞进来的破绽——恐怖从尸体转向“谁在写我们”。
+**读者视角提示**：留意“He didn’t need to have said it. It was unnecessary detail.”——这正是两人随后识破对话被操控的起点；把这份“多余”当作剧情层面的线索，而不只是恶心。
+
+> **原句 8:** "Landen felt it, too, hurriedly got to his feet, drew his pistol and stepped back so he could cover the doorway. “We’re in deep shit,” he said, with genuine concern in his voice. “If you once had Plot Armour, you don’t now. Your creator is no longer in control.”"
 **中文理解**：Landen 也感到不对劲，赶紧起身拔枪退后，好守住门口；他带着真切的担忧说他们麻烦大了：如果 Thursday 曾经有情节护甲，现在也没有了——她的创造者已经不再掌控局面。
 **关键词**：Plot Armour / creator is no longer in control / deep shit / drew his pistol / cover the doorway / genuine concern
 **为什么这样写**：让 Landen 说出"创造者已经不再掌控局面"，把书中人对自己受作者摆布的自知直接摆上台面；"情节护甲"这种读者行话从角色嘴里说出，既滑稽又发凉，因为它意味着这本小说的保护规则失效，危险真的可能伤到主角。
 **读者视角提示**：这里的"创造者"指写 Thursday 故事的作者；Plot Armour 不再生效，是理解后面对话为何失控的钥匙。
 
-> **原句 8:** "I shook my head and he breathed a sigh of relief. It was only our dialogue that was being controlled and becoming increasingly divisive. Whoever was making us do this was also not very original: The handbag joke was copied from something Rachel said to Ross on Friends."
+> **原句 9:** "I shook my head and he breathed a sigh of relief. It was only our dialogue that was being controlled and becoming increasingly divisive. Whoever was making us do this was also not very original: The handbag joke was copied from something Rachel said to Ross on Friends."
 **中文理解**：Thursday 摇头后 Landen 松了口气：原来被控制的只有他们的对话，而且对话正变得越来越爱挑事。幕后操控者还不太有原创性——那个"手提包"的笑话是从《老友记》里 Rachel 对 Ross 说过的台词照搬来的。
 **关键词**：dialogue / being controlled / increasingly divisive / not very original / handbag joke / Rachel said to Ross / Friends
 **为什么这样写**：把恐怖感落在"只有说话不受自己指挥"上，再让 Thursday 用一部情景喜剧指出来源，把神秘力量降格成缺乏创意的编剧，焦灼气氛里透出一口气；跨剧集指认也让读者意识到故事里的现实与我们的流行文化处在同一层，元小说的玩笑继续加码。
 **读者视角提示**："只有对话"被操控是重要线索，说明 Thursday 的内心仍属于自己；后面她改用第一人称内心独白，正是顺着这条缝隙找对策。
 
-> **原句 9:** "I smiled, held his hand, mouthed “I love you” and said: “I fake the hilarity at all your jokes.” He smiled, mouthed, “I love you more” and said: “I’ve long suspected you cheat at croquet.”"
+> **原句 10:** "I smiled, held his hand, mouthed “I love you” and said: “I fake the hilarity at all your jokes.” He smiled, mouthed, “I love you more” and said: “I’ve long suspected you cheat at croquet.”"
 **中文理解**：Thursday 微笑，牵着 Landen 的手，做口型说"我爱你"，说出口的却是她在他的笑话里假装好笑；Landen 也微笑，做口型回"我更爱你"，说出口的则是早就怀疑她打槌球作弊。
 **关键词**：held his hand / mouthed / I love you / I fake the hilarity / cheat at croquet / I love you more
 **为什么这样写**：说出口的仍是尖酸挑拨，无声的口型却是"我爱你"，一明一暗两条通道把操控者分不开的真话留给彼此；打槌球作弊这种夫妻间的小指控轻得可笑，与前面出轨级的诬陷形成落差，说明两个人开始学会把被迫的台词当耳边风。
 **读者视角提示**：注意"说出的话"与"口型"分开写，这是他们辨认彼此真心的办法；被操控的对白越荒唐，无声的动作越可信。
 
-> **原句 10:** "I punched him playfully on the arm and beckoned him to follow me and we stepped out of the kitchen and back into the main room, where I fired a round into each of the three mirrors that we thought might contain Hades. The mirrors shattered into fragments as you would expect, the wall behind them just, well, wall."
+> **原句 11:** "I punched him playfully on the arm and beckoned him to follow me and we stepped out of the kitchen and back into the main room, where I fired a round into each of the three mirrors that we thought might contain Hades. The mirrors shattered into fragments as you would expect, the wall behind them just, well, wall."
 **中文理解**：Thursday 俏皮地捶了 Landen 的手臂一下，示意他跟上，两人走出厨房回到大厅；她朝他们认为可能藏着 Hades 的三面镜子各开一枪。镜子如常碎成片片，镜子后面的墙也不过就是墙。
 **关键词**：three mirrors / fired a round / shattered into fragments / wall behind them / Hades
 **为什么这样写**：枪声给整章积攒的镜面恐惧做个了断，"不过就是墙"的泄气回答既好笑又扫兴，打破镜中世界的万能感；紧接着门外传来大声嘶鸣，危险已经逼近，收束停在悬而未决的紧张里，不给出答案。

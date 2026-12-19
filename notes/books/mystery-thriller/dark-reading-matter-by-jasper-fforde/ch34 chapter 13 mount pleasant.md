@@ -55,7 +55,13 @@ modified: "2026-12-18"
 **为什么这样写**：先罗列具体而荒唐的失传作品，把"消失"写成有据可查的失窃；再用两个反问把核心设定强调一遍：既然 DRM 是收容一切被删之物的终点，作品失踪便意味着有一股从底向上"打捞"的力量；"A Darker..."的追问隐隐把 Roger Thatt 的 Trawling 威胁摆出来。
 **读者视角提示**：记住失传作品正在消失这件事，后面会接到"Trawling"的比喻上；"Nothing is ever deleted"这句是判断眼前异常的关键。
 
-> **原句 8:** "I looked around and, unsure of where I was to go next, I had a powerful intrusive thought: that given I was in the Dark Reading Matter, somewhere, in some form, was Cardenio, Shakespeare’s lost play. I made my way quickly out of the hothouse. Pickwick had gone to sleep and fallen off her egg, giving new evidence to a potential dodo extinction possibility. I just had time to start the car when the next Chapter Thirteen arrived with startling rapidity."
+> **原句 8:** "By our estimates perhaps five percent of lost works have vanished recently and, as far as anyone can see, by the action of a Bottom Trawler connected to a very large Dyson-branded vacuum cleaner with patented cyclone action that offers thirty percent more suction power against its competitors.”"
+**中文理解**：旅人估计，最近已有约百分之五的失传作品消失；据目前所见，干这事的是“底层拖网”（Bottom Trawler）——它连着一台巨大的 Dyson 品牌吸尘器，采用专利气旋技术，吸力比竞争对手强百分之三十。
+**关键词**：five percent of lost works / vanished recently / Bottom Trawler / Dyson-branded vacuum cleaner / cyclone action / thirty percent more suction power
+**为什么这样写**：把大规模文化掠夺写成一份带品牌广告的吸尘器参数说明，“Bottom Trawler”“Dyson”“patented cyclone action”几个词并排，荒诞感与威胁同时成立；具体百分比让灾难有可量化的轮廓，也让 Thursday 一眼把它同 Roger Thatt 的打捞计划接上。
+**读者视角提示**：注意“百分之五”与“Bottom Trawler”这两个关键词；这是 Thursday 怀疑 Roger Thatt 正在从暗读物质底部抽取内容的直接证据，也解释了失传作品为何突然消失。
+
+> **原句 9:** "I looked around and, unsure of where I was to go next, I had a powerful intrusive thought: that given I was in the Dark Reading Matter, somewhere, in some form, was Cardenio, Shakespeare’s lost play. I made my way quickly out of the hothouse. Pickwick had gone to sleep and fallen off her egg, giving new evidence to a potential dodo extinction possibility. I just had time to start the car when the next Chapter Thirteen arrived with startling rapidity."
 **中文理解**：她环顾四周，不知道下一步该去哪儿，脑中忽然闯进一个强烈的念头：既然身在暗读物质，莎士比亚失传的剧作《Cardenio》一定以某种形式存在于某个地方。她迅速离开温室；Pickwick 已经睡着，从蛋上滑了下来，给"渡渡鸟可能绝种"又添了新证据。她刚来得及发动汽车，下一个 Chapter 13 就以惊人的速度到来了。
 **关键词**：powerful intrusive thought / Cardenio / Shakespeare’s lost play / hothouse / Pickwick / dodo extinction / next Chapter Thirteen
 **为什么这样写**：用一个稍纵即逝的念头把潜在目标（Cardenio）抛给读者，也显示她开始主动想到能在这个碎片世界寻找的东西；Pickwick 从蛋上滚落的小插曲用滑稽冲淡离别感，而结尾"下一章来得飞快"把节奏交回倒计时式的结构。

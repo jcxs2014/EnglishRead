@@ -1,0 +1,107 @@
+{
+ "chapter": "ch14",
+ "source": "text/ch14_chapter_10_ashes.txt",
+ "facts": [
+  {
+   "who": "Thursday Next / Dr. T. J. Eckleburg",
+   "did": "Thursday arrives in the Valley of Ashes inside the Sam Quint large print edition; Eckleburg, an internal-policing non-appearing essence, meets her and hands her an M20 Super Bazooka and a bag of ammunition to fight the Martians.",
+   "relations": "Eckleburg is a non-appearing essence (like Godot, Rosaline, Protopopov, Mrs. Mainwaring) who polices internal BookWorld problems and has met Thursday before; Thursday is helping against the Martian incursion.",
+   "numbers_dates": "M20; Sam Quint Publishing large print edition",
+   "anchor": "handed me an M20 Super Bazooka anti-tank weapon and a canvas bag of ammunition",
+   "start": 5586,
+   "end": 5664
+  },
+  {
+   "who": "Dr. T. J. Eckleburg",
+   "did": "Eckleburg explains the Martian situation: a single Cylinder has landed in this edition only, and once one Fighting Machine is assembled they have six hours because Martians can only build one at a time and the later ones are quicker.",
+   "relations": "Eckleburg relies on his 'Martian Invasions and You' guide from awareness courses and reports from Mrs. Gibson in the Faulkner oeuvre.",
+   "numbers_dates": "six hours; first/third/final machines; 1939 and 1964 World's Fair (context); 1920s",
+   "anchor": "Then we have six hours. They can only build one at a time.",
+   "start": 7934,
+   "end": 7992
+  },
+  {
+   "who": "Dr. T. J. Eckleburg",
+   "did": "Eckleburg gives Thursday an Implosive Holorimic Device and assigns her to sneak around the eastern edge of the crater and lob it into the Cylinder, while he takes out the Fighting Machine with the bazooka.",
+   "relations": "Eckleburg issues the plan; Thursday carries out the grenade half; he claims a licence from the Muses for the device.",
+   "numbers_dates": "twenty yards blast radius; device weighs half a pound (estimate); twenty yards from Cylinder",
+   "anchor": "you’re to take that and sneak around the eastern edge of the crater.",
+   "start": 12506,
+   "end": 12574
+  },
+  {
+   "who": "Phlegethon Hades / Dr. T. J. Eckleburg",
+   "did": "A human collaborator, later identified as Phlegethon Hades, shimmers into the crater and hands a book to a Martian; Eckleburg fires a rocket that misses, and the combined Heat-Rays melt the twelve-ton steam shovel in under four seconds.",
+   "relations": "Hades is a troublemaker from the real world collaborating with the Martians; Eckleburg is shooting at the scene from behind the steam shovel.",
+   "numbers_dates": "twelve tons; under four seconds; four feet across (Martian); two large eyes",
+   "anchor": "The human instead seemed to be handing it a book.",
+   "start": 14984,
+   "end": 15033
+  },
+  {
+   "who": "Thursday Next / Dr. Eckleburg",
+   "did": "After a second rocket (fired by Thursday herself across time, per Eckleburg) knocks off the Fighting Machine's cupola, Thursday pulls the pin and lobs the Holorimic Device into the Cylinder; it detonates and the Martians are converted into two moorhens (Gallinula tenebrosa) that fly off.",
+   "relations": "Eckleburg insists Thursday already destroyed the Fighting Machine long ago; Thursday insists it was not her second shot. Hades's dropped book was a Hay Prinz graphic novel edition of Great Expectations.",
+   "numbers_dates": "two moorhens; twenty-yard blast radius; 1939/1964 mentioned earlier; time 1 hour to reach position",
+   "anchor": "released the grenade’s lever, which sprung away, then took two steps and lobbed the Holorimic Device neatly into the bowels of the Cylinder",
+   "start": 16857,
+   "end": 16996
+  },
+  {
+   "who": "Jocasta / Barnaby",
+   "did": "Jocasta and Barnaby confront Thursday about detonating a restricted Plot Device and demand she stay away from the Dark Reading Matter; Barnaby delivers a final warning that her series could end on the seventh book.",
+   "relations": "Jocasta is an avocado influencer from Hoxton and a character in 'Alive in the Time of Elephants'; Thalia is the Muse overseeing Thursday's books; Barnaby speaks on behalf of the Muses.",
+   "numbers_dates": "one hundred thousand followers; hundred thousand; eighth/seventh book; 'Time of Elephants'",
+   "anchor": "Stay away from the DRM or your series ends right now.",
+   "start": 21503,
+   "end": 21556
+  },
+  {
+   "who": "Thursday Next / Landen / Millon / Tuesday",
+   "did": "Thursday uses a Free Return to get home, vomits, and learns that Gavin Watkins was daisy-chained with her into the Dark Reading Matter while manning the mid-upper gun turret; Tuesday reports the Reality Distortion Field she switched on is causing a Reality Phase Transition.",
+   "relations": "Landen is Thursday's husband; Millon is their son; Tuesday is Gavin's girlfriend; Gavin is Tuesday's boyfriend.",
+   "numbers_dates": "seventh/eighth book (prior); 'since I turned the machine on this morning'",
+   "anchor": "Gavin must have been the one manning the mid-upper gun turret as requested.",
+   "start": 23776,
+   "end": 23851
+  }
+ ],
+ "relations": [
+  "Thursday Next: protagonist; wife of Landen, mother of Millon; girlfriend-relation through Tuesday to Gavin Watkins",
+  "Dr. T. J. Eckleburg: non-appearing essence / internal policing figure of the Fitzgerald canon; arms and plans the Martian counterattack with Thursday",
+  "Phlegethon Hades: human collaborator from the real world, hands a book to a Martian",
+  "Jocasta: Hoxton avocado influencer, warns Thursday off the DRM",
+  "Barnaby: with Jocasta, delivers the Muses' ultimatum to Thursday",
+  "Thalia: Muse devoted to light comedy, oversees Thursday's books",
+  "Tuesday: Gavin's girlfriend, operates the Reality Distortion Field",
+  "Gavin Watkins: Tuesday's boyfriend, daisy-chained into the Dark Reading Matter while in the mid-upper gun turret",
+  "Mrs. Gibson: contact in the Faulkner oeuvre who reported on Martian incursions",
+  "Landen: Thursday's husband; Millon: Thursday's son"
+ ],
+ "numbers_dates": [
+  "1920s",
+  "1939",
+  "1964",
+  "seventeen years",
+  "six hours",
+  "first, second, third, final Fighting Machines",
+  "M20 Super Bazooka",
+  "twenty yards (blast radius)",
+  "half pound",
+  "twenty yards (distance to Cylinder)",
+  "twelve tons",
+  "under four seconds",
+  "four feet across",
+  "two large eyes",
+  "two sets of tentacles",
+  "a hundred yards",
+  "one hour",
+  "sixty yards",
+  "one hundred thousand followers",
+  "book two of the War of the Worlds trilogy",
+  "eighth",
+  "seventh",
+  "'Time of Elephants'",
+  "100%"
+ ]
+}

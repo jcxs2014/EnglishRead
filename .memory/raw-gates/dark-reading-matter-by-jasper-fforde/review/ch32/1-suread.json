@@ -1,0 +1,94 @@
+{
+  "chapter": "ch32",
+  "source": "text/ch32_chapter_21_being_landen.txt",
+  "facts": [
+    {
+      "who": "Thursday",
+      "did": "从碗柜冲出伏击并射杀 Acheron Hades：连开五枪后用最后一枪将其击毙",
+      "relations": "Thursday / Acheron Hades（宿敌，再次被杀死）",
+      "numbers_dates": "六发 .38 银弹",
+      "anchor": "I fired the final shot and Acheron Hades, the world’s third most evil man, was dead. Again.",
+      "start": 2194,
+      "end": 2285
+    },
+    {
+      "who": "Thursday",
+      "did": "检查 Wexler 上校脉搏，确认其已死；Wexler 的弹道背心上印着 librarian",
+      "relations": "Thursday / Colonel Wexler（为任务牺牲的战友）",
+      "numbers_dates": "",
+      "anchor": "I checked Colonel Wexler for a pulse and, as suspected, found none.",
+      "start": 2288,
+      "end": 2355
+    },
+    {
+      "who": "Thursday",
+      "did": "发现床上是三名 Day Player 中最逼真的第二名假扮自己，真正昏迷的自己被藏在碗柜里",
+      "relations": "Thursday / 三名 Day Player / Colonel Wexler",
+      "numbers_dates": "三名 Day Player 中的第二名",
+      "anchor": "Only it wasn’t me, of course, it was the second of the three Day Players—the most identical one—arranged in bed as I’d agreed with Wexler.",
+      "start": 1649,
+      "end": 1787
+    },
+    {
+      "who": "Landen",
+      "did": "向 Thursday 报告离开的八小时内火星人袭击六大洲、Woking 陷落、最近敌军到 Swindon",
+      "relations": "Thursday / Landen（丈夫）",
+      "numbers_dates": "八小时；六大洲；Swindon",
+      "anchor": "In that time the Martians had attacked on six continents and laid siege to capital cities, infrastructure, ports and military bases.",
+      "start": 3819,
+      "end": 3951
+    },
+    {
+      "who": "Thursday",
+      "did": "告知 Landen 不让他同行，征用他的一个 Day Player，并要求保住自己最后一个 Day Player",
+      "relations": "Thursday / Landen（夫妻；Thursday 独自行动）",
+      "numbers_dates": "",
+      "anchor": "I’m taking one of yours,” I said to Landen.",
+      "start": 4460,
+      "end": 4503
+    },
+    {
+      "who": "Thursday",
+      "did": "借已故作者手写的唯一短篇小说读入沙漠场景，进入 Landen 的 Day Player，以便潜入 Dark Reading Matter",
+      "relations": "Thursday / Landen（其 Day Player 外形）",
+      "numbers_dates": "",
+      "anchor": "I’d read myself into the desert using a plan already in long preparation for just such a scenario.",
+      "start": 6798,
+      "end": 6896
+    },
+    {
+      "who": "Jenny",
+      "did": "在 DRM 中现身，教 Thursday 靠寻找只存在于 DRM 的那部分自己来‘surf the DRM’",
+      "relations": "Thursday / Jenny（失去的、从未有过的女儿）",
+      "numbers_dates": "",
+      "anchor": "You need to learn how to surf the DRM, to use it to its advantage and not cower under the mass of forgotten alternatives.",
+      "start": 8741,
+      "end": 8862
+    },
+    {
+      "who": "Anton",
+      "did": "出现并告诉 Thursday 要找到书中被写过又删掉的‘从未存在之地’——缺失的第十三章，Thursday 遂开始聚焦并念出 The Church at Capel-y-ffin",
+      "relations": "Thursday / Anton（三十多年前阵亡的兄弟，来自未实现的续作被删草稿）",
+      "numbers_dates": "三十多年前；Chapter Thirteens",
+      "anchor": "There was a place in all your books that was written and then deleted.",
+      "start": 11495,
+      "end": 11565
+    }
+  ],
+  "relations": [
+    "Thursday Next 与 Landen 是夫妻，他使用 Day Player 化身；她独自进入 DRM",
+    "Thursday 与 Colonel Wexler 是战友，Wexler 自愿作唯一在场者取信 Hades 并牺牲",
+    "Thursday 与 Acheron Hades 是宿敌，Hades 被再次杀死",
+    "Jenny 是 Thursday 失去的、从未有过的女儿，已存在于 DRM",
+    "Anton 是 Thursday 三十多年前阵亡的兄弟，此处为来自被删草稿的版本",
+    "Elmo 是 Pickwick 被写入之前 Thursday 的旧猫，被删除后进入 DRM"
+  ],
+  "numbers_dates": [
+    "六发 .38 银弹",
+    "第三名/第二名 Day Player",
+    "火星人袭击六大洲、八小时",
+    "Swindon、Woking",
+    "三十多年前 Anton 阵亡",
+    "Chapter Thirteens（第十三章）"
+  ]
+}

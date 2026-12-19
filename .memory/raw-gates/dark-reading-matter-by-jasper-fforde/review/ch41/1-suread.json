@@ -1,0 +1,95 @@
+{
+  "chapter": "ch41",
+  "source": "text/ch41_chapter_13_game_over.txt",
+  "facts": [
+    {
+      "who": "Young Thursday",
+      "did": "说自己必须先忘掉一件什么事，主角才能想起来——主角随即记起并从包里取出标着“Subplot Resolve”的手雷形情节装置。",
+      "relations": "Young Thursday 与主角(Thursday Next 的 Day Player 替身)并肩；Roger 与 Dark Muse 正走回上传计时器。",
+      "numbers_dates": "“fifty-eight seconds before upload”“less than ten minutes”",
+      "anchor": "I remembered. I rummaged in my bag and took out the grenade-style Plot Device labelled “Subplot Resolve.”",
+      "start": 1001,
+      "end": 1106
+    },
+    {
+      "who": "Young Thursday",
+      "did": "拉开手雷的插销并朝 Roger 和 Dark Muse 掷去，手雷在他们走向上传计时器时炸开。",
+      "relations": "Roger 与 Dark Muse(Antikytheria) 为对手；Young Thursday 救主角。",
+      "numbers_dates": "",
+      "anchor": "She tossed the grenade in the direction of Roger and the Dark Muse as they walked back toward the upload timer and it exploded with a soft whompa sound.",
+      "start": 1427,
+      "end": 1579
+    },
+    {
+      "who": "Wingco 与机组",
+      "did": "驾驶四引擎重型轰炸机(Lancaster)出现，无视 Antikytheria 变出的防空炮火；炸弹直接命中，在计时器剩八秒时把 Roger Thatt 和 Rogue Muse 炸成灰。",
+      "relations": "Antikytheria 变出数十座高射炮试图击落轰炸机；Wingco 一伙是主角的盟友。",
+      "numbers_dates": "“fifty-eight seconds”“eight seconds”",
+      "anchor": "The timer reached eight seconds when the bombs struck and the earth was churned into fury, the Rogue Muse and Roger Thatt atomised under the full force of a direct hit.",
+      "start": 2511,
+      "end": 2679
+    },
+    {
+      "who": "Wingco 的轰炸机",
+      "did": "轰炸完 Roger 后继续飞向 Trawlers，将其炸成火球，被 hoppers 释放的思绪像思乡的鼹鼠般钻回地下。",
+      "relations": "轰炸机机组与 Trawlers 敌对；被释放的 thoughts/ideas 回归地面。",
+      "numbers_dates": "",
+      "anchor": "The Lancaster banked and carried on to bomb the Trawlers, which soon erupted in a ball of fire, scattering wreckage over a wide area",
+      "start": 2682,
+      "end": 2814
+    },
+    {
+      "who": "Wingco 与 Gavin",
+      "did": "完成轰炸后低空掠过，Wingco 在驾驶舱里向主角咧嘴竖拇指，Gavin 在中上炮塔也做同样动作，随后飞往中立的威尔士。",
+      "relations": "Wingco、Gavin 是主角的盟友；轰炸机飞往 neutral Wales。",
+      "numbers_dates": "",
+      "anchor": "I could see the Wingco in the cockpit and he gave me a grin and a thumbs up, then the same again from Gavin in the mid-upper turret.",
+      "start": 3006,
+      "end": 3138
+    },
+    {
+      "who": "Calliope（缪斯）",
+      "did": "与 Thalia 等缪斯现身，说这只是 Thalia 的主意但多亏主角才引出 Rogue Muse；宣布把 Antikytheria 的名字从世界文学中追溯删除作惩罚，并愿提供《五号屠场》级别的灵感，问主角真名。",
+      "relations": "Calliope 是缪斯首领；Thalia 出主意；Terpsichore 在旁边抱怨；Clio 负责记录。",
+      "numbers_dates": "“only nine muses from now on”；“Slaughterhouse-Five level inspiration”",
+      "anchor": "the name of Antikytheria will be retrospectively deleted from the world’s literature as punishment",
+      "start": 3683,
+      "end": 3781
+    },
+    {
+      "who": "主角（Landen Parke-Laine）",
+      "did": "在身体即将关闭、声音变成嘶哑耳语时报出真名 Landen Parke-Laine，Calliope 让 Clio 记下。",
+      "relations": "Calliope 要送灵感给主角；Clio 听命记录；主角自称真名 Landen Parke-Laine（而非 Th—）。",
+      "numbers_dates": "",
+      "anchor": "It’s . . . Landen Parke-Laine.",
+      "start": 4629,
+      "end": 4659
+    },
+    {
+      "who": "主角",
+      "did": "在视线突然切断、身体开始关机时向 Calliope 提出最后一个请求：想带点东西一起出去。",
+      "relations": "主角正向 Calliope 请求临行带走一件东西。",
+      "numbers_dates": "",
+      "anchor": "I’d like to take something out with me.",
+      "start": 4825,
+      "end": 4864
+    }
+  ],
+  "relations": [
+    "Young Thursday 与主角(Thursday Next 的 Day Player)并肩作战，并在关键时刻替主角掷出手雷",
+    "Roger Thatt 与 Rogue Muse/Antikytheria 是反派，试图阻止主角并触发上传计时器",
+    "Wingco 与 Gavin 驾驶 Lancaster 轰炸机救援主角，先炸死 Roger 与 Dark Muse，再炸毁 Trawlers",
+    "Calliope 与 Thalia 等缪斯是主角的盟友，策划引 Rogue Muse 出洞；Thalia 出主意；Terpsichore 抱怨；Clio 负责记录",
+    "主角真名为 Landen Parke-Laine，拒绝以“Th—”开头报名"
+  ],
+  "numbers_dates": [
+    "fifty-eight seconds before upload",
+    "less than ten minutes",
+    "several dozen anti-aircraft batteries",
+    "four airscrews",
+    "number three engine",
+    "eight seconds",
+    "only nine muses",
+    "Slaughterhouse-Five"
+  ]
+}

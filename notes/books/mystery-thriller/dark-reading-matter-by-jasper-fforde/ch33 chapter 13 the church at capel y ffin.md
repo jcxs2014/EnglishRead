@@ -6,7 +6,7 @@ modified: "2026-12-18"
 # 33. Chapter 13: The Church at Capel-y-ffin
 
 ## 本章导航
-- **一句话概括**：Thursday 在 Chapter 12 与 Chapter 14 之间的"章节空白"里醒来，与早期草稿版 Bowden 一同到了 Capel-y-ffin 的小教堂；她遇见 Jenny 以及 Jenny 的生母 Aornis Hades。Aornis 说自己在这里没有力量，暗读物质收纳的不只是被删的书、被遗忘的诗，还有千亿人失落的记忆；她答应向 Scouts 隐瞒 Thursday 来过，Thursday 回到车上，对 Bowden 说还没找到要的东西，但总会弄明白。
+- **一句话概括**：Thursday（借 Landen 的 Day Player 之身，因此 Jenny 称她 Landen、Aornis 称她 Mr. Parke-Laine）在 Chapter 12 与 Chapter 14 之间的"章节空白"里醒来，与早期草稿版 Bowden 一同到了 Capel-y-ffin 的小教堂；她遇见 Jenny 以及 Jenny 的生母 Aornis Hades。Aornis 说自己在这里没有力量，暗读物质收纳的不只是被删的书、被遗忘的诗，还有千亿人失落的记忆；她答应向 Scouts 隐瞒 Thursday 来过，Thursday 回到停车场，对 Bowden 说还没找到要的东西，但总会弄明白。
 - **情感弧线位置**：Chapter 13 系列的一段。开头的恍惚与元小说玩笑带着轻快，遇见 Jenny 与 Aornis 后转入复杂而克制的对话，结尾停在"尚未找到 Muse"的未决里。
 - **线索结构**：三条并进：本书 Chapter 13 之所以空缺的来历（教堂插图计划变成赠品明信片）；Day Player 身体只剩十九小时六分钟、左臂约十小时后会失灵；暗读物质的规则——记忆回收、Muse 只回收不发明、Scouts 清除闯入者。
 - **人物弧线**：Thursday 在陌生空间里保持警觉，牢记"never trust a Hades"；Aornis 在暗读物质中失去力量，却仍希望被记住并主动替 Thursday 掩饰；Jenny 承认自己不是 Thursday 的女儿，却和生母待在一起。

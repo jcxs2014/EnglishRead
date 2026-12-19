@@ -1,0 +1,103 @@
+{
+  "chapter": "ch22",
+  "source": "text/ch22_chapter_19_model_village.txt",
+  "facts": [
+    {
+      "who": "Thursday Next, Landen and Mr. Lyttle",
+      "did": "Thursday and Landen visit the Model Village; Mr. Lyttle introduces himself, Thursday introduces Landen, and they shake hands.",
+      "relations": "Thursday Next and Landen are together on holiday; Mr. Lyttle is the manager of the Wantage Model Village.",
+      "numbers_dates": "",
+      "anchor": "I said I was and he said he was Mr. Lyttle and I introduced Landen and we all shook hands.",
+      "start": 2724,
+      "end": 2814
+    },
+    {
+      "who": "The Model Village (Wantage Model Village)",
+      "did": "The model covers Wantage from the Mainline Station to Shakesmania with a functional monorail and traffic lights; nested model villages shrink from 1:10 to 1:100 and after four scalings become invisible to the naked eye.",
+      "relations": "Wantage town and the Model Village mirror each other for commercial model-villaging competition.",
+      "numbers_dates": "1:10, 1:100, four scalings",
+      "anchor": "The first model village at 1:10 scale was still larger than most other model villages and required its own small team to maintain it.",
+      "start": 1733,
+      "end": 1866
+    },
+    {
+      "who": "Tuesday Next",
+      "did": "Tuesday was hired by Wantage Model Village Holdings PLC to use her homemade tunnelling electron microscope to arrange atoms on a silicon wafer to represent the street plan, creating the world record for the smallest meta-village.",
+      "relations": "Tuesday is Thursday's sister (implied by Landen's remark); she is employed by Wantage Model Village Holdings PLC.",
+      "numbers_dates": "",
+      "anchor": "She had been engaged by Wantage Model Village Holdings PLC to use her homemade tunnelling electron microscope to arrange atoms on a wafer of silicon to represent the street plan, a world record in meta-villages and, so far, the smallest that one could go.",
+      "start": 2244,
+      "end": 2499
+    },
+    {
+      "who": "Mr. Lyttle",
+      "did": "Mr. Lyttle says he has managed the Model Village for sixteen years and asks whether Thursday and Landen are in town for work or pleasure.",
+      "relations": "Mr. Lyttle is the manager of the Model Village; Thursday and Landen tell him they are on holiday.",
+      "numbers_dates": "sixteen years",
+      "anchor": "“All you can see,” he said, “for sixteen years now. We heard you were in town—work or pleasure?”",
+      "start": 2901,
+      "end": 2997
+    },
+    {
+      "who": "Mr. Lyttle (about professional model villaging)",
+      "did": "Lyttle explains professional model villaging is highly competitive: the annual championship offers five point two million pounds in prize money plus sponsorship worth ten times that, and last year the village averaged a twenty-four-minute lag yet ranked sixteenth in the world.",
+      "relations": "Lyttle represents the Wantage Model Village in a worldwide competition.",
+      "numbers_dates": "five point two million pounds, ten times that, twenty-four-minute lag, sixteenth, last year",
+      "anchor": "Last year we averaged a twenty-four-minute lag, but still came sixteenth in the world rankings.",
+      "start": 4156,
+      "end": 4251
+    },
+    {
+      "who": "Pranksters and rivals against the Model Village",
+      "did": "Lyttle describes attempts to subvert the Model Village, including cars parked at the Wantage Travel Centre to spell a haddock brand, and someone secretly moving six litter bins in Wantage last year, discovered after a tip-off to Federation judges.",
+      "relations": "Rival model-village competitors and pranksters sabotage Wantage's real-time updating accuracy; World Model Village Federation judges conduct monthly checks.",
+      "numbers_dates": "last year, six litter bins, monthly check",
+      "anchor": "Under the cover of darkness last year someone moved six litter bins in Wantage, something we didn’t notice until it was pointed out by World Model Village Federation judges during our monthly check—they had been tipped off.",
+      "start": 5011,
+      "end": 5234
+    },
+    {
+      "who": "Thursday Next and Mr. Lyttle",
+      "did": "Thursday proposes altering the Model Village first and having the Town Council copy the changes, prompting Lyttle to offer her the Head of Operations job at a hundred thousand pounds a year; Thursday declines.",
+      "relations": "Lyttle offers Thursday employment; Thursday refuses.",
+      "numbers_dates": "a day a week, a hundred thousand pounds a year",
+      "anchor": "Will you take over as Head of Operations? You only need do a day a week and we’ll pay all expenses, give you a hundred thousand pounds a year and . . . free entry for you and family to the Model Village for life.",
+      "start": 5721,
+      "end": 5933
+    },
+    {
+      "who": "Landen and Thursday Next",
+      "did": "Back in the car, Landen remarks the uneventful visit almost proves they are not in a written simulation; Thursday suggests it was a narrative break or comedy interlude, then turns to their next destination, Phlegethon, and Landen agrees.",
+      "relations": "Landen and Thursday are companions reflecting on their own story; they resolve to proceed to Phlegethon.",
+      "numbers_dates": "an hour",
+      "anchor": "“Well,” said Landen once we were back in the car, “that almost proves we’re not in a written simulation.”",
+      "start": 6074,
+      "end": 6179
+    }
+  ],
+  "relations": [
+    "Thursday Next and Landen are partners on holiday together in Wantage (they live in Swindon).",
+    "Mr. Lyttle is the manager of the Wantage Model Village and has managed it for sixteen years.",
+    "Tuesday (Thursday's sister) was hired by Wantage Model Village Holdings PLC for her tunnelling electron microscope work.",
+    "Model Village Holdings PLC and other professional model villagers compete in the world rankings under World Model Village Federation judges.",
+    "Mr. Lyttle offers Thursday the Head of Operations job, but she declines.",
+    "Landen and Thursday leave the Model Village and head to Phlegethon next."
+  ],
+  "numbers_dates": [
+    "AD 60",
+    "1952",
+    "Autumn 1985",
+    "1:10 scale",
+    "1:100 scale",
+    "four scalings",
+    "sixteen years",
+    "five point two million pounds",
+    "ten times that",
+    "twenty-four-minute lag",
+    "sixteenth in the world rankings",
+    "six litter bins",
+    "a day a week",
+    "a hundred thousand pounds a year",
+    "an hour"
+  ]
+}

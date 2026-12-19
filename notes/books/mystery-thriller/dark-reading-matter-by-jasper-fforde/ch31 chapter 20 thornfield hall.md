@@ -20,7 +20,7 @@ modified: "2026-12-18"
 **读者视角提示**：留意他提议时的口吻；一个把暗杀说得像在谈采购的人，接下来怎样处理“不做了”的指令也值得看。
 
 > **原句 2:** "“No . . . more . . . corporate-sanctioned murder,” he muttered as he wrote it down in the same manner one might if switching from skimmed to semi-skimmed milk. “What about non-lethal coercive beatings to ensure compliance?”"
-**中文理解**：Pipsqueak 一边嘟囔“不再……有……公司批准的谋杀”，一边把这句话记进随身笔记本，写字的语气就像从半脱脂牛奶换成全脱脂牛奶那样寻常；紧接着他问，那“非致命胁迫性殴打”还要不要保留，用来确保服从？
+**中文理解**：Pipsqueak 一边嘟囔“不再……有……公司批准的谋杀”，一边把这句话记进随身笔记本，写字的语气就像从脱脂牛奶换成半脱脂牛奶那样寻常；紧接着他问，那“非致命胁迫性殴打”还要不要保留，用来确保服从？
 **关键词**：corporate-sanctioned murder / muttered / skimmed to semi-skimmed milk / non-lethal coercive beatings
 **为什么这样写**：把取消谋杀与更换牛奶放在同一句里比较，日常消费选择的平淡语气取消了杀人的重量，这是冷面黑色幽默最锋利的一笔；“No . . . more . . .”的停顿假装他在克制，实际只是机械记录。
 **读者视角提示**：重点看他记完以后马上追问的那句“非致命胁迫性殴打”——取消谋杀并没有改变他的思路。

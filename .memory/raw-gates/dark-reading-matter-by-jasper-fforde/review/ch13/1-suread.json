@@ -1,0 +1,103 @@
+{
+  "chapter": "ch13",
+  "source": "text/ch13_chapter_9_the_wingco.txt",
+  "facts": [
+    {
+      "who": "Lupton Cornball",
+      "did": "Met the Attorney General and began telling the authorities everything he knew about Goliath, dominating the news cycle after his Whistleblower became inoperative.",
+      "relations": "Goliath insider turned whistleblower; his disclosures implicate Goliath.",
+      "numbers_dates": "no explicit numeric date in this event",
+      "anchor": "Cornball was telling the authorities everything he knew about Goliath",
+      "start": 749,
+      "end": 818
+    },
+    {
+      "who": "Phoebe and her team",
+      "did": "Reported new textual changes: Burnham Wood in the Everybody's Shakespeare Macbeth was destroyed by fire, and a Sam Quint Press large-print Gatsby had hot 'large Cylinders' and a clanging crater in the Valley of Ashes; the First Folio and Gatsby original manuscript were not yet affected.",
+      "relations": "Phoebe is Thursday's colleague monitoring Shakespeare editions; the Library of Congress opposite number is watching the original manuscript.",
+      "numbers_dates": "a large print edition; Sam Quint Press",
+      "anchor": "they had started noting changes in Macbeth",
+      "start": 1516,
+      "end": 1558
+    },
+    {
+      "who": "Thursday Next",
+      "did": "Asked the Wingco to enter the BookWorld, snoop around, get close to Jurisfiction, and report whether bad actors were in command or aware of a pending Martian invasion.",
+      "relations": "The Wingco serves Thursday as a fictional ally from the BookWorld.",
+      "numbers_dates": "no explicit numbers or dates in this event",
+      "anchor": "go into the BookWorld and have a snoop around and report back",
+      "start": 11457,
+      "end": 11518
+    },
+    {
+      "who": "The Wingco",
+      "did": "Explained he knows he is fictional from gaps in his childhood, especially having no memories between ages eight and sixteen, and no heartbeat; Thursday feared Tuesday's Reality Warp might have fictionalised her reality.",
+      "relations": "The Wingco is Thursday's fictional friend and adviser; Tuesday is connected to the Reality Warp that Thursday fears.",
+      "numbers_dates": "ages eight and sixteen",
+      "anchor": "I have nothing in my childhood aside from a few isolated incidents that bring context to what I am right now, and nothing at all between the ages of eight and sixteen.",
+      "start": 10520,
+      "end": 10687
+    },
+    {
+      "who": "The Wingco, Landen, and Tuesday",
+      "did": "The Wingco collapsed, his leg and part of his arm falling off; Landen deduced his rotting book was in landfill, and Tuesday identified the Broad Hinton landfill; Landen said they could be there in twenty minutes.",
+      "relations": "Landen and Tuesday are helping Thursday try to rescue the Wingco's manuscript.",
+      "numbers_dates": "twenty minutes",
+      "anchor": "leg fell off and then part of his arm",
+      "start": 12138,
+      "end": 12175
+    },
+    {
+      "who": "The Wingco",
+      "did": "Refused rescue and told Thursday he was heading for the Dark Reading Matter, promising to keep an eye out for her there.",
+      "relations": "The Wingco remains Thursday's ally and expects her to need a friend if she crosses into the Dark Reading Matter.",
+      "numbers_dates": "no explicit numbers or dates in this event",
+      "anchor": "heading for the Dark Reading Matter",
+      "start": 14915,
+      "end": 14950
+    },
+    {
+      "who": "The Wingco, Thursday, and Jammy",
+      "did": "The Wingco rejoined his Lancaster bomber crew and took Thursday with him; navigator Jammy said they had circled over Stevenage for thirty-six years waiting for him, that the original manuscript ended mid-sentence, and asked Thursday to take over the gun turret.",
+      "relations": "Jammy is the Lancaster navigator and comrade of the Wingco; Thursday is an attached ally inside the Wingco's wartime book.",
+      "numbers_dates": "thirty-six years",
+      "anchor": "circling over Stevenage for thirty-six years waiting for you to rejoin us",
+      "start": 16722,
+      "end": 16795
+    },
+    {
+      "who": "Thursday Next",
+      "did": "Realized she was on the edge of the Dark Reading Matter and tried to escape the bomber by reading from the large-print Great Gatsby borrowed from Bowden; her first Valley of Ashes reading failed, so she concentrated and tried the Doctor T. J. Eckleburg passage.",
+      "relations": "Bowden lent Thursday the large-print Gatsby; Thursday hopes book-to-book travel will return her home.",
+      "numbers_dates": "large print edition; 1971 to 1974 (from the surrounding bomber scene)",
+      "anchor": "borrowed from Bowden was definitely a possibility",
+      "start": 20246,
+      "end": 20295
+    }
+  ],
+  "relations": [
+    "Thursday Next is the narrator; Landen is her husband; Tuesday arrives with Gavin and identifies the Broad Hinton landfill.",
+    "Bowden is Thursday's colleague and lent her the large-print edition of The Great Gatsby; Phoebe is her colleague tracking changes in Shakespeare editions.",
+    "The Wingco is Thursday's fictional friend and ally from a deteriorating wartime book; he refuses rescue and heads for the Dark Reading Matter.",
+    "Jammy is the navigator of the Wingco's Lancaster bomber crew, which has circled over Stevenage for thirty-six years waiting for him.",
+    "Lupton Cornball is a Goliath insider whose inoperative Whistleblower lets him tell authorities everything about Goliath.",
+    "Jocasta and Barnaby are working as Men in Plaid and tried to keep Thursday out of the Dark Reading Matter; the Wingco was asked to approach Jurisfiction."
+  ],
+  "numbers_dates": [
+    "Chapter 9",
+    "Version 1.2",
+    "eight and sixteen",
+    "One hundred sixty pounds",
+    "1986",
+    "1971 to 1974",
+    "twenty minutes",
+    "thirty-six years",
+    "2d",
+    "three-for-two",
+    "number two engine",
+    "number three",
+    "one yard high",
+    "two low-resolution frames",
+    "camera twelve"
+  ]
+}

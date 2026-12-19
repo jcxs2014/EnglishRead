@@ -1,0 +1,84 @@
+{
+  "chapter": "ch11",
+  "source": "text/ch11_previously_on_dark_reading_matter.txt",
+  "facts": [
+    {
+      "who": "I（叙述者）",
+      "did": "在街边不远处的矮墙上找到房主",
+      "relations": "叙述者与房主",
+      "numbers_dates": "",
+      "anchor": "I found the homeowner sitting on a wall a little way down the street.",
+      "start": 38,
+      "end": 107
+    },
+    {
+      "who": "房主（homeowner）",
+      "did": "向叙述者询问斯托克警官是否记录了所有鬼魂",
+      "relations": "房主与叙述者交谈；Officer Stoker 是警官",
+      "numbers_dates": "",
+      "anchor": "“Hullo,” he said. “Did Officer Stoker log all the ghosts?”",
+      "start": 110,
+      "end": 168
+    },
+    {
+      "who": "I（叙述者）",
+      "did": "回答说斯托克警官找到了除最强大者之外的所有鬼魂，并说警官认为它至多无害，往好了说是安慰者，甚至可能提供指引",
+      "relations": "叙述者转述 Officer Stoker 的判断；与房主交谈",
+      "numbers_dates": "",
+      "anchor": "“He found all of them but the most powerful,” I replied, “but he thinks it’s at worst benign and at best a comforter, or may even offer guidance.”",
+      "start": 171,
+      "end": 317
+    },
+    {
+      "who": "房主（homeowner）",
+      "did": "似乎对回答满意；当叙述者顺口说他有一只很友善的猎鹬犬时，他显得困惑",
+      "relations": "房主与叙述者；房主与叙述者口中的狗",
+      "numbers_dates": "",
+      "anchor": "He seemed satisfied at this and I told him by way of conversation that he had a very friendly spaniel. He looked confused.",
+      "start": 372,
+      "end": 494
+    },
+    {
+      "who": "房主（homeowner）",
+      "did": "否认家里有狗，说他们从来没有养过狗",
+      "relations": "房主及其家人；与叙述者",
+      "numbers_dates": "",
+      "anchor": "“We don’t have a dog. We’ve never had a dog.”",
+      "start": 497,
+      "end": 542
+    },
+    {
+      "who": "I（叙述者）",
+      "did": "沿街朝汽车等待处走去，并坐进汽车后座",
+      "relations": "叙述者与汽车",
+      "numbers_dates": "",
+      "anchor": "I walked down the street toward where my car was waiting and hopped in the rear.",
+      "start": 545,
+      "end": 625
+    },
+    {
+      "who": "I（叙述者）",
+      "did": "让“露西”把车开回图书馆，并问她有没有买到三明治",
+      "relations": "叙述者以为司机是 Lucy",
+      "numbers_dates": "",
+      "anchor": "“Back to the library, please, Lucy,” I said. “Did you manage to get a sandwich?”",
+      "start": 628,
+      "end": 708
+    },
+    {
+      "who": "I（叙述者）与司机",
+      "did": "发现司机不是露西，而是一位穿黑衣、灰发整齐挽成发髻的脾气粗暴的中年妇人；叙述者骂了一句，认出她是一位丹弗斯太太",
+      "relations": "叙述者与 Mrs. Danvers（不是 Lucy）",
+      "numbers_dates": "",
+      "anchor": "But it wasn’t Lucy. It was a crusty middle-aged woman dressed in black with grey hair tied neatly up in a bun.\n\n\n“Shit,” I said. It was a Mrs. Danvers.",
+      "start": 711,
+      "end": 862
+    }
+  ],
+  "relations": [
+    "叙述者（I）在街边与房主（homeowner）交谈，转述警官 Officer Stoker 关于鬼魂的记录与判断。",
+    "房主否认自己或家里有狗，与叙述者所说“友善的猎鹬犬”矛盾。",
+    "叙述者原本以为司机是 Lucy，上车后却发现司机是 Mrs. Danvers。"
+  ],
+  "numbers_dates": []
+}

@@ -1,0 +1,109 @@
+{
+  "chapter": "ch42",
+  "source": "text/ch42_chapter_22_wantage_has_fallen.txt",
+  "facts": [
+    {
+      "who": "Thursday Next, Landen, Sergeant Barton",
+      "did": "Thursday wakes in a basement in Wantage after being unconscious for three days; Landen and Sergeant Barton's SLS troops had been looking after her.",
+      "relations": "Landen and Thursday are close partners; Sergeant Barton of the Special Library Service cares for her as a fellow librarian.",
+      "numbers_dates": "three days",
+      "anchor": "been out three days,",
+      "start": 1740,
+      "end": 1760
+    },
+    {
+      "who": "Landen, Sergeant Barton",
+      "did": "They brief Thursday on the Martian invasion: most major cities are under attack, Wantage is an inland holdout, and about a thousand Fighting Machines are estimated in Great Britain alone.",
+      "relations": "Landen and Barton supply military and intelligence updates to Thursday.",
+      "numbers_dates": "a thousand Fighting Machines in Great Britain alone; two or three landings daily",
+      "anchor": "about a thousand Fighting Machines in Great Britain alone",
+      "start": 3200,
+      "end": 3257
+    },
+    {
+      "who": "Thursday Next, Landen",
+      "did": "They arm themselves with shoulder-mounted RPGs; Thursday notices Landen now has two legs because he is using a Day Player body, then they move toward the Substation Hotel.",
+      "relations": "Landen is inhabiting a synthetic Day Player body; Thursday is still in her own body.",
+      "numbers_dates": "two legs; two more rockets",
+      "anchor": "It was at this point that I noticed Landen had two legs.",
+      "start": 6603,
+      "end": 6659
+    },
+    {
+      "who": "Daisy, Dr. Quatt, Quatt's assistants, army captain",
+      "did": "Daisy's sneeze infected a Martian, which coughed up its lungs and died; Dr. Quatt's team says her pathogen cocktail could yield a biological weapon, but only in six to eight years.",
+      "relations": "Daisy is a hotel worker; Dr. Quatt is a virologist with two lab technicians and an army captain working on a weapon.",
+      "numbers_dates": "HJ-12 and HKL-34; six to eight years; a year after that; a week at best; a month on the outside",
+      "anchor": "Daisy has just the right cocktail of pathogens to see off these creatures.",
+      "start": 10164,
+      "end": 10238
+    },
+    {
+      "who": "Daisy McKenna, Thursday Next",
+      "did": "Daisy says her divorce papers came through and she is reverting to Daisy ex-McKenna; Thursday recognizes her as the deus ex machina, the only remaining plan.",
+      "relations": "Daisy was formerly McKenna and is now single; Thursday sees her as the pivotal device to resolve the story.",
+      "numbers_dates": "nine pages to go",
+      "anchor": "deus ex machina",
+      "start": 11426,
+      "end": 11441
+    },
+    {
+      "who": "Thursday Next, Landen, Sergeant Barton, Baconian Militants",
+      "did": "Thursday orders Landen to break into the H. G. Wells travelling exhibition and fetch the manuscript of The War of the Worlds; Landen recruits armed Baconians, making Barton his number two.",
+      "relations": "Barton is Landen's second in command over the chosen Baconian Militants.",
+      "numbers_dates": "ten minutes before we move out; ten minutes",
+      "anchor": "get me the manuscript of The War of the Worlds.",
+      "start": 11923,
+      "end": 11970
+    },
+    {
+      "who": "Landen, Thursday Next",
+      "did": "Landen returns wounded with the original handwritten manuscript of The War of the Worlds, reporting in German that nine good people were lost to get it.",
+      "relations": "Landen risks his Day Player body for Thursday's mission; Barton and most of the Baconians are missing.",
+      "numbers_dates": "nine good people lost (neun gute Menschen); ten minutes later",
+      "anchor": "Wir haben neun gute Menschen verloren, um das zu erreichen,",
+      "start": 16701,
+      "end": 16760
+    },
+    {
+      "who": "Thursday Next, Daisy",
+      "did": "Thursday activates her last Day Player, a Song and Dance model with flaws, and with Daisy holding her arm she opens The War of the Worlds to read and travel back into backstory.",
+      "relations": "Daisy follows Thursday's plan despite fearing she may not come back.",
+      "numbers_dates": "Chapter 22; within twenty minutes; fifty yards",
+      "anchor": "We had to enter backstory.",
+      "start": 17745,
+      "end": 17771
+    }
+  ],
+  "relations": [
+    "Thursday Next与Landen是亲密伴侣；Landen以Day Player合成身体行动。",
+    "Sergeant Barton是Special Library Service的军士，带两名部下照顾昏迷的Thursday，后成为Landen的副手。",
+    "Daisy原在Substation Hotel前台工作，离婚后改回Daisy ex-McKenna；史努特质让火星人感染死亡。",
+    "Dr. Quatt是病毒学家，带两名实验技术员和一名陆军上尉研究生物武器。",
+    "Baconian Militants被Landen挑出参与夺取The War of the Worlds手稿的行动。",
+    "Millon在Wantage为当地抵抗组织做后勤；Friday失踪；Tuesday下落不明；Hades不再构成威胁。",
+    "火星人乘Cylinder从火星入侵地球，Fighting Machine用Heat-Ray作战并吸食人血。"
+  ],
+  "numbers_dates": [
+    "Chapter 22",
+    "three days",
+    "nineteen hours and thirty-seven minutes",
+    "forty-eight hours",
+    "two entire packets of Duchy Originals",
+    "one thousand yards",
+    "a thousand Fighting Machines in Great Britain alone",
+    "two or three landings daily",
+    "half a mile",
+    "HJ-12 and HKL-34",
+    "six to eight years",
+    "a year after that",
+    "a week at best",
+    "a month on the outside",
+    "nine pages to go",
+    "ten minutes",
+    "twenty minutes",
+    "two days ago",
+    "fifty yards",
+    "nine good people lost (neun gute Menschen)"
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "chapter": "ch26",
+  "source": "text/ch26_sunday_16th_february_2025_at_a_loose_end.txt",
+  "facts": [
+    {
+      "who": "Jasper（叙述者）",
+      "did": "2025年2月16日周日因 TN-8 停摆、写作生涯动摇，开 Speedster 沿 Strata Florida 环线兜风以清空头脑，途中在 Nant Y Cwr 电话亭停车拍照，并回想 Welgarth、Elan Valley 等旧事。",
+      "relations": "Mari 的丈夫；文中提及 Will、Mum、Dad",
+      "numbers_dates": "Sunday 16th February 2025; TN-8; 1965; 2010; 25 books; 1966; late sixties; fifteen years ago; forty-nine; sixty-four",
+      "anchor": "opted to take the Speedster around the Strata Florida loop",
+      "start": 255,
+      "end": 313
+    },
+    {
+      "who": "Ashley / Landen / Jasper",
+      "did": "Jasper 在废弃的 Footnoterphone conduit 中醒来，Landen、Tuesday、Melanie Bradshaw、Emperor Zhark、Daisy 与蓝色外星人 Ashley 在场；Ashley 说明其书并非被销毁，只是叙事遭到突然中止（abrupt non-continuation），并已用 bookjumper 把他们捞出。",
+      "relations": "Landen 是 Thursday 的丈夫；Tuesday 是他们的女儿；Ashley 是 Colonel Brandt 的旧搭档兼 bookjumper 制造者",
+      "numbers_dates": "TN-8",
+      "anchor": "just an abrupt non-continuation of the narrative",
+      "start": 6944,
+      "end": 6992
+    },
+    {
+      "who": "Jasper / Melanie / Ashley / Zhark / Daisy / Tuesday",
+      "did": "Jasper 向众人说明 Roger Thatt 与一名身份不明的 rogue Muse 合作，图谋以 Word Engine 牟利并控制出版；Melanie 猜测 rogue Muse 是 Terpsichore；众人定下四步计划：确认书是否仍在运行、查明 Thatt 如何接触作者、让 Thursday 阻止他、夺回叙事。",
+      "relations": "Thatt 与 rogue Muse 合作；Melanie 怀疑 Terpsichore；Zhark 用 Narrative Proximity Device 探测到书仍以非虚构旅程形式运行",
+      "numbers_dates": "fourfold; Word Engine; TN-8; 1995",
+      "anchor": "are plotting to revolutionise the publishing industry",
+      "start": 13876,
+      "end": 13929
+    },
+    {
+      "who": "Daisy / Emperor Zhark / Ashley / READ ALOUD 读者之声",
+      "did": "Daisy 提出“What if we *are* being read?”；Zhark 骂 donkey 为 jackass 触发 fair use，暂时解除其 redaction，读者反馈回路出现 recognition 与 affection，证实他们正被阅读；READ ALOUD 声音报出电子书版权页 ISBN 978-1-64129-669-4 与句子“OH MY GOODNESS, THEY’VE TRODDEN ON THE GIBBON!”，Ashley 据此设定坐标，把 Jasper 连人带车 Jump 进 Creator 的日志。",
+      "relations": "READ ALOUD 是来自不同年代与 Mars 的读者之声；Ashley 为 Jasper 操盘 bookjump；Daisy 为前台/非主角 walk-on",
+      "numbers_dates": "978-1-64129-669-4; ten minutes; 2027; 2054; 2123",
+      "anchor": "we all felt it: a flash of recognition on the reader feedback loop, but more than that: affection",
+      "start": 30584,
+      "end": 30681
+    },
+    {
+      "who": "Roger Thatt / Jasper",
+      "did": "2025年3月14日周五在 Neath 的 Cadno Lounge，Roger Thatt 自称为有出版业利益的科技公司代表，提出“Brand Transitioning”与用 WordEngine3.2 续写 Dark Reading Matter、再写第三部 Shades of Grey（“Wild Blue Yonder?”）作为 beta test，要求 Jasper 交出全部写作文件夹/硬盘并停止自己写作，许诺丰厚年付；Jasper 说会考虑，Thatt 留下信封离开（约一万英镑现金）。",
+      "relations": "Thatt 声称代表一家 market leader 科技公司，并提及 ChatGPT、Llama、Mistral；Jasper 当时未识破其真身",
+      "numbers_dates": "Friday 14th March 2025; WordEngine3.2; 40p; about twelve people; ten grand",
+      "anchor": "We think your type of books would be an ideal platform for the WordEngine3.2",
+      "start": 40112,
+      "end": 40188
+    },
+    {
+      "who": "Roger Thatt / Jasper",
+      "did": "2025年3月21日周五，Jasper 收到 Rick Astley 律师的 cease and desist 信，以及 Thatt 用 IBM Selectric 打字的信：对方愿以每年 £250K 买下“Jasper Fforde”品牌，要求他找打字机写两段把 Roger Thatt 送入 Dark Reading Matter 的可行文字（禁止提及或出现 Thursday Next），并交出写作电脑文件夹与《The Eyre Affair》原始手稿；Jasper 用旧 Adler 打字机照写了一段刻意粗糙的入门段落（让 Thatt 借 Tuesday 实验室进入 DRM）。",
+      "relations": "Thatt 以品牌收购与现金收买 Jasper；Rick Astley 律师否认友谊；Mari 被要求顺路取牛奶",
+      "numbers_dates": "Friday 21st March 2025; £250K per year; £250K; IBM Selectric",
+      "anchor": "You need to find a typewriter and pen a couple of paragraphs outlining how to get the Roger Thatt character from your MS into the Dark Reading Matter.",
+      "start": 45527,
+      "end": 45677
+    },
+    {
+      "who": "Roger Thatt / Hades / Jasper",
+      "did": "在 Erwood Halt / Erwood Station Art Gallery 停车场，Roger Thatt 突然现身，收走打印的章节与装有写作文件夹的 thumb drive 并再给一封装满现金的信封；随后 Hades（Acheron Hades）现身，威胁要“destroy”Jasper，逼问并拿走了《The Eyre Affair》原始手稿；Jasper 谎称“She's here”（指在 Hay Co-op 等候的 Thursday），Hades 与 Roger 遂押 Jasper 上车赶往 Hay。",
+      "relations": "Hades 自称是 Roger Thatt 的密友与《The Eyre Affair》反派；Hades 认为 Jasper 创造了他、又让他自1996年起陷入虚无；司机外貌像 Felix；Mari 来电转述有一名开带蜥蜴涂装 Speedster 的女士找他",
+      "numbers_dates": "1996; twenty-nine years; page 208",
+      "anchor": "My name is Hades. Acheron Hades.",
+      "start": 52523,
+      "end": 52555
+    },
+    {
+      "who": "Thursday Next / Jasper / Hades / Roger Thatt",
+      "did": "在 Hay 的 Co-op 停车场，Roger 见 Thursday 后消失；Hades 向 Thursday 开两枪未中（击中 Nissan Micra 与购物车），Thursday 用大号手枪状 Textual Disrupter 还击，蓝光一闪把 Hades、司机和汽车化为文字，带 Jasper 乘 Speedster 逃往 Builth 的 Burger King；她说明这里是 Jasper 世界的虚构化版本、自己是虚构人物、真实 Roger Thatt 来自“real real world”，并计划让 Jasper 用 Adler 打字机补写一段将 Thursday 送入 Dark Reading Matter 的 subplot，她再从 Wantage 当天早晨重新进入。",
+      "relations": "Thursday 称 Jasper 为 maker；Jasper 说通过 Landen 爱她；真实 Roger Thatt 属 real real world；Thursday 受 Muses 与 reader/writer compact 约束，若回书会被 Men in Plaid Barnaby 与 Jocasta 追究；她拒绝“Bobby Ewing”式梦境写法",
+      "numbers_dates": "two shots; Nissan Micra",
+      "anchor": "There was a bluish flash and a thwup noise and the Textual Disrupter instantly reduced both Hades and his driver and the car to text",
+      "start": 60390,
+      "end": 60522
+    }
+  ],
+  "relations": [
+    "Jasper Fforde：叙述者，Mari 的丈夫；自认是现实作者，后被告知自己只是被虚构化写入自身日志的版本",
+    "Mari：Jasper 的妻子；DRM 打印稿放在厨房岛上",
+    "Landen：Thursday Next 的丈夫，在 Footnoterphone conduit 中陪伴 Jasper",
+    "Tuesday：Thursday 与 Landen 的女儿，监控 Reality Interferometer 与 Fighting Machines",
+    "Melanie Bradshaw（Red Seven）：Commander Bradshaw 的妻子、大猩猩，Jasper 的朋友",
+    "Ashley：蓝色外星人、Colonel Brandt 的旧搭档，曾演 Mary Mary 的 love interest，制造 bookjumper 并送 Jasper 进入 Creator 日志",
+    "Emperor Zhark：在场者，携带 Narrative Proximity Device 与含 Textual Disrupter 的背包",
+    "Daisy：Substation Hotel 前台、书中 walk-on 角色，曾与丈夫分居",
+    "Roger Thatt：与 rogue Muse 及 Hades 合作、代表推广 WordEngine3.2 的科技公司；被 Thursday 指为来自 real real world",
+    "Hades（Acheron Hades）：《The Eyre Affair》反派，索要 Jasper 原始手稿以改写自己结局，并图谋统治 BookWorld",
+    "Thursday Next：Jasper 创造的女主角，在 Hay 救下 Jasper，计划经 subplot 进入 Dark Reading Matter 对抗 Thatt",
+    "Adeline/Addie：Jasper 十五年前偶遇的威尔士少女，被写进《The Eye of Zoltar》成 Addie Powell（回忆段）"
+  ],
+  "numbers_dates": [
+    "Sunday 16th February 2025",
+    "1965",
+    "2010",
+    "25 books",
+    "1966",
+    "late sixties",
+    "fifteen years ago",
+    "forty-nine",
+    "sixty-four",
+    "1995",
+    "ten minutes",
+    "978-1-64129-669-4",
+    "2027",
+    "2054",
+    "2123",
+    "Friday 14th March 2025",
+    "40p",
+    "about twelve people",
+    "WordEngine3.2",
+    "£250K per year",
+    "ten grand",
+    "Friday 21st March 2025",
+    "£250K",
+    "1996",
+    "twenty-nine years",
+    "page 208"
+  ]
+}

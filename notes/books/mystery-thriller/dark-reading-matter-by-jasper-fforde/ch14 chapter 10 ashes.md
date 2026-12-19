@@ -44,7 +44,7 @@ modified: "2026-12-18"
 **读者视角提示**：留意分工里的先后依赖：“signal to me”说明两边必须配合，而“you’re to take that and sneak…”把最接近圆筒的那一步交给叙述者。结尾提到“Plaza Hotel”和茶点，先把它当作战后庆祝的许诺，想想这趟能否真按计划走完。
 
 > **原句 6:** "I was intrigued to see what would happen next but the scene was interrupted by a rocket-propelled charge fired from behind the steam shovel. I think Eckleburg had realised something bad was going on with a human collaborator, and not for the first time in the series. In book two of the War of the Worlds trilogy there was a protracted philosophical discussion about siding with a more powerful enemy to get limited concessions and to ensure survival of a chosen elite, and the ethics of such collaboration."
-**中文理解**：叙述者正想弄清楚接下来会发生什么，一辆从蒸汽铲后方射出的火箭推进弹打断了她看到的一幕。她猜 Eckleburg 是察觉了有一名人类合作者正参与其中，而上一次在系列里发生这种事也并非头一回。在《世界大战》三部曲的第二部里，就有过一场关于与更强大的敌人合作的漫长讨论，谈的是换取有限让步、保住选定精英的生存，以及这种合作的伦理。
+**中文理解**：叙述者正想弄清楚接下来会发生什么，一枚从蒸汽铲后方射来的火箭推进弹打断了她看到的一幕。她猜 Eckleburg 是察觉了有一名人类合作者正参与其中，而上一次在系列里发生这种事也并非头一回。在《世界大战》三部曲的第二部里，就有过一场关于与更强大的敌人合作的漫长讨论，谈的是换取有限让步、保住选定精英的生存，以及这种合作的伦理。
 **关键词**：rocket-propelled charge / steam shovel / human collaborator / War of the Worlds trilogy / philosophical discussion / ethics of such collaboration
 **为什么这样写**：先用火箭打断视线，把“人类向火星人示好”的画面截断；随后用“I think”把 Eckleburg 的判断说成推测而非定罪，再引到《世界大战》三部曲里的哲学讨论，把合作者的伦理问题放进书与书之间的互文里，读者于是明白这不是普通的背叛，而是本书世界里早就辩论过的难题。
 **读者视角提示**：留意“not for the first time in the series”这句把这类合作放进更长的既有脉络；而《世界大战》三部曲的讨论点出“向强者投靠换取生存”的逻辑。人类合作者与立刻开火的 Eckleburg 同时在场，这一幕不会善了。

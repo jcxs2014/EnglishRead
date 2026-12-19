@@ -1,0 +1,82 @@
+{
+  "chapter": "ch25",
+  "source": "text/ch25_email.txt",
+  "facts": [
+    {
+      "who": "Will Francis",
+      "did": "Will Francis at Janklow and Nesbit emailed Jasper Fforde on Monday, January 13, 2025 at 12:01 PM with the subject \"Re: Dark Reading Matter Update\".",
+      "relations": "",
+      "numbers_dates": "",
+      "anchor": "From: Will Francis, Janklow and Nesbit",
+      "start": 11,
+      "end": 49
+    },
+    {
+      "who": "Will Francis",
+      "did": "Will spoke by phone with Jo and Juliet but did not share Jasper's sense of \"absolutism\" about abandoning Dark Reading Matter, framing it instead as a stumbling block Jasper will overcome.",
+      "relations": "",
+      "numbers_dates": "",
+      "anchor": "I’ve had a word with both Jo and Juliet (by phone) but I did not share with them your sense of “absolutism” regarding the abandonment of “Dark Reading Matter” and framed it more as a stumbling block that you will overcome.",
+      "start": 223,
+      "end": 445
+    },
+    {
+      "who": "Will Francis",
+      "did": "Will cites Early Riser as a previous book Jasper eventually finished and that was well received.",
+      "relations": "",
+      "numbers_dates": "",
+      "anchor": "I’m reminded of “Early Riser” in this respect which was eventually finished and was well received.",
+      "start": 448,
+      "end": 546
+    },
+    {
+      "who": "Will Francis",
+      "did": "Hodder and Soho Press said they are of the \"however long it takes\" mindset and that TN-8 will emerge like a phoenix from the ashes; Will agrees moving to Shades of Grey III might be a good idea but the Thursday series needs resolution.",
+      "relations": "",
+      "numbers_dates": "",
+      "anchor": "As regards both Hodder and Soho Press, they tell me they are very much of the “however long it takes” school of mind and that TN-8 will emerge like a phoenix from the ashes—and while moving projects to Shades of Grey III, as you suggested, might indeed be a good idea, we all think the Thursday series does need some sort of resolution.",
+      "start": 547,
+      "end": 883
+    },
+    {
+      "who": "Will Francis",
+      "did": "Will suggests Jasper take a month off and see how things look afterward, promising to speak to Hodder and Soho Press again.",
+      "relations": "",
+      "numbers_dates": "",
+      "anchor": "why not take a month off and see how things are looking then? I’ll speak to them both again and I’m sure it won’t be a problem.",
+      "start": 968,
+      "end": 1095
+    },
+    {
+      "who": "Will Francis",
+      "did": "Will offers to read what Jasper has written so far and discuss it, and asks whether Mari has read it and what she thinks.",
+      "relations": "",
+      "numbers_dates": "",
+      "anchor": "If you like I can have a read of what you’ve done so far and we can discuss?",
+      "start": 1098,
+      "end": 1174
+    },
+    {
+      "who": "Will Francis",
+      "did": "Will tells Jasper to call him whenever he wants and signs off \"Best, Will\".",
+      "relations": "",
+      "numbers_dates": "",
+      "anchor": "Call me whenever you want.",
+      "start": 1218,
+      "end": 1244
+    }
+  ],
+  "relations": [
+    "Will Francis is at Janklow and Nesbit, writing to Jasper Fforde as his literary agent.",
+    "Will consulted Jo and Juliet (by phone) about Jasper's Dark Reading Matter situation.",
+    "Hodder and Soho Press are the publishers discussed; both are willing to wait for TN-8.",
+    "Mari is asked about by Will regarding whether she has read Jasper's work.",
+    "Early Riser and Shades of Grey III are Jasper's other books; TN-8 is the Thursday series installment."
+  ],
+  "numbers_dates": [
+    "Monday, January 13, 2025 12:01 PM",
+    "TN-8",
+    "Shades of Grey III",
+    "a month off"
+  ]
+}

@@ -6,7 +6,7 @@ modified: "2026-12-18"
 # 38. Chapter 13: 14th May 1931
 
 ## 本章导航
-- **一句话概括**：Chapter 13 系列的一段里，Frog Footman 带 Thursday 走在《Sense and Sensibility》中 Norland Park 的后台故事里；Young Thursday 把她拉上一辆 TransGenre Taxi，来到挂着 "Inspiration Incorporated" 与 "Creativity Is a Circular Economy" 两行字门牌的装饰艺术大楼。Thursday 以 "Mr. Pipeline" 的身份求见 Queen Calliope，前台与她在假名拼写上绕晕；大厅里的 Scouts 却凭通缉令认出"父女"就是 Thursday 和她的"丈夫"，把她们送回 Norland Park；Thursday 说："我们再试一次，看着吧。"
+- **一句话概括**：Chapter 13 系列的一段里，Thursday（借 Landen 的 Day Player 之身）听 Frog Footman 带路走在《Sense and Sensibility》中 Norland Park 的后台故事里；Young Thursday 把她拉上一辆 TransGenre Taxi，来到挂着 "Inspiration Incorporated" 与 "Creativity Is a Circular Economy" 两行字门牌的装饰艺术大楼。Thursday 以 "Mr. Pipeline" 的身份求见 Queen Calliope，前台与她在假名拼写上绕晕；大厅里的 Scouts 却凭通缉令按"父女"长相推断叙述者（Landen 外形）就是 Thursday 的丈夫、对王国危险，把她们送回 Norland Park；Thursday 说："我们再试一次，看着吧。"
 - **情感弧线位置**：Chapter 13 系列的一段。开场在旧作背景里迷茫，接着因 improvisation 规则与通缉新闻紧张起来，大堂扯谎是一段滑稽插曲，最后被识破打回原处，停在不甘心的再战宣言上。
 - **线索结构**：三条并行：Day Player 只剩三小时二十六分，若搞砸这次 Reset 就只剩一个 Chapter 13；报纸头版通缉"Thursday"并追查"她的丈夫"；Inspiration Incorporated 与 Queen Calliope 的九点半之约，以及 Scouts 与通缉令的拦截。
 - **人物弧线**：Thursday 对旧作情节只有模糊印象，却靠临场编造推进，假名与拼写越描越离谱；Young Thursday 用小孩身份圆场；接待员一本正经地被绕晕；Scout 一眼识破伪装。
@@ -49,7 +49,31 @@ modified: "2026-12-18"
 **为什么这样写**：在另一段 Chapter 13 里，Aornis 才说过"灵感是循环经济"，这里大楼的标牌一字不差地照写，把她的理论变成了官方口号；把"灵感"注册成公司名，也暗示 Muse 的运作已经被体制化、企业化，这与大堂接待与访客牌的官僚流程正好相配。
 **读者视角提示**：这栋楼把 Muse 的灵感生意写成一家公司；进去以后一切按前台和访客证制度运转，也就意味着她们要靠身份伪装才能接近 Queen Calliope。
 
-> **原句 7:** "“How did you manage that?” asked Young Thursday, staring out of the rear screen at an empty road, and then: “What now?” “We try again,” I said. “Watch this.”"
+> **原句 7:** "“Mr. Pipeline to see Queen Calliope,” I said, handing the receptionist my card. “I’m her nine-thirty.” The receptionist looked at me, then the card, then down at his ledger. “Ah yes,” he said, “Mr. Pipeline. How nice to see you.” “It’s pronounced ‘Pippelini,’” I said, “easy mistake to make.” “Pippelini?” said the receptionist. “It’s Italian.” “Very well. Take the elevator, nineteenth floor.”"
+**中文理解**：她说“Mr. Pipeline 来见 Queen Calliope，我是她九点半的预约”，把名片递给前台；前台看看她、看看名片、又翻登记簿，说“啊对，Mr. Pipeline，很高兴见到您”；她纠正说读音是“Pippelini”，还解释“是意大利语”；前台虽然狐疑，还是放行，让她乘电梯去十九楼。
+**关键词**：Mr. Pipeline / Queen Calliope / nine-thirty / Pippelini / Italian / nineteenth floor
+**为什么这样写**：用一个临时编的假名和九点半的假预约混进大楼，笑点在读音纠正——“Pipeline”硬改成意大利式“Pippelini”，越认真越荒唐；前台被唬住放行，说明官僚看的是账本与名头，而非真人。
+**读者视角提示**：她冒用 Mr. Pipeline（Pippelini）的身份，目标是十九楼的 Queen Calliope；记住这个假名，后面访客证登记时会再被盘问。
+
+> **原句 8:** "“It’s ‘take your daughter to work day,’” said Young Thursday. “I think they might have said something at the staff meeting this morning?” “So they did,” said the receptionist. “What’s your name?” “Mm?” said Young Thursday as she too had no answer ready. “Your name? For the visitor badge?” “Sarah,” I said. “Yes,” agreed Young Thursday, “yes, yes, Sarah. But spelt ‘Sahara.’” “Okay,” said the receptionist, now a little confused, “so pronounced: ‘Sarah Pippelini’ but spelt: ‘Sahara Pipeline’?” “Yes,” I said and I stole a look at Thursday, who shrugged in reply. The receptionist made a note then asked me my name. “Brent,” I replied, “spelled as it’s pronounced.”"
+**中文理解**：Young Thursday 用“带孩子上班日”解释自己为何在场；前台问她名字要办访客证，她一时语塞，Thursday 替她答“Sarah”，她又赶紧补一句“拼作 Sahara”；前台被绕得有点糊涂，确认是“读 Sarah Pippelini、拼 Sahara Pipeline”；接着问 Thursday 的名字，她答“Brent，按读音拼写”。
+**关键词**：take your daughter to work day / visitor badge / Sahara / Sarah Pippelini / Sahara Pipeline / Brent / spelled as it’s pronounced
+**为什么这样写**：访客证登记把“假父女”的谎言越编越乱：名字的读法与拼写故意错位，把前台的思路绕成绕口令；Young Thursday 冒名“Sarah/Sahara”、Thursday 冒名“Brent”，越理直气壮越显滑稽，也把即兴表演“绝不脱离角色”的规则演了个足。
+**读者视角提示**：两人用的假名是 Sahara（Sarah）与 Brent；前台按这些名字发徽章，随后还要把徽章交给 Scout 守卫检查。
+
+> **原句 9:** "“Are you her?” he asked in a thin, bony sort of voice. “I’m nine,” said Young Thursday, “so obviously not.” “You look a lot like her. Wait a moment. If this is your father and you look like Thursday Next, that must make you her husband—and a danger to the realm.” The other Scouts moved in behind us."
+**中文理解**：一个 Scout 守卫用干瘦刺耳的声音问 Young Thursday：“你是她吗？”她答“我九岁，显然不是”；守卫说她长得太像 Thursday，想了一下又说：如果这位是你父亲、你长得像 Thursday Next，那他一定就是她的丈夫，对王国构成危险。其他 Scout 随即从身后围了上来。
+**关键词**：Are you her / I’m nine / look a lot like her / this is your father / her husband / danger to the realm / other Scouts
+**为什么这样写**：Scouts 用一段荒唐的三段论把“父女”伪装拆穿：女孩像 Thursday，陪她的“父亲”（其实是 Landen 外形）便被推成 Thursday 的丈夫；年龄“九岁”这个最直接的反证被无视，追捕者的逻辑既刻板又危险，同时让读者意识到 Thursday 借 Landen 之身反而更容易被当成“丈夫”。
+**读者视角提示**：Scout 认出的不是 Young Thursday 是 Thursday，而是由“父女”关系反推出叙述者（Landen 外形）是 Thursday 的丈夫；这就是他们被围住的原因。
+
+> **原句 10:** "I slipped my hand into my shoulder bag for the Disrupter but it was held fast and a second later we were back in the TransGenre Taxi heading back to Norland Park, our time here done."
+**中文理解**：她把手伸进肩包想拿 Disrupter，但手被牢牢按住；一秒钟后，两人已经回到 TransGenre Taxi 上，正驶回 Norland Park，这次进大楼的机会结束了。
+**关键词**：shoulder bag / Disrupter / held fast / a second later / TransGenre Taxi / Norland Park / our time here done
+**为什么这样写**：最后动作被半途截断，“手被按住”直接掐掉反扑的可能，Then一秒回到出租车，干脆利落；这种时间跳跃既交代 Reset 的规则，也把失败留在读者眼前，为下一句“再试一次”蓄势。
+**读者视角提示**：Scouts 的盘查使他们这次进入大楼的时间结束，被送回 Norland Park；Disrupter 没能用上，接下来是再试一回。
+
+> **原句 11:** "“How did you manage that?” asked Young Thursday, staring out of the rear screen at an empty road, and then: “What now?” “We try again,” I said. “Watch this.”"
 **中文理解**：Young Thursday 盯着后窗外空旷的道路问她是怎么办到的，接着又问"现在怎么办？"Thursday 回答"我们再试一次"，还加上一句："看着吧。"
 **关键词**：How did you manage that / empty road / What now / We try again / Watch this
 **为什么这样写**：先用提问写出对刚才脱身方式的惊讶，再用简单的"我们再试一次"收束；"Watch this"把整章的打回原处变成下一回合的预告，与她的性格一贯的自负与临场意志吻合，也给下一章留下悬念。

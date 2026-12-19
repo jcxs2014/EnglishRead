@@ -1,0 +1,105 @@
+{
+  "chapter": "ch44",
+  "source": "text/ch44_chapter_28_gone_girl.txt",
+  "facts": [
+    {
+      "who": "Thursday Next",
+      "did": "以 Day Player 身份跳回真实世界回到 Wantage，发现小镇完好、火星人随系列最后两卷丢失而消失",
+      "relations": "叙述者；Landen 之妻；Tuesday 与 Friday 之母",
+      "numbers_dates": "",
+      "anchor": "I jumped back into my real world as a Day Player.",
+      "start": 275,
+      "end": 324
+    },
+    {
+      "who": "Adele Weiss（首席图书管理员）",
+      "did": "告诉 Thursday《世界大战》里火星人因疾病一周内死亡、《简爱》回到 Thornfield 被烧结局，书界平衡已恢复",
+      "relations": "Thursday 的旧校友、图书管理员",
+      "numbers_dates": "",
+      "anchor": "the Martians in The War of the Worlds had all died from disease a week after arriving",
+      "start": 2965,
+      "end": 3050
+    },
+    {
+      "who": "Thursday Next",
+      "did": "按压口腔顶部的 Master Reset，回到自己身体，把 Day Player 放回 Tupperware 棺材并接回，留待他人使用",
+      "relations": "与 Day Player 互为副本",
+      "numbers_dates": "four hours in the tank",
+      "anchor": "pressed the Master Reset in the roof of my mouth",
+      "start": 4602,
+      "end": 4650
+    },
+    {
+      "who": "Landen Parke-Laine",
+      "did": "在 Thursday 昏迷时以她名义签字，把 Friday 的监禁谈判为软禁并带回他；Friday 与 Millon 到场",
+      "relations": "Thursday 的丈夫；Friday 的父亲",
+      "numbers_dates": "",
+      "anchor": "I negotiated his incarceration down to house arrest when they took the leadership of Goliath away from you",
+      "start": 6818,
+      "end": 6924
+    },
+    {
+      "who": "Thursday Next",
+      "did": "把从 Dark Reading Matter 带出的手稿《The Last Flight of P for Percy》交给 Tuesday，说 Gavin 仍在其中、且房里留了 Day Player 可救他出来",
+      "relations": "Tuesday 的母亲；Gavin 的长辈",
+      "numbers_dates": "",
+      "anchor": "The Last Flight of P for Percy, by Cornelius Stampton-Tappett",
+      "start": 7885,
+      "end": 7946
+    },
+    {
+      "who": "Thursday Next",
+      "did": "告诉 Landen 她与 Queen Muse Calliope 做了交易，以毁灭火星人换取这个系列结局，并出示纸条",
+      "relations": "与 Calliope 的交易；Landen 的伴侣",
+      "numbers_dates": "",
+      "anchor": "with Calliope, the Queen Muse. In exchange for destroying the Martians.",
+      "start": 9152,
+      "end": 9223
+    },
+    {
+      "who": "Landen Parke-Laine",
+      "did": "在 A Whiff of Bacon 主题公园把从肉店买的牛排扔到 Cerberus 面前分散其注意，随后配合揭穿假地狱犬（Mrs. Plankton 的狗 Toby）",
+      "relations": "Thursday 的搭档",
+      "numbers_dates": "£10；£50；£100",
+      "anchor": "He threw the steak we’d bought from the butcher’s in front of Cerberus",
+      "start": 17470,
+      "end": 17540
+    },
+    {
+      "who": "Thursday Next",
+      "did": "当场撕下 she-devil 面具露出 Hannah、再撕下 demon 面具露出 Barbara Plankton，向媒体揭穿这是为抬高 Gammon Equity 估值、资助 NeoBlytonians 并窃取下月大选的阴谋",
+      "relations": "揭露 Hannah 与 Barbara Plankton（Shakesmania 主题公园经理）；针对 Stricknene 与 Gammon Equity",
+      "numbers_dates": "",
+      "anchor": "Barbara Plankton,” I said, addressing the audience and the news cameras",
+      "start": 19478,
+      "end": 19549
+    }
+  ],
+  "relations": [
+    "Thursday Next 与 Landen Parke-Laine：夫妻，本章结尾为履行 Calliope 的结局安排而深情告别",
+    "Tuesday 与 Friday：Thursday 和 Landen 的子女；Tuesday 称 Friday 为 bro，Friday 称 Tuesday 为 sis",
+    "Adele Weiss：Thursday 的旧校友，现任首席图书管理员",
+    "Lydia：Thursday 的旧校友、记者，与摄制组在 Gateway 外蹲守直播",
+    "Calliope（Queen Muse）：与 Thursday 达成交易——毁掉火星人换取《The Last Flight of P for Percy》的结局安排",
+    "Gavin：仍在《The Last Flight of P for Percy》书中，与同伴完成任务后被封于 Neutral Wales；Tuesday 的男友，但 Tuesday 认为他是个 arse",
+    "Hannah / Barbara Plankton：she-devil 与 demon 面具下的真身；Barbara Plankton 是 Shakesmania（现 A Whiff of Bacon）主题公园经理，其狗 Toby 扮演 Cerberus",
+    "Ernst Stricknene 与 Gammon Equity：煽动 NeoBlytonianism，图谋抬高公司估值、资助 NeoBlytonians 并窃取选举",
+    "Mrs. Plankton 与 Stricknene：在主题公园同场出现；Plankton 说有事匆匆离开",
+    "Millon：载孩子们回家的人"
+  ],
+  "numbers_dates": [
+    "Chapter 28: Gone Girl",
+    "1964 under-twelves Wessex Chess and Boxing Championships",
+    "she had resigned the day before",
+    "The Day Player still had four hours in the tank",
+    "£10（停车）",
+    "four weeks to the election",
+    "£50 each plus another £100 for the “Fast Track” ticket",
+    "twelve-hour shifts",
+    "20p Freddo bar price freeze",
+    "barely thirty feet apart",
+    "the thirty or so reporters",
+    "1964",
+    "the 1964 under-twelves"
+  ]
+}

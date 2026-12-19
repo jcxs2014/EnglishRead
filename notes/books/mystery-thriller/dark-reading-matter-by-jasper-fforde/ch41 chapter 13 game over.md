@@ -6,7 +6,7 @@ modified: "2026-12-18"
 # 41. Chapter 13: Game Over
 
 ## 本章导航
-- **一句话概括**：Chapter 13 系列的一段：Thursday 与 Young Thursday 被上传倒计时逼到只剩五十八秒，用"Subplot Resolve"情节榴弹召来 Wingco 的 Lancaster 轰炸机；Roger Thatt 与叛变的 Muse Antikytheria 在计时器剩八秒时被炸弹正面命中、化为原子。Thursday 目送 Wingco 与 Gavin 返航"中立 Wales"，Calliope 与 Thalia 现身致谢，宣布把 Antikytheria 从文学史中追溯删除，并以《第五号屠宰场》级别的灵感酬谢 Thursday——她报出的真名是 Landen Parke-Laine，最后要求带一样东西出去。
+- **一句话概括**：Chapter 13 系列的一段：Thursday 与 Young Thursday 被上传倒计时逼到只剩五十八秒，用"Subplot Resolve"情节榴弹召来 Wingco 的 Lancaster 轰炸机；Roger Thatt 与叛变的 Muse Antikytheria 在计时器剩八秒时被炸弹正面命中、化为原子。Thursday 目送 Wingco 与 Gavin 返航"中立 Wales"，Calliope 与 Thalia 现身致谢，宣布把 Antikytheria 从文学史中追溯删除，并以《第五号屠宰场》级别的灵感酬谢 Thursday——她报上的名字是 Landen Parke-Laine（而不是 Th—），最后要求带一样东西出去。
 - **情感弧线位置**：Chapter 13 系列的终章。从濒死、视线模糊的绝望，到轰炸机出现与炸弹命中的逆转，再到 Muses 致谢时的温暖，收在一句未说出口的请求上。
 - **线索结构**：三条汇总：五十八秒到八秒的上传倒计时；Wingco 与机组驾机归来（三号引擎冒烟、Gavin 坐机枪塔）并炸毁 Trawlers；Muses 的认可与酬谢——以及 Thursday 用 Landen 的名字领赏的伏笔与"带走一样东西"的请求。
 - **人物弧线**：Thursday 在身体衰竭中保持清醒，最后以丈夫的名字应答；Young Thursday 用遗忘唤回她记忆里的武器并果断扔出；Wingco 与 Gavin 自空中完成"最重要的任务"；Calliope 与 Thalia 放下身段道谢，Terpsichore 还在抱怨。

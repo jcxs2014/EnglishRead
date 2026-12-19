@@ -1,0 +1,113 @@
+{
+  "chapter": "ch23",
+  "source": "text/ch23_chapter_20_philaticide.txt",
+  "facts": [
+    {
+      "who": "Thursday Next and Landen",
+      "did": "拔枪推开并穿过 Phlegethon Hades 家的前门，进入这栋布满镜子、藏有大量邮票收藏的房子搜查。",
+      "relations": "两人结伴调查 Phlegethon Hades；Thursday 是叙述者并持枪。",
+      "numbers_dates": "",
+      "anchor": "I placed my hand on the butt of my pistol, pushed fully open the front door and stepped across the threshold.",
+      "start": 2678,
+      "end": 2787
+    },
+    {
+      "who": "Thursday Next and Landen",
+      "did": "发现镜面反写“today everything comes to an end”；Thursday 触摸镜面后镜中出现 Substration Hotel 浴室，她伸手穿镜取回 Landen 的发刷。",
+      "relations": "两人由此推断 Phlegethon 能借镜子移动并窃取邮票。",
+      "numbers_dates": "",
+      "anchor": "picked up Landen’s hairbrush from inside the bathroom and brought it back through the mirror with me.",
+      "start": 6393,
+      "end": 6494
+    },
+    {
+      "who": "Thursday Next and Landen",
+      "did": "发现前门已被锁死、两人被困屋内；Thursday 注意到门闩旁的小浴室镜可让手臂伸入取走钥匙。",
+      "relations": "他们意识到有镜中能力者可在屋内外行动。",
+      "numbers_dates": "",
+      "anchor": "I tried the front door but it was, as suspected, locked tight, trapping us inside.",
+      "start": 8882,
+      "end": 8964
+    },
+    {
+      "who": "Thursday Next and Landen",
+      "did": "打开尚未搜查的侧门，在厨房桌旁发现被剥光、以生锈六英寸钉子钉在地板上的 Phlegethon 尸体；凭 Penny Black 纹身和 Rutland Water 胎记确认身份，死亡约一周。",
+      "relations": "Phlegethon Hades 是此前被追查的集邮者，实为受害者。",
+      "numbers_dates": "six-inch nails; best part of perhaps a week",
+      "anchor": "It was Phlegethon, and he had been dead for the best part of perhaps a week.",
+      "start": 10243,
+      "end": 10319
+    },
+    {
+      "who": "Thursday Next",
+      "did": "拉开尸体上的床单，在 Phlegethon 胸口发现自己的牙齿和一张 Leigh Delamere Services 明信片；随后认定幕后是 Acheron，而非 Phlegethon。",
+      "relations": "Acheron 是 Phlegethon 的兄弟，也是 Thursday 十八年前在 Thornfield Hall 屋顶杀死的人；Acheron 偷牙未杀她是为了亲自复仇。",
+      "numbers_dates": "",
+      "anchor": "I partially pulled back the sheet and there was my tooth, lying on Phlegethon’s chest next to a postcard from Leigh Delamere Services.",
+      "start": 12206,
+      "end": 12340
+    },
+    {
+      "who": "Landen and Thursday",
+      "did": "Landen 指出 Acheron 把一根钉子钉进兄弟 Phlegethon 的生殖器；这一超出原书尺度的细节让两人意识到剧情正被作者之外的力量控制，Landen 推测是 Roger 介入。",
+      "relations": "Acheron 是 Phlegethon 的兄弟；Roger 被怀疑是外来控制者/第二个 antagonist。",
+      "numbers_dates": "Two antagonists",
+      "anchor": "Acheron drove one of the nails through his brother’s penis.",
+      "start": 12809,
+      "end": 12868
+    },
+    {
+      "who": "Landen and Thursday",
+      "did": "Landen 被迫说出“Thursday, I slept with Phoebe”的假坦白，Thursday 识破对话被操控；两人用摇头、口型和第一人称内心独白确认彼此忠诚，抵抗操控者挑拨。",
+      "relations": "Phoebe Smalls 是 Thursday 的同事，被外来写作者用作离间两人的工具；Landen 与 Thursday 是伴侣。",
+      "numbers_dates": "",
+      "anchor": "Thursday, I slept with Phoebe.",
+      "start": 14048,
+      "end": 14078
+    },
+    {
+      "who": "Thursday Next and Landen",
+      "did": "离开厨房回到主屋，Thursday 朝三面疑似藏有 Hades 的镜子各开一枪；随后听见屋外传来大声嘶鸣，判断危险正在逼近。",
+      "relations": "Hades 可能藏身镜中；两人准备应对来袭威胁。",
+      "numbers_dates": "three mirrors",
+      "anchor": "I fired a round into each of the three mirrors that we thought might contain Hades.",
+      "start": 18255,
+      "end": 18338
+    }
+  ],
+  "relations": [
+    "Thursday Next 与 Landen 是伴侣兼搭档，本章共同调查 Phlegethon Hades。",
+    "Phlegethon Hades 是集邮者、Hades 家族成员；他的兄弟包括 Acheron、Cocytus 和 Lethe。",
+    "Acheron Hades 是 Phlegethon 的兄弟，十八年前被 Thursday 杀死，如今被怀疑存活并冒用 Phlegethon 的名义行动。",
+    "Cocytus Hades 被囚禁在 Adriatic 海底混凝土块内保险箱中；Landen 怀疑他可能逃脱。",
+    "Lethe Hades 在 Bardsey Island 的 hydrogronculitis isolation colony 工作。",
+    "Phoebe Smalls 是 Thursday 的同事；操控对话者借她与 Landen 的假绯闻挑拨 Landen 和 Thursday。",
+    "Roger 被 Landen 怀疑是操控剧情的外来力量，即第二个 antagonist。",
+    "Lola #2 提供了 Phlegethon 的住址；Substration Hotel 浴室通过镜子与 Phlegethon 家相连。"
+  ],
+  "numbers_dates": [
+    "1920s",
+    "1867 Washington ten-cent green",
+    "July 1979",
+    "Lola #2",
+    "three retired MPs, five TV celebrities and two industrialists",
+    "two doors",
+    "inverted Formby Inauguration ninepence",
+    "only three known examples",
+    "other two",
+    "numbered only eighteen",
+    "three sets in total",
+    "rusty six-inch nails",
+    "three potentially fatal nails",
+    "best part of perhaps a week",
+    "eighteen years ago",
+    "at least nine people",
+    "at least sixteen nails",
+    "Two antagonists",
+    "This morning. Two children. Twins. Fraternal.",
+    "only one serious boyfriend",
+    "one true creator",
+    "0 percent agency",
+    "each of the three mirrors"
+  ]
+}

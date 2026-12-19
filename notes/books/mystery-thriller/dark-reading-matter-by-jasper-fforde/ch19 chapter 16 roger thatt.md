@@ -6,7 +6,7 @@ modified: "2026-12-18"
 # 19. Chapter 16: Roger Thatt
 
 ## 本章导航
-- **一句话概括**：章首日记体题记把 fears 定在“Roger 出现”与“叙事正在瓦解或失控”上；正文里 Thursday 按叙事惯例出门找线索，在 John Betjeman 花园与 Roger Thatt 相遇。Roger 先否认自己是 Phlegethon，继而坦言要借 Thursday 进入 Dark Reading Matter，声称对“Creator”有胁迫性影响力，并威胁给 Landen 编一桩肇事逃逸的冷案；Thursday 以“让 Lola Vavoom 之死从未发生”作为考题。Roger 离开时枝叶避让、长椅的漆被剥落，随后 Thursday 走到主广场，看到 Jolly Hilly 与 Baconian Militant Wing 的集会、Special Library Service 的 Wexler 与 Barton 在旁观察、记者 Lydia Startright 谈文化战争，以及 Hilly 与 Gregory Chance 的荒诞辩论；结尾写这场起初被当笑话的运动已靠民粹姿态和“Freddo 冻在 20p”的竞选承诺领先。
+- **一句话概括**：章首日记体题记把恐惧定在“Roger 出现”与“叙事正在瓦解或失控”上；正文里 Thursday 按叙事惯例出门找线索，在 John Betjeman 花园与 Roger Thatt 相遇。Roger 先否认自己是 Phlegethon，继而坦言要借 Thursday 进入 Dark Reading Matter，声称对“Creator”有胁迫性影响力，并威胁给 Landen 编一桩肇事逃逸的冷案；Thursday 以“让 Lola Vavoom 之死从未发生”作为考题。Roger 离开时枝叶避让、长椅的漆被剥落，随后 Thursday 走到主广场，看到 Jolly Hilly 与 Baconian Militant Wing 的集会、Special Library Service 的 Wexler 与 Barton 在旁观察、记者 Lydia Startright 谈文化战争，以及 Hilly 与 Gregory Chance 的荒诞辩论；结尾写这场起初被当笑话的运动已靠民粹姿态和“Freddo 冻在 20p”的竞选承诺领先。
 - **情感弧线位置**：开头是题记式的恐惧与失控感；与 Roger 对坐时从厌烦寒暄转为冷硬盘问，听见对 Landen 的新威胁时颈后发毛，却仍拒绝松口并反手出题；Roger 离去后的异象留下一层寒意；后半转入广场集会的观察与黑色幽默，最后停在一句“No one was laughing now.”上。
 - **线索结构**：明线是与 Roger 的谈判：他否认自己是 Phlegethon，提出进入 Dark Reading Matter 的请求，自称有“coercive powers with your Creator”，又被 Thursday 要求用 Lola Vavoom 的旧事自证；暗线是他的非人细节（从未见他眨眼、静止时像定格、拇指与手指等长、眉毛古怪）和离去时枝叶让路、长椅脱漆；政治线铺出 Jolly Hilly 的集会、Baconian Militant Wing 的队列、Special Library Service 两名军官的在场观察，以及 Lydia 口中的文化战争与 Hilly 的荒诞政纲。
 - **人物弧线**：Thursday 从感到“trajectory out of my hands”的惊惧，转成当面逼问、拒绝利诱、反设难题的主动一方；Roger Thatt 起初是花园里说要“recruit a few more believers”的礼貌来访者，褪去伪装后显出胁迫者面目，声称能左右 Creator、扭曲甚至终结模拟，却在 Thursday 不配合时起身离去；Jolly Hilly 在辩论中把统一不列颠、反女性就业和“礼貌驱逐”说得理直气壮，Gregory Chance 则以“fascism is fundamentally very rude”回敬。
@@ -55,7 +55,13 @@ modified: "2026-12-18"
 **为什么这样写**：三句结束会面：先是普通道别，再让枝叶让路，最后把视线停在长椅被剥漆的局部；不解释成因，只用可见变化交代异样，“the untreated wood now visible”把抽象的古怪落成具体质感。
 **读者视角提示**：枝叶避让、椅漆剥落都是叙述者当场看见的痕迹；原文没有给原因，读到此处可以把它们与 Roger 先前那套“能做什么事”的说法放在一起掂量。
 
-> **原句 8:** "The movement had at first been regarded as a joke, but that soon melted away when popular support began to swell. Jolly Hilly was currently edging out everyone with her popularist stance and well-positioned manifesto pledge to freeze the price of a Freddo bar at 20p."
+> **原句 8:** "“A fine and upstanding group of people whose adherence to my truth is second only to their propensity to violence. We are proud to count them in our numbers and will gladly look at the Authorship Question once in power. To cement the union we will have a torchlit march this evening with over ten thousand people, singing songs with innocent yet ambiguous lyrics that I am sure the liberal elite will twist into words of hate and division.”"
+**中文理解**：Hilly 把 Baconians 说成“优秀正派的人”，却承认他们对自己的真理的忠心“仅次于动武的倾向”；她为把他们算进阵营而自豪，并承诺上台后会审理 Authorship Question；为巩固联盟，当晚将举行一万多人参加的烛火游行，唱所谓无辜又含糊、肯定会被自由派精英曲解成仇恨与分裂的歌词。
+**关键词**：upstanding / adherence to my truth / propensity to violence / Authorship Question / torchlit march / over ten thousand / innocent yet ambiguous lyrics / liberal elite
+**为什么这样写**：让 Hilly 亲口把“正派”和“动武倾向”放在同一句里，再拿 Authorship Question 当交换筹码、用“无辜却含糊”的歌词给游行留退路；越是用体面措辞包装暴力与排外，讽刺越冷。
+**读者视角提示**：注意“second only to their propensity to violence”这半句——她不是在谴责暴力，而是把它当成可夸耀的忠诚指标；这场一万人的烛火游行也是后面政策承诺的前奏。
+
+> **原句 9:** "The movement had at first been regarded as a joke, but that soon melted away when popular support began to swell. Jolly Hilly was currently edging out everyone with her popularist stance and well-positioned manifesto pledge to freeze the price of a Freddo bar at 20p."
 **中文理解**：这场运动起初被当成玩笑，但随着民众支持高涨，这种看法很快消散；Jolly Hilly 凭民粹姿态和一条恰到好处的竞选承诺——把 Freddo 巧克力棒的价格冻在 20p——正把其他人甩在后面。
 **关键词**：movement / regarded as a joke / melted away / popular support / Jolly Hilly / popularist stance / manifesto pledge / Freddo bar at 20p
 **为什么这样写**：用“joke → melted away → support swell”三步写舆论转向，再把宏大的政治得势压缩到一个平价零食的细节“freeze the price of a Freddo bar at 20p”上，既具体又荒诞；“well-positioned”则暗示这条承诺是精心挑选的位置。

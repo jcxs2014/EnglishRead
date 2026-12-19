@@ -1,0 +1,110 @@
+{
+  "chapter": "ch09",
+  "source": "text/ch09_chapter_7_spike.txt",
+  "facts": [
+    {
+      "who": "Thursday Next",
+      "did": "Tells Spike that someone fictional tried to kill her that morning; says it was her fiftieth or sixtieth lucky near miss.",
+      "relations": "Thursday is the narrator and a friend of Spike; she has come to the Old Town house for Spike's mandatory Ghost Property Survey.",
+      "numbers_dates": "Fifty or sixty near misses; one grazed heel",
+      "anchor": "“Someone fictional tried to kill me this morning.”",
+      "start": 2841,
+      "end": 2891
+    },
+    {
+      "who": "Nathaniel “Spike” Stoker and Stig",
+      "did": "Spike senses a strong Grade One visual apparition behind the kitchen panelling; Stig saws a hole in the wood and Spike withdraws a red-wax-sealed jar holding an old girl's shoe (a wedding slipper).",
+      "relations": "Spike is the former head of SpecOps-17 (SO-17); Stig is his Neanderthal assistant.",
+      "numbers_dates": "Grade One; red wax",
+      "anchor": "He stepped back and Spike gingerly withdrew a glass jar, sealed tightly with red wax. It contained a girl’s shoe that had darkened with age.",
+      "start": 11268,
+      "end": 11408
+    },
+    {
+      "who": "Spike (with Thursday and Stig watching)",
+      "did": "Strikes tuning forks against the jar; the shoe releases an Edwardian woman's apparition who dances, greets “Mr. Warwick,” then fades; Spike classifies her as a Grade Three haunting.",
+      "relations": "Spike conducts the survey and grades the apparition; Stig has keen hearing and identifies the tone; Thursday observes with the spaniel.",
+      "numbers_dates": "D flat, an octave below middle C; one semitone; Grade Three; around 1830; Grade Seven; five ghosts in total",
+      "anchor": "“Mr. Warwick?” she said in a faint whisper. “Don’t you yell at me.”",
+      "start": 12612,
+      "end": 12679
+    },
+    {
+      "who": "Spike",
+      "did": "Enters the upstairs bedroom alone after the door slams shut; the ghost inside is barely a Grade Five, a man murdered in his sleep by his valet in 1897.",
+      "relations": "Spike confronts the haunted bedroom ghost while Thursday, Stig and the spaniel wait outside.",
+      "numbers_dates": "Grade Five; 1897; Grade One",
+      "anchor": "“It wasn’t the Grade One visual apparition I was looking for,” he said, “barely a Grade Five. Murdered in his sleep by his own valet for a string of pearls to settle some gambling debts in 1897.”",
+      "start": 18342,
+      "end": 18537
+    },
+    {
+      "who": "Thursday and Spike",
+      "did": "Debate whether their reality is a simulation; Spike argues vampires would have overrun humanity unless belief shapes reality, and jokes that everyone should be vampire Elvises by now.",
+      "relations": "Thursday raises Tuesday's ideas; Spike responds with his view that science works because someone says it does.",
+      "numbers_dates": "ten years; two weeks",
+      "anchor": "“If we are both right,” said Spike thoughtfully, “we should all be vampire Elvises by now.",
+      "start": 20122,
+      "end": 20212
+    },
+    {
+      "who": "Thursday and Spike",
+      "did": "Thursday says she believes Phlegethon Hades is trying to kill her; Spike gives her a box of cartridges and she reloads her Colt with them.",
+      "relations": "Spike is a friend and former SO-17 chief offering Thursday silver ammunition; Phlegethon Hades is targeting Thursday for revenge for his siblings' deaths.",
+      "numbers_dates": "silver points",
+      "anchor": "He handed me a box of cartridges from his briefcase and I reloaded my Colt there and then.",
+      "start": 23064,
+      "end": 23154
+    },
+    {
+      "who": "Homeowner",
+      "did": "Tells Thursday that his household has never had a dog, revealing the spaniel that followed Thursday through the house was not his.",
+      "relations": "The homeowner is Spike's client who chose the premium survey service; the spaniel had attached itself to Thursday throughout the survey.",
+      "numbers_dates": "",
+      "anchor": "“We don’t have a dog. We’ve never had a dog.”",
+      "start": 24414,
+      "end": 24459
+    },
+    {
+      "who": "Mrs. Danvers (impostor driver)",
+      "did": "Replaces Lucy as Thursday's driver; Thursday gets into the car expecting Lucy and instead finds a crusty middle-aged grey-haired woman in black.",
+      "relations": "Lucy was Thursday's expected driver; Mrs. Danvers is the woman actually waiting in the car.",
+      "numbers_dates": "",
+      "anchor": "It was a Mrs. Danvers.",
+      "start": 24758,
+      "end": 24780
+    }
+  ],
+  "relations": [
+    "Thursday Next — narrator; detective visiting the house for a ghost survey; friend of Spike and Stig; being hunted by Phlegethon Hades.",
+    "Nathaniel “Spike” Stoker — former head of SpecOps-17 (SO-17, “Suckers and Biters”); friend of Thursday; conducts the mandatory Ghost Property Survey.",
+    "Stig — Neanderthal assistant/worker with Spike; legally classed “human”; one of Thursday's friends; his wife Mrs. Stiggins wants a child by another male.",
+    "Homeowner — Spike's client who chose the premium survey service.",
+    "The spaniel — friendly dog at the house that follows Thursday; the homeowner says they never had a dog.",
+    "Lucy — Thursday's driver, sent away and supposed to return in an hour; replaced at the end.",
+    "Mrs. Danvers — grey-haired woman in black who is in the car instead of Lucy at the end.",
+    "Phlegethon Hades — assassin Thursday believes is trying to kill her in revenge for the deaths of Acheron and Aornis.",
+    "Friday — in jail; going to court in a week; Spike twice offers to spring him.",
+    "Landen — Thursday's partner.",
+    "Cindy — deceased former Swindon assassin; friend of Spike.",
+    "Uncle Mycroft — Thursday's uncle, inventor of the Nextahedron and an emotion-powered battery.",
+    "Mr. Warwick — name the Edwardian girl ghost speaks to before fading."
+  ],
+  "numbers_dates": [
+    "two hours and nine minutes (average SO-17 quit time)",
+    "1725 (no property overpriced since)",
+    "eighteen spooks in Thursday's house; seventeen other ghosts",
+    "1845 (governess died); Grade Three",
+    "second Tuesday of each month",
+    "1982 (Gloucester Meteors v Birmingham Hammers SuperHoop final)",
+    "five to six thousand millennia of ghost history",
+    "around 1830; Grade Seven; five ghosts in total",
+    "D flat, an octave below middle C",
+    "thirty-four different types of wood",
+    "1897 (murdered man ghost); Grade Five",
+    "ten years; two weeks (vampire modelling projections)",
+    "Fifty or sixty (Thursday's near misses)",
+    "a week (Friday's court date)",
+    "one hour (Lucy's return)"
+  ]
+}

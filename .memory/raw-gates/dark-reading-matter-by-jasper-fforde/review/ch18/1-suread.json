@@ -1,0 +1,105 @@
+{
+  "chapter": "ch18",
+  "source": "text/ch18_chapter_15_married_before.txt",
+  "facts": [
+    {
+      "who": "Thursday",
+      "did": "向Landen坦白自己年轻时曾与Roger Thatt结婚并生过一个孩子（Daphne），并未杀人。",
+      "relations": "Thursday与Landen是夫妻；Roger是她的前夫。",
+      "numbers_dates": "",
+      "anchor": "I didn’t kill anyone, Land, I just got married too young and had a baby.",
+      "start": 2063,
+      "end": 2135
+    },
+    {
+      "who": "Thursday",
+      "did": "讲述与Roger在Clapham Common结识、订婚、住进地下室公寓，怀孕生下Daphne，Roger酗酒赌博，Daphne两岁时她遇到Landen并离开Roger；参军后Daphne随Roger的母亲生活，此后未再联系。",
+      "relations": "Daphne是她与Roger的女儿；Roger的母亲抚养Daphne。",
+      "numbers_dates": "Daphne was two; A levels; 1971 to ’73 (later line)",
+      "anchor": "“I’d just finished A levels, fresh out of school, didn’t have a job, was living in South London. Roger and I met on a windy day on Clapham Common and I shared what little food I had and he called me a lady, which no one had ever done before. We really hit it off, got engaged and moved into this filthy basement flat, but we spent most evenings at the Railway Arms. He got a job, but long hours, and then I found out I was pregnant.”",
+      "start": 3289,
+      "end": 3722
+    },
+    {
+      "who": "Landen",
+      "did": "指出Thursday讲的经历基本就是Squeeze乐队1979年歌曲《Up the Junction》的歌词，并说作词人灵感来自Nell Dunn 1963年的同名书，因此不可能是她的真实经历。",
+      "relations": "Landen是Thursday的丈夫。",
+      "numbers_dates": "1979; 1963",
+      "anchor": "“My point is this: The account you just gave me of you and Roger is basically the lyrics of 1979’s ‘Up the Junction’ by Squeeze.”",
+      "start": 5051,
+      "end": 5180
+    },
+    {
+      "who": "Thursday",
+      "did": "根据连续性错误、闪回、情节护甲等迹象，断定他们身处一个书写出来的模拟世界——一本书中。",
+      "relations": "",
+      "numbers_dates": "",
+      "anchor": "“We’re in a simulation, Land, a written simulation. We’re in . . . a book.”",
+      "start": 6784,
+      "end": 6859
+    },
+    {
+      "who": "Landen",
+      "did": "依据那只会说话的驴说出“版权几年后到期、作者1956年去世”等线索，推断他们的书设定在2004年，而真实世界是2024年，他们落后二十年。",
+      "relations": "“那只驴”被提及为提供信息者。",
+      "numbers_dates": "1956; 2004; 2024; 2022; two years; twenty years",
+      "anchor": "Those books we found are in their correct time, it’s we who are in the past. We’re only set in 2004. We’re lagging twenty years behind. Out there in the real world it’s 2024.",
+      "start": 9238,
+      "end": 9412
+    },
+    {
+      "who": "Thursday",
+      "did": "推测时间可变动导致果先于因，因此她早在书开始前就已摧毁Valley of Ashes的Fighting Machine，正如Eckleburg所说她已做过。",
+      "relations": "Eckleburg曾如此对她说。",
+      "numbers_dates": "",
+      "anchor": "“That’s how I destroyed the Fighting Machine in the Valley of Ashes,” I said, “why Eckleburg said I’d already done it. I had, before the book had even begun.",
+      "start": 10112,
+      "end": 10269
+    },
+    {
+      "who": "Landen",
+      "did": "推断Thursday若是第一人称叙述者/主角，整个模拟都离不开她；若她被杀死，所有人都会消失。",
+      "relations": "",
+      "numbers_dates": "",
+      "anchor": "But if you are first person, then none of this simulation can exist without you. If they kill you, then we’re all gone.",
+      "start": 11000,
+      "end": 11119
+    },
+    {
+      "who": "Thursday",
+      "did": "说这就是Zhark对她使用Flashback的原因——情节护甲失败；随后她决定出去散步消化这些信息。",
+      "relations": "Zhark是曾攻击她的人。",
+      "numbers_dates": "",
+      "anchor": "“That was why Zhark Flashbacked me,” I said. “It was Plot Armour. Failure.",
+      "start": 11146,
+      "end": 11220
+    }
+  ],
+  "relations": [
+    "Thursday与Landen是夫妻",
+    "Roger Thatt是Thursday的前夫，两人曾结婚并育有一女Daphne",
+    "Daphne是Thursday与Roger的女儿，后随Roger的母亲生活",
+    "Landen在Daphne两岁时与Thursday相识，Thursday为Landen离开Roger",
+    "Zhark曾对Thursday使用Flashback攻击",
+    "Eckleburg曾声称Thursday已摧毁Fighting Machine",
+    "那只驴（提及者）透露作者死于1956年、版权将在几年后到期，并称所有书两年前（2022年）已被读完"
+  ],
+  "numbers_dates": [
+    "Room 496",
+    "nineteen years into a marriage",
+    "A levels",
+    "1979 (‘Up the Junction’ by Squeeze)",
+    "1971 to ’73",
+    "1963 (Nell Dunn)",
+    "Daphne was two",
+    "five impossibly unlikely dart throws",
+    "2004",
+    "2024",
+    "1956",
+    "2022",
+    "twenty years",
+    "two years ago",
+    "ten-step procedure",
+    "6th ed."
+  ]
+}

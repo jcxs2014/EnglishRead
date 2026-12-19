@@ -6,7 +6,7 @@ modified: "2026-12-18"
 # 13. Chapter 9: The Wingco
 
 ## 本章导航
-- **一句话概括**：Thursday 回到办公室，听 Bowden 讲 Lupton Cornball 在电视上大爆 Goliath 内幕，又听 Phoebe 汇报《麦克白》和大字号版《了不起的盖茨比》出现异变；她与 Landen 回家路上闲聊，查看监控时发现 Phlegethon 只在两帧低清画面里留下身影；Wingco 承认自己一直是虚构人物，受托潜入 BookWorld 时却因所来自的书被埋进垃圾场而崩塌，随后在 Lancaster 轰炸机的残存篇章里与机组重逢，并告诉 Thursday 自己将前往 Dark Reading Matter；Thursday 被拉进飞机，只能翻出借来的《了不起的盖茨比》寻找脱身之法。
+- **一句话概括**：Thursday 回到办公室，听 Bowden 讲 Lupton Cornball 在午间新闻里大爆 Goliath 内幕，又听 Phoebe 汇报《麦克白》和大字号版《了不起的盖茨比》出现异变；她与 Landen 回家路上闲聊，查看监控时发现 Phlegethon 只在两帧低清画面里留下身影；Wingco 承认自己一直是虚构人物；Thursday 请他潜入 BookWorld 时，他却因所来自的书被埋进垃圾场而崩塌，随后在 Lancaster 轰炸机的残存篇章里与机组重逢，并告诉 Thursday 自己将前往 Dark Reading Matter；Thursday 被拉进飞机，只能翻出借来的《了不起的盖茨比》寻找脱身之法。
 - **情感弧线位置**：全章从午后的轻快交谈与家务闲话起笔，中段在监控画面和 Wingco 关于“如何知道自己是被虚构的”坦白里逐渐收紧；后半突转成身体崩塌、垃圾场气味与轰炸机重逢，结尾把 Thursday 单独留在正遭攻击的轰炸机里，靠读一本书找出口。
 - **线索结构**：一条线是“书页异变”：Macbeth 里的 Burnham Wood 被烧、大字号版《了不起的盖茨比》的灰烬谷出现大圆筒、Wingco 的书稿被埋进垃圾场；另一条线是“非实体角色的存在方式”：Phlegethon 只在第 12 号监控里出现两帧、Wingco 坦白自己是虚构的且霉菌在扩散。Wingco 提到的 Dark Reading Matter 把两条线接到一处，也牵连出 Thursday 手里那本大字号《了不起的盖茨比》。
 - **人物弧线**：Thursday 一边压住被 Flashback 搅动的不安，一边向 Wingco 交底并请他潜入 BookWorld；Wingco 从领命驰援到坦然承认自己正走向 Dark Reading Matter，崩塌之际反而恢复成年轻完整的飞行员并回到机组；Landen 把洗头、购物、修收音机和读书会指定书逐项说得很认真，延续家中“事事平等”的相处方式；Jammy 和机组把三十六年的盘旋等待说得像一次寻常归队。

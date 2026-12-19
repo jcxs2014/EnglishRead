@@ -1,0 +1,138 @@
+{
+  "chapter": "ch15",
+  "source": "text/ch15_chapter_11_wantage_bound.txt",
+  "facts": [
+    {
+      "who": "Landen / Thursday",
+      "did": "Landen spots that the Great Expectations graphic novel from the Valley of Ashes has a copyright page reading 'First published by Hay Prinz Publishing, 2019', fifteen years before 2019 could apply; Thursday checks the large print Gatsby and sees Sam Quint also claims first publication in 2021 (seventeen years from now), concluding no time travel exists to explain it.",
+      "relations": "Landen and Thursday are partners travelling together; Hay Prinz Publishing and Sam Quint are the two suspicious publishers behind the future-dated books.",
+      "numbers_dates": [
+        "2019",
+        "another fifteen years",
+        "2021",
+        "seventeen years from now",
+        "2004"
+      ],
+      "anchor": "First published by Hay Prinz Publishing, 2019.",
+      "start": 1257,
+      "end": 1303
+    },
+    {
+      "who": "Thursday / Bowden",
+      "did": "Thursday calls Bowden, who investigates the publishers and reports back that Hay Prinz, Sam Quint and Irritable Vowel are all likely owned by the same company at a Wantage business address next to the cinema, with no records anywhere; the ISBNs are thirteen digits long not ten, the Irritable Vowel Budget Hamlet claims 'first published in this edition 2011' (seven years from now) with a foreword by Randolph Stallion that his agent denies writing, and Bowden concludes the books come from around 2024, twenty years in the future.",
+      "relations": "Bowden is Thursday's Librarian ally helping investigate the future-dated books and compiling the Phlegethon Hades report; Randolph Stallion is named as the disputed foreword writer.",
+      "numbers_dates": [
+        "2011",
+        "seven years from now",
+        "around 2024",
+        "Twenty years in the future",
+        "thirteen digits long, not ten",
+        "2016",
+        "twelve years from now"
+      ],
+      "anchor": "based on paper quality, clues on the title page and the tone of the Afterword, around 2024. Twenty years in the future.",
+      "start": 7501,
+      "end": 7620
+    },
+    {
+      "who": "Thursday / her father",
+      "did": "Thursday telephones her father about the future-dated books; he says mass time travel is no longer possible because it is technology proven not to exist, and offers two explanations: an elaborate hoax, or the books are in their correct time and we are in the past.",
+      "relations": "Thursday's father is a former Time Industry insider; he is her source of advice on time-travel theory (Anthropic Reality Field Theory and Tuesday's work).",
+      "numbers_dates": [
+        "trillionth of a second"
+      ],
+      "anchor": "but we are in the past.",
+      "start": 9435,
+      "end": 9458
+    },
+    {
+      "who": "Thursday / Landen",
+      "did": "Driving out to avoid Wantage, they find the M4 closed at Junction 14 and follow a diversion sign north, ending up trundling into Wantage anyway; they pass Shakesmania's new 'Gateway to the Underworld' attraction and Thursday notices the same donkey she saw at home.",
+      "relations": "Thursday and Landen are driving together in Thursday's Speedster; Thursday recognizes the donkey from the previous day at home.",
+      "numbers_dates": [
+        "Junction 14",
+        "eight-hundred-footers"
+      ],
+      "anchor": "The M4 was closed at Junction 14 and a big diversion sign told us to strike north, so we did",
+      "start": 14879,
+      "end": 14971
+    },
+    {
+      "who": "Thursday / the talking donkey",
+      "did": "A redacted-name talking donkey (revealed to be Donkey from Shrek) greets Thursday by name, identifies himself as a friend of the Emperor, and warns that he, Zhark and a few others are all that remain of a resistance cell called HMAC; he says Thursday is in deep and very real danger because she is vulnerable and a bigger plan exists beyond revenge.",
+      "relations": "The donkey is a fictional character under copyright and an HMAC resistance member allied with Zhark and the Emperor; Thursday is the target of the danger he warns about.",
+      "numbers_dates": [
+        "two years"
+      ],
+      "anchor": "myself and Zhark and a few others are all that is left of a resistance cell known as HMAC. You are in deep and very real danger.",
+      "start": 20093,
+      "end": 20221
+    },
+    {
+      "who": "the donkey",
+      "did": "The donkey explains that Text Grand Central monitors global read-rates, which spiked astronomically two years ago (nearly everything readable was read within ten months) before dropping as fast; then soulless, machine-like books lacking humanity started emerging from the Well of Lost Plots, and he suspects a Word Engine reading all human literature to synthesise books and replace authors for a corporation driven by growth.",
+      "relations": "The donkey speaks as an HMAC resistance informant about Text Grand Central and a corporate threat to authors and the BookWorld.",
+      "numbers_dates": [
+        "two years ago",
+        "ten months",
+        "half an hour or less"
+      ],
+      "anchor": "Imagine if that huge spike of reading was a Word Engine of some sort reading the entirety of mankind",
+      "start": 22888,
+      "end": 22988
+    },
+    {
+      "who": "the donkey / Thursday / Landen",
+      "did": "The donkey says the enemy is after Thursday and that to mess with the BookWorld, Thursday Next must be taken out first and permanently; he leaves, promising to bray if danger approaches. Landen then notes that the entire Shrek series will not be out of copyright until 2026 (twenty-two years from now), not two years, and Thursday changes her mind and decides to check out Shakesmania after all.",
+      "relations": "The donkey ends his warning and departs as Thursday's ally; Landen is with Thursday and questions the two-year/public-domain discrepancy, after which Thursday resolves to enter Shakesmania.",
+      "numbers_dates": [
+        "2026",
+        "twenty-two years from now",
+        "Two years"
+      ],
+      "anchor": "If you want to mess with the BookWorld, Thursday Next has to be taken out first",
+      "start": 24485,
+      "end": 24564
+    }
+  ],
+  "relations": [
+    "Thursday Next and Landen: partners living together (with Millon and Pickwick); Landen drives Thursday's Speedster on their trip to Wantage and travels with her to Shakesmania.",
+    "Thursday Next and Bowden: ally/Librarian contact who investigates the future-dated publishers and sends a fax file on Phlegethon Hades.",
+    "Thursday Next and her father: daughter-father call about time travel; he explains time travel no longer works and suggests the future books may instead mean we are in the past.",
+    "Thursday Next and the talking donkey: the donkey is a redacted-name fictional character (Donkey from Shrek), a friend of the Emperor and member of the HMAC resistance cell with Zhark, who warns Thursday she is in deep danger and is being targeted.",
+    "Thursday Next and Zhark: Zhark is named as part of the HMAC resistance cell; his book Zhark Nemesis is called the worst in the series.",
+    "Bowden and Phlegethon Hades: Bowden is compiling the report on the stamp-collecting villain Phlegethon Hades, who has one hundred and thirty-six arrest warrants and is thought to have killed up to forty-seven people.",
+    "Thursday/Landen and Gavin/Tuesday: Gavin is aboard a Lancaster bomber in the Dark Reading Matter; Tuesday covered for him by telling his parents he was doing sums for her.",
+    "Political relations: Jolly Hilly is a Commonsense Party defector turned far-right contender backed by Baconian opportunist Ernst Stricknene (ex-Yorrick Kaine, now Goliath) and the Blyton Union of Fundamentalists; Lupton Cornball has defected from Goliath with incriminating evidence.",
+    "Dr. Eckleburg: mentioned as having told Thursday that Gatsby and the Faulkner oeuvre were having copyright problems, relevant to the public-domain timing of the future books.",
+    "Millon and Pickwick: Millon distracted Pickwick with marshmallows so Thursday and Landen could slip out."
+  ],
+  "numbers_dates": [
+    "2019",
+    "another fifteen years",
+    "2021",
+    "seventeen years from now",
+    "2004",
+    "around 2024",
+    "Twenty years in the future",
+    "2011",
+    "seven years from now",
+    "2016",
+    "twelve years from now",
+    "2026",
+    "twenty-two years from now",
+    "two years",
+    "six hours on and six hours off",
+    "seven",
+    "thirteen digits long, not ten",
+    "One hundred and thirty-six",
+    "forty-seven",
+    "Fifty-three",
+    "Sixth June, 2003",
+    "ten months",
+    "half an hour or less",
+    "Junction 14",
+    "eight-hundred-footers",
+    "trillionth of a second"
+  ]
+}

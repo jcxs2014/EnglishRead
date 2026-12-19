@@ -1,0 +1,98 @@
+{
+  "chapter": "ch43",
+  "source": "text/ch43_chapter_23_gods_from_the_machine.txt",
+  "facts": [
+    {
+      "who": "Thursday Next 与 Daisy",
+      "did": "Thursday 带 Daisy 跳入《世界之战》故事发生前十六七年的 1875 年 Woking 背景，准备在火星人入侵前散播病菌。",
+      "relations": "Thursday 是 Landen Parke-Laine 的妻子；Daisy 是她带来的同伴。",
+      "numbers_dates": "Sixteen going on seventeen years prior; 1875; 1902",
+      "anchor": "We were standing in Woking’s Crown Square and the hustle and bustle of the pre-motorised world went on all around us.",
+      "start": 953,
+      "end": 1070
+    },
+    {
+      "who": "Thursday Next",
+      "did": "Thursday 让 Daisy 通过咳嗽、打喷嚏传播病菌，以期在二十七年后火星人到来时让故事提前崩溃、阻止三卷本继续。",
+      "relations": "Thursday 指挥 Daisy 执行散播病菌的计划。",
+      "numbers_dates": "twenty-seven years; three-volume set; volume one",
+      "anchor": "“Not much,” I said, “just cough and sneeze and generally spread your germs around, ready for when the Martians arrive in twenty-seven years. It’s a bit of a long shot but it just might work.”",
+      "start": 1512,
+      "end": 1703
+    },
+    {
+      "who": "Calliope（Queen Calliope）与 Daisy、Thursday",
+      "did": "Calliope 撞见二人并识破 Daisy 是未经许可的 deus ex machina；Daisy 在女神逼视下承认。",
+      "relations": "Calliope 是女神，并曾以 Baroness Schraeder 身份与 Thursday 相识；Thursday 假装不认识她。",
+      "numbers_dates": "",
+      "anchor": "“Bullshit,” said Calliope. “Daisy here is an unlicensed deus ex machina.”",
+      "start": 2572,
+      "end": 2645
+    },
+    {
+      "who": "Queen Calliope",
+      "did": "Calliope 消失又瞬回确认状况后，批准使用 deus ex machina，但起初主张惩罚 Thursday 的“作者”：六年写作瓶颈、失败婚姻和财务破产。",
+      "relations": "Calliope 代表神祇权威，决定对 Thursday 所涉及的作者施罚。",
+      "numbers_dates": "six years’ writer’s block",
+      "anchor": "“I give permission,” she said, “and we’ll exact our punishment on your guy out there, as usual. I’m thinking six years’ writer’s block for him, a failed marriage and financial ruin—he’s destroying a major series, after all.”",
+      "start": 3989,
+      "end": 4213
+    },
+    {
+      "who": "Thursday Next",
+      "did": "Thursday 拒绝让作者受罚，主动请求由自己承担惩罚，并意识到自己爱着那个作者。",
+      "relations": "Thursday 愿为作者（她视其如 Landen）承担处罚。",
+      "numbers_dates": "",
+      "anchor": "“Don’t do that,” I said. “Give me the punishment instead.”",
+      "start": 4248,
+      "end": 4306
+    },
+    {
+      "who": "Queen Calliope 与 Thursday Next",
+      "did": "Calliope 在笔记本上写下条件：Thursday 必须按要求写出一个结局作为赎罪，才能获得 deus ex machina；Thursday 无奈应允。",
+      "relations": "Calliope 以赦免和神喻为条件与 Thursday 达成交易。",
+      "numbers_dates": "",
+      "anchor": "“Do this ending as a penance and you can have your deus ex machina. Are we agreed?”",
+      "start": 4759,
+      "end": 4842
+    },
+    {
+      "who": "Queen Calliope",
+      "did": "Calliope 提到两年后的 Armitage Shanks 二十五周年纪念奖，并邀请 Thursday 加入神祇团队，接替想休假的 Thalia 负责 Light Verse 与 Comedy。",
+      "relations": "Calliope 向 Thursday 发出加入邀请；Thalia 拟休 sabbatical。",
+      "numbers_dates": "Armitage Shanks Twenty-Five Year Commemorative Awards; two years’ time",
+      "anchor": "“Right, must be off, it’s the Armitage Shanks Twenty-Five Year Commemorative Awards in two years’ time and we’ll need to shit out some bangers to wow the reading public. Goodbye, Thursday. It’s been kinda fun. When this is all over, fancy joining us? Thalia wants to take a sabbatical and we need someone to look after Light Verse and Comedy.”",
+      "start": 5170,
+      "end": 5513
+    },
+    {
+      "who": "Thursday Next 与面包师 “Dough” Raimy",
+      "did": "Thursday 找到本书管理员、面包师 “Dough” Raimy，商定让 Daisy 以每周两先令（包伙食）住进阁楼并帮忙记账；随后 Thursday 告别，最后一次在 Woking 散步。",
+      "relations": "“Dough” Raimy 是本书的管理员/面包师；Daisy 被托付给他照看。",
+      "numbers_dates": "two shillings a week",
+      "anchor": "He agreed to put Daisy up in an attic room for two shillings a week, food included, so long as she didn’t mind helping out with the bookkeeping.",
+      "start": 6133,
+      "end": 6277
+    }
+  ],
+  "relations": [
+    "Thursday Next 是 Landen Parke-Laine 的妻子；她把作者视为 Landen 的投射并愿为其承担惩罚。",
+    "Daisy 是未经许可的 deus ex machina，被 Thursday 带入《世界之战》背景散播病菌，最终被托付给面包师 “Dough” Raimy 照看。",
+    "Queen Calliope 是神祇/deus ex machina 的权威，曾以 Baroness Schraeder 身份与 Thursday 相识；她批准 deus ex machina 并要求 Thursday 以指定结局赎罪，还邀请 Thursday 在 Thalia 休假期间接手 Light Verse 和 Comedy。",
+    "“Dough” Raimy 是本书的管理员兼面包师，收留 Daisy 住阁楼并让她帮忙记账。",
+    "Thalia 是神祇团队中想要休 sabbatical 的成员，其职责为 Light Verse 与 Comedy。"
+  ],
+  "numbers_dates": [
+    "Sixteen going on seventeen years prior",
+    "1875",
+    "1902",
+    "twenty-seven years",
+    "three-volume set",
+    "volume one",
+    "three days ago",
+    "six years’ writer’s block",
+    "Armitage Shanks Twenty-Five Year Commemorative Awards",
+    "two years’ time",
+    "two shillings a week"
+  ]
+}

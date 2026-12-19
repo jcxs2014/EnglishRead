@@ -1,0 +1,91 @@
+{
+  "chapter": "ch19",
+  "source": "text/ch19_chapter_16_roger_thatt.txt",
+  "facts": [
+    {
+      "who": "Thursday Next, Roger Thatt",
+      "did": "Thursday walks to the John Betjeman garden seeking exposition and finds Roger Thatt seated on a bench; she sits beside him and demands to know who he really is.",
+      "relations": "Thursday confronts Roger Thatt, who greets her as 'Thursday' and claims to be in Wantage to give talks and recruit believers.",
+      "numbers_dates": "",
+      "anchor": "Roger Thatt was seated on one of the benches.",
+      "start": 1340,
+      "end": 1385
+    },
+    {
+      "who": "Thursday Next, Roger Thatt",
+      "did": "Thursday says their supposed marriage never happened and Daphne cannot be her daughter, and accuses Roger of being Phlegethon; Roger denies it and demands access to the Dark Reading Matter, saying he has coercive powers with her Creator.",
+      "relations": "Roger Thatt denies being Phlegethon; Daphne is mentioned as the claimed daughter in the false backstory; Thursday's Creator is said to be influenced by Roger.",
+      "numbers_dates": "",
+      "anchor": "“I need access to the Dark Reading Matter,” he said at last, “and I am willing to do anything to make you comply.”",
+      "start": 2408,
+      "end": 2522
+    },
+    {
+      "who": "Roger Thatt, Thursday Next, Landen",
+      "did": "Roger threatens to give Landen a new backstory involving a dark night, a hit-and-run and a dead teenager; Thursday notices Roger freezes like a film still and has odd thumbs and eyebrows.",
+      "relations": "Roger threatens Thursday's marriage to Landen; Hades is mentioned as trying to kill Thursday.",
+      "numbers_dates": "a dead teenager; a dark night a long time ago",
+      "anchor": "The new backstory for Landen: a dark night a long time ago. A hit and run, a dead teenager, an eyewitness who suddenly puts two and two together?",
+      "start": 3216,
+      "end": 3361
+    },
+    {
+      "who": "Thursday Next, Roger Thatt, Lola Vavoom",
+      "did": "Thursday sets Roger an impossible task: undo Lola Vavoom's death in a multi-storey car park crash; Roger says 'Leave it with me' and leaves as branches and leaves move aside and paint vanishes from the bench.",
+      "relations": "Roger accepts Thursday's test task concerning Lola Vavoom.",
+      "numbers_dates": "Lola Vavoom; multi-storey car park",
+      "anchor": "“Lola Vavoom. She died when she accidentally drove off a multi-storey car park. Make it so that never happened.”",
+      "start": 4571,
+      "end": 4683
+    },
+    {
+      "who": "Thursday Next, Ernst Stricknene, Colonel Wexler, Sergeant Barton",
+      "did": "At Jolly Hilly's rally in the main square, Thursday sees Ernst Stricknene with the Baconian Militant Wing ('The Stuffed Shirts') and notes Wexler and Barton of the Special Library Service observing the crowd for numbers and military capability.",
+      "relations": "Stricknene leads the Baconian Militant Wing; Wexler and Barton represent the Special Library Service, at odds with a Blytonian/Baconian coalition over authorship.",
+      "numbers_dates": "a few hundred people; zero-tolerance policy",
+      "anchor": "I noticed Ernst Stricknene in conversation with some others of the Baconian Militant Wing",
+      "start": 5834,
+      "end": 5923
+    },
+    {
+      "who": "Lydia Startright, Thursday Next",
+      "did": "Lydia Startright and her press crew, in helmets and ballistic vests marked 'press', ask Thursday about the Shakesmania apparition; her cameraman says the footage was fleeting and distant, and she frames the rally as culture wars.",
+      "relations": "Lydia Startright is a reporter with a cameraman; the Blyton Modernists oppose Jolly Hilly's hijacking of Blyton.",
+      "numbers_dates": "News at Nine",
+      "anchor": "I spotted Lydia Startright and her crew and wandered over to have a chat.",
+      "start": 6729,
+      "end": 6802
+    },
+    {
+      "who": "Jolly Hilly, Gregory Chance, Ernst Stricknene",
+      "did": "Jolly Hilly debates Commonsense candidate Gregory Chance, promises to reverse separate countries, boasts of the Baconian coalition and a torchlit march of over ten thousand, and pledges to freeze a Freddo bar at 20p; Chance calls fascism fundamentally rude.",
+      "relations": "Gregory Chance is the incumbent Commonsense candidate; Hilly leads a coalition with Stricknene's Baconians; Mrs. Hilly discusses a 'Make Great Britain Great Together' idea.",
+      "numbers_dates": "over ten thousand people; 20p; News at Nine",
+      "anchor": "“A fine and upstanding group of people whose adherence to my truth is second only to their propensity to violence. We are proud to count them in our numbers and will gladly look at the Authorship Question once in power.",
+      "start": 10236,
+      "end": 10455
+    }
+  ],
+  "relations": [
+    "Thursday Next and Roger Thatt: antagonist encounter; Roger fabricated her marriage to him and claims influence over her Creator.",
+    "Thursday Next and Landen: married; Roger threatens to rewrite Landen's past as a cold-case hit-and-run.",
+    "Roger Thatt denies being Phlegethon; Hades is said to be trying to kill Thursday.",
+    "Daphne: claimed daughter in Roger's false backstory, rejected by Thursday.",
+    "Ernst Stricknene leads the Baconian Militant Wing ('The Stuffed Shirts'), allied with Jolly Hilly's Blytonian faction.",
+    "Jolly Hilly (Blytonian) versus Gregory Chance (incumbent Commonsense candidate) in the main-square debate.",
+    "Colonel Wexler and Sergeant Barton (Special Library Service) observe the rally; the library service opposes crediting anyone but the Bard.",
+    "Lydia Startright and her press crew cover the rally and Shakesmania apparition.",
+    "Blyton Modernists reject Jolly Hilly and uphold the 'What Would Julian Do?' doctrine.",
+    "Lola Vavoom: deceased character whose accidental car-park death Thursday asks Roger to undo."
+  ],
+  "numbers_dates": [
+    "Chapter 16",
+    "a few hundred people",
+    "News at Nine",
+    "over ten thousand people",
+    "20p",
+    "a single Saxon door",
+    "two and two together",
+    "zero-tolerance policy"
+  ]
+}

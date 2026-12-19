@@ -37,13 +37,19 @@ modified: "2026-12-18"
 **为什么这样写**：一个像校工的中年人和"同时人"形成突兀组合，握手时"所有人一起握"把同时性的无聊效应变成可见的身体动作；日常熟悉感与荒诞设定并排，让这个集体读起来既有喜感又带点戒备。
 **读者视角提示**：Colins 不是一个人而是一大群人，共享同样的动作和言语；他们的统一性和同时性后面还会再被强调。
 
-> **原句 5:** "“We channel inspiration from the Muses to those Topside. Simply put, the Muses fill out a sheet of which idea should go to whom and we go and fetch the idea, packet it into a usable nugget and deliver it to where it’s needed."
+> **原句 5:** "“I’m here . . . making a documentary. About the Colins—and the Fionas when she comes on shift, and all the important work you do on the Dreamfront.” The Colins looked interested. “Did the Muses ask you to this?” “Thalia is co-producing,” I said, reaching into my pocket to produce a tape recorder that I didn’t know was there."
+**中文理解**：她谎称自己正在拍一部关于 Colins、以及轮班后的 Fionas 和他们在 Dreamfront 重要工作的纪录片；Colins 来了兴趣，问是不是 Muse 们派她来的，她答“Thalia 是联合制片人”，一边说一边从口袋里掏出一台自己都不知道在的录音机。
+**关键词**：making a documentary / the Colins / the Fionas / Dreamfront / Thalia is co-producing / tape recorder / didn’t know was there
+**为什么这样写**：她用一部纪录片和“Thalia 联合制片”的名字给自己套了个正当身份，Colins 立刻由戒备转为配合；掏出口袋里“自己都不知道在”的录音机既显出 DRM 会满足她的预期，也让谎言变得像真的，喜剧与侦探套话并在一起。
+**读者视角提示**：这是她套取情报的办法——借 Thalia 的名头与纪录片的名义让 Colins 愿意开口；录音机凭空出现，说明在这里“预期”能带来道具。
+
+> **原句 6:** "“We channel inspiration from the Muses to those Topside. Simply put, the Muses fill out a sheet of which idea should go to whom and we go and fetch the idea, packet it into a usable nugget and deliver it to where it’s needed."
 **中文理解**：Colins 说他们负责把灵感从 Muse 那里转送到"上面"；简单说来，Muse 填一张表写明哪个主意该给谁，他们就去取来，把主意打成可用的"小颗粒"，送到需要的地方。
 **关键词**：channel inspiration / the Muses / Topside / fill out a sheet / fetch the idea / usable nugget / deliver it
 **为什么这样写**：把"灵感"写成一份有派送流程的行政工作：填表、取件、打包、投递，每一步都用快递或办公术语，让 Muse 的神性彻底变成流水线；这种官僚化比喻既可笑，也暗示整个灵感经济是被组织操控的。
 **读者视角提示**：这里的"灵感投递"机制解释了灵感如何分配给世人；后面被问及灵感来源时，Colins 的答案会把线索引到另一个地方。
 
-> **原句 6:** "“Glad to be of help,” said the Colins, but I was already back in the limousine driving me toward the fourteenth chapter of Something Rotten. I took a deep breath and moved into the fifth Thirteenth."
+> **原句 7:** "“Glad to be of help,” said the Colins, but I was already back in the limousine driving me toward the fourteenth chapter of Something Rotten. I took a deep breath and moved into the fifth Thirteenth."
 **中文理解**：Colins 说"很高兴能帮上忙"，而她已经回到豪车里，朝着《Something Rotten》的第十四章驶去；她深吸一口气，迈入第五个"十三"。
 **关键词**：Glad to be of help / limousine / fourteenth chapter / Something Rotten / deep breath / fifth Thirteenth
 **为什么这样写**：访谈没结束就被硬生生切走，连道别都只在对方的话里出现，表现她穿越"章节"的被动与时间紧迫；"fourteenth chapter"与"fifth Thirteenth"两个序列并列，提醒读者故事同时在两条编号轨道上走，也预告下一段 Chapter 13 即将登场。

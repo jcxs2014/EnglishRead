@@ -44,7 +44,7 @@ modified: "2026-12-18"
 **读者视角提示**：这段是“考题”的验分现场：Lola 仍然死了，说明 Roger 的宣称至少还没兑现。留意“我”没有直接问“Roger 有没有救人”，而是借粉丝之口套出确认；下一场对话要接着这一点读。
 
 > **原句 6:** "I also told Landen about how Roger said he could manipulate events as he had the ear of the Creator—and that’s how he invented my first marriage. I also told Landen I wouldn’t believe Roger unless he could bring Lola Vavoom back from the dead."
-**中文理解**：“我”告诉 Landen，Roger 自称能像听得进 Creator 意见那样操纵事件，还靠这一手编出了“我”的第一次婚姻；“我”也告诉 Landen，除非 Roger 能把 Lola Vavoom 从死里带回来，否则不相信他。
+**中文理解**：“我”告诉 Landen，Roger 自称在 Creator 那里说得上话，能借此操纵事件，还靠这一手编出了“我”的第一次婚姻；“我”也告诉 Landen，除非 Roger 能把 Lola Vavoom 从死里带回来，否则不相信他。
 **关键词**：manipulate events / ear of the Creator / invented my first marriage / wouldn’t believe Roger / bring Lola Vavoom back from the dead
 **为什么这样写**：两句话都用“I also told Landen”起头，像在转述一场对话的要点，把 Roger 的三层自夸和“我”的反提条件并排；破折号后的“that’s how he invented my first marriage”把荒诞的改史能力落到具体私事上，末句则把信任门槛抬到“让死者复生”这么高。
 **读者视角提示**：这里是 Thursday 向 Landen 复述 Roger 的条件与自己的底线；注意“编出第一次婚姻”和“让 Lola 复活”是两套不同说法，后文见到 Lola 的消息时，别急着判定哪套已经应验或落空。

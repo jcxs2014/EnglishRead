@@ -20,7 +20,7 @@ modified: "2026-12-18"
 **读者视角提示**：接下来 Thursday 会用 Landen 的 Day Player 出场，别把"她"和 Lands 的声音弄混；本章标题"Being Landen"就是字面意思。
 
 > **原句 2:** "I fired the moment Acheron hove into view. He had his back to me but I wasn’t concerned. He cried out in pain and I continued to fire, only pausing when I’d shot five. Hades went down heavily and after I’d waited for a moment or two, I rose stiffly to my feet and moved into the room."
-**中文理解**：Acheron 一映入眼帘她就开火；他背对着她，但她不在意；他痛叫着，她继续射击，直到开了五枪才停；Hades 重重倒地，她等了一两分钟才僵硬地起身走进房间。
+**中文理解**：Acheron 一映入眼帘她就开火；他背对着她，但她不在意；他痛叫着，她继续射击，直到开了五枪才停；Hades 重重倒地，她等了一会儿才僵硬地起身走进房间。
 **关键词**：fired the moment / hove into view / his back to me / cried out in pain / shot five / went down heavily / rose stiffly
 **为什么这样写**：短句连着砸下，枪声、停顿、倒地和起身都被压成极简动作，没有渲染情绪也没有慢镜头，正是杀手的冷静；"his back to me but I wasn’t concerned" 用不动声色的一句点出 Thursday 此时的狠与笃定。
 **读者视角提示**：这段是伏击现场；"she had shot five"说明她的枪里还有一发——下一段会用到。

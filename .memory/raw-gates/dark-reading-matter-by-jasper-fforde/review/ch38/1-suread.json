@@ -1,0 +1,96 @@
+{
+  "chapter": "ch38",
+  "source": "text/ch38_chapter_13_14th_may_1931.txt",
+  "facts": [
+    {
+      "who": "Young Thursday 与叙述者",
+      "did": "Young Thursday 从门口现身并招手，把叙述者叫出走廊；叙述者让 Frog Footman 原地等候，自己跟随 Young Thursday 上了等着的 TransGenre Taxi。",
+      "relations": "Young Thursday 与叙述者同名且是同行者；Frog Footman 是在 Norland Park 带路的同伴，被留在原地。",
+      "numbers_dates": "",
+      "anchor": "I stopped walking as Young Thursday had appeared from a doorway and was beckoning me outside. I told the Frog Footman to wait for me there and followed Young Thursday to where a TransGenre Taxi was waiting.",
+      "start": 1019,
+      "end": 1225
+    },
+    {
+      "who": "叙述者与 Young Thursday",
+      "did": "乘 TransGenre Taxi 抵达一栋位于繁忙街道上的大型装饰艺术风格大楼外，叙述者付车费后两人走到报摊商量计划；叙述者意识到若搞砸这次 Reset，只剩一个 Chapter Thirteen，Day Player 还剩三小时二十六分钟。",
+      "relations": "两人正按 DRM Standard Procedure 即兴扮演，Young Thursday 提醒叙述者遵守即兴表演的前两条规则。",
+      "numbers_dates": "one Chapter Thirteen; three hours and twenty-six minutes",
+      "anchor": "I paid the cabbie and we walked across to a newsstand to make plans. Young Thursday looked around curiously. Neither of us knew why we were here, but that was, I learned, DRM Standard Procedure. I was just playing this along in my head in real time, like we used to when undertaking imaginative play as a child. More seriously, if I messed up this Reset I’d only have one Chapter Thirteen left. I also noted that there were three hours and twenty-six minutes of life left in the Day Player.",
+      "start": 1576,
+      "end": 2066
+    },
+    {
+      "who": "叙述者与 Young Thursday",
+      "did": "看到每份报纸头版都登着叙述者（Thursday）的照片，标题称她为“创造力的敌人”、二流系列末尾不满的女人、因恐怖事件被通缉的疯女人，并称 Thursday Next 的丈夫也被通缉；Young Thursday 警告说人们很快就会识破 Landen 就是叙述者，必须保持势头。",
+      "relations": "叙述者就是 Thursday Next，Landen 是她的丈夫；报纸把叙述者列为通缉对象，也在追查她的丈夫。",
+      "numbers_dates": "",
+      "anchor": "There was a picture of me—Thursday—on the front page of every newspaper. The headlines variously described me as “an enemy of creativity,” a “disgruntled woman at the end of her second-rate series,” or “mad woman sought in connection with terrorist incident.” Most worrying, I saw: “Husband of Thursday Next also sought.”\n\n\n“It’s only a matter of time before they figure out that Landen is you,” said Young Thursday. “You need to keep up the momentum. Jitter for a moment and they’ll have you.”",
+      "start": 2479,
+      "end": 2973
+    },
+    {
+      "who": "叙述者",
+      "did": "到 Inspiration Incorporated 前台递上名片，自称 Mr. Pipeline，称与 Queen Calliope 有九点半的预约；她把发音纠正为 Pippelini 并称是意大利语，前台让她乘电梯去十九楼。",
+      "relations": "叙述者使用假身份 Mr. Pipeline/Pippelini 进入大楼，目标是见 Queen Calliope；前台接待员查看预约后放行。",
+      "numbers_dates": "nine-thirty; nineteenth floor",
+      "anchor": "“Mr. Pipeline to see Queen Calliope,” I said, handing the receptionist my card. “I’m her nine-thirty.”\n\n\nThe receptionist looked at me, then the card, then down at his ledger.\n\n\n“Ah yes,” he said, “Mr. Pipeline. How nice to see you.”\n\n\n“It’s pronounced ‘Pippelini,’” I said, “easy mistake to make.”\n\n\n“Pippelini?” said the receptionist.\n\n\n“It’s Italian.”\n\n\n“Very well. Take the elevator, nineteenth floor.”",
+      "start": 3533,
+      "end": 3939
+    },
+    {
+      "who": "Young Thursday 与叙述者",
+      "did": "用“带孩子上班日”解释 Young Thursday 的随行，并在办理访客证时报假名：Young Thursday 称自己叫 Sarah、拼作 Sahara，叙述者称自己叫 Brent；两人拿到徽章后走向电梯。",
+      "relations": "两人以父女身份作掩护，向接待员提供虚假姓名；前台按他们报的姓名登记访客证。",
+      "numbers_dates": "",
+      "anchor": "“It’s ‘take your daughter to work day,’” said Young Thursday. “I think they might have said something at the staff meeting this morning?”\n\n\n“So they did,” said the receptionist. “What’s your name?”\n\n\n“Mm?” said Young Thursday as she too had no answer ready.\n\n\n“Your name? For the visitor badge?”\n\n\n“Sarah,” I said.\n\n\n“Yes,” agreed Young Thursday, “yes, yes, Sarah. But spelt ‘Sahara.’”\n\n\n“Okay,” said the receptionist, now a little confused, “so pronounced: ‘Sarah Pippelini’ but spelt: ‘Sahara Pipeline’?”\n\n\n“Yes,” I said and I stole a look at Thursday, who shrugged in reply.\n\n\nThe receptionist made a note then asked me my name.\n\n\n“Brent,” I replied, “spelled as it’s pronounced.”",
+      "start": 4125,
+      "end": 4808
+    },
+    {
+      "who": "Scout 守卫、Young Thursday 与叙述者",
+      "did": "Scout 守卫指着通缉令问 Young Thursday 是不是 Thursday；她以“我九岁”否认，守卫却根据她酷似 Thursday 且叙述者像是她父亲，推断叙述者就是 Thursday 的丈夫、对王国构成危险；其他 Scout 随即围到两人身后。",
+      "relations": "Scout 守卫持有通缉令并盘查两人；他推断叙述者是 Thursday Next 的丈夫，并认定叙述者是危险人物。",
+      "numbers_dates": "I’m nine",
+      "anchor": "“Are you her?” he asked in a thin, bony sort of voice.\n\n\n“I’m nine,” said Young Thursday, “so obviously not.”\n\n\n“You look a lot like her. Wait a moment. If this is your father and you look like Thursday Next, that must make you her husband—and a danger to the realm.”\n\n\nThe other Scouts moved in behind us.",
+      "start": 5084,
+      "end": 5390
+    },
+    {
+      "who": "叙述者",
+      "did": "伸手到肩包里拿 Disrupter，但手被牢牢按住；一秒钟后两人已回到 TransGenre Taxi，正驶回 Norland Park，这次进入大楼的时间结束。",
+      "relations": "Scout 守卫的盘查使夺包/使用 Disrupter 的计划失败，两人被送回 Norland Park。",
+      "numbers_dates": "a second later",
+      "anchor": "I slipped my hand into my shoulder bag for the Disrupter but it was held fast and a second later we were back in the TransGenre Taxi heading back to Norland Park, our time here done.",
+      "start": 5391,
+      "end": 5573
+    },
+    {
+      "who": "Young Thursday 与叙述者",
+      "did": "Young Thursday 盯着空荡的后窗问叙述者是怎么做到的、接下来怎么办；叙述者回答“再试一次”，并说“看着”。",
+      "relations": "失败后两人在返回 Norland Park 的出租车上决定再次尝试。",
+      "numbers_dates": "",
+      "anchor": "“How did you manage that?” asked Young Thursday, staring out of the rear screen at an empty road, and then: “What now?”\n\n\n“We try again,” I said. “Watch this.”",
+      "start": 5576,
+      "end": 5735
+    }
+  ],
+  "relations": [
+    "叙述者就是 Thursday Next；Landen 是她的丈夫，也被报纸列为通缉对象。",
+    "Young Thursday 是九岁女孩，名字与长相都像 Thursday Next；她与叙述者同行，并假扮成叙述者的女儿。",
+    "Frog Footman 在 Norland Park 为叙述者带路，去 Accident Investigations 找 Lockheed；中途被留在原地等候。",
+    "叙述者冒用 Mr. Pipeline（纠正为 Pippelini）与 Brent 的身份，预约见 Queen Calliope；Young Thursday 冒用 Sarah/Sahara 的假名。",
+    "Inspiration Incorporated 接待员负责核对九点半预约和制作访客证；Scout 守卫持通缉令盘查，并推断叙述者是 Thursday Next 的丈夫、对王国危险。"
+  ],
+  "numbers_dates": [
+    "14th May 1931",
+    "Chapter 13",
+    "one Chapter Thirteen",
+    "three hours and twenty-six minutes",
+    "first two rules",
+    "nine-thirty",
+    "nineteenth floor",
+    "I’m nine",
+    "a second later"
+  ]
+}

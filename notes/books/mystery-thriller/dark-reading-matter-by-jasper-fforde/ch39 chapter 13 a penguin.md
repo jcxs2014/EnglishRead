@@ -67,13 +67,53 @@ modified: "2026-12-18"
 **为什么这样写**：让叛徒用一种反叛者的骄傲自揭身份，把"旧神落伍"与"十二个巨富其余最低工资"的荒诞目标并排说出，讽刺的是她真的信这一套；"digital revolution"与"minimum wage"的世界词闯进希腊神话场景，制造强烈时代错位与讽刺。
 **读者视角提示**：叛徒是掌管技术灵感的 Antikytheria；她的计划是把大众锁定在最低所得，让极少数人拿走一切，而且她自称"很高兴"。
 
-> **原句 10:** "“But we already have,” said Roger. “The old Muses randomly pick and choose ideas to seed creatives’ minds using the Colins and the Fionas, but we’ll be making that system more user-friendly and able to financially support itself."
+> **原句 10:** "The other Muses gave shocked expressions and made to attack her but they were suddenly encased in Carbonite, complete with flashing lights on a panel at the side."
+
+**中文理解**：其他 Muse 露出震惊的表情、正要扑上去反击，却突然全被封进 Carbonite 碳化凝体里，侧面还亮着闪灯的面板。
+
+**关键词**：shocked expressions / made to attack her / encased in Carbonite / flashing lights / panel at the side
+
+**为什么这样写**：上一句 Antikytheria 刚认罪，下一句众神已被冻住，“encased in Carbonite”借《星球大战》的著名意象完成权力反转，还配上闪灯面板这种廉价玩具质感；一个叛徒对全体姐妹的瞬间制服，让接下来 Calliope 被锁、Scouts 化成蓝火都成了顺理成章的下一步。
+
+**读者视角提示**：反派的王牌是 Antikytheria，她不止能封锁其他 Muse，还把 Calliope 的权杖变成巨石、把 Scouts 化为蓝火、用锁链捆住 Calliope；这段之后局势彻底逆转。
+
+> **原句 11:** "“But we already have,” said Roger. “The old Muses randomly pick and choose ideas to seed creatives’ minds using the Colins and the Fionas, but we’ll be making that system more user-friendly and able to financially support itself."
 **中文理解**：Roger 说他们已经做到了：旧 Muse 靠 Colins 和 Fionas 随机挑选点子播撒进创作者脑中，而他们会把这套体系做得更"用户友好"，还能在财务上自己养活自己。
 **关键词**：we already have / old Muses / Colins and the Fionas / seed creatives’ minds / more user-friendly / financially support itself
 **为什么这样写**：把 Colins 与 Fionas 的灵感投递写成一套古怪但曾经"随机而慷慨"的旧系统，再由 Roger 用产品经理式的"user-friendly"和"自我维持财务"宣布要升级它；读者由此明白，他不是要停止灵感流通，而是要把灵感私有化与收费化——这比他方才的辩解更露骨。
 **读者视角提示**：Colins 与 Fionas 的"随机播种"是旧系统；Roger 的"升级"有很具体的商业含义，后面一段会提到等级付费。
 
-> **原句 11:** "“I get it,” I said as realisation dawned. “Thatt Man Out.” “Yup,” she said with a grin. “Thatt Man Out.” And Shakesmania was no more."
+> **原句 12:** "She brought the Disrupter out and fired it at . . . Thalia. The Goddess was immortal so it had no effect on her, but the Carbonite prison was instantly vaporised. Thalia, momentarily freed, thought for a split second then looked at me."
+
+**中文理解**：Young Thursday 掏出 Disrupter，对准……Thalia 开火；Thalia 是永生女神，毫发无伤，但关她的 Carbonite 牢笼瞬间气化；Thalia 刚恢复自由，想了一瞬，便看向 Thursday。
+
+**关键词**：brought the Disrupter out / fired it at Thalia / immortal / no effect / Carbonite prison / instantly vaporised / momentarily freed
+
+**为什么这样写**：一个看似瞄准女神的失败射击，实际是精算过的一手：撞上永生者无损，却刚好点掉她身上的牢笼；“fired it at . . . Thalia”中间那个省略号制造片刻悬念，接着“Carbonite prison was instantly vaporised”翻出战术效果，小姑娘的临场比大人还冷静。
+
+**读者视角提示**：Young Thursday 打的是牢笼不是人；Thalia 被放出来后，Antikytheria 的权势开始受牵制——注意下文“Thalia 削弱了她的力量”。
+
+> **原句 13:** "Roger pressed the button. On a small screen a timer started to count down from two minutes."
+
+**中文理解**：Roger 按下按钮，小屏幕上计数器从两分钟开始倒数。
+
+**关键词**：Roger pressed the button / small screen / timer / count down from two minutes
+
+**为什么这样写**：把毁掉暗读物质写成一次普通的“按下按钮”，再给两分钟倒计时，紧张感来自父女/读者别无选择地看表走字；两分钟既够反派炫耀“为什么要热机”，也正好成为下一段脱身的时间窗。
+
+**读者视角提示**：在这之前，Antikytheria 已将包括 Calliope 在内的众 Muse 送到 Pluto；倒计时两分钟就是上传 DRM 数据到服务器的时限。
+
+> **原句 14:** "And that’s when I saw an all-consuming ball of white-hot heat erupt from Antikytheria’s hand and barrel its way toward us. In an instant I was at Shakesmania, talking to Landen. I had no idea why we were here, nor how I had returned. I should have been waking up as me in a grotty hotel room back in Wantage."
+
+**中文理解**：就在那时，她看到一团吞噬一切的白热火球从 Antikytheria 手中喷出、朝两人冲来；下一瞬她已经身在 Shakesmania，正与 Landen 说话，不知为何在这里、也不知怎样回的，她本该在 Wantage 的破旅馆房间里以本来面目醒来。
+
+**关键词**：all-consuming ball / white-hot heat / Antikytheria’s hand / barrel its way toward us / In an instant / Shakesmania / talking to Landen / grotty hotel room
+
+**为什么这样写**：用“火球飞来 → 瞬间切到 Shakesmania 与 Landen 对话”完成硬切转场，读者与 Thursday 一起糊涂：她明明是借 Landen 外形，怎么造出一个真的“Landen 在跟她说话”的场景？这正是计策的伏笔——先让人坠入五里雾，再由“Thatt Man Out”一键揭晓。
+
+**读者视角提示**：这不是她回到了现实：她仍在 Day Player 里，只是因为“Thatt Man Out”被拉进 Shakesmania；下一句她就会恍然大悟。
+
+> **原句 15:** "“I get it,” I said as realisation dawned. “Thatt Man Out.” “Yup,” she said with a grin. “Thatt Man Out.” And Shakesmania was no more."
 **中文理解**：Thursday 恍然大悟地说"我明白了：Thatt Man Out。"Young Thursday 咧嘴一笑，说"没错，Thatt Man Out。"随后 Shakesmania 不复存在。
 **关键词**：I get it / realisation dawned / Thatt Man Out / with a grin / And Shakesmania was no more
 **为什么这样写**：用两句重复的"揭晓计策"收尾，不加解释就把计划命名为 "Thatt Man Out"，让读者像被同伴点醒一样获得"原来如此"的爽感；"And Shakesmania was no more."以童话式的结语截断壮观场面，留下巨大的悬念：这个计策与 Roger Thatt、与消失的 Shakesmania 究竟怎样联系。

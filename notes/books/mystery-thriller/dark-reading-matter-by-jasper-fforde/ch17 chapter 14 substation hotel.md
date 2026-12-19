@@ -6,7 +6,7 @@ modified: "2026-12-18"
 # 17. Chapter 14: Substation Hotel
 
 ## 本章导航
-- **一句话概括**：Thursday 和 Landen 驱车住进 Wantage 的 Substation Hotel，先在门口撞见被保镖簇拥的 Jolly Hilly：她把 Blyton Union of Fundamentalists 改名成 British Union of Fun 来拉票，并透露马上要去见 Stricknene；前台 Daisy McKenna 一边冷淡一边话多，提到“Last Thursdayists”年会与古怪的酒店餐厅；随后自称 Roger Thatt 的男人带着年轻女子 Daphne 出现，宣称自己是 Thursday 的第一任丈夫、也是该教派的创始人，并用“世界始于上周四、往事并未真的发生”来解释一切；结尾 Thursday 向 Landen 承认 Daphne 是自己的女儿。
+- **一句话概括**：Thursday 和 Landen 驱车住进 Wantage 的 Substation Hotel，先在门口撞见被保镖簇拥的 Jolly Hilly：她把 Blyton Union of Fundamentalists 改名成 British Union of Fun 来拉票，并透露马上要去见 Stricknene；前台 Daisy McKenna 一边冷淡一边话多，提到“Last Thursdayists”年会与古怪的酒店餐厅；随后自称 Roger Thatt 的男人带着年轻女子 Daphne 出现，宣称自己是 Thursday 的第一任丈夫、也是该教派的创始成员兼主讲人，并用“世界始于上周四、往事并未真的发生”来解释一切；结尾 Thursday 向 Landen 承认 Daphne 是自己的女儿。
 - **情感弧线位置**：开头是入住时的疲惫与对“破败时髦”酒店的揶揄；与 Hilly 对峙时语气冷硬，拒绝替她投票；在 Daisy 的怪话里转为黑色幽默；Roger 出场后气氛骤紧，Thursday 从困惑、窘迫到不敢直视 Landen，最终落在他那句“不是生气而是受伤”上，情绪沉了下来。
 - **线索结构**：政治线是 Hilly 改名拉票、威胁公开选民记录、匆匆去见 Stricknene，以及 Landen 说让 Stricknene 掌管 Baconians 武装翼也许反倒有利；教义线是“Last Thursdayists”年会——世界只有一周历史、连记忆也可被抹成“没发生”；私人线是 Roger 自称第一任丈夫与女儿 Daphne 的旧事，两条线在“世界始于上周四”这套说法里缠到一起。
 - **人物弧线**：Thursday 面对 Hilly 毫不退让，面对 Roger 的旧身份却心绪翻涌、在 Landen 面前愧疚闪躲；Landen 从打趣到沉默受伤，一句“你到底结没结过婚”把矛盾问到底；Roger 以教派创始人和旧日丈夫的双重身份温和登场，Daphne 已长成大人，起初只叫一声“Hey”便落下泪来。
