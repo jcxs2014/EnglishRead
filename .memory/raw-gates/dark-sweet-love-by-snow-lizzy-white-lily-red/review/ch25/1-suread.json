@@ -1,0 +1,90 @@
+{
+  "chapter": "ch25",
+  "text": "ch25_capitolo_23_il_ricordo_del_natale_passat.txt",
+  "facts": [
+    {
+      "fact": "圣诞节当天22:00，Damien、Nathan、Esme、Ava四人重新站到一年前改变他们人生的悬崖前；他们曾发誓再也不踏足这片悬崖，却还是回到了这里。",
+      "anchor": "Ci eravamo giurati che non avremmo più messo piede su questa scogliera. Eppure, eccoci di nuovo qui, schierati davanti al dirupo proprio come quella notte di un anno fa.",
+      "start": 723,
+      "end": 892
+    },
+    {
+      "fact": "去年圣诞节，四人因父辈腐败丑闻而全都留校：报纸头版指控Damien与Nathan的父亲腐蚀半壁政坛，记者围攻校门；当时住在Nathan家的Ava为躲记者被迫留下，Esme则选择留下陪Damien过圣诞。",
+      "anchor": "Il Natale scorso eravamo rimasti qui a scuola tutti e quattro. Per me e Nathan tornare a casa era impossibile: le prime pagine dei giornali gettavano fango sulle nostre famiglie, accusando i nostri padri di aver corrotto mezza politica e la stampa assediava i cancelli. Ava, abitando a casa di Nathan in quel periodo, era stata costretta a restare a scuola insieme a noi per evitare i giornalisti mentre Esme aveva scelto di restare con me, per non lasciarmi solo a Natale.",
+      "start": 961,
+      "end": 1434
+    },
+    {
+      "fact": "去年圣诞夜，Ava与Nathan赶来通知Damien和Esme：他们在花园里看见屋顶上有人。",
+      "anchor": "«Eravamo in giardino e abbiamo visto qualcuno sul tetto».",
+      "start": 7688,
+      "end": 7745
+    },
+    {
+      "fact": "四人冲上屋顶，看见一个穿厚重白色大衣、头发系着红蝴蝶结的女孩站在檐口，离坠落只有一步；Esme喊出‘Ellie’，Damien却认不出她。",
+      "anchor": "Una sagoma si staglia nel buio della notte, immobile, proprio sull’orlo del cornicione a un solo passo dal vuoto. Indossa un pesante cappotto bianco che cattura la poca luce, con un fiocco rosso tra i capelli.",
+      "start": 8527,
+      "end": 8736
+    },
+    {
+      "fact": "Ellie哭诉着自己再也撑不下去、只想让一切结束；在众人恳求下她仍向后退，随后脚下一滑，从屋顶坠落身亡。",
+      "anchor": "Un secondo prima è lì di fronte a noi. Un secondo dopo il suo corpo non c’è più.",
+      "start": 13008,
+      "end": 13088
+    },
+    {
+      "fact": "Ellie死后，Ava坚持要叫警察和救护车，Nathan阻止她并说‘她已经死了’；他声称没有证人能证明不是他们推的，害怕警察会怀疑他们行凶。",
+      "anchor": "Non c’è un solo testimone che possa confermare che non l’abbiamo spinta. E se la polizia pensasse che siamo stati noi? Se pensassero che l’abbiamo buttata giù?»",
+      "start": 14777,
+      "end": 14937
+    },
+    {
+      "fact": "Esme突然变得冰冷机械，威胁Ava若说出去，她将失去奖学金、母亲将失去工作和房子、她们会流落街头；Damien随即让Nathan关上出口门，并宣布没人会说出真相，‘即使受酷刑也不说’。",
+      "anchor": "«Tu perderai la borsa di studio. Tua madre il lavoro e la casa. Finirete per strada.",
+      "start": 16370,
+      "end": 16454
+    },
+    {
+      "fact": "一年后，Esme和Damien承认当初应报警，Nathan也承认掩盖真相是人生最大错误；Ava问是否去报警时无人回答。随后一名戴兜帽、手持矩形包裹的男子从岩洞走出，他拉下兜帽露出浓密卷发和锐利双眼，Ava惊叫‘Adam？’。",
+      "anchor": "Sento Ava accanto a me sussultare violentemente. «Adam?».",
+      "start": 23056,
+      "end": 23113
+    }
+  ],
+  "relationships": [
+    "Damien Monroe与Esme：恋人，交往近一年；他称她‘Luna’、‘Luna mia’、‘tesoro’，视她为一生唯一的灵魂伴侣；她戏称他‘signorino’（小少爷）。",
+    "Damien与Nathan：表兄弟（Nathan是Damien的‘mio cugino’）；Nathan阻止Ava报警并警告她别毁掉所有人，一年后承认掩盖真相是最大错误。",
+    "Ava：去年圣诞期间住在Nathan家、因此被迫留校；Esme说Nathan总是明显盯着Ava看；她坚持报警，被Nathan、Esme和Damien压制，结尾认出Adam。",
+    "Esme与Ellie：曾是‘migliori amiche’（最好的朋友）；Esme在屋顶含泪道歉，怪自己当初在Ellie最需要她时丢下她；她读懂Ellie眼中已没有希望，却不知如何阻止她。",
+    "Ellie：与Ava住同一层宿舍（‘Siamo dello stesso piano’），Ava在宿舍遇过她几次；Damien不认识她，Esme却喊出她的名字。她穿白色厚大衣、系红蝴蝶结，最终从屋顶坠落身亡。",
+    "Esme的母亲：Esme曾告诉Damien，是母亲把‘将情绪关进盒子、戴上象牙面具’的做法教给她；Esme以前从未真正做到，那夜却做到了。",
+    "Esme的父亲：拥有一家公司（‘l’azienda di mio padre’）；Esme担心自己名誉受损会让投资人撤资，令父亲几天内失去一切、破产。",
+    "Damien与Nathan的父亲：被报纸头版指控腐蚀半壁政坛（‘corrotto mezza politica’），两家因此深陷丑闻；Nathan称这也是拒绝报警的理由。",
+    "Ava的家庭：Ava靠奖学金（‘borsa di studio’）；Esme威胁她说若她开口，Ava将失去奖学金，母亲将失去工作和房子，她们会流落街头。",
+    "Adam／兜帽男子：四人被来自岩洞的神秘男子截住；他戴兜帽、拿矩形包裹，拉下兜帽后Ava惊叫‘Adam？’。Ava还坚持‘无论他是谁，他杀了inserviente（学校保洁员）’。"
+  ],
+  "numbers": [
+    "Capitolo 23 — 第23章（章标题）",
+    "25 dicembre, 22:00 — 12月25日22:00（圣诞夜叙事起点）",
+    "Il giorno di Natale — 圣诞节当天",
+    "un anno fa — 一年前（改变四人人生那夜）",
+    "tutti e quattro — 四人（去年圣诞留校者；坠楼后四人一起冲到檐口；结尾四人同时僵住）",
+    "mezza politica — 半壁政坛（父亲们被指腐蚀的范围）",
+    "quasi la bottiglia di vino — 几乎一整瓶葡萄酒（Esme喝掉）",
+    "quasi ogni giorno — 几乎每天（Damien近期的饮酒习惯）",
+    "quasi un anno — 将近一年（Damien与Esme交往的时间）",
+    "una sola volta — 一生只有一次（灵魂伴侣）",
+    "terzo piano — 三楼（Damien的房间所在楼层）",
+    "due secondi — 两秒钟（Damien和Esme披上大衣的时间）",
+    "un solo passo dal vuoto — 距虚空一步（Ellie的位置）",
+    "qualche volta — 几次（Ava在宿舍遇见Ellie的次数）",
+    "mezzo passo — 半步（Ellie再次向后退）",
+    "una, due, tre volte — 一次、两次、三次（Esme反复擦手）",
+    "un paio di metri — 约两米（兜帽男子停下的距离）",
+    "pochi giorni — 几天（Esme父亲的公司可能破产的时间）",
+    "un solo testimone — 一个证人也没有（Nathan说）",
+    "qualche secondo — 几秒（四人沉默；Nathan也盯着空处几秒）",
+    "senza un solo battito di ciglia — 不眨一下眼（男子直盯着他们）",
+    "cuore che batte a mille — 心跳到一千（极度紧张，成语式表达）"
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "chapter": "ch24",
+  "text": "ch24_capitolo_22_natale_sotto_la_luna.txt",
+  "facts": [
+    {
+      "fact": "12月24日23:00（距圣诞节还有一天），Damien 按房里发现的字条独自来到浓雾弥漫的学校墓地；一个至少三米高、披黑斗篷持镰刀的巨影从白雾中浮现并悬浮移动，他问它是不是“未来的圣诞幽灵”。",
+      "anchor": "Dalla coltre bianca emerge una sagoma gigantesca, alta almeno tre metri, che avanza verso di me. Anzi, sarebbe più esatto dire che fluttua. Indossa un mantello nero con un cappuccio e stringe una falce tra le mani.",
+      "start": 1179,
+      "end": 1393
+    },
+    {
+      "fact": "幽灵把他带到墓地中央并指向两座墓碑：第一座刻着表兄 Nathan Monroe（2009–2028），Damien 惊恐地意识到 Nathan 只剩两年可活。",
+      "anchor": "«2028… no, com’è possibile? Nathan morirà tra soli due anni?».",
+      "start": 3294,
+      "end": 3356
+    },
+    {
+      "fact": "紧挨着的第二座墓碑属于 Damien 自己——Damien Monroe（2009–2027），他只剩一年；他认定这是酗酒招致的下场，哀求幽灵教他改变未来，伸手抓它却只抓到空气。",
+      "anchor": "«È l’alcol, vero? È stata quella roba a ridurmi così? A portarmi via prima ancora di aver vissuto?».",
+      "start": 4799,
+      "end": 4899
+    },
+    {
+      "fact": "幽灵的场景化作医院：Esme 口插呼吸管、双臂接满导线躺在病床上，监护仪上的线拉平，医生宣布「Ora del decesso: una e ventisette」（死亡时间1点27分）；Damien 想摇醒她，双手却穿过她的身体。",
+      "anchor": "«Ora del decesso: una e ventisette», dichiara uno dei dottori.",
+      "start": 6451,
+      "end": 6513
+    },
+    {
+      "fact": "他猛地坐起，发现刚才全是噩梦：自己仍在 George Ariot School 的宿舍床上，床单被汗浸透；只穿一条内裤的他立刻出屋去找 Esme。",
+      "anchor": "Sono nella mia stanza alla George Ariot School. Le coperte sono attorcigliate alle mie gambe, fradicie di sudore.",
+      "start": 7849,
+      "end": 7962
+    },
+    {
+      "fact": "视角转到 Esme：她违背对 Damien 的承诺没有锁在房里（前半夜她与 Aiden 在公共客厅喝热巧克力，Aiden 说 Damien 已睡下），刚过午夜裹着羽绒被上了学校屋顶；只穿内裤、满身是汗的 Damien 冲上来紧紧抱住她，说以为她死了、自己做了一个可怕的噩梦。",
+      "anchor": "«Pensavo fossi… cazzo, Esme, pensavo fossi morta».",
+      "start": 11390,
+      "end": 11440
+    },
+    {
+      "fact": "Damien 坦白：去年圣诞父亲威胁若他不离开 Esme 就毁了她，他才狠心说伤人的话逼她恨自己；他还承认父亲以前也打过他。Esme 说自己的心早已原谅他。",
+      "anchor": "«Non ti avrei mai lasciata se non avesse calato la sua carta vincente. Mi ha detto che se non mi fossi allontanato da te, ti avrebbe rovinata. E io… io non potevo permetterlo».",
+      "start": 19375,
+      "end": 19551
+    },
+    {
+      "fact": "Esme 终于承认刚才想说“爱”；两人在羽绒被下整夜相拥，事后 Damien 轻哼自己正在写的新歌，唱一个曾想让自己不同的月亮，以及一个偏爱她、跟随她的暗夜天空。",
+      "anchor": "Nel silenzio surreale che segue, Damien inizia a canticchiare una nuova canzone che sta scrivendo. La sua voce bassa e calda canta di una luna che voleva essere diversa, una luna che avrebbe solo voluto confondersi e brillare come tutte le altre stelle. E parla di un cielo oscuro che invece la amava più di ogni altra cosa al mondo, tanto da restarle accanto e seguirla ovunque andasse.",
+      "start": 25356,
+      "end": 25743
+    }
+  ],
+  "relationships": [
+    "Damien 与 Nathan：Nathan 是 Damien 的 cugino（表兄弟），两人同姓 Monroe；Damien 说他不只是表兄，而是自己灵魂的延伸、最好的朋友、每次世界崩塌时唯一不问缘由支撑他的人。",
+    "Damien 与 Esme：两人是相爱的恋人；Damien 去年圣诞为保护她而离开，整整一年（dodici mesi）没有见她，今夜在屋顶重逢，Esme 承认自己刚才想说“爱”，两人约定再也不分开。",
+    "Damien 的父亲：去年圣诞以“若你不离开 Esme 就毁了她”威胁 Damien，逼他离开；Damien 承认父亲以前也打过他，并说父亲有钱、有势、有人脉，能不动手就碾碎她；Esme 说“我不怕你父亲”。",
+    "Esme 与 Aiden：前半夜两人在公共客厅喝热巧克力、往杯里化棉花糖；Aiden 告诉她 Damien 已经上床睡了，她因此以为他早睡。",
+    "“lo Spettro del Natale futuro”（未来的圣诞幽灵）：Damien 噩梦中学校墓地里的巨影，至少三米高、披黑斗篷戴兜帽、手持镰刀、悬浮半空不呼吸，只用手势给人指路；Damien 用《圣诞颂歌》里“未来圣诞幽灵”的名字向它发问。",
+    "那个痴迷《圣诞颂歌》的疯子：仍未抓到，可能是他们的任何同学；Esme 因此违背要她锁门的承诺上屋顶，Damien 说若他敢靠近 Esme，就让他亲身经历“今晚的噩梦”。",
+    "Esme 与 l’inserviente（仆役/清洁工）：她几小时前亲眼见过这名 inserviente 毫无生命的躯体，这让她更不愿独自锁在房里，宁愿上屋顶吹冷风。",
+    "Esme 与“月亮”：Damien 说第一次见她时看到两个月亮（天上一个、地上红眼睛一个），说她是他的月亮、不必成为群星之一；结尾他正写的新歌，唱一个月亮想变得不同，而暗夜天空最爱她、永远跟着她。",
+    "Damien、Esme、Nathan、Ava：Damien 问“Esme、Nathan 和 Ava 在哪”，并说他们“四人都想成为更好的人”；Damien 是 George Ariot School 的住校生，住在这所学校的宿舍里。",
+    "Esme 与梦中的医生护士：Damien 的噩梦里，医生和护士围着 Esme 抢救、匆忙走动，没人看见或回答 Damien；一位医生宣布 Esme 的死亡时间为“1点27分”。"
+  ],
+  "numbers": [
+    "Capitolo 22 — 第22章；标题 Natale sotto la luna",
+    "24 dicembre, 23:00 — 12月24日23:00，Damien 视角的开场时刻",
+    "Un giorno al Natale — 距圣诞节还有一天",
+    "almeno tre metri（alta tre metri）— 幽灵至少三米高",
+    "tutti e quattro — 四个人（Damien、Esme、Nathan、Ava）都想过得更好",
+    "Due tombe — 两座墓碑",
+    "2009-2028 — Nathan Monroe 墓碑上的生卒年",
+    "2028 — Nathan 的卒年",
+    "tra soli due anni — Nathan 只剩两年",
+    "2009-2027 — Damien Monroe 墓碑上的生卒年",
+    "2027 — Damien 的卒年",
+    "Tra un anno — Damien 只剩一年",
+    "decine di cavi — 数十根导线接在 Esme 手臂上",
+    "Ora del decesso: una e ventisette — 医生宣布的死亡时间 1点27分",
+    "un paio di boxer — 一条内裤（Damien 醒来后、屋顶上）",
+    "la prima parte della serata — 傍晚前半段（与 Aiden 在公共客厅喝热巧克力）",
+    "mezzanotte — 刚过午夜，Esme 在屋顶",
+    "domani … l’ultima prova — 明天是最后一场考验",
+    "appena poche ore fa — 几小时前，Esme 亲眼见到 inserviente 的尸体",
+    "un anno intero — 整整一年没有 Damien",
+    "dodici mesi — 十二个月（同上）",
+    "l’anno scorso — 去年（Damien 说过的关于父亲的事）",
+    "Natale scorso — 去年圣诞（父亲威胁他的时候）",
+    "quattro frasi crudeli — 四句残忍的话",
+    "a un millimetro — 一毫米的距离（嘴唇）",
+    "un’intera famiglia — 羽绒被大到够一家人用",
+    "per tutta la notte — 整夜相守"
+  ]
+}

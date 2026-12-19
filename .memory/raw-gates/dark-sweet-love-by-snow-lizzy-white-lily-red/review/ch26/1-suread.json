@@ -1,0 +1,92 @@
+{
+  "chapter": "ch26",
+  "text": "ch26_capitolo_24_lo_spettro_del_natale_futuro.txt",
+  "facts": [
+    {
+      "fact": "12月25日23:00，Adam掀开兜帽暴露身份，举枪对着Ava、Nathan、Esme和Damien四人；Nathan握着Ava的手站在她身旁。",
+      "anchor": "Nathan, al mio fianco, continua a stringermi la mano. Tutti e quattro abbiamo lo sguardo incollato su Adam che se ne sta in piedi, la sua identità ormai svelata, e con una pistola puntata verso di noi.",
+      "start": 1194,
+      "end": 1395
+    },
+    {
+      "fact": "Adam自称‘未来圣诞幽灵’，逼四人从纸箱读取‘未来的报纸’：Esme被写成与同学合谋纵火烧毁大半所George Ariot School、将进精神病院（‘红眼’致疯）；Nathan将成总理却被前妻、前侦探Ava Clark指证受贿；Damien将继承苏格兰最大财富却死于酒精加抗抑郁药；Ava被写成在Monroe Hill自杀。",
+      "anchor": "Esme analizza il giornale che ha appena tirato fuori dalla scatola e comincia a leggere: «Ragazza ricoverata d’urgenza in un ospedale psichiatrico dopo aver quasi appiccato un incendio nella prestigiosa George Ariot School. Un incendio doloso che lei avrebbe acceso di comune accordo con un altro studente e che ha demolito gran parte del famigerato istituto. Non si hanno ancora notizie certe della ragazza ma stando alle fonti vicine la causa della sua follia sarebbero i suoi inquietanti occhi rossi…».",
+      "start": 9151,
+      "end": 9656
+    },
+    {
+      "fact": "Adam承认他和Ellie已经秘密交往两年（‘primo piano’的恋爱被严令禁止）；Ellie学戏剧、梦想成为演员，他斥责四人夺走了她的梦想。",
+      "anchor": "«Io ed Ellie stavamo insieme, da due anni, in segreto. Le relazioni, soprattutto tra noi del primo piano, sono severamente proibite. Lei voleva diventare un’attrice, studiava teatro… aveva un sogno che voi le avete strappato via».",
+      "start": 18761,
+      "end": 18991
+    },
+    {
+      "fact": "Adam说Ellie在平安夜发来‘Mi dispiace tanto. Ricordati che ti amo, Adam’的短信，他立刻搭第一班渡轮回岛，赶到学校时正看见她从屋顶坠落、已经断气。",
+      "anchor": "«Diceva: “Mi dispiace tanto. Ricordati che ti amo, Adam”. Ho capito subito cosa volesse dire e ho preso il primo traghetto, tornando sull’isola.",
+      "start": 21340,
+      "end": 21484
+    },
+    {
+      "fact": "Adam逼问‘Dov’è il corpo di Ellie?’，Esme崩溃喊出‘In mare! È in mare’；Adam说那晚他亲眼看见四人把Ellie的尸体抛进海里——即使不是他们推下的，他们也已经是凶手。",
+      "anchor": "«Magari non l’avete spinta voi dal tetto», dice con voce ovattata. «Ma siete stati voi a gettare il corpo di Ellie in mare. Siete stati voi, vi ho visti quella notte», sentenzia Adam.",
+      "start": 27782,
+      "end": 27965
+    },
+    {
+      "fact": "Adam承认他花一年布局：受Gavin借的《Un canto di Natale》启发，付钱让Scott监视四人，威胁Ray送字条、散线索，威胁三楼的Sophia；Gavin发现计划想阻止他，被Adam杀害；他还在St. George礼拜堂假装中枪，并剪断网络线，暴风雪则是意外好运。",
+      "anchor": "Ho pagato Scott per spiarvi, qualora aveste deciso di fare qualche cazzata. Ho dovuto minacciare la povera Ray affinché vi consegnasse il biglietto e spargesse qualche indizio per farvi capire che facevo sul serio. Ma non potevo di certo rischiare che voi mi vedeste o il piano sarebbe saltato».",
+      "start": 32620,
+      "end": 32915
+    },
+    {
+      "fact": "Adam要四人去警察局坦白、让Ellie的灵魂自由；四人应允后他不信，给手枪上膛对准Esme，Damien挡在身前说‘Uccidi me’。Ava用‘Giochiamo a palle di neve?’向Nathan示意，接着把雪球正中Adam的脸；枪响，Damien护住Esme倒地而两人无恙，Nathan夺下Adam的枪。",
+      "anchor": "Mi sbilancio e poi sferro la palla di neve sulla faccia di Adam. Non so come ma riesco a prenderlo in pieno viso e lo vedo barcollare per un secondo all’indietro.",
+      "start": 38807,
+      "end": 38969
+    },
+    {
+      "fact": "Adam说完‘Già, è proprio finita’后一步步后退，仰面从悬崖坠下，尸体躺在礁石上；四人呆立约十分钟，随后Damien先说‘Tutto questo non è mai successo’，Esme、Nathan、Ava逐一重复，决定再次掩盖一切。Ava事后自认本可救他，但和Nathan选择了保护Damien；她最后暗想‘I cattivi hanno vinto…’，并觉得这也许只是下一次重复的开始。",
+      "anchor": "«Tutto questo non è mai successo», dice Damien con un tono deciso.",
+      "start": 41319,
+      "end": 41385
+    }
+  ],
+  "relationships": [
+    "Adam Forbes：Ava曾视他为忠诚朋友、‘我救过的人’，也是会一起拿Jamie的荒唐举动说笑、听她倾诉的同学；Adam说Ava是他这一年来最信任的人，后来却骂她‘ipocrita’、与其他人一样甚至更糟；他实为Ellie的秘密男友，自称‘未来圣诞幽灵’，称四人为‘un perfetto quartetto di assassini’。",
+    "Adam与Ellie：Ellie是Adam的‘fidanzata’（女友），两人已秘密交往两年，她学戏剧、梦想当演员；平安夜她给Adam的遗言是‘Mi dispiace tanto. Ricordati che ti amo, Adam’，随后坠楼。",
+    "Esme Campbell与Ellie：Adam当众称她们曾是‘migliori amiche’（最好的朋友），并说Esme在Ellie家破产后嫌她不再配得上自己而离开；Esme反驳说两人只是‘ci siamo semplicemente allontanate’（渐渐疏远）。",
+    "Nathan Monroe与Damien Monroe是表/堂兄弟（cugino），同属Monroe家族；Adam说Monroe家有钱到能买通校长Osborn和警察，并称Damien为‘Monroe’。",
+    "Ava与Nathan：Nathan一直牵着Ava的手，并多次用身体挡住她；在Adam编造的报纸里，Ava Clark是Nathan的前妻兼前侦探并揭发他受贿；Adam对Nathan说‘Ava è e sarà sempre la tua rovina’。",
+    "Damien与Esme：Damien叫Esme‘Luna’、捧着她的脸安慰她，并在枪口前挡在她身前说‘Uccidi me’；Ava只好把Esme称作Damien的‘fidanzata, forse’（也许算女友/未婚妻），说自己也不确定如何定义两人关系。",
+    "校长Osborn：George Ariot School的校长；Ellie向他投诉霸凌，他却称是‘scherzo’（玩笑）、让Ellie别在意并闭嘴；Adam说这是因为Monroe家族权势太大。",
+    "Scott、Ray、Sophia：Adam计划里的棋子——他付钱让Scott监视四人，威胁Ray送字条并散布线索，也威胁了在三楼的Sophia，因为怕被看见而毁掉计划。",
+    "Gavin：把《Un canto di Natale》借给Adam，启发了圣诞复仇计划；他发现计划后想阻止Adam，被Adam称为‘terribile incidente’地灭口；Ava猜Gavin本是要向她示警并坦白一切，也自责没听他说。",
+    "Ellie的父母仍相信她可能回家；Adam以‘piani bassi’（底层）自居，骂四人这些‘piani alti’（上层）的富人为所欲为，Ava则把George Ariot School看作强者/富者当道的病态系统。"
+  ],
+  "numbers": [
+    "Capitolo 24 — 第24章（正文两处标题）；Lo Spettro del Natale futuro — ‘未来圣诞幽灵’（章题）",
+    "25 dicembre, 23:00 — 12月25日23:00（开篇时刻）",
+    "Il giorno di Natale — 圣诞节当天",
+    "da una settimana a questa parte — 近一周以来（跟踪已持续一周）",
+    "tutti e quattro / noi quattro — 四人（Ava、Nathan、Esme、Damien）",
+    "due anni — 两年（Adam与Ellie秘密交往）",
+    "primo piano — 一层（‘我们一层的人’；恋爱被严令禁止）",
+    "un anno / un anno intero — 一年（策划复仇；隐瞒/撒谎一年）",
+    "Vigilia di Natale — 平安夜",
+    "primo traghetto — 第一班渡轮",
+    "prima stazione di polizia — 第一家警察局",
+    "Sei la prima a cui sparerò — ‘你是我第一个要射杀的人’（Ava）",
+    "il primo biglietto — 第一张字条",
+    "Il primo a muoversi … è Damien — 最先动身的是Damien",
+    "prima della fine dell’anno scolastico — 学年结束前",
+    "terzo piano — 三楼",
+    "secondo piano — 二楼",
+    "da due a sette anni — 2至7年（藏尸罪刑期）",
+    "dieci minuti — 约十分钟（四人呆立）",
+    "piani bassi / piani alti — 底层/上层（阶级）",
+    "Sono stata io la prima a ribellarmi — 最先反对隐瞒的人（Ava）",
+    "tutti e tre — 三人（三人围到箱子边；结尾Esme、Nathan、Damien三人盯着Ava）",
+    "un’ultima volta — 最后一次（Adam最后一次追问尸体下落；Ava最后望Adam的尸体）",
+    "primo ministro — 总理（报纸预言Nathan将当总理）"
+  ]
+}

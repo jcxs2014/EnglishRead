@@ -1,0 +1,91 @@
+{
+  "chapter": "ch27",
+  "text": "ch27_epilogo_1.txt",
+  "facts": [
+    {
+      "fact": "开篇写“一年后”（Un anno dopo…）：Esme与Damien的恋情已人尽皆知，她母亲因女儿与Monroe贵族相爱而成了世上最快乐的人，Damien的父亲却并不欣然接受。",
+      "anchor": "Questa notizia però non potrebbe aver generato due reazioni più opposte. Da un lato c’è mia madre, che sembra essere diventata la persona più felice della terra: per lei l’idea che io stia con un nobile, e non un nobile qualunque, ma un Monroe, rappresenta un’occasione d’oro per portare prestigio e rispetto al nome della nostra famiglia. Dall’altro lato c’è il padre di Damien, che al contrario non ha accolto la novità con lo stesso entusiasmo.",
+      "start": 417,
+      "end": 864
+    },
+    {
+      "fact": "Esme把白化病视为定义自己的特征，而非该遮掩的缺陷或诅咒：它让她与周围一切不同，就像星海中自豪的月亮。",
+      "anchor": "L’albinismo è ciò che mi definisce e non la mia condanna o un difetto da mascherare. Mi rende diversa da tutto ciò che mi circonda. Proprio come la luna, che risalta fiera in mezzo a un mare di stelle.",
+      "start": 1521,
+      "end": 1722
+    },
+    {
+      "fact": "谈圣诞安排时，Esme拒绝与自家一起过，Damien耸肩说那他们就留在这里，他肯定不会回家。",
+      "anchor": "Lui scrolla le spalle. «Allora resteremo qui. Di certo io a casa non ci torno».",
+      "start": 2354,
+      "end": 2433
+    },
+    {
+      "fact": "Damien向Esme保证去年圣诞发生的事不会再重演，今后也没人敢再伤害她；他说Sophia与Logan已经离开、转了学，不再属于他们的生活。",
+      "anchor": "«Non succederà più niente di ciò che è accaduto lo scorso Natale, te lo prometto. Nessuno ha osato più farti del male e ti posso garantire che anche in futuro sarà così. Sophia e Logan se ne sono andati, hanno cambiato scuola e non fanno più parte della nostra vita.",
+      "start": 3271,
+      "end": 3537
+    },
+    {
+      "fact": "Esme向Damien坦白：世人以为Adam只是凭空消失，其实他自杀身亡；Ellie究竟遭遇了什么至今无人知道，而所有这些谎言正在吞噬她。",
+      "anchor": "Per il resto del mondo Adam è semplicemente scomparso nel nulla, ma la verità è che si è tolto la vita. E nessuno ha ancora la minima idea di cosa sia successo davvero a Ellie. Non lo so, Damien… tutte queste bugie mi stanno divorando.",
+      "start": 3878,
+      "end": 4113
+    },
+    {
+      "fact": "Damien提议两人去山里找一座没人认识他们的小木屋过圣诞：没有秘密，没有过去的鬼魂，只有他俩、燃着的壁炉和Lunetta。",
+      "anchor": "Troviamo uno chalet in montagna, un posto dove non ci conosce nessuno. Niente segreti, niente fantasmi del passato. Solo noi due, il camino acceso e Lunetta.",
+      "start": 5599,
+      "end": 5756
+    },
+    {
+      "fact": "有人敲门后Damien去开门，走廊却空无一人；他正要关门时停住，弯腰捡起一张折叠的纸，随后关上门，心思已飘远。",
+      "anchor": "Damien fa per richiudere, ma si blocca a metà movimento. Lo vedo chinarsi e raccogliere un foglio di carta piegato, per poi richiudere la porta ma con la mente già altrove.",
+      "start": 9297,
+      "end": 9469
+    },
+    {
+      "fact": "Esme强吞下恶心，大声读出纸上用印刷体写的句子：“我知道去年圣诞节发生了什么。我还在这里，凶手们。”",
+      "anchor": "Deglutisco a fatica per ricacciare indietro quelle sensazioni, e leggo ad alta voce le poche parole scritte in stampatello: «So cos’è successo il Natale scorso. Io sono ancora qui, assassini».",
+      "start": 10002,
+      "end": 10194
+    }
+  ],
+  "relationships": [
+    "Esme与Damien是公开的恋人（“Ormai tutti sanno che io e Damien stiamo insieme”）；她称他为“il mio Damien”和“il mio cielo oscuro”（我的黑暗天空），他叫她“tesoro”与“Luna”，还称她为自己的“fidanzata”（女朋友/未婚妻）。",
+    "Esme的母亲因女儿与Monroe贵族Damien交往而大喜，认为这能给自家姓氏带来声望与尊重；她恢复旧习、加强施压，要求女儿时刻完美，但Esme说她已失去支配自己的那种权力，再也办不到了。",
+    "Damien的父亲对儿子与Esme的恋情毫不买账；Damien因此与父亲彻底断绝关系，并称早就该这么做，Esme则站在他一边，支持他的每个决定。",
+    "Damien的母亲仍不断给他打电话，至少每天五次，他都不接；他还说即使受酷刑也不会再与父亲住在同一屋檐下。",
+    "Sophia与Logan已经离开并转学，不再属于Esme与Damien的生活；Damien说如今“ci siamo solo noi”（只剩我们），两人在一起很幸福。",
+    "Adam与Ellie是去年圣诞事件的两名核心当事人：Esme说对外Adam只是神秘失踪，实际上他自杀身亡；Ellie究竟遭遇了什么至今无人知道。",
+    "Esme说“tutti e quattro”（我们四个人）都曾承诺把一切抛在脑后、重新开始；Damien对她说永远不要把这种事独自藏在心里（“Non con me”）。",
+    "Luna（也被叫作Lunetta）是他们的猫，如今已长成漂亮的大母猫，几乎整日在树林里游荡、深夜才回家；Damien在Esme二楼的房间里陪它玩，尽管George Ariot禁止动物入内，他们并不在意。",
+    "Aiden是Esme与Damien的朋友，发消息约两人玩捉迷藏，并向Esme透露自己家中情况不太好；Esme觉得或许可以带他同去过圣诞，Damien却坚决拒绝，称这趟只属于他与Esme的“fuga romantica”（浪漫出逃）。",
+    "George Ariot是两人所属的学校（“questa scuola”）：Esme觉得被关在那里仍像被困住，Damien说那里在圣诞时节满是“fantasmi”（鬼魂），因而提议离开；学校禁止动物入内。"
+  ],
+  "numbers": [
+    "Epilogo 1 — 尾声1（章节标题，开篇重复两次）",
+    "Un anno dopo… — 一年后（开篇时间跳跃）",
+    "due reazioni più opposte — 两种最相反的反应",
+    "al secondo piano — 在二楼（Esme的房间）",
+    "almeno cinque volte al giorno — 每天至少五次（Damien母亲的来电）",
+    "lo scorso Natale / il Natale scorso — 去年圣诞节；相关原词还有 Natale dello scorso anno、lo scorso anno（去年圣诞/去年）",
+    "Tutti e quattro l’abbiamo promesso — “我们四个人都承诺过”",
+    "Solo noi due — 只有我们俩（出现两次：Io e te. Solo noi due.／Solo noi due, il camino acceso e Lunetta.）",
+    "zero drammi — 零戏剧/不要任何麻烦（Damien形容两人的浪漫出逃）",
+    "ogni due minuti — 每两分钟（夸张说法：总有人来打断）",
+    "pochi millimetri — 几毫米（接吻后分开的距离）",
+    "ripiegata in due — 折成两折（折叠的纸条）",
+    "tutti e tre — 三个（狄更斯题辞里过去、现在、未来三位精灵）",
+    "a metà movimento — 动作做到一半（Damien停住的动作）",
+    "quasi tutto il giorno — 几乎一整天（Luna在树林游荡的时长）",
+    "a notte fonda — 深夜（Luna回家的时刻）",
+    "nei primi mesi — 最初几个月（Esme说那时还感觉不到重担）",
+    "a qualsiasi ora del giorno e della notte — 无论白天还是黑夜的任何时刻（Damien想随时吻Esme）",
+    "in questo periodo dell’anno — 一年中的这个时候（圣诞时节鬼魂更盛）",
+    "ora che il Natale si avvicina — 随着圣诞临近（Esme的旧创开始浮现）",
+    "molto tempo prima — 很久以前（Damien本早该与父亲断交）",
+    "in futuro — 将来（Damien保证以后也不会再有人伤害Esme）",
+    "in ogni momento — 每时每刻（母亲要求Esme时刻完美）"
+  ]
+}

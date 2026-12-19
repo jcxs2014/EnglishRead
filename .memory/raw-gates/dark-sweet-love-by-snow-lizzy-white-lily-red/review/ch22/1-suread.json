@@ -1,0 +1,83 @@
+{
+  "chapter": "ch22",
+  "text": "ch22_capitolo_20_dicevano_il_natale_pi_tranqu.txt",
+  "facts": [
+    {
+      "fact": "12月24日20:00的Damien小节开头，Esme跟着Damien下楼，仍难以置信Nathan和Ava也经历着这一切，追问谁会这么恨他们四人；Damien认为只要幕后有人复仇，必与去年圣诞的Ellie有关。",
+      "anchor": "«Non posso credere che anche Nathan e Ava stessero vivendo tutto questo», Esme mi segue giù per le scale sempre più sconcertata. «Com’è possibile? Chi può avercela così tanto con noi quattro?».",
+      "start": 695,
+      "end": 888
+    },
+    {
+      "fact": "两人先去一楼Ava的房间却没找到人；路过厨房时，Damien被紧绷的神经和麻痹思绪的渴望驱使，冲进去翻找酒精却什么也没找到，事后对Esme谎称只是在看有没有留下的水瓶。",
+      "anchor": "Quando passiamo davanti alle cucine, scatto d’istinto all’interno e mi dirigo verso le credenze e le mensole a muro, rovistando nella speranza di trovare una bottiglia d’alcol. Ho i nervi a fior di pelle e un disperato bisogno di qualcosa che mi intorpidisca i pensieri. Purtroppo non trovo nulla che possa lenire i miei dolori.",
+      "start": 2833,
+      "end": 3161
+    },
+    {
+      "fact": "随后一声重物碎裂的巨响惊动了他们；两人冲到一楼走廊尽头，深色门上贴着皱纸牌“Gavin Murray – Non entrare”，那是清洁工的房间，Damien连门都没敲就推开。",
+      "anchor": "Ci inchiodiamo davanti a una porta scura in fondo al corridoio del primo piano. In alto, affisso sul legno, c’è un cartellino stropicciato che recita a chiare lettere: Gavin Murray – Non entrare.",
+      "start": 3622,
+      "end": 3817
+    },
+    {
+      "fact": "他们发现Nathan和Ava正在一片狼藉的清洁工房间里翻找；Nathan举起那本《Un canto di Natale》，说书属于清洁工，红笔划出的句子和单词与四人收到的威胁纸条相似；Ava断言只能是他，Nathan百分之百确定书是他的，并说上次见Gavin时他正走向一楼食堂。",
+      "anchor": "«Appartiene all’inserviente», sfoglia rapidamente le pagine ingiallite prima di bloccarne una con il pollice. «Guardate qui. Le frasi e le singole parole sottolineate in rosso… sono simili a quelle trascritte sui bigliettini minatori che abbiamo ricevuto tutti e quattro».",
+      "start": 5718,
+      "end": 5990
+    },
+    {
+      "fact": "四人刚走到主走廊尽头，一个可怕的声音震动墙壁，有东西从高处坠落并重重砸在地上；他们冲出楼门，在暴风雪中看到雪地里一块起初被误认作垃圾袋的深色人影、一条腿、一只手臂和一件工作夹克。",
+      "anchor": "Distinguo soltanto una macchia scura immersa nel manto bianco che all’inizio scambio per un sacco dell’immondizia. Soltanto aguzzando la vista riesco a delineare l’inconfondibile sagoma di una gamba, di un braccio e di una giacca da lavoro.",
+      "start": 8239,
+      "end": 8479
+    },
+    {
+      "fact": "Damien跑下入口台阶跪在尸体旁，一秒钟就认出被坠落冲击毁容、四肢扭曲的死者是Gavin Murray；Nathan抓住他的手腕阻止他翻动尸体，Damien把两根手指按在颈动脉上却找不到脉搏，Ava替他说出“他死了”。",
+      "anchor": "Con la neve che mi entra nelle scarpe, scendo di corsa tutti i gradini d’ingresso. Quando arrivo accanto al corpo mi inginocchio e mi basta un solo secondo per riconoscerlo, nonostante il volto devastato e gli arti scomposti per l’impatto della caduta.",
+      "start": 8880,
+      "end": 9132
+    },
+    {
+      "fact": "Ava看到清洁工口袋里露出东西；Esme从Gavin的工作夹克外袋抽出一张折起且被落雪打湿的纸条并朗读——上面说他们隐瞒的事终会被发现，被揭穿只是最容易的部分，并指定“Ore 23:00, 25 dicembre”、地点是“海声被你们所作之罪摇篮之处”。",
+      "anchor": "Essere scoperti sarà la parte più facile rispetto a ciò che vi accadrà prima che il mondo sappia cosa avete fatto. Ore 23:00, 25 dicembre. Dove il suono del mare è cullato dal peccato di ciò che avete fatto».",
+      "start": 13121,
+      "end": 13329
+    },
+    {
+      "fact": "听完纸条，Nathan倒退说Gavin不是自己跳的、是被人推下去的；Damien认为凶手就是一直迫害他们的人，Gavin因发现了不该知道的秘密被灭口；其他一楼学生被喊声和骚动引来，Damien逐一扫视他们的脸，最终认定凶手就在这所学校、必是滞留的同学之一。",
+      "anchor": "«Potrebbe essere stato chiunque», mormoro a bassa voce più a me stesso che agli altri, mentre una verità si fa strada nella mia testa. L’assassino è in questa scuola. E deve per forza essere uno dei nostri compagni rimasti bloccati.",
+      "start": 14752,
+      "end": 14984
+    }
+  ],
+  "relationships": [
+    "Esme与Damien：两人曾在一起（“Quando io ed Esme stavamo insieme”），当时Ava和Nathan是唯一知道他们关系的人；本章Esme跟着Damien下楼，后来她晕倒时被他一把扶住。",
+    "Ava与Nathan：两人是唯一知道Damien与Esme恋情的人，并与Damien、Esme同属被威胁的“我们四人”；本章他们一起在Gavin Murray的房间里翻找。",
+    "Ava与Esme：以前相处融洽（“Un tempo andavano d’accordo”），但去年圣诞之后关系破裂、不再同对方说话；这次碰面只冷冷互道“Ciao, Esme”和“Ciao, Ava”，Esme还提到Ava与Ellie曾在同一间宿舍。",
+    "Esme与Ellie：Esme在Ellie来George Ariot School之前就认识她，说她总是一个人、似乎没交朋友；提到Ellie让Esme不安并唤起她的罪恶感。",
+    "Damien与Ellie：Damien推断幕后之人知道去年圣诞Ellie发生了什么以及他们四人在这段故事中的角色，若有人要报复，必是与Ellie有关的人。",
+    "Gavin Murray：学校的清洁工（inserviente），房间在走廊尽头、门牌写着“Gavin Murray – Non entrare”；他被Ava指为威胁事件的幕后黑手，随后被发现死在雪地里，被推断是遭灭口。",
+    "《Un canto di Natale》：Charles Dickens的作品，开篇引用了其中“Ignoranza”与“Bisogno”的段落；Nathan给Damien看过这本书，Gavin房间里那本泛黄副本属于清洁工，红笔划出的句子与单词同四人收到的纸条相似，试炼邀请函上的引语也全都出自该书。",
+    "Damien与Nathan：同伴/朋友；Nathan给Damien看过那本书，在雪地里抓住Damien的手腕说“Non toccarlo, Damien, dobbiamo chiamare qualcuno”，两人一起查看尸体，Nathan还推测Gavin可能是被人推下。",
+    "幕后迫害者与其他一楼学生：Damien认为迫害者是为去年圣诞Ellie之死寻求报复的人，纸条出现后他推断同一人将Gavin灭口；其他一楼学生被声音和骚动吸引到门外围观，Damien扫视每一张脸，认定凶手只可能是滞留的同学之一。",
+    "George Ariot School：四人所在的学校，校内有清洁工Gavin Murray、一楼食堂与门厅；最后“altri studenti del primo piano”（一楼的其他学生）涌到门口看到尸体与血迹。"
+  ],
+  "numbers": [
+    "Capitolo 20 — 第20章章节号",
+    "24 dicembre, 20:00 — 12月24日20:00，Damien小节的开始时间",
+    "Un giorno al Natale — 距圣诞节还有一天",
+    "tutti e due — 狄更斯引文中的两个孩子：女孩Ignoranza与男孩Bisogno",
+    "noi quattro — 我们四人（Esme、Nathan、Ava、Damien）",
+    "la seconda prova — 第二次试炼（此前发生的事）",
+    "secondo piano — 二楼（Damien在楼梯平台停住）",
+    "primo piano — 一楼（Ava房间、Gavin房间、食堂、一楼的其他学生）",
+    "una frazione di secondo — 一瞬（听到巨响后冲过去）",
+    "cento per cento — 100%（Nathan对书属于Gavin的确信）",
+    "un solo secondo — 一秒钟（Damien认出Gavin）",
+    "due dita — 两根手指（按在Gavin的颈动脉上）",
+    "l’ultimo anno — 过去一年（Esme所承受的）",
+    "Ore 23:00, 25 dicembre — 纸条指定的12月25日23:00",
+    "l’anno scorso — 去年（Ava说“又死了一个人，和去年一样”）"
+  ]
+}

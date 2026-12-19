@@ -19,7 +19,7 @@ modified: "2026-12-19"
 
 **中文理解**：Esme 跟着我下楼，越来越不安：“我不敢相信连 Nathan 和 Ava 也在经历这一切。这怎么可能？谁能对我们四个人恨到这种地步？”
 **关键词**：Non posso credere / stessero vivendo / sconcertata / Com’è possibile / avercela
-**为什么这样写**：她的惊讶先落在“anche”上，说明这条消息她刚刚得知；接着两个问句把矛头从“发生了一串怪事”抬到“有人针对我们四个人”。叙述只用“sempre più sconcertata”写她的神色，情绪的加重却靠一再追问完成。
+**为什么这样写**：她的惊讶先落在“anche”上，说明这条消息她刚刚得知；接着两个问句把矛头从“发生了一串怪事”抬到“有人针对我们四个人”。叙述只用“sempre più sconcertata”写她的神色，情绪的加重却靠一再追问完成。开头的时间也不含糊：`24 dicembre, 20:00`，离午夜还有四个小时。
 **读者视角提示**：注意她把“我们四个人”当成一个整体来问。从这里起，本案的追猎对象不再是某一个人，而是那一夜在场的四名共犯。
 
 > **原句 2:** "«Chiunque ci sia dietro sa esattamente cos’è successo a Ellie lo scorso Natale e sa che ruolo abbiamo avuto noi in tutta questa storia. Se chi ci perseguita vuole vendicarsi, dev’essere per forza qualcuno legato a lei»."
@@ -34,42 +34,42 @@ modified: "2026-12-19"
 **中文理解**：路过厨房时，我本能地冲了进去，翻起碗柜和墙上的架子，盼着能翻出一瓶酒。我的神经紧绷到了极点，急切地需要什么东西来麻痹思绪。可惜我什么也没找到，没有任何东西能减轻我的痛苦。
 **关键词**：bottiglia d’alcol / nervi a fior di pelle / intorpidisca / lenire i miei dolori
 **为什么这样写**：凶案悬在头顶的夜晚，Damien 的身体先行动：不是去查线索，而是“scatto d’istinto”找酒。“intorpidisca”“lenire”把酒写成一剂止痛药，紧接的“Purtroppo”又承认他空手而归。这几句没有写他醉，却把他的依赖摆得清清楚楚。
-**读者视角提示**：接着 Esme 问他做什么，他答“Controllavo se avessero lasciato qualche bottiglietta d’acqua”。回想这句谎，就知道找酒这件事他平常也在瞒。
+**读者视角提示**：在这之前两人先去了楼下一楼 Ava 的房间，Damien 只丢下一句 `«Qui non c’è»` 就关上门，把她的去向继续留白。接着 Esme 问他做什么，他答“Controllavo se avessero lasciato qualche bottiglietta d’acqua”。回想这句谎，就知道找酒这件事他平常也在瞒。
 
 > **原句 4:** "«Appartiene all’inserviente», sfoglia rapidamente le pagine ingiallite prima di bloccarne una con il pollice. «Guardate qui. Le frasi e le singole parole sottolineate in rosso… sono simili a quelle trascritte sui bigliettini minatori che abbiamo ricevuto tutti e quattro»."
 
 **中文理解**：“这是那个杂役的，”他飞快翻着发黄的书页，拇指按住其中一页。“看这里。用红笔画线的句子和单词……和抄在我们四个人收到的那些恐吓纸条上的很像。”
 **关键词**：Appartiene all’inserviente / pagine ingiallite / sottolineate in rosso / bigliettini minatori
 **为什么这样写**：Nathan 的动作先于结论：翻页、拇指卡住、把书递过来。红笔划线是可见的实物，而“simili a quelle trascritte”只敢说“像”，没敢说“就是”。他还留着一步没说死的距离，Ava 的“Deve esserci lui dietro”却已经跳到了答案。
-**读者视角提示**：“Appartiene all’inserviente”只能证明这本书是谁的，不能证明划线是谁写的、纸条又是谁抄的。把 Nathan 的“simili”与 Ava 的“Deve esserci lui dietro”分开记，是判断四人这一步推理是否走得太快的依据。
+**读者视角提示**：“Appartiene all’inserviente”只能证明这本书是谁的，不能证明划线是谁写的、纸条又是谁抄的。把 Nathan 的“simili”与 Ava 的“Deve esserci lui dietro”分开记，是判断四人这一步推理是否走得太快的依据。Damien 追问他是否有 `cento per cento` 的把握，Nathan 回「Sì, sicuro」，又说最后撞见 Gavin 时他正朝 `mensa del primo piano` 走；一行人这才决定立刻去找他。
 
 > **原句 5:** "Un suono orribile rimbomba nell’aria, facendo tremare persino le pareti. Qualcosa precipita dall’alto e si schianta a terra con un tonfo brutale. Mi volto verso gli altri e mi basta un’occhiata ai loro volti sbiancati per capire che non è stata una mia allucinazione."
 
 **中文理解**：一声可怕的巨响在空中炸开，连墙壁都跟着震动。有什么东西从高处坠落，重重砸在地上。我转向其他人；只看他们煞白的脸，我就知道那不是我的幻觉。
 **关键词**：suono orribile / rimbomba / precipita dall’alto / tonfo brutale / volti sbiancati
 **为什么这样写**：三句分成声、物、人：先是没有形状的“suono”，再是“qualcosa precipita”落地的“tonfo”，最后才借旁人的脸色确认这不是“allucinazione”。读者和 Damien 一样先被声音拽走，等反应过神来，事情已经发生了。
-**读者视角提示**：到这里 Damien 还没看见任何东西，他已凭声响和同伴的表情知道出了大事。后面在雪里一步步辨认尸体的慢，正是这一声巨响拉出来的。
+**读者视角提示**：到这里 Damien 还没看见任何东西，他已凭声响和同伴的表情知道出了大事。巨响之后，他们赶到一楼走廊尽头挂着 `Gavin Murray – Non entrare` 的门，Damien 没敲门就推开：Nathan 和 Ava 正在满地狼藉里翻找。随后他们冲出正门，在暴风雪里从误认 `un sacco dell’immondizia` 到辨出 `una gamba`、`un braccio` 与 `una giacca da lavoro`；读者和 Damien 一样，先看见形，再确认是人。
 
 > **原句 6:** "Con la neve che mi entra nelle scarpe, scendo di corsa tutti i gradini d’ingresso. Quando arrivo accanto al corpo mi inginocchio e mi basta un solo secondo per riconoscerlo, nonostante il volto devastato e gli arti scomposti per l’impatto della caduta. «È Gavin Murray», dico con un filo di voce."
 
 **中文理解**：雪灌进我的鞋里，我一路冲下门口的台阶。到尸体旁跪下，只消一秒就认出了他——尽管那张脸被摔得不成形，四肢也因坠落的撞击而扭曲错位。“是 Gavin Murray，”我低声说。
 **关键词**：neve / gradini d’ingresso / inginocchio / riconoscerlo / volto devastato / Gavin Murray
 **为什么这样写**：辨认尸体被写得很快：“un solo secondo”与“volto devastato”并置，伤得越重、认出的速度反而越快，说明这个人和他们并非全无交集。名字却由 Damien 用“un filo di voce”说出，前面冲下台阶、跪下的一整段急促，全是为这三个字压出重量。
-**读者视角提示**：就在这一页之前，四人还打算要“metterlo spalle al muro”；此刻同一个名字成了雪地里的尸体。这个落差值得记住——他们究竟是在找一个凶手，还是只是想找一个能解释一切的人？
+**读者视角提示**：就在这一页之前，四人还打算要“metterlo spalle al muro”；此刻同一个名字成了雪地里的尸体。这个落差值得记住——他们究竟是在找一个凶手，还是只是想找一个能解释一切的人？Damien 刚要翻动尸体，Nathan 就按住他的 `polso`；Damien 用 `due dita` 探查 `carotide`，却 `non trovo alcun battito`。他失语时，是 Ava 替他说出 `«È morto»`。
 
 > **原句 7:** "«Queste sono le ombre delle cose che saranno. Quello che avete fatto non può essere cambiato, ma quello che avete nascosto per così tanto tempo, prima o poi, verrà trovato. Avete sempre pensato che il peggio fosse che qualcuno scoprisse la verità."
 
 **中文理解**：“这些是将要发生之事的影子。你们做过的事无法挽回了；可你们藏了这么久的事，迟早会被找出来。你们一直以为最糟的不过是有人发现真相。”
 **关键词**：ombre delle cose / non può essere cambiato / nascosto / prima o poi / verrà trovato
 **为什么这样写**：这张纸借来 Scrooge 所见的“将来之影”，却把句子的重心压在“avete fatto”和“avete nascosto”上：它不说是谁来揭发，只说过往“non può essere cambiato”。开头的“saranno”和结尾的“verrà trovato”都是将来时——威胁因此像一份已经排好日程的通知。
-**读者视角提示**：这封信不知是谁写的，也没有落款，它只承诺“verrà trovato”，不肯说由谁来找。把那个悬着的施动者记下来：往后无论谁被捏造、被揭发，也别忘了这一页的威胁还留着半句话没读完。
+**读者视角提示**：这封信不知是谁写的，也没有落款，它只承诺“verrà trovato”，不肯说由谁来找。把那个悬着的施动者记下来：往后无论谁被捏造、被揭发，也别忘了这一页的威胁还留着半句话没读完。先看见 `tasca dell’inserviente` 露出东西的是 Ava；Esme 才从 Gavin 的 `giacca da lavoro` 外袋抽出那张折起的湿纸，念出信。她念过这三句后，原文还有 `Vi sbagliavate. Essere scoperti sarà la parte più facile rispetto a ciò che vi accadrà prima che il mondo sappia cosa avete fatto. Ore 23:00, 25 dicembre. Dove il suono del mare è cullato dal peccato di ciò che avete fatto`：点名 12 月 25 日 23 时，却用“海浪被你们的罪托起之处”代替地点。
 
 > **原句 8:** "«Potrebbe essere stato chiunque», mormoro a bassa voce più a me stesso che agli altri, mentre una verità si fa strada nella mia testa. L’assassino è in questa scuola. E deve per forza essere uno dei nostri compagni rimasti bloccati."
 
 **中文理解**：“可能是任何人，”我压低声音，像是在对自己说，而不是对别人说；一个念头却在我心里越来越清楚。凶手就在这所学校里。而且必定是那些被风雪困在这里的同学之一。
 **关键词**：Potrebbe essere stato chiunque / L’assassino / in questa scuola / compagni rimasti bloccati
 **为什么这样写**：最后三句把范围从“任何一个人”收窄到“这所学校”再到“同学之一”，像镜头一圈圈拧近。“chiunque”是 Damien 看完每一张煞白的脸却说不出谁在演之后的泄气；而把凶手安在“compagni”身上，恐怖的来源就不再是远方的传说，而是明天还要同桌吃饭的人。
-**读者视角提示**：留意“rimasti bloccati”这个词组——暴雪封岛、渡轮停航，这些环境细节到这里变成了推理条件：走不了的人不止他们四个。另外，Damien 说 Gavin 因“知道太多”被杀也只是他的推断，本章并没有证据确证凶手是谁。
+**读者视角提示**：留意“rimasti bloccati”这个词组——暴雪封岛、渡轮停航，这些环境细节到这里变成了推理条件：走不了的人不止他们四个。另外，Damien 说 Gavin 因“知道太多”被杀也只是他的推断，本章并没有证据确证凶手是谁。Nathan 退了一步，把读信后的结论说成 `Qualcuno lo ha spinto. Qualcuno lo ha scaraventato giù`；Damien 接话，认定此人就是一直追猎他们四人的那一个。随后被喧声惊动的一楼学生涌出门来，Damien 一一扫过他们煞白的脸，才有了这句 `Potrebbe essere stato chiunque`。
 
 ## 本章词汇
 

@@ -1,0 +1,102 @@
+{
+  "chapter": "ch23",
+  "text": "ch23_capitolo_21_un_dolce_natale.txt",
+  "facts": [
+    {
+      "fact": "Nathan、Ava、Esme和Damien离开Gavin的房间后有了可怕的发现：Gavin的尸体从屋顶坠落（至少他们是这样推测的）；他们不知道他为何在那里，也不知道是否有人故意推他。",
+      "anchor": "Una volta usciti, abbiamo fatto una macabra scoperta. Il corpo di Gavin è precipitato dal tetto, o almeno così supponiamo tutti noi. Non sappiamo perché era lì, o se qualcuno lo abbia spinto di proposito.",
+      "start": 1033,
+      "end": 1237
+    },
+    {
+      "fact": "那张从Gavin衣袋里找到的皱字条还写着：被揭穿将会是最容易的部分，与这个世界得知他们做过什么之前将要发生的事相比。",
+      "anchor": "Essere scoperti sarà la parte più facile rispetto a ciò che vi accadrà prima che il mondo sappia cosa avete fatto.",
+      "start": 1688,
+      "end": 1802
+    },
+    {
+      "fact": "Ava告诉Nathan，她来找他时遇见了神情慌乱的Gavin；Gavin叫她赶快逃跑，还说“他正在来”。",
+      "anchor": "«Quando sono venuta a cercarti, ho incontrato Gavin. Era sconvolto, Nate. Mi ha detto di scappare, ha detto che lui stava arrivando…».",
+      "start": 6185,
+      "end": 6319
+    },
+    {
+      "fact": "为了做Clootie Dumpling，Ava和Nathan等所有人都去睡下后，带着Ava与Jamie在一楼食谱书上找到、并由Ava拍照的配方，溜进三楼的私人厨师厨房。",
+      "anchor": "Per questo motivo, abbiamo aspettato che tutti andassero a letto per sgattaiolare in quella del cuoco privato del terzo piano, con la ricetta che io e Jamie abbiamo trovato sul ricettario al piano terra e che io ho fotografato.",
+      "start": 17723,
+      "end": 17950
+    },
+    {
+      "fact": "Nathan说出自己的请求：他想请校长取消按楼层划分的等级制度。",
+      "anchor": "«Vorrei chiedergli di eliminare la suddivisione in piani».",
+      "start": 20405,
+      "end": 20463
+    },
+    {
+      "fact": "Ava坚定地重复说，她希望自己的第一次是Nathan。",
+      "anchor": "«Voglio che sia tu la mia prima volta», ripeto, convinta.",
+      "start": 24708,
+      "end": 24765
+    },
+    {
+      "fact": "Nathan向Ava坦白说，他爱她，而且其实已经爱了她整整八年。",
+      "anchor": "«Io ti amo, raggio di sole», confessa. «In realtà, ti amo da otto lunghissimi anni».",
+      "start": 24903,
+      "end": 24987
+    },
+    {
+      "fact": "结尾处Ava说她终于明白：Nathan从不在意她的社会阶层，也从未在意她没有贵族头衔。",
+      "anchor": "Ma ora ho capito che a Nathan non è mai fregato nulla del mio rango sociale. A lui non è mai importato che io non possedessi alcun titolo nobiliare.",
+      "start": 25545,
+      "end": 25693
+    }
+  ],
+  "relationships": [
+    "Nathan与Ava：两人在他三楼的房间和解并共度圣诞夜；他叫她“raggio di sole”“agente Clark”“signorina Clark”，她叫他“Nat”“rappresentante”，他自认还不能正式自称她的“ragazzo”，却很想成为她的男友，她则希望把第一次交给他。",
+    "Ava与Esme：两人一起把找到的所有字条抄进手机笔记、寻找线索；Ava还向Nathan表示自己已下定决心要考警队并当detective，他打趣改口叫她“agente Clark”。",
+    "Gavin：学校男勤杂工（inserviente），Nathan认识他将近四年，原以为他是字条与怪事的幕后黑手；Ava则称他善良、乐于助人，并为他的死内疚，因为此前她遇到慌张的Gavin，他叫她快逃并说“lui stava arrivando”。",
+    "Nathan、Ava、Esme、Damien：四人刚搜完Gavin的房间就听到尸体坠落的巨响；随后因电话断联一周、报警无用，众人一致同意把Gavin的遗体搬入学校并锁进唯一安静的地下室。",
+    "Osborn校长（preside Osborn）：Ava称他“vecchiaccio retrogrado”，说去年他曾因一名奖学金生的polo衫有咖啡渍而将其开除；Nathan想请他取消按楼层分等、还要和父母谈，Ava提醒这是延续五十多年的传统。",
+    "Claude Gervais：Clootie Dumpling原始食谱的署名者，身份是岛上建国者们的厨师（cuoco dei padri fondatori dell’isola）；Ava在偷用三楼私人厨师厨房时还想到他会为他们自豪。",
+    "Jamie：与Ava一起在一楼（piano terra）的食谱书里找到Clootie Dumpling的配方，Ava把配方拍照后和Nathan照着做。",
+    "Ava的祖母：Ava说Clootie Dumpling的味道很像她小时候在祖母家吃过的甜点，令她想起祖母。",
+    "Nathan：学生代表（rappresentante degli studenti），三楼的住户；他房间有独立浴室，同层学生各有小厨房且餐食可送到房间，他说这些奢侈更凸显他们与其他楼层的社会差距，此刻他只想做Ava的男孩，而不是承担学生代表的责任。"
+  ],
+  "numbers": [
+    "Capitolo 21 — 第21章（本章）",
+    "25 dicembre, mezzanotte — 12月25日午夜（Nathan段落开头）",
+    "Ore 23:00, 25 dicembre — 12月25日23:00（字条上印的时间）",
+    "primo piano — 一楼（听到动静后来查看的其他学生所在楼层）",
+    "terzo piano — 三楼（Nathan的房间、私人浴室、小厨房、私厨厨房及Ava留宿处所在楼层）",
+    "ogni piano — 每一层（每层都备有急救箱）",
+    "sotterranei — 地下室（他们藏Gavin遗体的唯一安静处）",
+    "piano terra — 地面层／一楼（Ava与Jamie找到食谱书处）",
+    "da ormai una settimana — 已经一周（网络连接消失、手机持续无效）",
+    "questa maledetta settimana / quest’assurda settimana — 这该死／荒唐的一周（本章多次这样称这一周）",
+    "quasi quattro anni — 将近四年（Nathan认识Gavin的时间）",
+    "qualche giorno fa — 几天前（Gavin把画了线的书借给Nathan）",
+    "una manciata di secondi — 几秒（Ava盯着墙出神）",
+    "qualche ora di tranquillità — 几小时的安宁（Nathan提议两人享受）",
+    "un secondo di pace — 一秒的平静（Nathan觉得两人应得）",
+    "l’ultimo incontro di questa notte — 今晚的最后一次会面（众人不知会面对什么）",
+    "l’anno scorso — 去年（Osborn因咖啡渍开除一名奖学金生）",
+    "più di cinquant’anni — 五十多年（按楼层分等的传统）",
+    "la mia prima volta in assoluto — 她人生中的第一次（Ava紧张）",
+    "«Voglio che sia tu la mia prima volta» — 她希望第一次是Nathan",
+    "otto lunghissimi anni — 整整八年（Nathan的告白；Ava也说同样爱了八年）",
+    "in questi otto anni — 这八年（结尾）",
+    "domani, dopodomani, tra un mese, o un anno — 明天、后天、一个月后或一年后（结尾对未来的列举）",
+    "come se fosse la prima volta — 仿佛第一次（结尾形容两人会一直相爱）",
+    "170 g di farina — 170克面粉（Clootie Dumpling配方）",
+    "170 g di sugo — 170克sugo／酱汁（配方原词）",
+    "170 g di pangrattato — 170克面包屑（配方）",
+    "2 cucchiaini di cannella — 2茶匙肉桂（配方）",
+    "1 cucchiaino di zenzero macinato — 1茶匙姜粉（配方）",
+    "½ cucchiaino di noce moscata — 半茶匙肉豆蔻（配方）",
+    "170 g di uva sultanina — 170克苏丹娜葡萄干（配方）",
+    "170 g di uvetta — 170克葡萄干（配方；后来发现缺这一样）",
+    "1 cucchiaino di bicarbonato di sodio — 1茶匙小苏打（配方）",
+    "170 g di zucchero di canna — 170克红糖（配方）",
+    "Un pizzico di latte — 一撮牛奶（配方）"
+  ]
+}
