@@ -5,7 +5,7 @@
 ○ 总览三篇 1 个文件 0 提取——**本工具不判红**（总览引语主管门禁是 verify_overview_quotes）
     · 00_金句精选.md  → 须由 verify_overview_quotes 覆盖；若它也 0 提取则该文件引语确实无人核实
 
-=== 总计 336/336 引文可核实（100%）；完全干净文件 30/30；正文章节 0 提取 0；总览 0 提取转交 1；--full 整串取证 0 ===
+=== 总计 344/344 引文可核实（100%）；完全干净文件 30/30；正文章节 0 提取 0；总览 0 提取转交 1；--full 整串取证 0 ===
 
 === ② check_vocab（词汇真实性/例句/分档）===
 词条行合计: 423
@@ -20,7 +20,7 @@
   报告 0 处（中文重复片段 / 句中插入 / 占位崩坏）——**不判红，需人工判**
 
 === ⑤ sweep_full（引语整串 flat）===
-  ✅ 本章命中 290 ｜ ⚠️ 跨章 0 ｜ 🔶 跨标签拼接 8 ｜ ❌ 全书查无 0
+  ✅ 本章命中 298 ｜ ⚠️ 跨章 0 ｜ 🔶 跨标签拼接 8 ｜ ❌ 全书查无 0
 
 === ⑥ check_short_quotes（<20 字符短引语兜底）===
   verify_quotes 跳过（<20 flat 字符）的引语：0 条 —— 这些主门禁**根本没查**
@@ -29,9 +29,9 @@
 === ⑦ 逐章归属 check_chapter_quotes（不降级）===
 ch01 school rules.md                           ch01 school rules.md: 2/2 in ch01 text
 ch02 prologue.md                               ch02 prologue.md: 4/4 in ch02 text
-ch03 christmas does not forgive.md             ch03 christmas does not forgive.md: 14/14 in ch03 text
-ch04 christmas is not for everyone.md          ch04 christmas is not for everyone.md: 11/11 in ch04 text
-ch05 no way out at christmas.md                ch05 no way out at christmas.md: 12/12 in ch05 text
+ch03 christmas does not forgive.md             ch03 christmas does not forgive.md: 15/15 in ch03 text
+ch04 christmas is not for everyone.md          ch04 christmas is not for everyone.md: 15/15 in ch04 text
+ch05 no way out at christmas.md                ch05 no way out at christmas.md: 15/15 in ch05 text
 ch06 my ex as a christmas gift.md              ch06 my ex as a christmas gift.md: 14/14 in ch06 text
 ch07 love is not enough at christmas.md        ch07 love is not enough at christmas.md: 11/11 in ch07 text
 ch08 best drunken christmas.md                 ch08 best drunken christmas.md: 10/10 in ch08 text
@@ -67,7 +67,7 @@ ch28 epilogue two.md                           ch28 epilogue two.md: 13/13 in ch
 
 === ⑩ sweep_analysis_inline（分析层行内英文）===
 === 分析层行内英文逐字核查（dark-sweet-love-by-snow-lizzy-white-lily-red）===
-  ✅ 逐字 1691 ｜ ⚠️ 跨章 9 ｜ 🔶 拼接 21 ｜ 🟠 部分命中 14 ｜ 🟡 词形 4 ｜ ⚪ 术语 0 ｜ 🔧B类语料缺 0 ｜ ❌ 零命中 0 ｜ 跳过 802
+  ✅ 逐字 1718 ｜ ⚠️ 跨章 10 ｜ 🔶 拼接 21 ｜ 🟠 部分命中 15 ｜ 🟡 词形 4 ｜ ⚪ 术语 0 ｜ 🔧B类语料缺 0 ｜ ❌ 零命中 0 ｜ 跳过 815
 
 === ⑪ structure.py audit（结构；子项检查是假阴性高发点，0 不等于齐）===
   本书主流子项（自推断，不套外部模板）：中文理解、为什么这样写、关键词、读者视角提示 ｜ 引语众数 10
@@ -75,7 +75,7 @@ ch28 epilogue two.md                           ch28 epilogue two.md: 13/13 in ch
 
 === ⑫ structure.py anchor（关键词锚定）===
   ❌ 凭空造词 0 处（词全书查无）
-  ⚠️ 松散关键词 10 处（词在全书内、只是不在本引语块——多半是中译英或章内他处）
+  ⚠️ 松散关键词 11 处（词在全书内、只是不在本引语块——多半是中译英或章内他处）
   ── 松散关键词明细 ──
 
 === ⑬ 空段扫描（必备章节标题在 ≠ 内容在）===
@@ -99,14 +99,14 @@ ch28 epilogue two.md                           ch28 epilogue two.md: 13/13 in ch
 
 === ⑰ check_quote_blocks（引语块结构：前缀/编号/孤儿/泄漏）===
 === 引语块结构对账（dark-sweet-love-by-snow-lizzy-white-lily-red）===
-  带前缀的 `> **原句 N:**` 行：28 个文件共 298 行
+  带前缀的 `> **原句 N:**` 行：28 个文件共 306 行
   ✅ 前缀完整 · 编号连续无撞车 · 无孤儿分析 · 无自查泄漏（E/F）
 
 === ⑱ structure.py keywords（块覆盖度 / 关键词锚定 / 拼接红线）===
 === 引语块覆盖度：28 个 md，阻断型 0 处 ／ 提示型 26 处 ===
 
 === ⑲ check_chinese_layer（中文层：分析字段必须是中文、不能是空话）===
-=== 汇总：298 个引语块 | 合格分析密度 100% | 整层夹杂率 0% | 阻断型 0 | 提示型 2 ===
+=== 汇总：306 个引语块 | 合格分析密度 100% | 整层夹杂率 0% | 阻断型 0 | 提示型 2 ===
 === 结论：无阻断型 ===
 
 === ⑳ 整书体检（bookform --all，判据与 chapter.sh 相同）===
