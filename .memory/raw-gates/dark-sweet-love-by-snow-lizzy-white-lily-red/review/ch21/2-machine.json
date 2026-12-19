@@ -9,96 +9,186 @@
       "no": 1,
       "segments": [
         {
-          "text": "Tuttavia, io non riesco a essere felice. Insomma, non potrei mai sfoggiare uno di quei sorrisi falsi, sapendo cosa ci st",
+          "text": "24 dicembre, 18:00",
           "ok": true,
-          "pos": 486
-        }
-      ],
-      "words": 38
-    },
-    {
-      "block": "原句2",
-      "no": 2,
-      "segments": [
+          "pos": 266
+        },
+        {
+          "text": "Un giorno al Natale",
+          "ok": true,
+          "pos": 285
+        },
         {
           "text": "Mi siedo sul palco della sala con le gambe a penzoloni e lo stomaco ancora sottosopra dopo la discussione con Nathan. So",
           "ok": true,
           "pos": 917
         }
       ],
-      "words": 35
+      "words": 44
+    },
+    {
+      "block": "原句2",
+      "no": 2,
+      "segments": [
+        {
+          "text": "«Oh, si vede», ribatte ironico e si siede di fianco a me. «E fammi indovinare, la colpa è di quel Monroe, vero?»",
+          "ok": true,
+          "pos": 1853
+        },
+        {
+          "text": "«Quelli come Nathan Monroe spezzano il cuore alle ragazze come te»",
+          "ok": true,
+          "pos": 2178
+        },
+        {
+          "text": "«Fatti gli affari tuoi», lo gelo",
+          "ok": true,
+          "pos": 2719
+        }
+      ],
+      "words": 41
     },
     {
       "block": "原句3",
       "no": 3,
       "segments": [
         {
-          "text": "Ma in realtà lui è qui solo perché odia Nathan. E poi, ha anche una cotta per me e quindi pensa di potermi salvare dal r",
+          "text": "Si tiene una busta di ghiaccio premuta sulla fronte",
           "ok": true,
-          "pos": 2993
+          "pos": 3462
+        },
+        {
+          "text": "«Falla finita, Jamie», gli intima Adam ma non usa il suo solito tono scherzoso",
+          "ok": true,
+          "pos": 3593
+        },
+        {
+          "text": "Dopodiché, alza le mani al cielo in segno di resa e si allontana per dare una mano agli altri con i preparativi della fe",
+          "ok": true,
+          "pos": 3741
         }
       ],
-      "words": 34
+      "words": 49
     },
     {
       "block": "原句4",
       "no": 4,
       "segments": [
         {
-          "text": "Mi metto a ridere mentre Adam mi studia con apprensione, ora. Quello che è successo alla cappella di St. George l’ha sco",
+          "text": "Tuttavia, a volte mi riesce difficile aprire il mio cuore ad altri",
           "ok": true,
-          "pos": 4728
+          "pos": 5150
+        },
+        {
+          "text": "Con Nathan, ci ho messo otto anni per dirgli che mi piace",
+          "ok": true,
+          "pos": 5218
+        },
+        {
+          "text": "Ci ho messo otto anni per baciarlo",
+          "ok": true,
+          "pos": 5277
         }
       ],
-      "words": 43
+      "words": 33
     },
     {
       "block": "原句5",
       "no": 5,
       "segments": [
         {
-          "text": "Sono un po’ preoccupata per lui. Dopo aver chiarito a cuore aperto i nostri sentimenti, credevo che le cose sarebbero an",
+          "text": "«Ellie è morta»",
           "ok": true,
-          "pos": 5810
+          "pos": 9881
+        },
+        {
+          "text": "«Però ho visto una figura davanti alla sua lapide», le racconto",
+          "ok": true,
+          "pos": 9953
+        },
+        {
+          "text": "«Girano parecchi corvi lì, magari era l’ombra",
+          "ok": true,
+          "pos": 10151
+        },
+        {
+          "text": "»",
+          "ok": true,
+          "pos": 1618
+        },
+        {
+          "text": "«Ray, quello che ho visto non era di certo l’ombra di un maledetto corvo!»",
+          "ok": true,
+          "pos": 10199
         }
       ],
-      "words": 37
+      "words": 38
     },
     {
       "block": "原句6",
       "no": 6,
       "segments": [
         {
-          "text": "Nel momento in cui sto per uscire dalla sala comune, una mano si stringe attorno al mio polso. Mi blocco e girandomi not",
+          "text": "All’improvviso la corrente salta",
           "ok": true,
-          "pos": 6812
+          "pos": 12083
+        },
+        {
+          "text": "Grazie all’aiuto della torcia del mio telefono, che mi porto dietro per abitudine, faccio un gradino dopo l’altro",
+          "ok": true,
+          "pos": 12160
+        },
+        {
+          "text": "D’un tratto, una mano si appoggia sulla mia spalla. Emetto un urlo e mi giro di scatto",
+          "ok": true,
+          "pos": 12273
         }
       ],
-      "words": 44
+      "words": 41
     },
     {
       "block": "原句7",
       "no": 7,
       "segments": [
         {
-          "text": "Resto zitta e osservo la neve che scende a fiocchi fuori dalle finestre. Il cimitero, in lontananza mi fa ricordare la n",
+          "text": "L’inserviente, Gavin, mi sta fissando. Ha la fronte sudata e noto che è leggermente sporco di terra sulle guance e sul m",
           "ok": true,
-          "pos": 7705
+          "pos": 12360
+        },
+        {
+          "text": "«Scappa», intima lui con un tono abbastanza macabro. «Lui vi prenderà, lui",
+          "ok": true,
+          "pos": 12485
+        },
+        {
+          "text": "»",
+          "ok": true,
+          "pos": 1618
+        },
+        {
+          "text": "Si volta e sparisce nel buio",
+          "ok": true,
+          "pos": 12658
         }
       ],
-      "words": 50
+      "words": 42
     },
     {
       "block": "原句8",
       "no": 8,
       "segments": [
         {
-          "text": "Le voci di Sophia e Logan si fanno sempre più lontane. Io balzo in piedi non appena sono sicura che quei due se la sono ",
+          "text": "Disteso sul pavimento della stanza, c’è Nathan. Ha del sangue sulle mani e sta cercando di rialzarsi, usando i gomiti pe",
           "ok": true,
-          "pos": 14313
+          "pos": 15101
+        },
+        {
+          "text": "Controllo e noto che ha una ferita dietro la nuca con del sangue che ormai si è asciugato",
+          "ok": true,
+          "pos": 15572
         }
       ],
-      "words": 40
+      "words": 42
     },
     {
       "block": "原句9",
@@ -108,172 +198,182 @@
           "text": "So che tutte queste domande non l’aiutano ma ho bisogno di sapere che cosa è successo per poterlo aiutare. Il fatto che ",
           "ok": true,
           "pos": 16397
+        },
+        {
+          "text": "«Mi ha aggredito», sussurra Nathan con un filo di voce",
+          "ok": true,
+          "pos": 16615
         }
       ],
-      "words": 35
+      "words": 46
     },
     {
       "block": "原句10",
       "no": 10,
       "segments": [
         {
+          "text": "Lui sbarra gli occhi e distoglie lo sguardo per qualche secondo, come se stesse cercando di ricordarsi un dettaglio impo",
+          "ok": true,
+          "pos": 17406
+        },
+        {
           "text": "«È l’inserviente», continua con voce tremante. «È Gavin, Ava. È lui»",
           "ok": true,
           "pos": 17802
         }
       ],
-      "words": 11
+      "words": 32
     }
   ],
   "blocks": [
     {
       "block": "原句1",
       "cjk": {
-        "中文理解": 57,
+        "中文理解": 44,
         "关键词": 0,
-        "为什么这样写": 76,
-        "读者视角提示": 62
+        "为什么这样写": 70,
+        "读者视角提示": 58
       },
       "cjk_ratio": {
-        "中文理解": 0.9,
+        "中文理解": 0.67,
         "关键词": 0.0,
-        "为什么这样写": 0.68,
-        "读者视角提示": 0.54
+        "为什么这样写": 0.51,
+        "读者视角提示": 0.48
       }
     },
     {
       "block": "原句2",
       "cjk": {
-        "中文理解": 39,
+        "中文理解": 53,
         "关键词": 0,
-        "为什么这样写": 72,
-        "读者视角提示": 58
+        "为什么这样写": 64,
+        "读者视角提示": 59
       },
       "cjk_ratio": {
-        "中文理解": 0.78,
+        "中文理解": 0.55,
         "关键词": 0.0,
-        "为什么这样写": 0.52,
-        "读者视角提示": 0.64
+        "为什么这样写": 0.54,
+        "读者视角提示": 0.62
       }
     },
     {
       "block": "原句3",
       "cjk": {
-        "中文理解": 49,
+        "中文理解": 48,
         "关键词": 0,
-        "为什么这样写": 77,
-        "读者视角提示": 64
+        "为什么这样写": 70,
+        "读者视角提示": 42
       },
       "cjk_ratio": {
-        "中文理解": 0.79,
+        "中文理解": 0.6,
         "关键词": 0.0,
-        "为什么这样写": 0.53,
-        "读者视角提示": 0.75
+        "为什么这样写": 0.59,
+        "读者视角提示": 0.38
       }
     },
     {
       "block": "原句4",
       "cjk": {
-        "中文理解": 52,
+        "中文理解": 37,
         "关键词": 0,
-        "为什么这样写": 92,
-        "读者视角提示": 64
+        "为什么这样写": 82,
+        "读者视角提示": 50
       },
       "cjk_ratio": {
-        "中文理解": 0.72,
+        "中文理解": 0.71,
         "关键词": 0.0,
-        "为什么这样写": 0.71,
-        "读者视角提示": 0.72
+        "为什么这样写": 0.8,
+        "读者视角提示": 0.48
       }
     },
     {
       "block": "原句5",
       "cjk": {
-        "中文理解": 57,
+        "中文理解": 56,
         "关键词": 0,
-        "为什么这样写": 66,
-        "读者视角提示": 57
+        "为什么这样写": 70,
+        "读者视角提示": 48
       },
       "cjk_ratio": {
-        "中文理解": 0.9,
+        "中文理解": 0.65,
         "关键词": 0.0,
-        "为什么这样写": 0.38,
-        "读者视角提示": 0.49
+        "为什么这样写": 0.44,
+        "读者视角提示": 0.37
       }
     },
     {
       "block": "原句6",
       "cjk": {
-        "中文理解": 52,
+        "中文理解": 49,
         "关键词": 0,
-        "为什么这样写": 78,
-        "读者视角提示": 70
+        "为什么这样写": 68,
+        "读者视角提示": 47
       },
       "cjk_ratio": {
-        "中文理解": 0.84,
+        "中文理解": 0.8,
         "关键词": 0.0,
-        "为什么这样写": 0.47,
-        "读者视角提示": 0.76
+        "为什么这样写": 0.59,
+        "读者视角提示": 0.42
       }
     },
     {
       "block": "原句7",
       "cjk": {
-        "中文理解": 66,
+        "中文理解": 57,
         "关键词": 0,
-        "为什么这样写": 82,
-        "读者视角提示": 70
+        "为什么这样写": 69,
+        "读者视角提示": 56
       },
       "cjk_ratio": {
-        "中文理解": 0.79,
+        "中文理解": 0.72,
         "关键词": 0.0,
-        "为什么这样写": 0.59,
-        "读者视角提示": 0.62
+        "为什么这样写": 0.5,
+        "读者视角提示": 0.58
       }
     },
     {
       "block": "原句8",
       "cjk": {
-        "中文理解": 38,
+        "中文理解": 49,
         "关键词": 0,
-        "为什么这样写": 87,
-        "读者视角提示": 64
+        "为什么这样写": 67,
+        "读者视角提示": 48
       },
       "cjk_ratio": {
-        "中文理解": 0.7,
+        "中文理解": 0.77,
         "关键词": 0.0,
-        "为什么这样写": 0.58,
-        "读者视角提示": 0.5
+        "为什么这样写": 0.41,
+        "读者视角提示": 0.46
       }
     },
     {
       "block": "原句9",
       "cjk": {
-        "中文理解": 58,
+        "中文理解": 68,
         "关键词": 0,
-        "为什么这样写": 72,
-        "读者视角提示": 58
+        "为什么这样写": 60,
+        "读者视角提示": 50
       },
       "cjk_ratio": {
-        "中文理解": 0.91,
+        "中文理解": 0.8,
         "关键词": 0.0,
-        "为什么这样写": 0.44,
-        "读者视角提示": 0.36
+        "为什么这样写": 0.46,
+        "读者视角提示": 0.46
       }
     },
     {
       "block": "原句10",
       "cjk": {
-        "中文理解": 18,
+        "中文理解": 42,
         "关键词": 0,
-        "为什么这样写": 82,
-        "读者视角提示": 63
+        "为什么这样写": 67,
+        "读者视角提示": 67
       },
       "cjk_ratio": {
-        "中文理解": 0.51,
+        "中文理解": 0.66,
         "关键词": 0.0,
-        "为什么这样写": 0.54,
-        "读者视角提示": 0.7
+        "为什么这样写": 0.55,
+        "读者视角提示": 0.47
       }
     }
   ],
@@ -293,7 +393,7 @@
       "读者视角提示"
     ],
     "blocks": 10,
-    "block_median": 10.5,
+    "block_median": 15.0,
     "block_range": [
       2,
       15
@@ -313,7 +413,7 @@
   "counts": {
     "blocks": 10,
     "quote_long": 0,
-    "segments": 10,
+    "segments": 30,
     "segment_miss": 0,
     "struct_bad": 0,
     "empty_quote": 0,
@@ -333,7 +433,7 @@
   "block_limit": {
     "lo": 2,
     "hi": 15,
-    "basis": "本书 27 章中位 11、最高 15（同类书按本书分布判）"
+    "basis": "本书 27 章中位 15、最高 15（同类书按本书分布判）"
   },
   "issues": {
     "struct": [],
