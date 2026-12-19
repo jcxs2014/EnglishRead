@@ -21,6 +21,18 @@
       "no": 2,
       "segments": [
         {
+          "text": "Ho trovato quel fastidioso biglietto appoggiato al davanzale. Era legato attorno a un fiocco rosso e una foglia di visch",
+          "ok": true,
+          "pos": 3129
+        }
+      ],
+      "words": 32
+    },
+    {
+      "block": "原句3",
+      "no": 3,
+      "segments": [
+        {
           "text": "E proprio perché lo conosco come le mie tasche so che non posso dirgli del bigliettino. So perfettamente che darebbe di ",
           "ok": true,
           "pos": 4849
@@ -29,8 +41,8 @@
       "words": 34
     },
     {
-      "block": "原句3",
-      "no": 3,
+      "block": "原句4",
+      "no": 4,
       "segments": [
         {
           "text": "Damien sbadiglia ma non obietta. Con la camicia aperta di almeno tre bottoni, i pantaloni sgualciti e senza scarpe, mi o",
@@ -41,8 +53,20 @@
       "words": 42
     },
     {
-      "block": "原句4",
-      "no": 4,
+      "block": "原句5",
+      "no": 5,
+      "segments": [
+        {
+          "text": "Lontani da orecchie indiscrete, lo afferro dalle spalle per fargli raddrizzare la schiena. «Ho paura che Ava stia crolla",
+          "ok": true,
+          "pos": 6435
+        }
+      ],
+      "words": 41
+    },
+    {
+      "block": "原句6",
+      "no": 6,
       "segments": [
         {
           "text": "Ho paura che questa storia dei bigliettini continui e voglio assicurarmi che Ava sia al sicuro. Quindi, l’unico modo per",
@@ -53,8 +77,20 @@
       "words": 31
     },
     {
-      "block": "原句5",
-      "no": 5,
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "Ava è seduta sul palco, le gambe a penzoloni, e la testa appoggiata sulla spalla di Jamie, un idiota che ha una cotta pe",
+          "ok": true,
+          "pos": 8822
+        }
+      ],
+      "words": 66
+    },
+    {
+      "block": "原句8",
+      "no": 8,
       "segments": [
         {
           "text": "Per noi del terzo piano, è praticamente impossibile conoscere tutti gli studenti borsisti. Jamie so chi è perché Ava me ",
@@ -65,8 +101,8 @@
       "words": 39
     },
     {
-      "block": "原句6",
-      "no": 6,
+      "block": "原句9",
+      "no": 9,
       "segments": [
         {
           "text": "Mi avvicino e lei spalanca gli occhi dallo stupore. Metto la mano a lato della sua testa, sul muro ruvido. Mi avvicino a",
@@ -77,8 +113,8 @@
       "words": 37
     },
     {
-      "block": "原句7",
-      "no": 7,
+      "block": "原句10",
+      "no": 10,
       "segments": [
         {
           "text": "Sono disgustato dalle regole ferree che impone questo liceo. Noi del terzo piano alloggiamo in stanze lussuose. Mentre A",
@@ -89,8 +125,8 @@
       "words": 32
     },
     {
-      "block": "原句8",
-      "no": 8,
+      "block": "原句11",
+      "no": 11,
       "segments": [
         {
           "text": "Eppure, Ava non sa che anche io, dopo quello che è successo il Natale scorso, ho provato per la prima volta un senso di ",
@@ -101,8 +137,8 @@
       "words": 41
     },
     {
-      "block": "原句9",
-      "no": 9,
+      "block": "原句12",
+      "no": 12,
       "segments": [
         {
           "text": "Mi avvicino e vado a sedermi di fianco a lei. Le circondo il collo con un braccio, facendole poggiare la testa sulla mia",
@@ -113,8 +149,25 @@
       "words": 39
     },
     {
-      "block": "原句10",
-      "no": 10,
+      "block": "原句13",
+      "no": 13,
+      "segments": [
+        {
+          "text": "«Ho avuto l’impressione che qualcuno mi stesse osservando. Ho visto un’ombra e sono corsa, ma non ho trovato nessuno. Po",
+          "ok": true,
+          "pos": 17769
+        },
+        {
+          "text": "Sull’argento rovinato sono incise due iniziali. S.T. «Scott Tavez», dice lei, anticipando la mia domanda. «È il ragazzo ",
+          "ok": true,
+          "pos": 18050
+        }
+      ],
+      "words": 59
+    },
+    {
+      "block": "原句14",
+      "no": 14,
       "segments": [
         {
           "text": "E non mi dispiace affatto. È da molto tempo che io e Ava non passiamo del tempo insieme e questa sembra l’occasione gius",
@@ -125,8 +178,8 @@
       "words": 41
     },
     {
-      "block": "原句11",
-      "no": 11,
+      "block": "原句15",
+      "no": 15,
       "segments": [
         {
           "text": "Ho sempre cercato di rimanere al suo fianco per dimostrarle quanto tenessi a lei. Anche quando mi ha respinto, io sono s",
@@ -156,6 +209,21 @@
     {
       "block": "原句2",
       "cjk": {
+        "中文理解": 52,
+        "关键词": 0,
+        "为什么这样写": 99,
+        "读者视角提示": 52
+      },
+      "cjk_ratio": {
+        "中文理解": 0.84,
+        "关键词": 0.0,
+        "为什么这样写": 0.45,
+        "读者视角提示": 0.7
+      }
+    },
+    {
+      "block": "原句3",
+      "cjk": {
         "中文理解": 48,
         "关键词": 0,
         "为什么这样写": 76,
@@ -169,7 +237,7 @@
       }
     },
     {
-      "block": "原句3",
+      "block": "原句4",
       "cjk": {
         "中文理解": 68,
         "关键词": 0,
@@ -184,7 +252,22 @@
       }
     },
     {
-      "block": "原句4",
+      "block": "原句5",
+      "cjk": {
+        "中文理解": 49,
+        "关键词": 0,
+        "为什么这样写": 97,
+        "读者视角提示": 46
+      },
+      "cjk_ratio": {
+        "中文理解": 0.67,
+        "关键词": 0.0,
+        "为什么这样写": 0.68,
+        "读者视角提示": 0.6
+      }
+    },
+    {
+      "block": "原句6",
       "cjk": {
         "中文理解": 49,
         "关键词": 0,
@@ -199,7 +282,22 @@
       }
     },
     {
-      "block": "原句5",
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 69,
+        "关键词": 0,
+        "为什么这样写": 83,
+        "读者视角提示": 66
+      },
+      "cjk_ratio": {
+        "中文理解": 0.76,
+        "关键词": 0.0,
+        "为什么这样写": 0.42,
+        "读者视角提示": 0.7
+      }
+    },
+    {
+      "block": "原句8",
       "cjk": {
         "中文理解": 54,
         "关键词": 0,
@@ -214,7 +312,7 @@
       }
     },
     {
-      "block": "原句6",
+      "block": "原句9",
       "cjk": {
         "中文理解": 47,
         "关键词": 0,
@@ -229,7 +327,7 @@
       }
     },
     {
-      "block": "原句7",
+      "block": "原句10",
       "cjk": {
         "中文理解": 48,
         "关键词": 0,
@@ -244,7 +342,7 @@
       }
     },
     {
-      "block": "原句8",
+      "block": "原句11",
       "cjk": {
         "中文理解": 55,
         "关键词": 0,
@@ -259,7 +357,7 @@
       }
     },
     {
-      "block": "原句9",
+      "block": "原句12",
       "cjk": {
         "中文理解": 50,
         "关键词": 0,
@@ -274,7 +372,22 @@
       }
     },
     {
-      "block": "原句10",
+      "block": "原句13",
+      "cjk": {
+        "中文理解": 79,
+        "关键词": 0,
+        "为什么这样写": 96,
+        "读者视角提示": 49
+      },
+      "cjk_ratio": {
+        "中文理解": 0.66,
+        "关键词": 0.0,
+        "为什么这样写": 0.49,
+        "读者视角提示": 0.58
+      }
+    },
+    {
+      "block": "原句14",
       "cjk": {
         "中文理解": 64,
         "关键词": 0,
@@ -289,7 +402,7 @@
       }
     },
     {
-      "block": "原句11",
+      "block": "原句15",
       "cjk": {
         "中文理解": 56,
         "关键词": 0,
@@ -319,8 +432,8 @@
       "为什么这样写",
       "读者视角提示"
     ],
-    "blocks": 11,
-    "block_median": 10.5,
+    "blocks": 15,
+    "block_median": 11.0,
     "block_range": [
       2,
       15
@@ -338,9 +451,9 @@
     "baseline": "book"
   },
   "counts": {
-    "blocks": 11,
+    "blocks": 15,
     "quote_long": 0,
-    "segments": 11,
+    "segments": 16,
     "segment_miss": 0,
     "struct_bad": 0,
     "empty_quote": 0,
