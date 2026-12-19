@@ -20,6 +20,8 @@
 
 | 2026-11-28 | ruthless-bond-by-katie-thorne | 自检（T1） | 约 60 min | gate EXIT=0 · 引文 240/240 · 正文 209 块/259 片段 0 MISS · 总览 86/86 · 严格逐字 0 非逐字 · 31/31 章块序独立验证通过 · corruption 0 | 总结层 13 · 实体 0 · 章内 15 · 结构 1 | 29 | T2 断言全扫已完成，无未决信号，不升 T3 | 抽样 ch01/ch05/ch09/ch13/ch17/ch22/ch27/ch31（31 章取 1/4，首末必含，先定后读）＋总览三篇全篇；assertion_scan 294/294 行全读；29 处全部整改复验；详见 `.memory/raw-gates/ruthless-bond-by-katie-thorne/review/t1-verdict.md` | 自检 |
 
+| 2026-12-19 | dark-sweet-love-by-snow-lizzy-white-lily-red | 自检（T1） | 约 60 min | gate EXIT=0 · 引文 336/336 · 正文 298 块 · 总览 66/66 · vocab 423 词条 FAIL0/WARN0 · order 28/28 章 0 缺陷 · 实体 0 · corruption 0 | 总结层 4 · 实体 0 · 章内 1（提示） | 5 | 否 | 抽样 ch01/ch05/ch09/ch14/ch18/ch23/ch28（28 章取 1/4，首末必含，先定后读）＋总览三篇全篇；assertion_scan 506/506 条全读；5 处均轻量修正并复验（ch03 主语提示 1 + 总览笔误 4），无阻断级，不触发 T2；详见 `.memory/raw-gates/dark-sweet-love-by-snow-lizzy-white-lily-red/review/t1-verdict.md` | 自检 |
+
 ## 统计（人工更新）
 
 - 快审次数：6 ｜ 平均用时：约 58 min ｜ 章内抽 4–6 章 ｜ 平均查出：1–18 条阻断（含 1 例「门禁看不见的渲染层批量缺陷」；alligator、hexing 两例独立证明**总览层与章内中文断言层缺陷全部集中于此、引语层零缺陷**）

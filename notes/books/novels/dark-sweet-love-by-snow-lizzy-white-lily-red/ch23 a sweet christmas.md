@@ -85,19 +85,19 @@ modified: "2026-12-19"
 **为什么这样写**：做圣诞甜点被写成一次偷偷摸摸的夜行：厨房简陋、等人睡下、借来食谱、还要拍照，节日温情里因此掺着寄宿学校的等级差和少年人的冒险气。
 **读者视角提示**：留意“cuoco privato del terzo piano”与食材只缺“uvetta”的细节：同一所学校里，甜点也得靠偷溜才能做得成。
 
-> **原句 11:** "Un brivido mi risale lungo tutta la mia spina dorsale. Non ho mai fatto niente del genere con Nathan e al solo pensiero che questa è la mia prima volta in assoluto, mi agito."
-
-**中文理解**：Ava 一阵战栗沿着整条脊柱往上冒；她从未和 Nathan 做过这种事，一想到这就是自己人生中的第一次，心里便慌了。
-**关键词**：brivido / spina dorsale / Nathan / prima volta / agito
-**为什么这样写**：视角落在 Ava 的感官上：先写“brivido”的身体反应，再交代“prima volta in assoluto”的紧张。她的“mi agito”不是拒绝，而是把第一次的分量如实说出来。
-**读者视角提示**：接下去 Nathan 先问“Mi fermo, se non vuoi…”，她回“Non fermarti, ti prego”；这一段的同意是来回确认过的，不是被省略的。
-
-> **原句 12:** "Ammetto che potrei quasi abituarmi a vivere qui, al terzo piano. … Il preside non potrebbe mai accettare di togliere per sempre questa divisione sociale, neppure se a chiederlo fosse il re in persona."
+> **原句 11:** "Ammetto che potrei quasi abituarmi a vivere qui, al terzo piano. … Il preside non potrebbe mai accettare di togliere per sempre questa divisione sociale, neppure se a chiederlo fosse il re in persona."
 
 **中文理解**：Ava 承认自己几乎能习惯住在三楼；可她清楚，校长绝不可能永远废除这道社会性的隔阂，哪怕“国王本人”开口也一样。
 **关键词**：terzo piano / divisione sociale / preside / re
 **为什么这样写**：三楼的舒适与“divisione sociale”同时进入 Ava 的视线：她向往这里，却清醒地知道等级不会因个人恩宠消失。“neppure se... il re”的夸张把她的悲观写到底。
 **读者视角提示**：Ava 的向往和悲观是一体两面；等 Nathan 说要向校长提废除楼层划分，读者已经先替这场交涉掂出了重量。
+
+> **原句 12:** "Un brivido mi risale lungo tutta la mia spina dorsale. Non ho mai fatto niente del genere con Nathan e al solo pensiero che questa è la mia prima volta in assoluto, mi agito."
+
+**中文理解**：Ava 一阵战栗沿着整条脊柱往上冒；她从未和 Nathan 做过这种事，一想到这就是自己人生中的第一次，心里便慌了。
+**关键词**：brivido / spina dorsale / Nathan / prima volta / agito
+**为什么这样写**：视角落在 Ava 的感官上：先写“brivido”的身体反应，再交代“prima volta in assoluto”的紧张。她的“mi agito”不是拒绝，而是把第一次的分量如实说出来。
+**读者视角提示**：接下去 Nathan 先问“Mi fermo, se non vuoi…”，她回“Non fermarti, ti prego”；这一段的同意是来回确认过的，不是被省略的。
 
 ## 本章词汇
 

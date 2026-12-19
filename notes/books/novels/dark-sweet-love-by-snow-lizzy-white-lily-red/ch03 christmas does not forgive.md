@@ -37,7 +37,7 @@ modified: "2026-12-18"
 **中文理解**：他家族几代富有，握有全苏格兰至少四成最奢华的房产；全校都知道要离他和表亲 Damien 远点，他们能在几秒内毁掉你，而你根本不会察觉。
 **关键词**：quaranta per cento / proprietà / cugino Damien / rovinarti / pochi secondi
 **为什么这样写**：用“至少四成房产”这一硬数字替贵族身份标价，再用“tutti in questa scuola”把畏惧写成校规般的常识；末尾的“non te ne accorgeresti mai”最狠，危险在于你连自己被毁了都不知道。
-**读者视角提示**：Damien 第一次出场是被归到“要躲开”的名单里，而他和 Damien 共享“loro”这个主语；记住这条表亲关系，后文说到他们同处一室时，才知道那是什么分量。
+**读者视角提示**：Damien 第一次出场是被归到“要躲开”的名单里，而 Nathan 和 Damien 共享“loro”这个主语；记住这条表亲关系，后文说到他们同处一室时，才知道那是什么分量。
 > **原句 6:** "I miei genitori hanno lavorato come domestici per i genitori di Nathan per molti anni. Mio padre si occupava del giardino, mentre mia madre era la cuoca di casa. Io giravo spesso per la proprietà dei Monroe, visto che i miei non potevano permettersi di pagare una tata."
 **中文理解**：我父母多年给 Nathan 的父母当家仆：父亲照料花园，母亲是宅里的厨师；因为请不起保姆，她小时候常独自在 Monroe 家的产业里转悠。
 **关键词**：domestici / giardino / cuoca / proprietà / tata

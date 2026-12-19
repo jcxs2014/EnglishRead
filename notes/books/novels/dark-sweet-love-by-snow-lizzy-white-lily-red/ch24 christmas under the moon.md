@@ -29,19 +29,19 @@ modified: "2026-12-19"
 **为什么这样写**：先写“走来”，再用“Anzi, sarebbe più esatto dire che fluttua”自己改口：叙述者想用常理去套眼前的东西，却只能诚实抬头纠正。三米高、镰刀、黑斗篷三个细节都走最省字的路，恐惧却靠那个改口更真实。
 **读者视角提示**：上一段刚说“没料到会遇到超自然的东西”。这个巨人到底是扮鬼的人，还是真的幽灵，本章一直没给答案，只剩“它不出声”这件事在压人。
 
-> **原句 3:** "L’aria mi si ferma in gola, un macigno sul petto che mi impedisce di respirare. Non c’è bisogno che lo spirito parli, capisco da solo quale sarà il mio destino, d’altronde ho sempre saputo di star camminando sull’orlo di un precipizio."
-
-**中文理解**：气堵在喉咙里，一块巨石压在胸口让我吸不进气。幽灵不必开口，我自己就明白自己的命运会怎样——毕竟我一直知道自己走在悬崖边上。
-**关键词**：macigno sul petto / mio destino / orlo di un precipizio
-**为什么这样写**：前半句是身体，后半句忽然转成“我一直知道”。这个转折把幽灵的沉默解释成不必说：Damien 对自己的下场早有预感。一个常把危险挂在嘴边的人，此刻才承认那不是修辞。
-**读者视角提示**：“orlo di un precipizio”是对他接下来“原来就是酒精”的铺垫。别忘了向他展示墓碑的幽灵只表演、不说话，他的预言全靠 Damien 自己补完。
-
-> **原句 4:** "Sento un vuoto spalancarsi al centro del petto. Nathan non è semplicemente mio cugino. È l’estensione della mia stessa anima, il mio migliore amico, l’unica persona a cui mi sono aggrappato ogni volta che il mondo attorno a me sembrava crollare."
+> **原句 3:** "Sento un vuoto spalancarsi al centro del petto. Nathan non è semplicemente mio cugino. È l’estensione della mia stessa anima, il mio migliore amico, l’unica persona a cui mi sono aggrappato ogni volta che il mondo attorno a me sembrava crollare."
 
 **中文理解**：胸口中央好像裂开一个空洞。Nathan 不单单是我的表哥。他是我灵魂的延伸，是我最好的朋友，是世界在我身边崩塌时我唯一能依靠的那个人。
 **关键词**：vuoto spalancarsi / l’estensione della mia stessa anima / mondo attorno a me
 **为什么这样写**：先给感觉“空洞”，再用三个同位语去填它：灵魂的延伸、最好的朋友、唯一能靠住的人。句中“a cui mi sono aggrappato ogni volta che il mondo attorno a me sembrava crollare”把 Nathan 写成反复使用的绳索，所以一想到 2028 年就断，空洞才落回胸口。
 **读者视角提示**：这段几乎只写 Damien 怎么依赖 Nathan。回头看他此前多少次冲动、多少次把局面丢给表哥，这个“唯一的绳索”才显出重量。
+
+> **原句 4:** "L’aria mi si ferma in gola, un macigno sul petto che mi impedisce di respirare. Non c’è bisogno che lo spirito parli, capisco da solo quale sarà il mio destino, d’altronde ho sempre saputo di star camminando sull’orlo di un precipizio."
+
+**中文理解**：气堵在喉咙里，一块巨石压在胸口让我吸不进气。幽灵不必开口，我自己就明白自己的命运会怎样——毕竟我一直知道自己走在悬崖边上。
+**关键词**：macigno sul petto / mio destino / orlo di un precipizio
+**为什么这样写**：前半句是身体，后半句忽然转成“我一直知道”。这个转折把幽灵的沉默解释成不必说：Damien 对自己的下场早有预感。一个常把危险挂在嘴边的人，此刻才承认那不是修辞。
+**读者视角提示**：“orlo di un precipizio”是对他接下来“原来就是酒精”的铺垫。别忘了向他展示墓碑的幽灵只表演、不说话，他的预言全靠 Damien 自己补完。
 
 > **原句 5:** "L’alcol che cercavo con disperazione, che buttavo giù per anestetizzare la mia mente e scappare dalla realtà, non era altro che un’illusione di salvezza. Quel vizio mi sta consumando dall’interno. E mi ridurrà in cenere."
 
