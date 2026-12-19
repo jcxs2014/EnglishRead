@@ -1,0 +1,79 @@
+{
+  "chapter": "ch12",
+  "text": "ch12_capitolo_10_lo_spirito_del_natale_passat.txt",
+  "facts": [
+    {
+      "fact": "12月21日午夜，Esme与Damien来到屋顶，发现一台旧磁带录音机，上面系着红蝴蝶结和槲寄生枝。",
+      "anchor": "Ma ora, all’aperto con l’aria fredda di dicembre, il mio cuore riprende a martellare non appena lo vedo: un vecchio registratore a cassette.\n\n\nMa non è il registratore a inquietarmi, quanto ciò che lo adorna.\n\n\nUn fiocco rosso e un rametto di vischio.",
+      "start": 1245,
+      "end": 1496
+    },
+    {
+      "fact": "Esme因焦虑按下录音机的播放键，录音里传出Ellie的声音，她惊呼“天哪……是Ellie”。",
+      "anchor": "Per l’ansia ho già premuto il tasto “play” del registratore. Uno stridore metallico e il fruscio tipico delle vecchie cassette a nastro è l’unico suono che sentiamo. Poi si leva una voce. Il cuore mi si ferma in gola.\n\n\n«Oh, mio Dio… è Ellie».",
+      "start": 3150,
+      "end": 3393
+    },
+    {
+      "fact": "Ellie在录音中说这是她录的第五盘磁带，她因考试临近、必须拿最高分才能保住奖学金而睡不好，当时离圣诞还有两周。",
+      "anchor": "«Okay… ci riprovo. È la quinta cassetta che registro perché continua a tremarmi la voce», dice Ellie nella registrazione, a mo’ di diario. «Mi sento stupida a parlare da sola, ma lo psicologo dice che dire ad alta voce ciò che provo potrebbe aiutarmi. Quindi… vediamo. Sto dormendo poco ultimamente, gli esami sono alle porte, io devo prendere il massimo dei voti per mantenere la borsa di studio; fallire non è un’opzione plausibile. Fa un freddo terribile. Le finestre del dormitorio al primo piano lasciano passare gli spifferi e credo di non sentire più le dita dei piedi. Mancano due settimane a Natale e hanno decorato l’esterno e l’interno con tutti gli addobbi. Da lontano la scuola sembra quasi bella».",
+      "start": 3566,
+      "end": 4277
+    },
+    {
+      "fact": "Ellie在录音里说，三楼的一群男生拦住她、抢走书包并把书和笔记倒进雪里；随后几个女生把她推倒在地，用剪刀剪掉她的头发。",
+      "anchor": "«Oggi sono andata nei giardini a fare una passeggiata. Avevo bisogno di un po’ d’aria fresca per staccare la spina dopo ore trascorse a studiare ma… ho incontrato un gruppo di ragazzi del terzo piano. Mi hanno sbarrato la strada, rubato lo zaino e lo hanno rovesciato sulla neve, lasciando che i miei libri e i miei appunti si inzuppassero. Uno di loro ha detto che le borsiste non dovrebbero nemmeno respirare la loro stessa aria, che siamo feccia che degrada la scuola. Un altro mi ha chiesto se i miei genitori puliscono i bagni per pagarmi la retta. Mentre cercavo di trattenere le lacrime, alcune ragazze sono arrivate alle mie spalle. Mi hanno spinto a terra e mi hanno bloccata lì. Ho visto le forbici sfiorarmi la testa e il suono dei capelli tagliati via di netto. Ridevano tutti».",
+      "start": 4413,
+      "end": 5203
+    },
+    {
+      "fact": "Ellie说Damien和Nathan是全校公认的霸主，但两人没有制止霸凌，只冷眼旁观。",
+      "anchor": "«Poi sono arrivati loro», riprende, dopo alcuni minuti. «Damien e Nathan. I padroni indiscussi di questa scuola, quelli a cui tutti chiedono il permesso persino per respirare».\n\n\nLancio a Damien un’occhiata e lo trovo ancora più pallido dopo aver sentito il suo nome.\n\n\n«Ma non hanno mosso un dito», prosegue, e ogni parola è intrisa di disprezzo. «Non sono intervenuti, non hanno imposto ai loro amici di fermarsi né di chiedermi scusa. Hanno preferito guardare la scena con quella loro intollerabile indifferenza.",
+      "start": 5412,
+      "end": 5927
+    },
+    {
+      "fact": "Esme在Damien追问下承认，是自己把Ellie排除在生活之外，不是母亲，“只有我”。",
+      "anchor": "«Ma sono stata io a tagliare fuori Ellie, non mia madre. Solo io».",
+      "start": 21048,
+      "end": 21114
+    },
+    {
+      "fact": "闪回中，母亲要Esme“做新人”，并警告：若她坚持和Ellie做朋友，就不能保证她的“新开始”。",
+      "anchor": "Devi essere una persona nuova, figlia mia. Ma se insistessi a rimanere amica di Ellie, io questo nuovo inizio non te lo potrei garantire.",
+      "start": 15521,
+      "end": 15658
+    },
+    {
+      "fact": "Damien承认自己在去年圣诞夜之前根本不记得Ellie，并说自己清楚记得自己是什么样的人。",
+      "anchor": "«Io Ellie… non la ricordavo prima di quella notte dello scorso Natale».\n\n\nLui stringe la mascella e abbassa di nuovo lo sguardo come se si vergognasse di ammetterlo ad alta voce.\n\n\n«Dopo la sua morte ci ho provato», si passa una mano sulla nuca in un gesto nervoso. «Ho cercato in tutti i modi di ricordarla. Mi sono sforzato di ricostruire ogni dettaglio di quegli anni, ma… io lei non me la ricordavo. È come se non fosse mai esistita per me. Ed è assurdo pensare che invece lei sapeva con esattezza chi fossi. Questo dimostra solo quanto poco mi sia mai importato degli altri. Per questo, quella notte di un anno fa, ero convinto di non averla mai vista prima. Pensavo addirittura che non frequentasse nemmeno la nostra scuola. Però c’è una cosa che ricordo perfettamente».\n\n\nStringe le dita fino a far sbiancare le nocche.\n\n\n«Me».\n\n\nLo fisso senza capire. Sto per domandarglielo ma Damien lascia uscire una risata vuota.\n\n\n«Ricordo benissimo che razza di persona ero».",
+      "start": 21394,
+      "end": 22366
+    }
+  ],
+  "relationships": [
+    "Esme与Ellie从四岁起认识（«Ci conosciamo da quando avevamo quattro anni»），曾是最好的朋友、像姐妹一样（«Eravamo come sorelle»）；Esme后来不再理她，Ellie说«Per lei… non esistevo più»。Esme向Damien承认«Sì… la conoscevo»和«Ci ho rotto io»。",
+    "Esme的母亲以«nuovo inizio»为条件，要她别再和Ellie做朋友，并说Ellie会«restare indietro»；Esme说母亲操纵了自己，但承认最终是自己«tagliare fuori Ellie»、«Solo io»。",
+    "Damien与Nathan是学校里的«padroni indiscussi»，也是朋友；Ellie说他们有权制止霸凌却选择冷漠。Damien说自己不会因贫富背弃Nathan或Aiden（«Io non mi sognerei mai di voltare le spalle a Nathan o a Aiden»）。",
+    "Esme与Damien关系亲近又紧张：她已很久没主动碰他（«non più da quando mi ha lasciata»）；Damien后来向Esme道歉（«Scusami…»），并说自己是«l’ultima persona sulla terra»有资格指责别人错误的人。",
+    "Ellie认识Damien和Nathan，并说他们清楚自己是谁；Damien承认去年圣诞夜之前根本不记得Ellie，并说自己当年«fingevo di non vedere»霸凌。",
+    "Ellie家因父母公司破产而失去一切；Esme家富有，凭家族财力入读George Ariot School，Ellie靠奖学金，被分到一楼，Esme升到二楼。",
+    "Ellie的父母与Esme的父母曾是朋友，两人像姐妹一样一起长大。",
+    "Damien的父亲对他提出«cose impossibili»般的要求，他以此为自己无暇顾及他人辩解。"
+  ],
+  "numbers": [
+    "«21 dicembre. Mezzanotte» — 日期与时刻：12月21日午夜",
+    "«Quattro giorni al Natale» — 距圣诞节四天",
+    "«Tre visite porta la notte di Natale,» — 便条诗：圣诞夜将有三访",
+    "«È la quinta cassetta che registro» — Ellie在录第五盘磁带",
+    "«Mancano due settimane a Natale» — 距圣诞节两周",
+    "«da quando avevamo quattro anni» — Esme与Ellie从四岁起认识",
+    "«prima dello scorso Natale non sapevo nemmeno chi fosse questa Ellie» — Damien说去年圣诞前不知道Ellie是谁",
+    "«quella notte dello scorso Natale» — 去年圣诞夜",
+    "«quella notte di un anno fa» — 一年前的那一夜",
+    "«un gruppo di ragazzi del terzo piano» — 霸凌者来自三楼",
+    "«Io sono stata destinata al primo piano» — Ellie被分到一楼",
+    "«lei è salita di diritto al secondo» — Esme升到二楼",
+    "«Le finestre del dormitorio al primo piano» — Ellie的宿舍在一楼"
+  ]
+}

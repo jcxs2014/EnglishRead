@@ -69,6 +69,45 @@
       "no": 6,
       "segments": [
         {
+          "text": "Sul volto di Sophia si dipinge un sorriso di pura vittoria. «O fai quello che ti diciamo, o sai già che fine farà l’azie",
+          "ok": true,
+          "pos": 6810
+        },
+        {
+          "text": "». I suoi contatti sono ovunque. Le basterebbe una sola telefonata per distruggere la mia famiglia; ormai sono mesi che ",
+          "ok": true,
+          "pos": 6946
+        }
+      ],
+      "words": 53
+    },
+    {
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "«Li ho tutti sul computer in camera mia. Ci impiegherò meno di un secondo a mandarli a tutta la scuola, non appena la bu",
+          "ok": true,
+          "pos": 7905
+        },
+        {
+          "text": "». «Finirai nei guai anche tu, così». «Credi davvero che sia così stupida? Nei video ci sei solo tu. E sai cosa succede ",
+          "ok": true,
+          "pos": 8051
+        },
+        {
+          "text": "e poi, diciamocelo, chi crederebbe mai a una come te?»",
+          "ok": true,
+          "pos": 8228
+        }
+      ],
+      "words": 69
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
           "text": "Ricordo ancora l’unica volta in cui trovai il coraggio di confidarmi con mia madre. Mi tenevo tutto dentro da così tanto",
           "ok": true,
           "pos": 8896
@@ -77,8 +116,8 @@
       "words": 52
     },
     {
-      "block": "原句7",
-      "no": 7,
+      "block": "原句9",
+      "no": 9,
       "segments": [
         {
           "text": "Damien non è solo il ragazzo con la peggiore reputazione dell’istituto, ma è anche il più temuto e rispettato. Di sangue",
@@ -89,8 +128,8 @@
       "words": 50
     },
     {
-      "block": "原句8",
-      "no": 8,
+      "block": "原句10",
+      "no": 10,
       "segments": [
         {
           "text": "Damien non dice nulla. Resta immobile a fissarli e io so, con assoluta certezza, che ha capito che stanno mentendo; eppu",
@@ -101,8 +140,20 @@
       "words": 38
     },
     {
-      "block": "原句9",
-      "no": 9,
+      "block": "原句11",
+      "no": 11,
+      "segments": [
+        {
+          "text": "«E per quale motivo dovrei farlo?». Damien si blocca sui suoi passi e si volta. «Non so se ti sei degnata di guardare fu",
+          "ok": true,
+          "pos": 16428
+        }
+      ],
+      "words": 67
+    },
+    {
+      "block": "原句12",
+      "no": 12,
       "segments": [
         {
           "text": "È quel maledetto tic, lo stesso identico movimento involontario che aveva il giorno in cui senza troppe spiegazioni mi a",
@@ -113,8 +164,8 @@
       "words": 52
     },
     {
-      "block": "原句10",
-      "no": 10,
+      "block": "原句13",
+      "no": 13,
       "segments": [
         {
           "text": "Un istante dopo aver pronunciato quella frase, il senso di colpa mi stringe la gola. Non avrei dovuto dirlo. So con cert",
@@ -125,8 +176,20 @@
       "words": 41
     },
     {
-      "block": "原句11",
-      "no": 11,
+      "block": "原句14",
+      "no": 14,
+      "segments": [
+        {
+          "text": "«È meglio se sali al terzo piano insieme a me, Esme. Dobbiamo concentrare il riscaldamento in pochi ambienti per non dis",
+          "ok": true,
+          "pos": 24629
+        }
+      ],
+      "words": 61
+    },
+    {
+      "block": "原句15",
+      "no": 15,
       "segments": [
         {
           "text": "Chiunque l’abbia lasciato sa cos’è successo il Natale scorso. Quelle parole potrebbero anche essere uno scherzo di catti",
@@ -216,6 +279,36 @@
     {
       "block": "原句6",
       "cjk": {
+        "中文理解": 64,
+        "关键词": 0,
+        "为什么这样写": 60,
+        "读者视角提示": 79
+      },
+      "cjk_ratio": {
+        "中文理解": 0.8,
+        "关键词": 0.0,
+        "为什么这样写": 0.52,
+        "读者视角提示": 0.84
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 80,
+        "关键词": 0,
+        "为什么这样写": 57,
+        "读者视角提示": 57
+      },
+      "cjk_ratio": {
+        "中文理解": 0.77,
+        "关键词": 0.0,
+        "为什么这样写": 0.75,
+        "读者视角提示": 0.63
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
         "中文理解": 61,
         "关键词": 0,
         "为什么这样写": 53,
@@ -229,7 +322,7 @@
       }
     },
     {
-      "block": "原句7",
+      "block": "原句9",
       "cjk": {
         "中文理解": 63,
         "关键词": 0,
@@ -244,7 +337,7 @@
       }
     },
     {
-      "block": "原句8",
+      "block": "原句10",
       "cjk": {
         "中文理解": 54,
         "关键词": 0,
@@ -259,7 +352,22 @@
       }
     },
     {
-      "block": "原句9",
+      "block": "原句11",
+      "cjk": {
+        "中文理解": 77,
+        "关键词": 0,
+        "为什么这样写": 62,
+        "读者视角提示": 64
+      },
+      "cjk_ratio": {
+        "中文理解": 0.77,
+        "关键词": 0.0,
+        "为什么这样写": 0.5,
+        "读者视角提示": 0.7
+      }
+    },
+    {
+      "block": "原句12",
       "cjk": {
         "中文理解": 65,
         "关键词": 0,
@@ -274,7 +382,7 @@
       }
     },
     {
-      "block": "原句10",
+      "block": "原句13",
       "cjk": {
         "中文理解": 46,
         "关键词": 0,
@@ -289,7 +397,22 @@
       }
     },
     {
-      "block": "原句11",
+      "block": "原句14",
+      "cjk": {
+        "中文理解": 78,
+        "关键词": 0,
+        "为什么这样写": 58,
+        "读者视角提示": 68
+      },
+      "cjk_ratio": {
+        "中文理解": 0.7,
+        "关键词": 0.0,
+        "为什么这样写": 0.33,
+        "读者视角提示": 0.79
+      }
+    },
+    {
+      "block": "原句15",
       "cjk": {
         "中文理解": 55,
         "关键词": 0,
@@ -319,7 +442,7 @@
       "为什么这样写",
       "读者视角提示"
     ],
-    "blocks": 11,
+    "blocks": 15,
     "block_median": 10.5,
     "block_range": [
       2,
@@ -338,9 +461,9 @@
     "baseline": "book"
   },
   "counts": {
-    "blocks": 11,
+    "blocks": 15,
     "quote_long": 0,
-    "segments": 11,
+    "segments": 18,
     "segment_miss": 0,
     "struct_bad": 0,
     "empty_quote": 0,

@@ -1,0 +1,84 @@
+{
+  "chapter": "ch07",
+  "text": "ch07_capitolo_5_l_amore_non_basta_a_natale.txt",
+  "facts": [
+    {
+      "fact": "内森坦言自己认识艾娃·克拉克已超过八年，却始终没有勇气告诉她他爱她。",
+      "anchor": "Conosco Ava Clark da più di otto anni. Eppure, non ho mai avuto il coraggio di dirle che sono innamorato di lei.",
+      "start": 1201,
+      "end": 1313
+    },
+    {
+      "fact": "内森说他和艾娃自去年圣诞节起就不再见面。",
+      "anchor": "Abbiamo smesso di vederci dal Natale scorso.",
+      "start": 1759,
+      "end": 1803
+    },
+    {
+      "fact": "内森在窗台上发现那张烦人的纸条，纸条系着红色蝴蝶结和一片槲寄生叶。",
+      "anchor": "Ho trovato quel fastidioso biglietto appoggiato al davanzale. Era legato attorno a un fiocco rosso e una foglia di vischio.",
+      "start": 3202,
+      "end": 3325
+    },
+    {
+      "fact": "内森告诉达米安，他担心艾娃正在崩溃。",
+      "anchor": "«Ho paura che Ava stia crollando», lo informo.",
+      "start": 6665,
+      "end": 6711
+    },
+    {
+      "fact": "内森看到艾娃坐在礼堂舞台上、双腿悬空，头靠在杰米肩上，并称一直暗恋她的杰米是个白痴。",
+      "anchor": "Ava è seduta sul palco, le gambe a penzoloni, e la testa appoggiata sulla spalla di Jamie, un idiota che ha una cotta per lei da, tipo, sempre.",
+      "start": 9018,
+      "end": 9161
+    },
+    {
+      "fact": "艾娃告诉内森，她感觉有人在观察自己，看到影子后追了过去却找不到人，只在地上发现了这只打火机。",
+      "anchor": "«Ho avuto l’impressione che qualcuno mi stesse osservando. Ho visto un’ombra e sono corsa, ma non ho trovato nessuno. Poi a terra c’era questo». Sfila dalla tasca un accendino e me lo porge.",
+      "start": 18179,
+      "end": 18369
+    },
+    {
+      "fact": "艾娃告诉内森，那人是斯科特·塔维兹，正是内森先前看到与杰米在一起的那个男生。",
+      "anchor": "«Scott Tavez», dice lei, anticipando la mia domanda. «È il ragazzo che hai visto prima insieme a Jamie».",
+      "start": 18525,
+      "end": 18629
+    },
+    {
+      "fact": "内森拒绝离开，并向艾娃明确表示自己要留在这里陪她。",
+      "anchor": "«Resto qui con te», la informo.",
+      "start": 20612,
+      "end": 20643
+    }
+  ],
+  "relationships": [
+    "内森·门罗（Nathan Monroe）是亚瑟（Arthur）与克拉拉（Clara）的儿子；父亲出身世代富有的家族，母亲来自同样富有、拥有一家历史悠久的五星级酒店连锁的家族。",
+    "达米安是内森的表兄弟（cugino），两人也是最好的朋友：内森的父亲与达米安的父亲尼尔·门罗（Neil Monroe）是兄弟；达米安闯祸时内森常替他善后。",
+    "艾娃·克拉克（Ava Clark）与内森相识超过八年；内森深爱她但从未表白。两人是童年好友（或前童年好友），自去年圣诞节起不再见面、逐渐疏远，内森仍暗中关注并一心想保护她。",
+    "杰米（Jamie）被艾娃称为只是朋友，但内森说杰米一直暗恋艾娃，并因看到艾娃把头靠在他肩上而吃醋。",
+    "洛根（Logan）是内森的好朋友。",
+    "斯科特·塔维兹（Scott Tavez）是内森先前看到与杰米在一起的男生，也是艾娃怀疑跟踪、偷看她的人；他是校篮球队明星、在奖学金生中很受欢迎，传闻毕业后会成为职业球员。",
+    "校园内的阶层关系：内森等三楼学生住豪华房间，艾娃等学生住低楼层破旧房间；这种社会分隔没有阻止内森与艾娃曾偷偷在屋顶见面，但学校世代都是特权者的避风港、普通学生的地狱。"
+  ],
+  "numbers": [
+    "Capitolo 5：章节编号，第5章。",
+    "20 dicembre：日期，12月20日。",
+    "Cinque giorni al Natale：距圣诞节还有五天。",
+    "più di otto anni：内森认识艾娃·克拉克已超过八年。",
+    "Da. Otto. Lunghissimi. Anni.：内森以断句强调“八年，漫长至极的八年”。",
+    "da otto anni：内森说想借这次相处，终于向艾娃告白自己八年来对她的感情。",
+    "Sono tre giorni che non smette in realtà.：大雪实际上已连续下了三天还没停。",
+    "è da tre giorni che la connessione è andata：电话连接已中断三天。",
+    "una storica catena di hotel a cinque stelle：内森母亲克拉拉家族拥有历史悠久的五星级酒店连锁。",
+    "Noi del terzo piano alloggiamo in stanze lussuose.：三楼学生住豪华房间。",
+    "Per noi del terzo piano, è praticamente impossibile conoscere tutti gli studenti borsisti.：对三楼学生而言，几乎不可能认识所有奖学金生。",
+    "andrò al primo piano e terrò sott’occhio Ava：内森决定去一楼守着艾娃。",
+    "Se ti scoprono al primo piano, sono guai…：艾娃担心内森在一楼被发现会惹麻烦。",
+    "Con la camicia aperta di almeno tre bottoni：达米安的衬衫至少敞开三颗纽扣。",
+    "Sull’argento rovinato sono incise due iniziali.：磨损的银色表面上刻有两个首字母。",
+    "S.T.：打火机上的首字母，对应斯科特·塔维兹（Scott Tavez）。",
+    "Natale scorso：去年圣诞节；内森与艾娃停止见面、疏远，以及秘密事件都追溯到这个圣诞节。",
+    "ieri sera：昨晚；内森听到达米安房间传来大响动。",
+    "questa mattina：今天早上；内森锻炼醒来发现达米安睡在走廊地板上。"
+  ]
+}
