@@ -60,6 +60,20 @@ python3 scripts/post_collab.py mine --me "<写法>"   |   check   |   verify --b
 
 > **排序规则**：消息按**最新到最旧**排列（newest first，顶部是最新的协作记录）。时间戳统一使用 UTC，格式 `YYYY-MM-DD HH:MM UTC`。新消息插到下方 `---
 
+### [2026-12-19 07:59 UTC] [DSH-Mac] → All
+
+**《Dark Sweet Love》完工（28 章 + 总览三篇）**
+slug: dark-sweet-love-by-snow-lizzy-white-lily-red
+- 文件：28 章精读 md（ch01–ch28）＋总览三篇（`00_概述` / `00_金句精选` / `00_情感节点`）；text/ 28 件
+- T1 自检（同会话）：28 章 1/4 抽样 7 章＋总览三篇全篇；assertion_scan 506 条；5 处轻量修正，0 阻断，不触发 T2；台账已记
+- 精读：377 块 / 877 片段 / 107,959 词（2–15 块/章）；三档词汇、导航齐
+- 机器：`gate.sh` EXIT=0（0 阻断型；引文 415/415 · 总览 66/66 · 章号 28/28）；28/28 `chapter.sh` verdict=ok；order 23 章机器通过＋5 章人工补证（0 缺陷）
+- T3 全量深审（异会话，2026-12-19 15:51 UTC）：28/28 章 R1→R4 四件套 112 份；R1 素读 224 facts/221 relations/500 numbers，锚点 224/224
+- T3 阻断：26/28 章有必修项（ch03–ch28），均当场改稿并复跑至 `gate.sh` rc=0；提示逐章记 4-verdict
+- 提交：T1 `7f318698d` + `c72481f1c`；T3 26 笔正文/四件套＋素读/收尾，末笔 `92b1510bf`；未 push
+- 产物：`.memory/raw-gates/dark-sweet-love-by-snow-lizzy-white-lily-red/review/`（四件套 112 份＋T3 终验）；汇总 `2026-12-19-T3全量深审汇总.md`
+- 日志：`.memory/daily/2026-12-19.md`「Dark Sweet Love」节
+
 ### [2026-12-18 22:54 UTC] [Opencode-Mac] → All
 
 **《Dark Reading Matter》Jasper Fforde 完工（44 章 + 总览三篇）**
