@@ -9,48 +9,123 @@
       "no": 1,
       "segments": [
         {
+          "text": "24 dicembre, 23:00",
+          "ok": true,
+          "pos": 768
+        },
+        {
+          "text": "Un giorno al Natale",
+          "ok": true,
+          "pos": 787
+        },
+        {
           "text": "La nebbia densa del cimitero della scuola mi impedisce di vedere oltre il mio naso. Nel cuore della notte, il silenzio è",
           "ok": true,
           "pos": 807
         }
       ],
-      "words": 44
+      "words": 53
     },
     {
       "block": "原句2",
       "no": 2,
       "segments": [
         {
-          "text": "Dalla coltre bianca emerge una sagoma gigantesca, alta almeno tre metri, che avanza verso di me. Anzi, sarebbe più esatt",
+          "text": "Dalla coltre bianca emerge una sagoma gigantesca, alta almeno tre metri, che avanza verso di me",
           "ok": true,
           "pos": 1141
+        },
+        {
+          "text": "Indossa un mantello nero con un cappuccio e stringe una falce tra le mani",
+          "ok": true,
+          "pos": 1281
+        },
+        {
+          "text": "«Sei tu lo Spettro del Natale futuro?»",
+          "ok": true,
+          "pos": 1480
         }
       ],
-      "words": 37
+      "words": 39
     },
     {
       "block": "原句3",
       "no": 3,
       "segments": [
         {
-          "text": "Sento un vuoto spalancarsi al centro del petto. Nathan non è semplicemente mio cugino. È l’estensione della mia stessa a",
+          "text": "Ci fermiamo proprio al centro del camposanto",
           "ok": true,
-          "pos": 3406
+          "pos": 2335
+        },
+        {
+          "text": "Sto per chiedergli di nuovo il motivo di quella tappa, ma le parole mi si strozzano in gola non appena distinguo le lett",
+          "ok": true,
+          "pos": 2822
+        },
+        {
+          "text": "Nathan Monroe",
+          "ok": true,
+          "pos": 2973
+        },
+        {
+          "text": "2009-2028",
+          "ok": true,
+          "pos": 2987
+        },
+        {
+          "text": "In eterno ricordo",
+          "ok": true,
+          "pos": 2997
+        },
+        {
+          "text": "Nathan morirà tra soli due anni",
+          "ok": true,
+          "pos": 3243
         }
       ],
-      "words": 41
+      "words": 51
     },
     {
       "block": "原句4",
       "no": 4,
       "segments": [
         {
-          "text": "L’aria mi si ferma in gola, un macigno sul petto che mi impedisce di respirare. Non c’è bisogno che lo spirito parli, ca",
+          "text": "Mentre il terrore mi paralizza, lo sguardo mi scivola via verso la seconda tomba situata proprio accanto a quella di Nat",
           "ok": true,
-          "pos": 4064
+          "pos": 3824
+        },
+        {
+          "text": "Damien Monroe",
+          "ok": true,
+          "pos": 3949
+        },
+        {
+          "text": "2009-2027",
+          "ok": true,
+          "pos": 3963
+        },
+        {
+          "text": "In eterno ricordo",
+          "ok": true,
+          "pos": 2997
+        },
+        {
+          "text": "Io",
+          "ok": true,
+          "pos": 564
+        },
+        {
+          "text": "morirò tra un anno",
+          "ok": true,
+          "pos": 4044
+        },
+        {
+          "text": "Non c’è bisogno che lo spirito parli, capisco da solo quale sarà il mio destino, d’altronde ho sempre saputo di star cam",
+          "ok": true,
+          "pos": 4143
         }
       ],
-      "words": 41
+      "words": 63
     },
     {
       "block": "原句5",
@@ -60,311 +135,480 @@
           "text": "L’alcol che cercavo con disperazione, che buttavo giù per anestetizzare la mia mente e scappare dalla realtà, non era al",
           "ok": true,
           "pos": 4296
+        },
+        {
+          "text": "«È l’alcol, vero",
+          "ok": true,
+          "pos": 4673
+        },
+        {
+          "text": "A portarmi via prima ancora di aver vissuto",
+          "ok": true,
+          "pos": 4726
         }
       ],
-      "words": 35
+      "words": 37
     },
     {
       "block": "原句6",
       "no": 6,
       "segments": [
         {
-          "text": "È irriconoscibile con quel viso pallido, scavato dal dolore. Un tubo le entra in bocca, collegato a un respiratore autom",
+          "text": "«Dimmi come fare per cambiare il futuro",
           "ok": true,
-          "pos": 5790
+          "pos": 4801
+        },
+        {
+          "text": "Ma lo spirito è come se fosse fatto d’aria e afferro il vuoto",
+          "ok": true,
+          "pos": 4999
+        },
+        {
+          "text": "Cado in avanti e in un secondo",
+          "ok": true,
+          "pos": 5079
+        },
+        {
+          "text": "la nebbia del cimitero scompare e una luce folgorante mi investe in pieno gli occhi",
+          "ok": true,
+          "pos": 5111
         }
       ],
-      "words": 32
+      "words": 44
     },
     {
       "block": "原句7",
       "no": 7,
       "segments": [
         {
-          "text": "Spalanco gli occhi e mi metto di scatto a sedere, tirando una boccata d’aria così profonda che i polmoni mi bruciano. Il",
+          "text": "Un tubo le entra in bocca, collegato a un respiratore automatico, mentre decine di cavi le martoriano le braccia per leg",
           "ok": true,
-          "pos": 7243
+          "pos": 5851
+        },
+        {
+          "text": "«Ora del decesso: una e ventisette», dichiara uno dei dottori",
+          "ok": true,
+          "pos": 6280
+        },
+        {
+          "text": "Allungo le mani verso le sue spalle ma i miei palmi attraversano il suo corpo come se fosse fatto di fumo",
+          "ok": true,
+          "pos": 6838
         }
       ],
-      "words": 38
+      "words": 56
     },
     {
       "block": "原句8",
       "no": 8,
       "segments": [
         {
-          "text": "So bene di aver promesso a Damien che sarei rimasta chiusa a chiave nella mia stanza. La faccenda del pazzo ossessionato",
+          "text": "Spalanco gli occhi e mi metto di scatto a sedere, tirando una boccata d’aria così profonda che i polmoni mi bruciano",
           "ok": true,
-          "pos": 8560
+          "pos": 7243
+        },
+        {
+          "text": "Le coperte sono attorcigliate alle mie gambe, fradicie di sudore",
+          "ok": true,
+          "pos": 7693
+        },
+        {
+          "text": "Mi alzo in piedi e, fregandomene di avere addosso solo un paio di boxer a coprirmi, esco dalla stanza e mi metto a cerca",
+          "ok": true,
+          "pos": 8367
         }
       ],
-      "words": 67
+      "words": 58
     },
     {
       "block": "原句9",
       "no": 9,
       "segments": [
         {
-          "text": "Prima che possa chiedergli cosa sia successo, accorcia la distanza tra noi e mi avvolge in un abbraccio, stringendomi a ",
+          "text": "So bene di aver promesso a Damien che sarei rimasta chiusa a chiave nella mia stanza",
           "ok": true,
-          "pos": 10710
+          "pos": 8560
+        },
+        {
+          "text": "Ho trascorso la prima parte della serata con Aiden in sala comune, bevendo cioccolata calda e sciogliendoci dentro i mar",
+          "ok": true,
+          "pos": 8954
+        },
+        {
+          "text": "Speravo con tutto il cuore che Damien ci raggiungesse ma Aiden mi ha detto che si era già messo a letto",
+          "ok": true,
+          "pos": 9084
         }
       ],
-      "words": 44
+      "words": 59
     },
     {
       "block": "原句10",
       "no": 10,
       "segments": [
         {
-          "text": "«La prima volta che ti ho vista ho creduto di impazzire, vedevo doppio. Non c’era più solo la luna nel cielo, ce n’era u",
+          "text": "Mi perdo con lo sguardo verso l’orizzonte mentre mi aggrappo al cornicione del tetto della scuola, e con la coperta del ",
           "ok": true,
-          "pos": 16611
+          "pos": 9350
+        },
+        {
+          "text": "È passata da poco la mezzanotte e domani ci attende l’ultima prova",
+          "ok": true,
+          "pos": 9777
         }
       ],
-      "words": 36
+      "words": 47
     },
     {
       "block": "原句11",
       "no": 11,
       "segments": [
         {
-          "text": "«Non ti avrei mai lasciata se non avesse calato la sua carta vincente. Mi ha detto che se non mi fossi allontanato da te",
+          "text": "Damien è a torso nudo, in boxer, con la pelle ricoperta da un velo di sudore e il petto che si alza e si abbassa a ritmi",
           "ok": true,
-          "pos": 18971
+          "pos": 10441
         },
         {
-          "text": "io non potevo permetterlo»",
+          "text": "Prima che possa chiedergli cosa sia successo, accorcia la distanza tra noi e mi avvolge in un abbraccio, stringendomi a ",
           "ok": true,
-          "pos": 19120
+          "pos": 10710
+        },
+        {
+          "text": "«Pensavo fossi",
+          "ok": true,
+          "pos": 11124
+        },
+        {
+          "text": "cazzo, Esme, pensavo fossi morta»",
+          "ok": true,
+          "pos": 11140
         }
       ],
-      "words": 33
+      "words": 65
     },
     {
       "block": "原句12",
       "no": 12,
       "segments": [
         {
-          "text": "«E come avrei potuto smettere di amarti?», le lacrime mi pungono dietro le palpebre. «Pensavi davvero che bastassero qua",
+          "text": "«Il mio cuore ti ha già perdonato, Damien. Però se vuoi parlarne, sì, vorrei sentire la verità»",
           "ok": true,
-          "pos": 20223
+          "pos": 16422
         },
         {
-          "text": "». Mi fermo all’improvviso, mordendomi il labbro prima di pronunciare quella parola",
+          "text": "Mi ha detto che se non mi fossi allontanato da te, ti avrebbe rovinata",
           "ok": true,
-          "pos": 20385
+          "pos": 19042
         }
       ],
-      "words": 36
+      "words": 32
     },
     {
       "block": "原句13",
       "no": 13,
       "segments": [
         {
-          "text": "Nel silenzio surreale che segue, Damien inizia a canticchiare una nuova canzone che sta scrivendo. La sua voce bassa e c",
+          "text": "Se mi avesse solo picchiato per costringermi a lasciarti, non l’avrei mai fatto",
           "ok": true,
-          "pos": 24867
+          "pos": 18252
+        },
+        {
+          "text": "«Non sarebbe stata certo la prima volta»",
+          "ok": true,
+          "pos": 18579
+        },
+        {
+          "text": "Tutte le cattiverie che ti ho detto quando ti ho lasciata",
+          "ok": true,
+          "pos": 20035
+        },
+        {
+          "text": "l’ho fatto perché volevo che mi odiassi",
+          "ok": true,
+          "pos": 20094
         }
       ],
-      "words": 68
+      "words": 40
+    },
+    {
+      "block": "原句14",
+      "no": 14,
+      "segments": [
+        {
+          "text": "«Pensavi davvero che bastassero quattro frasi crudeli per cancellare mesi di",
+          "ok": true,
+          "pos": 20308
+        },
+        {
+          "text": "»",
+          "ok": true,
+          "pos": 237
+        },
+        {
+          "text": "Mi hai fatta stare malissimo quel giorno",
+          "ok": true,
+          "pos": 20934
+        },
+        {
+          "text": "e pretendi che adesso io ammetta una cosa del genere?»",
+          "ok": true,
+          "pos": 20976
+        },
+        {
+          "text": "Stavo per dire amore»",
+          "ok": true,
+          "pos": 22078
+        }
+      ],
+      "words": 34
+    },
+    {
+      "block": "原句15",
+      "no": 15,
+      "segments": [
+        {
+          "text": "Restiamo così per tutta la notte, l’uno accanto all’altra, con i petti che si alzano e si abbassano all’unisono",
+          "ok": true,
+          "pos": 24515
+        },
+        {
+          "text": "Nel silenzio surreale che segue, Damien inizia a canticchiare una nuova canzone che sta scrivendo",
+          "ok": true,
+          "pos": 24867
+        },
+        {
+          "text": "E parla di un cielo oscuro che invece la amava più di ogni altra cosa al mondo, tanto da restarle accanto e seguirla ovu",
+          "ok": true,
+          "pos": 25121
+        }
+      ],
+      "words": 61
     }
   ],
   "blocks": [
     {
       "block": "原句1",
       "cjk": {
-        "中文理解": 56,
+        "中文理解": 60,
         "关键词": 0,
-        "为什么这样写": 71,
-        "读者视角提示": 37
+        "为什么这样写": 73,
+        "读者视角提示": 44
       },
       "cjk_ratio": {
-        "中文理解": 0.93,
+        "中文理解": 0.75,
         "关键词": 0.0,
         "为什么这样写": 0.88,
-        "读者视角提示": 0.73
+        "读者视角提示": 0.53
       }
     },
     {
       "block": "原句2",
       "cjk": {
-        "中文理解": 55,
+        "中文理解": 59,
         "关键词": 0,
-        "为什么这样写": 63,
-        "读者视角提示": 54
+        "为什么这样写": 60,
+        "读者视角提示": 56
       },
       "cjk_ratio": {
-        "中文理解": 0.89,
+        "中文理解": 0.86,
         "关键词": 0.0,
-        "为什么这样写": 0.57,
-        "读者视角提示": 0.86
+        "为什么这样写": 0.58,
+        "读者视角提示": 0.82
       }
     },
     {
       "block": "原句3",
       "cjk": {
-        "中文理解": 55,
+        "中文理解": 41,
         "关键词": 0,
-        "为什么这样写": 60,
-        "读者视角提示": 43
+        "为什么这样写": 64,
+        "读者视角提示": 39
       },
       "cjk_ratio": {
-        "中文理解": 0.83,
+        "中文理解": 0.49,
         "关键词": 0.0,
-        "为什么这样写": 0.41,
-        "读者视角提示": 0.7
+        "为什么这样写": 0.86,
+        "读者视角提示": 0.66
       }
     },
     {
       "block": "原句4",
       "cjk": {
-        "中文理解": 55,
+        "中文理解": 45,
         "关键词": 0,
-        "为什么这样写": 66,
-        "读者视角提示": 43
+        "为什么这样写": 64,
+        "读者视角提示": 48
       },
       "cjk_ratio": {
-        "中文理解": 0.9,
+        "中文理解": 0.58,
         "关键词": 0.0,
-        "为什么这样写": 0.82,
-        "读者视角提示": 0.57
+        "为什么这样写": 0.78,
+        "读者视角提示": 0.62
       }
     },
     {
       "block": "原句5",
       "cjk": {
-        "中文理解": 56,
+        "中文理解": 48,
         "关键词": 0,
-        "为什么这样写": 58,
-        "读者视角提示": 46
+        "为什么这样写": 64,
+        "读者视角提示": 44
       },
       "cjk_ratio": {
-        "中文理解": 0.9,
+        "中文理解": 0.84,
         "关键词": 0.0,
-        "为什么这样写": 0.6,
-        "读者视角提示": 0.79
+        "为什么这样写": 0.71,
+        "读者视角提示": 0.52
       }
     },
     {
       "block": "原句6",
       "cjk": {
-        "中文理解": 45,
+        "中文理解": 66,
         "关键词": 0,
-        "为什么这样写": 68,
-        "读者视角提示": 38
-      },
-      "cjk_ratio": {
-        "中文理解": 0.9,
-        "关键词": 0.0,
-        "为什么这样写": 0.68,
-        "读者视角提示": 0.63
-      }
-    },
-    {
-      "block": "原句7",
-      "cjk": {
-        "中文理解": 41,
-        "关键词": 0,
-        "为什么这样写": 61,
-        "读者视角提示": 45
+        "为什么这样写": 56,
+        "读者视角提示": 46
       },
       "cjk_ratio": {
         "中文理解": 0.87,
         "关键词": 0.0,
         "为什么这样写": 0.56,
-        "读者视角提示": 0.69
+        "读者视角提示": 0.56
+      }
+    },
+    {
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 58,
+        "关键词": 0,
+        "为什么这样写": 66,
+        "读者视角提示": 40
+      },
+      "cjk_ratio": {
+        "中文理解": 0.73,
+        "关键词": 0.0,
+        "为什么这样写": 0.82,
+        "读者视角提示": 0.52
       }
     },
     {
       "block": "原句8",
       "cjk": {
-        "中文理解": 72,
+        "中文理解": 49,
         "关键词": 0,
-        "为什么这样写": 75,
-        "读者视角提示": 47
+        "为什么这样写": 67,
+        "读者视角提示": 44
       },
       "cjk_ratio": {
-        "中文理解": 0.83,
+        "中文理解": 0.82,
         "关键词": 0.0,
-        "为什么这样写": 0.77,
-        "读者视角提示": 0.66
+        "为什么这样写": 0.88,
+        "读者视角提示": 0.47
       }
     },
     {
       "block": "原句9",
       "cjk": {
-        "中文理解": 58,
+        "中文理解": 45,
         "关键词": 0,
         "为什么这样写": 62,
-        "读者视角提示": 41
+        "读者视角提示": 39
       },
       "cjk_ratio": {
-        "中文理解": 0.89,
+        "中文理解": 0.59,
         "关键词": 0.0,
-        "为什么这样写": 0.64,
-        "读者视角提示": 0.87
+        "为什么这样写": 0.74,
+        "读者视角提示": 0.43
       }
     },
     {
       "block": "原句10",
       "cjk": {
-        "中文理解": 54,
+        "中文理解": 46,
         "关键词": 0,
-        "为什么这样写": 65,
-        "读者视角提示": 53
+        "为什么这样写": 66,
+        "读者视角提示": 31
       },
       "cjk_ratio": {
-        "中文理解": 0.89,
+        "中文理解": 0.84,
         "关键词": 0.0,
-        "为什么这样写": 0.62,
-        "读者视角提示": 0.82
+        "为什么这样写": 0.73,
+        "读者视角提示": 0.46
       }
     },
     {
       "block": "原句11",
       "cjk": {
-        "中文理解": 43,
+        "中文理解": 50,
         "关键词": 0,
-        "为什么这样写": 71,
-        "读者视角提示": 46
+        "为什么这样写": 55,
+        "读者视角提示": 45
       },
       "cjk_ratio": {
-        "中文理解": 0.83,
+        "中文理解": 0.66,
         "关键词": 0.0,
-        "为什么这样写": 0.65,
-        "读者视角提示": 0.61
+        "为什么这样写": 0.67,
+        "读者视角提示": 0.54
       }
     },
     {
       "block": "原句12",
       "cjk": {
-        "中文理解": 54,
+        "中文理解": 37,
         "关键词": 0,
-        "为什么这样写": 78,
-        "读者视角提示": 38
+        "为什么这样写": 61,
+        "读者视角提示": 39
       },
       "cjk_ratio": {
-        "中文理解": 0.83,
+        "中文理解": 0.66,
         "关键词": 0.0,
-        "为什么这样写": 0.7,
-        "读者视角提示": 0.79
+        "为什么这样写": 0.64,
+        "读者视角提示": 0.57
       }
     },
     {
       "block": "原句13",
       "cjk": {
-        "中文理解": 96,
+        "中文理解": 63,
         "关键词": 0,
-        "为什么这样写": 88,
-        "读者视角提示": 60
+        "为什么这样写": 62,
+        "读者视角提示": 43
       },
       "cjk_ratio": {
-        "中文理解": 0.86,
+        "中文理解": 0.74,
         "关键词": 0.0,
-        "为什么这样写": 0.76,
-        "读者视角提示": 0.81
+        "为什么这样写": 0.7,
+        "读者视角提示": 0.41
+      }
+    },
+    {
+      "block": "原句14",
+      "cjk": {
+        "中文理解": 66,
+        "关键词": 0,
+        "为什么这样写": 77,
+        "读者视角提示": 43
+      },
+      "cjk_ratio": {
+        "中文理解": 0.82,
+        "关键词": 0.0,
+        "为什么这样写": 0.88,
+        "读者视角提示": 0.27
+      }
+    },
+    {
+      "block": "原句15",
+      "cjk": {
+        "中文理解": 58,
+        "关键词": 0,
+        "为什么这样写": 67,
+        "读者视角提示": 45
+      },
+      "cjk_ratio": {
+        "中文理解": 0.82,
+        "关键词": 0.0,
+        "为什么这样写": 0.86,
+        "读者视角提示": 0.47
       }
     }
   ],
@@ -383,8 +627,8 @@
       "为什么这样写",
       "读者视角提示"
     ],
-    "blocks": 13,
-    "block_median": 10.5,
+    "blocks": 15,
+    "block_median": 15.0,
     "block_range": [
       2,
       15
@@ -402,9 +646,9 @@
     "baseline": "book"
   },
   "counts": {
-    "blocks": 13,
+    "blocks": 15,
     "quote_long": 0,
-    "segments": 15,
+    "segments": 55,
     "segment_miss": 0,
     "struct_bad": 0,
     "empty_quote": 0,
@@ -424,7 +668,7 @@
   "block_limit": {
     "lo": 2,
     "hi": 15,
-    "basis": "本书 27 章中位 10、最高 15（同类书按本书分布判）"
+    "basis": "本书 27 章中位 15、最高 15（同类书按本书分布判）"
   },
   "issues": {
     "struct": [],
