@@ -271,6 +271,28 @@
       "no": 12,
       "segments": [
         {
+          "text": "Rimaniamo qualche secondo in silenzio, sommersi soltanto dal rumore delle onde contro la scogliera, poi Esme si allunga ",
+          "ok": true,
+          "pos": 20479
+        },
+        {
+          "text": "«Quindi andiamo dalla polizia dopo tutto questo?»",
+          "ok": true,
+          "pos": 21379
+        },
+        {
+          "text": "Nessuno risponde",
+          "ok": true,
+          "pos": 21443
+        }
+      ],
+      "words": 31
+    },
+    {
+      "block": "原句13",
+      "no": 13,
+      "segments": [
+        {
           "text": "«In merito alla notte dell’anno scorso, Ava",
           "ok": true,
           "pos": 20610
@@ -294,8 +316,8 @@
       "words": 31
     },
     {
-      "block": "原句13",
-      "no": 13,
+      "block": "原句14",
+      "no": 14,
       "segments": [
         {
           "text": "Non per noi quattro, ma per Ellie»",
@@ -319,28 +341,6 @@
         }
       ],
       "words": 36
-    },
-    {
-      "block": "原句14",
-      "no": 14,
-      "segments": [
-        {
-          "text": "Rimaniamo qualche secondo in silenzio, sommersi soltanto dal rumore delle onde contro la scogliera, poi Esme si allunga ",
-          "ok": true,
-          "pos": 20479
-        },
-        {
-          "text": "«Quindi andiamo dalla polizia dopo tutto questo?»",
-          "ok": true,
-          "pos": 21379
-        },
-        {
-          "text": "Nessuno risponde",
-          "ok": true,
-          "pos": 21443
-        }
-      ],
-      "words": 31
     },
     {
       "block": "原句15",
@@ -534,6 +534,21 @@
     {
       "block": "原句12",
       "cjk": {
+        "中文理解": 33,
+        "关键词": 0,
+        "为什么这样写": 43,
+        "读者视角提示": 41
+      },
+      "cjk_ratio": {
+        "中文理解": 0.63,
+        "关键词": 0.0,
+        "为什么这样写": 0.65,
+        "读者视角提示": 0.47
+      }
+    },
+    {
+      "block": "原句13",
+      "cjk": {
         "中文理解": 44,
         "关键词": 0,
         "为什么这样写": 41,
@@ -547,7 +562,7 @@
       }
     },
     {
-      "block": "原句13",
+      "block": "原句14",
       "cjk": {
         "中文理解": 45,
         "关键词": 0,
@@ -559,21 +574,6 @@
         "关键词": 0.0,
         "为什么这样写": 0.71,
         "读者视角提示": 0.35
-      }
-    },
-    {
-      "block": "原句14",
-      "cjk": {
-        "中文理解": 33,
-        "关键词": 0,
-        "为什么这样写": 43,
-        "读者视角提示": 41
-      },
-      "cjk_ratio": {
-        "中文理解": 0.63,
-        "关键词": 0.0,
-        "为什么这样写": 0.65,
-        "读者视角提示": 0.47
       }
     },
     {

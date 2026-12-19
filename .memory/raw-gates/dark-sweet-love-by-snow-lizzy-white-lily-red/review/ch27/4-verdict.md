@@ -4,7 +4,7 @@
 - R1 素读：独立子代理只读 `text/`，得 **8 facts / 10 relationships / 23 numbers**（`review/ch27/1-suread.json`）。8 条分别落到导航与块 1–3、块 4、块 9 读者提示＋导航、块 6、块 7、块 9 读者提示＋导航、块 13、块 15；Aiden 邀约与拒绝在块 10–12，读者提示补回每日至少五次来电等。旧 5 块只覆盖白化病、坦白、鬼魂、Aiden 消息与读信，缺一年后家庭反应、圣诞安排、承诺、小屋、敲门—捡纸顺序；终稿已补。详见 `3-diff.md`。
 - R2/R3 机器值：`bash scripts/chapter.sh "<ch27 md>" --json > review/ch27/2-machine.json` 的 `verdict` 为 **ok**；blocks 15 / segments 19 / segment_miss 0 / quote_long 0 / struct_bad 0 / empty_quote 0 / keyword_bad 0 / cjk_low 0 / template 0 / keyword_long 0 / hole 0 / block_count 0 / words 1729 / block_target [3,5]。纯文本跑 `chapter.sh` **rc=0**：15 块 / 19 片段 / 查无 0；全部引语 ≤100 词。H1、导航 5 项、4 子项、`## 本章词汇` 三档完整。
 - 形态：本章 1,729 词，`block_target` 建议 3–5、硬限 2–15；终稿 15 块与本书中位 15 相同，`block_count 0`。每块词数 **66 / 52 / 41 / 39 / 61 / 50 / 45 / 40 / 39 / 37 / 34 / 41 / 37 / 42 / 30** 全 30–70；按原句句末标点计句数 **3 / 3 / 2 / 3 / 3 / 3 / 3 / 3 / 2 / 2 / 3 / 1 / 3 / 2 / 2**，全 1–3。
-- 门禁：单章 `chapter.sh` rc=0；整书 `bash scripts/gate.sh "<书目录>"` **GATE_RC=0**、**0 条阻断型**，全文 `review/2026-12-19-T3-gate-ch27.txt`。`review/ch27/3-diff.md`、`4-verdict.md` 已写，`review/2026-12-19-复核与修复指令.md` 的 ch27 段已追加。
+- 门禁：单章 `chapter.sh` rc=0；整书 `bash scripts/gate.sh "<书目录>"` **GATE_RC=0**、**0 条阻断型**，全文 `review/2026-12-19-T3-gate-ch27.txt`。`review/ch27/3-diff.md`、`4-verdict.md` 已写，`2026-12-19-复核与修复指令.md` 的 ch27 段已追加。
 
 ## R4 逐块对应
 

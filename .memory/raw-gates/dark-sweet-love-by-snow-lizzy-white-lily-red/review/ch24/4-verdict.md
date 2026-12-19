@@ -4,7 +4,7 @@
 - R1 素读：独立子代理只读 `text/`，列 8 facts / 10 relationships / 27 numbers（`review/ch24/1-suread.json`）；主会话回源核对 8 事实全部在新块中有原文锚点。旧 13 块缺 R1-2 碑文年份、R1-3 的“一年”与自我判决、R1-4 的死亡时刻与穿雾手、R1-5 学校/汗/内裤细节、R1-6 Aiden 可可、午夜屋顶等、R1-7 父亲旧伤害与原谅、R1-8 的“整夜”一掷（旧 13 已有新歌后半）；终稿以新增/改换 15 块覆盖，见 `3-diff.md` 的 R1→块表。
 - R2：`bash scripts/chapter.sh "<ch24 md>" --json > review/ch24/2-machine.json` rc=0，`verdict ok`：blocks 15 / segments 55 / segment_miss 0 / words 4325 / quote_long 0 / struct_bad 0 / empty_quote 0 / keyword_bad 0 / cjk_low 0 / template 0 / keyword_long 0 / hole 0 / block_count 0；块词数 **53 / 39 / 51 / 63 / 37 / 44 / 56 / 58 / 59 / 47 / 65 / 32 / 40 / 34 / 61**（全 30–70、全部引语 ≤100 词）；按原句句末标点计句数 **3 / 3 / 3 / 3 / 3 / 3 / 3 / 3 / 3 / 2 / 2 / 3 / 3 / 3 / 3**，全部 1–3 句。`block_target` 8–14 的超出属形态偏离，已记录。
 - R3：初跑全 gate **GATE_RC=1**，文本层唯一 ❌ 是 `⑫ structure.py anchor` 的 `凭空造词 1 处`：关键词 `orlo`、`ultima` 没有按 source 的 `sull’orlo`、`l’ultima` 整串锚定。把关键词改回原句整串，未改引语；重跑 `chapter.sh --json` 与 `gate.sh`，**GATE_RC=0**，全文 `review/2026-12-19-T3-gate-ch24.txt`。此后 H1、导航 5 项、4 子项、`## 本章词汇` 三档未改。
-- 门槛：`review/ch24/3-diff.md`、`4-verdict.md` 已写；`review/2026-12-19-复核与修复指令.md` 的 ch24 段仍待写入，之后 commit。未把失败 gate 存成通过版。
+- 门槛：`review/ch24/3-diff.md`、`4-verdict.md` 已写；`2026-12-19-复核与修复指令.md` 的 ch24 段已追加。未把失败 gate 存成通过版。
 
 ## R4 逐块对应
 

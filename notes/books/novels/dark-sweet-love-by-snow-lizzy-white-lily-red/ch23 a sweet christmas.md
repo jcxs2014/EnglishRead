@@ -92,19 +92,19 @@ modified: "2026-12-19"
 **为什么这样写**：三楼的舒适与“divisione sociale”同时进入 Ava 的视线：她向往这里，却清醒地知道等级不会因个人恩宠消失。“neppure se... il re”的夸张把她的悲观写到底。
 **读者视角提示**：Ava 的向往和悲观是一体两面；等 Nathan 说要向校长提废除楼层划分，读者已经先替这场交涉掂出了重量。
 
-> **原句 12:** "Un brivido mi risale lungo tutta la mia spina dorsale. Non ho mai fatto niente del genere con Nathan e al solo pensiero che questa è la mia prima volta in assoluto, mi agito. … «Voglio che sia tu la mia prima volta», ripeto, convinta."
-
-**中文理解**：Ava 一阵战栗沿着整条脊柱往上冒；她从未和 Nathan 做过这种事，一想到这就是自己人生中的第一次，心里便慌了。接着她重复说，自己希望第一次的对象是 Nathan——`«Voglio che sia tu la mia prima volta», ripeto, convinta.` 语气坚定。
-**关键词**：brivido / spina dorsale / Nathan / prima volta / convinta
-**为什么这样写**：视角落在 Ava 的感官上：先写“brivido”的身体反应，再交代“prima volta in assoluto”的紧张。她的“mi agito”不是拒绝，而是把第一次的分量如实说出来；紧接着的“ripeto, convinta”又把紧张落成清楚的同意。
-**读者视角提示**：两块引语之间还有 Nathan 问“Mi fermo, se non vuoi…”，她回“Non fermarti, ti prego”；这一段的同意是来回确认过的，不是被省略的。
-
-> **原句 13:** "«Vorrei chiedergli di eliminare la suddivisione in piani». … A quelle parole, il mio stomaco va sottosopra. … Nathan me ne aveva già parlato qualche giorno fa, dicendo che voleva chiedere al preside di modernizzare un po’ la scuola."
+> **原句 12:** "«Vorrei chiedergli di eliminare la suddivisione in piani». … A quelle parole, il mio stomaco va sottosopra. … Nathan me ne aveva già parlato qualche giorno fa, dicendo che voleva chiedere al preside di modernizzare un po’ la scuola."
 
 **中文理解**：Nathan 说，他想请校长取消按楼层划分的等级制度。Ava 一听，胃里翻腾；她记得几天前他提过要请校长“让学校现代化一点”，当时她并未当真。
 **关键词**：suddivisione / piani / eliminare / stomaco / modernizzare
 **为什么这样写**：一句“eliminare la suddivisione in piani”把甜点夜的柔软拉到现实的硬处：这不只是校内管理，而是挑战等级；Ava 的胃先于理智作出反应，悬念和重量一起落在“拜托校长”上。
 **读者视角提示**：这是 Nathan 眼下提出的请求，不是已经实现的改革；后面 Ava 还会用“五十多年的传统”提醒他阻力有多大。
+
+> **原句 13:** "Un brivido mi risale lungo tutta la mia spina dorsale. Non ho mai fatto niente del genere con Nathan e al solo pensiero che questa è la mia prima volta in assoluto, mi agito. … «Voglio che sia tu la mia prima volta», ripeto, convinta."
+
+**中文理解**：Ava 一阵战栗沿着整条脊柱往上冒；她从未和 Nathan 做过这种事，一想到这就是自己人生中的第一次，心里便慌了。接着她重复说，自己希望第一次的对象是 Nathan——`«Voglio che sia tu la mia prima volta», ripeto, convinta.` 语气坚定。
+**关键词**：brivido / spina dorsale / Nathan / prima volta / convinta
+**为什么这样写**：视角落在 Ava 的感官上：先写“brivido”的身体反应，再交代“prima volta in assoluto”的紧张。她的“mi agito”不是拒绝，而是把第一次的分量如实说出来；紧接着的“ripeto, convinta”又把紧张落成清楚的同意。
+**读者视角提示**：两块引语之间还有 Nathan 问“Mi fermo, se non vuoi…”，她回“Non fermarti, ti prego”；这一段的同意是来回确认过的，不是被省略的。
 
 > **原句 14:** "Sorride e si avvicina, strofinando il naso contro il mio, e il mio cuore accelera all’improvviso. … «Io ti amo, raggio di sole», confessa. «In realtà, ti amo da otto lunghissimi anni»."
 

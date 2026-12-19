@@ -55,7 +55,9 @@
 
 - `bash scripts/chapter.sh "<ch25 md>"` **rc=0**：15 块 / 51 片段 / 查无 0；本章 3,859 词，`block_target` 7–12、硬限 2–15；全部引语 ≤100 词。
 - `bash scripts/chapter.sh "<ch25 md>" --json > review/ch25/2-machine.json`：verdict **ok**；counts = blocks 15 / segments 51 / segment_miss 0 / quote_long 0 / struct_bad 0 / empty_quote 0 / keyword_bad 0 / cjk_low 0 / template 0 / keyword_long 0 / hole 0 / block_count 0。
-- 终稿每块词数 **65 / 69 / 48 / 49 / 55 / 35 / 31 / 31 / 31 / 52 / 30 / 31 / 36 / 31 / 58**，全部 30–70；按原句句末标点计 **3 / 2 / 3 / 3 / 3 / 3 / 3 / 3 / 3 / 3 / 3 / 3 / 3 / 3 / 3**，全部 1–3 句（省略号不另计）。15 块比建议的 7–12 多 3、仍在硬限 2–15，`block_count` 0：**形态偏离，记录**。
+- 终稿每块词数 **65 / 69 / 48 / 49 / 55 / 35 / 31 / 31 / 31 / 52 / 30 / 31 / 31 / 36 / 58**，全部 30–70；按原句句末标点计 **3 / 2 / 3 / 3 / 3 / 3 / 3 / 3 / 3 / 3 / 3 / 3 / 3 / 3 / 3**，全部 1–3 句（省略号不另计）。15 块比建议的 7–12 多 3、仍在硬限 2–15，`block_count` 0：**形态偏离，记录**。
+
+**块序更正**：机器序查发现原 12（`In merito...`，text :490）被放在原 14（`Rimaniamo...`，text :487）之前。已按源文重排并逐块重编号为：**12 = `Rimaniamo...`＋`Quindi andiamo dalla polizia...`＋`Nessuno risponde.`；13 = `«In merito...` 的认错段；14 = `Non per noi quattro...`＋`Abbiamo pensato...`＋`Coprire tutto...`；15 不变**。引语与四子项整块移动，未改字；本文件与 `4-verdict.md` 的词数、逐块表已按新编号更新。
 
 ## 门禁修复
 

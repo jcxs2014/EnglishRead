@@ -4,7 +4,7 @@
 - R1 素读：独立子代理只读 `text/`，得 **8 facts / 10 relationships / 27 numbers**（`review/ch25/1-suread.json`）。主会话回源把 8 条落到新块：1→块 1，2→块 2，3→块 4，4→块 5、6、7，5→块 8，6→块 9，7→块 10、11，8→块 12–15；`«Ellie?»`（:226）和 `Nemmeno sotto tortura`（:436）在块 5、11 的读者提示中有逐字回引，不另占块。旧 12 块缺总起时间、去年留校原因、屋顶目击、坠落断点、报警争执、威胁链和结尾呼名；终稿已补。详见 `3-diff.md`。
 - R2/R3 机器值：`bash scripts/chapter.sh "<ch25 md>" --json > review/ch25/2-machine.json` 的 `verdict` 为 **ok**；blocks 15 / segments 51 / segment_miss 0 / quote_long 0 / struct_bad 0 / empty_quote 0 / keyword_bad 0 / cjk_low 0 / template 0 / keyword_long 0 / hole 0 / block_count 0 / words 3859 / block_target [7,12]。纯文本跑 `chapter.sh` **rc=0**：15 块 / 51 片段 / 查无 0；全部引语 ≤100 词。H1、导航 5 项、4 子项、`## 本章词汇` 三档未改。
 - 形态：15 块比建议 7–12 多 3，硬限 2–15 内故 `block_count 0`，记录为形态偏离。每块词数 **65 / 69 / 48 / 49 / 55 / 35 / 31 / 31 / 31 / 52 / 30 / 31 / 36 / 31 / 58** 全部 30–70；句子单位 **3 / 2 / 3 / 3 / 3 / 3 / 3 / 3 / 3 / 3 / 3 / 3 / 3 / 3 / 3**，全 1–3 句（按原句句末标点计，省略号不另计）。修正过程中两次删到低于 30 词，补回原文整句后重跑，上面是最终值。
-- 门禁：整书 `bash scripts/gate.sh "<书目录>"` 初跑 **GATE_RC=1**（文本层 ❌ 2：ch25 原句15 关键词 `Ava` 删句后不在引语内；`ambulanza` 因原文是 `un’ambulanza` 锚不到）；改关键词 `Ava`→`battito di ciglia`、`ambulanza`→`un’ambulanza`（未改引语）后，重跑 `chapter.sh --json` rc=0 与 gate **GATE_RC=0**，全文 `review/2026-12-19-T3-gate-ch25.txt`。`3-diff.md`、`4-verdict.md` 已写，`review/2026-12-19-复核与修复指令.md` 的 ch25 段已追加。
+- 门禁：整书 `bash scripts/gate.sh "<书目录>"` 初跑 **GATE_RC=1**（文本层 ❌ 2：ch25 原句15 关键词 `Ava` 删句后不在引语内；`ambulanza` 因原文是 `un’ambulanza` 锚不到）；改关键词 `Ava`→`battito di ciglia`、`ambulanza`→`un’ambulanza`（未改引语）后，重跑 `chapter.sh --json` rc=0 与 gate **GATE_RC=0**，全文 `review/2026-12-19-T3-gate-ch25.txt`。`3-diff.md`、`4-verdict.md` 已写，`2026-12-19-复核与修复指令.md` 的 ch25 段已追加。
 
 ## R4 逐块对应
 
@@ -21,9 +21,9 @@
 | 9 | 31 | `Se la stampa... siamo finiti`；`Non c’è un solo testimone...`；警察会认为是我们？（:346） | Nathan 威胁 | 通过 |
 | 10 | 52 | 情绪关进盒子、`maschera d’avorio`；`«Tu perderai la borsa di studio.`（:361、:376） | Esme 武装／威胁 | 通过 |
 | 11 | 30 | Damien 示意表弟关门；`Non diremo la verità`；`Nessuno di noi la dirà.`；提示回引 `Nemmeno sotto tortura`（:421、:430、:436） | Damien／Nathan 关门 | 通过 |
-| 12 | 31 | `avevi ragione`、`Avremmo dovuto dire tutto alla polizia`（Esme）；`Mi costa... ma avevi ragione...`（Damien，:490、:496） | Esme、Damien 认错 | 通过 |
-| 13 | 36 | `Non per noi quattro, ma per Ellie`；`Abbiamo pensato solo a salvarci la pelle`；`Coprire tutto... più grande errore`（:490、:496、:502） | Esme／Damien／Nathan | 通过 |
-| 14 | 31 | 静默听浪、Esme 向 Ava 探身；Ava 问真正去报警吗；`Nessuno risponde.`（:505、:508） | Ava 问／四人沉默 | 通过 |
+| 12 | 31 | 静默听浪、Esme 向 Ava 探身；Ava 问真正去报警吗；`Nessuno risponde.`（:505、:508） | Ava 问／四人沉默 | 通过 |
+| 13 | 31 | `avevi ragione`、`Avremmo dovuto dire tutto alla polizia`（Esme）；`Mi costa... ma avevi ragione...`（Damien，:490、:496） | Esme、Damien 认错 | 通过 |
+| 14 | 36 | `Non per noi quattro, ma per Ellie`；`Abbiamo pensato solo a salvarci la pelle`；`Coprire tutto... più grande errore`（:490、:496、:502） | Esme／Damien／Nathan | 通过 |
 | 15 | 58 | 中等身材、深外套兜帽；浓密卷发下尖锐不可解的眼睛；`«Adam?»`（:517、:538、:541） | Damien 看／Ava 呼名 | 通过 |
 
 ## R5 判定
@@ -38,11 +38,11 @@
 | `Dobbiamo chiamare la polizia, un’ambulanza!` 是 Ava；`Non vedi che è già morta?` 是 Nathan；`La mia famiglia e quella di Damien...` 是 Nathan 的辩解，不是旁白定罪 | :331、:334、:346，块 8 | 成立 | 通过 |
 | `Se la stampa... siamo finiti`、`Non c’è un solo testimone...`、`E se la polizia pensasse che siamo stati noi?` 都是 Nathan 的威胁／假设；`l’abbiamo spinta` 是指控的可能，不是既成事实 | :346，块 9 | 成立 | 通过 |
 | 象牙面具是情绪比喻；`«Tu perderai la borsa di studio.` 是 Esme；`Faccio un passo` 的是 Damien，关门的是 `mio cugino` Nathan；`Non diremo la verità`、`Nessuno di noi la dirà`、`Nemmeno sotto tortura` 都是 Damien 的话 | :361、:376、:421、:430、:436，块 10–11 | 成立 | 通过 |
-| `avevi ragione` 与 `Avremmo dovuto dire tutto alla polizia` 是 Esme 的认错；`Mi costa un casino... ma avevi ragione tu...` 是 Damien；`Non per noi quattro, ma per Ellie` 是 Esme | :490、:496、:502，块 12–13 | 成立 | 通过 |
-| `Abbiamo pensato solo a salvarci la pelle` 是 Damien 自陈（不是旁白）；`coprire tutto` 是掩盖全事；`più grande errore` 是 Nathan 说 | :496、:502，块 13 | 成立 | 通过 |
-| `Quindi andiamo dalla polizia dopo tutto questo?` 是 Ava 问；`Nessuno risponde.` 是字面无人在答，不是已经报警，也不是“众人答不去” | :505、:508，块 14 | 成立 | 通过 |
+| `avevi ragione` 与 `Avremmo dovuto dire tutto alla polizia` 是 Esme 的认错；`Mi costa un casino... ma avevi ragione tu...` 是 Damien；`Non per noi quattro, ma per Ellie` 是 Esme | :490、:496、:502，块 13–14 | 成立 | 通过 |
+| `Abbiamo pensato solo a salvarci la pelle` 是 Damien 自陈（不是旁白）；`coprire tutto` 是掩盖全事；`più grande errore` 是 Nathan 说 | :496、:502，块 14 | 成立 | 通过 |
+| `Quindi andiamo dalla polizia dopo tutto questo?` 是 Ava 问；`Nessuno risponde.` 是字面无人在答，不是已经报警，也不是“众人答不去” | :505、:508，块 12 | 成立 | 通过 |
 | 末尾的 `È un uomo...` / `Una chioma...` 是 Damien 视角；`«Adam?»` 是 Ava 的疑问，不是叙述者确认 Adam 身份；`cappuccio della felpa` 是兜帽 | :517、:538、:541，块 15 | 成立 | 通过 |
-| 15 块词数 65/69/48/49/55/35/31/31/31/52/30/31/36/31/58 全 30–70；句末单位 3/2/3/3/3/3/3/3/3/3/3/3/3/3/3 全 1–3；`chapter.sh --json` 统计 blocks 15 / segments 51 / segment_miss 0 / words 3859 / block_target 7–12 | `review/ch25/2-machine.json` | 成立 | 通过 |
+| 15 块词数 65/69/48/49/55/35/31/31/31/52/30/31/31/36/58 全 30–70；句末单位 3/2/3/3/3/3/3/3/3/3/3/3/3/3/3 全 1–3；`chapter.sh --json` 统计 blocks 15 / segments 51 / segment_miss 0 / words 3859 / block_target 7–12 | `review/ch25/2-machine.json` | 成立 | 通过 |
 | 15 块超过 `block_target` 7–12 三个、但硬限 2–15 内，`block_count 0`；系 R1 八条与每块 1–3 句的取舍，记录形态偏离 | `review/ch25/2-machine.json`、`3-diff.md` | 成立 | 通过 |
 | 关键细节 `«Ellie?»`(:226) 与 `Nemmeno sotto tortura`(:436) 未进引语块，只在块 5、11 的读者提示逐字出现；提示是分析层原文引语，仍可由 `chapter.sh` 逐字核对，不得把它们说成块 5、11 的引语片段 | `3-diff.md`、块 5/11 读者提示 | 成立（需注意） | 通过 |
 

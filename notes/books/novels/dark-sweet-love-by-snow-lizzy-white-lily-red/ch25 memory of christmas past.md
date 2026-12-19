@@ -92,26 +92,26 @@ modified: "2026-12-19"
 **为什么这样写**：身体的挡门＋一句 `Non diremo...` ＋“无人会说”，把沉默从一念变成集体约定；`mio cugino` 把决定交给 Nathan 的配合。
 **读者视角提示**：`mio cugino` 是 Nathan，`porta` 是屋顶出入口的门。紧随其后的原句还有 `Nemmeno sotto tortura`（“酷刑也不说”），是夸张誓言，不是真的受刑；`non diremo la verità` 的主语是“我们”。
 
-> **原句 12:** "«In merito alla notte dell’anno scorso, Ava… avevi ragione. … Avremmo dovuto dire tutto alla polizia. … «Mi costa un casino ammetterlo, Ava, ma avevi ragione tu fin dal primo momento."
+> **原句 12:** "Rimaniamo qualche secondo in silenzio, sommersi soltanto dal rumore delle onde contro la scogliera, poi Esme si allunga verso Ava. … «Quindi andiamo dalla polizia dopo tutto questo?» … Nessuno risponde."
+
+**中文理解**：几秒沉默，只有海浪拍击崖石；Esme 向 Ava 探身。Ava 问：“那在这之后，我们去警察局吗？”没有人回答。
+**关键词**：polizia / Nessuno risponde / Esme
+**为什么这样写**：认错之后不安排宽慰的解答，只留问句与空白：`Nessuno risponde.` 独立成句，替四个人承认他们还做不到。海浪声把沉默撑大。
+**读者视角提示**：这是原地的几秒安静，不是“他们已去报警”。Ava 问的 `dopo tutto questo` 指刚说完的这些认错；`Nessuno risponde` 是绝对的无人，而不是有人答“不”。
+
+> **原句 13:** "«In merito alla notte dell’anno scorso, Ava… avevi ragione. … Avremmo dovuto dire tutto alla polizia. … «Mi costa un casino ammetterlo, Ava, ma avevi ragione tu fin dal primo momento."
 
 **中文理解**：Esme 说：“关于去年那一夜……你说得对。我们当时应该把一切告诉警察。”Damien 接着说：要承认这点很难，但 Ava 从一开始就是对的。
 **关键词**：avevi ragione / polizia / primo momento
 **为什么这样写**：两人先认同一句最简单的事实：该报警。`Mi costa un casino ammetterlo` 保留他的不甘，但认错没有打折；这句把一年沉默翻开一道缝。
 **读者视角提示**：`avevi ragione` 是 Esme 对 Ava 说，随后 Damien 也重复；`la notte dell’anno scorso` 是旧事，不是当晚。`dire tutto alla polizia` 是他们的评价。
 
-> **原句 13:** "Non per noi quattro, ma per Ellie». … Abbiamo pensato solo a salvarci la pelle, e guardaci adesso… ne stiamo pagando ancora le conseguenze». … «Coprire tutto è stato il più grande errore della nostra vita»."
+> **原句 14:** "Non per noi quattro, ma per Ellie». … Abbiamo pensato solo a salvarci la pelle, e guardaci adesso… ne stiamo pagando ancora le conseguenze». … «Coprire tutto è stato il più grande errore della nostra vita»."
 
 **中文理解**：Esme 补上：“不是为了我们四个人，而是为了 Ellie。”Damien 承认当时只想自保，如今仍付代价；Nathan 低声说，掩盖一切是“一生中最大的错误”。
 **关键词**：Non per noi quattro / Ellie / conseguenze / più grande errore
 **为什么这样写**：先让认错落到死者而不是自保，再轮到 Damien 的“我们在还债”，最后由一直最强硬的 Nathan 说出“最大的错误”。三个人的悔意各走半步，不齐声。
 **读者视角提示**：`Abbiamo pensato solo a salvarci la pelle` 是 Damien 的自我批评，不是旁白给四人定性；`coprire tutto` 指掩盖整件事，不是盖被子。首先说“不为四个人”的是 Esme。
-
-> **原句 14:** "Rimaniamo qualche secondo in silenzio, sommersi soltanto dal rumore delle onde contro la scogliera, poi Esme si allunga verso Ava. … «Quindi andiamo dalla polizia dopo tutto questo?» … Nessuno risponde."
-
-**中文理解**：几秒沉默，只有海浪拍击崖石；Esme 向 Ava 探身。Ava 问：“那在这之后，我们去警察局吗？”没有人回答。
-**关键词**：polizia / Nessuno risponde / Esme
-**为什么这样写**：认错之后不安排宽慰的解答，只留问句与空白：`Nessuno risponde.` 独立成句，替四个人承认他们还做不到。海浪声把沉默撑大。
-**读者视角提示**：这是原地的几秒安静，不是“他们已去报警”。Ava 问的 `dopo tutto questo` 指刚说完的这些认错；`Nessuno risponde` 是绝对的无人，而不是有人答“不”。
 
 > **原句 15:** "È un uomo di media statura, avvolto da una pesante giacca scura con il cappuccio della felpa tirato sulla testa. … Una chioma di folti ricci incornicia un viso all’apparenza dolce e dai tratti lineari, ma che in realtà nasconde due occhi indecifrabili e affilati, puntati dritti su di noi senza un solo battito di ciglia. … «Adam?»"
 

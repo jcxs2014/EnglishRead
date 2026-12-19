@@ -43,19 +43,19 @@ modified: "2026-12-19"
 **为什么这样写**：“è stato dichiarato scomparso”是被动式，隐去了谁在什么情况下作决定；“per via della bufera”给缺席一个体面的理由。随后从树林、墓园列到湖和潜水员，搜索越周密，读者越清楚这些地方都不可能找到“失踪”的人。
 **读者视角提示**：下一段原文明说 Adam 始终没被找到，家人正在考虑是否宣告其死亡。这里越像一份有据可查的寻人报告，越显得滑稽而冷：潜水员的出现证明他们真的下水找过，也证明真相永远不在这条线里。
 
-> **原句 5:** "Per quanto riguarda il povero inserviente, Gavin Murray, la sua morte è stata confermata come un tragico incidente. Gavin era salito per pulire il tetto dalla neve ed è scivolato sul parapetto, cadendo di sotto. La polizia ci ha creduto subito, soprattutto grazie all’influenza del preside Osborn."
-
-**中文理解**：至于可怜的勤杂工 Gavin Murray，他的死被确认为一场悲惨的意外。Gavin 上屋顶去清雪，从护墙边滑倒，摔了下去。警方立刻就信了，尤其是因为 Osborn 校长的影响力。
-**关键词**：tragico incidente / scivolato sul parapetto / influenza del preside Osborn
-**为什么这样写**：“上屋顶—清雪—滑倒—坠落”四个动作构成一套顺理成章的物理过程，听起来完全可信。最后半句“soprattutto grazie all’influenza”才点明：让人信的不是证据链，而是权力。
-**读者视角提示**：对比第 26 章 Adam 交代的经过：Gavin 是因为试图阻止他而死的。此处“scivolato sul parapetto”不是事实，而是被批准的版本；“povero inserviente”的一丝怜悯也改变不了他被二次抹去。
-
-> **原句 6:** "Ma gli studenti non sanno che la maledizione, forse, siamo noi. … Due scomparse in soli due anni, due corpi mai ritrovati e una morte “accidentale” non sono un gran curriculum, ma qui non ci bada nessuno."
+> **原句 5:** "Ma gli studenti non sanno che la maledizione, forse, siamo noi. … Due scomparse in soli due anni, due corpi mai ritrovati e una morte “accidentale” non sono un gran curriculum, ma qui non ci bada nessuno."
 
 **中文理解**：但学生们不知道，那个诅咒，也许就是我们。……两年内两起失踪、两具始终没有找到的尸体，再加一桩“意外”死亡——这不算漂亮的履历，可这里没人介意。
 **关键词**：maledizione / due corpi mai ritrovati / morte “accidentale” / non ci bada nessuno
 **为什么这样写**：“Ma gli studenti non sanno”把读者拉进知情人的位置，“la maledizione… siamo noi”则把校园怪谈从坟场鬼怪改写成四个人自己。紧接着用“curriculum”统计三件事，冷幽默里藏着对学校声誉机制的刺。
 **读者视角提示**：学生们把失踪怪到墓园和夜里的森林生物头上；Nathan 却说诅咒可能是“我们”。他把“意外”打上引号，等于提醒读者这是官方标签，不是他相信的事实。
+
+> **原句 6:** "Per quanto riguarda il povero inserviente, Gavin Murray, la sua morte è stata confermata come un tragico incidente. Gavin era salito per pulire il tetto dalla neve ed è scivolato sul parapetto, cadendo di sotto. La polizia ci ha creduto subito, soprattutto grazie all’influenza del preside Osborn."
+
+**中文理解**：至于可怜的勤杂工 Gavin Murray，他的死被确认为一场悲惨的意外。Gavin 上屋顶去清雪，从护墙边滑倒，摔了下去。警方立刻就信了，尤其是因为 Osborn 校长的影响力。
+**关键词**：tragico incidente / scivolato sul parapetto / influenza del preside Osborn
+**为什么这样写**：“上屋顶—清雪—滑倒—坠落”四个动作构成一套顺理成章的物理过程，听起来完全可信。最后半句“soprattutto grazie all’influenza”才点明：让人信的不是证据链，而是权力。
+**读者视角提示**：对比第 26 章 Adam 交代的经过：Gavin 是因为试图阻止他而死的。此处“scivolato sul parapetto”不是事实，而是被批准的版本；“povero inserviente”的一丝怜悯也改变不了他被二次抹去。
 
 > **原句 7:** "«Fantasma», sussurra lui. … «Fantasma sulla scogliera», sussurra piano. … Devo voltarmi di nuovo per capire se ho sentito bene o se è solo tutta opera della mia mente che mi sta giocando brutti scherzi."
 

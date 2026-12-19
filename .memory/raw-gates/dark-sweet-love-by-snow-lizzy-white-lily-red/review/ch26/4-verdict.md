@@ -4,7 +4,7 @@
 - R1 素读：独立子代理只读 `text/`，得 **8 facts / 10 relationships / 24 numbers**（`review/ch26/1-suread.json`）。8 条分别落到导航起句及块 1、3–6、7、8、9–11、12、13–14、15；Osborn／报警被打发、Gavin 的“意外”、十分钟与“本可救他”等细节在块 12、15 的读者提示里回指。旧 15 块只到雪球念头、三人盯着 Ava 与火堆旁等待，缺报纸各自内容、恋情、来信、计划、报警要求、雪球—枪响动作链与事后否认次序；终稿已补。详见 `3-diff.md`。
 - R2/R3 机器值：`bash scripts/chapter.sh "<ch26 md>" --json > review/ch26/2-machine.json` 的 `verdict` 为 **ok**；blocks 15 / segments 31 / segment_miss 0 / quote_long 0 / struct_bad 0 / empty_quote 0 / keyword_bad 0 / cjk_low 0 / template 0 / keyword_long 0 / hole 0 / block_count 0 / words 7255 / block_target [13,15]。纯文本跑 `chapter.sh` **rc=0**：15 块 / 31 片段 / 查无 0；全部引语 ≤100 词。H1、导航 5 项、4 子项、`## 本章词汇` 三档完整。
 - 形态：本章 7,255 词，`block_target` 建议 13–15、硬限 2–15；终稿 15 块**在建议区间内**，无形态偏离。每块词数 **59 / 32 / 65 / 58 / 49 / 59 / 36 / 40 / 38 / 37 / 33 / 41 / 42 / 31 / 35** 全部 30–70；按原句句末标点计 **每块 3 句**（省略号不另计），全部 1–3 句。
-- 门禁：单章 `chapter.sh` rc=0；整书 `bash scripts/gate.sh "<书目录>"` **GATE_RC=0**、**0 条阻断型**，全文 `review/2026-12-19-T3-gate-ch26.txt`。`review/ch26/3-diff.md`、`4-verdict.md` 已写，`review/2026-12-19-复核与修复指令.md` 的 ch26 段已追加。
+- 门禁：单章 `chapter.sh` rc=0；整书 `bash scripts/gate.sh "<书目录>"` **GATE_RC=0**、**0 条阻断型**，全文 `review/2026-12-19-T3-gate-ch26.txt`。`review/ch26/3-diff.md`、`4-verdict.md` 已写，`2026-12-19-复核与修复指令.md` 的 ch26 段已追加。
 
 ## R4 逐块对应
 

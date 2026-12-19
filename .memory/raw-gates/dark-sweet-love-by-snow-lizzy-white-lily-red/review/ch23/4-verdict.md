@@ -41,8 +41,8 @@
 | `Tutti comincerebbero...` 是假设；`Non voglio avere questa responsabilità, almeno non adesso` 是此刻；`solo comportarmi come Nathan, il ragazzo di Ava` 不是他已正式向她告白身份 | :457，块 9 | 成立 | 通过 |
 | 做 Clootie Dumpling 的厨房是 `cuoco privato del terzo piano`；`ricetta... al piano terra` 是食谱书所在，`io e Jamie` 找到、Ava 拍照 | :538，块 10 | 成立 | 通过 |
 | `terzo piano` 是 Nathan 住的三楼（Ava 在此留宿），不是 Ava/Jamie 的房间；`divisione sociale` 是阶级隔阂，`preside non potrebbe mai...` 是 Ava 的悲观判断，“五十多年的传统”在下文是她对改革的阻力 | :556、:631，块 11 | 成立 | 通过 |
-| 新 12 `mi agito` 是 Ava 的紧张，不是拒绝；`rivolto a lei` 后引的 `Voglio che sia tu la mia prima volta` 是 Ava 说（`ripeto, convinta`）；不是 Nathan 的命令 | :679、:724，块 12 | 成立 | 通过 |
-| `«Vorrei chiedergli...»` 是 Nathan，`A quelle parole` 的 stomach 是 Ava；`Nathan me ne aveva già parlato` 的 `ne` 是此前他提过的“modernizzare”，不是他已经向校长提过 | :592、:595、:598，块 13 | 成立 | 通过 |
+| 新 13 `mi agito` 是 Ava 的紧张，不是拒绝；`rivolto a lei` 后引的 `Voglio che sia tu la mia prima volta` 是 Ava 说（`ripeto, convinta`）；不是 Nathan 的命令 | :679、:724，块 13 | 成立 | 通过 |
+| `«Vorrei chiedergli...»` 是 Nathan，`A quelle parole` 的 stomach 是 Ava；`Nathan me ne aveva già parlato` 的 `ne` 是此前他提过的“modernizzare”，不是他已经向校长提过 | :592、:595、:598，块 12 | 成立 | 通过 |
 | `Sorride e si avvicina...` 是 Nathan；`Io ti amo, raggio di sole` 是 Nathan；`In realtà, ti amo da otto lunghissimi anni` 是补充“其实”，不是“不爱”改口 | :727、:730，块 14 | 成立 | 通过 |
 | 新 15 的 `Ma ora ho capito...` 是 Ava 的内心；`non è mai fregato nulla` 是“从不在意社会身份”，`non possedessi alcun titolo nobiliare` 是否定她有贵族头衔；不表示他没有爱 | :754、:757，块 15 | 成立 | 通过 |
 | `da otto lunghissimi anni` 是 Nathan 的告白（:730），后文 `Anche io ti amo... Da otto lunghissimi anni` 是 Ava 回应；`otto lunghissimi anni` 数词与词形以 text 为准 | :730、:745 | 成立 | 通过 |

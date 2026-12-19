@@ -1,0 +1,35 @@
+00_情感节点.md: 23/23 ✅
+00_概述.md: 15/15 ✅
+ch01 school rules.md: 2/2 ✅
+ch02 prologue.md: 4/4 ✅
+ch03 christmas does not forgive.md: 15/15 ✅
+ch04 christmas is not for everyone.md: 15/15 ✅
+ch05 no way out at christmas.md: 15/15 ✅
+ch06 my ex as a christmas gift.md: 15/15 ✅
+ch07 love is not enough at christmas.md: 15/15 ✅
+ch08 best drunken christmas.md: 15/15 ✅
+ch09 the price of christmas.md: 15/15 ✅
+ch10 christmas at the cemetery.md: 12/12 ✅
+ch11 voice of christmas past.md: 15/15 ✅
+ch12 spirit of christmas past.md: 15/15 ✅
+ch13 christmas ghosts at george ariot.md: 15/15 ✅
+ch14 christmas in a trap.md: 15/15 ✅
+ch15 the christmas carol.md: 15/15 ✅
+ch16 christmas reckoning.md: 15/15 ✅
+ch17 shadows of christmas present.md: 15/15 ✅
+ch18 spectre of christmas present.md: 15/15 ✅
+ch19 the christmas of lies.md: 13/13 ✅
+ch20 falling for my ex again at christmas.md: 13/13 ✅
+ch21 christmas confessions.md: 10/10 ✅
+ch22 the quietest christmas ever.md: 8/8 ✅
+ch23 a sweet christmas.md: 15/15 ✅
+ch24 christmas under the moon.md: 15/15 ✅
+ch25 memory of christmas past.md: 15/15 ✅
+ch26 spectre of christmas future.md: 15/15 ✅
+ch27 epilogue one.md: 15/15 ✅
+ch28 epilogue two.md: 15/15 ✅
+
+○ 总览三篇 1 个文件 0 提取——**本工具不判红**（总览引语主管门禁是 verify_overview_quotes）
+    · 00_金句精选.md  → 须由 verify_overview_quotes 覆盖；若它也 0 提取则该文件引语确实无人核实
+
+=== 总计 415/415 引文可核实（100%）；完全干净文件 30/30；正文章节 0 提取 0；总览 0 提取转交 1；--full 整串取证 0 ===
