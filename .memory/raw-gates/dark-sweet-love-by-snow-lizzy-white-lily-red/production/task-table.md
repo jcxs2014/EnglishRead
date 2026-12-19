@@ -11,6 +11,7 @@
 - 语料验收：`verify_corpus.py --expect 28`（来源：目录页 29 条 TOC 剔除 Ringraziamenti 1 条 + 版权页/正文提取实测 28 件叙事篇）
 - 批次：ch01 首章试产 → chapter.sh rc=0 → 主会话 commit；ch02–ch28 按 ≤3 并行派子代理起草（给创建卡 + 本章 text + 上一章形态，不给审查表），主会话复核 chapter.sh + gate.sh + pathspec commit。
 - 完工：gate.sh EXIT=0 + structure.py order 0 缺陷 + 总览三篇 + T1 自检三件产物
+- 完工记录（2026-12-19）：28 章 + 总览三篇 = 31 md；`review/gate-final.txt` EXIT=0（298 块、总览引文 66/66）；`review/order-final.txt` 0 缺陷/0 不可判定；T1 三件＝`review/t1-verdict.md`（抽样 ch01/ch05/ch09/ch14/ch18/ch23/ch28）＋`review/t1-candidates.txt`（506 条）＋`.memory/review-ledger.md` 一行（审查方 `自检`）；T1 查出 5 处轻量修正（1 章内提示 + 4 总览笔误），无阻断，未触发 T2；完工 commit `7f318698d`。未 push。T1 为同会话自检。
 
 | ch | text | 精读 md | H1 | 状态 | commit |
 |---|---|---|---|---|---|
