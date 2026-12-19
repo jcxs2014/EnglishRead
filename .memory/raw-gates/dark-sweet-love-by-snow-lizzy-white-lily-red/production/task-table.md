@@ -35,8 +35,8 @@
 | 19 | ch19_capitolo_17_il_natale_delle_bugie.txt | ch19 the christmas of lies.md | 19. Capitolo 17 — Il Natale delle bugie | ✅ chapter.sh rc=0（13 块） | e40707110 |
 | 20 | ch20_capitolo_18_come_innamorarsi_di_nuovo_de.txt | ch20 falling for my ex again at christmas.md | 20. Capitolo 18 — Come innamorarsi di nuovo del proprio ex a Natale solo perché ti salva la vita | ✅ chapter.sh rc=0（10 块） | e40707110 |
 | 21 | ch21_capitolo_19_confessioni_di_natale.txt | ch21 christmas confessions.md | 21. Capitolo 19 — Confessioni di Natale | ✅ chapter.sh rc=0（10 块） | e40707110 |
-| 22 | ch22_capitolo_20_dicevano_il_natale_pi_tranqu.txt | ch22 the quietest christmas ever.md | 22. Capitolo 20 — Dicevano: il Natale più tranquillo di sempre | ⏳ | |
-| 23 | ch23_capitolo_21_un_dolce_natale.txt | ch23 a sweet christmas.md | 23. Capitolo 21 — Un dolce Natale | ⏳ | |
+| 22 | ch22_capitolo_20_dicevano_il_natale_pi_tranqu.txt | ch22 the quietest christmas ever.md | 22. Capitolo 20 — Dicevano: il Natale più tranquillo di sempre | ✅ chapter.sh rc=0（8 块） | 40b1c06cc |
+| 23 | ch23_capitolo_21_un_dolce_natale.txt | ch23 a sweet christmas.md | 23. Capitolo 21 — Un dolce Natale | ✅ chapter.sh rc=0（12 块） | 40b1c06cc |
 | 24 | ch24_capitolo_22_natale_sotto_la_luna.txt | ch24 christmas under the moon.md | 24. Capitolo 22 — Natale sotto la luna | ⏳ | |
 | 25 | ch25_capitolo_23_il_ricordo_del_natale_passat.txt | ch25 memory of christmas past.md | 25. Capitolo 23 — Il ricordo del Natale passato | ⏳ | |
 | 26 | ch26_capitolo_24_lo_spettro_del_natale_futuro.txt | ch26 spectre of christmas future.md | 26. Capitolo 24 — Lo Spettro del Natale futuro | ⏳ | |
