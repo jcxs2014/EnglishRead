@@ -1,0 +1,115 @@
+{
+  "chapter": "ch03",
+  "source": "text/ch03_chapter_1_im_back.txt",
+  "facts": [
+    {
+      "who": "我（Thursday Next）与丈夫 Landen",
+      "did": "早餐时“我”告诉 Landen 自己昨夜掉了一颗牙，床上也找不到，担心是否吞了下去；Landen 打趣说它很快会再出现。",
+      "relations": "Landen 是“我”的丈夫、孩子的父亲。",
+      "numbers_dates": "Last night",
+      "anchor": "It’s this: I think I’ve lost a tooth.",
+      "start": 2789,
+      "end": 2826
+    },
+    {
+      "who": "我（Thursday Next）、Landen",
+      "did": "两人按惯例用飞镖选无孩度假地，本想选 Majorca、Kerala 或 Gower 等地，但前三次及叙述时共四次飞镖都扎在 Wantage（第四次还扎进同一个洞）。",
+      "relations": "夫妻共同选择度假地。",
+      "numbers_dates": "four times；three darts",
+      "anchor": "I’ve thrown the dart four times and each time it’s the same.",
+      "start": 11270,
+      "end": 11330
+    },
+    {
+      "who": "Gavin Watkins",
+      "did": "刚进门的 Gavin 提出改用旋转地球仪掷飞镖，以避开总扎中 Wantage 的问题。",
+      "relations": "Gavin 是 Tuesday 的男友，16 岁。",
+      "numbers_dates": "sixteen",
+      "anchor": "Why not try a spinning globe with your dart?",
+      "start": 12968,
+      "end": 13012
+    },
+    {
+      "who": "Gavin Watkins、Landen、我",
+      "did": "Gavin 算出地图 1 × 0.75 米、镖尖约 0.1 平方毫米，共有 750,000 个落点，单次命中 Wantage 为 1/750,000；连续四次约 three hundred sextillion 分之一（3 后 23 个零），约等于连抛 100 次正面，且每次独立，故四次都中 Wantage 虽罕见却并非不可能。",
+      "relations": "Gavin 为 Tuesday 的男友，同时向 Landen 与“我”做概率解释。",
+      "numbers_dates": "one meter by point seven-five meters；point one millimeters squared；seven hundred fifty thousand；one in three quarters of a million；three hundred sextillion；three with twenty-three zeros；one hundred times",
+      "anchor": "hitting Wantage four times in a row would be—hang on—about three hundred sextillion to one—that’s three with twenty-three zeros after it.",
+      "start": 16313,
+      "end": 16450
+    },
+    {
+      "who": "Landen 与“我”（Thursday Next）",
+      "did": "Landen 让“我”看报纸上排在一个月后大选背景下的 Stupidity Surplus 议题；“我”读出 Global Stupidity Index 把英格兰列为 212 国中的第 91，全球平均 Human Mental Age 约 13.25 岁，二人并讨论 BUF 的排外政策、分隔英格兰与威尔士的高墙计划及 Prevailing Wind 的月球隧道主张。",
+      "relations": "夫妻二人讨论时政；Mrs. Jolly Hilly 属于 Blyton Union of Fundamentalists（BUF）。",
+      "numbers_dates": "in a month；number ninety-one in a field of 212；thirteen and one quarter；twelve and a quarter；1854；third consecutive win",
+      "anchor": "There was to be a general election in a month and the hot topic amongst the various political parties vying for power was once again the safe discharge of the Stupidity Surplus",
+      "start": 18729,
+      "end": 18905
+    },
+    {
+      "who": "Tuesday Next",
+      "did": "Tuesday 拿着地球仪回到厨房，问 Gavin 是否无礼，承认他 socially delinquent，并表示只要父母发话就甩掉他；Landen 与“我”交换眼神后决定不开口，继续观察。",
+      "relations": "Tuesday 是“我”和 Landen 的女儿、Gavin 的女友；Gavin 是她男友。",
+      "numbers_dates": "无",
+      "anchor": "Look, I’m hopelessly in love with him despite numerous large red flags and have a bizarre yet reproductively logical desire to be filled with his babies whenever I see him, but even I appreciate he’s socially delinquent. Say the word and he’s dumped.",
+      "start": 21931,
+      "end": 22181
+    },
+    {
+      "who": "Tuesday 与“我”（Thursday Next）、Landen",
+      "did": "Tuesday 把地球仪放到厨房桌上并转成模糊一团；“我”闭眼掷镖，Landen 检查后仍报 Wantage，“我”明确说自己不愿去、不会去。",
+      "relations": "母女掷镖选度假地，Landen 在旁核对结果。",
+      "numbers_dates": "无",
+      "anchor": "“Wantage,” said Landen once he’d checked.",
+      "start": 22883,
+      "end": 22924
+    },
+    {
+      "who": "“我”（Thursday Next）与 Landen",
+      "did": "“我”听到脑内一个 READ ALOUD 声音称书设定在 Wantage、不去就不能成真；Landen 否认说话，“我”把幻听归因于头痛和耳鸣，Landen 便说别让“声音”失望，让 Wing Commander 订酒店。",
+      "relations": "Landen 是“我”的丈夫，并提议让 Wing Commander 去订酒店。",
+      "numbers_dates": "无",
+      "anchor": "READ ALOUD: I read somewhere the book is set in Wantage so if you don’t go, it can’t happen.",
+      "start": 23073,
+      "end": 23165
+    }
+  ],
+  "relations": [
+    "“我”是 Thursday Next，Landen 的妻子、Tuesday 的母亲。",
+    "Landen 是“我”的丈夫、Tuesday 的父亲，也是“我”的好友与知己。",
+    "Tuesday 是“我”与 Landen 的女儿，16 岁；Gavin Watkins 是她的男友，同为 16 岁。",
+    "Gavin 与 Tuesday 在时间旅行尚存时注定结婚并育有三个孩子；Time Engines 关闭后未来不再确定。",
+    "Tuesday 的 great-uncle 是 Mycroft Next，她像他一样被视为天才。",
+    "Millon de Floss 是庄园的 ornamental hermit。",
+    "Mrs. Jolly Hilly 属于 Blyton Union of Fundamentalists（BUF）。",
+    "Wing Commander 被 Landen 提议派去替二人订酒店。"
+  ],
+  "numbers_dates": [
+    "twelve years",
+    "ninety acres",
+    "sixteen",
+    "85 percent",
+    "twelve hours",
+    "forty minutes",
+    "nine hours",
+    "1928",
+    "number eighty-six out of the eighty-seven",
+    "1976",
+    "seven passengers badly injured and one missing",
+    "four times",
+    "one meter by point seven-five meters",
+    "point one millimeters squared",
+    "seven hundred fifty thousand",
+    "one in three quarters of a million",
+    "three hundred sextillion to one",
+    "three with twenty-three zeros after it",
+    "one hundred times in a row",
+    "in a month",
+    "number ninety-one in a field of 212",
+    "thirteen and one quarter",
+    "twelve and a quarter",
+    "independence in 1854",
+    "third consecutive win"
+  ]
+}
