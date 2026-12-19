@@ -1,0 +1,76 @@
+{
+  "chapter": "ch14",
+  "text": "ch14_capitolo_12_natale_in_trappola.txt",
+  "facts": [
+    {
+      "fact": "埃斯梅整夜没合眼，把剪刀攥在手里睡下。",
+      "anchor": "Non ho chiuso occhio per tutta la notte. Bastava un soffio di vento o uno scricchiolio impercettibile per farmi stringere le forbici che tenevo sul letto. Sì, sono arrivata a dormire con un paio di forbici in mano",
+      "start": 772,
+      "end": 985
+    },
+    {
+      "fact": "埃斯梅看见达米安半裸坐在床沿、手里拿着半空的威士忌酒瓶，而索菲亚只穿黑色蕾丝内衣躺在他床上。",
+      "anchor": "Damien è seduto sul bordo del letto con una bottiglia mezza vuota in mano; è a torso nudo, con un paio di boxer neri e la pelle segnata da un velo di sudore. Gli occhi arrossati faticano a mettere a fuoco la mia figura sulla soglia.\n\n\nMa non è solo.\n\n\nDall’altro lato del materasso, immersa nel disordine delle lenzuola stropicciate, c’è Sophia. La pelle abbronzata è fasciata appena da un completo intimo di pizzo nero.",
+      "start": 3554,
+      "end": 3974
+    },
+    {
+      "fact": "达米安在走廊抓住埃斯梅的胳膊把她往自己怀里拽，两人失去平衡，撞上走廊一扇半掩的门，门板当场塌倒。",
+      "anchor": "Damien scatta in avanti e riesce ad afferrarmi per il gomito prima che mi allontani.\n\n\n«Damien!», urlo mentre lui mi tira contro di sé con troppa foga.\n\n\nCerco di piantare i piedi a terra ma l’impatto con il suo petto mi fa perdere l’equilibrio. Damien barcolla all’indietro, sbilanciato dalla sua stessa irruenza, e trascina anche me.\n\n\nSbatto schiena e spalla contro una porta socchiusa lungo il corridoio. Il pannello di legno cede all’istante sotto il nostro peso.",
+      "start": 6657,
+      "end": 7125
+    },
+    {
+      "fact": "达米安对埃斯梅说，自己明确叫索菲亚离开、想一个人待着，只是连站着的力气都没有。",
+      "anchor": "«Io… cazzo… le ho detto chiaramente di andarsene, che volevo stare da solo. Il problema è che non avevo nemmeno la forza per stare in piedi».",
+      "start": 8901,
+      "end": 9042
+    },
+    {
+      "fact": "埃斯梅对达米安说，自己一度以为艾莉是这一切的幕后主使——槲寄生、蝴蝶结和磁带的事。",
+      "anchor": "Per un attimo la mia testa mi ha fatto credere ci fosse Ellie dietro tutto questo. Dietro la storia del vischio, del fiocco e della cassetta.",
+      "start": 15392,
+      "end": 15533
+    },
+    {
+      "fact": "达米安断定是“过去的圣诞幽灵”策划了这一切，并说还会再来两个——现在与未来的圣诞幽灵。",
+      "anchor": "«Non c’è altra spiegazione. La voce di Ellie che ci costringe a rivivere tutti i nostri errori… è ovvio, no? Tutto questo è stato organizzato dallo Spettro del Natale passato. Purtroppo, ora ne arriveranno altri due. Quello del Natale presente e poi quello del Natale futuro».",
+      "start": 16885,
+      "end": 17161
+    },
+    {
+      "fact": "埃斯梅邀请达米安到自己的房间。",
+      "anchor": "«Vieni nella mia stanza».",
+      "start": 20331,
+      "end": 20356
+    },
+    {
+      "fact": "达米安向埃斯梅道歉，说全怪自己的父亲，自己对她是个“懦夫之王”。",
+      "anchor": "«Mi dispiace… Esme. È stata tutta colpa di mio padre, sì… e io… io sono stato il re dei vigliacchi con te».",
+      "start": 21967,
+      "end": 22074
+    }
+  ],
+  "relationships": [
+    "埃斯梅与达米安：达米安一年前离开了她（dopo avermi lasciata）；她看到他床边有索菲亚时仍心痛，觉得一年过去心却痛得像只过了一天。达米安说全世界的酒也不能让他忘了她（Nemmeno tutto l’alcol di questo mondo è in grado di farmi dimenticare di te, mia cara Esme），称她是唯一一直深印在他脑中的人。",
+    "达米安与索菲亚：索菲亚只穿黑色蕾丝内衣躺在他床上，揽住他的肩并让埃斯梅消失，说允许埃斯梅留在他们同一层已算宽容；达米安则说已叫她走、她一直黏着他，背后称她“quella svitata di Sophia”（那个疯癫的索菲亚）。",
+    "埃斯梅与索菲亚：索菲亚正是一年来把埃斯梅每一天都变成地狱的人（La stessa persona che da un anno a questa parte ha trasformato ogni mio singolo giorno in un inferno）。",
+    "埃斯梅与艾莉：埃斯梅说艾莉死了、是她亲眼所见（Ellie è morta, l’ho visto con i miei stessi occhi）；达米安也说艾莉死了、死人不会回来（Ellie è morta, Esme. E i morti non tornano）；但录音机里是艾莉的声音，埃斯梅因此怀疑艾莉没死并策划报复。",
+    "埃斯梅与艾娃：埃斯梅确信艾娃做不出那种可怕的恶作剧，此刻艾娃在她自己那一层由内森看管着。",
+    "达米安与父亲：父子关系一直不简单；达米安说“我父亲总这么说我”（指说他是失败者），并说“我恨我父亲胜过世上任何东西”；最后他说全怪父亲，自己待埃斯梅是“懦夫之王”。",
+    "达米安与埃斯梅（当下）：达米安说酒精让他忘记自己的名字也忘不了她；埃斯梅嘴硬说对他无所谓，却在他被自己追问时没有叫他起来，反而把他拉向自己，最后邀他回自己房间。"
+  ],
+  "numbers": [
+    "Capitolo 12：第12章（章号）。",
+    "22 dicembre：12月22日。",
+    "Tre giorni al Natale：距圣诞节还有三天。",
+    "un paio di forbici：一把剪刀，她握着剪刀入睡。",
+    "una bottiglia mezza vuota：一只半空的威士忌酒瓶，达米安在床边拿着。",
+    "altre due：另外两只（与滚到脚边的空瓶一起堆在床头柜旁的威士忌空瓶）。",
+    "un paio di boxer neri：一条黑色平角短裤，达米安半裸时穿着。",
+    "un anno：已经过去一年（Eppure è passato un anno…）。",
+    "un solo giorno：她的心却痛得像只过了一天。",
+    "un anno（第二次）：从一年前起（da un anno a questa parte），索菲亚把她每一天都变成地狱。",
+    "altri due：另外两个幽灵（达米安说继“过去的圣诞幽灵”之后还会来现在与未来的圣诞幽灵）。"
+  ]
+}

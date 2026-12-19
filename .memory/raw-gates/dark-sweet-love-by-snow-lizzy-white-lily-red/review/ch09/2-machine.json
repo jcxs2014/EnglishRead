@@ -33,6 +33,28 @@
       "no": 3,
       "segments": [
         {
+          "text": "«In realtà, vorrei diventare una detective», continuo il mio racconto. «Risolvere i casi, trovare le prove",
+          "ok": true,
+          "pos": 5775
+        },
+        {
+          "text": "insomma queste cose qui»",
+          "ok": true,
+          "pos": 5883
+        },
+        {
+          "text": "Mio padre vorrebbe che seguissi le sue orme e diventassi il prossimo erede della sua dinastia»",
+          "ok": true,
+          "pos": 6293
+        }
+      ],
+      "words": 37
+    },
+    {
+      "block": "原句4",
+      "no": 4,
+      "segments": [
+        {
           "text": "«Già, sembra un sogno stupido», dice lui, vedendo la mia faccia perplessa. «Ma per una volta vorrei andare in un college",
           "ok": true,
           "pos": 6514
@@ -41,28 +63,26 @@
       "words": 32
     },
     {
-      "block": "原句4",
-      "no": 4,
-      "segments": [
-        {
-          "text": "Lui annuisce e si piega in fretta, modellando la neve per creare un’altra palla. Io, a quel punto, scappo per il cortile",
-          "ok": true,
-          "pos": 7800
-        }
-      ],
-      "words": 50
-    },
-    {
       "block": "原句5",
       "no": 5,
       "segments": [
         {
-          "text": "Sto per cadere in avanti ma per fortuna Nathan mi cinge la vita con le mani. Mi sostiene e io sono costretta ad appoggia",
+          "text": "Cerco di nascondermi dietro a una colonna ma appena sbuco con la testa per vedere dove si trova Nathan, un’altra palla m",
+          "ok": true,
+          "pos": 7936
+        },
+        {
+          "text": "Sto per cadere in avanti ma per fortuna Nathan mi cinge la vita con le mani",
           "ok": true,
           "pos": 8922
+        },
+        {
+          "text": "Sollevo lo sguardo e gli occhi di Nathan mi intrappolano in una rete di desiderio",
+          "ok": true,
+          "pos": 9100
         }
       ],
-      "words": 48
+      "words": 58
     },
     {
       "block": "原句6",
@@ -81,6 +101,50 @@
       "no": 7,
       "segments": [
         {
+          "text": "«Ava», mi interrompe lui, il tono brusco che mi fa sussultare",
+          "ok": true,
+          "pos": 11867
+        },
+        {
+          "text": "Nathan mi afferra il mento, costringendomi ad alzare la testa per guardarlo negli occhi",
+          "ok": true,
+          "pos": 11930
+        },
+        {
+          "text": "«Io non ho mai voluto essere tuo amico», sussurra piano",
+          "ok": true,
+          "pos": 12112
+        }
+      ],
+      "words": 37
+    },
+    {
+      "block": "原句8",
+      "no": 8,
+      "segments": [
+        {
+          "text": "Nathan si fionda verso lo sconosciuto che è già balzato in piedi e sta correndo verso l’entrata del liceo",
+          "ok": true,
+          "pos": 13028
+        },
+        {
+          "text": "Nathan gli solleva il cappuccio per scoprirgli il volto",
+          "ok": true,
+          "pos": 13365
+        },
+        {
+          "text": "E rimango a bocca aperta. È Scott Tavez",
+          "ok": true,
+          "pos": 13422
+        }
+      ],
+      "words": 38
+    },
+    {
+      "block": "原句9",
+      "no": 9,
+      "segments": [
+        {
           "text": "Sussulto, appoggiandomi una mano davanti alla bocca. Nathan è sul punto di scoppiare, le braccia incrociate al petto. Sc",
           "ok": true,
           "pos": 13463
@@ -89,8 +153,45 @@
       "words": 38
     },
     {
-      "block": "原句8",
-      "no": 8,
+      "block": "原句10",
+      "no": 10,
+      "segments": [
+        {
+          "text": "Vuoi guadagnare soldi facili",
+          "ok": true,
+          "pos": 16944
+        },
+        {
+          "text": "Sei nel posto giusto, Scott Tavez. Ti chiedo solo di seguire Nathan Monroe e Ava Clark",
+          "ok": true,
+          "pos": 16974
+        },
+        {
+          "text": "«Il messaggio risale al venticinque di marzo», sussurro piano, leggendo la data che appare nella conversazione",
+          "ok": true,
+          "pos": 17647
+        },
+        {
+          "text": "«Sì. Duemila sterline ogni mese», ammette lui",
+          "ok": true,
+          "pos": 18643
+        },
+        {
+          "text": "«I vostri spostamenti, abitudini, amicizie",
+          "ok": true,
+          "pos": 18796
+        },
+        {
+          "text": "cose così",
+          "ok": true,
+          "pos": 18840
+        }
+      ],
+      "words": 54
+    },
+    {
+      "block": "原句11",
+      "no": 11,
       "segments": [
         {
           "text": "Mi giro e mi metto le mani tra i capelli. Questa storia è più complicata del previsto. Se la persona che c’è dietro al b",
@@ -101,8 +202,8 @@
       "words": 54
     },
     {
-      "block": "原句9",
-      "no": 9,
+      "block": "原句12",
+      "no": 12,
       "segments": [
         {
           "text": "In questo momento, ha il respiro affannato e si sta tenendo una mano all’altezza del cuore. Ha lo sguardo vacuo, come se",
@@ -113,8 +214,30 @@
       "words": 48
     },
     {
-      "block": "原句10",
-      "no": 10,
+      "block": "原句13",
+      "no": 13,
+      "segments": [
+        {
+          "text": "«Ehi», gli afferro entrambe le mani. «Guardami»",
+          "ok": true,
+          "pos": 21292
+        },
+        {
+          "text": "«Va tutto bene. Guardami», lo incalzo. «Andrà tutto bene»",
+          "ok": true,
+          "pos": 21610
+        },
+        {
+          "text": "Nathan inspira lentamente dal naso. Poi, dopo qualche secondo, va a sedersi sul letto",
+          "ok": true,
+          "pos": 21759
+        }
+      ],
+      "words": 32
+    },
+    {
+      "block": "原句14",
+      "no": 14,
       "segments": [
         {
           "text": "Nel momento in cui chiudo gli occhi e sono certa che stia per succedere ciò che entrambi aspettiamo da ben otto anni, un",
@@ -123,6 +246,33 @@
         }
       ],
       "words": 32
+    },
+    {
+      "block": "原句15",
+      "no": 15,
+      "segments": [
+        {
+          "text": "Sgrano gli occhi e Nathan si lancia alla porta per aprirla correndo come una furia",
+          "ok": true,
+          "pos": 23874
+        },
+        {
+          "text": "Con le dita tremanti e la bocca asciutta, raccolgo da terra il pezzo di carta, piegato in due",
+          "ok": true,
+          "pos": 24102
+        },
+        {
+          "text": "Pianta di vischio",
+          "ok": true,
+          "pos": 24323
+        },
+        {
+          "text": "Mezzanotte",
+          "ok": true,
+          "pos": 24342
+        }
+      ],
+      "words": 40
     }
   ],
   "blocks": [
@@ -159,6 +309,21 @@
     {
       "block": "原句3",
       "cjk": {
+        "中文理解": 59,
+        "关键词": 0,
+        "为什么这样写": 65,
+        "读者视角提示": 53
+      },
+      "cjk_ratio": {
+        "中文理解": 0.66,
+        "关键词": 0.0,
+        "为什么这样写": 0.53,
+        "读者视角提示": 0.54
+      }
+    },
+    {
+      "block": "原句4",
+      "cjk": {
         "中文理解": 45,
         "关键词": 0,
         "为什么这样写": 70,
@@ -172,33 +337,18 @@
       }
     },
     {
-      "block": "原句4",
-      "cjk": {
-        "中文理解": 51,
-        "关键词": 0,
-        "为什么这样写": 84,
-        "读者视角提示": 57
-      },
-      "cjk_ratio": {
-        "中文理解": 0.77,
-        "关键词": 0.0,
-        "为什么这样写": 0.68,
-        "读者视角提示": 0.77
-      }
-    },
-    {
       "block": "原句5",
       "cjk": {
-        "中文理解": 51,
+        "中文理解": 65,
         "关键词": 0,
-        "为什么这样写": 83,
-        "读者视角提示": 46
+        "为什么这样写": 67,
+        "读者视角提示": 51
       },
       "cjk_ratio": {
-        "中文理解": 0.74,
+        "中文理解": 0.7,
         "关键词": 0.0,
-        "为什么这样写": 0.53,
-        "读者视角提示": 0.74
+        "为什么这样写": 0.65,
+        "读者视角提示": 0.65
       }
     },
     {
@@ -219,6 +369,36 @@
     {
       "block": "原句7",
       "cjk": {
+        "中文理解": 50,
+        "关键词": 0,
+        "为什么这样写": 73,
+        "读者视角提示": 57
+      },
+      "cjk_ratio": {
+        "中文理解": 0.78,
+        "关键词": 0.0,
+        "为什么这样写": 0.57,
+        "读者视角提示": 0.81
+      }
+    },
+    {
+      "block": "原句8",
+      "cjk": {
+        "中文理解": 41,
+        "关键词": 0,
+        "为什么这样写": 65,
+        "读者视角提示": 42
+      },
+      "cjk_ratio": {
+        "中文理解": 0.63,
+        "关键词": 0.0,
+        "为什么这样写": 0.63,
+        "读者视角提示": 0.79
+      }
+    },
+    {
+      "block": "原句9",
+      "cjk": {
         "中文理解": 39,
         "关键词": 0,
         "为什么这样写": 62,
@@ -232,7 +412,22 @@
       }
     },
     {
-      "block": "原句8",
+      "block": "原句10",
+      "cjk": {
+        "中文理解": 53,
+        "关键词": 0,
+        "为什么这样写": 69,
+        "读者视角提示": 45
+      },
+      "cjk_ratio": {
+        "中文理解": 0.55,
+        "关键词": 0.0,
+        "为什么这样写": 0.78,
+        "读者视角提示": 0.82
+      }
+    },
+    {
+      "block": "原句11",
       "cjk": {
         "中文理解": 64,
         "关键词": 0,
@@ -247,7 +442,7 @@
       }
     },
     {
-      "block": "原句9",
+      "block": "原句12",
       "cjk": {
         "中文理解": 53,
         "关键词": 0,
@@ -262,7 +457,22 @@
       }
     },
     {
-      "block": "原句10",
+      "block": "原句13",
+      "cjk": {
+        "中文理解": 32,
+        "关键词": 0,
+        "为什么这样写": 65,
+        "读者视角提示": 51
+      },
+      "cjk_ratio": {
+        "中文理解": 0.6,
+        "关键词": 0.0,
+        "为什么这样写": 0.77,
+        "读者视角提示": 0.78
+      }
+    },
+    {
+      "block": "原句14",
       "cjk": {
         "中文理解": 46,
         "关键词": 0,
@@ -274,6 +484,21 @@
         "关键词": 0.0,
         "为什么这样写": 0.5,
         "读者视角提示": 0.47
+      }
+    },
+    {
+      "block": "原句15",
+      "cjk": {
+        "中文理解": 39,
+        "关键词": 0,
+        "为什么这样写": 72,
+        "读者视角提示": 54
+      },
+      "cjk_ratio": {
+        "中文理解": 0.67,
+        "关键词": 0.0,
+        "为什么这样写": 0.89,
+        "读者视角提示": 0.84
       }
     }
   ],
@@ -292,8 +517,8 @@
       "为什么这样写",
       "读者视角提示"
     ],
-    "blocks": 10,
-    "block_median": 10.5,
+    "blocks": 15,
+    "block_median": 12.0,
     "block_range": [
       2,
       15
@@ -311,9 +536,9 @@
     "baseline": "book"
   },
   "counts": {
-    "blocks": 10,
+    "blocks": 15,
     "quote_long": 0,
-    "segments": 10,
+    "segments": 33,
     "segment_miss": 0,
     "struct_bad": 0,
     "empty_quote": 0,
@@ -333,7 +558,7 @@
   "block_limit": {
     "lo": 2,
     "hi": 15,
-    "basis": "本书 27 章中位 11、最高 15（同类书按本书分布判）"
+    "basis": "本书 27 章中位 12、最高 15（同类书按本书分布判）"
   },
   "issues": {
     "struct": [],
