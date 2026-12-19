@@ -39,14 +39,14 @@ modified: "2026-12-19"
 > **原句 4:** "Sento un vuoto spalancarsi al centro del petto. Nathan non è semplicemente mio cugino. È l’estensione della mia stessa anima, il mio migliore amico, l’unica persona a cui mi sono aggrappato ogni volta che il mondo attorno a me sembrava crollare."
 
 **中文理解**：胸口中央好像裂开一个空洞。Nathan 不单单是我的表哥。他是我灵魂的延伸，是我最好的朋友，是世界在我身边崩塌时我唯一能依靠的那个人。
-**关键词**：vuoto spalancarsi / estensione della mia stessa anima / mondo attorno a me
+**关键词**：vuoto spalancarsi / l’estensione della mia stessa anima / mondo attorno a me
 **为什么这样写**：先给感觉“空洞”，再用三个同位语去填它：灵魂的延伸、最好的朋友、唯一能靠住的人。句中“a cui mi sono aggrappato ogni volta che il mondo attorno a me sembrava crollare”把 Nathan 写成反复使用的绳索，所以一想到 2028 年就断，空洞才落回胸口。
 **读者视角提示**：这段几乎只写 Damien 怎么依赖 Nathan。回头看他此前多少次冲动、多少次把局面丢给表哥，这个“唯一的绳索”才显出重量。
 
 > **原句 5:** "L’alcol che cercavo con disperazione, che buttavo giù per anestetizzare la mia mente e scappare dalla realtà, non era altro che un’illusione di salvezza. Quel vizio mi sta consumando dall’interno. E mi ridurrà in cenere."
 
 **中文理解**：我绝望地寻找、一口口灌下好麻痹头脑、好逃离现实的那种酒，也不过是种虚假的救赎。这个恶习正在从里面把我蚀空。它会把我烧成灰烬。
-**关键词**：anestetizzare / illusione di salvezza / consumando dall’interno / in cenere
+**关键词**：anestetizzare / un’illusione di salvezza / consumando dall’interno / in cenere
 **为什么这样写**：句子把“alcol”放在主语的位置，再让三个动词从不同方向钉它：麻醉、逃离、虚假的救赎。最后两句越来越短，“dall’interno”和“in cenere”一内一外，把慢性消耗写成看得见的终点。
 **读者视角提示**：前几章他找酒、喝酒、瞒着 Esme 喝，到了这里“酒”第一次被摆到愿望的反面：他不想死，可他用来活下去的办法正把他烧空。
 
@@ -138,7 +138,7 @@ modified: "2026-12-19"
 | d’un tratto | 突然 | Poi, d’un tratto, avverto un puzzo acre di morte… anche se potrebbe benissimo essere soltanto la suggestione di trovarmi nel bel mezzo di un cimitero. |
 | a bassa voce | 低声地 | «Vuoi parlarmene?», gli domando a bassa voce, sfiorandogli il collo con le dita. «Cosa hai visto in quell’incubo?» |
 | a mano a mano | 逐渐，随着 | A mano a mano che si avvicina mi sembra di scorgere un volto scheletrico nell’ombra dell’incappucciato, ma potrei sbagliarmi. |
-| fregarsene | 满不在乎，不管 | Mi alzo in piedi e, fregandomene di avere addosso solo un paio di boxer a coprirmi, esco dalla stanza e mi metto a cercare Esme. |
+| fregandomene | 满不在乎，不管 | Mi alzo in piedi e, fregandomene di avere addosso solo un paio di boxer a coprirmi, esco dalla stanza e mi metto a cercare Esme. |
 
 ## 一句话总结
 
