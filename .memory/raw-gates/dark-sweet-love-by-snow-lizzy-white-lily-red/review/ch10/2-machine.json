@@ -9,28 +9,80 @@
       "no": 1,
       "segments": [
         {
-          "text": "Se fosse dipeso da me sarei rimasta chiusa in camera ma tra la parlantina di Aiden, che mi ha convinta a uscire dalla mi",
+          "text": "Scendo di corsa al piano terra e mi precipito verso il cimitero",
           "ok": true,
-          "pos": 753
+          "pos": 571
+        },
+        {
+          "text": "tra la parlantina di Aiden, che mi ha convinta a uscire dalla mia stanza, e le occhiate minacciose di Sophia",
+          "ok": true,
+          "pos": 809
+        },
+        {
+          "text": "tirarsi indietro non era un’opzione",
+          "ok": true,
+          "pos": 1010
+        },
+        {
+          "text": "Mi accovaccio dietro una lapide abbastanza alta da nascondermi alla vista dell’edificio principale",
+          "ok": true,
+          "pos": 1046
         }
       ],
-      "words": 51
+      "words": 53
     },
     {
       "block": "原句2",
       "no": 2,
       "segments": [
         {
-          "text": "Prima che riesca a reagire, una figura con il volto celato da un passamontagna nero si china su di me. I nostri sguardi ",
+          "text": "Due braccia emergono dalla nebbia, mi afferrano la vita e mi trascinano all’indietro",
+          "ok": true,
+          "pos": 2307
+        },
+        {
+          "text": "Precipito all’indietro e impatto sul fondo di una stretta cassa di legno",
+          "ok": true,
+          "pos": 2507
+        },
+        {
+          "text": "Prima che riesca a reagire, una figura con il volto celato da un passamontagna nero si china su di me",
           "ok": true,
           "pos": 2580
+        },
+        {
+          "text": "le sue mani, piccole e con un elastico blu al polso, afferrano il coperchio e lo sigillano sopra di me con violenza",
+          "ok": true,
+          "pos": 2741
         }
       ],
-      "words": 52
+      "words": 70
     },
     {
       "block": "原句3",
       "no": 3,
+      "segments": [
+        {
+          "text": "La cassa cade nel vuoto per un istante eterno e si schianta con violenza sul fondo",
+          "ok": true,
+          "pos": 3395
+        },
+        {
+          "text": "In preda al panico, inizio a urlare",
+          "ok": true,
+          "pos": 3551
+        },
+        {
+          "text": "Zolle pesanti di terra cominciano a piovere dall’alto. Ogni tonfo fa tremare la struttura mentre il terriccio penetra tr",
+          "ok": true,
+          "pos": 3588
+        }
+      ],
+      "words": 49
+    },
+    {
+      "block": "原句4",
+      "no": 4,
       "segments": [
         {
           "text": "Mentre un’ondata di panico mi travolge, tento con un respiro profondo di calmarmi ma l’aria rifiuta di scendere nei polm",
@@ -41,8 +93,8 @@
       "words": 45
     },
     {
-      "block": "原句4",
-      "no": 4,
+      "block": "原句5",
+      "no": 5,
       "segments": [
         {
           "text": "Sono sveglia da qualche minuto eppure la mia mente rifiuta di tornare davvero alla realtà o di articolare una sola parol",
@@ -53,8 +105,8 @@
       "words": 50
     },
     {
-      "block": "原句5",
-      "no": 5,
+      "block": "原句6",
+      "no": 6,
       "segments": [
         {
           "text": "Con uno sforzo immenso, stacco gli occhi dal soffitto e cerco il suo sguardo. Ha i lineamenti tirati, i capelli scompigl",
@@ -65,8 +117,30 @@
       "words": 47
     },
     {
-      "block": "原句6",
-      "no": 6,
+      "block": "原句7",
+      "no": 7,
+      "segments": [
+        {
+          "text": "«C’era una persona mascherata con una pala in mano»",
+          "ok": true,
+          "pos": 7639
+        },
+        {
+          "text": "Il sangue mi si gela nelle vene. «L’hai visto allora? Chi era?»",
+          "ok": true,
+          "pos": 7691
+        },
+        {
+          "text": "«Non lo so. Aveva il volto del tutto coperto. Quando mi ha sentito arrivare è scappato via, quel bastardo»",
+          "ok": true,
+          "pos": 7754
+        }
+      ],
+      "words": 42
+    },
+    {
+      "block": "原句8",
+      "no": 8,
       "segments": [
         {
           "text": "«Se può tranquillizzarti, Logan mi ha detto che per tutto il tempo è stata in bagno perché non si sentiva bene. E poi, n",
@@ -77,20 +151,30 @@
       "words": 50
     },
     {
-      "block": "原句7",
-      "no": 7,
+      "block": "原句9",
+      "no": 9,
       "segments": [
         {
           "text": "Appoggio la fronte contro il vetro e mi sfrego gli occhi, convinta che sia solo un’allucinazione. Ma non lo è. Lì fuori ",
           "ok": true,
           "pos": 12089
+        },
+        {
+          "text": "Proprio davanti alla lapide di Ellie",
+          "ok": true,
+          "pos": 12391
+        },
+        {
+          "text": "«Merda. È proprio quello che voleva sotterrarti, Esme!», impreca Damien, prima di scattare come una molla verso la porta",
+          "ok": true,
+          "pos": 13012
         }
       ],
-      "words": 41
+      "words": 68
     },
     {
-      "block": "原句8",
-      "no": 8,
+      "block": "原句10",
+      "no": 10,
       "segments": [
         {
           "text": "Lui si volta subito verso di me e io gli indico un cespuglio in cui è rimasto impigliato un lembo di stoffa scura. Si ch",
@@ -101,63 +185,118 @@
       "words": 37
     },
     {
-      "block": "原句9",
-      "no": 9,
+      "block": "原句11",
+      "no": 11,
       "segments": [
         {
-          "text": "È un gattino nero, scheletrico, con il pelo arruffato e bagnato. Trema così forte che non riesco a non domandarmi da qua",
+          "text": "È un gattino nero, scheletrico",
           "ok": true,
           "pos": 17428
+        },
+        {
+          "text": "Senza pensarci due volte lo raccolgo, avvolgendolo con cura nel risvolto del mio maglione per scaldarlo",
+          "ok": true,
+          "pos": 17579
+        },
+        {
+          "text": "«Sono allergico! Quel coso non metterà mai piede al mio piano!»",
+          "ok": true,
+          "pos": 18429
+        },
+        {
+          "text": "«Se la gatta non può stare al tuo piano vorrà dire che me ne torno a stare al secondo piano. Con lei»",
+          "ok": true,
+          "pos": 18734
+        },
+        {
+          "text": "«D’accordo! Ma resta nella tua camera. E se osa avvicinarsi a me, giuro che",
+          "ok": true,
+          "pos": 19267
+        },
+        {
+          "text": "»",
+          "ok": true,
+          "pos": 134
         }
       ],
-      "words": 43
+      "words": 72
     },
     {
-      "block": "原句10",
-      "no": 10,
+      "block": "原句12",
+      "no": 12,
       "segments": [
         {
-          "text": "Non aspetta altro che di stringersi attorno al vostro collo e trascinarvi verso il fondo, là dove non c’è pace e non c’è",
+          "text": "Quando arriviamo nella mia camera con Luna stretta tra le braccia (sì, ho deciso di chiamare così questa piccola palla d",
           "ok": true,
-          "pos": 20913
+          "pos": 19714
+        },
+        {
+          "text": "«Voleva che lasciassimo libera la tua stanza»",
+          "ok": true,
+          "pos": 20343
+        },
+        {
+          "text": "Lì sopra c’è un altro biglietto, insieme al vischio, legato con lo stesso fiocco rosso che ormai riconoscerei ovunque",
+          "ok": true,
+          "pos": 20575
+        },
+        {
+          "text": "Mezzanotte, sul tetto. Il conto da pagare inizia stanotte",
+          "ok": true,
+          "pos": 21042
         }
       ],
-      "words": 33
+      "words": 64
     }
   ],
   "blocks": [
     {
       "block": "原句1",
       "cjk": {
-        "中文理解": 75,
+        "中文理解": 62,
         "关键词": 0,
-        "为什么这样写": 75,
+        "为什么这样写": 63,
         "读者视角提示": 56
       },
       "cjk_ratio": {
-        "中文理解": 0.77,
+        "中文理解": 0.78,
         "关键词": 0.0,
-        "为什么这样写": 0.36,
-        "读者视角提示": 0.6
+        "为什么这样写": 0.47,
+        "读者视角提示": 0.78
       }
     },
     {
       "block": "原句2",
       "cjk": {
-        "中文理解": 70,
+        "中文理解": 72,
         "关键词": 0,
-        "为什么这样写": 94,
-        "读者视角提示": 60
+        "为什么这样写": 69,
+        "读者视角提示": 42
       },
       "cjk_ratio": {
-        "中文理解": 0.88,
+        "中文理解": 0.91,
         "关键词": 0.0,
-        "为什么这样写": 0.46,
-        "读者视角提示": 0.86
+        "为什么这样写": 0.61,
+        "读者视角提示": 0.54
       }
     },
     {
       "block": "原句3",
+      "cjk": {
+        "中文理解": 42,
+        "关键词": 0,
+        "为什么这样写": 55,
+        "读者视角提示": 52
+      },
+      "cjk_ratio": {
+        "中文理解": 0.82,
+        "关键词": 0.0,
+        "为什么这样写": 0.48,
+        "读者视角提示": 0.54
+      }
+    },
+    {
+      "block": "原句4",
       "cjk": {
         "中文理解": 71,
         "关键词": 0,
@@ -172,7 +311,7 @@
       }
     },
     {
-      "block": "原句4",
+      "block": "原句5",
       "cjk": {
         "中文理解": 72,
         "关键词": 0,
@@ -187,7 +326,7 @@
       }
     },
     {
-      "block": "原句5",
+      "block": "原句6",
       "cjk": {
         "中文理解": 70,
         "关键词": 0,
@@ -202,7 +341,22 @@
       }
     },
     {
-      "block": "原句6",
+      "block": "原句7",
+      "cjk": {
+        "中文理解": 43,
+        "关键词": 0,
+        "为什么这样写": 43,
+        "读者视角提示": 39
+      },
+      "cjk_ratio": {
+        "中文理解": 0.72,
+        "关键词": 0.0,
+        "为什么这样写": 0.36,
+        "读者视角提示": 0.5
+      }
+    },
+    {
+      "block": "原句8",
       "cjk": {
         "中文理解": 64,
         "关键词": 0,
@@ -217,22 +371,22 @@
       }
     },
     {
-      "block": "原句7",
+      "block": "原句9",
       "cjk": {
-        "中文理解": 54,
+        "中文理解": 70,
         "关键词": 0,
-        "为什么这样写": 75,
-        "读者视角提示": 48
+        "为什么这样写": 55,
+        "读者视角提示": 39
       },
       "cjk_ratio": {
-        "中文理解": 0.87,
+        "中文理解": 0.79,
         "关键词": 0.0,
-        "为什么这样写": 0.52,
-        "读者视角提示": 0.73
+        "为什么这样写": 0.43,
+        "读者视角提示": 0.35
       }
     },
     {
-      "block": "原句8",
+      "block": "原句10",
       "cjk": {
         "中文理解": 50,
         "关键词": 0,
@@ -247,33 +401,33 @@
       }
     },
     {
-      "block": "原句9",
+      "block": "原句11",
       "cjk": {
-        "中文理解": 71,
+        "中文理解": 68,
         "关键词": 0,
-        "为什么这样写": 94,
-        "读者视角提示": 49
+        "为什么这样写": 72,
+        "读者视角提示": 57
       },
       "cjk_ratio": {
-        "中文理解": 0.89,
+        "中文理解": 0.81,
         "关键词": 0.0,
-        "为什么这样写": 0.46,
-        "读者视角提示": 0.69
+        "为什么这样写": 0.55,
+        "读者视角提示": 0.71
       }
     },
     {
-      "block": "原句10",
+      "block": "原句12",
       "cjk": {
-        "中文理解": 41,
+        "中文理解": 70,
         "关键词": 0,
-        "为什么这样写": 97,
-        "读者视角提示": 60
+        "为什么这样写": 53,
+        "读者视角提示": 65
       },
       "cjk_ratio": {
-        "中文理解": 0.82,
+        "中文理解": 0.8,
         "关键词": 0.0,
-        "为什么这样写": 0.55,
-        "读者视角提示": 0.64
+        "为什么这样写": 0.35,
+        "读者视角提示": 0.53
       }
     }
   ],
@@ -292,8 +446,8 @@
       "为什么这样写",
       "读者视角提示"
     ],
-    "blocks": 10,
-    "block_median": 10.5,
+    "blocks": 12,
+    "block_median": 12.0,
     "block_range": [
       2,
       15
@@ -311,9 +465,9 @@
     "baseline": "book"
   },
   "counts": {
-    "blocks": 10,
+    "blocks": 12,
     "quote_long": 0,
-    "segments": 10,
+    "segments": 32,
     "segment_miss": 0,
     "struct_bad": 0,
     "empty_quote": 0,
@@ -333,7 +487,7 @@
   "block_limit": {
     "lo": 2,
     "hi": 15,
-    "basis": "本书 27 章中位 11、最高 15（同类书按本书分布判）"
+    "basis": "本书 27 章中位 12、最高 15（同类书按本书分布判）"
   },
   "issues": {
     "struct": [],
