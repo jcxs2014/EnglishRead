@@ -17,6 +17,7 @@
 - 原文 `.src.md` 被 `.gitignore` 忽略，勿强行 add
 - `scripts/attic/` 存档历史一次性修复脚本，不进主工具链；新的一次性修复脚本直接放 attic/，勿占用 verify_/check_ 系列命名
 - commit 自由；push 仅限批次定稿/重大交付/明确指令
+- **2026-12-25 raw-gates A′ 切换期误写/误带事故**：`e26e56d489` 把一份 248 行的 `.gitignore` 草稿误写进 `.memory/raw-gates/期刊2026-11-28/2026-11-28-批次方案.md`（原 68 行，是 2026-11-28 期刊批次方案）并随提交入库；`56f5f7334b` 恢复 68 行后，`7691803e1a` 又把它改回 248 行（**message 写「恢复误带的期刊批次方案提交前版本」，与内容方向相反，查历史勿被误导**），`779a53ce16` 再恢复 68 行基线；同批 `e26e56d489` 的 `.gitignore` 还丢了 123 条既有规则（`.opencode/` `.commandcode/` `.vscode/` 等），已由 `2edc79f303` 补回。误写内容只是 `.gitignore` 草稿（不是期刊方案，无工作丢失），副本在 `.memory/tmp/期刊2026-11-28-批次方案.md.misplaced-gitignore-draft-248lines`，git blob `3995039f0a` 亦存；2026-12-25 20:24 已把工作树同路径还原为 HEAD 版本（`git status` 干净）。教训：改 `.gitignore` 或批量 `git add` 前先看 `git diff --stat`，发现非目标路径被改先查原因再提交。
 
 ---
 
