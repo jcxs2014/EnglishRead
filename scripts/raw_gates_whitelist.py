@@ -56,6 +56,7 @@ WILDCARD_RULES = [
     "!.memory/raw-gates/*/review/**/4-verdict.md",
     "!.memory/raw-gates/*/review/**/t*-verdict.md",
     "!.memory/raw-gates/*/t*-verdict.md",
+    "!.memory/raw-gates/*/review/**/t*-review*.md",
     "!.memory/raw-gates/**/*复核与修复*.md",
     "!.memory/raw-gates/README.md",
 ]
@@ -143,7 +144,7 @@ def classify(path: str) -> tuple[str, str]:
         return ("过程-素读/机器判读", nm)
     if in_review and nm in ("3-diff.md", "4-verdict.md"):
         return ("结论-md", nm)
-    if in_review and re.match(r"^t\d+-(verdict|review|summar|report)", nm, re.I):
+    if in_review and re.match(r"^t\d+-(verdict|review|summar|report).*\.md$", nm, re.I):
         return ("结论-md", nm)
     # 根级 R3 台账（<slug>/t3-verdict.md，如 taking-sides）与 review 下同属结论层；
     # production/ batches/ 里的同名文件仍是过程件（非结论位置）。

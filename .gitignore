@@ -298,6 +298,7 @@ scripts/attic/
 !.memory/raw-gates/*/review/**/4-verdict.md
 !.memory/raw-gates/*/review/**/t*-verdict.md
 !.memory/raw-gates/*/t*-verdict.md
+!.memory/raw-gates/*/review/**/t*-review*.md
 !.memory/raw-gates/**/*复核与修复*.md
 !.memory/raw-gates/README.md
 
@@ -337,7 +338,6 @@ scripts/attic/
 !.memory/raw-gates/a-hart-to-call-home-by-s-sidney/2026-11-10-T3-final-gate.txt
 !.memory/raw-gates/a-hart-to-call-home-by-s-sidney/2026-11-10-总览人判.md
 !.memory/raw-gates/a-labyrinth-of-honeybees-by-fawcett-heather/review/2026-10-24-T3深审汇总判定.md
-!.memory/raw-gates/a-labyrinth-of-honeybees-by-fawcett-heather/review/t1-review-2026-10-24.md
 !.memory/raw-gates/afternoon-delight-by-dani-collins/2026-11-04-T3深审报告.md
 !.memory/raw-gates/an-army-like-no-other-by-haim-bresheeth-zabner/2026-09-30-review-final-gate.txt
 !.memory/raw-gates/an-eye-for-property-by-tania-fordwalker/task-plan.md
