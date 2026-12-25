@@ -12,11 +12,17 @@
   refs_detail.tsv         每条引用的 (file, line, token, kind, 绑定的路径)
   summary.json            语料数、引用计数与输出字节数
 
+--emit PATH：从磁盘全量算 keep（结论层 classify + 被点名 + README，不依赖 git 索引，
+  fresh clone 也可重建），生成 .gitignore 白名单块（通配 WILDCARD_RULES + 逐条 = keep − 通配）
+  写到 PATH（仓外）。逐条先验 is_file（目录一律拒——目录 `!` 会让通配放行失效）。
+--check：回归门禁（退出码 0/1）。放行效果 == 应保留集；tracked == keep；
+  无未跟踪未忽略；.gitignore 白名单行 == 生成结果。
+
 判据口径：
-1. 结论层（不依赖扫描）：本脚本 classify() 只作统计分类；实际放行以 .gitignore 中
-   结论层的模式与 `!` 白名单为准，两者变更时应同步核对。
+1. 结论层（不依赖扫描）：`classify()` 是判据源（--emit 由它决定白名单）；
+   `.gitignore` 的通配放行须与 `WILDCARD_RULES` 一致（--check 校验）。
 2. 过程层：素读/机器判读 JSON、production/、候选清单、逐次门禁与临时脚本等。
-3. 动态白名单 = 过程层 ∩ { 本脚本语料中被引用且当前已跟踪的具体文件 }；
+3. 动态白名单 = 过程层 ∩ { 本脚本语料中被引用且已跟踪/在盘的具体文件 }；
    .memory/raw-gates/README.md 独立硬编码保留，不靠引用扫描。
 4. 被点名但尚未入库的路径记在 refs_detail.tsv（具体文件-在盘未跟踪 / 路径不存在），
    补白名单须显式 git add，不能把目录级引用或同名文件当作点名证据。
@@ -39,6 +45,44 @@ README = f"{RAW}/README.md"
 VERDICT_PAT = re.compile(r"指令|判定|复核报告|复核与修复|汇总|回执|handoff", re.I)
 BASE_PAT = re.compile(r"baseline", re.I)
 FINAL_PAT = re.compile(r"完工|final", re.I)
+
+# 标准形态通配放行（与 .gitignore 白名单段逐字一致；改这里须同步改 .gitignore）
+WILDCARD_RULES = [
+    "!.memory/raw-gates/*/review/**/3-diff.md",
+    "!.memory/raw-gates/*/review/**/4-verdict.md",
+    "!.memory/raw-gates/*/review/**/t*-verdict.md",
+    "!.memory/raw-gates/*/t*-verdict.md",
+    "!.memory/raw-gates/**/*复核与修复*.md",
+    "!.memory/raw-gates/README.md",
+]
+
+
+def _glob_to_re(pat: str) -> re.Pattern:
+    """gitignore 语义：`*`/`?` 不跨 `/`，`**` 跨；`**/` 匹配零或多层目录。"""
+    out, i = [], 0
+    while i < len(pat):
+        if pat.startswith("**/", i):
+            out.append("(?:.*/)?"); i += 3
+        elif pat.startswith("**", i):
+            out.append(".*"); i += 2
+        elif pat[i] == "*":
+            out.append("[^/]*"); i += 1
+        elif pat[i] == "?":
+            out.append("[^/]"); i += 1
+        else:
+            out.append(re.escape(pat[i])); i += 1
+    return re.compile("^" + "".join(out) + r"(?:/.*)?$")
+
+
+_WILD_RE: list[re.Pattern] | None = None
+
+
+def wildcard_allowed(path: str) -> bool:
+    """标准形态是否由 WILDCARD_RULES 放行（通配放行，无需逐条白名单）。"""
+    global _WILD_RE
+    if _WILD_RE is None:
+        _WILD_RE = [_glob_to_re(r[1:]) for r in WILDCARD_RULES]
+    return any(rx.match(path) for rx in _WILD_RE)
 
 # 引用扫描语料（只读；去重并打印覆盖文档数）
 CORPUS_PATTERNS = [
@@ -170,11 +214,141 @@ def corpus_files() -> list[str]:
     return seen
 
 
+def _scan_disk() -> tuple[set[str], set[str]]:
+    """磁盘全量的 raw-gates 文件与目录集合（不读 git 索引）。"""
+    disk: set[str] = set()
+    dirs: set[str] = set()
+    for root, dirs_, files_ in os.walk(ROOT / RAW):
+        if Path(root, ".git").exists():
+            dirs_.clear()
+            continue
+        for d in dirs_:
+            dirs.add(str(Path(root, d).relative_to(ROOT)).replace("\\", "/"))
+        for f in files_:
+            disk.add(str(Path(root, f).relative_to(ROOT)).replace("\\", "/"))
+    return disk, dirs
+
+
+def _scan_ref_paths(disk: set[str], dirs: set[str], tset: set[str]) -> set[str]:
+    """引用扫描 → 被点名的具体文件集合（已跟踪或在盘均可）。"""
+    refs: set[str] = set()
+    for rel in corpus_files():
+        try:
+            lines = (ROOT / rel).read_text(encoding="utf-8", errors="replace").splitlines()
+        except OSError:
+            continue
+        for ln in lines:
+            if "raw-gates" not in ln:
+                continue
+            for m in TOK.finditer(ln):
+                kind, path = bind_paths(m.group(1), tset, disk, dirs)
+                if kind in ("具体文件-已跟踪", "具体文件-在盘未跟踪") and path:
+                    refs.add(path)
+    return refs
+
+
+def disk_keep() -> tuple[set[str], set[str], set[str]]:
+    """从磁盘全量算应保留集（不依赖 git 索引；fresh clone 亦成立）。
+
+    保留 = 结论层（classify）+ 被点名具体文件 + README.md。
+    返回 (disk, tset, keep)。
+    """
+    tset = set(load_tracked())
+    disk, dirs = _scan_disk()
+    refs = _scan_ref_paths(disk, dirs, tset)
+    keep = {f for f in disk if classify(f)[0].startswith("结论")} | (refs & disk) | {README}
+    return disk, tset, keep
+
+
+def _residual(keep: set[str]) -> list[str]:
+    return sorted(p for p in keep if not wildcard_allowed(p))
+
+
+def emit_block(path: str) -> int:
+    """生成 .gitignore 白名单块（通配放行 + 逐条放行）到指定路径（仓外）；只读仓库。"""
+    disk, tset, keep = disk_keep()
+    residual = _residual(keep)
+    bad = [p for p in residual if not (ROOT / p).is_file()]
+    if bad:
+        print(f"❌ 有 {len(bad)} 个逐条路径不是磁盘上的具体文件（不能写 ! 行）：")
+        for b in bad[:10]:
+            print("   ", b)
+        return 1
+    lines = [
+        "# 结论层与点名过程件：通配放行（标准形态，新书自动入库）",
+        *WILDCARD_RULES,
+        "",
+        f"# 逐条放行 {len(residual)} 条（由 scripts/raw_gates_whitelist.py --emit 生成；"
+        f"keep {len(keep)} − 通配 {len(keep) - len(residual)}）",
+        *[f"!{p}" for p in residual],
+        "",
+    ]
+    Path(path).write_text("\n".join(lines) + "\n", encoding="utf-8")
+    print(f"keep {len(keep)} → 通配覆盖 {len(keep) - len(residual)}，逐条 {len(residual)}；写入 {path}")
+    return 0
+
+
+def run_check() -> int:
+    """回归门禁：.gitignore 放行效果 == 磁盘应保留集，且无未跟踪未忽略文件。"""
+    disk, tset, keep = disk_keep()
+    errs: list[str] = []
+
+    p = subprocess.run(["git", "-C", str(ROOT), "check-ignore", "--no-index", "--stdin", "-z"],
+                       input="\0".join(sorted(disk)).encode(), capture_output=True)
+    ignored = {x for x in p.stdout.decode("utf-8", "replace").split("\0") if x}
+    actual = disk - ignored
+    if actual != keep:
+        errs.append(f"放行效果 != 应保留集：多放 {len(actual - keep)} / 少放 {len(keep - actual)}")
+        errs += [f"   unexpected-keep: {x}" for x in sorted(actual - keep)[:5]]
+        errs += [f"   unexpected-ignore: {x}" for x in sorted(keep - actual)[:5]]
+    if tset != keep:
+        errs.append(f"git 索引 != 应保留集：多跟踪 {len(tset - keep)} / 未跟踪 {len(keep - tset)}")
+
+    q = subprocess.run(["git", "-C", str(ROOT), "ls-files", "--others", "--exclude-standard", "-z", RAW],
+                       capture_output=True)
+    others = [x for x in q.stdout.decode("utf-8", "replace").split("\0") if x]
+    if others:
+        errs.append(f"有 {len(others)} 个未跟踪且未忽略的 raw-gates 文件：{others[:5]}")
+
+    gi = (ROOT / ".gitignore").read_text(encoding="utf-8").splitlines()
+    allows = [l[1:] for l in gi if l.startswith("!") and RAW in l]
+    dir_allows = {a for a in allows if a.endswith("/")}
+    file_allows = sorted(a for a in allows if not a.endswith("/"))
+    expect_allows = sorted(set(r[1:] for r in WILDCARD_RULES) | set(_residual(keep)))
+    if file_allows != expect_allows:
+        missing = set(expect_allows) - set(file_allows)
+        extra = set(file_allows) - set(expect_allows)
+        errs.append(f".gitignore 白名单行 != 生成结果：缺 {len(missing)} / 多 {len(extra)}（重跑 --emit）")
+        errs += [f"   missing: {x}" for x in sorted(missing)[:5]]
+        errs += [f"   extra: {x}" for x in sorted(extra)[:5]]
+    if dir_allows - {".memory/raw-gates/*/review/", ".memory/raw-gates/*/review/**/"}:
+        errs.append(f".gitignore 有未知目录级 ! 行：{sorted(dir_allows)[:5]}")
+    bad = [p for p in file_allows if "*" not in p and "?" not in p and not (ROOT / p).is_file()]
+    if bad:
+        errs.append(f"逐条白名单含非文件路径（目录/不存在）：{bad[:5]}")
+
+    if errs:
+        print("❌ raw-gates 白名单回归门禁失败：")
+        for e in errs:
+            print("  ", e)
+        return 1
+    print(f"✅ raw-gates 白名单回归门禁通过：disk {len(disk)} · keep {len(keep)} · "
+          f"通配覆盖 {len(keep) - len(_residual(keep))} + 逐条 {len(_residual(keep))} · "
+          f"tracked {len(tset)} · untracked-not-ignored 0")
+    return 0
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--out", default="/tmp/rg_audit", help="输出目录（仓库外；默认 /tmp/rg_audit）")
     ap.add_argument("--json", action="store_true", help="打印 JSON 摘要")
+    ap.add_argument("--emit", metavar="PATH", help="生成 .gitignore 白名单块到 PATH（仓库外）")
+    ap.add_argument("--check", action="store_true", help="回归门禁：放行效果 == 磁盘应保留集")
     args = ap.parse_args()
+    if args.emit:
+        return emit_block(args.emit)
+    if args.check:
+        return run_check()
     out = Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
 

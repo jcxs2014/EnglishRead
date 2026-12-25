@@ -128,7 +128,7 @@ git status --short "<书目录>" .memory/raw-gates/<slug>/
 ```
 
 - `<slug>` 是**书目录名本身**，不是仓库相对路径——层级不对会让检测失效。
-- **为什么不查就漏**：2026-12-25 A′ 后过程件被 `.gitignore` 忽略、只留本地；**结论层与点名证据仍要显式 `git add`**（先跑 `scripts/raw_gates_whitelist.py --out /tmp/rg_wl` 补白名单）。`git status` 只证明工作树没漏，必须另查 `git ls-files` 的结论/白名单清单，否则 md 与日志全绿而原件未入库。
+- **为什么不查就漏**：2026-12-25 A′ 后过程件被 `.gitignore` 忽略、只留本地；**结论层与点名证据仍要显式 `git add`**（先跑 `scripts/raw_gates_whitelist.py --out /tmp/rg_wl` 补白名单）。`git status` 只证明工作树没漏，必须另查 `git ls-files` 的结论/白名单清单，否则 md 与日志全绿而原件未入库。白名单/跟踪/忽略是否一致可一条命令核：`python3 scripts/raw_gates_whitelist.py --check`（退出码 0 = 通过）。
 - **手工列路径必然漏**：2026-09-23 用户核出 `e01f9ffe` 的 add 清单漏了只改一行的 ch10。**一次改 10+ 文件，提交后必跑上面那条**——`ls` 计数与「提交成功」提示都不算数。
 - **「已提交但被他人改写丢失」是另一类**：并行实例 rebase/force 把已提交章节甩出历史时，工作树干净、`??` 抓不到（2026-09-27 Boyfriend）⇒ 完工前做 **md 件数 == text 件数**对账（`bookform.py --all` 会报）。
 
