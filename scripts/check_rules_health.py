@@ -231,6 +231,19 @@ def main() -> int:
               f"（最紧 {tight_nm} {tight_n}，余 {FILE_BUDGET - tight_n}）")
     print(f"ℹ️  docs/rules 合计 {rules_chars} 字符（观测量，不判红）")
 
+    # —— 8. raw-gates 白名单回归门禁（2026-12-25 立；只读调用，不改 .gitignore）——
+    #   接这里是为了可重复：改过 .gitignore / 审查收尾后跑一次 rules health 即可。
+    #   `--check` 只读（git check-ignore / ls-files / 读 .gitignore），不写任何文件。
+    #   ⚠️ 它要求完整工作树（已跟踪文件都在磁盘）；不在整书/单章门禁里调用。
+    rg_gate = ROOT / "scripts" / "raw_gates_whitelist.py"
+    if rg_gate.is_file():
+        g = subprocess.run([sys.executable, str(rg_gate), "--check"], capture_output=True, text=True)
+        if g.returncode == 0:
+            print("✅ raw-gates 白名单回归门禁通过（--check rc=0）")
+        else:
+            bad.append("raw-gates 白名单回归门禁失败（python3 scripts/raw_gates_whitelist.py --check）：\n"
+                       + "\n".join("    " + x for x in (g.stdout + g.stderr).strip().splitlines()[:8]))
+
     # —— 提示型：硬编码数字 ——
     for f in [AGENTS, *sorted(RULES_DIR.glob("*.md"))]:
         text = strip_code_blocks(f.read_text(encoding="utf-8"))
