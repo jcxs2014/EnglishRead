@@ -1,8 +1,0 @@
-Hello, yes it is I, Jasper Fforde, author of this book || 叙述者自称本书作者 Jasper Fforde，并向电子书读者问好
-As originally written, this book was optimised for the printed word || 本书最初按纸墨印刷版式设计
-a blizzard of different fonts, formatting changes, text sizes || 原版依靠多种字体、字号与版式变化来讲故事
-these options are not available to us here in the limited palette of ebookland || 电子书可用排版有限，作者已尽力转换
-There are sections you are required to read aloud and this is explained on the next page. || 书中有要求读者朗读的段落，下一页会说明
-There are sections which in the printed book are in a typewriter font. || 纸书中有用打字机字体的段落，电子书改以粗体呈现
-I have appended as an author’s note. || 其余需要说明之处写成作者附注
-Jasper Fforde, September 2026 || 作者署名与日期为 2026 年 9 月

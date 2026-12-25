@@ -1,8 +1,0 @@
-Alex hadn’t slept for twenty-seven hours. || Alex 已二十七小时未睡，在七月北极圈极昼中仍继续开车赶路
-In 2005, when Alex was born, there had been 400,000 people living beyond the Arctic Circle in Norway. || 2005年 Alex 出生时北极圈内挪威人口为40万，到2037年几乎翻倍
-‘My security director called me at four in the morning. By then it had already locked every networked server, desktop, laptop, hand-held, tablet and phone.’ || 凌晨四点安全主管来电时，病毒已锁死所有联网服务器、电脑和平板手机
-‘Rule one: no ransom,’ Alex told him, his voice firm. ‘Rule two: speak to support – that’s me. Rule three: tell the world and share what you learn.’ || Alex 定下三条规则：不付赎金、只向他求助、向外界公开并分享所学
-‘Thirty-six hours.’ || Alex 说隔离、重启全部网络模块并清除木马需要三十六小时
-Alex calculated he himself had reached thirty-two hours without sleep. || 休息前 Alex 自算已三十二小时未睡，Genmis 也连连打哈欠
-‘The security network is interlinked with motion sensors, follow-cameras, direction-seeking, face recognition – a panoply of insecurities. || 安保网络与运动传感器、追踪摄像头、方向追踪和人脸识别互联，必须逐台隔离清除
-Just as he had planned it, Alex was becoming a part of the team. || Alex 按计划逐渐融入实验室团队，员工主动和他聊天并给他推荐散步路线
