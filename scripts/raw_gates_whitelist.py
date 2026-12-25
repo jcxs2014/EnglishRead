@@ -12,17 +12,20 @@
   refs_detail.tsv         每条引用的 (file, line, token, kind, 绑定的路径)
   summary.json            语料数、引用计数与输出字节数
 
---emit PATH：从磁盘全量算 keep（结论层 classify + 被点名 + README，不依赖 git 索引，
-  fresh clone 也可重建），生成 .gitignore 白名单块（通配 WILDCARD_RULES + 逐条 = keep − 通配）
-  写到 PATH（仓外）。逐条先验 is_file（目录一律拒——目录 `!` 会让通配放行失效）。
---check：回归门禁（退出码 0/1）。放行效果 == 应保留集；tracked == keep；
-  无未跟踪未忽略；.gitignore 白名单行 == 生成结果。
+--emit PATH：从全量候选（磁盘 ∪ git 索引）算 keep：结论层 classify + 被点名**且已跟踪** +
+  README，生成 .gitignore 白名单块（通配 WILDCARD_RULES + 逐条 = keep − 通配）写到 PATH（仓外）。
+  逐条先验为具体文件（目录/通配形态/不存在一律拒——目录 `!` 会让通配放行失效）。
+  被点名但从未 git add 的本地过程件**不自动纳入**（refs_detail.tsv 里「在盘未跟踪」）。
+--check：回归门禁（退出码 0/1；**范围仅 `.memory/raw-gates`**，全仓残留另查）。
+  放行效果 == 应保留集；tracked == keep；raw-gates 无未跟踪未忽略；
+  .gitignore 白名单行 == 生成结果；候选集 = disk ∪ tset（索引有、工作树未检出也算，
+  不误报「应保留却缺失」）。
 
 判据口径：
 1. 结论层（不依赖扫描）：`classify()` 是判据源（--emit 由它决定白名单）；
    `.gitignore` 的通配放行须与 `WILDCARD_RULES` 一致（--check 校验）。
 2. 过程层：素读/机器判读 JSON、production/、候选清单、逐次门禁与临时脚本等。
-3. 动态白名单 = 过程层 ∩ { 本脚本语料中被引用且已跟踪/在盘的具体文件 }；
+3. 动态白名单 = 过程层 ∩ { 本脚本语料中被引用且**已跟踪**的具体文件 }；
    .memory/raw-gates/README.md 独立硬编码保留，不靠引用扫描。
 4. 被点名但尚未入库的路径记在 refs_detail.tsv（具体文件-在盘未跟踪 / 路径不存在），
    补白名单须显式 git add，不能把目录级引用或同名文件当作点名证据。
@@ -230,7 +233,12 @@ def _scan_disk() -> tuple[set[str], set[str]]:
 
 
 def _scan_ref_paths(disk: set[str], dirs: set[str], tset: set[str]) -> set[str]:
-    """引用扫描 → 被点名的具体文件集合（已跟踪或在盘均可）。"""
+    """引用扫描 → 被点名且**已跟踪**的具体文件。
+
+    ⚠️ 只认「具体文件-已跟踪」——被点名但从未 git add 的本地过程件**不自动纳入**
+    （否则 --emit 会把新书所有本地过程件一次性放开）；这类在 refs_detail.tsv 里记作
+    「具体文件-在盘未跟踪」，需人确认后显式 git add。
+    """
     refs: set[str] = set()
     for rel in corpus_files():
         try:
@@ -242,21 +250,23 @@ def _scan_ref_paths(disk: set[str], dirs: set[str], tset: set[str]) -> set[str]:
                 continue
             for m in TOK.finditer(ln):
                 kind, path = bind_paths(m.group(1), tset, disk, dirs)
-                if kind in ("具体文件-已跟踪", "具体文件-在盘未跟踪") and path:
+                if kind == "具体文件-已跟踪" and path:
                     refs.add(path)
     return refs
 
 
 def disk_keep() -> tuple[set[str], set[str], set[str]]:
-    """从磁盘全量算应保留集（不依赖 git 索引；fresh clone 亦成立）。
+    """算应保留集（--emit 重建 / --check 门禁用）。
 
-    保留 = 结论层（classify）+ 被点名具体文件 + README.md。
+    候选 = 磁盘 ∪ git 索引（文件未检出到工作树时，索引里的合法路径照样算），
+    保留 = 结论层（classify）+ 被点名且已跟踪 + README.md。
     返回 (disk, tset, keep)。
     """
     tset = set(load_tracked())
     disk, dirs = _scan_disk()
     refs = _scan_ref_paths(disk, dirs, tset)
-    keep = {f for f in disk if classify(f)[0].startswith("结论")} | (refs & disk) | {README}
+    cand = disk | tset
+    keep = {f for f in cand if classify(f)[0].startswith("结论")} | (refs & cand) | {README}
     return disk, tset, keep
 
 
@@ -264,13 +274,29 @@ def _residual(keep: set[str]) -> list[str]:
     return sorted(p for p in keep if not wildcard_allowed(p))
 
 
+def _bad_rule_paths(paths: list[str], tset: set[str]) -> list[str]:
+    """|! 规则路径校验：必须是具体文件；目录、通配形态、不存在（且不在索引）一律拒。"""
+    bad: list[str] = []
+    for p in paths:
+        if p.endswith("/") or "*" in p or "?" in p or "[" in p:
+            bad.append(p)
+            continue
+        f = ROOT / p
+        if f.is_file():
+            continue
+        if not f.exists() and p in tset:   # 索引里有、工作树未检出：合法
+            continue
+        bad.append(p)
+    return bad
+
+
 def emit_block(path: str) -> int:
     """生成 .gitignore 白名单块（通配放行 + 逐条放行）到指定路径（仓外）；只读仓库。"""
     disk, tset, keep = disk_keep()
     residual = _residual(keep)
-    bad = [p for p in residual if not (ROOT / p).is_file()]
+    bad = _bad_rule_paths(residual, tset)
     if bad:
-        print(f"❌ 有 {len(bad)} 个逐条路径不是磁盘上的具体文件（不能写 ! 行）：")
+        print(f"❌ 有 {len(bad)} 个逐条路径不是具体文件（目录/通配/不存在，不能写 ! 行）：")
         for b in bad[:10]:
             print("   ", b)
         return 1
@@ -289,14 +315,19 @@ def emit_block(path: str) -> int:
 
 
 def run_check() -> int:
-    """回归门禁：.gitignore 放行效果 == 磁盘应保留集，且无未跟踪未忽略文件。"""
+    """回归门禁（范围：仅 `.memory/raw-gates`）：放行效果 == 应保留集、无未跟踪未忽略。
+
+    候选集 = disk ∪ tset：索引里有、工作树尚未检出的合法路径也参与，
+    不会把它们误报成「应保留却缺失」。
+    """
     disk, tset, keep = disk_keep()
     errs: list[str] = []
+    cand = sorted(disk | tset)
 
     p = subprocess.run(["git", "-C", str(ROOT), "check-ignore", "--no-index", "--stdin", "-z"],
-                       input="\0".join(sorted(disk)).encode(), capture_output=True)
+                       input="\0".join(cand).encode(), capture_output=True)
     ignored = {x for x in p.stdout.decode("utf-8", "replace").split("\0") if x}
-    actual = disk - ignored
+    actual = set(cand) - ignored
     if actual != keep:
         errs.append(f"放行效果 != 应保留集：多放 {len(actual - keep)} / 少放 {len(keep - actual)}")
         errs += [f"   unexpected-keep: {x}" for x in sorted(actual - keep)[:5]]
@@ -308,7 +339,7 @@ def run_check() -> int:
                        capture_output=True)
     others = [x for x in q.stdout.decode("utf-8", "replace").split("\0") if x]
     if others:
-        errs.append(f"有 {len(others)} 个未跟踪且未忽略的 raw-gates 文件：{others[:5]}")
+        errs.append(f"raw-gates 范围有 {len(others)} 个未跟踪且未忽略的文件：{others[:5]}")
 
     gi = (ROOT / ".gitignore").read_text(encoding="utf-8").splitlines()
     allows = [l[1:] for l in gi if l.startswith("!") and RAW in l]
@@ -323,16 +354,18 @@ def run_check() -> int:
         errs += [f"   extra: {x}" for x in sorted(extra)[:5]]
     if dir_allows - {".memory/raw-gates/*/review/", ".memory/raw-gates/*/review/**/"}:
         errs.append(f".gitignore 有未知目录级 ! 行：{sorted(dir_allows)[:5]}")
-    bad = [p for p in file_allows if "*" not in p and "?" not in p and not (ROOT / p).is_file()]
+    # 每条逐条规则必须是具体文件（目录/通配形态/不存在 拒收）；通配规则只允许 WILDCARD_RULES 那几条
+    wild_expected = {r[1:] for r in WILDCARD_RULES}
+    bad = [p for p in file_allows if p not in wild_expected and p in _bad_rule_paths([p], tset)]
     if bad:
-        errs.append(f"逐条白名单含非文件路径（目录/不存在）：{bad[:5]}")
+        errs.append(f"白名单规则含非具体文件（目录/通配/不存在）：{bad[:5]}")
 
     if errs:
         print("❌ raw-gates 白名单回归门禁失败：")
         for e in errs:
             print("  ", e)
         return 1
-    print(f"✅ raw-gates 白名单回归门禁通过：disk {len(disk)} · keep {len(keep)} · "
+    print(f"✅ raw-gates 白名单回归门禁通过（范围 .memory/raw-gates）：disk {len(disk)} · keep {len(keep)} · "
           f"通配覆盖 {len(keep) - len(_residual(keep))} + 逐条 {len(_residual(keep))} · "
           f"tracked {len(tset)} · untracked-not-ignored 0")
     return 0
