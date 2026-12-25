@@ -90,11 +90,16 @@ def classify(path: str) -> tuple[str, str]:
     nm = parts[-1]
     in_review = "review" in parts[:-1]
     in_prod = "production" in parts[:-1]
+    in_batches = "batches" in parts[:-1]
     if in_review and nm in ("1-suread.json", "2-machine.json"):
         return ("过程-素读/机器判读", nm)
     if in_review and nm in ("3-diff.md", "4-verdict.md"):
         return ("结论-md", nm)
-    if in_review and re.match(r"^(t[123])-(verdict|review|summar|report)", nm, re.I):
+    if in_review and re.match(r"^t\d+-(verdict|review|summar|report)", nm, re.I):
+        return ("结论-md", nm)
+    # 根级 R3 台账（<slug>/t3-verdict.md，如 taking-sides）与 review 下同属结论层；
+    # production/ batches/ 里的同名文件仍是过程件（非结论位置）。
+    if re.match(r"^t\d+-verdict\.md$", nm, re.I) and not (in_prod or in_batches):
         return ("结论-md", nm)
     if in_review and nm.endswith(".md") and re.search(r"review|diff|verdict", nm, re.I):
         return ("结论-md", nm)
