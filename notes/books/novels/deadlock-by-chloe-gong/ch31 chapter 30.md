@@ -49,7 +49,7 @@ modified: "2026-12-26"
 |---|---|---|
 | deliberation | 审议、商议 | “After much deliberation between myself and the president following the untimely passing of Chip Graham, I would like to announce the appointment of Mr. James Moore as the Federated States of Atahua’s new secretary of defense.” |
 | apparatus | 机构体系 | “Given NileCorp’s existing role in our national security apparatus, James is the best of the best,” Brooks declares, gesturing back to Moore. |
-| conduit | 渠道、通道 | Kieren says, “What is this? An art show? A conduit for a secret meeting? We thought it was going to be a rave.” |
+| collateral | 抵押物；被牺牲的筹码 | He does not protest that she was willing to throw him out as collateral if the ambush had unfolded differently. |
 
 ### ⭐⭐ 进阶
 | 词/短语 | 释义 | 例句 |
