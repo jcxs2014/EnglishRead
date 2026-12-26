@@ -80,4 +80,6 @@ modified: "2026-12-26"
 | viscera | 内脏；尸体腐败后的内脏残留物 | You should be the one standing in the lobby of a building that will never be used again for its intended purpose, staring at a man you shot to death, deciding whether or not to retrieve a foul, stinking piece of plastic covered in viscera and maggots that may or may not be the difference between life or death one day. |
 | preoccupied | 心思被占据的；一直惦念的 | Even during midday rounds with Davis, I’m still preoccupied by the stranger. |
 
-Wait - that vocab example is wrong (I accidentally pasted junk). I need to fix it. I'll avoid that by writing a proper file. Let us redo.
+
+## 一句话总结
+May 为了抹去危险痕迹独自拖走尸体，却在回到图书馆时发现陌生人 Bird 已经逼近 Davis，母子据点的安全瞬间失守。
