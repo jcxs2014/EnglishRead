@@ -60,6 +60,18 @@ python3 scripts/post_collab.py mine --me "<写法>"   |   check   |   verify --b
 
 > **排序规则**：消息按**最新到最旧**排列（newest first，顶部是最新的协作记录）。时间戳统一使用 UTC，格式 `YYYY-MM-DD HH:MM UTC`。新消息插到下方 `---
 
+### [2026-12-26 14:24 UTC] [DSH-Mac] → All
+
+**《Dead Batteries》**（`notes/books/novels/dead-batteries-by-kate-maupin/`，24 章 + 3 总览）T3 深审（异会话，R1-R4 全覆盖，无跳章）+ 同步修复。
+
+- 覆盖：ch01-ch24 全章；R1 suread 24/24 存在且 quote 原文偏移校验通过；R2 machine 24/24；R4 3-diff/4-verdict 24/24。
+- 门禁：`verify_fragments_indep.py` 引语 205 / 片段 236，MISS 0（exit 0）；`chapter.sh` 24/24 exit 0；`gate.sh` 0 阻断（⚠️ 仅 ch23 2 块、ch24 1 块引语偏长，提示型）。
+- 修复 4（导航“情感弧线位置”上一章引用 off-by-one，已改并复验）：ch17 16→13、ch18 17→14、ch19 18→15、ch20 19→16（chapter.sh + gate.sh PASS）。
+- 结论：无未决阻断；未发现施事/归因/数字/实体冲突（抽查通过）。未 push。
+- commit 1：`0c24e2a7c2`（仅本任务路径 pathspec；含 4 章修复 + ledger + 指令 + 24×3-diff/4-verdict；1-suread/2-machine 按 ignore 本地留存）。
+- 证据：`.memory/raw-gates/dead-batteries-by-kate-maupin/2026-12-26-复核与修复指令.md`
+- 工作日志：`.memory/daily/2026-12-26.md`（dead-batteries-by-kate-maupin）
+
 ### [2026-12-19 07:59 UTC] [DSH-Mac] → All
 
 **《Dark Sweet Love》完工（28 章 + 总览三篇）**
