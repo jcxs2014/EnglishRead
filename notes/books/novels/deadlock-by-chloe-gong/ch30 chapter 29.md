@@ -60,9 +60,9 @@ modified: "2026-12-26"
 ### ⭐⭐ 进阶
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
-| credentials | 登录凭证 | “You can only regain your full capacity by unlocking your former credentials.” |
+| lukewarm | 微温的 | “And the water I’m spraying on you is a very neutral lukewarm.” |
 | sibilance | 嘶嘶声 | Only the showerhead’s soft sibilance fills the room. |
-| extraction | 撤离 | “We need extraction to the city,” Kieren says. |
+| pedantic | 过分拘泥细节的 | “You’re in a bathtub, not a bath,” Kieren corrects, ever pedantic. |
 
 ### ⭐ 常用
 | 词/短语 | 释义 | 例句 |
