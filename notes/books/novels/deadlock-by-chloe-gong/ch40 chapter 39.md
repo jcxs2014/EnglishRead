@@ -61,8 +61,8 @@ modified: "2026-12-26"
 ### ⭐ 常用
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
-| rooftop | 屋顶 | Kieren has left his laptop balanced atop the flat barrier of the rooftop, waiting for Blare to pick up a call. |
-| laptop | 笔记本电脑 | Kieren has left his laptop balanced atop the flat barrier of the rooftop, waiting for Blare to pick up a call. |
+| rooftop | 屋顶 | He’s left his laptop balanced atop the flat barrier of the rooftop, waiting for Blare to pick up a call. |
+| laptop | 笔记本电脑 | He’s left his laptop balanced atop the flat barrier of the rooftop, waiting for Blare to pick up a call. |
 | base | 基地 | “She’s going to NileCorp’s Pith City base.” |
 
 ## 一句话总结
