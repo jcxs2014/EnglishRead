@@ -39,7 +39,7 @@ modified: "2026-12-26"
 
 > **原句 5:** "“R&D is exploring new mechanics in our world models,” Chung says. “It’s rather difficult to film and record a real mission for study, so we pull from mixed reality instead. I hope you don’t mind.”"
 **中文理解**：Chung 解释 R&D 在探索世界模型的新机制，因为真实任务难以拍摄记录，所以改从混合现实训练中提取数据，并客气地问她是否介意。
-**关键词**：world models / mission / mixed reality / data
+**关键词**：world models / mission / mixed reality / study
 **为什么这样写**：技术解释听起来合理，实则把士兵训练变成数据采集；末尾那句礼貌问候轻飘飘地掩盖了未经同意的利用。
 **读者视角提示**：他们研究的不只是任务表现，也可能包括 Eirale 这个“样本”。
 

@@ -67,7 +67,7 @@ modified: "2026-12-26"
 ### ⭐ 常用
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
-| goggles | 护目镜 | “Your goggles, Eirale”—her first contribution to the conversation—and I turn around to find Phillips standing silently by my elbow. |
+| goggles | 护目镜 | I press the side of my helmet, ensuring the screen is aligned with my goggles. |
 | comms | 通讯系统 | Our suits have inbuilt comms to forgo the full earpiece-and-mic rig during practice runs, so Wright’s voice filters faintly through my helmet, steering me into a starting position. |
 | corridor | 走廊 | I slink into the corridor, proceeding deeper into R&D. |
 
