@@ -62,7 +62,7 @@ modified: "2026-12-26"
 |---|---|---|
 | throng | 拥挤的人群；涌入 | No one is listening. We throng forward as one mass entity. |
 | checkpoint | 检查点 | “Please walk in two orderly rows to go through the checkpoint.” |
-| placards | 标语牌 | They start to unfurl placards. |
+| drone | 无人机 | Corporate surveillance drones are banned on this block. |
 
 ### ⭐ 常用
 | 词/短语 | 释义 | 例句 |
