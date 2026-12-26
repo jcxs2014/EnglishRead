@@ -55,17 +55,17 @@ modified: "2026-12-26"
 **为什么这样写**：Holly 给出事实的同时也在定性。她把惊恐称为“fuss”，等于否认 Davis 和 May 的真实体验。
 **读者视角提示**：她不是来安抚的，她是来维持秩序和归责的。
 
-> **原句 8:** "“Is this how it always is? Is he incapable of making good decisions?”"
-**中文理解**：Holly 问：一直都是这样吗？他是不是没有能力做出好的决定？
-**关键词**：always / incapable / good decisions
-**为什么这样写**：这两个问题把一次事故拔高成对 Davis 整个人的判决。它们听起来像提问，实际上是羞辱。
-**读者视角提示**：May 后面失控，不只是因为累，是因为孩子被当成缺陷样本。
-
-> **原句 9:** "A dirty, square hand extends and gently takes Davis’s palm and places something in its center. I see the familiar purple wrapper of my favorite chocolate bar before Bird closes Davis’s reluctant fingers around the rectangle."
+> **原句 8:** "A dirty, square hand extends and gently takes Davis’s palm and places something in its center. I see the familiar purple wrapper of my favorite chocolate bar before Bird closes Davis’s reluctant fingers around the rectangle."
 **中文理解**：Bird 伸出脏而方正的手，轻轻把东西放进 Davis 掌心；May 认出那是她最喜欢的紫色包装巧克力棒。
 **关键词**：dirty, square hand / gently / purple wrapper
 **为什么这样写**：同一双手刚刚还在混乱中拉扯，现在却精准地递上安抚物。Bird 的帮助不体面，但有效。
 **读者视角提示**：他理解 Davis 需要的不是道理，而是一个能抓住的感官锚点。
+
+> **原句 9:** "“Is this how it always is? Is he incapable of making good decisions?”"
+**中文理解**：Holly 问：一直都是这样吗？他是不是没有能力做出好的决定？
+**关键词**：always / incapable / good decisions
+**为什么这样写**：这两个问题把一次事故拔高成对 Davis 整个人的判决。它们听起来像提问，实际上是羞辱。
+**读者视角提示**：May 后面失控，不只是因为累，是因为孩子被当成缺陷样本。
 
 > **原句 10:** "“That’s what I was trying to tell you outside. I lied and told Holly that one of the rooms upstairs is just an office. So she and Aaysha are going to sleep downstairs, and Vihaan’s on the western side of the house. If you want, you can take the one at the top of the stairs.”"
 **中文理解**：Bird 说他之前就是想告诉 May 这件事：他骗 Holly 楼上有间房只是办公室，于是 Holly 和 Aaysha 睡楼下，Vihaan 在西侧，May 可以拿楼梯顶上的房间。

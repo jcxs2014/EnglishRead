@@ -37,17 +37,17 @@ modified: "2026-12-26"
 **为什么这样写**：在末世废墟里模拟“收银结账”的日常小游戏，是 May 给 Davis 保持正常感的方式。箱子的重量也预告它的重要性——里面是她梦寐以求的电池。
 **读者视角提示**：这一刻的温暖越具体，后面丢失背包就越痛。
 
-> **原句 5:** "I hate the media trope of giving autistic children superpowers. I’m not saying an autistic person can’t be remarkable. The fact that so many people are dead and Davis isn’t probably says more about how rare and special he is than any stupid super-ability."
-**中文理解**：May 讨厌媒体把自闭症孩子写成有超能力的套路；她不是说自闭症者不能出色，只是 Davis 能在这么多人死去后活下来，本身就比任何蠢超能力更说明他的珍贵。
-**关键词**：media trope / superpowers / rare and special
-**为什么这样写**：May 主动拆掉浪漫化叙事，拒绝把儿子神化成“天才”。她要的是真实的 Davis：脆弱、具体、但确实活着。
-**读者视角提示**：这段也为后面的混乱做铺垫——Davis 没有危险预知能力，他只是个受惊的孩子。
-
-> **原句 6:** "If forced, I would say Davis’s scream comes first, before the sound of the gunshot—but that’s impossible, isn’t it?"
+> **原句 5:** "If forced, I would say Davis’s scream comes first, before the sound of the gunshot—but that’s impossible, isn’t it?"
 **中文理解**：如果硬要排序，May 会说先听见 Davis 的尖叫，再听见枪声——但这不可能，对吧？
 **关键词**：scream / gunshot / impossible
 **为什么这样写**：感官顺序被打乱，写出了创伤时刻大脑的失真。她明知道不合理，却还是这样记住，说明母亲对孩子尖叫的敏感压过了对枪声的判断。
 **读者视角提示**：这句让枪战场面从动作戏变成恐慌体验，重点不是谁开枪，而是 May 如何听见 Davis。
+
+> **原句 6:** "I hate the media trope of giving autistic children superpowers. I’m not saying an autistic person can’t be remarkable. The fact that so many people are dead and Davis isn’t probably says more about how rare and special he is than any stupid super-ability."
+**中文理解**：May 讨厌媒体把自闭症孩子写成有超能力的套路；她不是说自闭症者不能出色，只是 Davis 能在这么多人死去后活下来，本身就比任何蠢超能力更说明他的珍贵。
+**关键词**：media trope / superpowers / rare and special
+**为什么这样写**：May 主动拆掉浪漫化叙事，拒绝把儿子神化成“天才”。她要的是真实的 Davis：脆弱、具体、但确实活着。
+**读者视角提示**：这段也为后面的混乱做铺垫——Davis 没有危险预知能力，他只是个受惊的孩子。
 
 > **原句 7:** "He runs. Oh God, he runs."
 **中文理解**：他跑了。天啊，他跑了。

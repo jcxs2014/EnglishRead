@@ -49,17 +49,17 @@ modified: "2026-12-26"
 **为什么这样写**：精确数字让社区突然变得真实，也让 May 的孤岛世界被迫扩大。对一个只习惯守着儿子活下去的人来说，201 人既是希望也是压力。
 **读者视角提示**：这个数字后面会和“没有孩子了”形成刺眼对照。
 
-> **原句 7:** "“Isn’t it wonderful to find something special in all this mess? I might not be his dad, but I’m glad I can look out for the little guy. And she’s a dynamite lady.”"
-**中文理解**：Holly 误会 Bird 是 Davis 的父亲时，Bird 顺势说在这一团乱里遇见特别的人很美好，他虽不是孩子的爸爸，却很乐意照看他们，还夸 May 是个了不起的女人。
-**关键词**：not his dad / look out for / dynamite lady
-**为什么这样写**：Bird 的话像即兴表演，既解围又把三人关系包装成可信家庭。它让人看出他的机敏，也让 May 感到被擅自定义。
-**读者视角提示**：这句“假身份”可能帮他们赢得信任，也可能在后面变成必须维护的谎。
-
-> **原句 8:** "“It seems like an odd mismatch. To build walls and then go seeking out people,” I say."
+> **原句 7:** "“It seems like an odd mismatch. To build walls and then go seeking out people,” I say."
 **中文理解**：May 说这事听起来很矛盾：既然建了墙，为什么还要出去找人。
 **关键词**：odd mismatch / walls / seeking out people
 **为什么这样写**：May 的直觉把社区叙事里的裂缝点出来。墙意味着防御和排斥，招募又意味着需要人，这中间的真实目的还不清楚。
 **读者视角提示**：这个问题没有被正面回答，暗示 Beacon Village 的故事不完整。
+
+> **原句 8:** "“Isn’t it wonderful to find something special in all this mess? I might not be his dad, but I’m glad I can look out for the little guy. And she’s a dynamite lady.”"
+**中文理解**：Holly 误会 Bird 是 Davis 的父亲时，Bird 顺势说在这一团乱里遇见特别的人很美好，他虽不是孩子的爸爸，却很乐意照看他们，还夸 May 是个了不起的女人。
+**关键词**：not his dad / look out for / dynamite lady
+**为什么这样写**：Bird 的话像即兴表演，既解围又把三人关系包装成可信家庭。它让人看出他的机敏，也让 May 感到被擅自定义。
+**读者视角提示**：这句“假身份”可能帮他们赢得信任，也可能在后面变成必须维护的谎。
 
 > **原句 9:** "Aaysha bites her lip. “No. Not…not anymore.”"
 **中文理解**：May 问村里有没有孩子时，Aaysha 咬着嘴唇说，没有了……已经没有了。
@@ -72,6 +72,7 @@ modified: "2026-12-26"
 **关键词**：join us / dinner
 **为什么这样写**：一句普通的社交邀请落在末世里显得异常隆重。它把章节停在“门打开了”的位置，却不告诉读者门后是什么。
 **读者视角提示**：晚餐邀请是机会，也是测试：May 要决定是否把自己和 Davis 交给陌生社区的规则。
+
 ## 本章词汇
 ### ⭐⭐⭐ 高级
 | 词/短语 | 释义 | 例句 |

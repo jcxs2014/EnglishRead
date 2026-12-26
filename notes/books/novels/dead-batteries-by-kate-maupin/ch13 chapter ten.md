@@ -13,17 +13,17 @@ modified: "2026-12-26"
 - **叙事手法**：用行路闲谈铺设“正常社会”的幻觉，再用兔子被狗咬死的瞬间把幻觉撕开。
 
 ## 精读
-> **原句 1:** "“Absolutely. Sixty miles, almost on the dot,” he declares proudly, yearning toward me with such a clear expectation of reciprocation, my stomach churns."
-**中文理解**：Vihaan 自豪地说离 Beacon 几乎正好六十英里，期待 May 也佩服他，这反而让她胃里翻涌。
-**关键词**：sixty miles / proudly / expectation of reciprocation
-**为什么这样写**：距离被精确到“almost on the dot”，显示 Vihaan 对秩序和有用性的渴望。May 的反胃说明她读到的不是信息，而是被迫表演感激的压力。
-**读者视角提示**：Beacon 的吸引力和它的社交代价绑在一起出现。
-
-> **原句 2:** "They are not chips, after all, but “Fire Blaster Pork Belly Wellies—Now with Lime!” On the front, a mustached pig in overalls leaps from a brick house, his exposed twirly tail caught aflame."
+> **原句 1:** "They are not chips, after all, but “Fire Blaster Pork Belly Wellies—Now with Lime!” On the front, a mustached pig in overalls leaps from a brick house, his exposed twirly tail caught aflame."
 **中文理解**：那不是薯片，而是一包“火焰冲击猪肚味 Wellies——现在加青柠！”包装上还有一只穿背带裤、留胡子的猪从砖房里跳出来，卷尾巴着火。
 **关键词**：Fire Blaster Pork Belly Wellies / twirly tail caught aflame
 **为什么这样写**：荒诞滑稽的末世零食包装，和雨中疲惫形成反差。它让 Bird 显得会哄孩子，也让这个世界的残余消费品显得怪诞。
 **读者视角提示**：May 看到的是“陌生人随手喂我儿子”，Bird 看到的是让 Davis 开心的捷径。
+
+> **原句 2:** "“Absolutely. Sixty miles, almost on the dot,” he declares proudly, yearning toward me with such a clear expectation of reciprocation, my stomach churns."
+**中文理解**：Vihaan 自豪地说离 Beacon 几乎正好六十英里，期待 May 也佩服他，这反而让她胃里翻涌。
+**关键词**：sixty miles / proudly / expectation of reciprocation
+**为什么这样写**：距离被精确到“almost on the dot”，显示 Vihaan 对秩序和有用性的渴望。May 的反胃说明她读到的不是信息，而是被迫表演感激的压力。
+**读者视角提示**：Beacon 的吸引力和它的社交代价绑在一起出现。
 
 > **原句 3:** "Like Resources, Community Support, Agriculture…some people’s skills link them to work within the community, but others may have been, say, temporary office workers, or furniture salesmen."
 **中文理解**：Vihaan 解释 Beacon 分成资源、社区支持、农业等部门，有些人的技能能直接对口，另一些人原来可能只是临时文员或家具销售员。
@@ -43,11 +43,11 @@ modified: "2026-12-26"
 **为什么这样写**：May 没把狗写成纯怪物，而看见它曾是宠物的残影。这让暴力更复杂：末世伤害的不只是人。
 **读者视角提示**：这只狗也是“遗留物”，和 May 自认的“remains”形成镜像。
 
-> **原句 6:** "“I mean rewarding him for misbehavior.”"
-**中文理解**：Holly 说她的意思是，May 这样是在奖励 Davis 的不当行为。
-**关键词**：rewarding / misbehavior
-**为什么这样写**：一句评语把 Davis 的崩溃简化成可训练的错误行为。Holly 的笃定比咒骂更刺人，因为它披着“为你好”的社会常识外衣。
-**读者视角提示**：这正是 May 熟悉的“ShopRite cereal aisle”式审判，只是换到了末世路边。
+> **原句 6:** "That you’ve lived so long with this identity, you don’t know how not to be needed.”"
+**中文理解**：Bird 说 May 活在这种身份里太久，已经不知道怎样不被需要。
+**关键词**：identity / needed
+**为什么这样写**：Bird 的话击中 May 最危险的自我怀疑：她的母职既是爱，也是困住她的结构。即便他说得残酷，其中也有一部分真实。
+**读者视角提示**：这句话之所以伤人，是因为它把长期牺牲扭曲成了自恋。
 
 > **原句 7:** "There’s no point in them knowing that, for Davis, toileting regressions come through like bad weather. Predictably unpredictable, and always caused by more conditions than I can fully understand."
 **中文理解**：May 觉得没必要解释：对 Davis 来说，如厕退行像坏天气一样来临，可预料地不可预料，原因复杂到她自己都不能完全掌握。
@@ -55,11 +55,11 @@ modified: "2026-12-26"
 **为什么这样写**：这个比喻把照护经验从道德评判拉回现实：不是坏孩子，也不是坏妈妈，而是身体与神经系统在压力下的反应。
 **读者视角提示**：May 的沉默不是认同 Holly，而是知道解释也不会被真正听见。
 
-> **原句 8:** "That you’ve lived so long with this identity, you don’t know how not to be needed.”"
-**中文理解**：Bird 说 May 活在这种身份里太久，已经不知道怎样不被需要。
-**关键词**：identity / needed
-**为什么这样写**：Bird 的话击中 May 最危险的自我怀疑：她的母职既是爱，也是困住她的结构。即便他说得残酷，其中也有一部分真实。
-**读者视角提示**：这句话之所以伤人，是因为它把长期牺牲扭曲成了自恋。
+> **原句 8:** "“I mean rewarding him for misbehavior.”"
+**中文理解**：Holly 说她的意思是，May 这样是在奖励 Davis 的不当行为。
+**关键词**：rewarding / misbehavior
+**为什么这样写**：一句评语把 Davis 的崩溃简化成可训练的错误行为。Holly 的笃定比咒骂更刺人，因为它披着“为你好”的社会常识外衣。
+**读者视角提示**：这正是 May 熟悉的“ShopRite cereal aisle”式审判，只是换到了末世路边。
 
 > **原句 9:** "This is a different kind of silence. This one is a hundred needles, each one a reminder that not long ago, I let my guard down and imagined how welcomed I would be by this community."
 **中文理解**：这是另一种沉默，像一百根针，提醒 May 她刚刚才放下防备，幻想过自己会被这个社区接纳。

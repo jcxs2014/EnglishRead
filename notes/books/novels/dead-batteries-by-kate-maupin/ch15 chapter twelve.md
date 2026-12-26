@@ -49,23 +49,23 @@ modified: "2026-12-26"
 **为什么这样写**：他把植入物说成“遗物”，像身体里的墓碑。轻描淡写的句子暗示旧伤仍在管理他的生活。
 **读者视角提示**：Bird 的“没事”并不可信，他只是习惯把伤口简化。
 
-> **原句 7:** "“This ends, now. You’re done with this.”"
+> **原句 7:** "He is autumn, ravenous in the dying of the light."
+**中文理解**：他像秋天，在渐暗的光里带着饥饿感。
+**关键词**：autumn / ravenous / dying of the light
+**为什么这样写**：短促比喻把 Bird 的欲望写成季节性的、将尽未尽的东西。它性感，但也带衰败气息。
+**读者视角提示**：May 被吸引的不是稳定安全，而是一种危险的活着感。
+
+> **原句 8:** "“This ends, now. You’re done with this.”"
 **中文理解**：Bird 说：这到此为止，你别再这样了。
 **关键词**：ends / done
 **为什么这样写**：这句话语义暧昧：像在说 May 的自我折磨，也像在掌控当下的性场面。命令式语言把温柔和控制搅在一起。
 **读者视角提示**：May 被这股强硬吸引，也被它推着越过自己的迟疑。
 
-> **原句 8:** "I can’t feel her. I don’t know where your girl went, Pat. Maybe you took the important parts with you when you left."
+> **原句 9:** "I can’t feel her. I don’t know where your girl went, Pat. Maybe you took the important parts with you when you left."
 **中文理解**：May 说她感觉不到那个自己了，不知道 Pat 爱过的那个女孩去了哪里，也许 Pat 离开时把重要部分也带走了。
 **关键词**：can’t feel her / your girl / took the important parts
 **为什么这样写**：高潮时刻插入对 Pat 的呼唤，把性爱变成哀悼现场。May 在被触碰时发现自己与旧身份断裂。
 **读者视角提示**：这场亲密没有修复她，反而照出她失去的版本。
-
-> **原句 9:** "He is autumn, ravenous in the dying of the light."
-**中文理解**：他像秋天，在渐暗的光里带着饥饿感。
-**关键词**：autumn / ravenous / dying of the light
-**为什么这样写**：短促比喻把 Bird 的欲望写成季节性的、将尽未尽的东西。它性感，但也带衰败气息。
-**读者视角提示**：May 被吸引的不是稳定安全，而是一种危险的活着感。
 
 > **原句 10:** "“Bend,” he whispers as he moves down my body. As the silver medal traces lines across my stomach. “Or you’re going to break in half.”"
 **中文理解**：Bird 低声让 May 弯起来，否则她会被折成两半；与此同时那枚银质奖章在她腹部划过。

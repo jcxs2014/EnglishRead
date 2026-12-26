@@ -49,17 +49,17 @@ modified: "2026-12-26"
 **为什么这样写**：这句短促直接，把 May 的不安从猜测变成要求。她已经不满足于暧昧和保护。
 **读者视角提示**：真相在这里不是信息，而是安全感。
 
-> **原句 7:** "“Consider the possibility that you’re just now noticing something that’s always been there,” he says."
-**中文理解**：Bird 说，也许你只是现在才注意到一直都在的东西。
-**关键词**：noticing / always been there
-**为什么这样写**：这句话既像安抚，也像威胁。它暗示危险不是突然出现，而是 May 过去没看见。
-**读者视角提示**：Bird 把问题推回 May 的感知，让自己继续保持模糊。
-
-> **原句 8:** "“Marion hasn’t talked to me in seven years. I don’t know what I did to deserve it. I gave those children everything. The sacrifices I made to make sure they were healthy and taken care of, and brought up right. I don’t know. She wouldn’t tell me. Just left. Only reason I knew she was still alive was because she kept in touch with sweet little Peter. For all I know, she’s still alive now, out there somewhere.”"
+> **原句 7:** "“Marion hasn’t talked to me in seven years. I don’t know what I did to deserve it. I gave those children everything. The sacrifices I made to make sure they were healthy and taken care of, and brought up right. I don’t know. She wouldn’t tell me. Just left. Only reason I knew she was still alive was because she kept in touch with sweet little Peter. For all I know, she’s still alive now, out there somewhere.”"
 **中文理解**：Holly 说 Marion 七年没和她说话，她不知道自己做错了什么，她付出一切把孩子养大，对方却离开了；她只知道 Marion 还活着，因为她和 Peter 有联系。
 **关键词**：seven years / sacrifices / left
 **为什么这样写**：Holly 突然露出私人伤口，让她不再只是控制型长辈。但她的自我辩护也很密：她只说自己付出，不说女儿为何离开。
 **读者视角提示**：这段独白制造同情，同时留下空白。
+
+> **原句 8:** "“Consider the possibility that you’re just now noticing something that’s always been there,” he says."
+**中文理解**：Bird 说，也许你只是现在才注意到一直都在的东西。
+**关键词**：noticing / always been there
+**为什么这样写**：这句话既像安抚，也像威胁。它暗示危险不是突然出现，而是 May 过去没看见。
+**读者视角提示**：Bird 把问题推回 May 的感知，让自己继续保持模糊。
 
 > **原句 9:** "I wish I could tell you that I remember what happens next. But I don’t."
 **中文理解**：我希望我能告诉你接下来发生了什么，但我不记得了。
