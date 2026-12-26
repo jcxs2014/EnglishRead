@@ -61,7 +61,7 @@ modified: "2026-12-26"
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
 | recalibrate | 重新校准 | “But we need you to recalibrate. We want to see you understand the role you serve in the company.” |
-| facade | 外观、门面 | The Melnova base adopts an all-glass front and a display of curved wood trimming, as if the facade would distract from its unmistakable nature. |
+| gait | 步态 | With my full attention pinned on her every move, it is startlingly obvious when her gait quickens as we pass R&D. |
 | predictable | 可预测的 | “Lia,” Chung says. “Unfortunately, you’re rather predictable.” |
 
 ### ⭐ 常用
