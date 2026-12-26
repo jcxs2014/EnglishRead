@@ -64,7 +64,8 @@ python3 scripts/check_rules_health.py            # 规则库自检（改文档�
   1. `prune_raw_gates.py --apply`：按「每本书只留最新一次」删 18 个过期件（策略已出清）。
   2. **删 7,948 个可再生中间件**（`2-machine.json/.txt/.err`、`3-diff.md`、`t1-candidates.txt`、`ev.txt`、`.DS_Store`），**47 MB**；保留 **`4-verdict.md`（人写的判定）** 与 **`1-suread.json`（R1 素读事实）**。
 - 清单：`docs/实测档案/AN_2026-11-27_raw-gates精简清单.md`（逐书删/留统计 + 取证命令）。
-- 取证：删掉的东西仍在 git 历史，`git show <删除前提交>:<路径>` 可取回。
+- 取证（A′ 前删掉的件）：仍在 git 历史，`git show <删除前提交>:<路径>` 可取回。
+- ⚠️ **2026-12-25 A′ 起**：过程件只留本地、不入 git（新过程件删了不能从 git 取回）；入库只含结论层与点名证据（口径见 `docs/rules/审查表.md`「落盘纪律」，门禁 `python3 scripts/raw_gates_whitelist.py --check`）。
 - **不要再按「书名目录」批量删**：文档与台账引用的是保留件（39 本书 / 95 处），删保留件会当场断链。
 
 ## 7. 换会话后第一件事

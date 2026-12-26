@@ -121,10 +121,11 @@ python3 scripts/verify_corpus.py "<书目录>" --expect N --expect-source "…" 
 
 ## 5. 提交完整性（漏提交检测）
 
-**commit 成功 ≠ 文件进了仓库**。每批 commit 后立刻对账，**两处都要零输出**：
+**commit 成功 ≠ 文件进了仓库**。每批 commit 后立刻对账，**`git status` 两处零输出 + `--check` rc=0**：
 
 ```bash
 git status --short "<书目录>" .memory/raw-gates/<slug>/
+python3 scripts/raw_gates_whitelist.py --check   # 范围仅 .memory/raw-gates；要求完整工作树
 ```
 
 - `<slug>` 是**书目录名本身**，不是仓库相对路径——层级不对会让检测失效。
