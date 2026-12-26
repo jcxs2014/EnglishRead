@@ -15,7 +15,7 @@ modified: "2026-12-26"
 ## 精读
 > **原句 1:** "I’m in a random driveway, crouching over a plastic bin sourced from the garage that we searched not long after arriving at this, our new abandoned-house-turned-campsite-for-the-night."
 **中文理解**：May 蹲在陌生人家的车道上，对着从车库里找来的塑料箱洗东西——这里是他们刚搜过、临时当营地的废弃屋。
-**关键词**：random driveway / plastic bin / campsite-for-the-night
+**关键词**：random driveway / plastic bin / garage
 **为什么这样写**：长串地点说明把“家”降级成一连串临时功能：车库、箱子、今晚营地。May 的母职连在逃亡里也没有暂停。
 **读者视角提示**：这一章的危险先从肮脏和疲惫开始，不是从枪开始。
 

@@ -2,11 +2,14 @@
 
 > 上一章：[ch22 chapter nineteen](ch22%20chapter%20nineteen.md) | 下一章：[ch24 chapter twenty one](ch24%20chapter%20twenty%20one.md)
 
-## 内容概览
+## 本章导航
+- **一句话概括**：第一场雪后，May 与 Davis 在小屋里重建日常；她在山坡上痛哭并直面对 Pat 的执念，最终向过去的自己与幽灵告别。
+- **情感弧线位置**：暴力与告别之后的余震章节，从幸存落到哀悼与自我清算。
+- **Tropes 兑现/反转**：末世安稳日常没有抹平创伤；“告别前任”不是为了复合，而是为了放下。
+- **人物弧线**：May 学会在信任中放手，也第一次把对 Pat 的愤怒与感谢说出口；Davis 用无声的靠近回应她。
+- **叙事手法**：以雪后日常细节承接高潮后的空白，再用山坡崩溃与镜前独白完成内心收束。
 
-May 和 Davis 在小房子里重新过上简单的日常生活。第一场雪后，Davis 在山坡上奔跑，May 在相信他会回来的同时崩溃痛哭。夜里，她终于直面对 Pat 的执念与失去，并在镜中向过去的自己与所有幽灵告别。
-
-## 逐段精读
+## 精读
 
 > **原句 1:** "The first snow was last night. Little remains eight hours later but a scrim of white and silver shadows painting every surface. I’ve done a better job keeping track of the days this time around. It’s November…something. Not that the calendar really matters. Not here in the bubble, back in our dance. At least the rules are simple again, and we know them so well, we fall into step like we never left. Every morning, we rise together. Davis goes to the bathroom, which is sea-themed, down to the empty hand-soap dispenser shaped like a clownfish. We eat in the sunny dining room, in view of the narrow kitchen that Bird piled the last of the supplies from the firehouse into weeks ago. The kitchen is surprisingly okay for more than a year of disuse. No counter space, but what am I going to be cooking?"
 **中文理解**：第一场雪后，May 和 Davis 在小房子里回到了熟悉的日常节奏，连日期都不再那么重要。

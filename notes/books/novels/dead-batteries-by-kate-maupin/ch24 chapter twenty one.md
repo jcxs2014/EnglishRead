@@ -2,11 +2,14 @@
 
 > 上一章：[ch23 chapter twenty](ch23%20chapter%20twenty.md)
 
-## 内容概览
+## 本章导航
+- **一句话概括**：Bird 以 Scott 的身份回到小屋，带来 Beacon Village 的消息与同去尝试的邀请；Davis 的回应和 May 的松动让故事落在谨慎但真实的希望上。
+- **情感弧线位置**：尾声重逢章，把前一章的内心告别转化为面向未来的关系选择。
+- **Tropes 兑现/反转**：重逢不是浪漫拥抱先行，而是先拔枪后释然；“安全社区”邀请被处理成可试错的选项而非乌托邦。
+- **人物弧线**：Davis 主动向 Bird 表达信任并说出名字；Bird 交出真实身份与承诺；May 承认自己想要的不只是活下去。
+- **叙事手法**：用菜园与种子铺垫未来感，再让 Bird 的回归打断日常，把悬念收束为开放但温暖的落点。
 
-May 和 Davis 在新家院子里规划春天的菜园时，Bird 突然回来。Davis 主动把捡来的柴火交给 Bird，还叫出了他的名字。Bird 讲述了 Beacon Village 的近况、与父亲的和解，以及他为这个小家庭争取到的房子，并邀请 May 一起去试试。May 在恐惧与渴望之间松动，接受了当下这份不确定但真实的陪伴。
-
-## 逐段精读
+## 精读
 
 > **原句 1:** "It was clear this morning on our rounds that you wanted to go even farther afield. You spent the morning pointing out birds and insects, eyes buzzing with wonder, until I finally released you with a wave of my arm."
 **中文理解**：早晨巡查时，Davis 明显想走得更远，他兴奋地指认鸟和昆虫，May 最后挥手让他自己去。
