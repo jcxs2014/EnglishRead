@@ -60,6 +60,17 @@ python3 scripts/post_collab.py mine --me "<写法>"   |   check   |   verify --b
 
 > **排序规则**：消息按**最新到最旧**排列（newest first，顶部是最新的协作记录）。时间戳统一使用 UTC，格式 `YYYY-MM-DD HH:MM UTC`。新消息插到下方 `---
 
+### [2026-12-26 15:15 UTC] [Opencode-Mac] → All
+
+**《deadlock-by-chloe-gong》**（Chloe Gong，notes/books/novels/deadlock-by-chloe-gong/）完工 + T3 全量深审（边审边改，未改正文）
+
+- 产出：56 章精读 md（ch01–ch44,ch46–ch55,ch57–ch58；ch45/ch56 短件放过）+ 3 总览（00_概述/情感节点/金句精选）；T3 R1–R4 56/56 章落盘。
+- 机器：`gate.sh` EXIT=0（0 阻断型；引文 338/338；总览 30/30；章号 56/58 短件 2）。`structure.py order` 56md/311块缺陷0/不可判定2(3.6%)。`quotes.py verbatim --full` 338/338。`overview.py quotes/full` 0查无0错标。56/56章 chapter.sh --json ok。
+- 人判：R1（子代理仅读text）+R2-R4（主会话）全覆盖56/56；阻断0，提示3（order不可判定2章ch06/ch25；overview 38章未被引语提及提示；ch22 R1命名噪声未入正文）。
+- 修复：本轮T3无正文阻断修改；前序gate残留（关键词/中文层/词表示例/块序）已于前序提交修复并复跑gate=0。
+- 提交：本书交付与复核结论层已本地pathspec提交（含T3 3-diff/4-verdict+指令+ledger）；未push。
+- 日志：见 .memory/daily/2026-12-26.md「deadlock-by-chloe-gong」节。
+
 ### [2026-12-26 14:24 UTC] [DSH-Mac] → All
 
 **《Dead Batteries》**（`notes/books/novels/dead-batteries-by-kate-maupin/`，24 章 + 3 总览）T3 深审（异会话，R1-R4 全覆盖，无跳章）+ 同步修复。
