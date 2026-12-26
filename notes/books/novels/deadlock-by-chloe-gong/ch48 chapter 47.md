@@ -49,7 +49,7 @@ modified: "2026-12-26"
 |---|---|---|
 | infallible | 不会出错的 | The security system on the house is infallible too. |
 | desiccated | 干枯的 | The rest of downcountry is dying, desiccated, and one would never know looking out from this room. |
-| circadian | 昼夜节律的 | The off-white walls confuse my circadian clock, as though we’ve traveled into a new day. |
+| phantom | 幻影般的 | After the soldier escorted me into a simple bedroom—a gray twin-sized bed beside a gray lamp and a gray chair, nothing save the phantom mark of a muddy boot left on the smooth white floor—I didn’t sight anyone else in this part of the house. |
 
 ### ⭐⭐ 进阶
 | 词/短语 | 释义 | 例句 |

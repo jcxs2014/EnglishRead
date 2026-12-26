@@ -19,17 +19,17 @@ modified: "2026-12-26"
 **为什么这样写**：把“自由意志”写成负担，解释她过去的被动与对命运的依赖。
 **读者视角提示**：这章的行动因此更显得是她主动长出来的。
 
-> **原句 2:** "I’ll go and mimic exactly what that team of experts did twenty years ago. Isolate her user ID, initiate a reboot to pull her from the location NileCorp has her stuck in, and then launch a physical redownload with the serial number of her Claw to get her back into her chip."
-**中文理解**：Miz 决定照搬二十年前专家团队的方法：隔离 Hailey 的用户 ID，重启把她拉出卡住的位置，再用 Claw 序列号做物理重下载送回芯片。
-**关键词**：isolate / reboot / redownload / serial number / Claw
-**为什么这样写**：技术步骤写得清楚，给混乱情绪一个可执行抓手。
-**读者视角提示**：她不是凭冲动去 Pith，而是带着方案去。
-
-> **原句 3:** "I don’t want to click in, not after what I witnessed upcountry, seeing Hailey in those layers. For a year, she has been tortured. Her mind has been split again, again, again, leaving her not only to live through the pain but to live through hundreds of duplicates of herself suffering simultaneously."
+> **原句 2:** "I don’t want to click in, not after what I witnessed upcountry, seeing Hailey in those layers. For a year, she has been tortured. Her mind has been split again, again, again, leaving her not only to live through the pain but to live through hundreds of duplicates of herself suffering simultaneously."
 **中文理解**：Miz 不想点开八卦新闻，因为她亲眼见过 Hailey 在层层系统里被折磨，一年来她的意识被反复分裂，在无数复制痛苦中同时受苦。
 **关键词**：Hailey / tortured / split / duplicates / suffering
 **为什么这样写**：用重复的“again, again, again”把折磨的持续性压进句子节奏里。
 **读者视角提示**：这也是她后来识破假 Hailey 的情绪底色。
+
+> **原句 3:** "I’ll go and mimic exactly what that team of experts did twenty years ago. Isolate her user ID, initiate a reboot to pull her from the location NileCorp has her stuck in, and then launch a physical redownload with the serial number of her Claw to get her back into her chip."
+**中文理解**：Miz 决定照搬二十年前专家团队的方法：隔离 Hailey 的用户 ID，重启把她拉出卡住的位置，再用 Claw 序列号做物理重下载送回芯片。
+**关键词**：isolate / reboot / redownload / serial number / Claw
+**为什么这样写**：技术步骤写得清楚，给混乱情绪一个可执行抓手。
+**读者视角提示**：她不是凭冲动去 Pith，而是带着方案去。
 
 > **原句 4:** "“Hailey,” I say, “how do you recognize Lia in that body? You’ve never seen her like this.”"
 **中文理解**：Miz 问“Hailey”怎么会认出在这具身体里的 Lia，毕竟她从没见过 Lia 现在这个样子。问题简单，却是致命测试。

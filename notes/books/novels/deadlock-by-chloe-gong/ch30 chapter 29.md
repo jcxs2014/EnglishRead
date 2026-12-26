@@ -13,17 +13,17 @@ modified: "2026-12-26"
 - **叙事手法**：生理危机与情报复盘交替，让紧迫感不落。
 
 ## 精读
-> **原句 1:** "“I didn’t wash up,” I grumble. “I clawed my way back to the earth.”"
-**中文理解**：Eirale 嘟囔说自己不是被冲上岸，而是硬爬回陆地的。嘴硬里有求生的倔强。
-**关键词**：wash up / clawed / earth
-**为什么这样写**：幽默自嘲缓冲濒死余震，也保留她的性格锋芒。
-**读者视角提示**：她还没被吓垮。
-
-> **原句 2:** "“I hacked into Yancy’s computer. His connection to your watch shows your location, so I turned it off on his end and let it route only to me. Sorry. I hope you weren’t expecting him instead.”"
+> **原句 1:** "“I hacked into Yancy’s computer. His connection to your watch shows your location, so I turned it off on his end and let it route only to me. Sorry. I hope you weren’t expecting him instead.”"
 **中文理解**：Kieren 说自己黑进 Yancy 电脑，通过手表定位找到她，并切断 Yancy 只留给自己。救援来自他对系统的反向利用。
 **关键词**：hacked / watch / location / route
 **为什么这样写**：把浪漫“刚好出现”解释成技术行动，符合 Kieren 的可靠方式。
 **读者视角提示**：他一直在盯着她的风险。
+
+> **原句 2:** "“I didn’t wash up,” I grumble. “I clawed my way back to the earth.”"
+**中文理解**：Eirale 嘟囔说自己不是被冲上岸，而是硬爬回陆地的。嘴硬里有求生的倔强。
+**关键词**：wash up / clawed / earth
+**为什么这样写**：幽默自嘲缓冲濒死余震，也保留她的性格锋芒。
+**读者视角提示**：她还没被吓垮。
 
 > **原句 3:** "“Because you’re hypothermic. You were swimming for almost fifteen minutes.”"
 **中文理解**：Kieren 告诉她，她是失温了，在水里挣扎了近十五分钟。危险不是幻觉。

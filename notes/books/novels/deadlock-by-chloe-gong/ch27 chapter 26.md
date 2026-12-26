@@ -25,17 +25,17 @@ modified: "2026-12-26"
 **为什么这样写**：问句直击 Indisposition 的恐怖本质，让观众无法只当政治八卦。
 **读者视角提示**：这句话也同样指向 Eirale 自己的处境。
 
-> **原句 3:** "“This behavior has to stop. After Medaluo, you’re confused about your purpose. I get it. But we need you to recalibrate. We want to see you understand the role you serve in the company.”"
-**中文理解**：Teryn 要求 Eirale 停止最近的行为，说她在 Medaluo 后迷失了目标，需要重新校准、认清自己在公司的角色。
-**关键词**：behavior / purpose / recalibrate / role / company
-**为什么这样写**：管理话术温和却居高临下，把反抗定义为“需要校准”的故障。
-**读者视角提示**：NileCorp 仍试图把她拉回工具位置。
-
-> **原句 4:** "It’s time. I need to act."
+> **原句 3:** "It’s time. I need to act."
 **中文理解**：Eirale 明白时间到了，必须行动。犹豫结束。
 **关键词**：time / act
 **为什么这样写**：短句切断内耗，把情绪直接转成决策。
 **读者视角提示**：她已不再等许可。
+
+> **原句 4:** "“This behavior has to stop. After Medaluo, you’re confused about your purpose. I get it. But we need you to recalibrate. We want to see you understand the role you serve in the company.”"
+**中文理解**：Teryn 要求 Eirale 停止最近的行为，说她在 Medaluo 后迷失了目标，需要重新校准、认清自己在公司的角色。
+**关键词**：behavior / purpose / recalibrate / role / company
+**为什么这样写**：管理话术温和却居高临下，把反抗定义为“需要校准”的故障。
+**读者视角提示**：NileCorp 仍试图把她拉回工具位置。
 
 > **原句 5:** "An empty apartment."
 **中文理解**：玻璃后面只是一个空公寓。她预想的牢房不存在了。

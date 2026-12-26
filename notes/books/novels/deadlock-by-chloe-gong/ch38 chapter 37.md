@@ -13,21 +13,21 @@ modified: "2026-12-26"
 - **叙事手法**：空降落地后迅速转入对峙，用对话推进推理。
 
 ## 精读
-> **原句 1:** "“I don’t have skydiving training.”"
-**中文理解**：Lia 抗议自己没受过跳伞训练。任务直接把她推到能力边界外。
-**关键词**：skydiving / training
-**为什么这样写**：一句抱怨制造速度感，也凸显这次行动的仓促。
-**读者视角提示**：他们没有完美准备，只有必须去。
-
-> **原句 2:** "“Social engineering doesn’t have to be complicated. She’s the assistant to a deputy secretary. It doesn’t pay well, but it’s a rare corporate position that allows daily log-in rather than the more expensive monthly. She knows she’s getting fired once Moore takes the role and brings his own deputy. That’s two upcoming paychecks at best, and I’d bet she has nothing lined up next. Money is getting scarce.”"
+> **原句 1:** "“Social engineering doesn’t have to be complicated. She’s the assistant to a deputy secretary. It doesn’t pay well, but it’s a rare corporate position that allows daily log-in rather than the more expensive monthly. She knows she’s getting fired once Moore takes the role and brings his own deputy. That’s two upcoming paychecks at best, and I’d bet she has nothing lined up next. Money is getting scarce.”"
 **中文理解**：Kieren 分析 Norene 处境：职位不稳、薪水有限、即将被裁，缺钱会让她更容易妥协。
 **关键词**：Social engineering / assistant / paychecks / Money
 **为什么这样写**：把逼供建立在现实利益判断上，不靠蛮力幻想。
 **读者视角提示**：他们的“谈判”本质是利用恐惧与生计压力。
 
+> **原句 2:** "“I don’t have skydiving training.”"
+**中文理解**：Lia 抗议自己没受过跳伞训练。任务直接把她推到能力边界外。
+**关键词**：skydiving / training
+**为什么这样写**：一句抱怨制造速度感，也凸显这次行动的仓促。
+**读者视角提示**：他们没有完美准备，只有必须去。
+
 > **原句 3:** "“ToughLobsters59959, capital T, capital L,” Norene replies, sounding on the verge of tears. “Please. I don’t have long in this job. I’m not lying.”"
 **中文理解**：Norene 哭着交出密码，强调自己快丢工作、没有撒谎。她被恐惧压垮。
-**关键词**：password / tears / lying
+**关键词**：ToughLobsters59959 / capital / lying
 **为什么这样写**：具体密码增加真实感，也显示她已崩溃到照说。
 **读者视角提示**：Lia 的判断押中了。
 

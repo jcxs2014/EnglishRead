@@ -21,7 +21,7 @@ modified: "2026-12-26"
 
 > **原句 2:** "“She’s going to NileCorp’s Pith City base.”"
 **中文理解**：Blare 说 Miz 正去 Pith City 的 NileCorp 基地。关键人物突然汇到同一地点。
-**关键词**：Miz / NileCorp / Pith City base
+**关键词**：NileCorp / Pith City base
 **为什么这样写**：一句情报改变所有计划。
 **读者视角提示**：Hailey 线与密钥线要碰头了。
 

@@ -21,7 +21,7 @@ modified: "2026-12-26"
 
 > **原句 2:** "It’s jarring. Entirely at odds with the rest of the floor, and either the architect designing this base lost their mind, or the door was added in later. The hallway ends prematurely. A shadow looms above the ceiling glass, and I tilt my head to get a better angle."
 **中文理解**：那扇金属门与整层楼格格不入，要么设计师疯了，要么门是后来加装的；走廊也在此戛然而止，天窗玻璃上方还隐约有阴影。建筑本身在泄露秘密。
-**关键词**：jarring / metal door / added in later / shadow / ceiling glass
+**关键词**：jarring / door / added in later / shadow / ceiling glass
 **为什么这样写**：Eirale 用排除法读建筑，把空间异常当线索；“shadow looms above the ceiling glass”暗示楼层结构不诚实，和她之前数到的楼层不符。
 **读者视角提示**：这扇门很可能通向真正的核心区域。
 

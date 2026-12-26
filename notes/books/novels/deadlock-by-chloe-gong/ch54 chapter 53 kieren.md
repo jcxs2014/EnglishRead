@@ -38,7 +38,7 @@ modified: "2026-12-26"
 **读者视角提示**：他在制造形象。
 
 > **原句 5:** "“We’re going,” I declare. “Now.”"
-**中文理解**：Kieren 拉着 Henry 宣布立刻走。
+**中文理解**：说话者不再解释，抓紧人就走，只留下立刻离开的命令。
 **关键词**：going / Now
 **为什么这样写**：短令句完成撤离决断。
 **读者视角提示**：救人优先。
@@ -56,7 +56,7 @@ modified: "2026-12-26"
 |---|---|---|
 | extraction | 撤离营救 | I tug Henry toward the door, valuing his extraction before anything else. |
 | evacuation | 疏散 | “Please evacuate immediately. I have received word that Medaluo is launching an attack.” |
-| assembly hall | 议会大厅 | I slink into the assembly hall. |
+| assembly hall | 议会大厅 | There’s a service passage at each end of the elevated seating, leading to steps that descend directly onto the assembly hall floor. |
 
 ### ⭐ 常用
 | 词/短语 | 释义 | 例句 |

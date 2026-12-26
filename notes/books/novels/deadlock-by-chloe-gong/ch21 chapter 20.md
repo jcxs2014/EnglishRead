@@ -39,7 +39,7 @@ modified: "2026-12-26"
 
 > **原句 5:** "“Yancy came to bring me this. There’s an EMP loaded into it.”"
 **中文理解**：Eirale 把手表给 Kieren 看，说明里面装了 EMP。见面也承担了情报交换功能。
-**关键词**：Yancy / watch / EMP
+**关键词**：Yancy / EMP / loaded
 **为什么这样写**：亲密场景中插入武器信息，提醒读者他们没有脱离任务现场。
 **读者视角提示**：这只手表会是后面行动的关键工具。
 

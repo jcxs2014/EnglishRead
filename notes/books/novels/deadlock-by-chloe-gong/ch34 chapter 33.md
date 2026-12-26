@@ -19,17 +19,17 @@ modified: "2026-12-26"
 **为什么这样写**：短句给出无条件确认，瞬间卸下 Lia 最怕的那层怀疑。
 **读者视角提示**：家人的辨认对 Lia 是身份锚点。
 
-> **原句 2:** "“You look just like her,” he says. “Like your mother.”"
-**中文理解**：Henry 看着她说，她长得太像她母亲了。旧爱与失去在这一刻涌上来。
-**关键词**：look / mother
-**为什么这样写**：用外貌相似唤起血缘与历史，把 Eirale 的脸重新接回 Lia 的来处。
-**读者视角提示**：Henry 不是把她当替身，而是看见女儿与妻子的影子。
-
-> **原句 3:** "“Yancy got us in,” I answer shortly. “NileCorp knows I’m restored. I’m on the run.”"
+> **原句 2:** "“Yancy got us in,” I answer shortly. “NileCorp knows I’m restored. I’m on the run.”"
 **中文理解**：Lia 简短说明是 Yancy 带他们进来，NileCorp 已知道她恢复并在追捕她。
 **关键词**：Yancy / restored / on the run
 **为什么这样写**：三句快报把局势压缩成事实，团聚没有时间拖长。
 **读者视角提示**：亲情场面被通缉状态包围。
+
+> **原句 3:** "“You look just like her,” he says. “Like your mother.”"
+**中文理解**：Henry 看着她说，她长得太像她母亲了。旧爱与失去在这一刻涌上来。
+**关键词**：look / mother
+**为什么这样写**：用外貌相似唤起血缘与历史，把 Eirale 的脸重新接回 Lia 的来处。
+**读者视角提示**：Henry 不是把她当替身，而是看见女儿与妻子的影子。
 
 > **原句 4:** "“Once we get inside Tailor Blank security clearance, I can go upcountry again. For better or for worse, Chung gave me Coldwire, and he made me powerful. I’m going to use it to bleed NileCorp dry.”"
 **中文理解**：Lia 说明只要拿到 Tailor Blank 权限就能再上 upcountry；Chung 给了她 Coldwire，她要用这力量把 NileCorp 掏空。

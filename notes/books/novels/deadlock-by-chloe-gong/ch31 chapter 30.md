@@ -33,7 +33,7 @@ modified: "2026-12-26"
 
 > **原句 4:** "“You were either going to return to NileCorp undercover for the Coalition,” Poppy says plainly, “or you were going to become a Medan state agent. Do you understand what that means, Lia? Did you comprehend what was in store for you if you’d stayed in Medaluo?”"
 **中文理解**：Poppy 直说，Eirale 若不替 Coalition 回 NileCorp，就会在 Medaluo 变成国家武器。两条路都在利用她。
-**关键词**：undercover / Medan state agent / weapon
+**关键词**：undercover / Medan state agent / Lia
 **为什么这样写**：把残酷选择摆成事实陈述，逼 Eirale 承认自己在地缘政治里的位置。
 **读者视角提示**：她不是被拯救，只是在不同牢笼间被挪动。
 

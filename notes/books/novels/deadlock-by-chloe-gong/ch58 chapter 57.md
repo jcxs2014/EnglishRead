@@ -25,17 +25,17 @@ modified: "2026-12-26"
 **为什么这样写**：把恐惧与决心并置，强调这次登入是主动的。
 **读者视角提示**：Lia 已不再逃避自己是数据的事实。
 
-> **原句 3:** "“I will fight you. Every step of the way.”"
-**中文理解**：面对 Moore 的威胁，Lia 回答会一路与他斗到底。
-**关键词**：fight / Every step
-**为什么这样写**：短句硬顶，表明她不接受勒索。
-**读者视角提示**：谈判破裂。
-
-> **原句 4:** "“If you don’t fix this,” Moore says, “it is only a matter of time until I manage it myself. And once I do that, I can’t promise I will be very nice to your father. Or your Aunt Tamera. As a matter of fact, I have Blare located at a base that is rather close by. We’ll cut the power to Hailey’s Pod, then all the air in the room.”"
+> **原句 3:** "“If you don’t fix this,” Moore says, “it is only a matter of time until I manage it myself. And once I do that, I can’t promise I will be very nice to your father. Or your Aunt Tamera. As a matter of fact, I have Blare located at a base that is rather close by. We’ll cut the power to Hailey’s Pod, then all the air in the room.”"
 **中文理解**：Moore 威胁若 Lia 不恢复系统，他迟早自己修好，并拿 Henry、Tamera、Blare、Hailey 的性命逼她就范。
 **关键词**：fix this / father / Tamera / Blare / Hailey
 **为什么这样写**：一口气点名所有亲近之人，把威胁拉满。
 **读者视角提示**：Moore 手里有人质。
+
+> **原句 4:** "“I will fight you. Every step of the way.”"
+**中文理解**：面对 Moore 的威胁，Lia 回答会一路与他斗到底。
+**关键词**：fight / Every step
+**为什么这样写**：短句硬顶，表明她不接受勒索。
+**读者视角提示**：谈判破裂。
 
 > **原句 5:** "“Hello, Lia,” Eirale Ward says. “I’ve been waiting to meet you.”"
 **中文理解**：电话那头响起 Eirale Ward 的声音，说她一直在等着见 Lia。最后的敌人现身。
