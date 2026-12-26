@@ -48,8 +48,8 @@ modified: "2026-12-26"
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
 | insurgency | 叛乱活动、反抗行动 | “There are other indexes of insurgency outside of your… methods.” |
-| imperceptible | 难以察觉的 | I would think an academy valedictorian would know that no matter how fluent someone is, the models on any device are capable of sensing a Medan native speaker and their affectations. |
-| affectations | 言语/行为上的特征；做作痕迹（此处偏语音特征） | I would think an academy valedictorian would know that no matter how fluent someone is, the models on any device are capable of sensing a Medan native speaker and their affectations. |
+| imperceptible | 难以察觉的 | Imperceptible to the human ear, but easily parsed by an AI algorithm, and then the alarms are already sounding at NileCorp. |
+| vulnerable | 脆弱的；易受伤害的 | You are never the most vulnerable person in the room. |
 
 ### ⭐⭐ 进阶
 | 词/短语 | 释义 | 例句 |
