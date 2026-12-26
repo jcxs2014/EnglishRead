@@ -69,7 +69,7 @@ modified: "2026-12-26"
 
 > **原句 10:** "“It’s all very mysterious,” I say, but my voice is washed with rancor, and the echo of the words seems to purge the space. We are silent again, a long, uncomfortable time. It is so long, in fact, that it becomes woven into its own pattern, like a frayed-edge blanket we hold between us in the dark."
 **中文理解**：May 说 Bird 的事听起来很神秘，但语气带着怨气；两人随后陷入长久尴尬的沉默，那沉默像一条磨损边缘的毯子铺在黑暗里。
-**关键词**：mysterious / rancor / silence / frayed-edge blanket
+**关键词**：mysterious / rancor / silent / frayed-edge blanket
 **为什么这样写**：这句把沉默写成实体，说明两人之间的距离既真实又不得不共处。黑暗里没有和解，只有暂时共享的不安。
 **读者视角提示**：他们会继续同行，但信任远没建立，只是勉强缝合。
 

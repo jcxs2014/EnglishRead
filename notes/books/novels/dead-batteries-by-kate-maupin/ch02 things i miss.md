@@ -34,13 +34,13 @@ modified: "2026-12-26"
 ### ⭐⭐ 进阶
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
-| insomnia | 失眠 | Insomnia |
-| baristas | 咖啡师（复数） | Baristas |
+| insomnia | 失眠 | "Insomnia" |
+| baristas | 咖啡师（复数） | "Baristas" |
 
 ### ⭐ 常用
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
-| batteries | 电池（复数） | Batteries |
+| batteries | 电池（复数） | "Batteries" |
 
 ## 一句话总结
 这份清单从“Batteries”一路落到“You”，把末世的匮乏从物资缺口写成了人的缺席。

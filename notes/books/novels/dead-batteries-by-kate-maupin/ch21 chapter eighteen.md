@@ -69,7 +69,7 @@ modified: "2026-12-26"
 
 > **原句 10:** "And I pull the hand out of my bag that’s clutching my own gun. Without a second of hesitation, I squeeze the trigger."
 **中文理解**：May 从包里抽出握着自己手枪的手，没有一秒犹豫就扣下扳机。
-**关键词**：my own gun / no second of hesitation
+**关键词**：my own gun / Without a second of hesitation
 **为什么这样写**：动作干净利落，没有英雄式修辞。犹豫曾是 May 的习惯，但面对 Davis 的生死，她的身体先做了决定。
 **读者视角提示**：这声枪响不是崩溃，而是界线。
 

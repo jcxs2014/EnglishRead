@@ -65,17 +65,17 @@ modified: "2026-12-26"
 ### ⭐⭐⭐ 高级
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
-| unkempt | 蓬乱的；未整理的 | A stray clump of hair whips free of her once-immaculate French braid, the gray-brown strands unkempt in the misty morning. |
-| arduous | 艰难的；费力的 | The hours back on the cart drag, even more arduous than before. |
-| amorphous | 无固定形状的；模糊的 | Only the slow-growing mass of an amorphous, unnamable emotion... |
-| scrupulously | 一丝不苟地；严谨地 | She coordinated the teachers... making sure the law was scrupulously followed... |
+| unkempt | 蓬乱的；未整理的 | "We rolled out pretty quickly, and he is more unkempt than I’ve ever seen him, curls flattened beneath a Yard Goats ball cap." |
+| arduous | 艰难的；费力的 | "This hill is arduous, my brain says as Davis is already slipping." |
+| amorphous | 无固定形状的；模糊的 | "But most of them are giant, amorphous blobs twisting in dark hues in my mind, impossible to forcibly cookie-cutter into palatable shapes." |
+| scrupulously | 一丝不苟地；严谨地 | "She coordinated the teachers and other professionals like the occupational and speech therapists, making sure the law was scrupulously followed when keeping track of Davis’s \"individualized education plan.\"" |
 
 ### ⭐⭐ 进阶
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
-| riderless | 无骑手的 | Mulligan is riderless. |
-| vestiges | 残余；遗迹 | ...perched like a museum model of a world without people, its streets and homes and rusted swing sets, mere vestiges of modern living. |
-| disdain | 轻蔑；鄙视 | The disdain from this morning has not left his voice... |
+| riderless | 无骑手的 | "Mulligan is riderless." |
+| vestiges | 残余；遗迹 | "The last vestiges of a rope dangles from the horse’s side like the memory of a bridle." |
+| disdain | 轻蔑；鄙视 | "Disdain for this hill and what it represents fills my bones even as my chest tightens." |
 
 ### ⭐ 常用
 | 词/短语 | 释义 | 例句 |

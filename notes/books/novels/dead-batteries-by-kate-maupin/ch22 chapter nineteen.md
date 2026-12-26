@@ -32,20 +32,20 @@ modified: "2026-12-26"
 **读者视角提示**：他的拥抱同时是安慰和错位。
 
 > **原句 4:** "“You’re a Ghost?”
-
-“I don’t want to be.”"
+>
+> “I don’t want to be.”"
 **中文理解**：May 问 Aaysha 是不是 Ghost，Aaysha 回答她不想当 Ghost。
 **关键词**：Ghost / don’t want to be
 **为什么这样写**：问答极短，把身份问题钉死。Aaysha 的回答不是否认，而是想逃离。
 **读者视角提示**：她的过去并不会因为悔意消失。
 
 > **原句 5:** "“But I told them.”
-
-I am so confused. My lack of understanding is compounded by my inability to focus. Davis meanders around me, moving in his star-fueled haze to orbit around Aaysha. To him, she is the same person she always has been. Maybe she is. But I can’t stop staring at her and struggling to understand what’s happened to my new, strange world.
-
-“Told who? What the hell are you talking about?”
-
-“I lied to you earlier. I know I said that I told the Ghosts I would come if they didn’t hurt Ruby. But really they just…overcame me. But then, I thought if I was cooperative and valuable, they wouldn’t kill me. So when the storm came, I told them about Vihaan’s map and the shelters.”"
+>
+> I am so confused. My lack of understanding is compounded by my inability to focus. Davis meanders around me, moving in his star-fueled haze to orbit around Aaysha. To him, she is the same person she always has been. Maybe she is. But I can’t stop staring at her and struggling to understand what’s happened to my new, strange world.
+>
+> “Told who? What the hell are you talking about?”
+>
+> “I lied to you earlier. I know I said that I told the Ghosts I would come if they didn’t hurt Ruby. But really they just…overcame me. But then, I thought if I was cooperative and valuable, they wouldn’t kill me. So when the storm came, I told them about Vihaan’s map and the shelters.”"
 **中文理解**：Aaysha 承认她把 Vihaan 的地图和避难所信息告诉了 Ghosts，因为她想靠合作活下来。
 **关键词**：told them / map and the shelters
 **为什么这样写**：Aaysha 的坦白把昨夜袭击与她的恐惧连起来。她不是冷血策划者，却确实把危险引来了。
@@ -58,32 +58,32 @@ I am so confused. My lack of understanding is compounded by my inability to focu
 **读者视角提示**：告别旧工具，也是告别旧的撑持方式。
 
 > **原句 7:** "“I wish you’d reconsider, Mayday. I’m still taking Aaysha to Beacon. There’s no reason you shouldn’t tag along to the end.”
-
-The little house is not far from the firehouse. It’s just ten minutes up the valley with Davis in a mood to walk, situated in an upscale neighborhood dotted with trees (Bird says kousa dogwoods and magnolias) that have long since dropped all their festive colors and are preparing for the cold season, hugging the borders of what used to be neat New England landscaping. I chose this house over all of the other gray- and blue-siding ranches for its sumptuous yard and wide windows. That, and the bonus of no dead bodies to be tarped out into the neighboring houses. (Take that, Zillow surfing.)
-
-“No need. We’re good here.”"
+>
+> The little house is not far from the firehouse. It’s just ten minutes up the valley with Davis in a mood to walk, situated in an upscale neighborhood dotted with trees (Bird says kousa dogwoods and magnolias) that have long since dropped all their festive colors and are preparing for the cold season, hugging the borders of what used to be neat New England landscaping. I chose this house over all of the other gray- and blue-siding ranches for its sumptuous yard and wide windows. That, and the bonus of no dead bodies to be tarped out into the neighboring houses. (Take that, Zillow surfing.)
+>
+> “No need. We’re good here.”"
 **中文理解**：Bird 劝 May 一起去 Beacon Village，May 却看中一栋没有尸体、院子宽敞的小房子，决定留下。
 **关键词**：reconsider / We’re good here
 **为什么这样写**：Bird 提供的是群体未来，May 选择的是可控的小空间。她的“好”不是浪漫，而是终于能自己决定边界。
 **读者视角提示**：房子细节里藏着她的新标准：安全、视野、没有尸体。
 
 > **原句 8:** "“No. That’s Davis’s mom talking.”
-
-Davis dances on the periphery of the yard, a Spirograph of perfect circles that overlap, over and over until fractal patterns appear in the grass, tracing on to infinity. There is such beauty in the repetition he blends with the freedom of space and change, and I want to applaud him but am overcome with a wave of exhaustion that almost overtakes me.
-
-“That’s who I am.”
-
-“We both know that’s not true.”"
+>
+> Davis dances on the periphery of the yard, a Spirograph of perfect circles that overlap, over and over until fractal patterns appear in the grass, tracing on to infinity. There is such beauty in the repetition he blends with the freedom of space and change, and I want to applaud him but am overcome with a wave of exhaustion that almost overtakes me.
+>
+> “That’s who I am.”
+>
+> “We both know that’s not true.”"
 **中文理解**：Bird 说那只是“Davis 的妈妈”在说话，May 看着 Davis 在院子里画圈起舞，坚持这就是她自己。
 **关键词**：Davis’s mom / That’s who I am
 **为什么这样写**：Bird 想把 May 从单一身份里拉出来，May 却把这个身份当作自我核心。两人都没错，只是站在不同的生存逻辑上。
 **读者视角提示**：Davis 的圆圈舞蹈与 May 的坚持形成温柔对照。
 
 > **原句 9:** "Maybe even more than when he wraps his arms around my shoulders and drops his lips to my forehead. He holds them there—too long. It is uncomfortable, even cold, and when he pulls away, I turn from the shadow he casts across the porch. I hear his footsteps on the stairs, then pattering down the path.
-
-“Take care of your mother, D-Man.”
-
-There is no response. I don’t expect there to be."
+>
+> “Take care of your mother, D-Man.”
+>
+> There is no response. I don’t expect there to be."
 **中文理解**：Bird 抱住 May，吻她额头后离开，还让 Davis 照顾妈妈，但 Davis 没有回应。
 **关键词**：too long / Take care of your mother
 **为什么这样写**：告别没有浪漫升温，反而有点冷。Bird 的最后一句把角色倒过来，像个温柔却无力的祝福。

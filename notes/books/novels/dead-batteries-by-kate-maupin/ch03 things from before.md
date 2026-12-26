@@ -29,19 +29,19 @@ modified: "2026-12-26"
 ### ⭐⭐⭐ 高级
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
-| mortgages | 抵押贷款（复数） | Mortgages |
-| advocates | 主张者；辩护者（复数） | Devil’s advocates |
+| mortgages | 抵押贷款（复数） | "Mortgages" |
+| advocates | 主张者；辩护者（复数） | "Devil’s advocates" |
 
 ### ⭐⭐ 进阶
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
-| perspective | 视角；看待事物的角度 | Things from Before That Can Fuck Off (For Perspective) |
-| co-pays | 共付额；自付医疗费用（复数） | Co-pays |
+| perspective | 视角；看待事物的角度 | "Things from Before That Can Fuck Off (For Perspective)" |
+| co-pays | 共付额；自付医疗费用（复数） | "Co-pays" |
 
 ### ⭐ 常用
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
-| neighbors | 邻居（复数） | Neighbors |
+| neighbors | 邻居（复数） | "Neighbors" |
 
 ## 一句话总结
 这份“滚蛋清单”把旧世界的负担逐项剥离，却在末尾把“You”也推开，显出叙述者对同一对象的矛盾情绪。

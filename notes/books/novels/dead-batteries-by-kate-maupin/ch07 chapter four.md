@@ -33,7 +33,7 @@ modified: "2026-12-26"
 
 > **原句 4:** "“It’s September eighth,” he finally says. “June to June, then to September, you’re looking at, what, fifteen months? Not too shabby.”"
 **中文理解**：Bird 告诉 May，现在是九月八号，从去年六月到今年九月，大概过去了十五个月，还不算太糟。
-**关键词**：September eighth / fifteen months / lights went out
+**关键词**：September eighth / fifteen months / Not too shabby
 **为什么这样写**：精确日期把 May 模糊的末世时间突然钉实。对 Bird 这是冷静的计算，对 May 却像一记重击——她失去的不只是日历，还有对时间流逝的掌控感。
 **读者视角提示**：时间被说出口后，读者才意识到母子困在这个崩塌世界里已经多久。
 
