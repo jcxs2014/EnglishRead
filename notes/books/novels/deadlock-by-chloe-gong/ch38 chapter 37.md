@@ -56,7 +56,7 @@ modified: "2026-12-26"
 |---|---|---|
 | skydiving | 跳伞 | “I don’t have skydiving training.” |
 | overthink | 想太多 | “Don’t overthink it. |
-| credentials | 登录凭证 | I needed it to borrow your credentials. |
+| credentials | 凭证、证件 | “The airfield will want us to unmask to check our credentials. |
 
 ### ⭐ 常用
 | 词/短语 | 释义 | 例句 |
