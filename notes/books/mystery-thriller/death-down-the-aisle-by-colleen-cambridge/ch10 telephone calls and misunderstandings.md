@@ -54,17 +54,7 @@ modified: "2026-12-28"
 
 **读者视角提示**：Kitty 迷恋的可能是战时传奇，而不是眼前这个真实复杂的 Bradford。
 
-> **原句 5:** "“Oh, it’s truly an inn. It’s the sort of place where one might take a room when one doesn’t wish to be seen … with whomever they are meeting.” “Ah.” Phyllida nodded. “All right, then. That is very helpful. I don’t suppose you happen to know anyone who might have a connection to the front desk and could find out whether any of my suspects have recently visited.”"
-
-**中文理解**：“哦，那确实是家旅馆。是那种不想被人看见时会去开房的地方……不管见的是谁。”“啊。”菲莉达点点头。“好吧，这很有用。我猜你大概不认识和前台有关系、能查到我这些嫌疑人最近有没有去过的人吧？”
-
-**关键词**：inn / doesn’t wish to be seen / front desk / suspects
-
-**为什么这样写**：Nath 用含蓄句式点明 Regal Inn 的暧昧属性，Phyllida 立刻把信息转成可执行调查步骤。
-
-**读者视角提示**：寄衣票不只是地点线索，还暗示秘密会面与隐私交易。
-
-> **原句 6:** "“Needless to say, I’m more than happy to help you catch a killer, my dear, but I’m also going to write the story. And so … tit for tat, eh?” He seemed exceedingly pleased with himself, and Phyllida simply could not hold back a smile. At least he was honest about himself."
+> **原句 5:** "“Needless to say, I’m more than happy to help you catch a killer, my dear, but I’m also going to write the story. And so … tit for tat, eh?” He seemed exceedingly pleased with himself, and Phyllida simply could not hold back a smile. At least he was honest about himself."
 
 **中文理解**：“不用说，我很乐意帮你抓凶手，亲爱的，但我也要把这事写成报道。所以……礼尚往来，嗯？”他看上去得意极了，菲莉达忍不住笑了。至少他对自己的动机很诚实。
 
@@ -73,6 +63,16 @@ modified: "2026-12-28"
 **为什么这样写**：Nath 的交易主义毫不遮掩，反而比伪善更好相处；这段也让他从“可疑记者”变成“有用但自利的盟友”。
 
 **读者视角提示**：他可以提供消息，但永远别忘了他也在拿故事。
+
+> **原句 6:** "“Oh, it’s truly an inn. It’s the sort of place where one might take a room when one doesn’t wish to be seen … with whomever they are meeting.” “Ah.” Phyllida nodded. “All right, then. That is very helpful. I don’t suppose you happen to know anyone who might have a connection to the front desk and could find out whether any of my suspects have recently visited.”"
+
+**中文理解**：“哦，那确实是家旅馆。是那种不想被人看见时会去开房的地方……不管见的是谁。”“啊。”菲莉达点点头。“好吧，这很有用。我猜你大概不认识和前台有关系、能查到我这些嫌疑人最近有没有去过的人吧？”
+
+**关键词**：inn / doesn’t wish to be seen / front desk / suspects
+
+**为什么这样写**：Nath 用含蓄句式点明 Regal Inn 的暧昧属性，Phyllida 立刻把信息转成可执行调查步骤。
+
+**读者视角提示**：寄衣票不只是地点线索，还暗示秘密会面与隐私交易。
 
 > **原句 7:** "“When Joshua and I are married,” Kitty went on in a confiding sort of tone, “perhaps Mrs. Mallowan will hire me on as the housekeeper—after Mrs. Bright leaves, of course. We can live in the garage—for privacy, you know—Josh and me—and I’ll just come over to the house every day to tend to things.”"
 

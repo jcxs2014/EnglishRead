@@ -18,7 +18,7 @@ modified: "2026-12-28"
 
 **中文理解**：“有，但必须在砷进入血液之前给药。”阿加莎告诉她。她已经转身在桌边的亚麻包里翻找。“木炭。她得喝木炭。如果可以，先让她吐出来——”
 
-**关键词**：antidote / arsenic / bloodstream / charcoal / vomit
+**关键词**：arsenic / bloodstream / charcoal / vomit
 
 **为什么这样写**：Agatha 的话短促而专业，句子像急救指令一样砍掉多余情绪，把时间窗口直接压到读者心上。
 

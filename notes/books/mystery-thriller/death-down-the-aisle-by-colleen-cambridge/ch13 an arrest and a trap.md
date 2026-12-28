@@ -54,7 +54,17 @@ modified: "2026-12-28"
 
 **读者视角提示**：Regal Inn 线索坐实了 Heath 与秘密地点的联系，却未必解释全部真相。
 
-> **原句 5:** "Tibby’s expression had frozen. She looked around, then looked down, then looked back up. “I lied,” she whispered, then burst into tears, smothering her sobs with her handkerchief."
+> **原句 5:** "I’m afraid I can’t do that,” Phyllida said, reaching over to take the woman’s hand in hers. “I’m very, very sorry, Lady Artemis. This is such a tragic day."
+
+**中文理解**：“恐怕我做不到。”菲莉达说着伸手握住老妇人的手，“我非常、非常抱歉，阿耳忒弥斯夫人。今天真是悲惨的一天。”阿耳忒弥斯夫人僵住了，原本恳求般举起的手垂到身侧。她的脸仿佛在那一刻塌下去、老了几十岁，菲莉达的心也为她的痛苦揪紧。
+
+**关键词**：can’t do that / tragic day / take the woman’s hand
+
+**为什么这样写**：通过手势和面容变化写崩塌，不靠喊叫；“老了几十岁”把一个家族支柱被击穿的瞬间写得很重。
+
+**读者视角提示**：即便证据指向 Heath，受害的也不只是死者家属。
+
+> **原句 6:** "Tibby’s expression had frozen. She looked around, then looked down, then looked back up. “I lied,” she whispered, then burst into tears, smothering her sobs with her handkerchief."
 
 **中文理解**：蒂比的表情僵住了。她四下看看，又低下头，再抬起来。“我撒谎了。”她低声说，随即哭了出来，用手帕捂住抽泣。
 
@@ -63,16 +73,6 @@ modified: "2026-12-28"
 **为什么这样写**：先写表情僵住，再写动作和低声承认，谎言崩塌的过程被拆成几个小动作，显得真实。
 
 **读者视角提示**：假不在场证明一撤回，Heath 的处境更险，但这也说明 Tibby 一直在慌乱中做选择。
-
-> **原句 6:** "I’m afraid I can’t do that,” Phyllida said, reaching over to take the woman’s hand in hers. “I’m very, very sorry, Lady Artemis. This is such a tragic day."
-
-**中文理解**：“恐怕我做不到。”菲莉达说着伸手握住老妇人的手，“我非常、非常抱歉，阿耳忒弥斯夫人。今天真是悲惨的一天。”阿耳忒弥斯夫人僵住了，原本恳求般举起的手垂到身侧。她的脸仿佛在那一刻塌下去、老了几十岁，菲莉达的心也为她的痛苦揪紧。
-
-**关键词**：can’t do that / tragic day / imploring / sag and age decades
-
-**为什么这样写**：通过手势和面容变化写崩塌，不靠喊叫；“老了几十岁”把一个家族支柱被击穿的瞬间写得很重。
-
-**读者视角提示**：即便证据指向 Heath，受害的也不只是死者家属。
 
 > **原句 7:** "“Oh, don’t worry. I haven’t come to berate you again,” said the person with a warm, kind smile. “I’ve come to make amends.” Opal relaxed a bit, yet felt a wave of mystification. Why would someone like them come to make amends with someone like her?"
 
@@ -131,7 +131,7 @@ modified: "2026-12-28"
 | handcuffs | 手铐 | Phyllida extricated herself from the angry and bewildered young woman and went over to Inspector Cork, who was watching stoically as the extra constables put handcuffs on a white-faced Heath Blanton. |
 | sobbing | 抽泣 | Tibby, Lily, and Lady Artemis stood in various states of shock and horror. |
 | gazebo | 凉亭 | “Won’t you come with me? I’ve got a lovely little tea set up in the gazebo out there,” they said. |
-| whining | 呜咽 | Myrtle gave a little low whine that almost sounded like a growl, but Opal kept going. |
+| whine | 呜咽 | Myrtle gave a little low whine that almost sounded like a growl, but Opal kept going. |
 
 ## 一句话总结
 Heath 被捕让众人以为风暴已过，凉亭里那杯蓝茶却暗示真正的凶手还在动手。

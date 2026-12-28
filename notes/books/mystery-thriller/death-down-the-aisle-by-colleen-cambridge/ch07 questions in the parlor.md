@@ -129,7 +129,7 @@ modified: "2026-12-28"
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
 | conniving | 耍心机的 | “Abernathy Vane? As intelligent and conniving as he might be, I don’t believe even Mr. Vane would have the ability to enter the grounds here and arrange to meet someone in the chapel and murder them without anyone noticing him on the premises.” |
-| pittance | 微薄之物 | “Tens of thousands of pounds a year mightn’t be considered a pittance to everyone,” Eunice murmured, sedately stirring her tea. |
+| belligerently | 好斗地，气冲冲地 | “Well, devil take it, I was upset too,” he said belligerently. |
 | obnoxious | 讨厌的，惹人厌的 | He’d had quite a bit of champagne, you see, and something had set him off—and Cyn and I simply wanted a bit of space from him, if you know what I mean. |
 | reticence | 沉默寡言，不愿多说 | Nerves? Reticence? Prevarication? |
 | bereft | 丧失的，痛苦空落的 | Although considering Lily’s interlude with Heath outside Phyllida’s bedroom window, she was struck by how bereft the young woman seemed to be over his death. |

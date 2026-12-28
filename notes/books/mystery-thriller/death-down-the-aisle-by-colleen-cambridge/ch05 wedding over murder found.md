@@ -129,7 +129,7 @@ modified: "2026-12-28"
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
 | festoon | 装饰，挂满 | Phyllida had suggested white and pink ribbons to festoon the end of each pew, and Molly and Ginny had done a fine job of tying and mounting them. |
-| ominously | 不祥地 | Tibby rose quickly, bumping the table so that flatware and china clinked ominously. |
+| fervent | 热切的，强烈的 | At the reminder, Phyllida sent up to the heavens a fervent intention that tomorrow would go smoothly, and that the family drama would be kept to a minimum. |
 | skulk | 鬼鬼祟祟地走动 | “You two whispering and skulking about. |
 | cordial | 礼貌友好的 | Even Lily and Tibby had been cordial with each other during the wedding, although they had not sat near each other in the chapel or at dinner. |
 | trundled | 缓慢隆隆地行驶 | “I’m quite relieved that’s over,” she said, turning to him as the Bhatt motorcar trundled down the drive and out of sight. |

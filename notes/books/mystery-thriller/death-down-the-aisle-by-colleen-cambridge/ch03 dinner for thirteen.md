@@ -48,7 +48,7 @@ modified: "2026-12-28"
 
 **中文理解**：蒂比有一头纯黑的头发，暗橄榄色的肌肤，一张圆脸，带着裂下巴和分明的美人尖。她浓密睫毛下的眼睛呈杏仁形，外眼角向上翘。她的嘴唇丰满，被深红色唇膏凸显出来。
 
-**关键词**：dusky olive skin / widow’s peak / almond eyes / crimson lip color
+**关键词**：dusky olive skin / widow’s peak / almonds / crimson lip color
 
 **为什么这样写**：外貌描写集中在颜色、线条和对比度上，Tibby 的存在感不是“漂亮”一句话，而是强烈到会改变房间视线分配的视觉冲击。
 
@@ -58,7 +58,7 @@ modified: "2026-12-28"
 
 **中文理解**：“我一点也不知道，亲爱的。”希思·布兰顿回答。他的声音很轻松，但菲莉达注意到，他的目光却在前妻和她同伴那边停留了片刻。
 
-**关键词**：haven’t the first idea / easy voice / gaze lingered / ex-wife
+**关键词**：haven’t the first idea / voice was easy / gaze lingered / ex-wife
 
 **为什么这样写**：话语否认与目光停留同时出现，表面轻松和实际在意形成裂缝；作者不评判，只让读者跟着 Phyllida 看见不对劲。
 

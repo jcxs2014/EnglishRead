@@ -138,7 +138,7 @@ modified: "2026-12-28"
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
 | prawn | 对虾 | “I was sick in bed, I was, sick as a dog when it all happened—I ain’t never eating prawns again in my entire life!—but maybe I know something. |
-| mildewy | 发霉的 | The towels were barely damp, but didn’t smell of mildew—rather, there was a faint floral scent attached to them—and Phyllida assessed their condition as having been used no longer ago than last night. |
+| mildew | 霉味，发霉 | The towels were barely damp, but didn’t smell of mildew—rather, there was a faint floral scent attached to them—and Phyllida assessed their condition as having been used no longer ago than last night. |
 | strewn | 散落的 | A jumble of jewelry, along with makeup pots, face cream, brush, comb, and other beauty items, covered the dressing table. |
 | stewing | 焦躁地反复想 | “It must have been around eight o’clock or so. I’d been stewing, you see, in the study, and decided it was incumbent upon me to make things up with her.” |
 | cuff link | 袖扣 | The maid held out her hand. Resting in her palm was a cuff link. |

@@ -68,7 +68,7 @@ modified: "2026-12-28"
 
 **中文理解**：“布拉德福德先生会娶基蒂小姐吗？”菲莉达觉得像被人狠狠打了一拳胃部。她脸发热，大概还发出了一声很难听的倒抽气。“这个嘛，我完全不知道，奥珀尔。”她勉强说，“你为什么这么问？”
 
-**关键词**：marry Miss Kitty / punched her in the stomach / no idea
+**关键词**：marry Miss Kitty / punched her in the stomach / haven’t any idea
 
 **为什么这样写**：前一秒还在安抚别人，下一秒自己被击中；身体反应比语言诚实。
 
@@ -91,7 +91,7 @@ modified: "2026-12-28"
 | sprawled | 摊开躺着 | The dog was sprawled on the bed, somehow taking up more room than Opal herself, and looking rather too comfortable for her own good. |
 | brocade | 锦缎 | The counterpane was just as lovely, of gold-and-green brocade. |
 | disintegrating | 瓦解，崩散 | She faltered, her voice disintegrating. |
-| reassurance | 安抚 | “Thank you, Mrs. Bright,” she said at last. “I was very confused about … about it all.” |
+| ensconced | 安顿在 | Now, Phyllida came into the bedchamber where Opal had been ensconced—with Phyllida’s permission, now that she was certain the danger had passed. |
 | braced | 鼓起勇气 | She said the last word in barely a whisper, quickly, and with enough force that Phyllida knew she’d had to brace herself to say it. |
 
 ### ⭐ 常用

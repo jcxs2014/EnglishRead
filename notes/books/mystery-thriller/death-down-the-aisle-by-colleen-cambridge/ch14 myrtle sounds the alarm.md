@@ -14,11 +14,11 @@ modified: "2026-12-28"
 
 ## 精读
 
-> **原句 1:** "But Opal was not there. Agatha, however, was present, setting up her Marsh test and looking terribly official and rather professorial. Molly and Ginny were entranced by this change in their employer, who was always friendly and warm, but rather removed. This experiment sprawling all over the kitchen table somehow made her seem more approachable and informal."
+> **原句 1:** "Agatha, however, was present, setting up her Marsh test and looking terribly official and rather professorial. Molly and Ginny were entranced by this change in their employer, who was always friendly and warm, but rather removed. This experiment sprawling all over the kitchen table somehow made her seem more approachable and informal."
 
-**中文理解**：可奥珀尔不在那儿。阿加莎倒在，正在搭她的 Marsh 检验装置，看起来非常正式，还有点教授派头。莫莉和金妮被雇主这种变化迷住了——她一向友善温暖，却有些疏离。可这套摊满厨房桌面的实验，不知怎么让她显得更平易近人了。
+**中文理解**：阿加莎在厨房搭她的 Marsh 检验装置，看起来非常正式，还有点教授派头。莫莉和金妮被雇主这种变化迷住了——她一向友善温暖，却有些疏离。可这套摊满厨房桌面的实验，不知怎么让她显得更平易近人了。
 
-**关键词**：not there / Marsh test / professorial / approachable
+**关键词**：Marsh test / professorial / entranced / approachable
 
 **为什么这样写**：先用一句“人不在”落空，再插入 Agatha 做实验的安静画面，表面平稳，实际把 Opal 的缺席衬得更刺眼。
 
@@ -44,17 +44,7 @@ modified: "2026-12-28"
 
 **读者视角提示**：Eunice 死前曾被女人惹恼的线索与 Opal 的遭遇开始重叠。
 
-> **原句 4:** "“Well, it was two ladies, she said, I think,” Molly said. “They were together, and she saw them, and one of them was—Mrs. Bright?” “Good heavens.” Phyllida could hardly catch her breath. She rose, all feeling draining from her body. “Two women. Together. Are you certain of this? Are you quite certain that is what she said, Molly?”"
-
-**中文理解**：“嗯，我想她说是两位女士。”莫莉说，“她们在一起，她看见了，其中一个是——布赖特太太？”“天哪。”菲莉达几乎喘不过气来。她站起身，身体里的感觉一点点抽空。“两个女人。在一起。你确定吗？莫莉，你确定她就是这么说的吗？”
-
-**关键词**：two ladies / together / hardly catch her breath / two women
-
-**为什么这样写**：Phyllida 把 Molly 含糊的话重复成明确结构，“两个女人，在一起”，真相轮廓瞬间浮出。
-
-**读者视角提示**：这意味着 Heath 不是单独行动者，Opal 看到的是致命组合。
-
-> **原句 5:** "All of a sudden, Agatha crowed. “Got it, by Jove! I’ve got it. And yes, indeed, we’ve got arsenic here. Phyllida, you were right.” But Phyllida felt no satisfaction at the moment. She was simply out of sorts. Something was wrong and she didn’t know what, and she couldn’t marshal her thoughts and … and …"
+> **原句 4:** "All of a sudden, Agatha crowed. “Got it, by Jove! I’ve got it. And yes, indeed, we’ve got arsenic here. Phyllida, you were right.” But Phyllida felt no satisfaction at the moment. She was simply out of sorts. Something was wrong and she didn’t know what, and she couldn’t marshal her thoughts and … and …"
 
 **中文理解**：突然间阿加莎高声叫起来。“成了，天哪！我做出来了。没错，这里确实有砷。菲莉达，你是对的。”可菲莉达此刻一点满足感也没有。她只是心神不宁。有什么地方不对，她不知道是什么，也理不清思绪……
 
@@ -63,6 +53,16 @@ modified: "2026-12-28"
 **为什么这样写**：技术确认与情绪失序同时发生，毒理谜题解开了，人的危机却刚开始。
 
 **读者视角提示**：砷已证实，蓝茶线索的危险性也随之升级。
+
+> **原句 5:** "“Well, it was two ladies, she said, I think,” Molly said. “They were together, and she saw them, and one of them was—Mrs. Bright?” “Good heavens.” Phyllida could hardly catch her breath. She rose, all feeling draining from her body. “Two women. Together. Are you certain of this? Are you quite certain that is what she said, Molly?”"
+
+**中文理解**：“嗯，我想她说是两位女士。”莫莉说，“她们在一起，她看见了，其中一个是——布赖特太太？”“天哪。”菲莉达几乎喘不过气来。她站起身，身体里的感觉一点点抽空。“两个女人。在一起。你确定吗？莫莉，你确定她就是这么说的吗？”
+
+**关键词**：two ladies / together / hardly catch her breath / two women
+
+**为什么这样写**：Phyllida 把 Molly 含糊的话重复成明确结构，“两个女人，在一起”，真相轮廓瞬间浮出。
+
+**读者视角提示**：这意味着 Heath 不是单独行动者，Opal 看到的是致命组合。
 
 > **原句 6:** "“It’s Opal. She’s trying to tell us where Opal is—that she’s in danger, dammit,” Bradford said. “Blimey, how stupid! I should have … Myrts, find Opal!” He opened the kitchen door and the dog tore out of it. Then she ran back, barking wildly, as if to say, Follow me, you dunderheads!"
 

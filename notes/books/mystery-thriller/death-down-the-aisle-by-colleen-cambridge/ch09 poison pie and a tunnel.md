@@ -44,7 +44,27 @@ modified: "2026-12-28"
 
 **读者视角提示**：对 Kitty 的反感不是 Phyllida 一个人的私情，而是下人层的共同感受。
 
-> **原句 4:** "“And now I think of it, I thought it looked a little dull on the top once it cooled. Usually, a good pecan pie has a nice shiny top to it, it does, with the whisky and brown sugar mixed in and browned up good in the oven. I thought it looked a little different, but I didn’t give it another thought. Not until now.”"
+> **原句 4:** "“I heard him on the telephone,” Mrs. Beasley said, nodding sagely. She didn’t seem to be the least bit apologetic about eavesdropping—yet another mark in her favor as to being an excellent housekeeper. A person in that position had to know what was going on as much as possible."
+
+**中文理解**：“我听见他打电话了。”比斯利太太一脸老到地点头说。她对偷听这事一点也不抱歉——这又是她作为出色管家婆的一个加分项。坐在这个位置上的人，必须尽可能知道发生了什么。
+
+**关键词**：on the telephone / eavesdropping / apologetic / excellent housekeeper
+
+**为什么这样写**：作者借 Phyllida 的视角替“偷听”正名，把家务情报网写成调查资源，而不是单纯八卦。
+
+**读者视角提示**：Beasley 的证词可能比上层客人的客套话更接近真相。
+
+> **原句 5:** "“He was going to get money from them, he was. I got that clear as a bell. And it weren’t someone he was all that fond of, you ask me. Sounded like stortion to me, Mrs. Bright, sure as rain on a spring day.”"
+
+**中文理解**：“他要从他们那儿弄钱，这点我听得清清楚楚。而且照我看，那也不是他多喜欢的人。听着就像勒索，布赖特太太，跟春天下雨一样准。”
+
+**关键词**：get money / clear as a bell / stortion
+
+**为什么这样写**：Beasley 的口语错词反而保留了她的声音，信息却很硬：Yates 在勒索某个住在这里的人。
+
+**读者视角提示**：这给案件增加了金钱动机，嫌疑不再只限于情感纠纷。
+
+> **原句 6:** "“And now I think of it, I thought it looked a little dull on the top once it cooled. Usually, a good pecan pie has a nice shiny top to it, it does, with the whisky and brown sugar mixed in and browned up good in the oven. I thought it looked a little different, but I didn’t give it another thought. Not until now.”"
 
 **中文理解**：“现在想起来，我当时就觉得它凉了以后表面有点发 dull。通常一块好的核桃派顶上该亮亮的，威士忌和红糖混在一起，在烤箱里烤得漂亮。我当时觉得有点不一样，但没再多想。直到现在才想起来。”
 
@@ -53,26 +73,6 @@ modified: "2026-12-28"
 **为什么这样写**：Beasley 用厨房经验而不是推理术语指出异常，细节可信；“直到现在才想起来”也符合事后复盘的真实节奏。
 
 **读者视角提示**：如果派被动过手脚，仆役中毒就不是意外，凶手可能提前清场。
-
-> **原句 5:** "“I heard him on the telephone,” Mrs. Beasley said, nodding sagely. She didn’t seem to be the least bit apologetic about eavesdropping—yet another mark in her favor as to being an excellent housekeeper. A person in that position had to know what was going on as much as possible."
-
-**中文理解**：“我听见他打电话了。”比斯利太太一脸老到地点头说。她对偷听这事一点也不抱歉——这又是她作为出色管家婆的一个加分项。坐在这个位置上的人，必须尽可能知道发生了什么。
-
-**关键词**：on the telephone / eavesdropping / not apologetic / excellent housekeeper
-
-**为什么这样写**：作者借 Phyllida 的视角替“偷听”正名，把家务情报网写成调查资源，而不是单纯八卦。
-
-**读者视角提示**：Beasley 的证词可能比上层客人的客套话更接近真相。
-
-> **原句 6:** "“He was going to get money from them, he was. I got that clear as a bell. And it weren’t someone he was all that fond of, you ask me. Sounded like stortion to me, Mrs. Bright, sure as rain on a spring day.”"
-
-**中文理解**：“他要从他们那儿弄钱，这点我听得清清楚楚。而且照我看，那也不是他多喜欢的人。听着就像勒索，布赖特太太，跟春天下雨一样准。”
-
-**关键词**：get money / clear as a bell / stortion / extortion
-
-**为什么这样写**：Beasley 的口语错词反而保留了她的声音，信息却很硬：Yates 在勒索某个住在这里的人。
-
-**读者视角提示**：这给案件增加了金钱动机，嫌疑不再只限于情感纠纷。
 
 > **原句 7:** "“Why, yes, of course. The tunnel from the chapel to the house. It comes in at the hall near the study and the back stairs. You didn’t know about that, then, I see, Mrs. Bright,” she said sadly. “It was for the Catholic priests, you see, during the bad times when the Reformers was coming after them and they had to hide.”"
 

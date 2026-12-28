@@ -90,7 +90,7 @@ modified: "2026-12-28"
 |---|---|---|
 | cultured | 有教养的 | “What on earth is going on down here?” she said in her cultured voice. |
 | confided | 吐露 | “Why, she brought me some tea out at the gazebo, and she was prattling on about some handsome boy in town—heaven knows why she would confide such a thing to the likes of me, but one can’t always understand simpler minds, can one?” |
-| reverberated | 回响 | The sounds of pounding feet coming down the servants’ stairs proved Phyllida’s point. |
+| bounding | 大步跳跃 | Lily took the stairs at a run, bounding up them like a blond gazelle. |
 | gazelle | 瞪羚 | Lily took the stairs at a run, bounding up them like a blond gazelle. |
 | handcuffed | 被戴手铐 | It wasn’t until Lily was also cuffed that Phyllida breathed a comfortable sigh. |
 

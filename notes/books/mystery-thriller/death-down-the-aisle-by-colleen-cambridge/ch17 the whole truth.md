@@ -64,37 +64,7 @@ modified: "2026-12-28"
 
 **读者视角提示**：Lily 最懂 Heath 的软肋，所以最会设计他。
 
-> **原句 6:** "“Not only was Lily Tibby’s alibi, but Tibby was Lily’s alibi as well. And who would ever have conceived that two women who hated each other so much would lie for the other? But, of course, they did. Both of them. It was the crux of the plan from the beginning.”"
-
-**中文理解**：“不只是莉莉给蒂比作不在场证明，蒂比也给莉莉作不在场证明。谁会想到两个彼此那么恨的女人会互相撒谎包庇呢？可她们偏偏就这么做了。两个人都做了。这从一开始就是计划的关键。”
-
-**关键词**：alibi / hated each other / lie for the other / crux of the plan
-
-**为什么这样写**：把全案最巧妙的一点浓缩成一句反问，读者会立刻回想起那些“互相厌恶”的表演。
-
-**读者视角提示**：她们越像死敌，越没人怀疑她们会合作。
-
-> **原句 7:** "“Oh, it was Lily who struck the blow,” Phyllida said. “And Lily who put the arsenic in Miss Eunice’s tea—after Tibby rang for Susie in order to distract her, leaving the tea tray unattended. All of that was planned, you see.”"
-
-**中文理解**：“哦，动手打那一下的是莉莉。”菲莉达说，“把砷放进尤妮斯小姐茶里的也是莉莉——之前蒂比按铃叫苏西过去，好让茶盘没人看管。这些都是计划好的，你明白吧。”
-
-**关键词**：struck the blow / arsenic / distract her / planned
-
-**为什么这样写**：分工一旦说清，前面的混乱细节都归位：谁动手、谁掩护、谁制造窗口。
-
-**读者视角提示**：Lily 是执行者，Tibby 是关键协助者。
-
-> **原句 8:** "“The only thing I’m not quite sure of is who left the snag of threads on the inside of the tunnel. It appeared to me that the threads came from dark clothing—which suggests a man. If it wasn’t Heath Blanton, then who was it?” “I believe I know the answer, Mrs. Bright,” said Constable Rickley."
-
-**中文理解**：“我唯一还不太确定的是，地道里那缕挂住的线头是谁留下的。我看那线头像是深色衣物上的——这会让人想到男人。如果不是希思·布兰顿，那会是谁？”“我想我知道答案，布赖特太太。”里克利警员说。
-
-**关键词**：snag of threads / dark clothing / suggests a man / the answer
-
-**为什么这样写**：即将收尾时还留一个小缺口，再由 Rickley 补上，显示这是证据拼合而非独角戏。
-
-**读者视角提示**：好侦探也会承认未解细节，补齐它反而让结论更稳。
-
-> **原句 9:** "She’d very nearly been too late. Too stupid and too late for Opal. It was only because of Myrtle, the little beast, that the girl had a chance of surviving. Someone pressed a glass into her hand; Mrs. Beasley, of course. Phyllida took a steadying sip of whisky and soda, followed by a deep breath."
+> **原句 6:** "She’d very nearly been too late. Too stupid and too late for Opal. It was only because of Myrtle, the little beast, that the girl had a chance of surviving. Someone pressed a glass into her hand; Mrs. Beasley, of course. Phyllida took a steadying sip of whisky and soda, followed by a deep breath."
 
 **中文理解**：她差一点就太晚了。太蠢、太晚，没赶上救奥珀尔。要不是默特尔那小畜生，女孩根本没有活下来的机会。有人把一杯酒塞到她手里；当然是比斯利太太。菲莉达稳稳喝了一口威士忌苏打，深吸一口气。
 
@@ -104,11 +74,41 @@ modified: "2026-12-28"
 
 **读者视角提示**：Myrtle 的功劳不是插曲，是救命关键。
 
+> **原句 7:** "“Not only was Lily Tibby’s alibi, but Tibby was Lily’s alibi as well. And who would ever have conceived that two women who hated each other so much would lie for the other? But, of course, they did. Both of them. It was the crux of the plan from the beginning.”"
+
+**中文理解**：“不只是莉莉给蒂比作不在场证明，蒂比也给莉莉作不在场证明。谁会想到两个彼此那么恨的女人会互相撒谎包庇呢？可她们偏偏就这么做了。两个人都做了。这从一开始就是计划的关键。”
+
+**关键词**：alibi / hated each other / lie for the other / crux of the plan
+
+**为什么这样写**：把全案最巧妙的一点浓缩成一句反问，读者会立刻回想起那些“互相厌恶”的表演。
+
+**读者视角提示**：她们越像死敌，越没人怀疑她们会合作。
+
+> **原句 8:** "“Oh, it was Lily who struck the blow,” Phyllida said. “And Lily who put the arsenic in Miss Eunice’s tea—after Tibby rang for Susie in order to distract her, leaving the tea tray unattended. All of that was planned, you see.”"
+
+**中文理解**：“哦，动手打那一下的是莉莉。”菲莉达说，“把砷放进尤妮斯小姐茶里的也是莉莉——之前蒂比按铃叫苏西过去，好让茶盘没人看管。这些都是计划好的，你明白吧。”
+
+**关键词**：struck the blow / arsenic / distract her / planned
+
+**为什么这样写**：分工一旦说清，前面的混乱细节都归位：谁动手、谁掩护、谁制造窗口。
+
+**读者视角提示**：Lily 是执行者，Tibby 是关键协助者。
+
+> **原句 9:** "“The only thing I’m not quite sure of is who left the snag of threads on the inside of the tunnel. It appeared to me that the threads came from dark clothing—which suggests a man. If it wasn’t Heath Blanton, then who was it?” “I believe I know the answer, Mrs. Bright,” said Constable Rickley."
+
+**中文理解**：“我唯一还不太确定的是，地道里那缕挂住的线头是谁留下的。我看那线头像是深色衣物上的——这会让人想到男人。如果不是希思·布兰顿，那会是谁？”“我想我知道答案，布赖特太太。”里克利警员说。
+
+**关键词**：snag of threads / dark clothing / suggests a man / the answer
+
+**为什么这样写**：即将收尾时还留一个小缺口，再由 Rickley 补上，显示这是证据拼合而非独角戏。
+
+**读者视角提示**：好侦探也会承认未解细节，补齐它反而让结论更稳。
+
 > **原句 10:** "if you ever decide that brooding chauffeur isn’t quite the thing for the likes of you, you know where to find me. Until then!” He swooped down and planted an enthusiastic kiss on her lips before she could extricate herself."
 
 **中文理解**：“如果你哪天觉得那个阴郁司机配不上你这样的人，你知道去哪儿找我。”他俯身在她来得及躲开前热情地吻了她的嘴唇。她摇摇头，既无奈又觉得他大胆，转身却吓了一跳，发现罗杰·科茨沃思站在那里。
 
-**关键词**：brooding chauffeur / planted an enthusiastic kiss / bold antics
+**关键词**：brooding chauffeur / planted an enthusiastic kiss / extricate herself
 
 **为什么这样写**：案后轻喜剧插曲松开绷紧的神经，也把 Phyllida 与 Bradford 的感情线重新推到台前。
 

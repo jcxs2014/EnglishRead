@@ -121,15 +121,6 @@ modified: "2026-12-28"
 |---|---|---|
 | irrevocable | 不可撤销的 | “It’s rather a good thing that all the major Coatesworth bequests are settled through an irrevocable trust left by my dear Kenny,” Lady Artemis went on. |
 | disinheriting | 剥夺继承权 | “Otherwise I should worry that one of the heirs might attempt to hurry me on my way to the afterlife—or to woo me into disinheriting one and adding another.” |
-| clandestine | 秘密的，暗中的 | He’d gone for days without a solid meal or a decent night’s sleep. |
-| unflappable | 不慌不乱的 | The cook was humming to herself, and when she thought no one was looking, she’d actually paced out a few dance steps on the kitchen floor, spinning so that her apron flew out around her. |
-| irreverent | 不敬的，冒犯的 | He’d been far more delighted than he should have been—and, blimey, he hoped it hadn’t been obvious—when he finally told the girl good night and could escape from the endless chatter, questions, exclamations, and pretty requests. |
-
-### ⭐⭐⭐ 高级
-| 词/短语 | 释义 | 例句 |
-|---|---|---|
-| irrevocable | 不可撤销的 | “It’s rather a good thing that all the major Coatesworth bequests are settled through an irrevocable trust left by my dear Kenny,” Lady Artemis went on. |
-| disinheriting | 剥夺继承权 | “Otherwise I should worry that one of the heirs might attempt to hurry me on my way to the afterlife—or to woo me into disinheriting one and adding another.” |
 | diminutive | 娇小的 | Bradford had never thought one diminutive woman could require so much … everything. |
 | pugnaciously | 好斗地，挑衅地 | She eyed him pugnaciously. |
 | balefully | 恶狠狠地，阴沉地 | He eyed his cousin balefully. |
