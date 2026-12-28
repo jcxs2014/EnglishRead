@@ -21,13 +21,13 @@ modified: "2026-12-28"
 **读者视角提示**：这句让 Skyla 明白自己伤到 Camden 的程度比她想象的更深。
 
 > **原句 2:** "Anna throws her hands up, clearly annoyed with me, and I can’t say that I blame her. “Well, no wonder he was vanilla, Skyla; he was a virgin.”"
-**中文理解**：Anna 恼火地摊手，Skyla 也怪不了她；Anna 脱口而出：难怪他会显得 vanilla，他本来就是第一次。
+**中文理解**：朋友恼火地摊手，她也怪不了她；对方脱口而出：难怪他会显得 vanilla，他本来就是第一次。
 **关键词**：annoyed, no wonder, vanilla, virgin
 **为什么这样写**：Anna 把 Skyla 曾经说过的谎话“vanilla”当场翻出来，羞耻感立刻反噬。一个词把 Skyla 的自我保护拆成了伤人的借口。
 **读者视角提示**：Skyla 的谎言不只骗朋友，也真实伤到了 Camden。
 
 > **原句 3:** "“He’s too sweet, and handsome, and funny, and amazing. The more I get to know him, the more I realize that he deserves so much more than I could ever offer him. He deserves a woman who is going to stay here in Cheatham with him and give him the perfect children he deserves.”"
-**中文理解**：Skyla 哭着说 Camden 太甜、太好看、太风趣、太好了；越了解他越觉得他值得更好的人，值得一个愿意留在 Cheatham、给他生一群完美孩子的女人。
+**中文理解**：她哭着说他太甜、太好看、太风趣、太好了；越了解他越觉得他值得更好的人，值得一个愿意留在 Cheatham、给他生一群完美孩子的女人。
 **关键词**：too sweet, stay here in Cheatham, perfect children
 **为什么这样写**：一连串夸赞后面接的是自我否定，赞美越多，逃避越显得荒唐。她把“我不配”包装成“为他好”，其实是在替自己预先退场。
 **读者视角提示**：Skyla 嘴里的理想女人，轮廓已经越来越像她自己，只是她不敢认。
