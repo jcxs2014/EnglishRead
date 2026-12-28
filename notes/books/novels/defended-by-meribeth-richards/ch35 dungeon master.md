@@ -26,17 +26,17 @@ modified: "2026-12-28"
 **为什么这样写**：真心失口后用笨拙掩饰抢救局面，喜剧和惊险并存。越慌越说明那句“我爱你”是真的。
 **读者视角提示**：Camden 守不住承诺，是因为爱已经满出来了。
 
-> **原句 3:** "A rush of cockiness I don’t think I’ve ever experienced vibrates through my body. That’s fucking right. I’m the only man who can make her feel the way she needs. Skyla may not be ready for me to share big feelings yet, but her confession let me know that I mean more to her than she’s let on."
-**中文理解**：Skyla 的承认让 Camden 生出前所未有的笃定：只有他能给她那种感觉。她也许还没准备好听大情话，但这番话说明他对她很重要。
-**关键词**：cockiness, only man, mean more to her
-**为什么这样写**：把身体确认转译成情感确认。Camden 没被“还不能说爱”打败，反而抓住了她露出的真心缝隙。
-**读者视角提示**：Skyla 的防线不是铁墙，她一直在漏风。
-
-> **原句 4:** "“No matter where I went or who I met, it didn’t matter. None of them were you.”"
+> **原句 3:** "“No matter where I went or who I met, it didn’t matter. None of them were you.”"
 **中文理解**：Skyla 说无论去了哪里、遇见谁都没用，那些人都不是 Camden。
 **关键词**：No matter where, who I met, None of them were you
 **为什么这样写**：短句收束很狠，把所有比较一刀斩断。她不谈爱，却给了比爱更难反驳的唯一性。
 **读者视角提示**：Skyla 的身体和心都在指向同一个人，只差她自己承认。
+
+> **原句 4:** "A rush of cockiness I don’t think I’ve ever experienced vibrates through my body. That’s fucking right. I’m the only man who can make her feel the way she needs. Skyla may not be ready for me to share big feelings yet, but her confession let me know that I mean more to her than she’s let on."
+**中文理解**：Skyla 的承认让 Camden 生出前所未有的笃定：只有他能给她那种感觉。她也许还没准备好听大情话，但这番话说明他对她很重要。
+**关键词**：cockiness, only man, mean more to her
+**为什么这样写**：把身体确认转译成情感确认。Camden 没被“还不能说爱”打败，反而抓住了她露出的真心缝隙。
+**读者视角提示**：Skyla 的防线不是铁墙，她一直在漏风。
 
 ## 本章词汇
 
