@@ -46,7 +46,7 @@ modified: "2026-12-28"
 
 > **原句 4:** "Phyllida’s own affections had been thoroughly engaged as of late, a happenstance that both pleased and irritated her, since the object of said affections possessed not only a dry, ironic sense of humor and a sharp intelligence she appreciated, but also a rather annoying mop of a dog who found Phyllida irresistible."
 
-**中文理解**：菲莉达自己的感情近来也已完全被牵动，这件事既让她高兴又让她恼火，因为那位感情对象不仅有她欣赏的冷面讽刺式幽默和敏锐聪慧，还有一只相当烦人的蓬毛狗，那狗觉得菲莉达 irresistible。
+**中文理解**：菲莉达自己的感情近来也已完全被牵动，这件事既让她高兴又让她恼火，因为那位感情对象不仅有她欣赏的冷面讽刺式幽默和敏锐聪慧，还有一只相当烦人的蓬毛狗，那狗偏偏觉得菲莉达不可抗拒。
 
 **关键词**：affections / both pleased and irritated / dry, ironic sense of humor / annoying mop of a dog / irresistible
 
