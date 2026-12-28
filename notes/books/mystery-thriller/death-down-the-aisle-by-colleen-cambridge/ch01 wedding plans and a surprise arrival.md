@@ -108,7 +108,7 @@ modified: "2026-12-28"
 
 **中文理解**：当汽车平稳地驶上车道，来到那座优雅而亲切的庄园宅邸前时，基蒂说：“哦，天哪！真漂亮！我简直不敢相信我竟然要住在这里！”菲莉达震惊得说不出话来。
 
-**关键词**：Mallowan Hall / Kitty / cannot believe I shall be staying here / shocked into silence
+**关键词**：manor house / Kitty / cannot believe I shall be staying here / shocked into silence
 
 **为什么这样写**：前半句还是熟悉的归家画面，Kitty 的惊叹却把“顺路载客”突然改写成“入住所客”；最后一句不写 Phyllida 的想法，只写她失语，冲击更干净。
 
