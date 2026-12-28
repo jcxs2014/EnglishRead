@@ -33,13 +33,13 @@ modified: "2026-12-28"
 **读者视角提示**：这句把第 3 章 courtroom 的旧账接回来，说明 Camden 当时听到的不是气话。
 
 > **原句 4:** "“You think it’s a good idea to steal Walter’s old truck and drive it to the scene of a crime?” My words are a roar, and I realize I’ve never had this emotion when it comes to Skyla before."
-**中文理解**：Camden 朝 Skyla 吼，问她偷开 Walter 的旧卡车来犯罪现场是不是好主意；吼出口时他才意识到，自己对 Skyla 从来没有过这种情绪。
+**中文理解**：他朝她吼，问她偷开 Walter 的旧卡车来犯罪现场是不是好主意；吼出口时他才意识到，自己对她从来没有过这种情绪。
 **关键词**：scene of a crime, roar, never had this emotion
 **为什么这样写**：他先抓住“卡车/现场”这种表面问题发火，真正的爆点却在“我从没对她这样愤怒过”。愤怒是伪装成关心的失控。
 **读者视角提示**：Camden 吼的是危险，也是自己一直以来被她若即若离折磨的积怨。
 
 > **原句 5:** "“If you cared, you wouldn’t have taken my virginity and kicked me out of your bed all those months ago. Some fucking friend.”"
-**中文理解**：Camden 当众吼出来：如果 Skyla 真在乎他，就不会在几个月前拿走他的第一次又把他踢出床外，还算什么朋友。
+**中文理解**：他当众吼出来：如果她真在乎他，就不会在几个月前拿走他的第一次又把他踢出床外，还算什么朋友。
 **关键词**：virginity, kicked me out, Some fucking friend
 **为什么这样写**：他把最私密的事实砸到公共场合，说明理智已经被情绪冲垮。句子粗暴，却把他一直吞下去的羞耻、委屈和爱全部翻出来。
 **读者视角提示**：这句会改变所有人对他们关系的认知，也逼 Skyla 再也不能把那一夜说成无关紧要。
