@@ -28,7 +28,7 @@ modified: "2026-12-28"
 
 > **原句 3:** "“We don’t have many prospects, I’m afraid. I know Hazel wants to retire and have the two of us gallivanting all over the country, but I don’t want to see this place shut down. I was hoping to find someone who could love it as much as I do.”"
 **中文理解**：Walter 说 B&B 没什么买家，他知道 Hazel 想退休后一起去各地游玩，但他不想让这家店关门，只希望找到一个能像他一样爱这里的人。
-**关键词**：no many prospects, retire, shut down, love it as much as I do
+**关键词**：prospects, retire, shut down, love it as much as I do
 **为什么这样写**：这段看似闲聊，其实把 B&B 的未来抛成开放问题。Walter 的标准不是出价，而是“爱它”，为后面真正愿意留下来的人埋下位置。
 **读者视角提示**：B&B 不是背景板，它是 Skyla 可能“留下来”的物理锚点。
 

@@ -27,7 +27,7 @@ modified: "2026-12-28"
 **读者视角提示**：危险解除后，Skyla 真正害怕的是留下。
 
 > **原句 3:** "I’m in love with Camden Fisher."
-**中文理解**：Skyla 承认自己爱上了 Camden Fisher。
+**中文理解**：Skyla 在心里终于承认，自己已经爱上了 Camden Fisher，不再能用嘴硬把这份感情挡回去。
 **关键词**：in love
 **为什么这样写**：短句独立成段，像终于把真相砸在桌面上。没有修饰，反而显得无法再否认。
 **读者视角提示**：这是 Skyla 内心的转折点。
@@ -50,8 +50,8 @@ modified: "2026-12-28"
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
 | void | 空无；虚空 | I lie there waiting for all the pain to escape my body until I drift off into a void of nothingness. |
-| exasperation | 恼怒 | I don’t hide my exasperation, and she can see it clearly on my face when she turns back to the phone. |
-| devastation | 毁灭性痛苦 | It absolutely broke my heart to see the pain and devastation consume her. |
+| tremble | 发抖 | My voice comes out in a tremble, “But what if my light burns out, and I’m the one who puts him back in the dark?” |
+| devastated | 崩溃的 | Whether he loses you now or he loses you later, he will no doubt be devastated. |
 
 ### ⭐⭐ 进阶
 | 词/短语 | 释义 | 例句 |
@@ -64,7 +64,7 @@ modified: "2026-12-28"
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
 | lodge | 卡住 | I stare at the bullet lodged in my counter, knowing it very well could have been somewhere in my body. |
-| scoop/shoo | 赶走 | Once the police cleared everything, Anna found the broom to begin sweeping up the broken glass from the kitchen window, but Sharon quickly shooed her away and took over. |
+| shoo | 赶走 | Once the police cleared everything, Anna found the broom to begin sweeping up the broken glass from the kitchen window, but Sharon quickly shooed her away and took over. |
 | wipe | 擦去 | I wipe the tears falling down my face and go to open my mouth, but Sharon isn’t finished. |
 
 ## 一句话总结

@@ -49,9 +49,9 @@ modified: "2026-12-28"
 ### ⭐⭐⭐ 高级
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
-| nemesis | 克星 | Lincoln shuffles into Keaton’s office, and when he sees the smile on my face, he fixes me with a glare as though my happiness is his own personal nemesis. |
-| ingratiating | 讨好的 | He turns when I say his name, plastering an ingratiating smile on his face that I have a sudden urge to punch. |
-| dwindle | 减少 | I arrived with a heart full of hope, and while it’s dwindled considerably, knowing I will still see Skyla at Kalli’s leaves me with a chance. |
+| feeble | 无力的；微弱的 | I nudge myself in the way of the small gap she’s created, a feeble attempt to keep her from witnessing what a total dweeb I truly am. |
+| begrudgingly | 不情愿地 | Begrudgingly, I lead them to the kitchen, where they begin setting up at the oak table. |
+| erect | 竖起；建立 | It’s like every time I think there’s a chance between us, she erects a wall between us. |
 
 ### ⭐⭐ 进阶
 | 词/短语 | 释义 | 例句 |

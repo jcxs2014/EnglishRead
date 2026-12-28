@@ -22,7 +22,7 @@ modified: "2026-12-28"
 
 > **原句 2:** "“The way I said it was,” I insist. “You didn’t deserve my anger. I was taking something out on you, even when it wasn’t your fault.”"
 **中文理解**：Camden 坚持问题在他说话的方式：Skyla 不该承受他的怒火，他只是把别的情绪发泄到了她身上，而那并不是她的错。
-**关键词**：didn’t deserve my anger, taking something out on you, not your fault
+**关键词**：didn’t deserve my anger, taking something out on you, wasn’t your fault
 **为什么这样写**：道歉点很具体，不是泛泛“对不起”，而是拆开“内容”和“方式”。这让和解显得成熟，也把责任从 Skyla 身上拿走。
 **读者视角提示**：Camden 会认错，这也是他和 Malachi/Mayor Hayes 那类男人的根本区别。
 
@@ -58,7 +58,7 @@ modified: "2026-12-28"
 |---|---|---|
 | prying | 爱打听的；窥探的 | She stands and walks down the hallway, closer to the garage and away from prying ears. |
 | impose | 打扰；强加 | Anna and I have already offered our place, but he’s stubborn and doesn’t want to impose with the babies due right around the corner. |
-| infringe | 侵扰；侵犯 | It’s the safest option, and you don’t have to worry about infringing on any couples doing,” she glances at Charlie, “couple-y things. |
+| infringing | 侵扰；侵犯 | It’s the safest option, and you don’t have to worry about infringing on any couples doing,” she glances at Charlie, “couple-y things. |
 
 ### ⭐ 常用
 | 词/短语 | 释义 | 例句 |

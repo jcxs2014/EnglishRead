@@ -44,22 +44,22 @@ modified: "2026-12-28"
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
 | befuddled | 困惑的 | I throw my hands up in the air like he should know the answer, but his befuddled expression tells me he has no clue, so I break down and confess what’s been haunting me since our first night under this roof. |
-| trepidation | 惶恐；不安 | I take a hesitant step back. |
+| sinister | 不祥的；阴森的 | His voice takes on an almost sinister tone, and I’m confused when my lady bits begin to tingle. |
 | crescendo | 渐强；达到高点 | My orgasm crescendoes, a sensation I’ve never experienced starts to build, and I need to warn him before it’s too late. |
 
 ### ⭐⭐ 进阶
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
 | sultry | 撩人的；性感的 | If I hadn’t been staring at him, I would have missed the brief second his face fell. |
-| savior / savor | 品味 | Something about him understanding who I am and accepting that has me wanting to savor every ounce of him, so I take his lips softly, prod my tongue slowly, and delicately twist the curls that linger behind his ears. |
+| savor | 细细品味 | Something about him understanding who I am and accepting that has me wanting to savor every ounce of him, so I take his lips softly, prod my tongue slowly, and delicately twist the curls that linger behind his ears. |
 | expedition | 探险 | Instead, I writhe against his tongue, rocking back and forth as he explores me like it’s new territory and I’m his greatest expedition. |
 
 ### ⭐ 常用
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
 | damn | 责怪；咒骂 | I turn, damning the huge bed for crowding the room and diminishing my space to pace in a time of need. |
-| gulp | 吞咽 | Gulping, I try to calm my heart. |
-| clip wings | 剪掉翅膀 | You wouldn’t be the girl I lo—” he stumbles on his words before he powers through, “like if I clipped your wings and kept you from soaring. |
+| stumble | 结巴；磕绊 | He smirks, taking another step closer and placing his big hands around my waist. |
+| clip | 剪断；限制 | You wouldn’t be the girl I lo—” he stumbles on his words before he powers through, “like if I clipped your wings and kept you from soaring. |
 
 ## 一句话总结
 Camden 用“一天也好”的退让换来 Skyla 的片刻留下，但那句差点出口的 love 已经藏不住了。

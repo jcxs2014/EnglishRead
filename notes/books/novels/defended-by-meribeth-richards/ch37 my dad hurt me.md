@@ -51,13 +51,13 @@ modified: "2026-12-28"
 |---|---|---|
 | ambush | 突然袭击；埋伏 | Apparently, our invitation to dinner tonight was only a ploy to ambush me and Skyla about our relationship. |
 | devious | 坏坏的；狡黠的 | “Then let’s talk about your kinks,” Skyla says with a devious smile. |
-| rectify | 纠正 | Camden shuffles his body to match mine, only he has no cherry-shaped pillow to cover the goods, and I’m going to have to rectify that before my mouth accidentally falls on his cock. |
+| ambush | 突然袭击；埋伏 | Apparently, our invitation to dinner tonight was only a ploy to ambush me and Skyla about our relationship. |
 
 ### ⭐⭐ 进阶
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
 | ploy | 花招 | Apparently, our invitation to dinner tonight was only a ploy to ambush me and Skyla about our relationship. |
-| flinch | 退缩 | I don’t expect her to rush over to me, throwing her hands around my waist, and not flinching when I wrap my arms around her body. |
+| billowing | 飘动 | There’s nobody here, but I see the curtains billowing in a breeze caused by the broken window. |
 | billowing | 飘动 | There’s nobody here, but I see the curtains billowing in a breeze caused by the broken window. |
 
 ### ⭐ 常用

@@ -22,7 +22,7 @@ modified: "2026-12-28"
 
 > **原句 2:** "Camden misses me because we have fun together, and he hopes I have a great day, because why would you wish a bad day on your friend? You wouldn’t. It’s definitely not a message you would send to someone you love."
 **中文理解**：Skyla 强行解释 Camden 的短信：他想她只是因为一起玩得开心，祝她今天愉快也只是朋友礼貌，绝不是爱。
-**关键词**：just friends, not a message you would send to someone you love
+**关键词**：misses me, fun together, your friend
 **为什么这样写**：她一口气自问自答，像在说服自己而不是朋友。否认太用力，反而暴露心虚。
 **读者视角提示**：Skyla 不是看不懂 Camden，是不敢相信。
 
@@ -51,13 +51,13 @@ modified: "2026-12-28"
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
 | banter | 玩笑 | The two brothers carry on with their shouting match. |
-| waddle | 摇摇摆摆地走 | I swear if you don’t tell me what happened between you and Camden last night, I’m gonna waddle my way to the bed-and-breakfast in this ninety degree heat and hit you upside the head with my camera. |
+| aggravated | 恼火的 | I heave an aggravated sigh. |
 | aggravated | 恼火的 | I heave an aggravated sigh. |
 
 ### ⭐ 常用
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
-| pop up | 冒出来 | Her eyes dart between the two of us. |
+| pop up | 冒出来 | When she releases him from her embrace, her eyes that are nearly as green as mine dart between the two of us. |
 | plop down | 扑通坐下 | Anna waves him off and plops herself down on the couch. |
 | wink | 眨眼 | Now that everyone has calmed down,” she winks at me, and I realize what a genius my friend truly is, “let’s discuss this promise about not falling in love. |
 

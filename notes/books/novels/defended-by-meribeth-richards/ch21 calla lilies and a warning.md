@@ -51,7 +51,7 @@ modified: "2026-12-28"
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
 | subtle | 细微的 | Her subtle movements as she sleeps have her shifting into me, brushing her leg against mine. |
-| rummage | 翻找 | Somehow, I managed to swing by Delilah’s bakery this morning before Skyla woke to get the last half-dozen cherry turnovers. |
+| rummaging | 翻找 | I’ve searched every single cabinet in this place and can’t find what I’m looking for, so I go back to the first one I opened and pull out one of the many mason jars I saw when I was rummaging through there earlier. |
 | amendment | 修改；修正案 | I’ve pulled up the Bennett file on my computer when I hear a knock on my door. |
 
 ### ⭐ 常用

@@ -45,13 +45,13 @@ modified: "2026-12-28"
 |---|---|---|
 | indulge | 放纵；沉迷于 | Lingerie is one of those things I like to indulge in. |
 | arsenal | 一整套装备 | Camden yanks the drawer to my nightstand open, and I watch his jaw drop as he takes in my small arsenal. |
-| whimsical / whimsy | 异想天开的（趣味） | I like whimsy. Sue me. |
+| whimsy | 异想天开的趣味 | I like whimsy. Sue me. |
 
 ### ⭐⭐ 进阶
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
 | fixate | 盯住；执着 | My eyes are fixated as I watch Camden move to the end of the bed, kneeling down so he’s perfectly aligned to see the erotic show I’m about to put on for him. |
-| rummage | 翻找 | He stands to his full height, crossing his arms in a “you’ve got to be kidding me” type of gesture. |
+| rummaging | 翻找 | I nod, and he begins rummaging around the top of my nightstand. |
 | huff | 气呼呼地喘气 | His annoyed huff alerts me to his presence. |
 
 ### ⭐ 常用

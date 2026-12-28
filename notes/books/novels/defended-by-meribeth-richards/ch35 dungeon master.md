@@ -8,7 +8,7 @@ modified: "2026-12-28"
 ## 本章导航
 - **一句话概括**：Skyla 主动要 Camden，亲密中 Camden 脱口说爱，她没有逃走，反而承认没人比得上他。
 - **情感弧线位置**：从“只给一天”推进到真实亲密与半公开的真心。
-- **Tropes 兑现/反转**：兑现“角色扮演调情”；反转在于真正的高危时刻不是 BDSM，而是“我爱你”脱口而出。
+- **Tropes 兑现/反转**：兑现“角色扮演调情”；反转在于真正的高危时刻不是绑缚游戏，而是“我爱你”脱口而出。
 - **人物弧线**：Camden 爱到失控又慌忙遮掩；Skyla 用行动证明 Camden 对她独一无二。
 - **叙事手法**：喜剧调情切入情欲，再被一句告白打断。
 
@@ -44,15 +44,15 @@ modified: "2026-12-28"
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
 | cockiness | 自信得意 | A rush of cockiness I don’t think I’ve ever experienced vibrates through my body. |
-| celibate | 禁欲的；无性行为的 | My jaw drops. How has this stunning woman managed to stay celibate this entire time? |
-| reverence | 崇敬；珍重 | He moves his hands to the smooth skin of my stomach, touching it with such reverence I feel I might cry. |
+| celibate | 禁欲的；无性行为的 | How has this stunning woman managed to stay celibate this entire time? |
+| alabaster | 雪白的 | When she pulls it off, I can’t help but moan when I see her full, alabaster breasts spilling over her pale blue strapless bra. |
 
 ### ⭐⭐ 进阶
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
-| squirm | 扭动 | Skyla sighs. “Cam, you promised you wouldn’t.” |
-| restrain | 束缚 | Carefully, I knot it to where she’s restrained, but not uncomfortable. |
-| savor | 享受 | I continue to savor the best campaign of my life. |
+| restrained | 被束缚的 | Carefully, I knot it to where she’s restrained, but not uncomfortable. |
+| relish | 享受；陶醉 | And I do, relishing in the best campaign of my life. |
+| pump | 抽送；注入 | Two of my fingers sweep through the white liquid, then pump it back into her perfect pussy. |
 
 ### ⭐ 常用
 | 词/短语 | 释义 | 例句 |

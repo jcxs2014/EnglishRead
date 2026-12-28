@@ -27,7 +27,7 @@ modified: "2026-12-28"
 **读者视角提示**：她不再只对朋友和母亲说。
 
 > **原句 3:** "Camden, can we please talk?"
-**中文理解**：Skyla 发短信问 Camden 能不能谈谈。
+**中文理解**：Skyla 发短信恳求 Camden，问他能不能和自己谈一谈。
 **关键词**：please talk
 **为什么这样写**：语气低下来，主动权完全交到他手里。
 **读者视角提示**：轮到 Skyla 等回应了。
@@ -45,7 +45,7 @@ modified: "2026-12-28"
 |---|---|---|
 | meltdown | 情绪崩溃 | After I left, because I definitely was not going to have a full meltdown in front of Little Miss Thing, I called Sierra in a panic. |
 | evade / dodging | 躲避 | I’ve been back in town for a week now, trying every way possible to get Camden to listen to me, but he keeps avoiding me like the plague. |
-| amplify | 放大 | “I think maybe that feelings were amplified because of our forced proximity.” |
+| avoid | 躲避 | I’ve been back in town for a week now, trying every way possible to get Camden to listen to me, but he keeps avoiding me like the plague. |
 
 ### ⭐⭐ 进阶
 | 词/短语 | 释义 | 例句 |

@@ -28,7 +28,7 @@ modified: "2026-12-28"
 
 > **原句 3:** "“He’s too sweet, and handsome, and funny, and amazing. The more I get to know him, the more I realize that he deserves so much more than I could ever offer him. He deserves a woman who is going to stay here in Cheatham with him and give him the perfect children he deserves.”"
 **中文理解**：Skyla 哭着说 Camden 太甜、太好看、太风趣、太好了；越了解他越觉得他值得更好的人，值得一个愿意留在 Cheatham、给他生一群完美孩子的女人。
-**关键词**：too good for me, stay here in Cheatham, perfect children
+**关键词**：too sweet, stay here in Cheatham, perfect children
 **为什么这样写**：一连串夸赞后面接的是自我否定，赞美越多，逃避越显得荒唐。她把“我不配”包装成“为他好”，其实是在替自己预先退场。
 **读者视角提示**：Skyla 嘴里的理想女人，轮廓已经越来越像她自己，只是她不敢认。
 
@@ -62,7 +62,7 @@ modified: "2026-12-28"
 ### ⭐⭐ 进阶
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
-| wobble | 摇晃；踉跄 | I cross the driveway, wobbling on my wedges over the tiny bits of gravel, to where Anna and Keaton have been assessing mine and Cam’s first fight. |
+| wobbling | 摇晃；踉跄 | I cross the driveway, wobbling on my wedges over the tiny bits of gravel, to where Anna and Keaton have been assessing mine and Cam’s first fight. |
 | rundown | 详细说明 | Anna demanded a complete rundown of the night Camden and I hooked up. |
 | deflate | 泄气；塌下来 | Sierra deflates, but when I look at my roommate from college, the woman who has been by my side for over a decade, a very serious, stern expression is on her face. |
 

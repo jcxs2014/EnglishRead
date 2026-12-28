@@ -16,7 +16,7 @@ modified: "2026-12-28"
 
 > **原句 1:** "I strip the sheets off the king-size bed and freeze at the realization. My room only has one bed. With the oversized furniture, there isn’t even room to bring in a cot."
 **中文理解**：Skyla 扯下床单时忽然僵住：房间里只有一张大床，家具又太大，连加一张折叠床的地方都没有。
-**关键词**：freeze at the realization, only one bed, no room to bring in a cot
+**关键词**：freeze at the realization, only one bed, cot
 **为什么这样写**：前面忙乱铺垫了她的主动，床单揭开的瞬间才让“同住”的真实后果落地。空间限制把暧昧变成无法回避的事实。
 **读者视角提示**：这不是意外，是她必须面对自己到底想不想和 Camden 这么近。
 

@@ -22,7 +22,7 @@ modified: "2026-12-28"
 
 > **原句 2:** "Gently, I push Molly so she’s behind me and out of his view, then stand tall and look at him as though he’s a petulant child throwing a tantrum. My unbothered expression only seems to rile him up more."
 **中文理解**：Camden 轻轻把 Molly 推到自己身后挡住对方视线，然后挺直身子站高，像看一个耍脾气的小孩一样看着他；他那副毫不在意的表情反而更刺激了对方。
-**关键词**：gently, shield, petulant child, throwing a tantrum, unbothered
+**关键词**：gently, behind me, petulant child, throwing a tantrum, unbothered
 **为什么这样写**：“gently”对 Molly、“stand tall”对施压者，同一个身体动作里分出保护与压制两层功能。把对手比作“petulant child”是 Camden 用姿态夺回权力：他不靠吼叫赢，而是靠不被激怒。
 **读者视角提示**：这里能看出 Camden 的职业肌肉记忆，他擅长在冲突现场控制局面，但这也意味着他把危险习惯性揽到自己身上。
 

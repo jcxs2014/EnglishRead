@@ -45,7 +45,7 @@ modified: "2026-12-28"
 |---|---|---|
 | frenzied | 凌乱狂乱的 | Frenzied red curls are on top of Skyla’s head, held back from her face with a red headband. |
 | croon | 低声柔柔地说 | “Oh my goodness, Anna, they are absolutely perfect,” Skyla croons, looking down at the baby boy with googly eyes. |
-| amplified | 被放大的 | “I think maybe that feelings were amplified because of our forced proximity.” |
+| amplified | 放大的 | Something about the interaction has my anger flaring up. |
 
 ### ⭐⭐ 进阶
 | 词/短语 | 释义 | 例句 |

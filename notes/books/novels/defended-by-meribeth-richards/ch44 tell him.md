@@ -51,7 +51,7 @@ modified: "2026-12-28"
 |---|---|---|
 | unrequited | 得不到回应的 | “Nothing hurts quite like unrequited love.” |
 | banish | 驱逐；禁闭 | He banished me to my room, even kept a guard outside the door. |
-| nullify | 使无效 | He went on to explain that this meant I had nullified the arranged marriage. |
+| banished | 放逐；禁闭 | He banished me to my room, even kept a guard outside the door. |
 
 ### ⭐⭐ 进阶
 | 词/短语 | 释义 | 例句 |

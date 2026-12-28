@@ -51,7 +51,7 @@ modified: "2026-12-28"
 |---|---|---|
 | etched | 铭刻般显现 | “We’re gonna take off,” Keaton says, snapping my attention from the closed bedroom door. |
 | fathom | 理解；想象 | “Didn’t you hear me earlier, Sky? I love you. I’ve been in love with you. I can’t fathom a day in which I will not love you.” |
-| falter | 动摇；犹豫 | I have to hold on to the hope that she will return to me. |
+| etched | 深刻显现 | I look over at my brother, worry and exhaustion etched into his face. |
 
 ### ⭐⭐ 进阶
 | 词/短语 | 释义 | 例句 |
