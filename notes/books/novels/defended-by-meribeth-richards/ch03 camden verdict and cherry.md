@@ -51,7 +51,7 @@ modified: "2026-12-28"
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
 | bated breath | 屏息紧张地 | The courtroom is quiet as we wait for the jury to file in. |
-| anticipate | 期待；预料 | I balance myself on a stool on the side of the bar where I can watch as people enter the door, anticipating her arrival. |
+| anticipating | 期待；预料 | I balance myself on a stool on the side of the bar where I can watch as people enter the door, anticipating her arrival. |
 | gulp | 大口吞咽 | I gulp my drink, trying to wash back down all the heat that rose inside of me with the three flirtatious words Skyla threw my way. |
 
 ### ⭐ 常用
