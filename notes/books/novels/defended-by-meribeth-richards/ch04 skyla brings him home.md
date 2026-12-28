@@ -33,7 +33,7 @@ modified: "2026-12-28"
 **读者视角提示**：她的回应是在告诉 Camden：你暴露的不安不会被当成笑话，这为后面的亲密升级铺了信任。
 
 > **原句 4:** "He’s completely adorable, all nervous and stumbling over his words like this. If I didn’t know any better, I’d say it’s his first time being with a woman. Something about the way I get this man flustered turns me on."
-**中文理解**：Camden 紧张得结巴，整个人可爱得过分；Skyla 甚至冒出“这是不是他第一次和女人在一起”的念头，而这种把他撩得手足无措的感觉反而让她更兴奋。
+**中文理解**：他紧张得结巴，整个人可爱得过分；她甚至冒出“这是不是他第一次和女人在一起”的念头，而这种把他撩得手足无措的感觉反而让她更兴奋。
 **关键词**：adorable, stumbling over his words, flustered, turns me on
 **为什么这样写**：Skyla 的内心旁白把 Camden 的笨拙重新定性，不是减分项，而是吸引力的一部分。她一边怀疑他的经验，一边承认自己的欲望被这种反差点燃，角色欲望写得坦率。
 **读者视角提示**：这句埋下 Camden “经验很少/没有经验”的重要线索，后面他的反应都能回到这里理解。
