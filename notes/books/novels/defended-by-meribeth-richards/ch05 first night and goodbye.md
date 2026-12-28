@@ -64,7 +64,7 @@ modified: "2026-12-28"
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
 | pant | 喘息 | I pant out my demands. |
-| cuddle/snuggle | 依偎；搂抱 | I snuggle next to her, wrapping my arm around her waist and drawing her closer to me. |
+| snuggle | 依偎；搂抱 | I snuggle next to her, wrapping my arm around her waist and drawing her closer to me. |
 | stiffen | 变僵硬；僵住 | I catch her hand, and when I kiss the back of it, I feel her stiffening beside me. |
 
 ## 一句话总结

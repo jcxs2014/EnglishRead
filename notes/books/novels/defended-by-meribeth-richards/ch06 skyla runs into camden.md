@@ -62,7 +62,7 @@ modified: "2026-12-28"
 ### ⭐⭐ 进阶
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
-| sashay | 摆动着走 | Sashaying my lush ass up the stairs, a satisfied smile spreads across my face when I hear the titan behind me suck in a breath. |
+| churning | 翻搅；反复盘旋 | It has my brain churning, but when I realize the procurement of a business would mean I’m locked into this small town for an indefinite amount of time, my shoulders seize. |
 | chastise | 责备；斥责 | “What the fuck were you doing climbing the shelves like that? You could have gotten seriously hurt,” Camden chastises me, and while a part of me wants to push him away for his words, the horny part of me likes myself in his arms way too much. |
 | devastated | 崩溃的；受重创的 | I can’t sleep since the only thing I see when I close my eyes is the devastated look on Camden’s face. |
 

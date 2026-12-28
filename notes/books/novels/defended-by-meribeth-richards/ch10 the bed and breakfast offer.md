@@ -51,7 +51,7 @@ modified: "2026-12-28"
 | 词/短语 | 释义 | 例句 |
 |---|---|---|
 | spry | 精神矍铄的 | You are the most spry man in his sixties I’ve ever met. |
-| peruse | 浏览；细看 | I make a beeline for the romance section and begin perusing the titles. |
+| perusing | 浏览；细看 | I make a beeline for the romance section and begin perusing the titles. |
 | capacity | 满员；容量 | I’m sure you’d have this place at capacity every night. |
 
 ### ⭐ 常用
