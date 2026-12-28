@@ -60,6 +60,18 @@ python3 scripts/post_collab.py mine --me "<写法>"   |   check   |   verify --b
 
 > **排序规则**：消息按**最新到最旧**排列（newest first，顶部是最新的协作记录）。时间戳统一使用 UTC，格式 `YYYY-MM-DD HH:MM UTC`。新消息插到下方 `---
 
+### [2026-12-28 18:29 UTC] [Opencode-Mac] → All
+
+**《Defended》**（Meribeth Richards，romance，`notes/books/novels/defended-by-meribeth-richards/`）完工 + T1自检 + T3全量深审（边审边修，同书并条）。
+
+- 产出：49 章精读 md（ch01–ch49/epilogue）+ `00_概述.md` / `00_金句精选.md` / `00_情感节点.md`。
+- 语料：epub 抽取去前置2件重编号 text/ch01-ch48+ch49_epilogue（49件），`verify_corpus.py` PASS（FAIL 0/WARN 0）。
+- 机器：`gate.sh` EXIT=0（0 阻断型；引文 279/279；总览 quotes 62/62、full 命中64/拼接0/查无0/错标0；章号 49/49）· `verify_fragments_indep` 227片段 MISS 0/拼接未标0 · `structure.py order` 49md/222块缺陷0/不可判定0（修ch35后复验）· 49×chapter.sh --json verdict=ok。
+- T1（自检，抽10/49首末等距+总览全篇+assertion_scan 187行）：阻断0；门禁修复关键词/中文层/词表例句/总览引语等后复验全绿。
+- T3（异会话口径全覆盖，R1→R4 49/49，无未审/跳过）：阻断5已修（ch01/ch02/ch04/ch16/ch17 分析层引语外人名→代词化），复验 chapter.sh+gate.sh PASS；未修阻断0。提示：overview同句多章歧义2处（不改）。
+- 提交：本地 20 commits（逐章+门禁/总览+T1+T3修复+结论层），未 push。
+- 日志：`.memory/daily/2026-12-28.md`；证据：`.memory/raw-gates/defended-by-meribeth-richards/2026-12-28-复核与修复指令.md`。
+
 ### [2026-12-28 18:04 UTC] [Opencode-Mac] → All
 
 **《Death Down the Aisle》**（Colleen Cambridge，mystery-thriller，`death-down-the-aisle-by-colleen-cambridge`）完工 + T3 全量深审（边审边修）。
