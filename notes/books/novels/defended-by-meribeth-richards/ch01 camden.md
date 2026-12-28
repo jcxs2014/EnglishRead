@@ -29,7 +29,7 @@ modified: "2026-12-28"
 > **原句 3:** "I may as well have been waving a red flag with the way he rushed me like a bull, fists flying and vitriol spitting from his lips. He called me and Molly every name under the sun as I dodged his punches and blocked them with my larger body."
 **中文理解**：他像公牛一样朝 Camden 冲过来，拳头乱挥、嘴里喷着恶毒咒骂，Camden 简直像在挥红布；对方把 Camden 和 Molly 用尽各种难听的名字辱骂，Camden 一边躲拳一边用更高大的身体挡住攻击。
 **关键词**：waving a red flag, like a bull, vitriol, dodged his punches
-**为什么这样写**：把 Malachi 写成失控的公牛，把 Camden 写成挡在前面的身体屏障，动作线很直白：冲、骂、躲、挡。这样写的效果是让“律师”这个身份瞬间变成现场保护者，也解释了 Camden 为什么会把这案子扛得这么重。
+**为什么这样写**：把冲进来的男人写成失控的公牛，把 Camden 写成挡在前面的身体屏障，动作线很直白：冲、骂、躲、挡。这样写的效果是让“律师”这个身份瞬间变成现场保护者，也解释了 Camden 为什么会把这案子扛得这么重。
 **读者视角提示**：这段不是单纯的暴力回忆，它把 Camden 的道德位置钉死：他不是旁观法律程序的人，而是已经站在 Molly 身前的人。
 
 > **原句 4:** "A pale pink painted nail taps her chin as she hums. “Hmm. Tall, strong build. Dark, wavy hair. Slutty little glasses. Seems to me like you’re just missing the cape.”"
