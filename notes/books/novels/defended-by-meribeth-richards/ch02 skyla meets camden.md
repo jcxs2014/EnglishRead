@@ -15,16 +15,16 @@ modified: "2026-12-28"
 ## 精读
 
 > **原句 1:** "It’s not that I mean to eavesdrop on the conversation he’s having with the bartender, truly, but the fact is, I’m nosy. Thanks to my bestie and her insider knowledge since she accidentally and drunkenly married this man’s older brother, I already know he’s an attorney."
-**中文理解**：Skyla 说自己倒也不是故意偷听 Camden 和调酒师的谈话，只是确实爱八卦；靠着闺蜜的内线消息——她那位闺蜜还意外醉嫁过 Camden 的哥哥——Skyla 早就知道 Camden 是名律师。
+**中文理解**：她说自己倒也不是故意偷听他和调酒师的谈话，只是确实爱八卦；靠着闺蜜的内线消息——闺蜜还意外醉嫁过这男人的哥哥——她早就知道他是名律师。
 **关键词**：eavesdrop, nosy, bestie, insider knowledge, accidentally and drunkenly married
 **为什么这样写**：先用“truly, but...”的假否认把 Skyla 的嘴硬写出来，再顺势塞进 Anna 醉嫁哥哥这条关系链，一句话完成世界观衔接。读者在笑点里同时拿到两条信息：Skyla 不是随机搭讪，而是带着背景进场。
-**读者视角提示**：这一章把邂逅从“巧合”改写成“半蓄意”，说明 Skyla 的主动不是冲动，而是有底气的选择。
+**读者视角提示**：这一章把邂逅从“巧合”改写成“半蓄意”，说明她的主动不是冲动，而是有底气的选择。
 
 > **原句 2:** "Maybe it’s the glasses. Maybe it’s his devastatingly good looks. It could even be the fact that he’s an attorney, and one of those good ones who seek justice and don’t deserve the bad reputation others ruin it for."
 **中文理解**：也许是那副眼镜，也许是他那张好看到犯规的脸，也可能因为他是律师，而且还是那种追求正义、不该被同行败坏名声的好律师。
 **关键词**：devastatingly good looks, attorney, seek justice
 **为什么这样写**：三句并列排比把吸引力拆成外表、气质、职业道德三层，节奏像 Skyla 自己在心里一路加码。最后落到“seek justice”呼应上一章 Camden 为 Molly 扛案子的形象，让女主的迷恋不只是馋身材，也看见了他的人。
-**读者视角提示**：这句替 Camden 做了外部认证：他的“好人律师”不是自我标榜，而是别人眼中的光。
+**读者视角提示**：这句替他做了外部认证：他的“好人律师”不是自我标榜，而是别人眼中的光。
 
 > **原句 3:** "“Six-fucking-five?!” I shriek as I jump up to my feet and stand beside him. My eyes meet his chest, and the top of my head barely reaches his shoulder. I’m a koala, and he’s a eucalyptus tree."
 **中文理解**：听到六英尺五，Skyla 尖叫着跳起来站到他身边，眼睛刚好对着他的胸口，头顶 barely 够到他的肩膀；她说自己是考拉，他是桉树。
